@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-drot-powers.py in Vietnamese.
+alt:
+  t8-drot-powers: "Một đồ thị theo n từ 1 đến 200 với trục đứng lôgarit từ 0.001 đến 1. Cả 200 điểm nằm giữa 0.0045 và 0.5, phần lớn nằm trên 0.05, không theo trật tự nào nhìn thấy được. Điểm tại n = 163 là điểm thấp nhất. Hai đường cong giảm dốc ở mép trái: 2^-n ra khỏi hình gần n = 10, và (3/4)^n ra khỏi hình gần n = 24."

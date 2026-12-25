@@ -60,12 +60,14 @@ for o in OFF:
 
 ALT = ("A parabola opening upwards through the origin, drawn in the accent colour, with the y-axis. Dots on the "
        "parabola step down along it into the origin. Dots started a little above or below the parabola first move "
-       "towards the origin, then turn and run up or down close to the y-axis out of the picture.")
+       "towards the origin, then turn away and run up or down close to the y-axis, as far as about 2.4 and -2.4; "
+       "dashed lines join the dots of each orbit.")
 
 
 @figure("n10-stm-parabola", size=(3.3, 2.7), aspect="auto", alt=ALT)
 def parabola(c):
-    c.axes(X0, X1, Y0, Y1, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2, 3, 4], over=0.1)
+    c.axes(X0, X1, Y0, Y1, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2, 3, 4], over=0.1,
+           bare=("y-2",))
     c.function(lambda x: x * x, -2.1, 2.1, color="accent", width=style.CURVE)
     for o in OFF:
         c.path(o, color="muted", width=style.VECTOR, dash="dashed")

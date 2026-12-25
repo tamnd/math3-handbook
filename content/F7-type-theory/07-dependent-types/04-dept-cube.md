@@ -29,7 +29,7 @@ The λ-cube, with $\lambda{\to}$ at the front bottom left. Each arrow adds one r
 Three pure type systems as tables of sorts $\mathcal{S}$, axioms $\mathcal{A}$ and rules $\mathcal{R}$. The simply typed calculus and $\lambda C$ differ only in their rules. In Lean the sorts form a tower over $\mathrm{Prop}$, and the rule $(s, \mathrm{Prop}, \mathrm{Prop})$ keeps each Π-type into a proposition in $\mathrm{Prop}$.
 :::
 
-::: lemma lem:dept-pts-basic (Properties of every pure type system)
+::: lemma lem:dept-pts-basic (Properties of every pure type system) {lean="none: this library has only generation for a Π-type, not for the other forms of a term, and not Π-injectivity"}
 In every pure type system the following hold.
 
 1. Substitution: if $\Gamma, x : A, \Delta \vdash t : C$ and $\Gamma \vdash a : A$, then $\Gamma, \Delta[x := a] \vdash t[x := a] : C[x := a]$.
@@ -48,9 +48,6 @@ For part 3, induct on the derivation. In the case of application, with $C = B[x 
 For part 4, the Church-Rosser theorem (@thm:ulc-church-rosser) holds with the same proof, as $\Pi$ is one more binder. A reduction of $\Pi x{:}A.B$ stays inside $A$ and $B$, so the common reduct is $\Pi x{:}A_2.B_2$ with $A \twoheadrightarrow_\beta A_2$, $A' \twoheadrightarrow_\beta A_2$, $B \twoheadrightarrow_\beta B_2$ and $B' \twoheadrightarrow_\beta B_2$.
 :::
 
-::: lean lem:dept-pts-basic
-:::
-
 ::: theorem thm:dept-subject-reduction (Subject reduction) {lean="none: the proof needs the injectivity of Pi types, which needs the confluence of beta reduction, and the proof is long"}
 In every pure type system, if $\Gamma \vdash t : C$ and $t \to_\beta t'$, then $\Gamma \vdash t' : C$.
 :::
@@ -61,7 +58,7 @@ By induction on the derivation, we prove also that a step $\Gamma \to_\beta \Gam
 The remaining case is the application rule when $t = (\lambda x{:}A.b)\,a$ is the redex and $t' = b[x := a]$. The premises are $\lambda x{:}A.b : \Pi x{:}A'.B'$ and $a : A'$, with $C = B'[x := a]$. Generation gives $\Gamma, x : A \vdash b : B$ and $\Gamma \vdash \Pi x{:}A.B : s$ with $\Pi x{:}A.B =_\beta \Pi x{:}A'.B'$. By Π-injectivity, $A =_\beta A'$ and $B =_\beta B'$. Generation gives $\Gamma \vdash A : s_1$, so conversion gives $\Gamma \vdash a : A$, and substitution gives $\Gamma \vdash b[x := a] : B[x := a]$. Parts 3, 2 and 1 for $\Pi x{:}A'.B'$ give $\Gamma \vdash C : s_2$, and $B[x := a] =_\beta C$, so conversion gives $\Gamma \vdash b[x := a] : C$.
 :::
 
-::: theorem thm:dept-cube (The λ-cube)
+::: theorem thm:dept-cube (The λ-cube) {lean="none: this library has only the types of the three terms in the systems with the rule, not the claim that the eight systems differ"}
 1. If two systems of the cube have rule sets $\mathcal{R} \subseteq \mathcal{R}'$, then each judgement derivable with $\mathcal{R}$ is derivable with $\mathcal{R}'$. So each arrow of @fig:dept-cube is an inclusion.
 2. In the context $A : *$, the term $\lambda B{:}*.\,\lambda x{:}B.x$ has a type exactly in the systems with $(\square, *)$, the term $\lambda x{:}A.A$ exactly in those with $(*, \square)$, and the term $\lambda B{:}*.\,B \to B$ exactly in those with $(\square, \square)$. So the eight systems type eight different sets of terms.
 :::
@@ -70,9 +67,6 @@ The remaining case is the application rule when $t = (\lambda x{:}A.b)\,a$ is th
 Part 1 holds since a derivation with $\mathcal{R}$ uses only rules of $\mathcal{R}'$. For part 2 we treat the first term; the other two are alike. With $(\square, *)$ the term has the type $\Pi B{:}*.\,B \to B$, since $(*, *)$ gives $B \to B : *$ in the context $A : *, B : *$.
 
 Conversely, let $A : * \vdash \lambda B{:}*.\,\lambda x{:}B.x : C$. Generation gives a type $D$ of $\lambda x{:}B.x$ in $\Gamma = A : *, B : *$ with $A : * \vdash \Pi B{:}*.D : s$, and then $A : * \vdash * : s_1$, $\Gamma \vdash D : s_2$ and a rule $(s_1, s_2, s_3)$. Generation for $*$ gives $s_1 =_\beta \square$, so $s_1 = \square$, as distinct normal terms are not β-equal. Generation for the inner λ gives $D =_\beta B \to B$, and by Church-Rosser and subject reduction $\Gamma \vdash B \to B : s_2$. Both parts of $B \to B$ have the sort $*$, and the only rule of the cube that starts with $(*, *)$ is $(*, *, *)$, so $s_2 = *$. So the rule $(\square, *)$ is in the system.
-:::
-
-::: lean thm:dept-cube
 :::
 
 ::: algorithm alg:dept-pts (Type inference for a pure type system)

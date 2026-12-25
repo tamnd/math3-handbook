@@ -8,7 +8,7 @@ The index test says nothing when the indices of the equilibria inside add up to 
 
 Let $V \colon W \to \mathbb{R}$ be of class $C^2$. The system $\mathbf{x}' = -\nabla V(\mathbf{x})$ is called a gradient system. Its solutions run downhill on the graph of $V$, across the level curves and in the direction where $V$ falls fastest.
 
-::: proposition prop:phpl-gradient-no-cycle (Gradient systems have no closed orbits)
+::: proposition prop:phpl-gradient-no-cycle (Gradient systems have no closed orbits) {lean="none: this library has only that V does not increase along a solution, not the strict decrease and not that there is no closed orbit"}
 Let $V \colon W \to \mathbb{R}$ be of class $C^2$. Along each solution of $\mathbf{x}' = -\nabla V(\mathbf{x})$ that is not an equilibrium, $V$ decreases strictly. So the system has no closed orbit.
 :::
 
@@ -16,9 +16,6 @@ Let $V \colon W \to \mathbb{R}$ be of class $C^2$. Along each solution of $\math
 Let $\mathbf{x}$ be a solution. By the chain rule
 $$ \frac{d}{dt} V(\mathbf{x}(t)) = \nabla V(\mathbf{x}(t)) \cdot \mathbf{x}'(t) = - \lVert \mathbf{x}'(t) \rVert^2 . $$
 If $\mathbf{x}'(t_0) = \mathbf{0}$ for some $t_0$, then $\mathbf{x}(t_0)$ is an equilibrium, and by uniqueness $\mathbf{x}$ is constant. So for a solution that is not an equilibrium the derivative is negative at every time, and $V(\mathbf{x}(t))$ decreases strictly. If such a solution had a period $T > 0$, then $V(\mathbf{x}(T)) = V(\mathbf{x}(0))$, which contradicts the strict decrease.
-:::
-
-::: lean prop:phpl-gradient-no-cycle
 :::
 
 To recognize a gradient system, recall from N2 that on a star-shaped open set a field of class $C^1$ is a gradient exactly when its scalar curl is $0$ (@prop:li-conservative-closed, @thm:poincare-lemma). So when $W$ is star-shaped, the system @eq:phpl-system is a gradient system if and only if $\partial f / \partial y = \partial g / \partial x$ on $W$.

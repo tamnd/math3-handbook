@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.36pt" height="147.63pt" viewBox="0 0 358.36 147.63">
 <!-- figure n9-pwv-leapfrog from figs/N9/n9-pwv-leapfrog.py, function draw; fig:pwv-leapfrog -->
-<metadata id="m3-figure">{"name": "n9-pwv-leapfrog", "source": "figs/N9/n9-pwv-leapfrog.py", "function": "draw", "labels": ["fig:pwv-leapfrog"], "sha256": "5a49258d8e79c92622a741f172a6b054243d33959831d8f54918c33cf2c0942d", "alt": "Two panels over x from -3 to 3. (a) The dots lie on a curve with two humps of the height 0.5 at x = -1.8 and x = 1.8. (b) The dots, joined by thin lines, jump up and down from point to point between -3 and 3 in the whole middle part, and the exact curve with its two low humps is hardly visible against them."}</metadata>
+<metadata id="m3-figure">{"name": "n9-pwv-leapfrog", "source": "figs/N9/n9-pwv-leapfrog.py", "function": "draw", "labels": ["fig:pwv-leapfrog"], "sha256": "0046f5bf8e3b40a09e9104763ffb1f1c5821c01ed4b07a30d7926265e8f9b988", "alt": "Two panels over x from -3 to 3. (a) The dots lie on a curve with two humps of the height 0.5 at x = -1.8 and x = 1.8. (b) The dots, joined by thin lines, jump up and down from point to point in the whole middle part, most strongly near x = -1 and x = 1, where they reach 3 and -3, and less at x = 0. The exact curve with its two low humps is a dark line through them, small against them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

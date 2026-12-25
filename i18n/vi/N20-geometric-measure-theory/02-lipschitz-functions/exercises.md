@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N20-geometric-measure-theory/02-lipschitz-functions/exercises.md
-source_hash: "b836a7a7"
+source_hash: "1312f036"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Dựng một hàm Lipschitz $f \colon \mathbb{R} \to \mathbb{R}$ sao cho mỗi t
 :::
 
 ::: exercise exr:lipf-lean {level=3 lean=true}
-Trong Lean với Mathlib, cho `A` là một tập trong một không gian giả mêtric `X`, và cho `f` có hằng số `L ≥ 0` trên `A`. Cho `F x` là cận dưới lớn nhất của các số `f a + L * dist x a`, `a ∈ A`. Chứng minh rằng `F = f` trên `A`, rằng `F` có hằng số `L`, và rằng `F` là mở rộng lớn nhất có hằng số này.
+Trong Lean với Mathlib, cho `A` là một tập khác rỗng trong một không gian giả mêtric `X`, và cho `f` có hằng số `L ≥ 0` trên `A`. Cho `F x` là cận dưới lớn nhất của các số `f a + L * dist x a`, `a ∈ A`. Chứng minh rằng `F = f` trên `A`, rằng `F` có hằng số `L`, và rằng `F` là mở rộng lớn nhất có hằng số này.
 :::
 
 ::: exercise exr:lipf-c11 {level=4 source=stein1970}

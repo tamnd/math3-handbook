@@ -57,10 +57,10 @@ DIST = [tdist(x, y) for x, y in zip(X, Y)]
 assert all(abs(d - math.hypot(*u)) < 1e-12 for d, u in zip(DIST, U))
 SB = 110.0     # panel (b) stretches the distance by SB
 
-ALT = ("Two panels. Left: the unit square, with nine pairs of points numbered 0 to 8 scattered over it; in each "
-       "pair a hollow dot and a dot in the accent lie close together, joined by a short segment. Right: nine bars "
-       "for the distances between the pairs, all below a dashed line at the square root of 3 times delta, and "
-       "most below a dotted line at delta.")
+ALT = ("Two panels. Left: the unit square, with nine pairs of points numbered 0 to 8 scattered over it; in each pair "
+       "a hollow dot and a dot in the accent lie close together, joined by a short segment. Right: nine bars for the "
+       "distances between the pairs, all below a dashed line at the square root of 3 times delta, and even below a "
+       "dotted line at delta.")
 
 
 @figure("n10-chao-shadowing", size=(FULL, 2.4), panels=2, share=False, alt=ALT)

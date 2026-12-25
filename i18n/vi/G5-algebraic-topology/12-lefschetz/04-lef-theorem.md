@@ -1,7 +1,7 @@
 ---
 title: "Định lý điểm bất động"
 source: content/G5-algebraic-topology/12-lefschetz/04-lef-theorem.md
-source_hash: "7fbc1baf"
+source_hash: "0de83635"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này chứng minh rằng một ánh xạ có $L(f) \neq 0$ thì có một 
 
 Các phức đơn hình hữu hạn là các phức CW. Các ô của $|\mathcal{L}|$ là các đơn hình mở của nó, và ánh xạ đặc trưng của một đơn hình $s$ là ánh xạ afin từ một đơn hình chuẩn lên $|s|$, một hình đĩa có cùng số chiều. Định lý đúng cho các co rút của những không gian này: một không gian $X$ là một co rút như vậy nếu có các ánh xạ $i \colon X \to |\mathcal{K}|$ và $r \colon |\mathcal{K}| \to X$ với $r i = \mathrm{id}_X$ cho một phức đơn hình hữu hạn $\mathcal{K}$ (@def:htpy-retraction).
 
-::: theorem thm:lef-lefschetz (Định lý điểm bất động Lefschetz)
+::: theorem thm:lef-lefschetz (Định lý điểm bất động Lefschetz) {lean="none: Mathlib không có định lý điểm bất động Lefschetz"}
 Cho $X$ là một co rút của một phức đơn hình hữu hạn, và cho $f \colon X \to X$ là một ánh xạ có $L(f) \neq 0$. Khi đó $f$ có một điểm bất động.
 :::
 
@@ -39,7 +39,7 @@ Mỗi đa tạp compact, và mỗi phức CW hữu hạn, là một co rút củ
 
 Ta nói một không gian $X$ có **tính chất điểm bất động** nếu mỗi ánh xạ $X \to X$ đều có một điểm bất động.
 
-::: proposition prop:lef-brouwer (Lại là định lý Brouwer)
+::: proposition prop:lef-brouwer (Lại là định lý Brouwer) {lean="none: chứng minh cần định lý điểm bất động Lefschetz, mà Mathlib không có"}
 Cho $X$ là một co rút của một phức đơn hình hữu hạn với $H_0(X; \mathbb{Q}) \cong \mathbb{Q}$ và $H_k(X; \mathbb{Q}) = 0$ với $k > 0$. Khi đó $X$ có tính chất điểm bất động. Nói riêng, điều này đúng khi $X$ co rút được, như hình đĩa $D^n$.
 :::
 
@@ -53,7 +53,7 @@ Không thể bỏ tính compact. Đường thẳng $\mathbb{R}$ và khoảng m�
 
 Tính chất điểm bất động truyền sang các co rút. Cho $r \colon X \to A$ là một phép co rút lên một không gian con $A$ (@def:htpy-retraction), và cho $f \colon A \to A$ là một ánh xạ. Nếu $X$ có tính chất điểm bất động thì $f r \colon X \to X$ giữ cố định một điểm $x$ nào đó. Điểm $x = f(r(x))$ này nằm trong $A$, nên $r(x) = x$ và $f(x) = x$. Đường tròn không có tính chất này, vì $z \mapsto -z$ dịch mọi điểm. Vậy $S^1$ không phải là một co rút của $D^2$, và ta thu được @cor:fgrp-no-retraction một lần nữa.
 
-::: proposition prop:lef-even-projective (Các không gian xạ ảnh chẵn chiều)
+::: proposition prop:lef-even-projective (Các không gian xạ ảnh chẵn chiều) {lean="none: chứng minh cần định lý điểm bất động Lefschetz, mà Mathlib không có"}
 Cho $n \ge 1$. Các không gian $\mathbb{R}P^{2n}$ và $\mathbb{C}P^{2n}$ có tính chất điểm bất động. Các không gian $\mathbb{R}P^{2n-1}$ và $\mathbb{C}P^{2n-1}$ thì không.
 :::
 
@@ -75,7 +75,7 @@ Mặt phẳng xạ ảnh như hình đĩa $x^2 + y^2 \le 1$, trong đó một đ
 
 ## Ánh xạ của các mặt cầu
 
-::: proposition prop:lef-sphere-degree (Ánh xạ của các mặt cầu)
+::: proposition prop:lef-sphere-degree (Ánh xạ của các mặt cầu) {lean="none: chứng minh cần định lý điểm bất động Lefschetz, mà Mathlib không có"}
 Cho $n \ge 1$, và cho $f \colon S^n \to S^n$ là một ánh xạ có $\deg f \neq (-1)^{n+1}$. Khi đó $f$ có một điểm bất động. Nếu $n$ chẵn thì mỗi ánh xạ $f$ của $S^n$ có một điểm $x$ với $f(x) = x$ hoặc $f(x) = -x$.
 :::
 

@@ -56,10 +56,10 @@ for c in (1, -1):
     for br in cubic(c):
         for x, y in br:
             assert abs(x ** 3 - 3 * x * y * y - c) < 1e-9
-ALT = ("Four square panels with the principal axes. First: an ellipse, wider than tall. Second: two pairs of "
-       "hyperbola branches, left and right, and up and down, sharing two dashed asymptotes through the centre. Third: "
-       "two vertical parallel lines. Fourth: no indicatrix, and in grey six curved branches in six sectors, the "
-       "level curves of the monkey saddle.")
+ALT = ("Four square panels with the principal axes. First: an ellipse, taller than wide. Second: two pairs of "
+       "hyperbola branches, left and right, and up and down, sharing two dashed asymptotes through the centre. "
+       "Third: two vertical parallel lines. Fourth: no indicatrix, and in grey six curved branches in six sectors, "
+       "the level curves of the monkey saddle.")
 
 
 def frame(ax):

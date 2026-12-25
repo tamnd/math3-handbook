@@ -1,7 +1,7 @@
 ---
 title: "Định lý hệ số phổ dụng"
 source: content/G5-algebraic-topology/09-cohomology/05-coh-uct.md
-source_hash: "673c58a4"
+source_hash: "fa8344f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $C$ là một phức xích và $G$ là một nhóm abel. Với một đối 
 $$ \operatorname{ev} \colon H^n(C; G) \to \operatorname{Hom}(H_n(C), G) , \qquad \operatorname{ev}[\varphi]([z]) = \varphi(z) . $$ {#eq:coh-evaluation}
 Đồng cấu này tự nhiên: với một ánh xạ xích $f \colon C \to C'$ và một đối chu trình $\varphi$ của $C'$, ta có $\operatorname{ev}(f^* [\varphi]) = \operatorname{ev}[\varphi] \circ f_*$.
 
-::: theorem thm:coh-uct (Định lý hệ số phổ dụng cho đối đồng điều)
+::: theorem thm:coh-uct (Định lý hệ số phổ dụng cho đối đồng điều) {lean="none: Mathlib không có định lý hệ số phổ dụng"}
 Cho $C$ là một phức xích gồm các nhóm abel tự do, và cho $G$ là một nhóm abel. Với mỗi $n$ có một dãy khớp ngắn
 $$ 0 \to \operatorname{Ext}(H_{n-1}(C), G) \to H^n(C; G) \xrightarrow{\operatorname{ev}} \operatorname{Hom}(H_n(C), G) \to 0 . $$ {#eq:coh-uct}
 Dãy này tự nhiên đối với các ánh xạ xích $C \to C'$ giữa các phức xích tự do. Nó chẻ ra, nên
@@ -62,7 +62,7 @@ Phần tự do ở lại bậc $n$, còn phần xoắn dịch lên từ bậc $n
 
 Cùng chứng minh đó, với $\cdot \otimes G$ thay cho $\operatorname{Hom}(\cdot, G)$, cho đồng điều với hệ số.
 
-::: theorem thm:coh-uct-homology (Định lý hệ số phổ dụng cho đồng điều)
+::: theorem thm:coh-uct-homology (Định lý hệ số phổ dụng cho đồng điều) {lean="none: Mathlib không có định lý hệ số phổ dụng"}
 Cho $C$ là một phức xích gồm các nhóm abel tự do, và cho $G$ là một nhóm abel. Với mỗi $n$ có một dãy khớp ngắn tự nhiên
 $$ 0 \to H_n(C) \otimes G \to H_n(C; G) \to \operatorname{Tor}(H_{n-1}(C), G) \to 0 . $$ {#eq:coh-uct-homology}
 Dãy này chẻ ra, nhưng phép chẻ không tự nhiên.
@@ -76,7 +76,7 @@ Như ở bước 3 của chứng minh @thm:coh-uct, ánh xạ nối là $i \otim
 
 Với $\mathbb{R}P^2$ và $G = \mathbb{Z}/2$, định lý cho $H_2(\mathbb{R}P^2; \mathbb{Z}/2) \cong 0 \oplus \operatorname{Tor}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$, như trong @prop:coh-rp2. Lớp $\sigma + \tau$ tìm được ở đó là phần $\operatorname{Tor}$.
 
-::: corollary cor:coh-quasi-iso (Các ánh xạ xích là đẳng cấu trên đồng điều)
+::: corollary cor:coh-quasi-iso (Các ánh xạ xích là đẳng cấu trên đồng điều) {lean="none: chứng minh cần định lý hệ số phổ dụng, mà Mathlib không có"}
 Cho $f \colon C \to C'$ là một ánh xạ xích giữa các phức xích gồm các nhóm abel tự do sao cho $f_* \colon H_n(C) \to H_n(C')$ là một đẳng cấu với mỗi $n$. Khi đó với mỗi nhóm abel $G$ và mỗi $n$, các ánh xạ $f^* \colon H^n(C'; G) \to H^n(C; G)$ và $f_* \colon H_n(C; G) \to H_n(C'; G)$ là các đẳng cấu.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm lôgarit
 source: content/N5-complex-analysis/07-argument-principle/01-argp-log-derivative.md
-source_hash: "5a3f95c2"
+source_hash: "8e562efb"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Hằng số $c$ không có ảnh hưởng gì. Với một hàm hữu tỉ, các
 
 ## Thặng dư của đạo hàm lôgarit
 
-::: proposition prop:argp-log-derivative-residues (Thặng dư của $f'/f$)
+::: proposition prop:argp-log-derivative-residues (Thặng dư của $f'/f$) {lean="none: thư viện này chỉ có các điểm mà f khác không, chưa có thặng dư tại các không điểm và các cực điểm"}
 Cho $f$ phân hình trên $U$ và không đồng nhất bằng $0$ gần $a \in U$.
 
 1. Nếu $f$ có một không điểm cấp $m$ tại $a$, thì $f'/f$ có một cực điểm đơn tại $a$ với thặng dư $m$.
@@ -39,9 +39,6 @@ Cho $f$ phân hình trên $U$ và không đồng nhất bằng $0$ gần $a \in 
 Trong mỗi trường hợp, $f(z) = (z - a)^k g(z)$ trên một đĩa quanh $a$, với $k \in \mathbb{Z}$ và $g$ chỉnh hình, không có không điểm trên đĩa. Với một không điểm cấp $m$, đây là @prop:cif-factor với $k = m$. Với một cực điểm cấp $m$, đây là @thm:laur-pole-order với $k = -m$. Trong trường hợp thứ ba $k = 0$ và $g = f$. Theo @eq:argp-log-rules,
 $$ \frac{f'(z)}{f(z)} = \frac{k}{z - a} + \frac{g'(z)}{g(z)} , $$
 và $g'/g$ chỉnh hình trên đĩa. Vậy $\operatorname{Res}(f'/f, a) = k$ (@def:res-residue).
-:::
-
-::: lean prop:argp-log-derivative-residues
 :::
 
 ::: example ex:argp-log-derivative (Ba đạo hàm lôgarit)

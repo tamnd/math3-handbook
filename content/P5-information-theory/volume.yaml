@@ -7,7 +7,7 @@ budget: 475
 prerequisites: [P1, N3]
 lean_lib: P5
 chapters:
-  - 01-entropy
+  - 01-entropy-chain-rule
   - 02-divergence-information
   - 03-entropy-inequalities
   - 04-equipartition

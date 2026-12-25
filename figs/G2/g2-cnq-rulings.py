@@ -40,9 +40,9 @@ for c in SAD:
         a, b = np.array(a, float), np.array(b, float)
         assert all(abs(sad(p)) < 1e-12 for p in (a, b, (a + b) / 2))
 
-ALT = ("Left: a hyperboloid of one sheet, a tube with a narrow waist, covered by two families of straight lines "
-       "that slope in opposite directions; each line of one family crosses each line of the other. Right: a saddle "
-       "surface covered by a grid of straight lines in two families.")
+ALT = ("Left: a hyperboloid of one sheet, a tube with a narrow waist, covered by two families of straight lines that "
+       "slope in opposite directions; each drawn line of one family crosses nine of the sixteen drawn lines of the "
+       "other. Right: a saddle surface covered by a grid of straight lines in two families.")
 
 
 @figure("g2-cnq-rulings", size=(FULL, 2.5), panels=2, view=(10, 25), alt=ALT)

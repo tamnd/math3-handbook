@@ -75,15 +75,12 @@ Run @alg:cip-gram-schmidt by hand on $a_1 = (1, 0, i)$, $a_2 = (i, 1, 0)$ and $a
 ::: lean exr:cip-polarization-real
 :::
 
-::: exercise exr:cip-kernel-range {level=3 lean=true}
+::: exercise exr:cip-kernel-range {level=3}
 Let $T : V \to W$ be a linear map between finite-dimensional complex inner product spaces.
 
 1. Prove $\operatorname{range} T^* = (\ker T)^{\perp}$ from the first equation of @eq:cip-kernel-range.
 2. Show that $T$ is injective if and only if $T^*$ is surjective.
 3. Show that $\ker T^*T = \ker T$, and deduce that $T^*T$ and $T$ have the same rank.
-:::
-
-::: lean exr:cip-kernel-range
 :::
 
 ::: exercise exr:cip-gram-psd {level=3}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.92pt" height="155.13pt" viewBox="0 0 358.92 155.13">
 <!-- figure n13-hhs-opening from figs/N13/n13-hhs-opening.py, function opening; fig:hhs-opening -->
-<metadata id="m3-figure">{"name": "n13-hhs-opening", "source": "figs/N13/n13-hhs-opening.py", "function": "opening", "labels": ["fig:hhs-opening"], "sha256": "eab9d6a635f3c3eba2cc071f9f102e6e6a7714db73ed0fa6afc3f233b9f147ed", "alt": "Left: two curves with peaks at the ends of the intervals [0, 1] and [3, 4]. Right: on logarithmic scales two curves that become straight lines. The lower one falls twice as fast."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hhs-opening", "source": "figs/N13/n13-hhs-opening.py", "function": "opening", "labels": ["fig:hhs-opening"], "sha256": "5759e9a37b01492879403520e7f8aec9a8ba01b89f269804255823fd97234cdb", "alt": "Left: two curves. The dashed one goes to minus infinity at 0 and to plus infinity at 1; the solid one does the same and also goes to plus infinity at 3 and to minus infinity at 4. Right: on logarithmic scales two curves that become straight lines. The lower one falls twice as fast."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

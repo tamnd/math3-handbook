@@ -19,15 +19,12 @@ Number the rows $0, 1, \dots, m - 1$ and the columns $1, \dots, n$. Cut the boar
 
 The tiling of column $j + 1$ depends only on the state $s$ of the cut before it. The rows in $s$ are covered from the left. Each other square of the column is covered by an upright domino with the square below it, or by a flat domino that crosses into the next column. Make a graph on the states with an edge $s \to t$ for each way to fill one column from the state $s$ so that the flat dominoes leaving it are in the rows of $t$. Then the tilings of the board are the walks of length $n$ from the state 0 to the state 0.
 
-::: proposition prop:tfm-domino-2n (Tilings of a 2 by n strip)
+::: proposition prop:tfm-domino-2n (Tilings of a 2 by n strip) {lean="none: this library has only the powers of the transfer matrix, not the number of the tilings"}
 The number of domino tilings of a $2 \times n$ strip is the Fibonacci number $F_{n+1}$.
 :::
 
 ::: proof
 From the state 0 a column is one upright domino, back to the state 0, or two flat dominoes, to the state 3. From the state 3 the column is full, and the next state is 0. The states 1 and 2 cannot be reached from 0. So the transfer matrix on the states 0 and 3 is the Fibonacci matrix of @sec:tfm-walks, and the entry $(0, 0)$ of its $n$-th power is $F_{n+1}$, by the inverse we found there.
-:::
-
-::: lean prop:tfm-domino-2n
 :::
 
 This is the count $d_n$ of @exr:rec-domino-strip, now found as walks.

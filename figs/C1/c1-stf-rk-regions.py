@@ -31,12 +31,12 @@ for g in G:
     pts = [p for ln in contours(XS, YS, g) for p in ln]
     TOPS.append(max(pts, key=lambda p: p[1]))
 
-ALT = ("The complex plane from -4 to 1.5 across and -4 to 4 up, with five closed curves around the left half. "
-       "Each of the first four lies inside the next. The Euler curve is the circle of radius 1 about -1. The Heun "
-       "curve is an oval through -2 that reaches 1.75 up. The RK3 curve reaches -2.51 on the real axis and crosses "
-       "the imaginary axis at 1.73. The RK4 curve reaches -2.79 and crosses the imaginary axis at 2.83. The shaded "
-       "Dormand-Prince region contains the first three but not all of the RK4 region; it reaches -3.31 and 3.09 "
-       "up, and it has two small shaded islands in the right half plane near 0.95 plus or minus 3.6i.")
+ALT = ("The complex plane from -4 to 1.5 across and -4 to 4 up, with five closed curves around the left half. Each "
+       "of the first three lies inside the next. The Euler curve is the circle of radius 1 about -1. The Heun curve "
+       "is an oval through -2 that reaches 1.75 up. The RK3 curve reaches -2.51 on the real axis and crosses the "
+       "imaginary axis at 1.73. The RK4 curve reaches -2.79 and crosses the imaginary axis at 2.83. The shaded "
+       "Dormand-Prince region contains the first three but not all of the RK4 region; it reaches -3.31 and 3.09 up, "
+       "and it has two small shaded islands in the right half plane near 0.95 plus or minus 3.6i.")
 
 
 @figure("c1-stf-rk-regions", size=(WIDE, 3.0), aspect="equal", alt=ALT)

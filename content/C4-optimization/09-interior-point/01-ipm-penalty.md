@@ -10,6 +10,9 @@ $$ P_\rho(x) = f(x) + \frac{\rho}{2} \lVert h(x) \rVert^2 . $$ {#eq:ipm-penalty}
 The **quadratic penalty method** minimizes $P_\rho$ for an increasing sequence of values of $\rho$, each time from the last minimizer. An inequality $g_i(x) \le 0$ adds the term $\frac{\rho}{2} \max(0, g_i(x))^2$.
 :::
 
+::: lean def:ipm-quadratic-penalty
+:::
+
 ::: algorithm alg:ipm-penalty (Quadratic penalty method) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and $h$ with their derivatives, a start $x_0$, a first penalty $\rho_0 > 0$, a factor $\kappa > 1$ and a count $N$ of rounds.
 1. set $x = x_0$ and $\rho = \rho_0$
@@ -75,6 +78,9 @@ $$ f(x) + \rho \Big( \sum_{j=1}^p \lvert h_j(x) \rvert + \sum_{i=1}^m \max(0, g_
 It is an **exact penalty function**: by @prop:ipm-exact-penalty, a finite $\rho$ makes a solution of the problem a minimizer of it.
 :::
 
+::: lean def:ipm-exact-penalty
+:::
+
 ::: proposition prop:ipm-exact-penalty (A finite penalty is exact)
 Let $f$ be convex, let $h(x) = Ax - b$, and let $x^*$ minimize the Lagrange function $f + \langle \nu^*, h \rangle$ with $h(x^*) = 0$. If $\rho \ge \lVert \nu^* \rVert_\infty$, then $x^*$ minimizes $f + \rho \lVert h \rVert_1$. If $\rho > \lVert \nu^* \rVert_\infty$, then every minimizer of $f + \rho \lVert h \rVert_1$ is feasible, and so it solves the problem.
 :::
@@ -83,6 +89,9 @@ Let $f$ be convex, let $h(x) = Ax - b$, and let $x^*$ minimize the Lagrange func
 For every $x$, $f(x) + \langle \nu^*, h(x) \rangle \ge f(x^*)$, and $\lvert \langle \nu^*, h(x) \rangle \rvert \le \lVert \nu^* \rVert_\infty \lVert h(x) \rVert_1$. So
 $$ f(x) + \rho \lVert h(x) \rVert_1 \ge f(x^*) + (\rho - \lVert \nu^* \rVert_\infty) \lVert h(x) \rVert_1 \ge f(x^*) . $$
 If $\rho > \lVert \nu^* \rVert_\infty$ and $h(x) \ne 0$, the middle term is larger than $f(x^*)$, so $x$ is not a minimizer.
+:::
+
+::: lean prop:ipm-exact-penalty
 :::
 
 In the example $\nu^* = -1$. For $\rho < 1$ the minimizer of $x^2 + y^2 + \rho \lvert x + y - 1 \rvert$ is $(\frac\rho2, \frac\rho2)$, and for $\rho \ge 1$ it is the solution $(\frac12, \frac12)$. The price is a kink at the solution, where Newton's method does not apply. The next section keeps the smooth penalty and adds the multiplier term of the proof.

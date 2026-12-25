@@ -1,7 +1,7 @@
 ---
 title: "Các hình vuông và các chữ cái giao hoán"
 source: content/G17-geometric-group-theory/11-cube-complexes/01-spcc-opening.md
-source_hash: "a7284060"
+source_hash: "bdb3ca45"
 translator: agent
 reviewed_by: ""
 ---

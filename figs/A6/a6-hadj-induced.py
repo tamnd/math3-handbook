@@ -43,9 +43,10 @@ def act(g, i):                                       # g g_i = g_j h
 assert act(S13, 0) == (1, E) and act(S13, 1) == (0, E) and act(S13, 2) == (2, S12)
 assert mul(S13, S23) == mul(S23, S12)
 
-ALT = ("Three rounded boxes in a row, labelled H tensor V, (1 3) H tensor V and (2 3) H tensor V, the copies of V "
-       "over the three cosets. A two-headed arrow in the accent colour labelled (1 3) joins the first two boxes. "
-       "A loop over the third box is labelled (1 3) acts as (1 2) in H. Below: (1 3)(2 3) equals (2 3)(1 2).")
+ALT = ("Three rounded boxes in a row, labelled e tensor V, (1 3) tensor V and (2 3) tensor V, the copies of V over "
+       "the three cosets H, (1 3) H and (2 3) H. A two-headed arrow in the accent colour labelled (1 3) joins the "
+       "first two boxes. A loop over the third box is labelled (1 3) acts as (1 2) in H. Below: (1 3)(2 3) equals (2 "
+       "3)(1 2).")
 
 
 @figure("a6-hadj-induced", size=(FULL, 1.7), alt=ALT)

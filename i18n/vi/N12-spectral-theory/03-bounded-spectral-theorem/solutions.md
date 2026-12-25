@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N12-spectral-theory/03-bounded-spectral-theorem/solutions.md
-source_hash: "923a1a3d"
+source_hash: "f1b4bca9"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,8 +75,8 @@ Một hàm Borel bị chặn $f$ là một giới hạn đều của các hàm �
 :::
 
 ::: solution exr:spbd-support
-Phần 1. Cho $\lambda$ nằm ngoài giá, nên $E(I) = 0$ với một khoảng $I = (\lambda - \varepsilon, \lambda + \varepsilon)$. Cho $h(t) = (\lambda - t)^{-1}$ bên ngoài $I$ và $h = 0$ trên $I$, nên $|h| \le \frac1\varepsilon$. Theo @prop:spbd-pvm-integral, $(\int h \, dE)(\lambda - A) = \int h(t) (\lambda - t) \, dE = E(\mathbb{R} \setminus I) = I$, và phía bên kia cũng vậy. Vậy $\lambda \notin \sigma(A)$. Ngược lại, cho $\lambda$ nằm trong giá và $I_n = (\lambda - \frac1n, \lambda + \frac1n)$. Khi đó $E(I_n) \ne 0$; chọn một vectơ đơn vị $x_n$ trong ảnh của nó. Khi đó $\mu^E_{x_n}(\mathbb{R} \setminus I_n) = \lVert E(\mathbb{R} \setminus I_n) E(I_n) x_n \rVert^2 = 0$, và theo @eq:spbd-pvm-norm
-$$ \lVert (A - \lambda) x_n \rVert^2 = \int_{I_n} |t - \lambda|^2 \, d\mu^E_{x_n} \le \frac{1}{n^2} . $$
+Phần 1. Cho $\lambda$ nằm ngoài giá, nên $E(J) = 0$ với một khoảng $J = (\lambda - \varepsilon, \lambda + \varepsilon)$. Cho $h(t) = (\lambda - t)^{-1}$ bên ngoài $J$ và $h = 0$ trên $J$, nên $|h| \le \frac1\varepsilon$. Theo @prop:spbd-pvm-integral, $(\int h \, dE)(\lambda - A) = \int h(t) (\lambda - t) \, dE = E(\mathbb{R} \setminus J) = I$, và phía bên kia cũng vậy. Vậy $\lambda \notin \sigma(A)$. Ngược lại, cho $\lambda$ nằm trong giá và $J_n = (\lambda - \frac1n, \lambda + \frac1n)$. Khi đó $E(J_n) \ne 0$; chọn một vectơ đơn vị $x_n$ trong ảnh của nó. Khi đó $\mu^E_{x_n}(\mathbb{R} \setminus J_n) = \lVert E(\mathbb{R} \setminus J_n) E(J_n) x_n \rVert^2 = 0$, và theo @eq:spbd-pvm-norm
+$$ \lVert (A - \lambda) x_n \rVert^2 = \int_{J_n} |t - \lambda|^2 \, d\mu^E_{x_n} \le \frac{1}{n^2} . $$
 Vậy $\lambda$ là một trị riêng xấp xỉ và nằm trong $\sigma(A)$.
 
 Phần 2. $\lVert (A - \lambda) x \rVert^2 = \int |t - \lambda|^2 \, d\mu^E_x$ bằng $0$ đúng khi $\mu^E_x(\mathbb{R} \setminus \{\lambda\}) = 0$, tức là khi $E(\{\lambda\}) x = x$. Vậy $\ker(A - \lambda)$ là ảnh của $E(\{\lambda\})$.

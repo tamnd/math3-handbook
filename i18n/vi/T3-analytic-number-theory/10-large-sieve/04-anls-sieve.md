@@ -1,7 +1,7 @@
 ---
 title: "Sàng"
 source: content/T3-analytic-number-theory/10-large-sieve/04-anls-sieve.md
-source_hash: "fdc79214"
+source_hash: "7f4cb612"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Các số nguyên từ 1 đến 105, xếp thành các hàng 15 số. Ô có m�
 :::
 
 ::: example ex:anls-squares (Một nửa số lớp)
-Giả sử $\mathcal Z$ bỏ trống ít nhất $\frac{p - 1}2$ lớp modulo mỗi số nguyên tố lẻ $p \le \sqrt N$. Các số chính phương có tính chất này. Ở đây $\frac{\nu(p)}{p - \nu(p)} = \frac{p - 1}{p + 1}$ gần 1, nên $L$ lớn vào cỡ $Q$. Cụ thể, gọi $f(q)$ là tích của $\frac{p - 1}{p + 1}$ trên $p \mid q$ nếu $q$ lẻ và không có ước chính phương, và $f(q) = 0$ trong trường hợp còn lại. Khi đó $f = 1 * g$ với một hàm nhân tính $g$. Với $p$ lẻ, hàm này có $g(p) = -\frac2{p + 1}$, $g(p^2) = -\frac{p - 1}{p + 1}$, và sau đó chỉ toàn giá trị 0. Ngoài ra $g(2) = -1$ và $g(2^k) = 0$ với $k \ge 2$. Vậy $\sum \frac{|g(n)|}n$ hội tụ, và @thm:ands-mean-value cho $L \sim cQ$, trong đó $c = \frac12 \prod_{p > 2} \big(1 - \frac1p\big) \big(1 + \frac{p - 1}{p(p + 1)}\big) = 0.307\dots$ Với $Q = \lfloor \sqrt N \rfloor$, định lý cho $Z = O(\sqrt N)$. Các số chính phương cho thấy cỡ $\sqrt N$ là đúng. Với các số chính phương không vượt quá $10^4$, giá trị $Q$ tốt nhất là 113, và cận là 627.6. Số thực sự là 100.
+Giả sử $\mathcal Z$ bỏ trống ít nhất $\frac{p - 1}2$ lớp modulo mỗi số nguyên tố lẻ $p \le \sqrt N$. Các số chính phương có tính chất này. Ở đây $\frac{\nu(p)}{p - \nu(p)} = \frac{p - 1}{p + 1}$ gần 1 khi $p$ lớn, nên $L$ lớn vào cỡ $Q$. Cụ thể, gọi $f(q)$ là tích của $\frac{p - 1}{p + 1}$ trên $p \mid q$ nếu $q$ lẻ và không có ước chính phương, và $f(q) = 0$ trong trường hợp còn lại. Khi đó $f = 1 * g$ với một hàm nhân tính $g$. Với $p$ lẻ, hàm này có $g(p) = -\frac2{p + 1}$, $g(p^2) = -\frac{p - 1}{p + 1}$, và sau đó chỉ toàn giá trị 0. Ngoài ra $g(2) = -1$ và $g(2^k) = 0$ với $k \ge 2$. Vậy $\sum \frac{|g(n)|}n$ hội tụ, và @thm:ands-mean-value cho $L \sim cQ$, trong đó $c = \frac12 \prod_{p > 2} \big(1 - \frac1p\big) \big(1 + \frac{p - 1}{p(p + 1)}\big) = 0.307\dots$ Với $Q = \lfloor \sqrt N \rfloor$, định lý cho $Z = O(\sqrt N)$. Các số chính phương cho thấy cỡ $\sqrt N$ là đúng. Với các số chính phương không vượt quá $10^4$, giá trị $Q$ tốt nhất là 113, và cận là 627.6. Số thực sự là 100.
 :::
 
 ## Số nguyên tố trong một khoảng
@@ -81,7 +81,7 @@ Montgomery và Vaughan bỏ được số hạng sai số: vế trái nhỏ hơn
 
 Bảng sau lấy $q = 1$. Cột thứ hai là giá trị nhỏ nhất của $\frac{y + Q^2}L$ theo $Q$, và nó chặn số các số nguyên tố trong $(x, x + y]$ với mọi $x \ge Q$. Cột cuối là số lớn nhất thực sự gặp với $10^6 \le x \le 1.1 \cdot 10^6$.
 
-| $y$ | Cận của sàng | với $Q$ | $2y/\log y$ | Số lớn nhất ở gần $10^6$ |
+| $y$ | Cận của sàng | với $Q$ | $2y/\log y$ | Số số nguyên tố lớn nhất gặp ở gần $10^6$ |
 | --- | --- | --- | --- | --- |
 | $10^2$ | 41.8 | 6 | 43.4 | 15 |
 | $10^3$ | 295.8 | 15 | 289.5 | 92 |

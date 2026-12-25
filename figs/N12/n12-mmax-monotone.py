@@ -46,7 +46,8 @@ def monotone(a, b):
            over=0.15)
     for i in range(3):
         b.curve(list(zip(A.tolist(), MU[:, i].tolist())), color=COLS[i], width=0.9)
-        b.label((3, MU[-1, i]), f"\\mu_{i + 1}/\\pi^2", pos="right", size="scriptsize", color=COLS[i])
+        b.label((3, MU[-1, i]), f"\\mu_{i + 1}/\\pi^2", pos=("below right", "above right", "above right")[i],
+                size="scriptsize", color=COLS[i])
     b.point((AC, 9 / AC ** 2 + 1), color="series3", r=1.4)
     b.segment((AC, 0), (AC, 9 / AC ** 2 + 1), color="muted", width=0.4, dash="dashed")
     b.label((AC, 0), "\\sqrt{8/3}", pos="above right", size="scriptsize", color="muted")

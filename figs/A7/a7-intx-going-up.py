@@ -21,7 +21,8 @@ assert q[0].denominator != 1 and q not in [(1, 0), (-1, 0), (0, 1), (0, -1)]
 
 ALT = ("Two columns of primes. Left, Z[x]: (0), (x) and (x, 5) from bottom to top, joined by upward lines. Right, "
        "Z[i][x]: (0) and (x), then (x, 2 + i) and (x, 2 - i) side by side at the top. Accent arrows go up the right "
-       "column, numbered 1 and 2, and dashed lines join each prime on the right to the prime on the left below it.")
+       "column, numbered 1 and 2, and dashed lines join each prime of that column to the prime of Z[x] at the same "
+       "height. The prime (x, 2 - i) is a hollow dot, and a dotted line joins it to (x).")
 
 COL = "accent"
 LX, RX = 0.0, 2.6

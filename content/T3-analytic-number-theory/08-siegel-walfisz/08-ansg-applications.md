@@ -4,7 +4,7 @@ title: Two applications
 
 ## A prime plus a squarefree number
 
-Is every number a prime plus a number that no square $d^2 > 1$ divides? Take $n = 20$ and subtract the primes. This gives $18, 17, 15, 13, 9, 7, 3, 1$, and only $18$ and $9$ are divisible by a square. So there are $6$ ways. How many should we expect for a large $n$?
+Is every number a prime plus a number that no square $d^2 > 1$ divides? Take $n = 20$ and subtract the primes. This gives $18, 17, 15, 13, 9, 7, 3, 1$, and only $18$ and $9$ are divisible by such a square. So there are $6$ ways. How many should we expect for a large $n$?
 
 Let $\ell$ be a prime. The number $n - p$ is divisible by $\ell^2$ if $p \equiv n \pmod{\ell^2}$. If $\ell$ does not divide $n$, this is one of the $\ell(\ell - 1)$ classes that contain infinitely many primes. So a part $\frac{1}{\ell(\ell - 1)}$ of the primes is lost. If $\ell$ divides $n$, then $\ell^2 \mid n - p$ is possible only for $p = \ell$, and nothing is lost.
 
@@ -60,7 +60,7 @@ $$ \theta(x; q, a) \ge \frac{x}{\varphi(q)} - K_1 x e^{-\kappa \sqrt{\log x}} \g
 The last bracket tends to $1$ for $q \to \infty$. So there is a $q_0(\varepsilon)$ such that $\theta(x; q, a) > 0$ for all $q \ge q_0(\varepsilon)$, and the class contains a prime $p \le x$. For the finitely many classes with $q < q_0(\varepsilon)$ we use @thm:anpr-dirichlet and take $K(\varepsilon)$ large enough.
 :::
 
-This is far from the truth. For $q = 100$ the largest of the $40$ least primes is $487$, and for $q = 163$ it is $4451$, a little more than $q \log^2 q = 4229.2$. @fig:ansg-least-prime shows this for all $q \le 300$.
+This is far from the truth. For $q = 100$ there are $40$ classes, and the largest of their least primes is $487$. For $q = 163$ it is $4451$, a little more than $q \log^2 q = 4229.2$. @fig:ansg-least-prime shows this for all $q \le 300$.
 
 ::: figure fig:ansg-least-prime {fig=t3-ansg-least-prime width=0.95}
 For each $q$ from $3$ to $300$: the largest of the least primes in the classes prime to $q$ (points), and the function $q \log^2 q$ (dashed). $18$ of the $298$ points lie above the curve.

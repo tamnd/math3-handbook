@@ -1,7 +1,7 @@
 ---
 title: "Các họ quy nạp và các cấu trúc"
 source: content/F7-type-theory/08-inductive-types/06-indt-families.md
-source_hash: "0a65f41d"
+source_hash: "935e06fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Hàm `Vec.head` không có trường hợp cho `nil`, vì `nil` có chỉ số `
 
 Một cấu trúc là một kiểu quy nạp có một hàm tạo và không có đối số đệ quy, mà các đối số là các trường.
 
-::: proposition prop:indt-projection (Các phép chiếu)
+::: proposition prop:indt-projection (Các phép chiếu) {lean="none: thư viện này chỉ có trường hợp hai thành phần, chưa có số thành phần tổng quát"}
 Cho `S` có một hàm tạo $\mathrm{mk} : (a_1 : A_1) \to \cdots \to (a_m : A_m) \to S$ không có đối số đệ quy. Lần lượt với $j = 1, \dots, m$, định nghĩa
 $$ \mathrm{proj}_j = \lambda s.\,S.\mathrm{rec}\,(\lambda a_1 \cdots a_m.\,a_j)\,s : (s : S) \to A_j[a_1 := \mathrm{proj}_1\,s, \dots, a_{j-1} := \mathrm{proj}_{j-1}\,s], $$
 với động cơ $\lambda s.\,A_j[a_i := \mathrm{proj}_i\,s]$. Khi đó định nghĩa có kiểu, $\mathrm{proj}_j\,(\mathrm{mk}\,\vec{a}) \to_\iota a_j$, và $\mathrm{mk}\,(\mathrm{proj}_1\,s) \cdots (\mathrm{proj}_m\,s) = s$ với mọi $s : S$.
@@ -56,9 +56,6 @@ với động cơ $\lambda s.\,A_j[a_i := \mathrm{proj}_i\,s]$. Khi đó định
 
 ::: proof
 Bằng quy nạp theo $j$. Trường hợp $\lambda \vec{a}.\,a_j$ có kiểu $(\vec{a} : \vec{A}) \to A_j$, còn hàm đệ quy nguyên thủy đòi $(\vec{a} : \vec{A}) \to A_j[a_i := \mathrm{proj}_i\,(\mathrm{mk}\,\vec{a})]$. Với $i < j$, bước trước cho $\mathrm{proj}_i\,(\mathrm{mk}\,\vec{a}) \to_\iota a_i$, nên hai kiểu bằng nhau theo định nghĩa và $\mathrm{proj}_j$ có kiểu của nó. Bước ι của nó là $S.\mathrm{rec}\,(\lambda \vec{a}.\,a_j)\,(\mathrm{mk}\,\vec{a}) \to (\lambda \vec{a}.\,a_j)\,\vec{a} \to_\beta a_j$. Với khẳng định cuối, ta dùng hàm đệ quy nguyên thủy vào các mệnh đề với động cơ $\lambda s.\,\mathrm{mk}\,(\mathrm{proj}_1\,s) \cdots (\mathrm{proj}_m\,s) = s$. Tại $s = \mathrm{mk}\,\vec{a}$, vế trái rút gọn về $\mathrm{mk}\,\vec{a}$ bằng các bước ι, nên trường hợp này là một chứng minh của $\mathrm{mk}\,\vec{a} = \mathrm{mk}\,\vec{a}$ bằng tính phản xạ.
-:::
-
-::: lean prop:indt-projection
 :::
 
 Các kiểu cấu trúc của F4 ([[structure-type|kiểu cấu trúc]]) chính là các kiểu này. Lean làm cho các phép chiếu thành nguyên thủy: `#print Point.x` cho thấy `fun self => self.1`, và nhân rút gọn `(Point.mk x y).1` về `x`, như bước ι ở trên. Khẳng định cuối của @prop:indt-projection đúng trong Lean theo định nghĩa, một quy tắc gọi là quy tắc eta cho các cấu trúc:

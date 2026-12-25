@@ -21,9 +21,9 @@ for k, d in enumerate(DEGREES):
     OWNER += [k] * (d * d)
 assert len(OWNER) == ROWS * COLS
 
-ALT = ("Left: five squares side by side with sides 1, 1, 2, 3 and 3, in five colors, labeled with the degrees. "
-       "Right, after an equals sign: a strip of 4 rows of 6 unit cells, colored in reading order by the same five "
-       "colors in blocks of 1, 1, 4, 9 and 9 cells.")
+ALT = ("Left: five squares side by side with sides 1, 1, 2, 3 and 3, in five colors, labeled with the squares 1, 1, "
+       "4, 9 and 9 of the degrees. Right, after an equals sign: a strip of 4 rows of 6 unit cells, colored in "
+       "reading order by the same five colors in blocks of 1, 1, 4, 9 and 9 cells.")
 
 SERIES = ["series1", "series2", "series3", "series4", "series5"]
 

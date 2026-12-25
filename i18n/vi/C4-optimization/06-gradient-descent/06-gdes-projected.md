@@ -1,7 +1,7 @@
 ---
 title: "Gradient chiếu"
 source: content/C4-optimization/06-gradient-descent/06-gdes-projected.md
-source_hash: "9396106d"
+source_hash: "26196f4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Trong suốt mục này, $C \subseteq \mathbb{R}^n$ là đóng, lồi và khác 
 ::: definition def:gdes-projected-gradient (Phương pháp gradient chiếu)
 Cho $f$ khả vi và $t > 0$. **Phương pháp gradient chiếu** bắt đầu tại $x_0 \in C$ và đặt
 $$ x_{k+1} = P_C \big( x_k - t \nabla f(x_k) \big) , \qquad k = 0, 1, 2, \dots $$ {#eq:gdes-projected}
+:::
+
+::: lean def:gdes-projected-gradient
 :::
 
 A. Goldstein đề xuất phương pháp này năm 1964 [@goldstein1964], và E. Levitin cùng B. Polyak nghiên cứu nó năm 1966 [@levitin1966]. Khi $C = \mathbb{R}^n$ nó là phương pháp hạ gradient. Theo @prop:kkt-fixed-point, các điểm bất động của nó là các điểm thỏa điều kiện @eq:kkt-variational, nên với $f$ lồi chúng là các điểm cực tiểu của $f$ trên $C$.
@@ -45,6 +48,9 @@ Tại một điểm cực tiểu trên biên của $C$, gradient không nhất t
 ::: definition def:gdes-gradient-mapping (Ánh xạ gradient)
 Cho $f$ khả vi và $t > 0$. **Ánh xạ gradient** của $f$ trên $C$ là
 $$ G_t(x) = \frac{1}{t} \Big( x - P_C \big( x - t \nabla f(x) \big) \Big) , \qquad x \in C . $$ {#eq:gdes-gradient-mapping}
+:::
+
+::: lean def:gdes-gradient-mapping
 :::
 
 Khi đó @eq:gdes-projected là $x_{k+1} = x_k - t \, G_t(x_k)$, và $G_t = \nabla f$ khi $C = \mathbb{R}^n$. Với $f$ lồi, $G_t(x) = 0$ khi và chỉ khi $x$ cực tiểu hóa $f$ trên $C$, và $\lVert G_t(x) \rVert \le \lVert \nabla f(x) \rVert$ theo @prop:cvxs-nonexpansive (@exr:gdes-mapping-zero). Bất đẳng thức tiếp theo thay cho @eq:gdes-basic.

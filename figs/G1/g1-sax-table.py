@@ -44,8 +44,15 @@ ALT = ("A table with fifteen rows and ten columns. The rows are the spaces R, Q,
        "discrete space, the indiscrete space on two points, the Sierpiński space, the cofinite line, the cocountable "
        "line, the line with two origins, the Sorgenfrey line, the Sorgenfrey plane, the Moore plane, [0, omega_1), "
        "[0, omega_1] and the ordered square. The columns are T0, T1, T2, regular, normal, first countable, second "
-       "countable, separable, Lindelöf and compact. Each cell is a filled square when the space has the property "
-       "and an empty square when it does not.")
+       "countable, separable, Lindelöf and compact. Each cell is a filled square when the space has the property and "
+       "an empty square when it does not. The Hilbert cube has all ten properties, and R and Q lack only "
+       "compactness. The uncountable discrete space lacks second countable, separable, Lindelöf and compact. The "
+       "indiscrete space has only the last five properties, and the Sierpiński space has these and T0. The cofinite "
+       "line has only T0, T1, separable, Lindelöf and compact. The cocountable line has only T0, T1 and Lindelöf. "
+       "The line with two origins lacks T2, regular, normal and compact. The Sorgenfrey line lacks second countable "
+       "and compact. The Sorgenfrey plane and the Moore plane lack normal, second countable, Lindelöf and compact. "
+       "The space [0, omega_1) lacks second countable, separable, Lindelöf and compact. The space [0, omega_1] lacks "
+       "first countable, second countable and separable. The ordered square lacks second countable and separable.")
 
 DX, DY, X0 = 0.62, 0.42, 3.2
 

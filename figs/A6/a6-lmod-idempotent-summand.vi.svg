@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.16pt" height="145.49pt" viewBox="0 0 241.16 145.49">
 <!-- figure a6-lmod-idempotent-summand from figs/A6/a6-lmod-idempotent-summand.py, function idempotent_summand; fig:lmod-idempotent-summand -->
-<metadata id="m3-figure">{"name": "a6-lmod-idempotent-summand", "source": "figs/A6/a6-lmod-idempotent-summand.py", "function": "idempotent_summand", "labels": ["fig:lmod-idempotent-summand"], "sha256": "f447e4dee284a53cad6afaf39298da88aa89112d29574870b74d97e9a3f05d43", "alt": "Coordinate axes in the plane. The horizontal axis is drawn as a thick line marked image of e. A second thick line through the origin falls from upper left to lower right and is marked kernel of e. An arrow m goes from the origin to the point (1, 2). Arrows em, to (3, 0) on the first line, and (1 - e)m, to (-2, 2) on the second line, are the sides of a dashed parallelogram whose diagonal is m."}</metadata>
+<metadata id="m3-figure">{"name": "a6-lmod-idempotent-summand", "source": "figs/A6/a6-lmod-idempotent-summand.py", "function": "idempotent_summand", "labels": ["fig:lmod-idempotent-summand"], "sha256": "34bdfd7cb2e262f79337c4aebbf87a8c067daf9521dec5d86246d35937a8153d", "alt": "A thick horizontal line through the origin of the plane is the image of e, marked e M equals R e 1. A second thick line through the origin falls from upper left to lower right and is marked kernel of e. An arrow m goes from the origin to the point (1, 2). Arrows em, to (3, 0) on the first line, and (1 - e)m, to (-2, 2) on the second line, are the sides of a dashed parallelogram whose diagonal is m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

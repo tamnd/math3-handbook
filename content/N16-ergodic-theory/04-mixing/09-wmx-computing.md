@@ -9,7 +9,7 @@ Let $n \ge 1$ and choose a tower $k$ with $h_k \ge n$. Let $x$ be in the level $
 ::: algorithm alg:wmx-correlation (Correlations, exact and by samples)
 Input: a time $n \ge 1$. For the sample also a map $T$ that is exact on a finite set of points, a set $A$, a number $N$ and random numbers.
 
-1. Exact, for Chacon's map: build the words $B_0, B_1, \dots$ up to the first $B_k$ of length $h_k \ge n$.
+1. Exact, for Chacon's map: build the words $B_0, B_1, \dots$ up to the first $B_k$ of length $h_k \ge n$. Set $p = 0$.
 2. For each $i$ with $B_k(i) = 0$ look at the place $i + n$. If it is inside $B_k$ and has the symbol $0$, add $2$ to $p$. If it is outside, add $1$ for each symbol $0$ at the places $i + n - h_k$ and $i + n - h_k - 1$ of $B_k$; a place $-1$ counts as a spacer.
 3. Output the fraction $p / 3^{k+1}$.
 4. Sample, for any system: choose $N$ random points $x$ and output the share $\hat p$ of those with $x \in A$ and $T^n x \in A$, with the standard error $\sqrt{\hat p (1 - \hat p) / N}$.

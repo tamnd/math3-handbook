@@ -6,7 +6,7 @@ Excision says that the homology of a pair $(X, A)$ does not change when we cut a
 
 ## Local homology
 
-::: definition def:exc-local-homology (Local homology)
+::: definition def:exc-local-homology (Local homology) {lean="none: the definition uses relative homology, which Mathlib does not have"}
 Let $X$ be a space and $x \in X$. The **local homology groups** of $X$ at $x$ are the groups $H_n(X, X \setminus \{ x \})$, which we write $H_n(X, X - x)$.
 :::
 
@@ -20,7 +20,7 @@ Local homology in the plane. (a) At a point $x$ of $\mathbb{R}^2$, a small disc 
 
 Let $\mathbb{H}^n = \{ y \in \mathbb{R}^n : y_n \ge 0 \}$ be the closed half-space, with the boundary hyperplane $y_n = 0$.
 
-::: proposition prop:exc-manifold-local (Local homology of a manifold)
+::: proposition prop:exc-manifold-local (Local homology of a manifold) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 Let $X$ be a Hausdorff space, $x \in X$ and $n \ge 1$.
 
 1. If $x$ has an open neighbourhood homeomorphic to $\mathbb{R}^n$, then $H_k(X, X - x)$ is $\mathbb{Z}$ for $k = n$ and $0$ for $k \ne n$.
@@ -36,7 +36,7 @@ the outer groups are $0$, since $\mathbb{R}^n$ is contractible. So $\partial$ is
 
 An $n$-manifold with boundary is a Hausdorff space $M$ in which each point has an open neighbourhood homeomorphic to an open subset of $\mathbb{H}^n$. A point is an interior point if some such homeomorphism sends it to a point with $y_n > 0$, and a boundary point if some such homeomorphism sends it to a point with $y_n = 0$. G4 Section 1.7 uses the next corollary to define the boundary.
 
-::: corollary cor:exc-boundary (The boundary is well defined)
+::: corollary cor:exc-boundary (The boundary is well defined) {lean="none: the proof needs local homology, which Mathlib does not have"}
 Let $M$ be an $n$-manifold with boundary, $n \ge 1$. No point of $M$ is both an interior point and a boundary point. A homeomorphism of manifolds with boundary sends the boundary points onto the boundary points.
 :::
 
@@ -48,7 +48,7 @@ Local homology also sees the vertices of a graph. Let $G$ be a graph and $v$ a v
 
 ## Spheres and discs inside a sphere
 
-::: proposition prop:exc-complements (The complement of a disc or a sphere)
+::: proposition prop:exc-complements (The complement of a disc or a sphere) {lean="none: the proof needs the Mayer-Vietoris sequence, which Mathlib does not have"}
 Let $n \ge 1$.
 
 1. For each embedding $h \colon I^k \to S^n$, the set $S^n \setminus h(I^k)$ has $\tilde{H}_i = 0$ for all $i$.
@@ -66,7 +66,7 @@ For $k = 1$ and $n = 3$, the complement of each knot in $S^3$ has the homology o
 
 ## The Jordan-Brouwer theorem
 
-::: theorem thm:exc-jordan-brouwer (Jordan-Brouwer separation theorem)
+::: theorem thm:exc-jordan-brouwer (Jordan-Brouwer separation theorem) {lean="none: the proof needs the Mayer-Vietoris sequence, which Mathlib does not have"}
 Let $n \ge 1$, and let $h \colon S^{n-1} \to S^n$ be an embedding, with the image $C$. Then $S^n \setminus C$ has exactly two path components. They are open, and $C$ is the boundary of each of them.
 :::
 
@@ -82,7 +82,7 @@ The Jordan-Brouwer theorem for $n = 2$. A closed curve $C$ without self crossing
 
 ## Invariance of domain
 
-::: theorem thm:exc-invariance-domain (Invariance of domain)
+::: theorem thm:exc-invariance-domain (Invariance of domain) {lean="none: Mathlib has no theorem of invariance of domain"}
 Let $U \subseteq \mathbb{R}^n$ be open, and let $f \colon U \to \mathbb{R}^n$ be continuous and injective. Then $f(U)$ is open, and $f$ is a homeomorphism of $U$ onto $f(U)$.
 :::
 

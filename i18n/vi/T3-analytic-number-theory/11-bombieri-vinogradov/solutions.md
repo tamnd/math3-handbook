@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/solutions.md
-source_hash: "a704b49a"
+source_hash: "c2223fe3"
 translator: agent
 reviewed_by: ""
 ---
@@ -187,7 +187,7 @@ Có $664579$ số nguyên tố không vượt quá $10^7$.
 | 1000 | 73059 | 11.0 phần trăm | 35.0 phần trăm |
 | 3162 | 172293 | 25.9 phần trăm | |
 
-Với cùng $Q$, tỉ lệ giảm khoảng 3 lần, và đó là $\sqrt{10}$. Tại $Q = \sqrt x$, tỉ lệ là 35.0 phần trăm với $10^6$ và 25.9 phần trăm với $10^7$. Lệnh `go test -v ./T3/average -run TestLevel -args -level 10000000` trong thư mục `examples` in ra bảng này.
+Với cùng $Q$, tỉ lệ giảm khoảng $\sqrt{10} = 3.16\dots$ lần khi đi từ $10^6$ tới $10^7$. Tại $Q = \sqrt x$, tỉ lệ là 35.0 phần trăm với $10^6$ và 25.9 phần trăm với $10^7$. Lệnh `go test -v ./T3/average -run TestLevel -args -level 10000000` trong thư mục `examples` in ra bảng này.
 :::
 
 ::: solution exr:anbv-lean

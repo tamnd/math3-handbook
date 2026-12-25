@@ -8,7 +8,7 @@ For given points and $N$ we can compute the best constant $\Delta$ in @eq:anls-l
 
 By @lem:anls-duality, $\Delta$ is the largest value of $\sum_n \big|\sum_r b_r e(n\alpha_r)\big|^2$ on the sphere $\sum |b_r|^2 = 1$. The sum over $n$ is a geometric series with the middle frequency $c = M + \frac{N + 1}2$:
 $$ \sum_{n = M + 1}^{M + N} e(n\theta) = e(c\theta) \, \frac{\sin \pi N\theta}{\sin \pi\theta} . $$
-The factor $e(c(\alpha_r - \alpha_s))$ goes away if we write $b_r$ for $b_r e(c\alpha_r)$. So $\Delta$ does not depend on $M$, and it is the largest eigenvalue of the real symmetric matrix
+The factor $e(c(\alpha_r - \alpha_s))$ goes away if we put $b'_r = b_r e(c\alpha_r)$ in place of $b_r$, and $|b'_r| = |b_r|$. So $\Delta$ does not depend on $M$, and it is the largest eigenvalue of the real symmetric matrix
 $$ K = (k_{rs}) , \qquad k_{rr} = N , \quad k_{rs} = \frac{\sin \pi N(\alpha_r - \alpha_s)}{\sin \pi(\alpha_r - \alpha_s)} \quad (r \ne s) . $$ {#eq:anls-kernel}
 Its form is a sum of squares, so no eigenvalue is negative.
 

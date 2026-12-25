@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="214.43pt" height="110.87pt" viewBox="0 0 214.43 110.87">
 <!-- figure a1-null-plane from figs/A1/a1-null-plane.py; fig:null-plane -->
-<metadata id="m3-figure">{"name": "a1-null-plane", "source": "figs/A1/a1-null-plane.py", "function": "", "labels": ["fig:null-plane"], "sha256": "73dff9830f7ad6701e4562042d9b4ec1a89e1be01c07a76907b8e86ea9f0d70a"}</metadata>
+<metadata id="m3-figure">{"name": "a1-null-plane", "source": "figs/A1/a1-null-plane.py", "function": "", "labels": ["fig:null-plane"], "sha256": "73dff9830f7ad6701e4562042d9b4ec1a89e1be01c07a76907b8e86ea9f0d70a", "alt": "A tinted plane through the origin in space, cut by the z axis. Two arrows s1 and s2 lie in the plane, and dashed lines from their tips complete a parallelogram with the point s1 + s2, which also lies in the plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

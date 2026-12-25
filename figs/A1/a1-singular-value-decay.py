@@ -20,9 +20,9 @@ assert RANK == 66 and abs(P[0] - 18710.6) < 0.1 and abs(P[1] - 3045.8) < 0.1
 N = np.linalg.svd(np.random.default_rng(13).uniform(0, 255, (128, 128)), compute_uv=False)
 assert int((N > 1e-10 * N[0]).sum()) == 128
 LO = -5
-ALT = ("Two falling sequences of points on a log scale against k from 1 to 128. The picture's values fall below "
-       "1e-3 of the first by k = 50 and stop at k = 66. The noise values drop once after the first and then stay "
-       "between 1e-1 and 1e-3 of the first up to k = 128.")
+ALT = ("Two falling sequences of points on a log scale against k from 1 to 128. The picture's values fall below 1e-2 "
+       "of the first near k = 30, below 1e-3 near k = 60, and stop at k = 66. The noise values drop once to 1e-1 of "
+       "the first and then fall slowly, to 1e-2 near k = 110 and to about 1e-4 at k = 128.")
 
 
 @figure("a1-singular-value-decay", size=(WIDE, 2.4), aspect="auto", alt=ALT)

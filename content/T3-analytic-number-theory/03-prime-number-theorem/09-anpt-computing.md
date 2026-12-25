@@ -73,7 +73,7 @@ $$ \operatorname{li}(x) = \log \log x - \log \log 2 + \sum_{k = 1}^\infty \frac{
 In contrast to @eq:anpt-li-expansion this series converges for every $x \ge 2$, and all its terms are $\ge 0$, so no digits cancel.
 
 ::: algorithm alg:anpt-li (The logarithmic integral)
-**Input:** a real number $x \ge 2$ and a number $K$ of terms, for example $K = 3 \log x + 50$.
+**Input:** a real number $x \ge 2$ and a number $K$ of terms, for example $K = \lceil 3 \log x \rceil + 50$.
 
 1. set $u = \log x$, $a = \log 2$, $r = 1$, $q = 1$ and $s = \log \frac ua$
 2. for $k = 1, \dots, K$

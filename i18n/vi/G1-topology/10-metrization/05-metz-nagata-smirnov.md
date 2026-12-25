@@ -1,7 +1,7 @@
 ---
 title: Định lý Nagata-Smirnov
 source: content/G1-topology/10-metrization/05-metz-nagata-smirnov.md
-source_hash: "7dd3351e"
+source_hash: "9cd1a715"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Một không gian là *khả mêtric địa phương* khi mỗi điểm có mộ
 ::: lean def:metz-locally-metrizable
 :::
 
-::: theorem thm:metz-smirnov (Định lý mêtric hóa Smirnov)
+::: theorem thm:metz-smirnov (Định lý mêtric hóa Smirnov) {lean="none: thư viện này chỉ có một chiều, rằng không gian mêtric hoá được có các tính chất này, chưa có chiều ngược lại"}
 Một không gian Hausdorff paracompact là khả mêtric đúng khi nó khả mêtric địa phương.
 :::
 
@@ -64,9 +64,6 @@ Một không gian Hausdorff paracompact là khả mêtric đúng khi nó khả m
 Một không gian khả mêtric thì khả mêtric địa phương. Với chiều ngược lại, cho $X$ là Hausdorff paracompact và khả mêtric địa phương. Các tập mở khả mêtric phủ $X$. Cho $\mathcal{C}$ là một phủ mịn hơn mở hữu hạn địa phương; mỗi $C \in \mathcal{C}$ nằm trong một tập mở khả mêtric, nên nó khả mêtric, với một mêtric $d_C$. Với $m \ge 1$ cho $\mathcal{A}_m$ là phủ của $X$ bởi mọi quả cầu $B_C(y, 1/m)$ với $C \in \mathcal{C}$ và $y \in C$. Các quả cầu này mở trong $C$, nên chúng mở trong $X$. Cho $\mathcal{D}_m$ là một phủ mịn hơn mở hữu hạn địa phương của $\mathcal{A}_m$, và $\mathcal{D}$ là hợp của các họ $\mathcal{D}_m$. Khi đó $\mathcal{D}$ là σ-hữu hạn địa phương.
 
 Nó là một cơ sở. Cho $W$ mở và $x \in W$. Chỉ có hữu hạn tập $C_1, \dots, C_k$ của $\mathcal{C}$ chứa $x$. Với mỗi $l$, tập $W \cap C_l$ mở trong $C_l$, nên có $\varepsilon_l > 0$ với $B_{C_l}(x, \varepsilon_l) \subseteq W$. Chọn $m$ với $2/m < \varepsilon_l$ với mọi $l$. Có một $D \in \mathcal{D}_m$ chứa $x$, và $D \subseteq B_C(y, 1/m)$ với một $C$ và một $y$ nào đó. Khi đó $x \in C$, nên $C = C_l$ với một $l$ nào đó, và $D \subseteq B_{C_l}(x, 2/m) \subseteq W$. Theo @thm:metz-paracompact-normal không gian $X$ chuẩn tắc, do đó chính quy, và @thm:metz-nagata-smirnov cho thấy nó khả mêtric.
-:::
-
-::: lean thm:metz-smirnov
 :::
 
 @fig:metz-theorems tập hợp bốn định lý mêtric hóa của chương này.

@@ -12,7 +12,7 @@ The double difference $S(h, k)$. The values of $f$ at the corners $(a + h, b + k
 
 Group the four terms by columns. With $g(x) = f(x, b + k) - f(x, b)$ we get $S(h, k) = g(a + h) - g(a)$, a difference in $x$ of a difference in $y$. Group them by rows. With $q(y) = f(a + h, y) - f(a, y)$ we get $S(h, k) = q(b + k) - q(b)$, a difference in $y$ of a difference in $x$. Divided by $hk$, the first form tends to $f_{xy}$ and the second to $f_{yx}$, if the limits behave. The theorem says when they do.
 
-::: theorem thm:schwarz (Schwarz's theorem)
+::: theorem thm:schwarz (Schwarz's theorem) {lean="none: this library has it only for a function whose derivative is differentiable at the point, which is a stronger condition"}
 Let $U \subseteq \mathbb{R}^2$ be open, let $f \colon U \to \mathbb{R}$, and let $(a, b) \in U$. Suppose that $f_x$, $f_y$, $f_{xy}$ and $f_{yx}$ exist on $U$ and that $f_{xy}$ and $f_{yx}$ are continuous at $(a, b)$. Then
 $$ f_{xy}(a, b) = f_{yx}(a, b) . $$
 :::
@@ -27,9 +27,6 @@ $$ S(h, k) = hk \, f_{xy}(\xi, \eta) . $$
 The second grouping gives in the same way a point $(\xi', \eta')$ of the rectangle with $S(h, k) = hk \, f_{yx}(\xi', \eta')$. So
 $$ f_{xy}(\xi, \eta) = f_{yx}(\xi', \eta') . $$
 Now let $h = k \to 0$. Both points tend to $(a, b)$, since they lie in the rectangle with corners $(a, b)$ and $(a + h, b + k)$. By the continuity of $f_{xy}$ and $f_{yx}$ at $(a, b)$, the left side tends to $f_{xy}(a, b)$ and the right side to $f_{yx}(a, b)$. So the two limits agree.
-:::
-
-::: lean thm:schwarz
 :::
 
 In $n$ variables two of the coordinates play the roles of $x$ and $y$ and the others stay fixed. So the theorem gives $\partial_j \partial_i f(\mathbf{a}) = \partial_i \partial_j f(\mathbf{a})$ whenever both mixed partial derivatives are continuous at $\mathbf{a}$.

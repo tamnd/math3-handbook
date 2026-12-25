@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="155.1pt" viewBox="0 0 373.66 155.1">
 <!-- figure n16-prc-geometric from figs/N16/n16-prc-geometric.py, function geometric; fig:prc-geometric -->
-<metadata id="m3-figure">{"name": "n16-prc-geometric", "source": "figs/N16/n16-prc-geometric.py", "function": "geometric", "labels": ["fig:prc-geometric"], "sha256": "819bca73cc271861d18f059337f075570007bff59ff1a2dd428b4395203baed4", "alt": "Two panels. Left: bars for the return times 1 to 24 to the word 000. The bar at 1 has the height 0.5, the bars at 2 and 3 are 0, and the bars from 4 on go down slowly from 0.06. The density of the exponential law starts at 0.125. Right: the two tails cross; the tail of the word is 0.5 after one step and lies above the exponential from about 8 on."}</metadata>
+<metadata id="m3-figure">{"name": "n16-prc-geometric", "source": "figs/N16/n16-prc-geometric.py", "function": "geometric", "labels": ["fig:prc-geometric"], "sha256": "d37a85a94dfe418f97b66cebb31a503e792c6023f31970c6d6e5bab08402b75a", "alt": "Two panels. Left: bars for the return times 1 to 24 to the word 000. The bar at 1 has the height 0.5, the bars at 2 and 3 are 0, and the bars from 4 on go down slowly from 0.06. The density of the exponential law starts at 0.125. Right: the two tails cross; the tail of the word is 0.5 after one step and lies above the exponential from 12 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -17,7 +17,7 @@ Let $S$ be a regular surface and $\mathbf{p} \in S$. A vector $\mathbf{w} \in \m
 
 This is the [[tangent-space-level-set|tangent space]] of N2 (@def:tangent-space-level-set), with smooth curves in place of curves of class $C^1$. The next theorem shows that the name "plane" is right.
 
-::: theorem thm:rsf-tangent-plane (The tangent plane in a chart)
+::: theorem thm:rsf-tangent-plane (The tangent plane in a chart) {lean="none: this library has only the inclusion of the image of the differential in the tangent plane, not the equality"}
 Let $\mathbf{x} \colon U \to S$ be a parametrization with $\mathbf{x}(\mathbf{q}) = \mathbf{p}$. Then $T_{\mathbf{p}}S = d\mathbf{x}_{\mathbf{q}}(\mathbb{R}^2)$, the plane through $\mathbf{0}$ spanned by $\mathbf{x}_u(\mathbf{q})$ and $\mathbf{x}_v(\mathbf{q})$. It does not depend on the chart.
 :::
 
@@ -27,9 +27,6 @@ Let $(a, b) \in \mathbb{R}^2$. The curve $\boldsymbol{\alpha}(t) = \mathbf{x}(\m
 Conversely let $\boldsymbol{\alpha}$ be a curve on $S$ with $\boldsymbol{\alpha}(0) = \mathbf{p}$. Take $W$ and $\mathbf{G}$ of @lem:rsf-smooth-inverse. For small $t$ the point $\boldsymbol{\alpha}(t)$ lies in $W \cap S$, so $\boldsymbol{\beta}(t) = \mathbf{G}(\boldsymbol{\alpha}(t))$ is a smooth curve in $U$ with $\mathbf{x}(\boldsymbol{\beta}(t)) = \boldsymbol{\alpha}(t)$. If $\boldsymbol{\beta}(t) = (u(t), v(t))$, the chain rule gives
 $$ \boldsymbol{\alpha}'(0) = u'(0)\,\mathbf{x}_u(\mathbf{q}) + v'(0)\,\mathbf{x}_v(\mathbf{q}) \in d\mathbf{x}_{\mathbf{q}}(\mathbb{R}^2) . $$ {#eq:rsf-velocity}
 The definition of $T_{\mathbf{p}}S$ does not mention a chart, so the plane is the same for every chart.
-:::
-
-::: lean thm:rsf-tangent-plane
 :::
 
 @fig:rsf-tangent-plane shows a curve on a surface and its velocity in the tangent plane. The curve $\boldsymbol{\beta} = (u(t), v(t))$ of the proof is the curve $\boldsymbol{\alpha}$ in coordinates, and @eq:rsf-velocity says that its velocity has the coordinates $(u'(0), v'(0))$ in the basis $\mathbf{x}_u$, $\mathbf{x}_v$ of $T_{\mathbf{p}}S$. The affine plane $\mathbf{p} + T_{\mathbf{p}}S$ is the plane that touches $S$ at $\mathbf{p}$. It is the [[tangent-plane|tangent plane]] of a graph in N2, and the plane of @def:surf-tangent-plane for a patch.

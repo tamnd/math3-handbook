@@ -29,7 +29,7 @@ SHAPES = outlines(modulus_field(C, Z, 40), 2.0, X0, X1, Y0, Y1)
 ORB = orbit(C, complex(0.2, -0.1), 9)
 assert min(abs(ORB[-1] - z) for z in CYCLE[:3]) < 0.05
 
-ALT = "A rabbit-shaped dark region with a round body, two ears at the upper left and a smaller one at the right."
+ALT = "A rabbit-shaped dark region with a round body, two ears at the upper left and the same two ears turned by 180 degrees at the lower right. An accent path of straight pieces jumps from the body to the two ears and back and comes closer to three marked points; two hollow dots mark alpha and beta."
 
 
 @figure("n10-jul-rabbit", size=(FULL, 2.6), aspect="equal", alt=ALT)

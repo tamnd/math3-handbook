@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/04-lagrange-duality/exercises.md
-source_hash: "c16beb2e"
+source_hash: "c8c8c733"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ theorem weak_duality (f g : ℝ → ℝ) (lam x : ℝ) (hlam : 0 ≤ lam) (hx : 
     ⨅ y, (f y + lam * g y) ≤ f x := by
   sorry
 ```
+:::
+
+::: lean exr:ldual-lean-weak
 :::
 
 ::: exercise exr:ldual-saddle-proof {level=3}

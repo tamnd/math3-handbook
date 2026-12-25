@@ -1,0 +1,11 @@
+key: waterhouse1979
+type: book
+authors: [William C. Waterhouse]
+title: Introduction to Affine Group Schemes
+publisher: Springer
+series: Graduate Texts in Mathematics 66
+year: 1979
+isbn: 978-1-4612-6219-0
+doi: 10.1007/978-1-4612-6217-6
+open: false
+note: Treats affine group schemes as representable functors and as commutative Hopf algebras, with their representations as comodules.

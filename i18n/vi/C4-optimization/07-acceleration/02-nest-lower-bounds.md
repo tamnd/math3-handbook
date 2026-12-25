@@ -1,7 +1,7 @@
 ---
 title: "Các cận dưới cho phương pháp bậc nhất"
 source: content/C4-optimization/07-acceleration/02-nest-lower-bounds.md
-source_hash: "66f4d059"
+source_hash: "20529cc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một [[first-order-method|phương pháp bậc nhất]] chỉ biết về $f$ q
 Cho $f : \mathbb{R}^n \to \mathbb{R}$ khả vi. Một phương pháp xuất phát tại $x_0$ là một phương pháp bậc nhất nếu nó tính gradient tại các điểm $y_0 = x_0, y_1, y_2, \dots$, và nếu với mỗi $k \ge 1$ điểm truy vấn $y_k$ và điểm lặp $x_k$ nằm trong
 $$ x_0 + \operatorname{span} \{ \nabla f(y_0), \dots, \nabla f(y_{k-1}) \} . $$ {#eq:nest-krylov}
 Các hệ số của tổ hợp có thể phụ thuộc theo bất kỳ cách nào vào mọi thứ mà phương pháp đã thấy.
+:::
+
+::: lean def:nest-first-order-model
 :::
 
 Phương pháp hạ gradient với các bước bất kỳ thỏa định nghĩa, với $y_k = x_k$, và quả cầu nặng của @def:nest-heavy-ball cùng phương pháp Nesterov cũng vậy. Một phương pháp có tiền điều kiện không thỏa định nghĩa, nhưng Nemirovski và Yudin chứng minh các cận cùng bậc cho mọi phương pháp tất định chỉ dùng giá trị và gradient [@nemirovski1983].

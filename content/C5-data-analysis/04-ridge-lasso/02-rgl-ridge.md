@@ -68,7 +68,7 @@ The shrinking costs a bias, and it buys a smaller variance. By @thm:ols-ridge-ms
 
 Two other readings of the estimator help. The first replaces the penalty by a ball, and the second by a [[prior-distribution|prior distribution]].
 
-::: proposition prop:rgl-ridge-prior (Two readings of ridge regression)
+::: proposition prop:rgl-ridge-prior (Two readings of ridge regression) {lean="none: this library has only the reading with a ball, not the one with a normal prior"}
 Let $\lambda > 0$.
 
 1. Let $t = \lVert \hat\beta_\lambda \rVert$. Then $\hat\beta_\lambda$ minimizes $\lVert y - Xb \rVert^2$ over the ball $\lVert b \rVert \le t$.
@@ -83,9 +83,6 @@ and the right side is the penalized objective at $\hat\beta_\lambda$. This contr
 2. The posterior density is proportional to the likelihood times the prior. Its logarithm is, up to a constant,
 $$ -\frac{1}{2\sigma^2} \lVert y - Xb \rVert^2 - \frac{1}{2\tau^2} \lVert b \rVert^2 = -\frac{1}{2\sigma^2} \Big( \lVert y - Xb \rVert^2 + \lambda \lVert b \rVert^2 \Big) . $$
 Expand the bracket: it is $b^{\mathsf T} (X^{\mathsf T} X + \lambda I) b - 2 b^{\mathsf T} X^{\mathsf T} y + \lVert y \rVert^2$. Complete the square with $M = X^{\mathsf T} X + \lambda I$. The bracket is $(b - \hat\beta_\lambda)^{\mathsf T} M (b - \hat\beta_\lambda)$ plus a term without $b$. So the posterior is $N(\hat\beta_\lambda, \sigma^2 M^{-1})$. A normal density has its mean at its maximum.
-:::
-
-::: lean prop:rgl-ridge-prior
 :::
 
 A large prior variance $\tau^2$ means a weak belief that the coefficients are small, and it gives a small $\lambda$. @exr:rgl-prior-lasso finds the prior that gives the lasso.

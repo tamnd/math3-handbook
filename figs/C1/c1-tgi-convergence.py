@@ -34,7 +34,7 @@ for n in NS:
 ALT = ("A plot of the largest error against N from 0 to 64 on a scale of powers of ten from 10^-16 to 1. The accent "
        "dots for 1/(2 - cos x) fall along a straight line, following the dashed line (2 - sqrt 3)^{N/2}, to the "
        "rounding level near 10^-15 at N = 52 and stay there. The black dots for |sin x| fall slowly, like 1/N, from "
-       "0.1 to about 0.01.")
+       "about 0.25 to about 0.02.")
 
 
 @figure("c1-tgi-convergence", size=(FULL, 2.2), aspect="auto", alt=ALT)

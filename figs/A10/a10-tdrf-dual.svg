@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.95pt" height="132.5pt" viewBox="0 0 289.95 132.5">
 <!-- figure a10-tdrf-dual from figs/A10/a10-tdrf-dual.py, function dual_complex; fig:tdrf-dual -->
-<metadata id="m3-figure">{"name": "a10-tdrf-dual", "source": "figs/A10/a10-tdrf-dual.py", "function": "dual_complex", "labels": ["fig:tdrf-dual"], "sha256": "28c065a78a20b96c97c5d054360c324f839cc16320f6fc00f48aaec5000fec91", "alt": "Three columns for the degrees -1, 0 and 1, with a dashed vertical mirror line at 0. In the upper row the complex P has the terms Z in the degrees -1 and 0 and the map n. In the lower row the dual complex has the terms Z in the degrees 0 and 1 and the map -n. Thin gray lines join each term to its mirror image. The term Z in degree 0 above and the term Z in degree 1 below have a frame and the label Z/n."}</metadata>
+<metadata id="m3-figure">{"name": "a10-tdrf-dual", "source": "figs/A10/a10-tdrf-dual.py", "function": "dual_complex", "labels": ["fig:tdrf-dual"], "sha256": "26d087ff370d5fbafd025cb1aff0399594db04a39674f8e64ac07ad2b017af46", "alt": "Three columns for the degrees -1, 0 and 1, with a dashed vertical mirror line at 0. In the upper row the complex P has the terms Z in the degrees -1 and 0 and the map n. In the lower row the dual complex has the terms Z in the degrees 0 and 1 and the map -n. A thin gray line joins the term in degree -1 above to its mirror image in degree 1 below. The term Z in degree 0 above and the term Z in degree 1 below have a frame and the label Z/n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

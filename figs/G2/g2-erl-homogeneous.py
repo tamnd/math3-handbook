@@ -43,9 +43,11 @@ def draw(c, P, e, outline):
     c.path([P(x) for x in (slerp(E3, y, 30) if e == 1 else (E3, y))], color="muted", width=0.7)
     c.point(P(E3), "o", pos="above left")
     c.point(P(y), "y", pos="below right")
-    # The tip of the arrow and the boundary circle run near g y, so its label gets a halo.
     c.point(P(gy))
-    c.label(P(gy), "g y", pos="above right", halo=True)
+    if e == 0:
+        c.label(P(gy), "g y", pos="above")
+    else:   # the boundary circle runs near g y, so the label gets a halo
+        c.label(P(gy), "g y", pos="above right", halo=True)
 
 
 @figure("g2-erl-homogeneous", size=(FULL, 1.9), panels=3, alt=ALT)

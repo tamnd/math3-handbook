@@ -32,10 +32,11 @@ def y(v):
     return max(math.log10(v), -16) if v > 0 else -16
 
 
-ALT = ("Three panels of the error against the number of points N, from 0 to 65, on scales of powers of ten. "
-       "Black dots are Gauss and accent hollow dots Clenshaw-Curtis. (a) For e^x both fall steeply to 10^-16, Gauss "
-       "by N = 7 and Clenshaw-Curtis by N = 13. (b) For 1/(1 + 16 x^2) the two sets of dots fall together along a "
-       "straight line to about 10^-13. (c) For |x|^3 the two sets fall together, slowly, to about 10^-7.")
+ALT = ("Three panels of the error against the number of points N, from 0 to 65, on scales of powers of ten. Black "
+       "dots are Gauss and accent hollow dots Clenshaw-Curtis. (a) For e^x both fall steeply to 10^-16, Gauss by N = "
+       "7 and Clenshaw-Curtis by N = 13. (b) For 1/(1 + 16 x^2) the two sets of dots fall together along a straight "
+       "line until about N = 45; then Gauss goes on to about 10^-14, and Clenshaw-Curtis bends away to about 10^-12. "
+       "(c) For |x|^3 the two sets fall together, slowly, to about 10^-7.")
 
 
 @figure("c1-qdr-gauss-vs-cc", size=(FULL, 2.1), panels=3, share=False, aspect="auto", alt=ALT)

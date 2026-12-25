@@ -40,7 +40,7 @@ The switch removes the $k$ edges of $M$ on $P$ and adds the $k + 1$ other edges 
 
 The converse is the main fact of this section: if no augmenting path exists, then the matching is already maximum. Berge proved it in 1957 for all graphs [@berge1957].
 
-::: theorem thm:berge (Berge's theorem)
+::: theorem thm:berge (Berge's theorem) {lean="none: this library has only one direction, that a maximum matching has no augmenting path, not the converse"}
 A matching $M$ in a graph $G$ is a maximum matching if and only if $G$ has no augmenting path for $M$.
 :::
 
@@ -50,9 +50,6 @@ If $G$ has an augmenting path for $M$, then @prop:match-switch gives a larger ma
 Conversely, suppose that $M$ is not maximum, and let $M'$ be a matching with $\lvert M' \rvert > \lvert M \rvert$. Let $H$ be the graph on the vertices of $G$ with the edge set $M \mathbin{\triangle} M'$. A vertex is an end of at most one edge of $M$ and at most one edge of $M'$, so each vertex has degree at most 2 in $H$. A connected graph with all degrees at most 2 is a path or a cycle: a walk from a vertex of the smallest degree can continue until it returns or stops. Along each component of $H$ the edges are in turn from $M$ and from $M'$, since two edges of one matching have no common end. So each cycle of $H$ has even length and as many edges of $M$ as of $M'$.
 
 The set $M \mathbin{\triangle} M'$ has more edges of $M'$ than of $M$, so some component of $H$ also has more edges of $M'$. This component is a path $P$ that starts and ends with an edge of $M'$. Let $v$ be an end of $P$. If $v$ were covered by an edge $e$ of $M$, then $e$ would not be in $M'$, since the edge of $M'$ at $v$ is on $P$ and is not in $M$. So $e$ would be an edge of $H$ at $v$, and $v$ would have degree 2 in $H$. This is false for an end of a path. So both ends of $P$ are free for $M$, and $P$ is an augmenting path for $M$.
-:::
-
-::: lean thm:berge
 :::
 
 The theorem gives a method: start with any matching, find an augmenting path, switch, and repeat. Each switch adds one edge, so at most $n/2$ switches occur in a graph with $n$ vertices. The hard part is the search for an augmenting path.

@@ -98,9 +98,9 @@ for m in range(16, N, 8):
     near = [k for k in range(4, m + 1, 4) if abs(rows(k) - m) <= 8]
     assert any(0 < CELLS.get((m, k), 0) < 20 for k in near), m
 
-ALT = ("A grid of cells with m to the right and k upward. A dark region at the bottom right means that all vectors are "
-       "found, and an empty region at the top left that none is. A band of gray cells two to four cells high lies "
-       "between them. A curve rises through the band from the lower left to the upper right.")
+ALT = ("A grid of cells with m to the right and k upward. A dark region at the bottom right means that all vectors "
+       "are found, and an empty region at the top left that none is. A band of gray cells, at most six cells high, "
+       "lies between them. A curve rises through the band from the lower left to the upper right.")
 
 
 @figure("c6-cpsr-transition", size=(FULL * 0.7, 2.3), aspect="auto", alt=ALT)

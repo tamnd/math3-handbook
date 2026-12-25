@@ -1,0 +1,12 @@
+key: courtadekumar2014
+type: article
+authors: [Thomas A. Courtade, Gowtham R. Kumar]
+title: Which Boolean functions maximize mutual information on noisy inputs?
+journal: IEEE Transactions on Information Theory
+volume: 60
+number: 8
+year: 2014
+pages: 4515-4525
+doi: 10.1109/TIT.2014.2326877
+open: false
+note: States the conjecture that one coordinate keeps the most information among all Boolean functions of fair bits seen with noise.

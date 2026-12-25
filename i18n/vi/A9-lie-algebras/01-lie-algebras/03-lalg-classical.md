@@ -1,7 +1,7 @@
 ---
 title: "Các đại số cổ điển"
 source: content/A9-lie-algebras/01-lie-algebras/03-lalg-classical.md
-source_hash: "fc0183fe"
+source_hash: "6a4667aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Giả sử $\beta$ có ma trận $S$ trong một cơ sở của $V$ (@def:form-m
 $$ J_n = \begin{bmatrix} 0 & I_n \\ -I_n & 0 \end{bmatrix} $$
 của dạng thay phiên chính tắc trong A2 (@thm:form-symplectic-basis), ta viết $\mathfrak{sp}_{2n}$ cho các ma trận $2n \times 2n$ với $x^{\mathsf T} J_n + J_n x = 0$.
 
-::: proposition prop:lalg-classical-dimensions (Số chiều của các đại số cổ điển)
+::: proposition prop:lalg-classical-dimensions (Số chiều của các đại số cổ điển) {lean="none: thư viện này chỉ có số chiều của đại số tất cả các ma trận, chưa có của các đại số cổ điển khác"}
 Trên mọi trường, $\dim \mathfrak{gl}_n = n^2$ và $\dim \mathfrak{sl}_n = n^2 - 1$, và $\mathfrak{sp}(V, \beta)$ có số chiều $m(2m + 1)$ khi $\dim V = 2m$. Nếu đặc số của $k$ khác $2$, thì $\mathfrak{so}(V, \beta)$ có số chiều $n(n - 1)/2$ khi $\dim V = n$.
 :::
 
@@ -45,9 +45,6 @@ Trên mọi trường, $\dim \mathfrak{gl}_n = n^2$ và $\dim \mathfrak{sl}_n = 
 Các đơn vị ma trận cho $\dim \mathfrak{gl}_n = n^2$. Vết ánh xạ $\mathfrak{gl}_n$ lên $k$, nên hạt nhân $\mathfrak{sl}_n$ của nó có số chiều $n^2 - 1$.
 
 Theo nhận xét trước phát biểu, $\mathfrak{sp}(V, \beta)$ có số chiều $2m(2m + 1)/2 = m(2m + 1)$ của các ma trận đối xứng $2m \times 2m$. Ngoài đặc số $2$, một ma trận phản đối xứng có đường chéo bằng không, nên $\mathfrak{so}(V, \beta)$ có số chiều $n(n - 1)/2$.
-:::
-
-::: lean prop:lalg-classical-dimensions
 :::
 
 Với $x$ có các hàng $(a, b)$ và $(c, d)$, $J_1 x$ có các hàng $(c, d)$ và $(-a, -b)$, và nó đối xứng khi và chỉ khi $d = -a$. Vậy $\mathfrak{sp}_2 = \mathfrak{sl}_2$.
@@ -83,7 +80,7 @@ Theo @prop:lalg-jacobi-basis, một phép thử là đủ: $[x, [y, z]] + [y, [z
 Trên $\mathbb{R}$, các ma trận $L_1$, $L_2$, $L_3$ của @eq:lalg-l-matrices tạo thành một cơ sở của $\mathfrak{so}_3$. Với $\mathbf{v} = (v_1, v_2, v_3)$ đặt
 $$ \hat{\mathbf{v}} = v_1 L_1 + v_2 L_2 + v_3 L_3 = \begin{bmatrix} 0 & -v_3 & v_2 \\ v_3 & 0 & -v_1 \\ -v_2 & v_1 & 0 \end{bmatrix} . $$ {#eq:lalg-hat}
 
-::: proposition prop:lalg-so3-cross ($\mathfrak{so}_3$ là tích có hướng)
+::: proposition prop:lalg-so3-cross ($\mathfrak{so}_3$ là tích có hướng) {lean="none: thư viện này chỉ có việc ánh xạ giữ dấu ngoặc, chưa có việc nó là song ánh lên các ma trận phản đối xứng"}
 Ánh xạ $\mathbf{v} \mapsto \hat{\mathbf{v}}$ là một song ánh tuyến tính $\mathbb{R}^3 \to \mathfrak{so}_3$. Với mọi $\mathbf{v}, \mathbf{w} \in \mathbb{R}^3$,
 $$ \hat{\mathbf{v}} \mathbf{w} = \mathbf{v} \times \mathbf{w} \qquad \text{và} \qquad \widehat{\mathbf{v} \times \mathbf{w}} = [\hat{\mathbf{v}}, \hat{\mathbf{w}}] . $$
 Vậy $\mathbb{R}^3$ với tích có hướng đẳng cấu với đại số Lie thực $\mathfrak{so}_3$.
@@ -93,9 +90,6 @@ Vậy $\mathbb{R}^3$ với tích có hướng đẳng cấu với đại số Li
 Ánh xạ này tuyến tính, và nó là một song ánh vì $L_1$, $L_2$, $L_3$ tạo thành một cơ sở. Các phần tử của $\hat{\mathbf{v}} \mathbf{w}$ là $v_2 w_3 - v_3 w_2$, $v_3 w_1 - v_1 w_3$ và $v_1 w_2 - v_2 w_1$, chính là các phần tử của $\mathbf{v} \times \mathbf{w}$ trong @def:cross-product.
 
 Cả hai vế của quy tắc cuối đều song tuyến tính và thay phiên, nên chỉ cần kiểm tra nó trên các cặp $(\mathbf{e}_1, \mathbf{e}_2)$, $(\mathbf{e}_2, \mathbf{e}_3)$, $(\mathbf{e}_3, \mathbf{e}_1)$. Vì $\hat{\mathbf{e}}_i = L_i$, Mục 1.1 và @eq:lalg-cross-basis cho $\widehat{\mathbf{e}_1 \times \mathbf{e}_2} = L_3 = [L_1, L_2]$, và hai cặp còn lại cũng vậy.
-:::
-
-::: lean prop:lalg-so3-cross
 :::
 
 @exr:lalg-so3-cross cho một chứng minh thứ hai. Điều này giải thích hình mở đầu: móc của hai phép quay nhỏ là phép quay nhỏ quanh tích có hướng của hai trục.

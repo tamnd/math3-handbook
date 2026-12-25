@@ -1,7 +1,7 @@
 ---
 title: "Định lý KKT"
 source: content/C4-optimization/03-optimality-kkt/04-kkt-theorem.md
-source_hash: "4cfef9b5"
+source_hash: "cc818bd8"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bây giờ tập chấp nhận được được cho bởi các hàm, như trong
 ::: definition def:kkt-active (Ràng buộc tích cực)
 Cho $x \in S$. Ràng buộc $g_i(x) \le 0$ là một **ràng buộc tích cực** tại $x$ nếu $g_i(x) = 0$, và **tập tích cực** là $\mathcal{A}(x) = \{ i : g_i(x) = 0 \}$. *Nón tuyến tính hóa* tại $x$ là
 $$ \mathcal{F}(x) = \{ d : \langle \nabla g_i(x), d \rangle \le 0 \text{ với } i \in \mathcal{A}(x) , \ \langle \nabla h_j(x), d \rangle = 0 \text{ với mọi } j \} . $$
+:::
+
+::: lean def:kkt-active
 :::
 
 Một ràng buộc không tích cực có $g_i(x) < 0$, và theo tính liên tục nó vẫn đúng gần $x$, nên nó không ảnh hưởng đến hình dạng địa phương của $S$. Nón tuyến tính hóa thay mỗi ràng buộc tích cực bằng nửa không gian tiếp xúc của nó. Đây là một nón đa diện, và khác với $T_S(x)$, nó được tính chỉ từ các gradient. Tại góc $(2, 1)$ của bài toán mở đầu, cả hai ràng buộc đều tích cực, và $\mathcal{F}(2, 1) = \{ d : 4d_1 + 2d_2 \le 0 , \ d_2 \le 0 \}$, là nón của @fig:kkt-tangent-cone.
@@ -41,9 +44,15 @@ Một **điều kiện chính quy của ràng buộc** là một điều kiện 
 **Điều kiện chính quy độc lập tuyến tính**, hay **LICQ**, đúng tại $x \in S$ nếu các gradient $\nabla g_i(x)$ với $i \in \mathcal{A}(x)$ và $\nabla h_j(x)$ với $j = 1, \dots, p$ độc lập tuyến tính.
 :::
 
+::: lean def:kkt-licq
+:::
+
 ::: definition def:kkt-mfcq (MFCQ)
 **Điều kiện chính quy Mangasarian-Fromovitz**, hay **MFCQ**, đúng tại $x \in S$ nếu các gradient $\nabla h_j(x)$ độc lập tuyến tính và có một $d$ với
 $$ \langle \nabla g_i(x), d \rangle < 0 \text{ với } i \in \mathcal{A}(x) , \qquad \langle \nabla h_j(x), d \rangle = 0 \text{ với mọi } j . $$
+:::
+
+::: lean def:kkt-mfcq
 :::
 
 Hướng $d$ của MFCQ hướng thực sự vào bên trong mỗi bất đẳng thức tích cực và dọc theo các phương trình. Khi chỉ có bất đẳng thức, theo định lý Gordan (@cor:cvxs-gordan), MFCQ đòi hỏi các gradient tích cực không có tổ hợp $\sum \lambda_i \nabla g_i(x) = 0$ nào với $\lambda \ge 0$ và $\lambda \ne 0$. Tại điểm lùi, $(0, -1) + (0, 1) = 0$, nên cả hai điều kiện đều không thỏa. Tại góc $(2, 1)$ của bài toán mở đầu, các gradient $(4, 2)$ và $(0, 1)$ độc lập, nên LICQ đúng.
@@ -67,6 +76,9 @@ $$ \nabla f(x^*) = - \textstyle\sum_{i \in \mathcal{A}(x^*)} \lambda_i \nabla g_
 
 ::: definition def:kkt-point (Điểm KKT)
 Các điều kiện @eq:kkt-conditions là các [[karush-kuhn-tucker-conditions|điều kiện KKT]], và một điểm $x^*$ mà có $(\lambda, \nu)$ nào đó thỏa mãn chúng là một **điểm KKT**. Các số $\lambda_i$ và $\nu_j$ là các nhân tử của nó. Điều kiện cuối, $\lambda_i g_i(x^*) = 0$, là **điều kiện bù**: với mỗi $i$, hoặc ràng buộc là tích cực, hoặc nhân tử của nó bằng không.
+:::
+
+::: lean def:kkt-point
 :::
 
 Với hàm Lagrange

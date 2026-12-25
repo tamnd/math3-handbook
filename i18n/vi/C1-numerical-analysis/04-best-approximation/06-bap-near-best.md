@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ gần tốt nhất trong thực tế
 source: content/C1-numerical-analysis/04-best-approximation/06-bap-near-best.md
-source_hash: "f7b7b099"
+source_hash: "bd1c7a05"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,16 +14,13 @@ Sai số tốt nhất $E_n(f)$ (các chấm) và sai số lớn nhất của đa
 
 ## Cận gần tốt nhất
 
-::: proposition prop:bap-near-best (Phép nội suy Chebyshev là gần tốt nhất)
+::: proposition prop:bap-near-best (Phép nội suy Chebyshev là gần tốt nhất) {lean="none: thư viện này chỉ có cận trên theo hằng số Lebesgue, chưa có cận trên theo logarit"}
 Cho $p_n$ nội suy $f \in C[-1, 1]$ tại các điểm Chebyshev $\cos(j\pi/n)$, $j = 0, \dots, n$. Khi đó
 $$ \lVert f - p_n \rVert_\infty \le \Bigl( 2 + \frac{2}{\pi} \log(n + 1) \Bigr) E_n(f) . $$ {#eq:bap-near-best}
 :::
 
 ::: proof
 Theo bất đẳng thức Lebesgue (@thm:itp-lebesgue), áp dụng với xấp xỉ minimax $p^*$, ta có $\lVert f - p_n \rVert_\infty \le (1 + \Lambda_n) E_n(f)$. Với các điểm Chebyshev, $\Lambda_n \le \frac{2}{\pi} \log(n + 1) + 1$, cận được dẫn trong @sec:itp-runge từ [@trefethen2019, Chapter 15].
-:::
-
-::: lean prop:bap-near-best
 :::
 
 Thừa số này bằng $4.9$ với $n = 100$, $6.4$ với $n = 1000$ và nhỏ hơn $10$ với $n \le 10^{5}$. Vậy phép nội suy Chebyshev mất chưa đến một chữ số thập phân so với đa thức tốt nhất cùng bậc, với mọi hàm liên tục $f$. Trong thực tế, sự mất mát còn nhỏ hơn nữa. Ví dụ Go của gói in ra $E_n(e^{x})$, sai số của đa thức nội suy và tỉ số của chúng:

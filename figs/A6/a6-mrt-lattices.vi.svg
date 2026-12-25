@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.27pt" height="145.72pt" viewBox="0 0 377.27 145.72">
 <!-- figure a6-mrt-lattices from figs/A6/a6-mrt-lattices.py, function lattices; fig:mrt-lattices -->
-<metadata id="m3-figure">{"name": "a6-mrt-lattices", "source": "figs/A6/a6-mrt-lattices.py", "function": "lattices", "labels": ["fig:mrt-lattices"], "sha256": "07d95d0502c99cd5961ac1ef12a2bb63451d5b468b7a618c77c18127af119c0e", "alt": "Left: two short vertical chains, each of two dots: 0 and F 2 squared over M 2 of F 2, and 0 and F 2 over F 2, joined by dashed matching lines. Right: two diamonds of five dots. The left diamond has 0 at the bottom, three left ideals L squared in the middle and M 2 of F 2 at the top. The right diamond has 0, the three lines spanned by (1,0), (0,1) and (1,1), and F 2 squared. Dashed lines match the dots."}</metadata>
+<metadata id="m3-figure">{"name": "a6-mrt-lattices", "source": "figs/A6/a6-mrt-lattices.py", "function": "lattices", "labels": ["fig:mrt-lattices"], "sha256": "b2d86818708c61c9d1b3c76b1ea71cd74862a24249c5134e3daa8ec63ce08d09", "alt": "Left: two short vertical chains, each of two dots: 0 and F 2 squared over M 2 of F 2, and 0 and F 2 over F 2, joined by dashed matching lines. Right: two diamonds of five dots. The left diamond has 0 at the bottom, three left ideals L squared in the middle and M 2 of F 2 at the top. The right diamond has 0, the three lines spanned by (1,0), (0,1) and (1,1), and F 2 squared. Dashed lines join the two top dots and the two bottom dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

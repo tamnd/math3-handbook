@@ -38,7 +38,7 @@ In a body without sources all temperatures lie between $0$ and $100$ degrees. Ho
 
 ## Analyticity
 
-::: proposition prop:plp-analytic (Harmonic functions are analytic)
+::: proposition prop:plp-analytic (Harmonic functions are analytic) {lean="none: this library has only the case of the plane, not that of `ℝⁿ`"}
 Let $u$ be harmonic on $U$ and let $\bar B(x_0, r) \subseteq U$. Then for $|h| < \frac{r}{2 e n^{3/2}}$ the Taylor series of $u$ at $x_0$ converges absolutely, and
 $$ u(x_0 + h) = \sum_\alpha \frac{D^\alpha u(x_0)}{\alpha!} \, h^\alpha . $$ {#eq:plp-taylor}
 :::
@@ -51,14 +51,11 @@ $$ q = \frac{e n^{3/2} |h|}{s} = \frac{2 e n^{3/2} |h|}{r} < 1 . $$
 With $y = x_0$ this shows that the series converges absolutely. By Taylor's formula (part 1 of @thm:taylor-higher-order-rn) the difference between $u(x_0 + h)$ and the terms with $|\alpha| < k$ is a sum of the same form, with some $y$ on the segment. It is at most $M q^k$, which tends to $0$.
 :::
 
-::: lean prop:plp-analytic
-:::
-
 So a harmonic function on a connected set $U$ that is $0$ on a small ball is $0$ on all of $U$. To see this, let $E$ be the set of points of $U$ at which all $D^\alpha u$ are $0$. It is closed in $U$. By @eq:plp-taylor it is open. It is not empty, so $E = U$.
 
 ## Liouville's theorem
 
-::: corollary cor:plp-liouville (Liouville's theorem)
+::: corollary cor:plp-liouville (Liouville's theorem) {lean="none: this library has only the case of the plane, not that of `ℝⁿ`"}
 Let $u$ be harmonic on all of $\mathbb{R}^n$.
 
 1. If $u$ is bounded, then $u$ is constant.
@@ -67,9 +64,6 @@ Let $u$ be harmonic on all of $\mathbb{R}^n$.
 
 ::: proof
 Let $|u| \le M$. By @prop:plp-gradient, $|\nabla u(x)| \le \frac{nM}{r}$ for each $r > 0$. Let $r \to \infty$. Then $\nabla u = 0$, and $u$ is constant by @prop:zero-derivative-constant-rn. Part 2 uses the derivatives of order $k + 1$ in the same way, and @exr:plp-polynomial asks for it.
-:::
-
-::: lean cor:plp-liouville
 :::
 
 The polynomial $x_1^2 - x_2^2$ shows that part 2 is sharp for $k = 2$. A bound on one side is enough for part 1 (@exr:plp-positive).

@@ -1,0 +1,7 @@
+# The labels of figs/D14/d14-spcx-savitch.py in Vietnamese.
+'at most 8 edges': 'không quá 8 cạnh'
+'at most 4 edges': 'không quá 4 cạnh'
+'at most 2 edges': 'không quá 2 cạnh'
+'at most 1 edge': 'không quá 1 cạnh'
+alt:
+  d14-spcx-savitch: "Một cây có bốn hàng hộp. Trên cùng là hộp từ 1 tới 8. Dưới hộp này là các hộp từ 1 tới 4 và từ 4 tới 8, rồi các hộp từ 1 tới 2, từ 2 tới 4, từ 4 tới 6 và từ 6 tới 8, và dưới cùng là tám cặp: từ 1 tới 1, từ 1 tới 2, cho đến từ 7 tới 8. Các hộp từ 1 tới 8, từ 4 tới 8, từ 4 tới 6 và từ 5 tới 6 có màu đậm và nằm trên một đường đi từ trên cùng xuống dưới cùng. Bên trái ghi các độ dài: không quá 8, 4, 2 và 1 cạnh."

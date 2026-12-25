@@ -31,14 +31,14 @@ The minima exist, and there are linearly independent $v_1, \dots, v_n \in \Lambd
 :::
 
 ::: proof
-Each $tK$ is bounded, so it contains finitely many points of $\Lambda$. Choose $v_1, v_2, \dots$ in turn: $v_i$ is a vector of $\Lambda$ outside the span $V_{i-1}$ of $v_1, \dots, v_{i-1}$ with the smallest possible norm $|v_i|_K$. Such a vector exists for $i \leq n$, because $\Lambda$ spans $\mathbb{R}^n$. Since $v_{i+1}$ is also outside $V_{i-1}$, we have $|v_i|_K \leq |v_{i+1}|_K$. So the body $tK$ with $t = |v_i|_K$ contains $i$ independent vectors. For $t < |v_i|_K$ all vectors of $\Lambda$ in $tK$ are in $V_{i-1}$ by the choice of $v_i$, so no $i$ of them are independent. This proves $\lambda_i = |v_i|_K$ and the last claim.
+Each $tK$ is bounded, so it contains finitely many points of $\Lambda$. Choose $v_1, v_2, \dots$ in turn: $v_i$ is a vector of $\Lambda$ outside the span $U_{i-1}$ of $v_1, \dots, v_{i-1}$ with the smallest possible norm $|v_i|_K$. Such a vector exists for $i \leq n$, because $\Lambda$ spans $\mathbb{R}^n$. Since $v_{i+1}$ is also outside $U_{i-1}$, we have $|v_i|_K \leq |v_{i+1}|_K$. So the body $tK$ with $t = |v_i|_K$ contains $i$ independent vectors. For $t < |v_i|_K$ all vectors of $\Lambda$ in $tK$ are in $U_{i-1}$ by the choice of $v_i$, so no $i$ of them are independent. This proves $\lambda_i = |v_i|_K$ and the last claim.
 :::
 
 ::: example ex:dgeo-minima-plane (Two minima in the plane)
 Let $\Lambda = \mathbb{Z}(2, -1) + \mathbb{Z}(3, 1)$, with covolume $5$, and let $K$ be the ellipse $\frac{x^2}4 + y^2 \leq 1$. So $|(x, y)|_K^2 = \frac{x^2}4 + y^2$. The smallest values on nonzero points of $\Lambda$ are $2$ at $\pm(2, -1)$ and $3.25$ at $\pm(3, 1)$. So $\lambda_1 = \sqrt2 = 1.41\ldots$ and $\lambda_2 = \sqrt{3.25} = 1.80\ldots$.
 :::
 
-@fig:dgeo-minima shows the two ellipses. Here the two vectors are a basis of $\Lambda$, and this is true for each lattice and each ellipse in the plane (@exr:dgeo-plane-basis). It fails in higher dimensions.
+@fig:dgeo-minima shows the two ellipses. Here the two vectors are a basis of $\Lambda$, and this is true for each lattice and each ellipse in the plane (@exr:dgeo-plane-basis). It fails in dimension $4$ and higher (@exr:dgeo-four).
 
 ::: figure fig:dgeo-minima {fig=t8-dgeo-minima width=0.8}
 The lattice and the ellipse $K$ of @ex:dgeo-minima-plane. The ellipse $\lambda_1K$ meets a pair of lattice points, and $\lambda_2K$ meets a second pair in a new direction.

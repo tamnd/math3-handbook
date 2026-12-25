@@ -2,7 +2,7 @@
 title: "Conditional expectation and ergodic decomposition"
 ---
 
-A system that is not ergodic has a part that no orbit leaves. If this part is not ergodic, we can cut again. Does this process end, and does it end with ergodic systems? The map $(x, y) \mapsto (x, y + x)$ of the torus shows the difficulty. It keeps each circle of @fig:edc-opening, and it is ergodic on almost every one. But there are uncountably many circles, and each has the measure $0$.
+A system that is not ergodic has a part of measure strictly between $0$ and $1$ that no orbit leaves. If this part is not ergodic, we can cut again. Does this process end, and does it end with ergodic systems? The map $(x, y) \mapsto (x, y + x)$ of the torus shows the difficulty. It keeps each circle of @fig:edc-opening, and it is ergodic on almost every one. But there are uncountably many circles, and each has the measure $0$.
 
 In this chapter we build a measure on each part from conditional expectations. Each system on a standard space is a mean of ergodic systems, in one way only. Over each factor a system is a family of measures on the fibers. This leads to joinings over a factor, and to a linear algebra with functions of the factor as scalars. Chapter 11 proves Furstenberg's theorem with these tools.
 

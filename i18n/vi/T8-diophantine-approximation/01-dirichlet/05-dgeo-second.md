@@ -1,7 +1,7 @@
 ---
 title: "Định lý Minkowski thứ hai"
 source: content/T8-diophantine-approximation/01-dirichlet/05-dgeo-second.md
-source_hash: "875861d1"
+source_hash: "26f3500b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,9 +22,9 @@ Cho $v_1, \dots, v_n$ là các vectơ của @prop:dgeo-minima-attained.
 
 *Phần 1.* Vật $K$ chứa các điểm $\pm v_i/\lambda_i$, nên nó chứa mọi $\sum_i t_iv_i/\lambda_i$ với $\sum|t_i| \leq 1$. Tập $\sum|t_i| \leq 1$ có thể tích $\frac{2^n}{n!}$ (T2, @lem:geon-volume với $r_2 = 0$ và $t = 1$). Vậy $\operatorname{vol} K \geq \frac{2^n}{n!} \cdot \frac{D}{\lambda_1 \cdots \lambda_n}$ với $D = |\det(v_1, \dots, v_n)|$. Số $D$ là đối thể tích của một dàn con của $\Lambda$, nên $D \geq \operatorname{covol}(\Lambda)$ (T2, @prop:geon-index).
 
-*Phần 2.* Một ánh xạ tuyến tính nhân $\operatorname{vol} K$ và $\operatorname{covol}(\Lambda)$ với cùng một thừa số (N2, @thm:linear-change-volume), và nó không làm thay đổi các cực tiểu (@prop:dgeo-minima-rules). Vậy ta có thể giả sử $K$ là hình cầu đơn vị. Cho $V_i$ là không gian sinh bởi $v_1, \dots, v_i$, và cho $u_1, \dots, u_n$ là cơ sở trực chuẩn mà quá trình Gram-Schmidt tạo ra từ $v_1, \dots, v_n$ (A1, @thm:gram-schmidt). Khi đó $u_1, \dots, u_i$ là một cơ sở của $V_i$. Cho $S$ là ánh xạ tuyến tính sao cho $Su_i = u_i/\lambda_i$ với mọi $i$, nên $\det S = (\lambda_1 \cdots \lambda_n)^{-1}$.
+*Phần 2.* Một ánh xạ tuyến tính khả nghịch nhân $\operatorname{vol} K$ và $\operatorname{covol}(\Lambda)$ với cùng một thừa số (N2, @thm:linear-change-volume), và nó không làm thay đổi các cực tiểu (@prop:dgeo-minima-rules). Vậy ta có thể giả sử $K$ là hình cầu đơn vị. Cho $U_i$ là không gian sinh bởi $v_1, \dots, v_i$, và cho $u_1, \dots, u_n$ là cơ sở trực chuẩn mà quá trình Gram-Schmidt tạo ra từ $v_1, \dots, v_n$ (A1, @thm:gram-schmidt). Khi đó $u_1, \dots, u_i$ là một cơ sở của $U_i$. Cho $S$ là ánh xạ tuyến tính sao cho $Su_i = u_i/\lambda_i$ với mọi $i$, nên $\det S = (\lambda_1 \cdots \lambda_n)^{-1}$.
 
-Ta khẳng định rằng $|Sx|_2 \geq 1$ với mọi $x \in \Lambda$ có $x \neq 0$. Cho $i$ là chỉ số nhỏ nhất với $x \in V_i$, và viết $x = t_1u_1 + \dots + t_iu_i$. Vì $x \notin V_{i-1}$, ta có $|x|_2 \geq \lambda_i$ theo @prop:dgeo-minima-attained. Vì $\lambda_j \leq \lambda_i$ với $j \leq i$, ta có
+Ta khẳng định rằng $|Sx|_2 \geq 1$ với mọi $x \in \Lambda$ có $x \neq 0$. Cho $i$ là chỉ số nhỏ nhất với $x \in U_i$, và viết $x = t_1u_1 + \dots + t_iu_i$. Vì $x \notin U_{i-1}$, ta có $|x|_2 \geq \lambda_i$ theo @prop:dgeo-minima-attained. Vì $\lambda_j \leq \lambda_i$ với $j \leq i$, ta có
 $$ |Sx|_2^2 = \sum_{j=1}^{i} \frac{t_j^2}{\lambda_j^2} \geq \frac{1}{\lambda_i^2}\sum_{j=1}^{i} t_j^2 = \frac{|x|_2^2}{\lambda_i^2} \geq 1 . $$
 Vậy hình cầu đơn vị mở không chứa điểm nào của $S\Lambda$ ngoài $0$. Theo [[minkowski-convex-body-theorem]] (T2, @thm:geon-minkowski), thể tích $V_n$ của nó không quá $2^n\operatorname{covol}(S\Lambda) = 2^n\operatorname{covol}(\Lambda)/(\lambda_1 \cdots \lambda_n)$. Đây là phần 2.
 :::
@@ -72,5 +72,5 @@ Các thể tích không cho cận trên nào của $\lambda_n$. Với dàn $\mat
 ::: check chk:dgeo-second
 1. Kiểm tra cả hai cận với đĩa đơn vị và dàn $\mathbb{Z}(s, 0) + \mathbb{Z}(0, \frac1s)$, trong đó $s \geq 1$.
 2. Cho $\operatorname{covol}(\Lambda) = 1$, $\operatorname{vol} K = 2^n$ và $\lambda_1 \geq \delta$. Dùng $C_n$ để tìm một cận trên của $\lambda_n$.
-3. Trong chứng minh của phần 2, vì sao ta lấy $i$ nhỏ nhất với $x \in V_i$, mà không lấy $i = n$ với mọi $x$?
+3. Trong chứng minh của phần 2, vì sao ta lấy $i$ nhỏ nhất với $x \in U_i$, mà không lấy $i = n$ với mọi $x$?
 :::

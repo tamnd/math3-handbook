@@ -6,7 +6,7 @@ At each moment there are two opposite points on the earth with the same temperat
 
 A map $g \colon S^n \to S^m$ is odd if $g(-x) = -g(x)$ for all $x$, so if it commutes with the antipodal maps.
 
-::: theorem thm:cup-borsuk-ulam (The Borsuk-Ulam theorem)
+::: theorem thm:cup-borsuk-ulam (The Borsuk-Ulam theorem) {lean="none: Mathlib has no Borsuk-Ulam theorem"}
 Let $n \ge 1$.
 
 1. There is no odd map $S^n \to S^{n-1}$.
@@ -24,7 +24,7 @@ A map $f \colon S^2 \to \mathbb{R}^2$ and a pair of antipodal points $x$ and $-x
 For $k \ge 1$ let $\pi \colon S^k \to \mathbb{R}P^k$ be the quotient map, a covering of degree $2$. Let $\alpha_k$ generate $H^1(\mathbb{R}P^k; \mathbb{Z}/2) \cong \mathbb{Z}/2$. By @prop:coh-h1-hom it is a nonzero homomorphism $\pi_1(\mathbb{R}P^k) \to \mathbb{Z}/2$. By @prop:covr-injective and @prop:covr-sheets, the loops whose lifts to $S^k$ are closed form a subgroup of index $2$. The function that is $0$ on this subgroup and $1$ off it is a nonzero homomorphism, and it is the only one. So
 $$ \alpha_k (\ell) = \begin{cases} 0 & \text{if the lift of } \ell \text{ to } S^k \text{ is a closed loop,} \\ 1 & \text{if it runs from a point to its antipode.} \end{cases} $$ {#eq:cup-alpha-loop}
 
-::: lemma lem:cup-odd-map (Odd maps preserve the class of degree one)
+::: lemma lem:cup-odd-map (Odd maps preserve the class of degree one) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $g \colon S^n \to S^m$ be odd, with $n, m \ge 1$. Then $g$ induces a map $\bar{g} \colon \mathbb{R}P^n \to \mathbb{R}P^m$ with $\bar{g} \pi = \pi g$, and $\bar{g}^* \alpha_m = \alpha_n$.
 :::
 
@@ -48,7 +48,7 @@ For $n = 1$ part 2 follows from the intermediate value theorem applied to $f(x) 
 
 Let $A \subseteq \mathbb{R}^n$ be a bounded Lebesgue measurable set. An affine hyperplane $L$ cuts $A$ in halves if the two closed half-spaces with the boundary $L$ meet $A$ in sets of the same volume.
 
-::: corollary cor:cup-ham-sandwich (The ham sandwich theorem)
+::: corollary cor:cup-ham-sandwich (The ham sandwich theorem) {lean="none: the proof needs the Borsuk-Ulam theorem, which Mathlib does not have"}
 Let $A_1, \ldots, A_n$ be bounded measurable sets in $\mathbb{R}^n$. Then one affine hyperplane cuts each $A_i$ in halves.
 :::
 

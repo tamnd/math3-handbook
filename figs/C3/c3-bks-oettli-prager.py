@@ -33,9 +33,9 @@ for k, eta, om, om1 in zip(KS, ETA, OM, OM1):
 FLOOR = -18
 
 ALT = ("A plot on scales of powers of ten of three backward errors against the parameter e, from 1 on the left to "
-       "10^-14 on the right. The componentwise backward error of Gaussian elimination (accent dots) rises along "
-       "the dashed line u/e from about 10^-16 to about 10^-4. The normwise backward error (grey circles) stays at "
-       "or below u. The componentwise backward error after one step of refinement (black squares) stays near u "
+       "10^-14 on the right. The componentwise backward error of Gaussian elimination (accent dots) rises below the "
+       "dashed line u/e from about 10^-16 to about 4 times 10^-4. The normwise backward error (grey circles) stays "
+       "at or below u. The componentwise backward error after one step of refinement (black squares) stays near u "
        "down to e = 10^-8 and then rises.")
 
 

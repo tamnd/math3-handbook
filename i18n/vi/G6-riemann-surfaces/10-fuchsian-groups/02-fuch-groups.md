@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Fuchs"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/02-fuch-groups.md
-source_hash: "7b439f25"
+source_hash: "6b855ecb"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \operatorname{Im}(Mz) = \frac{\operatorname{Im} z}{|cz + d|^2} . $$ {#eq:fuch
 
 Theo @thm:conf-types, một ánh xạ Möbius là parabolic, eliptic, hyperbolic hoặc loxodromic, tùy theo vết của nó. Ở đây các ma trận là thực, nên loại cuối cùng không xảy ra.
 
-::: proposition prop:fuch-trace-types (Các loại trong $H$)
+::: proposition prop:fuch-trace-types (Các loại trong $H$) {lean="none: Lean chỉ chứng minh rằng vết phân loại các ma trận thành các loại eliptic, parabolic và hyperbolic của Mathlib; thiếu các điểm bất động, phép quay và các dạng chuẩn"}
 Cho $T \neq 1$ trong $\operatorname{PSL}(2, \mathbb{R})$ có vết $\pm \tau$.
 1. Nếu $|\tau| < 2$ thì $T$ là eliptic. Nó có đúng một điểm bất động $p$ trong $H$, và trong một tọa độ đĩa $w$ với $w(p) = 0$, nó là một phép quay $w \mapsto e^{i \theta} w$.
 2. Nếu $|\tau| = 2$ thì $T$ là parabolic. Nó có đúng một điểm bất động ở vô cực và không có điểm bất động nào trong $H$, và nó liên hợp trong $\operatorname{PSL}(2, \mathbb{R})$ với $z \mapsto z + 1$ hoặc với $z \mapsto z - 1$.
@@ -26,9 +26,6 @@ Cho $T \neq 1$ trong $\operatorname{PSL}(2, \mathbb{R})$ có vết $\pm \tau$.
 Các điểm bất động là các nghiệm của $cz^2 + (d - a) z - b = 0$, và $z = \infty$ là một nghiệm nếu $c = 0$. Biệt thức là $(d - a)^2 + 4bc = \tau^2 - 4$. Vậy có hai điểm bất động liên hợp, một điểm bất động thực hoặc ở vô cực, hoặc hai điểm như vậy.
 
 Trong trường hợp thứ nhất, đặt $w = \frac{z - p}{z - \bar{p}}$. Khi đó $T$ trở thành một tự đẳng cấu của $\mathbb{D}$ cố định $0$, nên nó là một phép quay (@thm:conf-disc-automorphisms). Trong trường hợp thứ hai, một phần tử của $\operatorname{PSL}(2, \mathbb{R})$ đưa điểm bất động về $\infty$. Khi đó $T(z) = \lambda z + b$, và $\lambda = 1$, vì $\infty$ là điểm bất động duy nhất. Một ánh xạ $z \mapsto \mu z$ với $\mu > 0$ làm cho $b = \pm 1$. Trong trường hợp thứ ba, ta đưa các điểm bất động về $0$ và $\infty$, và đổi chỗ chúng bằng $- 1/z$ nếu cần. Khi đó $T(z) = \lambda z$ với $\lambda > 1$, và ma trận của nó có các phần tử $\sqrt{\lambda}$ và $1/\sqrt{\lambda}$.
-:::
-
-::: lean prop:fuch-trace-types
 :::
 
 Chẳng hạn, $z \mapsto 2z$ là hyperbolic, $z \mapsto z + 1$ là parabolic, và $z \mapsto - 1/z$ là eliptic với điểm bất động $i$ và $\theta = \pi$. @fig:fuch-types cho thấy các điểm di chuyển như thế nào.
@@ -48,7 +45,7 @@ Một **nhóm Fuchs** là một nhóm con rời rạc $\Gamma$ của $\operatorn
 
 Qua $C(z) = \frac{z - i}{z + i}$, các từ này cũng áp dụng cho các nhóm tự đẳng cấu của $\mathbb{D}$.
 
-::: theorem thm:fuch-discrete (Nhóm rời rạc tác động gián đoạn thực sự)
+::: theorem thm:fuch-discrete (Nhóm rời rạc tác động gián đoạn thực sự) {lean="none: Lean chỉ chứng minh rằng một nhóm rời rạc tác động gián đoạn thực sự; thiếu chiều ngược lại và các khẳng định về nhóm ổn định và các đĩa"}
 Cho $\Gamma$ là một nhóm con của $\operatorname{PSL}(2, \mathbb{R})$. Khi đó $\Gamma$ rời rạc khi và chỉ khi với mỗi tập compact $K \subset H$ chỉ có hữu hạn $g \in \Gamma$ với $gK \cap K \neq \varnothing$. Trong trường hợp này:
 1. mỗi nhóm con ổn định $\Gamma_p$ với $p \in H$ là một nhóm cyclic hữu hạn;
 2. mỗi $p \in H$ có các đĩa mở $U$ nhỏ tùy ý với $gU = U$ khi $g \in \Gamma_p$ và $gU \cap U = \varnothing$ với các $g \in \Gamma$ còn lại.
@@ -63,9 +60,6 @@ Cho $\Gamma$ thỏa mãn điều kiện trên các tập compact. Nếu $\Gamma$
 
 1. Với $K = \{ p \}$, ta thấy $\Gamma_p$ hữu hạn. Trong một tọa độ đĩa $w$ tại $p$, nó là một nhóm hữu hạn các phép quay $w \mapsto \zeta w$. Nếu nó có $m$ phần tử thì các số $\zeta$ là các căn bậc $m$ của đơn vị.
 2. Cho $K$ là một đĩa hyperbolic đóng quanh $p$. Chỉ có hữu hạn $g \notin \Gamma_p$ thỏa mãn $gK \cap K \neq \varnothing$. Lấy một bán kính $r$ nhỏ hơn bán kính của $K$ với $2r < d(p, gp)$ cho các $g$ này. Đĩa mở $U$ có bán kính này thỏa mãn $gU \cap U = \varnothing$ với mọi $g \notin \Gamma_p$, và $\Gamma_p$ biến nó thành chính nó.
-:::
-
-::: lean thm:fuch-discrete
 :::
 
 Vậy các điểm eliptic không có điểm giới hạn trong $H$, và mỗi quỹ đạo là một tập đóng không có điểm giới hạn trong $H$. Các quỹ đạo không nhất thiết rời rạc ở vô cực. Nếu $\Gamma$ không có phần tử eliptic thì phần 2 nói rằng $\Gamma$ tác động bằng một tác động phủ (@def:covr-action). Ngược lại, cho $\Gamma$ tác động trên $H$ bằng một tác động phủ, và cho $V$ là một lân cận của $i$ có các ảnh rời nhau. Nếu $\Gamma$ không rời rạc thì $g_n i \in V$ với một $g_n \neq 1$ nào đó. Vậy theo @thm:unfm-quotients, mỗi mặt Riemann hyperbolic là một thương $H/\Gamma$ theo một nhóm Fuchs không có phần tử eliptic. Mục 10.6 chứng tỏ rằng mỗi thương như vậy là một mặt Riemann.

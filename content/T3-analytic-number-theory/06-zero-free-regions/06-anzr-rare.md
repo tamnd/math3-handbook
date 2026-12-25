@@ -28,7 +28,7 @@ Take $\chi_{-67}$ and $\chi_{-163}$. Their product is $\chi_D$ with $D = 67 \cdo
 A zero of $L(s, \chi_{-67})$ at $0.999$ would add $-\frac{1}{0.011} = -91$ to the last row. Zeros of both functions at $0.999$ would add $-182$, and the other positive terms are far too small to make up for this.
 :::
 
-A zero near $1$ pushes all others away (@fig:anzr-repulsion). This effect is called *repulsion*, and Section 8.3 builds on it.
+A real zero near $1$ pushes the real zeros of the other real primitive characters away (@fig:anzr-repulsion). This effect is called *repulsion*, and Section 8.3 builds on it.
 
 ::: figure fig:anzr-repulsion {fig=t3-anzr-repulsion width=0.6}
 Two real zeros and Landau's bound. The axes show $1 - \beta_1$ and $1 - \beta_2$ in units of $\frac{c}{\log(q_1 q_2)}$. The shaded square is forbidden: one of the two zeros can be near $1$, but not both.
@@ -43,10 +43,10 @@ If there is one, then $\chi$ is real, the zero is simple, and no other real zero
 :::
 
 ::: proof
-Let $1 < q \le Q$. Since $2q \le 2Q < Q^2$, we have $\frac{c}{2 \log Q} < \frac{c}{\log 2q}$. So a zero as in @eq:anzr-page is in the region of @thm:anzr-characters for the modulus $q$. Hence $\chi$ is real, and the zero is simple and the only one of $L(s, \chi)$. For $q = 1$ the function is $\zeta(s)$, which has no real zero in the region. Suppose that two different characters modulo $q_1$ and $q_2$ had such zeros. By @thm:anzr-landau one of them is at most $1 - \frac{c}{\log(q_1 q_2)} \le 1 - \frac{c}{2 \log Q}$, because $q_1 q_2 \le Q^2$. This is a contradiction.
+Let $1 < q \le Q$. Since $2q \le 2Q < Q^2$, we have $\frac{c}{2 \log Q} < \frac{c}{\log 2q}$. So a zero as in @eq:anzr-page is in the region of @thm:anzr-characters for the modulus $q$. Hence $\chi$ is real, and the zero is simple and the only one of $L(s, \chi)$ in this region. For $q = 1$ the function is $\zeta(s)$, which has no real zero in the region. Suppose that two different characters modulo $q_1$ and $q_2$ had such zeros. By @thm:anzr-landau one of them is at most $1 - \frac{c}{\log(q_1 q_2)} \le 1 - \frac{c}{2 \log Q}$, because $q_1 q_2 \le Q^2$. This is a contradiction.
 :::
 
-So a theorem about all moduli up to $Q$ has at most one bad primitive character. The bad moduli are then the multiples of its modulus $q_1$. With a small enough constant, each exceptional modulus is greater than a given power of the one before (@exr:anzr-powers). To see that $q_1$ is large, one needs a bound for a single zero.
+So a theorem about all moduli up to $Q$ has at most one bad primitive character. The bad moduli are then the multiples of its modulus $q_1$. With a small enough constant, each modulus of an exceptional primitive character is greater than a given power of the one before (@exr:anzr-powers). To see that $q_1$ is large, one needs a bound for a single zero.
 
 ::: check chk:anzr-rare
 1. Can two different moduli $q_1$ and $q_2$ both be exceptional because of the same primitive character?

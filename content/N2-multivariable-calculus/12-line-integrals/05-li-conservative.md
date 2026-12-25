@@ -32,7 +32,7 @@ If $s^* < 1$, this gives points of $S$ larger than $s^*$, which is not possible.
 
 A field $\mathbf{F}$ on $U$ has path-independent line integrals if $\int_{\boldsymbol{\gamma}_1} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}_2} \mathbf{F} \cdot d\mathbf{r}$ for each two piecewise smooth curves $\boldsymbol{\gamma}_1$ and $\boldsymbol{\gamma}_2$ in $U$ with the same start and the same end.
 
-::: theorem thm:conservative-iff-path-independent (Conservative fields and path independence)
+::: theorem thm:conservative-iff-path-independent (Conservative fields and path independence) {lean="none: this library has only that statement 1 gives the statements 2 and 3, for curves of class C^1, not the converse"}
 Let $U \subseteq \mathbb{R}^n$ be open and path-connected, and let $\mathbf{F} \colon U \to \mathbb{R}^n$ be continuous. The following three statements are equivalent.
 
 1. $\mathbf{F}$ is conservative.
@@ -56,9 +56,6 @@ $$ f(\mathbf{x} + h \mathbf{e}_i) - f(\mathbf{x}) = \int_{\boldsymbol{\sigma}} \
 Let $\varepsilon > 0$. Since $F_i$ is continuous at $\mathbf{x}$, there is $\delta \in (0, r)$ with $|F_i(\mathbf{y}) - F_i(\mathbf{x})| < \varepsilon$ for $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$. For $0 < |h| < \delta$ we get
 $$ \Big| \frac{f(\mathbf{x} + h\mathbf{e}_i) - f(\mathbf{x})}{h} - F_i(\mathbf{x}) \Big| = \Big| \int_0^1 \big( F_i(\mathbf{x} + t h \mathbf{e}_i) - F_i(\mathbf{x}) \big) \, dt \Big| \le \varepsilon . $$
 So $\partial f / \partial x_i (\mathbf{x}) = F_i(\mathbf{x})$. The partial derivatives of $f$ are continuous, so $f$ is of class $C^1$ (@def:class-c1-rn), and $\nabla f = \mathbf{F}$.
-:::
-
-::: lean thm:conservative-iff-path-independent
 :::
 
 The proof of "2 implies 1" is the proof of the first fundamental theorem (@thm:ftc-first) in several variables. @fig:li-path-independence compares a field that has path-independent line integrals with one that does not.

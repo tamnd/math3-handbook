@@ -12,15 +12,12 @@ A cube has eight corners, and at each corner three squares meet. Their angles ad
 
 For a convex polyhedron, the [[angle-defect|angle defect]] at a vertex $\mathbf{v}$ is $2\pi$ minus the sum of the angles at $\mathbf{v}$ of the faces that contain $\mathbf{v}$. The faces are convex polygons, not only triangles. For a triangle mesh this is @def:gcv-angle-defect. The next theorem, **Descartes's theorem**, is the oldest form of the Gauss-Bonnet theorem.
 
-::: theorem thm:ggb-descartes (Descartes's theorem)
+::: theorem thm:ggb-descartes (Descartes's theorem) {lean="none: this library has only the count for a closed mesh with V - E + F = 2 as a hypothesis, not the theorem for a convex polyhedron"}
 The angle defects of a convex polyhedron add up to $4\pi$.
 :::
 
 ::: proof
 A face with $n_f$ sides is a convex polygon, so its angles add up to $(n_f - 2)\pi$. Add over all faces. With $\sum_f n_f = 2E$, the sum of all face angles is $2\pi E - 2\pi F$. The angle defects add up to $2\pi V$ minus this sum, which is $2\pi(V - E + F) = 4\pi$ by @thm:ggb-euler-polyhedra.
-:::
-
-::: lean thm:ggb-descartes
 :::
 
 The theorem is older than Euler's formula: it is in a manuscript of Descartes from about 1630 [@federico1982]. @exr:ggb-euler-from-descartes runs the proof backward: a direct proof of Descartes's theorem gives a proof of Euler's formula.

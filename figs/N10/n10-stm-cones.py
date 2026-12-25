@@ -51,7 +51,7 @@ ALT = ("Two square panels centred at the origin. Left: a light bow tie around th
 @figure("n10-stm-cones", size=(FULL, 2.4), panels=2, alt=ALT)
 def cones(a, b):
     for c, cap in ((a, r"$C^u$ and its images under $A + E$"), (b, r"$C^s$ and its images under $(A + E)^{-1}$")):
-        c.view(-1.1, 1.1, -1.1, 1.1)
+        c.view(-1.25, 1.25, -1.25, 1.25)
         c.axes(-1.1, 1.1, -1.1, 1.1, xticks=[], yticks=[], zero="", over=0.08)
         c.caption = cap
     for t in tri(np.array([-1.0, 1.0]), np.array([1.0, 1.0])):

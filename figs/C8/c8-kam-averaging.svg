@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.87pt" height="162.03pt" viewBox="0 0 368.87 162.03">
 <!-- figure c8-kam-averaging from figs/C8/c8-kam-averaging.py, function averaging; fig:kam-averaging -->
-<metadata id="m3-figure">{"name": "c8-kam-averaging", "source": "figs/C8/c8-kam-averaging.py", "function": "averaging", "labels": ["fig:kam-averaging"], "sha256": "446124b899bbc090269d1a267b802745c9d52fe8d8c6dd4b5d57c0598d5ad528", "alt": "Two panels. Left: over the time t from 0 to 30 an accent curve with ripples falls and winds around a dashed smooth curve. Right: the difference divided by epsilon, over epsilon t from 0 to 3: a slow wave in ink and a fast light wave, both between -2.3 and 2.3 and both decaying."}</metadata>
+<metadata id="m3-figure">{"name": "c8-kam-averaging", "source": "figs/C8/c8-kam-averaging.py", "function": "averaging", "labels": ["fig:kam-averaging"], "sha256": "d66de0d4b4ce8f36a1e7877bb333fd4f3743eea86b689201a556fc50074898ac", "alt": "Two panels. Left: over the time t from 0 to 30 an accent curve with ripples falls and winds around a dashed smooth curve. Right: the difference divided by epsilon, over epsilon t from 0 to 3: a slow wave in ink and a fast light wave, both between -2 and 2 and both decaying."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

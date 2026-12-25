@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.09pt" height="99.38pt" viewBox="0 0 368.09 99.38">
 <!-- figure c1-flp-error-model from figs/C1/c1-flp-error-model.py, function error_model; fig:flp-error-model -->
-<metadata id="m3-figure">{"name": "c1-flp-error-model", "source": "figs/C1/c1-flp-error-model.py", "function": "error_model", "labels": ["fig:flp-error-model"], "sha256": "120369f37fa1d12988285d83ebb3ac625d3fcbe46e6935942a120b98a5117b52", "alt": "Two ovals, the data on the left and the results on the right. In the left oval are the points x and x-hat, joined by a short brace marked backward error. In the right oval are f(x) and y-hat, joined by a brace marked forward error. A solid arrow f goes from x to f(x), a second solid arrow f goes from x-hat to y-hat, and a dashed accent arrow, the computed f-hat, goes from x to y-hat."}</metadata>
+<metadata id="m3-figure">{"name": "c1-flp-error-model", "source": "figs/C1/c1-flp-error-model.py", "function": "error_model", "labels": ["fig:flp-error-model"], "sha256": "e5b494dfda02c4bf2a23140fb82d7dd9594d6413c0bf9435e719c52fee4c5de7", "alt": "Two ovals, the data on the left and the results on the right. In the left oval are the points x and x-hat, joined by a dotted line marked backward. In the right oval are f(x) and y-hat, joined by a dotted line marked forward. A solid arrow f goes from x to f(x), a second solid arrow f goes from x-hat to y-hat, and a dashed accent arrow, the computed f-hat, goes from x to y-hat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

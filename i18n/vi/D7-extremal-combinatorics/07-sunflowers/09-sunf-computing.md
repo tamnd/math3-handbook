@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/D7-extremal-combinatorics/07-sunflowers/09-sunf-computing.md
-source_hash: "a360429f"
+source_hash: "1f4ec99d"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Cho $r = 3$, và đưa cho chương trình các cặp $23$, $12$, $34$, $56$ the
 
 ## Các họ lớn nhất
 
-Với các tập nền nhỏ, một chương trình có thể tìm ra các họ lớn nhất không chứa hoa hướng dương. Nó xét lần lượt từng tập và quyết định tập đó có thuộc họ hay không. Nó quay lui nếu tập mới tạo thành một hoa hướng dương, hoặc nếu các tập còn lại không đủ để vượt kỷ lục.
+Với các tập nền nhỏ, một chương trình có thể tìm ra các họ lớn nhất không chứa hoa hướng dương. Nó xét lần lượt từng tập và quyết định tập đó có thuộc họ hay không. Nó quay lui nếu tập mới tạo thành một hoa hướng dương, hoặc nếu các tập còn lại không đủ để đạt tới kỷ lục.
 
 ```go file=examples/D7/sunflowers/sunflowers.go region=largest
 var fam []Set
