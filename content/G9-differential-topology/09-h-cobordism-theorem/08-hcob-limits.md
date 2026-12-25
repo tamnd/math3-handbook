@@ -50,7 +50,7 @@ Let now all groups be trivial. For which dimension $n$ of $W$ is each simply con
 | $1$ | yes | $W$ is an interval |
 | $2$ | no such $W$ | each closed 1-manifold that is not empty has a circle |
 | $3$ | yes | $V \cong S^2$, and the Poincaré conjecture in dimension $3$ [@perelman2002] |
-| $4$ | not known | $V \cong S^3$, and nobody knows whether each homotopy 4-sphere is diffeomorphic to $S^4$ |
+| $4$ | open | $V \cong S^3$, and no refereed proof is known that decides whether each homotopy 4-sphere is diffeomorphic to $S^4$ (see the notes) |
 | $5$ | no | a pair of 4-manifolds [@donaldson1987] |
 | $\geq 6$ | yes | @thm:hcob-h-cobordism |
 

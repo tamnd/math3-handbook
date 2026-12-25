@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/11-restriction/exercises.md
-source_hash: "f7b3cf7e"
+source_hash: "b13fe715"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Với $1 \le M \le 10^4$ cho $N(M)$ là số điểm nguyên trên đường tr�
 
 ::: exercise exr:hrs-lean {level=2 lean=true}
 Chứng minh trong Lean rằng hai đường tròn khác nhau trong $\mathbb{R}^2$ có cùng bán kính có nhiều nhất hai điểm chung. Dùng dạng sau: nếu $k$ và $l$ nằm trên cả hai đường tròn và $k \ne l$, thì mọi điểm chung là $k$ hoặc $l$. Sau đó tính số $396$ của @ex:hrs-circle-five bằng `decide`.
+:::
+
+::: lean exr:hrs-lean
 :::
 
 ## Cùng trao đổi

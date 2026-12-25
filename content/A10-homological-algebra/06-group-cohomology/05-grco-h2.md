@@ -120,6 +120,9 @@ Let $E$ be a finite group with an abelian normal subgroup $A$ whose order and in
 Let $G = E/A$. It acts on $A$ by conjugation, and $\lvert G \rvert$ is coprime to $\lvert A \rvert$. So multiplication by $\lvert G \rvert$ is bijective on $A$, and $H^2(G, A) = 0$ and $H^1(G, A) = 0$. By @thm:grco-extensions the extension splits, so $E \cong A \rtimes G$. By @thm:grco-complements all complements are conjugate.
 :::
 
+::: lean thm:grco-schur-zassenhaus
+:::
+
 A3 proves that there is a complement also when the kernel is not abelian (@thm:sdp-schur-zassenhaus). The new part is that the complements are conjugate, and that both parts come from one mean value. @exr:grco-coprime goes from the abelian case to all kernels for the complement, and to solvable kernels for the conjugacy.
 
 ::: check chk:grco-h2

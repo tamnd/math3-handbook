@@ -10,11 +10,14 @@ A vector space is the direct sum of the lines of a basis. Each subspace has a co
 A left $R$-module $M$ is a **semisimple module** when it is a sum of simple submodules: there is a family $(S_i)_{i \in I}$ of simple submodules with $M = \sum_{i \in I} S_i$.
 :::
 
+::: lean def:ssm-semisimple-module
+:::
+
 The family can be empty, so $M = 0$ is semisimple. The sum need not be direct. The group $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ is the sum of its three subgroups of order $2$, and the sum of any two of them is already direct and equal to the whole group.
 
 The proof of the main theorem rests on one lemma. A sum $N + \sum_{j \in J} S_j$ is direct when each element has one expression as $n + \sum_j s_j$, with finitely many $s_j \neq 0$. Equivalently, $0 = n + \sum_j s_j$ only for $n = 0$ and all $s_j = 0$.
 
-::: lemma lem:ssm-complement (A complement from the summands)
+::: lemma lem:ssm-complement (A complement from the summands) {lean="none: this library has a complement, but not one that is a sum of members of the family"}
 Let $M = \sum_{i \in I} S_i$ with simple submodules $S_i$, and let $N$ be a submodule of $M$. Then there is a subset $J \subseteq I$ with
 $$ M = N \oplus \bigoplus_{j \in J} S_j . $$ {#eq:ssm-complement}
 :::
@@ -53,6 +56,9 @@ Second, if $L \neq 0$ satisfies 3, then $L$ has a simple submodule. Let $x \in L
 Now let $N$ be the sum of all simple submodules of $M$, and $M = N \oplus N'$. If $N' \neq 0$, it has a simple submodule by the second step. This submodule lies in $N$ and in $N'$, which meet in $0$. This is impossible, so $N' = 0$ and $M = N$.
 :::
 
+::: lean thm:ssm-equivalent
+:::
+
 For a vector space $V$ over a division ring $D$, the lines $Dv$ are simple and $V$ is their sum. So the theorem gives a basis of $V$, one nonzero vector in each line of a direct sum. With $N$ the span of an independent family, @lem:ssm-complement extends the family to a basis. This is the argument of @thm:fld-basis-exists, now over a division ring.
 
 ## Examples and stability
@@ -69,6 +75,9 @@ Submodules, quotients and direct sums of semisimple modules are semisimple.
 
 ::: proof
 Let $M = \sum_i S_i$ be semisimple and $f : M \to M'$ an onto homomorphism. Then $M' = \sum_i f(S_i)$. The kernel of $f$ on $S_i$ is $0$ or $S_i$, so $f(S_i)$ is simple or $0$. So $M'$ is a sum of simple submodules. This covers the quotients. A submodule $N$ has a complement $N'$ by @thm:ssm-equivalent, and $N \cong M/N'$ is a quotient. A direct sum of sums of simple submodules is a sum of simple submodules.
+:::
+
+::: lean prop:ssm-sub-quotient
 :::
 
 ::: check chk:ssm-semisimple

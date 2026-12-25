@@ -21,6 +21,9 @@ For the bound, let $L = K(\alpha_1, \dots, \alpha_n)$ be any such field, and let
 $$ [L : K] = \prod_{i=1}^{n} [K_i : K_{i-1}] \le n(n-1)\cdots 1 = n! . $$
 :::
 
+::: lean thm:splf-existence
+:::
+
 The proof needs no field in which the roots already exist. Each $K_i$ is a quotient ring of a polynomial ring over $K_{i-1}$, so the construction works over $\mathbb{Q}$, over $\mathbb{F}_p$ and over $\mathbb{F}_p(t)$ alike.
 
 ::: example ex:splf-kronecker-cbrt2 (Kronecker's construction for x³ − 2)

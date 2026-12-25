@@ -12,6 +12,9 @@ Write $R\text{-Mod}$ for the category of left $R$-modules. A functor $F \colon R
 Rings $R$ and $S$ are **Morita equivalent** when there are additive functors $F \colon R\text{-Mod} \to S\text{-Mod}$ and $G \colon S\text{-Mod} \to R\text{-Mod}$ and natural isomorphisms $\eta \colon 1 \to GF$ and $\varepsilon \colon FG \to 1$. Then $F$ and $G$ are equivalences. For algebras over a commutative ring $k$, the rings are Morita equivalent over $k$ when $F$ and $G$ can be chosen $k$-linear on each set of maps. We write $R \sim S$.
 :::
 
+::: lean def:mrt-equivalence
+:::
+
 Isomorphic rings are Morita equivalent, and so is $R$ with $M_n(R)$ by @thm:mrt-matrix. The relation is reflexive, symmetric and transitive, since natural isomorphisms compose.
 
 Fix an equivalence $F$, $G$, $\eta$, $\varepsilon$. For $f \colon M \to M'$ the naturality of $\eta$ says $GF(f) = \eta_{M'} f \eta_M^{-1}$. So $F(f) = 0$ gives $f = 0$, and $F$ is injective on each set of maps. For $h \colon FM \to FM'$, put $f = \eta_{M'}^{-1}G(h)\eta_M$. Then $GF(f) = G(h)$, and $G$ is injective on maps by the same reason with $\varepsilon$, so $F(f) = h$. Thus $F$ is fully faithful: it gives bijections $\operatorname{Hom}_R(M, M') \to \operatorname{Hom}_S(FM, FM')$, which are additive. Each $S$-module $N$ is isomorphic to $F(GN)$ by $\varepsilon_N$.
@@ -20,7 +23,7 @@ Fix an equivalence $F$, $G$, $\eta$, $\varepsilon$. For $f \colon M \to M'$ the 
 
 A property of modules is Morita invariant when each equivalence $F$ maps the modules with the property to modules with the property.
 
-::: theorem thm:mrt-keeps (Equivalences keep the module theory)
+::: theorem thm:mrt-keeps (Equivalences keep the module theory) {lean="none: this library has stated only part 1, on injective and surjective maps"}
 Let $F \colon R\text{-Mod} \to S\text{-Mod}$ be an equivalence with $G$, $\eta$, $\varepsilon$ as above, and let $f \colon M \to M'$ be $R$-linear.
 
 1. $f$ is injective exactly when $F(f)$ is injective, and $f$ is surjective exactly when $F(f)$ is surjective.

@@ -1,7 +1,7 @@
 ---
 title: Tương đương giữa các phạm trù môđun
 source: content/A6-modules/14-morita-equivalence/02-mrt-equivalences.md
-source_hash: "59ab08fe"
+source_hash: "c6393040"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Viết $R\text{-Mod}$ cho phạm trù các $R$-môđun trái. Một hàm tử $F
 Hai vành $R$ và $S$ là **tương đương Morita với nhau** khi có các hàm tử cộng tính $F \colon R\text{-Mod} \to S\text{-Mod}$ và $G \colon S\text{-Mod} \to R\text{-Mod}$ và các đẳng cấu tự nhiên $\eta \colon 1 \to GF$ và $\varepsilon \colon FG \to 1$. Khi đó $F$ và $G$ là các phép tương đương. Với các đại số trên một vành giao hoán $k$, các vành là tương đương Morita trên $k$ khi có thể chọn $F$ và $G$ là $k$-tuyến tính trên mỗi tập ánh xạ. Ta viết $R \sim S$.
 :::
 
+::: lean def:mrt-equivalence
+:::
+
 Các vành đẳng cấu là tương đương Morita với nhau, và $R$ với $M_n(R)$ cũng vậy theo @thm:mrt-matrix. Quan hệ này có tính phản xạ, đối xứng và bắc cầu, vì các đẳng cấu tự nhiên hợp thành được với nhau.
 
 Cố định một phép tương đương $F$, $G$, $\eta$, $\varepsilon$. Với $f \colon M \to M'$, tính tự nhiên của $\eta$ nói rằng $GF(f) = \eta_{M'} f \eta_M^{-1}$. Vậy $F(f) = 0$ kéo theo $f = 0$, và $F$ là đơn ánh trên mỗi tập ánh xạ. Với $h \colon FM \to FM'$, đặt $f = \eta_{M'}^{-1}G(h)\eta_M$. Khi đó $GF(f) = G(h)$, và $G$ là đơn ánh trên các ánh xạ theo cùng lý do với $\varepsilon$, nên $F(f) = h$. Do đó $F$ là đầy đủ và trung thành: nó cho các song ánh $\operatorname{Hom}_R(M, M') \to \operatorname{Hom}_S(FM, FM')$, và các song ánh này là cộng tính. Mỗi $S$-môđun $N$ đẳng cấu với $F(GN)$ qua $\varepsilon_N$.
@@ -24,7 +27,7 @@ Cố định một phép tương đương $F$, $G$, $\eta$, $\varepsilon$. Với
 
 Một tính chất của môđun là bất biến Morita khi mỗi phép tương đương $F$ biến các môđun có tính chất đó thành các môđun có tính chất đó.
 
-::: theorem thm:mrt-keeps (Các phép tương đương bảo toàn lý thuyết môđun)
+::: theorem thm:mrt-keeps (Các phép tương đương bảo toàn lý thuyết môđun) {lean="none: thư viện này mới chỉ phát biểu phần 1, về các ánh xạ đơn ánh và toàn ánh"}
 Cho $F \colon R\text{-Mod} \to S\text{-Mod}$ là một phép tương đương với $G$, $\eta$, $\varepsilon$ như trên, và cho $f \colon M \to M'$ là $R$-tuyến tính.
 
 1. $f$ là đơn ánh đúng khi $F(f)$ là đơn ánh, và $f$ là toàn ánh đúng khi $F(f)$ là toàn ánh.

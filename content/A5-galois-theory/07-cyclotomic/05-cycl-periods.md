@@ -13,6 +13,9 @@ Let $f \mid p - 1$, and let $H$ be the subgroup of order $f$ of $(\mathbb{Z}/p\m
 $$ \eta_a = \sum_{h \in H} \zeta^{ah} . $$
 :::
 
+::: lean def:cycl-gauss-period
+:::
+
 The period $\eta_a$ depends only on the coset $aH$. With a generator $g$ modulo $p$ and $e = (p - 1)/f$, the subgroup is $H = \langle g^e\rangle$, and the cosets are $g^iH$ for $0 \leq i < e$. So there are $e$ periods of length $f$, and their sum is $\zeta + \zeta^2 + \dots + \zeta^{p-1} = -1$. For $p = 7$ and $f = 3$ the two periods are $\eta$ and $\eta'$ of @sec:cycl-galois, and for $f = 2$ they are the three numbers $2\cos(2\pi k/7)$.
 
 ::: proposition prop:cycl-periods-fixed (Periods generate the subfields) {lean="none: the statement needs the action of the Galois group on the Gauss periods, which is long and left to a later pass"}

@@ -18,8 +18,14 @@ $R^m \cong R^n$ as left $R$-modules exactly when there are an $m \times n$ matri
 An isomorphism $u \mapsto uA$ has an inverse homomorphism $w \mapsto wB$, and the two composites are the identities, so $AB = I_m$ and $BA = I_n$. Conversely such matrices give two homomorphisms that are inverse to each other.
 :::
 
+::: lean prop:lmod-iso-matrices
+:::
+
 ::: definition def:lmod-ibn (Invariant basis number)
 A ring $R$ has **invariant basis number** if $R^m \cong R^n$ as left $R$-modules only when $m = n$.
+:::
+
+::: lean def:lmod-ibn
 :::
 
 The proposition shows that this is a property of matrices over $R$. Taking transposes it also shows that the same condition for right modules is a condition on $R^{\mathrm{op}}$, and @exr:lmod-ibn-op asks you to check that the two conditions agree.
@@ -34,12 +40,18 @@ Let $R$ be a ring and let $\varphi : R \to D$ be a ring homomorphism to a [[divi
 Suppose $R^m \cong R^n$. By @prop:lmod-iso-matrices there are matrices with $AB = I_m$ and $BA = I_n$. Apply $\varphi$ to each entry. Since $\varphi$ keeps sums, products and $1$, the matrices $\varphi(A)$ and $\varphi(B)$ over $D$ satisfy the same equations, so $D^m \cong D^n$ as left $D$-modules. Now $D^m$ is a vector space over $D$ with a basis of $m$ elements. The exchange lemma of A1 uses only the sums and products of scalars and the inverses of nonzero scalars, in the order in which they are written. So it holds word for word over $D$, and all bases of a left vector space over $D$ have the same number of elements. Hence $m = n$.
 :::
 
+::: lean thm:lmod-ibn-division
+:::
+
 ::: corollary cor:lmod-ibn-commutative (Commutative rings)
 Every nonzero commutative ring has invariant basis number.
 :::
 
 ::: proof
 Let $\mathfrak{m}$ be a maximal ideal of $R$, which exists by @prop:rquo-maximal-exists. Then $R \to R/\mathfrak{m}$ is a homomorphism to a field. Apply @thm:lmod-ibn-division.
+:::
+
+::: lean cor:lmod-ibn-commutative
 :::
 
 This is the proof of @thm:modh-rank in A4, with the matrices of @prop:lmod-iso-matrices in place of the quotient $R^n/\mathfrak{m}R^n$, and in this form it no longer needs commutativity. The theorem also covers division rings and the group algebras $k[G]$ (map every $g$ to $1$ in $k$). It covers the triangular ring $T_2(k)$ (map a matrix to its entry $a_{11}$) and every path algebra (map every arrow to $0$, $e_1$ to $1$ and every other $e_i$ to $0$). Matrix rings $M_d(D)$ have no homomorphism to a division ring when $d \geq 2$, since they have zero divisors and no two-sided ideals other than $0$ and the whole ring. They still have invariant basis number, by the count of dimensions at the end of this section.
@@ -72,6 +84,9 @@ $$
 BA = \begin{pmatrix} t_1s_1 & t_1s_2 \\ t_2s_1 & t_2s_2 \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}
 $$
 by @eq:lmod-cuntz. So $R \cong R^2$, by $r \mapsto (rs_1, rs_2)$ with inverse $(r_1, r_2) \mapsto r_1t_1 + r_2t_2$. Then $R^n = R^{n-1} \oplus R \cong R^{n-1} \oplus R^2 = R^{n+1}$ for every $n \geq 1$, and so $R^m \cong R^n$ for all $m, n \geq 1$.
+:::
+
+::: lean prop:lmod-no-ibn
 :::
 
 By @thm:lmod-ibn-division, this ring $R$ has no homomorphism to any division ring. The result says that a basis of $V$ can be split into two infinite halves, each in one to one correspondence with the whole; the ring sees this as $R \cong R^2$. For a vector space of finite dimension $d$, $\operatorname{End}_k(V) = M_d(k)$, and $M_d(k)^m \cong M_d(k)^n$ forces $m = n$ by counting dimensions over $k$: an isomorphism of $M_d(k)$-modules is $k$-linear, and the two sides have dimensions $d^2m$ and $d^2n$. The same count over $D$ works for $M_d(D)$.

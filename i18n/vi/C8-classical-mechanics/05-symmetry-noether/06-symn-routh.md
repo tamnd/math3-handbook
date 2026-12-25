@@ -1,7 +1,7 @@
 ---
 title: "Rút gọn theo một tọa độ cyclic"
 source: content/C8-classical-mechanics/05-symmetry-noether/06-symn-routh.md
-source_hash: "607017a1"
+source_hash: "4f4210c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ R(\bar{q}, \bar{v}, t) = L(\bar{q}, \psi, \bar{v}, t) - c\,\psi $$ {#eq:symn-
 là **hàm Routh** của $L$ trên mức $p_1 = c$. Nó còn được gọi là Routhian.
 :::
 
+::: lean def:symn-routhian
+:::
+
 ::: proposition prop:symn-routh (Phép rút gọn Routh)
 Cho $q^1$ là cyclic, cho $\partial^2L/\partial(v^1)^2 \ne 0$, và cho $R$ là hàm Routh trên mức $p_1 = c$.
 
@@ -31,6 +34,9 @@ Cho $q^1$ là cyclic, cho $\partial^2L/\partial(v^1)^2 \ne 0$, và cho $R$ là h
 Cho $y$ là một trong các biến $q^a$, $v^a$ với $a \ge 2$. Theo quy tắc dây chuyền,
 $$ \frac{\partial R}{\partial y} = \frac{\partial L}{\partial y} + \Bigl( \frac{\partial L}{\partial v^1} - c \Bigr)\frac{\partial\psi}{\partial y} = \frac{\partial L}{\partial y} $$ {#eq:symn-routh-derivative}
 tại $v^1 = \psi$, vì ngoặc bằng $0$ ở đó. Vậy dọc theo một đường cong có $(q^1)' = \psi$, các phương trình của $R$ cho $q^a$ là các phương trình của $L$ cho $q^a$. Đây là phần 1. Trong phần 2 đường cong có $(q^1)' = \psi$, nên nó thỏa mãn các phương trình của $L$ với $a \ge 2$. Phương trình cho $q^1$ là $\frac{d}{dt}p_1 = 0$, và nó đúng vì $p_1 = c$.
+:::
+
+::: lean prop:symn-routh
 :::
 
 Một hệ có $n$ bậc tự do đã trở thành một hệ có $n - 1$ bậc tự do. Cuối cùng, một tích phân cho lại tọa độ đã bỏ.

@@ -1,7 +1,7 @@
 ---
 title: "Vành các số nguyên là một miền Dedekind"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/02-idfn-dedekind.md
-source_hash: "71defc95"
+source_hash: "cee1d806"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,9 +52,6 @@ Nói riêng $\alpha \in \mathfrak{b}$ khi và chỉ khi $v_{\mathfrak{p}}(\alpha
 
 ::: proof
 Cho $\mathfrak{c} = \mathfrak{a}\mathfrak{b}^{-1}$. Nếu $\mathfrak{a} \subseteq \mathfrak{b}$, thì $\mathfrak{c} \subseteq \mathfrak{b}\mathfrak{b}^{-1} = \mathcal{O}_K$, nên $\mathfrak{c}$ là một iđêan của $\mathcal{O}_K$ và $\mathfrak{a} = \mathfrak{b}\mathfrak{c}$. Ngược lại $\mathfrak{b}\mathfrak{c} \subseteq \mathfrak{b}$. Vậy 1 và 2 tương đương. Một iđêan $\mathfrak{c}$ của $\mathcal{O}_K$ có các số mũ ít nhất bằng $0$ theo phần đầu của A7, @thm:dede-factorization, và một tích với các số mũ như vậy là một iđêan của $\mathcal{O}_K$. Điều này cho sự tương đương của 2 và 3. Phát biểu cuối cùng là trường hợp $\mathfrak{a} = \alpha\mathcal{O}_K$.
-:::
-
-::: lean prop:idfn-divides
 :::
 
 Vậy ta nói rằng $\mathfrak{b}$ chia hết $\mathfrak{a}$ khi $\mathfrak{a} \subseteq \mathfrak{b}$. Iđêan lớn hơn là ước. Bây giờ các quy tắc A7, @eq:dede-exponents, đọc giống như trong $\mathbb{Z}$: tích cộng các số mũ, tổng $\mathfrak{a} + \mathfrak{b}$ là ước chung lớn nhất, và giao $\mathfrak{a} \cap \mathfrak{b}$ là bội chung nhỏ nhất. Hai iđêan là [[coprime-ideals|nguyên tố cùng nhau]], $\mathfrak{a} + \mathfrak{b} = \mathcal{O}_K$, khi và chỉ khi không nguyên tố nào chia hết cả hai.

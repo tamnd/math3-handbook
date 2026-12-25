@@ -67,7 +67,7 @@ def torus(a, b):
     mid_arrow(a, W1, W1 + W2, "series2", 2)
     a.point(pt(0), "0", pos="below left")
     a.caption = "Opposite sides are glued"
-    b.view(-3.1, 3.1, -1.7, 1.7)
+    b.view(-3.1, 3.1, -1.9, 1.9)
     for k in range(24):
         u = 2 * math.pi * k / 24
         b.curve([proj(surf(u, 2 * math.pi * j / 96)) for j in range(97)], color="muted", width=0.35)

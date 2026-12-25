@@ -1,7 +1,7 @@
 ---
 title: "Đối đồng điều Galois"
 source: content/A10-homological-algebra/06-group-cohomology/08-grco-galois.md
-source_hash: "ec7b9e51"
+source_hash: "98550b88"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $L/k$ là một mở rộng Galois hữu hạn có nhóm $G$. Khi đó $H^1(
 Viết $L^\times$ theo lối nhân, và cho $f$ là một đồng cấu chéo, nên $f(\sigma\tau) = f(\sigma) \, \sigma(f(\tau))$. Theo định lý Dedekind, hàm $\sum_{\tau} f(\tau)\tau$ trên $L^\times$ không bằng $0$. Vậy có $c \in L^\times$ với $b = \sum_{\tau \in G} f(\tau) \, \tau(c) \neq 0$. Khi đó
 $$ \sigma(b) = \sum_{\tau} \sigma(f(\tau)) \, \sigma\tau(c) = f(\sigma)^{-1} \sum_{\tau} f(\sigma\tau) \, \sigma\tau(c) = f(\sigma)^{-1} b . $$
 Vậy $f(\sigma) = b/\sigma(b) = \sigma(b^{-1})/b^{-1}$, và $f$ là chính.
+:::
+
+::: lean thm:grco-hilbert-90
 :::
 
 Nếu $G$ là cyclic với phần tử sinh $\sigma$, thì @thm:grco-cyclic biến định lý thành phát biểu sau: một phần tử có chuẩn $1$ có dạng $\sigma(c)/c$. Đây là dạng của Hilbert (@thm:kumm-hilbert90). Chứng minh là giá trị trung bình của các mục trước, với các số $\tau(c)$ làm trọng số. Đặc số của $k$ có thể chia hết $\lvert G \rvert$, nên các trọng số bằng nhau sẽ không dùng được.

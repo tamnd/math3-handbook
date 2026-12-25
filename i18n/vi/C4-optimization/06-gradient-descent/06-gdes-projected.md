@@ -1,7 +1,7 @@
 ---
 title: "Gradient chiếu"
 source: content/C4-optimization/06-gradient-descent/06-gdes-projected.md
-source_hash: "5a194d39"
+source_hash: "9396106d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ x_{k+1} = P_C \big( x_k - t \nabla f(x_k) \big) , \qquad k = 0, 1, 2, \dots $
 
 A. Goldstein đề xuất phương pháp này năm 1964 [@goldstein1964], và E. Levitin cùng B. Polyak nghiên cứu nó năm 1966 [@levitin1966]. Khi $C = \mathbb{R}^n$ nó là phương pháp hạ gradient. Theo @prop:kkt-fixed-point, các điểm bất động của nó là các điểm thỏa điều kiện @eq:kkt-variational, nên với $f$ lồi chúng là các điểm cực tiểu của $f$ trên $C$.
 
-::: algorithm alg:gdes-projected (Phương pháp gradient chiếu)
+::: algorithm alg:gdes-projected (Phương pháp gradient chiếu) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, phép chiếu $P_C$, một điểm đầu $x_0$, một bước $t > 0$ và một số bước $n$.
 1. đặt $x = P_C(x_0)$
 2. với $k = 0, 1, \dots, n - 1$:
@@ -49,7 +49,7 @@ $$ G_t(x) = \frac{1}{t} \Big( x - P_C \big( x - t \nabla f(x) \big) \Big) , \qqu
 
 Khi đó @eq:gdes-projected là $x_{k+1} = x_k - t \, G_t(x_k)$, và $G_t = \nabla f$ khi $C = \mathbb{R}^n$. Với $f$ lồi, $G_t(x) = 0$ khi và chỉ khi $x$ cực tiểu hóa $f$ trên $C$, và $\lVert G_t(x) \rVert \le \lVert \nabla f(x) \rVert$ theo @prop:cvxs-nonexpansive (@exr:gdes-mapping-zero). Bất đẳng thức tiếp theo thay cho @eq:gdes-basic.
 
-::: proposition prop:gdes-gradient-mapping (Một bước của phương pháp gradient chiếu)
+::: proposition prop:gdes-gradient-mapping (Một bước của phương pháp gradient chiếu) {lean="none: Mathlib không có kết quả về ánh xạ gradient, và chứng minh cần một chuỗi cận dài"}
 Cho $f$ lồi và L-trơn trên $\mathbb{R}^n$, $t = 1/L$, $x \in C$, $G = G_t(x)$ và $x^{+} = x - t G$. Khi đó với mọi $z \in C$
 $$ f(x^{+}) \le f(z) + \langle G , x - z \rangle - \frac{t}{2} \lVert G \rVert^2 . $$ {#eq:gdes-key}
 :::
@@ -62,7 +62,7 @@ $$ f(x^{+}) \le f(z) + \langle g , x^{+} - z \rangle + \frac{t}{2} \lVert G \rVe
 Bây giờ $x^{+} = P_C(x - tg)$ và $(x - tg) - x^{+} = t (G - g)$, nên @eq:cvxs-obtuse cho $\langle g , x^{+} - z \rangle \le \langle G , x^{+} - z \rangle$ với $z \in C$. Thay điều này vào cận cuối và dùng $\langle G , x^{+} - z \rangle = \langle G , x - z \rangle - t \lVert G \rVert^2$.
 :::
 
-::: theorem thm:gdes-projected-rate (Tốc độ của phương pháp gradient chiếu)
+::: theorem thm:gdes-projected-rate (Tốc độ của phương pháp gradient chiếu) {lean="none: Mathlib không có tốc độ hội tụ cho phương pháp gradient chiếu"}
 Cho $f$ lồi và L-trơn trên $\mathbb{R}^n$, và cho $x^*$ cực tiểu hóa $f$ trên $C$, với $f^* = f(x^*)$. Chạy phương pháp gradient chiếu với $t = 1/L$ từ $x_0 \in C$.
 
 1. Các giá trị $f(x_k)$ không tăng, và với $k \ge 1$
@@ -98,7 +98,7 @@ Khi phép chiếu đắt, một bài toán tuyến tính trên $C$ thường r�
 $$ s_k \in \operatorname*{arg\,min}_{s \in C} \, \langle \nabla f(x_k) , s \rangle , \qquad x_{k+1} = x_k + \gamma_k (s_k - x_k) , \qquad \gamma_k = \frac{2}{k + 2} . $$ {#eq:gdes-frank-wolfe}
 Điểm $x_{k+1}$ nằm trong $C$. Trên đơn hình chuẩn, $s_k$ là đỉnh $e_j$ ứng với thành phần nhỏ nhất của gradient.
 
-::: algorithm alg:gdes-frank-wolfe (Phương pháp Frank-Wolfe trên đơn hình)
+::: algorithm alg:gdes-frank-wolfe (Phương pháp Frank-Wolfe trên đơn hình) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, một điểm đầu $x_0$ trong đơn hình chuẩn của $\mathbb{R}^n$ và một số bước $N$.
 1. đặt $x = x_0$
 2. với $k = 0, 1, \dots, N - 1$:
@@ -128,7 +128,7 @@ x[j] += gamma
 Ở đây $x^*$ cực tiểu hóa $f$ trên $C$ và $f^* = f(x^*)$. Khe Frank-Wolfe $\langle \nabla f(x_k) , x_k - s_k \rangle$ không tốn thêm gì và, nhờ tính lồi và cách chọn $s_k$, chặn được sai số:
 $$ f(x_k) - f^* \le \langle \nabla f(x_k) , x_k - x^* \rangle \le \langle \nabla f(x_k) , x_k - s_k \rangle . $$ {#eq:gdes-fw-gap}
 
-::: proposition prop:gdes-frank-wolfe (Tốc độ của phương pháp Frank-Wolfe)
+::: proposition prop:gdes-frank-wolfe (Tốc độ của phương pháp Frank-Wolfe) {lean="none: Mathlib không có tốc độ hội tụ cho phương pháp Frank Wolfe"}
 Cho $C$ compact và lồi với đường kính $D = \max_{x, y \in C} \lVert x - y \rVert$, cho $f$ lồi và L-trơn, và đặt $f^* = \min_C f$. Phương pháp Frank-Wolfe @eq:gdes-frank-wolfe thỏa, với $k \ge 1$,
 $$ f(x_k) - f^* \le \frac{2 L D^2}{k + 2} . $$
 :::

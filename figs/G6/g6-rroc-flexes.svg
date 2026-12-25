@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.74pt" height="183.54pt" viewBox="0 0 180.74 183.54">
 <!-- figure g6-rroc-flexes from figs/G6/g6-rroc-flexes.py, function plot; fig:rroc-flexes -->
-<metadata id="m3-figure">{"name": "g6-rroc-flexes", "source": "figs/G6/g6-rroc-flexes.py", "function": "plot", "labels": ["fig:rroc-flexes"], "sha256": "2c03ac5f07d77430bc771d62f294ecf98d713b221497adcf4f693023cf6e0392", "alt": "A closed curve like a triangle with round corners, turned against the triangle of the three tangent lines. Six dots lie on it. Three of them are the corners of the triangle of the lines, marked with their coordinates."}</metadata>
+<metadata id="m3-figure">{"name": "g6-rroc-flexes", "source": "figs/G6/g6-rroc-flexes.py", "function": "plot", "labels": ["fig:rroc-flexes"], "sha256": "3ecd9a6a5c62b185927ac9aa5f7b1d5e12a9872b8d5d8907fc4843f7415500cd", "alt": "A closed curve with three long rounded lobes and a dent between each two of them, like a propeller. Three straight lines, tangent to it, form a triangle in the middle. Six dots lie on it. Three of them are the corners of the triangle of the lines, marked with their coordinates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

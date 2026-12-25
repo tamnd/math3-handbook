@@ -10,8 +10,14 @@ N2 proved that a level set $\mathbf{G} = \mathbf{c}$ of a smooth map on $\mathbb
 Let $F \colon M \to N$ be a smooth map. A point $p \in M$ is a **critical point of a smooth map** $F$ when $dF_p \colon T_pM \to T_{F(p)}N$ is not onto, and a regular point of $F$ when $dF_p$ is onto. A point $c \in N$ is a **critical value of a smooth map** $F$ when the level set $F^{-1}(c)$ contains a critical point.
 :::
 
+::: lean def:sie-critical-point
+:::
+
 ::: definition def:sie-regular-value (Regular value)
 A point $c \in N$ is a **regular value of a smooth map** $F \colon M \to N$ when each point of $F^{-1}(c)$ is a regular point of $F$. A level set $F^{-1}(c)$ of a regular value is a **regular level set**.
+:::
+
+::: lean def:sie-regular-value
 :::
 
 So $F$ is a submersion exactly when each point of $M$ is a regular point. A point $c$ outside the image $F(M)$ is a regular value, since the condition on $F^{-1}(c) = \varnothing$ is empty. If $\dim M < \dim N$, then no $dF_p$ is onto, so each point of $M$ is critical, and the regular values are the points outside $F(M)$. For a function $f \colon M \to \mathbb{R}$, the point $p$ is critical exactly when $df_p = 0$, because a linear map to $\mathbb{R}$ is onto unless it is zero. On the torus of @ex:sie-torus-height, the height has four critical points, and its critical values are $3, 1, -1, -3$.

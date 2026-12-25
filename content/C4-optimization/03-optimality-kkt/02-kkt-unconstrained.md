@@ -8,7 +8,7 @@ With $m = p = 0$ the feasible set is all of $\mathbb{R}^n$. N2, Chapter 7 gave t
 
 Fermat's rule (@thm:fermat-rn) says that at a local minimizer $x^*$ of a differentiable $f$ the gradient is zero. The point is then a [[critical-point|critical point]]. The second derivative gives more.
 
-::: proposition prop:kkt-second-order-unconstrained (Conditions of the second order without constraints)
+::: proposition prop:kkt-second-order-unconstrained (Conditions of the second order without constraints) {lean="none: Mathlib has no second order conditions for minimizers of functions of several variables"}
 Let $f \colon \mathbb{R}^n \to \mathbb{R}$ be of class $C^2$.
 
 1. If $x^*$ is a local minimizer, then $\nabla f(x^*) = 0$ and $\nabla^2 f(x^*)$ is positive semidefinite.

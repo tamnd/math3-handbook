@@ -1,7 +1,7 @@
 ---
 title: Các căn của đơn vị trong một trường
 source: content/A5-galois-theory/07-cyclotomic/01-cycl-roots.md
-source_hash: "7896f25b"
+source_hash: "e39fed32"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Các nghiệm của $x^n - 1$ trong $F$ có không quá $n$ phần tử, nên ch
 2. Nhờ ánh xạ Frobenius, $x^n - 1 = (x^m - 1)^{p^k}$ trong $F[x]$. Vậy $a^n = 1$ đúng khi $a^m = 1$.
 :::
 
+::: lean prop:cycl-roots-cyclic
+:::
+
 Trong $\mathbb{C}$, nhóm này sinh bởi $\zeta_n = e^{2\pi i/n}$, và các phần tử của nó là các lũy thừa $\zeta_n^k$ với $0 \leq k < n$. Trong $\mathbb{F}_{13}$, các căn bậc mười hai của đơn vị là cả mười hai phần tử khác không, và 2 sinh ra chúng. Các căn bậc bốn của đơn vị trong $\mathbb{F}_{13}$ là $1, 5, 12, 8$, các lũy thừa của 5. Trong $\mathbb{R}$ chỉ có $1$ và $-1$ là căn của đơn vị, vì $x^n - 1$ không phân rã trên $\mathbb{R}$ khi $n \geq 3$.
 
 ## Các căn nguyên thủy của đơn vị
@@ -44,6 +47,9 @@ Mỗi căn bậc $n$ của đơn vị $a$ có một cấp $d$ nào đó, và $d$
 
 ::: definition def:cycl-cyclotomic-field (Trường chia đường tròn)
 Cho $n \geq 1$ và $\zeta_n = e^{2\pi i/n}$. **Trường chia đường tròn** cấp $n$ là $\mathbb{Q}(\zeta_n) \subset \mathbb{C}$.
+:::
+
+::: lean def:cycl-cyclotomic-field
 :::
 
 Tên gọi này có nghĩa là “chia đường tròn”, vì các căn $\zeta_n^k$ chia đường tròn đơn vị thành $n$ cung bằng nhau. Mỗi nghiệm của $x^n - 1$ là một lũy thừa của $\zeta_n$, nên $\mathbb{Q}(\zeta_n)$ là trường phân rã của $x^n - 1$ trên $\mathbb{Q}$. Đa thức $x^n - 1$ tách được, nên $\mathbb{Q}(\zeta_n)$ là Galois trên $\mathbb{Q}$ theo @thm:ftgt-galois-equiv. Mọi căn nguyên thủy bậc $n$ $\zeta$ đều sinh ra cùng một trường, vì $\zeta_n$ là một lũy thừa của $\zeta$.

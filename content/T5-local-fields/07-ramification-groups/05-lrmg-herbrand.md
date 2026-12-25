@@ -37,6 +37,9 @@ The **Herbrand function** of $L/K$ is
 $$ \varphi_{L/K}(u) = \int_0^u \frac{dt}{[G_0 : G_t]} \quad (u \geq 0) , \qquad \varphi_{L/K}(u) = u \quad (-1 \leq u \leq 0) . $$ {#eq:lrmg-herbrand}
 :::
 
+::: lean def:lrmg-herbrand
+:::
+
 For $-1 < t \leq 0$ we have $G_t = G_0$, so both parts use the same integrand. The function is continuous and strictly increasing, and its slope only becomes smaller. It maps $[-1, \infty)$ onto $[-1, \infty)$, because the slope is at least $\frac1{\lvert G_0 \rvert}$. For a whole number $m \geq 0$ we have
 $$ \varphi_{L/K}(m) = \frac1{\lvert G_0 \rvert} \bigl( \lvert G_1 \rvert + \lvert G_2 \rvert + \dots + \lvert G_m \rvert \bigr) . $$ {#eq:lrmg-herbrand-sum}
 We write $\psi_{L/K}$ for the inverse function. Do not mix $\varphi_{L/K}$ with Euler's function $\varphi(m)$ or with a Frobenius automorphism: this one always carries the name of an extension.

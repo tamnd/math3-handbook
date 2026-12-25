@@ -23,6 +23,9 @@ $$ \begin{aligned} (dh + hd)(b', a, b) &= (-db,\ 0,\ b) + (b' + fa + db,\ 0,\ 0)
 The morphism $\operatorname{cone}(f) \to \operatorname{cone}(\iota)$ is $(a, b) \mapsto (0, a, b)$, and $\rho$ sends this to $a$. The morphism $\operatorname{cone}(\iota) \to B[1]$ is $(b', a, b) \mapsto b'$, and it sends $\sigma(a)$ to $-fa$.
 :::
 
+::: lean thm:lexh-rotation
+:::
+
 The minus sign is necessary: the term $b'$ in the differential must cancel $fa$. @fig:lexh-rotation shows three turns.
 
 ::: figure fig:lexh-rotation {fig=a10-lexh-rotation width=0.95}
@@ -52,6 +55,9 @@ since $d(u) = d_A u - (-1)^{n+1} u d_X$. This is @eq:lexh-cone. Now @prop:lexh-c
 For the second sequence compose with $\pi$ and $\iota$. The sequence of complexes
 $$ 0 \to \operatorname{Hom}^\bullet(A[1], X) \to \operatorname{Hom}^\bullet(\operatorname{cone}(f), X) \to \operatorname{Hom}^\bullet(B, X) \to 0 $$
 is exact in each degree, because $\operatorname{cone}(f)^i = A^{i+1} \oplus B^i$. Its long exact sequence contains the connecting morphism $[B, X[n]] \to [A[1], X[n+1]] = [A, X[n]]$. A cocycle $v\colon B \to X$ of degree $n$ lifts to $(0, v)$, whose differential has the component $-(-1)^n vf$ on $A[1]$. So this morphism is $v \mapsto (-1)^{n+1} vf$.
+:::
+
+::: lean cor:lexh-hom-sequence
 :::
 
 The case $n = 0$ of @eq:lexh-hom-into has a direct meaning: a morphism $v\colon B \to X$ extends to $\operatorname{cone}(f)$ exactly when $vf$ is homotopic to $0$. The extensions are the pairs $(s, v)$ with $vf = ds + sd$.

@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn là môđun"
 source: content/A8-representations-of-finite-groups/01-representations-modules/04-rgal-modules.md
-source_hash: "33ae3f99"
+source_hash: "78a7323d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $G$ là một nhóm hữu hạn và $k$ là một trường.
 
 ::: proof
 Phần 1 là A6, @prop:lmod-group-action. Với phần 2, một đồng cấu môđun $f$ thỏa mãn $f(av) = af(v)$ với $a \in k$, nên nó tuyến tính, và $f(gv) = gf(v)$, nên nó là một ánh xạ đan xen. Ngược lại, một ánh xạ tuyến tính $f$ với $f\rho(g) = \sigma(g)f$ thỏa mãn $f\bigl(\sum a_g \rho(g)v\bigr) = \sum a_g \sigma(g)f(v)$. Một đẳng cấu môđun là một đồng cấu song ánh, tức là một phép tương đương. Với phần 3, một không gian con đóng dưới toàn bộ $k[G]$ đúng khi nó đóng dưới mỗi $\rho(g)$, vì mỗi phần tử của $k[G]$ là một tổ hợp tuyến tính của các $g$. Một môđun đơn là một môđun khác không và không có môđun con nào ngoài $0$ và chính nó, và đó là định nghĩa của một biểu diễn bất khả quy. Phần 4 đúng vì $\rho_{\mathrm{reg}}(g)$ là phép nhân trái với $g$ trong $k[G]$.
+:::
+
+::: lean thm:rgal-modules
 :::
 
 @fig:rgal-dictionary đặt hai ngôn ngữ cạnh nhau. Tổng trực tiếp cũng tương ứng: $\rho \oplus \sigma$ tác động trên $V \oplus W$ bằng các ma trận chéo khối, và đó là tổng trực tiếp của các môđun.
@@ -39,6 +42,9 @@ Cho $G$ là một nhóm abel hữu hạn. Mọi biểu diễn bất khả quy c�
 Cho $V$ bất khả quy và $h \in G$. Vì $hg = gh$ với mọi $g$, ánh xạ $\rho(h)$ thỏa mãn $\rho(h)\rho(g) = \rho(g)\rho(h)$, nên nó là một ánh xạ đan xen $V \to V$. Theo bổ đề Schur, $\rho(h)$ là một vô hướng. Vậy mọi không gian con của $V$ là một biểu diễn con, và vì $V$ bất khả quy nên $\dim V = 1$.
 :::
 
+::: lean thm:rgal-abelian-degree-one
+:::
+
 Cùng lập luận ấy áp dụng cho tâm $Z(G)$ cho ta một sự kiện đúng với mọi nhóm.
 
 ::: corollary cor:rgal-center-scalar (Tâm tác động bằng vô hướng)
@@ -47,6 +53,9 @@ Cho $V$ là một biểu diễn bất khả quy của $G$ trên $\mathbb{C}$. M�
 
 ::: proof
 Vì $z$ giao hoán với mọi $g$, ánh xạ $\rho(z)$ là một ánh xạ đan xen $V \to V$, và bổ đề Schur cho thấy nó là một vô hướng.
+:::
+
+::: lean cor:rgal-center-scalar
 :::
 
 Trong $Q_8$ phần tử $-1$ nằm ở tâm, và nó tác động như $-I$ trong biểu diễn bậc $2$. Trong $D_4$ phần tử $r^2$ nằm ở tâm, và nó tác động như $-I$ trên hình vuông. Cả hai biểu diễn đều bất khả quy trên $\mathbb{C}$ (@exr:rgal-q8-check và @sec:rgal-small).

@@ -8,6 +8,9 @@ Over $\mathbb{F}_p(t)$ an irreducible polynomial can have a multiple root. The f
 A field $K$ is a **perfect field** when every irreducible polynomial in $K[x]$ is separable.
 :::
 
+::: lean def:sepn-perfect
+:::
+
 By @thm:sepn-char-zero every field of characteristic 0 is perfect. In characteristic $p$, @ex:sepn-xp-t built an inseparable polynomial from an element $t$ that has no $p$-th root. That is the only way it can fail.
 
 ::: theorem thm:sepn-perfect-fields (Which fields are perfect)
@@ -26,6 +29,9 @@ Then $f$ is a $p$-th power with $p \geq 2$, and it is not irreducible, a contrad
 Suppose next that some $a \in K$ is not a $p$-th power. The argument of @ex:sepn-xp-t, with $a$ in place of $t$, shows that $x^p - a$ is irreducible. A monic factor of degree $k$ with $1 \leq k \leq p - 1$ would put a root $\beta$ of $x^p - a$ in $K$, and then $a = \beta^p$. Since $x^p - a$ has derivative 0, it is inseparable, and $K$ is not perfect.
 
 3. A finite field has prime characteristic $p$. By @prop:idom-frobenius-hom, part 3, its Frobenius map is onto, and part 2 applies.
+:::
+
+::: lean thm:sepn-perfect-fields
 :::
 
 So $\mathbb{F}_p$, $\mathbb{F}_4$, $\mathbb{F}_9$ and every other finite field are perfect, and $\mathbb{F}_p(t)$ is not, since $t$ has no $p$-th root. A4 met the same fact from the other side in @pit:idom-frobenius-not-onto: the Frobenius map of $\mathbb{F}_p(t)$ misses $t$.
@@ -49,6 +55,9 @@ Let $K \subseteq E \subseteq L$ be fields with $L/K$ algebraic.
 1. The minimal polynomial $m_{\alpha, K}$ lies in $E[x]$ and has $\alpha$ as a root, so $m_{\alpha, E}$ divides it. The roots of $m_{\alpha, E}$ in a splitting field of $m_{\alpha, K}$ are among the roots of $m_{\alpha, K}$. A divisor of a polynomial with distinct roots has distinct roots.
 
 2. Every element of $L$ is separable over $K$, so over $E$ by part 1. Every element of $E$ lies in $L$, so it is separable over $K$.
+:::
+
+::: lean prop:sepn-tower
 :::
 
 The converse also holds: if $L/E$ and $E/K$ are separable, so is $L/K$. Part 1 does not give it, since the minimal polynomial over $K$ of an element of $L$ is larger than the one over $E$. @cor:sepn-separable-tower proves it in @sec:sepn-embeddings with a count of embeddings.

@@ -1,7 +1,7 @@
 ---
 title: "Trường hợp thành"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/08-nrmd-composite.md
-source_hash: "a1579e90"
+source_hash: "9913cdc0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $K$ và $L$ là các trường số trong $\mathbb{C}$ mà ta đã biết c�
 
 Nếu $x_1, \dots, x_k$ và $w_1, \dots, w_l$ là các cơ sở nguyên của $K$ và $L$, thì các tích $x_iw_j$ sinh ra $KL$ trên $\mathbb{Q}$. Chúng là một cơ sở khi và chỉ khi $[KL : \mathbb{Q}] = kl$. Chúng là các số nguyên, nhưng không nhất thiết sinh ra toàn bộ $\mathcal{O}_{KL}$.
 
-::: theorem thm:nrmd-composite (Các số nguyên của một trường hợp thành)
+::: theorem thm:nrmd-composite (Các số nguyên của một trường hợp thành) {lean="none: thư viện này chỉ có công thức biệt thức sai khác dấu, và không có cơ sở nguyên gồm các tích"}
 Cho $K$ và $L$ là các trường số có bậc $k$ và $l$ với $[KL : \mathbb{Q}] = kl$ và $\gcd(d_K, d_L) = 1$. Cho $x_1, \dots, x_k$ là một cơ sở nguyên của $K$ và $w_1, \dots, w_l$ là một cơ sở nguyên của $L$. Khi đó $kl$ tích $x_iw_j$ là một cơ sở nguyên của $KL$, và
 $$ d_{KL} = d_K^{\,l}\, d_L^{\,k} . $$ {#eq:nrmd-composite}
 :::
@@ -35,9 +35,6 @@ là một số nguyên đại số, và nó nằm trong $L$. Vậy $d_Ky_i = \su
 *Biệt thức.* Cho $\rho_1, \dots, \rho_l$ là các phép nhúng của $L$. Với $x, x' \in K$ và $w, w' \in L$, tổng trên mọi cặp cho
 $$ \operatorname{Tr}_{KL/\mathbb{Q}}(xw \cdot x'w') = \sum_{h,g} \sigma_h(xx')\,\rho_g(ww') = \operatorname{Tr}_{K/\mathbb{Q}}(xx')\operatorname{Tr}_{L/\mathbb{Q}}(ww') . $$
 Vậy ma trận vết của các tích là [[kronecker-product|tích Kronecker]] $A \otimes B$ của hai ma trận vết $A$ và $B$, có cỡ $k$ và $l$. Ta có $A \otimes B = (A \otimes I_l)(I_k \otimes B)$. Nhân tử thứ hai là ma trận đường chéo khối với $k$ khối $B$. Nhân tử thứ nhất là ma trận đường chéo khối với $l$ khối $A$ sau cùng một phép đổi thứ tự của các hàng và của các cột. Vậy định thức là $\det(A)^l\det(B)^k = d_K^{\,l}d_L^{\,k}$. Đây là @eq:nrmd-composite.
-:::
-
-::: lean thm:nrmd-composite
 :::
 
 Phần cuối của chứng minh không dùng $\gcd(d_K, d_L) = 1$. Vậy khi $[KL : \mathbb{Q}] = kl$, các tích luôn có biệt thức $d_K^{\,l}d_L^{\,k}$, và $d_{KL}$ là thương của nó cho một số chính phương. Phần giữa cũng cho nhiều hơn: số $r$ luôn chia hết $\gcd(d_K, d_L)$.

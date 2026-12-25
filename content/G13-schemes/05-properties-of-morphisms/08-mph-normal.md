@@ -10,6 +10,9 @@ On the cusp $y^2 = x^3$ over a field $k$ the quotient $t = y/x$ is a rational fu
 A scheme $X$ is a **normal scheme** if the local ring $\mathcal{O}_{X,x}$ is an integrally closed domain for each $x \in X$.
 :::
 
+::: lean def:mph-normal
+:::
+
 ::: proposition prop:mph-normal-affine (Normal schemes on affine pieces) {lean="none: the proof is long and is left to a later pass"}
 1. The scheme $\operatorname{Spec} A$ of a domain $A$ is normal exactly when $A$ is integrally closed.
 2. An integral scheme $X$ is normal exactly when $\mathcal{O}_X(U)$ is integrally closed for all members $U$ of one cover by nonempty affine open sets. Then $\mathcal{O}_X(U)$ is integrally closed for each nonempty open set $U$.

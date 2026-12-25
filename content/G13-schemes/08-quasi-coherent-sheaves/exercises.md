@@ -56,6 +56,9 @@ Let $X = \mathbb{A}^1_k$ and let $U$ be an open set of $X$ with $U \ne \varnothi
 State and prove in Lean that the sheaf of a direct sum $M \oplus N$ of two $R$-modules is the direct sum of the two sheaves.
 :::
 
+::: lean exr:qcoh-lean
+:::
+
 ::: exercise exr:qcoh-random-strata {level=2 compute=true}
 Take a matrix with $n$ rows and $m$ columns whose entries are $a + bx + cy$ with $a, b, c \in \mathbb{F}_p$.
 

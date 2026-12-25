@@ -17,7 +17,7 @@ for j in range(1, J + 1):
     assert block >= Fraction(1, 2) and (hi - lo) * Fraction(1, hi) == Fraction(1, 2)
 
 
-@figure("n1-harmonic-blocks", size=(FULL, 2.2), aspect="auto", alt="Bars of height 1/k, grouped in blocks of 1, 2, 4 and 8 bars, each block with a shaded rectangle of area one half.")
+@figure("n1-harmonic-blocks", size=(FULL, 2.2), aspect="auto", alt="Bars of height 1/k, grouped in blocks of 1, 2, 4 and 8 bars, each block with a shaded rectangle of area one half. Before these blocks stands the first bar, of height 1, by itself.")
 def harmonic_blocks(c):
     c.axes(0, K + 0.3, 0, 1.1, xlabel="k", ylabel="", xticks=[1, 2, 4, 8, 16], yticks=[0.25, 0.5, 1],
            yticklabels=[r"$\tfrac14$", r"$\tfrac12$", "1"])

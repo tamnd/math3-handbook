@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dliu-lcm.py in Vietnamese.
+alt:
+  t8-dliu-lcm: "Một đường răng cưa của các giá trị log d_n chia cho n, với n đến 400. Nó tăng từ 0 đến khoảng 1 rồi ở gần 1, giữa hai đường nét đứt ở độ cao 0.921 và 1.106, trừ khi n nhỏ. Điểm cao nhất, tại n = 113, được đánh dấu."

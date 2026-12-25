@@ -130,3 +130,6 @@ example (w : Circle) : ContMDiff (𝓡 1) (𝓡 1) ω (fun z : Circle => w * z) 
   sorry
 ```
 :::
+
+::: lean exr:lgp-lean
+:::

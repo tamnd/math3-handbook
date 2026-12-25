@@ -38,7 +38,7 @@ By @thm:cmc-positive-recurrence, positive recurrence is a class property, and so
 
 For the simple random walk on $\mathbb{Z}$ the invariant measure $\lambda(x) = 1$ has an infinite total mass, so the walk is null recurrent, as in @ex:markov-walk-null. The tail of the return time shows how slowly it comes back.
 
-::: proposition prop:cmc-srw-null (The return time of the walk on Z)
+::: proposition prop:cmc-srw-null (The return time of the walk on Z) {lean="none: this library has not stated the null recurrence and the law of the return time yet"}
 For the simple random walk on $\mathbb{Z}$ and each $n \ge 1$,
 $$ \mathbb{P}_0(\tau_0^+ > 2n) = \binom{2n}{n} 4^{-n} , \qquad \frac{1}{2 \sqrt{n}} \le \binom{2n}{n} 4^{-n} \le \frac{1}{\sqrt{2n + 1}} . $$ {#eq:cmc-srw-tail}
 In particular $m_0 = \infty$, and $0$ is null recurrent.
@@ -50,9 +50,6 @@ $$ \sum_{n \ge 0} t_n s^n = \frac{1 - G(s)}{1 - s} = (1 - s)^{-1/2} = U(s) , $$
 and the coefficients agree: $t_n = u_n$.
 
 For the bounds write $u_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$. Since $(2k - 1)(2k + 1) \le (2k)^2$, each factor of $u_n^2$ satisfies $\big(\frac{2k - 1}{2k}\big)^2 \le \frac{2k - 1}{2k + 1}$, and the product of the right sides telescopes to $\frac{1}{2n + 1}$. Since $(2k - 1)^2 \ge 2k (2k - 2)$, each factor with $k \ge 2$ is at least $\frac{2k - 2}{2k} = \frac{k - 1}{k}$, and the factor with $k = 1$ is $\frac14$. So $u_n^2 \ge \frac14 \cdot \frac1n$. In particular $\mathbb{P}_0(\tau_0^+ = \infty) = \lim_n t_n = \lim_n u_n = 0$, so $0$ is recurrent. Finally $m_0 = \sum_{k \ge 0} \mathbb{P}_0(\tau_0^+ > k) \ge \sum_{n \ge 1} \frac{1}{2\sqrt{n}} = \infty$.
-:::
-
-::: lean prop:cmc-srw-null
 :::
 
 Stirling's formula gives $\binom{2n}{n} 4^{-n} \sim 1/\sqrt{\pi n}$ (@fig:cmc-return-tail). So the walk is still away from $0$ after $2n$ steps with the probability about $1/\sqrt{\pi n}$. Half of the excursions are back by the time $2$, but about one in $56$ is still away after $2000$ steps.
@@ -71,7 +68,7 @@ with $q_0 = 0$, $p_k > 0$ for $k \ge 0$, $q_k > 0$ for $k \ge 1$ and $p_k + q_k 
 A birth and death chain on $\mathbb{N}$. From $k$ it steps up with the probability $p_k$, down with the probability $q_k$, and stays with the probability $r_k = 1 - p_k - q_k$.
 :::
 
-::: proposition prop:cmc-birth-death (Positive recurrence of birth and death chains)
+::: proposition prop:cmc-birth-death (Positive recurrence of birth and death chains) {lean="none: this library has not stated the part on positive recurrence yet"}
 Let $w_0 = 1$ and $w_k = \prod_{j=1}^{k} p_{j-1} / q_j$ for $k \ge 1$. Then $w$ is an invariant measure of @eq:cmc-birth-death. The chain is positive recurrent if and only if $\sum_k w_k < \infty$, and then $\pi(k) = w_k / \sum_j w_j$.
 :::
 
@@ -79,9 +76,6 @@ Let $w_0 = 1$ and $w_k = \prod_{j=1}^{k} p_{j-1} / q_j$ for $k \ge 1$. Then $w$ 
 By the definition, $w_k p_k = w_{k+1} q_{k+1}$ for each $k \ge 0$. At $y \ge 1$ the sum in @eq:cmc-invariant is
 $$ w_{y-1} p_{y-1} + w_y (1 - p_y - q_y) + w_{y+1} q_{y+1} = w_y q_y + w_y (1 - p_y - q_y) + w_y p_y = w_y , $$
 and at $y = 0$ it is $w_0 (1 - p_0) + w_1 q_1 = w_0$. So $w$ is invariant. If $\sum_k w_k < \infty$, then $w / \sum_k w_k$ is a stationary law, and the chain is positive recurrent by @thm:cmc-positive-recurrence. Conversely, let the chain be positive recurrent with the stationary law $\pi$. It is recurrent, so by @thm:cmc-invariant-measure $w = c \pi$ for some $c > 0$, and $\sum_k w_k = c$.
-:::
-
-::: lean prop:cmc-birth-death
 :::
 
 For the reflected walk $w_k = r^k$ with $r = p/(1 - p)$. So it is positive recurrent exactly when $p < \frac12$, with $\pi(k) = (1 - r) r^k$, which is $\frac13 (\frac23)^k$ for $p = 0.4$. By @eq:cmc-kac, $m_0 = 1/(1 - r) = (1 - p)/(1 - 2p)$, as @eq:cmc-reflected-m0 found from the excursions.

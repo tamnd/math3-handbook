@@ -28,9 +28,9 @@ for p in range(3):
 assert [round(gap(p, 0.5), 3) for p in range(3)] == [0.5, 0.176, 0.066]
 assert [0.5 ** (p + 1) for p in range(3)] == [0.5, 0.25, 0.125]
 LO = -4.0
-ALT = ("A graph over x from -1 to 1 with a logarithmic vertical scale from 1e-4 to 1. Three solid curves dip "
-       "towards 0 at x = 0, more steeply for larger p, and all reach 1 at x = 1. Three dashed curves, the powers "
-       "|x|, |x|^2 and |x|^3, lie above the solid curve of the same colour.")
+ALT = ("A graph over x from -1 to 1 with a logarithmic vertical scale from 1e-4 to 1. Three solid curves dip towards "
+       "0 at x = 0, more steeply for larger p, and all reach 1 at x = 1. Two dashed curves, the powers |x|^2 and "
+       "|x|^3, lie above the solid curves for p = 1 and p = 2; for p = 0 the solid curve is |x| itself.")
 
 
 def logf(f):

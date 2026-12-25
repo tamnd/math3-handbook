@@ -13,7 +13,7 @@ $$ \mathcal{F}(x) = \{ d : \langle \nabla g_i(x), d \rangle \le 0 \text{ for } i
 
 An inactive constraint has $g_i(x) < 0$, and by continuity it still holds near $x$, so it has no effect on the local shape of $S$. The linearized cone replaces each active constraint by its tangent half-space. It is a polyhedral cone, and unlike $T_S(x)$ it is computed from the gradients only. At the corner $(2, 1)$ of the opening problem both constraints are active, and $\mathcal{F}(2, 1) = \{ d : 4d_1 + 2d_2 \le 0 , \ d_2 \le 0 \}$, the cone of @fig:kkt-tangent-cone.
 
-::: proposition prop:kkt-tangent-linearized (Tangent directions are linearized directions)
+::: proposition prop:kkt-tangent-linearized (Tangent directions are linearized directions) {lean="none: the equality under LICQ needs the implicit function theorem in a form that Mathlib does not give directly"}
 Let $x \in S$. Then $T_S(x) \subseteq \mathcal{F}(x)$. If the gradients $\nabla g_i(x)$ for $i \in \mathcal{A}(x)$ and $\nabla h_j(x)$ for all $j$ are linearly independent, then $T_S(x) = \mathcal{F}(x)$.
 :::
 
@@ -46,7 +46,7 @@ The direction $d$ of MFCQ points strictly into each active inequality and along 
 
 ## The theorem
 
-::: theorem thm:kkt-licq (Theorem of Karush, Kuhn and Tucker)
+::: theorem thm:kkt-licq (Theorem of Karush, Kuhn and Tucker) {lean="none: Mathlib has Lagrange multipliers only for equality constraints, with no sign result for inequality constraints"}
 Let $x^*$ be a local minimizer of @eq:kkt-problem at which LICQ holds. Then there are unique $\lambda \in \mathbb{R}^m$ and $\nu \in \mathbb{R}^p$ with
 $$ \begin{aligned} & \nabla f(x^*) + \textstyle\sum_{i=1}^m \lambda_i \nabla g_i(x^*) + \sum_{j=1}^p \nu_j \nabla h_j(x^*) = 0 , \\ & g_i(x^*) \le 0 , \quad h_j(x^*) = 0 , \quad \lambda_i \ge 0 , \quad \lambda_i \, g_i(x^*) = 0 \quad \text{for all } i, j . \end{aligned} $$ {#eq:kkt-conditions}
 :::
@@ -81,7 +81,7 @@ The multipliers also measure prices. Relax the constraint $g_i(x) \le 0$ to $g_i
 
 At the cusp, minimize $f(x, y) = x$. The minimizer is $(0, 0)$, and @eq:kkt-conditions would need $(1, 0) + \lambda_1 (0, -1) + \lambda_2 (0, 1) = 0$, which is impossible. Something remains true, with a multiplier for $f$ that may vanish.
 
-::: theorem thm:kkt-fritz-john (Fritz John conditions)
+::: theorem thm:kkt-fritz-john (Fritz John conditions) {lean="none: Mathlib has Lagrange multipliers only for equality constraints, with no sign result for inequality constraints"}
 Let $x^*$ be a local minimizer of @eq:kkt-problem. Then there are $\lambda_0 \ge 0$, $\lambda \in \mathbb{R}^m$ and $\nu \in \mathbb{R}^p$, not all zero, with $\lambda \ge 0$, $\lambda_i g_i(x^*) = 0$ for all $i$, and
 $$ \lambda_0 \nabla f(x^*) + \textstyle\sum_{i=1}^m \lambda_i \nabla g_i(x^*) + \sum_{j=1}^p \nu_j \nabla h_j(x^*) = 0 . $$
 :::
@@ -96,7 +96,7 @@ Let $V = \{ d : \langle \nabla h_j(x^*), d \rangle = 0 \text{ for all } j \}$, a
 
 The conditions of @thm:kkt-fritz-john are the **Fritz John conditions**. If $\lambda_0 > 0$, divide by it to get the KKT conditions. If $\lambda_0 = 0$, the conditions say nothing about $f$. At the cusp, $\lambda_0 = 0$ and $\lambda_1 = \lambda_2 = 1$ is the only choice up to a factor. A qualification is exactly what rules out $\lambda_0 = 0$.
 
-::: proposition prop:kkt-mfcq (MFCQ gives multipliers)
+::: proposition prop:kkt-mfcq (MFCQ gives multipliers) {lean="none: the main part needs the KKT theorem under a constraint qualification, which Mathlib does not have"}
 1. LICQ at $x \in S$ implies MFCQ at $x$.
 2. If MFCQ holds at a local minimizer $x^*$, then $x^*$ is a KKT point.
 :::

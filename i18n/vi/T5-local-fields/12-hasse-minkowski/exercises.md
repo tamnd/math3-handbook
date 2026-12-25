@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/12-hasse-minkowski/exercises.md
-source_hash: "e46bbfa0"
+source_hash: "6208aebb"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,6 +110,9 @@ Hãy xét các dạng $\langle a, b, c \rangle$ với các số nguyên $a, b, c
 
 ::: exercise exr:lhmk-lean {level=2 lean=true}
 Hãy chứng minh trong Lean rằng $x^2 + y^2 = 3z^2$ không có nghiệm nguyên nào khác $0$. Hãy dùng các thặng dư modulo $3$ và quy nạp theo $\lvert z \rvert$. Vì sao khi đó cũng không có nghiệm hữu tỉ nào?
+:::
+
+::: lean exr:lhmk-lean
 :::
 
 ## Thảo luận

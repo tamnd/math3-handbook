@@ -32,7 +32,7 @@ Most books define a regular prime by the condition that $p$ does not divide the 
 
 The easiest way to prove that $p$ is regular is to prove that all ideals of $\mathbb{Z}[\zeta]$ are principal. For small $p$ this works with a division.
 
-::: proposition prop:cyfd-euclidean (Two Euclidean rings)
+::: proposition prop:cyfd-euclidean (Two Euclidean rings) {lean="none: this library has not stated the norm inequality and the Euclidean property yet"}
 Let $p$ be $3$ or $5$. For all $\alpha, \beta \in \mathbb{Z}[\zeta_p]$ with $\beta \neq 0$ there is $\kappa \in \mathbb{Z}[\zeta_p]$ with
 $$ \lvert \operatorname{N}(\alpha - \kappa\beta) \rvert < \lvert \operatorname{N}(\beta) \rvert . $$
 So $\mathbb{Z}[\zeta_p]$ is a Euclidean domain, every ideal of it is principal, and $3$ and $5$ are regular primes.
@@ -40,9 +40,6 @@ So $\mathbb{Z}[\zeta_p]$ is a Euclidean domain, every ideal of it is principal, 
 
 ::: proof
 The norm is multiplicative. So it is enough to find for each $x \in \mathbb{Q}(\zeta_p)$ an element $\kappa$ of $\mathbb{Z}[\zeta_p]$ with $\lvert\operatorname{N}(x - \kappa)\rvert < 1$, and to use it for $x = \alpha/\beta$. For $p = 3$ the norm of $x$ is $\lvert x \rvert^2$. The numbers $\mathbb{Z}[\zeta_3]$ are the corners of equilateral triangles of side $1$ that cover the plane (@fig:cyfd-hexagonal). The point of a triangle that is farthest from the corners is the center, at the distance $\frac{1}{\sqrt3}$. So there is $\kappa$ with $\operatorname{N}(x - \kappa) \leq \frac13$. For $p = 5$ the ring is not a lattice in the plane, and one works with the sum of the squares $\lvert\sigma(x)\rvert^2$ over all conjugates. @exr:cyfd-euclidean-five asks for this proof. A Euclidean domain is a principal ideal domain (A4, @thm:ufd-euclidean-pid), so there is only one ideal class.
-:::
-
-::: lean prop:cyfd-euclidean
 :::
 
 ::: figure fig:cyfd-hexagonal {fig=t2-cyfd-hexagonal width=0.8}

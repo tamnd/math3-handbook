@@ -12,6 +12,9 @@ $$ R^iF(A) = H^i(F(I)) , $$ {#eq:drvf-right}
 and it sends $a\colon A \to A'$ to $H^i(F(\tilde a))$, where $\tilde a\colon I \to I'$ is a lift of $a$ to the chosen resolutions.
 :::
 
+::: lean def:drvf-right
+:::
+
 So the first step is to forget $A$ and keep $I^0 \to I^1 \to I^2 \to \cdots$. @fig:drvf-recipe shows the three steps.
 
 ::: figure fig:drvf-recipe {fig=a10-drvf-recipe width=0.95}
@@ -22,9 +25,12 @@ The recipe for $F(M) = \{m \in M : 2m = 0\}$ and $M = \mathbb{Z}$. Top: the inje
 Let $\mathcal{A}$ have enough projectives. The **left derived functor** of $F$ of degree $i$ has the value $L_iF(A) = H_i(F(P))$, where $P \to A$ is a chosen projective resolution, and it sends $a$ to $H_i(F(\tilde a))$ for a lift $\tilde a\colon P \to P'$.
 :::
 
+::: lean def:drvf-left
+:::
+
 This is the first definition in the opposite categories, so each theorem below has a dual. A contravariant functor on $\mathcal{A}$ is a functor on $\mathcal{A}^{\mathrm{op}}$. An injective resolution in $\mathcal{A}^{\mathrm{op}}$ is a projective resolution in $\mathcal{A}$. So the right derived functors of a contravariant left exact functor, such as $\operatorname{Hom}(-, N)$, are found with projective resolutions.
 
-::: proposition prop:drvf-independent (Independence of the resolution)
+::: proposition prop:drvf-independent (Independence of the resolution) {lean="none: this library has not stated that the derived functors do not depend on the resolution yet"}
 Let $F\colon \mathcal{A} \to \mathcal{B}$ be additive, and let $\mathcal{A}$ have enough injectives.
 
 1. $R^iF$ is a well-defined additive functor. Another choice of resolutions gives an isomorphic functor, by the isomorphisms that come from the lifts of the identities $1_A$.

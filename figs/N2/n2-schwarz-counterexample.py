@@ -28,8 +28,8 @@ E = 1e-3
 assert abs((fx0(E) - fx0(-E)) / (2 * E) + 1) < 1e-4
 assert abs((fy0(E) - fy0(-E)) / (2 * E) - 1) < 1e-4
 
-ALT = ("Left: a gently twisted surface over a square, flat at the centre, rising in two opposite quarters and "
-       "falling in the other two. Right: axes with two lines through the origin. The line of f_x(0, y) = -y falls "
+ALT = ("Left: a gently twisted surface over a square, flat at the centre, with four hills and four valleys that "
+       "alternate around the centre. Right: axes with two lines through the origin. The line of f_x(0, y) = -y falls "
        "with slope -1, and the line of f_y(x, 0) = x rises with slope 1.")
 
 N = 12

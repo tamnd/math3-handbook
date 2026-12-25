@@ -4,7 +4,7 @@ title: Roots of unity
 
 The roots of unity of order prime to $p$ give unramified extensions. The roots of unity whose order is a power of $p$ give the opposite case.
 
-::: theorem thm:lunr-cyclotomic (Roots of unity of $p$-power order)
+::: theorem thm:lunr-cyclotomic (Roots of unity of $p$-power order) {lean="none: this library has only one step of the proof, the shifted cyclotomic polynomial"}
 Let $p$ be a prime, $n \geq 1$, and let $\zeta \in \bar{\mathbb{Q}}_p$ be a root of unity of order $p^n$. Let $L = \mathbb{Q}_p(\zeta)$.
 
 1. $L/\mathbb{Q}_p$ is totally ramified of degree $\varphi(p^n) = p^{n - 1}(p - 1)$.

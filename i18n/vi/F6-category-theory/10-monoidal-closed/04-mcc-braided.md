@@ -1,7 +1,7 @@
 ---
 title: Phép bện và tính đối xứng
 source: content/F6-category-theory/10-monoidal-closed/04-mcc-braided.md
-source_hash: "8bb08f16"
+source_hash: "946651fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Một không gian vectơ phân bậc là một không gian vectơ $V$ cùng vớ
 $$ (V \otimes W)_0 = (V_0 \otimes W_0) \oplus (V_1 \otimes W_1) , \qquad (V \otimes W)_1 = (V_0 \otimes W_1) \oplus (V_1 \otimes W_0) , $$
 để $|v \otimes w| = |v| + |w|$ theo modulo $2$. Trường $K$ được phân bậc với $K_1 = 0$. Phép kết hợp và các phép đơn vị của $\mathsf{Vect}_K$ bảo toàn bậc, nên các không gian vectơ phân bậc tạo thành một phạm trù monoidal.
 
-::: proposition prop:mcc-graded-symmetric (Quy tắc dấu)
+::: proposition prop:mcc-graded-symmetric (Quy tắc dấu) {lean="none: thư viện này chưa phát biểu các đồng nhất thức lục giác"}
 Cho $K$ là một trường. Trên các không gian vectơ phân bậc trên $K$, các ánh xạ tuyến tính với
 $$ \sigma_{V, W}(v \otimes w) = (-1)^{|v| |w|} \, w \otimes v $$
 với $v$ và $w$ thuần nhất tạo thành một phép đối xứng. Nếu đặc số của $K$ khác $2$, phép đối xứng này không phải là phép đổi chỗ.

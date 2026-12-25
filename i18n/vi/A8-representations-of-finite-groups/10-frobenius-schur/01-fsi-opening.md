@@ -1,7 +1,7 @@
 ---
 title: "Những biểu diễn nào là thực"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/01-fsi-opening.md
-source_hash: "a5886a25"
+source_hash: "397a21cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Cho $V$ là một biểu diễn bất khả quy của $G$ trên $\mathbb{C}$ v�
 1. $V$ có **kiểu thực** nếu có một cơ sở của $V$ làm mọi ma trận $\rho(g)$ thành thực.
 2. $V$ có **kiểu phức** nếu $\chi$ không nhận giá trị thực.
 3. $V$ có **kiểu quaternion** nếu $\chi$ nhận giá trị thực và $V$ không có kiểu thực.
+:::
+
+::: lean def:fsi-type
 :::
 
 Mỗi biểu diễn bất khả quy có đúng một kiểu. Ta cũng nói $\chi$ có kiểu của $V$. Đặc trưng tầm thường có kiểu thực, và mọi đặc trưng có các giá trị $\pm 1$ cũng vậy. Đặc trưng $\psi$ của $D_4$ có kiểu thực, còn đặc trưng $\psi$ của $Q_8$ có kiểu quaternion, theo lập luận trên. Tên gọi này đến từ @thm:fsi-real-realizable: một biểu diễn kiểu quaternion là một môđun trên các quaternion $\mathbb{H}$.

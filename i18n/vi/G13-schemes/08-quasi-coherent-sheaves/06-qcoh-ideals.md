@@ -1,7 +1,7 @@
 ---
 title: "Các iđêan và các đại số"
 source: content/G13-schemes/08-quasi-coherent-sheaves/06-qcoh-ideals.md
-source_hash: "35a70cef"
+source_hash: "4cc78811"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Dãy này được vẽ trong @fig:qcoh-ideal. Hạt nhân chỉ phụ thuộc v
 Dãy khớp của một lược đồ con đóng $Z$, ở đây là một đường cong trong một mặt phẳng $X$. Tập được tô hay đường cong nét đậm là tập các điểm mà tại đó thớ của bó khác $0$. Với $\mathcal{I}_Z$ và $\mathcal{O}_X$, đó là mặt phẳng. Với $i_\ast\mathcal{O}_Z$, đó là đường cong. Dọc theo đường cong, thớ của bó $\mathcal{I}_Z$ là một iđêan thực sự của $\mathcal{O}_{X,x}$, và ở những nơi khác nó là toàn bộ $\mathcal{O}_{X,x}$.
 :::
 
-::: theorem thm:qcoh-closed (Các lược đồ con đóng và các iđêan)
+::: theorem thm:qcoh-closed (Các lược đồ con đóng và các iđêan) {lean="none: thư viện này chỉ có một chiều của song ánh"}
 Cho $X$ là một lược đồ. Ánh xạ $Z \mapsto \mathcal{I}_Z$ là một song ánh giữa các lược đồ con đóng của $X$ và các bó iđêan tựa mạch lạc trên $X$. Tập $Z$ gồm các điểm $x$ với $\mathcal{I}_{Z, x} \ne \mathcal{O}_{X, x}$. Hơn nữa, $Z \subseteq Z'$ theo nghĩa các lược đồ con đúng khi $\mathcal{I}_{Z'} \subseteq \mathcal{I}_Z$.
 :::
 

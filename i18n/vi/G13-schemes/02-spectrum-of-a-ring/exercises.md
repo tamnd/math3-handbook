@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/02-spectrum-of-a-ring/exercises.md
-source_hash: "5f9c3a7f"
+source_hash: "11a11f78"
 translator: agent
 reviewed_by: ""
 ---
@@ -123,6 +123,9 @@ example (R : Type*) [CommRing R] (f g : R) :
     basicOpen (f * g) = basicOpen f ⊓ basicOpen g := by
   sorry
 ```
+:::
+
+::: lean exr:aff-lean
 :::
 
 ## Cùng trao đổi

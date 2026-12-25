@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Newton cho bài toán cực tiểu"
 source: content/C4-optimization/08-newton-quasi-newton/01-qnwt-newton.md
-source_hash: "6e619ced"
+source_hash: "bf4b1429"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Nếu $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ với $A$ xác địn
 
 Phương pháp hạ gradient phụ thuộc vào hệ tọa độ: với $z = \sqrt{\kappa} \, y$ thung lũng trở thành cái bát tròn $\frac12 (x^2 + z^2)$, mà phương pháp hạ gradient giải trong một bước. Phương pháp Newton không thấy một phép đổi như vậy.
 
-::: proposition prop:qnwt-affine-invariance (Tính bất biến afin)
+::: proposition prop:qnwt-affine-invariance (Tính bất biến afin) {lean="none: chứng minh cần quy tắc dây chuyền cho ma trận Hesse, mà Mathlib không cho ở dạng ma trận"}
 Cho $A$ là một ma trận khả nghịch cỡ $n \times n$, $b \in \mathbb{R}^n$ và $g(y) = f(Ay + b)$. Cho $y_0 \in \mathbb{R}^n$ và $x_0 = A y_0 + b$. Nếu các điểm lặp Newton $x_k$ của $f$ từ $x_0$ được xác định, thì các điểm lặp Newton $y_k$ của $g$ từ $y_0$ cũng được xác định, và $x_k = A y_k + b$ với mọi $k$.
 :::
 
@@ -50,7 +50,7 @@ Bước gradient của $g$ trở thành $-t A A^{\mathsf T} \nabla f(x_k)$ trong
 
 Chuẩn của một ma trận dưới đây là chuẩn toán tử $\lVert H \rVert = \max_{\lVert v \rVert = 1} \lVert H v \rVert$. Với $H$ đối xứng, nó là giá trị $\lvert \lambda \rvert$ lớn nhất trên các trị riêng $\lambda$ của $H$.
 
-::: theorem thm:qnwt-local-quadratic (Hội tụ bậc hai địa phương)
+::: theorem thm:qnwt-local-quadratic (Hội tụ bậc hai địa phương) {lean="none: Mathlib không có kết quả hội tụ cho phương pháp Newton nhiều biến"}
 Cho $\mu > 0$ và $L > 0$, cho $x^* \in \mathbb{R}^n$, và cho $f$ thuộc lớp $C^2$ trên một tập mở chứa hình cầu đóng $\bar B = \{ x : \lVert x - x^* \rVert \le \mu / (2L) \}$. Giả sử $\nabla f(x^*) = 0$, $\nabla^2 f(x^*) \succeq \mu I$, và
 $$ \lVert \nabla^2 f(x) - \nabla^2 f(y) \rVert \le L \lVert x - y \rVert \qquad \text{for all } x, y \in \bar B . $$
 Nếu $x_k \in \bar B$ thì $\nabla^2 f(x_k) \succeq \frac{\mu}{2} I$, bước Newton tại $x_k$ được xác định, và

@@ -12,6 +12,9 @@ $$ \operatorname{Gal}(L/K) = \operatorname{Aut}(L/K) $$
 of the field automorphisms of $L$ that fix every element of $K$, under composition.
 :::
 
+::: lean def:ftgt-galois-group
+:::
+
 The name is used mostly when $L/K$ is a Galois extension, defined in @sec:ftgt-galois, and some books use it for nothing else. For other extensions the group is too small to say much. For $L = \mathbb{Q}(\sqrt[3]{2})$ the group is trivial (@ex:splf-cbrt2-trivial), though $[L : \mathbb{Q}] = 3$. By @prop:sepn-aut-equality, $\lvert\operatorname{Gal}(L/K)\rvert \le [L : K]$ always, with equality exactly when $L/K$ is normal and separable.
 
 An element of $\operatorname{Gal}(L/K)$ is a linear map of $L$ as a vector space over $K$, since it fixes the scalars. It also respects products. So it is a ring automorphism and a $K$-linear map at once, and both views are useful. The linear view gives the bound $\lvert\operatorname{Gal}(L/K)\rvert \le [L : K]$ a second proof, by Dedekind's theorem on independence (@exr:ftgt-dedekind-embeddings).
@@ -22,6 +25,9 @@ Most Galois groups in practice come from a polynomial. The splitting field is un
 
 ::: definition def:ftgt-poly-group (Galois group of a polynomial)
 Let $f \in K[x]$ be a separable polynomial and $L$ a splitting field of $f$ over $K$. The **Galois group of a polynomial** $f$ over $K$ is $\operatorname{Gal}(f) = \operatorname{Gal}(L/K)$. When the field matters we write $\operatorname{Gal}_K(f)$.
+:::
+
+::: lean def:ftgt-poly-group
 :::
 
 Another splitting field $L'$ gives an isomorphic group: an isomorphism $\varphi \colon L \to L'$ over $K$ exists by @thm:splf-uniqueness, and $\sigma \mapsto \varphi\sigma\varphi^{-1}$ is an isomorphism from $\operatorname{Gal}(L/K)$ to $\operatorname{Gal}(L'/K)$.
@@ -44,6 +50,9 @@ Let $f \in K[x]$ be separable of degree $n$, with roots $\alpha_1, \dots, \alpha
 1. Let $\alpha, \beta$ be roots of $g$. By @thm:splf-extension there is an isomorphism $K(\alpha) \to K(\beta)$ over $K$ with $\alpha \mapsto \beta$. The field $L$ is a splitting field of $f$ over both $K(\alpha)$ and $K(\beta)$, so by @thm:splf-uniqueness the isomorphism extends to an automorphism $\sigma$ of $L$. It fixes $K$, so $\sigma \in G$, and $\sigma(\alpha) = \beta$. So the roots of $g$ lie in one orbit. Conversely, every $\sigma \in G$ sends a root of $g$ to a root of $g$ (@prop:splf-roots-permuted). So the orbit is exactly the set of roots of $g$.
 2. If $f$ is irreducible, part 1 with $g = f$ says that the action is transitive. Suppose $f = gh$ with $g, h$ of positive degree, and let $g_1$ be an irreducible factor of $g$. By part 1 the roots of $g_1$ form an orbit. Since $f$ is separable, the roots of $h$ are not roots of $g_1$. So the orbit is not the whole set of roots, and the action is not transitive.
 3. By the orbit-stabilizer theorem (A3, @thm:act-orbit-stabilizer), $\lvert G\rvert$ is $n$ times the order of the stabilizer of $\alpha_1$.
+:::
+
+::: lean prop:ftgt-transitive
 :::
 
 So a [[transitive-action|transitive]] group of permutations is the mark of an irreducible polynomial. For $f = x^4 - x - 1$ of @ex:rcc-quartic, the group is a transitive subgroup of $S_4$, and its order is a multiple of 4. Chapter 10 finds that it is all of $S_4$.

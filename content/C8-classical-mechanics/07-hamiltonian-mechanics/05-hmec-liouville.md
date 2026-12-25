@@ -58,6 +58,9 @@ If the flow $\Phi_t$ is defined on a compact Jordan measurable set $D$, then the
 The first terms are Hamilton's equations of $\lvert p\rvert^2/(2m) + U$, with divergence $0$. The terms $-cp_i$ add $-c$ for each $i$. So the divergence is the constant $-nc$, and part 2 of @prop:dep-volume gives the claim.
 :::
 
+::: lean prop:hmec-damped
+:::
+
 Here $p = mq'$, and the friction force is $-cmq'$. If it is written as $-bq'$, then $c = b/m$. With $v = p/m$ in place of $p$ all volumes change by the same factor $m^{-n}$, so the ratio stays $e^{-nct}$. @fig:hmec-damped shows a region at four times.
 
 ::: figure fig:hmec-damped {fig=c8-hmec-damped width=0.95}

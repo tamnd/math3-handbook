@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp giảm"
 source: content/C4-optimization/06-gradient-descent/01-gdes-descent.md
-source_hash: "1f25f9c7"
+source_hash: "2b7d612a"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Một bước của phương pháp hạ gradient với $t = 1/L$ trên $f(x) = \
 
 ## Thuật toán với bước cố định
 
-::: algorithm alg:gdes-fixed (Phương pháp hạ gradient với bước cố định)
+::: algorithm alg:gdes-fixed (Phương pháp hạ gradient với bước cố định) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, một điểm xuất phát $x_0$, một bước $t > 0$ và một số bước $n$.
 1. đặt $x = x_0$ và $g = \nabla f(x)$; ghi lại $f(x)$ và $\lVert g \rVert$
 2. với $k = 0, 1, \dots, n - 1$:

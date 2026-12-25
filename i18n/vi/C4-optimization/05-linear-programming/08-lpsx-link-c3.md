@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: chi phí của một phép xoay"
 source: content/C4-optimization/05-linear-programming/08-lpsx-link-c3.md
-source_hash: "54118ad9"
+source_hash: "e56e3f57"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một bước của @alg:lpsx-tableau chỉ dùng một phần nhỏ của bản
 $$ A_B x_B = b , \qquad A_B^{\mathsf T} y = c_B , \qquad \bar c_j = c_j - \langle y, A_j \rangle , \qquad A_B d = A_s . $$ {#eq:lpsx-revised}
 Phương pháp đơn hình hiệu chỉnh giữ cơ sở $B$ và một phân tích của $A_B$, và tính các vectơ này khi cần đến. Nó không bao giờ lập $A_B^{-1} A$.
 
-::: algorithm alg:lpsx-revised (Phương pháp đơn hình hiệu chỉnh)
+::: algorithm alg:lpsx-revised (Phương pháp đơn hình hiệu chỉnh) {lean="none: thủ tục làm việc với các nhân tử dấu phẩy động và một dung sai, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $A$, $b$, $c$, một cơ sở chấp nhận được $B$, một quy tắc xoay và một ngưỡng sai số $\tau > 0$.
 1. phân tích $A_B = LU$ với chọn trụ một phần
 2. giải $A_B x_B = b$ và $A_B^{\mathsf T} y = c_B$ bằng các nhân tử phân tích

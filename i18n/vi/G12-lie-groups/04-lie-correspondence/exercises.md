@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/04-lie-correspondence/exercises.md
-source_hash: "23e9257c"
+source_hash: "e2264ce0"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,4 +94,7 @@ theorem kernel_conj (q : ℍ[ℝ]) (hq : normSq q = 1)
     (h : ∀ x : ℍ[ℝ], q * x * star q = x) : q = 1 ∨ q = -1 := by
   sorry
 ```
+:::
+
+::: lean exr:lcor-lean-kernel
 :::

@@ -26,7 +26,7 @@ In the language of Chapter 1, $g$ is a subgradient at $x$ when the hyperplane $\
 
 The subdifferential $\partial f(x)$ is an intersection of closed half-spaces of $\mathbb{R}^n$, one for each $y$, so it is closed and convex. It can be empty at a point of the domain: $f(x) = -\sqrt{x}$ for $x \ge 0$ and $+\infty$ for $x < 0$ has no subgradient at $0$, since $-\sqrt{x} \ge gx$ fails for small $x > 0$.
 
-::: theorem thm:cvxf-subgradient-exists (Subgradients exist in the interior)
+::: theorem thm:cvxf-subgradient-exists (Subgradients exist in the interior) {lean="none: Mathlib has no existence result for subgradients of convex functions"}
 Let $x$ be an interior point of $\operatorname{dom} f$. Then $\partial f(x)$ is nonempty and bounded.
 :::
 
@@ -62,7 +62,7 @@ is the normal cone of $C$ at $x$, which Chapter 3 studies (@exr:cvxf-normal-cone
 
 ## The calculus of subdifferentials
 
-::: proposition prop:cvxf-subdifferential-rules (Rules for subdifferentials)
+::: proposition prop:cvxf-subdifferential-rules (Rules for subdifferentials) {lean="none: the sum rule needs a separation argument for subdifferentials that Mathlib does not have"}
 Let $f_1, f_2$ be convex and finite on all of $\mathbb{R}^n$, and let $c > 0$.
 
 1. $\partial (c f_1)(x) = c \, \partial f_1(x)$.

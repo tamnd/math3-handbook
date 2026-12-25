@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.91pt" height="152.96pt" viewBox="0 0 333.91 152.96">
-<!-- figure n6-salg-opening from figs/N6/n6-salg-opening.py, function opening; fig:salg-opening -->
-<metadata id="m3-figure">{"name": "n6-salg-opening", "source": "figs/N6/n6-salg-opening.py", "function": "opening", "labels": ["fig:salg-opening"], "sha256": "ff96c35859574b2ebc817c7e57737c3592b73284afe6129fe1c9dc23a118a5b1"}</metadata>
+<!-- figure n6-salg-opening from figs/N6/n6-salg-opening.py, function opening; no label -->
+<metadata id="m3-figure">{"name": "n6-salg-opening", "source": "figs/N6/n6-salg-opening.py", "function": "opening", "labels": ["fig:salg-opening"], "sha256": "091d359b0095ce8cf61f616297a0f521f4937add202e9c75da197c215de842af", "alt": "(a) Rounded boxes A with the points 1, 2, 3, B with 4, 5, and C with 6, 7, 8. (b) A cube-shaped diagram: the empty set at the bottom, A, B, C above it, then A union B, A union C, B union C, and X at the top, joined by lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

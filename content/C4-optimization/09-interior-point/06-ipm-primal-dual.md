@@ -14,7 +14,7 @@ and in the same way $r_d^+ = (1 - \alpha_d) r_d$ when $y$ and $s$ move by the st
 
 At a point $(x, y, s)$ the affine step is the solution of @eq:ipm-newton-system with $\sigma = 0$. It aims at the solution of the linear program, and how far it can go tells how much $\mu$ can fall in this step. If it can go far, the target is small. The full affine step gives the products $(x_j + \Delta x_j^a)(s_j + \Delta s_j^a) = \Delta x_j^a \Delta s_j^a$, not $0$, and the corrector step removes this second-order term.
 
-::: algorithm alg:ipm-primal-dual (Mehrotra's predictor-corrector method)
+::: algorithm alg:ipm-primal-dual (Mehrotra's predictor-corrector method) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Input: $A$, $b$, $c$, a point with $x > 0$ and $s > 0$, and a tolerance $\varepsilon > 0$.
 1. repeat:
 2. | compute $r_p$, $r_d$ and $\mu = \langle x, s \rangle / n$; stop if $\mu$, $\lVert r_p \rVert$ and $\lVert r_d \rVert$ are below $\varepsilon$, relative to $b$ and $c$

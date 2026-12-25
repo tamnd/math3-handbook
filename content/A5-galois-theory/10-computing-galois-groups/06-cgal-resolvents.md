@@ -12,6 +12,9 @@ $$ R_F(y) = \prod_{k=1}^m \big(y - (\tau_kF)(\alpha_1, \dots, \alpha_n)\big) , $
 of degree $m = [S_n : H]$.
 :::
 
+::: lean def:cgal-resolvent
+:::
+
 Any $\sigma \in S_n$ permutes the cosets $\tau_kH$ by left multiplication. So the coefficients of $R_F$ are symmetric polynomials in the $\alpha_i$, and they lie in $K$ by @cor:splf-symmetric-roots. For $F = \delta = \prod_{i<j}(x_i - x_j)$ the stabilizer is $A_n$, the cosets give $\pm\delta$, and $R_F = y^2 - \delta^2$, which is $y^2 - \Delta$ for monic $f$. For $F = x_1x_2 + x_3x_4$ the stabilizer is the $D_4$ of @sec:cgal-quartics, and $R_F$ is the resolvent cubic.
 
 ::: proposition prop:cgal-resolvent-root (What a rational root of a resolvent says) {lean="none: the statement needs the action of the group of f on the roots in a fixed order, and the proof is left to a later pass"}

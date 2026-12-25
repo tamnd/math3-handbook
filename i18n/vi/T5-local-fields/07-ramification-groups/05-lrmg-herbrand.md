@@ -1,7 +1,7 @@
 ---
 title: "Nhóm thương và hàm Herbrand"
 source: content/T5-local-fields/07-ramification-groups/05-lrmg-herbrand.md
-source_hash: "9d05d5d0"
+source_hash: "07930227"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Tổng trong @eq:lrmg-quotient-sum là một trung bình, và một tích phân 
 ::: definition def:lrmg-herbrand (Hàm Herbrand)
 **Hàm Herbrand** của $L/K$ là
 $$ \varphi_{L/K}(u) = \int_0^u \frac{dt}{[G_0 : G_t]} \quad (u \geq 0) , \qquad \varphi_{L/K}(u) = u \quad (-1 \leq u \leq 0) . $$ {#eq:lrmg-herbrand}
+:::
+
+::: lean def:lrmg-herbrand
 :::
 
 Với $-1 < t \leq 0$, ta có $G_t = G_0$, nên cả hai phần dùng cùng một hàm dưới dấu tích phân. Hàm này liên tục và tăng ngặt, và hệ số góc của nó chỉ có thể giảm dần. Nó ánh xạ $[-1, \infty)$ lên $[-1, \infty)$, vì hệ số góc ít nhất là $\frac1{\lvert G_0 \rvert}$. Với một số nguyên $m \geq 0$, ta có

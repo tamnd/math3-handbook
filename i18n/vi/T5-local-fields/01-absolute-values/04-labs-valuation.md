@@ -1,7 +1,7 @@
 ---
 title: "Định giá"
 source: content/T5-local-fields/01-absolute-values/04-labs-valuation.md
-source_hash: "7afcb19f"
+source_hash: "da2a785f"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Các mức của một định giá $v$ với tập giá trị $\mathbb{Z}$. Đ�
 Cho $K$ là một trường có giá trị tuyệt đối phi Archimedes. Vành $\mathcal{O}_K$ là vành định giá của $K$. Trường $k = \mathcal{O}_K/\mathfrak{m}_K$ là **trường thặng dư của một trường có giá trị tuyệt đối** $K$. Ta viết $\bar x \in k$ cho lớp của $x \in \mathcal{O}_K$.
 :::
 
+::: lean def:labs-residue-field
+:::
+
 Với giá trị tuyệt đối tầm thường, $\mathcal{O}_K = K$, $\mathfrak{m}_K = 0$ và $k = K$.
 
 ::: example ex:labs-residue-fields (Ba trường thặng dư)
@@ -60,6 +63,9 @@ Xét trường hợp $a > 0$. Nếu $a \notin \Gamma$ thì có hai phần tử k
 Xét trường hợp $a = 0$. Với mỗi $\varepsilon > 0$, có $\gamma \in \Gamma$ với $0 < \gamma < \varepsilon$. Mọi khoảng có độ dài $\varepsilon$ đều chứa một bội của $\gamma$. Vậy $\Gamma$ trù mật.
 :::
 
+::: lean prop:labs-value-group
+:::
+
 Giá trị tuyệt đối được gọi là *rời rạc* nếu nó không tầm thường và $v(K^\times) = a\mathbb{Z}$ với $a > 0$. Khi đó ta có thể chọn nhân tử hằng số sao cho nhóm giá trị là $\mathbb{Z}$. Định giá đã chuẩn hóa này là một [[discrete-valuation|định giá rời rạc]], và ta viết $v_K$ cho nó. Một phần tử $\pi$ với $v_K(\pi) = 1$ là một [[uniformizer|phần tử đơn trị hóa]]. Mọi $x \in K^\times$ có dạng $x = \pi^nu$ với $n = v_K(x)$ và $\lvert u \rvert = 1$. Vành $\mathcal{O}_K$ là một vành định giá rời rạc, và các iđêan khác không của nó là $\pi^n\mathcal{O}_K$ với $n \geq 0$.
 
 Nếu nhóm giá trị trù mật thì không có phần tử đơn trị hóa nào.
@@ -85,6 +91,9 @@ Cho $\lvert x \rvert_1$ và $\lvert x \rvert_2$ là các giá trị tuyệt đ�
 1. Cả hai giá trị tuyệt đối đều không tầm thường, vì cả hai vành đều khác $K$. Cho $\lvert x \rvert_2 < 1$ và $x \neq 0$. Khi đó $\lvert x^{-1} \rvert_2 > 1$, nên $x^{-1} \notin \mathcal{O}_2$. Vậy $x^{-1} \notin \mathcal{O}_1$, và điều này có nghĩa là $\lvert x \rvert_1 < 1$. Vậy phần 3 của @prop:padl-equivalent đúng khi đổi chỗ hai giá trị tuyệt đối. Vậy chúng tương đương. Một lũy thừa của $\lvert x \rvert$ có cùng đĩa đơn vị, nên hai vành bằng nhau.
 
 2. Ta đã thấy rằng các giá trị tuyệt đối tương đương có cùng một vành. Ngược lại, cho $\mathcal{O}_1 = \mathcal{O}_2$. Nếu vành này khác $K$, ta dùng phần 1. Nếu nó là $K$ thì $\lvert x \rvert \leq 1$ và $\lvert x^{-1} \rvert \leq 1$ với mọi $x \neq 0$. Vậy cả hai giá trị tuyệt đối đều tầm thường, và chúng bằng nhau.
+:::
+
+::: lean prop:labs-same-ring
 :::
 
 Phần 1 nói rằng không có vành nào khác thuộc loại này nằm giữa $\mathcal{O}_1$ và $K$. Thực ra không có vành nào nằm thực sự giữa $\mathcal{O}_K$ và $K$. Cho $R \subseteq K$ là một vành chứa $\mathcal{O}_K$ và chứa thêm một phần tử $y$ ở ngoài vành đó. Khi đó $\lvert y \rvert > 1$. Với mỗi $x \in K$, có $n$ với $\lvert x \rvert \leq \lvert y \rvert^n$. Vậy $xy^{-n} \in \mathcal{O}_K$ và $x \in R$. Ta dùng điều này trong @exr:labs-rank-two để tìm các vành định giá không đến từ giá trị tuyệt đối nào.

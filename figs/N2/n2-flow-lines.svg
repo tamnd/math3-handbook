@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="177.02pt" viewBox="0 0 357.18 177.02">
 <!-- figure n2-flow-lines from figs/N2/n2-flow-lines.py, function flow; fig:li-flow-lines -->
-<metadata id="m3-figure">{"name": "n2-flow-lines", "source": "figs/N2/n2-flow-lines.py", "function": "flow", "labels": ["fig:li-flow-lines"], "sha256": "f7495262f5d051562cfcb9b20d3184208c891b244de72c6f6cc1156c36591192", "alt": "Two panels with grey arrows. (a) Five circles about the origin, each with an arrow head that shows the counterclockwise direction. (b) Hyperbolas in the four quadrants and the two axes; the arrow heads show motion in along the vertical axis and out along the horizontal axis."}</metadata>
+<metadata id="m3-figure">{"name": "n2-flow-lines", "source": "figs/N2/n2-flow-lines.py", "function": "flow", "labels": ["fig:li-flow-lines"], "sha256": "a7675c3045064b8dd06c80fd3c318f5a5d977498f1dbd8e12a933291743bf485", "alt": "Two panels with grey arrows. (a) Four circles about the origin, each with an arrow head that shows the counterclockwise direction. (b) Hyperbolas in the four quadrants and the two axes; the arrow heads show motion in along the vertical axis and out along the horizontal axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

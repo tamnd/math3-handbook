@@ -1,0 +1,3 @@
+# The alt text of figs/G17/g17-kazh-torus.py in Vietnamese.
+alt:
+  g17-kazh-torus: "Ba khung, mỗi khung có một hình vuông nét đứt cạnh 1 và một hình vuông Q cạnh một phần hai ở giữa. (a) Góc phần tư thứ nhất và thứ ba của Q được tô đậm và có nhãn E cộng, hai góc phần tư kia được tô nhạt và có nhãn E trừ. (b) Bốn hình bình hành trong góc phần tư thứ nhất và thứ ba, hai hình cho mỗi ma trận u và l, chỉ gặp nhau dọc theo đường chéo. (c) Cùng hình vẽ đó cho các ma trận nghịch đảo trong góc phần tư thứ hai và thứ tư."

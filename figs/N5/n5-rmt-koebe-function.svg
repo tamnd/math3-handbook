@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.72pt" height="169.85pt" viewBox="0 0 357.72 169.85">
 <!-- figure n5-rmt-koebe-function from figs/N5/n5-rmt-koebe-function.py, function koebe_function; fig:rmt-koebe-function -->
-<metadata id="m3-figure">{"name": "n5-rmt-koebe-function", "source": "figs/N5/n5-rmt-koebe-function.py", "function": "koebe_function", "labels": ["fig:rmt-koebe-function"], "sha256": "430ef2c5dc5959866a1f5b665d3ee6946c2d9f0bb3b76f09fb71f60478915591", "alt": "Two panels. On the left, the unit disc with four circles about the centre and twelve radii. On the right, the plane with a thick ray along the negative real axis from -1/4 to the left edge, nested closed curves around the origin that stretch far to the right, arcs that leave the origin and run out of the window, and a small dashed circle of radius 1/4 about the origin that touches the end of the ray."}</metadata>
+<metadata id="m3-figure">{"name": "n5-rmt-koebe-function", "source": "figs/N5/n5-rmt-koebe-function.py", "function": "koebe_function", "labels": ["fig:rmt-koebe-function"], "sha256": "4c401ded2f57f3ff849c4f06d15a7798c2febfa195af03e6e20787d1558bfb85", "alt": "Two panels. On the left, the unit disc with four circles about the centre and twelve radii. On the right, the plane with a thick ray along the negative real axis from -1/4 to the left edge, nested closed curves around the origin that stretch far to the right, arcs that leave the origin and bend back to the ray or run out of the window, and a small dashed circle of radius 1/4 about the origin that touches the end of the ray."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

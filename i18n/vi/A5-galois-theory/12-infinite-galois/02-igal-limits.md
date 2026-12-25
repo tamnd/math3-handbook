@@ -1,7 +1,7 @@
 ---
 title: Giới hạn ngược và nhóm profinite
 source: content/A5-galois-theory/12-infinite-galois/02-igal-limits.md
-source_hash: "b0c0bfdd"
+source_hash: "37ad2386"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ $$ \varprojlim G_i = \Big\{ (g_i)_{i \in I} \in \prod_{i \in I} G_i : \pi_{ij}(g
 của tích. Ánh xạ $\pi_i \colon \varprojlim G_i \to G_i$ lấy thành phần thứ $i$.
 :::
 
+::: lean def:igal-inverse-limit
+:::
+
 Điều kiện $\pi_{ij}(g_j) = g_i$ đóng với phép nhân và phép lấy nghịch đảo, vì mỗi $\pi_{ij}$ là một đồng cấu. Vậy giới hạn ngược là một nhóm con. Theo cùng cách đó, một hệ ngược các vành, với các đồng cấu vành, có giới hạn ngược là một vành.
 
 ::: definition def:igal-profinite-group (Nhóm profinite)
 Một **nhóm profinite** là một nhóm có dạng $\varprojlim G_i$ với một hệ ngược các nhóm hữu hạn $G_i$, cùng với các hạt nhân của các ánh xạ $\pi_i$.
+:::
+
+::: lean def:igal-profinite-group
 :::
 
 Các hạt nhân quan trọng vì chúng cho nhóm hình dạng của nó. Hai phần tử gần nhau khi chúng trùng nhau trong nhiều $G_i$, tức là khi thương của chúng nằm trong một hạt nhân nhỏ. @sec:igal-krull biến điều này thành một tôpô.

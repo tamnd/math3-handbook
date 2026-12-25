@@ -1,7 +1,7 @@
 ---
 title: "Phức có lọc"
 source: content/A10-homological-algebra/09-double-filtered/02-dbcx-filtered.md
-source_hash: "11c4963e"
+source_hash: "df9393c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một **phức có lọc** là một phức $C$ với các phức con $F^pC$ v�
 3. *vét cạn* khi $\bigcup_p F^pC = C$.
 
 Một cấu xạ của các phức có lọc là một cấu xạ phức $f\colon C \to C'$ với $f(F^pC) \subseteq F^pC'$ với mọi $p$.
+:::
+
+::: lean def:dbcx-filtered
 :::
 
 Các số $s$ và $t$ có thể phụ thuộc vào $n$. Một bộ lọc bị chặn thì bị chặn dưới và vét cạn. @fig:dbcx-filtration cho thấy các tầng. Bộ lọc của $C$ cho một bộ lọc của đối đồng điều:

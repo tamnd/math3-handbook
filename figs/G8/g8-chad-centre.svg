@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.96pt" height="172.9pt" viewBox="0 0 370.96 172.9">
 <!-- figure g8-chad-centre from figs/G8/g8-chad-centre.py, function picture; fig:chad-centre -->
-<metadata id="m3-figure">{"name": "g8-chad-centre", "source": "figs/G8/g8-chad-centre.py", "function": "picture", "labels": ["fig:chad-centre"], "sha256": "01bbd117974e89395a475410894faac0bdd256a1124de75f525a5dc86c6c418d", "alt": "On the left a disc with five points. A circle passes through three of them and contains the others. A path that turns often leads from one point to the centre of the circle. On the right a falling curve with many small steps below a straight falling line."}</metadata>
+<metadata id="m3-figure">{"name": "g8-chad-centre", "source": "figs/G8/g8-chad-centre.py", "function": "picture", "labels": ["fig:chad-centre"], "sha256": "1044061af1e086a9e29aac4ea0088431e448c618273f825ff8321a5addb1481c", "alt": "On the left a disc with five points. A circle passes through three of them and contains the others. A path that turns often leads from one point to the centre of the circle. On the right a curve that falls with many small jags up and down, below a straight dashed falling line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

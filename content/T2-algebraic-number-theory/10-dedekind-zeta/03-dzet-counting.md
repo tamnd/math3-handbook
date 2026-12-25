@@ -23,7 +23,7 @@ Such a set has a volume in the sense of @sec:geon-minkowski. To see this, divide
 
 For $t > 0$ let $tD = \{ tx : x \in D \}$.
 
-::: theorem thm:dzet-lattice-count (Lattice points in a large body)
+::: theorem thm:dzet-lattice-count (Lattice points in a large body) {lean="none: Mathlib has the limit, but not the error term"}
 Let $D \subset \mathbb{R}^n$ be a bounded set with a Lipschitz boundary, and let $\Lambda$ be a lattice in $\mathbb{R}^n$. Then there is a constant $C$ such that for all real $t \geq 1$
 $$ \left\lvert \#(\Lambda \cap tD) - \frac{v(D)}{\operatorname{covol}(\Lambda)}\,t^n \right\rvert \leq C\,t^{n-1} . $$
 :::
@@ -40,9 +40,6 @@ $$ tL\,\frac{\sqrt{n-1}}{k} \leq 2L\sqrt{n-1} = \delta . $$
 In a set of diameter at most $\delta$, each coordinate takes values in an interval of length $\delta$. The integer parts of these values are at most $\delta + 2$ different integers. So the set meets at most $(\delta + 2)^n$ cells. Therefore
 $$ N_2 - N_1 \leq J \cdot k^{n-1} \cdot (\delta + 2)^n \leq J(\delta + 2)^n\,t^{n-1} , $$
 and $C = J(\delta + 2)^n$ does not depend on $t$.
-:::
-
-::: lean thm:dzet-lattice-count
 :::
 
 @fig:dzet-count shows the proof. The theorem has no condition on the position of $0$, and $D$ need not be convex. For small $t$ the bound can fail: if $0 \in D$, then $0 \in tD$ for all $t$, but for $n \geq 2$ the right side tends to $0$.

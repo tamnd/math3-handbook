@@ -12,6 +12,9 @@ G1 defined a homotopy as a continuous map $H \colon X \times [0, 1] \to Y$ (@def
 Let $F, G \colon M \to N$ be smooth maps. A **smooth homotopy** from $F$ to $G$ is a smooth map $H \colon M \times \mathbb{R} \to N$ with $H(p, 0) = F(p)$ and $H(p, 1) = G(p)$ for all $p \in M$. The maps $F$ and $G$ are **smoothly homotopic** when there is a smooth homotopy from $F$ to $G$. We write $H_t = H(\cdot, t)$.
 :::
 
+::: lean def:pou-smooth-homotopy
+:::
+
 The values of $H$ for $t$ outside $[0, 1]$ play no role, and we can make them constant. With the step $h$ of @eq:pou-step, the map $\tilde{H}(p, t) = H\big( p, h(3t - 1) \big)$ is again a smooth homotopy from $F$ to $G$. It equals $F$ for $t \le 1/3$ and $G$ for $t \ge 2/3$, so it is stationary near the two ends of $[0, 1]$. With such homotopies, being smoothly homotopic is an equivalence relation (@exr:pou-homotopy-relation): two homotopies that are stationary at the ends can be joined into one smooth map.
 
 Two maps $F, G \colon M \to \mathbb{R}^k$ are smoothly homotopic by $H(p, t) = (1 - t) F(p) + t G(p)$. For maps into a sphere this formula can leave the sphere, and some maps of $S^n$ to itself are not smoothly homotopic. @sec:pou-degree-mod-2 finds an invariant that tells them apart.
@@ -24,6 +27,9 @@ Let $Z$ be an embedded submanifold of $N$ (@def:sie-embedded-submanifold). For $
 A smooth map $F \colon M \to N$ is **transverse** to an embedded submanifold $Z \subseteq N$ when
 $$ dF_p(T_pM) + T_{F(p)}Z = T_{F(p)}N \qquad \text{for each } p \in F^{-1}(Z) . $$ {#eq:pou-transverse}
 We write $F \pitchfork Z$. Two embedded submanifolds $M, Z$ of $N$ are transverse when the inclusion of $M$ is transverse to $Z$, that is, $T_qM + T_qZ = T_qN$ at each $q \in M \cap Z$.
+:::
+
+::: lean def:pou-transverse
 :::
 
 The condition is about the points of $F^{-1}(Z)$ only. If $F(M)$ misses $Z$, then $F \pitchfork Z$. Three examples show the range of the definition.

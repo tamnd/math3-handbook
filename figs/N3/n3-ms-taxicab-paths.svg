@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.63pt" height="139.31pt" viewBox="0 0 174.63 139.31">
 <!-- figure n3-ms-taxicab-paths from figs/N3/n3-ms-taxicab-paths.py, function taxicab; fig:ms-taxicab-paths -->
-<metadata id="m3-figure">{"name": "n3-ms-taxicab-paths", "source": "figs/N3/n3-ms-taxicab-paths.py", "function": "taxicab", "labels": ["fig:ms-taxicab-paths"], "sha256": "4bdc658a0ea49765adc398464e17411a74fc0f4b4e474aa9264adaa037f97afd", "alt": "A grid of streets five blocks wide and four blocks high. The points p at (0, 0) and q at (4, 3) are marked. Four staircase paths from p to q are drawn in four colours, each going only right and up along the streets, each of length 7. A dashed straight segment from p to q, of length 5, crosses the blocks."}</metadata>
+<metadata id="m3-figure">{"name": "n3-ms-taxicab-paths", "source": "figs/N3/n3-ms-taxicab-paths.py", "function": "taxicab", "labels": ["fig:ms-taxicab-paths"], "sha256": "511562f7bb15970c565ab5e02e15a48f20081cfc6b33addf505b879e02100671", "alt": "A grid of streets four blocks wide and three blocks high. The points p at (0, 0) and q at (4, 3) are marked. Four staircase paths from p to q are drawn in four colours, each going only right and up along the streets, each of length 7. A dashed straight segment from p to q, of length 5, crosses the blocks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

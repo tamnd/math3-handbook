@@ -24,6 +24,9 @@ Let gluing data $(X_i, U_{ij}, \varphi_{ij})$ for schemes be given.
 4. This is part 2 for $Y = \operatorname{Spec} A$.
 :::
 
+::: lean thm:schm-glue
+:::
+
 By @thm:aff-adjunction the $\pi_i$ in part 4 are ring homomorphisms $A \to \Gamma(X_i, \mathcal{O}_{X_i})$. So the condition says that the transition maps are $A$-linear.
 
 ## Two gluings of two lines

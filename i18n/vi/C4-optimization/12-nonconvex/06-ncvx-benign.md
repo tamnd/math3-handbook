@@ -1,7 +1,7 @@
 ---
 title: "Các bài toán không lồi lành tính"
 source: content/C4-optimization/12-nonconvex/06-ncvx-benign.md
-source_hash: "1cf2cdec"
+source_hash: "bd75c0f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một điểm $x$ của mặt cầu là một điểm tới hạn của $R$ trê
 $$ \nabla_S R(x) = 2 \big( Ax - R(x) x \big) , $$ {#eq:ncvx-sphere-gradient}
 là gradient của $R$ trên mặt cầu. Ta kiểm tra bậc hai dọc theo các đường tròn lớn: một điểm tới hạn $x$ là một yên ngựa ngặt của bài toán cực đại hóa nếu có một đường tròn lớn nào đó đi qua $x$ mà trên đó $R$ có đạo hàm bậc hai dương tại $x$.
 
-::: theorem thm:ncvx-rayleigh-landscape (Thương Rayleigh là lành tính)
+::: theorem thm:ncvx-rayleigh-landscape (Thương Rayleigh là lành tính) {lean="none: các điểm tới hạn trên mặt cầu cần nhân tử Lagrange và định lý phổ ở một dạng dài để dùng"}
 Cho $A$ đối xứng với các trị riêng phân biệt $\lambda_1 > \lambda_2 > \dots > \lambda_n$ và các vectơ riêng đơn vị $v_1, \dots, v_n$. Trên mặt cầu đơn vị:
 
 1. các điểm tới hạn của $R(x) = x^{\mathsf T} A x$ là $2n$ điểm $\pm v_i$;
@@ -52,7 +52,7 @@ Thương Rayleigh của ma trận $A$ với các hàng $(2, 1, 0)$, $(1, 3, 1)$ 
 
 Phương pháp tăng gradient có chiếu trên mặt cầu đi một bước $t$ theo @eq:ncvx-sphere-gradient rồi quay về mặt cầu: $x \leftarrow y/\lVert y \rVert$ với $y = x + 2t(Ax - R(x)x)$. Cho $R(x) > 0$, và lấy bước $t = 1/(2R(x))$. Khi đó $y = Ax/R(x)$, và bước lặp là $x \leftarrow Ax/\lVert Ax \rVert$, tức phương pháp lũy thừa.
 
-::: algorithm alg:ncvx-power (Phương pháp lũy thừa)
+::: algorithm alg:ncvx-power (Phương pháp lũy thừa) {lean="none: thủ tục làm việc với các số dấu phẩy động và một dung sai, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: một ma trận đối xứng $A$, một điểm xuất phát $x_0 \ne 0$ và một dung sai $\varepsilon > 0$.
 1. đặt $x = x_0/\lVert x_0 \rVert$
 2. lặp lại:
@@ -90,7 +90,7 @@ Cho $M$ là một ma trận cỡ $m \times n$ và $r \ge 1$. Viết một ma tr�
 $$ f(U, V) = \lVert U V^{\mathsf T} - M \rVert_F^2 . $$ {#eq:ncvx-factorization}
 Định lý Eckart-Young-Mirsky cho giá trị cực tiểu: phân tích giá trị kỳ dị bị cắt cụt $M_r = \sum_{i \le r} \sigma_i u_i v_i^{\mathsf T}$. Hàm $f$ không lồi, và các điểm cực tiểu của nó không cô lập: $(UG, VG^{-\mathsf T})$ có cùng giá trị với mọi ma trận khả nghịch $G$ cỡ $r \times r$.
 
-::: proposition prop:ncvx-baldi-hornik (Baldi và Hornik)
+::: proposition prop:ncvx-baldi-hornik (Baldi và Hornik) {lean="none: Mathlib không có kết quả về cảnh quan của phân tích ma trận thành tích, và chứng minh cần phân tích giá trị kỳ dị"}
 Cho các giá trị kỳ dị khác không của $M$ phân biệt, và cho $r$ không vượt quá hạng của $M$. Mọi điểm cực tiểu địa phương $(U, V)$ của @eq:ncvx-factorization đều là điểm cực tiểu toàn cục, với $UV^{\mathsf T} = M_r$. Tại mọi điểm tới hạn khác, $UV^{\mathsf T} = \sum_{i \in I} \sigma_i u_i v_i^{\mathsf T}$ với một tập $I$ gồm không quá $r$ chỉ số khác $\{1, \dots, r\}$, và điểm đó là một điểm yên ngựa.
 :::
 

@@ -10,6 +10,9 @@ To compute $H^i(X, \mathcal{F})$ we need acyclic sheaves that we can recognize o
 A sheaf $\mathcal{F}$ on $X$ is a **flasque sheaf** when the restriction $\mathcal{F}(X) \to \mathcal{F}(U)$ is onto for every open set $U \subseteq X$.
 :::
 
+::: lean def:drvf-flasque
+:::
+
 If $\mathcal{F}$ is flasque, then so is $\mathcal{F}|_U$ for each open set $U$: a section on $V \subseteq U$ extends to $X$, and so to $U$. Every sheaf is contained in a flasque one. The sheaf $\prod_{x \in X} x_\ast\mathcal{F}_x$ has the sections $\prod_{x \in U} \mathcal{F}_x$ on $U$, and a section over $U$ extends by $0$. The germs give a mono from $\mathcal{F}$ into it. So every sheaf has a flasque resolution, that is, a resolution as in @thm:drvf-acyclic whose terms are flasque sheaves. The name is French for "slack".
 
 ::: lemma lem:drvf-flasque-sequence (Flasque kernels)
@@ -26,6 +29,9 @@ Let $0 \to \mathcal{F} \to \mathcal{G} \xrightarrow{p} \mathcal{H} \to 0$ be an 
 *Part 2.* The composite $\mathcal{G}(X) \to \mathcal{G}(U) \to \mathcal{H}(U)$ is onto by part 1. It factors through $\mathcal{H}(X)$, so $\mathcal{H}(X) \to \mathcal{H}(U)$ is onto.
 
 *Part 3.* Let $\mathcal{I}$ be injective, and let $u\colon \mathcal{I} \to \mathcal{P}$ be a mono into a flasque sheaf. Since $\mathcal{I}$ is injective, there is $r\colon \mathcal{P} \to \mathcal{I}$ with $ru = 1$. For $s \in \mathcal{I}(U)$ extend $u(s)$ to $t \in \mathcal{P}(X)$. Then $r(t)|_U = r(u(s)) = s$.
+:::
+
+::: lean lem:drvf-flasque-sequence
 :::
 
 ::: figure fig:drvf-flasque {fig=a10-drvf-flasque width=0.95}
@@ -55,6 +61,9 @@ The first map is $\alpha \mapsto (\alpha|_U, \alpha|_V)$, and the second map is 
 Let $\mathcal{F} \to \mathcal{G}$ be a flasque resolution. The sequences
 $$ 0 \to \mathcal{G}^n(X) \to \mathcal{G}^n(U) \oplus \mathcal{G}^n(V) \to \mathcal{G}^n(U \cap V) \to 0 , $$
 with the maps $s \mapsto (s|_U, s|_V)$ and $(s, t) \mapsto s|_{U \cap V} - t|_{U \cap V}$, are exact. At the first two places this is the sheaf condition for the cover by $U$ and $V$. At the last place each section extends to $U$, since $\mathcal{G}^n$ is flasque. So we have a short exact sequence of complexes. Its long exact sequence is the claim, by @thm:drvf-flasque.
+:::
+
+::: lean thm:drvf-mayer-vietoris
 :::
 
 This is the **Mayer-Vietoris sequence for sheaves**.

@@ -8,11 +8,17 @@ By @cor:lunr-inertia-field the second step $L/L_0$ of an extension has $f = 1$. 
 A finite extension $L/K$ of complete fields with a discrete valuation is a **totally ramified extension** if $f(L/K) = 1$. Then $e(L/K) = [L : K]$.
 :::
 
+::: lean def:lunr-totally-ramified
+:::
+
 In the opening each of the six ramified fields came from a polynomial of the same form.
 
 ::: definition def:lunr-eisenstein (Eisenstein polynomial over a valued field)
 An **Eisenstein polynomial** over $K$ is a monic polynomial
 $$ g(x) = x^n + a_{n - 1}x^{n - 1} + \dots + a_1x + a_0 , \qquad v_K(a_i) \geq 1 \text{ for all } i , \quad v_K(a_0) = 1 . $$ {#eq:lunr-eisenstein}
+:::
+
+::: lean def:lunr-eisenstein
 :::
 
 For $K = \mathbb{Q}_p$ and integers $a_i$ these are the monic polynomials in [[eisenstein-criterion|Eisenstein's criterion]] (A4, @thm:irrt-eisenstein). There they are a tool to show that a polynomial is irreducible. Here they describe a whole class of extensions.
@@ -23,7 +29,7 @@ The Newton polygon of an Eisenstein polynomial has one side, from $(0, 1)$ to $(
 Left: the Newton polygon of the Eisenstein polynomial $x^5 + 2x^3 + 4x + 2$ over $\mathbb{Q}_2$. All points except the ends are above the side, whose slope is $-\frac15$. Right: the valuations of the powers of a root $\Pi$. The elements $1, \Pi, \dots, \Pi^4$ fill the levels between $1$ and $\pi$, so they are a basis of the integers.
 :::
 
-::: theorem thm:lunr-eisenstein (Totally ramified extensions)
+::: theorem thm:lunr-eisenstein (Totally ramified extensions) {lean="none: this library has only the irreducibility of an Eisenstein polynomial, not the extension and its ring of integers"}
 Let $K$ be complete with a discrete valuation, and $n \geq 1$.
 
 1. Let $g(x)$ be an Eisenstein polynomial of degree $n$ over $K$ with a root $\Pi \in \bar K$, and $L = K(\Pi)$. Then $g(x)$ is irreducible, $L/K$ is totally ramified of degree $n$, $\Pi$ is a uniformizer of $L$, and $\mathcal{O}_L = \mathcal{O}_K[\Pi]$.

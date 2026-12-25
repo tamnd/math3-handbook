@@ -28,6 +28,9 @@ The levels of a valuation $v$ with the values $\mathbb{Z}$. The disc $v \geq 0$ 
 Let $K$ be a nonarchimedean valued field. The ring $\mathcal{O}_K$ is the valuation ring of $K$. The field $k = \mathcal{O}_K/\mathfrak{m}_K$ is the **residue field of a valued field** $K$. We write $\bar x \in k$ for the class of $x \in \mathcal{O}_K$.
 :::
 
+::: lean def:labs-residue-field
+:::
+
 For the trivial absolute value $\mathcal{O}_K = K$, $\mathfrak{m}_K = 0$ and $k = K$.
 
 ::: example ex:labs-residue-fields (Three residue fields)
@@ -56,6 +59,9 @@ Let $a > 0$. If $a \notin \Gamma$, there are two different elements of $\Gamma$ 
 Let $a = 0$. For each $\varepsilon > 0$ there is $\gamma \in \Gamma$ with $0 < \gamma < \varepsilon$. The multiples of $\gamma$ meet every interval of length $\varepsilon$. So $\Gamma$ is dense.
 :::
 
+::: lean prop:labs-value-group
+:::
+
 The absolute value is called *discrete* if it is not trivial and $v(K^\times) = a\mathbb{Z}$ with $a > 0$. Then we can choose the constant factor so that the value group is $\mathbb{Z}$. This normalized valuation is a [[discrete-valuation|discrete valuation]], and we write $v_K$ for it. An element $\pi$ with $v_K(\pi) = 1$ is a [[uniformizer]]. Every $x \in K^\times$ is $x = \pi^nu$ with $n = v_K(x)$ and $\lvert u \rvert = 1$. The ring $\mathcal{O}_K$ is a discrete valuation ring, and its nonzero ideals are $\pi^n\mathcal{O}_K$ with $n \geq 0$.
 
 If the value group is dense, there is no uniformizer.
@@ -81,6 +87,9 @@ Let $\lvert x \rvert_1$ and $\lvert x \rvert_2$ be nonarchimedean absolute value
 1. Both absolute values are nontrivial, since neither ring is $K$. Let $\lvert x \rvert_2 < 1$ and $x \neq 0$. Then $\lvert x^{-1} \rvert_2 > 1$, so $x^{-1} \notin \mathcal{O}_2$. Hence $x^{-1} \notin \mathcal{O}_1$, and this means $\lvert x \rvert_1 < 1$. So part 3 of @prop:padl-equivalent holds, with the two absolute values exchanged. So they are equivalent. A power of $\lvert x \rvert$ has the same unit disc, so the rings are equal.
 
 2. We have seen that equivalent absolute values have the same ring. Conversely let $\mathcal{O}_1 = \mathcal{O}_2$. If this ring is not $K$, we use part 1. If it is $K$, then $\lvert x \rvert \leq 1$ and $\lvert x^{-1} \rvert \leq 1$ for all $x \neq 0$. So both absolute values are trivial, and they are equal.
+:::
+
+::: lean prop:labs-same-ring
 :::
 
 Part 1 says that no other ring of this kind lies between $\mathcal{O}_1$ and $K$. In fact no ring at all lies strictly between $\mathcal{O}_K$ and $K$. Let $R \subseteq K$ be a ring that contains $\mathcal{O}_K$ and one more element $y$, so $\lvert y \rvert > 1$. For each $x \in K$ there is $n$ with $\lvert x \rvert \leq \lvert y \rvert^n$. So $xy^{-n} \in \mathcal{O}_K$ and $x \in R$. We use this in @exr:labs-rank-two to find valuation rings that no absolute value gives.

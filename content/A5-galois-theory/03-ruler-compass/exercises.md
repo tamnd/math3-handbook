@@ -55,6 +55,9 @@ example (n : ℕ) : ¬ (3 ∣ 2 ^ n) := by
 ```
 :::
 
+::: lean exr:rcc-lean-power-of-two
+:::
+
 ::: exercise exr:rcc-phi-power-two {level=3}
 Let $n \geq 3$. Show that $\varphi(n)$ is a power of 2 exactly when $n = 2^k p_1 \cdots p_r$ with $p_1, \dots, p_r$ distinct Fermat primes. (Use $\varphi(n) = \prod p^{a-1}(p - 1)$ over the prime powers $p^a$ that divide $n$ exactly.)
 :::

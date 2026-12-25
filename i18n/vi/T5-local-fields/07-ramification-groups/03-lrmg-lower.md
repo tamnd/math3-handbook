@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm phân nhánh"
 source: content/T5-local-fields/07-ramification-groups/03-lrmg-lower.md
-source_hash: "b70bf450"
+source_hash: "9352dd89"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,9 +15,12 @@ trong đó $i_G(1) = \infty$. Với một số thực $u \geq -1$, **nhóm phân
 $$ G_u = \{\sigma \in G : i_G(\sigma) \geq u + 1\} . $$ {#eq:lrmg-group}
 :::
 
+::: lean def:lrmg-group
+:::
+
 Nếu $i \geq -1$ là một số nguyên thì $G_i$ gồm các $\sigma$ sao cho $\sigma(y) \equiv y \pmod{\Pi^{i + 1}}$ với mọi $y \in \mathcal{O}_L$. Đó là các tự đẳng cấu tác động như ánh xạ đồng nhất trên $\mathcal{O}_L/\Pi^{i + 1}\mathcal{O}_L$. Các số $i_G(\sigma)$ là số nguyên, nên $G_u = G_i$ khi $i - 1 < u \leq i$. Các số thực $u$ không cho nhóm mới nào, nhưng chúng có ích từ @sec:lrmg-herbrand trở đi.
 
-::: proposition prop:lrmg-lower (Các tính chất đầu tiên)
+::: proposition prop:lrmg-lower (Các tính chất đầu tiên) {lean="none: thư viện này chỉ có dãy lồng nhau của các nhóm rẽ nhánh"}
 1. Nếu $\mathcal{O}_L = \mathcal{O}_K[x]$ thì $i_G(\sigma) = v_L(\sigma(x) - x)$ với mỗi $\sigma \in G$.
 2. Với $\sigma, \tau \in G$, ta có $i_G(\sigma\tau) \geq \min(i_G(\sigma), i_G(\tau))$ và $i_G(\tau\sigma\tau^{-1}) = i_G(\sigma)$.
 3. Các $G_i$ là các nhóm con chuẩn tắc của $G$ với $G = G_{-1} \supseteq G_0 \supseteq G_1 \supseteq \cdots$, và $G_i = 1$ với mọi $i$ đủ lớn.
@@ -46,6 +49,9 @@ Nhóm $G_0$ là *nhóm quán tính* của $L/K$. Với các trường số, T2 �
 
 ::: definition def:lrmg-wild (Nhóm quán tính hoang dã và các điểm nhảy)
 Nhóm $G_1$ là **nhóm quán tính hoang dã** của $L/K$. Một số thực $t \geq -1$ là một **điểm nhảy phân nhánh** của $L/K$ theo cách đánh số dưới nếu $G_t \neq G_{t + \varepsilon}$ với mọi $\varepsilon > 0$.
+:::
+
+::: lean def:lrmg-wild
 :::
 
 Vậy các điểm nhảy theo cách đánh số dưới là các số nguyên $i_G(\sigma) - 1$ với $\sigma \neq 1$. Một điểm nhảy là vị trí cuối cùng mà ở đó một nhóm của dãy còn giữ đủ các phần tử của nó. Trong tiếng Anh, ngoài từ *break* người ta còn dùng từ *jump*.

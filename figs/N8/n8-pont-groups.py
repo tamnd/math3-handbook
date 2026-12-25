@@ -12,9 +12,9 @@ PI = math.pi
 assert [n for n in range(-3, 4) if abs(n) < 0.5] == [0]
 assert [j for j in range(8) if min(j, 8 - j) < 0.5] == [0]
 
-ALT = ("Left: a line with marks from -3 to 3 on which the interval from -1/2 to 1/2 is highlighted, and below it "
-       "separate dots at the integers with the dot at 0 highlighted. Right: a circle on which a short arc around "
-       "the point 0 is highlighted, and eight points of a circle with the point 0 highlighted.")
+ALT = ("Left: a line on which the point 0 and the interval from -1/2 to 1/2 around it are highlighted, and below it "
+       "separate dots at the integers from -3 to 3 with the dot at 0 highlighted. Right: a circle on which a short "
+       "arc around the point 0 is highlighted, and eight points of a circle with the point 0 highlighted.")
 
 
 def on(c, a, r=1.0):

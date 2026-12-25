@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/09-weights/exercises.md
-source_hash: "3c7657df"
+source_hash: "82082b8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,6 +83,9 @@ Biến đổi Hilbert rời rạc của một dãy $x$ là $\frac1\pi \sum_{j \n
 
 ::: exercise exr:hwt-lean {level=2 lean=true}
 Cho $w_1, \dots, w_n > 0$ với $n \ge 1$. Chứng minh trong Lean rằng tích của trung bình của các $w_i$ và trung bình của các $\frac{1}{w_i}$ ít nhất là $1$, và nó bằng $1$ khi và chỉ khi mọi $w_i$ bằng nhau.
+:::
+
+::: lean exr:hwt-lean
 :::
 
 ## Cùng trao đổi

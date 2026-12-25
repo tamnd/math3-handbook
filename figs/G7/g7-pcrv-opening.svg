@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.58pt" height="223.08pt" viewBox="0 0 367.58 223.08">
 <!-- figure g7-pcrv-opening from figs/G7/g7-pcrv-opening.py, function opening; fig:pcrv-opening -->
-<metadata id="m3-figure">{"name": "g7-pcrv-opening", "source": "figs/G7/g7-pcrv-opening.py", "function": "opening", "labels": ["fig:pcrv-opening"], "sha256": "037bfc4fbc3b095169e7458a2e4f195db7a2045a9217cb69639239c6042e67cd", "alt": "Six curves with a marked point. First row: a curve that crosses itself in the point, a curve to the right of the isolated point, and a curve with a cusp. Second row: two branches that touch in the point, three loops that meet in it, and a curve with a flat minimum there."}</metadata>
+<metadata id="m3-figure">{"name": "g7-pcrv-opening", "source": "figs/G7/g7-pcrv-opening.py", "function": "opening", "labels": ["fig:pcrv-opening"], "sha256": "ad955ae78513270c371de98163aa8e5c26510742bee3f0644497a10b861b9592", "alt": "Six curves with a marked point. First row: a curve that crosses itself in the point, a curve to the right of the isolated point, and a curve with a cusp. Second row: two branches that touch in the point, three loops that meet in it, and a curve like a wide V, slightly rounded, with its lowest point there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

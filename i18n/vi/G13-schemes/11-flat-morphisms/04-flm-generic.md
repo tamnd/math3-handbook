@@ -1,7 +1,7 @@
 ---
 title: "Tính tự do tổng quát và các ánh xạ mở"
 source: content/G13-schemes/11-flat-morphisms/04-flm-generic.md
-source_hash: "fd19071f"
+source_hash: "3c8a7c94"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Cho $S$ là một lược đồ Noether địa phương và $f : X \to S$ là m�
 Tập $U$ là một hợp của các tập mở afin được ánh xạ vào các tập mở afin của $S$, và $f(U)$ là hợp của các ảnh. Thu hẹp của $f$ lên một tập mở là phẳng. Vậy ta có thể giả sử rằng $X = U = \operatorname{Spec} B$ và $S = \operatorname{Spec} A$, trong đó $A$ là Noether và $B$ có kiểu hữu hạn trên $A$.
 
 Theo định lý Chevalley (@thm:mph-chevalley), $f(X)$ là xây dựng được. Vậy phần bù $Z = S \setminus f(X)$ của nó là xây dựng được. Ta khẳng định rằng $Z$ ổn định qua đặc biệt hóa. Cho $\mathfrak{p}_0 \in Z$ và $\mathfrak{p}_1 \supseteq \mathfrak{p}_0$. Giả sử $\mathfrak{p}_1$ là ảnh của một iđêan nguyên tố $\mathfrak{q}_1$ của $B$. Khi đó theo tính đi xuống (@thm:flt-going-down), có một $\mathfrak{q}_0 \subseteq \mathfrak{q}_1$ nằm trên $\mathfrak{p}_0$. Điều này mâu thuẫn với $\mathfrak{p}_0 \in Z$. Vậy $\mathfrak{p}_1 \in Z$. Một tập xây dựng được của một lược đồ Noether mà ổn định qua đặc biệt hóa thì đóng (@exr:mph-specialization). Vậy $f(X)$ là mở.
+:::
+
+::: lean thm:flm-open
 :::
 
 Giả thiết Noether được dùng hai lần: trong định lý Chevalley và trong bước cuối cùng. Với một đáy bất kỳ, chỉ cần $f$ phẳng và trình bày hữu hạn địa phương [@grothendieck1965, Théorème 2.4.6]. Ta không chứng minh điều này.

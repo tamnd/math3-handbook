@@ -37,6 +37,9 @@ On a finite space the program computes stalks and germs by the third instance, w
 3. for a section $s \in F(U)$ with $x \in U$, return the germ $[s]_x = s|_{U_x}$
 :::
 
+::: lean alg:shv-stalks
+:::
+
 ## Sections are determined by germs
 
 In a sheaf, a section is determined by its germs. In a presheaf it need not be.

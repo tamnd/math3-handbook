@@ -99,3 +99,6 @@ example {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] {n : ℕ}
   sorry
 ```
 :::
+
+::: lean exr:sie-lean
+:::

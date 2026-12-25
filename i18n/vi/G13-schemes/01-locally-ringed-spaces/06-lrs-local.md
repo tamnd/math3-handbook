@@ -1,7 +1,7 @@
 ---
 title: "Không gian vành địa phương"
 source: content/G13-schemes/01-locally-ringed-spaces/06-lrs-local.md
-source_hash: "91fa1ed8"
+source_hash: "04987eb3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nhắc lại từ A6 rằng một vành giao hoán $A$ là một [[local-ring|v�
 
 ::: definition def:lrs-local-hom (Đồng cấu địa phương)
 Cho $A$ và $B$ là các vành địa phương với các iđêan tối đại $\mathfrak{m}_A$ và $\mathfrak{m}_B$. Một đồng cấu vành $\varphi : A \to B$ là một **đồng cấu địa phương giữa các vành địa phương** nếu $\varphi(\mathfrak{m}_A) \subseteq \mathfrak{m}_B$.
+:::
+
+::: lean def:lrs-local-hom
 :::
 
 ::: lemma lem:lrs-local-hom (Ba dạng của điều kiện)
@@ -30,12 +33,18 @@ Trong trường hợp này, $\varphi$ cảm sinh một đồng cấu trường $
 Mọi đồng cấu vành gửi các phần tử khả nghịch đến các phần tử khả nghịch. Vậy $\varphi^{-1}(\mathfrak{m}_B)$ không chứa phần tử khả nghịch nào, và $\varphi^{-1}(\mathfrak{m}_B) \subseteq \mathfrak{m}_A$. Điều kiện 1 là bao hàm còn lại, nên các điều kiện 1 và 2 tương đương. Bao hàm này nói rằng nếu $a$ không khả nghịch thì $\varphi(a)$ không khả nghịch, và đó là điều kiện 3. Khẳng định cuối suy ra từ $\varphi(\mathfrak{m}_A) \subseteq \mathfrak{m}_B$.
 :::
 
+::: lean lem:lrs-local-hom
+:::
+
 Phép bao hàm $\mathbb{Z}_{(p)} \to \mathbb{Q}$ không phải là đồng cấu địa phương, vì $p$ trở thành phần tử khả nghịch. Phép rút gọn $\mathbb{Z}_{(p)} \to \mathbb{F}_p$ là địa phương.
 
 ::: definition def:lrs-locally-ringed (Không gian vành địa phương)
 Một **không gian vành địa phương** là một không gian vành $(X, \mathcal{O}_X)$ sao cho thớ $\mathcal{O}_{X,x}$ là một vành địa phương với mỗi $x \in X$. Ta viết $\mathfrak{m}_x$ cho iđêan tối đại của nó và $\kappa(x) = \mathcal{O}_{X,x}/\mathfrak{m}_x$ cho trường thặng dư của nó. Với một hàm $h \in \mathcal{O}_X(U)$ và $x \in U$, *giá trị* $h(x) \in \kappa(x)$ là lớp của mầm $h_x$.
 
 Một *cấu xạ giữa các không gian vành địa phương* là một cấu xạ $(f, f^\flat) : X \to Y$ của các không gian vành sao cho $f^\flat_x : \mathcal{O}_{Y,f(x)} \to \mathcal{O}_{X,x}$ là một đồng cấu địa phương với mỗi $x \in X$.
+:::
+
+::: lean def:lrs-locally-ringed
 :::
 
 Không có thớ nào của một không gian vành địa phương là vành không. Vậy $1 \ne 0$ trong $\mathcal{O}_X(U)$ với mỗi tập mở khác rỗng $U$. Vành $\mathcal{O}_X(\varnothing)$ là vành không, nhưng tập rỗng không có thớ nào. Vậy không gian rỗng cũng là một không gian vành địa phương.

@@ -1,7 +1,7 @@
 ---
 title: Giá trị chính quy và tập mức
 source: content/G4-manifolds/03-submersions-immersions/05-sie-level-sets.md
-source_hash: "4dcf004f"
+source_hash: "ae03eb25"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ N2 đã chứng minh rằng một tập mức $\mathbf{G} = \mathbf{c}$ của m�
 Cho $F \colon M \to N$ là một ánh xạ trơn. Một điểm $p \in M$ là một **điểm tới hạn của ánh xạ trơn** $F$ khi $dF_p \colon T_pM \to T_{F(p)}N$ không là toàn ánh, và là một điểm chính quy của $F$ khi $dF_p$ là toàn ánh. Một điểm $c \in N$ là một **giá trị tới hạn của ánh xạ trơn** $F$ khi tập mức $F^{-1}(c)$ chứa một điểm tới hạn.
 :::
 
+::: lean def:sie-critical-point
+:::
+
 ::: definition def:sie-regular-value (Giá trị chính quy)
 Một điểm $c \in N$ là một **giá trị chính quy của ánh xạ trơn** $F \colon M \to N$ khi mỗi điểm của $F^{-1}(c)$ là một điểm chính quy của $F$. Tập mức $F^{-1}(c)$ của một giá trị chính quy là một **tập mức chính quy**.
+:::
+
+::: lean def:sie-regular-value
 :::
 
 Vậy $F$ là một phép ngập khi và chỉ khi mỗi điểm của $M$ là một điểm chính quy. Một điểm $c$ nằm ngoài ảnh $F(M)$ là một giá trị chính quy, vì điều kiện đặt lên $F^{-1}(c) = \varnothing$ không đòi hỏi gì. Nếu $\dim M < \dim N$ thì không có $dF_p$ nào là toàn ánh, nên mỗi điểm của $M$ là điểm tới hạn, và các giá trị chính quy là các điểm nằm ngoài $F(M)$. Với một hàm $f \colon M \to \mathbb{R}$, điểm $p$ là điểm tới hạn khi và chỉ khi $df_p = 0$, vì một ánh xạ tuyến tính vào $\mathbb{R}$ là toàn ánh trừ khi nó bằng không. Trên mặt xuyến của @ex:sie-torus-height, hàm độ cao có bốn điểm tới hạn, và các giá trị tới hạn của nó là $3, 1, -1, -3$.

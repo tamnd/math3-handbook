@@ -26,6 +26,9 @@ Let $x$ be a variable and $N$ a term. For each term $M$ the term $M[x := N]$ is 
 This operation is **capture-avoiding substitution**.
 :::
 
+::: lean def:ulc-substitution
+:::
+
 The definition follows Curry and Feys [@curry1958]. Clause 3 stops at a $\lambda$ that binds $x$, so only the free occurrences of $x$ are replaced, as in clause 3 of @def:fol-term-substitution. Clause 5 is the renaming. In clause 5 the term $P[y := z]$ has the same size as $P$, since a variable replaces a variable, so the recursion is on terms of smaller size and it ends. The new name $z$ is not free in $N$, so no free variable of $N$ is captured, and it is not free in $P$, so no free variable of $P$ is captured either. A different choice of $z$ gives an α-equivalent result, and, with the convention of @sec:ulc-terms, the bound variables of $M$ can be chosen outside $\operatorname{FV}(N) \cup \{ x \}$, so that only clauses 1 to 4 are needed.
 
 The function `SubstNamed` of the package is this definition, clause by clause, and it logs each renaming of clause 5.

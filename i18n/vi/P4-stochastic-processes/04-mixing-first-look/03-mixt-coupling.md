@@ -1,7 +1,7 @@
 ---
 title: Ghép cặp hai bản sao
 source: content/P4-stochastic-processes/04-mixing-first-look/03-mixt-coupling.md
-source_hash: "696925d4"
+source_hash: "ffa6571c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,16 +10,13 @@ Một phép [[coupling|ghép cặp]] hai phân phối đặt chúng lên cùng m
 $$ T_{x, y} = \min \{ t \ge 0 : X_s = Y_s \text{ với mọi } s \ge t \} $$
 là thời điểm kể từ đó chúng trùng nhau, với $T_{x, y} = \infty$ nếu không có thời điểm như vậy.
 
-::: theorem thm:mixt-coupling-bound (Cận ghép cặp)
+::: theorem thm:mixt-coupling-bound (Cận ghép cặp) {lean="none: thư viện này có bất đẳng thức ghép cặp cho hai phân phối, nhưng chưa có ghép cặp của xích"}
 Giả sử với mỗi cặp trạng thái $x, y$ đều có một phép ghép cặp của xích xuất phát từ $x$ và từ $y$. Khi đó
 $$ d(t) \le \bar d(t) \le \max_{x, y \in S} \mathbb{P}(T_{x, y} > t) . $$
 :::
 
 ::: proof
 Cặp $(X_t, Y_t)$ là một phép ghép cặp của các phân phối $P^t(x, \cdot)$ và $P^t(y, \cdot)$. Bất đẳng thức ghép cặp của P1 (@lem:coupling-inequality) cho $d_{TV}(P^t(x, \cdot), P^t(y, \cdot)) \le \mathbb{P}(X_t \ne Y_t)$. Nếu $X_t \ne Y_t$ thì $T_{x, y} > t$. Lấy cực đại theo $x$ và $y$, rồi dùng $d(t) \le \bar d(t)$.
-:::
-
-::: lean thm:mixt-coupling-bound
 :::
 
 Một phép ghép cặp thường được dựng từng bước: một quy tắc di chuyển cặp, và mỗi thành phần của cặp, khi xét riêng, di chuyển theo $P$. Quy tắc có thể cho hai bước đi di chuyển cùng nhau một khi chúng đã gặp nhau. Khi đó $T_{x, y}$ là thời điểm đầu tiên với $X_t = Y_t$. Định lý biến việc phân tích một ma trận thành việc thiết kế một quy tắc, và một quy tắc tốt làm hai bản sao gặp nhau nhanh.

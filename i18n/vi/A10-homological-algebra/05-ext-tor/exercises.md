@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/05-ext-tor/exercises.md
-source_hash: "3e4e4769"
+source_hash: "1d297ef0"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,4 +84,7 @@ Cho $I_n \subseteq \mathbb{F}_p[x_1, \dots, x_n]$ sinh bởi $x_1x_2, x_2x_3, \d
 
 ::: exercise exr:exto-lean {level=2 lean=true}
 Theo @prop:exto-tor-z nhóm $\operatorname{Tor}_1^{\mathbb{Z}}(\mathbb{Z}/m, \mathbb{Z}/n)$ là hạt nhân của $m$ trên $\mathbb{Z}/n$. Phát biểu và chứng minh trong Lean rằng hạt nhân này có $\gcd(m, n)$ phần tử với $n \geq 1$.
+:::
+
+::: lean exr:exto-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Công thức Baker, Campbell và Hausdorff"
 source: content/G12-lie-groups/02-exponential-map/04-gexp-bch.md
-source_hash: "dfe36b1b"
+source_hash: "61026f32"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,6 +108,9 @@ Với đại số Heisenberg (@eq:gliea-heisenberg), $c = 2$, và $X * Y = X + Y
 
 ::: definition def:gexp-locally-isomorphic (Các nhóm đẳng cấu địa phương)
 Hai nhóm Lie $G$ và $H$ là **các nhóm đẳng cấu địa phương** nếu có một vi phôi $f \colon U \to V$ giữa các lân cận của $e$ trong $G$ và trong $H$, sao cho $f(gh) = f(g) f(h)$ với mọi $g, h \in U$ có $gh \in U$.
+:::
+
+::: lean def:gexp-locally-isomorphic
 :::
 
 ::: corollary cor:gexp-local-group (Đẳng cấu địa phương) {lean="none: chứng minh cần công thức Baker, Campbell và Hausdorff, mà Mathlib không có"}

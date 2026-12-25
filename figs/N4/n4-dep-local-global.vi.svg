@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="169.01pt" viewBox="0 0 183.7 169.01">
 <!-- figure n4-dep-local-global from figs/N4/n4-dep-local-global.py, function local_global; fig:dep-local-global -->
-<metadata id="m3-figure">{"name": "n4-dep-local-global", "source": "figs/N4/n4-dep-local-global.py", "function": "local_global", "labels": ["fig:dep-local-global"], "sha256": "3162f1d02aba9422fe18e6bd1a5c09e65971d091e0a5270b376506710214c055", "alt": "A solid exponential curve from (0, 1) to (2, 7.4). Below it the broken line of Euler's method joins five dots. From each dot a dashed exponential curve runs to the time 2, so the dashed curves form a fan. Short coloured segments at the dots show the error of each step, and a brace at the time 2 marks the global error, the sum of the gaps of the fan."}</metadata>
+<metadata id="m3-figure">{"name": "n4-dep-local-global", "source": "figs/N4/n4-dep-local-global.py", "function": "local_global", "labels": ["fig:dep-local-global"], "sha256": "4d3ae053b03338a3fd818557cd0c5b25eec7f02c74196f08d5f7c1e48a5c6856", "alt": "A solid exponential curve from (0, 1) to (2, 7.4). Below it the broken line of Euler's method joins five dots. From each of the three inner dots a dashed exponential curve runs to the time 2, so the dashed curves form a fan. Short coloured segments at the dots show the error of each step, and a brace at the time 2 marks the global error, the sum of the gaps of the fan."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

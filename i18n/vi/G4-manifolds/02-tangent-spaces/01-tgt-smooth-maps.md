@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ trơn
 source: content/G4-manifolds/02-tangent-spaces/01-tgt-smooth-maps.md
-source_hash: "59504dea"
+source_hash: "c85edc78"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $M$ là một $m$-đa tạp trơn và $N$ là một $n$-đa tạp trơn. M�
 Cho $M$ và $N$ là các đa tạp trơn, có số chiều $m$ và $n$. Một ánh xạ $F \colon M \to N$ là một **ánh xạ trơn** khi mỗi điểm $p \in M$ có một bản đồ trơn $(U, \varphi)$ tại $p$ và một bản đồ trơn $(V, \psi)$ tại $F(p)$ với $F(U) \subseteq V$ sao cho biểu diễn địa phương
 $$ \hat{F} = \psi \circ F \circ \varphi^{-1} \colon \varphi(U) \to \psi(V) $$ {#eq:tgt-local-rep}
 là trơn như một ánh xạ giữa các tập mở của $\mathbb{R}^m$ và $\mathbb{R}^n$. Một ánh xạ trơn $f \colon M \to \mathbb{R}$, trong đó $\mathbb{R}$ có bản đồ $\mathrm{id}$, là một **hàm trơn trên đa tạp**. Các hàm trơn trên $M$ tạo thành tập $C^\infty(M)$.
+:::
+
+::: lean def:tgt-smooth-map
 :::
 
 @fig:tgt-smooth-in-charts vẽ hình vuông các ánh xạ trong @eq:tgt-local-rep. Ánh xạ $F$ đi ngang ở trên, các bản đồ đi xuống, và $\hat{F}$ đi ngang ở dưới. Với một hàm $f$, bản đồ của $\mathbb{R}$ là ánh xạ đồng nhất, và biểu diễn địa phương là $\hat{f} = f \circ \varphi^{-1}$.
@@ -38,6 +41,9 @@ Cho $F \colon M \to N$ và $G \colon N \to P$ là các ánh xạ trơn. Khi đó
 Cho $p \in M$. Lấy một bản đồ $(W, \chi)$ tại $G(F(p))$, một bản đồ $(V, \psi)$ tại $F(p)$ với $G(V) \subseteq W$, và một bản đồ $(U, \varphi)$ tại $p$ với $F(U) \subseteq V$. Các bản đồ này tồn tại nhờ tính liên tục, như trên. Khi đó
 $$ \chi \circ (G \circ F) \circ \varphi^{-1} = (\chi \circ G \circ \psi^{-1}) \circ (\psi \circ F \circ \varphi^{-1}) $$
 là một hợp của các ánh xạ trơn giữa các tập mở của không gian Euclid, nên nó trơn. Với ánh xạ đồng nhất, biểu diễn địa phương trong các bản đồ $\varphi$ và $\varphi$ là ánh xạ đồng nhất của $\varphi(U)$. Với một bản đồ $\varphi$, cho $U$ bản đồ $\varphi$ và cho $\varphi(U)$ bản đồ $\mathrm{id}$. Khi đó cả hai biểu diễn địa phương của $\varphi$ và $\varphi^{-1}$ đều là ánh xạ đồng nhất của $\varphi(U)$.
+:::
+
+::: lean prop:tgt-composition
 :::
 
 Khẳng định cuối nói rằng, trong ngôn ngữ mới, một bản đồ trơn là một ánh xạ trơn có nghịch đảo trơn. Bây giờ ta thử định nghĩa trên các không gian của Chương 1.
@@ -70,6 +76,9 @@ Cho $F \colon SO(3) \to S^2$, $F(A) = A\mathbf{e}_3$, ảnh của cực bắc. C
 
 ::: definition def:tgt-diffeomorphism (Vi phôi)
 Một **vi phôi giữa các đa tạp** là một ánh xạ trơn $F \colon M \to N$ là song ánh và có nghịch đảo $F^{-1} \colon N \to M$ trơn. Hai đa tạp là **vi phôi** với nhau khi có một vi phôi giữa chúng.
+:::
+
+::: lean def:tgt-diffeomorphism
 :::
 
 Với các tập mở của $\mathbb{R}^n$ cùng các bản đồ đồng nhất của chúng, đây là [[diffeomorphism|vi phôi]] của N2. Các đa tạp vi phôi với nhau là như nhau đối với giải tích. Một vi phôi là một phép đồng phôi, và @prop:tgt-composition cho thấy hợp của hai vi phôi và nghịch đảo của một vi phôi là các vi phôi. Mỗi bản đồ trơn $\varphi \colon U \to \varphi(U)$ là một vi phôi, theo @prop:tgt-composition.

@@ -78,6 +78,9 @@ On the torus let $s = \sin^2 \pi x_1 + \sin^2 \pi x_2$. Let $f_\varepsilon$ be $
 A table of rational numbers $a_j \ge 0$ is given. Write in Lean a recursive function that finds the largest dyadic blocks in a block of length $2^m$ whose mean is above $\alpha$. Prove that each mean is above $\alpha$, that it is at most $2\alpha$ if the mean over the whole block is at most $\alpha$, and that $a_j \le \alpha$ outside the blocks. Test it on @ex:hcz-one-cube.
 :::
 
+::: lean exr:hcz-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why a bad part with integral $0$ is easier for $T$ than its absolute value.

@@ -1,7 +1,7 @@
 ---
 title: "Công thức độ dài móc"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/06-ytab-hooks.md
-source_hash: "ac6c198d"
+source_hash: "4bbac128"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Ta viết $(i, j)$ cho ô ở hàng $i$ và cột $j$ của một biểu đồ.
 ::: definition def:ytab-hook (Độ dài móc)
 Cho $\lambda$ là một phân hoạch và $(i, j)$ là một ô của $\lambda$. Móc của $(i, j)$ là tập các ô $(i, j')$ với $j' \ge j$ và $(i', j)$ với $i' \ge i$. Ta gọi số ô trong móc là **độ dài móc** $h(i, j)$:
 $$ h(i, j) = (\lambda_i - j) + (\lambda'_j - i) + 1 . $$
+:::
+
+::: lean def:ytab-hook
 :::
 
 Hai số hạng đếm các ô bên phải $(i, j)$ và các ô bên dưới nó. Một ô có $h(i, j) = 1$ đúng khi nó là một góc. Phép đối xứng qua đường chéo gửi móc của $(i, j)$ trong $\lambda$ tới móc của $(j, i)$ trong $\lambda'$. @fig:ytab-hooks cho thấy các độ dài móc của $(4, 3, 2, 1)$.

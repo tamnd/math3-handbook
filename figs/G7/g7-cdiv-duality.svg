@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.19pt" height="118.96pt" viewBox="0 0 287.19 118.96">
 <!-- figure g7-cdiv-duality from figs/G7/g7-cdiv-duality.py, function duality; fig:cdiv-duality -->
-<metadata id="m3-figure">{"name": "g7-cdiv-duality", "source": "figs/G7/g7-cdiv-duality.py", "function": "duality", "labels": ["fig:cdiv-duality"], "sha256": "58699857ad638f022c0d5bec8a0d20d947859cfd50d3f9e79d20ea04d908c810", "alt": "An axis of degrees from -4 to 10 with marks at 0, 3 and 6. Arcs join the degrees -2 and 8 and the degrees 1 and 5, symmetric about 3. To the left of 0 the dimension l(D) is 0, and to the right of 6 the dimension l(K - D) is 0."}</metadata>
+<metadata id="m3-figure">{"name": "g7-cdiv-duality", "source": "figs/G7/g7-cdiv-duality.py", "function": "duality", "labels": ["fig:cdiv-duality"], "sha256": "793f9a64752f049bd6ffc17d256ec0d361b0bfa1411a73a0e134e0f434d6d01a", "alt": "An axis of degrees from -4 to 10 with larger dots at 0, at g - 1 = 3 and at 2g - 2 = 6, for g = 4. Arcs join the degrees -2 and 8 and the degrees 1 and 5, symmetric about 3. To the left of 0 the dimension l(D) is 0, and to the right of 6 the dimension l(K - D) is 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

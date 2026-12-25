@@ -14,10 +14,16 @@ Every group has the **trivial representation**, on $V = k$ with $\rho(g) = 1$ fo
 Let $G$ act on a finite set $X$. The **permutation representation** of the action is the space $k^X$ with the basis $e_x$, $x \in X$, and $\rho(g)e_x = e_{gx}$.
 :::
 
+::: lean def:rgal-permutation
+:::
+
 It is a representation, since $\rho(g)\rho(h)e_x = e_{g(hx)} = e_{(gh)x} = \rho(gh)e_x$. Each $\rho(g)$ permutes the basis, so its matrix is a permutation matrix. Its diagonal entry at $x$ is $1$ when $gx = x$ and $0$ otherwise, so $\operatorname{tr}\rho(g)$ is the number of points of $X$ that $g$ fixes. The degree is $|X|$. If the action is transitive, then $|X| = [G : G_x]$ for a point $x$ with stabilizer $G_x$, by A3, @thm:act-orbit-stabilizer. The vertices of the triangle give the matrices $P(g)$ of @sec:rgal-opening.
 
 ::: definition def:rgal-regular (Regular representation)
 The **regular representation** of a finite group $G$ is the permutation representation of the action of $G$ on itself by left multiplication. Its space is $k[G]$, with the basis $G$, and $\rho_{\mathrm{reg}}(g)$ is the multiplication by $g$ from the left.
+:::
+
+::: lean def:rgal-regular
 :::
 
 The degree is $|G|$. Since $gx = x$ forces $g = 1$, the trace of $\rho_{\mathrm{reg}}(g)$ is $|G|$ at $g = 1$ and $0$ at every other element. As a vector space, $k[G]$ is the group algebra of A6, @def:lmod-group-algebra. @fig:rgal-regular shows the six matrices for $S_3$.

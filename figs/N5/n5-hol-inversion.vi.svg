@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.12pt" height="154.43pt" viewBox="0 0 313.12 154.43">
 <!-- figure n5-hol-inversion from figs/N5/n5-hol-inversion.py, function inversion; fig:hol-inversion -->
-<metadata id="m3-figure">{"name": "n5-hol-inversion", "source": "figs/N5/n5-hol-inversion.py", "function": "inversion", "labels": ["fig:hol-inversion"], "sha256": "44bbe4661a160206f645073f7de63d9a829601e25608c46d8bc2225ba115a961", "alt": "Two panels. Left: a grid of six vertical and six horizontal lines and the two axes. Right: the images, circles that all touch one another at 0, with centers on the real axis for the vertical lines and on the imaginary axis for the horizontal lines."}</metadata>
+<metadata id="m3-figure">{"name": "n5-hol-inversion", "source": "figs/N5/n5-hol-inversion.py", "function": "inversion", "labels": ["fig:hol-inversion"], "sha256": "6d1573e2e8f706bee1dd7a50d16ef8142d6b5319b7ed4a17e1eb11e134750da3", "alt": "Two panels. Left: a grid of six vertical and six horizontal lines and the two axes. Right: the images, circles that all pass through 0, with centers on the real axis for the vertical lines and on the imaginary axis for the horizontal lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

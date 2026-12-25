@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/11-hilbert-symbol/exercises.md
-source_hash: "dc8057dd"
+source_hash: "2dca9353"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ example (x y z : ℚ_[2]) (h : x ^ 2 + y ^ 2 + z ^ 2 = 0) :
     x = 0 ∧ y = 0 ∧ z = 0 := by
   sorry
 ```
+:::
+
+::: lean exr:lqfm-lean-three-squares
 :::
 
 ## Thảo luận

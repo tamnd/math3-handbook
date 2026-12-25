@@ -1,7 +1,7 @@
 ---
 title: Định lý tâm hóa tử kép
 source: content/A6-modules/13-central-simple-algebras/04-csa-centralizer.md
-source_hash: "08f24719"
+source_hash: "839c8022"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ A3 định nghĩa [[centralizer|tâm hóa tử]] của một phần tử trong m
 ::: definition def:csa-centralizer (Tâm hóa tử của đại số con)
 Cho $B$ là một đại số con của một đại số $A$. **Tâm hóa tử của đại số con** $B$ trong $A$ là
 $$ C_A(B) = \{ x \in A : xb = bx \text{ với mọi } b \in B \} . $$
+:::
+
+::: lean def:csa-centralizer
 :::
 
 Tập $C_A(B)$ là một đại số con của $A$. Ngoài ra $C_A(A)$ là tâm của $A$, $C_A(k) = A$, và $B \subseteq B'$ cho $C_A(B') \subseteq C_A(B)$. Mỗi đại số con nằm trong tâm hóa tử của tâm hóa tử của nó: $B \subseteq C_A(C_A(B))$. Nếu $B$ giao hoán thì $B \subseteq C_A(B)$.

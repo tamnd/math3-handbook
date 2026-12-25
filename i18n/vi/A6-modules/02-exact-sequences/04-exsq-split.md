@@ -1,7 +1,7 @@
 ---
 title: Tính chẻ ra
 source: content/A6-modules/02-exact-sequences/04-exsq-split.md
-source_hash: "e2610f4f"
+source_hash: "d85e2587"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Cho $D$ là một vành chia. Mọi dãy khớp ngắn $0 \to N \to M \xrightarr
 
 ::: proof
 Chứng minh của A2 rằng mọi không gian vectơ đều có cơ sở (@thm:fld-basis-exists) dùng bổ đề Zorn, các tổng và nghịch đảo của các vô hướng khác không. Nó không hề dùng $ab = ba$, nên nó đúng cho các $D$-môđun trái: $P$ có một cơ sở, nên $P$ là môđun tự do. Một dãy khớp ngắn kết thúc bằng một môđun tự do thì chẻ ra (A4, @prop:modh-free-splits), và chứng minh đó cũng đúng trên mọi vành: chọn $m_i$ với $g(m_i) = e_i$ cho mỗi vectơ cơ sở $e_i$ của $P$, rồi đặt $s(e_i) = m_i$.
+:::
+
+::: lean prop:exsq-division-ring-splits
 :::
 
 Vậy trên một vành chia, mọi môđun con đều là một hạng tử trực tiếp. Chương 10 chỉ ra rằng các vành mà mọi môđun trên chúng đều có tính chất này chính là các vành nửa đơn, chẳng hạn $M_n(D)$ và các đại số nhóm $\mathbb{C}[G]$ của các nhóm hữu hạn. Trên $\mathbb{Z}$ tính chất này không còn đúng, như @eq:exsq-zp2 cho thấy.

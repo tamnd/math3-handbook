@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Farkas và các định lý luân phiên
 source: content/C4-optimization/01-convex-sets/06-cvxs-farkas.md
-source_hash: "8e19a44c"
+source_hash: "f06331b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một hệ phương trình tuyến tính $Ax = b$ hoặc có nghiệm, hoặc c�
 
 ## Bổ đề Farkas
 
-::: theorem thm:cvxs-farkas (Bổ đề Farkas)
+::: theorem thm:cvxs-farkas (Bổ đề Farkas) {lean="none: Mathlib không có dạng ma trận của bổ đề Farkas và không có chứng minh rằng một nón sinh hữu hạn là đóng"}
 Cho $A$ là một ma trận $m \times k$ và $b \in \mathbb{R}^m$. Đúng một trong hai hệ sau có nghiệm.
 
 1. $Ax = b$ và $x \ge 0$, với $x \in \mathbb{R}^k$.
@@ -37,7 +37,7 @@ Chứng minh tìm bằng chứng bằng cách chiếu $b$ lên nón của các c
 $$ \text{cực tiểu hóa } \lVert Ax - b \rVert \quad \text{với điều kiện } x \ge 0 . $$ {#eq:cvxs-nnls}
 Theo @lem:cvxs-cone-projection, với $z = Aw$ cho $w \ge 0$, một điểm $x \ge 0$ là nghiệm của @eq:cvxs-nnls khi và chỉ khi phần dư $r = b - Ax$ thỏa mãn $A^{\mathsf T} r \le 0$ và $x^{\mathsf T} A^{\mathsf T} r = 0$. Mỗi số hạng $x_j (A^{\mathsf T} r)_j$ của tổng cuối là $\le 0$, nên mỗi số hạng bằng 0: một cột với $x_j > 0$ có $(A^{\mathsf T} r)_j = 0$. Phương pháp của C. Lawson và R. Hanson giữ một tập $P$ các cột đang dùng. Nó thêm cột $j$ có $(A^{\mathsf T} r)_j > 0$ lớn nhất, hướng mà $\lVert Ax - b \rVert$ giảm nhanh nhất [@lawson1974]. Sau đó nó giải một bài toán bình phương tối thiểu trên các cột của $P$, và lùi về biên của $x \ge 0$ khi một trọng số sắp trở thành âm.
 
-::: algorithm alg:cvxs-nnls-cone (Phép chiếu lên một nón hữu hạn sinh bằng bình phương tối thiểu không âm)
+::: algorithm alg:cvxs-nnls-cone (Phép chiếu lên một nón hữu hạn sinh bằng bình phương tối thiểu không âm) {lean="none: thủ tục là một phương pháp lặp trên các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 1. $x \leftarrow 0$, $P \leftarrow \emptyset$
 2. lặp
 3. | $r \leftarrow b - Ax$, $w \leftarrow A^{\mathsf T} r$
@@ -57,7 +57,7 @@ Hàm `NNLS` của gói `convex` chạy thuật toán, và `Farkas` trả về ho
 
 Phần lớn các hệ trong cuốn sách này là các bất đẳng thức $Ax \le b$ với $x$ tự do. Chúng quy về bổ đề.
 
-::: corollary cor:cvxs-farkas-inequalities (Bổ đề Farkas cho bất đẳng thức)
+::: corollary cor:cvxs-farkas-inequalities (Bổ đề Farkas cho bất đẳng thức) {lean="none: chứng minh cần bổ đề Farkas, mà Mathlib không có ở dạng này"}
 Cho $A$ là một ma trận $m \times n$ và $b \in \mathbb{R}^m$. Đúng một trong hai hệ sau có nghiệm.
 
 1. $Ax \le b$, với $x \in \mathbb{R}^n$.
@@ -78,7 +78,7 @@ Vectơ $u = (1, 1, 0, 1, 0, 0)$ là $\ge 0$, và $A^{\mathsf T} u = (-2 - 1 + 3,
 
 Các bất đẳng thức ngặt cần thêm một bước: $Ax < 0$ có nghiệm khi và chỉ khi $Ax \le -\mathbf{1}$ có nghiệm, trong đó $\mathbf{1}$ là vectơ toàn số một. Thật vậy, nếu $Ax < 0$, thì $tx$ thỏa mãn $A(tx) \le -\mathbf{1}$ với một $t > 0$ đủ lớn.
 
-::: corollary cor:cvxs-gordan (Định lý Gordan)
+::: corollary cor:cvxs-gordan (Định lý Gordan) {lean="none: chứng minh cần bổ đề Farkas, mà Mathlib không có ở dạng này"}
 Cho $A$ là một ma trận $m \times n$. Đúng một trong hai hệ sau có nghiệm.
 
 1. $Ax < 0$, với $x \in \mathbb{R}^n$.

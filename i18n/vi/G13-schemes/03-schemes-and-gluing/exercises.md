@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/03-schemes-and-gluing/exercises.md
-source_hash: "a9a21d99"
+source_hash: "064b65bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ Cho $X$ là đường thẳng có hai gốc trên một trường $k$. Xét nhó
 
 ::: exercise exr:schm-lean {level=2 lean=true}
 Cho $U$ là một tập mở afin của một lược đồ $X$ với $U = X$ như các tập hợp. Chứng tỏ trong Lean rằng $X$ là một lược đồ afin.
+:::
+
+::: lean exr:schm-lean
 :::
 
 ## Cùng trao đổi

@@ -26,8 +26,14 @@ $$ \sigma(\alpha^d) = \zeta^{dk_\sigma}\alpha^d = \alpha^d . $$
 So $\alpha^d$ is fixed by the whole group, and $\alpha^d \in K$ by @thm:ftgt-galois-equiv. Finally, $x^n - a$ is irreducible exactly when $\alpha$ has degree $n$ over $K$, that is, when $d = n$.
 :::
 
+::: lean thm:kumm-pure
+:::
+
 ::: definition def:kumm-kummer (Kummer extension)
 Let $K$ be a field of characteristic 0 that contains a primitive $n$-th root of unity. An extension $K(\alpha)/K$ with $\alpha^n \in K$ is a **Kummer extension** of exponent $n$.
+:::
+
+::: lean def:kumm-kummer
 :::
 
 ::: example ex:kumm-pure-examples (Three pure equations)

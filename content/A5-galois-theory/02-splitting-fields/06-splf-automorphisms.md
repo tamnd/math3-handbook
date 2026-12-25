@@ -8,6 +8,9 @@ Complex conjugation $a + bi \mapsto a - bi$ is a bijection $\mathbb{C} \to \math
 Let $L/K$ be an extension. An **automorphism of an extension** $L/K$, or a **K-automorphism** of $L$, is an isomorphism of fields $\sigma \colon L \to L$ with $\sigma(c) = c$ for every $c \in K$. The K-automorphisms of $L$ form a group under composition, written $\operatorname{Aut}(L/K)$.
 :::
 
+::: lean def:splf-automorphism
+:::
+
 The identity is a K-automorphism, the composite of two of them fixes $K$, and so does the inverse of one. So $\operatorname{Aut}(L/K)$ is a subgroup of the group of all [[automorphism|automorphisms]] of $L$. A K-automorphism is also a linear map of $L$ as a vector space over $K$, since $\sigma(c\beta) = \sigma(c)\sigma(\beta) = c\,\sigma(\beta)$.
 
 ::: proposition prop:splf-roots-permuted (Automorphisms permute the roots)
@@ -24,6 +27,9 @@ Let $\sigma \in \operatorname{Aut}(L/K)$ and $f \in K[x]$.
 3. Restriction respects composition, so it is a homomorphism. It is injective by part 2.
 :::
 
+::: lean prop:splf-roots-permuted
+:::
+
 So for a splitting field of a polynomial of degree $n$, $\operatorname{Aut}(L/K)$ is isomorphic to a subgroup of $S_n$ (A3, @def:grp-symmetric-group). By Lagrange's theorem (A3, @thm:cos-lagrange) its order divides $n!$. The next theorem gives a sharper bound.
 
 ::: theorem thm:splf-aut-bound (The order of the automorphism group)
@@ -32,6 +38,9 @@ Let $L$ be a splitting field of $f \in K[x]$ over $K$. Then $\lvert\operatorname
 
 ::: proof
 Apply @thm:splf-uniqueness with $K' = K$, $L' = L$ and $\sigma$ the identity. The isomorphisms $L \to L$ that extend the identity of $K$ are the elements of $\operatorname{Aut}(L/K)$.
+:::
+
+::: lean thm:splf-aut-bound
 :::
 
 ## Three groups

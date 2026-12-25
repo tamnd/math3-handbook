@@ -1,7 +1,7 @@
 ---
 title: "Tính chất phổ dụng"
 source: content/A10-homological-algebra/13-total-derived-functors/02-tdrf-universal.md
-source_hash: "aa395457"
+source_hash: "b959d401"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\mathcal{A}$ là một phạm trù abel, và cho $\mathcal{K}$ là $\mathsf
 Một **hàm tử dẫn xuất toàn phần** phải của $F$ là một hàm tử $\mathbf{R}F\colon \mathcal{D} \to \mathcal{T}$ cùng với một phép biến đổi tự nhiên $\eta\colon F \to \mathbf{R}F \circ Q$ thuộc loại sau. Với mỗi hàm tử $G\colon \mathcal{D} \to \mathcal{T}$ và mỗi phép biến đổi tự nhiên $\theta\colon F \to G \circ Q$, có đúng một phép biến đổi tự nhiên $\bar\theta\colon \mathbf{R}F \to G$ với
 $$ \theta_A = \bar\theta_A \circ \eta_A \quad \text{với mọi } A . $$ {#eq:tdrf-universal}
 Một hàm tử dẫn xuất toàn phần trái là một hàm tử $\mathbf{L}F$ với $\varepsilon\colon \mathbf{L}F \circ Q \to F$, sao cho mỗi $G \circ Q \to F$ phân tích qua $\varepsilon$ theo đúng một cách.
+:::
+
+::: lean def:tdrf-right
 :::
 
 ::: figure fig:tdrf-universal {fig=a10-tdrf-universal width=0.9}
@@ -33,7 +36,7 @@ Cho $\mathcal{L}$ là một lớp các vật của $\mathcal{K}$ đóng dưới 
 Ở bên trái, các tựa đẳng cấu là $L \to A$.
 :::
 
-::: theorem thm:tdrf-existence (Sự tồn tại của các hàm tử dẫn xuất)
+::: theorem thm:tdrf-existence (Sự tồn tại của các hàm tử dẫn xuất) {lean="none: thư viện này chỉ có phát biểu cho các vật nội xạ, không có cho một lớp thích nghi"}
 Cho $\mathcal{L}$ là một lớp tương thích với $F$ ở bên phải.
 
 1. $\mathbf{R}F$ tồn tại, nó là một hàm tử tam giác, và $\eta_L$ là một đẳng cấu với $L \in \mathcal{L}$.

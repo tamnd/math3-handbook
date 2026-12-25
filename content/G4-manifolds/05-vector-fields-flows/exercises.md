@@ -132,3 +132,6 @@ example (V W : ℝ × ℝ → ℝ × ℝ) (x : ℝ × ℝ) :
   sorry
 ```
 :::
+
+::: lean exr:vff-lean
+:::

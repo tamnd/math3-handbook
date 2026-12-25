@@ -34,7 +34,7 @@ The vector $u_k$ is the running sum of the residuals: $u_k = u_0 + \sum_{j=1}^k 
 
 The method needs two numbers to stop. The primal residual $r_k = Ax_k + Bz_k - c$ measures the constraint. The dual residual $s_k = \rho A^{\mathsf T} B (z_k - z_{k-1})$ measures the condition of optimality for $x$: by the minimality of $x_{k+1}$, the vector $-A^{\mathsf T} y_{k+1} + s_{k+1}$ is a subgradient of $f$ at $x_{k+1}$, and it would be $-A^{\mathsf T} y_{k+1}$ at a solution. The condition for $z$ holds after each step: $-B^{\mathsf T} y_{k+1} \in \partial g(z_{k+1})$.
 
-::: theorem thm:prox-admm-convergence (Convergence of ADMM)
+::: theorem thm:prox-admm-convergence (Convergence of ADMM) {lean="none: Mathlib has no convergence results for the ADMM method"}
 Let $f$ and $g$ be proper, convex and closed, let the minimizations in @eq:prox-admm have solutions, and let the Lagrange function $\mathcal{L}_0$ of @eq:prox-admm-problem have a saddle point $(x^*, z^*, y^*)$. Then for every $\rho > 0$, as $k \to \infty$:
 
 1. the residuals tend to $0$: $r_k \to 0$ and $s_k \to 0$;
@@ -49,7 +49,7 @@ The plan of the proof has two steps, and we take the details from S. Boyd and hi
 
 The energy $V_k$ plays the part of $E_k$ in @prop:nest-lyapunov. The theorem holds for every $\rho$, but $\rho$ changes the speed. In practice ADMM reaches a modest accuracy in a few tens of steps and then slows down.
 
-::: algorithm alg:prox-admm (ADMM in scaled form)
+::: algorithm alg:prox-admm (ADMM in scaled form) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Input: the problem @eq:prox-admm-problem with solvers for the two minimizations of @eq:prox-admm-scaled, a parameter $\rho > 0$, a tolerance $\varepsilon$, and a count of steps $n$.
 1. set $z = z_0$ and $u = 0$
 2. for $k = 0, 1, \dots, n - 1$:

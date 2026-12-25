@@ -42,7 +42,7 @@ The factor $t(1 - Lt/2)$ is largest at $t = 1/L$, where it is $1/(2L)$. The theo
 
 The method stops at the first ε-stationary iterate:
 
-::: algorithm alg:ncvx-gd-stationary (Gradient descent to an ε-stationary point)
+::: algorithm alg:ncvx-gd-stationary (Gradient descent to an ε-stationary point) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Input: the gradient $\nabla f$, a start $x_0$, a step $t > 0$ and a tolerance $\varepsilon > 0$.
 1. for $k = 0, 1, 2, \dots$:
 2. | set $g = \nabla f(x_k)$

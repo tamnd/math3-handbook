@@ -1,7 +1,7 @@
 ---
 title: "Kiểu hữu hạn"
 source: content/G13-schemes/05-properties-of-morphisms/03-mph-finite-type.md
-source_hash: "242b9da2"
+source_hash: "1999c3d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Cho $f : X \to Y$ là một cấu xạ giữa các lược đồ. Nó *có kiể
 Nó *có trình bày hữu hạn địa phương* nếu các đại số này có trình bày hữu hạn. Nó là một **cấu xạ trình bày hữu hạn** nếu nó còn là tựa compact và tựa tách.
 :::
 
+::: lean def:mph-finite-type
+:::
+
 ::: proposition prop:mph-finite-type-test (Một cặp phủ là đủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $Y = \bigcup_i V_i$ là một phủ mở afin, và với mỗi $i$ cho $f^{-1}(V_i) = \bigcup_j U_{ij}$ là một phủ mở afin. Nếu mỗi $\mathcal{O}_X(U_{ij})$ có kiểu hữu hạn trên $\mathcal{O}_Y(V_i)$ thì $f$ có kiểu hữu hạn địa phương. Điều tương tự đúng cho trình bày hữu hạn.
 :::
@@ -70,6 +73,9 @@ Vậy một cấu xạ $\operatorname{Spec} B \to \operatorname{Spec} A$ có ki�
 2. Với một phép nhúng mở, nghịch ảnh của một tập mở afin $V$ được phủ bởi các tập mở cơ bản $V_a$ của $V$, và $\mathcal{O}_Y(V)_a = \mathcal{O}_Y(V)[x]/(ax - 1)$ có trình bày hữu hạn. Một phép nhúng đóng là $\operatorname{Spec} A/I \to \operatorname{Spec} A$ trên các mảnh afin, và nó là afin.
 3. Lấy các tập mở afin $W \subseteq S$, $V \subseteq g^{-1}(W)$ và $U \subseteq f^{-1}(V)$. Nếu hữu hạn phần tử sinh ra $\mathcal{O}_X(U)$ trên $\mathcal{O}_S(W)$ thì chúng sinh ra nó trên $\mathcal{O}_Y(V)$.
 4. Một đại số hữu hạn sinh trên một vành Noether là Noether và có trình bày hữu hạn. Nếu $Y$ là Noether thì nó là một hợp hữu hạn của các tập mở afin $V_i$, và $f^{-1}(V_i)$ là tựa compact. Vậy $X$ là một hợp hữu hạn của các phổ của các vành Noether.
+:::
+
+::: lean prop:mph-finite-type-permanence
 :::
 
 Theo phần 3 và phần 4, mỗi $S$-cấu xạ giữa các lược đồ kiểu hữu hạn trên một lược đồ Noether $S$ đều có kiểu hữu hạn.
@@ -113,6 +119,9 @@ Cho $Y$ là một lược đồ Noether và $f : X \to Y$ là một cấu xạ k
 *Bước 3. Quy nạp Noether.* Giả sử rằng $f(X)$ không xây dựng được. Trong số các tập con đóng $Z$ của $Y$ mà $f(X) \cap Z$ không xây dựng được có một tập tối tiểu, vì $Y$ là một không gian Noether. Tập rỗng là xây dựng được, nên $Z \ne \varnothing$. Nếu $Z = Z_1 \cup Z_2$ với các tập đóng nhỏ hơn thì $f(X) \cap Z$ là hợp của hai tập xây dựng được. Vậy $Z$ là bất khả quy. Lấy $W$ từ Bước 2. Khi đó
 $$ f(X) \cap Z = \big( f(X) \cap W \big) \cup \big( f(X) \cap (Z \setminus W) \big) . $$ {#eq:mph-chevalley}
 Tập thứ nhất là $W$ hoặc $\varnothing$. Tập thứ hai là xây dựng được, vì $Z \setminus W$ là một tập đóng nhỏ hơn. Vậy $f(X) \cap Z$ là xây dựng được, mâu thuẫn.
+:::
+
+::: lean thm:mph-chevalley
 :::
 
 Trong @fig:mph-chevalley ta theo dõi chứng minh này cho ánh xạ của @sec:mph-opening.

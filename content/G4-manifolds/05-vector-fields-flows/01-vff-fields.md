@@ -8,6 +8,9 @@ In N2 a vector field on an open set $U$ of $\mathbb{R}^n$ is a map $U \to \mathb
 Let $M$ be a smooth manifold with the tangent bundle $\pi \colon TM \to M$. A **vector field on a manifold** $M$ is a map $X \colon M \to TM$ with $\pi \circ X = \mathrm{id}_M$. So $X$ assigns to each point $p$ a tangent vector $X_p \in T_pM$. It is a **smooth vector field** when $X$ is smooth as a map between the manifolds $M$ and $TM$. The smooth vector fields on $M$ form a vector space $\mathfrak{X}(M)$.
 :::
 
+::: lean def:vff-vector-field
+:::
+
 The sum and the multiples are taken at each point: $(X + Y)_p = X_p + Y_p$ and $(cX)_p = c X_p$. We may also multiply by a smooth function, $(fX)_p = f(p) X_p$. A point with $X_p = 0$ is a zero of $X$. A field without zeros is called nowhere zero.
 
 In a chart $(U, (x^i))$ each $X_p$ with $p \in U$ has components, by @eq:tgt-components:

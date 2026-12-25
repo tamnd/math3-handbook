@@ -10,6 +10,9 @@ A point of the projective plane of @sec:smf-four-examples is a line. This sectio
 The **real projective space** $\mathbb{R}P^n$ is the set of the lines through $0$ in $\mathbb{R}^{n+1}$. We write $[\mathbf{x}] = [x^1 : \dots : x^{n+1}]$ for the line through $\mathbf{x} \ne \mathbf{0}$, so that $[\mathbf{x}] = [\lambda\mathbf{x}]$ for each $\lambda \ne 0$. Its topology is that of the orbit space $S^n/\{ \pm 1 \}$ of G1, through the bijection $\{ \pm \mathbf{x} \} \mapsto [\mathbf{x}]$ for $\mathbf{x} \in S^n$.
 :::
 
+::: lean def:smf-real-projective-space
+:::
+
 The numbers $x^1, \dots, x^{n+1}$ are the homogeneous coordinates of the point $[\mathbf{x}]$. They are not coordinates in the sense of a chart, since all their nonzero multiples name the same point. Charts come from dividing by one of them. For $i = 1, \dots, n + 1$ let
 $$ U_i = \{ [\mathbf{x}] : x^i \ne 0 \} , \qquad \varphi_i[\mathbf{x}] = \Big( \frac{x^1}{x^i}, \dots, \frac{x^{i-1}}{x^i}, \frac{x^{i+1}}{x^i}, \dots, \frac{x^{n+1}}{x^i} \Big) . $$ {#eq:smf-affine-chart}
 The value does not depend on the choice of $\mathbf{x}$ on the line, since the factor $\lambda$ cancels. The point $\varphi_i[\mathbf{x}]$ records where the line meets the affine plane $x^i = 1$, as @fig:smf-projective shows for $n = 2$. These are the affine charts of $\mathbb{R}P^n$.
@@ -48,6 +51,9 @@ A line through $0$ is a subspace of dimension $1$. The same ideas work for subsp
 
 ::: definition def:smf-grassmannian (Grassmannian)
 Let $0 < k < n$. The **Grassmannian** $\mathrm{Gr}(k, \mathbb{R}^n)$ is the set of the $k$-dimensional linear subspaces of $\mathbb{R}^n$.
+:::
+
+::: lean def:smf-grassmannian
 :::
 
 So $\mathrm{Gr}(1, \mathbb{R}^{n+1})$ is the set $\mathbb{R}P^n$. To find charts, fix a splitting $\mathbb{R}^n = P \oplus Q$ with $\dim P = k$ and $\dim Q = n - k$. Let $U_Q$ be the set of the $k$-dimensional subspaces $S$ with $S \cap Q = \{ \mathbf{0} \}$. Each such $S$ is the graph of exactly one linear map $A \colon P \to Q$:

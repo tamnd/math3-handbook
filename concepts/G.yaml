@@ -12069,6 +12069,86 @@
   prerequisites: [cayley-graph]
   mathlib: none
 
+# G17 Geometric Group Theory, Chapter 8: Kazhdan's property (T).
+- id: almost-invariant-vectors
+  term:
+    en: almost invariant vectors
+    vi: vectơ hầu bất biến
+  forms:
+    en: [almost invariant vector]
+    vi: [các vectơ hầu bất biến]
+  home: G17/08-property-t/02-kazh-pairs
+  prerequisites: [hilbert-space, unitary-operator]
+  mathlib: none
+- id: kazhdan-pair
+  term:
+    en: Kazhdan pair
+    vi: cặp Kazhdan
+  forms:
+    en: [Kazhdan pairs]
+    vi: [các cặp Kazhdan]
+  home: G17/08-property-t/02-kazh-pairs
+  prerequisites: [almost-invariant-vectors]
+  mathlib: none
+- id: property-t
+  term:
+    en: Kazhdan's property (T)
+    vi: tính chất (T) của Kazhdan
+  forms:
+    en: [property (T)]
+    vi: [tính chất (T)]
+  home: G17/08-property-t/02-kazh-pairs
+  prerequisites: [kazhdan-pair]
+  mathlib: none
+- id: affine-isometric-action
+  term:
+    en: affine isometric action
+    vi: tác động đẳng cự afin
+  forms:
+    en: [affine isometric actions]
+    vi: [các tác động đẳng cự afin]
+  home: G17/08-property-t/04-kazh-affine
+  prerequisites: [group-action, hilbert-space]
+  mathlib: none
+- id: property-fh
+  term:
+    en: property (FH)
+    vi: tính chất (FH)
+  home: G17/08-property-t/04-kazh-affine
+  prerequisites: [affine-isometric-action]
+  mathlib: none
+- id: zuk-criterion
+  term:
+    en: Żuk's criterion
+    vi: tiêu chuẩn Żuk
+  home: G17/08-property-t/05-kazh-zuk
+  prerequisites: [property-t]
+  mathlib: none
+- id: relative-property-t
+  term:
+    en: relative property (T)
+    vi: tính chất (T) tương đối
+  home: G17/08-property-t/06-kazh-sl3
+  prerequisites: [property-t]
+  mathlib: none
+- id: bounded-generation
+  term:
+    en: bounded generation
+    vi: tính sinh bị chặn
+  home: G17/08-property-t/06-kazh-sl3
+  prerequisites: []
+  mathlib: none
+- id: expander-family
+  term:
+    en: expander family
+    vi: họ đồ thị giãn nở
+  forms:
+    en: [expander families]
+    vi: [các họ đồ thị giãn nở]
+  home: G17/08-property-t/07-kazh-expanders
+  prerequisites: [graph-spectrum]
+  mathlib: none
+
 # G17 Geometric Group Theory, Chapter 9: CAT(0) spaces and the groups that act on them.
 - id: cat-zero-space
   term:
@@ -12228,6 +12308,104 @@
     vi: [các nhóm con tách được]
   home: G17/11-cube-complexes/06-spcc-completion
   prerequisites: [group-index]
+  mathlib: none
+# G17 Geometric Group Theory, Chapter 10: Mapping class groups.
+- id: isotopy-of-curves
+  term:
+    en: isotopy of curves
+    vi: phép đẳng luân của các đường cong
+  forms:
+    en: [isotopies of curves, isotopic curves]
+    vi: [các phép đẳng luân của các đường cong]
+  home: G17/10-mapping-class-groups/02-mcgs-curves
+  prerequisites: [homotopy, ambient-isotopy]
+  mathlib: none
+- id: geometric-intersection-number
+  term:
+    en: geometric intersection number
+    vi: số giao hình học
+  forms:
+    en: [geometric intersection numbers]
+    vi: [các số giao hình học]
+  home: G17/10-mapping-class-groups/02-mcgs-curves
+  prerequisites: [isotopy-of-curves]
+  mathlib: none
+- id: bigon-criterion
+  term:
+    en: bigon criterion
+    vi: tiêu chuẩn đa giác hai đỉnh
+  home: G17/10-mapping-class-groups/02-mcgs-curves
+  prerequisites: [geometric-intersection-number, universal-cover]
+  mathlib: none
+- id: mapping-class-group
+  term:
+    en: mapping class group
+    vi: nhóm lớp ánh xạ
+  forms:
+    en: [mapping class groups]
+    vi: [các nhóm lớp ánh xạ]
+  home: G17/10-mapping-class-groups/03-mcgs-definition
+  prerequisites: [isotopy-of-curves, homeomorphism, genus-of-surface]
+  mathlib: none
+- id: dehn-twist
+  term:
+    en: Dehn twist
+    vi: phép xoắn Dehn
+  forms:
+    en: [Dehn twists]
+    vi: [các phép xoắn Dehn]
+  home: G17/10-mapping-class-groups/04-mcgs-twists
+  prerequisites: [mapping-class-group, geometric-intersection-number]
+  mathlib: none
+- id: lantern-relation
+  term:
+    en: lantern relation
+    vi: hệ thức đèn lồng
+  forms:
+    en: [lantern relations]
+    vi: [các hệ thức đèn lồng]
+  home: G17/10-mapping-class-groups/06-mcgs-lantern
+  prerequisites: [dehn-twist]
+  mathlib: none
+- id: torelli-group
+  term:
+    en: Torelli group
+    vi: nhóm Torelli
+  forms:
+    en: [Torelli groups]
+    vi: [các nhóm Torelli]
+  home: G17/10-mapping-class-groups/07-mcgs-homology
+  prerequisites: [mapping-class-group, singular-homology]
+  mathlib: none
+- id: arc-graph
+  term:
+    en: arc graph
+    vi: đồ thị cung
+  forms:
+    en: [arc graphs]
+    vi: [các đồ thị cung]
+  home: G17/10-mapping-class-groups/08-mcgs-graphs
+  prerequisites: [mapping-class-group, slim-triangle]
+  mathlib: none
+- id: curve-graph
+  term:
+    en: curve graph
+    vi: đồ thị đường cong
+  forms:
+    en: [curve graphs]
+    vi: [các đồ thị đường cong]
+  home: G17/10-mapping-class-groups/08-mcgs-graphs
+  prerequisites: [geometric-intersection-number, gromov-hyperbolic-space]
+  mathlib: none
+- id: pseudo-anosov-class
+  term:
+    en: pseudo-Anosov mapping class
+    vi: lớp ánh xạ giả Anosov
+  forms:
+    en: [pseudo-Anosov mapping classes, pseudo-Anosov, pseudo-Anosov class, pseudo-Anosov classes]
+    vi: [các lớp ánh xạ giả Anosov, giả Anosov]
+  home: G17/10-mapping-class-groups/09-mcgs-classification
+  prerequisites: [mapping-class-group]
   mathlib: none
 # G9 Differential Topology, Chapter 7: Handle decompositions.
 - id: handle-of-index
@@ -12451,3 +12629,131 @@
   home: G9/09-h-cobordism-theorem/07-hcob-spheres
   prerequisites: [homotopy-sphere]
   mathlib: none
+- id: exotic-sphere
+  term:
+    en: exotic sphere
+    vi: mặt cầu lạ
+  forms:
+    en: [exotic spheres]
+    vi: [các mặt cầu lạ]
+  home: G9/10-exotic-spheres/01-exot-opening
+  prerequisites: [homotopy-sphere]
+  mathlib: none
+- id: milnor-sphere-bundle
+  term:
+    en: Milnor's sphere bundle
+    vi: phân thớ mặt cầu của Milnor
+  forms:
+    en: [Milnor's sphere bundles]
+    vi: [các phân thớ mặt cầu của Milnor]
+  home: G9/10-exotic-spheres/02-exot-bundles
+  prerequisites: [exotic-sphere, unit-quaternion-group]
+  mathlib: none
+- id: milnor-invariant-mod-7
+  term:
+    en: Milnor's invariant
+    vi: bất biến Milnor
+  home: G9/10-exotic-spheres/04-exot-invariant
+  prerequisites: [milnor-sphere-bundle]
+  mathlib: none
+- id: plumbing-of-disc-bundles
+  term:
+    en: plumbing
+    vi: phép dán ống
+  forms:
+    en: [plumbings, plumb, plumbed]
+    vi: [các phép dán ống, dán ống, được dán ống]
+  home: G9/10-exotic-spheres/05-exot-plumbing
+  prerequisites: [euler-number-of-bundle]
+  mathlib: none
+- id: group-of-homotopy-spheres
+  term:
+    en: group of homotopy spheres
+    vi: nhóm các mặt cầu đồng luân
+  forms:
+    en: [groups of homotopy spheres]
+    vi: [nhóm mặt cầu đồng luân]
+  home: G9/10-exotic-spheres/06-exot-group
+  prerequisites: [homotopy-sphere, h-cobordism]
+  mathlib: none
+- id: twisted-sphere
+  term:
+    en: twisted sphere
+    vi: mặt cầu xoắn
+  forms:
+    en: [twisted spheres]
+    vi: [các mặt cầu xoắn]
+  home: G9/10-exotic-spheres/06-exot-group
+  prerequisites: [homotopy-sphere]
+  mathlib: none
+- id: regular-homotopy
+  term:
+    en: regular homotopy
+    vi: đồng luân chính quy
+  forms:
+    en: [regular homotopies, regularly homotopic]
+    vi: [đồng luân chính quy với nhau]
+  home: G9/11-immersions-h-principle/02-hpri-regular
+  prerequisites: [immersion, smooth-homotopy]
+- id: whitney-graustein-theorem
+  term:
+    en: Whitney-Graustein theorem
+    vi: định lý Whitney-Graustein
+  home: G9/11-immersions-h-principle/02-hpri-regular
+  prerequisites: [regular-homotopy, loop-degree]
+- id: formal-immersion
+  term:
+    en: formal immersion
+    vi: phép dìm hình thức
+  forms:
+    en: [formal immersions]
+    vi: [các phép dìm hình thức]
+  home: G9/11-immersions-h-principle/02-hpri-regular
+  prerequisites: [immersion, bundle-homomorphism]
+- id: partial-differential-relation
+  term:
+    en: partial differential relation
+    vi: quan hệ đạo hàm riêng
+  forms:
+    en: [partial differential relations]
+    vi: [các quan hệ đạo hàm riêng]
+  home: G9/11-immersions-h-principle/03-hpri-relations
+  prerequisites: [jet-of-map]
+- id: h-principle
+  term:
+    en: h-principle
+    vi: nguyên lý h
+  forms:
+    en: [h-principles]
+  home: G9/11-immersions-h-principle/03-hpri-relations
+  prerequisites: [partial-differential-relation, homotopy]
+- id: ample-relation
+  term:
+    en: ample relation
+    vi: quan hệ dồi dào
+  forms:
+    en: [ample relations]
+    vi: [các quan hệ dồi dào]
+  home: G9/11-immersions-h-principle/06-hpri-ample
+  prerequisites: [partial-differential-relation, convex-hull-rn]
+- id: convex-integration
+  term:
+    en: convex integration
+    vi: tích phân lồi
+  home: G9/11-immersions-h-principle/06-hpri-ample
+  prerequisites: [ample-relation, smooth-partition-of-unity]
+- id: smale-hirsch-theorem
+  term:
+    en: Smale-Hirsch theorem
+    vi: định lý Smale-Hirsch
+  home: G9/11-immersions-h-principle/07-hpri-immersions
+  prerequisites: [formal-immersion, regular-homotopy, ample-relation]
+- id: sphere-eversion
+  term:
+    en: sphere eversion
+    vi: phép lộn mặt cầu
+  forms:
+    en: [sphere eversions]
+    vi: [các phép lộn mặt cầu]
+  home: G9/11-immersions-h-principle/07-hpri-immersions
+  prerequisites: [regular-homotopy, smale-hirsch-theorem]

@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/G9-differential-topology/99-back/02-g9-where-next.md
-source_hash: "cc5b1767"
+source_hash: "36c2a560"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Các Chương 8 và 10 đã công nhận một số mệnh đề không chứng 
 
 ## G18 Tôpô chiều thấp
 
-Thủ thuật Whitney cần số chiều 5, nên các phương pháp của Chương 9 nói được ít trong các số chiều 3 và 4. G18 là về hai số chiều này. Nó bắt đầu từ các phép tách Heegaard và các vòng móc có khung pháp của Mục 7.8, và từ các số móc nối của Mục 4.8. Cột mốc của nó là định lý cứng của Mostow cho các đa tạp hyperbolic đóng 3 chiều. Trong số chiều 4, câu hỏi chính của Chương 10 vẫn còn mở: năm 2026 chưa ai biết $S^4$ có một cấu trúc trơn thứ hai hay không. G18 cần thêm G17 Lý thuyết nhóm hình học.
+Thủ thuật Whitney cần số chiều 5, nên các phương pháp của Chương 9 nói được ít trong các số chiều 3 và 4. G18 là về hai số chiều này. Nó bắt đầu từ các phép tách Heegaard và các vòng móc có khung pháp của Mục 7.8, và từ các số móc nối của Mục 4.8. Cột mốc của nó là định lý cứng của Mostow cho các đa tạp hyperbolic đóng 3 chiều. Trong số chiều 4, câu hỏi chính của Chương 10 vẫn còn mở: chưa có chứng minh nào đã qua bình duyệt cho biết $S^4$ có một cấu trúc trơn thứ hai hay không. Phần ghi chú của Chương 10 nêu một khẳng định mới. G18 cần thêm G17 Lý thuyết nhóm hình học.
 
 ## G28 Lý thuyết phẫu thuật
 
@@ -30,7 +30,7 @@ Một hàm Morse có các điểm tới hạn đơn giản nhất. Các jet củ
 
 ## G36 Lý thuyết Floer
 
-Chương 6 đã biến các điểm tới hạn của một hàm thành các bất đẳng thức, và Chương 7 đã dựng một phức xích từ cách các quai gặp nhau. Ánh xạ biên của nó cũng có thể tìm được bằng cách đếm các đường dòng giữa các điểm tới hạn. Floer làm điều tương tự cho một hàm trên một không gian các vòng, có số chiều vô hạn và mọi chỉ số đều vô hạn. Kết quả đếm các quỹ đạo tuần hoàn của một hệ cơ học. Cột mốc của G36 là định lý của Floer về các điểm bất động của các vi phôi Hamilton. Nó cần G16 Hình học symplectic và N11 Phương trình eliptic.
+Chương 6 đã biến các điểm tới hạn của một hàm thành các bất đẳng thức, và Chương 7 đã dựng một phức xích từ cách các quai gặp nhau. Ánh xạ biên của nó cũng có thể tìm được bằng cách đếm các đường dòng giữa các điểm tới hạn. Floer làm điều tương tự cho một hàm trên một không gian các vòng, trong đó không gian có số chiều vô hạn và mỗi chỉ số đều vô hạn. Kết quả đếm các quỹ đạo tuần hoàn của một hệ cơ học. Cột mốc của G36 là định lý của Floer về các điểm bất động của các vi phôi Hamilton. Nó cần G16 Hình học symplectic và N11 Phương trình eliptic.
 
 ## G20 Dòng hình học
 

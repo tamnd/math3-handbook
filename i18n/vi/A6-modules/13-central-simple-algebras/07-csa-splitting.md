@@ -1,7 +1,7 @@
 ---
 title: Trường phân rã
 source: content/A6-modules/13-central-simple-algebras/07-csa-splitting.md
-source_hash: "4d3f8a2f"
+source_hash: "a0ab17e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trên một bao đóng đại số, mọi đại số đơn tâm đều trở th
 
 ::: definition def:csa-splitting-field (Trường phân rã của đại số)
 Cho $A$ là một đại số đơn tâm trên $k$ có bậc $n$. Một trường $K \supseteq k$ phân rã $A$ khi $A \otimes K \cong M_n(K)$ như các đại số trên $K$. Một trường như vậy là một **trường phân rã của đại số** $A$.
+:::
+
+::: lean def:csa-splitting-field
 :::
 
 Một bao đóng đại số $\bar k$ phân rã mọi $A$, theo @prop:csa-dimension-square. Trường $k$ phân rã $A$ khi và chỉ khi $A \cong M_n(k)$, tức là khi $[A] = 1$ trong $\operatorname{Br}(k)$. Nếu $K$ phân rã $A$ và $L \supseteq K$ là một trường lớn hơn, thì $L$ phân rã $A$, vì $A \otimes_k L \cong (A \otimes_k K) \otimes_K L \cong M_n(K) \otimes_K L \cong M_n(L)$.

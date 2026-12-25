@@ -49,7 +49,7 @@ def similarity(c):
         c.path([(j / 200 * 2.2, phi(r, j / 200 * 2.2)) for j in range(201)], color=col, width=0.9)
         c.point((x, 1), color=col)
         c.segment((x, 0), (x, 1), color=col, width=0.4, dash="dotted")
-        y = 2.8 - 0.35 * i
+        y = 3.15 - 0.48 * i
         c.segment((1.45, y), (1.65, y), color=col, width=0.9)
         c.label((1.65, y), r"\text{ratios }" + text, pos="right", size="footnotesize")
     c.view(-0.1, 2.4, -0.25, 3.6)

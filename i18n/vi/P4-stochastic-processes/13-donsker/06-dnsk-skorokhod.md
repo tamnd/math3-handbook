@@ -1,7 +1,7 @@
 ---
 title: "Bước ngẫu nhiên bên trong một quỹ đạo Brown"
 source: content/P4-stochastic-processes/13-donsker/06-dnsk-skorokhod.md
-source_hash: "c7ca3631"
+source_hash: "df906581"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Cho $\mu$ có các giá trị $-1, 0, 2$ với các xác suất $0.4, 0.4, 0.2$.
 Các phép nhúng Skorokhod với các mức ngẫu nhiên, mô phỏng từ hạt giống numpy $4$. (a) Phân phối của @ex:dnsk-three-values với các mức $-1$ và $2$: ba quỹ đạo cho đến thời điểm thoát của chúng. (b) Phân phối đều trên $[-1, 1]$: ba quỹ đạo, mỗi quỹ đạo có cặp mức riêng, vẽ cùng màu với quỹ đạo.
 :::
 
-::: algorithm alg:dnsk-embed (Nhúng một phân phối có hữu hạn giá trị)
+::: algorithm alg:dnsk-embed (Nhúng một phân phối có hữu hạn giá trị) {lean="none: thư viện này chỉ có một đồng nhất thức của các trọng số, chưa có phép nhúng"}
 Hàm `Pair` lấy ngẫu nhiên các mức theo @eq:dnsk-pair-law. Hàm `Embed` đi theo quỹ đạo cho đến khi nó thoát. Để phát hiện một lần chạm mức giữa hai thời điểm lưới, nó dùng phép thử của @alg:ctm-exit.
 
 ```go file=examples/P4/donsker/donsker.go region=embed
@@ -95,9 +95,6 @@ func Embed(rng *rand.Rand, u, v, h float64) (t, level float64) {
     }
 }
 ```
-:::
-
-::: lean alg:dnsk-embed
 :::
 
 Trong $20000$ lần chạy với bước thời gian $0.01$ và hạt giống $3$, các giá trị $-1, 0, 2$ xuất hiện với các tỉ lệ 0.4013, 0.4009 và 0.1977, và trung bình của $\tau$ là 1.199. Chương trình lấy điểm cuối của bước thời gian làm $\tau$, tức là muộn hơn một chút.

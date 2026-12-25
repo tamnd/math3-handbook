@@ -1,7 +1,7 @@
 ---
 title: Mở rộng Kan bằng máy tính
 source: content/F6-category-theory/11-kan-extensions/07-kan-compute.md
-source_hash: "3a2be990"
+source_hash: "7680a87c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $K \colon \mathcal{C} \to \mathcal{D}$ là một hàm tử giữa các phạ
 5. hợp thành các cấu xạ như trong $\mathcal{C}$, và trả về phạm trù
 :::
 
+::: lean alg:kan-comma
+:::
+
 Với $(d \downarrow K)$, các vật dùng $a \colon d \to K(c)$, và phép kiểm tra ở dòng 4 là $K(h) \circ a_i = a_j$.
 
 Các vật cần $O(|\mathcal{C}_0| \, |\mathcal{D}_1|)$ bước, và các cấu xạ cần $O(n^2 \, |\mathcal{C}_1|)$ bước, với $n$ là số vật của phạm trù dấu phẩy.
@@ -35,6 +38,9 @@ Hàm `Lan` áp dụng @eq:kan-pointwise tại mỗi vật $d$. Nó tính đối 
 4. với mỗi cấu xạ $g \colon d \to e$ của $\mathcal{D}$
 5. | đặt $L(g)[(c, a), x] = [(c, g \circ a), x]$
 6. đặt $\eta_c(x) = [(c, 1_{K(c)}), x]$, và trả về $(L, \eta)$
+:::
+
+::: lean alg:kan-lan
 :::
 
 ```go file=examples/F6/kan/kan.go region=lan
@@ -63,6 +69,9 @@ Dòng 5 xác định tốt: một cấu xạ $h$ từ $(c, a)$ tới $(c', a')$ 
 3. với mỗi cấu xạ $g \colon d \to e$ của $\mathcal{D}$ và mỗi họ $t \in R(d)$
 4. | gọi $R(g)(t)$ là họ có thành phần $t_{(c, a \circ g)}$ tại mỗi vật $(c, a)$ của $(e \downarrow K)$
 5. đặt $\varepsilon_c(t) = t_{(c, 1_{K(c)})}$, và trả về $(R, \varepsilon)$
+:::
+
+::: lean alg:kan-ran
 :::
 
 Hàm `Nats` liệt kê các phép biến đổi tự nhiên giữa hai hàm tử tới các tập hữu hạn bằng một phép tìm kiếm trên mọi họ ánh xạ. Với hàm này, `IsLan` kiểm tra rằng $\beta \mapsto \beta K \circ \eta$ là một song ánh, như trong @eq:kan-left, với một hàm tử $S$ cho trước. Hàm `IsRan` kiểm tra ánh xạ đối ngẫu $\beta \mapsto \varepsilon \circ \beta K$. Phép tìm kiếm tăng như $|S(d)|^{|L(d)|}$, nên các phép thử dùng các tập có nhiều nhất $3$ phần tử.

@@ -16,12 +16,18 @@ A property that survives all extensions of the field says more about the equatio
 A **geometric point** of a scheme $X$ is a morphism $\operatorname{Spec}\Omega \to X$ with an algebraically closed field $\Omega$.
 :::
 
+::: lean def:fpr-geometric-point
+:::
+
 A geometric point is a point $x \in X$ with a homomorphism $\kappa(x) \to \Omega$ (@prop:schm-points). Let $k$ be a field with an algebraic closure $\overline{k}$, and let $X$ be a $k$-scheme that has a cover by spectra of finitely generated $k$-algebras. By @eq:fpr-base-change the $k$-morphisms $\operatorname{Spec}\overline{k} \to X$ are the $\overline{k}$-rational points of $X_{\overline{k}}$. By @prop:nlst-residue-fields they are the closed points of the affine pieces of $X_{\overline{k}}$. For $X = \operatorname{Spec} k[x_1, \dots, x_n]/(F_1, \dots, F_r)$ they are the solutions in $\overline{k}^n$. A closed point $x$ of $X$ is the image of at most $[\kappa(x) : k]$ of them, one for each $k$-homomorphism $\kappa(x) \to \overline{k}$.
 
 ## Geometric properties
 
 ::: definition def:fpr-geometrically (Geometrically irreducible, reduced, connected)
 Let $X$ be a scheme over a field $k$. It is a **geometrically irreducible scheme** over $k$ if $X_K$ is irreducible for each extension field $K$ of $k$. It is *geometrically reduced* if each $X_K$ is reduced, and *geometrically connected* if each $X_K$ is connected. It is *geometrically integral* if each $X_K$ is integral.
+:::
+
+::: lean def:fpr-geometrically
 :::
 
 The field $k$ is part of the definition. The scheme $\operatorname{Spec}\mathbb{C}$ is geometrically irreducible over $\mathbb{C}$ but not over $\mathbb{R}$. The definition asks for all fields $K$. We show that $K = \overline{k}$ is enough. The algebra comes from G7.

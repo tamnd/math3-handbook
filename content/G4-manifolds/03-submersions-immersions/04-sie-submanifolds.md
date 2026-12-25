@@ -13,6 +13,9 @@ Let $S \subseteq M$. A **slice chart** for $S$, of dimension $k$, is a chart $(U
 $$ \varphi(U \cap S) = \varphi(U) \cap (\mathbb{R}^k \times 0) . $$ {#eq:sie-slice}
 :::
 
+::: lean def:sie-slice-chart
+:::
+
 In a slice chart, $S$ is the set where the last $m - k$ coordinates vanish. The unit circle $S^1 \subseteq \mathbb{R}^2$ has the slice chart $\varphi(x, y) = (\theta, r - 1)$ on the plane minus the ray $\{(x, 0) : x \le 0\}$, where $(r, \theta)$ are the polar coordinates with $-\pi < \theta < \pi$. The circle is the set $r - 1 = 0$. @fig:sie-slice draws it.
 
 ::: figure fig:sie-slice {fig=g4-sie-slice width=1.0}
@@ -21,6 +24,9 @@ A slice chart for the circle. (a) The polar grid on an annulus about $S^1$, with
 
 ::: definition def:sie-embedded-submanifold (Embedded submanifold)
 An **embedded submanifold** of $M$ of dimension $k$ is a subset $S \subseteq M$, with the subspace topology and a smooth structure of dimension $k$, such that the inclusion $\iota \colon S \to M$ is a smooth embedding. Its codimension is $m - k$.
+:::
+
+::: lean def:sie-embedded-submanifold
 :::
 
 Other books call these regular submanifolds. The subspace topology is part of the definition, so the inclusion is a homeomorphism onto its image automatically, and the condition is that $\iota$ is an immersion.

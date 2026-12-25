@@ -10,7 +10,7 @@ We write $P^t(x, \cdot)$ for the law of $X_t$ from the start $x$, and set
 $$ d(t) = \max_{x \in S} d_{TV}(P^t(x, \cdot), \pi) , \qquad \bar d(t) = \max_{x, y \in S} d_{TV}(P^t(x, \cdot), P^t(y, \cdot)) . $$ {#eq:mixt-d}
 The first is the quantity that we want. The second compares two starts and does not mention $\pi$, and it has the better algebra.
 
-::: proposition prop:mixt-submultiplicative (Two distances)
+::: proposition prop:mixt-submultiplicative (Two distances) {lean="none: this library has only that the distance does not increase in time"}
 For all $s, t \ge 0$:
 
 1. $d(t) \le \bar d(t) \le 2 d(t)$;
@@ -30,9 +30,6 @@ $$ d_{TV}(\mu P^t, \nu P^t) \le d_{TV}(\mu, \nu) \, \bar d(t) . $$ {#eq:mixt-con
 This also holds for $\delta = 0$. With $\mu = P^s(x, \cdot)$ and $\nu = P^s(y, \cdot)$ it is the second claim.
 
 3. Take $\mu = P^s(x, \cdot)$ and $\nu = \pi$ in @eq:mixt-contraction. Since $\pi P^t = \pi$, this gives $d(s + t) \le d(s) \, \bar d(t)$. The case of one step with $\bar d(1) \le 1$ is the first claim.
-:::
-
-::: lean prop:mixt-submultiplicative
 :::
 
 Part 2 is the reason why one number describes the speed of a chain. If $\bar d(s) \le e^{-1}$ for some $s$, then $\bar d(ks) \le e^{-k}$ for each $k$. So after the time $s$ the distance falls at least by the factor $e$ in each period of $s$ steps.

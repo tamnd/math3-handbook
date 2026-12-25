@@ -51,9 +51,10 @@ N = 2000
 H = 2 * math.pi / N
 SIMP = H / 3 * sum((1 if k in (0, N) else 4 if k % 2 else 2) * power(k * H) for k in range(N + 1))
 assert abs(SIMP - 0.8 * math.pi) < 1e-9
-ALT = ("A sine curve from x = 0 to x = 2 pi over a grid of grey arrows that point right and up, longer at the top. "
-       "The curve is solid where it moves with the field and dashed on the part after its highest point where it "
-       "moves against it. At five points the velocity of the curve and the field are drawn as two arrows.")
+ALT = ("A sine curve from x = 0 to x = 2 pi over a grid of grey arrows. They point right and up in the upper rows "
+       "and left and up in the two lowest rows. The curve is solid where it moves with the field and dashed on the "
+       "part after its highest point where it moves against it. At five points the velocity of the curve and the "
+       "field are drawn as two arrows.")
 
 
 @figure("n2-work-along-curve", size=(FULL, 2.0), alt=ALT)

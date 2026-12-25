@@ -11,6 +11,9 @@ Let $L$ be a field and $H$ a set of automorphisms of $L$. The **fixed field** of
 $$ L^H = \{ a \in L : h(a) = a \text{ for every } h \in H \} . $$
 :::
 
+::: lean def:ftgt-fixed-field
+:::
+
 $L^H$ is a subfield of $L$. It contains 0 and 1, and if $h(a) = a$ and $h(b) = b$, then $h(a - b) = a - b$, $h(ab) = ab$ and $h(a^{-1}) = a^{-1}$ for $a \neq 0$. If $H \subseteq \operatorname{Gal}(L/K)$, then $K \subseteq L^H$, so $L^H$ is an intermediate field of $L/K$. The fixed field of a set is the fixed field of the subgroup it generates, so we may take $H$ to be a subgroup.
 
 Fixing elements is the same idea as the fixed points of a group action (A3, @def:act-fixed-points). The group $H$ acts on the set $L$, and $L^H$ is the set of points fixed by all of $H$. What is new is that the set of fixed points is a field.
@@ -53,6 +56,9 @@ The proof of Artin's theorem uses linear algebra over $L$, and it starts from a 
 Let $G$ be a group and $L$ a field. A **character of a group** $G$ into $L$ is a group homomorphism $\chi \colon G \to L^\times$ to the multiplicative group of $L$.
 :::
 
+::: lean def:ftgt-character
+:::
+
 Every field homomorphism $\sigma \colon L \to M$ restricts to a character $L^\times \to M^\times$, since $\sigma(ab) = \sigma(a)\sigma(b)$ and $\sigma(a) \neq 0$ for $a \neq 0$. Characters with values in $L$ can be added and multiplied by elements of $L$, as functions $G \to L$. A relation among characters is an equation $c_1\chi_1 + \dots + c_n\chi_n = 0$ with $c_i \in L$, which means $\sum c_i\chi_i(g) = 0$ for every $g \in G$. The next theorem, the **independence of characters**, says that there is no relation but the trivial one.
 
 ::: theorem thm:ftgt-dedekind (Dedekind's theorem on the independence of characters)
@@ -69,6 +75,9 @@ $$ \sum_{i=1}^m c_i\chi_i(h)\chi_i(g) = 0 \quad \text{for every } g . $$
 Multiply the original relation by $\chi_m(h)$ and subtract:
 $$ \sum_{i=1}^{m-1} c_i\bigl(\chi_i(h) - \chi_m(h)\bigr)\chi_i(g) = 0 \quad \text{for every } g . $$
 The term with $i = m$ has dropped out, and the coefficient of $\chi_1$ is $c_1(\chi_1(h) - \chi_m(h)) \neq 0$. This is a nontrivial relation with fewer than $m$ nonzero coefficients, a contradiction.
+:::
+
+::: lean thm:ftgt-dedekind
 :::
 
 For automorphisms the theorem says this. If $\sigma_1, \dots, \sigma_n$ are distinct automorphisms of $L$ and $\sum c_i\sigma_i(a) = 0$ for every $a \in L$, then every $c_i$ is 0. Apply the theorem with $G = L^\times$. The case $a = 0$ adds nothing.
@@ -106,6 +115,9 @@ Let $\tau \in H$. Applying $\tau$ to the equation of row $i$ gives $\sum_j \tau\
 Now look at the row with $\sigma_1 = 1$: $\sum_j w_jx_j = 0$, with $x_j \in F$ and $x_1 = 1$. So $w_1, \dots, w_{n+1}$ are dependent over $F$. Hence $[L : F] \le n$, and part 1 is proved.
 
 For part 2, every element of $H$ fixes $F$, so $H \subseteq \operatorname{Gal}(L/F)$. By @prop:sepn-aut-equality, $\lvert\operatorname{Gal}(L/F)\rvert \le [L : F] = n = \lvert H\rvert$. So the two groups are equal.
+:::
+
+::: lean thm:ftgt-artin
 :::
 
 ::: figure fig:ftgt-artin {fig=a5-ftgt-artin width=0.8}

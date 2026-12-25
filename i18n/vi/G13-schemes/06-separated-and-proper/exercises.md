@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/06-separated-and-proper/exercises.md
-source_hash: "462b8d26"
+source_hash: "a3f310f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,6 +91,9 @@ Viết một chương trình tìm một vectơ gồm các số nguyên không c�
 
 ::: exercise exr:vlc-lean {level=2 lean=true}
 Phát biểu và chứng minh trong Lean rằng một phép nhúng đóng các lược đồ là riêng. Không dùng một instance có sẵn cho các cấu xạ riêng: hãy đưa ra ba phần của định nghĩa.
+:::
+
+::: lean exr:vlc-lean
 :::
 
 ## Cùng trao đổi

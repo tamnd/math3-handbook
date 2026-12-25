@@ -24,6 +24,9 @@ The first is the inverse of $f + (m) \mapsto f(\alpha)$, and the third is $g + (
 Every element of $K(\alpha)$ is $\sum_{i<n} c_i\alpha^i$ with $c_i \in K$. A homomorphism $\rho$ that agrees with $\sigma$ on $K$ sends it to $\sum \sigma(c_i)\rho(\alpha)^i$. So the value $\rho(\alpha)$ determines $\rho$, and this proves that $\tau$ is unique. That value is a root of $m^\sigma$, since $0 = \rho(m(\alpha)) = m^\sigma(\rho(\alpha))$. Conversely, each root $\alpha'$ of $m^\sigma$ in $M$ gives one such homomorphism, by the first part. So the homomorphisms correspond to the distinct roots of $m^\sigma$ in $M$, and there are at most $\deg m^\sigma = \deg m$ roots.
 :::
 
+::: lean thm:splf-extension
+:::
+
 @fig:splf-extend draws the theorem as a square. The vertical lines are the inclusions, and the horizontal arrows are $\sigma$ below and its extension $\tau$ above.
 
 ::: figure fig:splf-extend {fig=a5-splf-extend width=0.8}

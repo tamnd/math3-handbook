@@ -22,6 +22,9 @@ Let $D \subseteq \mathbb{R}^d$ be open and bounded. Let $\Phi \colon D \to D$ be
     The balls $K_i$ are nested and compact, so they have a common point $y$. For $i \ge 2$ both $y$ and $\Phi^{k_i}(y)$ lie in $K_{i-1}$, so their distance is at most $2/(i - 1)$. Hence $\Phi^{k_i}(y) \to y$. As $y \in U$ and $U$ is open, $\Phi^{k_i}(y) \in U$ for all large $i$.
 :::
 
+::: lean thm:hmec-poincare-recurrence
+:::
+
 Since $U$ is any open set, the points $y$ of part 2 are dense in $D$. The theorem does not say that all points return. Poincaré said more: the points that come back to $U$ only finitely often are exceptional [@poincare1890, §8]. That statement needs a measure of sets that need not be Jordan measurable, and N6 has it.
 
 The proof uses only the volume, the bound $V$, and that $\Phi$ is continuous and injective. So it also works on a torus or a cylinder, with the volume of a region that contains $D$ in place of the box.
@@ -42,6 +45,9 @@ Let $H$ be a smooth function on an open set $P \subseteq \mathbb{R}^{2n}$, witho
 
 ::: proof
 The function $H$ is constant along each motion, so a motion that starts in $D$ stays in $D$. By @thm:exu-blowup a motion that ends at a finite time leaves every compact subset of $P$. So the flow is defined on $D$ for all times, and $\Phi_\tau$ maps $D$ into $D$. It is injective, and its determinant is $1$ by @thm:hmec-liouville, since @eq:hmec-symplectic-matrix gives $(\det X)^2 = 1$, and $\det X$ is continuous in the time and is $1$ at the start. Now @thm:hmec-poincare-recurrence applies.
+:::
+
+::: lean cor:hmec-recurrence-energy
 :::
 
 Both hypotheses matter. For the free point $H = \frac12p^2$ on the line, the sets $\{H < E\}$ are not bounded, and a state with $p > 0$ never comes back. For the damped pendulum the volume shrinks, and a small open set away from the states of rest can leave for good.

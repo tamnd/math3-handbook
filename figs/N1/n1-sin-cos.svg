@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.89pt" height="125.44pt" viewBox="0 0 377.89 125.44">
-<!-- figure n1-sin-cos from figs/N1/n1-sin-cos.py, function sin_cos; fig:elem-sin-cos -->
-<metadata id="m3-figure">{"name": "n1-sin-cos", "source": "figs/N1/n1-sin-cos.py", "function": "sin_cos", "labels": ["fig:elem-sin-cos"], "sha256": "bfbbb7879dffa465433a6148c15526d6494d7a08199b19beff3e3f26d2c7dfbf", "alt": "The graphs of sin x and cos x for x from -2 pi to 2 pi. Both waves stay between -1 and 1. The sine passes through 0 at 0, plus or minus pi and plus or minus 2 pi; the cosine has its peak 1 at 0 and crosses 0 at the odd multiples of pi/2."}</metadata>
+<!-- figure n1-sin-cos from figs/N1/n1-sin-cos.py, function sin_cos; no label -->
+<metadata id="m3-figure">{"name": "n1-sin-cos", "source": "figs/N1/n1-sin-cos.py", "function": "sin_cos", "labels": ["fig:elem-sin-cos"], "sha256": "81927bc0ceac98835605975e14f71d60ce9fc2f6dc45384bf2bb62bdf23f9ed5", "alt": "The graphs of sin x and cos x for x from -2 pi to 2 pi. Both waves stay between -1 and 1. The sine passes through 0 at 0, plus or minus pi and plus or minus 2 pi; the cosine has its peak 1 at 0 and crosses 0 at the odd multiples of pi/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,7 +82,7 @@
 <use xlink:href="#glyph-0-1" x="174.538" y="112.809"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="175.3" y="77.93"/>
+<use xlink:href="#glyph-0-2" x="186.002" y="77.93"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="6.884" y="77.93"/>

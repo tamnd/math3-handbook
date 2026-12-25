@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A8-representations-of-finite-groups/01-representations-modules/exercises.md
-source_hash: "59702de2"
+source_hash: "f46e0b12"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ example {k G V : Type*} [CommRing k] [Group G] [AddCommGroup V] [Module k V]
     (ρ : Representation k G V) (g : G) : ρ g⁻¹ * ρ g = 1 := by
   sorry
 ```
+:::
+
+::: lean exr:rgal-lean-inverse
 :::
 
 ::: exercise exr:rgal-abelian-closed {level=3}

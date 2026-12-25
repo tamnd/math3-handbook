@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.02pt" height="162.11pt" viewBox="0 0 298.02 162.11">
 <!-- figure n1-parts-area from figs/N1/n1-parts-area.py, function parts; fig:ftc-parts-area -->
-<metadata id="m3-figure">{"name": "n1-parts-area", "source": "figs/N1/n1-parts-area.py", "function": "parts", "labels": ["fig:ftc-parts-area"], "sha256": "489f15c45ec877501dee6bc14caf8c785307e4a6f1f19317b6d780b60511804c", "alt": "A rising curve in the u v plane. The region below it, down to the u axis, is shaded dark, and the region to its left, out to the v axis, is shaded light. With a small corner rectangle they fill one large rectangle."}</metadata>
+<metadata id="m3-figure">{"name": "n1-parts-area", "source": "figs/N1/n1-parts-area.py", "function": "parts", "labels": ["fig:ftc-parts-area"], "sha256": "b4b725a680750770a04d0cd6e80ee6c3a6a2e78af029d0db07ac9e7dea5e8cda", "alt": "A rising curve in the u v plane. The region below it, down to the u axis, is shaded dark and labelled as the integral of v du, and the region to its left, out to the v axis, is shaded light and labelled as the integral of u dv. With a small corner rectangle they fill one large rectangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,6 +10,9 @@ We use the absolute values of @def:padl-absolute-value: $\lvert x \rvert \geq 0$
 A **valued field** is a field $K$ together with an absolute value $\lvert x \rvert$ on $K$. It is called nonarchimedean, archimedean, trivial or complete if its absolute value has this property. Here *complete* means that $K$ is complete for the distance $\lvert x - y \rvert$.
 :::
 
+::: lean def:labs-valued-field
+:::
+
 A subfield of a valued field is a valued field with the same absolute value. Conversely, let $\sigma \colon F \to K$ be a homomorphism of fields. Then $\lvert \sigma(x) \rvert$ is an absolute value on $F$, because $\sigma$ is injective.
 
 ::: example ex:labs-first-list (Some valued fields)
@@ -35,12 +38,18 @@ The fields $\mathbb{Q}_p$ and $\mathbb{F}_q((t))$ will come back in the whole bo
 3. By part 1 the characteristic is $0$, so $\mathbb{Q} \subseteq K$. The test on the integers sees only $\mathbb{Q}$, so the restriction to $\mathbb{Q}$ is archimedean too, and in particular not trivial. By @thm:padl-ostrowski it is $\lvert x \rvert_\infty^s$ with $0 < s \leq 1$. The number $s$ is determined by $\lvert 2 \rvert = 2^s$.
 :::
 
+::: lean prop:labs-characteristic-p
+:::
+
 ## Places
 
 Two absolute values on $K$ are equivalent if one is a power of the other, $\lvert x \rvert_1 = \lvert x \rvert_2^s$ with a number $s > 0$ (@def:padl-place). Nothing in this definition needs a number field.
 
 ::: definition def:labs-place (Place)
 A **place of a field** $K$ is a class of equivalent nontrivial absolute values on $K$. For a place $v$ we write $\lvert x \rvert_v$ for an absolute value in the class. If one of the infinitely many choices matters, the text says which one it takes.
+:::
+
+::: lean def:labs-place
 :::
 
 For a number field these are the [[place-of-number-field|places of a number field]]. The class of the trivial absolute value has one member and is not a place. The test on the integers gives the same answer for $\lvert x \rvert$ and for $\lvert x \rvert^s$, so it makes sense to say that a place is nonarchimedean or archimedean.

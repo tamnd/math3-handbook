@@ -100,6 +100,9 @@ Take the polynomials $g(x) = x^4 + ax + b$ with $1 \leq a, b \leq 10$. Leave out
 In Lean with Mathlib, let `K` be a nonarchimedean normed field and `L` an algebraic extension. If `K` is complete, the function `spectralNorm K L` is the absolute value of @thm:lext-extension. Prove that it has the given values on `K`, and that an element `a : L` with `a ^ 2 = algebraMap K L c` has the size `‖c‖ ^ (1 / 2 : ℝ)`.
 :::
 
+::: lean exr:lext-lean-spectral
+:::
+
 ## Talk about it
 
 - Explain to a friend why $3 + \sqrt2$ has one size for the prime $2$ and two sizes for the prime $7$. What happens for the prime $3$?

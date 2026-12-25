@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dliu-beukers.py in Vietnamese.
+alt:
+  t8-dliu-beukers: "Hai hình vuông đơn vị với các đường mức của hàm dưới dấu tích phân. Với n = 1, các đường này là những vòng dài dọc theo đường chéo, và mọi vòng đều kết thúc ở góc (1, 1). Với n = 5, chúng là những vòng nhỏ quanh một điểm được đánh dấu trên đường chéo, gần 0.62."

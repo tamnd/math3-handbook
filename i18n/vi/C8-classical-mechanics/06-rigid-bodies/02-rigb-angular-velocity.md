@@ -1,7 +1,7 @@
 ---
 title: "Vận tốc góc"
 source: content/C8-classical-mechanics/06-rigid-bodies/02-rigb-angular-velocity.md
-source_hash: "31226200"
+source_hash: "adf8ec89"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,12 +15,18 @@ Cho $R(t) \in SO(3)$ trơn. Khi đó $R^{\mathsf T}R'$ và $R'R^{\mathsf T}$ là
 $$ R' = R\,\hat{\boldsymbol{\Omega}} = \hat{\boldsymbol{\Omega}}_s\,R , \qquad \text{và} \qquad \boldsymbol{\Omega}_s = R\,\boldsymbol{\Omega} . $$ {#eq:rigb-angular-velocity}
 :::
 
+::: lean prop:rigb-angular-velocity
+:::
+
 Chứng minh là @exr:rigb-angular-velocity. Nó lấy đạo hàm $R^{\mathsf T}R = I$, và dùng quy tắc
 $$ R(\mathbf{a} \times \mathbf{b}) = R\mathbf{a} \times R\mathbf{b} \qquad \text{với } R \in SO(3) . $$ {#eq:rigb-cross-rotation}
 Quy tắc này đúng vì hai vế có cùng tích vô hướng với mỗi $R\mathbf{c}$: hai tích đó là $\det(\mathbf{a}, \mathbf{b}, \mathbf{c})$ và $\det(R\mathbf{a}, R\mathbf{b}, R\mathbf{c})$, và $\det R = 1$.
 
 ::: definition def:rigb-angular-velocity (Vận tốc góc)
 Vectơ $\boldsymbol{\Omega}$ của @eq:rigb-angular-velocity là **vận tốc góc** trong vật, và $\boldsymbol{\Omega}_s = R\boldsymbol{\Omega}$ là vận tốc góc trong không gian.
+:::
+
+::: lean def:rigb-angular-velocity
 :::
 
 Chúng là các thành phần của cùng một mũi tên trong hai hệ quy chiếu. Nếu $R(t) = R(\mathbf{n}, \nu t)$ quay quanh một trục cố định, thì $\boldsymbol{\Omega} = \boldsymbol{\Omega}_s = \nu\mathbf{n}$ theo công thức Rodrigues. Đây là vectơ của một hệ quy chiếu quay trong Chương 2.
@@ -31,6 +37,9 @@ Chúng là các thành phần của cùng một mũi tên trong hai hệ quy chi
 
 ::: proof
 Theo @eq:rigb-angular-velocity, $\mathbf{x}' = R'\mathbf{b} = \hat{\boldsymbol{\Omega}}_sR\mathbf{b} = \boldsymbol{\Omega}_s \times \mathbf{x}$, và $\mathbf{x}' = R\hat{\boldsymbol{\Omega}}\mathbf{b} = R(\boldsymbol{\Omega} \times \mathbf{b})$.
+:::
+
+::: lean prop:rigb-velocities
 :::
 
 Vậy tại mỗi thời điểm có $\boldsymbol{\Omega}_s \ne \mathbf{0}$, các điểm đứng yên là các điểm trên đường thẳng của $\boldsymbol{\Omega}_s$, gọi là trục quay tức thời. Các điểm khác chuyển động vuông góc với nó, với một tốc độ tăng tỉ lệ với khoảng cách đến nó.
@@ -52,6 +61,9 @@ $$ \begin{aligned} \mathbf{x}' &= R\bigl(\mathbf{b}' + \boldsymbol{\Omega} \time
 
 ::: proof
 Với mỗi $\mathbf{c}(t)$ trơn, quy tắc tích và @eq:rigb-angular-velocity cho $(R\mathbf{c})' = R(\mathbf{c}' + \boldsymbol{\Omega} \times \mathbf{c})$. Với $\mathbf{c} = \mathbf{b}$ đây là công thức thứ nhất. Dùng lại nó với $\mathbf{c} = \mathbf{b}' + \boldsymbol{\Omega} \times \mathbf{b}$. Khi đó $\mathbf{c}' = \mathbf{b}'' + \boldsymbol{\Omega}' \times \mathbf{b} + \boldsymbol{\Omega} \times \mathbf{b}'$, và $\boldsymbol{\Omega} \times \mathbf{c}$ thêm vào hai số hạng còn lại.
+:::
+
+::: lean prop:rigb-coriolis
 :::
 
 Cho $m\mathbf{x}'' = \mathbf{F}_s$, và đặt $\mathbf{F} = R^{\mathsf T}\mathbf{F}_s$ là lực trong hệ quy chiếu gắn với vật. Khi đó $m\mathbf{b}''$ là $\mathbf{F}$ trừ đi ba số hạng cuối nhân với $m$. Với $\boldsymbol{\Omega}$ không đổi đây là @eq:lagm-frame-equation, với lực Coriolis $-2m\,\boldsymbol{\Omega} \times \mathbf{b}'$ và lực ly tâm. Số hạng mới $-m\,\boldsymbol{\Omega}' \times \mathbf{b}$ xuất hiện khi chính chuyển động quay thay đổi [@arnold1989, §27].

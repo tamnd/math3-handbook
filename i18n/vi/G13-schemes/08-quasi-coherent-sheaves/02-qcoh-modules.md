@@ -1,7 +1,7 @@
 ---
 title: "Các bó môđun"
 source: content/G13-schemes/08-quasi-coherent-sheaves/02-qcoh-modules.md
-source_hash: "c39fe584"
+source_hash: "2ffa86e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ (as)|_V = a|_V \, s|_V \qquad \text{với } V \subseteq U,\ a \in \mathcal{O}
 Một *cấu xạ* $\varphi : \mathcal{F} \to \mathcal{G}$ của các $\mathcal{O}_X$-môđun là một cấu xạ của các bó sao cho mỗi $\varphi_U$ là $\mathcal{O}_X(U)$-tuyến tính. Một $\mathcal{O}_X$-*môđun con* của $\mathcal{F}$ là một bó con $\mathcal{F}'$ sao cho mỗi $\mathcal{F}'(U)$ là một môđun con của $\mathcal{F}(U)$.
 :::
 
+::: lean def:qcoh-module
+:::
+
 Bó cấu trúc $\mathcal{O}_X$ là một $\mathcal{O}_X$-môđun. Thớ $\mathcal{F}_x$ của bó là một môđun trên $\mathcal{O}_{X, x}$, với $a_x s_x = (as)_x$. Ta viết $\mathcal{F}|_U$ cho phép thu hẹp lên một tập mở $U$. Đó là một môđun trên $\mathcal{O}_U = \mathcal{O}_X|_U$.
 
 Những phép dựng nào với các bó nhóm abel cho ta các $\mathcal{O}_X$-môđun? Hạt nhân của một cấu xạ $\varphi$ là $U \mapsto \ker \varphi_U$, và đây là một môđun con. Với đối hạt nhân và ảnh, ta cần phép bó hóa của một tiền bó $\mathcal{P}$ các $\mathcal{O}_X$-môđun. Một lát cắt của bó hóa trên $U$ là một họ các mầm $(p_x)_{x \in U}$ mà một cách địa phương đến từ các lát cắt của $\mathcal{P}$ (@thm:shv-sheafification). Nếu $a \in \mathcal{O}_X(U)$ thì $(a_x p_x)_x$ cũng là một họ như vậy. Vậy bó hóa là một $\mathcal{O}_X$-môđun, và mỗi cấu xạ từ $\mathcal{P}$ đến một $\mathcal{O}_X$-môđun phân tích qua nó bởi một ánh xạ tuyến tính.
@@ -24,6 +27,9 @@ Cho $X$ là một không gian vành. Hạt nhân, ảnh và đối hạt nhân c
 
 ::: proof
 Ta đã thấy khẳng định thứ nhất. Các tính chất phổ dụng của hạt nhân và đối hạt nhân đúng với các ánh xạ tuyến tính, vì các ánh xạ mà chúng cho là tuyến tính. Một cấu xạ là đẳng cấu của các bó nhóm abel thì có nghịch đảo tuyến tính. Vậy các tiên đề của một [[abelian-category|phạm trù abel]] suy ra từ các tiên đề ấy cho các bó nhóm abel, và phép thử trên các thớ của bó cũng vậy (@thm:shv-abelian).
+:::
+
+::: lean prop:qcoh-abelian
 :::
 
 *Tổng trực tiếp* $\bigoplus_i \mathcal{F}_i$ là bó hóa của $U \mapsto \bigoplus_i \mathcal{F}_i(U)$. Với hữu hạn số hạng, tiền bó này đã là một bó. Các thớ của nó là tổng trực tiếp của các thớ, và một cấu xạ từ nó là một họ các cấu xạ $\mathcal{F}_i \to \mathcal{G}$.
@@ -63,6 +69,9 @@ Theo chiều kia, ảnh ngược $f^{-1}\mathcal{G}$ của một $\mathcal{O}_Y$
 **Kéo lùi của một bó môđun** $\mathcal{G}$ trên $Y$ theo $f : X \to Y$ là $\mathcal{O}_X$-môđun $f^\ast \mathcal{G} = \mathcal{O}_X \otimes_{f^{-1}\mathcal{O}_Y} f^{-1}\mathcal{G}$.
 :::
 
+::: lean def:qcoh-pullback
+:::
+
 Theo @eq:lrs-pullback-stalk và @eq:qcoh-tensor-stalk, các thớ của bó này là
 $$ (f^\ast \mathcal{G})_x = \mathcal{O}_{X, x} \otimes_{\mathcal{O}_{Y, f(x)}} \mathcal{G}_{f(x)} . $$ {#eq:qcoh-pullback-stalk}
 Với phép bao hàm của một tập mở $U$, kéo lùi là phép thu hẹp $\mathcal{G}|_U$. Một lát cắt $t$ của $\mathcal{G}$ trên $V$ cho lát cắt $f^\ast t = 1 \otimes t$ của $f^\ast \mathcal{G}$ trên $f^{-1}(V)$.
@@ -77,6 +86,9 @@ Nó gửi $\varphi$ đến cấu xạ $t \mapsto \varphi(f^\ast t)$.
 Với các bó nhóm abel, @thm:shv-image-adjunction cho một song ánh tự nhiên giữa các cấu xạ $\psi : \mathcal{G} \to f_\ast \mathcal{F}$ và các cấu xạ $\varphi_0 : f^{-1}\mathcal{G} \to \mathcal{F}$. Trên các mầm nó là $\varphi_0(t_{f(x)}) = \psi(t)_x$ với $x \in X$. Bây giờ $\psi$ là $\mathcal{O}_Y$-tuyến tính khi $\psi(bt) = f^\flat(b)\psi(t)$ với mọi lát cắt $b, t$. Hai lát cắt của $\mathcal{F}$ bằng nhau khi các mầm của chúng bằng nhau. Vậy điều này nói rằng $\varphi_0(b_{f(x)} t_{f(x)}) = f^\flat(b)_x\, \varphi_0(t_{f(x)})$ với mọi $x$, tức là $\varphi_0$ tuyến tính trên $f^{-1}\mathcal{O}_Y$. Theo tính chất phổ dụng của tích tensor, một $\varphi_0$ như vậy cũng chính là một ánh xạ $\mathcal{O}_X$-tuyến tính $\varphi : f^\ast\mathcal{G} \to \mathcal{F}$, với $\varphi(a \otimes t) = a\varphi_0(t)$.
 :::
 
+::: lean prop:qcoh-adjunction
+:::
+
 ::: proposition prop:qcoh-pullback-rules (Các quy tắc cho kéo lùi)
 Cho $f : X \to Y$ là một cấu xạ của các không gian vành.
 
@@ -89,6 +101,9 @@ Cho $f : X \to Y$ là một cấu xạ của các không gian vành.
 1. Khẳng định thứ nhất là $\mathcal{O}_X \otimes_{f^{-1}\mathcal{O}_Y} f^{-1}\mathcal{O}_Y = \mathcal{O}_X$. Theo @eq:qcoh-adjunction, một cấu xạ từ $f^\ast \mathcal{G}$ là một cấu xạ từ $\mathcal{G}$, và các tính chất phổ dụng của đối hạt nhân và tổng trực tiếp nói về các cấu xạ đi từ chúng.
 2. Các ánh xạ song tuyến tính $(t, t') \mapsto f^\ast t \otimes f^\ast t'$ cho một cấu xạ $\mathcal{G} \otimes \mathcal{G}' \to f_\ast(f^\ast\mathcal{G} \otimes f^\ast\mathcal{G}')$, do đó cho một cấu xạ từ $f^\ast(\mathcal{G} \otimes \mathcal{G}')$. Trên các thớ của bó, nó là đẳng cấu $B \otimes_A (M \otimes_A M') \cong (B \otimes_A M) \otimes_B (B \otimes_A M')$. Với khẳng định thứ hai, ta có $(g \circ f)_\ast = g_\ast f_\ast$, và một hàm tử liên hợp là duy nhất sai khác một đẳng cấu (@thm:adj-unique).
 3. Nếu $\mathcal{G}|_V \cong \mathcal{O}_V^r$ thì kéo lùi là $\mathcal{O}^r$ trên $f^{-1}(V)$ theo phần 1.
+:::
+
+::: lean prop:qcoh-pullback-rules
 :::
 
 Kéo lùi không bảo toàn các hạt nhân, vì tích tensor của các môđun không bảo toàn chúng. Ảnh trực tiếp bảo toàn các hạt nhân nhưng không bảo toàn các đối hạt nhân (@prop:lrs-exact, @ex:lrs-not-exact).

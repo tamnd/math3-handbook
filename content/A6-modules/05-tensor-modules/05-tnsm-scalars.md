@@ -13,6 +13,9 @@ Let $\varphi : R \to S$ be a homomorphism of commutative rings, and let $M$ be a
 $$ \mathrm{id}_S \otimes f : S \otimes_R M \to S \otimes_R N, \qquad s \otimes m \mapsto s \otimes f(m) . $$
 :::
 
+::: lean def:tnsm-extension-of-scalars
+:::
+
 The map $\mathrm{id}_S \otimes f$ is $S$-linear, since it sends $s's \otimes m$ to $s's \otimes f(m)$. The map $m \mapsto 1 \otimes m$ need not be one to one: for a finite abelian group $M$, @prop:tnsm-q-torsion gives $\mathbb{Q} \otimes_{\mathbb{Z}} M = 0$.
 
 ## Free modules and matrices

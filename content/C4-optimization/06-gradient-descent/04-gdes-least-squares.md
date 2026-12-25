@@ -10,7 +10,7 @@ Let $A$ be an $m \times n$ matrix and $b \in \mathbb{R}^m$, and let
 $$ f(x) = \frac12 \lVert Ax - b \rVert^2 , \qquad \nabla f(x) = A^{\mathsf T} (Ax - b) , \qquad \nabla^2 f(x) = A^{\mathsf T} A . $$ {#eq:gdes-ls}
 The minimizers of $f$ are the [[least-squares-solution|least squares solutions]] of $Ax = b$. Let $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_n \ge 0$ be the [[singular-value|singular values]] of $A$, with $\sigma_i = 0$ for $i > m$ when $m < n$.
 
-::: proposition prop:gdes-least-squares-constants (The constants of least squares)
+::: proposition prop:gdes-least-squares-constants (The constants of least squares) {lean="none: the proof needs singular values of matrices, which Mathlib does not link to smoothness constants"}
 The function $f$ of @eq:gdes-ls is convex and L-smooth with $L = \sigma_1^2$, and this is the least such $L$. It is strongly convex if and only if $A$ has the rank $n$, and then the best modulus is $\mu = \sigma_n^2$, so that
 $$ \kappa = \frac{L}{\mu} = \Big( \frac{\sigma_1}{\sigma_n} \Big)^2 . $$
 :::

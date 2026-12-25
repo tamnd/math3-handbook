@@ -1,7 +1,7 @@
 ---
 title: Bổ đề năm
 source: content/A6-modules/02-exact-sequences/02-exsq-five.md
-source_hash: "dc355529"
+source_hash: "faa619e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Trong một ánh xạ giữa các dãy khớp ngắn @eq:exsq-ses-map, nếu $a$
 Đơn ánh: cho $b(y) = 0$. Khi đó $c(g(y)) = g'(b(y)) = 0$, nên $g(y) = 0$, vì $c$ là đơn ánh. Theo tính khớp, $y = f(x)$ với một $x \in A$ nào đó. Khi đó $f'(a(x)) = b(f(x)) = 0$, mà $f'$ và $a$ đều là đơn ánh, nên $x = 0$ và $y = 0$.
 
 Toàn ánh: cho $y' \in B'$. Vì $c$ và $g$ là toàn ánh, $g'(y') = c(g(y))$ với một $y \in B$ nào đó. Khi đó $g'(y' - b(y)) = g'(y') - c(g(y)) = 0$, nên $y' - b(y) = f'(x')$ với một $x' \in A'$ nào đó, và $x' = a(x)$ vì $a$ là toàn ánh. Vậy $y' = b(y) + f'(a(x)) = b(y + f(x))$.
+:::
+
+::: lean prop:exsq-short-five
 :::
 
 Bổ đề cần đến ánh xạ $b$. Hai dãy khớp ngắn có cùng hai đầu có thể có các số hạng giữa không đẳng cấu: $0 \to \mathbb{Z}/2 \to \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$ và $0 \to \mathbb{Z}/2 \to \mathbb{Z}/2 \oplus \mathbb{Z}/2 \to \mathbb{Z}/2 \to 0$ (A4, @ex:modh-split). Không có $b$ nào tạo thành một biểu đồ giao hoán với các ánh xạ đồng nhất ở hai đầu.
@@ -46,6 +49,9 @@ Phần 1 là phép săn của @fig:exsq-five-chase. Cho $x \in A_3$ với $\gamm
 4. $\beta(f_1(w)) = g_1(\alpha(w)) = \beta(y)$, và $\beta$ là đơn ánh, nên $y = f_1(w)$. Khi đó $x = f_2(f_1(w)) = 0$, vì hàng trên khớp tại $A_2$.
 
 Phần 2 là một phép săn dài như vậy theo chiều ngược lại (@exr:exsq-five-onto).
+:::
+
+::: lean thm:exsq-five
 :::
 
 ::: figure fig:exsq-five-chase {fig=a6-exsq-five-chase width=0.95}

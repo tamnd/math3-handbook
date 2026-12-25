@@ -1,7 +1,7 @@
 ---
 title: Hàm bướu
 source: content/G4-manifolds/04-partitions-whitney/01-pou-bumps.md
-source_hash: "72defda3"
+source_hash: "ff93a279"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ \frac{g^{(k)}(t)}{t} = s \, p_k(s) \, e^{-s} \longrightarrow 0 \qquad (t \to 
 vì $e^{s}$ tăng nhanh hơn mọi đa thức theo $s$. Vậy $g^{(k+1)}(0) = 0$. Cùng giới hạn đó cho thấy $g^{(k+1)}(t) \to 0$ khi $t \to 0^+$, nên mỗi đạo hàm liên tục tại $0$.
 :::
 
+::: lean lem:pou-flat
+:::
+
 Các đa thức đầu tiên là $p_1(s) = s^2$ và $p_2(s) = s^4 - 2s^3$. Vậy $g'(t) = e^{-1/t}/t^2$ và $g''(t) = (1 - 2t) e^{-1/t}/t^4$ với $t > 0$. @fig:pou-bump (a) vẽ $g$, $g'$ và $g''$. Cả ba rời trục hoành tại $0$ chậm đến mức không đạo hàm nào nhận ra được góc gãy.
 
 Chuỗi Taylor của $g$ tại $0$ bằng $0$, còn $g$ khác $0$ với $t > 0$. Vậy $g$ trơn nhưng không giải tích tại $0$. Đây không phải là một khiếm khuyết. Một hàm giải tích trên một khoảng mà triệt tiêu trên một khoảng mở nhỏ hơn thì triệt tiêu trên cả khoảng. Vậy một hàm giải tích không bao giờ có thể bằng $1$ gần một điểm và bằng $0$ gần một điểm khác, và các hàm bướu phải là những hàm trơn không giải tích. Đây là lý do chính khiến lý thuyết đa tạp trơn dùng các hàm trơn chứ không dùng các hàm giải tích.
@@ -48,6 +51,9 @@ Khi đó $h$ trơn trên $\mathbb{R}$, $h(t) = 0$ với $t \le 0$, $h(t) = 1$ v�
 Mẫu số dương tại mỗi $t$: với $t > 0$, số hạng $g(t)$ dương, và với $t \le 0$, số hạng $g(1 - t)$ dương. Vậy $h$ là thương của hai hàm trơn với mẫu số không bao giờ bằng $0$, nên nó trơn. Với $t \le 0$, tử số bằng $0$. Với $t \ge 1$, $g(1 - t) = 0$ và $h(t) = 1$. Với $0 < t < 1$, cả hai số hạng đều dương, nên $0 < h(t) < 1$. Tổng $h(t) + h(1 - t)$ có tử số $g(t) + g(1 - t)$, bằng mẫu số. Cuối cùng, $1/h(t) = 1 + g(1 - t)/g(t)$ với $0 < t < 1$, và $g(1 - t)/g(t) = \exp\big( 1/t - 1/(1 - t) \big)$ giảm khi $t$ tăng.
 :::
 
+::: lean lem:pou-step
+:::
+
 @fig:pou-bump (b) vẽ $h$ và đạo hàm của nó. Đạo hàm này là một hàm trơn dương trên $(0, 1)$ và bằng $0$ ở những nơi khác, với mọi đạo hàm của nó bằng $0$ tại $0$ và tại $1$.
 
 ## Hàm bướu trên không gian Euclid
@@ -64,6 +70,9 @@ Một bản tịnh tiến $b_{r,R}(\mathbf{x} - \mathbf{a})$ bằng $1$ trên $\
 
 ::: definition def:pou-bump (Hàm bướu)
 Cho $M$ là một đa tạp trơn, $A \subseteq M$ là một tập đóng, và $U \supseteq A$ là một tập mở. Một **hàm bướu** cho $A$ có giá trong $U$ là một hàm trơn $\psi \colon M \to [0, 1]$ với $\psi = 1$ trên $A$ và $\operatorname{supp} \psi \subseteq U$.
+:::
+
+::: lean def:pou-bump
 :::
 
 Vậy $b_{r,R}$ là một hàm bướu cho $\bar{B}_r$ có giá trong mỗi tập mở chứa $\bar{B}_R$, chẳng hạn trong $B_{R'}$ với $R' > R$. Hàm của @lem:tgt-bump là một hàm bướu cho một lân cận đóng của một điểm, có giá trong một lân cận mở $W$ cho trước. Trên một đa tạp, các hàm bướu cho điểm đến từ các hàm bướu trên $\mathbb{R}^n$ qua một bản đồ. Các hàm bướu cho tập đóng bất kỳ cần nhiều bản đồ cùng lúc, và @prop:pou-cutoff dựng chúng bằng một phân hoạch đơn vị.

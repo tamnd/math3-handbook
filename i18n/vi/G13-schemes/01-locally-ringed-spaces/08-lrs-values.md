@@ -1,7 +1,7 @@
 ---
 title: "Các giá trị của một hàm"
 source: content/G13-schemes/01-locally-ringed-spaces/08-lrs-values.md
-source_hash: "07427682"
+source_hash: "e9aa2dc5"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Cho $X$ là một không gian vành địa phương và $f \in \Gamma(X, \mathca
 2. Cho $x \in X_f$. Có một tập mở $W$ quanh $x$ và $g \in \mathcal{O}_X(W)$ với $f_x g_x = 1$, và sau khi thu nhỏ $W$ ta có $f|_W \, g = 1$ trên $W$. Khi đó $f_y$ khả nghịch với mọi $y \in W$, nên $W \subseteq X_f$, và $X_f$ là mở. Nghịch đảo của $f$ trên một tập mở là duy nhất. Vậy các nghịch đảo trên các tập $W$ này dán thành một nghịch đảo của $f$ trên $X_f$. Nếu $U \subseteq X_f$ thì thu hẹp lên $U$ là khả nghịch. Nếu $f|_U$ khả nghịch thì mọi mầm của nó khả nghịch, và $U \subseteq X_f$.
 3. Một tích trong $\kappa(x)$ khác không khi và chỉ khi cả hai thừa số khác không.
 4. Theo @prop:lrs-vanish, $f(\varphi(y)) \ne 0$ khi và chỉ khi $\varphi^\flat(f)(y) \ne 0$.
+:::
+
+::: lean prop:lrs-invertible
 :::
 
 Vậy một hàm không có không điểm thì khả nghịch.

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/12-lattices/exercises.md
-source_hash: "4aea1cb9"
+source_hash: "6974744f"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,4 +92,7 @@ Lấy $100000$ dàn ngẫu nhiên bằng @alg:mahl-sample. So sánh tỉ lệ c�
 
 ::: exercise exr:mahl-lean {level=1 lean=true}
 Chứng minh trong Lean rằng các số nguyên với $x^2 + y^2 = 3z^2$ đều bằng $0$.
+:::
+
+::: lean exr:mahl-lean
 :::

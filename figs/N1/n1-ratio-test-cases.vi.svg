@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.63pt" height="133.27pt" viewBox="0 0 373.63 133.27">
 <!-- figure n1-ratio-test-cases from figs/N1/n1-ratio-test-cases.py, function ratio_cases; fig:ser-ratio-cases -->
-<metadata id="m3-figure">{"name": "n1-ratio-test-cases", "source": "figs/N1/n1-ratio-test-cases.py", "function": "ratio_cases", "labels": ["fig:ser-ratio-cases"], "sha256": "213ac8b5a35063da529f88e635c3a988d3d59035500e39ff14bef306ea78896e", "alt": "Three plots of the ratios of consecutive terms: one tends to one half, one pair tends to 1, one tends to 2."}</metadata>
+<metadata id="m3-figure">{"name": "n1-ratio-test-cases", "source": "figs/N1/n1-ratio-test-cases.py", "function": "ratio_cases", "labels": ["fig:ser-ratio-cases"], "sha256": "3531b42d94bf7c67531af7ffc06c6b68111d96fd5dac88d31d2a0be20dfa6b69", "alt": "Three plots of the ratios of consecutive terms: for n/2^n they tend to one half, for 1/n and 1/n^2 they tend to 1, and for 2^n/n^2 they tend to 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

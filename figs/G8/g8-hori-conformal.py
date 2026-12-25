@@ -18,8 +18,9 @@ for k, r in enumerate(R, 1):
     n = 20000
     s = sum(2 / (1 - ((i + 0.5) * r / n) ** 2) * r / n for i in range(n))
     assert abs(s - k) < 1e-4
-ALT = ("Two discs with eight rays from the centre. The left one has one inner circle and hollow points on the boundary. "
-       "The right one has four circles that crowd towards the boundary, with a dot on each ray for each circle.")
+ALT = ("Two discs with eight rays from the centre. The left one has one inner circle and hollow points on the "
+       "boundary. The right one has four circles that crowd towards the boundary, with a dot on each ray for each "
+       "circle and one more dot outside the last circle.")
 
 
 def disc(ax):

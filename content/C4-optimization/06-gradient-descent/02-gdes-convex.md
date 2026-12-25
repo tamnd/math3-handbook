@@ -6,7 +6,7 @@ In this section $f$ is convex and L-smooth, and it has a minimizer $x^*$, so tha
 
 ## The iterates do not move away
 
-::: proposition prop:gdes-monotone-distance (The iterates do not move away from a minimizer)
+::: proposition prop:gdes-monotone-distance (The iterates do not move away from a minimizer) {lean="none: the proof needs the co coercivity of the gradient, which Mathlib does not have"}
 Let $f$ be convex and L-smooth, let $x^*$ be a minimizer of $f$, and let $0 < t \le 2/L$. Then the iterates of @eq:gdes-iteration with $t_k = t$ satisfy
 $$ \lVert x_{k+1} - x^* \rVert^2 \le \lVert x_k - x^* \rVert^2 - t \Big( \frac{2}{L} - t \Big) \lVert \nabla f(x_k) \rVert^2 . $$ {#eq:gdes-monotone-distance}
 In particular $\lVert x_{k+1} - x^* \rVert \le \lVert x_k - x^* \rVert$.
@@ -24,7 +24,7 @@ So all iterates lie in the ball with center $x^*$ and radius $\lVert x_0 - x^* \
 
 ## The rate
 
-::: theorem thm:gdes-convex-rate (Rate of gradient descent for convex functions)
+::: theorem thm:gdes-convex-rate (Rate of gradient descent for convex functions) {lean="none: Mathlib has no convergence rates for gradient descent, and the proof needs a long telescoping argument"}
 Let $f$ be convex and L-smooth with a minimizer $x^*$. Gradient descent with the fixed step $t = 1/L$ satisfies, for each $k \ge 1$,
 $$ f(x_k) - f^* \le \frac{L \lVert x_0 - x^* \rVert^2}{2k} . $$ {#eq:gdes-convex-rate}
 :::
