@@ -128,8 +128,8 @@ assert {c for c, _ in PATHS["milestone"]} == MILESTONE
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box. There are five columns and four rows.
 # Part III has one column, in the middle below Part II.
-W, H = 4.0, 1.0
-XS = [2.25, 6.95, 12.1, 16.8, 21.95]
+W, H = 4.2, 1.0
+XS = [2.25, 7.0, 12.15, 16.9, 22.05]
 XM = (XS[2] + XS[3]) / 2
 YS = [0.6, 2.2, 4.75, 6.35]
 AT = {1: (XS[0], YS[3]), 2: (XS[0], YS[2]), 3: (XS[1], YS[2]), 4: (XS[1], YS[3]), 5: (XS[2], YS[2]), 6: (XS[2], YS[3]),
@@ -140,23 +140,24 @@ for a in BOX:   # no two boxes overlap
         if a < b:
             p, q = BOX[a], BOX[b]
             assert p[2] < q[0] or q[2] < p[0] or p[3] < q[1] or q[3] < p[1], (a, b)
-FRAME = {"I": (0.0, 4.0, 9.2, 7.5), "II": (9.85, 4.0, 19.05, 7.5), "III": (9.85, -0.15, 19.05, 3.35),
-         "IV": (19.7, 1.45, 24.2, 7.5)}
+FRAME = {"I": (0.0, 4.0, 9.25, 7.85), "II": (9.9, 4.0, 19.15, 7.85), "III": (9.9, -0.15, 19.15, 3.35),
+         "IV": (19.8, 1.45, 24.3, 7.85)}
 for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
     f = FRAME[p]
     assert all(f[0] < BOX[n][0] and BOX[n][2] < f[2] and f[1] < BOX[n][1] and BOX[n][3] < f[3] for n in chs), p
 
 # The path of each arrow, from the edge of one box to the edge of the other, a gap g away.
 g = 0.08
-GAP1, GAP2 = 9.525, 19.375   # the places of the arrow from 3 to 10 between the columns of parts
+GAP1, GAP2 = 9.575, 19.475   # the places of the arrow from 3 to 10 between the columns of parts
 MID = 3.675                  # the height of the arrow from 3 to 10, between Parts II and III
-TOP = 7.8                    # the height of the arrow from 4 to 12, above the frames
-RIGHT = 24.5                 # the place of the arrow from 9 to 10, to the right of Part IV
+TOP = 8.15                   # the height of the arrow from 4 to 12, above the frames
+RIGHT = 24.6                 # the place of the arrow from 9 to 10, to the right of Part IV
+IN12 = AT[12][0] + 1.2       # where the arrow from 4 comes into the box of 12, to the right of the label of Part IV
 ROUTE = {(2, 9): [(AT[2][0], BOX[2][1] - g), (AT[2][0], YS[0]), (BOX[9][0] - g, YS[0])],
          (3, 8): [(AT[3][0], BOX[3][1] - g), (AT[3][0], YS[1]), (BOX[8][0] - g, YS[1])],
          (3, 10): [(BOX[3][2] + g, YS[2] - 0.3), (GAP1, YS[2] - 0.3), (GAP1, MID), (GAP2, MID), (GAP2, YS[2]),
                    (BOX[10][0] - g, YS[2])],
-         (4, 12): [(AT[4][0], BOX[4][3] + g), (AT[4][0], TOP), (AT[12][0], TOP), (AT[12][0], BOX[12][3] + g)],
+         (4, 12): [(AT[4][0], BOX[4][3] + g), (AT[4][0], TOP), (IN12, TOP), (IN12, BOX[12][3] + g)],
          (9, 10): [(BOX[9][2] + g, YS[0]), (RIGHT, YS[0]), (RIGHT, YS[2]), (BOX[10][2] + g, YS[2])]}
 for a, b in ARROWS:
     if (a, b) in ROUTE:
@@ -203,7 +204,7 @@ ALT = ("Twelve small boxes, one for each chapter of the book, with its number an
        "IV up to 10.")
 
 
-@figure("g16-front-chapter-graph", size=(FULL, 2.4), alt=ALT)
+@figure("g16-front-chapter-graph", size=(FULL, 2.5), alt=ALT)
 def chapter_graph(c):
     for p, (x0, y0, x1, y1) in FRAME.items():
         c.rounded_rect(x0, y0, x1, y1, 0.2, color="muted", width=0.5, fill="white")

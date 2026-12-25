@@ -4,7 +4,7 @@
 'Part III': 'Phần III'
 'Part IV': 'Phần IV'
 '1 Linear algebra': '1 Đại số tuyến tính'
-"2 Moser's method": '2 Phương pháp Moser'
+"2 Moser's method": '2 Cách Moser'
 '3 Flows': '3 Dòng'
 '4 Lagrangians': '4 Lagrange'
 '5 Moment maps': '5 Ánh xạ mômen'
@@ -12,7 +12,7 @@
 '7 Convexity': '7 Tính lồi'
 '8 Contact forms': '8 Dạng tiếp xúc'
 '9 Curves': '9 Đường cong'
-'10 Non-squeezing': '10 Không nén được'
+'10 Non-squeezing': '10 Không nén'
 '11 Capacities': '11 Dung lượng'
 '12 Fixed points': '12 Điểm bất động'
 alt:
