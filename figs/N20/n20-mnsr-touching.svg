@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.89pt" height="100.41pt" viewBox="0 0 352.89 100.41">
 <!-- figure n20-mnsr-touching from figs/N20/n20-mnsr-touching.py, function draw; fig:mnsr-touching -->
-<metadata id="m3-figure">{"name": "n20-mnsr-touching", "source": "figs/N20/n20-mnsr-touching.py", "function": "draw", "labels": ["fig:mnsr-touching"], "sha256": "5f2c3b828b3eec569eac51155f46a18dead64f5d8ed94945515a0cf1b3f4a08d"}</metadata>
+<metadata id="m3-figure">{"name": "n20-mnsr-touching", "source": "figs/N20/n20-mnsr-touching.py", "function": "draw", "labels": ["fig:mnsr-touching"], "sha256": "5f2c3b828b3eec569eac51155f46a18dead64f5d8ed94945515a0cf1b3f4a08d", "alt": "(a) Two curves touch at a point x. The lower one bends down on both sides and the upper one bends up. The set E below the lower curve is shaded dark, and the set F below the upper curve has a light shade between the two curves. (b) The graph of the difference v - u over the same interval. It is a cup that is 0 at x and positive on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

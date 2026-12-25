@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.94pt" height="159.52pt" viewBox="0 0 357.94 159.52">
 <!-- figure n20-mnsr-reduction from figs/N20/n20-mnsr-reduction.py, function draw; fig:mnsr-reduction -->
-<metadata id="m3-figure">{"name": "n20-mnsr-reduction", "source": "figs/N20/n20-mnsr-reduction.py", "function": "draw", "labels": ["fig:mnsr-reduction"], "sha256": "bb63e7246cfbcad64bd9f2eae067af01a1707b594a9600b031255ead2e990946"}</metadata>
+<metadata id="m3-figure">{"name": "n20-mnsr-reduction", "source": "figs/N20/n20-mnsr-reduction.py", "function": "draw", "labels": ["fig:mnsr-reduction"], "sha256": "bb63e7246cfbcad64bd9f2eae067af01a1707b594a9600b031255ead2e990946", "alt": "(a) A cone with its vertex 0 on the left. It looks like a folded sheet that opens to the right, with two curved sides that rise from a thick ray. The point p lies on the ray in a small circle. (b) Two flat half-planes that meet in a thick line through p like an open book. The curve of the section through p is drawn darker: a corner with straight sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

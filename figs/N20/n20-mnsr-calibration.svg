@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="198.3pt" viewBox="0 0 339.92 198.3">
 <!-- figure n20-mnsr-calibration from figs/N20/n20-mnsr-calibration.py, function draw; fig:mnsr-calibration -->
-<metadata id="m3-figure">{"name": "n20-mnsr-calibration", "source": "figs/N20/n20-mnsr-calibration.py", "function": "draw", "labels": ["fig:mnsr-calibration"], "sha256": "3355769e02d29bdf0fc75d3807c117bf60742a73d4628eb206c099ed08d80ac5"}</metadata>
+<metadata id="m3-figure">{"name": "n20-mnsr-calibration", "source": "figs/N20/n20-mnsr-calibration.py", "function": "draw", "labels": ["fig:mnsr-calibration"], "sha256": "3355769e02d29bdf0fc75d3807c117bf60742a73d4628eb206c099ed08d80ac5", "alt": "A curve in the shape of a hill with the region E below it shaded. Short arrows stand on the curve at right angles. Arrows with the same directions stand above and below them in the same columns. In the middle column they point up, and they lean outwards to the sides. A dashed curve leaves the hill, rises above it in the middle and comes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

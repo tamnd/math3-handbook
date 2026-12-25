@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.61pt" height="176.73pt" viewBox="0 0 342.61 176.73">
 <!-- figure n20-mnsr-newton from figs/N20/n20-mnsr-newton.py, function draw; fig:mnsr-newton -->
-<metadata id="m3-figure">{"name": "n20-mnsr-newton", "source": "figs/N20/n20-mnsr-newton.py", "function": "draw", "labels": ["fig:mnsr-newton"], "sha256": "4412fa093a022ed690460079b00aeea39d97419e02ad8e426b4ff4404357c102"}</metadata>
+<metadata id="m3-figure">{"name": "n20-mnsr-newton", "source": "figs/N20/n20-mnsr-newton.py", "function": "draw", "labels": ["fig:mnsr-newton"], "sha256": "cb020098000817cad495c020f0905e60cdc39e2ce9b30d3039f9b3ba031cf0b7", "alt": "(a) A saddle surface over a square that is drawn with dashed lines on the floor. Its edge is highest in the middle of two opposite sides and lowest in the middle of the other two. (b) The square with the level lines of the surface. The two diagonals have the level 0. Four solid curves on the left and four on the right, four dashed ones above and four below bend towards the center. The point one half on the first axis is marked, between the center and the innermost solid curve on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

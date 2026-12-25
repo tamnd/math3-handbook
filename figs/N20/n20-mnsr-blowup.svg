@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.87pt" height="125.08pt" viewBox="0 0 358.87 125.08">
 <!-- figure n20-mnsr-blowup from figs/N20/n20-mnsr-blowup.py, function draw; fig:mnsr-blowup -->
-<metadata id="m3-figure">{"name": "n20-mnsr-blowup", "source": "figs/N20/n20-mnsr-blowup.py", "function": "draw", "labels": ["fig:mnsr-blowup"], "sha256": "e6621450e81ac580e01885bf4b7e5df85580cbbbc4cfb1529803ad72c9ba11ad"}</metadata>
+<metadata id="m3-figure">{"name": "n20-mnsr-blowup", "source": "figs/N20/n20-mnsr-blowup.py", "function": "draw", "labels": ["fig:mnsr-blowup"], "sha256": "e6621450e81ac580e01885bf4b7e5df85580cbbbc4cfb1529803ad72c9ba11ad", "alt": "Three circles of the same size with a curve through the center x. The part below the curve is shaded, and the tangent at x is dashed. In the first picture the curve bends down away from the tangent. In the second it is close to the tangent, and in the third the two lines almost agree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

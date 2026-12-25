@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.89pt" height="190.7pt" viewBox="0 0 335.89 190.7">
 <!-- figure n20-mnsr-scherk from figs/N20/n20-mnsr-scherk.py, function draw; fig:mnsr-scherk -->
-<metadata id="m3-figure">{"name": "n20-mnsr-scherk", "source": "figs/N20/n20-mnsr-scherk.py", "function": "draw", "labels": ["fig:mnsr-scherk"], "sha256": "2588d27c352c34633cea6e387cfc250c6026eaaed3fd9da819a0d86442d18909"}</metadata>
+<metadata id="m3-figure">{"name": "n20-mnsr-scherk", "source": "figs/N20/n20-mnsr-scherk.py", "function": "draw", "labels": ["fig:mnsr-scherk"], "sha256": "2588d27c352c34633cea6e387cfc250c6026eaaed3fd9da819a0d86442d18909", "alt": "(a) A saddle surface over a square that is drawn with dashed lines at the height 0. Two opposite sides of the surface rise steeply and two fall steeply. They end in level curves. At the four corners of the square the edge of the surface is a vertical segment. (b) Five shaded squares of a chessboard, one in the middle and four that touch it at its corners. In the middle square two diagonals are drawn, and curved level lines in the four triangles between them, solid ones above and below, dashed ones on the left and on the right. The signs of infinity stand outside its sides, plus above and below, minus on the left and on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

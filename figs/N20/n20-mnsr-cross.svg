@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.39pt" height="125.45pt" viewBox="0 0 359.39 125.45">
 <!-- figure n20-mnsr-cross from figs/N20/n20-mnsr-cross.py, function draw; fig:mnsr-cross -->
-<metadata id="m3-figure">{"name": "n20-mnsr-cross", "source": "figs/N20/n20-mnsr-cross.py", "function": "draw", "labels": ["fig:mnsr-cross"], "sha256": "5e8786d8ab488f2ba816902e0058cd4c54e82d970099c32f8ec4b47ae84e616f"}</metadata>
+<metadata id="m3-figure">{"name": "n20-mnsr-cross", "source": "figs/N20/n20-mnsr-cross.py", "function": "draw", "labels": ["fig:mnsr-cross"], "sha256": "5e8786d8ab488f2ba816902e0058cd4c54e82d970099c32f8ec4b47ae84e616f", "alt": "Three discs of the same size. (a) A horizontal and a vertical line cross at the center. The upper right and the lower left quarter are shaded. (b) Only two caps are shaded, at the upper right and at the lower left. Each is cut off by a chord between the ends of the two lines. (c) A band from the lower left to the upper right is shaded, between two parallel chords. In (b) and (c) the old lines are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

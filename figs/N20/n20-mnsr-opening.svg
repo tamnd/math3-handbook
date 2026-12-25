@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.95pt" height="147.88pt" viewBox="0 0 351.95 147.88">
 <!-- figure n20-mnsr-opening from figs/N20/n20-mnsr-opening.py, function draw; fig:mnsr-opening -->
-<metadata id="m3-figure">{"name": "n20-mnsr-opening", "source": "figs/N20/n20-mnsr-opening.py", "function": "draw", "labels": ["fig:mnsr-opening"], "sha256": "dd91ba84053bb2071a73ac4f5b8e50d05d9dfa9a2bc53cbf5411d9eeded16330"}</metadata>
+<metadata id="m3-figure">{"name": "n20-mnsr-opening", "source": "figs/N20/n20-mnsr-opening.py", "function": "draw", "labels": ["fig:mnsr-opening"], "sha256": "dd91ba84053bb2071a73ac4f5b8e50d05d9dfa9a2bc53cbf5411d9eeded16330", "alt": "(a) Two rays leave the point 0 with the angle theta between them. The points a and b lie on the rays at the same distance t from 0. The segment from a to b is dashed, and the set beyond it is shaded. (b) A curve over the angles from 0 to 180 degrees. It falls from 2 to 0, and at 60 degrees it has the height 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
