@@ -1,0 +1,19 @@
+# The labels of figs/G16/g16-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'1 Linear algebra': '1 Đại số tuyến tính'
+"2 Moser's method": '2 Phương pháp Moser'
+'3 Flows': '3 Dòng'
+'4 Lagrangians': '4 Lagrange'
+'5 Moment maps': '5 Ánh xạ mômen'
+'6 Reduction': '6 Rút gọn'
+'7 Convexity': '7 Tính lồi'
+'8 Contact forms': '8 Dạng tiếp xúc'
+'9 Curves': '9 Đường cong'
+'10 Non-squeezing': '10 Không nén được'
+'11 Capacities': '11 Dung lượng'
+'12 Fixed points': '12 Điểm bất động'
+alt:
+  g16-front-chapter-graph: "Mười hai ô nhỏ, mỗi ô ứng với một chương của cuốn sách, có số chương và một tên ngắn, nằm trong bốn khung có nhãn ứng với bốn phần. Các ô của Chương 1, 2, 3 và 10, những chương có mục nằm trên con đường ngắn nhất đến cột mốc, được tô màu. Phần I, ở phía trên bên trái, có Chương 1 và 4 ở hàng trên, Chương 2 và 3 ở hàng dưới. Phần II, ở phía trên chính giữa, có Chương 6 và 7 ở hàng trên và Chương 5 ở hàng dưới, bên trái. Phần III, bên dưới Phần II, là một cột với Chương 8 nằm trên Chương 9. Phần IV, ở bên phải, là một cột với các Chương 12, 10 và 11 từ trên xuống dưới. Một mũi tên đi xuống từ 1 đến 2, một mũi tên sang phải từ 2 đến 3, và một mũi tên đi lên từ 3 đến 4. Các mũi tên đi sang phải từ 3 đến 5, từ 4 đến 6 và từ 6 đến 7, và một mũi tên đi lên từ 5 đến 6. Một mũi tên từ 2 đi xuống rồi sang phải đến 9, và một mũi tên từ 3 đi xuống rồi sang phải đến 8. Một mũi tên từ 3 chạy giữa Phần II và Phần III đến 10. Một mũi tên từ 4 chạy phía trên các khung đến 12. Một mũi tên sang phải từ 8 đến 11, và một mũi tên đi xuống từ 10 đến 11. Một mũi tên từ 9 chạy phía dưới và bên phải Phần IV rồi đi lên đến 10."

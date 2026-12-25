@@ -21,7 +21,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G13 | Schemes | graduate | | G7, F6 | 500 |
 | G14 | Cohomology of Schemes | graduate | | G13, A10 | 450 |
 | G15 | Complex Geometry | graduate | | G6, G11, N11 | 450 |
-| G16 | Symplectic Geometry | graduate | | G4, G5 | 450 |
+| G16 | Symplectic Geometry | graduate | | G5, C8 | 450 |
 | G17 | Geometric Group Theory | graduate | | G3, G5, N7 | 400 |
 | G18 | Low-Dimensional Topology | graduate | | G9, G17 | 450 |
 | G19 | Étale Cohomology | graduate | | G14 | 450 |
@@ -469,7 +469,7 @@ level: graduate
 prereqs: [G5, C8]
 pages: 450
 msc: [53D, 37J]
-status: planned
+status: writing
 ```
 
 **Why read it.** The phase space of classical mechanics carries a symplectic form, and Hamilton's equations give the flows that keep it. This volume shows you that symplectic maps are more rigid than maps that keep volume: a ball does not fit through a thin cylinder by a symplectic map, even when its volume fits.
