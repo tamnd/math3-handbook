@@ -4996,6 +4996,9 @@ Words that need a choice:
 | guessed answers; questions in parallel | các câu trả lời được đoán; các câu hỏi song song |
 | existential state, universal state; next vertex (in a game) | trạng thái tồn tại, trạng thái với mọi; đỉnh kế tiếp |
 | tidy function; choice word (of an alternating machine) | hàm gọn; từ lựa chọn |
+| coin word; fair coin; tie (of a majority vote) | từ gồm các kết quả tung; đồng xu cân đối; hòa phiếu |
+| one-sided error; to miss an error | sai số một phía; bỏ sót lỗi |
+| edge expansion; asymptotic lower bound; explicit family | độ giãn nở cạnh; cận dưới tiệm cận; họ tường minh |
 
 Terms that the plan homes, by chapter:
 
@@ -5017,8 +5020,8 @@ Terms that the plan homes, by chapter:
 | 4 | class with an oracle; polynomial-time Turing reduction; class DP | lớp có lời sấm; phép quy dẫn Turing trong thời gian đa thức; lớp DP |
 | 4 | alternating Turing machine; time-space tradeoff for satisfiability | máy Turing luân phiên; đánh đổi thời gian và không gian cho bài toán thỏa được |
 | 5 | probabilistic Turing machine; class BPP; class RP; class ZPP; class PP | máy Turing xác suất; lớp BPP; lớp RP; lớp ZPP; lớp PP |
-| 5 | error reduction; promise problem; polynomial identity testing | phép giảm sai số; bài toán có hứa hẹn; kiểm tra đồng nhất thức đa thức |
-| 5 | undirected path problem; expander graph; expander mixing lemma | bài toán đường đi trong đồ thị vô hướng; đồ thị giãn nở; bổ đề trộn trên đồ thị giãn nở |
+| 5 | error reduction; promise problem; polynomial identity testing | giảm sai số; bài toán có hứa hẹn; kiểm tra đồng nhất thức đa thức |
+| 5 | undirected path problem; expander graph; expander mixing lemma | bài toán đường đi trong đồ thị vô hướng; đồ thị giãn nở; bổ đề trộn của đồ thị giãn nở |
 | 5 | spectral expansion; Gabber-Galil graph | độ giãn nở phổ; đồ thị Gabber-Galil |
 | 5 | derandomization | khử ngẫu nhiên |
 | 6 | Boolean circuit; size of a circuit; depth of a circuit | mạch Boole; kích thước của mạch; độ sâu của mạch |
