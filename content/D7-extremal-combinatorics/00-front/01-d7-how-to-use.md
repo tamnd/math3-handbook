@@ -9,7 +9,7 @@ Now ask for all graphs without a triangle, and not only for the largest one. On 
 This book proves the answer for large $n$. The number of triangle-free graphs on $n$ vertices is $2^{n^2/4 + o(n^2)}$. Almost all of them become bipartite after we delete few edges. The proof puts all these graphs into containers. The containers are few compared with the graphs, and each container has few triangles. The theorem that finds them holds for each forbidden graph in which two edges meet. It is the hypergraph container theorem, the milestone of this book. Balogh, Morris and Samotij found it, and so did Saxton and Thomason. @fig:d7-chapter-graph shows the twelve chapters of the book in four parts and how they depend on each other.
 
 ::: figure fig:d7-chapter-graph {fig=d7-front-chapter-graph width=0.95}
-The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapter 12 has the milestone. An arrow from one chapter to another says that the second chapter uses or names the first. The same holds for chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. A chapter often needs only a few sections of an earlier one, and the reading paths below take this into account.
+The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapter 12 has the milestone. An arrow from one chapter to another says that the second chapter uses something of the first. A chapter can also need the chapters from which a path of arrows reaches it, and such a use has no arrow of its own. Chapters 3 and 9 need only earlier books. Some sections name an earlier result only to compare with it, and this gives no arrow. A chapter often needs only a few sections of an earlier one, and the reading paths below take this into account.
 :::
 
 ## Why read it
@@ -35,12 +35,12 @@ The book is for students in the first year of a graduate program who have finish
 
 You need these parts of earlier books.
 
-- From D4: the first moment and the set-pairs inequality in Chapter 1, and the crossing lemma in Section 2.5. You also need subgraphs of random graphs in Chapter 4, dependent random choice in Chapter 6 and bounded differences in Chapter 7. Chapter 7 of this book uses spread families and sunflowers from Chapter 12.
-- From D3: Turán's theorem and its relatives in Chapter 8, the eigenvalues of a graph in Chapter 10, and the Paley graphs in Section 11.4.
+- From D4: the first moment and the set-pairs inequality in Chapter 1, and the crossing lemma in Section 2.5. You also need subgraphs of random graphs in Chapter 4, dependent random choice in Chapter 6, bounded differences in Chapter 7 and down-sets in Chapter 8. Chapter 7 of this book uses spread families and sunflowers from Chapter 12.
+- From D3: Turán's theorem and its relatives in Chapter 8, the eigenvalues of a graph in Chapter 10, and the squares modulo a prime, the friendship theorem and the Paley graphs in Chapter 11.
 - From D1: double counting in Chapter 1, and Ramsey's theorem in Chapter 14.
 - From A1: dimension in Chapter 5, determinants in Chapter 7, and the spectral theorem in Chapter 12.
-- From P1: expectation and its inequalities in Chapter 4, and the Chernoff bound in Section 10.3.
-- From N6 and P3, for Chapter 11 only: the integral in Chapters 4 to 7 of N6, conditional expectation in Chapter 9 of P3, and the convergence of martingales in Chapter 11 of P3.
+- From P1: expectation and its inequalities in Chapter 4, and the bounds of Chernoff and Hoeffding in Section 10.3. Chapter 11 of this book also uses the first lemma of Borel and Cantelli in Section 2.5 and the strong law of large numbers in Section 10.4.
+- From N6 and P3, for Chapter 11 only: the integral in Chapters 4 to 8 of N6, conditional expectation in Chapter 9 of P3, and the convergence of martingales in Chapter 11 of P3.
 
 You do not need the theory of finite fields, semidefinite programming or information theory. The book proves what it uses from them. Take the test @sec:d7-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 
@@ -108,8 +108,8 @@ Part IV, Chapters 10 to 12, works with all large graphs at the same time. Chapte
 You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:d7-chapter-graph checks this section by section. A few sections name an earlier result only to compare with it, and a path can leave that result out.
 
 - The shortest path to the milestone: Sections 1.1 to 1.5 and 2.1 to 2.4, and Chapter 12 without Section 12.8.
-- The path to D8 Additive Combinatorics: Sections 1.1 to 1.5 and 2.1 to 2.4, and Chapters 4 and 5. Then come Sections 9.1 to 9.7, 12.1 to 12.5 and 12.8.
-- The path to D23 Incidence Geometry and the Polynomial Method: Chapters 3, 8 and 9.
-- Dense graphs: Chapters 1, 2, 4, 5, 10 and 11.
+- The path to D8 Additive Combinatorics: Sections 1.1 to 1.5, 2.1 to 2.4 and 2.6, and Chapters 4 and 5. Then come Sections 9.1 to 9.7, 12.1 to 12.5 and 12.8.
+- The path to D23 Incidence Geometry and the Polynomial Method: Section 6.1, and Chapters 3, 8 and 9.
+- Dense graphs: Chapters 1, 2, 4, 5, 10 and 11. Section 10.7 also uses one exercise of Chapter 6, and this exercise needs Section 6.7.
 - Set systems: Chapters 6 to 9.
 - A course of one semester in two halves. The first half is Sections 1.1 to 1.5, 2.1 to 2.4, 3.1 to 3.4, 4.1 to 4.4 and 5.1 to 5.5. Then come Sections 6.1 to 6.7, 8.1 to 8.5, 9.1, 9.4, 9.5 and 12.1 to 12.6. It ends with the milestone and its first uses.
