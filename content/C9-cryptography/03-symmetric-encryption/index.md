@@ -20,7 +20,7 @@ After this chapter you can:
 - choose between modes of operation, and compute from the block size how much data one key may encrypt;
 - show that a cipher without authentication lets an adversary change, and even read, a message;
 - explain why double encryption adds only one bit of security;
-- find the last round key of a small cipher from differences, and bound the same attack on four rounds of AES.
+- find bits of the last round key of a small cipher from differences, and bound the same attack on four rounds of AES.
 
 ## Prerequisites
 
