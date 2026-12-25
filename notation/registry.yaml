@@ -409,6 +409,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: P5/03-entropy-inequalities
+        meaning: 'the set of the neighbours of a vertex v, as N(v)'
       - scope: T3/12-riemann-hypothesis
         meaning: 'the number of zeros with a height up to T, as N(T), and of those with a real part at least sigma, as N(\sigma, T)'
       - scope: N12/11-trace-ideals-weyl-law
@@ -3660,6 +3662,8 @@ symbols:
     concept: correlation
     volume: P1
     local:
+      - scope: P5/03-entropy-inequalities
+        meaning: 'the least total weight of a fractional edge cover of a graph F, as \rho(F)'
       - scope: A2/13-matrix-analysis
         meaning: the spectral radius of a square matrix, the largest size of its eigenvalues
       - scope: C1/08-iterative-methods
@@ -3743,6 +3747,8 @@ symbols:
     concept: euclidean-distance
     volume: N2
     local:
+      - scope: P5/03-entropy-inequalities
+        meaning: 'the entropic Ruzsa distance of two variables X and Y, as d(X, Y)'
       - scope: P5/02-divergence-information
         meaning: 'the divergence of two coins with the chances a and b, as d(a \Vert b)'
       - scope: P8/08-gaussian-comparison
@@ -6066,6 +6072,8 @@ symbols:
     concept: irreducible-count
     volume: A4
     local:
+      - scope: P5/03-entropy-inequalities
+        meaning: 'the number of free columns of row i at its turn, as N_i(\sigma, \tau)'
       - scope: A5/01-field-extensions
         meaning: the field norm of β, the determinant of multiplication by β
       - scope: A5/08-radicals
@@ -8774,6 +8782,8 @@ symbols:
     concept: index-of-map
     volume: A6
     local:
+      - scope: P5/03-entropy-inequalities
+        meaning: 'the number of independent sets of a graph G, as i(G)'
       - scope: G8
         meaning: the index of a geodesic \gamma, as i(\gamma)
       - scope: G7/08-divisors-riemann-roch
@@ -10857,6 +10867,9 @@ symbols:
   - latex: 'g_k'
     meaning: the gain of the Kalman filter at step k
     volume: P3
+    local:
+      - scope: P5/03-entropy-inequalities
+        meaning: 'the mean entropy per variable of k variables if all other variables are known'
   - latex: 'q'
     meaning: the probability 1 - p of a failure
     volume: P3
@@ -11953,6 +11966,8 @@ symbols:
     concept: hermite-function
     volume: N8
     local:
+      - scope: P5/03-entropy-inequalities
+        meaning: 'the mean entropy per variable of k variables, as h_k'
       - scope: A9
         meaning: the coroot of a root alpha, the multiple of t_alpha with alpha(h_alpha) = 2
       - scope: A9/08-weyl-group
@@ -13519,6 +13534,9 @@ symbols:
   - latex: 'A_S'
     meaning: the matrix of the columns of A with the indices in the set S
     volume: C6
+    local:
+      - scope: P5/03-entropy-inequalities
+        meaning: 'the projection of a set A of vectors on the coordinates in the set S'
   - latex: '\operatorname{supp} x'
     meaning: the set of the indices where a vector x is not 0
     concept: sparse-vector
@@ -16481,3 +16499,13 @@ symbols:
   - latex: 'D_t F'
     meaning: 'the Malliavin derivative at the time t of a functional F of a Brownian path'
     volume: P6
+  # P5 Information Theory, Chapter 3
+  - latex: 'X_S'
+    meaning: 'the list of the variables X_i with the index i in the set S'
+    volume: P5
+  - latex: 'X_{\setminus i}'
+    meaning: 'the list of all variables except X_i'
+    volume: P5
+  - latex: 'q_v'
+    meaning: 'the chance that no neighbour of the vertex v is in the random independent set'
+    volume: P5

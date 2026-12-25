@@ -4618,3 +4618,76 @@
     vi: []
   home: P5/02-divergence-information/09-mutu-max-entropy
   prerequisites: [divergence-finite-laws]
+# P5 Information Theory, Chapter 3
+- id: entropy-submodularity
+  term:
+    en: submodularity of entropy
+    vi: tính dưới môđun của entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/02-shea-submodular
+  prerequisites: [conditional-entropy-variable, entropy-chain-rule]
+- id: han-inequality
+  term:
+    en: Han's inequality
+    vi: bất đẳng thức Han
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/03-shea-han
+  prerequisites: [entropy-submodularity]
+- id: shearer-inequality
+  term:
+    en: Shearer's inequality
+    vi: bất đẳng thức Shearer
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/04-shea-shearer
+  prerequisites: [entropy-chain-rule, conditional-entropy-variable]
+- id: fractional-edge-cover
+  term:
+    en: fractional edge cover
+    vi: phủ cạnh phân số
+  forms:
+    en: [fractional edge covers]
+    vi: []
+  home: P5/03-entropy-inequalities/05-shea-triangles
+  prerequisites: [simple-graph]
+- id: kahn-independent-sets-bound
+  term:
+    en: Kahn's bound for independent sets
+    vi: cận Kahn cho tập độc lập
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/06-shea-kahn
+  prerequisites: [shearer-inequality, independent-set, bipartite-graph, regular-graph]
+- id: bregman-theorem
+  term:
+    en: Brègman's theorem
+    vi: định lý Brègman
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/07-shea-bregman
+  prerequisites: [entropy-chain-rule, perfect-matching]
+- id: entropic-ruzsa-distance
+  term:
+    en: entropic Ruzsa distance
+    vi: khoảng cách Ruzsa theo entropy
+  forms:
+    en: []
+    vi: []
+  home: P5/03-entropy-inequalities/08-shea-sums
+  prerequisites: [shannon-entropy, abelian-group]
+- id: non-shannon-inequality
+  term:
+    en: non-Shannon inequality
+    vi: bất đẳng thức không thuộc kiểu Shannon
+  forms:
+    en: [non-Shannon inequalities]
+    vi: []
+  home: P5/03-entropy-inequalities/09-shea-beyond
+  prerequisites: [entropy-submodularity, conditional-mutual-information]
