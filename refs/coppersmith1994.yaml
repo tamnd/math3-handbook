@@ -1,0 +1,12 @@
+key: coppersmith1994
+type: article
+authors: [Don Coppersmith]
+title: The Data Encryption Standard (DES) and its strength against attacks
+journal: IBM Journal of Research and Development
+volume: 38
+number: 3
+year: 1994
+pages: 243-250
+doi: 10.1147/rd.383.0243
+open: false
+note: A designer of DES says that the team knew differential cryptanalysis by 1974, and lists the rules for the S-boxes that defend against it.

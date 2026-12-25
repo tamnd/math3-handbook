@@ -1,7 +1,7 @@
 ---
 title: "Cộng hưởng và hỗn loạn"
 source: content/C8-classical-mechanics/11-perturbation-kam/07-kam-resonances.md
-source_hash: "c04605c1"
+source_hash: "05e8efbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \mathcal{K}(\psi, J) = H_0(I_* + Jz) + \varepsilon c\cos\psi = H_0(I_*) + \tf
 2. Với $\varepsilon > 0$ nhỏ điểm $J = 0$, $\cos\psi = -\operatorname{sign}(ac)$ là một tâm. Các dao động nhỏ quanh nó có tần số $\sqrt{\varepsilon\lvert ac\rvert}$.
 3. Với $\varepsilon > 0$ nhỏ đường phân lưu đi qua điểm yên ngựa bao quanh tâm, và độ rộng lớn nhất của nó theo $J$ là
 $$ 4\sqrt{\varepsilon\Bigl\lvert\frac ca\Bigr\rvert} + O(\varepsilon) . $$ {#eq:kam-width}
+:::
+
+::: lean prop:kam-resonance-pendulum
 :::
 
 Bạn chứng minh điều này trong @exr:kam-resonance-pendulum. Độ rộng có cỡ $\sqrt\varepsilon$, dù nhiễu có cỡ $\varepsilon$. Vậy một cộng hưởng phá hủy các xuyến trong một lớp dày hơn nhiều so với điều ta mong đợi từ @eq:kam-trivial. Chuyển động trong lớp là chậm: chu kỳ của nó có cỡ $1/\sqrt\varepsilon$.

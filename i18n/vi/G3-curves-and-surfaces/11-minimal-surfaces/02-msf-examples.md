@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/02-msf-examples.md
-source_hash: "bd865b32"
+source_hash: "c45cca5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Vậy mặt dây xích là cực tiểu. Một mảnh của nó được vẽ tr
 Trái: mặt dây xích $r = \cosh z$ với $\lvert z \rvert \le 1.2$, cùng các kinh tuyến và vĩ tuyến của nó. Phải: các mặt dây xích $r = a\cosh(z/a)$ đi qua hai vòng tròn bán kính $1$ ở các độ cao $\pm c$, với ba giá trị của $c$. Với $c$ dưới giá trị tới hạn $c^* \approx 0.6627$ có hai mặt dây xích, một mặt rộng và một mặt hẹp; với $c = c^*$ chúng gặp nhau, và với $c$ lớn hơn thì không có mặt nào.
 :::
 
-::: theorem thm:msf-catenoid (Mặt dây xích)
+::: theorem thm:msf-catenoid (Mặt dây xích) {lean="none: thư viện này chỉ có việc mặt catenoid là cực tiểu, chưa có việc mặt tròn xoay cực tiểu là mặt phẳng hoặc catenoid"}
 Một mặt cực tiểu tròn xoay liên thông là một mảnh của một mặt phẳng vuông góc với trục hoặc một mảnh của một mặt dây xích.
 :::
 
@@ -51,9 +51,6 @@ Cho đường cong sinh là một đường cong $(r(s), z(s))$ có tốc độ 
 **Bước 2: $J$ đóng trong $I$.** Giả sử $\beta \in I$ là một đầu mút của một khoảng của $J$. Trên khoảng đó $\lvert z' \rvert = a/r$ theo Bước 1, và $r$ bị chặn gần $\beta$. Vậy $\lvert z'(\beta) \rvert = a/r(\beta) > 0$ theo tính liên tục, và $\beta \in J$. Điều này không thể xảy ra với một đầu mút của một khoảng của tập mở $J$.
 
 **Bước 3.** Khoảng $I$ liên thông, nên $J = I$ hoặc $J = \emptyset$. Nếu $J = \emptyset$, thì $z$ không đổi, và mặt là một mảnh của một mặt phẳng vuông góc với trục. Nếu $J = I$, thì $z$ đơn điệu trên $I$, đường cong sinh là một đồ thị trên một khoảng, và Bước 1 tại một điểm $z_0$ cho thấy nó là một đường dây xích.
-:::
-
-::: lean thm:msf-catenoid
 :::
 
 ## Mặt đinh ốc

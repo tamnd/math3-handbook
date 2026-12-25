@@ -1,7 +1,7 @@
 ---
 title: Sai số của một phương pháp một bước
 source: content/N4-ordinary-differential-equations/04-dependence/06-dep-one-step.md
-source_hash: "ec82854f"
+source_hash: "3216429e"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,13 +33,10 @@ nên $\Lambda = L(1 + \tfrac12 hL)$. Cách đếm tương tự cho bốn hệ s�
 
 Cho $\mathbf{x}$ là nghiệm chính xác trên $[t_0, T]$. Sai số địa phương đo một bước của phương pháp bám theo nghiệm chính xác tốt đến đâu, khi bước đó xuất phát trên nghiệm.
 
-::: definition def:dep-order (Sai số địa phương và cấp)
+::: definition def:dep-order (Sai số địa phương và cấp) {lean="none: thư viện này chỉ có cận của sai số địa phương dọc theo một nghiệm, chưa có điều kiện cho mọi trường thuộc lớp `C^p`"}
 Sai số địa phương của phương pháp tại thời điểm $t$ với bước $h$ là
 $$ \boldsymbol{\tau}(t, h) = \mathbf{x}(t + h) - \mathbf{x}(t) - h \, \boldsymbol{\Phi}\big(t, \mathbf{x}(t), h\big) . $$ {#eq:dep-local-error}
 Phương pháp có cấp $p$ nếu với mỗi $\mathbf{f}$ thuộc lớp $C^p$ có các số $C$ và $h_0 > 0$ sao cho $\lVert \boldsymbol{\tau}(t, h) \rVert \le C h^{p+1}$ với mọi $t \in [t_0, T - h]$ và $h \in (0, h_0]$.
-:::
-
-::: lean def:dep-order
 :::
 
 Số mũ là $p + 1$ chứ không phải $p$. Một phương pháp thực hiện $N = (T - t_0)/h$ bước, và $N$ sai số địa phương cỡ $h^{p+1}$ cộng lại thành một sai số cỡ $h^p$. Định lý dưới đây làm cho cách đếm này chính xác.

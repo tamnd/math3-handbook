@@ -1,0 +1,12 @@
+key: friedman1971
+type: article
+authors: [Harvey M. Friedman]
+title: Higher set theory and mathematical practice
+journal: Annals of Mathematical Logic
+volume: 2
+number: 3
+year: 1971
+pages: 325-357
+doi: 10.1016/0003-4843(71)90018-0
+open: false
+note: Shows that a proof of Borel determinacy needs the axiom of replacement.

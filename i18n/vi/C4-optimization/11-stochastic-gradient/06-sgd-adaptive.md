@@ -1,7 +1,7 @@
 ---
 title: "Các bước thích nghi và động lượng"
 source: content/C4-optimization/11-stochastic-gradient/06-sgd-adaptive.md
-source_hash: "717e3351"
+source_hash: "499017bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ SGD dùng một bước chung cho mọi tọa độ. Khi các tọa độ có th
 ::: definition def:sgd-adagrad (AdaGrad)
 Cho $g_0, g_1, \dots$ là các gradient ngẫu nhiên của một lần chạy, với các phần tử $g_{k,j}$. Phương pháp **AdaGrad** với bước $\eta > 0$ và một số nhỏ $\epsilon > 0$ cập nhật mỗi tọa độ $j$ theo
 $$ x_{k+1,j} = x_{k,j} - \frac{\eta}{\sqrt{G_{k,j}} + \epsilon}\, g_{k,j} , \qquad G_{k,j} = \sum_{s=0}^{k} g_{s,j}^2 . $$ {#eq:sgd-adagrad}
+:::
+
+::: lean def:sgd-adagrad
 :::
 
 ::: algorithm alg:sgd-adagrad (AdaGrad) {lean="none: thủ tục dùng các gradient ngẫu nhiên và các số dấu phẩy động, nên kết quả của nó không có giá trị chính xác để chứng minh"}
@@ -45,6 +48,9 @@ Tổng $G_{k,j}$ chỉ tăng, nên các bước của AdaGrad chỉ giảm. Vớ
 Cho $\alpha > 0$, $0 \le \beta_1 < 1$, $0 \le \beta_2 < 1$ và $\epsilon > 0$. Phương pháp **Adam** bắt đầu tại $m_0 = v_0 = 0$ và, ở bước $k = 1, 2, \dots$ với gradient ngẫu nhiên $g_k$ tại $x_{k-1}$, đặt cho mỗi tọa độ $j$
 $$ m_{k,j} = \beta_1 m_{k-1,j} + (1 - \beta_1) g_{k,j} , \qquad v_{k,j} = \beta_2 v_{k-1,j} + (1 - \beta_2) g_{k,j}^2 , $$ {#eq:sgd-adam-moments}
 $$ x_{k,j} = x_{k-1,j} - \alpha\, \frac{m_{k,j} / (1 - \beta_1^k)}{\sqrt{v_{k,j} / (1 - \beta_2^k)} + \epsilon} . $$ {#eq:sgd-adam-step}
+:::
+
+::: lean def:sgd-adam
 :::
 
 Phần lớn các chương trình dùng các giá trị $\beta_1 = 0.9$, $\beta_2 = 0.999$ và $\epsilon = 10^{-8}$ của [@kingma2015]. Số $m_k$ là một trung bình của các gradient trước đó với trọng số mũ, nên nó đem lại động lượng. Số $v_k$ là trung bình các bình phương của RMSProp. Các số chia $1 - \beta_1^k$ và $1 - \beta_2^k$ hiệu chỉnh việc bắt đầu tại không: nếu mọi $g_k$ đều bằng $g$, thì $m_k = (1 - \beta_1^k) g$, nên trung bình đã hiệu chỉnh bằng $g$.

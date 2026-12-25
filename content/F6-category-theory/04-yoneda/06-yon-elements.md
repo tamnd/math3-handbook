@@ -15,15 +15,12 @@ The composite is a morphism of $\operatorname{el}(F)$. If $F(f)(x) = y$ and $F(g
 
 Recall from @sec:eqv-invariance that an object is *terminal* when each object has exactly one morphism to it, and *initial* when it has exactly one morphism to each object.
 
-::: theorem thm:yon-elements (Representations are terminal elements)
+::: theorem thm:yon-elements (Representations are terminal elements) {lean="none: this library has only the form for a covariant functor, not the criterion for representability"}
 Let $F$ be a presheaf on a locally small category $\mathcal{C}$. The terminal objects of $\operatorname{el}(F)$ are exactly the universal elements of $F$. So $F$ is representable exactly when $\operatorname{el}(F)$ has a terminal object. For a functor $G \colon \mathcal{C} \to \mathsf{Set}$, the initial objects of $\operatorname{el}(G)$ are exactly the universal elements of $G$.
 :::
 
 ::: proof
 The morphisms $(Y, y) \to (A, a)$ of $\operatorname{el}(F)$ are the morphisms $f \colon Y \to A$ with $F(f)(a) = y$. So $(A, a)$ is terminal exactly when, for each $(Y, y)$, there is exactly one such $f$. This is @def:yon-universal-element. By @prop:yon-universal, $F$ is representable exactly when it has a universal element. The covariant case is the same with the arrows of $\operatorname{el}(G)$ turned round.
-:::
-
-::: lean thm:yon-elements
 :::
 
 With @thm:yon-elements, @thm:yon-unique is a case of a simple fact: two terminal objects of a category are isomorphic by exactly one isomorphism. Each of them has exactly one morphism to the other and exactly one to itself, the identity.

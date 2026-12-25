@@ -1,7 +1,7 @@
 ---
 title: Đại số liên thuộc
 source: content/D2-combinatorics/09-mobius-inversion/03-mob-incidence-algebra.md
-source_hash: "ba065be3"
+source_hash: "eb285810"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Với một tập sắp thứ tự hữu hạn, liệt kê các phần tử thà
 
 Ma trận của $\zeta$ có số 1 ở mọi chỗ mà thứ tự cho phép. Các lũy thừa của nó đếm các xích. Một đa xích từ $s$ đến $t$ có độ dài $k$ là một dãy $s = u_0 \le u_1 \le \dots \le u_k = t$, trong đó cho phép lặp lại.
 
-::: proposition prop:mob-zeta-powers (Các lũy thừa của hàm zeta)
+::: proposition prop:mob-zeta-powers (Các lũy thừa của hàm zeta) {lean="none: thư viện này chỉ có bình phương của hàm zeta, chưa có các lũy thừa tổng quát"}
 Cho $s \le t$ trong một tập sắp thứ tự hữu hạn địa phương, và cho $k \ge 1$.
 
 1. $\zeta^k(s, t)$ là số các đa xích $s = u_0 \le u_1 \le \dots \le u_k = t$. Đặc biệt $\zeta^2(s, t)$ là số phần tử của $[s, t]$.
@@ -46,12 +46,9 @@ Cho $s \le t$ trong một tập sắp thứ tự hữu hạn địa phương, v�
 Theo @eq:mob-convolution và quy nạp theo $k$, $f^k(s, t)$ là tổng các $f(u_0, u_1) f(u_1, u_2) \cdots f(u_{k-1}, u_k)$ trên các đa xích độ dài $k$ từ $s$ đến $t$. Với $f = \zeta$ mỗi số hạng bằng 1. Với $f = \zeta - \delta$ mỗi số hạng bằng 1 khi mọi bước đều ngặt và bằng 0 trong trường hợp còn lại. Một đa xích $s \le u \le t$ độ dài 2 là một cách chọn $u \in [s, t]$.
 :::
 
-::: lean prop:mob-zeta-powers
-:::
-
 ## Các hàm khả nghịch
 
-::: theorem thm:mob-incidence-inverse (Các hàm khả nghịch)
+::: theorem thm:mob-incidence-inverse (Các hàm khả nghịch) {lean="none: thư viện này chỉ có nghịch đảo của hàm zeta, chưa có tiêu chuẩn cho một hàm bất kỳ"}
 Cho $P$ là một tập sắp thứ tự hữu hạn địa phương và $f \in I(P)$. Khi đó $f$ có nghịch đảo trong $I(P)$ khi và chỉ khi $f(s, s) \ne 0$ với mọi $s \in P$. Nghịch đảo $g$ là duy nhất, với $f g = g f = \delta$, và các giá trị của nó suy ra từ $g(s, s) = 1/f(s, s)$ và
 $$ g(s, t) = -\frac{1}{f(s, s)} \sum_{s < u \le t} f(s, u) \, g(u, t) \quad \text{với } s < t . $$ {#eq:mob-inverse}
 :::
@@ -60,9 +57,6 @@ $$ g(s, t) = -\frac{1}{f(s, s)} \sum_{s < u \le t} f(s, u) \, g(u, t) \quad \tex
 Nếu $f g = \delta$, thì $f(s, s) g(s, s) = (f g)(s, s) = 1$, nên $f(s, s) \ne 0$.
 
 Bây giờ giả sử $f(s, s) \ne 0$ với mọi $s$. Định nghĩa $g(s, t)$ bằng @eq:mob-inverse, quy nạp theo số phần tử của $[s, t]$. Vế phải chỉ dùng các $g(u, t)$ với $[u, t] \subset [s, t]$, đã được định nghĩa. Phương trình @eq:mob-inverse nói rằng $(f g)(s, t) = 0$ với $s < t$, và $g(s, s) = 1/f(s, s)$ nói rằng $(f g)(s, s) = 1$. Vậy $f g = \delta$. Tương tự, một hệ thức truy hồi ở phía trái cho một $h$ với $h f = \delta$. Khi đó $h = h (f g) = (h f) g = g$, nên $g$ là nghịch đảo hai phía. Nếu $g'$ là một nghịch đảo khác, thì $g' = g' (f g) = (g' f) g = g$.
-:::
-
-::: lean thm:mob-incidence-inverse
 :::
 
 Với một tập sắp thứ tự hữu hạn, định lý là một sự kiện của A1 nhìn từ góc mới: một ma trận tam giác trên khả nghịch khi và chỉ khi đường chéo của nó không có số không, và nghịch đảo lại là tam giác trên. Điểm mới là nghịch đảo có cùng mẫu số không, nên nó nằm trong $I(P)$, và công thức áp dụng được cho các tập sắp thứ tự vô hạn.

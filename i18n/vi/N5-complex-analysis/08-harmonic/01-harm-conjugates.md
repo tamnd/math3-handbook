@@ -1,7 +1,7 @@
 ---
 title: Liên hợp điều hòa
 source: content/N5-complex-analysis/08-harmonic/01-harm-conjugates.md
-source_hash: "26f81fab"
+source_hash: "b61ffcb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Phần thực và phần ảo của một hàm chỉnh hình gặp nhau theo gó
 
 ## Sự tồn tại trên miền đơn liên
 
-::: theorem thm:harm-conjugate-exists (Sự tồn tại của liên hợp điều hòa)
+::: theorem thm:harm-conjugate-exists (Sự tồn tại của liên hợp điều hòa) {lean="none: thư viện này chỉ có phát biểu cho một đĩa, chưa có cho một miền đơn liên"}
 Cho $U$ là một miền đơn liên và $u$ điều hòa trên $U$. Khi đó $u$ có một liên hợp điều hòa trên $U$. Vậy $u = \operatorname{Re} f$ với một hàm chỉnh hình $f$ trên $U$, và $f$ là duy nhất sai khác một hằng số thuần ảo cộng thêm.
 :::
 
@@ -46,9 +46,6 @@ Cho $U$ là một miền đơn liên và $u$ điều hòa trên $U$. Khi đó $u
 Đặt $g = u_x - i u_y$. Phần thực $u_x$ và phần ảo $-u_y$ của nó có các đạo hàm riêng liên tục, và chúng thỏa mãn phương trình Cauchy-Riemann:
 $$ (u_x)_x = u_{xx} = -u_{yy} = (-u_y)_y , \qquad (u_x)_y = u_{xy} = u_{yx} = -(-u_y)_x . $$
 Theo @thm:hol-cr-sufficient, $g$ chỉnh hình trên $U$. Theo @thm:cint-simply-connected, $g$ có một nguyên hàm $F = U_1 + iV_1$ trên $U$. Phương trình Cauchy-Riemann cho $F$ cho $F' = \partial_x U_1 - i \, \partial_y U_1$. Từ $F' = g$ ta được $\nabla U_1 = \nabla u$, nên $U_1 - u$ là một hằng số $c$ trên miền $U$. Khi đó $f = F - c$ chỉnh hình với $\operatorname{Re} f = u$, và $v = \operatorname{Im} f$ là một liên hợp điều hòa.
-:::
-
-::: lean thm:harm-conjugate-exists
 :::
 
 Chứng minh là một công thức nấu ăn. Đạo hàm của $f$ cần tìm là $u_x - iu_y$, và $f$ là một nguyên hàm của nó. Trong @ex:hol-find-conjugate ta đã tìm cùng nguyên hàm này bằng cách lấy tích phân theo $x$ và theo $y$.

@@ -11,6 +11,9 @@ Let $c > 0$. The **elliptic coordinates** $(\xi, \eta)$ of a point in the plane,
 $$ x = c\cosh\xi\cos\eta , \qquad y = c\sinh\xi\sin\eta . $$ {#eq:hjac-elliptic}
 :::
 
+::: lean def:hjac-elliptic-coordinates
+:::
+
 The curves $\xi = \text{const}$ are the ellipses with the foci $(\pm c, 0)$, and the curves $\eta = \text{const}$ are arcs of hyperbolas with the same foci. Let $r_1$ and $r_2$ be the distances from $(-c, 0)$ and from $(c, 0)$. Then
 $$ r_1 = c(\cosh\xi + \cos\eta) , \qquad r_2 = c(\cosh\xi - \cos\eta) , $$ {#eq:hjac-elliptic-distances}
 as one checks by squaring. The formulas @eq:hjac-elliptic map $\xi > 0$ one to one onto the plane without the segment between the centers. At $\xi = 0$ they fail: $\eta$ and $-\eta$ give the same point of the segment.
@@ -29,6 +32,9 @@ $$ \tfrac12p_\xi^2 = Ec^2\cosh^2\xi + c(k_1 + k_2)\cosh\xi - F , \qquad \tfrac12
 3. The parameter $F$ is the value of the function
 $$ F = \tfrac12\bigl( (xp_y - yp_x)^2 + c^2p_x^2 \bigr) + cx\Bigl( \frac{k_1}{r_1} - \frac{k_2}{r_2} \Bigr) , $$ {#eq:hjac-two-centers-f}
 which is constant along every motion that does not hit a center.
+:::
+
+::: lean prop:hjac-two-centers
 :::
 
 You prove this in @exr:hjac-two-centers with case 2 of @prop:hjac-separation. Formula @eq:hjac-two-centers-f is smooth on the segment too, away from its ends. So $F$ stays constant when the point crosses the segment.

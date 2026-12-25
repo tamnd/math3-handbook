@@ -1,0 +1,10 @@
+key: barkerroginsky2019
+type: report
+authors: [Elaine Barker, Allen Roginsky]
+title: "Transitioning the Use of Cryptographic Algorithms and Key Lengths"
+series: NIST Special Publication 800-131A, Revision 2
+publisher: National Institute of Standards and Technology
+year: 2019
+doi: 10.6028/NIST.SP.800-131Ar2
+open: true
+note: States which algorithms and key lengths may still be used. Encryption with triple DES is disallowed after 31 December 2023, and the three key sizes of AES are acceptable.

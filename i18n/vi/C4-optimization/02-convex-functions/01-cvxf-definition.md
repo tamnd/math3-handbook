@@ -1,7 +1,7 @@
 ---
 title: "Hàm lồi và tập trên đồ thị của chúng"
 source: content/C4-optimization/02-convex-functions/01-cvxf-definition.md
-source_hash: "4c934a38"
+source_hash: "012f10ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ Một bài toán tối ưu thường có ràng buộc: cực tiểu hóa $f(x)$ 
 Một hàm $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ là lồi khi @eq:cvxf-convex đúng với mọi $x, y \in \mathbb{R}^n$. Miền xác định của nó là tập $\operatorname{dom} f = \{ x : f(x) < \infty \}$. Hàm là chính thường khi miền xác định của nó khác rỗng.
 :::
 
+::: lean def:cvxf-extended
+:::
+
 Miền xác định của một hàm lồi là một tập lồi: nếu $f(x)$ và $f(y)$ hữu hạn thì vế phải của @eq:cvxf-convex hữu hạn. Một hàm lồi $f$ trên một tập lồi $C$ trở thành một hàm trên $\mathbb{R}^n$ nhận giá trị $+\infty$ ngoài $C$. Trường hợp đơn giản nhất là hàm bằng 0 trên $C$.
 
 ::: definition def:cvxf-indicator (Hàm chỉ của một tập)
 **Hàm chỉ của một tập** $C \subseteq \mathbb{R}^n$ là $\iota_C(x) = 0$ với $x \in C$ và $\iota_C(x) = +\infty$ với $x \notin C$.
+:::
+
+::: lean def:cvxf-indicator
 :::
 
 Hàm $\iota_C$ lồi khi và chỉ khi $C$ lồi. Bài toán cực tiểu hóa $f$ trên $C$ là bài toán cực tiểu hóa $f + \iota_C$ trên $\mathbb{R}^n$, không có ràng buộc. Chương 10 dùng dạng này.
@@ -33,6 +39,9 @@ Hàm $\iota_C$ lồi khi và chỉ khi $C$ lồi. Bài toán cực tiểu hóa $
 $$ \operatorname{epi} f = \{ (x, s) \in \mathbb{R}^n \times \mathbb{R} : f(x) \le s \} . $$
 :::
 
+::: lean def:cvxf-epigraph
+:::
+
 ::: proposition prop:cvxf-epigraph-convex (Một hàm là lồi khi và chỉ khi tập trên đồ thị của nó là lồi)
 Một hàm $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ là lồi khi và chỉ khi $\operatorname{epi} f$ là một tập con lồi của $\mathbb{R}^{n+1}$.
 :::
@@ -41,6 +50,9 @@ Một hàm $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ là lồi k
 Cho $f$ lồi, và cho $(x, s)$ và $(y, r)$ thuộc $\operatorname{epi} f$. Với $0 \le t \le 1$,
 $$ f((1 - t) x + t y) \le (1 - t) f(x) + t f(y) \le (1 - t) s + t r , $$
 nên $(1 - t)(x, s) + t (y, r)$ thuộc $\operatorname{epi} f$. Ngược lại, cho $\operatorname{epi} f$ lồi, cho $x, y \in \operatorname{dom} f$, và cho $0 \le t \le 1$. Các điểm $(x, f(x))$ và $(y, f(y))$ thuộc $\operatorname{epi} f$, nên tổ hợp của chúng $((1 - t) x + t y, (1 - t) f(x) + t f(y))$ cũng thuộc nó. Đây là @eq:cvxf-convex. Nếu $x$ hoặc $y$ nằm ngoài $\operatorname{dom} f$ và $0 < t < 1$ thì vế phải của @eq:cvxf-convex là $+\infty$ và không có gì phải chứng minh; với $t = 0$ hoặc $t = 1$ hai vế bằng nhau.
+:::
+
+::: lean prop:cvxf-epigraph-convex
 :::
 
 @fig:cvxf-epigraph vẽ tập trên đồ thị của một hàm lồi và tập trên đồ thị của một hàm không lồi. Qua tập trên đồ thị, mỗi mệnh đề về tập lồi cho một mệnh đề về hàm lồi. Có ngay hai mệnh đề như vậy.
@@ -56,6 +68,9 @@ Hệ quả thứ hai nói về các điểm tại đó $f$ nhỏ.
 
 ::: definition def:cvxf-sublevel-set (Tập mức dưới)
 **Tập mức dưới** của $f$ tại mức $\alpha \in \mathbb{R}$ là $\{ x : f(x) \le \alpha \}$.
+:::
+
+::: lean def:cvxf-sublevel-set
 :::
 
 Nếu $f$ lồi và $f(x), f(y) \le \alpha$ thì $f((1 - t) x + t y) \le (1 - t) \alpha + t \alpha = \alpha$. Vậy mỗi tập mức dưới của một hàm lồi là lồi. Chiều ngược lại sai: $f(x) = x^3$ trên $\mathbb{R}$ có các tập mức dưới $(-\infty, \alpha^{1/3}]$, là các tập lồi, nhưng $f$ không lồi. @sec:cvxf-quasiconvex nghiên cứu các hàm có tập mức dưới lồi. Tập các điểm cực tiểu của một hàm lồi $f$ là tập mức dưới tại mức $\min f$, nên nó cũng lồi.
@@ -80,6 +95,9 @@ Hàm này xuất hiện trong thống kê và trong Chương 9.
 Hàm **log-sum-exp** là $\operatorname{lse}(x) = \log (e^{x_1} + \dots + e^{x_n})$ với $x \in \mathbb{R}^n$.
 :::
 
+::: lean def:cvxf-log-sum-exp
+:::
+
 Đặt $m = \max_i x_i$. Tổng $e^{x_1} + \dots + e^{x_n}$ nằm giữa $e^m$ và $n e^m$, nên
 $$ \max_i x_i \le \operatorname{lse}(x) \le \max_i x_i + \log n . $$ {#eq:cvxf-lse-bounds}
 Vậy log-sum-exp là một hàm trơn cách cực đại không quá $\log n$. Các chương trình tính nó bằng $m + \log \sum_i e^{x_i - m}$: mỗi số hạng $e^{x_i - m}$ không vượt quá 1, và tổng không thể tràn số.
@@ -92,6 +110,9 @@ Cho $p = p(x)$ là vectơ với các phần tử $p_i = e^{x_i} / \sum_j e^{x_j}
 Công thức thứ nhất là quy tắc dây chuyền, và công thức thứ hai suy ra từ $\partial p_i / \partial x_j = p_i \delta_{ij} - p_i p_j$. Với $v \in \mathbb{R}^n$,
 $$ v^{\mathsf T} (\operatorname{diag}(p) - p p^{\mathsf T}) v = \sum_i p_i v_i^2 - \Big( \sum_i p_i v_i \Big)^2 \ge 0 , $$
 theo bất đẳng thức Jensen @eq:cvxf-jensen cho hàm lồi $u \mapsto u^2$ với các trọng số $p_i > 0$ có tổng bằng 1. Theo @prop:ext-convex-hessian, $\operatorname{lse}$ là lồi.
+:::
+
+::: lean prop:cvxf-log-sum-exp
 :::
 
 Vectơ $p(x)$ là softmax của $x$. Dạng toàn phương trong chứng minh là phương sai của một biến ngẫu nhiên nhận giá trị $v_i$ với xác suất $p_i$. Nó bằng 0 khi và chỉ khi $v$ là một bội của $(1, \dots, 1)$: trên đường thẳng đó $\operatorname{lse}(x + t \mathbf{1}) = \operatorname{lse}(x) + t$, nên lse lồi nhưng không lồi ngặt.

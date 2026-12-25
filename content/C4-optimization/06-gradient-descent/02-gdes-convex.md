@@ -84,6 +84,9 @@ $$ \frac{1}{2L} \sum_{j=0}^{k-1} \lVert \nabla f(x_j) \rVert^2 \le f(x_0) - f(x_
 The minimum of $k$ numbers is at most their mean, which gives @eq:gdes-nonconvex-rate. The bound on the partial sums holds for every $k$, so the series $\sum_j \lVert \nabla f(x_j) \rVert^2$ converges, and its terms tend to $0$.
 :::
 
+::: lean thm:gdes-nonconvex-rate
+:::
+
 The theorem gives an approximate critical point among the first $k$ iterates, not a point near a minimum. Take
 $$ f(x, y) = 1 - \cos x + \tfrac12 (1 - \cos 3y) , $$
 with the Hessian $\operatorname{diag}(\cos x, \frac92 \cos 3y)$, so $L = \frac92$ by the mean value inequality (@thm:mean-value-inequality). From $(\pi, 1)$ the first coordinate stays at $\pi$, since $\sin \pi = 0$, and the iterates converge to the saddle point $(\pi, 0)$, where the Hessian is $\operatorname{diag}(-1, \frac92)$. Chapter 12 returns to saddle points and uses @thm:gdes-nonconvex-rate.

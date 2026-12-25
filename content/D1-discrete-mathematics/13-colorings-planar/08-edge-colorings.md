@@ -17,11 +17,8 @@ At a vertex of degree $d$, the $d$ edges need $d$ different colors. So
 $$ \chi'(G) \ge \Delta(G) . $$ {#eq:col-index-lower}
 A greedy method colors each edge with the least color not used at its two ends. An edge shares an end with at most $2\Delta(G) - 2$ other edges, so this uses at most $2\Delta(G) - 1$ colors. The truth is much closer to the lower bound, as V. G. Vizing proved in 1964.
 
-::: theorem thm:col-vizing (Vizing's theorem)
+::: theorem thm:col-vizing (Vizing's theorem) {lean="none: this library has only the lower bound, not the upper bound of the theorem"}
 Every graph $G$ has $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$.
-:::
-
-::: lean thm:col-vizing
 :::
 
 For a proof see [@west2001, Section 7.1]. Both values occur. An even cycle has $\chi' = 2 = \Delta$. An odd cycle $C_n$ has $\chi' = 3 = \Delta + 1$, since each color class is a matching with at most $(n - 1)/2$ of the $n$ edges, so two classes cannot hold them all.

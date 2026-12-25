@@ -56,15 +56,12 @@ The swap changes only edges of $P$, and only the colors $c_0$ and $d$. No fan ed
 The path swap for the fan of @fig:ecol-fan. Color $c_0 = 3$ is free at $u$ and $d = 1$ at $v_2$, but $d$ is not free at $u$. The swap on the path $u v_1 y z$ frees $d$ at $u$. Now $d$ is free at $v_0$, and $uv_0$ gets color 1.
 :::
 
-::: theorem thm:ecol-vizing (Vizing's theorem)
+::: theorem thm:ecol-vizing (Vizing's theorem) {lean="none: this library has only the lower bound, not the upper bound of the theorem"}
 Every simple graph $G$ has $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$.
 :::
 
 ::: proof
 The lower bound is @eq:col-index-lower. For the upper bound, start with no colored edges and apply @thm:ecol-misra-gries once for each edge.
-:::
-
-::: lean thm:ecol-vizing
 :::
 
 The proof needs a simple graph: the fan uses different neighbours of $u$, one edge to each. @sec:ecol-multigraphs shows that multigraphs can need more colors.

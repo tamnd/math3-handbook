@@ -1,7 +1,7 @@
 ---
 title: "Đường đi lasso"
 source: content/C5-data-analysis/04-ridge-lasso/05-rgl-path.md
-source_hash: "5f0c5928"
+source_hash: "e032b941"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Theo @eq:rgl-kkt, mọi hệ số khác không của mọi điểm cực tiểu 
 
 ## Các đoạn thẳng
 
-::: theorem thm:rgl-path-linear (Đường đi là tuyến tính từng khúc)
+::: theorem thm:rgl-path-linear (Đường đi là tuyến tính từng khúc) {lean="none: thư viện này chỉ có việc đường nghiệm bằng không khi λ lớn, chưa có việc nó tuyến tính từng khúc"}
 Giả sử @eq:rgl-lasso có một điểm cực tiểu duy nhất $\hat\beta_\lambda$ với mọi $\lambda > 0$. Khi đó có hữu hạn điểm gãy $0 < \lambda_K < \dots < \lambda_1 = \lambda_{\max}$ sao cho $\lambda \mapsto \hat\beta_\lambda$ là afin trên mỗi khoảng giữa hai điểm gãy liên tiếp và trên $(0, \lambda_K]$, và $\hat\beta_\lambda = 0$ với $\lambda \ge \lambda_{\max}$. Đường đi là liên tục.
 :::
 
@@ -62,9 +62,6 @@ trên $A$. Vectơ này afin theo $\lambda$, và phần dư $r(\lambda) = y - X_A
 Mọi $\lambda > 0$ đều nằm trong một $\Lambda(A, s)$ nào đó. Lấy $A$ là giá của $\hat\beta_\lambda$ và $s$ là các dấu của nó. Giả sử $X_A c = 0$ với một $c \ne 0$ nào đó trên $A$. Với $\lvert t \rvert$ nhỏ, vectơ $\hat\beta_\lambda + tc$ có cùng mô hình khớp và cùng các dấu, và chuẩn 1 của nó là $\lVert \hat\beta_\lambda \rVert_1 + t s^{\mathsf T} c$. Tính cực tiểu buộc $s^{\mathsf T} c = 0$, và khi đó mọi vectơ này đều là điểm cực tiểu, trái với tính duy nhất. Vậy $X_A$ có các cột độc lập.
 
 Có nhiều nhất $3^p$ cặp $(A, s)$, và các khoảng của chúng phủ $(0, \infty)$. Lấy các điểm gãy là hữu hạn đầu mút của các khoảng này. Một khoảng giữa hai điểm gãy liên tiếp không chứa đầu mút nào bên trong, nên mọi $\Lambda(A, s)$ cắt nó đều chứa nó, và đường đi afin trên khoảng đó. Tại một điểm gãy $\kappa$, khoảng bên phải nó nằm trong một $\Lambda(A, s)$ đóng nào đó, và khoảng đóng này khi đó chứa $\kappa$, nên đường đi liên tục bên phải. Điều tương tự đúng ở bên trái. Khẳng định cuối cùng là @prop:rgl-lambda-max.
-:::
-
-::: lean thm:rgl-path-linear
 :::
 
 Trên một đoạn với tập hoạt động $A$ và các dấu $s$, @eq:rgl-piece cho thấy các hệ số di chuyển với độ dốc $-n (X_A^{\mathsf T} X_A)^{-1} s$ khi $\lambda$ tăng. Một điểm gãy xuất hiện khi một hệ số chạm 0 hoặc khi một hiệp phương sai ngoài $A$ chạm $\pm\lambda$.

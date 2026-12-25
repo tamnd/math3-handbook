@@ -33,7 +33,7 @@ The simplest ways to cut a triangulation finer do not change $V - E + F$. @fig:g
 Three moves that refine a triangulation. Left: a new vertex inside a triangle, joined to its three vertices. Middle: a new vertex inside an edge between two triangles, joined to their opposite vertices. Right: a new vertex inside an edge on the boundary of $R$, joined to the opposite vertex. Under each panel are the changes of $V$, $E$ and $F$. In each case the change of $V - E + F$ is $0$.
 :::
 
-::: theorem thm:ggb-refinement (Refinement does not change the Euler characteristic)
+::: theorem thm:ggb-refinement (Refinement does not change the Euler characteristic) {lean="none: this library has only the change of the numbers of vertices, edges and triangles, not the triangulations and the moves"}
 Let $\mathcal{T}$ be a triangulation of a regular region $R$, and let $\mathcal{T}'$ be a triangulation of $R$ obtained from $\mathcal{T}$ by one of these moves:
 
 1. choose a point $\mathbf{p}$ inside a triangle $T$, and replace $T$ by three triangles, each bounded by one edge of $T$ and two new edges from $\mathbf{p}$ to the ends of that edge;
@@ -51,9 +51,6 @@ We count what each move adds and removes.
 3. One new vertex. The edge $e$ becomes two edges, and the cut adds one more. One triangle is lost and two are new. So the changes are $+1$, $+2$ and $+1$, and $1 - 2 + 1 = 0$.
 
 The last claim follows by induction on the number of moves.
-:::
-
-::: lean thm:ggb-refinement
 :::
 
 The theorem assumes that the new edges can be chosen so that $\mathcal{T}'$ is a triangulation. In a chart in which the triangle is convex, straight segments do this.

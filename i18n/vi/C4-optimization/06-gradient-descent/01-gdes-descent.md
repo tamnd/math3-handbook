@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp giảm"
 source: content/C4-optimization/06-gradient-descent/01-gdes-descent.md
-source_hash: "2b7d612a"
+source_hash: "af292a84"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Trong cả chương, $f \colon \mathbb{R}^n \to \mathbb{R}$ khả vi, $f^* = \in
 Một vectơ $d \in \mathbb{R}^n$ là một **hướng giảm** của $f$ tại điểm $x$ khi $\langle \nabla f(x), d \rangle < 0$.
 :::
 
+::: lean def:gdes-descent-direction
+:::
+
 Theo một hướng giảm, $f$ giảm với mọi bước đủ nhỏ: $\varphi(t) = f(x + t d)$ có $\varphi'(0) = \langle \nabla f(x), d \rangle < 0$. Trong các vectơ đơn vị $d$, bất đẳng thức Cauchy-Schwarz cho $\langle \nabla f(x), d \rangle \ge - \lVert \nabla f(x) \rVert$, với dấu bằng khi và chỉ khi $d = -\nabla f(x) / \lVert \nabla f(x) \rVert$. Vậy hướng ngược gradient là hướng giảm dốc nhất. Với một ma trận đối xứng xác định dương $D$ và $\nabla f(x) \ne 0$, vectơ $-D \nabla f(x)$ cũng là một hướng giảm; phương pháp Newton ở Chương 8 lấy $D$ là nghịch đảo của ma trận Hesse.
 
 ::: definition def:gdes-step-size (Cỡ bước)
 Phương pháp hạ gradient từ một điểm $x_0$ là phép lặp
 $$ x_{k+1} = x_k - t_k \nabla f(x_k) , \qquad k = 0, 1, 2, \dots $$ {#eq:gdes-iteration}
 Số $t_k > 0$ là **cỡ bước** của bước $k$.
+:::
+
+::: lean def:gdes-step-size
 :::
 
 Trong học máy, cỡ bước được gọi là tốc độ học. Nó có thể cố định, $t_k = t$; chính xác, tức là cực tiểu hóa $t \mapsto f(x_k - t g_k)$ trên $t \ge 0$; hoặc được tìm bằng một phép tìm kiếm theo đường như phép quay lui của @alg:gradient-descent. @sec:gdes-line-search xét hai cách sau.
@@ -42,6 +48,9 @@ Nói riêng, $f(x - t g) < f(x)$ khi $0 < t < 2/L$ và $g \ne 0$.
 Theo @eq:cvxf-descent với $y - x = -t g$,
 $$ f(x - t g) \le f(x) + \langle g, -t g \rangle + \frac{L}{2} \lVert t g \rVert^2 = f(x) - t \lVert g \rVert^2 + \frac{L t^2}{2} \lVert g \rVert^2 , $$
 đó là @eq:gdes-one-step. Với $0 < t < 2/L$ thừa số $t(1 - Lt/2)$ dương.
+:::
+
+::: lean prop:gdes-one-step
 :::
 
 Thừa số $t(1 - Lt/2)$ lớn nhất tại $t = 1/L$, nơi nó bằng $1/(2L)$. Đây là mức giảm đủ @eq:cvxf-sufficient-decrease, $f(x_{k+1}) \le f(x_k) - \frac{1}{2L} \lVert g_k \rVert^2$. Trong @fig:gdes-descent-lemma, bước $1/L$ đi tới điểm thấp nhất của parabol @eq:cvxf-descent, parabol này nằm trên đồ thị của $f$. @exr:gdes-lean-step kiểm tra phần đại số bằng Lean.

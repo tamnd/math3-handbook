@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị chuẩn"
 source: content/D7-extremal-combinatorics/03-bipartite-turan/04-zara-norm-graph.md
-source_hash: "397298c1"
+source_hash: "2e85689b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cận cho $K_{3,3}$ có cấp $n^{5/3}$. Để chỉ ra rằng cấp này là đ
 
 ## Một trường có $p^2$ phần tử
 
-Cho $p$ là một số nguyên tố lẻ. Một số khác 0 modulo $p$ [không là thặng dư bậc hai]{.idx} nếu nó không phải là một bình phương modulo $p$. Theo @prop:srg-squares-mod-p, có $\frac{1}{2}(p - 1)$ bình phương khác 0, nên cũng có $\frac{1}{2}(p - 1)$ số không là thặng dư bậc hai. Cố định một số $d$ không là thặng dư bậc hai. Gọi $\mathbb{F}_p[\sqrt d]$ là tập tất cả các biểu thức $X = x + y \sqrt d$ với $x, y \in \mathbb{F}_p$. Ta tính toán với chúng như thường lệ và thay $\sqrt d \cdot \sqrt d$ bằng $d$. Cách dựng này giống cách dựng các số phức, nơi $-1$ không phải là một bình phương. [Phần tử liên hợp]{.idx} của $X$ là $\bar X = x - y \sqrt d$, và [chuẩn]{.idx} là
+Cho $p$ là một số nguyên tố lẻ. Một số khác 0 modulo $p$ [không là thặng dư bậc hai]{.idx} nếu nó không phải là một bình phương modulo $p$. Theo @prop:srg-squares-mod-p, có $\frac{1}{2}(p - 1)$ bình phương khác 0, nên cũng có $\frac{1}{2}(p - 1)$ số không là thặng dư bậc hai. Cố định một số $d$ không là thặng dư bậc hai. Gọi $\mathbb{F}_p[\sqrt d]$ là tập tất cả các biểu thức $X = x + y \sqrt d$ với $x, y \in \mathbb{F}_p$. Ta tính toán với chúng như thường lệ và thay $\sqrt d \cdot \sqrt d$ bằng $d$. Cách dựng này giống cách dựng các số phức từ các số thực, nơi $-1$ không phải là một bình phương. [Phần tử liên hợp]{.idx} của $X$ là $\bar X = x - y \sqrt d$, và [chuẩn]{.idx} là
 $$ N(X) = X \bar X = x^2 - d y^2 \in \mathbb{F}_p . $$
 
 ::: lemma lem:zara-norm (Chuẩn)

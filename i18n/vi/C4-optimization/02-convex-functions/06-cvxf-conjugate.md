@@ -1,7 +1,7 @@
 ---
 title: "Liên hợp lồi"
 source: content/C4-optimization/02-convex-functions/06-cvxf-conjugate.md
-source_hash: "2da6d3dd"
+source_hash: "17b1709c"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một hàm lồi là cận trên đúng của các hàm afin nằm dưới nó. 
 ::: definition def:cvxf-conjugate (Liên hợp lồi)
 Cho $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ chính thường. **Liên hợp lồi** của nó là
 $$ f^*(y) = \sup_{x \in \operatorname{dom} f} \big( \langle y, x \rangle - f(x) \big) , \qquad y \in \mathbb{R}^n . $$ {#eq:cvxf-conjugate}
+:::
+
+::: lean def:cvxf-conjugate
 :::
 
 Hàm afin $x \mapsto \langle y, x \rangle - c$ nằm dưới $f$ khi và chỉ khi $c \ge \langle y, x \rangle - f(x)$ với mọi $x$, tức là khi $c \ge f^*(y)$. Vậy $-f^*(y)$ là tung độ gốc lớn nhất của một đường thẳng có độ dốc $y$ nằm dưới đồ thị của $f$, như trong @fig:cvxf-conjugate (a). Với mỗi $x$, hàm $y \mapsto \langle y, x \rangle - f(x)$ là afin, nên $f^*$ là một cận trên đúng của các hàm afin và lồi theo @prop:cvxf-supremum, ngay cả khi $f$ không lồi. Trên đồ thị của nó là giao của các nửa không gian đóng, nên nó đóng.
@@ -40,6 +43,9 @@ Cho $f$ lồi và chính thường, và cho $x \in \operatorname{dom} f$. Khi đ
 
 ::: proof
 Đẳng thức nói rằng $\langle y, x \rangle - f(x) \ge \langle y, z \rangle - f(z)$ với mọi $z$, tức là $f(z) \ge f(x) + \langle y, z - x \rangle$ với mọi $z$. Đây là @eq:cvxf-subgradient.
+:::
+
+::: lean prop:cvxf-fenchel-young-equality
 :::
 
 ## Song liên hợp

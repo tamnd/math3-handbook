@@ -1,7 +1,7 @@
 ---
 title: Một phương trình, nhiều nghiệm
 source: content/N9-partial-differential-equations/01-examples-classification/01-pcl-opening.md
-source_hash: "709babf7"
+source_hash: "9eb21bbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Quy tắc này không phải là một định lý. Mục 1.5 chỉ ra rằng $u
 
 Với một [[multi-index|đa chỉ số]] $\alpha = (\alpha_1, \dots, \alpha_n)$, ta viết $D^\alpha u = \partial_{x_1}^{\alpha_1} \cdots \partial_{x_n}^{\alpha_n} u$ và $|\alpha| = \alpha_1 + \dots + \alpha_n$. Ta viết $D^k u$ cho danh sách mọi đạo hàm $D^\alpha u$ với $|\alpha| = k$.
 
-::: definition def:pcl-order-linear (Cấp; phương trình tuyến tính, nửa tuyến tính, tựa tuyến tính)
+::: definition def:pcl-order-linear (Cấp; phương trình tuyến tính, nửa tuyến tính, tựa tuyến tính) {lean="none: thư viện này chỉ có toán tử tuyến tính, chưa có các phương trình nửa tuyến tính và tựa tuyến tính"}
 Cho $U \subseteq \mathbb{R}^n$ là tập mở và $m \ge 1$. Một phương trình đạo hàm riêng trên $U$ là một phương trình
 $$ F(x, u, Du, \dots, D^m u) = 0 , \qquad x \in U , $$
 cho một hàm chưa biết $u$ trên $U$, với một hàm $F$ cho trước. **Cấp của phương trình đạo hàm riêng** là số $m$ lớn nhất sao cho một đạo hàm cấp $m$ của $u$ có mặt trong phương trình. Một nghiệm cổ điển là một hàm $u \in C^m(U)$ thỏa mãn phương trình tại mỗi điểm của $U$.
@@ -29,9 +29,6 @@ cho một hàm chưa biết $u$ trên $U$, với một hàm $F$ cho trước. **
 2. Nó là nửa tuyến tính nếu nó có dạng $\sum_{|\alpha| = m} a_\alpha(x) D^\alpha u + H(x, u, \dots, D^{m-1} u) = 0$.
 3. Nó là một **phương trình tựa tuyến tính** nếu nó tuyến tính theo các đạo hàm cấp $m$. Khi đó các đạo hàm này có hệ số $a_\alpha(x, u, \dots, D^{m-1} u)$, và các số hạng còn lại chỉ chứa đạo hàm cấp không quá $m - 1$.
 4. Nó là phi tuyến hoàn toàn nếu nó không tựa tuyến tính.
-:::
-
-::: lean def:pcl-order-linear
 :::
 
 Một phương trình tuyến tính là nửa tuyến tính, và một phương trình nửa tuyến tính là tựa tuyến tính.

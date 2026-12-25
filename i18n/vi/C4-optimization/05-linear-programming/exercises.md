@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/05-linear-programming/exercises.md
-source_hash: "c5c459f7"
+source_hash: "62bdaf80"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,4 +99,7 @@ theorem lp_weak_duality {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (b : Fin m 
     b ⬝ᵥ y ≤ c ⬝ᵥ x := by
   sorry
 ```
+:::
+
+::: lean exr:lpsx-lean-weak
 :::

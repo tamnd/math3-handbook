@@ -8,12 +8,18 @@ The diet region of @fig:cvxs-opening is cut out by five inequalities, and the ch
 A **polyhedron** is a set $P = \{ x \in \mathbb{R}^n : Ax \le b \}$, for an $m \times n$ matrix $A$ and $b \in \mathbb{R}^m$, the intersection of finitely many closed half-spaces. A **polytope** is the convex hull of finitely many points.
 :::
 
+::: lean def:cvxs-polyhedron
+:::
+
 A polyhedron is closed and convex. It can be empty, and it can be unbounded, like the diet region. A polytope is compact by @prop:cvxs-hull-compact. The cube $[0, 1]^3$ is both: it is cut out by the six inequalities $0 \le x_i \le 1$, and it is the hull of its eight corners. The theorem of Minkowski and Weyl at the end of the section says that this is always so for bounded sets. In the plane, a bounded polyhedron with a nonempty interior is a convex polygon. We write the rows of $A$ as $a_1^{\mathsf T}, \dots, a_m^{\mathsf T}$, so that $P = \{ x : a_i^{\mathsf T} x \le b_i , \ i = 1, \dots, m \}$.
 
 ## Extreme points
 
 ::: definition def:cvxs-extreme-point (Extreme point)
 Let $C$ be convex. A point $x \in C$ is an **extreme point** of $C$ when it is not an inner point of a segment in $C$: if $x = (1 - t) y + t z$ with $y, z \in C$ and $0 < t < 1$, then $y = z = x$. We write $\operatorname{ext} C$ for the set of extreme points.
+:::
+
+::: lean def:cvxs-extreme-point
 :::
 
 The extreme points of a polygon are its corners, and the extreme points of a disc are the points of its circle. A half-plane, a line and an open disc have no extreme points. The extreme points of a polyhedron are also called its vertices. To find them, call the constraint $i$ active at $x \in P$ when $a_i^{\mathsf T} x = b_i$, and let $I(x)$ be the set of active constraints.

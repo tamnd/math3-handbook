@@ -19,7 +19,7 @@ For two Lie algebras $L$ and $M$, the product $L \times M$ is the space of pairs
 
 ## The isomorphism theorems
 
-::: theorem thm:lalg-isomorphism (Isomorphism theorems)
+::: theorem thm:lalg-isomorphism (Isomorphism theorems) {lean="none: this library has only the first of the four parts, not the other three"}
 Let $L$ be a Lie algebra.
 
 1. If $\varphi : L \to L'$ is a homomorphism, then $x + \ker \varphi \mapsto \varphi(x)$ is an isomorphism $L / \ker \varphi \cong \operatorname{im} \varphi$.
@@ -36,9 +36,6 @@ For part 2, $x + I \mapsto x + J$ is a well defined homomorphism $L/I \to L/J$ o
 For part 3, take $a, b \in I$ and $x, y \in K$. Then $[a + x, b + y] = ([a, b] + [a, y] + [x, b]) + [x, y]$, where the first three terms lie in $I$ and the last in $K$. So $I + K$ is a Lie subalgebra. The homomorphism $K \to (I + K)/I$, $x \mapsto x + I$, is onto with kernel $I \cap K$, and part 1 finishes the proof.
 
 For part 4, let $q : L \to L/I$ be the quotient map. By @thm:quo-correspondence, $J \mapsto q(J) = J/I$ and $S \mapsto q^{-1}(S)$ are inverse bijections between the subspaces of $L$ that contain $I$ and the subspaces of $L/I$, and they keep inclusion. Since $q([x, y]) = [q(x), q(y)]$ and $q$ is onto, they take ideals to ideals.
-:::
-
-::: lean thm:lalg-isomorphism
 :::
 
 ::: example ex:lalg-gl-mod-sl

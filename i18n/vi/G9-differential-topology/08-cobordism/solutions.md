@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G9-differential-topology/08-cobordism/solutions.md
-source_hash: "b7aabd25"
+source_hash: "f5b25278"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Mặt $W$ định hướng được khi và chỉ khi $\Sigma$ định hướng 
 ::: solution exr:cobd-handlebody
 Biên của $D^3$ là một mặt cầu. Một quai chỉ số $1$ bỏ hai đĩa mở khỏi mặt biên và đưa vào một cái ống $D^1 \times S^1$. Một mặt liên thông bỏ đi hai đĩa rời nhau vẫn liên thông, còn cái ống liên thông và chạm vào mặt đó. Vậy $\partial V_g$ vẫn liên thông. Vì $V_g$ định hướng được, biên của nó định hướng được. Để tìm $\chi$, ta dùng @eq:hndl-euler-boundary. Quả cầu có $\chi = 1$, và mỗi quai chỉ số $1$ làm số này giảm đi $1$. Vậy $\chi(\partial V_g) = 2\chi(V_g) = 2(1 - g)$.
 
-Cho $\Sigma$ là một mặt đóng liên thông có định hướng. Theo @thm:hndl-surfaces, sai khác một vi phôi, mặt này được xác định bởi đặc trưng Euler $2 - 2g$ của nó. Vậy $\Sigma \cong \partial V_g$. Nếu vi phôi này đảo ngược định hướng, hãy dùng $-V_g$. Với một mặt có nhiều thành phần liên thông, hãy lấy hợp rời.
+Cho $\Sigma$ là một mặt đóng liên thông có định hướng. Theo @thm:hndl-surfaces, sai khác một vi phôi, mặt này được xác định bởi đặc trưng Euler $2 - 2g$ của nó. Vậy $\Sigma \cong \partial V_g$. Nếu vi phôi này đảo ngược định hướng, hãy dùng $-V_g$. Điều này cũng đúng với một mặt đóng có định hướng có nhiều thành phần liên thông: hãy lấy hợp rời.
 :::
 
 ::: solution exr:cobd-rp-odd

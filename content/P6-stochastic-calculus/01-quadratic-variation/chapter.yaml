@@ -1,0 +1,5 @@
+title: Quadratic variation and continuous semimartingales
+budget: 32
+concepts: [finite-variation-process, progressive-process, local-martingale, localizing-sequence, strict-local-martingale, quadratic-variation-process, quadratic-covariation, kunita-watanabe-inequality, square-integrable-martingale-space, continuous-semimartingale]
+figures: [p6-qvs-sums, p6-qvs-partition, p6-qvs-fv-path, p6-qvs-localizing, p6-qvs-strict, p6-qvs-bracket-convergence, p6-qvs-covariation, p6-qvs-semimartingale, p6-qvs-poisson]
+sources: [karatzasshreve1991, revuzyor1999, legall2016, wiener1923, levy1948, doob1953, meyer1962, meyer1963, itowatanabe1965, kunitawatanabe1967, morters2010, mathlib2026]

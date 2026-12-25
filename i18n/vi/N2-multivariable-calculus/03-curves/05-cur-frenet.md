@@ -1,7 +1,7 @@
 ---
 title: Hệ khung Frenet và độ xoắn
 source: content/N2-multivariable-calculus/03-curves/05-cur-frenet.md
-source_hash: "cc29a2a7"
+source_hash: "953c76ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $$ \mathbf{B}'(s) = -\tau(s) \, \mathbf{N}(s) . $$
 
 Dấu trừ làm cho độ xoắn của một đường đinh ốc quay như một con vít thông thường là dương, như @ex:cur-helix-frenet cho thấy. Khác với độ cong, độ xoắn có dấu. Một đường cong và ảnh đối xứng gương của nó có độ xoắn trái dấu.
 
-::: theorem thm:frenet-equations (Các phương trình Frenet)
+::: theorem thm:frenet-equations (Các phương trình Frenet) {lean="none: thư viện này chỉ có phương trình thứ nhất, chưa có các phương trình cho vectơ pháp tuyến và vectơ trùng pháp tuyến"}
 Cho $\boldsymbol{\beta}$ là một đường cong tốc độ đơn vị trong $\mathbb{R}^3$ lớp $C^3$ với $\kappa > 0$. Khi đó
 $$ \mathbf{T}' = \kappa \mathbf{N} , \qquad \mathbf{N}' = -\kappa \mathbf{T} + \tau \mathbf{B} , \qquad \mathbf{B}' = -\tau \mathbf{N} . $$ {#eq:cur-frenet}
 :::
@@ -50,9 +50,6 @@ $$ \mathbf{T}' = \kappa \mathbf{N} , \qquad \mathbf{N}' = -\kappa \mathbf{T} + \
 Phương trình thứ nhất là định nghĩa của $\mathbf{N}$, và phương trình thứ ba là định nghĩa của $\tau$. Với phương trình thứ hai ta viết $\mathbf{N}'$ trong cơ sở trực chuẩn, $\mathbf{N}' = (\mathbf{N}' \cdot \mathbf{T})\mathbf{T} + (\mathbf{N}' \cdot \mathbf{N})\mathbf{N} + (\mathbf{N}' \cdot \mathbf{B})\mathbf{B}$. Ta lấy đạo hàm các tích không đổi $\mathbf{N} \cdot \mathbf{T} = 0$, $\mathbf{N} \cdot \mathbf{N} = 1$ và $\mathbf{N} \cdot \mathbf{B} = 0$:
 $$ \mathbf{N}' \cdot \mathbf{T} = -\mathbf{N} \cdot \mathbf{T}' = -\kappa , \qquad \mathbf{N}' \cdot \mathbf{N} = 0 , \qquad \mathbf{N}' \cdot \mathbf{B} = -\mathbf{N} \cdot \mathbf{B}' = \tau . $$
 Đây là ba hệ số.
-:::
-
-::: lean thm:frenet-equations
 :::
 
 Dưới dạng ma trận, các phương trình nói rằng hệ khung quay theo một ma trận phản đối xứng:
