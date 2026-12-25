@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.28pt" viewBox="0 0 378.1 162.28">
 <!-- figure c6-ltis-delay from figs/C6/c6-ltis-delay.py, function delay; fig:ltis-delay -->
-<metadata id="m3-figure">{"name": "c6-ltis-delay", "source": "figs/C6/c6-ltis-delay.py", "function": "delay", "labels": ["fig:ltis-delay"], "sha256": "0ceeea949906d4f5ec49623add24ad669cfccbce092883f4c67537ad818d4a9d", "alt": "Two plots, one above the other, of 201 samples of a tone with a period of ten samples inside a bell-shaped envelope. In the input the envelope is highest at 0. In the output it has almost the same height and is highest at 9, while the peaks of the tone inside it stay at the multiples of ten."}</metadata>
+<metadata id="m3-figure">{"name": "c6-ltis-delay", "source": "figs/C6/c6-ltis-delay.py", "function": "delay", "labels": ["fig:ltis-delay"], "sha256": "b2cb9a1fa5f2696aced9ff00190cfa7b9ac9b99f8ee61bf69c72a775fa7d9c51", "alt": "Two plots, one above the other, of 191 samples of a tone with a period of ten samples inside a bell-shaped envelope. In the input the envelope is highest at 0. In the output it has almost the same height and is highest at 9, while the peaks of the tone inside it stay at the multiples of ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

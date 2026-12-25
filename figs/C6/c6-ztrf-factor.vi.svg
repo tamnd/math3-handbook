@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="130.51pt" viewBox="0 0 378.07 130.51">
 <!-- figure c6-ztrf-factor from figs/C6/c6-ztrf-factor.py, function factor; fig:ztrf-factor -->
-<metadata id="m3-figure">{"name": "c6-ztrf-factor", "source": "figs/C6/c6-ztrf-factor.py", "function": "factor", "labels": ["fig:ztrf-factor"], "sha256": "26561f2c02e7d3a1105c0cad2694636e667e05ab29ea613b1a49fe53d1d9d8aa", "alt": "Three plots. The first shows the unit circle with three dots inside and three small circles outside, and a line from each dot to its mirror image. The second is a positive curve from 0 to pi that is small up to about pi/3, with its lowest value near 1, and high near pi. The third shows four rising curves over the taps 0 to 3 that end at 3.874. The solid one is above the three others at the first three taps."}</metadata>
+<metadata id="m3-figure">{"name": "c6-ztrf-factor", "source": "figs/C6/c6-ztrf-factor.py", "function": "factor", "labels": ["fig:ztrf-factor"], "sha256": "8791081193ef8b0a7ebcb78656b3b9c62dc3d6dcbd2ff1731a883eddd27426cb", "alt": "Three plots. The first shows the unit circle with three dots inside and three small circles outside, and a line from each dot to its mirror image. The second is a positive curve from 0 to pi that is small up to about pi/3, with its lowest point near the frequency 1, and high near pi. The third shows four rising curves over the taps 0 to 3 that end at 3.874. The solid one is above the three others at the first three taps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
