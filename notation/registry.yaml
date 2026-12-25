@@ -4585,6 +4585,9 @@ symbols:
     meaning: the stabilizer of a point x, the elements g with g · x = x
     concept: stabilizer
     volume: A3
+    local:
+      - scope: F9/06-independence-of-ch
+        meaning: 'the filter of the finite parts of the point x of 2^\omega'
   - latex: 'X^g'
     meaning: the points of X fixed by g
     concept: fixed-point-set
@@ -5371,6 +5374,9 @@ symbols:
     meaning: the number of points of a finite set that a permutation or a group element g fixes, as fix(g)
     concept: permutation-group
     volume: D2
+    local:
+      - scope: F9/06-independence-of-ch
+        meaning: 'the group of the permutations of \omega that move finitely many numbers and fix each element of E, as \operatorname{fix}(E)'
   - latex: 'p_{.}'
     meaning: the variable of the cycle index for the cycles of length k, as p_k; in Pólya's theorem the power sum y_1^k + ... + y_m^k
     concept: cycle-index
@@ -10015,6 +10021,8 @@ symbols:
         meaning: 'the group of the real upper triangular n x n matrices with 1 on the diagonal'
       - scope: G12/11-noncompact-groups
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{n}'
+      - scope: F9/06-independence-of-ch
+        meaning: 'the symmetric submodel \{\tau_G : \tau \in \mathrm{HS}\}'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -15043,6 +15051,8 @@ symbols:
     local:
       - scope: G12/11-noncompact-groups
         meaning: 'the connected subgroup with the Lie algebra \mathfrak{a}'
+      - scope: F9/06-independence-of-ch
+        meaning: 'the set of all rows of the generic table'
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12
@@ -15820,3 +15830,32 @@ symbols:
     meaning: the sets that a nondeterministic machine decides in time 2^{p(n)} for a polynomial p
     concept: ntime-class
     volume: D14
+  # F9 Forcing, Chapter 6
+  - latex: 'g_\alpha'
+    meaning: 'the row \alpha of the generic table, a new real'
+    volume: F9
+  - latex: '\omega_\alpha^M'
+    meaning: 'the ordinal that the model M calls \omega_\alpha'
+    volume: F9
+  - latex: 'M[x]'
+    meaning: 'the generic extension M[G_x] for a Cohen real x over M'
+    concept: cohen-real
+    volume: F9
+  - latex: '[T]'
+    meaning: 'the closed set of the branches of a tree T of finite sequences of zeros and ones'
+    volume: F9
+  - latex: 'N_s'
+    meaning: 'the set of the points of 2^\omega that start with the finite sequence s'
+    volume: F9
+  - latex: '\pi \tau'
+    meaning: 'the name \tau moved by the automorphism \pi of the forcing poset'
+    concept: hereditarily-symmetric-name
+    volume: F9
+  - latex: '\mathrm{HS}'
+    meaning: 'the class of the hereditarily symmetric names in M'
+    concept: hereditarily-symmetric-name
+    volume: F9
+  - latex: '. \Vdash_N .'
+    meaning: 'the condition p forces that a statement is true in the symmetric submodel N'
+    concept: symmetric-submodel
+    volume: F9
