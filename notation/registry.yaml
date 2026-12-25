@@ -16651,9 +16651,12 @@ symbols:
     volume: F9
   # N23 Special Functions, Asymptotics and Approximation, Chapter 1
   - latex: '(.)_{.}'
-    meaning: 'the Pochhammer symbol a(a + 1)...(a + n - 1), as (a)_n'
-    concept: pochhammer-symbol
-    volume: N23
+    meaning: 'the real number i in the sequence of reals that one real a codes, as (a)_i'
+    volume: F9
+    local:
+      - scope: N23
+        meaning: 'the Pochhammer symbol a(a + 1)...(a + n - 1), as (a)_n'
+        concept: pochhammer-symbol
   - latex: '\operatorname{erfc}'
     meaning: 'the complementary error function, 1 minus the error function'
     concept: error-function
