@@ -5277,6 +5277,12 @@ Terms that the plan homes, by chapter:
 | 2 | strictification; associahedron | phép ngặt hóa; đa diện kết hợp (associahedron) |
 | 3 | monoidal signature; string diagram | bộ ký hiệu monoidal; biểu đồ dây |
 | 3 | interchange move; progressive plane graph | bước hoán đổi; đồ thị phẳng tiến |
+| 3 | bracketed word; bracketed form (of a layer); bracketed composite | từ có dấu ngoặc; dạng có dấu ngoặc; hợp thành có dấu ngoặc. In Chapter 3 từ alone is a word without brackets |
+| 3 | assignment (of a signature); parallel diagrams; connected diagram | phép gán; biểu đồ song song; biểu đồ liên thông |
+| 3 | exchange lemma; shuffle; mirror image; picture upside down | bổ đề hoán đổi; cách trộn; ảnh gương; hình lộn ngược |
+| 3 | labelling; deformation; region (of a picture) | cách gán nhãn; phép biến dạng; miền |
+| 3 | zigzag equation; bent strand; turn | đẳng thức zigzag; sợi uốn cong; chỗ quay. Đẳng thức tam giác stays the name of F6 |
+| 3 | mate (of a natural transformation); whiskering | đối tác (mate), and the two together một cặp đôi (mates), as in Chapter 1; phép thêm một sợi ở bên cạnh (whiskering). No firm source, both wait for a native reader (#2560) |
 | 4 | module over a monoid object; comonoid object; coalgebra | môđun trên một vật vị nhóm; vật đối vị nhóm; đối đại số |
 | 4 | Sweedler notation; convolution of linear maps | ký hiệu Sweedler; tích chập của các ánh xạ tuyến tính |
 | 4 | group-like element; primitive element of a coalgebra | phần tử kiểu nhóm; phần tử nguyên thủy của đối đại số |
