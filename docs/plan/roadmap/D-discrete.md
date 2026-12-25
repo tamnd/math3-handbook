@@ -12,7 +12,7 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 | D4 | Probabilistic Method | undergraduate | 3 | D3, P3 | 400 |
 | D5 | Coding Theory | undergraduate | 4 | D2, A5 | 350 |
 | D6 | Algebraic Combinatorics | graduate | | D2, A8 | 400 |
-| D7 | Extremal Combinatorics | graduate | | D4 | 400 |
+| D7 | Extremal Combinatorics | graduate | | D4 | 510 |
 | D8 | Additive Combinatorics | graduate | | D7, N8, N16, A3, P5 | 400 |
 | D9 | Boolean Functions | graduate | | D4 | 350 |
 | D10 | Structural Graph Theory | research | | D7, G5 | 400 |
@@ -33,7 +33,7 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 | D25 | Probabilistically Checkable Proofs | research | | D9, D16 | 400 |
 | D26 | Fine-Grained Complexity | research | | D14, D15 | 350 |
 
-Totals: 26 volumes, 10,150 pages; by level: undergraduate 7 volumes and 2,800 pages (year 1: 2 volumes, 800 pages; year 2: 3 volumes, 1,250 pages; year 3: 1 volume, 400 pages; year 4: 1 volume, 350 pages), graduate 8 volumes and 3,200 pages, research 11 volumes and 4,150 pages.
+Totals: 26 volumes, 10,260 pages; by level: undergraduate 7 volumes and 2,800 pages (year 1: 2 volumes, 800 pages; year 2: 3 volumes, 1,250 pages; year 3: 1 volume, 400 pages; year 4: 1 volume, 350 pages), graduate 8 volumes and 3,310 pages, research 11 volumes and 4,150 pages.
 
 ## Undergraduate
 
@@ -240,7 +240,7 @@ title: Extremal Combinatorics
 slug: extremal-combinatorics
 level: graduate
 prereqs: [D4]
-pages: 400
+pages: 510
 msc: [05D, 05C]
 status: writing
 ```
@@ -710,3 +710,4 @@ Additive combinatorics is covered from the combinatorial side by D8 and D21 (11B
 - **New research volumes.** D17 Ramsey Theory, D18 Random Graphs, D19 Designs and Decompositions, D20 Linear Extensions and Order Dimension (the research volume of MSC 06 on this shelf; combinatorial Hodge theory is not repeated here because X11 holds it), D21 Higher-Order Fourier Analysis, D22 Spectral Graph Theory and Expanders, D23 Incidence Geometry and the Polynomial Method, D24 Circuit and Proof Complexity, D25 Probabilistically Checkable Proofs and D26 Fine-Grained Complexity. Each is one active field with results from 2010 to 2026.
 - **Coding theory stays on shelf D.** D5 keeps its code. The graduate and research volumes of MSC 94 are P5 Information Theory and P19 Modern Coding Theory on shelf P, which builds on D5.
 - **Budget.** The shelf grows from 10 volumes and 3,950 pages to 26 volumes and 10,150 pages; 900 of these pages are the two volumes moved from shelf C (C2 grows from 400 to 450 pages as D12, to fit union-find, strings and a full proof of the Cook-Levin theorem; C11 keeps 450).
+- **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: D7 510 (was 400).

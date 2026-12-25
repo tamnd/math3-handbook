@@ -6,22 +6,22 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 
 | Code | Title | Level | Year | Prerequisites | Pages |
 | --- | --- | --- | --- | --- | --- |
-| G1 | Topology | undergraduate | 2 | N3 | 400 |
+| G1 | Topology | undergraduate | 2 | N3, F3 | 400 |
 | G2 | Classical Geometry | undergraduate | 2 | A2, A3, G24 | 350 |
-| G3 | Curves and Surfaces | undergraduate | 2 | N2, A2 | 400 |
+| G3 | Curves and Surfaces | undergraduate | 2 | N2, A2 | 413 |
 | G4 | Manifolds | undergraduate | 3 | G1, A2, N2 | 500 |
 | G5 | Algebraic Topology | undergraduate | 3 | G1, A4 | 500 |
 | G6 | Riemann Surfaces | undergraduate | 4 | N5, G4, G5 | 400 |
-| G7 | Algebraic Varieties | undergraduate | 4 | A7, G1 | 450 |
+| G7 | Algebraic Varieties | undergraduate | 4 | A7, G1 | 467 |
 | G8 | Riemannian Geometry | graduate | | G3, G4, G5 | 450 |
-| G9 | Differential Topology | graduate | | G4, G5 | 400 |
+| G9 | Differential Topology | graduate | | G4, G5 | 507 |
 | G10 | Homotopy Theory | graduate | | G5, A10 | 450 |
 | G11 | Characteristic Classes | graduate | | G8 | 400 |
 | G12 | Lie Groups | graduate | | G4, G5, A9, N7 | 450 |
-| G13 | Schemes | graduate | | G7, F6 | 500 |
+| G13 | Schemes | graduate | | G7, F6 | 502 |
 | G14 | Cohomology of Schemes | graduate | | G13, A10 | 450 |
 | G15 | Complex Geometry | graduate | | G6, G11, N11 | 450 |
-| G16 | Symplectic Geometry | graduate | | G4, G5 | 450 |
+| G16 | Symplectic Geometry | graduate | | G5, C8 | 450 |
 | G17 | Geometric Group Theory | graduate | | G3, G5, N7 | 400 |
 | G18 | Low-Dimensional Topology | graduate | | G9, G17 | 450 |
 | G19 | Étale Cohomology | graduate | | G14 | 450 |
@@ -51,7 +51,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G43 | Set-Theoretic Topology | research | | F9, G27 | 350 |
 | G44 | Minimal Surfaces and Scalar Curvature | research | | G8, N20 | 400 |
 
-Totals: 44 volumes, 18,650 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,000 pages (year 2: 3 volumes, 1,150 pages; year 3: 2 volumes, 1,000 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,300 pages; research 19 volumes, 8,000 pages.
+Totals: 44 volumes, 18,789 pages; by level: high 1 volume, 350 pages; undergraduate 7 volumes, 3,030 pages (year 2: 3 volumes, 1,163 pages; year 3: 2 volumes, 1,000 pages; year 4: 2 volumes, 867 pages); graduate 17 volumes, 7,409 pages; research 19 volumes, 8,000 pages.
 
 ## High
 
@@ -144,7 +144,7 @@ slug: curves-and-surfaces
 level: undergraduate
 year: 2
 prereqs: [N2, A2]
-pages: 400
+pages: 413
 msc: [53A]
 status: released
 ```
@@ -242,7 +242,7 @@ slug: algebraic-varieties
 level: undergraduate
 year: 4
 prereqs: [A7, G1]
-pages: 450
+pages: 467
 msc: [14A, 14H, 14N]
 status: writing
 ```
@@ -292,7 +292,7 @@ title: Differential Topology
 slug: differential-topology
 level: graduate
 prereqs: [G4, G5]
-pages: 400
+pages: 507
 msc: [57R, 58E]
 status: writing
 ```
@@ -392,7 +392,7 @@ title: Schemes
 slug: schemes
 level: graduate
 prereqs: [G7, F6]
-pages: 500
+pages: 502
 msc: [14A]
 status: writing
 ```
@@ -1238,6 +1238,8 @@ Class 22 is shared with shelf A, which covers representation theory of Lie group
 - G44 Minimal Surfaces and Scalar Curvature (research): min-max theory, the Willmore conjecture and positive scalar curvature, with the positive mass theorem from old G20.
 
 No volume of the first roadmap is merged or dropped, and no code changes.
+
+**Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: G3 413 (was 400), G7 467 (was 450), G9 507 (was 400), G13 502 (was 500).
 
 **Edges that other shelves should add (D5).** These concepts now have their home on shelf G, and volumes of other shelves that use them should name the G volume as a prerequisite instead of teaching them again:
 
