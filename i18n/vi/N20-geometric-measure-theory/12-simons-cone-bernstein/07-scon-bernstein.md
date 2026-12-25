@@ -25,7 +25,7 @@ Hai đồ thị nhìn từ càng lúc càng xa: $\frac1r u(r x)$ với $r = 1, 3
 :::
 
 ::: lemma lem:scon-degiorgi-step (Các nón có thể dời xuống dưới) {lean="none: Mathlib has no sets of finite perimeter"}
-Cho $n \ge 3$, và cho $C$ là một tập cực tiểu hóa chu vi trong $\mathbb{R}^n$ mà là một nón có đỉnh $0$ và có $0$ trên biên của nó. Giả sử $\operatorname{sing} C \subset \{0\}$, và có một vectơ đơn vị $e$ sao cho $C - te$ nằm trong $C$, sai khác một tập có độ đo không, với mọi $t > 0$. Khi đó $C$ là một nửa không gian, sai khác một tập có độ đo không.
+Cho $n \ge 3$, và cho $C$ là một tập cực tiểu hóa chu vi trong $\mathbb{R}^n$ đồng thời là một nón có đỉnh $0$ và có $0$ trên biên của nó. Giả sử $\operatorname{sing} C \subset \{0\}$, và có một vectơ đơn vị $e$ sao cho $C - te$ nằm trong $C$, sai khác một tập có độ đo không, với mọi $t > 0$. Khi đó $C$ là một nửa không gian, sai khác một tập có độ đo không.
 :::
 
 ::: proof
@@ -58,7 +58,7 @@ Cho $2 \le m \le 7$ và đặt $n = m + 1$, nên $3 \le n \le 8$. Ta có thể t
 Theo @thm:scon-regularity, $\operatorname{sing} C$ là rỗng với $n \le 7$. Với $n = 8$, nó không có điểm giới hạn nào, và nó là một nón, nên nó nằm trong $\{0\}$. Bây giờ @lem:scon-degiorgi-step nói rằng $C$ là một nửa không gian. Theo @cor:mnsr-regular-cone, $E$ cũng là một nửa không gian. Nó là miền nằm dưới đồ thị của một hàm có giá trị hữu hạn, nên siêu phẳng biên của nó không thẳng đứng. Do đó $u$ là hàm affine.
 :::
 
-Chứng minh không làm mất số chiều nào: một đồ thị trên $\mathbb{R}^7$ nằm trong $\mathbb{R}^8$, nơi có một nón kỳ dị, nhưng không nón nào có một điểm kỳ dị mà dời xuống dưới được. Bổ đề là một dạng của một bước của De Giorgi. Năm 1965, ông chứng minh rằng một nghiệm trên $\mathbb{R}^m$ không phải là hàm affine cho một nón cực tiểu hóa kỳ dị trong $\mathbb{R}^m$, ít hơn một chiều so với không gian của đồ thị [@degiorgi1965]. Ta chỉ cần bổ đề cho các nón có một điểm kỳ dị cô lập.
+Chứng minh không làm mất số chiều nào: một đồ thị trên $\mathbb{R}^7$ nằm trong $\mathbb{R}^8$, nơi có một nón kỳ dị, nhưng không nón nào với đúng một điểm kỳ dị có thể dời xuống dưới. Bổ đề là một dạng của một bước của De Giorgi. Năm 1965, ông chứng minh rằng một nghiệm trên $\mathbb{R}^m$ không phải là hàm affine sẽ sinh ra một nón cực tiểu hóa kỳ dị trong $\mathbb{R}^m$. Số chiều này ít hơn một so với không gian của đồ thị [@degiorgi1965]. Ta chỉ cần bổ đề cho các nón có một điểm kỳ dị cô lập.
 
 Moser tìm ra một chứng minh cho mọi số chiều dưới một giả thiết bổ sung.
 
@@ -89,7 +89,7 @@ Với $m = 8$, định lý là sai. Bombieri, De Giorgi và Giusti dựng một 
 :::
 
 ::: check chk:scon-bernstein
-1. Vì sao một giới hạn thu nhỏ của miền nằm dưới một đồ thị chứa các ảnh tịnh tiến xuống dưới của chính nó?
+1. Vì sao một nón thu nhỏ của miền nằm dưới một đồ thị chứa các ảnh tịnh tiến xuống dưới của chính nó?
 2. Cho $C$ là nửa không gian $\{ x_1 < 0 \}$ trong $\mathbb{R}^3$ và $e = e_3$. Đây là trường hợp nào trong chứng minh của @lem:scon-degiorgi-step?
 3. Bước nào của chứng minh @thm:scon-moser không còn đúng nếu không có một cận cho $\nabla u$?
 :::

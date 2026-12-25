@@ -87,7 +87,7 @@ Diện tích của đồ thị của $t \varphi$ trên hình tròn đơn vị l�
 :::
 
 ::: solution exr:scon-catenoid-unstable
-Biên dạng là đường cong có khoảng cách $\cosh t$ từ trục ở độ cao $t$. Độ cong của nó là $\frac{\cosh t}{(1 + \sinh^2 t)^{3/2}} = \frac{1}{\cosh^2 t}$. Pháp tuyến của mặt tạo với mặt phẳng nằm ngang một góc có cosin là $\frac{1}{\cosh t}$. Vậy độ cong chính theo hướng của đường tròn là $\frac{1}{\cosh t} \cdot \frac{1}{\cosh t}$. Biên dạng uốn ra xa trục còn đường tròn uốn về phía trục, nên hai độ cong trái dấu. Do đó $H = 0$ và $\lvert A \rvert^2 = \frac{2}{\cosh^4 t}$.
+Biên dạng là đường cong cách trục một khoảng $\cosh t$ ở độ cao $t$. Độ cong của nó là $\frac{\cosh t}{(1 + \sinh^2 t)^{3/2}} = \frac{1}{\cosh^2 t}$. Pháp tuyến của mặt tạo với mặt phẳng nằm ngang một góc có cosin là $\frac{1}{\cosh t}$. Vậy độ cong chính theo hướng của đường tròn là $\frac{1}{\cosh t} \cdot \frac{1}{\cosh t}$. Biên dạng uốn ra xa trục còn đường tròn uốn về phía trục, nên hai độ cong trái dấu. Do đó $H = 0$ và $\lvert A \rvert^2 = \frac{2}{\cosh^4 t}$.
 
 Các đạo hàm của tham số hóa theo $t$ và $\alpha$ trực giao, và cả hai có độ dài $\cosh t$. Vậy phần tử diện tích là $\cosh^2 t \, dt \, d\alpha$. Với một hàm $\varphi$ chỉ phụ thuộc vào $t$, ta có $\lvert \nabla \varphi \rvert^2 = \frac{\varphi'^2}{\cosh^2 t}$ và
 $$ Q(\varphi) = 2\pi \int_{\mathbb{R}} \varphi'^2 - \frac{2}{\cosh^2 t} \, \varphi^2 \, dt . $$
@@ -109,13 +109,13 @@ và $H = 0$ khi và chỉ khi $p b^2 = q a^2$. Cùng với $a^2 + b^2 = 1$, đi�
 :::
 
 ::: solution exr:scon-product-curvature
-Theo lời giải trước, $\lvert A \rvert^2 = \frac{1}{r^2} \bigl( p \frac{b^2}{a^2} + q \frac{a^2}{b^2} \bigr)$. Với nón cực tiểu, $\frac{b^2}{a^2} = \frac qp$. Vậy dấu ngoặc là $q + p$.
+Theo lời giải trước, $\lvert A \rvert^2 = \frac{1}{r^2} \bigl( p \frac{b^2}{a^2} + q \frac{a^2}{b^2} \bigr)$. Với nón cực tiểu, $\frac{b^2}{a^2} = \frac qp$. Vậy biểu thức trong ngoặc bằng $q + p$.
 :::
 
 ::: solution exr:scon-seven
 Ở đây $n = p + q + 2 = 8$ và $c = p + q = 6$. Vì $6 \le \frac{25}{4}$, cả năm nón đều ổn định theo @prop:scon-cone-stability: $(p, q) = (1, 5), (2, 4), (3, 3), (4, 2), (5, 1)$.
 
-Câu trả lời không cho thấy những nón nào trong số đó có diện tích nhỏ nhất. Tính ổn định chỉ so sánh nón với các biến đổi nhỏ ở xa đỉnh. Với $p = q = 3$, trường của Mục 12.6 cho diện tích nhỏ nhất. Với các nón khác, trường này không phải là một dạng định cỡ, và tính ổn định không quyết định câu hỏi.
+Câu trả lời không cho thấy những nón nào trong số đó có diện tích nhỏ nhất. Tính ổn định chỉ so sánh nón với các biến đổi nhỏ ở ngoài đỉnh. Với $p = q = 3$, trường của Mục 12.6 cho diện tích nhỏ nhất. Với các nón khác, trường này không phải là một dạng định cỡ, và tính ổn định không quyết định câu hỏi.
 :::
 
 ::: solution exr:scon-hardy
@@ -131,7 +131,7 @@ Lũy thừa cần tìm là $r^{(3-n)/2}$, khi $\psi$ là hằng. Nó không đư
 ::: solution exr:scon-catenoid-identity
 Chọn các trục tại một điểm sao cho $\nu = e_3$ và $e_1$, $e_2$ là các phương chính. Khi đó $A_{11} = \kappa$, $A_{22} = -\kappa$ và $A_{12} = 0$. Đặt $\alpha = \delta_1 A_{11}$ và $\beta = \delta_2 A_{22}$. Đạo hàm của $A_{ii} = 0$, cùng với $\delta_c A_{33} = 0$ từ Bước 2 trong chứng minh của @thm:scon-simons-identity, cho $\delta_1 A_{22} = - \alpha$ và $\delta_2 A_{11} = -\beta$. Theo phương trình Codazzi, thứ tự của các chỉ số không quan trọng. Vậy trong tám phần tử, bốn phần tử là $\pm \alpha$ và bốn phần tử là $\pm \beta$, và $\lvert \nabla A \rvert^2 = 4 (\alpha^2 + \beta^2)$.
 
-Hai thành phần của $\frac12 \nabla \lvert A \rvert^2$ là $\kappa \delta_1 A_{11} - \kappa \delta_1 A_{22} = 2 \kappa \alpha$ và $-2 \kappa \beta$. Ta chia cho $\lvert A \rvert = \sqrt2 \, \lvert \kappa \rvert$ và được $\bigl\lvert \nabla \lvert A \rvert \bigr\rvert^2 = 2 (\alpha^2 + \beta^2)$. Đây là khẳng định.
+Hai thành phần của $\frac12 \nabla \lvert A \rvert^2$ là $\kappa \delta_1 A_{11} - \kappa \delta_1 A_{22} = 2 \kappa \alpha$ và $-2 \kappa \beta$. Ta chia cho $\lvert A \rvert = \sqrt2 \, \lvert \kappa \rvert$ và được $\bigl\lvert \nabla \lvert A \rvert \bigr\rvert^2 = 2 (\alpha^2 + \beta^2)$. Đây chính là khẳng định cần chứng minh.
 
 *Mặt dây xích.* Viết $S = \frac{1}{\cosh t}$ và $T = \tanh t$. Khi đó $S' = -ST$ và $T' = S^2$. Ta có $\lvert A \rvert = \sqrt2 S^2$. Theo @exr:scon-catenoid-unstable, $\lvert \nabla f \rvert^2 = S^2 f'^2$ và $\Delta f = S^2 f''$ với một hàm $f$ của $t$. Vậy $\lvert \nabla A \rvert^2 = 2 S^2 \bigl( 2 \sqrt2 S^2 T \bigr)^2 = 16 S^6 T^2$. Ta cũng có $(S^4)' = -4 S^4 T$ và $(S^4)'' = 16 S^4 T^2 - 4 S^6$. Vậy
 $$ \frac12 \Delta \lvert A \rvert^2 = S^2 (S^4)'' = 16 S^6 T^2 - 4 S^8 = \lvert \nabla A \rvert^2 - \lvert A \rvert^4 . $$
@@ -160,7 +160,7 @@ Với $k = 1$, phương trình của đường cong cho $0.46268$. Các hiệu l
 :::
 
 ::: solution exr:scon-field-three
-Với $k = 3$, dấu ngoặc trong @eq:scon-divergence-field là $3 s^2 - 12 p = 3 (s^2 - 4p) = 3 (u^2 - v^2)^2$. Ta nhân với $(u^2 - v^2) s$.
+Với $k = 3$, biểu thức trong ngoặc của @eq:scon-divergence-field là $3 s^2 - 12 p = 3 (s^2 - 4p) = 3 (u^2 - v^2)^2$. Ta nhân với $(u^2 - v^2) s$.
 
 Ở gần một điểm của nón khác $0$, hàm $\lvert \nabla f \rvert$ là dương và trơn. Vậy $\operatorname{div} \xi$ triệt tiêu ở đó như lũy thừa bậc ba của khoảng cách tới nón, và nó đổi dấu trên nón.
 :::
@@ -172,7 +172,7 @@ Bất đẳng thức $n - 2 > \frac{(n-3)^2}{4}$ là $4n - 8 > n^2 - 6n + 9$, t�
 :::
 
 ::: solution exr:scon-field-fails
-Với $k = 2$, dấu ngoặc trong @eq:scon-divergence-field là $2 s^2 - 9p$. Với $\tau = \frac{u^2}{v^2}$, nó là $v^4 \bigl( 2 (\tau+1)^2 - 9 \tau \bigr) = v^4 (2\tau - 1)(\tau - 2)$. Nó âm khi và chỉ khi $\frac12 < \tau < 2$. Vậy dấu là sai với $\frac{1}{\sqrt2} < \frac{\lvert x \rvert}{\lvert y \rvert} < \sqrt2$, trừ trên nón, nơi divergence bằng $0$. Ở ngoài miền này, dấu là đúng.
+Với $k = 2$, biểu thức trong ngoặc của @eq:scon-divergence-field là $2 s^2 - 9p$. Với $\tau = \frac{u^2}{v^2}$, nó là $v^4 \bigl( 2 (\tau+1)^2 - 9 \tau \bigr) = v^4 (2\tau - 1)(\tau - 2)$. Nó âm khi và chỉ khi $\frac12 < \tau < 2$. Vậy dấu là sai với $\frac{1}{\sqrt2} < \frac{\lvert x \rvert}{\lvert y \rvert} < \sqrt2$, trừ trên nón, nơi divergence bằng $0$. Ở ngoài miền này, dấu là đúng.
 
 Không trường nào khác có thể sửa được chứng minh. Giả sử một trường vectơ đơn vị thuộc lớp $C^1$ trên $\mathbb{R}^6 \setminus \{0\}$ là pháp tuyến ngoài trên nón và có $\operatorname{div} \le 0$ trong $E$ và $\ge 0$ ở ngoài. Khi đó chứng minh của @thm:scon-simons cho thấy rằng $E$ là một tập cực tiểu hóa chu vi. Nhưng điều này sai theo @cor:scon-sharp.
 :::

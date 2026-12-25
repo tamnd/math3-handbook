@@ -9,7 +9,7 @@ reviewed_by: ""
 Bây giờ bất đẳng thức ổn định và đồng nhất thức Simons gặp nhau. Ta thử tính ổn định của một nón với $\varphi = \lvert A \rvert \rho$, trong đó $\rho$ là một hàm cắt mà ta sẽ chọn sau.
 
 ::: proposition prop:scon-cone-inequality (Tính ổn định với độ cong làm hàm thử) {lean="none: Mathlib has no second fundamental form of a hypersurface"}
-Cho $M \subset \mathbb{R}^n \setminus \{0\}$ là một siêu mặt cực tiểu ổn định với $\lambda M = M$ với mọi $\lambda > 0$. Khi đó với mỗi hàm Lipschitz $\rho$ có giá compact trong $M$, ta có
+Cho $M \subset \mathbb{R}^n \setminus \{0\}$ là một siêu mặt cực tiểu ổn định thỏa mãn $\lambda M = M$ với mọi $\lambda > 0$. Khi đó với mỗi hàm Lipschitz $\rho$ có giá compact trong $M$, ta có
 
 $$ 2 \int_M \frac{\lvert A \rvert^2 \rho^2}{r^2} \le \int_M \lvert A \rvert^2 \, \lvert \nabla \rho \rvert^2 . $$ {#eq:scon-cone-inequality}
 :::
@@ -27,10 +27,10 @@ Ta đưa điều này vào $\int \lvert A \rvert^2 h^2 \rho^2 \le \int \lvert \n
 
 $$ \int_M \bigl( \lvert \nabla A \rvert^2 - \lvert \nabla h \rvert^2 \bigr) \rho^2 \le \int_M h^2 \lvert \nabla \rho \rvert^2 . $$ {#eq:scon-difference}
 
-Bây giờ $\lvert \nabla h \rvert^2 = \frac{1}{4 h^2} \bigl\lvert \nabla \lvert A \rvert^2 \bigr\rvert^2$. Theo @lem:scon-cone-gradient, số này không quá $\frac{\lvert A \rvert^2}{h^2} \lvert \nabla A \rvert^2 - \frac{2 \lvert A \rvert^4}{h^2 r^2}$. Vì $\lvert A \rvert^2 \le h^2$, dấu ngoặc trong @eq:scon-difference ít nhất bằng $\frac{2 \lvert A \rvert^4}{h^2 r^2}$. Cho $\delta \to 0$. Ở vế trái, $\frac{\lvert A \rvert^4}{h^2}$ tăng tới $\lvert A \rvert^2$, và ở vế phải, $h^2$ giảm tới $\lvert A \rvert^2$ trên giá compact của $\rho$.
+Bây giờ $\lvert \nabla h \rvert^2 = \frac{1}{4 h^2} \bigl\lvert \nabla \lvert A \rvert^2 \bigr\rvert^2$. Theo @lem:scon-cone-gradient, số này không quá $\frac{\lvert A \rvert^2}{h^2} \lvert \nabla A \rvert^2 - \frac{2 \lvert A \rvert^4}{h^2 r^2}$. Vì $\lvert A \rvert^2 \le h^2$, biểu thức trong ngoặc của @eq:scon-difference ít nhất bằng $\frac{2 \lvert A \rvert^4}{h^2 r^2}$. Cho $\delta \to 0$. Ở vế trái, $\frac{\lvert A \rvert^4}{h^2}$ tăng tới $\lvert A \rvert^2$, và ở vế phải, $h^2$ giảm tới $\lvert A \rvert^2$ trên giá compact của $\rho$.
 :::
 
-Độ cong ở hai vế là như nhau, nên chỉ có hàm $\rho$ là đáng kể. Độ lớn tốt nhất của nó là một lũy thừa của $r$.
+Độ cong ở hai vế là như nhau, nên chỉ có hàm $\rho$ mới quan trọng. Độ lớn tốt nhất của nó là một lũy thừa của $r$.
 
 ::: theorem thm:scon-stable-cones (Simons) {lean="none: Mathlib has no second fundamental form of a hypersurface"}
 Cho $3 \le n \le 7$, cho $\Sigma$ là một siêu mặt compact khác rỗng, không có biên, của $S^{n-1}$, và đặt $M = \{ r \sigma : r > 0, \sigma \in \Sigma \}$. Nếu $M$ là một siêu mặt cực tiểu ổn định, thì $M = P \setminus \{0\}$ với một siêu phẳng $P$ đi qua $0$.

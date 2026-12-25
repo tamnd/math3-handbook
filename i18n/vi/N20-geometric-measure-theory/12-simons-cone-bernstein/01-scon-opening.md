@@ -55,10 +55,10 @@ và số này nhỏ hơn $0.4714$. Vậy với $k = 1$, nón trong $\mathbb{R}^4
 Với $k = 2$, chương trình không tìm được đoạn thẳng nào tới một trục mà rẻ hơn đường chéo, nhưng một đường cong thắng với cách biệt $0.00003$. Với $k = 3$, nó không tìm được đường cong nào rẻ hơn. Một bảng số không phải là một chứng minh, vì hiệu với $k = 2$ nhỏ ngang với sai số của một phép tính thô. Điều này dẫn tới ba câu hỏi.
 
 - Trong những số chiều nào, một biến đổi nhỏ có thể thắng được nón? Biến phân bậc hai của diện tích trả lời câu hỏi này (Mục 12.2).
-- Có nón *nào* với một điểm kỳ dị cô lập có thể có diện tích nhỏ nhất trong $\mathbb{R}^n$ với $n$ nhỏ không? Câu trả lời là không với $n \le 7$ (Mục 12.3 đến 12.5).
+- Liệu có nón *nào* với một điểm kỳ dị cô lập đạt diện tích nhỏ nhất trong $\mathbb{R}^n$ với $n$ nhỏ không? Câu trả lời là không với $n \le 7$ (Mục 12.3 đến 12.5).
 - Nón có thắng khi $k = 3$ không, trước mọi mặt chứ không chỉ trước các đường cong? Câu trả lời là có (Mục 12.6).
 
-Con số $8$ khi đó quyết định một câu hỏi trông có vẻ khác: những hàm nào trên toàn bộ $\mathbb{R}^m$ có đồ thị với diện tích nhỏ nhất (Mục 12.7)?
+Con số $8$ khi đó quyết định một câu hỏi trông có vẻ khác: những hàm nào trên toàn bộ $\mathbb{R}^m$ có đồ thị đạt diện tích nhỏ nhất (Mục 12.7)?
 
 ::: check chk:scon-opening
 1. Siêu mặt nào của $\mathbb{R}^4$ ứng với đoạn thẳng $\{ 1 \} \times (0, 1)$ trong góc phần tư, và diện tích của nó là bao nhiêu?

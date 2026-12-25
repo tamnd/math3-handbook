@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Ta đến với định lý chính của cuốn sách này. Hai kết quả của Chương 11 đưa tính chính quy của mọi tập cực tiểu hóa về một câu hỏi về nón. Mục 12.4 trả lời câu hỏi đó.
 
-Ta nhắc lại các nón của Chương 11. Một *nón cực tiểu hóa kỳ dị* trong $\mathbb{R}^k$ là một tập cực tiểu hóa chu vi $C$ trong $\mathbb{R}^k$ mà là một nón có đỉnh $0$ và có $0 \in \operatorname{sing} C$.
+Ta nhắc lại các nón của Chương 11. Một *nón cực tiểu hóa kỳ dị* trong $\mathbb{R}^k$ là một tập cực tiểu hóa chu vi $C$ trong $\mathbb{R}^k$ đồng thời là một nón có đỉnh $0$ và có $0 \in \operatorname{sing} C$.
 
 ::: proposition prop:scon-no-cone (Không có nón kỳ dị dưới số chiều tám) {lean="none: Mathlib has no sets of finite perimeter"}
 Với $2 \le k \le 7$, không có nón cực tiểu hóa kỳ dị nào trong $\mathbb{R}^k$.
@@ -46,7 +46,7 @@ Cận cho số chiều của tập kỳ dị của một tập cực tiểu hóa
 
 Định lý này có một danh sách tác giả dài: De Giorgi và Reifenberg cho các kết quả chính quy đầu tiên, Fleming, De Giorgi, Almgren và Simons cho các nón, và Federer cho số chiều của tập kỳ dị [@dephilippispaolini2009; @fleming1962; @degiorgi1965; @almgren1966; @simons1968; @federer1970]. Ta hãy điểm lại phần nào của chứng minh làm việc gì.
 
-- Định lý về độ dôi nhỏ (@thm:mnsr-epsilon) nói rằng một biên gần phẳng trong một hình cầu thì trơn trong một hình cầu nhỏ hơn. Vậy một điểm kỳ dị là một điểm mà ở đó không độ phóng đại nào trông phẳng.
+- Định lý về độ dôi nhỏ (@thm:mnsr-epsilon) nói rằng một biên gần phẳng trong một hình cầu thì trơn trong một hình cầu nhỏ hơn. Vậy một điểm kỳ dị là một điểm mà ở đó không ảnh phóng to nào trông phẳng.
 - Tính đơn điệu và tính compact (@thm:mnsr-cones) biến các ảnh phóng to tại một điểm thành các nón cực tiểu hóa.
 - Phép giảm số chiều loại bỏ mọi điểm kỳ dị của nón trừ đỉnh.
 - Tính ổn định và đồng nhất thức Simons loại bỏ đỉnh, với $n \le 7$.

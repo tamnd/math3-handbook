@@ -31,7 +31,7 @@ $$ \delta_l A_{ij} - \delta_i A_{lj} = \nu_l (A^2)_{ij} - \nu_i (A^2)_{lj} . $$ 
 :::
 
 ::: proof
-Thác triển $f$ và $\nu$ ra một lân cận của một mảnh của $M$ sao cho chúng là hằng trên các đường pháp tuyến. Khi đó $\delta_j f = \partial_j f$ trên $M$, và $\nu_l \partial_l f = 0$ trong toàn bộ lân cận. Ta lấy đạo hàm của phương trình sau và được $\nu_l \partial_j \partial_l f = - \partial_j \nu_l \, \partial_l f = - A_{jl} \delta_l f$ trên $M$. Hàm $\partial_j f$ không nhất thiết là hằng trên các đường pháp tuyến, nên
+Thác triển $f$ và $\nu$ ra một lân cận của một mảnh của $M$ sao cho chúng là hằng trên các đường pháp tuyến. Khi đó $\delta_j f = \partial_j f$ trên $M$, và $\nu_l \partial_l f = 0$ trong toàn bộ lân cận. Ta lấy đạo hàm của phương trình cuối và được $\nu_l \partial_j \partial_l f = - \partial_j \nu_l \, \partial_l f = - A_{jl} \delta_l f$ trên $M$. Hàm $\partial_j f$ không nhất thiết là hằng trên các đường pháp tuyến, nên
 
 $$ \delta_i \delta_j f = \partial_i \partial_j f - \nu_i \nu_l \partial_l \partial_j f = \partial_i \partial_j f + \nu_i A_{jl} \delta_l f . $$
 
@@ -67,7 +67,7 @@ $$ \frac12 \Delta \lvert A \rvert^2 = \lvert \nabla A \rvert^2 - \lvert A \rvert
 Chứng minh tính $A_{ij} \Delta A_{ij}$ và chuyển chỗ các đạo hàm bằng @lem:scon-commutator. Ta viết $\operatorname{tr} A^4 = (A^2)_{ij} (A^2)_{ij}$.
 
 ::: proof
-*Bước 1.* Ta chứng minh $A_{ij} \, \Delta A_{ij} = - \lvert A \rvert^4 - 2 \operatorname{tr} A^4$. Theo @eq:scon-codazzi
+*Bước 1.* Ta chứng minh $A_{ij} \, \Delta A_{ij} = - \lvert A \rvert^4 - 2 \operatorname{tr} A^4$. Theo @eq:scon-codazzi, ta có
 
 $$ A_{ij} \Delta A_{ij} = A_{ij} \, \delta_l \delta_l A_{ij} = A_{ij} \, \delta_l \bigl( \delta_i A_{lj} + \nu_l (A^2)_{ij} - \nu_i (A^2)_{lj} \bigr) . $$ {#eq:scon-three-terms}
 
@@ -87,7 +87,7 @@ $$ A_{ij} \, \delta_l \delta_i A_{lj} = A_{ij} \, \delta_i \delta_l A_{lj} + A_{
 Nếu không có hạng tử $\lvert A \rvert^4$, hàm $\lvert A \rvert^2$ sẽ là điều hòa dưới. Hạng tử này chống lại điều đó, và độ lớn của $\lvert \nabla A \rvert$ là yếu tố quyết định. Trên một nón, ta biết một phần của $\nabla A$.
 
 ::: lemma lem:scon-cone-gradient (Gradient trên một nón) {lean="none: Mathlib has no second fundamental form of a hypersurface"}
-Cho $M \subset \mathbb{R}^n \setminus \{0\}$ là một siêu mặt cực tiểu với $\lambda M = M$ với mọi $\lambda > 0$, và đặt $r = \lvert x \rvert$. Khi đó trên $M$
+Cho $M \subset \mathbb{R}^n \setminus \{0\}$ là một siêu mặt cực tiểu thỏa mãn $\lambda M = M$ với mọi $\lambda > 0$, và đặt $r = \lvert x \rvert$. Khi đó trên $M$, ta có
 
 $$ \lvert A \rvert^2 \, \lvert \nabla A \rvert^2 \ge \frac14 \bigl\lvert \nabla \lvert A \rvert^2 \bigr\rvert^2 + \frac{2}{r^2} \lvert A \rvert^4 . $$ {#eq:scon-cone-gradient}
 
@@ -110,12 +110,12 @@ $$ \frac14 \bigl\lvert \nabla \lvert A \rvert^2 \bigr\rvert^2 \le \frac{1}{r^2} 
 
 Số $2$ ở vế phải là $3 - 1$. Hướng bán kính xuất hiện ba lần trong $\nabla A$ và một lần trong $\nabla \lvert A \rvert$. Phần lợi ích đến từ tính đối xứng trong phương trình Codazzi.
 
-::: example ex:scon-identity-cone (Đồng nhất thức trên nón trên $S^k \times S^k$)
+::: example ex:scon-identity-cone (Đồng nhất thức cho nón trên $S^k \times S^k$)
 Ở đây $\lvert A \rvert^2 = \frac{c}{r^2}$ với $c = 2k$, và $M$ có số chiều $m = 2k + 1$. Toán tử Laplace của một nón tác động lên một hàm của $r$ như là $f'' + \frac{m-1}{r} f'$. Vậy $\frac12 \Delta \lvert A \rvert^2 = \frac{c}{2} \, (6 - 2(m-1)) \, r^{-4} = c \, (4 - m) \, r^{-4}$. Đồng nhất thức cho $\lvert \nabla A \rvert^2 = \bigl( c (4 - m) + c^2 \bigr) r^{-4} = 3 c \, r^{-4}$, vì $4 - m + c = 3$. Trong bổ đề, đây là trường hợp $T = 0$, với dấu bằng.
 :::
 
 ::: check chk:scon-simons-identity
-1. Chứng minh rằng @eq:scon-translation đúng trên mặt cầu đơn vị, mặc dù $H \ne 0$ ở đó. Chứng minh cho hạng tử nào với một $H$ tổng quát?
+1. Chứng minh rằng @eq:scon-translation đúng trên mặt cầu đơn vị, mặc dù $H \ne 0$ ở đó. Với một $H$ tổng quát, chứng minh đó cho ra hạng tử nào?
 2. Vì sao $\delta_1 A_{1b} = 0$ trên một nón?
 3. Một siêu mặt cực tiểu có $\lvert A \rvert$ hằng. @eq:scon-simons cho gì đối với $\lvert \nabla A \rvert^2$?
 :::

@@ -43,7 +43,7 @@ Cho $\varphi \in C_c^1(M)$. Ta dời mỗi điểm $x$ của $M$ dọc theo đư
 $$ a(t) = \int_{M'} J F_t . $$
 
 ::: figure fig:scon-variation {fig=n20-scon-variation width=0.95}
-(a) Một mảnh của mặt dây xích nhìn theo biên dạng và một biến đổi nhỏ của nó theo pháp tuyến. (b) Phần thay đổi của diện tích tới bậc hai, $\frac{t^2}{2} Q(\varphi)$, với một bướu hẹp và với một bướu rộng. Cả hai parabol có hệ số góc $0$ tại $t = 0$.
+(a) Biên dạng của một mảnh mặt dây xích và một biến đổi nhỏ của nó theo pháp tuyến. (b) Phần thay đổi của diện tích tới bậc hai, $\frac{t^2}{2} Q(\varphi)$, với một bướu hẹp và với một bướu rộng. Cả hai parabol có hệ số góc $0$ tại $t = 0$.
 :::
 
 ::: theorem thm:scon-second-variation (Biến phân bậc nhất và bậc hai) {lean="none: Mathlib has no second fundamental form of a hypersurface"}
@@ -94,10 +94,10 @@ Giá của $\varphi$ là một tập con compact của $\operatorname{reg} E$. V
 
 ## Phép thử tính ổn định cho các nón
 
-Một *nón* có đỉnh $0$ là một tập $S$ với $\lambda S = S$ với mọi $\lambda > 0$. Cho $\Sigma$ là một siêu mặt compact khác rỗng, không có biên, của mặt cầu đơn vị $S^{n-1}$. Nón trên nó, bỏ đi đỉnh, là $M = \{ r \sigma : r > 0, \sigma \in \Sigma \}$. Pháp tuyến $\nu$ là hằng dọc theo mỗi tia, nên hướng bán kính có độ cong chính $0$, và $\lvert A \rvert^2$ là $r^{-2}$ nhân với một hàm của $\sigma$. Trong tọa độ cực, độ đo của $M$ là $r^{n-2} \, dr \, d\sigma$.
+Một *nón* có đỉnh $0$ là một tập $S$ thỏa mãn $\lambda S = S$ với mọi $\lambda > 0$. Cho $\Sigma$ là một siêu mặt compact khác rỗng, không có biên, của mặt cầu đơn vị $S^{n-1}$. Nón trên nó, bỏ đi đỉnh, là $M = \{ r \sigma : r > 0, \sigma \in \Sigma \}$. Pháp tuyến $\nu$ là hằng dọc theo mỗi tia, nên hướng bán kính có độ cong chính $0$, và $\lvert A \rvert^2$ là $r^{-2}$ nhân với một hàm của $\sigma$. Trong tọa độ cực, độ đo của $M$ là $r^{n-2} \, dr \, d\sigma$.
 
 ::: proposition prop:scon-cone-stability (Tính ổn định của các nón có độ cong hằng) {lean="none: Mathlib has no second fundamental form of a hypersurface"}
-Cho $n \ge 3$, và cho $M \subset \mathbb{R}^n$ là một nón cực tiểu trên $\Sigma$ như ở trên, với $\lvert A \rvert^2 = \frac{c}{r^2}$ với một hằng số $c \ge 0$. Khi đó $M$ là ổn định khi và chỉ khi
+Cho $n \ge 3$, và cho $M \subset \mathbb{R}^n$ là một nón cực tiểu trên $\Sigma$ như ở trên, trong đó $\lvert A \rvert^2 = \frac{c}{r^2}$ với một hằng số $c \ge 0$. Khi đó $M$ là ổn định khi và chỉ khi
 
 $$ c \le \Bigl( \frac{n - 3}{2} \Bigr)^2 . $$ {#eq:scon-hardy}
 :::

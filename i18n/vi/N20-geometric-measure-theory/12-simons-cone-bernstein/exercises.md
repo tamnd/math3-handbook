@@ -29,7 +29,7 @@ Mặt dây xích là mặt $(\cosh t \cos \alpha, \cosh t \sin \alpha, t)$ trong
 :::
 
 ::: exercise exr:scon-graphs-stable {level=2}
-Cho $M$ là một siêu mặt cực tiểu với một hàm $w > 0$ thuộc lớp $C^2$ và $\Delta w + \lvert A \rvert^2 w = 0$. Chứng minh rằng $M$ ổn định. Suy ra rằng đồ thị của một nghiệm của phương trình mặt cực tiểu trên một tập mở là ổn định. Gợi ý: viết $\varphi = w \eta$.
+Cho $M$ là một siêu mặt cực tiểu, trên đó có một hàm $w > 0$ thuộc lớp $C^2$ thỏa mãn $\Delta w + \lvert A \rvert^2 w = 0$. Chứng minh rằng $M$ ổn định. Suy ra rằng đồ thị của một nghiệm của phương trình mặt cực tiểu trên một tập mở là ổn định. Gợi ý: viết $\varphi = w \eta$.
 :::
 
 ::: exercise exr:scon-product-cone {level=2}

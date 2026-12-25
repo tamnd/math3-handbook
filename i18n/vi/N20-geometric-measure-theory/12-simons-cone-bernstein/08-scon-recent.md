@@ -10,12 +10,12 @@ Mục này phát biểu các kết quả mà không chứng minh. Với mỗi k�
 
 ## Các siêu mặt ổn định và đầy đủ
 
-Định lý Bernstein nói về các đồ thị, và các đồ thị là ổn định (@exr:scon-graphs-stable). Ta có thể thay “đồ thị” bằng “ổn định” không? Cho $M$ là một siêu mặt cực tiểu đầy đủ, liên thông của $\mathbb{R}^n$ với một trường pháp tuyến đơn vị, không nhất thiết được nhúng. *Đầy đủ* có nghĩa là mọi đường trắc địa của $M$ có thể kéo dài ra mọi thời điểm. Giả sử $M$ thỏa mãn bất đẳng thức ổn định @eq:scon-stability. Có phải $M$ nhất thiết là một siêu phẳng không?
+Định lý Bernstein nói về các đồ thị, và các đồ thị là ổn định (@exr:scon-graphs-stable). Ta có thể thay “đồ thị” bằng “ổn định” không? Cho $M$ là một siêu mặt cực tiểu đầy đủ, liên thông của $\mathbb{R}^n$ với một trường pháp tuyến đơn vị, không nhất thiết được nhúng. *Đầy đủ* có nghĩa là mọi đường trắc địa của $M$ có thể kéo dài cho mọi giá trị của thời gian. Giả sử $M$ thỏa mãn bất đẳng thức ổn định @eq:scon-stability. Có phải $M$ nhất thiết là một siêu phẳng không?
 
 - Với $n = 3$, câu trả lời là có. Do Carmo và Peng và, một cách độc lập, Fischer-Colbrie và Schoen đã chứng minh điều đó [@docarmopeng1979; @fischercolbrieschoen1980].
 - Với $n = 4$, câu trả lời là có, theo Chodosh và Li [@chodoshli2024]. Họ đưa ra một chứng minh thứ hai [@chodoshli2023], và Catino, Mastrolia và Roncoroni đưa ra một chứng minh bằng một phép biến đổi bảo giác của mêtric [@catinomastroliaroncoroni2024].
 - Với $n = 5$, câu trả lời là có, theo Chodosh, Li, Minter và Stryker, công bố năm 2026 [@chodoshlimintstryker2026].
-- Với $n = 6$, một bản thảo của Mazet vào tháng 5 năm 2024 tuyên bố rằng câu trả lời là có [@mazet2024]. Chúng tôi không tìm thấy thông tin nào về việc nó được đăng trên một tạp chí.
+- Với $n = 6$, một bản thảo của Mazet vào tháng 5 năm 2024 tuyên bố rằng câu trả lời là có [@mazet2024]. Ta không tìm thấy thông tin nào về việc nó được đăng trên một tạp chí.
 - Với $n = 7$, một bản thảo của Hong, Li và Wang vào tháng 9 năm 2026, với phiên bản thứ tư vào ngày 24 tháng 12 năm 2026, tuyên bố rằng câu trả lời là có [@hongliwang2026].
 - Với $n \ge 8$, câu trả lời là không. Nghiệm trong @rem:scon-nonaffine cho một phản ví dụ với $n = 9$, và các mặt trơn trong @fig:scon-foliation cho một phản ví dụ với $n = 8$. Chúng là biên của các tập cực tiểu hóa chu vi [@bombieri1969; @hardtsimon1985], nên chúng ổn định. Tích với các đường thẳng cho một phản ví dụ với mỗi $n$ lớn hơn.
 
@@ -23,7 +23,7 @@ Chỗ khó là diện tích. Nếu phần của $M$ trong một hình cầu bán
 
 ## Các điểm kỳ dị và các biến đổi nhỏ
 
-Với $n = 8$, các điểm kỳ dị của các tập cực tiểu hóa có tồn tại, nhưng chúng hiếm. Hardt và Simon chứng minh cho các tập cực tiểu hóa trong $\mathbb{R}^8$ rằng một thay đổi nhỏ của dữ kiện biên làm mất các điểm kỳ dị [@hardtsimon1985]. Smale chứng minh kết quả tương ứng cho các lớp đồng điều trong các đa tạp có số chiều $8$, với một thay đổi nhỏ của mêtric [@smale1993]. Chodosh, Mantoulidis và Schulze mở rộng cả hai kết quả sang các số chiều $9$ và $10$, công bố năm 2026 [@chodoshmantoulidisschulze2026]. Một bản thảo của các tác giả này cùng với Wang vào tháng 6 năm 2025 tuyên bố kết quả cho số chiều $11$ [@chodoshmantoulidisschulzewang2025]. Tính tới tháng 12 năm 2026, theo chỗ chúng tôi biết, các thay đổi nhỏ có thể làm mất các điểm kỳ dị trong mọi số chiều hay không vẫn là một câu hỏi mở.
+Với $n = 8$, các điểm kỳ dị của các tập cực tiểu hóa có tồn tại, nhưng chúng hiếm. Hardt và Simon chứng minh cho các tập cực tiểu hóa trong $\mathbb{R}^8$ rằng một thay đổi nhỏ của dữ kiện biên làm mất các điểm kỳ dị [@hardtsimon1985]. Smale chứng minh kết quả tương ứng cho các lớp đồng điều trong các đa tạp có số chiều $8$, với một thay đổi nhỏ của mêtric [@smale1993]. Chodosh, Mantoulidis và Schulze mở rộng cả hai kết quả sang các số chiều $9$ và $10$, công bố năm 2026 [@chodoshmantoulidisschulze2026]. Một bản thảo của các tác giả này cùng với Wang vào tháng 6 năm 2025 tuyên bố kết quả cho số chiều $11$ [@chodoshmantoulidisschulzewang2025]. Tính tới tháng 12 năm 2026, theo những gì ta biết, các thay đổi nhỏ có thể làm mất các điểm kỳ dị trong mọi số chiều hay không vẫn là một câu hỏi mở.
 
 ## Hình dạng của tập kỳ dị
 

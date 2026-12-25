@@ -10,7 +10,7 @@ Cho $n = 2k + 2$, và đặt
 
 $$ E = \{ (x, y) \in \mathbb{R}^{k+1} \times \mathbb{R}^{k+1} : \lvert x \rvert < \lvert y \rvert \} . $$ {#eq:scon-simons-set}
 
-Biên của $E$ là **nón Simons** $\{ \lvert x \rvert = \lvert y \rvert \}$ trên $S^k \times S^k$. Simons chứng minh vào năm 1968 rằng nó ổn định với $k = 3$. Một năm sau, Bombieri, De Giorgi và Giusti chứng minh rằng nó có diện tích nhỏ nhất [@bombieri1969]. Ta trình bày chứng minh của De Philippis và Paolini [@dephilippispaolini2009], chỉ cần một trường vectơ tường minh.
+Biên của $E$ là **nón Simons** $\{ \lvert x \rvert = \lvert y \rvert \}$ trên $S^k \times S^k$. Simons chứng minh vào năm 1968 rằng nó ổn định với $k = 3$. Một năm sau, Bombieri, De Giorgi và Giusti chứng minh rằng nó có diện tích nhỏ nhất [@bombieri1969]. Ta trình bày chứng minh của De Philippis và Paolini [@dephilippispaolini2009]; chứng minh này chỉ cần một trường vectơ tường minh.
 
 ## Một trường có dấu
 
@@ -50,7 +50,7 @@ và số này ít nhất bằng $0$ với $k \ge 3$. Khi đó $\operatorname{div
 Cho $k = 3$, $\lvert x \rvert = 2$ và $\lvert y \rvert = 1$. Khi đó $s = 5$, $p = 4$ và $\lvert \nabla f \rvert^2 = 65$. Vế phải của @eq:scon-divergence-field là $3 \cdot 5 \cdot (75 - 48) = 405$. Vậy $\operatorname{div} \xi = 405 / 65^{3/2} = 0.7728$. Tại một điểm có $\lvert x \rvert = 1$ và $\lvert y \rvert = 2$, nó là $-0.7728$.
 :::
 
-@fig:scon-field cho thấy trường này trong góc phần tư. Với $k = 3$, cận @eq:scon-sign là $0$, và nó đạt được trên nón. Với $k = 2$, dấu ngoặc âm ở gần nón, và trường có dấu sai ở đó (@exr:scon-field-fails).
+@fig:scon-field cho thấy trường này trong góc phần tư. Với $k = 3$, cận @eq:scon-sign là $0$, và nó đạt được trên nón. Với $k = 2$, biểu thức trong ngoặc âm ở gần nón, và trường có dấu sai ở đó (@exr:scon-field-fails).
 
 ::: figure fig:scon-field {fig=n20-scon-field width=0.7}
 Trường $\xi$ với $k = 3$ trong góc phần tư. Trên đường chéo, nó là pháp tuyến ngoài của $E$, miền nằm phía trên đường chéo. Độ đậm của nền cho thấy độ lớn của divergence: nó dương ở phía dưới đường chéo và âm ở phía trên.
@@ -85,7 +85,7 @@ $$ \int \eta \zeta_\varepsilon \, d \lvert D 1_E \rvert \le \int \eta \, d \lver
 Chứng minh xử lý cùng một lúc các tập $F$ nằm trong $E$, nằm ngoài $E$ và hỗn hợp, vì divergence có dấu đúng ở mỗi phía. Nếu chỉ có dấu ở một phía, trường chỉ so sánh $E$ với các tập ở một phía.
 
 ::: corollary cor:scon-sharp (Số chiều tám là tốt nhất) {lean="none: Mathlib has no sets of finite perimeter"}
-Trong $\mathbb{R}^8$ có một tập cực tiểu hóa chu vi với đúng một điểm kỳ dị. Với mỗi $n \ge 9$, có một tập cực tiểu hóa chu vi trong $\mathbb{R}^n$ mà tập kỳ dị là một không gian con tuyến tính có số chiều $n - 8$. Với $k = 1$ và $k = 2$, tập $E$ không phải là một tập cực tiểu hóa chu vi.
+Trong $\mathbb{R}^8$ có một tập cực tiểu hóa chu vi với đúng một điểm kỳ dị. Với mỗi $n \ge 9$, có một tập cực tiểu hóa chu vi trong $\mathbb{R}^n$ mà tập kỳ dị của nó là một không gian con tuyến tính có số chiều $n - 8$. Với $k = 1$ và $k = 2$, tập $E$ không phải là một tập cực tiểu hóa chu vi.
 :::
 
 ::: proof
@@ -99,7 +99,7 @@ Vậy các khẳng định 2 và 3 của @thm:scon-regularity không thể cải
 Trường này cũng chứng minh điều mà bảng ở Mục 12.1 gợi ra. Một chứng minh trực tiếp trong mặt phẳng chỉ dùng định lý Gauss.
 
 ::: proposition prop:scon-curves (Không đường cong nào thắng đường chéo) {lean="none: Mathlib has no weighted length of curves"}
-Cho $k \ge 3$. Mỗi đường cong thuộc lớp $C^1$ từng khúc trong góc phần tư đóng từ $(1, 1)$ tới một điểm của một trong hai trục có $\int_\gamma (uv)^k \, ds \ge \frac{\sqrt2}{2k+1}$.
+Cho $k \ge 3$. Mỗi đường cong thuộc lớp $C^1$ từng khúc trong góc phần tư đóng từ $(1, 1)$ tới một điểm của một trong hai trục thỏa mãn $\int_\gamma (uv)^k \, ds \ge \frac{\sqrt2}{2k+1}$.
 :::
 
 ::: proof
