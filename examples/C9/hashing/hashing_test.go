@@ -3,7 +3,9 @@ package hashing
 import (
 	"crypto/sha256"
 	"encoding/hex"
+	"math/bits"
 	"math/rand"
+	"strings"
 	"testing"
 )
 
@@ -70,6 +72,56 @@ func TestToyExtension(t *testing.T) {
 		full := append(append(append([]uint64{}, b...), uint64(len(b))), y...)
 		if ToyExtend(ToyHash(b), len(b), y) != ToyHash(full) {
 			t.Fatalf("extension %d fails", i)
+		}
+	}
+}
+
+func TestMerkleExample(t *testing.T) {
+	var leaves [][]byte
+	for _, c := range "abcdefgh" {
+		leaves = append(leaves, []byte(string(c)))
+	}
+	root := MerkleRoot(leaves)
+	same(t, "root", hex.EncodeToString(root[:]),
+		"a5dac6b1ff1dca13dcf9423dcbf1bbb4dbce7e8cbf7f4c014cf40c6c8171a2bd")
+	proof := MerkleProof(leaves, 5)
+	var got []string
+	for _, p := range proof {
+		got = append(got, hex.EncodeToString(p[:4]))
+	}
+	same(t, "proof of f", strings.Join(got, " "), "2824a7cc 49dac0ee 33376a3b")
+	if !MerkleVerify(root, 5, []byte("f"), proof) || MerkleVerify(root, 5, []byte("F"), proof) {
+		t.Fatal("the proof of the leaf f does not behave")
+	}
+}
+
+func TestMerkleRandom(t *testing.T) {
+	rng := rand.New(rand.NewSource(9))
+	for trial := 0; trial < 1000; trial++ {
+		n := 1 << rng.Intn(7)
+		leaves := make([][]byte, n)
+		for i := range leaves {
+			leaves[i] = make([]byte, 1+rng.Intn(40))
+			for k := range leaves[i] {
+				leaves[i][k] = byte(rng.Intn(256))
+			}
+		}
+		root := MerkleRoot(leaves)
+		i := rng.Intn(n)
+		proof := MerkleProof(leaves, i)
+		if len(proof) != bits.Len(uint(n))-1 || !MerkleVerify(root, i, leaves[i], proof) {
+			t.Fatalf("trial %d: a correct proof fails", trial)
+		}
+		if n > 1 && string(leaves[i]) != string(leaves[i^1]) && MerkleVerify(root, i^1, leaves[i], proof) {
+			t.Fatalf("trial %d: a proof passes at the wrong place", trial)
+		}
+		old := append([]byte{}, leaves[i]...)
+		leaves[i][rng.Intn(len(leaves[i]))] ^= byte(1 + rng.Intn(255))
+		if MerkleRoot(leaves) == root || MerkleVerify(root, i, leaves[i], proof) {
+			t.Fatalf("trial %d: a changed leaf keeps the root", trial)
+		}
+		if !MerkleVerify(root, i, old, proof) {
+			t.Fatalf("trial %d: the old leaf fails", trial)
 		}
 	}
 }
