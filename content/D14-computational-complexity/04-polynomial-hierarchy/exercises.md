@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:phie-three-problems {level=1}
-Write each problem with its quantifiers over words of polynomial length and a matrix in $\mathrm{P}$, and give the level: (a) the graph $G$ has a cycle through all vertices; (b) the formula $\varphi$ in disjunctive normal form is true for all assignments; (c) no formula with fewer symbols than $\varphi$ has the same value as $\varphi$ for all assignments.
+Write each problem with its quantifiers over words of polynomial length and a matrix in $\mathrm{P}$, and give the level. (a) The graph $G$ has a cycle through all vertices. (b) The formula $\varphi$ in disjunctive normal form is true for all assignments. (c) No formula with fewer symbols than $\varphi$ has the same value as $\varphi$ for all assignments.
 :::
 
 ::: exercise exr:phie-sigma-one {level=1}

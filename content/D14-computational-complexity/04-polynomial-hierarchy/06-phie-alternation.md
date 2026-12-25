@@ -2,10 +2,9 @@
 title: Alternation
 ---
 
-A nondeterministic machine makes guesses for a player who wants it to accept. An alternating machine also makes guesses for a second player who wants it to reject. With $k$ turns in polynomial time this gives $\Sigma_k^p$ (@rem:phie-blocks), and with any number of turns it gives $\mathrm{PSPACE}$.
+A nondeterministic machine makes guesses for a player who wants it to accept. An alternating machine also makes guesses for a second player who wants it to reject. In polynomial time $k$ turns give $\Sigma_k^p$ (@rem:phie-blocks), and any number of turns gives $\mathrm{PSPACE}$.
 
 ## Alternating machines
-
 
 
 ::: definition def:phie-alternating (Alternating machine) {lean="none: Mathlib has no such machines"}
@@ -15,25 +14,23 @@ An *alternating machine* is a nondeterministic machine of @def:tihi-ntime, with 
 2. a configuration with an existential state is in $\mathcal{A}$ if at least one of its children is in $\mathcal{A}$;
 3. a configuration with a universal state is in $\mathcal{A}$ if both of its children are in $\mathcal{A}$.
 
-The machine *accepts* $x$ if its start configuration is in $\mathcal{A}$. It *uses time* $T$ if on each input of length $n$ every path halts within $T(n)$ steps, and it *uses space* $S$ if every path halts and visits at most $S(n)$ cells of the work tapes. $\mathrm{ATIME}(T)$ and $\mathrm{ASPACE}(S)$ are the classes of the sets that an alternating machine decides in time $c \, T$ and in space $c \, S$, for a constant $c$. Let
+The machine *accepts* $x$ if its start configuration is in $\mathcal{A}$. It *uses time* $T$ if on each input of length $n$ every path halts within $T(n)$ steps. It *uses space* $S$ if every path halts and visits at most $S(n)$ cells of the work tapes. $\mathrm{ATIME}(T)$ and $\mathrm{ASPACE}(S)$ are the classes of the sets that an alternating machine decides in time $c \, T$ and in space $c \, S$, for a constant $c$. Let
 $$ \mathrm{AP} = \bigcup_{k \geq 1} \mathrm{ATIME}(n^k) , \qquad \mathrm{AL} = \mathrm{ASPACE}(\log n) , \qquad \mathrm{APSPACE} = \bigcup_{k \geq 1} \mathrm{ASPACE}(n^k) . $$
 :::
 
-This is the [[alternating-turing-machine|**alternating Turing machine**]] of Chandra, Kozen and Stockmeyer (@chandrakozenstockmeyer1981). The least set exists: it is the intersection of all sets with the three properties. If all states are existential, the machine accepts exactly if some path ends in $q_{\mathrm{acc}}$, as in @def:tihi-ntime. If all paths halt, the runs on $x$ form a finite tree, and $\mathcal{A}$ is computed from the leaves up.
-
-The least set also gives a meaning to paths that never halt. For a time-constructible $T$, a machine may run a clock (@lem:tihi-clock) and reject when $c \, T(n)$ steps have passed. Then all its paths halt. All machines built below halt on every path without a clock.
+This is the [[alternating-turing-machine|**alternating Turing machine**]] of Chandra, Kozen and Stockmeyer (@chandrakozenstockmeyer1981). The least set exists: it is the intersection of all sets with the three properties. If all states are existential, the machine accepts exactly if some path ends in $q_{\mathrm{acc}}$. If all paths halt, the runs on $x$ form a finite tree, and $\mathcal{A}$ is computed from the leaves up. All machines built below halt on every path.
 
 ::: example ex:phie-mod-three (Ones divisible by 3 in logarithmic space)
 Let $A$ be the set of words in which the number of ones is divisible by $3$. An alternating machine works with *claims* $(i, j, r)$: "the letters $x_i \cdots x_{j-1}$ contain $r$ ones, modulo $3$". It starts with the claim $(1, n + 1, 0)$. For a claim with $j \leq i + 1$ it reads the letter $x_i$, or no letter if $j = i$, and it accepts if the claim is right. Otherwise let $h = \lfloor (i + j)/2 \rfloor$. In an existential state the machine guesses $r_1 \in \{0, 1, 2\}$, and in a universal state it chooses one of the claims $(i, h, r_1)$ and $(h, j, r - r_1 \bmod 3)$.
 
-The work tapes hold $i$, $j$, $h$ and $r$, which is $O(\log n)$ cells. By induction on $j - i$, the claim $(i, j, r)$ is accepted exactly if it is right: if it is right, the true value of $r_1$ makes both new claims right, and if it is wrong, every value of $r_1$ makes at least one new claim wrong. @fig:phie-alternation shows the tree for $x = 1011$.
+The work tapes hold $i$, $j$, $h$ and $r$, which is $O(\log n)$ cells. By induction on $j - i$, the claim $(i, j, r)$ is accepted exactly if it is right. If it is right, the true value of $r_1$ makes both new claims right. If it is wrong, every value of $r_1$ makes at least one new claim wrong. @fig:phie-alternation shows the tree for $x = 1011$.
 :::
 
 ::: figure fig:phie-alternation {fig=d14-phie-alternation width=0.95}
-The game tree of the machine of @ex:phie-mod-three on $x = 1011$. Each existential node guesses the number $r_1$ of ones in the left half, and each universal node checks both halves. The tree shows only the right guesses; each leaf reads one letter. All leaves accept, since $1011$ has three ones.
+The game tree of @ex:phie-mod-three for $x = 1011$. Each existential node guesses the number $r_1$ of ones in the left half, and each universal node checks both halves. The tree shows only the right guesses, and all leaves accept, since $1011$ has three ones.
 :::
 
-The proofs below have the same shape: one player cuts a claim into smaller claims, and the other player checks one of them.
+The proofs below have the same shape: one player cuts a claim into smaller claims, and the other checks one of them.
 
 ## Time and space
 
@@ -48,45 +45,43 @@ Let $T$ be time-constructible, and let $S$ be space-constructible with $S(n) \ge
 @fig:phie-square shows the theorem for the usual classes. A time-constructible $T$ has $T(n) \geq n + 1$ (@def:tihi-constructible).
 
 ::: proof
-*Part 1.* Let an alternating machine $M$ decide $A$ in time $c \, T$, with $k$ work tapes. A deterministic machine $D$ evaluates the tree of $M$ on $x$ from the leaves up, depth first. One work tape holds the word $b$ of the choices from the start to the current node, at most $c \, T(n)$ letters, and for each letter one more bit with the value of the child already done. To find the configuration of a node, $D$ runs $M$ from the start with the choices $b$ on $k$ further tapes, and erases them afterwards. These runs take at most $c \, T(n)$ steps and so visit at most $k (c \, T(n) + 1)$ cells. When the value of a node is known, $D$ goes back to its parent and combines the values by "or" for an existential node and "and" for a universal node. The space is $O(T(n))$.
+*Part 1.* We write $T$ and $S$ for $T(n)$ and $S(n)$. Let an alternating machine $M$ decide $A$ in time $c \, T$. A deterministic machine $D$ evaluates the tree of $M$ on $x$ from the leaves up, depth first. One work tape holds the word $b$ of the choices from the start to the current node, and for each letter of $b$ one bit with the value of the child already done. To find the configuration of a node, $D$ runs $M$ from the start with the choices $b$ on further tapes. This run visits $O(T)$ cells, and $D$ erases them afterwards. When the value of a node is known, $D$ goes back to its parent and combines the values by "or" for an existential node and "and" for a universal node. The space is $O(T)$.
 
-*Part 2.* Let a deterministic machine $M$ decide $A$ in space $c \, T$. We may let $M$ erase its tapes and move its heads to cell $0$ before it accepts, so that it has one accepting configuration $C_{\mathrm{acc}}$. As in the proof of @thm:spcx-space-time, a configuration of $M$ on $x$ is a word of one length $m = O(T(n))$; the position of the input head needs $\ell(n + 2) \leq T(n)$ letters. By @lem:spcx-configurations, $M$ halts within $2^{i_0}$ steps for some $i_0 = O(T(n))$. The alternating machine $M'$ has tapes for three configurations and one for a number $i$. It computes $\operatorname{bin}(T(n))$ in time $O(T(n))$, then $m$ and $i_0$, and runs the procedure Reach of @thm:spcx-savitch with alternation:
+*Part 2.* Let a deterministic machine $M$ decide $A$ in space $c \, T$. We may let $M$ erase its tapes and move its heads to cell $0$ before it accepts, so that it has one accepting configuration $C_{\mathrm{acc}}$. As in the proof of @thm:spcx-space-time, a configuration of $M$ on $x$ is a word of one length $m = O(T)$; the position of the input head needs $\ell(n + 2) \leq T$ letters. By @lem:spcx-configurations, $M$ halts within $2^{i_0}$ steps for some $i_0 = O(T)$. The alternating machine $M'$ computes $T$, $m$ and $i_0$ in time $O(T)$, and runs the procedure Reach of @thm:spcx-savitch with alternation:
 
 Reach($C$, $D$, $i$): if $i = 0$, accept if $C = D$ or if $C$ is a configuration and $D$ follows from it in one step. If $i > 0$, guess a word $E$ of length $m$ in existential states; then choose in a universal state between $(C, E)$ and $(E, D)$, and continue with this pair and $i - 1$.
 
-By induction on $i$, $M'$ accepts at Reach($C$, $D$, $i$) exactly if $M$ has a path with at most $2^i$ steps from $C$ to $D$. So $M'$ accepts at Reach($C_{\mathrm{start}}$, $C_{\mathrm{acc}}$, $i_0$) exactly if $x \in A$. Unlike Savitch's procedure, $M'$ keeps no stack: the universal choice replaces the two calls one after the other. Each level writes $E$ and copies one pair, in time $O(m)$, and there are $i_0$ levels. At a leaf, $M'$ moves its input head to the position in $C$, in time $O(n + m)$, and compares. So every path halts within $O(T(n)^2)$ steps.
+By induction on $i$, $M'$ accepts at Reach($C$, $D$, $i$) exactly if $M$ has a path with at most $2^i$ steps from $C$ to $D$. So $M'$ accepts at Reach($C_{\mathrm{start}}$, $C_{\mathrm{acc}}$, $i_0$) exactly if $x \in A$. Unlike Savitch's procedure, $M'$ keeps no stack: the universal choice replaces the two calls one after the other. Each of the $i_0$ levels takes time $O(m)$. At a leaf, $M'$ moves its input head to the position in $C$, in time $O(n + m)$, and compares. So every path halts within $O(T^2)$ steps.
 
-*Part 3, the inclusion $\subseteq$.* Let an alternating machine $M$ decide $A$ in space $c_0 S$. Its configurations on $x$ are words of one length $m = O(S(n))$, where the position of the input head uses $S(n) \geq \log n$. As in the proof of @thm:spcx-space-time, a deterministic machine makes the list $R$ of the configurations that $M$ reaches from the start, at most $2^m$ of them, with all children of each entry. It marks the entries with $q_{\mathrm{acc}}$. Then it goes through the list again and again: it marks an existential entry with a marked child, and a universal entry with two marked children. It stops after a round without a new mark, and accepts if the start is marked.
+*Part 3, the inclusion $\subseteq$.* Let an alternating machine $M$ decide $A$ in space $c_0 S$. Its configurations on $x$ are words of one length $m = O(S)$, where the position of the input head uses $S \geq \log n$. As in the proof of @thm:spcx-space-time, a deterministic machine lists the at most $2^m$ configurations that $M$ reaches from the start, with all children of each entry. It marks the entries with $q_{\mathrm{acc}}$. Then it marks, again and again, each existential entry with a marked child and each universal entry with two marked children, until a round gives no new mark. It accepts if the start is marked.
 
-The marks only grow, so there are at most $2^m + 1$ rounds. The marked entries are in $\mathcal{A}$, by the three rules. Conversely, the set of the marked entries together with all configurations outside $R$ has the three properties, since the children of an entry of $R$ are in $R$. So it contains $\mathcal{A}$, and each entry of $\mathcal{A}$ in $R$ is marked. A round takes time $2^{O(m)} + O(n)$, and $n \leq 2^{S(n) + 1}$. So the time is $2^{O(S(n))}$.
+The marked entries are in $\mathcal{A}$, by the three rules. Conversely, the marked entries together with all configurations outside the list have the three properties, so each entry of $\mathcal{A}$ is marked. There are at most $2^m + 1$ rounds, each in time $2^{O(m)} + O(n)$, and $n \leq 2^{S + 1}$. So the time is $2^{O(S)}$.
 
-*Part 3, the inclusion $\supseteq$.* Let a deterministic machine decide $A$ in time $2^{c S}$. Since $2^{c S(n)} \geq 2^{\ell(n)} \geq n + 1$, @prop:tihi-one-tape gives a machine $M$ of F5 with one tape that decides $A$ in at most $t(n) = 2^{2 c S(n) + d}$ steps, for a constant $d$. The change to one tape squares the time and so doubles the constant $c$ in the exponent. The run of $M$ has a *table*: the entry $R(t, j)$ is the symbol of cell $j$ after $t$ steps, together with the state if the head is on cell $j$. Here $0 \leq t \leq t(n)$ and $-t(n) \leq j \leq t(n)$, and a halted run stays as it is. Row $0$ holds $x$ in the cells $0, \dots, n - 1$, with the head on cell $0$ in the start state. Since each step changes only the cell under the head and moves the head by one cell, there is a function $F$, given by the table of $M$, with
+*Part 3, the inclusion $\supseteq$.* Let a deterministic machine decide $A$ in time $2^{c S}$. Since $2^{c S} \geq 2^{\ell(n)} \geq n + 1$, @prop:tihi-one-tape gives a machine $M$ of F5 with one tape that decides $A$ in at most $t_0 = 2^{2 c S + d}$ steps, for a constant $d$. The run of $M$ has a *table*: the entry $R(t, j)$ is the symbol of cell $j$ after $t$ steps, together with the state if the head is on cell $j$. Here $0 \leq t \leq t_0$ and $-t_0 \leq j \leq t_0$, and a halted run stays as it is. Row $0$ holds $x$ in the cells $0, \dots, n - 1$, with the head on cell $0$ in the start state. Since each step changes only the cell under the head and moves the head by one cell, there is a function $F$, given by the table of $M$, with
 $$ R(t, j) = F\big( R(t - 1, j - 1), \, R(t - 1, j), \, R(t - 1, j + 1) \big) , $$
 where cells outside the range count as blank. The alternating machine $M'$ checks claims $R(t, j) = \lambda$:
 
 Check($t$, $j$, $\lambda$): if $t = 0$, compare $\lambda$ with row $0$, reading the letter of $x$ in cell $j$ if $0 \leq j < n$, and accept if the claim is right. If $t > 0$, guess entries $\lambda_{-1}, \lambda_0, \lambda_1$ with $F(\lambda_{-1}, \lambda_0, \lambda_1) = \lambda$ in existential states; then choose $e \in \{-1, 0, 1\}$ in universal states, and continue with Check($t - 1$, $j + e$, $\lambda_e$).
 
-By induction on $t$, Check($t$, $j$, $\lambda$) is accepted exactly if $R(t, j) = \lambda$. If the claim is right, the true entries make all three new claims right. If it is wrong, then every guess differs from the true entries in some place $e$, because $M$ is deterministic and $F$ of the true entries is $R(t, j) \neq \lambda$; the claim for this $e$ is wrong. First $M'$ guesses a cell $j$ and an entry $\lambda$ with the head on a $1$ in a state in which $M$ halts, and it runs Check($t(n)$, $j$, $\lambda$). It accepts exactly if $M$ halts with $1$ under its head, that is, if $x \in A$. The work tapes hold $t$ and $j$ in binary, which is $O(S(n))$ cells, and a constant number of entries. Since $S$ is space-constructible, $M'$ writes $\operatorname{bin}(t(n))$ in space $O(S(n))$. Each path halts, since $t$ goes down.
+By induction on $t$, Check($t$, $j$, $\lambda$) is accepted exactly if $R(t, j) = \lambda$. If the claim is right, the true entries make all three new claims right. If it is wrong, then every guess differs from the true entries in some place $e$, because $F$ of the true entries is not $\lambda$; the claim for this $e$ is wrong. First $M'$ guesses a cell $j$ and an entry $\lambda$ with the head on a $1$ in a state in which $M$ halts, and it runs Check($t_0$, $j$, $\lambda$). It accepts exactly if $M$ halts with $1$ under its head, that is, if $x \in A$. The work tapes hold $t$ and $j$ in binary and some entries, which is $O(S)$ cells. Since $S$ is space-constructible, $M'$ also computes $t_0$ in this space. Each path halts, since $t$ goes down.
 :::
 
-Part 1 uses no property of $T$. Part 2 needs $T(n) \geq n$ to read a letter of the input at a leaf, and a time-constructible $T$ to compute $i_0$. Part 3 uses $S(n) \geq \log n$ for the position of the input head, for the time to read the input, and for @prop:tihi-one-tape. It needs one tape: with several tapes, a step depends on cells far apart.
+Part 3 needs one tape for $M$: with several tapes, a step depends on cells far apart. The proof of Part 3 does not relativize in this form, since the answer of an oracle depends on the whole question.
 
 ::: corollary cor:phie-ap (Alternating classes) {lean="none: Mathlib has no such machines"}
 $\mathrm{AP} = \mathrm{PSPACE}$, $\mathrm{AL} = \mathrm{P}$ and $\mathrm{APSPACE} = \mathrm{EXP}$.
 :::
 
 ::: proof
-For $T(n) = n^k + 1$, Parts 1 and 2 give $\mathrm{ATIME}(n^k) \subseteq \mathrm{SPACE}(n^k)$ and $\mathrm{SPACE}(n^k) \subseteq \mathrm{ATIME}((n^k + 1)^2)$; the union over $k$ gives $\mathrm{AP} = \mathrm{PSPACE}$. Part 3 with $S(n) = \ell(n)$ gives $\mathrm{AL} = \bigcup_c \mathrm{DTIME}(2^{c \ell(n)})$, and $n^c < 2^{c \ell(n)} \leq (2n)^c$, so this is $\mathrm{P}$. Part 3 with $S(n) = n^k$ gives the union of the classes $\mathrm{DTIME}(2^{c n^k})$ over $c$ and $k$, which is $\mathrm{EXP}$ (@def:tihi-exp).
+Parts 1 and 2 with $T(n) = n^k + 1$ for all $k$ give $\mathrm{AP} = \mathrm{PSPACE}$. Part 3 with $S(n) = \ell(n)$ gives $\mathrm{AL} = \bigcup_c \mathrm{DTIME}(2^{c \ell(n)})$, and $n^c < 2^{c \ell(n)} \leq (2n)^c$ for $n \geq 1$, so this is $\mathrm{P}$. Part 3 with $S(n) = n^k$ gives the union of the classes $\mathrm{DTIME}(2^{c n^k})$ over $c$ and $k$, which is $\mathrm{EXP}$ (@def:tihi-exp).
 :::
 
 ::: figure fig:phie-square {fig=d14-phie-square width=0.85}
 Classes of deterministic time on the left and of deterministic space on the right. An arrow adds alternation to the machines of a class. Alternating space is deterministic time one exponential up, and alternating time is deterministic space.
 :::
 
-The proof of Part 3 does not relativize in this form: the answer of an oracle depends on the whole question and not on three cells. Chapter 9 treats machines with an oracle and a bound on the space.
-
 ::: remark rem:phie-blocks (Blocks of quantifiers as blocks of states)
-A set is in $\Sigma_k^p$ exactly if an alternating machine decides it in polynomial time such that each path starts in existential states and changes between existential and universal states at most $k - 1$ times. From left to right, the machine guesses $y_1$ in existential states, $y_2$ in universal states, and so on, and then runs the matrix. For the converse, let $y_i$ be the word of the choices in block $i$, padded to the length of the time bound. The matrix runs the machine with these choices.
+A set is in $\Sigma_k^p$ exactly if an alternating machine decides it in polynomial time such that each path starts in existential states and changes between existential and universal states at most $k - 1$ times. The machine guesses $y_1$ in existential states, $y_2$ in universal states, and so on, and then runs the matrix. Conversely, let $y_i$ be the word of the choices in block $i$, padded to the time bound, and let the matrix run the machine with these choices.
 :::
 
 ::: check chk:phie-alternation

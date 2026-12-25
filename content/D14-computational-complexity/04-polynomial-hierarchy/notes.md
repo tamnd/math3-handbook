@@ -10,7 +10,7 @@ C. H. Papadimitriou and M. Yannakakis defined $\mathrm{DP}$ in 1984 [@papadimitr
 
 ## Where it goes
 
-Chapter 5 places the classes of randomized machines in the hierarchy. Chapter 6 shows what small circuits for $\mathrm{SAT}$ do to it. Chapter 7 decides every set of the hierarchy with one question to a counting problem. Chapter 9 gives more oracles, and Chapter 10 has a proof that does not relativize.
+Chapter 5 places the classes of randomized machines in the hierarchy. Chapter 6 shows what small circuits for $\mathrm{SAT}$ do to it. Chapter 7 decides every set of the hierarchy with one question to a counting problem. Chapters 9 and 10 return to oracles.
 
 ## Other books
 

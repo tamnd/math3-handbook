@@ -2,7 +2,7 @@
 title: Quantifiers with a length bound
 ---
 
-A set is on level $k$ if a machine checks in polynomial time a statement with $k$ alternating quantifiers, each over words of polynomial length. For several words of known lengths we write the tuple as one word: $\langle x, y_1 y_2 \cdots y_k \rangle$ is the pair of $x$ and of the word $y_1 y_2 \cdots y_k$ (@sec:tihi-machines). All words are over $\{0, 1\}$.
+A set is on level $k$ if a machine checks in polynomial time a statement with $k$ alternating quantifiers, each over words of polynomial length. For words of known lengths we write a tuple as one word: $\langle x, y_1 y_2 \cdots y_k \rangle$ is the pair of $x$ and of the word $y_1 y_2 \cdots y_k$ (@sec:tihi-machines). All words are over $\{0, 1\}$.
 
 ::: definition def:phie-hierarchy (The polynomial hierarchy) {lean="none: Mathlib has no classes defined by time"}
 Let $k \geq 1$. A set $A$ is in $\Sigma_k^p$ if there are a polynomial $q$ and a set $D \in \mathrm{P}$ such that for every word $x$
@@ -10,11 +10,11 @@ $$ x \in A \iff \exists y_1 \, \forall y_2 \, \exists y_3 \cdots \mathsf{Q} y_k 
 Here each $y_i$ runs through the words of length $q(|x|)$, the $k$ quantifiers alternate, and $\mathsf{Q}$ is $\exists$ for odd $k$ and $\forall$ for even $k$. The set $D$ is the *matrix*. A set is in $\Pi_k^p$ if it has the same form with the quantifiers starting with $\forall$. We put $\Sigma_0^p = \Pi_0^p = \mathrm{P}$. The [[polynomial-hierarchy|**polynomial hierarchy**]] is the class $\mathrm{PH} = \bigcup_{k \geq 0} \Sigma_k^p$.
 :::
 
-By @def:npc-verifier, $\Sigma_1^p = \mathrm{NP}$ (@exr:phie-sigma-one). Since $\neg \exists$ is $\forall \neg$ and the complement of a set in $\mathrm{P}$ is in $\mathrm{P}$, a set is in $\Pi_k^p$ exactly if its complement is in $\Sigma_k^p$. So $\Pi_1^p = \mathrm{coNP}$. The question 4 of @sec:phie-opening is in $\Pi_2^p$: $y_1$ is the circuit $D$, written with padding to a length that depends only on $|x|$, and $y_2$ is the input $a$.
+By @def:npc-verifier, $\Sigma_1^p = \mathrm{NP}$ (@exr:phie-sigma-one). Since $\neg \exists$ is $\forall \neg$, a set is in $\Pi_k^p$ exactly if its complement is in $\Sigma_k^p$. So $\Pi_1^p = \mathrm{coNP}$. The question 4 of @sec:phie-opening is in $\Pi_2^p$: $y_1$ is the circuit $D$, written with padding to a length that depends only on $|x|$, and $y_2$ is the input $a$.
 
 ## Rules for the quantifiers
 
-The quantified words may have different lengths, as long as the matrix can tell how many letters of each word it must read. So we can merge two quantifiers of the same kind.
+The quantified words may have different lengths, as long as the matrix can tell how many letters of each word it must read. So two quantifiers of the same kind merge into one.
 
 ::: proposition prop:phie-rules (Rules for the quantifiers) {lean="none: Mathlib has no classes defined by time"}
 Let $k \geq 1$.
@@ -26,18 +26,16 @@ Let $k \geq 1$.
 :::
 
 ::: proof
-1. Let each $y_i$ run through the words of length $p(|x|)$, and let the new matrix $D'$ cut each $y_i$ to its first $\ell_i(x)$ letters and then ask $D$. A statement on the first $\ell$ letters of $y$ holds for some word $y$ of length $p(|x|)$ exactly if it holds for some word of length $\ell$, and the same is true for "all". So no quantifier changes its value, from the innermost to the outermost. The matrix $D'$ computes $1^{\ell_i(x)}$ and runs the machine for $D$ on a word of polynomial length, so $D' \in \mathrm{P}$.
-2. Add a quantifier on a word that the matrix ignores. At the end, the statement still starts as before. In front, it starts with the other quantifier.
-3. Let $B$ have the polynomial $q$ and the matrix $E$, with the quantified words $z_1, \dots, z_k$. For $|y| = p(|x|)$ the pair $\langle x, y \rangle$ has the length $r(|x|) = 2|x| + 2 + p(|x|)$, so the words $z_i$ have the length $q(r(|x|))$. Then $x$ is in the set exactly if $\exists y \, \forall z_1 \, \exists z_2 \cdots \; \langle \langle x, y \rangle, z_1 \cdots z_k \rangle \in E$, with $k + 1$ quantifiers. By Part 1 the set is in $\Sigma_{k+1}^p$. If $B \in \Sigma_k^p$, the quantifiers are $\exists y \, \exists z_1 \, \forall z_2 \cdots$. The word $y z_1$ has the length $p(|x|) + q(r(|x|))$, so $\exists y \, \exists z_1$ is one quantifier, and the set is in $\Sigma_k^p$ by Part 1.
-4. Let $f$ be the reduction, computed in time $r(n)$, so that $|f(x)| \leq r(|x|)$. Let $B$ have the polynomial $q$, which we may take with nonnegative coefficients, so that it is nondecreasing. Then $x \in A$ is equivalent to @eq:phie-sigma for $f(x)$ with the matrix of $B$, and the words have the length $\ell(x) = q(|f(x)|) \leq q(r(|x|))$. Part 1 applies.
+1. Let each $y_i$ run through the words of length $p(|x|)$, and let the new matrix $D'$ cut each $y_i$ to its first $\ell_i(x)$ letters and then ask $D$. A statement on the first $\ell$ letters of $y$ holds for some word $y$ of length $p(|x|)$ exactly if it holds for some word of length $\ell$, and the same is true for "all". So no quantifier changes its value. The matrix $D'$ is in $\mathrm{P}$, since it computes $1^{\ell_i(x)}$ in polynomial time.
+2. Add a quantifier on a word that the matrix ignores, at the end of the statement or in front.
+3. Let $B$ have the polynomial $q$ and the matrix $E$. For $|y| = p(|x|)$ the pair $\langle x, y \rangle$ has the length $r = 2|x| + 2 + p(|x|)$. So $x$ is in the set exactly if $\exists y \, \forall z_1 \, \exists z_2 \cdots \; \langle \langle x, y \rangle, z_1 \cdots z_k \rangle \in E$, where the $k$ words $z_i$ have the length $q(r)$. By Part 1 the set is in $\Sigma_{k+1}^p$. If $B \in \Sigma_k^p$, the statement starts with $\exists y \, \exists z_1 \, \forall z_2$, and $\exists y \, \exists z_1$ is one quantifier over the word $y z_1$. So the set is in $\Sigma_k^p$.
+4. Let $f$ be the reduction, computed in time $r(n)$, and let $B$ have the polynomial $q$, which we may take nondecreasing. Then $x \in A$ is equivalent to @eq:phie-sigma for $f(x)$ with the matrix of $B$, and the words have the length $q(|f(x)|) \leq q(r(|x|))$. Part 1 applies.
 :::
-
-In Part 4, $|f(x)|$ need not be a function of $|x|$, and this is why Part 1 allows lengths that depend on $x$. The proof relativizes: it stays true when all machines have the same oracle (@sec:phie-oracles).
 
 @fig:phie-levels shows the inclusions of Part 2, so $\mathrm{PH}$ is also the union of the classes $\Pi_k^p$. A machine checks all values of the quantified words one after the other in polynomial space, and thus $\mathrm{PH} \subseteq \mathrm{PSPACE}$ (@exr:phie-ph-pspace).
 
 ::: figure fig:phie-levels {fig=d14-phie-levels width=0.85}
-The levels of the polynomial hierarchy, from $\mathrm{P}$ at the bottom to $\mathrm{PSPACE}$ at the top. A line from a class up to another class is an inclusion. Level $k$ has $\Sigma_k^p$ on the left and $\Pi_k^p$ on the right, and the class $\Delta_{k+1}^p$ of @sec:phie-oracles lies between level $k$ and level $k + 1$. On 25 December 2026 no inclusion of the figure is known to be proper.
+The levels of the polynomial hierarchy, from $\mathrm{P}$ at the bottom to $\mathrm{PSPACE}$ at the top. A line from a class up to another class is an inclusion. The class $\Delta_{k+1}^p$ of @sec:phie-oracles lies between level $k$ and level $k + 1$. On 25 December 2026 no inclusion of the figure is known to be proper.
 :::
 
 ## When the hierarchy stops
@@ -46,25 +44,25 @@ The levels of the polynomial hierarchy, from $\mathrm{P}$ at the bottom to $\mat
 Let $k \geq 1$ and $\Sigma_k^p \subseteq \Pi_k^p$. Then $\Sigma_k^p = \Pi_k^p = \mathrm{PH}$.
 :::
 
-The idea: in a statement with $k + 1$ quantifiers, replace the last $k$ by quantifiers that start with $\exists$. This $\exists$ merges with the first one.
+The idea: in a statement with $k + 1$ quantifiers, replace the last $k$ by quantifiers that start with $\exists$, which merges with the first one.
 
 ::: proof
 *The other inclusion.* Let $A \in \Pi_k^p$. Its complement is in $\Sigma_k^p \subseteq \Pi_k^p$. So $A$ is the complement of a set in $\Pi_k^p$, which is in $\Sigma_k^p$. Hence $\Sigma_k^p = \Pi_k^p$.
 
 *One level up.* Let $A \in \Sigma_{k+1}^p$, with the polynomial $q$ and the matrix $D$. Let $B$ be the set of the pairs $\langle x, y \rangle$ with $|y| = q(|x|)$ and
 $$ \forall y_2 \, \exists y_3 \cdots \mathsf{Q} y_{k+1} \; \langle x, y \, y_2 \cdots y_{k+1} \rangle \in D , $$
-where the $y_i$ have the length $q(|x|)$, which a machine finds from $\langle x, y \rangle$ in polynomial time. So $B \in \Pi_k^p$ by Part 1 of @prop:phie-rules. Now $x \in A$ exactly if $\langle x, y \rangle \in B$ for some $y$ of length $q(|x|)$. Since $B \in \Pi_k^p = \Sigma_k^p$, Part 3 of @prop:phie-rules gives $A \in \Sigma_k^p$. So $\Sigma_{k+1}^p = \Sigma_k^p$, and by complements $\Pi_{k+1}^p = \Pi_k^p = \Sigma_k^p$.
+where the $y_i$ have the length $q(|x|)$. So $B \in \Pi_k^p$ by Part 1 of @prop:phie-rules, and $x \in A$ exactly if $\langle x, y \rangle \in B$ for some $y$ of length $q(|x|)$. Since $B \in \Pi_k^p = \Sigma_k^p$, Part 3 gives $A \in \Sigma_k^p$. So $\Sigma_{k+1}^p = \Sigma_k^p$, and by complements $\Pi_{k+1}^p = \Pi_k^p = \Sigma_k^p$.
 
 *All levels.* Now $\Sigma_{k+1}^p \subseteq \Pi_{k+1}^p$, so the argument applies to $k + 1$. By induction $\Sigma_j^p = \Sigma_k^p$ for all $j \geq k$, and $\mathrm{PH} = \Sigma_k^p$.
 :::
 
-We say that the hierarchy *stops* at level $k$, or *collapses* to it (@fig:phie-collapse). For $k = 1$ the theorem says: if $\mathrm{NP} = \mathrm{coNP}$, then $\mathrm{PH} = \mathrm{NP}$. The same proof with $k = 0$ shows that $\mathrm{P} = \mathrm{NP}$ implies $\mathrm{PH} = \mathrm{P}$ (@exr:phie-p-np). The proof relativizes.
+We say that the hierarchy *stops* at level $k$, or *collapses* to it (@fig:phie-collapse). For $k = 1$ the theorem says: if $\mathrm{NP} = \mathrm{coNP}$, then $\mathrm{PH} = \mathrm{NP}$. The same proof with $k = 0$ shows that $\mathrm{P} = \mathrm{NP}$ implies $\mathrm{PH} = \mathrm{P}$ (@exr:phie-p-np).
 
 ::: figure fig:phie-collapse {fig=d14-phie-collapse width=0.85}
-The levels after a collapse at level $2$. If $\Sigma_2^p = \Pi_2^p$, then every higher class is equal to $\Sigma_2^p$, and the hierarchy is the shaded part with the levels $0$, $1$ and $2$. The levels below $2$ can still be different.
+The levels after a collapse at level $2$. If $\Sigma_2^p = \Pi_2^p$, then every higher class is equal to $\Sigma_2^p$, and the hierarchy is the shaded part. The levels below $2$ can still be different.
 :::
 
-Chapter 6 proves that the hierarchy stops at level $2$ if $\mathrm{SAT}$ has circuits of polynomial size. Most researchers believe that the hierarchy does not stop, and read such a result as evidence that the assumption is false.
+Most researchers believe that the hierarchy does not stop. Chapter 6 proves that it stops at level $2$ if $\mathrm{SAT}$ has circuits of polynomial size.
 
 ::: check chk:phie-levels
 1. Write the set of the pairs $\langle G, k \rangle$ with $\alpha(G) = k$ in the form @eq:phie-sigma. Which level does the form give?

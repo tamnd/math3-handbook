@@ -2,13 +2,13 @@
 title: Summary
 ---
 
-- A set is in $\Sigma_k^p$ if it has a description with $k$ alternating quantifiers over words of polynomial length, starting with $\exists$, and a matrix in $\mathrm{P}$ (@def:phie-hierarchy). If $\Sigma_k^p \subseteq \Pi_k^p$ for some $k \geq 1$, then $\mathrm{PH} = \Sigma_k^p$ (@thm:phie-collapse).
+- A set is in $\Sigma_k^p$ if it has a description with $k$ alternating quantifiers over words of polynomial length, starting with $\exists$, and a matrix in $\mathrm{P}$ (@def:phie-hierarchy). If $\Sigma_k^p \subseteq \Pi_k^p$ and $k \geq 1$, then $\mathrm{PH} = \Sigma_k^p$ (@thm:phie-collapse).
 - For $k \geq 1$, $\Sigma_k\mathrm{SAT}$ is complete for $\Sigma_k^p$ and $\Pi_k\mathrm{SAT}$ is complete for $\Pi_k^p$ (@thm:phie-sigma-sat). If $\mathrm{PH}$ has a complete set, it stops at a level (@cor:phie-complete-collapse).
 - $\Sigma_{k+1}^p = \mathrm{NP}^{\Sigma_k^p}$ and $\Pi_{k+1}^p = \mathrm{coNP}^{\Sigma_k^p}$ for $k \geq 0$ (@thm:phie-oracle).
 - EXACT-INDEPENDENT-SET is complete for $\mathrm{DP}$ (@prop:phie-exact-independence). A logarithmic number of questions to $\mathrm{NP}$ decides the same sets as polynomially many questions in parallel (@prop:phie-parallel).
-- Let $T$ be time-constructible and let $S(n) \geq \log n$ be space-constructible. Then $\mathrm{ATIME}(T) \subseteq \mathrm{SPACE}(T) \subseteq \mathrm{ATIME}(T^2)$, and $\mathrm{ASPACE}(S)$ is the union of the classes $\mathrm{DTIME}(2^{cS})$ for $c \geq 1$ (@thm:phie-alternation). So $\mathrm{AP} = \mathrm{PSPACE}$, $\mathrm{AL} = \mathrm{P}$ and $\mathrm{APSPACE} = \mathrm{EXP}$ (@cor:phie-ap).
+- Let $T$ be time-constructible and $S(n) \geq \log n$ space-constructible. Then $\mathrm{ATIME}(T) \subseteq \mathrm{SPACE}(T) \subseteq \mathrm{ATIME}(T^2)$, and $\mathrm{ASPACE}(S)$ is the union of the classes $\mathrm{DTIME}(2^{cS})$ (@thm:phie-alternation). So $\mathrm{AP} = \mathrm{PSPACE}$, $\mathrm{AL} = \mathrm{P}$ and $\mathrm{APSPACE} = \mathrm{EXP}$ (@cor:phie-ap).
 - For no constant $c$ does a machine decide $\mathrm{SAT}$ in time $c \, m^{1.2}$ and space $c \, m^{0.2}$ (@thm:phie-fortnow).
-- $\mathrm{P}^{\mathrm{TQBF}} = \mathrm{NP}^{\mathrm{TQBF}} = \mathrm{PSPACE}$, and $\mathrm{P}^B \neq \mathrm{NP}^B$ for some decidable set $B$ (@thm:phie-baker-gill-solovay). So a proof that relativizes cannot decide if $\mathrm{P} = \mathrm{NP}$.
+- $\mathrm{P}^{\mathrm{TQBF}} = \mathrm{NP}^{\mathrm{TQBF}}$, and $\mathrm{P}^B \neq \mathrm{NP}^B$ for some decidable set $B$ (@thm:phie-baker-gill-solovay). So a proof that relativizes cannot decide if $\mathrm{P} = \mathrm{NP}$.
 
 ## Symbols
 
