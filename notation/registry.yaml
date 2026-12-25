@@ -5656,6 +5656,8 @@ symbols:
     local:
       - scope: D14/02-np-revisited
         meaning: the slowly growing function in the proof of Ladner's theorem, as H(n)
+      - scope: T8/08-roth
+        meaning: 'the absolute height of an element x of a number field, the product of max(1, |x|_v) over all places v, as H(x); for a polynomial P with integer coefficients the largest absolute value of a coefficient, as H(P)'
       - scope: G9/08-cobordism
         meaning: 'the Hopf invariant of a map f from the sphere of dimension 2n - 1 to the n-sphere, as H(f)'
       - scope: N12/08-essential-spectrum
@@ -11172,6 +11174,8 @@ symbols:
         meaning: also the connecting homomorphism H_n(C) -> H_{n-1}(A) of a short exact sequence of chain complexes
       - scope: D7/06-set-systems
         meaning: the smallest size of the shadow of m sets of size k, as partial_k(m)
+      - scope: T8/08-roth
+        meaning: 'the divided derivative of a polynomial P for a multi-index J, the derivative of order J divided by j_1! \cdots j_m!, as \partial_J P'
   - latex: '\mathcal{K}'
     meaning: a simplicial complex, a set of finite nonempty subsets of a vertex set that contains each nonempty subset of its members
     concept: simplicial-complex
