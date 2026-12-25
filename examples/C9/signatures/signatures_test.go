@@ -3,7 +3,9 @@ package signatures
 import (
 	"bytes"
 	"crypto/sha256"
+	"fmt"
 	"math"
+	"math/big"
 	"math/rand/v2"
 	"testing"
 )
@@ -80,5 +82,65 @@ func TestWotsNoDomination(t *testing.T) {
 		if !smaller {
 			t.Fatalf("hash %x dominates %x", h2, h)
 		}
+	}
+}
+
+func TestSchnorrRuns(t *testing.T) {
+	gr := Running
+	x, k := big.NewInt(123), big.NewInt(77)
+	y := gr.Exp(gr.G, x)
+	R := gr.Commit(k)
+	if y.Int64() != 572 || R.Int64() != 360 {
+		t.Fatalf("y = %v, R = %v; want 572, 360", y, R)
+	}
+	e1, e2 := big.NewInt(5), big.NewInt(9)
+	s1, s2 := gr.Answer(x, k, e1), gr.Answer(x, k, e2)
+	if s1.Int64() != 692 || s2.Int64() != 165 {
+		t.Fatalf("answers %v, %v; want 692, 165", s1, s2)
+	}
+	if !gr.Check(y, R, e1, s1) || !gr.Check(y, R, e2, s2) {
+		t.Fatal("an honest answer fails the check")
+	}
+	if got := gr.Extract(e1, s1, e2, s2); got.Int64() != 123 {
+		t.Fatalf("extracted %v, want 123", got)
+	}
+}
+
+func TestSchnorrSign(t *testing.T) {
+	gr := Running
+	r := seeded(3)
+	for i := 0; i < 200; i++ {
+		x, _ := Uniform(r, gr.Q)
+		y := gr.Exp(gr.G, x)
+		msg := []byte(fmt.Sprintf("message %d", i))
+		R, s, err := gr.Sign(x, msg, r)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if !gr.Verify(y, msg, R, s) {
+			t.Fatalf("message %d: valid signature rejected", i)
+		}
+		// With Q = 1019 a changed message keeps its challenge with
+		// probability about 1/1019, so test the change only when it moves.
+		other := append(msg, '!')
+		if gr.Challenge(R, other).Cmp(gr.Challenge(R, msg)) != 0 && gr.Verify(y, other, R, s) {
+			t.Fatalf("message %d: signature accepted for another message", i)
+		}
+	}
+}
+
+// Two signatures with one nonce on two messages give the key.
+func TestSchnorrRepeatedNonce(t *testing.T) {
+	gr := Running
+	x, k := big.NewInt(123), big.NewInt(77)
+	R := gr.Commit(k)
+	m1, m2 := []byte("buy"), []byte("sell")
+	e1, e2 := gr.Challenge(R, m1), gr.Challenge(R, m2)
+	if e1.Cmp(e2) == 0 {
+		t.Skip("equal challenges")
+	}
+	s1, s2 := gr.Answer(x, k, e1), gr.Answer(x, k, e2)
+	if got := gr.Extract(e1, s1, e2, s2); got.Cmp(x) != 0 {
+		t.Fatalf("extracted %v, want 123", got)
 	}
 }
