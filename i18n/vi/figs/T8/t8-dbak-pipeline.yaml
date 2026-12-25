@@ -1,0 +1,7 @@
+# Labels and alt text of figs/T8/t8-dbak-pipeline.py in Vietnamese.
+'linear form': 'dạng tuyến tính'
+'first bound': 'cận ban đầu'
+'reduction': 'rút gọn'
+'table': 'bảng'
+alt:
+  t8-dbak-pipeline: "Bốn ô từ trái sang phải, nối với nhau bằng các mũi tên. Dạng tuyến tính: 0 < |Gamma| < 2.3 phi^-n. Cận ban đầu: n < 10^15. Rút gọn: n không quá 82. Bảng: F_10 = 55."

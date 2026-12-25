@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.9pt" height="207.81pt" viewBox="0 0 334.9 207.81">
 <!-- figure t8-dgsc-sizes from figs/T8/t8-dgsc-sizes.py, function plot; fig:dgsc-sizes -->
-<metadata id="m3-figure">{"name": "t8-dgsc-sizes", "source": "figs/T8/t8-dgsc-sizes.py", "function": "plot", "labels": ["fig:dgsc-sizes"], "sha256": "7c007c0141e75990c983bdbae1f0f7dcd54b286b73b6f1fca779fa3d470520f8", "alt": "Two falling lines against log r from 0 to 7. The upper bound starts at 1 and falls faster, with the slope -3/2. The lower bound starts at -1 with the slope -1. They cross at log r = 4. The wedge between them to the left of 4 is filled."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dgsc-sizes", "source": "figs/T8/t8-dgsc-sizes.py", "function": "plot", "labels": ["fig:dgsc-sizes"], "sha256": "ab839c41f18608eb85a01f7de85b757456d3c4e2ac70b4d303dc8affd36fb064", "alt": "Two falling lines against the base 10 logarithm of r, from 0 to 7. The upper bound starts at 1 and falls faster, with the slope -3/2. The lower bound starts at -1 with the slope -1. They cross at 4, where r is 10^4. The wedge between them to the left of 4 is filled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

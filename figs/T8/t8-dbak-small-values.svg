@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.3pt" height="212.47pt" viewBox="0 0 349.3 212.47">
 <!-- figure t8-dbak-small-values from figs/T8/t8-dbak-small-values.py, function plot; fig:dbak-small-values -->
-<metadata id="m3-figure">{"name": "t8-dbak-small-values", "source": "figs/T8/t8-dbak-small-values.py", "function": "plot", "labels": ["fig:dbak-small-values"], "sha256": "638ab4132fcb41516b22970f7d38cdeb9dc6e0d26884ad482825e877733ad12e", "alt": "Axes with b from 1 to 1000 and the value of the form from 1 down to one millionth, both logarithmic. From b = 3 on, a cloud of points lies between 1 and the straight line b^-2. The best pairs are larger points near the line. The curve 3^-b/2 falls steeply and leaves the picture near b = 12."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dbak-small-values", "source": "figs/T8/t8-dbak-small-values.py", "function": "plot", "labels": ["fig:dbak-small-values"], "sha256": "e10bd7cde711fc8965a4af2610afb8a8a3963b0f007d1c645c46156af7f30e9d", "alt": "Axes with b from 1 to 1000 and the value of the form from 1 down to one millionth, both logarithmic. From b = 3 on, a cloud of points lies between 1 and the straight line b^-2. Eight larger points mark the best pairs, each lower than every point to its left. The curve 3^-b/2 falls steeply and leaves the picture near b = 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,5 @@
+title: P, NP and NP-completeness revisited
+budget: 31
+concepts: [tally-set, sparse-set, ladner-theorem, np-intermediate, paddable-set, polynomially-isomorphic-sets, berman-hartmanis-conjecture, mahaney-theorem, left-set, universal-search, tfnp-class]
+figures: [d14-npcr-between, d14-npcr-sizes, d14-npcr-snapshots, d14-npcr-ladner-steps, d14-npcr-zigzag, d14-npcr-left-set, d14-npcr-pruning, d14-npcr-dovetail, d14-npcr-tfnp]
+sources: [arora2009, goldreich2008, cook1971, levin1973, ladner1975, pratt1975, babai2016, sipser2013, cook1988, book1974, bermanhartmanis1977, mahaney1982, schoening1982, ogiwarawatanabe1991, megiddopapadimitriou1991, papadimitriou1994a, daskalakis2009, chendengteng2009, agrawal2004, luks1980]

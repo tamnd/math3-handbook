@@ -6191,3 +6191,149 @@
     vi: phương pháp chèn thêm ký hiệu
   home: D14/01-time-hierarchy/08-tihi-padding
   prerequisites: [ntime-class, complexity-class-exp]
+# D7 Chapter 11 Graph limits and Sidorenko's conjecture
+- id: graphon
+  term:
+    en: graphon
+    vi: graphon
+  forms:
+    en: [graphons]
+    vi: [các graphon]
+  home: D7/11-graph-limits/02-glim-graphons
+  prerequisites: [borel-measurable-function, lebesgue-integral]
+- id: homomorphism-density
+  term:
+    en: homomorphism density
+    vi: mật độ đồng cấu
+  forms:
+    en: [homomorphism densities]
+    vi: [các mật độ đồng cấu]
+  home: D7/11-graph-limits/02-glim-graphons
+  prerequisites: [graphon]
+- id: cut-norm
+  term:
+    en: cut norm
+    vi: chuẩn lát cắt
+  home: D7/11-graph-limits/03-glim-cut-distance
+  prerequisites: [graphon]
+- id: cut-distance
+  term:
+    en: cut distance
+    vi: khoảng cách lát cắt
+  forms:
+    en: [cut distances]
+  home: D7/11-graph-limits/03-glim-cut-distance
+  prerequisites: [cut-norm]
+- id: w-random-graph
+  term:
+    en: W-random graph
+    vi: đồ thị W-ngẫu nhiên
+  forms:
+    en: [W-random graphs]
+    vi: [các đồ thị W-ngẫu nhiên]
+  home: D7/11-graph-limits/05-glim-sampling
+  prerequisites: [graphon, binomial-random-graph]
+- id: sidorenko-property
+  term:
+    en: Sidorenko property
+    vi: tính chất Sidorenko
+  home: D7/11-graph-limits/07-glim-sidorenko
+  prerequisites: [homomorphism-density, bipartite-graph]
+- id: sidorenko-conjecture
+  term:
+    en: Sidorenko's conjecture
+    vi: giả thuyết Sidorenko
+  home: D7/11-graph-limits/07-glim-sidorenko
+  prerequisites: [sidorenko-property]
+- id: forcing-graph
+  term:
+    en: forcing graph
+    vi: đồ thị cưỡng bức
+  forms:
+    en: [forcing graphs]
+    vi: [các đồ thị cưỡng bức]
+  home: D7/11-graph-limits/08-glim-status
+  prerequisites: [sidorenko-property, quasirandom-graph]
+
+# Chapter 2 P, NP and NP-completeness revisited
+- id: tally-set
+  term:
+    en: tally set
+    vi: tập đơn ký hiệu
+  forms:
+    en: [tally sets]
+    vi: [các tập đơn ký hiệu]
+  home: D14/02-np-revisited/03-npcr-tally
+  prerequisites: [complexity-class-np]
+- id: sparse-set
+  term:
+    en: sparse set
+    vi: tập thưa
+  forms:
+    en: [sparse sets]
+    vi: [các tập thưa]
+  home: D14/02-np-revisited/03-npcr-tally
+  prerequisites: [tally-set]
+- id: np-intermediate
+  term:
+    en: NP-intermediate set
+    vi: tập NP-trung gian
+  forms:
+    en: [NP-intermediate, NP-intermediate sets]
+    vi: [NP-trung gian, các tập NP-trung gian]
+  home: D14/02-np-revisited/04-npcr-ladner
+  prerequisites: [np-complete, p-versus-np]
+- id: ladner-theorem
+  term:
+    en: Ladner's theorem
+    vi: định lý Ladner
+  home: D14/02-np-revisited/04-npcr-ladner
+  prerequisites: [np-intermediate, polynomial-time-reduction]
+- id: polynomially-isomorphic-sets
+  term:
+    en: isomorphic in polynomial time
+    vi: đẳng cấu trong thời gian đa thức
+  home: D14/02-np-revisited/05-npcr-isomorphism
+  prerequisites: [polynomial-time-reduction]
+- id: paddable-set
+  term:
+    en: paddable set
+    vi: tập chèn được
+  forms:
+    en: [paddable, paddable sets]
+    vi: [chèn được, các tập chèn được]
+  home: D14/02-np-revisited/05-npcr-isomorphism
+  prerequisites: [polynomial-time]
+- id: berman-hartmanis-conjecture
+  term:
+    en: isomorphism conjecture of Berman and Hartmanis
+    vi: giả thuyết đẳng cấu của Berman và Hartmanis
+  home: D14/02-np-revisited/05-npcr-isomorphism
+  prerequisites: [polynomially-isomorphic-sets, np-complete]
+- id: mahaney-theorem
+  term:
+    en: Mahaney's theorem
+    vi: định lý Mahaney
+  home: D14/02-np-revisited/06-npcr-sparse
+  prerequisites: [sparse-set, np-hard, p-versus-np]
+- id: left-set
+  term:
+    en: left set
+    vi: tập trái của một bài toán
+  forms:
+    en: [left sets]
+    vi: [tập trái, các tập trái]
+  home: D14/02-np-revisited/06-npcr-sparse
+  prerequisites: [cnf-sat]
+- id: universal-search
+  term:
+    en: universal search
+    vi: tìm kiếm phổ dụng
+  home: D14/02-np-revisited/07-npcr-universal-search
+  prerequisites: [polynomial-time, cnf-sat]
+- id: tfnp-class
+  term:
+    en: class TFNP
+    vi: lớp TFNP
+  home: D14/02-np-revisited/08-npcr-tfnp
+  prerequisites: [np-verifier, complexity-class-conp]

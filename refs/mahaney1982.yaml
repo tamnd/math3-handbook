@@ -1,0 +1,12 @@
+key: mahaney1982
+type: article
+authors: [Stephen R. Mahaney]
+title: "Sparse complete sets for NP: solution of a conjecture of Berman and Hartmanis"
+venue: Journal of Computer and System Sciences
+volume: "25"
+number: "2"
+pages: 130-143
+year: 1982
+doi: 10.1016/0022-0000(82)90002-2
+open: false
+note: Proves that if a sparse set is NP-complete, then P = NP. The first version appeared in the proceedings of FOCS 1980.

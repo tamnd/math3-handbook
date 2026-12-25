@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dgsc-exponentials.py in Vietnamese.
+alt:
+  t8-dgsc-exponentials: "Một bảng với các hàng x = 1 và x = t và các cột y = log 2, log 3, log 5. Các phần tử là 2, 3, 5 ở hàng thứ nhất và 2 mũ t, 3 mũ t, 5 mũ t ở hàng thứ hai. Một khung nét đứt bao quanh bốn phần tử ứng với 2 và 3."
