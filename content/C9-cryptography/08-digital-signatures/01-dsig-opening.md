@@ -23,7 +23,7 @@ Let $\Pi = (\mathrm{Gen}, \mathrm{Sign}, \mathrm{Vrfy})$ be a signature scheme a
 2. $\mathcal{A}$ may ask a signing oracle for $\mathrm{Sign}_{sk}(m)$ on messages $m$ of its choice, each one after it has seen the answers before. Let $Q$ be the set of the messages that it asks.
 3. $\mathcal{A}$ outputs a pair $(m^*, \sigma^*)$.
 
-$\mathcal{A}$ wins if $\mathrm{Vrfy}_{pk}(m^*, \sigma^*) = 1$ and $m^* \notin Q$. Its advantage is $\mathrm{Adv}_{\Pi}(\mathcal{A}) = \Pr[\mathcal{A} \text{ wins}]$. The scheme is [[existential-unforgeability|unforgeable under chosen messages]] if every efficient adversary has negligible advantage.
+$\mathcal{A}$ wins if $\mathrm{Vrfy}_{pk}(m^*, \sigma^*) = 1$ and $m^* \notin Q$. Its advantage is $\mathrm{Adv}_{\Pi}(\mathcal{A}) = \Pr[\mathcal{A} \text{ wins}]$. The scheme is unforgeable under chosen messages if every efficient adversary has negligible advantage.
 :::
 
 The game has no secret bit, so the advantage is the probability of a win and not its distance from $1/2$. In the strong form of the definition the adversary also wins with a new signature $\sigma^*$ on an old message, as long as the pair $(m^*, \sigma^*)$ is not one of the answers. Chapter 4 makes the same two definitions for message authentication codes (@def:hmsg-unforgeable).
