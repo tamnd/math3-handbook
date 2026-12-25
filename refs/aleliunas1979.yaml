@@ -1,0 +1,11 @@
+key: aleliunas1979
+type: inproceedings
+authors: [Romas Aleliunas, Richard M. Karp, Richard J. Lipton, László Lovász, Charles Rackoff]
+title: "Random walks, universal traversal sequences, and the complexity of maze problems"
+booktitle: 20th Annual Symposium on Foundations of Computer Science (FOCS 1979)
+publisher: IEEE
+year: 1979
+pages: 218-223
+doi: 10.1109/SFCS.1979.34
+open: false
+note: A random walk decides if two vertices of an undirected graph are connected, in logarithmic space.
