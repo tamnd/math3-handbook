@@ -59,6 +59,9 @@ example {k G V : Type*} [Field k] [Group G] [Finite G] [AddCommGroup V] [Module 
 ```
 :::
 
+::: lean exr:bpq-lean
+:::
+
 ::: exercise exr:bpq-kronecker {level=3}
 Let $\alpha = c(\zeta)$ with $c \in \mathbb{Q}[x]$ and $\zeta = e^{2\pi i/n}$, with $\alpha \ne 0$. Suppose that each $c(\zeta^j)$ with $j$ prime to $n$ is an algebraic integer of absolute value at most $1$. Show that $\alpha$ is a root of unity. Use the polynomials $\prod_j (x - c(\zeta^j)^m)$ for $m \ge 1$.
 :::

@@ -16,6 +16,9 @@ A **quiver** $Q$ is a directed graph: a finite set of vertices, a finite set of 
 Let $Q$ be a quiver and $k$ a field. A **representation of a quiver** $Q$ over $k$ is a choice of a vector space $V_i$ for each vertex $i$ and a linear map $V_a : V_{s(a)} \to V_{t(a)}$ for each arrow $a$. A morphism $f : V \to W$ of representations is a choice of linear maps $f_i : V_i \to W_i$ with $f_{t(a)} V_a = W_a f_{s(a)}$ for each arrow $a$. The dimension vector of $V$ lists the numbers $\dim V_i$.
 :::
 
+::: lean def:lmod-quiver-representation
+:::
+
 When all $V_i$ have finite dimension, a representation is a list of matrices, one for each arrow, of the right sizes. A representation of the loop quiver is a space $V$ with one matrix $A : V \to V$, that is, a $k[x]$-module. A morphism is a matrix $f$ with $fA = Bf$, a homomorphism of $k[x]$-modules. A representation of the Kronecker quiver is a pair of matrices $A, B : V_1 \to V_2$, with no condition at all.
 
 Direct sums are formed vertex by vertex: $(V \oplus W)_i = V_i \oplus W_i$, with block diagonal matrices on the arrows. A representation is indecomposable if it is not zero and is not the direct sum of two nonzero representations.
@@ -24,7 +27,7 @@ Direct sums are formed vertex by vertex: $(V \oplus W)_i = V_i \oplus W_i$, with
 
 The representations of $A_2$ are the matrices $A : V_1 \to V_2$. Here we can list them all (@fig:lmod-quiver).
 
-::: proposition prop:lmod-two-vertex (Representations of one arrow)
+::: proposition prop:lmod-two-vertex (Representations of one arrow) {lean="none: this library has not stated the direct sum yet"}
 Every representation $A : V_1 \to V_2$ of $A_2$ of finite dimension is a direct sum of copies of three indecomposable representations:
 $$
 S_1 = (k \to 0), \qquad S_2 = (0 \to k), \qquad P_1 = (k \xrightarrow{1} k).

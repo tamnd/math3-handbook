@@ -1,7 +1,7 @@
 ---
 title: Các nghiệm ở đâu?
 source: content/A5-galois-theory/02-splitting-fields/01-splf-roots.md
-source_hash: "cb05d721"
+source_hash: "4712656c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ f = c\,(x - \alpha_1)(x - \alpha_2) \cdots (x - \alpha_n) $$
 với $c \in K$ và $\alpha_1, \dots, \alpha_n \in L$. Một đa thức tách được hoàn toàn trên $L$ là một đa thức có tính chất đó trên $L$.
 :::
 
+::: lean def:splf-splits
+:::
+
 Các $\alpha_i$ không nhất thiết phân biệt, và $c$ là hệ số cao nhất của $f$. Nếu $f$ tách được hoàn toàn trên $L$, thì $\alpha_1, \dots, \alpha_n$ là mọi nghiệm của nó trong $L$, và trong mọi trường lớn hơn. Một nghiệm $\beta$ trong một trường lớn hơn cho $c\prod(\beta - \alpha_i) = 0$, nên $\beta$ là một trong các $\alpha_i$. Theo định lý về nghiệm và nhân tử (A4, @prop:pring-factor-theorem), $f$ tách được hoàn toàn trên $L$ đúng khi nó có $n$ nghiệm trong $L$ tính cả bội.
 
 ::: proposition prop:splf-split-factors (Tách hoàn toàn và các nhân tử)
@@ -28,6 +31,9 @@ Cho $L/K$ là một mở rộng và $f = gh$ với $g, h \in K[x]$ có bậc ít
 
 ::: proof
 Nếu $g$ và $h$ tách được hoàn toàn, thì nhân các phân tích của chúng cho một phân tích của $f$. Ngược lại, giả sử $f$ tách được hoàn toàn như trong @def:splf-splits. Vành $L[x]$ là một miền iđêan chính, nên nó có phân tích duy nhất (A4, @thm:ufd-pid-ufd), và các nhân tử bất khả quy của $f$ trong $L[x]$ là các $x - \alpha_i$. Vậy mọi nhân tử của $f$ trong $L[x]$, và nói riêng $g$ và $h$, là một hằng số nhân với một tích của một số trong chúng.
+:::
+
+::: lean prop:splf-split-factors
 :::
 
 ## Các căn bậc ba của 2

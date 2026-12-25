@@ -8,6 +8,9 @@ An Eisenstein polynomial of degree $n$ has $n$ coefficients. If the residue char
 Let $K$ be complete with a discrete valuation and the residue characteristic $p \geq 0$. A finite extension $L/K$ is a **tamely ramified extension** if $\ell/k$ is separable and $p$ does not divide $e(L/K)$. For $p = 0$ the second condition is always true.
 :::
 
+::: lean def:lunr-tame
+:::
+
 We say *tame* for short. Each unramified extension is tame. An extension that is not tame is called *wild*, and Chapter 7 measures how wild it is.
 
 ::: theorem thm:lunr-tame (Totally ramified tame extensions) {lean="none: the proof is long and is left to a later pass"}

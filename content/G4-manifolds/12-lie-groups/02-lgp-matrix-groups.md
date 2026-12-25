@@ -12,6 +12,9 @@ Let $H$ be a subgroup of a Lie group $G$ that is also an embedded submanifold. T
 A **matrix Lie group** is a subgroup of $\mathrm{GL}_n(\mathbb{R})$ that is a closed subset and an embedded submanifold of $\mathrm{GL}_n(\mathbb{R})$.
 :::
 
+::: lean def:lgp-matrix-lie-group
+:::
+
 By @sec:lgp-closed-subgroups the second condition follows from the first: each closed subgroup of $\mathrm{GL}_n(\mathbb{R})$ is a submanifold. A complex matrix $A + iB$ acts on $\mathbb{C}^n = \mathbb{R}^{2n}$ as the real matrix $\begin{pmatrix} A & -B \\ B & A \end{pmatrix}$. This puts $\mathrm{GL}_n(\mathbb{C})$ inside $\mathrm{GL}_{2n}(\mathbb{R})$ as a closed subgroup, so groups of complex matrices count as matrix Lie groups too.
 
 We write $A^* = \bar{A}^{\mathsf{T}}$ for the conjugate transpose and $J = \operatorname{diag}(1, 1, -1)$. The groups of the next proposition are the orthogonal group $O(n)$, the special orthogonal group $SO(n)$ and the special linear group $SL(n, \mathbb{R})$. They also include the unitary group $U(n) = \{ A \in \mathrm{GL}_n(\mathbb{C}) : A^* A = I \}$, the special unitary group $SU(n) = \{ A \in U(n) : \det A = 1 \}$ and the group $O(2, 1)$ of @prop:sie-lorentz.
@@ -64,6 +67,9 @@ Let $G$ be a connected Lie group, and let $U$ be an open set that contains $e$. 
 
 ::: proof
 Let $H$ be the set of these products, a subgroup of $G$. For $h \in H$ the open set $hU$ lies in $H$, so $H$ is open. Each coset $gH$ is open too, as the image of $H$ under the diffeomorphism $L_g$. The complement of $H$ is a union of cosets, so it is open, and $H$ is closed. As $G$ is connected and $H \ne \emptyset$, $H = G$.
+:::
+
+::: lean lem:lgp-generated
 :::
 
 ## The Lorentz group and the hyperboloid

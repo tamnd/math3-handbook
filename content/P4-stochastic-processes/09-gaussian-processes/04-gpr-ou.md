@@ -14,7 +14,7 @@ $$ \operatorname{Cov}(X_s, X_t) = \sigma^2 e^{-\lambda |s - t|} . $$ {#eq:gpr-ou
 
 It is stationary by @prop:gpr-stationary. Many books also let the process start at a fixed point $x_0$, and then it is not stationary. In this section $\mathcal{F}_s = \sigma(X_u : u \in T, u \le s)$ is the past of $X$ at the time $s$. The process has the Markov property when for all $s < t$ in $T$ the conditional law of $X_t$ given $\mathcal{F}_s$ is the one given $X_s$.
 
-::: proposition prop:gpr-ou-time-change (Two descriptions)
+::: proposition prop:gpr-ou-time-change (Two descriptions) {lean="none: this library has only the covariance, not the continuous paths and part 2"}
 1. Let $B$ be a Brownian motion, $\sigma > 0$ and $\lambda > 0$. Then
 $$ X_t = \sigma e^{-\lambda t} B(e^{2 \lambda t}) \qquad (t \in \mathbb{R}) $$
 is an Ornstein-Uhlenbeck process, and almost surely its paths are continuous.
@@ -31,9 +31,6 @@ $$ \operatorname{Cov}(W, X_u) = \sigma^2 \big( e^{-\lambda (s + h - u)} - e^{-\l
 For $u_1, \ldots, u_n \le s$ the vector $(W, X_{u_1}, \ldots, X_{u_n})$ is Gaussian, so $W$ is independent of $(X_{u_1}, \ldots, X_{u_n})$ (@prop:lind-uncorrelated-independent). The events given by finitely many $X_u$ with $u \le s$ form a π-system that generates $\mathcal{F}_s$. By @thm:indep-pi-system, $W$ is independent of $\mathcal{F}_s$. Its variance is $\sigma^2 (1 - 2 e^{-2 \lambda h} + e^{-2 \lambda h})$.
 
 As $X_s$ is $\mathcal{F}_s$-measurable and $W$ is independent of $\mathcal{F}_s$, the conditional law of $X_{s+h}$ given $\mathcal{F}_s$ is $\mathcal{N}(e^{-\lambda h} X_s, \sigma^2(1 - e^{-2 \lambda h}))$.
-:::
-
-::: lean prop:gpr-ou-time-change
 :::
 
 The proof of part 2 uses that uncorrelated variables are independent. This holds because all variables are coordinates of one Gaussian vector. It is false for normal variables that are not jointly Gaussian.

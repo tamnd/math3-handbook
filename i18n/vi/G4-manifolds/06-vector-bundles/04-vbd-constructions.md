@@ -1,7 +1,7 @@
 ---
 title: Phân thớ mới từ phân thớ cũ
 source: content/G4-manifolds/06-vector-bundles/04-vbd-constructions.md
-source_hash: "abebb3a9"
+source_hash: "a527f6b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ với tích vô hướng của $\mathbb{R}^k$. Mỗi số hạng là một dạn
 ::: definition def:vbd-whitney-sum (Tổng Whitney)
 Cho $E$ và $F$ là các phân thớ vectơ trên $M$ có hạng $k$ và $l$. **Tổng Whitney** $E \oplus F$ của chúng là phân thớ có thớ $E_p \oplus F_p$ tại $p$. Nếu $E$ và $F$ có các hàm chuyển $g_{\alpha\beta}$ và $h_{\alpha\beta}$ trên cùng một phủ thì $E \oplus F$ là phân thớ hạng $k + l$ với các hàm chuyển
 $$ \begin{pmatrix} g_{\alpha\beta} & 0 \\ 0 & h_{\alpha\beta} \end{pmatrix} . $$ {#eq:vbd-sum-transition}
+:::
+
+::: lean def:vbd-whitney-sum
 :::
 
 Các ma trận khối thỏa @eq:vbd-cocycle vì mỗi khối thỏa nó, nên @thm:vbd-cocycle áp dụng được. Ta luôn có thể dùng cùng một phủ cho cả hai phân thớ: lấy các giao $U_\alpha \cap V_\beta$ của hai phủ. Các tầm thường hóa $\Phi_\alpha \oplus \Psi_\alpha$ đồng nhất $E_p \oplus F_p$ với $\mathbb{R}^k \times \mathbb{R}^l$, và các hàm chuyển của chúng là @eq:vbd-sum-transition.
@@ -69,6 +72,9 @@ Một ánh xạ trơn $f \colon N \to M$ cho phép ta chuyển một phân thớ
 Cho $\pi \colon E \to M$ là một phân thớ vectơ hạng $k$, và $f \colon N \to M$ là một ánh xạ trơn. **Phân thớ kéo lùi** là
 $$ f^*E = \{ (q, v) \in N \times E : f(q) = \pi(v) \} , \qquad (q, v) \mapsto q , $$ {#eq:vbd-pullback}
 với thớ $(f^*E)_q = \{ q \} \times E_{f(q)}$. Nếu $E$ có các hàm chuyển $g_{\alpha\beta}$ trên phủ $(U_\alpha)$ thì $f^*E$ có các hàm chuyển $g_{\alpha\beta} \circ f$ trên phủ $(f^{-1}(U_\alpha))$.
+:::
+
+::: lean def:vbd-pullback
 :::
 
 Các tầm thường hóa địa phương là $(q, v) \mapsto (q, \mathrm{pr}_2 \Phi_\alpha(v))$ trên $f^{-1}(U_\alpha)$, và các hàm chuyển của chúng là $g_{\alpha\beta}(f(q))$. Các hàm này tạo thành một đối chu trình, nên @thm:vbd-cocycle cho cấu trúc trơn. Ánh xạ $(q, v) \mapsto v$ là một đồng cấu phân thớ $f^*E \to E$ trên $f$, và nó là một đẳng cấu trên mỗi thớ.

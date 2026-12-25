@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng phân nhánh hoàn toàn"
 source: content/T5-local-fields/06-unramified-ramified/05-lunr-eisenstein.md
-source_hash: "a3b8e505"
+source_hash: "17dd78cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,11 +12,17 @@ Theo @cor:lunr-inertia-field, bước thứ hai $L/L_0$ của một mở rộng 
 Một mở rộng hữu hạn $L/K$ của các trường đầy đủ với một định giá rời rạc là một **mở rộng phân nhánh hoàn toàn** nếu $f(L/K) = 1$. Khi đó $e(L/K) = [L : K]$.
 :::
 
+::: lean def:lunr-totally-ramified
+:::
+
 Trong mục mở đầu, mỗi trường trong sáu trường phân nhánh đến từ một đa thức có cùng một dạng.
 
 ::: definition def:lunr-eisenstein (Đa thức Eisenstein trên một trường có giá trị tuyệt đối)
 Một **đa thức Eisenstein** trên $K$ là một đa thức có hệ số cao nhất 1
 $$ g(x) = x^n + a_{n - 1}x^{n - 1} + \dots + a_1x + a_0 , \qquad v_K(a_i) \geq 1 \text{ với mọi } i , \quad v_K(a_0) = 1 . $$ {#eq:lunr-eisenstein}
+:::
+
+::: lean def:lunr-eisenstein
 :::
 
 Khi $K = \mathbb{Q}_p$ và các $a_i$ là số nguyên, đây là các đa thức có hệ số cao nhất 1 trong [[eisenstein-criterion|tiêu chuẩn Eisenstein]] (A4, @thm:irrt-eisenstein). Ở đó, chúng là một công cụ để chứng tỏ rằng một đa thức bất khả quy. Ở đây, chúng mô tả cả một lớp các mở rộng.
@@ -27,7 +33,7 @@ Khi $K = \mathbb{Q}_p$ và các $a_i$ là số nguyên, đây là các đa thứ
 Bên trái: đa giác Newton của đa thức Eisenstein $x^5 + 2x^3 + 4x + 2$ trên $\mathbb{Q}_2$. Mọi điểm trừ hai đầu mút đều nằm phía trên cạnh có hệ số góc $-\frac15$. Bên phải: định giá của các lũy thừa của một nghiệm $\Pi$. Các phần tử $1, \Pi, \dots, \Pi^4$ lấp đầy các mức giữa $1$ và $\pi$, nên chúng là một cơ sở của vành các số nguyên.
 :::
 
-::: theorem thm:lunr-eisenstein (Mở rộng phân nhánh hoàn toàn)
+::: theorem thm:lunr-eisenstein (Mở rộng phân nhánh hoàn toàn) {lean="none: thư viện này chỉ có tính bất khả quy của đa thức Eisenstein, không có mở rộng và vành các số nguyên của nó"}
 Cho $K$ là một trường đầy đủ với một định giá rời rạc, và cho $n \geq 1$.
 
 1. Cho $g(x)$ là một đa thức Eisenstein bậc $n$ trên $K$ với một nghiệm $\Pi \in \bar K$, và đặt $L = K(\Pi)$. Khi đó $g(x)$ bất khả quy, $L/K$ phân nhánh hoàn toàn bậc $n$, $\Pi$ là một phần tử đơn trị hóa của $L$, và $\mathcal{O}_L = \mathcal{O}_K[\Pi]$.

@@ -64,6 +64,9 @@ Under $\lambda$ the cutoff rises by $1$, because the indices below it now point 
 4. β: for $(\lambda.M) N$, return $\mathrm{shift}^{-1}_0(M[0 := \mathrm{shift}^1_0(N)])$
 :::
 
+::: lean alg:ulc-subst
+:::
+
 ```go file=examples/F7/ulc/subst.go region=shift
 // Shift adds d to each index of m that is at least the cutoff c. Indices
 // below c are bound inside m and stay as they are.

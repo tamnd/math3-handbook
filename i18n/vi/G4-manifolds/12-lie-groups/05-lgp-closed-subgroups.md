@@ -1,7 +1,7 @@
 ---
 title: Đồng cấu và nhóm con đóng
 source: content/G4-manifolds/12-lie-groups/05-lgp-closed-subgroups.md
-source_hash: "7096128f"
+source_hash: "4072ef4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:lgp-homomorphism (Đồng cấu nhóm Lie)
 Một **đồng cấu nhóm Lie** là một ánh xạ trơn $F \colon G \to H$ giữa hai nhóm Lie với $F(gh) = F(g) F(h)$ với mọi $g, h \in G$. Nếu $F$ còn là một vi phôi thì nó là một đẳng cấu nhóm Lie.
+:::
+
+::: lean def:lgp-homomorphism
 :::
 
 Một nhóm con một tham số là một đồng cấu nhóm Lie $\mathbb{R} \to G$. Ánh xạ $\mathbb{R} \to S^1$, $t \mapsto e^{it}$, là một đồng cấu lên $S^1$ với hạt nhân $2\pi\mathbb{Z}$. Với mỗi $g \in G$, phép liên hợp $C_g(h) = g h g^{-1}$ là một đẳng cấu từ $G$ lên chính nó.

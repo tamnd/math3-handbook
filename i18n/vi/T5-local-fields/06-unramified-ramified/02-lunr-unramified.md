@@ -1,13 +1,16 @@
 ---
 title: "Mở rộng không phân nhánh"
 source: content/T5-local-fields/06-unramified-ramified/02-lunr-unramified.md
-source_hash: "88f317fd"
+source_hash: "178ce5ab"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:lunr-unramified (Mở rộng không phân nhánh)
 Một mở rộng hữu hạn $L/K$ là một **mở rộng không phân nhánh** nếu $e(L/K) = 1$ và mở rộng thặng dư $\ell/k$ tách được. Một mở rộng đại số của $K$ là không phân nhánh nếu mọi mở rộng hữu hạn của $K$ nằm trong nó đều không phân nhánh.
+:::
+
+::: lean def:lunr-unramified
 :::
 
 Nếu $k$ là trường hoàn chỉnh, chẳng hạn là trường hữu hạn, thì điều kiện thứ hai luôn đúng. Theo @thm:lext-ef, một mở rộng hữu hạn bậc $n$ có mở rộng thặng dư tách được là không phân nhánh khi và chỉ khi $f = n$.

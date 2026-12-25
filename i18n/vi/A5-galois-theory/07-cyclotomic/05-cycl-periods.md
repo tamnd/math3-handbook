@@ -1,7 +1,7 @@
 ---
 title: Các chu kỳ Gauss và đa giác đều 17 cạnh
 source: content/A5-galois-theory/07-cyclotomic/05-cycl-periods.md
-source_hash: "9d6f70c3"
+source_hash: "becc728d"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $p$ là một số nguyên tố lẻ và $\zeta = \zeta_p$. Theo @thm:cycl-g
 ::: definition def:cycl-gauss-period (Chu kỳ Gauss)
 Cho $f \mid p - 1$, và cho $H$ là nhóm con cấp $f$ của $(\mathbb{Z}/p\mathbb{Z})^\times$. Với $a$ nguyên tố với $p$, **chu kỳ Gauss** độ dài $f$ qua $a$ là
 $$ \eta_a = \sum_{h \in H} \zeta^{ah} . $$
+:::
+
+::: lean def:cycl-gauss-period
 :::
 
 Chu kỳ $\eta_a$ chỉ phụ thuộc vào lớp kề $aH$. Với một phần tử sinh $g$ modulo $p$ và $e = (p - 1)/f$, nhóm con là $H = \langle g^e\rangle$, và các lớp kề là $g^iH$ với $0 \leq i < e$. Vậy có $e$ chu kỳ độ dài $f$, và tổng của chúng là $\zeta + \zeta^2 + \dots + \zeta^{p-1} = -1$. Với $p = 7$ và $f = 3$, hai chu kỳ là $\eta$ và $\eta'$ của @sec:cycl-galois, và với $f = 2$ chúng là ba số $2\cos(2\pi k/7)$.

@@ -38,6 +38,9 @@ The projections of $D$ to $L$ and to $L'$ are onto, because the images contain g
 Let $L$ be a complex Lie algebra of finite dimension. A **compact real form** of $L$ is a [[real-form|real form]] of $L$ that is a compact Lie algebra (@def:lhaa-compact-algebra).
 :::
 
+::: lean def:ccls-compact-form
+:::
+
 So $\mathfrak{su}(n)$ is a compact real form of $\mathfrak{sl}(n, \mathbb{C})$. In it the map $\sigma X = -X^*$ is the identity. On $\mathfrak{sl}(n, \mathbb{C})$ this map is conjugate-linear, it is an automorphism of the real Lie algebra, and it takes the root vector $E_{jk}$ to $-E_{kj}$. We look for such a map in general.
 
 ::: theorem thm:ccls-compact-form (The compact real form) {lean="none: Mathlib has no compact real form of a semisimple complex Lie algebra"}

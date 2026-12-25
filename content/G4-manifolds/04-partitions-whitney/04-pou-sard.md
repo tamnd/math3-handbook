@@ -12,6 +12,9 @@ N2 and N3 defined sets of measure zero by countable covers with boxes or interva
 A set $A \subseteq \mathbb{R}^n$ has measure zero when for each $\varepsilon > 0$ there are countably many closed cubes $Q_1, Q_2, \dots$ that cover $A$ with $\sum_j \operatorname{vol}(Q_j) < \varepsilon$. A subset $A$ of a smooth $n$-manifold $M$ has measure zero in $M$ when $\varphi(A \cap U)$ has measure zero in $\mathbb{R}^n$ for each smooth chart $(U, \varphi)$ of $M$. This is the notion of **measure zero in a manifold**.
 :::
 
+::: lean def:pou-measure-zero
+:::
+
 Boxes and cubes give the same sets of measure zero, since a box can be covered by finitely many small cubes of total volume as close to its own volume as we like. Open and closed cubes also give the same sets: enlarge each cube a little. Three facts in $\mathbb{R}^n$ are used again and again.
 
 1. A subset of a set of measure zero has measure zero.
@@ -30,6 +33,9 @@ Let $U \subseteq \mathbb{R}^n$ be open, let $F \colon U \to \mathbb{R}^n$ be of 
 The open set $U$ is a countable union of closed cubes $K$ such that a slightly larger closed cube $K'$ with the same centre also lies in $U$. By fact 2 it is enough to show that $F(A \cap K)$ has measure zero for one such $K$. The cube $K'$ is compact and convex, and the derivative $DF$ is continuous on it, so $\lVert DF \rVert \le L$ on $K'$ for some $L$. By the mean value inequality (@thm:mean-value-inequality), $\lVert F(\mathbf{x}) - F(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ for $\mathbf{x}, \mathbf{y} \in K'$.
 
 Let $\varepsilon > 0$, and cover $A \cap K$ by closed cubes $Q_j$ of total volume less than $\varepsilon$. We may take each side smaller than the gap between $K$ and the boundary of $K'$, and drop the cubes that miss $K$. Then each $Q_j$ lies in $K'$. A cube of side $s$ has diameter $\sqrt{n} \, s$, so its image lies in a ball of radius $L \sqrt{n} \, s$, and so in a cube of side $2L\sqrt{n} \, s$. So $F(A \cap K)$ is covered by cubes of total volume less than $(2L\sqrt{n})^n \varepsilon$. Since $\varepsilon$ is arbitrary, $F(A \cap K)$ has measure zero.
+:::
+
+::: lean prop:pou-measure-zero-invariant
 :::
 
 Let $\mathcal{A}$ be a smooth atlas of $M$, and suppose that $\varphi(A \cap U)$ has measure zero for each chart of $\mathcal{A}$. Let $(V, \psi)$ be any smooth chart. Countably many charts $(U_i, \varphi_i)$ of $\mathcal{A}$ cover $M$, by second countability, and
@@ -64,6 +70,9 @@ Let $K \subseteq \mathbb{R} \times \mathbb{R}^{n-1}$ be compact, and suppose tha
 
 ::: proof
 Let $K \subseteq [a, b] \times \mathbb{R}^{n-1}$ and $\varepsilon > 0$. Each slice $K_t$ is compact, so it is covered by finitely many open cubes of total volume less than $\varepsilon$; let $O_t$ be their union. The compact set $K$ does not meet the closed set $\{ t \} \times (\mathbb{R}^{n-1} \setminus O_t)$, so it has a positive distance from it. Hence there is an open interval $I_t \ni t$ with $K \cap (I_t \times \mathbb{R}^{n-1}) \subseteq I_t \times O_t$. Finitely many $I_t$ cover $[a, b]$, and we may drop intervals until each point of $[a, b]$ lies in at most two of them. Then their total length is at most $2(b - a + 2)$ if each has length at most $1$. The boxes $I_t \times O_t$ cover $K$ with a total volume less than $2(b - a + 2)\varepsilon$.
+:::
+
+::: lean lem:pou-fubini
 :::
 
 ::: theorem thm:pou-sard (Sard's theorem) {lean="none: Mathlib has Sard's theorem only for maps of a vector space to itself"}

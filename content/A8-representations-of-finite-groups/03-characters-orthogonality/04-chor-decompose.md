@@ -51,6 +51,9 @@ Let $\chi_{\mathrm{reg}}$ be the character of the regular representation. For ea
 The **regular character** is $|G|$ at $1$ and $0$ elsewhere (Section 3.1). So $\langle \chi_{\mathrm{reg}}, \chi \rangle = \frac{1}{|G|}|G|\overline{\chi(1)} = \chi(1)$. By @cor:chor-multiplicity, each irreducible representation appears in the regular representation $\chi(1) \ge 1$ times. A representation of degree $|G|$ has at most $|G|$ irreducible summands, so there are finitely many irreducible characters. The decomposition gives $\chi_{\mathrm{reg}} = \sum_\chi \chi(1)\chi$, and its value at $1$ gives $|G| = \sum_\chi \chi(1)^2$.
 :::
 
+::: lean cor:chor-regular
+:::
+
 For $S_4$, $1 + 1 + 4 + 9 + 9 = 24$. So the five characters of the table are all of $\operatorname{Irr}(S_4)$: a sixth one would add at least $1$ to the sum. A6, @thm:artw-sum-of-squares, gave the same sum from the structure of $\mathbb{C}[G]$. Here it comes from one inner product.
 
 ## Exact computation

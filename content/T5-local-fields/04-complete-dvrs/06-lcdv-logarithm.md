@@ -4,7 +4,7 @@ title: Logarithm and exponential
 
 In this section $K$ has characteristic $0$ and $k$ has characteristic $p > 0$. We write $v$ for $v_K$ and $e$ for $e_K$. The series of the logarithm and of the exponential have denominators, and we first measure them.
 
-::: lemma lem:lcdv-denominators (Valuations of $n$ and $n!$)
+::: lemma lem:lcdv-denominators (Valuations of $n$ and $n!$) {lean="none: this library has only the valuation of the factorials, not the bounds for the terms"}
 For each integer $n \geq 1$,
 $$ v(n) \leq \frac{e(n - 1)}{p - 1} , \qquad v(n!) = \frac{e(n - s_p(n))}{p - 1} \leq \frac{e(n - 1)}{p - 1} , \qquad v(n) \leq e\log_p n . $$ {#eq:lcdv-denominators}
 Here $s_p(n) \geq 1$ is the sum of the digits of $n$ in base $p$, and $\log_p$ is the real logarithm in base $p$.

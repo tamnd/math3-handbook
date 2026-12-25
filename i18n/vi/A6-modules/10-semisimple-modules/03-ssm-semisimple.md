@@ -1,7 +1,7 @@
 ---
 title: Môđun nửa đơn
 source: content/A6-modules/10-semisimple-modules/03-ssm-semisimple.md
-source_hash: "ed0103b0"
+source_hash: "b356332e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,14 @@ Một không gian vectơ là tổng trực tiếp của các đường thẳng s
 Một $R$-môđun trái $M$ là một **môđun nửa đơn** khi nó là tổng của các môđun con đơn: có một họ $(S_i)_{i \in I}$ các môđun con đơn với $M = \sum_{i \in I} S_i$.
 :::
 
+::: lean def:ssm-semisimple-module
+:::
+
 Họ này có thể rỗng, nên $M = 0$ là nửa đơn. Tổng không nhất thiết là trực tiếp. Nhóm $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ là tổng của ba nhóm con cấp $2$ của nó, và tổng của hai nhóm con bất kỳ trong số đó đã là tổng trực tiếp và bằng cả nhóm.
 
 Chứng minh của định lý chính dựa trên một bổ đề. Một tổng $N + \sum_{j \in J} S_j$ là trực tiếp khi mỗi phần tử có duy nhất một cách viết dưới dạng $n + \sum_j s_j$, với hữu hạn $s_j \neq 0$. Một cách tương đương, $0 = n + \sum_j s_j$ chỉ khi $n = 0$ và mọi $s_j = 0$.
 
-::: lemma lem:ssm-complement (Một phần bù từ các hạng tử)
+::: lemma lem:ssm-complement (Một phần bù từ các hạng tử) {lean="none: thư viện này có một phần bù, nhưng không có phần bù là tổng của các thành viên của họ"}
 Cho $M = \sum_{i \in I} S_i$ với các môđun con đơn $S_i$, và cho $N$ là một môđun con của $M$. Khi đó có một tập con $J \subseteq I$ với
 $$ M = N \oplus \bigoplus_{j \in J} S_j . $$ {#eq:ssm-complement}
 :::
@@ -57,6 +60,9 @@ Thứ hai, nếu $L \neq 0$ thỏa 3 thì $L$ có một môđun con đơn. Lấy
 Bây giờ cho $N$ là tổng của mọi môđun con đơn của $M$, và $M = N \oplus N'$. Nếu $N' \neq 0$ thì theo bước thứ hai nó có một môđun con đơn. Môđun con này nằm trong $N$ và trong $N'$, mà hai môđun này giao nhau bằng $0$. Điều này không thể xảy ra, nên $N' = 0$ và $M = N$.
 :::
 
+::: lean thm:ssm-equivalent
+:::
+
 Với một không gian vectơ $V$ trên một vành chia $D$, các đường thẳng $Dv$ là đơn và $V$ là tổng của chúng. Vậy định lý cho một cơ sở của $V$, gồm một vectơ khác không trên mỗi đường thẳng của một tổng trực tiếp. Lấy $N$ là bao tuyến tính của một họ độc lập, @lem:ssm-complement mở rộng họ này thành một cơ sở. Đây là lập luận của @thm:fld-basis-exists, giờ trên một vành chia.
 
 ## Ví dụ và tính ổn định
@@ -73,6 +79,9 @@ Các môđun con, môđun thương và tổng trực tiếp của các môđun n
 
 ::: proof
 Cho $M = \sum_i S_i$ nửa đơn và $f : M \to M'$ là một đồng cấu toàn ánh. Khi đó $M' = \sum_i f(S_i)$. Hạt nhân của $f$ trên $S_i$ là $0$ hoặc $S_i$, nên $f(S_i)$ là đơn hoặc bằng $0$. Vậy $M'$ là tổng của các môđun con đơn. Điều này xử lý các môđun thương. Một môđun con $N$ có một phần bù $N'$ theo @thm:ssm-equivalent, và $N \cong M/N'$ là một môđun thương. Một tổng trực tiếp của các tổng môđun con đơn là một tổng các môđun con đơn.
+:::
+
+::: lean prop:ssm-sub-quotient
 :::
 
 ::: check chk:ssm-semisimple

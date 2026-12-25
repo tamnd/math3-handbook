@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách đến trạng thái dừng
 source: content/P4-stochastic-processes/04-mixing-first-look/02-mixt-distance.md
-source_hash: "eabdd797"
+source_hash: "7603d8fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Ta viết $P^t(x, \cdot)$ cho phân phối của $X_t$ khi xuất phát từ $x$
 $$ d(t) = \max_{x \in S} d_{TV}(P^t(x, \cdot), \pi) , \qquad \bar d(t) = \max_{x, y \in S} d_{TV}(P^t(x, \cdot), P^t(y, \cdot)) . $$ {#eq:mixt-d}
 Đại lượng thứ nhất là đại lượng mà ta muốn. Đại lượng thứ hai so sánh hai điểm xuất phát và không nhắc đến $\pi$, và nó có tính chất đại số tốt hơn.
 
-::: proposition prop:mixt-submultiplicative (Hai khoảng cách)
+::: proposition prop:mixt-submultiplicative (Hai khoảng cách) {lean="none: thư viện này chỉ có việc khoảng cách không tăng theo thời gian"}
 Với mọi $s, t \ge 0$:
 
 1. $d(t) \le \bar d(t) \le 2 d(t)$;
@@ -34,9 +34,6 @@ $$ d_{TV}(\mu P^t, \nu P^t) \le d_{TV}(\mu, \nu) \, \bar d(t) . $$ {#eq:mixt-con
 Điều này cũng đúng khi $\delta = 0$. Với $\mu = P^s(x, \cdot)$ và $\nu = P^s(y, \cdot)$, nó chính là khẳng định thứ hai.
 
 3. Lấy $\mu = P^s(x, \cdot)$ và $\nu = \pi$ trong @eq:mixt-contraction. Vì $\pi P^t = \pi$, ta được $d(s + t) \le d(s) \, \bar d(t)$. Trường hợp một bước, với $\bar d(1) \le 1$, là khẳng định thứ nhất.
-:::
-
-::: lean prop:mixt-submultiplicative
 :::
 
 Phần 2 là lý do khiến một con số mô tả được tốc độ của một xích. Nếu $\bar d(s) \le e^{-1}$ với một $s$ nào đó thì $\bar d(ks) \le e^{-k}$ với mỗi $k$. Vậy sau thời điểm $s$, cứ sau mỗi đoạn $s$ bước, khoảng cách giảm ít nhất theo thừa số $e$.

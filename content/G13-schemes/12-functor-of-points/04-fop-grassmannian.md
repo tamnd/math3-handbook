@@ -14,6 +14,9 @@ Over a field $K$ the point $(a_0 : \dots : a_n)$ gives the map $q(v) = \sum_i a_
 Let $0 \le r \le n$. A submodule $\mathcal{W} \subseteq \mathcal{O}_T^n$ is *locally a direct summand of rank* $r$ if $T$ has an open cover by sets $V$ such that $\mathcal{W}|_V$ is free of rank $r$ and $\mathcal{O}_V^n = \mathcal{W}|_V \oplus \mathcal{W}'$ with a free submodule $\mathcal{W}'$. Let $\operatorname{Gr}(r, n)(T)$ be the set of these submodules. A morphism $g : T' \to T$ sends $\mathcal{W}$ to $g^\ast\mathcal{W}$. The **Grassmannian scheme** $\operatorname{Gr}(r, n)$ is the scheme that represents this functor. It exists by @thm:fop-grassmannian.
 :::
 
+::: lean def:fop-grassmannian
+:::
+
 The pullback is defined because of the direct sum: $g^\ast\mathcal{O}_T^n = \mathcal{O}_{T'}^n$ is the direct sum of the pullbacks, so $g^\ast\mathcal{W}$ is again a submodule. It is enough to ask that $\mathcal{O}_T^n/\mathcal{W}$ is locally free of rank $n - r$. Then the quotient map splits locally, and $\mathcal{W}$ is locally a direct summand, so it is locally free too (@prop:flt-projective). The $K$-valued points for a field $K$ are the subspaces of dimension $r$ in $K^n$, as in G7 (@def:grsm-variety).
 
 ::: pitfall pit:fop-submodule (A free submodule need not be a point)

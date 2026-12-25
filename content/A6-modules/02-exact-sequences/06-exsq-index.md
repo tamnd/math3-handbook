@@ -11,6 +11,9 @@ Let $f: M \to N$ be a homomorphism of modules whose kernel and cokernel are fini
 $$ i(f) = \frac{|\operatorname{coker} f|}{|\ker f|}. $$ {#eq:exsq-index}
 :::
 
+::: lean def:exsq-index
+:::
+
 ::: example ex:exsq-index-n (Multiplication by n)
 Let $n \neq 0$ and let $f: \mathbb{Z} \to \mathbb{Z}$ be $f(x) = nx$. Then $\ker f = 0$ and $\operatorname{coker} f = \mathbb{Z}/n$, so $i(f) = |n|$. On $\mathbb{Z}/6$, multiplication by $2$ has kernel $\{0, 3\}$ and image $\{0, 2, 4\}$, so its cokernel is $\mathbb{Z}/2$ and its index is $2/2 = 1$. @fig:exsq-index draws the two maps.
 :::
@@ -21,7 +24,7 @@ Left: multiplication by $3$ on $\mathbb{Z}$, with kernel $0$ and cokernel $\math
 
 ## Orders along an exact sequence
 
-::: lemma lem:exsq-alternating-product (Alternating product of orders)
+::: lemma lem:exsq-alternating-product (Alternating product of orders) {lean="none: this library has only the case of a short exact sequence"}
 Let $0 \to A_1 \to A_2 \to \cdots \to A_k \to 0$ be an exact sequence of finite modules. Then
 $$ |A_1| \, |A_2|^{-1} \, |A_3| \cdots |A_k|^{(-1)^{k+1}} = 1. $$ {#eq:exsq-alternating-product}
 :::
@@ -64,6 +67,9 @@ Let $f: M \to N$ be a homomorphism of finite modules. Then $i(f) = |N| / |M|$. I
 
 ::: proof
 The sequence $0 \to \ker f \to M \xrightarrow{f} N \to \operatorname{coker} f \to 0$ is exact. By @lem:exsq-alternating-product, $|\ker f| \, |N| = |M| \, |\operatorname{coker} f|$.
+:::
+
+::: lean prop:exsq-index-endomorphism
 :::
 
 This is the analogue of $\dim \ker f - \dim \operatorname{coker} f = \dim V - \dim W$. The index does not see the map, only its source and target. Maps of infinite modules can have any index: the index of $n$ on $\mathbb{Z}$ is $|n|$. For a square integer matrix $A$ with $\det A \neq 0$, @exr:exsq-index-det shows that $i(A) = |\det A|$ on $\mathbb{Z}^n$, and then @thm:exsq-index-product gives $|\det AB| = |\det A| \, |\det B|$ again.

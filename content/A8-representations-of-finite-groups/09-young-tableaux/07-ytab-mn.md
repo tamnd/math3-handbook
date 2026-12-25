@@ -12,6 +12,9 @@ Let $\nu \subseteq \lambda$ be partitions, with the diagram of $\nu$ inside that
 A skew diagram $\gamma = \lambda/\nu$ is a **border strip** of $\lambda$ if it has these properties. It is not empty, any two of its boxes are joined by a chain of adjacent boxes of $\gamma$, and it contains no $2 \times 2$ square of boxes. Its size $|\gamma|$ is the number of its boxes, and its height $\operatorname{ht}(\gamma)$ is the number of its rows minus $1$.
 :::
 
+::: lean def:ytab-border-strip
+:::
+
 A border strip is also called a rim hook. It runs along the lower right edge of $\lambda$, and removing it leaves the diagram $\nu$. @fig:ytab-border-strips shows the three border strips of size $3$ of $(4, 3, 2, 1)$.
 
 ::: figure fig:ytab-border-strips {fig=a8-ytab-border-strips width=0.95}

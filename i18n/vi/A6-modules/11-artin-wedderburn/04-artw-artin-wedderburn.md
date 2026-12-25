@@ -1,7 +1,7 @@
 ---
 title: Định lý Artin-Wedderburn
 source: content/A6-modules/11-artin-wedderburn/04-artw-artin-wedderburn.md
-source_hash: "ede4019e"
+source_hash: "a9b76889"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một vành nửa đơn có hữu hạn môđun đơn (@cor:ssm-ring-finite). M�
 Cho $R$ là một vành nửa đơn. Khi đó
 $$ R \cong M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r) $$ {#eq:artw-product}
 với các vành chia $D_1, \dots, D_r$ và các số nguyên $n_i \geq 1$. Ở đây $r$ là số các $R$-môđun trái đơn sai khác một đẳng cấu, và các cặp $(n_i, D_i)$ là duy nhất sai khác thứ tự và đẳng cấu của các $D_i$. Ngược lại, mỗi tích như vậy là một vành nửa đơn.
+:::
+
+::: lean thm:artw-artin-wedderburn
 :::
 
 Đây là **định lý Artin-Wedderburn**. Trong hình ảnh của @fig:artw-blocks, một phần tử của $R$ là một ma trận chéo khối, và khối thứ $i$ có các phần tử trong $D_i$.
@@ -51,6 +54,9 @@ Cho $k$ là trường đóng đại số, và cho $R$ là một $k$-đại số 
 
 ::: proof
 Cho $D$ là một đại số chia hữu hạn chiều trên $k$, với $k$ nằm trong tâm của $D$. Với $d \in D$, vành $k[d]$ giao hoán, không có ước của không, và hữu hạn chiều trên $k$. Vậy nó là một trường có bậc hữu hạn trên $k$, và nó bằng $k$. Do đó $d \in k$ và $D = k$. Áp dụng điều này cho mỗi $D_i$ và dùng @eq:artw-dimension.
+:::
+
+::: lean cor:artw-closed
 :::
 
 Trên $\mathbb{R}$ có nhiều khả năng hơn. Các đại số chia hữu hạn chiều trên $\mathbb{R}$ là $\mathbb{R}$, $\mathbb{C}$ và $\mathbb{H}$, theo một định lý của Frobenius [@frobenius1878]. Vậy một $\mathbb{R}$-đại số nửa đơn là một tích của các vành $M_n(\mathbb{R})$, $M_n(\mathbb{C})$ và $M_n(\mathbb{H})$. @sec:artw-group-algebras chỉ ra rằng cả ba loại đều xuất hiện trong các đại số nhóm.

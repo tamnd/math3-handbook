@@ -1,7 +1,7 @@
 ---
 title: Độ dài
 source: content/A6-modules/09-length-krull-schmidt/04-flen-length.md
-source_hash: "0efcfd78"
+source_hash: "f7ac277c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ B = P_0 \supset \dots \supset P_s = N_0 \supset \dots \supset N_r = 0 $$
 là một dãy hợp thành của $B$, có độ dài $s + r = \ell(C) + \ell(A)$.
 :::
 
+::: lean thm:flen-length-additive
+:::
+
 Các nhân tử hợp thành của $B$ là các nhân tử hợp thành của $A$ cùng với các nhân tử hợp thành của $C$. Từ đó suy ra ba quy tắc.
 
 ::: corollary cor:flen-length-rules (Các quy tắc cho độ dài)
@@ -33,6 +36,9 @@ Cho $M$ và $N$ có độ dài hữu hạn.
 
 ::: proof
 Phần 1 là @eq:flen-additive cho $0 \to M \to M \oplus N \to N \to 0$. Trong phần 2, $\ell(M/N) = 0$, nên $M/N = 0$. Với phần 3, dãy $0 \to \ker f \to M \to f(M) \to 0$ cho $\ell(M) = \ell(\ker f) + \ell(f(M))$. Nếu $f$ là đơn ánh thì $\ell(f(M)) = \ell(M)$, và $f(M) = M$ theo phần 2. Nếu $f$ là toàn ánh thì $\ell(\ker f) = 0$, nên $\ker f = 0$.
+:::
+
+::: lean cor:flen-length-rules
 :::
 
 Phần 3 không đúng với $\mathbb{Z}$: phép nhân với $2$ là đơn ánh nhưng không là toàn ánh. Trong $\mathbb{Z}(p^\infty)$, phép nhân với $p$ là toàn ánh, vì nhóm này chia được, nhưng không là đơn ánh.
@@ -99,6 +105,9 @@ Cho $D$ là một vành chia.
 
 ::: proof
 Một iđêan trái $L \neq 0$ của $D$ chứa một $d \neq 0$ nào đó, nên nó chứa $d^{-1}d = 1$, và $L = D$. Đây là phần 1. Phần 2 suy ra từ phần 1 của @cor:flen-length-rules, và từ phần 2 của @thm:flen-jordan-holder.
+:::
+
+::: lean prop:flen-vector-space
 :::
 
 Vậy số chiều của một không gian trên $D$ là độ dài của nó, như trên một trường. Điều này lại cho thấy một vành chia có số cơ sở bất biến, như @thm:lmod-ibn-division đã chứng minh.

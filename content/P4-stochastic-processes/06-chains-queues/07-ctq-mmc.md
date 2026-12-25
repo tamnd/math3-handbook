@@ -8,7 +8,7 @@ With $c = \infty$ there is a server for each customer, and $\mu_k = k \mu$ for a
 
 ## Stationary laws {#sec:ctq-mmc-law}
 
-::: proposition prop:ctq-mmc (Stationary law of the M/M/c queue)
+::: proposition prop:ctq-mmc (Stationary law of the M/M/c queue) {lean="none: this library has only the algebra of the balance equations, not the recurrence"}
 The chain with the rates @eq:ctq-mmc-rates does not explode.
 
 1. Let $c < \infty$. If $\rho < 1$, the chain is positive recurrent with the stationary law
@@ -23,9 +23,6 @@ After $n$ jumps the state is at most $Y_0 + n$, so $q(Y_n) \le \lambda + \mu (Y_
 For $k \le c$ the product is $a^k / k!$. For $c < \infty$ each further factor is $\lambda / (c \mu) = \rho$, so the sum from $k = c$ on is $\frac{a^c}{c!} \sum_{i \ge 0} \rho^i$. It is finite exactly when $\rho < 1$, and then it is $\frac{a^c}{c! (1 - \rho)}$. For $c = \infty$ the sum of all $a^k/k!$ is $e^a$, so $\pi(k) = e^{-a} a^k / k!$.
 :::
 
-::: lean prop:ctq-mmc
-:::
-
 For the help desk $a = 2$, $c = 3$ and $\rho = \frac23$. So $1/\pi(0) = 1 + 2 + 2 + \frac{8}{6} \cdot 3 = 9$, and $\pi = \frac19 (1, 2, 2, \frac43, \frac89, \ldots)$ (@fig:ctq-mmc). For $c = 1$ the proposition gives the geometric law of @thm:mkv-mm1.
 
 ::: figure fig:ctq-mmc {fig=p4-ctq-mmc width=1.0 panels=3}
@@ -36,7 +33,7 @@ The stationary law of the M/M/3 queue for three loads: (a) $\rho = 0.5$, (b) $\r
 
 A customer waits if all $c$ servers are busy at the arrival (@fig:ctq-erlang).
 
-::: proposition prop:ctq-erlang-c (Erlang's formula for waiting)
+::: proposition prop:ctq-erlang-c (Erlang's formula for waiting) {lean="none: this library has only part 3"}
 Let $c < \infty$ and $\rho = a / c < 1$. Let
 $$ C(c, a) = \sum_{k \ge c} \pi(k) = \frac{a^c}{c! \, (1 - \rho)} \, \pi(0) . $$ {#eq:ctq-erlang-c}
 
@@ -57,9 +54,6 @@ where we summed over $i \ge j$ first. This is $C(c, a) e^{-c \mu (1 - \rho) s}$,
 (3) Let $G_k = \sum_{j \le k} a^j / j!$ and $b_k = (a^k / k!) / G_k$. Then $b_0 = 1$, and $1/b_k = 1 + G_{k-1} \, k! / a^k = 1 + k / (a \, b_{k-1})$. This is the recursion for $B_k$, so $B_k = b_k$. By @prop:ctq-mmc,
 $$ \frac{1}{C(c, a)} = 1 + (1 - \rho) \frac{G_{c-1}}{a^c / c!} = 1 + (1 - \rho) \Big( \frac{1}{B_c} - 1 \Big) , $$
 which is the claim.
-:::
-
-::: lean prop:ctq-erlang-c
 :::
 
 In the recursion $B_k$ stays in $(0, 1]$. The powers and factorials of @eq:ctq-erlang-c would overflow for a few hundred servers.

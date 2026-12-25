@@ -1,7 +1,7 @@
 ---
 title: Thớ và mầm
 source: content/F6-category-theory/12-sheaves/04-shv-stalks.md
-source_hash: "0d33721d"
+source_hash: "c46c6578"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Trên một không gian hữu hạn, chương trình tính thớ và mầm theo 
 1. với một điểm $x$, gọi $U_x$ là tập mở nhỏ nhất chứa $x$
 2. trả về thớ $F_x = F(U_x)$
 3. với một lát cắt $s \in F(U)$ có $x \in U$, trả về mầm $[s]_x = s|_{U_x}$
+:::
+
+::: lean alg:shv-stalks
 :::
 
 ## Lát cắt được xác định bởi mầm

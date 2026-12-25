@@ -9,6 +9,9 @@ Let $1 \le p < \infty$. The **discrete Hilbert transform** of $a \in \ell^p(\mat
 $$ (H_d a)_n = \sum_{m \ne n} \frac{a_m}{n - m} \qquad (n \in \mathbb{Z}) . $$ {#eq:hht-discrete}
 :::
 
+::: lean def:hht-discrete
+:::
+
 The series converges absolutely by Hölder's inequality, since $\sum_{k \ge 1} k^{-p'} < \infty$ for $p' > 1$. There is no factor $\frac1\pi$ here, so we expect the norm $\pi$ on $\ell^2$.
 
 ::: theorem thm:hht-discrete (The norm on sequences) {lean="none: new; Mathlib has no discrete Hilbert transform"}

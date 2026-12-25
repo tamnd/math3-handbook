@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/05-finite-fields/exercises.md
-source_hash: "7bbe2722"
+source_hash: "bc24ab66"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ Chứng minh trong Lean rằng 3 sinh ra $\mathbb{F}_7^\times$, theo dạng củ
 example : (3 : ZMod 7) ^ 6 = 1 ∧ (3 : ZMod 7) ^ 2 ≠ 1 ∧ (3 : ZMod 7) ^ 3 ≠ 1 := by
   sorry
 ```
+:::
+
+::: lean exr:ffld-lean-generator
 :::
 
 ::: exercise exr:ffld-wilson {level=3}

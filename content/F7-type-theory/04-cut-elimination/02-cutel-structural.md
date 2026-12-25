@@ -111,6 +111,9 @@ If $A = B \to D$, the premises are $\Gamma, A, A \Rightarrow B$, since the left 
 The case where $A$ is an atom or $\bot$ cannot occur here, since no rule acts on an atom or on $\bot$ on the left. In each case the new derivation has height at most $h$.
 :::
 
+::: lean thm:cutel-admissible
+:::
+
 The proof is a program. The function `Contract` follows it case by case.
 
 ```go file=examples/F7/seq/admissible.go region=cutel-contract

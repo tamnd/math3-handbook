@@ -1,7 +1,7 @@
 ---
 title: Các chiến lược
 source: content/F7-type-theory/01-untyped-lambda/07-ulc-strategies.md
-source_hash: "c0891a5b"
+source_hash: "da1da171"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Các redex của một hạng thức được sắp theo vị trí ký hiệu đ
 1. Nếu $M$ không có redex nào, dừng: $M$ ở dạng chuẩn tắc.
 2. Trong thứ tự chuẩn tắc, chọn redex trái nhất. Nó là ngoài cùng, vì một redex chứa một redex khác bắt đầu ở bên trái redex đó. Trong thứ tự áp dụng, chọn redex trong cùng trái nhất.
 3. Co redex đã chọn, và đi tới bước 1 với hạng thức mới, trừ khi đã làm xong $n$ bước.
+:::
+
+::: lean alg:ulc-reduce
 :::
 
 ```go file=examples/F7/ulc/reduce.go region=reduce

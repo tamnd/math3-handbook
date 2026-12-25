@@ -1,7 +1,7 @@
 ---
 title: Trường đầy đủ
 source: content/G4-manifolds/05-vector-fields-flows/04-vff-complete.md
-source_hash: "acd2838b"
+source_hash: "a83d799d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Phép quay của mặt cầu kéo dài mãi mãi, còn các đường cong của
 
 ::: definition def:vff-complete (Trường đầy đủ)
 Một trường vectơ trơn $X$ trên $M$ là một **trường vectơ đầy đủ** khi mỗi đường cong tích phân cực đại của nó xác định trên toàn $\mathbb{R}$, tức là khi $\mathcal{D} = \mathbb{R} \times M$.
+:::
+
+::: lean def:vff-complete
 :::
 
 Các trường của $S^1$, $S^2$, $T^2$ và $S^3$ trong @sec:vff-fields là đầy đủ, vì ta đã tìm được các đường cong của chúng trên $\mathbb{R}$. Trường $x^2 \, \partial/\partial x$ trên $\mathbb{R}$ không đầy đủ. Trường $\partial/\partial x$ trên $(0, 1)$ cũng vậy, trong khi cùng công thức đó trên $\mathbb{R}$ cho một trường đầy đủ. Vậy tính đầy đủ phụ thuộc vào đa tạp chứ không chỉ vào công thức.

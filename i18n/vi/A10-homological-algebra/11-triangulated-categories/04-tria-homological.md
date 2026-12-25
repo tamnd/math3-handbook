@@ -1,7 +1,7 @@
 ---
 title: "Các hàm tử đồng điều"
 source: content/A10-homological-algebra/11-triangulated-categories/04-tria-homological.md
-source_hash: "dc90bffc"
+source_hash: "a92811ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $\mathcal{T}$ và $\mathcal{T}'$ là các phạm trù tam giác.
 
 1. Một hàm tử cộng tính $H$ từ $\mathcal{T}$ đến một phạm trù abel là một **hàm tử đồng điều** nếu $H(X) \to H(Y) \to H(Z)$ là khớp với mỗi tam giác phân biệt $X \to Y \to Z \to X[1]$.
 2. Một **hàm tử tam giác** là một hàm tử cộng tính $F\colon \mathcal{T} \to \mathcal{T}'$ với một đẳng cấu tự nhiên $\varphi_X\colon F(X[1]) \to F(X)[1]$, sao cho $(Fu,\ Fv,\ \varphi_X \circ Fw)$ là phân biệt với mỗi tam giác phân biệt $(u, v, w)$.
+:::
+
+::: lean def:tria-homological
 :::
 
 Theo TR2, một hàm tử đồng điều cho một dãy khớp dài
@@ -46,6 +49,9 @@ $$ (Gu, v', w') \longrightarrow (Gu,\ Gv,\ \psi_X G(w)) . $$
 Ta chỉ ra rằng $c^\flat$ là một đẳng cấu. Áp dụng $\operatorname{Hom}(S, -)$. Tam giác thứ nhất cho một dãy khớp. Theo phép liên hợp và $\psi$, tam giác thứ hai cho dãy @eq:tria-hom-out với $W = FS$ và tam giác $(u, v, w)$. Dãy này cũng khớp. Theo bổ đề năm, $\operatorname{Hom}(S, c^\flat)$ là song ánh với mỗi $S$, nên $c^\flat$ là một đẳng cấu. Theo TR1, tam giác thứ hai là phân biệt.
 
 Phạm trù đối của một phạm trù tam giác là tam giác, với phép dịch chuyển ngược. Vậy khẳng định cho một liên hợp trái suy ra được.
+:::
+
+::: lean thm:tria-adjoint
 :::
 
 ## Các vật compact

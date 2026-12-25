@@ -45,6 +45,9 @@ Over a subfield $F$ of $\mathbb{C}$, a representation can fail to be written by 
 Let $\chi$ be an irreducible character of $G$, and let $F \subseteq \mathbb{C}$ be a field that contains all the values of $\chi$. The **Schur index** $m_F(\chi)$ is the least $m \ge 1$ such that $m\chi$ is the character of a representation over $F$.
 :::
 
+::: lean def:fsi-schur-index
+:::
+
 Such an $m$ exists, and $m_F(\chi) \le \chi(1)$. Indeed $\chi(g^{-1}) = \overline{\chi(g)} \in F$, so $e_\chi \in F[G]$. The left ideal $F[G]e_\chi$ is a representation over $F$. Over $\mathbb{C}$ it becomes $\mathbb{C}[G]e_\chi$, which holds $\chi(1)$ copies of $V$ by @thm:chor-central-idempotents and @thm:msk-regular. Schur proved that $m_F(\chi)$ divides $\chi(1)$ [@schur1906].
 
 For a real valued $\chi$, $m_{\mathbb{R}}(\chi)$ is $1$ for real type and $2$ for quaternionic type, where $W_{\mathbb{C}} \cong V \oplus V$. For $F \subseteq \mathbb{R}$, $m_F(\chi) \ge m_{\mathbb{R}}(\chi)$.

@@ -4,7 +4,7 @@ title: Spin groups and groups of low dimension
 
 By @thm:gsub-pi1-classical the group $\pi_1(SO(n))$ has two elements for $n \ge 3$. So the universal covering of $SO(n)$ has two sheets.
 
-::: definition def:lcor-spin (The spin group)
+::: definition def:lcor-spin (The spin group) {lean="none: Mathlib has the spin group from the Clifford algebra, but not as the universal covering group"}
 Let $n \ge 3$. The **spin group** $\mathrm{Spin}(n)$ is the universal covering group of $SO(n)$.
 :::
 

@@ -14,6 +14,9 @@ is the generalized momentum of the coordinate $q^i$. For a point of mass $m$ wit
 The coordinate $q^1$ of a chart is a **cyclic coordinate** of $L$ if $\partial L/\partial q^1 = 0$ in the natural chart. It is also called an ignorable coordinate. The velocity $v^1$ may still occur in $L$.
 :::
 
+::: lean def:symn-cyclic
+:::
+
 ::: proposition prop:symn-cyclic (The momentum of a cyclic coordinate)
 Let $q^1$ be a cyclic coordinate of $L$. Then $p_1$ is constant along each motion, as long as the motion stays in the chart. Conversely, let $L$ not depend on $t$, let the matrix $W = (\partial^2L/\partial v^i\partial v^j)$ be invertible on $TQ$, and let $p_1$ be constant along each motion in the chart. Then $q^1$ is cyclic.
 :::
@@ -22,6 +25,9 @@ Let $q^1$ be a cyclic coordinate of $L$. Then $p_1$ is constant along each motio
 Along a motion, Lagrange's equation @eq:lagm-lagrange for $i = 1$ is
 $$ \frac{dp_1}{dt} = \frac{\partial L}{\partial q^1}(q, q', t) . $$ {#eq:symn-p-rate}
 If $q^1$ is cyclic, the right side is $0$. For the converse, take any point $(q_0, v_0)$ of the natural chart. By @prop:lagm-second-order-field a motion starts there. For it the left side of @eq:symn-p-rate is $0$ at the start, so $\partial L/\partial q^1 = 0$ at $(q_0, v_0)$.
+:::
+
+::: lean prop:symn-cyclic
 :::
 
 When $W$ is invertible, the motions are the integral curves of a field $Z$ on $TQ$ (@prop:lagm-second-order-field). Then a function on $TQ$ that is constant along each motion is a [[first-integral|first integral]] of $Z$ in the sense of @def:exu-first-integral. We often say integral for short, also for functions that depend on $t$.

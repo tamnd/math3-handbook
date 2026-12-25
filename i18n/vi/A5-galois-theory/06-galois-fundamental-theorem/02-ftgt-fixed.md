@@ -1,7 +1,7 @@
 ---
 title: Trường cố định
 source: content/A5-galois-theory/06-galois-fundamental-theorem/02-ftgt-fixed.md
-source_hash: "8fd25b6b"
+source_hash: "18d8e52c"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Nhóm Galois đi từ trường tới nhóm: một trường $E$ nằm giữa $K
 ::: definition def:ftgt-fixed-field (Trường cố định)
 Cho $L$ là một trường và $H$ là một tập các tự đẳng cấu của $L$. **Trường cố định** của $H$ là
 $$ L^H = \{ a \in L : h(a) = a \text{ với mọi } h \in H \} . $$
+:::
+
+::: lean def:ftgt-fixed-field
 :::
 
 $L^H$ là một trường con của $L$. Nó chứa 0 và 1, và nếu $h(a) = a$ và $h(b) = b$ thì $h(a - b) = a - b$, $h(ab) = ab$ và $h(a^{-1}) = a^{-1}$ với $a \neq 0$. Nếu $H \subseteq \operatorname{Gal}(L/K)$ thì $K \subseteq L^H$, nên $L^H$ là một trường trung gian của $L/K$. Trường cố định của một tập là trường cố định của nhóm con sinh bởi tập đó, nên ta có thể lấy $H$ là một nhóm con.
@@ -57,6 +60,9 @@ Chứng minh định lý Artin dùng đại số tuyến tính trên $L$, và n�
 Cho $G$ là một nhóm và $L$ là một trường. Một **đặc trưng của một nhóm** $G$ vào $L$ là một đồng cấu nhóm $\chi \colon G \to L^\times$ vào nhóm nhân của $L$.
 :::
 
+::: lean def:ftgt-character
+:::
+
 Mọi đồng cấu trường $\sigma \colon L \to M$ thu hẹp thành một đặc trưng $L^\times \to M^\times$, vì $\sigma(ab) = \sigma(a)\sigma(b)$ và $\sigma(a) \neq 0$ với $a \neq 0$. Các đặc trưng có giá trị trong $L$ có thể được cộng với nhau và nhân với các phần tử của $L$, như các hàm $G \to L$. Một hệ thức giữa các đặc trưng là một phương trình $c_1\chi_1 + \dots + c_n\chi_n = 0$ với $c_i \in L$, nghĩa là $\sum c_i\chi_i(g) = 0$ với mọi $g \in G$. Định lý tiếp theo, **tính độc lập của các đặc trưng**, nói rằng không có hệ thức nào ngoài hệ thức tầm thường.
 
 ::: theorem thm:ftgt-dedekind (Định lý Dedekind về tính độc lập của các đặc trưng)
@@ -73,6 +79,9 @@ $$ \sum_{i=1}^m c_i\chi_i(h)\chi_i(g) = 0 \quad \text{với mọi } g . $$
 Nhân hệ thức ban đầu với $\chi_m(h)$ và trừ đi:
 $$ \sum_{i=1}^{m-1} c_i\bigl(\chi_i(h) - \chi_m(h)\bigr)\chi_i(g) = 0 \quad \text{với mọi } g . $$
 Số hạng với $i = m$ đã biến mất, và hệ số của $\chi_1$ là $c_1(\chi_1(h) - \chi_m(h)) \neq 0$. Đây là một hệ thức không tầm thường với ít hơn $m$ hệ số khác không, mâu thuẫn.
+:::
+
+::: lean thm:ftgt-dedekind
 :::
 
 Với các tự đẳng cấu, định lý nói điều sau. Nếu $\sigma_1, \dots, \sigma_n$ là các tự đẳng cấu phân biệt của $L$ và $\sum c_i\sigma_i(a) = 0$ với mọi $a \in L$ thì mọi $c_i$ bằng 0. Áp dụng định lý với $G = L^\times$. Trường hợp $a = 0$ không thêm gì.
@@ -110,6 +119,9 @@ Cho $\tau \in H$. Áp dụng $\tau$ cho phương trình của hàng $i$ ta đư�
 Bây giờ xét hàng với $\sigma_1 = 1$: $\sum_j w_jx_j = 0$, với $x_j \in F$ và $x_1 = 1$. Vậy $w_1, \dots, w_{n+1}$ phụ thuộc trên $F$. Do đó $[L : F] \le n$, và phần 1 được chứng minh.
 
 Với phần 2, mọi phần tử của $H$ giữ cố định $F$, nên $H \subseteq \operatorname{Gal}(L/F)$. Theo @prop:sepn-aut-equality, $\lvert\operatorname{Gal}(L/F)\rvert \le [L : F] = n = \lvert H\rvert$. Vậy hai nhóm bằng nhau.
+:::
+
+::: lean thm:ftgt-artin
 :::
 
 ::: figure fig:ftgt-artin {fig=a5-ftgt-artin width=0.8}

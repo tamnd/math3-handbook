@@ -1,7 +1,7 @@
 ---
 title: Chia ba góc
 source: content/A5-galois-theory/03-ruler-compass/04-rcc-trisect.md
-source_hash: "3cd05b16"
+source_hash: "d3ede9e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Số $x = 2\cos 20^\circ$ là một nghiệm của $x^3 - 3x - 1$, và đa thứ
 
 ::: proof
 Đặt $\theta = 20^\circ$ vào @eq:rcc-triple: $4c^3 - 3c = \cos 60^\circ = \frac12$. Nhân với 2 và viết $x = 2c$; khi đó $x^3 - 3x - 1 = 0$. Một nghiệm hữu tỉ của đa thức monic này là một số nguyên chia hết 1. Nhưng $1 - 3 - 1 = -3$ và $-1 + 3 - 1 = 1$, nên không có nghiệm nào như vậy, và đa thức bậc ba này bất khả quy theo @thm:irrt-degree-three. Vì $\mathbb{Q}(\cos 20^\circ) = \mathbb{Q}(x)$, cả hai đều có bậc 3.
+:::
+
+::: lean prop:rcc-cos20
 :::
 
 Ba nghiệm của $x^3 - 3x - 1$ là $2\cos 20^\circ$, $2\cos 140^\circ$ và $2\cos 260^\circ$, vì gấp ba mỗi góc này đều được $60^\circ$, sai khác một bội của $360^\circ$. @fig:rcc-trisect cho thấy góc và đa thức bậc ba.

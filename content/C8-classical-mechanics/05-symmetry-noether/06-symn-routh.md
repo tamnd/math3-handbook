@@ -16,6 +16,9 @@ $$ R(\bar{q}, \bar{v}, t) = L(\bar{q}, \psi, \bar{v}, t) - c\,\psi $$ {#eq:symn-
 is **Routh's function** of $L$ on the level $p_1 = c$. It is also called the Routhian.
 :::
 
+::: lean def:symn-routhian
+:::
+
 ::: proposition prop:symn-routh (Routh's reduction)
 Let $q^1$ be cyclic, let $\partial^2L/\partial(v^1)^2 \ne 0$, and let $R$ be Routh's function on the level $p_1 = c$.
 
@@ -27,6 +30,9 @@ Let $q^1$ be cyclic, let $\partial^2L/\partial(v^1)^2 \ne 0$, and let $R$ be Rou
 Let $y$ be one of the variables $q^a$, $v^a$ with $a \ge 2$. By the chain rule,
 $$ \frac{\partial R}{\partial y} = \frac{\partial L}{\partial y} + \Bigl( \frac{\partial L}{\partial v^1} - c \Bigr)\frac{\partial\psi}{\partial y} = \frac{\partial L}{\partial y} $$ {#eq:symn-routh-derivative}
 at $v^1 = \psi$, since the bracket is $0$ there. So along a curve with $(q^1)' = \psi$ the equations of $R$ for $q^a$ are the equations of $L$ for $q^a$. This is part 1. In part 2 the curve has $(q^1)' = \psi$, so it satisfies the equations of $L$ for $a \ge 2$. The equation for $q^1$ is $\frac{d}{dt}p_1 = 0$, and it holds since $p_1 = c$.
+:::
+
+::: lean prop:symn-routh
 :::
 
 A system with $n$ degrees of freedom became one with $n - 1$. At the end one integral gives the removed coordinate.

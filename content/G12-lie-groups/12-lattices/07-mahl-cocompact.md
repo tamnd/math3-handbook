@@ -12,6 +12,9 @@ If $x, y, z$ are integers with $x^2 + y^2 = 3z^2$, then $x = y = z = 0$.
 Let there be a solution other than $(0, 0, 0)$, and take one with $\max(|x|, |y|, |z|)$ as small as possible. A square has the remainder $0$ or $1$ on division by $3$. So $3 \mid x^2 + y^2$ is possible only if $3 \mid x$ and $3 \mid y$. Then $9 \mid 3z^2$, so $3 \mid z$. Now $(x/3, y/3, z/3)$ is a smaller solution, which is a contradiction.
 :::
 
+::: lean lem:mahl-no-zero
+:::
+
 Let $Q$ be a quadratic form in $n$ variables with integer coefficients, and let
 $$ H = \{ h \in SL(n, \mathbb{R}) : Q(hx) = Q(x) \text{ for all } x \} . $$ {#eq:mahl-form-group}
 This is a closed subgroup, so it is a Lie group (@thm:gsub-closed-subgroup). It acts on $X_n$, and the stabilizer of $\mathbb{Z}^n$ is $H_{\mathbb{Z}} = H \cap SL(n, \mathbb{Z})$, the *integer points* of $H$. If $Q$ is indefinite and not degenerate, then most orbits of $H$ in $X_n$ are complicated, but this one is not.

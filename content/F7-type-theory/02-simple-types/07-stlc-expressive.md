@@ -22,6 +22,9 @@ The closed normal Church-style terms of the type $N = (o \to o) \to o \to o$ are
 A normal term that is not an abstraction is an application $y\,M_1 \cdots M_m$ with a variable $y$ at its head, since a $\lambda$ at the head would make a redex. A closed term has no free variable, so a closed normal term is an abstraction, and by @prop:stlc-generation it is $\lambda f{:}o \to o.P$ with $f : o \to o \vdash P : o \to o$ and $P$ normal. If $P$ is not an abstraction, then $P = y\,P_1 \cdots P_m$ with $y = f$, the only variable in the context; since $f$ has the type $o \to o$ and $P$ has the same type, $m = 0$ and $P = f$. If $P = \lambda x{:}o.Q$, then $Q$ is normal of the type $o$ in the context $f : o \to o, x : o$, and $Q$ is not an abstraction since $o$ is not an arrow type. So $Q = y\,Q_1 \cdots Q_m$. If $y = x$, then $m = 0$, since $x$ has the type $o$. If $y = f$, then $m = 1$ and $Q = f\,Q_1$, with $Q_1$ of the same kind as $Q$. By induction on the size of $Q$, $Q = f^n x$ for some $n$, and $\lambda f{:}o \to o.\lambda x{:}o.f^n x = \overline{n}$.
 :::
 
+::: lean lem:stlc-closed-normal
+:::
+
 The term $\lambda f{:}o \to o.f$ is the η-short form of $\overline{1}$, and it is not a numeral. It plays a part below.
 
 ## Three definable functions
@@ -113,6 +116,9 @@ for every closed term $M$ of the type $N \to N$ and every $n \in \mathbb{N}$.
 Let $E$ be such a term. Let $\mathit{succ} = \lambda n{:}N.\lambda f{:}o \to o.\lambda x{:}o.f(n\,f\,x)$, the successor, and let $D = \lambda n{:}N.\mathit{succ}\,(E\,n\,n)$. Then $D$ is closed and $\vdash D : N \to N$. Let $d = \ulcorner D \urcorner$. The hypothesis gives
 $$ E\,\overline{d}\,\overline{d} =_\beta D\,\overline{d} =_\beta \mathit{succ}\,(E\,\overline{d}\,\overline{d}). $$
 The term $E\,\overline{d}\,\overline{d}$ has the type $N$, so by @thm:stlc-strong-normalization and @thm:stlc-subject-reduction it has a normal form $P$, closed and of the type $N$. By @lem:stlc-closed-normal, $P$ is $\overline{k}$ for some $k$ or $\lambda f{:}o \to o.f$. In the first case $\mathit{succ}\,\overline{k}$ reduces to $\overline{k + 1}$, and in the second $\mathit{succ}\,(\lambda f{:}o \to o.f)$ reduces to $\lambda f{:}o \to o.\lambda x{:}o.f(f x) = \overline{2}$. Either way, $P$ is β-convertible to a different normal term, $\overline{k + 1}$ or $\overline{2}$. This contradicts the uniqueness of normal forms, which follows from the Church-Rosser theorem (@prop:ulc-unique-normal-form).
+:::
+
+::: lean prop:stlc-no-interpreter
 :::
 
 In the untyped calculus such a term $E$ exists for a computable coding, since that calculus computes every computable function. There the argument breaks down. The term $E\,\overline{d}\,\overline{d}$ need not have a normal form, and the equation $X =_\beta \mathit{succ}\,X$ has the solution $X = Y\,\mathit{succ}$, which has none. So a calculus in which every term normalizes cannot interpret itself, and a calculus that interprets itself has terms that do not normalize. Lean is total in this sense, since its checked definitions, other than `partial` and `unsafe` ones, must terminate, and its kernel is written outside Lean.

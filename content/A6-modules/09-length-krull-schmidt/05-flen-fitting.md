@@ -22,6 +22,9 @@ with the first term in $\ker f^n$ and the second in $f^n(M)$. So the sum is dire
 If $f^n(x) = 0$, then $f^n(f(x)) = 0$, and $f(f^n(M)) = f^{n+1}(M) \subseteq f^n(M)$. So $f$ maps both summands into themselves, and $f^n$ is $0$ on $\ker f^n$. On $f^n(M)$, $f$ is onto, since $f(f^n(M)) = f^{n+1}(M) = f^n(M)$, and it is injective, since $\ker f \cap f^n(M) \subseteq \ker f^n \cap f^n(M) = 0$.
 :::
 
+::: lean thm:flen-fitting
+:::
+
 ::: example ex:flen-fitting-matrix (A $3 \times 3$ matrix)
 Let $A = \begin{bmatrix} 2 & 1 & 1 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{bmatrix}$ act on $\mathbb{Q}^3$. Then $A^2 = \begin{bmatrix} 4 & 2 & 3 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{bmatrix}$ and $A^3 = 2A^2$. The ranks of $A, A^2, A^3$ are $2, 1, 1$, so the chains stop at $n = 2$, and
 $$ \ker A^2 = \{(a, b, c) : 4a + 2b + 3c = 0\} , \qquad A^2(\mathbb{Q}^3) = \mathbb{Q}e_1 . $$
@@ -34,7 +37,7 @@ On the plane $\ker A^2$, with the basis $u = (0, 3, -2)$ and $Au = (1, -2, 0)$, 
 The chains for the matrix $A$ of @ex:flen-fitting-matrix. Left: the dimensions $1, 2, 2, \dots$ of $\ker A^k$ go up and stop at $k = 2$. Right: the dimensions $2, 1, 1, \dots$ of $A^k(\mathbb{Q}^3)$ go down and stop at $k = 2$. From $k = 2$ on, the kernel and the image meet only in $0$, and together they span $\mathbb{Q}^3$.
 :::
 
-::: algorithm alg:flen-fitting (The Fitting decomposition by ranks)
+::: algorithm alg:flen-fitting (The Fitting decomposition by ranks) {lean="none: this library has not stated the loop on the ranks yet"}
 Input: a $d \times d$ matrix $A$ over $\mathbb{Q}$. Output: the $n$ of @eq:flen-fitting, and bases of $\ker A^n$ and $A^n(\mathbb{Q}^d)$.
 
 1. $P \gets I$, $r_0 \gets d$, $k \gets 0$
@@ -65,6 +68,9 @@ for {
 A module $M$ is **indecomposable** when $M \neq 0$, and $M = N \oplus K$ implies $N = 0$ or $K = 0$.
 :::
 
+::: lean def:flen-indecomposable
+:::
+
 By @thm:lmod-summands-idempotents, $M \neq 0$ is indecomposable exactly when $0$ and $1$ are the only idempotents of $\operatorname{End}_R(M)$. A simple module is indecomposable. So is $\mathbb{Z}$, since two nonzero subgroups $a\mathbb{Z}$ and $b\mathbb{Z}$ have a meet that contains $ab \neq 0$. The group $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$ is not, and multiplication by $3$ is an idempotent of $\operatorname{End}(\mathbb{Z}/6)$, since $9 = 3$ in $\mathbb{Z}/6$.
 
 ::: corollary cor:flen-nilpotent-or-unit (Nilpotent or invertible)
@@ -73,6 +79,9 @@ Let $M$ be indecomposable of finite length. Then each endomorphism of $M$ is nil
 
 ::: proof
 In @eq:flen-fitting one summand is $0$. If $f^n(M) = 0$, then $f$ is nilpotent. If $\ker f^n = 0$, then $M = f^n(M)$, and $f$ is an automorphism.
+:::
+
+::: lean cor:flen-nilpotent-or-unit
 :::
 
 The finite length is needed. On the indecomposable module $\mathbb{Z}$, multiplication by $2$ is neither nilpotent nor onto. Its chains never stop: $\ker 2^k = 0$ for all $k$, and the images $2^k\mathbb{Z}$ go down for ever.

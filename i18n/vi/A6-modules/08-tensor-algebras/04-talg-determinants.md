@@ -1,7 +1,7 @@
 ---
 title: Định thức trên một vành giao hoán
 source: content/A6-modules/08-tensor-algebras/04-talg-determinants.md
-source_hash: "900b21f6"
+source_hash: "a76eb8c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $A$ là một ma trận cỡ $n \times n$ trên $R$. Ánh xạ $(x_1, \dots, x_k) \mapsto Ax_1 \wedge \dots \wedge Ax_k$ thay phiên, nên nó cho một ánh xạ tuyến tính $\Lambda^k(A)$ trên $\Lambda^k(R^n)$, và $\Lambda^k(AB) = \Lambda^k(A)\Lambda^k(B)$. Môđun $\Lambda^n(R^n)$ tự do với cơ sở $e_{1 \dots n} = e_1 \wedge \dots \wedge e_n$.
 
-::: proposition prop:talg-det-top (Định thức trên lũy thừa cao nhất)
+::: proposition prop:talg-det-top (Định thức trên lũy thừa cao nhất) {lean="none: thư viện này chưa phát biểu công thức cho tích ngoài"}
 Với mỗi ma trận $A$ cỡ $n \times n$ trên $R$,
 $$ Ae_1 \wedge Ae_2 \wedge \dots \wedge Ae_n = (\det A)\, e_1 \wedge e_2 \wedge \dots \wedge e_n . $$ {#eq:talg-det-top}
 Vậy $\det(AB) = \det A \det B$ với mọi ma trận $A$ và $B$ cỡ $n \times n$ trên $R$.
@@ -35,12 +35,18 @@ $$ A \operatorname{adj}(A) = \operatorname{adj}(A) A = (\det A)\, I . $$ {#eq:ta
 Cho $X = (x_{ij})$ là ma trận các biến trên $P = \mathbb{Z}[x_{11}, \dots, x_{nn}]$. Mỗi phần tử $g$ của $X \operatorname{adj}(X) - (\det X) I$ là một đa thức triệt tiêu tại mọi điểm nguyên, theo @prop:adjugate trên $\mathbb{Q}$. Vậy $g = 0$, theo @thm:pring-roots và quy nạp theo số biến. Bây giờ áp dụng đồng cấu $P \to R$ với $x_{ij} \mapsto a_{ij}$ (@prop:pring-universal, áp dụng một lần cho mỗi biến). Tích còn lại được xử lý tương tự.
 :::
 
+::: lean prop:talg-adjugate
+:::
+
 ::: proposition prop:talg-det-unit (Ma trận khả nghịch)
 Một ma trận $A$ cỡ $n \times n$ trên $R$ là khả nghịch khi và chỉ khi $\det A$ là một phần tử khả nghịch của $R$. Khi đó $A^{-1} = (\det A)^{-1} \operatorname{adj}(A)$.
 :::
 
 ::: proof
 Nếu $AB = I$, thì $\det A \det B = \det I = 1$ theo @prop:talg-det-top, nên $\det A$ là một phần tử khả nghịch. Nếu $\det A$ là một phần tử khả nghịch $u$, thì $u^{-1} \operatorname{adj}(A)$ là một nghịch đảo hai phía của $A$ theo @eq:talg-adjugate.
+:::
+
+::: lean prop:talg-det-unit
 :::
 
 ::: example ex:talg-adjugate-zt (Một ma trận trên $\mathbb{Z}[t]$)
@@ -71,6 +77,9 @@ Nhân bên trái với $A^k$ rồi cộng lại; các số hạng ở giữa tri
 $$ \chi_A(A) = \sum_{k=0}^{n} c_k A^k = \sum_{k=0}^{n} \left( A^k B_{k-1} - A^{k+1} B_k \right) = A^0 B_{-1} - A^{n+1} B_n = 0 . $$
 :::
 
+::: lean thm:talg-cayley-hamilton
+:::
+
 Với $A$ trong @ex:talg-adjugate-zt, $\chi_A(x) = (x - t)^3 - 1$, nên $(A - tI)^3 = I$: quả thật $A - tI$ là ma trận của một chu trình độ dài $3$.
 
 ## Toàn ánh giữa các môđun hữu hạn sinh
@@ -81,6 +90,9 @@ Cho $M$ là một $R$-môđun hữu hạn sinh và $f: M \to M$ là một ánh x
 
 ::: proof
 Biến $M$ thành một $R[x]$-môđun bằng $x \cdot m = f(m)$. Cho $m_1, \dots, m_n$ sinh ra $M$. Vì $f$ là toàn ánh, $m_i = \sum_j b_{ij} x \cdot m_j$ với các $b_{ij} \in R$ nào đó. Với $P = (b_{ij}x)$, $(I - P)$ linh hóa cột gồm các $m_j$. Nhân với $\operatorname{adj}(I - P)$: $\det(I - P)\, m_j = 0$ theo @eq:talg-adjugate. Mà $\det(I - P) = 1 + x q(x)$, nên $m + q(f)(f(m)) = 0$ với mỗi $m$. Nếu $f(m) = 0$, thì $m = 0$.
+:::
+
+::: lean prop:talg-surjective-injective
 :::
 
 Phép nhân với $p$ trên nhóm Prüfer của @prop:injf-prufer là toàn ánh với hạt nhân có $p$ phần tử: nhóm đó không hữu hạn sinh. Phép nhân với $2$ trên $\mathbb{Z}$ là đơn ánh nhưng không toàn ánh. Một hệ quả là: $n$ phần tử sinh ra $R^n$ thì tạo thành một cơ sở.

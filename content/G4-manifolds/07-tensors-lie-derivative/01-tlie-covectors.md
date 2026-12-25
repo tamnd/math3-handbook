@@ -8,6 +8,9 @@ Chapter 2 attached to each point $p$ of a manifold $M$ the cotangent space $T_p^
 Let $M$ be a smooth manifold. A **covector field** on $M$ is a section $\omega$ of the cotangent bundle $T^*M$ (@def:vbd-section): it assigns to each point $p$ a covector $\omega_p \in T_p^*M$. It is a **smooth covector field** when $\omega \colon M \to T^*M$ is smooth. The smooth covector fields on $M$ form a vector space $\mathfrak{X}^*(M)$.
 :::
 
+::: lean def:tlie-covector-field
+:::
+
 Covector fields are also called one-forms, as in N2, where a [[one-form|one-form]] on an open set of $\mathbb{R}^n$ is a field of linear functions on $\mathbb{R}^n$ (@def:differential-1-form). In a chart $(U, (x^i))$ the covectors $dx^1|_p, \dots, dx^n|_p$ are the dual basis of $\partial/\partial x^1|_p, \dots, \partial/\partial x^n|_p$ (@prop:tgt-dual-basis). So each covector field has components on $U$:
 $$ \omega = \sum_{i=1}^n \omega_i \, dx^i , \qquad \omega_i(p) = \omega_p\Big( \frac{\partial}{\partial x^i}\Big|_p \Big) . $$ {#eq:tlie-covector-components}
 In the natural chart of $T^*M$, the local representative of $\omega$ is $\mathbf{x} \mapsto (\mathbf{x}, \omega_1, \dots, \omega_n)$. So $\omega$ is smooth exactly when its components are smooth functions in every chart of an atlas. A covector field and a vector field give a function $\omega(X)$, with $\omega(X)(p) = \omega_p(X_p)$. In a chart, $\omega(X) = \sum_i \omega_i X^i$, so $\omega(X)$ is smooth when $\omega$ and $X$ are smooth.
@@ -51,6 +54,9 @@ To test whether a covector field is a differential, we integrate it along curves
 ::: definition def:tlie-line-integral (Line integral of a covector field)
 Let $\omega$ be a smooth covector field on $M$, and let $\gamma \colon [a, b] \to M$ be piecewise smooth with the partition $t_0 < \dots < t_k$. The line integral of $\omega$ along $\gamma$ is
 $$ \int_\gamma \omega = \sum_{m=1}^k \int_{t_{m-1}}^{t_m} \omega_{\gamma(t)}\big( \gamma'(t) \big) \, dt . $$ {#eq:tlie-line-integral}
+:::
+
+::: lean def:tlie-line-integral
 :::
 
 If $\gamma$ lies in one chart, @eq:tlie-covector-components gives $\omega_{\gamma(t)}(\gamma'(t)) = \sum_i \omega_i(\gamma(t)) \, (\gamma^i)'(t)$. So the line integral is the line integral of the vector field $(\omega_1, \dots, \omega_n)$ along the curve $\gamma$ in coordinates, in the sense of @def:line-integral-vector. Three rules follow from the definition.

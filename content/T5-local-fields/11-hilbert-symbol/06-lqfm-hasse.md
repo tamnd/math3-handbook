@@ -25,6 +25,9 @@ $$ \prod_{i < j}(a_i, a_j) = (a_1, a_2) \cdot (a_1a_2, c) \cdot \prod_{3 \leq i 
 and the same holds for the other form. The last factor is the same in both products. The factor in the middle is the same too, because $a_1a_2$ and $b_1b_2$ are both the discriminant of the form of rank $2$. The first factor is $1$ if and only if $\langle a_1, a_2 \rangle$ represents $1$. This depends only on the class of the form. So $(a_1, a_2) = (b_1, b_2)$.
 :::
 
+::: lean def:lqfm-hasse
+:::
+
 The factor in the middle needs the bimultiplicative rule. With the sign of @pit:lqfm-any-field over $\mathbb{Q}$ the proof fails there.
 
 ::: example ex:lqfm-hasse-values (Some Hasse invariants)

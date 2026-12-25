@@ -1,7 +1,7 @@
 ---
 title: "Tích nửa trực tiếp"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/05-gliea-semidirect.md
-source_hash: "44bb6eae"
+source_hash: "1f712247"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A3 đã dựng [[semidirect-product|tích nửa trực tiếp]] của hai nhóm 
 
 Một phép dời hình của mặt phẳng là $x \mapsto Rx + b$ với $R \in O(2)$ và $b \in \mathbb{R}^2$. Trước hết $x \mapsto R'x + b'$ rồi $x \mapsto Rx + b$ cho $x \mapsto RR'x + (b + Rb')$. Các phép quay tác động lên các phép tịnh tiến (@fig:gliea-semidirect).
 
-::: definition def:gliea-semidirect (Tích nửa trực tiếp của các nhóm Lie)
+::: definition def:gliea-semidirect (Tích nửa trực tiếp của các nhóm Lie) {lean="none: Mathlib có tích nửa trực tiếp của các nhóm, nhưng không có của các nhóm Lie"}
 Cho $N$ và $H$ là các nhóm Lie. Với mỗi $h \in H$, cho $\alpha_h$ là một tự đẳng cấu của $N$, với $\alpha_{hh'} = \alpha_h \circ \alpha_{h'}$, sao cho $(h, n) \mapsto \alpha_h(n)$ trơn. **Tích nửa trực tiếp của các nhóm Lie** $N \rtimes H$ là đa tạp $N \times H$ với phép nhân
 $$ (n, h)(n', h') = \big( n \, \alpha_h(n'), \, hh' \big) . $$ {#eq:gliea-semidirect}
 :::

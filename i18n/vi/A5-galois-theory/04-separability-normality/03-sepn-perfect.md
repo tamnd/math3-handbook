@@ -1,7 +1,7 @@
 ---
 title: Trường hoàn chỉnh
 source: content/A5-galois-theory/04-separability-normality/03-sepn-perfect.md
-source_hash: "8b9a3790"
+source_hash: "24860c66"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trên $\mathbb{F}_p(t)$, một đa thức bất khả quy có thể có nghiệm
 
 ::: definition def:sepn-perfect (Trường hoàn chỉnh)
 Một trường $K$ là một **trường hoàn chỉnh** khi mọi đa thức bất khả quy trong $K[x]$ đều tách được.
+:::
+
+::: lean def:sepn-perfect
 :::
 
 Theo @thm:sepn-char-zero, mọi trường đặc số 0 đều hoàn chỉnh. Trong đặc số $p$, @ex:sepn-xp-t đã dựng một đa thức không tách được từ một phần tử $t$ không có căn bậc $p$. Đó là cách duy nhất để tính hoàn chỉnh không đúng.
@@ -30,6 +33,9 @@ Khi đó $f$ là một lũy thừa bậc $p$ với $p \geq 2$, nên nó không b
 Tiếp theo, giả sử có một $a \in K$ không phải là lũy thừa bậc $p$. Lập luận của @ex:sepn-xp-t, với $a$ thay cho $t$, cho thấy $x^p - a$ bất khả quy. Một nhân tử monic bậc $k$ với $1 \leq k \leq p - 1$ sẽ đặt một nghiệm $\beta$ của $x^p - a$ vào $K$, và khi đó $a = \beta^p$. Vì $x^p - a$ có đạo hàm bằng 0, nó không tách được, và $K$ không hoàn chỉnh.
 
 3. Một trường hữu hạn có đặc số nguyên tố $p$. Theo phần 3 của @prop:idom-frobenius-hom, ánh xạ Frobenius của nó là toàn ánh, và phần 2 áp dụng được.
+:::
+
+::: lean thm:sepn-perfect-fields
 :::
 
 Vậy $\mathbb{F}_p$, $\mathbb{F}_4$, $\mathbb{F}_9$ và mọi trường hữu hạn khác đều hoàn chỉnh, còn $\mathbb{F}_p(t)$ thì không, vì $t$ không có căn bậc $p$. A4 đã gặp cùng sự kiện này từ phía bên kia trong @pit:idom-frobenius-not-onto: ánh xạ Frobenius của $\mathbb{F}_p(t)$ bỏ sót $t$.
@@ -53,6 +59,9 @@ Cho $K \subseteq E \subseteq L$ là các trường với $L/K$ đại số.
 1. Đa thức tối tiểu $m_{\alpha, K}$ nằm trong $E[x]$ và có nghiệm $\alpha$, nên $m_{\alpha, E}$ chia hết nó. Các nghiệm của $m_{\alpha, E}$ trong một trường phân rã của $m_{\alpha, K}$ nằm trong số các nghiệm của $m_{\alpha, K}$. Một ước của một đa thức có các nghiệm phân biệt thì có các nghiệm phân biệt.
 
 2. Mọi phần tử của $L$ tách được trên $K$, nên tách được trên $E$ theo phần 1. Mọi phần tử của $E$ nằm trong $L$, nên nó tách được trên $K$.
+:::
+
+::: lean prop:sepn-tower
 :::
 
 Chiều ngược lại cũng đúng: nếu $L/E$ và $E/K$ tách được, thì $L/K$ cũng vậy. Phần 1 không cho điều này, vì đa thức tối tiểu trên $K$ của một phần tử của $L$ lớn hơn đa thức tối tiểu trên $E$. @cor:sepn-separable-tower chứng minh nó trong @sec:sepn-embeddings bằng một phép đếm các phép nhúng.

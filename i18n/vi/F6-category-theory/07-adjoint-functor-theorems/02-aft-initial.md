@@ -1,7 +1,7 @@
 ---
 title: Vật đầu từ tập đầu yếu
 source: content/F6-category-theory/07-adjoint-functor-theorems/02-aft-initial.md
-source_hash: "1152bc19"
+source_hash: "550805a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Trong một tiền thứ tự, mỗi tự đồng cấu là một cấu xạ đ�
 3. cho $m$ là cận dưới lớn nhất của $W$; nếu nó không tồn tại, dừng
 4. nếu có $x \in P$ với $m \not\le x$, dừng
 5. trả về $m$
+:::
+
+::: lean alg:aft-initial
 :::
 
 Khi $W$ đầu yếu và $m$ tồn tại, mỗi $x$ nằm trên một $w \in W$ nào đó, và do đó nằm trên $m$. Vậy bước 4 không bao giờ dừng, nhưng chương trình vẫn kiểm tra nó. Bước 2 cần $O(|P| \, |W|)$ phép so sánh, và hàm `Meet` cần thêm $O(|P| \, |W|)$. Đây là vòng lặp.

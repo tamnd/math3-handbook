@@ -23,6 +23,9 @@ The package tests exactness of a sequence of maps between finite abelian groups 
 4. return true
 :::
 
+::: lean alg:abc-exact
+:::
+
 Step 2 applies $f_k$ to the $|A_k|$ elements of $A_k$ and $f_{k + 1}$ to the $|A_{k + 1}|$ elements of $A_{k + 1}$. So the cost is $O(|A_1| + \dots + |A_m|)$ evaluations of the matrices. A short exact sequence also needs $f_1$ mono and $f_m$ epi, which the methods `IsMono` and `IsEpi` test. Here is the loop.
 
 ```go file=examples/F6/abelian/abelian.go region=exact

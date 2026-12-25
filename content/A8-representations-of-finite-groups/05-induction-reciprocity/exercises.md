@@ -60,6 +60,9 @@ example {k G V W : Type*} [Field k] [Group G] [AddCommGroup V] [Module k V]
 ```
 :::
 
+::: lean exr:indr-lean-char-tensor
+:::
+
 ::: exercise exr:indr-doubly-transitive-commutant {level=3}
 Let $G$ act transitively on $X$ with rank $r$. Show that the matrices $T$ on $\mathbb{C}X$ that commute with $G$ are those with $T_{gx, gy} = T_{x, y}$, and that they form a space of dimension $r$. Deduce @prop:indr-rank from @prop:chor-hom-dim.
 :::

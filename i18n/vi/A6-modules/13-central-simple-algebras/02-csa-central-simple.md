@@ -1,7 +1,7 @@
 ---
 title: Đại số đơn tâm
 source: content/A6-modules/13-central-simple-algebras/02-csa-central-simple.md
-source_hash: "17b4ad7b"
+source_hash: "61637ebd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các đại số quaternion có chung hai tính chất với các vành ma trậ
 
 ::: definition def:csa-central-simple (Đại số đơn tâm)
 Một đại số $A$ trên $k$ là một **đại số đơn tâm** trên $k$ khi $A$ có số chiều hữu hạn trên $k$, $A$ là một vành đơn (@def:artw-simple-ring), và tâm của $A$ là $k = k \cdot 1$. Một **đại số chia** trên $k$ là một đại số có số chiều hữu hạn trên $k$ mà là một vành chia. Ta nói nó là một đại số chia tâm khi tâm của nó là $k$.
+:::
+
+::: lean def:csa-central-simple
 :::
 
 Vậy $M_n(k)$ là đơn tâm trên $k$, theo @thm:artw-matrix-simple và @exr:artw-center-mnd. Mỗi đại số quaternion $(a, b)_k$ là đơn tâm theo @prop:csa-quaternion-simple. Trường $\mathbb{C}$ là đơn, nhưng tâm của nó là $\mathbb{C}$, nên nó không đơn tâm trên $\mathbb{R}$. Đại số $k \times k$ có tâm $k \times k$, và nó không đơn.
@@ -32,6 +35,9 @@ Cho $A$, $B$ và $C$ là các đại số, và cho $f : A \to C$ và $g : B \to 
 Ánh xạ $(a, b) \mapsto f(a)g(b)$ là song tuyến tính, nên @thm:tnsm-universal cho một ánh xạ tuyến tính $h$. Khi đó $h(1 \otimes 1) = 1$, và
 $$ h(a \otimes b)\, h(a' \otimes b') = f(a)g(b)f(a')g(b') = f(a)f(a')g(b)g(b') = h(aa' \otimes bb') . $$
 Cả hai vế của $h(xy) = h(x)h(y)$ đều song tuyến tính theo $x$ và $y$, và các tensor thuần sinh ra $A \otimes B$. Vậy $h$ là một đồng cấu. Nó là duy nhất, vì các giá trị của nó trên các tensor thuần đã được xác định.
+:::
+
+::: lean lem:csa-commuting
 :::
 
 Trong định lý tiếp theo $B$ có thể có số chiều vô hạn, chẳng hạn một trường $K \supseteq k$.

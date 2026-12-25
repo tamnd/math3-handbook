@@ -1,7 +1,7 @@
 ---
 title: "Phức Hom và tích tensor"
 source: content/A10-homological-algebra/01-chain-complexes/07-chcx-hom-tensor.md
-source_hash: "f4b3ec4f"
+source_hash: "db5967c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Các cấu xạ và các đồng luân có một ngôi nhà chung. Một họ c�
 ::: definition def:chcx-hom-complex (Phức Hom)
 Cho $A$ và $B$ là các phức trong một phạm trù cộng tính. **Phức Hom** $\operatorname{Hom}^\bullet(A, B)$ là phức các nhóm abel với
 $$ \operatorname{Hom}^n(A, B) = \prod_{i \in \mathbb{Z}} \operatorname{Hom}(A^i, B^{i+n}), \qquad d(f) = d_B f - (-1)^n f d_A \ \text{ với } f \in \operatorname{Hom}^n(A, B) . $$ {#eq:chcx-hom-complex}
+:::
+
+::: lean def:chcx-hom-complex
 :::
 
 Dấu này làm cho $d^2 = 0$: trong $d(d(f))$, hai số hạng $d_B f d_A$ có dấu ngược nhau (@exr:chcx-signs). Nó theo *quy tắc dấu*: khi một ký hiệu bậc $p$ đi qua một ký hiệu bậc $q$, dấu $(-1)^{pq}$ xuất hiện. Vi phân có bậc $1$. Theo các phần tử, @eq:chcx-hom-complex nói rằng

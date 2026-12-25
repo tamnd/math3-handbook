@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/exercises.md
-source_hash: "2585026e"
+source_hash: "737ce032"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ import Mathlib.GroupTheory.Perm.Cycle.Type
 example {n : ℕ} (σ : Equiv.Perm (Fin n)) : IsConj σ σ⁻¹ := by
   sorry
 ```
+:::
+
+::: lean exr:symr-lean-inverse
 :::
 
 ::: exercise exr:symr-s6-table {level=2 compute=true}

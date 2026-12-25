@@ -10,6 +10,9 @@ The differential $dF_p$ of a smooth map is a linear map between tangent spaces. 
 Let $F \colon M \to N$ be a smooth map between manifolds, and let $p \in M$. The **rank of a smooth map** $F$ at $p$ is the [[rank-of-map|rank]] of the linear map $dF_p \colon T_pM \to T_{F(p)}N$, written $\operatorname{rank}_p F$. The map $F$ has **constant rank** $r$ when $\operatorname{rank}_p F = r$ at each point $p$ of $M$.
 :::
 
+::: lean def:sie-rank
+:::
+
 By @prop:tgt-jacobian, the matrix of $dF_p$ in coordinate tangent vectors is the Jacobian matrix of a local representative $\hat{F} = \psi \circ F \circ \varphi^{-1}$ at $\varphi(p)$. So $\operatorname{rank}_p F$ is the rank of this matrix, and we compute it in any pair of charts. Another pair of charts multiplies the matrix by invertible Jacobian matrices of transition maps on both sides, which does not change its rank.
 
 Let $M$ have dimension $m$ and $N$ dimension $n$. Since $dF_p$ goes from a space of dimension $m$ to a space of dimension $n$, its rank is at most $\min(m, n)$. The two cases of the largest rank have names.
@@ -18,8 +21,14 @@ Let $M$ have dimension $m$ and $N$ dimension $n$. Since $dF_p$ goes from a space
 A smooth map $F \colon M \to N$ is an **immersion** when $dF_p$ is injective at each point $p \in M$, that is, $\operatorname{rank}_p F = \dim M$ for all $p$.
 :::
 
+::: lean def:sie-immersion
+:::
+
 ::: definition def:sie-submersion (Submersion)
 A smooth map $F \colon M \to N$ is a **submersion** when $dF_p$ is surjective at each point $p \in M$, that is, $\operatorname{rank}_p F = \dim N$ for all $p$.
+:::
+
+::: lean def:sie-submersion
 :::
 
 We also say that $F$ is an immersion at $p$, or a submersion at $p$, when the condition holds at the one point $p$. An immersion needs $m \le n$ and a submersion needs $m \ge n$. A map that is both is a local diffeomorphism, by the inverse function theorem (@thm:tgt-inverse-function).

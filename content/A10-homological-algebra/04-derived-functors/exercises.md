@@ -105,3 +105,6 @@ example {C D : Type*} [Category C] [Category D] [Abelian C] [Abelian D]
   sorry
 ```
 :::
+
+::: lean exr:drvf-lean-zero
+:::

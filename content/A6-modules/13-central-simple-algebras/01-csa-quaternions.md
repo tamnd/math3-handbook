@@ -12,6 +12,9 @@ In this section $1 + 1 \neq 0$ in $k$. A4 writes $k$ for Hamilton's product $ij$
 Let $a, b \in k$ be nonzero, and let $q(x, y) = ax^2 + by^2$ on $k^2$. The **quaternion algebra** $(a, b)_k$ is the Clifford algebra $\operatorname{Cl}(k^2, q)$ (@def:talg-clifford-algebra). We write $i$ and $j$ for the images of the basis vectors $e_1$ and $e_2$ of $k^2$.
 :::
 
+::: lean def:csa-quaternion-algebra
+:::
+
 Here $B_q(e_1, e_2) = q(1, 1) - q(1, 0) - q(0, 1) = 0$, so $e_1, e_2$ is an orthogonal basis. By @thm:talg-clifford-dimension, the four elements $1, i, j, ij$ are a basis of $(a, b)_k$, and @eq:talg-clifford-rule gives
 $$ i^2 = a, \qquad j^2 = b, \qquad ji = -ij . $$ {#eq:csa-quaternion-rules}
 For example, $(ij)^2 = ijij = -i^2j^2 = -ab$ and $(ij)i = -i^2 j = -aj$. @fig:csa-quaternion-table lists all of them.
@@ -30,13 +33,16 @@ Let $B$ be an algebra, and let $u, w \in B$ with $u^2 = a$, $w^2 = b$ and $wu = 
 Let $f : k^2 \to B$ be the linear map with $f(e_1) = u$ and $f(e_2) = w$. Then $f(x, y)^2 = x^2u^2 + xy(uw + wu) + y^2w^2 = ax^2 + by^2 = q(x, y)$. So $f$ extends to exactly one homomorphism $\operatorname{Cl}(k^2, q) \to B$.
 :::
 
+::: lean lem:csa-quaternion-maps
+:::
+
 ## The norm
 
 For $x = x_0 + x_1 i + x_2 j + x_3 ij$, the conjugate is $\bar x = x_0 - x_1 i - x_2 j - x_3 ij$, and the **norm of a quaternion** $x$ is $N(x) = x \bar x$. Write $x = x_0 + v$ with $v = x_1 i + x_2 j + x_3 ij$. Then $\bar x = x_0 - v$ and $x \bar x = x_0^2 - v^2 = \bar x x$. In $v^2$ the cross terms cancel, since two different basis vectors among $i$, $j$, $ij$ anticommute. So
 $$ N(x) = x\bar x = \bar x x = x_0^2 - a x_1^2 - b x_2^2 + ab x_3^2 . $$ {#eq:csa-norm}
 As a function of the coordinates, $N$ is a quadratic form on $k^4$, the norm form of $(a, b)_k$.
 
-::: proposition prop:csa-quaternion-norm (The norm of a quaternion)
+::: proposition prop:csa-quaternion-norm (The norm of a quaternion) {lean="none: this library has stated only part 1, on products, not the units and the division ring"}
 Let $x, y \in (a, b)_k$.
 
 1. $\overline{xy} = \bar y \bar x$ and $N(xy) = N(x)N(y)$.
@@ -104,6 +110,9 @@ Input: nonzero $a, b \in k$ with $1 + 1 \neq 0$, and $x, y \in (a, b)_k$ by thei
 1. put $xy = \sum_{s, t} x_s y_t\, e_s e_t$, where $e_0, \dots, e_3$ is the basis $1, i, j, ij$ and each $e_s e_t$ is read from @fig:csa-quaternion-table
 2. put $N(x) = x_0^2 - ax_1^2 - bx_2^2 + abx_3^2$, and check $x\bar x = N(x)$ with step 1
 3. if $N(x) = 0$, stop: $x$ is not a unit; else put $x^{-1} = N(x)^{-1}\bar x$, check $xx^{-1} = x^{-1}x = 1$, and return
+:::
+
+::: lean alg:csa-quaternion
 :::
 
 Steps 2 and 3 are @prop:csa-quaternion-norm. The functions `Mul`, `Norm` and `Inv` of `examples/A6/quaternion` follow it over $\mathbb{Q}$ and over $\mathbb{F}_p$. The product, collected by coordinates, is

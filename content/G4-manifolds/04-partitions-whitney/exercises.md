@@ -65,6 +65,9 @@ example {s t : Set ℝ} (hs : IsClosed s) (ht : IsClosed t) (hd : Disjoint s t) 
 ```
 :::
 
+::: lean exr:pou-lean
+:::
+
 ::: exercise exr:pou-sard-line {level=3}
 Prove Sard's theorem for a $C^1$ function $f \colon \mathbb{R} \to \mathbb{R}$ directly. Let $C$ be the set of critical points in $[0, 1]$. Given $\varepsilon > 0$, use the uniform continuity of $f'$ on $[0, 1]$ to cover $f(C)$ by intervals of total length at most $\varepsilon$.
 :::

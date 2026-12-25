@@ -1,7 +1,7 @@
 ---
 title: Mở rộng Kan trái và phải
 source: content/F6-category-theory/11-kan-extensions/02-kan-definition.md
-source_hash: "f02a0989"
+source_hash: "28c8da92"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ Cho $F \colon \mathcal{C} \to \mathcal{E}$ là một hàm tử. Một cặp $(T,
 
 ::: proof
 Một phép biến đổi $\alpha \colon F \Rightarrow \Delta S$ là một đối nón với đỉnh $S$ (@def:lim-cone). Một phép biến đổi $T \Rightarrow S$ giữa các hàm tử $\mathsf{1} \to \mathcal{E}$ là một cấu xạ $\beta \colon T \to S$, và $\beta ! \circ \eta$ có các thành phần $\beta \circ \eta_c$. Vậy @eq:kan-left nói rằng mỗi đối nón phân tích qua $\eta$ bởi đúng một $\beta$, và đó là định nghĩa của đối giới hạn (@def:lim-limit). Lập luận đối ngẫu cho các giới hạn.
+:::
+
+::: lean prop:kan-limits
 :::
 
 Cùng với @thm:kan-adjoint, mệnh đề này nói rằng $\operatorname{colim} \dashv \Delta \dashv \lim$ khi mọi đối giới hạn và giới hạn có hình dạng $\mathcal{C}$ tồn tại. Đây là mô tả của Kan về giới hạn trong @exr:lim-kan. Ba hình dạng cho ba ví dụ.

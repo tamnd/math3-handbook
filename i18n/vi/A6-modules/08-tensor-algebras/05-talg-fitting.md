@@ -1,7 +1,7 @@
 ---
 title: Các iđêan Fitting
 source: content/A6-modules/08-tensor-algebras/05-talg-fitting.md
-source_hash: "ad9a3c0a"
+source_hash: "d540cea8"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Với một ma trận $B$ trên $R$, gọi $I_r(B)$ là iđêan sinh bởi các 
 ::: definition def:talg-fitting-ideal (Iđêan Fitting)
 Cho $M$ được sinh bởi $m_1, \dots, m_n$, với môđun các quan hệ $K$. Với $0 \leq j < n$, **iđêan Fitting** $\operatorname{Fitt}_j(M)$ là iđêan sinh bởi các định thức con cỡ $(n - j) \times (n - j)$ của mọi ma trận cỡ $n \times p$ có các cột nằm trong $K$, với mọi $p$. Với $j \geq n$, đặt $\operatorname{Fitt}_j(M) = R$. Vậy
 $$ \operatorname{Fitt}_0(M) \subseteq \operatorname{Fitt}_1(M) \subseteq \operatorname{Fitt}_2(M) \subseteq \dots \subseteq R . $$
+:::
+
+::: lean def:talg-fitting-ideal
 :::
 
 Trong thực tế, ta dùng một ma trận trình bày, ký hiệu là $A$ (@def:modh-presentation), các cột của nó sinh ra $K$.

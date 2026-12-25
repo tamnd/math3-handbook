@@ -1,7 +1,7 @@
 ---
 title: "Bao đóng đại số không đầy đủ"
 source: content/T5-local-fields/05-extensions/09-lext-complex.md
-source_hash: "2d5fe501"
+source_hash: "bf975e31"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Chứng minh này chỉ dùng sự tăng nhanh ở bước cuối. Mọi dãy c�
 
 Vì vậy ta lấy bổ sung đầy đủ một lần nữa. Trường mới có đóng đại số không, hay ta phải bắt đầu lại? Định lý tiếp theo nói rằng quá trình kết thúc ở đây.
 
-::: theorem thm:lext-complex (Bổ sung đầy đủ của một trường đóng đại số)
+::: theorem thm:lext-complex (Bổ sung đầy đủ của một trường đóng đại số) {lean="none: thư viện này chỉ có phát biểu cho đặc số không"}
 Cho $M$ là một trường đóng đại số với một giá trị tuyệt đối phi Archimedes. Khi đó bổ sung đầy đủ $\hat M$ của nó cũng đóng đại số.
 :::
 
@@ -38,6 +38,9 @@ Vậy $\alpha$ là giới hạn của một dãy trong $M$. Trường đầy đ�
 
 ::: definition def:lext-complex (Trường $\mathbb{C}_p$)
 Trường $\mathbb{C}_p$ các **số phức p-adic** là bổ sung đầy đủ của $\bar{\mathbb{Q}}_p$ đối với giá trị tuyệt đối của nó.
+:::
+
+::: lean def:lext-complex
 :::
 
 Vậy $\mathbb{C}_p$ đầy đủ và đóng đại số, và $\bar{\mathbb{Q}}_p$ trù mật trong đó. Nó có cùng nhóm giá trị và cùng trường thặng dư với $\bar{\mathbb{Q}}_p$ (@prop:lcmp-invariants). Nhóm giá trị là $p^{\mathbb{Q}}$ và trường thặng dư là $\bar{\mathbb{F}}_p$. @fig:lext-complex cho thấy ba bước từ $\mathbb{Q}$ đến $\mathbb{C}_p$.

@@ -1,7 +1,7 @@
 ---
 title: Dạng vi phân trên đa tạp
 source: content/G4-manifolds/08-forms-on-manifolds/02-dfm-forms.md
-source_hash: "a016d52d"
+source_hash: "f13fea9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Các hệ số là các định thức con cấp $k \times k$ của ma trận Ja
 
 ::: definition def:dfm-k-form (Dạng vi phân)
 Một **dạng vi phân trên đa tạp** $M$, bậc $k$, hay một $k$-dạng, là một lát cắt trơn $\omega$ của $\Lambda^kT^*M$: một $k$-tensor thay phiên $\omega_p$ trên $T_pM$ tại mỗi điểm $p$, trơn theo $p$. Một $0$-dạng là một hàm trơn. Ta viết $\Omega^k(M)$ cho không gian vectơ các $k$-dạng trên $M$.
+:::
+
+::: lean def:dfm-k-form
 :::
 
 Vậy một $k$-dạng là một trường tensor hiệp biến thay phiên cấp $k$ (@def:tlie-tensor-field). Trong một bản đồ, nó là

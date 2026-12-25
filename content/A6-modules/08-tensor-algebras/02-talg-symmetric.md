@@ -13,6 +13,9 @@ The **symmetric algebra** of a module $M$ is $S(M) = T(M)/I$. We write $x_1 x_2 
 $$ S(M) = \bigoplus_{k \geq 0} S^k(M) , \qquad S^0(M) = R , \qquad S^1(M) = M . $$
 :::
 
+::: lean def:talg-symmetric-algebra
+:::
+
 The elements of $M$ commute and generate $S(M)$, so $S(M)$ is commutative. For a vector space $V$, $S^k(V)$ is the symmetric power of @def:wedge-symmetric-power.
 
 ## Polynomials
@@ -25,6 +28,9 @@ The elements of $M$ commute and generate $S(M)$, so $S(M)$ is commutative. For a
 ::: proof
 1. Let $F: T(M) \to A$ be the homomorphism of @thm:talg-universal. Then $F(x \otimes y - y \otimes x) = f(x)f(y) - f(y)f(x) = 0$, since $A$ is commutative. So $I \subseteq \ker F$, and $F$ gives a homomorphism $S(M) \to A$ as in @prop:rquo-universal. It is unique, since $M$ generates $S(M)$.
 2. Part 1 gives $\Phi: S(M) \to R[x_1, \dots, x_n]$ with $\Phi(e_i) = x_i$, and @prop:pring-universal, applied once for each variable, gives $\Psi$ back with $\Psi(x_i) = e_i$. Both composites fix generators, so they are identities. $\Phi$ takes $S^k(M)$ onto the span of the monomials $x_1^{a_1} \cdots x_n^{a_n}$ with $\sum a_i = k$. Such a monomial is a row of $k$ stars and $n - 1$ bars, so there are $\binom{n+k-1}{k}$ of them.
+:::
+
+::: lean thm:talg-polynomials
 :::
 
 So $S(R^n)$ is the polynomial ring without a choice of variables (@fig:talg-symmetric).

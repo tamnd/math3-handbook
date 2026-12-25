@@ -91,6 +91,9 @@ example (x y z : ℚ_[2]) (h : x ^ 2 + y ^ 2 + z ^ 2 = 0) :
 ```
 :::
 
+::: lean exr:lqfm-lean-three-squares
+:::
+
 ## Talk about it
 
 - Three people decide if $\langle 1, 2, 5, 10 \rangle$ has a zero over $\mathbb{Q}_5$. One uses congruences, one uses $d$ and $\varepsilon$, and one uses quaternions. What does each of them write down? Who can also answer for $\mathbb{Q}_2$?

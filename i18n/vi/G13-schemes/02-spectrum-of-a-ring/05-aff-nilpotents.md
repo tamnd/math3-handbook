@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ con đóng và phần tử lũy linh"
 source: content/G13-schemes/02-spectrum-of-a-ring/05-aff-nilpotents.md
-source_hash: "9e3715b2"
+source_hash: "03cee3d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một tập đóng của $\operatorname{Spec} A$ là $V(I)$ với một iđêan $I$ nào đó, và nhiều iđêan cho cùng một tập. Với điểm $0$ trên đường thẳng trên $k$, ta có thể lấy $(x)$, $(x^2)$ hoặc $(x^3)$. Xem như các vành, $k[x]/(x)$, $k[x]/(x^2)$ và $k[x]/(x^3)$ khác nhau. Vậy $\operatorname{Spec} A/I$ là một đối tượng mịn hơn tập đóng. Theo @cor:aff-duality, ánh xạ thương $A \to A/I$ cho một cấu xạ $i : \operatorname{Spec} A/I \to \operatorname{Spec} A$. Ta gọi $\operatorname{Spec} A/I$ cùng với cấu xạ này là *lược đồ con đóng của $\operatorname{Spec} A$ ứng với iđêan $I$*. Chương 4 đưa ra định nghĩa cho mọi lược đồ.
 
-::: proposition prop:aff-closed (Lược đồ con đóng của một iđêan)
+::: proposition prop:aff-closed (Lược đồ con đóng của một iđêan) {lean="none: thư viện này có tập đóng của phần 1, nhưng chưa có ánh xạ bó và tính chất phổ dụng"}
 Cho $I$ là một iđêan của $A$, cho $X = \operatorname{Spec} A$, $Z = \operatorname{Spec} A/I$, và cho $i : Z \to X$ là cấu xạ của $A \to A/I$.
 
 1. Ánh xạ $i$ là một phép đồng phôi từ $Z$ lên tập đóng $V(I)$.
@@ -31,6 +31,9 @@ Vậy các lược đồ con đóng của $\operatorname{Spec} A$ giữ lại i�
 Vành **các số đối ngẫu** trên một vành $R$ là $R[\varepsilon] = R[x]/(x^2)$, trong đó $\varepsilon$ là lớp của $x$. Vậy $\varepsilon^2 = 0$, và mỗi phần tử là $a + b\varepsilon$ với $a, b \in R$ duy nhất.
 
 Cho $I$ là một iđêan lũy linh của một vành $A$, tức là $I^n = 0$ với một $n \ge 1$ nào đó. Khi đó $\operatorname{Spec} A$ là một **phép làm dày vô cùng bé** của lược đồ con đóng $\operatorname{Spec} A/I$ của nó. Nó là một phép làm dày *cấp một* nếu $I^2 = 0$.
+:::
+
+::: lean def:aff-thickening
 :::
 
 Một iđêan lũy linh nằm trong mỗi iđêan nguyên tố, nên $V(I) = \operatorname{Spec} A$. Một lược đồ con đóng và phép làm dày của nó có cùng các điểm và cùng các tập mở, và chúng chỉ khác nhau ở các hàm. Các lược đồ $\operatorname{Spec} k[\varepsilon]$ và $\operatorname{Spec}\mathbb{Z}/9$ là các phép làm dày cấp một của $\operatorname{Spec} k$ và $\operatorname{Spec}\mathbb{F}_3$, với các iđêan $(\varepsilon)$ và $(3)$. Vành $\mathbb{Z}/9$ không có dạng $k[\varepsilon]$. Nếu có thì trường $k$ phải là trường thặng dư $\mathbb{F}_3$, và khi đó $3 = 0$ trong $k[\varepsilon]$. Nhưng $3 \ne 0$ trong $\mathbb{Z}/9$.

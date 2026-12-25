@@ -1,7 +1,7 @@
 ---
 title: Cầu Brown và chuyển động Brown phân thứ
 source: content/P4-stochastic-processes/09-gaussian-processes/05-gpr-bridge.md
-source_hash: "8b4ff01d"
+source_hash: "8e550406"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Một **cầu Brown** là một quá trình Gauss quy tâm $(X_t)_{0 \le t \le 1
 
 Phương sai $t(1 - t)$ của nó bằng $0$ tại cả hai đầu và lớn nhất tại $t = \frac12$. Cầu Brown lẽ ra là chuyển động Brown trên $[0, 1]$ với điều kiện $B_1 = 0$. Nhưng biến cố này có xác suất $0$, và một xác suất có điều kiện khi biết một biến cố không đáng kể đơn lẻ tự nó không có nghĩa (@prop:cexp-borel-kolmogorov). Kết quả tiếp theo làm phát biểu này chính xác theo hai cách. Các quỹ đạo là phần tử của $\mathbb{R}^{[0, 1]}$ với σ-đại số tích.
 
-::: proposition prop:gpr-bridge (Cầu Brown như chuyển động Brown có điều kiện)
+::: proposition prop:gpr-bridge (Cầu Brown như chuyển động Brown có điều kiện) {lean="none: thư viện này chỉ có hiệp phương sai trong phần 1"}
 Cho $B$ là một chuyển động Brown, và $X_t = B_t - t B_1$ với $0 \le t \le 1$.
 
 1. Quá trình $X$ là một cầu Brown, và nó độc lập với $B_1$.
@@ -37,9 +37,6 @@ $$ \mathbb{P}(B \in C, B_1 \in D) = \int_D \mathbb{P}\big( (X_t + ty)_t \in C \b
 Định lý đó cũng cho thấy $y \mapsto Q_y(C)$ đo được. Đây chính là @def:cexp-regular.
 
 3. Cho $f$ bị chặn trên $\mathbb{R}^n$ với hằng số Lipschitz $L$. Nhờ tính độc lập, kỳ vọng có điều kiện của $f(X_{t_1}, \ldots, X_{t_n})$ khi biết $|B_1| \le \varepsilon$ bằng kỳ vọng của nó. Trên biến cố này, $|B_{t_i} - X_{t_i}| = t_i |B_1| \le \varepsilon$. Vậy kỳ vọng có điều kiện của $f(B_{t_1}, \ldots, B_{t_n})$ sai khác $\mathbb{E}[f(X_{t_1}, \ldots, X_{t_n})]$ không quá $L \varepsilon \sqrt{n}$. Bây giờ dùng @thm:wconv-portmanteau.
-:::
-
-::: lean prop:gpr-bridge
 :::
 
 Có thể thay đổi một phân phối có điều kiện chính quy tại một giá trị $y$ mà không ảnh hưởng gì đến định nghĩa của nó. Họ $Q_y$ là phiên bản phụ thuộc liên tục vào $y$, và phần 3 cho thấy tại $y = 0$ nó trùng với giới hạn của các điều kiện có xác suất dương (@fig:gpr-bridge).
@@ -60,7 +57,7 @@ $$ K_H(s, t) = \tfrac12 \big( s^{2H} + t^{2H} - |s - t|^{2H} \big) . $$ {#eq:gpr
 ::: lean def:gpr-fbm
 :::
 
-::: proposition prop:gpr-fbm (Chuyển động Brown phân thứ)
+::: proposition prop:gpr-fbm (Chuyển động Brown phân thứ) {lean="none: thư viện này chỉ có phần 3"}
 Cho $0 < H < 1$.
 
 1. Hàm $K_H$ là một hàm hiệp phương sai trên $[0, \infty)$, nên tồn tại một chuyển động Brown phân thứ $X$.
@@ -83,9 +80,6 @@ Bây giờ dùng @thm:gpr-existence.
 $$ \mathbb{E}[D_t D_u] = \tfrac12 \big( \mathbb{E}[D_t^2] + \mathbb{E}[D_u^2] - \mathbb{E}[(D_t - D_u)^2] \big) = \tfrac12 \big( t^{2H} + u^{2H} - |t - u|^{2H} \big) . $$
 
 3. Khẳng định thứ nhất là $\frac12(s + t - |s - t|) = \min(s, t)$. Với khẳng định thứ hai, hiệp phương sai bằng $K_H(1, n+1) - K_H(1, n)$, chính là @eq:gpr-fbm-increments. Hàm $x \mapsto x^{2H}$ trên $[0, \infty)$ lồi ngặt khi $2H > 1$, tuyến tính khi $2H = 1$ và lõm ngặt khi $2H < 1$.
-:::
-
-::: lean prop:gpr-fbm
 :::
 
 Với $H = 0.8$, hiệp phương sai của hai số gia đơn vị đầu tiên là $\frac12(2^{1.6} - 2) \approx 0.516$, và với $H = 0.3$ nó bằng $-0.242$. Với $H = \frac12$, các phân phối hữu hạn chiều là các phân phối của chuyển động Brown (@fig:gpr-fbm).

@@ -1,14 +1,14 @@
 ---
 title: "Không gian xạ ảnh là riêng"
 source: content/G13-schemes/07-proj/05-prj-proper.md
-source_hash: "f06be387"
+source_hash: "cc25b9c0"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Chứng minh bằng các điểm chuyển động
 
-::: theorem thm:prj-space-proper (Không gian xạ ảnh là riêng)
+::: theorem thm:prj-space-proper (Không gian xạ ảnh là riêng) {lean="none: Mathlib không có không gian xạ ảnh trên một lược đồ"}
 Cho $S$ là một lược đồ và $n \ge 0$. Cấu xạ $\mathbb{P}^n_S \to S$ là riêng.
 :::
 

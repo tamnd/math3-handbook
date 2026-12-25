@@ -1,7 +1,7 @@
 ---
 title: "Nhóm nhân"
 source: content/T5-local-fields/02-completions/07-lcmp-units.md
-source_hash: "e9cc5948"
+source_hash: "f111f3d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Cho $G$ là một nhóm tôpô và $H$ là một nhóm con.
 
 ::: proof
 Phép nhân với $g$ cho thấy các lớp kề $gH$ đồng phôi với $H$. Phần bù của $H$ là hợp của các lớp kề khác. Nếu $H$ mở thì hợp này mở, nên $H$ đóng. Nếu $G$ compact thì phủ mở gồm các lớp kề chỉ có hữu hạn tập. Nếu $H$ đóng với chỉ số hữu hạn thì phần bù là hợp của hữu hạn tập đóng, nên nó đóng.
+:::
+
+::: lean lem:lcmp-open-subgroups
 :::
 
 Vậy một nhóm con mở $H$ của $K^\times$ chứa một $U_K^{(n)}$ nào đó, và một phép tính modulo $\pi^n$ cho biết một phần tử khả nghịch có thuộc $H$ hay không. Chẳng hạn, nhóm các bình phương trong $\mathbb{Q}_2^\times$ có chỉ số 8 và chứa $U_K^{(3)}$, tức là các phần tử khả nghịch đồng dư với 1 modulo 8 (@prop:padl-squares).

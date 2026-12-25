@@ -1,7 +1,7 @@
 ---
 title: Môđun tự do và số cơ sở bất biến
 source: content/A6-modules/01-modules-over-rings/07-lmod-free.md
-source_hash: "b8bf640c"
+source_hash: "390a640b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,8 +22,14 @@ $R^m \cong R^n$ như các $R$-môđun trái khi và chỉ khi có một ma trậ
 Một đẳng cấu $u \mapsto uA$ có đồng cấu ngược $w \mapsto wB$, và hai hợp thành là các ánh xạ đồng nhất, nên $AB = I_m$ và $BA = I_n$. Ngược lại, các ma trận như vậy cho hai đồng cấu ngược nhau.
 :::
 
+::: lean prop:lmod-iso-matrices
+:::
+
 ::: definition def:lmod-ibn (Số cơ sở bất biến)
 Một vành $R$ có **số cơ sở bất biến** nếu $R^m \cong R^n$ như các $R$-môđun trái chỉ khi $m = n$.
+:::
+
+::: lean def:lmod-ibn
 :::
 
 Mệnh đề cho thấy đây là một tính chất của các ma trận trên $R$. Lấy chuyển vị, nó cũng cho thấy rằng cùng điều kiện đó cho môđun phải là một điều kiện trên $R^{\mathrm{op}}$, và @exr:lmod-ibn-op yêu cầu bạn kiểm tra rằng hai điều kiện này trùng nhau.
@@ -38,12 +44,18 @@ Cho $R$ là một vành và cho $\varphi : R \to D$ là một đồng cấu vàn
 Giả sử $R^m \cong R^n$. Theo @prop:lmod-iso-matrices, có các ma trận với $AB = I_m$ và $BA = I_n$. Áp dụng $\varphi$ cho từng phần tử. Vì $\varphi$ giữ tổng, tích và $1$, các ma trận $\varphi(A)$ và $\varphi(B)$ trên $D$ thỏa mãn cùng các phương trình, nên $D^m \cong D^n$ như các $D$-môđun trái. Bây giờ $D^m$ là một không gian vectơ trên $D$ với một cơ sở gồm $m$ phần tử. Bổ đề trao đổi của A1 chỉ dùng tổng và tích của các vô hướng và nghịch đảo của các vô hướng khác không, theo đúng thứ tự chúng được viết. Vậy nó đúng nguyên văn trên $D$, và mọi cơ sở của một không gian vectơ trái trên $D$ có cùng số phần tử. Do đó $m = n$.
 :::
 
+::: lean thm:lmod-ibn-division
+:::
+
 ::: corollary cor:lmod-ibn-commutative (Vành giao hoán)
 Mọi vành giao hoán khác không đều có số cơ sở bất biến.
 :::
 
 ::: proof
 Cho $\mathfrak{m}$ là một iđêan tối đại của $R$, tồn tại theo @prop:rquo-maximal-exists. Khi đó $R \to R/\mathfrak{m}$ là một đồng cấu tới một trường. Áp dụng @thm:lmod-ibn-division.
+:::
+
+::: lean cor:lmod-ibn-commutative
 :::
 
 Đây là chứng minh của @thm:modh-rank trong A4, với các ma trận của @prop:lmod-iso-matrices thay cho thương $R^n/\mathfrak{m}R^n$, và ở dạng này nó không còn cần tính giao hoán. Định lý cũng bao gồm các vành chia và các đại số nhóm $k[G]$ (gửi mọi $g$ thành $1$ trong $k$). Nó bao gồm vành tam giác $T_2(k)$ (gửi một ma trận thành phần tử $a_{11}$ của nó) và mọi đại số đường đi (gửi mọi mũi tên thành $0$, $e_1$ thành $1$ và mọi $e_i$ khác thành $0$). Các vành ma trận $M_d(D)$ không có đồng cấu nào tới một vành chia khi $d \geq 2$, vì chúng có ước của không và không có iđêan hai phía nào ngoài $0$ và cả vành. Chúng vẫn có số cơ sở bất biến, nhờ phép đếm số chiều ở cuối mục này.
@@ -76,6 +88,9 @@ $$
 BA = \begin{pmatrix} t_1s_1 & t_1s_2 \\ t_2s_1 & t_2s_2 \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}
 $$
 theo @eq:lmod-cuntz. Vậy $R \cong R^2$, qua $r \mapsto (rs_1, rs_2)$ với ánh xạ ngược $(r_1, r_2) \mapsto r_1t_1 + r_2t_2$. Khi đó $R^n = R^{n-1} \oplus R \cong R^{n-1} \oplus R^2 = R^{n+1}$ với mọi $n \geq 1$, và do đó $R^m \cong R^n$ với mọi $m, n \geq 1$.
+:::
+
+::: lean prop:lmod-no-ibn
 :::
 
 Theo @thm:lmod-ibn-division, vành $R$ này không có đồng cấu nào tới bất kỳ vành chia nào. Kết quả nói rằng một cơ sở của $V$ có thể tách thành hai nửa vô hạn, mỗi nửa tương ứng một đối một với toàn bộ cơ sở; vành nhìn điều này dưới dạng $R \cong R^2$. Với một không gian vectơ có số chiều hữu hạn $d$, $\operatorname{End}_k(V) = M_d(k)$, và $M_d(k)^m \cong M_d(k)^n$ buộc $m = n$ khi ta đếm số chiều trên $k$: một đẳng cấu của các $M_d(k)$-môđun là $k$-tuyến tính, và hai vế có số chiều $d^2m$ và $d^2n$. Cũng phép đếm đó trên $D$ dùng được cho $M_d(D)$.

@@ -37,6 +37,9 @@ The package `monad` stores a monad on finite sets by tables. A set with $n$ elem
 5. return true
 :::
 
+::: lean alg:mnd-laws
+:::
+
 Steps 2 and 3 take $O(t)$ steps, and step 4 takes $O(|T(T(T(X)))|)$ steps. For the power set monad on $2$ points, $t = 4$ and $|T(T(T(X)))| = 2^{16}$. The function `CheckLaws` also checks naturality on all maps between small sets. Here are the three laws.
 
 ```go file=examples/F6/monad/monad.go region=laws

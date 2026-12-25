@@ -1,7 +1,7 @@
 ---
 title: "Phép nhúng"
 source: content/G13-schemes/04-fibre-products/06-fpr-immersions.md
-source_hash: "bf205c1e"
+source_hash: "dc3636be"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $i : Z \to X$ là một cấu xạ giữa các lược đồ.
 3. Ta gọi $i$ là một **phép nhúng các lược đồ** nếu nó là hợp thành của một phép nhúng đóng $Z \to U$ rồi một phép nhúng mở $U \to X$.
 
 Một **lược đồ con đóng** của $X$ là một phép nhúng đóng $i : Z \to X$. Hai phép nhúng đóng $i$ và $i'$ cho cùng một lược đồ con đóng nếu $i' = i \circ u$ với một đẳng cấu $u$.
+:::
+
+::: lean def:fpr-immersions
 :::
 
 Một đồng cấu giữa các bó là toàn ánh khi nó là toàn ánh trên mọi thớ của bó. Cho $i : Z \to i(Z)$ là một phép đồng phôi lên một tập đóng. Thớ của bó $i_*\mathcal{O}_Z$ tại $x = i(z)$ là $\mathcal{O}_{Z, z}$, và tại một điểm nằm ngoài $i(Z)$ nó là $0$. Vậy phần thứ ba của điều kiện 2 nói rằng $\mathcal{O}_{X, i(z)} \to \mathcal{O}_{Z, z}$ là toàn ánh với mỗi $z \in Z$. Nói riêng, $z$ và $i(z)$ có cùng trường thặng dư.
@@ -84,6 +87,9 @@ Thu hẹp $i^{-1}(U) \to U$ là một phép nhúng đóng, và @thm:fpr-closed-a
 3. Cho $V \to Z$ là một phép nhúng mở và $Z \to X$ là một phép nhúng đóng. Vì $Z$ mang tôpô con cảm sinh từ $X$, nên có một tập mở $O \subseteq X$ với $V = Z \cap O$. Khi đó $V \to O$ là phép đổi cơ sở của $Z \to X$ sang $O$, nên nó là một phép nhúng đóng. Theo sau nó là phép nhúng mở $O \to X$.
 
 *Phần 2, hợp thành của các phép nhúng.* Cho $Y \to V \to Z \to U \to X$ lần lượt là đóng, mở, đóng và mở. Theo phần 3 ta có thể thay $V \to Z \to U$ bằng $V \to O \to U$, đóng rồi mở. Bây giờ $Y \to V \to O$ là một phép nhúng đóng và $O \to U \to X$ là một phép nhúng mở.
+:::
+
+::: lean prop:fpr-immersions
 :::
 
 Thứ tự trong định nghĩa của một phép nhúng là quan trọng. Theo phần 3, thứ tự kia cũng cho các phép nhúng. Nhưng không phải mỗi phép nhúng đều là hợp thành của một phép nhúng mở rồi một phép nhúng đóng. Stacks project có một phản ví dụ, với một $Z$ không rút gọn trong một lược đồ $X$ không phải là Noether [@stacksproject2026, Tag 01QW]. Trong @sec:fpr-reduced ta thấy rằng hai thứ tự cho cùng kết quả khi $Z$ là rút gọn.

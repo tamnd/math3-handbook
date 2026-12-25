@@ -38,11 +38,8 @@ func ReedFrost(n int, p float64, rng *rand.Rand) int {
 ::: lean alg:brp-reed-frost
 :::
 
-::: definition def:brp-reproduction (Basic reproduction number)
+::: definition def:brp-reproduction (Basic reproduction number) {lean="none: this library has only the formula, not the mean number of infected people"}
 The **basic reproduction number** $R_0$ is the mean number of people that one infective person infects when all others are susceptible. In the Reed-Frost model $R_0 = np$.
-:::
-
-::: lean def:brp-reproduction
 :::
 
 @fig:brp-epidemic shows the final sizes of 10 000 simulated epidemics with $n = 1000$. For $R_0 = 0.8$ about 97 percent have at most 25 cases, and the largest one has 167. For $R_0 = 2$ an epidemic either stays below 25 cases or infects about 800 people. Nothing lies between.

@@ -28,7 +28,7 @@ $$ s(t) = \max_{x, y \in S} \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big) . $$
 
 So $s(t) \le \varepsilon$ means that $P^t(x, y) \ge (1 - \varepsilon) \pi(y)$ for all $x$ and $y$. No state has much less than its share. Separation is a stricter measure than total variation: if one state cannot be reached in $t$ steps, then $s(t) = 1$, although $d(t)$ may be small.
 
-::: theorem thm:mixt-sst-bound (The strong stationary time bound)
+::: theorem thm:mixt-sst-bound (The strong stationary time bound) {lean="none: this library has not stated the bound by strong stationary times yet"}
 Suppose that for each start $x$ there is a strong stationary time $\tau_x$. Then for each $t \ge 0$
 $$ d(t) \le s(t) \le \max_{x \in S} \mathbb{P}_x(\tau_x > t) . $$
 :::
@@ -43,9 +43,6 @@ Divide by $\pi(y)$. Then $1 - P^t(x, y)/\pi(y) \le \mathbb{P}_x(\tau > t)$.
 *The first inequality.* By @eq:mixt-tv,
 $$ d_{TV}(P^t(x, \cdot), \pi) = \sum_y \pi(y) \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big)^+ \le s(t) , $$
 since $s(t) \ge 0$: the numbers $P^t(x, y)$ and $\pi(y)$ have the same sum over $y$, so some ratio is at most 1.
-:::
-
-::: lean thm:mixt-sst-bound
 :::
 
 ::: example ex:mixt-cube-sst (The hypercube again)

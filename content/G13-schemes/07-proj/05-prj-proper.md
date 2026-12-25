@@ -4,7 +4,7 @@ title: Projective space is proper
 
 ## The proof with moving points
 
-::: theorem thm:prj-space-proper (Projective space is proper)
+::: theorem thm:prj-space-proper (Projective space is proper) {lean="none: Mathlib has no projective space over a scheme"}
 Let $S$ be a scheme and $n \ge 0$. The morphism $\mathbb{P}^n_S \to S$ is proper.
 :::
 

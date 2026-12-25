@@ -191,6 +191,9 @@ w0 {}; w1 > w0 {p q}; w2 > w0 {p r}
 If $\nvdash_{\mathrm{i}} A$, then some finite Kripke model has a world that does not force $A$. The model can be taken to have at most $2^{s}$ worlds, where $s$ is the number of formulas in $\operatorname{Sub}(A)$.
 :::
 
+::: lean thm:cuho-kripke-complete
+:::
+
 The proof builds one model from the formulas of $S = \operatorname{Sub}(A)$. It uses weakening and cut for intuitionistic derivations: if $\Gamma \vdash_{\mathrm{i}} B$ and $\Gamma \subseteq \Delta$ then $\Delta \vdash_{\mathrm{i}} B$, and if $\Gamma \vdash_{\mathrm{i}} B$ and $\Gamma \cup \{B\} \vdash_{\mathrm{i}} C$ then $\Gamma \vdash_{\mathrm{i}} C$. The proofs of @prop:pnd-weakening and @prop:pnd-cut in F2 do not use RAA, so they hold for $\vdash_{\mathrm{i}}$.
 
 Call a set $w \subseteq S$ a *prime theory* of $S$ if it is closed (if $B \in S$ and $w \vdash_{\mathrm{i}} B$, then $B \in w$), consistent ($w \nvdash_{\mathrm{i}} \bot$), and prime (if $B \vee C \in w$, then $B \in w$ or $C \in w$). The *canonical model* of $A$ has the prime theories of $S$ as its worlds, inclusion as its order, and the variables of $w$ as $V(w)$.
@@ -203,6 +206,9 @@ Let $\Delta \subseteq S$ and $C \in S$ with $\Delta \nvdash_{\mathrm{i}} C$. The
 Among the sets $v$ with $\Delta \subseteq v \subseteq S$ and $v \nvdash_{\mathrm{i}} C$, of which $\Delta$ is one, take a largest one, $w$; there is one, since $S$ is finite. It is closed: if $w \vdash_{\mathrm{i}} B$ with $B \in S$ and $B \notin w$, then $w \cup \{B\} \vdash_{\mathrm{i}} C$ since $w$ is largest, and cut gives $w \vdash_{\mathrm{i}} C$, which is false. It is consistent: if $w \vdash_{\mathrm{i}} \bot$, then $w \vdash_{\mathrm{i}} C$ by ${\bot}\mathrm{E}$. It is prime: if $B \vee B' \in w$ with $B \notin w$ and $B' \notin w$, then $w \cup \{B\} \vdash_{\mathrm{i}} C$ and $w \cup \{B'\} \vdash_{\mathrm{i}} C$ since $w$ is largest, and ${\vee}\mathrm{E}$ gives $w \vdash_{\mathrm{i}} C$.
 :::
 
+::: lean lem:cuho-prime
+:::
+
 ::: lemma lem:cuho-truth (Truth lemma)
 In the canonical model of $A$, for each prime theory $w$ and each $B \in S$: $w \Vdash B$ if and only if $B \in w$.
 :::
@@ -211,6 +217,9 @@ In the canonical model of $A$, for each prime theory $w$ and each $B \in S$: $w 
 By induction on $B$. For a variable this is the definition of $V$. For $\bot$: no world forces $\bot$, and $\bot \notin w$ since $w$ is consistent. For $B \wedge C$: since $w$ is closed and $B$ and $C$ are in $S$, the rules ${\wedge}\mathrm{E}$ and ${\wedge}\mathrm{I}$ give that $B \wedge C \in w$ if and only if $B \in w$ and $C \in w$, and the induction hypothesis applies. For $B \vee C$: if $B \vee C \in w$, then $B \in w$ or $C \in w$ since $w$ is prime; if $B \in w$, then $w \vdash_{\mathrm{i}} B \vee C$ by ${\vee}\mathrm{I}$, so $B \vee C \in w$, and the same for $C$.
 
 For $B \to C$, let first $B \to C \in w$, and let $v \supseteq w$ be a prime theory with $v \Vdash B$. Then $B \in v$ by the induction hypothesis, and $B \to C \in v$, so $v \vdash_{\mathrm{i}} C$ by ${\to}\mathrm{E}$ and $C \in v$. By the induction hypothesis, $v \Vdash C$. So $w \Vdash B \to C$. Now let $B \to C \notin w$. Since $w$ is closed, $w \nvdash_{\mathrm{i}} B \to C$, and so $w \cup \{B\} \nvdash_{\mathrm{i}} C$, since otherwise ${\to}\mathrm{I}$ would give $w \vdash_{\mathrm{i}} B \to C$. By @lem:cuho-prime there is a prime theory $v \supseteq w \cup \{B\}$ with $v \nvdash_{\mathrm{i}} C$, so $C \notin v$. By the induction hypothesis $v \Vdash B$ and $v \nVdash C$, and $v \geq w$. So $w \nVdash B \to C$.
+:::
+
+::: lean lem:cuho-truth
 :::
 
 ::: proof

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/06-unramified-ramified/exercises.md
-source_hash: "314b48a4"
+source_hash: "59ee5131"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,6 +88,9 @@ Hãy viết một chương trình cho @alg:lunr-roots, hoặc dùng gói chươn
 
 ::: exercise exr:lunr-lean-cube-roots {level=2 lean=true}
 Hãy chứng minh bằng Lean rằng $x^2 + x + 1$ bất khả quy trên $\mathbb{Q}_2$. Khi đó các nghiệm sinh ra mở rộng bậc hai không phân nhánh.
+:::
+
+::: lean exr:lunr-lean-cube-roots
 :::
 
 ## Thảo luận

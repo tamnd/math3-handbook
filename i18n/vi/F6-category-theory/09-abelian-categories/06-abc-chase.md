@@ -1,7 +1,7 @@
 ---
 title: Săn biểu đồ
 source: content/F6-category-theory/09-abelian-categories/06-abc-chase.md
-source_hash: "8985ec66"
+source_hash: "6c2ba419"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,6 +91,9 @@ Gói tính $\delta$ trên các nhóm hữu hạn bằng cách thử mọi phần
 4. | đặt $e$ là lớp của $x$ trong $A' / \operatorname{im} a$
 5. | nếu $d$ khác rỗng và $d \ne e$, báo thất bại; nếu không, đặt $d = e$
 6. trả về $d$
+:::
+
+::: lean alg:abc-snake
 :::
 
 Bước 3 tìm kiếm trong $A'$, nên chi phí là $O(|B| \, |A'|)$ lần tính giá trị, cộng thêm $O(|\operatorname{im} a|)$ phép cộng cho mỗi lớp ở bước 4. Một lần chạy không thất bại kiểm tra rằng $\delta(z)$ không phụ thuộc vào phần tử nâng. Đây là thân của vòng lặp.

@@ -1,7 +1,7 @@
 ---
 title: "Các thớ của một ánh xạ giữa các phổ"
 source: content/G13-schemes/02-spectrum-of-a-ring/07-aff-fibres.md
-source_hash: "d22b0439"
+source_hash: "0f92d738"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ và $i$ là một phép đồng phôi lên tập $f^{-1}(y)$ với tôpô con. N
 
 ::: proof
 Theo @thm:lclz-fibre, ánh xạ $i$ là một song ánh lên $f^{-1}(y)$. Ta phải so sánh các tôpô. Vành $F = B \otimes_A \kappa(y)$ có được từ $B$ qua hai bước. Trường $\kappa(y)$ là địa phương hóa của $A/\mathfrak{p}$ tại các phần tử khác không. Vậy $F$ là địa phương hóa của $C = B/\mathfrak{p}B$ tại ảnh của $A \setminus \mathfrak{p}$. Theo @prop:prsp-functorial, $\operatorname{Spec} C \to \operatorname{Spec} B$ là một phép đồng phôi lên một tập con đóng. Với bước thứ hai, cho $j : \operatorname{Spec} F \to \operatorname{Spec} C$. Tập mở cơ bản $D(c/s)$ của $\operatorname{Spec} F$ là $D(c/1) = j^{-1}(D(c))$. Vậy mỗi tập mở của $\operatorname{Spec} F$ là nghịch ảnh của một tập mở, và ánh xạ liên tục đơn ánh $j$ là một phép đồng phôi lên ảnh của nó. Nếu $\mathfrak{p}$ là tối đại thì $\kappa(y) = A/\mathfrak{p}$ và $F = B/\mathfrak{p}B$.
+:::
+
+::: lean prop:aff-fibre
 :::
 
 Trong chương này, *thớ* của $f$ trên $y$ là lược đồ afin $\operatorname{Spec}(B \otimes_A \kappa(y))$. Một điểm $x$ trong thớ có cùng một trường thặng dư trong thớ và trong $\operatorname{Spec} B$. Lý do là phép lấy thương theo một iđêan nằm trong $\mathfrak{p}_x$ và phép địa phương hóa tại các phần tử nằm ngoài $\mathfrak{p}_x$ không làm thay đổi $\kappa(x)$. Nhưng vành của thớ có thể có các phần tử lũy linh khác không ngay cả khi $B$ không có.

@@ -1,7 +1,7 @@
 ---
 title: "Không gian pha và dạng chính tắc của nó"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/04-hmec-symplectic.md
-source_hash: "1ae4de73"
+source_hash: "8710821e"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Cho $n$ là một vectơ đơn vị và $H(u) = n \cdot u$. Trên $S^2$ với d�
 Vectơ $\nabla F(u) \times u$ vuông góc với $u$, nên nó thuộc $T_uS^2$. Với $b \in T_uS^2$,
 $$ \det(u, \nabla F \times u, b) = b \cdot \bigl( u \times (\nabla F \times u) \bigr) = b \cdot \bigl( \nabla F - (u \cdot \nabla F)u \bigr) = b \cdot \nabla F = dF(b) . $$
 Vậy $i_{X_F}\omega = dF$. Với $F(u) = n \cdot u$ gradient là $n$. Phương trình $u' = n \times u$ giữ nguyên $n \cdot u$, và nó quay phần của $u$ vuông góc với $n$ với tốc độ góc $1$ theo chiều dương quanh $n$. Nếu $\omega = d\alpha$, thì $\int_{S^2}\omega = 0$ theo @thm:stk-stokes, vì $S^2$ không có biên. Nhưng tích phân này là diện tích $4\pi$.
+:::
+
+::: lean prop:hmec-sphere
 :::
 
 Trên $T^*Q$ dạng chính tắc là $-d\lambda$. Vậy mặt cầu với dạng diện tích của nó không phải là một phân thớ đối tiếp xúc với dạng chính tắc. Nó vẫn là một không gian pha: mỗi hàm trên nó cho một dòng, và các định lý của hai mục tiếp theo đúng cho nó. Với $n = e_3$ mệnh đề trùng với @eq:dfm-rotation-interior, và @fig:hmec-sphere cho thấy dòng này.

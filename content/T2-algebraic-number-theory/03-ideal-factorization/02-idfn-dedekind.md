@@ -50,9 +50,6 @@ In particular $\alpha \in \mathfrak{b}$ exactly when $v_{\mathfrak{p}}(\alpha) \
 Let $\mathfrak{c} = \mathfrak{a}\mathfrak{b}^{-1}$. If $\mathfrak{a} \subseteq \mathfrak{b}$, then $\mathfrak{c} \subseteq \mathfrak{b}\mathfrak{b}^{-1} = \mathcal{O}_K$, so $\mathfrak{c}$ is an ideal of $\mathcal{O}_K$ and $\mathfrak{a} = \mathfrak{b}\mathfrak{c}$. Conversely $\mathfrak{b}\mathfrak{c} \subseteq \mathfrak{b}$. So 1 and 2 are equivalent. An ideal $\mathfrak{c}$ of $\mathcal{O}_K$ has exponents at least $0$ by the first part of A7, @thm:dede-factorization, and a product with such exponents is an ideal of $\mathcal{O}_K$. This gives the equivalence of 2 and 3. The last statement is the case $\mathfrak{a} = \alpha\mathcal{O}_K$.
 :::
 
-::: lean prop:idfn-divides
-:::
-
 So we say that $\mathfrak{b}$ divides $\mathfrak{a}$ when $\mathfrak{a} \subseteq \mathfrak{b}$. The larger ideal is the divisor. The rules A7, @eq:dede-exponents, now read as in $\mathbb{Z}$: products add exponents, the sum $\mathfrak{a} + \mathfrak{b}$ is the greatest common divisor, and the intersection $\mathfrak{a} \cap \mathfrak{b}$ is the least common multiple. Two ideals are [[coprime-ideals|coprime]], $\mathfrak{a} + \mathfrak{b} = \mathcal{O}_K$, exactly when no prime divides both.
 
 ::: example ex:idfn-divisors-six (All divisors of 6)

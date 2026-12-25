@@ -1,7 +1,7 @@
 ---
 title: Độc lập đại số
 source: content/A5-galois-theory/11-algebraic-closure/04-aclo-independence.md
-source_hash: "3f1f3603"
+source_hash: "aedc1bff"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Số $e$ siêu việt, và $e^2$ cũng vậy. Nhưng hai số này bị ràng bu
 
 ::: definition def:aclo-independent (Các phần tử độc lập đại số)
 Cho $L/K$ là một mở rộng. Các phần tử $t_1, \dots, t_n \in L$ là **độc lập đại số** trên $K$ khi đa thức $f \in K[x_1, \dots, x_n]$ duy nhất với $f(t_1, \dots, t_n) = 0$ là $f = 0$. Nếu không, chúng phụ thuộc đại số. Một tập con $S \subseteq L$ độc lập đại số khi mọi danh sách hữu hạn các phần tử phân biệt của $S$ đều độc lập đại số.
+:::
+
+::: lean def:aclo-independent
 :::
 
 Một cách tương đương, đồng cấu $K[x_1, \dots, x_n] \to L$ với $x_i \mapsto t_i$ là đơn ánh. Khi đó nó là một đẳng cấu lên $K[t_1, \dots, t_n]$, và nó mở rộng thành một đẳng cấu giữa các trường các thương
@@ -40,6 +43,9 @@ Giả sử $t$ đại số trên $K(S)$, với $h(t) = 0$ cho một $h \in K(S)[
 Ngược lại, giả sử $f(s_1, \dots, s_m, t) = 0$ với một $f$ khác không và các $s_i \in S$ phân biệt. Viết $f = \sum_j g_j(x_1, \dots, x_m)\,x^j$ với một $g_j \neq 0$ nào đó. Vì $S$ độc lập, $g_j(s_1, \dots, s_m) \neq 0$. Vậy $h = \sum_j g_j(s_1, \dots, s_m)\,x^j$ là một đa thức khác không trong $K(S)[x]$ với $h(t) = 0$. Vậy $t$ đại số trên $K(S)$.
 :::
 
+::: lean lem:aclo-adjoin
+:::
+
 Bổ đề cho một phép thử xét từng phần tử một. Danh sách $x$, $x^2$ không qua được ở bước thứ hai, vì $x^2$ đại số trên $\mathbb{Q}(x)$. Danh sách $x$, $\sqrt{x^2 + y^2}$ của @ex:aclo-independent qua được: $\sqrt{x^2 + y^2}$ siêu việt trên $\mathbb{Q}(x)$, vì nếu không thì $y$ sẽ đại số trên $\mathbb{Q}(x)$.
 
 ## Bổ đề trao đổi
@@ -54,6 +60,9 @@ Cho $S \subseteq L$, cho $s \in S$, và đặt $S' = S \setminus \{s\}$. Giả s
 Vì $t$ đại số trên $K(S') (s)$, có một đa thức khác không $F(y, x)$ với hệ số trong $K(S')$ sao cho $F(s, t) = 0$. Khử mẫu của các hệ số là hàm hữu tỉ theo $s$, để $F$ là một đa thức theo $y$ và $x$ trên $K(S')$. Viết
 $$ F(y, x) = \sum_i h_i(x)\,y^i , \qquad h_i \in K(S')[x] . $$
 Nếu $F$ không chứa $y$ thì $F = h_0(x)$ sẽ là một đa thức khác không trên $K(S')$ với $h_0(t) = 0$, và $t$ sẽ đại số trên $K(S')$. Vậy có một $h_i$ với $i \geq 1$ khác không. Khi đó $h_i(t) \neq 0$, vì $t$ siêu việt trên $K(S')$. Vậy $F(y, t)$ là một đa thức khác không theo $y$ trên $K(S' \cup \{t\})$, và nó triệt tiêu tại $y = s$.
+:::
+
+::: lean prop:aclo-exchange
 :::
 
 @fig:aclo-exchange cho thấy một phép trao đổi thành công và một phép trao đổi thất bại.

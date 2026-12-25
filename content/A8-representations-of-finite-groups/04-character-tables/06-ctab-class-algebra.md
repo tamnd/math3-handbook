@@ -10,6 +10,9 @@ For a class $C$ let $z_C = \sum_{x \in C} x$ be its class sum in $\mathbb{C}[G]$
 The **class algebra constant** $a_{ijk}$ is the number of pairs $(x, y) \in C_i \times C_j$ with $xy = g_k$.
 :::
 
+::: lean def:ctab-class-constants
+:::
+
 The number does not depend on the choice of $g_k$ in $C_k$. If $g_k' = hg_kh^{-1}$, then $(x, y) \mapsto (hxh^{-1}, hyh^{-1})$ is a bijection between the two sets of pairs. The coefficient of $g_k$ in $z_iz_j$ is $a_{ijk}$, and so
 $$ z_iz_j = \sum_{k=1}^{r} a_{ijk}z_k . $$
 These are the constants $a_{CDE}$ of @prop:chor-class-sums. Frobenius started his theory from them in 1896. The table gives them.
@@ -47,6 +50,9 @@ Let $G$ have $k$ classes. The number of pairs $(x, y) \in G \times G$ with $xy =
 
 ::: proof
 For a fixed $x$ the number of $y$ is $|C_G(x)|$. The class $C$ of $x$ has $|G|/|C_G(x)|$ elements by @prop:act-class-size, so each class contributes $|C| \cdot |G|/|C| = |G|$. There are $k$ classes.
+:::
+
+::: lean prop:ctab-commuting-pairs
 :::
 
 The table gives a second proof. By @thm:ctab-column-orthogonality, $|C_G(x)| = \sum_\chi |\chi(x)|^2$. Summing over $x$ gives $\sum_\chi |G|\langle \chi, \chi \rangle = k|G|$. @exr:ctab-commuting-proof gives a third proof through Burnside's lemma. So $S_3$ has $18$ commuting pairs, $D_4$ and $Q_8$ have $40$ each, $S_4$ has $120$ and $A_5$ has $300$.

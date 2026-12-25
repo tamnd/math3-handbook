@@ -1,7 +1,7 @@
 ---
 title: Đại số trên một đơn tử
 source: content/F6-category-theory/08-monads/03-mnd-algebras.md
-source_hash: "d6cab84f"
+source_hash: "b0f62857"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Với $n \ge 1$, lấy $L = [[x_1, \dots, x_{n-1}], [x_n]]$. Luật cho $a([x_1,
 Cho $f \colon (X, a) \to (Y, b)$ là một cấu xạ đại số. Phương trình $f \circ a = b \circ T(f)$ tại $[\,]$ và tại $[x, y]$ cho $f(e) = e$ và $f(x y) = f(x) f(y)$. Ngược lại, một đồng cấu vị nhóm bảo toàn tích của $n$ phần tử, nên $f(a(w)) = b(T(f)(w))$ với mỗi danh sách $w$.
 :::
 
+::: lean thm:mnd-list-monoids
+:::
+
 Vậy phạm trù các đại số trên đơn tử danh sách là phạm trù $\mathsf{Mon}$ các vị nhóm, sai khác một đẳng cấu phạm trù. Sau đây là ba ví dụ.
 
 1. $\mathbb{Z}/3\mathbb{Z}$ với phép cộng cho ánh xạ cấu trúc của @fig:mnd-algebra.
@@ -86,6 +89,9 @@ Với một đơn tử trên các tập hữu hạn, gói `monad` liệt kê cá
 3. | tính bảng của $T(a) \colon T(T(X)) \to T(X)$
 4. | nếu $a(\mu_X(s)) = a(T(a)(s))$ với mỗi $s \in T(T(X))$, ghi lại $a$
 5. trả về các ánh xạ đã ghi lại
+:::
+
+::: lean alg:mnd-algebras
 :::
 
 Có nhiều nhất $n^{t - n}$ cách chọn ở bước 2, và mỗi cách tốn $O(|T(T(X))|)$ bước. Với đơn tử maybe trên $3$ điểm, thuật toán tìm ra $3$ cách chọn điểm gốc. Với đơn tử tập lũy thừa trên $2$ điểm, nó tìm ra $2$ thứ tự biến tập thành một xích. Với $\mathbb{Z}/2 \times -$ trên $3$ điểm, nó tìm ra $4$ tác động của $\mathbb{Z}/2$ lên một tập $3$ phần tử. Đơn tử danh sách là vô hạn, nên hàm `ListAlgebras` dùng các danh sách có độ dài không quá $3$, và trên $2$ điểm nó tìm ra $4$ vị nhóm. Sau đây là phép thử của bước 4.

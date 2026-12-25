@@ -1,7 +1,7 @@
 ---
 title: Mở rộng và thu hẹp vô hướng
 source: content/A6-modules/06-hom-adjunction/05-hadj-scalars.md
-source_hash: "af065292"
+source_hash: "b157117d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \operatorname{Hom}_S(S \otimes_R M, N) \cong \operatorname{Hom}_R(M, \operato
 Ánh xạ $\operatorname{Hom}_S(S, N) \to N$, $h \mapsto h(1)$, là một đẳng cấu nhóm (@prop:modh-hom-from-r). Nó là $R$-tuyến tính đối với cấu trúc môđun của phần 1 của @thm:hadj-adjunction, vì $(rh)(1) = h(\varphi(r)) = \varphi(r)h(1)$. Ánh xạ hợp gửi $f$ tới $m \mapsto \Phi(f)(m)(1) = f(1 \otimes m)$, tức là tới $f\iota$. Nghịch đảo gửi $g$ tới ánh xạ với $s \otimes m \mapsto h_m(s)$, trong đó $h_m(1) = g(m)$, nên $h_m(s) = s\,g(m)$.
 :::
 
+::: lean thm:hadj-scalars
+:::
+
 ::: example ex:hadj-scalars (Các phép đổi vành)
 Cho $A$ là một nhóm abel.
 
@@ -37,6 +40,9 @@ Cho $G$ là một nhóm hữu hạn, $H$ là một nhóm con và $k$ là một t
 ::: definition def:hadj-induced-module (Môđun cảm sinh)
 Cho $H$ là một nhóm con của một nhóm hữu hạn $G$, $k$ là một trường và $V$ là một $k[H]$-môđun. Ta gọi $k[G]$-môđun sau đây là **môđun cảm sinh**:
 $$ \operatorname{Ind}_H^G V = k[G] \otimes_{k[H]} V , \qquad g(x \otimes v) = gx \otimes v . $$
+:::
+
+::: lean def:hadj-induced-module
 :::
 
 Chọn các đại diện $g_1, \dots, g_t$ của các lớp kề trái, $G = g_1 H \cup \dots \cup g_t H$ với $t = [G : H]$. Xem như một $k[H]$-môđun phải, $k[G] = \bigoplus_i g_i k[H]$, và $x \mapsto g_i x$ là một đẳng cấu $k[H] \to g_i k[H]$. Theo @prop:tnsm-direct-sums và @prop:tnsm-unit,
@@ -58,6 +64,9 @@ $$ \operatorname{Hom}_{k[G]}(\operatorname{Ind}_H^G V, W) \cong \operatorname{Ho
 
 ::: proof
 Đây là @thm:hadj-scalars cho phép nhúng $k[H] \to k[G]$.
+:::
+
+::: lean prop:hadj-frobenius-reciprocity
 :::
 
 Trong @ex:hadj-induced-s3, lấy $W = k$ với mỗi $g$ tác động như phép đồng nhất. Vế phải là $\operatorname{Hom}_{k[H]}(k, k) = k$, có số chiều $1$. Ở vế trái, một ánh xạ $S_3$-tuyến tính $f: k^3 \to k$ có $f(x_i) = f(x_{g(i)})$ với mọi $g$, nên nó là một bội của $x_i \mapsto 1$. Thay vào đó, lấy $W = k$ với $g$ tác động bằng dấu của nó, và giả sử $k$ có đặc số khác $2$. Vế phải bằng $0$, vì $(1\,2)$ tác động bằng $1$ trên $V$ và bằng $-1$ trên $W$. Ở vế trái, $f(x_3) = f((1\,2)x_3) = -f(x_3)$, nên $f(x_3) = 0$, và $x_1 = (1\,3)x_3$ cùng $x_2 = (2\,3)x_3$ cho $f = 0$. A8 dùng các số chiều trong luật này để tính các đặc trưng.

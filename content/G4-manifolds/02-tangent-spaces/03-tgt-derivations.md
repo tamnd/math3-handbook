@@ -13,12 +13,18 @@ Let $M$ be a smooth manifold and $p \in M$. A **derivation at a point** $p$ is a
 $$ v(fg) = f(p) \, v(g) + g(p) \, v(f) \qquad \text{for all } f, g \in C^\infty(M) . $$ {#eq:tgt-leibniz}
 :::
 
+::: lean def:tgt-derivation
+:::
+
 Equation @eq:tgt-leibniz is the product rule, or the Leibniz rule, at $p$. The values of $f$ and $g$ enter only at the one point $p$.
 
 ::: definition def:tgt-tangent-space (Tangent space)
 The set of the derivations at $p$ is the **tangent space of the manifold** $M$ at $p$, written $T_pM$. It is a vector space under
 $$ (v + w)(f) = v(f) + w(f) , \qquad (cv)(f) = c \, v(f) . $$
 An element of $T_pM$ is a **tangent vector** of $M$ at $p$.
+:::
+
+::: lean def:tgt-tangent-space
 :::
 
 A sum of two derivations at $p$ is again a derivation at $p$, since both sides of @eq:tgt-leibniz are linear in $v$. So $T_pM$ is a subspace of the dual space of $C^\infty(M)$, a space of infinite dimension. The theorem of this section is that $T_pM$ has dimension $n$, for an $n$-manifold.
@@ -43,6 +49,9 @@ Let $v \in T_pM$. Then $v(c) = 0$ for each constant function $c$. If $f(p) = g(p
 By @eq:tgt-leibniz with $f = g = 1$, we get $v(1) = v(1 \cdot 1) = 1 \cdot v(1) + 1 \cdot v(1) = 2v(1)$. So $v(1) = 0$, and $v(c) = c \, v(1) = 0$ by linearity. If $f(p) = g(p) = 0$, both terms on the right of @eq:tgt-leibniz vanish.
 :::
 
+::: lean prop:tgt-constants
+:::
+
 ## Derivations are local
 
 A derivation is defined on the functions of all of $M$. We expect it to depend only on the values of $f$ near $p$. To prove this, we need functions that are $1$ near $p$ and $0$ far from $p$. Chapter 4 studies these bump functions with care; here we build the one we need.
@@ -57,6 +66,9 @@ Let $g(t) = e^{-1/t}$ for $t > 0$ and $g(t) = 0$ for $t \le 0$. This function is
 Take a smooth chart $(U, \varphi)$ at $p$ with $U \subseteq W$ and $\varphi(p) = \mathbf{0}$, and an $r > 0$ such that the closed ball $\bar{B}_{2r}$ about $\mathbf{0}$ lies in $\varphi(U)$. The function
 $$ b(\mathbf{x}) = H\Big( \frac{4r^2 - \lVert \mathbf{x} \rVert^2}{3r^2} \Big) $$
 is smooth on $\mathbb{R}^n$, equal to $1$ for $\lVert \mathbf{x} \rVert \le r$ and to $0$ for $\lVert \mathbf{x} \rVert \ge 2r$. Let $\beta = b \circ \varphi$ on $U$ and $\beta = 0$ outside $U$. The set $K = \varphi^{-1}(\bar{B}_{2r})$ is compact, as the image of a compact set under the continuous map $\varphi^{-1}$. Since $M$ is Hausdorff, $K$ is closed. On the open set $U$, $\beta$ is smooth, as the composite of $b$ and the chart. On the open set $M \setminus K$, $\beta = 0$. These two open sets cover $M$, so $\beta$ is smooth. It equals $1$ on the open set $\varphi^{-1}(B_r)$ that contains $p$.
+:::
+
+::: lean lem:tgt-bump
 :::
 
 This is where the Hausdorff condition of a manifold matters for calculus. On the line with two origins, a bump at one origin cannot vanish near the other origin, and the proof fails.

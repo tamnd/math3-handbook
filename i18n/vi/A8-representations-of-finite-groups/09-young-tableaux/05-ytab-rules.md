@@ -1,7 +1,7 @@
 ---
 title: "Quy tắc rẽ nhánh và quy tắc Young"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/05-ytab-rules.md
-source_hash: "67b3b40f"
+source_hash: "822b8a40"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Cho $\mu = (\mu_1, \dots, \mu_l)$ là một phân hoạch của $n$. Một cách
 
 ::: definition def:ytab-kostka (Số Kostka)
 Cho $\lambda$ và $\mu$ là các phân hoạch của $n$. Ta gọi **số Kostka** $K_{\lambda\mu}$ là số các cách điền $\lambda$ với nội dung $\mu$ sao cho các hàng tăng không ngặt từ trái sang phải và các cột tăng ngặt từ trên xuống dưới.
+:::
+
+::: lean def:ytab-kostka
 :::
 
 Một cách điền với nội dung $(1^n)$ là một cách điền bằng $1, \dots, n$, nên $K_{\lambda(1^n)} = f^\lambda$. Với $\lambda = (3, 1)$ và $\mu = (2, 1, 1)$, hai số $1$ lấp hai ô đầu của hàng trên cùng, và các cách điền là $112|3$ và $113|2$. Vậy $K_{(3, 1)(2, 1, 1)} = 2$.

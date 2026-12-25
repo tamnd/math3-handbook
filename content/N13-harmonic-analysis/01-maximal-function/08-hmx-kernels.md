@@ -35,7 +35,10 @@ $$ P_t(x) = c_n \frac{t}{(t^2 + |x|^2)^{(n+1)/2}} , \qquad c_n = \frac{\Gamma\bi
 For $1 \le p \le \infty$ and $f \in L^p(\mathbb{R}^n)$ the Poisson extension of $f$ is $u(x, t) = P_t * f(x)$.
 :::
 
-::: proposition prop:hmx-poisson (Properties of the Poisson kernel)
+::: lean def:hmx-poisson
+:::
+
+::: proposition prop:hmx-poisson (Properties of the Poisson kernel) {lean="none: this library has only the positivity of the kernel"}
 1. $P_t > 0$, $\int P_t \, dx = 1$, and $\hat{P_t}(\xi) = e^{-2\pi t |\xi|}$.
 2. For $f \in L^p(\mathbb{R}^n)$, $1 \le p \le \infty$, the function $u$ is harmonic in $\mathbb{R}^{n+1}_+$.
 3. For $f \in L^p(\mathbb{R}^n)$, $\sup_{t > 0} |u(x, t)| \le Mf(x)$ for each $x$.

@@ -57,6 +57,9 @@ A real Lie algebra $\mathfrak{g}$ of finite dimension is a **compact Lie algebra
 $$ \langle [X, Y], Z \rangle = -\langle Y, [X, Z] \rangle \qquad \text{for all } X, Y, Z \in \mathfrak{g} . $$ {#eq:lhaa-invariant}
 :::
 
+::: lean def:lhaa-compact-algebra
+:::
+
 Such a scalar product is called invariant, as in @def:kill-invariant. The condition says that each $\operatorname{ad} X$ is skew-symmetric.
 
 ::: theorem thm:lhaa-compact-algebra (Compact Lie algebras) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}

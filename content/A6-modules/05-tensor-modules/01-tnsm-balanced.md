@@ -25,6 +25,9 @@ Let $R$ be a ring, $M$ a right $R$-module, $N$ a left $R$-module and $A$ an abel
 3. $\beta(mr, n) = \beta(m, rn)$.
 :::
 
+::: lean def:tnsm-balanced-map
+:::
+
 Rules 1 and 2 say that $\beta$ is additive in each variable. They give $\beta(0, n) = \beta(m, 0) = 0$ and $\beta(km, n) = k\, \beta(m, n) = \beta(m, kn)$ for each integer $k$. Rule 3 moves a scalar across the comma.
 
 ::: example ex:tnsm-balanced (Four balanced maps)

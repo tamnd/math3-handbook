@@ -86,6 +86,9 @@ Write a program for @alg:lunr-roots, or use the package. List the totally ramifi
 Prove in Lean that $x^2 + x + 1$ is irreducible over $\mathbb{Q}_2$. Then the roots generate the unramified quadratic extension.
 :::
 
+::: lean exr:lunr-lean-cube-roots
+:::
+
 ## Talk about it
 
 - Take the seven quadratic extensions of $\mathbb{Q}_2$ in @fig:lunr-opening. Which one would you call the easiest, and why? Compare your answer with $\mathbb{Q}(\sqrt5)$ and $\mathbb{Q}(i)$, where $2$ is inert and ramified.

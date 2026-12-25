@@ -11,6 +11,9 @@ Let $G$ act on a finite set $X$. The **permutation character** of the action is 
 $$ \pi(g) = |\{x \in X : gx = x\}|. $$
 :::
 
+::: lean def:indr-permutation-character
+:::
+
 Let the action be transitive, let $x_0 \in X$, and let $H$ be the stabilizer of $x_0$. The map $gH \mapsto gx_0$ is a bijection $G/H \to X$, and it commutes with the action of $G$. By @prop:indr-induced-perm,
 $$ \pi = \operatorname{Ind}_H^G 1. $$
 If the action has several orbits, $\pi$ is the sum of the permutation characters of the orbits. By reciprocity, $\langle \pi, 1 \rangle_G = \langle 1, \operatorname{Res}1 \rangle_H = 1$ for a transitive action. In general, $\langle \pi, 1 \rangle$ is the number of orbits, which is Burnside's lemma (A3, @thm:act-burnside) in the language of characters.
@@ -23,8 +26,14 @@ The group $G$ acts on $X \times X$ by $g(x, y) = (gx, gy)$. The diagonal $\{(x, 
 Let $G$ act transitively on a finite set $X$. The **rank of a transitive action** is the number of orbits of $G$ on $X \times X$.
 :::
 
+::: lean def:indr-rank
+:::
+
 ::: definition def:indr-doubly-transitive (Doubly transitive action)
 Let $G$ act on a finite set $X$ with $|X| \ge 2$. The action is a **doubly transitive action**, or $2$-transitive, if for any two pairs $(x, y)$ and $(x', y')$ of distinct points there is a $g \in G$ with $gx = x'$ and $gy = y'$.
+:::
+
+::: lean def:indr-doubly-transitive
 :::
 
 A doubly transitive action is transitive. It has rank $2$: the orbits on $X \times X$ are the diagonal and the set of pairs of distinct points. Conversely, a transitive action of rank $2$ is doubly transitive.
@@ -39,6 +48,9 @@ $$ \langle \pi, \pi \rangle = \frac{1}{|G|}\sum_{g \in G}\pi(g)^2 $$
 is the number of orbits of $G$ on $X \times X$. For the second claim, use reciprocity with $\pi = \operatorname{Ind}_H^G 1$:
 $$ \langle \pi, \pi \rangle_G = \langle 1, \operatorname{Res}\pi \rangle_H = \frac{1}{|H|}\sum_{h \in H}\pi(h). $$
 This is the number of orbits of $H$ on $X$, by Burnside's lemma for $H$.
+:::
+
+::: lean prop:indr-rank
 :::
 
 ::: theorem thm:indr-doubly-transitive (Doubly transitive actions) {lean="none: the proof needs that a permutation character of rank 2 is 1 plus an irreducible character, which rests on the decomposition into irreducible characters and is left to a later pass"}

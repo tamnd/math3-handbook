@@ -1,7 +1,7 @@
 ---
 title: Phép dựng
 source: content/A6-modules/05-tensor-modules/02-tnsm-construction.md
-source_hash: "a49b7906"
+source_hash: "6ecfe6ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ với $m, m' \in M$, $n, n' \in N$ và $r \in R$. Đây là ba quy tắc của @
 Cho $R$ là một vành, $M$ là một $R$-môđun phải và $N$ là một $R$-môđun trái. **Tích tensor của các môđun** $M$ và $N$ trên $R$ là nhóm abel
 $$ M \otimes_R N = F / K, $$
 trong đó $F$ là nhóm abel tự do trên $M \times N$ và $K$ là nhóm con sinh bởi các phần tử @eq:tnsm-relations. Lớp của $[m, n]$ được viết là $m \otimes n$, và ánh xạ $\otimes : M \times N \to M \otimes_R N$, $(m, n) \mapsto m \otimes n$, là ánh xạ tensor.
+:::
+
+::: lean def:tnsm-tensor-product
 :::
 
 Ta thường viết $M \otimes N$. Các phần tử $m \otimes n$ là các [[pure-tensor|tensor thuần]], như trong A2 (@def:tp-pure-tensor), và chúng sinh ra $M \otimes_R N$. Trong $M \otimes_R N$,
@@ -52,6 +55,9 @@ $$ \tilde\beta(m \otimes n) = \beta(m, n) \qquad \text{với mọi } m \in M, \ 
 2. Mục 1 cho $\varphi$, và tính chất của $T$ cho $\psi : T \to M \otimes_R N$ với $\psi(\tau(m, n)) = m \otimes n$. Khi đó $\psi\varphi$ giữ nguyên mỗi $m \otimes n$, nên $\psi\varphi = \mathrm{id}$ theo tính duy nhất trong mục 1. Tương tự, $\varphi\psi = \mathrm{id}$.
 :::
 
+::: lean thm:tnsm-universal
+:::
+
 Mục 2 có cùng chứng minh với @thm:tp-universal. Chẳng hạn, ánh xạ cân bằng $(a, b) \mapsto ab$ từ $\mathbb{Z}/2 \times \mathbb{Z}/2$ đến $\mathbb{Z}/2$ gửi $(1, 1)$ đến $1$, nên $1 \otimes 1 \neq 0$, như @ex:tnsm-z2-z2 đã tìm ra.
 
 ## Trên một vành giao hoán
@@ -70,6 +76,9 @@ Cho $R$ là một vành giao hoán và cho $M$ và $N$ là các $R$-môđun.
 $$ \beta_r(ms, n) = (rs)m \otimes n = (sr)m \otimes n = (rm)s \otimes n = (rm) \otimes sn = \beta_r(m, sn), $$
 khi dùng $rs = sr$. Vậy @thm:tnsm-universal cho $\lambda_r$ với $\lambda_r(m \otimes n) = (rm) \otimes n$, và ta đặt $rx = \lambda_r(x)$. Các quy tắc môđun đúng với các tensor thuần, và cả hai vế đều cộng tính theo $x$, nên chúng đúng với mọi $x$. Cuối cùng $(rm) \otimes n = mr \otimes n = m \otimes rn$.
 2. Theo mục 1, ánh xạ tensor là song tuyến tính. Nếu $\beta$ song tuyến tính thì $\tilde\beta(r(m \otimes n)) = \beta(rm, n) = r\tilde\beta(m \otimes n)$, và cả hai vế của $\tilde\beta(rx) = r\tilde\beta(x)$ đều cộng tính theo $x$.
+:::
+
+::: lean prop:tnsm-commutative
 :::
 
 Vậy trên một trường, $M \otimes_R N$ là tích tensor của A2 (@def:tp-tensor-product).
@@ -92,6 +101,9 @@ Vậy @thm:tnsm-universal cho $\lambda_s$ với $\lambda_s(m \otimes n) = (sm) \
 2. Tương tự, $(m, n) \mapsto m \otimes (nt)$ là cân bằng và cho một tác động phải của $T$. Trên các tensor thuần, $(s(m \otimes n))t = (sm) \otimes (nt) = s((m \otimes n)t)$, nên $(sx)t = s(xt)$ ở mọi nơi.
 :::
 
+::: lean prop:tnsm-bimodule
+:::
+
 Mỗi vành $R$ là một $(R, R)$-song môđun với phép nhân ở cả hai phía.
 
 ::: proposition prop:tnsm-unit (Lấy tích tensor với vành)
@@ -100,6 +112,9 @@ Cho $R$ là một vành và $N$ là một $R$-môđun trái. Ánh xạ $r \otime
 
 ::: proof
 Ánh xạ cân bằng $(r, n) \mapsto rn$ (trường hợp 1 của @ex:tnsm-balanced) cho $\varphi$ với $\varphi(r \otimes n) = rn$. Nó là $R$-tuyến tính (@prop:tnsm-bimodule), vì $\varphi(s(r \otimes n)) = (sr)n = s\varphi(r \otimes n)$. Với $\psi(n) = 1 \otimes n$, ta có $\varphi\psi(n) = n$ và $\psi\varphi(r \otimes n) = 1 \otimes rn = r \otimes n$. Vậy $\psi\varphi$ là ánh xạ đồng nhất trên các tensor thuần, do đó trên toàn bộ môđun. Trường hợp $M \otimes_R R$ cũng tương tự.
+:::
+
+::: lean prop:tnsm-unit
 :::
 
 ::: check chk:tnsm-construction

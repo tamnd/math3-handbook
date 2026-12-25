@@ -10,6 +10,9 @@ $$ \mu_1 + \dots + \mu_i \ge \lambda_1 + \dots + \lambda_i \qquad \text{for all 
 This relation is the **dominance order**. We write $\mu \triangleright \lambda$ when $\mu \trianglerighteq \lambda$ and $\mu \ne \lambda$.
 :::
 
+::: lean def:symr-dominance
+:::
+
 The relation is reflexive and transitive. It is antisymmetric, since the partial sums determine the parts. So it is a partial order. The partition $(n)$ dominates all the others, and all the others dominate $(1^n)$. For $n \le 5$ any two partitions are comparable, but for $n = 6$ the partial sums of $(4, 1, 1)$ are $4, 5, 6$ and those of $(3, 3)$ are $3, 6, 6$. Neither dominates the other. The same holds for $(4, 1^{n - 4})$ and $(3, 3, 1^{n - 6})$, so the order is not total for $n \ge 6$. @fig:symr-dominance shows the order on the $11$ partitions of $6$.
 
 ::: figure fig:symr-dominance {fig=a8-symr-dominance width=0.95}

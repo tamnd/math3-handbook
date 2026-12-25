@@ -62,6 +62,9 @@ $$ \mathbb{Q} = K_0 \subset K_1 \subset \dots \subset K_n $$
 with $[K_i : K_{i-1}] = 2$ for $i = 1, \dots, n$. By the tower law, $[K_n : \mathbb{Q}] = 2^n$.
 :::
 
+::: lean def:rcc-quadratic-tower
+:::
+
 An extension of degree 2 is always made by a square root, as long as $2 \neq 0$ in the field. Let $[L : K] = 2$ and take $\alpha \in L \setminus K$. Then $L = K(\alpha)$, and $\alpha$ has a minimal polynomial $x^2 + bx + c$ over $K$. Completing the square, $(\alpha + b/2)^2 = b^2/4 - c$. So $L = K(\sqrt d)$ with $d = b^2/4 - c \in K$, where $\sqrt d$ stands for $\alpha + b/2$.
 
 ::: theorem thm:rcc-tower (Constructible means a tower of square roots) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}

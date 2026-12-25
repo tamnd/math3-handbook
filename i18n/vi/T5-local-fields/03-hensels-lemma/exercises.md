@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/03-hensels-lemma/exercises.md
-source_hash: "1a2b137a"
+source_hash: "77fab421"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ Hãy dùng một số nguyên tố sao cho rút gọn không có nhân tử bộ
 
 ::: exercise exr:lhen-lean-simple-root {level=2 lean=true}
 Trong Lean với Mathlib, cho `f : Polynomial ℤ_[p]` và `a : ℤ_[p]` với `‖f.eval a‖ < 1` và `‖f.derivative.eval a‖ = 1`. Hãy chứng minh rằng có một `z : ℤ_[p]` với `f.eval z = 0` và `‖z - a‖ < 1`. Hãy dùng `hensels_lemma`.
+:::
+
+::: lean exr:lhen-lean-simple-root
 :::
 
 ## Thảo luận

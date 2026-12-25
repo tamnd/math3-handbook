@@ -1,14 +1,14 @@
 ---
 title: "Lôgarit và hàm mũ"
 source: content/T5-local-fields/04-complete-dvrs/06-lcdv-logarithm.md
-source_hash: "de8de9dc"
+source_hash: "8d26846a"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong mục này, $K$ có đặc số $0$ và $k$ có đặc số $p > 0$. Ta viết $v$ thay cho $v_K$ và $e$ thay cho $e_K$. Các chuỗi của lôgarit và của hàm mũ có mẫu số, và trước hết ta đo độ lớn của chúng.
 
-::: lemma lem:lcdv-denominators (Định giá của $n$ và của $n!$)
+::: lemma lem:lcdv-denominators (Định giá của $n$ và của $n!$) {lean="none: thư viện này chỉ có định giá của các giai thừa, không có các cận cho các số hạng"}
 Với mỗi số nguyên $n \geq 1$,
 $$ v(n) \leq \frac{e(n - 1)}{p - 1} , \qquad v(n!) = \frac{e(n - s_p(n))}{p - 1} \leq \frac{e(n - 1)}{p - 1} , \qquad v(n) \leq e\log_p n . $$ {#eq:lcdv-denominators}
 Ở đây $s_p(n) \geq 1$ là tổng các chữ số của $n$ trong cơ số $p$, và $\log_p$ là lôgarit thực cơ số $p$.

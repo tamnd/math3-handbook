@@ -28,6 +28,9 @@ The first isomorphism is restriction to $H$, followed by the map of the homomorp
 Let $P \to \mathbb{Z}$ be a projective resolution over $\mathbb{Z}[G]$. To $\Phi \in \operatorname{Hom}_G(P_n, \operatorname{Coind}_H^GB)$ assign $\Psi(p) = \Phi(p)(1)$. This is $H$-linear, since $\Phi(hp)(1) = (h\Phi(p))(1) = \Phi(p)(h) = h\Phi(p)(1)$. Conversely, let $\Psi$ be $H$-linear, and put $\Phi(p)(x) = \Psi(xp)$. Then $\Phi(p)(hx) = h\Phi(p)(x)$, and $\Phi(gp)(x) = \Psi(xgp) = (g\Phi(p))(x)$. The two assignments are inverse to each other, because $\Phi(p)(x) = (x\Phi(p))(1) = \Phi(xp)(1)$. They commute with the differentials. So the complexes $\operatorname{Hom}_G(P, \operatorname{Coind}_H^GB)$ and $\operatorname{Hom}_H(P, B)$ are isomorphic, and the isomorphism is the one of the last claim. For homology, $P \otimes_G (\mathbb{Z}[G] \otimes_H B) = P \otimes_H B$.
 :::
 
+::: lean thm:grco-shapiro
+:::
+
 ::: corollary cor:grco-coinduced-acyclic (Coinduced modules are acyclic) {lean="none: the proof is long and is left to a later pass"}
 The module $\operatorname{Coind}_1^GB$ of all functions $G \to B$ has $H^n = 0$ for $n \geq 1$. Each $G$-module $A$ is a submodule of $\operatorname{Coind}_1^GA$, by $a \mapsto (x \mapsto xa)$.
 :::

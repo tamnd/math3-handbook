@@ -1,7 +1,7 @@
 ---
 title: "Trường các số p-adic"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/03-padl-field.md
-source_hash: "8958d24c"
+source_hash: "9711bb79"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ Tổng và tích của $\frac13$ và $\frac72$ trong $\mathbb{Q}_5$, với sáu 
 
 Máy tính giữ hữu hạn chữ số. Trong @alg:padl-arithmetic, một số $x$ được lưu dưới dạng $p^v u$ với $u$ được biết modulo $p^n$. Nếu $u$ khả nghịch thì $n$ là số chữ số đúng. Một tổng có thể mất chữ số: nếu các phần tử khả nghịch $x$ và $y$ được biết với sáu chữ số và $x + y$ có định giá $4$ thì $x + y$ có hai chữ số đã biết.
 
-::: algorithm alg:padl-arithmetic (Số học với độ chính xác được nêu rõ)
+::: algorithm alg:padl-arithmetic (Số học với độ chính xác được nêu rõ) {lean="none: thư viện này chưa phát biểu số các chữ số chắc chắn đúng"}
 Đầu vào: hai số $p$-adic $p^v(u + O(p^n))$ ở dạng của kiểu `Num`. Đầu ra: tổng và tích của chúng với các chữ số chắc chắn.
 
 ```go file=examples/T2/padic/padic.go region=arithmetic
@@ -121,9 +121,6 @@ func (x Num) Mul(y Num) Num {
     return reduce(x.P, x.V+y.V, min(x.N, y.N), u)
 }
 ```
-:::
-
-::: lean alg:padl-arithmetic
 :::
 
 ::: check chk:padl-field

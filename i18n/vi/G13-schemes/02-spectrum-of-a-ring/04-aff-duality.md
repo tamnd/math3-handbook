@@ -1,7 +1,7 @@
 ---
 title: "Vành và lược đồ afin"
 source: content/G13-schemes/02-spectrum-of-a-ring/04-aff-duality.md
-source_hash: "3d67640b"
+source_hash: "363d7feb"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ A_{\mathfrak{p}} \to \mathcal{O}_{X,x} , \qquad b/s \mapsto \varphi_x(b) \var
 Với $s \notin \mathfrak{p}$, mầm $\varphi_x(s)$ không nằm trong $\mathfrak{m}_x$, nên nó là một phần tử khả nghịch. Với $b \in \mathfrak{p}$, mầm $\varphi_x(b)$ nằm trong $\mathfrak{m}_x$. Vậy $\mathfrak{p}A_{\mathfrak{p}}$ được gửi vào $\mathfrak{m}_x$, và đồng cấu là địa phương. Do đó $f$ là một cấu xạ giữa các không gian vành địa phương.
 :::
 
+::: lean thm:aff-adjunction
+:::
+
 Các vành địa phương được dùng ở hai chỗ. Việc $\mathcal{O}_{X,x}$ là một vành địa phương cho ta một iđêan nguyên tố, và do đó một điểm $f(x)$. Việc một cấu xạ là địa phương trên các thớ của bó buộc $f(x)$ phải là điểm này. Nếu thiếu điều kiện thứ hai thì định lý sai.
 
 ::: pitfall pit:aff-not-local (Các cấu xạ giữa các không gian vành không đến từ đồng cấu nào)
@@ -71,6 +74,9 @@ Song ánh @eq:aff-adjunction tương thích với phép hợp thành. Với mộ
 2. Hàm tử $\operatorname{Spec}$ gửi $\varphi$ đến cấu xạ của phần 1, và nó đảo chiều. Theo phần 1 nó đầy đủ và trung thành. Theo định nghĩa, mỗi lược đồ afin đẳng cấu với một $\operatorname{Spec} A$ nào đó. Vậy nó là một tương đương đối ngẫu theo @thm:eqv-criterion (@def:eqv-dual). Với một lược đồ afin $X \cong \operatorname{Spec} A$, vành $\Gamma(X, \mathcal{O}_X)$ đẳng cấu với $A$, và $f \mapsto f^\flat$ là nghịch đảo trên các cấu xạ.
 :::
 
+::: lean cor:aff-duality
+:::
+
 ::: corollary cor:aff-canonical-map (Ánh xạ chính tắc đến một lược đồ afin)
 Cho $X$ là một không gian vành địa phương và $B = \Gamma(X, \mathcal{O}_X)$. Ánh xạ đồng nhất của $B$ cho một cấu xạ $u_X : X \to \operatorname{Spec} B$. Không gian $X$ là một lược đồ afin khi và chỉ khi $u_X$ là một đẳng cấu. Hơn nữa, có đúng một cấu xạ từ mỗi không gian vành địa phương đến $\operatorname{Spec}\mathbb{Z}$, và có đúng một cấu xạ từ $\operatorname{Spec} 0 = \varnothing$ đến mỗi không gian vành địa phương.
 :::
@@ -79,6 +85,9 @@ Cho $X$ là một không gian vành địa phương và $B = \Gamma(X, \mathcal{
 Nếu $u_X$ là một đẳng cấu thì $X$ là afin theo định nghĩa. Ngược lại, cho $g : X \to \operatorname{Spec} A$ là một đẳng cấu. Khi đó $\varphi = g^\flat : A \to B$ là một đẳng cấu vành, và nó cho một đẳng cấu $h : \operatorname{Spec} B \to \operatorname{Spec} A$. Hợp thành $h \circ u_X$ ứng với $\varphi$, và $g$ cũng vậy. Vậy $h \circ u_X = g$, và $u_X = h^{-1} \circ g$ là một đẳng cấu.
 
 Từ $\mathbb{Z}$ có đúng một đồng cấu đến mỗi vành, nên có đúng một cấu xạ $X \to \operatorname{Spec}\mathbb{Z}$. Không gian rỗng có đúng một ánh xạ liên tục đến mỗi không gian $Y$, và đích của $f^\flat$ chỉ có thể là vành không.
+:::
+
+::: lean cor:aff-canonical-map
 :::
 
 Vậy mỗi không gian vành địa phương nằm trên $\operatorname{Spec}\mathbb{Z}$ theo đúng một cách. Một điểm $x$ được gửi đến iđêan nguyên tố $(p)$ với $p = \operatorname{char}\kappa(x)$, hoặc đến $(0)$ nếu đặc số là $0$. Với $\operatorname{Spec}\mathbb{Z}[x]$, đó là các thớ trong @fig:aff-zx.

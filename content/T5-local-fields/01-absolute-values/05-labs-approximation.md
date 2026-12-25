@@ -44,11 +44,17 @@ If $\lvert a \rvert_n \leq 1$, we take $a^mb$. Its size at the first place is la
 If $\lvert a \rvert_n > 1$, we take $c_m = \frac{a^m}{1 + a^m}\,b$. By @eq:labs-switch the first factor converges to $1$ at the places $1$ and $n$, and to $0$ at the others. So $\lvert c_m \rvert_1 \to \lvert b \rvert_1 > 1$, $\lvert c_m \rvert_n \to \lvert b \rvert_n < 1$, and $\lvert c_m \rvert_i \to 0$ for $2 \leq i \leq n - 1$. Again a large $m$ is good.
 :::
 
+::: lean lem:labs-separate
+:::
+
 ## The theorem
 
 ::: theorem thm:labs-weak-approximation (Weak approximation)
 Let $K$ be a field, let $\lvert x \rvert_1, \dots, \lvert x \rvert_n$ be nontrivial absolute values on $K$, no two of them equivalent, and let $a_1, \dots, a_n \in K$. For each $\varepsilon > 0$ there is $x \in K$ with
 $$ \lvert x - a_i \rvert_i < \varepsilon \quad \text{for } i = 1, \dots, n . $$ {#eq:labs-weak-approximation}
+:::
+
+::: lean thm:labs-weak-approximation
 :::
 
 This is the **weak approximation theorem**. As in the Chinese remainder theorem, we look for elements $u_i$ that are near $1$ at the place $i$ and near $0$ at all other places. Then $\sum_i a_iu_i$ is the answer.
@@ -67,6 +73,9 @@ Let $v_1, \dots, v_n$ be different places of $K$, with the completions $K_1, \do
 
 ::: proof
 Let $(y_1, \dots, y_n)$ be in the product and $\varepsilon > 0$. Since $K$ is dense in $K_i$, there are $a_i \in K$ with $\lvert y_i - a_i \rvert_i < \frac{\varepsilon}{2}$. The theorem gives $x \in K$ with $\lvert x - a_i \rvert_i < \frac{\varepsilon}{2}$ for all $i$, and then $\lvert x - y_i \rvert_i < \varepsilon$.
+:::
+
+::: lean cor:labs-dense
 :::
 
 For $\mathbb{Q}$ this is @exr:padl-density, proved there with congruences. The corollary answers the second question of @sec:labs-opening: finitely many places are independent. The product formula is no contradiction. It speaks about all places, and the sizes at the places that we do not control make the product $1$. In our example, $73$ is such a place: $\lvert \frac{2657}{5329} \rvert_{73} = 73^2$.

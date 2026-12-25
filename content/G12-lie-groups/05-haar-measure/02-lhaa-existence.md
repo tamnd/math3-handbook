@@ -10,6 +10,9 @@ For $g \in G$ and $A \subseteq G$ let $gA = \{ ga : a \in A \}$ and $Ag = \{ ag 
 A **left Haar measure** on $G$ is a Radon measure $\mu \ne 0$ on $G$ with $\mu(gA) = \mu(A)$ for all $g \in G$ and all Borel sets $A$. A right Haar measure has $\mu(Ag) = \mu(A)$ instead.
 :::
 
+::: lean def:lhaa-left-haar
+:::
+
 This is the [[haar-measure|Haar measure]] of N6 for a Lie group. For a function this means $\int_G f(gx) \, d\mu(x) = \int_G f(x) \, d\mu(x)$ for each Borel function $f \ge 0$ and each $g \in G$. In $\mathbb{R}^n$ the group is commutative, and Lebesgue measure is an example.
 
 ::: example ex:lhaa-axb (The maps $ax + b$)
@@ -61,6 +64,9 @@ $$ \int_G\!\int_G h\big( (xy)^{-1}x, \, xy \big) \, d\nu(y) \, d\mu(x) = \int_G\
 Here $h(y^{-1}, xy) = f(y^{-1})\varphi(x)/D(y^{-1})$. We get
 $$ \int_G f \, d\mu = \int_G \varphi \, d\mu \cdot \int_G \frac{f(y^{-1})}{D(y^{-1})} \, d\nu(y) . $$ {#eq:lhaa-ratio}
 The last factor does not contain $\mu$. The same formula holds with $\nu$ in place of $\mu$. Since $\int\varphi \, d\mu > 0$ and $\int\varphi \, d\nu > 0$, we have $\int f \, d\nu = c\int f \, d\mu$ with $c = \int\varphi \, d\nu/\int\varphi \, d\mu$ for all $f$. So $\nu = c\mu$ by the uniqueness in @thm:rmk-riesz.
+:::
+
+::: lean thm:lhaa-haar
 :::
 
 N6 states the same theorem for all locally compact groups (@thm:rmk-haar). For them the existence needs another construction, because there are no forms.

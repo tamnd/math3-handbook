@@ -1,7 +1,7 @@
 ---
 title: Định lý cơ bản cho các mở rộng vô hạn
 source: content/A5-galois-theory/12-infinite-galois/04-igal-fundamental.md
-source_hash: "a6f68f65"
+source_hash: "769feaec"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Phần 2. Theo @prop:igal-closed-open, $\operatorname{Gal}(L/F)$ đóng, và Bư
 Phần 3. Cho $F/K$ hữu hạn, chẳng hạn $F = K(\alpha_1, \dots, \alpha_r)$. Theo @prop:igal-finite-pieces, có một $E \in \mathcal{E}$ chứa $F$. Khi đó $N_E \subseteq \operatorname{Gal}(L/F)$, nên nhóm này mở. Phép thu hẹp lên $E$ là toàn ánh lên $\operatorname{Gal}(E/K)$ theo @prop:igal-extend, và nó ánh xạ $\operatorname{Gal}(L/F)$ lên $\operatorname{Gal}(E/F)$ theo cùng kết quả đó trên $F$. Hạt nhân $N_E$ nằm trong $\operatorname{Gal}(L/F)$. Vậy chỉ số là $[\operatorname{Gal}(E/K) : \operatorname{Gal}(E/F)] = [F : K]$ theo @thm:ftgt-fundamental. Ngược lại, nếu $\operatorname{Gal}(L/F) \supseteq N_E$ thì Bước A cho $F \subseteq L^{N_E} = E$, nên $F/K$ hữu hạn.
 
 Phần 4. Nếu $F/K$ chuẩn tắc thì mỗi $\sigma \in G$ ánh xạ mỗi $\alpha \in F$ tới một nghiệm của $m_\alpha$, mà nghiệm này nằm trong $F$. Vậy $\sigma(F) \subseteq F$, và tương tự $\sigma^{-1}(F) \subseteq F$, nên $\sigma(F) = F$. Khi đó $\sigma\operatorname{Gal}(L/F)\sigma^{-1} = \operatorname{Gal}(L/\sigma(F)) = \operatorname{Gal}(L/F)$. Ngược lại, nếu nhóm con này chuẩn tắc thì $\operatorname{Gal}(L/\sigma(F)) = \operatorname{Gal}(L/F)$, và $\sigma(F) = F$ theo Bước A. Cho $\alpha \in F$ và cho $\beta \in L$ là một nghiệm của $m_\alpha$. Theo @thm:splf-extension, có một đồng cấu $K(\alpha) \to L$ với $\alpha \mapsto \beta$. Nó mở rộng được thành một $\sigma \in G$ nào đó, nên $\beta = \sigma(\alpha) \in F$. Vậy $F/K$ chuẩn tắc, và tách được vì $L/K$ tách được. Phép thu hẹp $G \to \operatorname{Gal}(F/K)$ có hạt nhân $\operatorname{Gal}(L/F)$, và nó là toàn ánh theo @prop:igal-extend.
+:::
+
+::: lean thm:igal-fundamental
 :::
 
 Với một mở rộng hữu hạn, mọi nhóm con đều đóng, vì mọi tập con của một nhóm hữu hạn $G$ đều mở: lấy $E = L$. Vậy với $L$ đếm được, định lý này bao hàm @thm:ftgt-fundamental. Mathlib chứng minh định lý cho mọi mở rộng Galois, đếm được hay không, dưới tên `InfiniteGalois.IntermediateFieldEquivClosedSubgroup`.

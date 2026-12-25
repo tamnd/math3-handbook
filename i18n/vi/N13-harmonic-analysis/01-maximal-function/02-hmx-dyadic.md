@@ -1,7 +1,7 @@
 ---
 title: "Các hình lập phương nhị phân"
 source: content/N13-harmonic-analysis/01-maximal-function/02-hmx-dyadic.md
-source_hash: "998999dc"
+source_hash: "976dc591"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Cho $k$ là một số nguyên. Các hình lập phương thế hệ $k$ là $2^
 Với phần 3, cho $Q \in \mathcal{D}_k$ và $Q' \in \mathcal{D}_l$ với $l \le k$. Theo phần 2, $Q$ nằm trong một hình lập phương $Q'' \in \mathcal{D}_l$. Theo phần 1, $Q'' = Q'$ hoặc $Q'' \cap Q' = \emptyset$. Với phần 4, chỉ có hữu hạn hình lập phương nhị phân chứa một $Q \in \mathcal{F}$ cho trước và có cạnh nhỏ hơn cận đó. Hình lớn nhất trong số đó thuộc $\mathcal{F}$ là tối đại. Hai hình lập phương tối đại rời nhau theo phần 3.
 :::
 
+::: lean prop:hmx-dyadic-cubes
+:::
+
 ## Hàm cực đại
 
 Cho $\mu$ là một [[radon-measure|độ đo Radon]] trên $\mathbb{R}^n$. Một hình lập phương nhị phân có bao đóng compact, nên độ đo của nó hữu hạn. Ta viết $f \in L^1_{\mathrm{loc}}(\mu)$ nếu $f$ là một hàm Borel khả tích đối với $\mu$ trên mỗi tập bị chặn.
@@ -31,6 +34,9 @@ Cho $\mu$ là một [[radon-measure|độ đo Radon]] trên $\mathbb{R}^n$. Mộ
 Cho $f \in L^1_{\mathrm{loc}}(\mu)$. **Hàm cực đại nhị phân** của $f$ đối với độ đo $\mu$ là
 $$ M_d^\mu f(x) = \sup_{Q \ni x} \frac{1}{\mu(Q)} \int_Q |f| \, d\mu , $$ {#eq:hmx-dyadic-maximal}
 ở đó $Q$ chạy qua các hình lập phương nhị phân với $x \in Q$ và $\mu(Q) > 0$. Với độ đo Lebesgue ta viết $M_d f$. Nếu không có hình lập phương nào như vậy, giá trị là $0$.
+:::
+
+::: lean def:hmx-dyadic-maximal
 :::
 
 Với $f = 1_{[0, 1)}$ trên đường thẳng, cho $2^{k-1} \le x < 2^k$ với $k \ge 1$. Khoảng nhị phân nhỏ nhất chứa $x$ và gặp khối là $[0, 2^k)$. Vậy ở đó $M_d f(x) = 2^{-k}$, một số nằm giữa $\frac{1}{2x}$ và $\frac1x$. Với $x < 0$ không có khoảng nhị phân nào chứa $x$ và gặp khối, nên $M_d f(x) = 0$, trong khi $Mf(x) = \frac{1}{2(1 - x)}$.
