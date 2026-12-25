@@ -36,8 +36,9 @@ M = rk4(field, (0, V), T, 400)
 assert abs(V - 0.996148) < 1e-6 and abs(M[200, 0] - 0.844485) < 1e-6
 assert np.max(np.abs(M[::40, 0] - Q)) < 0.002
 
-ALT = ("A curve rises from the origin, flattens near its top at the height 1 and ends at the point (2, 1). Eleven dots "
-       "at equal steps of time lie on it. A dashed straight segment joins the two ends below the curve.")
+ALT = ("A curve rises from the origin, reaches its top a little above the height 1 and ends a little lower at the "
+       "point (2, 1). Eleven dots at equal steps of time lie on it. A dashed straight segment joins the two ends "
+       "below the curve.")
 
 
 @figure("c8-varp-discrete", size=(4.6, 2.6), aspect="auto", alt=ALT)

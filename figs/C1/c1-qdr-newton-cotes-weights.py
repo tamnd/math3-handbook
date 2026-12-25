@@ -22,8 +22,8 @@ SCALE = 0.6
 
 ALT = ("Eleven rows, one for each n from 2 at the top to 12 at the bottom. In each row, n + 1 vertical bars stand at "
        "the equally spaced nodes across [0, 1], with heights equal to the weights. For small n all bars point up. "
-       "From n = 8 on, some bars point down (accent), and the bars for n = 12 are much longer than the others, up "
-       "and down.")
+       "For n = 8 and from n = 10 on, some bars point down (accent), and the bars for n = 12 are much longer than "
+       "the others, up and down.")
 
 
 @figure("c1-qdr-newton-cotes-weights", size=(FULL, 3.4), aspect="auto", alt=ALT)

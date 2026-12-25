@@ -15,7 +15,7 @@ Let $a = 2$, so $G$ has 10 vertices and 20 edges. The four edges between two con
 
 Let $V_1, \dots, V_5$ be the sets, and write the vertices of $V_i$ as $(i, 0)$ and $(i, 1)$. For $x, y \in \{0, 1\}$ let $C_{x,y}$ be the 5-cycle through
 $$ (1, x), \quad (2, y), \quad (3, x), \quad (4, y), \quad (5, x + y) , $$
-where $x + y$ is taken modulo 2. An edge between two consecutive sets determines the second coordinates of its two ends. Each such pair of coordinates, as $(x, y)$ or $(y, x + y)$ or $(x + y, x)$, determines $x$ and $y$. So the four cycles $C_{x,y}$ have no common edge, and $4 \cdot 5 = 20$ shows that they use every edge of $G$. A bipartite graph has no 5-cycle, so we must delete at least one edge of each $C_{x,y}$. At least 4 deletions are necessary.
+where $x + y$ is taken modulo 2. An edge between two consecutive sets determines the second coordinates of its two ends. Each such pair of coordinates, as $(x, y)$, $(y, x)$, $(y, x + y)$ or $(x + y, x)$, determines $x$ and $y$. So the four cycles $C_{x,y}$ have no common edge, and $4 \cdot 5 = 20$ shows that they use every edge of $G$. A bipartite graph has no 5-cycle, so we must delete at least one edge of each $C_{x,y}$. At least 4 deletions are necessary.
 :::
 
 The same argument with $x, y$ modulo $a$ shows that the blow-up with parts of size $a$ needs exactly $a^2 = n^2/25$ deletions.

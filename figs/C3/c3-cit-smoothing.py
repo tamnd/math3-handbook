@@ -22,8 +22,8 @@ for k in range(110):
 assert round(norms[0] / norms[10], 1) == 10.0 and round(norms[10] / norms[110], 1) == 15.8
 
 ALT = ("Two square heat maps of the 31 by 31 grid, blue for positive and orange for negative values. Left: the "
-       "start, a speckle of unrelated values. Right: the error after 10 sweeps, a few large smooth patches of one "
-       "sign.")
+       "start, a speckle of unrelated values. Right: the error after 10 sweeps, a few large smooth patches, some "
+       "positive and some negative.")
 
 
 @figure("c3-cit-smoothing", size=(WIDE, 2.2), panels=2, alt=ALT)

@@ -27,7 +27,7 @@ Let $X$ be a proper geodesic metric space, and let the group $G$ act geometrical
 This theorem is called the **Švarc-Milnor lemma**. The proof cuts a geodesic into steps of length $1$ and puts a point of the orbit beside each cut (@fig:qiso-lemma).
 
 ::: figure fig:qiso-lemma {fig=g17-qiso-lemma width=0.95}
-The proof for $G = \mathbb{Z}^2$ on the plane, with $x_0 = (0, 0)$ and $g = (6, 3)$. The points $p_i$ on the segment have the distance $1$ from each other, except for the last step. Beside each $p_i$ is a point $g_i x_0$ with a distance of at most $D = \frac{\sqrt2}{2}$. The long arrows are the steps $s_i$.
+The proof for $G = \mathbb{Z}^2$ on the plane, with $x_0 = (0, 0)$ and $g = (6, 3)$. Consecutive points $p_i$ on the segment have the distance $1$, except for the last step. Beside each $p_i$ is a point $g_i x_0$ with a distance of at most $D = \frac{\sqrt2}{2}$. The long arrows are the steps $s_i$.
 :::
 
 ::: proof

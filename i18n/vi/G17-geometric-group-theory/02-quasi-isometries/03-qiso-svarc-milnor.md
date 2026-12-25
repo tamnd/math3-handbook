@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Švarc-Milnor"
 source: content/G17-geometric-group-theory/02-quasi-isometries/03-qiso-svarc-milnor.md
-source_hash: "a633faba"
+source_hash: "4e219680"
 translator: agent
 reviewed_by: ""
 ---

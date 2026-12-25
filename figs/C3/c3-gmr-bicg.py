@@ -28,9 +28,9 @@ assert (RQ[1:] / RQ[:-1]).max() < 1.31
 assert all(RQ[k] <= math.sqrt(k + 1) * RQQ[k] * (1 + 1e-8) for k in range(len(RQ)))
 
 ALT = ("A plot on a log scale of the residual against the number of products with A or A^T, from 0 to 120. GMRES "
-       "falls smoothly and reaches 10^{-6} after 46 products. BiCGSTAB falls with small jumps and reaches it "
-       "after 76. BiCG jumps up and down by large factors, rising above 10^2 near the start, and reaches "
-       "10^{-6} after 106. QMR follows the same trend as BiCG but smoothly, and reaches it after 104.")
+       "falls smoothly and reaches 10^{-6} after 46 products. BiCGSTAB first rises to about 10, then falls with "
+       "jumps and reaches it after 76. BiCG jumps up and down by large factors, rising above 10^2 near the start, "
+       "and reaches 10^{-6} after 106. QMR follows the same trend as BiCG but smoothly, and reaches it after 104.")
 
 
 @figure("c3-gmr-bicg", size=(WIDE, 2.3), aspect="auto", alt=ALT)

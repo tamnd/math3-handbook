@@ -1,7 +1,7 @@
 ---
 title: "Hàm điều hòa trên một nhóm"
 source: content/G17-geometric-group-theory/03-growth/05-grow-harmonic.md
-source_hash: "bce2bf12"
+source_hash: "4e8f9e1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Nếu số này ít nhất là $\epsilon$ với mọi $n$, thì $b(n) \geq (1 + 
 
 ## Sự tồn tại
 
-Các hàm của phần 2 gần như điều hòa đối với chuẩn, nhưng chúng phẳng. Ta cần các hàm có độ dốc không nhỏ. Căn bậc hai của $\Delta$ tạo ra sự cân bằng, vì $\|\sqrt\Delta f\|^2 = \langle f, \Delta f \rangle$ là tổng bình phương của các độ dốc.
+Các hàm của phần 2 gần như điều hòa đối với chuẩn, nhưng chúng phẳng. Ta cần các hàm có độ dốc không nhỏ. Căn bậc hai của $\Delta$ tạo ra sự cân bằng, vì $\|\sqrt\Delta f\|^2 = \langle f, \Delta f \rangle$ là tổng bình phương của các độ dốc, sai khác thừa số $\frac{1}{2|S|}$ (@eq:grow-energy).
 
 ::: theorem thm:grow-harmonic-exists (Sự tồn tại của các hàm Lipschitz điều hòa)
 Cho $G$ là một nhóm hữu hạn sinh vô hạn có tăng trưởng dưới hàm mũ, và $S$ là một tập phần tử sinh hữu hạn đối xứng. Khi đó có một hàm Lipschitz điều hòa $F \colon G \to \mathbb{R}$ không phải là hàm hằng.

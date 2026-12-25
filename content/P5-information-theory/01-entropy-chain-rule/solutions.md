@@ -177,7 +177,7 @@ $$ H(X) \le \sum_k p(k) \log \frac1{q(k)} \le 1 + 2 \sum_k p(k) \log k = 1 + 2 \
 $$ \mathbb{E}[(\log X)^s] = \sum_{k \ge 2} \frac{c}{k (\log k)^{2 - s}} . $$
 The terms decrease, so by @prop:ser-condensation the series converges together with $\sum_j c \, j^{-(2 - s)}$. Since $2 - s > 1$, there is a rational number $r$ with $1 < r < 2 - s$. The terms are at most $c \, j^{-r}$, and this series converges by @prop:p-series.
 
-3. If $p$ decreases, then $1 \ge p(1) + \cdots + p(k) \ge k \, p(k)$, so $\log(1/p(k)) \ge \log k$ whenever $p(k) > 0$. Take the mean: $H(X) \ge \mathbb{E}[\log X]$.
+3. If $p$ does not increase, then $1 \ge p(1) + \cdots + p(k) \ge k \, p(k)$, so $\log(1/p(k)) \ge \log k$ whenever $p(k) > 0$. Take the mean: $H(X) \ge \mathbb{E}[\log X]$.
 
 Without the condition this can fail. Let $X = 2^{2^j}$ with the chance $2^{-j}$ for $j = 1, 2, \ldots$ Then $H(X) = \sum j \, 2^{-j} = 2$, but $\mathbb{E}[\log X] = \sum 2^{-j} \cdot 2^j = \infty$.
 :::

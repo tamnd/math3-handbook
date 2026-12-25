@@ -22,9 +22,9 @@ AT80 = [int(np.sum(np.abs(RITZ[KMAX] - lam) < 1e-8)) for lam in LAM[-4:]]
 assert AT80 == [4, 4, 5, 5]
 
 ALT = ("Ritz values above 60 as dots against k from 1 to 80, with the eigenvalues 65.39, 75.44, 86.91 and 100 as "
-       "light horizontal lines. The top dot reaches 100 by about step 12. Later more dots climb up to 100 one "
-       "after another and stay there, and the same happens at 86.91 and 75.44, so that for large k several dots "
-       "sit on each line.")
+       "light horizontal lines. The top dot reaches 100 by about step 8. Later more dots climb up to 100 one after "
+       "another and stay there, and the same happens at 86.91 and 75.44, so that for large k several dots sit on "
+       "each line.")
 
 
 @figure("c3-arn-ghosts", size=(WIDE, 2.5), aspect="auto", alt=ALT)

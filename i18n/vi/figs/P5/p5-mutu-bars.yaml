@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-mutu-bars.py in Vietnamese.
+alt:
+  p5-mutu-bars: "Ba hàng thanh ngang có cùng tổng độ dài 2.366. Hàng thứ nhất là một thanh cho H(X, Y). Hàng thứ hai gồm H(X) với độ dài 1 rồi đến H(Y | X). Hàng thứ ba gồm H(X | Y) với độ dài 0.785 rồi đến H(Y). Các thanh của H(X) và H(Y) được tô màu nhạt, các thanh khác để trắng. Hai đường thẳng đứng nét đứt tại 0.785 và 1 đánh dấu phần mà các thanh của H(X) và H(Y) nằm chồng lên nhau. Bên dưới ba hàng, giữa hai đường này, một thanh ngắn tô đặc cho thấy phần đó là I(X; Y) = 0.215."

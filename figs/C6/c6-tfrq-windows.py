@@ -78,10 +78,10 @@ def joined(parts):
 
 
 ALT = ("Two spectrograms over the time from -75 to 75 milliseconds and the frequency from 0 to 220 hertz. Left, long "
-       "window: two narrow horizontal bands at 100 and 120 hertz, and one wide blur around the time 0. Right, short "
-       "window: two narrow vertical bands at -5 and 5 milliseconds, and one wide horizontal band around 110 hertz "
-       "that fades every 50 milliseconds. A box in the corner of each panel is wide and low on the left, and narrow "
-       "and high on the right; both have the same area.")
+       "window: two narrow horizontal bands at 100 and 120 hertz, and wide faint spots around the time 0 near 0, 100 "
+       "and 200 hertz. Right, short window: two narrow vertical bands at -5 and 5 milliseconds, and one wide "
+       "horizontal band around 110 hertz that fades every 50 milliseconds. A box in the corner of each panel is wide "
+       "and low on the left, and narrow and high on the right; both have the same area.")
 
 
 @figure("c6-tfrq-windows", size=(FULL * 0.95, 2.3), panels=2, share=False, aspect="auto", alt=ALT)

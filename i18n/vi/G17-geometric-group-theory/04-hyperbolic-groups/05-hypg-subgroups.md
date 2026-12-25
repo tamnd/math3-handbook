@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm con của một nhóm hyperbolic"
 source: content/G17-geometric-group-theory/04-hyperbolic-groups/05-hypg-subgroups.md
-source_hash: "bb18bc74"
+source_hash: "6345868d"
 translator: agent
 reviewed_by: ""
 ---
@@ -117,5 +117,5 @@ Giả sử $g \neq 1$ thuộc một nhóm con đẳng cấu với $\mathbb{Z}^2$
 ::: check chk:hypg-subgroups
 1. Chứng tỏ rằng mỗi phần tử $u \neq 1$ của một nhóm tự do là phần tử thẳng đối với một cơ sở và $\delta = 0$. Hãy viết từ rút gọn của nó dưới dạng $xvx^{-1}$ với $x$ dài nhất có thể.
 2. Tìm $E(g)$ với $g = a^2$ trong $F(a, b)$.
-3. Hai ánh xạ $u \mapsto 2^ku + d$ và $u \mapsto 2^lu + e$ giao hoán với nhau. Chứng tỏ rằng $BS(1, 2)$ không có nhóm con nào đẳng cấu với $\mathbb{Z}^2$.
+3. Khi nào hai ánh xạ $u \mapsto 2^ku + d$ và $u \mapsto 2^lu + e$ giao hoán với nhau? Chứng tỏ rằng $BS(1, 2)$ không có nhóm con nào đẳng cấu với $\mathbb{Z}^2$.
 :::

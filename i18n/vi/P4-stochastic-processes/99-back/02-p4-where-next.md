@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/P4-stochastic-processes/99-back/02-p4-where-next.md
-source_hash: "754a64b3"
+source_hash: "1db96d2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Giờ đây bạn có thể dựng một quá trình từ các phân phối hữ
 
 ## P6 Giải tích ngẫu nhiên
 
-Một quỹ đạo Brown không có đạo hàm, nên phép tính vi tích phân của N1 không dùng được trên nó. Cuốn P6 xây dựng tích phân ngẫu nhiên, công thức Itô và các phương trình vi phân ngẫu nhiên, mà nghiệm của chúng là các quá trình khuếch tán. Nó bắt đầu từ các martingale trong thời gian liên tục, tính Markov mạnh và nguyên lý phản xạ của các Chương 10 đến 12. Công thức Dynkin của Mục 12.7 là ví dụ đầu tiên của nó về một toán tử sinh, và quá trình Ornstein-Uhlenbeck của Chương 9 là quá trình khuếch tán đầu tiên của nó. Cột mốc của nó là công thức Feynman-Kac, công thức viết nghiệm của một phương trình parabolic như một trung bình trên các quỹ đạo. Nó cũng cần N7 Giải tích hàm.
+Một quỹ đạo Brown không có đạo hàm, nên phép tính vi tích phân của N1 không dùng được trên nó. Cuốn P6 xây dựng tích phân ngẫu nhiên theo các semimartingale liên tục, chứng minh công thức Itô và giải các phương trình vi phân ngẫu nhiên, mà nghiệm của chúng là các quá trình khuếch tán. Nó bắt đầu từ các martingale trong thời gian liên tục, tính Markov mạnh và nguyên lý phản xạ của các Chương 10 đến 12, và chương đầu tiên của nó bắt đầu từ biến phân bậc hai của Mục 11.8. Công thức Dynkin của Mục 12.7 là ví dụ đầu tiên của nó về một toán tử sinh, và quá trình Ornstein-Uhlenbeck của Chương 9 là quá trình khuếch tán đầu tiên của nó. Nó đi tiếp đến định lý Girsanov, thời gian địa phương, điều khiển ngẫu nhiên và công thức Black-Scholes. Cột mốc của nó là công thức Feynman-Kac, công thức viết nghiệm của một phương trình parabolic như một trung bình trên các quỹ đạo. Nó cũng cần N7 Giải tích hàm.
 
 ## P14 Thời gian trộn
 

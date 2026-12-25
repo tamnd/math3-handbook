@@ -22,8 +22,8 @@ assert 33 < float(EXACT[11] / EXACT[10]) < (1 + math.sqrt(2)) ** 4 < 34
 
 ALT = ("A plot of the condition number of the Hilbert matrix against n from 1 to 13, on a scale of powers of ten. "
        "The exact values (black dots) rise on a nearly straight line, by a factor of about 34 for each step in n, "
-       "and pass 1/u near n = 12. The values computed in double precision (accent circles) sit on the dots up to "
-       "n = 11 and fall below them at n = 12 and 13. A dashed line marks 1/u.")
+       "and pass 1/u near n = 12. The values computed in double precision (accent circles) sit on the dots up to n = "
+       "12 and fall visibly below at n = 13. A dashed line marks 1/u.")
 
 
 @figure("c3-cond-hilbert", size=(WIDE, 2.4), aspect="auto", alt=ALT)

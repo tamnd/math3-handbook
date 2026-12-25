@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsub-davenport.py in Vietnamese.
+alt:
+  t8-dsub-davenport: "Hai hình con với cùng một dàn các chấm, xếp thành cột tại u_1 = -2, -1, 0, 1, 2. Bên trái, một hộp cao từ -1 đến 1 theo u_1 và từ -3.5 đến 3.5 theo u_2, và một hộp nét đứt mảnh, bằng lambda_1 lần hộp đó, có cạnh trên đi qua v_1 = (0, 1). Bên phải, hộp có chiều cao chia cho 3, và hộp nét đứt bằng nu_1 lần nó, rộng gấp ba, lại đi qua v_1. Điểm v_2 = (1, căn 2 - 1) được đánh dấu trong cả hai hình con."

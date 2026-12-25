@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="205.9pt" viewBox="0 0 302.5 205.9">
 <!-- figure c4-ldual-opening from figs/C4/c4-ldual-opening.py, function opening; fig:ldual-opening -->
-<metadata id="m3-figure">{"name": "c4-ldual-opening", "source": "figs/C4/c4-ldual-opening.py", "function": "opening", "labels": ["fig:ldual-opening"], "sha256": "c5aa3707b3c663f1d951aabc5a815a0dd0f4dfd83b80fbef7e6084e07d096f6c", "alt": "Axes u and t. A curve comes down from the upper left, at (0, 17), turns at the left near (-1, 10), and runs down to the right to (11.25, 1.25). The part of the curve left of the t-axis is in the accent colour, with its lowest point at (0, 5). A solid line of slope -1 touches the curve at (1.25, 3.25) and meets the t-axis at 4.5. A dashed line of slope -2 touches the curve at (0, 5)."}</metadata>
+<metadata id="m3-figure">{"name": "c4-ldual-opening", "source": "figs/C4/c4-ldual-opening.py", "function": "opening", "labels": ["fig:ldual-opening"], "sha256": "4c23f691005421a50b4f7ab242a196ce0dfbde7f752c35e1ef8750c42d23e8e3", "alt": "Axes u and t. A curve comes down from the upper left, at (0, 17), turns at the left near (-1, 10), and runs down to the right to its lowest point (8, 1) and on to (11.25, 1.25). The part of the curve left of the t-axis is in the accent colour, with its lowest point at (0, 5). A solid line of slope -1 touches the curve at (1.25, 3.25) and meets the t-axis at 4.5. A dashed line of slope -2 touches the curve at (0, 5)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

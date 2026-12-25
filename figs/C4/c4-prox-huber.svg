@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="151.9pt" viewBox="0 0 302.5 151.9">
 <!-- figure c4-prox-huber from figs/C4/c4-prox-huber.py, function envelopes; no label -->
-<metadata id="m3-figure">{"name": "c4-prox-huber", "source": "figs/C4/c4-prox-huber.py", "function": "envelopes", "labels": [], "sha256": "ff70adc91d1bb620f05bdb670535207d315deed1c27addf2e694288fa1d8f560", "alt": "A plot of |x| for x from -3 to 3, a V with its tip at the origin, and three smooth curves below it, the envelopes for lambda = 1/2, 1 and 2. Each envelope is a parabola near the origin, on [-lambda, lambda], and a line parallel to the V outside, lambda/2 below it; a dot marks the joint at v = lambda. The envelope for lambda = 2 is lowest and flattest at the origin."}</metadata>
+<metadata id="m3-figure">{"name": "c4-prox-huber", "source": "figs/C4/c4-prox-huber.py", "function": "envelopes", "labels": [], "sha256": "61a0c6928d5f52091faafb8aa74aa1e8c8dfb571f1283a11f3bad206f2a08c2f", "alt": "A plot of |v| for v from -3 to 3, a V with its tip at the origin, and three smooth curves below it, the envelopes for lambda = 1/2, 1 and 2. Each envelope is a parabola near the origin, on [-lambda, lambda], and a line parallel to the V outside, lambda/2 below it; a dot marks the joint at v = lambda. The envelope for lambda = 2 is lowest and flattest at the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

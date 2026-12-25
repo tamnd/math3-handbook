@@ -49,9 +49,9 @@ assert all(abs(RUNS[n][k] / RUNS["LSQR"][k] - 1) < 0.06 for n in RUNS for k in r
 assert [next(k for k, v in enumerate(h) if v < 1e-6) for h in RUNS.values()] == [259, 300, 314]
 assert [f"{h[K]:.1e}" for h in RUNS.values()] == ["8.6e-14", "2.7e-12", "1.8e-11"]
 
-ALT = ("A plot on a log scale of the relative error of three methods for a least squares problem with kappa(A) "
-       "= 1000 against the step k from 0 to 400. The three curves fall together and slowly up to step 60, past "
-       "the 50 steps of exact arithmetic. Then LSQR pulls ahead, reaching 10^{-6} at step 259 and about "
+ALT = ("A plot on a log scale of the relative error of three methods for a least squares problem with kappa(A) = "
+       "1000 against the step k from 0 to 400. The three curves fall together and slowly up to about step 170, far "
+       "past the 50 steps of exact arithmetic. Then LSQR pulls ahead, reaching 10^{-6} at step 259 and about "
        "10^{-13} at the end; CGLS and CG with A^T A formed follow, ending near 10^{-12} and 10^{-11}.")
 
 

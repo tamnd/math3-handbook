@@ -64,7 +64,7 @@ $$ S \cdot T = \int_S \eta_T = \int_M \eta_S \wedge \eta_T . $$ {#eq:oint-inters
 :::
 
 ::: proof
-Part 2 follows from part 1 for the inclusion of $S$ and from @prop:oint-dual-form for $\omega = \eta_T$. In part 1 both sides depend only on the homotopy class of $f$: the right side by @thm:drc-homotopy-invariance and Stokes. So let $f \pitchfork T$ and $f^{-1}(T) = \{x_1, \dots, x_r\}$.
+Part 2 follows from part 1 for the inclusion of $S$ and from @prop:oint-dual-form for $\omega = \eta_T$. In part 1 both sides depend only on the homotopy class of $f$: the right side by @thm:drc-homotopy-invariance and Stokes. So let $f \pitchfork T$ and $f^{-1}(T) = \{x_1, \dots, x_m\}$.
 
 *We may take a thin tube.* For $r \in (0, 1]$ let $\tau_r$ be the pullback of $\tau$ under $v \mapsto v/r$. It is a Thom form that is $0$ for $|v| \geq rc'$. The maps $v \mapsto tv$ for $1 \leq t \leq 1/r$ are a homotopy, and the pullbacks of $\tau$ under them are $0$ for $|v| \geq c'$. So $\tau_r - \tau = d\beta$, where $\beta$ is $0$ for $|v| \geq c'$ too. Hence the class of $\eta_T$, and the integral of $f^*\eta_T$, do not depend on $r$.
 
@@ -91,7 +91,7 @@ A bundle with $e(E) \neq 0$ has no section without zeros. If the base comes firs
 ::: example ex:oint-clutching (Bundles over the sphere)
 Let $E_{R_m}$ be the bundle over $S^2$ of @def:vbd-clutching with the clutching function $R_m(\theta)$, the rotation by $m\theta$. Its transition matrices have positive determinants, so the two trivializations orient it. Let $S^2$ have the orientation as the boundary of the ball. The chart $\varphi_S$, the projection from the south pole, then preserves the orientation, and $\varphi_N$ reverses it.
 
-Take the constant section $\mathbf{e}_1$ over the disc $|\varphi_N| \leq 1$, the lower half of the sphere. On the equator the other trivialization shows this section as $R_m(\theta)\mathbf{e}_1$, which is the complex number $e^{im\theta}$. Both charts have the same angle $\theta$ there. Let $v = \varphi_S(p)$, as a complex number. For $m \geq 0$ the function $v^m$, and for $m < 0$ the function $\bar{v}^{|m|}$, continues the section over the disc $|v| \leq 1$. The only zero is the north pole, and it has the degree $m$ on a small circle. If we split it into nondegenerate zeros, @lem:oint-direction gives
+Take the constant section $\mathbf{e}_1$ over the disc $|\varphi_N| \leq 1$, the lower half of the sphere. On the equator the other trivialization shows this section as $R_m(\theta)\mathbf{e}_1$, which is the complex number $e^{im\theta}$. Both charts have the same angle $\theta$ there. Let $v = \varphi_S(p)$, as a complex number. For $m \geq 0$ the function $v^m$, and for $m < 0$ the function $\bar{v}^{|m|}$, continues the section over the disc $|v| \leq 1$. For $m = 0$ there is no zero, and the number is $0$. For $m \neq 0$ the only zero is the north pole, and it has the degree $m$ on a small circle. If we split it into nondegenerate zeros, @lem:oint-direction gives
 $$ e(E_{R_m}) = m . $$ {#eq:oint-clutching}
 *The tangent bundle.* By @eq:vbd-ts2-clutching its coordinate frames are glued by a matrix with determinant $-1$, since $\varphi_N$ reverses the orientation. Reflect the second frame vector of $\varphi_N$. This multiplies the second column by $-1$, and the result is $-R_2(\theta)$, the rotation by $2\theta + \pi$. It has the winding number $2$, so $e(TS^2) = 2$. This is the sum of the indices of the height field.
 :::
