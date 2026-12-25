@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-smod-orbits.py in Vietnamese.
+'(a)~two tosses': '(a)~hai lần tung'
+'(b)~two normal values': '(b)~hai giá trị chuẩn'
+alt:
+  p7-smod-orbits: "(a) Bốn điểm (0,0), (1,0), (0,1) và (1,1) tạo thành một hình vuông. Ba dải nghiêng chứa các điểm không có mặt ngửa, có một mặt ngửa và có hai mặt ngửa. Dải ở giữa chứa hai điểm, mỗi điểm mang nhãn một phần hai. (b) Bốn đường tròn có tâm ở gốc. Một đường tròn được vẽ đậm và mang 24 chấm cách đều nhau."

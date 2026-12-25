@@ -36,7 +36,7 @@ ALT = ("(a) One bell-shaped curve with its top at 1, which is the curve of all f
 @figure("p7-smod-ratio-shapes", size=(0.95 * FULL, 1.95), panels=2, share=False, aspect="auto", alt=ALT)
 def shapes(a, b):
     for p in (a, b):
-        p.axes(-3.5, 5.5, 0, 1.08, xlabel="\\theta", ylabel="", xticks=[-2, 1, 4], yticks=[1], yticklabels=[""],
+        p.axes(-3.5, 5.5, 0, 1.08, xlabel="\\theta", ylabel="", xticks=[-2, 1, 4], origin=(-3.5, 0), yticks=[1],
                zero="", over=0.06)
     a.curve(list(zip(T, N[0])), color="accent", width=1.4)
     a.caption = "normal laws"

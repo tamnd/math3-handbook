@@ -37,18 +37,18 @@ def band(s, half):
 
 @figure("p7-smod-orbits", size=(0.85 * FULL, 2.0), panels=2, share=False, alt=ALT)
 def orbits(a, b):
-    a.view(-0.5, 1.75, -0.5, 1.6)
+    a.view(-0.95, 1.95, -0.6, 1.6)
     for s in (0, 1, 2):
         a.polygon(band(s, 0.17), fill=tint("accent", 0.8 if s == 1 else 0.92), color="accent" if s == 1 else "muted",
                   width=0.8)
     for r in RESULTS:
         a.point(r, color="ink", r=2.0)
-    a.label((0, 0), "(0,0)", pos="below", size="footnotesize", gap=8)
-    a.label((1, 1), "(1,1)", pos="above", size="footnotesize", gap=8)
-    a.label((1, 0), "(1,0)", pos="right", size="footnotesize", gap=11)
-    a.label((0, 1), "(0,1)", pos="left", size="footnotesize", gap=11)
-    a.label((0.93, 0.07), "\\tfrac12", pos="above right", size="footnotesize", gap=5)
-    a.label((0.07, 0.93), "\\tfrac12", pos="above right", size="footnotesize", gap=5)
+    a.label((0, -0.45), "(0,0)", pos="center", size="footnotesize")
+    a.label((1, 1.45), "(1,1)", pos="center", size="footnotesize")
+    a.label((1.6, 0), "(1,0)", pos="center", size="footnotesize")
+    a.label((-0.6, 1), "(0,1)", pos="center", size="footnotesize")
+    a.label((1.24, 0.34), "\\tfrac12", pos="center", size="footnotesize")
+    a.label((0.34, 1.24), "\\tfrac12", pos="center", size="footnotesize")
     a.caption = "two tosses"
     w = 2.35
     b.view(-w, w, -w, w)

@@ -35,7 +35,7 @@ def null_sets(a, b):
         for x in (t - 0.5, t + 0.5):
             a.segment((x, 0), (x, t), color="muted", width=0.35, dash="dashed")
     a.caption = "the supports"
-    b.axes(-0.7, 4.7, 0, 0.3, xlabel="x", ylabel="", xticks=[1, 2, 3, 4], yticks=[HEIGHT], yticklabels=["\\tfrac15"],
+    b.axes(-0.9, 4.7, 0, 0.3, xlabel="x", ylabel="", origin=(-0.9, 0), xticks=[0, 1, 2, 3, 4], yticks=[HEIGHT], yticklabels=["\\tfrac15"],
            zero="", over=0.02)
     b.region([(-0.5, 0), (4.5, 0), (4.5, HEIGHT), (-0.5, HEIGHT)], color="accent")
     b.segment((-0.5, HEIGHT), (4.5, HEIGHT), color="accent", width=1.3)

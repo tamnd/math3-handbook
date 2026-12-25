@@ -37,12 +37,12 @@ ALT = ("Two clouds of points with the sum on the horizontal axis and the share f
 
 @figure("p7-smod-basu", size=(0.9 * FULL, 1.95), panels=2, share=False, aspect="auto", alt=ALT)
 def basu(a, b):
-    a.axes(0, XMAX, 0, 1, xlabel="s", ylabel="", xticks=[2, 4, 6], yticks=[0.5, 1], yticklabels=["\\tfrac12", "1"],
-           zero="", over=0.05)
+    a.axes(0, XMAX, 0, 1, xlabel="s", ylabel="", xticks=[2, 4], yticks=[0.5, 1], yticklabels=["\\tfrac12", "1"],
+           zero="", over=0.09)
     a.scatter(np.stack([SE[SHOWN], VE[SHOWN]], axis=1), color="accent", r=0.9)
     a.caption = "exponential law"
     b.axes(0, 2, 0, 1, xlabel="s", ylabel="", xticks=[1, 2], yticks=[0.5, 1], yticklabels=["\\tfrac12", "1"],
-           zero="", over=0.05)
+           zero="", over=0.09)
     b.scatter(np.stack([SU, VU], axis=1), color="accent", r=0.9)
     for sign in (1, -1):
         b.curve([(float(s), float(0.5 + sign * (2 - s) / (2 * s))) for s in S], color="ink", width=0.7)

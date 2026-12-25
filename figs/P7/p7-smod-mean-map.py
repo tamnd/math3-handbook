@@ -48,7 +48,8 @@ def mean_map(a, b):
     a.caption = "log-normalizer"
     b.axes(-3, 1.6, 0, 5, xlabel="\\eta", ylabel="", xticks=[-2, -1, ROOT], xticklabels=["-2", "-1", "0.8027"],
            yticks=[1, 2.5, 4], yticklabels=["1", "2.5", "4"], zero="", over=0.15)
-    b.segment((-3, 1), (1.6, 1), color="muted", width=0.5)
+    b.segment((-3, 1), (-0.45, 1), color="muted", width=0.5)
+    b.segment((0, 1), (1.6, 1), color="muted", width=0.5)
     b.curve([(e, m) for e, m in zip(map(float, E), M)], color="accent", width=1.3)
     b.segment((0, 2.5), (ROOT, 2.5), color="ink", width=0.8, dash="dashed")
     b.segment((ROOT, 2.5), (ROOT, 0), color="ink", width=0.8, dash="dashed")
