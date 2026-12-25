@@ -24,7 +24,7 @@ $$ c = 2024^3 \bmod 1032247 = 461920 , $$ {#eq:rsac-running-ciphertext}
 and $461920^{171703} \bmod 1032247 = 2024$. Modulo $\varphi(N) = 1030216$ the inverse of 3 is $686811$, and it decrypts the same way.
 :::
 
-The scheme of the example has no random choice. @sec:rsac-textbook shows that this is a fatal fault, and the name textbook RSA marks this form. First we need a definition that can see the fault.
+The scheme of the example has no random choice. @sec:rsac-textbook shows that this is a fatal fault, and the name textbook RSA marks this form. This book does not treat the padding of RSA yet. First we need a definition that can see the fault.
 
 ## The two games
 
