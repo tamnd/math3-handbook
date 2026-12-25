@@ -4905,8 +4905,15 @@ Terms that the plan homes, by chapter:
 | 7 | Bombieri-Vaaler theorem; index of a polynomial; auxiliary polynomial | định lý Bombieri-Vaaler; chỉ số của một đa thức; đa thức phụ trợ |
 | 7 | Thue's theorem on approximation; gap principle; Dyson's theorem; effective bound | định lý Thue về xấp xỉ; nguyên lý khoảng trống; định lý Dyson; cận hữu hiệu |
 | 8 | Roth's theorem on approximation; Roth's lemma; generalized Wronskian; Ridout's theorem | định lý Roth về xấp xỉ; bổ đề Roth; định thức Wronski suy rộng; định lý Ridout |
-| 9 | Schmidt's subspace theorem; parametric subspace theorem; $p$-adic subspace theorem | định lý không gian con Schmidt; định lý không gian con có tham số; định lý không gian con $p$-adic |
-| 9 | norm form equation; theorem of Adamczewski and Bugeaud | phương trình dạng norm; định lý Adamczewski và Bugeaud |
+| 9 | Schmidt's subspace theorem; parametric subspace theorem; $p$-adic subspace theorem | định lý không gian con Schmidt; định lý không gian con dạng tham số; định lý không gian con $p$-adic |
+| 9 | norm form equation; theorem of Adamczewski and Bugeaud | phương trình dạng norm; định lý Adamczewski-Bugeaud |
+| 9 | primitive normal; dual forms; duality; height of a subspace | pháp vectơ nguyên thủy; các dạng đối ngẫu; tính đối ngẫu; độ cao của một không gian con |
+| 9 | multihomogeneous of degree $r$; block; index along hyperplanes; Roth's lemma for hyperplanes | thuần nhất theo từng khối với bậc $r$; khối; chỉ số dọc theo các siêu phẳng; bổ đề Roth cho siêu phẳng |
+| 9 | penultimate minimum; dichotomy; Davenport's lemma; broken line | cực tiểu áp chót; hai khả năng; bổ đề Davenport; đường gấp khúc |
+| 9 | $p$-th compound of a body; Mahler's theorem on compound bodies; exterior product | vật lồi ghép thứ $p$; định lý Mahler về các vật lồi ghép; tích ngoài |
+| 9 | restriction (of a form); proportional forms; binary quadratic form | dạng thu hẹp; các dạng tỉ lệ với nhau; dạng toàn phương hai biến |
+| 9 | digits, repeated blocks; word; eventually periodic; gap (between digits) | chữ số, các khối lặp lại; từ; tuần hoàn từ một chỗ nào đó trở đi; khoảng cách |
+| 9 | linear recurrence; finitely generated ring; unit equation | dãy truy hồi tuyến tính; vành hữu hạn sinh; phương trình phần tử khả nghịch |
 | 10 | Thue equation; Thue-Mahler equation; hypergeometric method; nondegenerate solution | phương trình Thue; phương trình Thue-Mahler; phương pháp siêu bội; nghiệm không suy biến |
 | 10 | Mason-Stothers theorem; abc conjecture; Siegel's theorem on integral points | định lý Mason-Stothers; giả thuyết abc; định lý Siegel về điểm nguyên |
 | 11 | Gallagher's zero-one law; Duffin-Schaeffer theorem, conjecture; Koukoulopoulos-Maynard theorem | luật 0-1 Gallagher; định lý, giả thuyết Duffin-Schaeffer; định lý Koukoulopoulos-Maynard |

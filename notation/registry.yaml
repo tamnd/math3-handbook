@@ -5470,6 +5470,8 @@ symbols:
         meaning: the relations with n alternating blocks of quantifiers, the first universal, in front of a decidable relation
       - scope: G7/10-grassmannians
         meaning: 'the plane of the lines through a point a, as \Pi_a, or of the lines in a plane h, as \Pi_h'
+      - scope: T8/09-subspace-theorem
+        meaning: 'the parametric convex body of the x with |L_i(x)| \leq Q^{c_i} for all i, as \Pi_c(Q)'
   - latex: '\hat{0}'
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
@@ -5789,6 +5791,8 @@ symbols:
       - scope: P5/01-entropy-chain-rule
         meaning: 'the entropy of a random variable or of a law, in bits, as H(X) or H(p); H(X, Y) is the joint entropy, and H(Y \mid X) is the conditional entropy'
         concept: shannon-entropy
+      - scope: T8/09-subspace-theorem
+        meaning: 'the height of a rational subspace S, the covolume of the lattice S \cap \mathbb{Z}^n, as H(S)'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -10161,6 +10165,8 @@ symbols:
         meaning: the closed unit ball of the completion of a number field K at a prime p, the integral closure of Z_p in it
       - scope: G13
         meaning: 'the structure sheaf of a ringed space X, as \mathcal{O}_X'
+      - scope: T8/09-subspace-theorem
+        meaning: 'the ring of the x in a number field K with |x|_v \leq 1 for all places v outside a finite set S, as \mathcal{O}_S'
   - latex: '[., ., .]'
     meaning: the binary quadratic form a x^2 + b x y + c y^2
     concept: binary-quadratic-form

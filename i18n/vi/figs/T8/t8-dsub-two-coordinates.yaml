@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsub-two-coordinates.py in Vietnamese.
+alt:
+  t8-dsub-two-coordinates: "Hai hình con, mỗi hình con là một lưới vuông các điểm nguyên từ -7 đến 7. Bên trái, với các trục x_1 và x_3, đường thẳng 6x_1 + 15x_3 = 0 đi qua các điểm nguyên (-5, 2), (0, 0) và (5, -2), cách nhau năm bước. Bên phải, với các trục x_2 và x_3, đường thẳng 10x_2 + 15x_3 = 0 đi qua (-6, 4), (-3, 2), (0, 0), (3, -2) và (6, -4), cách nhau ba bước."
