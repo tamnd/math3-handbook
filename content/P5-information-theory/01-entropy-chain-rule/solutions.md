@@ -246,7 +246,7 @@ For $p = 0.3$ the program finds 0.210 bits for each flip with $N = 2$, 0.492 wit
 ::: solution exr:entr-text
 1. The text has 1149 letters, and 23 of the 26 letters occur. The entropy is $H(p) = 4.038$ bits, below $\log 26 = 4.700$. The first 25, 100 and 400 letters give 3.483, 3.936 and 3.980.
 
-2. The functions `Letters` and `Sampled` do the work, and the test `TestText` prints the table. With 4000 repetitions, the mean errors are
+2. The functions `Letters` and `Sampled` do the work, and the test `TestText` prints the results of 4000 repetitions. For $n = 100$ its mean error is $-0.164$. The table has the exact mean errors, and the standard deviations of the test:
 
 | $n$ | 25 | 100 | 400 | 1600 |
 | --- | --- | --- | --- | --- |
