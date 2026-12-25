@@ -342,7 +342,7 @@ level: graduate
 prereqs: [F5, D4, D12]
 pages: 450
 msc: [68Q, 03D]
-status: planned
+status: writing
 ```
 
 **Why read it.** Complexity theory asks what can be computed with bounded time, space, randomness or interaction, and why some problems resist every algorithm. This volume takes you from Turing machines to the PCP theorem, the result that shows why approximation is often as hard as exact solution.

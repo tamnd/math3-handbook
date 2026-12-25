@@ -138,7 +138,7 @@ level: graduate
 prereqs: [P1, N3]
 pages: 400
 msc: [94A, 62B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Entropy measures how much a message can be compressed, and capacity measures how fast it can be sent through noise. Shannon proved in 1948 that both limits can be reached, and the proof (random codes, typical sets, Fano's inequality) is a method that statistics, combinatorics and learning theory now use. This volume is also the home of entropy for the rest of the library.
