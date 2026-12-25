@@ -53,13 +53,15 @@ def simplex(c):
         for angle in [*turn, None]:
             p = None if angle is None else crossing(angle, level)
             x, y = (0, 0) if p is None else p @ CORNERS
-            if p is not None and (y < 0 or abs(x) > 0.05):   # a gap for the number of the level
+            if p is not None and (level == 0.5 or y < 0 or abs(x) > 0.05):   # a gap for the number
                 run.append((x, y))
             elif run:
+                if level == 0.5 and run[-1][1] > 0:   # the arc is too short for a gap: its number is outside
+                    c.label((-run[-1][0], run[-1][1]), "0.5", pos="right", size="footnotesize", gap=3)
                 c.curve(run, width=1.4 if level == 1 else 0.8)
                 run = []
-        x, y = crossing(np.pi / 2, level) @ CORNERS
-        c.label((x, y), f"{level:g}", pos="center", size="footnotesize")
+        if level > 0.5:
+            c.label(tuple(crossing(np.pi / 2, level) @ CORNERS), f"{level:g}", pos="center", size="footnotesize")
     c.point((0, 0))
     for i, (letter, pos) in enumerate((("a", "above"), ("b", "below left"), ("c", "below right"))):
         c.label(tuple(CORNERS[i]), letter, pos=pos)
