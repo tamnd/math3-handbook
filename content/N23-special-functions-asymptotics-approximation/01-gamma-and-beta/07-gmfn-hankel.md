@@ -15,7 +15,7 @@ Let $r > 0$ and $0 < \delta < \frac\pi2$. The contour $H_{r,\delta}$ has three p
 A Hankel contour $H_{r,\delta}$ with $r = 1$ and $\delta = 0.35$ (solid), and the parabola $t = \mu (iu + 1)^2$ with $\mu = 1.6$ (dashed). Both come from infinity below the cut $(-\infty, 0]$ (thick) and return to infinity above it.
 :::
 
-::: theorem thm:gmfn-hankel (Hankel's integral) {lean="none: Mathlib has no contour integral for the reciprocal of the gamma function"}
+::: theorem thm:gmfn-hankel (Hankel's integral) {lean="none: Mathlib does not have this integral"}
 Let $z \in \mathbb{C}$.
 
 1. For all $r > 0$ and $0 \le \delta < \frac\pi2$,
@@ -58,7 +58,7 @@ The modulus of the exponential factor is $e^{\mu (1 - u^2)}$. So the integrand d
 
 The Hankel contour is also useful when it is opened to a vertical line. This needs $\operatorname{Re} a > 1$, since the exponential function does not decay on a vertical line.
 
-::: proposition prop:gmfn-cauchy-beta (Cauchy's beta integral) {lean="none: Mathlib has the beta integral over the unit interval only"}
+::: proposition prop:gmfn-cauchy-beta (Cauchy's beta integral) {lean="none: Mathlib does not have this integral"}
 Let $a, b \in \mathbb{C}$ with $\operatorname{Re}(a + b) > 1$. Then, with principal powers,
 $$ \int_{-\infty}^{\infty} (1 + it)^{-a} (1 - it)^{-b} \, dt = \pi \, 2^{2-a-b} \, \frac{\Gamma(a + b - 1)}{\Gamma(a) \, \Gamma(b)} , $$ {#eq:gmfn-cauchy-beta}
 and the integral converges absolutely. If $a$ or $b$ is in $\{0, -1, -2, \dots\}$, the right side is 0.

@@ -4,7 +4,7 @@ title: Two uniqueness theorems
 
 ## Functions with a convex logarithm
 
-::: definition def:gmfn-log-convex (Log-convex function) {lean="none: Mathlib has no name for this property and states it as ConvexOn for the composition of Real.log with the function"}
+::: definition def:gmfn-log-convex (Log-convex function) {lean="none: Mathlib has no name for this property"}
 Let $I$ be an interval. A function $f \colon I \to (0, \infty)$ is a **log-convex function** if $\ln f$ is convex on $I$. This means that
 $$ f\big( \lambda x + (1 - \lambda) y \big) \le f(x)^\lambda f(y)^{1 - \lambda} \qquad \text{for all } x, y \in I \text{ and } 0 \le \lambda \le 1 . $$ {#eq:gmfn-log-convex}
 :::
@@ -13,7 +13,7 @@ The right side is a weighted geometric mean. It is at most the arithmetic mean $
 
 If $f$ is twice differentiable on an open interval, then $(\ln f)'' = (f'' f - f'^2) / f^2$. So $f$ is log-convex exactly when $f'' f \ge f'^2$, by @prop:convex-second-derivative.
 
-::: proposition prop:gmfn-gamma-log-convex (The gamma function is log-convex) {lean="none: Mathlib has this as Real.convexOn_log_Gamma, and the tie comes with the Lean module of the chapter"}
+::: proposition prop:gmfn-gamma-log-convex (The gamma function is log-convex) {lean="none: the tie to Real.convexOn_log_Gamma comes with the Lean module"}
 The function $\Gamma$ is log-convex on $(0, \infty)$.
 :::
 
@@ -29,7 +29,7 @@ For $n \ge 1$ and $x > 0$ let
 $$ L_n(x) = \frac{n^x \, n!}{x (x + 1) \cdots (x + n)} . $$ {#eq:gmfn-gauss-quotient}
 This is the quotient in the limit formula of Gauss (@eq:gz-gauss). The next proof finds it again, from convexity only.
 
-::: theorem thm:gmfn-bohr-mollerup (Bohr and Mollerup) {lean="none: Mathlib has this as Real.eq_Gamma_of_log_convex, and the tie comes with the Lean module of the chapter"}
+::: theorem thm:gmfn-bohr-mollerup (Bohr and Mollerup) {lean="none: the tie to Real.eq_Gamma_of_log_convex comes with the Lean module"}
 Let $f \colon (0, \infty) \to (0, \infty)$ be a log-convex function with $f(1) = 1$ and $f(x + 1) = x f(x)$ for all $x > 0$. Then $f = \Gamma$ on $(0, \infty)$.
 :::
 
@@ -57,13 +57,13 @@ $$ L_n(x) \le f(x) \le L_n(x) \Big( 1 + \frac1n \Big)^x . $$ {#eq:gmfn-gauss-bou
 
 The proof gives more than the theorem. We may take $f = \Gamma$ in @eq:gmfn-gauss-bounds.
 
-::: corollary cor:gmfn-gauss-bounds (Bounds for the gamma function) {lean="none: Mathlib has bounds of this kind inside the proof of Real.eq_Gamma_of_log_convex, and no statement with these two sides"}
+::: corollary cor:gmfn-gauss-bounds (Bounds for the gamma function) {lean="none: Mathlib has no statement with these two sides"}
 For $0 < x \le 1$ and each integer $n \ge 1$,
 $$ L_n(x) \le \Gamma(x) \le L_n(x) \Big( 1 + \frac1n \Big)^x . $$
 :::
 
 ::: example ex:gmfn-gamma-half (Bounds for the value at one half)
-Let $x = \frac12$. For $n = 1$, $L_1(\frac12) = \frac{1}{\frac12 \cdot \frac32} = \frac43$, and the upper bound is $\frac43 \sqrt2 = 1.8856$. For $n = 10$ the bounds are $1.70928$ and $1.79270$, and for $n = 100$ they are $1.76584$ and $1.77465$. The exact value is $\Gamma(\frac12) = \sqrt\pi = 1.7724539$. The two bounds differ by the factor $(1 + \frac1n)^{1/2} \approx 1 + \frac{1}{2n}$. So 100 factors give about two correct decimals. The bounds are good for proofs and slow for numbers. @sec:gmfn-computing has better methods.
+Let $x = \frac12$. For $n = 1$, $L_1(\frac12) = \frac{1}{\frac12 \cdot \frac32} = \frac43$, and the upper bound is $\frac43 \sqrt2 = 1.8856$. For $n = 10$ the bounds are $1.70928$ and $1.79270$, and for $n = 100$ they are $1.76584$ and $1.77465$. The exact value is $\Gamma(\frac12) = \sqrt\pi = 1.7724539$. The two bounds differ by the factor $(1 + \frac1n)^{1/2} \approx 1 + \frac{1}{2n}$. So 100 factors give about two correct decimals. @sec:gmfn-computing has faster methods.
 :::
 
 ::: pitfall pit:gmfn-convex-not-enough (Convexity of the function itself is not enough)
@@ -76,7 +76,7 @@ For $\varepsilon = 0.005$ this is positive for all $x > 0$, as @exr:gmfn-digamma
 
 In the complex plane there is no convexity. A bound takes its place.
 
-::: theorem thm:gmfn-wielandt (Wielandt) {lean="none: Mathlib has no theorem that characterizes the complex gamma function by a bound in a strip"}
+::: theorem thm:gmfn-wielandt (Wielandt) {lean="none: Mathlib does not have this theorem"}
 Let $F$ be holomorphic on the half-plane $\operatorname{Re} z > 0$ with $F(z + 1) = z F(z)$ there, and let $F$ be bounded on the strip $1 \le \operatorname{Re} z < 2$. Then $F(z) = F(1) \Gamma(z)$ for $\operatorname{Re} z > 0$.
 :::
 

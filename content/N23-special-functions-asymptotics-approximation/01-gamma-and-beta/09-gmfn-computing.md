@@ -93,10 +93,10 @@ On the parabola $t = \mu (1 + iu)^2$ we have $\sqrt t = \sqrt\mu \, (1 + iu)$, a
 :::
 
 ::: pitfall pit:gmfn-log-branch (Log Γ is not the logarithm of Γ)
-A program for $\ln \Gamma$ on the complex plane must return $\operatorname{Log} \Gamma(z)$ and not $\operatorname{Log}(\Gamma(z))$. For $z = 1 + 5i$ the first is $-6.13032 + 3.81590 \, i$, and the second is $-6.13032 - 2.46729 \, i$ (@eq:gmfn-two-logs). The real parts agree, and $\exp$ gives the same number for both. So a test that only looks at $\Gamma(z)$ finds no fault. But a sum as $\operatorname{Log} \Gamma(z) + \operatorname{Log} \Gamma(w) - \operatorname{Log} \Gamma(z + w)$ is then wrong by a multiple of $2\pi i$, and a power of $\Gamma(z)$ jumps along a curve on which $\Gamma(z)$ is negative. Test a program with @eq:gmfn-log-gamma-shift at a point with a large imaginary part.
+A program for $\ln \Gamma$ on the complex plane must return $\operatorname{Log} \Gamma(z)$ and not $\operatorname{Log}(\Gamma(z))$. For $z = 1 + 5i$ the two numbers differ by $2\pi i$ (@eq:gmfn-two-logs). The real parts agree, and $\exp$ gives the same number for both. So a test that only looks at $\Gamma(z)$ finds no fault. But a sum like $\operatorname{Log} \Gamma(z) + \operatorname{Log} \Gamma(w) - \operatorname{Log} \Gamma(z + w)$ is then wrong by a multiple of $2\pi i$, and a power of $\Gamma(z)$ jumps along a curve on which $\Gamma(z)$ is negative. Test a program with @eq:gmfn-log-gamma-shift at a point with a large imaginary part.
 :::
 
-The tests of the package compare $\operatorname{Log} \Gamma$ at five points with values of 20 digits. They compare Gauss's formula for $\psi(\frac pq)$ with `Digamma` for all $q \le 11$, and $\psi(\frac27)$ with the series @eq:gmfn-digamma-series. For the contour they use $1/\Gamma(\frac12)$ and $1/\Gamma(2 + 3i)$. The first point is not enough, because the integrand has the power $(1 + iu)^0$ there.
+The tests of the package check the contour rule at $z = \frac12$ and at $z = 2 + 3i$. The first point is not enough, because the integrand has the power $(1 + iu)^0$ there.
 
 ::: check chk:gmfn-computing
 1. How many factors does method A need for a relative error of $10^{-6}$ at $z = \frac12$?

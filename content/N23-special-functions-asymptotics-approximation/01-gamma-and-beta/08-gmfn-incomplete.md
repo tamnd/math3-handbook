@@ -6,7 +6,7 @@ title: Incomplete gamma functions and the error function
 
 Many integrals of probability and physics are integrals of $e^{-t} t^{a-1}$ over a part of the half-line.
 
-::: definition def:gmfn-incomplete (Incomplete gamma functions) {lean="none: Mathlib has Complex.partialGamma for the lower function and no name for the upper one"}
+::: definition def:gmfn-incomplete (Incomplete gamma functions) {lean="none: Mathlib has no name for the upper function"}
 Let $x > 0$. The lower and the upper **incomplete gamma function** are
 $$ \gamma(a, x) = \int_0^x e^{-t} t^{a-1} \, dt \quad (\operatorname{Re} a > 0) , \qquad \Gamma(a, x) = \int_x^\infty e^{-t} t^{a-1} \, dt \quad (a \in \mathbb{C}) . $$ {#eq:gmfn-incomplete}
 :::
@@ -20,7 +20,7 @@ For $a \in \mathbb{C}$ and an integer $n \ge 0$ the **Pochhammer symbol** is
 $$ (a)_n = a (a + 1) \cdots (a + n - 1) , \qquad (a)_0 = 1 . $$ {#eq:gmfn-pochhammer}
 So $(1)_n = n!$, and $(a)_n = \Gamma(a + n)/\Gamma(a)$ if $a$ is not in $\{0, -1, -2, \dots\}$. This is the rising product. Other volumes of the handbook write it in another way, and some books use the same symbol for the product $a (a - 1) \cdots (a - n + 1)$.
 
-::: proposition prop:gmfn-incomplete-series (Series for the lower function) {lean="none: Mathlib has the recurrence as Complex.partialGamma_add_one and no series"}
+::: proposition prop:gmfn-incomplete-series (Series for the lower function) {lean="none: Mathlib does not have this series"}
 For $\operatorname{Re} a > 0$ and $x > 0$,
 $$ \gamma(a, x) = x^a e^{-x} \sum_{n=0}^{\infty} \frac{x^n}{(a)_{n+1}} . $$ {#eq:gmfn-incomplete-series}
 :::
@@ -40,7 +40,7 @@ For $n = 3$ and $x = 2$, @eq:gmfn-incomplete-integer gives $\Gamma(3, 2) = 2 e^{
 
 ## The error function
 
-::: definition def:gmfn-erf (Error function) {lean="none: Mathlib has the Gaussian integrals and no name for this function"}
+::: definition def:gmfn-erf (Error function) {lean="none: Mathlib has no name for this function"}
 For $x \in \mathbb{R}$ the **error function** and the complementary error function are
 $$ \operatorname{erf}(x) = \frac{2}{\sqrt\pi} \int_0^x e^{-t^2} \, dt , \qquad \operatorname{erfc}(x) = 1 - \operatorname{erf}(x) = \frac{2}{\sqrt\pi} \int_x^\infty e^{-t^2} \, dt . $$ {#eq:gmfn-erf}
 :::
@@ -53,7 +53,7 @@ All terms have the same sign, so nothing cancels. The power series of the integr
 
 For large $x$ the number $\operatorname{erfc}(x)$ is so small that $1 - \operatorname{erf}(x)$ loses its digits. Two simple functions enclose it.
 
-::: proposition prop:gmfn-erfc-bounds (Bounds for the complementary error function) {lean="none: Mathlib has no error function; the proof needs only derivatives and limits"}
+::: proposition prop:gmfn-erfc-bounds (Bounds for the complementary error function) {lean="none: Mathlib has no error function"}
 For all $x > 0$,
 $$ \frac{x \, e^{-x^2}}{\sqrt\pi \, (x^2 + \frac12)} < \operatorname{erfc}(x) < \frac{e^{-x^2}}{x \sqrt\pi} . $$ {#eq:gmfn-erfc-bounds}
 :::

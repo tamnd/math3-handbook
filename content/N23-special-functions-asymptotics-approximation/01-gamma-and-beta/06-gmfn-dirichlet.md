@@ -12,7 +12,7 @@ $$ S_d = \{ x \in \mathbb{R}^d : x_1 > 0, \dots, x_d > 0 , \; x_1 + \dots + x_d 
 The simplex $S_3$ with the vertices $0$, $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$, and the cut at the height $x_3 = y$ with $y = 0.4$ (filled). The cut is the set $(1 - y) S_2$. Its sides on the coordinate planes have the length $1 - y = 0.6$.
 :::
 
-::: theorem thm:gmfn-dirichlet (Dirichlet's integral) {lean="none: Mathlib has the beta integral as Complex.Gamma_mul_Gamma_eq_betaIntegral and no integral over a simplex"}
+::: theorem thm:gmfn-dirichlet (Dirichlet's integral) {lean="none: Mathlib has no integral of this kind over a simplex"}
 Let $d \ge 1$, and let $a_0, a_1, \dots, a_d$ be complex numbers with $\operatorname{Re} a_i > 0$. Then
 $$ \int_{S_d} x_1^{a_1 - 1} \cdots x_d^{a_d - 1} \, (1 - x_1 - \dots - x_d)^{a_0 - 1} \, dx = \frac{\Gamma(a_0) \, \Gamma(a_1) \cdots \Gamma(a_d)}{\Gamma(a_0 + a_1 + \dots + a_d)} , $$ {#eq:gmfn-dirichlet}
 and the integral converges absolutely.
@@ -46,7 +46,7 @@ $$ B_p^d = \{ x \in \mathbb{R}^d : |x_1|^p + \dots + |x_d|^p \le 1 \} . $$ {#eq:
 The curves $|x|^p + |y|^p = 1$ for $p = \frac12$, $1$, $2$ and $4$, from the inside to the outside. The areas inside are $\frac23$, $2$, $\pi$ and $3.7081$. As $p \to \infty$ the sets fill the square $|x| \le 1$, $|y| \le 1$ with the area $4$.
 :::
 
-::: corollary cor:gmfn-p-balls (Volumes) {lean="none: Mathlib has these volumes as MeasureTheory.volume_sum_rpow_le for exponents p of at least 1, and the case p < 1 is new"}
+::: corollary cor:gmfn-p-balls (Volumes) {lean="none: Mathlib has only the case p at least 1, as MeasureTheory.volume_sum_rpow_le"}
 For $p > 0$ and each integer $d \ge 1$, the volume of $B_p^d$ is
 $$ \frac{\big( 2 \, \Gamma(1 + \frac1p) \big)^d}{\Gamma(1 + \frac dp)} . $$ {#eq:gmfn-p-volume}
 :::

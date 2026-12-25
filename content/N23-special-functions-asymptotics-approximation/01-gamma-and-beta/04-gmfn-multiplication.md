@@ -6,7 +6,7 @@ title: Gauss's multiplication formula
 
 Legendre's duplication formula (@thm:gz-duplication) writes the product $\Gamma(z) \Gamma(z + \frac12)$ with $\Gamma(2z)$. Gauss found the formula for $m$ factors at equal distances. The theorem of Bohr and Mollerup gives a short proof: we write down a function that satisfies its hypotheses, and then this function must be $\Gamma$.
 
-::: theorem thm:gmfn-multiplication (Gauss's multiplication formula) {lean="none: Mathlib has the case of two factors as Complex.Gamma_mul_Gamma_add_half, and not the general formula"}
+::: theorem thm:gmfn-multiplication (Gauss's multiplication formula) {lean="none: Mathlib has only the case m = 2, as Complex.Gamma_mul_Gamma_add_half"}
 Let $m \ge 1$ be an integer, and let $z \in \mathbb{C}$ be such that $mz$ is not in $\{0, -1, -2, \dots\}$. Then
 $$ \prod_{k=0}^{m-1} \Gamma \Big( z + \frac km \Big) = (2\pi)^{\frac{m-1}{2}} \, m^{\frac12 - mz} \, \Gamma(mz) . $$ {#eq:gmfn-multiplication}
 :::
@@ -15,7 +15,7 @@ This is the **Gauss multiplication formula**. The number $z + \frac km$ is an in
 
 The proof needs one constant, and we compute it first.
 
-::: lemma lem:gmfn-sine-product (A product of sines) {lean="none: Mathlib has the factorization of the polynomial X ^ n - 1 over the roots of unity, and not this product of sines"}
+::: lemma lem:gmfn-sine-product (A product of sines) {lean="none: Mathlib does not have this product"}
 For each integer $m \ge 1$, $\displaystyle \prod_{k=1}^{m-1} \sin \frac{\pi k}{m} = \frac{m}{2^{m-1}}$.
 :::
 
@@ -50,7 +50,7 @@ Let $m = 3$ and $z = 0.7$. The left side is $\Gamma(0.7) \, \Gamma(1.0333\ldots)
 
 The product $\prod_{n \ge 1} \frac{4n^2}{4n^2 - 1} = \frac\pi2$ of Wallis has factors that are rational functions of $n$. The next theorem computes all products of this kind that converge absolutely. The function $1/\Gamma$ is entire, and its zeros are the points $0, -1, -2, \dots$. At these points we read $1/\Gamma$ as 0.
 
-::: theorem thm:gmfn-rational-product (Products of rational functions) {lean="none: Mathlib has the limit formula of Gauss as Complex.GammaSeq_tendsto_Gamma, and no statement on products of rational functions"}
+::: theorem thm:gmfn-rational-product (Products of rational functions) {lean="none: Mathlib has no statement on products of this kind"}
 Let $a_1, \dots, a_r$ and $b_1, \dots, b_r$ be complex numbers with $\sum_i a_i = \sum_i b_i$, and let no $b_i$ be in $\{0, -1, -2, \dots\}$. Then
 $$ \prod_{n=0}^{\infty} \, \prod_{i=1}^{r} \frac{n + a_i}{n + b_i} = \prod_{i=1}^{r} \frac{\Gamma(b_i)}{\Gamma(a_i)} , $$ {#eq:gmfn-rational-product}
 and the infinite product over $n$ converges absolutely.

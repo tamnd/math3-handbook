@@ -6,7 +6,7 @@ title: The digamma function at rational points
 
 At $z = \frac12$ the series of the digamma function has the value $-\gamma - 2 \ln 2$ (@ex:gmfn-digamma-values). Gauss showed that $\psi$ has a finite formula at every rational number. By $\psi(z + 1) = \psi(z) + \frac1z$ it is enough to know $\psi(\frac pq)$ for $0 < p < q$.
 
-::: theorem thm:gmfn-gauss-digamma (Gauss) {lean="none: Mathlib has the values at 1, at one half and at the integers, and not this theorem"}
+::: theorem thm:gmfn-gauss-digamma (Gauss) {lean="none: Mathlib does not have this theorem"}
 Let $p$ and $q$ be integers with $0 < p < q$. Then
 $$ \psi \Big( \frac pq \Big) = -\gamma - \ln q - \frac\pi2 \cot \frac{\pi p}{q} + \frac12 \sum_{k=1}^{q-1} \cos \frac{2\pi k p}{q} \, \ln \Big( 2 - 2 \cos \frac{2\pi k}{q} \Big) . $$ {#eq:gmfn-gauss-digamma}
 :::
@@ -50,7 +50,7 @@ For $q = 7$ and $p = 2$ the sum has six terms, and a program gives $\psi(\frac27
 
 A convergent series $\sum \frac{P(n)}{Q(n)}$ with polynomials $P$ and $Q$ is a sum of partial fractions. If the zeros of $Q$ are simple, then the digamma function gives its value.
 
-::: corollary cor:gmfn-rational-series (Sums of rational functions) {lean="none: Mathlib has no summation of rational functions by the digamma function"}
+::: corollary cor:gmfn-rational-series (Sums of rational functions) {lean="none: Mathlib does not have this formula"}
 Let $b_1, \dots, b_r$ be complex numbers that are different from each other and not in $\{0, -1, -2, \dots\}$. Let $c_1, \dots, c_r$ be complex numbers with $\sum_i c_i = 0$. Then
 $$ \sum_{n=0}^{\infty} \sum_{i=1}^{r} \frac{c_i}{n + b_i} = -\sum_{i=1}^{r} c_i \, \psi(b_i) , $$ {#eq:gmfn-rational-series}
 and the series over $n$ converges absolutely.

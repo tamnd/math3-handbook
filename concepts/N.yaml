@@ -14541,3 +14541,99 @@
   home: N20/12-simons-cone-bernstein/07-scon-bernstein
   prerequisites: [entire-minimal-graph]
   mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 1
+- id: log-convex-function
+  term:
+    en: log-convex function
+    vi: hàm lồi loga
+  forms:
+    en: [log-convex functions, log-convex]
+    vi: []
+  home: N23/01-gamma-and-beta/02-gmfn-bohr-mollerup
+  prerequisites: [convex-function, natural-logarithm]
+  mathlib: none
+- id: bohr-mollerup-theorem
+  term:
+    en: Bohr-Mollerup theorem
+    vi: định lý Bohr-Mollerup
+  home: N23/01-gamma-and-beta/02-gmfn-bohr-mollerup
+  prerequisites: [log-convex-function, gamma-function]
+  mathlib: Real.eq_Gamma_of_log_convex
+- id: digamma-function
+  term:
+    en: digamma function
+    vi: hàm digamma
+  home: N23/01-gamma-and-beta/03-gmfn-digamma
+  prerequisites: [gamma-function, euler-constant]
+  mathlib: Complex.digamma
+- id: polygamma-function
+  term:
+    en: polygamma function
+    vi: hàm polygamma
+  forms:
+    en: [polygamma functions]
+    vi: [các hàm polygamma]
+  home: N23/01-gamma-and-beta/03-gmfn-digamma
+  prerequisites: [digamma-function]
+  mathlib: none
+- id: gauss-multiplication-formula
+  term:
+    en: Gauss multiplication formula
+    vi: công thức nhân Gauss
+  home: N23/01-gamma-and-beta/04-gmfn-multiplication
+  prerequisites: [gamma-function, bohr-mollerup-theorem]
+  mathlib: none
+- id: gauss-digamma-theorem
+  term:
+    en: Gauss's digamma theorem
+    vi: định lý Gauss về hàm digamma
+  home: N23/01-gamma-and-beta/05-gmfn-gauss-digamma
+  prerequisites: [digamma-function]
+  mathlib: none
+- id: dirichlet-simplex-integral
+  term:
+    en: Dirichlet's simplex integral
+    vi: tích phân Dirichlet trên đơn hình
+  home: N23/01-gamma-and-beta/06-gmfn-dirichlet
+  prerequisites: [beta-function]
+  mathlib: none
+- id: hankel-contour
+  term:
+    en: Hankel contour
+    vi: chu tuyến Hankel
+  forms:
+    en: [Hankel contours]
+    vi: [các chu tuyến Hankel]
+  home: N23/01-gamma-and-beta/07-gmfn-hankel
+  prerequisites: [gamma-function]
+  mathlib: none
+- id: incomplete-gamma-function
+  term:
+    en: incomplete gamma function
+    vi: hàm gamma không đầy đủ
+  forms:
+    en: [incomplete gamma functions]
+    vi: [các hàm gamma không đầy đủ]
+  home: N23/01-gamma-and-beta/08-gmfn-incomplete
+  prerequisites: [gamma-function, improper-integral]
+  mathlib: none
+- id: pochhammer-symbol
+  term:
+    en: Pochhammer symbol
+    vi: ký hiệu Pochhammer
+  forms:
+    en: [Pochhammer symbols]
+    vi: []
+  home: N23/01-gamma-and-beta/08-gmfn-incomplete
+  prerequisites: [gamma-function]
+  mathlib: none
+- id: error-function
+  term:
+    en: error function
+    vi: hàm sai số
+  forms:
+    en: [error functions]
+    vi: [các hàm sai số]
+  home: N23/01-gamma-and-beta/08-gmfn-incomplete
+  prerequisites: [improper-integral, incomplete-gamma-function]
+  mathlib: none

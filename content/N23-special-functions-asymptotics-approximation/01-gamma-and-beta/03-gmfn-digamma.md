@@ -6,13 +6,13 @@ title: The digamma function
 
 Products are hard to differentiate, and sums are easy. The logarithmic derivative turns the product of $\Gamma$ into a sum. By @cor:gz-gamma-no-zeros, $\Gamma$ has no zeros, so the quotient in the next definition is holomorphic.
 
-::: definition def:gmfn-digamma (Digamma function) {lean="none: Mathlib has this as Complex.digamma, and the tie comes with the Lean module of the chapter"}
+::: definition def:gmfn-digamma (Digamma function) {lean="none: the tie to Complex.digamma comes with the Lean module"}
 The **digamma function** is
 $$ \psi(z) = \frac{\Gamma'(z)}{\Gamma(z)} , \qquad z \in \mathbb{C} \setminus \{0, -1, -2, \dots\} . $$ {#eq:gmfn-digamma}
 Its derivatives $\psi', \psi'', \dots$ are the **polygamma functions**. We write $\psi^{(m)}$ for the derivative of order $m \ge 1$. The first one, $\psi'$, has the name *trigamma function*.
 :::
 
-::: theorem thm:gmfn-digamma-series (The series of the digamma function) {lean="none: Mathlib has the recurrence as Complex.digamma_apply_add_one and some values, and not this series"}
+::: theorem thm:gmfn-digamma-series (The series of the digamma function) {lean="none: Mathlib has only part 3, as Complex.digamma_apply_add_one"}
 Let $z \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$.
 
 1. With Euler's constant $\gamma$,
@@ -38,7 +38,7 @@ We let $N \to \infty$ and change the sign. This is part 1.
 *The recurrence.* The derivative of $\Gamma(z + 1) = z \Gamma(z)$ is $\Gamma'(z + 1) = \Gamma(z) + z \Gamma'(z)$. We divide by $\Gamma(z + 1) = z \Gamma(z)$.
 :::
 
-It is often useful to put the terms together in another way. Since $\frac{1}{N + 1} \to 0$, the partial sums with $N$ terms in @eq:gmfn-digamma-series show that
+Another form of the series is often useful. Since $\frac{1}{N + 1} \to 0$, the partial sums with $N$ terms in @eq:gmfn-digamma-series show that
 $$ \psi(z) + \gamma = \sum_{n=0}^{\infty} \Big( \frac{1}{n + 1} - \frac{1}{n + z} \Big) . $$ {#eq:gmfn-digamma-shifted}
 
 ::: example ex:gmfn-digamma-values (Values at integers and at one half)
@@ -62,7 +62,7 @@ This is the least value of $\Gamma$ on $(0, \infty)$.
 
 ## Reflection and the logarithm of the gamma function
 
-::: proposition prop:gmfn-digamma-reflection (Reflection for the digamma function) {lean="none: Mathlib has this as Complex.digamma_one_sub, and the tie comes with the Lean module of the chapter"}
+::: proposition prop:gmfn-digamma-reflection (Reflection for the digamma function) {lean="none: the tie to Complex.digamma_one_sub comes with the Lean module"}
 For $z \in \mathbb{C} \setminus \mathbb{Z}$,
 $$ \psi(1 - z) - \psi(z) = \pi \cot \pi z . $$ {#eq:gmfn-digamma-reflection}
 :::
@@ -83,7 +83,7 @@ The function $\operatorname{Log} \Gamma(z)$ is not the principal logarithm of th
 $$ \operatorname{Log} \Gamma(1 + 5i) = -6.13032 + 3.81590 \, i , \qquad \operatorname{Log} \big( \Gamma(1 + 5i) \big) = -6.13032 - 2.46729 \, i . $$ {#eq:gmfn-two-logs}
 The two numbers differ by $2\pi i$. The first function is holomorphic, so its imaginary part passes through $\pi$ without a jump. The second one jumps there.
 
-::: proposition prop:gmfn-taylor (The power series at 1) {lean="none: Mathlib has no holomorphic logarithm of the complex gamma function and no power series for it"}
+::: proposition prop:gmfn-taylor (The power series at 1) {lean="none: Mathlib has no holomorphic logarithm of the gamma function"}
 For $|z| < 1$, with the zeta function $\zeta(k) = \sum_{n \ge 1} n^{-k}$,
 $$ \operatorname{Log} \Gamma(1 + z) = -\gamma z + \sum_{k=2}^{\infty} \frac{(-1)^k \zeta(k)}{k} \, z^k . $$ {#eq:gmfn-taylor}
 :::
@@ -109,13 +109,11 @@ $$ \psi(z) + \gamma = \int_0^1 \frac{1 - t^{z - 1}}{1 - t} \, dt . $$ {#eq:gmfn-
 We expand $\frac{1}{1 - t} = \sum_{n \ge 0} t^n$ for $0 < t < 1$. The integral of the term number $n$ is $\int_0^1 (t^n - t^{n + z - 1}) \, dt = \frac{1}{n + 1} - \frac{1}{n + z}$, and the sum of these numbers is $\psi(z) + \gamma$ by @eq:gmfn-digamma-shifted. It remains to exchange the sum and the integral. The sum of the absolute values is
 $$ \sum_{n=0}^{\infty} \int_0^1 t^n \big| 1 - t^{z - 1} \big| \, dt = \int_0^1 \frac{|1 - t^{z - 1}|}{1 - t} \, dt , $$
 by @prop:mct-series. This is finite: near $t = 1$ the quotient is bounded, since $t^{z - 1}$ has a derivative there, and near $t = 0$ it is at most a constant times $1 + t^{\operatorname{Re} z - 1}$. So @cor:mct-series-signed allows the exchange.
-
-For $z = \frac13$ the substitution $t = s^3$ turns @eq:gmfn-digamma-integral into the integral of a rational function, $\psi(\frac13) + \gamma = 3 \int_0^1 \frac{s^2 - 1}{1 - s^3} \, ds = -3 \int_0^1 \frac{1 + s}{1 + s + s^2} \, ds$. @sec:gmfn-gauss-digamma computes $\psi$ at each rational number in another way.
 :::
 
 Many functions of this volume are integrals over a half-line whose integrand depends on a complex number $z$. N5 has a lemma for integrals over a compact interval (@prop:cif-integral-holomorphic). Here is the form that we need.
 
-::: lemma lem:gmfn-parameter (Holomorphic integrals over a half-line) {lean="none: Mathlib has hasDerivAt_integral_of_dominated_loc_of_deriv_le for this purpose, with a bound for the derivative and not for the function"}
+::: lemma lem:gmfn-parameter (Holomorphic integrals over a half-line) {lean="none: Mathlib has a form with a bound for the derivative"}
 Let $D \subseteq \mathbb{C}$ be open. Let $f \colon (0, \infty) \times D \to \mathbb{C}$ be measurable, and let $z \mapsto f(t, z)$ be holomorphic on $D$ for each $t > 0$. Suppose that for each compact set $K \subset D$ there is an integrable function $g_K \colon (0, \infty) \to [0, \infty)$ with
 $$ |f(t, z)| \le g_K(t) \qquad \text{for all } t > 0 \text{ and } z \in K . $$
 Then $F(z) = \int_0^\infty f(t, z) \, dt$ is holomorphic on $D$, and for each $n \ge 1$

@@ -23,7 +23,7 @@ title: Summary
 | $\psi(z)$ | the digamma function, $\Gamma'(z)/\Gamma(z)$ | @sec:gmfn-digamma |
 | $\operatorname{Log} \Gamma$ | the holomorphic logarithm of $\Gamma$ on the slit plane that is real on $(0, \infty)$ | @sec:gmfn-digamma |
 | $H_n$ | the harmonic number $1 + \frac12 + \dots + \frac1n$ | @sec:gmfn-digamma |
-| $T_k(c)$ | the sum of $j^{-k}$ over the integers $j \ge c$ | @sec:gmfn-digamma |
+| $T_k(c)$ | the sum of $j^{-k}$ over the integers $j \ge c$ | @sec:gmfn-computing |
 | $S_d$ | the simplex of all $x$ with $x_i > 0$ and $x_1 + \dots + x_d < 1$ | @sec:gmfn-dirichlet |
 | $B_p^d$ | the set of all $x \in \mathbb{R}^d$ with $\sum \lvert x_i \rvert^p \le 1$ | @sec:gmfn-dirichlet |
 | $H_{r,\delta}$ | the Hankel contour with the circle of radius $r$ and two rays at the angle $\delta$ to the negative axis | @sec:gmfn-hankel |
