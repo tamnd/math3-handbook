@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.48pt" height="140.47pt" viewBox="0 0 291.48 140.47">
 <!-- figure a5-kumm-radical-tower from figs/A5/a5-kumm-radical-tower.py, function tower; fig:kumm-radical-tower -->
-<metadata id="m3-figure">{"name": "a5-kumm-radical-tower", "source": "figs/A5/a5-kumm-radical-tower.py", "function": "tower", "labels": ["fig:kumm-radical-tower"], "sha256": "0a5a660c4ed3b575f4be67b487558d33d8fb98387abefd54f7d6347ab9568af2", "alt": "Two chains side by side, joined by a double arrow. Left: the subgroups F 20 at the bottom, T in the middle and 1 at the top, with indices 4 and 5. Right: the fields Q at the bottom, Q of zeta 5 in the middle and Q of zeta 5 and the fifth root of 2 at the top, with degrees 4 and 5. Beside the lower step: adjoin zeta 5, group Z mod 4. Beside the upper step: adjoin the fifth root of 2, group Z mod 5."}</metadata>
+<metadata id="m3-figure">{"name": "a5-kumm-radical-tower", "source": "figs/A5/a5-kumm-radical-tower.py", "function": "tower", "labels": ["fig:kumm-radical-tower"], "sha256": "d0777c34a204745311ad010090cc1a8767453d230786cd1fa08570a173bd5f03", "alt": "Two chains side by side, joined by double arrows. Left: the subgroups F 20 at the bottom, T in the middle and 1 at the top, with indices 4 and 5. Right: the fields Q at the bottom, Q of zeta 5 in the middle and Q of zeta 5 and the fifth root of 2 at the top, with degrees 4 and 5. Beside the lower step: adjoin zeta 5, group Z mod 4. Beside the upper step: adjoin the fifth root of 2, group Z mod 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
