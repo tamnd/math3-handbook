@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T4-elliptic-curves/12-bsd-modularity/summary.md
-source_hash: "2f5ba1a4"
+source_hash: "dad004d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,14 +19,14 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $N$ | độ dẫn của một đường cong eliptic trên Q | @sec:bsdm-l-function |
-| $L(E, s)$ | hàm L của một đường cong eliptic E trên Q | @sec:bsdm-l-function |
-| $\Lambda(E, s)$ | hàm L đầy đủ (sqrt(N)/(2 pi))^s Gamma(s) L(E, s) | @sec:bsdm-l-function |
-| $w(E)$ | số gốc của E, dấu của phương trình hàm của nó | @sec:bsdm-l-function |
-| $r_{\mathrm{an}}$ | hạng giải tích, cấp triệt tiêu của L(E, s) tại s = 1 | @sec:bsdm-conjecture |
-| $R_E$ | regulator của E, định thức của phép ghép cặp độ cao trên một cơ sở của E(Q) theo môđun phần xoắn | @sec:bsdm-conjecture |
-| $\Gamma_0(N)$ | nhóm con đồng dư gồm các ma trận trong SL_2(Z) có phần tử dưới bên trái chia hết cho N | @sec:bsdm-modular |
-| $M_2(\Gamma_0(N))$ | không gian các dạng modula trọng số 2 cho Gamma_0(N) | @sec:bsdm-modular |
-| $S_2(\Gamma_0(N))$ | không gian các dạng cusp trọng số 2 cho Gamma_0(N) | @sec:bsdm-modular |
+| $N$ | độ dẫn của một đường cong eliptic trên $\mathbb{Q}$ | @sec:bsdm-l-function |
+| $L(E, s)$ | hàm L của một đường cong eliptic $E$ trên $\mathbb{Q}$ | @sec:bsdm-l-function |
+| $\Lambda(E, s)$ | hàm L đầy đủ $(\sqrt{N}/(2\pi))^s \Gamma(s) L(E, s)$ | @sec:bsdm-l-function |
+| $w(E)$ | số gốc của $E$, dấu của phương trình hàm của nó | @sec:bsdm-l-function |
+| $r_{\mathrm{an}}$ | hạng giải tích, cấp triệt tiêu của $L(E, s)$ tại $s = 1$ | @sec:bsdm-conjecture |
+| $R_E$ | regulator của $E$, định thức của phép ghép cặp độ cao trên một cơ sở của $E(\mathbb{Q})$ theo môđun phần xoắn | @sec:bsdm-conjecture |
+| $\Gamma_0(N)$ | nhóm con đồng dư gồm các ma trận trong $\mathrm{SL}_2(\mathbb{Z})$ có phần tử dưới bên trái chia hết cho $N$ | @sec:bsdm-modular |
+| $M_2(\Gamma_0(N))$ | không gian các dạng modula trọng số 2 cho $\Gamma_0(N)$ | @sec:bsdm-modular |
+| $S_2(\Gamma_0(N))$ | không gian các dạng cusp trọng số 2 cho $\Gamma_0(N)$ | @sec:bsdm-modular |
 | $\mathbb{H}$ | nửa mặt phẳng trên, gồm các số phức có phần ảo dương | @sec:bsdm-modular |
-| $q$ | số e^(2 pi i tau) | @sec:bsdm-modular |
+| $q$ | số $e^{2 \pi i \tau}$ | @sec:bsdm-modular |

@@ -66,7 +66,7 @@ The tests of the package compare a sample of $100000$ lattices with the theorems
 The third task is to follow an orbit of $g_t$. For each $t$ we reduce the basis $g_t(1, 0)$, $g_t(\alpha, 1)$ and take the length of the first vector. This is how @fig:mahl-dani was made. The basis $e^t(1, 0)$, $(e^t\alpha, e^{-t})$ has long and almost parallel vectors for large $t$, and then the subtraction loses digits. The rounding error of $e^t\alpha$ is multiplied by a coefficient of size about $e^t$. So with the usual $16$ digits and $\alpha$ near $1$ the length has an error of about $e^{2t} \cdot 10^{-16}$. For $t \le 10$ this is below $10^{-7}$, but for $t = 14$ it is about $10^{-4}$.
 
 ::: example ex:mahl-orbit-table (The orbit of $\frac27$)
-For $\alpha = \frac27$ and $t = 0, 1, 2, 3, 4$ the program gives the lengths $1$, $0.8594$, $0.9473$, $0.3485$ and $0.1282$. The last two numbers are $7e^{-3}$ and $7e^{-4}$. From then on the vector $(0, 7)$ of $\Lambda_\alpha$ is the shortest one.
+For $\alpha = \frac27$ and $t = 0, 1, 2, 3, 4$ the program gives the lengths $1$, $0.8594$, $0.9473$, $0.3485$ and $0.1282$. The last three numbers are $7e^{-2}$, $7e^{-3}$ and $7e^{-4}$. From $t = 2$ on the vector $(0, 7)$ of $\Lambda_\alpha$ is the shortest one.
 :::
 
 ::: check chk:mahl-computing

@@ -1,12 +1,12 @@
 key: reifenberg1960
 type: article
-authors: [Ernst R. Reifenberg]
-title: "Solution of the Plateau problem for m-dimensional surfaces of varying topological type"
+authors: [E. R. Reifenberg]
+title: Solution of the Plateau problem for m-dimensional surfaces of varying topological type
 journal: Acta Mathematica
 volume: 104
 number: 1-2
 year: 1960
 pages: 1-92
-doi: 10.1007/bf02547186
-open: true
-note: Finds sets of least area with a given boundary in the sense of homology, and shows that near almost every point they are topological discs.
+doi: 10.1007/BF02547186
+open: false
+note: Solves the problem of Plateau for sets, with a boundary condition in terms of homology, and shows that near almost every point the sets are topological discs.

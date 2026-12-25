@@ -16,18 +16,18 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $f_{j, k}$ | the function f at the scale j, moved by k | @sec:wvlt-mra |
+| $f_{j, k}$ | the function $f$ at the scale $j$, moved by $k$ | @sec:wvlt-mra |
 | $\varphi$ | the scaling function | @sec:wvlt-mra |
 | $\psi$ | the wavelet | @sec:wvlt-basis |
-| $V_j$ | the space of the scale j | @sec:wvlt-mra |
-| $W_j$ | the details between V_j and V_{j+1} | @sec:wvlt-basis |
-| $P_j$ | the orthogonal projection on V_j | @sec:wvlt-mra |
+| $V_j$ | the space of the scale $j$ | @sec:wvlt-mra |
+| $W_j$ | the details between $V_j$ and $V_{j+1}$ | @sec:wvlt-basis |
+| $P_j$ | the orthogonal projection on $V_j$ | @sec:wvlt-mra |
 | $h$ | the low-pass filter of the scaling function | @sec:wvlt-mra |
 | $g$ | the high-pass filter of the wavelet | @sec:wvlt-basis |
-| $m_0$, $m_1$ | the transforms of h and g, divided by the root of 2 | @sec:wvlt-basis |
-| $a_j[k]$ | the averages at the scale j | @sec:wvlt-fast |
-| $d_j[k]$ | the details at the scale j | @sec:wvlt-fast |
+| $m_0$, $m_1$ | the transforms of $h$ and $g$, divided by the root of 2 | @sec:wvlt-basis |
+| $a_j[k]$ | the averages at the scale $j$ | @sec:wvlt-fast |
+| $d_j[k]$ | the details at the scale $j$ | @sec:wvlt-fast |
 | $\Phi$ | the infinite product, the transform of the scaling function | @sec:wvlt-cascade |
-| $B_p$ | the smallest polynomial for p vanishing moments | @sec:wvlt-daubechies |
+| $B_p$ | the smallest polynomial for $p$ vanishing moments | @sec:wvlt-daubechies |
 | $\tilde h$ | the low-pass filter of the analysis in a pair of biorthogonal filters | @sec:wvlt-lifting |
 | $\tilde\psi$ | the wavelet of the analysis in a biorthogonal pair | @sec:wvlt-lifting |

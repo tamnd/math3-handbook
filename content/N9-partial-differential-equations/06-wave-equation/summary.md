@@ -16,10 +16,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $M_u(x, r, t)$ | the mean of u at the time t over the sphere of radius r with center x, also for r at most 0 | @sec:pwv-spherical-means |
+| $M_u(x, r, t)$ | the mean of $u$ at the time $t$ over the sphere of radius $r$ with center $x$, also for $r$ at most 0 | @sec:pwv-spherical-means |
 | $\gamma$ | the initial value of a radial wave as an even function of the distance from the origin | @sec:pwv-focus |
 | $\eta$ | the initial speed of a radial wave as an even function of the distance from the origin | @sec:pwv-focus |
 | $\delta$ | the step in space of a grid on the line | @sec:pwv-leapfrog |
-| $U_j^k$ | the value that a scheme computes at x = jδ at the time k times the step in time | @sec:pwv-leapfrog |
+| $U_j^k$ | the value that a scheme computes at $x = j\delta$ at the time $k$ times the step in time | @sec:pwv-leapfrog |
 | $\lambda$ | the Courant number of the leapfrog scheme | @sec:pwv-leapfrog |
 | $q$ | the growth rate of the leapfrog scheme | @sec:pwv-leapfrog |

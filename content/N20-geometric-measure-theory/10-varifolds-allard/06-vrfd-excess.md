@@ -18,7 +18,7 @@ If the weight of the ball is finite, then $E(x, r, T)$ is continuous in $T$, so 
 ::: example ex:vrfd-saddle (The excess of a saddle)
 Let $M$ be the graph of $u = \varepsilon x_1 x_2$ in $\mathbb{R}^3$ and let $T$ be the plane $x_3 = 0$. With the unit normal $N = \frac{(-\nabla u, 1)}{\sqrt{1 + |\nabla u|^2}}$ we get $|P_S - P_T|^2 = 2 - 2 N_3^2 = \frac{2 |\nabla u|^2}{1 + |\nabla u|^2}$. The area element is $\sqrt{1 + |\nabla u|^2}$, and $|\nabla u| = \varepsilon |x|$. So
 $$ E(0, r, T) = r^{-2} \int_{\{ |x|^2 + u^2 < r^2 \}} \frac{2 \varepsilon^2 |x|^2}{\sqrt{1 + \varepsilon^2 |x|^2}} \, dx \approx r^{-2} \cdot 2 \varepsilon^2 \cdot 2\pi \frac{r^4}{4} = \pi \varepsilon^2 r^2 $$ {#eq:vrfd-saddle}
-to first order in $\varepsilon^2$. For $r = 1$ the program `SaddleExcess` gives $0.9943 \, \pi \varepsilon^2$ for $\varepsilon = 0.1$ and $1.0000 \, \pi \varepsilon^2$ for $\varepsilon = 0.01$. The factor $r^2$ is typical for a smooth surface and its tangent plane. In the next section we find nearly this rate of decay for all surfaces with small excess.
+to first order in $\varepsilon^2$. For $r = 1$ the program `SaddleExcess` gives $0.994 \, \pi \varepsilon^2$ for $\varepsilon = 0.1$ and $1.000 \, \pi \varepsilon^2$ for $\varepsilon = 0.01$. The factor $r^2$ is typical for a smooth surface and its tangent plane. In the next section we find nearly this rate of decay for all surfaces with small excess.
 :::
 
 ## The tilt is bounded by the height

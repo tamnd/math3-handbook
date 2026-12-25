@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/06-representations-su2/exercises.md
-source_hash: "124d8932"
+source_hash: "f6981c46"
 translator: agent
 reviewed_by: ""
 ---

@@ -31,7 +31,7 @@ $$ 2 x^{\beta_1} \le 2 x e^{-C (\log x)^{3/4}} \le 2 \exp\Big( \frac{4 \kappa^3}
 *The functions $\theta$ and $\pi$.* The difference $\psi(x; q, a) - \theta(x; q, a)$ is at most the sum of $\log p$ over the powers $p^k \le x$ with $k \ge 2$. This is $O(\sqrt x \log x)$. For $\pi$ we use partial summation, and there is one difficulty: for small $t$ the modulus $q$ may be larger than $(\log t)^A$, so the first part does not apply. For $t \ge \sqrt x$ it applies with $A + 1$ in place of $A$, and the smaller $t$ add only $O(\sqrt x)$. @exr:ansg-pi-form asks for the details.
 :::
 
-This is the **Siegel-Walfisz theorem**. First $A$ is fixed, and then $x$ grows: the theorem says nothing about $q = e^{\sqrt{\log x}}$. The constant $\kappa$ is the same for all $A$, and one can compute it. All that is unknown sits in the constant of $O_A$, since nobody knows how small $C$ is in @eq:ansg-bad-term-small.
+This is the **Siegel-Walfisz theorem**. First $A$ is fixed, and then $x$ grows: the theorem says nothing about $q = e^{\sqrt{\log x}}$. The constant $\kappa$ is the same for all $A$, and one can compute it. All that is unknown sits in the constant of $O_A$, since the proof does not say how small $C$ is in @eq:ansg-bad-term-small.
 
 *The effective part.* For $A < 1$ one can use @prop:anzr-effective in place of @cor:ansg-zero. Then $(1 - \beta_1) \log x$ is at least a constant times $\frac{(\log x)^{1 - A/2}}{(\log \log x)^3}$, and this is larger than $\kappa \sqrt{\log x}$ for all large $x$. So for $A < 1$ all constants can be computed. For $1 \le A < 2$ the same argument gives an effective theorem with a larger error, such as $x \exp( -(\log x)^\delta )$ for a fixed $\delta < 1 - \frac A2$.
 

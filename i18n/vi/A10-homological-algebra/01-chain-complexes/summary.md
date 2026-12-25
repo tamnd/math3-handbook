@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A10-homological-algebra/01-chain-complexes/summary.md
-source_hash: "c77a536f"
+source_hash: "131ffeef"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,8 +22,8 @@ reviewed_by: ""
 | $\mathsf{Ch}(\mathcal{A})$ | phạm trù các phức trong một phạm trù abel | @sec:chcx-complexes |
 | $\mathsf{K}(\mathcal{A})$ | phạm trù đồng luân các phức trong một phạm trù abel | @sec:chcx-homotopy |
 | $Z^i(C)$, $B^i(C)$, $H^i(C)$ | đối chu trình, đối bờ, đối đồng điều | @sec:chcx-complexes |
-| $C[n]$ | phép dịch chuyển n bước | @sec:chcx-shift |
-| $\tau^{\le n}C$, $\tau^{\ge n}C$ | các phép cắt cụt tại n | @sec:chcx-shift |
+| $C[n]$ | phép dịch chuyển $n$ bước | @sec:chcx-shift |
+| $\tau^{\le n}C$, $\tau^{\ge n}C$ | các phép cắt cụt tại $n$ | @sec:chcx-shift |
 | $\sigma^{\le n}C$, $\sigma^{\ge n}C$ | các phép cắt cụt thô | @sec:chcx-shift |
 | $\operatorname{Hom}^\bullet(A, B)$ | phức Hom | @sec:chcx-hom-tensor |
 | $\operatorname{Tot}(C)$, $\operatorname{Tot}^{\oplus}(C)$, $\operatorname{Tot}^{\Pi}(C)$ | phức toàn phần, với các tổng và với các tích | @sec:chcx-double |

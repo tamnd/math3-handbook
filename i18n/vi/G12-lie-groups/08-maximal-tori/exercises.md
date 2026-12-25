@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/08-maximal-tori/exercises.md
-source_hash: "daf0fe66"
+source_hash: "ebafb8d4"
 translator: agent
 reviewed_by: ""
 ---

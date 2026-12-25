@@ -13,5 +13,5 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{def}(G)$ | the deficiency of a graph G, the largest value of odd(G - S) - \|S\| over all sets S of vertices | @sec:gmat-odd-components |
-| $\beta'(G)$ | the edge cover number of a graph G, the smallest size of an edge cover | @sec:gmat-gallai-identities |
+| $\operatorname{def}(G)$ | the deficiency of a graph $G$, the largest value of $\operatorname{odd}(G - S) - \lvert S \rvert$ over all sets $S$ of vertices | @sec:gmat-odd-components |
+| $\beta'(G)$ | the edge cover number of a graph $G$, the smallest size of an edge cover | @sec:gmat-gallai-identities |

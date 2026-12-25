@@ -14,7 +14,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{Nat}(F, G)$ | the set of the natural transformations from a functor F to a functor G, as Nat(F, G) | @sec:yon-representable |
-| $\mathsf{y}$ | the Yoneda embedding of a category C into the presheaves on C | @sec:yon-embedding |
-| $\mathord{\downarrow} x$ | the down-set of an element x of a poset, the set of the y with y ≤ x | @sec:yon-cayley |
-| $\operatorname{el}(F)$ | the category of elements of a presheaf F, as el(F) | @sec:yon-elements |
+| $\operatorname{Nat}(F, G)$ | the set of the natural transformations from a functor $F$ to a functor $G$ | @sec:yon-representable |
+| $\mathsf{y}$ | the Yoneda embedding of a category $\mathcal{C}$ into the presheaves on $\mathcal{C}$ | @sec:yon-embedding |
+| $\mathord{\downarrow} x$ | the down-set of an element $x$ of a poset, the set of the $y$ with $y \le x$ | @sec:yon-cayley |
+| $\operatorname{el}(F)$ | the category of elements of a presheaf $F$ | @sec:yon-elements |

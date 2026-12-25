@@ -13,7 +13,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{Res}^G_H$ | restriction from G to a subgroup H, of a representation or of a class function | @sec:indr-opening |
-| $\operatorname{Ind}_H^G$ | induction from a subgroup H to G, of a representation or of a class function | @sec:indr-induced |
-| $\psi^{\circ}$ | the function psi on H extended to G by 0 outside H | @sec:indr-induced |
-| $\pi$ | the permutation character of an action of G on a finite set, pi(g) the number of points that g fixes | @sec:indr-permutation |
+| $\operatorname{Res}^G_H$ | restriction from $G$ to a subgroup $H$, of a representation or of a class function | @sec:indr-opening |
+| $\operatorname{Ind}_H^G$ | induction from a subgroup $H$ to $G$, of a representation or of a class function | @sec:indr-induced |
+| $\psi^{\circ}$ | the function $\psi$ on $H$ extended to $G$ by 0 outside $H$ | @sec:indr-induced |
+| $\pi$ | the permutation character of an action of $G$ on a finite set, $\pi(g)$ the number of points that $g$ fixes | @sec:indr-permutation |

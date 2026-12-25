@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N9-partial-differential-equations/05-heat-equation/summary.md
-source_hash: "27b93a52"
+source_hash: "5d09b15f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $K_t$ | nhân nhiệt trên $\mathbb{R}^n$ tại thời điểm t | @sec:pht-opening |
-| $T_a$ | thời điểm 1/(4a), trước đó dữ kiện với hằng số tăng trưởng a có nghiệm | @sec:pht-cauchy |
+| $K_t$ | nhân nhiệt trên $\mathbb{R}^n$ tại thời điểm $t$ | @sec:pht-opening |
+| $T_a$ | thời điểm $1/(4a)$, trước đó dữ kiện với hằng số tăng trưởng $a$ có nghiệm | @sec:pht-cauchy |
 | $\operatorname{erf}$ | hàm sai số | @sec:pht-cauchy |
-| $U_T$ | hình trụ không-thời gian U × (0, T] | @sec:pht-maximum |
+| $U_T$ | hình trụ không-thời gian $U \times (0, T]$ | @sec:pht-maximum |
 | $\Gamma_T$ | biên parabolic của hình trụ | @sec:pht-maximum |
-| $\Phi_S$ | hàm so sánh trở thành vô hạn tại thời điểm S | @sec:pht-growth |
-| $\mathcal{E}_T$ | các nghiệm trên [0, T] có cận dạng B exp(b\|x\|²) | @sec:pht-growth |
-| $\varphi$ | hàm phẳng exp(-1/t²) khi t > 0, và 0 khi t ≤ 0 | @sec:pht-tychonoff |
+| $\Phi_S$ | hàm so sánh trở thành vô hạn tại thời điểm $S$ | @sec:pht-growth |
+| $\mathcal{E}_T$ | các nghiệm trên $[0, T]$ có cận dạng $B e^{b \lvert x \rvert^2}$ | @sec:pht-growth |
+| $\varphi$ | hàm phẳng $\exp(-1/t^2)$ khi $t > 0$, và 0 khi $t \le 0$ | @sec:pht-tychonoff |
 | $\lambda$ | tỉ số giữa bước thời gian và bình phương bước không gian | @sec:pht-schemes |
-| $U_j^k$ | giá trị tính được tại x = jh ở thời điểm bằng k lần bước thời gian | @sec:pht-schemes |
+| $U_j^k$ | giá trị mà lược đồ tính được tại $x = jh$ ở thời điểm bằng $k$ lần bước thời gian | @sec:pht-schemes |

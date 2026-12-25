@@ -72,7 +72,7 @@ example : Ev 2 := EO.esucc 1 (EO.osucc 0 EO.zero)
         ∀ {a : Bool} {a_1 : Nat} (t : EO a a_1), motive a a_1 t
 ```
 
-The one motive takes the Boolean index first. Its value at `true` is `motive_1` of `Even.rec`, and its value at `false` is `motive_2`. As in the proof of @prop:cic-mutual, the motive of the mutual recursor is defined from the two by `Bool.rec` on the first index.
+The one motive takes the Boolean index first. Its value at `true` is `motive_1` of `Even.rec`, and its value at `false` is `motive_2`. As in the proof of @prop:cic-mutual, the motive of the recursor of the family `EO` is defined from the two by `Bool.rec` on the first index.
 :::
 
 ::: solution exr:cic-rose-rec

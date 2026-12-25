@@ -1,0 +1,12 @@
+key: almanduan2025
+type: article
+authors: [Josh Alman, Ran Duan, Virginia Vassilevska Williams, Yinzhan Xu, Zixuan Xu, Renfei Zhou]
+title: "More asymmetry yields faster matrix multiplication"
+journal: "Proceedings of the 2025 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2025)"
+volume: "2025"
+year: 2025
+pages: 2005-2039
+doi: 10.1137/1.9781611978322.63
+url: https://arxiv.org/abs/2404.16349
+open: true
+note: "Proves the bound omega < 2.371339 for the exponent of matrix multiplication. The third arXiv version of August 2026 also quotes the bound 2.371177 of a later preprint."

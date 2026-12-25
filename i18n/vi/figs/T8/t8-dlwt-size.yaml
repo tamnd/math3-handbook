@@ -1,0 +1,4 @@
+# Labels and alt text of figs/T8/t8-dlwt-size.py in Vietnamese.
+'bound from above': 'cận trên'
+alt:
+  t8-dlwt-size: "Hai dãy điểm trên các số nguyên tố p từ 3 đến 97. Cận trên nằm trên một đường thẳng và lúc đầu cao hơn. Lập phương của (p - 1)! cong lên và cao hơn kể từ p = 67."

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/summary.md
-source_hash: "d5370768"
+source_hash: "777add57"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $d_K$ | khoảng cách từ một điểm tới tập đóng K | @sec:phj-opening |
-| $H$ | hàm Hamilton, một hàm của độ dốc p | @sec:phj-hamilton |
-| $L$ | Lagrangian của một hàm Hamilton H, tức liên hợp lồi của nó | @sec:phj-duality |
-| $\theta$ | hằng số lồi đều của hàm Hamilton H | @sec:phj-uniqueness |
+| $d_K$ | khoảng cách từ một điểm tới tập đóng $K$ | @sec:phj-opening |
+| $H$ | hàm Hamilton, một hàm của độ dốc $p$ | @sec:phj-hamilton |
+| $L$ | Lagrangian của một hàm Hamilton $H$, tức liên hợp lồi của nó | @sec:phj-duality |
+| $\theta$ | hằng số lồi đều của hàm Hamilton $H$ | @sec:phj-uniqueness |

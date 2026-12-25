@@ -1,0 +1,13 @@
+key: henselprzytyckiwebb2015
+type: article
+authors: [Sebastian Hensel, Piotr Przytycki, Richard C. H. Webb]
+title: "1-slim triangles and uniform hyperbolicity for arc graphs and curve graphs"
+journal: Journal of the European Mathematical Society
+volume: 17
+number: 4
+year: 2015
+pages: 755-762
+doi: 10.4171/JEMS/517
+open: true
+url: https://arxiv.org/abs/1301.5577
+note: Introduces unicorn paths. Proves that arc graphs are 7-hyperbolic and curve graphs 17-hyperbolic, in the sense of a point near the three sides of each geodesic triangle.

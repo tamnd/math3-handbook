@@ -43,7 +43,7 @@ Let $G$ be a compact Lie group. Use a faithful representation to find a countabl
 :::
 
 ::: exercise exr:pewe-infinite-torus {level=2}
-Let $G$ be the product of countably many circles. Find $\widehat G$, and show that $G$ has no faithful representation.
+Let $G$ be the product of countably infinitely many circles. Find $\widehat G$, and show that $G$ has no faithful representation.
 :::
 
 ::: exercise exr:pewe-even {level=2}

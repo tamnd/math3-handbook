@@ -14,8 +14,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\mathcal{T}$ | a topology on a set X, the family of its open sets | @sec:tsp-axioms |
-| $\overline{A}$ | the closure of a set A of a topological space | @sec:tsp-closed |
-| $\operatorname{int} A$ | the interior of a set A of a topological space | @sec:tsp-closed |
-| $\partial A$ | the boundary of a set A of a topological space | @sec:tsp-closed |
-| $\mathbb{R}_{\ell}$ | the Sorgenfrey line, the real line with the half-open intervals [a, b) as a basis | @sec:tsp-bases |
+| $\mathcal{T}$ | a topology on a set $X$, the family of its open sets | @sec:tsp-axioms |
+| $\overline{A}$ | the closure of a set $A$ of a topological space | @sec:tsp-closed |
+| $\operatorname{int} A$ | the interior of a set $A$ of a topological space | @sec:tsp-closed |
+| $\partial A$ | the boundary of a set $A$ of a topological space | @sec:tsp-closed |
+| $\mathbb{R}_{\ell}$ | the Sorgenfrey line, the real line with the half-open intervals $[a, b)$ as a basis | @sec:tsp-bases |

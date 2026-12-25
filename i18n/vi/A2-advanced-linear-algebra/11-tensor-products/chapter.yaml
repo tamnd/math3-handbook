@@ -2,8 +2,8 @@ title: Tích tensor
 budget: 26
 concepts: [bilinear-map, tensor-product, pure-tensor, tensor-rank, kronecker-product, tensor-contraction, complexification, matrix-multiplication-exponent]
 figures: [a2-tp-opening, a2-tp-rank-one-cone, a2-tp-kronecker-pattern, a2-tp-vec-trick, a2-tp-contraction, a2-tp-spiral, a2-tp-strassen-products, a2-tp-omega-bounds, a2-tp-strassen-speed]
-sources: [strassen1969, winograd1971, fawzi2022, vassilevskawilliams2024, roman2008, lang2002, landsberg2012, hastad1990, henderson1983, hitchcock1927, whitney1938, higham2002, golubvanloan2013]
+sources: [strassen1969, winograd1971, fawzi2022, vassilevskawilliams2024, almanduan2025, dupont2026, roman2008, lang2002, landsberg2012, hastad1990, henderson1983, hitchcock1927, whitney1938, higham2002, golubvanloan2013, openai2026t, openai2026u]
 source: content/A2-advanced-linear-algebra/11-tensor-products/chapter.yaml
-source_hash: "68c9636a"
+source_hash: "f235e294"
 translator: agent
 reviewed_by: ""

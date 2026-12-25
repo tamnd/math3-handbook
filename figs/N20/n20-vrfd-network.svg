@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.12pt" height="142.18pt" viewBox="0 0 344.12 142.18">
 <!-- figure n20-vrfd-network from figs/N20/n20-vrfd-network.py, function draw; fig:vrfd-network -->
-<metadata id="m3-figure">{"name": "n20-vrfd-network", "source": "figs/N20/n20-vrfd-network.py", "function": "draw", "labels": ["fig:vrfd-network"], "sha256": "6396c1b9aa4ec6999bfbe33490b78a12533db03f8306451d09d6d46d58913972"}</metadata>
+<metadata id="m3-figure">{"name": "n20-vrfd-network", "source": "figs/N20/n20-vrfd-network.py", "function": "draw", "labels": ["fig:vrfd-network"], "sha256": "6396c1b9aa4ec6999bfbe33490b78a12533db03f8306451d09d6d46d58913972", "alt": "Four points are the corners of a rectangle, and two free nodes are joined to them and to each other. (a) A square. The dashed network at the start is crooked. The solid one at the end has two triple points on a horizontal middle segment. (b) A narrow rectangle. The two triple points have come together, and the network looks like the two diagonals. (c) The same rectangle with a network whose middle segment is vertical, with a triple point near the upper side and one near the lower side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

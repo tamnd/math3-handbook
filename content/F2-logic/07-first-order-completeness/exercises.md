@@ -67,7 +67,7 @@ For a set $\Gamma$ of formulas, $\Gamma \models \varphi$ means that each structu
 :::
 
 ::: exercise exr:henk-henkin {level=4 source=henkin1949}
-Read the proof of [@henkin1949] and compare its construction of witnesses with @def:henk-witness. Then prove the following variant. Add to $\mathcal{L}$ a list $d_0, d_1, d_2, \dots$ of new constants, and list the sentences $\sigma_0, \sigma_1, \dots$ of the larger language. Build $T_{n + 1}$ from $T_n$ as in @thm:henk-lindenbaum. In addition, when $\sigma_n = \exists x \, \varphi$ is added, also add $\varphi[d/x]$ for the first $d_k$ that occurs neither in $T_n$ nor in $\varphi$. Show that such a $d_k$ exists when $T_0$ is in $\mathcal{L}$, that each $T_n$ is consistent, and that the union is a maximal consistent Henkin theory.
+Read the proof of [@henkin1949] and compare its construction of witnesses with @def:henk-witness. Then prove the following variant. Add to $\mathcal{L}$ a list $d_0, d_1, d_2, \dots$ of new constants, and list the sentences $\sigma_0, \sigma_1, \dots$ of the larger language. Build $T_{n + 1}$ from $T_n$ as in @thm:henk-lindenbaum. In addition, when $\sigma_n = \exists x \, \varphi$ is added, also add $\varphi[d_k/x]$ for the first $d_k$ that occurs neither in $T_n$ nor in $\varphi$. Show that such a $d_k$ exists when $T_0$ is in $\mathcal{L}$, that each $T_n$ is consistent, and that the union is a maximal consistent Henkin theory.
 :::
 
 ::: exercise exr:henk-godel {level=4 source=godel1930}

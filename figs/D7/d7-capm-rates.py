@@ -18,9 +18,9 @@ assert abs((3 / 8) * (207 + 33 * math.sqrt(33)) ** (1 / 3) - 2.755105) < 1e-6
 assert all(a[0] < b[0] and a[1] < b[1] for a, b in zip(LOWER, LOWER[1:] + [CLAIM]))
 END = 2027
 
-ALT = ("Two panels over the years. On the left, from 2000 to 2027, the upper bound is 3 until 2017 and then 2.7552, and the lower "
-       "bound stays near 2.22. On the right the scale is much finer, and the lower bound has steps at 2004, 2023 and 2024. A "
-       "hollow point at 2025 is a little higher.")
+ALT = ("Two panels over the years. On the left, from 2000 to 2027, the upper bound is 3 until 2017 and then 2.7552, "
+       "and the lower bound is near 2.22 from 2004 on. On the right the scale is much finer, and the lower bound has "
+       "steps at 2004, 2023 and 2024. A hollow point at 2025 is a little higher.")
 
 
 def lower(c):

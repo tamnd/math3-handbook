@@ -21,7 +21,7 @@ Then $f(a_n)$ is above each element of $L$ and below each element of $U$, so $f$
 ::: lean thm:wo-countable-in-q
 :::
 
-The proof uses only one property of $\mathbb{Q}$: between two rationals there is a third, and there is no least or greatest rational. It makes no choices beyond the list of $A$, since each value is given by a formula. It is half of Cantor's back-and-forth argument, which shows that each countable dense linear order with no end points is isomorphic to $\mathbb{Q}$ (@exr:wo-embed-in-q).
+The proof uses only one property of $\mathbb{Q}$: between two rationals there is a third, and there is no least or greatest rational. It makes no choices beyond the list of $A$, since each value is given by a formula. It is half of Cantor's back-and-forth argument, which shows that each nonempty countable dense linear order with no end points is isomorphic to $\mathbb{Q}$ (@exr:wo-embed-in-q).
 
 The converse is free: a subset of $\mathbb{Q}$ is countable, as $\mathbb{Q}$ is. So the countable ordinals are exactly the types of the well-ordered subsets of $\mathbb{Q}$. The same holds with $\mathbb{R}$ in place of $\mathbb{Q}$: a well-ordered subset of $\mathbb{R}$ is countable, although $\mathbb{R}$ is not (@exr:wo-real-countable).
 

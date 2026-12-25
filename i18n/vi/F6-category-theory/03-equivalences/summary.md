@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/03-equivalences/summary.md
-source_hash: "4d025dc8"
+source_hash: "b6a5191b"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathcal{C} \cong \mathcal{D}$ | hai phạm trù C và D đẳng cấu | @sec:eqv-isomorphism |
-| $\mathcal{C} \simeq \mathcal{D}$ | hai phạm trù C và D tương đương, viết là C ≃ D | @sec:eqv-equivalence |
-| $\mathsf{FinVect}_K$ | phạm trù các không gian vectơ hữu hạn chiều trên một trường K và các ánh xạ tuyến tính, viết là FinVect_K | @sec:eqv-opening |
+| $\mathcal{C} \cong \mathcal{D}$ | hai phạm trù $\mathcal{C}$ và $\mathcal{D}$ đẳng cấu | @sec:eqv-isomorphism |
+| $\mathcal{C} \simeq \mathcal{D}$ | hai phạm trù $\mathcal{C}$ và $\mathcal{D}$ tương đương | @sec:eqv-equivalence |
+| $\mathsf{FinVect}_K$ | phạm trù các không gian vectơ hữu hạn chiều trên một trường $K$ và các ánh xạ tuyến tính | @sec:eqv-opening |
 | $\mathsf{FinBool}$ | phạm trù các đại số Boole hữu hạn và các đồng cấu của chúng | @sec:eqv-duality |

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/02-maschke/summary.md
-source_hash: "4535ac11"
+source_hash: "d361b98e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 | --- | --- | --- |
 | $\bar{\pi}$ | trung bình của một phép chiếu trên $G$ | @sec:msk-maschke |
 | $e$ | phần tử lấy trung bình $\frac{1}{\lvert G \rvert}\sum_g g$ của $k[G]$ | @sec:msk-averaging |
-| $\langle u, v \rangle_G$ | tích trong lấy trung bình, bất biến dưới G | @sec:msk-unitary |
-| $m_W(V)$ | bội của một biểu diễn bất khả quy W trong V | @sec:msk-isotypic |
-| $V_W$ | thành phần đẳng hình kiểu W | @sec:msk-isotypic |
-| $\hat{f}(\rho)$ | biến đổi Fourier của f tại một biểu diễn | @sec:msk-group-algebra |
+| $\langle u, v \rangle_G$ | tích trong lấy trung bình, bất biến dưới $G$ | @sec:msk-unitary |
+| $m_W(V)$ | bội của một biểu diễn bất khả quy $W$ trong $V$ | @sec:msk-isotypic |
+| $V_W$ | thành phần đẳng hình kiểu $W$ | @sec:msk-isotypic |
+| $\hat{f}(\rho)$ | biến đổi Fourier của $f$ tại một biểu diễn | @sec:msk-group-algebra |

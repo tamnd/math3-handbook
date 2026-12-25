@@ -2,8 +2,8 @@ title: "Định lý Erdős-Stone-Simonovits"
 budget: 36
 concepts: [erdos-stone-theorem, supersaturation, hypergraph-turan-density, complete-partite-hypergraph, hypergraph-jump]
 figures: [d7-esst-opening, d7-esst-average, d7-esst-supersaturation, d7-esst-partite, d7-esst-blowup, d7-esst-logarithm, d7-esst-octahedron, d7-esst-turan-construction, d7-esst-densities]
-sources: [keevash2011, zhao2023, erdossimonovits1983, erdosstone1946, erdossimonovits1966, erdossimonovits1971, erdos1964a, bollobaserdos1973, chvatalszemeredi1981, nikiforov2008, decaen1983, decaenfuredi2000, franklrodl1984, babertalbot2011, razborov2010, franklfuredi1983, franklfuredi1984, furedipikhurko2003, kostochka1982, razborov2011, jeong2026, lidickyvolec2026, liumubayi2026, mathlib2026, turan1941, diestel2017]
+sources: [keevash2011, zhao2023, erdossimonovits1983, erdosstone1946, erdossimonovits1966, erdossimonovits1971, erdos1964a, bollobaserdos1973, chvatalszemeredi1981, nikiforov2008, decaen1983, decaenfuredi2000, franklrodl1984, babertalbot2011, razborov2010, franklfuredi1983, franklfuredi1984, furedipikhurko2003, kostochka1982, razborov2011, jeong2026, lidickyvolec2026, mazhao2026, liumubayi2026, mathlib2026, turan1941, diestel2017]
 source: content/D7-extremal-combinatorics/02-erdos-stone-simonovits/chapter.yaml
-source_hash: "de08436d"
+source_hash: "fb100a4f"
 translator: agent
 reviewed_by: ""

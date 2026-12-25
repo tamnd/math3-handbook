@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/12-line-integrals/summary.md
-source_hash: "57686dfa"
+source_hash: "4707bfae"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,5 +22,5 @@ reviewed_by: ""
 | $ds$ | phần tử độ dài cung của một đường cong, tốc độ nhân dt | @sec:li-integrals |
 | $d\mathbf{r}$ | phần tử đường vectơ của một đường cong, vận tốc nhân dt | @sec:li-integrals |
 | $\oint$ | một tích phân đường dọc theo một đường cong đóng | @sec:li-reparametrization |
-| $\mathbf{A}$ | trường góc (-y, x)/(x^2 + y^2) trên mặt phẳng bỏ đi gốc tọa độ | @sec:li-winding |
+| $\mathbf{A}$ | trường góc $(-y, x)/(x^2 + y^2)$ trên mặt phẳng bỏ đi gốc tọa độ | @sec:li-winding |
 | $w(\gamma, \mathbf{p})$ | số vòng quấn của một đường cong đóng quanh một điểm | @sec:li-winding |

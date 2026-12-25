@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A5-galois-theory/12-infinite-galois/summary.md
-source_hash: "95d45cc7"
+source_hash: "36b00af2"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,8 +21,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\widehat{\mathbb{Z}}$ | các số nguyên profinite, giới hạn ngược của các nhóm Z/n | @sec:igal-closure-fp |
-| $\varprojlim G_n$ | giới hạn ngược của một hệ ngược các nhóm G_n | @sec:igal-limits |
-| $\mathbb{Z}_p$ | vành các số nguyên p-adic, giới hạn ngược của các vành Z/p^k | @sec:igal-limits |
-| $\mathbb{Q}^{\mathrm{ab}}$ | mở rộng abel cực đại của Q, sinh bởi mọi căn của đơn vị | @sec:igal-cyclotomic |
-| $G_K$ | nhóm Galois tuyệt đối của một trường K | @sec:igal-absolute |
+| $\widehat{\mathbb{Z}}$ | các số nguyên profinite, giới hạn ngược của các nhóm $\mathbb{Z}/n$ | @sec:igal-closure-fp |
+| $\varprojlim G_n$ | giới hạn ngược của một hệ ngược các nhóm $G_n$ | @sec:igal-limits |
+| $\mathbb{Z}_p$ | vành các số nguyên $p$-adic, giới hạn ngược của các vành $\mathbb{Z}/p^k$ | @sec:igal-limits |
+| $\mathbb{Q}^{\mathrm{ab}}$ | mở rộng abel cực đại của $\mathbb{Q}$, sinh bởi mọi căn của đơn vị | @sec:igal-cyclotomic |
+| $G_K$ | nhóm Galois tuyệt đối của một trường $K$ | @sec:igal-absolute |

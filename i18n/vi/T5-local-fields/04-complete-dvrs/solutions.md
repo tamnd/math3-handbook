@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T5-local-fields/04-complete-dvrs/solutions.md
-source_hash: "753a40cd"
+source_hash: "b3be7315"
 translator: agent
 reviewed_by: ""
 ---
@@ -171,7 +171,7 @@ $\mathbb{Z}_2$-môđun $U_K$ là tách, vì $u^{2^n} \to 1$ đều theo $u$. The
 
 2. Các căn của đơn vị trong trường thực $F$ là $\pm1$, nên $\varepsilon$ không phải là một căn của đơn vị, và ảnh của nó trong $F_v$ cũng không phải. Theo phần 3 của @thm:lcdv-log-exp, $\log\varepsilon \neq 0$. Theo định lý Dirichlet (@thm:unth-dirichlet), nhóm $E$ có hạng $1$, nên $E_1$ là tích của một nhóm con của $\{\pm1\}$ và của $\varepsilon_0^{\mathbb{Z}}$ với một $\varepsilon_0 \neq \pm1$ nào đó. Ánh xạ $a \mapsto \varepsilon_0^a$ từ $\mathbb{Z}_p$ đến tích của các $U_v^{(1)}$ là liên tục, và ảnh của nó là compact. Vậy ảnh này là bao đóng của $\varepsilon_0^{\mathbb{Z}}$. Ánh xạ là đơn ánh, vì $\log(\varepsilon_0^a) = a\log\varepsilon_0$. Vậy bao đóng của $E_1$ có hạng $1$.
 
-3. Cho $\varepsilon_1, \varepsilon_2$ sinh ra một nhóm con có chỉ số hữu hạn trong $E_1$. Ta cần khẳng định sau: nếu $a, b \in \mathbb{Z}_p$ và $\varepsilon_1^a\varepsilon_2^b = 1$ trong $U_v^{(1)}$ với mọi $v \mid p$ thì $a = b = 0$. Với các số nguyên $a, b$, điều này đúng, vì $F$ nhúng được vào $F_v$. Với $a, b \in \mathbb{Z}_p$, phần tử $\varepsilon_1^a\varepsilon_2^b$ nói chung không thuộc $F$, và nó không cho biết gì về các phần tử khả nghịch của $F$. Ta phải chứng tỏ rằng các vectơ $(\log\varepsilon_i)_v$ độc lập tuyến tính trên $\mathbb{Q}_p$. Giả thuyết đã được chứng minh khi $F$ là một mở rộng abel của $\mathbb{Q}$, nhờ một dạng $p$-adic của định lý Baker về lôgarit, và nói chung nó vẫn còn mở [@washington1997, Chương 5].
+3. Cho $\varepsilon_1, \varepsilon_2$ sinh ra một nhóm con có chỉ số hữu hạn trong $E_1$. Ta cần khẳng định sau: nếu $a, b \in \mathbb{Z}_p$ và $\varepsilon_1^a\varepsilon_2^b = 1$ trong $U_v^{(1)}$ với mọi $v \mid p$ thì $a = b = 0$. Với các số nguyên $a, b$, điều này đúng, vì $F$ nhúng được vào $F_v$. Với $a, b \in \mathbb{Z}_p$, phần tử $\varepsilon_1^a\varepsilon_2^b$ nói chung không thuộc $F$, và nó không cho biết gì về các phần tử khả nghịch của $F$. Ta phải chứng tỏ rằng các vectơ $(\log\varepsilon_i)_v$ độc lập tuyến tính trên $\mathbb{Q}_p$. Giả thuyết đã được chứng minh khi $F$ là một mở rộng abel của $\mathbb{Q}$, nhờ một dạng $p$-adic của định lý Baker về lôgarit [@washington1997, Chương 5]. Trong trường hợp tổng quát, tính đến tháng 12 năm 2026 chưa có chứng minh nào đã được bình duyệt. Một bản thảo của OpenAI, đề ngày 8 tháng 12 năm 2026, tuyên bố giả thuyết cho mọi trường số và mọi số nguyên tố [@openai2026r], và lời giải này không dùng đến nó.
 :::
 
 ::: solution exr:lcdv-compute-index

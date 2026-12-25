@@ -20,7 +20,7 @@ title: Solutions
 :::
 
 ::: answer chk:gnc-partition
-1. The proof needs $F(H_l) \ge F(H_N) - \eta$, so the small balls that are taken must be at least as large for $F$ as the small balls that stay. For another choice the minimum in @eq:gnc-growth-condition could belong to a ball with a small $F$, and nothing would follow for the points of the rest.
+1. The proof needs $F(H_l) \ge F(H_N) - \eta$, so the small balls that are taken must be at least as large for $F$ as the small balls that stay, up to $\eta$. For another choice the minimum in @eq:gnc-growth-condition could belong to a ball with a small $F$, and nothing would follow for the points of the rest.
 2. The indices on a branch tend to $\infty$, so the diameters tend to $0$. There are finitely many distances, so from some level on all diameters are $0$. The sum then has finitely many terms.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Mặt chính quy
 source: content/G3-curves-and-surfaces/03-regular-surfaces/01-rsf-definition.md
-source_hash: "6d779859"
+source_hash: "eafa8aef"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Các nhà địa lý dùng vĩ độ và kinh độ. Đặt
 $$ \mathbf{x}(\theta, \varphi) = (\cos\varphi\cos\theta, \ \cos\varphi\sin\theta, \ \sin\varphi) , \qquad U = \{ 0 < \theta < 2\pi, \ -\pi/2 < \varphi < \pi/2 \} , $$ {#eq:rsf-spherical}
 với kinh độ $\theta$ và vĩ độ $\varphi$. Khi đó $\mathbf{x}_\theta \times \mathbf{x}_\varphi = \cos\varphi\,\mathbf{x}$, có độ dài $\cos\varphi > 0$ trên $U$. Ảnh là mặt cầu bỏ đi nửa đường tròn đóng $C = \{ (x, 0, z) \in S^2 : x \ge 0 \}$, chạy từ cực bắc đến cực nam. Ảnh này mở trong $S^2$, vì $C$ đóng trong $\mathbb{R}^3$.
 
-Nghịch đảo liên tục. Vĩ độ là $\varphi = \arcsin z$. Với kinh độ, một điểm nằm ngoài $C$ có $(x, y) = \rho(\cos\theta, \sin\theta)$ với $\rho > 0$, và $\theta \in (0, 2\pi)$ là góc không cắt dọc theo nửa trục $x$ dương:
+Nghịch đảo liên tục. Vĩ độ là $\varphi = \arcsin z$. Với kinh độ, một điểm nằm ngoài $C$ có $(x, y) = \rho(\cos\theta, \sin\theta)$ với $\rho > 0$, và $\theta \in (0, 2\pi)$ là góc có vết cắt dọc theo nửa trục $x$ dương:
 $$ \theta = \pi + 2\arctan\frac{y}{x - \rho} , \qquad \rho = \sqrt{x^2 + y^2} . $$
 Điểm $-(x, y)$ có góc $\theta - \pi \in (-\pi, \pi)$, và đây là công thức góc chia đôi cho nó. Mẫu số $x - \rho$ âm đúng khi nằm ngoài nửa mặt phẳng $\{ y = 0, \ x \ge 0 \}$, nên công thức liên tục trên tập mở của $\mathbb{R}^3$ nơi $x - \rho < 0$. Khi đó @lem:rsf-continuous-inverse áp dụng được. Một bản đồ thứ hai cùng dạng, với vết cắt ở phía bên kia, phủ $C$ bỏ đi hai cực, và một bản đồ nửa mặt cầu phủ hai cực. Hai cực là nơi mọi kinh tuyến gặp nhau, và không bản đồ nào thuộc dạng này chứa chúng, vì tại đó $\cos\varphi = 0$.
 

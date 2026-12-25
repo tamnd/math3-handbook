@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-set-theory/04-transfinite-recursion/summary.md
-source_hash: "7a9f5990"
+source_hash: "f80bb0a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{pred}_{R}(x)$ | tập các phần tử đứng trước x theo một quan hệ R | @sec:tfr-well-founded |
-| $\operatorname{rk}_{R}(x)$ | hạng của x trong một quan hệ bị chặn dưới tốt R | @sec:tfr-well-founded |
+| $\operatorname{pred}_{R}(x)$ | tập các phần tử đứng trước $x$ theo một quan hệ $R$ | @sec:tfr-well-founded |
+| $\operatorname{rk}_{R}(x)$ | hạng của $x$ trong một quan hệ bị chặn dưới tốt $R$ | @sec:tfr-well-founded |
 | $\pi$ | phép co Mostowski của một quan hệ bị chặn dưới tốt và ngoại diên | @sec:tfr-mostowski |

@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-gchl-opening.py in Vietnamese.
+'new reals again and again': 'số thực mới xuất hiện mãi'
+'no new real': 'không có số thực mới'
+alt:
+  f9-gchl-opening: "Một hình nón mở sang phải. Các đường cắt thẳng đứng đánh dấu các tầng omega, alpha, omega_1 và omega_2. Phần đến alpha được tô bóng và có nhãn L_alpha. Các chấm dọc theo đường giữa biểu diễn các số thực mới. Chúng xuất hiện thành từng nhóm, cả trước alpha và sau alpha, cho đến omega_1. Bên phải omega_1 không có chấm nào."

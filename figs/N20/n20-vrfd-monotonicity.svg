@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.66pt" height="157.97pt" viewBox="0 0 334.66 157.97">
 <!-- figure n20-vrfd-monotonicity from figs/N20/n20-vrfd-monotonicity.py, function draw; fig:vrfd-monotonicity -->
-<metadata id="m3-figure">{"name": "n20-vrfd-monotonicity", "source": "figs/N20/n20-vrfd-monotonicity.py", "function": "draw", "labels": ["fig:vrfd-monotonicity"], "sha256": "991d60aba1e2d3174c2b02ec6656d6ca86f866920fbc7b7ad28cbba516a79ffb"}</metadata>
+<metadata id="m3-figure">{"name": "n20-vrfd-monotonicity", "source": "figs/N20/n20-vrfd-monotonicity.py", "function": "draw", "labels": ["fig:vrfd-monotonicity"], "sha256": "991d60aba1e2d3174c2b02ec6656d6ca86f866920fbc7b7ad28cbba516a79ffb", "alt": "Three curves over r from 0 to 10. The curve of the plane is the horizontal line at height 1. The curve of the catenoid rises at once, reaches about 1.45 at r = 2 and then bends towards 2. The curve of the three half-planes stays at 1 up to r = 1 and then rises towards one and a half. Dashed lines mark the heights three halves and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

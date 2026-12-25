@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D3-graph-theory/02-general-matchings/summary.md
-source_hash: "703962b0"
+source_hash: "ea6f4bf0"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,5 +17,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{def}(G)$ | độ thiếu hụt của một đồ thị G, giá trị lớn nhất của odd(G - S) - \|S\| trên mọi tập đỉnh S | @sec:gmat-odd-components |
-| $\beta'(G)$ | số phủ cạnh của một đồ thị G, cỡ nhỏ nhất của một phủ cạnh | @sec:gmat-gallai-identities |
+| $\operatorname{def}(G)$ | độ thiếu hụt của một đồ thị $G$, giá trị lớn nhất của $\operatorname{odd}(G - S) - \lvert S \rvert$ trên mọi tập đỉnh $S$ | @sec:gmat-odd-components |
+| $\beta'(G)$ | số phủ cạnh của một đồ thị $G$, cỡ nhỏ nhất của một phủ cạnh | @sec:gmat-gallai-identities |

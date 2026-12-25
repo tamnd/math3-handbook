@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G12-lie-groups/09-weyl-formulas/solutions.md
-source_hash: "044b9c28"
+source_hash: "80519714"
 translator: agent
 reviewed_by: ""
 ---
@@ -135,7 +135,7 @@ Bây giờ cho $m = \frac13(a + 2b)$ là một số nguyên, và trước hết 
 :::
 
 ::: solution exr:wint-quotient-group
-Một biểu diễn của $G/Z$ cũng là một biểu diễn của $G$ mà trên đó $Z$ tác động như phép đồng nhất, với cùng các không gian con bất biến. Theo bổ đề Schur, $z \in Z$ tác động lên $V(\lambda)$ bởi một số. Theo @cor:mtor-center, $Z \subseteq T$, và trên một vectơ có trọng $\lambda$, số này là $e^\lambda(z)$. Vậy điều kiện là $e^\lambda = 1$ trên $Z$. Với tâm của $SU(3)$, đây là câu hỏi thứ ba trong phần tự kiểm tra của Mục 9.3: $a - b$ chia hết cho $3$. Các ví dụ nhỏ nhất là các số chiều $1$, $8$, $10$, $10$ và $27$.
+Một biểu diễn của $G/Z$ cũng là một biểu diễn của $G$ mà trên đó $Z$ tác động như phép đồng nhất, với cùng các không gian con bất biến. Theo bổ đề Schur, $z \in Z$ tác động lên $V(\lambda)$ bởi một số. Theo @cor:mtor-center, $Z \subseteq T$, và trên một vectơ có trọng $\lambda$, số này là $e^\lambda(z)$. Vậy điều kiện là $e^\lambda = 1$ trên $Z$. Với tâm của $SU(3)$, đây là câu hỏi thứ ba trong phần tự kiểm tra của Mục 9.3: $a - b$ chia hết cho $3$. Các ví dụ nhỏ nhất có các số chiều $1$, $8$, $10$, $10$ và $27$.
 :::
 
 ::: solution exr:wint-cartan-product

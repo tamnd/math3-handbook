@@ -2,4 +2,4 @@ title: "Varifolds and Allard's regularity theorem"
 budget: 44
 concepts: [varifold, rectifiable-varifold, varifold-first-variation, stationary-varifold, generalized-mean-curvature, area-monotonicity-formula, tilt-excess, allard-regularity-theorem]
 figures: [n20-vrfd-opening, n20-vrfd-zigzag, n20-vrfd-variation, n20-vrfd-monotonicity, n20-vrfd-excess, n20-vrfd-approximation, n20-vrfd-harmonic, n20-vrfd-decay, n20-vrfd-network]
-sources: [allard1972, simon1983a, delellis2018, maggi2012, dephilippisgasparettoschulze2024, dephilippisderosaghiraldin2018, brenadeciodelellis2025, brakke1978, taylor1976, almgren1968, michaelsimon1973, menne2013, young1951, plateau1873, pinkallpolthier1993, mathlib2026]
+sources: [allard1972, simon1983a, delellis2018, maggi2012, dephilippisgasparettoschulze2024, dephilippisderosaghiraldin2018, brenadeciodelellis2025, brakke1978, taylor1976, almgren1968, michaelsimon1973, menne2013, young1951, plateau1873, pinkallpolthier1993, mathlib2026, openai2026sa, openai2026sb]

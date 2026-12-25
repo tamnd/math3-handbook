@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F1-proofs/12-lean-proofs/notes.md
-source_hash: "69559275"
+source_hash: "2deb1891"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Leonardo de Moura khởi đầu Lean năm 2013, và thiết kế của Lean 4 đ
 
 ## Đi tiếp từ đây
 
-Mỗi tập sau của bộ sổ tay này có các phát biểu Lean cho các định lý của nó, và nhiều định lý trong đó có chứng minh Lean. Phụ lục “Đọc Lean như thế nào” của F1 tập hợp cú pháp mà chúng dùng. Các tactic của @sec:paper-to-lean đủ để đọc hầu hết các chứng minh ngắn. Các chứng minh dài hơn thêm những tactic như `linarith`, `positivity`, `field_simp` và `ext`, và mỗi tập giải thích một tactic mới ở chỗ nó được dùng lần đầu.
+Mỗi tập sau của bộ sổ tay này có các phát biểu Lean cho các định lý của nó, và nhiều định lý trong đó có chứng minh Lean. Các mục về Lean của F1 giới thiệu cú pháp mà chúng dùng. Các tactic của @sec:paper-to-lean đủ để đọc hầu hết các chứng minh ngắn. Các chứng minh dài hơn thêm những tactic như `linarith`, `positivity`, `field_simp` và `ext`, và mỗi tập giải thích một tactic mới ở chỗ nó được dùng lần đầu.
 
 Các phương pháp của nửa đầu chương này áp dụng cho mọi chứng minh trong mọi tập. Các lỗi của @sec:common-faults trở lại dưới những dạng mới. Trong N1, chia cho 0 trở thành chia cho một hàm có thể triệt tiêu, và lượng từ sai thứ tự trở thành sự khác nhau giữa liên tục và liên tục đều.
 

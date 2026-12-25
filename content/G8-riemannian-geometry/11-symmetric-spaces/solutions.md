@@ -123,7 +123,7 @@ By @eq:rsym-curvature $K = \langle -u, v \rangle = 1 - 3\operatorname{Re}((i\tau
 ::: solution exr:rsym-conjugate
 By @eq:rsym-curvature $R(Y, X)X = -[[Y, X], X] = -(\operatorname{ad} X)^2 Y$. The left side is symmetric in $Y$ by the symmetries of $R$. Write a Jacobi field along $\gamma$ as $J(t) = d(\exp tX)j(t)$ with $j(t) \in \mathfrak{p}$. The maps $d(\exp tX)$ are the parallel transport and keep $R$. So $j'' = (\operatorname{ad} X)^2 j$.
 
-In an eigenbasis $e_1, \dots, e_n$ of $\mathfrak{p}$ the solutions with $j(0) = 0$ are sums of $\sin(\lambda t)e_j$ for the eigenvalue $-\lambda^2$, of $te_j$ for $0$, and of $\sinh(\mu t)e_j$ for $\mu^2 > 0$. Only the first kind has zeros with $t > 0$, at $t = \frac{\pi m}{\lambda}$. The multiplicity of $\gamma(t)$ is the number of the $e_j$ with an eigenvalue $-\lambda^2 < 0$ and $\lambda t \in \pi\mathbb{Z}$.
+In an eigenbasis $e_1, \dots, e_N$ of $\mathfrak{p}$ the solutions with $j(0) = 0$ are sums of $\sin(\lambda t)e_j$ for the eigenvalue $-\lambda^2$, of $te_j$ for $0$, and of $\sinh(\mu t)e_j$ for $\mu^2 > 0$. Only the first kind has zeros with $t > 0$, at $t = \frac{\pi m}{\lambda}$. The multiplicity of $\gamma(t)$ is the number of the $e_j$ with an eigenvalue $-\lambda^2 < 0$ and $\lambda t \in \pi\mathbb{Z}$.
 
 For $S^n$ the eigenvalue $-1$ has multiplicity $n - 1$, and the conjugate points are at $\pi m$. For $\mathbb{C}P^n$ and $X = X_w$ the last solution gives the eigenvalue $-4$ on $iw$ and $-1$ on the $2n - 2$ directions with $v^*w = 0$. So the multiplicity is $1$ at $\frac{\pi}{2}, \frac{3\pi}{2}, \dots$ and $2n - 1$ at $\pi, 2\pi, \dots$. For the noncompact type the curvature is $\le 0$, which gives no negative eigenvalue and no conjugate point.
 :::

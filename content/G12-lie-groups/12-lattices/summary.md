@@ -8,7 +8,7 @@ title: Summary
 - Each lattice in $\mathbb{R}^n$ has a basis in the Siegel set (@thm:mahl-siegel). The Siegel set has finite volume, so $SL(n, \mathbb{Z})$ is a lattice in $SL(n, \mathbb{R})$ (@thm:mahl-finite-volume).
 - A set of unimodular lattices has a compact closure exactly if their nonzero vectors have a common positive lower bound for the length (@thm:mahl-mahler).
 - The mean of $\sum_{v \ne 0} f(v)$ over all unimodular lattices is $\int f$, and for primitive vectors it is $\int f/\zeta(n)$ (@thm:mahl-siegel-formula). For $n = 2$ and $r \le 1$ a vector shorter than $r$ occurs with the probability $3r^2/\pi$ (@eq:mahl-short).
-- If an integral quadratic form has no zero in $\mathbb{Z}^n$ except $0$, then its integer points are a cocompact lattice in its group (@thm:mahl-anisotropic).
+- If an integral quadratic form has no zero in $\mathbb{Z}^n$ except $0$, then the integer points of its group are a cocompact lattice in the group (@thm:mahl-anisotropic).
 - $\alpha$ is badly approximable exactly if the orbit $g_t\Lambda_\alpha$, $t \ge 0$, is bounded in $X_2$ (@thm:mahl-dani).
 
 ## Symbols

@@ -21,7 +21,7 @@ Let $M \subset \mathbb{R}^3$ be the cone $\{ x_3 = |x| \cos \beta \}$ with the h
 :::
 
 ::: exercise exr:vrfd-line {level=2}
-Let $m = n = 1$ and let $V$ be a stationary varifold in the interval $U$. Show that $V = \mathbf{v}(U, c)$ with a constant $c \ge 0$.
+Let $m = n = 1$ and let $V$ be a stationary varifold in the interval $U$. Show that $V = 0$ or $V = \mathbf{v}(U, c)$ with a constant $c > 0$.
 :::
 
 ::: exercise exr:vrfd-far-line {level=2}

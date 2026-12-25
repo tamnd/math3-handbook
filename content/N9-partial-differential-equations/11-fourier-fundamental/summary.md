@@ -16,11 +16,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $P(\partial)$ | the differential operator with the constant coefficients of the polynomial P | @sec:pfs-opening |
-| $\Box$ | the wave operator with speed 1, the second derivative in t minus the Laplacian in x | @sec:pfs-wave |
-| $S_t(\xi)$ | sin(2 pi t\|xi\|)/(2 pi\|xi\|), the transform of the wave kernel, as S_t(xi) | @sec:pfs-wave |
-| $W_t$ | the wave kernel at the time t, a positive measure on R^n, as W_t | @sec:pfs-wave |
+| $P(\partial)$ | the differential operator with the constant coefficients of the polynomial $P$ | @sec:pfs-opening |
+| $\Box$ | the wave operator with speed 1, the second derivative in $t$ minus the Laplacian in $x$ | @sec:pfs-wave |
+| $S_t(\xi)$ | $\sin(2\pi t \lvert \xi \rvert)/(2\pi \lvert \xi \rvert)$, the transform of the wave kernel | @sec:pfs-wave |
+| $W_t$ | the wave kernel at the time $t$, a positive measure on $\mathbb{R}^n$ | @sec:pfs-wave |
 | $W$ | the forward fundamental solution of the wave operator | @sec:pfs-wave |
-| $E_k$ | the outgoing solution exp(ik\|x\|)/(4 pi\|x\|) of the Helmholtz equation with a point source, as E_k | @sec:pfs-helmholtz |
-| $P_m$ | the part of degree m of a polynomial P of degree m, as P_m | @sec:pfs-malgrange |
-| $\omega(k)$ | the frequency of a plane wave with the wave vector k, as omega(k) | @sec:pfs-dispersion |
+| $E_k$ | the outgoing solution $e^{ik \lvert x \rvert}/(4\pi \lvert x \rvert)$ of the Helmholtz equation with a point source | @sec:pfs-helmholtz |
+| $P_m$ | the part of degree $m$ of a polynomial $P$ of degree $m$ | @sec:pfs-malgrange |
+| $\omega(k)$ | the frequency of a plane wave with the wave vector $k$ | @sec:pfs-dispersion |

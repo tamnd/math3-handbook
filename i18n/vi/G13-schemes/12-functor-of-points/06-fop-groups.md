@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ nhóm"
 source: content/G13-schemes/12-functor-of-points/06-fop-groups.md
-source_hash: "b470bf80"
+source_hash: "989ff39f"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Trên một trường đặc số $p$, lược đồ $\mu_p = \operatorname{Spec
 Cho $k$ là một trường đặc số $0$ và $G$ là một lược đồ nhóm kiểu hữu hạn địa phương trên $k$. Khi đó $G$ trơn trên $k$.
 :::
 
-Bạn có thể đọc một chứng minh trong [@stacksproject2026, Tag 047N]. Ý tưởng là các phép tịnh tiến dời $e$ đến mọi điểm khác, nên bó các vi phân là tự do, và trong đặc số $0$ một bó vi phân tự do cho tính trơn. Vậy một hệ phương trình đa thức trên $\mathbb{Q}$ có các nghiệm tạo thành một nhóm trong mọi $\mathbb{Q}$-đại số thì xác định một lược đồ trơn. Ta không phải tính một đạo hàm nào.
+Bạn có thể đọc một chứng minh trong [@stacksproject2026, Tag 047N]. Ý tưởng là sau khi đổi cơ sở lên một bao đóng đại số của $k$, các phép tịnh tiến dời $e$ đến mọi điểm đóng khác, nên bó các vi phân là tự do, và trong đặc số $0$ một bó vi phân tự do cho tính trơn. Vậy một hệ phương trình đa thức trên $\mathbb{Q}$ có các nghiệm tạo thành một nhóm trong mọi $\mathbb{Q}$-đại số thì xác định một lược đồ trơn. Ta không phải tính một đạo hàm nào.
 
 Không gian tiếp xúc $T_eG$ của một lược đồ nhóm trên $k$ là một không gian vectơ, và theo @ex:fop-tangent-groups nó gồm mọi ma trận với $\operatorname{GL}_n$. Hoán tử của các ma trận cũng đến từ nhóm, và nó làm cho $T_eG$ thành một đại số Lie (A9).
 

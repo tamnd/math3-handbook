@@ -14,8 +14,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $r_A$ | the return time to the set A | @sec:prc-return |
-| $T_A$ | the induced transformation of T on A | @sec:prc-return |
+| $r_A$ | the return time to the set $A$ | @sec:prc-return |
+| $T_A$ | the induced transformation of $T$ on $A$ | @sec:prc-return |
 | $\mu_A$ | the measure $\mu$ on $A$, divided by $\mu(A)$ | @sec:prc-return |
-| $R_A$ | the set of the times at which a part of A of positive measure is back in A | @sec:prc-return-bounds |
-| $W(r, k)$ | the van der Waerden number for r colors and k terms | @sec:prc-vdw |
+| $R_A$ | the set of the times at which a part of $A$ of positive measure is back in $A$ | @sec:prc-return-bounds |
+| $W(r, k)$ | the van der Waerden number for $r$ colors and $k$ terms | @sec:prc-vdw |

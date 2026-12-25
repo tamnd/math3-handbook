@@ -17,7 +17,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $N_p$ | the norm of H on the space with exponent p | @sec:hht-riesz |
+| $N_p$ | the norm of $H$ on the space with exponent $p$ | @sec:hht-riesz |
 | $H_\varepsilon f$ | the truncated transform | @sec:hht-truncations |
 | $H^* f$ | the maximal Hilbert transform | @sec:hht-truncations |
 | $\tilde f$ | the periodic conjugate function | @sec:hht-fourier |

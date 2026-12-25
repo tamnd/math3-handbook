@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G8-riemannian-geometry/11-symmetric-spaces/solutions.md
-source_hash: "f25033be"
+source_hash: "8c555341"
 translator: agent
 reviewed_by: ""
 ---
@@ -127,7 +127,7 @@ Theo @eq:rsym-curvature, $K = \langle -u, v \rangle = 1 - 3\operatorname{Re}((i\
 ::: solution exr:rsym-conjugate
 Theo @eq:rsym-curvature, $R(Y, X)X = -[[Y, X], X] = -(\operatorname{ad} X)^2 Y$. Vế trái, xem như một ánh xạ theo $Y$, là đối xứng do các tính đối xứng của $R$. Viết một trường Jacobi dọc theo $\gamma$ dưới dạng $J(t) = d(\exp tX)j(t)$ với $j(t) \in \mathfrak{p}$. Các ánh xạ $d(\exp tX)$ là phép vận chuyển song song và bảo toàn $R$. Vậy $j'' = (\operatorname{ad} X)^2 j$.
 
-Trong một cơ sở riêng $e_1, \dots, e_n$ của $\mathfrak{p}$, các nghiệm với $j(0) = 0$ là tổng của các hàm thuộc ba loại: $\sin(\lambda t)e_j$ ứng với trị riêng $-\lambda^2$, $te_j$ ứng với $0$, và $\sinh(\mu t)e_j$ ứng với $\mu^2 > 0$. Chỉ loại thứ nhất có không điểm với $t > 0$, tại $t = \frac{\pi m}{\lambda}$. Bội của $\gamma(t)$ là số các $e_j$ có trị riêng $-\lambda^2 < 0$ và $\lambda t \in \pi\mathbb{Z}$.
+Trong một cơ sở riêng $e_1, \dots, e_N$ của $\mathfrak{p}$, các nghiệm với $j(0) = 0$ là tổng của các hàm thuộc ba loại: $\sin(\lambda t)e_j$ ứng với trị riêng $-\lambda^2$, $te_j$ ứng với $0$, và $\sinh(\mu t)e_j$ ứng với $\mu^2 > 0$. Chỉ loại thứ nhất có không điểm với $t > 0$, tại $t = \frac{\pi m}{\lambda}$. Bội của $\gamma(t)$ là số các $e_j$ có trị riêng $-\lambda^2 < 0$ và $\lambda t \in \pi\mathbb{Z}$.
 
 Với $S^n$, trị riêng $-1$ có bội $n - 1$, và các điểm liên hợp ở $\pi m$. Với $\mathbb{C}P^n$ và $X = X_w$, lời giải trước cho trị riêng $-4$ trên $iw$ và $-1$ trên $2n - 2$ phương với $v^*w = 0$. Vậy bội là $1$ tại $\frac{\pi}{2}, \frac{3\pi}{2}, \dots$ và là $2n - 1$ tại $\pi, 2\pi, \dots$. Với kiểu không compact, độ cong $\le 0$, nên không có trị riêng âm và không có điểm liên hợp.
 :::

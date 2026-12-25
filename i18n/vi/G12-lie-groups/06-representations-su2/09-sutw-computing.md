@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/G12-lie-groups/06-representations-su2/09-sutw-computing.md
-source_hash: "10422380"
+source_hash: "ae725faa"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Theo @eq:sutw-basis, $W$ là ánh xạ $p \mapsto \frac{1}{\sqrt m}\big( w_1\fra
 Đầu vào: $m \ge 0$ và $g$ với các phần tử $a$, $b$ như trong @eq:sutw-element. Đầu ra: $D^m(g)$.
 
 1. Cho $D$ là ma trận $(1)$ cỡ $1 \times 1$.
-2. Với $n = 1, \dots, m$, cho $D'$ là ma trận $0$ cỡ $(n+1) \times (n+1)$. Với mỗi phần tử $x = D_{jk}/n$, cộng
+2. Với $n = 1, \dots, m$, cho $D'$ là ma trận $0$ cỡ $(n+1) \times (n+1)$. Với mỗi phần tử $D_{jk}$, đặt $x = D_{jk}/n$ và cộng
 $$ \begin{aligned} & \sqrt{(n-j)(n-k)}\,ax \text{ vào } D'_{j,k} , & & \sqrt{(n-j)(k+1)}\,bx \text{ vào } D'_{j,k+1} , \\ & -\sqrt{(j+1)(n-k)}\,\bar bx \text{ vào } D'_{j+1,k} , & & \sqrt{(j+1)(k+1)}\,\bar ax \text{ vào } D'_{j+1,k+1} . \end{aligned} $$
 Sau đó thay $D$ bằng $D'$.
 3. Trả về $D$.
