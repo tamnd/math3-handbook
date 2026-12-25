@@ -14,6 +14,6 @@ The volume F11 studies the Borel and the projective sets, and the volume F16 stu
 
 ## Other books
 
-The book [@kechris1995] is the standard text on Borel and analytic sets and their games. The book [@moschovakis2009] goes on to the projective sets and determinacy, and it tells the history in detail. For the way from large cardinals to determinacy see [@kanamori2003, Chapter 6]. Measure and category stand side by side in [@oxtoby1980].
+The book [@kechris1995] is the standard text on Borel and analytic sets and their games. The book [@moschovakis2009] goes on to the projective sets and determinacy, and it tells the history in detail. For the way from large cardinals to determinacy see [@kanamori2003, Chapter 6]. Shorter treatments are [@jech2003, Chapters 11, 25 and 33]. Measure and category stand side by side in [@oxtoby1980].
 
 Mathlib has analytic sets as `MeasureTheory.AnalyticSet`, Lusin's separation theorem as `MeasureTheory.AnalyticSet.measurablySeparable`, and Suslin's theorem as `MeasureTheory.AnalyticSet.measurableSet_of_compl` [@mathlib2026]. A set with the property of Baire is there a `BaireMeasurableSet`. The perfect set theorem is there for closed sets. Sven Manthe formalized the proof of Borel determinacy in Lean [@manthe2026].
