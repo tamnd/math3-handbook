@@ -108,7 +108,7 @@ The padding attack in the form of Vaudenay [@vaudenay2002]. Let a block have $b$
 :::
 
 ::: exercise exr:symc-wide-trail {level=4 source=daemen2002}
-The wide trail design of Daemen and Rijmen [@daemen2002]. A state has $r$ rows and $C$ columns of bytes, and $r \ge 2$. A round applies a bijective S-box to each byte, moves the bytes by a fixed permutation $\pi$ of the $rC$ places, multiplies each column by an invertible matrix $A$ with branch number $B$, and adds a round key. Suppose that $\pi$ takes the $r$ bytes of each column to $r$ different columns.
+The wide trail design of Daemen and Rijmen [@daemen2002]. A state has $r$ rows and $C$ columns of bytes, and $r \ge 2$. A round applies a bijective S-box to each byte and moves the bytes by a fixed permutation $\pi$ of the $rC$ places. Then it multiplies each column by an invertible matrix $A$ with branch number $B$ and adds a round key. Suppose that $\pi$ takes the $r$ bytes of each column to $r$ different columns.
 
 1. Why must $C \ge r$ hold? Show that also $\pi^{-1}$ takes the bytes of each column to different columns.
 2. Prove that each trail over four rounds with a difference other than 0 has at least $B^2$ active S-boxes.
