@@ -1,2 +1,3 @@
 # The labels of figs/P6/p6-itoi-elementary.py in Vietnamese.
-alt: 'Hai khung. Khung thứ nhất vẽ một hàm bậc thang: giá trị 1 trên nửa đầu của đoạn từ 0 đến 1, và giá trị -1 trên nửa sau, với các chấm rỗng ở đầu trái của các bậc và các chấm đặc ở đầu phải. Khung thứ hai vẽ một quỹ đạo Brown xuống dưới 0 trước thời điểm 1/2, và tích phân. Hai đường cong trùng nhau cho tới thời điểm 1/2, rồi chuyển động như hai ảnh gương của nhau qua đường nằm ngang nét đứt đi qua giá trị tại 1/2.'
+alt:
+  p6-itoi-elementary: "Hai khung. Khung thứ nhất vẽ một hàm bậc thang: giá trị 1 trên nửa đầu của đoạn từ 0 đến 1, và giá trị -1 trên nửa sau, với các chấm rỗng ở đầu trái của các bậc và các chấm đặc ở đầu phải. Khung thứ hai vẽ một quỹ đạo Brown xuống dưới 0 trước thời điểm 1/2, và tích phân. Hai đường cong trùng nhau cho tới thời điểm 1/2, rồi chuyển động như hai ảnh gương của nhau qua đường nằm ngang nét đứt đi qua giá trị tại 1/2."
