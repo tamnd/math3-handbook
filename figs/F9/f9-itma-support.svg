@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.6pt" height="96.21pt" viewBox="0 0 356.6 96.21">
 <!-- figure f9-itma-support from figs/F9/f9-itma-support.py, function support; fig:itma-support -->
-<metadata id="m3-figure">{"name": "f9-itma-support", "source": "figs/F9/f9-itma-support.py", "function": "support", "labels": ["fig:itma-support"], "sha256": "1e9c13360de73d61705a3b55cd26f215614593ed826e14a9e6a81291d393c9a2", "alt": "Four rows of small open circles, one row for each condition. The filled circles are the support. In all four rows the places 1 and 3 are filled, and two shaded columns mark them as the root R. A dashed vertical line, beta, stands to the right of the root. The other filled circles are in different columns in different rows."}</metadata>
+<metadata id="m3-figure">{"name": "f9-itma-support", "source": "figs/F9/f9-itma-support.py", "function": "support", "labels": ["fig:itma-support"], "sha256": "fad3b83ae801b9d3779d9d94b73607226e9466cd3c80812e570d3e2cbf1e1f02", "alt": "Four rows of small open circles, one row for each condition. The filled circles are the support. In all four rows the places 1 and 3 are filled, and two shaded columns mark them as the root R. A dashed vertical line, beta, stands to the right of the root. The other filled circles are in different columns in different rows. A solid line, alpha, stands at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

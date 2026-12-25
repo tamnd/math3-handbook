@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.06pt" height="112.28pt" viewBox="0 0 360.06 112.28">
 <!-- figure f9-itma-iteration from figs/F9/f9-itma-iteration.py, function iteration; fig:itma-iteration -->
-<metadata id="m3-figure">{"name": "f9-itma-iteration", "source": "figs/F9/f9-itma-iteration.py", "function": "iteration", "labels": ["fig:itma-iteration"], "sha256": "753770caa75ff5af79a57afa728f547c53dea7bc148ad88def6c595ebe526ed4", "alt": "A region that grows from left to right, cut by five vertical lines. They are the models M, M[G_1], M[G_beta], M[G_(beta + 1)] and M[G_kappa], with the steps 0, 1, beta, beta + 1 and kappa below. An arrow with the label H_beta goes from the third to the fourth. A point, a real x, lies on the line of M[G_beta] outside of the height of M[G_1], and a dashed line joins it to the last model."}</metadata>
+<metadata id="m3-figure">{"name": "f9-itma-iteration", "source": "figs/F9/f9-itma-iteration.py", "function": "iteration", "labels": ["fig:itma-iteration"], "sha256": "a9826730b4471ddcc145bff873150c92d124826387d22576f462accfd8356145", "alt": "A region that grows from left to right, cut by five vertical lines. They are the models M, M[G_1], M[G_beta], M[G_(beta + 1)] and M[G_kappa], with the steps 0, 1, beta, beta + 1 and kappa below. An arrow with the label H_beta goes from the third to the fourth. A point with the words a real lies on the line of M[G_beta], higher than the top of the line of M[G_1]. A dashed line joins it to a point on the last line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
