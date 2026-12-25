@@ -57,7 +57,7 @@ and the infinite product over $n$ converges absolutely.
 :::
 
 ::: proof
-*Convergence.* The polynomials $\prod_i (n + a_i)$ and $\prod_i (n + b_i)$ in $n$ have the same coefficients of $n^r$ and of $n^{r-1}$. So their difference has a degree of at most $r - 2$ (it is 0 for $r = 1$), and the factor number $n$ is $1 + c_n$ with $|c_n| \le C/n^2$ for $n \ge 1$ and a constant $C$ that depends on the $a_i$ and $b_i$. The product converges absolutely (@thm:ent-product-convergence).
+*Convergence.* The polynomials $\prod_i (n + a_i)$ and $\prod_i (n + b_i)$ in $n$ have the same coefficients of $n^r$ and of $n^{r-1}$. So their difference has a degree of at most $r - 2$ (it is 0 for $r = 1$). The factor number $n$ is $1 + c_n$ with $|c_n| \le C/n^2$ for $n \ge 1$ and a constant $C$ that depends on the $a_i$ and $b_i$. The product converges absolutely (@thm:ent-product-convergence).
 
 *The value.* For each $w \in \mathbb{C}$, the limit formula of Gauss (@eq:gz-gauss) gives
 $$ \frac{1}{N! \, N^w} \prod_{n=0}^{N} (n + w) \longrightarrow \frac{1}{\Gamma(w)} \qquad (N \to \infty) . $$ {#eq:gmfn-gauss-inverse}

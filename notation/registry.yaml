@@ -9296,6 +9296,8 @@ symbols:
         meaning: the correction term with index k in the Euler-Maclaurin formula for zeta(s) with the cut N, as T_k(s, N)
       - scope: T3/04-characters-l-functions
         meaning: the correction term with index k in the Euler-Maclaurin formula for the Hurwitz zeta function, as T_k(s, x)
+      - scope: N23/01-gamma-and-beta
+        meaning: 'the sum of j^{-k} over the integers j >= c, as T_k(c)'
   # F5 Computability, Chapter 5
   - latex: '. \to_\beta .'
     meaning: one step of β-reduction
@@ -16146,7 +16148,4 @@ symbols:
   - latex: 'B_p^d'
     meaning: 'the set of all x in \mathbb{R}^d for which the sum of |x_i|^p is at most 1'
     concept: dirichlet-simplex-integral
-    volume: N23
-  - latex: 'T_k(c)'
-    meaning: 'the sum of j^{-k} over the integers j >= c'
     volume: N23
