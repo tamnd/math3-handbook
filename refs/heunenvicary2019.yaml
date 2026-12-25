@@ -1,0 +1,10 @@
+key: heunenvicary2019
+type: book
+authors: [Chris Heunen, Jamie Vicary]
+title: Categories for Quantum Theory
+publisher: Oxford University Press
+year: 2019
+isbn: 978-0-19-873962-3
+doi: 10.1093/oso/9780198739623.001.0001
+open: false
+note: A course on monoidal categories in which string diagrams are the main tool, with dual objects, monoids and Frobenius algebras, and examples from quantum information.

@@ -1,0 +1,3 @@
+# The alt text of figs/D7/d7-hcon-counts.py in Vietnamese.
+alt:
+  d7-hcon-counts: "Các điểm ứng với n từ 2 đến 7. Các điểm tô đặc bắt đầu ở độ cao 1 và đi xuống đến khoảng 0.81. Các điểm rỗng trùng với các điểm tô đặc cho đến n = 4, sau đó thấp hơn một chút, và điểm cuối cùng ở độ cao khoảng 0.79. Một đường nét đứt nằm ngang có độ cao một phần hai."

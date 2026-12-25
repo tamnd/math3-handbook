@@ -1,0 +1,12 @@
+key: etingof2015
+type: book
+authors: [Pavel Etingof, Shlomo Gelaki, Dmitri Nikshych, Victor Ostrik]
+title: Tensor Categories
+publisher: American Mathematical Society
+series: Mathematical Surveys and Monographs 205
+year: 2015
+isbn: 978-1-4704-2024-6
+doi: 10.1090/surv/205
+url: https://math.mit.edu/~etingof/egnobookfinal.pdf
+open: true
+note: The standard book on monoidal, rigid, braided and fusion categories over a field, with fibre functors and reconstruction. A PDF is on the page of the first author.
