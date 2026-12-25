@@ -19,14 +19,14 @@ The second property says that the receiver gets $\bot$ for each ciphertext that 
 ## Encrypt, then authenticate
 
 There are three ways to put a cipher and a code together. Let $k_E$ be a key of the cipher and $k_M$ a key of the code, drawn independently. In encrypt-then-MAC the sender computes
-$$ c \leftarrow \mathrm{Enc}(k_E, m), \qquad t = \mathrm{Mac}_{k_M}(c) , $$ {#eq:hmsg-encrypt-then-mac}
+$$ c \leftarrow \mathrm{Enc}(k_E, m), \qquad t = \mathrm{Mac}_{k_M}(c) , $$ {#eq:hmsg-etm-scheme}
 and sends $(c, t)$. The receiver returns $\bot$ if $\mathrm{Vrfy}_{k_M}(c, t) = 0$, and $\mathrm{Dec}(k_E, c)$ otherwise. So the tag protects the ciphertext, and the receiver decrypts only after the check. In encrypt-and-MAC the sender sends $\mathrm{Enc}(k_E, m)$ and $\mathrm{Mac}_{k_M}(m)$. In MAC-then-encrypt it sends $\mathrm{Enc}(k_E, m \,\|\, \mathrm{Mac}_{k_M}(m))$. Only the first order works for each cipher with chosen-plaintext security and each strongly unforgeable code.
 
 ::: theorem thm:hmsg-encrypt-then-mac (Encrypt-then-MAC)
 Let a cipher with chosen-plaintext security be given, with $\mathrm{Dec}(k_E, \mathrm{Enc}(k_E, m)) = m$ for all keys and messages. Let a strongly unforgeable code be given whose messages are the ciphertexts. Then encrypt-then-MAC with independent keys gives authenticated encryption and has chosen-ciphertext security.
 
 In detail, let $\mathcal{A}$ be an adversary in the game with chosen ciphertexts that makes $q_d$ decryption queries. Then there are an adversary $\mathcal{B}$ against the cipher in the game with chosen plaintexts and a forger $\mathcal{F}$ in the strong game of @def:hmsg-unforgeable, each with about the time of $\mathcal{A}$, such that
-$$ \mathrm{Adv}(\mathcal{A}) \le \mathrm{Adv}(\mathcal{B}) + q_d \Pr[\mathcal{F} \text{ wins}] . $$ {#eq:hmsg-encrypt-then-mac}
+$$ \mathrm{Adv}(\mathcal{A}) \le \mathrm{Adv}(\mathcal{B}) + q_d \Pr[\mathcal{F} \text{ wins}] . $$ {#eq:hmsg-etm-bound}
 For each adversary $\mathcal{A}'$ in the game of forged ciphertexts there is a forger $\mathcal{F}'$ in the strong game with $\Pr[\mathcal{A}' \text{ wins}] \le \Pr[\mathcal{F}' \text{ wins}]$.
 :::
 
@@ -45,7 +45,7 @@ $$ \Bigl\lvert \Pr\nolimits_0[b' = b] - \tfrac12 \Bigr\rvert \le \Bigl\lvert \Pr
 Chosen-ciphertext security includes chosen-plaintext security, since the adversary may send no decryption query. So the scheme gives authenticated encryption.
 :::
 
-The proof uses each assumption once. The strong form is needed: if $(c, t')$ with $t' \ne t$ were valid for the challenge $(c, t)$, then $\mathcal{A}$ could ask for the decryption of $(c, t')$ and read $m_b$. The keys must be independent, since $\mathcal{B}$ draws $k_M$ and $\mathcal{F}$ draws $k_E$. Boneh and Shoup give an example of a good cipher and a good code that fail together under one shared key [@bonehshoup2023, Exercise 9.8], and they prove the same theorem in two steps, with authenticated encryption in the middle [@bonehshoup2023, Theorems 9.1 and 9.2].
+The proof uses each assumption once. The strong form is needed: if $(c, t')$ with $t' \ne t$ were valid for the challenge $(c, t)$, then $\mathcal{A}$ could ask for the decryption of $(c, t')$ and read $m_b$. The keys must be independent, since $\mathcal{B}$ draws $k_M$ and $\mathcal{F}$ draws $k_E$. Boneh and Shoup give an example of a good cipher and a good code that fail together under one shared key [@bonehshoup2023, Exercise 9.8]. They prove the same theorem in two steps, with authenticated encryption in the middle [@bonehshoup2023, Theorems 9.1 and 9.2].
 
 The other two orders fail in general. If the code is deterministic, the tag $\mathrm{Mac}_{k_M}(m)$ of encrypt-and-MAC shows whether two messages are equal, and the cipher loses chosen-plaintext security (@exr:hmsg-encrypt-and-mac). In MAC-then-encrypt the receiver must decrypt before it can check, and with CBC mode and padding a padding oracle reads the messages again (@exr:hmsg-mac-then-encrypt). With counter mode as the cipher, MAC-then-encrypt is secure [@bonehshoup2023, Section 9.4], but this needs a separate proof for each cipher.
 
@@ -65,7 +65,7 @@ Input: a key $K$ of the block cipher, a nonce $N$ of 96 bits, a header $A$ and a
 1. Compute the point $H = E_K(0^{128})$.
 2. Let $J_0 = N \,\|\, 0^{31} \,\|\, 1$.
 3. Encrypt $m$ in counter mode, with the counter blocks $J_0 + 1, J_0 + 2, \ldots$, where $+$ adds modulo $2^{32}$ to the last 32 bits. The last block of the pad is cut to the length of the last block of $m$. Call the result $c$.
-4. Fill $A$ and $c$ with zero bits up to whole blocks, and let $X = X_1 \,\|\, \cdots \,\|\, X_r$ be the filled $A$, then the filled $c$, then one block with the lengths of $A$ and of $c$ in bits, each written with 64 bits.
+4. Fill $A$ and $c$ with zero bits up to whole blocks. Let $X = X_1 \,\|\, \cdots \,\|\, X_r$ be the filled $A$, then the filled $c$, then one block with the lengths of $A$ and of $c$ in bits, each written with 64 bits.
 5. Compute $S = X_1 H^r + X_2 H^{r-1} + \cdots + X_r H$ in $\mathbb{F}_{2^{128}}$, by Horner's rule: $Y_0 = 0^{128}$ and $Y_i = (Y_{i-1} \oplus X_i) \cdot H$, so that $S = Y_r$.
 6. Return $c$ and $T = E_K(J_0) \oplus S$.
 
@@ -118,7 +118,7 @@ func GCMSeal(key, nonce, header, m []byte) (c []byte, tag [16]byte) {
 }
 ```
 
-Step 5 is the message polynomial of Section 4.2, evaluated at the point $H$, and Step 6 adds the pad $E_K(J_0)$. This is the code of Wegman and Carter with a nonce: the point stays the same for all messages under one key, and the pad is new for each nonce. The counter blocks of Step 3 start at $J_0 + 1$, so for the message lengths that the standard allows, the blocks that encrypt the message differ from $J_0$ and from $0^{128}$, the inputs that give the pad and the point [@bonehshoup2023, Section 9.7].
+Step 5 evaluates a message polynomial like that of Section 4.2 at the point $H$, with the block of lengths in place of the length block, and Step 6 adds the pad $E_K(J_0)$. This is the code of Wegman and Carter with a nonce: the point stays the same for all messages under one key, and the pad is new for each nonce. The counter blocks of Step 3 start at $J_0 + 1$. So for the message lengths that the standard allows, the blocks that encrypt the message differ from $J_0$ and from $0^{128}$, the inputs that give the pad and the point [@bonehshoup2023, Section 9.7].
 
 ::: example ex:hmsg-gcm-zero (GCM with the zero key)
 Take AES-128 with the key $K = 0^{128}$, the nonce $N = 0^{96}$ and no header. The program gives $H = E_K(0^{128}) = \texttt{66e94bd4ef8a2c3b884cfa59ca342b2e}$ and $E_K(J_0) = \texttt{58e2fccefa7e3061367f1d57a4e7455a}$.
@@ -136,9 +136,9 @@ The second scheme uses the stream cipher ChaCha20 of @alg:symc-chacha20, with a 
 
 - The block of ChaCha20 with the counter 0 gives a key of 32 bytes for the code. Its first 16 bytes are the point $r$, after 22 fixed bits of $r$ are set to zero. The other 16 bytes are the pad $s$.
 - The blocks with the counters $1, 2, \ldots$ encrypt the message to $c$.
-- The input of the code is $A$, filled with zero bytes to a multiple of 16 bytes, then $c$, filled in the same way, then the lengths of $A$ and $c$ in bytes, each in 8 bytes.
+- The input of the code is $A$, filled with zero bytes to a multiple of 16 bytes, then $c$, filled in the same way. Then come the lengths of $A$ and $c$ in bytes, each in 8 bytes.
 
-Poly1305 cuts its input into blocks of 16 bytes, the last one maybe shorter. It reads each block as a number with the least significant byte first, and it adds one bit just above the highest byte. This gives numbers $n_1, \ldots, n_q$. The tag is
+Poly1305 cuts its input into blocks of 16 bytes, the last one maybe shorter. It reads each block as a number with the least significant byte first, and it adds one bit directly above the highest byte. This gives numbers $n_1, \ldots, n_q$. The tag is
 $$ T = \Bigl( \bigl( n_1 r^q + n_2 r^{q-1} + \cdots + n_q r \bigr) \bmod p \; + \; s \Bigr) \bmod 2^{128} , $$ {#eq:hmsg-poly1305}
 written with 16 bytes. The added bit plays the part of the length block of Section 4.2: a block that ends in zero bytes and a shorter block give different numbers. Here the point $r$ and the pad $s$ are both new for each nonce. So each key of the code serves one message only, as in @thm:hmsg-carter-wegman. GCM keeps its point for the life of the key, and ChaCha20-Poly1305 does not.
 
