@@ -7,7 +7,7 @@ budget: 475
 prerequisites: [P1, N3]
 lean_lib: P5
 chapters:
-  - 01-entropy
+  - 01-entropy-chain-rule
   - 02-divergence-information
   - 03-entropy-inequalities
   - 04-equipartition
@@ -20,6 +20,6 @@ chapters:
   - 11-rate-distortion
   - 12-multiuser-channels
 source: content/P5-information-theory/volume.yaml
-source_hash: "e55ff633"
+source_hash: "44ed91b1"
 translator: agent
 reviewed_by: ""
