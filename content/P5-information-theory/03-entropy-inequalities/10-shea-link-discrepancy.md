@@ -2,7 +2,7 @@
 title: Partial colorings in D4
 ---
 
-## Partial colorings with entropy {#sec:shea-link-discrepancy link=D4}
+## Partial colorings with entropy {#sec:shea-link-partial-coloring link=D4}
 
 D4 colors the elements $1, \ldots, n$ with $+1$ and $-1$ such that each of many sets gets nearly the same number of both signs. An important step gives a [[partial-coloring|partial coloring]]: at least a fixed part of the elements has a sign, and the others have 0. The step takes two colorings with nearly the same sums on all sets, and half of their difference is a partial coloring. So D4 needs many colorings whose sums lie in the same small boxes. Its @prop:dsc-box-count finds them with weights and a count.
 

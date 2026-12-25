@@ -2,7 +2,7 @@
 title: Union-closed families in D7
 ---
 
-## Entropy of a union {#sec:shea-link-union-closed link=D7}
+## Entropy of a union {#sec:shea-link-union-entropy link=D7}
 
 A [[union-closed-family|union-closed family]] is a finite family $\mathcal{F}$ of finite sets that contains $A \cup B$ for all $A, B \in \mathcal{F}$. Frankl's conjecture says that some element lies in at least half of the sets, if $\mathcal{F}$ contains a set that is not empty. In 2022 Justin Gilmer found the first bound that does not depend on the family: some element lies in at least 1 percent of the sets [@gilmer2022]. D7 proves this with the better constant $\psi = \frac{3 - \sqrt5}2 = 0.382$ (@thm:sunf-gilmer).
 

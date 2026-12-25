@@ -6,10 +6,6 @@ An [[independent-set|independent set]] of a graph is a set of vertices with no e
 
 Let us fix that each vertex has $d$ neighbours. The cube of @fig:shea-cube has 8 vertices and $d = 3$. A program finds 35 independent sets. The graph $K_{3,3}$ has only 6 vertices. Its independent sets are the subsets of one side, so there are $8 + 8 - 1 = 15$, since the empty set belongs to both sides. Two graphs with a different number of vertices need a common measure. For $N$ vertices we compare the numbers $i(G)^{1/N}$, where $i(G)$ is the number of independent sets. This is $35^{1/8} = 1.560$ for the cube and $15^{1/6} = 1.570$ for $K_{3,3}$.
 
-::: figure fig:shea-cube {fig=p5-shea-cube width=0.6}
-The cube graph with one of its 35 independent sets, the filled vertices. The two sides of the graph are drawn as circles and squares. Every edge joins a circle and a square.
-:::
-
 A disjoint union multiplies the counts: an independent set of the union is a choice of one in each part. So the measure $i(G)^{1/N}$ is the same for one block $K_{d,d}$ and for a union of many such blocks. The next theorem says that no regular bipartite graph beats these blocks.
 
 ::: theorem thm:shea-kahn (Independent sets in regular bipartite graphs) {lean="none: not in Mathlib"}

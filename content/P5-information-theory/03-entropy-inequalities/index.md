@@ -2,7 +2,13 @@
 title: "Information inequalities: Han, Shearer and entropy in combinatorics"
 ---
 
-How many triangles can a graph with $m$ edges have? How many independent sets can a graph with $N$ vertices and equal degrees have? In how many ways can $n$ persons take $n$ seats, if each one accepts only some of them? These are questions about counting, and no chance occurs in them. This chapter answers them with entropy.
+How many triangles can a graph with $m$ edges have? How many independent sets can a graph with $N$ vertices and equal degrees have? In how many ways can $n$ persons take $n$ seats, if each one accepts only some of them? An independent set is a set of vertices with no edge between them. @fig:shea-cube shows one of the 35 independent sets of the cube.
+
+::: figure fig:shea-cube {fig=p5-shea-cube width=0.6}
+The cube graph with one of its 35 independent sets, the filled vertices. The two sides of the graph are drawn as circles and squares. Every edge joins a circle and a square.
+:::
+
+These are questions about counting, and no chance occurs in them. This chapter answers them with entropy.
 
 The method is always the same. Choose one of the objects at random, with equal chances. The entropy of the choice is the logarithm of the number that we want. Then split the object into parts, and compare the entropy of the whole with the entropies of the parts. For this comparison we need inequalities between the numbers $H(X_S)$, where $X_S$ is the part with the index set $S$.
 
