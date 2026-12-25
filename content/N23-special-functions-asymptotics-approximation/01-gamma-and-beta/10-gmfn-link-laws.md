@@ -4,7 +4,7 @@ title: "Link: laws that come from the gamma function"
 
 This section shows three integrals of the chapter as laws of probability in P1. Nothing later depends on it.
 
-## Densities from Euler's integrals {#sec:gmfn-link-laws link=P1}
+## Densities from Euler's integrals {#sec:gmfn-link-densities link=P1}
 
 A positive function with a finite integral becomes a density when we divide it by its integral. The functions of this chapter give three families in this way.
 
