@@ -1,7 +1,7 @@
 ---
 title: "Dạng tự liên hợp"
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/02-strm-self-adjoint.md
-source_hash: "30142466"
+source_hash: "d3e84ce0"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ với mọi $y$ và $z$ thuộc lớp $C^2$ thỏa các điều kiện. Với $z
 
 ## Trị riêng thực và hàm riêng trực giao
 
-::: theorem thm:strm-real-orthogonal (Các trị riêng là thực, các hàm riêng trực giao)
+::: theorem thm:strm-real-orthogonal (Các trị riêng là thực, các hàm riêng trực giao) {lean="none: thư viện này có tính trực giao của các hàm riêng, nhưng chưa có việc mọi giá trị riêng là số thực"}
 Với một bài toán Sturm-Liouville chính quy, mọi trị riêng đều là số thực. Nếu $y$ và $z$ là các hàm riêng ứng với các trị riêng $\lambda \ne \mu$ thì $\langle y, z \rangle_w = 0$.
 :::
 
@@ -57,9 +57,6 @@ $$ 0 = \int_a^b \big( \bar y \, L y - y \, L \bar y \big) \, dt = (\lambda - \ba
 Tích phân dương, nên $\lambda = \bar\lambda$.
 
 Bây giờ cho $L y = \lambda w y$ và $L z = \mu w z$ với $\lambda \ne \mu$ thực. Ta có thể lấy $y$ và $z$ thực, vì phần thực hoặc phần ảo của một hàm riêng là một hàm riêng thực. Khi đó @eq:strm-green cho $0 = \int (z L y - y L z) \, dt = (\lambda - \mu) \int y z w \, dt$, nên $\langle y, z \rangle_w = 0$.
-:::
-
-::: lean thm:strm-real-orthogonal
 :::
 
 Trọng tham gia vào tính trực giao. Với @ex:strm-euler, định lý nói rằng

@@ -4,11 +4,8 @@ title: The ideal low-pass filter
 
 ## The taps of a box
 
-::: definition def:fltr-ideal (Ideal low-pass filter)
+::: definition def:fltr-ideal (Ideal low-pass filter) {lean="none: this library has only the function by which the filter multiplies, not the filter as a system"}
 Let $0 < \omega_c < \pi$. The **ideal low-pass filter** with the cutoff $\omega_c$ is the bounded system on $\ell^2$ that multiplies $\hat x$ by the function $m$ of period $2\pi$ with $m(\omega) = 1$ for $\lvert \omega \rvert \le \omega_c$ and $m(\omega) = 0$ for $\omega_c < \lvert \omega \rvert \le \pi$.
-:::
-
-::: lean def:fltr-ideal
 :::
 
 This is one of the systems of @thm:ltis-multiplier. Its impulse response has the Fourier coefficients of $m$ as samples:

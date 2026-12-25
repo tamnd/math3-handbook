@@ -6,15 +6,12 @@ title: The radius of convergence
 
 This section links the chapter to the [[power-series|power series]] of N1, and the elementary sections of the chapter use only its statements. A formal power series $A(x) = \sum a_n x^n$ of D1 has no value at a point. If its coefficients do not grow too fast, the series converges for small complex $z$, and $A(z)$ is a function. N1 found where it converges with the [[radius-of-convergence|radius of convergence]] and the [[limit-superior|limit superior]]. In the words of @def:acf-growth-rate, the growth rate $K$ of $(a_n)$ is $\limsup \lvert a_n \rvert^{1/n}$, and @thm:cauchy-hadamard of N1 reads as follows.
 
-::: theorem thm:acf-growth-radius (Growth rate and radius)
+::: theorem thm:acf-growth-radius (Growth rate and radius) {lean="none: this library has it only for real sequences and a finite growth rate"}
 Let $(a_n)$ have the exponential growth rate $K$. Then the series $\sum a_n z^n$ converges absolutely for the complex numbers $z$ with $\lvert z \rvert < 1/K$, and it diverges for $\lvert z \rvert > 1/K$, with $1/0 = \infty$ and $1/\infty = 0$. So its radius of convergence is $R = 1/K$.
 :::
 
 ::: proof
 The proof of @thm:cauchy-hadamard works for complex $z$ without change. Let $\lvert z \rvert < 1/K$ and choose $q$ with $K \lvert z \rvert < q < 1$. Then $\varepsilon = q/\lvert z \rvert - K > 0$, and condition 1 of @def:acf-growth-rate gives $\lvert a_n z^n \rvert \le q^n$ for large $n$, so the series converges absolutely by comparison with $\sum q^n$. Let $\lvert z \rvert > 1/K$. Then condition 2 gives $\lvert a_n z^n \rvert \ge 1$ for infinitely many $n$, the terms do not tend to 0, and the series diverges.
-:::
-
-::: lean thm:acf-growth-radius
 :::
 
 So the growth rate and the radius are the same information: $K = 1/R$. A count with $R > 0$ grows at most exponentially, and its generating function is a function on the open disc $\lvert z \rvert < R$. Inside the disc the operations on formal series of D1 agree with the operations on functions. The sum, the product, the quotient by a series with $A(0) \ne 0$ and the composition $A(B(z))$ with $B(0) = 0$ are computed coefficient by coefficient on both sides, and the series converge absolutely where both factors do. For example, the formal series $1/(2 - e^x)$ of Chapter 8 is the function $1/(2 - e^z)$ near 0.

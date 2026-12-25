@@ -1,7 +1,7 @@
 ---
 title: "Hình học của một bài toán quy hoạch tuyến tính"
 source: content/C4-optimization/05-linear-programming/02-lpsx-geometry.md
-source_hash: "d05cd1ce"
+source_hash: "b40b2254"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ $$ x_B = A_B^{-1} b , \qquad x_j = 0 \ \text{với } j \in N . $$ {#eq:lpsx-basi
 Các biến $x_j$ với $j$ thuộc $B$ là biến cơ sở, và các biến còn lại là biến phi cơ sở.
 :::
 
+::: lean def:lpsx-basic-solution
+:::
+
 Nghiệm cơ sở thỏa $Ax = A_B x_B = b$, nhưng nó có thể có thành phần âm.
 
 ::: definition def:lpsx-basic-feasible (Nghiệm cơ sở chấp nhận được)
 Một nghiệm cơ sở với $x_B \ge 0$ là một **nghiệm cơ sở chấp nhận được**, và khi đó $B$ là một cơ sở chấp nhận được.
+:::
+
+::: lean def:lpsx-basic-feasible
 :::
 
 Bài toán khẩu phần @eq:lpsx-diet-standard có $\binom53 = 10$ danh sách gồm ba cột. Cả mười danh sách đều cho ma trận khả nghịch, và bốn trong số đó cho nghiệm cơ sở chấp nhận được:

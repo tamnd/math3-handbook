@@ -11,6 +11,9 @@ A map $T \colon \mathbb{R}^n \to \mathbb{R}^n$ is **nonexpansive** when $\lVert 
 $$ \lVert Tx - Ty \rVert^2 \le \langle Tx - Ty, x - y \rangle \qquad \text{for all } x, y \in \mathbb{R}^n . $$ {#eq:prox-firmly}
 :::
 
+::: lean def:prox-firmly-nonexpansive
+:::
+
 A nonexpansive map is a [[lipschitz-map|Lipschitz map]] with the constant $1$. A [[contraction]] (@def:cmap-contraction) has a constant below $1$ and so has exactly one fixed point (@thm:cmap-banach). A nonexpansive map can have no fixed point ($x \mapsto x + 1$) or many (the identity), so the theorem of Banach does not apply here.
 
 A firmly nonexpansive map is nonexpansive: by the Cauchy-Schwarz inequality, @eq:prox-firmly gives $\lVert Tx - Ty \rVert^2 \le \lVert Tx - Ty \rVert \lVert x - y \rVert$. Write $u = Tx - Ty$ and $w = x - y$. Since $\lVert w - u \rVert^2 = \lVert w \rVert^2 - 2 \langle u, w \rangle + \lVert u \rVert^2$, the condition @eq:prox-firmly is the same as
@@ -19,6 +22,9 @@ So the map $I - T$ is firmly nonexpansive when $T$ is. In one variable a map $T$
 
 ::: theorem thm:prox-firmly-nonexpansive (Proximal operators are firmly nonexpansive)
 Let $f$ be proper, convex and closed, and let $\lambda > 0$. Then $\operatorname{prox}_{\lambda f}$ is firmly nonexpansive, and so nonexpansive.
+:::
+
+::: lean thm:prox-firmly-nonexpansive
 :::
 
 The plan of the proof is short, and @exr:prox-firmly-nonexpansive-proof asks for the details. Let $p = \operatorname{prox}_{\lambda f}(x)$ and $q = \operatorname{prox}_{\lambda f}(y)$.
@@ -39,6 +45,9 @@ The minimum value in @eq:prox-operator is itself a useful function of $v$.
 ::: definition def:prox-moreau-envelope (Moreau envelope)
 Let $f$ be proper, convex and closed, and let $\lambda > 0$. The **Moreau envelope** of $f$ with the parameter $\lambda$ is
 $$ M_{\lambda f}(v) = \min_{x \in \mathbb{R}^n} \Big( f(x) + \frac{1}{2\lambda} \lVert x - v \rVert^2 \Big) = f(p) + \frac{1}{2\lambda} \lVert p - v \rVert^2 , \qquad p = \operatorname{prox}_{\lambda f}(v) . $$ {#eq:prox-envelope}
+:::
+
+::: lean def:prox-moreau-envelope
 :::
 
 The choice $x = v$ gives $M_{\lambda f}(v) \le f(v)$. The envelope is finite everywhere, even where $f = +\infty$. For the indicator of a closed convex set $C$ it is $\frac{1}{2\lambda} d(v, C)^2$, where $d(v, C)$ is the distance from $v$ to $C$.
@@ -65,6 +74,9 @@ whose derivative is $\max(-1, \min(1, v/\lambda))$.
 
 ::: proof
 Put $p = S_\lambda(v)$ from @prop:prox-soft-thresholding into @eq:prox-envelope. If $\lvert v \rvert \le \lambda$, then $p = 0$ and $M_{\lambda f}(v) = v^2/(2\lambda)$. If $v > \lambda$, then $p = v - \lambda$ and $M_{\lambda f}(v) = v - \lambda + \lambda^2/(2\lambda) = v - \lambda/2$, and $v < -\lambda$ is the same by symmetry. The derivative is $(v - S_\lambda(v))/\lambda$ by @eq:prox-envelope-gradient, which is $v/\lambda$ on $[-\lambda, \lambda]$ and $\pm 1$ outside.
+:::
+
+::: lean prop:prox-huber
 :::
 
 The Huber function is quadratic near $0$ and grows like $\lvert v \rvert$ far away. It lies below $\lvert v \rvert$ by at most $\lambda/2$, the gap at $\lvert v \rvert \ge \lambda$. @fig:prox-huber draws it for three values of $\lambda$.

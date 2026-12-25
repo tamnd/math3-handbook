@@ -1,7 +1,7 @@
 ---
 title: "Ma trận Cartan"
 source: content/A9-lie-algebras/09-dynkin-classification/02-dynk-cartan-matrix.md
-source_hash: "2d87ea58"
+source_hash: "473804b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Chứng minh này cũng là một phương pháp: nó tìm mọi nghiệm dươn
 
 Những ma trận số nguyên nào là ma trận Cartan? Mệnh đề tiếp theo cho một điều kiện mà máy tính có thể kiểm tra. Một định thức con chính của một ma trận là định thức còn lại khi ta xóa một số hàng, có thể không hàng nào, và các cột có cùng số thứ tự.
 
-::: proposition prop:dynk-det (Định thức của các ma trận Cartan)
+::: proposition prop:dynk-det (Định thức của các ma trận Cartan) {lean="none: thư viện này chỉ có định thức dương và các giá trị của các kiểu ngoại lệ, chưa có các định thức con chính và các giá trị của các kiểu A đến D"}
 1. Mọi định thức con chính của một ma trận Cartan đều dương. Nói riêng, $\det C > 0$.
 2. Các ma trận của chín sơ đồ có các định thức sau.
 
@@ -116,9 +116,6 @@ Ma trận rỗng có định thức $1$.
 Với $A_n$ các số $a_n = \det C$ thỏa mãn $a_0 = 1$, $a_1 = 2$ và $a_n = 2a_{n-1} - a_{n-2}$, nên $a_n = n + 1$. Với $B_n$ và $C_n$ ta bỏ đỉnh cuối cùng. Phần còn lại là $A_{n-1}$, và $2n - 2(n - 1) = 2$. Với $D_n$ ta bỏ đỉnh $n$, đỉnh này được nối với $n - 2$. Phần còn lại là $A_{n-1}$. Nếu bỏ cả $n - 2$, phần còn lại là $A_{n-3}$ và đỉnh đơn độc $n - 1$. Ta được $2n - (n - 2) \cdot 2 = 4$.
 
 Với các kiểu E ta bỏ đỉnh cuối cùng rồi đỉnh đứng trước nó. Các đỉnh $1, \dots, 5$ của $E_6$ tạo thành một sơ đồ $D_5$ với định thức $4$, và các đỉnh $1, \dots, 4$ tạo thành $A_4$ với định thức $5$. Vậy $E_6$ cho $2 \cdot 4 - 5 = 3$, $E_7$ cho $2 \cdot 3 - 4 = 2$, và $E_8$ cho $2 \cdot 2 - 3 = 1$. Với $F_4$ ta bỏ đỉnh $4$. Phần còn lại là $B_3$, và khi không có đỉnh $3$ thì nó là $A_2$. Vậy định thức là $2 \cdot 2 - 3 = 1$. Với $G_2$ nó là $4 - 3 = 1$.
-:::
-
-::: lean prop:dynk-det
 :::
 
 Bước từ $E_7$ đến $E_8$ cho thấy vì sao dãy dừng lại. Nếu ta gắn thêm một đỉnh vào nhánh dài của $E_8$, định thức là $2 \cdot 1 - 2 = 0$. Vậy ma trận này không phải là ma trận Cartan, và cùng phép truy hồi ấy cho các số âm sau đó.

@@ -1,7 +1,7 @@
 ---
 title: Tập đa diện và các điểm cực biên của chúng
 source: content/C4-optimization/01-convex-sets/07-cvxs-polyhedra.md
-source_hash: "c9fd151f"
+source_hash: "46471a35"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ Miền khẩu phần của @fig:cvxs-opening được cắt ra bởi năm bất 
 Một **tập đa diện** là một tập $P = \{ x \in \mathbb{R}^n : Ax \le b \}$, với một ma trận $A$ cỡ $m \times n$ và $b \in \mathbb{R}^m$, tức là giao của hữu hạn nửa không gian đóng. Một **đa diện lồi** là bao lồi của hữu hạn điểm.
 :::
 
+::: lean def:cvxs-polyhedron
+:::
+
 Một tập đa diện là đóng và lồi. Nó có thể rỗng, và có thể không bị chặn, như miền khẩu phần. Một đa diện lồi là compact theo @prop:cvxs-hull-compact. Hình lập phương $[0, 1]^3$ là cả hai: nó được cắt ra bởi sáu bất đẳng thức $0 \le x_i \le 1$, và nó là bao của tám góc của nó. Định lý Minkowski và Weyl ở cuối mục nói rằng điều này luôn đúng với các tập bị chặn. Trong mặt phẳng, một tập đa diện bị chặn có phần trong khác rỗng là một đa giác lồi. Ta viết các hàng của $A$ là $a_1^{\mathsf T}, \dots, a_m^{\mathsf T}$, để $P = \{ x : a_i^{\mathsf T} x \le b_i , \ i = 1, \dots, m \}$.
 
 ## Điểm cực biên
 
 ::: definition def:cvxs-extreme-point (Điểm cực biên)
 Cho $C$ lồi. Một điểm $x \in C$ là một **điểm cực biên** của $C$ khi nó không là một điểm ở giữa của một đoạn thẳng trong $C$: nếu $x = (1 - t) y + t z$ với $y, z \in C$ và $0 < t < 1$, thì $y = z = x$. Ta viết $\operatorname{ext} C$ cho tập các điểm cực biên.
+:::
+
+::: lean def:cvxs-extreme-point
 :::
 
 Các điểm cực biên của một đa giác là các góc của nó, và các điểm cực biên của một hình tròn là các điểm của đường tròn biên. Một nửa mặt phẳng, một đường thẳng và một hình tròn mở không có điểm cực biên. Các điểm cực biên của một tập đa diện còn được gọi là các đỉnh của nó. Để tìm chúng, gọi ràng buộc $i$ là tích cực tại $x \in P$ khi $a_i^{\mathsf T} x = b_i$, và cho $I(x)$ là tập các ràng buộc tích cực.

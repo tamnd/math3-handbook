@@ -1,7 +1,7 @@
 ---
 title: Đẳng cấu phạm trù
 source: content/F6-category-theory/03-equivalences/02-eqv-isomorphism.md
-source_hash: "2045e972"
+source_hash: "c239db2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,15 +54,12 @@ Một nhóm abel $A$ là một $\mathbb{Z}$-môđun với đúng một phép nh�
 
 Một đẳng cấu phạm trù là song ánh trên các vật. Vì vậy nó giữ nguyên số vật, và giữ nguyên số vật trong mỗi lớp vật đẳng cấu. Hai vật đẳng cấu $X \ne X'$ đi đến hai vật đẳng cấu $F(X) \ne F(X')$.
 
-::: proposition prop:eqv-mat-not-iso (Ma trận và không gian không đẳng cấu)
+::: proposition prop:eqv-mat-not-iso (Ma trận và không gian không đẳng cấu) {lean="none: thư viện này chỉ có hai bước đầu của chứng minh, chưa có khẳng định rằng hai phạm trù không đẳng cấu"}
 Các phạm trù $\mathrm{Mat}_K$ và $\mathsf{FinVect}_K$ không đẳng cấu với nhau.
 :::
 
 ::: proof
 Trong $\mathrm{Mat}_K$, hai vật đẳng cấu thì bằng nhau, vì một ma trận khả nghịch là ma trận vuông. Trong $\mathsf{FinVect}_K$, các không gian $K$ và $\{(x, x) : x \in K\} \subseteq K^2$ khác nhau và đẳng cấu với nhau. Một đẳng cấu phạm trù $F \colon \mathsf{FinVect}_K \to \mathrm{Mat}_K$ sẽ biến chúng thành hai vật khác nhau của $\mathrm{Mat}_K$, và hai vật này đẳng cấu với nhau theo @prop:fnt-preserves-iso. Điều đó không thể xảy ra.
-:::
-
-::: lean prop:eqv-mat-not-iso
 :::
 
 Cùng lập luận đó chỉ ra rằng $\mathsf{FinSet}$ không đẳng cấu với phạm trù con đầy của nó trên các tập $\{0, \dots, n - 1\}$. Trong cả hai trường hợp, sự khác biệt nằm ở các bản sao: một phạm trù giữ nhiều bản sao đẳng cấu của một vật, còn phạm trù kia chỉ giữ một bản sao. Mục tiếp theo đưa ra một khái niệm giống nhau bỏ qua sự khác biệt này.

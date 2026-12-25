@@ -1,7 +1,7 @@
 ---
 title: Dữ kiện và bài toán đặt chỉnh
 source: content/N9-partial-differential-equations/01-examples-classification/05-pcl-well-posed.md
-source_hash: "da0066c6"
+source_hash: "3f7af5a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Xét phương trình Laplace trong mặt phẳng với dữ kiện Cauchy trên 
 $$ u_{xx} + u_{yy} = 0 , \qquad u(x, 0) = 0 , \qquad u_y(x, 0) = g(x) . $$ {#eq:pcl-hadamard-problem}
 Đường thẳng này không đặc trưng, nên theo @prop:pcl-cauchy-data dữ kiện phù hợp với phương trình.
 
-::: proposition prop:pcl-hadamard (Ví dụ Hadamard)
+::: proposition prop:pcl-hadamard (Ví dụ Hadamard) {lean="none: thư viện này chỉ có việc các hàm này giải bài toán, chưa có việc bài toán không đặt chỉnh"}
 Với $n \ge 1$, đặt $g_n(x) = e^{-\sqrt n} \sin nx$ và
 $$ u_n(x, y) = \frac{e^{-\sqrt n}}{n} \sin nx \, \sinh ny . $$
 
@@ -64,9 +64,6 @@ $$ \sup_x |u_n(x, y)| = \frac{e^{-\sqrt n}}{n} \sinh n|y| = \frac{e^{n|y| - \sqr
 Với $y \ne 0$ cố định, số mũ $n|y| - \sqrt n$ ít nhất bằng $n|y|/2$ khi $n$ lớn, và $e^{n|y|/2}/n \to \infty$.
 
 Với khẳng định cuối, giả sử bài toán đặt chỉnh. Theo tính duy nhất, $u_n$ là nghiệm ứng với $g_n$, và $0$ là nghiệm ứng với $g = 0$. Theo phần 2, $g_n \to 0$ trong $X$. Vậy $u_n \to 0$ đều trên đường thẳng $y = y_0$, mâu thuẫn với phần 3.
-:::
-
-::: lean prop:pcl-hadamard
 :::
 
 ::: example ex:pcl-hadamard-numbers (Dữ kiện Hadamard với $n = 100$)

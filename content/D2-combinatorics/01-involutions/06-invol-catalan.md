@@ -45,7 +45,7 @@ The 14 noncrossing partitions of $[4]$, with the points $1, 2, 3, 4$ clockwise f
 The Dyck path $UUDUDD$ and its partners in four other families. They are the plane tree whose contour it is, the binary tree from its first return, and the triangulation of a pentagon from that binary tree. The fifth is the noncrossing partition $\{1, 3\}, \{2\}$ of $[3]$.
 :::
 
-::: theorem thm:invol-catalan-bijections (Bijections between Catalan families)
+::: theorem thm:invol-catalan-bijections (Bijections between Catalan families) {lean="none: this library has only the bijection of part 2, not the other three"}
 Let $n \ge 0$. Each of the following maps is a bijection, and each family has $C_n$ elements.
 
 1. The [contour]{.idx} map from the plane trees with $n$ edges to the Dyck paths of semilength $n$. Walk around the tree from the root, down the leftmost subtree first, and write $U$ for each step away from the root and $D$ for each step back.
@@ -64,9 +64,6 @@ Map 4. The elements $1, \dots, i$ lie in blocks whose least element is at most $
 So the following reading inverts the map. Keep a stack of the open blocks with the room left in each. At the $i$-th letter $D$, let $b$ be the number of letters $U$ right before it. If $b > 0$, then $i$ opens a new block with $b$ elements, which goes on top of the stack if $b > 1$. If $b = 0$, then $i$ joins the block on top of the stack, which leaves the stack when it is full. The prefix condition makes the stack non-empty when it is needed. The reading puts $i$ only into the block on top, so it makes no crossing. Indeed, if $a < a' < i < d$ with $a, i \in B$ and $a', d \in B'$, then $B'$ was above $B$ on the stack when $i$ arrived, since $d$ was still missing. So every Dyck path comes from exactly one noncrossing partition.
 
 All four families now have the size of the Dyck paths, which is $C_n$ by @prop:gf-dyck-count.
-:::
-
-::: lean thm:invol-catalan-bijections
 :::
 
 @fig:invol-plane-tree-dyck shows map 1 for a tree with five edges. Each edge gives a matched pair: its letter $U$ and the letter $D$ that returns to the same height.

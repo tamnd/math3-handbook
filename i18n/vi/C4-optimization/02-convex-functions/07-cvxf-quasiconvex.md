@@ -1,7 +1,7 @@
 ---
 title: "Hàm tựa lồi và hàm lõm loga"
 source: content/C4-optimization/02-convex-functions/07-cvxf-quasiconvex.md
-source_hash: "a3551b13"
+source_hash: "8727e9de"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một số bài toán không lồi nhưng giữ một trong các tính chất l�
 
 ::: definition def:cvxf-quasiconvex (Hàm tựa lồi)
 Một hàm $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ là **tựa lồi** khi mọi tập mức dưới $\{ x : f(x) \le \alpha \}$ của nó là lồi.
+:::
+
+::: lean def:cvxf-quasiconvex
 :::
 
 Mọi hàm lồi là tựa lồi, theo nhận xét sau @def:cvxf-sublevel-set. Chiều ngược lại sai. Trên $\mathbb{R}$, một hàm liên tục là tựa lồi khi và chỉ khi nó giảm cho đến một điểm nào đó và tăng sau điểm đó, hoặc nó đơn điệu (@exr:cvxf-quasiconvex-line). Vậy $\sqrt{\lvert x \rvert}$, $\log x$ trên $x > 0$ và hàm bậc thang $\lceil x \rceil$ là tựa lồi, và không hàm nào trong số đó lồi. @fig:cvxf-quasiconvex vẽ hàm thứ nhất với một khoảng là tập mức dưới của nó.
@@ -29,6 +32,9 @@ $$ f((1 - t) x + t y) \le \max \big( f(x), f(y) \big) . $$ {#eq:cvxf-quasiconvex
 Cho các tập mức dưới là lồi, và đặt $\alpha = \max(f(x), f(y))$. Cả $x$ và $y$ đều nằm trong tập mức dưới tại $\alpha$, nên điểm $(1 - t) x + t y$ nằm trong tập đó. Ngược lại, nếu @eq:cvxf-quasiconvex đúng và $f(x), f(y) \le \alpha$ thì $f((1 - t) x + t y) \le \alpha$.
 :::
 
+::: lean prop:cvxf-quasiconvex-max
+:::
+
 Một hàm tựa lồi có thể có các điểm cực tiểu địa phương không phải là toàn cục, như trên một phần nằm ngang của $\lceil x \rceil$, và các điểm với $\nabla f(x) = 0$ không phải là điểm cực tiểu, như $x^3$ tại $0$. Vậy lý thuyết cấp một của @sec:cvxf-first-order không còn áp dụng được. Với mỗi $\alpha$, câu hỏi "có $x$ nào với $f(x) \le \alpha$ không?" là một bài toán khả thi lồi. Khi đó phương pháp chia đôi theo $\alpha$ tìm được $\min f$: nếu tập tại mức $\alpha$ rỗng thì cực tiểu lớn hơn $\alpha$, và nếu không thì nó không vượt quá $\alpha$.
 
 Hàm phân tuyến tính $f(x) = (a^{\mathsf T} x + b) / (c^{\mathsf T} x + d)$ trên nửa không gian $c^{\mathsf T} x + d > 0$ là ví dụ chính. Tập mức dưới của nó tại $\alpha$ là
@@ -40,6 +46,9 @@ giao của hai nửa không gian, nên nó lồi. Điều tương tự đúng ch
 ::: definition def:cvxf-log-concave (Hàm lõm loga)
 Một hàm $f \colon \mathbb{R}^n \to [0, \infty)$ là **lõm loga** khi $\log f$ lõm, với $\log 0 = -\infty$. Một cách tương đương, với mọi $x, y$ và $0 \le t \le 1$,
 $$ f((1 - t) x + t y) \ge f(x)^{1 - t} f(y)^t . $$ {#eq:cvxf-log-concave}
+:::
+
+::: lean def:cvxf-log-concave
 :::
 
 Vậy $f$ lõm loga khi $-\log f$ lồi. Khi đó $-\log f$ tựa lồi, và các tập mức trên $\{ x : f(x) \ge \alpha \}$ của $f$ là lồi. Các ví dụ:

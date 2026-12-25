@@ -34,7 +34,7 @@ The equation is a check for numerical work. @alg:ell-wp computes $\wp$, $\wp'$, 
 
 ## The three roots
 
-::: proposition prop:ell-distinct-roots (The half periods)
+::: proposition prop:ell-distinct-roots (The half periods) {lean="none: this library has only that the derivative is zero at the half periods, not that the three values are distinct"}
 Let $e_1 = \wp(\frac{\omega_1}{2})$, $e_2 = \wp(\frac{\omega_1 + \omega_2}{2})$ and $e_3 = \wp(\frac{\omega_2}{2})$. Then $\wp'$ has simple zeros at the three half periods and no other zeros in a fundamental parallelogram. The numbers $e_1, e_2, e_3$ are distinct, and
 $$ 4x^3 - g_2 x - g_3 = 4 (x - e_1)(x - e_2)(x - e_3) . $$ {#eq:ell-roots}
 So $e_1 + e_2 + e_3 = 0$, and the discriminant $\Delta = g_2^3 - 27 g_3^2$ is not $0$.
@@ -46,9 +46,6 @@ Let $u$ be a half period, so $2u \in \Lambda$ and $u \notin \Lambda$. Then $-u \
 The function $\wp - e_1$ vanishes at $\frac{\omega_1}{2}$, and so does its derivative $\wp'$. So $\frac{\omega_1}{2}$ is a zero of order at least $2$. The order of $\wp - e_1$ is $2$, so by @thm:ell-zeros-poles it has no other zero in a fundamental parallelogram. In particular $\wp(\frac{\omega_1 + \omega_2}{2}) \ne e_1$ and $\wp(\frac{\omega_2}{2}) \ne e_1$. The same argument for $e_2$ shows $e_2 \ne e_3$.
 
 By @eq:ell-differential-equation each $e_j$ is a root of $4x^3 - g_2 x - g_3$, since $\wp'$ vanishes at the half periods. A cubic with three distinct roots $e_1, e_2, e_3$ and leading coefficient $4$ is @eq:ell-roots. The coefficient of $x^2$ is $0$, so $e_1 + e_2 + e_3 = 0$. Up to a positive factor, the discriminant of the cubic is $\Delta$, and it is not $0$ since the roots are distinct.
-:::
-
-::: lean prop:ell-distinct-roots
 :::
 
 For a lattice with $\bar\Lambda = \Lambda$, such as a rectangular lattice $\mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ with $\omega_1 > 0$ and $\omega_2 \in i \mathbb{R}$, the invariants $g_2$ and $g_3$ are real. In @fig:ell-wp-real the three roots are $e_1 > e_2 > e_3$, with $e_1$ the least value of $\wp$ on the real axis.

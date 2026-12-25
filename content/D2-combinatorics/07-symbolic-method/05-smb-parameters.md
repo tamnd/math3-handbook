@@ -6,12 +6,9 @@ A count by size says how many objects there are. Often we also want to know what
 
 ## Bivariate generating functions
 
-::: definition def:smb-bgf (Bivariate generating function)
+::: definition def:smb-bgf (Bivariate generating function) {lean="none: this library has the series only for a class with finitely many objects in all"}
 Let $\mathcal{A}$ be a class and let $\chi$ be a function from $\mathcal{A}$ to the integers $k \ge 0$, a parameter. Let $a_{n,k}$ be the number of objects of size $n$ with $\chi = k$. The **bivariate generating function** of $\mathcal{A}$ and $\chi$ is
 $$ A(x, u) = \sum_{\alpha \in \mathcal{A}} x^{\lvert \alpha \rvert} u^{\chi(\alpha)} = \sum_{n, k \ge 0} a_{n,k} \, x^n u^k . $$ {#eq:smb-bgf}
-:::
-
-::: lean def:smb-bgf
 :::
 
 There are finitely many objects of size $n$, so the coefficient of $x^n$ is a polynomial $A_n(u) = \sum_k a_{n,k} u^k$, and $A(x, 1) = A(x)$. To find $A(x, u)$, mark the parts that $\chi$ counts. Each such part gets the weight $u$ beside its $x$. When $\chi$ adds up over the components of a sum, a product or a sequence, the proofs of @thm:smb-sum-product and @thm:smb-sequence go through with $x^{\lvert \alpha \rvert}$ replaced by $x^{\lvert \alpha \rvert} u^{\chi(\alpha)}$.
@@ -60,7 +57,7 @@ The formula is symmetric under $k \mapsto n + 1 - k$, as the rows $1, 6, 6, 1$ o
 
 Fix $n$ with $a_n > 0$, and pick an object of size $n$ at random, each with the probability $1/a_n$. This is a finite probability space in the sense of D1, Chapter 15, and $\chi$ is a [[random-variable-finite|random variable]] on it. Its [[expectation-finite|expectation]] and [[variance-finite|variance]] come from the derivatives of $A(x, u)$ in $u$, taken one coefficient at a time.
 
-::: theorem thm:smb-mean-variance (Mean and variance from derivatives)
+::: theorem thm:smb-mean-variance (Mean and variance from derivatives) {lean="none: this library has it only for a class with finitely many objects in all"}
 Let $A_u$ and $A_{uu}$ be the first and second derivatives of $A(x, u)$ in $u$. Then
 $$ \mathbb{E} \chi = \frac{[x^n] A_u(x, 1)}{a_n} , \qquad \mathbb{E} \bigl( \chi (\chi - 1) \bigr) = \frac{[x^n] A_{uu}(x, 1)}{a_n} , $$ {#eq:smb-mean}
 and $\operatorname{Var} \chi = \mathbb{E} \bigl( \chi(\chi - 1) \bigr) + \mathbb{E} \chi - (\mathbb{E} \chi)^2$.
@@ -68,9 +65,6 @@ and $\operatorname{Var} \chi = \mathbb{E} \bigl( \chi(\chi - 1) \bigr) + \mathbb
 
 ::: proof
 The coefficient of $x^n$ in $A_u$ is $A_n'(u) = \sum_k k \, a_{n,k} u^{k-1}$, which is $\sum_k k \, a_{n,k}$ at $u = 1$. Each object with $\chi = k$ has the probability $1/a_n$, so this sum is $a_n \mathbb{E} \chi$. In the same way $A_n''(1) = \sum_k k(k - 1) a_{n,k}$. Finally $\operatorname{Var} \chi = \mathbb{E}(\chi^2) - (\mathbb{E} \chi)^2$ and $\chi^2 = \chi(\chi - 1) + \chi$.
-:::
-
-::: lean thm:smb-mean-variance
 :::
 
 For the number of parts of a composition, @eq:smb-composition-bgf gives

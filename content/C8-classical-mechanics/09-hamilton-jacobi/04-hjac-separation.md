@@ -28,6 +28,9 @@ By the fundamental theorem of calculus $\partial S/\partial q^j = w_j$, and $S$ 
 *Case 2.* The functions $w_j$ exist by the same theorem. The sum of the equations @eq:hjac-quotient is $A_1 + A_2 = E(B_1 + B_2)$, so $H = E$. With $a_j = \partial A_j/\partial p_j$ the rows of the matrix are $(B_1/a_1, 1/a_1)$ and $(B_2/a_2, -1/a_2)$. Its determinant is $-(B_1 + B_2)/(a_1a_2) \ne 0$.
 :::
 
+::: lean prop:hjac-separation
+:::
+
 A coordinate $q^j$ that does not appear in $H$ separates at once: $w_j = P_j$ is constant. The proposition gives sufficient conditions, not a test. The free particle in $\mathbb{R}^n$ and a sum of oscillators separate in Cartesian coordinates.
 
 ## The central field
@@ -54,6 +57,9 @@ We want to start the integral of $w_r$ at a turning point. This point depends on
 ::: lemma lem:hjac-turning (Start at a turning point)
 Let $g(r, P)$ be smooth and let $\rho(P)$ be smooth with $g(\rho(P), P) = 0$ and $\partial g/\partial r > 0$ at $r = \rho(P)$. Let $g > 0$ for $\rho(P) < r < R$. Then $F(r, P) = \int_{\rho(P)}^r\sqrt{g(s, P)}\,ds$ is smooth for $\rho(P) < r < R$, and
 $$ \frac{\partial F}{\partial P_j} = \int_{\rho(P)}^r\frac{\partial g/\partial P_j}{2\sqrt g}\,ds . $$ {#eq:hjac-turning}
+:::
+
+::: lean lem:hjac-turning
 :::
 
 You prove this in @exr:hjac-turning. At an upper turning point the same holds, with the signs changed. Near $r = \rho$ the function $F$ behaves like $(r - \rho)^{3/2}$. The motion turns there and goes on with $-w_r$.

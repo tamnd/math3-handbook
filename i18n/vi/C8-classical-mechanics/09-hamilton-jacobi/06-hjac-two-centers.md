@@ -1,7 +1,7 @@
 ---
 title: "Hai tâm cố định"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/06-hjac-two-centers.md
-source_hash: "d061146a"
+source_hash: "4a4a9c6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một điểm trong một mặt phẳng bị hai tâm cố định hút. Mômen 
 ::: definition def:hjac-elliptic-coordinates (Tọa độ eliptic)
 Cho $c > 0$. Với một điểm trong mặt phẳng, các **tọa độ eliptic** $(\xi, \eta)$, trong đó $\xi > 0$ và $\eta$ lấy theo môđun $2\pi$, được cho bởi
 $$ x = c\cosh\xi\cos\eta , \qquad y = c\sinh\xi\sin\eta . $$ {#eq:hjac-elliptic}
+:::
+
+::: lean def:hjac-elliptic-coordinates
 :::
 
 Các đường cong $\xi = \text{const}$ là các elip có các tiêu điểm $(\pm c, 0)$, và các đường cong $\eta = \text{const}$ là các cung hypebol có cùng các tiêu điểm đó. Cho $r_1$ và $r_2$ là các khoảng cách từ $(-c, 0)$ và từ $(c, 0)$. Khi đó
@@ -33,6 +36,9 @@ $$ \tfrac12p_\xi^2 = Ec^2\cosh^2\xi + c(k_1 + k_2)\cosh\xi - F , \qquad \tfrac12
 3. Tham số $F$ là giá trị của hàm
 $$ F = \tfrac12\bigl( (xp_y - yp_x)^2 + c^2p_x^2 \bigr) + cx\Bigl( \frac{k_1}{r_1} - \frac{k_2}{r_2} \Bigr) , $$ {#eq:hjac-two-centers-f}
 và hàm này không đổi dọc theo mọi chuyển động không va vào một tâm.
+:::
+
+::: lean prop:hjac-two-centers
 :::
 
 Bạn chứng minh điều này trong @exr:hjac-two-centers bằng trường hợp 2 của @prop:hjac-separation. Công thức @eq:hjac-two-centers-f cũng trơn trên đoạn thẳng, trừ hai đầu của nó. Vậy $F$ vẫn không đổi khi điểm đi qua đoạn thẳng.

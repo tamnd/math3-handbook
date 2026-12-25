@@ -36,7 +36,7 @@ over $f \in \mathcal{H}$ and $\beta \in \mathbb{R}$, and it classifies $x$ by th
 ::: lean def:krn-soft-svm
 :::
 
-::: theorem thm:krn-svm-dual (The kernel dual)
+::: theorem thm:krn-svm-dual (The kernel dual) {lean="none: this library has weak duality and the uniqueness of the minimizer, but not strong duality"}
 In @def:krn-soft-svm, let both labels occur, and let $K$ be the Gram matrix of the points.
 
 1. The problem @eq:krn-soft-svm has a minimizer $(f^*, \beta^*)$, and $f^*$ is unique.
@@ -54,9 +54,6 @@ $$ f^*(x) + \beta^* = \sum_{i = 1}^n \lambda^*_i y_i \, k(x, x_i) + \beta^* . $$
 *Existence.* The point $w = 0$, $\beta = 0$, $\xi_i = 2$ is feasible with value $2 C n$. On the feasible points with value at most $2 C n$ we have $\lVert w \rVert^2 \le 4 C n$ and $0 \le \xi_i \le 2 n$. A point with $y_i = 1$ gives $\beta \ge 1 - \xi_i - \langle w, a_i \rangle$, and a point with $y_l = -1$ gives $\beta \le \xi_l - 1 - \langle w, a_l \rangle$. So this set is closed and bounded, and the continuous objective has a minimum on it. The objective is strictly convex in $w$, so $w^*$ is unique, and so is $f^*$ among the minimizers in the span $S$ of the $k(\cdot, x_i)$. Since $\Omega(t) = t^2 / 2$ is strictly increasing for $t \ge 0$, part 2 of @thm:krn-representer puts every minimizer in $S$, so $f^*$ is unique.
 
 *Duality.* The same point has strict inequalities $y_i (\langle w, a_i \rangle + \beta) = 0 > 1 - \xi_i = -1$ and $\xi_i > 0$, so it satisfies Slater's condition. By @thm:ldual-strong-duality the dual has a maximizer and the same value. The dual of the soft margin problem is @eq:ldual-svm-dual with the box, and $\lVert \sum_i \lambda_i y_i a_i \rVert^2 = \sum_{i, l} \lambda_i \lambda_l y_i y_l K_{il}$ turns it into @eq:krn-svm-dual. For a maximizer $\lambda^*$, the minimizer $(w^*, \beta^*, \xi^*)$ minimizes the Lagrangian at $\lambda^*$ (@thm:kkt-convex-slater). The Lagrangian is $\frac12 \lVert w \rVert^2 - \sum_i \lambda^*_i y_i \langle w, a_i \rangle$ plus terms free of $w$, so $w^* = \sum_i \lambda^*_i y_i a_i$. Then $f^*(x) = \sum_i \lambda^*_i y_i k(x, x_i)$, which is the claim.
-:::
-
-::: lean thm:krn-svm-dual
 :::
 
 The decision function needs $k(x, x_i)$ for the points with $\lambda^*_i > 0$, the [[support-vector|support vectors]]. The complementary slackness of C4 tells which they are.

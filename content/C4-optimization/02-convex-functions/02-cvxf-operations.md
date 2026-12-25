@@ -16,6 +16,9 @@ To check @eq:cvxf-convex directly for each new function is slow. As with convex 
 2. The map $x \mapsto Ax + b$ takes $(1 - t) x + t y$ to $(1 - t)(Ax + b) + t (Ay + b)$. So $g((1 - t) x + t y) = f((1 - t)(Ax + b) + t(Ay + b)) \le (1 - t) g(x) + t g(y)$.
 :::
 
+::: lean prop:cvxf-operations
+:::
+
 So $\lVert Ax - b \rVert$, $\lVert Ax - b \rVert^2 + \lambda \lVert x \rVert^2$ with $\lambda \ge 0$ and $\operatorname{lse}(Ax + b)$ are convex. The second function is least squares with the ridge penalty of statistics, and it returns in @sec:cvxf-strong-smooth.
 
 ## Maxima and suprema
@@ -53,6 +56,9 @@ $$ \begin{aligned} g((1 - t) x_1 + t x_2) &\le f((1 - t)(x_1, y_1) + t (x_2, y_2
 Since $\varepsilon > 0$ is arbitrary, $g$ satisfies @eq:cvxf-convex. If $x_1$ or $x_2$ is not in $\operatorname{dom} g$, the inequality is clear.
 :::
 
+::: lean prop:cvxf-partial-min
+:::
+
 The distance to a nonempty convex set $C$ is an example. The function $f(x, y) = \lVert x - y \rVert + \iota_C(y)$ is jointly convex, and its infimum over $y$ is $d(x, C) = \inf_{y \in C} \lVert x - y \rVert$. So $d(\cdot, C)$ is convex. When $C$ is closed, the infimum is attained at the projection $P_C(x)$ of @thm:cvxs-projection.
 
 ## The perspective
@@ -83,6 +89,9 @@ Let $g \colon \mathbb{R}^n \to \mathbb{R}$ and $h \colon \mathbb{R} \to \mathbb{
 1. By the convexity of $g$, $g((1 - t) x + t y) \le (1 - t) g(x) + t g(y)$. Since $h$ is nondecreasing and convex,
 $$ h(g((1 - t) x + t y)) \le h((1 - t) g(x) + t g(y)) \le (1 - t) h(g(x)) + t h(g(y)) . $$
 2. Here $g((1 - t) x + t y) \ge (1 - t) g(x) + t g(y)$, and $h$ is nonincreasing, so the first inequality of part 1 holds again.
+:::
+
+::: lean prop:cvxf-composition
 :::
 
 So $e^{g(x)}$ is convex for a convex $g$, and $1 / g(x)$ is convex where a concave $g$ is positive, since $1/u$ is convex and decreasing on $u > 0$. The same proof works for $h$ of several variables, nondecreasing in each argument whose $g_i$ is convex and nonincreasing in each argument whose $g_i$ is concave. With $h = \operatorname{lse}$ it shows that $\log \sum_i e^{g_i(x)}$ is convex for convex $g_i$.

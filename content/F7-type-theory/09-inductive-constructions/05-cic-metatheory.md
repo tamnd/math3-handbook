@@ -13,7 +13,7 @@ The idea of part 1 is the parallel reduction of the proof of Church and Rosser i
 
 Part 1 gives Π-injectivity: if $\Pi x{:}A.B \equiv \Pi x{:}A'.B'$ in the conversion without η, then both reduce to one Π-type, so $A \equiv A'$ and $B \equiv B'$. It also shows that $\mathrm{Sort}\,u \equiv \mathrm{Sort}\,v$ only for $u = v$. The substitution lemma, generation and the typing of types of @lem:dept-pts-basic hold for the calculus with the same proofs, with $\equiv$ for β-equality and a case for the rule of constants.
 
-::: theorem thm:cic-subject-reduction (Subject reduction)
+::: theorem thm:cic-subject-reduction (Subject reduction) {lean="none: this library has only the case of a fragment with simple types and Nat, not the full calculus"}
 If $\mathcal{E}; \Gamma \vdash t : C$ and $t \to t'$, then $\mathcal{E}; \Gamma \vdash t' : C$.
 :::
 
@@ -25,9 +25,6 @@ A β-step $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$ goes as in @thm:dept-subjec
 A δ-step $c \to_\delta d$ for a definition $c : A := d$ of $\mathcal{E}$. Generation gives $C \equiv A$. The environment is well formed, so $d : A$ in the part of $\mathcal{E}$ before $c$, hence in $\mathcal{E}$ and in $\Gamma$ by weakening, and conversion gives $d : C$.
 
 An ι-step $T.\mathrm{rec}\,\vec{p}\,M\,\vec{f}\,\vec{\imath}\,(c_j\,\vec{q}\,\vec{a}) \to_\iota f_j\,\vec{a}\,\vec{h}$. Generation on the applications gives the types of the parts and $C \equiv M\,\vec{\imath}\,(c_j\,\vec{q}\,\vec{a})$. This is the case of @thm:indt-recursor-type, which shows that the right side has the type $M\,\vec{e}\,(c_j\,\vec{p}\,\vec{a})$, with $\vec{e}$ the indices that $c_j$ gives. The type of the major premise gives $T\,\vec{q}\,\vec{e} \equiv T\,\vec{p}\,\vec{\imath}$, and by part 1 of @thm:cic-confluence the arguments are convertible, so $\vec{q} \equiv \vec{p}$ and $\vec{e} \equiv \vec{\imath}$, and the two types are convertible.
-:::
-
-::: lean thm:cic-subject-reduction
 :::
 
 ::: proposition prop:cic-unique-type (Uniqueness of types)

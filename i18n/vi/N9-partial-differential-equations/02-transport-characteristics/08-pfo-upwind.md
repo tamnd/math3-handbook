@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ ngược gió"
 source: content/N9-partial-differential-equations/02-transport-characteristics/08-pfo-upwind.md
-source_hash: "e3d2b1af"
+source_hash: "112e1b0f"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ U_j^{k+1} = (1 - \lambda) U_j^k + \lambda U_{j-1}^k , \qquad U_j^0 = g(jh) \q
 
 Số Courant là quãng đường gió đi được trong một bước thời gian, đo bằng số ô có độ dài $h$. Với $0 \le \lambda \le 1$, giá trị mới là trung bình của hai giá trị cũ, với các trọng số $1 - \lambda$ và $\lambda$. Có một lý do hình học cho điều này. Nghiệm chính xác lấy giá trị tại $jh$ từ điểm $jh - b\tau = (j - \lambda)h$ ở thời điểm cũ. Với $0 \le \lambda \le 1$, điểm này nằm giữa hai điểm lưới, và lược đồ đọc giá trị ở đó bằng nội suy tuyến tính.
 
-::: theorem thm:pfo-upwind (Sự hội tụ của lược đồ ngược gió)
+::: theorem thm:pfo-upwind (Sự hội tụ của lược đồ ngược gió) {lean="none: thư viện này chỉ có các cận của các giá trị tính được, chưa có cận của sai số"}
 Cho $b > 0$, $h > 0$ và $\tau > 0$ với $0 < \lambda \le 1$, trong đó $\lambda = \frac{b\tau}{h}$. Cho $g$ là một hàm bị chặn trên $\mathbb{R}$.
 
 1. Mọi giá trị tính được đều thỏa mãn $\inf g \le U_j^k \le \sup g$.
@@ -42,9 +42,6 @@ Nhân hai đẳng thức với $1 - \lambda$ và $\lambda$ rồi cộng lại. C
 $$ \big| (1 - \lambda) u_j^k + \lambda u_{j-1}^k - u_j^{k+1} \big| \le \tfrac12 \lambda (1 - \lambda) \big( \lambda + (1 - \lambda) \big) h^2 M = \tfrac12 \lambda (1 - \lambda) h^2 M . $$
 
 Bước 3, phép cộng. Sai số $E_j^k = U_j^k - u_j^k$ thỏa mãn hệ thức truy hồi của Bước 1 với $r = \frac12 \lambda(1 - \lambda)h^2 M$, và $E_j^0 = 0$. Theo @eq:pfo-stability, $\sup_j |E_j^k| \le kr$. Vì $k\lambda h = kb\tau = bt_k$, đây chính là @eq:pfo-upwind-error. Vì $1 - \lambda \le 1$ và $h \le \tau + h$, cận với hằng số $C$ suy ra từ đó.
-:::
-
-::: lean thm:pfo-upwind
 :::
 
 Chứng minh có hai phần, và hai phần này trở lại trong mọi chứng minh hội tụ của một phương pháp lưới. Lược đồ gần như đúng với nghiệm chính xác (Bước 2), và nó không làm sai số lớn lên (Bước 1). Phần thứ hai là tính ổn định của lược đồ, và đó là chỗ đã dùng $\lambda \le 1$.

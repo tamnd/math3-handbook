@@ -1,7 +1,7 @@
 ---
 title: Cơ sở
 source: content/G1-topology/01-spaces-and-bases/04-tsp-bases.md
-source_hash: "a10b7662"
+source_hash: "c5581558"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Tính chất 2 là hình ảnh của @fig:tsp-basis-criterion.
 Một điểm $x$ nằm trong hai tập cơ sở $B_1$ và $B_2$, và một tập cơ sở thứ ba $B_3$ chứa $x$ và nằm trong $B_1 \cap B_2$.
 :::
 
-::: theorem thm:tsp-basis-criterion (Tiêu chuẩn cơ sở)
+::: theorem thm:tsp-basis-criterion (Tiêu chuẩn cơ sở) {lean="none: thư viện này chỉ có một chiều của tiêu chuẩn, chưa có chiều ngược lại và chưa có tôpô sinh bởi một cơ sở"}
 1. Cho $\mathcal{B}$ là một cơ sở. Tôpô sinh bởi $\mathcal{B}$ là một tôpô, và các tập mở của nó là các hợp của các phần tử của $\mathcal{B}$.
 2. Cho $(X, \mathcal{T})$ là một không gian và $\mathcal{B} \subseteq \mathcal{T}$. Khi đó $\mathcal{B}$ là một cơ sở sinh ra $\mathcal{T}$ đúng khi với mỗi $U \in \mathcal{T}$ và mỗi $x \in U$ có một $B \in \mathcal{B}$ với $x \in B \subseteq U$.
 :::
@@ -35,9 +35,6 @@ Một điểm $x$ nằm trong hai tập cơ sở $B_1$ và $B_2$, và một tậ
 Với phần 1, tập rỗng mở vì nó không có điểm nào, và $X$ mở theo tính chất 1. Một hợp của các tập mở là mở: một điểm của hợp nằm trong một trong các tập đó, và một tập cơ sở quanh nó nằm trong tập đó. Cho $U$ và $V$ mở và $x \in U \cap V$. Chọn $B_1, B_2 \in \mathcal{B}$ với $x \in B_1 \subseteq U$ và $x \in B_2 \subseteq V$. Tính chất 2 cho $B_3$ với $x \in B_3 \subseteq U \cap V$. Mỗi $B \in \mathcal{B}$ là mở, vì chính $B$ dùng được cho mỗi điểm của nó. Vậy các hợp của các tập cơ sở là mở. Mỗi tập mở $U$ là hợp của các tập cơ sở được chọn quanh các điểm của nó.
 
 Với phần 2, nếu $\mathcal{B}$ sinh ra $\mathcal{T}$, điều kiện chính là định nghĩa. Ngược lại, giả sử có điều kiện. Với $U = X$ nó cho tính chất 1, và với tập mở $U = B_1 \cap B_2$ nó cho tính chất 2. Theo điều kiện, mỗi $U \in \mathcal{T}$ mở trong tôpô sinh bởi $\mathcal{B}$. Mỗi tập mở trong tôpô đó là một hợp của các phần tử của $\mathcal{B} \subseteq \mathcal{T}$, nên nó thuộc $\mathcal{T}$.
-:::
-
-::: lean thm:tsp-basis-criterion
 :::
 
 Các hình cầu của một không gian mêtric tạo thành một cơ sở của tôpô của nó. Các hình cầu có bán kính hữu tỉ $1/m$ cũng vậy. Các khoảng mở có hai đầu mút hữu tỉ tạo thành một cơ sở đếm được của $\mathbb{R}$. Các tập $\{x\}$ tạo thành một cơ sở của tôpô rời rạc. Trong một không gian hữu hạn, các tập mở nhỏ nhất $U_x$ của @sec:tsp-closed tạo thành một cơ sở, vì mỗi tập mở $U \ni x$ chứa $U_x$.

@@ -14,15 +14,12 @@ With the coordinates of @thm:pont-dual-examples this is the last column of the t
 $$ \widehat{f * g} = \hat f \, \hat g , \qquad \widehat{\tau_h f}(\chi) = \overline{\chi(h)} \, \hat f(\chi) , \qquad \widehat{\psi f}(\chi) = \hat f(\chi \overline{\psi}) , \qquad \widehat{f^*} = \overline{\hat f} , $$ {#eq:pont-rules}
 where $\psi \in \hat G$ and $f^*(x) = \overline{f(-x)}$. The first is @eq:pont-multiplicative, and the others follow from the definition and the invariance of the measure.
 
-::: proposition prop:pont-riemann-lebesgue (Riemann-Lebesgue lemma on $G$)
+::: proposition prop:pont-riemann-lebesgue (Riemann-Lebesgue lemma on $G$) {lean="none: this library has only the bound by the norm of `f`, not that the transform vanishes at infinity"}
 Let $f \in L^1(G)$. Then $\hat f$ is continuous on $\hat G$ with $|\hat f| \le \lVert f \rVert_1$, and it vanishes at infinity: for each $\varepsilon > 0$ the set $\{ \chi : |\hat f(\chi)| \ge \varepsilon \}$ is compact.
 :::
 
 ::: proof
 The bound holds since $|\chi| = 1$, and continuity is part 2 of @prop:pont-gelfand. Let $D = \hat G \cup \{0\}$ be the weak-star compact set in the proof of part 3. On it $\varphi \mapsto \varphi(f)$ is continuous, with the value $0$ at $\varphi = 0$. So $\{\varphi \in D : |\varphi(f)| \ge \varepsilon\}$ is closed in $D$, hence compact, and it lies in $\hat G$.
-:::
-
-::: lean prop:pont-riemann-lebesgue
 :::
 
 On $\mathbb{R}^n$ and on $\mathbb{T}$ this is the lemma of Chapters 5 and 1, proved here without smooth functions. On $\mathbb{Z}$ it says only that $\hat f$ is continuous, since $\hat{\mathbb{Z}}$ is compact.

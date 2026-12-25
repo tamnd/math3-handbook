@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Newton tắt dần và độ giảm Newton"
 source: content/C4-optimization/08-newton-quasi-newton/02-qnwt-damped.md
-source_hash: "8214a785"
+source_hash: "9db1b8d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Nếu $\nabla^2 f(x)$ xác định dương và $\nabla f(x) \ne 0$ thì bước 
 Nghịch đảo của một ma trận xác định dương là xác định dương. Vậy $\nabla f(x)^{\mathsf T} p = - \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) < 0$.
 :::
 
+::: lean prop:qnwt-descent
+:::
+
 Đây là trường hợp $D = \nabla^2 f(x)^{-1}$ của nhận xét sau @def:gdes-descent-direction.
 
 ## Độ giảm Newton
@@ -25,6 +28,9 @@ Số $-\nabla f(x)^{\mathsf T} p$ trong chứng minh đo khoảng cách từ $x$
 ::: definition def:qnwt-decrement (Độ giảm Newton)
 Cho $\nabla^2 f(x)$ xác định dương. **Độ giảm Newton** của $f$ tại $x$ là
 $$ \lambda(x) = \big( \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) \big)^{1/2} . $$ {#eq:qnwt-decrement}
+:::
+
+::: lean def:qnwt-decrement
 :::
 
 Với bước Newton $p$, ta có $\lambda(x)^2 = -\nabla f(x)^{\mathsf T} p = p^{\mathsf T} \nabla^2 f(x) p$. Vậy $\lambda(x)$ là độ dài của bước Newton trong chuẩn $(v^{\mathsf T} \nabla^2 f(x) v)^{1/2}$ cho bởi ma trận Hesse. Nó bất biến afin: với $g(y) = f(Ay + b)$, các công thức trong chứng minh của @prop:qnwt-affine-invariance cho $\lambda_g(y) = \lambda_f(Ay + b)$ (@exr:qnwt-affine-decrement).
