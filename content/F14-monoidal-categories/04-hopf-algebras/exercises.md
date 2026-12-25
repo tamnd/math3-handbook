@@ -89,6 +89,6 @@ Let $H$ be a Hopf monoid in a symmetric monoidal category with $\mu \circ \sigma
 
 ## Talk about it
 
-- Teach it: explain to a friend why a set can be copied in one way only, and why a vector space has many coproducts. Use the coins and the two sides of a coin as basis vectors.
+- Teach it: explain to a friend why a set can be copied in one way only, and why a vector space has many coproducts. Use the two sides of a coin, first as a set and then as basis vectors.
 - A group can be given by a product and a unit, and the inverse is then a property. Which parts of a Hopf algebra are data, and which are properties?
 - Project: extend the Go package so that it finds the antipode of a bialgebra from the shear map. Test it on the monoid algebras of all monoids with 3 elements.
