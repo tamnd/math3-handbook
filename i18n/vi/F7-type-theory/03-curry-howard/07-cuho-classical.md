@@ -1,7 +1,7 @@
 ---
 title: Logic cổ điển và điều khiển
 source: content/F7-type-theory/03-curry-howard/07-cuho-classical.md
-source_hash: "107afb71"
+source_hash: "409923de"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,8 @@ func Negative(a *Prop) *Prop {
 
 Bản dịch của luật bài trung $p \vee \neg p$ là $\neg(\neg\neg\neg p \wedge \neg\neg\neg\neg p)$, và cuộc tìm kiếm của @sec:cuho-inhabitation tìm ra hạng thức
 $$ \begin{aligned} &\lambda x_1{:}\neg\neg\neg p \wedge \neg\neg\neg\neg p.\operatorname{fst} x_1 \\ &\quad (\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(\operatorname{snd} x_1 (\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))). \end{aligned} $$
-Bản dịch của $\neg\neg p \to p$ là $\neg\neg\neg\neg p \to \neg\neg p$, với hạng thức $\lambda x_1{:}\neg\neg\neg\neg p.\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(x_1(\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))$.
+Bản dịch của $\neg\neg p \to p$ là $\neg\neg\neg\neg p \to \neg\neg p$, với hạng thức
+$$ \lambda x_1{:}\neg\neg\neg\neg p.\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(x_1(\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4)))) . $$
 
 Bước làm cho phép dịch hoạt động là một bổ đề về phủ định kép. Một công thức $B$ là *ổn định* nếu $\vdash_{\mathrm{i}} \neg\neg B \to B$.
 

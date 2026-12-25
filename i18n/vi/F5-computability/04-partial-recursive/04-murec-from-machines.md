@@ -1,7 +1,7 @@
 ---
 title: "Các máy đều đệ quy"
 source: content/F5-computability/04-partial-recursive/04-murec-from-machines.md
-source_hash: "7388f879"
+source_hash: "ceee207f"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Hàm $\operatorname{set}$ là đệ quy nguyên thủy.
 
 ::: proof
 Mã $\operatorname{code}(a_1, \dots, a_n) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_n))$ tăng theo từng phần tử, bằng quy nạp theo $n$, vì $\pi$ tăng theo từng đối số. Mỗi phần tử của $z$ nhiều nhất bằng $z$, vì $\pi(a, w) \ge a$. Vậy mọi phần tử của $\operatorname{set}(z, i, a)$ nhiều nhất bằng $v = \max(z, a)$, và $\operatorname{set}(z, i, a)$ nhiều nhất bằng mã $\operatorname{rep}(v, n)$ của $n = \operatorname{lh}(z)$ bản sao của $v$. Hàm $\operatorname{rep}$ là phép đệ quy nguyên thủy $\operatorname{rep}(v, 0) = 0$, $\operatorname{rep}(v, n + 1) = \operatorname{cons}(v, \operatorname{rep}(v, n))$. Khi đó
-$$ \operatorname{set}(z, i, a) = \mu w \le \operatorname{rep}(v, n) \, [\, \operatorname{lh}(w) = n \wedge \operatorname{entry}(w, i) = a \wedge \forall j \le n \, (j \ne i \rightarrow \operatorname{entry}(w, j) = \operatorname{entry}(z, j)) \,], $$
+$$ \begin{aligned} \operatorname{set}(z, i, a) &= \mu w \le \operatorname{rep}(v, n) \, [\, \operatorname{lh}(w) = n \wedge \operatorname{entry}(w, i) = a \\ &\wedge \forall j \le n \, (j \ne i \rightarrow \operatorname{entry}(w, j) = \operatorname{entry}(z, j)) \,], \end{aligned} $$
 một phép cực tiểu hóa bị chặn của một vị từ đệ quy nguyên thủy (@thm:prec-closure, @prop:prec-coding). Phép tìm kiếm tìm ra mã, vì đúng một dãy có các phần tử này và mã của nó nằm dưới cận.
 :::
 
@@ -139,7 +139,7 @@ $$ \varphi^{(k)}_e(x) \simeq U(\mu s \, [\, T_k(e, x, s) \,]). $$ {#eq:murec-nor
 
 ::: proof
 $T_k(e, x, s)$ tương đương với
-$$ \operatorname{lh}(s) \ge 1 \wedge \operatorname{entry}(s, 1) = \operatorname{init}_k(e, x) \wedge \operatorname{Halt}(e, \operatorname{entry}(s, \operatorname{lh}(s))) \wedge \forall i < \operatorname{lh}(s) \, \bigl( i \ge 1 \rightarrow \neg \operatorname{Halt}(e, \operatorname{entry}(s, i)) \wedge \operatorname{entry}(s, i + 1) = \operatorname{step}(e, \operatorname{entry}(s, i)) \bigr). $$
+$$ \begin{aligned} &\operatorname{lh}(s) \ge 1 \wedge \operatorname{entry}(s, 1) = \operatorname{init}_k(e, x) \wedge \operatorname{Halt}(e, \operatorname{entry}(s, \operatorname{lh}(s))) \\ &\wedge \forall i < \operatorname{lh}(s) \, \bigl( i \ge 1 \rightarrow \neg \operatorname{Halt}(e, \operatorname{entry}(s, i)) \wedge \operatorname{entry}(s, i + 1) = \operatorname{step}(e, \operatorname{entry}(s, i)) \bigr). \end{aligned} $$
 Thật vậy, các điều kiện nói rằng các phần tử của $s$ là các mã của $c_0, c_1, \dots$ cho tới cấu hình dừng đầu tiên, bằng quy nạp theo $i$ với @thm:murec-step-primitive. Lượng từ bị chặn bởi $\operatorname{lh}(s)$, nên $T_k$ là đệ quy nguyên thủy theo @thm:prec-closure và @prop:prec-coding, và $U$ là một hợp của $\operatorname{entry}$ và $\operatorname{lh}$.
 
 Hàm bên trong phép tìm kiếm, $\overline{\operatorname{sg}}(\chi_{T_k}(e, x, s))$, là toàn phần. Nếu lần chạy của $P_e$ trên $x$ dừng, đúng một $s$ thỏa mãn $T_k(e, x, s)$, phép tìm kiếm tìm ra nó, và $U(s)$ là nội dung của $R_0$ ở cuối lần chạy, tức là $\varphi^{(k)}_e(x)$. Nếu lần chạy không dừng, không $s$ nào thỏa mãn $T_k$, phép tìm kiếm không bao giờ dừng, và cả hai vế của @eq:murec-normal-form đều không xác định.

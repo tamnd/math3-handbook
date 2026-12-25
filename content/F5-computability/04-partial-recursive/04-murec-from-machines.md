@@ -22,7 +22,7 @@ The function $\operatorname{set}$ is primitive recursive.
 
 ::: proof
 The code $\operatorname{code}(a_1, \dots, a_n) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_n))$ is increasing in each entry, by induction on $n$, since $\pi$ is increasing in each argument. Each entry of $z$ is at most $z$, since $\pi(a, w) \ge a$. So every entry of $\operatorname{set}(z, i, a)$ is at most $v = \max(z, a)$, and $\operatorname{set}(z, i, a)$ is at most the code $\operatorname{rep}(v, n)$ of $n = \operatorname{lh}(z)$ copies of $v$. The function $\operatorname{rep}$ is the primitive recursion $\operatorname{rep}(v, 0) = 0$, $\operatorname{rep}(v, n + 1) = \operatorname{cons}(v, \operatorname{rep}(v, n))$. Then
-$$ \operatorname{set}(z, i, a) = \mu w \le \operatorname{rep}(v, n) \, [\, \operatorname{lh}(w) = n \wedge \operatorname{entry}(w, i) = a \wedge \forall j \le n \, (j \ne i \rightarrow \operatorname{entry}(w, j) = \operatorname{entry}(z, j)) \,], $$
+$$ \begin{aligned} \operatorname{set}(z, i, a) &= \mu w \le \operatorname{rep}(v, n) \, [\, \operatorname{lh}(w) = n \wedge \operatorname{entry}(w, i) = a \\ &\wedge \forall j \le n \, (j \ne i \rightarrow \operatorname{entry}(w, j) = \operatorname{entry}(z, j)) \,], \end{aligned} $$
 a bounded minimization of a primitive recursive predicate (@thm:prec-closure, @prop:prec-coding). The search finds the code, since exactly one sequence has these entries and its code is below the bound.
 :::
 
@@ -135,7 +135,7 @@ In particular every computable function is partial recursive.
 
 ::: proof
 $T_k(e, x, s)$ is equivalent to
-$$ \operatorname{lh}(s) \ge 1 \wedge \operatorname{entry}(s, 1) = \operatorname{init}_k(e, x) \wedge \operatorname{Halt}(e, \operatorname{entry}(s, \operatorname{lh}(s))) \wedge \forall i < \operatorname{lh}(s) \, \bigl( i \ge 1 \rightarrow \neg \operatorname{Halt}(e, \operatorname{entry}(s, i)) \wedge \operatorname{entry}(s, i + 1) = \operatorname{step}(e, \operatorname{entry}(s, i)) \bigr). $$
+$$ \begin{aligned} &\operatorname{lh}(s) \ge 1 \wedge \operatorname{entry}(s, 1) = \operatorname{init}_k(e, x) \wedge \operatorname{Halt}(e, \operatorname{entry}(s, \operatorname{lh}(s))) \\ &\wedge \forall i < \operatorname{lh}(s) \, \bigl( i \ge 1 \rightarrow \neg \operatorname{Halt}(e, \operatorname{entry}(s, i)) \wedge \operatorname{entry}(s, i + 1) = \operatorname{step}(e, \operatorname{entry}(s, i)) \bigr). \end{aligned} $$
 Indeed, the conditions say that the entries of $s$ are the codes of $c_0, c_1, \dots$ up to the first halting configuration, by induction on $i$ with @thm:murec-step-primitive. The quantifier is bounded by $\operatorname{lh}(s)$, so $T_k$ is primitive recursive by @thm:prec-closure and @prop:prec-coding, and $U$ is a composition of $\operatorname{entry}$ and $\operatorname{lh}$.
 
 The function inside the search, $\overline{\operatorname{sg}}(\chi_{T_k}(e, x, s))$, is total. If the run of $P_e$ on $x$ halts, exactly one $s$ satisfies $T_k(e, x, s)$, the search finds it, and $U(s)$ is the content of $R_0$ at the end of the run, which is $\varphi^{(k)}_e(x)$. If the run does not halt, no $s$ satisfies $T_k$, the search never stops, and both sides of @eq:murec-normal-form are undefined.

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A3-groups/06-symmetric-alternating/solutions.md
-source_hash: "c165a505"
+source_hash: "300aaa41"
 translator: agent
 reviewed_by: ""
 ---
@@ -143,7 +143,7 @@ Một nhóm con chuẩn tắc là hợp của các lớp và chứa $e$, nên c�
 2. Đặt $T = B \setminus \{f\}$, và gọi $w$ là đường đi từ vị trí gốc đến $f$. Ô trống không bao giờ đi vào một ô của $T$, nên các quân ở đó không di chuyển, và $w$, xem như một hoán vị của các ô, giữ cố định từng ô của $T$. Đưa ô trống đi vòng quanh $B$ từ $f$, theo chiều nào cũng được, sẽ quay vòng ba quân trong $T$, như trong @fig:alt-fifteen-parity. Đi ngược lại theo $w$ cho $w^{-1}$. Kết quả $w^{-1} c\, w$ bằng $c$ theo @eq:alt-relabel, vì $w$ giữ cố định giá của $c$. Hai chiều cho hai chu trình độ dài 3 của $T$.
 3. Cho $a \neq b$ là các điểm của $Y$. Có một hoán vị của $Y$ đưa $y_1$ tới $a$ và $y_2$ tới $b$. Nếu hoán vị đó lẻ, hãy nối tiếp nó bởi một chuyển vị của hai điểm khác của $Y$, các điểm này tồn tại vì $|Y| \geq 4$. Kết quả $g$ là hoán vị chẵn, nên nó là tích của các chu trình độ dài 3 của $Y$ (@prop:alt-three-cycles-generate) và nằm trong $K$. Nó giữ cố định $z$, nên $g(y_1\ y_2\ z)g^{-1} = (a\ b\ z)$ thuộc $K$. Các chu trình này, cùng với các chu trình độ dài 3 của $Y$, là tất cả các chu trình độ dài 3 của $Y \cup \{z\}$.
 4. Khối $\{11, 12, 15, 16\}$ với $f = 16$ cho các chu trình độ dài 3 của $\{11, 12, 15\}$. Khối $\{10, 11, 14, 15\}$ với $f = 10$, đạt tới bằng đường đi $16, 12, 8, 7, 6, 10$, cho các chu trình độ dài 3 của $\{11, 14, 15\}$. Theo @exr:alt-a4-no-six, các chu trình này sinh ra mọi hoán vị chẵn của $Y = \{11, 12, 14, 15\}$. Bây giờ thêm các ô theo thứ tự $10, 13, 9, 8, 7, 6, 5, 4, 3, 2, 1$ với các bộ ba
-$$ \{10, 14, 15\},\ \{10, 13, 14\},\ \{9, 13, 14\},\ \{8, 11, 12\},\ \{7, 10, 11\},\ \{6, 9, 10\},\ \{5, 6, 10\},\ \{4, 7, 8\},\ \{3, 6, 7\},\ \{2, 6, 7\},\ \{1, 5, 6\} . $$
+$$ \begin{aligned} &\{10, 14, 15\},\ \{10, 13, 14\},\ \{9, 13, 14\},\ \{8, 11, 12\},\ \{7, 10, 11\},\ \{6, 9, 10\}, \\ &\{5, 6, 10\},\ \{4, 7, 8\},\ \{3, 6, 7\},\ \{2, 6, 7\},\ \{1, 5, 6\} . \end{aligned} $$
 Mỗi bộ ba là $B \setminus \{f\}$ với một khối $B$ có ô thứ tư $f$ không phải là một góc của bàn, và ô trống có thể đến $f$ bằng cách đi vòng quanh bộ ba. Mỗi bộ ba chứa ô mới và hai ô đã nằm trong $Y$, nên phần 3 áp dụng được ở mỗi bước. Cuối cùng $H$ chứa mọi chu trình độ dài 3 của 15 ô, và $H = A_{15}$.
 :::
 

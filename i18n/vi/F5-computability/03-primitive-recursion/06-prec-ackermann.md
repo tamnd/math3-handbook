@@ -1,7 +1,7 @@
 ---
 title: "Hàm Ackermann-Péter"
 source: content/F5-computability/03-primitive-recursion/06-prec-ackermann.md
-source_hash: "4b81bda3"
+source_hash: "e1fed403"
 translator: agent
 reviewed_by: ""
 ---
@@ -150,7 +150,7 @@ bước cuối theo phần 5. Vậy $K + 2$ là một cận cho $h$.
 *Phép đệ quy.* Cho $h = \operatorname{Rec}(f, g)$, và cho $M$ ít nhất là một cận cho $f$ và cho $g$. Viết $s = \max x$. Ta chứng minh bằng quy nạp theo $y$ rằng
 $$ h(x, y) < A(M + 1, s + y). $$ {#eq:prec-dominate-step}
 Với $y = 0$, $h(x, 0) = f(x) < A(M, s) \le A(M + 1, s)$. Với bước quy nạp, các đối số $x$, $y$ và $h(x, y)$ của $g$ đều nhỏ hơn $A(M + 1, s + y)$: hai đối số đầu không vượt quá $s + y$, số này nhỏ hơn theo phần 1, và đối số thứ ba theo quy nạp. Vậy theo phần 2,
-$$ h(x, y + 1) = g(x, y, h(x, y)) < A(M, \max(s, y, h(x, y))) < A(M, A(M + 1, s + y)) = A(M + 1, s + y + 1). $$
+$$ \begin{aligned} h(x, y + 1) &= g(x, y, h(x, y)) < A(M, \max(s, y, h(x, y))) \\ &< A(M, A(M + 1, s + y)) = A(M + 1, s + y + 1). \end{aligned} $$
 Bây giờ cho $t = \max(x, y) = \max(s, y)$. Khi đó $s + y \le 2t < A(2, t)$. Với $K = \max(M + 1, 2)$, @eq:prec-dominate-step và các phần 2 và 5 cho
 $$ h(x, y) < A(M + 1, A(2, t)) \le A(K, A(K, t)) < A(K + 2, t). $$
 Vậy $K + 2$ là một cận cho $h$.

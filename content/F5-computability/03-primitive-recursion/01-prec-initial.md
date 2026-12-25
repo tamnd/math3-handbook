@@ -25,7 +25,7 @@ For $l = 1$ this is the composition $g \circ f_1$ of F1. Each initial function i
 ## What composition does
 
 The projections look idle, but with composition they move arguments around. Let $g \colon \mathbb{N}^2 \to \mathbb{N}$. Then
-$$ g \circ (\operatorname{proj}^2_2, \operatorname{proj}^2_1)(x, y) = g(y, x), \quad g \circ (\operatorname{proj}^1_1, \operatorname{proj}^1_1)(x) = g(x, x), \quad g \circ (\operatorname{proj}^3_1, \operatorname{proj}^3_3)(x, y, z) = g(x, z). $$
+$$ \begin{gathered} g \circ (\operatorname{proj}^2_2, \operatorname{proj}^2_1)(x, y) = g(y, x), \quad g \circ (\operatorname{proj}^1_1, \operatorname{proj}^1_1)(x) = g(x, x), \\ g \circ (\operatorname{proj}^3_1, \operatorname{proj}^3_3)(x, y, z) = g(x, z). \end{gathered} $$
 So we may swap arguments, repeat an argument, and add arguments that the function ignores. From now on we do this without writing the projections, and write for instance $h(x, y, z) = g(x, z)$.
 
 The constants come from zero and the successor. The constant function $c$ of $k$ arguments is
