@@ -11,7 +11,7 @@ This proof is a conversation, and it convinces only the person who asks the ques
 A statement is a string $x$, and the true statements form a set $L$ of strings. Two algorithms talk about $x$. The prover $\mathcal{P}$ wants to convince the verifier $\mathcal{V}$ that $x \in L$. They send messages in turns, both with their own random choices, and at the end $\mathcal{V}$ accepts or rejects. We write $\langle \mathcal{P}, \mathcal{V} \rangle(x)$ for the output of $\mathcal{V}$, a random variable with the values accept and reject.
 
 ::: definition def:zkpf-interactive-proof (Interactive proof)
-An **interactive proof** for a set $L$ of strings is a pair $(\mathcal{P}, \mathcal{V})$ of algorithms that exchange messages on a common input $x$, where $\mathcal{V}$ is probabilistic with a running time polynomial in the length $\lvert x \rvert$. It has two properties, for a function $\varepsilon$ of $\lvert x \rvert$ with values in $[0, 1)$.
+An **interactive proof** for a set $L$ of strings is a pair $(\mathcal{P}, \mathcal{V})$ of algorithms that exchange messages on a common input $x$. Here $\mathcal{V}$ is probabilistic with a running time polynomial in the length $\lvert x \rvert$. It has two properties, for a function $\varepsilon$ of $\lvert x \rvert$ with values in $[0, 1)$.
 
 1. Completeness: for every $x \in L$, $\Pr[\langle \mathcal{P}, \mathcal{V} \rangle(x) = \text{accept}] = 1$.
 2. Soundness: for every $x \notin L$ and every algorithm $\mathcal{P}^*$, with no bound on its time, $\Pr[\langle \mathcal{P}^*, \mathcal{V} \rangle(x) = \text{accept}] \le \varepsilon(\lvert x \rvert)$.
