@@ -1,0 +1,12 @@
+key: merkle1989b
+type: inproceedings
+authors: [Ralph C. Merkle]
+title: A certified digital signature
+booktitle: Advances in Cryptology, CRYPTO '89
+series: Lecture Notes in Computer Science 435
+publisher: Springer
+year: 1990
+pages: 218-238
+doi: 10.1007/0-387-34805-0_21
+open: false
+note: Authenticates many one-time public keys by a tree of hashes, so that one short public key covers many signatures.
