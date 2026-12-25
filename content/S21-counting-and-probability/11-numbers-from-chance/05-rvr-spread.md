@@ -69,9 +69,9 @@ $$ \operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y). $$
 
 ::: proof
 Sort the outcomes by the pair of values $(x, y)$ of $X$ and $Y$. As in the proof of @thm:rvr-outcomes,
-$$ E(XY) = \sum_{x, y} xy\, P(X = x \text{ and } Y = y) = \sum_{x, y} xy\, P(X = x) P(Y = y) = \Big(\sum_x x P(X = x)\Big)\Big(\sum_y y P(Y = y)\Big). $$
+$$ \begin{aligned} E(XY) &= \sum_{x, y} xy\, P(X = x \text{ and } Y = y) = \sum_{x, y} xy\, P(X = x) P(Y = y) \\ &= \Big(\sum_x x P(X = x)\Big)\Big(\sum_y y P(Y = y)\Big). \end{aligned} $$
 This is $E(X)E(Y)$. For the variance, expand $(X + Y)^2$ and use @thm:rvr-shortcut:
-$$ \operatorname{Var}(X + Y) = E(X^2) + 2E(XY) + E(Y^2) - \big(E(X) + E(Y)\big)^2 = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2\big(E(XY) - E(X)E(Y)\big). $$
+$$ \begin{aligned} \operatorname{Var}(X + Y) &= E(X^2) + 2E(XY) + E(Y^2) - \big(E(X) + E(Y)\big)^2 \\ &= \operatorname{Var}(X) + \operatorname{Var}(Y) + 2\big(E(XY) - E(X)E(Y)\big). \end{aligned} $$
 The last bracket is 0.
 :::
 

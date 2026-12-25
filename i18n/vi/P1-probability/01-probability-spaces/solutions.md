@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P1-probability/01-probability-spaces/solutions.md
-source_hash: "d2cc2228"
+source_hash: "5e0eee02"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ps-axioms
-1. Các nguyên tử là $\{1\}$, $\{2\}$ và $\{3, 4\}$, nên σ-đại số là $\{\varnothing, \{1\}, \{2\}, \{3, 4\}, \{1, 2\}, \{1, 3, 4\}, \{2, 3, 4\}, \Omega\}$, gồm $2^3 = 8$ phần tử.
+1. Các nguyên tử là $\{1\}$, $\{2\}$ và $\{3, 4\}$, nên σ-đại số có $2^3 = 8$ phần tử:
+
+   $$ \{\varnothing, \{1\}, \{2\}, \{3, 4\}, \{1, 2\}, \{1, 3, 4\}, \{2, 3, 4\}, \Omega\} . $$
 2. Không. Bản thân tập $\mathbb{N}$ không hữu hạn, nên quy tắc 1 bị vi phạm. Quy tắc 2 cũng bị vi phạm: phần bù của một tập hữu hạn là tập vô hạn.
 3. Không. Phép mở rộng bằng tổng cho $\mathbb{P}(\Omega) = 0.5 + 0.3 + 0.3 = 1.1$, chứ không phải 1.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Công thức từ một tổng thu gọn"
 source: content/S20-sequences-and-series/09-squares-and-cubes/03-sqc-telescoping.md
-source_hash: "5ffbbb09"
+source_hash: "3676751b"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Với mọi số tự nhiên $n \ge 1$, $3P_n = (n + 1)^3 - (n + 1) - 3T_n$, và
 
 ::: proof
 Đẳng thức thứ nhất là phép tính ở trên, với $1 + n = n + 1$. Mỗi phần của vế phải của nó có thừa số $n + 1$:
-$$ (n + 1)^3 - (n + 1) - \frac{3n(n + 1)}{2} = (n + 1)\left((n + 1)^2 - 1 - \frac{3n}{2}\right) = (n + 1)\,\frac{2n^2 + 4n - 3n}{2} = \frac{(n + 1)\,n\,(2n + 1)}{2}. $$
+$$ \begin{aligned} (n + 1)^3 - (n + 1) - \frac{3n(n + 1)}{2} &= (n + 1)\left((n + 1)^2 - 1 - \frac{3n}{2}\right) \\ &= (n + 1)\,\frac{2n^2 + 4n - 3n}{2} = \frac{(n + 1)\,n\,(2n + 1)}{2}. \end{aligned} $$
 Chia cho 3.
 :::
 

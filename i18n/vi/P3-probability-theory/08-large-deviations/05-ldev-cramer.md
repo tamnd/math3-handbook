@@ -1,7 +1,7 @@
 ---
 title: Định lý Cramér
 source: content/P3-probability-theory/08-large-deviations/05-ldev-cramer.md
-source_hash: "015d0826"
+source_hash: "6ac63c32"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Các điểm đơn lẻ quá nhỏ cho một phát biểu tổng quát: nếu $X
 
 ::: definition def:ldev-ldp (Nguyên lý độ lệch lớn)
 Cho $I : \mathbb{R} \to [0, \infty]$ nửa liên tục dưới. Các độ đo xác suất $\nu_1, \nu_2, \ldots$ trên $\mathbb{R}$ thỏa mãn **nguyên lý độ lệch lớn** với hàm tốc độ $I$ nếu
-$$ \limsup_{n \to \infty} \frac1n \log \nu_n(F) \le -\inf_{x \in F} I(x) \quad \text{với mỗi tập đóng } F , \qquad \liminf_{n \to \infty} \frac1n \log \nu_n(G) \ge -\inf_{x \in G} I(x) \quad \text{với mỗi tập mở } G . $$
+$$ \begin{gathered} \limsup_{n \to \infty} \frac1n \log \nu_n(F) \le -\inf_{x \in F} I(x) \quad \text{với mỗi tập đóng } F , \\ \liminf_{n \to \infty} \frac1n \log \nu_n(G) \ge -\inf_{x \in G} I(x) \quad \text{với mỗi tập mở } G . \end{gathered} $$
 Cùng định nghĩa đó áp dụng cho các độ đo xác suất trên một không gian mêtric, chẳng hạn tập các phân phối trên một tập hữu hạn trong @sec:ldev-sanov.
 :::
 

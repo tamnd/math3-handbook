@@ -39,7 +39,7 @@ The proof goes around the circle (3), (1), (2), (3), and it then connects (4) wi
 (1) gives (2). Integrate the tail, as @exr:sgv-tails-moments asks. The result is $\mathbb{E}|X|^p \le 2\,\Gamma(\frac{p}{2} + 1)\,K^p$, and this is at most $(K\sqrt{p})^p$ for $p \ge 2$. For $1 \le p < 2$ we have $\lVert X \rVert_{L^p} \le \lVert X \rVert_{L^2} \le K\sqrt{2} \le K\sqrt{2p}$.
 
 (2) gives (3). Let $s = 2\sqrt{e}\,K$. The terms of the exponential series are nonnegative, so the series and the mean can be exchanged (@thm:mct-monotone). With (2) for the exponents $2k$ and with $k! \ge (k/e)^k$,
-$$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \sum_{k \ge 1} \frac{\mathbb{E}[X^{2k}]}{k!\,s^{2k}} \le 1 + \sum_{k \ge 1} \Big(\frac{e}{k}\Big)^k \Big(\frac{2kK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} \Big(\frac{2eK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} 2^{-k} = 2 . $$
+$$ \begin{aligned} \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) &= 1 + \sum_{k \ge 1} \frac{\mathbb{E}[X^{2k}]}{k!\,s^{2k}} \\ &\le 1 + \sum_{k \ge 1} \Big(\frac{e}{k}\Big)^k \Big(\frac{2kK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} \Big(\frac{2eK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} 2^{-k} = 2 . \end{aligned} $$
 
 (1) gives (3). Let $s > K$. Since $e^{x^2/s^2} = 1 + \int_0^{|x|} \frac{2u}{s^2}\,e^{u^2/s^2}\,du$, Tonelli's theorem (@thm:fub-tonelli) gives
 $$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \int_0^\infty \frac{2u}{s^2}\,e^{u^2/s^2}\,\mathbb{P}(|X| \ge u)\,du \le 1 + \int_0^\infty \frac{4u}{s^2}\,e^{-u^2(1/K^2 - 1/s^2)}\,du = 1 + \frac{2K^2}{s^2 - K^2} . $$

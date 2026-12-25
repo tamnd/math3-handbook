@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S19-trigonometry/04-sine-cosine-laws/solutions.md
-source_hash: "54f6a6e7"
+source_hash: "996d36a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ Viết $1 - \cos C = \frac{2ab - a^2 - b^2 + c^2}{2ab} = \frac{c^2 - (a - b)^2}{
 
 ::: solution exr:law-heron
 (a) Theo @cor:law-cos-angle,
-$$ 1 - \cos C = \frac{c^2 - (a - b)^2}{2ab} = \frac{(c - a + b)(c + a - b)}{2ab}, \qquad 1 + \cos C = \frac{(a + b)^2 - c^2}{2ab} = \frac{(a + b - c)(a + b + c)}{2ab} . $$
+$$ \begin{gathered} 1 - \cos C = \frac{c^2 - (a - b)^2}{2ab} = \frac{(c - a + b)(c + a - b)}{2ab}, \\ 1 + \cos C = \frac{(a + b)^2 - c^2}{2ab} = \frac{(a + b - c)(a + b + c)}{2ab} . \end{gathered} $$
 Diện tích là $\frac12 ab \sin C$, nên $16 \cdot (\text{diện tích})^2 = 4a^2b^2 \sin^2 C = 4a^2b^2 (1 - \cos C)(1 + \cos C)$. Các thừa số $2ab$ bị triệt tiêu, và còn lại tích của bốn biểu thức trong ngoặc.
 
 (b) Chia mỗi biểu thức trong bốn ngoặc cho 2: chúng trở thành $s$, $s - a$, $s - b$ và $s - c$, và $16 \cdot (\text{diện tích})^2 = 16 s(s - a)(s - b)(s - c)$. Với 13, 14 và 15, $s = 21$, và diện tích là $\sqrt{21 \cdot 8 \cdot 7 \cdot 6} = \sqrt{7056} = 84$.

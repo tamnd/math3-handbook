@@ -78,7 +78,7 @@ Let $f$ and $g$ have domains that are symmetric about 0.
 
 ::: proof
 We prove the second statement; the others are alike. If $f(-x) = -f(x)$ and $g(-x) = -g(x)$, then
-$$ (f + g)(-x) = -f(x) - g(x) = -(f + g)(x), \qquad (fg)(-x) = (-f(x))(-g(x)) = f(x) g(x) = (fg)(x). $$
+$$ \begin{gathered} (f + g)(-x) = -f(x) - g(x) = -(f + g)(x), \\ (fg)(-x) = (-f(x))(-g(x)) = f(x) g(x) = (fg)(x). \end{gathered} $$
 So $f + g$ is odd and $fg$ is even.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Tổng và tích"
 source: content/S24-precalculus/02-new-from-old/01-nfo-sums-products.md
-source_hash: "0dc63515"
+source_hash: "2b8b0574"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Cho $f$ và $g$ có tập xác định đối xứng qua 0.
 
 ::: proof
 Ta chứng minh khẳng định thứ hai; các khẳng định khác tương tự. Nếu $f(-x) = -f(x)$ và $g(-x) = -g(x)$ thì
-$$ (f + g)(-x) = -f(x) - g(x) = -(f + g)(x), \qquad (fg)(-x) = (-f(x))(-g(x)) = f(x) g(x) = (fg)(x). $$
+$$ \begin{gathered} (f + g)(-x) = -f(x) - g(x) = -(f + g)(x), \\ (fg)(-x) = (-f(x))(-g(x)) = f(x) g(x) = (fg)(x). \end{gathered} $$
 Vậy $f + g$ lẻ và $fg$ chẵn.
 :::
 

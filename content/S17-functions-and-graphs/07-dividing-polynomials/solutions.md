@@ -155,6 +155,6 @@ So $u(x) = \frac{1}{2}$ and $v(x) = -\frac{1}{2}(x - 1)$ work.
 Since $x^3 - 1 = (x - 1)\left(x^2 + x + 1\right)$ and $y^k - 1$ is divisible by $y - 1$, each $x^{3k} - 1$ is divisible by $x^2 + x + 1$. Now write
 $$ x^{100} = x\left(x^{99} - 1\right) + x, \quad x^{50} = x^2\left(x^{48} - 1\right) + x^2, \quad x^{10} = x\left(x^9 - 1\right) + x. $$
 Since 99, 48 and 9 are multiples of 3, the brackets are divisible by $x^2 + x + 1$. So
-$$ x^{100} + x^{50} + x^{10} + 1 = (\text{a multiple of } x^2 + x + 1) + x + x^2 + x + 1 = (\text{a multiple of } x^2 + x + 1) + \left(x^2 + x + 1\right) + x. $$
+$$ \begin{aligned} x^{100} + x^{50} + x^{10} + 1 &= (\text{a multiple of } x^2 + x + 1) + x + x^2 + x + 1 \\ &= (\text{a multiple of } x^2 + x + 1) + \left(x^2 + x + 1\right) + x. \end{aligned} $$
 The remainder is $x$, since its degree 1 is less than 2.
 :::

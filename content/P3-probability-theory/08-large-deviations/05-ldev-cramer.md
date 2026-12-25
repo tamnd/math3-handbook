@@ -26,7 +26,7 @@ Single points are too small for a general statement: if $X$ has a density, then 
 
 ::: definition def:ldev-ldp (Large deviation principle)
 Let $I : \mathbb{R} \to [0, \infty]$ be lower semicontinuous. Probabilities $\nu_1, \nu_2, \ldots$ on $\mathbb{R}$ satisfy the **large deviation principle** with the rate function $I$ if
-$$ \limsup_{n \to \infty} \frac1n \log \nu_n(F) \le -\inf_{x \in F} I(x) \quad \text{for each closed } F , \qquad \liminf_{n \to \infty} \frac1n \log \nu_n(G) \ge -\inf_{x \in G} I(x) \quad \text{for each open } G . $$
+$$ \begin{gathered} \limsup_{n \to \infty} \frac1n \log \nu_n(F) \le -\inf_{x \in F} I(x) \quad \text{for each closed } F , \\ \liminf_{n \to \infty} \frac1n \log \nu_n(G) \ge -\inf_{x \in G} I(x) \quad \text{for each open } G . \end{gathered} $$
 The same definition applies to probabilities on a metric space, such as the set of laws on a finite set in @sec:ldev-sanov.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Cách trung bình bao xa"
 source: content/S21-counting-and-probability/11-numbers-from-chance/05-rvr-spread.md
-source_hash: "2848de1f"
+source_hash: "0f8cc6e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,9 +73,9 @@ $$ \operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y). $$
 
 ::: proof
 Xếp các kết quả theo cặp giá trị $(x, y)$ của $X$ và $Y$. Như trong chứng minh của @thm:rvr-outcomes,
-$$ E(XY) = \sum_{x, y} xy\, P(X = x \text{ và } Y = y) = \sum_{x, y} xy\, P(X = x) P(Y = y) = \Big(\sum_x x P(X = x)\Big)\Big(\sum_y y P(Y = y)\Big). $$
+$$ \begin{aligned} E(XY) &= \sum_{x, y} xy\, P(X = x \text{ và } Y = y) = \sum_{x, y} xy\, P(X = x) P(Y = y) \\ &= \Big(\sum_x x P(X = x)\Big)\Big(\sum_y y P(Y = y)\Big). \end{aligned} $$
 Đây là $E(X)E(Y)$. Với phương sai, khai triển $(X + Y)^2$ và dùng @thm:rvr-shortcut:
-$$ \operatorname{Var}(X + Y) = E(X^2) + 2E(XY) + E(Y^2) - \big(E(X) + E(Y)\big)^2 = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2\big(E(XY) - E(X)E(Y)\big). $$
+$$ \begin{aligned} \operatorname{Var}(X + Y) &= E(X^2) + 2E(XY) + E(Y^2) - \big(E(X) + E(Y)\big)^2 \\ &= \operatorname{Var}(X) + \operatorname{Var}(Y) + 2\big(E(XY) - E(X)E(Y)\big). \end{aligned} $$
 Ngoặc cuối cùng bằng 0.
 :::
 

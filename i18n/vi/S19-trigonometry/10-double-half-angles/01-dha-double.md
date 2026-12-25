@@ -1,7 +1,7 @@
 ---
 title: "Góc nhân đôi"
 source: content/S19-trigonometry/10-double-half-angles/01-dha-double.md
-source_hash: "d00cbd11"
+source_hash: "290af0bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ \tan 2a = \frac{2\tan a}{1 - \tan^2 a} . $$ {#eq:dha-tan-double}
 
 ::: proof
 Đặt $b = a$ trong @eq:afm-addition:
-$$ \sin 2a = \sin a \cos a + \cos a \sin a = 2\sin a \cos a , \qquad \cos 2a = \cos a \cos a - \sin a \sin a = \cos^2 a - \sin^2 a . $$
+$$ \begin{gathered} \sin 2a = \sin a \cos a + \cos a \sin a = 2\sin a \cos a , \\ \cos 2a = \cos a \cos a - \sin a \sin a = \cos^2 a - \sin^2 a . \end{gathered} $$
 Thay $\sin^2 a$ bằng $1 - \cos^2 a$ để được $2\cos^2 a - 1$, hoặc thay $\cos^2 a$ bằng $1 - \sin^2 a$ để được $1 - 2\sin^2 a$. Với tang, đặt $b = a$ trong công thức của $\tan(a + b)$ ở @thm:afm-tangent.
 :::
 
