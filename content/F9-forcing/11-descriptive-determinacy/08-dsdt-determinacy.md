@@ -79,7 +79,7 @@ Part 1 is @exr:dsdt-ad-choice. So under $\mathsf{AD}$ we have the countable choi
 
 Part 2 has a consequence for cardinals. Under $\mathsf{AD}$ there is no injection from $\omega_1$ into the reals: its image would be uncountable, so it would have a perfect subset, and then all reals would have a well-order. So $\omega_1$ and $2^\omega$ are two uncountable cardinals that cannot be compared.
 
-Is $\mathsf{AD}$ a good axiom then? As an axiom for all sets it costs the axiom of choice, and that is a high price. But look at the sets that come from the axiom of choice: nobody can define them. So the proposal of Mycielski and Steinhaus [@mycielskisteinhaus1962] is used today in another way. We keep ZFC for the universe, and we ask for determinacy only for *definable* sets of reals. For the projective sets we read it in $\mathbf{V}$. We also ask if $\mathsf{AD}$ is true in the inner model $\mathbf{L}(\mathbb{R})$ (@def:cstr-relative). It contains all reals and all sets that we can construct from them, but it does not contain a well-order of them.
+Is $\mathsf{AD}$ a good axiom then? As an axiom for all sets it costs the axiom of choice, and that is a high price. But look at the sets that come from the axiom of choice: nobody can define them. So the proposal of Mycielski and Steinhaus [@mycielskisteinhaus1962] is used today in another way. We keep ZFC for the universe, and we ask for determinacy only for *definable* sets of reals. For the projective sets we read it in $\mathbf{V}$. We also ask if $\mathsf{AD}$ is true in the inner model $\mathbf{L}(\mathbb{R})$ (@def:cstr-relative). It contains all reals and all sets that we can construct from them. If $\mathsf{AD}$ is true there, it contains no well-order of them.
 
 ## The model of Solovay
 
