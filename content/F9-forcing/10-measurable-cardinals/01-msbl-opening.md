@@ -2,7 +2,7 @@
 title: A measure on all subsets
 ---
 
-The Lebesgue measure gives a number to many sets of reals, but not to all of them. If we want all subsets of $[0, 1]$ to be measurable, then we must give up one of its properties. The usual choice is the invariance under translations. In 1930 Stanisław Ulam asked what happens if we go further and also let the set be free [@ulam1930].
+The Lebesgue measure gives a number to many sets of reals, but not to all of them. If we want all subsets of $[0, 1]$ to be measurable, then we must give up one of its properties. The usual choice is the invariance under translations. What happens if we go further and also let the set be free? Stefan Banach asked this question, and Stanisław Ulam studied it in a paper of 1930 [@ulam1930].
 
 ## Ulam's question
 

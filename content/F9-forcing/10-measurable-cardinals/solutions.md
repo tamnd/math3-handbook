@@ -20,7 +20,7 @@ title: Solutions
 ::: answer chk:msbl-normal
 1. Preimages under $f$ respect intersections, so $D$ is $\kappa$-complete. Each $f^{-1}(\{\gamma\})$ has at most one element, so $D$ is nonprincipal. The set of the successor ordinals is in $D$. Let $g(\alpha + 1) = \alpha$, and $g(\xi) = 0$ for the other $\xi$. Then $g(\xi) < \xi$ on a set in $D$. But $g$ takes each value $\gamma$ at only one successor, so it is constant on no set in $D$.
 2. The identity on a large set. If $g <_U \mathrm{id}$, then $g$ is constant on a large set, so $g \notin \mathcal{F}$. So the identity is a least function in $\mathcal{F}$. If $h$ is another one, then neither $h <_U \mathrm{id}$ nor $\mathrm{id} <_U h$ is true, and so $h =_U \mathrm{id}$.
-3. At the start: $\omega_1$ is not measurable, so there is no normal ultrafilter on it. We can still choose for each $\alpha$ an uncountable set $H_\alpha$ with one color. But the diagonal intersection of uncountable sets can be empty.
+3. At the start: $\omega_1$ is not measurable, so there is no normal ultrafilter on it. We can still choose for each $\alpha$ an uncountable set $H_\alpha$ with one color. But the diagonal intersection of uncountable sets can be $\{0\}$.
 4. Infinitely many colors are possible, if there are fewer than $\kappa$. With $\kappa$ colors the theorem is false. There are only $\kappa$ pairs, so we can give a different color to each pair. Then no set with three points is homogeneous.
 :::
 
@@ -104,7 +104,7 @@ For $\alpha \in A$ choose $c_\alpha : \gamma \to \alpha$ such that $\alpha$ is t
 :::
 
 ::: solution exr:msbl-gch
-Let $U$ be a normal ultrafilter on $\kappa$ such that $2^\alpha = \alpha^+$ on a set in $U$. By @thm:msbl-los the sentence $2^\kappa = \kappa^+$ is true in $M$, since $\kappa = [\mathrm{id}]$. So in $M$ there is a bijection from $\mathcal{P}(\kappa)$ to $(\kappa^+)^M$. By @prop:msbl-closure $M$ contains all subsets of $\kappa$. The cardinal $\kappa^+$ of $\mathbf{V}$ is a cardinal in $M$ too, so $(\kappa^+)^M \le \kappa^+$. Hence $2^\kappa \le \kappa^+$ in $\mathbf{V}$.
+Let $U$ be a normal ultrafilter on $\kappa$ such that $2^\alpha = \alpha^+$ on a set in $U$. If the equation is true for each infinite cardinal $\alpha < \kappa$, then each normal ultrafilter has this property, since the infinite cardinals below $\kappa$ form a set in it by @prop:msbl-many-inaccessibles. By @thm:msbl-los the sentence $2^\kappa = \kappa^+$ is true in $M$, since $\kappa = [\mathrm{id}]$. So in $M$ there is a bijection from $\mathcal{P}(\kappa)$ to $(\kappa^+)^M$. By @prop:msbl-closure $M$ contains all subsets of $\kappa$. The cardinal $\kappa^+$ of $\mathbf{V}$ is a cardinal in $M$ too, so $(\kappa^+)^M \le \kappa^+$. Hence $2^\kappa \le \kappa^+$ in $\mathbf{V}$.
 :::
 
 ::: solution exr:msbl-v-kappa

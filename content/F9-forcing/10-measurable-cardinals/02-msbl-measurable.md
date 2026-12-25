@@ -62,7 +62,7 @@ The second part is a walk in the tree of all sequences of zeros and ones of leng
 The first levels of the tree of decisions. Each $\xi < \kappa$ is a branch $s_\xi$. At each step one of the two halves is large, and the thick path $t$ goes there. After $\lambda < \kappa$ steps the points that are still on the path form a large set, but they all have the same branch.
 :::
 
-The proof used completeness twice. For regularity it was used for $\gamma = \operatorname{cf} \kappa$ sets, and for the strong limit it was used for $\lambda$ sets. Both numbers are less than $\kappa$, and nothing more is needed.
+Apart from the remark on small sets, the proof used completeness twice. For regularity it was used for $\gamma = \operatorname{cf} \kappa$ sets, and for the strong limit it was used for $\lambda$ sets. Both numbers are less than $\kappa$, and nothing more is needed.
 
 By @prop:gchl-inaccessible-strength, if ZFC is consistent, then it does not prove that an inaccessible cardinal exists. So it does not prove that a measurable cardinal exists. We also cannot hope to prove in ZFC that measurable cardinals are consistent if ZFC is. Each use of a measurable cardinal is a hypothesis. We write it in the statement of the theorem.
 

@@ -23,7 +23,7 @@ Let $j : \mathbf{V} \to M$ be an elementary embedding of the universe.
 :::
 
 ::: proof
-"$\alpha$ is an ordinal" is a $\Delta_0$ formula, so $j(\alpha)$ is an ordinal by @thm:absm-delta-zero. Let $\alpha$ be the least ordinal with $j(\alpha) < \alpha$. We apply $j$ to $j(\alpha) < \alpha$ and get $j(j(\alpha)) < j(\alpha)$. So $j(\alpha)$ is a smaller ordinal of the same kind, which is a contradiction. Now $\alpha \le j(\alpha) \in M$ gives $\alpha \in M$.
+"$\alpha$ is an ordinal" is a $\Delta_0$ formula, so $j(\alpha)$ is an ordinal by @thm:absm-delta-zero. Suppose that $j(\alpha) < \alpha$ for some ordinal, and let $\alpha$ be the least such ordinal. We apply $j$ to $j(\alpha) < \alpha$ and get $j(j(\alpha)) < j(\alpha)$. So $j(\alpha)$ is a smaller ordinal of the same kind, which is a contradiction. Now $\alpha \le j(\alpha) \in M$ gives $\alpha \in M$.
 
 For parts 2 and 3 let $\theta$ be an ordinal such that $j(\alpha) = \alpha$ for each $\alpha < \theta$. We show $j(x) = x$ for all sets $x$ of rank less than $\theta$. If this is false, let $x$ be a counterexample of least rank $\rho$. By elementarity $j(x)$ has the rank $j(\rho) = \rho$ in $M$, and rank is absolute for the inner model $M$ (@thm:absm-recursion). So all elements of $x$ and of $j(x)$ have a rank below $\rho$, and $j$ does not move them. For $y \in x$ we get $y = j(y) \in j(x)$. For $z \in j(x)$ we get $j(z) = z \in j(x)$, so $z \in x$. Hence $j(x) = x$, a contradiction. If $j$ moves no ordinal, then this holds for all $\theta$, and $j$ is the identity.
 :::
@@ -60,7 +60,9 @@ is a normal ultrafilter on $\kappa$.
 ::: proof
 Part 1 is @eq:msbl-elementary, @thm:msbl-ultrapower-wf and part 1 of @prop:msbl-identity.
 
-*Part 2.* We use only $\Delta_0$ formulas, and by @thm:absm-delta-zero they mean the same in $M$ and in $\mathbf{V}$. So $j$ respects each notion that has a $\Delta_0$ definition: $j(X \cap Y) = j(X) \cap j(Y)$, $j(X \setminus Y) = j(X) \setminus j(Y)$, and $X \subseteq Y$ implies $j(X) \subseteq j(Y)$. If $f$ is a function with domain $A$, then $j(f)$ is a function with domain $j(A)$, and $j(f)(j(a)) = j(f(a))$ for $a \in A$.
+*Part 2.* The idea is this. The ordinal $\kappa$ is an element of $j(\kappa)$, and it is not of the form $j(\alpha)$ with $\alpha < \kappa$. So it is a new point, and we measure a set $X$ by asking if $j(X)$ contains this point.
+
+We use only $\Delta_0$ formulas, and by @thm:absm-delta-zero they mean the same in $M$ and in $\mathbf{V}$. So $j$ respects each notion that has a $\Delta_0$ definition: $j(X \cap Y) = j(X) \cap j(Y)$, $j(X \setminus Y) = j(X) \setminus j(Y)$, and $X \subseteq Y$ implies $j(X) \subseteq j(Y)$. If $f$ is a function with domain $A$, then $j(f)$ is a function with domain $j(A)$, and $j(f)(j(a)) = j(f(a))$ for $a \in A$.
 
 *$U_j$ is an ultrafilter.* We have $\kappa \in j(\kappa)$, so $\kappa \in U_j$. The set $j(\emptyset) = \emptyset$ does not contain $\kappa$. The rules above show that $U_j$ is closed under supersets and intersections. For $X \subseteq \kappa$ the ordinal $\kappa$ is in exactly one of $j(X)$ and $j(\kappa \setminus X) = j(\kappa) \setminus j(X)$. So $U_j$ is an ultrafilter. For $\alpha < \kappa$ we have $j(\{\alpha\}) = \{j(\alpha)\} = \{\alpha\}$, so $\{\alpha\} \notin U_j$.
 
