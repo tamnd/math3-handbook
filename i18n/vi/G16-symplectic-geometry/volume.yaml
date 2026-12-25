@@ -1,0 +1,25 @@
+code: G16
+title: Hình học symplectic
+slug: symplectic-geometry
+level: graduate
+year: 5
+budget: 498
+prerequisites: [G5, C8]
+lean_lib: G16
+chapters:
+  - 01-linear-algebra
+  - 02-darboux-moser
+  - 03-hamiltonian-flows
+  - 04-lagrangian-submanifolds
+  - 05-moment-maps
+  - 06-reduction
+  - 07-convexity-toric
+  - 08-contact-manifolds
+  - 09-holomorphic-curves
+  - 10-non-squeezing
+  - 11-capacities-hofer
+  - 12-generating-functions
+source: content/G16-symplectic-geometry/volume.yaml
+source_hash: "03c78996"
+translator: agent
+reviewed_by: ""
