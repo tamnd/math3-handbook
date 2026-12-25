@@ -57,7 +57,7 @@ Stage 1 needs $2n < 2^n$, which first holds for $n_1 = 3$. $P_1$ asks $000$, get
 The first three stages of the construction of $B$ for the machines of @ex:phie-stages, on a logarithmic axis of lengths. Stage $i$ works at the length $n_i$, and its questions have length at most $p_i(n_i)$, which is $6$, $98$ and $39\,204$. The next stage starts above this bound, so it cannot change the earlier answers. The filled words $001$ and $0000111$ are in $B$.
 :::
 
-The program below runs the stages against a list of machines given as functions with an oracle and a bound. The tests check the stages against an exhaustive search for the least word not asked, and they run each machine again with the final $B$.
+The program below runs the stages against a list of machines given as functions with an oracle and a bound. The function `below(b, n)` tells if $b < 2^n$, without an overflow for large $n$. The tests check the stages against an exhaustive search for the least word not asked, and they run each machine again with the final $B$.
 
 ```go file=examples/D14/hierarchy/stages.go region=stages
 // Stages runs the construction of B against the machines ms. It returns the lengths n_i and
@@ -68,7 +68,7 @@ func Stages(ms []Machine) ([]int, map[string]bool) {
     low := 0 // n_i must be larger than low
     for _, m := range ms {
         n := low + 1
-        for m.Bound(n) >= 1<<n {
+        for !below(m.Bound(n), n) {
             n++
         }
         asked := map[string]bool{}
