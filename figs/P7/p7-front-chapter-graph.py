@@ -5,7 +5,7 @@ An arrow from one chapter to another says that the second chapter uses the first
 list of section prerequisites below, checks that they form no cycle, and draws only the arrows that do not follow from
 a chain of others (the transitive reduction). It checks that the drawn arrows give back every use. It also checks the
 reading paths of the front matter section by section: each path contains every section that its sections use. Last it
-checks the drawing: no arrow runs through a box, and no two arrows cross.
+checks the drawing: no arrow runs through a box or the name of a part, and no two arrows cross.
 """
 
 from mhb.figlib import FULL, figure, tint
@@ -154,6 +154,7 @@ for p, chs in PARTS.items():   # each part frame holds the boxes of its chapters
 g = 0.08
 LEFT = -0.45   # the place of the arrow from 2 to 8, to the left of Part I
 ROUTE = {(2, 8): [(BOX[2][0] - g, YS[2]), (LEFT, YS[2]), (LEFT, YS[0]), (BOX[8][0] - g, YS[0])],
+         (4, 8): [(XS[1] + 1.2, BOX[4][1] - g), (XS[1] + 1.2, BOX[8][3] + g)],   # to the right of the words "Part III"
          (4, 9): [(BOX[4][2] + g, YS[1] - 0.25), (XS[2], YS[1] - 0.25), (XS[2], BOX[9][3] + g)],
          (4, 10): [(BOX[4][2] + g, YS[1]), (BOX[10][0] - g, YS[1])],
          (6, 10): [(XS[3], BOX[6][1] - g), (XS[3], YS[1] + 0.3), (BOX[10][0] - g, YS[1] + 0.3)]}
@@ -187,6 +188,8 @@ def cross(p, q, r, s):
 SEGS = {e: list(zip(pts, pts[1:])) for e, pts in ROUTE.items()}
 assert all(p[0] == q[0] or p[1] == q[1] for segs in SEGS.values() for p, q in segs)
 assert not any(meets(p, q, BOX[n]) for segs in SEGS.values() for p, q in segs for n in BOX)   # no arrow meets a box
+LABEL = {p: (f[0] + 0.2, f[3] - 0.7, f[0] + 2.7, f[3] - 0.1) for p, f in FRAME.items()}   # the names of the parts
+assert not any(meets(p, q, r) for segs in SEGS.values() for p, q in segs for r in LABEL.values())
 assert not any(cross(*s, *t) for e in SEGS for f in SEGS if e < f for s in SEGS[e] for t in SEGS[f])
 
 ALT = ("Twelve small boxes, one for each chapter of the book, with its number and a short title, in four labeled "
