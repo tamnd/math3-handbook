@@ -60,5 +60,5 @@ def strong(c):
     c.polygon([(0, 0), (1, 0), (1, 1), (0, 1)], fill="white", color="ink", width=0.8)
     c.axes(-7.6, 9.0, -7.6, 8.4, xlabel="x_1", ylabel="x_2", xticks=[-7, -3, 2, 4, 8], yticks=[-7, 2, 4, 8],
            over=0.6, zero="")
-    for x, tex in ((1.5, "1/2"), (3, "1/4"), (6, "1/8")):
+    for x, tex in ((1.5, r"\tfrac12"), (3, r"\tfrac14"), (6, r"\tfrac18")):
         c.label((x, 0.5), tex, size="scriptsize", color="ink", pos="center")

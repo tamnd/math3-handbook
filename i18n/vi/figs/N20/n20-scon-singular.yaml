@@ -1,0 +1,5 @@
+# The labels of figs/N20/n20-scon-singular.py in Vietnamese.
+'$\text{boundary: } n - 1$': '$\text{biên: } n - 1$'
+'singular set empty': 'tập kỳ dị rỗng'
+alt:
+  n20-scon-singular: "Trục ngang là số chiều n từ 2 tới 13. Các chấm rỗng ở các độ cao n trừ 1 đi lên từ 1 tới 12. Các chấm đặc ở các độ cao n trừ 8 bắt đầu tại n = 8 với độ cao 0 và đi lên tới 5. Một mũi tên hai đầu tại n = 11 ở giữa hai hàng chấm có ghi số 7. Phần mặt phẳng với n không quá 7 được tô màu và có ghi rằng tập kỳ dị rỗng."

@@ -268,6 +268,8 @@ symbols:
         meaning: 'the second coordinate (q^2 + p^2)/2 of the oscillator, with the angle phi; the identity block inside J keeps the general meaning'
       - scope: D5/07-reed-solomon-bch
         meaning: 'the depth of interleaving'
+      - scope: F14
+        meaning: 'the unit object of a monoidal category'
   - latex: 'A^{-1}'
     meaning: the inverse of a square matrix A
     concept: inverse-matrix
@@ -359,6 +361,8 @@ symbols:
     concept: vector-space
     volume: A1
     local:
+      - scope: F14/02-coherence
+        meaning: 'the free monoidal category on a set S, as \mathcal{F}(S)'
       - scope: G13/08-quasi-coherent-sheaves
         meaning: 'the twist of a sheaf of modules on a closed subscheme of projective space, its tensor product with the twisting sheaf, as \mathcal{F}(m)'
   - latex: 'C(.)'
@@ -776,6 +780,8 @@ symbols:
     concept: spectral-decomposition
     volume: A1
     local:
+      - scope: F14/02-coherence
+        meaning: 'the equivalence that sends an object A of a monoidal category to the module endofunctor $A \otimes -$'
       - scope: N6/12-riesz-representation
         meaning: a positive linear functional on C_c(X), or a bounded linear functional on C_0(X)
       - scope: G2/04-wallpaper-groups
@@ -3019,6 +3025,8 @@ symbols:
         meaning: 'Khinchin''s constant 2.6854, as K_0'
       - scope: G12/08-maximal-tori
         meaning: 'the centralizer of the identity component of U_\alpha, as K_\alpha'
+      - scope: F14
+        meaning: 'the field K as a graded vector space in the degree a, for an element a of a group, as K_a'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -3218,6 +3226,8 @@ symbols:
         meaning: the Kostant partition function, the number of ways to write gamma as a sum of positive roots, as p(gamma)
       - scope: D7/10-flag-algebras
         meaning: 'density of a flag, or of a pair of flags, in a larger flag, as p(F; G)'
+      - scope: P5/01-entropy-chain-rule
+        meaning: 'the law of a random variable X, as p(x), and the conditional law of Y given X = x, as p(y \mid x)'
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
     meaning: the Bell number, the number of partitions of an n-set
@@ -3789,6 +3799,8 @@ symbols:
         meaning: 'the sum modulo 2 of the bits x_u with u in S, as \varphi_S'
       - scope: T8/06-linear-forms-in-logarithms
         meaning: 'the derivative of the auxiliary function of order m on the diagonal, with the powers of the logarithms divided out, as \varphi_m'
+      - scope: F14
+        meaning: 'the map $F(A) \otimes F(B) \to F(A \otimes B)$ of a lax monoidal functor F, as \varphi_{A, B}'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -4090,6 +4102,8 @@ symbols:
     concept: box
     volume: N2
     local:
+      - scope: F14/02-coherence
+        meaning: 'the value of a word v, a product of the objects X_s, as v(X)'
       - scope: T5/01-absolute-values
         meaning: the valuation of an element x of a nonarchimedean valued field, minus the logarithm of its size
       - scope: A7/10-valuations-dedekind
@@ -4273,6 +4287,8 @@ symbols:
     local:
       - scope: T4/09-isogenies
         meaning: the endomorphism ring of an elliptic curve E
+      - scope: F14
+        meaning: 'the endomorphisms of an object of a monoidal category; those of the unit object I are the scalars, as \operatorname{End}(I)'
   - latex: '[. : .]'
     meaning: the degree of a field extension
     concept: extension-degree
@@ -4321,6 +4337,8 @@ symbols:
         meaning: the character (x, y) -> chi(x) psi(y) of a product of two groups
       - scope: N11/12-elliptic-systems
         meaning: 'the matrix with the entries p^\alpha q_i, for a vector p of R^N and a vector q of R^n, as p \otimes q'
+      - scope: F14
+        meaning: 'the product of two objects or of two morphisms of a monoidal category'
   - latex: '. \otimes_{.} .'
     meaning: the tensor product over the field in the subscript, as V \otimes_{\mathbb{R}} W
     concept: tensor-product
@@ -5006,6 +5024,8 @@ symbols:
         meaning: the oscillation of a function in the ball of radius r, its supremum minus its infimum
       - scope: T8
         meaning: 'the exponent of the linear form with the coefficients alpha_1, ..., alpha_n, as omega(alpha)'
+      - scope: F14
+        meaning: 'the value of a 3-cocycle \omega of a group, a nonzero element of K, as \omega(a, b, c)'
   - latex: '\lambda(.)'
     meaning: the Liouville function (-1)^Omega(n)
     concept: liouville-function
@@ -5607,6 +5627,8 @@ symbols:
         meaning: 'the lower bound for \lVert A \rVert from the ball B(R), as \lambda_R'
       - scope: T8
         meaning: 'the i-th successive minimum of a convex body for a lattice, as \lambda_i'
+      - scope: F14
+        meaning: 'the left unit map of a monoidal category, from $I \otimes A$ to $A$'
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -5716,6 +5738,9 @@ symbols:
       - scope: T8/06-linear-forms-in-logarithms
         meaning: 'the absolute Weil height e^{h(\alpha)} of an algebraic number \alpha, as H(\alpha), and in one exercise the largest absolute value of a coefficient of a polynomial P, as H(P)'
         concept: absolute-weil-height
+      - scope: P5/01-entropy-chain-rule
+        meaning: 'the entropy of a random variable or of a law, in bits, as H(X) or H(p); H(X, Y) is the joint entropy, and H(Y \mid X) is the conditional entropy'
+        concept: shannon-entropy
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -5882,6 +5907,8 @@ symbols:
         meaning: 'the absolute logarithmic Weil height of an algebraic number \alpha, as h(\alpha)'
       - scope: D7/07-sunflowers
         meaning: the entropy, to the base 2, of a variable with two values and the probabilities x and 1 - x
+      - scope: P5/01-entropy-chain-rule
+        meaning: 'the binary entropy function, the entropy in bits of a law with the two chances p and 1 - p, as h(p)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -7023,6 +7050,8 @@ symbols:
     concept: posterior-distribution
     volume: P2
     local:
+      - scope: F14/02-coherence
+        meaning: 'the measure of a word w, which each step of the rewriting lowers, as m(w)'
       - scope: D14/02-np-revisited
         meaning: the number with the numeral 1x, as m(x)
       - meaning: the least number of edges of a k-uniform hypergraph without property B
@@ -7044,6 +7073,8 @@ symbols:
     concept: bayes-risk
     volume: P2
     local:
+      - scope: F14/02-coherence
+        meaning: 'the normal form of a sequence p of letters, the word with all brackets on the right, as r(p)'
       - scope: P8/09-vc-dimension
         meaning: 'the Rademacher average of the set T, with the factor 1/N, as r(T)'
       - scope: N12/12-scattering
@@ -7383,6 +7414,8 @@ symbols:
         meaning: the ratio rho_k of the actual decrease of f to the decrease predicted by the model at step k
       - scope: T4/09-isogenies
         meaning: the action rho_l of the absolute Galois group of Q on the Tate module, by 2 by 2 matrices over Z_l
+      - scope: F14
+        meaning: 'the right unit map of a monoidal category, from $A \otimes I$ to $A$'
   - latex: 'SO(.)'
     meaning: the special orthogonal group of n \times n matrices, as SO(2)
     concept: special-orthogonal-group
@@ -9942,6 +9975,8 @@ symbols:
         meaning: an eigenfunction for the Neumann eigenvalue number k, as \psi_k
       - scope: N16/06-continued-fraction-digits
         meaning: 'the inverse branch of G^n for the word w of n digits, as \psi_w'
+      - scope: F14
+        meaning: 'the map $F(A \otimes B) \to F(A) \otimes F(B)$ of an oplax monoidal functor F, as \psi_{A, B}'
   - latex: '\phi_{.}'
     meaning: the polynomial phi_n = x psi_n^2 - psi_{n+1} psi_{n-1}, the numerator of x(nP)
     concept: division-polynomial
@@ -11030,6 +11065,8 @@ symbols:
     meaning: half the mean squared change of f in one stationary step
     volume: P4
     local:
+      - scope: F14/02-coherence
+        meaning: 'the strict monoidal category of the module endofunctors of a monoidal category \mathcal{C}, as \mathcal{E}(\mathcal{C})'
       - scope: N16/10-ergodic-decomposition
         meaning: 'the ergodic probability measures of a measurable map T of a standard space X, as \mathcal{E}(X, T)'
   # C5 Data Analysis, Chapter 1
@@ -11357,6 +11394,8 @@ symbols:
         concept: shadow-set-family
       - scope: G17/04-hyperbolic-groups
         meaning: 'the Gromov boundary of a hyperbolic space X or a hyperbolic group, as \partial X; for a quasi-isometry f, its map of the boundaries'
+      - scope: F14/01-monoidal-categories
+        meaning: 'the coboundary of a map \beta from G^2 to K^\times, as \partial\beta'
   - latex: '\bar{\partial} .'
     meaning: "the Dolbeault operator on a Riemann surface: for a function f, the part of type (0, 1) of df; for a 1-form omega, d of its part of type (1, 0)"
     concept: dolbeault-operator
@@ -15944,6 +15983,63 @@ symbols:
     meaning: the sets that a nondeterministic machine decides in time 2^{p(n)} for a polynomial p
     concept: ntime-class
     volume: D14
+  # D14 Computational Complexity, Chapter 3
+  - latex: '\mathrm{SPACE}(.)'
+    meaning: the sets that a machine decides in space O(S(n)), as \mathrm{SPACE}(S)
+    concept: space-class
+    volume: D14
+  - latex: '\mathrm{NSPACE}(.)'
+    meaning: the sets that a nondeterministic machine decides in space O(S(n)), as \mathrm{NSPACE}(S)
+    concept: space-class
+    volume: D14
+  - latex: '\mathrm{coNSPACE}(.)'
+    meaning: the complements of the sets in \mathrm{NSPACE}(S), as \mathrm{coNSPACE}(S)
+    concept: immerman-szelepcsenyi-theorem
+    volume: D14
+  - latex: '\mathrm{L}'
+    meaning: the sets that a machine decides in logarithmic space
+    concept: complexity-class-l
+    volume: D14
+  - latex: '\mathrm{NL}'
+    meaning: the sets that a nondeterministic machine decides in logarithmic space
+    concept: complexity-class-nl
+    volume: D14
+  - latex: '\mathrm{coNL}'
+    meaning: the complements of the sets in \mathrm{NL}
+    concept: immerman-szelepcsenyi-theorem
+    volume: D14
+  - latex: '\mathrm{PSPACE}'
+    meaning: the sets that a machine decides in polynomial space
+    concept: complexity-class-pspace
+    volume: D14
+  - latex: '\mathrm{NPSPACE}'
+    meaning: the sets that a nondeterministic machine decides in polynomial space
+    concept: complexity-class-pspace
+    volume: D14
+  - latex: '\mathrm{PATH}'
+    meaning: the path problem in a directed graph, which is NL-complete
+    concept: directed-path-problem
+    volume: D14
+  - latex: '\mathrm{TQBF}'
+    meaning: the true quantified Boolean formulas
+    concept: quantified-boolean-formula
+    volume: D14
+  - latex: 'v_u'
+    meaning: the value of the vertex u of a tree
+    concept: tree-evaluation-problem
+    volume: D14
+  - latex: 'f_u'
+    meaning: the function of the vertex u of a tree, which gives its value from the values of the children
+    concept: tree-evaluation-problem
+    volume: D14
+  - latex: 'q_j(i)'
+    meaning: the block in which the head of the tape j is at the start of the interval i, in the proof of the theorem of Williams
+    concept: tree-evaluation-problem
+    volume: D14
+  - latex: 'g_j(i)'
+    meaning: the move of the head of the tape j between blocks in the interval i, in the proof of the theorem of Williams
+    concept: tree-evaluation-problem
+    volume: D14
   # F9 Forcing, Chapter 6
   - latex: 'g_\alpha'
     meaning: 'the row \alpha of the generic table, a new real'
@@ -16035,6 +16131,14 @@ symbols:
     meaning: "the search problems that reduce to this one: given a start of a path in a directed graph with at most one edge in and one edge out at each vertex, find another end"
     concept: tfnp-class
     volume: D14
+  # F14 Monoidal Categories, Chapter 2
+  - latex: '\bar v'
+    meaning: 'the plain word of a word v: the sequence of its letters, without brackets and units'
+    concept: free-monoidal-category
+    volume: F14
+  - latex: '[\mathbf{X}]'
+    meaning: 'the product of a finite sequence \mathbf{X} of objects of a monoidal category, with all brackets on the right'
+    volume: F14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
@@ -16091,6 +16195,23 @@ symbols:
     meaning: 'the set E, magnified at the point x by the factor 1/r'
     concept: blow-up-cone
     volume: N20
+  # F14 Monoidal Categories, Chapter 1
+  - latex: '\mathsf{Vect}_{.}(.)'
+    meaning: 'the category of the G-graded vector spaces over a field K, as \mathsf{Vect}_K(G); with a 3-cocycle \omega, the G-graded spaces with the associator \alpha^\omega, as \mathsf{Vect}_K(G, \omega)'
+    volume: F14
+  - latex: '\operatorname{Rep}_{.}(.)'
+    meaning: 'the category of the finite-dimensional representations of a group G over a field K'
+    volume: F14
+  # P5 Information Theory, Chapter 1
+  - latex: '\mathcal{X}'
+    meaning: 'an alphabet, a nonempty finite set of letters'
+    volume: P5
+  - latex: 'x^n'
+    meaning: 'the word x_1 ... x_n of n letters'
+    volume: P5
+  - latex: 'x_i^j'
+    meaning: 'the word x_i ... x_j, the letters of x from place i to place j'
+    volume: P5
   # F9 Forcing, Chapter 8
   - latex: '2^{<\kappa}'
     meaning: the supremum of 2^\mu for the cardinals \mu < \kappa
