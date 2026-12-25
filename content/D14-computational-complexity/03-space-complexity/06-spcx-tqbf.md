@@ -30,7 +30,7 @@ The input is $Q_1 x_1 \dots Q_n x_n \, \varphi$. A machine evaluates it from lef
 
 ## A short formula for a long computation
 
-For the other half we need a formula that says "the machine $M$ accepts $x$". In the proof of the Cook-Levin theorem, the formula has variables for each step of the machine. But a machine with polynomial space can make exponentially many steps. We use the room in the middle of the way, from the opening of this chapter.
+For the other half we need a formula that says "the machine $M$ accepts $x$". In the proof of the Cook-Levin theorem, the formula has variables for each step of the machine. But a machine with polynomial space can make exponentially many steps. We use the room in the middle of the way, from the opening of this chapter. If the formula has a new copy for each half, it becomes too long. So we use one copy for both halves (@fig:spcx-tqbf).
 
 ::: figure fig:spcx-tqbf {fig=d14-spcx-tqbf width=0.95}
 Two ways to say that $D$ follows from $C$ in at most $2^i$ steps. Left, the formula has one copy of the formula for $2^{i-1}$ for each half, so after three levels there are eight copies. Right, the pair $(U, W)$ can be each of the two halves, and one copy speaks about $(U, W)$.

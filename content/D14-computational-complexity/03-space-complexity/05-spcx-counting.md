@@ -59,6 +59,8 @@ Let $N$ decide $A$ in space $c_0 \, S(n)$. As in the proof of @thm:spcx-savitch 
 
 As for Savitch's theorem, one can do without the hypothesis that $S$ is space-constructible [@immerman1988]. The machine tries $s = 1, 2, 3, \dots$ and shows with the same counting for each $s$ that $N$ does, or does not, reach a configuration with more than $s$ cells.
 
+@fig:spcx-layers shows the sets $R_i$ in a small graph.
+
 ::: figure fig:spcx-layers {fig=d14-spcx-layers width=0.8}
 A graph with six vertices. A dashed line encloses the vertices at distance $0$, at most $1$, at most $2$ and at most $3$ from the vertex $1$. The numbers are $r_0 = 1$, $r_1 = 3$, $r_2 = 4$ and $r_3 = 5$. No path leads to the vertex $6$.
 :::

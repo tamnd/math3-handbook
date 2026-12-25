@@ -22,7 +22,7 @@ A second machine $R'$ keeps the number of zeros as a binary numeral. It adds $1$
 
 ## Configurations
 
-What does a machine know at one moment? All of it is in a *configuration*: the state, the contents of the work tapes, and the positions of all heads. The input is not a part of it, because it does not change. For an input $x$, the configurations are the vertices of a directed graph, the [[configuration-graph|**graph of configurations**]] of the machine on $x$. An edge goes from $C$ to $D$ if one step leads from $C$ to $D$. A machine accepts $x$ exactly if this graph has a path from the start configuration to an accepting one.
+What does a machine know at one moment? All of it is in a *configuration*: the state, the contents of the work tapes, and the positions of all heads. The input is not a part of it, because it does not change. For an input $x$, the configurations are the vertices of a directed graph, the [[configuration-graph|**graph of configurations**]] of the machine on $x$. An edge goes from $C$ to $D$ if one step leads from $C$ to $D$. A machine accepts $x$ exactly if this graph has a path from the start configuration to an accepting one. @fig:spcx-configurations shows a part of such a graph.
 
 ::: figure fig:spcx-configurations {fig=d14-spcx-configurations width=0.95}
 The graph of configurations of the machine $R$ of @ex:spcx-two-blocks on the input $0011$. Each box has the state, the position of the input head, and the work tape with a frame around the cell of its head. The last configuration accepts. The gray boxes are configurations that $R$ never reaches from its start.
