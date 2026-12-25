@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: answer chk:mps-constructions
-1. Let $\varphi : X' \to Y$ and $\psi : Y' \to Z$ be factor maps, and let $X'' = \{ x \in X' : \varphi(x) \in Y' \}$. Then $\mu(X'') = \nu(Y') = 1$. If $x \in X''$, then $Tx \in X'$ and $\varphi(Tx) = S\varphi(x) \in SY' \subseteq Y'$, so $Tx \in X''$. On $X''$ the map $\psi \circ \varphi$ commutes with the maps, and it sends $\mu$ to the measure of $Z$.
+1. Let $\varphi : X' \to Y$ and $\psi : Y' \to Z$ be factor maps, and let $X'' = \{ x \in X' : \varphi(x) \in Y' \}$. Then $\mu(X'') = \nu(Y') = 1$. If $x \in X''$, then $Tx \in X'$ and $\varphi(Tx) = S\varphi(x) \in SY' \subseteq Y'$, so $Tx \in X''$. On $X''$ the map $\psi \circ \varphi$ commutes with the maps of the two systems, and it sends $\mu$ to the measure of $Z$.
 2. It is the system itself, up to null sets. Let $T$ be a bijection of $X'$ with $\mu(X') = 1$. Almost every history has all coordinates in $X'$, and then $x_i = T^{-i}x_0$. So $\varphi$ is one-to-one on a set of full measure, and its inverse is $x \mapsto (x, T^{-1}x, T^{-2}x, \dots)$.
 3. The two-sided Bernoulli shift of $p$. A history is a sequence $x^{(0)}, x^{(1)}, \dots$ of points of $\Sigma_k$ with $\sigma x^{(i+1)} = x^{(i)}$. Each step adds one symbol on the left. So the histories are the two-sided sequences, and $x^{(i)}$ is the part that starts at the place $-i$. Under the two-sided measure $x^{(i)}$ has the law $\mu_p$, so part 1 of @thm:mps-natural-extension shows that the measures agree.
 :::
@@ -139,7 +139,7 @@ Let $T$ be the doubling map.
 
 *One-to-one.* Let $z = (x, y)$, and let $\varepsilon_1, \varepsilon_2, \dots$ be the binary digits of $y$, with $\varepsilon_1 = \lfloor 2y \rfloor$ and so on. The formula for $B^{-1}$ deletes the first digit of the second coordinate and puts it in front of the first coordinate. So the coordinates $x_n = \Phi(z)_n$ satisfy $x_0 = x$ and $x_n = \frac{x_{n-1} + \varepsilon_n}{2}$, and $\varepsilon_n = \lfloor 2 x_n \rfloor$. Hence $\Phi(z)$ determines $x$ and all digits of $y$.
 
-*The image.* The digits $\lfloor 2y \rfloor, \dots$ of a number $y \in [0, 1)$ are not all $1$ from some place on, and each other sequence of digits belongs to exactly one $y$. So the image of $\Phi$ is the Borel set of the histories for which the digits $\lfloor 2 x_n \rfloor$ are not all $1$ from some place on. It has the measure $\widehat{\mu}(\Phi[0,1)^2) = m([0, 1)^2) = 1$. The inverse $x_0$, $y = \sum_{n \ge 1} \lfloor 2 x_n \rfloor 2^{-n}$ is measurable.
+*The image.* The digits $\lfloor 2y \rfloor, \dots$ of a number $y \in [0, 1)$ are not all $1$ from some place on, and each other sequence of digits belongs to exactly one $y$. So the image of $\Phi$ is the Borel set of the histories for which the digits $\lfloor 2 x_n \rfloor$ are not all $1$ from some place on. It has the measure $\widehat{\mu}(\Phi[0,1)^2) = m([0, 1)^2) = 1$. The inverse, which maps a history to $(x_0, y)$ with $y = \sum_{n \ge 1} \lfloor 2 x_n \rfloor 2^{-n}$, is measurable.
 :::
 
 ::: solution exr:mps-piecewise-linear

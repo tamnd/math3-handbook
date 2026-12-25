@@ -8,7 +8,7 @@ The operator $U f = f \circ T$ of a system is an isometry of $L^2(\mu)$, and it 
 A **spectral isomorphism** between the systems $(X, \mathcal{B}, \mu, T)$ and $(Y, \mathcal{C}, \nu, S)$ is a unitary map $W : L^2(\nu) \to L^2(\mu)$ with $W U_S = U_T W$. The two systems are *spectrally isomorphic* if there is one.
 :::
 
-This is weaker than to be the same system. Call two systems *isomorphic modulo null sets* if there are measurable sets $X' \subseteq X$ and $Y' \subseteq Y$ of measure $1$ with $TX' \subseteq X'$ and $SY' \subseteq Y'$, and a bijection $\varphi : X' \to Y'$, measurable in both directions, with
+This is weaker than being the same system. Call two systems *isomorphic modulo null sets* if there are measurable sets $X' \subseteq X$ and $Y' \subseteq Y$ of measure $1$ with $TX' \subseteq X'$ and $SY' \subseteq Y'$, and a bijection $\varphi : X' \to Y'$, measurable in both directions, with
 $$ \varphi_*\mu = \nu , \qquad \varphi(Tx) = S\varphi(x) \quad \text{for } x \in X' . $$ {#eq:kpm-isomorphic}
 Chapter 9 studies this relation. It gives a spectral isomorphism by $Wg = g \circ \varphi$. This $W$ is unitary because $\varphi_*\mu = \nu$ and $f = (f \circ \varphi^{-1}) \circ \varphi$, and $W U_S g = g \circ S \circ \varphi = g \circ \varphi \circ T = U_T W g$.
 
