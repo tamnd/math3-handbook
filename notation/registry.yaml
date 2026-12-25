@@ -12502,6 +12502,19 @@ symbols:
         meaning: 'an abelian category'
       - scope: D7/09-polynomial-method
         meaning: 'the ten triples in [6] without a sunflower with three petals'
+  # C9 Cryptography, Chapter 11
+  - latex: 'R_q'
+    meaning: the ring Z_q[X]/(X^n + 1), with n a power of 2 and q an odd prime
+    concept: quotient-ring
+    volume: C9
+  - latex: '\mathrm{NTT}(.)'
+    meaning: the number-theoretic transform, the values of a polynomial at the roots of X^n + 1
+    concept: number-theoretic-transform
+    volume: C9
+  - latex: '\mathrm{FO}[.]'
+    meaning: the key encapsulation mechanism that the transform of Fujisaki and Okamoto makes from a scheme
+    concept: fujisaki-okamoto-transform
+    volume: C9
   # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
