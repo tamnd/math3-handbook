@@ -79,8 +79,8 @@ Read the first two columns and then the third one. Coanalytic sets are measurabl
 The map has a common pattern. Under $\mathbf{V} = \mathbf{L}$ the good behavior stops as early as ZFC permits. Large cardinals move the border upwards, and with Woodin cardinals it covers all sets of reals in $\mathbf{L}(\mathbb{R})$. In Section 10.8 we saw that these cardinals do not decide CH. CH speaks about *all* sets of reals, and there the axiom of choice makes sets without any regularity.
 
 ::: check chk:dsdt-large-cardinals
-1. Why must the ordinals of II in $G^*$ come from a set much larger than $\omega_1$ for this proof? Which step fails for $\kappa = \omega_1$?
-2. In Case 1 we did not use that $\kappa$ is measurable. Which size of $\kappa$ is enough there?
+1. Which step of the proof fails for $\kappa = \omega_1$?
+2. In Case 1 we did not use that $\kappa$ is measurable. For which ordinals $\kappa$ is the argument of this case correct?
 3. Which entries of @fig:dsdt-map say that a Borel set has the perfect set property, and which theorem of this chapter proves it?
 4. Let $M$ be a countable transitive model of ZFC, and let $A$ be a closed set whose tree is in $M$. Write "I has a winning strategy in $G(A)$" with quantifiers over reals. Do $M$ and $M[G]$ agree about it?
 :::

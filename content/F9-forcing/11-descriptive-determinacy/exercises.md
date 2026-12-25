@@ -29,7 +29,7 @@ Show that there is no Borel set $U \subseteq \mathcal{N}^2$ such that each Borel
 :::
 
 ::: exercise exr:dsdt-borel-continuum {level=2}
-Let $B$ be an uncountable Borel set of reals. Show in ZF with countable choice that there is a bijection between $B$ and $\mathcal{N}$. Then show that there are only $2^{\aleph_0}$ Borel sets and $2^{2^{\aleph_0}}$ sets of reals.
+Let $B$ be an uncountable Borel set of reals. Show in ZF with countable choice that there is a bijection between $B$ and $\mathcal{N}$. Then show in ZFC that there are only $2^{\aleph_0}$ Borel sets and $2^{2^{\aleph_0}}$ sets of reals.
 :::
 
 ::: exercise exr:dsdt-cantor-bendixson {level=2}
@@ -70,7 +70,7 @@ This exercise proves @prop:dsdt-l-thin-set. Assume $\mathbf{V} = \mathbf{L}$. Le
 :::
 
 ::: exercise exr:dsdt-covering-game {level=3 source=mycielskiswierczkowski1964}
-Work in ZF with $\mathsf{AD}$. For $A \subseteq \mathcal{C}$ let $\mu^*(A)$ be the infimum of $\mu(O)$ over the open sets $O \supseteq A$. Let $\varepsilon > 0$. In the *covering game* player I plays bits $x_0, x_1, \dots$. In his move number $n$ player II plays a set $O_n$ that is a finite union of basic sets $[s]$ with $\mu(O_n) \le \varepsilon / 4^{n + 1}$. Player I wins if $x = (x_0, x_1, \dots) \in A$ and $x \notin \bigcup_n O_n$.
+Work in ZF with $\mathsf{AD}$. For $A \subseteq \mathcal{C}$ let $\mu^*(A)$ be the infimum of $\mu(O)$ over the open sets $O \supseteq A$. Let $\varepsilon > 0$ be rational. In the *covering game* player I plays bits $x_0, x_1, \dots$. In his move number $n$ player II plays a set $O_n$ that is a finite union of basic sets $[s]$ with $\mu(O_n) \le \varepsilon / 4^{n + 1}$. Player I wins if $x = (x_0, x_1, \dots) \in A$ and $x \notin \bigcup_n O_n$.
 
 1. Code this as a game on $\omega$.
 2. Show: if II has a winning strategy, then $\mu^*(A) \le \varepsilon$.
