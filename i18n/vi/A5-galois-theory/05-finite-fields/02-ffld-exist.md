@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại và tính duy nhất
 source: content/A5-galois-theory/05-finite-fields/02-ffld-exist.md
-source_hash: "dea8c57a"
+source_hash: "d299889f"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ x^q - x = \prod_{a \in F} (x - a) \quad \text{trong } F[x] . $$
 
 ::: proof
 Nhóm $F^\times$ có cấp $q - 1$. Theo định lý Lagrange, cấp của mỗi $a \in F^\times$ chia hết $q - 1$, nên $a^{q-1} = 1$ và $a^q = a$. Ngoài ra $0^q = 0$. Vậy mỗi phần tử trong $q$ phần tử của $F$ là một nghiệm của $x^q - x$, và $x - a$ chia hết nó với mỗi $a$. Các nhân tử này phân biệt và monic, nên tích của chúng chia hết $x^q - x$. Cả hai vế đều monic bậc $q$, nên chúng bằng nhau.
+:::
+
+::: lean prop:ffld-roots-xq
 :::
 
 Với $F = \mathbb{F}_p$, mệnh đề này là định lý Fermat nhỏ, $a^p = a$ (@cor:idom-fermat). Với $\mathbb{F}_4$ của @ex:ffld-f4, nó nói rằng $x^4 - x = x(x + 1)(x + \alpha)(x + \alpha + 1)$, điều bạn có thể kiểm tra bằng cách nhân ra.
@@ -35,6 +38,9 @@ $R$ là một trường con của $L$. Ánh xạ $\psi(a) = a^q$ là ánh xạ F
 Vậy $R$ là một trường chứa $\mathbb{F}_p$, và $f$ phân rã trên $R$. Một trường phân rã được sinh bởi các nghiệm, nên $L = R$, và $L$ có $q$ phần tử.
 :::
 
+::: lean thm:ffld-existence
+:::
+
 Chứng minh đã tìm ra trường mà không cần chọn một đa thức bất khả quy bậc $n$. Cái giá phải trả là các phần tử không được cho bằng tọa độ. Để tính toán, ta vẫn chọn một $f$ bất khả quy bậc $n$ và làm việc trong $\mathbb{F}_p[x]/(f)$.
 
 ## Tính duy nhất
@@ -45,6 +51,9 @@ Cho $F$ và $F'$ là các trường hữu hạn có cùng số phần tử $q$. 
 
 ::: proof
 Cả hai trường đều có đặc số $p$, với $q = p^n$, và cả hai đều chứa trường nguyên tố $\mathbb{F}_p$. Theo @prop:ffld-roots-xq, $x^q - x$ phân rã trên $F$, và các nghiệm của nó là toàn bộ $F$. Vậy $F$ được sinh trên $\mathbb{F}_p$ bởi các nghiệm, và $F$ là một trường phân rã của $x^q - x$ trên $\mathbb{F}_p$. Điều tương tự đúng với $F'$. Hai trường phân rã của cùng một đa thức trên $\mathbb{F}_p$ thì đẳng cấu (@cor:splf-unique-over-k).
+:::
+
+::: lean thm:ffld-uniqueness
 :::
 
 Vậy ta có thể nói về trường có $q$ phần tử, và viết $\mathbb{F}_q$. Các sách cũ viết $\mathrm{GF}(q)$, theo tên trường Galois (Galois field). Đẳng cấu không duy nhất. Chẳng hạn, $\mathbb{F}_4$ có tự đẳng cấu $\alpha \mapsto \alpha + 1$, và @sec:ffld-frobenius tìm mọi tự đẳng cấu.

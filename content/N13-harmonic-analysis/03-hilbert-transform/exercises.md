@@ -79,6 +79,9 @@ $$ \frac{1}{(x - y)(y - z)} + \frac{1}{(y - z)(z - x)} + \frac{1}{(z - x)(x - y)
 How does this identity lead to the term $2 H(f \, Hf)$ of @lem:hht-square?
 :::
 
+::: lean exr:hht-lean
+:::
+
 ## Talk about it
 
 - Teach a classmate why the integral $0$ of a bad piece is worth more than a bound for its size.

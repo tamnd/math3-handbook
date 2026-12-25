@@ -1,7 +1,7 @@
 ---
 title: Suy luận kiểu
 source: content/F7-type-theory/02-simple-types/04-stlc-inference.md
-source_hash: "60a9d4fe"
+source_hash: "6a05e682"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ Vậy các kiểu của $M$ là các giá trị $s(\tau(M))$ của các phép th
 6. Nếu không, nếu $A = A_1 \to A_2$ và $B = B_1 \to B_2$, đặt hai phương trình $A_1 = B_1$ và $A_2 = B_2$ vào đầu $E$.
 7. Nếu không, thất bại: phương trình đặt một kiểu cơ sở bằng một kiểu cơ sở khác hoặc bằng một mũi tên.
 8. Quay lại bước 2.
+:::
+
+::: lean alg:stlc-infer
 :::
 
 Bước 5 là bước giải cho một biến, và phép thử trong đó là phép kiểm tra xuất hiện. Phương trình $t_1 = t_1 \to t_2$ của hạng thức $\lambda x.x x$ thất bại ở đó: không cây nào bằng một cây có nó là một phần thực sự. Các bước 4 tới 7 là hàm `Unify`, hàm viết một dòng nhật ký ở mỗi bước: “drop” cho bước 4, “put” cho bước 5, “split” cho bước 6 và “fail”.

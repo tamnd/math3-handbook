@@ -8,6 +8,9 @@ Over $\mathbb{R}$ there is a division algebra that is not commutative, the quate
 Each finite division ring is commutative, so it is a field.
 :::
 
+::: lean thm:csa-little-wedderburn
+:::
+
 This is **Wedderburn's little theorem** [@wedderburn1905]. A4 gave a guided proof as @exr:rng-wedderburn, and the proof below follows the same path.
 
 ## A proof by counting

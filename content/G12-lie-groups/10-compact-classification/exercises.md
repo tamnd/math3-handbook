@@ -86,3 +86,6 @@ example (a b : ℍ[ℝ]) : normSq (a * b) = normSq a * normSq b := by
   sorry
 ```
 :::
+
+::: lean exr:ccls-lean
+:::

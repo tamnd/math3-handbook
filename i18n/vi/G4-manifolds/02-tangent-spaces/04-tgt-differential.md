@@ -1,7 +1,7 @@
 ---
 title: Vi phân trong tọa độ
 source: content/G4-manifolds/02-tangent-spaces/04-tgt-differential.md
-source_hash: "0fe59812"
+source_hash: "dfdc75c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một ánh xạ trơn biến đường cong thành đường cong, nên nó ph�
 ::: definition def:tgt-differential (Vi phân)
 Cho $F \colon M \to N$ là một ánh xạ trơn và $p \in M$. **Vi phân** của $F$ tại $p$ là ánh xạ $dF_p \colon T_pM \to T_{F(p)}N$ cho bởi
 $$ dF_p(v)(f) = v(f \circ F) \qquad \text{với } v \in T_pM , \ f \in C^\infty(N) . $$ {#eq:tgt-differential}
+:::
+
+::: lean def:tgt-differential
 :::
 
 Hàm $f \circ F$ trơn trên $M$ theo @prop:tgt-composition, nên vế phải có nghĩa. Ánh xạ $dF_p(v)$ tuyến tính theo $f$, và nó là một đạo hàm tại $F(p)$:
@@ -33,6 +36,9 @@ Ngoài ra $d(\mathrm{id}_M)_p = \mathrm{id}_{T_pM}$. Nếu $F$ là một vi phô
 Với $v \in T_pM$ và $f \in C^\infty(P)$,
 $$ d(G \circ F)_p(v)(f) = v(f \circ G \circ F) = dF_p(v)(f \circ G) = dG_{F(p)}\big( dF_p(v) \big)(f) . $$
 Ánh xạ đồng nhất cho $d(\mathrm{id})_p(v)(f) = v(f)$. Nếu $F$ có ánh xạ ngược trơn $F^{-1}$, áp dụng @eq:tgt-chain-rule cho $F^{-1} \circ F = \mathrm{id}_M$ và cho $F \circ F^{-1} = \mathrm{id}_N$.
+:::
+
+::: lean thm:tgt-chain-rule
 :::
 
 Hãy so sánh với quy tắc dây chuyền của N2, nơi chứng minh cần các ước lượng phần dư. Ở đây toàn bộ phần giải tích nằm trong @thm:tgt-basis, và quy tắc dây chuyền là một hệ quả hình thức của định nghĩa. Giải tích quay lại khi ta tính $dF_p$ trong tọa độ.
@@ -72,6 +78,9 @@ Một bản đồ biến điều này thành tọa độ trên $T_pM$. Cho $(U, 
 $$ \frac{\partial}{\partial x^i}\Big|_p = (d\varphi_p)^{-1}\Big( \frac{\partial}{\partial x^i}\Big|_{\varphi(p)} \Big) , \qquad i = 1, \dots, n . $$
 Chúng tác động lên một hàm $f$ xác định gần $p$ bằng các đạo hàm riêng của biểu diễn địa phương của nó:
 $$ \frac{\partial}{\partial x^i}\Big|_p f = \frac{\partial \hat{f}}{\partial x^i}\big( \varphi(p) \big) , \qquad \hat{f} = f \circ \varphi^{-1} . $$ {#eq:tgt-coordinate-vector}
+:::
+
+::: lean def:tgt-coordinate-vectors
 :::
 
 Công thức này suy ra từ @eq:tgt-differential với $F = \varphi^{-1}$, vì $(d\varphi_p)^{-1} = d(\varphi^{-1})_{\varphi(p)}$. Theo @cor:tgt-dimension và chứng minh của nó, các vectơ tiếp xúc tọa độ tại $p$ tạo thành một cơ sở của $T_pM$. Mỗi $v \in T_pM$ viết được là
@@ -139,6 +148,9 @@ Một đường cong trơn trong $M$ là một ánh xạ trơn $\gamma \colon J 
 Cho $\gamma \colon J \to M$ là một đường cong trơn và $t_0 \in J$. **Vận tốc của đường cong** $\gamma$ tại $t_0$ là
 $$ \gamma'(t_0) = d\gamma_{t_0}\Big( \frac{d}{dt}\Big|_{t_0} \Big) \in T_{\gamma(t_0)}M . $$
 Nó tác động lên các hàm theo $\gamma'(t_0) f = (f \circ \gamma)'(t_0)$.
+:::
+
+::: lean def:tgt-velocity
 :::
 
 Trong một bản đồ $(x^i)$, đường cong có các thành phần $\hat{\gamma}^i = x^i \circ \gamma$, và @eq:tgt-differential-coordinates cho $\gamma'(t_0) = \sum_i (\hat{\gamma}^i)'(t_0) \, \partial/\partial x^i|_{\gamma(t_0)}$. Nếu $M$ là một tập mở của $\mathbb{R}^n$, đây là vectơ vận tốc thông thường của N1 và N2.

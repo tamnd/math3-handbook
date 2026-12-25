@@ -19,6 +19,9 @@ Next, $\operatorname{Re}(z^2 - 1) = x^2 - 1 - y^2 \le -y^2$ on $S$, so $|G_\vare
 For fixed $z$ let $\varepsilon \to 0$. Then $|G(z)| \le 1$, that is, $|F(z)| \le m_0^{1-x} m_1^{x}$. Now let $\delta \to 0$.
 :::
 
+::: lean thm:hip-three-lines
+:::
+
 This is the **three lines theorem** of Hadamard. It holds for every strip $a \le \operatorname{Re} z \le b$ after the substitution $z \mapsto a + (b - a) z$. So $x \mapsto \log M_x$ is convex on $[0, 1]$, if $F$ is not $0$.
 
 ::: example ex:hip-three-lines (Two functions)

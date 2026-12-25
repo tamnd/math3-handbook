@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/08-hardy-spaces/exercises.md
-source_hash: "8204095c"
+source_hash: "6c13ac63"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ Tính $\lVert Hf_N \rVert_1$ với $N = 1, 10, \dots, 10^6$ bằng @alg:hhs-hilb
 
 ::: exercise exr:hhs-lean {level=2 lean=true}
 Cho $\mu$ là một độ đo, và cho $a_1, \dots, a_m$ khả tích với $\int a_j \, d\mu = 0$ và $\int |a_j| \, d\mu \le 1$. Chứng minh trong Lean rằng $\sum_j c_j a_j$ có tích phân $0$ và có chuẩn trong $L^1$ không quá $\sum_j |c_j|$. Trong Mathlib tích phân của một hàm không khả tích là $0$. Có thể bỏ từ “khả tích” không?
+:::
+
+::: lean exr:hhs-lean
 :::
 
 ## Cùng trao đổi

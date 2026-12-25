@@ -1,7 +1,7 @@
 ---
 title: Phép liên hợp cho ta những gì
 source: content/A6-modules/06-hom-adjunction/07-hadj-functors.md
-source_hash: "65dd1f7a"
+source_hash: "2bdc436e"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ lên dãy đó, và theo phần 3 của định lý đó, với $v = 1_P$, chún
 4. Cho $P$ là một $S$-môđun trái và $H = \operatorname{Hom}_S(M, P)$. Có các song ánh
 $$ \operatorname{Hom}_S\bigl(M \otimes \textstyle\bigoplus_i N_i, P\bigr) \cong \operatorname{Hom}_R\bigl(\textstyle\bigoplus_i N_i, H\bigr) \cong \prod_i \operatorname{Hom}_R(N_i, H) \cong \prod_i \operatorname{Hom}_S(M \otimes N_i, P) \cong \operatorname{Hom}_S\bigl(\textstyle\bigoplus_i (M \otimes N_i), P\bigr) , $$
 theo @thm:hadj-adjunction và @prop:hadj-sums-products. Theo dõi $f$ qua các song ánh này. Theo phần 3 của @thm:hadj-adjunction, nó đi đến $(\Phi(f)\iota_i)_i = (\Phi(f(1 \otimes \iota_i)))_i$, rồi đến $(f(1 \otimes \iota_i))_i$, và cuối cùng đến $fu$. Vậy hợp thành là $u^*$, và phần 2 cho khẳng định.
+:::
+
+::: lean prop:hadj-left-adjoint
 :::
 
 Các phần 3 và 4 là nửa thứ hai của @thm:tnsm-right-exact và của @prop:tnsm-direct-sums. Các nửa thứ nhất suy ra theo cùng cách từ phép liên hợp cho môđun phải (@exr:hadj-right-adjunction). Chứng minh không hề dùng đến cách dựng $M \otimes_R N$. Vậy các kết quả này cũng đúng cho mở rộng vô hướng và cho môđun cảm sinh: $S \otimes_R -$ và $\operatorname{Ind}_H^G$ bảo toàn đối hạt nhân và tổng trực tiếp.

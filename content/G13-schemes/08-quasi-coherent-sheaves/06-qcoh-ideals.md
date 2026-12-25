@@ -16,7 +16,7 @@ It is shown in @fig:qcoh-ideal. The kernel depends only on the closed subscheme,
 The exact sequence of a closed subscheme $Z$, here a curve in a plane $X$. The shaded set or the thick curve is the set of the points at which the stalk is not $0$. For $\mathcal{I}_Z$ and $\mathcal{O}_X$ it is the plane. For $i_\ast\mathcal{O}_Z$ it is the curve. Along the curve the stalk of $\mathcal{I}_Z$ is a proper ideal of $\mathcal{O}_{X,x}$, and elsewhere it is all of $\mathcal{O}_{X,x}$.
 :::
 
-::: theorem thm:qcoh-closed (Closed subschemes and ideals)
+::: theorem thm:qcoh-closed (Closed subschemes and ideals) {lean="none: this library has only one direction of the bijection"}
 Let $X$ be a scheme. The map $Z \mapsto \mathcal{I}_Z$ is a bijection between the closed subschemes of $X$ and the quasi-coherent sheaves of ideals on $X$. The set $Z$ consists of the points $x$ with $\mathcal{I}_{Z, x} \ne \mathcal{O}_{X, x}$. Moreover $Z \subseteq Z'$ as subschemes exactly when $\mathcal{I}_{Z'} \subseteq \mathcal{I}_Z$.
 :::
 

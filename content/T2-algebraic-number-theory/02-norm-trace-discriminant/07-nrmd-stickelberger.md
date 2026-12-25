@@ -12,9 +12,6 @@ Let $r_1$ be the number of real embeddings of $K$ and $r_2$ the number of pairs 
 For every basis $w_1, \dots, w_n$ of $K$ over $\mathbb{Q}$ the sign of $\operatorname{disc}(w_1, \dots, w_n)$ is $(-1)^{r_2}$. In particular this is the sign of $d_K$.
 :::
 
-::: lean prop:nrmd-sign
-:::
-
 @exr:nrmd-sign asks for the proof. The idea is in @prop:nrmd-square: complex conjugation permutes the rows of the matrix $(\sigma_i(w_j))$, and it exchanges the two rows of each complex pair.
 
 So the discriminant gives information on the roots. For a monic irreducible polynomial $f(x)$ with a root $a$, the numbers $\operatorname{disc} f$ and $d_K$ have the same sign, because their quotient is a square. A cubic field with a negative discriminant has one real embedding, and one with a positive discriminant has three. The polynomial $x^5 - x - 1$ has the discriminant $2869 > 0$, so $r_2$ is even. It has one real root, so $r_2 = 2$.

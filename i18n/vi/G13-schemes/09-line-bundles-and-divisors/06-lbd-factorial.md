@@ -1,7 +1,7 @@
 ---
 title: "Khi hai loại khớp nhau"
 source: content/G13-schemes/09-line-bundles-and-divisors/06-lbd-factorial.md
-source_hash: "32c86f96"
+source_hash: "91b9fa24"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ [D] = \sum_Y v_Y(D)\,Y $$ {#eq:lbd-associated-weil}
 
 ::: definition def:lbd-factorial (Phân tích duy nhất địa phương)
 Một **lược đồ phân tích duy nhất địa phương** là một lược đồ có mọi vành địa phương $\mathcal{O}_{X, x}$ là miền phân tích duy nhất.
+:::
+
+::: lean def:lbd-factorial
 :::
 
 ::: theorem thm:lbd-factorial (Ước Weil và ước Cartier) {lean="none: phát biểu dùng các ước Cartier, mà Mathlib không có"}

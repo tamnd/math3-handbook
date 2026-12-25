@@ -1,7 +1,7 @@
 ---
 title: "Hàm theta Riemann"
 source: content/G6-riemann-surfaces/07-abel-jacobi/07-ajac-theta.md
-source_hash: "a3fe39b8"
+source_hash: "15818c59"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,15 +20,12 @@ $$ \theta(z, Z) = \sum_{n \in \mathbb{Z}^g} \exp\big( \pi i \, n^{\mathsf T} Z n
 
 Theo @prop:ajac-symmetric và @prop:ajac-positive, mỗi ma trận chu kỳ của một mặt giống $g \geq 1$ đều được phép. Với $g = 1$, $Z = (\tau)$ và $z = 0$, ta được $\theta(0, \tau) = \sum_n e^{\pi i n^2 \tau}$. Hàm theta của N5 (@def:gz-theta) có một đối số thực $t > 0$ và là giá trị trên trục ảo: $\sum_n e^{- \pi n^2 t} = \theta(0, it)$. Vậy $t$ ở đó là $-i\tau$ ở đây.
 
-::: proposition prop:ajac-theta-converges (Sự hội tụ)
+::: proposition prop:ajac-theta-converges (Sự hội tụ) {lean="none: thư viện này chỉ có trường hợp giống bằng 1"}
 Chuỗi @eq:ajac-theta hội tụ tuyệt đối và đều trên mỗi tập con compact của $\mathbb{C}^g$. Vậy $\theta(z, Z)$ là một hàm chỉnh hình của $z \in \mathbb{C}^g$.
 :::
 
 ::: proof
 Cho $\lambda > 0$ là trị riêng nhỏ nhất của $\operatorname{Im} Z$, và cho $|\operatorname{Im} z_i| \leq \eta$ với mọi $i$. Giá trị tuyệt đối của một số hạng là $\exp( - \pi \, n^{\mathsf T} (\operatorname{Im} Z) \, n - 2 \pi \, n^{\mathsf T} \operatorname{Im} z )$. Nó không vượt quá $\prod_{i=1}^g t(|n_i|)$ với $t(m) = e^{- \pi \lambda m^2 + 2 \pi \eta m}$, vì $n^{\mathsf T} (\operatorname{Im} Z) \, n \geq \lambda \sum_i n_i^2$. Thương $t(m + 1)/t(m) = e^{- \pi \lambda (2m + 1) + 2 \pi \eta}$ dần tới $0$, nên $\sum_m t(m)$ hội tụ. Tổng của các tích trên $n \in \mathbb{Z}^g$ là $\big( \sum_{m \in \mathbb{Z}} t(|m|) \big)^g < \infty$. Cận này không phụ thuộc vào $z$, và giới hạn đều của các hàm chỉnh hình là chỉnh hình theo từng biến và liên tục.
-:::
-
-::: lean prop:ajac-theta-converges
 :::
 
 Chứng minh cũng cho một cận của sai số của một tổng hữu hạn. Các số hạng có một $|n_i| > N$ nào đó có tổng với giá trị tuyệt đối không vượt quá

@@ -1,7 +1,7 @@
 ---
 title: "Các thành phần và tâm"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/03-gliea-components.md
-source_hash: "7fd1e0eb"
+source_hash: "bd4c7331"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cột thứ nhất $(a, c)$ của các ma trận của hai nhóm. (a) $O(2)$: ha
 **Thành phần đơn vị** $G_0$ của một nhóm Lie $G$ là thành phần liên thông của $G$ chứa $e$.
 :::
 
+::: lean def:gliea-identity-component
+:::
+
 ::: proposition prop:gliea-components (Các thành phần và các nhóm con chuẩn tắc)
 Cho $G$ là một nhóm Lie.
 
@@ -30,6 +33,9 @@ Cho $G$ là một nhóm Lie.
 1. Mỗi điểm của một đa tạp có một lân cận liên thông, nên mọi thành phần đều mở. $G_0$ đóng, vì phần bù của nó là một hợp của các thành phần. Ảnh của $G_0 \times G_0$ qua $(g, h) \mapsto gh^{-1}$ liên thông và chứa $e$, nên nó nằm trong $G_0$. Vậy $G_0$ là một nhóm con. Theo cùng cách, $gG_0g^{-1} \subseteq G_0$ với mỗi $g \in G$, nên nó chuẩn tắc. Ánh xạ $L_g$ là một phép đồng phôi của $G$. Vậy nó đưa thành phần của $e$ đến thành phần của $g$, tức là $gG_0$.
 2. Cho $U$ là một nhóm con mở. Phần bù của $U$ là một hợp của các lớp kề $gU$, và chúng mở. Vậy $U$ đóng. Khi đó $U \cap G_0$ vừa mở vừa đóng trong không gian liên thông $G_0$, và nó chứa $e$. Vậy nó là toàn bộ $G_0$.
 3. Cho $n \in N$. Ánh xạ $G \to N$, $g \mapsto gng^{-1}$, liên tục. Ảnh của nó liên thông, và trong một tập rời rạc, ảnh đó là một điểm. Với $g = e$, điểm này là $n$. Vậy $gng^{-1} = n$ với mọi $g \in G$.
+:::
+
+::: lean prop:gliea-components
 :::
 
 Phần 2 nói lại rằng một lân cận $U$ của $e$ sinh ra một nhóm liên thông: nhóm sinh bởi $U$ là mở. Trong @fig:gliea-coset bạn thấy điều này xảy ra trên đường tròn, và bạn thấy nó dừng lại thế nào ở một khoảng trống.

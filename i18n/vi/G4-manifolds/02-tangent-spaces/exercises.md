@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/02-tangent-spaces/exercises.md
-source_hash: "80cb1442"
+source_hash: "c4942cf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,4 +109,7 @@ open Manifold in
 example : mfderiv 𝓘(ℝ, ℝ) 𝓘(ℝ, ℝ) (id : ℝ → ℝ) 0 = ContinuousLinearMap.id ℝ ℝ := by
   sorry
 ```
+:::
+
+::: lean exr:tgt-lean
 :::

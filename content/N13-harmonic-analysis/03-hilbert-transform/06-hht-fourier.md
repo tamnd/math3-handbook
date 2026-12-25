@@ -13,6 +13,9 @@ The **periodic conjugate function** of $f \in L^2(\mathbb{T})$ is the function $
 $$ c_k(\tilde f) = -i \operatorname{sgn}(k) \, c_k(f) \qquad (k \in \mathbb{Z}) . $$ {#eq:hht-conjugate}
 :::
 
+::: lean def:hht-conjugate
+:::
+
 So the conjugate of $\cos 2 \pi k x$ is $\sin 2 \pi k x$ for $k \ge 1$, and the conjugate of a constant is $0$. If $f$ is a trigonometric polynomial with $c_0(f) = 0$, continued with period $1$, then $\tilde f$ is $Hf$ in the sense of @exr:hht-sine. @exr:hht-cotangent gives the kernel $\cot \pi x$.
 
 ::: proposition prop:hht-conjugate (Bounds of the conjugate function) {lean="none: Mathlib has no conjugate function"}

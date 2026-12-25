@@ -1,7 +1,7 @@
 ---
 title: Địa phương hóa môđun
 source: content/A6-modules/07-injective-flat/05-injf-localization.md
-source_hash: "dfa3a118"
+source_hash: "9c566958"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong mục này và mục sau, $R$ là một vành giao hoán. A4 đã dựng v
 Cho $R$ là một vành giao hoán, $S$ là một tập nhân của $R$, và $M$ là một $R$-môđun. Trên $M \times S$, đặt $(m, s) \sim (m', s')$ khi $u(s'm - sm') = 0$ với một $u \in S$ nào đó. **Môđun địa phương hóa** $S^{-1}M$ là tập các lớp $m/s$ của các cặp, với
 $$ \frac{m}{s} + \frac{m'}{s'} = \frac{s'm + sm'}{ss'}, \qquad \frac{r}{t} \cdot \frac{m}{s} = \frac{rm}{ts} . $$ {#eq:injf-operations}
 Với một iđêan nguyên tố $\mathfrak{p}$ của $R$, $M_{\mathfrak{p}}$ là $S^{-1}M$ với $S = R \setminus \mathfrak{p}$. Với $R = \mathbb{Z}$ và một số nguyên tố $p$, ta viết $M_{(p)}$ thay cho $M_{p\mathbb{Z}}$.
+:::
+
+::: lean def:injf-localized-module
 :::
 
 Quan hệ này có tính bắc cầu. Nếu $u(s'm - sm') = 0$ và $v(s''m' - s'm'') = 0$, thì
@@ -44,6 +47,9 @@ với nghịch đảo $m/s \mapsto (1/s) \otimes m$.
 Đặt $\psi(m/s) = (1/s) \otimes m$. Nếu $u(s'm - sm') = 0$, thì
 $$ \frac1s \otimes m = \frac{us'}{uss'} \otimes m = \frac{1}{uss'} \otimes us'm = \frac{1}{uss'} \otimes usm' = \frac{1}{s'} \otimes m' , $$
 nên $\psi$ xác định tốt. Nó cộng tính, vì $(1/ss') \otimes (s'm + sm') = (1/s) \otimes m + (1/s') \otimes m'$. Bây giờ $\varphi\psi(m/s) = m/s$, và $\psi\varphi((r/s) \otimes m) = (1/s) \otimes rm = (r/s) \otimes m$. Các tensor thuần sinh ra $S^{-1}R \otimes_R M$, nên $\psi\varphi$ là ánh xạ đồng nhất. Theo @eq:injf-operations, $\varphi$ là $S^{-1}R$-tuyến tính.
+:::
+
+::: lean thm:injf-localization-tensor
 :::
 
 Vậy $\mathbb{Q} \otimes M \cong S^{-1}M$ với $S = \mathbb{Z} \setminus \{0\}$, và phép địa phương hóa này triệt tiêu phần xoắn của $M$, như @prop:tnsm-q-torsion đã tìm ra. Cho $n = p^e m$ với $p \nmid m$. Theo @prop:snf-crt-split, $\mathbb{Z}/n \cong \mathbb{Z}/p^e \oplus \mathbb{Z}/m$. Số $m$ nằm trong $S = \mathbb{Z} \setminus p\mathbb{Z}$ và triệt tiêu $\mathbb{Z}/m$, nên $(\mathbb{Z}/m)_{(p)} = 0$. Mỗi $s \in S$ là phần tử khả nghịch modulo $p^e$, nên $\lambda: \mathbb{Z}/p^e \to (\mathbb{Z}/p^e)_{(p)}$ là đơn ánh, và nó là toàn ánh, vì $x/s = s^{-1}x/1$. Theo @prop:tnsm-direct-sums, phép địa phương hóa bảo toàn tổng trực tiếp, nên
@@ -85,6 +91,9 @@ Cho $R$ là một vành giao hoán và $S$ là một tập nhân. Với một á
 1. Vì $gf = 0$, ta có $S^{-1}g\, S^{-1}f = 0$. Cho $g(b)/s = 0$ trong $S^{-1}C$. Khi đó $u\,g(b) = 0$ với một $u \in S$ nào đó, nên $g(ub) = 0$ và $ub = f(a)$ với một $a \in A$ nào đó. Do đó $b/s = ub/(us) = S^{-1}f(a/(us))$.
 
 2. Cho $f: A \to B$ là đơn ánh. Theo @thm:injf-localization-tensor và đẳng cấu $a \otimes x \mapsto x \otimes a$ từ $A \otimes S^{-1}R$ tới $S^{-1}R \otimes A$, ánh xạ $f \otimes 1$ trở thành $S^{-1}f$. Theo phần 1, với dãy khớp $0 \to A \to B$, ánh xạ $S^{-1}f$ là đơn ánh.
+:::
+
+::: lean prop:injf-localization-exact
 :::
 
 Vậy $\mathbb{Z}_{(p)}$, $\mathbb{Z}[1/2]$ và $\mathbb{Q}$ là các $\mathbb{Z}$-môđun phẳng, và không môđun nào trong chúng là xạ ảnh (@prop:injf-q-not-projective, @exr:injf-zp-not-projective). Điều này cho một chứng minh thứ hai rằng $\mathbb{Q}$ phẳng, không cần @lem:injf-finite.

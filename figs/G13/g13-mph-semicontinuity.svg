@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="144.11pt" viewBox="0 0 377.76 144.11">
 <!-- figure g13-mph-semicontinuity from figs/G13/g13-mph-semicontinuity.py, function semicontinuity; fig:mph-semicontinuity -->
-<metadata id="m3-figure">{"name": "g13-mph-semicontinuity", "source": "figs/G13/g13-mph-semicontinuity.py", "function": "semicontinuity", "labels": ["fig:mph-semicontinuity"], "sha256": "ef787f947de270fde5196e6c079882def2f15c37fb941a5a58f3c7e0ea751cbe", "alt": "Left, a twisted surface like a spiral staircase around a thick vertical curve, the fibre over the origin. Nine horizontal lines on the surface cross the curve at different heights. An arrow with the letter beta leads to the right picture, the plane as a disc with lines through the origin. The origin has the label dim = 1, and another point has the label dim = 0."}</metadata>
+<metadata id="m3-figure">{"name": "g13-mph-semicontinuity", "source": "figs/G13/g13-mph-semicontinuity.py", "function": "semicontinuity", "labels": ["fig:mph-semicontinuity"], "sha256": "d1e8af4b87679ab01dc4857e05ea5ee76946cf6df6108cc57d01efc8642ecbda", "alt": "Left, a twisted surface like a spiral staircase around a thick vertical curve, the fibre over the origin. Eight straight lines on the surface cross the curve at different heights, and the highest and the lowest are its edges. An arrow with the letter beta leads to the right picture, the plane as a disc with lines through the origin. The origin has the label dim = 1, and another point has the label dim = 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

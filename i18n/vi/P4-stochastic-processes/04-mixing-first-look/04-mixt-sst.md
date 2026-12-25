@@ -1,7 +1,7 @@
 ---
 title: Thời điểm đạt phân phối dừng mạnh
 source: content/P4-stochastic-processes/04-mixing-first-look/04-mixt-sst.md
-source_hash: "5a58cf0e"
+source_hash: "406cc371"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $$ s(t) = \max_{x, y \in S} \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big) . $$
 
 Vậy $s(t) \le \varepsilon$ có nghĩa là $P^t(x, y) \ge (1 - \varepsilon) \pi(y)$ với mọi $x$ và $y$. Không trạng thái nào nhận ít hơn nhiều so với phần của nó. Khoảng cách tách là một thước đo khắt khe hơn biến phân toàn phần: nếu một trạng thái không thể tới được trong $t$ bước thì $s(t) = 1$, dù $d(t)$ có thể nhỏ.
 
-::: theorem thm:mixt-sst-bound (Cận theo thời điểm đạt phân phối dừng mạnh)
+::: theorem thm:mixt-sst-bound (Cận theo thời điểm đạt phân phối dừng mạnh) {lean="none: thư viện này chưa phát biểu cận qua các thời điểm dừng mạnh"}
 Giả sử với mỗi điểm xuất phát $x$ có một thời điểm đạt phân phối dừng mạnh $\tau_x$. Khi đó với mỗi $t \ge 0$
 $$ d(t) \le s(t) \le \max_{x \in S} \mathbb{P}_x(\tau_x > t) . $$
 :::
@@ -47,9 +47,6 @@ Chia cho $\pi(y)$. Khi đó $1 - P^t(x, y)/\pi(y) \le \mathbb{P}_x(\tau > t)$.
 *Bất đẳng thức thứ nhất.* Theo @eq:mixt-tv,
 $$ d_{TV}(P^t(x, \cdot), \pi) = \sum_y \pi(y) \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big)^+ \le s(t) , $$
 vì $s(t) \ge 0$: các số $P^t(x, y)$ và $\pi(y)$ có cùng tổng theo $y$, nên có một tỉ số không vượt quá 1.
-:::
-
-::: lean thm:mixt-sst-bound
 :::
 
 ::: example ex:mixt-cube-sst (Lại là siêu lập phương)

@@ -6,7 +6,7 @@ title: Idempotent matrices
 
 A finitely generated projective module is a direct summand of some $R^n$, and a direct summand is the image of an idempotent endomorphism. Over any ring, write the elements of $R^n$ as rows. By Chapter 1 (@thm:lmod-end-free and @sec:lmod-free), the endomorphisms of $R^n$ are the maps $u \mapsto ua$ for $a \in M_n(R)$, and the composite of $u \mapsto ua$ and then $u \mapsto ub$ is $u \mapsto uab$. So the endomorphism $u \mapsto ue$ is idempotent exactly when $e^2 = e$ in $M_n(R)$.
 
-::: theorem thm:proj-idempotent (Projective modules and idempotent matrices)
+::: theorem thm:proj-idempotent (Projective modules and idempotent matrices) {lean="none: this library has not stated parts 1 and 3 yet"}
 Let $R$ be a ring.
 
 1. A left $R$-module $P$ is finitely generated and projective exactly when $P \cong R^n e = \{ue : u \in R^n\}$ for some $n$ and some idempotent $e \in M_n(R)$.
@@ -36,6 +36,9 @@ Let $k$ be a field and let $e \in M_n(k)$ be idempotent of rank $r$. Then $e$ is
 Act on columns. By 2 of @thm:proj-idempotent for columns, $k^n = ek^n \oplus (1 - e)k^n$, and $(1 - e)k^n = \ker e$. On $ek^n$ the map $e$ is the identity, since $e(ev) = ev$, and on $\ker e$ it is $0$. Take a basis of $ek^n$, of $r$ vectors, followed by a basis of $\ker e$. In this basis $e$ has the matrix $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$. The trace does not change under conjugation, so $\operatorname{tr} e = r \cdot 1$. Two idempotents of rank $r$ are both conjugate to the same diagonal matrix, so they are conjugate. Conjugate matrices have the same rank.
 :::
 
+::: lean prop:proj-trace-rank
+:::
+
 @fig:proj-idempotent shows the decomposition of the proof for $e = \begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}$. In the basis $(1, 0)$, $(1, -1)$ its matrix is $\operatorname{diag}(1, 0)$, with trace $1$ and rank $1$. In characteristic $p$ the trace gives the rank only modulo $p$: over $\mathbb{F}_2$ the identity of $M_2(\mathbb{F}_2)$ has trace $0$ and rank $2$.
 
 ::: figure fig:proj-idempotent {fig=a6-proj-idempotent width=0.85}
@@ -52,6 +55,9 @@ Input: a square matrix $e$ over $\mathbb{Z}$, $\mathbb{Q}$ or $\mathbb{Z}[\sqrt{
 1. Compute $e^2$ and compare it with $e$ entry by entry. If they differ, stop.
 2. Return the sum of the diagonal entries as the trace.
 3. Over $\mathbb{Z}$ or $\mathbb{Q}$, compute the rank over $\mathbb{Q}$ by Gaussian elimination. Over $\mathbb{Z}[\sqrt{-5}]$, replace each entry $a + b\sqrt{-5}$ by the $2 \times 2$ block $\begin{pmatrix} a & -5b \\ b & a \end{pmatrix}$, compute the rank of the result over $\mathbb{Q}$ and divide it by $2$.
+:::
+
+::: lean alg:proj-idempotent
 :::
 
 The block in step 3 is the matrix of multiplication by $a + b\sqrt{-5}$ on $K = \mathbb{Q}(\sqrt{-5})$ in the basis $1$, $\sqrt{-5}$. So the block matrix is the matrix of $e$ as a $\mathbb{Q}$-linear map of $K^n$. Since $K$ has dimension $2$ over $\mathbb{Q}$, its rank over $\mathbb{Q}$ is twice the rank of $e$ over $K$. The case $\mathbb{Z}[\sqrt{-5}]$ in `examples/A6/projective`:

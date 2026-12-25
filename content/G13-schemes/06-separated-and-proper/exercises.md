@@ -89,6 +89,9 @@ Write a program that finds one vector of integers without a common factor for a 
 State and prove in Lean that a closed immersion of schemes is proper. Do not use an instance for proper morphisms: give the three parts of the definition.
 :::
 
+::: lean exr:vlc-lean
+:::
+
 ## Talk about it
 
 1. Explain to a friend why "each sequence has at most one limit" and "the diagonal is closed" say the same for a metric space. What takes the place of the sequence for schemes?

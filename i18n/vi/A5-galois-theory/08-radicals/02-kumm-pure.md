@@ -1,7 +1,7 @@
 ---
 title: Phương trình thuần túy
 source: content/A5-galois-theory/08-radicals/02-kumm-pure.md
-source_hash: "5a4adca1"
+source_hash: "46fb98ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,8 +30,14 @@ $$ \sigma(\alpha^d) = \zeta^{dk_\sigma}\alpha^d = \alpha^d . $$
 Vậy $\alpha^d$ được cả nhóm giữ cố định, và $\alpha^d \in K$ theo @thm:ftgt-galois-equiv. Cuối cùng, $x^n - a$ bất khả quy đúng khi $\alpha$ có bậc $n$ trên $K$, tức là khi $d = n$.
 :::
 
+::: lean thm:kumm-pure
+:::
+
 ::: definition def:kumm-kummer (Mở rộng Kummer)
 Cho $K$ là một trường có đặc số 0 chứa một căn nguyên thủy bậc $n$ của đơn vị. Một mở rộng $K(\alpha)/K$ với $\alpha^n \in K$ là một **mở rộng Kummer** có số mũ $n$.
+:::
+
+::: lean def:kumm-kummer
 :::
 
 ::: example ex:kumm-pure-examples (Ba phương trình thuần túy)

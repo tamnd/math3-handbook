@@ -1,7 +1,7 @@
 ---
 title: "Phép cắt cụt và tim"
 source: content/A10-homological-algebra/12-derived-categories/07-dcat-t-structures.md
-source_hash: "a4978d8b"
+source_hash: "b0bdac2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một **t-cấu trúc** trên một phạm trù tam giác $\mathcal{T}$ là mộ
 3. Mỗi vật $X$ nằm trong một tam giác phân biệt $A \to X \to B \to A[1]$ với $A$ trong $\mathcal{T}^{\le 0}$ và $B$ trong $\mathcal{T}^{\ge 1}$.
 
 Ta viết $\mathcal{T}^{\ge 0} = \mathcal{T}^{\ge 1}[1]$. **Tim của t-cấu trúc** là $\mathcal{T}^{\le 0} \cap \mathcal{T}^{\ge 0}$.
+:::
+
+::: lean def:dcat-t-structure
 :::
 
 Trong $\mathsf{D}(\mathcal{A})$ lấy các phức có $H^i = 0$ với $i > 0$, và các phức có $H^i = 0$ với $i < 1$. Đây là *t-cấu trúc chuẩn* (@exr:dcat-standard). Tam giác trong tính chất 3 là tam giác cắt cụt @eq:dcat-truncation, và tim là $\mathcal{A}$ theo @thm:dcat-embedding.

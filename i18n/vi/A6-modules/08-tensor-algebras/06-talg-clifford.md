@@ -1,7 +1,7 @@
 ---
 title: Đại số Clifford
 source: content/A6-modules/08-tensor-algebras/06-talg-clifford.md
-source_hash: "06759ab1"
+source_hash: "4f317267"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Clifford đặt $v^2$ bằng một số phụ thuộc vào $v$ [@clifford1878]. 
 
 ::: definition def:talg-clifford-algebra (Đại số Clifford)
 **Đại số Clifford** của $(V, q)$ là $\operatorname{Cl}(V, q) = T(V)/J_q$, trong đó $J_q$ là iđêan sinh bởi các $v \otimes v - q(v) \cdot 1$ với $v \in V$. Vậy $v^2 = q(v)$ trong $\operatorname{Cl}(V, q)$.
+:::
+
+::: lean def:talg-clifford-algebra
 :::
 
 Khai triển $(u + v)^2 = q(u + v)$ để được quy tắc
@@ -30,6 +33,9 @@ Cho $q(x, y) = -x^2 - y^2$ trên $\mathbb{R}^2$. Ánh xạ $e_1 \mapsto i$, $e_2
 Đặt $f(a, b) = ai + bj \in \mathbb{H}$. Theo @eq:rng-hamilton-rules,
 $$ f(a, b)^2 = a^2 i^2 + ab(ij + ji) + b^2 j^2 = -a^2 - b^2 = q(a, b) . $$
 Vậy $f$ mở rộng thành $\Phi: \operatorname{Cl}(\mathbb{R}^2, q) \to \mathbb{H}$, với $\Phi(e_1 e_2) = k$. Nó là toàn ánh lên $\mathbb{H}$, có số chiều $4$, nên nó là một đẳng cấu.
+:::
+
+::: lean prop:talg-clifford-quaternions
 :::
 
 @fig:talg-clifford so sánh hai bảng. Bảng bên trái không dùng quy tắc nào của Hamilton: chẳng hạn $(e_1 e_2)^2 = -e_1 e_1 e_2 e_2 = -1$.
@@ -54,6 +60,9 @@ $$ c_i(e_S) = (-1)^{|\{s \in S : s < i\}|} \, b \, e_{S \triangle \{i\}} , \qqua
 Trong $c_i^2$, dấu xuất hiện hai lần và $a_i$ một lần, nên $c_i^2 = a_i$. Với $i < j$, dấu của $c_j$ đếm $i$ khi $c_i$ tác động trước, còn dấu của $c_i$ không bao giờ đếm $j$, nên $c_i c_j = -c_j c_i$. Do đó $f(\sum_i x_i e_i) = \sum_i x_i c_i$ thỏa mãn
 $$ f(v)^2 = \sum_i a_i x_i^2 + \sum_{i < j} x_i x_j (c_i c_j + c_j c_i) = q(v) . $$
 Vậy $f$ mở rộng thành $\Phi: \operatorname{Cl}(V, q) \to \operatorname{End}(\Lambda(V))$. Mỗi $c_{s_l}$ tác động lên $e_{\{s_{l+1}, \dots, s_k\}}$ với dấu $+1$ và không có $a_i$ nào, nên $\Phi(e_S)(1) = e_S$. Vậy một quan hệ $\sum_S \lambda_S e_S = 0$ trong $\operatorname{Cl}(V, q)$ cho cùng quan hệ đó trong $\Lambda(V)$, và mọi $\lambda_S = 0$. Nếu $1 + 1 \neq 0$, @thm:form-orthogonal-basis cho một cơ sở trực giao.
+:::
+
+::: lean thm:talg-clifford-dimension
 :::
 
 Với $q = x^2 + y^2$ trên $\mathbb{R}^2$, ta có $e_1^2 = e_2^2 = 1$ và $e_{12}^2 = -1$, và $\operatorname{Cl}(\mathbb{R}^2, q) \cong M_2(\mathbb{R})$, với $e_1 \mapsto \operatorname{diag}(1, -1)$ và $e_2 \mapsto E_{12} + E_{21}$.

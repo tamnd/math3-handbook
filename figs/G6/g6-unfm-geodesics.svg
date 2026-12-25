@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.79pt" height="147.88pt" viewBox="0 0 336.79 147.88">
 <!-- figure g6-unfm-geodesics from figs/G6/g6-unfm-geodesics.py, function plot; fig:unfm-geodesics -->
-<metadata id="m3-figure">{"name": "g6-unfm-geodesics", "source": "figs/G6/g6-unfm-geodesics.py", "function": "plot", "labels": ["fig:unfm-geodesics"], "sha256": "7d4545e15e4f95a65e006be9fbceb581adba0e802cdd5c80dbf55b4da1344299", "alt": "Two panels. (a) The unit disc. Five solid curves pass through a point a on the right. One is a diameter, the others are circular arcs that meet the unit circle at right angles. A dashed arc cuts off a part of the disc at the top. (b) The upper half-plane over the real line, with half circles of several sizes standing on the line and two vertical half lines."}</metadata>
+<metadata id="m3-figure">{"name": "g6-unfm-geodesics", "source": "figs/G6/g6-unfm-geodesics.py", "function": "plot", "labels": ["fig:unfm-geodesics"], "sha256": "e13e312ec99187816f12de5f6dc2f425c4a865d381ce3ba38ef517738a8fc624", "alt": "Two panels. (a) The unit disc. Five solid curves pass through a point a on the right. One is a diameter, the others are circular arcs that meet the unit circle at right angles. A dashed arc cuts off a part of the disc at the upper left. (b) The upper half-plane over the real line, with half circles of several sizes standing on the line and two vertical half lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

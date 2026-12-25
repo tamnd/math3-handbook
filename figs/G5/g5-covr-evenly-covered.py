@@ -59,4 +59,4 @@ def plot(c):
     c.point(XP, "x", pos="below right", r=1.5)
     c.label((-0.55, -0.02), "U", pos="center", color="accent")
     c.label((BX, 0), "X", pos="right")
-    c.label((AX + 1.2, 1.8), "p", pos="right")
+    c.label((AX + 0.63, 1.68), "p", pos="right")

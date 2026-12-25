@@ -86,3 +86,6 @@ For $a = \exp\operatorname{diag}(1, \frac14, -\frac54)$ in $SL(3, \mathbb{R})$ c
 ::: exercise exr:ncss-lean {level=2 lean=true}
 Let $F$ be a field and $g \in SL(2, F)$. Prove in Lean that $g$ is upper triangular, or $g = bwb'$ with $w = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ and upper triangular $b, b'$ of determinant $1$.
 :::
+
+::: lean exr:ncss-lean
+:::

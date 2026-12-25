@@ -1,7 +1,7 @@
 ---
 title: Luật lôgarit lặp
 source: content/P4-stochastic-processes/11-brownian-paths/04-bpth-lil.md
-source_hash: "04abcb4b"
+source_hash: "9e2be3f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Biến cố không đáng kể trong hệ quả phụ thuộc vào $s$. Giờ đ
 
 Lôgarit kép tăng chậm đến mức một mô phỏng thông thường chỉ phủ một khoảng rất nhỏ của nó. Tại $t = 10^6$, cận là $\psi(t) = 2.29 \sqrt t$, và $B_t$ vượt quá nó với xác suất $0.011$. Tại $t = 10^{100}$ ta có $\psi(t) = 3.30 \sqrt t$. Để đi xa hơn, @alg:bpth-lil mô phỏng $B_t / \sqrt t$ tại các thời điểm $t = e^{kd}$. Các bước có đúng phân phối Gauss.
 
-::: algorithm alg:bpth-lil (Thương của luật lôgarit lặp trên một đồng hồ lôgarit)
+::: algorithm alg:bpth-lil (Thương của luật lôgarit lặp trên một đồng hồ lôgarit) {lean="none: thư viện này chỉ có một đồng nhất thức, chưa có phân phối của quỹ đạo và chương trình"}
 ```go file=examples/P4/bmpaths/bmpaths.go region=lil
 // LogPath returns B(t)/sqrt(t) at the times t = e^(kd) for k = 0, ..., n.
 // From t to t' the value is multiplied by sqrt(t/t'), and the increment
@@ -93,9 +93,6 @@ func Peaks(x []float64, d float64) []float64 {
     return out
 }
 ```
-:::
-
-::: lean alg:bpth-lil
 :::
 
 Với $d = \frac1{16}$ và $2^{21}$ bước, đồng hồ đạt tới $\log t = 2^{17}$. Các thương lớn nhất $B_t / \psi(t)$ trên các khối $2^j \le \log t < 2^{j+1}$, từ hạt giống Go $1$, với $j = 4, 8, 12$ và $16$ là:

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.64pt" height="158.89pt" viewBox="0 0 350.64 158.89">
 <!-- figure n5-argp-open from figs/N5/n5-argp-open.py, function open_map; fig:argp-open -->
-<metadata id="m3-figure">{"name": "n5-argp-open", "source": "figs/N5/n5-argp-open.py", "function": "open_map", "labels": ["fig:argp-open"], "sha256": "f8bff1a44df719b664d892286505b634f2274d5f271592c73a335a123e650e9a", "alt": "Two panels. On the left, the unit disc with a point a in the first quadrant and a small disc around it. On the right, a heart shaped closed curve, the image of the unit circle, and inside it a small closed curve around the point f of a, with a shaded disc about f of a that fits inside the small curve."}</metadata>
+<metadata id="m3-figure">{"name": "n5-argp-open", "source": "figs/N5/n5-argp-open.py", "function": "open_map", "labels": ["fig:argp-open"], "sha256": "d20912a1a9b09e306c71863f22a8169bf510cf195f126e45b13e0c30dbdf0c65", "alt": "Two panels. On the left, the unit disc with a point a in the first quadrant and a small disc around it. On the right, a closed curve that crosses itself at minus 1 and has a small inner loop on the left, the image of the unit circle, and inside it a small closed curve around the point f of a, with a shaded disc about f of a that fits inside the small curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

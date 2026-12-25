@@ -1,7 +1,7 @@
 ---
 title: "Cách đánh số trên"
 source: content/T5-local-fields/07-ramification-groups/06-lrmg-upper.md
-source_hash: "6449a50f"
+source_hash: "d8bb2f93"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các số của cách đánh số dưới gắn với $L$, và chúng phù hợp
 **Cách đánh số trên** của các nhóm phân nhánh của $L/K$ là
 $$ G^v = G_{\psi_{L/K}(v)} \quad (v \geq -1) , \qquad \text{do đó} \quad G^{\varphi_{L/K}(u)} = G_u . $$ {#eq:lrmg-upper}
 Một số $v$ là một điểm nhảy theo cách đánh số trên nếu $G^v \neq G^{v + \varepsilon}$ với mọi $\varepsilon > 0$.
+:::
+
+::: lean def:lrmg-upper
 :::
 
 Đây vẫn là dãy nhóm đó, chỉ có các nhãn là khác. Ta có $G^{-1} = G$ và $G^0 = G_0$. Các điểm nhảy theo cách đánh số trên là các số $\varphi_{L/K}(t)$, trong đó $t$ là các điểm nhảy theo cách đánh số dưới. Với $\mathbb{Q}_2(\zeta_8)$, đó là $1$ và $2$, còn với $\mathbb{Q}_3(\zeta_9)$, đó là $0$ và $\frac{3 + 3}6 = 1$.

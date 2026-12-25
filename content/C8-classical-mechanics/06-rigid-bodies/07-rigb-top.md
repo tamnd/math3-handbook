@@ -10,6 +10,9 @@ A spinning top does not fall over, although gravity pulls it down. Its axis move
 A **heavy top** is a rigid body with a fixed point $\mathbf{0}$ in the constant gravity $-g\,\mathbf{e}_3$ of space, whose center of mass $\mathbf{c} \ne \mathbf{0}$ in the body is not the fixed point. It is a **Lagrange top** if $I_1 = I_2$ and $\mathbf{c} = l\,\mathbf{e}_3$ with $l > 0$, for the principal moments about the fixed point.
 :::
 
+::: lean def:rigb-heavy-top
+:::
+
 The potential energy is $mg$ times the height of the center of mass, $U(R) = mg\,(R\mathbf{c}) \cdot \mathbf{e}_3$. Let $\boldsymbol{\gamma} = R^{\mathsf T}\mathbf{e}_3$ be the upward direction in the body frame. The torque of gravity in the body is $\mathbf{N} = \mathbf{c} \times (-mg\boldsymbol{\gamma})$. A vector fixed in space turns in the body, so with @eq:rigb-torque
 $$ \mathbf{M}' = \mathbf{M} \times \boldsymbol{\Omega} + mg\,\boldsymbol{\gamma} \times \mathbf{c} , \qquad \boldsymbol{\gamma}' = \boldsymbol{\gamma} \times \boldsymbol{\Omega} . $$ {#eq:rigb-heavy}
 
@@ -30,6 +33,9 @@ $$ M_3 = \frac{\partial L}{\partial\psi'} = I_3(\psi' + \varphi'\cos\theta) , \q
 The energy is constant by @thm:lagm-energy. For the others we use @eq:rigb-heavy, which also holds at $\theta = 0$ and $\theta = \pi$, where the angles fail. With $\mathbf{c} = l\mathbf{e}_3$ the third component of $\boldsymbol{\gamma} \times \mathbf{c}$ is $0$, and that of $\mathbf{M} \times \boldsymbol{\Omega}$ is $(I_1 - I_2)\Omega_1\Omega_2 = 0$. So $M_3' = 0$. In space, the torque $\mathbf{x} \times (-mg\,\mathbf{e}_3)$ is orthogonal to $\mathbf{e}_3$, so $M_z' = 0$.
 
 The formula for $M_3$ is the third line of @eq:rigb-euler-omega. By @eq:rigb-euler-angles, $\boldsymbol{\gamma} = (\sin\theta\sin\psi, \sin\theta\cos\psi, \cos\theta)$, so $I_1(\Omega_1\gamma_1 + \Omega_2\gamma_2) = I_1\varphi'\sin^2\theta$. Both expressions are the derivatives of @eq:rigb-top-lagrangian.
+:::
+
+::: lean prop:rigb-top-integrals
 :::
 
 ## One degree of freedom
@@ -55,6 +61,9 @@ $$ f_e(u) = \frac{2}{I_1}(1 - u^2)(e - mgl\,u) - \frac{(M_z - M_3u)^2}{I_1^2} = 
 This is a polynomial of degree $3$ in $u$ with a positive leading coefficient, $f_e(1) < 0$ and $f_e(-1) < 0$. So it has a zero $u_3 > 1$, and at most two zeros in $(-1, 1)$, counted with multiplicity. Since $U_{\mathrm{eff}} \to \infty$ at both ends, it has a minimum. Let $\theta_0$ be any critical point, with $e = U_{\mathrm{eff}}(\theta_0)$ and $u_0 = \cos\theta_0$. Then $f_e$ and $f_e'$ vanish at $u_0$. So $f_e(u) = c\,(u - u_0)^2(u - u_3)$ with $c > 0$, which is negative at all other $u \in (-1, 1)$. So $U_{\mathrm{eff}} > e$ at all other angles, and $\theta_0$ is the only minimum and the only critical point. From $f_e''(u_0) = 2c(u_0 - u_3) < 0$ we get $U_{\mathrm{eff}}''(\theta_0) > 0$.
 
 Part 3. If $E_* = U_{\mathrm{eff}}(\theta_0)$, then $\theta = \theta_0$. Otherwise $E_*$ is larger. By part 2, $U_{\mathrm{eff}}$ falls on $(0, \theta_0)$ and grows on $(\theta_0, \pi)$, so it takes the value $E_*$ at exactly one point on each side, with $U_{\mathrm{eff}}' \ne 0$. By @prop:phpl-period, $\theta$ is periodic between them.
+:::
+
+::: lean prop:rigb-top-reduction
 :::
 
 The motion of $\theta$ is called nutation, and the motion of $\varphi$ precession. By @eq:rigb-top-rates the precession changes its direction where $\cos\theta = M_z/M_3$. If this angle lies strictly between $\theta_1$ and $\theta_2$, the path of the axis has loops. If it lies outside, the path is a wave. If it is $\theta_1$, the path has cusps, as in @fig:rigb-top-nutation. The case $\lvert M_z\rvert = \lvert M_3\rvert$ needs care, since the axis can then become vertical.
@@ -85,6 +94,9 @@ $$ V = \frac{1}{2I_1}\Bigl\lvert\mathbf{x} - \frac p2\mathbf{y}\Bigr\rvert^2 + \
 Let $p_0 = I_3\Omega_3$ with $p_0^2 \ge 4I_1mgl$, and let a motion start near the upright rotation. Its constant $p$ is near $p_0$, and $V$ is near $0$. The coefficient of $s$ may be negative, but it is at least $-\eta$ with an $\eta \ge 0$ that is as small as we like. Since $s \le 2$, @eq:rigb-sleeping-v gives
 $$ \frac{p^2}{8I_1}s^2 \le V + 2\eta , \qquad \frac{1}{2I_1}\Bigl\lvert\mathbf{x} - \frac p2\mathbf{y}\Bigr\rvert^2 \le V + 2\eta $$
 at all times. Since $p^2 \ge p_0^2/2 > 0$ for $p$ near $p_0$, $s$ stays small, then $\mathbf{y}$, and then $\mathbf{x}$. So $\boldsymbol{\gamma}$ stays near $\mathbf{e}_3$ and $\boldsymbol{\Omega}$ near $\Omega_3\mathbf{e}_3$.
+:::
+
+::: lean prop:rigb-sleeping-top
 :::
 
 Arnold states the strict inequality [@arnold1989, §31]. The equality case is stable too, because of the term with $s^2$.

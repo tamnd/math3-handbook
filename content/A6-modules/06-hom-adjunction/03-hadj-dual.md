@@ -10,6 +10,9 @@ In this section $R$ is a commutative ring. A2 studied the dual space $V^* = \ope
 Let $M$ be a module over a commutative ring $R$. The **dual module** of $M$ is $M^* = \operatorname{Hom}_R(M, R)$. For a homomorphism $f: M \to N$, the dual map is $f^*: N^* \to M^*$, $\varphi \mapsto \varphi f$.
 :::
 
+::: lean def:hadj-dual-module
+:::
+
 Over a field, $M^*$ is the dual space and $f^*$ is the dual map of A2 (@def:dual-map).
 
 ::: example ex:hadj-duals (Dual modules)
@@ -41,6 +44,9 @@ $$ f^{**}(\mathrm{ev}_M(m))(\psi) = \mathrm{ev}_M(m)(\psi f) = \psi(f(m)) = \mat
 3. Write $A = \mathbb{Z}^r \oplus T$ with $T$ finite (@cor:snf-abelian-groups). As in part 2, $\mathrm{ev}_A = \mathrm{ev}_{\mathbb{Z}^r} \oplus \mathrm{ev}_T$. The first map is an isomorphism, and $T^{**} = 0$ since $T^* = 0$. So $\mathrm{ev}_A$ is onto with kernel $T$.
 :::
 
+::: lean prop:hadj-double-dual
+:::
+
 @fig:hadj-double-dual shows part 3 for $A = \mathbb{Z} \oplus \mathbb{Z}/2$. The rule in part 1 says that $\mathrm{ev}$ does not depend on choices. A finite abelian group $A$ and its dual $\operatorname{Hom}(A, \mathbb{Q}/\mathbb{Z})$ are isomorphic, but only through a choice of generators (@exr:hadj-pontryagin).
 
 ::: figure fig:hadj-double-dual {fig=a6-hadj-double-dual width=0.85}
@@ -63,6 +69,9 @@ The map $(\varphi, n) \mapsto (m \mapsto \varphi(m)n)$ is $R$-bilinear, so $\the
 For $M = R$, use $R^* \cong R$ by $\varphi \mapsto \varphi(1)$, $R \otimes N \cong N$ (@prop:tnsm-unit) and $\operatorname{Hom}(R, N) \cong N$ by $h \mapsto h(1)$ (@prop:modh-hom-from-r). Both $\varphi \otimes n$ and $\theta(\varphi \otimes n)$ go to $\varphi(1)n$, so $\theta_R$ is an isomorphism.
 
 For $M = M_1 \oplus M_2$, both sides split into two summands, by @prop:hadj-sums-products and @prop:tnsm-direct-sums. By the rule for $u$, applied to the inclusions and the projections, $\theta_M = \theta_{M_1} \oplus \theta_{M_2}$. So $\theta$ is an isomorphism for $M = R^n$. For $M \oplus Q \cong R^n$, $\theta_{R^n} = \theta_M \oplus \theta_Q$ is an isomorphism, so $\theta_M$ is one.
+:::
+
+::: lean thm:hadj-dual-tensor
 :::
 
 The condition on $M$ is needed. For $M = N = \mathbb{Z}/2$ over $\mathbb{Z}$, $M^* = 0$, so $M^* \otimes N = 0$, but $\operatorname{Hom}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$. For a vector space of infinite dimension, the image of $\theta$ is the set of maps of finite rank (@exr:hadj-finite-rank). For $M = N = R^n$, $\theta(e_j^* \otimes e_i)$ is the matrix unit $E_{ij}$, and the map $\varphi \otimes m \mapsto \varphi(m)$ sends $E_{ij}$ to $\delta_{ij}$. So it is the trace, as in @prop:tp-trace-contraction.

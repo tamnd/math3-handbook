@@ -24,6 +24,9 @@ $$ \varphi_{v,w} \colon G \to \mathbb{C} , \qquad \varphi_{v,w}(g) = \langle v, 
 is a **matrix coefficient of a representation**, namely of $V$. The span of all $\varphi_{v,w}$ with $v, w \in V$ is $\mathcal{M}(V) \subseteq C(G)$. A sum of matrix coefficients of finitely many representations is a **representative function**, and $\mathcal{R}(G)$ is the set of all of them.
 :::
 
+::: lean def:pewe-matrix-coefficient
+:::
+
 If $e_1, \dots, e_d$ is an orthonormal basis of $V$, then $\varphi_{e_i, e_j}(g) = \langle e_i, ge_j \rangle$ is the entry $(i, j)$ of the matrix of $g$. These $d^2$ entries span $\mathcal{M}(V)$. Equally $\mathcal{M}(V)$ is the span of the functions $g \mapsto \ell(gw)$ with linear forms $\ell$. So it does not depend on the scalar product, and $\mathcal{M}(V) = \mathcal{M}(V')$ if $V \cong V'$.
 
 ::: proposition prop:pewe-algebra (The representative functions) {lean="none: this library has matrix coefficients, but not the algebra that they span"}

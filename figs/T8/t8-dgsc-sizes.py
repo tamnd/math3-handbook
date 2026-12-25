@@ -19,8 +19,9 @@ def high(x):
 
 assert low(4) == high(4) == -5 and high(3) > low(3) and high(5) < low(5)
 
-ALT = ("Two falling lines against log r from 0 to 7. The upper bound starts at 1 and falls faster, with the slope -3/2. The lower "
-       "bound starts at -1 with the slope -1. They cross at log r = 4. The wedge between them to the left of 4 is filled.")
+ALT = ("Two falling lines against the base 10 logarithm of r, from 0 to 7. The upper bound starts at 1 and falls faster, with "
+       "the slope -3/2. The lower bound starts at -1 with the slope -1. They cross at 4, where r is 10^4. The wedge between "
+       "them to the left of 4 is filled.")
 
 
 @figure("t8-dgsc-sizes", size=(4.7, 2.9), aspect="auto", alt=ALT)

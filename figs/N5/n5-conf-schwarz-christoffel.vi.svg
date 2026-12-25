@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.5pt" height="126.68pt" viewBox="0 0 367.5 126.68">
 <!-- figure n5-conf-schwarz-christoffel from figs/N5/n5-conf-schwarz-christoffel.py, function sc; fig:conf-schwarz-christoffel -->
-<metadata id="m3-figure">{"name": "n5-conf-schwarz-christoffel", "source": "figs/N5/n5-conf-schwarz-christoffel.py", "function": "sc", "labels": ["fig:conf-schwarz-christoffel"], "sha256": "f719f7d13aaefccb767a0b2050e259f22733cb5daf10fc5273cbf83804e2398b", "alt": "Left: the upper half plane with marked points -2, -1, 1, 2 on the real axis, three half circles around 0 and five rays from 0. Right: a rectangle with corners at -K, K, K + iK' and -K + iK', with the image curves inside it: arcs around 0, a horizontal segment at half height and curves from 0 to the top midpoint."}</metadata>
+<metadata id="m3-figure">{"name": "n5-conf-schwarz-christoffel", "source": "figs/N5/n5-conf-schwarz-christoffel.py", "function": "sc", "labels": ["fig:conf-schwarz-christoffel"], "sha256": "09cf53ac2990c6155d0885d836bed30bbe7cadcd41bb45a27547c3557f5977f2", "alt": "Left: the upper half plane with marked points -2, -1, 1, 2 on the real axis, three half circles around 0 and five rays from 0. Right: a rectangle with corners at -K, K, K + iK' and -K + iK', with the image curves inside it: an arc around 0, an arc around the top midpoint, a horizontal segment at half height and curves from 0 to the top midpoint."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

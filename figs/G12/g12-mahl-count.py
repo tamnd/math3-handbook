@@ -45,8 +45,9 @@ for d in DATA:
     assert abs(d.mean() - MEAN) < 4 * d.std() / math.sqrt(N)
 assert set(DATA[0] % 2) == {0}
 TOP = 12
-ALT = ("Three histograms. For the disk around the origin only even numbers occur, most often 2 and 4. For the half disk the "
-       "numbers from 1 to 8 occur, and for the other disk the numbers from 0 to 8. A dashed line at 3.04 marks the mean in each panel.")
+ALT = ("Three histograms. For the disk around the origin there are bars only at 2, 4 and 6, and the highest is at 2. "
+       "For the half disk there are bars from 1 to 5, and for the other disk bars from 0 to 6. In both the highest "
+       "bar is at 4. A dashed line at 3.04 marks the mean in each panel.")
 
 
 @figure("g12-mahl-count", size=(FULL, 2.0), panels=3, alt=ALT)

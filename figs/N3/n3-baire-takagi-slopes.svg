@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.78pt" height="155.47pt" viewBox="0 0 377.78 155.47">
 <!-- figure n3-baire-takagi-slopes from figs/N3/n3-baire-takagi-slopes.py, function slopes; fig:baire-takagi-slopes -->
-<metadata id="m3-figure">{"name": "n3-baire-takagi-slopes", "source": "figs/N3/n3-baire-takagi-slopes.py", "function": "slopes", "labels": ["fig:baire-takagi-slopes"], "sha256": "f1d5c8ca6467583eba35fe4a201b5a4eeb6b680f543acc242f689a39712053e6", "alt": "Two panels. The first shows a jagged curve on the interval from 0.2 to 0.52, with a marked point at x = 0.3 and four straight chords whose ends lie on both sides of it: a flat one, one of slope 1, one of slope 2 and one of slope 1 again. The second panel plots the slopes D_n against n from 1 to 24 as dots joined by lines; they go up and down between 0 and 2 and never settle."}</metadata>
+<metadata id="m3-figure">{"name": "n3-baire-takagi-slopes", "source": "figs/N3/n3-baire-takagi-slopes.py", "function": "slopes", "labels": ["fig:baire-takagi-slopes"], "sha256": "1a3cd1f68627bc84fe5180a35cb58ff9ba798eb03f11e0410aaf638ef4d612b1", "alt": "Two panels. The first shows a jagged curve on the interval from 0.2 to 0.52, with a dashed vertical line at x = 0.3 and four straight chords whose ends lie on both sides of it: a flat one, one of slope 1, one of slope 2 and one of slope 1 again. The second panel plots the slopes D_n against n from 1 to 24 as dots joined by lines; they go up and down between 0 and 2 and never settle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

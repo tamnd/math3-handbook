@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn của tính tách"
 source: content/G13-schemes/06-separated-and-proper/05-vlc-valuative-separated.md
-source_hash: "88452dcb"
+source_hash: "8334c2ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Cho $f : X \to S$ là một cấu xạ tựa tách. Khi đó $f$ là tách khi v
 *Nhiều nhất một phép nâng cho tính tách.* Theo phần 3 của @prop:vlc-diagonal, ta phải chứng tỏ rằng $\Delta_X(X)$ là đóng. Vì $f$ là tựa tách, cấu xạ $\Delta_X$ là tựa compact (@prop:vlc-quasi-separated). Theo @thm:vlc-closed-image, chỉ cần $\Delta_X(X)$ ổn định qua đặc biệt hóa.
 
 Cho $x \in X$, và cho $z \in X \times_S X$ là một điểm đặc biệt hóa của $z_0 = \Delta_X(x)$. Theo @prop:vlc-valuation với $K = \kappa(z_0)$, có một vành định giá $R$ của $K$ và một cấu xạ $h : \operatorname{Spec} R \to X \times_S X$. Nó biến điểm đóng thành $z$, và $h \circ j$ là cấu xạ chính tắc $i_{z_0}$ của $z_0$. Đặt $c = p \circ h$ và $c' = q \circ h$, và cho $b$ là hợp thành của $h$ với $X \times_S X \to S$. Điểm $z_0$ là ảnh của $x$, và $p \circ \Delta_X = \mathrm{id}_X$. Vậy $\kappa(z_0) \to \kappa(x)$ là một đẳng cấu, và $i_{z_0}$ phân tích qua $\Delta_X$. Do đó $c \circ j = c' \circ j$. Gọi cấu xạ này là $a$. Khi đó $c$ và $c'$ là hai phép nâng của biểu đồ $(a, b)$. Theo giả thiết $c = c'$, nên $h = \Delta_X \circ c$. Nói riêng $z = \Delta_X(x')$, trong đó $x'$ là ảnh của điểm đóng qua $c$.
+:::
+
+::: lean thm:vlc-separated
 :::
 
 Ta gọi định lý này là **tiêu chuẩn định giá của tính tách**. Nửa đầu của chứng minh không dùng giả thiết $f$ là tựa tách. Trong nửa sau, điều kiện này chỉ cần để $\Delta_X$ là tựa compact. Mỗi cấu xạ từ một lược đồ Noether địa phương là tựa tách, nên ở đó bạn có thể quên điều kiện này.

@@ -10,9 +10,12 @@ Let $f : X \to S$ be a morphism of schemes and $x \in X$ with $s = f(x)$. The ho
 A sheaf $\mathcal{F}$ of $\mathcal{O}_X$-modules is *flat over $S$ at $x$* if $\mathcal{F}_x$ is a flat module over $\mathcal{O}_{S,f(x)}$. It is *flat over $S$* if this holds at each $x \in X$. The morphism $f$ is a **flat morphism** if $\mathcal{O}_X$ is flat over $S$. In this case we also call the fibres $X_s$, with $s \in S$, a **flat family** over $S$.
 :::
 
+::: lean def:flm-flat
+:::
+
 For computations we need the rings of affine open sets.
 
-::: proposition prop:flm-affine (The affine test)
+::: proposition prop:flm-affine (The affine test) {lean="none: Mathlib has the statement only for the structure sheaf, not for a quasi-coherent sheaf"}
 Let $f : X \to S$ be a morphism and $\mathcal{F}$ a quasi-coherent sheaf on $X$. The following are equivalent.
 
 1. $\mathcal{F}$ is flat over $S$.
@@ -44,10 +47,16 @@ For $X = \operatorname{Spec} B$ and $S = \operatorname{Spec} A$ the morphism is 
 2. The scheme $X_T$ is covered by the affine sets $\operatorname{Spec} B \otimes_A A'$, where $\operatorname{Spec} B \subseteq X$ and $\operatorname{Spec} A' \subseteq T$ are mapped into $\operatorname{Spec} A \subseteq S$. On such a set the pullback belongs to the module $M \otimes_B (B \otimes_A A') = M \otimes_A A'$ with $M = \mathcal{F}(\operatorname{Spec} B)$. It is flat over $A'$ by part 1 of @prop:flt-base-change.
 :::
 
+::: lean prop:flm-permanence
+:::
+
 A flat morphism need not hit every point of the base.
 
 ::: definition def:flm-faithfully-flat (Faithfully flat morphism)
 A morphism of schemes is a **faithfully flat morphism** if it is flat and surjective.
+:::
+
+::: lean def:flm-faithfully-flat
 :::
 
 By @thm:flt-faithful, $\operatorname{Spec} B \to \operatorname{Spec} A$ is faithfully flat exactly when $B$ is a faithfully flat $A$-module. Surjective morphisms stay surjective under base change (@exr:fpr-surjective), so faithfully flat morphisms do too.

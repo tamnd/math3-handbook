@@ -79,6 +79,9 @@ For a step function $f$ on the line let $c(f) = \sup_\alpha \alpha \, |\{Mf > \a
 State and prove in Lean that two dyadic intervals $[k 2^{-i}, (k+1) 2^{-i})$ and $[l 2^{-j}, (l+1) 2^{-j})$ with integers $i, j, k, l$ are nested or disjoint.
 :::
 
+::: lean exr:hmx-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why the largest mean of a block falls only like $\frac1x$, and why this makes the integral of $Mf$ infinite.

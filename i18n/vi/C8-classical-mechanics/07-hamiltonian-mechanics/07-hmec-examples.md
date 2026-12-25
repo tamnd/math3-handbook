@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ trong không gian pha"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/07-hmec-examples.md
-source_hash: "cb11ce23"
+source_hash: "cc8c9aa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Cho một điểm có khối lượng $m$ và điện tích $e$ chuyển động
 2. Các trường là như nhau vì $\nabla \times \nabla\chi = 0$ và $-\nabla(-\partial\chi/\partial t) - \partial(\nabla\chi)/\partial t = 0$. Kéo lùi của $\omega$ là
     $$ \sum_i dx^i \wedge \Bigl( dp_i + e\sum_j\frac{\partial^2\chi}{\partial x^i\partial x^j}\,dx^j \Bigr) = \omega , $$
     vì các đạo hàm cấp hai đối xứng theo $i$ và $j$ còn các tích $dx^i \wedge dx^j$ đổi dấu. Theo @prop:lagm-lorentz các chuyển động $x(t)$ là các nghiệm của một phương trình chỉ chứa các trường. Vậy hai Lagrangian có cùng các chuyển động $x(t)$. Dọc theo một chuyển động như vậy các động lượng là $m\mathbf{v} + e\mathbf{A}$ và $m\mathbf{v} + e\mathbf{A} + e\nabla\chi$.
+:::
+
+::: lean prop:hmec-magnetic
 :::
 
 Vậy $m\mathbf{v}$ có thể đo được, còn động lượng chính tắc $p$ phụ thuộc vào cách chọn $\mathbf{A}$. Một từ trường không sinh công, và @eq:hmec-magnetic cho thấy điều đó: $H$ là động năng cộng $e\phi$.

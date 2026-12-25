@@ -6,7 +6,7 @@ title: Determinants over a commutative ring
 
 Let $A$ be an $n \times n$ matrix over $R$. The map $(x_1, \dots, x_k) \mapsto Ax_1 \wedge \dots \wedge Ax_k$ is alternating, so it gives a linear map $\Lambda^k(A)$ on $\Lambda^k(R^n)$, and $\Lambda^k(AB) = \Lambda^k(A)\Lambda^k(B)$. The module $\Lambda^n(R^n)$ is free with the basis $e_{1 \dots n} = e_1 \wedge \dots \wedge e_n$.
 
-::: proposition prop:talg-det-top (The determinant on the top power)
+::: proposition prop:talg-det-top (The determinant on the top power) {lean="none: this library has not stated the formula for the wedge product yet"}
 For each $n \times n$ matrix $A$ over $R$,
 $$ Ae_1 \wedge Ae_2 \wedge \dots \wedge Ae_n = (\det A)\, e_1 \wedge e_2 \wedge \dots \wedge e_n . $$ {#eq:talg-det-top}
 So $\det(AB) = \det A \det B$ for all $n \times n$ matrices $A$ and $B$ over $R$.
@@ -31,12 +31,18 @@ $$ A \operatorname{adj}(A) = \operatorname{adj}(A) A = (\det A)\, I . $$ {#eq:ta
 Let $X = (x_{ij})$ be the matrix of variables over $P = \mathbb{Z}[x_{11}, \dots, x_{nn}]$. Each entry $g$ of $X \operatorname{adj}(X) - (\det X) I$ is a polynomial that vanishes at each integer point, by @prop:adjugate over $\mathbb{Q}$. So $g = 0$, by @thm:pring-roots and induction on the number of variables. Now apply the homomorphism $P \to R$ with $x_{ij} \mapsto a_{ij}$ (@prop:pring-universal, applied once for each variable). The other product is the same.
 :::
 
+::: lean prop:talg-adjugate
+:::
+
 ::: proposition prop:talg-det-unit (Invertible matrices)
 An $n \times n$ matrix $A$ over $R$ is invertible exactly when $\det A$ is a unit of $R$. Then $A^{-1} = (\det A)^{-1} \operatorname{adj}(A)$.
 :::
 
 ::: proof
 If $AB = I$, then $\det A \det B = \det I = 1$ by @prop:talg-det-top, so $\det A$ is a unit. If $\det A$ is a unit $u$, then $u^{-1} \operatorname{adj}(A)$ is a two-sided inverse of $A$ by @eq:talg-adjugate.
+:::
+
+::: lean prop:talg-det-unit
 :::
 
 ::: example ex:talg-adjugate-zt (A matrix over $\mathbb{Z}[t]$)
@@ -67,6 +73,9 @@ Multiply by $A^k$ on the left and add; the sum telescopes:
 $$ \chi_A(A) = \sum_{k=0}^{n} c_k A^k = \sum_{k=0}^{n} \left( A^k B_{k-1} - A^{k+1} B_k \right) = A^0 B_{-1} - A^{n+1} B_n = 0 . $$
 :::
 
+::: lean thm:talg-cayley-hamilton
+:::
+
 For $A$ in @ex:talg-adjugate-zt, $\chi_A(x) = (x - t)^3 - 1$, so $(A - tI)^3 = I$: indeed $A - tI$ is the matrix of a $3$-cycle.
 
 ## Onto maps of finitely generated modules
@@ -77,6 +86,9 @@ Let $M$ be a finitely generated $R$-module and $f: M \to M$ an $R$-linear map th
 
 ::: proof
 Make $M$ an $R[x]$-module by $x \cdot m = f(m)$. Let $m_1, \dots, m_n$ generate $M$. Since $f$ is onto, $m_i = \sum_j b_{ij} x \cdot m_j$ for some $b_{ij} \in R$. With $P = (b_{ij}x)$, $(I - P)$ kills the column of the $m_j$. Multiply by $\operatorname{adj}(I - P)$: $\det(I - P)\, m_j = 0$ by @eq:talg-adjugate. Now $\det(I - P) = 1 + x q(x)$, so $m + q(f)(f(m)) = 0$ for each $m$. If $f(m) = 0$, then $m = 0$.
+:::
+
+::: lean prop:talg-surjective-injective
 :::
 
 Multiplication by $p$ on the Prüfer group of @prop:injf-prufer is onto with a kernel of $p$ elements: that group is not finitely generated. Multiplication by $2$ on $\mathbb{Z}$ is injective and not onto. As a corollary, $n$ elements that generate $R^n$ form a basis.

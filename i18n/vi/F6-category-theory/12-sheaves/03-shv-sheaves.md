@@ -1,7 +1,7 @@
 ---
 title: Bó
 source: content/F6-category-theory/12-sheaves/03-shv-sheaves.md
-source_hash: "6a4047c1"
+source_hash: "bef30663"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,6 +130,9 @@ Trên một không gian hữu hạn, một chương trình có thể kiểm tra 
 4. | liệt kê các họ tương thích, chọn $s_i \in F(U_i)$ sao cho nó trùng với $s_1, \dots, s_{i-1}$ trên các phần giao
 5. | nếu có nhiều họ tương thích hơn số lát cắt, báo rằng phép dán thất bại
 6. báo rằng $F$ là một bó
+:::
+
+::: lean alg:shv-check
 :::
 
 ```go file=examples/F6/sheaf/sheaf.go region=check

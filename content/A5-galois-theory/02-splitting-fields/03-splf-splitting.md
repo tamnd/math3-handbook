@@ -8,6 +8,9 @@ The field of @thm:splf-existence contains all the roots of $f$ and nothing that 
 Let $f \in K[x]$ have degree $n \geq 1$. An extension $L/K$ is a **splitting field** of $f$ over $K$ when $f$ splits over $L$ as $c(x - \alpha_1) \cdots (x - \alpha_n)$ and $L = K(\alpha_1, \dots, \alpha_n)$.
 :::
 
+::: lean def:splf-splitting-field
+:::
+
 So @thm:splf-existence says that every $f$ has a splitting field. When $f$ already splits over a large field $M \supseteq K$, its roots $\alpha_1, \dots, \alpha_n$ lie in $M$, and $K(\alpha_1, \dots, \alpha_n) \subseteq M$ is a splitting field. For $K = \mathbb{Q}$ we always take $M = \mathbb{C}$, where every polynomial splits by the fundamental theorem of algebra. A splitting field $L$ is also the smallest field over which $f$ splits: if $f$ splits over $E$ with $K \subseteq E \subseteq L$, then $E$ contains all the roots, so $E = L$.
 
 ::: proposition prop:splf-degree-bound (The degree of a splitting field)
@@ -16,6 +19,9 @@ Let $L$ be a splitting field of $f \in K[x]$ of degree $n$. Then $L/K$ is finite
 
 ::: proof
 The bound is the second part of @thm:splf-existence. If $p$ is an irreducible factor of degree $d$, then $p$ has a root $\alpha$ in $L$, since $p$ splits over $L$ by @prop:splf-split-factors. The minimal polynomial of $\alpha$ is $p$ divided by its leading coefficient, so $[K(\alpha) : K] = d$, and $d$ divides $[L : K]$ by @cor:fext-degree-divides.
+:::
+
+::: lean prop:splf-degree-bound
 :::
 
 An extension $L/K$ is an **algebraic extension** when every element of $L$ is algebraic over $K$. A finite extension is algebraic (@thm:fext-finite-algebraic). So a splitting field is an algebraic extension of finite degree. The field $\overline{\mathbb{Q}}$ of algebraic numbers is algebraic over $\mathbb{Q}$ and not finite.

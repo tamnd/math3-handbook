@@ -10,6 +10,9 @@ In this book $\mathcal{A}$ is an abelian category, for instance the left modules
 Let $\mathcal{A}$ be an [[additive-category|additive category]]. A **cochain complex** $C$ in $\mathcal{A}$ is a family of objects $C^i$ and morphisms $d^i\colon C^i \to C^{i+1}$, for all $i \in \mathbb{Z}$, such that $d^{i+1} d^i = 0$ for every $i$. The $d^i$ are the *differentials*. A **morphism of complexes** $f\colon A \to B$ is a family of morphisms $f^i\colon A^i \to B^i$ with $f^{i+1} d_A^i = d_B^i f^i$ for every $i$. The complexes in $\mathcal{A}$ and their morphisms form a category $\mathsf{Ch}(\mathcal{A})$.
 :::
 
+::: lean def:chcx-complex
+:::
+
 We write $d$ for every differential, and then the two conditions read $d^2 = 0$ and $fd = df$. We write $C^\bullet$ for $C$ when the degrees matter. The differential raises the degree by $1$. A chain complex, as in A6, has $d_i\colon C_i \to C_{i-1}$ and lowers it. We read it as a cochain complex by the rule
 $$ C^i = C_{-i} . $$ {#eq:chcx-index}
 So the filled triangle has its face in degree $-2$, its edges in degree $-1$ and its vertices in degree $0$. From here on, a *complex* is a cochain complex.
@@ -22,6 +25,9 @@ A complex is *bounded below* when $C^i = 0$ for all small enough $i$, *bounded a
 Let $C$ be a complex in an abelian category. The *cocycles* and the *coboundaries* of degree $i$ are the subobjects
 $$ Z^i(C) = \ker d^i, \qquad B^i(C) = \operatorname{im} d^{i-1} $$
 of $C^i$. Since $d^i d^{i-1} = 0$, $B^i(C) \subseteq Z^i(C)$. The *cohomology* of $C$ in degree $i$ is $H^i(C) = Z^i(C)/B^i(C)$. The complex $C$ is an **acyclic complex** when $H^i(C) = 0$ for every $i$.
+:::
+
+::: lean def:chcx-cohomology
 :::
 
 So $C$ is acyclic exactly when it is an exact sequence. For a chain complex, $H_i(C) = H^{-i}(C)$. A morphism $f\colon A \to B$ sends $Z^i(A)$ into $Z^i(B)$ and $B^i(A)$ into $B^i(B)$, so it induces $H^i(f)\colon H^i(A) \to H^i(B)$, and $H^i$ is an additive functor $\mathsf{Ch}(\mathcal{A}) \to \mathcal{A}$. @fig:chcx-anatomy shows how the parts lie in one another. They are joined by the short exact sequences
@@ -49,6 +55,9 @@ Let $\mathcal{A}$ be abelian. Then $\mathsf{Ch}(\mathcal{A})$ is abelian. Kernel
 Morphisms are added in each degree, and the biproduct has the terms $A^i \oplus B^i$. Let $f\colon A \to B$ be a morphism, and let $k^i\colon K^i \to A^i$ be a kernel of $f^i$. Then $f^{i+1} d k^i = d f^i k^i = 0$, so there is a unique $d_K\colon K^i \to K^{i+1}$ with $k^{i+1} d_K = d k^i$. Since $k\, d_K d_K = d^2 k = 0$ and $k$ is mono in each degree, $K$ is a complex. A morphism $h\colon X \to A$ with $fh = 0$ factors in each degree through one $u^i\colon X^i \to K^i$. The $u^i$ commute with the differentials, because $k$ is mono. So $K$ is a kernel of $f$. The dual argument gives cokernels.
 
 If $f$ is mono in $\mathsf{Ch}(\mathcal{A})$, its kernel is $0$, so each $f^i$ is mono, and $f^i$ is the kernel of its cokernel. Since both are taken in each degree, $f$ is the kernel of its cokernel. The dual holds for an epi. So $\mathsf{Ch}(\mathcal{A})$ is abelian. Images are kernels of cokernels, so they are taken in each degree too, and exactness compares an image with a kernel.
+:::
+
+::: lean prop:chcx-abelian
 :::
 
 ## Euler characteristic and computation

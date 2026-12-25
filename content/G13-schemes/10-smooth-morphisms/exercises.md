@@ -54,6 +54,9 @@ Let $X$ and $Y$ be schemes over $S$, and let $p$ and $q$ be the projections of $
 State and prove in Lean that the module of differentials of a polynomial ring $R[x_i : i \in I]$ over $R$ is free.
 :::
 
+::: lean exr:smo-lean
+:::
+
 ::: exercise exr:smo-fifty {level=2 compute=true}
 1. Find the bad primes of the $50$ curves $y^2 + y = x^3 + ax + b$ with $-2 \le a \le 2$ and $0 \le b \le 9$. For how many of them is $3$ bad? How many have only one bad prime?
 2. Show that $p$ is bad exactly when $p$ divides $64a^3 + 27(4b + 1)^2$.

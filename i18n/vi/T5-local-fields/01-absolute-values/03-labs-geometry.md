@@ -1,7 +1,7 @@
 ---
 title: "Đĩa và tam giác"
 source: content/T5-local-fields/01-absolute-values/03-labs-geometry.md
-source_hash: "04943801"
+source_hash: "957f5c98"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Cho $K$ là một trường có giá trị tuyệt đối phi Archimedes.
 3. Cho $A$ là một đĩa bán kính $r$. Nếu $c \in A$ thì $D^{-}(c, r) \subseteq A$ theo phần 1, nên $A$ là mở. Nếu $c \notin A$ thì $D^{-}(c, r)$ rời $A$. Thật vậy, nếu không thì hai tập có một điểm chung $d$, và phần 1 cho $c \in D^{-}(c, r) = D^{-}(d, r) \subseteq A$. Vậy phần bù của $A$ là mở, và $A$ là đóng.
 
 4. Cho $a, a' \in A$ và $b \in B$, và gọi $r$ là bán kính của $A$. Vì $a$ là tâm của $A$ và $b \notin A$, ta có $\lvert a - a' \rvert < \lvert a - b \rvert$ trong cả hai trường hợp, đĩa đóng và đĩa mở. Vậy $\lvert a' - b \rvert = \lvert (a' - a) + (a - b) \rvert = \lvert a - b \rvert$. Bằng cách tương tự, ta có thể thay đổi $b$ trong $B$.
+:::
+
+::: lean prop:labs-discs
 :::
 
 Các từ "mở" và "đóng" trong tên gọi cho biết ta lấy bất đẳng thức nào. Trong tôpô, cả hai loại đều vừa mở vừa đóng. Theo phần 4, các khoảng trống trong @fig:labs-discs là có thật.

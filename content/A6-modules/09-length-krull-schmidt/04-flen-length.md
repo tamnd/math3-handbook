@@ -17,6 +17,9 @@ $$ B = P_0 \supset \dots \supset P_s = N_0 \supset \dots \supset N_r = 0 $$
 is a composition series of $B$, of length $s + r = \ell(C) + \ell(A)$.
 :::
 
+::: lean thm:flen-length-additive
+:::
+
 The composition factors of $B$ are those of $A$ together with those of $C$. Three rules follow.
 
 ::: corollary cor:flen-length-rules (Rules for the length)
@@ -29,6 +32,9 @@ Let $M$ and $N$ have finite length.
 
 ::: proof
 Part 1 is @eq:flen-additive for $0 \to M \to M \oplus N \to N \to 0$. In part 2, $\ell(M/N) = 0$, so $M/N = 0$. For part 3, the sequence $0 \to \ker f \to M \to f(M) \to 0$ gives $\ell(M) = \ell(\ker f) + \ell(f(M))$. If $f$ is injective, then $\ell(f(M)) = \ell(M)$, and $f(M) = M$ by part 2. If $f$ is onto, then $\ell(\ker f) = 0$, so $\ker f = 0$.
+:::
+
+::: lean cor:flen-length-rules
 :::
 
 Part 3 fails for $\mathbb{Z}$: multiplication by $2$ is injective and not onto. In $\mathbb{Z}(p^\infty)$, multiplication by $p$ is onto, since the group is divisible, and not injective.
@@ -95,6 +101,9 @@ Let $D$ be a division ring.
 
 ::: proof
 A left ideal $L \neq 0$ of $D$ contains some $d \neq 0$, so it contains $d^{-1}d = 1$, and $L = D$. This is part 1. Part 2 follows from part 1 of @cor:flen-length-rules, and from part 2 of @thm:flen-jordan-holder.
+:::
+
+::: lean prop:flen-vector-space
 :::
 
 So the dimension of a space over $D$ is its length, as over a field. This gives again that a division ring has invariant basis number, as @thm:lmod-ibn-division showed.

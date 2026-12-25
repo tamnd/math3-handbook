@@ -75,9 +75,6 @@ In two natural charts $L(q, v) = \tilde{L}(\tau(q), D\tau(q)v)$, so $W = D\tau^{
 Let two natural charts contain $(p, v)$. Let $\gamma$ be the motion through $(p, v)$ in the first chart. By @thm:lagm-coordinate-free it is a motion in the second chart. So its lift is an integral curve of both fields, and both have the value $\frac{d}{dt}(\gamma, \gamma')$ at $(p, v)$. The fields agree on the common domain, and they form one field $Z$ on $TQ$. It is unique, since its integral curve through each point is given. The last statement is @thm:vff-integral-curves for $Z$.
 :::
 
-::: lean prop:lagm-second-order-field
-:::
-
 A field of the form @eq:lagm-second-order is a second-order vector field: its projection to $Q$ at $(p, v)$ is $v$. For a natural system $W = (g_{ij})$ is positive definite, so the proposition holds. The initial position and velocity then fix the motion. For the double pendulum
 $$ W = \begin{pmatrix} 2 & \cos\Delta \\ \cos\Delta & 1 \end{pmatrix} , \qquad \det W = 2 - \cos^2\Delta \ge 1 . $$ {#eq:lagm-double-matrix}
 For $L = q^2 v$ of @pit:lagm-partial, $W = 0$, and the initial values fix nothing. When $L$ depends on $t$, the same step gives a system with $t$ on the right side, and @thm:exu-picard-lindelof gives the unique motion.

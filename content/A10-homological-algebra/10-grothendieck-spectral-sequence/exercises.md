@@ -113,3 +113,6 @@ example {k G : Type u} [CommRing k] [Group G] (A : Rep k G)
   sorry
 ```
 :::
+
+::: lean exr:grss-lean-restriction
+:::

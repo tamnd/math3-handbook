@@ -1,7 +1,7 @@
 ---
 title: Dạng thể tích và định hướng biên
 source: content/G4-manifolds/09-integration-stokes/02-stk-volume-forms.md
-source_hash: "6895f0a2"
+source_hash: "a7990868"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Dạng diện tích $\omega_p(v, w) = \det(p, v, w)$ của $S^2$ (@eq:dfm-area-f
 
 ::: definition def:stk-volume-form (Dạng thể tích)
 Một **dạng thể tích** trên một đa tạp $M$ có số chiều $n \ge 1$ là một $n$-dạng $\mu \in \Omega^n(M)$ với $\mu_p \ne 0$ tại mỗi điểm $p$. Nó là dương đối với một định hướng của $M$ nếu $\mu_p(v_1, \dots, v_n) > 0$ với mỗi cơ sở dương của mỗi $T_pM$.
+:::
+
+::: lean def:stk-volume-form
 :::
 
 Trong một bản đồ, $\mu = f \, dx^1 \wedge \dots \wedge dx^n$ với $f = \mu(\partial_1, \dots, \partial_n)$ và $f \ne 0$. Trên $S^2$, dạng diện tích là $\sin\varphi \, d\varphi \wedge d\theta$ trong tọa độ cầu (@eq:dfm-area-spherical), với $\sin\varphi > 0$, và là $-4(1 + u^2 + v^2)^{-2} \, du \wedge dv$ trong bản đồ $\varphi_N$ (@eq:dfm-area-stereo). Vậy bản đồ cầu $(\varphi, \theta)$ là dương đối với định hướng hướng ra ngoài, và $\varphi_N$ là âm.
@@ -36,6 +39,9 @@ Mặt xuyến $T^2$ có dạng thể tích $d\theta \wedge d\varphi$ của các 
 Cho $M$ và $N$ là các đa tạp đã định hướng có cùng số chiều, và cho $F \colon M \to N$ là một vi phôi địa phương. Khi đó $F$ là **bảo toàn định hướng** nếu mỗi $dF_p$ biến các cơ sở dương của $T_pM$ thành các cơ sở dương của $T_{F(p)}N$, và là đảo ngược định hướng nếu nó biến chúng thành các cơ sở âm.
 :::
 
+::: lean def:stk-orientation-preserving
+:::
+
 Nếu $\mu$ là một dạng thể tích dương trên $N$, thì theo định nghĩa của kéo lùi, $F$ bảo toàn định hướng đúng khi $F^*\mu$ là dương trên $M$. Với một ánh xạ giữa các tập mở của $\mathbb{R}^n$, đây là dấu của định thức Jacobi, theo @prop:dfm-top-pullback. Một bản đồ là dương đúng khi nó bảo toàn định hướng với tư cách một ánh xạ vào $\mathbb{R}^n$. Ánh xạ xuyên tâm đối của $S^n$ bảo toàn định hướng hướng ra ngoài nếu $n$ lẻ và đảo ngược nó nếu $n$ chẵn, như trong @sec:stk-orientation.
 
 ## Phủ kép định hướng
@@ -44,6 +50,9 @@ Một đa tạp không thể định hướng có một phủ hai lá có thể 
 
 ::: definition def:stk-orientation-cover (Phủ kép định hướng)
 Cho $M$ là một đa tạp có số chiều $n \ge 1$. **Phủ kép định hướng** của nó là tập $\widetilde{M}$ gồm các cặp $(p, o)$, trong đó $p \in M$ và $o$ là một định hướng của $T_pM$, cùng với ánh xạ $\pi(p, o) = p$. Với mỗi bản đồ $(U, x)$ của $M$, hai tập $U^\pm = \{(p, \pm o_x(p)) : p \in U\}$, trong đó $o_x(p)$ là lớp của cơ sở tọa độ, là miền của các bản đồ $x \circ \pi$ của $\widetilde{M}$.
+:::
+
+::: lean def:stk-orientation-cover
 :::
 
 ::: proposition prop:stk-double-cover (Phủ kép định hướng) {lean="none: thư viện này có phủ kép định hướng như một tập hợp, nhưng không có cấu trúc trơn của nó"}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="155.57pt" viewBox="0 0 378.1 155.57">
 <!-- figure n3-asc-peano-solutions from figs/N3/n3-asc-peano-solutions.py, function solutions; fig:asc-peano-solutions -->
-<metadata id="m3-figure">{"name": "n3-asc-peano-solutions", "source": "figs/N3/n3-asc-peano-solutions.py", "function": "solutions", "labels": ["fig:asc-peano-solutions"], "sha256": "f11198fe77022213fbe33204aa0ef05da7868df46c55cf522c54c9b4c9bb7c5f", "alt": "Two panels. Left: axes with t from -3 to 3. Grey half parabolas leave the t-axis upward to the right at t = 0, 1 and 2, and downward to the left at t = 0, -1 and -2. One coloured solution comes up from below to the t-axis at -1, runs along it to 2, and rises after 2. Right: five broken lines on t from 0 to 3; one stays on the axis, the others leave it after short delays and rise below a dashed parabola."}</metadata>
+<metadata id="m3-figure">{"name": "n3-asc-peano-solutions", "source": "figs/N3/n3-asc-peano-solutions.py", "function": "solutions", "labels": ["fig:asc-peano-solutions"], "sha256": "03bee245f81f002a2f2fd134264eb2665f5f6d84218fa7c2d1ccb5d46f5579ff", "alt": "Two panels. Left: axes with t from -3 to 3. Grey half parabolas leave the t-axis upward to the right at t = 0, 1 and 2, and downward to the left at t = 0, -1 and -2. One coloured solution comes up from below to the t-axis at -1, runs along it to 2, and rises after 2. Right: five broken lines on t from 0 to 3; one stays on the axis, three leave it after short delays and rise below a dashed parabola, and one, for k = 2, rises above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

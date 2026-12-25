@@ -16,6 +16,9 @@ Input: a term $M$, a strategy and a bound $n$ on the number of steps. Output: th
 3. Contract the chosen redex, and go to step 1 with the new term, unless $n$ steps are done.
 :::
 
+::: lean alg:ulc-reduce
+:::
+
 ```go file=examples/F7/ulc/reduce.go region=reduce
 // Reduce runs the strategy on m for at most limit steps. It gives the terms
 // of the reduction, m first, and says whether the last one is in normal form.

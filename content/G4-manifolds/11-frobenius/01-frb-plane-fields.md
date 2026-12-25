@@ -14,6 +14,9 @@ The planes $\ker(dz - y \, dx)$. (a) Along the $x$-axis, where $y = 0$, all the 
 Let $M$ be a smooth manifold of dimension $n$, and let $1 \le k \le n$. A **distribution on a manifold** $M$, of rank $k$, is a choice of a linear subspace $\mathcal{D}_p \subseteq T_pM$ of dimension $k$ at each $p \in M$, which is smooth in this sense. Each point of $M$ has a neighbourhood $U$ with smooth vector fields $X_1, \dots, X_k$ on $U$ that are a basis of $\mathcal{D}_q$ at each $q \in U$. Such fields are a local frame of $\mathcal{D}$. A vector field $X$ on an open set $U$ lies in $\mathcal{D}$ when $X_q \in \mathcal{D}_q$ for each $q \in U$.
 :::
 
+::: lean def:frb-distribution
+:::
+
 The union of the spaces $\mathcal{D}_p$ is a subbundle of $TM$ of rank $k$, as in @sec:vbd-constructions, and each subbundle of $TM$ arises in this way. A distribution of rank $1$ is a field of lines, and one of rank $2$ is a field of planes. The word has nothing to do with the distributions of analysis.
 
 The examples of this chapter come from vector fields and from $1$-forms. A vector field $X$ with no zero spans a distribution of rank $1$. Let $\theta$ be a $1$-form on $M$ with no zero. Then $\ker\theta$ is a distribution of rank $n - 1$. To see this, write $\theta = a_1 dx^1 + \dots + a_n dx^n$ in a chart at $p$. Some $a_i(p) \ne 0$, say $a_n$, and then $a_n \ne 0$ near $p$. The fields

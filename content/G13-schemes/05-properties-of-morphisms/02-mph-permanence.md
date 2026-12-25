@@ -43,6 +43,9 @@ Let $V$ be affine and $y \in V$. Choose $i$ with $y \in V_i$. By part 3 of @prop
 A morphism $f : X \to Y$ is a **quasi-compact morphism** if $f^{-1}(V)$ is quasi-compact for each affine open set $V$ of $Y$. It is a *quasi-separated morphism* if each $f^{-1}(V)$ is a quasi-separated scheme (@def:schm-qcqs).
 :::
 
+::: lean def:mph-quasi-compact
+:::
+
 This is the condition that @prop:fpr-image needs. If $X$ is a Noetherian scheme, then each subset of $X$ is quasi-compact, so each morphism from $X$ is quasi-compact and quasi-separated. So the conditions can fail only outside of the Noetherian world or for infinite unions.
 
 ::: example ex:mph-quasi-compact (Two morphisms that are not quasi-compact)
@@ -54,6 +57,9 @@ This is the condition that @prop:fpr-image needs. If $X$ is a Noetherian scheme,
 
 ::: definition def:mph-affine (Affine morphism)
 A morphism $f : X \to Y$ is an **affine morphism** if $f^{-1}(V)$ is affine for each affine open set $V$ of $Y$.
+:::
+
+::: lean def:mph-affine
 :::
 
 Each morphism $\operatorname{Spec} B \to \operatorname{Spec} A$ is affine, because the preimage of an affine open set $V$ is the affine scheme $\operatorname{Spec} B \times_{\operatorname{Spec} A} V$ (@lem:fpr-affine). Closed immersions are affine by @cor:fpr-closed-pieces. The projection $\mathbb{A}^n_S \to S$ is affine.
@@ -87,6 +93,9 @@ The properties quasi-compact, quasi-separated and affine are kept under composit
 *Composition.* Let $f : X \to Y$ and $g : Y \to S$ be morphisms and $V \subseteq S$ affine and open. If $f$ and $g$ are affine, then $g^{-1}(V)$ is affine, and so is $f^{-1}(g^{-1}(V))$. If $f$ and $g$ are quasi-compact, then $g^{-1}(V)$ is a finite union of affine open sets $V_j$. So $f^{-1}(g^{-1}(V))$ is the finite union of the quasi-compact sets $f^{-1}(V_j)$. For quasi-separated morphisms, part 2 of @exr:mph-quasi-compact-base-change treats composition and base change.
 
 *Base change.* Let $X \to S$ have the property and let $S' \to S$ be a morphism. Cover $S'$ by affine open sets $T_i$ whose images lie in affine open sets $V_i$ of $S$. The preimage of $T_i$ in $X_{S'}$ is $X_i \times_{V_i} T_i$, where $X_i$ is the preimage of $V_i$ in $X$. By @thm:mph-affine-local it is enough to look at one $i$. So let $S = \operatorname{Spec} A$ and $S' = \operatorname{Spec} A'$. If $X = \operatorname{Spec} B$, then $X_{S'} = \operatorname{Spec}(B \otimes_A A')$ is affine. The quasi-compact case is part 1 of @exr:mph-quasi-compact-base-change.
+:::
+
+::: lean prop:mph-permanence
 :::
 
 ::: check chk:mph-permanence

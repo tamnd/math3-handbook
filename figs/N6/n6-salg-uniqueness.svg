@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.21pt" height="147.91pt" viewBox="0 0 343.21 147.91">
-<!-- figure n6-salg-uniqueness from figs/N6/n6-salg-uniqueness.py, function uniqueness; fig:salg-uniqueness -->
-<metadata id="m3-figure">{"name": "n6-salg-uniqueness", "source": "figs/N6/n6-salg-uniqueness.py", "function": "uniqueness", "labels": ["fig:salg-uniqueness"], "sha256": "5b5971ea6570a8f1608e3e6d0eb716bcf144e107a62536a881854604f43a6b51"}</metadata>
+<!-- figure n6-salg-uniqueness from figs/N6/n6-salg-uniqueness.py, function uniqueness; no label -->
+<metadata id="m3-figure">{"name": "n6-salg-uniqueness", "source": "figs/N6/n6-salg-uniqueness.py", "function": "uniqueness", "labels": ["fig:salg-uniqueness"], "sha256": "155f148053adba886d6df6464428986979d769625fc1d32db67d72516a06b9c4", "alt": "(a) Three arrows pointing left from dots x1, x2, x3, each longer than the one above. (b) The graph of F: it rises smoothly from 0, jumps from an open circle to a filled dot just right of the vertical axis, then levels off near 1. A brace between its heights at a and b reads mu((a, b]) = F(b) minus F(a)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

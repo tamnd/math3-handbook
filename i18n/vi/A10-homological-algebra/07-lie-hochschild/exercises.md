@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/07-lie-hochschild/exercises.md
-source_hash: "58d3102f"
+source_hash: "b5d1a423"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,7 @@ Các đại số Lie lũy linh có số chiều $4$ là đại số abel, $\math
 
 ::: exercise exr:lieh-lean {level=2 lean=true}
 Mathlib có các phần tử bất biến của một môđun Lie dưới tên `LieModule.maxTrivSubmodule`. Chứng minh trong Lean rằng một đồng cấu của các môđun Lie gửi các phần tử bất biến đến các phần tử bất biến.
+:::
+
+::: lean exr:lieh-lean
 :::

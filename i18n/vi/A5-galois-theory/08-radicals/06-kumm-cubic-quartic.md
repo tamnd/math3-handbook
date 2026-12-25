@@ -1,7 +1,7 @@
 ---
 title: Lại phương trình bậc ba và bậc bốn
 source: content/A5-galois-theory/08-radicals/06-kumm-cubic-quartic.md
-source_hash: "831a4acc"
+source_hash: "3b14d44a"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ r_1 - r_2 = (\omega - \omega^2)(x_2 - x_3), \quad r_1 - \omega r_2 = (1 - \om
 Vì $(1 - \omega)(1 - \omega^2) = 2 - \omega - \omega^2 = 3$, tích là $3(\omega - \omega^2)\delta$.
 2. Từ phần 1, $(r_1^3 - r_2^3)^2 = (r_1^3 + r_2^3)^2 - 4(r_1r_2)^3 = 729q^2 + 108p^3$. Ngoài ra $(\omega - \omega^2)^2 = \omega^2 - 2 + \omega = -3$, nên $(r_1^3 - r_2^3)^2 = -27\delta^2$. Chia cho $-27$ được $\delta^2 = -27q^2 - 4p^3$.
 3. Tổng $r_1 + r_2$ là $3x_1$. Hai công thức còn lại suy ra theo cùng cách từ $1 + \omega + \omega^2 = 0$ và $x_1 + x_2 + x_3 = 0$.
+:::
+
+::: lean thm:kumm-cubic
 :::
 
 Định lý cho công thức Cardano với $u = r_1/3$ và $v = r_2/3$: khi đó $uv = -p/3$ và $u^3 + v^3 = -q$, như trong @prop:kumm-cardano. Nó cũng cho thấy mỗi bước của công thức là một bước của nhóm (@fig:kumm-cubic). Giả sử $f$ bất khả quy trên $K$ với nhóm $S_3$, và cho $L$ là trường phân rã của nó.
@@ -75,6 +78,9 @@ và tương tự các hiệu khác là tích của các hiệu nghiệm. Vậy c
 2. Vì $x_2 + x_3 + x_4 = -x_1$, khai triển cho $s_1s_2s_3 = x_1(x_2x_3 + x_2x_4 + x_3x_4) + x_2x_3x_4 = e_3 = -q$.
 3. Chẳng hạn $s_1 - s_2 - s_3 = x_2 - x_1 - x_3 - x_4 = 2x_2$. Các công thức khác tương tự.
 4. Mỗi $\theta_i$ chỉ phụ thuộc vào một cách chia $\{1, 2, 3, 4\}$ thành hai cặp, và có ba cách chia như vậy. Một hoán vị của bốn chỉ số hoán vị ba cách chia, và điều này cho một đồng cấu $S_4 \to S_3$. Mỗi phần tử của $V_4$ ánh xạ mọi cách chia vào chính nó. Chuyển vị $(1\,2)$ đổi chỗ cách chia thứ hai và thứ ba, và $(2\,3)$ đổi chỗ cách chia thứ nhất và thứ hai. Vậy ảnh là toàn bộ $S_3$, và hạt nhân có $24/6 = 4$ phần tử, nên nó là $V_4$.
+:::
+
+::: lean thm:kumm-quartic
 :::
 
 Các số $x_1x_2 + x_3x_4 = p - \theta_1$, và hai số tương tự, là các nghiệm của một đa thức bậc ba mà Chương 10 gọi là giải thức bậc ba. Nó khác $R$ bởi phép dịch $z \mapsto p - z$, và @exr:kumm-lagrange-quartic tìm ra nó.

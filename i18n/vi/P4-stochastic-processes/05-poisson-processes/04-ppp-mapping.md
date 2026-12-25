@@ -1,14 +1,14 @@
 ---
 title: Phép thu hẹp, phép chồng chất, phép ánh xạ và phép tỉa
 source: content/P4-stochastic-processes/05-poisson-processes/04-ppp-mapping.md
-source_hash: "44a9863d"
+source_hash: "130c0cf8"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong P3 ta đã gộp hai quá trình Poisson trên đường thẳng và tách một quá trình bằng các đồng xu có độ lệch cố định. Cả hai phép toán đều dùng được trên mọi không gian Ba Lan, và một phép toán thứ ba di chuyển các điểm bằng một ánh xạ.
 
-::: proposition prop:ppp-restriction (Phép thu hẹp và phép chồng chất)
+::: proposition prop:ppp-restriction (Phép thu hẹp và phép chồng chất) {lean="none: thư viện này chưa phát biểu tính độc lập của các hạn chế"}
 1. Cho $N$ là một quá trình điểm Poisson với cường độ $\Lambda$, và cho $B_1, B_2, \ldots$ là các tập Borel rời nhau. Các phép thu hẹp $N(\cdot \cap B_1), N(\cdot \cap B_2), \ldots$ là các quá trình điểm Poisson độc lập với các cường độ $\Lambda(\cdot \cap B_j)$.
 2. Cho $N_1, N_2, \ldots$ là các quá trình điểm Poisson độc lập trên $S$ với các cường độ $\Lambda_1, \Lambda_2, \ldots$, và giả sử $\Lambda = \sum_j \Lambda_j$ là σ-hữu hạn. Khi đó $\sum_j N_j$ là một quá trình điểm Poisson với cường độ $\Lambda$.
 :::
@@ -17,9 +17,6 @@ Trong P3 ta đã gộp hai quá trình Poisson trên đường thẳng và tách
 1. Mỗi phép thu hẹp thỏa mãn @def:ppp-poisson. Để có tính độc lập, chỉ cần xét hữu hạn phép thu hẹp và hữu hạn số đếm của mỗi phép, vì các số đếm này cho các π-hệ sinh ra các σ-đại số (@thm:indep-pi-system). Các tập dùng bên trong $B_j$ cắt $B_j$ thành hữu hạn mảnh rời nhau. Các số đếm của các mảnh, cho mọi $j$ cùng lúc, là độc lập. Vậy các nhóm số đếm ứng với các $j$ khác nhau là độc lập theo @thm:indep-grouping.
 
 2. Đặt $N = \sum_j N_j$. Theo @lem:ppp-poisson-sum, $N(A) \sim \operatorname{Poisson}(\Lambda(A))$. Với các tập rời nhau $A_1, \ldots, A_k$, mọi biến $N_j(A_i)$ đều độc lập, nên các tổng theo $j$ là độc lập. Nếu $S_n$ tăng tới $S$ với $\Lambda(S_n) < \infty$ thì $N(S_n) < \infty$ hầu chắc chắn, và như ở Bước 2 của @thm:ppp-existence, các điểm của mọi $N_j$ tạo thành một danh sách. Vậy $N$ là một quá trình điểm.
-:::
-
-::: lean prop:ppp-restriction
 :::
 
 Phần 2 mở rộng @prop:mkv-superposition cho đếm được quá trình trên một không gian Ba Lan bất kỳ.

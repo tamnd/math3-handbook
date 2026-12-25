@@ -1,7 +1,7 @@
 ---
 title: "Đồng dư thức và nghiệm"
 source: content/T5-local-fields/03-hensels-lemma/06-lhen-congruences.md
-source_hash: "64ac0550"
+source_hash: "624efed7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong mục này, $K$ là một [[local-field|trường địa phương]] với 
 
 ::: definition def:lhen-primitive (Nghiệm nguyên thủy)
 Một điểm $a = (a_1, \dots, a_n) \in \mathcal{O}^n$ là nguyên thủy nếu $\max \lvert a_i \rvert = 1$, tức là nếu có một $a_i$ khả nghịch. Cho $f \in \mathcal{O}[x_1, \dots, x_n]$ là một dạng, tức là một đa thức thuần nhất có bậc ít nhất là $1$. Một **nghiệm nguyên thủy của một dạng** là một điểm nguyên thủy $a$ với $f(a) = 0$. Một nghiệm nguyên thủy modulo $\pi^m$ là một điểm nguyên thủy với $f(a) \equiv 0 \pmod{\pi^m}$.
+:::
+
+::: lean def:lhen-primitive
 :::
 
 Mọi nghiệm khác không của một dạng trong $K^n$ trở thành nguyên thủy sau khi chia cho một tọa độ có giá trị tuyệt đối lớn nhất.

@@ -41,10 +41,11 @@ for cc in LEVELS:
             assert abs((g(t + d) - g(t - d)) / (2 * d) - slope(t, y)) < 1e-6, (cc, t)
 assert abs(level(1)(0) - 1) < 1e-12
 
-ALT = ("Seven curves, each the graph of a function over the whole t axis, on a background of short grey "
-       "segments. The curves are the level curves of F(t, y) = t squared y plus t plus y cubed. Each is high on "
-       "the left, falls through a dip near t = 0 and flattens out to the right. The level through the point "
-       "(0, 1) is in the accent colour.")
+ALT = ("Seven curves, each the graph of a function over the whole t axis, on a background of short grey segments. "
+       "The curves are the level curves of F(t, y) = t squared y plus t plus y cubed. The upper ones rise to a hump "
+       "left of t = 0 and then fall to the t axis. The lower ones fall to a trough right of t = 0 and then climb "
+       "back toward it. The middle one, through the origin, does both. The level through the point (0, 1) is in the "
+       "accent colour.")
 H_IN = 2.5
 
 

@@ -36,6 +36,9 @@ $$\frac{|z - w|^2}{2 \operatorname{Im} z \operatorname{Im} w} = \frac{4 |\zeta -
 which is $\cosh d(\zeta, \omega) - 1$ by @prop:pdh-distance-disc.
 :::
 
+::: lean thm:pdh-distance-half-plane
+:::
+
 For two points $i a$ and $i b$ on the imaginary axis, with $0 < a < b$, the formula gives $\cosh d = (a^2 + b^2)/(2ab) = \cosh \ln(b/a)$, so
 $$d(i a, i b) = \ln \frac{b}{a}.$$
 In particular $d(i, 2i) = \ln 2$, and the real axis is infinitely far from each point. The map $\psi$ is a Möbius map, so it keeps angles and sends generalized circles to generalized circles. The lines of $\mathbb{D}$ meet the unit circle at right angles, so the lines of $\mathbb{U}$ are the parts in $\mathbb{U}$ of the generalized circles that meet the real line at right angles. These are the vertical half-lines and the half-circles with their centres on the real line, as in @fig:pdh-half-plane.

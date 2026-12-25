@@ -12,6 +12,9 @@ $$ \Phi_n(x) = \prod_{\substack{1 \leq a \leq n \\ \gcd(a, n) = 1}} (x - \zeta_n
 the product of $x - \zeta$ over the primitive $n$-th roots of unity $\zeta$ in $\mathbb{C}$.
 :::
 
+::: lean def:cycl-cyclotomic-polynomial
+:::
+
 So $\Phi_n$ is monic of degree $\varphi(n)$. For a prime $p$, every $p$-th root of unity other than 1 is primitive, so
 $$ \Phi_p(x) = \frac{x^p - 1}{x - 1} = x^{p-1} + x^{p-2} + \dots + x + 1 . $$
 This is the polynomial of A4 (@prop:irrt-cyclotomic-prime). Also $\Phi_1 = x - 1$, $\Phi_2 = x + 1$ and $\Phi_4 = (x - i)(x + i) = x^2 + 1$.
@@ -23,6 +26,9 @@ $$ x^n - 1 = \prod_{d \mid n} \Phi_d(x) . $$
 
 ::: proof
 In $\mathbb{C}$, $x^n - 1$ is the product of $x - a$ over the $n$ roots $a$ of unity. Each root $a$ has an order $d$ with $d \mid n$, and then $a$ is a primitive $d$-th root of unity. Conversely each primitive $d$-th root with $d \mid n$ is an $n$-th root. Grouping the factors $x - a$ by the order of $a$ gives the product of the $\Phi_d$.
+:::
+
+::: lean prop:cycl-product
 :::
 
 Comparing degrees gives $\sum_{d \mid n} \varphi(d) = n$, which is @prop:cos-phi-sum again. For $n = 12$ the formula reads
@@ -45,6 +51,9 @@ For every $n \geq 1$, $\Phi_n$ is a monic polynomial in $\mathbb{Z}[x]$.
 By strong induction on $n$. For $n = 1$, $\Phi_1 = x - 1$. Let $n > 1$, and suppose that $\Phi_d \in \mathbb{Z}[x]$ for every $d < n$. By @prop:cycl-product, $x^n - 1 = \Phi_n g$ with
 $$ g = \prod_{d \mid n, \ d < n} \Phi_d . $$
 By induction $g$ is monic with integer coefficients. Division by a monic polynomial needs no division of coefficients. So there are $q, r \in \mathbb{Z}[x]$ with $x^n - 1 = qg + r$ and $\deg r < \deg g$. In $\mathbb{C}[x]$ the quotient and remainder are unique, and $x^n - 1 = \Phi_n g + 0$. So $\Phi_n = q$, which lies in $\mathbb{Z}[x]$.
+:::
+
+::: lean thm:cycl-integer-coeffs
 :::
 
 The proof is an algorithm. Start from $x^n - 1$ and divide out $\Phi_d$ for each proper divisor $d$ of $n$, smallest first. Each division is exact and stays in $\mathbb{Z}[x]$.

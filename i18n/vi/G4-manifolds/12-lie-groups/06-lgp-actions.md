@@ -1,7 +1,7 @@
 ---
 title: Tác động và không gian thuần nhất
 source: content/G4-manifolds/12-lie-groups/06-lgp-actions.md
-source_hash: "88c4e09f"
+source_hash: "98e35a65"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Nhóm $SO(3)$ di chuyển các điểm của $S^2$, và nó có thể đưa mỗ
 
 ::: definition def:lgp-smooth-action (Tác động trơn)
 Một **tác động trơn** của một nhóm Lie $G$ lên một đa tạp $M$ là một ánh xạ trơn $G \times M \to M$, $(g, x) \mapsto g \cdot x$, với $e \cdot x = x$ và $g \cdot (h \cdot x) = (gh) \cdot x$ với mọi $g, h \in G$ và $x \in M$.
+:::
+
+::: lean def:lgp-smooth-action
 :::
 
 Quỹ đạo $G \cdot x$ và nhóm con ổn định $G_x$ là quỹ đạo và nhóm con ổn định của tác động nhóm nền (@def:act-stabilizer), và tác động là bắc cầu nếu chỉ có một quỹ đạo. Với mỗi $g$, ánh xạ $\theta_g(x) = g \cdot x$ là một vi phôi với ánh xạ ngược $\theta_{g^{-1}}$. Một vài ví dụ:
@@ -38,6 +41,9 @@ Khuôn mẫu này đúng với mọi tác động bắc cầu.
 
 ::: definition def:lgp-homogeneous-space (Không gian thuần nhất trơn)
 Một **không gian thuần nhất trơn** của một nhóm Lie $G$ là một đa tạp $M$ cùng với một tác động trơn bắc cầu của $G$. Đó là một không gian thuần nhất theo nghĩa của @def:erl-homogeneous-space, có thêm tính trơn.
+:::
+
+::: lean def:lgp-homogeneous-space
 :::
 
 ::: theorem thm:lgp-homogeneous (Không gian thuần nhất là thương) {lean="none: chứng minh cần định lý nhóm con đóng, mà Mathlib không có"}

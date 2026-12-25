@@ -30,8 +30,9 @@ DELTA = min(abs(w - FA) for w in SMALL)
 TURN = sum(cmath.phase((SMALL[k + 1] - FA) / (SMALL[k] - FA)) for k in range(N)) / (2 * math.pi)
 assert abs(TURN - 1) < 1e-9 and 0.35 < DELTA < 0.38
 ALT = ("Two panels. On the left, the unit disc with a point a in the first quadrant and a small disc around it. On "
-       "the right, a heart shaped closed curve, the image of the unit circle, and inside it a small closed curve "
-       "around the point f of a, with a shaded disc about f of a that fits inside the small curve.")
+       "the right, a closed curve that crosses itself at minus 1 and has a small inner loop on the left, the image "
+       "of the unit circle, and inside it a small closed curve around the point f of a, with a shaded disc about f "
+       "of a that fits inside the small curve.")
 
 
 def halo_axes(c, *args, **kw):

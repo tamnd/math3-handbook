@@ -41,8 +41,9 @@ for b, d in zip(B[::20], D[::20]):
     assert np.allclose(d @ d.T, np.eye(M + 1)) and np.abs(d - e).max() < 1e-6
 assert np.allclose(D[:, 2, 2], (3 * np.cos(B) ** 2 - 1) / 2) and abs(D[60, 2, 2] + 0.5) < 1e-12
 assert np.allclose(D[:, 2, 0], D[:, 2, 4])
-ALT = ("Two graphs over the interval from 0 to 180 degrees. Left: a falling curve, a rising curve and three waves with one "
-       "top or bottom. Right: the middle entry falls from 1 to -1/2 at 90 degrees and rises to 1, with two smaller waves.")
+ALT = ("Two graphs over the interval from 0 to 180 degrees. Left: a falling curve, a rising curve and three waves "
+       "with one top or bottom. Right: the middle entry falls from 1 to -1/2 at 90 degrees and rises to 1, with two "
+       "smaller waves that cross 0 at 90 degrees and one arch with its top at 90 degrees.")
 
 
 @figure("g12-sutw-wigner", size=(FULL, 2.7), panels=2, aspect="auto", share=False, alt=ALT)

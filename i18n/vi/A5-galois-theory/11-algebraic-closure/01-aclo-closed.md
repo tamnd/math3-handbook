@@ -1,7 +1,7 @@
 ---
 title: Trường đóng đại số
 source: content/A5-galois-theory/11-algebraic-closure/01-aclo-closed.md
-source_hash: "d7ecb16b"
+source_hash: "1bc99373"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trên $\mathbb{C}$, mọi đa thức đều có nghiệm, theo định lý cơ b
 
 ::: definition def:aclo-closed (Trường đóng đại số)
 Một trường $F$ là một **trường đóng đại số** khi mọi đa thức trong $F[x]$ có bậc ít nhất 1 đều có một nghiệm trong $F$.
+:::
+
+::: lean def:aclo-closed
 :::
 
 ::: theorem thm:aclo-closed-equiv (Bốn dạng của tính đóng đại số)
@@ -31,6 +34,9 @@ Với một trường $F$, các điều sau tương đương.
 (3) kéo theo (4). Cho $\alpha \in E$ và cho $m$ là đa thức tối tiểu của nó trên $F$. Khi đó $m$ bất khả quy, nên $m$ có bậc 1 theo (3). Vậy $m = x - \alpha$ và $\alpha \in F$.
 
 (4) kéo theo (1). Cho $f$ có bậc ít nhất 1, và cho $p$ là một nhân tử bất khả quy của $f$. Khi đó $E = F[x]/(p)$ là một trường và là một mở rộng hữu hạn của $F$ có bậc $\deg p$, theo @thm:rquo-adjoin-root. Một mở rộng hữu hạn là đại số (@thm:fext-finite-algebraic), nên $E = F$ theo (4), và $\deg p = 1$. Nghiệm của $p$ là một nghiệm của $f$ trong $F$.
+:::
+
+::: lean thm:aclo-closed-equiv
 :::
 
 Điều kiện (2) nói rằng mọi đa thức đều phân rã trên $F$ (@def:splf-splits). Điều kiện (4) nói rằng mọi mở rộng hữu hạn của $F$ có bậc 1.
@@ -54,6 +60,9 @@ Cho $L/K$ là một mở rộng với $L$ đóng đại số, và cho $K'$ là t
 
 ::: proof
 $K'$ là một trường trung gian của $L/K$ theo @thm:fext-algebraic-subfield. Cho $f \in K'[x]$ có bậc ít nhất 1. Vì $L$ đóng đại số, $f$ có một nghiệm $\alpha \in L$. Phần tử $\alpha$ đại số trên $K'$, vì $f(\alpha) = 0$, và mọi phần tử của $K'$ đều đại số trên $K$. Vậy $\alpha$ đại số trên $K$ theo @thm:fext-algebraic-tower, và $\alpha \in K'$. Với câu cuối, lấy $K = \mathbb{Q}$ và $L = \mathbb{C}$.
+:::
+
+::: lean prop:aclo-qbar-closed
 :::
 
 Chứng minh không nói cách tìm một đa thức hệ số nguyên nhận nghiệm đó. Với nghiệm $\sqrt[4]{2}$ của $x^2 - \sqrt 2$, đó là $x^4 - 2$, và trong trường hợp tổng quát, ta nhân $f$ với các liên hợp của nó trên $\mathbb{Q}$, như ở Chương 1.

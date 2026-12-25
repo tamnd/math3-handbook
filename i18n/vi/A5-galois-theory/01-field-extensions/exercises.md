@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/01-field-extensions/exercises.md
-source_hash: "420bcfa4"
+source_hash: "3b26cbe4"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ example (F K L : Type*) [Field F] [Field K] [Field L] [Algebra F K] [Algebra K L
 ```
 
 Phát biểu này ứng với ví dụ nào của chương?
+:::
+
+::: lean exr:fext-lean-tower
 :::
 
 ::: exercise exr:fext-simple-structure-direct {level=3}

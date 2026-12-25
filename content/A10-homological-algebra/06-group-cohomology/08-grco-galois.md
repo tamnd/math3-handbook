@@ -18,6 +18,9 @@ $$ \sigma(b) = \sum_{\tau} \sigma(f(\tau)) \, \sigma\tau(c) = f(\sigma)^{-1} \su
 So $f(\sigma) = b/\sigma(b) = \sigma(b^{-1})/b^{-1}$, and $f$ is principal.
 :::
 
+::: lean thm:grco-hilbert-90
+:::
+
 If $G$ is cyclic with generator $\sigma$, then @thm:grco-cyclic turns the theorem into this statement: an element of norm $1$ has the form $\sigma(c)/c$. This is the form of Hilbert (@thm:kumm-hilbert90). The proof is the mean value of the last sections, with the numbers $\tau(c)$ as weights. The characteristic of $k$ may divide $\lvert G \rvert$, so equal weights would not do.
 
 ::: theorem thm:grco-additive (The additive group of a field) {lean="none: the proof is long and is left to a later pass"}

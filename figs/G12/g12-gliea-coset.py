@@ -23,8 +23,9 @@ for k in range(1, K + 1):
     assert (W * k > math.pi) == (k == K)
 for t in sums[::20]:
     assert abs(np.linalg.det([[math.cos(t), -math.sin(t)], [math.sin(t), math.cos(t)]]) - 1) < 1e-12
-ALT = ("On the left seven rings. The inner one is a short arc at the right, each next one is longer, and the outer one "
-       "is a whole circle. On the right two circles: the left one is solid with the point e, the right one is dashed.")
+ALT = ("On the left seven rings. The inner one is a short arc at the right, each next one is longer, and the outer "
+       "one is a whole circle. On the right two circles: the left one is solid with the point e in the middle of a "
+       "thick arc U, the right one is dashed.")
 
 
 @figure("g12-gliea-coset", size=(FULL, 2.4), panels=2, ratios=(1.0, 1.5), share=False, alt=ALT)

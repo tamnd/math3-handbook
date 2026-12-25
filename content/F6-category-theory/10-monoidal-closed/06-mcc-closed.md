@@ -76,6 +76,9 @@ Part 1 of @prop:adj-exponential gives the adjunction $- \times A \dashv (-)^A$ b
 4. return $\hat{f}$; for the inverse, list $\operatorname{ev}(g(x), y)$ for all $x$ and $y$
 :::
 
+::: lean alg:mcc-curry
+:::
+
 ```go file=examples/F6/monoidal/monoidal.go region=curry
 g := make([]int, nx)
 for x := 0; x < nx; x++ {

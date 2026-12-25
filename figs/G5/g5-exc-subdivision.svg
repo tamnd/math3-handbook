@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.08pt" height="122.78pt" viewBox="0 0 366.08 122.78">
-<!-- figure g5-exc-subdivision from figs/G5/g5-exc-subdivision.py, function plot; fig:exc-subdivision -->
-<metadata id="m3-figure">{"name": "g5-exc-subdivision", "source": "figs/G5/g5-exc-subdivision.py", "function": "plot", "labels": ["fig:exc-subdivision"], "sha256": "5e2b0ddf1e79cd2f3ebdab079a1ccb696419a397b8b440f074e420f53a03c62c", "alt": "Three copies of an equilateral triangle cut into smaller triangles. The first is cut into 6 triangles by the lines from each corner to the middle of the opposite side. The second cuts each of these 6 in the same way, into 36 triangles, and the third into 216 thin triangles."}</metadata>
+<!-- figure g5-exc-subdivision from figs/G5/g5-exc-subdivision.py, function plot; no label -->
+<metadata id="m3-figure">{"name": "g5-exc-subdivision", "source": "figs/G5/g5-exc-subdivision.py", "function": "plot", "labels": ["fig:exc-subdivision"], "sha256": "2cc83ad6b9976d7b95c8c85ab7cfdcc86617f39efbcdc66fd1f9a931047006e2", "alt": "Three copies of an equilateral triangle cut into smaller triangles. The first is cut into 6 triangles by the lines from each corner to the middle of the opposite side. The second cuts each of these 6 in the same way, into 36 triangles, and the third into 216 thin triangles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,6 +96,7 @@
 <path clip-rule="nonzero" d="M 265.32 2.04 L 363.18 2.04 L 363.18 98 L 265.32 98 Z M 265.32 2.04 "/>
 </clipPath>
 </defs>
+<path fill="#f3f7ee" d="M 6.94 83.5 L 94.88 83.5 L 50.91 7.32 Z M 6.94 83.5 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.697" stroke="#6e962c" stroke-miterlimit="10" d="M 14.71 -81.1 L 58.79 -81.1 L 58.79 -55.64 Z M 14.71 -81.1 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 </g>
@@ -114,7 +115,6 @@
 <g clip-path="url(#clip-5)">
 <path fill="none" stroke-width="0.697" stroke="#6e962c" stroke-miterlimit="10" d="M 58.79 -4.73 L 80.84 -42.92 L 58.79 -55.64 Z M 58.79 -4.73 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 </g>
-<path fill="#7a9e3d" d="M 6.94 83.5 L 94.88 83.5 L 50.91 7.32 Z M 6.94 83.5 "/>
 <g clip-path="url(#clip-6)">
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 14.71 -81.1 L 102.87 -81.1 L 58.79 -4.73 Z M 14.71 -81.1 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 </g>
@@ -135,6 +135,7 @@
 <use xlink:href="#glyph-0-3" x="48.817" y="115.394"/>
 <use xlink:href="#glyph-0-4" x="52.904" y="115.394"/>
 </g>
+<path fill="#f3f7ee" d="M 138.62 83.5 L 226.55 83.5 L 182.59 7.32 Z M 138.62 83.5 "/>
 <g clip-path="url(#clip-7)">
 <path fill="none" stroke-width="0.498" stroke="#6e962c" stroke-miterlimit="10" d="M 146.72 -81.1 L 168.78 -81.1 L 176.12 -72.6 Z M 146.72 -81.1 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 </g>
@@ -191,7 +192,6 @@
 <path fill="none" stroke-width="0.498" stroke="#6e962c" stroke-miterlimit="10" d="M 212.85 -42.92 L 201.83 -49.27 L 198.14 -34.44 Z M 212.85 -42.92 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 <path fill="none" stroke-width="0.498" stroke="#6e962c" stroke-miterlimit="10" d="M 190.8 -55.64 L 190.8 -30.19 L 198.14 -34.44 Z M 190.8 -55.64 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 <path fill="none" stroke-width="0.498" stroke="#6e962c" stroke-miterlimit="10" d="M 190.8 -55.64 L 201.83 -49.27 L 198.14 -34.44 Z M 190.8 -55.64 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
-<path fill="#7a9e3d" d="M 138.62 83.5 L 226.55 83.5 L 182.59 7.32 Z M 138.62 83.5 "/>
 <g clip-path="url(#clip-17)">
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 146.72 -81.1 L 234.88 -81.1 L 190.8 -4.73 Z M 146.72 -81.1 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 </g>
@@ -212,6 +212,7 @@
 <use xlink:href="#glyph-0-5" x="180.434" y="115.394"/>
 <use xlink:href="#glyph-0-4" x="184.843" y="115.394"/>
 </g>
+<path fill="#f3f7ee" d="M 270.27 83.5 L 358.21 83.5 L 314.24 7.32 Z M 270.27 83.5 "/>
 <path fill="none" stroke-width="0.299" stroke="#6e962c" stroke-miterlimit="10" d="M 278.71 -81.1 L 289.73 -81.1 L 295.86 -78.27 Z M 278.71 -81.1 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 <path fill="none" stroke-width="0.299" stroke="#6e962c" stroke-miterlimit="10" d="M 278.71 -81.1 L 293.42 -76.85 L 295.86 -78.27 Z M 278.71 -81.1 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 <path fill="none" stroke-width="0.299" stroke="#6e962c" stroke-miterlimit="10" d="M 300.76 -81.1 L 289.73 -81.1 L 295.86 -78.27 Z M 300.76 -81.1 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
@@ -428,7 +429,6 @@
 <path fill="none" stroke-width="0.299" stroke="#6e962c" stroke-miterlimit="10" d="M 333.81 -49.27 L 331.97 -41.87 L 328.91 -46.46 Z M 333.81 -49.27 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 <path fill="none" stroke-width="0.299" stroke="#6e962c" stroke-miterlimit="10" d="M 330.13 -34.44 L 326.47 -45.04 L 328.91 -46.46 Z M 330.13 -34.44 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 <path fill="none" stroke-width="0.299" stroke="#6e962c" stroke-miterlimit="10" d="M 330.13 -34.44 L 331.97 -41.87 L 328.91 -46.46 Z M 330.13 -34.44 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
-<path fill="#7a9e3d" d="M 270.27 83.5 L 358.21 83.5 L 314.24 7.32 Z M 270.27 83.5 "/>
 <g clip-path="url(#clip-18)">
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 278.71 -81.1 L 366.87 -81.1 L 322.79 -4.73 Z M 278.71 -81.1 " transform="matrix(0.997, 0, 0, -0.997, -7.739, 2.602)"/>
 </g>

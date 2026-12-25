@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.18pt" viewBox="0 0 378.1 154.18">
 <!-- figure n5-argp-nyquist from figs/N5/n5-argp-nyquist.py, function nyquist; fig:argp-nyquist -->
-<metadata id="m3-figure">{"name": "n5-argp-nyquist", "source": "figs/N5/n5-argp-nyquist.py", "function": "nyquist", "labels": ["fig:argp-nyquist"], "sha256": "fbe44bc6135cf8857064e8e8ab4b7a79ccd1a4108b739ed1954181b0a3ba1554", "alt": "Two panels. On the left, a curve that starts in the lower left, passes to the right of the origin through 1 on the real axis, and leaves in the upper left, going around the origin counterclockwise. On the right, a curve that comes from the lower left, makes a small loop near 2 on the real axis and leaves at the upper left, so that it passes the origin clockwise."}</metadata>
+<metadata id="m3-figure">{"name": "n5-argp-nyquist", "source": "figs/N5/n5-argp-nyquist.py", "function": "nyquist", "labels": ["fig:argp-nyquist"], "sha256": "52b7b9c0b208299fa621c6b4302eb67826feef04196bfccb648db86c6dac8da4", "alt": "Two panels. On the left, a curve that starts in the upper left, passes to the right of the origin through 1 on the real axis, and leaves in the lower left, going around the origin counterclockwise. On the right, a curve that comes from the upper left, makes a small loop near 2 on the real axis and leaves at the lower left, so that it passes the origin clockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

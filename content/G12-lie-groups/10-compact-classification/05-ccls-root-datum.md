@@ -14,6 +14,9 @@ Let $X$ and $X^\vee$ be free abelian groups of finite rank. Let $\langle\ , \ \r
 Let $T$ be a maximal torus of a compact connected Lie group $G$. The **root datum of a compact group** $G$ with respect to $T$ is $(X^*(T), \Phi, X_*(T), \Phi^\vee)$, where $\Phi^\vee$ is the set of the coroots.
 :::
 
+::: lean def:ccls-root-datum
+:::
+
 An isomorphism from $(X, \Phi, X^\vee, \Phi^\vee)$ to $(X_1, \Phi_1, X_1^\vee, \Phi_1^\vee)$ is an isomorphism of groups $f \colon X^\vee \to X_1^\vee$ with the following property. Let $f_* \colon X \to X_1$ be the map with $\langle f_*\lambda, f(y)\rangle = \langle\lambda, y\rangle$. Then $f_*\Phi = \Phi_1$, and $f(\alpha^\vee) = (f_*\alpha)^\vee$ for all $\alpha \in \Phi$.
 
 ::: proposition prop:ccls-datum-of-group (The datum of a group) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
@@ -61,6 +64,9 @@ The rows of $SO(2n + 1)$ and $Sp(n)$ differ by an exchange of the two halves. Th
 
 ::: definition def:ccls-dual-datum (Dual root datum)
 The **dual datum of a compact group** with the root datum $(X, \Phi, X^\vee, \Phi^\vee)$ is $(X^\vee, \Phi^\vee, X, \Phi)$.
+:::
+
+::: lean def:ccls-dual-datum
 :::
 
 So the datum of $Sp(n)$ is the dual of the datum of $SO(2n + 1)$. The data of $U(n)$ and $SO(2n)$ are their own duals. @fig:ccls-dual shows the case $n = 2$.

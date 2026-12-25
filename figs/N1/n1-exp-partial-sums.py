@@ -22,9 +22,9 @@ for n in (1, 2, 3, 6, 8):
     for x in (-4, -2, -0.5, 0.5, 2, 3):
         assert abs(math.exp(x) - partial(n)(x)) <= abs(x) ** (n + 1) / math.factorial(n + 1) * math.exp(abs(x)) + 1e-12
 
-ALT = ("The graph of exp x on [-4, 3] and five polynomials. The line 1 + x touches exp at 0; the polynomials of "
-       "degree 2, 3 and 6 follow exp over longer and longer stretches, and the one of degree 6 is close to exp "
-       "on most of the window but turns away from it near x = -4.")
+ALT = ("The graph of exp x on [-4, 3] and four polynomials. The line 1 + x touches exp at 0; the polynomials of "
+       "degree 2, 3 and 6 follow exp over longer and longer stretches, and the one of degree 6 is close to exp on "
+       "most of the window but turns away from it near x = -4.")
 
 
 @figure("n1-exp-partial-sums", size=(FULL, 2.8), aspect="auto", alt=ALT)

@@ -6,6 +6,9 @@ title: Ramification index and residue degree
 Let $L$ be an extension of a nonarchimedean valued field $K$, with an absolute value that extends the one of $K$. The **ramification index of an extension** $L/K$ is the index $e = e(L/K)$ of the group $\lvert K^\times \rvert$ in $\lvert L^\times \rvert$. The **residue degree of an extension** $L/K$ is $f = f(L/K) = [\ell : k]$, the degree of the residue fields.
 :::
 
+::: lean def:lext-ef
+:::
+
 For $K$ complete and $L/K$ finite, the absolute value of $L$ is unique, so $e$ and $f$ depend only on the fields. If both valuations are discrete, with the uniformizers $\pi$ and $\Pi$, then $\pi\mathcal{O}_L = \Pi^e\mathcal{O}_L$ and $v_L(x) = e\,v_K(x)$ for $x \in K$. So $e$ is the ramification index of the prime $\mathfrak{m}_L$ over $\mathfrak{m}_K$ as in T2. We know $ef \leq n$ for a finite extension of degree $n$ (@lem:lcmp-ef-bound).
 
 ::: theorem thm:lext-ef (The degree is $ef$) {lean="none: the proof needs the expansion in a uniformizer, which this library has not stated yet"}
@@ -70,6 +73,9 @@ The equality $n = ef$ can fail for two reasons. The first reason is that the abs
 
 ::: definition def:lext-defect (Defect)
 Let $K$ be a nonarchimedean valued field, and let $L$ be an extension of finite degree $n$ such that the absolute value of $K$ has exactly one extension to $L$. The **defect of an extension** $L/K$ is the number $\frac{n}{ef}$. The extension has no defect if this number is $1$.
+:::
+
+::: lean def:lext-defect
 :::
 
 @thm:lext-ef says that over a complete field with a discrete valuation there is no defect. Ostrowski proved a general result, which we state without a proof and do not use. The defect is always a power of the characteristic of $k$, and it is $1$ if $k$ has characteristic $0$ [@ostrowski1935]. The next two examples show that neither of the hypotheses "complete" and "discrete" can be left out.

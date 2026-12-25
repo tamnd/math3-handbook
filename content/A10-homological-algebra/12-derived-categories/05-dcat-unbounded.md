@@ -10,6 +10,9 @@ For complexes without bounds, projective terms are not enough. What we need is t
 A complex $I$ is a **K-injective complex** if $\operatorname{Hom}^\bullet(N, I)$ is acyclic for every acyclic complex $N$. A complex $P$ is a **K-projective complex** if $\operatorname{Hom}^\bullet(P, N)$ is acyclic for every acyclic $N$.
 :::
 
+::: lean def:dcat-k-injective
+:::
+
 By @thm:chcx-hom-cohomology this says that every morphism $N \to I$, or $P \to N$, is homotopic to $0$. We have two families of examples. Complexes of injective objects that are bounded below are K-injective (@lem:resl-acyclic-maps), and complexes of projective objects that are bounded above are K-projective (@cor:resl-complex-projective).
 
 ::: example ex:dcat-not-k-projective (Free terms and not K-projective)

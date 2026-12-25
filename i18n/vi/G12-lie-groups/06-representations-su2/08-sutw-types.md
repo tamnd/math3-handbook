@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn thực và biểu diễn quaternion"
 source: content/G12-lie-groups/06-representations-su2/08-sutw-types.md
-source_hash: "92a7f8a2"
+source_hash: "492c3cc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $V$ là một biểu diễn phức bất khả quy của một nhóm $G$ có
 - *quaternion*, nếu có một dạng song tuyến tính thay phiên bất biến $b \ne 0$ trên $V$.
 
 Nếu không có dạng song tuyến tính bất biến $b \ne 0$ nào thì $V$ không tự đối ngẫu, và nó có kiểu *phức*.
+:::
+
+::: lean def:sutw-type
 :::
 
 Ở đây $b$ bất biến nếu $b(gv, gw) = b(v, w)$. Một $b$ bất biến cũng là một $G$-ánh xạ $V \to V^*$, $v \mapsto b(v, \cdot)$. Đối ngẫu $V^*$ cũng bất khả quy. Theo @prop:sutw-schur, một ánh xạ $b \ne 0$ là song ánh, nên $V \cong V^*$ là [tự đối ngẫu]{.idx}, và $b$ là duy nhất sai khác một hằng số nhân. Dạng $b'(v, w) = b(w, v)$ cũng bất biến, nên $b' = cb$, và $b'' = b$ cho $c = \pm1$. Do đó mỗi $V$ có đúng một kiểu.

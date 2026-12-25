@@ -1,7 +1,7 @@
 ---
 title: "Nhóm bất biến và các hàm tử dẫn xuất của nó"
 source: content/A10-homological-algebra/06-group-cohomology/02-grco-definition.md
-source_hash: "4c67407b"
+source_hash: "03a27b6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ Một đồng cấu $\mathbb{Z} \to A$ của các $G$-môđun là việc chọn 
 **Đối đồng điều của nhóm** $H^n(G, A)$ là giá trị tại $A$ của hàm tử dẫn xuất phải bậc $n$ của $A \mapsto A^G$, trên phạm trù các $G$-môđun.
 :::
 
+::: lean def:grco-cohomology
+:::
+
 ::: definition def:grco-homology (Đồng điều của nhóm)
 **Đồng điều của nhóm** $H_n(G, A)$ là giá trị tại $A$ của hàm tử dẫn xuất trái bậc $n$ của $A \mapsto A_G$.
+:::
+
+::: lean def:grco-homology
 :::
 
 Vậy $H^0(G, A) = A^G$ và $H_0(G, A) = A_G$, và một dãy khớp ngắn các $G$-môđun cho các dãy khớp dài của cả hai. Theo @def:exto-ext và @def:exto-tor,
@@ -51,6 +57,9 @@ Trong $dd(g_0, \dots, g_n)$, bộ không có các thành phần $i < j$ xuất h
 Định nghĩa các đồng cấu nhóm abel bởi $h(1) = (1)$ trên $\mathbb{Z}$ và $h(g_0, \dots, g_n) = (1, g_0, \dots, g_n)$ trên $F_n$. Trong $dh(g_0, \dots, g_n)$ số hạng $i = 0$ là $(g_0, \dots, g_n)$, và các số hạng khác là $-hd(g_0, \dots, g_n)$, trong đó $\varepsilon$ thay chỗ của $d$ khi $n = 0$. Vậy $dh + hd = 1$, và phức này co rút được như một phức các nhóm abel. Vậy nó khớp.
 
 Nhóm $G$ hoán vị cơ sở $G^{n+1}$ của $F_n$, và mỗi quỹ đạo có đúng một bộ có thành phần đầu là $1$. Mỗi bộ như vậy là $[g_1 | \cdots | g_n]$ với đúng một $(g_1, \dots, g_n)$. Vậy các phần tử này là một cơ sở trên $\mathbb{Z}[G]$. Nếu ta bỏ thành phần $1$ của $[g_1 | \cdots | g_n]$, ta được $(g_1, g_1g_2, \dots) = g_1(1, g_2, g_2g_3, \dots)$. Nếu ta bỏ thành phần $g_1 \cdots g_i$ với $0 < i < n$, bước từ thành phần kề bên trái đến thành phần kề bên phải của nó là $g_ig_{i+1}$. Thành phần cuối mang theo $g_n$ khi bị bỏ.
+:::
+
+::: lean thm:grco-bar
 :::
 
 Đây là **giải thức bar**, gọi theo các vạch đứng (tiếng Anh: bar) trong ký hiệu. Một đồng cấu $F_n \to A$ của các $G$-môđun được cho bởi các giá trị của nó trên cơ sở. Vậy $\operatorname{Hom}_G(F_n, A)$ là nhóm $C^n(G, A)$ của mọi hàm $f\colon G^n \to A$, gọi là các *đối xích*, và $H^n(G, A)$ là đối đồng điều của phức với
@@ -110,6 +119,9 @@ $$ H_1(G, \mathbb{Z}[G]) \to H_1(G, \mathbb{Z}) \to (I_G)_G \to \mathbb{Z}[G]_G 
 Nhóm đầu bằng $0$, vì $\mathbb{Z}[G]$ là xạ ảnh. Môđun $\mathbb{Z}[G]_G = \mathbb{Z}[G]/I_G$ là $\mathbb{Z}$, nên ánh xạ cuối là một đẳng cấu. Vậy $H_1(G, \mathbb{Z}) \cong (I_G)_G = I_G/I_G^2$.
 
 Trong $I_G/I_G^2$ ta có $gh - 1 = (g-1)(h-1) + (g-1) + (h-1) \equiv (g - 1) + (h - 1)$. Vậy $g \mapsto g - 1$ là một đồng cấu từ $G$ đến một nhóm abel, và nó phân tích qua $G^{\mathrm{ab}}$. Ngược lại, cho $\psi\colon I_G \to G^{\mathrm{ab}}$ là ánh xạ cộng tính gửi $g - 1$ đến lớp của $g$. Nhóm $I_G^2$ được sinh bởi các tích $(g-1)(h-1) = (gh - 1) - (g-1) - (h-1)$, và $\psi$ gửi chúng đến $0$. Hai ánh xạ là nghịch đảo của nhau.
+:::
+
+::: lean prop:grco-h1-homology
 :::
 
 ::: check chk:grco-definition

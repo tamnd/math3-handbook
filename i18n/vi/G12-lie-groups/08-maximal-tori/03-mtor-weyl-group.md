@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Weyl"
 source: content/G12-lie-groups/08-maximal-tori/03-mtor-weyl-group.md
-source_hash: "a21a76e0"
+source_hash: "0ece155e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Phép liên hợp bởi một phần tử $g$ của $G$ đưa một xuyến $T$ 
 
 ::: definition def:mtor-weyl-group (Nhóm Weyl)
 Cho $T$ là một xuyến tối đại của một nhóm Lie compact $G$. **Nhóm Weyl của xuyến tối đại** $T$ là nhóm thương $W = N(T)/T$.
+:::
+
+::: lean def:mtor-weyl-group
 :::
 
 Cho $w = nT \in W$. Vì $T$ là abel, $ntn^{-1}$ chỉ phụ thuộc vào $w$ và không phụ thuộc vào cách chọn $n$. Vậy $W$ tác động trên $T$ bởi $wt = ntn^{-1}$, trên $\mathfrak{t}$ và $i\mathfrak{t}$ bởi $wH = \operatorname{Ad}(n)H$, và trên các trọng bởi $(w\lambda)(H) = \lambda(w^{-1}H)$. Các tác động này khớp với nhau:

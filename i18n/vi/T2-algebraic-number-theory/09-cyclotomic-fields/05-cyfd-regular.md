@@ -1,7 +1,7 @@
 ---
 title: "Số nguyên tố chính quy"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/05-cyfd-regular.md
-source_hash: "55815636"
+source_hash: "ceabe2ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Phần lớn các sách định nghĩa một số nguyên tố chính quy bằng
 
 Cách dễ nhất để chứng minh $p$ chính quy là chứng minh rằng mọi iđêan của $\mathbb{Z}[\zeta]$ là iđêan chính. Với $p$ nhỏ, điều này làm được bằng một phép chia.
 
-::: proposition prop:cyfd-euclidean (Hai vành Euclid)
+::: proposition prop:cyfd-euclidean (Hai vành Euclid) {lean="none: thư viện này chưa phát biểu bất đẳng thức chuẩn và tính chất Euclid"}
 Cho $p$ là $3$ hoặc $5$. Với mọi $\alpha, \beta \in \mathbb{Z}[\zeta_p]$ có $\beta \neq 0$, có $\kappa \in \mathbb{Z}[\zeta_p]$ với
 $$ \lvert \operatorname{N}(\alpha - \kappa\beta) \rvert < \lvert \operatorname{N}(\beta) \rvert . $$
 Vậy $\mathbb{Z}[\zeta_p]$ là một miền Euclid, mọi iđêan của nó là iđêan chính, và $3$ và $5$ là các số nguyên tố chính quy.
@@ -44,9 +44,6 @@ Vậy $\mathbb{Z}[\zeta_p]$ là một miền Euclid, mọi iđêan của nó là
 
 ::: proof
 Chuẩn có tính nhân. Vậy chỉ cần tìm cho mỗi $x \in \mathbb{Q}(\zeta_p)$ một phần tử $\kappa$ của $\mathbb{Z}[\zeta_p]$ với $\lvert\operatorname{N}(x - \kappa)\rvert < 1$, rồi dùng nó cho $x = \alpha/\beta$. Với $p = 3$, chuẩn của $x$ là $\lvert x \rvert^2$. Các số của $\mathbb{Z}[\zeta_3]$ là các đỉnh của những tam giác đều cạnh $1$ phủ mặt phẳng (@fig:cyfd-hexagonal). Điểm của một tam giác xa các đỉnh nhất là tâm, ở khoảng cách $\frac{1}{\sqrt3}$. Vậy có $\kappa$ với $\operatorname{N}(x - \kappa) \leq \frac13$. Với $p = 5$, vành này không phải một dàn trong mặt phẳng, và ta làm việc với tổng các bình phương $\lvert\sigma(x)\rvert^2$ trên mọi liên hợp. @exr:cyfd-euclidean-five yêu cầu chứng minh này. Một miền Euclid là một miền iđêan chính (A4, @thm:ufd-euclidean-pid), nên chỉ có một lớp iđêan.
-:::
-
-::: lean prop:cyfd-euclidean
 :::
 
 ::: figure fig:cyfd-hexagonal {fig=t2-cyfd-hexagonal width=0.8}

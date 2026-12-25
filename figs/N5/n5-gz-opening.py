@@ -72,9 +72,9 @@ CURVE = [(k * 0.05, abs(zeta(complex(0.5, k * 0.05)))) for k in range(801)]
 TOP = max(CURVE, key=lambda p: p[1])
 assert abs(TOP[0] - 35.4) < 0.1 and abs(TOP[1] - 2.94) < 0.01
 
-ALT = ("A graph over the interval from 0 to 40 of a positive curve that starts at about 1.46, oscillates with growing "
-       "peaks up to about 2.9, and touches the horizontal axis at six marked points; the first three are labelled "
-       "14.13, 21.02 and 25.01.")
+ALT = ("A graph over the interval from 0 to 40 of a positive curve that starts at about 1.46, oscillates with peaks "
+       "of different heights up to about 2.9, and touches the horizontal axis at six marked points; the first three "
+       "are labelled 14.13, 21.02 and 25.01.")
 
 
 @figure("n5-gz-opening", size=(FULL, 1.45), aspect="auto", alt=ALT)

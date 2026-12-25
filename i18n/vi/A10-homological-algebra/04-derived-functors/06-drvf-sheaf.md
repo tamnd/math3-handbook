@@ -1,7 +1,7 @@
 ---
 title: "Đối đồng điều của một bó"
 source: content/A10-homological-algebra/04-derived-functors/06-drvf-sheaf.md
-source_hash: "3a6d8daf"
+source_hash: "2fcd8088"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ vì hạt nhân của một cấu xạ của các bó được lấy trên các 
 **Đối đồng điều của bó** của một không gian $X$ với giá trị trong một bó $\mathcal{F}$ các nhóm abel là
 $$ H^i(X, \mathcal{F}) = R^i\Gamma(X, -)(\mathcal{F}) . $$
 Với một nhóm abel $A$, ta viết $H^i(X, A)$ cho $H^i(X, \underline{A})$, trong đó $\underline{A}$ là [[constant-sheaf|bó hằng]].
+:::
+
+::: lean def:drvf-sheaf-cohomology
 :::
 
 Vậy $H^0(X, \mathcal{F}) = \mathcal{F}(X)$, và theo @thm:drvf-long-exact, một dãy khớp ngắn các bó cho dãy khớp dài

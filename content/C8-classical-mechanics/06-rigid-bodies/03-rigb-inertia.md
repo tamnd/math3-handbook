@@ -13,6 +13,9 @@ The **inertia tensor** of the body about $\mathbf{0}$ is the symmetric matrix
 $$ \mathbb{I} = \sum_i m_i\bigl(\lvert\mathbf{b}_i\rvert^2\,I - \mathbf{b}_i\mathbf{b}_i^{\mathsf T}\bigr) . $$ {#eq:rigb-inertia}
 :::
 
+::: lean def:rigb-inertia-tensor
+:::
+
 So the kinetic energy is
 $$ T = \tfrac12\sum_i m_i\lvert\boldsymbol{\Omega} \times \mathbf{b}_i\rvert^2 = \tfrac12\,\mathbb{I}\boldsymbol{\Omega} \cdot \boldsymbol{\Omega} . $$ {#eq:rigb-kinetic}
 For a unit vector $\mathbf{n}$ the number $\mathbb{I}\mathbf{n} \cdot \mathbf{n} = \sum_i m_i\lvert\mathbf{n} \times \mathbf{b}_i\rvert^2$ is the sum of the masses times the squares of their distances from the line of $\mathbf{n}$. This is the moment of inertia about this axis (@def:moment-of-inertia). The matrix $\mathbb{I}$ is constant, since the $\mathbf{b}_i$ are. In the space frame the matrix would be $R\,\mathbb{I}R^{\mathsf T}$, which changes with the body.
@@ -23,6 +26,9 @@ The vector $\mathbf{M}$ is the angular momentum in the body frame. In general it
 
 ::: definition def:rigb-principal-moments (Principal moments of inertia)
 The eigenvalues $I_1, I_2, I_3$ of $\mathbb{I}$ are the **principal moments of inertia** of the body about $\mathbf{0}$. The lines of an orthonormal basis of eigenvectors are its principal axes.
+:::
+
+::: lean def:rigb-principal-moments
 :::
 
 By @cor:principal-axes such a basis exists. We turn the body coordinates so that the axes are the coordinate axes. Then $\mathbb{I} = \operatorname{diag}(I_1, I_2, I_3)$ and $2T = I_1\Omega_1^2 + I_2\Omega_2^2 + I_3\Omega_3^2$.
@@ -53,10 +59,16 @@ $$ \mathbb{I}_P\mathbf{w} \cdot \mathbf{w} = \sum_i m_i\lvert\mathbf{w} \times \
 The mixed term is $2(\mathbf{w} \times \mathbf{a}) \cdot (\mathbf{w} \times \sum_i m_i\mathbf{b}_i) = 0$. Two symmetric matrices with the same quadratic form are equal.
 :::
 
+::: lean prop:rigb-parallel-axis
+:::
+
 So for each direction the moment about the axis through the center of mass is the smallest, and an axis at the distance $d$ adds $md^2$.
 
 ::: proposition prop:rigb-triangle (Which moments are possible)
 The principal moments satisfy $I_1 + I_2 \ge I_3$, $I_2 + I_3 \ge I_1$ and $I_3 + I_1 \ge I_2$. The equality $I_1 + I_2 = I_3$ holds exactly when all the mass lies in the plane $b_3 = 0$.
+:::
+
+::: lean prop:rigb-triangle
 :::
 
 The proof is @exr:rigb-triangle. So no body has the moments $1, 1, 3$. The moments $1, 2, 3$ are the extreme case of a flat body.

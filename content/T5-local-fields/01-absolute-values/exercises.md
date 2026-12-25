@@ -98,6 +98,9 @@ example {X : Type*} [PseudoMetricSpace X] [IsUltrametricDist X] (x y z : X)
 ```
 :::
 
+::: lean exr:labs-lean
+:::
+
 ## Talk about it
 
 - The tree of @fig:labs-tree is the same for $\mathbb{Q}_3$ and $\mathbb{F}_3((t))$. Which questions about the two fields can the tree answer, and which not?

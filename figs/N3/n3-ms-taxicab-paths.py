@@ -28,7 +28,7 @@ PATHS = [walk(m) for m in MOVES]
 assert all(p[-1] == Q and len(p) - 1 == abs(Q[0] - P[0]) + abs(Q[1] - P[1]) == 7 for p in PATHS)
 assert len(set(MOVES)) == len(MOVES) and math.comb(7, 3) == 35
 assert math.hypot(*Q) == 5
-ALT = ("A grid of streets five blocks wide and four blocks high. The points p at (0, 0) and q at (4, 3) are marked. "
+ALT = ("A grid of streets four blocks wide and three blocks high. The points p at (0, 0) and q at (4, 3) are marked. "
        "Four staircase paths from p to q are drawn in four colours, each going only right and up along the streets, "
        "each of length 7. A dashed straight segment from p to q, of length 5, crosses the blocks.")
 COLORS = ["series1", "series2", "series3", "series4"]

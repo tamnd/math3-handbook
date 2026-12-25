@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dgsc-siegel.py in Vietnamese.
+alt:
+  t8-dgsc-siegel: "Bên trái: một lưới vuông gồm 49 điểm, với (0, 0) và (2, 3) được tô màu và một đoạn thẳng nối chúng. Bên phải: các số nguyên từ -12 đến 18 là các điểm trong bốn hàng, với 0 được tô màu. Các điểm -11 và 17 là điểm rỗng, vì không có cặp nào cho các giá trị này."

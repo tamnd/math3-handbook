@@ -1,7 +1,7 @@
 ---
 title: "Cấu xạ riêng"
 source: content/G13-schemes/06-separated-and-proper/06-vlc-proper.md
-source_hash: "bdb2d8df"
+source_hash: "7f2f5245"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Cho $f : X \to S$ là một cấu xạ giữa các lược đồ.
 2. Ta gọi $f$ là một **cấu xạ riêng** nếu nó là tách, có kiểu hữu hạn và đóng phổ dụng. Khi đó ta nói $X$ là *riêng trên* $S$.
 :::
 
+::: lean def:vlc-proper
+:::
+
 Trong tôpô, một ánh xạ liên tục là [[proper-map|riêng]] nếu nghịch ảnh của các tập compact là compact (@def:tcpt-proper). Một ánh xạ riêng đến một không gian Hausdorff compact địa phương là đóng (@prop:tcpt-proper-closed), và điều này vẫn đúng sau một phép đổi cơ sở. Định nghĩa cho các lược đồ giữ lại hệ quả này và lấy nó làm điều kiện. Định nghĩa của một [[complete-variety|đa tạp đầy đủ]] trong G7 đòi hỏi các phép chiếu $X \times Y \to Y$ là đóng. Ở đó @def:mrat-complete xét các đa tạp tựa xạ ảnh, và @sec:vspc-complete xét mọi đa tạp. Đây là trường hợp $S = \operatorname{Spec} k$, với các đa tạp đóng vai các phép đổi cơ sở. Trong @exr:vlc-g7, bạn chứng tỏ rằng một đa tạp là đầy đủ nếu lược đồ của nó là riêng trên $k$.
 
 ::: proposition prop:vlc-finite-proper (Cấu xạ hữu hạn và đường thẳng afin)
@@ -35,6 +38,9 @@ Trong tôpô, một ánh xạ liên tục là [[proper-map|riêng]] nếu nghị
 2. Cho $s \in S$ và $k = \kappa(s)$. Nếu $\mathbb{A}^n_S \to S$ là riêng thì phép đổi cơ sở của nó dọc theo $\operatorname{Spec} k[y] \to \operatorname{Spec} k \to S$ là đóng. Đó là phép chiếu $\operatorname{Spec} k[x_1, \dots, x_n, y] \to \operatorname{Spec} k[y]$. Ảnh của $V(x_1y - 1)$ là $D(y)$, và ảnh này không đóng.
 :::
 
+::: lean prop:vlc-finite-proper
+:::
+
 Một cấu xạ hữu hạn có các thớ hữu hạn, còn $\mathbb{P}^1_k \to \operatorname{Spec} k$ có một thớ vô hạn. Ta sẽ thấy trong @sec:vlc-valuative-proper rằng nó là riêng. Mặt khác, một cấu xạ riêng với nguồn và đích afin là hữu hạn [@stacksproject2026, Tag 01WN]. Trong @exr:vlc-proper-affine, bạn chứng minh điều này trên một trường. Vậy trên một trường, một lược đồ afin kiểu hữu hạn có số chiều dương luôn thiếu các điểm ở vô cực.
 
 ::: proposition prop:vlc-proper-rules (Các quy tắc cho cấu xạ riêng)
@@ -45,6 +51,9 @@ Một cấu xạ hữu hạn có các thớ hữu hạn, còn $\mathbb{P}^1_k \t
 ::: proof
 1. Phần 1 đúng cho các cấu xạ tách và cho các cấu xạ kiểu hữu hạn (@prop:vlc-separated-rules, @prop:mph-finite-type-permanence). Với một phủ mở của $S$, một tập con của $S$ là đóng nếu phần của nó trong mỗi tập của phủ là đóng trong tập ấy. Vậy tính chất “đóng phổ dụng” mang tính địa phương trên đích. Một phép đổi cơ sở của một phép đổi cơ sở là một phép đổi cơ sở của cấu xạ đầu tiên. Một hợp thành của các cấu xạ đóng là đóng. Phép đổi cơ sở của $g \circ f$ là hợp thành của các phép đổi cơ sở của $f$ và của $g$.
 2. Theo @prop:vlc-graph, cấu xạ $u$ là một phép nhúng đóng rồi đến một phép đổi cơ sở của $X \to S$. Cả hai đều là riêng.
+:::
+
+::: lean prop:vlc-proper-rules
 :::
 
 ::: proposition prop:vlc-image (Ảnh của các lược đồ riêng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}

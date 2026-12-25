@@ -1,7 +1,7 @@
 ---
 title: "Thời gian và năng lượng"
 source: content/C8-classical-mechanics/05-symmetry-noether/05-symn-time.md
-source_hash: "f8160fa0"
+source_hash: "a5417ad8"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Vế trái của @eq:symn-quasi là độ thay đổi bậc nhất của $L$ d�
 Cho $L = \frac12\sum_i m_i\lvert\mathbf{v}_i\rvert^2 - U(\mathbf{x})$, trong đó $U$ không thay đổi khi mọi điểm dời theo cùng một vectơ. Đặt $m = \sum_i m_i$. Với $\mathbf{u} \in \mathbb{R}^3$, đặt $h_s(\mathbf{x}_i) = \mathbf{x}_i + st\mathbf{u}$. Dọc theo mỗi đường cong, $h_s$ làm $L$ thay đổi một lượng
 $$ \frac{d}{dt}\Bigl( s\,m\mathbf{X} \cdot \mathbf{u} + \tfrac12s^2m\lvert\mathbf{u}\rvert^2t \Bigr) , $$ {#eq:symn-boost}
 và dọc theo mỗi chuyển động $\mathbf{K} \cdot \mathbf{u}$ không đổi, trong đó $\mathbf{K} = m\mathbf{X} - t\mathbf{P}$.
+:::
+
+::: lean prop:symn-boost
 :::
 
 Chứng minh là @exr:symn-boost. Công thức của $\mathbf{K}$ chứa $t$. Vậy $\mathbf{K}$ là một hàm trên $TQ \times \mathbb{R}$, và không là một tích phân đầu của trường $Z$ trên $TQ$.

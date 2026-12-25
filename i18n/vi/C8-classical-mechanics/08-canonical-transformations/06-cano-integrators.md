@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp tích phân symplectic"
 source: content/C8-classical-mechanics/08-canonical-transformations/06-cano-integrators.md
-source_hash: "a3d80291"
+source_hash: "11c5f4c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,11 +17,17 @@ Một bước của **phương pháp Euler symplectic** với $h > 0$ là $(q, p
 $$ p_+ = p - h\nabla U(q) , \qquad q_+ = q + h\nabla T(p_+) . $$ {#eq:cano-symplectic-euler}
 :::
 
+::: lean def:cano-symplectic-euler
+:::
+
 Khác biệt duy nhất so với phương pháp Euler (@alg:euler-method) là công thức thứ hai dùng động lượng mới. Có một phiên bản thứ hai, trước hết thay đổi $q$ rồi dùng vị trí mới trong cú đẩy. Trong chương này các con số thuộc về @eq:cano-symplectic-euler.
 
 ::: definition def:cano-stormer-verlet (Phương pháp Störmer-Verlet)
 Một bước của **phương pháp Störmer-Verlet** với $h > 0$ là
 $$ p_{1/2} = p - \frac{h}{2}\nabla U(q) , \qquad q_+ = q + h\nabla T(p_{1/2}) , \qquad p_+ = p_{1/2} - \frac{h}{2}\nabla U(q_+) . $$ {#eq:cano-verlet}
+:::
+
+::: lean def:cano-stormer-verlet
 :::
 
 Phương pháp này còn được gọi là phương pháp nhảy cóc (leapfrog). Một phương pháp một bước là một **phương pháp tích phân symplectic** nếu mỗi bước của nó cho một hệ Hamilton là một ánh xạ chính tắc, trên tập mở mà ở đó bước này xác định.
@@ -76,10 +82,16 @@ Trong thuật toán cuối có hai gradient của $U$, nhưng gradient thứ hai
 Cho $U$ trơn trên một tập mở $W \subseteq \mathbb{R}^n$ và $T$ trơn trên $\mathbb{R}^n$. Với mỗi $h$, ánh xạ @eq:cano-symplectic-euler là một vi phôi chính tắc từ $W \times \mathbb{R}^n$ lên một tập con mở của $\mathbb{R}^{2n}$.
 :::
 
+::: lean prop:cano-euler-canonical
+:::
+
 Bạn chứng minh điều này trong @exr:cano-euler-canonical.
 
 ::: proposition prop:cano-verlet-canonical (Störmer-Verlet là chính tắc)
 Với $U$ và $T$ như trên, cho $S_h$ là bước @eq:cano-verlet trên tập mở gồm mọi $(q, p) \in W \times \mathbb{R}^n$ với $q_+ \in W$. Khi đó $S_h$ là một vi phôi chính tắc lên ảnh của nó, và nghịch đảo của nó là $S_{-h}$, tức là cùng công thức đó với $-h$ thay cho $h$.
+:::
+
+::: lean prop:cano-verlet-canonical
 :::
 
 Bạn chứng minh điều này trong @exr:cano-verlet-composition. Hãy so sánh với bước Euler hiện khi $n = 1$, $(q + hT'(p), p - hU'(q))$. Đạo hàm của nó có định thức $1 + h^2T''(p)U''(q)$. Với con lắc, đây là $1 + h^2\cos q$, không bằng $1$. Gần trạng thái nghỉ ổn định, mỗi bước làm các diện tích lớn lên.

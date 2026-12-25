@@ -1,7 +1,7 @@
 ---
 title: Đảo thời gian và các mạng
 source: content/P4-stochastic-processes/06-chains-queues/08-ctq-networks.md
-source_hash: "eaffc4d0"
+source_hash: "7cf5f9a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Cho $X_0 \sim \pi$ và $T > 0$. **Đảo thời gian của xích** trên $[0, T]
 
 Các giới hạn trái làm cho quỹ đạo của $\hat X$ liên tục phải. Tại một thời điểm cố định $t$, chúng không thay đổi gì, vì xác suất có một bước nhảy tại một thời điểm cố định bằng $0$.
 
-::: proposition prop:ctq-reversal (Xích đảo thời gian)
+::: proposition prop:ctq-reversal (Xích đảo thời gian) {lean="none: thư viện này chỉ có các tốc độ, chưa có phân phối của quá trình đảo ngược"}
 Ma trận $\hat Q$ là một ma trận Q tối giản với $\hat q(x) = q(x)$ và $\pi \hat Q = 0$, và nó không bùng nổ. Quá trình $\hat X$ là xích tối tiểu với ma trận Q là $\hat Q$ và phân phối ban đầu $\pi$ trên $[0, T]$. Nói riêng, nếu [[detailed-balance|cân bằng chi tiết]] $\pi(x) q(x, y) = \pi(y) q(y, x)$ đúng với mọi $x \ne y$, thì $\hat X$ có cùng phân phối với $X$ trên $[0, T]$.
 :::
 
@@ -31,9 +31,6 @@ Phương trình cân bằng @eq:ctq-balance cho $\sum_{y \ne x} \hat q(x, y) = \
 Lấy các trạng thái $y_0, \ldots, y_n$ và các thời điểm $0 = t_0 < t_1 < \cdots < t_n < t_{n+1} = T$. Như trong @eq:ctq-path-weight, quỹ đạo của $X$ thăm các trạng thái này và nhảy tại $t_1, \ldots, t_n$ có mật độ
 $$ \pi(y_0) \prod_{k=1}^{n} q(y_{k-1}, y_k) \, \exp\Big( -\sum_{k=0}^{n} q(y_k) (t_{k+1} - t_k) \Big) . $$
 Khi đó quỹ đạo của $\hat X$ thăm $y_n, \ldots, y_0$ với các bước nhảy tại $T - t_n < \cdots < T - t_1$. Xích với ma trận $\hat Q$ xuất phát từ phân phối $\pi$ gán cho quỹ đạo đảo ngược này mật độ có $\pi(y_n) \prod_k \hat q(y_k, y_{k-1})$ thay cho $\pi(y_0) \prod_k q(y_{k-1}, y_k)$ và cùng thừa số mũ, vì $\hat q(x) = q(x)$. Theo định nghĩa, $\pi(y_k) \hat q(y_k, y_{k-1}) = \pi(y_{k-1}) q(y_{k-1}, y_k)$. Ta dùng đẳng thức này với $k = n, n - 1, \ldots, 1$, và hai mật độ bằng nhau. Vậy $\hat X$ và xích với ma trận $\hat Q$ gán cùng một xác suất cho mỗi biến cố có hữu hạn bước nhảy cho đến $T$. Với $\hat X$, các xác suất này có tổng bằng $1$, vì $X$ không bùng nổ. Vậy chúng có tổng bằng $1$ đối với xích kia, và xích này không bùng nổ trước $T$ khi xuất phát từ phân phối $\pi$. Ở đây $\pi > 0$ và $T$ tùy ý, nên $\hat Q$ không bùng nổ.
-:::
-
-::: lean prop:ctq-reversal
 :::
 
 Một xích sinh tử có phân phối dừng thì thỏa mãn cân bằng chi tiết (@eq:mkv-detailed-balance). Vậy một hàng đợi M/M/c dừng trông giống nhau theo cả hai chiều thời gian. @fig:ctq-reversal cho thấy điều này với một người phục vụ.

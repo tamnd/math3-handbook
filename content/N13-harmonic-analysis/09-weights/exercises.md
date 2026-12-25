@@ -81,6 +81,9 @@ The discrete Hilbert transform of a sequence $x$ is $\frac1\pi \sum_{j \ne i} \f
 Let $w_1, \dots, w_n > 0$ with $n \ge 1$. Prove in Lean that the product of the means of $w_i$ and of $\frac{1}{w_i}$ is at least $1$, and that it is $1$ if and only if all $w_i$ are equal.
 :::
 
+::: lean exr:hwt-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why the condition $A_2$ compares the mean of $w$ with the mean of $\frac1w$.

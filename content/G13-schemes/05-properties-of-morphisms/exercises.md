@@ -71,6 +71,9 @@ Let $h : \mathbb{A}^2 \to \mathbb{A}^2$ be $(x, y) \mapsto (xy, x^2y + x)$ with 
 State and prove part 3 of @prop:mph-finite-local in Lean: a morphism of schemes is finite exactly when it is integral and locally of finite type. The word locally makes no difference, because an integral morphism is affine and so quasi-compact.
 :::
 
+::: lean exr:mph-lean
+:::
+
 ::: exercise exr:mph-normal-not-geometric {level=3}
 Let $k$ be a field of characteristic $p$ and $a \in k$ an element that is not a $p$-th power. Let $K = k(\alpha)$ with $\alpha^p = a$.
 

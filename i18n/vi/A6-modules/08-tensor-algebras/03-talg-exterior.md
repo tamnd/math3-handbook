@@ -1,7 +1,7 @@
 ---
 title: Đại số ngoài trên một vành
 source: content/A6-modules/08-tensor-algebras/03-talg-exterior.md
-source_hash: "bd24e7b2"
+source_hash: "78371e9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cách dựng của @prop:wedge-construction áp dụng được trên mọi vàn
 
 ::: definition def:talg-exterior-algebra (Đại số ngoài trên một vành)
 [[exterior-algebra|Đại số ngoài]] của một môđun $M$ là $\Lambda(M) = T(M)/J$. Ta viết $x_1 \wedge \dots \wedge x_k$ cho lớp của $x_1 \otimes \dots \otimes x_k$. Phần bậc $k$ là [[exterior-power|lũy thừa ngoài]] $\Lambda^k(M) = T^k(M)/J_k$.
+:::
+
+::: lean def:talg-exterior-algebra
 :::
 
 Trong $\Lambda(M)$ ta có $x \wedge x = 0$. Khai triển $(x + y) \wedge (x + y) = 0$, ta được
@@ -34,6 +37,9 @@ Cho $M$ tự do với cơ sở $e_1, \dots, e_n$. Với một tập con $S = \{s
 
 ::: proof
 Theo @lem:talg-words, các tích $e_{i_1} \wedge \dots \wedge e_{i_k}$ sinh ra môđun. Các tích có chỉ số lặp lại bằng $0$, và các tích còn lại bằng $\pm e_S$ theo @eq:talg-anticommute. Để chứng minh tính độc lập, cho $L_S(x_1, \dots, x_k)$ là định thức của các hàng $s_1, \dots, s_k$ của ma trận có các cột $x_1, \dots, x_k$. Nó thay phiên, nên nó là một dạng tuyến tính trên $\Lambda^k(M)$, với $L_S(e_T) = 1$ nếu $T = S$ và bằng $0$ nếu $T \neq S$. Áp dụng $L_S$ cho một quan hệ $\sum_T c_T e_T = 0$, ta được $c_S = 0$.
+:::
+
+::: lean thm:talg-exterior-basis
 :::
 
 Cùng lập luận về hệ sinh đó cho thấy: nếu $M$ có $n$ phần tử sinh, thì $\Lambda^k(M) = 0$ khi $k > n$.

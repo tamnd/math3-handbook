@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.55pt" height="99.14pt" viewBox="0 0 364.55 99.14">
 <!-- figure n5-gz-opening from figs/N5/n5-gz-opening.py, function opening; fig:gz-opening -->
-<metadata id="m3-figure">{"name": "n5-gz-opening", "source": "figs/N5/n5-gz-opening.py", "function": "opening", "labels": ["fig:gz-opening"], "sha256": "249970867773184dea3285bec09cc74bd0c66d5bf975637f9461148cf708d065", "alt": "A graph over the interval from 0 to 40 of a positive curve that starts at about 1.46, oscillates with growing peaks up to about 2.9, and touches the horizontal axis at six marked points; the first three are labelled 14.13, 21.02 and 25.01."}</metadata>
+<metadata id="m3-figure">{"name": "n5-gz-opening", "source": "figs/N5/n5-gz-opening.py", "function": "opening", "labels": ["fig:gz-opening"], "sha256": "f2f8a1ff3d3b041c021fbe6666cbc3b0acbd841e396aa91d87071f406f6d51a2", "alt": "A graph over the interval from 0 to 40 of a positive curve that starts at about 1.46, oscillates with peaks of different heights up to about 2.9, and touches the horizontal axis at six marked points; the first three are labelled 14.13, 21.02 and 25.01."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

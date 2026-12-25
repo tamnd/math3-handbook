@@ -1,7 +1,7 @@
 ---
 title: Bậc của một ánh xạ
 source: content/G4-manifolds/10-de-rham/06-drc-degree.md
-source_hash: "a0d29102"
+source_hash: "d79c89ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -114,6 +114,9 @@ Mỗi đa thức phức $p(z) = z^n + c_{n-1} z^{n-1} + \dots + c_0$ với $n \g
 
 ::: proof
 Với $t \in \mathbb{R}$, đặt $p_t(z) = z^n + t(c_{n-1} z^{n-1} + \dots + c_0)$, với $p_t(\infty) = \infty$. Trong bản đồ $u = 1/z$ gần $\infty$ ở cả hai phía, $p_t$ là $u \mapsto u^n / (1 + t c_{n-1} u + \dots + t c_0 u^n)$, trơn theo $(u, t)$ gần $u = 0$. Vậy $(z, t) \mapsto p_t(z)$ là một đồng luân trơn giữa các ánh xạ của $S^2$ từ $z^n$ đến $p$, và $\deg p = n \ge 1$. Nếu $p$ không có nghiệm thì nó bỏ qua giá trị $0$, và bậc của nó sẽ bằng $0$ theo @prop:drc-degree-count.
+:::
+
+::: lean prop:drc-fundamental-algebra
 :::
 
 Ứng dụng thứ hai là ánh xạ Gauss. Cho $M \subset \mathbb{R}^{n+1}$ là một siêu mặt compact liên thông với vectơ pháp tuyến hướng ra ngoài $N \colon M \to S^n$ (@thm:stk-jordan-brouwer). Kéo lùi của dạng thể tích của $S^n$ qua $N$ bằng độ cong Gauss-Kronecker $K$ nhân với dạng thể tích của $M$. Vậy @eq:drc-degree cho

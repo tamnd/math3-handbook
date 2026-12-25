@@ -1,0 +1,9 @@
+title: "Điều kiện xích và sự bảo toàn các bản số"
+budget: 38
+concepts: [chain-condition, closed-poset, distributive-poset, product-forcing, knaster-property, collapsing-poset, levy-collapse, kurepa-tree, proper-forcing]
+figures: [f9-pcar-opening, f9-pcar-spectrum, f9-pcar-delta-system, f9-pcar-closed, f9-pcar-product, f9-pcar-suslin-square, f9-pcar-levy-collapse, f9-pcar-master, f9-pcar-club]
+sources: [kunen2011, jech2003, cohen1963, easton1970, solovay1970, marczewski1947, erdostarski1943, silver1971a, baumgartnerharringtonkleinberg1976, shelah1998, foremanmagidorshelah1988, fengjech1998, mathlib2026]
+source: content/F9-forcing/07-chain-conditions/chapter.yaml
+source_hash: "d26d54ff"
+translator: agent
+reviewed_by: ""

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.27pt" height="137.15pt" viewBox="0 0 357.27 137.15">
-<!-- figure g5-cup-genus-two from figs/G5/g5-cup-genus-two.py, function plot; fig:cup-genus-two -->
-<metadata id="m3-figure">{"name": "g5-cup-genus-two", "source": "figs/G5/g5-cup-genus-two.py", "function": "plot", "labels": ["fig:cup-genus-two"], "sha256": "61943de7b8b50bd7a493e6e8cbd923376bf02856cec1869bf817e0bfec970fb8", "alt": "Two pictures. Left: an octagon whose sides carry the word a one b one a one inverse b one inverse a two b two a two inverse b two inverse, cut by one diagonal into the parts P one and P two. Right: a surface with two holes, like a double ring. Round each hole runs a curve beta i, and below each hole a small curve alpha i goes round the tube; alpha one meets beta one once, alpha two meets beta two once, and the curves of different holes do not meet."}</metadata>
+<!-- figure g5-cup-genus-two from figs/G5/g5-cup-genus-two.py, function plot; no label -->
+<metadata id="m3-figure">{"name": "g5-cup-genus-two", "source": "figs/G5/g5-cup-genus-two.py", "function": "plot", "labels": ["fig:cup-genus-two"], "sha256": "ca3f074fd3d9846cde5a0494979f68cbc516417fe3f056621082fad2f8af5056", "alt": "Two pictures. Left: an octagon whose sides carry the word a one b one a one inverse b one inverse a two b two a two inverse b two inverse, cut by one diagonal into the parts P one and P two. Right: a surface with two holes, like a double ring. Round each hole runs a curve beta i, and below each hole a small curve alpha i goes round the tube; alpha one meets beta one once, alpha two meets beta two once, and the curves of different holes do not meet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -143,13 +143,13 @@
 <use xlink:href="#glyph-0-2" x="37.58" y="59.094"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="41.564" y="60.758"/>
+<use xlink:href="#glyph-1-1" x="41.564" y="60.758"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="75.5" y="63.291"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="79.484" y="64.955"/>
+<use xlink:href="#glyph-1-0" x="79.484" y="64.955"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="55.523" y="129.209"/>

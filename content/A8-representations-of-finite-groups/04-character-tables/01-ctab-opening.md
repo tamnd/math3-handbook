@@ -10,6 +10,9 @@ Let $G$ be a finite group with the conjugacy classes $C_1, \dots, C_r$, and choo
 The **character table** of $G$ is the $r \times r$ matrix $X$ with the entries $X_{ij} = \chi_i(g_j)$. Its rows are the irreducible characters and its columns are the classes. We take $\chi_1 = 1$ and $C_1 = \{1\}$, so the first row is all $1$ and the first column holds the degrees. The class sizes are written above or under the columns.
 :::
 
+::: lean def:ctab-table
+:::
+
 The table depends on the order of the rows and of the columns, and on nothing else. Each row is a function on the classes, and the choice of $g_i$ in $C_i$ does not change it. Two tables are the same when a permutation of the rows and a permutation of the columns turn one into the other, and the column permutation keeps the class sizes.
 
 ## The classes of S4

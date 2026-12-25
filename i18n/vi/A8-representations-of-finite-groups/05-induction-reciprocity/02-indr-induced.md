@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn cảm sinh"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/02-indr-induced.md
-source_hash: "333267a2"
+source_hash: "772762ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Nếu ta thay $g_i$ bằng $g_ih$ với $h \in H$, thì số hạng không đổ
 Cho $\psi$ là một hàm lớp trên $H$, và cho $\psi^{\circ}$ là hàm trên $G$ bằng $\psi$ trên $H$ và bằng $0$ ngoài $H$. Hàm lớp cảm sinh là
 $$ \operatorname{Ind}_H^G \psi(g) = \frac{1}{|H|}\sum_{x \in G}\psi^{\circ}(x^{-1}gx). $$
 Nếu $\psi$ là một đặc trưng của $H$, thì $\operatorname{Ind}_H^G\psi$ được gọi là **đặc trưng cảm sinh**.
+:::
+
+::: lean def:indr-induced-character
 :::
 
 ::: theorem thm:indr-induced-character (Đặc trưng của một biểu diễn cảm sinh) {lean="none: Mathlib có biểu diễn cảm sinh nhưng chưa có công thức cho đặc trưng của chúng, và chứng minh được để lại cho một lượt sau"}

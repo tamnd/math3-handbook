@@ -4,7 +4,7 @@ title: The filtration of the units
 
 By @prop:lcmp-units we know $K^\times$ if we know $U_K$. Chapter 2 defined the subgroups $U_K^{(n)} = 1 + \pi^n\mathcal{O}_K$. For $n \geq 1$ we call $U_K^{(n)}$ the $n$-th **higher unit group** of $K$. The elements of $U_K^{(1)}$ are called *principal units*. The level of $u \in U_K$ with $u \neq 1$ is $v_K(u - 1)$, the largest $n$ with $u \in U_K^{(n)}$.
 
-::: proposition prop:lcdv-filtration (The quotients of the filtration)
+::: proposition prop:lcdv-filtration (The quotients of the filtration) {lean="none: this library has stated only part 1, on the first quotient"}
 1. The reduction gives an isomorphism $U_K/U_K^{(1)} \cong k^\times$.
 2. For $n \geq 1$ the map $1 + \pi^nx \mapsto \bar x$ gives an isomorphism of $U_K^{(n)}/U_K^{(n + 1)}$ with the additive group $k$.
 3. If $k$ has $q$ elements, then $U_K^{(n)}$ has the index $(q - 1)q^{n - 1}$ in $U_K$ for $n \geq 1$.

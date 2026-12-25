@@ -1,0 +1,12 @@
+key: green2004
+type: article
+authors: [Ben Green]
+title: "The Cameron-Erdős conjecture"
+journal: Bulletin of the London Mathematical Society
+volume: 36
+number: 6
+year: 2004
+pages: 769-778
+doi: 10.1112/S0024609304003650
+open: false
+note: The set of the first n positive integers has at most C 2^(n/2) sum-free subsets.

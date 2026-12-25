@@ -12,6 +12,9 @@ $$ f' = a_1 + 2a_2x + 3a_3x^2 + \dots + na_nx^{n-1} \in K[x] . $$
 Here $ia_i$ means $a_i + \dots + a_i$ with $i$ terms, the product of $a_i$ with the element $i \cdot 1$ of $K$.
 :::
 
+::: lean def:sepn-formal-derivative
+:::
+
 Over $\mathbb{R}$ this is the derivative of N1, by the power rule and linearity. A4, Chapter 6 used the same definition and wrote $Df$ (@lem:irrt-squarefree). The formal derivative needs no limits, so it works over $\mathbb{F}_p$, where limits mean nothing.
 
 ::: proposition prop:sepn-derivative-rules (Rules for the formal derivative)
@@ -25,6 +28,9 @@ Let $f, g \in K[x]$, $c \in K$ and $n \geq 1$. Then
 
 ::: proof
 Parts 1 and 4 come from the definition, coefficient by coefficient. Both sides of part 2 are linear in $f$ for fixed $g$, and linear in $g$ for fixed $f$. So it is enough to check part 2 for $f = x^i$ and $g = x^j$. The left side is $(i + j)x^{i+j-1}$. The right side is $ix^{i-1}x^j + x^ijx^{j-1}$, the same. Part 3 follows from part 2 by induction on $n$: $(f^{n+1})' = (f^n)'f + f^nf' = nf^{n-1}f'f + f^nf' = (n + 1)f^nf'$.
+:::
+
+::: lean prop:sepn-derivative-rules
 :::
 
 Some rules from calculus survive and some do not. The degree of $f'$ is $\deg f - 1$ in characteristic 0, since the leading coefficient $na_n$ is not 0. In characteristic $p$ the factor $n$ can vanish.
@@ -56,6 +62,9 @@ If $m = 1$ then $f'(\alpha) = g(\alpha) \neq 0$. If $m \geq 2$ the factor $(x - 
 3. By @thm:splf-existence there is an extension $L$ over which $f$ splits. If $\alpha$ is a multiple root in some extension, then $x - \alpha$ divides $f$ and $f'$ by part 1, so it divides $d$, and $d \neq 1$. If $d \neq 1$, then $d$ divides $f$, so $d$ splits over $L$ (@prop:splf-split-factors). Each root of $d$ is a root of $f$ and of $f'$, hence a multiple root by part 1. The same argument shows that the multiple roots are exactly the roots of $d$.
 
 4. In the formula for $f'$, the second factor has the value $m\,g(\alpha)$ at $\alpha$. In characteristic 0 this is not 0. So $(x - \alpha)^{m-1}$ divides $f'$ and $(x - \alpha)^m$ does not.
+:::
+
+::: lean thm:sepn-multiple-root
 :::
 
 Part 2 is what makes the theorem useful. To find out whether $f$ has multiple roots, we never leave $K[x]$: Euclid's algorithm on $f$ and $f'$ answers the question with no root in hand.

@@ -27,6 +27,9 @@ Let $R$ be a commutative ring and $M$ an $R$-module.
 2. Let $K = \ker f$. The sequence $0 \to K \to M \xrightarrow{f} N$ is exact, so by @prop:injf-localization-exact, $0 \to K_{\mathfrak{m}} \to M_{\mathfrak{m}} \to N_{\mathfrak{m}}$ is exact, and $\ker f_{\mathfrak{m}} \cong K_{\mathfrak{m}}$. If $f$ is injective, then $K = 0$ and each $K_{\mathfrak{m}} = 0$. If each $f_{\mathfrak{m}}$ is injective, then each $K_{\mathfrak{m}} = 0$, and $K = 0$ by part 1. For onto maps, let $C = N/f(M)$. The exact sequence $M \to N \to C \to 0$ gives the exact sequence $M_{\mathfrak{m}} \to N_{\mathfrak{m}} \to C_{\mathfrak{m}} \to 0$, so $f_{\mathfrak{m}}$ is onto exactly when $C_{\mathfrak{m}} = 0$. Part 1 ends the proof as before.
 :::
 
+::: lean thm:injf-local-global
+:::
+
 The maximal ideals of $\mathbb{Z}$ are the ideals $p\mathbb{Z}$. So an abelian group is $0$ when each $A_{(p)}$ is $0$, and a homomorphism of abelian groups is injective or onto when it is so at each prime. One prime is not enough: $\mathbb{Z}/3$ has $(\mathbb{Z}/3)_{(2)} = 0$.
 
 A property of modules or of maps is local when it holds exactly when it holds at each maximal ideal. The theorem says that being $0$, being injective and being onto are local. Flatness is local too, and @exr:injf-flat-local proves this for abelian groups. The ring $R_{\mathfrak{m}}$ has one maximal ideal, as $\mathbb{Z}_{(p)}$ does (@prop:idom-local). Its non-units are the fractions $a/s$ with $a \in \mathfrak{m}$, and they form an ideal. Chapter 9 names such rings local rings, and studies modules over them. A local property can be checked over local rings, where modules are easier to handle.

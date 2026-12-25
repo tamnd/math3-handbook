@@ -1,7 +1,7 @@
 ---
 title: "Tựa đẳng cấu"
 source: content/A10-homological-algebra/01-chain-complexes/05-chcx-quasi-isomorphisms.md
-source_hash: "904f67ae"
+source_hash: "d3da5d0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:chcx-quasi-isomorphism (Tựa đẳng cấu)
 Cho $\mathcal{A}$ là abel. Một cấu xạ phức $f\colon A \to B$ là một **tựa đẳng cấu** khi $H^i(f)$ là một đẳng cấu với mọi $i$.
+:::
+
+::: lean def:chcx-quasi-isomorphism
 :::
 
 Vậy $C$ là acyclic đúng khi $0 \to C$ là một tựa đẳng cấu. Hai cấu xạ hợp thành được và hợp thành của chúng có tính chất *hai trong ba*: nếu hai trong số đó là tựa đẳng cấu thì cấu xạ thứ ba cũng vậy. Một tương đương đồng luân là một tựa đẳng cấu, vì $H^i$ là một hàm tử trên $\mathsf{K}(\mathcal{A})$. Điều ngược lại không đúng.

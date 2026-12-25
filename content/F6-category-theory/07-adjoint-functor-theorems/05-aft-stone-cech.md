@@ -43,6 +43,9 @@ For $y \in Y$, let $\tau(y) = \{ U \cap D : U \text{ open}, \ y \in U \}$, a set
 Let $y \ne z$, and let $U \ni y$ and $V \ni z$ be disjoint open sets. Then $U \cap D \in \tau(y)$. Suppose that $U \cap D \in \tau(z)$, so $U \cap D = W \cap D$ for an open set $W \ni z$. The open set $W \cap V$ contains $z$, so it meets the dense set $D$ at some point $d$. Then $d \in W \cap D = U \cap D$, so $d \in U \cap V$, which is empty. So $U \cap D \notin \tau(z)$, and $\tau(y) \ne \tau(z)$.
 :::
 
+::: lean lem:aft-dense-bound
+:::
+
 The Hausdorff condition is needed. An indiscrete space $Y$ of any size has the dense subset $\{y\}$ for each $y \in Y$, and $\tau$ is constant. The program behind @fig:aft-stone-cech finds the smallest such failures: the indiscrete space with $2$ points, and the Sierpiński space $\{0, 1\}$ with the open sets $\varnothing$, $\{1\}$, $\{0, 1\}$ and $D = \{1\}$.
 
 ## The compactification

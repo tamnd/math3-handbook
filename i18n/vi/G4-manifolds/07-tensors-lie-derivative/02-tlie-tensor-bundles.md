@@ -1,7 +1,7 @@
 ---
 title: Các phân thớ tensor
 source: content/G4-manifolds/07-tensors-lie-derivative/02-tlie-tensor-bundles.md
-source_hash: "d8a968ae"
+source_hash: "ca7127b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Với $k = 1$, đây là quy tắc @eq:tgt-covector-change cho các đối vect�
 
 ::: definition def:tlie-tensor-field (Trường tensor)
 Một **trường tensor** hiệp biến cấp $k$ trên $M$ là một lát cắt $A$ của $T^kT^*M$: nó gán cho mỗi điểm $p$ một $k$-tensor $A_p$ trên $T_pM$. Nó trơn khi nó trơn như một ánh xạ $M \to T^kT^*M$, và đối xứng khi mỗi $A_p$ đối xứng.
+:::
+
+::: lean def:tlie-tensor-field
 :::
 
 Trong một bản đồ, một trường tensor có dạng

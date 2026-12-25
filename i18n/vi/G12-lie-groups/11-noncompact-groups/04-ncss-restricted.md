@@ -1,7 +1,7 @@
 ---
 title: "Các nghiệm hạn chế"
 source: content/G12-lie-groups/11-noncompact-groups/04-ncss-restricted.md
-source_hash: "31196d6c"
+source_hash: "6683d9a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Với $X \in \mathfrak{p}$, ánh xạ $\operatorname{ad} X$ đối xứng đối
 
 ::: definition def:ncss-restricted-roots (Nghiệm hạn chế)
 Cho $\mathfrak{a}$ là một không gian con abel tối đại của $\mathfrak{p}$. Với một dạng tuyến tính $\alpha$ trên $\mathfrak{a}$, cho $\mathfrak{g}_\alpha$ là không gian các $X \in \mathfrak{g}$ có $[H, X] = \alpha(H)X$ với mọi $H \in \mathfrak{a}$. Một dạng $\alpha \ne 0$ có $\mathfrak{g}_\alpha \ne 0$ là một **nghiệm hạn chế**, và $m_\alpha = \dim\mathfrak{g}_\alpha$ là *bội* của nó. Tập các nghiệm hạn chế là $\Phi$.
+:::
+
+::: lean def:ncss-restricted-roots
 :::
 
 ::: example ex:ncss-roots-sln (Nhóm $SL(n, \mathbb{R})$)
@@ -56,6 +59,9 @@ Với phần 1, lấy $Z = 0$ trong @lem:ncss-maximum. Với phần 2, chọn m�
 
 ::: definition def:ncss-real-rank (Hạng thực)
 **Hạng thực** của $\mathfrak{g}$, và của $G$, là $\dim\mathfrak{a}$.
+:::
+
+::: lean def:ncss-real-rank
 :::
 
 Nó chỉ phụ thuộc vào $\mathfrak{g}$, theo @thm:ncss-a-conjugate và @thm:ncss-conjugate. Nó là $0$ đúng khi $\mathfrak{p} = 0$, tức là đúng khi $\mathfrak{g}$ compact.
