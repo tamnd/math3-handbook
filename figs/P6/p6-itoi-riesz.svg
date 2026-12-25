@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150.72pt" height="160.66pt" viewBox="0 0 150.72 160.66">
-<!-- figure p6-itoi-riesz from figs/P6/p6-itoi-riesz.py, function riesz; no label -->
-<metadata id="m3-figure">{"name": "p6-itoi-riesz", "source": "figs/P6/p6-itoi-riesz.py", "function": "riesz", "labels": [], "sha256": "2b68d11cb89ca818ae5112a4bd76328b36789076a1b81c98fde5cddeb4d1e4d9", "alt": "A plane with four parallel slanted lines. An arrow from the point 0 ends on the third line and is perpendicular to all of them; its tip is labelled H dot M. Five dots come in toward the tip from below right, and the first one is labelled H to the n dot M. One line carries the label Phi of N equals c."}</metadata>
+<!-- figure p6-itoi-riesz from figs/P6/p6-itoi-riesz.py, function riesz; fig:itoi-riesz -->
+<metadata id="m3-figure">{"name": "p6-itoi-riesz", "source": "figs/P6/p6-itoi-riesz.py", "function": "riesz", "labels": ["fig:itoi-riesz"], "sha256": "2b68d11cb89ca818ae5112a4bd76328b36789076a1b81c98fde5cddeb4d1e4d9", "alt": "A plane with four parallel slanted lines. An arrow from the point 0 ends on the third line and is perpendicular to all of them; its tip is labelled H dot M. Five dots come in toward the tip from below right, and the first one is labelled H to the n dot M. One line carries the label Phi of N equals c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

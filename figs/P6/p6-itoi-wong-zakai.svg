@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376pt" height="154.83pt" viewBox="0 0 376 154.83">
-<!-- figure p6-itoi-wong-zakai from figs/P6/p6-itoi-wong-zakai.py, function wong_zakai; no label -->
-<metadata id="m3-figure">{"name": "p6-itoi-wong-zakai", "source": "figs/P6/p6-itoi-wong-zakai.py", "function": "wong_zakai", "labels": [], "sha256": "b08c8a28be3cba7730e137a47c38bbaeef25cae18f0144e7004ca6e143bcce26", "alt": "Two panels. The first one shows a ragged Brownian path with two polygons through it, a coarse one with 4 pieces and a finer one with 16 pieces. The second one shows the exponentials of the two polygons, which follow the exponential of the path more and more closely, and a dashed curve, the Itô solution, which lies below them and moves away as time goes on."}</metadata>
+<!-- figure p6-itoi-wong-zakai from figs/P6/p6-itoi-wong-zakai.py, function wong_zakai; fig:itoi-wong-zakai -->
+<metadata id="m3-figure">{"name": "p6-itoi-wong-zakai", "source": "figs/P6/p6-itoi-wong-zakai.py", "function": "wong_zakai", "labels": ["fig:itoi-wong-zakai"], "sha256": "b08c8a28be3cba7730e137a47c38bbaeef25cae18f0144e7004ca6e143bcce26", "alt": "Two panels. The first one shows a ragged Brownian path with two polygons through it, a coarse one with 4 pieces and a finer one with 16 pieces. The second one shows the exponentials of the two polygons, which follow the exponential of the path more and more closely, and a dashed curve, the Itô solution, which lies below them and moves away as time goes on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

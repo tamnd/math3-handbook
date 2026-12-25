@@ -8,7 +8,7 @@ For a continuous function $g$ of finite variation, all three sums tend to the St
 
 From $B(t_{k+1})^2 - B(t_k)^2 = 2 B(t_k) \Delta_k + \Delta_k^2$ and $R_n = L_n + \sum_k \Delta_k^2$,
 $$ L_n = \frac{B_t^2 - \sum_k \Delta_k^2}{2} , \qquad R_n = \frac{B_t^2 + \sum_k \Delta_k^2}{2} . $$ {#eq:itoi-left-identity}
-By @thm:brown-quadratic-variation, $\sum_k \Delta_k^2 \to t$ in $L^2$ as the mesh tends to $0$. So $L_n \to (B_t^2 - t)/2$ and $R_n \to (B_t^2 + t)/2$ in $L^2$. Their difference is the quadratic variation, which is $0$ for a function of finite variation and $t$ here; this is another form of @prop:bpth-infinite-variation.
+By @thm:brown-quadratic-variation, $\sum_k \Delta_k^2 \to t$ in $L^2$ as the mesh tends to $0$. So $L_n \to (B_t^2 - t)/2$ and $R_n \to (B_t^2 + t)/2$ in $L^2$. Their difference is the quadratic variation, which is $0$ for a function of finite variation and $t$ here. So this gives another proof that the path has infinite variation (@prop:bpth-infinite-variation).
 
 For the midpoint sum, split each interval at $m_k$:
 $$ B(m_k) \Delta_k = B(t_k)(B(m_k) - B(t_k)) + B(m_k)(B(t_{k+1}) - B(m_k)) + (B(m_k) - B(t_k))^2 . $$

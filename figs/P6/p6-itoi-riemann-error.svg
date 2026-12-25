@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.17pt" height="150.08pt" viewBox="0 0 235.17 150.08">
-<!-- figure p6-itoi-riemann-error from figs/P6/p6-itoi-riemann-error.py, function riemann_error; no label -->
-<metadata id="m3-figure">{"name": "p6-itoi-riemann-error", "source": "figs/P6/p6-itoi-riemann-error.py", "function": "riemann_error", "labels": [], "sha256": "f708fb63c7767afa9c04258ae6737ea35a10c0e1d5ec22c34bfcf70a73750b9e", "alt": "A plot on logarithmic axes. Ten dots for 2 to 1024 steps fall along a straight line of slope -1, from about 0.25 down to about 0.0005; the line is the exact value 1 over 2n."}</metadata>
+<!-- figure p6-itoi-riemann-error from figs/P6/p6-itoi-riemann-error.py, function riemann_error; fig:itoi-riemann-error -->
+<metadata id="m3-figure">{"name": "p6-itoi-riemann-error", "source": "figs/P6/p6-itoi-riemann-error.py", "function": "riemann_error", "labels": ["fig:itoi-riemann-error"], "sha256": "5790f2f601157a239b15da58b93b95f2e42290ab31a69f3819bbf3958d60822e", "alt": "A plot on logarithmic axes. Ten dots for 2 to 1024 steps fall along a straight line, so the error halves each time the number of steps doubles, from about 0.25 down to about 0.0005; the line is the exact value 1 over 2n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

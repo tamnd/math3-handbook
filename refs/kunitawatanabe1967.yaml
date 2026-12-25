@@ -8,4 +8,4 @@ year: 1967
 pages: 209-245
 doi: 10.1017/S0027763000012484
 open: false
-note: Builds the stochastic integral against square integrable martingales through the covariation, and proves the inequality now named after the authors.
+note: Builds the covariation of two square-integrable martingales, proves the inequality that now carries the authors' names, and defines the stochastic integral on the space of square-integrable martingales.

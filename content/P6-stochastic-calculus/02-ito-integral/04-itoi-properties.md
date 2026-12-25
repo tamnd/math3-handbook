@@ -2,7 +2,7 @@
 title: "Properties of the integral"
 ---
 
-The characterization @eq:itoi-characterization turns each rule of calculation into a statement about covariations. Two processes in $\mathbb{H}^2$ with the start $0$ and the same covariation with every $N$ are equal, by the uniqueness in @thm:itoi-integral.
+The characterization @eq:itoi-characterization turns each rule of calculation into a statement about covariations. Two processes in $\mathbb{H}^2$ with the same covariation with every $N$ are equal, by the uniqueness in @thm:itoi-integral.
 
 ::: proposition prop:itoi-stopping (Rules for the integral)
 Let $M, N \in \mathbb{H}^2$, $H \in L^2(M)$, $K \in L^2(N)$, and let $\tau$ be a stopping time.
@@ -13,14 +13,14 @@ Let $M, N \in \mathbb{H}^2$, $H \in L^2(M)$, $K \in L^2(N)$, and let $\tau$ be a
 :::
 
 ::: proof
-(1) Linearity in $H$ is part of @cor:itoi-isometry. Since $\langle M + M' \rangle \le 2 \langle M \rangle + 2 \langle M' \rangle$, $H \in L^2(M + M')$, and $H \cdot M + H \cdot M'$ satisfies @eq:itoi-characterization for $M + M'$ because the covariation is bilinear.
+(1) Linearity in $H$ is part of @cor:itoi-isometry. As measures, $\langle M + M' \rangle \le 2 \langle M \rangle + 2 \langle M' \rangle$, since $2 \langle M \rangle + 2 \langle M' \rangle - \langle M + M' \rangle = \langle M - M' \rangle$ is increasing. So $H \in L^2(M + M')$, and $H \cdot M + H \cdot M'$ satisfies @eq:itoi-characterization for $M + M'$ because the covariation is bilinear.
 
 (2) The integrals exist by @thm:qvs-kunita-watanabe. By @eq:itoi-characterization for $K \cdot N$ and the symmetry of the covariation, $\langle M, K \cdot N \rangle = \int K \, d\langle M, N \rangle$. Then @eq:itoi-characterization for $H \cdot M$ with $K \cdot N$ in the place of $N$ gives
 $$ \langle H \cdot M, K \cdot N \rangle_t = \int_0^t H_s \, d\Bigl( \int_0^s K_r \, d\langle M, N \rangle_r \Bigr) = \int_0^t H_s K_s \, d\langle M, N \rangle_s . $$
 
-(3) The process $\mathbf{1}_{[0, \tau]}(t) = \mathbf{1}_{\{t \le \tau\}}$ is adapted and left continuous, hence progressive, so $H \mathbf{1}_{[0, \tau]} \in L^2(M)$. Since $\langle M^\tau \rangle = \langle M \rangle^\tau$, also $H \in L^2(M^\tau)$. The proof of @thm:itoi-integral showed $\langle Y^\tau, N \rangle = \langle Y, N \rangle^\tau$ for $Y, N \in \mathbb{H}^2$. So for every $N \in \mathbb{H}^2$ the three processes have the covariation
+(3) The process $\mathbf{1}_{[0, \tau]}(t) = \mathbf{1}_{\{t \le \tau\}}$ is the pointwise limit of the continuous adapted processes $1 - \min(1, n(t - \tau)^+)$. These are progressive by @prop:qvs-continuous-progressive, part 1, so the limit is progressive, and $H \mathbf{1}_{[0, \tau]} \in L^2(M)$. Since $\langle M^\tau \rangle = \langle M \rangle^\tau$, also $H \in L^2(M^\tau)$. The proof of @thm:itoi-integral showed $\langle Y^\tau, N \rangle = \langle Y, N \rangle^\tau$ for $Y, N \in \mathbb{H}^2$. So for every $N \in \mathbb{H}^2$ the three processes have the covariation
 $$ \langle (H \cdot M)^\tau, N \rangle_t = \int_0^{t \wedge \tau} H_s \, d\langle M, N \rangle_s = \int_0^t H_s \mathbf{1}_{[0, \tau]}(s) \, d\langle M, N \rangle_s = \int_0^t H_s \, d\langle M^\tau, N \rangle_s . $$
-All three are in $\mathbb{H}^2$ and start at $0$, so they are equal.
+All three are in $\mathbb{H}^2$, so they are equal.
 :::
 
 The integral is also associative. If $H \in L^2(M)$ and $K$ is progressive with $KH \in L^2(M)$, then $K \in L^2(H \cdot M)$, because $\mathbb{E} \int K^2 \, d\langle H \cdot M \rangle = \mathbb{E} \int K^2 H^2 \, d\langle M \rangle$, and
@@ -37,7 +37,7 @@ Here Section 2.5 shows $\int_0^\tau B \, dB = (B_\tau^2 - \tau)/2$. @fig:itoi-st
 (a) A path of $B$ on $[0, 1]$ and the time $\tau$ at which $|B|$ first reaches $1$. (b) The integral $\int_0^t B \, dB$ (gray), the stopped integral $(\int_0^{\cdot} B \, dB)^\tau$, and the integral of $B \mathbf{1}_{[0, \tau]}$ (dashed), which agree.
 :::
 
-Rule (2) with $N = M$ and $K = H$ gives $\langle H \cdot M \rangle = \int H^2 \, d\langle M \rangle$. With @prop:qvs-h2-bracket and polarization, it also gives the isometry for two integrals. Let $H \in L^2(M)$ and $K \in L^2(N)$, and write $X = H \cdot M$ and $Y = K \cdot N$. The processes $X + Y$ and $X - Y$ are in $\mathbb{H}^2$ and start at $0$, and $4 XY = (X + Y)^2 - (X - Y)^2$ and $4 \langle X, Y \rangle = \langle X + Y \rangle - \langle X - Y \rangle$. So @prop:qvs-h2-bracket and rule (2) give
+Rule (2) with $N = M$ and $K = H$ gives $\langle H \cdot M \rangle = \int H^2 \, d\langle M \rangle$. With @prop:qvs-h2-bracket and polarization, it also gives the isometry for two integrals. Let $H \in L^2(M)$ and $K \in L^2(N)$, and write $X = H \cdot M$ and $Y = K \cdot N$. The processes $X + Y$ and $X - Y$ are in $\mathbb{H}^2$, and $4 XY = (X + Y)^2 - (X - Y)^2$ and $4 \langle X, Y \rangle = \langle X + Y \rangle - \langle X - Y \rangle$. So @prop:qvs-h2-bracket and rule (2) give
 $$ \mathbb{E} \bigl[ (H \cdot M)_\infty (K \cdot N)_\infty \bigr] = \mathbb{E} \int_0^\infty H_s K_s \, d\langle M, N \rangle_s . $$ {#eq:itoi-polarized}
 The right side is finite by @thm:qvs-kunita-watanabe and the inequality of Cauchy and Schwarz. In particular, two integrals against the same $M$ are uncorrelated when $HK = 0$, and two integrals against martingales with $\langle M, N \rangle = 0$ are always uncorrelated.
 

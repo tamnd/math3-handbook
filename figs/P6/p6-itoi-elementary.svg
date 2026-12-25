@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.87pt" height="140.43pt" viewBox="0 0 374.87 140.43">
-<!-- figure p6-itoi-elementary from figs/P6/p6-itoi-elementary.py, function elementary; no label -->
-<metadata id="m3-figure">{"name": "p6-itoi-elementary", "source": "figs/P6/p6-itoi-elementary.py", "function": "elementary", "labels": [], "sha256": "f56de4f361729a28b7c994f608863796cd2bd228eaad9eec317cf282196152a8", "alt": "Two panels. The first one shows a step function: the value 1 on the first half of the interval from 0 to 1, and the value -1 on the second half, with hollow dots at the left ends of the steps and filled dots at the right ends. The second one shows a Brownian path that falls below 0 before the time 1/2, and the integral. The two curves run together up to the time 1/2 and then move as mirror images about the dashed horizontal line through the value at 1/2."}</metadata>
+<!-- figure p6-itoi-elementary from figs/P6/p6-itoi-elementary.py, function elementary; fig:itoi-elementary -->
+<metadata id="m3-figure">{"name": "p6-itoi-elementary", "source": "figs/P6/p6-itoi-elementary.py", "function": "elementary", "labels": ["fig:itoi-elementary"], "sha256": "f56de4f361729a28b7c994f608863796cd2bd228eaad9eec317cf282196152a8", "alt": "Two panels. The first one shows a step function: the value 1 on the first half of the interval from 0 to 1, and the value -1 on the second half, with hollow dots at the left ends of the steps and filled dots at the right ends. The second one shows a Brownian path that falls below 0 before the time 1/2, and the integral. The two curves run together up to the time 1/2 and then move as mirror images about the dashed horizontal line through the value at 1/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

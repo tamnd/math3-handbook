@@ -47,7 +47,8 @@ assert -1.5 < B.min() and B.max() < 1.5
 ALT = ("Two panels. The first one shows three step functions: one with the values 1 and -1 on the two halves of the "
        "interval from 0 to 1, and two with the values 1.41 and -1.41 on the two halves of the first half and of the "
        "second half. The second one shows a ragged Brownian path and three polygons through it, with 2, 8 and 64 "
-       "pieces, which follow the path more closely as the number of pieces grows.")
+       "pieces. The one with 2 pieces looks like a single straight segment from 0 to about 0.71, because the path "
+       "at 1/2 lies almost on that line. The finer polygons follow the path more closely.")
 
 
 def steps(c, j, k, color, width):

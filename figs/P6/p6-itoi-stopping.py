@@ -25,8 +25,8 @@ assert np.max(np.abs(STOP - J)) < 1e-12
 assert abs(STOP[-1] - (B[K] ** 2 - TAU) / 2) < 0.05
 assert -1.6 < B.min() and B.max() < 1.6 and -0.6 < I.min() and I.max() < 0.6
 
-ALT = ("Two panels. The first one shows a Brownian path that first reaches the dashed level -1 at a time tau, marked "
-       "by a vertical dotted line, and goes on after it. The second one shows the integral as a gray curve on the "
+ALT = ("Two panels. The first one shows a Brownian path between two dashed horizontal levels at 1 and -1; it first "
+       "reaches the level -1 at a time tau, marked by a vertical dotted line, and goes on after it. The second one shows the integral as a gray curve on the "
        "whole interval, and the stopped integral, which follows the gray curve up to tau and is flat after it; a "
        "dashed curve lies on top of the stopped integral.")
 

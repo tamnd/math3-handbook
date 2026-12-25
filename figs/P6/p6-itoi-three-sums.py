@@ -32,8 +32,9 @@ assert -1.2 < B.min() and B.max() < 1.2
 ALT = ("Two panels. The first one shows a ragged Brownian path on the interval from 0 to 1 that stays mostly above 0, "
        "rises to about 0.7 near the middle and ends near 0. The second one shows three rows of dots, joined by "
        "lines, against the number of intervals on a logarithmic scale from 10 to 1000: "
-       "the right sums start near 0.28 and rise toward the dashed line at 0.5, the left sums start near -0.27 and "
-       "fall toward the dashed line at -0.5, and the middle sums stay near the dashed line at 0.")
+       "the right sums start near 0.28, dip to about 0.23 at 20 intervals, jump to about 0.47 and then stay just "
+       "below the dashed line at 0.5; the left sums are the mirror image of the right sums in the level 0, so they stay just above the dashed line at -0.5; "
+       "the middle sums stay near the dashed line at 0.")
 
 
 @figure("p6-itoi-three-sums", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

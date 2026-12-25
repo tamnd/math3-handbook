@@ -56,13 +56,13 @@ For the second moment, $X$ is independent of $\mathcal{F}_a$ with $\mathbb{E} X^
 :::
 
 ::: solution exr:itoi-stopped-indicator
-The process $\mathbf{1}_{[0, \tau]}(s) = \mathbf{1}_{\{ s \le \tau \}}$ is adapted, since $\{ s \le \tau \}$ is the complement of $\{ \tau < s \} \in \mathcal{F}_s$, and it is left continuous in $s$. So it is progressive, and it is bounded, so it is in $L^2(B^T)$. The integral of $1$ against $B^T$ is $B^T$, since @eq:itoi-elementary-integral with $H = \mathbf{1}_{(0, T]}$ gives it and the value of $H$ at $s = 0$ does not count. By part 3 of @prop:itoi-stopping,
+The process $\mathbf{1}_{[0, \tau]}(s) = \mathbf{1}_{\{ s \le \tau \}}$ is adapted, since $\{ s \le \tau \}$ is the complement of $\{ \tau < s \} \in \mathcal{F}_s$, and it is the pointwise limit of the continuous adapted processes $1 - \min(1, n(s - \tau)^+)$. So it is progressive by @prop:qvs-continuous-progressive, part 1, and it is bounded, so it is in $L^2(B^T)$. The integral of $1$ against $B^T$ is $B^T$, since @eq:itoi-elementary-integral with $H = \mathbf{1}_{(0, T]}$ gives it and the value of $H$ at $s = 0$ does not count. By part 3 of @prop:itoi-stopping,
 $$ \int_0^T \mathbf{1}_{[0, \tau]}(s) \, dB_s = (1 \cdot B^T)^\tau_T = B_{\tau \wedge T} = B_\tau . $$
-The integral is the value at $T$ of a martingale in $\mathbb{H}^2$ that starts at $0$, so $\mathbb{E} B_\tau = 0$, and @cor:itoi-isometry gives $\mathbb{E} B_\tau^2 = \mathbb{E} \int_0^T \mathbf{1}_{[0, \tau]}(s) \, ds = \mathbb{E} \tau$.
+The integral is the value at $T$ of a martingale in $\mathbb{H}^2$, so $\mathbb{E} B_\tau = 0$, and @cor:itoi-isometry gives $\mathbb{E} B_\tau^2 = \mathbb{E} \int_0^T \mathbf{1}_{[0, \tau]}(s) \, ds = \mathbb{E} \tau$.
 :::
 
 ::: solution exr:itoi-uniqueness
-1. Let $X$ and $X'$ satisfy @eq:itoi-characterization, both with the start $0$. Then $\langle X - X', N \rangle = 0$ for every $N \in \mathbb{H}^2$. Take $N = X - X'$. Then $\langle X - X' \rangle = 0$, and @prop:qvs-h2-bracket gives $\mathbb{E}(X_\infty - X'_\infty)^2 = 0$. So $\lVert X - X' \rVert = 0$, and by Doob's inequality $\mathbb{E} \sup_t (X_t - X'_t)^2 \le 4 \lVert X - X' \rVert^2 = 0$, so $X$ and $X'$ are indistinguishable.
+1. For $X, N \in \mathbb{H}^2$, @eq:qvs-h2-bracket for $X + N$ and for $X - N$, with polarization, gives $\mathbb{E}[X_\infty N_\infty] = \mathbb{E} \langle X, N \rangle_\infty$. For $X = H \cdot M$, @eq:itoi-characterization with $t \to \infty$ gives $\langle X, N \rangle_\infty = \int_0^\infty H \, d\langle M, N \rangle$, so $X$ satisfies @eq:itoi-riesz. Let $X'$ satisfy it too. Then $\mathbb{E}[(X_\infty - X'_\infty) N_\infty] = 0$ for every $N \in \mathbb{H}^2$. With $N = X - X'$ this gives $\lVert X - X' \rVert = 0$, so $X = X'$, since @eq:qvs-h2-norm is a norm on $\mathbb{H}^2$.
 2. Let $D$ be dense in $\mathbb{H}^2$, and let $X$ satisfy @eq:itoi-characterization for $N \in D$. Let $N \in \mathbb{H}^2$, and take $N^j \in D$ with $N^j \to N$. By @prop:qvs-h2-bracket, $\mathbb{E} \langle N - N^j \rangle_\infty \le \lVert N - N^j \rVert^2 \to 0$. By @thm:qvs-kunita-watanabe and the Cauchy-Schwarz inequality, for each $t$,
 $$ \mathbb{E} \Bigl| \int_0^t H \, d\langle M, N - N^j \rangle \Bigr| \le \lVert H \rVert_{L^2(M)} (\mathbb{E} \langle N - N^j \rangle_\infty)^{1/2} \to 0 , $$
 and in the same way $\mathbb{E} |\langle X, N - N^j \rangle_t| \le (\mathbb{E} \langle X \rangle_\infty)^{1/2} (\mathbb{E} \langle N - N^j \rangle_\infty)^{1/2} \to 0$. So both sides of @eq:itoi-characterization for $N^j$ tend in $L^1$ to the sides for $N$, and they are equal at each $t$ almost surely. Both sides are continuous in $t$, so they are indistinguishable.
@@ -71,7 +71,7 @@ and in the same way $\mathbb{E} |\langle X, N - N^j \rangle_t| \le (\mathbb{E} \
 ::: solution exr:itoi-associativity
 Let $X = H \cdot M$. By @eq:itoi-characterization with $N = X$ and then with $N = M$, $\langle X \rangle = \int H \, d\langle M, X \rangle = \int H^2 \, d\langle M \rangle$. So $\mathbb{E} \int K^2 \, d\langle X \rangle = \mathbb{E} \int K^2 H^2 \, d\langle M \rangle < \infty$, and $K \in L^2(X)$. For $N \in \mathbb{H}^2$, the characterization for $K \cdot X$ and then for $X$ gives
 $$ \langle K \cdot X, N \rangle_t = \int_0^t K_s \, d\langle X, N \rangle_s = \int_0^t K_s H_s \, d\langle M, N \rangle_s , $$
-since a Stieltjes integral against $\int H \, dA$ is the integral of the product against $A$. So $K \cdot X$ satisfies the characterization of $(KH) \cdot M$, and it starts at $0$. Uniqueness in @thm:itoi-integral gives $K \cdot X = (KH) \cdot M$.
+since a Stieltjes integral against $\int H \, dA$ is the integral of the product against $A$. So $K \cdot X$ satisfies the characterization of $(KH) \cdot M$. Uniqueness in @thm:itoi-integral gives $K \cdot X = (KH) \cdot M$.
 :::
 
 ::: solution exr:itoi-cube
@@ -127,7 +127,7 @@ $\mathbf{1}_{(\sigma, \tau]} = \mathbf{1}_{[0, \tau]} - \mathbf{1}_{[0, \sigma]}
 ::: solution exr:itoi-finite-variation-needed
 Each $T_n$ is a linear form on the Banach space $C[0, 1]$ with the supremum norm. Let $V_n = \sum_k |g(t_{k+1}) - g(t_k)|$. Then $|T_n f| \le V_n \lVert f \rVert_\infty$, and the piecewise linear $f$ with $f(t_k) = \operatorname{sgn}(g(t_{k+1}) - g(t_k))$ and $f(1) = 1$ has $\lVert f \rVert_\infty = 1$ and $T_n f = V_n$, since a difference $0$ contributes $0$ to both. So $\lVert T_n \rVert = V_n$.
 
-The sequence $T_n f$ converges, so it is bounded for every $f$. By the uniform boundedness principle (the Banach-Steinhaus theorem of N7 Chapter 5), $V = \sup_n V_n < \infty$. Now let $0 = s_0 < s_1 < \dots < s_m = 1$ be any partition, and let $d_j^n = \lfloor 2^n s_j \rfloor 2^{-n}$. For each $n$, the $d_j^n$ are increasing points of the $n$-th dyadic partition, so the triangle inequality gives $\sum_j |g(d_{j+1}^n) - g(d_j^n)| \le V_n \le V$. As $n \to \infty$, $d_j^n \to s_j$, and $g$ is continuous, so $\sum_j |g(s_{j+1}) - g(s_j)| \le V$. So $g$ has finite variation, at most $V$.
+The sequence $T_n f$ converges, so it is bounded for every $f$. By the uniform boundedness principle (@thm:omap-banach-steinhaus), $V = \sup_n V_n < \infty$. Now let $0 = s_0 < s_1 < \dots < s_m = 1$ be any partition, and let $d_j^n = \lfloor 2^n s_j \rfloor 2^{-n}$. For each $n$, the $d_j^n$ are increasing points of the $n$-th dyadic partition, so the triangle inequality gives $\sum_j |g(d_{j+1}^n) - g(d_j^n)| \le V_n \le V$. As $n \to \infty$, $d_j^n \to s_j$, and $g$ is continuous, so $\sum_j |g(s_{j+1}) - g(s_j)| \le V$. So $g$ has finite variation, at most $V$.
 
 Almost every Brownian path has infinite variation on $[0, 1]$ (@prop:bpth-infinite-variation). So for almost every path there is a continuous $f$, which depends on the path, whose dyadic Stieltjes sums against that path diverge.
 :::
@@ -147,7 +147,7 @@ The test `TestThreeSumsSpread` of `examples/P6/itointegral` does this. It draws 
 | $1000$ | $M_n$ | $0.5122$ | $0.6694$ | $0.7073$ |
 | $1000$ | $R_n$ | $1.0102$ | $0.6708$ | $0.7082$ |
 
-All the means are within one standard error $s/\sqrt{1000} \approx 0.02$ of the exact values. The sample standard deviations are $4$ to $6$ percent low in all nine rows, because the same $1000$ paths serve every $n$. This is within the sampling error: $(B_1^2 - 1)/2$ has a long right tail, and a standard deviation from $1000$ such samples has a relative error of about $6$ percent. The three spreads all tend to $(1/2)^{1/2} = 0.7071$, the standard deviation of $(B_1^2 - 1)/2$. The sums differ in their means, by $\frac12$ and by $1$, and not in their spreads.
+All the means are within one standard error $s/\sqrt{1000} \approx 0.02$ of the exact values. The sample standard deviations are about $4$ to $6$ percent low in all nine rows. They err in the same direction because the same $1000$ paths serve every $n$. The size of the error is within the sampling error. Indeed $(B_1^2 - 1)/2$ has a long right tail, and a standard deviation from $1000$ such samples has a relative error of about $6$ percent. The three spreads all tend to $(1/2)^{1/2} = 0.7071$, the standard deviation of $(B_1^2 - 1)/2$. The sums differ in their means, by $\frac12$ and by $1$, and not in their spreads.
 :::
 
 ::: solution exr:itoi-discrete-ito

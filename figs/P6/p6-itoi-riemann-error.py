@@ -28,8 +28,8 @@ for n in NS:
 PTS = [(round(math.log2(n), 4), round(math.log10(m), 4)) for n, m in zip(NS, EST)]
 assert all(abs(y + math.log10(2 * 2 ** x)) < 0.05 for x, y in PTS)
 
-ALT = ("A plot on logarithmic axes. Ten dots for 2 to 1024 steps fall along a straight line of slope -1, from about "
-       "0.25 down to about 0.0005; the line is the exact value 1 over 2n.")
+ALT = ("A plot on logarithmic axes. Ten dots for 2 to 1024 steps fall along a straight line, so the error "
+       "halves each time the number of steps doubles, from about 0.25 down to about 0.0005; the line is the exact value 1 over 2n.")
 
 
 @figure("p6-itoi-riemann-error", size=(3.2, 2.2), aspect="auto", alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376pt" height="149.05pt" viewBox="0 0 376 149.05">
-<!-- figure p6-itoi-ou from figs/P6/p6-itoi-ou.py, function ou; no label -->
-<metadata id="m3-figure">{"name": "p6-itoi-ou", "source": "figs/P6/p6-itoi-ou.py", "function": "ou", "labels": [], "sha256": "987c105ba3df1c0356e99da26e1d219abd37710dcca9eae0fd34936f65b64bc4", "alt": "Five ragged paths start together at the value 1 at time 0 and spread out. A smooth curve, the mean, falls from 1 toward 0. Two dashed curves start at 1 and open into a band: the upper one rises to about 1.7 and then falls slowly to about 1.5, and the lower one falls to about -1.4 by the time 3. The paths stay inside the band."}</metadata>
+<!-- figure p6-itoi-ou from figs/P6/p6-itoi-ou.py, function ou; fig:itoi-ou -->
+<metadata id="m3-figure">{"name": "p6-itoi-ou", "source": "figs/P6/p6-itoi-ou.py", "function": "ou", "labels": ["fig:itoi-ou"], "sha256": "987c105ba3df1c0356e99da26e1d219abd37710dcca9eae0fd34936f65b64bc4", "alt": "Five ragged paths start together at the value 1 at time 0 and spread out. A smooth curve, the mean, falls from 1 toward 0. Two dashed curves start at 1 and open into a band: the upper one rises to about 1.7 and then falls slowly to about 1.5, and the lower one falls to about -1.4 by the time 3. The paths stay inside the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

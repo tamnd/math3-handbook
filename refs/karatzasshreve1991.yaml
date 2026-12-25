@@ -4,9 +4,9 @@ authors: [Ioannis Karatzas, Steven E. Shreve]
 title: Brownian Motion and Stochastic Calculus
 edition: 2
 publisher: Springer
-series: Graduate Texts in Mathematics
+series: Graduate Texts in Mathematics 113
 year: 1991
 isbn: 978-0-387-97655-6
 doi: 10.1007/978-1-4612-0949-2
 open: false
-note: A graduate text on Brownian motion and stochastic calculus. Section 3.2 builds the stochastic integral against continuous square integrable martingales, from simple processes. Crossref dates the DOI to the corrected printing of 1998.
+note: A graduate text on continuous martingales, the stochastic integral, Brownian motion and stochastic differential equations; Chapter 1 treats the Doob-Meyer decomposition and continuous square-integrable martingales.

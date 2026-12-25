@@ -1,10 +1,10 @@
 ---
-title: "The integral on $L^2(M)$"
+title: "The integral on $\mathbb{H}^2$"
 ---
 
 Fix $M \in \mathbb{H}^2$. The isometry @eq:itoi-elementary-isometry says that $H \mapsto H \cdot M$ keeps a norm, so it extends to the closure of the elementary processes. This section identifies the closure and characterizes the extension by covariations.
 
-Let $\mathcal{P}$ be the progressive σ-algebra on $[0, \infty) \times \Omega$, and let $\mu_M(A) = \mathbb{E} \int_0^\infty \mathbf{1}_A(s, \cdot) \, d\langle M \rangle_s$ for $A \in \mathcal{P}$; the inner integral is a random variable by @prop:qvs-stieltjes-pathwise. $L^2(M)$ is the space of progressive processes $H$ with
+Let $\mathcal{P}$ be the progressive σ-algebra on $[0, \infty) \times \Omega$, and let $\mu_M(A) = \mathbb{E} \int_0^\infty \mathbf{1}_A(s, \cdot) \, d\langle M \rangle_s$ for $A \in \mathcal{P}$. The inner integral is a random variable, as the limit for $t \to \infty$ of the adapted process $\int_0^t \mathbf{1}_A \, d\langle M \rangle$ of @prop:qvs-continuous-progressive, part 2. $L^2(M)$ is the space of progressive processes $H$ with
 $$ \lVert H \rVert_{L^2(M)}^2 = \mathbb{E} \int_0^\infty H_s^2 \, d\langle M \rangle_s < \infty , $$ {#eq:itoi-l2-norm}
 where two processes are identified when they agree $\mu_M$-almost everywhere. So $L^2(M) = L^2([0, \infty) \times \Omega, \mathcal{P}, \mu_M)$, a Hilbert space by @thm:lsp-riesz-fischer. Each elementary process is in $L^2(M)$, since $|H| \le C$ gives $\lVert H \rVert_{L^2(M)}^2 \le C^2 \mathbb{E} \langle M \rangle_\infty$. For $M = B$ stopped at a time $T$, the measure $\mu_M$ is $ds \otimes \mathbb{P}$ on $[0, T] \times \Omega$.
 
@@ -15,13 +15,13 @@ The elementary processes are dense in $L^2(M)$.
 ::: proof
 The elementary processes form a subspace, so by @thm:hilb-decomposition it is enough to show that its orthogonal complement is $\{0\}$. Let $K \in L^2(M)$ with $\mathbb{E} \int_0^\infty K_s H_s \, d\langle M \rangle_s = 0$ for every elementary $H$. By the Cauchy-Schwarz inequality for the measure $d\langle M \rangle$ and then in $\omega$,
 $$ \mathbb{E} \int_0^\infty |K_s| \, d\langle M \rangle_s \le \lVert K \rVert_{L^2(M)} \, (\mathbb{E} \langle M \rangle_\infty)^{1/2} < \infty . $$
-So $X_t = \int_0^t K_s \, d\langle M \rangle_s$ is a continuous adapted process of finite variation, with $X_0 = 0$ and $\mathbb{E} \sup_t |X_t| < \infty$. For $s < t$ and $A \in \mathcal{F}_s$, the process $H = \mathbf{1}_A \mathbf{1}_{(s, t]}$ is elementary, and the hypothesis gives $\mathbb{E}[\mathbf{1}_A (X_t - X_s)] = 0$. So $X$ is a martingale, and @thm:qvs-fv-constant gives $X = 0$. Then, for almost every $\omega$, the signed measure $K \, d\langle M \rangle$ vanishes on all intervals $(s, t]$ with rational ends, hence on all Borel sets by @thm:salg-pi-lambda. Applied to $\{K > 0\}$ and to $\{K < 0\}$, this gives $\int_0^\infty |K_s| \, d\langle M \rangle_s = 0$, so $K = 0$ in $L^2(M)$.
+So $X_t = \int_0^t K_s \, d\langle M \rangle_s$ is a continuous adapted process of finite variation (@prop:qvs-continuous-progressive, part 2), with $X_0 = 0$ and $\mathbb{E} \sup_t |X_t| < \infty$. For $s < t$ and $A \in \mathcal{F}_s$, the process $H = \mathbf{1}_A \mathbf{1}_{(s, t]}$ is elementary, and the hypothesis gives $\mathbb{E}[\mathbf{1}_A (X_t - X_s)] = 0$. So $X$ is a martingale, and @thm:qvs-fv-constant gives $X = 0$. Then, for almost every $\omega$, the signed measure $K \, d\langle M \rangle$ vanishes on all intervals $(s, t]$ with rational ends, hence on all Borel sets by @thm:salg-pi-lambda. Applied to $\{K > 0\}$ and to $\{K < 0\}$, this gives $\int_0^\infty |K_s| \, d\langle M \rangle_s = 0$, so $K = 0$ in $L^2(M)$.
 :::
 
 The extension could now be defined as the limit of $H^n \cdot M$ for elementary $H^n \to H$. A characterization by covariations is more useful, because it identifies the integral without a choice of $H^n$, and it proves the rules of Section 2.4 in two lines each.
 
 ::: theorem thm:itoi-integral (The Itô integral)
-Let $M \in \mathbb{H}^2$ and $H \in L^2(M)$. There is a unique $H \cdot M \in \mathbb{H}^2$ with $(H \cdot M)_0 = 0$ such that for every $N \in \mathbb{H}^2$
+Let $M \in \mathbb{H}^2$ and $H \in L^2(M)$. There is a unique $H \cdot M \in \mathbb{H}^2$ such that for every $N \in \mathbb{H}^2$
 $$ \langle H \cdot M, N \rangle_t = \int_0^t H_s \, d\langle M, N \rangle_s \quad (t \ge 0). $$ {#eq:itoi-characterization}
 :::
 
@@ -32,11 +32,13 @@ The right side exists: by @thm:qvs-kunita-watanabe, $\int_0^\infty |H_s| \, d|\l
 $$ |\Phi(N)| \le \lVert H \rVert_{L^2(M)} \, (\mathbb{E} \langle N \rangle_\infty)^{1/2} \le \lVert H \rVert_{L^2(M)} \, \lVert N \rVert . $$
 $\mathbb{H}^2$ is a Hilbert space with the inner product $\mathbb{E}[X_\infty N_\infty]$ (@thm:qvs-h2-complete), so @thm:hilb-riesz-frechet gives $X \in \mathbb{H}^2$ with
 $$ \mathbb{E}[X_\infty N_\infty] = \mathbb{E} \int_0^\infty H_s \, d\langle M, N \rangle_s \quad (N \in \mathbb{H}^2). $$ {#eq:itoi-riesz}
-For $\xi \in L^2(\mathcal{F}_0)$ the constant martingale $N = \xi$ has $\langle M, N \rangle = 0$, so $\mathbb{E}[X_0 \xi] = \mathbb{E}[X_\infty \xi] = 0$. With $\xi = X_0$ this gives $X_0 = 0$.
+Since $X \in \mathbb{H}^2$, $X_0 = 0$.
 
-Fix $N \in \mathbb{H}^2$ and a stopping time $T$. The stopped process $N^T$ is in $\mathbb{H}^2$, and $\langle M, N^T \rangle = \langle M, N \rangle^T$. Indeed, the sums of products for $M$ and $N^T$ over a partition of $[0, t]$ agree with those for $M$ and $N$ over $[0, t \wedge T]$, except in the term of the interval that contains $T$. That term tends to $0$ by the continuity of the paths. So @eq:itoi-riesz for $N^T$ and optional stopping for the closed martingale $X$ (@thm:ctm-optional-stopping) give
+For $N \in \mathbb{H}^2$ and a stopping time $T$, the stopped process $N^T$ is in $\mathbb{H}^2$, and $\langle M, N^T \rangle = \langle M, N \rangle^T$. Indeed, the sums of products for $M$ and $N^T$ over a partition of $[0, t]$ agree with those for $M$ and $N$ over $[0, t \wedge T]$, except in the term of the interval that contains $T$. That term tends to $0$ by the continuity of the paths, and the sums tend to the covariations (@prop:qvs-covariation-properties, part 2).
+
+Now fix $N \in \mathbb{H}^2$ and a bounded stopping time $T \le n$. By @thm:ctm-optional-stopping, $X_T = \mathbb{E}[X_n \mid \mathcal{F}_T]$, and $X_n = \mathbb{E}[X_\infty \mid \mathcal{F}_n]$ since $X \in \mathbb{H}^2$, so $X_T = \mathbb{E}[X_\infty \mid \mathcal{F}_T]$. As $N_T \in L^2(\mathcal{F}_T)$, this and @eq:itoi-riesz for $N^T$ give
 $$ \mathbb{E}[X_T N_T] = \mathbb{E}[X_\infty N_T] = \mathbb{E} \int_0^T H_s \, d\langle M, N \rangle_s . $$
-Let $Z = X N - \int_0^{\cdot} H \, d\langle M, N \rangle$. It is continuous and adapted, $Z_0 = 0$, $\sup_t |Z_t|$ is integrable by Doob's inequality (@prop:ctm-doob), and $\mathbb{E} Z_T = 0$ for every bounded stopping time $T$. For $s < t$ and $A \in \mathcal{F}_s$, the time $T = s$ on $A$ and $T = t$ off $A$ is a stopping time, and $\mathbb{E} Z_T = \mathbb{E} Z_t$ reads $\mathbb{E}[\mathbf{1}_A (Z_t - Z_s)] = 0$. So $Z$ is a martingale. Since $X N - \langle X, N \rangle$ is a local martingale (@def:qvs-covariation), the difference $\langle X, N \rangle - \int H \, d\langle M, N \rangle$ is a continuous local martingale of finite variation with the start $0$, and it vanishes by @thm:qvs-fv-constant. So $X$ satisfies @eq:itoi-characterization.
+Let $Z = X N - \int_0^{\cdot} H \, d\langle M, N \rangle$. It is continuous and adapted, $Z_0 = 0$, $\sup_t |Z_t|$ is integrable by Doob's inequality (@prop:ctm-doob), and $\mathbb{E} Z_T = 0$ for every bounded stopping time $T$. For $s < t$ and $A \in \mathcal{F}_s$, the time $T = s$ on $A$ and $T = t$ off $A$ is a stopping time, and $\mathbb{E} Z_T = \mathbb{E} Z_t$ reads $\mathbb{E}[\mathbf{1}_A (Z_t - Z_s)] = 0$. So $Z$ is a martingale. Since $X N - \langle X, N \rangle$ is a local martingale (@prop:qvs-covariation-properties, part 1), the difference $\langle X, N \rangle - \int H \, d\langle M, N \rangle$ is a continuous local martingale of finite variation with the start $0$, and it vanishes by @thm:qvs-fv-constant. So $X$ satisfies @eq:itoi-characterization.
 
 *Uniqueness.* If $X$ and $X'$ both satisfy it, then $\langle X - X', N \rangle = 0$ for all $N$. With $N = X - X'$ this gives $\langle X - X' \rangle = 0$, and @prop:qvs-h2-bracket gives $\mathbb{E}(X_\infty - X'_\infty)^2 = 0$, so $X = X'$.
 :::
@@ -54,7 +56,7 @@ For an elementary $H$, $H \cdot M$ is the process of @eq:itoi-elementary-integra
 :::
 
 ::: proof
-If $X = H \cdot M$ and $X' = H' \cdot M$, then $aX + bX'$ satisfies @eq:itoi-characterization for $aH + bH'$, so linearity follows from uniqueness. The characterization with $N = M$ gives $\langle M, H \cdot M \rangle = \int H \, d\langle M \rangle$, and with $N = H \cdot M$ it gives $\langle H \cdot M \rangle = \int H^2 \, d\langle M \rangle$, as in the proof of @prop:itoi-elementary-isometry. Then @prop:qvs-h2-bracket gives @eq:itoi-isometry. For an elementary $H$, the process of @eq:itoi-elementary-integral is in $\mathbb{H}^2$, starts at $0$ and satisfies @eq:itoi-characterization by @prop:itoi-elementary-isometry, so it is $H \cdot M$. The last claim follows from the isometry for $H^n - H$ and Doob's inequality $\mathbb{E} \sup_t Y_t^2 \le 4 \mathbb{E} Y_\infty^2$.
+If $X = H \cdot M$ and $X' = H' \cdot M$, then $aX + bX'$ satisfies @eq:itoi-characterization for $aH + bH'$, so linearity follows from uniqueness. The characterization with $N = M$ gives $\langle M, H \cdot M \rangle = \int H \, d\langle M \rangle$, and with $N = H \cdot M$ it gives $\langle H \cdot M \rangle = \int H^2 \, d\langle M \rangle$, as in the proof of @prop:itoi-elementary-isometry. Then @prop:qvs-h2-bracket gives @eq:itoi-isometry. For an elementary $H$, the process of @eq:itoi-elementary-integral is in $\mathbb{H}^2$ and satisfies @eq:itoi-characterization by @prop:itoi-elementary-isometry, so it is $H \cdot M$. The last claim follows from the isometry for $H^n - H$ and Doob's inequality $\mathbb{E} \sup_t Y_t^2 \le 4 \mathbb{E} Y_\infty^2$.
 :::
 
 The Itô integral is also written $\int_0^t H_s \, dM_s = (H \cdot M)_t$. The name **Itô integral** covers this process and its extensions in Section 2.5, and @eq:itoi-isometry is the **Itô isometry**.
@@ -78,7 +80,7 @@ Section 2.5 shows that the integral is $(B_1^2 - 1)/2$, and indeed $\mathbb{E}(B
 ::: example ex:itoi-sign (An integrand that jumps)
 Let $H_s = \mathbf{1}_{\{B_s > 0\}}$. It is progressive, since $B$ is progressive and $\mathbf{1}_{(0, \infty)}$ is a Borel function, but its paths jump each time $B$ crosses $0$, so $H$ is neither continuous nor elementary. It is in $L^2(B^1)$, because $H^2 \le 1$, and @thm:itoi-integral defines $\int_0^1 H \, dB$. The isometry gives
 $$ \mathbb{E} \Bigl( \int_0^1 \mathbf{1}_{\{B_s > 0\}} \, dB_s \Bigr)^2 = \int_0^1 \mathbb{P}(B_s > 0) \, ds = \frac12 . $$
-In the same way, with $\operatorname{sgn}(0) = -1$ and a fixed $T$, the process $Y = \operatorname{sgn}(B) \cdot B^T$ has the bracket $\langle Y \rangle_t = \int_0^{t \wedge T} \operatorname{sgn}(B_s)^2 \, ds = t \wedge T$, so $Y_t^2 - t \wedge T$ is a martingale, as for a Brownian motion stopped at $T$. Chapter 4 shows that $Y$ is a Brownian motion stopped at $T$, and Chapter 9 relates $Y$ to $|B|$ and the local time of $B$ at $0$.
+In the same way, with $\operatorname{sgn}(0) = -1$ and a fixed $T$, the process $Y = \operatorname{sgn}(B) \cdot B^T$ has the bracket $\langle Y \rangle_t = \int_0^{t \wedge T} \operatorname{sgn}(B_s)^2 \, ds = t \wedge T$, as for a Brownian motion stopped at $T$. So $Y^2 - t \wedge T$ is a local martingale (@thm:qvs-bracket), and since $Y \in \mathbb{H}^2$, @prop:qvs-h2-bracket gives $\mathbb{E} Y_t^2 = t \wedge T$. Chapter 4 shows that $Y$ is a Brownian motion stopped at $T$, and Chapter 9 relates $Y$ to $|B|$ and the local time of $B$ at $0$.
 :::
 
 ::: check chk:itoi-l2

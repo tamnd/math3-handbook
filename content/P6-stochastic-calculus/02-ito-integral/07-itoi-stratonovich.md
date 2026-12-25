@@ -29,12 +29,13 @@ The two integrals answer different needs. The Itô integral of a bounded process
 
 Let $B^n$ be the polygon that interpolates $B$ at the dyadic points $k 2^{-n}$. It has finite variation, so for a continuous $f$ the integral $\int_0^t f(B^n_s) \, dB^n_s$ is an ordinary one, and for $f = F'$ it equals $F(B^n_t) - F(0)$. As $n \to \infty$ this tends to $F(B_t) - F(0)$, which is $\int_0^t f(B_s) \circ dB_s$ by the chain rule of Chapter 3 when $f \in C^2$. For $f(x) = x$ this is @eq:itoi-stratonovich-bb, since $(B^n_t)^2/2 \to B_t^2/2$. The same holds for differential equations.
 
-::: theorem thm:itoi-wong-zakai (Wong-Zakai theorem)
+::: theorem thm:itoi-wong-zakai (Wong-Zakai theorem, stated)
 Let $b$ and $\sigma$ be functions on $\mathbb{R}$ with bounded continuous derivatives of order $1$ and $2$, and let $\sigma$ be bounded. Let $x^n$ solve the ordinary equation $\frac{d}{dt} x^n_t = b(x^n_t) + \sigma(x^n_t) \frac{d}{dt} B^n_t$ with $x^n_0 = x$. Then $\sup_{t \le T} |x^n_t - X_t| \to 0$ in probability for every $T$, where $X$ solves the Stratonovich equation
 $$ X_t = x + \int_0^t b(X_s) \, ds + \int_0^t \sigma(X_s) \circ dB_s . $$ {#eq:itoi-wong-zakai}
+The source is [@wongzakai1965].
 :::
 
-Wong and Zakai proved this result, the **Wong-Zakai theorem**, in 1965 [@wongzakai1965]. This chapter does not prove it: the meaning of a solution of @eq:itoi-wong-zakai and its existence come in Chapter 5. In Itô form, $\sigma(X) \circ dB = \sigma(X) \, dB + \frac12 \sigma'(X) \sigma(X) \, dt$, since $\langle \sigma(X), B \rangle = \int \sigma'(X) \sigma(X) \, ds$ by Chapter 3. So a model with smooth noise, solved in the Itô sense, needs the drift correction $\frac12 \sigma \sigma'$. For $\sigma(x) = x$ and $b = 0$ the theorem does not apply, since $\sigma$ is not bounded, but the solutions are explicit and show the same thing. The solution $x^n_t = x e^{B^n_t}$ tends to the Stratonovich solution $x e^{B_t}$, not to the solution $x e^{B_t - t/2}$ of the Itô equation $dX = X \, dB$ (@fig:itoi-wong-zakai).
+Wong and Zakai proved this result, the **Wong-Zakai theorem**, in 1965. This chapter does not prove it: the meaning of a solution of @eq:itoi-wong-zakai and its existence come in Chapter 5. In Itô form, $\sigma(X) \circ dB = \sigma(X) \, dB + \frac12 \sigma'(X) \sigma(X) \, dt$, since $\langle \sigma(X), B \rangle = \int \sigma'(X) \sigma(X) \, ds$ by Chapter 3. So a model with smooth noise, solved in the Itô sense, needs the drift correction $\frac12 \sigma \sigma'$. For $\sigma(x) = x$ and $b = 0$ the theorem does not apply, since $\sigma$ is not bounded, but the solutions are explicit and show the same thing. The solution $x^n_t = x e^{B^n_t}$ tends to the Stratonovich solution $x e^{B_t}$, not to the solution $x e^{B_t - t/2}$ of the Itô equation $dX = X \, dB$ (@fig:itoi-wong-zakai).
 
 ::: figure fig:itoi-wong-zakai {fig=p6-itoi-wong-zakai width=0.95}
 (a) A Brownian path on $[0, 1]$ and its polygons $B^n$ at $4$ and $16$ equal steps. (b) The solutions $e^{B^n_t}$ of $\frac{d}{dt} x = x \frac{d}{dt} B^n$ from $1$, their limit $e^{B_t}$, and the Itô solution $e^{B_t - t/2}$ (dashed).

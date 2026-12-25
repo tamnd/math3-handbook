@@ -19,7 +19,7 @@ Let $\tau$ be a stopping time with $\tau \le T$ for a constant $T$. Show that $\
 :::
 
 ::: exercise exr:itoi-uniqueness {level=2}
-1. Prove the uniqueness in @thm:itoi-integral directly from @eq:itoi-characterization, without the Riesz-Fréchet theorem.
+1. Show that $H \cdot M$ is also the only $X \in \mathbb{H}^2$ that satisfies @eq:itoi-riesz, so that this identity alone determines the integral.
 2. Show that it is enough to ask @eq:itoi-characterization for all $N$ in a dense subset of $\mathbb{H}^2$.
 :::
 

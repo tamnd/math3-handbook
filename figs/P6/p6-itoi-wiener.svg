@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.83pt" height="154.91pt" viewBox="0 0 380.83 154.91">
-<!-- figure p6-itoi-wiener from figs/P6/p6-itoi-wiener.py, function wiener; no label -->
-<metadata id="m3-figure">{"name": "p6-itoi-wiener", "source": "figs/P6/p6-itoi-wiener.py", "function": "wiener", "labels": [], "sha256": "99d1ee242d103feb84aae2dc1274c9237f6cf178c12ac9d05c19fdf26bedd46d", "alt": "Two panels. The first one shows three step functions: one with the values 1 and -1 on the two halves of the interval from 0 to 1, and two with the values 1.41 and -1.41 on the two halves of the first half and of the second half. The second one shows a ragged Brownian path and three polygons through it, with 2, 8 and 64 pieces, which follow the path more closely as the number of pieces grows."}</metadata>
+<!-- figure p6-itoi-wiener from figs/P6/p6-itoi-wiener.py, function wiener; fig:itoi-wiener -->
+<metadata id="m3-figure">{"name": "p6-itoi-wiener", "source": "figs/P6/p6-itoi-wiener.py", "function": "wiener", "labels": ["fig:itoi-wiener"], "sha256": "399f0cb0e12092ce8448926b3b09906d2b3b0bac550705ff7a8f86992fcb62b5", "alt": "Two panels. The first one shows three step functions: one with the values 1 and -1 on the two halves of the interval from 0 to 1, and two with the values 1.41 and -1.41 on the two halves of the first half and of the second half. The second one shows a ragged Brownian path and three polygons through it, with 2, 8 and 64 pieces. The one with 2 pieces looks like a single straight segment from 0 to about 0.71, because the path at 1/2 lies almost on that line. The finer polygons follow the path more closely."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
