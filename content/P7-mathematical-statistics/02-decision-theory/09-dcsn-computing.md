@@ -48,9 +48,7 @@ For the coins with the chances $\frac12$ and $\frac34$ and the $16$ nonrandomize
 
 Let $X$ have the law $N(\theta, 1)$, where $\theta$ is known to lie in $[-m, m]$, and let the loss be the squared error.
 
-Take the prior with the mass $\frac12$ at $m$ and at $-m$. The likelihoods are proportional to $e^{mx}$ and $e^{-mx}$, so the posterior mean is
-$$ \delta_m(x) = m \, \frac{e^{mx} - e^{-mx}}{e^{mx} + e^{-mx}} = m \tanh(mx) . $$ {#eq:dcsn-tanh}
-Its risk is the same at both ends. If it is not larger inside the interval, then $\delta_m$ is minimax by @thm:dcsn-minimax. We compute the risk by quadrature.
+Take the prior with the mass $\frac12$ at $m$ and at $-m$. The likelihoods are proportional to $e^{mx}$ and $e^{-mx}$, so the posterior mean is $\delta_m(x) = m \tanh(mx)$. Its risk is the same at both ends. If it is not larger inside the interval, then $\delta_m$ is minimax by @thm:dcsn-minimax. We compute the risk by quadrature.
 
 | $m$ | risk of $\delta_m$ at $\pm m$ | risk of $\delta_m$ at $0$ | best rule $cX$ | largest risk of $\delta_m$ |
 | --- | --- | --- | --- | --- |
@@ -58,7 +56,7 @@ Its risk is the same at both ends. If it is not larger inside the interval, then
 | $1$ | $0.4496$ | $0.3943$ | $0.5000$ | at the ends |
 | $1.5$ | $0.4438$ | $1.2165$ | $0.6923$ | at $0$ |
 
-The rule $cX$ has the risk $c^2 + (1 - c)^2 \theta^2$. Its largest value on $[-m, m]$ is smallest for $c = \frac{m^2}{1 + m^2}$, and it is then $\frac{m^2}{1 + m^2}$, the fourth column. For $m = 0.5$ and $m = 1$ the program finds the largest risk at the ends. A grid is not a proof. George Casella and William Strawderman proved that $\delta_m$ is minimax exactly for $m \le 1.0567$ [@casellastrawderman1981]. For $m = 1.5$ the rule $\delta_m$ has a risk above $1$ at $\theta = 0$, more than $X$ itself (@fig:dcsn-bounded-mean). In @exr:dcsn-three-points a prior with a third point at $0$ gives a minimax value near $0.556$.
+The rule $cX$ has the risk $c^2 + (1 - c)^2 \theta^2$. Its largest value on $[-m, m]$ is smallest for $c = \frac{m^2}{1 + m^2}$, and it is then $\frac{m^2}{1 + m^2}$, the fourth column. For $m = 0.5$ and $m = 1$ the program finds the largest risk at the ends. George Casella and William Strawderman proved that $\delta_m$ is minimax exactly for $m \le 1.0567$ [@casellastrawderman1981]. For $m = 1.5$ the rule $\delta_m$ has a risk above $1$ at $\theta = 0$, more than $X$ itself (@fig:dcsn-bounded-mean). In @exr:dcsn-three-points a prior with a third point at $0$ gives a minimax value near $0.556$.
 
 ::: figure fig:dcsn-bounded-mean {fig=p7-dcsn-bounded-mean width=1.0 panels=2}
 (a) The rules $m \tanh(mx)$ for $m = 0.5$, $1$ and $1.5$. The dotted line is the rule $x$. (b) Their risks for $\lvert \theta \rvert \le m$. For $m = 0.5$ and $m = 1$ the risk is largest at the ends of the interval (points). For $m = 1.5$ it is largest at $0$.

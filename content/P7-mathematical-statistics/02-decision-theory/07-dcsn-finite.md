@@ -80,6 +80,6 @@ For an infinite $\Theta$ the statement needs limits of Bayes rules or measures w
 
 ::: check chk:dcsn-finite
 1. In @ex:dcsn-coin (a), find a prior for which the rules with $m = 2$ and $m = 3$ are both Bayes rules.
-2. Where in the picture are the rules with $S$-points on the upper right side of $S$? Which rule belongs to the point $(1, 1)$?
+2. Which rules belong to the corners on the upper right side of $S$ in @fig:dcsn-risk-set (a)? Is $(1, 1)$ a point of $S$?
 3. Two laws $P_1 \ne P_2$ have disjoint supports. What are $S$, $V$ and the least favorable priors for the loss $0$ or $1$?
 :::

@@ -37,9 +37,7 @@ Let $X_1, \ldots, X_n$ be a sample from $N(\theta, \sigma^2)$ with $\theta \in \
 
 *Finite risk functions are continuous.* Let a rule have a finite risk for all $\theta$. Its risk is
 $$ R(\theta) = \int_{\mathbb{R}} h(\theta, x) \, \varphi_0(x - \theta) \, dx , \qquad h(\theta, x) = \int (a - \theta)^2 \, \delta'(x, da) . $$
-Fix numbers $b < c$, and let $\theta \in [b, c]$. For real $x$ we have $e^{\theta x} \le e^{bx} + e^{cx}$, so there is a constant $C$ that depends only on $b$ and $c$ with
-$$ \varphi_0(x - \theta) \le C \, (\varphi_0(x - b) + \varphi_0(x - c)) . $$ {#eq:dcsn-normal-dominated}
-Also $(a - \theta)^2 \le 2 (a - b)^2 + 2 (c - b)^2$, and the same holds with $c$ in place of $b$ in the first term. So the integrand is at most
+Fix numbers $b < c$, and let $\theta \in [b, c]$. For real $x$ we have $e^{\theta x} \le e^{bx} + e^{cx}$, so there is a constant $C$ that depends only on $b$ and $c$ with $\varphi_0(x - \theta) \le C \, (\varphi_0(x - b) + \varphi_0(x - c))$. Also $(a - \theta)^2 \le 2 (a - b)^2 + 2 (c - b)^2$, and the same holds with $c$ in place of $b$ in the first term. So the integrand is at most
 $$ C \, \big( 2 h(b, x) + 2 (c - b)^2 \big) \varphi_0(x - b) + C \, \big( 2 h(c, x) + 2 (c - b)^2 \big) \varphi_0(x - c) , $$
 which is integrable, since $R(b)$ and $R(c)$ are finite. For almost every $x$ the function $h(\cdot, x)$ is a polynomial in $\theta$, so the integrand is continuous in $\theta$. By dominated convergence (@thm:mct-dominated) $R$ is continuous on $[b, c]$.
 

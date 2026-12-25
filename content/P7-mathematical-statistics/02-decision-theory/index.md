@@ -16,11 +16,9 @@ The chapter also has a surprise. For the means of three or more normal variables
 
 After this chapter you can:
 
-- describe an estimate or a test as a decision rule, and compute its risk;
-- replace a rule by a better one that uses only a sufficient statistic;
+- compute the risk of an estimate or a test, and improve it with a sufficient statistic;
 - find a Bayes rule from the posterior law, and say when it is admissible;
-- prove that a rule is minimax with one prior or with a sequence of priors;
-- prove that the mean of normal data is admissible in one dimension;
+- prove with priors that a rule is minimax or admissible;
 - compute the risk of a shrinkage rule with Stein's identity, and use such a rule on data;
 - draw the risk set of a test between two laws, and read off a minimax rule;
 - find the best equivariant estimator of a location parameter;

@@ -80,10 +80,6 @@ So $\kappa_\delta$ is a randomized rule for the problem with the data $T$, and i
 
 This is the [[rao-blackwell-theorem|Rao-Blackwell theorem]] in its general form. If the risk of $\delta$ is finite at $\theta$ and $\delta(X)$ is not almost surely a function of $T$ under $P_\theta$, then $\eta(T)$ is strictly better at this $\theta$.
 
-::: example ex:dcsn-absolute-loss (One observation or the mean)
-Let $X_1, \ldots, X_n$ be a sample from $N(\theta, 1)$ with $n \ge 2$, and let $\delta = X_1$. The sum is sufficient, and by symmetry $E_\theta(X_i \mid \sum_j X_j)$ is the same for all $i$, so it is $\bar X$. The theorem says that $\bar X$ is at least as good as $X_1$ for each loss $\phi(a - \theta)$ with a convex $\phi \ge 0$, all at one time. For the absolute loss the risks are $E \lvert Z \rvert = \sqrt{2/\pi} = 0.798$ and $0.798/\sqrt n$, where $Z$ has the law $N(0, 1)$ and $\pi$ is the number.
-:::
-
 Convexity is needed. Let $X = \pm 1$ with the chance $\frac12$ each be the only law, and let the loss be $0$ for $\lvert a \rvert \ge 1$ and $1$ otherwise. The rule $X$ has the risk $0$. A constant statistic is sufficient here, and the mean $\eta = 0$ has the risk $1$.
 
 ## Every loss: sufficiency is enough
