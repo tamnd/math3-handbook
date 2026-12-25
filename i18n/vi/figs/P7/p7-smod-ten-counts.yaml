@@ -1,0 +1,7 @@
+# The labels of figs/P7/p7-smod-ten-counts.py in Vietnamese.
+'(a)~the data': '(a)~dữ liệu'
+'(b)~new counts': '(b)~số đếm mới'
+'(c)~new counts': '(c)~số đếm mới'
+'(d)~new counts': '(d)~số đếm mới'
+alt:
+  p7-smod-ten-counts: "Bốn biểu đồ cột, mỗi biểu đồ có mười số đếm với tổng 36. Biểu đồ đầu cho thấy dữ liệu 4, 2, 5, 3, 6, 1, 4, 3, 5, 3. Ba biểu đồ còn lại cho thấy các số đếm mới: 4, 5, 3, 3, 5, 3, 4, 4, 4, 1; rồi 5, 2, 6, 2, 2, 3, 7, 2, 2, 5; rồi 1, 2, 7, 5, 3, 1, 5, 4, 5, 3."
