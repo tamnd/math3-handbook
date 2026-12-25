@@ -34,7 +34,7 @@ Let $\sigma$ be the sentence of @thm:cstr-recognition, and let $\sigma^+$ be the
 
 Why does this not give $\Sigma^1_1$? The word "well-founded" costs a quantifier over reals. Without it, $(\omega, E_z)$ could be a false stage with an infinite decreasing sequence of "ordinals", and such a structure can say wrong things about its reals.
 
-## A set that is too simple to be so bad
+## A simple set that behaves badly
 
 ::: proposition prop:dsdt-l-bad-set (A simple set that is not measurable)
 Assume $\mathbf{V} = \mathbf{L}$. Then there is a $\Delta^1_2$ set $A \subseteq \mathcal{C}$ that is not measurable and does not have the property of Baire.
