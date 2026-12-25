@@ -99,5 +99,5 @@ For $N = 1032247 = 1019 \cdot 1013$ and $a = 2$, the order of 2 is $1018 = 2 \cd
 ::: check chk:rsac-factoring
 1. In @ex:rsac-sieve, why is the prime 13 left out of the factor base?
 2. Which of the three relations of @ex:rsac-sieve has the vector $(0, 0, 0, 1, 1)$, and why is the exponent of 3 even there?
-3. For $N = 1032247$, would a unit $a$ with order $1018$ modulo 1019 and order $509$ modulo 1013 be good?
+3. For $N = 1032247$, would a unit $a$ with order $1018$ modulo 1019 and order $253 = 11 \cdot 23$ modulo 1013 be good?
 :::
