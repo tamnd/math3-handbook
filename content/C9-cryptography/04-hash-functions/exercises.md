@@ -72,7 +72,7 @@ Let $(\mathrm{Mac}, \mathrm{Vrfy})$ be an existentially unforgeable code with th
 ::: exercise exr:hmsg-encrypt-and-mac {level=2}
 In encrypt-and-MAC the sender sends $\mathrm{Enc}(k_E, m)$ and $\mathrm{Mac}_{k_M}(m)$.
 
-1. Let the code be deterministic, as HMAC is. Give an adversary in the game with chosen plaintexts that has advantage $\frac12$, whatever the cipher.
+1. Let the code be deterministic and existentially unforgeable, as HMAC is. Give an adversary in the game with chosen plaintexts whose advantage is $\frac12$ less a negligible amount, whatever the cipher.
 2. Let $(\mathrm{Mac}, \mathrm{Vrfy})$ be an existentially unforgeable code. Show that $\mathrm{Mac}'_k(m) = b \,\|\, \mathrm{Mac}_k(m)$, with $b$ the first bit of $m$, is existentially unforgeable too. What does encrypt-and-MAC with this code show to an eavesdropper?
 :::
 
