@@ -20,7 +20,7 @@ title: Summary
 | $X_{\setminus i}$ | the list of all variables except $X_i$ | @sec:shea-han |
 | $h_k$, $g_k$ | the mean entropy per variable of $k$ variables, without and with the others as a condition | @sec:shea-han |
 | $A_S$ | the projection of a set $A$ of vectors on the coordinates in $S$ | @sec:shea-shearer |
-| $\hom(F, G)$ | the number of homomorphisms from $F$ to $G$ | @sec:shea-triangles |
+| $\hom(F, G)$ | the number of maps from the vertices of $F$ to the vertices of $G$ that send edges to edges | @sec:shea-triangles |
 | $\rho(F)$ | the least total weight of a fractional edge cover of $F$ | @sec:shea-triangles |
 | $i(G)$ | the number of independent sets of $G$ | @sec:shea-kahn |
 | $N(v)$ | the set of the neighbours of $v$ | @sec:shea-kahn |
