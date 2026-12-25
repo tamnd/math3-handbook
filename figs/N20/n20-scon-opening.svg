@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.59pt" height="128.81pt" viewBox="0 0 357.59 128.81">
 <!-- figure n20-scon-opening from figs/N20/n20-scon-opening.py, function draw; fig:scon-opening -->
-<metadata id="m3-figure">{"name": "n20-scon-opening", "source": "figs/N20/n20-scon-opening.py", "function": "draw", "labels": ["fig:scon-opening"], "sha256": "9f41608701a95acc4d1e76e073ce2ad4a6d8787eafe813dc751896096af657f6"}</metadata>
+<metadata id="m3-figure">{"name": "n20-scon-opening", "source": "figs/N20/n20-scon-opening.py", "function": "draw", "labels": ["fig:scon-opening"], "sha256": "9f41608701a95acc4d1e76e073ce2ad4a6d8787eafe813dc751896096af657f6", "alt": "Three quarter planes, each with a straight diagonal from the origin. In (a) a curve starts at the point (0.64, 0) of the horizontal axis, at a right angle, and ends at (1, 1) on the diagonal. In (b) such a curve starts at (0.31, 0), comes near to the diagonal early and ends at (1, 1). In (c) a curve starts at (0.6, 0), bends toward the diagonal and stays below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

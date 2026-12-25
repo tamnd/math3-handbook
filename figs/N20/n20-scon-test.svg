@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.78pt" height="186.81pt" viewBox="0 0 318.78 186.81">
 <!-- figure n20-scon-test from figs/N20/n20-scon-test.py, function draw; fig:scon-test -->
-<metadata id="m3-figure">{"name": "n20-scon-test", "source": "figs/N20/n20-scon-test.py", "function": "draw", "labels": ["fig:scon-test"], "sha256": "cc6301711bd4ca01813710ee4c330d8eb9d2eb86228722c90f610282784d89d2"}</metadata>
+<metadata id="m3-figure">{"name": "n20-scon-test", "source": "figs/N20/n20-scon-test.py", "function": "draw", "labels": ["fig:scon-test"], "sha256": "cc6301711bd4ca01813710ee4c330d8eb9d2eb86228722c90f610282784d89d2", "alt": "The horizontal axis is the dimension n from 3 to 10. A straight line has dots at the heights 1 to 8, and a parabola starts at 0 and has dots at the whole n. The line is higher for n up to 7. They cross at 7.83, marked by a dashed line, and from n = 8 on the parabola is higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

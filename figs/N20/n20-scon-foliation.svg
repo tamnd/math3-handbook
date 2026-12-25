@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.88pt" height="231.67pt" viewBox="0 0 230.88 231.67">
 <!-- figure n20-scon-foliation from figs/N20/n20-scon-foliation.py, function draw; fig:scon-foliation -->
-<metadata id="m3-figure">{"name": "n20-scon-foliation", "source": "figs/N20/n20-scon-foliation.py", "function": "draw", "labels": ["fig:scon-foliation"], "sha256": "2608a7010c333e3d3b0009b0004872308821804e1342f9d495be24e7c724be12"}</metadata>
+<metadata id="m3-figure">{"name": "n20-scon-foliation", "source": "figs/N20/n20-scon-foliation.py", "function": "draw", "labels": ["fig:scon-foliation"], "sha256": "2608a7010c333e3d3b0009b0004872308821804e1342f9d495be24e7c724be12", "alt": "A quarter plane with the diagonal from the origin. Below it six curves start on the horizontal axis at a right angle and bend toward the diagonal without meeting it or each other. Six mirror images start on the vertical axis above the diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

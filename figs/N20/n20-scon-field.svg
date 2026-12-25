@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.99pt" height="236.28pt" viewBox="0 0 234.99 236.28">
 <!-- figure n20-scon-field from figs/N20/n20-scon-field.py, function draw; fig:scon-field -->
-<metadata id="m3-figure">{"name": "n20-scon-field", "source": "figs/N20/n20-scon-field.py", "function": "draw", "labels": ["fig:scon-field"], "sha256": "6760b9f925e5e5b9f3579a424c768733046bf06528b2ee9e195c229079eb89fa"}</metadata>
+<metadata id="m3-figure">{"name": "n20-scon-field", "source": "figs/N20/n20-scon-field.py", "function": "draw", "labels": ["fig:scon-field"], "sha256": "6760b9f925e5e5b9f3579a424c768733046bf06528b2ee9e195c229079eb89fa", "alt": "A quarter plane with the diagonal from the origin. Small arrows of the same length point to the right near the horizontal axis, down near the vertical axis, and at a right angle to the diagonal on the diagonal, from the upper region E to the lower one. The lower region has one color, the upper one another, and both are palest near the diagonal and darkest near the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

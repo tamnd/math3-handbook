@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.38pt" height="134.69pt" viewBox="0 0 339.38 134.69">
 <!-- figure n20-scon-cone from figs/N20/n20-scon-cone.py, function draw; fig:scon-cone -->
-<metadata id="m3-figure">{"name": "n20-scon-cone", "source": "figs/N20/n20-scon-cone.py", "function": "draw", "labels": ["fig:scon-cone"], "sha256": "deb246de824905f25e5ed592ddd35468463d5daa094a3ee79e771a4b04cd7af5"}</metadata>
+<metadata id="m3-figure">{"name": "n20-scon-cone", "source": "figs/N20/n20-scon-cone.py", "function": "draw", "labels": ["fig:scon-cone"], "sha256": "deb246de824905f25e5ed592ddd35468463d5daa094a3ee79e771a4b04cd7af5", "alt": "Two panels. (a) A quarter plane with the coordinates |x| and |y|. The cone is the diagonal, and it meets the quarter of the unit circle at a marked point. The region above the diagonal is shaded and has the letter E. (b) Two circles of the same radius 1 over the root of 2, one in the plane of x and one in the plane of y."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -25,7 +25,7 @@ $$ \lVert (\varphi_t)_\# V_E \rVert(K) = P(F; K) \ge P(E; K) = \lVert V_E \rVert
 The left side has a minimum at $t = 0$, so its derivative $\delta V_E(X)$ is $0$.
 :::
 
-We used only the competitors $\varphi_t(E)$. A cut through a corner is a different kind of competitor. So a stationary boundary need not be a minimizer: for the cross of @ex:mnsr-cross the varifold is stationary by @ex:vrfd-rays.
+We used only the competitors $\varphi_t(E)$. A cut through a corner is not of this form. So a stationary boundary need not be a minimizer: for the cross of @ex:mnsr-cross the varifold is stationary by @ex:vrfd-rays.
 
 ## Two kinds of excess
 
