@@ -87,7 +87,7 @@ The **Dupin indicatrix** of $S$ at $\mathbf{p}$ is the set of $\mathbf{w} \in T_
 ::: lean def:gmap-dupin
 :::
 
-::: proposition prop:gmap-dupin (The shape of the indicatrix)
+::: proposition prop:gmap-dupin (The shape of the indicatrix) {lean="none: this library has only the planar point and the distances on the rays, not the shapes of parts 1 to 3"}
 Write $\mathbf{w} = \xi\,\mathbf{e}_1 + \eta\,\mathbf{e}_2$ in principal directions. Then the indicatrix is the set $k_1\xi^2 + k_2\eta^2 = \pm 1$, and:
 
 1. at an elliptic point it is an ellipse with the semi-axes $1/\sqrt{\lvert k_1 \rvert}$ and $1/\sqrt{\lvert k_2 \rvert}$ along the principal directions;
@@ -100,9 +100,6 @@ For a unit vector $\mathbf{T}$ with $k_n(\mathbf{T}) \ne 0$, the indicatrix meet
 
 ::: proof
 By @thm:gmap-euler, $II(\xi\mathbf{e}_1 + \eta\mathbf{e}_2) = k_1\xi^2 + k_2\eta^2$. At an elliptic point $k_1$ and $k_2$ have one sign, so one of the two equations has no solution and the other is an ellipse. At a hyperbolic point the two equations give hyperbolas with the asymptotes $k_1\xi^2 + k_2\eta^2 = 0$, the asymptotic directions of @prop:gmap-asymptotic. At a parabolic point, say $k_2 = 0 \ne k_1$, the set is $\xi = \pm 1/\sqrt{\lvert k_1 \rvert}$. At a planar point $II = 0$. Finally $II(r\mathbf{T}) = r^2 k_n(\mathbf{T})$, which is $\pm 1$ for $r = 1/\sqrt{\lvert k_n(\mathbf{T}) \rvert}$.
-:::
-
-::: lean prop:gmap-dupin
 :::
 
 The indicatrix has a direct meaning. By @eq:gmap-height, a plane parallel to $T_{\mathbf{p}}S$ at the small height $\varepsilon$ cuts $S$ near $\mathbf{p}$ in a curve close to the set $\frac12 II_{\mathbf{p}}(\mathbf{w}) = \varepsilon$. This is the indicatrix scaled by $\sqrt{2\lvert\varepsilon\rvert}$, the part with $+1$ when $\varepsilon > 0$ and the part with $-1$ when $\varepsilon < 0$. So the indicatrix is the shape of the thin slices of the surface parallel to its tangent plane, as in @fig:gmap-dupin.

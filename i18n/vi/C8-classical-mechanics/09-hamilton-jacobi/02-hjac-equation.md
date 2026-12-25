@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Hamilton-Jacobi"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/02-hjac-equation.md
-source_hash: "6c96b1bb"
+source_hash: "b9ed638c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Nếu $H$ không phụ thuộc $t$, phương trình dừng cho một hàm $S(q)$
 $$ H\Bigl( q, \frac{\partial S}{\partial q} \Bigr) = E . $$ {#eq:hjac-stationary}
 :::
 
+::: lean def:hjac-equation
+:::
+
 Nếu $S(q)$ là nghiệm của @eq:hjac-stationary, thì $S(q) - Et$ là nghiệm của @eq:hjac-time. Trong cơ học các động lượng thường xuất hiện trong $H$ dưới dạng bình phương, và khi đó phương trình không tuyến tính. Chỉ các đạo hàm của $S$ xuất hiện. Vậy cùng với $S$, hàm $S + c$ cũng là một nghiệm với mỗi hằng số $c$.
 
 Với $H = \frac1{2m}\lvert p \rvert^2 + U(q)$ trong $\mathbb{R}^3$, phương trình dừng nói rằng $\lvert \nabla S \rvert^2 = 2m(E - U)$.
@@ -28,6 +31,9 @@ Một **tích phân đầy đủ** của @eq:hjac-time là một hàm trơn $S(q
 $$ \det\Bigl( \frac{\partial^2S}{\partial q^i\,\partial P_j} \Bigr) \ne 0 . $$ {#eq:hjac-complete}
 Một tích phân đầy đủ của phương trình dừng là một hàm trơn $S(q, P)$ với @eq:hjac-complete và với một hàm $K$ sao cho
 $$ H\Bigl( q, \frac{\partial S}{\partial q}(q, P) \Bigr) = K(P) . $$ {#eq:hjac-kp}
+:::
+
+::: lean def:hjac-complete-integral
 :::
 
 - Hằng số cộng không phải là một trong $n$ tham số. Nếu $S = S_0 + P_n$, trong đó $S_0$ không phụ thuộc $P_n$, thì một cột của ma trận là $0$.
@@ -45,6 +51,9 @@ Khi đó $q(t)$ và $p(t) = \frac{\partial S}{\partial q}(q(t), P, t)$ là nghi�
 2. Cho $(q_0, P, t_0)$ là một điểm mà $S$ xác định, và cho $p_0 = \frac{\partial S}{\partial q}(q_0, P, t_0)$. Khi đó chuyển động với $q(t_0) = q_0$ và $p(t_0) = p_0$ thỏa mãn @eq:hjac-jacobi với $t$ gần $t_0$, với các hằng số $Q^i$.
 3. Cho $S(q, P)$ là một tích phân đầy đủ của phương trình dừng với $K(P)$. Khi đó các ánh xạ chính tắc do $S$ sinh ra mang $H$ tới $K(P)$. Dọc theo mỗi chuyển động $P$ không đổi, và
 $$ \frac{\partial S}{\partial P_i}(q(t), P) = Q^i(0) + \frac{\partial K}{\partial P_i}(P)\,t . $$ {#eq:hjac-jacobi-stationary}
+:::
+
+::: lean thm:hjac-jacobi
 :::
 
 Bạn chứng minh điều này trong @exr:hjac-jacobi. Ý tưởng là @prop:hjac-time: hàm Hamilton mới là $H + \partial S/\partial t = 0$, nên mọi tọa độ mới đều không đổi. Trong phần 3 nó là $K(P)$. Khi đó các phương trình mới là $P' = 0$ và $Q' = \partial K/\partial P$.

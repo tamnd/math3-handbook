@@ -1,7 +1,7 @@
 ---
 title: Tính đủ
 source: content/P2-statistics/03-point-estimation/05-pest-sufficiency.md
-source_hash: "fe11ae74"
+source_hash: "27e3489c"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Biểu thức này không phụ thuộc vào $\lambda$, nên $T$ đủ. Khi bi�
 
 Tính một phân phối có điều kiện tốn công. Định lý tiếp theo tìm các thống kê đủ chỉ bằng cách nhìn vào hàm khối xác suất hoặc hàm mật độ đồng thời.
 
-::: theorem thm:pest-factorization (Định lý phân tích nhân tử)
+::: theorem thm:pest-factorization (Định lý phân tích nhân tử) {lean="none: thư viện này chỉ có kết quả cho không gian mẫu hữu hạn, chưa có cho không gian đếm được hay các hàm mật độ"}
 Cho mô hình có các hàm khối xác suất $f(x; \theta)$ trên một không gian mẫu đếm được. Một thống kê $T = t(X)$ đủ cho $\theta$ khi và chỉ khi có các hàm $g$ và $h$ với
 $$ f(x; \theta) = g\big(t(x); \theta\big) \, h(x) \qquad \text{với mọi } x \text{ và mọi } \theta . $$
 Điều tương tự đúng với một mô hình có các hàm mật độ $f(x; \theta)$ trên $\mathbb{R}^n$, với điều kiện đúng với hầu hết $x$.
@@ -55,9 +55,6 @@ không phụ thuộc vào $\theta$. Vậy $T$ đủ.
 Ngược lại, giả sử $T$ đủ, và cho $q(x) = P_\theta(X = x \mid T = t(x))$, như nhau với mọi $\theta$ mà $P_\theta(T = t(x)) > 0$. Đặt $g(s; \theta) = P_\theta(T = s)$ và $h(x) = q(x)$, với $h(x) = 0$ khi $P_\theta(T = t(x)) = 0$ với mọi $\theta$. Nếu $P_\theta(T = t(x)) > 0$ thì
 $$ f(x; \theta) = P_\theta(X = x, \ T = t(x)) = P_\theta(T = t(x)) \, q(x) = g(t(x); \theta) \, h(x) . $$
 Nếu $P_\theta(T = t(x)) = 0$ thì $f(x; \theta) = 0$ và $g(t(x); \theta) = 0$, nên cả hai vế bằng 0.
-:::
-
-::: lean thm:pest-factorization
 :::
 
 Với các hàm mật độ, chứng minh cần các phân phối có điều kiện khi biết những biến cố có xác suất 0, và ta không trình bày nó. Phép phân tích nhân tử cho phép ta đọc ra các thống kê đủ từ công thức của hàm mật độ đồng thời.

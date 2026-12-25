@@ -1,7 +1,7 @@
 ---
 title: Tích phân Gauss trong n chiều
 source: content/N2-multivariable-calculus/11-change-of-variables/06-cov-gaussian.md
-source_hash: "84307f72"
+source_hash: "e24cbcf5"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ \int_{\mathbb{R}^n} e^{-\lVert \mathbf{x} \rVert^2} \, d\mathbf{x} = \pi^{n/2
 
 Cho $A$ là một ma trận đối xứng cỡ $n \times n$. Dạng toàn phương $\mathbf{x} \cdot A\mathbf{x}$ là xác định dương nếu $\mathbf{x} \cdot A\mathbf{x} > 0$ với mọi $\mathbf{x} \ne \mathbf{0}$. Theo định lý phổ của A1 (@thm:spectral-real), $A = Q \Lambda Q^{\mathsf{T}}$ với một ma trận trực giao $Q$ và một ma trận chéo $\Lambda$ gồm các trị riêng $\lambda_1, \dots, \lambda_n$. Dạng toàn phương xác định dương khi và chỉ khi mọi $\lambda_i > 0$, và khi đó $\det A = \lambda_1 \cdots \lambda_n > 0$.
 
-::: proposition prop:gaussian-integral-rn (Tích phân Gauss trong $\mathbb{R}^n$)
+::: proposition prop:gaussian-integral-rn (Tích phân Gauss trong $\mathbb{R}^n$) {lean="none: thư viện này chỉ có trường hợp ma trận là bội dương của ma trận đơn vị, chưa có trường hợp ma trận xác định dương bất kỳ"}
 Cho $A$ là một ma trận đối xứng xác định dương cỡ $n \times n$. Khi đó
 $$ \int_{\mathbb{R}^n} e^{-\mathbf{x} \cdot A\mathbf{x}} \, d\mathbf{x} = \frac{\pi^{n/2}}{\sqrt{\det A}} . $$ {#eq:cov-gauss-rn}
 :::
@@ -32,9 +32,6 @@ $$ B^{\mathsf{T}} A B = \Lambda^{-1/2} Q^{\mathsf{T}} Q \Lambda Q^{\mathsf{T}} Q
 nên với $\mathbf{x} = B\mathbf{u}$ ta được $\mathbf{x} \cdot A\mathbf{x} = \mathbf{u} \cdot B^{\mathsf{T}} A B \mathbf{u} = \lVert \mathbf{u} \rVert^2$. Định thức của $Q$ bằng $\pm 1$, nên $|\det B| = 1/\sqrt{\lambda_1 \cdots \lambda_n} = 1/\sqrt{\det A}$. Theo @thm:linear-change-volume,
 $$ \int_{B(Q_a)} e^{-\mathbf{x} \cdot A\mathbf{x}} \, d\mathbf{x} = \frac{1}{\sqrt{\det A}} \int_{Q_a} e^{-\lVert \mathbf{u} \rVert^2} \, d\mathbf{u} . $$
 Các hình hộp bình hành $B(Q_a)$ lớn dần theo $a$ và lấp đầy $\mathbb{R}^n$. Mỗi hình nằm trong một hình lập phương $Q_b$, và mỗi hình lập phương $Q_b$ nằm trong một $B(Q_a)$ nào đó, vì $B$ và $B^{-1}$ làm thay đổi độ dài nhiều nhất với các hệ số $\lVert B \rVert$ và $\lVert B^{-1} \rVert$. Vậy khi $a \to \infty$, vế trái dần tới tích phân trên $\mathbb{R}^n$, và vế phải dần tới $\pi^{n/2} / \sqrt{\det A}$ theo @eq:cov-gauss-standard.
-:::
-
-::: lean prop:gaussian-integral-rn
 :::
 
 @fig:cov-ellipse-area cho thấy phép đổi biến với $n = 2$. Các tập mức của $\mathbf{x} \cdot A\mathbf{x}$ là các elip, với các trục dọc theo các vectơ riêng của $A$. Ánh xạ $B$ biến các đường tròn thành các elip đó, và hệ số $1/\sqrt{\det A}$ là diện tích của elip $\mathbf{x} \cdot A\mathbf{x} \le 1$ chia cho $\pi$.

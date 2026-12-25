@@ -1,7 +1,7 @@
 ---
 title: "Vật săn mồi và con mồi"
 source: content/N4-ordinary-differential-equations/11-phase-plane/04-phpl-lotka-volterra.md
-source_hash: "8301e841"
+source_hash: "609b81f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ H(x, y) = d x - c \log x + b y - a \log y . $$ {#eq:phpl-lv-integral}
 Dọc theo một nghiệm trong $Q$,
 $$ \frac{d}{dt} H = \Big( d - \frac{c}{x} \Big) x (a - b y) + \Big( b - \frac{a}{y} \Big) y (dx - c) = (dx - c)(a - by) + (by - a)(dx - c) = 0 . $$
 
-::: theorem thm:phpl-lotka-volterra (Các chu trình của Lotka và Volterra)
+::: theorem thm:phpl-lotka-volterra (Các chu trình của Lotka và Volterra) {lean="none: thư viện này chỉ có việc `H` không đổi dọc theo một nghiệm, chưa có việc các quỹ đạo là đóng"}
 Mọi quỹ đạo của @eq:phpl-lotka-volterra trong $Q$ khác $\mathbf{p}$ là một quỹ đạo đóng bao quanh $\mathbf{p}$, đó là đường mức của $H$ đi qua các điểm của nó. Nếu $(x, y)$ là một nghiệm tuần hoàn với chu kỳ $T$, thì
 $$ \frac1T \int_0^T x(t) \, dt = \frac{c}{d} , \qquad \frac1T \int_0^T y(t) \, dt = \frac{a}{b} . $$ {#eq:phpl-lv-averages}
 :::
@@ -37,9 +37,6 @@ Cho $\mathbf{x}$ là một nghiệm đi qua một điểm $\mathbf{q} \ne \mathb
 Vậy nghiệm trở lại nửa đường thẳng $\{ y = a/b , \, x > c/d \}$ sau khi rời khỏi nó. Trên nửa đường thẳng này $H(x, a/b) = \varphi(x) + \psi(a/b)$, và $\varphi$ tăng ngặt với $x > c/d$, nên mức $h$ gặp nửa đường thẳng tại một điểm. Do đó nghiệm trở lại cùng một điểm, và nó tuần hoàn theo @exr:exu-periodic. Trong mỗi miền, tập mức là một cung đi từ một nửa đường thẳng tới nửa đường thẳng kế tiếp, vì ở đó dọc theo cung $y$ là một hàm đơn điệu của $x$, và nghiệm chạy dọc theo toàn bộ cung. Vậy quỹ đạo là toàn bộ đường mức.
 
 Với các giá trị trung bình, chia phương trình thứ nhất cho $x$: $(\log x)' = a - b y$. Lấy tích phân trên một chu kỳ cho $0 = \log x(T) - \log x(0) = aT - b \int_0^T y \, dt$. Tương tự, $(\log y)' = -c + d x$ cho giá trị trung bình của $x$.
-:::
-
-::: lean thm:phpl-lotka-volterra
 :::
 
 ::: example ex:phpl-lv-numbers (Tính một chu trình)

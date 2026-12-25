@@ -12,7 +12,7 @@ A **geodesic polygon** is a simple region whose positively oriented boundary is 
 
 The interior angles lie in $(0, 2\pi)$, since the exterior angles lie in $(-\pi, \pi)$. A geodesic with unit speed has $\kappa_g = 0$ at each point, so along the sides of a geodesic polygon the first sum of @eq:lgb-gauss-bonnet is $0$.
 
-::: theorem thm:lgb-angle-sum (The angle sum of a geodesic polygon)
+::: theorem thm:lgb-angle-sum (The angle sum of a geodesic polygon) {lean="none: this library has only the step from the local Gauss-Bonnet formula, which is a hypothesis here"}
 Let $P$ be a geodesic polygon with $n$ vertices and the interior angles $\alpha_1, \dots, \alpha_n$. Then
 $$ \alpha_1 + \dots + \alpha_n = (n - 2)\pi + \iint_P K\,dA . $$ {#eq:lgb-angle-sum}
 In particular a geodesic triangle $T$ with the interior angles $\alpha$, $\beta$, $\gamma$ has $\alpha + \beta + \gamma = \pi + \iint_T K\,dA$.
@@ -20,9 +20,6 @@ In particular a geodesic triangle $T$ with the interior angles $\alpha$, $\beta$
 
 ::: proof
 The sides have $\kappa_g = 0$, so @thm:lgb-gauss-bonnet gives $\iint_P K\,dA + \sum_{i=1}^{n} (\pi - \alpha_i) = 2\pi$. Solve for the sum of the $\alpha_i$.
-:::
-
-::: lean thm:lgb-angle-sum
 :::
 
 So the sign of $K$ decides the sign of the difference. Where $K > 0$ the angles of a geodesic triangle add up to more than $\pi$, where $K < 0$ to less, and on a surface with $K = 0$ to exactly $\pi$. The angles and the curvature are intrinsic, so a surveyor who measures the angles of large triangles on the ground can find the total curvature of the land inside them without leaving it.
@@ -39,16 +36,13 @@ On the cylinder $\mathbf{x}(u, v) = (\cos u, \sin u, v)$ the coefficients are $E
 
 On a sphere of radius $r$ the curvature is the constant $1/r^2$, and the geodesics are the great circles. Then @thm:lgb-angle-sum turns into a formula for the area.
 
-::: theorem thm:lgb-girard (Girard's theorem)
+::: theorem thm:lgb-girard (Girard's theorem) {lean="none: this library has only the step from the angle sum of a geodesic triangle, which is a hypothesis here"}
 A geodesic triangle $T$ on a sphere of radius $r$ with the interior angles $\alpha$, $\beta$, $\gamma$ has the area
 $$ A(T) = r^2\,(\alpha + \beta + \gamma - \pi) . $$ {#eq:lgb-girard}
 :::
 
 ::: proof
 By @thm:lgb-angle-sum, $\alpha + \beta + \gamma - \pi = \iint_T r^{-2}\,dA = A(T)/r^2$.
-:::
-
-::: lean thm:lgb-girard
 :::
 
 The number $\alpha + \beta + \gamma - \pi$ is the [spherical excess]{.idx} of the triangle. The theorem has a second proof that uses no curvature at all, and @fig:lgb-girard shows it. Two great half-circles from a point $\mathbf{p}$ to the opposite point $-\mathbf{p}$ cut the sphere into two [lunes]{.idx}. A lune with the angle $\alpha$ at its corners has the area $2\alpha r^2$. Indeed a rotation about the axis through $\mathbf{p}$ moves lunes onto lunes with the same angle, so the area of a lune is proportional to $\alpha$. For $\alpha = \pi$ the lune is a hemisphere, with the area $2\pi r^2$.

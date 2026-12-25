@@ -1,7 +1,7 @@
 ---
 title: Phạm trù Kleisli và phạm trù Eilenberg-Moore
 source: content/F6-category-theory/08-monads/04-mnd-kleisli.md
-source_hash: "9860b141"
+source_hash: "aed92bcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,14 +103,11 @@ Cố định một đơn tử $T$ trên $\mathcal{C}$. Xét mọi phép liên h�
 Phép liên hợp Kleisli, phép liên hợp Eilenberg-Moore và một phép liên hợp $F \dashv G$ có cùng đơn tử $T$, được nối với nhau bởi hai hàm tử so sánh. Ba phép liên hợp $F_T \dashv G_T$, $F \dashv G$ và $F^T \dashv U^T$ đều có đơn tử $T$ trên $\mathcal{C}$. Hàm tử so sánh $L$ đi từ phạm trù Kleisli $\mathcal{C}_T$ đến $\mathcal{D}$, và hàm tử so sánh $K$ đi từ $\mathcal{D}$ đến phạm trù Eilenberg-Moore $\mathcal{C}^T$. Chúng thỏa $L \circ F_T = F$, $G \circ L = G_T$, $K \circ F = F^T$ và $U^T \circ K = G$. Chương trình kiểm tra bốn đẳng thức này cho đơn tử maybe, với $\mathcal{D}$ là phạm trù các tập có điểm gốc, trên mọi vật và mọi cấu xạ giữa các tập có nhiều nhất $3$ điểm.
 :::
 
-::: theorem thm:mnd-initial-terminal (Kleisli là đầu và Eilenberg-Moore là cuối)
+::: theorem thm:mnd-initial-terminal (Kleisli là đầu và Eilenberg-Moore là cuối) {lean="none: thư viện này có hàm tử so sánh, nhưng chưa có tính duy nhất và chưa có hàm tử từ phạm trù Kleisli"}
 Cho $F \dashv G$ là một phép liên hợp với đơn vị $\eta$, đối đơn vị $\varepsilon$ và đơn tử $T$, trong đó $F \colon \mathcal{C} \to \mathcal{D}$.
 
 1. Có đúng một hàm tử $K \colon \mathcal{D} \to \mathcal{C}^T$ với $U^T \circ K = G$ và $K \circ F = F^T$. Đó là $K(Y) = (G(Y), G(\varepsilon_Y))$ và $K(h) = G(h)$.
 2. Có đúng một hàm tử $L \colon \mathcal{C}_T \to \mathcal{D}$ với $G \circ L = G_T$ và $L \circ F_T = F$. Đó là $L(X) = F(X)$ và $L(f) = \varepsilon_{F(Y)} \circ F(f)$ với $f \colon X \to T(Y)$.
-:::
-
-::: lean thm:mnd-initial-terminal
 :::
 
 Hàm tử $K$ là **hàm tử so sánh** của phép liên hợp.

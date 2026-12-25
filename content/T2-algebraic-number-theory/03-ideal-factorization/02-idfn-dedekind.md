@@ -36,7 +36,7 @@ By the same theorem of A7, each nonzero [[fractional-ideal|fractional ideal]] $\
 $$ \mathfrak{a} = \prod_{\mathfrak{p}} \mathfrak{p}^{v_{\mathfrak{p}}(\mathfrak{a})} $$ {#eq:idfn-factorization}
 with exponents in $\mathbb{Z}$, almost all of them $0$. For $\alpha \in K$, $\alpha \neq 0$, we write $v_{\mathfrak{p}}(\alpha)$ for the exponent $v_{\mathfrak{p}}(\alpha\mathcal{O}_K)$. In $\mathbb{Z}[\sqrt{-26}]$, for example, @eq:idfn-27 gives $v_{\mathfrak{q}}(3) = 1$ and $v_{\mathfrak{q}}(\beta) = 3$ and $v_{\mathfrak{q}}(\beta') = 0$. So $v_{\mathfrak{q}}(\beta/3) = 2$ and $v_{\mathfrak{q}'}(\beta/3) = -1$, and $\beta/3$ is not an integer.
 
-::: proposition prop:idfn-divides (Containing is dividing)
+::: proposition prop:idfn-divides (Containing is dividing) {lean="none: this library has it only for integral ideals, not for fractional ideals"}
 For nonzero fractional ideals $\mathfrak{a}$ and $\mathfrak{b}$ of $\mathcal{O}_K$ the following are equivalent:
 
 1. $\mathfrak{a} \subseteq \mathfrak{b}$;

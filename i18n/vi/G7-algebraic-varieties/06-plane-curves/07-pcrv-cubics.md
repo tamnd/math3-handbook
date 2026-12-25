@@ -1,7 +1,7 @@
 ---
 title: "Đường bậc ba"
 source: content/G7-algebraic-varieties/06-plane-curves/07-pcrv-cubics.md
-source_hash: "ec7593e6"
+source_hash: "ed256cc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,16 +17,13 @@ $$ F = \tfrac{3}{4}uv^2 + \tfrac{1}{4}u^3 + z^3 . $$
 Với $u = -\frac{4}{3}w$ biểu thức này trở thành $F = -\bigl(v^2w - z^3 + \frac{16}{27}w^3\bigr)$. Vậy đường cong là $v^2w = z^3 - \frac{16}{27}w^3$. Điểm uốn đã dời ra vô cực.
 :::
 
-::: theorem thm:pcrv-cubics (Dạng chuẩn của các đường bậc ba)
+::: theorem thm:pcrv-cubics (Dạng chuẩn của các đường bậc ba) {lean="none: thư viện này chỉ có một chiều của tiêu chuẩn trơn, chưa có dạng chuẩn"}
 Cho $\operatorname{char} k \ne 2, 3$. Cho $F$ là một đường bậc ba bất khả quy.
 
 1. Sau một phép đổi tọa độ xạ ảnh và một phép nhân với hằng số,
 $$ F = y^2z - x^3 - axz^2 - bz^3 \qquad \text{với } a, b \in k . $$ {#eq:pcrv-normal-cubic}
 2. Với mọi $a, b \in k$ dạng @eq:pcrv-normal-cubic là bất khả quy. Nó trơn khi và chỉ khi $4a^3 + 27b^2 \ne 0$.
 3. Một đường bậc ba bất khả quy không trơn có đúng một điểm kỳ dị, là một điểm nút hoặc một điểm lùi. Nếu đó là một điểm nút thì $F$ trở thành $y^2z - x^3 - x^2z$ sau một phép đổi tọa độ và một phép nhân với hằng số. Nếu đó là một điểm lùi thì $F$ trở thành $y^2z - x^3$ theo cách này.
-:::
-
-::: lean thm:pcrv-cubics
 :::
 
 @fig:pcrv-cubics cho thấy các hình dạng thực có thể có.

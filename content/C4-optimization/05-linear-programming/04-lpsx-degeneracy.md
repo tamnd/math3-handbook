@@ -10,6 +10,9 @@ title: Degeneracy and cycling
 A basic feasible solution $x$ of the basis $B$ is a **degenerate basic feasible solution** if $x_{B(i)} = 0$ for some $i$, that is, if $x$ has fewer than $m$ positive entries.
 :::
 
+::: lean def:lpsx-degenerate
+:::
+
 At a degenerate $x$ more than $n - m$ of the constraints $x_j \ge 0$ are active. Then several bases can name the same point: any $m$ independent columns that contain the columns of the positive entries give a basis with the basic solution $x$. Geometrically, more hyperplanes pass through the vertex than its dimension needs. @fig:lpsx-degenerate shows this in the plane and in space.
 
 ::: figure fig:lpsx-degenerate {fig=c4-lpsx-degenerate width=0.95}
@@ -45,6 +48,9 @@ The cost never moves from $0$, while the optimal value is $-\frac54$, at the poi
 
 ::: definition def:lpsx-bland (Bland's rule)
 **Bland's rule** chooses the entering variable $x_s$ with the smallest index $s$ among those with $\bar c_s < 0$. In the ratio test it chooses, among the rows that attain the minimum, the row whose basic variable has the smallest index.
+:::
+
+::: lean def:lpsx-bland
 :::
 
 The rule is due to R. Bland [@bland1977]. It is the rule of steps 2 and 4 of @alg:lpsx-tableau with the smallest index in both places. On Beale's example it makes the same first three pivots as Dantzig's rule. At the fourth basis it brings in $x_1$, where Dantzig's rule brings in $x_7$, and it ends after six pivots at the optimal point.

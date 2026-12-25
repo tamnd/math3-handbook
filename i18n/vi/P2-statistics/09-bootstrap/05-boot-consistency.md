@@ -1,7 +1,7 @@
 ---
 title: Vì sao bootstrap hoạt động
 source: content/P2-statistics/09-bootstrap/05-boot-consistency.md
-source_hash: "84d5f4fc"
+source_hash: "088b2535"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Hàm phân phối thật của $\sqrt n(\bar X_n - 1)$ với phân phối mũ c�
 
 Cho $X_1, \dots, X_n$ có phân phối đều trên $(0, \theta)$. Giá trị lớn nhất $X_{(n)}$ ước lượng $\theta$, và sai số $\theta - X_{(n)}$ của nó có bậc $\frac1n$ (Chương 3). Bản sao bootstrap của sai số là $X_{(n)} - X_{(n)}^*$, trong đó $X_{(n)}^*$ là giá trị lớn nhất của một mẫu lấy lại.
 
-::: theorem thm:boot-max-fails (Bootstrap của giá trị lớn nhất thất bại)
+::: theorem thm:boot-max-fails (Bootstrap của giá trị lớn nhất thất bại) {lean="none: thư viện này chỉ có xác suất để mẫu lặp lại giữ giá trị lớn nhất, chưa có sự so sánh với luật thật"}
 Cho $X_1, \dots, X_n$ là i.i.d. có phân phối đều trên $(0, \theta)$. Với mọi mẫu có các giá trị phân biệt,
 $$ P^*\big( X_{(n)}^* = X_{(n)} \big) = 1 - \Big( 1 - \frac1n \Big)^n \ge 1 - e^{-1} , $$
 và xác suất này tiến tới $1 - e^{-1} \approx 0.632$. Phân phối thật của $n(\theta - X_{(n)})$ không có nguyên tử: với $0 \le t \le n\theta$,
@@ -66,9 +66,6 @@ Vậy hàm phân phối bootstrap của $n(X_{(n)} - X_{(n)}^*)$ khác hàm phâ
 Mẫu lấy lại bỏ sót giá trị dữ liệu lớn nhất khi và chỉ khi không chỉ số nào trong $n$ chỉ số độc lập $J_j$ trỏ tới nó. Mỗi chỉ số bỏ sót nó với xác suất $1 - \frac1n$, nên $P^*(X_{(n)}^* < X_{(n)}) = (1 - \frac1n)^n$. Vì $\ln(1 - u) \le -u$, ta có $(1 - \frac1n)^n \le e^{-1}$, và @lem:clt-exp-limit với $c_n = -1$ cho giới hạn $e^{-1}$.
 
 Với phân phối thật, $n(\theta - X_{(n)}) > t$ khi và chỉ khi mọi $X_i < \theta - \frac tn$. Điều này có xác suất $(1 - \frac{t}{n\theta})^n$, và @lem:clt-exp-limit với $c_n = -\frac t\theta$ cho giới hạn. Tại $t = 0$, hàm phân phối thật bằng 0, trong khi hàm phân phối bootstrap bằng $P^*(X_{(n)}^* = X_{(n)}) \ge 1 - e^{-1}$.
-:::
-
-::: lean thm:boot-max-fails
 :::
 
 @fig:boot-max cho thấy bước nhảy tại 0 với một mẫu.

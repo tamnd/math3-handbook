@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ không giãn và bao Moreau"
 source: content/C4-optimization/10-proximal-methods/03-prox-moreau.md
-source_hash: "8e711374"
+source_hash: "252e46ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một ánh xạ $T \colon \mathbb{R}^n \to \mathbb{R}^n$ là **không giãn** kh
 $$ \lVert Tx - Ty \rVert^2 \le \langle Tx - Ty, x - y \rangle \qquad \text{for all } x, y \in \mathbb{R}^n . $$ {#eq:prox-firmly}
 :::
 
+::: lean def:prox-firmly-nonexpansive
+:::
+
 Một ánh xạ không giãn là một [[lipschitz-map|ánh xạ Lipschitz]] với hằng số $1$. Một [[contraction|ánh xạ co]] (@def:cmap-contraction) có hằng số nhỏ hơn $1$ nên có đúng một điểm bất động (@thm:cmap-banach). Một ánh xạ không giãn có thể không có điểm bất động nào ($x \mapsto x + 1$) hoặc có nhiều điểm bất động (ánh xạ đồng nhất), nên định lý Banach không áp dụng được ở đây.
 
 Một ánh xạ không giãn chặt thì không giãn: theo bất đẳng thức Cauchy-Schwarz, @eq:prox-firmly cho $\lVert Tx - Ty \rVert^2 \le \lVert Tx - Ty \rVert \lVert x - y \rVert$. Viết $u = Tx - Ty$ và $w = x - y$. Vì $\lVert w - u \rVert^2 = \lVert w \rVert^2 - 2 \langle u, w \rangle + \lVert u \rVert^2$, điều kiện @eq:prox-firmly tương đương với
@@ -23,6 +26,9 @@ Vậy ánh xạ $I - T$ không giãn chặt khi $T$ không giãn chặt. Với m
 
 ::: theorem thm:prox-firmly-nonexpansive (Toán tử gần kề là không giãn chặt)
 Cho $f$ chính thường, lồi và đóng, và cho $\lambda > 0$. Khi đó $\operatorname{prox}_{\lambda f}$ không giãn chặt, và do đó không giãn.
+:::
+
+::: lean thm:prox-firmly-nonexpansive
 :::
 
 Kế hoạch chứng minh ngắn, và @exr:prox-firmly-nonexpansive-proof yêu cầu các chi tiết. Cho $p = \operatorname{prox}_{\lambda f}(x)$ và $q = \operatorname{prox}_{\lambda f}(y)$.
@@ -43,6 +49,9 @@ Giá trị cực tiểu trong @eq:prox-operator tự nó là một hàm hữu í
 ::: definition def:prox-moreau-envelope (Bao Moreau)
 Cho $f$ chính thường, lồi và đóng, và cho $\lambda > 0$. **Bao Moreau** của $f$ với tham số $\lambda$ là
 $$ M_{\lambda f}(v) = \min_{x \in \mathbb{R}^n} \Big( f(x) + \frac{1}{2\lambda} \lVert x - v \rVert^2 \Big) = f(p) + \frac{1}{2\lambda} \lVert p - v \rVert^2 , \qquad p = \operatorname{prox}_{\lambda f}(v) . $$ {#eq:prox-envelope}
+:::
+
+::: lean def:prox-moreau-envelope
 :::
 
 Cách chọn $x = v$ cho $M_{\lambda f}(v) \le f(v)$. Bao này hữu hạn khắp nơi, kể cả nơi $f = +\infty$. Với hàm chỉ thị của một tập lồi đóng $C$ nó bằng $\frac{1}{2\lambda} d(v, C)^2$, trong đó $d(v, C)$ là khoảng cách từ $v$ tới $C$.
@@ -69,6 +78,9 @@ có đạo hàm là $\max(-1, \min(1, v/\lambda))$.
 
 ::: proof
 Thay $p = S_\lambda(v)$ từ @prop:prox-soft-thresholding vào @eq:prox-envelope. Nếu $\lvert v \rvert \le \lambda$ thì $p = 0$ và $M_{\lambda f}(v) = v^2/(2\lambda)$. Nếu $v > \lambda$ thì $p = v - \lambda$ và $M_{\lambda f}(v) = v - \lambda + \lambda^2/(2\lambda) = v - \lambda/2$, và trường hợp $v < -\lambda$ giống như vậy do tính đối xứng. Theo @eq:prox-envelope-gradient đạo hàm là $(v - S_\lambda(v))/\lambda$, bằng $v/\lambda$ trên $[-\lambda, \lambda]$ và bằng $\pm 1$ ở bên ngoài.
+:::
+
+::: lean prop:prox-huber
 :::
 
 Hàm Huber là bậc hai gần $0$ và tăng như $\lvert v \rvert$ ở xa. Nó thấp hơn $\lvert v \rvert$ nhiều nhất $\lambda/2$, đúng bằng độ chênh khi $\lvert v \rvert \ge \lambda$. @fig:prox-huber vẽ nó với ba giá trị của $\lambda$.

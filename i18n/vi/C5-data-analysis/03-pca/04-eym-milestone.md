@@ -1,7 +1,7 @@
 ---
 title: Định lý Eckart-Young-Mirsky
 source: content/C5-data-analysis/03-pca/04-eym-milestone.md
-source_hash: "e5483a1b"
+source_hash: "db2c116d"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Các quả cầu đơn vị $\{ x : \Phi(x) \le 1 \}$ trong mặt phẳng của 
 
 Mỗi chuẩn ma trận trong danh sách của ta là một hàm cỡ đối xứng của các giá trị kỳ dị. Chuẩn Frobenius là chuẩn 2 của $\sigma(A)$, chuẩn 2 là chuẩn max của $\sigma(A)$, và chuẩn hạt nhân là chuẩn 1. J. von Neumann đã chứng minh rằng điều này đúng với mọi chuẩn bất biến unita [@vonneumann1937]. Với $x \in \mathbb{R}^\nu$, gọi $\operatorname{diag}(x)$ là ma trận $m \times n$ có $x_1, \dots, x_\nu$ trên đường chéo và các số 0 ở những chỗ khác.
 
-::: proposition prop:eym-ui-gauge (Von Neumann)
+::: proposition prop:eym-ui-gauge (Von Neumann) {lean="none: thư viện này chỉ có chiều từ chuẩn sang hàm gauge, cho các ma trận vuông"}
 Cho $\lVert \cdot \rVert$ là một chuẩn bất biến unita trên các ma trận thực $m \times n$. Khi đó $\Phi(x) = \lVert \operatorname{diag}(x) \rVert$ là một hàm cỡ đối xứng, và
 $$ \lVert A \rVert = \Phi(\sigma(A)) \qquad \text{for every } A . $$ {#eq:eym-ui-gauge}
 Ngược lại, với mọi hàm cỡ đối xứng $\Phi$ trên $\mathbb{R}^\nu$, hàm $A \mapsto \Phi(\sigma(A))$ là một chuẩn bất biến unita.
@@ -39,9 +39,6 @@ Ngược lại, với mọi hàm cỡ đối xứng $\Phi$ trên $\mathbb{R}^\nu
 Tương tự, cho $D$ là ma trận chéo có các phần tử $\pm 1$, và $\tilde D = \operatorname{diag}(D, I_{m - \nu})$. Khi đó $\operatorname{diag}(Dx) = \tilde D \operatorname{diag}(x)$ với $\tilde D$ trực giao, nên $\Phi(Dx) = \Phi(x)$. Cuối cùng, cho $A = U \operatorname{diag}(\sigma(A)) V^{\mathsf T}$ là một SVD đầy đủ, với $U$ và $V$ trực giao. Khi đó $\lVert A \rVert = \lVert \operatorname{diag}(\sigma(A)) \rVert = \Phi(\sigma(A))$.
 
 Với chiều ngược lại, $\Phi(\sigma(A))$ không đổi khi nhân với các thừa số trực giao, vì chúng không làm thay đổi $\sigma(A)$. Nó dương với $A \ne 0$, và $\sigma(cA) = \lvert c \rvert \sigma(A)$. Bất đẳng thức tam giác là phần khó. Nó suy ra từ bất đẳng thức vết von Neumann @eq:cond-trace-inequality, và @exr:eym-mirsky-gauge đề nghị bạn chứng minh.
-:::
-
-::: lean prop:eym-ui-gauge
 :::
 
 Chiều ngược lại cho thấy mỗi hàm cỡ đối xứng cho một chuẩn. Với các chuẩn Ky Fan, C3 đã chứng minh trực tiếp bất đẳng thức tam giác [@fan1951]. Ta cần thêm hai sự kiện. Sự kiện thứ nhất là một hàm cỡ tăng theo các trị tuyệt đối của các phần tử của nó.
@@ -67,7 +64,7 @@ Cho $\operatorname{rank} B \le k$, nên $\sigma_{k+1}(B) = 0$. Bất đẳng th�
 $$ \sigma_i(A - B) \ge \sigma_{i+k}(A) , \qquad i = 1, \dots, \nu . $$ {#eq:eym-weyl-shift}
 Một ma trận hạng $k$ có thể loại bỏ nhiều nhất $k$ giá trị kỳ dị. Giá trị kỳ dị thứ $i$ của phần còn lại ít nhất là $\sigma_{i+k}(A)$.
 
-::: theorem thm:eym-mirsky-approximation (Định lý Eckart-Young-Mirsky)
+::: theorem thm:eym-mirsky-approximation (Định lý Eckart-Young-Mirsky) {lean="none: thư viện này chỉ có sai số của ma trận cắt cụt, chưa có việc đó là sai số nhỏ nhất"}
 Cho $A$ là một ma trận thực $m \times n$ và $0 \le k < \nu$. Với mọi chuẩn bất biến unita có hàm cỡ $\Phi$ và mọi ma trận $m \times n$ $B$ có $\operatorname{rank} B \le k$,
 $$ \lVert A - B \rVert \ge \lVert A - A_k \rVert = \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0) . $$ {#eq:eym-mirsky}
 :::
@@ -75,9 +72,6 @@ $$ \lVert A - B \rVert \ge \lVert A - A_k \rVert = \Phi(\sigma_{k+1}, \dots, \si
 ::: proof
 Ma trận $A - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ có các giá trị kỳ dị $\sigma_{k+1}, \dots, \sigma_\nu$ và $k$ số 0. Vậy @prop:eym-ui-gauge cho đẳng thức trong @eq:eym-mirsky. Bây giờ cho $\operatorname{rank} B \le k$. Theo @eq:eym-weyl-shift, $\sigma_i(A - B) \ge \sigma_{i+k}(A) \ge 0$ với $i = 1, \dots, \nu$, trong đó $\sigma_{i+k}(A) = 0$ khi $i + k > \nu$. Vậy các phần tử của $\sigma(A - B)$ ít nhất bằng các phần tử của $(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$. Theo @prop:eym-gauge-monotone và @prop:eym-ui-gauge,
 $$ \lVert A - B \rVert = \Phi(\sigma(A - B)) \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0) = \lVert A - A_k \rVert . $$
-:::
-
-::: lean thm:eym-mirsky-approximation
 :::
 
 Đây là **định lý Eckart-Young-Mirsky**. C. Eckart và G. Young chứng minh trường hợp Frobenius năm 1936 [@eckart1936], và L. Mirsky chứng minh trường hợp tổng quát năm 1960 [@mirsky1960]. Nói bằng lời: xấp xỉ hạng $k$ tốt nhất theo mọi chuẩn bất biến unita là SVD cắt cụt, và sai số của nó là chuẩn của phần đuôi $(\sigma_{k+1}, \dots, \sigma_\nu)$ của các giá trị kỳ dị. Với chuẩn max của $\sigma$, đây là $\sigma_{k+1}$, và với chuẩn 2 của $\sigma$, nó là $(\sigma_{k+1}^2 + \dots + \sigma_\nu^2)^{1/2}$. Đây là hai trường hợp của @thm:eckart-young, mà A1 đã chứng minh bằng những cách khác.

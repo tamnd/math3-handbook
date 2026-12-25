@@ -1,7 +1,7 @@
 ---
 title: "Nhắc lại đồ thị có hướng"
 source: content/D3-graph-theory/09-directed-graphs/01-dig-basics.md
-source_hash: "5af7d49c"
+source_hash: "b8e2059d"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Một **đồ thị có hướng không chu trình** là một đồ thị có h
 
 Một [nguồn]{.idx} là một đỉnh có bậc vào 0, và một [đích]{.idx} là một đỉnh có bậc ra 0. Trong một thứ tự tôpô, đỉnh đầu tiên là một nguồn và đỉnh cuối cùng là một đích.
 
-::: theorem thm:dig-topological-order (Thứ tự tôpô)
+::: theorem thm:dig-topological-order (Thứ tự tôpô) {lean="none: thư viện này chỉ có việc đồ thị có thứ tự tôpô là không có chu trình, chưa có chiều ngược lại"}
 Một đồ thị có hướng có một thứ tự tôpô khi và chỉ khi nó không có chu trình có hướng.
 :::
 
@@ -47,9 +47,6 @@ Một đồ thị có hướng có một thứ tự tôpô khi và chỉ khi nó
 Cho $v_1, \dots, v_n$ là một thứ tự tôpô. Dọc theo một chu trình có hướng, chỉ số của đỉnh tăng sau mỗi cung, nên nó không thể quay về điểm xuất phát. Vậy $D$ không có chu trình có hướng.
 
 Ngược lại, cho $D$ không có chu trình có hướng và có $n \ge 1$ đỉnh. Trước hết, $D$ có một nguồn. Lấy một đường đi có hướng dài nhất $P$, với đỉnh đầu tiên $u$. Một cung $wu$ với $w$ nằm trên $P$ khép một chu trình có hướng, và một cung $wu$ với $w$ nằm ngoài $P$ cho một đường đi dài hơn. Vậy không cung nào đi vào $u$. Bây giờ dùng quy nạp theo $n$. Đặt nguồn $u$ lên đầu. Đồ thị $D - u$ không có chu trình có hướng, nên theo quy nạp nó có một thứ tự tôpô, và ta đặt thứ tự đó sau $u$. Mọi cung tại $u$ đều rời khỏi $u$, nên chúng đi về phía trước.
-:::
-
-::: lean thm:dig-topological-order
 :::
 
 Chứng minh này là một thuật toán. Nó bỏ một nguồn lặp đi lặp lại, và nó thất bại đúng khi đồ thị có một chu trình có hướng. A. B. Kahn đưa ra nó năm 1962 cho mạng lưới công việc của các dự án lớn [@kahn1962].

@@ -8,11 +8,8 @@ For $H = K_{r+1}$ the extremal number is about $(1 - \frac{1}{r}) \frac{n^2}{2}$
 
 Write $K_{r+1}(t)$ for the complete $(r+1)$-partite graph with all parts of size $t$, which is $T_{r+1}((r+1)t)$. It is a large graph with $\chi = r + 1$.
 
-::: theorem thm:tur-erdos-stone (The Erdős-Stone theorem)
+::: theorem thm:tur-erdos-stone (The Erdős-Stone theorem) {lean="none: this library has only the form with a minimum degree, not the form with a number of edges"}
 Let $r \ge 1$, $t \ge 1$ and $\varepsilon > 0$. There is an $n_0$ such that every graph on $n \ge n_0$ vertices with at least $\left(1 - \frac{1}{r} + \varepsilon\right) \frac{n^2}{2}$ edges contains $K_{r+1}(t)$.
-:::
-
-::: lean thm:tur-erdos-stone
 :::
 
 Turán's theorem says that $(1 - \frac{1}{r}) \frac{n^2}{2}$ edges are about enough for one $K_{r+1}$. The Erdős-Stone theorem says that $\varepsilon n^2$ more edges give a blown-up $K_{r+1}$ with parts as large as we like. We do not prove it here. The proof in D7 Extremal Combinatorics, Chapter 2 counts complete subgraphs in the spirit of @thm:tur-kst. Chapter 5 of that volume gives a second proof with the regularity lemma.

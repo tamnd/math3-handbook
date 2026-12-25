@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm như một ánh xạ tuyến tính
 source: content/N3-real-analysis/11-banach-derivatives/01-bder-frechet.md
-source_hash: "d4dbb404"
+source_hash: "b7b896f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Với tích các hàm, @eq:bder-bilinear là quy tắc đạo hàm tích $D(fg) 
 
 Một toán tử $A \in L(X, Y)$ khả nghịch khi nó là một song ánh và nghịch đảo của nó bị chặn. Ký hiệu $\operatorname{GL}(X, Y)$ là tập các toán tử khả nghịch. Với $X = Y = \mathbb{R}$, đây là các số $a \ne 0$, và đạo hàm của $a \mapsto 1/a$ là $h \mapsto -h/a^2$. Cùng công thức đó đúng cho các toán tử, với các thừa số ở hai bên.
 
-::: proposition prop:bder-inverse-operators (Toán tử nghịch đảo)
+::: proposition prop:bder-inverse-operators (Toán tử nghịch đảo) {lean="none: thư viện này chỉ có kết quả cho toán tử từ một không gian vào chính nó, chưa có cho hai không gian khác nhau"}
 Cho $X$ và $Y$ là các không gian Banach, và cho $A \in \operatorname{GL}(X, Y)$ với $\beta = \lVert A^{-1} \rVert$.
 
 1. Mỗi $B \in L(X, Y)$ với $\lVert B - A \rVert < 1/\beta$ đều khả nghịch, và $\lVert B^{-1} \rVert \le \beta / (1 - \beta \lVert B - A \rVert)$. Vậy $\operatorname{GL}(X, Y)$ mở trong $L(X, Y)$.
@@ -80,9 +80,6 @@ $$ B^{-1} - A^{-1} + A^{-1} H A^{-1} = (A^{-1} - B^{-1}) H A^{-1} = B^{-1} H A^{
 Chuẩn của vế phải nhiều nhất là $2\beta \cdot \beta^2 \lVert H \rVert^2$, tức là $o(\lVert H \rVert)$. Ánh xạ $H \mapsto -A^{-1} H A^{-1}$ tuyến tính với chuẩn nhiều nhất là $\beta^2$.
 
 3. Cận $\lVert B^{-1} - A^{-1} \rVert \le 2\beta^2 \lVert H \rVert$ từ phần 2 cho tính liên tục tại $A$. Phần 3 cũng suy ra từ phần 2 và @prop:bder-unique.
-:::
-
-::: lean prop:bder-inverse-operators
 :::
 
 Với $X = Y = \mathbb{R}^n$, mệnh đề nói rằng các ma trận khả nghịch tạo thành một tập mở, và các phần tử của $B^{-1}$ phụ thuộc trơn vào các phần tử của $B$. Quy tắc Cramer cho cùng điều đó bằng định thức, nhưng định thức không tồn tại trong không gian vô hạn chiều.

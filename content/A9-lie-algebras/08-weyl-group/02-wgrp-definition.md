@@ -15,7 +15,7 @@ The **Weyl group** $W = W(\Phi)$ of a root system $\Phi$ in $E$ is the group of 
 
 Since $s_\alpha^{-1} = s_\alpha$, the elements of $W$ are the products $s_{\beta_1}s_{\beta_2}\cdots s_{\beta_k}$ with $\beta_1, \dots, \beta_k \in \Phi$. The empty product is $e$. For the root system of a semisimple Lie algebra, $W$ is called the Weyl group of the algebra.
 
-::: proposition prop:wgrp-finite (The action on the roots)
+::: proposition prop:wgrp-finite (The action on the roots) {lean="none: this library has only the first part, that W keeps the invariant forms and permutes the roots, not that W is finite and not the conjugation of reflections"}
 Let $w \in W$.
 
 1. $w$ keeps the inner product, $w\Phi = \Phi$, and $\langle wv, w\alpha\rangle = \langle v, \alpha\rangle$ for $v \in E$ and $\alpha \in \Phi$.
@@ -31,9 +31,6 @@ Let $w \in W$.
 3. For $v \in E$ we have
 $$ ws_\alpha w^{-1}(v) = w\bigl(w^{-1}v - \langle w^{-1}v, \alpha\rangle\alpha\bigr) = v - \langle v, w\alpha\rangle w\alpha = s_{w\alpha}(v) , $$ {#eq:wgrp-conjugate}
 where part 1 gives $\langle w^{-1}v, \alpha\rangle = \langle v, w\alpha\rangle$.
-:::
-
-::: lean prop:wgrp-finite
 :::
 
 Part 3 says that $w$ carries the mirror of $\alpha$ to the mirror of $w\alpha$. We use this formula in almost every proof below.

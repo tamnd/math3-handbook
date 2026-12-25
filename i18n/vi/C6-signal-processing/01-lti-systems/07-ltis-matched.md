@@ -1,7 +1,7 @@
 ---
 title: "Tìm một hình dạng đã biết trong nhiễu"
 source: content/C6-signal-processing/01-lti-systems/07-ltis-matched.md
-source_hash: "15fb7a5d"
+source_hash: "ef2063e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Tổng hội tụ tuyệt đối theo bất đẳng thức Cauchy-Schwarz, và $
 
 Một tương quan là một tích chập với một tín hiệu đảo ngược: với $\tilde y[n] = \overline{y[-n]}$ ta có $r_{xy} = x * \tilde y$. Biến đổi của $\tilde y$ là $\overline{\hat y}$.
 
-::: proposition prop:ltis-autocorrelation (Tự tương quan)
+::: proposition prop:ltis-autocorrelation (Tự tương quan) {lean="none: thư viện này chỉ có phần (a), chưa có biến đổi của hàm tự tương quan và cận của nó"}
 Cho $x \in \ell^2$.
 
 (a) $r_x[0] = \lVert x \rVert_2^2$ và $r_x[-k] = \overline{r_x[k]}$.
@@ -31,9 +31,6 @@ Cho $x \in \ell^2$.
 (b) Với mọi $k$, $r_x[k] = \frac{1}{2\pi} \int_{-\pi}^{\pi} \lvert \hat x(\omega) \rvert^2\, e^{ik\omega}\, d\omega$. Nếu $x \in \ell^1$ thì $r_x \in \ell^1$ và biến đổi của nó là $\lvert \hat x \rvert^2$.
 
 (c) $\lvert r_x[k] \rvert \le r_x[0]$. Nếu $x \ne 0$ thì bất đẳng thức là ngặt với mọi $k \ne 0$.
-:::
-
-::: lean prop:ltis-autocorrelation
 :::
 
 @exr:ltis-autocorrelation yêu cầu chứng minh. Mệnh đề tương ứng trên đường thẳng là @prop:plch-autocorrelation. Theo (c), một tín hiệu khớp với chính nó nhất khi dời đi $0$ bước. Khớp hơn bao nhiêu thì tùy vào tín hiệu.

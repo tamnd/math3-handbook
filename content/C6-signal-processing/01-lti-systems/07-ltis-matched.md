@@ -19,7 +19,7 @@ The sum converges absolutely by the Cauchy-Schwarz inequality, and $\lvert r_{xy
 
 A correlation is a convolution with one signal reversed: with $\tilde y[n] = \overline{y[-n]}$ we have $r_{xy} = x * \tilde y$. The transform of $\tilde y$ is $\overline{\hat y}$.
 
-::: proposition prop:ltis-autocorrelation (Autocorrelation)
+::: proposition prop:ltis-autocorrelation (Autocorrelation) {lean="none: this library has only part (a), not the transform of the autocorrelation and its bound"}
 Let $x \in \ell^2$.
 
 (a) $r_x[0] = \lVert x \rVert_2^2$ and $r_x[-k] = \overline{r_x[k]}$.
@@ -27,9 +27,6 @@ Let $x \in \ell^2$.
 (b) For all $k$, $r_x[k] = \frac{1}{2\pi} \int_{-\pi}^{\pi} \lvert \hat x(\omega) \rvert^2\, e^{ik\omega}\, d\omega$. If $x \in \ell^1$, then $r_x \in \ell^1$ and its transform is $\lvert \hat x \rvert^2$.
 
 (c) $\lvert r_x[k] \rvert \le r_x[0]$. If $x \ne 0$, the inequality is strict for every $k \ne 0$.
-:::
-
-::: lean prop:ltis-autocorrelation
 :::
 
 @exr:ltis-autocorrelation asks for the proof. The statement on the line is @prop:plch-autocorrelation. By (c), a signal agrees best with itself at the shift $0$. How much better depends on the signal.

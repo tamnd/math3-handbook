@@ -1,7 +1,7 @@
 ---
 title: "Danh sách và tính chọn được"
 source: content/D3-graph-theory/07-list-coloring/01-lcol-lists.md
-source_hash: "ae7f08da"
+source_hash: "a75ee8b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Chỉ cần kiểm tra các danh sách có kích thước đúng bằng $k$. M�
 
 Một số sách gọi $\operatorname{ch}(G)$ là sắc số danh sách và viết $\chi_\ell(G)$. Số chọn tồn tại, theo cận trên của kết quả tiếp theo. Nhắc lại từ Chương 5 rằng số tô màu $\operatorname{col}(G)$ là số $k$ nhỏ nhất sao cho các đỉnh có một thứ tự trong đó mỗi đỉnh có ít hơn $k$ láng giềng đứng trước nó.
 
-::: proposition prop:lcol-choice-bounds (Các cận của số chọn)
+::: proposition prop:lcol-choice-bounds (Các cận của số chọn) {lean="none: thư viện này chỉ có cận dưới bởi sắc số, chưa có hai cận trên"}
 Mọi đồ thị $G$ đều thỏa mãn
 $$ \chi(G) \le \operatorname{ch}(G) \le \operatorname{col}(G) \le \Delta(G) + 1 . $$
 :::
@@ -47,9 +47,6 @@ $$ \chi(G) \le \operatorname{ch}(G) \le \operatorname{col}(G) \le \Delta(G) + 1 
 Cho $k = \operatorname{ch}(G)$. Các danh sách $L(v) = \{1, \dots, k\}$ có kích thước $k$, nên $G$ có một $L$-tô màu. Đây là một cách tô màu đúng bằng $k$ màu, và $\chi(G) \le k$.
 
 Cho $k = \operatorname{col}(G)$, và lấy một thứ tự của các đỉnh trong đó mỗi đỉnh có ít hơn $k$ láng giềng đứng trước nó. Cho $L$ là các danh sách kích thước $k$. Tô màu các đỉnh theo thứ tự này, và cho mỗi đỉnh một màu trong danh sách của nó mà không láng giềng nào đứng trước có. Các láng giềng đứng trước dùng nhiều nhất $k - 1$ màu, nên một màu như vậy tồn tại. Kết quả là một $L$-tô màu. Cuối cùng, $\operatorname{col}(G) \le \Delta(G) + 1$ đúng với mọi thứ tự.
-:::
-
-::: lean prop:lcol-choice-bounds
 :::
 
 Cận trên là tô màu tham lam, như trong @thm:greedy-bound, với các danh sách thay cho các màu $1, \dots, k$. Thuật toán tham lam không quan tâm các danh sách chứa những màu nào. Vì vậy mọi cây đều 2-chọn được, vì số tô màu của nó là 2, và mọi đồ thị phẳng đều 6-chọn được, vì mọi đồ thị con của một đồ thị phẳng đều có một đỉnh bậc nhiều nhất 5.

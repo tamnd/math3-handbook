@@ -1,7 +1,7 @@
 ---
 title: "Khởi động lại và cái giá của tăng tốc"
 source: content/C4-optimization/07-acceleration/05-nest-restart.md
-source_hash: "bb9e8b1b"
+source_hash: "b995624e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Một động lượng lớn có ích khi ở xa điểm cực tiểu và có h�
 
 ::: definition def:nest-restart (Khởi động lại thích nghi)
 **Khởi động lại thích nghi** theo giá trị hàm là thay đổi sau đây của @alg:nest-agd, do O'Donoghue và Candès đưa ra [@odonoghue2015]. Nếu một bước cho $f(x_{k+1}) > f(x_k)$, phương pháp giữ $x_{k+1}$, đặt $t = 1$ và $y_{k+1} = x_{k+1}$, rồi tiếp tục.
+:::
+
+::: lean def:nest-restart
 :::
 
 ::: algorithm alg:nest-restart (Phương pháp Nesterov với khởi động lại thích nghi) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}

@@ -17,15 +17,12 @@ So $f \in L(D)$ means $\operatorname{ord}_p f \ge -n_p(D)$ for all $p$. A positi
 
 On $\mathbb{P}^1$ the space $L(n[\infty])$ consists of the polynomials of degree at most $n$, so $l(n[\infty]) = n + 1$ for $n \ge 0$. On every curve $L(0) = k$, since a function without poles is constant. If $\deg D < 0$, then $L(D) = 0$: a nonzero $f \in L(D)$ would give $0 = \deg \operatorname{div} f \ge -\deg D > 0$.
 
-::: lemma lem:cdiv-one-step (One more point)
+::: lemma lem:cdiv-one-step (One more point) {lean="none: this library has only the inclusion of the two spaces, not the bounds for the dimension"}
 For every divisor $D$ and every point $p$ we have $L(D) \subseteq L(D + p)$ and $l(D) \le l(D + p) \le l(D) + 1$.
 :::
 
 ::: proof
 Let $n = n_p(D)$, and let $t$ be a uniformizer at $p$. For $f \in L(D + p)$ the function $t^{n + 1}f$ is regular at $p$. The map $f \mapsto (t^{n + 1}f)(p)$ from $L(D + p)$ to $k$ is linear. Its kernel consists of the $f$ with $\operatorname{ord}_p f \ge -n$, so it is $L(D)$.
-:::
-
-::: lean lem:cdiv-one-step
 :::
 
 ::: proposition prop:cdiv-bound (An upper bound) {lean="none: the Lean files state the step from D to D + p for L(D), but the bound by deg D + 1 needs the dimension of L(D + p)/L(D) at most 1, which needs the residue field at p equal to k"}

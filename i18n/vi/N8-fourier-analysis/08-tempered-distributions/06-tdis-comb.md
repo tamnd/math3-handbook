@@ -1,7 +1,7 @@
 ---
 title: "Phân bố tuần hoàn và lược Dirac"
 source: content/N8-fourier-analysis/08-tempered-distributions/06-tdis-comb.md
-source_hash: "a6b71fc5"
+source_hash: "121743fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Với $L = \mathbb{Z}$ nó là lược của các số nguyên.
 
 Lược là ôn hòa. Theo @eq:tdis-weight, $|\varphi(v)| \le C_n (1 + |v|^2)^{-n} q_{2n}(\varphi)$. Tổng của $(1 + |v|^2)^{-n}$ trên $L$ hữu hạn, vì $L = B\mathbb{Z}^n$ với $B$ khả nghịch, và $|Bk| \ge c|k|$ với một $c > 0$ nào đó. Các tổng riêng trên các $v$ với $|v| \le R$ dần tới $\delta_L$ trong $\mathcal{S}'(\mathbb{R}^n)$.
 
-::: theorem thm:tdis-comb (Biến đổi của lược)
+::: theorem thm:tdis-comb (Biến đổi của lược) {lean="none: thư viện này chỉ có lược của các số nguyên, chưa có lược của một dàn trong `ℝⁿ`"}
 Cho $L$ là một dàn trong $\mathbb{R}^n$ với dàn đối ngẫu $L^*$ (@def:psum-lattice-dual). Khi đó
 $$ \hat \delta_L = \frac{1}{\operatorname{vol}(L)} \, \delta_{L^*} . $$ {#eq:tdis-comb-transform}
 Nói riêng, lược của $\mathbb{Z}$ là biến đổi của chính nó, và trong $\mathcal{S}'(\mathbb{R})$
@@ -32,9 +32,6 @@ $$ \sum_{k \in \mathbb{Z}} e^{2\pi i k x} = \sum_{k \in \mathbb{Z}} \delta_k . $
 Cho $\varphi \in \mathcal{S}(\mathbb{R}^n)$. Áp dụng @thm:psum-lattice tại $x = 0$ cho $f = \hat \varphi$, một hàm nằm trong $\mathcal{S}(\mathbb{R}^n)$ và có $\hat f(w) = \varphi(-w)$. Điều này cho
 $$ \hat \delta_L(\varphi) = \sum_{v \in L} \hat \varphi(v) = \frac{1}{\operatorname{vol}(L)} \sum_{w \in L^*} \varphi(-w) = \frac{1}{\operatorname{vol}(L)} \, \delta_{L^*}(\varphi) , $$
 vì $-L^* = L^*$. Dàn $\mathbb{Z}$ có thể tích $1$ và là đối ngẫu của chính nó. Theo phần 1 của @prop:tdis-delta-transform, biến đổi của $\sum_{|k| \le N} \delta_k$ là $\sum_{|k| \le N} e^{2\pi i k \xi}$. Theo phần 2 của @thm:tdis-isomorphism, các biến đổi này dần tới $\hat \delta_{\mathbb{Z}} = \delta_{\mathbb{Z}}$.
-:::
-
-::: lean thm:tdis-comb
 :::
 
 @fig:tdis-comb vẽ một trường hợp với $\operatorname{vol}(L) = 2$.

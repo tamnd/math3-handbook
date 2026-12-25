@@ -116,13 +116,10 @@ Adding the same vector to every $\beta_k$ does not change the probabilities, so 
 $$ \ell(\beta_1, \dots, \beta_K) = \sum_{i=1}^n \Big( \eta_{i y_i} - \log \sum_{l=1}^K e^{\eta_{il}} \Big) $$
 contains the [[log-sum-exp|log-sum-exp]] function of C4. With the penalty we maximize $\ell_\lambda = \ell - \frac{\lambda}{2} \sum_k |\beta_k|^2$, as in @eq:clf-ridge but with the intercepts penalized too.
 
-::: proposition prop:clf-softmax-hessian (The Hessian of the multinomial log-likelihood)
+::: proposition prop:clf-softmax-hessian (The Hessian of the multinomial log-likelihood) {lean="none: this library has the gradient and the concavity, but not that the formula gives the second derivatives"}
 The gradient of $\ell$ in $\beta_k$ is $\sum_i (\mathbf{1}\{y_i = k\} - p_{ik}) \, x_i$. The block $(k, l)$ of the Hessian is
 $$ \frac{\partial^2 \ell}{\partial \beta_k \, \partial \beta_l^T} = -\sum_{i=1}^n p_{ik} (\delta_{kl} - p_{il}) \, x_i x_i^T . $$
 The Hessian is negative semidefinite, so $\ell$ is concave.
-:::
-
-::: lean prop:clf-softmax-hessian
 :::
 
 The proof is @exr:clf-softmax-hessian. With the penalty, the Newton step solves a linear system with the matrix $H + \lambda I$, where $-H$ is this Hessian.

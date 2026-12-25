@@ -6,11 +6,8 @@ The product of Chapter 7 puts two objects side by side. For labelled objects thi
 
 ## The labelled product
 
-::: definition def:lbl-labelled-product (Labelled product)
+::: definition def:lbl-labelled-product (Labelled product) {lean="none: this library has only the counting sequence of the labelled product, not the class of the pairs"}
 Let $\mathcal{A}$ and $\mathcal{B}$ be labelled classes, and let $\alpha \in \mathcal{A}_k$ and $\beta \in \mathcal{B}_m$. A labelled product of $\alpha$ and $\beta$ is a pair $(\iota_S(\alpha), \iota_T(\beta))$, where $S$ and $T$ split $[k + m]$ into two sets with $\lvert S \rvert = k$ and $\lvert T \rvert = m$. The **labelled product** $\mathcal{A} \star \mathcal{B}$ is the class of all labelled products of the objects of $\mathcal{A}$ and $\mathcal{B}$, with the size $k + m$.
-:::
-
-::: lean def:lbl-labelled-product
 :::
 
 A labelled product of $\alpha$ and $\beta$ is an object on $[k + m]$, so $\mathcal{A} \star \mathcal{B}$ is a labelled class. @fig:lbl-relabel shows one of the products of a cyclic permutation of size 3 and an edge of size 2.
@@ -45,14 +42,11 @@ with the counts $1, 1, 3, 13, 75, 541$ for $n \le 5$. They are the [Fubini numbe
 
 The objects of $\operatorname{SEQ}_k(\mathcal{A})$ have a first part, a second part and so on. Many structures have parts with no order, such as the cycles of a permutation or the blocks of a set partition.
 
-::: definition def:lbl-set-construction (Labelled sets and cycles)
+::: definition def:lbl-set-construction (Labelled sets and cycles) {lean="none: this library has only the counting sequences of the set and cycle constructions, not the classes of objects"}
 Let $\mathcal{A}$ be a labelled class with $a_0 = 0$, and let $k \ge 0$. An object $(\gamma_1, \dots, \gamma_k)$ of $\operatorname{SEQ}_k(\mathcal{A})$ has the parts $\gamma_1, \dots, \gamma_k$.
 
 1. The class $\operatorname{SET}_k(\mathcal{A})$ has the sets $\{\gamma_1, \dots, \gamma_k\}$ of the parts of these objects. The **set construction** $\operatorname{SET}(\mathcal{A})$ is the sum of these classes over $k \ge 0$.
 2. For $k \ge 1$, the class $\operatorname{CYC}_k(\mathcal{A})$ has the objects of $\operatorname{SEQ}_k(\mathcal{A})$ up to rotation, so that $(\gamma_1, \dots, \gamma_k)$ and $(\gamma_{j+1}, \dots, \gamma_k, \gamma_1, \dots, \gamma_j)$ give the same cycle. The **labelled cycle construction** $\operatorname{CYC}(\mathcal{A})$ is the sum of these classes over $k \ge 1$.
-:::
-
-::: lean def:lbl-set-construction
 :::
 
 The parts of a labelled object have label sets that do not meet, and each is nonempty because $a_0 = 0$. So the parts are $k$ different objects. This is the fact behind the next theorem, and it fails for unlabelled objects, where two parts can be equal.

@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng ngẫu nhiên"
 source: content/C5-data-analysis/11-kernel-methods/07-krn-random-features.md
-source_hash: "89164fd2"
+source_hash: "f552fe18"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$ z(x) = \sqrt{2 / D} \, \big( \cos(\langle w_1, x \rangle + b_1), \dots, \cos(
 ::: lean def:krn-random-features
 :::
 
-::: theorem thm:krn-random-features (Đặc trưng ngẫu nhiên cho một cặp cố định)
+::: theorem thm:krn-random-features (Đặc trưng ngẫu nhiên cho một cặp cố định) {lean="none: thư viện này chỉ có trung bình theo pha, chưa có trung bình theo tần số và cận cho xác suất đuôi"}
 Cho $k$ là hạch Gauss có độ rộng $\sigma$, và cố định $x, y \in \mathbb{R}^p$. Khi đó $\mathbb{E} \langle z(x), z(y) \rangle = k(x, y)$, và với mỗi $\varepsilon > 0$
 $$ \mathbb{P}\big( |\langle z(x), z(y) \rangle - k(x, y)| \ge \varepsilon \big) \le 2 \exp(-D \varepsilon^2 / 8) . $$
 :::
@@ -39,9 +39,6 @@ $$ \mathbb{P}\big( |\langle z(x), z(y) \rangle - k(x, y)| \ge \varepsilon \big) 
 Viết $\langle z(x), z(y) \rangle = \frac1D \sum_j X_j$ với $X_j = 2 \cos(\langle w_j, x \rangle + b_j) \cos(\langle w_j, y \rangle + b_j)$. Theo quy tắc $2 \cos u \cos v = \cos(u - v) + \cos(u + v)$,
 $$ X_j = \cos \langle w_j, x - y \rangle + \cos\big(\langle w_j, x + y \rangle + 2 b_j\big) . $$
 Với mỗi $c$ cố định, trung bình của $\cos(c + 2 b)$ theo $b$ có phân phối đều trên $[0, 2\pi)$ bằng 0, vì tích phân phủ hai chu kỳ trọn vẹn. Vậy số hạng thứ hai có trung bình 0, và theo @eq:krn-cos-normal với $\delta = x - y$, số hạng thứ nhất có trung bình $k(x, y)$. Các $X_j$ độc lập, có trung bình $k(x, y)$ và nhận giá trị trong $[-2, 2]$. Bất đẳng thức Hoeffding (@thm:hoeffding) với $b - a = 4$ cho cận $2 \exp(-2 D \varepsilon^2 / 16)$.
-:::
-
-::: lean thm:krn-random-features
 :::
 
 Cận cho một cặp đòi hỏi $D \ge 8 \ln(2/\delta) / \varepsilon^2$ để đạt sai số $\varepsilon$ với xác suất ít nhất $1 - \delta$. Cận hợp trên tất cả $n^2$ cặp của dữ liệu đòi hỏi $D \ge 8 \ln(2 n^2 / \delta) / \varepsilon^2$, số này chỉ tăng theo $\ln n$. Rahimi và Recht chứng minh một cận cho mọi cặp của một tập cùng một lúc [@rahimi2007]. Với một tập compact $M \subset \mathbb{R}^p$ có đường kính $\operatorname{diam} M$, và $\sigma_p^2 = \mathbb{E} \lVert w \rVert^2 = p / \sigma^2$,

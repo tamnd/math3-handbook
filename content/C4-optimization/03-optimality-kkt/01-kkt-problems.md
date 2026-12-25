@@ -14,6 +14,9 @@ $$ p^* = \inf \{ f(x) : x \in S \} , $$
 with $p^* = +\infty$ when $S$ is empty and $p^* = -\infty$ when $f$ is not bounded below on $S$. A point $x^* \in S$ is a *global minimizer* if $f(x^*) \le f(x)$ for all $x \in S$, and a *local minimizer* if there is an $r > 0$ with $f(x^*) \le f(x)$ for all $x \in S$ with $\lVert x - x^* \rVert < r$. It is *strict* if the inequality is strict for $x \ne x^*$.
 :::
 
+::: lean def:kkt-problem
+:::
+
 A constraint $u(x) \ge v(x)$ is written $v(x) - u(x) \le 0$, and a box $l \le x \le u$ is $2n$ constraints. In the opening problem $n = 2$, $m = 2$ and $p = 0$, with $g_1(x, y) = x^2 + y^2 - 5$ and $g_2(x, y) = y - 1$. The minimizer is $(2, 1)$ and $p^* = -4$. A minimizer is often called a solution. The value $p^*$ exists in every case, but a minimizer need not. For $f(x) = e^x$ on $\mathbb{R}$, $p^* = 0$ and no point attains it.
 
 ::: proposition prop:kkt-existence (Existence of a minimizer)
@@ -27,12 +30,18 @@ Let $f$, $g_i$ and $h_j$ be continuous and the feasible set $S$ nonempty. Then $
 Each set $\{ g_i \le 0 \}$ and $\{ h_j = 0 \}$ is closed as the preimage of a closed set under a continuous function, so their intersection $S$ is closed. In case 1, $S$ is compact, and @thm:extreme-value-rn gives a minimizer. In case 2, take $x_0 \in S$. There is an $R$ with $f(x) > f(x_0)$ for $\lVert x \rVert > R$. The set $K = \{ x \in S : \lVert x \rVert \le R \}$ is compact and contains $x_0$, so $f$ has a minimizer $x^*$ on $K$. For $x \in S \setminus K$, $f(x) > f(x_0) \ge f(x^*)$. So $x^*$ minimizes $f$ on all of $S$.
 :::
 
+::: lean prop:kkt-existence
+:::
+
 Case 2 is @prop:ext-coercive-min of N2 with constraints. In the opening problem $S$ is bounded, so case 1 applies.
 
 ## Convex problems
 
 ::: definition def:kkt-convex-problem (Convex optimization problem)
 The problem @eq:kkt-problem is a **convex optimization problem**, or a **convex program**, if $f$ and $g_1, \dots, g_m$ are convex and $h_1, \dots, h_p$ are affine.
+:::
+
+::: lean def:kkt-convex-problem
 :::
 
 The feasible set of a convex program is convex. Each set $\{ g_i \le 0 \}$ is a sublevel set of a convex function, each set $\{ h_j = 0 \}$ is a hyperplane or all of $\mathbb{R}^n$ or empty, and an intersection of convex sets is convex. The equality constraints must be affine: $\{ x^2 + y^2 - 1 = 0 \}$ is a circle, which is not convex, although $x^2 + y^2 - 1$ is a convex function. The opening problem is convex, since $f$ is linear and both $g_i$ are convex.
@@ -43,6 +52,9 @@ For a convex optimization problem, each local minimizer is a global minimizer, a
 
 ::: proof
 Let $x^*$ be a local minimizer with radius $r$, and suppose that $f(y) < f(x^*)$ for some $y \in S$. For small $t > 0$ the point $x_t = (1 - t) x^* + t y$ lies in $S$, since $S$ is convex, and $\lVert x_t - x^* \rVert < r$. By convexity $f(x_t) \le (1 - t) f(x^*) + t f(y) < f(x^*)$, a contradiction. The minimizers form the set $\{ x \in S : f(x) \le p^* \}$, the intersection of $S$ with a sublevel set of $f$, so it is convex. If $x \ne y$ are two minimizers and $f$ is strictly convex, then $f(\frac12 (x + y)) < p^*$ at a feasible point, which is impossible.
+:::
+
+::: lean prop:kkt-local-global
 :::
 
 This is @prop:cvxf-minimizers of Chapter 2 with $f + \iota_S$ in place of $f$. Without convexity it fails: $f(x) = x^4 - 2x^2 + \frac{x}{2}$ has two local minimizers on $\mathbb{R}$, near $x = -1.06$ and $x = 0.93$, and only the first is global.

@@ -1,7 +1,7 @@
 ---
 title: Các đối tượng Catalan và bổ đề vòng
 source: content/D2-combinatorics/01-involutions/06-invol-catalan.md
-source_hash: "e4b35c41"
+source_hash: "a7674de9"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Một phân hoạch của $[n]$ thành các khối là một **phân hoạch kh�
 Đường Dyck $UUDUDD$ và các đối tác của nó trong bốn họ khác. Đó là cây phẳng có đường viền là đường này, cây nhị phân lấy từ lần trở về đầu tiên của nó, và phép tam giác phân của một ngũ giác lấy từ cây nhị phân đó. Đối tượng thứ năm là phân hoạch không cắt nhau $\{1, 3\}, \{2\}$ của $[3]$.
 :::
 
-::: theorem thm:invol-catalan-bijections (Các song ánh giữa các họ Catalan)
+::: theorem thm:invol-catalan-bijections (Các song ánh giữa các họ Catalan) {lean="none: thư viện này chỉ có song ánh của phần 2, chưa có ba song ánh còn lại"}
 Cho $n \ge 0$. Mỗi ánh xạ sau đây là một song ánh, và mỗi họ có $C_n$ phần tử.
 
 1. Ánh xạ [đường viền]{.idx} từ các cây phẳng có $n$ cạnh tới các đường Dyck nửa độ dài $n$. Đi vòng quanh cây từ gốc, đi xuống cây con bên trái nhất trước, và viết $U$ cho mỗi bước đi ra xa gốc và $D$ cho mỗi bước quay về.
@@ -68,9 +68,6 @@ Cho $n \ge 0$. Mỗi ánh xạ sau đây là một song ánh, và mỗi họ có
 Vậy cách đọc sau đây đảo ngược ánh xạ. Giữ một ngăn xếp các khối mở cùng số chỗ còn trống trong mỗi khối. Tại chữ $D$ thứ $i$, gọi $b$ là số chữ $U$ ngay trước nó. Nếu $b > 0$, thì $i$ mở một khối mới có $b$ phần tử, khối này được đặt lên đỉnh ngăn xếp nếu $b > 1$. Nếu $b = 0$, thì $i$ gia nhập khối ở đỉnh ngăn xếp, và khối đó rời ngăn xếp khi nó đầy. Điều kiện tiền tố làm cho ngăn xếp khác rỗng khi cần đến nó. Cách đọc chỉ đặt $i$ vào khối ở đỉnh, nên nó không tạo ra chỗ cắt nhau nào. Thật vậy, nếu $a < a' < i < d$ với $a, i \in B$ và $a', d \in B'$, thì $B'$ nằm trên $B$ trong ngăn xếp khi $i$ tới, vì $d$ vẫn còn thiếu. Vậy mỗi đường Dyck đến từ đúng một phân hoạch không cắt nhau.
 
 Giờ cả bốn họ đều có kích thước bằng số đường Dyck, tức là $C_n$ theo @prop:gf-dyck-count.
-:::
-
-::: lean thm:invol-catalan-bijections
 :::
 
 @fig:invol-plane-tree-dyck cho thấy ánh xạ 1 với một cây có năm cạnh. Mỗi cạnh cho một cặp ghép đôi: chữ $U$ của nó và chữ $D$ quay về cùng độ cao.

@@ -29,6 +29,9 @@ $$ S(\varphi) = -\sum_{z \ne 0,\, h_z \ne 0}\frac{h_z}{i\langle z, \nu\rangle}e^
 The difference $u$ of two solutions satisfies $\langle\nu, \partial u/\partial\varphi\rangle = 0$. So $u$ is constant on each orbit $\varphi + t\nu$. Since $\nu$ is nonresonant, each orbit is dense by @prop:larn-weyl, and $u$ is constant.
 :::
 
+::: lean prop:kam-homological
+:::
+
 ::: example ex:kam-pendulum-first (The fast pendulum to the second order)
 Let $n = 1$ and $H = \frac12I^2 + \varepsilon\cos\varphi$ with $I > 0$. This is a pendulum that turns over. Here $\nu(J) = J$, so $J\,\partial S/\partial\varphi = -\cos\varphi$ and $S = -\frac1J\sin\varphi$. We put $I = J - \frac\varepsilon J\cos\varphi$ into $H$:
 $$ H = \frac{J^2}2 - \varepsilon\cos\varphi + \frac{\varepsilon^2\cos^2\varphi}{2J^2} + \varepsilon\cos\varphi = \frac{J^2}2 + \frac{\varepsilon^2}{2J^2}\cos^2\varphi . $$ {#eq:kam-pendulum-first}
@@ -51,6 +54,9 @@ $$ \lvert\langle z, \nu\rangle\rvert \ge \frac\gamma{\lvert z\rvert^\tau} \qquad
 where $\lvert z\rvert = \max_j\lvert z_j\rvert$. We also say that $\nu$ is Diophantine.
 :::
 
+::: lean def:kam-diophantine
+:::
+
 From here on $\tau$ is this exponent. It is not the slow time of @sec:kam-averaging.
 
 ::: proposition prop:kam-dirichlet (Dirichlet: small divisors always exist)
@@ -65,8 +71,14 @@ $$ \lvert\langle z, \nu\rangle\rvert \le \frac{N\lvert\nu\rvert_1}{(N + 1)^n - 1
 If $\nu$ satisfied @eq:kam-diophantine with $\tau < n - 1$, then $\gamma N^{-\tau} \le \lvert\nu\rvert_1N^{-(n - 1)}$ for all $N$. This is false for large $N$.
 :::
 
+::: lean prop:kam-dirichlet
+:::
+
 ::: proposition prop:kam-diophantine-measure (Most vectors are Diophantine)
 Let $\tau > n - 1$. The set of all $\nu \in \mathbb{R}^n$ that satisfy @eq:kam-diophantine for no $\gamma > 0$ has measure zero.
+:::
+
+::: lean prop:kam-diophantine-measure
 :::
 
 You prove this in @exr:kam-diophantine-measure. For a fixed $z$ the bad vectors lie in the slab $\lvert\langle z, \nu\rangle\rvert < \gamma\lvert z\rvert^{-\tau}$ about a hyperplane. The slabs are infinitely many and dense, but their total volume in a ball is at most a constant times $\gamma$. @fig:kam-diophantine shows them for $n = 2$.
@@ -97,6 +109,9 @@ $$ x = x_0(s) + \varepsilon x_1(s) + \varepsilon^2x_2(s) + \cdots , \qquad \nu =
 that solve the equation in each order of $\varepsilon$, where all $x_k$ have the period $2\pi$ in $s$.
 :::
 
+::: lean def:kam-lindstedt-series
+:::
+
 ::: algorithm alg:kam-lindstedt (One order of the Lindstedt series)
 *Input:* the terms $x_0, \dots, x_{k-1}$ and $\nu_1, \dots, \nu_{k-1}$.
 
@@ -114,6 +129,9 @@ Let $x'' + x + \varepsilon x^3 = 0$ with $x(0) = A$, $x'(0) = 0$, and let $\delt
 $$ \nu = 1 + \tfrac38\varepsilon A^2 + O(\varepsilon^2) , \qquad x = A\cos s + \varepsilon\,\frac{A^3}{32}(\cos 3s - \cos s) + O(\varepsilon^2) . $$ {#eq:kam-duffing-series}
 The true frequency satisfies
 $$ 1 + \tfrac38\delta - \tfrac{57}{256}\delta^2 \le \nu \le 1 + \tfrac38\delta . $$ {#eq:kam-duffing-bounds}
+:::
+
+::: lean prop:kam-lindstedt-duffing
 :::
 
 You prove this in @exr:kam-duffing. The bounds matter: they turn a formal series into a statement about the true frequency. The package checks them with the period integral of @prop:phpl-period.

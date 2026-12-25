@@ -45,7 +45,7 @@ Let $\mu > 0$. The **Klein-Gordon equation** is
 $$ u_{tt} = \Delta u - \mu^2 u . $$ {#eq:pfs-klein-gordon}
 It describes a string that springs hold to its rest position, and in quantum physics a free particle of the mass $\mu$, with the speed of light $1$. We put $\omega(k) = \sqrt{|k|^2 + \mu^2}$ for $k \in \mathbb{R}^n$.
 
-::: proposition prop:pfs-klein-gordon (The Klein-Gordon equation)
+::: proposition prop:pfs-klein-gordon (The Klein-Gordon equation) {lean="none: this library has only the phase speed and the group velocity, not the solution formula or the energy"}
 1. For $k \ne 0$ the phase speed $\frac{\omega(k)}{|k|}$ is larger than $1$. The group velocity $\nabla\omega(k) = \frac{k}{\omega(k)}$ has a length less than $1$, and the product of the two speeds is $1$.
 2. Let $g, h \in \mathcal{S}(\mathbb{R}^n)$ and write $\omega = \omega(2\pi\xi)$. Then
 $$ \hat u(\xi, t) = \cos(\omega t) \, \hat g(\xi) + \frac{\sin(\omega t)}{\omega} \, \hat h(\xi) $$ {#eq:pfs-klein-gordon-solution}
@@ -61,9 +61,6 @@ is the transform in $x$ of a smooth solution of @eq:pfs-klein-gordon with $u = g
 Let $u$ be any solution with the property. The bound is integrable over $\mathbb{R}^n$. So we may take the transform of the equation and differentiate twice in $t$ under the integral. By @prop:ftr-derivative $\hat u_{tt} = -\omega^2\hat u$ for each $\xi$, with $\hat u = \hat g$ and $\hat u_t = \hat h$ at $t = 0$. This has the one solution @eq:pfs-klein-gordon-solution, and $\hat u$ determines $u$.
 
 *Part 3.* By Plancherel's theorem (@thm:plch-plancherel) the energy is $\frac12 \int (|\hat u_t|^2 + \omega^2|\hat u|^2) \, d\xi$. For each $\xi$ the integrand is constant in $t$: by the formula it is $\omega^2|\hat g|^2 + |\hat h|^2$ at each time.
-:::
-
-::: lean prop:pfs-klein-gordon
 :::
 
 The crests move faster than light. No signal does. For $n = 1$ and $n = 2$ put $v(x, y, t) = u(x, t) \cos \mu y$ with one more variable $y$. Then $v_{tt} - v_{yy} - \Delta v = (u_{tt} - \Delta u + \mu^2 u) \cos \mu y = 0$. So $v$ solves the wave equation in $n + 1$ dimensions, and by @prop:pwv-huygens $u(x, t)$ depends only on the data at the distance at most $|t|$ from $x$.

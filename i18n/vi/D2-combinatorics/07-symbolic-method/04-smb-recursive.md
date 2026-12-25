@@ -1,7 +1,7 @@
 ---
 title: Các lớp đệ quy
 source: content/D2-combinatorics/07-symbolic-method/04-smb-recursive.md
-source_hash: "dec0d41a"
+source_hash: "08a4ee40"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Một đường Schröder lớn cỡ $n$ dùng các bước $U = (1, 1)$, $D = (
 22 đường Schröder lớn cỡ 3, sắp theo số bước nằm ngang: 5 đường không có bước nào, chính là các đường Dyck, 10 đường có một bước, 6 đường có hai và 1 đường có ba. Các bước nằm ngang được tô màu.
 :::
 
-::: proposition prop:smb-schroeder (Số Schröder)
+::: proposition prop:smb-schroeder (Số Schröder) {lean="none: thư viện này chỉ có phương trình của chuỗi, chưa có các đường đi và các cây"}
 1. Chuỗi $R(x) = \sum_n r_n x^n$ thỏa mãn $R = 1 + xR + xR^2$, nên
 $$ R(x) = \frac{1 - x - \sqrt{1 - 6x + x^2}}{2x} , $$ {#eq:smb-schroeder}
 với các giá trị $1, 2, 6, 22, 90, 394, 1806$.
@@ -63,9 +63,6 @@ $$ S = x + \frac{S^2}{1 - S} , \qquad \text{tức là,} \qquad 2S^2 - (1 + x) S 
 Phương trình này có đúng một nghiệm với số hạng tự do 0, như trên. Đặt $S = x(1 + R)/2$. Khi đó
 $$ 2S^2 - (1 + x) S + x = \frac{x}{2} \bigl( x(1 + R)^2 - (1 + x)(1 + R) + 2 \bigr) = \frac{x}{2} \bigl( xR^2 + xR + 1 - R \bigr) = 0 $$
 theo phần 1. Vậy $S = x(1 + R)/2$. Hệ số của $x^{n+1}$ cho $s_n = r_n/2$ với $n \ge 1$.
-:::
-
-::: lean prop:smb-schroeder
 :::
 
 Các cây của phần 2 là các cách đặt ngoặc một từ có $n + 1$ chữ cái, trong đó một cặp ngoặc có thể chứa số số hạng bất kỳ từ hai trở lên. Với ba chữ cái, chúng là $abc$, $(ab)c$ và $a(bc)$, nên $s_2 = 3$. E. Schröder đã đếm chúng năm 1870, và các số $s_n$ là các [số Schröder nhỏ]{.idx} $1, 1, 3, 11, 45, 197, 903, 4279, 20793, 103049$. Số cuối, cho mười chữ cái, có trong một văn bản của Plutarch, như phần ghi chú kể lại.
