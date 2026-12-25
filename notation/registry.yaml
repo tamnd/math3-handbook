@@ -1177,6 +1177,8 @@ symbols:
         meaning: 'the matrix of order 4 in SL(2, Z) with the rows (0, -1) and (1, 0)'
       - scope: T8
         meaning: 'a finite set of places of a number field that contains all infinite places'
+      - scope: C9/03-symmetric-encryption
+        meaning: 'an S-box'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -3482,6 +3484,8 @@ symbols:
         meaning: 'the sentence that is true in a transitive set M only if M is a stage L_\delta with a limit ordinal \delta > \omega'
       - scope: D7/10-flag-algebras
         meaning: 'a type, a graph with the vertices 1, ..., k'
+      - scope: C9/03-symmetric-encryption
+        meaning: 'the number of blocks of all messages together'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -5208,6 +5212,8 @@ symbols:
     local:
       - meaning: the empty type, forall X.X, of System F
         scope: F7/05-system-f
+      - scope: C9
+        meaning: 'the answer of Dec to a word that is no correct ciphertext'
   - latex: '. \leftrightarrow .'
     meaning: the connective of the biconditional inside a formula
     concept: propositional-formula
@@ -7316,6 +7322,8 @@ symbols:
         meaning: 'the quotient h(G, S)/\lvert S \rvert of the isoperimetric constant'
       - scope: D7/07-sunflowers
         meaning: 'the base of a bound \kappa^w for families of w-sets; a link is then (1/\kappa)-spread'
+      - scope: C9/03-symmetric-encryption
+        meaning: 'the key length of a block cipher'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -8832,6 +8840,8 @@ symbols:
         meaning: 'the integer matrix of a map of the torus'
       - scope: G12/11-noncompact-groups
         meaning: 'the centralizer of \mathfrak{a} in K'
+      - scope: C9/03-symmetric-encryption
+        meaning: 'the matrix of MixColumns in AES'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -11914,6 +11924,9 @@ symbols:
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
     volume: C8
+    local:
+      - scope: C9/03-symmetric-encryption
+        meaning: 'the block length of a block cipher'
   # D4 Probabilistic Method, Chapter 10
   - latex: '\operatorname{disc}(.)'
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
@@ -12412,6 +12425,8 @@ symbols:
         meaning: the Lévy measure of a Lévy process, and a law of marks
       - scope: N9
         meaning: the outward unit normal of a boundary, or the unit normal of a surface
+      - scope: C9/03-symmetric-encryption
+        meaning: 'the length of the nonce in counter mode'
   - latex: '\chi'
     meaning: the function whose gradient changes the vector potential of a magnetic field
     volume: C8
