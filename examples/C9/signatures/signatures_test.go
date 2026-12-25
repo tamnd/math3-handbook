@@ -214,3 +214,85 @@ func mustHex(t *testing.T, s string) []byte {
 	}
 	return b
 }
+
+func pt(x, y int64) BPoint { return BPoint{X: Fp2{x, 0}, Y: Fp2{y, 0}} }
+
+func samePoint(P, Q BPoint) bool {
+	return P.Inf == Q.Inf && (P.Inf || (P.X.equal(Q.X) && P.Y.equal(Q.Y)))
+}
+
+func TestBlsPairing(t *testing.T) {
+	if !BMul(blsN, P0).Inf || BMul(1, P0).Inf {
+		t.Fatal("P0 does not have order 17")
+	}
+	z := Pair(P0, P0)
+	if !z.equal(Fp2{498, 885}) || !z.Pow(blsN).equal(Fp2{1, 0}) {
+		t.Fatalf("e(P0, P0) = %v", z)
+	}
+	for a := 0; a < blsN; a++ {
+		for b := 0; b < blsN; b++ {
+			if !Pair(BMul(a, P0), BMul(b, P0)).equal(z.Pow(a * b % blsN)) {
+				t.Fatalf("e(%dP0, %dP0) is not z^%d", a, b, a*b)
+			}
+		}
+	}
+}
+
+func TestBlsExample(t *testing.T) {
+	pk1, pk2 := BlsPublic(3), BlsPublic(10)
+	h1, h2 := BlsHash([]byte("buy")), BlsHash([]byte("sell"))
+	s1, s2 := BlsSign(3, []byte("buy")), BlsSign(10, []byte("sell"))
+	agg := BlsAggregate([]BPoint{s1, s2})
+	for _, c := range []struct{ got, want BPoint }{
+		{pk1, pt(672, 683)}, {pk2, pt(115, 547)}, {h1, BMul(7, P0)}, {h1, pt(115, 472)},
+		{h2, BMul(11, P0)}, {h2, pt(824, 157)}, {s1, pt(493, 621)}, {s1, BMul(4, P0)},
+		{s2, pt(406, 115)}, {s2, BMul(8, P0)}, {agg, pt(969, 464)}, {agg, BMul(12, P0)},
+	} {
+		if !samePoint(c.got, c.want) {
+			t.Fatalf("got %v, want %v", c.got, c.want)
+		}
+	}
+	if !BlsVerify(pk1, []byte("buy"), s1) || !BlsVerify(pk2, []byte("sell"), s2) {
+		t.Fatal("valid signature rejected")
+	}
+	if BlsVerify(pk1, []byte("sell"), s1) {
+		t.Fatal("signature accepted on another message")
+	}
+	if !Pair(h1, pk1).equal(Fp2{789, 947}) || !Pair(h2, pk2).equal(Fp2{842, 512}) ||
+		!Pair(agg, P0).equal(Fp2{130, 960}) {
+		t.Fatal("pairing values differ from the text")
+	}
+	if !BlsAggregateVerify([]BPoint{pk1, pk2}, [][]byte{[]byte("buy"), []byte("sell")}, agg) {
+		t.Fatal("aggregate rejected")
+	}
+}
+
+func TestBlsAggregateEight(t *testing.T) {
+	var pks, sigs []BPoint
+	var msgs [][]byte
+	for i := 0; i < 8; i++ {
+		x := 1 + i*2 // secret keys 1, 3, ..., 15
+		m := []byte(fmt.Sprintf("message %d", i))
+		pks, msgs = append(pks, BlsPublic(x)), append(msgs, m)
+		sigs = append(sigs, BlsSign(x, m))
+	}
+	agg := BlsAggregate(sigs)
+	if !BlsAggregateVerify(pks, msgs, agg) {
+		t.Fatal("the sum of eight signatures fails the check")
+	}
+	bad := BAdd(agg, P0)
+	if BlsAggregateVerify(pks, msgs, bad) {
+		t.Fatal("a changed aggregate passes the check")
+	}
+}
+
+func TestBlsRogueKey(t *testing.T) {
+	// E picks pk_E = t P0 - pk_A and forges a signature of both on one message.
+	pkA, tt := BlsPublic(5), 9
+	pkE := BAdd(BMul(tt, P0), BMul(blsN-1, pkA))
+	m := []byte("pay E")
+	forged := BMul(tt, BlsHash(m))
+	if !BlsAggregateVerify([]BPoint{pkA, pkE}, [][]byte{m, m}, forged) {
+		t.Fatal("the rogue key does not pass")
+	}
+}
