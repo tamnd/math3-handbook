@@ -62,5 +62,5 @@ def stein(a, b):
         c.segment((0, d), (top, d), color="ink", width=1.2)
         c.curve([(float(s), r[0]) for s, r in zip(SS[d], RISK[d])])
         c.curve([(float(s), r[1]) for s, r in zip(SS[d], RISK[d])], color="ink", dash="dashed", width=1.0)
-    a.caption = "d = 3"
-    b.caption = "d = 10"
+    a.caption = "$d = 3$"
+    b.caption = "$d = 10$"

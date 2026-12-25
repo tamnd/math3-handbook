@@ -65,6 +65,5 @@ def risk_set(a, b):
             c.point(q, color="accent", r=1.5)
         c.point((v, v), color="ink", r=1.9)
         c.label((0.55, 0.55), "S", pos="center", color="accent")
-        c.label((v / 2, v / 2), "Q", pos="center")
     a.caption = "chances 1/3 and 2/3"
     b.caption = "chances 1/2 and 3/4"

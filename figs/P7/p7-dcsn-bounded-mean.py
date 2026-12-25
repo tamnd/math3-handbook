@@ -31,7 +31,7 @@ ALT = ("(a) Three increasing curves through 0 that level off at the heights 0.5,
 
 @figure("p7-dcsn-bounded-mean", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)
 def bounded(a, b):
-    a.axes(-3, 3, -1.6, 1.6, xlabel="x", ylabel="", xticks=[-2, 2], yticks=[-1, 1], over=0.1)
+    a.axes(-3, 3, -1.6, 1.6, xlabel="x", ylabel="", xticks=[-2, 2], yticks=[-1, 1], over=0.1, zero="")
     a.segment((-1.6, -1.6), (1.6, 1.6), color="muted", width=0.8, dash="dotted")
     b.axes(-1.6, 1.6, 0, 1.3, xlabel="\\theta", ylabel="", xticks=[-1, 1], yticks=[0.5, 1], over=0.07)
     for m, (col, dash) in STYLE.items():
@@ -43,8 +43,8 @@ def bounded(a, b):
     a.label((3, 0.46), "m = 0.5", pos="above left", color="muted", size="footnotesize")
     a.label((3, 0.98), "m = 1", pos="above left", size="footnotesize")
     a.label((2.4, 1.5), "m = 1.5", pos="above", color="accent", size="footnotesize")
-    b.label((0.5, 1.0), "m = 1.5", pos="above right", color="accent", size="footnotesize")
-    b.label((1.0, 0.45), "m = 1", pos="above right", size="footnotesize")
+    b.label((0.62, 1.0), "m = 1.5", pos="above right", color="accent", size="footnotesize")
+    b.label((0.5, 0.42), "m = 1", pos="above", size="footnotesize")
     b.label((0.42, 0.13), "m = 0.5", pos="below right", color="muted", size="footnotesize")
     a.caption = "rules"
     b.caption = "risks"

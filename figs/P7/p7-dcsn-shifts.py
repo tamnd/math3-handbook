@@ -36,7 +36,7 @@ def shifts(c):
     c.axes(-2.5, 9, 0, 1.1, xlabel="\\theta", ylabel="", xticks=[5], yticks=(), over=0.1)
     for x, m, col, dash in ((XS, FIRST, "accent", "solid"), (XS + SHIFT, SECOND, "ink", "dashed")):
         y = likelihood(x) / TOP
-        keep = (TH > m - 3.2) & (TH < m + 3.2)
+        keep = y > 0.004
         c.curve(list(zip(TH[keep][::40].tolist(), y[keep][::40].tolist())), color=col, dash=dash)
         c.segment((m, 0), (m, float(np.interp(m, TH, y))), color=col, width=0.8)
         for v in x:

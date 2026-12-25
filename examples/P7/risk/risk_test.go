@@ -26,20 +26,23 @@ func TestTenTosses(t *testing.T) {
 	near(t, "left crossing", p, 0.1749, 5e-5)
 	near(t, "right crossing", 1-p, 0.8251, 5e-5)
 	near(t, "estimate from 7 heads", mm(7), 0.6519, 5e-5)
-	t.Logf("n=100 level %.6f, half width %.4f", 1/(4*121.0), math.Sqrt(0.25-100/(4*121.0)))
+	near(t, "level for 100 tosses", 1/(4*121.0), 0.002066, 5e-7)
+	near(t, "half width for 100 tosses", math.Sqrt(0.25-100/(4*121.0)), 0.2083, 5e-5)
 }
 
 func TestJamesStein(t *testing.T) {
 	for _, c := range []struct {
-		d       int
-		s, want float64
-	}{{10, 0, 2}, {10, 5, 4.78}, {10, 10, 6.21}, {10, 20, 7.59}, {10, 40, 8.62}, {10, 100, 9.40}, {3, 0, 2}, {3, 3, 2.59}} {
-		near(t, "James-Stein", JamesSteinRisk(c.d, c.s), c.want, 0.005)
-		t.Logf("d=%d s=%g JS %.4f plus %.4f", c.d, c.s, JamesSteinRisk(c.d, c.s), PositivePartRisk(c.d, c.s))
+		d           int
+		s, js, plus float64
+	}{
+		{10, 0, 2, 1.2577}, {10, 5, 4.7837, 4.4608}, {10, 10, 6.2091, 6.1093}, {10, 20, 7.5872, 7.5810},
+		{10, 40, 8.6172, 8.6172}, {10, 100, 9.3969, 9.3969}, {3, 0, 2, 1.6025}, {3, 3, 2.5903, 2.4521},
+	} {
+		near(t, "James-Stein", JamesSteinRisk(c.d, c.s), c.js, 6e-5)
+		near(t, "positive part", PositivePartRisk(c.d, c.s), c.plus, 6e-5)
 	}
-	for _, a := range []float64{0, 1, 2, 3, math.Sqrt(20), 6, 8} {
-		t.Logf("first coordinate d=10 t=%.3f: %.4f", a, FirstCoordinateRisk(10, a))
-	}
+	near(t, "first coordinate", FirstCoordinateRisk(10, 0), 0.2, 6e-5)
+	near(t, "first coordinate", FirstCoordinateRisk(10, 3), 2.8350, 6e-5)
 }
 
 var players = []struct {
@@ -70,14 +73,15 @@ func TestPlayers(t *testing.T) {
 	for i := range z {
 		if math.Abs(z[i]-p[i]) < math.Abs(y[i]-p[i]) {
 			better++
-		} else {
-			t.Logf("worse for %s: %.4f %.4f %.3f", players[i].name, y[i], z[i], p[i])
+		} else if i != 9 && i != 14 {
+			t.Errorf("not better for %s", players[i].name)
 		}
 	}
 	if better != 16 {
 		t.Errorf("better for %d players, want 16", better)
 	}
-	t.Logf("mean %.5f factor %.5f errors %.5f %.5f Clemente %.4f Munson %.4f", mean, factor, SquaredError(y, p), SquaredError(z, p), z[0], z[16])
+	near(t, "Clemente", z[0], 0.294, 5e-4)
+	near(t, "Munson", z[16], 0.247, 5e-4)
 }
 
 func TestCoin(t *testing.T) {
@@ -85,26 +89,38 @@ func TestCoin(t *testing.T) {
 	near(t, "value", r[0b1100][0], 7.0/27, 1e-14)
 	near(t, "value", r[0b1100][1], 7.0/27, 1e-14)
 	for _, n := range []int{10, 100, 1000, 10000, 100000} {
-		prior, share, low, high := Play(r, n)
+		_, _, low, high := Play(r, n)
 		bound := math.Sqrt(math.Ln2 / (2 * float64(n)))
 		if low > 7.0/27+1e-12 || high < 7.0/27-1e-12 || high-low > bound {
 			t.Errorf("n = %d: [%v, %v], bound %v", n, low, high, bound)
 		}
-		t.Logf("n=%d prior %.4f low %.5f high %.5f gap %.5f bound %.5f share %.3f", n, prior[0], low, high, high-low, bound, share)
 	}
 	r = CoinTests(0.5, 0.75)
 	prior, share, low, high := Play(r, 100000)
-	t.Logf("1/2 vs 3/4: prior %.4f low %.5f high %.5f share %.4f", prior[0], low, high, share)
+	near(t, "prior", prior[0], 9.0/17, 2e-4)
+	near(t, "low", low, 0.33820, 6e-6)
+	near(t, "high", high, 0.33831, 6e-6)
+	if v := 23.0 / 68; low > v || high < v {
+		t.Errorf("[%v, %v] does not contain %v", low, high, v)
+	}
+	near(t, "share of m = 2", share[0b1100], 0.569, 5e-4)
+	near(t, "share of m = 3", share[0b1000], 0.431, 5e-4)
 }
 
 func TestBoundedMean(t *testing.T) {
-	for _, m := range []float64{0.5, 1, 1.05, 1.06, 1.5} {
+	for _, c := range []struct{ m, end, zero float64 }{
+		{0.5, 0.19899, 0.04338}, {1, 0.44960, 0.39429}, {1.05, 0.46141, 0.45431},
+		{1.06, 0.46342, 0.46690}, {1.5, 0.44380, 1.21646},
+	} {
+		m := c.m
 		rule := func(x float64) float64 { return m * math.Tanh(m*x) }
-		end, worst := MeanRisk(m, rule), 0.0
+		near(t, "risk at m", MeanRisk(m, rule), c.end, 6e-6)
+		near(t, "risk at 0", MeanRisk(0, rule), c.zero, 6e-6)
+		worst := 0.0
 		for i := 0; i <= 200; i++ {
 			worst = max(worst, MeanRisk(m*float64(i)/200, rule))
 		}
-		t.Logf("m=%g end %.5f worst %.5f at0 %.5f linear %.5f", m, end, worst, MeanRisk(0, rule), m*m/(1+m*m))
+		near(t, "largest risk", worst, max(c.end, c.zero), 6e-6)
 	}
 	w, r := ThreePoints(1.5)
 	rule := PriorMean([]float64{-1.5, 0, 1.5}, []float64{(1 - w) / 2, w, (1 - w) / 2})
@@ -112,5 +128,7 @@ func TestBoundedMean(t *testing.T) {
 	for i := 0; i <= 600; i++ {
 		worst = max(worst, MeanRisk(1.5*float64(i)/600, rule))
 	}
-	t.Logf("m=1.5 w=%.5f r=%.5f worst %.5f", w, r, worst)
+	near(t, "weight of 0", w, 0.3117, 5e-5)
+	near(t, "Bayes risk", r, 0.5562, 5e-5)
+	near(t, "largest risk", worst, r, 1e-5)
 }

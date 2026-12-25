@@ -30,14 +30,14 @@ ALT = ("(a) A thick horizontal line at the height 1 and three parabolas with the
 
 @figure("p7-dcsn-blyth", size=(FULL, 1.95), panels=2, share=False, aspect="auto", alt=ALT)
 def blyth(a, b):
-    a.axes(-6, 6, 0, 2.1, xlabel="\\theta", ylabel="", xticks=[-5, 5], yticks=[1, 2], over=0.1)
-    a.segment((-6, 1), (6, 1), color="ink", width=1.8)
+    a.axes(-7, 7, 0, 2.1, xlabel="\\theta", ylabel="", xticks=[-5, 0, 5], yticks=[1, 2], over=0.1, origin=(-7, 0))
+    a.segment((-7, 1), (7, 1), color="ink", width=1.8)
     for j, col, dash in ((1, "muted", "solid"), (4, "ink", "dashed"), (16, "accent", "solid")):
-        top = min(6.0, math.sqrt(2.1 * (1 + j) ** 2 - j * j))
+        top = min(7.0, math.sqrt(2.1 * (1 + j) ** 2 - j * j))
         a.curve([(float(t), risk(j, float(t))) for t in np.linspace(-top, top, 121)], color=col, dash=dash)
-    a.label((2.5, 1.8), "j = 1", pos="right", color="muted", size="footnotesize")
-    a.label((4.9, 1.6), "j = 4", pos="above left", size="footnotesize")
-    a.label((0, 0.86), "j = 16", pos="below right", color="accent", size="footnotesize")
+    a.label((0, 0.27), "j = 1", pos="below", color="muted", size="footnotesize")
+    a.label((5.0, 1.72), "j = 4", pos="above left", size="footnotesize")
+    a.label((-4.6, 0.86), "j = 16", pos="below", color="accent", size="footnotesize")
     a.caption = "risks"
     b.axes(0, 64, 0, 2.1, xlabel="j", ylabel="", xticks=[20, 40, 60], yticks=[1, 2], over=0.1)
     b.segment((0, 2), (64, 2), color="muted", width=0.5, dash="dotted")

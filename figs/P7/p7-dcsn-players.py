@@ -37,6 +37,6 @@ def players(c):
     for row, values in ((2, Y), (1, Z), (0, REST)):
         for v in values:
             c.point((v, row), color="ink", r=1.3)
-    c.label((0.405, 1.93), "45 times at bat", pos="below right", math=False, size="footnotesize")
-    c.label((0.405, 1.0), "shrunken", pos="right", math=False, size="footnotesize")
-    c.label((0.405, 0.0), "rest of the season", pos="right", math=False, size="footnotesize")
+    c.label((0.41, 2.0), "45 times at bat", pos="right", math=False, size="footnotesize")
+    c.label((0.41, 1.0), "shrunken", pos="right", math=False, size="footnotesize")
+    c.label((0.41, 0.0), "rest of the season", pos="right", math=False, size="footnotesize")
