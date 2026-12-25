@@ -163,7 +163,7 @@ func TestFaces(t *testing.T) {
 	}
 }
 
-// TestSigns checks ex:mlch-signs and all other choices of degrees.
+// TestSigns checks that the two routes of sec:mlch-opening have the same sign in Vect(Z/2, omega), for all degrees.
 func TestSigns(t *testing.T) {
 	s, l := words(short), words(long)
 	if len(s) != 4 || len(l) != 7 {
