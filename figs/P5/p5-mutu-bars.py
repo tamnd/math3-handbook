@@ -23,10 +23,10 @@ INFO = float((TABLE * np.log2(TABLE / np.outer(TABLE.sum(axis=1), TABLE.sum(axis
 assert np.allclose([PAIR, X, Y, Y_X, X_Y, INFO], [2.366, 1, 1.581, 1.366, 0.785, 0.215], atol=6e-4)
 assert np.allclose([X + Y - PAIR, X - X_Y, Y - Y_X], INFO)
 
-ALT = ("Three rows of bars with the same total length 2.366. The first row is one bar for H(X, Y). The second row "
-       "is H(X) with the length 1 and then H(Y | X). The third row is H(X | Y) with the length 0.785 and then "
-       "H(Y). Two dashed lines at 0.785 and 1 mark the part where the bars for H(X) and H(Y) lie over each other. "
-       "It is I(X; Y).")
+ALT = ("Three rows of bars with the same total length 2.366. The first row is one bar for H(X, Y). The second row is "
+       "H(X) with the length 1 and then H(Y | X). The third row is H(X | Y) with the length 0.785 and then H(Y). Two "
+       "dashed lines at 0.785 and 1 mark the part where the bars for H(X) and H(Y) lie over each other. Below the "
+       "three rows, between these two lines, a short solid bar shows this part: I(X; Y) = 0.215.")
 
 
 @figure("p5-mutu-bars", size=(FULL, 2.2), aspect="auto", alt=ALT)

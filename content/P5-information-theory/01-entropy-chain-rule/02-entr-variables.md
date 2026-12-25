@@ -41,7 +41,7 @@ $$ p(x^n) = p(x_1) \, p(x_2 \mid x_1) \, p(x_3 \mid x_1 x_2) \cdots p(x_n \mid x
 The factor for $i = 1$ is $p(x_1)$, since the empty past says nothing. If the $X_i$ are independent copies of $X$, then $p(x^n) = p(x_1) p(x_2) \cdots p(x_n)$.
 
 ::: example ex:entr-word (The chance of a word)
-Let the letters be independent with $p(a) = \frac23$ and $p(b) = \frac13$. The word $aab$ has the chance $\frac23 \cdot \frac23 \cdot \frac13 = \frac4{27}$, and so do $aba$ and $baa$. The chance of a word depends only on the number of its letters $b$.
+Let the letters be independent with $p(a) = \frac23$ and $p(b) = \frac13$. The word $aab$ has the chance $\frac23 \cdot \frac23 \cdot \frac13 = \frac4{27}$, and so do $aba$ and $baa$. Among the words of one length, the chance of a word depends only on the number of its letters $b$.
 :::
 
 ::: check chk:entr-variables
