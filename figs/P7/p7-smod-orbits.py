@@ -50,7 +50,7 @@ def orbits(a, b):
     a.label((1.24, 0.34), "\\tfrac12", pos="center", size="footnotesize")
     a.label((0.34, 1.24), "\\tfrac12", pos="center", size="footnotesize")
     a.caption = "two tosses"
-    w = 2.35
+    w = 2.65
     b.view(-w, w, -w, w)
     b.arrow((-w, 0), (w, 0), color="muted", width=0.5)
     b.arrow((0, -w), (0, w), color="muted", width=0.5)
