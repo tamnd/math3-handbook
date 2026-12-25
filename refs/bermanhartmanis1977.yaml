@@ -1,0 +1,12 @@
+key: bermanhartmanis1977
+type: article
+authors: [Leonard Berman, Juris Hartmanis]
+title: On isomorphisms and density of NP and other complete sets
+venue: SIAM Journal on Computing
+volume: "6"
+number: "2"
+pages: 305-322
+year: 1977
+doi: 10.1137/0206023
+open: false
+note: Proves that NP-complete sets with a padding function are isomorphic in polynomial time, conjectures that all NP-complete sets are isomorphic, and asks if a sparse set can be NP-complete.

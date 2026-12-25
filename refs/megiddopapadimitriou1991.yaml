@@ -1,0 +1,12 @@
+key: megiddopapadimitriou1991
+type: article
+authors: [Nimrod Megiddo, Christos H. Papadimitriou]
+title: On total functions, existence theorems and computational complexity
+venue: Theoretical Computer Science
+volume: "81"
+number: "2"
+pages: 317-324
+year: 1991
+doi: 10.1016/0304-3975(91)90200-L
+open: false
+note: Defines the class TFNP of search problems in which each input has a solution, and shows that such a problem cannot be NP-hard unless NP = coNP.
