@@ -1,0 +1,12 @@
+key: hartley1928
+type: article
+authors: [R. V. L. Hartley]
+title: Transmission of information
+journal: Bell System Technical Journal
+volume: 7
+number: 3
+year: 1928
+pages: 535-563
+doi: 10.1002/j.1538-7305.1928.tb01236.x
+open: false
+note: Measures the information of a message by a logarithm of the number of possible messages. Shannon names this paper as a basis of his theory.
