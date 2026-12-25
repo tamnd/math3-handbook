@@ -60,7 +60,6 @@ func (B Algebra) Some(t Name, body func(x Name) uint64) uint64 {
 	return value
 }
 
-
 // Separate gives the name of the set of all x in t with body(x).
 func (B Algebra) Separate(t Name, body func(x Name) uint64) Name {
 	var s Name
