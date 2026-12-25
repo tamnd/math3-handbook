@@ -6079,6 +6079,64 @@
     vi: bổ đề Croot-Lev-Pach
   home: D7/09-polynomial-method/05-capm-cap-sets
   prerequisites: [rank-of-matrix]
+# D7 Chapter 12 Hypergraph containers
+- id: independent-set-hypergraph
+  term:
+    en: independent set of a hypergraph
+    vi: tập độc lập của siêu đồ thị
+  forms:
+    en: [independent sets of a hypergraph, independent sets of hypergraphs]
+    vi: [các tập độc lập của siêu đồ thị]
+  home: D7/12-hypergraph-containers/03-hcon-lemma
+  prerequisites: [uniform-hypergraph]
+- id: maximum-codegree
+  term:
+    en: maximum codegree
+    vi: bậc chung lớn nhất
+  forms:
+    en: [maximum codegrees]
+    vi: [các bậc chung lớn nhất]
+  home: D7/12-hypergraph-containers/03-hcon-lemma
+  prerequisites: [uniform-hypergraph]
+- id: fingerprint-container
+  term:
+    en: fingerprint of an independent set
+    vi: dấu vân tay của tập độc lập
+  forms:
+    en: [fingerprints of independent sets]
+    vi: [các dấu vân tay của tập độc lập]
+  home: D7/12-hypergraph-containers/03-hcon-lemma
+  prerequisites: [independent-set-hypergraph]
+- id: hypergraph-container
+  term:
+    en: container
+    vi: container
+  forms:
+    en: [containers]
+    vi: [các container]
+  home: D7/12-hypergraph-containers/03-hcon-lemma
+  prerequisites: [independent-set-hypergraph, fingerprint-container]
+- id: container-lemma
+  term:
+    en: hypergraph container lemma
+    vi: bổ đề container cho siêu đồ thị
+  home: D7/12-hypergraph-containers/03-hcon-lemma
+  prerequisites: [hypergraph-container, maximum-codegree]
+- id: two-density
+  term:
+    en: 2-density
+    vi: 2-mật độ
+  forms:
+    en: [2-densities]
+    vi: [các 2-mật độ]
+  home: D7/12-hypergraph-containers/05-hcon-main
+  prerequisites: [subgraph]
+- id: random-turan-theorem
+  term:
+    en: random Turán theorem
+    vi: định lý Turán cho đồ thị ngẫu nhiên
+  home: D7/12-hypergraph-containers/07-hcon-random-turan
+  prerequisites: [turan-density, binomial-random-graph, two-density]
 # D7 Chapter 10 Flag algebras
 - id: graph-flag
   term:

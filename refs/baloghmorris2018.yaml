@@ -1,0 +1,12 @@
+key: baloghmorris2018
+type: inproceedings
+authors: [József Balogh, Robert Morris, Wojciech Samotij]
+title: "The method of hypergraph containers"
+booktitle: Proceedings of the International Congress of Mathematicians, Rio de Janeiro 2018
+publisher: World Scientific
+year: 2018
+pages: 3059-3092
+doi: 10.1142/9789813272880_0172
+url: https://arxiv.org/abs/1801.04584
+open: true
+note: A survey of the container method with many applications. The container lemma of D7 Chapter 12 has the form of this survey.
