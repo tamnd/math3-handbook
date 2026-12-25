@@ -22,4 +22,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need the simulation with a timetable (@sec:npcr-short), logarithmic space (@sec:spcx-log-space), the polynomial hierarchy (@sec:phie-levels) and error reduction (@sec:bppr-amplify). From F5 you need the machine with one tape and the class $\mathrm{P}$ (@def:pnp-time-class). The section on Barrington's theorem uses permutations and their cycles from Chapter 6 of A3.
+You need the simulation with a timetable (@sec:npcr-short), logarithmic space (@sec:spcx-log-space), the polynomial hierarchy (@sec:phie-levels) and error reduction (@sec:bppr-amplify). From F5 you need the machine with one tape and the class $\mathrm{P}$ (@def:pnp-time-class). The section on Barrington's theorem uses permutations and their cycles (@def:cycle-decomposition).
