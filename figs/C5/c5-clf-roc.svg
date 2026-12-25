@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.55pt" height="194.5pt" viewBox="0 0 298.55 194.5">
 <!-- figure c5-clf-roc from figs/C5/c5-clf-roc.py, function roc_plot; fig:clf-roc -->
-<metadata id="m3-figure">{"name": "c5-clf-roc", "source": "figs/C5/c5-clf-roc.py", "function": "roc_plot", "labels": ["fig:clf-roc"], "sha256": "ad417c4e893698d19c3145c4335f614e4d1556b7019ba8cea1ebd720f808bc2f", "alt": "Four step curves in the corner of the ROC square with the false positive rate from 0 to 0.4 across and the sensitivity from 0.6 to 1 up. All four climb close to the left edge and reach 0.9 before a false positive rate of 0.1. A dot on each curve marks the rule with the threshold one half: LDA at the lowest false positive rate, the logistic model at the highest."}</metadata>
+<metadata id="m3-figure">{"name": "c5-clf-roc", "source": "figs/C5/c5-clf-roc.py", "function": "roc_plot", "labels": ["fig:clf-roc"], "sha256": "524b6e7f0281f7785a2525d58275d160397c76275c159aa13c8e92577984bf17", "alt": "Three step curves and one broken line in the corner of the ROC square with the false positive rate from 0 to 0.4 across and the sensitivity from 0.6 to 1 up. All four climb close to the left edge and reach 0.9 before a false positive rate of 0.1. A dot on each curve marks the rule with the threshold one half: LDA at the lowest false positive rate, the logistic model at the highest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
