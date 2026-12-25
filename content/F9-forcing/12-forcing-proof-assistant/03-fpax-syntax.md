@@ -72,10 +72,10 @@ The language has no terms except variables, so allE puts a variable $y$ into $\v
   | allE {n} {Γ : Set (Fml n)} {φ} (i) : Prf Γ (all φ) → Prf Γ (inst φ i)
 ```
 
-In the line `allI` the set $\Gamma$ is moved up by one number, so the variable $0$ occurs in no formula of it. This is the condition "$x$ is new" of the books, @def:fnd-eigenvariable, written as arithmetic. The calculus of F2 has more rules, since it has more signs. For the abbreviations above they can be derived from the eight. There is one difference: without a free variable our rules do not prove that something exists. The axioms of ZFC say it, so for ZFC nothing changes.
+In the line `allI` the set $\Gamma$ is moved up by one number, so the variable $0$ occurs in no formula of it. This is the condition "$x$ is new" of the books, @def:fnd-eigenvariable, written as arithmetic. In `allE`, `inst φ i` is $\varphi$ with the variable $i$ in the place of $0$. The calculus of F2 has more rules, since it has more signs. For the abbreviations above they can be derived from the eight. There is one difference: without a free variable our rules do not prove that something exists. The axioms of ZFC say it, so for ZFC nothing changes.
 
 ::: example ex:fpax-derivation (No set contains all sets)
-Suppose that no set is an element of itself. Then no set contains all sets: $\forall x\, \neg\, x \in x \ \vdash\ \forall x\, \neg \forall y\; y \in x$. @fig:fpax-syntax shows the derivation as a tree. Fix $x$, and suppose $\forall y\; y \in x$. Take $y = x$ in it, and get $x \in x$. The axiom gives $\neg\, x \in x$, a contradiction. In Lean the proof is one term, and it has the shape of the tree.
+Suppose that no set is an element of itself. Then no set contains all sets: $\forall x\, \neg\, x \in x \ \vdash\ \forall x\, \neg \forall y\; y \in x$. @fig:fpax-syntax shows the derivation as a tree. Fix $x$, and suppose $\forall y\; y \in x$. Take $y = x$ in it, and get $x \in x$. The axiom gives $\neg\, x \in x$, a contradiction. In Lean the proof is one term with the shape of the tree. In `mem 0 1` the number $0$ is $y$, and $1$ is $x$.
 
 ```lean
 theorem no_universal_set :
@@ -103,7 +103,7 @@ def Independent (T : Set (Fml 0)) (φ : Fml 0) : Prop :=
 
 The theorem that the proof assistant must show is `Independent ZFC CH`. For a full statement two more definitions are needed: the set `ZFC : Set (Fml 0)` and the sentence `CH : Fml 0`. The set is infinite, but its definition is short. The schema of separation is a *function* that takes a formula and gives a sentence, and the set contains all its values. In Lean 3 the line reads `theorem independence_of_CH : independent ZFC CH_f`, and these two definitions are in the files `zfc.lean` and `zfc_expanded.lean`.
 
-With the parts that Mathlib has, we could state another theorem: CH holds in some models of ZFC and fails in others. By the completeness theorem (@thm:henk-completeness) this says the same, but the reader must know this theorem.
+With the parts that Mathlib has, we could state another theorem: CH holds in some models of ZFC and fails in others. By the completeness theorem (@thm:henk-completeness) this says the same, but you must know this theorem.
 
 How does one prove that there is no derivation? With soundness. If each rule leads from true formulas to true formulas, then a derivation from $T$ gives a formula that is true wherever $T$ is true (@thm:fnd-soundness). So one structure in which $T$ is true and $\varphi$ is false is enough (@cor:fnd-countermodel). Section 12.5 proves soundness again, with values in a Boolean algebra in place of "true" and "false".
 

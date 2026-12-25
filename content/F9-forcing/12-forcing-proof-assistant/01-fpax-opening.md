@@ -22,7 +22,7 @@ So the program does not know what a set is, or a model, or a forcing poset. For 
 
 The first two things belong to Section 12.3, and the third one to Sections 12.2 and 12.4.
 
-A reader who wants to trust the result must read the first two things. If the file has a wrong axiom of replacement, then the checker proves a theorem about another theory. But the reader need not read the proof. In the project in Lean 3 the first two are a small part of more than 21,000 lines.
+If you want to trust the result, you must read the first two things. If the file has a wrong axiom of replacement, then the checker proves a theorem about another theory. But you need not read the proof. In the project in Lean 3 the first two are a small part of more than 21,000 lines.
 
 ## Which theory proves the theorem?
 

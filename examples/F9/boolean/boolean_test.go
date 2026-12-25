@@ -144,7 +144,7 @@ func TestTable(t *testing.T) {
 	if len(classes) != 16 {
 		t.Errorf("%d classes", len(classes))
 	}
-	if count[0]+count[a]+count[b]+count[one] != 65536 {
+	if count[0] != 24336 || count[a] != 15600 || count[b] != 15600 || count[one] != 10000 {
 		t.Errorf("counts %v", count)
 	}
 }

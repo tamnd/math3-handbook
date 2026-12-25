@@ -70,10 +70,10 @@ The word `Definable` in Mathlib does not say "defined by a formula of set theory
 The type of all trees over $\mathcal{U}$ is not in $\mathcal{U}$. If it were, then we could take it as an index type and make a tree of all trees, a set that contains all sets. In Lean the universes are `Type 0`, `Type 1`, `Type 2` and so on. The type `ZFSet.{0}` is in `Type 1`, and there it is an index type like the others. So there is a *set* over `Type 1` whose elements are copies of all the sets over `Type 0` (@fig:fpax-universes).
 
 ::: figure fig:fpax-universes {fig=f9-fpax-universes width=0.9}
-The sets over two universes. The large cone is `ZFSet.{1}`. The shaded cone in it is a copy of `ZFSet.{0}`, and it is one element of the large cone. Its height is `univ.{0,1}`, the number of types in `Type 0`, and it is an inaccessible cardinal of the large cone.
+The sets over two universes. The large cone is `ZFSet.{1}`. The shaded cone in it is a copy of `ZFSet.{0}`, and it is one element of the large cone. Its height is `univ.{0,1}`, the number of ordinals of `Type 0`, and it is an inaccessible cardinal of the large cone.
 :::
 
-In set theory we know this picture. If $\kappa$ is inaccessible, then $V_\kappa$ is a set in which all axioms of ZFC hold (@thm:cum-inaccessible-model). A universe plays the role of such a $V_\kappa$. Mathlib has the exact statement. Let `univ.{0,1}` be the cardinal number of the type `Type 0`, counted in `Type 1`.
+In set theory we know this picture. If $\kappa$ is inaccessible, then $V_\kappa$ is a set in which all axioms of ZFC hold (@thm:cum-inaccessible-model). A universe plays the role of such a $V_\kappa$. Mathlib has the exact statement. Let `univ.{0,1}` be the cardinal number of the type `Ordinal.{0}` of the ordinals of `Type 0`, counted in `Type 1`.
 
 ```lean
 open Cardinal in

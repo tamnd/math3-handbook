@@ -20,7 +20,7 @@ To check such a claim you do not read the proofs. You ask four questions. Does t
 
 ## What is it good for?
 
-Nobody doubted Cohen's theorem before 2020. So what did we get?
+What did we get?
 
 - *Exact lists.* The 22 instances of Section 12.7 came from a program that does not accept "and so on".
 - *Better statements.* A definition that is wrong for the empty set is found on the same day.

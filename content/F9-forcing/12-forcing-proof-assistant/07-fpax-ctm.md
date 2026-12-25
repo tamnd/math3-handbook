@@ -37,7 +37,7 @@ The third row is the theorem of Section 5.6 seen from close by. For an instance 
 In the paper they also say where the time went. The mathematics of $\neg$CH was complete at the end of November 2020, and the last line nine months later. This time went into facts such as "this construction belongs to $M$" and "this formula has three free variables".
 
 ::: example ex:fpax-three-languages (One lemma in three languages)
-Here is @lem:cnch-delta-system in words. Each uncountable family $F$ of finite sets has an uncountable subfamily $D$ and a set $R$ such that $A \cap B = R$ for all different $A, B \in D$. In Isabelle/ZF the lemma is this text, from the archive entry [@gunther2022].
+Here is @lem:cnch-delta-system in words. Each uncountable family $F$ of finite sets has an uncountable subfamily $D$ and a set $R$ such that $A \cap B = R$ for all different $A, B \in D$. In Isabelle/ZF the lemma is this text, from the archive entry [@terraf2020].
 
 ```text
 lemma delta_system_uncountable:

@@ -1799,6 +1799,8 @@ symbols:
     concept: implication
     volume: F1
     local:
+      - meaning: 'the element \neg x \vee y of a Boolean algebra, as x \Rightarrow y'
+        scope: F9/12-forcing-proof-assistant
       - meaning: a natural transformation from a functor F to a functor G, as F => G
         scope: F6
       - meaning: parallel reduction of λ-terms, any set of redexes contracted at once

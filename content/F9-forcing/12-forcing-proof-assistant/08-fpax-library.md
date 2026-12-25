@@ -104,7 +104,7 @@ The definition `add` contains a proof, because with one more pair the condition 
 
 ## Δ-systems
 
-The statement `delta_system` stands in @ex:fpax-three-languages. Its proof in Lean has 60 lines, and you find them in the solutions. The steps are those of a proof on paper. Some $n$ is the size of uncountably many members, so we can suppose that all members have $n$ elements. Then we use induction on $n$.
+The statement `delta_system` stands in @ex:fpax-three-languages. Its proof in Lean has about 60 lines, and you find them in the solutions. The steps are those of a proof on paper. Some $n$ is the size of uncountably many members, so we can suppose that all members have $n$ elements. Then we use induction on $n$.
 
 1. Some point $x$ is in uncountably many members. Take these members, and remove $x$ from each. The hypothesis for $n - 1$ gives a Δ-system with a root $R$. Put $x$ back. The new root is $R \cup \{x\}$.
 2. Each point is in countably many members only. By Zorn's lemma there is a maximal family $D$ of pairwise disjoint members. If $D$ were countable, then only countably many members would meet a member of $D$. So some member would be disjoint from all of them, and $D$ would not be maximal. So $D$ is uncountable, with the root $\emptyset$.

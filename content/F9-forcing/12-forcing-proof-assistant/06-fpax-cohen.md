@@ -76,7 +76,7 @@ The lemmas of the proof and the sections where they stand. The left column is th
 
 ## A map of the project in Lean 3
 
-Han and van Doorn [@han2020] formalized this proof in Lean 3. We read the public repository of their project Flypitch [@flypitch2024] on 25 December 2026. It has 24 files with 21,722 lines. The table names the files that belong to the steps of this chapter.
+Han and van Doorn [@han2020] formalized this proof in Lean 3. We read the public repository of their project Flypitch [@flypitch2024] on 25 December 2026. Its folder `src` has 31 files with 22,499 lines. The table names the files that belong to the steps of this chapter.
 
 | files | lines | content | where in this volume |
 |---|---|---|---|
