@@ -1,7 +1,7 @@
 ---
 title: Ngôn ngữ của lý thuyết tập hợp
 source: content/F3-set-theory/01-paradoxes-axioms/02-zfc-language.md
-source_hash: "4c70a851"
+source_hash: "db08d8e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Lớp là một cách nói. Khi ta nói “$a$ thuộc lớp $C$”, ta muốn n
 ::: example ex:zfc-classes (Lớp)
 1. Lớp $\mathbf{V} = \{x : x = x\}$ của mọi tập.
 2. Lớp Russell $\{x : x \notin x\}$.
-3. Lớp $\{x : x = \{y, z\}$ với một $y$ và một $z\}$ của mọi tập có nhiều nhất hai phần tử.
+3. Lớp $\{x : x = \{y, z\}$ với một $y$ và một $z\}$ của mọi tập có một hoặc hai phần tử.
 4. Với một tập $A$, lớp $\{x : x \in A \wedge x \notin x\}$. Nó là một tập, theo tiên đề tách của Mục 1.3.
 :::
 
@@ -72,7 +72,7 @@ Ta viết lớp bằng chữ đậm, như $\mathbf{V}$. Các phép toán của F
 
 Lý thuyết ZFC là một danh sách các phát biểu trong ngôn ngữ này. Mỗi phát biểu được gọi là một tiên đề, và các định lý của lý thuyết tập hợp là các phát biểu suy ra từ các tiên đề bằng logic của F1. Bốn mục tiếp theo đưa ra các tiên đề theo thứ tự sau:
 
-1. mở rộng và tách (Mục 1.3);
+1. ngoại diên và tách (Mục 1.3);
 2. cặp, hợp và tập lũy thừa (Mục 1.4);
 3. vô hạn và thay thế (Mục 1.5);
 4. chính quy và chọn (Mục 1.6).

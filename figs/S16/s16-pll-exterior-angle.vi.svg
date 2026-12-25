@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.89pt" height="104.02pt" viewBox="0 0 199.89 104.02">
 <!-- figure s16-pll-exterior-angle from figs/S16/s16-pll-sum.py, function exterior_angle; fig:pll-exterior-angle -->
-<metadata id="m3-figure">{"name": "s16-pll-exterior-angle", "source": "figs/S16/s16-pll-sum.py", "function": "exterior_angle", "labels": ["fig:pll-exterior-angle"], "sha256": "944a0733e06e4ba725523c44d53448be3a98664cfee2a70025aa7bb631aab441"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pll-exterior-angle", "source": "figs/S16/s16-pll-sum.py", "function": "exterior_angle", "labels": ["fig:pll-exterior-angle"], "sha256": "f04d6ae04dd4ce0e5e7ed456740ed87a3c4e55a320fa9dea06344e0e291725c5", "alt": "Tam giác ABC, A ở trên, B ở dưới bên trái; BC kéo dài đến D bên phải. Tia CE đi lên giữa CA và CD. Góc alpha được đánh dấu tại A và ở góc ACE; beta tại B và ở góc ECD."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

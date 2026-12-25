@@ -10,6 +10,9 @@ title: The algorithm
 Let $W$ be a similarity graph with all degrees positive, and let $\lambda_k < \lambda_{k + 1}$ for $L_{\mathrm{sym}}$. Let $U$ be an $n \times k$ matrix with orthonormal columns that are eigenvectors of $L_{\mathrm{sym}}$ for $\lambda_1, \dots, \lambda_k$, and let $u_i^{\mathsf T}$ be row $i$ of $U$. The **spectral embedding** maps vertex $i$ to $t_i = u_i / \lVert u_i \rVert$, or to $t_i = 0$ when $u_i = 0$.
 :::
 
+::: lean def:spc-embedding
+:::
+
 The matrix $U$ is not unique. Its columns span the sum of the eigenspaces for $\lambda_1, \dots, \lambda_k$, which is unique because $\lambda_k < \lambda_{k + 1}$. Each other choice is $U Q$ with $Q$ orthogonal, and it maps vertex $i$ to $Q^{\mathsf T} t_i$. An orthogonal map keeps all distances, so k-means gives the same clusters for both. The method does not depend on the eigenvectors that a solver happens to return.
 
 **Spectral clustering** clusters the vertices of a similarity graph by k-means on a spectral embedding. @alg:spc-njw states it in the form of Ng, Jordan and Weiss.
@@ -52,6 +55,9 @@ Row $i$ of $Z$ has the single nonzero entry $\sqrt{d_i / \operatorname{vol} A_j}
 For part 3, the embedded data hold $k$ distinct points $q_1, \dots, q_k$, at distance $\sqrt 2$ from each other. k-means++ picks its first centre among the data. Each later centre is picked with probability proportional to the squared distance to the nearest centre so far (@alg:kmc-plusplus). A point equal to a centre has probability 0, so each pick is a new $q_j$, and the $k$ centres are $q_1, \dots, q_k$. The first assignment step puts each $t_i = q_j$ with the centre at distance 0, so the clusters are the components. The means are the same centres, and the next step changes no label. The objective is 0, its least value, so the best of several runs is again the components.
 :::
 
+::: lean thm:spc-ideal
+:::
+
 The scaling to length 1 matters. Without it the rows of a component lie on the ray through $q_j$, at the distances $\sqrt{d_i / \operatorname{vol} A_j}$ from the origin. A vertex of small degree then sits near the origin, near the rays of all the components. When a few edges join the components, such a vertex is easy to misplace.
 
 @fig:spc-rings returns to the rings of Chapter 7. With $k = 2$, k-means (20 runs, seed 2) cuts the plane into two halves, with adjusted Rand index $-0.0012$ (@def:kmc-ari). The 10-nearest-neighbour graph of @sec:spc-graphs has the rings as its components, and @thm:spc-ideal applies: spectral clustering finds the rings.
@@ -81,7 +87,7 @@ On the karate club, from a normal start vector with seed 1, the error of $\lambd
 The digits graph of @sec:spc-graphs has 1797 vertices. Two hundred Lanczos steps give the ten least eigenvalues of $L_{\mathrm{sym}}$ with residuals below $10^{-12}$. They are 0, $0.0028$, $0.0061$, $0.0080$, $0.0092$, $0.0121$, $0.0127$, $0.0184$, $0.0208$ and $0.0337$, and the eleventh is $0.0373$ (@fig:spc-digits, left). The jump after the tenth is $0.0035$, less than the jump $0.0130$ before it. So the eigengap rule does not suggest 10 groups, and we take $k = 10$ from the ten digits.
 
 ::: figure fig:spc-digits {fig=c5-spc-digits width=0.95}
-Left: the twelve least eigenvalues of $L_{\mathrm{sym}}$ for the 10-nearest-neighbour graph of the 1797 digits [@alpaydin1998], with no clear jump after the tenth. The largest jump among them is after the eleventh, to $0.0548$. Right: the counts of each digit (columns) in each of the ten clusters of @alg:spc-njw (rows). The adjusted Rand index is 0.8192 and 202 images are misplaced. The ones fall into three clusters, of 98, 57 and 27 images, shared with the eights, the nines and the threes.
+Left: the twelve least eigenvalues of $L_{\mathrm{sym}}$ for the 10-nearest-neighbour graph of the 1797 digits [@alpaydin1998], with no clear jump after the tenth. The largest jump among them is after the eleventh, to $0.0548$. Right: the counts of each digit (columns) in each of the ten clusters of @alg:spc-njw (rows). The adjusted Rand index is 0.8192 and 202 images are misplaced. The ones fall into three clusters, 98, 57 and 27 of them, shared with the eights, the nines and the threes.
 :::
 
 Spectral clustering with 20 runs of k-means (seed 1) misplaces 202 of the 1797 images, with adjusted Rand index 0.8192. Plain k-means on the raw grey levels, with the same seed and runs, misplaces 367 with index 0.6717. Seven clusters are almost pure digits. The ones are the hardest: their images vary in slant and in thickness, and the graph joins many of them to eights, nines and threes.

@@ -1,0 +1,72 @@
+---
+title: Monomial orders
+---
+
+Division needs to know which term comes first. In several variables there is a choice.
+
+::: definition def:grob-monomial-order (Monomial order)
+A **monomial order** on $P$ is a total order on the monomials of $P$ with two properties.
+
+1. If $x^\alpha > x^\beta$, then $x^\alpha x^\gamma > x^\beta x^\gamma$ for every monomial $x^\gamma$.
+2. $x^\alpha \ge 1$ for every monomial $x^\alpha$.
+:::
+
+::: lean def:grob-monomial-order
+:::
+
+If $x^\beta$ divides $x^\alpha$, then $x^\alpha \ge x^\beta$: multiply $x^{\alpha - \beta} \ge 1$ by $x^\beta$. For $n = 1$ there is one monomial order, $1 < x < x^2 < \cdots$. For $n \ge 2$ we use three. Let $\alpha \ne \beta$, and let $|\alpha| = \alpha_1 + \dots + \alpha_n$ be the degree of $x^\alpha$.
+
+- *Lexicographic order* (lex): $x^\alpha > x^\beta$ when the first nonzero entry of $\alpha - \beta$ is positive. This is the order of A4, Chapter 11.
+- *Graded lexicographic order* (grlex): $x^\alpha > x^\beta$ when $|\alpha| > |\beta|$, or $|\alpha| = |\beta|$ and $x^\alpha > x^\beta$ in lex.
+- *Graded reverse lexicographic order* (grevlex): $x^\alpha > x^\beta$ when $|\alpha| > |\beta|$, or $|\alpha| = |\beta|$ and the last nonzero entry of $\alpha - \beta$ is negative.
+
+Each rule reads only $\alpha - \beta$ and the sign of one number, which changes with the sign of $\alpha - \beta$. The relation is transitive, because the set of $\alpha - \beta$ with $x^\alpha > x^\beta$ is closed under addition. To see this for lex, let $u$ and $v$ lie in the set. The first nonzero entry of $u + v$ is at the smaller of the two positions where $u$ and $v$ have theirs, and it is positive. For grlex and grevlex the degrees add. If both degrees are $0$, grlex is the case of lex. In grevlex the last nonzero entry of $u + v$ is then at the larger of the two positions, and it is negative. Property 1 holds because $\gamma$ cancels, and property 2 because $\alpha - 0$ has no negative entry. In all three, $x_1 > x_2 > \dots > x_n$.
+
+In lex, $x > y^{100}$. A graded order compares degrees first, so there $y^{100} > x$. In two variables grlex and grevlex are equal: for equal degrees the entries of $\alpha - \beta$ are $a, -a$, and both rules ask whether $a > 0$. From three variables on they differ. In grlex $xz > y^2$, since $xz$ has the larger power of $x$. In grevlex $y^2 > xz$, since $y^2$ has the smaller power of $z$. @fig:grob-orders shows this.
+
+::: figure fig:grob-orders {fig=a7-grob-orders width=0.95}
+The monomial $x^ay^b$ is drawn at $(a, b)$ in (a) and (b), and the numbers count from the smallest monomial up. (a) Lex on the ten monomials of degree at most $3$ in $x$ and $y$. (b) Grlex on the same monomials, which equals grevlex there. (c) and (d) The six monomials of degree $2$ in $x, y, z$, in grlex and in grevlex. The accent marks $xz$ and $y^2$, which change places.
+:::
+
+::: proposition prop:grob-well-ordered (A monomial order is a well-order)
+Fix a monomial order on $P$. Every nonempty set of monomials has a least element. So there is no infinite sequence $x^{\alpha(1)} > x^{\alpha(2)} > \cdots$.
+:::
+
+::: proof
+Let $M$ be a nonempty set of monomials. By Dickson's lemma (A4, @thm:noeth-dickson), finitely many elements $m_1, \dots, m_s$ of $M$ generate the ideal $(M)$. Every $m \in M$ is a multiple of some $m_i$ (A4, @lem:noeth-monomial-membership), so $m \ge m_i$. The least of $m_1, \dots, m_s$ is therefore the least element of $M$. An infinite decreasing sequence would be a set without a least element.
+:::
+
+::: lean prop:grob-well-ordered
+:::
+
+In lex on $k[x, y]$ there are infinitely many monomials below $x$, namely all powers of $y$. The proposition still says that every descent stops, but it gives no bound for the number of steps. Property 2 is needed: if $1 > x$, then $1 > x > x^2 > \cdots$ never ends.
+
+## Leading terms
+
+::: definition def:grob-leading-term (Leading term)
+Fix a monomial order, and let $f \in P$ be nonzero. The **leading term of a polynomial** $f$ is its term with the largest monomial. We write it as $\mathrm{LT}(f) = \mathrm{LC}(f)\,\mathrm{LM}(f)$, where the *leading monomial* $\mathrm{LM}(f)$ has coefficient $1$ and the *leading coefficient* $\mathrm{LC}(f) \in k$ is not zero.
+:::
+
+::: lean def:grob-leading-term
+:::
+
+So $\mathrm{LT}(f)$ includes the coefficient. The zero polynomial has no leading term. For $f = 2xz - 3y^2$ the leading term is $2xz$ in lex and grlex, and $-3y^2$ in grevlex.
+
+For nonzero $f, g$ property 1 gives $\mathrm{LT}(fg) = \mathrm{LT}(f)\,\mathrm{LT}(g)$: the product of the largest monomials is larger than every other product. If $f + g \ne 0$, then $\mathrm{LM}(f + g)$ is at most the larger of $\mathrm{LM}(f)$ and $\mathrm{LM}(g)$. It is smaller exactly when the leading terms cancel.
+
+::: definition def:grob-initial-ideal (Initial ideal)
+Fix a monomial order, and let $I$ be an ideal of $P$. The **initial ideal** $\operatorname{in}(I)$ is the monomial ideal generated by the monomials $\mathrm{LM}(f)$ with $f \in I$ nonzero.
+:::
+
+::: lean def:grob-initial-ideal
+:::
+
+A4 writes $\mathrm{LM}(I)$ for the initial ideal in lex. The initial ideal depends on the order. We have $\operatorname{in}((0)) = (0)$, and $\operatorname{in}(I) = P$ exactly when $I = P$. Every monomial $m \in \operatorname{in}(I)$ is the leading monomial of an element of $I$. For some $\mathrm{LM}(f)$ divides $m$, and $m = \mathrm{LM}((m/\mathrm{LM}(f))\, f)$.
+
+The leading monomials of generators need not generate $\operatorname{in}(I)$. For $I = (xy - 1, y^2 - 1)$ the monomial $x$ lies in $\operatorname{in}(I)$ by @eq:grob-hidden, but not in $(xy, y^2)$.
+
+::: check chk:grob-orders
+1. Write $x^3$, $xyz$, $y^4$, $xz^2$, $y^2z$ from the largest to the smallest in lex, grlex and grevlex.
+2. Find $\mathrm{LT}(f)$ for $f = 3x^2z^2 - 5xy^3 + 7x^3$ in the three orders.
+3. On the monomials of $k[x, y]$, call $x^\alpha$ larger than $x^\beta$ when its degree is smaller, with lex to decide between equal degrees. Which property of @def:grob-monomial-order fails?
+:::

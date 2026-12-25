@@ -1,7 +1,7 @@
 ---
 title: "Tính lồi mạnh và hội tụ tuyến tính"
 source: content/C4-optimization/06-gradient-descent/03-gdes-strong.md
-source_hash: "2340aff3"
+source_hash: "683ed2e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,14 +30,14 @@ Chứng minh chỉ dùng tính lồi mạnh qua @eq:cvxf-pl. Vậy cùng lập l
 @fig:gdes-linear vẽ tốc độ này trên thung lũng @eq:gdes-valley. Với $t = 1/L = 1/\kappa$, ánh xạ @eq:gdes-valley-step xóa $y$ ở bước đầu tiên và nhân $x$ với $1 - 1/\kappa$, nên khoảng cách giá trị giảm theo $(1 - 1/\kappa)^2$ ở mỗi bước. Mệnh đề tiếp theo giải thích bình phương này: khoảng cách co theo $1 - 1/\kappa$, và khoảng cách giá trị của một hàm bậc hai là một bình phương khoảng cách.
 
 ::: figure fig:gdes-linear {fig=c4-gdes-linear width=0.8}
-Khoảng cách giá trị $f(x_k) - f^*$ của phương pháp hạ gradient với $t = 1/L$ trên $\frac12 (x^2 + \kappa y^2)$ từ $(1, 1)$, với $\kappa = 10$, $100$ và $1000$, trên thang logarit, từ $k = 1$. Ba đường thẳng có các hệ số góc $2 \log_{10}(1 - 1/\kappa)$, khoảng $-0.092$, $-0.0087$ và $-0.00087$ mỗi bước. Số điều kiện lớn gấp mười lần thì tốn khoảng gấp mười lần số bước cho mỗi chữ số. Với $\kappa = 100$, khoảng cách giá trị xuống dưới $10^{-6}$ tại $k = 653$.
+Khoảng cách giá trị $f(x_k) - f^*$ của phương pháp hạ gradient với $t = 1/L$ trên $\frac12 (x^2 + \kappa y^2)$ từ $(1, 1)$, với $\kappa = 10$, $100$ và $1000$, trên thang lôgarit, từ $k = 1$. Ba đường thẳng có các hệ số góc $2 \log_{10}(1 - 1/\kappa)$, khoảng $-0.092$, $-0.0087$ và $-0.00087$ mỗi bước. Số điều kiện lớn gấp mười lần thì tốn khoảng gấp mười lần số bước cho mỗi chữ số. Với $\kappa = 100$, khoảng cách giá trị xuống dưới $10^{-6}$ tại $k = 653$.
 :::
 
 ## Bước như một ánh xạ co
 
 Với một hàm lớp $C^2$, bước của phương pháp hạ gradient là một [[metric-contraction|ánh xạ co]] của $\mathbb{R}^n$, và định lý điểm bất động Banach (@thm:cmap-banach) cho tốc độ hội tụ của khoảng cách.
 
-::: proposition prop:gdes-contraction (Bước của phương pháp hạ gradient là một ánh xạ co)
+::: proposition prop:gdes-contraction (Bước của phương pháp hạ gradient là một ánh xạ co) {lean="none: Mathlib không có các cận của ma trận Hesse cho hàm nhiều biến"}
 Cho $f$ thuộc lớp $C^2$ với $\mu I \preceq \nabla^2 f(x) \preceq L I$ với mọi $x$, trong đó $0 < \mu \le L$. Với $t > 0$ đặt $T(x) = x - t \nabla f(x)$. Khi đó $T$ Lipschitz với hằng số
 $$ q(t) = \max \big( \lvert 1 - t\mu \rvert , \lvert 1 - tL \rvert \big) . $$ {#eq:gdes-contraction-factor}
 Với $0 < t < 2/L$ ta có $q(t) < 1$, và các điểm lặp của phương pháp hạ gradient với bước $t$ thỏa mãn
@@ -70,7 +70,7 @@ Bước tốt nhất cần $\mu$, một đại lượng thường không biết;
 
 ## Số bước cho một dung sai
 
-::: corollary cor:gdes-iteration-count (Số bước cho một dung sai)
+::: corollary cor:gdes-iteration-count (Số bước cho một dung sai) {lean="none: chứng minh cần tốc độ hội tụ của hạ gradient, mà Mathlib không có"}
 Cho $\varepsilon > 0$ và $\delta > 0$.
 
 1. Nếu $f$ lồi và L-trơn với một điểm cực tiểu $x^*$, phương pháp hạ gradient với $t = 1/L$ có $f(x_k) - f^* \le \varepsilon$ với mọi $k \ge L \lVert x_0 - x^* \rVert^2 / (2\varepsilon)$.

@@ -16,6 +16,9 @@ $$ \operatorname{tr}(\operatorname{ad} \varphi(x) \operatorname{ad} \varphi(y)) 
 Let $k = \mathbb{R}$. A subspace $U$ of $L$ on which $\kappa_L(x, x) > 0$ for $x \neq 0$ goes to a subspace $\varphi(U)$ with the same property, and back by $\varphi^{-1}$. The same holds with $< 0$. By Sylvester's law (@thm:form-sylvester) the signature is the pair of the largest dimensions of such subspaces.
 :::
 
+::: lean prop:kill-iso
+:::
+
 We write the signature as the pair (number of positive squares, number of negative squares), as in A2 (@def:form-signature). For $\mathfrak{sl}_2(\mathbb{R})$, the vectors $h$, $e + f$ and $e - f$ are orthogonal for $\kappa$, with the values $8$, $8$ and $-8$. For $\mathfrak{so}_3$ we have $\kappa(u, u) = -2|u|^2$. So the signatures are $(2, 1)$ and $(0, 3)$ (@fig:kill-signature).
 
 ::: figure fig:kill-signature {fig=a9-kill-signature width=0.95}
@@ -24,7 +27,7 @@ The surfaces $\kappa(x, x) = -1$. Left (a): in $\mathfrak{so}_3$ with coordinate
 
 The [[complexification|complexification]] of a real Lie algebra $L$ is the complex vector space $L_{\mathbb{C}}$ of A2 (@def:tp-complexification), with the complex bilinear extension of the bracket.
 
-::: corollary cor:kill-real-forms (Two real algebras with one complexification)
+::: corollary cor:kill-real-forms (Two real algebras with one complexification) {lean="none: needs real forms and complexification of Lie algebras, which Mathlib does not have"}
 The real Lie algebras $\mathfrak{sl}_2(\mathbb{R})$ and $\mathfrak{so}_3$ are not isomorphic, but their complexifications are both isomorphic to $\mathfrak{sl}_2(\mathbb{C})$.
 :::
 

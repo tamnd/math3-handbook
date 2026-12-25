@@ -25,7 +25,7 @@ The paths come from the rows. Row $i$ of $T$ gives the lattice path $L_i$ from $
 The tableau with the rows $1\,1\,3$, $2\,3$ and $4$, of shape $(3, 2, 1)$ with entries at most 4, and its three paths, coloured by the row. The steps E of the path of row $i$ lie at the heights of the entries of row $i$.
 :::
 
-::: theorem thm:lgv-tableau-count (Tableaux as a determinant)
+::: theorem thm:lgv-tableau-count (Tableaux as a determinant) {lean="none: rests on LGV"}
 Let $\lambda$ be a partition with $k$ parts and let $n \ge 1$. The number of semistandard tableaux of shape $\lambda$ with entries at most $n$ is
 $$ \det \left( \binom{\lambda_j - j + i + n - 1}{n - 1} \right)_{i,j=1}^{k} , $$ {#eq:lgv-tableau-det}
 where $\binom{m}{n - 1} = 0$ for all integers $m < n - 1$.

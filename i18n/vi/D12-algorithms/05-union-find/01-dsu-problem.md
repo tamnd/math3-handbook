@@ -1,7 +1,7 @@
 ---
 title: "Bài toán các tập rời nhau"
 source: content/D12-algorithms/05-union-find/01-dsu-problem.md
-source_hash: "6475bc12"
+source_hash: "4351cb1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một **cấu trúc các tập rời nhau** giữ một họ các tập rời nh
 1. $\mathrm{MakeSet}(x)$ thêm tập mới $\{x\}$, với một phần tử $x$ chưa nằm trong tập nào;
 2. $\mathrm{Find}(x)$ trả về phần tử đại diện của tập chứa $x$;
 3. $\mathrm{Union}(x, y)$ thay các tập của $x$ và $y$ bằng hợp của chúng, nếu chúng khác nhau, và cho hợp đó một phần tử đại diện.
+:::
+
+::: lean def:dsu-disjoint-sets
 :::
 
 Một cấu trúc các tập rời nhau cũng được gọi là một cấu trúc union-find. Hai phần tử $x$ và $y$ nằm trong cùng một tập đúng khi $\mathrm{Find}(x) = \mathrm{Find}(y)$, miễn là không có phép hợp nào xen giữa hai lần tìm. Trong chương này, $n$ là số thao tác MakeSet và $m$ là số mọi thao tác, nên $m \geq n$. Các tập là các khối của một phân hoạch của $n$ phần tử, và phân hoạch chỉ trở nên thô hơn.
@@ -46,7 +49,7 @@ l.members[a] = append(l.members[a], l.members[b]...)
 l.members[b] = nil
 ```
 
-::: proposition prop:dsu-lists (Danh sách với việc đổi nhãn danh sách nhỏ hơn)
+::: proposition prop:dsu-lists (Danh sách với việc đổi nhãn danh sách nhỏ hơn) {lean="none: thư viện này chưa phát biểu các danh sách liên kết với việc đổi nhãn danh sách nhỏ hơn như một chương trình có đếm số bước"}
 Với danh sách liên kết và quy tắc đổi nhãn danh sách ngắn hơn, một dãy $m$ thao tác chứa $n$ thao tác MakeSet tốn $O(m + n \log n)$ bước.
 :::
 

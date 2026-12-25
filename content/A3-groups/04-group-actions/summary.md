@@ -15,10 +15,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $G \cdot x$ | the orbit of x | @sec:act-orbits |
-| $G_x$ | the stabilizer of x | @sec:act-orbits |
-| $X^g$ | the points fixed by g | @sec:act-orbits |
-| $X^G$ | the points fixed by every element of G | @sec:act-orbits |
-| $\operatorname{cl}(x)$ | the conjugacy class of x | @sec:act-class-equation |
-| $C_G(x)$ | the centralizer of x | @sec:act-class-equation |
-| $N_G(H)$ | the normalizer of the subgroup H | @sec:act-class-equation |
+| $G \cdot x$ | the orbit of $x$ | @sec:act-orbits |
+| $G_x$ | the stabilizer of $x$ | @sec:act-orbits |
+| $X^g$ | the points fixed by $g$ | @sec:act-orbits |
+| $X^G$ | the points fixed by every element of $G$ | @sec:act-orbits |
+| $\operatorname{cl}(x)$ | the conjugacy class of $x$ | @sec:act-class-equation |
+| $C_G(x)$ | the centralizer of $x$ | @sec:act-class-equation |
+| $N_G(H)$ | the normalizer of the subgroup $H$ | @sec:act-class-equation |

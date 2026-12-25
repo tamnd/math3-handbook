@@ -2,4 +2,4 @@ title: The Birch and Swinnerton-Dyer conjecture and the modularity theorem
 budget: 28
 concepts: [curve-conductor, elliptic-l-function, root-number, analytic-rank, bsd-conjecture, congruence-subgroup, modular-form, cusp-form, modularity-theorem, frey-curve]
 figures: [t4-bsdm-opening, t4-bsdm-euler-product, t4-bsdm-l-graph, t4-bsdm-upper-half-plane, t4-bsdm-q-expansion, t4-bsdm-frey, t4-bsdm-proof-map, t4-bsdm-known, t4-bsdm-ranks]
-sources: [birch1963, birch1965, weil1967, coates1977, frey1986, serre1987, ribet1990, gross1986, kolyvagin1988, wiles1995, taylorwiles1995, breuil2001, bhargava2015, cremona1997, silverman2009, diamond2005, euler1770, mazur1977, washington2008, husemoller2004, mathlib2026]
+sources: [birch1963, birch1965, weil1967, coates1977, frey1986, serre1987, ribet1990, gross1986, kolyvagin1988, wiles1995, taylorwiles1995, breuil2001, bhargava2015, cremona1997, silverman2009, diamond2005, euler1770, mazur1977, washington2008, husemoller2004, mathlib2026, openai2026o]

@@ -18,6 +18,9 @@ Suppose not. Then there are $s$, a point $w \in \mathbb{C}$ and $\varepsilon > 0
 If the extension has $h(a) \ne 0$, then $f = w + 1/h$ is holomorphic near $a$, and $a$ is removable for $f$. If $h(a) = 0$, then $h$ has a zero of finite order $m$ at $a$. By @prop:laur-reciprocal, $f - w = 1/h$ has a pole of order $m$ at $a$, and so does $f$, since $f$ and $f - w$ have the same principal part. In both cases $a$ is not an essential singularity, which contradicts the hypothesis.
 :::
 
+::: lean thm:laur-casorati-weierstrass
+:::
+
 Together with @thm:laur-riemann-removable and @thm:laur-pole-order, the theorem sorts the singularities by the behaviour of $|f|$ near $a$. The point $a$ is removable when $f$ is bounded near $a$, a pole when $|f(z)| \to \infty$, and essential when $f(z)$ has no limit in $\mathbb{C} \cup \{\infty\}$ as $z \to a$.
 
 ## The function $e^{1/z}$
@@ -46,7 +49,7 @@ The points $z_k$ with $e^{1/z_k} = 2i$ (dots) and with $e^{1/z_k} = -1$ (hollow 
 
 In 1879 and 1880 Émile Picard proved that the example $e^{1/z}$ shows the general case. We state his theorem without proof. The proofs need tools that this book does not build, such as the modular function or the theorems of Bloch and Montel.
 
-::: theorem thm:laur-picard (Picard's great theorem)
+::: theorem thm:laur-picard (Picard's great theorem) {lean="none: the great theorem of Picard is not in Mathlib"}
 Let $f$ have an essential singularity at $a$. Then in each punctured disc about $a$ where $f$ is holomorphic, $f$ takes every complex value infinitely often, with at most one exception.
 :::
 

@@ -40,11 +40,11 @@ for o in ORB:
 RUN = ORB[0]
 assert math.dist(RUN[0], (1, 0)) < 0.25 and max(math.dist(p, (1, 0)) for p in RUN) > 1.99
 
-ALT = ("Three square panels, each with a dashed circle of radius eps and a smaller shaded disk of radius delta about "
-       "an equilibrium. Left: an ellipse that starts in the small disk and stays inside the dashed circle. Middle: a "
-       "spiral that starts in the small disk and winds into the centre. Right: the unit circle with the equilibrium "
-       "at its right end; a curve starts close to it, runs once around the circle and returns, and other curves "
-       "approach the circle from inside and outside.")
+ALT = ("Three square panels, each with a shaded disk about an equilibrium. In the first two the disk has radius "
+       "delta and lies inside a dashed circle of radius eps. Left: an ellipse that starts in the small disk and "
+       "stays inside the dashed circle. Middle: a spiral that starts in the small disk and winds into the centre. "
+       "Right: the unit circle with the equilibrium at its right end; a curve starts close to it, runs once around "
+       "the circle and returns, and other curves approach the circle from inside and outside.")
 H_IN = 1.9
 
 

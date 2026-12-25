@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Paley-Zygmund
 source: content/D4-probabilistic-method/03-second-moment/02-smm-paley.md
-source_hash: "2fc5af9a"
+source_hash: "6fc866cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,15 +21,18 @@ $$ \mathbb{E}[X \mathbf{1}_B] \le \sqrt{\mathbb{E}[X^2] \, \mathbb{E}[\mathbf{1}
 Cộng hai cận lại, ta được $(1 - \theta) \, \mathbb{E} X \le \sqrt{\mathbb{E}[X^2] \, \mathbb{P}(B)}$. Cả hai vế đều không âm. Bình phương hai vế và chia cho $\mathbb{E}[X^2] > 0$, ta được @eq:smm-paley-zygmund.
 :::
 
+::: lean thm:smm-paley-zygmund
+:::
+
 Kết quả này là **bất đẳng thức Paley-Zygmund** [@paleyzygmund1932]. Với $\theta = 0$, nó nói rằng
 $$ \mathbb{P}(X > 0) \ge \frac{(\mathbb{E} X)^2}{\mathbb{E}[X^2]} , \qquad \text{do đó} \qquad \mathbb{P}(X = 0) \le \frac{\operatorname{Var} X}{\mathbb{E}[X^2]} . $$ {#eq:smm-pz-zero}
 Vì $\mathbb{E}[X^2] \ge (\mathbb{E} X)^2$, cận này không bao giờ tệ hơn @eq:smm-second-moment, và nó nhỏ hơn 1. Với các bản sao của $K_4$ trong $G(100, p)$, nó là đường cong thấp hơn của @fig:smm-chebyshev, và tại $c = 2$ nó cho $0.371$ thay vì $0.589$.
 
 ## Điểm bất động của một hoán vị
 
-Một [[permutation|hoán vị]] $\sigma$ của $[n]$ có một điểm bất động $i$ khi $\sigma(i) = i$. Một hoán vị không có điểm bất động nào là một [[derangement|hoán vị không điểm cố định]] (@def:derangement). Cho $\sigma$ có phân phối đều trên $n!$ hoán vị, và gọi $F$ là số điểm bất động của nó.
+Một [[permutation|hoán vị]] $\sigma$ của $[n]$ có một điểm bất động $i$ khi $\sigma(i) = i$. Một hoán vị không có điểm bất động nào là một [[derangement|hoán vị không điểm bất động]] (@def:derangement). Cho $\sigma$ có phân phối đều trên $n!$ hoán vị, và gọi $F$ là số điểm bất động của nó.
 
-::: proposition prop:smm-fixed-points (Điểm bất động)
+::: proposition prop:smm-fixed-points (Điểm bất động) {lean="none: random permutations as a probability space and their moments; the proof is long"}
 Cho $n \ge 2$. Khi đó $\mathbb{E} F = 1$, $\mathbb{E}[F^2] = 2$ và $\operatorname{Var} F = 1$. Cận của @thm:smm-second-moment cho $\mathbb{P}(F = 0)$ bằng 1, trong khi @thm:smm-paley-zygmund cho
 $$ \mathbb{P}(F > \theta) \ge \frac{(1 - \theta)^2}{2} \quad \text{với } 0 \le \theta < 1 , \qquad \text{do đó} \quad \mathbb{P}(F \ge 1) \ge \frac{1}{2} . $$
 :::
@@ -38,7 +41,7 @@ $$ \mathbb{P}(F > \theta) \ge \frac{(1 - \theta)^2}{2} \quad \text{với } 0 \le
 Gọi $A_i$ là biến cố $\sigma(i) = i$. Một hoán vị giữ cố định $i$ là một hoán vị của $n - 1$ điểm còn lại, nên $\mathbb{P}(A_i) = (n - 1)!/n! = 1/n$. Tương tự, $\mathbb{P}(A_i \cap A_j) = (n - 2)!/n! = 1/(n(n - 1))$ với $i \ne j$. Vậy $\mathbb{E} F = n \cdot (1/n) = 1$. Khai triển $F^2 = \sum_i \sum_j \mathbf{1}_{A_i} \mathbf{1}_{A_j}$. Mỗi số hạng trong $n$ số hạng với $i = j$ có trung bình $1/n$, và mỗi số hạng trong $n(n - 1)$ số hạng với $i \ne j$ có trung bình $1/(n(n - 1))$. Vậy $\mathbb{E}[F^2] = 1 + 1 = 2$, và $\operatorname{Var} F = 2 - 1 = 1 = (\mathbb{E} F)^2$. Do đó @eq:smm-second-moment cho $\mathbb{P}(F = 0) \le 1$. Với $\mathbb{E} F = 1$ và $\mathbb{E}[F^2] = 2$, @eq:smm-paley-zygmund chính là cận đã nêu. Với $\theta = 0$, biến cố $F > 0$ là biến cố $F \ge 1$.
 :::
 
-Giá trị thực là $\mathbb{P}(F \ge 1) = 1 - D_n / n!$, trong đó $D_n$ là số hoán vị không điểm cố định (@thm:derangement-count). Nó dần tới $1 - 1/e \approx 0.632$ (@prop:ie-derangement-limit). Vậy cận $1/2$ chỉ lệch một thừa số nhỏ.
+Giá trị thực là $\mathbb{P}(F \ge 1) = 1 - D_n / n!$, trong đó $D_n$ là số hoán vị không điểm bất động (@thm:derangement-count). Nó dần tới $1 - 1/e \approx 0.632$ (@prop:ie-derangement-limit). Vậy cận $1/2$ chỉ lệch một thừa số nhỏ.
 
 @fig:smm-paley vẽ cận cho $F$ với $n = 10$, và cho $X$ có phân phối nhị thức $B(20, 1/2)$. Ở đó $\mathbb{E} X = 10$ và $\mathbb{E}[X^2] = \operatorname{Var} X + 100 = 105$. Cận $(1 - \theta)^2 \cdot 100/105$ gần với giá trị thực ở gần $\theta = 0$, và giảm về 0 khi $\theta \to 1$. Giá trị thực chỉ giảm xuống $\mathbb{P}(X \ge 10) \approx 0.588$.
 

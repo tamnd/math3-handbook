@@ -1,7 +1,7 @@
 ---
 title: "Bài toán con và ghi nhớ kết quả"
 source: content/D12-algorithms/08-dynamic-programming/01-dyp-subproblems.md
-source_hash: "41109753"
+source_hash: "4d135935"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,11 +50,14 @@ Hai chương trình có chung một cấu trúc. Một bài toán được giả
 **Đồ thị bài toán con** của một hệ thức truy hồi là đồ thị có hướng với một đỉnh cho mỗi bài toán con và một cung từ $P$ tới $Q$ khi hệ thức truy hồi cho $P$ dùng trực tiếp câu trả lời của $Q$.
 :::
 
+::: lean def:dyp-subproblem-graph
+:::
+
 Đồ thị bài toán con của phép đệ quy Fibonacci có các đỉnh $0, \dots, n$ và, với mỗi $k \ge 2$, các cung từ $k$ tới $k - 1$ và tới $k - 2$. @fig:dyp-opening vẽ nó với $n = 6$, bên cạnh cây các lời gọi. Cây trải phẳng đồ thị: mỗi đường đi từ gốc của đồ thị trở thành một nút của cây. Một đồ thị nhỏ có thể có một số đường đi lớn theo hàm mũ, và phép đệ quy thông thường trả giá cho mỗi đường đi.
 
 Đồ thị phải không có chu trình. Một chu trình $P \to \dots \to P$ có nghĩa là câu trả lời của $P$ phụ thuộc vào chính nó, và phép đệ quy sẽ không dừng. Ghi nhớ kết quả duyệt đồ thị theo thứ tự của một tìm kiếm theo chiều sâu từ bài toán trên cùng, và một bài toán con hoàn tất sau mọi bài toán con mà nó dùng. Việc điền từ dưới lên cần một thứ tự trong đó mỗi bài toán con đứng sau các bài toán con mà nó dùng. Đây là một thứ tự tôpô của đồ thị ngược (@def:gra-topological). Trong hầu hết các bài toán, thứ tự là tự nhiên: $k$ tăng dần, các tiền tố tăng dần, hoặc độ dài tăng dần của các khoảng.
 
-::: proposition prop:dyp-memo-cost (Chi phí của một quy hoạch động)
+::: proposition prop:dyp-memo-cost (Chi phí của một quy hoạch động) {lean="none: phát biểu đếm số lời gọi của một phép đệ quy có ghi nhớ, mà thư viện này chưa có mô hình cho việc ghi nhớ"}
 Cho một hệ thức truy hồi có tập $V$ các bài toán con, và cho câu trả lời của $P \in V$ mất $w(P)$ bước khi các câu trả lời mà nó dùng đã biết. Nếu mỗi lần tra bảng mất $O(1)$ bước, thì ghi nhớ kết quả và việc điền từ dưới lên theo một thứ tự tôpô đều mất $O\bigl(\sum_{P \in V} (1 + w(P))\bigr)$ bước.
 :::
 

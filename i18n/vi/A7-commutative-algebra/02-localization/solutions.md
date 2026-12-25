@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A7-commutative-algebra/02-localization/solutions.md
-source_hash: "b06a195d"
+source_hash: "177de722"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:lclz-nakayama
 1. Môđun $M_{(2)} = \mathbb{Z}/4 \oplus \mathbb{Z}/2$ cần $2$ phần tử sinh, vì $M_{(2)}/2M_{(2)} \cong \mathbb{F}_2^2$. Môđun $M_{(3)} = \mathbb{Z}/3$ cần $1$, và $M_{(5)} = 0$ không cần phần tử sinh nào.
-2. Ma trận đường chéo với các phần tử $4$ và $6$ là một ma trận biểu diễn của $M$. Vậy $\operatorname{Fitt}_0 = (24)$ và $\operatorname{Fitt}_1 = (4, 6) = (2)$. Tại $2$, cả hai đều nằm trong $(2)$ còn $\operatorname{Fitt}_2 = \mathbb{Z}$ thì không, nên cần $2$ phần tử sinh. Tại $3$, chỉ có $\operatorname{Fitt}_0$ nằm trong iđêan đó, nên cần $1$. Tại $5$, không iđêan nào như vậy, nên cần $0$.
+2. Ma trận đường chéo với các phần tử $4$ và $6$ là một ma trận trình bày của $M$. Vậy $\operatorname{Fitt}_0 = (24)$ và $\operatorname{Fitt}_1 = (4, 6) = (2)$. Tại $2$, cả hai đều nằm trong $(2)$ còn $\operatorname{Fitt}_2 = \mathbb{Z}$ thì không, nên cần $2$ phần tử sinh. Tại $3$, chỉ có $\operatorname{Fitt}_0$ nằm trong iđêan đó, nên cần $1$. Tại $5$, không iđêan nào như vậy, nên cần $0$.
 3. Theo @prop:lclz-generators, số đó là $\dim_k \mathfrak{m}/\mathfrak{m}^2 = 2$, với cơ sở gồm các lớp của $x$ và $y$.
 :::
 
@@ -101,11 +101,11 @@ Theo @eq:prsp-spec-product, các iđêan nguyên tố là $\mathfrak{p}_1 = k \t
 ::: solution exr:lclz-prime-correspondence
 Gọi $\mathfrak{p}$ là một iđêan nguyên tố với $\mathfrak{p} \cap S = \emptyset$. Nếu $a/s = b/t$ với $b \in \mathfrak{p}$ thì $u(at - bs) = 0$ với một $u \in S$ nào đó. Vậy $uta = usb \in \mathfrak{p}$ và $ut \notin \mathfrak{p}$, do đó $a \in \mathfrak{p}$. Vậy $\iota^{-1}(S^{-1}\mathfrak{p}) = \mathfrak{p}$, và $1 \notin S^{-1}\mathfrak{p}$. Nếu $(a/s)(b/t) \in S^{-1}\mathfrak{p}$ thì $ab \in \mathfrak{p}$ theo cùng lập luận đó, nên $a$ hoặc $b$ nằm trong $\mathfrak{p}$. Vậy $S^{-1}\mathfrak{p}$ là iđêan nguyên tố.
 
-Ngược lại, với một iđêan nguyên tố $\mathfrak{q}$ của $S^{-1}A$, iđêan $\iota^{-1}(\mathfrak{q})$ là nguyên tố vì nó là tạo ảnh của một iđêan nguyên tố. Nó không giao với $S$, vì mỗi $\iota(s)$ là phần tử khả nghịch và $\mathfrak{q}$ là iđêan thực sự. Và $S^{-1}\iota^{-1}(\mathfrak{q}) = \mathfrak{q}$ theo @lem:lclz-ideals. Vậy hai ánh xạ là các song ánh ngược nhau. Cả hai đều bảo toàn quan hệ bao hàm, vì phép mở rộng và phép lấy tạo ảnh đều bảo toàn quan hệ này.
+Ngược lại, với một iđêan nguyên tố $\mathfrak{q}$ của $S^{-1}A$, iđêan $\iota^{-1}(\mathfrak{q})$ là nguyên tố vì nó là nghịch ảnh của một iđêan nguyên tố. Nó không giao với $S$, vì mỗi $\iota(s)$ là phần tử khả nghịch và $\mathfrak{q}$ là iđêan thực sự. Và $S^{-1}\iota^{-1}(\mathfrak{q}) = \mathfrak{q}$ theo @lem:lclz-ideals. Vậy hai ánh xạ là các song ánh ngược nhau. Cả hai đều bảo toàn quan hệ bao hàm, vì phép mở rộng và phép lấy nghịch ảnh đều bảo toàn quan hệ này.
 :::
 
 ::: solution exr:lclz-fitting-generators
-Giả sử $A^k \xrightarrow{P} A^n \to M \to 0$ là dãy khớp. Phép địa phương hóa là khớp (A6, @prop:injf-localization-exact), nên $P$ là ma trận biểu diễn của $M_{\mathfrak{p}}$ trên $A_{\mathfrak{p}}$ với $n$ phần tử sinh là các ảnh. Theo A6, @lem:talg-fitting-matrix, ta có $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = I_{n - j}(P)A_{\mathfrak{p}} = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$ với $j < n$, và cả hai đều là toàn bộ vành khi $j \ge n$. Theo @lem:lclz-ideals, $\operatorname{Fitt}_j(M)A_{\mathfrak{p}} = A_{\mathfrak{p}}$ đúng khi $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$.
+Gọi $m_1, \dots, m_n$ là các phần tử sinh của $M$, và gọi $K \subseteq A^n$ là môđun các quan hệ của chúng. Phép địa phương hóa là khớp (A6, @prop:injf-localization-exact), nên các quan hệ của ảnh của các $m_i$ trong $M_{\mathfrak{p}}$ lập thành $K_{\mathfrak{p}}$. Mỗi cột trong $K_{\mathfrak{p}}$ là ảnh của một cột trong $K$ nhân với một phần tử khả nghịch $1/s$. Vậy các định thức con của các ma trận có cột trong $K_{\mathfrak{p}}$ và ảnh của các định thức con của các ma trận có cột trong $K$ sinh ra cùng một iđêan. Theo A6, @def:talg-fitting-ideal, ta có $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$ với $j < n$, và cả hai đều là toàn bộ vành khi $j \ge n$. Theo @lem:lclz-ideals, $\operatorname{Fitt}_j(M)A_{\mathfrak{p}} = A_{\mathfrak{p}}$ đúng khi $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$.
 
 Vậy chỉ cần chứng minh điều sau. Với một vành địa phương $R$ có iđêan tối đại $\mathfrak{m}$ và $d = \dim M/\mathfrak{m}M$, ta có $\operatorname{Fitt}_j(M) = R$ đúng khi $j \ge d$. Theo A6, @prop:jrad-minimal-generators, $M$ có một hệ sinh $m_1, \dots, m_d$ mà các ảnh của nó lập thành một cơ sở của $M/\mathfrak{m}M$. Một quan hệ $\sum r_i m_i = 0$ rút gọn thành một quan hệ giữa các phần tử của cơ sở này, nên mọi $r_i \in \mathfrak{m}$. Khi đó mọi định thức con của một ma trận quan hệ đều nằm trong $\mathfrak{m}$, và $\operatorname{Fitt}_j(M) \subseteq \mathfrak{m}$ với $j < d$. Với $j \ge d$, ta có $\operatorname{Fitt}_j(M) = R$ theo @def:talg-fitting-ideal. Các iđêan này không phụ thuộc vào hệ sinh (A6, @thm:talg-fitting-invariant). Cuối cùng, $M$ sinh bởi $j$ phần tử đúng khi $j \ge d$, cũng theo A6, @prop:jrad-minimal-generators.
 :::
@@ -118,7 +118,7 @@ Vậy chỉ cần chứng minh điều sau. Với một vành địa phương $R
 ::: solution exr:lclz-sqrt-5
 Theo @thm:lclz-fibre, vành thớ trên $p$ là $\mathbb{F}_p[x]/(x^2 + 5)$.
 
-1. Tại $2$, ta có $x^2 + 5 \equiv (x + 1)^2$. Thớ là một điểm, tạo ảnh $(2, 1 + \sqrt{-5})$ của $(x + 1)$, và $x + 1$ là lũy linh.
+1. Tại $2$, ta có $x^2 + 5 \equiv (x + 1)^2$. Thớ là một điểm, nghịch ảnh $(2, 1 + \sqrt{-5})$ của $(x + 1)$, và $x + 1$ là lũy linh.
 2. Tại $3$, ta có $x^2 + 5 \equiv (x - 1)(x + 1)$, nên vành thớ là $\mathbb{F}_3 \times \mathbb{F}_3$, với hai điểm $(3, \sqrt{-5} \mp 1)$.
 3. Tại $5$, ta có $x^2 + 5 \equiv x^2$. Thớ là một điểm $(5, \sqrt{-5}) = (\sqrt{-5})$, vì $5 = -(\sqrt{-5})^2$, và $x$ là lũy linh.
 
@@ -132,7 +132,7 @@ Vậy các thớ trên $2$ và $5$ chứa phần tử lũy linh khác không. C�
 
 ::: solution exr:lclz-chevalley
 1. Iđêan $\mathfrak{m}$ là tập các $g \in A$ với $g(P) = 0$. Vậy $h \notin \mathfrak{m}$ đúng khi $h(P) \neq 0$. Vì $A$ là miền nguyên, $A_{\mathfrak{m}}$ là vành con gồm các $g/h \in K$ với $h \notin \mathfrak{m}$, tức là vành các hàm xác định tại $P$.
-2. Mỗi $A_{\mathfrak{m}}$ chứa $A$. Giả sử $f$ nằm trong mọi $A_{\mathfrak{m}}$, và gọi $J$ là iđêan gồm các $a \in A$ với $af \in A$. Với mỗi $\mathfrak{m}$, viết $f = g/h$ với $h \notin \mathfrak{m}$. Khi đó $hf = g \in A$, nên $h \in J$ và $J \not\subseteq \mathfrak{m}$. Vậy $J$ không nằm trong iđêan tối đại nào, $J = A$, và $f = 1 \cdot f \in A$. Theo Nullstellensatz (Chương 6), các iđêan tối đại của $A$ là các iđêan của các điểm, nên $A$ là vành các hàm xác định tại mọi điểm.
+2. Mỗi $A_{\mathfrak{m}}$ chứa $A$. Giả sử $f$ nằm trong mọi $A_{\mathfrak{m}}$, và gọi $J$ là iđêan gồm các $a \in A$ với $af \in A$. Với mỗi $\mathfrak{m}$, viết $f = g/h$ với $h \notin \mathfrak{m}$. Khi đó $hf = g \in A$, nên $h \in J$ và $J \not\subseteq \mathfrak{m}$. Vậy $J$ không nằm trong iđêan tối đại nào, $J = A$, và $f = 1 \cdot f \in A$. Theo định lý không điểm (Chương 6), các iđêan tối đại của $A$ là các iđêan của các điểm, nên $A$ là vành các hàm xác định tại mọi điểm.
 :::
 
 ::: solution exr:lclz-compute-360

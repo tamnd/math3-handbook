@@ -1,7 +1,7 @@
 ---
 title: Tính giá trị một đa thức
 source: content/C1-numerical-analysis/01-floating-point/07-flp-horner.md
-source_hash: "58e6da6d"
+source_hash: "dc30dcb5"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ p(x) = a_0 + x \Bigl( a_1 + x \bigl( a_2 + \dots + x (a_{n - 1} + x a_n) \cdo
 **Lược đồ Horner** tính giá trị $p(x) = \sum_{i = 0}^{n} a_i x^{i}$ bằng hệ thức truy hồi
 $$ q_n = a_n , \qquad q_i = x \, q_{i + 1} + a_i \quad (i = n - 1, \dots, 0) , $$ {#eq:flp-horner}
 và trả về $q_0 = p(x)$.
+:::
+
+::: lean def:flp-horner
 :::
 
 Nó cần $n$ phép nhân và $n$ phép cộng, so với $2n$ phép nhân khi cộng các số hạng với một lũy thừa $x^{i}$ được cập nhật dần. A. Ostrowski chứng minh năm 1954 với $n \le 4$, và V. Pan năm 1966 với mọi $n$, rằng không phương pháp nào chỉ dùng phép cộng và phép nhân lại cần ít hơn $n$ phép nhân cho mọi đa thức [@knuth1997, Section 4.6.4].
@@ -42,6 +45,9 @@ $$ \lvert \hat{q}_0 - p(x) \rvert \le \gamma_{2n} \sum_{i = 0}^{n} \lvert a_i \r
 Mỗi bước làm tròn hai lần: $\hat{q}_i = \bigl( x \hat{q}_{i + 1} (1 + \epsilon_i) + a_i \bigr)(1 + \delta_i)$ với $\lvert \epsilon_i \rvert, \lvert \delta_i \rvert \le u$, và $\hat{q}_n = a_n$. Khai triển hệ thức truy hồi từ $i = n - 1$ xuống đến $0$:
 $$ \hat{q}_0 = \sum_{i = 0}^{n - 1} a_i x^{i} (1 + \delta_i) \prod_{j = 0}^{i - 1} (1 + \epsilon_j)(1 + \delta_j) + a_n x^{n} \prod_{j = 0}^{n - 1} (1 + \epsilon_j)(1 + \delta_j) . $$
 Hệ số $a_i$ với $i < n$ mang $2i + 1 \le 2n - 1$ thừa số, và $a_n$ mang $2n$ thừa số. Theo @lem:nla-gamma, mỗi tích là $1 + \theta_i$ với $\lvert \theta_i \rvert \le \gamma_{2n}$. Cận thuận suy ra từ bất đẳng thức tam giác.
+:::
+
+::: lean thm:flp-horner-backward
 :::
 
 Vậy giá trị tính được là chính xác với các hệ số bị thay đổi không quá $\gamma_{2n}$, hoặc $\gamma_n$ khi dùng phép nhân cộng hợp nhất. Số điều kiện của $p(x)$ dưới các thay đổi tương đối của các hệ số là

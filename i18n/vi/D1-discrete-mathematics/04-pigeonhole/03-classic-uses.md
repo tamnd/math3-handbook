@@ -1,7 +1,7 @@
 ---
 title: Các ứng dụng kinh điển
 source: content/D1-discrete-mathematics/04-pigeonhole/03-classic-uses.md
-source_hash: "069c2b58"
+source_hash: "5ac01135"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,10 @@ Trong $n + 1$ số bất kỳ từ $\{1, 2, \dots, 2n\}$, có một số chia h�
 Mỗi số nguyên dương $x$ viết được theo đúng một cách dưới dạng $x = m \cdot 2^k$ với $m$ lẻ và $k \ge 0$: chia cho 2 cho đến khi được một số lẻ. Gọi $m$ là phần lẻ của $x$. Với $x \le 2n$, phần lẻ là một trong $n$ số lẻ $1, 3, \dots, 2n - 1$. Đó là các hộp. Trong $n + 1$ số, có hai số có cùng phần lẻ $m$, chẳng hạn $x = m 2^k$ và $y = m 2^l$ với $k < l$. Khi đó $y = 2^{l - k} x$, nên $x$ chia hết $y$.
 :::
 
-@fig:divisor-chains vẽ mười hộp với $n = 10$. Trong một hộp, các số tạo thành một chuỗi, trong đó mỗi số chia hết số tiếp theo, nên hai số bất kỳ trong cùng một hộp tạo thành một cặp ước. Chặn này là tốt nhất. Các $n$ số $n + 1, n + 2, \dots, 2n$ không chứa cặp ước nào, vì $2x > 2n$ với mỗi số trong đó, nên không số nào chia hết một số lớn hơn nó. Chúng nằm trong $n$ hộp khác nhau, mỗi hộp một số.
+::: lean prop:divisor-pair
+:::
+
+@fig:divisor-chains vẽ mười hộp với $n = 10$. Trong một hộp, các số tạo thành một chuỗi, trong đó mỗi số chia hết số tiếp theo, nên hai số bất kỳ trong cùng một hộp tạo thành một cặp ước. Cận này là tốt nhất. Các $n$ số $n + 1, n + 2, \dots, 2n$ không chứa cặp ước nào, vì $2x > 2n$ với mỗi số trong đó, nên không số nào chia hết một số lớn hơn nó. Chúng nằm trong $n$ hộp khác nhau, mỗi hộp một số.
 
 ::: figure fig:divisor-chains {fig=d1-divisor-chains width=0.95}
 Các số từ 1 đến 20, xếp theo phần lẻ $m$ của chúng. Cột $m$ chứa $m, 2m, 4m, \dots$ cho đến 20, và mỗi số chia hết mọi số nằm phía trên nó. Mười một số từ 1 đến 20 buộc có hai số cùng một cột.
@@ -55,7 +58,7 @@ F1 Chương 10 đã cắt một hình vuông cạnh 2 thành bốn hình vuông 
 Đặt $n^2 + 1$ điểm vào một hình vuông cạnh 1. Khi đó có hai điểm cách nhau không quá $\sqrt{2}/n$. Cắt hình vuông thành $n^2$ hình vuông nhỏ cạnh $1/n$ bằng $n - 1$ đường thẳng đứng và $n - 1$ đường nằm ngang. Một điểm nằm trên đường cắt thì thuộc hai hoặc bốn hình vuông nhỏ; hãy xếp nó vào một hình vuông bất kỳ trong số đó. Khi đó $n^2 + 1$ điểm trong $n^2$ hình vuông nhỏ buộc có hai điểm cùng một hình vuông nhỏ. Hai điểm của một hình vuông cạnh $1/n$ cách nhau không quá đường chéo $\sqrt{2}/n$ của nó.
 :::
 
-@fig:square-points vẽ trường hợp $n = 3$. Chặn $\sqrt{2}/n$ không phải tốt nhất với mọi $n$, nhưng nó có bậc đúng: $n^2$ điểm tại tâm các hình vuông nhỏ cách nhau ít nhất $1/n$.
+@fig:square-points vẽ trường hợp $n = 3$. Cận $\sqrt{2}/n$ không phải tốt nhất với mọi $n$, nhưng nó có bậc đúng: $n^2$ điểm tại tâm các hình vuông nhỏ cách nhau ít nhất $1/n$.
 
 ::: figure fig:square-points {fig=d1-square-points width=0.5}
 Mười điểm trong một hình vuông đơn vị được cắt thành chín hình vuông cạnh $1/3$. Hai trong số các điểm cùng nằm trong hình vuông được tô màu, nên khoảng cách giữa chúng không quá $\sqrt{2}/3 \approx 0.47$.

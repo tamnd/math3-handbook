@@ -11,7 +11,7 @@ Let $C$ be a nonempty closed convex set and $x \in C$.
 :::
 
 ::: exercise exr:cvxf-quasiconvex-line {level=2}
-Let $f \colon \mathbb{R} \to \mathbb{R}$ be continuous. Show that $f$ is quasiconvex if and only if one of these holds: $f$ is nonincreasing, $f$ is nondecreasing, or there is a point $c$ such that $f$ is nonincreasing on $(-\infty, c]$ and nondecreasing on $[c, \infty)$.
+Let $f \colon \mathbb{R} \to \mathbb{R}$ be continuous. Show that $f$ is quasiconvex if and only if $f$ is nonincreasing, $f$ is nondecreasing, or there is a point $c$ such that $f$ is nonincreasing on $(-\infty, c]$ and nondecreasing on $[c, \infty)$.
 :::
 
 ::: exercise exr:cvxf-monotone-convex {level=2}
@@ -75,7 +75,7 @@ Prove part 2 of @thm:cvxf-first-order. Let $f$ be differentiable on an open conv
 :::
 
 ::: exercise exr:cvxf-continuity-proof {level=3}
-Prove @thm:cvxf-continuity, in the three steps given after it. In step 1, choose $\delta$ with the corners $x \pm \delta e_i$ in the interior of $\operatorname{dom} f$, and use the cross-polytope with these corners, which contains the ball $B(x, \delta / \sqrt{n})$, and the fact that each of its points is a convex combination of its corners. In step 3, for $y, z \in B(x, r)$ with $y \ne z$, put $w = z + r (z - y) / \lVert z - y \rVert$, and write $z$ as a convex combination of $y$ and $w$.
+Prove @thm:cvxf-continuity, in the three steps given after it. In step 1, choose $\delta$ with the corners $x \pm \delta e_i$ in the interior of $\operatorname{dom} f$. Then use the cross-polytope with these corners, which contains the ball $B(x, \delta / \sqrt{n})$, and the fact that each of its points is a convex combination of its corners. In step 3, for $y, z \in B(x, r)$ with $y \ne z$, put $w = z + r (z - y) / \lVert z - y \rVert$, and write $z$ as a convex combination of $y$ and $w$.
 :::
 
 ::: exercise exr:cvxf-cocoercive-proof {level=3}

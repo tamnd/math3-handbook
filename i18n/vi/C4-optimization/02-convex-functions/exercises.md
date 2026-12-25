@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/02-convex-functions/exercises.md
-source_hash: "110fc922"
+source_hash: "7c7b8911"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho $C$ là một tập lồi đóng khác rỗng và $x \in C$.
 :::
 
 ::: exercise exr:cvxf-quasiconvex-line {level=2}
-Cho $f \colon \mathbb{R} \to \mathbb{R}$ liên tục. Chứng minh rằng $f$ tựa lồi khi và chỉ khi một trong các điều sau đúng: $f$ không tăng, $f$ không giảm, hoặc có một điểm $c$ sao cho $f$ không tăng trên $(-\infty, c]$ và không giảm trên $[c, \infty)$.
+Cho $f \colon \mathbb{R} \to \mathbb{R}$ liên tục. Chứng minh rằng $f$ tựa lồi khi và chỉ khi $f$ không tăng, $f$ không giảm, hoặc có một điểm $c$ sao cho $f$ không tăng trên $(-\infty, c]$ và không giảm trên $[c, \infty)$.
 :::
 
 ::: exercise exr:cvxf-monotone-convex {level=2}
@@ -79,7 +79,7 @@ Chứng minh phần 2 của @thm:cvxf-first-order. Cho $f$ khả vi trên một 
 :::
 
 ::: exercise exr:cvxf-continuity-proof {level=3}
-Chứng minh @thm:cvxf-continuity theo ba bước nêu sau nó. Ở bước 1, chọn $\delta$ sao cho các đỉnh $x \pm \delta e_i$ nằm trong phần trong của $\operatorname{dom} f$, và dùng đa diện chéo với các đỉnh này, đa diện chứa quả cầu $B(x, \delta / \sqrt{n})$, cùng tính chất rằng mỗi điểm của nó là một tổ hợp lồi của các đỉnh. Ở bước 3, với $y, z \in B(x, r)$ và $y \ne z$, đặt $w = z + r (z - y) / \lVert z - y \rVert$, và viết $z$ thành một tổ hợp lồi của $y$ và $w$.
+Chứng minh @thm:cvxf-continuity theo ba bước nêu sau nó. Ở bước 1, chọn $\delta$ sao cho các đỉnh $x \pm \delta e_i$ nằm trong phần trong của $\operatorname{dom} f$. Sau đó dùng đa diện chéo với các đỉnh này, đa diện chứa quả cầu $B(x, \delta / \sqrt{n})$, cùng tính chất rằng mỗi điểm của nó là một tổ hợp lồi của các đỉnh. Ở bước 3, với $y, z \in B(x, r)$ và $y \ne z$, đặt $w = z + r (z - y) / \lVert z - y \rVert$, và viết $z$ thành một tổ hợp lồi của $y$ và $w$.
 :::
 
 ::: exercise exr:cvxf-cocoercive-proof {level=3}

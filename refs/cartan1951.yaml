@@ -1,0 +1,11 @@
+key: cartan1951
+type: article
+authors: [Henri Cartan]
+title: Faisceaux sur un espace topologique. I
+journal: "Séminaire Henri Cartan, Cohomologie des groupes, suite spectrale, faisceaux"
+volume: 3
+year: 1951
+pages: Exposé no. 14, 1-8
+url: https://www.numdam.org/item/SHC_1950-1951__3__A14_0/
+open: true
+note: In French, a talk of the seminar of 1950/51. Defines a sheaf on a topological space by its stalks, as a space with a projection to the base that is locally a homeomorphism.

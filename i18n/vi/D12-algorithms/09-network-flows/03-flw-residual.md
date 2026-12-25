@@ -1,7 +1,7 @@
 ---
 title: "Mạng thặng dư và đường tăng"
 source: content/D12-algorithms/09-network-flows/03-flw-residual.md
-source_hash: "f169f169"
+source_hash: "4ef56f47"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$c_f(u, v) = c(u, v) - f(u, v) + f(v, u).$$
 **Mạng thặng dư** $N_f$ có tập đỉnh $V$ và một cung $(u, v)$ cho mỗi cặp có $c_f(u, v) > 0$, với khả năng thông qua $c_f(u, v)$. Một đường tăng của $f$ là một đường đi từ $s$ tới $t$ trong $N_f$, và khả năng thông qua thặng dư $\delta$ của nó là khả năng thông qua thặng dư nhỏ nhất của các cung của nó.
 :::
 
+::: lean def:flw-residual
+:::
+
 Khả năng thông qua thặng dư có hai phần. Phần $c(u, v) - f(u, v)$ là phần còn trống trên cung $(u, v)$, và $f(v, u)$ là luồng trên cung ngược mà ta có thể hủy. Một cung của $N_f$ là một cung thuận khi $f(u, v) < c(u, v)$, và là một cung nghịch khi nó chỉ ngược chiều một cung có luồng dương. Nếu cả hai cung $(u, v)$ và $(v, u)$ đều có mặt, hai phần cộng lại. Mạng thặng dư có nhiều nhất $2m$ cung, vì mỗi cung $(u, v)$ của $N$ cho nhiều nhất các cặp $(u, v)$ và $(v, u)$.
 
 ::: figure fig:flw-residual {fig=d12-flw-residual width=0.95}
@@ -28,7 +31,7 @@ Trong khung bên phải của @fig:flw-residual, cung $(s, b)$ còn trống 1 v�
 
 Để tăng luồng $f$ dọc theo một đường đi $P$ của $N_f$ một lượng $0 < \delta' \le \delta$, lần lượt xử lý mỗi cung $(u, v)$ của $P$. Cho $a = \min(\delta', f(v, u))$. Giảm $f(v, u)$ đi $a$ và tăng $f(u, v)$ thêm $\delta' - a$. Như vậy đường đi trước hết hủy luồng trên cung ngược và dùng phần còn trống trên $(u, v)$ cho phần còn lại. Trong cả hai trường hợp, luồng ròng $f(u, v) - f(v, u)$ từ $u$ tới $v$ tăng đúng $\delta'$.
 
-::: proposition prop:flw-augment (Tăng luồng làm tăng giá trị)
+::: proposition prop:flw-augment (Tăng luồng làm tăng giá trị) {lean="none: thư viện này có đường tăng, nhưng không có luồng sau một lần tăng luồng"}
 Cho $P$ là một đường tăng của $f$ có khả năng thông qua thặng dư $\delta$, và cho $0 < \delta' \le \delta$. Tăng luồng $f$ dọc theo $P$ một lượng $\delta'$ cho một luồng $f'$ với $|f'| = |f| + \delta'$. Các khả năng thông qua thặng dư của nó là $c_{f'}(u, v) = c_f(u, v) - \delta'$ và $c_{f'}(v, u) = c_f(v, u) + \delta'$ với mỗi cung $(u, v)$ của $P$, và chúng không đổi trên các cặp khác.
 :::
 
@@ -60,7 +63,7 @@ Trái: đường tăng $s, b, a, t$ trong mạng thặng dư của @fig:flw-resi
 
 Một phép tìm kiếm từ $s$ trong $N_f$, theo chiều sâu hoặc theo chiều rộng, tìm được một đường đi hoặc báo rằng không có, trong $O(n + m)$ bước. Theo @prop:flw-augment, mỗi bước của vòng lặp giữ $f$ là một luồng và làm tăng giá trị của nó. Với các khả năng thông qua nguyên, điều này chứng minh rằng vòng lặp dừng.
 
-::: proposition prop:flw-ford-fulkerson-integer (Khả năng thông qua nguyên)
+::: proposition prop:flw-ford-fulkerson-integer (Khả năng thông qua nguyên) {lean="none: chứng minh cần phép tăng luồng dọc theo một đường đi, mà thư viện này chưa phát biểu"}
 Nếu mọi khả năng thông qua đều là số nguyên, thì @alg:flw-ford-fulkerson dừng. Mọi luồng mà nó tính đều nhận giá trị nguyên. Nếu $f^*$ là luồng mà nó trả về, thì nó thực hiện nhiều nhất $|f^*|$ lần tăng luồng, trong $O((n + m) |f^*|)$ bước.
 :::
 

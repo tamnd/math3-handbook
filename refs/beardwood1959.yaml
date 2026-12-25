@@ -1,0 +1,12 @@
+key: beardwood1959
+type: article
+authors: [Jillian Beardwood, J. H. Halton, J. M. Hammersley]
+title: The shortest path through many points
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 55
+number: 4
+year: 1959
+pages: 299-327
+doi: 10.1017/S0305004100034095
+open: false
+note: Proves that the length of the shortest tour through N random points of a bounded plane region, divided by the root of N, converges to a constant times an integral of the density.

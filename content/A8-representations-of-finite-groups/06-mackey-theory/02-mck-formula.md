@@ -14,6 +14,9 @@ $$ {}^s\sigma(x) = \sigma(s^{-1}xs) \qquad (x \in sHs^{-1}). $$
 We write ${}^sW$ for $W$ with this action. For a class function $\psi$ on $H$, the conjugate ${}^s\psi$ is the class function $x \mapsto \psi(s^{-1}xs)$ on $sHs^{-1}$.
 :::
 
+::: lean def:mck-conjugate
+:::
+
 The map $x \mapsto s^{-1}xs$ is an isomorphism from $sHs^{-1}$ onto $H$, and ${}^s\sigma$ is $\sigma$ composed with it. So ${}^sW$ is irreducible exactly when $W$ is, and ${}^s\psi$ is the character of ${}^sW$. The rule ${}^{st}\psi = {}^s({}^t\psi)$ holds, since $(st)^{-1}x(st) = t^{-1}(s^{-1}xs)t$. For $h \in H$, ${}^h\psi = \psi$, since $\psi$ is a class function. When $H$ is normal, $sHs^{-1} = H$, so ${}^s\psi$ is again a class function on $H$, and $G$ acts on the characters of $H$.
 
 ## The formula
@@ -26,7 +29,7 @@ a subgroup of $K$. The conjugate ${}^s\psi$ is defined on $sHs^{-1}$, so it rest
 The subgroups in the Mackey formula. The group $K_s = K \cap sHs^{-1}$ lies in $K$ and in the conjugate $sHs^{-1}$ of $H$. The path of the formula goes from $H$ to $sHs^{-1}$ by conjugation with $s$, then down to $K_s$ by restriction, and up to $K$ by induction.
 :::
 
-::: theorem thm:mck-formula (The Mackey formula)
+::: theorem thm:mck-formula (The Mackey formula) {lean="none: the proof needs the decomposition of a restricted induced representation over the double cosets, which Mathlib does not have, and is left to a later pass"}
 Let $W$ be a representation of $H$ with the character $\psi$. Then
 $$ \operatorname{Res}^G_K\operatorname{Ind}_H^G W \cong \bigoplus_{s \in S}\operatorname{Ind}_{K_s}^K\operatorname{Res}^{sHs^{-1}}_{K_s}{}^sW. $$
 For each class function $\psi$ on $H$,
@@ -63,7 +66,7 @@ The first proof needs no modules. The second proof shows more: it finds the summ
 
 Reciprocity turns the formula into a formula for inner products.
 
-::: corollary cor:mck-intertwining (Intertwining numbers)
+::: corollary cor:mck-intertwining (Intertwining numbers) {lean="none: the proof needs the decomposition of a restricted induced representation over the double cosets, which Mathlib does not have, and is left to a later pass"}
 Let $\psi$ be a class function on $H$ and $\varphi$ a class function on $K$. Then
 $$ \langle \operatorname{Ind}_H^G\psi, \operatorname{Ind}_K^G\varphi \rangle_G = \sum_{s \in S}\langle \operatorname{Res}_{K_s}{}^s\psi, \operatorname{Res}_{K_s}\varphi \rangle_{K_s}. $$
 :::

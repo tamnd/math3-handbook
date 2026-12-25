@@ -1,7 +1,7 @@
 ---
 title: "Độ phức tạp không tiền tố"
 source: content/F5-computability/12-kolmogorov-complexity/05-kolm-prefix.md
-source_hash: "2d640455"
+source_hash: "b26b6e14"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ Một tập $S$ các xâu là *không tiền tố* nếu không phần tử nào
 Một **máy không tiền tố** là một máy có miền xác định không tiền tố. Với một máy như vậy $M$, đặt $K_M(x) = \min \{ |p| : M(p) = x \}$.
 :::
 
+::: lean def:kolm-prefix-free
+:::
+
 Một tập không tiền tố khác $\{ \varepsilon \}$ là một mã tiền tố theo nghĩa của D12, và bất đẳng thức Kraft ở đó (@prop:grd-kraft) chặn các phần hữu hạn của nó. Bất đẳng thức này chuyển sang được cho các tập vô hạn.
 
-::: proposition prop:kolm-kraft (Bất đẳng thức Kraft)
+::: proposition prop:kolm-kraft (Bất đẳng thức Kraft) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Nếu $S$ là một tập không tiền tố các xâu thì $\sum_{p \in S} 2^{-|p|} \le 1$.
 :::
 
@@ -44,11 +47,14 @@ Với mỗi $x$, **độ phức tạp không tiền tố** của nó là $K(x) =
 Với một máy không tiền tố $M$, đặt $\Omega_M = \sum_{p \in \mathrm{dom}\, M} 2^{-|p|}$. Ta gọi **số $\Omega$ của Chaitin** là $\Omega = \Omega_V$.
 :::
 
+::: lean def:kolm-omega
+:::
+
 Hãy cho $M$ một chương trình từng bit một, lấy từ các lần tung một đồng xu cân đối, và để nó chỉ xin một bit mới khi cần. Vì miền xác định là không tiền tố, các lần chạy dừng là những biến cố rời nhau, và $\Omega_M$ là xác suất để $M$ dừng. Vậy $\Omega_M$ là *xác suất dừng* của $M$, và $0 \le \Omega_M \le 1$ theo @prop:kolm-kraft.
 
-Gọi $\Omega_{M, s}$ là tổng của $2^{-|p|}$ trên các $p$ với $|p| < s$ mà trên đó $M$ dừng trong vòng $s$ bước. Các số hữu tỉ này tính được từ $s$, chúng không giảm, và giới hạn của chúng là $\Omega_M$. Vậy $\Omega_M$ được xấp xỉ từ dưới, giống như $C$ được xấp xỉ từ trên trong @prop:kolm-from-above. Với $H$, thuật toán dưới đây sắp xếp các giai đoạn theo một cách khác, với cùng các tính chất. Một số thực $\alpha$ là *tính được* nếu có một chương trình tính từ $n$ một số hữu tỉ $q_n$ với $|\alpha - q_n| \le 2^{-n}$. Với $\Omega$, các xấp xỉ từ dưới không bao giờ đi kèm một chặn như vậy.
+Gọi $\Omega_{M, s}$ là tổng của $2^{-|p|}$ trên các $p$ với $|p| < s$ mà trên đó $M$ dừng trong vòng $s$ bước. Các số hữu tỉ này tính được từ $s$, chúng không giảm, và giới hạn của chúng là $\Omega_M$. Vậy $\Omega_M$ được xấp xỉ từ dưới, giống như $C$ được xấp xỉ từ trên trong @prop:kolm-from-above. Với $H$, thuật toán dưới đây sắp xếp các giai đoạn theo một cách khác, với cùng các tính chất. Một số thực $\alpha$ là *tính được* nếu có một chương trình tính từ $n$ một số hữu tỉ $q_n$ với $|\alpha - q_n| \le 2^{-n}$. Với $\Omega$, các xấp xỉ từ dưới không bao giờ đi kèm một cận như vậy.
 
-::: theorem thm:kolm-omega-halting ($\Omega$ quyết định bài toán dừng)
+::: theorem thm:kolm-omega-halting ($\Omega$ quyết định bài toán dừng) {lean="none: phát biểu dùng một máy không tiền tố phổ dụng, mà thư viện này chưa phát biểu"}
 Cho $M$ là một máy không tiền tố có miền xác định không quyết định được.
 
 1. Nếu một số hữu tỉ $r$ thỏa mãn $\Omega_M - 2^{-n} \le r < \Omega_M$, thì một chương trình biết $r$ quyết định được, với mọi $p$ có $|p| \le n$, liệu $M$ có dừng trên $p$ hay không.
@@ -59,7 +65,7 @@ Cho $M$ là một máy không tiền tố có miền xác định không quyết
 ::: proof
 1. Tính $\Omega_{M, s}$ với $s = 0, 1, \dots$ cho tới khi $\Omega_{M, s} > r$, điều này xảy ra vì giới hạn lớn hơn $r$. Cho $|p| \le n$. Khi đó $M$ dừng trên $p$ khi và chỉ khi $p$ được tính trong $\Omega_{M, s}$. Nếu $M$ dừng trên một $p$ không được tính thì $\Omega_M \ge \Omega_{M, s} + 2^{-|p|} > r + 2^{-n} \ge \Omega_M$.
 2. Giả sử có các $q_n$ như trong định nghĩa số thực tính được. Khi đó $r = q_{n + 2} - 2^{-n - 1}$ nằm giữa $\Omega_M - 2^{-n}$ và $\Omega_M - 2^{-n - 2}$, và ý 1 với $n = |p|$ quyết định được liệu $M$ có dừng trên $p$ hay không. Như vậy miền xác định của $M$ sẽ quyết định được. Mọi số hữu tỉ đều tính được, nên $\Omega_M$ là số vô tỉ.
-3. Gọi $a$ là phân số nhị phân $0.\omega_1 \dots \omega_n$ của $n$ bit đầu tiên. Khi đó $a \le \Omega_M \le a + 2^{-n}$, và cả hai bất đẳng thức đều chặt, vì $\Omega_M$ là số vô tỉ. Áp dụng ý 1 với $r = a$.
+3. Gọi $a$ là phân số nhị phân $0.\omega_1 \dots \omega_n$ của $n$ bit đầu tiên. Khi đó $a \le \Omega_M \le a + 2^{-n}$, và cả hai bất đẳng thức đều ngặt, vì $\Omega_M$ là số vô tỉ. Áp dụng ý 1 với $r = a$.
 :::
 
 Theo định lý s-m-n (@thm:halt-smn), có một hàm tính được toàn phần $g$ sao cho $M_{g(e)}$ chạy $\varphi_e(e)$ trên xâu rỗng và không có đầu ra trên các xâu khác. Khi đó $M'_{g(e)} = M_{g(e)}$, nên $V$ dừng trên $\widehat{g(e)}$ khi và chỉ khi $e \in K$ (@def:halt-halting-set). Vậy miền xác định của $V$ không quyết định được (@thm:halt-halting), và @thm:kolm-omega-halting áp dụng được cho $\Omega$. Chaitin đã chứng minh rằng $K(\omega_1 \dots \omega_n) \ge n - c$ với một hằng số $c$ và mọi $n$ [@chaitin1975]. Martin-Löf định nghĩa các dãy ngẫu nhiên bằng các phép kiểm định hiệu quả [@martinlof1966], và Schnorr và Levin chứng minh rằng đó chính là các dãy có tính chất này [@li2019]. Ta phát biểu các kết quả này mà không chứng minh. Levin đã tìm ra độ phức tạp không tiền tố một cách độc lập [@levin1974].
@@ -75,10 +81,10 @@ Bản thân $\Omega$ nằm ngoài tầm với, nhưng một máy không tiền t
 2. Với $s = 0, \dots, S$, đặt $\Omega_{H, s}$ là tổng chính xác của $2^{-(2 |\mathrm{str}(e)| + 1)}$ trên các $e$ đã được thêm vào tới giai đoạn $s$.
 :::
 
-Chương trình rỗng $P_0$ dừng ngay lập tức, nên $\Omega_{H, 1} = 1/2$. Sau đó $\Omega_{H, 4} = 25/32$, $\Omega_{H, 64} = 8017/8192$ và $\Omega_{H, 1024} = 2078365/2097152 \approx 0.991042$. Ở giai đoạn $1024$, có $153$ chương trình $e < 1024$ chưa dừng trong vòng $1024$ bước. @fig:kolm-omega cho thấy các giai đoạn. Mỗi $\Omega_{H, s}$ là một chặn dưới, nhưng không giai đoạn nào cho biết tổng còn phải tăng thêm bao nhiêu.
+Chương trình rỗng $P_0$ dừng ngay lập tức, nên $\Omega_{H, 1} = 1/2$. Sau đó $\Omega_{H, 4} = 25/32$, $\Omega_{H, 64} = 8017/8192$ và $\Omega_{H, 1024} = 2078365/2097152 \approx 0.991042$. Ở giai đoạn $1024$, có $153$ chương trình $e < 1024$ chưa dừng trong vòng $1024$ bước. @fig:kolm-omega cho thấy các giai đoạn. Mỗi $\Omega_{H, s}$ là một cận dưới, nhưng không giai đoạn nào cho biết tổng còn phải tăng thêm bao nhiêu.
 
 ::: figure fig:kolm-omega {fig=f5-kolm-omega width=1.0}
-Các xấp xỉ dưới $\Omega_{H, s}$ từ `OmegaStages`, với $s = 1, \dots, 1024$ trên thang logarit. Chúng tăng theo các bước nhảy $2^{-(2 |\mathrm{str}(e)| + 1)}$ khi các chương trình $P_e$ dừng, và $\Omega_{H, 1024} \approx 0.991042$.
+Các xấp xỉ dưới $\Omega_{H, s}$ từ `OmegaStages`, với $s = 1, \dots, 1024$ trên thang lôgarit. Chúng tăng theo các bước nhảy $2^{-(2 |\mathrm{str}(e)| + 1)}$ khi các chương trình $P_e$ dừng, và $\Omega_{H, 1024} \approx 0.991042$.
 :::
 
 ::: check chk:kolm-prefix

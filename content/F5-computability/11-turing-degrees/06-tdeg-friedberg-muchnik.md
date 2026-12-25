@@ -4,11 +4,11 @@ title: The priority method
 
 The sets of Kleene and Post need $\emptyset'$ at each step. To make $A$ and $B$ c.e., the construction must decide at each stage with what it has computed so far, and it can never take a number out again. Friedberg [@friedberg1957] and Muchnik [@muchnik1956] found, independently, how to do this.
 
-::: theorem thm:tdeg-friedberg-muchnik (Friedberg and Muchnik)
+::: theorem thm:tdeg-friedberg-muchnik (Friedberg and Muchnik) {lean="none: the proof uses the priority method, and it is long"}
 There are c.e. sets $A$ and $B$ with $A \not\le_T B$ and $B \not\le_T A$. So $\mathbf{0} < \deg(A) < \mathbf{0}'$, and this answers Post's problem.
 :::
 
-::: definition def:tdeg-requirement (Requirements and priority)
+::: definition def:tdeg-requirement (Requirements and priority) {lean="none: this library has no constructions by the priority method yet"}
 The *requirements* are $R_{2e}$: $\chi_A \ne \varphi^B_e$, and $R_{2e + 1}$: $\chi_B \ne \varphi^A_e$, for $e \in \mathbb{N}$. $R_i$ has *higher priority* than $R_j$ if $i < j$. In the construction below, $R_i$ holds a *witness* $x_i$, a number on which it tries to make $\chi \ne \varphi$. When $R_i$ acts, it records the *restraint* $r_i$, the use of its run. A requirement is *initialized* when it loses its witness. It is *injured* when it is initialized after it has acted.
 :::
 
@@ -50,7 +50,7 @@ for j := i + 1; j < n; j++ {
 
 An action of $R_i$ keeps the computation $\varphi^Y_e(x_i) = 0$: all later witnesses of lower requirements are fresh, so they lie above $r_i$, and only a higher requirement can put a number below $r_i$ into $Y$. A number that enters $A$ or $B$ stays there, even when its requirement is injured. A priority construction in which each requirement is injured only finitely often uses **finite injury**, and the next result shows that this one does.
 
-::: proposition prop:tdeg-finite-injury (Finite injury)
+::: proposition prop:tdeg-finite-injury (Finite injury) {lean="none: this library has no constructions by the priority method yet"}
 For every $i$, $R_i$ acts at only finitely many stages, it is initialized at only finitely many stages, and it is met.
 :::
 

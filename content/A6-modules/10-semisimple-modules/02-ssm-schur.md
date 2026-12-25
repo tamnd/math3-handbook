@@ -16,6 +16,9 @@ The kernel $\ker f$ is a submodule of $S$, so it is $0$ or $S$. The image $f(S)$
 For $S = T$, each nonzero $f \in \operatorname{End}_R(S)$ is bijective, and its inverse map is $R$-linear. So each nonzero element of the ring $\operatorname{End}_R(S)$ has an inverse. The ring is not $0$, since the identity of $S \neq 0$ is not $0$. So it is a division ring.
 :::
 
+::: lean thm:ssm-schur
+:::
+
 This result is **Schur's lemma**. It is the reason why the division rings appear in the theory of modules. They come as the endomorphism rings of the simple modules.
 
 ::: figure fig:ssm-schur {fig=a6-ssm-schur width=0.85}
@@ -36,6 +39,9 @@ Let $k$ be an algebraically closed field, $R$ a $k$-algebra, and $S$ a simple $R
 
 ::: proof
 The map $f$ is $k$-linear on the space $S \neq 0$ of finite dimension. Its characteristic polynomial has a root $c \in k$, since $k$ is algebraically closed. So $f - c \cdot \mathrm{id}$ is not one to one. It is $R$-linear, so it is $0$ by @thm:ssm-schur.
+:::
+
+::: lean prop:ssm-schur-closed
 :::
 
 The condition on $k$ is needed. Over $\mathbb{R}$, the module $S = \mathbb{R}[x]/(x^2 + 1)$ is simple over $A = \mathbb{R}[x]$, since $x^2 + 1$ is irreducible. Its $A$-linear maps are the maps $s \mapsto as$ with $a$ in the commutative ring $S$ (@thm:lmod-end-of-r, with $R = S$, since $A$ acts through $S$). So $\operatorname{End}_A(S) \cong \mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$. This is a division ring larger than $\mathbb{R}$. In the basis $1, x$, the class of $x$ acts as the rotation $J$ by a right angle. The maps that commute with $J$ are the $a I + b J$, the copy of $\mathbb{C}$ in $M_2(\mathbb{R})$.

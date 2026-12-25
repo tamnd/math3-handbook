@@ -13,6 +13,9 @@ Let $b_1, \dots, b_n$ be a basis of $V$. The **dual basis** is the list of funct
 $$ \varphi_i(b_j) = \delta_{ij} = \begin{cases} 1 & \text{if } i = j , \\ 0 & \text{if } i \neq j . \end{cases} $$ {#eq:dual-delta}
 :::
 
+::: lean def:dual-basis
+:::
+
 By @thm:fld-free-on-basis there is exactly one linear map $\varphi_i \colon V \to F$ with these values on the basis, so the definition makes sense. The functional $\varphi_i$ is the $i$-th coordinate: $\varphi_i(v) = c_i$. The symbol $\delta_{ij}$ is the Kronecker delta.
 
 ::: theorem thm:dual-basis (The dual basis is a basis)
@@ -83,7 +86,7 @@ It is natural to think that $\varphi_1$ is fixed by $b_1$. It is not. Keep $b_1 
 
 The space $F^{n \times n}$ has the basis of the matrix units $E_{ij}$, with the entry 1 at the place $(i, j)$ and 0 elsewhere. The dual basis consists of the entry functionals $X \mapsto x_{ij}$, by @thm:dual-basis. So each functional on $F^{n \times n}$ is $f(X) = \sum_{i, j} f(E_{ij}) \, x_{ij}$. The product rule $E_{ij} E_{kl} = \delta_{jk} E_{il}$ then pins down the trace.
 
-::: proposition prop:dual-trace-unique (The trace is the only functional with f(XY) = f(YX))
+::: proposition prop:dual-trace-unique (The trace is the only functional with f(XY) = f(YX)) {lean="none: Mathlib has the trace, but not this property that fixes it up to a scalar; the proof is a computation with the matrix units"}
 Let $f$ be a functional on $F^{n \times n}$ with $f(XY) = f(YX)$ for all matrices $X$ and $Y$. Then $f = c \operatorname{tr}$ for a scalar $c$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Các phép toán giữ tính lồi"
 source: content/C4-optimization/02-convex-functions/02-cvxf-operations.md
-source_hash: "25f172d0"
+source_hash: "13cb396e"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Vậy $\lVert Ax - b \rVert$, $\lVert Ax - b \rVert^2 + \lambda \lVert x \rVert^
 
 ## Cực đại và cận trên đúng
 
-::: proposition prop:cvxf-supremum (Cận trên đúng của các hàm lồi là lồi)
+::: proposition prop:cvxf-supremum (Cận trên đúng của các hàm lồi là lồi) {lean="none: Lean chỉ có các hàm giá trị thực có cận trên đúng hữu hạn tại mỗi điểm của một tập lồi, không có trường hợp với giá trị +vô cùng"}
 Cho $f_i$ lồi với mỗi $i$ trong một tập $I$, có thể vô hạn. Khi đó $f(x) = \sup_{i \in I} f_i(x)$ là lồi.
 :::
 
@@ -53,7 +53,7 @@ Cho $f(x, y)$ lồi trên $\mathbb{R}^n \times \mathbb{R}^m$, và cho $g(x) = \i
 
 ::: proof
 Cho $x_1, x_2 \in \operatorname{dom} g$, cho $0 \le t \le 1$ và cho $\varepsilon > 0$. Chọn $y_1, y_2$ với $f(x_i, y_i) \le g(x_i) + \varepsilon$. Khi đó
-$$ g((1 - t) x_1 + t x_2) \le f((1 - t)(x_1, y_1) + t (x_2, y_2)) \le (1 - t) f(x_1, y_1) + t f(x_2, y_2) \le (1 - t) g(x_1) + t g(x_2) + \varepsilon . $$
+$$ \begin{aligned} g((1 - t) x_1 + t x_2) &\le f((1 - t)(x_1, y_1) + t (x_2, y_2)) \\ &\le (1 - t) f(x_1, y_1) + t f(x_2, y_2) \\ &\le (1 - t) g(x_1) + t g(x_2) + \varepsilon . \end{aligned} $$
 Vì $\varepsilon > 0$ tùy ý, $g$ thỏa mãn @eq:cvxf-convex. Nếu $x_1$ hoặc $x_2$ không thuộc $\operatorname{dom} g$ thì bất đẳng thức là hiển nhiên.
 :::
 
@@ -61,7 +61,7 @@ Khoảng cách đến một tập lồi khác rỗng $C$ là một ví dụ. Hà
 
 ## Phối cảnh
 
-::: proposition prop:cvxf-perspective (Phối cảnh của một hàm lồi)
+::: proposition prop:cvxf-perspective (Phối cảnh của một hàm lồi) {lean="none: Lean chỉ có một hàm lồi giá trị thực trên toàn không gian, không có hàm với giá trị +vô cùng"}
 Cho $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ lồi. Khi đó phối cảnh của nó $g(x, s) = s f(x / s)$, với $s > 0$, lồi trên $\mathbb{R}^n \times (0, \infty)$.
 :::
 

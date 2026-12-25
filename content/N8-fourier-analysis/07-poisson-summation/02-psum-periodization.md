@@ -14,6 +14,9 @@ $$ f_{\mathrm{per}}(x) = \sum_{n \in \mathbb{Z}} f(x + n) , $$ {#eq:psum-periodi
 defined at every $x$ where the series converges absolutely.
 :::
 
+::: lean def:psum-periodization
+:::
+
 The box $f = \mathbf{1}_{[0, 1)}$ has $f_{\mathrm{per}} = 1$ everywhere: each $x$ has exactly one $n$ with $x + n \in [0, 1)$. The triangle $\Lambda(x) = \max(1 - |x|, 0)$ also has $\Lambda_{\mathrm{per}} = 1$, since for $0 \le x < 1$ the two terms that are not zero are $1 - x$ and $x$. So different functions can have the same periodization.
 
 @fig:psum-periodization shows two Gaussians of integral $1$. For the wide one almost nothing is left of the shape. The next proposition says what is left: the values of $\hat f$ at the integers.
@@ -22,7 +25,7 @@ The box $f = \mathbf{1}_{[0, 1)}$ has $f_{\mathrm{per}} = 1$ everywhere: each $x
 The Gaussian $f(x) = \frac1\sigma e^{-\pi x^2/\sigma^2}$ (dashed) and its periodization (solid). (a) $\sigma = 0.2$: the shifted copies hardly overlap, and $f_{\mathrm{per}}$ is a row of separate bumps of height $5$. (b) $\sigma = 1$: the copies overlap, and $f_{\mathrm{per}}$ stays between $0.9136$ and $1.0864$.
 :::
 
-::: proposition prop:psum-periodization-coefficients (Coefficients of a periodization)
+::: proposition prop:psum-periodization-coefficients (Coefficients of a periodization) {lean="none: Mathlib has Poisson summation for Schwartz functions but no periodization of an L1 function"}
 Let $f \in L^1(\mathbb{R})$.
 
 1. The series @eq:psum-periodization converges absolutely for almost every $x$, and $\int_0^1 |f_{\mathrm{per}}| \le \lVert f \rVert_1$.
@@ -47,7 +50,7 @@ The proof of part 2 needs $e^{-2\pi i k x}$ to have the same value at $x$ and $x
 
 Section 4.6 defined the [[heat-kernel-circle|heat kernel on the circle]] by its Fourier series, $H_t(\theta) = \sum_n e^{-n^2 t} e^{in\theta}$. The series does not show that $H_t > 0$, and the proof there went through the heat equation. Periodization shows it at once.
 
-::: proposition prop:psum-heat-positive (The heat kernel as a sum of Gaussians)
+::: proposition prop:psum-heat-positive (The heat kernel as a sum of Gaussians) {lean="none: Mathlib has no heat kernel on the circle"}
 For $t > 0$ and every real $\theta$,
 $$ H_t(\theta) = \sqrt{\frac{\pi}{t}} \, \sum_{k \in \mathbb{Z}} e^{-(\theta - 2\pi k)^2/(4t)} . $$ {#eq:psum-heat}
 In particular $H_t(\theta) > 0$.

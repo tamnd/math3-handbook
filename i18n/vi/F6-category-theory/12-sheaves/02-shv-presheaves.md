@@ -1,7 +1,7 @@
 ---
 title: Tiền bó trên một không gian
 source: content/F6-category-theory/12-sheaves/02-shv-presheaves.md
-source_hash: "3a488313"
+source_hash: "0a349f9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các tập mở của một không gian được sắp thứ tự theo quan hệ
 
 ::: definition def:shv-open-sets (Phạm trù các tập mở)
 Cho $X$ là một [[topological-space|không gian tôpô]]. **Phạm trù các tập mở** $\mathsf{Open}(X)$ có các vật là các tập mở của $X$, có đúng một cấu xạ $U \to V$ khi $U \subseteq V$, và không có cấu xạ nào trong trường hợp ngược lại.
+:::
+
+::: lean def:shv-open-sets
 :::
 
 Phép hợp thành là tính bắc cầu của quan hệ bao hàm, và cấu xạ đồng nhất của $U$ là $U \subseteq U$. Tập rỗng là một vật đầu và $X$ là một vật cuối. Hai tập mở $U$ và $V$ có tích $U \cap V$ và đối tích $U \cup V$, vì một tập mở nằm trong cả hai đúng khi nó nằm trong $U \cap V$, và chứa cả hai đúng khi nó chứa $U \cup V$.
@@ -34,6 +37,9 @@ Không gian span và phạm trù các tập mở của nó. Bên trái: tập $X
 
 ::: definition def:shv-presheaf (Tiền bó trên một không gian)
 Một tiền bó trên một không gian $X$ là một [[presheaf|tiền bó]] trên $\mathsf{Open}(X)$ (@def:yon-presheaf), tức một hàm tử $F \colon \mathsf{Open}(X)^{\mathrm{op}} \to \mathsf{Set}$. Một phần tử $s \in F(U)$ là một **lát cắt của tiền bó** $F$ trên $U$, và một phần tử của $F(X)$ là một lát cắt toàn cục. Với các tập mở $V \subseteq U$, ánh xạ $F(U) \to F(V)$ là **ánh xạ thu hẹp**, được viết $s \mapsto s|_V$. Một cấu xạ $\varphi \colon F \to G$ giữa các tiền bó là một phép biến đổi tự nhiên. Các tiền bó trên $X$ tạo thành phạm trù $\mathsf{PSh}(X)$.
+:::
+
+::: lean def:shv-presheaf
 :::
 
 Vì $\mathsf{Open}(X)$ có nhiều nhất một cấu xạ giữa hai vật, các tiên đề hàm tử chỉ nói rằng
@@ -70,6 +76,9 @@ Gói `sheaf` lưu một không gian hữu hạn bằng các tập $U_x$, dưới
 3. với mỗi cặp tập mở $V \subseteq U$
 4. | lưu ánh xạ thu hẹp $F(U) \to F(V)$ dưới dạng danh sách $n_U$ giá trị của nó
 5. kiểm tra rằng mỗi ánh xạ từ $U$ đến $U$ là ánh xạ đồng nhất, và rằng thu hẹp từ $U$ về $V$ rồi về $W$ cũng là thu hẹp từ $U$ về $W$
+:::
+
+::: lean alg:shv-presheaf
 :::
 
 ```go file=examples/F6/sheaf/sheaf.go region=presheaf

@@ -133,3 +133,6 @@ example (f f' : ℝ → ℝ) (a b : ℝ) (hf : ∀ x ∈ Set.uIcc a b, HasDerivA
   sorry
 ```
 :::
+
+::: lean exr:stk-lean
+:::

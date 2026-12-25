@@ -1,0 +1,10 @@
+key: swansonhuneke2006
+type: book
+authors: [Irena Swanson, Craig Huneke]
+title: Integral Closure of Ideals, Rings, and Modules
+publisher: Cambridge University Press
+series: London Mathematical Society Lecture Note Series 336
+year: 2006
+url: https://www.math.purdue.edu/~iswanso/book/index.html
+open: true
+note: Section 2.2 proves lying over, incomparability, going up and going down, and credits them first to Krull for integral domains, then to Cohen and Seidenberg in greater generality.

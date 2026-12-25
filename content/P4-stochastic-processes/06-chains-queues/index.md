@@ -1,0 +1,28 @@
+---
+title: Continuous-time Markov chains and queues
+---
+
+A telephone line gets $40$ calls an hour, a call takes $3$ minutes on average, and three agents answer. Each agent is busy for two thirds of the time. How often does a caller hear that all agents are busy? The number of callers (@fig:ctq-opening) is a Markov chain in continuous time, and its stationary law gives the answer $\frac49$.
+
+::: figure fig:ctq-opening {fig=p4-ctq-opening width=1.0}
+The number of callers, waiting or in service, over a simulated day of ten hours with $\lambda = 40$ and $\mu = 20$ per hour, from numpy seed $6$. Above the dashed line at $3$ all agents are busy and callers wait.
+:::
+
+P3 built such chains for finite sets of states, from a jump chain and exponential clocks. This chapter works on countable sets. Then a new effect appears: the chain can make infinitely many jumps in a finite time. The second half applies the theory to queues with many servers and to networks of queues.
+
+All data of this chapter are simulated.
+
+## Goals
+
+After this chapter you can:
+
+- build a chain on a countable set from its rates, and decide whether it can explode;
+- write the backward and the forward equation of a chain, and say when they have one solution;
+- compute transition probabilities by uniformization;
+- find the stationary law, the mean return times and the long run behaviour of a chain;
+- compute how many agents a call centre needs, by Erlang's formula;
+- reverse a stationary chain in time, and use this for the departures of a queue and for networks.
+
+## Prerequisites
+
+From P3, Chapter 12, you need the [[q-matrix|Q-matrix]], the [[jump-chain|jump chain]] and the [[holding-time|holding times]], the [[poisson-process|Poisson process]] and the [[mm1-queue|M/M/1 queue]]. From P1 you need the [[exponential-distribution|exponential law]] and its lack of memory. From Chapter 2 of this volume you need [[positive-recurrent-state|positive recurrence]], the excursion measure, and the convergence theorem for chains in discrete time. Two exercises use that nonnegative [[supermartingale|supermartingales]] converge (P3, Chapter 11).

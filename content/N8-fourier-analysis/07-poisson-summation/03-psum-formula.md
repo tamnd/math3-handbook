@@ -20,9 +20,12 @@ The first bound makes $f$ integrable. By @prop:psum-periodization-coefficients t
 If $f \in \mathcal{S}(\mathbb{R})$, then $\hat f \in \mathcal{S}(\mathbb{R})$ by @thm:ftr-schwartz-invariant, and both functions satisfy @eq:psum-decay with $\delta = 1$.
 :::
 
+::: lean thm:psum-poisson
+:::
+
 The identity @eq:psum-poisson is the **Poisson summation formula**. The Gaussian case is the fact that N5 stated for its theta function, and Section 7.4 returns to it.
 
-::: proposition prop:psum-coth (A sum of Section 3.4)
+::: proposition prop:psum-coth (A sum of Section 3.4) {lean="none: Mathlib has the series of the cotangent but not this sum in terms of coth"}
 $$ \sum_{n \in \mathbb{Z}} \frac{1}{1 + n^2} = \pi \coth \pi = 3.1533481\ldots $$ {#eq:psum-coth}
 So the constant $C_1$ of @thm:ltwo-sobolev-embedding for $s = 1$ is $(\pi \coth \pi)^{1/2} = 1.7757669\ldots$
 :::
@@ -58,6 +61,9 @@ Let $L$ be a lattice in $\mathbb{R}^n$. The **dual lattice** of $L$ is
 $$ L^* = \{ w \in \mathbb{R}^n : w \cdot v \in \mathbb{Z} \text{ for all } v \in L \} . $$ {#eq:psum-lattice-dual}
 :::
 
+::: lean def:psum-lattice-dual
+:::
+
 For $L = A\mathbb{Z}^n$ the condition on $w$ is $w \cdot Am = (A^{\mathsf T} w) \cdot m \in \mathbb{Z}$ for all $m \in \mathbb{Z}^n$. This says that $A^{\mathsf T} w \in \mathbb{Z}^n$. So
 $$ L^* = A^{-\mathsf T} \mathbb{Z}^n, \qquad \operatorname{vol}(L^*) = \frac{1}{\operatorname{vol}(L)}, \qquad (L^*)^* = L . $$ {#eq:psum-dual-matrix}
 The vectors $w \in L^*$ are the frequencies for which the wave $e^{2\pi i w \cdot x}$ is unchanged by every shift in $L$.
@@ -70,7 +76,7 @@ Let $L$ be spanned by $(1, 0)$ and $(\frac12, \frac{\sqrt3}{2})$, so $\operatorn
 (a) The hexagonal lattice $L$ with one cell of area $0.8660$. (b) Its dual $L^*$ with one cell of area $1.1547$. The shortest vectors of $L^*$ are perpendicular to the rows of $L$, and their length $1.1547$ is one over the distance $0.8660$ between the rows.
 :::
 
-::: theorem thm:psum-lattice (Poisson summation for a lattice)
+::: theorem thm:psum-lattice (Poisson summation for a lattice) {lean="none: Mathlib has Poisson summation on the line only, not for a lattice in Rn"}
 Let $L$ be a lattice in $\mathbb{R}^n$. Let $f$ be continuous on $\mathbb{R}^n$ with $|f(x)| \le C (1 + |x|)^{-n-\delta}$ and $|\hat f(\xi)| \le C (1 + |\xi|)^{-n-\delta}$ for some $C, \delta > 0$. Then for every $x \in \mathbb{R}^n$
 $$ \sum_{v \in L} f(x + v) = \frac{1}{\operatorname{vol}(L)} \sum_{w \in L^*} \hat f(w) \, e^{2\pi i w \cdot x} , $$ {#eq:psum-lattice}
 and both series converge absolutely. This holds for every $f \in \mathcal{S}(\mathbb{R}^n)$.

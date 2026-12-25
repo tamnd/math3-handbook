@@ -1,0 +1,5 @@
+title: Linear time-invariant systems
+budget: 27
+concepts: [linear-time-invariant-system, unit-impulse, impulse-response, convolution-of-sequences, causal-system, finite-impulse-response, infinite-impulse-response, bibo-stability, frequency-response, group-delay, cross-correlation, autocorrelation, white-noise, matched-filter]
+figures: [c6-ltis-smoothers, c6-ltis-impulse, c6-ltis-convolution, c6-ltis-worst-input, c6-ltis-responses, c6-ltis-hilbert, c6-ltis-delay, c6-ltis-barker, c6-ltis-rc]
+sources: [oppenheimschafer2010, mallat2009, barker1953, turin1960, wiener1949, turyn1961, borwein2014, openai2026w]

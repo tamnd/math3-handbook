@@ -31,7 +31,7 @@ The function `Formula` of `examples/F5/arith` carries out the algorithm on the t
 The parts of $\mathrm{Graph}_P$ for the addition program, with the number of atoms $B$ in each. $\mathrm{Init}$ has $5$, each step of $\mathrm{inc}$ has $10$ and each step of $\mathrm{dec}$ has $12$, and $\mathrm{Fin}$ has $3$, for $76$ in all.
 :::
 
-::: proposition prop:ginc-graph (Graphs are $\Sigma_1$)
+::: proposition prop:ginc-graph (Graphs are $\Sigma_1$) {lean="none: the proof needs the beta function inside the language of arithmetic, and it is long"}
 For each register program $P$ and each $k$, the formula $\mathrm{Graph}_P$ of @alg:ginc-sigma-one is $\Sigma_1$. It holds in $\mathfrak{N}$ at $n_1, \dots, n_k, m$ exactly when $P$ halts on $(n_1, \dots, n_k)$ with the output $m$. The map $P \mapsto \mathrm{Graph}_P$ is computable.
 :::
 
@@ -67,7 +67,7 @@ For the addition program on $(2, 1)$ the run takes $11$ steps. The witness has $
 
 ## Sigma-one sets
 
-::: theorem thm:ginc-ce-sigma-one (C.e. sets are $\Sigma_1$)
+::: theorem thm:ginc-ce-sigma-one (C.e. sets are $\Sigma_1$) {lean="none: the proof needs that the graphs of partial recursive functions are Sigma one, which this library has not stated yet"}
 A set $A \subseteq \mathbb{N}^k$ is c.e. exactly when it is $\Sigma_1$. It is decidable exactly when $A$ and its complement are both $\Sigma_1$.
 :::
 

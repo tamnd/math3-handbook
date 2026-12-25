@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.79pt" height="174.82pt" viewBox="0 0 225.79 174.82">
 <!-- figure s8-wgr-pie from figs/S8/s8-wgr-pies.py, function reading; fig:wgr-pie -->
-<metadata id="m3-figure">{"name": "s8-wgr-pie", "source": "figs/S8/s8-wgr-pies.py", "function": "reading", "labels": ["fig:wgr-pie"], "sha256": "b7e66040f18b81797d3cd4999fe5cf81cc8b021edce42179580ff14209bb8beb"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-pie", "source": "figs/S8/s8-wgr-pies.py", "function": "reading", "labels": ["fig:wgr-pie"], "sha256": "cef09f13a1c7ba1282d2073ad967d3a22c2f9cc259d38762c36674861450f43e", "alt": "Một biểu đồ hình quạt tròn có bốn hình quạt. Đi bộ: 12 là nửa bên phải, ghi 1/2. Xe buýt: 6 là một phần tư phía dưới bên trái, ghi 1/4. Ô tô: 4 là hình quạt tiếp theo, ghi 1/6. Xe đạp: 2 là hình quạt nhỏ nhất ở trên cùng, ghi 1/12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

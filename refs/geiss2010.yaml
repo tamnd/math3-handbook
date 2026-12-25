@@ -1,0 +1,11 @@
+key: geiss2010
+type: article
+authors: [Stefan Geiss, Stephen Montgomery-Smith, Eero Saksman]
+title: On singular integral and martingale transforms
+journal: Transactions of the American Mathematical Society
+volume: 362
+year: 2010
+pages: 553-575
+doi: 10.1090/S0002-9947-09-04953-8
+open: true
+note: The exact norms on L^p of the second derivatives as operators of the Laplacian.

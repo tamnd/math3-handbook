@@ -1,7 +1,7 @@
 ---
 title: "Các kiểu Σ"
 source: content/F7-type-theory/07-dependent-types/03-dept-sigma.md
-source_hash: "9de98ff3"
+source_hash: "b2d2d09a"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ \dfrac{\Gamma \vdash p : \Sigma x{:}A.B}{\Gamma \vdash \mathrm{fst}\,p : A}\ 
 với các quy tắc tính toán $\mathrm{fst}\,(a, b) \to a$ và $\mathrm{snd}\,(a, b) \to b$. Hàm khử phụ thuộc là quy tắc
 $$ \dfrac{\Gamma, z : \Sigma x{:}A.B \vdash C : \mathrm{Type} \quad \Gamma, x : A, y : B \vdash c : C[z := (x, y)] \quad \Gamma \vdash p : \Sigma x{:}A.B}{\Gamma \vdash \mathrm{rec}_{z.C}(x.y.c,\ p) : C[z := p]}\ \Sigma\mathrm{E} $$
 với quy tắc tính toán $\mathrm{rec}_{z.C}(x.y.c,\ (a, b)) \to c[x := a, y := b]$. Trong $\mathrm{rec}_{z.C}(x.y.c,\ p)$ biến $z$ bị buộc trong $C$, còn $x, y$ bị buộc trong $c$.
+:::
+
+::: lean def:dept-sigma
 :::
 
 Khi $x$ không tự do trong $B$, kiểu Σ là tích $A \times B$. Kiểu của phép chiếu thứ hai dùng phép chiếu thứ nhất. Với $p : \Sigma n{:}\mathrm{Nat}.\,\mathrm{Vec}\,n$, ta có $\mathrm{snd}\,p : \mathrm{Vec}\,(\mathrm{fst}\,p)$. @fig:dept-sigma vẽ một kiểu Σ như một họ kiểu.
@@ -35,6 +38,9 @@ Khi đó các quy tắc $\Sigma\mathrm{E}_1$ và $\Sigma\mathrm{E}_2$ đúng, v�
 Với $\mathrm{fst}$ lấy $C = A$. Tiền đề cho $c$ là $\Gamma, x : A, y : B \vdash x : A$, kết luận là $\mathrm{fst}\,p : A$, và $\mathrm{fst}\,(a, b) = \mathrm{rec}_{z.A}(x.y.x,\ (a, b)) \to x[x := a, y := b] = a$.
 
 Với $\mathrm{snd}$ lấy $C = B[x := \mathrm{fst}\,z]$. Tiền đề cho $c$ đòi hỏi $y : B[x := \mathrm{fst}\,(x, y)]$, và $\mathrm{fst}\,(x, y)$ tính ra $x$, nên kiểu này bằng $B$ sai khác phép tính toán. Kết luận là $\mathrm{snd}\,p : B[x := \mathrm{fst}\,p]$, và $\mathrm{snd}\,(a, b)$ tính ra $b$ theo cùng cách.
+:::
+
+::: lean prop:dept-projections
 :::
 
 Chiều ngược lại cần quy tắc η: $p$ bằng $(\mathrm{fst}\,p, \mathrm{snd}\,p)$ sai khác phép tính toán (@exr:dept-elim-from-proj). Một kiểu Σ có các phép chiếu, hoặc có hàm khử phụ thuộc, là tổng mạnh.
@@ -60,6 +66,9 @@ Trong Lean không có hàm `w : (∃ n : Nat, True) → Nat` nào sao cho `w ⟨
 
 ::: proof
 Trong Lean hai chứng minh bất kỳ của một mệnh đề đều bằng nhau (@prop:typ-proof-irrelevance), nên các chứng minh `⟨0, trivial⟩` và `⟨1, trivial⟩` của `∃ n : Nat, True` bằng nhau. Nếu `w` tồn tại, thì `0 = w ⟨0, trivial⟩ = w ⟨1, trivial⟩ = 1`, nhưng `0 ≠ 1` trong `Nat`.
+:::
+
+::: lean prop:dept-exists
 :::
 
 Một `match` trả về phần tử chứng như một số sẽ thất bại: hàm đệ quy nguyên thủy `Exists.casesOn` chỉ khử được vào `Prop` (@exr:dept-exists-snd).

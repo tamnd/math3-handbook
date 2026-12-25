@@ -1,0 +1,12 @@
+key: ehrenpreis1954
+type: article
+authors: [Leon Ehrenpreis]
+title: "Solution of some problems of division. Part I. Division by a polynomial of derivation"
+journal: American Journal of Mathematics
+volume: 76
+number: 4
+year: 1954
+pages: 883-903
+doi: 10.2307/2372662
+open: false
+note: Proves that each partial differential operator with constant coefficients has a fundamental solution, by division of distributions by a polynomial after the Fourier transform.

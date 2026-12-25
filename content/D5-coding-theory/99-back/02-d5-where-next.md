@@ -26,7 +26,7 @@ Two later volumes start from D16. D22 Spectral Graph Theory and Expanders return
 
 ## Alongside this book
 
-P5 Information Theory treats entropy and channel capacity, and proves Shannon's theorem for every discrete channel without memory; Chapter 1 proved it for one channel. D4 Probabilistic Method proves the bound of Gilbert and Varshamov by deleting words from a random code, where Chapter 4 chose the words one at a time. G2 Classical Geometry treats finite projective planes, which Chapters 3 and 11 met as the seven triples of the Hamming code. T1 Elementary Number Theory proves the facts on squares modulo a prime that Section 6.6 stated. A8 Representations of Finite Groups treats the characters of every finite group, and Chapter 10 used the characters of the additive group of a field.
+P5 Information Theory treats entropy and channel capacity, and proves Shannon's theorem for every discrete channel without memory; Chapter 1 proved it for one channel. D4 Probabilistic Method proves the bound of Gilbert and Varshamov by deleting words from a random code, where Chapter 4 chose the words one at a time. G2 Classical Geometry treats finite projective planes, which Chapters 3 and 11 met as the seven triples of the Hamming code. T1 Elementary Number Theory proves the law of quadratic reciprocity. The law decides when a prime $q$ is a square modulo a prime $p$, and Section 6.6 answered this question for $q = 2$. A8 Representations of Finite Groups treats the characters of every finite group, and Chapter 10 used the characters of the additive group of a field.
 
 ## Books
 

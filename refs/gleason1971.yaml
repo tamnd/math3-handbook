@@ -1,0 +1,9 @@
+key: gleason1971
+type: inproceedings
+authors: [Andrew M. Gleason]
+title: Weight polynomials of self-dual codes and the MacWilliams identities
+booktitle: "Actes du Congrès International des Mathématiciens (Nice, 1970), Tome 3"
+publisher: Gauthier-Villars, Paris
+pages: 211-215
+year: 1971
+note: The source of the theorem that the weight enumerator of a binary self-dual code with weights divisible by 4 is a polynomial in two fixed polynomials of degrees 8 and 24.

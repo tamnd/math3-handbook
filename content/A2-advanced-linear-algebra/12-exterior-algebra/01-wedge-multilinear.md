@@ -10,6 +10,9 @@ $$ f(\dots, v_i + v_i', \dots) = f(\dots, v_i, \dots) + f(\dots, v_i', \dots), \
 where the dots stand for the same vectors in all three places. When $W = F$, a multilinear map is a multilinear form. When all $V_i$ are one space $V$, we write $V^k$ for $V \times \dots \times V$.
 :::
 
+::: lean def:wedge-multilinear
+:::
+
 A bilinear map of @def:tp-bilinear is a 2-linear map. Here are more examples, each over a field $F$.
 
 ::: example ex:wedge-multilinear-maps (Multilinear maps)
@@ -28,6 +31,9 @@ The determinant has two more properties: it is zero when two columns are equal, 
 A $k$-linear map $f : V^k \to W$ is **alternating** if $f(v_1, \dots, v_k) = 0$ whenever $v_i = v_j$ for some $i \ne j$.
 :::
 
+::: lean def:wedge-alternating
+:::
+
 ::: proposition prop:wedge-alternating-rules (Rules for alternating maps)
 Let $f : V^k \to W$ be alternating.
 
@@ -41,6 +47,9 @@ Let $f : V^k \to W$ be alternating.
 For part 1, write only the places $i$ and $j$, and put $v_i + v_j$ in both of them. The map is alternating, so this gives 0, and linearity in each of the two places gives
 $$ 0 = f(v_i + v_j, v_i + v_j) = f(v_i, v_i) + f(v_i, v_j) + f(v_j, v_i) + f(v_j, v_j) = f(v_i, v_j) + f(v_j, v_i) . $$
 For part 2, write $\sigma$ as a product of transpositions. Each one changes the sign by part 1, and the number of transpositions is even exactly when $\operatorname{sgn} \sigma = 1$ (@def:permutation-sign). For part 3, $f(\dots, v_i + c v_j, \dots, v_j, \dots) = f(\dots, v_i, \dots, v_j, \dots) + c f(\dots, v_j, \dots, v_j, \dots)$, and the last term is 0. For part 4, one of the vectors, say $v_i$, is a combination $\sum_{j \ne i} c_j v_j$ of the others. Linearity in the place $i$ gives $f(v_1, \dots, v_k) = \sum_{j \ne i} c_j f(\dots, v_j, \dots)$, where $v_j$ stands in the place $i$, and each term has $v_j$ in two places, so it is 0.
+:::
+
+::: lean prop:wedge-alternating-rules
 :::
 
 @fig:wedge-dependent shows part 4 for the volume in space: when the third edge of a box falls into the plane of the other two, the box is flat. Part 4 also says that an alternating $k$-linear map on a space of dimension $n < k$ is zero, since $k$ vectors in such a space are always dependent.
@@ -67,6 +76,9 @@ $$ D(v_1, \dots, v_n) = \sum_{i_1, \dots, i_n} a_{i_1 1} a_{i_2 2} \cdots a_{i_n
 A term with two equal indices is 0, since $D$ is alternating. In the other terms, $j \mapsto i_j$ is a permutation $\sigma$, and part 2 of @prop:wedge-alternating-rules gives $D(e_{\sigma(1)}, \dots, e_{\sigma(n)}) = \operatorname{sgn} \sigma \, D(e_1, \dots, e_n)$. So
 $$ D(v_1, \dots, v_n) = D(e_1, \dots, e_n) \sum_{\sigma} \operatorname{sgn} \sigma \; a_{\sigma(1) 1} \cdots a_{\sigma(n) n} , $$
 and the sum is the determinant of the matrix $A = [a_{ij}]$ by @thm:det-formula and @prop:det-transpose.
+:::
+
+::: lean prop:wedge-top-forms
 :::
 
 The proof works over every field, and it shows where the formula with permutations comes from: the $n^n$ terms of the expansion shrink to the $n!$ terms with distinct indices. The next section turns this computation into a space.

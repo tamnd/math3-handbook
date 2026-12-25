@@ -1,7 +1,7 @@
 ---
 title: Phân số trong một vành bất kỳ
 source: content/A7-commutative-algebra/02-localization/01-lclz-opening.md
-source_hash: "1f14e29e"
+source_hash: "8da8b479"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ u(at - bs) = 0 \quad \text{với một } u \in S . $$ {#eq:lclz-equivalence}
 **Địa phương hóa của một vành** $A$ tại $S$ là tập $S^{-1}A$ gồm các lớp $a/s$ của các cặp, với
 $$ \frac{a}{s} + \frac{b}{t} = \frac{at + bs}{st} , \qquad \frac{a}{s} \cdot \frac{b}{t} = \frac{ab}{st} . $$
 Ánh xạ $\iota : A \to S^{-1}A$, $a \mapsto a/1$, là ánh xạ chính tắc.
+:::
+
+::: lean def:lclz-localization
 :::
 
 Đây chính là môđun địa phương hóa của A6 (@def:injf-localized-module) với $M = A$, kèm thêm một phép nhân. Quan hệ này có tính bắc cầu: nếu $u(at - bs) = 0$ và $v(bw - ct) = 0$ thì
@@ -32,6 +35,9 @@ Cho $\varphi : A \to B$ là một đồng cấu vành sao cho $\varphi(s)$ là p
 
 ::: proof
 Nếu $\psi$ tồn tại thì $\psi(a/s)\varphi(s) = \psi(a/s)\psi(s/1) = \psi(a/1) = \varphi(a)$, nên $\psi$ được cho bởi công thức trên. Công thức này xác định tốt: nếu $u(at - bs) = 0$ thì $\varphi(u)(\varphi(a)\varphi(t) - \varphi(b)\varphi(s)) = 0$. Vì $\varphi(u)$, $\varphi(s)$ và $\varphi(t)$ là các phần tử khả nghịch nên $\varphi(a)\varphi(s)^{-1} = \varphi(b)\varphi(t)^{-1}$. Công thức bảo toàn tổng và tích, vì $\varphi$ bảo toàn chúng.
+:::
+
+::: lean thm:lclz-universal
 :::
 
 Vậy một vành có tính chất phổ dụng chính là $S^{-1}A$, sai khác một đẳng cấu duy nhất. Chẳng hạn, ánh xạ thương $\mathbb{Z}/6 \to \mathbb{Z}/3$ biến $2$ thành một phần tử khả nghịch, nên nó phân tích qua $S^{-1}(\mathbb{Z}/6)$, và @exr:lclz-z6 cho thấy ánh xạ thu được là một đẳng cấu.

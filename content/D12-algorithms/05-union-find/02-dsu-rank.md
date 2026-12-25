@@ -12,6 +12,9 @@ A link that is done without care can build a path. Link the root of $\{1, \dots,
 Each node $x$ of a disjoint-set forest has an integer $\mathrm{rank}(x)$. $\mathrm{MakeSet}(x)$ sets $\mathrm{rank}(x) = 0$. A link of two roots $r$ and $s$ with **union by rank** makes the root of smaller rank a child of the other root. If $\mathrm{rank}(r) = \mathrm{rank}(s)$, it makes $s$ a child of $r$ and adds 1 to $\mathrm{rank}(r)$.
 :::
 
+::: lean def:dsu-rank
+:::
+
 Without path compression, the rank of a node is the height of its subtree. Path compression lowers heights but does not change ranks, so later the rank is only an upper bound on the height.
 
 ::: algorithm alg:dsu-union (Union by rank)
@@ -65,6 +68,9 @@ For property 1, use induction on the operations. A link makes $s$ a child of $r$
 For property 3, path compression changes no set, so the tree of a root holds the set of the root. A new root has rank 0 and 1 node. A link of roots of ranks $a > b$ keeps the rank $a$ and adds nodes. A link of two roots of rank $r - 1$ gives the rank $r$ and at least $2^{r-1} + 2^{r-1} = 2^r$ nodes. Property 4 follows, since a node of rank $r$ had at least $2^r$ nodes in its tree when it was a root, and $2^r \le n$.
 :::
 
+::: lean prop:dsu-rank-properties
+:::
+
 Property 1 makes each find path climb through strictly growing ranks, and property 4 bounds the ranks. So a find without compression visits at most $\lfloor \log_2 n \rfloor + 1$ nodes, and $m$ operations cost $O(m \log n)$. @exr:dsu-log-path builds a forest in which a find costs $\log_2 n + 1$ steps, so this bound is tight without compression.
 
 The next lemma counts the nodes of each rank. It is the basis of all the bounds with path compression.
@@ -79,6 +85,9 @@ Compare the forest $F$ with the forest $F'$ that the same operations build witho
 In $F'$, a node changes its subtree only while it is a root, and then the subtree only grows. When a node $x$ gets the rank $r$, it is a root with at least $2^r$ nodes, by property 3. So at each later moment, the subtree of $x$ in $F'$ has at least $2^r$ nodes.
 
 Take two different nodes $x$ and $y$ of rank $r$ at one moment. Neither is an ancestor of the other in $F'$, because ranks grow strictly along each path. So their subtrees in $F'$ are disjoint. There are $n$ nodes in all, so at most $n / 2^r$ subtrees of at least $2^r$ nodes are disjoint.
+:::
+
+::: lean lem:dsu-rank-count
 :::
 
 ::: check chk:dsu-rank

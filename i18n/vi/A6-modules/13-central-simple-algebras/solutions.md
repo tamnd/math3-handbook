@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:csa-central-simple
-1. Không. Tâm của nó là $k$, nhưng các ma trận tam giác trên chặt lập thành một iđêan, nên nó không đơn.
+1. Không. Tâm của nó là $k$, nhưng các ma trận tam giác trên ngặt lập thành một iđêan, nên nó không đơn.
 2. Số chiều là $4 \cdot 4 = 16$. Nó là đại số đơn tâm theo @thm:csa-tensor.
 3. $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{H} \cong \mathbb{H} \otimes_{\mathbb{R}} \mathbb{C}$, và @thm:csa-tensor với $A = \mathbb{H}$ và đại số đơn $B = \mathbb{C}$ cho thấy nó đơn.
 :::
@@ -60,7 +60,7 @@ reviewed_by: ""
 
 ::: solution exr:csa-square-minus-one
 1. Viết $x = x_0 + v$ với $v$ thuần ảo. Khi đó $x^2 = x_0^2 - N(v) + 2x_0v$. Vậy $x^2 = -1$ buộc $x_0v = 0$ và $x_0^2 - N(v) = -1$. Nếu $v = 0$ thì $x_0^2 = -1$, điều không thể. Vậy $x_0 = 0$ và $N(v) = 1$: các nghiệm là các quaternion thuần ảo có độ dài $1$, cả một mặt cầu.
-2. Chặn trên số nghiệm dùng $t^2 + 1 = (t - x)(t + x)$, điều này cần $x$ giao hoán với $t$. Trong $\mathbb{H}$, giá trị của tích hai đa thức không bằng tích các giá trị.
+2. Cận cho số nghiệm dùng $t^2 + 1 = (t - x)(t + x)$, điều này cần $x$ giao hoán với $t$. Trong $\mathbb{H}$, giá trị của tích hai đa thức không bằng tích các giá trị.
 :::
 
 ::: solution exr:csa-which-division

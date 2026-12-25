@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm tại một điểm
 source: content/G4-manifolds/02-tangent-spaces/03-tgt-derivations.md
-source_hash: "54239e39"
+source_hash: "5acd5c74"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,12 +17,18 @@ Cho $M$ là một đa tạp trơn và $p \in M$. Một **đạo hàm tại một
 $$ v(fg) = f(p) \, v(g) + g(p) \, v(f) \qquad \text{với mọi } f, g \in C^\infty(M) . $$ {#eq:tgt-leibniz}
 :::
 
+::: lean def:tgt-derivation
+:::
+
 Đẳng thức @eq:tgt-leibniz là quy tắc tích, hay quy tắc Leibniz, tại $p$. Các giá trị của $f$ và $g$ chỉ tham gia tại một điểm $p$.
 
 ::: definition def:tgt-tangent-space (Không gian tiếp xúc)
 Tập các đạo hàm tại $p$ là **không gian tiếp xúc của đa tạp** $M$ tại $p$, ký hiệu $T_pM$. Nó là một không gian vectơ với
 $$ (v + w)(f) = v(f) + w(f) , \qquad (cv)(f) = c \, v(f) . $$
 Một phần tử của $T_pM$ là một **vectơ tiếp xúc** của $M$ tại $p$.
+:::
+
+::: lean def:tgt-tangent-space
 :::
 
 Tổng của hai đạo hàm tại $p$ lại là một đạo hàm tại $p$, vì cả hai vế của @eq:tgt-leibniz đều tuyến tính theo $v$. Vậy $T_pM$ là một không gian con của không gian đối ngẫu của $C^\infty(M)$, một không gian vô hạn chiều. Định lý của mục này nói rằng $T_pM$ có số chiều $n$ với mỗi đa tạp $n$ chiều.
@@ -47,6 +53,9 @@ Cho $v \in T_pM$. Khi đó $v(c) = 0$ với mọi hàm hằng $c$. Nếu $f(p) =
 Theo @eq:tgt-leibniz với $f = g = 1$, ta có $v(1) = v(1 \cdot 1) = 1 \cdot v(1) + 1 \cdot v(1) = 2v(1)$. Vậy $v(1) = 0$, và $v(c) = c \, v(1) = 0$ theo tính tuyến tính. Nếu $f(p) = g(p) = 0$ thì cả hai số hạng ở vế phải của @eq:tgt-leibniz đều bằng không.
 :::
 
+::: lean prop:tgt-constants
+:::
+
 ## Đạo hàm tại một điểm có tính địa phương
 
 Một đạo hàm tại một điểm được định nghĩa trên các hàm xác định trên toàn $M$. Ta mong rằng nó chỉ phụ thuộc vào các giá trị của $f$ gần $p$. Để chứng minh điều này, ta cần các hàm bằng $1$ gần $p$ và bằng $0$ ở xa $p$. Chương 4 nghiên cứu kỹ các hàm bướu này; ở đây ta dựng hàm mà ta cần.
@@ -63,9 +72,12 @@ $$ b(\mathbf{x}) = H\Big( \frac{4r^2 - \lVert \mathbf{x} \rVert^2}{3r^2} \Big) $
 trơn trên $\mathbb{R}^n$, bằng $1$ khi $\lVert \mathbf{x} \rVert \le r$ và bằng $0$ khi $\lVert \mathbf{x} \rVert \ge 2r$. Đặt $\beta = b \circ \varphi$ trên $U$ và $\beta = 0$ bên ngoài $U$. Tập $K = \varphi^{-1}(\bar{B}_{2r})$ compact, vì nó là ảnh của một tập compact qua ánh xạ liên tục $\varphi^{-1}$. Vì $M$ Hausdorff nên $K$ đóng. Trên tập mở $U$, $\beta$ trơn vì nó là hợp của $b$ và bản đồ. Trên tập mở $M \setminus K$, $\beta = 0$. Hai tập mở này phủ $M$, nên $\beta$ trơn. Nó bằng $1$ trên tập mở $\varphi^{-1}(B_r)$ chứa $p$.
 :::
 
+::: lean lem:tgt-bump
+:::
+
 Đây là chỗ điều kiện Hausdorff của đa tạp có ý nghĩa cho giải tích. Trên đường thẳng có hai gốc, một hàm bướu tại một gốc không thể triệt tiêu gần gốc kia, và chứng minh không còn đúng.
 
-::: proposition prop:tgt-local (Đạo hàm tại một điểm có tính địa phương)
+::: proposition prop:tgt-local (Đạo hàm tại một điểm có tính địa phương) {lean="none: thư viện này có không gian tiếp xúc như không gian các đạo hàm tại một điểm, nhưng không có kết quả này"}
 Cho $v \in T_pM$, và cho $f, g \in C^\infty(M)$ trùng nhau trên một lân cận của $p$. Khi đó $v(f) = v(g)$.
 :::
 
@@ -75,7 +87,7 @@ Cho $v \in T_pM$, và cho $f, g \in C^\infty(M)$ trùng nhau trên một lân c�
 
 Tính địa phương cho phép ta so sánh không gian tiếp xúc của $M$ và của một tập mở $U \ni p$. Tập mở $U$ là một đa tạp với các bản đồ của $M$ nằm trong $U$ (@prop:smf-open-subset).
 
-::: proposition prop:tgt-open-subset (Không gian tiếp xúc của một tập con mở)
+::: proposition prop:tgt-open-subset (Không gian tiếp xúc của một tập con mở) {lean="none: thư viện này có không gian tiếp xúc như không gian các đạo hàm tại một điểm, nhưng không có kết quả này"}
 Cho $U$ là một tập con mở của $M$ và $p \in U$. Ánh xạ $T_pU \to T_pM$ biến $v$ thành đạo hàm tại một điểm $f \mapsto v(f|_U)$ là một đẳng cấu không gian vectơ.
 :::
 
@@ -93,7 +105,7 @@ Từ đây ta đồng nhất $T_pU$ với $T_pM$ qua ánh xạ này. Một vect�
 
 Với $\mathbb{R}^n$ ta có thể tìm mọi đạo hàm tại một điểm. Công cụ là một công thức của Hadamard, viết một hàm thành giá trị của nó tại $\mathbf{a}$ cộng với một tổng các tọa độ $x^i - a^i$ nhân với các hàm trơn.
 
-::: proposition prop:tgt-hadamard (Bổ đề Hadamard)
+::: proposition prop:tgt-hadamard (Bổ đề Hadamard) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $U \subseteq \mathbb{R}^n$ là một hình cầu mở tâm $\mathbf{a}$, hoặc $\mathbb{R}^n$, và cho $f \in C^\infty(U)$. Tồn tại $g_1, \dots, g_n \in C^\infty(U)$ sao cho
 $$ f(\mathbf{x}) = f(\mathbf{a}) + \sum_{i=1}^n (x^i - a^i) \, g_i(\mathbf{x}) \quad \text{với } \mathbf{x} \in U , \qquad g_i(\mathbf{a}) = \frac{\partial f}{\partial x^i}(\mathbf{a}) . $$ {#eq:tgt-hadamard}
 :::
@@ -106,7 +118,7 @@ $$ f(\mathbf{x}) - f(\mathbf{a}) = \int_0^1 \frac{d}{dt} f\big( \mathbf{a} + t(\
 
 Với $n = 1$ và $a = 0$, bổ đề nói rằng $f(x) = f(0) + x \, g(x)$ với $g(x) = \int_0^1 f'(tx) \, dt$, tức là $(f(x) - f(0))/x$ khi $x \ne 0$ và $f'(0)$ khi $x = 0$. Với $f = \cos$ ta được $g(x) = (\cos x - 1)/x$. Bổ đề Hadamard nói rằng thương này, khi được bổ sung giá trị tại $0$, là một hàm trơn.
 
-::: theorem thm:tgt-basis (Không gian tiếp xúc của không gian Euclid)
+::: theorem thm:tgt-basis (Không gian tiếp xúc của không gian Euclid) {lean="none: chứng minh cần bổ đề Hadamard, mà thư viện này chưa phát biểu"}
 Cho $\mathbf{a} \in \mathbb{R}^n$. Các đạo hàm $\partial/\partial x^1|_{\mathbf{a}}, \dots, \partial/\partial x^n|_{\mathbf{a}}$ tạo thành một cơ sở của $T_{\mathbf{a}}\mathbb{R}^n$. Mỗi $v \in T_{\mathbf{a}}\mathbb{R}^n$ là đạo hàm theo hướng $D_{\mathbf{v}}|_{\mathbf{a}}$ theo vectơ $\mathbf{v} = \big( v(x^1), \dots, v(x^n) \big)$:
 $$ v = \sum_{i=1}^n v(x^i) \, \frac{\partial}{\partial x^i}\Big|_{\mathbf{a}} . $$ {#eq:tgt-basis}
 Vậy $\mathbf{v} \mapsto D_{\mathbf{v}}|_{\mathbf{a}}$ là một đẳng cấu $\mathbb{R}^n \to T_{\mathbf{a}}\mathbb{R}^n$, và $\dim T_{\mathbf{a}}\mathbb{R}^n = n$. Điều tương tự đúng cho $T_{\mathbf{a}}U$, với mỗi tập mở $U \ni \mathbf{a}$.

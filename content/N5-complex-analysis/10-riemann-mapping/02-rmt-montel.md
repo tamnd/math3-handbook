@@ -44,6 +44,9 @@ $$ |f(z) - f(w)| = \Big| \int_{[w, z]} f'(\zeta) \, d\zeta \Big| \le \frac{M}{r}
 So $L = M/r$ works. Given $\varepsilon > 0$, the number $\delta = \min(r, \varepsilon / L)$ serves every $f$ at every point of $K$.
 :::
 
+::: lean prop:rmt-equicontinuous
+:::
+
 ## Montel's theorem
 
 ::: theorem thm:rmt-montel (Montel's theorem)

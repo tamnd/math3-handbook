@@ -1,7 +1,7 @@
 ---
 title: Công thức trọng tâm
 source: content/C1-numerical-analysis/03-interpolation/02-itp-barycentric.md
-source_hash: "ec65ad9a"
+source_hash: "c6fc8d0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Dạng Lagrange @eq:itp-lagrange-form cần $n$ tích của $n$ thừa số cho 
 $$ \ell(x) = (x - x_0)(x - x_1) \cdots (x - x_n) . $$
 Các trọng số trọng tâm là các số
 $$ w_j = \frac{1}{\prod_{k \ne j} (x_j - x_k)} = \frac{1}{\ell'(x_j)} \qquad (j = 0, \dots, n) . $$ {#eq:itp-weights}
+:::
+
+::: lean def:itp-node-polynomial
 :::
 
 Đa thức nút có bậc $n + 1$ và triệt tiêu đúng tại các nút. Hai dạng của $w_j$ bằng nhau vì $\ell'(x_j)$ là tích các thừa số của $\ell$ khác $x - x_j$, lấy tại $x_j$. Vì $\ell(x)/(x - x_j) = \prod_{k \ne j} (x - x_k)$, cơ sở Lagrange là
@@ -33,6 +36,9 @@ $$ p(x) = \ell(x) \sum_{j = 0}^{n} \frac{w_j}{x - x_j} f_j \qquad \text{và} \qq
 
 ::: proof
 Dạng thứ nhất là @eq:itp-lagrange-form cùng với @eq:itp-lj-from-ell. Áp dụng nó cho hằng số $1$, là đa thức nội suy của chính nó: $1 = \ell(x) \sum_j w_j/(x - x_j)$. Chia dạng thứ nhất cho đẳng thức này thì $\ell(x)$ bị giản ước.
+:::
+
+::: lean prop:itp-barycentric
 :::
 
 Dạng thứ nhất là công thức Lagrange cải biên, và dạng thứ hai là **công thức trọng tâm**, gọi như vậy vì $p(x)$ là một trung bình có trọng số của các $f_j$ với các trọng số có tổng bằng 1. Trong dạng thứ hai, các trọng số xuất hiện trong một thương, nên một thừa số chung của mọi $w_j$ bị giản ước. Các trọng số tốn $O(n^2)$ phép toán một lần, và sau đó mỗi giá trị của $p$ tốn khoảng $5n$ phép toán. Một nút mới $x_{n + 1}$ tốn $O(n)$: chia mỗi $w_j$ cho $x_j - x_{n + 1}$ và tính $w_{n + 1}$.
@@ -81,6 +87,9 @@ $$ w_j = \frac{(-1)^{n - j}}{h^{n} \, n!} \binom{n}{j} . $$
 
 ::: proof
 $\prod_{k \ne j} (x_j - x_k) = h^{n} \prod_{k < j} (j - k) \prod_{k > j} (j - k) = h^{n} \, j! \, (-1)^{n - j} (n - j)!$.
+:::
+
+::: lean prop:itp-weights-equispaced
 :::
 
 Thừa số chung $1/(h^n n!)$ bị giản ước trong dạng thứ hai, nên các trọng số $(-1)^j \binom{n}{j}$ dùng được. Độ lớn của chúng trải từ $1$ đến khoảng $2^n/\sqrt{n}$. @sec:itp-runge chỉ ra rằng tỉ số độ lớn này là lý do các nút cách đều cho kết quả sai.

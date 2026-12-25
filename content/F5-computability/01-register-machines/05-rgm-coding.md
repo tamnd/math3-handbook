@@ -33,7 +33,7 @@ return d - n, n
 Left: the point $(m, n)$ carries its number $\pi(m, n) = T(m + n) + n$. The walk goes up each diagonal $m + n = d$ from $(d, 0)$ to $(0, d)$ and then jumps to $(d + 1, 0)$; the $z$-th point of the walk is the pair with the number $z$. Right: the program UnpairFst holds the point in $R_0$ and $R_2$ and takes $z$ steps of the walk, one for each unit of $R_1$.
 :::
 
-::: theorem thm:rgm-pairing-computable (The pairing is computable)
+::: theorem thm:rgm-pairing-computable (The pairing is computable) {lean="none: the proof needs programs for multiplication and division, which this library has not stated yet"}
 The pairing $\pi \colon \mathbb{N}^2 \to \mathbb{N}$ and its components $\pi_1, \pi_2 \colon \mathbb{N} \to \mathbb{N}$ are computable functions.
 :::
 
@@ -55,7 +55,7 @@ Mathlib has a different pairing, `Nat.pair`, with `Nat.pair 3 5 = 28` where $\pi
 
 F2 coded the sequence $(a_1, \dots, a_k)$ by the number $p_1^{a_1 + 1} \cdots p_k^{a_k + 1}$, with $p_i$ the $i$-th prime (@def:inc-godel-number). That code is injective, but most numbers are the code of no sequence: only $27$ of the numbers from $0$ to $200$ are. This chapter codes sequences by pairing, and every number becomes the code of exactly one sequence.
 
-::: theorem thm:rgm-sequence-coding (Sequence coding)
+::: theorem thm:rgm-sequence-coding (Sequence coding) {lean="none: the proof needs the computable pairing, which this library has not stated yet"}
 Define the code of a finite sequence of natural numbers by
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, a_2, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)) \quad (k \ge 1). $$
 1. The map $\operatorname{code}$ is a bijection from the set of finite sequences of natural numbers onto $\mathbb{N}$.
@@ -93,6 +93,9 @@ Let $b \ge 1$.
 ::: proof
 1 and 2. For $z > 0$, the last letter $c$ of a string with the code $z$ satisfies $c \equiv z \pmod b$ and $1 \le c \le b$, and only $c = ((z - 1) \bmod b) + 1$ does. The rest has the code $(z - c)/b < z$. Strong induction on $z$, as in @thm:rgm-sequence-coding, gives exactly one string with each code. Adding $c$ at the end multiplies the value of the earlier digits by $b$ and adds $c$.
 3. The functions of part 2 use $\bmod$, division, subtraction, multiplication and addition, which are computable by @prop:rgm-div and the programs before it, and @prop:rgm-macro composes them. The length counts how often one can remove the last letter before reaching $0$. The concatenation of $u$ and $v$ has the code $\operatorname{str}_b(u) \cdot b^{|v|} + \operatorname{str}_b(v)$, a product, a power and a sum.
+:::
+
+::: lean prop:rgm-strings
 :::
 
 So a function from strings to strings is computable, by definition, when the matching function on the codes is. The choice of code does not matter, by part 3: a change between two such codes is itself computable. For $b = 1$ the code of a string is its length, and the string $1^x$ is the unary numeral of $x$, the input of the Turing machines of Chapter 2.

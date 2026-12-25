@@ -1,7 +1,7 @@
 ---
 title: Desargues và Pappus
 source: content/G2-classical-geometry/08-projective-plane/05-rpp-desargues-pappus.md
-source_hash: "7053ce4e"
+source_hash: "5ff1c7de"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ nằm trên một đường thẳng. Ở đây $AB \cap A'B'$ là điểm chung 
 
 ## Định lý Desargues
 
-::: theorem thm:rpp-desargues (Định lý Desargues)
+::: theorem thm:rpp-desargues (Định lý Desargues) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $ABC$ và $A'B'C'$ là hai tam giác trong $\mathbf{P}^2(F)$ phối cảnh từ một điểm $O$. Giả sử các đường thẳng $AA'$, $BB'$, $CC'$ phân biệt, và $O$ khác sáu đỉnh. Khi đó hai tam giác phối cảnh từ một đường thẳng.
 :::
 
@@ -36,7 +36,7 @@ nên ba vectơ phụ thuộc tuyến tính, và $P$, $Q$, $R$ nằm trên một 
 
 Định lý có một chứng minh thứ hai chỉ dùng quan hệ liên thuộc, ở số chiều cao hơn một bậc. Không gian xạ ảnh $\mathbf{P}^3(F)$ có các điểm là các không gian con số chiều $1$ của $F^4$, các đường thẳng là các không gian con số chiều $2$, và các mặt phẳng là các không gian con số chiều $3$.
 
-::: proposition prop:rpp-desargues-space (Desargues trong không gian)
+::: proposition prop:rpp-desargues-space (Desargues trong không gian) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $ABC$ và $A'B'C'$ là hai tam giác trong $\mathbf{P}^3(F)$ phối cảnh từ một điểm $O$, với các điều kiện của @thm:rpp-desargues. Nếu mặt phẳng $\pi$ của $ABC$ và mặt phẳng $\pi'$ của $A'B'C'$ phân biệt, thì hai tam giác phối cảnh từ một đường thẳng, là đường thẳng $\pi \cap \pi'$.
 :::
 
@@ -46,7 +46,7 @@ Các đường thẳng $AA'$ và $BB'$ gặp nhau tại $O$, nên chúng sinh ra
 
 Để chứng minh định lý phẳng theo cách này, ta nhấc một tam giác ra khỏi mặt phẳng, áp dụng mệnh đề, rồi chiếu trở lại. Đây là @exr:rpp-desargues-lift. Đối ngẫu của định lý Desargues là định lý đảo của nó.
 
-::: corollary cor:rpp-dual-desargues (Định lý Desargues đảo)
+::: corollary cor:rpp-dual-desargues (Định lý Desargues đảo) {lean="none: chứng minh cần định lý Desargues, mà thư viện này chưa phát biểu"}
 Trong $\mathbf{P}^2(F)$, nếu hai tam giác phối cảnh từ một đường thẳng, thì chúng phối cảnh từ một điểm, với các điều kiện đối ngẫu.
 :::
 
@@ -58,9 +58,12 @@ Một tam giác là ba đường thẳng không đi qua một điểm, cùng v�
 Một mặt phẳng xạ ảnh là một **mặt phẳng Desargues** nếu phát biểu của @thm:rpp-desargues đúng trong nó với mọi cặp tam giác.
 :::
 
+::: lean def:rpp-desarguesian
+:::
+
 Ta cũng gọi phát biểu của @thm:rpp-desargues là **định lý Desargues** khi ta hỏi nó có đúng trong một mặt phẳng khác hay không. Mặt phẳng Moulton của @ex:rpp-moulton-plane cho thấy nó không suy ra được từ các tiên đề.
 
-::: theorem thm:rpp-moulton (Mặt phẳng Moulton không phải là mặt phẳng Desargues)
+::: theorem thm:rpp-moulton (Mặt phẳng Moulton không phải là mặt phẳng Desargues) {lean="none: phát biểu dùng mặt phẳng Moulton, mà thư viện này chưa định nghĩa"}
 Mặt phẳng Moulton mở rộng là một mặt phẳng xạ ảnh trong đó định lý Desargues sai. Vậy nó không đẳng cấu với $\mathbf{P}^2(F)$ với bất kỳ trường $F$ nào.
 :::
 
@@ -74,7 +77,7 @@ Một cấu hình Desargues hỏng trong mặt phẳng Moulton. Các tam giác p
 
 Định lý thứ hai có hai đường thẳng, mỗi đường có ba điểm, và nối chúng chéo nhau, như trong @fig:rpp-pappus.
 
-::: theorem thm:rpp-pappus (Định lý Pappus)
+::: theorem thm:rpp-pappus (Định lý Pappus) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\ell \ne m$ là hai đường thẳng của $\mathbf{P}^2(F)$ gặp nhau tại $O$. Cho $A_1$, $A_2$, $A_3$ là các điểm phân biệt của $\ell$, và $B_1$, $B_2$, $B_3$ là các điểm phân biệt của $m$, tất cả đều khác $O$. Với $i \ne j$, cho $C_{ij}$ là điểm chung của $A_i B_j$ và $A_j B_i$. Khi đó $C_{12}$, $C_{13}$, $C_{23}$ nằm trên một đường thẳng.
 :::
 
@@ -98,7 +101,10 @@ Phép tính đã dùng $s_i t_j = t_j s_i$, ở giữa đẳng thức hiển th�
 Một mặt phẳng xạ ảnh là mặt phẳng Pappus nếu phát biểu của @thm:rpp-pappus đúng trong nó với mọi đường thẳng $\ell \ne m$ và mọi điểm như vậy.
 :::
 
-::: theorem thm:rpp-hessenberg (Định lý Hessenberg)
+::: lean def:rpp-pappian
+:::
+
+::: theorem thm:rpp-hessenberg (Định lý Hessenberg) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mọi mặt phẳng xạ ảnh Pappus đều là mặt phẳng Desargues.
 :::
 
@@ -112,7 +118,7 @@ Chúng tạo thành một vành chia trong đó $ij \ne ji$.
 
 Với một vành chia $D$, mặt phẳng $\mathbf{P}^2(D)$ có các điểm là các tập $\{ v\lambda : \lambda \in D \}$ với các cột khác không $v$ của $D^3$, vô hướng đặt bên phải. Các đường thẳng của nó là các tập điểm $[x : y : z]$ với $ax + by + cz = 0$, cho một hàng khác không $(a, b, c)$, các hệ số đặt bên trái. Đại số tuyến tính trên $D$ vận hành như trên một trường nếu các vô hướng luôn ở cùng một phía, và P1 đến P3 đúng. Ta chấp nhận điều này. Chứng minh của @thm:rpp-desargues không bao giờ đổi chỗ hai thừa số, nên $\mathbf{P}^2(D)$ là mặt phẳng Desargues. Trong bản đồ $z = 1$, các đường thẳng là $x = k$ và $y = mx + k$, với $m$ ở bên trái $x$.
 
-::: theorem thm:rpp-pappus-commutative (Pappus và tính giao hoán)
+::: theorem thm:rpp-pappus-commutative (Pappus và tính giao hoán) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $D$ là một vành chia. Định lý Pappus đúng trong $\mathbf{P}^2(D)$ khi và chỉ khi $D$ giao hoán.
 :::
 

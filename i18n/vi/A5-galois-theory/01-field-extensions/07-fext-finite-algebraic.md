@@ -1,7 +1,7 @@
 ---
 title: Đại số trên đại số
 source: content/A5-galois-theory/01-field-extensions/07-fext-finite-algebraic.md
-source_hash: "eecc6afb"
+source_hash: "240fc032"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $L/K$ là một mở rộng hữu hạn bậc $n$. Khi đó mọi $\alpha \i
 
 ::: proof
 $n + 1$ phần tử $1, \alpha, \dots, \alpha^n$ của không gian $L$ có số chiều $n$ là phụ thuộc tuyến tính trên $K$. Một quan hệ phụ thuộc $c_0 + c_1\alpha + \dots + c_n\alpha^n = 0$ với một $c_i \neq 0$ nào đó cho một đa thức khác không có nghiệm $\alpha$. Bậc chia hết $n$ theo @cor:fext-degree-divides.
+:::
+
+::: lean thm:fext-finite-algebraic
 :::
 
 Chứng minh này cũng là một phương pháp. Hãy viết các lũy thừa của $\alpha$ trong một cơ sở của $L$ và dừng lại ở lũy thừa đầu tiên phụ thuộc vào các lũy thừa trước nó. Các hệ số của quan hệ phụ thuộc đó là đa thức tối tiểu, vì không có đa thức nào có bậc nhỏ hơn nhận $\alpha$ làm nghiệm.
@@ -73,7 +76,10 @@ $$ [L : K] \le \prod_{i=1}^r \deg m_{\alpha_i, K} . $$
 :::
 
 ::: proof
-Nếu $L/K$ hữu hạn, một cơ sở $\alpha_1, \dots, \alpha_r$ sinh ra $L$, và các phần tử của nó là đại số theo @thm:fext-finite-algebraic. Ngược lại, đặt $K_0 = K$ và $K_i = K_{i-1}(\alpha_i)$, sao cho $K_r = L$ theo @prop:fext-adjoin-quotients. Phần tử $\alpha_i$ là một nghiệm của $m_{\alpha_i, K}$, một đa thức có hệ số trong $K \subseteq K_{i-1}$. Vậy đa thức tối tiểu của nó trên $K_{i-1}$ chia hết $m_{\alpha_i, K}$, và $[K_i : K_{i-1}] \le \deg m_{\alpha_i, K}$ theo @thm:fext-degree-minpoly. Công thức tháp nhân các chặn này với nhau.
+Nếu $L/K$ hữu hạn, một cơ sở $\alpha_1, \dots, \alpha_r$ sinh ra $L$, và các phần tử của nó là đại số theo @thm:fext-finite-algebraic. Ngược lại, đặt $K_0 = K$ và $K_i = K_{i-1}(\alpha_i)$, sao cho $K_r = L$ theo @prop:fext-adjoin-quotients. Phần tử $\alpha_i$ là một nghiệm của $m_{\alpha_i, K}$, một đa thức có hệ số trong $K \subseteq K_{i-1}$. Vậy đa thức tối tiểu của nó trên $K_{i-1}$ chia hết $m_{\alpha_i, K}$, và $[K_i : K_{i-1}] \le \deg m_{\alpha_i, K}$ theo @thm:fext-degree-minpoly. Công thức tháp nhân các cận này với nhau.
+:::
+
+::: lean prop:fext-finite-generated
 :::
 
 ## Các phần tử đại số tạo thành một trường
@@ -86,7 +92,10 @@ Cho $L/K$ là một mở rộng. Các phần tử của $L$ đại số trên $K
 Trường $K(\alpha, \beta)$ hữu hạn trên $K$ với bậc không quá $de$, theo @prop:fext-finite-generated. Nó chứa bốn phần tử trên, và chúng là đại số với bậc không quá $de$ theo @thm:fext-finite-algebraic. Các phần tử của $K$ là đại số, nên tập này chứa $K$, và nó đóng với các phép toán trường.
 :::
 
-Định lý không nói đa thức của $\alpha + \beta$ là gì. Nó chỉ nói rằng có một đa thức như vậy, với bậc không quá $de$. Để tìm nó, hãy chạy @alg:fext-minpoly trong $K(\alpha, \beta)$, với cơ sở gồm các tích $\alpha^i\beta^j$; đó là cách `numfield` tìm ra đa thức bậc sáu của $\sqrt 2 + \sqrt[3]{3}$ (@exr:fext-sqrt2-cbrt3-minpoly). Chặn $de$ có thể là chặt: $\sqrt 2 + (-\sqrt 2) = 0$ có bậc 1.
+::: lean thm:fext-algebraic-subfield
+:::
+
+Định lý không nói đa thức của $\alpha + \beta$ là gì. Nó chỉ nói rằng có một đa thức như vậy, với bậc không quá $de$. Để tìm nó, hãy chạy @alg:fext-minpoly trong $K(\alpha, \beta)$, với cơ sở gồm các tích $\alpha^i\beta^j$; đó là cách `numfield` tìm ra đa thức bậc sáu của $\sqrt 2 + \sqrt[3]{3}$ (@exr:fext-sqrt2-cbrt3-minpoly). Cận $de$ có thể là ngặt: $\sqrt 2 + (-\sqrt 2) = 0$ có bậc 1.
 
 ::: example ex:fext-algebraic-numbers (Trường các số đại số)
 Lấy $L = \mathbb{C}$ và $K = \mathbb{Q}$. Theo @thm:fext-algebraic-subfield, các [[algebraic-number|số đại số]] tạo thành một trường con của $\mathbb{C}$, ký hiệu là $\overline{\mathbb{Q}}$. Nó chứa $\sqrt 2$, $i$, $\omega$ và $\sqrt[3]{2}$, nên nó chứa mọi số dựng từ các số này bằng bốn phép toán, chẳng hạn $(1 + \sqrt[3]{2})/(i - \sqrt 2)$. @fig:fext-algebraic-numbers cho thấy các nghiệm của một số đa thức hệ số nguyên có bậc nhỏ, một phần nhỏ của $\overline{\mathbb{Q}}$. Chương 11 chứng minh rằng $\overline{\mathbb{Q}}$ đóng đại số.
@@ -108,6 +117,9 @@ Cho $K \subseteq E \subseteq L$ là các trường. Giả sử mọi phần tử
 
 ::: proof
 Cho $m_{\alpha, E} = x^n + c_{n-1}x^{n-1} + \dots + c_0$, với các $c_i$ trong $E$. Chúng đại số trên $K$, nên $E' = K(c_0, \dots, c_{n-1})$ hữu hạn trên $K$ theo @prop:fext-finite-generated. Phần tử $\alpha$ là một nghiệm của một đa thức có hệ số trong $E'$, nên $E'(\alpha)$ hữu hạn trên $E'$. Theo công thức tháp, $E'(\alpha)$ hữu hạn trên $K$, và $\alpha$ đại số trên $K$ theo @thm:fext-finite-algebraic.
+:::
+
+::: lean thm:fext-algebraic-tower
 :::
 
 ::: example ex:fext-nested-root (Một căn bậc hai lồng nhau)

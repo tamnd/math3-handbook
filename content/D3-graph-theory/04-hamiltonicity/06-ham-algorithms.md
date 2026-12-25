@@ -8,7 +8,7 @@ No efficient test for a Hamiltonian cycle is known. The problem is NP-complete; 
 
 A search through all orders of the vertices takes time proportional to $n!$. Bellman, and in the same year Held and Karp, gave a method based on sets [@bellman1962; @held1962]. Fix a vertex $0$. For a set $S$ that contains $0$ and a vertex $v \in S$, let $R(S, v)$ be true when some path from $0$ to $v$ has vertex set exactly $S$.
 
-::: theorem thm:ham-held-karp (Bellman, Held and Karp)
+::: theorem thm:ham-held-karp (Bellman, Held and Karp) {lean="none: a statement about the running time of an algorithm"}
 The value $R(\{0\}, 0)$ is true, and for $\lvert S \rvert \ge 2$ and $v \in S - \{0\}$,
 $$ R(S, v) = \bigvee_{w \in S - \{v\},\ wv \in E} R(S - \{v\}, w) . $$
 The graph $G$ with $n \ge 3$ is Hamiltonian if and only if $R(V, v)$ holds for some neighbour $v$ of $0$. The test takes time proportional to $2^n n^2$.

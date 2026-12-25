@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp tựa Newton và BFGS"
 source: content/C4-optimization/08-newton-quasi-newton/04-qnwt-bfgs.md
-source_hash: "947490eb"
+source_hash: "6fa36e58"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $$ B_{k+1} = B_k - \frac{B_k s_k s_k^{\mathsf T} B_k}{s_k^{\mathsf T} B_k s_k} +
 
 Cập nhật này thỏa mãn phương trình cát tuyến, vì $B_{k+1} s_k = B_k s_k - B_k s_k + y_k$. Trong các ma trận đối xứng thỏa mãn phương trình đó, $B_{k+1}^{-1}$ gần $B_k^{-1}$ nhất theo một chuẩn Frobenius có trọng số [@nocedal2006, Section 6.1]. Dưới đây ta viết $s = s_k$, $y = y_k$ và $\sigma_k = 1/(y^{\mathsf T} s)$.
 
-::: proposition prop:qnwt-bfgs-inverse (Cập nhật nghịch đảo)
+::: proposition prop:qnwt-bfgs-inverse (Cập nhật nghịch đảo) {lean="none: đồng nhất thức ma trận cho nghịch đảo là dài để kiểm tra trong Lean, và Mathlib không có kết quả về BFGS"}
 Cho $B_k$ đối xứng xác định dương, $H_k = B_k^{-1}$ và $s^{\mathsf T} y > 0$. Khi đó $B_{k+1}$ của @eq:qnwt-bfgs-b khả nghịch, và nghịch đảo của nó là
 $$ H_{k+1} = (I - \sigma_k s y^{\mathsf T}) \, H_k \, (I - \sigma_k y s^{\mathsf T}) + \sigma_k s s^{\mathsf T} . $$ {#eq:qnwt-bfgs-h}
 :::
@@ -72,7 +72,7 @@ $$ \nabla f(x + tp)^{\mathsf T} p \ge c_2 \nabla f(x)^{\mathsf T} p . $$ {#eq:qn
 Các bước Wolfe cho $\varphi(t) = 1 - 1.35 t + 1.8 t^2 - 0.85 t^3 + 0.125 t^4$ với $c_1 = 0.1$ (lớn, để thấy rõ đường thẳng) và $c_2 = 0.5$. Điều kiện độ cong không thỏa với $t < 0.220$. Đường nét đứt của @eq:qnwt-armijo-w nằm dưới $\varphi$ trên $(1.578, 1.8)$ và với $t > 3.422$. Còn lại các bước được tô màu $[0.220, 1.578] \cup [1.8, 3.422]$.
 :::
 
-::: theorem thm:qnwt-wolfe-exists (Các bước Wolfe tồn tại)
+::: theorem thm:qnwt-wolfe-exists (Các bước Wolfe tồn tại) {lean="none: chứng minh cần một lập luận dài với định lý giá trị trung gian và định lý giá trị trung bình"}
 Cho $f$ khả vi liên tục, $\nabla f(x)^{\mathsf T} p < 0$, và $\varphi(t) = f(x + tp)$ bị chặn dưới trên $(0, \infty)$. Nếu $0 < c_1 < c_2 < 1$, thì có một khoảng mở các bước $t > 0$ thỏa mãn các điều kiện Wolfe mạnh, và do đó thỏa mãn các điều kiện Wolfe.
 :::
 
@@ -80,11 +80,11 @@ Chứng minh có ba bước [@nocedal2006, Lemma 3.1]; @exr:qnwt-wolfe-exists-pr
 
 1. Đường thẳng $\ell(t) = \varphi(0) + c_1 t \varphi'(0)$ không bị chặn dưới, và $\varphi < \ell$ gần $0^+$. Vậy có một $t' > 0$ nhỏ nhất với $\varphi(t') = \ell(t')$.
 2. Theo định lý giá trị trung bình có $t'' \in (0, t')$ với $\varphi'(t'') = (\varphi(t') - \varphi(0))/t' = c_1 \varphi'(0)$. Khi đó $c_2 \varphi'(0) < \varphi'(t'') < 0$.
-3. Vậy $t''$ thỏa mãn chặt cả hai điều kiện Wolfe mạnh, và theo tính liên tục mỗi $t$ gần $t''$ cũng vậy.
+3. Vậy $t''$ thỏa mãn ngặt cả hai điều kiện Wolfe mạnh, và theo tính liên tục mỗi $t$ gần $t''$ cũng vậy.
 
 ## Một phép tìm kiếm theo đường cho điều kiện Wolfe
 
-::: algorithm alg:qnwt-wolfe-search (Tìm kiếm theo đường cho các điều kiện Wolfe mạnh)
+::: algorithm alg:qnwt-wolfe-search (Tìm kiếm theo đường cho các điều kiện Wolfe mạnh) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $\varphi(t) = f(x + tp)$ và $\varphi'$ với $\varphi'(0) < 0$, và $0 < c_1 < c_2 < 1$.
 1. đặt $t_- = 0$ và $t = 1$
 2. lặp lại:
@@ -104,7 +104,7 @@ Nocedal và Wright chọn các bước thử bằng nội suy [@nocedal2006, Alg
 
 ## Phương pháp BFGS
 
-::: algorithm alg:qnwt-bfgs (Phương pháp BFGS)
+::: algorithm alg:qnwt-bfgs (Phương pháp BFGS) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, một điểm xuất phát $x_0$ và một dung sai $\varepsilon$.
 1. đặt $x = x_0$, $H = I$ và $g = \nabla f(x)$
 2. với $k = 0, 1, 2, \dots$ trong khi $\lVert g \rVert \ge \varepsilon$:
@@ -135,7 +135,7 @@ for i := range H { // H = (I − σ s yᵀ) H (I − σ y sᵀ) + σ s sᵀ
 
 Trên hàm Rosenbrock từ $(-1.2, 1)$, BFGS đưa $\lVert \nabla f \rVert$ xuống dưới $10^{-8}$ sau $33$ bước, và xuống dưới $10^{-10}$ sau $34$ bước với $99$ giá trị của $f$. Phương pháp Newton tắt dần cần $21$ bước và phương pháp hạ gradient cần $19435$ bước (`TestRosenbrock`).
 
-Trên một hàm bậc hai lồi chặt với tìm kiếm theo đường chính xác, BFGS tới điểm cực tiểu sau nhiều nhất $n$ bước. Nếu nó cần đúng $n$ bước, thì $B_n$ là ma trận Hesse [@nocedal2006, Chapter 6] (@fig:qnwt-bfgs).
+Trên một hàm bậc hai lồi ngặt với tìm kiếm theo đường chính xác, BFGS tới điểm cực tiểu sau nhiều nhất $n$ bước. Nếu nó cần đúng $n$ bước, thì $B_n$ là ma trận Hesse [@nocedal2006, Chapter 6] (@fig:qnwt-bfgs).
 
 ::: figure fig:qnwt-bfgs {fig=c4-qnwt-bfgs width=0.7}
 Các elip $z^{\mathsf T} B_k z = 1$ của BFGS trên $\frac12 x^{\mathsf T} A x$, với $A$ có các hàng $(6, 2)$ và $(2, 3)$, từ $x_0 = (1, 1.5)$, $B_0 = I$, với tìm kiếm theo đường chính xác. $B_1$ có các trị riêng $0.985$ và $6.978$, và $B_2 = A$. Vì $B_1 s_0 = A s_0$, các elip của $B_1$ và $A$ gặp nhau trên đường thẳng của $s_0$ (nét đứt).
@@ -147,14 +147,14 @@ Cập nhật DFP cũ hơn [@davidon1959] là @eq:qnwt-bfgs-h với $B$ thay cho 
 
 Một dãy $x_k \to x^*$ có **hội tụ siêu tuyến tính** nếu $\lVert x_{k+1} - x^* \rVert / \lVert x_k - x^* \rVert \to 0$, tức là nhanh hơn mọi tốc độ tuyến tính.
 
-::: proposition prop:qnwt-dennis-more (Dennis và Moré)
+::: proposition prop:qnwt-dennis-more (Dennis và Moré) {lean="none: Mathlib không có kết quả về hội tụ siêu tuyến tính"}
 Cho $f$ khả vi liên tục hai lần, và cho $x_{k+1} = x_k + p_k$ với $B_k p_k = -\nabla f(x_k)$ và $p_k \ne 0$. Cho $x_k \to x^*$, trong đó $\nabla f(x^*) = 0$ và $\nabla^2 f(x^*)$ xác định dương. Khi đó sự hội tụ là siêu tuyến tính khi và chỉ khi
 $$ \lim_{k \to \infty} \frac{\lVert (B_k - \nabla^2 f(x^*)) \, p_k \rVert}{\lVert p_k \rVert} = 0 . $$ {#eq:qnwt-dennis-more}
 :::
 
 Chúng ta không chứng minh mệnh đề này [@dennis1974]. Các ma trận $B_k$ không cần hội tụ tới ma trận Hesse; chúng phải trở nên đúng dọc theo các bước.
 
-::: theorem thm:qnwt-bfgs-superlinear (Sự hội tụ của BFGS)
+::: theorem thm:qnwt-bfgs-superlinear (Sự hội tụ của BFGS) {lean="none: Mathlib không có kết quả hội tụ cho phương pháp BFGS"}
 Chạy BFGS trên một hàm $f$ khả vi liên tục hai lần với các bước Wolfe, $c_1 < \frac12$, và bước $t = 1$ được thử trước.
 
 1. Nếu tập mức $\{ x : f(x) \le f(x_0) \}$ lồi và $m I \preceq \nabla^2 f(x) \preceq M I$ trên nó với $m > 0$, thì $x_k$ hội tụ tới điểm cực tiểu $x^*$ từ mọi $H_0$ đối xứng xác định dương.

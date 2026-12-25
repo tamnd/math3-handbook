@@ -19,6 +19,9 @@ For each type $A$ define a set $\mathrm{Red}_A$ of pure terms by induction on $A
 A term in $\mathrm{Red}_A$ is a **reducible term** of type $A$. A term is neutral if it is not an abstraction, that is, if it is a variable or an application.
 :::
 
+::: lean def:stlc-reducible
+:::
+
 The sets $\mathrm{Red}_A$ hold pure terms, typed or not. A neutral term $M$ has the property that putting it in front of an argument creates no redex: the redexes of $M N$ are those of $M$ and of $N$, since $M$ is not a $\lambda$.
 
 ## The plan
@@ -71,6 +74,9 @@ For CR2, let $M \in \mathrm{Red}_{A \to B}$, $M \to_\beta M'$ and $N \in \mathrm
 For CR3, which carries the idea, let $M$ be neutral with all its one-step reducts in $\mathrm{Red}_{A \to B}$, and let $N \in \mathrm{Red}_A$. We must show $M N \in \mathrm{Red}_B$. By CR1 for $A$, $N \in \mathrm{SN}$, and we prove the claim by induction on $\nu(N)$. The term $M N$ is neutral, so by CR3 for $B$ it is enough to show that each one-step reduct of $M N$ is in $\mathrm{Red}_B$. Since $M$ is not an abstraction, $M N$ is not a redex, and a step of $M N$ is a step inside $M$ or a step inside $N$. A step $M N \to_\beta M' N$ gives $M' \in \mathrm{Red}_{A \to B}$ by the hypothesis, so $M' N \in \mathrm{Red}_B$. A step $M N \to_\beta M N'$ gives $N' \in \mathrm{Red}_A$ by CR2 for $A$, and $\nu(N') < \nu(N)$, so $M N' \in \mathrm{Red}_B$ by the induction hypothesis.
 :::
 
+::: lean prop:stlc-reducible-sn
+:::
+
 CR3 is where neutral terms are needed. If $M$ were an abstraction $\lambda x.P$, then $M N$ would have the step $(\lambda x.P) N \to_\beta P[x := N]$ at the root, which is not a step inside $M$ or $N$. The hypothesis on the reducts of $M$ would say nothing about this step. Step 2 deals with this case.
 
 ## Step 2: abstractions
@@ -82,7 +88,10 @@ If $P \to_\beta P'$, then $P[x := N] \to_\beta P'[x := N]$ for every term $N$ an
 :::
 
 ::: proof
-By induction on the definition of $\to_\beta$. For a step at the root, $P = (\lambda y.Q) R$ and $P' = Q[y := R]$, with $y$ renamed so that $y \ne x$ and $y \notin \operatorname{FV}(N)$. Then $P[x := N] = (\lambda y.Q[x := N])(R[x := N])$, which steps to $Q[x := N][y := R[x := N]]$, and this is $Q[y := R][x := N] = P'[x := N]$ by the substitution lemma @thm:ulc-substitution-lemma. A step inside a part of $P$ becomes a step inside the same part of $P[x := N]$, by the induction hypothesis.
+By induction on the definition of $\to_\beta$. For a step at the root, $P = (\lambda y.Q) R$ and $P' = Q[y := R]$, with $y$ renamed so that $y \ne x$ and $y \notin \operatorname{FV}(N)$. Then $P[x := N] = (\lambda y.Q[x := N])(R[x := N])$, which steps to $Q[x := N][y := R[x := N]]$, and this is $Q[y := R][x := N] = P'[x := N]$ by the substitution lemma (@thm:ulc-substitution-lemma). A step inside a part of $P$ becomes a step inside the same part of $P[x := N]$, by the induction hypothesis.
+:::
+
+::: lean lem:stlc-subst-step
 :::
 
 ::: lemma lem:stlc-abstraction (Reducible abstractions)
@@ -97,6 +106,9 @@ The term $(\lambda x.P) N$ is neutral, so by CR3 for $B$ it is enough to show th
 1. The step at the root gives $P[x := N]$, which is in $\mathrm{Red}_B$ by the property of $P$.
 2. A step inside $P$ gives $(\lambda x.P') N$ with $P \to_\beta P'$. For every $N'' \in \mathrm{Red}_A$, $P[x := N''] \to_\beta P'[x := N'']$ by @lem:stlc-subst-step, so $P'[x := N''] \in \mathrm{Red}_B$ by CR2. So $P'$ has the property of the lemma, and $\nu(P') < \nu(P)$; the induction hypothesis gives $(\lambda x.P') N \in \mathrm{Red}_B$.
 3. A step inside $N$ gives $(\lambda x.P) N'$ with $N \to_\beta N'$. Then $N' \in \mathrm{Red}_A$ by CR2 and $\nu(N') < \nu(N)$, so the induction hypothesis gives $(\lambda x.P) N' \in \mathrm{Red}_B$.
+:::
+
+::: lean lem:stlc-abstraction
 :::
 
 ## Step 3: every typed term is reducible
@@ -119,6 +131,9 @@ If the last rule is ${\to}\mathrm{E}$, then $M = P Q$ with $\Gamma \vdash P : C 
 If the last rule is ${\to}\mathrm{I}$, which carries the idea, then $M = \lambda y.P$ and $B = C \to D$ with $\Gamma, y : C \vdash P : D$. Rename $y$ in the term and in the derivation, as in the proof of @prop:stlc-weakening, so that $y$ differs from each $x_i$ and is not free in any $N_i$. Then $M[\vec{x} := \vec{N}] = \lambda y.P[\vec{x} := \vec{N}]$. Let $N \in \mathrm{Red}_C$. By @eq:stlc-simultaneous, $P[\vec{x} := \vec{N}][y := N] = P[\vec{x} := \vec{N}, y := N]$, and the induction hypothesis for the derivation of $\Gamma, y : C \vdash P : D$, with the list $\vec{N}, N$, says that this term is in $\mathrm{Red}_D$. So @lem:stlc-abstraction gives $\lambda y.P[\vec{x} := \vec{N}] \in \mathrm{Red}_{C \to D}$.
 :::
 
+::: lean thm:stlc-tait
+:::
+
 The induction is on the derivation, and the statement holds for all substitutions at once. This is the reason for the substitution: with the plain statement "if $\Gamma \vdash M : B$ then $M \in \mathrm{Red}_B$", the case of ${\to}\mathrm{I}$ needs $P[y := N] \in \mathrm{Red}_D$, which is not about $P$ itself, and the induction hypothesis would not apply.
 
 ## Step 4: strong normalization
@@ -129,6 +144,9 @@ Every typable term of the simply typed λ-calculus, in the style of Church or of
 
 ::: proof
 Let $x_1 : A_1, \dots, x_n : A_n \vdash M : B$. Each variable $x_i$ is in $\mathrm{Red}_{A_i}$ by @prop:stlc-reducible-sn. So @thm:stlc-tait, with $N_i = x_i$, gives $M = M[x_1 := x_1, \dots, x_n := x_n] \in \mathrm{Red}_B$, and $M \in \mathrm{SN}$ by CR1. A Church-style term has a strongly normalizing erasure, and each of its reductions erases to a reduction of the same length, so it is strongly normalizing too.
+:::
+
+::: lean thm:stlc-strong-normalization
 :::
 
 Weak normalization (@thm:stlc-weak-normalization) follows again, and so does more: every strategy reaches the normal form, and by the Church-Rosser theorem of Chapter 1 it is the same normal form. So two typed terms are β-convertible exactly when they have the same normal form, and this can be decided by normalizing both. Lean checks its definitional equality by reduction in a similar way, with more rules, although its check is not a decision procedure in general, and Chapter 12 comes back to it.

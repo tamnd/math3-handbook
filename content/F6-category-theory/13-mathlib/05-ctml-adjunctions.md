@@ -38,6 +38,9 @@ Mathlib applies `Adjunction.mkOfHomEquiv` to a bijection
 It is built in three steps. A morphism of `GrpCat` becomes a homomorphism `FreeGroup α →* G` by `ConcreteCategory.homEquiv`, a homomorphism becomes a function `α → G` by `FreeGroup.lift.symm`, and a function becomes a morphism of types by `TypeCat.homEquiv.symm`. The naturality in `α` holds because two homomorphisms from a free group that agree on the generators are equal, which is `FreeGroup.ext_hom`. This is the proof of @prop:adj-free-group.
 :::
 
+::: lean thm:ctml-free-group-adjunction
+:::
+
 Two more free functors of Mathlib have the same form. `AddCommGrpCat.adj` is the adjunction for the free abelian group, and `CommRingCat.adj` is the adjunction for the commutative ring `MvPolynomial α ℤ` of polynomials over $\mathbb{Z}$ in the variables `α`. These are the free objects of @ex:adj-free-three. The triangle identities of an adjunction are fields, so they are available for each of them.
 
 ```lean
@@ -60,6 +63,9 @@ that sends a natural transformation `η` to `η.app (op X) (𝟙 X)`. Its invers
 
 ::: proof
 This is part 1 of @thm:yon-lemma, with $\alpha \mapsto \alpha_X(1_X)$ and its inverse $\alpha^x_Y(f) = F(f)(x)$. In Mathlib, the proof that the two maps are inverse to each other is `ext` followed by `simp`, with the naturality of `η` in the form `NatTrans.naturality_apply`.
+:::
+
+::: lean thm:ctml-yoneda
 :::
 
 The book's $\operatorname{Hom}(-, X)$ is `yoneda.obj X`, the book's $F(X)$ is `F.obj (op X)`, and the morphism $f \colon Y \to X$ of the book appears in `Cᵒᵖ` as `f.op`. Three examples of the lemma: for `F = yoneda.obj X'` it gives the bijection between natural transformations of the representable presheaves and morphisms `X ⟶ X'`, the Yoneda embedding of @thm:yon-embedding. For the presheaf of a preorder it says that `U ≤ V` exactly when each `W ≤ U` has `W ≤ V`. For the one-object category of a monoid it says that the maps of right $M$-sets from $M$ to a right $M$-set $S$ correspond to the elements of $S$.

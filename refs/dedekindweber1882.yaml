@@ -1,0 +1,11 @@
+key: dedekindweber1882
+type: article
+authors: [Richard Dedekind, Heinrich Weber]
+title: Theorie der algebraischen Functionen einer Veränderlichen
+journal: Journal für die reine und angewandte Mathematik
+volume: 92
+year: 1882
+pages: 181-290
+doi: 10.1515/crll.1882.92.181
+open: false
+note: In German. Builds the theory of algebraic functions with ideals, as in number theory. Points, divisors and the Riemann-Roch theorem are defined from the field of functions.

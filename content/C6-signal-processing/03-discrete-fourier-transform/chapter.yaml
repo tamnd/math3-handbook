@@ -1,0 +1,5 @@
+title: The discrete Fourier transform and the FFT
+budget: 30
+concepts: [frequency-bin, spectral-leakage, spectral-window, kaiser-window, mixed-radix-transform, bluestein-algorithm, overlap-add-method, toeplitz-matrix, circulant-matrix, circulant-preconditioner, periodogram, welch-method]
+figures: [c6-fftp-bins, c6-fftp-windows, c6-fftp-weak-tone, c6-fftp-factoring, c6-fftp-costs, c6-fftp-overlap, c6-fftp-eigenvalues, c6-fftp-rounding, c6-fftp-periodogram]
+sources: [oppenheimschafer2010, golubvanloan2013, higham2002, plonka2023]

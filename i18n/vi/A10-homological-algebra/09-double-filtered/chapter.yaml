@@ -1,0 +1,9 @@
+title: "Các dãy phổ của một phức kép và của một phức có lọc"
+budget: 25
+concepts: [filtered-complex, bounded-filtration, spectral-sequence-double-complex, change-of-rings-spectral-sequence, kunneth-spectral-sequence]
+figures: [a10-dbcx-opening, a10-dbcx-filtration, a10-dbcx-cycles, a10-dbcx-two-filtrations, a10-dbcx-staircase, a10-dbcx-five, a10-dbcx-two-rows, a10-dbcx-kunneth, a10-dbcx-half-plane]
+sources: [weibel1994, cartaneilenberg1956, godement1958, leray1946, delignegriffithsmorgansullivan1975, mathlib2026]
+source: content/A10-homological-algebra/09-double-filtered/chapter.yaml
+source_hash: "0471f878"
+translator: agent
+reviewed_by: ""

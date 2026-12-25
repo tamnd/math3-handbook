@@ -52,7 +52,10 @@ $$ \Big| \frac{F(z + h) - F(z)}{h} - f(z) \Big| = \frac{1}{|h|} \Big| \int_{[z, 
 by the length estimate on the segment of length $|h|$. The right side tends to $0$ as $h \to 0$, since $f$ is continuous at $z$.
 :::
 
-::: theorem thm:cint-primitive-exists (Existence of primitives)
+::: lean lem:cint-derivative-integral
+:::
+
+::: theorem thm:cint-primitive-exists (Existence of primitives) {lean="none: needs a primitive defined by integrals along polygons in a region; Mathlib has primitives only on discs"}
 Let $U$ be a region, and let $f \colon U \to \mathbb{C}$ be continuous. The following are equivalent.
 
 1. The function $f$ has a primitive on $U$.
@@ -78,6 +81,9 @@ Let $U$ be open and star-shaped about $c$, and let $f$ be continuous on $U$. Sup
 Let $z \in U$ and $D(z, \delta) \subseteq U$, and let $|h| < \delta$. The triangle $T$ with the vertices $c$, $z$ and $z + h$ lies in $U$. Each of its points lies on a segment from $c$ to a point of $[z, z + h]$, and $U$ contains these segments. The boundary $[c, z, z + h, c]$ has the integral $0$, so
 $$ F(z + h) = \int_{[c, z + h]} f = \int_{[c, z]} f + \int_{[z, z + h]} f = F(z) + \int_{[z, z + h]} f . $$
 By @lem:cint-derivative-integral, $F'(z) = f(z)$.
+:::
+
+::: lean cor:cint-primitive-star
 :::
 
 ::: check chk:cint-primitives

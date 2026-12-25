@@ -1,7 +1,7 @@
 ---
 title: Định lý Tutte
 source: content/D1-discrete-mathematics/12-matchings/06-tutte-theorem.md
-source_hash: "258fe845"
+source_hash: "dc8c296b"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Một đồ thị liên thông có số đỉnh chẵn thỏa mãn điều kiệ
 
 Đồ thị của @fig:tutte-odd có cầu. Năm 1891 Petersen đã chứng minh rằng khi không có cầu thì điều này không thể xảy ra [@petersen1891].
 
-::: theorem thm:match-petersen (Định lý Petersen)
+::: theorem thm:match-petersen (Định lý Petersen) {lean="none: Mathlib has Tutte's theorem, but the parity count of the edges from each odd component is a proof of about 200 lines"}
 Mỗi đồ thị trong đó mỗi đỉnh có bậc 3 và không cạnh nào là cầu đều có một cặp ghép hoàn hảo.
 :::
 

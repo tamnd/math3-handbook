@@ -1,7 +1,7 @@
 ---
 title: Vành địa phương
 source: content/A6-modules/09-length-krull-schmidt/06-flen-local.md
-source_hash: "7a925e4e"
+source_hash: "a3d0e798"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,14 @@ Một phần tử khả nghịch của một vành có nghịch đảo ở cả 
 Một vành $R \neq 0$ là một **vành địa phương** khi tổng của hai phần tử không khả nghịch của $R$ là một phần tử không khả nghịch.
 :::
 
+::: lean def:flen-local-ring
+:::
+
 ::: figure fig:flen-local {fig=a6-flen-local width=0.85}
 Các phân số $a/b$ của $\mathbb{Z}_{(2)}$ với $|a| \leq 6$ và $b \in \{1, 3, 5, 7\}$, đặt tại điểm $(a, b)$. Các phần tử không khả nghịch, với $a$ chẵn, tạo thành các cột màu nhấn. Chúng đóng với phép cộng, và chúng tạo thành iđêan $2\mathbb{Z}_{(2)}$.
 :::
 
-::: proposition prop:flen-local-ideal (Iđêan tối đại của một vành địa phương)
+::: proposition prop:flen-local-ideal (Iđêan tối đại của một vành địa phương) {lean="none: Mathlib chỉ có iđêan tối đại của một vành địa phương cho các vành giao hoán"}
 Cho $R$ là một vành địa phương, và $\mathfrak{m}$ là tập các phần tử không khả nghịch của nó.
 
 1. Một phần tử có nghịch đảo ở một phía là một phần tử khả nghịch.
@@ -47,7 +50,7 @@ Một vành có một lũy đẳng $e \neq 0, 1$ không bao giờ là vành đ�
 
 ## Tự đồng cấu của các môđun không phân tích được
 
-::: theorem thm:flen-local-endomorphisms (Vành tự đồng cấu địa phương)
+::: theorem thm:flen-local-endomorphisms (Vành tự đồng cấu địa phương) {lean="none: chứng minh cần lý thuyết vành địa phương không giao hoán, mà Mathlib không có"}
 Cho $M$ có độ dài hữu hạn. Khi đó $M$ không phân tích được khi và chỉ khi $\operatorname{End}_R(M)$ là vành địa phương. Khi đó các phần tử không khả nghịch của $\operatorname{End}_R(M)$ là các tự đồng cấu lũy linh.
 :::
 

@@ -14,6 +14,9 @@ $$ \mu = \sum_{i=1}^{m} \mathbb{P}(A_i) , \qquad \Delta = \sum_{(i, j) : \, i \s
 where $\Delta$ is a sum over the ordered pairs.
 :::
 
+::: lean def:jsn-setting
+:::
+
 Here $\mathbb{P}(A_i) = \prod_{x \in B_i} p_x$ and $\mathbb{P}(A_i \cap A_j) = \prod_{x \in B_i \cup B_j} p_x$. The sets $B_i$ need not be distinct, and $B_i = \emptyset$ gives an event of probability $1$. If $i \ne j$ and $i \not\sim j$, then $A_i$ and $A_j$ depend on disjoint sets of points, so they are independent. So the relation $\sim$ is allowed in @def:smm-delta, and $\mu$ and $\Delta$ are the sums of Chapter 3. The number of events that occur, $X = \sum_i \mathbf{1}_{A_i}$, has the mean $\mu$.
 
 Each $A_i$ is an increasing event: if $R$ holds $B_i$, then every larger set holds $B_i$. In the language of Chapter 8, $A_i$ is the up-set of the subsets of $\Omega$ that contain $B_i$ (@def:corr-up-set). The event that no $A_i$ occurs is $\bigcap_i A_i^c$, the event $X = 0$.

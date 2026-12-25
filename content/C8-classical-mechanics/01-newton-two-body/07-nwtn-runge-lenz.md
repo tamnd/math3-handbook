@@ -12,6 +12,9 @@ $$ \mathbf{A} = \mathbf{x}' \times \mathbf{M} - k \frac{\mathbf{x}}{\lvert \math
 It is also called the Laplace-Runge-Lenz vector, and, divided by $k$, the eccentricity vector.
 :::
 
+::: lean def:nwtn-runge-lenz
+:::
+
 ::: theorem thm:nwtn-runge-lenz (The Runge-Lenz vector is constant)
 Along every motion of the Kepler problem:
 
@@ -21,6 +24,9 @@ Along every motion of the Kepler problem:
 
 ::: proof
 Part 1 is @exr:nwtn-runge-lenz. For part 2, $(\mathbf{x}' \times \mathbf{M}) \cdot \mathbf{M} = 0$ by @prop:cross-orthogonal, and $\mathbf{x} \cdot \mathbf{M} = m\,\mathbf{x} \cdot (\mathbf{x} \times \mathbf{x}') = 0$ for the same reason.
+:::
+
+::: lean thm:nwtn-runge-lenz
 :::
 
 ::: corollary cor:nwtn-orbit-from-a (The orbit from the Runge-Lenz vector)
@@ -37,6 +43,9 @@ Let $M > 0$, and let $p$ and $e$ be as in @eq:nwtn-p-e. Then:
 2 and 3. If $\mathbf{A} = \mathbf{0}$, part 1 gives the circle $r = p$, and $e = 0$ by @thm:nwtn-kepler-orbit. If $\mathbf{A} \ne \mathbf{0}$, let $\theta$ be the angle from $\mathbf{A}$ to $\mathbf{x}$ in the plane of the orbit. Part 1 reads $\lvert\mathbf{A}\rvert r\cos\theta = M^2/m - kr$, so
 $$ r = \frac{p}{1 + (\lvert\mathbf{A}\rvert/k)\cos\theta} . $$
 By @thm:nwtn-kepler-orbit also $r = p/(1 + e\cos(\theta - \theta_0))$. So $e\cos(\theta - \theta_0) = (\lvert\mathbf{A}\rvert/k)\cos\theta$ on an interval of angles. Two trigonometric polynomials of degree 1 that agree on an interval agree everywhere, so $e = \lvert\mathbf{A}\rvert/k$, and $\theta_0 = 0$ since $e > 0$. Then $r$ is least at $\theta = 0$, in the direction of $\mathbf{A}$.
+:::
+
+::: lean cor:nwtn-orbit-from-a
 :::
 
 So $\lvert\mathbf{A}\rvert^2 = k^2 + 2EM^2/m$ by @eq:nwtn-p-e, and the seven constants $E$, $\mathbf{M}$, $\mathbf{A}$ are not independent.
@@ -95,7 +104,7 @@ In a general central field, let a bounded orbit have two turning points $r_{\min
 
 Two fields close every bounded orbit with $\mathbf{M} \ne \mathbf{0}$: the Kepler field and the field of a spring, $U = ar^2$, whose orbits are ellipses with the center at the origin. Bertrand proved that there are no others [@bertrand1873].
 
-::: theorem thm:nwtn-bertrand (Bertrand's theorem)
+::: theorem thm:nwtn-bertrand (Bertrand's theorem) {lean="none: the book states the theorem without a proof, and Mathlib does not have it"}
 Let $U$ be a smooth function on $r > 0$, and suppose that the central field with the potential energy $U$ has bounded orbits with $\mathbf{M} \ne \mathbf{0}$. If all of these are closed, then, up to an additive constant, $U = ar^2$ with $a > 0$ or $U = -k/r$ with $k > 0$.
 :::
 

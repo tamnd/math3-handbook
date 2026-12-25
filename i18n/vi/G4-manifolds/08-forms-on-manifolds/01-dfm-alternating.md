@@ -1,7 +1,7 @@
 ---
 title: Tensor thay phiên
 source: content/G4-manifolds/08-forms-on-manifolds/01-dfm-alternating.md
-source_hash: "a65a14a9"
+source_hash: "80838d58"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $V$ là một không gian vectơ thực có số chiều $n$. Chương 7 đ�
 Một $k$-tensor hiệp biến $\alpha$ trên $V$ là một **tensor thay phiên** khi nó đổi dấu mỗi lần hai đối số của nó đổi chỗ cho nhau:
 $$ \alpha(v_1, \dots, v_i, \dots, v_j, \dots, v_k) = -\alpha(v_1, \dots, v_j, \dots, v_i, \dots, v_k) . $$
 Các $k$-tensor thay phiên tạo thành một không gian con $\Lambda^k(V^*)$ của $T^k(V^*)$. Ta đặt $\Lambda^0(V^*) = \mathbb{R}$, và $\Lambda^1(V^*) = V^*$, vì điều kiện là rỗng khi $k = 1$.
+:::
+
+::: lean def:dfm-alternating-tensor
 :::
 
 Một tensor thay phiên là một ánh xạ thay phiên theo nghĩa của A2 (@def:wedge-alternating): nó bằng $0$ khi hai đối số bằng nhau. Thật vậy, nếu $v_i = v_j$ thì phép đổi chỗ cho $\alpha = -\alpha$. Ngược lại, khai triển $\alpha(\dots, v + w, \dots, v + w, \dots) = 0$ để được quy tắc dấu. Với một hoán vị $\sigma$ của $\{1, \dots, k\}$, một tích các phép đổi chỗ cho
@@ -59,7 +62,7 @@ Cho $e_1, \dots, e_n$ là một cơ sở của $V$, với cơ sở đối ngẫu
 $$ \varepsilon^I = \varepsilon^{i_1} \wedge \dots \wedge \varepsilon^{i_k} . $$
 Theo @eq:dfm-wedge-det, $\varepsilon^I(e_{j_1}, \dots, e_{j_k})$ bằng $1$ khi $(j_1, \dots, j_k) = I$, và bằng $0$ với mọi bộ tăng dần $J$ khác, vì khi đó có một hàng của ma trận $\big( \varepsilon^{i_a}(e_{j_b}) \big)$ bằng $0$.
 
-::: proposition prop:dfm-wedge-basis (Một cơ sở của các tensor thay phiên)
+::: proposition prop:dfm-wedge-basis (Một cơ sở của các tensor thay phiên) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Các tensor $\varepsilon^I$, với $I$ chạy qua các bộ $k$ tăng dần của $\{1, \dots, n\}$, tạo thành một cơ sở của $\Lambda^k(V^*)$. Mỗi $\alpha \in \Lambda^k(V^*)$ có dạng
 $$ \alpha = \sum_{I} \alpha(e_{i_1}, \dots, e_{i_k}) \, \varepsilon^I , $$ {#eq:dfm-basis-expansion}
 nên $\dim \Lambda^k(V^*) = \binom{n}{k}$. Khi $k = n$, có một phần tử cơ sở, và $\varepsilon^1 \wedge \dots \wedge \varepsilon^n (v_1, \dots, v_n)$ là định thức của ma trận tọa độ của $v_1, \dots, v_n$.
@@ -87,6 +90,9 @@ Một vectơ $v$ biến một $k$-tensor thành một $(k - 1)$-tensor: đặt $
 Với $v \in V$ và $\alpha \in \Lambda^k(V^*)$ với $k \ge 1$, **phép nhân trong** của $v$ và $\alpha$ là $(k - 1)$-tensor thay phiên
 $$ (i_v \alpha)(v_1, \dots, v_{k-1}) = \alpha(v, v_1, \dots, v_{k-1}) . $$
 Khi $k = 0$, ta đặt $i_v \alpha = 0$.
+:::
+
+::: lean def:dfm-interior-product
 :::
 
 Với các đối vectơ, khai triển định thức @eq:dfm-wedge-det theo cột đầu tiên:

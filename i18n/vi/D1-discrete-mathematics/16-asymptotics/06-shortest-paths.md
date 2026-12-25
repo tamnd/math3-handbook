@@ -1,7 +1,7 @@
 ---
 title: Đường đi ngắn nhất
 source: content/D1-discrete-mathematics/16-asymptotics/06-shortest-paths.md
-source_hash: "e671ebe5"
+source_hash: "e32bc44f"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Thuật toán Dijkstra tìm các đỉnh theo thứ tự khoảng cách của ch
 4. $\quad$ với mỗi cạnh $uv$ có $v \notin F$:
 5. $\quad\quad$ nếu $D(u) + w(uv) < D(v)$: đặt $D(v) = D(u) + w(uv)$ và $P(v) = u$
 6. trả về $D$ và $P$
+:::
+
+::: lean alg:dijkstra
 :::
 
 Dòng 5 được gọi là nới lỏng cạnh $uv$: hành trình tới $u$ tìm được cho đến lúc đó, tiếp theo là cạnh $uv$, là một hành trình tốt hơn tới $v$. Đỉnh $P(v)$ là đỉnh đứng trước $v$ trên hành trình này. @fig:dijkstra-steps cho thấy một lần chạy trên một đồ thị có sáu đỉnh.

@@ -25,7 +25,7 @@ Học xong cuốn sách, bạn có thể:
 - chứng minh các cận Singleton, Hamming, Plotkin và Gilbert-Varshamov, và đặt một họ mã lên mặt phẳng của tốc độ và khoảng cách tương đối;
 - xem một mã cyclic là một iđêan của $\mathbb{F}_q[x]/(x^n - 1)$, và đọc một cận cho khoảng cách của nó từ các nghiệm của nó;
 - giải mã một mã Reed-Solomon tới một nửa khoảng cách bằng các thuật toán của Berlekamp và Welch, của Peterson, Gorenstein và Zierler, của Sugiyama, và của Berlekamp và Massey;
-- tính đa thức đếm trọng số của một mã đối ngẫu bằng đồng nhất thức MacWilliams, và chặn cỡ của một mã bằng quy hoạch tuyến tính;
+- tính đa thức trọng số của một mã đối ngẫu bằng đồng nhất thức MacWilliams, và chặn cỡ của một mã bằng quy hoạch tuyến tính;
 - tìm các thiết kế trong các từ của một mã bằng định lý Assmus-Mattson;
 - giải mã một mã giãn nở trong thời gian tuyến tính bằng cách lật bit;
 - đọc chứng minh đầy đủ của thuật toán Guruswami-Sudan, và dùng nó để giải mã một mã Reed-Solomon vượt quá một nửa khoảng cách.
@@ -58,7 +58,7 @@ Mỗi chương có cùng các phần.
 
 Một số định lý được phát biểu không chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Trong số đó có định lý Tietäväinen-van Lint về mã hoàn hảo ở Chương 3 và định lý Gleason về mã tự đối ngẫu ở Chương 10. Cận của McEliece, Rodemich, Rumsey và Welch ở Chương 10 và các đồ thị giãn nở tường minh ở Chương 12 cũng chỉ được phát biểu. Văn bản đánh dấu từng định lý như vậy, nói nơi tìm chứng minh của nó, và kiểm tra nó trên các ví dụ mà phép tính với tới được.
 
-Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện của bộ sách có một môđun cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có khoảng cách Hamming, các hàm entropy, trường hữu hạn, đa thức với thuật toán Euclid, định thức Vandermonde và phép nội suy Lagrange. Nó không có các mã tuyến tính, cyclic, Reed-Solomon, BCH, Reed-Muller hay Golay, không có đa thức đếm trọng số, hệ Steiner, đồ thị giãn nở hay giải mã danh sách. Vì vậy phần lớn các định lý về mã chưa có chứng minh Lean.
+Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện của bộ sách có một môđun cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có khoảng cách Hamming, các hàm entropy, trường hữu hạn, đa thức với thuật toán Euclid, định thức Vandermonde và phép nội suy Lagrange. Nó không có các mã tuyến tính, cyclic, Reed-Solomon, BCH, Reed-Muller hay Golay, không có đa thức trọng số, hệ Steiner, đồ thị giãn nở hay giải mã danh sách. Vì vậy phần lớn các định lý về mã chưa có chứng minh Lean.
 
 ## Cách đọc
 
@@ -80,13 +80,13 @@ $\mathbb{F}_q$ là trường có $q$ phần tử, và $\mathbb{F}_q^n$ là khôn
 
 Một mã $(n, M, d)_q$ có $M$ từ độ dài $n$ trên một bảng chữ cái có $q$ ký hiệu, và $d$ là khoảng cách nhỏ nhất giữa hai từ của nó. Một mã $[n, k, d]_q$ là tuyến tính: một không gian con của $\mathbb{F}_q^n$ có số chiều $k$ với khoảng cách tối thiểu $d$. Chỉ số $q$ được bỏ đi khi $q = 2$, và $d$ được bỏ đi khi không cần đến. $R$ là tốc độ của một mã, bằng $k/n$ với một mã tuyến tính, và $\delta = d/n$ là khoảng cách tương đối của nó. $A_q(n, d)$ là số từ lớn nhất của một mã có độ dài $n$ và khoảng cách tối thiểu $d$. $C^\perp$ là mã đối ngẫu của $C$. $h$ và $h_q$ là các hàm entropy nhị phân và $q$-phân, và $\log_2$ là lôgarit cơ số 2.
 
-$R_n$ là vành $\mathbb{F}_q[x]/(x^n - 1)$, và chỉ số phân biệt nó với tốc độ $R$. $\operatorname{RS}_q[n, k]$ là một mã Reed-Solomon và $\operatorname{RM}(r, m)$ là một mã Reed-Muller. $W_C(x, y)$ là đa thức đếm trọng số của $C$, và $K_k$ là một đa thức Krawtchouk. $S(t, k, v)$ là một hệ Steiner, và $J_q(\delta)$ là bán kính Johnson của Chương 13.
+$R_n$ là vành $\mathbb{F}_q[x]/(x^n - 1)$, và chỉ số phân biệt nó với tốc độ $R$. $\operatorname{RS}_q[n, k]$ là một mã Reed-Solomon và $\operatorname{RM}(r, m)$ là một mã Reed-Muller. $W_C(x, y)$ là đa thức trọng số của $C$, và $K_k$ là một đa thức Krawtchouk. $S(t, k, v)$ là một hệ Steiner, và $J_q(\delta)$ là bán kính Johnson của Chương 13.
 
 Một tham chiếu như “A5, Mệnh đề 5.3” chỉ đến một kết quả của A5.
 
 ## Bốn phần
 
-Phần I, Chương 1 đến 4, nói về mã và các giới hạn của chúng. Chương 1 định nghĩa mã, khoảng cách và kênh có nhiễu, và chứng minh định lý Shannon cho kênh đối xứng nhị phân. Chương 2 biến một mã thành một không gian con, cho bởi một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng. Chương 3 dựng các mã Hamming và Golay, có các quả cầu lấp đầy không gian mà không chồng lên nhau. Chương 4 chứng minh các cận mà mọi mã đều tuân theo, và chặn Gilbert-Varshamov mà các mã tốt đạt tới.
+Phần I, Chương 1 đến 4, nói về mã và các giới hạn của chúng. Chương 1 định nghĩa mã, khoảng cách và kênh có nhiễu, và chứng minh định lý Shannon cho kênh đối xứng nhị phân. Chương 2 biến một mã thành một không gian con, cho bởi một ma trận sinh hoặc một ma trận kiểm tra, và giải mã nó bằng hội chứng. Chương 3 dựng các mã Hamming và Golay, có các quả cầu lấp đầy không gian mà không chồng lên nhau. Chương 4 chứng minh các cận mà mọi mã đều tuân theo, và cận Gilbert-Varshamov mà các mã tốt đạt tới.
 
 Phần II, Chương 5 đến 9, dựng mã từ đại số. Chương 5 chuẩn bị số học của trường hữu hạn và gói Go cho nó. Chương 6 chỉ ra rằng các mã cyclic là các iđêan. Chương 7 dựng các mã Reed-Solomon và BCH từ các giá trị và các nghiệm của đa thức. Chương 8 giải mã các mã Reed-Solomon tới một nửa khoảng cách bằng bốn thuật toán, và bắt đầu với thuật toán của Berlekamp và Welch. Chương 9 dùng đa thức nhiều biến cho các mã Reed-Muller, và giải mã chúng bằng bỏ phiếu.
 

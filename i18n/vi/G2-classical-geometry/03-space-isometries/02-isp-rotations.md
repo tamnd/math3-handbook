@@ -1,14 +1,14 @@
 ---
 title: Các phép quay của không gian
 source: content/G2-classical-geometry/03-space-isometries/02-isp-rotations.md
-source_hash: "fc06f71e"
+source_hash: "4045f573"
 translator: agent
 reviewed_by: ""
 ---
 
 Hãy giữ một quả bóng với tâm cố định, xoay nó quanh một phương, rồi xoay quanh một phương thứ hai. Cuối cùng quả bóng được xoay quanh một phương thứ ba duy nhất. Hợp của hai phép quay quanh các đường thẳng đi qua $0$ là một phép quay quanh một đường thẳng đi qua $0$, và trong mục này ta chứng minh điều đó. Công cụ là một vectơ riêng của một ma trận trực giao.
 
-::: theorem thm:isp-euler (Định lý quay của Euler)
+::: theorem thm:isp-euler (Định lý quay của Euler) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi ma trận $A$ thuộc $SO(3)$ là một phép quay $R_{\mathbf{u}, \theta}$ quanh một đường thẳng đi qua $0$, với một vectơ đơn vị $\mathbf{u}$ và một góc $\theta$ thỏa $0 \le \theta \le \pi$. Nếu $A \ne I$, các vectơ mà $A$ giữ cố định là đúng các bội của $\mathbf{u}$.
 :::
 
@@ -26,6 +26,9 @@ Nếu $A \ne I$ thì $\theta \ne 0$, nên $R_\theta - I$ khả nghịch và $A$ 
 
 ::: definition def:isp-axis (Trục và góc)
 Với $A \ne I$ thuộc $SO(3)$, đường thẳng $\mathbb{R}\mathbf{u}$ của @thm:isp-euler là **trục quay** của $A$, và $\theta$ là góc của nó.
+:::
+
+::: lean def:isp-axis
 :::
 
 @fig:isp-euler cho thấy một phép quay như vậy. Chứng minh còn có một hệ quả thứ hai. Trong số chiều lẻ, cùng mẹo định thức đó tìm ra trị riêng $1$, nên một phép quay của $\mathbb{R}^3$ luôn giữ cố định một đường thẳng. Trong $\mathbb{R}^2$ và $\mathbb{R}^4$ nó có thể chỉ giữ cố định $0$.
@@ -49,6 +52,9 @@ $$K = \begin{pmatrix} 0 & -u_3 & u_2 \\ u_3 & 0 & -u_1 \\ -u_2 & u_1 & 0 \end{pm
 và các phần tử dưới đường chéo cho công thức.
 :::
 
+::: lean prop:isp-trace-angle
+:::
+
 Khi $0 < \theta < \pi$, công thức cuối cho $\mathbf{u}$ cùng với dấu của nó. Khi $\theta = \pi$ nó cho $0$, nhưng khi đó $A = 2\mathbf{u}\mathbf{u}^{\mathsf{T}} - I$, và mỗi cột khác không của $A + I$ là một bội của $\mathbf{u}$.
 
 ::: example ex:isp-cyclic
@@ -69,9 +75,12 @@ Dưới dạng ma trận, $R_{\mathbf{u}, \theta} = I + \sin\theta \, K + (1 - \
 Viết $x = (\mathbf{u} \cdot x)\mathbf{u} + x_\perp$ với $x_\perp$ thuộc $\mathbf{u}^\perp$. Phép quay giữ cố định phần thứ nhất. Trong mặt phẳng $\mathbf{u}^\perp$, vectơ $\mathbf{u} \times x_\perp$ là $x_\perp$ quay một góc $\pi/2$ theo chiều dương, vì $\mathbf{u} \times \mathbf{v} = \mathbf{w}$ và $\mathbf{u} \times \mathbf{w} = -\mathbf{v}$. Vậy phép quay biến $x_\perp$ thành $\cos\theta \, x_\perp + \sin\theta \, (\mathbf{u} \times x_\perp)$. Bây giờ dùng $x_\perp = x - (\mathbf{u} \cdot x)\mathbf{u}$ và $\mathbf{u} \times x_\perp = \mathbf{u} \times x$. Với dạng ma trận, $K^2 x = \mathbf{u} \times (\mathbf{u} \times x) = (\mathbf{u} \cdot x)\mathbf{u} - x$.
 :::
 
+::: lean thm:isp-rodrigues
+:::
+
 ## Phép quay từ các phép phản xạ
 
-::: proposition prop:isp-two-reflections (Hai phép phản xạ qua mặt phẳng)
+::: proposition prop:isp-two-reflections (Hai phép phản xạ qua mặt phẳng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\Pi_1$ và $\Pi_2$ là các mặt phẳng. Nếu chúng cắt nhau theo một đường thẳng $\ell$ dưới góc $\varphi$, thì $\sigma_{\Pi_2} \sigma_{\Pi_1}$ là phép quay quanh $\ell$ một góc $2\varphi$. Nếu chúng song song, nó là phép tịnh tiến theo hai lần vectơ từ $\Pi_1$ đến $\Pi_2$.
 :::
 
@@ -83,7 +92,7 @@ Vậy mỗi phép quay là tích của hai phép phản xạ, qua hai mặt ph�
 
 ## Phân loại
 
-::: theorem thm:isp-classification (Phân loại các phép đẳng cự của không gian)
+::: theorem thm:isp-classification (Phân loại các phép đẳng cự của không gian) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi phép đẳng cự thuận của không gian là ánh xạ đồng nhất, một phép tịnh tiến, một phép quay quanh một đường thẳng hoặc một phép xoắn vít. Mỗi phép đẳng cự nghịch là một phép phản xạ qua một mặt phẳng, một phép đối xứng trượt hoặc một phép quay phản xạ.
 :::
 

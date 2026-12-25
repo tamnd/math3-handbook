@@ -1,7 +1,7 @@
 ---
 title: "Chọn tiên nghiệm"
 source: content/P2-statistics/07-bayesian-inference/07-conj-priors.md
-source_hash: "b66cbf90"
+source_hash: "367ca968"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Khi biết ít, một tiên nghiệm phẳng có vẻ tự nhiên. Với $p \in 
 
 ::: definition def:conj-improper (Tiên nghiệm phi chính quy)
 Một **tiên nghiệm phi chính quy** là một hàm $\pi(\theta) \ge 0$ với $\int_\Theta \pi(\theta) \, d\theta = \infty$. Nếu $\int_\Theta \pi(\theta) f(x \mid \theta) \, d\theta < \infty$, thì hậu nghiệm $\pi(\theta \mid x) \propto \pi(\theta) f(x \mid \theta)$ là một phân phối chính quy, và ta dùng nó như trong @def:conj-posterior.
+:::
+
+::: lean def:conj-improper
 :::
 
 ::: example ex:conj-flat-normal (Một tiên nghiệm phẳng cho kỳ vọng của phân phối chuẩn)
@@ -36,6 +39,9 @@ Một tiên nghiệm phẳng theo $p$ không phẳng theo lôgarit tỉ số odd
 Với một mô hình có một tham số thực và thông tin Fisher $I(\theta)$ của @def:mle-fisher-information, **tiên nghiệm Jeffreys** là $\pi_J(\theta) \propto \sqrt{I(\theta)}$.
 :::
 
+::: lean def:conj-jeffreys
+:::
+
 ::: proposition prop:conj-jeffreys-invariant (Tính bất biến của tiên nghiệm Jeffreys)
 Cho $\phi = g(\theta)$ với $g$ trơn và đơn điệu ngặt, với $g' \ne 0$. Tiên nghiệm Jeffreys tính theo tham số $\phi$ là phân phối của $g(\theta)$ khi $\theta$ có tiên nghiệm Jeffreys tính theo $\theta$.
 :::
@@ -44,6 +50,9 @@ Cho $\phi = g(\theta)$ với $g$ trơn và đơn điệu ngặt, với $g' \ne 0
 Viết $\theta = h(\phi)$ với $h = g^{-1}$. Hàm log hợp lý theo $\phi$ là $\ell(h(\phi))$, nên hàm điểm của nó là $\ell'(h(\phi)) h'(\phi)$. Thông tin là phương sai của hàm điểm, nên $I_\phi(\phi) = I_\theta(h(\phi)) h'(\phi)^2$, và
 $$ \sqrt{I_\phi(\phi)} = \sqrt{I_\theta(h(\phi))} \, |h'(\phi)| . $$
 Vế phải là mật độ của $\phi = g(\theta)$ khi $\theta$ có mật độ $\sqrt{I_\theta}$, theo công thức đổi biến cho mật độ. Cả hai vế có thể phi chính quy; khi đó đẳng thức đúng như một đẳng thức giữa các hàm.
+:::
+
+::: lean prop:conj-jeffreys-invariant
 :::
 
 ::: example ex:conj-jeffreys-cases (Ba tiên nghiệm Jeffreys)

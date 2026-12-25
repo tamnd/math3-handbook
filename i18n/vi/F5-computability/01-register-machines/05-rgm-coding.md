@@ -1,7 +1,7 @@
 ---
 title: Mã hóa
 source: content/F5-computability/01-register-machines/05-rgm-coding.md
-source_hash: "28877c2e"
+source_hash: "4cfa18a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ return d - n, n
 Bên trái: điểm $(m, n)$ mang số $\pi(m, n) = T(m + n) + n$ của nó. Đường đi đi lên mỗi đường chéo $m + n = d$ từ $(d, 0)$ tới $(0, d)$ rồi nhảy tới $(d + 1, 0)$; điểm thứ $z$ của đường đi là cặp có số $z$. Bên phải: chương trình UnpairFst giữ điểm trong $R_0$ và $R_2$ và đi $z$ bước của đường đi, mỗi bước cho một đơn vị của $R_1$.
 :::
 
-::: theorem thm:rgm-pairing-computable (Phép ghép cặp là tính được)
+::: theorem thm:rgm-pairing-computable (Phép ghép cặp là tính được) {lean="none: chứng minh cần các chương trình nhân và chia, mà thư viện này chưa phát biểu"}
 Phép ghép cặp $\pi \colon \mathbb{N}^2 \to \mathbb{N}$ và các thành phần $\pi_1, \pi_2 \colon \mathbb{N} \to \mathbb{N}$ của nó là các hàm tính được.
 :::
 
@@ -59,7 +59,7 @@ Mathlib có một phép ghép cặp khác, `Nat.pair`, với `Nat.pair 3 5 = 28`
 
 F2 đã mã hóa dãy $(a_1, \dots, a_k)$ bằng số $p_1^{a_1 + 1} \cdots p_k^{a_k + 1}$, với $p_i$ là số nguyên tố thứ $i$ (@def:inc-godel-number). Mã đó là đơn ánh, nhưng phần lớn các số không là mã của dãy nào: chỉ có $27$ trong các số từ $0$ tới $200$ là mã. Chương này mã hóa các dãy bằng phép ghép cặp, và mọi số trở thành mã của đúng một dãy.
 
-::: theorem thm:rgm-sequence-coding (Mã hóa dãy)
+::: theorem thm:rgm-sequence-coding (Mã hóa dãy) {lean="none: chứng minh cần phép ghép cặp tính được, mà thư viện này chưa phát biểu"}
 Định nghĩa mã của một dãy hữu hạn các số tự nhiên bởi
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, a_2, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)) \quad (k \ge 1). $$
 1. Ánh xạ $\operatorname{code}$ là một song ánh từ tập các dãy hữu hạn các số tự nhiên lên $\mathbb{N}$.
@@ -97,6 +97,9 @@ Cho $b \ge 1$.
 ::: proof
 1 và 2. Với $z > 0$, chữ cái cuối $c$ của một xâu có mã $z$ thỏa mãn $c \equiv z \pmod b$ và $1 \le c \le b$, và chỉ có $c = ((z - 1) \bmod b) + 1$ thỏa mãn điều đó. Phần còn lại có mã $(z - c)/b < z$. Quy nạp mạnh theo $z$, như trong @thm:rgm-sequence-coding, cho đúng một xâu với mỗi mã. Việc thêm $c$ vào cuối nhân giá trị của các chữ số phía trước với $b$ và cộng thêm $c$.
 3. Các hàm của phần 2 dùng $\bmod$, phép chia, phép trừ, phép nhân và phép cộng, các phép này tính được theo @prop:rgm-div và các chương trình trước nó, và @prop:rgm-macro hợp chúng lại. Độ dài đếm số lần có thể bỏ chữ cái cuối trước khi tới $0$. Phép ghép nối của $u$ và $v$ có mã $\operatorname{str}_b(u) \cdot b^{|v|} + \operatorname{str}_b(v)$, một tích, một lũy thừa và một tổng.
+:::
+
+::: lean prop:rgm-strings
 :::
 
 Vậy, theo định nghĩa, một hàm từ các xâu tới các xâu là tính được khi hàm tương ứng trên các mã là tính được. Theo phần 3, việc chọn mã không quan trọng: việc chuyển giữa hai mã như vậy tự nó là tính được. Với $b = 1$, mã của một xâu là độ dài của nó, và xâu $1^x$ là biểu diễn một ngôi của $x$, đầu vào của các máy Turing ở Chương 2.

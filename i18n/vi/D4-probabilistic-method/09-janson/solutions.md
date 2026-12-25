@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D4-probabilistic-method/09-janson/solutions.md
-source_hash: "de279cd6"
+source_hash: "dcc692f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,12 @@ reviewed_by: ""
 
 ::: answer chk:jsn-poisson
 1. Ta có $S_1 = 1$, $S_2 = 1/4$ và $\mathbb{P}(X = 0) = 1/4$. Với $t = 0$, @eq:jsn-bonferroni trở thành $1 - 1 \le 1/4 \le 1$.
-2. Chu trình $C_4$ cân bằng chặt, với $v = e = 4$ và $a_H = 8$. Vậy $p = c/n$ và $\lambda = c^4/8$, và $\lambda = 1$ khi $c = 8^{1/4} \approx 1.682$.
-3. Đồ thị $H$ đó không cân bằng chặt: $K_4$ của nó có mật độ $3/2 > 4/3$. Hai bản sao có chung $K_4$ cho $K_2 = K_4$, với $v_{K_2} = 4$ và $e_{K_2} = 6$, và độ thay đổi của $\varphi$ là $-4 + \frac34 \cdot 6 = \frac12 > 0$. Vậy $\varphi(F) < 0$ không còn đúng, và tổng $S''_2$ không nhất thiết dần tới $0$.
+2. Chu trình $C_4$ cân bằng ngặt, với $v = e = 4$ và $a_H = 8$. Vậy $p = c/n$ và $\lambda = c^4/8$, và $\lambda = 1$ khi $c = 8^{1/4} \approx 1.682$.
+3. Đồ thị $H$ đó không cân bằng ngặt: $K_4$ của nó có mật độ $3/2 > 4/3$. Hai bản sao có chung $K_4$ cho $K_2 = K_4$, với $v_{K_2} = 4$ và $e_{K_2} = 6$, và độ thay đổi của $\varphi$ là $-4 + \frac34 \cdot 6 = \frac12 > 0$. Vậy $\varphi(F) < 0$ không còn đúng, và tổng $S''_2$ không nhất thiết dần tới $0$.
 :::
 
 ::: answer chk:jsn-clique
-1. Dạng mở rộng, $e^{-\mu^2/(2\Delta)}$, vì nó nhỏ hơn $e^{-\mu + \Delta/2}$ khi $\Delta \ge \mu$.
+1. Dạng mở rộng, $e^{-\mu^2/(2\Delta)}$, vì nó không lớn hơn $e^{-\mu + \Delta/2}$ khi $\Delta \ge \mu$.
 2. Đồ thị bù chứa một cặp khi và chỉ khi $G(n, 1/2)$ không chứa cặp đó. Vậy nó chứa mỗi cặp với xác suất $1/2$, một cách độc lập, và đây là phân phối của $G(n, 1/2)$.
 3. Theo @eq:smm-clique-ratio, trung bình $f$ tăng lên hơn $n/(32 \log_2 n)$ lần sau mỗi bước đi xuống từ $k_0$. Vậy $\mu = f(k_0 - 3)$ lớn hơn $n^3/(32 \log_2 n)^3$, trong khi $f(k_0)$ có thể gần $1$. Cả $\mu$ và $\mu^2/\Delta$ đều đi vào số mũ.
 :::
@@ -61,7 +61,7 @@ Ta có $\mu = 1140 \cdot 0.001 = 1.14$ và $\Delta = 3 \cdot 17 \cdot 0.01 \cdot
 :::
 
 ::: solution exr:jsn-k0-1000
-Ta có $f(15) \approx 16.96$ và $f(16) \approx 0.0319$, nên $k_0 = 15$, như trong Chương 3. Ở đây $2 \log_2 1000 + 1 \approx 20.93$ và $20.93^8 \approx 3.68 \cdot 10^{10}$, nên số mũ là $10^6 / (2.21 \cdot 10^{11}) \approx 4.5 \cdot 10^{-6}$. Cận xấp xỉ $0.999995$ và không cho thông tin gì tại $n = 1000$. Định lý là một khẳng định cho $n$ lớn. Các tổng chính xác của @fig:jsn-tail cho các cận tốt hơn nhiều ở những kích thước này.
+Ta có $f(15) \approx 16.96$ và $f(16) \approx 0.0319$, nên $k_0 = 15$, như trong Chương 3. Ở đây $2 \log_2 1000 + 1 \approx 20.93$ và $20.93^8 \approx 3.68 \cdot 10^{10}$, nên số mũ là $-10^6 / (2.21 \cdot 10^{11}) \approx -4.5 \cdot 10^{-6}$. Cận xấp xỉ $0.999995$ và không cho thông tin gì tại $n = 1000$. Định lý là một khẳng định cho $n$ lớn. Các tổng chính xác của @fig:jsn-tail cho các cận tốt hơn nhiều ở những kích thước này.
 :::
 
 ::: solution exr:jsn-k4-pairs

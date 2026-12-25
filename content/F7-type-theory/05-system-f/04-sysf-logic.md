@@ -32,6 +32,9 @@ Choose the bound $X$ not free in $\Gamma$, $A$, $B$, $C$, $M$ and $N$. In part 1
 For the reductions of $\wedge$ and $\vee$, see @sec:sysf-encodings. For $\exists$, the term $(\Lambda X.\lambda k.k\,[B]\,M)\,[C]\,(\Lambda Y.\lambda y{:}A.N)$ takes a $\beta\forall$-step and a $\beta$-step to $(\Lambda Y.\lambda y{:}A.N)\,[B]\,M$, then a $\beta\forall$-step and a $\beta$-step to $N[Y := B][y := M]$.
 :::
 
+::: lean prop:sysf-connectives
+:::
+
 The definitions give the rules and their detour reductions, but not every equation that a product type could have. For a variable $p$ of the type $A \wedge B$, the pair of $\mathrm{fst}\,p$ and $\mathrm{snd}\,p$ has the normal form $\Lambda X.\lambda k.k\,(p\,[A]\,(\lambda a.\lambda b.a))\,(p\,[B]\,(\lambda a.\lambda b.b))$, with the types of $k$, $a$ and $b$ left out. This is not $p$, so by @thm:sysf-church-rosser it is not $\beta$-equal to $p$.
 
 The formula $\bot = \forall X.X$ says that every proposition holds. A closed normal term of it would be $\Lambda X.N$ with $\vdash N : X$ and $N$ closed and normal, so $N$ would be a $\lambda$ or a $\Lambda$, and neither has the type $X$. So $\bot$ has no closed normal term. Once Chapter 6 shows that every term has a normal form, this gives the consistency of second-order propositional logic, as @prop:cuho-consistency did for the logic of Chapter 3.

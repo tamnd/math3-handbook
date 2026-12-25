@@ -1,0 +1,9 @@
+title: Đặc trưng Dirichlet và hàm L
+budget: 34
+concepts: [principal-character, induced-dirichlet-character, primitive-dirichlet-character, conductor-dirichlet-character, real-dirichlet-character, gauss-sum-character, polya-vinogradov-inequality, hurwitz-zeta-function, root-number-character]
+figures: [t3-anch-opening, t3-anch-table, t3-anch-orthogonality, t3-anch-conductor, t3-anch-gauss-sum, t3-anch-polya-vinogradov, t3-anch-hurwitz, t3-anch-strip, t3-anch-real-line]
+sources: [davenport2000, davenportheilbronn1936, dirichlet1837, gauss1801, gauss1811, hurwitz1882, iwanieckowalski2004, mathlib2026, montgomeryvaughan2007, polya1918, schur1918, titchmarsh1986]
+source: content/T3-analytic-number-theory/04-characters-l-functions/chapter.yaml
+source_hash: "8762280e"
+translator: agent
+reviewed_by: ""

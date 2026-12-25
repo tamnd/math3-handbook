@@ -12,6 +12,9 @@ $$ a \circ \eta_X = 1_X , \qquad a \circ \mu_X = a \circ T(a) . $$
 A morphism of algebras $f \colon (X, a) \to (Y, b)$ is a morphism $f \colon X \to Y$ with $f \circ a = b \circ T(f)$.
 :::
 
+::: lean def:mnd-algebra
+:::
+
 The first law says that evaluating a single element gives back the element. The second says that we can evaluate a nested expression in two ways: flatten it with $\mu_X$ and then evaluate, or evaluate the inner expressions and then the outer one. @fig:mnd-algebra traces both laws for the sum on $\mathbb{Z}/3\mathbb{Z}$.
 
 ::: figure fig:mnd-algebra {fig=f6-mnd-algebra width=0.95}
@@ -39,6 +42,9 @@ For $n \ge 1$, take $L = [[x_1, \dots, x_{n-1}], [x_n]]$. The law gives $a([x_1,
 Let $f \colon (X, a) \to (Y, b)$ be a morphism of algebras. The equation $f \circ a = b \circ T(f)$ at $[\,]$ and at $[x, y]$ gives $f(e) = e$ and $f(x y) = f(x) f(y)$. Conversely, a monoid homomorphism preserves products of $n$ elements, so $f(a(w)) = b(T(f)(w))$ for each list $w$.
 :::
 
+::: lean thm:mnd-list-monoids
+:::
+
 So the category of algebras for the list monad is the category $\mathsf{Mon}$ of monoids, up to an isomorphism of categories. Three instances follow.
 
 1. $\mathbb{Z}/3\mathbb{Z}$ under addition gives the structure map of @fig:mnd-algebra.
@@ -51,7 +57,7 @@ For the power set monad, the associative law of an algebra $a \colon \mathcal{P}
 $$ a\Bigl(\bigcup \mathcal{A}\Bigr) = a(\{a(A) : A \in \mathcal{A}\}) $$
 for each set $\mathcal{A}$ of subsets of $X$. The unit law reads $a(\{x\}) = x$.
 
-::: proposition prop:mnd-power-set-algebras (Power set algebras are complete lattices)
+::: proposition prop:mnd-power-set-algebras (Power set algebras are complete lattices) {lean="none: the order from the algebra map, the least upper bounds, the converse and the morphisms each need a separate argument with the associative law on families of sets, over 150 lines in all"}
 Let $(X, a)$ be an algebra for the power set monad. Put $x \le y$ when $a(\{x, y\}) = y$. Then $\le$ is a partial order on $X$, and $a(A)$ is the least upper bound of $A$, so $X$ is a complete lattice. Conversely, each complete lattice with $a(A) = \sup A$ is an algebra. The morphisms of algebras are the maps that preserve all least upper bounds.
 :::
 
@@ -79,6 +85,9 @@ For a monad on finite sets, the package `monad` lists the algebras on $\{0, \dot
 3. | compute the table of $T(a) \colon T(T(X)) \to T(X)$
 4. | if $a(\mu_X(s)) = a(T(a)(s))$ for each $s \in T(T(X))$, record $a$
 5. return the recorded maps
+:::
+
+::: lean alg:mnd-algebras
 :::
 
 There are at most $n^{t - n}$ choices in step 2, and each costs $O(|T(T(X))|)$ steps. For the maybe monad on $3$ points this finds the $3$ choices of a base point. For the power set monad on $2$ points it finds the $2$ orders of the set as a chain. For $\mathbb{Z}/2 \times -$ on $3$ points it finds the $4$ actions of $\mathbb{Z}/2$ on a $3$-set. The list monad is infinite, so the function `ListAlgebras` uses the lists of length at most $3$, and on $2$ points it finds the $4$ monoids. Here is the test of step 4.

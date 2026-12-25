@@ -16,6 +16,9 @@ $$ x_{k + 1} = D^{-1} \bigl( (L + U) x_k + b \bigr) , \qquad (x_{k + 1})_i = \fr
 Its iteration matrix is $G_J = D^{-1}(L + U) = I - D^{-1} A$.
 :::
 
+::: lean def:itm-jacobi
+:::
+
 Each new entry uses only the old vector, so all entries can be computed at once. For the model problem, the new value is the mean of the four old neighbours plus $h^{2} f_{ij}/4$:
 
 ```go file=examples/C1/iterative/iterative.go region=jacobi
@@ -58,6 +61,9 @@ $$ \lVert G_J \rVert_\infty = \max_i \sum_{j \ne i} \frac{\lvert a_{ij} \rvert}{
 by strict dominance. Then $\lVert e_k \rVert_\infty = \lVert G_J^{k} e_0 \rVert_\infty \le \lVert G_J \rVert_\infty^{k} \lVert e_0 \rVert_\infty$.
 :::
 
+::: lean thm:itm-jacobi-dominant
+:::
+
 ::: pitfall pit:itm-weak-dominance
 The model problem is not strictly diagonally dominant. At a point with four inner neighbours, $\lvert a_{ii} \rvert = 4/h^{2}$ is equal to the sum of the other entries, and the theorem gives only $\lVert G_J \rVert_\infty = 1$. Jacobi does converge on the model problem, but we need the eigenvalues to see it. Positive definite matrices are no help in general either: Jacobi can diverge on a symmetric positive definite matrix (@exr:itm-jacobi-spd-diverges).
 :::
@@ -72,13 +78,16 @@ $$ (x_{k + 1})_i = \frac{1}{a_{ii}} \Bigl( b_i - \sum_{j < i} a_{ij} (x_{k + 1})
 Its iteration matrix is $G_{GS} = (D - L)^{-1} U$.
 :::
 
+::: lean def:itm-gauss-seidel
+:::
+
 In matrix form, $(D - L) x_{k + 1} = U x_k + b$, a lower triangular system. In practice we overwrite $x$ in place and need only one vector. The result depends on the order of the unknowns. The Go code of the next section with $\omega = 1$ is Gauss-Seidel in the row by row order.
 
 Example: on the $3 \times 3$ system above, Gauss-Seidel gives $x_1 = (0.75, 0.6875, 0.921875)$ and $x_2 = (0.921875, 0.9609375, 0.990234375)$. The error after two steps is about $0.08$, against $0.125$ for Jacobi.
 
 Non-example: Gauss-Seidel is not a symmetric method. For symmetric $A$ its $M = D - L$ is not symmetric, and a sweep in the reverse order gives a different result. A forward sweep followed by a backward sweep is the [symmetric Gauss-Seidel]{.idx} method.
 
-::: proposition prop:itm-gauss-seidel-spd (Gauss-Seidel converges for positive definite matrices)
+::: proposition prop:itm-gauss-seidel-spd (Gauss-Seidel converges for positive definite matrices) {lean="none: the proof needs the energy norm of a positive definite matrix and the spectral radius of a matrix, and it is long"}
 If $A$ is real symmetric positive definite, then $\rho(G_{GS}) < 1$, and the Gauss-Seidel iteration converges for every start.
 :::
 
@@ -96,7 +105,7 @@ The numerator is less than the denominator if and only if $a^{2} < (\delta - a)^
 
 For the model problem we can find both spectral radii exactly, from a property of the row by row order. Give the point $(i, j)$ the [level]{.idx} $s = i + j$. A neighbour that comes before $(i, j)$ in the order, $(i - 1, j)$ or $(i, j - 1)$, has level $s - 1$, and a neighbour that comes after it has level $s + 1$. So $L$ links each level to the one below, and $U$ links it to the one above.
 
-::: proposition prop:itm-model-rates (Jacobi and Gauss-Seidel on the model problem)
+::: proposition prop:itm-model-rates (Jacobi and Gauss-Seidel on the model problem) {lean="none: the proof needs all the eigenvalues of the model problem, and this library has only some of them"}
 For the model problem with $h = 1/(m + 1)$, in the row by row order,
 $$ \rho(G_J) = \cos \pi h , \qquad \rho(G_{GS}) = \cos^{2} \pi h . $$
 More precisely, every nonzero eigenvalue of $G_{GS}$ is the square of an eigenvalue of $G_J$.

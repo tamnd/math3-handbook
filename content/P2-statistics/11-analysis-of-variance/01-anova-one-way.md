@@ -14,6 +14,9 @@ $$ Y_{ij} = \mu + \alpha_i + \varepsilon_{ij} , \qquad i = 1, \ldots, k , \quad 
 where the errors $\varepsilon_{ij}$ are independent $\mathcal{N}(0, \sigma^2)$, and the parameters satisfy the side condition $\sum_i n_i\alpha_i = 0$. The number $\alpha_i$ is the **treatment effect** of group $i$, and $\mu_i = \mu + \alpha_i$ is the mean of group $i$.
 :::
 
+::: lean def:anova-one-way-model
+:::
+
 The group means $\mu_1, \ldots, \mu_k$ are $k$ free numbers. The model writes them with $k + 1$ parameters, so one condition is needed to fix $\mu$ and the $\alpha_i$. With the side condition, $\mu = \frac1N\sum_i n_i\mu_i$ is the weighted mean of the group means, and $\alpha_i = \mu_i - \mu$. The model assumes that the groups differ only in their means: the variance $\sigma^2$ is the same in all groups. @sec:anova-assumptions checks this.
 
 The question of Lan is the null hypothesis

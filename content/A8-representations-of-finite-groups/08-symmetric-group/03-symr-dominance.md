@@ -10,6 +10,9 @@ $$ \mu_1 + \dots + \mu_i \ge \lambda_1 + \dots + \lambda_i \qquad \text{for all 
 This relation is the **dominance order**. We write $\mu \triangleright \lambda$ when $\mu \trianglerighteq \lambda$ and $\mu \ne \lambda$.
 :::
 
+::: lean def:symr-dominance
+:::
+
 The relation is reflexive and transitive. It is antisymmetric, since the partial sums determine the parts. So it is a partial order. The partition $(n)$ dominates all the others, and all the others dominate $(1^n)$. For $n \le 5$ any two partitions are comparable, but for $n = 6$ the partial sums of $(4, 1, 1)$ are $4, 5, 6$ and those of $(3, 3)$ are $3, 6, 6$. Neither dominates the other. The same holds for $(4, 1^{n - 4})$ and $(3, 3, 1^{n - 6})$, so the order is not total for $n \ge 6$. @fig:symr-dominance shows the order on the $11$ partitions of $6$.
 
 ::: figure fig:symr-dominance {fig=a8-symr-dominance width=0.95}
@@ -18,7 +21,7 @@ The Hasse diagram of the dominance order on the partitions of $6$, with $(6)$ on
 
 The lexicographic order extends the dominance order. Indeed, let $\mu \triangleright \lambda$, and let $i$ be the first index with $\mu_i \ne \lambda_i$. The partial sums agree before $i$, and $\mu_1 + \dots + \mu_i \ge \lambda_1 + \dots + \lambda_i$, so $\mu_i > \lambda_i$. The symmetry of @fig:symr-dominance is the next result.
 
-::: proposition prop:symr-dominance-transpose (Dominance and conjugation)
+::: proposition prop:symr-dominance-transpose (Dominance and conjugation) {lean="none: the statement is a combinatorial fact about partitions and fillings, whose proof is long and left to a later pass"}
 Let $\lambda$ and $\mu$ be partitions of $n$. Then $\mu \trianglerighteq \lambda$ exactly when $\lambda' \trianglerighteq \mu'$.
 :::
 
@@ -32,7 +35,7 @@ and the same holds for $\mu$. If $\mu \trianglerighteq \lambda$, then $\Lambda_r
 
 The lemma that drives the whole chapter compares two fillings. @fig:symr-row-column shows the case where it applies.
 
-::: lemma lem:symr-row-column (Rows against columns)
+::: lemma lem:symr-row-column (Rows against columns) {lean="none: the statement is a combinatorial fact about partitions and fillings, whose proof is long and left to a later pass"}
 Let $t$ be a filling of $\lambda$ and $s$ a filling of $\mu$, both with the numbers $1, \dots, n$. Suppose that two numbers in the same row of $t$ never lie in the same column of $s$.
 
 1. Then $\mu \trianglerighteq \lambda$.

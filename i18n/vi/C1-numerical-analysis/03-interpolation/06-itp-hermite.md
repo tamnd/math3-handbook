@@ -1,7 +1,7 @@
 ---
 title: Nội suy Hermite
 source: content/C1-numerical-analysis/03-interpolation/06-itp-hermite.md
-source_hash: "7092e347"
+source_hash: "f1b1879c"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,9 +15,12 @@ Cho $x_0, \dots, x_n$ phân biệt và cho $f_j$ và $f'_j$ là các số đã c
 $$ p(x_j) = f_j \quad \text{và} \quad p'(x_j) = f'_j , \qquad j = 0, \dots, n . $$ {#eq:itp-hermite}
 :::
 
+::: lean def:itp-hermite
+:::
+
 Có $2n + 2$ điều kiện và $\dim \mathcal{P}_{2n + 1} = 2n + 2$. Định lý sau cho sự tồn tại, tính duy nhất và sai số cùng một lúc.
 
-::: theorem thm:itp-hermite (Nội suy Hermite)
+::: theorem thm:itp-hermite (Nội suy Hermite) {lean="none: Mathlib không có nội suy Hermite, và công thức sai số cần định lý Rolle 2n + 2 lần"}
 Bài toán @eq:itp-hermite có đúng một nghiệm. Nếu $f_j = f(x_j)$ và $f'_j = f'(x_j)$ với $f \in C^{2n + 2}[a, b]$, thì với mỗi $x \in [a, b]$ có một $\xi$ trong khoảng nhỏ nhất chứa $x$ và các nút, với
 $$ f(x) - p(x) = \frac{f^{(2n + 2)}(\xi)}{(2n + 2)!} \, \ell(x)^2 . $$ {#eq:itp-hermite-error}
 :::

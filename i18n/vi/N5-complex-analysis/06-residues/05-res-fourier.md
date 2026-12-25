@@ -1,7 +1,7 @@
 ---
 title: Tích phân Fourier
 source: content/N5-complex-analysis/06-residues/05-res-fourier.md
-source_hash: "bc4b5785"
+source_hash: "ed79a0e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \Big| \int_{S_R} f(z) e^{iaz} \, dz \Big| \le \frac{\pi}{a} M(R) . $$ {#eq:re
 Trên $S_R$, $z = R e^{i\theta}$, $|e^{iaz}| = e^{-aR \sin \theta}$ và $|dz| = R \, d\theta$. Hàm dưới dấu tích phân đối xứng qua $\theta = \frac{\pi}{2}$. Theo @lem:cint-modulus-integral và @eq:res-sine-chord,
 $$ \Big| \int_{S_R} f(z) e^{iaz} \, dz \Big| \le M(R) \, 2 \int_0^{\pi/2} e^{-aR \sin \theta} R \, d\theta \le 2 M(R) \int_0^{\pi/2} e^{-2aR\theta/\pi} R \, d\theta = \frac{\pi}{a} M(R) \big( 1 - e^{-aR} \big) . $$
 Nhân tử cuối cùng nhỏ hơn $1$.
+:::
+
+::: lean thm:res-jordan-lemma
 :::
 
 Đây là **bổ đề Jordan**. Ước lượng theo độ dài cho cận $\pi R M(R)$, và bổ đề Jordan bỏ đi nhân tử $R$. Lý do là $e^{iaz}$ nhỏ trên phần lớn cung, và chỉ có môđun gần $1$ ở gần hai đầu của cung.
@@ -58,9 +61,12 @@ Cho $f$ có một cực điểm đơn tại $c$ với thặng dư $b$, và đặ
 Gần $c$, $f(z) = \frac{b}{z - c} + g(z)$ với $g$ chỉnh hình, nên $|g| \le K$ trên một đĩa nhỏ quanh $c$. Số hạng thứ nhất cho $\int_0^\pi \frac{b}{\varepsilon e^{it}} \, i \varepsilon e^{it} \, dt = \pi i b$. Số hạng thứ hai cho nhiều nhất là $\pi \varepsilon K$, theo ước lượng theo độ dài.
 :::
 
+::: lean lem:res-small-arc
+:::
+
 Một nửa đường tròn thu được một nửa thặng dư. @exr:res-small-arc xử lý các cung với các góc khác.
 
-::: proposition prop:res-dirichlet-integral (Tích phân Dirichlet)
+::: proposition prop:res-dirichlet-integral (Tích phân Dirichlet) {lean="none: the Dirichlet integral is not in Mathlib; the proof with an indented contour is long"}
 $$ \int_0^\infty \frac{\sin x}{x} \, dx = \lim_{R \to \infty} \int_0^R \frac{\sin x}{x} \, dx = \frac{\pi}{2} . $$
 :::
 

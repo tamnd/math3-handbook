@@ -1,7 +1,7 @@
 ---
 title: "Tính tham số"
 source: content/F7-type-theory/05-system-f/06-sysf-parametricity.md
-source_hash: "db24aabe"
+source_hash: "daee767f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Một môi trường $\rho$ gán cho mỗi biến kiểu $X$ của một tập h
 3. $(f, g) \in [\![\forall X.A]\!]\rho$ nếu $(f\,[B], g\,[C]) \in [\![A]\!]\rho[X \mapsto R]$ với mọi kiểu đóng $B$, $C$ và mọi quan hệ $R : B \leftrightarrow C$.
 
 Ở đây $\rho[X \mapsto R]$ là $\rho$ với $X$ được gửi tới $B$, $C$ và $R$. Với một kiểu đóng $A$, ta viết $[\![A]\!]$ cho $[\![A]\!]\rho$ với $\rho$ bất kỳ.
+:::
+
+::: lean def:sysf-relation
 :::
 
 Điều 3 nói rằng các hạng thức đa hình có quan hệ với nhau cho các thể hiện có quan hệ với nhau ở hai kiểu bất kỳ, với mọi quan hệ giữa chúng. @fig:sysf-relation vẽ điều 2 cho kiểu $X \to X$.
@@ -42,11 +45,14 @@ Mỗi phần được chứng minh bằng quy nạp theo $A$.
 3. Với $A = X$, cả hai vế đều là $[\![B]\!]\rho$, và với một biến khác, cả hai vế đều là giá trị của nó. Trường hợp của $\to$ suy ra từ giả thiết quy nạp. Với $A = \forall Y.D$, đổi tên $Y$ để $Y \ne X$, $Y \notin \operatorname{dom}(\rho)$ và $Y \notin \operatorname{FTV}(B)$. Khi đó $A[X := B] = \forall Y.D[X := B]$, và với mỗi $R$, giả thiết quy nạp cho $[\![D[X := B]]\!]\rho[Y \mapsto R] = [\![D]\!]\rho[Y \mapsto R][X \mapsto [\![B]\!]\rho[Y \mapsto R]]$. Theo phần 2, $[\![B]\!]\rho[Y \mapsto R] = [\![B]\!]\rho$, và hai phép cập nhật giao hoán vì $X \ne Y$.
 :::
 
+::: lean lem:sysf-relation
+:::
+
 ## Định lý trừu tượng hóa
 
 Với một hạng thức $M$ có $\operatorname{FTV}(M) \subseteq \operatorname{dom}(\rho)$, gọi $\rho_1 M$ và $\rho_2 M$ là $M$ với $\rho_1 X$ và $\rho_2 X$ được đặt vào chỗ mỗi $X$ tự do trong các kiểu của nó.
 
-::: theorem thm:sysf-abstraction (Định lý trừu tượng hóa)
+::: theorem thm:sysf-abstraction (Định lý trừu tượng hóa) {lean="none: chứng minh bằng quy nạp theo phép định kiểu, với các phép thế đóng cho kiểu và hạng thức, là dài"}
 Cho $x_1 : C_1, \dots, x_k : C_k \vdash M : A$, cho $\rho$ là một môi trường có miền chứa các biến kiểu tự do của $M$, $A$ và các $C_i$, và cho $(a_i, b_i) \in [\![C_i]\!]\rho$ với mỗi $i$. Viết $\vec{x} := \vec{a}$ cho phép thế mỗi $a_i$ vào $x_i$, và đặt $M_1 = (\rho_1 M)[\vec{x} := \vec{a}]$ và $M_2 = (\rho_2 M)[\vec{x} := \vec{b}]$. Khi đó $(M_1, M_2) \in [\![A]\!]\rho$. Nói riêng, $(M, M) \in [\![A]\!]$ với mọi hạng thức đóng $M$ có một kiểu đóng $A$.
 :::
 
@@ -68,7 +74,7 @@ Nếu $M = P\,[B]$ với $P : \forall X.D$ và $A = D[X := B]$, giả thiết qu
 
 Định lý trừu tượng hóa cho các sự kiện về một hạng thức đóng từ kiểu của nó, mà không cần nhìn vào hạng thức. Wadler gọi chúng là các **định lý miễn phí** [@wadler1989b].
 
-::: theorem thm:sysf-identity (Hàm đồng nhất)
+::: theorem thm:sysf-identity (Hàm đồng nhất) {lean="none: chứng minh cần định lý trừu tượng hóa, mà Lean chưa có"}
 Nếu $\vdash M : \forall X.X \to X$ thì $M\,[B]\,b =_\beta b$ với mọi kiểu đóng $B$ và mọi hạng thức đóng $b$ có kiểu $B$.
 :::
 
@@ -80,7 +86,7 @@ Với tính chuẩn hóa của Chương 6, có một chứng minh thứ hai từ
 
 Một hạng thức $r$ có kiểu $\forall X.\mathrm{List}\,X \to \mathrm{List}\,X$ sắp xếp lại các danh sách mà không nhìn vào các phần tử của chúng: nó có thể bỏ, sao chép hoặc đổi thứ tự chúng, nhưng nó làm điều đó theo cùng một cách ở mọi kiểu. Vậy nó giao hoán với $\mathrm{map}$. Với các hạng thức đóng $b_1, \dots, b_n$ có kiểu $B$, danh sách chuẩn $[b_1, \dots, b_n]_B$ là $\mathrm{cons}\,[B]\,b_1\,(\cdots (\mathrm{cons}\,[B]\,b_n\,(\mathrm{nil}\,[B])) \cdots)$.
 
-::: proposition prop:sysf-map (Định lý miễn phí của danh sách)
+::: proposition prop:sysf-map (Định lý miễn phí của danh sách) {lean="none: chứng minh cần định lý trừu tượng hóa, mà Lean chưa có"}
 Cho $\vdash r : \forall X.\mathrm{List}\,X \to \mathrm{List}\,X$, cho $f$ là một hạng thức đóng có kiểu $B \to C$, và cho $l = [b_1, \dots, b_n]_B$ và $l' = [f\,b_1, \dots, f\,b_n]_C$. Khi đó
 $$ \mathrm{map}\,[B]\,[C]\,f\,(r\,[B]\,l) =_\beta r\,[C]\,l'\,[\mathrm{List}\,C]\,(\mathrm{cons}\,[C])\,(\mathrm{nil}\,[C]). $$
 :::

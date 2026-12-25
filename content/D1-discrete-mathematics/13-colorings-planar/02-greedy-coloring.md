@@ -17,6 +17,9 @@ Input: a graph $G$ and an order $v_1, \dots, v_n$ of its vertices.
 4. return $c$
 :::
 
+::: lean alg:greedy-coloring
+:::
+
 The Go version below numbers the vertices and the colors from 0. A vertex of degree $d$ has at most $d$ colored neighbours, so one of the colors $0, \dots, d$ is free, and the slice `used` has $d + 1$ places.
 
 ```go file=examples/D1/coloring/coloring.go region=greedy
@@ -73,6 +76,9 @@ Every graph $G$ has an order of its vertices for which @alg:greedy-coloring uses
 Let $k = \chi(G)$ and fix a coloring $c$ with $k$ colors. Order the vertices so that all vertices of color 1 under $c$ come first, then all of color 2, and so on. We prove that greedy gives each vertex $v$ a color at most $c(v)$. Suppose this holds for all vertices before $v$, and let $c(v) = j$. The neighbours of $v$ colored before $v$ have $c$-colors less than $j$, since the class of $v$ is an independent set. By the assumption, greedy gave them colors in $\{1, \dots, j - 1\}$. So at most $j - 1$ colors are blocked for $v$, and the least free color is at most $j$. Thus greedy uses at most $k$ colors, and it cannot use fewer, since $k = \chi(G)$.
 :::
 
+::: lean prop:col-good-order
+:::
+
 The proof does not help in practice, since it starts from a best coloring, and no fast method is known that finds the chromatic number of every graph. We can only try orders that tend to work well.
 
 ## The Welsh-Powell order
@@ -98,6 +104,9 @@ colors. So $\chi(G)$ is at most this number.
 
 ::: proof
 When $v_i$ is colored, the set $U$ of step 2 has at most $\deg(v_i)$ elements, and also at most $i - 1$ elements, since only $i - 1$ vertices come before $v_i$. So $c(v_i) \le \min(\deg(v_i), i - 1) + 1$, which is the term for $i$ in @eq:col-welsh-powell.
+:::
+
+::: lean prop:col-welsh-powell
 :::
 
 The bound is never worse than $\Delta(G) + 1$, and it is better when few vertices have large degree. For the wheel $W_5$ the degrees are $5, 3, 3, 3, 3, 3$, the terms are $1, 2, 3, 4, 4, 4$, and the bound is 4, which is $\chi(W_5)$. @exr:col-random-orders tries many random orders.

@@ -1,7 +1,7 @@
 ---
 title: Kiểm định mạnh nhất đều
 source: content/P2-statistics/06-hypothesis-tests/04-hyt-ump.md
-source_hash: "fb778134"
+source_hash: "1b99d774"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bổ đề Neyman-Pearson so sánh hai phân phối đơn lẻ. Các giả thuy�
 Cho $\phi$ là một kiểm định ở mức $\alpha$ cho $H_0 : \theta \in \Theta_0$. Kiểm định $\phi$ là một **kiểm định mạnh nhất đều** ở mức $\alpha$ khi $E_\theta \phi(X) \ge E_\theta \psi(X)$ với mọi $\theta \in \Theta_1$ và mọi kiểm định $\psi$ ở mức $\alpha$.
 :::
 
+::: lean def:hyt-ump
+:::
+
 Ta viết tắt là kiểm định UMP. Một kiểm định UMP có lực lớn nhất trong các kiểm định ở mức $\alpha$ tại mỗi điểm của giả thuyết đối. Một kiểm định như vậy không nhất thiết tồn tại; khi nó tồn tại, việc chọn kiểm định đã được giải quyết.
 
 ## Tỉ số hợp lý đơn điệu
@@ -20,6 +23,9 @@ Ta viết tắt là kiểm định UMP. Một kiểm định UMP có lực lớn
 Cho $\Theta \subseteq \mathbb R$. Họ $\{f_\theta : \theta \in \Theta\}$ có **tỉ số hợp lý đơn điệu** theo thống kê $T$ khi, với mọi $\theta < \theta'$, có một hàm không giảm $g$ nhận giá trị trong $[0, \infty]$ sao cho
 $$ \frac{f_{\theta'}(x)}{f_\theta(x)} = g\bigl(T(x)\bigr) $$
 với mọi $x$ mà tại đó $f_\theta(x)$ và $f_{\theta'}(x)$ không đồng thời bằng 0.
+:::
+
+::: lean def:hyt-mlr
 :::
 
 Tỉ số này cho biết $\theta'$ giải thích dữ liệu tốt hơn $\theta$ đến mức nào. Trong một họ có tỉ số hợp lý đơn điệu, một $T$ lớn hơn luôn ủng hộ tham số lớn hơn.
@@ -50,6 +56,9 @@ Trước hết, hàm lực. Kiểm định hằng $\phi \equiv \alpha'$ có kíc
 Tiếp theo, tính chất UMP. Cho $\psi$ là một kiểm định ở mức $\alpha$ cho $H_0$, và cho $\theta_1 > \theta_0$. Khi đó $E_{\theta_0} \psi \le \alpha$, và phần 2 của bổ đề cho cặp $\theta_0$, $\theta_1$ cho $E_{\theta_1} \phi^* \ge E_{\theta_1} \psi$.
 :::
 
+::: lean thm:hyt-karlin-rubin
+:::
+
 Samuel Karlin và Herman Rubin nghiên cứu các họ có tỉ số hợp lý đơn điệu năm 1956, và định lý mang tên họ [@karlin1956]. Giả thiết $g$ hữu hạn tại $c$ chỉ loại bỏ các trường hợp biên, như họ phân phối đều, mà @exr:hyt-uniform-ump xử lý trực tiếp.
 
 Trong một họ mũ, định lý cho kiểm định UMP của một giả thuyết một phía: bác bỏ khi thống kê đủ lớn. Với trung bình của phân phối chuẩn khi $\sigma$ đã biết, đó là kiểm định z của @prop:hyt-power-normal, giờ đây được biết là tốt nhất.
@@ -76,6 +85,9 @@ $$ E_1 \phi^+ - E_1 \phi - k\,(\alpha - E_0 \phi) \le 0 , $$
 vì $E_1 \phi \ge E_1 \phi^+$ và $E_0 \phi \le \alpha$. Vậy $D = 0$ hầu khắp nơi. Tập $\{f_1 = k f_0\}$ là một siêu phẳng $\{\bar x = c\}$, có độ đo 0, nên $\phi = \phi^+$ hầu khắp nơi.
 
 Bây giờ so sánh tại $\mu = -1$. Lực của $\phi^+$ ở đó là $\Phi(-\sqrt n - z_\alpha) < \alpha$. Kiểm định $\phi^-$ bác bỏ khi $\sqrt n \bar X_n < -z_\alpha$ có kích thước $\alpha$ và lực $\Phi(\sqrt n - z_\alpha) > \alpha$ tại $\mu = -1$. Vậy $\phi = \phi^+$ không phải là tốt nhất tại $\mu = -1$, và $\phi$ không phải là một kiểm định UMP.
+:::
+
+::: lean prop:hyt-no-two-sided-ump
 :::
 
 Kiểm định z hai phía thông thường bác bỏ khi $\sqrt n |\bar X_n| > z_{\alpha/2}$. @fig:hyt-two-sided so sánh nó với hai kiểm định một phía. Tại $\delta = \sqrt n \mu = 2.5$, kiểm định phía trên có lực $\Phi(2.5 - 1.645) = 0.804$, và kiểm định hai phía có lực $\Phi(2.5 - 1.960) + \Phi(-2.5 - 1.960) = 0.705$. Kiểm định hai phía trả giá tại mỗi giả thuyết đối cho sự bảo vệ ở phía bên kia.

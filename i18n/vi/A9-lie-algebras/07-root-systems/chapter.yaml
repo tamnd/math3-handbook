@@ -1,0 +1,9 @@
+title: "Hệ nghiệm"
+budget: 36
+concepts: [root-system, root-system-rank, dual-root-system, root-system-base, simple-root, positive-root, weyl-chamber, root-height, root-lattice, irreducible-root-system]
+figures: [a9-rsys-opening, a9-rsys-a2, a9-rsys-b2, a9-rsys-g2, a9-rsys-angles, a9-rsys-regular-vector, a9-rsys-chambers-a2, a9-rsys-chambers-g2, a9-rsys-heights-g2, a9-rsys-a3, a9-rsys-b3]
+sources: [killing1888, killing1888b, bourbaki1968, coxeter1934, hawkins2000, coleman1989, humphreys1972, erdmannwildon2006, serre1966, mathlib2026]
+source: content/A9-lie-algebras/07-root-systems/chapter.yaml
+source_hash: "884b0700"
+translator: agent
+reviewed_by: ""

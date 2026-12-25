@@ -346,7 +346,7 @@ volumes:
     budget: 400
     prerequisites: [F2, G1]
     msc: ["03E"]
-    status: planned
+    status: writing
   - code: F10
     title: Topos Theory
     slug: topos-theory
@@ -589,7 +589,7 @@ volumes:
     budget: 450
     prerequisites: [A6, F6]
     msc: ["18G", "20J", "13D", "18E"]
-    status: planned
+    status: writing
   - code: A11
     title: Algebraic Groups
     slug: algebraic-groups
@@ -886,7 +886,7 @@ volumes:
     budget: 450
     prerequisites: [N4, N8]
     msc: ["35A", "35J", "35K", "35L", "35F"]
-    status: planned
+    status: writing
   - code: N10
     title: Dynamical Systems
     slug: dynamical-systems
@@ -905,7 +905,7 @@ volumes:
     budget: 450
     prerequisites: [N9]
     msc: ["35J", "35B", "46E"]
-    status: planned
+    status: writing
   - code: N12
     title: Spectral Theory
     slug: spectral-theory
@@ -914,7 +914,7 @@ volumes:
     budget: 400
     prerequisites: [N8]
     msc: ["47A", "47B", "81Q", "35P"]
-    status: planned
+    status: writing
   - code: N13
     title: Harmonic Analysis
     slug: harmonic-analysis
@@ -923,7 +923,7 @@ volumes:
     budget: 450
     prerequisites: [N8]
     msc: ["42B", "42A"]
-    status: planned
+    status: writing
   - code: N14
     title: Operator Algebras
     slug: operator-algebras
@@ -950,7 +950,7 @@ volumes:
     budget: 400
     prerequisites: [N10, N7, P3]
     msc: ["37A", "28D"]
-    status: planned
+    status: writing
   - code: N17
     title: Calculus of Variations
     slug: calculus-of-variations
@@ -984,9 +984,9 @@ volumes:
     shelf: N
     level: graduate
     budget: 400
-    prerequisites: [N7, G4]
+    prerequisites: [N11, G4]
     msc: ["28A", "26B", "49Q"]
-    status: planned
+    status: writing
   - code: N21
     title: Optimal Transport
     slug: optimal-transport
@@ -1344,16 +1344,16 @@ volumes:
     budget: 450
     prerequisites: [A7, G1]
     msc: ["14A", "14H", "14N"]
-    status: planned
+    status: writing
   - code: G8
     title: Riemannian Geometry
     slug: riemannian-geometry
     shelf: G
     level: graduate
     budget: 450
-    prerequisites: [G3, G4]
+    prerequisites: [G3, G4, G5]
     msc: ["53C"]
-    status: planned
+    status: writing
   - code: G9
     title: Differential Topology
     slug: differential-topology
@@ -1362,7 +1362,7 @@ volumes:
     budget: 400
     prerequisites: [G4, G5]
     msc: ["57R", "58E"]
-    status: planned
+    status: writing
   - code: G10
     title: Homotopy Theory
     slug: homotopy-theory
@@ -1387,9 +1387,9 @@ volumes:
     shelf: G
     level: graduate
     budget: 450
-    prerequisites: [G4, A9]
+    prerequisites: [G4, G5, A9, N7]
     msc: ["22E", "22C", "17B"]
-    status: planned
+    status: writing
   - code: G13
     title: Schemes
     slug: schemes
@@ -1398,7 +1398,7 @@ volumes:
     budget: 500
     prerequisites: [G7, F6]
     msc: ["14A"]
-    status: planned
+    status: writing
   - code: G14
     title: Cohomology of Schemes
     slug: cohomology-of-schemes
@@ -1432,9 +1432,9 @@ volumes:
     shelf: G
     level: graduate
     budget: 400
-    prerequisites: [G5]
+    prerequisites: [G3, G5, N7]
     msc: ["20F", "57M"]
-    status: planned
+    status: writing
   - code: G18
     title: Low-Dimensional Topology
     slug: low-dimensional-topology
@@ -1698,7 +1698,7 @@ volumes:
     budget: 450
     prerequisites: [T1, A7, N5]
     msc: ["11R"]
-    status: planned
+    status: writing
   - code: T3
     title: Analytic Number Theory
     slug: analytic-number-theory
@@ -1707,7 +1707,7 @@ volumes:
     budget: 450
     prerequisites: [T1, N5]
     msc: ["11M", "11N"]
-    status: planned
+    status: writing
   - code: T4
     title: Elliptic Curves
     slug: elliptic-curves
@@ -1726,7 +1726,7 @@ volumes:
     budget: 400
     prerequisites: [T2, G1]
     msc: ["11S", "12J"]
-    status: planned
+    status: writing
   - code: T6
     title: Class Field Theory
     slug: class-field-theory
@@ -1751,7 +1751,7 @@ volumes:
     shelf: T
     level: graduate
     budget: 350
-    prerequisites: [T2]
+    prerequisites: [T2, N6]
     msc: ["11J"]
     status: planned
   - code: T9
@@ -1947,7 +1947,7 @@ volumes:
     budget: 400
     prerequisites: [D4]
     msc: ["05D", "05C"]
-    status: planned
+    status: writing
   - code: D8
     title: Additive Combinatorics
     slug: additive-combinatorics
@@ -2012,7 +2012,7 @@ volumes:
     budget: 450
     prerequisites: [F5, D4, D12]
     msc: ["68Q", "03D"]
-    status: planned
+    status: writing
   - code: D15
     title: Randomized Algorithms
     slug: randomized-algorithms
@@ -2169,7 +2169,7 @@ volumes:
     budget: 400
     prerequisites: [P1, N3]
     msc: ["94A", "62B"]
-    status: planned
+    status: writing
   - code: P6
     title: Stochastic Calculus
     slug: stochastic-calculus
@@ -2196,7 +2196,7 @@ volumes:
     budget: 400
     prerequisites: [P3, N7]
     msc: ["60E", "60B", "60G"]
-    status: planned
+    status: writing
   - code: P9
     title: Random Matrices
     slug: random-matrices
@@ -2343,9 +2343,9 @@ volumes:
     level: undergraduate
     year: 4
     budget: 350
-    prerequisites: [N8, C3]
+    prerequisites: [N8, C3, P1, C4]
     msc: ["94A", "42C", "65T"]
-    status: planned
+    status: writing
   - code: C7
     title: Combinatorial Optimization
     slug: combinatorial-optimization
@@ -2374,7 +2374,7 @@ volumes:
     budget: 400
     prerequisites: [T4, P1]
     msc: ["94A", "11T", "68P"]
-    status: planned
+    status: writing
   - code: C10
     title: Numerical PDE
     slug: numerical-pde

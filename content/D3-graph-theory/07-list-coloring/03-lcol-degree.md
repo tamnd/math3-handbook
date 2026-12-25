@@ -8,7 +8,7 @@ Greedy coloring needs a list of size $d(v) + 1$ at each vertex $v$. When is a li
 
 A graph $G$ is [degree-choosable]{.idx} if $G$ is $L$-colorable for every list assignment $L$ with $|L(v)| \ge d(v)$ for all $v$. The first result says that one vertex with a longer list is enough.
 
-::: lemma lem:lcol-slack (One long list is enough)
+::: lemma lem:lcol-slack (One long list is enough) {lean="none: Mathlib has no list coloring; the induction is long"}
 Let $G$ be a connected graph, and let $L$ be a list assignment with $|L(v)| \ge d(v)$ for all $v$ and $|L(r)| > d(r)$ for some vertex $r$. Then $G$ is $L$-colorable.
 :::
 
@@ -22,7 +22,7 @@ This is the proof of @prop:col-brooks-nonregular in D1, with lists in place of t
 
 Two kinds of graphs are not degree-choosable. In the complete graph $K_n$ the lists $\{1, \dots, n - 1\}$ have size $d(v) = n - 1$, and $K_n$ has no coloring with $n - 1$ colors. In an odd cycle the lists $\{1, 2\}$ have size $d(v) = 2$, and an odd cycle is not 2-colorable. Recall from Chapter 5 that a Gallai tree is a connected graph in which every block is complete or an odd cycle.
 
-::: theorem thm:lcol-degree-choosable (Degree-choosable graphs)
+::: theorem thm:lcol-degree-choosable (Degree-choosable graphs) {lean="none: needs Gallai trees and list coloring; the proof is long"}
 A connected graph is degree-choosable if and only if it is not a Gallai tree. In particular, a 2-connected graph that is neither complete nor an odd cycle is degree-choosable.
 :::
 
@@ -38,7 +38,7 @@ Suppose next that $L(u) = L(v)$ for every edge $uv$. Since $G$ is connected, all
 
 The proof splits along the lists. Lists that differ along some edge give a vertex with room to spare. Lists that agree everywhere are a single palette, and Brooks's theorem takes over. The list form of Brooks's theorem follows from the theorem.
 
-::: corollary cor:lcol-list-brooks (Brooks's theorem for lists)
+::: corollary cor:lcol-list-brooks (Brooks's theorem for lists) {lean="none: rests on thm:lcol-degree-choosable"}
 Let $G$ be a connected graph that is neither complete nor an odd cycle. Then $\operatorname{ch}(G) \le \Delta(G)$.
 :::
 

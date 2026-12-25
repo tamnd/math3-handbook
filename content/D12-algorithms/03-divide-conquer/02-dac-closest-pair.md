@@ -10,6 +10,9 @@ An air traffic controller watches $n$ aircraft on a map and wants the two that a
 The **closest pair problem** is: given $n \ge 2$ points $p_1, \dots, p_n$ in the plane, find the smallest distance $\delta = \min_{i < j} |p_i - p_j|$ and a pair that attains it.
 :::
 
+::: lean def:dac-closest-pair
+:::
+
 The points may repeat, and then $\delta = 0$. Each step of the word RAM here handles one real coordinate. The algorithm sorts the points by $x$ once, before the first call. Each call then gets its points sorted by $x$, and returns them sorted by $y$, as merge sort does.
 
 Let the $n$ points of a call be sorted by $x$. Put the first $m = \lfloor n/2 \rfloor$ points into the left half $P_L$ and the others into the right half $P_R$, and let $x_m$ be the $x$ of the first point of $P_R$. Each point of $P_L$ has $x \le x_m$, and each point of $P_R$ has $x \ge x_m$. Two calls give the smallest distances $\delta_L$ in $P_L$ and $\delta_R$ in $P_R$. Let $\delta = \min(\delta_L, \delta_R)$. A pair at a distance less than $\delta$ must have one point in each half. Both of its points then lie in the strip $|x - x_m| < \delta$, since their $x$ differ by less than $\delta$ and lie on both sides of $x_m$. @fig:dac-closest-pair shows the strip.
@@ -20,7 +23,7 @@ The split of 24 points at the dashed line $x = x_m$, with the smallest distances
 
 In the worst case the strip holds all $n$ points, so a test of all its pairs takes $\Theta(n^2)$ steps again. The next proposition removes most of these tests.
 
-::: proposition prop:dac-strip (Seven points in the strip)
+::: proposition prop:dac-strip (Seven points in the strip) {lean="none: the proof packs points into squares of the strip, and it is long"}
 Let the points of the strip be sorted by $y$, and let $p$ be one of them. At most seven points that come after $p$ in this order have a $y$ less than $y_p + \delta$.
 :::
 
@@ -82,7 +85,7 @@ func closest(p []Point) float64 {
 }
 ```
 
-::: theorem thm:dac-closest-pair (Closest pair in $O(n \log n)$)
+::: theorem thm:dac-closest-pair (Closest pair in $O(n \log n)$) {lean="none: the proof needs the bound on the points in the strip, which this library has not stated yet"}
 @alg:dac-closest-pair, after a sort by $x$, returns the smallest distance of $n \ge 2$ points in $O(n \log n)$ steps.
 :::
 

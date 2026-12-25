@@ -1,0 +1,9 @@
+title: "Không gian lồi địa phương và phân bố"
+budget: 30
+concepts: [seminorm, topological-vector-space, locally-convex-space, frechet-space, smooth-test-function, test-function-space, schwartz-distribution, dirac-delta-distribution, distributional-derivative, principal-value-distribution, support-of-distribution, order-of-distribution, distribution-convergence, pde-fundamental-solution]
+figures: [n7-lcvx-opening, n7-lcvx-seminorms, n7-lcvx-bump, n7-lcvx-mollifier, n7-lcvx-delta, n7-lcvx-sin, n7-lcvx-principal-value, n7-lcvx-fundamental, n7-lcvx-comb]
+sources: [frechet1906, banach1932, schwartz1950, ehrenpreis1954, malgrange1956, rudin1991, mathlib2026]
+source: content/N7-functional-analysis/12-schwartz-distributions/chapter.yaml
+source_hash: "3ed71c0d"
+translator: agent
+reviewed_by: ""

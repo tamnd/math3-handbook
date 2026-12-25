@@ -1,7 +1,7 @@
 ---
 title: Nhóm Lie
 source: content/G4-manifolds/12-lie-groups/01-lgp-lie-groups.md
-source_hash: "9444dbb8"
+source_hash: "e7e46638"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:lgp-lie-group (Nhóm Lie)
 Một **nhóm Lie** là một nhóm $G$ có cấu trúc của một đa tạp trơn sao cho phép nhân $m \colon G \times G \to G$, $m(g, h) = gh$, và phép lấy nghịch đảo $i \colon G \to G$, $i(g) = g^{-1}$, là các ánh xạ trơn.
+:::
+
+::: lean def:lgp-lie-group
 :::
 
 Một nhóm Lie là một nhóm tôpô theo nghĩa của @def:spq-topological-group, vì các ánh xạ trơn thì liên tục. Ta viết $e$ cho phần tử đơn vị. Hai điều kiện có thể được kiểm tra cùng một lúc. Nếu $(g, h) \mapsto gh^{-1}$ trơn thì $g \mapsto g^{-1}$ trơn, vì đó là thu hẹp của ánh xạ kia lên $\{ e \} \times G$, và $gh = g (h^{-1})^{-1}$ là hợp của các ánh xạ trơn.
@@ -46,13 +49,16 @@ Trong một nhóm Lie, mỗi phần tử dịch chuyển toàn bộ nhóm bằng
 Với $g \in G$, phép tịnh tiến trái bởi $g$ là ánh xạ $L_g \colon G \to G$, $L_g(h) = gh$, còn phép tịnh tiến phải là $R_g(h) = hg$.
 :::
 
+::: lean def:lgp-left-translation
+:::
+
 Ánh xạ $L_g$ trơn, vì nó là hợp của $h \mapsto (g, h)$ và $m$. Nó có nghịch đảo trơn $L_{g^{-1}}$, nên nó là một vi phôi, và $L_g \circ L_h = L_{gh}$. Nó biến $e$ thành $g$, nên vi phân $d(L_g)_e \colon T_eG \to T_gG$ của nó là một đẳng cấu tuyến tính. Các phép tịnh tiến làm cho một nhóm Lie trông như nhau gần mọi điểm của nó.
 
 Trên $S^1$, ánh xạ $L_{e^{is}}$ là phép quay một góc $s$. Trên $\mathrm{GL}_n(\mathbb{R})$, ánh xạ $L_A(B) = AB$ là thu hẹp của một ánh xạ tuyến tính của $M(n, \mathbb{R})$, nên vi phân của nó chính là ánh xạ tuyến tính đó: $d(L_A)_B(X) = AX$. Trên nhóm afin, @eq:lgp-affine cho $L_{(c, d)}(a, b) = (ca, cb + d)$, với ma trận Jacobi $c I$.
 
 Các phép tịnh tiến cho một khung của phân thớ tiếp xúc. Chọn một cơ sở $v_1, \dots, v_n$ của $T_eG$ và đặt $E_k(g) = d(L_g)_e v_k$. Trên nhóm afin, với $v_1 = \partial/\partial a$ và $v_2 = \partial/\partial b$ tại $(1, 0)$, cách này cho $E_1 = a \, \partial/\partial a$ và $E_2 = a \, \partial/\partial b$.
 
-::: proposition prop:lgp-orientable (Nhóm Lie là khả song)
+::: proposition prop:lgp-orientable (Nhóm Lie là khả song) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $G$ là một nhóm Lie với một cơ sở $v_1, \dots, v_n$ của $T_eG$. Các trường $E_k(g) = d(L_g)_e v_k$ trơn, và chúng là một cơ sở của $T_gG$ tại mỗi điểm $g$. Vậy $G$ khả song, và nói riêng là định hướng được.
 :::
 

@@ -12,6 +12,9 @@ By Chapter 11 (@exr:npc-one-tape), a verifier can be a one-tape Turing machine (
 Let $M$ be a one-tape Turing machine, $w$ an input and $T \ge |w|$ the number of steps. The **tableau** of $M$ on $w$ for $T$ steps is the table with rows $0, \dots, T$ and cells $0, \dots, T$ in each row. Row $i$ is the configuration of $M$ after $i$ steps, or the last configuration if $M$ halts after fewer than $i$ steps.
 :::
 
+::: lean def:ckl-tableau
+:::
+
 In $T$ steps the head moves at most $T$ cells from cell 0, so $T + 1$ cells hold the whole run. A halted machine repeats its last row, and so the tableau has exactly $T + 1$ rows. The run accepts within $T$ steps if and only if row $T$ holds the state $q_{\mathrm{acc}}$. @fig:ckl-tableau shows the tableau of a machine that accepts the strings with an odd number of ones, on the input 10.
 
 ::: figure fig:ckl-tableau {fig=d12-ckl-tableau width=0.8}
@@ -30,7 +33,10 @@ For a cell $j$ of row $i + 1$, the **window** is the cells $j - 1$, $j$, $j + 1$
 3. if $b$ is a tape symbol, $\nu = (r', b)$ when the head moves into cell $j$, which means $a = (r, s)$ with $\delta(r, s)$ moving right, or $c = (r, s)$ with $\delta(r, s)$ moving left; otherwise $\nu = b$.
 :::
 
-::: lemma lem:ckl-windows (Windows fix the next row)
+::: lean def:ckl-window
+:::
+
+::: lemma lem:ckl-windows (Windows fix the next row) {lean="none: the proof checks each window against the step of the machine, and it is long"}
 Let row $i$ be a configuration of $M$ with the head at a cell $h \le T - 1$. A row of $T + 1$ symbols is the successor configuration of row $i$ if and only if all its windows with row $i$ are legal.
 :::
 
@@ -48,7 +54,7 @@ In the Go package the function `next` computes $\nu(a, b, c)$ from the rules of 
 
 ## The theorem
 
-::: theorem thm:ckl-cook-levin (Cook-Levin)
+::: theorem thm:ckl-cook-levin (Cook-Levin) {lean="none: the proof needs the lemma that the windows fix the next row, which this library has not stated yet"}
 CNF-SAT is NP-complete.
 :::
 

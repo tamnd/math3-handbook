@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C5-data-analysis/12-matrix-completion/solutions.md
-source_hash: "3c495fdb"
+source_hash: "b59a2add"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:mcp-problem
 1. Phép chiếu là $\frac12 (e_1 + e_2)(e_1 + e_2)^{\mathsf T}$, nên $\lVert P_{\mathcal U} e_1 \rVert^2 = \lVert P_{\mathcal U} e_2 \rVert^2 = \frac12$ và hai giá trị còn lại bằng 0. Độ kết hợp là $\frac41 \cdot \frac12 = 2$.
 2. Theo cận hợp, nó không quá $100 \cdot 0.95^{100} \approx 0.59$.
-3. Ma trận $x e_1^{\mathsf T}$ với $x = (1, \dots, 1)$ có không gian cột với độ kết hợp 1, nhưng không gian hàng của nó là bao tuyến tính của $e_1$, với độ kết hợp lớn nhất. Mọi phần tử của nó nằm trong cột 1. Nếu không có mẫu nào rơi vào cột 1, nó trông giống như 0, như trong phần 1 của @prop:mcp-unrecoverable. Phép chuyển vị hoán đổi hai không gian, nên cả hai đều cần điều kiện này.
+3. Ma trận $x e_1^{\mathsf T}$ với $x = (1, \dots, 1)$ có không gian cột với độ kết hợp 1, nhưng không gian hàng của nó là bao tuyến tính của $e_1$, với độ kết hợp lớn nhất. Mọi phần tử khác không của nó nằm trong cột 1. Nếu không có mẫu nào rơi vào cột 1, nó trông giống như 0, như trong phần 1 của @prop:mcp-unrecoverable. Phép chuyển vị hoán đổi hai không gian, nên cả hai đều cần điều kiện này.
 :::
 
 ::: answer chk:mcp-soft-impute
@@ -76,7 +76,7 @@ và các hàng $u_i$ xuất hiện trong các số hạng riêng rẽ. Số hạ
 :::
 
 ::: solution exr:mcp-trace-subgradient
-Mọi giá trị kỳ dị của $U V^{\mathsf T}$ đều bằng 1, nên với mỗi $B$, bất đẳng thức vết cho $\langle U V^{\mathsf T}, B \rangle \le \sum_i \sigma_i(B) = \lVert B \rVert_*$. Ngoài ra $\langle U V^{\mathsf T}, X \rangle = \operatorname{tr}(V U^{\mathsf T} U \Sigma V^{\mathsf T}) = \operatorname{tr} \Sigma = \lVert X \rVert_*$. Vậy $\lVert X \rVert_* + \langle U V^{\mathsf T}, B - X \rangle = \langle U V^{\mathsf T}, B \rangle \le \lVert B \rVert_*$ với mọi $B$.
+Mọi giá trị kỳ dị khác không của $U V^{\mathsf T}$ đều bằng 1, nên với mỗi $B$, bất đẳng thức vết cho $\langle U V^{\mathsf T}, B \rangle \le \sum_i \sigma_i(B) = \lVert B \rVert_*$. Ngoài ra $\langle U V^{\mathsf T}, X \rangle = \operatorname{tr}(V U^{\mathsf T} U \Sigma V^{\mathsf T}) = \operatorname{tr} \Sigma = \lVert X \rVert_*$. Vậy $\lVert X \rVert_* + \langle U V^{\mathsf T}, B - X \rangle = \langle U V^{\mathsf T}, B \rangle \le \lVert B \rVert_*$ với mọi $B$.
 :::
 
 ::: solution exr:mcp-psd-trace
@@ -106,7 +106,7 @@ Cực tiểu tại $t = 0$ cho $g'(0) = 0$ với mọi $E$. Ma trận $D = U^{\m
 ::: solution exr:mcp-svt-trace
 Viết $a_i = \sigma_i(A)$ và $s_i = \sigma_i(Z)$. Theo bất đẳng thức vết, $\langle A, Z \rangle \le \sum_i a_i s_i$, nên
 $$ \tfrac12 \lVert A - Z \rVert_F^2 + \lambda \lVert Z \rVert_* = \tfrac12 \big( \lVert A \rVert_F^2 - 2 \langle A, Z \rangle + \lVert Z \rVert_F^2 \big) + \lambda \sum_i s_i \ge \sum_i \Big( \tfrac12 (a_i - s_i)^2 + \lambda s_i \Big) . $$
-Số hạng $i$ đạt nhỏ nhất trên $s_i \ge 0$ tại $s_i = \max(a_i - \lambda, 0) = S_\lambda(a_i)$. Các giá trị này giảm theo $i$, nên chúng là các giá trị kỳ dị của một ma trận, và cận dưới đúng với mọi $Z$. $\mathcal{D}_\lambda(A)$ có các giá trị kỳ dị này và các vectơ kỳ dị của $A$, nên $\langle A, \mathcal{D}_\lambda(A) \rangle = \sum_i a_i S_\lambda(a_i)$, và nó đạt cận dưới. Hàm mục tiêu là tổng của một hàm lồi chặt và một hàm lồi, nên điểm cực tiểu của nó là duy nhất.
+Số hạng $i$ đạt nhỏ nhất trên $s_i \ge 0$ tại $s_i = \max(a_i - \lambda, 0) = S_\lambda(a_i)$. Các giá trị này giảm theo $i$, nên chúng là các giá trị kỳ dị của một ma trận, và cận dưới đúng với mọi $Z$. $\mathcal{D}_\lambda(A)$ có các giá trị kỳ dị này và các vectơ kỳ dị của $A$, nên $\langle A, \mathcal{D}_\lambda(A) \rangle = \sum_i a_i S_\lambda(a_i)$, và nó đạt cận dưới. Hàm mục tiêu là tổng của một hàm lồi ngặt và một hàm lồi, nên điểm cực tiểu của nó là duy nhất.
 :::
 
 ::: solution exr:mcp-soft-impute-rate

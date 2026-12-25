@@ -6,7 +6,7 @@ Each running surface of Chapter 1 comes with a map to $\mathbb{P}^1$. This secti
 
 ## Powers on the sphere
 
-Let $n \ge 1$ and let $f \colon \mathbb{P}^1 \to \mathbb{P}^1$ be $f(z) = z^n$, with $f(\infty) = \infty$. In the chart $u = 1/z$ at $\infty$ the map is again $u \mapsto u^n$, so $f$ is holomorphic. A point $w \ne 0, \infty$ has the $n$ preimages $a, a \zeta, \dots, a \zeta^{n-1}$, where $a^n = w$ and $\zeta = e^{2 \pi i / n}$. The points $0$ and $\infty$ have one preimage each. When $w$ runs once round the circle $|w| = r$ in the positive sense, the preimage $a = r^{1/n} e^{i t / n}$ runs from $a$ to $a \zeta$. So a loop round $0$ moves each preimage to the next, as in @fig:brc-opening for $n = 3$.
+Let $n \ge 1$ and let $f \colon \mathbb{P}^1 \to \mathbb{P}^1$ be $f(z) = z^n$, with $f(\infty) = \infty$. In the chart $u = 1/z$ at $\infty$ the map is again $u \mapsto u^n$, so $f$ is holomorphic. A point $w \ne 0, \infty$ has the $n$ preimages $a, a \zeta, \dots, a \zeta^{n-1}$, where $a^n = w$ and $\zeta = e^{2 \pi i / n}$. The points $0$ and $\infty$ have one preimage each. When $w = r e^{i t}$ runs once round the circle $|w| = r$, for $t$ from $0$ to $2 \pi$, the preimage $r^{1/n} e^{i t / n}$ runs from $r^{1/n}$ to $r^{1/n} \zeta$. So a loop round $0$ moves each preimage to the next, as in @fig:brc-opening for $n = 3$.
 
 ## The hyperelliptic surface of genus two
 
@@ -18,7 +18,7 @@ Let $\zeta = e^{2 \pi i / 5}$. A value $x_0 \in \mathbb{C}$ with $x_0^5 \ne 1$ h
 
 Let $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ be a lattice (@def:ell-lattice), and let $\wp$ be its Weierstrass function (@def:ell-wp). It is elliptic, so it gives a function on the torus $\mathbb{C}/\Lambda$ (@def:ell-torus). Its only poles are the points of $\Lambda$, where it has the principal part $1/z^2$. So it is a holomorphic map $\wp \colon \mathbb{C}/\Lambda \to \mathbb{P}^1$, with $\wp(0) = \infty$.
 
-::: proposition prop:brc-wp-degree (The function $\wp$ on the torus)
+::: proposition prop:brc-wp-degree (The function $\wp$ on the torus) {lean="none: Mathlib has no theorem that an elliptic function has as many zeros as poles"}
 Each value $c \in \mathbb{P}^1$ is taken by $\wp$ at two points of $\mathbb{C}/\Lambda$, counted with multiplicity. The preimages of $\wp(z)$ are $z$ and $-z$. They coincide exactly at the four points with $2z \in \Lambda$, which are
 $$ 0 , \quad \tfrac{1}{2} \omega_1 , \quad \tfrac{1}{2} \omega_2 , \quad \tfrac{1}{2} (\omega_1 + \omega_2) , $$ {#eq:brc-half-periods}
 with the values $\infty$, $e_1$, $e_3$ and $e_2$ of @prop:ell-distinct-roots, each taken with multiplicity $2$.

@@ -1,7 +1,7 @@
 ---
 title: "Định lý phổ"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/02-cst-theorem.md
-source_hash: "eac983a2"
+source_hash: "158eb145"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,9 +25,12 @@ Cho $T \in B(H)$ là compact và tự liên hợp. Khi đó $\lVert T \rVert$ ho
 :::
 
 ::: proof
-Nếu $T = 0$, thì mỗi $x \ne 0$ là một vectơ riêng ứng với $0 = \lVert T \rVert$. Cho $T \ne 0$. Theo @prop:sptr-numerical-norm, có các vectơ đơn vị $x_n$ với $|\langle x_n, T x_n \rangle| \to \lVert T \rVert$. Chứng minh của mệnh đề đó chỉ dùng luật hình bình hành và $\langle x, T y \rangle = \langle T x, y \rangle$, nên nó cũng đúng với vô hướng thực. Các số $\langle x_n, T x_n \rangle$ là số thực, nên một dãy con dần tới $\mu = \lVert T \rVert$ hoặc tới $\mu = -\lVert T \rVert$. Ta giữ dãy con này. Khi đó
+Nếu $T = 0$, thì mỗi $x \ne 0$ là một vectơ riêng ứng với $0 = \lVert T \rVert$. Cho $T \ne 0$. Theo @prop:sptr-numerical-norm, có các vectơ đơn vị $x_n$ với $|\langle x_n, T x_n \rangle| \to \lVert T \rVert$. Chứng minh của mệnh đề đó chỉ dùng đẳng thức hình bình hành và $\langle x, T y \rangle = \langle T x, y \rangle$, nên nó cũng đúng với vô hướng thực. Các số $\langle x_n, T x_n \rangle$ là số thực, nên một dãy con dần tới $\mu = \lVert T \rVert$ hoặc tới $\mu = -\lVert T \rVert$. Ta giữ dãy con này. Khi đó
 $$ \lVert T x_n - \mu x_n \rVert^2 = \lVert T x_n \rVert^2 - 2 \mu \langle x_n, T x_n \rangle + \mu^2 \le 2 \mu^2 - 2 \mu \langle x_n, T x_n \rangle \to 0 . $$
 Vì $T$ compact và $(x_n)$ bị chặn, một dãy con nữa có $T x_{n_k} \to y$. Khi đó cũng có $\mu x_{n_k} \to y$, nên $\lVert y \rVert = |\mu| > 0$. Theo tính liên tục, $T y = \lim T(\mu x_{n_k}) = \mu y$. Vậy $\mu$ là một trị riêng với vectơ riêng $y$.
+:::
+
+::: lean prop:cst-norm-eigenvalue
 :::
 
 Với $K$, mệnh đề này cho trị riêng $\lVert K \rVert = 1/\pi^2$ của @exr:bop-k-norm. Với vô hướng phức, còn có một con đường thứ hai. Theo @thm:sptr-self-adjoint, các đầu mút của $W(T)$ nằm trong $\sigma(T)$, và theo @prop:sptr-numerical-norm, đầu mút có môđun lớn hơn là $\lVert T \rVert$ hoặc $-\lVert T \rVert$. Với $T \ne 0$, phần 1 của @thm:fred-spectrum cho thấy nó là một trị riêng.
@@ -40,6 +43,9 @@ Cho $T \in B(H)$ là tự liên hợp, và cho $E \subseteq H$ là một không 
 
 ::: proof
 Cho $y \in E^\perp$ và $x \in E$. Khi đó $T x \in E$, nên $\langle x, T y \rangle = \langle T x, y \rangle = 0$. Do đó $T y \in E^\perp$. Thu hẹp $S$ của $T$ lên $E^\perp$ thỏa mãn $\langle x, S y \rangle = \langle S x, y \rangle$ với $x, y \in E^\perp$, nên nó tự liên hợp. Hình cầu đơn vị của $E^\perp$ nằm trong hình cầu đơn vị của $H$, nên ảnh của nó qua $S$ là compact tương đối trong $H$. Vì $E^\perp$ đóng, bao đóng của ảnh này nằm trong $E^\perp$, và nó compact ở đó.
+:::
+
+::: lean prop:cst-invariant
 :::
 
 ## Bước 3: một dãy các vectơ riêng
@@ -76,18 +82,24 @@ Với phần 3, đặt $P x = \sum_n \langle e_n, x \rangle e_n$, phép chiếu 
 Với phần 4, cho $T x = \mu x$ với $\mu \ne 0$. Khi đó $x = T x / \mu$ nằm trong $E$ theo @eq:cst-expansion, và tích trong của @eq:cst-expansion với $e_m$ cho $(\mu_m - \mu) \langle e_m, x \rangle = 0$. Vậy $x$ là một tổ hợp của hữu hạn các $e_m$ với $\mu_m = \mu$.
 :::
 
-Kết quả này được gọi là **định lý phổ cho toán tử tự liên hợp compact**. Nó đúng mà không cần giả thiết $H$ khả ly. Dãy $(\mu_n)$ liệt kê mỗi trị riêng khác không đúng bằng số lần là số chiều của không gian riêng của nó, một số hữu hạn. Đây lại là các phần 1 và 2 của @thm:fred-spectrum, giờ có thêm một chứng minh cho cả vô hướng thực. @fig:cst-steps minh họa bốn bước trong $\mathbb{R}^3$.
+::: lean thm:cst-spectral
+:::
+
+Kết quả này được gọi là **định lý phổ cho toán tử tự liên hợp compact**. Nó đúng mà không cần giả thiết $H$ khả li. Dãy $(\mu_n)$ liệt kê mỗi trị riêng khác không đúng bằng số lần là số chiều của không gian riêng của nó, một số hữu hạn. Đây lại là các phần 1 và 2 của @thm:fred-spectrum, giờ có thêm một chứng minh cho cả vô hướng thực. @fig:cst-steps minh họa bốn bước trong $\mathbb{R}^3$.
 
 ::: figure fig:cst-steps {fig=n7-cst-steps width=0.5}
 Bốn bước cho một ma trận đối xứng cỡ $3 \times 3$. Vectơ riêng $e_1$, mặt phẳng bất biến $H_1 = \{e_1\}^\perp$ (tô bóng) chứa $e_2$, và đường thẳng $H_2 = \{e_1, e_2\}^\perp$ của $e_3$ (nét đứt).
 :::
 
 ::: corollary cor:cst-eigenbasis (Một hệ đầy đủ các vectơ riêng)
-Cho $H$ khả ly, và cho $T \in B(H)$ là compact và tự liên hợp. Khi đó $H$ có một hệ trực chuẩn đầy đủ đếm được gồm các vectơ riêng của $T$. Nếu $\ker T = \{0\}$, các $e_n$ của @thm:cst-spectral tạo thành một hệ như vậy.
+Cho $H$ khả li, và cho $T \in B(H)$ là compact và tự liên hợp. Khi đó $H$ có một hệ trực chuẩn đầy đủ đếm được gồm các vectơ riêng của $T$. Nếu $\ker T = \{0\}$, các $e_n$ của @thm:cst-spectral tạo thành một hệ như vậy.
 :::
 
 ::: proof
-Không gian con đóng $\ker T$ khả ly, nên nó có một hệ trực chuẩn đầy đủ đếm được theo @thm:hilb-separable. Các vectơ của hệ này là các vectơ riêng ứng với $0$. Cùng với các $e_n$, chúng tạo thành một hệ trực chuẩn, và hệ này đầy đủ theo phần 3 của @thm:cst-spectral.
+Không gian con đóng $\ker T$ khả li, nên nó có một hệ trực chuẩn đầy đủ đếm được theo @thm:hilb-separable. Các vectơ của hệ này là các vectơ riêng ứng với $0$. Cùng với các $e_n$, chúng tạo thành một hệ trực chuẩn, và hệ này đầy đủ theo phần 3 của @thm:cst-spectral.
+:::
+
+::: lean cor:cst-eigenbasis
 :::
 
 ## Lại là các hàm sin

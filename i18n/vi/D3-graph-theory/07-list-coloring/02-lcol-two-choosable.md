@@ -1,7 +1,7 @@
 ---
 title: "Các đồ thị 2-chọn được"
 source: content/D3-graph-theory/07-list-coloring/02-lcol-two-choosable.md
-source_hash: "267c16ab"
+source_hash: "e60f1a0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,9 +17,12 @@ Một đỉnh bậc 1 có một láng giềng. Dù láng giềng nhận màu nà
 Cho $G$ là một đồ thị liên thông. Loại bỏ một đỉnh bậc 1, và lặp lại chừng nào đồ thị còn một đỉnh bậc 1 và còn nhiều hơn một đỉnh. Đồ thị còn lại là [lõi]{.idx} của $G$.
 :::
 
+::: lean def:lcol-core
+:::
+
 Một cây co lại thành một đỉnh duy nhất, nên lõi của một cây là $K_1$. Nếu $G$ có một chu trình, lõi là đồ thị con lớn nhất của $G$ trong đó mọi đỉnh đều có bậc ít nhất 2. Hợp của mọi đồ thị con như vậy là một trong số chúng, và việc loại bỏ một đỉnh bậc 1 không bao giờ chạm tới một đỉnh của hợp này. Vì vậy lõi không phụ thuộc vào thứ tự loại bỏ.
 
-::: lemma lem:lcol-core (Lõi quyết định)
+::: lemma lem:lcol-core (Lõi quyết định) {lean="none: Mathlib has no list coloring; the reduction to the core is long"}
 Một đồ thị liên thông là 2-chọn được khi và chỉ khi lõi của nó là 2-chọn được.
 :::
 
@@ -31,13 +34,13 @@ Lõi là một đồ thị con, và một cách tô màu $G$ từ các danh sác
 
 Cho $a, b, c \ge 1$, với nhiều nhất một trong số chúng bằng 1. Đồ thị $\theta_{a,b,c}$ gồm hai đỉnh $x$ và $y$ nối với nhau bởi ba đường đi có độ dài $a$, $b$ và $c$, chỉ chung nhau hai đầu mút. Vậy $\theta_{2,2,2}$ là $K_{2,3}$, và $\theta_{1,2,2}$ là $K_4$ bỏ đi một cạnh.
 
-::: theorem thm:lcol-ert (Các đồ thị 2-chọn được)
+::: theorem thm:lcol-ert (Các đồ thị 2-chọn được) {lean="none: rests on lem:lcol-core and the list coloring of theta graphs; the proof is long"}
 Một đồ thị liên thông là 2-chọn được khi và chỉ khi lõi của nó là $K_1$, một chu trình chẵn $C_{2m+2}$ hoặc $\theta_{2,2,2m}$, với một $m \ge 1$ nào đó.
 :::
 
 Ta chứng minh rằng $K_1$, các chu trình chẵn và $\theta_{2,2,2}$ là 2-chọn được. Với $K_1$ điều này là hiển nhiên. Chứng minh cho $\theta_{2,2,2m}$ với $m \ge 2$ và chứng minh rằng không có lõi nào khác là 2-chọn được nằm trong [@erdos1979]. Phần thứ hai dựng các danh sách xấu trên mỗi lõi khác. Một chu trình lẻ thậm chí không 2-tô màu được. Hai chu trình nối với nhau tại một đỉnh hoặc bởi một đường đi có các danh sách xấu, và các đồ thị theta khác $\theta_{2,2,2m}$ cũng vậy.
 
-::: proposition prop:lcol-even-cycle (Các chu trình chẵn là 2-chọn được)
+::: proposition prop:lcol-even-cycle (Các chu trình chẵn là 2-chọn được) {lean="none: Mathlib has no list coloring; the proof for even cycles is long"}
 Mọi chu trình có độ dài chẵn đều 2-chọn được.
 :::
 
@@ -49,7 +52,7 @@ Trái lại, có hai đỉnh liên tiếp có danh sách khác nhau. Đánh số
 
 Tính chẵn lẻ của độ dài chỉ có vai trò khi mọi danh sách đều bằng nhau. Điều này giải thích các chu trình lẻ: chúng thất bại với các danh sách bằng nhau, và chỉ với những danh sách đó.
 
-::: proposition prop:lcol-k23 ($K_{2,3}$ là 2-chọn được)
+::: proposition prop:lcol-k23 ($K_{2,3}$ là 2-chọn được) {lean="none: Mathlib has no list coloring; the case analysis is long"}
 Đồ thị $\theta_{2,2,2} = K_{2,3}$ là 2-chọn được.
 :::
 

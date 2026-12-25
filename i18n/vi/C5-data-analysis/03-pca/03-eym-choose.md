@@ -1,7 +1,7 @@
 ---
 title: Bao nhiêu thành phần
 source: content/C5-data-analysis/03-pca/03-eym-choose.md
-source_hash: "7c0c276b"
+source_hash: "4faa894d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Quy tắc thứ nhất giữ $k$ nhỏ nhất mà các thành phần của nó m
 
 ::: definition def:eym-scree (Biểu đồ scree)
 **Biểu đồ scree** của một ma trận dữ liệu là đồ thị của các phương sai $\lambda_j$ của các thành phần chính của nó theo $j = 1, 2, \dots$.
+:::
+
+::: lean def:eym-scree
 :::
 
 R. Cattell đặt tên cho biểu đồ theo chữ scree, lớp đá vụn rời nằm dưới chân vách đá [@cattell1966]. Các trị riêng lớn tạo thành vách đá, còn các trị riêng nhỏ nằm trên một sườn dốc thoải đầy đá vụn. Quy tắc của ông giữ các thành phần đứng trước chỗ sườn dốc bắt đầu, tại chỗ uốn hay khuỷu của biểu đồ. Khuỷu dễ thấy trong một ví dụ sạch và khó thấy trong dữ liệu thực. Các chữ số trong @fig:eym-scree giảm nhanh qua sáu thành phần đầu tiên rồi giảm chậm, không có chỗ uốn rõ.

@@ -1,7 +1,7 @@
 ---
 title: Chuẩn và cơ sở trực chuẩn
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/02-cip-orthonormal.md
-source_hash: "f27c8661"
+source_hash: "94a8a592"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ \langle u, v \rangle = \frac14 \sum_{k=0}^{3} i^k\,\lVert i^k u + v \rVert^2 
 Đặt $a = \langle u, v \rangle$. Theo @eq:cip-expand và @eq:cip-first-slot, $\lVert i^k u + v \rVert^2 = \lVert u \rVert^2 + \lVert v \rVert^2 + i^{-k}a + i^k\overline{a}$. Nhân với $i^k$ và cộng theo $k = 0, 1, 2, 3$. Vì $\sum_k i^k = 0$ và $\sum_k i^{2k} = 0$, chỉ còn lại $\sum_k a = 4a$.
 :::
 
+::: lean prop:cip-polarization
+:::
+
 Đẳng thức này có một ứng dụng mà @sec:cip-unitary cần. Cho $T$ là một ánh xạ tuyến tính với $\lVert Tv \rVert = \lVert v \rVert$ với mọi $v$. Khi đó $\lVert T(i^k u + v) \rVert = \lVert i^k u + v \rVert$, nên đẳng thức phân cực cho $\langle Tu, Tv \rangle = \langle u, v \rangle$. Một ánh xạ tuyến tính giữ nguyên độ dài thì giữ nguyên tích trong.
 
 ## Cơ sở trực chuẩn và tọa độ
@@ -84,6 +87,9 @@ với dấu bằng khi và chỉ khi $v$ nằm trong bao tuyến tính của $e_
 
 ::: proof
 Cho $U$ là bao tuyến tính của danh sách. Theo định lý Pythagore, $\lVert v \rVert^2 = \lVert P_Uv \rVert^2 + \lVert v - P_Uv \rVert^2$, và $\lVert P_Uv \rVert^2 = \sum_k |\langle e_k, v \rangle|^2$ theo @eq:cip-parseval trong $U$. Dấu bằng xảy ra khi và chỉ khi $v = P_Uv$.
+:::
+
+::: lean prop:cip-bessel
 :::
 
 Bất đẳng thức Bessel quan trọng trong các không gian hàm, nơi không có phần hữu hạn nào của danh sách $e_k$ của @ex:cip-functions là một cơ sở. @sec:cip-fourier dùng nó ở đó.

@@ -1,0 +1,11 @@
+key: vonneumann1929b
+type: article
+authors: [John von Neumann]
+title: Zur Theorie der unbeschränkten Matrizen
+journal: Journal für die reine und angewandte Mathematik
+volume: 161
+year: 1929
+pages: 208-236
+doi: 10.1515/crll.1929.161.208
+open: false
+note: In German. Studies unbounded operators given by infinite matrices. Satz 18 says that every unbounded self-adjoint operator A on a separable Hilbert space has a unitary U with D(U*AU) and D(A) meeting only in 0, as cited by ter Elst and Sauter, J. Operator Theory 75 (2016).

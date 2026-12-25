@@ -1,7 +1,7 @@
 ---
 title: Lại công thức Cayley
 source: content/D2-combinatorics/12-lagrange-inversion/04-lgi-cayley.md
-source_hash: "851155bc"
+source_hash: "1acc5078"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1 đã chứng minh rằng có $n^{n-2}$ cây trên $[n]$ bằng một song án
 
 Một **cây có gốc được gán nhãn** trên $[n]$ là một cây có tập đỉnh $[n]$ với một đỉnh được đánh dấu làm gốc. Theo @thm:lbl-tree-equation, hàm sinh mũ $T(x) = \sum_n t_n x^n/n!$ của chúng thỏa mãn $T = x \, e^T$, nên $\phi(w) = e^w$. Chứng minh của phương trình trong Chương 8 chỉ dùng phép dựng tập hợp.
 
-::: theorem thm:lgi-rooted-labelled (Cây có gốc được gán nhãn)
+::: theorem thm:lgi-rooted-labelled (Cây có gốc được gán nhãn) {lean="none: rests on Lagrange inversion"}
 Với $n \ge 1$, có $n^{n-1}$ cây có gốc được gán nhãn trên $[n]$.
 :::
 
@@ -21,7 +21,7 @@ Theo @thm:lgi-lagrange-inversion với $\phi(w) = e^w$,
 $$ \frac{t_n}{n!} = [x^n] \, T = \frac{1}{n} [w^{n-1}] \, e^{nw} = \frac{1}{n} \cdot \frac{n^{n-1}}{(n - 1)!} = \frac{n^{n-1}}{n!} . $$
 :::
 
-::: theorem thm:lgi-cayley (Công thức Cayley)
+::: theorem thm:lgi-cayley (Công thức Cayley) {lean="none: Mathlib has no Cayley formula; rests on the rooted count"}
 Với $n \ge 1$, có $n^{n-2}$ cây trên $[n]$.
 :::
 
@@ -31,7 +31,7 @@ Mỗi cây trên $[n]$ có $n$ cách chọn gốc, và mỗi cách chọn cho m�
 
 Một rừng có gốc trên $[n]$ là một tập các cây có gốc được gán nhãn mà các tập đỉnh của chúng chia $[n]$ thành các phần. Các gốc của rừng là các gốc của các cây của nó.
 
-::: theorem thm:lgi-forests (Rừng với các gốc cho trước)
+::: theorem thm:lgi-forests (Rừng với các gốc cho trước) {lean="none: rests on Lagrange inversion"}
 Cho $1 \le k \le n$. Số rừng có gốc trên $[n]$ gồm $k$ cây là $\binom{n}{k} \, k \, n^{n-k-1}$. Số rừng có gốc trên $[n]$ có các gốc là $1, 2, \dots, k$ là $k \, n^{n-k-1}$.
 :::
 
@@ -51,7 +51,7 @@ $2 \cdot 4^{1} = 8$ rừng có gốc trên $\{1, 2, 3, 4\}$ với các gốc 1 v
 
 Bậc của một đỉnh trong một cây đếm mọi đỉnh kề của nó. Một cây trên $[n]$ có $n - 1$ cạnh, nên các bậc $d_1, \dots, d_n$ có tổng $2n - 2$, và mỗi $d_i \ge 1$ với $n \ge 2$.
 
-::: theorem thm:lgi-labelled-degrees (Cây với bậc cho trước)
+::: theorem thm:lgi-labelled-degrees (Cây với bậc cho trước) {lean="none: needs Prüfer codes, long"}
 Cho $n \ge 2$, và cho $d_1, \dots, d_n \ge 1$ là các số nguyên có tổng $2n - 2$. Số các cây trên $[n]$ trong đó đỉnh $i$ có bậc $d_i$ với mỗi $i$ là
 $$ \frac{(n - 2)!}{(d_1 - 1)! \, (d_2 - 1)! \cdots (d_n - 1)!} = \binom{n - 2}{d_1 - 1, \dots, d_n - 1} . $$ {#eq:lgi-labelled-degrees}
 :::

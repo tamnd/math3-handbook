@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp Runge-Kutta ẩn"
 source: content/C1-numerical-analysis/12-stiffness/06-stf-implicit-rk.md
-source_hash: "adcfab0c"
+source_hash: "bdad2e8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ u(t_0) = y_0 , \qquad u'(t_0 + c_i h) = f\big( t_0 + c_i h, \, u(t_0 + c_i h)
 và đặt $y_1 = u(t_0 + h)$.
 :::
 
+::: lean def:stf-collocation
+:::
+
 Đa thức thỏa phương trình vi phân tại $s$ nút của bước. Một phương pháp collocation là một phương pháp Runge-Kutta. Cho $\ell_1, \dots, \ell_s$ là cơ sở Lagrange của các nút, bậc $s - 1$. Vì $u'$ có bậc không quá $s - 1$, nó là đa thức nội suy của chính nó: $u'(t_0 + \tau h) = \sum_j k_j \ell_j(\tau)$ với $k_j = u'(t_0 + c_j h)$. Lấy tích phân từ 0 đến $c_i$ và từ 0 đến 1:
 $$ u(t_0 + c_i h) = y_0 + h \sum_{j = 1}^{s} a_{ij} k_j , \qquad y_1 = y_0 + h \sum_{j = 1}^{s} b_j k_j , \qquad a_{ij} = \int_0^{c_i} \ell_j(\tau) \, d\tau , \quad b_j = \int_0^{1} \ell_j(\tau) \, d\tau . $$ {#eq:stf-collocation-tableau}
 Khi đó các điều kiện @eq:stf-collocation là các phương trình nấc của @eq:osm-runge-kutta với bảng này. Các $b_j$ là các trọng số của công thức cầu phương nội suy với các nút $c_j$ trên $[0, 1]$. Với $s = 1$ và $c_1 = 1$, ta được phương pháp Euler ẩn. Với $c_1 = \frac{1}{2}$, ta được công thức trung điểm ẩn $y_1 = y_0 + h f(t_0 + \frac{1}{2} h, \frac{1}{2} (y_0 + y_1))$. Với $s = 2$ và các nút 0 và 1, ta được phương pháp hình thang.
@@ -23,7 +26,7 @@ Khi đó các điều kiện @eq:stf-collocation là các phương trình nấc 
 Trên phương trình thử, hàm ổn định của một phương pháp collocation có một dạng tường minh. Đặt
 $$ M(\tau) = \prod_{i = 1}^{s} (\tau - c_i) , \qquad D(z) = \sum_{j = 0}^{s} M^{(j)}(0) \, z^{s - j} , \qquad N(z) = \sum_{j = 0}^{s} M^{(j)}(1) \, z^{s - j} . $$ {#eq:stf-mnd}
 
-::: theorem thm:stf-collocation-order (Hàm ổn định và bậc của một phương pháp collocation)
+::: theorem thm:stf-collocation-order (Hàm ổn định và bậc của một phương pháp collocation) {lean="none: chứng minh cần hàm ổn định của một phương pháp collocation như thương của hai đa thức, và nó dài"}
 Phương pháp collocation với các nút $c_1, \dots, c_s$ có hàm ổn định $R = N/D$, và
 $$ R(z) - e^{z} = -\frac{z^{s + 1}}{D(z)} \int_0^{1} e^{z (1 - \tau)} M(\tau) \, d\tau . $$ {#eq:stf-collocation-error}
 Nếu $\int_0^{1} M(\tau) \tau^{m} \, d\tau = 0$ với $m = 0, \dots, r - 1$ thì $R(z) = e^{z} + O(z^{s + r + 1})$, nên phương pháp có bậc $s + r$ trên phương trình thử.
@@ -43,7 +46,7 @@ Bậc trên phương trình thử là bậc của phương pháp trên mọi bà
 $$ \begin{array}{c|cc} \frac{1}{2} - \frac{\sqrt{3}}{6} & \frac{1}{4} & \frac{1}{4} - \frac{\sqrt{3}}{6} \\ \frac{1}{2} + \frac{\sqrt{3}}{6} & \frac{1}{4} + \frac{\sqrt{3}}{6} & \frac{1}{4} \\ \hline & \frac{1}{2} & \frac{1}{2} \end{array} \qquad\qquad R(z) = \frac{1 + \frac{1}{2} z + \frac{1}{12} z^{2}}{1 - \frac{1}{2} z + \frac{1}{12} z^{2}} . $$ {#eq:stf-gauss2}
 J. C. Butcher nghiên cứu các phương pháp này năm 1964 [@butcher1964a].
 
-::: theorem thm:stf-gauss-a-stable (Các phương pháp Gauss là A-ổn định)
+::: theorem thm:stf-gauss-a-stable (Các phương pháp Gauss là A-ổn định) {lean="none: chứng minh cần hàm ổn định của các phương pháp Gauss và các không điểm của đa thức Legendre, và nó dài"}
 Với mọi $s \ge 1$, phương pháp Gauss với $s$ nấc là A-ổn định. Hàm ổn định của nó là $R(z) = D(-z)/D(z)$, và $\lvert R(i y) \rvert = 1$ với mọi $y$ thực.
 :::
 
@@ -67,7 +70,7 @@ Lấy tích phân từng phần $s - 1$ lần cho thấy $M$ trực giao với c
 $$ \begin{array}{c|cc} \frac{1}{3} & \frac{5}{12} & -\frac{1}{12} \\ 1 & \frac{3}{4} & \frac{1}{4} \\ \hline & \frac{3}{4} & \frac{1}{4} \end{array} \qquad\qquad R(z) = \frac{1 + \frac{1}{3} z}{1 - \frac{2}{3} z + \frac{1}{6} z^{2}} . $$ {#eq:stf-radau2}
 Phương pháp ba nấc có bậc 5. Đó là phương pháp của các chương trình Go và của chương trình Radau5 của Hairer và Wanner [@hairer1996, Section IV.8].
 
-::: proposition prop:stf-radau-l-stable (Các phương pháp Radau IIA)
+::: proposition prop:stf-radau-l-stable (Các phương pháp Radau IIA) {lean="none: chứng minh cần các nút của các phương pháp Radau IIA với mọi s, từ các không điểm của một đa thức Jacobi, và nó dài"}
 Với mọi $s$, phương pháp Radau IIA có $a_{sj} = b_j$ với mọi $j$, nên $y_1$ bằng giá trị nấc cuối cùng, và $R(\infty) = 0$. Các phương pháp với $s = 1$ và $s = 2$ là A-ổn định, và do đó L-ổn định.
 :::
 

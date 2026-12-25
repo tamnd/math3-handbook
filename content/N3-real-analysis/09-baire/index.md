@@ -8,9 +8,9 @@ In 1872 Weierstrass showed the Berlin Academy a continuous function with no deri
 Weierstrass's function $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$ near its largest value $W(0) = 2$. (a) The window $|x| \le \tfrac13$. (b) The dashed box of (a), a third as wide and half as high. (c) The dashed box of (b). Since $W(x) = \cos \pi x + \tfrac12 W(3x)$, each window holds a smaller copy of the one before, and the graph has corners at every scale.
 :::
 
-The word small needs a meaning. A set is nowhere dense when each ball contains a smaller ball that misses it, and meagre when it is a countable union of nowhere dense sets. The theorem of Baire says that a complete metric space is not meagre: a countable intersection of dense open sets is dense. The proof uses the nested closed balls of Chapter 3.
+The word small needs a meaning. A set is nowhere dense when each ball contains a smaller ball that misses it, and meagre when it is a countable union of nowhere dense sets. The theorem of Baire says that a nonempty complete metric space is not meagre: a countable intersection of dense open sets is dense. The proof uses the nested closed balls of Chapter 3.
 
-The theorem has many uses, and the chapter gives the first ones. A complete space without isolated points is uncountable. The rationals are not a countable intersection of open sets, so no function is continuous exactly at the rationals. The proof of Weierstrass for his function, and a sawtooth argument of Banach for the typical function, show that nowhere differentiable functions exist and are dense. A pointwise limit of continuous functions, such as a derivative, is continuous at most points. The last section proves the uniform boundedness principle of Banach and Steinhaus, and uses it to find a continuous function whose Fourier series diverges at a point.
+The theorem has many uses, and the chapter gives the first ones. A nonempty complete space without isolated points is uncountable. The rationals are not a countable intersection of open sets, so no function is continuous exactly at the rationals. The proof of Weierstrass for his function, and a sawtooth argument of Banach for the typical function, show that nowhere differentiable functions exist and are dense. A pointwise limit of continuous functions, such as a derivative, is continuous at most points. The last section proves the uniform boundedness principle of Banach and Steinhaus, and uses it to find a continuous function whose Fourier series diverges at a point.
 
 ## Goals
 
@@ -18,7 +18,7 @@ After this chapter you can:
 
 - decide whether a set is nowhere dense, meagre or residual, and write sets as $G_\delta$ or $F_\sigma$ sets;
 - prove the Baire category theorem with nested balls, and use its forms with dense open sets and with closed covers;
-- show that a complete space without isolated points is uncountable, and that the rationals are not a $G_\delta$ set;
+- show that a nonempty complete space without isolated points is uncountable, and that the rationals are not a $G_\delta$ set;
 - prove that the points of continuity of a function form a $G_\delta$ set, and that a pointwise limit of continuous functions is continuous on a residual set;
 - prove that Weierstrass's function has no derivative, and that the nowhere differentiable functions form a residual set of $C[0, 1]$;
 - compute difference quotients of Weierstrass's and Takagi's functions at many scales with a program;

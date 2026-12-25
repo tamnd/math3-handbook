@@ -1,0 +1,12 @@
+key: engman2004
+type: article
+authors: [Martin Engman]
+title: A Note on Isometric Embeddings of Surfaces of Revolution
+journal: The American Mathematical Monthly
+volume: 111
+year: 2004
+pages: 251-255
+doi: 10.1080/00029890.2004.11920072
+url: https://arxiv.org/abs/math/0201172
+open: true
+note: Proves that a metric on the sphere with a circle of symmetry has a C¹ isometric embedding in space exactly if the integral of the curvature over each disc about each of the two fixed points is at least 0.

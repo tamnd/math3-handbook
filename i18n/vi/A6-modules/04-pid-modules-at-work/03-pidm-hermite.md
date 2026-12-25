@@ -1,7 +1,7 @@
 ---
 title: Dạng chuẩn Hermite
 source: content/A6-modules/04-pid-modules-at-work/03-pidm-hermite.md
-source_hash: "0a565028"
+source_hash: "b1a5525a"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,12 @@ Một ma trận nguyên $H$ cỡ $m \times n$ có **dạng chuẩn Hermite** khi
 4. các phần tử phía trên mỗi phần tử trụ đã được rút gọn: $0 \leq h_{k j_i} < h_{i j_i}$ với $k < i$.
 :::
 
+::: lean def:pidm-hermite-form
+:::
+
 Điều kiện 1 và 2 tạo thành một dạng bậc thang, nên các phần tử phía dưới mỗi phần tử trụ bằng $0$. Số nguyên $r$ là hạng của $H$, và các hàng khác không độc lập tuyến tính. Trên $\mathbb{Z}$, nói chung các phép biến đổi hàng không biến được một phần tử trụ thành $1$, và điều kiện 4 thay “các phần tử phía trên một phần tử trụ bằng $0$” bằng “chúng là các số dư modulo phần tử trụ”.
 
-::: theorem thm:pidm-hermite (Dạng chuẩn Hermite)
+::: theorem thm:pidm-hermite (Dạng chuẩn Hermite) {lean="none: Mathlib không có dạng chuẩn Hermite"}
 Cho $A$ là một ma trận nguyên cỡ $m \times n$.
 
 1. Tồn tại một ma trận nguyên khả nghịch $U$ sao cho $H = UA$ có dạng chuẩn Hermite.
@@ -48,7 +51,7 @@ Bước thứ hai là $R_3 - 5R_2$. Bước thứ ba đổi dấu $R_2$ và rút
 
 ## Thuật toán
 
-::: algorithm alg:pidm-hermite (Dạng chuẩn Hermite)
+::: algorithm alg:pidm-hermite (Dạng chuẩn Hermite) {lean="none: chứng minh rằng phương pháp đúng dựa vào dạng chuẩn Hermite, mà Lean chưa có"}
 Đầu vào: một ma trận nguyên $A$ cỡ $m \times n$. Đầu ra: $H$ có dạng chuẩn Hermite và một ma trận khả nghịch $U$ với $H = UA$, cùng hạng $r$.
 
 1. $H \gets A$, $U \gets I_m$, $r \gets 0$
@@ -84,11 +87,11 @@ r++
 
 Hàm `Div` của `math/big` làm tròn về phía $-\infty$ khi số chia dương, đó chính là phần nguyên dưới của bước 6.
 
-## Các lưới con của mặt phẳng
+## Các dàn con của mặt phẳng
 
 Một nhóm con $\Lambda \subseteq \mathbb{Z}^2$ có chỉ số hữu hạn $n$ thì có hạng $2$. Dạng chuẩn Hermite của nó có hai hàng khác không, và theo dạng bậc thang, nó là
 $$ \begin{pmatrix} a & b \\ 0 & d \end{pmatrix}, \qquad a, d > 0, \quad 0 \leq b < d , $$
-với $ad = n$, vì chỉ số là giá trị tuyệt đối của định thức (@prop:fab-index-det). Theo @thm:pidm-hermite, mỗi $\Lambda$ có đúng một cơ sở như vậy. Đây là danh sách của @prop:snf-sublattice-count, nên A4 đã viết ra dạng chuẩn Hermite trong mặt phẳng, và số đếm $\sigma(n) = \sum_{d \mid n} d$ của nó là số các ma trận này. @fig:pidm-hermite vẽ một nhóm con cùng hai cơ sở của nó, và @fig:pidm-sublattices vẽ bảy lưới có chỉ số $4$ của @ex:snf-index-four.
+với $ad = n$, vì chỉ số là giá trị tuyệt đối của định thức (@prop:fab-index-det). Theo @thm:pidm-hermite, mỗi $\Lambda$ có đúng một cơ sở như vậy. Đây là danh sách của @prop:snf-sublattice-count, nên A4 đã viết ra dạng chuẩn Hermite trong mặt phẳng, và số đếm $\sigma(n) = \sum_{d \mid n} d$ của nó là số các ma trận này. @fig:pidm-hermite vẽ một nhóm con cùng hai cơ sở của nó, và @fig:pidm-sublattices vẽ bảy dàn có chỉ số $4$ của @ex:snf-index-four.
 
 ::: figure fig:pidm-hermite {fig=a6-pidm-hermite width=0.9}
 Nhóm con $\Lambda \subseteq \mathbb{Z}^2$ có chỉ số $8$ sinh bởi $(3, 1)$ và $(1, 3)$. Bên trái: ô ứng với cơ sở này. Bên phải: ô ứng với cơ sở Hermite $(1, 3)$, $(0, 8)$ của nó, cơ sở duy nhất có dạng $(a, b)$, $(0, d)$ với $0 \leq b < d$. Cả hai ô đều có diện tích $8$, và $\Lambda$ là tập các $(x, y)$ với $y \equiv 3x \pmod 8$.
@@ -104,7 +107,7 @@ Trong $\mathbb{Z}^3$, cách đếm tương tự dùng được với các ma tr�
 
 Dạng chuẩn Smith giải được các phương trình tuyến tính với nghiệm nguyên. Cho $R$ là một miền iđêan chính, $A$ là một ma trận cỡ $m \times n$ trên $R$ và $b \in R^m$. Ta tìm mọi $x \in R^n$ với $Ax = b$.
 
-::: theorem thm:pidm-integer-systems (Hệ phương trình tuyến tính trên một miền iđêan chính)
+::: theorem thm:pidm-integer-systems (Hệ phương trình tuyến tính trên một miền iđêan chính) {lean="none: thư viện này chưa phát biểu tiêu chuẩn chia hết và dạng của các nghiệm"}
 Cho $D = PAQ$ là dạng chuẩn Smith của $A$, với các phần tử đường chéo khác không $d_1, \dots, d_r$, và cho $c = Pb$.
 
 1. Hệ $Ax = b$ có nghiệm trong $R^n$ khi và chỉ khi $d_i \mid c_i$ với $i \leq r$ và $c_i = 0$ với $r < i \leq m$.
@@ -128,7 +131,7 @@ $$ x = Q y = (-4, 3, 0) + t\,(1, -2, 1), \qquad t \in \mathbb{Z} . $$
 Trên $\mathbb{Q}$, hệ có nghiệm với mọi $b$, vì $A$ có hạng $2$. Trên $\mathbb{Z}$, vế phải $b = (1, 0)$ không cho nghiệm nào, vì $2x_1 + 4x_2 + 6x_3$ là số chẵn.
 :::
 
-::: algorithm alg:pidm-solve (Nghiệm nguyên của một hệ phương trình tuyến tính)
+::: algorithm alg:pidm-solve (Nghiệm nguyên của một hệ phương trình tuyến tính) {lean="none: phương pháp cần dạng Smith của một ma trận nguyên như một tích với các ma trận khả nghịch, mà Mathlib không có"}
 Đầu vào: một ma trận nguyên $A$ cỡ $m \times n$ và $b \in \mathbb{Z}^m$. Đầu ra: “vô nghiệm”, hoặc $x_0$ và một cơ sở $q_{r+1}, \dots, q_n$ của tập nghiệm của $Ax = 0$, như trong @eq:pidm-solutions.
 
 1. tính $D = PAQ$ bằng @alg:snf-smith, cùng hạng $r$ của nó

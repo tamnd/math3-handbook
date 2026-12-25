@@ -1,7 +1,7 @@
 ---
 title: "Kiểu dữ liệu trừu tượng"
 source: content/D12-algorithms/04-data-structures/01-dst-adt.md
-source_hash: "44b974f5"
+source_hash: "297ab0b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một **kiểu dữ liệu trừu tượng** là một tập các trạng thái 
 Nếu các khóa lấy từ một tập được sắp thứ tự toàn phần, một từ điển có thứ tự còn có các thao tác Min, Max, Successor($k$) và Predecessor($k$).
 :::
 
+::: lean def:dst-dictionary
+:::
+
 Một cấu trúc dữ liệu cài đặt một kiểu dữ liệu trừu tượng: nó lưu trạng thái trong bộ nhớ của máy RAM theo từ (@def:amz-word-ram) và cho một phương pháp cho mỗi thao tác. Hai cấu trúc cho cùng một kiểu có thể có chi phí khác nhau. Ta viết $n$ cho số khóa được lưu.
 
 Ba kiểu đơn giản đến trước. Một [ngăn xếp]{.idx} có các thao tác Push và Pop, và Pop bỏ phần tử được đẩy vào sau cùng. Một [hàng đợi]{.idx} có Enqueue và Dequeue, và Dequeue bỏ phần tử được đưa vào hàng đợi đầu tiên. Mảng động của @alg:amz-dynamic-array cho một ngăn xếp với $O(1)$ bước khấu hao cho mỗi thao tác, và hai ngăn xếp cho một hàng đợi (@alg:amz-two-stack-queue). Một [danh sách liên kết]{.idx} lưu mỗi phần tử trong một khối bộ nhớ cùng với địa chỉ của phần tử tiếp theo. Nó chèn hoặc bỏ một phần tử cạnh một phần tử đã biết trong $O(1)$ bước, nhưng nó chỉ tới được phần tử thứ $i$ sau $i$ bước. Một mảng tới được phần tử thứ $i$ trong một bước, nhưng một lần chèn vào giữa phải dời tới $n$ phần tử.
@@ -33,6 +36,9 @@ Một **hàng đợi ưu tiên** lưu một tập hữu hạn các phần tử, 
 - DecreaseKey($v, k$): với một phần tử $v$ trong hàng đợi và $k \le \kappa(v)$, đặt $\kappa(v) = k$.
 
 Một hàng đợi ưu tiên gộp được còn có thao tác Union($Q_1, Q_2$), trả về một hàng đợi chứa các phần tử của cả hai.
+:::
+
+::: lean def:dst-priority-queue
 :::
 
 DecreaseKey chỉ định phần tử $v$, chứ không chỉ định khóa của nó. Vậy cấu trúc phải tìm ra $v$ mà không tìm kiếm theo khóa, qua một con trỏ hoặc một chỉ số mà nó giữ cho mỗi phần tử. Một từ điển cũng có thể tìm khóa nhỏ nhất, nhưng một hàng đợi ưu tiên cần ít hơn một từ điển và có thể nhanh hơn.

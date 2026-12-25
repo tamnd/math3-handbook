@@ -1,7 +1,7 @@
 ---
 title: Miền nằm giữa hai đồ thị
 source: content/N2-multivariable-calculus/10-multiple-integrals/05-mult-regions.md
-source_hash: "d04387f9"
+source_hash: "ee0fa6ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ D = \{ (x, y) : a \le x \le b, \ g(x) \le y \le h(x) \} $$
 là một miền loại 1. Cho $p, q \colon [c, d] \to \mathbb{R}$ liên tục với $p \le q$. Tập
 $$ D = \{ (x, y) : c \le y \le d, \ p(y) \le x \le q(y) \} $$
 là một miền loại 2.
+:::
+
+::: lean def:mult-region-types
 :::
 
 Biên của một miền loại 1 gồm hai đồ thị và nhiều nhất hai đoạn thẳng đứng. Chúng có thể tích không theo @prop:content-zero-graph, nên miền đó đo được Jordan, và mọi hàm liên tục trên nó đều khả tích theo @prop:mult-continuous-region. Điều tương tự đúng với loại 2, vẽ trong @fig:mult-region-type-2.

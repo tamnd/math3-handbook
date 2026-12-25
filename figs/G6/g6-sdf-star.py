@@ -29,7 +29,7 @@ for z in PTS:
 
 ALT = ("Two panels. (a) The quarter plane x, y > 0 with eight points on two quarter circles. At each point a dark "
        "arrow points away from 0 and an accent arrow is perpendicular to it, turned counterclockwise; the arrows are "
-       "longer at the outer points. (b) The upper half plane of w with the images of the points on two half circles. "
+       "longer at the outer points. (b) The upper half-plane of w with the images of the points on two half circles. "
        "Again a dark arrow points away from 0 and an accent arrow is perpendicular to it, and all have one length.")
 
 

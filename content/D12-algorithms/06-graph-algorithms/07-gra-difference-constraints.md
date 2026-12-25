@@ -16,6 +16,9 @@ Let there be no negative cycle. The vertex $v_0$ reaches every vertex, so each $
 Let $C = (v_{i_0}, v_{i_1}, \dots, v_{i_k} = v_{i_0})$ be a negative cycle. It does not pass through $v_0$, since no arc enters $v_0$. Each of its arcs is a constraint $x_{i_t} - x_{i_{t-1}} \le b_t$. Add these $k$ inequalities for any $x$. The left sides add up to 0, and the right sides to $w(C) < 0$. So no $x$ satisfies them all. The constraint graph has $n + 1$ vertices and $m + n$ arcs, so @thm:gra-bellman-ford gives the bound.
 :::
 
+::: lean prop:gra-difference-constraints
+:::
+
 @fig:gra-difference-constraints shows five constraints in four unknowns. The Bellman-Ford algorithm gives $x = (-3, 0, -2, -3)$, and each constraint holds, four of them with equality. If the last bound $-3$ is lowered to $-4$, the cycle $v_1, v_2, v_4, v_1$ gets the weight $3 - 4 + 0 = -1$. Indeed the sum of $x_2 - x_1 \le 3$, $x_4 - x_2 \le -4$ and $x_1 - x_4 \le 0$ gives $0 \le -1$, so that system has no solution. The function `SolveDifference` of the Go package builds the graph and runs `BellmanFord`. Its test checks every constraint of the solution and compares the verdict with Floyd-Warshall on random systems.
 
 ::: figure fig:gra-difference-constraints {fig=d12-gra-difference-constraints width=0.9}

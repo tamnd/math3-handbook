@@ -1,0 +1,12 @@
+key: krieger1970
+type: article
+authors: [Wolfgang Krieger]
+title: On entropy and generators of measure-preserving transformations
+journal: Transactions of the American Mathematical Society
+volume: 149
+number: 2
+year: 1970
+pages: 453-464
+doi: 10.1090/s0002-9947-1970-0259068-3
+open: true
+note: Proves that an ergodic invertible system of finite entropy has a finite generator, and bounds the number of its cells by the entropy. An erratum is in volume 168 (1972), page 519.

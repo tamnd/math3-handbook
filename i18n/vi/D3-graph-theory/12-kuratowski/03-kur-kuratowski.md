@@ -1,14 +1,14 @@
 ---
 title: "Định lý Kuratowski"
 source: content/D3-graph-theory/12-kuratowski/03-kur-kuratowski.md
-source_hash: "a18b8373"
+source_hash: "b9fa0d3f"
 translator: agent
 reviewed_by: ""
 ---
 
 Bây giờ ta chứng minh định lý mà D1 đã phát biểu ở @thm:col-kuratowski. Chứng minh này là của C. Thomassen [@thomassen1981]. Nó đưa định lý về các đồ thị 3-liên thông, co một cạnh nhờ bổ đề Thomassen (@thm:kcon-contractible-edge), vẽ đồ thị nhỏ hơn bằng quy nạp, rồi kéo cạnh đó ra trở lại.
 
-::: theorem thm:kur-kuratowski (Định lý Kuratowski)
+::: theorem thm:kur-kuratowski (Định lý Kuratowski) {lean="none: Kuratowski's theorem is not in Mathlib, and it needs plane drawings"}
 Một đồ thị là phẳng khi và chỉ khi nó không có đồ thị con Kuratowski nào.
 :::
 
@@ -16,7 +16,7 @@ Một đồ thị phẳng không có đồ thị con Kuratowski nào, theo @cor:
 
 ## Đưa về đồ thị 3-liên thông
 
-::: lemma lem:kur-three-connected-reduction (Phản ví dụ nhỏ nhất là 3-liên thông)
+::: lemma lem:kur-three-connected-reduction (Phản ví dụ nhỏ nhất là 3-liên thông) {lean="none: a step in the proof of Kuratowski's theorem, which needs plane drawings"}
 Đồ thị $G$ là 3-liên thông.
 :::
 
@@ -34,7 +34,7 @@ Nếu $H_1$ có một đồ thị con Kuratowski $K$, thì $K$ dùng cạnh $xy$
 
 Theo @lem:kur-three-connected-reduction, $G$ là 3-liên thông, và $G \ne K_4$ vì $K_4$ phẳng. Theo @thm:kcon-contractible-edge, $G$ có một cạnh $e = xy$ sao cho $G/e$ là 3-liên thông. Đồ thị $G/e$ có ít cạnh hơn $G$, và nó không có đồ thị con Kuratowski nào theo @lem:kur-contraction. Vậy $G/e$ phẳng. Khi đó bổ đề tiếp theo chỉ ra rằng $G$ phẳng, mâu thuẫn này chứng minh @thm:kur-kuratowski.
 
-::: lemma lem:kur-extend-embedding (Kéo một cạnh ra)
+::: lemma lem:kur-extend-embedding (Kéo một cạnh ra) {lean="none: needs plane drawings and their faces"}
 Cho $G$ là một đồ thị 3-liên thông không có đồ thị con Kuratowski nào, và cho $e = xy$ là một cạnh sao cho $G/e$ là 3-liên thông và phẳng. Khi đó $G$ phẳng.
 :::
 
@@ -66,7 +66,7 @@ Hai trường hợp còn lại của @lem:kur-extend-embedding, vẽ đậm. (a)
 
 K. Wagner phát biểu định lý bằng minor năm 1937 [@wagner1937].
 
-::: theorem thm:kur-wagner (Định lý Wagner)
+::: theorem thm:kur-wagner (Định lý Wagner) {lean="none: rests on Kuratowski's theorem and graph minors"}
 Một đồ thị là phẳng khi và chỉ khi nó không có $K_5$ và cũng không có $K_{3,3}$ là minor.
 :::
 

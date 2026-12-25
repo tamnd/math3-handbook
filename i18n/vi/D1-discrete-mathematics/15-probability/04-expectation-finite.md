@@ -1,7 +1,7 @@
 ---
 title: Biến ngẫu nhiên và kỳ vọng
 source: content/D1-discrete-mathematics/15-probability/04-expectation-finite.md
-source_hash: "7554bf8c"
+source_hash: "b5a48e30"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Nhiều câu hỏi về một phép thử hỏi một con số: tổng của hai
 Một **biến ngẫu nhiên** trên một không gian xác suất hữu hạn $\Omega$ là một hàm $X \colon \Omega \to \mathbb{R}$.
 :::
 
+::: lean def:random-variable-finite
+:::
+
 Bản thân một biến ngẫu nhiên không có tính ngẫu nhiên; tính ngẫu nhiên nằm ở việc chọn kết cục. Với một giá trị $x$, ta viết $\{X = x\}$ cho biến cố $\{\omega \in \Omega : X(\omega) = x\}$, và $\mathbb{P}(X = x)$ cho xác suất của nó. Danh sách các giá trị của $X$ cùng với các xác suất này là phân phối của $X$. Tổng $S$ của hai con xúc xắc là một biến ngẫu nhiên trên 36 kết cục, với $\mathbb{P}(S = 7) = 6/36$ và $\mathbb{P}(S = 12) = 1/36$.
 
 ::: definition def:indicator-variable (Biến chỉ thị)
 **Biến chỉ thị** của một biến cố $A$ là biến ngẫu nhiên $\chi_A$ với $\chi_A(\omega) = 1$ khi $\omega \in A$ và $\chi_A(\omega) = 0$ khi $\omega \notin A$.
+:::
+
+::: lean def:indicator-variable
 :::
 
 Đây là hàm chỉ thị của Chương 1, cho tập con $A$ của $\Omega$. Các biến chỉ thị biến phép đếm thành tổng. Nếu $X$ đếm xem có bao nhiêu biến cố trong số $A_1, \dots, A_n$ xảy ra, thì $X = \chi_{A_1} + \dots + \chi_{A_n}$, vì tại mỗi kết cục, vế phải cộng 1 cho mỗi biến cố chứa kết cục đó, như @fig:indicator-sum cho thấy.
@@ -33,6 +39,9 @@ Một kết cục của mười lần tung một đồng xu, và các biến ch�
 $$ \mathbb{E}[X] = \sum_{\omega \in \Omega} p(\omega) \, X(\omega) . $$
 :::
 
+::: lean def:expectation-finite
+:::
+
 Tổng có một số hạng cho mỗi kết cục. Nếu nhóm các kết cục theo giá trị của $X$, ta được một tổng theo các giá trị.
 
 ::: proposition prop:dp-expectation-values (Kỳ vọng tính theo các giá trị)
@@ -42,6 +51,9 @@ trong đó $x$ chạy qua các giá trị của $X$.
 
 ::: proof
 Các biến cố $\{X = x\}$ với các giá trị $x$ khác nhau đôi một rời nhau, và hợp của chúng là $\Omega$. Vậy tổng trên $\Omega$ tách thành các tổng trên các biến cố này. Trên $\{X = x\}$, số hạng $p(\omega) X(\omega)$ là $p(\omega) \, x$, và tổng của $p(\omega)$ trên biến cố đó là $\mathbb{P}(X = x)$.
+:::
+
+::: lean prop:dp-expectation-values
 :::
 
 Với một con xúc xắc cân đối, @eq:dp-mean-values cho $\mathbb{E}[X] = (1 + 2 + \dots + 6)/6 = 7/2$. Kỳ vọng không nhất thiết là một giá trị của $X$; nó là khối tâm của phân phối, với trọng lượng $\mathbb{P}(X = x)$ đặt tại điểm $x$. Với một biến chỉ thị, $\mathbb{E}[\chi_A] = 1 \cdot \mathbb{P}(A) + 0 \cdot \mathbb{P}(A^c) = \mathbb{P}(A)$.
@@ -78,6 +90,9 @@ Tổng của hai con xúc xắc có trung bình $7/2 + 7/2 = 7$, và $n$ phép t
 Các biến ngẫu nhiên $X$ và $Y$ trên cùng một không gian là độc lập khi $\mathbb{P}(X = x, Y = y) = \mathbb{P}(X = x) \, \mathbb{P}(Y = y)$ với mọi giá trị $x$ của $X$ và $y$ của $Y$.
 :::
 
+::: lean def:dp-independent-variables
+:::
+
 Ở đây $\mathbb{P}(X = x, Y = y)$ là xác suất của biến cố $\{X = x\} \cap \{Y = y\}$. Hai con xúc xắc là các biến ngẫu nhiên độc lập theo @prop:dp-product-independent. Tính tuyến tính đúng với mọi biến ngẫu nhiên; quy tắc tích dưới đây cần tính độc lập.
 
 ::: proposition prop:dp-product-mean (Trung bình của một tích)
@@ -86,6 +101,9 @@ Nếu $X$ và $Y$ độc lập, thì $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{
 
 ::: proof
 Nhóm các kết cục theo cặp giá trị $(X, Y)$, như trong chứng minh của @prop:dp-expectation-values: $\mathbb{E}[XY] = \sum_{x, y} x y \, \mathbb{P}(X = x, Y = y)$. Theo tính độc lập, tổng kép là $\sum_x x \, \mathbb{P}(X = x) \cdot \sum_y y \, \mathbb{P}(Y = y)$.
+:::
+
+::: lean prop:dp-product-mean
 :::
 
 Với $X = Y = \chi_A$ và $0 < \mathbb{P}(A) < 1$, quy tắc không đúng: $\mathbb{E}[\chi_A \chi_A] = \mathbb{P}(A)$, nhưng $\mathbb{E}[\chi_A]^2 = \mathbb{P}(A)^2$.
@@ -102,6 +120,9 @@ Một máy tính có thể chạy một phép thử nhiều lần nhờ một b�
 3. $\quad$ chạy phép thử một lần, với các số ngẫu nhiên mới
 4. $\quad$ nếu $A$ xảy ra, $h \gets h + 1$
 5. trả về $h / T$
+:::
+
+::: lean alg:simulate-finite
 :::
 
 Giá trị trả về là trung bình của $T$ biến chỉ thị của $A$ trong các lần chạy, nên kỳ vọng của nó là $\mathbb{P}(A)$ theo tính tuyến tính. Mục 5 chỉ ra rằng sai số của nó có bậc $1/\sqrt{T}$. Bản Go nhận phép thử dưới dạng một hàm và một bộ sinh có hạt giống, để một lần chạy với cùng hạt giống cho cùng một ước lượng.

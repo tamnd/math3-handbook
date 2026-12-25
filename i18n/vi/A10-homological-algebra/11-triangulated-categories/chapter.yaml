@@ -1,0 +1,9 @@
+title: "Các phạm trù tam giác"
+budget: 24
+concepts: [triangulated-category, distinguished-triangle, octahedral-axiom, homological-functor, triangulated-functor, compact-object-triangulated, localization-of-category, calculus-of-fractions, thick-subcategory, verdier-quotient, homotopy-colimit-sequence]
+figures: [a10-tria-opening, a10-tria-triangle, a10-tria-octahedron, a10-tria-quotients, a10-tria-fill, a10-tria-roof, a10-tria-ore, a10-tria-quotient, a10-tria-telescope]
+sources: [verdier1996, may1999, neeman2001, neeman1996, kashiwaraschapira2006, muroschwedestrickland2007, schlichting2002, weibel1994, mathlib2026]
+source: content/A10-homological-algebra/11-triangulated-categories/chapter.yaml
+source_hash: "8f8d5dcd"
+translator: agent
+reviewed_by: ""

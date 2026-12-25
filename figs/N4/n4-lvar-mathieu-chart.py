@@ -98,10 +98,11 @@ for tg, k2 in zip(TONGUES, BASES):
     POLYS.append(base + [(hi, q) for q, lo, hi in tg] + [(lo, q) for q, lo, hi in tg][::-1])
 DOTS = [(1.0, 0.1), (-0.1, 0.5), (-0.1, 0.4)]
 
-ALT = ("The plane with a from minus 1 to 10 across and q from 0 to 4 up. Shaded tongues of instability rise from "
-       "the points a = 0, 1, 4 and 9 of the bottom axis and widen upward; the one from 0 covers the left edge. "
-       "Between them white regions of stability narrow as q grows. Three dots sit near the bottom: one in the "
-       "tongue at a = 1, and two at a = minus 0.1, one in the white region and one just inside the shaded part.")
+ALT = ("The plane with a from minus 1 to 10 across and q from 0 to 4 up. Shaded tongues of instability rise from the "
+       "points a = 1, 4 and 9 of the bottom axis and widen upward. Another shaded region, left of a = 0, fills the "
+       "lower left corner. Between them white regions of stability narrow as q grows. Three dots sit near the "
+       "bottom: one in the tongue at a = 1, and two at a = minus 0.1, one in the white region and one just inside "
+       "the shaded part.")
 H_IN = 2.6
 
 

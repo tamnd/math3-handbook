@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-ztrf-factor.py in Vietnamese.
+# Alt: Ba đồ thị. Đồ thị thứ nhất cho thấy đường tròn đơn vị với ba chấm ở bên trong và ba vòng tròn nhỏ ở bên ngoài, và một đoạn thẳng từ mỗi chấm đến ảnh đối xứng của nó. Đồ thị thứ hai là một đường cong dương từ 0 đến pi, nhỏ cho đến khoảng pi/3 với giá trị nhỏ nhất gần 1, và cao ở gần pi. Đồ thị thứ ba có bốn đường đi lên trên các hệ số từ 0 đến 3 và cùng kết thúc tại 3.874. Đường nét liền nằm trên ba đường kia tại ba hệ số đầu tiên.
+'(a)~the zeros of $G$': '(a)~các không điểm của $G$'
+'(c)~energy up to tap $n$': '(c)~năng lượng đến hệ số $n$'

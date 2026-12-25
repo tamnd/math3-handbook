@@ -1,7 +1,7 @@
 ---
 title: Bổ đề địa phương
 source: content/D4-probabilistic-method/05-local-lemma/02-lll-statement.md
-source_hash: "e612d5ed"
+source_hash: "2a0af65b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bổ đề gán cho mỗi biến cố $A_i$ một trọng số $x_i$ trong $[0, 
 
 Định lý sau là **bổ đề địa phương Lovász**.
 
-::: theorem thm:lll-general (Bổ đề địa phương Lovász)
+::: theorem thm:lll-general (Bổ đề địa phương Lovász) {lean="none: the local lemma is not in Mathlib; the induction on conditional probabilities is long"}
 Cho $A_1, \dots, A_n$ là các biến cố có một đồ thị phụ thuộc của các biến cố $D$, và cho $\Gamma(i)$ là tập các đỉnh kề với $i$ trong $D$. Giả sử có các số thực $x_1, \dots, x_n$ trong $[0, 1)$ với
 $$ \mathbb{P}(A_i) \le x_i \prod_{j \in \Gamma(i)} (1 - x_j) \qquad \text{với mỗi } i \in [n] . $$ {#eq:lll-general}
 Khi đó
@@ -54,7 +54,7 @@ và @thm:lll-general cho $\mathbb{P}(\text{không cạnh nào đơn sắc}) \ge 
 
 Khi mọi biến cố có cùng một cận $p$ và các bậc không vượt quá $d$, các trọng số bằng nhau cho một điều kiện ngắn gọn.
 
-::: corollary cor:lll-symmetric (Bổ đề địa phương đối xứng)
+::: corollary cor:lll-symmetric (Bổ đề địa phương đối xứng) {lean="none: rests on thm:lll-general"}
 Cho $A_1, \dots, A_n$ là các biến cố có một đồ thị phụ thuộc của các biến cố trong đó mỗi đỉnh có bậc không vượt quá $d$, và cho $\mathbb{P}(A_i) \le p$ với mỗi $i$. Nếu
 $$ e \, p \, (d + 1) \le 1 , $$ {#eq:lll-symmetric}
 thì $\mathbb{P}\big( \bigcap_{i} A_i^c \big) > 0$.
@@ -84,7 +84,7 @@ Bổ đề địa phương đối xứng trên các thang lôgarit, với $1 \le
 
 Trong một số ứng dụng, các biến cố không độc lập với các biến cố không kề với chúng, nhưng chúng trở nên ít khả năng xảy ra hơn khi các biến cố không kề ấy được tránh. Chứng minh của @thm:lll-general chỉ dùng tính độc lập ở một chỗ, đẳng thức $\mathbb{P}(A_i \cap C_{S_2}) = \mathbb{P}(A_i) \, \mathbb{P}(C_{S_2})$. Ở đó bất đẳng thức $\le$ là đủ, và điều này cho dạng sau [@erdosspencer1991].
 
-::: proposition prop:lll-lopsided (Bổ đề địa phương lệch)
+::: proposition prop:lll-lopsided (Bổ đề địa phương lệch) {lean="none: rests on the proof of thm:lll-general"}
 Cho $A_1, \dots, A_n$ là các biến cố và $D$ là một đồ thị trên $[n]$ với các tập đỉnh kề $\Gamma(i)$. Giả sử
 $$ \mathbb{P}\Big( A_i \;\Big|\; \bigcap_{j \in S} A_j^c \Big) \le \mathbb{P}(A_i) $$
 với mỗi $i$ và mỗi $S \subseteq [n] \setminus (\Gamma(i) \cup \{i\})$ có $\mathbb{P}\big( \bigcap_{j \in S} A_j^c \big) > 0$. Nếu $x_1, \dots, x_n$ trong $[0, 1)$ thỏa mãn @eq:lll-general thì @eq:lll-product đúng.

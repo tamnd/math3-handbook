@@ -1,7 +1,7 @@
 ---
 title: "Các hàm trên đường tròn"
 source: content/N8-fourier-analysis/01-fourier-series/02-fser-circle.md
-source_hash: "2259f4e3"
+source_hash: "29fa7615"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Do đó $L^\infty(\mathbb{T}) \subseteq L^2(\mathbb{T}) \subseteq L^1(\mathbb{T}
 
 Với $a \in \mathbb{R}$ và $f$ trên $\mathbb{T}$, bản tịnh tiến $f(\theta - a)$ lại là một hàm trên $\mathbb{T}$. Theo @eq:fser-shift, nó có cùng chuẩn trong mỗi $L^p(\mathbb{T})$.
 
-::: lemma lem:fser-translation (Tính liên tục của phép tịnh tiến trên đường tròn)
+::: lemma lem:fser-translation (Tính liên tục của phép tịnh tiến trên đường tròn) {lean="none: Mathlib has no continuity of translation in Lp of the circle"}
 Cho $1 \le p < \infty$ và $f \in L^p(\mathbb{T})$. Khi đó $\lVert f(\cdot - a) - f \rVert_p \to 0$ khi $a \to 0$.
 :::
 

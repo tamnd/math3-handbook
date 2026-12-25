@@ -1,0 +1,12 @@
+key: grafakos2014
+type: book
+authors: [Loukas Grafakos]
+title: Classical Fourier Analysis
+publisher: Springer
+series: Graduate Texts in Mathematics 249
+edition: 3
+year: 2014
+doi: 10.1007/978-1-4939-1194-3
+isbn: 978-1-4939-1193-6
+open: false
+note: A graduate text on L^p spaces, interpolation, maximal functions, Fourier series, singular integrals and Littlewood-Paley theory. Chapter 1 has the theorems of Marcinkiewicz and of Riesz and Thorin, Stein's theorem and Lorentz spaces.

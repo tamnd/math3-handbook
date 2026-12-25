@@ -8,6 +8,9 @@ A vector records its length in its type: `Vec α 3` is the type of the lists of 
 An **inductive family** is a declaration `inductive T (p⃗ : P⃗) : (ı⃗ : I⃗) → Sort u` whose constructors return $T\,\vec{p}\,\vec{e}$ for index terms $\vec{e}$ that may differ from constructor to constructor. The parameters $\vec{p}$ are the same in each constructor and in each recursive argument. The indices $\vec{\imath}$ may take any values there, and $T$ does not occur in them.
 :::
 
+::: lean def:indt-family
+:::
+
 A parameter is fixed for the whole declaration, and an index is part of what the constructors build: in `Vec α n` the type `α` is a parameter and `n` is an index. @def:indt-positive already allows indices, and the recipe of @def:indt-recursor changes in two places. The motive takes the indices, $\mathrm{motive} : (\vec{\imath} : \vec{I}) \to T\,\vec{p}\,\vec{\imath} \to \mathrm{Sort}\,v$, and each case ends in $\mathrm{motive}\,\vec{e}\,(c\,\vec{a})$, with the indices that the constructor gives. For `Vec` the case of `cons` is `(a : α) → {n : Nat} → (v : Vec α n) → motive n v → motive (n + 1) (Vec.cons a v)`, in the program and in `#check @Vec.rec` alike. @fig:indt-families draws the family.
 
 ::: figure fig:indt-families {fig=f7-indt-families width=1.0}
@@ -49,6 +52,9 @@ with the motive $\lambda s.\,A_j[a_i := \mathrm{proj}_i\,s]$. Then the definitio
 
 ::: proof
 By induction on $j$. The case $\lambda \vec{a}.\,a_j$ has the type $(\vec{a} : \vec{A}) \to A_j$, and the recursor asks for $(\vec{a} : \vec{A}) \to A_j[a_i := \mathrm{proj}_i\,(\mathrm{mk}\,\vec{a})]$. For $i < j$, the earlier step gives $\mathrm{proj}_i\,(\mathrm{mk}\,\vec{a}) \to_\iota a_i$, so the two types are equal by definition and $\mathrm{proj}_j$ has its type. Its ι-step is $S.\mathrm{rec}\,(\lambda \vec{a}.\,a_j)\,(\mathrm{mk}\,\vec{a}) \to (\lambda \vec{a}.\,a_j)\,\vec{a} \to_\beta a_j$. For the last claim, use the recursor into propositions with the motive $\lambda s.\,\mathrm{mk}\,(\mathrm{proj}_1\,s) \cdots (\mathrm{proj}_m\,s) = s$. At $s = \mathrm{mk}\,\vec{a}$ the left side reduces to $\mathrm{mk}\,\vec{a}$ by the ι-steps, so the case is a proof of $\mathrm{mk}\,\vec{a} = \mathrm{mk}\,\vec{a}$ by reflexivity.
+:::
+
+::: lean prop:indt-projection
 :::
 
 The structure types of F4 ([[structure-type|structure types]]) are these types. Lean makes the projections primitive: `#print Point.x` shows `fun self => self.1`, and the kernel reduces `(Point.mk x y).1` to `x`, as the ι-step above does. The last claim of @prop:indt-projection holds in Lean by definition, a rule called eta for structures:

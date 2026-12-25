@@ -1,7 +1,7 @@
 ---
 title: Phép nghịch đảo qua đường tròn
 source: content/G2-classical-geometry/11-disc-half-plane/01-pdh-inversion.md
-source_hash: "ded33b48"
+source_hash: "6737915e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phép phản xạ qua một đường thẳng giữ cố định đường thẳ
 Cho $C$ là một đường tròn có tâm $O$ và bán kính $r$. **Phép nghịch đảo qua đường tròn** $C$ biến mỗi điểm $P \ne O$ thành điểm $P'$ trên tia từ $O$ qua $P$ với
 $$OP \cdot OP' = r^2.$$
 Ta viết $\iota_C$, hoặc $\iota_{a,r}$ khi $C$ có tâm $a$ và bán kính $r$.
+:::
+
+::: lean def:pdh-inversion
 :::
 
 Một điểm của $C$ được giữ cố định, một điểm bên trong $C$ đi ra bên ngoài, và một điểm gần $O$ đi ra rất xa. Vì cũng có $OP' \cdot OP = r^2$, nên $\iota_C(P') = P$, vậy $\iota_C \circ \iota_C$ là ánh xạ đồng nhất. Tâm không có ảnh. Ta thêm một điểm $\infty$ vào mặt phẳng và đặt $\iota_C(O) = \infty$ và $\iota_C(\infty) = O$. Khi đó $\iota_C$ là một song ánh của $\mathbb{C} \cup \{ \infty \}$.
@@ -29,6 +32,9 @@ $$\iota_{a,r}(z) = a + \frac{r^2}{\overline{z} - \overline{a}}.$$
 Ảnh là $a + t(z - a)$ với $t > 0$ và $t |z - a|^2 = r^2$. Vậy $t = r^2 / |z - a|^2$. Theo @prop:cx-conj-rules, $|z - a|^2 = (z - a)(\overline{z} - \overline{a})$, nên $t(z - a) = r^2 / (\overline{z} - \overline{a})$.
 :::
 
+::: lean prop:pdh-inversion-complex
+:::
+
 Với đường tròn đơn vị, công thức là $\iota_{0,1}(z) = 1 / \overline{z}$. Ánh xạ $s(z) = a + rz$ là một phép đồng dạng (@prop:ipl-complex-form), và
 $$\iota_{a,r} = s \circ \iota_{0,1} \circ s^{-1},$$
 vì $s(1 / \overline{w})$ với $w = (z - a)/r$ bằng $a + r^2 / (\overline{z} - \overline{a})$.
@@ -43,11 +49,14 @@ $$A |z|^2 + \overline{B} z + B \overline{z} + C = 0,$$
 trong đó $A$ và $C$ là số thực, $B$ là số phức và $|B|^2 > AC$. Ta thêm điểm $\infty$ khi $A = 0$.
 :::
 
+::: lean def:pdh-generalized-circle
+:::
+
 Bộ ba $(A, B, C)$ được tập hợp xác định, sai khác một thừa số thực khác $0$. Nếu $A \ne 0$, chia cho $A$. Với $|z + B/A|^2 = |z|^2 + (\overline{B} z + B \overline{z})/A + |B|^2/A^2$, phương trình trở thành
 $$\Big| z + \frac{B}{A} \Big|^2 = \frac{|B|^2 - AC}{A^2},$$
 tức là đường tròn có tâm $-B/A$ và bán kính $\sqrt{|B|^2 - AC} / |A|$. Nếu $A = 0$, thì $B \ne 0$ và phương trình là $2 \operatorname{Re}(\overline{B} z) + C = 0$, một đường thẳng có pháp vectơ $B$. Ngược lại, đường tròn $|z - c| = r$ là bộ ba $(1, -c, |c|^2 - r^2)$ (@prop:plane-circle), và mỗi đường thẳng có một bộ ba với $A = 0$. Các đường tròn qua $0$ là các bộ ba với $C = 0$.
 
-::: theorem thm:pdh-inversion-circles (Phép nghịch đảo biến đường tròn thành đường tròn)
+::: theorem thm:pdh-inversion-circles (Phép nghịch đảo biến đường tròn thành đường tròn) {lean="none: Mathlib có ảnh của một mặt cầu đi qua tâm của phép nghịch đảo, nhưng không có ảnh của mỗi đường tròn suy rộng"}
 Một phép nghịch đảo biến mỗi đường tròn suy rộng lên một đường tròn suy rộng. Với đường tròn đơn vị, ảnh của bộ ba $(A, B, C)$ là bộ ba $(C, B, A)$.
 :::
 
@@ -73,7 +82,7 @@ là phép nghịch đảo qua bộ ba $(A, B, C)$ khi $A \ne 0$, và là phép p
 
 ## Góc
 
-::: theorem thm:pdh-inversion-angles (Phép nghịch đảo giữ các góc)
+::: theorem thm:pdh-inversion-angles (Phép nghịch đảo giữ các góc) {lean="none: Mathlib có đạo hàm của phép nghịch đảo, nhưng không có sự kiện rằng nó giữ các góc"}
 Nếu hai đường cong gặp nhau tại một điểm $P \ne O$ theo góc $\theta$, thì ảnh của chúng qua một phép nghịch đảo gặp nhau tại $\iota(P)$ theo góc $\theta$. Phép nghịch đảo đảo ngược hướng.
 :::
 
@@ -91,7 +100,10 @@ Chứng minh cũng cho thấy phép nghịch đảo kéo giãn bao nhiêu. Gần
 Hai đường tròn gặp nhau tại một điểm $P$ là **hai đường tròn trực giao** nếu các tiếp tuyến của chúng tại $P$ vuông góc với nhau. Một đường thẳng và một đường tròn trực giao nếu đường thẳng đi qua tâm của đường tròn.
 :::
 
-::: lemma lem:pdh-power-of-point (Hai đường tròn trực giao và phương tích của một điểm)
+::: lean def:pdh-orthogonal-circles
+:::
+
+::: lemma lem:pdh-power-of-point (Hai đường tròn trực giao và phương tích của một điểm) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho các đường tròn $C_1$ và $C_2$ có tâm $O_1$, $O_2$ và bán kính $r_1$, $r_2$. Các điều sau tương đương.
 
 1. $C_1$ và $C_2$ trực giao.
@@ -107,7 +119,7 @@ Giả sử $C_1$ và $C_2$ gặp nhau tại $P$. Tiếp tuyến của $C_2$ tạ
 
 Đường tròn đơn vị là bộ ba $(1, 0, -1)$. Một đường tròn suy rộng $(A, B, C)$ trực giao với nó khi và chỉ khi $0 = -A + C$, tức là khi $A = C$. Đây là các đường tròn của định lý tiếp theo, được vẽ trong @fig:pdh-orthogonal.
 
-::: theorem thm:pdh-orthogonal-fixed (Các đường tròn trực giao được giữ cố định)
+::: theorem thm:pdh-orthogonal-fixed (Các đường tròn trực giao được giữ cố định) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $C$ là một đường tròn có tâm $O$.
 
 1. Phép nghịch đảo $\iota_C$ biến mỗi đường tròn trực giao với $C$ lên chính nó.

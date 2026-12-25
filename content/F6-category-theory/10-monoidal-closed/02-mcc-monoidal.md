@@ -18,6 +18,9 @@ $$ (1_A \otimes \lambda_B) \circ \alpha_{A, I, B} = \rho_A \otimes 1_B . $$ {#eq
 The functor $\otimes$ is the monoidal product, $I$ is the **unit object**, $\alpha$ is the associator, and $\lambda$ and $\rho$ are the left and the right unitor. The monoidal category is strict when $\alpha$, $\lambda$ and $\rho$ are identities.
 :::
 
+::: lean def:mcc-monoidal
+:::
+
 The associator is natural in its three variables at once, as in @sec:mcc-opening. The pentagon compares two ways to move the brackets of $((A \otimes B) \otimes C) \otimes D$ to the right, as in @fig:mcc-pentagon. The triangle connects the associator with the unitors.
 
 ::: figure fig:mcc-pentagon {fig=f6-mcc-pentagon width=0.95}
@@ -49,6 +52,9 @@ The package `monoidal` computes the tensor product of two matrices by the follow
 2. for $0 \le i < n$, $0 \le j < m$, $0 \le k < p$ and $0 \le l < q$
 3. | set $c_{i p + k, j q + l} = a_{ij} b_{kl}$
 4. return $C$
+:::
+
+::: lean alg:mcc-kronecker
 :::
 
 The algorithm uses $n m p q$ multiplications. Let $e_i$ and $f_k$ be the bases of the targets of $A$ and $B$, and $e'_j$ and $f'_l$ the bases of their sources. Row $i p + k$ of $C$ belongs to $e_i \otimes f_k$ and column $j q + l$ to $e'_j \otimes f'_l$, so $C$ is the matrix of $A \otimes B$ in the Kronecker order.

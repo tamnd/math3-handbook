@@ -1,7 +1,7 @@
 ---
 title: Hàm bộ phận và hàm tính được
 source: content/F5-computability/01-register-machines/03-rgm-computable.md
-source_hash: "3324010f"
+source_hash: "e4a4a1ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một chương trình biến một đầu vào thành một đầu ra khi lần 
 Cho $A$ và $B$ là các tập. Một **hàm bộ phận** $f$ từ $A$ tới $B$, viết là $f \colon A \rightharpoonup B$, là một hàm từ một tập con $\operatorname{dom} f$ của $A$ tới $B$. Tập $\operatorname{dom} f$ là *miền xác định* của $f$. Với $a \in A$, ta viết $f(a) \downarrow$, và nói rằng $f(a)$ *xác định*, khi $a \in \operatorname{dom} f$, và $f(a) \uparrow$, và nói rằng $f(a)$ *không xác định*, trong trường hợp ngược lại. Hàm bộ phận là *toàn phần* khi $\operatorname{dom} f = A$.
 :::
 
+::: lean def:rgm-partial-function
+:::
+
 Một hàm toàn phần là một hàm theo nghĩa của F1, và mọi hàm đều là một hàm bộ phận. Hàm rỗng, với miền xác định rỗng, cũng là một hàm bộ phận. Với hai biểu thức được dựng từ các hàm bộ phận, ta viết $e_1 \simeq e_2$ khi hoặc cả hai đều không xác định, hoặc cả hai đều xác định và bằng nhau. Vậy $f \simeq g$ có nghĩa là $f$ và $g$ có cùng miền xác định và trùng nhau trên đó. Một hàm hợp như $f(g(a))$ xác định khi $g(a)$ xác định và $f$ xác định tại $g(a)$. Ngược lại, nó không xác định.
 
 ## Hàm tính được
@@ -24,6 +27,9 @@ Mỗi chương trình, với $k$ được chọn là số các đầu vào, cho 
 Cho $P$ là một chương trình và $k \ge 0$. Hàm bộ phận $\varphi^{(k)}_P \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ *được tính bởi* $P$ xác định tại $(x_1, \dots, x_k)$ khi lần chạy của $P$ trên đầu vào $x_1, \dots, x_k$ dừng. Giá trị của nó tại đó là số trong $R_0$ khi kết thúc lần chạy.
 
 Một hàm bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ là một **hàm tính được** khi $f = \varphi^{(k)}_P$ với một chương trình $P$ nào đó. Khi đó ta nói rằng $P$ *tính* $f$.
+:::
+
+::: lean def:rgm-computable
 :::
 
 Vậy $P$ tính $f$ khi hai điều sau đúng với mọi đầu vào $x$: lần chạy trên $x$ dừng đúng khi $f(x)$ xác định, và khi nó dừng, $R_0$ chứa $f(x)$. Một hàm toàn phần là tính được khi có một chương trình dừng trên mọi đầu vào với giá trị đúng. Các hàm tính được cũng được gọi là các hàm bộ phận tính được, và một số sách gọi chúng là các hàm đệ quy bộ phận, vì một lý do mà Chương 4 giải thích. Ta viết $\varphi_P$ thay cho $\varphi^{(k)}_P$ khi $k$ đã rõ.
@@ -42,7 +48,7 @@ Một danh sách lệnh có các bước nhảy thì khó đọc, và một lưu
 Lưu đồ của Mult. Một hộp kiểm tra hỏi một thanh ghi có chứa $0$ hay không; mũi tên “sai” của nó trừ $1$ khỏi thanh ghi. Vòng lặp trong bên trái chuyển $R_2$ sang $R_0$ và $R_3$, vòng lặp trong bên phải chuyển $R_3$ trở lại $R_2$, và vòng lặp ngoài chạy một lần cho mỗi đơn vị của $R_1$. Các số nhỏ là các lệnh mà mỗi hộp đại diện.
 :::
 
-::: proposition prop:rgm-mult (Phép nhân)
+::: proposition prop:rgm-mult (Phép nhân) {lean="none: chứng minh theo dõi từng bước một lần chạy của chương trình, và chứng minh này dài"}
 Trên mọi đầu vào $x, y$, chương trình Mult của @eq:rgm-mult dừng sau $x(7y + 3) + 1$ bước, với $xy$ trong $R_0$.
 :::
 
@@ -62,7 +68,7 @@ Với $x \in \mathbb{N}$ và $y \ge 1$, phép chia có dư cho các số duy nh�
 
 $$ \begin{array}{llcll} 1 & \mathrm{dec}(2, 5) & \quad & 6 & \mathrm{dec}(3, 1) \\ 2 & \mathrm{dec}(1, 9) & & 7 & \mathrm{inc}(2) \\ 3 & \mathrm{inc}(3) & & 8 & \mathrm{dec}(4, 6) \\ 4 & \mathrm{dec}(4, 1) & & 9 & \mathrm{halt} \\ 5 & \mathrm{inc}(0) & & & \end{array} $$ {#eq:rgm-div}
 
-::: proposition prop:rgm-div (Phép chia)
+::: proposition prop:rgm-div (Phép chia) {lean="none: chứng minh theo dõi từng bước một lần chạy của chương trình, và chứng minh này dài"}
 Cho $x, y \in \mathbb{N}$. Nếu $y \ge 1$ thì lần chạy của Div của @eq:rgm-div trên $x, y$ dừng với thương $q$ của $x$ cho $y$ trong $R_0$ và số dư $s$ trong $R_3$. Nếu $y = 0$ thì lần chạy không bao giờ dừng. Vậy Div tính hàm bộ phận $(x, y) \mapsto \lfloor x / y \rfloor$, không xác định khi $y = 0$.
 :::
 

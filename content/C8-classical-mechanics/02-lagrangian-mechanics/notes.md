@@ -12,4 +12,4 @@ The tools came from N2, Chapter 9 (multipliers), from N4, Chapter 4 (sensitive d
 
 ## Other books
 
-[@arnold1989, Chapter 4] is the closest source for the manifold point of view, and its §27 treats turning frames. [@marsdenratiu1999, Chapters 7 and 8] goes further with Lagrangian systems on manifolds and with turning systems. [@josesaletan1998, Chapter 2] treats constraints and examples in detail. [@landau1976, §§1-5] derives the form of $L$ from the symmetries of space and time.
+[@arnold1989, Chapter 4] is the closest source for the manifold point of view, and its §27 treats turning frames. [@marsdenratiu1999, Chapters 7 and 8] goes further with Lagrangian systems on manifolds and with turning systems. [@josesaletan1998, Chapter 2] treats constraints and examples in detail. [@landau1976, Chapter I] derives the form of $L$ from the symmetries of space and time.

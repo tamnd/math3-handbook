@@ -19,10 +19,16 @@ Let $A$ be a ring.
 4. If $I \subseteq I'$, then $V(I') \subseteq V(I)$.
 :::
 
+::: lean prop:prsp-closed-sets
+:::
+
 The proof is @exr:prsp-closed-sets. Rule 3 is the one that needs a prime: if $\mathfrak{p}$ contains $II'$ but not $I$, take $a \in I$ with $a \notin \mathfrak{p}$. Then $ab \in \mathfrak{p}$ for every $b \in I'$, so $I' \subseteq \mathfrak{p}$.
 
 ::: definition def:prsp-zariski (Zariski topology)
 The **Zariski topology** on $\operatorname{Spec} A$ is the topology whose closed sets are the sets $V(I)$ for the ideals $I$ of $A$.
+:::
+
+::: lean def:prsp-zariski
 :::
 
 Rules 1 to 3 of @prop:prsp-closed-sets say that these sets satisfy the three rules of a topology. From now on, $\operatorname{Spec} A$ means the set of primes with this topology.
@@ -63,6 +69,9 @@ for some $a_i \in A$ and $j_1, \dots, j_n \in J$. Then the $f_{j_i}$ generate $A
 Now let $(U_j)$ be any open cover. Each $U_j$ is a union of basic open sets, and all these basic sets together cover $\operatorname{Spec} A$. By the first part, finitely many of them cover it. Each of them lies in some $U_j$, and these finitely many $U_j$ cover $\operatorname{Spec} A$.
 :::
 
+::: lean prop:prsp-quasi-compact
+:::
+
 We say that $\operatorname{Spec} A$ is quasi-compact, since many books keep the word compact for Hausdorff spaces (Section 1.8). Each basic open set $D(f)$ is quasi-compact too (@exr:prsp-basic-open).
 
 ## Maps of spectra
@@ -81,6 +90,9 @@ $$ (\varphi^*)^{-1}(V(I)) = V(\varphi(I)B) , \qquad (\varphi^*)^{-1}(D(f)) = D(\
 The preimage of a prime ideal is prime (A4, @exr:rquo-preimage-prime), so $\varphi^*$ is a map of spectra. For a prime $\mathfrak{q}$ of $B$, $I \subseteq \varphi^{-1}(\mathfrak{q})$ exactly when $\varphi(I) \subseteq \mathfrak{q}$. Since $\mathfrak{q}$ is an ideal, this holds exactly when the ideal $\varphi(I)B$ lies in $\mathfrak{q}$. This is the first equality. The second follows, since $f \notin \varphi^{-1}(\mathfrak{q})$ exactly when $\varphi(f) \notin \mathfrak{q}$. The preimage of every closed set is closed, so $\varphi^*$ is continuous.
 
 For part 2, the proof of @cor:prsp-radical-primes shows that $\mathfrak{q} \mapsto \pi^{-1}(\mathfrak{q})$ is a bijection from $\operatorname{Spec}(A/I)$ onto $V(I)$. It is continuous by part 1. A closed set of $\operatorname{Spec}(A/I)$ is $V(J/I)$ for an ideal $J \supseteq I$, by the correspondence theorem. Its image is the set of the primes that contain $J$, which is $V(J) = V(I) \cap V(J)$. So the bijection maps closed sets to closed sets of $V(I)$, and it is a homeomorphism.
+:::
+
+::: lean prop:prsp-functorial
 :::
 
 Besides $\mathbb{Z} \to \mathbb{Q}$ from Section 1.1, here are two maps of spectra.

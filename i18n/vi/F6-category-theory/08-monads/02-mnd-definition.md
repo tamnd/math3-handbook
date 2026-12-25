@@ -1,7 +1,7 @@
 ---
 title: Đơn tử và đối đơn tử
 source: content/F6-category-theory/08-monads/02-mnd-definition.md
-source_hash: "0adb9018"
+source_hash: "4700e9b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mục này định nghĩa đơn tử trên một phạm trù bất kỳ và khá
 Cho $\mathcal{C}$ là một phạm trù. Một **đơn tử** trên $\mathcal{C}$ là một bộ ba $(T, \eta, \mu)$ gồm một hàm tử $T \colon \mathcal{C} \to \mathcal{C}$ và hai phép biến đổi tự nhiên $\eta \colon 1_{\mathcal{C}} \Rightarrow T$ và $\mu \colon T \circ T \Rightarrow T$, sao cho với mỗi vật $X$
 $$ \mu_X \circ T(\mu_X) = \mu_X \circ \mu_{T(X)} , \qquad \mu_X \circ \eta_{T(X)} = 1_{T(X)} = \mu_X \circ T(\eta_X) . $$
 Phép biến đổi $\eta$ là đơn vị và $\mu$ là phép nhân. Phương trình thứ nhất là luật kết hợp và hai phương trình còn lại là các luật đơn vị.
+:::
+
+::: lean def:mnd-monad
 :::
 
 Một đơn tử là một [[functor]] $T$ cùng với hai [[natural-transformation|phép biến đổi tự nhiên]], và các luật so sánh các cấu xạ đi ra từ $T(T(T(X)))$ và $T(X)$. @fig:mnd-laws lần theo các luật cho danh sách.
@@ -36,6 +39,9 @@ Gói `monad` lưu một đơn tử trên các tập hữu hạn bằng các bả
 3. nếu $\mu_X \circ T(\eta_X) \ne 1$, dừng: luật đơn vị phải không đúng
 4. nếu $\mu_X \circ T(\mu_X) \ne \mu_X \circ \mu_{T(X)}$ trên $T(T(T(X)))$, dừng: luật kết hợp không đúng
 5. trả về đúng
+:::
+
+::: lean alg:mnd-laws
 :::
 
 Các bước 2 và 3 tốn $O(t)$ bước, và bước 4 tốn $O(|T(T(T(X)))|)$ bước. Với đơn tử tập lũy thừa trên $2$ điểm, $t = 4$ và $|T(T(T(X)))| = 2^{16}$. Hàm `CheckLaws` cũng kiểm tra tính tự nhiên trên mọi ánh xạ giữa các tập nhỏ. Sau đây là ba luật.
@@ -78,6 +84,9 @@ Cho $P$ là một tập sắp thứ tự bộ phận. Một đơn tử trên $P$
 Một hàm tử $c \colon P \to P$ là một ánh xạ trên các vật gửi $x \le y$ thành $c(x) \le c(y)$, vì mỗi tập hom có nhiều nhất một phần tử. Một phép biến đổi tự nhiên $1 \Rightarrow c$ là một họ các cấu xạ $x \to c(x)$, nên nó tồn tại đúng khi $x \le c(x)$ với mọi $x$, và khi đó nó duy nhất. Các hình vuông tự nhiên giao hoán, vì hai cấu xạ có cùng các đầu mút thì bằng nhau. Tương tự, một phép biến đổi tự nhiên $c \circ c \Rightarrow c$ tồn tại đúng khi $c(c(x)) \le c(x)$ với mọi $x$. Ba luật là các phương trình giữa các cấu xạ có cùng các đầu mút, nên chúng đúng. Cuối cùng, $c(x) \le c(c(x))$ theo $x \le c(x)$ tại phần tử $c(x)$, nên $c(c(x)) = c(x)$.
 :::
 
+::: lean prop:mnd-closure-operator
+:::
+
 Sau đây là ba ví dụ.
 
 1. Cho $X$ là một không gian tôpô. Phép lấy bao đóng $A \mapsto \overline{A}$ trên tập sắp thứ tự bộ phận $(\mathcal{P}(X), \subseteq)$ thỏa mãn $A \subseteq \overline{A}$ và $\overline{\overline{A}} = \overline{A}$. Nó bảo toàn các hợp hữu hạn, nên nó đơn điệu (@thm:tsp-closure-axioms). Vậy mỗi [[kuratowski-closure-operator|toán tử bao đóng]] của Kuratowski là một đơn tử trên $\mathcal{P}(X)$. @fig:mnd-closure cho một ví dụ trên $3$ điểm.
@@ -106,6 +115,9 @@ $$ \mu_X \circ T(\eta_X) = G(\varepsilon_{F(X)}) \circ G(F(\eta_X)) = G(\varepsi
 Với luật kết hợp, áp dụng tính tự nhiên của $\varepsilon$ vào cấu xạ $\varepsilon_{F(X)} \colon F G F(X) \to F(X)$. Điều này cho $\varepsilon_{F(X)} \circ F G(\varepsilon_{F(X)}) = \varepsilon_{F(X)} \circ \varepsilon_{F G F(X)}$. Áp dụng $G$ ta được
 $$ \mu_X \circ T(\mu_X) = G(\varepsilon_{F(X)}) \circ G(\varepsilon_{F G F(X)}) = \mu_X \circ \mu_{T(X)} . $$
 Phần đối đơn tử có cùng chứng minh với vai trò của $\eta$ và $\varepsilon$ đổi cho nhau, và @exr:mnd-from-adjunction viết nó ra đầy đủ.
+:::
+
+::: lean thm:mnd-from-adjunction
 :::
 
 Sau đây là ba ví dụ.

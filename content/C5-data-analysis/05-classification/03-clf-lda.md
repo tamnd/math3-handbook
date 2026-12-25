@@ -20,6 +20,9 @@ $$ \log \frac{p_1(x)}{p_0(x)} = w^T x + c , \qquad w = \Sigma^{-1} (\mu_1 - \mu_
 In @eq:clf-qda-score with $\Sigma_k = \Sigma$, the term $-\frac12 \log \det \Sigma$ and the term $-\frac12 x^T \Sigma^{-1} x$ of the expanded quadratic form are the same for every class. Dropping them leaves the stated $\delta_k$. The difference $\delta_k - \delta_l$ is affine with gradient $\Sigma^{-1} (\mu_k - \mu_l)$, which is not zero when $\mu_k \ne \mu_l$, so its zero set is a hyperplane. For two classes, $\log (p_1 / p_0) = \log (\pi_1 f_1) - \log (\pi_0 f_0) = \delta_1 - \delta_0$, and expanding gives $w$ and $c$.
 :::
 
+::: lean thm:clf-lda-linear
+:::
+
 With equal priors the largest $\delta_k$ belongs to the mean $\mu_k$ nearest to $x$ in the [[mahalanobis-distance|Mahalanobis distance]] of $\Sigma$. When the covariances differ, the term $-\frac12 x^T \Sigma_k^{-1} x$ no longer cancels, and the boundaries are quadratic surfaces.
 
 ## The plug-in rules
@@ -29,6 +32,9 @@ $$ \hat\Sigma = \frac{1}{n - K} \sum_{k=1}^K (n_k - 1) \, \hat\Sigma_k . $$
 
 ::: definition def:clf-lda (Linear and quadratic discriminant analysis)
 **Linear discriminant analysis** (**LDA**) is the classifier that picks the largest score @eq:clf-qda-score with $\pi_k$, $\mu_k$ and every $\Sigma_k$ replaced by $\hat\pi_k$, $\hat\mu_k$ and the pooled $\hat\Sigma$. **Quadratic discriminant analysis** (**QDA**) does the same with $\Sigma_k$ replaced by $\hat\Sigma_k$.
+:::
+
+::: lean def:clf-lda
 :::
 
 The rules use the Bayes formula as if the estimates were true. LDA estimates $Kp$ means and $p(p+1)/2$ covariance entries; QDA estimates $K p (p+1) / 2$ covariance entries. For the 10 mean measurements of the tumours, that is 55 entries for LDA and 110 for QDA.
@@ -62,6 +68,9 @@ with $\bar x$ the mean of all $n$ points. Note that $S_W = (n - K) \hat\Sigma$. 
 Let $S_W$ be positive definite. For $w \ne 0$, put $J(w) = w^T B w / w^T S_W w$. **Fisher's linear discriminant** is a direction $w_1$ that maximizes $J$. For $j > 1$, the direction $w_j$ maximizes $J$ among the $w \ne 0$ with $w^T S_W w_i = 0$ for all $i < j$. The values $w_j^T x$ are the discriminant coordinates of $x$.
 :::
 
+::: lean def:clf-fisher
+:::
+
 ::: theorem thm:clf-fisher (Fisher's directions solve a generalized eigenproblem)
 Let $S_W = L L^T$ be the Cholesky factorization, and let $C = L^{-1} B L^{-T}$ have eigenvalues $\lambda_1 \ge \dots \ge \lambda_p \ge 0$ with orthonormal eigenvectors $v_1, \dots, v_p$. Then $w_j = L^{-T} v_j$ satisfies
 $$ B w_j = \lambda_j S_W w_j , \qquad J(w_j) = \lambda_j , $$
@@ -74,6 +83,9 @@ $$ J(w) = \frac{\sum_{i \ge j} \lambda_i c_i^2}{\sum_{i \ge j} c_i^2} \le \lambd
 with equality at $v = v_j$. Since $B = L C L^T$, we get $B w_j = L C v_j = \lambda_j L v_j = \lambda_j S_W w_j$. Last, $B = \sum_k n_k d_k d_k^T$ with $d_k = \hat\mu_k - \bar x$ and $\sum_k n_k d_k = 0$, so the $d_k$ span at most $K - 1$ dimensions. Hence $C$ has rank at most $K - 1$, and so at most $K - 1$ positive eigenvalues.
 :::
 
+::: lean thm:clf-fisher
+:::
+
 The equation $B w = \lambda S_W w$ is a generalized eigenproblem, and the Cholesky factor turns it into an ordinary symmetric one. For two classes Fisher's direction is the normal of the LDA boundary.
 
 ::: proposition prop:clf-fisher-lda (Fisher and LDA agree for two classes)
@@ -82,6 +94,9 @@ Let $K = 2$ and $d = \hat\mu_1 - \hat\mu_0 \ne 0$. Then $B = (n_0 n_1 / n) \, d 
 
 ::: proof
 Since $\bar x = (n_0 \hat\mu_0 + n_1 \hat\mu_1) / n$, we have $\hat\mu_0 - \bar x = -(n_1 / n) d$ and $\hat\mu_1 - \bar x = (n_0 / n) d$. Hence $B = (n_0 n_1^2 + n_1 n_0^2) n^{-2} \, d d^T = (n_0 n_1 / n) \, d d^T$. This is not 0, so $C = L^{-1} B L^{-T}$ is positive semidefinite and nonzero, and $\lambda_1 > 0$. Then $B w_1 = (n_0 n_1 / n)(d^T w_1) \, d$, and $B w_1 = \lambda_1 S_W w_1$ with $\lambda_1 > 0$ gives $S_W w_1 \propto d$. Last, $S_W = (n - 2) \hat\Sigma$.
+:::
+
+::: lean prop:clf-fisher-lda
 :::
 
 Fisher gives a direction and no threshold; LDA adds the threshold $c$ of @eq:clf-lda-odds from the priors. On the tumours the program finds the Fisher direction and the LDA normal parallel to 15 digits.

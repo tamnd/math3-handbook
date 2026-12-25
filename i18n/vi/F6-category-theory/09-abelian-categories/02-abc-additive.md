@@ -1,7 +1,7 @@
 ---
 title: Phạm trù cộng tính
 source: content/F6-category-theory/09-abelian-categories/02-abc-additive.md
-source_hash: "3b76f417"
+source_hash: "dd52de03"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Hai đồng cấu nhóm abel $f, g \colon A \to B$ có tổng $(f + g)(x) = f(x)
 ::: definition def:abc-preadditive (Phạm trù tiền cộng tính)
 Một **phạm trù tiền cộng tính** là một phạm trù $\mathcal{C}$ cùng với cấu trúc của một nhóm abel trên mỗi tập $\operatorname{Hom}(X, Y)$, sao cho phép hợp thành là song tuyến tính: với mọi cấu xạ $k \colon W \to X$, $f, g \colon X \to Y$ và $h \colon Y \to Z$,
 $$ h \circ (f + g) = h \circ f + h \circ g , \qquad (f + g) \circ k = f \circ k + g \circ k . $$
+:::
+
+::: lean def:abc-preadditive
 :::
 
 Tính song tuyến tính cho $h \circ 0 = 0$ và $0 \circ k = 0$, và $h \circ (-f) = -(h \circ f)$. Sau đây là ba ví dụ.
@@ -50,12 +53,18 @@ Vậy $A \oplus B$ là một tích. Các tiên đề của một phạm trù ti�
 Với phần 2, bốn đẳng thức $p_k i_j$ đúng theo cách chọn $i_1$ và $i_2$. Đặt $e = i_1 p_1 + i_2 p_2$. Khi đó $p_1 e = p_1 i_1 p_1 + p_1 i_2 p_2 = p_1$, và tương tự $p_2 e = p_2$. Cấu xạ đồng nhất $1_P$ cũng thỏa mãn $p_1 1_P = p_1$ và $p_2 1_P = p_2$. Theo tính duy nhất trong tính chất phổ dụng của tích, $e = 1_P$. Lập luận đối ngẫu chứng minh phát biểu cho một đối tích.
 :::
 
+::: lean thm:abc-biproduct
+:::
+
 Vậy trong một phạm trù tiền cộng tính, một tích hữu hạn và một đối tích hữu hạn của cùng các vật là cùng một vật. Trong $\mathsf{Ab}$, tích $A \times B$ và tổng trực tiếp $A \oplus B$ trùng nhau, như A3 chỉ ra. Trong $\mathsf{Grp}$, tích $G \times H$ và tích tự do $G \ast H$ khác nhau, và @exr:abc-grp-not-additive chỉ ra rằng $\mathsf{Grp}$ không có cấu trúc tiền cộng tính nào. @exr:abc-prove-biproduct viết ra nửa đối tích của phần 1 mà không dùng tính đối ngẫu.
 
 ## Phạm trù cộng tính và hàm tử cộng tính
 
 ::: definition def:abc-additive (Phạm trù cộng tính và hàm tử cộng tính)
 Một **phạm trù cộng tính** là một phạm trù tiền cộng tính có một vật không và có một song tích của hai vật bất kỳ. Một hàm tử $F \colon \mathcal{C} \to \mathcal{D}$ giữa các phạm trù tiền cộng tính là một **hàm tử cộng tính** nếu $F(f + g) = F(f) + F(g)$ với mọi cấu xạ $f, g \colon X \to Y$ của $\mathcal{C}$.
+:::
+
+::: lean def:abc-additive
 :::
 
 Một phạm trù cộng tính có một song tích của mỗi họ hữu hạn các vật, bằng quy nạp theo số vật. Một hàm tử cộng tính bảo toàn năm đẳng thức của một song tích, vì chúng chỉ dùng các hợp thành, các tổng, các cấu xạ không và các cấu xạ đồng nhất. Vậy nó gửi mỗi song tích tới một song tích. Nó cũng gửi các cấu xạ không tới các cấu xạ không, vì $F(0) = F(0 + 0) = F(0) + F(0)$. Sau đây là ba ví dụ về phạm trù cộng tính.
@@ -89,6 +98,9 @@ nên $f \mapsto (f_{ij})$ là một song ánh từ $\operatorname{Hom}(A, B)$ t�
 ::: proof
 Chèn $1_B = \sum_i i_i p_i$ và $1_A = \sum_j i_j p_j$ vào hai bên của $f$. Tính song tuyến tính cho $f = \sum_{i, j} i_i (p_i f i_j) p_j$, chính là công thức đã nêu. Vậy các phần tử xác định $f$. Ngược lại, với mọi ma trận $(h_{ij})$, cấu xạ $h = \sum_{i, j} i_i h_{ij} p_j$ có $p_k h i_l = h_{kl}$, vì $p_k i_i = 0$ khi $i \ne k$ và $p_j i_l = 0$ khi $j \ne l$. Vậy ánh xạ này là một song ánh. Tổng được lấy theo từng phần tử nhờ tính song tuyến tính. Với hợp thành,
 $$ (g f)_{kj} = p_k g f i_j = p_k g \Big( \sum_i i_i p_i \Big) f i_j = \sum_i g_{ki} f_{ij} . $$
+:::
+
+::: lean prop:abc-matrices
 :::
 
 Trong $\mathsf{Ab}$ với $A_j = B_i = \mathbb{Z}$, mỗi $f_{ij}$ là phép nhân với một số nguyên, và @prop:abc-matrices cho ma trận nguyên của $f$ (@prop:modh-free-matrices). Chính các ánh xạ của song tích cũng là ma trận: $i_1 = \left(\begin{smallmatrix} 1 \\ 0 \end{smallmatrix}\right)$ và $p_1 = \left(\begin{smallmatrix} 1 & 0 \end{smallmatrix}\right)$. Với một vành $R$ và một môđun $M$, các tự đồng cấu của $M^n$ là các ma trận cỡ $n \times n$ trên vành $\operatorname{End}(M)$. Với $M = R$, vành này là $R^{\mathrm{op}}$ khi các ánh xạ tác động từ bên trái, và ta gặp lại các ma trận của A4.

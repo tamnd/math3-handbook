@@ -1,7 +1,7 @@
 ---
 title: Bài toán cư trú
 source: content/F7-type-theory/03-curry-howard/05-cuho-inhabitation.md
-source_hash: "8ec19a5d"
+source_hash: "3fa7b328"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Việc hạng thức “có thể lấy là” một $\lambda$ hoặc một cặ
 6. Nếu không trường hợp nào cho một hạng thức, thất bại.
 
 Trong các bước 3 tới 5, mục tiêu $\Gamma \vdash A$ được thêm vào danh sách các mục tiêu ở trên cho các cuộc tìm kiếm mà nó khởi động.
+:::
+
+::: lean alg:cuho-inhabit
 :::
 
 ```go file=examples/F7/cuho/inhabit.go region=cuho-inhabit
@@ -179,9 +182,12 @@ Kiểu $((p \to q) \to p) \to p$ không có hạng thức đóng nào. Vậy $\n
 Giả sử nó có một hạng thức đóng. Theo @thm:cuho-normalization nó có một hạng thức chuẩn tắc đóng $N$, và theo @lem:cuho-normal-shape $N$ là một phép đưa vào, vì một hạng thức đóng không phải là một xương sống, một abort hay một case. Vậy $N = \lambda x{:}(p \to q) \to p.N_1$ với $x : (p \to q) \to p \vdash N_1 : p$. Hạng thức $N_1$ không phải là một phép đưa vào, vì $p$ là một biến, và nó không phải là một case, vì không có $\vee$. Một xương sống trong ngữ cảnh này có đầu $x$, và kiểu của nó là $(p \to q) \to p$ hoặc $p$; không kiểu nào kết thúc tại $\bot$, nên $N_1$ không phải là một abort, và $N_1 = x\,M$ với $x : (p \to q) \to p \vdash M : p \to q$. Một xương sống trong ngữ cảnh này không có kiểu $p \to q$, và $M$ không phải là một abort, vì không kiểu xương sống nào kết thúc tại $\bot$, cũng không phải là một case, vì không có $\vee$. Vậy $M$ là một phép đưa vào, $M = \lambda y{:}p.M_1$ với $x : (p \to q) \to p, y : p \vdash M_1 : q$. Bây giờ $M_1$ không phải là một phép đưa vào, vì $q$ là một biến. Nó cũng không phải là một xương sống hay một abort của một xương sống. Các kiểu của các xương sống có đầu $x$ và $y$ là $(p \to q) \to p$, $p$ và $p$, và không kiểu nào là $q$ hay $\bot$. Đây là một mâu thuẫn.
 :::
 
+::: lean prop:cuho-peirce
+:::
+
 ## Tính quyết định được
 
-::: theorem thm:cuho-inhabitation-decidable (Bài toán cư trú là quyết định được)
+::: theorem thm:cuho-inhabitation-decidable (Bài toán cư trú là quyết định được) {lean="none: chứng minh rằng phép tìm kiếm dừng và đầy đủ cần tính chất công thức con và một phép đếm dài các mục tiêu"}
 Với mỗi công thức $A$ không có $\vee$, @alg:cuho-inhabit dừng, và nó trả về một hạng thức đóng của $A$ khi và chỉ khi $A$ có cư dân. Vậy tính chứng minh được của các công thức không có $\vee$ trong logic mệnh đề trực giác là quyết định được.
 :::
 
@@ -203,7 +209,7 @@ Nếu $A$ có cư dân, thì nó có một hạng thức đóng chuẩn tắc th
 
 Một nhánh thì ngắn, nhưng cây có thể rộng: một nút có thể thử nhiều biến và nhiều đường đi, mỗi cái có cây con riêng, và thời gian của cuộc tìm kiếm có thể tăng theo hàm mũ theo $A$. Statman đã chứng minh rằng không phương pháp nào làm tốt hơn nhiều, trừ khi một câu hỏi mở nổi tiếng của lý thuyết độ phức tạp có một câu trả lời bất ngờ.
 
-::: theorem thm:cuho-statman (Statman)
+::: theorem thm:cuho-statman (Statman) {lean="none: chứng minh tính PSPACE-khó cần một phép quy dẫn từ các công thức Boole có lượng từ và một mô hình của PSPACE, mà Mathlib không có"}
 Bài toán cư trú cho phép tính λ có kiểu đơn giản chỉ với $\to$, và vì thế bài toán chứng minh được của mảnh kéo theo của logic mệnh đề trực giác, là PSPACE-đầy đủ [@statman1979].
 :::
 

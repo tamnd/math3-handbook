@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/09-inductive-constructions/exercises.md
-source_hash: "df271c94"
+source_hash: "204cf49a"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ Hãy chạy `cic -env`, lệnh in ra môi trường của chương và các khai
 
 ::: exercise exr:cic-lean {level=2 lean=true}
 Trong Lean, hãy chạy `#print Nat.rec` và `#check @Nat.add`, rồi đọc động cơ, các tiền đề phụ và hai quy tắc. Chứng minh `Nat.add n 0 = n` bằng `rfl`. Sau đó chứng minh `Nat.add 0 n = n` bằng `Nat.rec`, và nói vì sao `rfl` không dùng được ở đó.
+:::
+
+::: lean exr:cic-lean
 :::
 
 ::: exercise exr:cic-vec-iota {level=3}

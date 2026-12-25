@@ -17,6 +17,9 @@ The conversion check of Lean has a rule that looks at types: if `p : Prop` and `
 For part 1, `rfl : h₁ = h₁`, and the type `h₁ = h₁` is definitionally equal to `h₁ = h₂` by the rule, so the conversion rule gives `rfl : h₁ = h₂`. For part 2, the class `Subsingleton α` holds one field, a proof that any two terms of `α` are equal, and `Subsingleton.elim` returns it. For a proposition `p`, part 1 gives this field.
 :::
 
+::: lean prop:univ-irrelevance
+:::
+
 For `Eq`, the rule makes each proof of `a = a` equal to `rfl`, and transport along it does nothing (@exr:univ-subsingleton-proof). Chapter 11 returns to this rule, which type theory calls K.
 
 ## Which propositions eliminate into Type
@@ -25,13 +28,16 @@ For `Eq`, the rule makes each proof of `a = a` equal to `rfl`, and transport alo
 An inductive declaration in `Prop` (@def:indt-declaration), not part of a mutual block, allows **subsingleton elimination** if it has no constructor, or if it has one constructor whose arguments are all proofs or indices. Here a proof is an argument whose type is a proposition, and an index is one of the indices of the result type of the constructor. Lean gives such a proposition a recursor with a motive into `Sort u` for each level `u`. Every other inductive proposition gets a recursor with a motive into `Prop` only.
 :::
 
+::: lean def:univ-subsingleton-elim
+:::
+
 So `False` (no constructor), `True`, `And` (two proofs), `Eq` (no argument) and `Acc` allow large elimination. For `Acc.intro (x : α) (h : ∀ y, r y x → Acc r y) : Acc r x`, the argument `x` is the index of the result and `h` is a proof. This is the large elimination that @prop:indt-acc used to define functions by well-founded recursion. `Or` has two constructors. In `Exists.intro (w : α) (h : p w)` the witness `w` is data, and it is not an index, since `Exists p` has no index. @fig:univ-elimination gives the table.
 
 ::: figure fig:univ-elimination {fig=f7-univ-elimination width=1.0}
 Which inductive propositions eliminate into `Type`. Each row gives a proposition, its number of constructors, the arguments of its constructor that are data and not indices, and the verdict. The first five rows, in blue, eliminate into every sort. The last four, in orange, eliminate into `Prop` only.
 :::
 
-::: theorem thm:univ-subsingleton (Subsingleton elimination is safe)
+::: theorem thm:univ-subsingleton (Subsingleton elimination is safe) {lean="none: the terms and the definitional equality of inductive propositions are not defined in Lean"}
 Let an inductive proposition $T$ allow subsingleton elimination, with one constructor $c$. If $c\,\vec{a}$ and $c\,\vec{b}$ have the same type $T\,\vec{p}\,\vec{\imath}$, then $a_k \equiv b_k$ for each $k$. So the ι-reducts of $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{a})$ and of $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{b})$ are definitionally equal.
 :::
 
@@ -50,6 +56,9 @@ Input: an inductive declaration. Output: whether it may eliminate into every sor
 2. If it has no constructor, answer yes. If it has two or more, answer no.
 3. For each argument of the one constructor: if its type is a proposition, go on; if it is one of the indices of the result, go on; else answer no, and name the argument.
 4. Answer yes.
+:::
+
+::: lean alg:univ-subsingleton
 :::
 
 Step 3 is the loop of `LargeElim`. An argument counts as a proof when the head of its type is in `props`: a parameter whose type ends in `Prop`, the type being declared, `True`, `False` or `Eq`.
@@ -92,6 +101,9 @@ Let `α : Sort u`, `p : α → Prop` and `β : Sort v`. Every `f : (∃ x, p x) 
 
 ::: proof
 The type `∃ x, p x` is a proposition, so `h₁ ≡ h₂` by irrelevance, and `f h₁ ≡ f h₂` by congruence. If `w` existed, then `a = w ⟨a, h_a⟩` and `w ⟨a, h_a⟩ ≡ w ⟨b, h_b⟩` and `w ⟨b, h_b⟩ = b`, so `a = b`.
+:::
+
+::: lean prop:univ-exists-truncated
 :::
 
 So `∃ x, p x` records that a witness exists, and no term of Lean reads the witness back. It is the truncation of the subtype `{x // p x}` to a proposition, and `Nonempty α` is the truncation of `α`. The axiom `Classical.choice : Nonempty α → α` of Chapter 12 is the one way back.

@@ -25,6 +25,9 @@ The **Wilson score interval** with the level $1 - \alpha$ is the set
 $$ \Bigl\{ p \in [0, 1] : \lvert \hat p - p \rvert \le z_{\alpha/2} \sqrt{\frac{p(1-p)}{n}} \Bigr\} . $$
 :::
 
+::: lean def:cint-wilson
+:::
+
 The set is approximately a $1 - \alpha$ interval: for every fixed $p$, $\frac{\hat p - p}{\sqrt{p(1-p)/n}}$ tends to $\mathcal N(0, 1)$ in law. Unlike the Wald pivot, this one needs no estimate.
 
 ::: proposition prop:cint-wilson-solves (The Wilson limits)
@@ -37,6 +40,9 @@ It lies in $[0, 1]$, and it is never a single point.
 Both sides of the inequality are nonnegative, so it is equivalent to its square, $(\hat p - p)^2 \le \frac{z^2}{n} p (1 - p)$. Expanded, this is
 $$ q(p) = \Bigl(1 + \frac{z^2}{n}\Bigr) p^2 - \Bigl(2\hat p + \frac{z^2}{n}\Bigr) p + \hat p^2 \le 0 . $$
 The quadratic $q$ opens upward, so the set is the interval between its roots, which are $c \pm h$ by the quadratic formula. A short computation gives the discriminant $\frac{4z^2}{n}\bigl(\hat p(1 - \hat p) + \frac{z^2}{4n}\bigr) > 0$, so the roots differ. Finally $q(0) = \hat p^2 \ge 0$ and $q(1) = (1 - \hat p)^2 \ge 0$, and the vertex lies at $c \in (0, 1)$, so both roots lie in $[0, 1]$.
+:::
+
+::: lean prop:cint-wilson-solves
 :::
 
 The centre $c$ is $\hat p$ pulled toward $\frac12$. For Minh's seeds, $z^2 = 3.841$, so $c = \frac{0.35 + 0.096}{1.192} = 0.374$, and the interval is $[0.181, 0.567]$ (@fig:cint-wilson). For $X = 0$ in $n = 10$ trials it is $[0, 0.278]$, where the Wald interval is $\{0\}$.
@@ -55,6 +61,9 @@ The third interval is exact in the sense that its coverage is at least $1 - \alp
 Let $x$ be the observed count. The lower limit $p_L(x)$ is 0 if $x = 0$, and otherwise the solution $p$ of $P_p(X \ge x) = \frac\alpha2$. The upper limit $p_U(x)$ is 1 if $x = n$, and otherwise the solution of $P_p(X \le x) = \frac\alpha2$. The **Clopper-Pearson interval** is $[p_L(x), p_U(x)]$.
 :::
 
+::: lean def:cint-clopper-pearson
+:::
+
 So $p_L$ is the smallest $p$ under which a count as large as $x$ is still not too rare, and $p_U$ is the same on the other side (@fig:cint-clopper). The solutions exist and are unique, by part 1 of the proof below. For the computation, @prop:desc-order-statistic-cdf with uniform variables gives $P_p(X \ge k) = P(U_{(k)} \le p)$, where $U_{(k)}$ has the beta law with the parameters $k$ and $n - k + 1$. So $p_L(x)$ is the $\frac\alpha2$ quantile of that beta law, and the incomplete beta function of Chapter 2 computes it.
 
 ::: theorem thm:cint-clopper-pearson-coverage (Clopper-Pearson coverage)
@@ -67,6 +76,9 @@ For every $p \in [0, 1]$, $P_p\bigl(p_L(X) \le p \le p_U(X)\bigr) \ge 1 - \alpha
 3. Fix $p$. By part 2 the set of $k$ with $p_L(k) > p$ is empty or $\{k^*, \ldots, n\}$ for some $k^* \ge 1$. In the second case, $g_{k^*}(p) < g_{k^*}(p_L(k^*)) = \frac\alpha2$, so
 $$ P_p\bigl(p_L(X) > p\bigr) = P_p(X \ge k^*) = g_{k^*}(p) < \frac\alpha2 . $$
 In the first case this probability is 0. The same argument with $P_p(X \le k)$, which decreases in $p$, gives $P_p(p_U(X) < p) \le \frac\alpha2$. By the union bound (@thm:union-bound) the interval misses $p$ with the probability at most $\alpha$.
+:::
+
+::: lean thm:cint-clopper-pearson-coverage
 :::
 
 For Minh's seeds the interval is $[0.154, 0.592]$, wider than the other two. For 0 of 10 it is $[0, 0.3085]$, since $(1 - p)^{10} = 0.025$ at $p = 0.3085$.

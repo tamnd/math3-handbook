@@ -10,6 +10,9 @@ How many changes of train does the shortest trip from one town to another need? 
 Let $u$ and $v$ be vertices of a graph $G$. The **distance** $d(u, v)$ is the smallest length of a walk from $u$ to $v$. When $v$ is not reachable from $u$, we set $d(u, v) = \infty$.
 :::
 
+::: lean def:graph-distance
+:::
+
 A shortest walk is a path, by @prop:walk-contains-path, so $d(u, v)$ is also the smallest length of a path from $u$ to $v$. The distance has the properties of a distance in geometry: $d(u, v) = 0$ exactly when $u = v$, $d(u, v) = d(v, u)$, and
 $$ d(u, w) \le d(u, v) + d(v, w) , $$ {#eq:conn-triangle}
 since a shortest walk from $u$ to $v$ followed by a shortest walk from $v$ to $w$ is a walk from $u$ to $w$. The [diameter]{.idx} of a connected graph is the largest distance between two of its vertices. In $C_n$ it is $\lfloor n/2 \rfloor$, and in the hypercube $Q_d$ it is $d$, since the distance between two words is the number of places in which they differ.
@@ -24,6 +27,9 @@ Fix a start vertex $s$. The vertices at distance 1 are the neighbours of $s$. Th
 3. $\quad$ take the vertex $u$ at the front of the queue
 4. $\quad$ for each neighbour $v$ of $u$ with $\mathrm{dist}(v) = -1$:
 5. $\quad\quad$ set $\mathrm{dist}(v) = \mathrm{dist}(u) + 1$ and $\mathrm{parent}(v) = u$, and put $v$ at the back of the queue
+:::
+
+::: lean alg:bfs
 :::
 
 The value $-1$ marks a vertex that the search has not found yet. The function `Search` of `examples/D1/bfs` does these steps on the graph type of Chapter 9:

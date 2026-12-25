@@ -1,7 +1,7 @@
 ---
 title: "Phép tính hàm liên tục"
 source: content/N7-functional-analysis/11-banach-algebras/06-gelf-functional-calculus.md
-source_hash: "30fd2ec9"
+source_hash: "3018aeae"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $B$ là một đại số con đóng của $B(H)$ chứa $I$ và chứa $T^*
 Trước hết cho $b$ tự liên hợp. $B$ là một C*-đại số, nên phổ của $b$ trong $B$ là thực, theo @prop:gelf-self-adjoint-real. Vậy các điểm $z_n = i / n$ có nghịch đảo $(z_n - b)^{-1}$ trong $B$. Khi $n \to \infty$, các nghịch đảo này dần tới $(-b)^{-1}$ trong $B(H)$, theo phần 3 của @prop:gelf-units-open. $B$ đóng, nên $(-b)^{-1} \in B$, và $b^{-1} \in B$. Với $b$ tổng quát, toán tử $b^* b$ tự liên hợp và có nghịch đảo trong $B(H)$, nên $(b^* b)^{-1} \in B$. Khi đó $b^{-1} = (b^* b)^{-1} b^* \in B$.
 :::
 
+::: lean lem:gelf-permanence
+:::
+
 ## Định lý
 
 ::: theorem thm:gelf-functional-calculus (Phép tính hàm liên tục)
@@ -36,6 +39,9 @@ $$ \overline{f}(T) = f(T)^* , \qquad \lVert f(T) \rVert = \max_{z \in \sigma(T)}
 Hai ánh xạ có các tính chất này trùng nhau trên mỗi đa thức $p$ theo $z$ và $\overline{z}$. Các đa thức này tạo thành một đại số con tự liên hợp của $C(\sigma(T))$ chứa các hàm hằng và tách điểm, vì nó chứa $u$. Theo @lem:gelf-complex-sw, chúng trù mật. Cả hai ánh xạ đều bảo toàn chuẩn, nên chúng trùng nhau trên $C(\sigma(T))$.
 :::
 
+::: lean thm:gelf-functional-calculus
+:::
+
 Ánh xạ $f \mapsto f(T)$ được gọi là **phép tính hàm liên tục** của $T$. Với một đa thức $p$ chỉ theo $z$, $p(T)$ là toán tử của @prop:sptr-polynomial-mapping. Với một toán tử tự liên hợp compact $T$, Chương 10 đã định nghĩa $f(T)$ bằng @eq:cst-function. Ánh xạ đó tuyến tính và nhân tính, vì $f(T) g(T)$ và $(f g)(T)$ trùng nhau trên mỗi $e_n$ và trên $\ker T$. Nó biến $1$ thành $I$ và $u$ thành $T$, và thỏa mãn $\lVert f(T) \rVert \le \max |f|$. Vậy nó trùng với ánh xạ của ta trên các đa thức, rồi trên $C(\sigma(T))$ theo @lem:gelf-complex-sw.
 
 ::: proposition prop:gelf-spectral-mapping (Ánh xạ phổ)
@@ -49,6 +55,9 @@ Cho $T \in B(H)$ chuẩn tắc, và cho $f \in C(\sigma(T))$.
 Với phần 1, $f(T)$ giao hoán với $f(T)^* = \overline{f}(T)$, vì $f \overline{f} = \overline{f} f$. Theo @lem:gelf-permanence, phổ của $f(T)$ là phổ của nó trong $C^*(T)$. Ánh xạ của @thm:gelf-functional-calculus là một đẳng cấu đại số từ $C(\sigma(T))$ lên $C^*(T)$, nên $z - f(T)$ khả nghịch trong $C^*(T)$ đúng khi $z - f$ khả nghịch trong $C(\sigma(T))$. Điều này xảy ra đúng khi $z - f$ không có không điểm, tức là khi $z \notin f(\sigma(T))$.
 
 Với phần 2, vế phải là phép tính hàm của toán tử chuẩn tắc $f(T)$, có phổ là $f(\sigma(T))$ theo phần 1. Vế trái, xem như một ánh xạ theo $g$, là tuyến tính và nhân tính, biến $\overline{g}$ thành toán tử liên hợp, $1$ thành $I$ và $u$ thành $f(T)$, và có chuẩn $\max_{\sigma(T)} |g \circ f| = \max_{f(\sigma(T))} |g|$. Theo tính duy nhất trong @thm:gelf-functional-calculus, hai ánh xạ trùng nhau.
+:::
+
+::: lean prop:gelf-spectral-mapping
 :::
 
 ## Căn bậc hai
@@ -69,6 +78,9 @@ $$ \lVert |T| x \rVert^2 = \langle |T| x, |T| x \rangle = \langle x, |T|^2 x \ra
 Vậy $U(|T| x) = T x$ được định nghĩa tốt trên ảnh của $|T|$ và bảo toàn chuẩn ở đó. Nó mở rộng theo tính liên tục lên bao đóng $L$ của ảnh. Đặt $U = 0$ trên $L^\perp$. Khi đó $U |T| = T$.
 
 Với phần 3, $T^* T$ có nghịch đảo, nên $0 \notin \sigma(T^* T)$ và $0 \notin \sigma(|T|) = f(\sigma(T^* T))$. Vậy $|T|$ có nghịch đảo, $L = H$, và $U = T |T|^{-1}$ bảo toàn chuẩn trên $H$. Do đó $U^* U = I$. Vì $U$ có nghịch đảo, $U^* = U^{-1}$, và $U$ là unita.
+:::
+
+::: lean prop:gelf-square-root
 :::
 
 Đây là phân tích cực $T = U |T|$ của @thm:spec-polar, giờ cho các toán tử. Nếu $T$ không có nghịch đảo, thì $U$ không nhất thiết unita: với phép dịch phải $S$ trên $\ell^2$ (đánh chỉ số từ 1 như trong Chương 3), $S^* S = I$ theo @prop:bop-shift-isometry, nên $|S| = I$ và $U = S$.

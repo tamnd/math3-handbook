@@ -1,7 +1,7 @@
 ---
 title: "Tổng quát hóa để dễ hơn"
 source: content/D11-olympiad-combinatorics/01-attack/05-atk-generalize.md
-source_hash: "7030dcbf"
+source_hash: "3e6ea9e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Một cách làm mạnh có thể đi quá xa. Cận $s(n) \le 2 - \frac{2}{n}$ 
 Ta quay lại hình tròn của hình mở đầu. Đếm các miền cho $n$ điểm là khó nếu ta chỉ nhìn vào các điểm trên một đường tròn. Vậy ta đặt một câu hỏi tổng quát hơn: các dây cung bất kỳ tạo ra bao nhiêu miền, dù chúng nằm ở đâu? Một dây cung ở đây là một đoạn thẳng có hai đầu mút nằm trên đường tròn. Lấy một tập hữu hạn bất kỳ các dây cung sao cho không điểm nào bên trong hình tròn nằm trên ba dây cung trong số đó. Hóa ra đáp số chỉ cần hai số: có bao nhiêu dây cung và chúng cắt nhau bao nhiêu lần.
 
 ::: lemma lem:atk-chords (Các miền từ các dây cung)
-Vẽ $m$ dây cung của một đường tròn, sao cho không điểm nào bên trong hình tròn nằm trên ba dây cung trở lên, và cho $c$ là số điểm bên trong hình tròn nơi hai dây cung cắt nhau. Khi đó các dây cung cắt hình tròn thành đúng $1 + m + c$ miền.
+Vẽ $m$ dây cung của một đường tròn, sao cho không điểm nào bên trong hình tròn nằm trên ba dây cung trở lên. Cho $c$ là số điểm bên trong hình tròn nơi hai dây cung cắt nhau. Khi đó các dây cung cắt hình tròn thành đúng $1 + m + c$ miền.
 :::
 
 Kiểm tra quy tắc trên các trường hợp nhỏ: một dây cung cho $1 + 1 + 0 = 2$ miền, hai dây cung cắt nhau cho $1 + 2 + 1 = 4$, và hai dây cung không cắt nhau cho $1 + 2 + 0 = 3$. Quy tắc cho phép các dây cung bất kỳ, nên ta có thể chứng minh nó bằng cách thêm từng dây cung một. Trường hợp riêng của $n$ điểm không có bước như vậy.
@@ -59,7 +59,7 @@ Kiểm tra quy tắc trên các trường hợp nhỏ: một dây cung cho $1 + 
 ::: proof
 Trước hết ta mô tả các miền. Đường thẳng chứa một dây cung chỉ gặp hình tròn tại chính dây cung đó, vì các đầu mút của dây cung nằm trên đường tròn. Vậy dây cung chia phần còn lại của hình tròn thành hai phía mở của đường thẳng chứa nó. Một điểm của hình tròn không nằm trên dây cung nào thì, với mỗi dây cung, nằm ở một phía của đường thẳng chứa dây cung đó. Hai điểm như vậy nằm trong cùng một miền khi và chỉ khi chúng nằm cùng phía với mọi dây cung. Nếu chúng nằm cùng phía với mỗi đường thẳng, đoạn thẳng nối chúng không cắt dây cung nào. Nếu chúng nằm khác phía với một đường thẳng nào đó, mọi đường nối chúng trong hình tròn đều cắt dây cung đó. Vậy mỗi miền là phần của hình tròn mở nằm ở những phía cho trước của mọi đường thẳng, và là giao của một hình tròn với các nửa mặt phẳng, nó là một tập lồi.
 
-Bây giờ vẽ từng dây cung một. Trước dây cung đầu tiên có một miền, là hình tròn. Giả sử một số dây cung đã được vẽ, và dây cung mới cắt $j$ dây cung trong số đó bên trong hình tròn. $j$ giao điểm là khác nhau, vì không điểm nào nằm trên ba dây cung, nên chúng cắt dây cung mới thành $j + 1$ mảnh. Mỗi mảnh không gặp dây cung cũ nào, nên nó nằm trong một miền cũ, và nó chạy ngang qua miền đó từ bên này sang bên kia. Vì miền là lồi, đường thẳng chứa dây cung mới cắt nó thành hai phần lồi. Hai mảnh không thể nằm trong cùng một miền: miền là lồi, nên nó sẽ chứa phần của dây cung mới nằm giữa hai mảnh, nhưng phần đó chứa một giao điểm, nằm trên một dây cung cũ. Vậy dây cung mới chia đúng $j + 1$ miền cũ, mỗi miền thành hai, và thêm $j + 1$ miền. @fig:atk-chord-add cho thấy một bước với $j = 3$.
+Bây giờ vẽ từng dây cung một. Trước dây cung đầu tiên có một miền, là hình tròn. Giả sử một số dây cung đã được vẽ, và dây cung mới cắt $j$ dây cung trong số đó bên trong hình tròn. $j$ giao điểm là khác nhau, vì không điểm nào nằm trên ba dây cung, nên chúng cắt dây cung mới thành $j + 1$ mảnh. Mỗi mảnh không gặp dây cung cũ nào, nên nó nằm trong một miền cũ, và nó chạy ngang qua miền đó từ bên này sang bên kia. Vì miền là lồi, đường thẳng chứa dây cung mới cắt nó thành hai phần lồi. Hai mảnh không thể nằm trong cùng một miền. Miền là lồi, nên nó sẽ chứa phần của dây cung mới nằm giữa hai mảnh, nhưng phần đó chứa một giao điểm, nằm trên một dây cung cũ. Vậy dây cung mới chia đúng $j + 1$ miền cũ, mỗi miền thành hai, và thêm $j + 1$ miền. @fig:atk-chord-add cho thấy một bước với $j = 3$.
 
 Mỗi giao điểm nằm trên đúng hai dây cung, nên nó được đếm một lần, tại dây cung vẽ sau trong hai dây cung của nó. Cộng lại theo các dây cung, số miền ở cuối là
 $$ 1 + \sum_{\text{dây cung}} (j + 1) = 1 + m + c . $$

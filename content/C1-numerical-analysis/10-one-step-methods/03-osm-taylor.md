@@ -17,7 +17,10 @@ The **Taylor method** of order $p$ is the one-step method with
 $$ \Phi(t, y; h) = \sum_{k = 1}^{p} \frac{h^{k - 1}}{k!} f^{[k - 1]}(t, y) , \qquad y_{n + 1} = y_n + h f(t_n, y_n) + \frac{h^{2}}{2} f^{[1]}(t_n, y_n) + \dots + \frac{h^{p}}{p!} f^{[p - 1]}(t_n, y_n) . $$ {#eq:osm-taylor}
 :::
 
-::: proposition prop:osm-taylor-order (Order of Taylor methods)
+::: lean def:osm-taylor
+:::
+
+::: proposition prop:osm-taylor-order (Order of Taylor methods) {lean="none: the proof needs the total derivatives of f along a solution up to order p, which Mathlib does not have in this form"}
 If $f$ has continuous partial derivatives of all orders up to $p$ on $[t_0, T] \times \mathbb{R}^{n}$, the Taylor method of order $p$ has order $p$.
 :::
 

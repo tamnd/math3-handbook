@@ -1,7 +1,7 @@
 ---
 title: Họ mũ
 source: content/P2-statistics/03-point-estimation/06-pest-exponential-families.md
-source_hash: "7ae89d0d"
+source_hash: "c73d371d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ f(x; \theta) = h(x) \exp\Big( \sum_{j=1}^k \eta_j(\theta) \, T_j(x) - B(\thet
 với mọi $x$ và $\theta$, với các hàm $h \ge 0$, $T_1, \dots, T_k$ của $x$ và $\eta_1, \dots, \eta_k$, $B$ của $\theta$ nào đó. Khi ta dùng chính $\eta = (\eta_1, \dots, \eta_k)$ làm tham số, họ ở dạng tự nhiên của nó
 $$ f(x; \eta) = h(x) \exp\big( \eta \cdot T(x) - A(\eta) \big) , \qquad A(\eta) = \ln \int h(x) \, e^{\eta \cdot T(x)} \, dx , $$
 với một tổng thay cho tích phân đối với các hàm khối xác suất. Khi đó $\eta$ là **tham số tự nhiên**, và $A$ là **lôgarit hằng số chuẩn hóa**. Không gian tham số tự nhiên là tập các $\eta$ với $A(\eta) < \infty$.
+:::
+
+::: lean def:pest-exponential-family
 :::
 
 Hàm $A$ không phải là một lựa chọn tự do. Nó là lôgarit của hằng số làm cho $f$ thành một hàm khối xác suất hoặc hàm mật độ, nên nó được xác định bởi $h$ và $T$. Tập mà trên đó $h(x) > 0$ là như nhau với mọi tham số. Đây là một hạn chế mạnh, và ta quay lại nó trong @pit:pest-expfam-support.
@@ -46,6 +49,9 @@ và vectơ các tổng $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$ đ�
 Tích của các hàm mũ là hàm mũ của tổng, điều này cho công thức. Nó có dạng $g(t(x); \theta) \, h_n(x)$ của @thm:pest-factorization, với $t(x)$ là vectơ các tổng, $h_n(x) = \prod_i h(x_i)$ và $g(t; \theta) = \exp\big( \sum_j \eta_j(\theta) t_j - n B(\theta) \big)$.
 :::
 
+::: lean prop:pest-expfam-sufficient
+:::
+
 Vậy với mọi $n$, dữ liệu được làm gọn về $k$ số: $\sum_i X_i$ cho các mô hình Bernoulli, Poisson và mũ, $(\sum_i X_i, \sum_i X_i^2)$ cho mô hình chuẩn, và $(\sum_i \ln X_i, \sum_i X_i)$ cho mô hình gamma.
 
 Lôgarit hằng số chuẩn hóa mang các mômen của $T$. @fig:pest-expfam biểu diễn nó cho mô hình Poisson.
@@ -60,6 +66,9 @@ $$ E_\eta T = A'(\eta) , \qquad \operatorname{Var}_\eta T = A''(\eta) . $$
 Ta viết chứng minh cho các hàm mật độ; với các hàm khối xác suất, thay các tích phân bằng các tổng. Với $s$ đủ nhỏ để $\eta + s$ nằm trong không gian tham số tự nhiên,
 $$ E_\eta e^{sT} = \int h(x) \, e^{(\eta + s) T(x) - A(\eta)} \, dx = e^{A(\eta + s) - A(\eta)} \int h(x) \, e^{(\eta + s) T(x) - A(\eta + s)} \, dx = e^{A(\eta + s) - A(\eta)} , $$
 vì tích phân cuối cùng là tổng khối lượng của phân phối với tham số $\eta + s$. Vậy hàm sinh mômen $M(s) = e^{A(\eta + s) - A(\eta)}$ của $T$ hữu hạn gần $s = 0$ (@def:mgf). Khi đó $M$ có đạo hàm mọi cấp tại 0, và $A(\eta + s) = A(\eta) + \ln M(s)$ cũng vậy. Theo @thm:mgf-moments, $E_\eta T = M'(0) = A'(\eta)$ và $E_\eta T^2 = M''(0) = A''(\eta) + A'(\eta)^2$. Vậy $\operatorname{Var}_\eta T = A''(\eta) \ge 0$, và $A$ lồi.
+:::
+
+::: lean prop:pest-expfam-moments
 :::
 
 ::: figure fig:pest-expfam {fig=p2-pest-expfam width=0.75}

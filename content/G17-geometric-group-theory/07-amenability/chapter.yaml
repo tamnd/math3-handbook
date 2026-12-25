@@ -1,0 +1,5 @@
+title: "Amenable groups"
+budget: 28
+concepts: [isoperimetric-constant-group, amenable-finitely-generated-group, invariant-finitely-additive-measure, paradoxical-group, elementary-amenable-group, kesten-criterion, simple-random-walk-group]
+figures: [g17-amen-opening, g17-amen-lamplighter, g17-amen-marriage, g17-amen-two-to-one, g17-amen-pieces, g17-amen-map, g17-amen-radial, g17-amen-return]
+sources: [hausdorff1914, banach1923, banachtarski1924, vonneumann1929c, hall1935, tarski1938, folner1955, day1957, kesten1959, kesten1959b, tits1972, chou1980, olshanskii1980, adian1983, brinsquier1985, grigorchuk1985, cannonfloydparry1996, whyte1999, bekka2008, monod2013, tomkowiczwagon2016, loh2017, drutukapovich2018, openai2026thompson, kimlodha2026, juschenko2026, mathlib2026]

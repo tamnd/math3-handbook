@@ -1,0 +1,13 @@
+key: jiang2004
+type: article
+authors: [Tao Jiang, Alexander Vardy]
+title: Asymptotic improvement of the Gilbert-Varshamov bound on the size of binary codes
+journal: IEEE Transactions on Information Theory
+volume: 50
+number: 8
+year: 2004
+pages: 1655-1664
+doi: 10.1109/TIT.2004.831751
+url: https://arxiv.org/abs/math/0404325
+open: true
+note: Improves the Gilbert-Varshamov bound for binary codes by a factor proportional to the logarithm of the volume of a ball, and recalls the conjecture that the bound is exact for the rate of long binary codes.

@@ -18,6 +18,9 @@ The terms with indices are defined by these rules: each natural number $i$ is a 
 The translation of $M$ is $\ulcorner M \urcorner = \ulcorner M \urcorner_{\varnothing}$, with the empty list. The number that replaces a bound occurrence is its **de Bruijn index**: the number of $\lambda$ nodes strictly between the occurrence and its binder.
 :::
 
+::: lean def:ulc-de-bruijn
+:::
+
 The list $\Gamma$ holds the names of the $\lambda$ nodes above the current place, the nearest one last. A free variable keeps its name. The indices start at $0$, as the indices of Lean do. De Bruijn himself started at $1$ [@debruijn1972]. For example,
 $$ \ulcorner \lambda x.x(\lambda y.y x)z \urcorner = \lambda.0\,(\lambda.0\,1)\,z. $$
 The first $x$ is under one $\lambda$, its own, so it gets $0$; the second $x$ is under $\lambda y$ and then $\lambda x$, so it gets $1$. @fig:ulc-de-bruijn shows this term and an α-equivalent one, with the same translation. More examples, as the package prints them:
@@ -49,6 +52,9 @@ The step of β on indices is
 $$ (\lambda.M)\, N \;\to\; \mathrm{shift}^{-1}_0\big(M[0 := \mathrm{shift}^1_0(N)]\big). $$ {#eq:ulc-beta-indices}
 :::
 
+::: lean def:ulc-shift
+:::
+
 Under $\lambda$ the cutoff rises by $1$, because the indices below it now point to binders inside the term. In the substitution, the index of the replaced variable rises by $1$ under each $\lambda$, and $N$ is shifted by $1$ to keep its free indices pointing out. In @eq:ulc-beta-indices the $\lambda$ disappears, so the indices of the body that pointed past it go down by $1$; the argument is shifted up first so that this lowering leaves it as it was. The following algorithm is these three definitions; @alg:ulc-parse gives the translation.
 
 ::: algorithm alg:ulc-subst (Shift and substitute on indices)
@@ -56,6 +62,9 @@ Under $\lambda$ the cutoff rises by $1$, because the indices below it now point 
 2. shift: walk the tree of $M$; at an index $i \ge c$ write $i + d$; under a $\lambda$ go on with $c + 1$
 3. substitute: walk the tree of $M$; at the index $j$ write $N$; under a $\lambda$ go on with $j + 1$ and $\mathrm{shift}^1_0(N)$
 4. β: for $(\lambda.M) N$, return $\mathrm{shift}^{-1}_0(M[0 := \mathrm{shift}^1_0(N)])$
+:::
+
+::: lean alg:ulc-subst
 :::
 
 ```go file=examples/F7/ulc/subst.go region=shift
@@ -120,11 +129,14 @@ For each term $M$ with indices and each $c \ge 0$:
 By induction on $M$, for all $c$ at once, since the cutoff changes under $\lambda$. For an index $i$: in part 1, $i + 0 = i$. In part 2, if $i \ge c$ then $i + e \ge c$, so both sides are $i + e + d$; if $i < c$, both sides are $i$. In part 3, if $i \ge c$ then $i + 1 \ge c$, and the result is $i + 1 - 1 = i$; if $i < c$, neither shift changes $i$. A variable is unchanged by every shift. For $\lambda.M$ and $M N$ the induction hypothesis, with the cutoff $c + 1$ under the $\lambda$, gives the result.
 :::
 
+::: lean prop:ulc-shift
+:::
+
 ## Back to names
 
 To print a term with indices, each $\lambda$ needs a name again. The package keeps the name that each $\lambda$ had, as a hint. The translation back and forth is one algorithm.
 
-::: algorithm alg:ulc-parse (Parse, translate and print)
+::: algorithm alg:ulc-parse (Parse, translate and print) {lean="none: the algorithm reads and prints strings, and no parser or printer for terms is written in Lean yet"}
 1. input: a named term $M$ as a string
 2. parse $M$ into its tree, with the conventions on brackets of @sec:ulc-terms
 3. translate the tree to indices by @def:ulc-de-bruijn, keeping the list $\Gamma$ of the names of the $\lambda$ nodes above the current place
@@ -214,7 +226,7 @@ func outside(m *Term, d int, env []string) map[string]bool {
 
 The test `TestRoundTrip` checks, on the twenty terms of @sec:ulc-strategies, that a printed term reads back as itself and that the translation to names and back gives the same term with indices.
 
-::: theorem thm:ulc-de-bruijn (Names and indices)
+::: theorem thm:ulc-de-bruijn (Names and indices) {lean="none: only part 1 is in reach; part 2, that substitution commutes with the de Bruijn translation, needs a long proof over the two syntaxes"}
 1. For named terms $M$ and $N$, $M =_\alpha N$ if and only if $\ulcorner M \urcorner = \ulcorner N \urcorner$.
 2. Substitution commutes with the translation: for named terms $M$, $N$ and a variable $x$,
 $$ \ulcorner M[x := N] \urcorner = \mathrm{shift}^{-1}_0\big(\ulcorner M \urcorner_{x}[0 := \mathrm{shift}^1_0(\ulcorner N \urcorner)]\big). $$

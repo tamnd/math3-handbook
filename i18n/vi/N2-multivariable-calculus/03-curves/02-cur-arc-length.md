@@ -1,7 +1,7 @@
 ---
 title: Độ dài cung
 source: content/N2-multivariable-calculus/03-curves/02-cur-arc-length.md
-source_hash: "224b40c2"
+source_hash: "195be35a"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Các đường gấp khúc nội tiếp trong một vòm của đường xicloit
 **Độ dài cung** của một đường cong $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ là
 $$ L(\boldsymbol{\gamma}) = \sup_P \ell(\boldsymbol{\gamma}, P) , $$
 cận trên đúng lấy trên mọi phân hoạch $P$ của $[a, b]$. Đường cong là **khả trường** nếu $L(\boldsymbol{\gamma})$ hữu hạn.
+:::
+
+::: lean def:arc-length
 :::
 
 Phân hoạch $\{a, b\}$ cho $L(\boldsymbol{\gamma}) \ge \lVert \boldsymbol{\gamma}(b) - \boldsymbol{\gamma}(a) \rVert$: không đường cong nào ngắn hơn đoạn thẳng nối hai đầu của nó. Với đoạn thẳng $\boldsymbol{\gamma}(t) = \mathbf{p} + t(\mathbf{q} - \mathbf{p})$ trên $[0, 1]$, mỗi cạnh của một đường gấp khúc nội tiếp là phần $(t_i - t_{i-1})\lVert \mathbf{q} - \mathbf{p} \rVert$ của đoạn thẳng. Vậy mỗi $\ell(\boldsymbol{\gamma}, P)$ bằng $\lVert \mathbf{q} - \mathbf{p} \rVert$, và đó là độ dài.
@@ -53,6 +56,9 @@ $$ \lVert \mathbf{v} \rVert^2 = \mathbf{v} \cdot \int_a^b \mathbf{f} = \int_a^b 
 trong đó bất đẳng thức giữa các tích phân là tính đơn điệu của tích phân (@thm:integral-properties). Ta chia cho $\lVert \mathbf{v} \rVert > 0$.
 :::
 
+::: lean lem:cur-integral-norm
+:::
+
 ::: theorem thm:arc-length-integral (Độ dài cung như một tích phân)
 Một đường cong $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ lớp $C^1$ là khả trường, và độ dài của nó là tích phân của tốc độ:
 $$ L(\boldsymbol{\gamma}) = \int_a^b \lVert \boldsymbol{\gamma}'(t) \rVert \, dt . $$ {#eq:cur-arc-length}
@@ -70,6 +76,9 @@ $$ \boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) = \Delta t_i \, \bold
 Theo @lem:cur-integral-norm tích phân cuối có chuẩn không vượt quá $\varepsilon \Delta t_i$. Vậy bất đẳng thức tam giác đảo cho $\lVert \boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \rVert \ge \lVert \boldsymbol{\gamma}'(t_i) \rVert \Delta t_i - \varepsilon \Delta t_i$. Ta cộng theo $i$:
 $$ L(\boldsymbol{\gamma}) \ge \ell(\boldsymbol{\gamma}, P) \ge \sum_{i=1}^{m} \lVert \boldsymbol{\gamma}'(t_i) \rVert \, \Delta t_i - \varepsilon (b - a) . $$
 Tổng là một tổng Riemann của tốc độ (@def:riemann-sum). Khi đường kính của $P$ dần tới 0 nó dần tới $I$ (@thm:riemann-sums-converge), và bất đẳng thức vẫn đúng với mỗi $P$ như vậy. Vậy $L(\boldsymbol{\gamma}) \ge I - \varepsilon(b - a)$ với mỗi $\varepsilon > 0$, và $L(\boldsymbol{\gamma}) \ge I$.
+:::
+
+::: lean thm:arc-length-integral
 :::
 
 Công thức @eq:cur-arc-length nói rằng quãng đường là tích phân của tốc độ. Với một điểm chuyển động đây là điều ta chờ đợi: trong một khoảng thời gian ngắn $dt$ điểm đi được khoảng $\lVert \boldsymbol{\gamma}'(t) \rVert \, dt$. Chứng minh cũng giải thích vì sao các đường gấp khúc dùng được. Một dây cung ngắn gần bằng vận tốc nhân với bước thời gian, và sai số dần tới 0 cùng với đường kính phân hoạch vì vận tốc liên tục đều.
@@ -134,5 +143,5 @@ dần tới vô cùng cùng với $m$, giống như chuỗi điều hòa. Vậy 
 
 ::: check chk:cur-arc-length
 1. Tìm độ dài của đường cong $(e^t\cos t, e^t\sin t)$ với $0 \le t \le 1$.
-2. Chứng minh rằng $\ell(\boldsymbol{\gamma}, P) \le L(\boldsymbol{\gamma})$ là một đẳng thức với mỗi $P$ nếu $\boldsymbol{\gamma}$ là một đoạn thẳng, và cho một đường cong mà bất đẳng thức là chặt với $P = \{a, b\}$.
+2. Chứng minh rằng $\ell(\boldsymbol{\gamma}, P) \le L(\boldsymbol{\gamma})$ là một đẳng thức với mỗi $P$ nếu $\boldsymbol{\gamma}$ là một đoạn thẳng, và cho một đường cong mà bất đẳng thức là ngặt với $P = \{a, b\}$.
 :::

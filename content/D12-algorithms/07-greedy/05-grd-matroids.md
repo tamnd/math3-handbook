@@ -16,13 +16,19 @@ A **matroid** is a pair $M = (E, \mathcal{I})$ of a finite set $E$, the ground s
 A pair with the properties 1 and 2 is an independence system. Property 3 is the exchange axiom.
 :::
 
+::: lean def:grd-matroid
+:::
+
 The columns of a matrix form a matroid, with the linearly independent sets of columns as the independent sets. The exchange axiom is then the Steinitz exchange lemma of linear algebra. A second example has no structure at all. The uniform matroid $U_{k,n}$ has $n$ elements, and its independent sets are the sets of at most $k$ elements. The exchange axiom holds, since any element of $J \setminus I$ can be added to $I$ when $|I| < |J| \le k$.
 
 ::: definition def:grd-graphic-matroid (Graphic matroid)
 The **graphic matroid** $M(G)$ of a graph $G = (V, E)$ has the ground set $E$, and a set of edges is independent if it is a [[forest]], that is, if it contains no cycle.
 :::
 
-::: proposition prop:grd-graphic-is-matroid (Forests form a matroid)
+::: lean def:grd-graphic-matroid
+:::
+
+::: proposition prop:grd-graphic-is-matroid (Forests form a matroid) {lean="none: the exchange axiom for forests needs a count of the components of a forest, and the proof is long"}
 For each graph $G$, the graphic matroid $M(G)$ is a matroid.
 :::
 
@@ -42,6 +48,9 @@ Not every independence system is a matroid. In the path $a, b, c, d$, take the m
 
 ::: definition def:grd-matroid-base (Base and rank)
 A **base of a matroid** is an independent set that is maximal: no element can be added to it. The rank $r(A)$ of a set $A \subseteq E$ is the largest size of an independent subset of $A$.
+:::
+
+::: lean def:grd-matroid-base
 :::
 
 All bases of a matroid have the same size. Indeed, if $B$ and $B'$ were bases with $|B| < |B'|$, the exchange axiom would give an element of $B'$ that can be added to $B$, so $B$ would not be maximal. The same argument inside a set $A$ shows that all maximal independent subsets of $A$ have $r(A)$ elements. In the graphic matroid of a connected graph, the bases are the spanning trees, and the rank of $E$ is $n - 1$. In $U_{k,n}$ the bases are the sets of $k$ elements.
@@ -73,7 +82,7 @@ The Go function `MatroidGreedy` takes the test of independence as a function. Fo
 
 The next theorem says that the exchange axiom is exactly what greedy needs.
 
-::: theorem thm:grd-rado-edmonds (Rado and Edmonds)
+::: theorem thm:grd-rado-edmonds (Rado and Edmonds) {lean="none: this library has matroids, but not the greedy algorithm on a set system with weights"}
 Let $(E, \mathcal{I})$ be an independence system. @alg:grd-matroid-greedy returns an independent set of largest weight for every choice of weights $w \ge 0$ exactly when $(E, \mathcal{I})$ is a matroid.
 :::
 
@@ -85,7 +94,7 @@ Suppose not, and let $r$ be the least index with $w(g_r) < w(b_r)$. Apply the ex
 Now let the independence system fail the exchange axiom. There are independent sets $I$ and $J$ with $|I| < |J|$ such that $I \cup \{e\}$ is dependent for each $e \in J \setminus I$. Let $k = |I|$, so that $k \ge 1$, since a set $\{e\} \subseteq J$ is independent by property 2. Set $w(e) = k + 2$ on $I$, $w(e) = k + 1$ on $J \setminus I$, and $w(e) = 0$ elsewhere. The algorithm first tries the elements of $I$ and adds them all. Then it tries the elements of $J \setminus I$ and rejects them all. Its output weighs $k(k + 2) = k^2 + 2k$. But $J$ weighs at least $(k + 1)^2 = k^2 + 2k + 1$. So greedy is not optimal for these weights.
 :::
 
-For the matchings of the path $a, b, c, d$, the proof with $I = \{bc\}$, $J = \{ab, cd\}$ and $k = 1$ gives the weights $w(bc) = 3$ and $w(ab) = w(cd) = 2$. Greedy keeps only $bc$, with the weight 3, while $\{ab, cd\}$ weighs 4. Matchings of largest weight need other methods, which C9 and D13 touch.
+For the matchings of the path $a, b, c, d$, the proof with $I = \{bc\}$, $J = \{ab, cd\}$ and $k = 1$ gives the weights $w(bc) = 3$ and $w(ab) = w(cd) = 2$. Greedy keeps only $bc$, with the weight 3, while $\{ab, cd\}$ weighs 4. Matchings of largest weight need other methods, which Chapter 9 and D13 touch.
 
 ::: check chk:grd-matroids
 1. Is the family of all subsets of $E$ a matroid? What are its bases?

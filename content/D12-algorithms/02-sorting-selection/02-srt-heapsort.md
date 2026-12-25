@@ -2,7 +2,7 @@
 title: Heaps and heapsort
 ---
 
-Selection sort finds the largest key, puts it at the end, and repeats on the rest. Each search for the largest key costs $n - 1$ comparisons, so the method makes $\Theta(n^2)$ comparisons. Heapsort repeats the same steps, but it keeps the keys in a tree in which the largest key sits at the root. Then each step costs only $O(\log n)$ comparisons. The tree needs no pointers: it is stored in the array itself.
+Selection sort finds the largest key, puts it at the end, and repeats on the rest. Each search for the largest key costs at most $n - 1$ comparisons, so the method makes $\Theta(n^2)$ comparisons. Heapsort repeats the same steps, but it keeps the keys in a tree in which the largest key sits at the root. Then each step costs only $O(\log n)$ comparisons. The tree needs no pointers: it is stored in the array itself.
 
 ## The heap
 
@@ -14,6 +14,9 @@ $$
 a_{\lfloor (i-1)/2 \rfloor} \ge a_i \quad \text{for } 1 \le i < n .
 $$
 The [height of a node]{.idx} is the number of edges on the longest path from it down to a leaf, and the height of the heap is the height of its root.
+:::
+
+::: lean def:srt-heap
 :::
 
 This is a max-heap. A min-heap has the opposite order, and everything below holds for it with the order reversed. @fig:srt-heap shows a heap of ten keys as a tree and as an array. Along each path from the root down, the keys decrease or stay equal, so the root $a_0$ holds the largest key. Apart from this, the order is loose: 90 is in position 2 and 85 in position 6, while 80 is in position 1.
@@ -74,7 +77,7 @@ func SiftDown(a []int, i, n int) int {
 
 A leaf is a heap by itself, and the positions $\lfloor n/2 \rfloor, \dots, n - 1$ are leaves, since $2i + 1 \ge n$ there. Sift-down at the positions $\lfloor n/2 \rfloor - 1, \dots, 1, 0$, in this order, turns any array into a heap. Before the call at $i$, the subtrees of all positions larger than $i$ are heaps, and these include the children of $i$. After the call at 0 the whole array is a heap. This bottom-up method is due to Floyd [@floyd1964], and it is faster than $n$ insertions into a growing heap.
 
-::: proposition prop:srt-build-heap (Building a heap in linear time)
+::: proposition prop:srt-build-heap (Building a heap in linear time) {lean="none: this library has heaps as a property of an array, but not the program that builds a heap with a count of its comparisons"}
 The bottom-up construction turns an array of $n$ keys into a binary heap with at most $2(n - 1)$ comparisons.
 :::
 
@@ -124,7 +127,7 @@ func Heapsort(a []int) int {
 }
 ```
 
-::: theorem thm:srt-heapsort (Heapsort)
+::: theorem thm:srt-heapsort (Heapsort) {lean="none: this library has not stated heapsort as a program with a count of its comparisons"}
 Heapsort sorts $n$ keys in place with at most $2(n - 1)(\lfloor \log_2 n \rfloor + 1)$ comparisons. So it runs in $O(n \log n)$ steps in the worst case.
 :::
 

@@ -14,7 +14,7 @@ $A^2 = 0$, nên $(x^2 + 3x + 5) \cdot (a, b) = (3A + 5I)(a, b) = (5a + 3b, 5b)$.
 
 ::: answer chk:rcf-cyclic
 1. $C = \begin{bmatrix} 0 & 0 & -5 \\ 1 & 0 & 2 \\ 0 & 1 & 0 \end{bmatrix}$. Hàng $1$ cộng $x$ lần hàng $2$ cộng $x^2$ lần hàng $3$ của $xI - C$ là $(0, 0, x^3 - 2x + 5)$. Định thức con của các hàng $2, 3$ và các cột $1, 2$ là $\det \begin{bmatrix} -1 & x \\ 0 & -1 \end{bmatrix} = 1$, nên $\chi_C = x^3 - 2x + 5$.
-2. Không: $e_1$ là một vectơ riêng, nên $Z(e_1)$ là một đường thẳng. Không có vectơ nào xyclic, vì $m_A = (x - 1)(x - 2)$ có bậc $2$, nên $\dim Z(v) = \deg m_{A,v} \leq 2$ với mọi $v$.
+2. Không: $e_1$ là một vectơ riêng, nên $Z(e_1)$ là một đường thẳng. Không có vectơ nào cyclic, vì $m_A = (x - 1)(x - 2)$ có bậc $2$, nên $\dim Z(v) = \deg m_{A,v} \leq 2$ với mọi $v$.
 :::
 
 ::: answer chk:rcf-smith
@@ -26,7 +26,7 @@ Tích của ba nhân tử là $\chi_A$, nên $d_3 = (x - 3)^3 (x^2 + 1)^2 / \big
 :::
 
 ::: answer chk:rcf-rational-form
-$xI - A = \operatorname{diag}(x - 1, x - 1, x - 2)$ cho $D_1 = 1$, $D_2 = x - 1$ và $D_3 = (x - 1)^2 (x - 2)$. Các nhân tử bất biến là $x - 1$ và $(x - 1)(x - 2) = x^2 - 3x + 2$, và dạng chính tắc hữu tỉ là $[1] \oplus \begin{bmatrix} 0 & -2 \\ 1 & 3 \end{bmatrix}$. Nó không xyclic, vì nó có hai nhân tử bất biến.
+$xI - A = \operatorname{diag}(x - 1, x - 1, x - 2)$ cho $D_1 = 1$, $D_2 = x - 1$ và $D_3 = (x - 1)^2 (x - 2)$. Các nhân tử bất biến là $x - 1$ và $(x - 1)(x - 2) = x^2 - 3x + 2$, và dạng chính tắc hữu tỉ là $[1] \oplus \begin{bmatrix} 0 & -2 \\ 1 & 3 \end{bmatrix}$. Nó không cyclic, vì nó có hai nhân tử bất biến.
 :::
 
 ::: answer chk:rcf-elementary-divisors
@@ -46,12 +46,12 @@ $C(x^2 - 3x + 2) = \begin{bmatrix} 0 & -2 \\ 1 & 3 \end{bmatrix}$, có vết $3$
 
 ::: solution exr:rcf-three-by-three
 1. $xI - 2I = (x - 2) I$ có $D_j = (x - 2)^j$. Các nhân tử bất biến là $x - 2$ ba lần, và dạng chính tắc là chính $2I$.
-2. Ma trận $P$ ánh xạ $e_1 \to e_2 \to e_3 \to e_1$, nên $e_1$ là một vectơ xyclic với $m_{P, e_1} = x^3 - 1$. Nhân tử bất biến duy nhất là $x^3 - 1$, và $C(x^3 - 1) = P$.
+2. Ma trận $P$ ánh xạ $e_1 \to e_2 \to e_3 \to e_1$, nên $e_1$ là một vectơ cyclic với $m_{P, e_1} = x^3 - 1$. Nhân tử bất biến duy nhất là $x^3 - 1$, và $C(x^3 - 1) = P$.
 3. $m = \chi = (x - 1)^2 (x - 2) = x^3 - 4x^2 + 5x - 2$, nên có một nhân tử bất biến, và dạng chính tắc là $\begin{bmatrix} 0 & 0 & 2 \\ 1 & 0 & -5 \\ 0 & 1 & 4 \end{bmatrix}$.
 :::
 
 ::: solution exr:rcf-cyclic-vector
-$Ae_1 = e_1$, nên $Z(e_1)$ là một đường thẳng. Với $v = (0, 1, 1)$: $Av = (1, 1, 2)$ và $A^2 v = (2, 1, 4)$. Ma trận $S$ có ba cột này có $\det S = -1$, nên chúng là một cơ sở và $v$ xyclic. Theo @thm:rcf-cyclic-companion, $S^{-1} A S = C(x^3 - 4x^2 + 5x - 2)$.
+$Ae_1 = e_1$, nên $Z(e_1)$ là một đường thẳng. Với $v = (0, 1, 1)$: $Av = (1, 1, 2)$ và $A^2 v = (2, 1, 4)$. Ma trận $S$ có ba cột này có $\det S = -1$, nên chúng là một cơ sở và $v$ cyclic. Theo @thm:rcf-cyclic-companion, $S^{-1} A S = C(x^3 - 4x^2 + 5x - 2)$.
 :::
 
 ::: solution exr:rcf-smith-forms
@@ -81,7 +81,7 @@ Cỡ là $1 + 2 + 3 = 6$. $\chi_A = (x + 1)^3 (x - 2)^3$ và $m_A = (x + 1)(x - 
 
 ::: solution exr:rcf-compute-similar
 1. Cả ba đều có $\chi = x^4 - 2x^3 - x^2 + 4x - 2 = (x - 1)^2 (x^2 - 2)$.
-2. $A$ và $B$ có các nhân tử bất biến $x - 1$ và $x^3 - x^2 - 2x + 2 = (x - 1)(x^2 - 2)$. $C$ có một nhân tử bất biến là $\chi$, nên nó xyclic. Vậy $A \sim B$, và $C$ không đồng dạng với ma trận nào trong hai ma trận kia.
+2. $A$ và $B$ có các nhân tử bất biến $x - 1$ và $x^3 - x^2 - 2x + 2 = (x - 1)(x^2 - 2)$. $C$ có một nhân tử bất biến là $\chi$, nên nó cyclic. Vậy $A \sim B$, và $C$ không đồng dạng với ma trận nào trong hai ma trận kia.
 3. $x^2 - 2$ không có nghiệm hữu tỉ, nên $\chi$ không tách thành các nhân tử bậc nhất trên $\mathbb{Q}$. Trên $\mathbb{R}$ đúng các cặp đó đồng dạng, theo @thm:rcf-field-independent. Các dạng Jordan trên $\mathbb{R}$ là $\operatorname{diag}(1, 1, \sqrt{2}, -\sqrt{2})$ cho $A$ và $B$, và $J_2(1) \oplus \operatorname{diag}(\sqrt{2}, -\sqrt{2})$ cho $C$.
 :::
 
@@ -109,7 +109,7 @@ $xI - A^{\mathsf T} = (xI - A)^{\mathsf T}$. Nếu $P(xI - A)Q = D$ là ma trậ
 :::
 
 ::: hint exr:rcf-commutant
-Cho $v$ xyclic. Khi đó $Sv = p(T)v$ với một $p$ nào đó. Chứng tỏ rằng $S T^k v = p(T) T^k v$ với mọi $k$. Với phần thứ hai, lấy $T = I$ trên $F^2$.
+Cho $v$ cyclic. Khi đó $Sv = p(T)v$ với một $p$ nào đó. Chứng tỏ rằng $S T^k v = p(T) T^k v$ với mọi $k$. Với phần thứ hai, lấy $T = I$ trên $F^2$.
 :::
 
 ::: hint exr:rcf-max-vector

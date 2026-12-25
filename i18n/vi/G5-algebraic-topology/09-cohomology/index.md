@@ -1,7 +1,7 @@
 ---
 title: "Đối đồng điều và định lý hệ số phổ dụng"
 source: content/G5-algebraic-topology/09-cohomology/index.md
-source_hash: "fab3a207"
+source_hash: "f85dfa84"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,4 +29,4 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Bạn cần các phức xích và đồng điều kỳ dị từ Chương 6 (@def:shom-chain-complex, @prop:shom-prism, @thm:shom-hurewicz, @prop:shom-rp2), dãy khớp dài, các xích nhỏ và dãy Mayer-Vietoris từ Chương 7 (@thm:exc-long-exact, @prop:exc-small-chains, @thm:exc-mayer-vietoris), và đồng điều tế bào từ Chương 8 (@thm:cell-cellular-singular). Từ các Chương 2 đến 4 bạn cần bậc của một vòng, các cây cực đại và tiêu chuẩn nâng (@def:fgrp-loop-degree, @thm:svk-graph-free, @thm:covr-lifting-criterion). Từ A2 bạn cần [[tensor-product|tích tensor]] (@def:tp-tensor-product) và [[zorns-lemma|bổ đề Zorn]] (@thm:fld-zorn). Từ A3 và A4 bạn cần các [[free-abelian-group|nhóm abel tự do]], định lý cấu trúc (@thm:fab-structure), các [[split-exact-sequence|dãy khớp chẻ ra]] (@thm:modh-split) và dạng chuẩn Smith (@thm:snf-smith).
+Bạn cần các phức xích và đồng điều kỳ dị từ Chương 6 (@def:shom-chain-complex, @prop:shom-prism, @thm:shom-hurewicz, @prop:shom-rp2). Từ Chương 7 bạn cần dãy khớp dài, các xích nhỏ và dãy Mayer-Vietoris (@thm:exc-long-exact, @prop:exc-small-chains, @thm:exc-mayer-vietoris), và từ Chương 8 bạn cần đồng điều tế bào (@thm:cell-cellular-singular). Từ các Chương 2 đến 4 bạn cần bậc của một vòng, các cây tối đại và tiêu chuẩn nâng (@def:fgrp-loop-degree, @thm:svk-graph-free, @thm:covr-lifting-criterion). Từ A2 bạn cần [[tensor-product|tích tensor]] (@def:tp-tensor-product) và [[zorns-lemma|bổ đề Zorn]] (@thm:fld-zorn). Từ A3 và A4 bạn cần các [[free-abelian-group|nhóm abel tự do]], định lý cấu trúc (@thm:fab-structure), các [[split-exact-sequence|dãy khớp chẻ ra]] (@thm:modh-split) và dạng chuẩn Smith (@thm:snf-smith).

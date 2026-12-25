@@ -1,0 +1,9 @@
+title: "Phổ của một vành"
+budget: 33
+concepts: [residue-field-of-point, affine-line-over-integers, structure-sheaf-of-spectrum, affine-scheme, dual-numbers-ring, infinitesimal-thickening]
+figures: [g13-aff-opening, g13-aff-line, g13-aff-zx, g13-aff-basis, g13-aff-duality, g13-aff-thickening, g13-aff-embedded, g13-aff-gallery, g13-aff-punctured, g13-aff-gaussian]
+sources: [krull1928b, zariski1944, dedekindweber1882, grothendieck1960, mumford1999, hartshorne1977, eisenbudharris2000, vakil2025, hochster1969, mathlib2026]
+source: content/G13-schemes/02-spectrum-of-a-ring/chapter.yaml
+source_hash: "2696f04e"
+translator: agent
+reviewed_by: ""

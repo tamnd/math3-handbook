@@ -1,7 +1,7 @@
 ---
 title: "Biên và hàm tiền tố"
 source: content/D12-algorithms/10-strings/03-str-prefix-function.md
-source_hash: "859eea9e"
+source_hash: "b9dd393e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Khi bộ so khớp ngây thơ thất bại tại một độ dịch, các chữ 
 
 ::: definition def:str-border (Biên)
 Một **biên** của một từ $w$ là một từ vừa là một tiền tố thực sự của $w$ vừa là một hậu tố của $w$.
+:::
+
+::: lean def:str-border
 :::
 
 Từ rỗng là một biên của mọi từ khác rỗng, và chính từ rỗng không có biên. Từ abacaba có các biên aba, a và $\varepsilon$. Từ abcd chỉ có $\varepsilon$. Một từ có độ dài $n$ với một biên có độ dài $k$ chồng lên chính nó khi dịch đi $n - k$ chỗ. @fig:str-borders cho thấy các biên của một từ dài hơn.
@@ -30,12 +33,18 @@ Với một từ khác rỗng $w$, cho $\beta(w)$ là biên dài nhất của n�
 Mỗi từ trong chuỗi là một biên của từ đứng trước nó, và quan hệ này có tính bắc cầu: một tiền tố của một tiền tố là một tiền tố, và một hậu tố của một hậu tố là một hậu tố. Vậy mỗi từ trong chuỗi là một biên của $w$. Ngược lại, cho $u$ là một biên của $w$. Ta chứng minh bằng quy nạp theo $|w|$ rằng $u$ nằm trong chuỗi. Nếu $u = \beta(w)$ thì điều này đúng. Ngược lại $|u| < |\beta(w)|$, và $u$ là một biên của $\beta(w)$ theo nhận xét ở trên. Chuỗi của $\beta(w)$ là chuỗi của $w$ bỏ đi số hạng đầu tiên. Theo giả thiết quy nạp, $u$ nằm trong chuỗi đó.
 :::
 
+::: lean prop:str-border-chain
+:::
+
 ## Hàm tiền tố
 
 Bộ so khớp cần các biên của mọi tiền tố của mẫu. Theo mệnh đề, chỉ cần lưu độ dài của biên dài nhất.
 
 ::: definition def:str-prefix-function (Hàm tiền tố)
 **Hàm tiền tố** của một mẫu $p$ có độ dài $m$ là hàm $\pi$ trên $\{1, \dots, m\}$ sao cho $\pi(q)$ là độ dài của biên dài nhất của tiền tố $p[0:q]$.
+:::
+
+::: lean def:str-prefix-function
 :::
 
 Vậy $0 \le \pi(q) < q$ và $\pi(1) = 0$. Với $p = \text{ababaca}$, các giá trị $\pi(1), \dots, \pi(7)$ là $0, 0, 1, 2, 3, 0, 1$. Chẳng hạn $\pi(5) = 3$, vì ababa có các biên aba, a và $\varepsilon$. Theo @prop:str-border-chain, các độ dài biên của $p[0:q]$ là $\pi(q)$, $\pi(\pi(q))$, và cứ thế xuống tới 0. Ta viết $\pi^*(q)$ cho tập các độ dài này.
@@ -71,7 +80,7 @@ Lúc bắt đầu vòng lặp cho $q$, biến $k$ giữ $\pi(q - 1)$, biên dài
 
 Vòng lặp trong có thể chạy nhiều lần cho một $q$. Với $p = a^{m-1}b$, nó chạy $m - 2$ lần tại $q = m$, khi chữ cái b được thêm vào sau một dãy dài các chữ a. Tổng trên mọi $q$ vẫn nhỏ.
 
-::: proposition prop:str-prefix-function-linear (Hàm tiền tố trong thời gian tuyến tính)
+::: proposition prop:str-prefix-function-linear (Hàm tiền tố trong thời gian tuyến tính) {lean="none: thư viện này có hàm tiền tố, nhưng không có chương trình tính nó cùng với số bước của chương trình đó"}
 @alg:str-prefix-function chạy vòng lặp của dòng 3 tổng cộng nhiều nhất $m - 1$ lần. Vậy nó tính $\pi$ trong $O(m)$ bước.
 :::
 

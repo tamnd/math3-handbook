@@ -1,7 +1,7 @@
 ---
 title: Phạm trù các phần tử
 source: content/F6-category-theory/04-yoneda/06-yon-elements.md
-source_hash: "46728d41"
+source_hash: "8f9c450c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một phần tử phổ dụng của $F$ là một phần tử mà từ mỗi ph
 
 ::: definition def:yon-elements (Phạm trù các phần tử)
 Cho $F$ là một tiền bó trên $\mathcal{C}$. **Phạm trù các phần tử** $\operatorname{el}(F)$ có các vật là các cặp $(X, x)$ với $X$ là một vật của $\mathcal{C}$ và $x \in F(X)$. Một cấu xạ $(Y, y) \to (X, x)$ là một cấu xạ $f \colon Y \to X$ của $\mathcal{C}$ với $F(f)(x) = y$. Hợp thành và cấu xạ đồng nhất là của $\mathcal{C}$. Với một hàm tử $G \colon \mathcal{C} \to \mathsf{Set}$, phạm trù $\operatorname{el}(G)$ có cùng các vật, và một cấu xạ $(X, x) \to (Y, y)$ là một $f \colon X \to Y$ với $G(f)(x) = y$.
+:::
+
+::: lean def:yon-elements
 :::
 
 Hợp thành là một cấu xạ của $\operatorname{el}(F)$. Nếu $F(f)(x) = y$ và $F(g)(y) = z$ với $g \colon Z \to Y$, thì $F(f \circ g)(x) = F(g)(F(f)(x)) = z$. Cấu xạ đồng nhất $1_X$ là một cấu xạ $(X, x) \to (X, x)$ vì $F(1_X) = 1_{F(X)}$. Các luật đúng vì chúng đúng trong $\mathcal{C}$. Ánh xạ $(X, x) \mapsto X$, $f \mapsto f$ là một hàm tử $\operatorname{el}(F) \to \mathcal{C}$.
@@ -22,6 +25,9 @@ Cho $F$ là một tiền bó trên một phạm trù nhỏ địa phương $\mat
 
 ::: proof
 Các cấu xạ $(Y, y) \to (A, a)$ của $\operatorname{el}(F)$ là các cấu xạ $f \colon Y \to A$ với $F(f)(a) = y$. Vì vậy $(A, a)$ là vật cuối khi và chỉ khi, với mỗi $(Y, y)$, có đúng một $f$ như thế. Đây chính là @def:yon-universal-element. Theo @prop:yon-universal, $F$ biểu diễn được khi và chỉ khi nó có một phần tử phổ dụng. Trường hợp hiệp biến cũng vậy, với các mũi tên của $\operatorname{el}(G)$ đảo chiều.
+:::
+
+::: lean thm:yon-elements
 :::
 
 Với @thm:yon-elements, @thm:yon-unique là một trường hợp của một sự kiện đơn giản: hai vật cuối của một phạm trù đẳng cấu với nhau qua đúng một đẳng cấu. Mỗi vật có đúng một cấu xạ tới vật kia và đúng một cấu xạ tới chính nó, là cấu xạ đồng nhất.

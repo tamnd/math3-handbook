@@ -14,7 +14,7 @@ The method is due to Nocedal [@nocedal1980]. The number $\gamma_k$ estimates the
 
 ## The two-loop recursion
 
-::: proposition prop:qnwt-two-loop (Two-loop recursion)
+::: proposition prop:qnwt-two-loop (Two-loop recursion) {lean="none: the proof that the two loops give the product needs a long induction on the stored pairs"}
 Let $(s_i, y_i)$, $i = 1, \dots, m$, be pairs with $s_i^{\mathsf T} y_i > 0$, oldest first, let $\sigma_i = 1/(y_i^{\mathsf T} s_i)$, and let $H$ be the result of the updates @eq:qnwt-bfgs-h of $\gamma I$ by the pairs in this order. For $g \in \mathbb{R}^n$ set $q_m = g$ and, for $i = m, \dots, 1$,
 $$ a_i = \sigma_i s_i^{\mathsf T} q_i , \qquad q_{i-1} = q_i - a_i y_i . $$
 Then set $r_0 = \gamma q_0$ and, for $i = 1, \dots, m$, $r_i = r_{i-1} + (a_i - \sigma_i y_i^{\mathsf T} r_{i-1}) s_i$. Then $r_m = H g$. With the numbers $\sigma_i$ stored, the recursion takes $4mn + n + 2m$ multiplications.
@@ -24,7 +24,7 @@ The plan of the proof follows. Write $V_i = I - \sigma_i y_i s_i^{\mathsf T}$, s
 $$ H = V_m^{\mathsf T} \cdots V_1^{\mathsf T} (\gamma I) V_1 \cdots V_m + \sum_{i=1}^m \sigma_i V_m^{\mathsf T} \cdots V_{i+1}^{\mathsf T} s_i s_i^{\mathsf T} V_{i+1} \cdots V_m . $$
 Since $V_i q = q - (\sigma_i s_i^{\mathsf T} q) y_i$, the first loop computes $q_{i-1} = V_i \cdots V_m g$, and $a_i$ is the factor $\sigma_i s_i^{\mathsf T} V_{i+1} \cdots V_m g$ of the term $i$. Since $V_i^{\mathsf T} r = r - (\sigma_i y_i^{\mathsf T} r) s_i$, the second loop forms $r_i = V_i^{\mathsf T} r_{i-1} + a_i s_i$. It applies the factors from the inside out and adds each term when it is reached. Each loop step takes $2n + 1$ multiplications and the scaling $n$. @exr:qnwt-two-loop-proof asks for the details. `TestTwoLoop` compares the recursion with three explicit updates of $\gamma I$ in $\mathbb{R}^3$ and finds agreement to $10^{-12}$.
 
-::: algorithm alg:qnwt-lbfgs (L-BFGS)
+::: algorithm alg:qnwt-lbfgs (L-BFGS) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, a start $x_0$, the memory $m$ and a tolerance $\varepsilon$.
 1. set $x = x_0$ and $g = \nabla f(x)$, with no stored pairs
 2. while $\lVert g \rVert \ge \varepsilon$:

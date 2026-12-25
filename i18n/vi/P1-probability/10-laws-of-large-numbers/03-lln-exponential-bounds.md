@@ -1,7 +1,7 @@
 ---
 title: Cận Chernoff và bất đẳng thức Hoeffding
 source: content/P1-probability/10-laws-of-large-numbers/03-lln-exponential-bounds.md
-source_hash: "094525ff"
+source_hash: "f8c4ad20"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ $$ L'(h) = -p + q(h), \qquad L''(h) = q(h)\big(1 - q(h)\big), \qquad \text{trong
 Vậy $L'(0) = 0$, và $L''(h) \le \frac14$, vì $q(1 - q) \le \frac14$ với mọi $q \in [0, 1]$. Theo định lý Taylor với phần dư Lagrange (@thm:taylor-lagrange), $L(h) = L(0) + L'(0) h + \frac12 L''(\xi) h^2 \le \frac{h^2}{8}$ với một $\xi$ nào đó nằm giữa 0 và $h$. Do đó $\mathbb{E}[e^{tX}] \le e^{h^2/8} = e^{t^2 (b-a)^2/8}$.
 :::
 
+::: lean lem:lln-hoeffding-lemma
+:::
+
 ::: theorem thm:hoeffding (Bất đẳng thức Hoeffding)
 Cho $X_1, \ldots, X_n$ là các biến ngẫu nhiên độc lập với $a_i \le X_i \le b_i$, và cho $S_n = X_1 + \cdots + X_n$. Khi đó với mọi $s > 0$,
 $$ \mathbb{P}\big(S_n - \mathbb{E}[S_n] \ge s\big) \le \exp\Big( -\frac{2 s^2}{\sum_{i=1}^n (b_i - a_i)^2} \Big) , $$
@@ -76,6 +79,9 @@ $$ \mathbb{E}\big[e^{t(S_n - \mathbb{E}[S_n])}\big] = \prod_{i=1}^n \mathbb{E}[e
 Viết $c = \sum_i (b_i - a_i)^2$. Như trong chứng minh của @thm:chernoff-bound,
 $$ \mathbb{P}\big(S_n - \mathbb{E}[S_n] \ge s\big) \le e^{-ts} \, e^{t^2 c / 8} . $$
 Số mũ $-ts + \frac{t^2 c}{8}$ nhỏ nhất tại $t = \frac{4s}{c}$, tại đó nó bằng $-\frac{2s^2}{c}$. Với đuôi dưới, áp dụng điều này cho các biến $-X_i$. Với trung bình, lấy $s = n\varepsilon$ và $c = n(b-a)^2$, và cộng các cận của hai đuôi.
+:::
+
+::: lean thm:hoeffding
 :::
 
 Với một đồng xu cân đối, $a = 0$, $b = 1$ và $\varepsilon = 0.1$ cho $\mathbb{P}(S_n \ge 0.6\,n) \le e^{-0.02\,n}$. Đây là đường nét đứt của @fig:lln-chernoff, nằm trên cận Chernoff một chút, với cùng kiểu suy giảm.

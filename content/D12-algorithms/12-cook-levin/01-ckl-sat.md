@@ -10,6 +10,9 @@ A Boolean variable takes the value true or false. A literal is a variable $x_i$ 
 **CNF-SAT** is the decision problem: given a formula $\varphi$ in conjunctive normal form, is there an assignment that satisfies $\varphi$? A formula with such an assignment is satisfiable.
 :::
 
+::: lean def:ckl-cnf-sat
+:::
+
 The size of $\varphi$ is the number of its literals, counted in all clauses. It is within a factor $O(\log n)$ of the number of bits of the code, where $n$ is the number of variables. The empty clause has no literal to make true, so no assignment satisfies it. The empty formula has no clause, and every assignment satisfies it.
 
 ::: example ex:ckl-running (A formula with three clauses)
@@ -22,7 +25,7 @@ The assignment $x_1 = x_2 = 1$, $x_3 = 0$ satisfies it: $x_1$ is true in $C_1$, 
 
 Every Boolean function of $n$ variables has a CNF formula: take one clause for each assignment where the function is false, with the literals that this assignment makes false. This formula can have $2^n$ clauses. Small formulas still state many conditions, and this is why satisfiability is a useful first problem.
 
-::: proposition prop:ckl-sat-in-np (CNF-SAT is in NP)
+::: proposition prop:ckl-sat-in-np (CNF-SAT is in NP) {lean="none: the proof needs a verifier for CNF formulas as a machine with several stacks, and it is long"}
 CNF-SAT is in NP.
 :::
 

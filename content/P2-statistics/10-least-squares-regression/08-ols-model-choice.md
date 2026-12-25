@@ -29,6 +29,9 @@ Let $\hat y_{(i)} = \mathbf{x}_i^{\mathsf T}\hat{\boldsymbol{\beta}}_{(i)}$ be t
 $$ \operatorname{CV} = \frac1n\sum_{i=1}^n \big(Y_i - \hat y_{(i)}\big)^2 . $$
 :::
 
+::: lean def:ols-loocv
+:::
+
 Each prediction error is honest: the point $i$ took no part in its own prediction. Mervyn Stone studied cross-validation in 1974, both to choose a predictor and to assess it [@stone1974]. The definition asks for $n$ fits, but for least squares one fit is enough.
 
 ::: theorem thm:ols-loocv-shortcut (The shortcut for leave-one-out cross-validation)
@@ -38,6 +41,9 @@ $$ Y_i - \hat y_{(i)} = \frac{e_i}{1 - h_{ii}} , \qquad \operatorname{CV} = \fra
 
 ::: proof
 The first formula is the second part of @lem:ols-delete-one. Square it, add over $i$ and divide by $n$.
+:::
+
+::: lean thm:ols-loocv-shortcut
 :::
 
 The shortcut shows how cross-validation punishes overfitting. The residual $e_i$ is small for a point with a large hat value, because the fit follows it, and the factor $\frac{1}{1 - h_{ii}}$ undoes that. In a polynomial of a high degree, the hat values at the ends approach 1; in @fig:ols-overfit the largest hat value is $0.55$ at degree 3 and $0.999$ at degree 9.

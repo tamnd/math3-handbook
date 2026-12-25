@@ -1,7 +1,7 @@
 ---
 title: Chuẩn của ma trận
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/01-man-norms.md
-source_hash: "500bf69f"
+source_hash: "65b62864"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một chuẩn trên một không gian vectơ $V$ trên $F$ là một hàm $x \ma
 1. $\lVert x \rVert = 0$ chỉ khi $x = 0$;
 2. $\lVert c x \rVert = |c| \, \lVert x \rVert$;
 3. $\lVert x + y \rVert \le \lVert x \rVert + \lVert y \rVert$.
+:::
+
+::: lean def:man-norm
 :::
 
 Trên $F^n$, ta dùng ba chuẩn:
@@ -36,6 +39,9 @@ $$ \lVert A \rVert = \max_{x \ne 0} \frac{\lVert A x \rVert}{\lVert x \rVert} = 
 Ta viết $\lVert A \rVert_1$, $\lVert A \rVert_2$ và $\lVert A \rVert_\infty$ cho các chuẩn toán tử của ba chuẩn trong @eq:man-p-norms.
 :::
 
+::: lean def:man-operator-norm
+:::
+
 Giá trị lớn nhất tồn tại vì $x \mapsto \lVert Ax \rVert$ liên tục và mặt cầu đơn vị đóng và bị chặn. Chuẩn toán tử là hệ số lớn nhất mà $A$ kéo giãn một vectơ, và @fig:man-operator-norm cho thấy nó với chuẩn 2 và chuẩn max. Với chuẩn 2, nó là chuẩn phổ của A1.
 
 ::: figure fig:man-operator-norm {fig=a2-man-operator-norm width=0.95}
@@ -51,6 +57,9 @@ $$ \lVert A x \rVert \le \lVert A \rVert \, \lVert x \rVert , \qquad \lVert A B 
 Ba quy tắc của một chuẩn cho $\lVert A \rVert$ suy ra từ các quy tắc cho $\lVert A x \rVert$ bằng cách lấy giá trị lớn nhất. Bất đẳng thức thứ nhất là định nghĩa. Với bất đẳng thức thứ hai, $\lVert ABx \rVert \le \lVert A \rVert \, \lVert Bx \rVert \le \lVert A \rVert \, \lVert B \rVert \, \lVert x \rVert$. Quy tắc cuối đúng vì $Ix = x$.
 :::
 
+::: lean prop:man-operator-norm-rules
+:::
+
 Một chuẩn trên các ma trận với $\lVert AB \rVert \le \lVert A \rVert \, \lVert B \rVert$ được gọi là chuẩn nhân tính dưới. Chuẩn Frobenius là một chuẩn như vậy, nhưng nó không phải là một chuẩn toán tử, vì $\lVert I \rVert_F = \sqrt n$. Ba chuẩn toán tử của @eq:man-p-norms có công thức.
 
 ::: proposition prop:man-norm-formulas (Ba chuẩn toán tử)
@@ -60,7 +69,7 @@ Vậy $\lVert A \rVert_1$ là tổng cột lớn nhất của các $|a_{ij}|$, v
 :::
 
 ::: proof
-Cho $\lVert x \rVert_\infty = 1$. Khi đó $|(Ax)_i| \le \sum_j |a_{ij}| \, |x_j| \le \sum_j |a_{ij}|$, nên $\lVert A \rVert_\infty$ không vượt quá tổng hàng lớn nhất. Giả sử hàng $i$ có tổng lớn nhất, và đặt $x_j = \overline{a_{ij}} / |a_{ij}|$, hoặc $x_j = 1$ khi $a_{ij} = 0$. Khi đó $\lVert x \rVert_\infty = 1$ và $(Ax)_i = \sum_j |a_{ij}|$, nên chặn này đạt được. Công thức cho $\lVert A \rVert_1$ là @exr:man-one-norm. Với chuẩn 2, viết $A = U \Sigma V^*$ theo @cor:spec-svd. Vì $U$ và $V$ là unita, $\lVert A x \rVert_2 = \lVert \Sigma V^* x \rVert_2$ và $\lVert V^* x \rVert_2 = \lVert x \rVert_2$, và độ kéo giãn lớn nhất của $\Sigma$ là $\sigma_1$, như trong @thm:norm-sigma.
+Cho $\lVert x \rVert_\infty = 1$. Khi đó $|(Ax)_i| \le \sum_j |a_{ij}| \, |x_j| \le \sum_j |a_{ij}|$, nên $\lVert A \rVert_\infty$ không vượt quá tổng hàng lớn nhất. Giả sử hàng $i$ có tổng lớn nhất, và đặt $x_j = \overline{a_{ij}} / |a_{ij}|$, hoặc $x_j = 1$ khi $a_{ij} = 0$. Khi đó $\lVert x \rVert_\infty = 1$ và $(Ax)_i = \sum_j |a_{ij}|$, nên cận này đạt được. Công thức cho $\lVert A \rVert_1$ là @exr:man-one-norm. Với chuẩn 2, viết $A = U \Sigma V^*$ theo @cor:spec-svd. Vì $U$ và $V$ là unita, $\lVert A x \rVert_2 = \lVert \Sigma V^* x \rVert_2$ và $\lVert V^* x \rVert_2 = \lVert x \rVert_2$, và độ kéo giãn lớn nhất của $\Sigma$ là $\sigma_1$, như trong @thm:norm-sigma.
 :::
 
 ::: lean prop:man-norm-formulas

@@ -1,0 +1,9 @@
+title: "Các cấu xạ và tích thớ"
+budget: 34
+concepts: [scheme-over-base, fibre-product-of-schemes, base-change-of-scheme, fibre-of-morphism, open-immersion-schemes, closed-immersion-schemes, immersion-of-schemes, closed-subscheme, scheme-theoretic-intersection, scheme-theoretic-image, reduced-induced-structure, geometric-point, geometrically-irreducible]
+figures: [g13-fpr-opening, g13-fpr-square, g13-fpr-gluing, g13-fpr-product-points, g13-fpr-square-map, g13-fpr-hyperbolas, g13-fpr-closed, g13-fpr-nonreduced-intersection, g13-fpr-geometric, g13-fpr-cubic-fibres]
+sources: [weil1946, grothendieck1960, hartshorne1977, vakil2025, gortzwedhorn2010, eisenbudharris2000, sharp1977, stacksproject2026, mathlib2026]
+source: content/G13-schemes/04-fibre-products/chapter.yaml
+source_hash: "0fd7ce48"
+translator: agent
+reviewed_by: ""

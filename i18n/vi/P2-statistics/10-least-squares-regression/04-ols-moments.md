@@ -1,7 +1,7 @@
 ---
 title: Kỳ vọng và hiệp phương sai của ước lượng
 source: content/P2-statistics/10-least-squares-regression/04-ols-moments.md
-source_hash: "9d192587"
+source_hash: "02f492f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \operatorname{Cov}\hat{\boldsymbol{\beta}} = A(\sigma^2 I)A^{\mathsf T} = \si
 Với các phần dư, $(I - H)X = 0$ cho $\mathbf{e} = (I - H)\mathbf{Y} = (I - H)\boldsymbol{\varepsilon}$. Vậy $E\mathbf{e} = \mathbf{0}$ và $\operatorname{Cov}\mathbf{e} = \sigma^2(I - H)(I - H)^{\mathsf T} = \sigma^2(I - H)$, theo @prop:ols-hat-properties.
 :::
 
+::: lean thm:ols-moments
+:::
+
 Vậy $\hat{\boldsymbol{\beta}}$ là một ước lượng không chệch của $\boldsymbol{\beta}$ (@def:pest-bias). Ma trận hiệp phương sai phụ thuộc vào thiết kế qua $(X^{\mathsf T}X)^{-1}$ và vào nhiễu qua $\sigma^2$. Các phần dư không có phương sai bằng nhau: một điểm có $h_{ii}$ lớn có phần dư với phương sai nhỏ. @sec:ols-diagnostics quay lại sự kiện này.
 
 ## Một ước lượng không chệch của phương sai
@@ -44,6 +47,9 @@ $$ E\operatorname{RSS} = \sigma^2 \sum_i (I - H)_{ii} = \sigma^2 \operatorname{t
 theo @prop:ols-hat-properties.
 :::
 
+::: lean prop:ols-rss-expectation
+:::
+
 Số chia $n - p$ đếm số chiều còn lại cho các phần dư sau khi phép khớp dùng $p$ chiều. Với $p = 1$ và $X = \mathbf{1}$, mọi giá trị khớp đều bằng $\bar Y$, và $s^2$ là phương sai mẫu với số chia $n - 1$. Căn bậc hai $s$ ước lượng $\sigma$, và ta gọi nó là sai số chuẩn phần dư. Sai số chuẩn của $\hat\beta_j$ là $\operatorname{se}_j = s\sqrt{c_{jj}}$, trong đó $c_{jj}$ là phần tử $(j, j)$ của $(X^{\mathsf T}X)^{-1}$.
 
 ## Hồi quy đơn
@@ -58,6 +64,9 @@ Nói riêng $\operatorname{Var}\hat\beta_1 = \frac{\sigma^2}{S_{xx}}$, $\operato
 
 ::: proof
 Ở đây $X^{\mathsf T}X$ có các phần tử $n$, $\sum x_i = n\bar x$ và $\sum x_i^2 = S_{xx} + n\bar x^2$. Định thức của nó là $n(S_{xx} + n\bar x^2) - n^2\bar x^2 = nS_{xx}$, và công thức nghịch đảo của ma trận $2 \times 2$ cho kết quả. Khi đó $h_{ii} = (1, x_i)(X^{\mathsf T}X)^{-1}(1, x_i)^{\mathsf T} = \frac1n + \frac{\bar x^2 - 2x_i\bar x + x_i^2}{S_{xx}}$. Các phương sai suy ra từ @thm:ols-moments.
+:::
+
+::: lean prop:ols-simple-formulas
 :::
 
 Phương sai của hệ số góc giảm khi $S_{xx}$ tăng. Để đo tốt một hệ số góc, hãy trải các $x_i$ ra xa nhau. Hệ số chặn và hệ số góc tương quan âm khi $\bar x > 0$: một đường thẳng quá dốc phải bắt đầu quá thấp để đi gần điểm trung bình. Nếu ta quy tâm các $x_i$, để $\bar x = 0$, thì hai ước lượng không tương quan.

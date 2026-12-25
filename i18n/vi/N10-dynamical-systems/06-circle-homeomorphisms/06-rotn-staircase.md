@@ -26,8 +26,8 @@ Viết $F_\omega = F_{\omega, K}$. Nếu $\delta > 0$, thì $F_{\omega + \delta}
 
 1. Vì $\rho$ liên tục và $\rho(\omega + 1) = \rho(\omega) + 1$, mọi giá trị đều được nhận, theo định lý giá trị trung gian. Cho $\rho(\omega) = r$ vô tỉ và $0 < \delta < 1$. Các phần lẻ của $qr$, $q \ge 1$, trù mật trong $[0, 1]$, nên có một $q$ với $p - \delta \le qr < p$ cho số nguyên $p = \lceil qr \rceil$. Gọi $x$ là một điểm tại đó $F_\omega^q(x) - x$ lớn nhất. Theo @eq:rotn-error và chứng minh của nó, giá trị lớn nhất $M_q$ này ít nhất là $qr$. Khi đó
 $$ F_{\omega + \delta}^q(x) \ge F_\omega^q(x) + \delta \ge x + qr + \delta \ge x + p , $$
-và @lem:rotn-compare cho $\rho(\omega + \delta) \ge p/q > r$. Vậy $\rho$ tăng chặt tại $\omega$, và nó chỉ nhận giá trị $r$ một lần.
-2. Đặt $g_\omega(x) = F_\omega^q(x) - x - p$. Theo @lem:rotn-compare, $\rho(\omega) \ge p/q$ đúng khi $\max g_\omega \ge 0$, và $\rho(\omega) \le p/q$ đúng khi $\min g_\omega \le 0$. Đây là @eq:rotn-locked. Các hàm $\omega \mapsto \max g_\omega$ và $\omega \mapsto \min g_\omega$ liên tục, và chúng tăng chặt, theo đoạn đầu. Vậy điều kiện thứ nhất đúng trên một khoảng $[\omega^-, \infty)$ và điều kiện thứ hai đúng trên $(-\infty, \omega^+]$. Giao của chúng khác rỗng, vì $\rho$ nhận giá trị $p/q$.
+và @lem:rotn-compare cho $\rho(\omega + \delta) \ge p/q > r$. Vậy $\rho$ tăng ngặt tại $\omega$, và nó chỉ nhận giá trị $r$ một lần.
+2. Đặt $g_\omega(x) = F_\omega^q(x) - x - p$. Theo @lem:rotn-compare, $\rho(\omega) \ge p/q$ đúng khi $\max g_\omega \ge 0$, và $\rho(\omega) \le p/q$ đúng khi $\min g_\omega \le 0$. Đây là @eq:rotn-locked. Các hàm $\omega \mapsto \max g_\omega$ và $\omega \mapsto \min g_\omega$ liên tục, và chúng tăng ngặt, theo đoạn đầu. Vậy điều kiện thứ nhất đúng trên một khoảng $[\omega^-, \infty)$ và điều kiện thứ hai đúng trên $(-\infty, \omega^+]$. Giao của chúng khác rỗng, vì $\rho$ nhận giá trị $p/q$.
 3. Nếu $\omega^- = \omega^+$, thì $\max g_\omega = \min g_\omega = 0$ tại $\omega$ này, nên $F_\omega^q(x) = x + p$ với mọi $x$. Đạo hàm của vế trái tại $x = \frac12$ bằng $0$, theo quy tắc dây chuyền, vì $F_\omega'(\frac12) = 1 - K = 0$. Đạo hàm của vế phải bằng $1$. Đây là một mâu thuẫn.
 :::
 
@@ -48,7 +48,7 @@ Theo @thm:rotn-staircase, mỗi đường nằm ngang $K = K_0$ cắt $T_{p/q}$ 
 
 ::: algorithm alg:rotn-tongue (Các biên của một lưỡi bằng phương pháp chia đôi)
 1. đầu vào: một phân số $p/q$, một số $0 \le K \le 1$, một dung sai $\tau > 0$
-2. với $\omega$ cho trước, gọi $M(\omega)$ và $m(\omega)$ là giá trị lớn nhất và giá trị nhỏ nhất của $F_{\omega, K}^q(x) - x - p$ trên $x \in [0, 1)$, tìm trên một lưới điểm được làm mịn bằng phép tìm kiếm tỉ lệ vàng
+2. với $\omega$ cho trước, gọi $M(\omega)$ và $m(\omega)$ là giá trị lớn nhất và giá trị nhỏ nhất của $F_{\omega, K}^q(x) - x - p$ trên $x \in [0, 1)$, tìm trên một lưới điểm được làm mịn bằng phép tìm kiếm tỉ số vàng
 3. $a \leftarrow p/q - K/2\pi$, $b \leftarrow p/q + K/2\pi$; trong khi $b - a > \tau$: $c \leftarrow (a + b)/2$; nếu $M(c) \ge 0$ thì $b \leftarrow c$, ngược lại $a \leftarrow c$
 4. $\omega^- \leftarrow (a + b)/2$
 5. lặp lại bước 3 với $m$ thay cho $M$, và gọi $\omega^+$ là kết quả

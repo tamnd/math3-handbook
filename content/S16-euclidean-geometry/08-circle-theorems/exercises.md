@@ -115,7 +115,7 @@ Two circles touch the same line $\ell$ at the same point $P$, one on each side o
 :::
 
 ::: exercise exr:cir-all-isosceles {level=4}
-This exercise finishes @pit:cgr-all-isosceles. Let $ABC$ be a triangle with $AB \ne AC$, and let the bisector of the angle $\angle A$ meet the circle through $A$, $B$ and $C$ again at $P$, on the other side of the line $BC$ from $A$. Let $E$ and $F$ be the feet of the perpendiculars from $P$ to the lines $AB$ and $AC$.
+This exercise finishes @pit:cgr-all-isosceles. Let $ABC$ be a triangle with $AB \ne AC$. Let the bisector of the angle $\angle A$ meet the circle through $A$, $B$ and $C$ again at $P$, on the other side of the line $BC$ from $A$. Let $E$ and $F$ be the feet of the perpendiculars from $P$ to the lines $AB$ and $AC$.
 
 (a) Prove that $PB = PC$, so that $P$ is on the perpendicular bisector of $BC$. Explain why $P$ is the point where the angle bisector and the perpendicular bisector meet.
 

@@ -12,11 +12,14 @@ $$ \mu y \le z \, [P(x, y)] = \begin{cases} \text{the least } y \le z \text{ wit
 of the $k + 1$ arguments $x$ and $z$.
 :::
 
+::: lean def:prec-bounded-minimization
+:::
+
 Bounded minimization is a search that stops at $z$ at the latest, so it always has a value. The value $z + 1$ reports that the search failed. Chapter 4 drops the bound, and then a search may run for ever.
 
 ## The closure rules
 
-::: theorem thm:prec-closure (Closure rules)
+::: theorem thm:prec-closure (Closure rules) {lean="none: the proof is long and is left to a later pass"}
 Let $f \colon \mathbb{N}^{k + 1} \to \mathbb{N}$ and $b \colon \mathbb{N}^k \to \mathbb{N}$ be primitive recursive functions, and let $P, Q$ be primitive recursive predicates.
 
 1. The bounded sum $\sum_{y < z} f(x, y)$ and the bounded product $\prod_{y < z} f(x, y)$ are primitive recursive functions of $x$ and $z$.
@@ -44,7 +47,7 @@ For $d \ge 1$, the quotient and the remainder of $x$ by $d$ are
 $$ \operatorname{quot}(x, d) = \mu q \le x \, [\, x < (q + 1) \cdot d \,], \qquad \operatorname{rem}(x, d) = x \mathbin{\dot -} d \cdot \operatorname{quot}(x, d), $$
 since $q = \operatorname{quot}(x, d)$ is the least $q$ with $x < (q + 1)d$, and it is at most $x$. For $d = 0$ these formulas give $x + 1$ and $x$; any fixed choice would do. With them, $d \ge 1$ divides $x$ exactly when $\operatorname{rem}(x, d) = 0$.
 
-::: proposition prop:prec-nth-prime (Primes)
+::: proposition prop:prec-nth-prime (Primes) {lean="none: Mathlib has no proof that the n-th prime is primitive recursive"}
 The following are primitive recursive:
 
 1. the predicate "$x$ is prime";
@@ -72,7 +75,7 @@ Chapter 1 coded a pair by $\pi(m, n) = T(m + n) + n$ (@eq:rgm-pairing), and a fi
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)), $$
 with the length $\operatorname{lh}(z)$ and the entries $\operatorname{entry}(z, i)$ (@thm:rgm-sequence-coding). Chapter 1 proved that these functions are computable. They are primitive recursive too, which is what Chapter 4 and Chapter 9 need.
 
-::: proposition prop:prec-coding (Coding is primitive recursive)
+::: proposition prop:prec-coding (Coding is primitive recursive) {lean="none: the proof needs the n-th prime as a primitive recursive function, which this library has not stated yet"}
 The pairing $\pi$, its components $\pi_1$ and $\pi_2$, the function $\operatorname{cons}(a, z) = 1 + \pi(a, z)$, the functions $(a_1, \dots, a_k) \mapsto \operatorname{code}(a_1, \dots, a_k)$ for each $k \ge 1$, the length $\operatorname{lh}$ and the entries $\operatorname{entry}$ are primitive recursive.
 :::
 

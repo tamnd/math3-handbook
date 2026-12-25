@@ -1,7 +1,7 @@
 ---
 title: Giới hạn từ tích và bộ cân bằng
 source: content/F6-category-theory/05-limits/05-lim-construction.md
-source_hash: "ca3f44b4"
+source_hash: "8ee6f1f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Có bao nhiêu phạm trù nhỏ thì có bấy nhiêu hình dạng biểu đồ
 
 ::: definition def:lim-complete (Phạm trù đầy đủ và đối đầy đủ)
 Một phạm trù $\mathcal{C}$ là một **phạm trù đầy đủ** khi mọi biểu đồ $D \colon J \to \mathcal{C}$ với $J$ nhỏ đều có giới hạn. Nó là một **phạm trù đối đầy đủ** khi mọi biểu đồ như vậy đều có đối giới hạn. Nó có các giới hạn hữu hạn khi mọi biểu đồ hữu hạn đều có giới hạn.
+:::
+
+::: lean def:lim-complete
 :::
 
 Hình dạng phải nhỏ, còn các phạm trù đầy đủ đáng quan tâm đều lớn. Chương 7 chỉ ra rằng một phạm trù nhỏ có mọi giới hạn nhỏ là một tiền thứ tự.
@@ -37,6 +40,9 @@ $$ \pi_u \circ s \circ h = q_j = D(u) \circ q_i = \pi_u \circ t \circ h . $$
 Hai cấu xạ vào một tích có cùng các thành phần thì bằng nhau, nên $s \circ h = t \circ h$. Vậy có đúng một $m \colon T \to L$ với $e \circ m = h$, và khi đó $p_i \circ m = \pi_i \circ h = q_i$.
 
 Về tính duy nhất, giả sử $m' \colon T \to L$ thỏa $p_i \circ m' = q_i$ với mọi $i$. Khi đó $e \circ m'$ có các thành phần $q_i$, nên $e \circ m' = h$. Vì $e$ là một đơn cấu, $m' = m$. Với một biểu đồ hữu hạn, cả hai tích đều hữu hạn, và điều này chứng minh khẳng định cuối.
+:::
+
+::: lean thm:lim-products-equalizers
 :::
 
 @fig:lim-construction vẽ hai cấu xạ song song.
@@ -77,6 +83,9 @@ Với [[initial-topology|tôpô đầu]], mỗi $p_i$ liên tục, nên $(L, p)$
 Trường hợp đối giới hạn cũng vậy, với [[final-topology|tôpô cuối]]. Một ánh xạ đi ra từ $S$ liên tục khi và chỉ khi mỗi hợp thành của nó với $s_i$ liên tục (G1, @thm:tmap-final-universal).
 :::
 
+::: lean thm:lim-top
+:::
+
 Với một tích, tôpô đầu của các phép chiếu là tôpô tích. Với một bộ cân bằng, nó là tôpô con, và với một bộ đối cân bằng, tôpô cuối của một ánh xạ là tôpô thương. Vậy @thm:lim-top chứa ba tính chất phổ dụng của G1 mà các mục trước đã dùng.
 
 Các phạm trù đại số suy ra từ @thm:lim-products-equalizers và đối ngẫu của nó.
@@ -105,6 +114,9 @@ Một nón trên một biểu đồ $D \colon J \to P$ với đỉnh $t$ tồn t
 Giả sử có 2. Cho $A \subseteq P$, và cho $U$ là tập các cận trên của nó. Cho $b$ là cận dưới lớn nhất của $U$. Mỗi $a \in A$ là một cận dưới của $U$, nên $a \le b$, và $b$ là một cận trên của $A$. Mỗi cận trên $c$ của $A$ nằm trong $U$, nên $b \le c$. Vậy $b$ là cận trên nhỏ nhất của $A$, và 3 đúng. Điều kiện 3 kéo theo 2 theo định nghĩa. Lập luận đối ngẫu cho thấy 3 và 4 tương đương, vì đối giới hạn là các cận trên nhỏ nhất.
 :::
 
+::: lean prop:lim-complete-lattice
+:::
+
 Các tập con của một tập, sắp thứ tự theo quan hệ bao hàm, tạo thành một dàn đầy đủ, với giao và hợp là các cận. Các tập mở của một không gian cũng tạo thành một dàn đầy đủ, nhưng cận dưới lớn nhất trong dàn này là phần trong của giao, không phải giao. Tập sắp thứ tự bộ phận $\mathbb{R}$ không đầy đủ, vì chính $\mathbb{R}$ không có cận dưới lớn nhất. Đường thẳng thực mở rộng $[-\infty, \infty]$ là đầy đủ, theo tính chất [[least-upper-bound|cận trên nhỏ nhất]] của $\mathbb{R}$.
 
 ## Trường
@@ -117,6 +129,9 @@ Phạm trù các trường không có tích của $\mathbb{F}_2$ và $\mathbb{F}
 
 ::: proof
 Một tích $P$ của $\mathbb{F}_2$ và $\mathbb{F}_3$ có các cấu xạ $P \to \mathbb{F}_2$ và $P \to \mathbb{F}_3$. Vậy đặc số của $P$ vừa là $2$ vừa là $3$, điều này không thể xảy ra. Một đối tích cần các cấu xạ từ $\mathbb{F}_2$ và $\mathbb{F}_3$ tới nó, và thất bại theo cùng cách. Một vật đầu có một cấu xạ tới $\mathbb{F}_2$ và một cấu xạ tới $\mathbb{F}_3$, còn một vật cuối có một cấu xạ từ mỗi trường đó, và điều này lại thất bại.
+:::
+
+::: lean prop:lim-fields
 :::
 
 Phạm trù các trường có cùng một đặc số $p$ có một vật đầu, đó là trường nguyên tố $\mathbb{F}_p$ (hoặc $\mathbb{Q}$ khi $p = 0$). Nó vẫn có ít tích: @exr:lim-fields-square chỉ ra rằng $\mathbb{F}_4$ và $\mathbb{F}_4$ không có tích. Vấn đề là một trường không có thương thực sự, và tích của hai trường không phải là một trường. Phạm trù $\mathsf{CRing}$, chứa các trường như một phạm trù con đầy, có mọi giới hạn, và tích $\mathbb{F}_2 \times \mathbb{F}_3$ trong đó là vành $\mathbb{Z}/6$, không phải là một trường.

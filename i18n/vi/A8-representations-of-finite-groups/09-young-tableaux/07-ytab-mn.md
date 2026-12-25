@@ -1,7 +1,7 @@
 ---
 title: "Quy tắc Murnaghan-Nakayama"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/07-ytab-mn.md
-source_hash: "7bb2db2b"
+source_hash: "d03b98e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $\nu \subseteq \lambda$ là các phân hoạch, với biểu đồ của $\n
 Một biểu đồ lệch $\gamma = \lambda/\nu$ là một **dải biên** của $\lambda$ nếu nó có các tính chất sau. Nó khác rỗng, hai ô bất kỳ của nó được nối bởi một chuỗi các ô kề nhau của $\gamma$, và nó không chứa hình vuông $2 \times 2$ nào gồm các ô. Cỡ $|\gamma|$ của nó là số ô của nó, và độ cao $\operatorname{ht}(\gamma)$ của nó là số hàng của nó trừ đi $1$.
 :::
 
+::: lean def:ytab-border-strip
+:::
+
 Một dải biên còn được gọi là một móc viền. Nó chạy dọc mép dưới bên phải của $\lambda$, và bỏ nó đi thì còn lại biểu đồ $\nu$. @fig:ytab-border-strips cho thấy ba dải biên cỡ $3$ của $(4, 3, 2, 1)$.
 
 ::: figure fig:ytab-border-strips {fig=a8-ytab-border-strips width=0.95}
@@ -26,7 +29,7 @@ Các dải cỡ $1$ là các góc, có độ cao $0$. Bản thân một biểu �
 
 ## Quy tắc
 
-::: theorem thm:ytab-murnaghan-nakayama (Quy tắc Murnaghan-Nakayama)
+::: theorem thm:ytab-murnaghan-nakayama (Quy tắc Murnaghan-Nakayama) {lean="none: Mathlib chưa có quy tắc Murnaghan-Nakayama, và chứng minh của nó dài nên được để lại cho một lượt sau"}
 Cho $\lambda$ là một phân hoạch của $n$, và cho $\sigma \in S_n$ có các chu trình với độ dài $\rho_1, \dots, \rho_l$, theo thứ tự bất kỳ. Cho $\sigma'$ là một hoán vị của $n - \rho_1$ số có các chu trình với độ dài $\rho_2, \dots, \rho_l$. Khi đó
 $$ \chi^\lambda(\sigma) = \sum_\gamma (-1)^{\operatorname{ht}(\gamma)}\,\chi^{\lambda \setminus \gamma}(\sigma') , $$ {#eq:ytab-murnaghan-nakayama}
 trong đó $\gamma$ chạy trên các dải biên của $\lambda$ có cỡ $\rho_1$, $\lambda \setminus \gamma$ là biểu đồ còn lại, và $\chi^\emptyset = 1$.
@@ -44,7 +47,7 @@ Cây của quy tắc Murnaghan-Nakayama cho $\chi^{(3, 3)}$ tại kiểu chu tr�
 
 ## Giá trị tại một n-chu trình
 
-::: proposition prop:ytab-n-cycle (Các đặc trưng tại một $n$-chu trình)
+::: proposition prop:ytab-n-cycle (Các đặc trưng tại một $n$-chu trình) {lean="none: chứng minh dựa vào quy tắc Murnaghan-Nakayama, quy tắc này được để lại cho một lượt sau"}
 Cho $c \in S_n$ là một $n$-chu trình. Khi đó $\chi^\lambda(c) = (-1)^k$ nếu $\lambda = (n - k, 1^k)$ với một $k$ nào đó, và $\chi^\lambda(c) = 0$ trong các trường hợp khác.
 :::
 

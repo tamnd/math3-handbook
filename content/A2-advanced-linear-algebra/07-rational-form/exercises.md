@@ -56,6 +56,9 @@ $$ A = \begin{bmatrix} 0 & -1 & 1 & 1 \\ 0 & 1 & 0 & 0 \\ 0 & -1 & 1 & -1 \\ 1 &
 In Lean with Mathlib, prove that the companion matrix of $x^2 + a_1 x + a_0$ has this characteristic polynomial: for `a₀ a₁ : ℚ`, the matrix `!![0, -a₀; 1, -a₁]` has `charpoly = X ^ 2 + C a₁ * X + C a₀`. Use the formula for the characteristic polynomial of a $2 \times 2$ matrix.
 :::
 
+::: lean exr:rcf-lean
+:::
+
 ::: exercise exr:rcf-transpose {level=3}
 Prove that each square matrix $A$ over a field is similar to its transpose $A^{\mathsf T}$.
 :::

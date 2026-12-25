@@ -65,7 +65,7 @@ với các hệ số nguyên khi $A \equiv 3 \pmod 4$ và $32 \mid B$. (b) Hãy 
 :::
 
 ::: exercise exr:bsdm-local-factor-roots {level=3}
-Hãy đưa ra một chứng minh thứ hai cho chặn trong @prop:bsdm-local-factor. Cho $p$ là một số nguyên tố tốt và viết $1 - a_pT + pT^2 = (1 - \alpha T)(1 - \beta T)$. (a) Hãy chứng minh rằng $\alpha$ và $\beta$ là hai số phức liên hợp với $|\alpha| = |\beta| = \sqrt{p}$. (b) Hãy chứng minh rằng $a_{p^k} = \sum_{i + j = k}\alpha^i\beta^j$, và suy ra $|a_{p^k}| \le (k + 1)p^{k/2}$. (c) Hãy chứng minh rằng $a_{p^k} = (\alpha^{k + 1} - \beta^{k + 1})/(\alpha - \beta)$, và liên hệ nó với công thức chứa $\sin((k + 1)\theta)$.
+Hãy đưa ra một chứng minh thứ hai cho cận trong @prop:bsdm-local-factor. Cho $p$ là một số nguyên tố tốt và viết $1 - a_pT + pT^2 = (1 - \alpha T)(1 - \beta T)$. (a) Hãy chứng minh rằng $\alpha$ và $\beta$ là hai số phức liên hợp với $|\alpha| = |\beta| = \sqrt{p}$. (b) Hãy chứng minh rằng $a_{p^k} = \sum_{i + j = k}\alpha^i\beta^j$, và suy ra $|a_{p^k}| \le (k + 1)p^{k/2}$. (c) Hãy chứng minh rằng $a_{p^k} = (\alpha^{k + 1} - \beta^{k + 1})/(\alpha - \beta)$, và liên hệ nó với công thức chứa $\sin((k + 1)\theta)$.
 :::
 
 ::: exercise exr:bsdm-deduce-flt {level=3}

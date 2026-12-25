@@ -1,7 +1,7 @@
 ---
 title: Tiên đề và mặt phẳng hữu hạn
 source: content/G2-classical-geometry/08-projective-plane/03-rpp-axioms.md
-source_hash: "13b6ec04"
+source_hash: "27188ae0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một **mặt phẳng xạ ảnh** là một tập điểm và một tập đư�
 - P3: có bốn điểm, không có ba điểm nào nằm trên một đường thẳng.
 
 Một **mặt phẳng xạ ảnh hữu hạn** là một mặt phẳng xạ ảnh có hữu hạn điểm.
+:::
+
+::: lean def:rpp-projective-plane
 :::
 
 Một mặt phẳng xạ ảnh là một hình học liên thuộc theo nghĩa của @def:hax-incidence-geometry, vì @thm:rpp-counts dưới đây cho thấy mỗi đường thẳng có ít nhất ba điểm. Theo P2, nó không có đường song song. Mặt phẳng $\mathbf{P}^2(F)$ thỏa P1 và P2 theo @thm:rpp-join-meet. Với P3, lấy $[1 : 0 : 0]$, $[0 : 1 : 0]$, $[0 : 0 : 1]$ và $[1 : 1 : 1]$: ba điểm bất kỳ trong số đó có định thức $\pm 1$, nên theo @thm:rpp-collinear-det không có ba điểm nào thẳng hàng.
@@ -44,13 +47,19 @@ Với một điểm $P$ trên $\ell$, đường thẳng $XP$ gặp $m$ tại m�
 (3) Đếm các cặp gồm một điểm và một đường thẳng qua nó. Với $L$ đường thẳng, ta được $L(n + 1) = (n^2 + n + 1)(n + 1)$.
 :::
 
+::: lean thm:rpp-counts
+:::
+
 ::: definition def:rpp-order (Cấp của một mặt phẳng xạ ảnh)
 **Cấp của mặt phẳng xạ ảnh** có hữu hạn điểm là số $n$ của @thm:rpp-counts, nhỏ hơn số điểm trên một đường thẳng một đơn vị.
 :::
 
+::: lean def:rpp-order
+:::
+
 Với một trường $\mathbb{F}_q$ có $q$ phần tử, một đường thẳng của $\mathbf{P}^2(\mathbb{F}_q)$ là một không gian con có số chiều $2$. Nó có $q^2 - 1$ vectơ khác không, và mỗi điểm có $q - 1$ vectơ trong số đó, nên đường thẳng có $q + 1$ điểm. Vậy $\mathbf{P}^2(\mathbb{F}_q)$ có cấp $q$ và có $q^2 + q + 1$ điểm.
 
-::: proposition prop:rpp-fano (Mặt phẳng Fano)
+::: proposition prop:rpp-fano (Mặt phẳng Fano) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mặt phẳng $\mathbf{P}^2(\mathbb{F}_2)$ có bảy điểm và bảy đường thẳng. Các đường thẳng của nó là các bộ ba $\{ u, v, u + v \}$ gồm các vectơ khác không của $\mathbb{F}_2^3$, và nó đẳng cấu với **mặt phẳng Fano** của @fig:hax-fano. Mỗi mặt phẳng xạ ảnh cấp $2$ đều đẳng cấu với nó.
 :::
 
@@ -68,7 +77,7 @@ Những số nào là cấp của các mặt phẳng xạ ảnh? Mỗi lũy th�
 
 Mặt phẳng mở rộng của @def:rpp-point-at-infinity nối hai loại mặt phẳng.
 
-::: theorem thm:rpp-affine-completion (Mặt phẳng afin và mặt phẳng xạ ảnh)
+::: theorem thm:rpp-affine-completion (Mặt phẳng afin và mặt phẳng xạ ảnh) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. Với mỗi mặt phẳng afin $A$, mặt phẳng mở rộng $\bar{A}$ là một mặt phẳng xạ ảnh. Nếu $A$ có cấp $n$, thì $\bar{A}$ có cấp $n$.
 2. Cho $\ell$ là một đường thẳng của một mặt phẳng xạ ảnh $\Pi$. Các điểm không nằm trên $\ell$, cùng với các đường thẳng $m \ne \ell$ thu hẹp về các điểm này, tạo thành một mặt phẳng afin, và mặt phẳng mở rộng của nó đẳng cấu với $\Pi$.
 :::

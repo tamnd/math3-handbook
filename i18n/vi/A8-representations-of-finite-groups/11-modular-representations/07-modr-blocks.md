@@ -1,7 +1,7 @@
 ---
 title: "Các khối"
 source: content/A8-representations-of-finite-groups/11-modular-representations/07-modr-blocks.md
-source_hash: "55f39509"
+source_hash: "22444d16"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một lũy đẳng trung tâm $f \ne 0$ là nguyên thủy nếu nó không là 
 Ta gọi **khối của một đại số nhóm** $k[G]$ ứng với $f_i$ là iđêan hai phía $B_i = k[G]f_i$. Khi đó $k[G] = B_1 \times \dots \times B_s$ như các vành.
 :::
 
+::: lean def:modr-block
+:::
+
 Một môđun $M$ bằng $f_1M \oplus \dots \oplus f_sM$, nên một môđun không phân tích được nằm trong một khối: một $f_i$ tác động trên nó như $1$, và các lũy đẳng còn lại như $0$. Khi đó $f_i$ tác động như $1$ trên mọi nhân tử hợp thành của nó. Vậy mỗi $P_j$ cùng các nhân tử của nó nằm trong một khối, và $C$ là ma trận chéo khối.
 
 Các khối cũng chia $\operatorname{Irr}(G)$. Cho $\rho$ có các ma trận nằm trong $\mathrm{GL}_d(R)$. Một tổng lớp $z_K$ tác động như vô hướng $\omega_\chi(z_K)$ (@def:chor-central-character), và $\rho(z_K)$ có các phần tử trong $R$, nên $\omega_\chi(z_K) \in R$. Rút gọn của $z_K$ là tổng lớp trong $k[G]$, và nó tác động trên $k^d$ như $\theta(\omega_\chi(z_K))$. Các tổng lớp sinh ra $Z(k[G])$, theo chứng minh của @prop:chor-class-sums. Vậy tâm tác động trên $k^d$ bằng các vô hướng, và có đúng một $f_i$ tác động như $1$. Vậy mọi nhân tử hợp thành của $\bar\chi$ nằm trong một khối, và đó là khối của $\chi$.
@@ -28,7 +31,7 @@ Các đặc trưng bất khả quy của $S_4$, xếp thành các khối với $
 
 ## Khuyết không
 
-::: theorem thm:modr-defect-zero (Các khối có khuyết không)
+::: theorem thm:modr-defect-zero (Các khối có khuyết không) {lean="none: Mathlib chưa có lý thuyết đặc trưng Brauer và biểu diễn modular của nhóm hữu hạn, và chứng minh được để lại cho một lượt sau"}
 Cho $|G| = p^am$ với $p \nmid m$, và cho $\chi \in \operatorname{Irr}(G)$ với $p^a \mid \chi(1)$. Khi đó $\chi$ là đặc trưng bất khả quy duy nhất trong khối của nó. Rút gọn $\bar\chi$ của nó là môđun đơn và xạ ảnh, và đó là môđun đơn duy nhất của khối.
 :::
 

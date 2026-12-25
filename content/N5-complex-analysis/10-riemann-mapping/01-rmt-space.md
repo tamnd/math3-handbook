@@ -25,7 +25,7 @@ An exhaustion catches every compact set. If $K \subseteq U$ is compact, then the
 
 ## The metric
 
-::: proposition prop:rmt-metric (The metric of locally uniform convergence)
+::: proposition prop:rmt-metric (The metric of locally uniform convergence) {lean="none: needs the comparison of the metric of an exhaustion with locally uniform convergence; the proof is long"}
 Let $(K_n)$ be an exhaustion of $U$. For $f, g \in C(U)$ put
 $$ \rho(f, g) = \sum_{n = 1}^{\infty} 2^{-n} \min \big( 1, \lVert f - g \rVert_{K_n} \big) . $$ {#eq:rmt-metric}
 Then $\rho$ is a metric on $C(U)$, and $\rho(f_k, f) \to 0$ exactly when $f_k \to f$ locally uniformly on $U$.
@@ -49,6 +49,9 @@ The metric space $C(U)$ is complete, and $H(U)$ is a closed subset. So $H(U)$ is
 Let $(f_k)$ be a Cauchy sequence for $\rho$. For each $n$ and each $\varepsilon \in (0, 1)$ there is $N$ with $\rho(f_k, f_l) < 2^{-n} \varepsilon$ for $k, l \ge N$, and then $\lVert f_k - f_l \rVert_{K_n} < \varepsilon$. So the restrictions to $K_n$ form a Cauchy sequence for the max norm. For each $z \in U$ the numbers $f_k(z)$ form a Cauchy sequence, with a limit $f(z)$. Letting $l \to \infty$ in $\lVert f_k - f_l \rVert_{K_n} < \varepsilon$ gives $\lVert f_k - f \rVert_{K_n} \le \varepsilon$ for $k \ge N$. So $f_k \to f$ uniformly on each $K_n$. Each point of $U$ lies in the interior of some $K_n$, where $f$ is a uniform limit of continuous functions, so $f$ is continuous. Every compact set lies in some $K_n$, so $f_k \to f$ locally uniformly, and $\rho(f_k, f) \to 0$ by @prop:rmt-metric. So $C(U)$ is complete (@def:cmpl-complete).
 
 If $f_k \in H(U)$ and $f_k \to f$ in $C(U)$, then $f$ is holomorphic by Weierstrass's theorem (@thm:cif-weierstrass). So $H(U)$ is closed, and a closed subset of a complete space is complete.
+:::
+
+::: lean thm:rmt-complete
 :::
 
 By the same theorem of Weierstrass, the map $f \mapsto f'$ is continuous from $H(U)$ to $H(U)$: if $f_k \to f$ locally uniformly, then $f_k' \to f'$ locally uniformly. In particular $f \mapsto f'(a)$ is a continuous function on $H(U)$ for each $a \in U$. The proof of the mapping theorem will maximize $|f'(a)|$ over a set of functions, and this continuity is the first half of what it needs. The second half is compactness, the subject of the next section.

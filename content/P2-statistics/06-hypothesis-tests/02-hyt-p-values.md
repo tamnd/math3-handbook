@@ -12,6 +12,9 @@ $$ p(t) = \sup_{\theta \in \Theta_0} P_\theta(T \ge t) . $$
 For a simple null $\Theta_0 = \{\theta_0\}$, it is the chance under $H_0$ of a value of $T$ at least as extreme as the one observed.
 :::
 
+::: lean def:hyt-p-value
+:::
+
 S22 met the p-value as the chance of a result as extreme as the observed one, if the null is true. The definition here adds the supremum, which handles a composite null.
 
 The p-value is the smallest level at which the data reject. The test with the region $R_c$ has the size $\alpha(c) = \sup_{\Theta_0} P_\theta(T \ge c)$, a nonincreasing function of $c$. The data reject at the level $\alpha$ when $t \ge c$ for some $c$ with $\alpha(c) \le \alpha$. The choice $c = t$ is the largest one that still rejects, and its size is $\alpha(t) = p(t)$. So the data reject at the level $\alpha$ exactly when $p(t) \le \alpha$.
@@ -40,6 +43,9 @@ Fix $\theta \in \Theta_0$, and let $G(t) = P_\theta(T \ge t)$. Since $p(t) \ge G
 The function $G$ is nonincreasing, and $G(t) \to 1$ as $t \to -\infty$. So the set $A = \{t : G(t) \le u\}$ is either empty or a half line to the right with the end point $t^* = \inf A$. If $A$ is empty, the probability is 0. If $t^* \in A$, then $A = [t^*, \infty)$ and $P_\theta(T \in A) = G(t^*) \le u$. If $t^* \notin A$, then $A = (t^*, \infty)$, and $P_\theta(T > t^*)$ is the limit of $G(s)$ as $s$ decreases to $t^*$ within $A$, a limit of numbers at most $u$.
 
 Now let $T$ have a continuous distribution function $F$ under $\theta_0$, and let $0 < u < 1$. Then $G = 1 - F$ is continuous, with the limits 1 and 0 at $-\infty$ and $+\infty$. So $A$ is not empty, $A = [t^*, \infty)$ is closed, and continuity gives $G(t^*) = u$, since $G > u$ to the left of $t^*$. Hence $P_{\theta_0}(p(T) \le u) = G(t^*) = u$ for all $u \in (0, 1)$, which is the uniform law.
+:::
+
+::: lean thm:hyt-p-uniform
 :::
 
 The second part is the quantile transform of P1 in another form: $F(T)$ is uniform when $F$ is continuous (@thm:quantile-transform), and $p(T) = 1 - F(T)$. The first part says that a test that rejects when $p \le \alpha$ has the level $\alpha$ in every model, discrete or not. @fig:hyt-p-uniform shows the law of the p-value under the null and under an alternative.

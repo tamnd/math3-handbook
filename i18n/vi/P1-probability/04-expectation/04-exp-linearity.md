@@ -1,12 +1,12 @@
 ---
 title: Tính tuyến tính và kỳ vọng của một hàm
 source: content/P1-probability/04-expectation/04-exp-linearity.md
-source_hash: "152baecc"
+source_hash: "823b0262"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong một bữa tiệc, $n$ vị khách gửi mũ ở cửa. Cuối buổi, các chiếc mũ được trả lại theo một thứ tự ngẫu nhiên: mỗi thứ tự trong $n!$ thứ tự đều có cùng khả năng. Trung bình có bao nhiêu vị khách nhận lại đúng mũ của mình? Phân phối của số này không đơn giản: xác suất để không ai nhận đúng mũ của mình liên quan đến các hoán vị không điểm cố định của D1. Nhưng giá trị trung bình bằng 1, với mọi $n$, và chứng minh chỉ cần hai dòng. Nó dùng quy tắc hữu ích nhất của chương này: kỳ vọng của một tổng bằng tổng các kỳ vọng.
+Trong một bữa tiệc, $n$ vị khách gửi mũ ở cửa. Cuối buổi, các chiếc mũ được trả lại theo một thứ tự ngẫu nhiên: mỗi thứ tự trong $n!$ thứ tự đều có cùng khả năng. Trung bình có bao nhiêu vị khách nhận lại đúng mũ của mình? Phân phối của số này không đơn giản: xác suất để không ai nhận đúng mũ của mình liên quan đến các hoán vị không điểm bất động của D1. Nhưng giá trị trung bình bằng 1, với mọi $n$, và chứng minh chỉ cần hai dòng. Nó dùng quy tắc hữu ích nhất của chương này: kỳ vọng của một tổng bằng tổng các kỳ vọng.
 
 ## Tính tuyến tính và tính đơn điệu
 
@@ -69,6 +69,9 @@ $$ \sum_{y} |y| \, p_Y(y) = \sum_{y} \sum_{x : g(x) = y} |g(x)| \, p_X(x) = \sum
 Phần 2. Chứng minh tổng quát ở N6. Ta chứng minh trường hợp $g$ khả vi trên một khoảng mở $J$ chứa các giá trị của $X$, với $g' > 0$ và $g'$ liên tục. Khi đó $g$ tăng ngặt, và theo @thm:density-transform, biến $Y = g(X)$ có mật độ $f_Y(y) = f_X(h(y)) \, h'(y)$ trên $g(J)$, trong đó $h$ là hàm ngược của $g$. Phép đổi biến $y = g(x)$, $x = h(y)$ cho
 $$ \int_{g(J)} |y| \, f_Y(y) \, dy = \int_{g(J)} |y| \, f_X(h(y)) \, h'(y) \, dy = \int_J |g(x)| \, f_X(x) \, dx , $$
 và đẳng thức tương tự khi không có dấu giá trị tuyệt đối.
+:::
+
+::: lean thm:lotus
 :::
 
 ::: example ex:exp-lotus-examples (Kỳ vọng của các hàm)

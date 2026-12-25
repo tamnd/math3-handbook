@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/01-counting/exercises.md
-source_hash: "79e8ae41"
+source_hash: "0b763669"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,6 +108,9 @@ Trong Lean với Mathlib, `Fintype.card α` là số phần tử của một ki�
 
 1. Phát biểu quy tắc nhân cho ba kiểu hữu hạn `α`, `β`, `γ` và chứng minh nó bằng cách dùng `Fintype.card_prod` hai lần.
 2. Định lý `Fintype.card_fun` nói rằng kiểu `α → β` các hàm có `Fintype.card β ^ Fintype.card α` phần tử. Hãy dùng nó để phát biểu @thm:count-functions cho `Fin m → Fin n`, và chứng minh bằng `simp`.
+:::
+
+::: lean exr:cnt-product-rule-lean
 :::
 
 ::: exercise exr:cnt-permutation-matrices {level=4 source=anand1966}

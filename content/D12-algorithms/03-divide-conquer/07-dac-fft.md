@@ -16,6 +16,9 @@ $$
 where $A(x) = \sum_j a_j x^j$. It is also called the discrete Fourier transform of $a$.
 :::
 
+::: lean def:dac-transform
+:::
+
 By Horner's rule the transform takes $\Theta(n^2)$ operations. The roots of unity allow the split of @sec:dac-point-value at each level, because of the next lemma. @fig:dac-roots-of-unity shows it for $n = 8$.
 
 ::: lemma lem:dac-halving (Halving lemma)
@@ -24,6 +27,9 @@ Let $n$ be even and $\omega$ a primitive $n$-th root of unity. Then $\omega^{n/2
 
 ::: proof
 The number $z = \omega^{n/2}$ has $z^2 = \omega^n = 1$, so $z = \pm 1$, and $z \ne 1$, since $\omega$ is primitive and $0 < n/2 < n$. So $z = -1$. Next, $(\omega^2)^j = 1$ exactly when $n$ divides $2j$, that is, when $n/2$ divides $j$. So $\omega^2$ is a primitive $(n/2)$-th root of unity.
+:::
+
+::: lean lem:dac-halving
 :::
 
 ::: figure fig:dac-roots-of-unity {fig=d12-dac-roots-of-unity width=0.8}
@@ -80,6 +86,9 @@ For $n = 2^k$, @alg:dac-fft computes the transform of $a$ with $\frac{n}{2} \log
 Correctness follows by induction on $k$ from the two formulas above. The halves are transforms with the root $\omega^2$, which is a primitive $(n/2)$-th root of unity by @lem:dac-halving. Let $M(n)$ and $S(n)$ count the multiplications and the additions. Then $M(1) = S(1) = 0$, and $M(n) = 2M(n/2) + n/2$ and $S(n) = 2S(n/2) + n$. Each level of the recursion tree does $n/2$ multiplications and $n$ additions, and there are $k = \log_2 n$ levels. So $M(n) = \frac{n}{2} \log_2 n$ and $S(n) = n \log_2 n$.
 :::
 
+::: lean thm:dac-fft
+:::
+
 ## Without recursion
 
 The leaves of the recursion tree hold the inputs in a new order. For $n = 8$, the first split puts $a_0, a_2, a_4, a_6$ to the left, and the second puts $a_0, a_4$ before $a_2, a_6$. The leaves hold $a_0, a_4, a_2, a_6, a_1, a_5, a_3, a_7$. The entry $a_j$ goes to the place whose 3 binary digits are those of $j$ in the reverse order: $a_1 = a_{001}$ goes to the place $100 = 4$. A program can permute the array into this bit-reversed order, and then combine blocks of lengths $2, 4, \dots, n$ in place, from the leaves upward. The step of line 6 on two entries is called a butterfly, after the shape of its drawing in @fig:dac-butterfly. The function `FFTIter` of the Go package does this, and @alg:dac-ntt below has the same loops.
@@ -106,6 +115,9 @@ $$
 The inner sum is $n$ if $n$ divides $l - j$, and 0 otherwise (@prop:uni-power-sums). For $0 \le j, l < n$, $n$ divides $l - j$ only if $l = j$. So the sum is $n a_j$.
 :::
 
+::: lean prop:dac-inverse-transform
+:::
+
 The inverse is a transform too, so the FFT computes it in $O(n \log n)$ operations.
 
 ::: theorem thm:dac-convolution (Products by the FFT)
@@ -114,6 +126,9 @@ Let $A$ and $B$ be polynomials of degree less than $n$, and let $N$ be the least
 
 ::: proof
 The vector $\hat a$ holds the values $A(\omega^k)$, $\hat b$ holds $B(\omega^k)$, and their product holds $C(\omega^k)$ for $0 \le k < N$. The degree of $C$ is at most $2n - 2 < N$, so these values are the transform of the coefficients of $C$, padded to length $N$. @prop:dac-inverse-transform gives back the coefficients. The three transforms take $O(N \log N)$ operations and the products $N$, and $N < 4n$.
+:::
+
+::: lean thm:dac-convolution
 :::
 
 The function `PolyMulFFT` of the Go package follows the theorem with `FFTIter`. Two vectors of $10^6$ entries each need about $10^{12}$ products by the convolution formula. With $N = 2^{21}$, the three transforms need about $2 \cdot 10^8$ operations.

@@ -55,7 +55,7 @@ title: Solutions
 :::
 
 ::: solution exr:cmc-walk-transient
-A path from $0$ to $0$ in $2n$ steps has $n$ steps up and $n$ steps down, so $P^{2n}(0, 0) = \binom{2n}{n} p^n q^n$, and $P^{2n+1}(0, 0) = 0$. Since $\binom{2n}{n} \le \sum_k \binom{2n}{k} = 4^n$, this is at most $(4pq)^n$. Also $4pq = 1 - (p - q)^2 < 1$, so $\sum_n P^n(0, 0) \le \sum_n (4pq)^n < \infty$, and $0$ is transient by P1, @thm:recurrence-criterion. The chain is irreducible, so each state is transient. The exact sum is $\sum_n \binom{2n}{n} (pq)^n = (1 - 4pq)^{-1/2} = 1/\lvert p - q \rvert$, by the series in the proof of @prop:cmc-srw-null. For $p = 0.6$ the walk visits $0$ on average $5$ times, and it returns with the probability $1 - \frac15 = 0.8$.
+A path from $0$ to $0$ in $2n$ steps has $n$ steps up and $n$ steps down, so $P^{2n}(0, 0) = \binom{2n}{n} p^n q^n$, and $P^{2n+1}(0, 0) = 0$. Since $\binom{2n}{n} \le \sum_k \binom{2n}{k} = 4^n$, this is at most $(4pq)^n$. Also $4pq = 1 - (p - q)^2 < 1$, so $\sum_n P^n(0, 0) \le \sum_n (4pq)^n < \infty$, and $0$ is transient by @thm:recurrence-criterion. The chain is irreducible, so each state is transient. The exact sum is $\sum_n \binom{2n}{n} (pq)^n = (1 - 4pq)^{-1/2} = 1/\lvert p - q \rvert$, by the series in the proof of @prop:cmc-srw-null. For $p = 0.6$ the walk visits $0$ on average $5$ times, and it returns with the probability $1 - \frac15 = 0.8$.
 :::
 
 ::: solution exr:cmc-two-step
@@ -65,15 +65,15 @@ From $\pi P = \pi$ we get $\pi P^2 = \pi P = \pi$. The chain $Y$ is irreducible,
 :::
 
 ::: solution exr:cmc-finite-recurrent
-1. Let $X_0 = x$. The path makes infinitely many steps on the finite set $S$, so some state $y$ has $\sum_n \mathbf{1}_{\{X_n = y\}} = \infty$ with a positive probability. If each state were transient, each would be visited finitely often almost surely, by P1, @prop:markov-returns-geometric and the strong Markov property. So some state is recurrent.
-2. A closed class $C$ is the state space of the chain restricted to $C$, which is a chain on a finite set. By part 1 it has a recurrent state, and by P1, @prop:markov-recurrence-class each state of $C$ is recurrent.
-3. By P1, @thm:stationary-exists-unique an irreducible chain on $S$ has a stationary law. By @thm:cmc-positive-recurrence each state is positive recurrent.
+1. Let $X_0 = x$. The path makes infinitely many steps on the finite set $S$, so some state $y$ has $\sum_n \mathbf{1}_{\{X_n = y\}} = \infty$ with a positive probability. If each state were transient, each would be visited finitely often almost surely, by @prop:markov-returns-geometric and the strong Markov property. So some state is recurrent.
+2. A closed class $C$ is the state space of the chain restricted to $C$, which is a chain on a finite set. By part 1 it has a recurrent state, and by @prop:markov-recurrence-class each state of $C$ is recurrent.
+3. By @thm:stationary-exists-unique an irreducible chain on $S$ has a stationary law. By @thm:cmc-positive-recurrence each state is positive recurrent.
 :::
 
 ::: solution exr:cmc-reflected-walk
 1. Let $\xi_1, \xi_2, \ldots$ be the steps $\pm 1$, i.i.d. with $\mathbb{P}(\xi_k = 1) = p$. Let $S_n = \xi_1 + \cdots + \xi_n$ and $X_{n+1} = \max(X_n + \xi_{n+1}, 0)$ with $X_0 = 0$. Then $X$ is the reflected walk. By induction $X_n \ge S_n$: if $X_n \ge S_n$, then $X_{n+1} \ge X_n + \xi_{n+1} \ge S_{n+1}$. By the strong law, $S_n / n \to p - q > 0$, so $X_n \to \infty$ almost surely and $0$ is visited finitely often. The walk is transient.
 2. Let $x \ge 1$. Then $g(x \pm 1) = g(x) \pm 1$, and for $x \le -2$, $g(x \pm 1) = g(x) \mp 1$. In both cases $g(S_{n+1}) = g(S_n) \pm 1$, each with the probability $\frac12$. At $x = 0$ and $x = -1$, $g(x) = 0$, and the next value of $g$ is $0$ or $1$, each with the probability $\frac12$. These probabilities depend only on $g(S_n)$, and they are those of @eq:cmc-reflected-walk with $p = \frac12$. So $g(S_n)$ is the reflected walk.
-3. The walk $S$ visits $0$ infinitely often (P1, @thm:polya-recurrence), and then $g(S_n) = 0$. So the reflected walk is recurrent. The counting measure $\lambda = 1$ satisfies @eq:cmc-invariant: at $0$ it reads $\frac12 + \frac12 = 1$, and at $y \ge 1$ it reads $\frac12 + \frac12 = 1$. By @thm:cmc-invariant-measure, $\mu_0 = \lambda$, so $m_0 = \sum_y \mu_0(y) = \infty$, and the walk is null recurrent.
+3. The walk $S$ visits $0$ infinitely often (@thm:polya-recurrence), and then $g(S_n) = 0$. So the reflected walk is recurrent. The counting measure $\lambda = 1$ satisfies @eq:cmc-invariant: at $0$ it reads $\frac12 + \frac12 = 1$, and at $y \ge 1$ it reads $\frac12 + \frac12 = 1$. By @thm:cmc-invariant-measure, $\mu_0 = \lambda$, so $m_0 = \sum_y \mu_0(y) = \infty$, and the walk is null recurrent.
 :::
 
 ::: solution exr:cmc-ehrenfest
@@ -89,11 +89,11 @@ From $\pi P = \pi$ we get $\pi P^2 = \pi P = \pi$. The chain $Y$ is irreducible,
 :::
 
 ::: solution exr:cmc-all-invariant
-The equation @eq:cmc-invariant reads $\lambda(y) = p \lambda(y - 1) + q \lambda(y + 1)$ for each $y \in \mathbb{Z}$. It is a linear recurrence of order two, so its solutions form a space of dimension two. The roots of $q t^2 - t + p = 0$ are $1$ and $p/q$, so the solutions are $\alpha + \beta (p/q)^y$. If $\alpha < 0$ and $p < q$, then $(p/q)^y \to 0$ as $y \to \infty$ and the solution is negative for large $y$; the case $p > q$ is the same with $y \to -\infty$. So $\alpha \ge 0$, and in the same way $\beta \ge 0$. For $p = \frac12$ the roots coincide, the solutions are $\alpha + \beta y$, and only the constants are nonnegative, as @thm:cmc-invariant-measure says for a recurrent chain.
+The equation @eq:cmc-invariant reads $\lambda(y) = p \lambda(y - 1) + q \lambda(y + 1)$ for each $y \in \mathbb{Z}$. It is a linear recurrence of order two, so its solutions form a space of dimension two. The roots of $q t^2 - t + p = 0$ are $1$ and $p/q$, so the solutions are $\alpha + \beta (p/q)^y$. If $\alpha < 0$ and $p < q$, then $(p/q)^y \to 0$ as $y \to \infty$ and the solution is negative for large $y$; the case $p > q$ is the same with $y \to -\infty$. So $\alpha \ge 0$, and in the same way $\beta \ge 0$. For $p = \frac12$ the roots coincide, the solutions are $\alpha + \beta y$, and the only nonnegative ones are the constants $\alpha \ge 0$, as @thm:cmc-invariant-measure says for a recurrent chain.
 :::
 
 ::: solution exr:cmc-lazy
-1. The period of $x$ divides each $n$ with $P^n(x, x) > 0$, and $n = 1$ is one of them. By P1, @prop:markov-period-class all states have the period $1$.
+1. The period of $x$ divides each $n$ with $P^n(x, x) > 0$, and $n = 1$ is one of them. By @prop:markov-period-class all states have the period $1$.
 2. $Q(x, y) \ge \frac12 P(x, y)$ for $x \ne y$, so each path of $P$ is a path of $Q$, and $Q$ is irreducible. $Q(x, x) \ge \frac12$, so $Q$ is aperiodic by part 1. Finally $\pi Q = \frac12 \pi + \frac12 \pi P$, which is $\pi$ if and only if $\pi P = \pi$.
 3. $Q$ is irreducible and aperiodic with the stationary law $\pi$, so it is positive recurrent by @thm:cmc-positive-recurrence, and @thm:cmc-convergence gives $Q^n(x, y) \to \pi(y)$.
 :::
@@ -120,10 +120,10 @@ The equation @eq:cmc-invariant reads $\lambda(y) = p \lambda(y - 1) + q \lambda(
 
 ::: solution exr:cmc-product-walks
 1. The pair moves from $(x, y)$ to $(x \pm 1, y \pm 1)$, with the four sign choices each of the probability $\frac14$, by independence. This depends only on the present pair. The two walks are at $0$ at the time $2n$ independently, so the probability is $u_n^2$.
-2. By @eq:cmc-srw-tail, $u_n^2 \ge \frac{1}{4n}$, and $\sum_n \frac{1}{4n} = \infty$. By P1, @thm:recurrence-criterion the state $(0, 0)$ is recurrent.
+2. By @eq:cmc-srw-tail, $u_n^2 \ge \frac{1}{4n}$, and $\sum_n \frac{1}{4n} = \infty$. By @thm:recurrence-criterion the state $(0, 0)$ is recurrent.
 3. Now the return probability at the time $2n$ is $u_n^3 \le (2n + 1)^{-3/2}$, and the sum is finite. So $(0, 0, 0)$ is transient, and so is its class.
 4. Each step changes $x + y$ by $-2$, $0$ or $2$, so $x + y$ stays even. The steps $(1, 1)$ and $(1, -1)$ and their negatives reach each point with $x + y$ even. The class of $(0, 0)$ is $\{(x, y) : x + y \text{ even}\}$, and the class of $(1, 0)$ is the rest.
-5. Let $C$ be the class of $(0, 0)$. The pair chain on $C$ is irreducible by part 4, and recurrent by part 2, since $\sum_n u_n^2 = \infty$. Each point of $C$ has four neighbours $(x \pm 1, y \pm 1)$ in $C$, and each of them steps to it with the probability $\frac14$. So the counting measure on $C$ is invariant. By @thm:cmc-invariant-measure each invariant measure is a multiple of it, so none has the total mass $1$. The chain has no stationary law, and by @thm:cmc-positive-recurrence it is null recurrent. Two independent copies of it from $(0, 0)$ are four independent simple walks. Their product chain is at its start at the time $2n$ with the probability $u_n^4 \le (2n + 1)^{-2}$, and $\sum_n (2n + 1)^{-2} < \infty$. By P1, @thm:recurrence-criterion the start is transient, and so is the class of the product chain that contains it.
+5. Let $C$ be the class of $(0, 0)$. The pair chain on $C$ is irreducible by part 4, and recurrent by part 2, since $\sum_n u_n^2 = \infty$. Each point of $C$ has four neighbours $(x \pm 1, y \pm 1)$ in $C$, and each of them steps to it with the probability $\frac14$. So the counting measure on $C$ is invariant. By @thm:cmc-invariant-measure each invariant measure is a multiple of it, so none has the total mass $1$. The chain has no stationary law, and by @thm:cmc-positive-recurrence it is null recurrent. Two independent copies of it from $(0, 0)$ are four independent simple walks. Their product chain is at its start at the time $2n$ with the probability $u_n^4 \le (2n + 1)^{-2}$, and $\sum_n (2n + 1)^{-2} < \infty$. By @thm:recurrence-criterion the start is transient, and so is the class of the product chain that contains it.
 :::
 
 ::: solution exr:cmc-ratio-limit
@@ -137,7 +137,7 @@ So the upper limit of $V_x(n)/n$ is $0$.
 :::
 
 ::: solution exr:cmc-doeblin1938
-One form of the coupling argument on a finite set is this. Run two copies of the chain independently, $X$ from $x$ and $Y$ from $\pi$, until the time $T$ when they are first in the same state at the same time. From then on, let them move together. The second copy keeps the law $\mathbb{P}_\pi$, so it has the law $\pi$ at each time, and the two copies agree after $T$. As in the proof of @thm:cmc-convergence, $d_{TV}(P^n(x, \cdot), \pi) \le \mathbb{P}(T > n)$. Let $\delta$ be the least entry of $P^m$, which is positive since the set is finite, and fix a state $z$. From each pair of states $(u, v)$, the independent copies are both at $z$ at the time $m$ with a probability at least $\delta^2 = \varepsilon$, so they meet within $m$ steps with at least this probability. By the Markov property of the pair at the times $m, 2m, \ldots$, they fail to meet in $km$ steps with a probability at most $(1 - \varepsilon)^k$. So $\mathbb{P}(T > n) \le (1 - \varepsilon)^{\lfloor n/m \rfloor}$, and the convergence is geometric. The least entry $\delta$ is positive because the set is finite, and this step needs the finite state space. The proof of @thm:cmc-convergence replaces it by the recurrence of the product chain, which gives a finite meeting time but no rate.
+One form of the coupling argument on a finite set is this. Run two copies of the chain independently, $X$ from $x$ and $Y$ from $\pi$, until the time $T$ when they are first in the same state at the same time. From then on, let them move together. The second copy keeps the law $\mathbb{P}_\pi$, so it has the law $\pi$ at each time, and the two copies agree after $T$. As in the proof of @thm:cmc-convergence, $d_{TV}(P^n(x, \cdot), \pi) \le \mathbb{P}(T > n)$. Let $\delta$ be the least entry of $P^m$, which is positive since the set is finite, and fix a state $z$. From each pair of states $(u, v)$, the independent copies are both at $z$ at the time $m$ with a probability at least $\delta^2 = \varepsilon$, so they meet within $m$ steps with at least this probability. By the Markov property of the pair at the times $m, 2m, \ldots$, they fail to meet in $km$ steps with a probability at most $(1 - \varepsilon)^k$. So $\mathbb{P}(T > n) \le (1 - \varepsilon)^{\lfloor n/m \rfloor}$, and the convergence is geometric. Only the bound $\delta > 0$ needs the finite state space. The proof of @thm:cmc-convergence replaces it by the recurrence of the product chain, which gives a finite meeting time but no rate.
 :::
 
 ::: solution exr:cmc-kac1947

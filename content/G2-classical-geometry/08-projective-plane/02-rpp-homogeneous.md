@@ -8,6 +8,9 @@ The model of lines through the origin works for every vector space over every fi
 The **projective space** $\mathbf{P}(V)$ is the set of the subspaces of dimension $1$ of $V$. Its points are these subspaces. Its lines are the subspaces of dimension $2$, and a point lies on a line when it is contained in it. If $V$ has dimension $n + 1$, then $\mathbf{P}(V)$ has dimension $n$, and $\mathbf{P}^n(F)$ is $\mathbf{P}(F^{n+1})$.
 :::
 
+::: lean def:rpp-projective-space
+:::
+
 A point of $\mathbf{P}^2(F)$ is the set of the multiples $\lambda v$ of a nonzero vector $v = (x, y, z)$. We write it $[x : y : z]$. These are the homogeneous coordinates of A1 (@def:homogeneous-coordinates), now over any field. They are defined up to a common factor: $[x : y : z] = [\lambda x : \lambda y : \lambda z]$ for each $\lambda \ne 0$, and $[0 : 0 : 0]$ is not a point. The real projective plane $\mathbb{RP}^2$ is $\mathbf{P}^2(\mathbb{R})$, the model of @sec:rpp-perspective.
 
 ## Lines as points of the dual
@@ -18,7 +21,7 @@ This condition is symmetric: the lines of $\mathbf{P}^2(F)$ form a second projec
 
 The cross product of A1 (@def:cross-product) is defined over each field by the same formula. Its rules in @prop:cross-rules are identities of polynomials, so they hold over each field. In particular $u \cdot (u \times v) = v \cdot (u \times v) = 0$, and $u \times v = 0$ exactly when $u$ and $v$ are linearly dependent. The second fact holds over each field. If $u \ne 0$, say $u_1 \ne 0$, and $u \times v = 0$, then $v = (v_1 / u_1) u$ by the three equations $u_i v_j = u_j v_i$.
 
-::: theorem thm:rpp-join-meet (Join and meet)
+::: theorem thm:rpp-join-meet (Join and meet) {lean="none: this library has not stated it yet"}
 Let $P = [u]$ and $Q = [v]$ be distinct points of $\mathbf{P}^2(F)$. The line through $P$ and $Q$ is $[u \times v]$. In the same way, the common point of two distinct lines $[l]$ and $[m]$ is $[l \times m]$.
 :::
 
@@ -30,7 +33,7 @@ Since $P \ne Q$, the vectors $u$ and $v$ are linearly independent, so $u \times 
 The line through $[1 : 0 : 1]$ and $[0 : 1 : 1]$ is $[1 : 0 : 1] \times [0 : 1 : 1] = [-1 : -1 : 1]$, the line $x + y = z$. In the chart $z = 1$ it is $x + y = 1$. The lines $y = 0$ and $y = z$, that is $[0 : 1 : 0]$ and $[0 : 1 : -1]$, meet at $[0 : 1 : 0] \times [0 : 1 : -1] = [-1 : 0 : 0] = [1 : 0 : 0]$. The two lines are parallel in the chart, and they meet at the point at infinity of the horizontal lines.
 :::
 
-::: theorem thm:rpp-collinear-det (Collinear points)
+::: theorem thm:rpp-collinear-det (Collinear points) {lean="none: this library has not stated it yet"}
 Three points $[u]$, $[v]$, $[w]$ of $\mathbf{P}^2(F)$ lie on one line if and only if the [[determinant]] with the rows $u$, $v$, $w$ is $0$. Dually, three lines $[l]$, $[m]$, $[n]$ pass through one point if and only if the determinant with the rows $l$, $m$, $n$ is $0$.
 :::
 
@@ -46,6 +49,9 @@ The points $[x : y : z]$ with $z \ne 0$ have a unique representative with $z = 1
 
 ::: definition def:rpp-affine-chart (Affine chart)
 The **affine chart** $z \ne 0$ of $\mathbf{P}^2(F)$ is the map $F^2 \to \mathbf{P}^2(F)$, $(x, y) \mapsto [x : y : 1]$. Its image is the complement of the line $z = 0$, which is the line at infinity of the chart. The charts $x \ne 0$ and $y \ne 0$ are defined in the same way.
+:::
+
+::: lean def:rpp-affine-chart
 :::
 
 The chart maps the line $ax + by + c = 0$ of $F^2$ into the line $[a : b : c]$, which has one more point $[b : -a : 0]$ on the line at infinity. Parallel lines of $F^2$ have proportional $(a, b)$, so they share this point. So the plane $\mathbf{P}^2(F)$ is the extended plane of $F^2$ from @def:rpp-point-at-infinity. The three charts cover $\mathbf{P}^2(F)$, since a point has at least one nonzero coordinate, so no point of $\mathbf{P}^2(F)$ is special.

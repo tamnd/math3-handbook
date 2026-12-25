@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Harris
 source: content/D4-probabilistic-method/08-correlation-inequalities/02-corr-harris.md
-source_hash: "19422126"
+source_hash: "373b7914"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Hai biểu thức trên cho @eq:corr-harris.
 Nếu $f$ và $g$ giảm thì $-f$ và $-g$ tăng, và $\mathbb{E}[(-f)(-g)] \ge \mathbb{E}[-f] \, \mathbb{E}[-g]$ chính là @eq:corr-harris cho $f$ và $g$. Với hai tập trên hoặc hai tập dưới, lấy $f = \mathbf{1}_{\mathcal{A}}$ và $g = \mathbf{1}_{\mathcal{B}}$, khi đó $fg = \mathbf{1}_{\mathcal{A} \cap \mathcal{B}}$. Để có @eq:corr-kleitman, lấy mỗi $p_i = 1/2$, khi đó $\mu_p(\mathcal{A}) = |\mathcal{A}|/2^n$, rồi nhân với $4^n$.
 :::
 
+::: lean thm:corr-harris
+:::
+
 @fig:corr-harris minh họa hai bước. Bước thứ nhất dùng định lý trên mỗi nửa. Bước thứ hai so sánh trung bình của hai nửa, và các trung bình này có cùng thứ tự đối với $f$ và đối với $g$. Với $n = 1$, bước thứ nhất là một đẳng thức, và bước thứ hai là toàn bộ chứng minh: $\mathbb{E}[fg] - \mathbb{E}[f] \, \mathbb{E}[g] = p_1 (1 - p_1) \big(f(\{1\}) - f(\emptyset)\big)\big(g(\{1\}) - g(\emptyset)\big)$.
 
 ::: figure fig:corr-harris {fig=d4-corr-harris width=1}
@@ -47,6 +50,9 @@ Cho $\mu_p$ như trong @thm:corr-harris, cho $f$ tăng và $g$ giảm. Khi đó 
 
 ::: proof
 Hàm $-g$ tăng, nên @thm:corr-harris cho $\mathbb{E}[f \cdot (-g)] \ge \mathbb{E}[f] \, \mathbb{E}[-g]$. Nhân với $-1$. Với các họ, lấy $f = \mathbf{1}_{\mathcal{A}}$ và $g = \mathbf{1}_{\mathcal{D}}$.
+:::
+
+::: lean prop:corr-decreasing
 :::
 
 Điều này giải thích @fig:corr-opening.
@@ -67,6 +73,9 @@ trong đó $\mathcal{A}_i^c = \mathcal{P}([n]) \setminus \mathcal{A}_i$. Bất �
 
 ::: proof
 Ta quy nạp theo $k$; với $k = 1$, cả hai là đẳng thức. Cho $k \ge 2$. Họ $\mathcal{B} = \mathcal{A}_1 \cap \dots \cap \mathcal{A}_{k-1}$ là một tập trên, nên @thm:corr-harris cho $\mu_p(\mathcal{B} \cap \mathcal{A}_k) \ge \mu_p(\mathcal{B}) \, \mu_p(\mathcal{A}_k)$. Giả thiết quy nạp chặn dưới $\mu_p(\mathcal{B})$. Các bước tương tự áp dụng được cho tập dưới, vì giao của các tập dưới là tập dưới. Các phần bù $\mathcal{A}_i^c$ là tập dưới với $\mu_p(\mathcal{A}_i^c) = 1 - \mu_p(\mathcal{A}_i)$, và điều này cho bất đẳng thức thứ hai.
+:::
+
+::: lean cor:corr-harris-product
 :::
 
 Bất đẳng thức thứ hai chặn dưới xác suất để không có $\mathcal{A}_i$ nào xảy ra. Khác với bổ đề địa phương (@thm:lll-general), nó không cần điều kiện nào về sự phụ thuộc. Chương 9 dùng nó cùng với bất đẳng thức Janson.

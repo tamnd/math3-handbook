@@ -16,10 +16,10 @@ T = [1, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 1]
 assert max(abs(a - b) for a, b in zip(S, T)) == 1
 D = [k for k in range(12) if S[k] != T[k]]
 assert D and all(min(S[k], T[k]) + 0.5 <= max(S[k], T[k]) - 0.5 for k in D)
-ALT = ("Twelve columns k = 1 to 12. In each column a filled dot marks the term s_k, 0 or 1, with a shaded bar "
-       "from s_k - 1/2 to s_k + 1/2, and a ring marks t_k with a bar of a second colour. In most columns the two dots "
-       "coincide and the bars overlap. In the columns 3, 6 and 10 one dot is at 0 and the other at 1, and the two "
-       "bars meet only at height 1/2.")
+ALT = ("Twelve columns k = 1 to 12. In each column a filled dot marks the term s_k, 0 or 1, with a shaded bar from "
+       "s_k - 1/2 to s_k + 1/2, and a ring marks t_k with a bar of a second colour. In most columns the two dots "
+       "have the same height and the two bars stand side by side. In the columns 3, 6 and 10 one dot is at 0 and the "
+       "other at 1, and the two bars meet only at height 1/2.")
 
 
 @figure("n3-mtop-linf-binary", size=(FULL, 1.8), alt=ALT)

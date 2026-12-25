@@ -1,0 +1,9 @@
+title: "Lý thuyết Hamilton-Jacobi"
+budget: 28
+concepts: [generating-function-canonical, hamilton-jacobi-equation, complete-integral, hamilton-principal-function, hamilton-characteristic-function, separation-of-variables-hj, delaunay-variables, elliptic-coordinates]
+figures: [c8-hjac-opening, c8-hjac-generating, c8-hjac-principal, c8-hjac-separation, c8-hjac-kepler, c8-hjac-delaunay, c8-hjac-two-centers, c8-hjac-parabolic, c8-hjac-fronts]
+sources: [hamilton1834, hamilton1835, jacobi1862, jacobi1866, arnold1989, josesaletan1998, landau1976, goldsteinpoolesafko2002]
+source: content/C8-classical-mechanics/09-hamilton-jacobi/chapter.yaml
+source_hash: "aa419a0f"
+translator: agent
+reviewed_by: ""

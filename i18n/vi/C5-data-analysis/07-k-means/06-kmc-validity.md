@@ -1,7 +1,7 @@
 ---
 title: "Bao nhiêu cụm, và tốt đến đâu"
 source: content/C5-data-analysis/07-k-means/06-kmc-validity.md
-source_hash: "014ed541"
+source_hash: "fe6a3132"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ a(i) = \frac{1}{|C| - 1} \sum_{l \in C, \, l \ne i} e_{il} , \qquad b(i) = \m
 với giá trị nhỏ nhất lấy trên các cụm khác rỗng khác, và
 $$ s(i) = \frac{b(i) - a(i)}{\max(a(i), b(i))} . $$
 Số $s(i)$ là silhouette của $x_i$. Trung bình các silhouette của mọi điểm là **hệ số silhouette** của $\mathcal{C}$.
+:::
+
+::: lean def:kmc-silhouette
 :::
 
 Vậy $a(i)$ là khoảng cách trung bình từ $x_i$ tới phần còn lại của cụm của nó, và $b(i)$ là khoảng cách trung bình tới cụm khác gần nhất. Luôn có $-1 \le s(i) \le 1$. Một silhouette gần 1 nghĩa là điểm nằm sâu trong cụm của nó. Một giá trị gần 0 nghĩa là nó nằm giữa hai cụm, và một giá trị âm nghĩa là, tính trung bình, nó nằm gần một cụm khác hơn cụm của chính nó. Silhouette cần mọi khoảng cách, nên nó tốn $O(n^2 p)$ phép toán.
@@ -69,6 +72,9 @@ $$ I = \sum_{a, b} \binom{n_{ab}}{2} , \qquad R = \sum_{a} \binom{u_a}{2} , \qqu
 **Chỉ số Rand hiệu chỉnh** là
 $$ \operatorname{ARI}(\mathcal{U}, \mathcal{V}) = \frac{I - E}{\frac12 (R + K) - E} , $$ {#eq:kmc-ari}
 với $\operatorname{ARI} = 1$ khi mẫu số bằng 0.
+:::
+
+::: lean def:kmc-ari
 :::
 
 Ở đây $I$ đếm các cặp cùng nhau trong cả hai phân hoạch, còn $R$ và $K$ đếm các cặp cùng nhau trong mỗi phân hoạch. Cho các điểm của $\mathcal{V}$ được hoán vị đều ngẫu nhiên, với các kích thước cụm được giữ nguyên. Khi đó một cặp cùng nhau trong $\mathcal{U}$ sẽ cùng nhau trong $\mathcal{V}$ với xác suất $K / \binom{n}{2}$. Vậy $E$ là giá trị kỳ vọng của $I$, và [[expected-value|giá trị kỳ vọng]] của chỉ số Rand hiệu chỉnh bằng 0. Vì $I \le \min(R, K) \le \frac12 (R + K)$, chỉ số không vượt quá 1. Nó bằng 1 với hai phân hoạch bằng nhau (@exr:kmc-ari-self), và nó có thể âm.

@@ -1,7 +1,7 @@
 ---
 title: Dạng symplectic
 source: content/G4-manifolds/08-forms-on-manifolds/08-dfm-symplectic.md
-source_hash: "01dede2a"
+source_hash: "fc98d8d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Con lắc $H(q, p) = \frac12 p^2 - \cos q$. (a) Mặt phẳng pha, cắt mở d�
 
 Mặt trụ là phân thớ đối tiếp xúc $T^*S^1$ của @def:tgt-cotangent-bundle: một trạng thái là một điểm $q$ của đường tròn và một đối vectơ $p \, dq$ tại $q$. Mỗi phân thớ đối tiếp xúc mang một $1$-dạng không cần lựa chọn nào.
 
-::: definition def:dfm-tautological-form (1-dạng chính tắc)
+::: definition def:dfm-tautological-form (1-dạng chính tắc) {lean="none: thư viện này chưa có 1-dạng chính tắc"}
 Cho $\pi \colon T^*M \to M$ là phân thớ đối tiếp xúc. **1-dạng chính tắc** $\lambda$ trên $T^*M$ là
 $$ \lambda_\xi(v) = \xi\big( d\pi_\xi(v) \big) , \qquad \xi \in T^*M , \quad v \in T_\xi(T^*M) . $$
 :::
@@ -27,13 +27,13 @@ Trên mặt trụ, $\lambda = p \, dq$. Công thức này trông như phụ thu�
 
 ## Dạng symplectic
 
-::: definition def:dfm-symplectic-form (Dạng symplectic)
+::: definition def:dfm-symplectic-form (Dạng symplectic) {lean="none: định nghĩa dùng đạo hàm ngoài trên đa tạp, mà thư viện này chưa định nghĩa"}
 Một **dạng symplectic** trên một đa tạp $M$ là một $2$-dạng đóng $\omega$ không suy biến tại mỗi điểm: nếu $\omega_p(v, w) = 0$ với mọi $w \in T_pM$, thì $v = 0$. Cặp $(M, \omega)$ là một đa tạp symplectic.
 :::
 
 Tại mỗi điểm, $\omega_p$ là một dạng thay phiên không suy biến, nên theo @thm:form-symplectic-basis của A2, số chiều của $M$ là chẵn. Một $2$-dạng trên một mặt là không suy biến đúng tại những điểm nó khác $0$, và mỗi $2$-dạng trên một mặt đều đóng. Vậy dạng diện tích $\omega$ của $S^2$ và dạng $d\theta \wedge d\varphi$ của $T^2$ là symplectic. Các ví dụ chính là các phân thớ đối tiếp xúc.
 
-::: theorem thm:dfm-symplectic-canonical (Dạng symplectic chính tắc)
+::: theorem thm:dfm-symplectic-canonical (Dạng symplectic chính tắc) {lean="none: phát biểu dùng đạo hàm ngoài trên đa tạp, mà thư viện này chưa định nghĩa"}
 Trên phân thớ đối tiếp xúc $T^*M$ của một $n$-đa tạp, $\omega = -d\lambda$ là một dạng symplectic. Trong mỗi bản đồ chính tắc
 $$ \omega = \sum_{i=1}^n dq^i \wedge dp_i , \qquad \omega^n = (-1)^{n(n-1)/2} \, n! \; dq^1 \wedge \dots \wedge dq^n \wedge dp_1 \wedge \dots \wedge dp_n . $$ {#eq:dfm-canonical}
 :::
@@ -53,11 +53,14 @@ Cho $(M, \omega)$ là một đa tạp symplectic và $H$ là một hàm trơn tr
 $$ i_{X_H} \omega = dH . $$ {#eq:dfm-hamiltonian}
 :::
 
+::: lean def:dfm-hamiltonian-field
+:::
+
 Trường $X_H$ là trơn, vì nghịch đảo của đẳng cấu có các thành phần trơn trong một bản đồ. Trong tọa độ chính tắc với $\omega = \sum_i dq^i \wedge dp_i$, chứng minh ở trên cho thấy $i_{X} \omega = dH$ có nghĩa là
 $$ X_H = \sum_{i=1}^n \Big( \frac{\partial H}{\partial p_i} \, \partial_{q^i} - \frac{\partial H}{\partial q^i} \, \partial_{p_i} \Big) , \qquad q^{i\prime} = \frac{\partial H}{\partial p_i} , \quad p_i' = -\frac{\partial H}{\partial q^i} . $$ {#eq:dfm-hamilton-equations}
 Đây là các phương trình Hamilton. Với con lắc, $X_H = p \, \partial_q - \sin q \, \partial_p$, chính là chuyển động ở đầu mục. Trên $S^2$ với dạng diện tích, lấy độ cao $H = z$. Khi đó $i_X \omega = dz$ với trường quay $X = -y \, \partial_x + x \, \partial_y$, theo @eq:dfm-rotation-interior. Vậy trường Hamilton của độ cao là phép quay quanh trục thẳng đứng, và các quỹ đạo của nó là các vĩ tuyến.
 
-::: theorem thm:dfm-hamiltonian-flow (Dòng Hamilton)
+::: theorem thm:dfm-hamiltonian-flow (Dòng Hamilton) {lean="none: phát biểu dùng đạo hàm Lie, mà thư viện này chưa định nghĩa"}
 Cho $(M, \omega)$ là một đa tạp symplectic số chiều $2n$, cho $H$ là một hàm trơn, và cho $\theta$ là dòng của $X_H$.
 
 1. $X_H H = 0$, nên $H$ là hằng dọc theo mỗi đường cong tích phân.

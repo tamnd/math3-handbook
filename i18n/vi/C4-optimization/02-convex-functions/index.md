@@ -1,7 +1,7 @@
 ---
 title: "Hàm lồi"
 source: content/C4-optimization/02-convex-functions/index.md
-source_hash: "8be4632f"
+source_hash: "9d083706"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,4 +33,4 @@ Sau chương này bạn có thể:
 
 ## Kiến thức cần có
 
-Từ N1 bạn cần các [[convex-function|hàm lồi]] một biến và bất đẳng thức Jensen (@def:convex-function, @prop:jensen-finite). Từ N2 bạn cần [[gradient|gradient]] và [[hessian-matrix|ma trận Hesse]] (@def:gradient, @def:hessian), bất đẳng thức giá trị trung bình (@thm:mean-value-inequality), quy tắc Fermat (@thm:fermat-rn), các [[convex-function-rn|hàm lồi]] nhiều biến cùng các phép thử và cực tiểu của chúng (@def:convex-function-rn, @prop:ext-convex-tangent, @prop:ext-convex-hessian, @thm:convex-critical-global), và sự tồn tại cực tiểu của các hàm bức (@prop:ext-coercive-min). Từ N3 bạn cần [[lipschitz-map|ánh xạ Lipschitz]] (@def:mcont-lipschitz). Từ A1 bạn cần các ma trận [[positive-semidefinite|nửa xác định dương]] (@def:positive-semidefinite), thương Rayleigh (@thm:rayleigh), phân tích giá trị kỳ dị (@thm:svd) và [[condition-number|số điều kiện]] (@def:condition-number). Từ A2 bạn cần định lý Courant-Fischer (@thm:man-courant-fischer). Từ Chương 1 bạn cần tổ hợp lồi và tập đa diện (@lem:cvxs-combinations, @prop:cvxs-intersection-halfspaces), phép chiếu, siêu phẳng tách và siêu phẳng tựa (@thm:cvxs-projection, @eq:cvxs-obtuse, @thm:cvxs-separation, @thm:cvxs-supporting).
+Từ N1 bạn cần các [[convex-function|hàm lồi]] một biến và bất đẳng thức Jensen (@def:convex-function, @prop:jensen-finite). Từ N2 bạn cần [[gradient|gradient]] và [[hessian-matrix|ma trận Hesse]] (@def:gradient, @def:hessian), bất đẳng thức giá trị trung bình (@thm:mean-value-inequality) và quy tắc Fermat (@thm:fermat-rn). Bạn cũng cần các [[convex-function-rn|hàm lồi]] nhiều biến cùng các phép thử và cực tiểu của chúng (@def:convex-function-rn, @prop:ext-convex-tangent, @prop:ext-convex-hessian, @thm:convex-critical-global), và sự tồn tại cực tiểu của các hàm bức (@prop:ext-coercive-min). Từ N3 bạn cần [[lipschitz-map|ánh xạ Lipschitz]] (@def:mcont-lipschitz). Từ A1 bạn cần các ma trận [[positive-semidefinite|nửa xác định dương]] (@def:positive-semidefinite), thương Rayleigh (@thm:rayleigh), phân tích giá trị kỳ dị (@thm:svd) và [[condition-number|số điều kiện]] (@def:condition-number). Từ A2 bạn cần định lý Courant-Fischer (@thm:man-courant-fischer). Từ Chương 1 bạn cần tổ hợp lồi và tập đa diện (@lem:cvxs-combinations, @prop:cvxs-intersection-halfspaces), phép chiếu, siêu phẳng tách và siêu phẳng tựa (@thm:cvxs-projection, @eq:cvxs-obtuse, @thm:cvxs-separation, @thm:cvxs-supporting).

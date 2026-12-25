@@ -10,7 +10,7 @@ Serre's paper on coherent sheaves brought sheaves into algebraic geometry, with 
 
 ## Where it goes
 
-G13 builds schemes from sheaves of rings on spaces, G7 uses the sheaves of smooth functions on manifolds, and G5 relates locally constant sheaves to covering spaces. The sheaf condition depends only on the covers. Replacing the open sets by the objects of a category with a notion of cover gives sheaves on a site and the toposes of Grothendieck.
+G13 builds schemes from sheaves of rings on spaces, and G7 studies the regular functions on varieties, which form a sheaf. G4 works with the smooth functions on manifolds, which also form a sheaf, and G5 relates locally constant sheaves to covering spaces. The sheaf condition depends only on the covers. Replacing the open sets by the objects of a category with a notion of cover gives sheaves on a site and the toposes of Grothendieck.
 
 The package `sheaf` implements the algorithms of the chapter, and its tests check the counts of @sec:shv-sheaves on the Sierpiński and span spaces. On all $29$ topologies on $3$ points, they check that the sheafification is a sheaf with the same stalks.
 

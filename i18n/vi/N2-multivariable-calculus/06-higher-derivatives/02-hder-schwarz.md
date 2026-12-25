@@ -1,7 +1,7 @@
 ---
 title: Định lý Schwarz
 source: content/N2-multivariable-calculus/06-higher-derivatives/02-hder-schwarz.md
-source_hash: "11fdc231"
+source_hash: "453363d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Cho $U \subseteq \mathbb{R}^n$ mở và $f \colon U \to \mathbb{R}$ có các đ�
 
 ::: proof
 Phần tử $(i, j)$ là $\partial_j \partial_i f(\mathbf{a})$ và phần tử $(j, i)$ là $\partial_i \partial_j f(\mathbf{a})$. Áp dụng @thm:schwarz cho hàm của $x_i$ và $x_j$ nhận được từ $f$ khi các tọa độ còn lại được cố định bằng các tọa độ của $\mathbf{a}$.
+:::
+
+::: lean prop:hessian-symmetric
 :::
 
 Không thể bỏ điều kiện liên tục. Ví dụ sau đây là của Peano.

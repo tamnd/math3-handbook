@@ -1,7 +1,7 @@
 ---
 title: Lượng giác cầu
 source: content/G2-classical-geometry/07-spherical-geometry/03-sph-trigonometry.md
-source_hash: "b6b7a0a3"
+source_hash: "428edc20"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một tam giác trên mặt cầu có ba cạnh và ba góc. Các nhà thiên v�
 Một **tam giác cầu** $ABC$ được cho bởi ba điểm $A$, $B$, $C$ của $S^2$ không cùng nằm trên một đường tròn lớn. Các cạnh của nó là các cung $BC$, $CA$, $AB$, với các độ dài
 $$a = d(B, C), \quad b = d(C, A), \quad c = d(A, B).$$
 Góc của nó tại $C$ là góc giữa các vectơ tiếp xúc tại $C$ của các cung $CA$ và $CB$. Ta cũng viết $A$, $B$, $C$ cho các góc.
+:::
+
+::: lean def:sph-triangle
 :::
 
 Các đỉnh độc lập tuyến tính, nên không có hai đỉnh nào bằng nhau hay xuyên tâm đối, và mọi cạnh và mọi góc đều nằm trong $(0, \pi)$.
@@ -32,6 +35,9 @@ Lấy tích trong của hai công thức của $A$ và $B$ ở trên. Vì $t_A$ 
 $$\cos c = \langle A, B \rangle = \cos a \cos b + \sin a \sin b \, \langle t_A, t_B \rangle = \cos a \cos b + \sin a \sin b \cos C.$$
 :::
 
+::: lean thm:sph-law-cosines
+:::
+
 Định lý côsin cho cạnh thứ ba từ hai cạnh và góc xen giữa chúng, và nó cho mỗi góc từ ba cạnh.
 
 ## Tam giác cực
@@ -42,13 +48,16 @@ Các cực của các cạnh của một tam giác tạo thành một tam giác 
 Cho $ABC$ là một tam giác cầu. Cho $A'$ là vectơ đơn vị trực giao với $B$ và $C$ với $\langle A', A \rangle > 0$, và định nghĩa $B'$ và $C'$ theo cùng cách. Tam giác $A'B'C'$ là **tam giác cực** của $ABC$.
 :::
 
+::: lean def:sph-polar-triangle
+:::
+
 Vậy $A'$ là cực của đường tròn lớn $BC$ nằm cùng phía với $A$. Nếu $\det(A, B, C) > 0$, thì $A' = (B \times C)/|B \times C|$, và $B'$ và $C'$ có được bằng một hoán vị vòng quanh các chữ cái.
 
 ::: figure fig:sph-polar {fig=g2-sph-polar width=0.5}
 Một tam giác $ABC$ và tam giác cực $A'B'C'$ của nó. Đỉnh $A'$ là cực của cạnh $BC$ nằm về phía của $A$. Chương trình vẽ hình kiểm tra rằng các cạnh của $A'B'C'$ là $\pi - A$, $\pi - B$ và $\pi - C$.
 :::
 
-::: proposition prop:sph-polar-duality (Đối ngẫu cực)
+::: proposition prop:sph-polar-duality (Đối ngẫu cực) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $A'B'C'$ là tam giác cực của $ABC$, với các cạnh $a'$, $b'$, $c'$ và các góc $A'$, $B'$, $C'$.
 
 1. $A'B'C'$ là một tam giác cầu, và tam giác cực của nó là $ABC$.
@@ -66,7 +75,7 @@ Lấy tọa độ trong $P$ với $t_B = (1, 0)$ và $t_C = (\cos A, \sin A)$. C
 
 Tam giác cực biến các phát biểu về cạnh thành các phát biểu về góc.
 
-::: theorem thm:sph-dual-law-cosines (Định lý côsin đối ngẫu)
+::: theorem thm:sph-dual-law-cosines (Định lý côsin đối ngẫu) {lean="none: chứng minh cần đối ngẫu cực, mà thư viện này chưa phát biểu"}
 Trong một tam giác cầu,
 $$\cos C = -\cos A \cos B + \sin A \sin B \cos c.$$
 :::
@@ -79,7 +88,7 @@ $$\cos C = -\cos A \cos B + \sin A \sin B \cos c.$$
 
 ## Định lý sin
 
-::: theorem thm:sph-law-sines (Định lý sin)
+::: theorem thm:sph-law-sines (Định lý sin) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Trong một tam giác cầu,
 $$\frac{\sin A}{\sin a} = \frac{\sin B}{\sin b} = \frac{\sin C}{\sin c}.$$
 :::
@@ -98,7 +107,7 @@ Số $\Delta$ là định thức của ma trận các tích trong của $A$, $B$
 
 Một phần nhỏ của mặt cầu trông phẳng, và định lý của mặt phẳng là giới hạn của định lý trên mặt cầu.
 
-::: proposition prop:sph-small-triangles (Tam giác nhỏ)
+::: proposition prop:sph-small-triangles (Tam giác nhỏ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Trên mặt cầu bán kính $R$, cho một tam giác có các độ dài cạnh $a$, $b$, $c$ và góc $C$ đối diện $c$. Với $a$, $b$ và $C$ cố định,
 $$c^2 = a^2 + b^2 - 2ab \cos C + O(1/R^2) \quad \text{khi } R \to \infty.$$
 :::

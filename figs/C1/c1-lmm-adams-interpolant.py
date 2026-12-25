@@ -38,4 +38,5 @@ def plot(c):
         c.point((j, F[j]), r=1.6)
         c.label((j, F[j]), f"f_{{n+{j}}}" if j else "f_n", pos="below right" if j == 0 else "above", size="footnotesize", gap=4)
     c.label((3.2, g(3.2)), "g", pos="right", size="footnotesize", color="muted", gap=3)
-    c.label((2.5, float(np.polyval(P, 2.5))), "p", pos="above right", size="footnotesize", color="accent", gap=3)
+    c.label((2.5, float(np.polyval(P, 2.5))), "p", pos="above right", size="footnotesize", color="accent", gap=3,
+            halo=True)

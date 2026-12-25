@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/05-discrete-distributions/exercises.md
-source_hash: "01668774"
+source_hash: "e82d1a11"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,6 +92,9 @@ example (p : ℕ → ℝ) (r : ℝ) (k : ℕ)
 ```
 :::
 
+::: lean exr:dl-lean-poisson-limit
+:::
+
 ::: exercise exr:dl-horsekick-compute {level=2 compute=true}
 Bài tập này dùng gói `examples/P1/horsekick`.
 
@@ -143,7 +146,7 @@ Bortkiewicz gộp 10 quân đoàn trong 20 năm [@bortkiewicz1898]. Nếu các q
 ## Cùng trao đổi
 
 - Giải thích cho một người bạn vì sao số người chết do ngựa đá, một biến cố hiếm có nhiều nguyên nhân, lại có thể tuân theo một công thức đơn giản. Điều gì phải thay đổi để công thức không còn đúng?
-- Thảo luận với một bạn cùng học: một kỳ xổ số trao giải cho 3 số đúng với xác suất khoảng 1 trên 54. Một vé giá 2 euro và trả 10 euro cho 3 số đúng có phải là một vụ cược tốt không? Bạn còn cần biết thêm điều gì?
+- Thảo luận với một bạn cùng học: một kỳ xổ số trao giải khi có đúng 3 số trúng với xác suất khoảng 1 trên 57. Một vé giá 2 euro và trả 10 euro cho 3 số đúng có phải là một vụ cược tốt không? Bạn còn cần biết thêm điều gì?
 - Tìm các số đếm của những biến cố hiếm trên báo chí: tai nạn, bàn thắng, động đất hay sự cố máy chủ. So sánh trung bình và phương sai của các số đếm, và quyết định xem một phân phối Poisson có thể khớp không.
 - Giải thích cho một người không biết gì về xác suất vì sao khả năng mặt sáu đầu tiên xuất hiện ở lần gieo thứ mười không phụ thuộc vào chín lần gieo thất bại trước đó, và vì sao nhiều người chơi tin rằng có.
 - Dự án nhỏ: đếm số lỗi in, hoặc số lần dùng một từ hiếm, trên 50 trang của một cuốn sách. Khớp một phân phối Poisson, và so sánh các số đếm quan sát được với các số đếm dự đoán trong một bảng.

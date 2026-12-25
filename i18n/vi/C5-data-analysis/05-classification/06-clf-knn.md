@@ -1,7 +1,7 @@
 ---
 title: "Các láng giềng gần nhất"
 source: content/C5-data-analysis/05-classification/06-clf-knn.md
-source_hash: "150f5744"
+source_hash: "77ec6575"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cách thứ ba để ước lượng bộ phân loại Bayes không dùng mô h�
 
 ::: definition def:clf-knn (Bộ phân loại k láng giềng gần nhất)
 Cho $x_1, \dots, x_n$ là các điểm huấn luyện với các lớp $y_1, \dots, y_n$, và cho $1 \le k \le n$. Với một điểm mới $x$, hãy sắp các điểm huấn luyện theo khoảng cách Euclid của chúng tới $x$, phá thế hòa theo chỉ số, và gọi $N_k(x)$ là $k$ điểm đầu tiên. Khi đó **bộ phân loại k láng giềng gần nhất** (**k-NN**) gán cho $x$ lớp xuất hiện nhiều nhất trong $N_k(x)$. Nếu cuộc bỏ phiếu này hòa, phần thắng thuộc về lớp có điểm gần nhất trong $N_k(x)$ trong số các lớp đang hòa.
+:::
+
+::: lean def:clf-knn
 :::
 
 Với hai lớp, tỉ lệ $\hat p(x)$ của lớp 1 trong $N_k(x)$ ước lượng $p(x)$, và quy tắc chọn lớp 1 khi $\hat p(x) > 1/2$, bỏ qua các trường hợp hòa. Với $k = 1$, quy tắc chép lại lớp của điểm huấn luyện gần nhất.
@@ -36,7 +39,7 @@ Các miền k-NN với $k = 1$, 5 và 25 (từ trái sang phải) trên dữ li�
 
 Một $k$ nhỏ bám theo nhiễu của tập huấn luyện, còn một $k$ lớn lấy trung bình trên những miền mà $p(x)$ thay đổi. Trong trường hợp giới hạn $k = n$, quy tắc xếp mọi điểm vào lớp chiếm đa số. Ngay cả $k = 1$ cũng không vô vọng, như Cover và Hart đã chỉ ra.
 
-::: proposition prop:clf-cover-hart (Cover và Hart)
+::: proposition prop:clf-cover-hart (Cover và Hart) {lean="none: Mathlib không có sự hội tụ của láng giềng gần nhất trong một mẫu về điểm được hỏi, điều mà giới hạn của lỗi 1-NN dựa vào"}
 Giả sử các cặp huấn luyện là các bản sao độc lập của $(X, Y)$, với hai lớp, hậu nghiệm $p(x)$ và một phân phối bất kỳ của $X$ trên $\mathbb{R}^p$. Khi $n \to \infty$, tỉ lệ lỗi kỳ vọng của bộ phân loại 1-NN tiến tới $R_{\mathrm{NN}} = E[2 p(X) (1 - p(X))]$, và
 $$ R^* \le R_{\mathrm{NN}} \le 2 R^* (1 - R^*) \le 2 R^* . $$
 :::

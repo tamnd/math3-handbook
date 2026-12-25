@@ -12,13 +12,16 @@ A cycle in a bipartite graph alternates between the two sides, so it has the sam
 Let $G$ be bipartite with sides of sizes $a$ and $b$. If $G$ is Hamiltonian, then $a = b$. If $G$ is traceable, then $\lvert a - b \rvert \le 1$.
 :::
 
+::: lean prop:ham-bipartite-count
+:::
+
 The proposition is a special case of @thm:ham-tough-necessary. If $a < b$, the removal of the side with $a$ vertices leaves $b$ isolated vertices, so $t(G) \le a/b < 1$. The Herschel graph of @fig:ham-opening is the standard example. It has 11 vertices, 18 edges and sides of 5 and 6 vertices, so it has no Hamiltonian cycle. It is planar and 3-connected, so it is the graph of a polyhedron. It has a Hamiltonian path, in line with the proposition.
 
 ## The Petersen graph
 
 The Petersen graph is not bipartite, and it is $4/3$-tough. The tests so far do not apply, and we use a case analysis. Number its vertices as in @fig:ham-petersen: the outer cycle is $u_0 u_1 u_2 u_3 u_4$, the inner vertices have $v_i$ adjacent to $v_{i+2}$, and the spokes are the edges $u_i v_i$. All indices are modulo 5.
 
-::: theorem thm:ham-petersen
+::: theorem thm:ham-petersen {lean="none: D1 has the Petersen graph, but a check with decide is too slow and a proof by hand is long"}
 The Petersen graph is not Hamiltonian.
 :::
 
@@ -40,7 +43,7 @@ The Petersen graph is close to Hamiltonian. The removal of any vertex leaves a H
 
 Let $G$ be a plane graph with a Hamiltonian cycle $C$. The cycle is a closed curve, and it splits the faces of $G$ into the faces inside $C$ and the faces outside $C$. Let $f'_k$ and $f''_k$ be the numbers of faces of length $k$ inside and outside.
 
-::: theorem thm:ham-grinberg (Grinberg)
+::: theorem thm:ham-grinberg (Grinberg) {lean="none: needs the faces of plane graphs, which Mathlib does not have"}
 If $C$ is a Hamiltonian cycle of a plane graph $G$, then
 $$ \sum_{k \ge 3} (k - 2) (f'_k - f''_k) = 0 . $$
 :::

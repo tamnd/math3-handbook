@@ -14,6 +14,9 @@ $$ L_n(\theta) = \prod_{i=1}^n f(x_i; \theta) . $$
 Where $L_n(\theta) > 0$, the **log-likelihood** is $\ell_n(\theta) = \ln L_n(\theta) = \sum_{i=1}^n \ln f(x_i; \theta)$, and we put $\ell_n(\theta) = -\infty$ where $L_n(\theta) = 0$.
 :::
 
+::: lean def:mle-likelihood
+:::
+
 The product comes from independence: the joint mass or density function of an i.i.d. sample is the product of the marginal ones (@def:desc-iid-sample). The logarithm turns the product into a sum, which is easier to differentiate and easier to study with the laws of large numbers. The logarithm is increasing, so $L_n$ and $\ell_n$ have their maxima at the same points.
 
 ::: example ex:mle-seeds

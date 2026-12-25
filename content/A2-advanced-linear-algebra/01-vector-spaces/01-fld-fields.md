@@ -40,6 +40,9 @@ The proof of @thm:fld-fp-field also computes inverses, and the method works for 
 6. return the remainder of $s_0$ modulo $n$
 :::
 
+::: lean alg:fld-inverse-mod-p
+:::
+
 ```go file=examples/A2/field/field.go region=inverse
 r0, r1 := n, ((a%n)+n)%n     // remainders
 s0, s1 := int64(0), int64(1) // r_i = s_i a modulo n
@@ -84,6 +87,9 @@ In $\mathbb{F}_2$ we have $1 + 1 = 0$, and in $\mathbb{F}_5$ we have $1 + 1 + 1 
 The **characteristic** $\operatorname{char} F$ of a field $F$ is the least positive integer $m$ with $m \cdot 1 = 0$. If no such $m$ exists, the characteristic is 0.
 :::
 
+::: lean def:fld-characteristic
+:::
+
 So $\operatorname{char} \mathbb{F}_p = p$, and $\mathbb{Q}$, $\mathbb{R}$, $\mathbb{C}$, $\mathbb{Q}(\sqrt{2})$ and $\mathbb{Q}(x)$ have characteristic 0. The field $\mathbb{F}_p(x)$ is infinite but has characteristic $p$.
 
 ::: proposition prop:fld-char-prime (The characteristic is 0 or a prime)
@@ -92,6 +98,9 @@ The characteristic of a field is 0 or a prime. If $\operatorname{char} F = p > 0
 
 ::: proof
 Let $m = \operatorname{char} F > 0$. Then $m \ge 2$, since $1 \cdot 1 = 1 \neq 0$. If $m = ab$ with $1 < a, b < m$, then $(a \cdot 1)(b \cdot 1) = m \cdot 1 = 0$, by the distributive law. A product of two elements of a field is zero only when one of them is zero, because we can multiply by the inverse of the other. So $a \cdot 1 = 0$ or $b \cdot 1 = 0$, and both contradict the choice of $m$ as the least. So $m$ is a prime. Finally, $p \cdot a = (p \cdot 1)a = 0$.
+:::
+
+::: lean prop:fld-char-prime
 :::
 
 In characteristic 2 the rule $1 + 1 = 0$ gives $a + a = 0$ and $-a = a$ for each $a$, so subtraction is addition. This is why the codes of A1 could add and subtract bits with one operation. It also breaks some proofs that divide by 2. Over $\mathbb{R}$, each matrix is the sum of a symmetric and a skew matrix, $A = \frac12(A + A^{\mathsf T}) + \frac12(A - A^{\mathsf T})$, but over $\mathbb{F}_2$ the fraction $\frac12$ does not exist.
@@ -104,6 +113,9 @@ The multiples $m \cdot 1$ form the smallest part of a field. In characteristic $
 
 ::: definition def:fld-prime-field (Prime field)
 The **prime field** of a field $F$ is the set of the quotients $(m \cdot 1)(k \cdot 1)^{-1}$ with integers $m$, $k$ and $k \cdot 1 \neq 0$. It is the smallest subfield of $F$, and it is a copy of $\mathbb{F}_p$ when $\operatorname{char} F = p$ and a copy of $\mathbb{Q}$ when $\operatorname{char} F = 0$.
+:::
+
+::: lean def:fld-prime-field
 :::
 
 Each subfield contains 1, and so all these quotients; this is why the prime field is the smallest one. So every field contains a copy of $\mathbb{F}_p$ or of $\mathbb{Q}$, and @sec:fld-change-of-field uses this to count the elements of a finite field.

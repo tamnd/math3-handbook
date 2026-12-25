@@ -1,0 +1,12 @@
+key: bluestein1970
+type: article
+authors: [L. I. Bluestein]
+title: A linear filtering approach to the computation of discrete Fourier transform
+journal: IEEE Transactions on Audio and Electroacoustics
+volume: 18
+number: 4
+year: 1970
+pages: 451-455
+doi: 10.1109/TAU.1970.1162132
+open: false
+note: Turns a transform of any length into a convolution with a chirp.

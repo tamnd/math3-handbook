@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/08-conditional-expectation/exercises.md
-source_hash: "47c4c2f9"
+source_hash: "c0c7dd22"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ example {Ω : Type*} [m₀ : MeasurableSpace Ω] (P : Measure Ω) [IsProbability
     ∫ ω, (P[Y | m]) ω ∂P = ∫ ω, Y ω ∂P := by
   sorry
 ```
+:::
+
+::: lean exr:ce-lean-tower
 :::
 
 ::: exercise exr:ce-prediction {level=2}

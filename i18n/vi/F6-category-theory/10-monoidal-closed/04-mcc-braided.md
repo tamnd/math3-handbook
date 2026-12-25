@@ -1,7 +1,7 @@
 ---
 title: Phép bện và tính đối xứng
 source: content/F6-category-theory/10-monoidal-closed/04-mcc-braided.md
-source_hash: "61a1dd00"
+source_hash: "946651fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một **phạm trù monoidal bện** là một phạm trù monoidal $\mathcal{C}
 $$ \alpha_{B, C, A} \circ \sigma_{A, B \otimes C} \circ \alpha_{A, B, C} = (1_B \otimes \sigma_{A, C}) \circ \alpha_{B, A, C} \circ (\sigma_{A, B} \otimes 1_C) , $$ {#eq:mcc-hexagon}
 $$ \alpha^{-1}_{C, A, B} \circ \sigma_{A \otimes B, C} \circ \alpha^{-1}_{A, B, C} = (\sigma_{A, C} \otimes 1_B) \circ \alpha^{-1}_{A, C, B} \circ (1_A \otimes \sigma_{B, C}) . $$
 Nó là một **phạm trù monoidal đối xứng** khi thêm vào đó $\sigma_{B, A} \circ \sigma_{A, B} = 1_{A \otimes B}$ với mọi $A$ và $B$.
+:::
+
+::: lean def:mcc-braided
 :::
 
 Lục giác thứ nhất so sánh hai cách dời $A$ sang phải: vượt qua $B \otimes C$ trong một bước, hoặc vượt qua $B$ rồi vượt qua $C$ (@fig:mcc-hexagon). Lục giác thứ hai làm điều tương tự cho $C$ dời sang trái. Trong một phạm trù monoidal đối xứng, lục giác thứ hai suy ra từ lục giác thứ nhất, vì $\sigma_{A, B}$ là nghịch đảo của $\sigma_{B, A}$. Nếu ta bỏ qua các phép kết hợp, như định lý nhất quán cho phép, các lục giác có dạng
@@ -39,7 +42,7 @@ Một không gian vectơ phân bậc là một không gian vectơ $V$ cùng vớ
 $$ (V \otimes W)_0 = (V_0 \otimes W_0) \oplus (V_1 \otimes W_1) , \qquad (V \otimes W)_1 = (V_0 \otimes W_1) \oplus (V_1 \otimes W_0) , $$
 để $|v \otimes w| = |v| + |w|$ theo modulo $2$. Trường $K$ được phân bậc với $K_1 = 0$. Phép kết hợp và các phép đơn vị của $\mathsf{Vect}_K$ bảo toàn bậc, nên các không gian vectơ phân bậc tạo thành một phạm trù monoidal.
 
-::: proposition prop:mcc-graded-symmetric (Quy tắc dấu)
+::: proposition prop:mcc-graded-symmetric (Quy tắc dấu) {lean="none: thư viện này chưa phát biểu các đồng nhất thức lục giác"}
 Cho $K$ là một trường. Trên các không gian vectơ phân bậc trên $K$, các ánh xạ tuyến tính với
 $$ \sigma_{V, W}(v \otimes w) = (-1)^{|v| |w|} \, w \otimes v $$
 với $v$ và $w$ thuần nhất tạo thành một phép đối xứng. Nếu đặc số của $K$ khác $2$, phép đối xứng này không phải là phép đổi chỗ.
@@ -74,7 +77,7 @@ Vì các phép kết hợp là ma trận đơn vị, hàm `Hexagons` kiểm tra 
 
 ## Bện
 
-Một phép bện không nhất thiết là một phép đối xứng. Trên $n$ sợi, nhóm bện $B_n$ có các phần tử sinh $s_1, \dots, s_{n - 1}$, trong đó $s_i$ cho sợi $i$ bắt chéo lên trên sợi $i + 1$, và các quan hệ $s_i s_{i + 1} s_i = s_{i + 1} s_i s_{i + 1}$ và $s_i s_j = s_j s_i$ với $|i - j| \ge 2$. Các bện tạo thành một phạm trù monoidal bện chặt với các số tự nhiên làm vật, nhóm $B_n$ làm các cấu xạ $n \to n$, và không có cấu xạ nào giữa các số khác nhau. Tích đặt hai bện cạnh nhau, và $\sigma_{1, 1} = s_1$. Ở đây $s_1 \circ s_1$ không phải là cấu xạ đồng nhất, vì $B_2$ là nhóm cyclic vô hạn. Trong một phạm trù monoidal bện bất kỳ, $B_n$ tác động lên $A \otimes \cdots \otimes A$ với $n$ nhân tử, và trong một phạm trù monoidal đối xứng, tác động này phân tích qua nhóm đối xứng $S_n$.
+Một phép bện không nhất thiết là một phép đối xứng. Trên $n$ sợi, nhóm bện $B_n$ có các phần tử sinh $s_1, \dots, s_{n - 1}$, trong đó $s_i$ cho sợi $i$ bắt chéo lên trên sợi $i + 1$, và các quan hệ $s_i s_{i + 1} s_i = s_{i + 1} s_i s_{i + 1}$ và $s_i s_j = s_j s_i$ với $|i - j| \ge 2$. Các bện tạo thành một phạm trù monoidal bện ngặt với các số tự nhiên làm vật, nhóm $B_n$ làm các cấu xạ $n \to n$, và không có cấu xạ nào giữa các số khác nhau. Tích đặt hai bện cạnh nhau, và $\sigma_{1, 1} = s_1$. Ở đây $s_1 \circ s_1$ không phải là cấu xạ đồng nhất, vì $B_2$ là nhóm cyclic vô hạn. Trong một phạm trù monoidal bện bất kỳ, $B_n$ tác động lên $A \otimes \cdots \otimes A$ với $n$ nhân tử, và trong một phạm trù monoidal đối xứng, tác động này phân tích qua nhóm đối xứng $S_n$.
 
 ::: check chk:mcc-braided
 1. Kiểm tra lục giác thứ nhất trong $(\mathsf{Set}, \times, 1)$ trên phần tử $((a, b), c)$.

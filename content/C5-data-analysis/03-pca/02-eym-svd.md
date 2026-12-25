@@ -14,6 +14,9 @@ $$ X_c V_k = U_k \Sigma_k . $$ {#eq:eym-scores}
 The reconstruction of row $i$ from $k$ components is $\hat x_i = \bar x + V_k V_k^{\mathsf T} (x_i - \bar x)$.
 :::
 
+::: lean def:eym-scores
+:::
+
 The loading vectors are the principal directions of A1. The word loading stresses that $v_{lj}$ says how much variable $l$ weighs in component $j$. Some books scale the loadings by $\sqrt{\lambda_j}$, and @sec:eym-beyond meets that scaling in the biplot. Each $v_j$ is fixed only up to its sign when the $\sigma_j$ are distinct. A program fixes the sign, for example by making the entry of largest modulus positive, and then turns $u_j$ with it.
 
 @fig:eym-mean-loadings draws the loadings of the digits as images. The first loading is dark at the left of the lower middle, and light at the top and bottom of the centre columns and at the upper right. An image with a high first score has ink where a four or a six has its stroke. The fours have the mean first score 22.3 and the sixes 16.2, against 5.4 for the ones. The second loading is a dark vertical bar in the two middle columns, light at the lower right. A high second score belongs to the sevens (mean 15.8) and the ones (12.7), whose strokes run down the middle. The later loadings show finer patterns, and they hold less variance.
@@ -29,6 +32,9 @@ $$ \sum_{i=1}^{n} \lVert x_i - \hat x_i \rVert^2 = \lVert X_c - A_k \rVert_F^2 =
 
 ::: proof
 Since $V^{\mathsf T} V_k$ is the $r \times k$ matrix with the identity on top and zeros below, $X_c V_k = U \Sigma V^{\mathsf T} V_k = U_k \Sigma_k$. So $X_c V_k V_k^{\mathsf T} = U_k \Sigma_k V_k^{\mathsf T} = A_k$. Row $i$ of $X_c - X_c V_k V_k^{\mathsf T}$ is $\bigl( (x_i - \bar x) - V_k V_k^{\mathsf T} (x_i - \bar x) \bigr)^{\mathsf T} = (x_i - \hat x_i)^{\mathsf T}$. So the sum on the left is $\lVert X_c - A_k \rVert_F^2$. Now $X_c - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ is an SVD with the singular values $\sigma_{k+1}, \dots, \sigma_r$, and @thm:norm-sigma gives $\sum_{j > k} \sigma_j^2$. The last form is @eq:eym-s-from-svd.
+:::
+
+::: lean prop:eym-reconstruction-error
 :::
 
 This is @thm:best-subspace again, with the reconstruction in place of the projection. The relative error of the whole data is $\lVert X_c - A_k \rVert_F / \lVert X_c \rVert_F$. Its square is the share of the variance that the first $k$ components do not hold.
@@ -95,6 +101,9 @@ A gene expression study may have $n = 100$ samples and $p = 20000$ genes. Then $
 Let $G = X_c X_c^{\mathsf T} \in \mathbb{R}^{n \times n}$. Then $G = U \Sigma^2 U^{\mathsf T}$, so the nonzero eigenvalues of $G$ are $\sigma_1^2, \dots, \sigma_r^2$, with the eigenvectors $u_1, \dots, u_r$. For $j \le r$ the loadings and scores are
 $$ v_j = \frac{1}{\sigma_j} X_c^{\mathsf T} u_j , \qquad X_c v_j = \sigma_j u_j . $$ {#eq:eym-gram-trick}
 Forming $G$ and its eigenvalues costs $O(n^2 p + n^3)$ operations, against $O(n p^2 + p^3)$ for $S$.
+:::
+
+::: lean prop:eym-gram-trick
 :::
 
 The proof multiplies out the thin SVD (@exr:eym-gram-trick). For the genes the eigenvalue problem has order 100 in place of 20000. The proposition matters more than its cost suggests. The scores depend on the data only through the inner products of the centred rows. @sec:eym-mds uses this to place points when only their distances are known.

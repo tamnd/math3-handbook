@@ -1,7 +1,7 @@
 ---
 title: "Trò chơi, vận tải và độ phức tạp"
 source: content/C4-optimization/05-linear-programming/07-lpsx-applications.md
-source_hash: "2f7514c9"
+source_hash: "8010310f"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ và @prop:ldual-minimax-inequality cho bất đẳng thức còn lại.
 
 Để giải một trò chơi bằng phương pháp đơn hình, trước hết cộng một hằng số $k$ vào mọi khoản trả, để $P + k$ có các phần tử $\ge 1$. Việc này cộng $k$ vào giá trị, và giá trị trở thành $\ge 1$. Sau đó thay $u = x / s$: bài toán của người chơi cột trở thành "cực đại hóa $\sum_j u_j$ với ràng buộc $(P + k) u \le \mathbf 1$, $u \ge 0$", với cơ sở các biến bù tại $u = 0$ chấp nhận được. Tại điểm tối ưu $\sum_j u_j = 1 / s^*$, $x^* = s^* u$, và giá trị của $P$ là $s^* - k$. Chiến lược của người chơi hàng đến từ các nhân tử.
 
-::: algorithm alg:lpsx-game (Giải một trò chơi ma trận)
+::: algorithm alg:lpsx-game (Giải một trò chơi ma trận) {lean="none: thủ tục chạy phương pháp đơn hình, phương pháp chưa có phiên bản Lean trong Mathlib"}
 Đầu vào: một ma trận số nguyên $P$ cỡ $m \times n$.
 1. chọn $k$ với $P_{ij} + k \ge 1$ với mọi $i, j$
 2. giải "cực tiểu hóa $-\sum_j u_j$ với ràng buộc $(P + k) u + w = \mathbf 1$, $u, w \ge 0$" bằng @alg:lpsx-tableau với quy tắc Bland, từ cơ sở của $w$
@@ -96,7 +96,7 @@ Ma trận này phản đối xứng, $P^{\mathsf T} = -P$, nên $\langle y, Py \
 
 ## Vận tải
 
-::: proposition prop:lpsx-transport-dual (Bài toán đối ngẫu của bài toán vận tải)
+::: proposition prop:lpsx-transport-dual (Bài toán đối ngẫu của bài toán vận tải) {lean="none: phép thử tính tối ưu cần định lý đối ngẫu, mà Mathlib không có"}
 Bài toán đối ngẫu của bài toán vận tải @eq:lpsx-transport là
 $$ \text{cực đại hóa } \ \sum_j d_j v_j - \sum_i s_i w_i \quad \text{với ràng buộc} \quad v_j - w_i \le c_{ij} \ \text{với mọi } i, j . $$ {#eq:lpsx-transport-dual}
 Một phương án $x$ và các giá $(v, w)$, cả hai đều chấp nhận được, là tối ưu khi và chỉ khi $x_{ij} > 0$ chỉ trên các tuyến có $v_j - w_i = c_{ij}$.
@@ -120,7 +120,7 @@ Bài toán vận tải có một tính chất hữu ích: nếu các lượng cu
 $$ \text{cực đại hóa } \sum_{j=1}^n 10^{n-j} x_j \quad \text{với ràng buộc} \quad 2 \sum_{j < i} 10^{i-j} x_j + x_i \le 100^{i-1} \ (i = 1, \dots, n) , \quad x \ge 0 . $$ {#eq:lpsx-klee-minty}
 Mỗi ràng buộc $i$ cho $x_i \le 100^{i-1}$. Vậy tại một điểm có $x_i = 0$, vế trái của ràng buộc $i$ không vượt quá $2 \sum_{j < i} 10^{i-j} \, 100^{j-1} < \frac29 \, 100^{i-1}$, và ràng buộc $i$ và ràng buộc $x_i \ge 0$ không bao giờ cùng tích cực. Một đỉnh có $n$ ràng buộc tích cực, nên nó có đúng một ràng buộc của mỗi cặp. Ngược lại, mỗi cách trong $2^n$ cách chọn một ràng buộc từ mỗi cặp cho một đỉnh, tìm được bằng phép thế tiến. Tập chấp nhận được là một khối lập phương bị bóp méo, **khối lập phương Klee-Minty**. Điểm tối ưu của nó là $x = (0, \dots, 0, 100^{n-1})$, với giá trị $100^{n-1}$.
 
-::: proposition prop:lpsx-klee-minty (Khối lập phương Klee-Minty)
+::: proposition prop:lpsx-klee-minty (Khối lập phương Klee-Minty) {lean="none: khẳng định nói về các lần chạy của phương pháp đơn hình, phương pháp chưa có phiên bản Lean trong Mathlib"}
 Trên @eq:lpsx-klee-minty, từ đỉnh $x = 0$, phương pháp đơn hình với quy tắc Dantzig thực hiện $2^n - 1$ phép xoay và đi qua cả $2^n$ đỉnh.
 :::
 
@@ -128,10 +128,10 @@ Trên @eq:lpsx-klee-minty, từ đỉnh $x = 0$, phương pháp đơn hình vớ
 Ta phác thảo phép quy nạp của [@chvatal1983, Chapter 4]. Các ràng buộc $1, \dots, n - 1$ không chứa $x_n$. Với $x_n = 0$, phương pháp trước hết chạy như trên bài toán cỡ $n - 1$, và nó thực hiện $2^{n-1} - 1$ phép xoay tới đỉnh tốt nhất của mặt $x_n = 0$. Sau đó $x_n$ vào cơ sở. Trên mặt nơi ràng buộc $n$ tích cực, chi phí của $n - 1$ biến đầu đổi dấu, và $2^{n-1} - 1$ phép xoay tiếp theo chạy đường đi cỡ $n - 1$ theo chiều ngược lại. Tổng cộng có $2 (2^{n-1} - 1) + 1 = 2^n - 1$ phép xoay. Các hệ số chi phí $10^{n-j}$ được chọn để quy tắc Dantzig thực hiện đúng các lựa chọn này, và chương được trích dẫn kiểm tra chúng. Phép kiểm `TestKleeMinty` kiểm tra số phép xoay với $n = 3, \dots, 10$.
 :::
 
-Với $n = 3$, các giá trị dọc theo đường đi là $0$, $100$, $900$, $1000$, $9000$, $9100$, $9900$ và $10000$. Quy tắc Bland cần ít phép xoay hơn trên các bài toán này: $5, 9, 15, 25, 41, 67, 109$ và $177$ với $n = 3, \dots, 10$. Các số này thỏa mãn $a_n = a_{n-1} + a_{n-2} + 1$, nên chúng cũng tăng theo hàm mũ, như các lũy thừa của tỉ lệ vàng. @fig:lpsx-klee-minty cho thấy đường đi và các số đếm. Các khối lập phương bị bóp méo khác đánh bại các quy tắc khác, và chưa biết quy tắc xoay nào có số phép xoay bị chặn bởi một đa thức theo $m$ và $n$ trên mọi bài toán.
+Với $n = 3$, các giá trị dọc theo đường đi là $0$, $100$, $900$, $1000$, $9000$, $9100$, $9900$ và $10000$. Quy tắc Bland cần ít phép xoay hơn trên các bài toán này: $5, 9, 15, 25, 41, 67, 109$ và $177$ với $n = 3, \dots, 10$. Các số này thỏa mãn $a_n = a_{n-1} + a_{n-2} + 1$, nên chúng cũng tăng theo hàm mũ, như các lũy thừa của tỉ số vàng. @fig:lpsx-klee-minty cho thấy đường đi và các số đếm. Các khối lập phương bị bóp méo khác đánh bại các quy tắc khác, và chưa biết quy tắc xoay nào có số phép xoay bị chặn bởi một đa thức theo $m$ và $n$ trên mọi bài toán.
 
 ::: figure fig:lpsx-klee-minty {fig=c4-lpsx-klee-minty width=0.95}
-(a) Khối lập phương Klee-Minty với $n = 3$, được bóp méo để dễ vẽ. Quy tắc Dantzig chạy dọc theo $7$ cạnh từ gốc tọa độ và đi qua cả $8$ đỉnh trước khi dừng tại đỉnh trên cùng. (b) Số phép xoay với $n = 3, \dots, 10$ trên thang logarit. Quy tắc Dantzig, màu nhấn, cần $2^n - 1$ phép xoay, từ $7$ tới $1023$. Quy tắc Bland, màu đen, cần từ $5$ tới $177$.
+(a) Khối lập phương Klee-Minty với $n = 3$, được bóp méo để dễ vẽ. Quy tắc Dantzig chạy dọc theo $7$ cạnh từ gốc tọa độ và đi qua cả $8$ đỉnh trước khi dừng tại đỉnh trên cùng. (b) Số phép xoay với $n = 3, \dots, 10$ trên thang lôgarit. Quy tắc Dantzig, màu nhấn, cần $2^n - 1$ phép xoay, từ $7$ tới $1023$. Quy tắc Bland, màu đen, cần từ $5$ tới $177$.
 :::
 
 Trong thực tế phương pháp đơn hình chạy nhanh. Trên các bài toán ngẫu nhiên nó cần ít phép xoay, như @fig:lpsx-pivots cho thấy, và trên các bài toán công nghiệp số phép xoay là một bội nhỏ của $m$. Phép kiểm `TestRandomPivots` giải 20 bài toán ngẫu nhiên cỡ $20 \times 40$ với quy tắc Bland, và số phép xoay lớn nhất là $26$, trong khi số cơ sở vào khoảng $\binom{40}{20} \approx 1.4 \cdot 10^{11}$.

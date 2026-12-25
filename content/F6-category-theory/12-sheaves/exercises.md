@@ -85,6 +85,9 @@ example {X : TopCat.{0}} (F : TopCat.Sheaf (Type 0) X) {ι : Type} (U : ι → O
 ```
 :::
 
+::: lean exr:shv-lean
+:::
+
 ## Talk about it
 
 - Continuity, differentiability and local constancy are local, and boundedness is not. Find another condition on functions, and decide whether it gives a sheaf.

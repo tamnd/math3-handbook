@@ -1,7 +1,7 @@
 ---
 title: Không gian H(U)
 source: content/N5-complex-analysis/10-riemann-mapping/01-rmt-space.md
-source_hash: "12204fe6"
+source_hash: "e8f891a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Một dãy vét cạn bắt được mọi tập compact. Nếu $K \subseteq U$ 
 
 ## Mêtric
 
-::: proposition prop:rmt-metric (Mêtric của sự hội tụ đều địa phương)
+::: proposition prop:rmt-metric (Mêtric của sự hội tụ đều địa phương) {lean="none: needs the comparison of the metric of an exhaustion with locally uniform convergence; the proof is long"}
 Cho $(K_n)$ là một dãy vét cạn của $U$. Với $f, g \in C(U)$ đặt
 $$ \rho(f, g) = \sum_{n = 1}^{\infty} 2^{-n} \min \big( 1, \lVert f - g \rVert_{K_n} \big) . $$ {#eq:rmt-metric}
 Khi đó $\rho$ là một mêtric trên $C(U)$, và $\rho(f_k, f) \to 0$ khi và chỉ khi $f_k \to f$ đều địa phương trên $U$.
@@ -53,6 +53,9 @@ Không gian mêtric $C(U)$ là đầy đủ, và $H(U)$ là một tập con đó
 Cho $(f_k)$ là một dãy Cauchy theo $\rho$. Với mỗi $n$ và mỗi $\varepsilon \in (0, 1)$ có $N$ với $\rho(f_k, f_l) < 2^{-n} \varepsilon$ khi $k, l \ge N$, và khi đó $\lVert f_k - f_l \rVert_{K_n} < \varepsilon$. Vậy các thu hẹp lên $K_n$ tạo thành một dãy Cauchy theo chuẩn max. Với mỗi $z \in U$ các số $f_k(z)$ tạo thành một dãy Cauchy, với một giới hạn $f(z)$. Cho $l \to \infty$ trong $\lVert f_k - f_l \rVert_{K_n} < \varepsilon$ ta được $\lVert f_k - f \rVert_{K_n} \le \varepsilon$ với $k \ge N$. Vậy $f_k \to f$ đều trên mỗi $K_n$. Mỗi điểm của $U$ nằm trong phần trong của một $K_n$ nào đó, nơi $f$ là giới hạn đều của các hàm liên tục, nên $f$ liên tục. Mọi tập compact nằm trong một $K_n$ nào đó, nên $f_k \to f$ đều địa phương, và $\rho(f_k, f) \to 0$ theo @prop:rmt-metric. Vậy $C(U)$ đầy đủ (@def:cmpl-complete).
 
 Nếu $f_k \in H(U)$ và $f_k \to f$ trong $C(U)$ thì $f$ chỉnh hình theo định lý Weierstrass (@thm:cif-weierstrass). Vậy $H(U)$ đóng, và một tập con đóng của một không gian đầy đủ là đầy đủ.
+:::
+
+::: lean thm:rmt-complete
 :::
 
 Cũng theo định lý Weierstrass đó, ánh xạ $f \mapsto f'$ liên tục từ $H(U)$ vào $H(U)$: nếu $f_k \to f$ đều địa phương thì $f_k' \to f'$ đều địa phương. Nói riêng, $f \mapsto f'(a)$ là một hàm liên tục trên $H(U)$ với mỗi $a \in U$. Chứng minh định lý ánh xạ sẽ cực đại hóa $|f'(a)|$ trên một tập các hàm, và tính liên tục này là nửa đầu của những gì nó cần. Nửa sau là tính compact, chủ đề của mục tiếp theo.

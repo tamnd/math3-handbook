@@ -1,0 +1,4 @@
+# The labels of figs/A7/a7-pdec-three-lines.py in Vietnamese.
+'$x\text{-axis: } (y, z)$': '$\text{trục } x\text{: } (y, z)$'
+'$y\text{-axis: } (x, z)$': '$\text{trục } y\text{: } (x, z)$'
+'$z\text{-axis: } (x, y)$': '$\text{trục } z\text{: } (x, y)$'

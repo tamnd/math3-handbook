@@ -1,0 +1,9 @@
+key: reedsimon1975
+type: book
+authors: [Michael Reed, Barry Simon]
+title: "Methods of Modern Mathematical Physics II: Fourier Analysis, Self-Adjointness"
+publisher: Academic Press
+year: 1975
+isbn: 978-0-12-585002-5
+open: false
+note: 'The second volume of the course. Chapter X treats self-adjointness; Section X.1 has the deficiency indices and von Neumann''s theory of extensions, and Section X.3, "Positivity and self-adjointness: quadratic forms", has the Friedrichs extension (Theorem X.23); the KLMN theorem on form sums is Theorem X.17.'

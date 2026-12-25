@@ -1,0 +1,9 @@
+key: elias1957
+type: report
+authors: [Peter Elias]
+title: List decoding for noisy channels
+series: Technical Report 335
+publisher: Research Laboratory of Electronics, Massachusetts Institute of Technology
+year: 1957
+open: true
+note: One of the two reports that introduced list decoding, where the decoder returns a short list of codewords.

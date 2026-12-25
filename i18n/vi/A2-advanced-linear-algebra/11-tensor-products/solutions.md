@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A2-advanced-linear-algebra/11-tensor-products/solutions.md
-source_hash: "fe9dad9d"
+source_hash: "15991aab"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,9 +66,9 @@ reviewed_by: ""
 
 ::: solution exr:tp-strassen-expand
 Với $C_{11}$,
-$$ \begin{aligned} M_1 + M_4 - M_5 + M_7 &= (A_{11}B_{11} + A_{11}B_{22} + A_{22}B_{11} + A_{22}B_{22}) + (A_{22}B_{21} - A_{22}B_{11}) \\ &\quad - (A_{11}B_{22} + A_{12}B_{22}) + (A_{12}B_{21} + A_{12}B_{22} - A_{22}B_{21} - A_{22}B_{22}) = A_{11}B_{11} + A_{12}B_{21}. \end{aligned} $$
+$$ \begin{aligned} M_1 + M_4 - M_5 + M_7 &= (A_{11}B_{11} + A_{11}B_{22} + A_{22}B_{11} + A_{22}B_{22}) + (A_{22}B_{21} - A_{22}B_{11}) \\ &\quad - (A_{11}B_{22} + A_{12}B_{22}) + (A_{12}B_{21} + A_{12}B_{22} - A_{22}B_{21} - A_{22}B_{22}) \\ &= A_{11}B_{11} + A_{12}B_{21}. \end{aligned} $$
 Với $C_{12}$, $C_{21}$ và $C_{22}$,
-$$ \begin{aligned} M_3 + M_5 &= A_{11}B_{12} - A_{11}B_{22} + A_{11}B_{22} + A_{12}B_{22} = A_{11}B_{12} + A_{12}B_{22}, \\ M_2 + M_4 &= A_{21}B_{11} + A_{22}B_{11} + A_{22}B_{21} - A_{22}B_{11} = A_{21}B_{11} + A_{22}B_{21}, \\ M_1 - M_2 + M_3 + M_6 &= A_{11}B_{11} + A_{11}B_{22} + A_{22}B_{11} + A_{22}B_{22} - A_{21}B_{11} - A_{22}B_{11} \\ &\quad + A_{11}B_{12} - A_{11}B_{22} + A_{21}B_{11} + A_{21}B_{12} - A_{11}B_{11} - A_{11}B_{12} = A_{21}B_{12} + A_{22}B_{22}. \end{aligned} $$
+$$ \begin{aligned} M_3 + M_5 &= A_{11}B_{12} - A_{11}B_{22} + A_{11}B_{22} + A_{12}B_{22} = A_{11}B_{12} + A_{12}B_{22}, \\ M_2 + M_4 &= A_{21}B_{11} + A_{22}B_{11} + A_{22}B_{21} - A_{22}B_{11} = A_{21}B_{11} + A_{22}B_{21}, \\ M_1 - M_2 + M_3 + M_6 &= A_{11}B_{11} + A_{11}B_{22} + A_{22}B_{11} + A_{22}B_{22} - A_{21}B_{11} - A_{22}B_{11} \\ &\quad + A_{11}B_{12} - A_{11}B_{22} + A_{21}B_{11} + A_{21}B_{12} - A_{11}B_{11} - A_{11}B_{12} \\ &= A_{21}B_{12} + A_{22}B_{22}. \end{aligned} $$
 :::
 
 ::: solution exr:tp-rank-2x2
@@ -136,7 +136,7 @@ Ma trận $R \otimes R'$ có các khối $r_{ij} R'$, bằng không ở dưới 
 :::
 
 ::: solution exr:tp-strassen-speed
-Các con số phụ thuộc vào máy tính. Trên máy chủ của @fig:tp-strassen-speed, với ngưỡng cắt 64, điểm giao nằm giữa 1024 và 1536. Một ngưỡng cắt nhỏ hơn làm tích Strassen chậm hơn, vì phần lớn công việc hơn rơi vào các phép cộng những khối nhỏ; một ngưỡng cắt lớn hơn dời điểm giao xuống một chút, miễn là các khối tại ngưỡng cắt vẫn vừa trong bộ nhớ đệm. Cộng vào các ma trận cấp phát trước loại bỏ phần lớn việc cấp phát, và mức tăng tốc tại $n = 2048$ tiến gần hơn tới hệ số $(8/7)^5 \approx 1.95$ mà việc đếm phép nhân cho ra. Một báo cáo cẩn thận nêu rõ bộ xử lý, phiên bản Go, số lần chạy và cách đo thời gian (phép thử lấy kết quả tốt nhất trong ba lần).
+Các con số phụ thuộc vào máy tính. Trên máy chủ của @fig:tp-strassen-speed, với ngưỡng cắt 64, điểm giao nằm giữa 1024 và 1536. Một ngưỡng cắt nhỏ hơn làm tích Strassen chậm hơn, vì phần lớn công việc hơn rơi vào các phép cộng những khối nhỏ. Một ngưỡng cắt lớn hơn dời điểm giao xuống một chút, miễn là các khối tại ngưỡng cắt vẫn vừa trong bộ nhớ đệm. Cộng vào các ma trận cấp phát trước loại bỏ phần lớn việc cấp phát, và mức tăng tốc tại $n = 2048$ tiến gần hơn tới hệ số $(8/7)^5 \approx 1.95$ mà việc đếm phép nhân cho ra. Một báo cáo cẩn thận nêu rõ bộ xử lý, phiên bản Go, số lần chạy và cách đo thời gian (phép thử lấy kết quả tốt nhất trong ba lần).
 :::
 
 ::: solution exr:tp-lean-finrank
@@ -162,7 +162,7 @@ Phần 2 cho $\det(sS_1 + uS_2) = -s^2 - u^2$, khác không với $(s, u) \ne (0
 :::
 
 ::: hint exr:tp-winograd
-Nguồn: S. Winograd, On multiplication of 2 × 2 matrices [@winograd1971]. J. Landsberg trình bày một cách hiện đại về kết quả này và về các chặn dưới cho các ma trận lớn hơn [@landsberg2012, Chapter 11].
+Nguồn: S. Winograd, On multiplication of 2 × 2 matrices [@winograd1971]. J. Landsberg trình bày một cách hiện đại về kết quả này và về các cận dưới cho các ma trận lớn hơn [@landsberg2012, Chapter 11].
 :::
 
 ::: hint exr:tp-alphatensor

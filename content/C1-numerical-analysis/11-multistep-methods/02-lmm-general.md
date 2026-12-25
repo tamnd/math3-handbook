@@ -14,6 +14,9 @@ $$ L[y, h](t) = \sum_{j = 0}^{k} \big( \alpha_j y(t + jh) - h \beta_j y'(t + jh)
 The [[local-truncation-error|local truncation error]] at step $n + k$ is $\tau_{n + k} = L[y, h](t_n)$, where $y$ solves @eq:osm-ivp.
 :::
 
+::: lean def:lmm-method
+:::
+
 The word linear refers to the values $f_{n + j}$, which enter linearly; $f$ itself may be nonlinear. The condition on $\alpha_0$ and $\beta_0$ says that the method has exactly $k$ steps. As in Chapter 10, $\tau_{n + k}$ is the amount by which the solution fails to satisfy the method. If the past values are exact and the method is explicit, it is the error $y(t_{n + k}) - y_{n + k}$ of the new value, because $\alpha_k = 1$. We say that the method has order $p$ if $\lvert \tau_{n + k} \rvert \le C h^{p + 1}$ for every $f$ with enough continuous derivatives, as in @def:osm-order.
 
 Some examples, with $\alpha$ and $\beta$ listed from $j = 0$ to $j = k$:
@@ -43,6 +46,9 @@ The **characteristic polynomials of a multistep method** @eq:lmm-method are the 
 $$ \rho(\zeta) = \sum_{j = 0}^{k} \alpha_j \zeta^{j} , \qquad \sigma(\zeta) = \sum_{j = 0}^{k} \beta_j \zeta^{j} . $$ {#eq:lmm-rho-sigma}
 :::
 
+::: lean def:lmm-characteristic
+:::
+
 The pair $\rho, \sigma$ determines the method, so we can speak of the method $(\rho, \sigma)$. The $k$-step Adams methods have $\rho(\zeta) = \zeta^{k} - \zeta^{k - 1}$. The explicit midpoint rule and the Milne-Simpson method have $\rho(\zeta) = \zeta^{2} - 1$, and the method of @fig:lmm-opening has $\rho(\zeta) = \zeta^{2} + 4 \zeta - 5 = (\zeta - 1)(\zeta + 5)$. The second root, $-5$, will explain the explosion.
 
 ## The order from the coefficients
@@ -50,7 +56,7 @@ The pair $\rho, \sigma$ determines the method, so we can speak of the method $(\
 The order of a method is a property of its coefficients. Expand $L[y, h](t)$ by Taylor's theorem in powers of $h$. With $0^{0} = 1$, let
 $$ C_0 = \sum_{j = 0}^{k} \alpha_j , \qquad C_q = \sum_{j = 0}^{k} \Big( \frac{j^{q}}{q!} \alpha_j - \frac{j^{q - 1}}{(q - 1)!} \beta_j \Big) \quad (q \ge 1) . $$ {#eq:lmm-constants}
 
-::: theorem thm:lmm-order-conditions (Order conditions)
+::: theorem thm:lmm-order-conditions (Order conditions) {lean="none: the proof needs Taylor expansions with a remainder of y and y' at k + 1 points, and it is long"}
 Let $y \in C^{p + 2}$. Then
 $$ L[y, h](t) = C_0 y(t) + C_1 h y'(t) + \dots + C_{p + 1} h^{p + 1} y^{(p + 1)}(t) + O(h^{p + 2}) . $$ {#eq:lmm-expansion}
 The method @eq:lmm-method has order $p$ if and only if $C_0 = C_1 = \dots = C_p = 0$. In this case $\tau_{n + k} = C_{p + 1} h^{p + 1} y^{(p + 1)}(t_n) + O(h^{p + 2})$.
@@ -87,7 +93,7 @@ return C
 ```
 
 For the Milne-Simpson method, $\alpha = (-1, 0, 1)$ and $\beta = (\frac{1}{3}, \frac{4}{3}, \frac{1}{3})$:
-$$ C_0 = 0 , \quad C_1 = 2 - 2 = 0 , \quad C_2 = 2 - 2 = 0 , \quad C_3 = \tfrac{8}{6} - \tfrac{4}{3} = 0 , \quad C_4 = \tfrac{16}{24} - \tfrac{2}{3} = 0 , \quad C_5 = \tfrac{32}{120} - \tfrac{5}{18} = -\tfrac{1}{90} . $$
+$$ \begin{gathered} C_0 = 0 , \quad C_1 = 2 - 2 = 0 , \quad C_2 = 2 - 2 = 0 , \\ C_3 = \tfrac{8}{6} - \tfrac{4}{3} = 0 , \quad C_4 = \tfrac{16}{24} - \tfrac{2}{3} = 0 , \quad C_5 = \tfrac{32}{120} - \tfrac{5}{18} = -\tfrac{1}{90} . \end{gathered} $$
 So it has order 4 with only two steps. For the method of @fig:lmm-opening, $C_0 = C_1 = C_2 = C_3 = 0$ and $C_4 = \frac{1}{6}$, so it has order 3.
 
 ## The error constant
@@ -96,6 +102,9 @@ The constant $C_{p + 1}$ depends on the scale of the coefficients: the method $2
 
 ::: definition def:lmm-error-constant (Error constant)
 Let the method @eq:lmm-method have order $p \ge 1$. Its **error constant** is $C_{p + 1}/\sigma(1)$.
+:::
+
+::: lean def:lmm-error-constant
 :::
 
 We will see in @sec:lmm-consistency that $\sigma(1) \ne 0$ for every method of order at least 1 whose first characteristic polynomial has a simple root at 1. For the Adams methods $\sigma(1) = 1$, and the error constant is the constant $\gamma_p$ or $\gamma_p^{*}$ of @prop:lmm-adams-coefficients. Among methods of the same order, the one with the smaller error constant usually has the smaller global error [@hairer1993, Section III.2]. The table gives the error constants of the methods so far, as the program computes them.

@@ -1,7 +1,7 @@
 ---
 title: Chứng minh đẳng thức bằng định lý nhị thức
 source: content/D1-discrete-mathematics/03-binomial/03-identities-by-algebra.md
-source_hash: "57406d74"
+source_hash: "83338087"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,10 @@ $$ \sum_{k=0}^{m} (-1)^k \binom{n}{k} = \sum_{k=0}^{m} (-1)^k \binom{n-1}{k} - \
 Đặt $b_k = (-1)^k \binom{n-1}{k}$. Tổng bằng $\sum_{k=0}^{m} (b_k - b_{k-1}) = b_m - b_{-1} = b_m$, vì các số hạng triệt tiêu nhau từng cặp và $b_{-1} = 0$.
 :::
 
-Với $n = 6$ và $m = 2$: $1 - 6 + 15 = 10 = \binom{5}{2}$. Với $m \ge n$, vế phải bằng 0, và ta lại được @eq:bin-alternating. Các tổng loại này sẽ trở lại ở Chương 5, nơi các số hạng của nguyên lý bao hàm và loại trừ đan dấu, và các tổng riêng phần cho các chặn.
+::: lean prop:bin-partial-alternating
+:::
+
+Với $n = 6$ và $m = 2$: $1 - 6 + 15 = 10 = \binom{5}{2}$. Với $m \ge n$, vế phải bằng 0, và ta lại được @eq:bin-alternating. Các tổng loại này sẽ trở lại ở Chương 5, nơi các số hạng của nguyên lý bao hàm và loại trừ đan dấu, và các tổng riêng phần cho các cận.
 
 ## Đạo hàm
 
@@ -62,6 +65,9 @@ $$ \sum_{k=0}^{n} k (k-1) \binom{n}{k} = n (n-1) \, 2^{n-2} . $$ {#eq:bin-second
 
 ::: proof
 Đạo hàm của @eq:bin-expansion là $n (1 + x)^{n-1} = \sum_k k \binom{n}{k} x^{k-1}$. Thay $x = 1$ ta được @eq:bin-first-moment. Lấy đạo hàm thêm một lần ta được $n(n-1)(1 + x)^{n-2} = \sum_k k(k-1) \binom{n}{k} x^{k-2}$, và $x = 1$ cho @eq:bin-second-moment.
+:::
+
+::: lean prop:bin-moments
 :::
 
 Một phép đếm cũng chứng minh được @eq:bin-first-moment. Cả hai vế đều đếm các cặp $(S, c)$, trong đó $S$ là một tập con của $[n]$ và $c \in S$ là chủ tịch của nó. Phân loại theo số phần tử $k$ của $S$, có $k \binom{n}{k}$ cặp; phân loại theo chủ tịch, có $n$ cách chọn chủ tịch và $2^{n-1}$ tập con của các phần tử còn lại đi cùng mỗi chủ tịch. Tương tự, @eq:bin-second-moment đếm các tập con có một chủ tịch và một thư ký.

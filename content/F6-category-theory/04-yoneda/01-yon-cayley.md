@@ -20,6 +20,9 @@ $$ \sigma(k) = \sigma(\rho_k(1)) = \rho_k(\sigma(1)) = g k = \lambda_g(k) . $$
 So $\sigma = \lambda_g$, and $g$ is determined by $\sigma$ as $\sigma(1)$. Together with Cayley's theorem, $g \mapsto \lambda_g$ is an isomorphism from $G$ onto this group of bijections.
 :::
 
+::: lean thm:yon-cayley
+:::
+
 The proof finds $\sigma$ from one value, $\sigma(1)$, since the right multiplications carry $1$ to every element. This step is the heart of the Yoneda lemma.
 
 ## Posets
@@ -32,6 +35,9 @@ Let $P$ be a poset. For all $x, x' \in P$, $x \le x'$ exactly when $\mathord{\do
 
 ::: proof
 Let $x \le x'$. If $y \le x$, then $y \le x'$ by transitivity, so $\mathord{\downarrow} x \subseteq \mathord{\downarrow} x'$. Conversely, $x \in \mathord{\downarrow} x$ since $x \le x$, so $\mathord{\downarrow} x \subseteq \mathord{\downarrow} x'$ gives $x \le x'$. The map is injective, since $\mathord{\downarrow} x = \mathord{\downarrow} x'$ gives $x \le x'$ and $x' \le x$, and so $x = x'$.
+:::
+
+::: lean prop:yon-down-sets
 :::
 
 @fig:yon-down-sets shows the divisors of $12$, ordered by divisibility (@ex:cat-divisors). This poset has $10$ down-sets. Six of them are of the form $\mathord{\downarrow} x$, and the other four, such as $\{1, 2, 3\}$, are not.

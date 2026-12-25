@@ -106,6 +106,9 @@ In Lean with Mathlib, `Fintype.card α` is the number of elements of a finite ty
 2. The theorem `Fintype.card_fun` says that the type `α → β` of functions has `Fintype.card β ^ Fintype.card α` elements. Use it to state @thm:count-functions for `Fin m → Fin n`, and prove it with `simp`.
 :::
 
+::: lean exr:cnt-product-rule-lean
+:::
+
 ::: exercise exr:cnt-permutation-matrices {level=4 source=anand1966}
 Let $a_r(n)$ be the number of $n \times n$ tables of 0s and 1s in which each row and each column has exactly $r$ ones.
 

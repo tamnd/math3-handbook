@@ -10,7 +10,7 @@ lie on one line. Here $AB \cap A'B'$ is the common point of the two lines. A tri
 
 ## Desargues's theorem
 
-::: theorem thm:rpp-desargues (Desargues's theorem)
+::: theorem thm:rpp-desargues (Desargues's theorem) {lean="none: the proof is long and is left to a later pass"}
 Let $ABC$ and $A'B'C'$ be triangles in $\mathbf{P}^2(F)$ that are in perspective from a point $O$. Assume that the lines $AA'$, $BB'$, $CC'$ are distinct, and that $O$ differs from the six vertices. Then the triangles are in perspective from a line.
 :::
 
@@ -32,7 +32,7 @@ Desargues's theorem. The triangles $ABC$ and $A'B'C'$ are in perspective from $O
 
 The theorem has a second proof that uses only incidence, one dimension up. The projective space $\mathbf{P}^3(F)$ has as points the subspaces of dimension $1$ of $F^4$, as lines those of dimension $2$, and as planes those of dimension $3$.
 
-::: proposition prop:rpp-desargues-space (Desargues in space)
+::: proposition prop:rpp-desargues-space (Desargues in space) {lean="none: the proof is long and is left to a later pass"}
 Let $ABC$ and $A'B'C'$ be triangles in $\mathbf{P}^3(F)$ that are in perspective from a point $O$, under the conditions of @thm:rpp-desargues. If the planes $\pi$ of $ABC$ and $\pi'$ of $A'B'C'$ are distinct, the triangles are in perspective from a line, the line $\pi \cap \pi'$.
 :::
 
@@ -42,7 +42,7 @@ The lines $AA'$ and $BB'$ meet at $O$, so they span a plane, and $A$, $B$, $A'$,
 
 To prove the planar theorem this way, lift one triangle out of the plane, apply the proposition, and project back. This is @exr:rpp-desargues-lift. The dual of Desargues's theorem is its converse.
 
-::: corollary cor:rpp-dual-desargues (Converse of Desargues's theorem)
+::: corollary cor:rpp-dual-desargues (Converse of Desargues's theorem) {lean="none: the proof needs the theorem of Desargues, which this library has not stated yet"}
 In $\mathbf{P}^2(F)$, if two triangles are in perspective from a line, they are in perspective from a point, under the dual conditions.
 :::
 
@@ -54,9 +54,12 @@ A triangle is three lines that do not pass through one point, together with thei
 A projective plane is a **Desarguesian plane** if the statement of @thm:rpp-desargues holds in it for each pair of triangles.
 :::
 
+::: lean def:rpp-desarguesian
+:::
+
 We call the statement of @thm:rpp-desargues **Desargues's theorem** also when we ask whether it holds in another plane. The Moulton plane of @ex:rpp-moulton-plane shows that it does not follow from the axioms.
 
-::: theorem thm:rpp-moulton (The Moulton plane is not Desarguesian)
+::: theorem thm:rpp-moulton (The Moulton plane is not Desarguesian) {lean="none: the statement uses the Moulton plane, which this library has not defined yet"}
 The extended Moulton plane is a projective plane in which Desargues's theorem fails. So it is not isomorphic to $\mathbf{P}^2(F)$ for any field $F$.
 :::
 
@@ -70,7 +73,7 @@ A failed Desargues configuration in the Moulton plane. The triangles are in pers
 
 The second theorem has two lines with three points on each, and joins them crosswise, as in @fig:rpp-pappus.
 
-::: theorem thm:rpp-pappus (Pappus's theorem)
+::: theorem thm:rpp-pappus (Pappus's theorem) {lean="none: the proof is long and is left to a later pass"}
 Let $\ell \ne m$ be lines of $\mathbf{P}^2(F)$ that meet at $O$. Let $A_1$, $A_2$, $A_3$ be distinct points of $\ell$, and $B_1$, $B_2$, $B_3$ distinct points of $m$, all different from $O$. For $i \ne j$ let $C_{ij}$ be the common point of $A_i B_j$ and $A_j B_i$. Then $C_{12}$, $C_{13}$, $C_{23}$ lie on one line.
 :::
 
@@ -94,7 +97,10 @@ The computation used $s_i t_j = t_j s_i$, in the middle of the displayed identit
 A projective plane is Pappian if the statement of @thm:rpp-pappus holds in it for all lines $\ell \ne m$ and all such points.
 :::
 
-::: theorem thm:rpp-hessenberg (Hessenberg's theorem)
+::: lean def:rpp-pappian
+:::
+
+::: theorem thm:rpp-hessenberg (Hessenberg's theorem) {lean="none: the proof is long and is left to a later pass"}
 Each Pappian projective plane is Desarguesian.
 :::
 
@@ -108,7 +114,7 @@ They form a division ring in which $ij \ne ji$.
 
 For a division ring $D$, the plane $\mathbf{P}^2(D)$ has as points the sets $\{ v\lambda : \lambda \in D \}$ for the nonzero columns $v$ of $D^3$, with the scalar on the right. Its lines are the sets of points $[x : y : z]$ with $ax + by + cz = 0$, for a nonzero row $(a, b, c)$, with the coefficients on the left. Linear algebra works over $D$ as over a field if the scalars always stay on one side, and P1 to P3 hold. We accept this. The proof of @thm:rpp-desargues never exchanges two factors, so $\mathbf{P}^2(D)$ is Desarguesian. In the chart $z = 1$ the lines are $x = k$ and $y = mx + k$, with $m$ on the left of $x$.
 
-::: theorem thm:rpp-pappus-commutative (Pappus and commutativity)
+::: theorem thm:rpp-pappus-commutative (Pappus and commutativity) {lean="none: the proof is long and is left to a later pass"}
 Let $D$ be a division ring. Pappus's theorem holds in $\mathbf{P}^2(D)$ if and only if $D$ is commutative.
 :::
 

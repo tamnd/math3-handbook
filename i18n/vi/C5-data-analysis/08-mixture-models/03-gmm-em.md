@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán EM"
 source: content/C5-data-analysis/08-mixture-models/03-gmm-em.md
-source_hash: "fa747081"
+source_hash: "53f1c0a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,10 @@ và hàm log hợp lý là $\ell(\theta) = \log f(x; \theta)$. [[conditional-den
 ## Hợp lý của dữ liệu đầy đủ
 
 ::: definition def:gmm-complete-likelihood (Hợp lý của dữ liệu đầy đủ)
-**Hợp lý của dữ liệu đầy đủ** là $f(x, z; \theta)$, hàm hợp lý mà ta có thể dùng nếu $z$ được quan sát, và logarit của nó $\ell_c(\theta; z) = \log f(x, z; \theta)$ là log hợp lý của dữ liệu đầy đủ.
+**Hợp lý của dữ liệu đầy đủ** là $f(x, z; \theta)$, hàm hợp lý mà ta có thể dùng nếu $z$ được quan sát, và lôgarit của nó $\ell_c(\theta; z) = \log f(x, z; \theta)$ là log hợp lý của dữ liệu đầy đủ.
+:::
+
+::: lean def:gmm-complete-likelihood
 :::
 
 Với một mẫu $x_1, \dots, x_n$ từ một hỗn hợp Gauss, $z = (z_1, \dots, z_n)$ chứa các nhãn, nên $\mathcal{Z}$ có $k^n$ phần tử. Các cặp $(x_i, z_i)$ độc lập, nên
@@ -28,6 +31,9 @@ Ta không thấy $z$, nên ta thay $\ell_c$ bằng [[conditional-expectation|k�
 Với hai tham số $\theta$ và $\theta'$, đặt
 $$ Q(\theta \mid \theta') = \sum_{z \in \mathcal{Z}} f(z \mid x; \theta') \, \log f(x, z; \theta) . $$ {#eq:gmm-q}
 **Thuật toán EM** bắt đầu từ $\theta_0$ và lặp lại hai bước với $t = 0, 1, 2, \dots$. Bước E tính hàm $Q(\cdot \mid \theta_t)$. Bước M đặt $\theta_{t+1}$ bằng một điểm cực đại của $Q(\theta \mid \theta_t)$ theo $\theta$. Một thuật toán EM tổng quát hóa chỉ đòi hỏi $Q(\theta_{t+1} \mid \theta_t) \ge Q(\theta_t \mid \theta_t)$.
+:::
+
+::: lean def:gmm-em
 :::
 
 Với một hỗn hợp Gauss, $[z_i = j]$ có kỳ vọng có điều kiện $\gamma_{ij}$, nên @eq:gmm-complete cho
@@ -50,6 +56,9 @@ $$ \ell(\theta_{t+1}) - \ell(\theta_t) = \big( Q(\theta_{t+1} \mid \theta_t) - Q
 Ngoặc cuối cùng là $\sum_z f(z \mid x; \theta_t) \log \frac{f(z \mid x; \theta_t)}{f(z \mid x; \theta_{t+1})}$, tức [[kullback-leibler-divergence|độ phân kỳ Kullback-Leibler]] $D\big( f(\cdot \mid x; \theta_t) \,\|\, f(\cdot \mid x; \theta_{t+1}) \big)$ của @def:mle-kl. Bất đẳng thức Gibbs (@thm:mle-gibbs) nói rằng nó ít nhất là 0, với dấu bằng chỉ khi hai phân phối có điều kiện bằng nhau.
 :::
 
+::: lean thm:gmm-em-ascent
+:::
+
 Vì vậy $\ell(\theta_t)$ không bao giờ giảm, và nó hội tụ khi $\ell$ bị chặn trên, như khi có ngưỡng sàn của @thm:gmm-unbounded.
 
 ## Cận dưới của bằng chứng
@@ -59,6 +68,9 @@ Cho $q$ là một hàm khối xác suất bất kỳ trên $\mathcal{Z}$ sao cho
 ::: definition def:gmm-elbo (Cận dưới của bằng chứng)
 **Cận dưới của bằng chứng**, hay **ELBO**, của $q$ và $\theta$ là
 $$ F(q, \theta) = \sum_{z \in \mathcal{Z}} q(z) \log \frac{f(x, z; \theta)}{q(z)} . $$ {#eq:gmm-elbo}
+:::
+
+::: lean def:gmm-elbo
 :::
 
 Trong thống kê Bayes, $f(x; \theta)$ là bằng chứng cho mô hình.
@@ -73,6 +85,9 @@ $$ \log \frac{f(x, z; \theta)}{q(z)} = \ell(\theta) - \log \frac{q(z)}{f(z \mid 
 Nhân với $q(z)$ và cộng theo $z$. Các $q(z)$ có tổng bằng 1, nên $\ell(\theta) - F(q, \theta) = D\big( q \,\|\, f(\cdot \mid x; \theta) \big)$, tức độ phân kỳ của @def:mle-kl. Bất đẳng thức Gibbs (@thm:mle-gibbs) nói rằng nó ít nhất là 0, với dấu bằng khi và chỉ khi $q = f(\cdot \mid x; \theta)$, vì $q(z) > 0$ với mọi $z$.
 :::
 
+::: lean prop:gmm-elbo
+:::
+
 @exr:gmm-elbo-kl cho một chứng minh thứ hai của bất đẳng thức, bằng bất đẳng thức Jensen.
 
 ::: proposition prop:gmm-coordinate-ascent (EM là phép tăng theo tọa độ trên ELBO)
@@ -82,9 +97,12 @@ Nhân với $q(z)$ và cộng theo $z$. Các $q(z)$ có tổng bằng 1, nên $\
 :::
 
 ::: proof
-Phần 1 là @prop:gmm-elbo. Với phần 2, tách logarit trong @eq:gmm-elbo:
+Phần 1 là @prop:gmm-elbo. Với phần 2, tách lôgarit trong @eq:gmm-elbo:
 $$ F(q_t, \theta) = \sum_z q_t(z) \log f(x, z; \theta) - \sum_z q_t(z) \log q_t(z) , $$
 và tổng thứ nhất là $Q(\theta \mid \theta_t)$ theo @eq:gmm-q. Trong phần 3, bất đẳng thức thứ nhất là @prop:gmm-elbo, bất đẳng thức thứ hai đúng vì $\theta_{t+1}$ cực đại hóa $Q(\cdot \mid \theta_t)$, do đó cực đại hóa $F(q_t, \cdot)$ theo phần 2, và đẳng thức là phần 1.
+:::
+
+::: lean prop:gmm-coordinate-ascent
 :::
 
 Đây là phép [[coordinate-descent|tăng theo tọa độ]] trên $F$ (@fig:gmm-elbo), với hai khối $q$ và $\theta$, và đó là cách nhìn của Neal và Hinton [@neal1998]. Phần 3 là một chứng minh thứ hai của @thm:gmm-em-ascent.

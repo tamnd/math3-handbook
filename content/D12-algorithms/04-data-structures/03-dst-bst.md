@@ -12,6 +12,9 @@ A [binary tree]{.idx} is a [[rooted-tree|rooted tree]] in which each node has at
 A **binary search tree** is a binary tree with a key at each node, where the keys are distinct and come from a totally ordered set. For each node $x$, every key in the left subtree of $x$ is less than the key of $x$, and every key in its right subtree is larger.
 :::
 
+::: lean def:dst-bst
+:::
+
 To search for $k$, start at the root. At a node $x$ with the key $k$, stop. If $k$ is less than the key of $x$, go to the left child, and else to the right child. If the child is missing, $k$ is absent. The search visits one node on each level, so it costs $O(h)$ steps in a tree of height $h$. The minimum is the leftmost node: follow left children from the root. The successor of a node $x$ is the leftmost node of its right subtree, if $x$ has a right child. Else it is the lowest ancestor of $x$ whose left subtree holds $x$ (@exr:dst-successor). To insert $k$, search for it. If the search ends at a missing child, put a new node with the key $k$ there.
 
 ::: proposition prop:dst-inorder (In-order traversal)
@@ -20,6 +23,9 @@ The in-order traversal visits the left subtree, then the root, then the right su
 
 ::: proof
 By strong induction on the number of nodes. The claim holds for the empty tree. Let $r$ be the root with the key $k$. By induction the traversal of the left subtree lists its keys in increasing order, and all of them are less than $k$. The same holds for the right subtree, whose keys are larger than $k$. So the whole list is increasing. Conversely, if the list is increasing, then each key of the left subtree comes before $k$ in it and so is less than $k$, and each key of the right subtree is larger. The subtrees have increasing lists too, so they are search trees by induction.
+:::
+
+::: lean prop:dst-inorder
 :::
 
 A tree with $n$ nodes lists its keys in $O(n)$ steps, since the traversal visits each node once. So a search tree sorts its keys, and a sort with $n$ insertions makes at least $\log_2 n!$ comparisons by the lower bound of Chapter 2.
@@ -84,7 +90,7 @@ Search, Insert, Delete, Min and Successor all walk along one path from the root,
 
 Insert $n$ distinct keys in a random order, with all $n!$ orders equally likely. The depth of a node is the number of edges from the root to it, and a search for a key in the tree visits its depth plus 1 nodes.
 
-::: proposition prop:dst-random-bst-depth (Depth of a random search tree)
+::: proposition prop:dst-random-bst-depth (Depth of a random search tree) {lean="none: the statement uses search trees built from a random order of insertion, which this library has not stated yet"}
 Let the keys $1, \dots, n$ be inserted in a random order. The sum of the depths of the nodes has the mean $2(n + 1)H_n - 4n$. So the mean depth of a node is $2(1 + 1/n)H_n - 4 = 2 \ln n + O(1)$.
 :::
 

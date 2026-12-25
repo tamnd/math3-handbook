@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="161.44pt" viewBox="0 0 301.87 161.44">
 <!-- figure n2-limit-along-lines from figs/N2/n2-limit-along-lines.py, function lines; fig:top-limit-along-lines -->
-<metadata id="m3-figure">{"name": "n2-limit-along-lines", "source": "figs/N2/n2-limit-along-lines.py", "function": "lines", "labels": ["fig:top-limit-along-lines"], "sha256": "5a37076c22d836a934c7ffd7e669853db4febaee6ddd747376532332bb75eab4", "alt": "Axes t and value, for t from -2 to 2. Three curves pass through the origin, one for each line y = m x with m = 1/2, 1 and 2; each is odd, rises to at most 1/2 and falls back, and each is 0 at t = 0. A horizontal dashed line at height 1/2, with a hollow dot at t = 0, gives the values along the parabola x = y^2."}</metadata>
+<metadata id="m3-figure">{"name": "n2-limit-along-lines", "source": "figs/N2/n2-limit-along-lines.py", "function": "lines", "labels": ["fig:top-limit-along-lines"], "sha256": "ab3c278638a7ea1a17b71e02fe48c465405ebf2f85ad2583dfa1ee5307605a60", "alt": "Axes t and value, for t from -2 to 2. Three curves pass through the origin, one for each line y = m x with m = 1/2, 1 and 2; each is odd and 0 at t = 0. For m = 1 and m = 2 the curve rises to 1/2 and falls back; for m = 1/2 it still rises at t = 2. A horizontal dashed line at height 1/2, with a hollow dot at t = 0, gives the values along the parabola x = y^2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

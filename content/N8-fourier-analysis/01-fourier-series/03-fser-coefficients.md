@@ -11,6 +11,9 @@ Let $f \in L^1(\mathbb{T})$ and $n \in \mathbb{Z}$. The $n$-th Fourier coefficie
 $$ \hat f(n) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta) e^{-i n \theta} \, d\theta . $$ {#eq:fser-coefficient}
 :::
 
+::: lean def:fser-fourier-coefficient
+:::
+
 Since $|e^{-i n \theta}| = 1$, each coefficient is bounded by the norm:
 $$ |\hat f(n)| \le \lVert f \rVert_1 \qquad (n \in \mathbb{Z}) . $$ {#eq:fser-coefficient-bound}
 The map $f \mapsto \hat f(n)$ is linear, and by @eq:fser-shift the integral may run over any interval of length $2\pi$.
@@ -20,12 +23,18 @@ The **Fourier series** of $f \in L^1(\mathbb{T})$ is the formal series $\sum_{n 
 $$ f \sim \sum_{n \in \mathbb{Z}} \hat f(n) e^{i n \theta} . $$
 :::
 
+::: lean def:fser-fourier-series
+:::
+
 To speak of convergence we sum symmetrically.
 
 ::: definition def:fser-partial-sum (Partial sum)
 Let $f \in L^1(\mathbb{T})$ and $N \ge 0$. The **partial sum of the Fourier series** of $f$ of order $N$ is the trigonometric polynomial
 $$ S_N f(\theta) = \sum_{n = -N}^{N} \hat f(n) e^{i n \theta} . $$ {#eq:fser-partial-sum}
 The series converges at $\theta$ when $S_N f(\theta)$ converges as $N \to \infty$.
+:::
+
+::: lean def:fser-partial-sum
 :::
 
 By @thm:hilb-parseval and @thm:hilb-trig-complete, $S_N f \to f$ in $L^2(\mathbb{T})$ for each $f \in L^2(\mathbb{T})$, and $\lVert f \rVert_2^2 = \sum |\hat f(n)|^2$.
@@ -88,7 +97,7 @@ N5 introduced the [[poisson-kernel|Poisson kernel]] (@def:harm-poisson-kernel). 
 $$ P_r(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} e^{i n \theta} = \frac{1 - r^2}{1 - 2 r \cos \theta + r^2} , $$
 by @eq:harm-kernel.
 
-::: proposition prop:fser-poisson-coefficients (Coefficients of the Poisson kernel)
+::: proposition prop:fser-poisson-coefficients (Coefficients of the Poisson kernel) {lean="none: Mathlib has no Poisson kernel on the circle"}
 For $0 \le r < 1$ and $n \in \mathbb{Z}$, $\hat P_r(n) = r^{|n|}$. In particular $P_r > 0$ and $\frac{1}{2\pi} \int_{-\pi}^{\pi} P_r = 1$.
 :::
 
@@ -117,6 +126,9 @@ Let $f \in L^1(\mathbb{T})$, $a \in \mathbb{R}$ and $k \in \mathbb{Z}$. For all 
 
 ::: proof
 For 1, substitute $\theta = \varphi + a$ and use @eq:fser-shift: $\hat g(n) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\varphi) e^{-i n (\varphi + a)} \, d\varphi = e^{-i n a} \hat f(n)$. For 2, $e^{i k \theta} e^{-i n \theta} = e^{-i (n - k) \theta}$. For 3, take the conjugate of the integral for $\hat f(-n)$. For 4, substitute $\theta = -\varphi$, which maps $[-\pi, \pi]$ onto itself.
+:::
+
+::: lean prop:fser-symmetries
 :::
 
 So a translation keeps the sizes $|\hat f(n)|$ and turns the phases, and a modulation moves the coefficients along $\mathbb{Z}$. @fig:fser-modulation shows both for a Poisson kernel. An even $f$ has $\hat f(-n) = \hat f(n)$, so $b_n = 0$ and its series is a cosine series. An odd $f$ has $\hat f(-n) = -\hat f(n)$, so $a_n = 0$ and its series is a sine series. The triangle wave is real and even, and its coefficients are real. The square wave and the sawtooth are real and odd, and their coefficients are imaginary.

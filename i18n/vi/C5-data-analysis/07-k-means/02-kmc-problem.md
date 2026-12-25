@@ -1,7 +1,7 @@
 ---
 title: "Bài toán k-means"
 source: content/C5-data-analysis/07-k-means/02-kmc-problem.md
-source_hash: "c498c549"
+source_hash: "b8beb152"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ W(C) = \sum_{i \in C} \lVert x_i - \bar x_C \rVert^2 , $$
 với $W(\emptyset) = 0$. **Tổng bình phương trong cụm** của một phân hoạch $\mathcal{C} = \{C_1, \dots, C_k\}$ thành nhiều nhất $k$ cụm là $W(\mathcal{C}) = W(C_1) + \dots + W(C_k)$. Với các tâm $M = (m_1, \dots, m_k)$ trong $\mathbb{R}^p$, ta cũng viết
 $$ W(\mathcal{C}, M) = \sum_{j=1}^{k} \sum_{i \in C_j} \lVert x_i - m_j \rVert^2 . $$
 **Bài toán k-means** tìm một phân hoạch thành nhiều nhất $k$ cụm có giá trị $W_k$ nhỏ nhất của $W(\mathcal{C})$.
+:::
+
+::: lean def:kmc-objective
 :::
 
 Ta cho phép các cụm rỗng để các nhãn $\ell_i \in \{1, \dots, k\}$ luôn cho một phân hoạch. Điều này không làm thay đổi $W_k$, vì tách một cụm không bao giờ làm tăng $W$, như ta sẽ thấy dưới đây.
@@ -30,6 +33,9 @@ Vậy $c = \bar y$ là điểm duy nhất tại đó tổng ở vế trái nhỏ
 Viết $y_i - c = (y_i - \bar y) + (\bar y - c)$ và khai triển bình phương:
 $$ \lVert y_i - c \rVert^2 = \lVert y_i - \bar y \rVert^2 + 2 (\bar y - c)^{\mathsf T} (y_i - \bar y) + \lVert \bar y - c \rVert^2 . $$
 Lấy tổng theo $i$. Các số hạng ở giữa cho $2 (\bar y - c)^{\mathsf T} \sum_i (y_i - \bar y) = 0$, vì $\sum_i y_i = m \bar y$. Đây chính là @eq:kmc-mean. Số hạng cuối của nó dương khi $c \ne \bar y$.
+:::
+
+::: lean prop:kmc-mean
 :::
 
 Đây là đẳng thức của phương sai, $E(Y - c)^2 = \operatorname{Var} Y + (EY - c)^2$, với phân phối đều trên các điểm. Nó có ba công dụng trong chương này.
@@ -53,6 +59,9 @@ $$ V_j = \{ x \in \mathbb{R}^p : \lVert x - m_j \rVert \le \lVert x - m_l \rVert
 $$ \varphi(M) = \sum_{i=1}^{n} \min_{1 \le j \le k} \lVert x_i - m_j \rVert^2 . $$ {#eq:kmc-phi}
 :::
 
+::: lean def:kmc-voronoi
+:::
+
 Bất đẳng thức $\lVert x - m_j \rVert^2 \le \lVert x - m_l \rVert^2$ được viết lại thành $2 (m_l - m_j)^{\mathsf T} x \le \lVert m_l \rVert^2 - \lVert m_j \rVert^2$. Khi $m_l \ne m_j$, đây là một nửa không gian đóng, giới hạn bởi siêu phẳng gồm các điểm cách đều $m_j$ và $m_l$. Vậy $V_j$ là giao của nhiều nhất $k - 1$ nửa không gian, một đa diện lồi. Trong mặt phẳng, biên của các ô nằm trên các đường trung trực của các cặp tâm, như trong @fig:kmc-voronoi.
 
 ::: figure fig:kmc-voronoi {fig=c5-kmc-voronoi width=0.8}
@@ -72,6 +81,9 @@ Với phần 1, so sánh các số hạng của từng điểm. Nếu $x_i$ nằ
 Với phần 2, cho $\mathcal{C}$ là một phân hoạch bất kỳ và cho $M$ chứa các trung bình của các cụm của nó, với một điểm bất kỳ cho cụm rỗng. Khi đó $W(\mathcal{C}) = W(\mathcal{C}, M) \ge \varphi(M)$ theo phần 1. Vậy với một phân hoạch tối ưu, $W_k \ge \varphi(M)$. Bây giờ cho $M$ là các tâm bất kỳ và $\mathcal{V}$ là phân hoạch Voronoi của chúng. Theo phần 1 và @prop:kmc-mean, áp dụng cho từng cụm,
 $$ \varphi(M) = W(\mathcal{V}, M) \ge W(\mathcal{V}) \ge W_k . $$
 Hai bất đẳng thức cùng nhau cho $\min_M \varphi(M) = W_k$, đạt tại các trung bình của một phân hoạch tối ưu.
+:::
+
+::: lean prop:kmc-voronoi
 :::
 
 Trong @fig:kmc-voronoi, các tâm không phải là trung bình của các ô của chúng, và dời chúng về các trung bình làm chi phí giảm từ 89.59 xuống 81.07. Các tâm mới có các ô mới, và một số điểm đổi ô. @sec:kmc-lloyd lặp lại hai bước này cho đến khi không còn gì thay đổi.

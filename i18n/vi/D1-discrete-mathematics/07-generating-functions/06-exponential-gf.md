@@ -1,16 +1,19 @@
 ---
 title: Hàm sinh mũ
 source: content/D1-discrete-mathematics/07-generating-functions/06-exponential-gf.md
-source_hash: "26176b06"
+source_hash: "bdc2a722"
 translator: agent
 reviewed_by: ""
 ---
 
-Tích của các hàm sinh thường đếm các cặp đối tượng có tổng các cỡ cho trước. Nhiều đối tượng của Chương 1 tới Chương 5 sống trên một tập nhãn, như $[n]$: hoán vị, hoán vị không điểm cố định, hàm và toàn ánh. Để dựng một đối tượng như vậy từ hai đối tượng nhỏ hơn, ta chia các nhãn thành hai tập và đặt một đối tượng lên mỗi tập. Số cách chia thêm một hệ số nhị thức vào số đếm, và một loại hàm sinh thứ hai hấp thụ hệ số đó.
+Tích của các hàm sinh thường đếm các cặp đối tượng có tổng các cỡ cho trước. Nhiều đối tượng của Chương 1 tới Chương 5 sống trên một tập nhãn, như $[n]$: hoán vị, hoán vị không điểm bất động, hàm và toàn ánh. Để dựng một đối tượng như vậy từ hai đối tượng nhỏ hơn, ta chia các nhãn thành hai tập và đặt một đối tượng lên mỗi tập. Số cách chia thêm một hệ số nhị thức vào số đếm, và một loại hàm sinh thứ hai hấp thụ hệ số đó.
 
 ::: definition def:exponential-generating-function (Hàm sinh mũ)
 **Hàm sinh mũ** của một dãy $(a_n)_{n \ge 0}$ là chuỗi lũy thừa hình thức
 $$ \hat{A}(x) = \sum_{n \ge 0} a_n \frac{x^n}{n!} = a_0 + a_1 x + a_2 \frac{x^2}{2} + a_3 \frac{x^3}{6} + \dots . $$
+:::
+
+::: lean def:exponential-generating-function
 :::
 
 Vậy $a_n$ bằng $n!$ nhân với hệ số của $x^n$. Vài ví dụ đầu tiên: dãy $1, 1, 1, \dots$ có hàm sinh mũ
@@ -44,14 +47,17 @@ Với mọi số $a$ và $b$, $E(ax) E(bx) = E((a + b) x)$. Đặc biệt $E(x) 
 Chuỗi $E(ax)$ là hàm sinh mũ của $a^n$. Theo @prop:gf-binomial-convolution, tích $E(ax)E(bx)$ là hàm sinh mũ của $\sum_k \binom{n}{k} a^k b^{n-k} = (a + b)^n$, theo định lý nhị thức (@prop:bin-expansion). Với $a = 1$ và $b = -1$, điều này cho $E(0 \cdot x) = 1$, và quy nạp theo $j$ cho $E(x)^j = E(jx)$.
 :::
 
+::: lean prop:gf-exp-add
+:::
+
 Với các số nguyên $j$, công thức cuối cũng có một chứng minh bằng đếm. Một hàm từ $[n]$ tới $[j]$ chia $[n]$ thành $j$ tập có nhãn $f^{-1}(1), \dots, f^{-1}(j)$, với một cấu trúc trên mỗi tập, nên $E(x)^j$ đếm các hàm, và có $j^n$ hàm như vậy theo @thm:count-functions.
 
-## Lại hoán vị không điểm cố định
+## Lại hoán vị không điểm bất động
 
-Một hoán vị $\sigma$ của $[n]$ chia $[n]$ thành hai tập: tập $S$ các điểm cố định của nó, và phần còn lại, trên đó $\sigma$ là một hoán vị không điểm cố định (@def:derangement). Ngược lại, một tập $S$ và một hoán vị không điểm cố định của $[n] \setminus S$ cho một hoán vị của $[n]$ có tập điểm cố định là $S$. @fig:gf-egf-derangements cho thấy phép chia này với một hoán vị của $[7]$.
+Một hoán vị $\sigma$ của $[n]$ chia $[n]$ thành hai tập: tập $S$ các điểm bất động của nó, và phần còn lại, trên đó $\sigma$ là một hoán vị không điểm bất động (@def:derangement). Ngược lại, một tập $S$ và một hoán vị không điểm bất động của $[n] \setminus S$ cho một hoán vị của $[n]$ có tập điểm bất động là $S$. @fig:gf-egf-derangements cho thấy phép chia này với một hoán vị của $[7]$.
 
 ::: figure fig:gf-egf-derangements {fig=d1-egf-derangements width=0.85}
-Một hoán vị của $[7]$ dưới dạng các mũi tên từ hàng trên xuống hàng dưới. Các điểm cố định của nó là 2 và 5, với các mũi tên màu xám. Trên năm số còn lại 1, 3, 4, 6 và 7, hoán vị là một hoán vị không điểm cố định.
+Một hoán vị của $[7]$ dưới dạng các mũi tên từ hàng trên xuống hàng dưới. Các điểm bất động của nó là 2 và 5, với các mũi tên màu xám. Trên năm số còn lại 1, 3, 4, 6 và 7, hoán vị là một hoán vị không điểm bất động.
 :::
 
 Trên một tập $S$ có một cấu trúc “mọi điểm đều cố định”, với hàm sinh mũ $E(x)$. Đặt $\hat{D}(x) = \sum D_n x^n/n!$. Theo @prop:gf-binomial-convolution,
@@ -71,6 +77,9 @@ $$ \sum_{n \ge 0} \operatorname{Sur}(n, k) \, \frac{x^n}{n!} = \bigl( E(x) - 1 \
 
 ::: proof
 Theo ý nghĩa đếm của tích $k$ hàm sinh mũ, hệ số của $x^n/n!$ trong $(E(x) - 1)^k$ là số cách chia $[n]$ thành $k$ tập có nhãn $S_1, \dots, S_k$, mỗi tập khác rỗng. Các cách chia này tương ứng với các toàn ánh $f$ lên $[k]$, qua $S_i = f^{-1}(i)$ (@def:surjection-count).
+:::
+
+::: lean prop:gf-surjection-egf
 :::
 
 Khai triển lũy thừa bằng định lý nhị thức, và dùng $E(x)^{k-j} = E((k-j)x)$:

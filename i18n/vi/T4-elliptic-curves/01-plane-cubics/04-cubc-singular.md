@@ -30,7 +30,7 @@ Trên $\mathbb{F}_3$, đạo hàm $f_x$ bằng 0 ở mọi nơi, $f_y = 0$ cho $
 
 ## Điểm nút và điểm lùi
 
-Hãy dời một điểm kỳ dị $R$ của một đường bậc ba phẳng về gốc tọa độ. Theo phép thử gradient, $f$ không có số hạng hằng và số hạng tuyến tính, nên $f = f_2 + f_3$ với $f_i$ thuần nhất bậc $i$. Một đường thẳng $y = mx$ cho $f(x, mx) = x^2(f_2(1, m) + x f_3(1, m))$, nên nó cắt $C$ tại $R$ ít nhất ba lần khi $f_2(1, m) = 0$, và đúng hai lần trong trường hợp ngược lại.
+Hãy dời một điểm kỳ dị $R$ của một đường bậc ba phẳng về gốc tọa độ. Theo phép thử gradient, $f$ không có hạng tử tự do và hạng tử tuyến tính, nên $f = f_2 + f_3$ với $f_i$ thuần nhất bậc $i$. Một đường thẳng $y = mx$ cho $f(x, mx) = x^2(f_2(1, m) + x f_3(1, m))$, nên nó cắt $C$ tại $R$ ít nhất ba lần khi $f_2(1, m) = 0$, và đúng hai lần trong trường hợp ngược lại.
 
 ::: definition def:cubc-node-cusp (Điểm nút và điểm lùi)
 Cho $R$ là một điểm kỳ dị của một đường bậc ba phẳng $C$, được dời về gốc tọa độ, với $f = f_2 + f_3$ như trên và $f_2 \neq 0$. Khi đó $R$ là một **điểm nút của đường bậc ba** nếu $f_2$ là tích của hai dạng tuyến tính trên $\overline{K}$ không tỉ lệ với nhau. Nó là một **điểm lùi của đường bậc ba** nếu $f_2$ là một hằng số nhân với bình phương của một dạng tuyến tính. Các nhân tử tuyến tính của $f_2$ cho các tiếp tuyến tại $R$.

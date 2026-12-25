@@ -1,0 +1,9 @@
+title: "Hàm điều hòa, martingale và các tiêu chuẩn Foster-Lyapunov"
+budget: 28
+concepts: [harmonic-function-chain, minimal-nonnegative-solution, superharmonic-function-chain, liouville-property-chain, drift-of-function, foster-lyapunov-criterion]
+figures: [p4-drift-opening, p4-drift-harmonic, p4-drift-minimal, p4-drift-supermartingale, p4-drift-test-function, p4-drift-zd, p4-drift-birth-death, p4-drift-foster, p4-drift-bound, p4-drift-map]
+sources: [foster1953, doob1953, polya1921, meyn2009, norris1997, durrett2019, mathlib2026]
+source: content/P4-stochastic-processes/03-harmonic-drift/chapter.yaml
+source_hash: "aa30587f"
+translator: agent
+reviewed_by: ""

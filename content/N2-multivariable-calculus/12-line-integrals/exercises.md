@@ -78,10 +78,10 @@ Use the function `Polyline` of `examples/N2/lineint`, which computes @eq:li-poly
 :::
 
 ::: exercise exr:li-flow-no-cycle {level=3}
-Let $U \subseteq \mathbb{R}^n$ be open, let $f \colon U \to \mathbb{R}$ be of class $C^1$, and let $\boldsymbol{\gamma} \colon [a, b] \to U$ be a flow line of $\nabla f$.
+Let $U \subseteq \mathbb{R}^n$ be open, let $f \colon U \to \mathbb{R}$ be of class $C^1$, and let $\boldsymbol{\gamma} \colon I \to U$ be a flow line of $\nabla f$ on an open interval $I$.
 
 1. Show that $\frac{d}{dt} f(\boldsymbol{\gamma}(t)) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2$. So $f$ grows along each flow line of its gradient.
-2. Suppose that $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$. Show that $\boldsymbol{\gamma}$ is constant.
+2. Suppose that $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ for two points $a < b$ of $I$. Show that $\boldsymbol{\gamma}$ is constant on $[a, b]$.
 3. The rotation field has closed flow lines, the circles about the origin. What does part 2 say about this field?
 :::
 
@@ -112,6 +112,9 @@ theorem gradient_theorem (f : ℝ × ℝ → ℝ) (γ : ℝ → ℝ × ℝ) (hf 
     ∫ t in a..b, fderiv ℝ f (γ t) (deriv γ t) = f (γ b) - f (γ a)
 ```
 The integrand `fderiv ℝ f (γ t) (deriv γ t)` is $\nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$.
+:::
+
+::: lean exr:li-gradient-lean
 :::
 
 ::: exercise exr:li-fta {level=4 source=gauss1799}

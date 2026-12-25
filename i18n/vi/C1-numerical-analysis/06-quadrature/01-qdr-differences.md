@@ -1,7 +1,7 @@
 ---
 title: Sai phân hữu hạn
 source: content/C1-numerical-analysis/06-quadrature/01-qdr-differences.md
-source_hash: "f2d4beee"
+source_hash: "972b6ac4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một chương trình cực tiểu hóa một hàm, hay giải $f(x) = 0$ bằng
 Cho $k \ge 1$, cho $j_0 < j_1 < \dots < j_r$ là các số nguyên và cho $c_0, \dots, c_r$ là các số thực. **Công thức sai phân hữu hạn** với khuôn $j_0, \dots, j_r$ và các hệ số $c_i$ xấp xỉ đạo hàm $f^{(k)}(x)$ bởi
 $$ D_h f(x) = \frac{1}{h^{k}} \sum_{i = 0}^{r} c_i \, f(x + j_i h) . $$
 Nó có bậc $p$ nếu $D_h f(x) - f^{(k)}(x) = O(h^{p})$ khi $h \to 0$ với mọi $f$ có đủ các đạo hàm liên tục.
+:::
+
+::: lean def:qdr-finite-difference
 :::
 
 Ba ví dụ cơ bản, cho đạo hàm cấp một và cấp hai, là
@@ -34,6 +37,9 @@ Cho $f$ thực trên một khoảng chứa $[x - h, x + h]$.
 1. Theo @thm:taylor-lagrange, $f(x + h) = f(x) + h f'(x) + \frac{h^{2}}{2} f''(\xi)$. Trừ $f(x)$ và chia cho $h$.
 2. Theo @thm:taylor-lagrange, $f(x \pm h) = f(x) \pm h f'(x) + \frac{h^{2}}{2} f''(x) \pm \frac{h^{3}}{6} f'''(\xi_\pm)$ với $\xi_+ \in (x, x + h)$ và $\xi_- \in (x - h, x)$. Hiệu của hai dòng, chia cho $2h$, là $f'(x) + \frac{h^{2}}{6} \cdot \frac{1}{2} (f'''(\xi_+) + f'''(\xi_-))$. Trung bình của hai giá trị của hàm liên tục $f'''$ là một giá trị $f'''(\xi)$ nằm giữa chúng, theo định lý giá trị trung gian.
 3. Cùng lập luận với thêm một số hạng: tổng của hai khai triển đến bậc 4 triệt tiêu các số hạng lẻ và để lại $2 f(x) + h^{2} f''(x) + \frac{h^{4}}{24} (f^{(4)}(\xi_+) + f^{(4)}(\xi_-))$.
+:::
+
+::: lean prop:qdr-central-error
 :::
 
 Vậy sai phân tiến có bậc 1 và hai sai phân trung tâm có bậc 2. Sai phân trung tâm tốn cùng hai giá trị của $f$ như sai phân tiến, và nhờ tính đối xứng, nó được thêm một bậc.
@@ -65,6 +71,9 @@ Cận này nhỏ nhất tại $h_* = (3 \varepsilon M_0/M_3)^{1/3}$, ở đó n�
 $\hat{D} - D_h = (f(x + h) \delta_+ - f(x - h) \delta_-)/(2h)$, có độ lớn không quá $2 \varepsilon M_0/(2h)$. Cộng thêm sai số chặt cụt của @prop:qdr-central-error. Đạo hàm của $g(h) = M_3 h^{2}/6 + \varepsilon M_0/h$ là $M_3 h/3 - \varepsilon M_0/h^{2}$, triệt tiêu tại $h_*$. Ở đó $M_3 h_*^{2}/6 = \frac{1}{2} \varepsilon M_0/h_*$, nên $g(h_*) = \frac{3}{2} \varepsilon M_0/h_*$.
 :::
 
+::: lean prop:qdr-best-step
+:::
+
 Với $e^{x}$ tại $1$, với $\varepsilon = u = 1.1 \cdot 10^{-16}$ và $M_0 = M_3 = e$, bước tốt nhất là $h_* = (3u)^{1/3} = 6.9 \cdot 10^{-6}$ và cận là $6.6 \cdot 10^{-11}$. Các sai số đo được tại $h = 10^{-5}$ và $10^{-6}$ là $5.9 \cdot 10^{-11}$ và $1.6 \cdot 10^{-10}$. Cùng lập luận cho sai phân tiến cho cận $M_2 h/2 + 2\varepsilon M_0/h$, với bước tốt nhất $2 (\varepsilon M_0/M_2)^{1/2}$ và sai số cỡ $\sqrt{\varepsilon}$. Trong độ chính xác kép, các quy tắc là: khoảng 8 chữ số với sai phân tiến và $h \approx \sqrt{u}$, và khoảng 10 chữ số với sai phân trung tâm và $h \approx u^{1/3}$. Một công thức bậc $p$ cho khoảng $u^{p/(p + 1)}$ với $h \approx u^{1/(p + 1)}$, nên bậc cao hơn có ích, nhưng không thể đạt độ chính xác đầy đủ.
 
 Một phản ví dụ: khi $f$ là dữ liệu đo có nhiễu tương đối $\varepsilon = 10^{-3}$, bước tốt nhất cho sai phân trung tâm chỉ cho khoảng $\varepsilon^{2/3} = 10^{-2}$, hai chữ số. Phép lấy đạo hàm khuếch đại nhiễu, và không cách chọn công thức nào chữa được điều này.
@@ -76,6 +85,9 @@ Nếu thủ tục tính $f$ cũng nhận các đối số phức thì có thể 
 ::: definition def:qdr-complex-step (Đạo hàm bước phức)
 Cho $f$ giải tích trong một đĩa quanh điểm thực $x$ và thực trên trục thực. Với $h > 0$ thực, **đạo hàm bước phức** là
 $$ D^{\mathrm{cs}}_h f(x) = \frac{\operatorname{Im} f(x + ih)}{h} . $$
+:::
+
+::: lean def:qdr-complex-step
 :::
 
 Chuỗi Taylor tại $x$ có các hệ số thực, nên

@@ -34,6 +34,9 @@ Find the signatures of the Hermitian forms on $\mathbb{C}^2$ with the matrices $
 Let $B$ be a nondegenerate symmetric or alternating form on a space $V$ of finite dimension, and let $W$ be a subspace. Prove that $\dim W + \dim W^\perp = \dim V$ and that $(W^\perp)^\perp = W$. Show that $V = W \oplus W^\perp$ exactly when $B$ restricted to $W$ is nondegenerate.
 :::
 
+::: lean exr:form-perp-dim
+:::
+
 ::: exercise exr:form-quadratic-polynomial {level=2}
 Prove that a map $Q : F^n \to F$ is a quadratic form in the sense of @def:form-quadratic-field exactly when $Q(x) = \sum_{i \le j} c_{ij}x_ix_j$ for some numbers $c_{ij}$ in $F$. Your proof should work in characteristic 2 too. Express $c_{ij}$ through $Q$ and $B_Q$.
 :::
@@ -64,6 +67,9 @@ Let $A$ be a real symmetric $n \times n$ matrix with $\det A \neq 0$. Prove that
 
 ::: exercise exr:form-odd-skew {level=3 lean=true}
 Let $F$ be a field with $1 + 1 \neq 0$, and let $A$ be an $n \times n$ matrix over $F$ with $A^{\mathsf T} = -A$ and $n$ odd. Prove that $\det A = 0$ without @thm:form-symplectic-basis. Show that the claim fails over $\mathbb{F}_2$, and explain why @thm:form-symplectic-basis still gives $\det A = 0$ there for alternating $A$.
+:::
+
+::: lean exr:form-odd-skew
 :::
 
 ::: exercise exr:form-trace-signature {level=3}

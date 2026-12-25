@@ -26,7 +26,7 @@ Compared with the saddle point bound, the estimate divides by $\sqrt{2 \pi b(r_n
 
 The prediction holds when the peak is narrow and the rest of the circle contributes little. W. K. Hayman found the conditions in 1956 [@hayman1956].
 
-::: theorem thm:acf-saddle-point (Hayman's saddle point theorem)
+::: theorem thm:acf-saddle-point (Hayman's saddle point theorem) {lean="none: Hayman's theorem, long"}
 Let $A(z) = \sum a_k z^k$ have the radius $R$ with $0 < R \le \infty$ and $A(r) > 0$ for $r$ near $R$. Suppose that there is a function $\delta(r)$ with $0 < \delta(r) < \pi$ such that, as $r \to R$:
 
 1. $b(r) \to \infty$;

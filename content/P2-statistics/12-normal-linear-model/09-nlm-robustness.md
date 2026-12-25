@@ -10,7 +10,7 @@ The theorem of Gauss and Markov and the moments of @thm:ols-moments need only th
 
 For large samples the exact law comes back as a limit. The estimator $\hat{\boldsymbol{\beta}} - \boldsymbol{\beta} = G X^{\mathsf T}\boldsymbol{\varepsilon}$ is a weighted sum of the independent errors, and a central limit theorem makes it close to normal when no single weight dominates. The weights are measured by the [[hat-value|hat values]] $h_{ii}$.
 
-::: proposition prop:nlm-large-sample (The F test in large samples)
+::: proposition prop:nlm-large-sample (The F test in large samples) {lean="none: needs the central limit theorem for triangular arrays in several dimensions; Mathlib does not have it"}
 Let the errors be independent and identically distributed with mean 0 and a finite variance $\sigma^2$, and let the design change with $n$ so that $\max_i h_{ii} \to 0$ as $n \to \infty$, with $p$ and $C$ fixed. Then under $H_0 : C\boldsymbol{\beta} = \mathbf{0}$, the statistic $qF$ converges in law to $\chi^2(q)$, and the $F$ test of the level $\alpha$ has a rejection probability that tends to $\alpha$.
 :::
 
@@ -35,6 +35,9 @@ $$ E\hat V = G\Big(\sum_{i=1}^n E(e_i^2)\,\mathbf{x}_i\mathbf{x}_i^{\mathsf T}\B
 ::: proof
 1. Since $(I - H)X = 0$, $\mathbf{e} = (I - H)\boldsymbol{\varepsilon}$, so $e_i = \sum_j(\delta_{ij} - h_{ij})\varepsilon_j$, where $\delta_{ij}$ is 1 for $i = j$ and 0 otherwise. The $\varepsilon_j$ are independent with mean 0, so $E\,e_i^2 = \sum_j(\delta_{ij} - h_{ij})^2\sigma_j^2$, which is the formula. With equal variances it is $\sigma^2(1 - 2h_{ii} + \sum_j h_{ij}^2) = \sigma^2(1 - h_{ii})$, because $\sum_j h_{ij}^2 = (H^2)_{ii} = h_{ii}$.
 2. The matrix $\hat V$ is linear in the numbers $e_i^2$, with fixed matrix coefficients. Take the mean of each term.
+:::
+
+::: lean prop:nlm-sandwich
 :::
 
 When all the $h_{ij}$ are small, $E\,e_i^2$ is close to $\sigma_i^2$, and $\hat V$ is close to the truth on average. Under the conditions of @prop:nlm-large-sample with unequal but bounded variances, the intervals $\hat\beta_j \pm z_{\alpha/2}\sqrt{\hat V_{jj}}$ have the coverage close to $1 - \alpha$ for large $n$, whatever the pattern of the variances. Halbert White proved a result of this kind in 1980 and gave with it a test for unequal variances [@white1980].

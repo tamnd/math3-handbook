@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.11pt" height="151.66pt" viewBox="0 0 371.11 151.66">
 <!-- figure n4-foe-bernoulli from figs/N4/n4-foe-bernoulli.py, function bernoulli; fig:foe-bernoulli -->
-<metadata id="m3-figure">{"name": "n4-foe-bernoulli", "source": "figs/N4/n4-foe-bernoulli.py", "function": "bernoulli", "labels": ["fig:foe-bernoulli"], "sha256": "4ca95836ed6d86375e71955d70e0f9da9af6a77070c856b5bd722e0ea7165fdf", "alt": "Two panels. On the left, five curves of the linear equation: all approach the dashed line w = t - 1, two of them cross zero. On the right, the five curves y = 1/w of the Bernoulli equation. Three start above zero and decay toward zero. Two start below zero and fall to minus infinity at about t = 0.77 and t = 1."}</metadata>
+<metadata id="m3-figure">{"name": "n4-foe-bernoulli", "source": "figs/N4/n4-foe-bernoulli.py", "function": "bernoulli", "labels": ["fig:foe-bernoulli"], "sha256": "f39a7ccef048d6989c4d3a811f166b059dcd67f6aef2717c66baf0c18a4d306b", "alt": "Two panels. On the left, five curves of the linear equation: the lowest is the line w = t - 1 itself, the other four approach it, and two of the five cross zero. On the right, the five curves y = 1/w of the Bernoulli equation. Three start above zero and decay toward zero. Two start below zero and fall to minus infinity at about t = 0.77 and t = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

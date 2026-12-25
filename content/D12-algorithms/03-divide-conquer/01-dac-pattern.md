@@ -16,6 +16,9 @@ with $T(n) = \Theta(1)$ for the small sizes. A tree shows where the cost of the 
 The **recursion tree** of the recurrence above, for the size $n$, is a rooted tree whose nodes are labelled by sizes. The root has the size $n$. A node of size $m$ that is not small has one child of each size $m_1, \dots, m_a$ of the calls on $m$, and a node of a small size is a leaf. The cost of a node of size $m$ is $f(m)$, and the cost of a leaf is $T(m)$.
 :::
 
+::: lean def:dac-recursion-tree
+:::
+
 By [[strong-induction|strong induction]] on $n$, $T(n)$ is the sum of the costs of all the nodes of the tree. The tree of the root is the root with the trees of its children below it, and the costs add up as the recurrence does. The sum is best taken level by level. Level $j$ holds the nodes at depth $j$, and the level sum is the sum of the costs of these nodes.
 
 For $T(n) = aT(n/b) + f(n)$ and $n = b^k$, level $j$ has $a^j$ nodes of size $n/b^j$ for $j < k$, and level $k$ has $a^k$ leaves. The level sums are $a^j f(n/b^j)$ and $a^k T(1)$. For the recurrence $T(n) = 3T(n/2) + n$ of @fig:dac-opening, the level sum is $3^j \cdot n/2^j = (\frac32)^j n$. The level sums form a [[geometric-series|geometric sum]] with the ratio $\frac32$, so the last level dominates, and $T(n) = \Theta(3^k) = \Theta(n^{\log_2 3})$.
@@ -62,7 +65,7 @@ func CountInversions(a []int) int {
 }
 ```
 
-::: proposition prop:dac-inversions (Inversions by merge sort)
+::: proposition prop:dac-inversions (Inversions by merge sort) {lean="none: this library has not stated merge sort with a count of the inversions as a program with a count of its steps"}
 @alg:dac-count-inversions returns the number of inversions of its input and sorts it in $O(n \log n)$ steps.
 :::
 

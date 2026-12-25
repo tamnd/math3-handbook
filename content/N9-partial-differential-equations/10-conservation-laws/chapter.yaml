@@ -1,0 +1,5 @@
+title: "Conservation laws, shocks and entropy solutions"
+budget: 35
+concepts: [scalar-conservation-law, burgers-equation, integral-solution, rankine-hugoniot-condition, rarefaction-wave, entropy-condition, shock-wave, entropy-solution, lax-oleinik-formula, riemann-problem, cole-hopf-transformation, godunov-scheme]
+figures: [n9-pcs-opening, n9-pcs-jump, n9-pcs-fan, n9-pcs-entropy, n9-pcs-lax-oleinik, n9-pcs-box, n9-pcs-merge, n9-pcs-n-wave, n9-pcs-viscous, n9-pcs-godunov]
+sources: [stokes1848, riemann1860, rankine1870, hugoniot1887, burgers1948, hopf1950, cole1951, lighthillwhitham1955, richards1956, lax1957, oleinik1957, godunov1959, kruzkov1970, leveque1992, leveque2002, evans2010, dafermos2016, mathlib2026]

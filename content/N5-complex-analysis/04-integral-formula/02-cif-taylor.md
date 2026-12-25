@@ -54,6 +54,9 @@ $$ \frac{F(z + h) - F(z)}{h} = \frac{1}{2\pi i} \oint_{C(a, r)} \frac{f(\zeta)}{
 As $h \to 0$ the integrand converges uniformly on the circle to $f(\zeta)/(\zeta - z)^2$, since $|\zeta - z|$ stays at least $r - |z - a| > 0$. So $f'(z)$ is the integral with the square, by @prop:cint-uniform-limit. The same step, applied to the integral with the power $n + 1$, gives the next derivative with the factor $n + 1$, and induction on $n$ completes the proof.
 :::
 
+::: lean thm:cif-derivative-formula
+:::
+
 The formula can be read in two ways. It computes derivatives from values on a circle, and it computes integrals from derivatives. For example,
 $$ \oint_{|\zeta| = 1} \frac{e^{\zeta}}{\zeta^3} \, d\zeta = \frac{2\pi i}{2!} \, \frac{d^2}{d\zeta^2} e^\zeta \Big|_{\zeta = 0} = \pi i , \qquad \oint_{|\zeta| = 2} \frac{\sin \zeta}{(\zeta - 1)^2} \, d\zeta = 2\pi i \cos 1 . $$
 

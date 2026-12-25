@@ -1,0 +1,5 @@
+title: Jacobi fields and conjugate points
+budget: 29
+concepts: [jacobi-field, riemannian-jacobi-equation, conjugate-point-geodesic, conjugate-locus, radial-curvature-equation, riemannian-volume-density-polar, cartan-local-isometry-theorem, focal-point]
+figures: [g8-jac-opening, g8-jac-variation, g8-jac-dexp, g8-jac-conjugate, g8-jac-cylinder, g8-jac-growth, g8-jac-density, g8-jac-cpn, g8-jac-focal]
+sources: [jacobi1866, cartan1928, ambrose1956, milnor1963, itohkiyohara2004, itohkiyohara2021, docarmo1992, gallot2004, lee2018, mathlib2026]

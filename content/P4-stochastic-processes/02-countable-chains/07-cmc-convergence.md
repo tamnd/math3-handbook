@@ -2,18 +2,18 @@
 title: Convergence to equilibrium
 ---
 
-The ergodic theorem is about averages along one path. The convergence theorem is about the law of $X_n$ at one large time. P1 proved it for finite chains by coupling (P1, @thm:markov-convergence). The same coupling works on a countable set. The new point is that the coupled pair must meet, and on an infinite set this needs positive recurrence.
+The ergodic theorem is about averages along one path. The convergence theorem is about the law of $X_n$ at one large time. P1 proved it for finite chains by coupling (@thm:markov-convergence). The same coupling works on a countable set. The new point is that the coupled pair must meet, and on an infinite set this needs positive recurrence.
 
 ## The product chain
 
-::: lemma lem:cmc-product-chain (The product chain)
+::: lemma lem:cmc-product-chain (The product chain) {lean="none: the proof needs that the return times of an aperiodic state contain all large times, a long number theory argument that is not in Lean yet"}
 Let $P$ be irreducible and aperiodic on $S$, and let
 $$ \tilde P\big((x, y), (x', y')\big) = P(x, x') \, P(y, y') $$
 on $S \times S$. Then $\tilde P$ is irreducible and aperiodic. If $\pi$ is a stationary law of $P$, then $\pi \otimes \pi$, with $(\pi \otimes \pi)(x, y) = \pi(x) \pi(y)$, is a stationary law of $\tilde P$.
 :::
 
 ::: proof
-Fix $x$, $x'$, $y$ and $y'$. The set $\{n \ge 1 : P^n(x', x') > 0\}$ is closed under addition, and its greatest common divisor is $1$. By P1, @lem:markov-aperiodic-power it contains every $n \ge n_0$, for some $n_0$. Choose $r$ with $P^r(x, x') > 0$. Then $P^{r+n}(x, x') \ge P^r(x, x') P^n(x', x') > 0$ for $n \ge n_0$. So $P^m(x, x') > 0$ for all large $m$, and in the same way $P^m(y, y') > 0$ for all large $m$. Since $\tilde P^m((x, y), (x', y')) = P^m(x, x') P^m(y, y')$, this is positive for all large $m$. So $\tilde P$ is irreducible, and its return times to a state include all large $m$, so it is aperiodic. Finally
+Fix $x$, $x'$, $y$ and $y'$. The set $\{n \ge 1 : P^n(x', x') > 0\}$ is closed under addition, and its greatest common divisor is $1$. By @lem:markov-aperiodic-power it contains every $n \ge n_0$, for some $n_0$. Choose $r$ with $P^r(x, x') > 0$. Then $P^{r+n}(x, x') \ge P^r(x, x') P^n(x', x') > 0$ for $n \ge n_0$. So $P^m(x, x') > 0$ for all large $m$, and in the same way $P^m(y, y') > 0$ for all large $m$. Since $\tilde P^m((x, y), (x', y')) = P^m(x, x') P^m(y, y')$, this is positive for all large $m$. So $\tilde P$ is irreducible, and its return times to a state include all large $m$, so it is aperiodic. Finally
 $$ \sum_{x, y} \pi(x) \pi(y) P(x, x') P(y, y') = \pi(x') \pi(y') . $$
 :::
 
@@ -21,7 +21,7 @@ Under $\tilde P$ the two coordinates are independent chains with the matrix $P$.
 
 ## The convergence theorem
 
-::: theorem thm:cmc-convergence (Convergence to equilibrium)
+::: theorem thm:cmc-convergence (Convergence to equilibrium) {lean="none: the convergence theorem needs recurrence theory and coupling for chains, which Mathlib does not have"}
 Let $P$ be irreducible, aperiodic and positive recurrent, with the stationary law $\pi$. Then for each initial law $\mu$,
 $$ d_{TV}(\mu P^n, \pi) \to 0 \quad \text{as } n \to \infty . $$ {#eq:cmc-convergence}
 In particular $P^n(x, y) \to \pi(y)$ for all $x, y \in S$.
@@ -30,7 +30,7 @@ In particular $P^n(x, y) \to \pi(y)$ for all $x, y \in S$.
 ::: proof
 Let $(X_n, Y_n)$ be the chain with the matrix $\tilde P$ of @lem:cmc-product-chain and the initial law $\mu \otimes \pi$. Then $X$ is a chain with the matrix $P$ from $\mu$, and $Y$ is a chain with the matrix $P$ from $\pi$, so $Y_n$ has the law $\pi$ for each $n$. By the lemma, $\tilde P$ is irreducible with a stationary law, so it is positive recurrent by @thm:cmc-positive-recurrence. Let $T$ be the first time $n$ with $X_n = Y_n$. It is at most the hitting time of the state $(b, b)$ for a fixed $b$, which is finite almost surely by @prop:cmc-recurrent-closed. So $T < \infty$ almost surely.
 
-Let $Z_n = X_n$ for $n < T$ and $Z_n = Y_n$ for $n \ge T$. By the strong Markov property of the pair at $T$ (P3, @thm:mkv-strong-markov), the processes $(X_{T+k})_{k \ge 0}$ and $(Y_{T+k})_{k \ge 0}$ are, given $\mathcal{F}_T$, chains with the matrix $P$ from the same state $X_T = Y_T$. So switching from $X$ to $Y$ at the time $T$ does not change the law, and $Z$ is a chain with the matrix $P$ from $\mu$. In particular $Z_n$ has the law $\mu P^n$. Since $Z_n = Y_n$ on $\{T \le n\}$, the coupling inequality (P1, @lem:coupling-inequality) gives
+Let $Z_n = X_n$ for $n < T$ and $Z_n = Y_n$ for $n \ge T$. By the strong Markov property of the pair at $T$ (@thm:mkv-strong-markov), the processes $(X_{T+k})_{k \ge 0}$ and $(Y_{T+k})_{k \ge 0}$ are, given $\mathcal{F}_T$, chains with the matrix $P$ from the same state $X_T = Y_T$. So switching from $X$ to $Y$ at the time $T$ does not change the law, and $Z$ is a chain with the matrix $P$ from $\mu$. In particular $Z_n$ has the law $\mu P^n$. Since $Z_n = Y_n$ on $\{T \le n\}$, the coupling inequality (@lem:coupling-inequality) gives
 $$ d_{TV}(\mu P^n, \pi) \le \mathbb{P}(Z_n \ne Y_n) \le \mathbb{P}(T > n) \to 0 . $$
 With $\mu = \delta_x$, $|P^n(x, y) - \pi(y)| \le d_{TV}(\delta_x P^n, \pi)$.
 :::
@@ -51,9 +51,9 @@ So the chance of rain three days after a wet day is $P^3(1, 1) \approx 0.2424$, 
 
 ## Periodic chains
 
-A periodic chain does not converge, but it converges along the multiples of its period. P1 showed that the states of an irreducible chain all have the same period (P1, @prop:markov-period-class).
+A periodic chain does not converge, but it converges along the multiples of its period. P1 showed that the states of an irreducible chain all have the same period (@prop:markov-period-class).
 
-::: proposition prop:cmc-cyclic (Cyclic classes)
+::: proposition prop:cmc-cyclic (Cyclic classes) {lean="none: the proof rests on the convergence to equilibrium for Markov chains, which is not in Lean yet"}
 Let $P$ be irreducible with the period $d$. Then $S$ is the disjoint union of sets $C_0, \ldots, C_{d-1}$ such that $P(y, z) > 0$ only if $y \in C_r$ and $z \in C_{r+1}$ for some $r$, with $C_d = C_0$. If $P$ is positive recurrent with the stationary law $\pi$, then $\pi(C_r) = 1/d$ for each $r$, and for $y \in C_r$ and $z \in C_s$,
 $$ P^{nd + j}(y, z) \to d \, \pi(z) \quad \text{as } n \to \infty , $$ {#eq:cmc-cyclic}
 where $j \in \{0, \ldots, d - 1\}$ and $j \equiv s - r$ modulo $d$. For the other residues of the time modulo $d$, $P^n(y, z) = 0$.

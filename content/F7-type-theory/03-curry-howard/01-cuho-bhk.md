@@ -19,6 +19,9 @@ The **BHK interpretation** says what a proof of a formula is, by induction on th
 A proof of an atomic formula is left open; it depends on what the atom says. Since $\neg A$ is $A \to \bot$, a proof of $\neg A$ is a method that turns each proof of $A$ into a proof of $\bot$, and so shows that $A$ has no proof.
 :::
 
+::: lean def:cuho-bhk
+:::
+
 The word "method" in clause 3 is not made precise, so the definition is a guide and not a mathematical definition of the kind that F2 gives for truth. The rest of the chapter makes it precise in one way. A method is a typed λ-term, and a proof of $A \wedge B$ is a pair $\langle M, N \rangle$. A proof of $A \vee B$ is a term $\operatorname{inl}_B M$ or $\operatorname{inr}_A N$ that carries the information which side holds. These terms are defined in @sec:cuho-correspondence.
 
 ## Some formulas under the reading

@@ -6,7 +6,7 @@ Rédei's theorem says that every orientation of $K_n$ has a directed path with $
 
 ## The Gallai-Roy theorem
 
-::: theorem thm:dig-gallai-roy (The Gallai-Roy theorem)
+::: theorem thm:dig-gallai-roy (The Gallai-Roy theorem) {lean="none: the Digraph library of Mathlib has no directed paths; the proof is long"}
 For every graph $G$,
 $$ \chi(G) = 1 + \min_{D} \ell(D) , $$
 where $D$ runs over all orientations of $G$. So every orientation of $G$ has a directed path with $\chi(G)$ vertices, and some orientation has no longer one.
@@ -22,7 +22,7 @@ In $D_A$ every directed walk is a path, since a walk that repeats a vertex conta
 
 B. Roy in 1967 and T. Gallai in 1968 found the theorem independently [@roy1967; @gallai1968]. @fig:dig-gallai-roy shows the easy half on a wheel. For $K_n$ the theorem gives Rédei's theorem once more.
 
-::: corollary cor:dig-redei-again (Rédei's theorem again)
+::: corollary cor:dig-redei-again (Rédei's theorem again) {lean="none: rests on the Gallai-Roy theorem"}
 Every tournament on $n$ vertices has a Hamiltonian path.
 :::
 
@@ -40,7 +40,7 @@ The theorem is a minimax formula, but it gives no fast way to compute $\chi(G)$,
 
 The orientation from a coloring in the proof is acyclic. Conversely, an acyclic orientation $D$ gives the coloring $c$ of the proof with $A$ the set of all arcs. Chapter 5 stated Stanley's theorem (@thm:vcol-stanley): the number $a(G)$ of acyclic orientations of a graph $G$ on $n$ vertices is $(-1)^n P(G, -1)$. We can now prove it. Recall that $G/e$ merges the two ends of $e$, and keeps one edge where two edges become parallel.
 
-::: proposition prop:dig-acyclic-recursion (Acyclic orientations by deletion and contraction)
+::: proposition prop:dig-acyclic-recursion (Acyclic orientations by deletion and contraction) {lean="none: needs acyclic orientations and edge contraction, which Mathlib does not have"}
 For every edge $e$ of a graph $G$, $a(G) = a(G - e) + a(G / e)$.
 :::
 

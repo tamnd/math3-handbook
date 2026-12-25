@@ -14,6 +14,9 @@ Let $A$ be a ring.
 3. The maps $I \mapsto V(I)$ and $Y \mapsto I(Y)$ are inverse bijections between the radical ideals of $A$ and the closed subsets of $\operatorname{Spec} A$. Both reverse inclusions.
 :::
 
+::: lean thm:prsp-correspondence
+:::
+
 Part 1 is @cor:prsp-radical-primes in new words, since $I(V(I))$ is the intersection of the primes that contain $I$. The proof of parts 2 and 3 is @exr:prsp-correspondence. Part 3 says that a radical ideal is fixed by the points where it vanishes, and a closed set by the elements that vanish on it. @fig:prsp-correspondence shows five radical ideals of $k[x, y]$ and their closed sets.
 
 ::: figure fig:prsp-correspondence {fig=a7-prsp-correspondence width=0.95}
@@ -38,6 +41,9 @@ The converse runs through the idempotents (A4, @def:rng-idempotent). A ring with
 
 ::: proposition prop:prsp-idempotents (Idempotents and the pieces of the spectrum)
 Let $A$ be a ring. The map $e \mapsto V(1 - e)$ is a bijection from the idempotents of $A$ to the subsets of $\operatorname{Spec} A$ that are both open and closed. So for $A \neq 0$, $\operatorname{Spec} A$ is connected, that is, it is not the union of two disjoint nonempty closed sets, exactly when $0$ and $1$ are the only idempotents of $A$.
+:::
+
+::: lean prop:prsp-idempotents
 :::
 
 The set $V(1 - e)$ is the set $D(e)$, since a prime contains exactly one of $e$ and $1 - e$. So it is open and closed. The proof that every open and closed set arises once is @exr:prsp-idempotents. Its main step uses the Chinese remainder theorem (A4, @thm:rcrt-crt).

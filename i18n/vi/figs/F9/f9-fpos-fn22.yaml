@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-fpos-fn22.py in Vietnamese.
+alt:
+  f9-fpos-fn22: "Chín ô trong ba hàng. Hàng trên: điều kiện rỗng. Hàng giữa: các điều kiện 0 chấm, chấm 0, chấm 1 và 1 chấm. Hàng dưới: 00, 01, 10 và 11. Các đoạn thẳng đi từ ô trên cùng đến mỗi ô ở hàng giữa, và từ mỗi ô ở hàng giữa đến hai điều kiện bên dưới mở rộng nó. Các ô 0 chấm, 10 và 11 được tô màu."

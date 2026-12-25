@@ -1,0 +1,12 @@
+key: lorentz1950
+type: article
+authors: [G. G. Lorentz]
+title: Some new functional spaces
+journal: Annals of Mathematics. Second Series
+volume: 51
+number: 1
+year: 1950
+pages: 37-55
+doi: 10.2307/1969496
+open: false
+note: Introduces function spaces whose norms are weighted integrals of the decreasing rearrangement, now called Lorentz spaces. zbMATH 3054323.

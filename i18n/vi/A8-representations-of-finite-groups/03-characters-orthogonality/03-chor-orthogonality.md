@@ -1,7 +1,7 @@
 ---
 title: "Các hệ thức trực giao"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/03-chor-orthogonality.md
-source_hash: "1ccf8801"
+source_hash: "fa703a9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Các đặc trưng bất khả quy của $S_3$ là $1$, $\operatorname{sgn}$ và
 ::: definition def:chor-inner-product (Tích trong của các hàm lớp)
 **Tích trong của các đặc trưng**, và tổng quát hơn của các hàm lớp $\varphi, \psi \in \mathcal{C}(G)$, là
 $$ \langle \varphi, \psi \rangle = \frac{1}{|G|}\sum_{g \in G}\varphi(g)\overline{\psi(g)}. $$
+:::
+
+::: lean def:chor-inner-product
 :::
 
 Đây là một tích trong Hermite trên $\mathcal{C}(G)$, vì $\langle \varphi, \varphi \rangle = \frac{1}{|G|}\sum_g |\varphi(g)|^2 > 0$ với $\varphi \ne 0$. Nó tuyến tính theo biến thứ nhất và tuyến tính liên hợp theo biến thứ hai. A2, @def:cip-hermitian-inner-product, đặt biến tuyến tính ở vị trí thứ hai, nên $\langle \varphi, \psi \rangle$ ở đây là $\langle \psi, \varphi \rangle$ ở đó. Với các lớp $C_1, \dots, C_r$ và $\varphi(C)$ là giá trị trên $C$,
@@ -39,6 +42,9 @@ $$ \frac{1}{|G|}\sum_{g}\rho(g)_{ik}\,\rho(g^{-1})_{jl} = \frac{\delta_{kj}\delt
 Đặt $k = i$ và $l = j$, rồi cộng theo $i$ và $j$. Vế trái trở thành $\langle \chi, \chi \rangle$, và vế phải trở thành $\sum_{i, j}\delta_{ij}/n = n/n = 1$.
 :::
 
+::: lean thm:chor-orthogonality
+:::
+
 Chứng minh cho nhiều hơn định lý: chính các hệ số của ma trận cũng trực giao với nhau. @fig:chor-orthogonality kiểm tra định lý cho $S_3$. Chuẩn của đặc trưng của mặt phẳng là $\frac{1}{6}(1 \cdot 4 + 3 \cdot 0 + 2 \cdot 1) = 1$.
 
 ::: figure fig:chor-orthogonality {fig=a8-chor-orthogonality width=0.95}
@@ -57,9 +63,12 @@ Với các biểu diễn $V$ và $W$ của $G$, $\dim \operatorname{Hom}_G(V, W)
 Với một biểu diễn $U$ có các ma trận $\tau(g)$, đặt $p = \frac{1}{|G|}\sum_g \tau(g)$. Khi đó $\tau(h)p = p$ với mỗi $h$, nên $p$ biến $U$ vào $U^G$, và $p$ giữ nguyên mỗi vectơ của $U^G$. Vậy $p$ là một phép chiếu lên $U^G$, và $\dim U^G = \operatorname{tr}p = \frac{1}{|G|}\sum_g \chi_U(g)$, đó là công thức của Chương 2. Theo @thm:rgal-hom-invariants, $\operatorname{Hom}_G(V, W) = \operatorname{Hom}(V, W)^G$. Theo @prop:chor-constructions, đặc trưng của $\operatorname{Hom}(V, W)$ là $\overline{\chi_V}\chi_W$. Vậy $\dim \operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_g \chi_W(g)\overline{\chi_V(g)} = \langle \chi_W, \chi_V \rangle$. Đây là một số thực, nên nó bằng liên hợp phức của nó là $\langle \chi_V, \chi_W \rangle$.
 :::
 
+::: lean prop:chor-hom-dim
+:::
+
 Theo định lý Maschke (Chương 2), mỗi biểu diễn $V$ là tổng trực tiếp của các biểu diễn bất khả quy. Cho $W_1, \dots, W_k$ là các biểu diễn bất khả quy đôi một không tương đương, với các đặc trưng $\chi_1, \dots, \chi_k$, và giả sử $V \cong W_1^{a_1} \oplus \dots \oplus W_k^{a_k}$. Khi đó $\chi_V = a_1\chi_1 + \dots + a_k\chi_k$ theo @prop:chor-constructions.
 
-::: corollary cor:chor-multiplicity (Bội từ đặc trưng)
+::: corollary cor:chor-multiplicity (Bội từ đặc trưng) {lean="none: chứng minh cần việc phân tích một biểu diễn thành các biểu diễn bất khả quy và việc đặc trưng xác định biểu diễn, phần này được để lại cho một lượt sau"}
 Trong phân tích này, $a_i = \langle \chi_V, \chi_i \rangle$. Vậy số các hạng tử tương đương với một biểu diễn bất khả quy $W$ là $\langle \chi_V, \chi_W \rangle$, trong mọi phân tích của $V$.
 :::
 
@@ -69,7 +78,7 @@ Theo @thm:chor-orthogonality, $\langle \chi_V, \chi_i \rangle = \sum_j a_j\langl
 
 Số này là bội của $W$ trong $V$, như trong A6, @prop:ssm-isotypic. Ở đây nó đến từ một tổng duy nhất trên $G$.
 
-::: corollary cor:chor-determines (Đặc trưng xác định biểu diễn)
+::: corollary cor:chor-determines (Đặc trưng xác định biểu diễn) {lean="none: chứng minh cần việc phân tích một biểu diễn thành các biểu diễn bất khả quy và việc đặc trưng xác định biểu diễn, phần này được để lại cho một lượt sau"}
 Hai biểu diễn của $G$ có cùng đặc trưng thì tương đương.
 :::
 
@@ -85,6 +94,9 @@ Một biểu diễn $V \ne 0$ là bất khả quy đúng khi $\langle \chi_V, \c
 
 ::: proof
 Với phân tích ở trên, $\langle \chi_V, \chi_V \rangle = \sum_{i, j}a_ia_j\langle \chi_i, \chi_j \rangle = a_1^2 + \dots + a_k^2$. Các $a_i$ là số nguyên không âm, không phải tất cả đều bằng $0$. Tổng bằng $1$ đúng khi một $a_i$ bằng $1$ và các số còn lại bằng $0$, tức là khi $V$ bất khả quy.
+:::
+
+::: lean thm:chor-irreducibility
 :::
 
 Mặt phẳng của hình vuông có đặc trưng $2, -2, 0, 0, 0$ trên các lớp $1$, $r^2$, $\{r, r^3\}$, $\{s, sr^2\}$ và $\{sr, sr^3\}$ của $D_4$, với các cỡ $1, 1, 2, 2, 2$. Chuẩn của nó là $\frac{1}{8}(4 + 4) = 1$, nên nó bất khả quy. Đặc trưng chuẩn của $S_4$ có chuẩn $\frac{1}{24}(9 + 6 \cdot 1 + 3 \cdot 1 + 0 + 6 \cdot 1) = 1$, nên nó cũng bất khả quy. Nói chung, chuẩn bằng $2$ nghĩa là có hai hạng tử không tương đương, và chuẩn bằng $4$ nghĩa là có bốn hạng tử bất khả quy đôi một không tương đương, hoặc một hạng tử bất khả quy xuất hiện hai lần.

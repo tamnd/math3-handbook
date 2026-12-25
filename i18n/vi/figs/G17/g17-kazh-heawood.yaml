@@ -1,0 +1,3 @@
+# The alt text of figs/G17/g17-kazh-heawood.py in Vietnamese.
+alt:
+  g17-kazh-heawood: "Mười bốn đỉnh trên một đường tròn, xen kẽ một chấm đặc cho một điểm và một vòng tròn nhỏ cho một đường thẳng, với các nhãn từ x_0 đến x_6 và các nghịch đảo của chúng. Các đỉnh cạnh nhau trên đường tròn được nối với nhau, và mỗi đỉnh có thêm một cạnh đi qua phía trong. Ba cạnh đậm nối nghịch đảo của x_0 với x_1, nghịch đảo của x_1 với x_3 và nghịch đảo của x_3 với x_0."

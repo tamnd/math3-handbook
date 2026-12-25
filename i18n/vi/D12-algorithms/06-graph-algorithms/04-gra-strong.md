@@ -1,7 +1,7 @@
 ---
 title: "Thành phần liên thông mạnh"
 source: content/D12-algorithms/06-graph-algorithms/04-gra-strong.md
-source_hash: "477fe66c"
+source_hash: "5130039e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong ví dụ xuyên suốt của @sec:gra-dfs, các đỉnh $a, b, c$ tới đ
 
 ::: definition def:gra-strong-component (Thành phần liên thông mạnh)
 Hai đỉnh $u$ và $v$ của một đồ thị có hướng là tới được lẫn nhau, viết là $u \leftrightarrow v$, nếu $u$ tới được $v$ và $v$ tới được $u$. Các thành phần liên thông mạnh của đồ thị là các lớp của quan hệ $\leftrightarrow$. Đồ thị là liên thông mạnh nếu nó chỉ có một thành phần liên thông mạnh.
+:::
+
+::: lean def:gra-strong-component
 :::
 
 Quan hệ $\leftrightarrow$ là một [[equivalence-relation|quan hệ tương đương]] (@def:equivalence-relation), nên các lớp của nó chia các đỉnh. Nó có tính phản xạ, vì hành trình độ dài 0 đi từ $u$ tới $u$. Nó đối xứng theo định nghĩa. Nó có tính bắc cầu, vì một hành trình từ $u$ tới $v$ tiếp theo bởi một hành trình từ $v$ tới $w$ là một hành trình từ $u$ tới $w$, và điều tương tự đúng cho chiều về. @sec:gra-lean kiểm tra chứng minh này trong Lean. Mỗi đỉnh trên một hành trình từ $u$ tới $v$, trong đó $u \leftrightarrow v$, nằm trong lớp của $u$: nó tới được $v$ và do đó tới được $u$, và $u$ tới được nó.
@@ -22,6 +25,9 @@ Cho $G$ là một đồ thị có hướng. Đồ thị thành phần có một 
 Một chu trình $C_1, \dots, C_k, C_1$ của đồ thị thành phần sẽ cho các hành trình từ mọi đỉnh của $C_1$ tới mọi đỉnh của $C_2$ và quay lại. Khi đó $C_1$ và $C_2$ sẽ là một lớp, điều này sai. Vậy đồ thị thành phần không chu trình.
 
 Cho $(x, y)$ là một cung của $G$ với $x \in C$ và $y \in C'$. Cho $z$ là đỉnh của $C \cup C'$ mà phép tìm kiếm phát hiện đầu tiên. Nếu $z \in C$, thì tại thời điểm $d(z)$ mọi đỉnh của $C$ và $C'$ đều màu trắng. Mỗi đỉnh trong số đó tới được từ $z$ bằng một đường đi bên trong $C$, có thể tiếp theo bởi cung $(x, y)$ và một đường đi bên trong $C'$. Theo @thm:gra-white-path, chúng đều là hậu duệ của $z$, nên $f(z) = f(C)$ lớn hơn mọi thời điểm kết thúc trong $C'$. Nếu $z \in C'$, thì theo cùng lập luận, mọi đỉnh của $C'$ là hậu duệ của $z$, và $f(z) = f(C')$. Không đỉnh nào của $C$ tới được từ $z$, vì nếu không thì $C'$ sẽ tới được $C$ và hai thành phần sẽ là một lớp. Vậy các đỉnh của $C$ không phải là hậu duệ của $z$, và chúng màu trắng tại thời điểm $d(z)$. Theo @lem:gra-parenthesis, các khoảng của chúng bắt đầu sau $f(z)$, nên $f(C) > f(z) = f(C')$.
+:::
+
+::: lean prop:gra-component-graph
 :::
 
 ## Thuật toán của Kosaraju và Sharir
@@ -65,7 +71,7 @@ func (g *Digraph) Kosaraju() (comp []int, k int) {
 }
 ```
 
-::: theorem thm:gra-kosaraju-sharir (Kosaraju và Sharir)
+::: theorem thm:gra-kosaraju-sharir (Kosaraju và Sharir) {lean="none: chứng minh cần các thời điểm kết thúc của một lần tìm kiếm theo chiều sâu, mà thư viện này chưa phát biểu"}
 Các lần tìm kiếm ở dòng 4 tìm ra đúng các thành phần liên thông mạnh của $G$. Các số $0, 1, \dots, k - 1$ mà dòng 5 gán là một thứ tự tôpô của đồ thị thành phần: mỗi cung của $G$ giữa hai thành phần đi tới một số lớn hơn. Thuật toán mất $O(n + m)$ bước.
 :::
 

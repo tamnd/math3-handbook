@@ -1,0 +1,9 @@
+title: "Nhân tử Fourier và định lý Mikhlin"
+budget: 30
+concepts: [lp-multiplier, marcinkiewicz-multiplier-theorem, mikhlin-multiplier-theorem, bessel-potential-space, transference-multipliers]
+figures: [n13-hml-opening, n13-hml-chirp, n13-hml-polygon, n13-hml-variation, n13-hml-octaves, n13-hml-heat, n13-hml-square-disc, n13-hml-lower-bound]
+sources: [stein1970, grafakos2014, duoandikoetxea2001, steinweiss1971, marcinkiewicz1939b, mikhlin1956, hormander1960, deleeuw1965, fefferman1971, peral1980, calderon1961, aronszajnsmith1961, mathlib2026]
+source: content/N13-harmonic-analysis/06-multipliers/chapter.yaml
+source_hash: "982637a7"
+translator: agent
+reviewed_by: ""

@@ -18,6 +18,9 @@ $$ \hat{\boldsymbol{\beta}}_{\mathrm{GLS}} = (X^{\mathsf T}V^{-1}X)^{-1}X^{\math
 When $V = \operatorname{diag}(v_1, \dots, v_n)$, it minimizes $\sum_i w_i(y_i - \mathbf{x}_i^{\mathsf T}\mathbf{b})^2$ with the weights $w_i = \frac{1}{v_i}$, and it is called **weighted least squares**.
 :::
 
+::: lean def:nlm-gls
+:::
+
 The weights of weighted least squares are the inverse variances. A reading with twice the variance counts half as much. The formula @eq:nlm-gls follows from the next theorem, which turns the problem into an ordinary one.
 
 ## Whitening
@@ -44,6 +47,9 @@ since $V^{-1/2}V^{-1/2} = V^{-1}$. It minimizes $\lVert \mathbf{y}^* - X^*\mathb
 2. By @thm:ols-moments in the whitened model, the covariance is $\sigma^2(X^{*\mathsf T}X^*)^{-1} = \sigma^2(X^{\mathsf T}V^{-1}X)^{-1}$.
 3. The statistic is the residual sum of squares of the whitened model divided by $n - p$, which is unbiased by @prop:ols-rss-expectation.
 4. If $\boldsymbol{\varepsilon}$ is normal, so is $\boldsymbol{\varepsilon}^* = V^{-1/2}\boldsymbol{\varepsilon}$ (@thm:sdist-mvn-affine), with the covariance $\sigma^2 I_n$. Apply @thm:ols-normal-inference to the whitened model.
+:::
+
+::: lean thm:nlm-aitken
 :::
 
 Any invertible $L$ with $LL^{\mathsf T} = V$ whitens as well: $L^{-1}\boldsymbol{\varepsilon}$ has the covariance $\sigma^2 L^{-1}VL^{-\mathsf T} = \sigma^2 I_n$, and the proof goes through. A program uses the [[cholesky-factorization|Cholesky factor]] of @thm:cholesky, which is triangular and cheap, rather than the symmetric square root.

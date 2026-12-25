@@ -1,0 +1,20 @@
+code: G13
+title: Schemes
+slug: schemes
+level: graduate
+budget: 502
+prerequisites: [G7, F6]
+lean_lib: G13
+chapters:
+  - 01-locally-ringed-spaces
+  - 02-spectrum-of-a-ring
+  - 03-schemes-and-gluing
+  - 04-fibre-products
+  - 05-properties-of-morphisms
+  - 06-separated-and-proper
+  - 07-proj
+  - 08-quasi-coherent-sheaves
+  - 09-line-bundles-and-divisors
+  - 10-smooth-morphisms
+  - 11-flat-morphisms
+  - 12-functor-of-points

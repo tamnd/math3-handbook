@@ -10,19 +10,28 @@ This section defines the differentials of Section 3.1 and their orders in genera
 A **holomorphic differential** on a Riemann surface $X$ is a form $\omega$ of type $(1, 0)$ that is $f(z) \, dz$ with $f$ holomorphic in each chart $z$. The complex vector space of the holomorphic differentials on $X$ is written $\Omega(X)$.
 :::
 
+::: lean def:sdf-holomorphic-differential
+:::
+
 By @eq:sdf-chart-change, if $\omega = f \, dz = g \, dw$, then $f = g \, w'$ with $w'$ holomorphic. So it is enough to check the charts of one atlas. If $\omega$ is holomorphic and $h$ is a holomorphic function, then $h \omega$ is a holomorphic differential, and so is $dh$ by @prop:sdf-holomorphic-dbar.
 
 ::: definition def:sdf-meromorphic-differential (Meromorphic differential)
 A **meromorphic differential** on $X$ is a holomorphic differential $\omega$ on $X \setminus P$, where $P \subset X$ is a set without limit points in $X$, with this property. In a chart $z$ at each $p \in P$ the coefficient $f$ of $\omega = f \, dz$ has a pole at $p$. The points of $P$ are the poles of $\omega$.
 :::
 
+::: lean def:sdf-meromorphic-differential
+:::
+
 ::: definition def:sdf-order (Order of a differential)
 Let $\omega$ be a meromorphic differential that is not $0$, and let $\omega = f \, dz$ in a chart $z$ at $p$. The order $\operatorname{ord}_p \omega$ is the order at $p$ of the meromorphic function $f$ (@eq:rsurf-order). The point $p$ is a zero of order $k$ if $\operatorname{ord}_p \omega = k > 0$, and a pole of order $k$ if $\operatorname{ord}_p \omega = -k < 0$.
 :::
 
+::: lean def:sdf-order
+:::
+
 In another chart $g = f / w'$, and $w'$ is holomorphic and not $0$ at $p$. So the order does not depend on the chart. The order is finite: if $f$ were $0$ near $p$, the set of points near which $\omega$ is $0$ would be open and not empty. By @prop:rsurf-identity in charts it would also be closed, and $\omega$ would be $0$ on the connected surface $X$. In the same way, the zeros of $\omega$ have no limit point. So on a compact $X$ there are finitely many zeros and poles.
 
-::: proposition prop:sdf-quotient (Quotient of two differentials)
+::: proposition prop:sdf-quotient (Quotient of two differentials) {lean="none: the proof that the quotient of two differentials does not depend on the chart and is meromorphic on the whole surface is long and is not in Mathlib"}
 Let $\omega$ and $\eta$ be meromorphic differentials on $X$ with $\eta \neq 0$. There is exactly one meromorphic function $\varphi$ on $X$ with $\omega = \varphi \, \eta$. If $\omega \neq 0$, then $\operatorname{ord}_p \omega = \operatorname{ord}_p \varphi + \operatorname{ord}_p \eta$ at each point.
 :::
 
@@ -44,7 +53,7 @@ Let $h$ be a polynomial with distinct roots, of degree $2g + 1$ or $2g + 2$ with
 $$ y^2 = h(x) , \qquad v^2 = k(u) = u^{2g + 2} \, h(1/u) , \qquad u = \frac{1}{x} , \quad v = \frac{y}{x^{g + 1}} . $$ {#eq:sdf-hyperelliptic-charts}
 The polynomial $k$ again has distinct roots, and $X$ has genus $g$ (@prop:brc-hyperelliptic-genus).
 
-::: proposition prop:sdf-hyperelliptic-differentials (Differentials on $y^2 = h(x)$)
+::: proposition prop:sdf-hyperelliptic-differentials (Differentials on $y^2 = h(x)$) {lean="none: the proof needs the charts of y² = h(x) and the genus, which Mathlib does not have"}
 The differentials
 $$ \frac{dx}{y} , \quad \frac{x \, dx}{y} , \quad \dots , \quad \frac{x^{g - 1} \, dx}{y} $$ {#eq:sdf-hyperelliptic-differentials}
 on $X$ are holomorphic and linearly independent. For $j \geq g$ the differential $x^j \, dx/y$ has a pole over $x = \infty$.
@@ -62,7 +71,7 @@ Let $C \subset \mathbb{P}^2$ be a smooth projective plane curve of degree $d$, g
 $$ \frac{dx}{f_y} = - \frac{dy}{f_x} $$ {#eq:sdf-plane-form}
 where both denominators are not $0$. For a polynomial $P(x, y)$ let $\omega_P$ be the differential on the affine part that is $P \, dx/f_y$ where $f_y \neq 0$ and $- P \, dy/f_x$ where $f_x \neq 0$. By smoothness these two sets cover the affine part. Neither $f_x$ nor $f_y$ is $0$ on all of $C$ when $d \geq 2$. For example, if $f_y$ were, the irreducible $F$ would divide $F_Y$, which has lower degree, so $F_Y = 0$. Then $F$ would be a polynomial in $X$ and $Z$, and $(0 : 1 : 0)$ would be a singular point of $C$.
 
-::: theorem thm:sdf-plane-curve-differentials (Differentials on a smooth plane curve)
+::: theorem thm:sdf-plane-curve-differentials (Differentials on a smooth plane curve) {lean="none: the proof needs the complex manifold structure on a smooth plane curve, which Mathlib does not have"}
 Let $C$ be a smooth projective plane curve of degree $d \geq 3$. For each polynomial $P(x, y)$ of degree at most $d - 3$, $\omega_P$ extends to a holomorphic differential on $C$. If $P \neq 0$, then $\omega_P \neq 0$. So the $\omega_P$ form a vector space of dimension $(d - 1)(d - 2)/2$ in $\Omega(C)$.
 :::
 
@@ -82,7 +91,7 @@ This holds where $t \neq 0$ and $G_s \neq 0$. Where $t \neq 0$ and $G_t \neq 0$,
 For the Klein quartic $f = x^3 y + y^3 + x$, $d = 4$ and $f_y = x^3 + 3 y^2$. The three differentials $dx/f_y$, $x \, dx/f_y$ and $y \, dx/f_y$ are holomorphic and linearly independent, and the genus is $3$. On the Fermat curve $x^d + y^d = 1$, $f_y = d \, y^{d - 1}$. So the forms $x^a y^b \, dx/y^{d - 1}$ with $a + b \leq d - 3$ are holomorphic. For $d = 3$ this is the one form $dx/y^2$.
 :::
 
-In both families the number found is the genus $g$. By @exr:sdf-upper-bound $\dim \Omega(X) \leq g$, so @eq:sdf-hyperelliptic-differentials is a basis of $\Omega(X)$, and the $\omega_P$ are all of $\Omega(C)$. Chapter 6 proves $\dim \Omega(X) = g$ for each compact surface $X$ of genus $g$.
+In both families the number found is the genus $g$. By @exr:sdf-upper-bound $\dim \Omega(X) \leq g$, so @eq:sdf-hyperelliptic-differentials is a basis of $\Omega(X)$, and the $\omega_P$ are all of $\Omega(C)$. Chapter 4 proves $\dim \Omega(X) = g$ for each compact surface $X$ of genus $g$.
 
 ::: check chk:sdf-holomorphic
 1. Find the orders of $z^2 \, dz/(z - 1)$ at each point of $\mathbb{P}^1$.

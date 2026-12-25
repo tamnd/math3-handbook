@@ -20,6 +20,9 @@ $$ \operatorname{div} \mathbf{F} = \frac{\partial F_1}{\partial x_1} + \dots + \
 For $\mathbf{F} = (P, Q, R)$ in space it is $P_x + Q_y + R_z$.
 :::
 
+::: lean def:divergence
+:::
+
 For $n = 2$ this is the divergence of @def:divergence-plane. The third coordinate of the curl is the scalar curl of @def:scalar-curl. In particular, a plane field $(P(x, y), Q(x, y))$, extended to the field $(P, Q, 0)$ in space, has the curl $(0, 0, Q_x - P_y)$: it turns only around vertical axes.
 
 There is a rule to remember both formulas. Write $\nabla = (\partial_x, \partial_y, \partial_z)$ as a vector whose coordinates are the operators of partial differentiation. This vector is the **nabla operator**. Then

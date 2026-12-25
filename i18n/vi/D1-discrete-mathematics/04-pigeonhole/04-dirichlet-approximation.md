@@ -1,7 +1,7 @@
 ---
 title: Định lý xấp xỉ Dirichlet
 source: content/D1-discrete-mathematics/04-pigeonhole/04-dirichlet-approximation.md
-source_hash: "ac93cac0"
+source_hash: "a1afbe44"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Với $\alpha = \pi$ và $n = 7$, tám số $f_0, \dots, f_7$ xấp xỉ bằng 
 Phần thập phân $f_k$ của $k\pi$ với $k = 0, \dots, 7$, trên một vòng tròn có độ dài 1, theo chiều kim đồng hồ từ điểm trên cùng. Các vạch chia vòng tròn thành tám cung độ dài $1/8$. Các điểm ứng với $k = 0$ và $k = 7$ là cặp gần nhau nhất, cách nhau $\lvert 7\pi - 22 \rvert \approx 0.0088$.
 :::
 
-Chứng minh này cũng cho một thuật toán: tính các số, đặt mỗi số vào hộp của nó, và dừng lại ở hộp đầu tiên nhận số thứ hai. Chương trình trong `examples/D1/lis` làm đúng như vậy; kiểm thử của nó kiểm tra chặn cho một vài số $\alpha$ và mọi $n \le 300$, và tìm ra $22/7$ với $\pi$ và $n = 10$.
+Chứng minh này cũng cho một thuật toán: tính các số, đặt mỗi số vào hộp của nó, và dừng lại ở hộp đầu tiên nhận số thứ hai. Chương trình trong `examples/D1/lis` làm đúng như vậy; kiểm thử của nó kiểm tra cận cho một vài số $\alpha$ và mọi $n \le 300$, và tìm ra $22/7$ với $\pi$ và $n = 10$.
 
 ```go file=examples/D1/lis/lis.go region=dirichlet
 type point struct{ q, p int } // the number q*alpha - p in [0, 1]
@@ -81,6 +81,9 @@ $$ \Bigl\lvert \alpha - \frac{p}{q} \Bigr\rvert < \frac{1}{q^2} . $$
 
 ::: proof
 Giả sử chỉ có hữu hạn số hữu tỉ $r_1, \dots, r_s$ có tính chất này. Vì $\alpha$ là số vô tỉ, $\alpha \ne r_i$ với mọi $i$, nên khoảng cách nhỏ nhất $\delta = \min_i \lvert \alpha - r_i \rvert$ là số dương. (Nếu không có $r_i$ nào, đặt $\delta = 1$.) Chọn $n$ sao cho $1/(n + 1) < \delta$. Theo @thm:dirichlet-approximation, có $p$ và $1 \le q \le n$ với $\lvert \alpha - p/q \rvert \le 1/(q(n+1)) < 1/q^2$, nên $p/q$ có tính chất này. Nhưng $\lvert \alpha - p/q \rvert \le 1/(n + 1) < \delta$, nên $p/q$ không trùng với $r_i$ nào. Đó là một mâu thuẫn.
+:::
+
+::: lean cor:pig-dirichlet-infinite
 :::
 
 Với một số hữu tỉ $\alpha = a/b$, hệ quả không còn đúng: chỉ có hữu hạn phân số thỏa mãn bất đẳng thức, như @exr:pig-rational-dirichlet chỉ ra. Vậy hệ quả cho một phép thử tính vô tỉ, và lý thuyết số dùng nó theo cách này. Mathlib phát biểu @thm:dirichlet-approximation là `Real.exists_int_int_abs_mul_sub_le`.

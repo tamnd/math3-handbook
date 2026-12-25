@@ -8,9 +8,12 @@ On the sphere, two antipodal points lie on infinitely many great circles, so the
 The **elliptic plane** has as its points the pairs $\{ x, -x \}$ of antipodal points of $S^2$. Its lines are the great circles, each seen as the set of the pairs that it contains. The distance of the points $\{ x, -x \}$ and $\{ y, -y \}$ is $\arccos |\langle x, y \rangle|$.
 :::
 
+::: lean def:sph-elliptic-plane
+:::
+
 The distance is the smaller of $d(x, y)$ and $d(x, -y)$, so it lies in $[0, \pi/2]$, and it does not depend on the choice of $x$ and $y$ in their pairs. Each pair spans a line through $0$, so the elliptic plane is the set of the lines through $0$ in $\mathbb{R}^3$, and its lines are the planes through $0$. @fig:sph-elliptic shows two models. Chapter 8 studies this set as the real projective plane, without a distance.
 
-::: proposition prop:sph-elliptic-lines (Lines of the elliptic plane)
+::: proposition prop:sph-elliptic-lines (Lines of the elliptic plane) {lean="none: this library has not stated it yet"}
 1. Two distinct points of the elliptic plane lie on exactly one line.
 2. Two distinct lines of the elliptic plane meet in exactly one point.
 3. The elliptic plane is an incidence geometry with no parallel lines.

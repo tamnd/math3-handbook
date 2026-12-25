@@ -1,7 +1,7 @@
 ---
 title: Kiểm định một bộ sinh và một bộ lấy mẫu
 source: content/P1-probability/13-simulation/08-sim-testing.md
-source_hash: "4b54a2a3"
+source_hash: "e23569da"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho một bộ lấy mẫu rút $n$ giá trị, mỗi giá trị nằm trong m�
 $$ X^2 = \sum_{i=1}^{k} \frac{(O_i - E_i)^2}{E_i} , \qquad E_i = n p_i . $$
 :::
 
+::: lean def:sim-chi-squared
+:::
+
 Một $X^2$ lớn nói rằng có những tần số cách xa giá trị kỳ vọng của chúng, đo theo thang tự nhiên của mỗi ô. Trung bình của $X^2$ thì dễ tính.
 
 ::: proposition prop:sim-chi-squared-mean (Trung bình của thống kê)
@@ -26,6 +29,9 @@ Nếu $n$ giá trị độc lập và mỗi giá trị rơi vào ô $i$ với x�
 ::: proof
 Mỗi $O_i$ là số lần thành công trong $n$ phép thử độc lập với xác suất $p_i$, nên $O_i$ có phân phối nhị thức với trung bình $n p_i$ và phương sai $n p_i (1 - p_i)$ (@thm:binomial-mean-variance). Vậy $\mathbb{E}[(O_i - E_i)^2] = n p_i (1 - p_i)$, và
 $$ \mathbb{E}[X^2] = \sum_{i=1}^{k} \frac{n p_i (1 - p_i)}{n p_i} = \sum_{i=1}^{k} (1 - p_i) = k - 1 . $$
+:::
+
+::: lean prop:sim-chi-squared-mean
 :::
 
 Năm 1900, Karl Pearson chứng minh rằng phân phối của $X^2$ tiến đến phân phối khi bình phương với $k - 1$ bậc tự do, $\chi^2(k - 1)$ của @def:cl-chi-squared, khi $n \to \infty$ [@pearson1900]. Ta phát biểu điều này mà không chứng minh. Phép xấp xỉ tốt khi mỗi $E_i$ ít nhất bằng 5. Các điểm 95 phần trăm của các phân phối này, tức là các số $c$ với $\mathbb{P}(\chi^2(k - 1) > c) = 0.05$, là:
@@ -44,6 +50,9 @@ mà một chương trình tính được từ mẫu đã sắp xếp (@fig:rv-ec
 
 ::: proposition prop:sim-ks-free (Phân phối của khoảng cách không phụ thuộc vào F)
 Cho $X_1, \dots, X_n$ độc lập với một hàm phân phối liên tục $F$. Khi đó phân phối của $D_n$ là như nhau với mọi $F$ như vậy: nó là phân phối của $\sup_{0 \le t \le 1} |G_n(t) - t|$, trong đó $G_n$ là hàm phân phối thực nghiệm của $n$ biến đều độc lập trên $(0, 1)$.
+:::
+
+::: lean prop:sim-ks-free
 :::
 
 Chứng minh được để lại cho @exr:sim-ks-free. Ý chính là viết $X_k = F^{-1}(U_k)$ theo @thm:inverse-transform, để có $F_n(x) = G_n(F(x))$.
@@ -85,6 +94,9 @@ từ một hạt giống lẻ. Đó là @eq:sim-lcg với $a = 65539$, $c = 0$ v
 
 1. Với $k = 0, 1, 2, \dots$:
 2. | Đặt $x_{k+1} = 65539 \, x_k \bmod 2^{31}$ và trả về $u_{k+1} = x_{k+1} / 2^{31}$.
+:::
+
+::: lean alg:randu
 :::
 
 Hệ số nhân được chọn vì $65539 = 2^{16} + 3$, nên phép nhân là một phép dịch bit và hai phép cộng, nhanh trên các máy thời đó. Nó có một tính chất chết người. Bình phương của nó là

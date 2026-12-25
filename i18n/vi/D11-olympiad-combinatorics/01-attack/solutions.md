@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D11-olympiad-combinatorics/01-attack/solutions.md
-source_hash: "ed82bd0e"
+source_hash: "23cdc088"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:atk-guess-to-proof
 1. $J(20) = 2J(10) - 1 = 9$ và $J(21) = 2J(10) + 1 = 11$. Công thức khớp: $20 = 16 + 4$ và $21 = 16 + 5$.
-2. Quả cân 1 có thể được chèn vào 3 vị trí. Đầu tiên, nơi nó phải đặt bên trái: “1 trái, 4 trái, 2 phải”. Sau quả 4: “4 trái, 1 trái, 2 phải” và “4 trái, 1 phải, 2 phải”. Ở cuối: “4 trái, 2 phải, 1 trái” và “4 trái, 2 phải, 1 phải”. Trong mỗi cách, đĩa trái giữ quả 4 từ lúc nó được đặt, và đĩa phải không bao giờ giữ quá $2 + 1 = 3$; trước khi quả 4 được đặt, chỉ có quả cân 1 trên đĩa trái. Vậy cả năm cách đều hợp lệ.
+2. Quả cân 1 có thể được chèn vào 3 vị trí. Đầu tiên, nơi nó phải đặt bên trái: “1 trái, 4 trái, 2 phải”. Sau quả 4: “4 trái, 1 trái, 2 phải” và “4 trái, 1 phải, 2 phải”. Ở cuối: “4 trái, 2 phải, 1 trái” và “4 trái, 2 phải, 1 phải”. Trong mỗi cách, đĩa trái giữ quả 4 từ lúc nó được đặt, và đĩa phải không bao giờ giữ quá $2 + 1 = 3$. Trước khi quả 4 được đặt, chỉ có quả cân 1 trên đĩa trái. Vậy cả năm cách đều hợp lệ.
 3. Ba. Quả cân 1 đặt bên trái. Nếu quả 2 tới tiếp theo, nó là quả nặng nhất trên cân, nên nó đặt bên trái, và rồi quả 4 cũng đặt bên trái: 1 cách. Nếu quả 4 tới tiếp theo, nó đặt bên trái, và quả 2 có thể đặt trên đĩa nào cũng được: 2 cách.
 :::
 
@@ -71,8 +71,8 @@ Người nói 30 thắng. Từ 26, mọi nước đi dẫn tới 27, 28 hoặc 2
 :::
 
 ::: solution exr:atk-balance-orders
-1. Theo @lem:atk-heaviest, cách đặt hợp lệ khi và chỉ khi ở mỗi bước, quả cân nặng nhất trên cân nằm bên trái. Một kỷ lục là quả cân nặng nhất trên cân khi nó được đặt, nên nó phải đặt bên trái. Một quả cân không phải kỷ lục đến sau một quả cân nặng hơn, quả đó nằm bên trái, và đặt nó lên đĩa nào cũng không thay đổi quả cân nặng nhất; nên nó có thể đặt lên đĩa nào cũng được. Lựa chọn cho $n - r$ quả cân còn lại là tự do, cho $2^{n - r}$ cách đặt.
-2. Các thứ tự của $1, 2, 4$ cùng các kỷ lục của chúng là: $1, 2, 4$ (cả ba, 1 cách đặt); $1, 4, 2$ (1 và 4, 2 cách đặt); $2, 1, 4$ (2 và 4, 2); $2, 4, 1$ (2 và 4, 2); $4, 1, 2$ (chỉ 4, 4); $4, 2, 1$ (chỉ 4, 4). Tổng là $1 + 2 + 2 + 2 + 4 + 4 = 15$.
+1. Theo @lem:atk-heaviest, cách đặt hợp lệ khi và chỉ khi ở mỗi bước, quả cân nặng nhất trên cân nằm bên trái. Một kỷ lục là quả cân nặng nhất trên cân khi nó được đặt, nên nó phải đặt bên trái. Một quả cân không phải kỷ lục đến sau một quả cân nặng hơn, quả đó nằm bên trái, và đặt nó lên đĩa nào cũng không thay đổi quả cân nặng nhất. Vậy nó có thể đặt lên đĩa nào cũng được. Lựa chọn cho $n - r$ quả cân còn lại là tự do, cho $2^{n - r}$ cách đặt.
+2. Thứ tự $1, 2, 4$ có các kỷ lục 1, 2 và 4, và 1 cách đặt. Các thứ tự $1, 4, 2$ (kỷ lục 1 và 4), $2, 1, 4$ và $2, 4, 1$ (kỷ lục 2 và 4) mỗi thứ tự có 2 cách đặt, còn $4, 1, 2$ và $4, 2, 1$ (chỉ kỷ lục 4) mỗi thứ tự có 4 cách. Tổng là $1 + 2 + 2 + 2 + 4 + 4 = 15$.
 :::
 
 ::: solution exr:atk-consecutive-square
@@ -108,7 +108,7 @@ Thay các quả cân $2^i$ bằng các phần tử của một slice `w`, và gi
 :::
 
 ::: solution exr:atk-lean
-Một định nghĩa bằng phép đệ quy chia đôi cần một chứng minh rằng $n / 2 < n$ với $n \ge 2$, điều mà `omega` cung cấp trong một mệnh đề `decreasing_by`. Phép quy nạp theo `m` khi đó tách theo tính chẵn lẻ của `l`, như trong chứng minh của @prop:atk-josephus, và viết lại `2 ^ (m + 1) + l` thành hai lần `2 ^ m + l / 2`, hoặc giá trị đó cộng 1. Các giá trị của $R(n)$ với $n \le 10$ là một phép tính hữu hạn, nên `decide` kiểm tra chúng. Số đếm của bài toán cái cân được phát biểu là `f n = (2 * n - 1)‼`.
+Một định nghĩa bằng phép đệ quy chia đôi cần một chứng minh rằng $n / 2 < n$ với $n \ge 2$, điều mà `omega` cung cấp trong một phần `decreasing_by`. Phép quy nạp theo `m` khi đó tách theo tính chẵn lẻ của `l`, như trong chứng minh của @prop:atk-josephus, và viết lại `2 ^ (m + 1) + l` thành hai lần `2 ^ m + l / 2`, hoặc giá trị đó cộng 1. Các giá trị của $R(n)$ với $n \le 10$ là một phép tính hữu hạn, nên `decide` kiểm tra chúng. Số đếm của bài toán cái cân được phát biểu là `f n = (2 * n - 1)‼`.
 :::
 
 ::: solution exr:atk-euler-regions
@@ -142,8 +142,8 @@ Tổng $n(n + 1)/2$ phải chia hết cho 3, và mỗi tập phải có tổng �
 :::
 
 ::: solution exr:atk-balance-superincreasing
-1. Chứng minh của @lem:atk-heaviest chỉ dùng việc mỗi quả cân nặng hơn mọi quả cân nhẹ hơn gộp lại, nên nó đúng với các quả cân này: một cách đặt hợp lệ khi và chỉ khi quả cân nặng nhất trên cân luôn nằm bên trái. Bây giờ lặp lại chứng minh của @prop:atk-balance với $w_1$ thay cho quả cân 1. Các quả cân $w_2, \dots, w_n$ lại thỏa mãn điều kiện, nên theo quy nạp theo $n$ (cho mọi danh sách như vậy cùng lúc) chúng có thể được đặt theo $1 \cdot 3 \cdots (2n - 3)$ cách. Quả cân $w_1$ có thể được chèn vào đầu tiên, bên trái, hoặc sau bất kỳ bước nào trong $n - 1$ bước kia, trên đĩa nào cũng được, cho $2n - 1$ cách, và bỏ nó đi là ánh xạ ngược. Vậy số đếm là $1 \cdot 3 \cdots (2n - 1)$.
-2. Có 17 cách đặt. Nếu quả 3 được đặt đầu tiên, nó đặt bên trái, và khi đó đĩa phải không bao giờ giữ quá $1 + 2 = 3$, nên hai quả cân còn lại đặt theo thứ tự nào, trên đĩa nào cũng được: 8 cách đặt. Nếu quả 2 đặt đầu tiên, nó đặt bên trái. Khi đó “1 trái, 3 trái”, “1 trái, 3 phải” (3 đối 3), “1 phải, 3 trái”, “3 trái, 1 trái” và “3 trái, 1 phải” là hợp lệ, nhưng “1 phải, 3 phải” và “3 phải” thì không: 5 cách đặt. Nếu quả 1 đặt đầu tiên, nó đặt bên trái. Khi đó “2 trái, 3 trái”, “2 trái, 3 phải”, “3 trái, 2 trái” và “3 trái, 2 phải” là hợp lệ: 4 cách đặt. Tổng là $8 + 5 + 4 = 17$, không phải 15. Cách đặt “1 trái, 2 trái, 3 phải” hợp lệ mặc dù quả cân nặng nhất nằm bên phải, nên @lem:atk-heaviest không đúng với các quả cân này.
+1. Chứng minh của @lem:atk-heaviest chỉ dùng việc mỗi quả cân nặng hơn mọi quả cân nhẹ hơn gộp lại. Vậy bổ đề cũng đúng với các quả cân này: một cách đặt hợp lệ khi và chỉ khi quả cân nặng nhất trên cân luôn nằm bên trái. Bây giờ lặp lại chứng minh của @prop:atk-balance với $w_1$ thay cho quả cân 1. Các quả cân $w_2, \dots, w_n$ lại thỏa mãn điều kiện, nên theo quy nạp theo $n$ (cho mọi danh sách như vậy cùng lúc) chúng có thể được đặt theo $1 \cdot 3 \cdots (2n - 3)$ cách. Quả cân $w_1$ có thể được chèn vào đầu tiên, bên trái, hoặc sau bất kỳ bước nào trong $n - 1$ bước kia, trên đĩa nào cũng được, cho $2n - 1$ cách, và bỏ nó đi là ánh xạ ngược. Vậy số đếm là $1 \cdot 3 \cdots (2n - 1)$.
+2. Có 17 cách đặt. Nếu quả 3 được đặt đầu tiên, nó đặt bên trái, và khi đó đĩa phải không bao giờ giữ quá $1 + 2 = 3$, nên hai quả cân còn lại đặt theo thứ tự nào, trên đĩa nào cũng được: 8 cách đặt. Nếu quả 2 đặt đầu tiên, nó đặt bên trái. Khi đó “1 trái, 3 trái”, “1 trái, 3 phải” (3 đối 3), “1 phải, 3 trái”, “3 trái, 1 trái” và “3 trái, 1 phải” là hợp lệ: 5 cách đặt. Nhưng “1 phải, 3 phải” không hợp lệ, và không cách đặt nào bắt đầu bằng “3 phải” hợp lệ. Nếu quả 1 đặt đầu tiên, nó đặt bên trái. Khi đó “2 trái, 3 trái”, “2 trái, 3 phải”, “3 trái, 2 trái” và “3 trái, 2 phải” là hợp lệ: 4 cách đặt. Tổng là $8 + 5 + 4 = 17$, không phải 15. Cách đặt “1 trái, 2 trái, 3 phải” hợp lệ mặc dù quả cân nặng nhất nằm bên phải, nên @lem:atk-heaviest không đúng với các quả cân này.
 :::
 
 ::: hint exr:atk-balance-superincreasing
@@ -151,7 +151,7 @@ Với phần 1, kiểm tra xem các chứng minh của @lem:atk-heaviest và @pr
 :::
 
 ::: solution exr:atk-circle-multiplicity
-1. Vẽ các dây cung lần lượt từng cái. Khi một dây cung được vẽ, các điểm nơi nó gặp các dây cung đã vẽ trước cắt nó thành các mảnh, và như trong chứng minh của @lem:atk-chords, mỗi mảnh chia một miền thành hai, vì các miền là lồi. Nếu dây cung mới gặp các dây cung cũ tại $t$ điểm khác nhau, nó có $t + 1$ mảnh và thêm $t + 1$ miền. Vậy số miền là $1 + \sum (t + 1) = 1 + m + \sum t$, trong đó tổng chạy trên các dây cung. Bây giờ đếm $\sum t$ theo các điểm: một điểm $P$ trên $k_P$ dây cung được đếm một lần cho mỗi dây cung trong số này trừ dây cung đầu tiên được vẽ qua nó, tức là $k_P - 1$ lần. Do đó $\sum t = \sum_P (k_P - 1)$. Khi không có ba dây cung nào gặp nhau tại một điểm, mỗi $k_P = 2$, và công thức chính là @lem:atk-chords.
+1. Vẽ các dây cung lần lượt từng cái. Khi một dây cung được vẽ, các điểm nơi nó gặp các dây cung đã vẽ trước cắt nó thành các mảnh. Như trong chứng minh của @lem:atk-chords, mỗi mảnh chia một miền thành hai, vì các miền là lồi. Nếu dây cung mới gặp các dây cung cũ tại $t$ điểm khác nhau, nó có $t + 1$ mảnh và thêm $t + 1$ miền. Vậy số miền là $1 + \sum (t + 1) = 1 + m + \sum t$, trong đó tổng chạy trên các dây cung. Bây giờ đếm $\sum t$ theo các điểm: một điểm $P$ trên $k_P$ dây cung được đếm một lần cho mỗi dây cung trong số này trừ dây cung đầu tiên được vẽ qua nó, tức là $k_P - 1$ lần. Do đó $\sum t = \sum_P (k_P - 1)$. Khi không có ba dây cung nào gặp nhau tại một điểm, mỗi $k_P = 2$, và công thức chính là @lem:atk-chords.
 2. Lục giác đều có $m = 15$ dây cung. Ba đường chéo dài gặp nhau tại tâm, nên tại đó $k_P = 3$. Mọi cặp dây cung cắt nhau khác gặp nhau tại điểm riêng của nó: trong $\binom{6}{4} = 15$ giao điểm của các cặp dây cung, ba giao điểm ở tâm, và 12 giao điểm còn lại ở 12 điểm khác nhau. Vậy $\sum_P (k_P - 1) = 2 + 12 = 14$, và có $1 + 15 + 14 = 30$ miền.
 :::
 

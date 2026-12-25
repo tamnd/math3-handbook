@@ -1,0 +1,5 @@
+title: "Trace ideals and the Weyl law for the Dirichlet Laplacian"
+budget: 29
+concepts: [schatten-class, ky-fan-inequality, kato-seiler-simon-inequality, birman-schwinger-principle, heat-trace, karamata-tauberian-theorem, berezin-li-yau-inequality]
+figures: [n12-trid-opening, n12-trid-singular-values, n12-trid-ky-fan, n12-trid-birman-schwinger, n12-trid-images, n12-trid-cubes, n12-trid-karamata, n12-trid-li-yau, n12-trid-polya]
+sources: [simon2005, reedsimon1978, franklaptevweidl2022, liebloss2001, weyl1912, carleman1934, karamata1931, kac1966, schwinger1961, birman1961, cwikel1977, lieb1976, rozenblum1972, berezin1972, liyau1983, polya1961, filonovlevitinpolterovichsher2023, tangwang2026, ivrii1980, gordonwebbwolpert1992, fan1951, mathlib2026]

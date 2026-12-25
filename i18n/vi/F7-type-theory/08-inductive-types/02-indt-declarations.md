@@ -1,7 +1,7 @@
 ---
 title: "Các kiểu quy nạp"
 source: content/F7-type-theory/08-inductive-types/02-indt-declarations.md
-source_hash: "a0d8c784"
+source_hash: "82ea7c07"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hệ T có một kiểu quy nạp, với các quy tắc được cài sẵn. M�
 Một khai báo quy nạp cho một tên $T$, các tham số $(p_1 : P_1) \cdots (p_k : P_k)$, một loại $s$, và một danh sách các hàm tạo. Viết $T\,\vec{p}$ thay cho $T\,p_1 \cdots p_k$. Mỗi hàm tạo có một kiểu
 $$ c : (a_1 : A_1) \to \cdots \to (a_m : A_m) \to T\,\vec{p}, $$
 trong đó mỗi $A_l$ có thể dùng $\vec{p}$ và $a_1, \dots, a_{l-1}$. Một đối số $a_l$ là đệ quy nếu $T$ xuất hiện trong $A_l$. Khi đó $A_l$ phải có dạng $(y_1 : B_1) \to \cdots \to (y_r : B_r) \to T\,\vec{p}$ với $T$ không có trong $B_j$ nào, và cho phép $r = 0$.
+:::
+
+::: lean def:indt-declaration
 :::
 
 Điều kiện trên một đối số đệ quy là tính dương ngặt, chủ đề của @sec:indt-positivity. Trong Lean khai báo được viết với `inductive`, các tham số đặt sau tên và các hàm tạo đặt sau `|`. Các tham số như nhau trong mọi hàm tạo, nên Lean bỏ chúng khỏi kiểu của các hàm tạo và biến chúng thành các đối số ẩn của các hàm tạo. Mathlib có `Tree` riêng, nên khi mở Mathlib, hãy đặt khối này trong một không gian tên:

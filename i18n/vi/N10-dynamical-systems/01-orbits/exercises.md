@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:orb-squaring-orbits {level=1}
-Cho $f(x) = x^2$ trên $\mathbb{R}$. Với mỗi $x \in \mathbb{R}$, mô tả quỹ đạo thuận của $x$, cho biết $x$ là điểm bất động, điểm tuần hoàn hay điểm cuối cùng tuần hoàn, và tìm $\omega(x)$. Những điểm nào không có tạo ảnh, và những điểm nào có hai tạo ảnh?
+Cho $f(x) = x^2$ trên $\mathbb{R}$. Với mỗi $x \in \mathbb{R}$, mô tả quỹ đạo thuận của $x$, cho biết $x$ là điểm bất động, điểm tuần hoàn hay điểm cuối cùng tuần hoàn, và tìm $\omega(x)$. Những điểm nào không có nghịch ảnh, và những điểm nào có hai nghịch ảnh?
 :::
 
 ::: exercise exr:orb-quadratic-minus-one {level=1}
@@ -114,7 +114,7 @@ Bài tập này cho một chứng minh thứ hai của tính trù mật trong @t
 Cho $C(x) = 2x^2 - 1$ trên $[-1, 1]$.
 
 1. Chứng minh rằng $C(\cos \theta) = \cos 2\theta$, và $k(x) = \cos \pi x$ là một liên hợp từ ánh xạ lều tới $C$.
-2. Tìm một ánh xạ affine $a(x) = sx + t$ liên hợp $C$ với ánh xạ logistic $L(x) = 4x(1 - x)$, và hợp thành để được một chứng minh thứ hai của @prop:orb-tent-logistic.
+2. Tìm một ánh xạ afin $a(x) = sx + t$ liên hợp $C$ với ánh xạ logistic $L(x) = 4x(1 - x)$, và hợp thành để được một chứng minh thứ hai của @prop:orb-tent-logistic.
 3. Tìm mọi điểm chu kỳ $3$ của $C$ ở dạng tường minh, và nhóm chúng thành các chu trình.
 :::
 

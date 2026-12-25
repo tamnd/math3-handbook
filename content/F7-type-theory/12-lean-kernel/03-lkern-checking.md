@@ -12,7 +12,7 @@ Inside the test of definitional equality, the kernel only needs a type, so it tr
 
 ## Weak head normal form
 
-::: definition def:lkern-whnf (Weak head normal form in Lean)
+::: definition def:lkern-whnf (Weak head normal form in Lean) {lean="none: the steps for recursors, projections and literals on Lean.Expr need the full kernel environment, which is long to write"}
 The kernel puts an expression $e$ in weak head normal form by repeating the first step that applies, until none does:
 
 1. β: $(\lambda x{:}A.\,b)\,a\,\vec{c} \to b[x := a]\,\vec{c}$;
@@ -47,6 +47,9 @@ The kernel decides $t \equiv s$ by the first of these steps that gives an answer
 11. if the type of $t$ is a structure with no fields, answer yes when the types are equal.
 :::
 
+::: lean def:lkern-defeq
+:::
+
 These are the steps of the function `is_def_eq_core` in the file `type_checker.cpp` of Lean 4.36.0, in its order. Step 2 is the path of `decide`: its proof term gives `Eq.refl true` the type `decide p = true`, and step 2 computes `decide p` to the end. Steps 1, 3 and 5 to 8 do the work of @alg:cic-defeq, made faster. Steps 4, 9 and 11 are new: they are equations that no reduction gives. In Lean, all of these are shown by `rfl`:
 
 ```lean
@@ -75,6 +78,9 @@ and the check of @def:lkern-defeq proves it. If $n = 0$, then any two terms of $
 Call the right side $s$. Let $t$ be in weak head normal form, with no definition at its head and not a constructor application, as a variable is; @exr:lkern-eta-structure-proof treats the other cases. Then the kernel reaches step 9 on $t$ and $s$: $s$ is a constructor applied to $n$ fields while $t$ is not, and the steps before compare heads that differ. Step 9 checks that $s$ is the constructor applied to all its parameters and fields, that $S$ has one constructor, no indices and no recursive field, and that $t$ and $s$ have equal types. Both have the type $S\,\vec{p}$. It then compares field $i$ of $s$, the term $\mathrm{proj}\,S\,i\,t$, with $\mathrm{proj}\,S\,i\,t$, which is the same expression. So all the comparisons succeed. If $n = 0$, step 11 applies to any $t, t' : S\,\vec{p}$, since their types are equal.
 :::
 
+::: lean prop:lkern-eta-structure
+:::
+
 The rule **η for structures** is equation @eq:lkern-eta-structure. It is not a reduction: no step of @def:lkern-whnf turns $t$ into $S.\mathrm{mk}\,\vec{p}\,\dots$, nor the reverse. Lean asks for the conditions of the proposition because for a type with two constructors, or with indices, the equation would be false: a term `b : Bool` is not equal to any one constructor.
 
 ::: proposition prop:lkern-proof-irrelevance (Proof irrelevance in the kernel)
@@ -84,6 +90,9 @@ The rule **η for structures** is equation @eq:lkern-eta-structure. It is not a 
 
 ::: proof
 Step 4 infers the type $p$ of $h_1$ and asks whether $p$ is a proposition, that is, whether the type of $p$ reduces to `Sort 0`. If so, it answers the question $p \equiv q$ for the type $q$ of $h_2$, and the answer of this test is the answer for $h_1 \equiv h_2$. In part 1, $q$ is $p$, and the quick test answers yes. In part 2 the test answers no, and the check stops with this answer. In neither case does the check compare $h_1$ with $h_2$.
+:::
+
+::: lean prop:lkern-proof-irrelevance
 :::
 
 Part 1 is @prop:univ-irrelevance, seen from the kernel. With the large elimination of `Acc`, this rule makes definitional equality undecidable [@carneiro2019], so the check of Lean is sound but not complete (@sec:cic-limits).
@@ -100,7 +109,7 @@ Lazy unfolding by height on two checks, with `two := twice s z`. On the left, `t
 
 ## Literals and arithmetic
 
-::: proposition prop:lkern-nat-literals (Literals and arithmetic in the kernel)
+::: proposition prop:lkern-nat-literals (Literals and arithmetic in the kernel) {lean="none: the statement is about the checks of the kernel on literals, which a statement in Lean cannot express"}
 Read the literal `natVal n` as $\mathrm{Nat.succ}^n\,\mathrm{Nat.zero}$, and `strVal s` as `String.ofList` of the list of `Char.ofNat c` for the code points $c$ of $s$. Then:
 
 1. a literal has the type `Nat` or `String`, and the kernel turns it into this term when a recursor or a projection needs a constructor;

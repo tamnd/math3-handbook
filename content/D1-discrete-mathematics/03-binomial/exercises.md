@@ -88,6 +88,9 @@ In Lean with Mathlib, `Nat.choose n k` is $\binom{n}{k}$ and `Nat.centralBinom n
 3. Is the bound of part 2 stronger or weaker than the lower bound of @prop:central-binomial-bounds?
 :::
 
+::: lean exr:bin-lean
+:::
+
 ::: exercise exr:bin-ballot {level=3 source=feller1968}
 Let $a \ge b \ge 0$. In this exercise $A$ must never be behind, but may be level with $B$.
 

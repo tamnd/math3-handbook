@@ -1,7 +1,7 @@
 ---
 title: Biến ngẫu nhiên rời rạc
 source: content/P1-probability/03-random-variables/04-rv-discrete.md
-source_hash: "28a29772"
+source_hash: "9b140dca"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Số lần ra mặt ngửa trong ba lần tung nhận bốn giá trị, và bố
 Một biến ngẫu nhiên $X$ là một **biến ngẫu nhiên rời rạc** nếu có một tập đếm được $S \subseteq \mathbb{R}$ với $\mathbb{P}(X \in S) = 1$.
 :::
 
+::: lean def:rv-discrete
+:::
+
 Tập $S$ có thể hữu hạn hoặc vô hạn đếm được. Một tập đếm được là một tập Borel, vì nó là hợp đếm được của các điểm, và mỗi điểm $\{x\} = [x, x]$ là một khoảng đóng. Vậy $\mathbb{P}(X \in S)$ có nghĩa.
 
 ::: definition def:pmf (Hàm khối xác suất)
 **Hàm khối xác suất** (pmf) của một biến ngẫu nhiên $X$ là hàm $p_X : \mathbb{R} \to [0, 1]$ cho bởi $p_X(x) = \mathbb{P}(X = x)$.
+:::
+
+::: lean def:pmf
 :::
 
 Theo phần 4 của @thm:cdf-properties, $p_X(x)$ là bước nhảy của $F_X$ tại $x$. Kết quả sau nói rằng với một biến ngẫu nhiên rời rạc, hàm khối xác suất xác định mọi xác suất.

@@ -1,7 +1,7 @@
 ---
 title: Biến ánh xạ song tuyến tính thành ánh xạ tuyến tính
 source: content/A2-advanced-linear-algebra/11-tensor-products/01-tp-problem.md
-source_hash: "e3c5454d"
+source_hash: "22767790"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $V$, $W$ và $U$ là các không gian vectơ trên $F$. Một ánh xạ $\be
 $$ \beta(v + v', w) = \beta(v, w) + \beta(v', w), \qquad \beta(cv, w) = c\,\beta(v, w), $$
 $$ \beta(v, w + w') = \beta(v, w) + \beta(v, w'), \qquad \beta(v, cw) = c\,\beta(v, w), $$
 với mọi $v, v' \in V$, $w, w' \in W$ và $c \in F$.
+:::
+
+::: lean def:tp-bilinear
 :::
 
 Khi $U = F$ và $W = V$, đây là một dạng song tuyến tính, chủ đề của Chương 10. Ở đây hai không gian có thể khác nhau và các giá trị có thể nằm trong một không gian $U$ bất kỳ.
@@ -38,6 +41,9 @@ $$ \beta(v, w) = \sum_{i=1}^{m} \sum_{j=1}^{n} v_i w_j\, u_{ij}, \qquad v = \sum
 
 ::: proof
 Nếu $\beta$ song tuyến tính, hãy khai triển $v$ ở vị trí thứ nhất rồi $w$ ở vị trí thứ hai: $\beta(v, w) = \sum_i v_i \beta(e_i, w) = \sum_i \sum_j v_i w_j \beta(e_i, f_j)$. Vậy các giá trị $\beta(e_i, f_j)$ xác định $\beta$. Ngược lại, vế phải của @eq:tp-bilinear-coordinates là song tuyến tính, vì các tọa độ $v_i$ tuyến tính theo $v$ và các $w_j$ tuyến tính theo $w$, và nó nhận giá trị $u_{ij}$ tại $(e_i, f_j)$.
+:::
+
+::: lean prop:tp-bilinear-basis
 :::
 
 Vậy các ánh xạ song tuyến tính $V \times W \to U$ lập thành một không gian vectơ có số chiều $mn \dim U$, bằng số chiều của không gian các ánh xạ tuyến tính từ một không gian $mn$ chiều vào $U$. Các ánh xạ song tuyến tính $V \times W \to F$ chính là các bảng gồm $mn$ số: với ánh xạ $\beta$ ở trên, $u_{ij}$ là phần tử $M_{ij}$. Điều này gợi ra bài toán của chương.

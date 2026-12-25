@@ -1,7 +1,7 @@
 ---
 title: Phân phối dừng
 source: content/P1-probability/12-markov/06-markov-stationary.md
-source_hash: "24333ab4"
+source_hash: "1d13e2eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong @fig:n-step phân phối của thời tiết sau $n$ ngày ổn định t�
 Một phân phối $\pi$ trên $S$ là một **phân phối dừng** của ma trận chuyển $P$ nếu
 $$ \sum_{i \in S} \pi(i) \, P(i, j) = \pi(j) \quad \text{với mọi } j \in S . $$ {#eq:markov-stationary}
 Trong dạng hàng, điều này là $\pi P = \pi$.
+:::
+
+::: lean def:stationary-distribution
 :::
 
 Nếu $X_0$ có phân phối $\pi$ thì $X_1$ có phân phối $\pi P = \pi$ theo @thm:chapman-kolmogorov, và theo quy nạp mọi $X_n$ có phân phối $\pi$. Còn hơn thế. Theo @prop:markov-path, dãy $X_1, X_2, \dots$ là một xích với ma trận chuyển $P$ và phân phối ban đầu $\pi P = \pi$. Vậy nó có cùng phân phối với $X_0, X_1, \dots$: một xích bắt đầu từ $\pi$ trông như nhau từ mọi thời điểm trở đi. Xích vẫn di chuyển; chỉ phân phối của nó giữ cố định.
@@ -70,6 +73,9 @@ $$ \pi(k) \sum_{n=1}^{N} \mathbb{P}_k(T_k \ge n) = 1 - b_{N-1} . $$
 Khi $N \to \infty$, vế trái tiến đến $\pi(k) \mathbb{E}_k[T_k]$ theo công thức đuôi. Ở vế phải, $b_{N-1} \le \sum_i \pi(i) \mathbb{P}_i(H_k > N - 1)$, tiến đến 0 theo @lem:markov-geometric-tail. Vậy $\pi(k) \mathbb{E}_k[T_k] = 1$ với mọi $k$. Điều này xác định $\pi$, nên phân phối dừng là duy nhất, và nó là phân phối của phần tồn tại.
 :::
 
+::: lean thm:stationary-exists-unique
+:::
+
 Công thức @eq:markov-kac là bổ đề Kac, theo tên Mark Kac, người chứng minh nó năm 1947 cho các quá trình dừng tổng quát [@kac1947]. Nó biến một phân phối thành một thời gian: một trạng thái với xác suất dừng $\pi(k)$ được thăm trung bình một lần sau mỗi $\frac{1}{\pi(k)}$ bước. Trong xích thời tiết, sau một ngày mưa, ngày mưa tiếp theo đến sau trung bình $\frac{46}{12} \approx 3.83$ ngày, và sau một ngày nắng, ngày nắng tiếp theo đến sau trung bình $\frac{46}{21} \approx 2.19$ ngày.
 
 ## Tính phân phối dừng
@@ -84,6 +90,9 @@ Với một xích nhỏ, hãy giải hệ phương trình tuyến tính @eq:mark
 3. | Tính $\mu' = \mu P$, tức là $\mu'(j) = \sum_i \mu(i) P(i, j)$.
 4. | Nếu $\frac12 \sum_j |\mu'(j) - \mu(j)| < \delta$, trả về $\mu'$.
 5. | Đặt $\mu = \mu'$.
+:::
+
+::: lean alg:power-iteration
 :::
 
 Đại lượng ở bước 4 là khoảng cách của Mục 7 giữa hai phân phối. Phương thức `PowerIteration` của gói Go là thuật toán này, với `Forward` cho bước 3.

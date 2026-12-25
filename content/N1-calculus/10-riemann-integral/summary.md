@@ -16,8 +16,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $L(f, P)$ | the lower sum L(f, P) of a bounded function f for a partition P; with f only, the lower integral L(f), the supremum of the lower sums | @sec:ri-darboux |
-| $U(f, P)$ | the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums | @sec:ri-darboux |
-| $\int_{a}^{b} f$ | the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx | @sec:ri-definition |
-| $S(f, P, t)$ | the Riemann sum of f for a partition P with tags t, as S(f, P, t) | @sec:ri-riemann-sums |
+| $L(f, P)$ | the lower sum $L(f, P)$ of a bounded function $f$ for a partition $P$; with $f$ only, the lower integral $L(f)$, the supremum of the lower sums | @sec:ri-darboux |
+| $U(f, P)$ | the upper sum $U(f, P)$ of a bounded function $f$ for a partition $P$; with $f$ only, the upper integral $U(f)$, the infimum of the upper sums | @sec:ri-darboux |
+| $\int_{a}^{b} f$ | the Riemann integral of $f$ from $a$ to $b$, also written $\int_a^b f(x) \, dx$ | @sec:ri-definition |
+| $S(f, P, t)$ | the Riemann sum of $f$ for a partition $P$ with tags $t$ | @sec:ri-riemann-sums |
 | $\operatorname{mesh}(P)$ | the mesh of a partition, the largest width of its pieces | @sec:ri-riemann-sums |

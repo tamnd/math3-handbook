@@ -16,6 +16,9 @@ Let $\sigma$ be a permutation of a finite set $A$, and write $\sigma^i$ for $\si
 Let $\sigma$ be a permutation of a finite set $A$, let $a \in A$, and let $\ell \ge 1$ be the least integer with $\sigma^\ell(a) = a$. The cycle of $\sigma$ through $a$ is the list $(a \; \sigma(a) \; \cdots \; \sigma^{\ell-1}(a))$, and $\ell$ is its length. A cycle of length 1 is a fixed point of $\sigma$. The **cycle decomposition** of $\sigma$ is the list of its different cycles, written next to each other.
 :::
 
+::: lean def:cycle-decomposition
+:::
+
 The cycle decomposition of the $\sigma$ of @fig:ptn-cycles is $(1\,4\,3)(2\,7)(5\,8)(6)$. The cycle through 4 is $(4\,3\,1)$, the same loop with another start. We count two cycles as the same when one is a rotation of the other. To get one word for each $\sigma$, start each cycle with its least element and order the cycles by their first elements. This is the standard form, and the example above is in it.
 
 ::: theorem thm:cycle-decomposition-unique (Cycle decompositions are unique)
@@ -47,6 +50,9 @@ The lengths of the cycles of $\sigma$ add up to $n$. Listed in decreasing order,
 Let $n, k \ge 0$ be integers. The **Stirling number of the first kind** $c(n, k)$ is the number of permutations of $[n]$ with exactly $k$ cycles.
 :::
 
+::: lean def:stirling-first
+:::
+
 The empty permutation of $[0]$ has no cycles, so $c(0, 0) = 1$, and $c(n, 0) = 0$ for $n \ge 1$. The identity is the only permutation with $n$ cycles, so $c(n, n) = 1$. Each permutation has some number of cycles, so the sum rule and @thm:count-permutations give
 $$ \sum_{k=0}^{n} c(n, k) = n! . $$
 Other books call $c(n, k)$ the unsigned Stirling number of the first kind, and they write $(-1)^{n-k} c(n, k)$ for the signed one. We use only the unsigned numbers.
@@ -62,6 +68,9 @@ Sort the permutations of $[n]$ with $k$ cycles by the cycle that contains $n$.
 If $n$ is a fixed point, remove the cycle $(n)$. What remains is a permutation of $[n - 1]$ with $k - 1$ cycles, and each such permutation arises once. This gives $c(n - 1, k - 1)$ permutations.
 
 If $n$ lies on a cycle of length at least 2, remove $n$ from its cycle: the element before $n$ now goes to the element after $n$. The result $\tau$ is a permutation of $[n - 1]$ with $k$ cycles. Conversely, from such a $\tau$ we get a permutation of this kind by putting $n$ into a cycle right after some $i \in [n - 1]$, that is, by setting $\sigma(i) = n$ and $\sigma(n) = \tau(i)$. The $n - 1$ choices of $i$ give $n - 1$ different permutations. Each $\sigma$ of this kind arises exactly once, from its own $\tau$ with $i$ the element before $n$. This gives $(n - 1) \, c(n - 1, k)$ permutations, and the sum rule adds the two cases.
+:::
+
+::: lean thm:stirling-first-recurrence
 :::
 
 The rule differs from @eq:ptn-second-rule in one place: the weight is the row number $n - 1$, not the column number $k$. The rows $n \le 7$ are:
@@ -84,6 +93,9 @@ The first column is $(n - 1)!$, the number of permutations with one cycle (@exr:
 For a number $x$ and an integer $n \ge 0$, the **rising factorial** is $x^{\overline{n}} = x (x + 1) \cdots (x + n - 1)$, the product of $n$ factors that start at $x$ and go up by 1, with $x^{\overline{0}} = 1$.
 :::
 
+::: lean def:rising-factorial
+:::
+
 ::: proposition prop:ptn-rising-expansion (The rising factorial and the cycles)
 For each integer $n \ge 0$,
 $$ x^{\overline{n}} = \sum_{k=0}^{n} c(n, k) \, x^k . $$ {#eq:ptn-rising}
@@ -93,6 +105,9 @@ $$ x^{\overline{n}} = \sum_{k=0}^{n} c(n, k) \, x^k . $$ {#eq:ptn-rising}
 Use induction on $n$. For $n = 0$ both sides are 1. Let $n \ge 1$ and assume the formula for $n - 1$. Then
 $$ x^{\overline{n}} = x^{\overline{n-1}} \, (x + n - 1) = \sum_{k} c(n - 1, k) \, x^{k+1} + (n - 1) \sum_{k} c(n - 1, k) \, x^k . $$
 The coefficient of $x^k$ on the right is $c(n - 1, k - 1) + (n - 1) \, c(n - 1, k)$, which is $c(n, k)$ by @eq:ptn-first-rule for $k \ge 1$. For $k = 0$ it is $(n - 1) \, c(n - 1, 0) = 0 = c(n, 0)$.
+:::
+
+::: lean prop:ptn-rising-expansion
 :::
 
 For example, $x (x + 1) (x + 2) = x^3 + 3x^2 + 2x$ gives row 3 of the table. With $x = 1$, @eq:ptn-rising gives the sum $\sum_k c(n, k) = n!$ again.

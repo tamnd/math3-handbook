@@ -84,6 +84,9 @@ example {C D H : Type*} [Category C] [Category D] [Category H] (L : C ⥤ D)
 ```
 :::
 
+::: lean exr:kan-lean
+:::
+
 ## Talk about it
 
 - The word "extension" suggests that $\operatorname{Lan}_K F$ agrees with $F$ along $K$. Discuss when it does, and find a small example where $\eta$ is not an isomorphism.

@@ -1,7 +1,7 @@
 ---
 title: Cây và rừng
 source: content/D1-discrete-mathematics/11-trees/01-trees-forests.md
-source_hash: "fc50ae32"
+source_hash: "16b8f6f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Cây là một đồ thị gắn liền với nhau và không có gì thừa so 
 Một **cây** là một đồ thị liên thông không có chu trình.
 :::
 
+::: lean def:tree
+:::
+
 ::: definition def:forest (Rừng)
 Một **rừng** là một đồ thị không có chu trình. Một đồ thị không có chu trình còn được gọi là [phi chu trình]{.idx}.
+:::
+
+::: lean def:forest
 :::
 
 Mỗi thành phần liên thông của một rừng là một đồ thị liên thông không có chu trình, nên nó là một cây, và một rừng là hợp của các cây không có đỉnh chung. Đường đi $P_n$ và hình sao $K_{1,n-1}$ là cây. Chu trình $C_n$ không phải là cây, và $K_n$ với $n \ge 3$ cũng vậy. Đồ thị có một đỉnh là một cây, còn đồ thị không có đỉnh nào thì không, vì nó không có thành phần liên thông nào và ta không gọi nó là liên thông.
@@ -34,6 +40,9 @@ Ta dùng hai sự kiện từ Chương 10. Một cạnh không nằm trên chu t
 Cho $G$ là một rừng. Ta quy nạp theo $m$. Với $m = 0$, mỗi đỉnh là một thành phần liên thông, và $c = n$. Với $m \ge 1$, lấy một cạnh $e$. Cạnh này không nằm trên chu trình nào, nên nó là một cầu, và $G - e$ là một rừng có $m - 1$ cạnh và $c + 1$ thành phần liên thông. Theo giả thiết quy nạp $m - 1 = n - (c + 1)$, nên $m = n - c$.
 
 Cho $G$ có một chu trình, và cho $e$ là một cạnh của chu trình đó. Khi đó $e$ không phải là cầu, nên $G - e$ có $n$ đỉnh, $m - 1$ cạnh và $c$ thành phần liên thông. Theo @prop:conn-edges-components, $c \ge n - (m - 1)$, nên $m \ge n - c + 1$.
+:::
+
+::: lean prop:tree-forest-edges
 :::
 
 Một cây là một rừng liên thông, nên một cây có $n$ đỉnh có đúng $n - 1$ cạnh. Một rừng gồm 3 cây trên 20 đỉnh có 17 cạnh, dù các cây có hình dạng thế nào.

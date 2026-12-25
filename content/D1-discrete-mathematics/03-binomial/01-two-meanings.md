@@ -34,6 +34,9 @@ For each $n \ge 0$,
 $$ \sum_{k=0}^{n} \binom{n}{k} = 2^n . $$
 :::
 
+::: lean cor:bin-row-sum
+:::
+
 So row 4 sums to 16, as the opening found. In the sums of this chapter, an index that runs over "all $k$" runs over all integers, and we put $\binom{n}{k} = 0$ for $k < 0$ and for $k > n$. With this convention Pascal's rule @eq:bin-pascal-rule holds for all integers $k$, and many sums need no limits.
 
 ## Three ways to read one number

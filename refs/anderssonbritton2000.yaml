@@ -1,0 +1,11 @@
+key: anderssonbritton2000
+type: book
+authors: [Håkan Andersson, Tom Britton]
+title: Stochastic Epidemic Models and Their Statistical Analysis
+publisher: Springer
+series: Lecture Notes in Statistics
+volume: 151
+year: 2000
+doi: 10.1007/978-1-4612-1158-7
+open: false
+note: Lecture notes on random models of epidemics. Chapter 2 is on the standard SIR epidemic model, and Chapter 12 is on vaccination.

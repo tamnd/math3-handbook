@@ -1,7 +1,7 @@
 ---
 title: "Một hàm liên tục không có đạo hàm"
 source: content/N8-fourier-analysis/04-series-at-work/07-fwrk-nowhere.md
-source_hash: "a1956372"
+source_hash: "423ee51e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ Các trung bình Fejér làm giảm mọi hệ số trừ $\hat f(0)$. Một tru
 Với $N \ge 0$, ta gọi $T_N = 2 F_{2N+1} - F_N$ là **nhân de la Vallée Poussin**, trong đó $F_N$ là nhân Fejér.
 :::
 
+::: lean def:fwrk-vallee-poussin
+:::
+
 Theo phần 2 của @prop:fejr-fejer-formula, các hệ số của $T_N$ là
 $$ \hat T_N(n) = \begin{cases} 1 & |n| \le N + 1 , \\ 2 - \frac{|n|}{N + 1} & N + 1 \le |n| \le 2N + 2 , \\ 0 & |n| \ge 2N + 2 . \end{cases} $$ {#eq:fwrk-vallee-poussin}
-Vậy $T_N * f = 2 \sigma_{2N+1} f - \sigma_N f$, chính là trung bình của các tổng riêng $S_k f$ với $N + 1 \le k \le 2N + 1$. Trung bình này bắt đầu muộn, do đó có tên là trung bình trễ. @exr:fejr-vallee-poussin đã chỉ ra rằng $(T_N)$ là một dãy nhân tốt với chặn $A = 3$, mặc dù $T_N$ nhận giá trị âm. @fig:fwrk-vallee-poussin so sánh $T_5$ với $F_5$ và với nhân Dirichlet $D_5$.
+Vậy $T_N * f = 2 \sigma_{2N+1} f - \sigma_N f$, chính là trung bình của các tổng riêng $S_k f$ với $N + 1 \le k \le 2N + 1$. Trung bình này bắt đầu muộn, do đó có tên là trung bình trễ. @exr:fejr-vallee-poussin đã chỉ ra rằng $(T_N)$ là một dãy nhân tốt với cận $A = 3$, mặc dù $T_N$ nhận giá trị âm. @fig:fwrk-vallee-poussin so sánh $T_5$ với $F_5$ và với nhân Dirichlet $D_5$.
 
 ::: figure fig:fwrk-vallee-poussin {fig=n8-fwrk-vallee-poussin panels=2 width=1.0}
 (a)~Các nhân $T_5$ (nét liền), $F_5$ (nét đứt) và $D_5$ (nét chấm) trên $[-\pi, \pi]$, với các đỉnh $T_5(0) = 18$, $F_5(0) = 6$ và $D_5(0) = 11$. (b)~Các hệ số của chúng theo $n$. Các hệ số của $T_5$ bằng $1$ khi $|n| \le 6$ và giảm tuyến tính về $0$ tại $|n| = 12$.
@@ -26,7 +29,7 @@ Vậy $T_N * f = 2 \sigma_{2N+1} f - \sigma_N f$, chính là trung bình của c
 
 Ước lượng tiếp theo nói rằng các trung bình trễ nhìn thấy đạo hàm của $f$ tại một điểm, sai khác một thừa số $\log N$.
 
-::: proposition prop:fwrk-vallee-poussin (Các trung bình trễ tại một điểm khả vi)
+::: proposition prop:fwrk-vallee-poussin (Các trung bình trễ tại một điểm khả vi) {lean="none: Mathlib has no de la Vallée Poussin kernel"}
 Cho $f$ liên tục trên $\mathbb{T}$ và khả vi tại $\theta_0$. Tồn tại một hằng số $C$ sao cho với mọi $N \ge 0$
 $$ |(T_N * f)(\theta_0) - f(\theta_0)| \le C \, \frac{\log(N + 2)}{N + 1} , \qquad |(T_N * f)'(\theta_0)| \le C \log(N + 2) . $$
 :::
@@ -53,7 +56,7 @@ Với $M = N$ và $M = 2N + 1$, điều này cho cận thứ hai.
 
 Đặt $g(\theta) = W(\theta/\pi) = \sum_{k \ge 0} a^k \cos(b^k \theta)$. Khi $b$ là số nguyên, $g$ có chu kỳ $2\pi$, và $W$ có đạo hàm tại $x$ đúng khi $g$ có đạo hàm tại $\pi x$.
 
-::: theorem thm:fwrk-nowhere (Các hàm không đâu khả vi)
+::: theorem thm:fwrk-nowhere (Các hàm không đâu khả vi) {lean="none: Mathlib has no Weierstrass function and no proof that it is nowhere differentiable"}
 Cho $0 < a < 1$, cho $b \ge 2$ là một số nguyên, và giả sử $ab > 1$. Khi đó hàm Weierstrass $W$ không có đạo hàm hữu hạn tại điểm nào.
 :::
 

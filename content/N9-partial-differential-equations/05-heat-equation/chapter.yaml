@@ -1,0 +1,5 @@
+title: "The heat equation and the heat kernel"
+budget: 38
+concepts: [similarity-solution, infinite-propagation-speed, duhamel-principle, space-time-cylinder, parabolic-boundary, tychonoff-heat-example, smoothing-effect]
+figures: [n9-pht-opening, n9-pht-scaling, n9-pht-layer, n9-pht-duhamel, n9-pht-cellar, n9-pht-boundary, n9-pht-growth, n9-pht-tychonoff, n9-pht-backward, n9-pht-schemes]
+sources: [evans2010, john1982, strauss2008, fourier1822, duhamel1833, thomson1862, tychonoff1935b, widder1944, nirenberg1953, courant1928, einstein1905, mathlib2026]

@@ -1,7 +1,7 @@
 ---
 title: Cặp ghép ổn định
 source: content/D1-discrete-mathematics/12-matchings/05-stable-matchings.md
-source_hash: "d7ce0d97"
+source_hash: "f10b9880"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong các bài toán cho tới giờ, một cạnh hoặc được phép hoặc
 
 ## Thứ tự ưu tiên và cặp chặn
 
-Có $n$ [người đề nghị]{.idx} và $n$ [người nhận]{.idx}. Mỗi người đề nghị có một danh sách mọi người nhận theo thứ tự ưu tiên chặt, người tốt nhất đứng đầu, và mỗi người nhận có một danh sách như vậy gồm mọi người đề nghị. Một cặp ghép ở đây là một cặp ghép hoàn hảo của $K_{n,n}$: mỗi người đề nghị nhận một người nhận, và mỗi người nhận nhận một người đề nghị.
+Có $n$ [người đề nghị]{.idx} và $n$ [người nhận]{.idx}. Mỗi người đề nghị có một danh sách mọi người nhận theo thứ tự ưu tiên ngặt, người tốt nhất đứng đầu, và mỗi người nhận có một danh sách như vậy gồm mọi người đề nghị. Một cặp ghép ở đây là một cặp ghép hoàn hảo của $K_{n,n}$: mỗi người đề nghị nhận một người nhận, và mỗi người nhận nhận một người đề nghị.
 
 Một cặp $(p, r)$ gồm một người đề nghị và một người nhận không phải là bạn ghép của nhau là một [cặp chặn]{.idx} của một cặp ghép nếu $p$ thích $r$ hơn bạn ghép của mình và $r$ thích $p$ hơn bạn ghép của mình.
 
@@ -43,6 +43,9 @@ Có $n!$ cặp ghép hoàn hảo, nên kiểm tra tất cả là quá chậm khi
 7. trả về các cặp $(p, r)$ sao cho $r$ giữ $p$
 :::
 
+::: lean alg:gale-shapley
+:::
+
 Một người nhận không bao giờ chấp nhận dứt khoát. Người đó giữ đề nghị tốt nhất cho tới lúc đó và có thể bỏ nó sau này. Vì lý do này, phương pháp còn được gọi là [chấp nhận trì hoãn]{.idx}. @fig:gale-shapley-rounds chạy phương pháp trên các danh sách ở trên, với mọi người đề nghị tự do cùng đưa ra đề nghị một lúc trong mỗi vòng. Ở vòng 1, $A$ và $B$ đề nghị với $1$ và $C$ đề nghị với $2$. Người nhận $1$ thích $B$ hơn, nên giữ $B$ và từ chối $A$. Ở vòng 2, $A$ đề nghị với $2$, và $2$ thích $A$ hơn $C$, nên $C$ lại tự do. Ở vòng 3, $C$ đề nghị với $3$, và mọi người đề nghị đều được giữ.
 
 ::: figure fig:gale-shapley-rounds {fig=d1-gale-shapley-rounds width=1.0}
@@ -51,7 +54,7 @@ Thuật toán của Gale và Shapley trong ba vòng. Một mũi tên tô màu l�
 
 Kết quả $\{A2, B1, C3\}$ là ổn định. $B$ có lựa chọn đầu tiên của mình, nên không nằm trong cặp chặn nào. $A$ thích $1$ hơn $2$, nhưng $1$ thích bạn ghép $B$ của mình hơn $A$. $C$ thích $2$ hơn $3$, nhưng $2$ thích bạn ghép $A$ của mình hơn $C$.
 
-::: theorem thm:gale-shapley (Định lý Gale-Shapley)
+::: theorem thm:gale-shapley (Định lý Gale-Shapley) {lean="none: needs the bound on the number of proposals and the stability of the output of `matchGaleShapley`; the proof is long"}
 Với mọi danh sách ưu tiên, @alg:gale-shapley dừng sau nhiều nhất $n^2$ đề nghị, và nó trả về một cặp ghép ổn định. Vậy cặp ghép ổn định luôn tồn tại.
 :::
 

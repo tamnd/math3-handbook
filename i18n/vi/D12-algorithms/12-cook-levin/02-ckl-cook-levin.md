@@ -1,7 +1,7 @@
 ---
 title: "Định lý Cook-Levin"
 source: content/D12-algorithms/12-cook-levin/02-ckl-cook-levin.md
-source_hash: "0ce19220"
+source_hash: "051264e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Theo Chương 11 (@exr:npc-one-tape), một bộ kiểm chứng có thể là m�
 
 ::: definition def:ckl-tableau (Bảng cấu hình)
 Cho $M$ là một máy Turing một băng, $w$ là một đầu vào và $T \ge |w|$ là số bước. **Bảng cấu hình** của $M$ trên $w$ trong $T$ bước là bảng có các hàng $0, \dots, T$ và các ô $0, \dots, T$ trong mỗi hàng. Hàng $i$ là cấu hình của $M$ sau $i$ bước, hoặc là cấu hình cuối cùng nếu $M$ dừng sau ít hơn $i$ bước.
+:::
+
+::: lean def:ckl-tableau
 :::
 
 Trong $T$ bước đầu đọc di chuyển nhiều nhất $T$ ô từ ô 0, nên $T + 1$ ô chứa được cả lần chạy. Một máy đã dừng lặp lại hàng cuối của nó, và vì thế bảng cấu hình có đúng $T + 1$ hàng. Lần chạy chấp nhận trong vòng $T$ bước khi và chỉ khi hàng $T$ chứa trạng thái $q_{\mathrm{acc}}$. @fig:ckl-tableau cho thấy bảng cấu hình của một máy chấp nhận các xâu có một số lẻ chữ số một, trên đầu vào 10.
@@ -34,7 +37,10 @@ Với một ô $j$ của hàng $i + 1$, **cửa sổ** là các ô $j - 1$, $j$,
 3. nếu $b$ là một ký hiệu băng, $\nu = (r', b)$ khi đầu đọc di chuyển vào ô $j$, nghĩa là $a = (r, s)$ với $\delta(r, s)$ di chuyển sang phải, hoặc $c = (r, s)$ với $\delta(r, s)$ di chuyển sang trái; ngược lại $\nu = b$.
 :::
 
-::: lemma lem:ckl-windows (Các cửa sổ xác định hàng tiếp theo)
+::: lean def:ckl-window
+:::
+
+::: lemma lem:ckl-windows (Các cửa sổ xác định hàng tiếp theo) {lean="none: chứng minh kiểm tra từng cửa sổ với bước của máy, và chứng minh này dài"}
 Cho hàng $i$ là một cấu hình của $M$ với đầu đọc tại một ô $h \le T - 1$. Một hàng gồm $T + 1$ ký hiệu là cấu hình kế tiếp của hàng $i$ khi và chỉ khi mọi cửa sổ của nó với hàng $i$ đều hợp lệ.
 :::
 
@@ -52,7 +58,7 @@ Trong gói Go, hàm `next` tính $\nu(a, b, c)$ từ các quy tắc của máy, 
 
 ## Định lý
 
-::: theorem thm:ckl-cook-levin (Cook-Levin)
+::: theorem thm:ckl-cook-levin (Cook-Levin) {lean="none: chứng minh cần bổ đề rằng các cửa sổ xác định hàng tiếp theo, mà thư viện này chưa phát biểu"}
 CNF-SAT là NP-đầy đủ.
 :::
 

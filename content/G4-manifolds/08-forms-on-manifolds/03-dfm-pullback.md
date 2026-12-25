@@ -22,6 +22,9 @@ $$ (F^*\omega)_p(v_1, \dots, v_k) = \omega_{F(p)}\big( dF_p(v_1), \dots, dF_p(v_
 For a function, $F^* f = f \circ F$.
 :::
 
+::: lean def:dfm-pullback
+:::
+
 This is the pullback of tensor fields @eq:tlie-pullback-tensor, applied to an alternating tensor field. A swap of $v_i$ and $v_j$ swaps $dF_p(v_i)$ and $dF_p(v_j)$, so $F^*\omega$ is alternating. Chapter 7 showed that it is smooth. The map $F$ need not be a diffeomorphism, nor between manifolds of one dimension: forms pull back by every smooth map. Vector fields do not.
 
 The pullback obeys these rules, for $\alpha$, $\beta$ forms and $f$ a function on $N$, and $G \colon N \to P$ smooth.
@@ -43,7 +46,7 @@ The restriction of a form to a submanifold is a pullback. If $\iota \colon S \to
 
 In the polar example the factor $r$ is the Jacobian determinant of $F$. This holds for every top form.
 
-::: proposition prop:dfm-top-pullback (The pullback of a top form)
+::: proposition prop:dfm-top-pullback (The pullback of a top form) {lean="none: this library has not stated it yet"}
 Let $F \colon M \to N$ be a smooth map of $n$-manifolds, with charts $(x^j)$ on $M$ and $(y^i)$ on $N$. Then
 $$ F^*\big( g \, dy^1 \wedge \dots \wedge dy^n \big) = (g \circ F) \, \det\Big( \frac{\partial F^i}{\partial x^j} \Big) \, dx^1 \wedge \dots \wedge dx^n . $$ {#eq:dfm-top-pullback}
 :::

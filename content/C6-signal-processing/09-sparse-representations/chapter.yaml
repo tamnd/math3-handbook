@@ -1,0 +1,5 @@
+title: "Sparse representations"
+budget: 28
+concepts: [sparse-vector, best-k-term-approximation, wavelet-thresholding, redundant-dictionary, spark-of-matrix, mutual-coherence, welch-bound, orthogonal-matching-pursuit, basis-pursuit, dual-certificate, dictionary-learning]
+figures: [c6-sprs-coefficients, c6-sprs-stechkin, c6-sprs-jump, c6-sprs-threshold, c6-sprs-coherence, c6-sprs-comb, c6-sprs-balls, c6-sprs-recovery, c6-sprs-learning]
+sources: [mallat2009, foucartrauhut2013, elad2010, welch1974, mallatzhang1993, pati1993, donohojohnstone1994, natarajan1995, chendonohosaunders1998, engan1999, donohohuo2001, eladbruckstein2002, donohoelad2003, gribonvalnielsen2003, tropp2004, tibshirani1996, aharonelad2006, donohostark1989, karp1972, mathlib2026]

@@ -8,6 +8,9 @@ From now on, $T$ is an operator on $V$: a linear map from $V$ to $V$. An eigenve
 A subspace $U$ of $V$ is an **invariant subspace** of $T$, or is invariant under $T$, when $Tu$ is in $U$ for each $u$ in $U$.
 :::
 
+::: lean def:inv-invariant-subspace
+:::
+
 ::: example ex:inv-first-invariant (First examples)
 1. The subspaces $\{0\}$ and $V$ are invariant under each operator.
 2. The kernel $\ker T$ is invariant: for $u$ in $\ker T$, $Tu = 0$ is in $\ker T$.
@@ -31,7 +34,7 @@ The line is invariant exactly when $Tv$ is in $\operatorname{span}(v)$, that is,
 
 A vector $v$ that is not an eigenvector leaves its line. Each invariant subspace that contains $v$ then contains $Tv$, then $T^2 v$, and so on. The next proposition finds the smallest such subspace.
 
-::: proposition prop:inv-smallest-invariant (The invariant subspace of a vector)
+::: proposition prop:inv-smallest-invariant (The invariant subspace of a vector) {lean="none: this library has not stated it yet: the proof needs the first index d of a linear dependence among the vectors T to the j of v"}
 Let $V$ be finite-dimensional, let $v \neq 0$, and let $d$ be the first index for which $T^d v$ is in $\operatorname{span}(v, Tv, \dots, T^{d-1} v)$. Then $U = \operatorname{span}(v, Tv, \dots, T^{d-1} v)$ is invariant under $T$, it has dimension $d$, and it is contained in each invariant subspace of $T$ that contains $v$.
 :::
 
@@ -43,6 +46,9 @@ Chapter 7 calls $U$ the cyclic subspace of $v$ and builds the rational canonical
 
 ::: definition def:inv-restriction (Restriction)
 Let $U$ be invariant under $T$. The **restriction** of $T$ to $U$ is the operator $T|_U \colon U \to U$ given by $T|_U(u) = Tu$.
+:::
+
+::: lean def:inv-restriction
 :::
 
 The restriction is linear because $T$ is, and it is an operator on $U$ because $U$ is invariant. Its eigenvectors are the eigenvectors of $T$ that lie in $U$. In the opening example, the restriction of $A$ to the plane $z = 0$ has the matrix $\begin{bmatrix} 1 & -1 \\ 1 & 1 \end{bmatrix}$ in the basis $e_1, e_2$.
@@ -70,6 +76,9 @@ If $U$ and $W$ are invariant under $T$, then $U + W$ and $U \cap W$ are invarian
 
 ::: proof
 $T(u + w) = Tu + Tw$ is in $U + W$. If $v$ is in $U$ and in $W$, then $Tv$ is in both. For $u$ in $U$, $(T - \lambda I)u = Tu - \lambda u$ is in $U$, and $T^2 u = T(Tu)$ is in $U$.
+:::
+
+::: lean prop:inv-sum-intersection
 :::
 
 ::: pitfall pit:inv-not-fixed (Invariant does not mean fixed)

@@ -1,7 +1,7 @@
 ---
 title: Phương pháp của Tait
 source: content/F7-type-theory/02-simple-types/06-stlc-tait.md
-source_hash: "750efe3b"
+source_hash: "aef9b378"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Với mỗi kiểu $A$ định nghĩa một tập $\mathrm{Red}_A$ các hạng t
 2. $\mathrm{Red}_{A \to B}$ là tập các hạng thức $M$ sao cho $M N \in \mathrm{Red}_B$ với mọi $N \in \mathrm{Red}_A$.
 
 Một hạng thức thuộc $\mathrm{Red}_A$ là một **hạng thức khả quy** kiểu $A$. Một hạng thức là trung tính nếu nó không phải là một phép trừu tượng hóa, tức là nếu nó là một biến hoặc một phép áp dụng.
+:::
+
+::: lean def:stlc-reducible
 :::
 
 Các tập $\mathrm{Red}_A$ chứa các hạng thức thuần, có kiểu hay không. Một hạng thức trung tính $M$ có tính chất là đặt nó trước một đối số không tạo ra redex nào: các redex của $M N$ là các redex của $M$ và của $N$, vì $M$ không phải là một $\lambda$.
@@ -75,6 +78,9 @@ Với CR2, cho $M \in \mathrm{Red}_{A \to B}$, $M \to_\beta M'$ và $N \in \math
 Với CR3, tính chất mang ý tưởng, cho $M$ trung tính với mọi kết quả rút gọn một bước của nó thuộc $\mathrm{Red}_{A \to B}$, và cho $N \in \mathrm{Red}_A$. Ta phải chỉ ra $M N \in \mathrm{Red}_B$. Theo CR1 cho $A$, $N \in \mathrm{SN}$, và ta chứng minh khẳng định bằng quy nạp theo $\nu(N)$. Hạng thức $M N$ là trung tính, nên theo CR3 cho $B$ chỉ cần chỉ ra rằng mỗi kết quả rút gọn một bước của $M N$ thuộc $\mathrm{Red}_B$. Vì $M$ không phải là một phép trừu tượng hóa, $M N$ không phải là một redex, và một bước của $M N$ là một bước bên trong $M$ hoặc một bước bên trong $N$. Một bước $M N \to_\beta M' N$ cho $M' \in \mathrm{Red}_{A \to B}$ theo giả thiết, nên $M' N \in \mathrm{Red}_B$. Một bước $M N \to_\beta M N'$ cho $N' \in \mathrm{Red}_A$ theo CR2 cho $A$, và $\nu(N') < \nu(N)$, nên $M N' \in \mathrm{Red}_B$ theo giả thiết quy nạp.
 :::
 
+::: lean prop:stlc-reducible-sn
+:::
+
 CR3 là chỗ cần đến các hạng thức trung tính. Nếu $M$ là một phép trừu tượng hóa $\lambda x.P$, thì $M N$ sẽ có bước $(\lambda x.P) N \to_\beta P[x := N]$ tại gốc, bước này không phải là một bước bên trong $M$ hay $N$. Giả thiết về các kết quả rút gọn của $M$ sẽ không nói gì về bước đó. Bước 2 xử lý trường hợp này.
 
 ## Bước 2: phép trừu tượng hóa
@@ -86,7 +92,10 @@ Nếu $P \to_\beta P'$, thì $P[x := N] \to_\beta P'[x := N]$ với mọi hạng
 :::
 
 ::: proof
-Bằng quy nạp theo định nghĩa của $\to_\beta$. Với một bước tại gốc, $P = (\lambda y.Q) R$ và $P' = Q[y := R]$, với $y$ được đổi tên để $y \ne x$ và $y \notin \operatorname{FV}(N)$. Khi đó $P[x := N] = (\lambda y.Q[x := N])(R[x := N])$, hạng thức bước tới $Q[x := N][y := R[x := N]]$, và đây là $Q[y := R][x := N] = P'[x := N]$ theo bổ đề thế @thm:ulc-substitution-lemma. Một bước bên trong một phần của $P$ trở thành một bước bên trong cùng phần đó của $P[x := N]$, theo giả thiết quy nạp.
+Bằng quy nạp theo định nghĩa của $\to_\beta$. Với một bước tại gốc, $P = (\lambda y.Q) R$ và $P' = Q[y := R]$, với $y$ được đổi tên để $y \ne x$ và $y \notin \operatorname{FV}(N)$. Khi đó $P[x := N] = (\lambda y.Q[x := N])(R[x := N])$, hạng thức bước tới $Q[x := N][y := R[x := N]]$, và đây là $Q[y := R][x := N] = P'[x := N]$ theo bổ đề thế (@thm:ulc-substitution-lemma). Một bước bên trong một phần của $P$ trở thành một bước bên trong cùng phần đó của $P[x := N]$, theo giả thiết quy nạp.
+:::
+
+::: lean lem:stlc-subst-step
 :::
 
 ::: lemma lem:stlc-abstraction (Phép trừu tượng hóa khả quy)
@@ -101,6 +110,9 @@ Hạng thức $(\lambda x.P) N$ là trung tính, nên theo CR3 cho $B$ chỉ c�
 1. Bước tại gốc cho $P[x := N]$, thuộc $\mathrm{Red}_B$ theo tính chất của $P$.
 2. Một bước bên trong $P$ cho $(\lambda x.P') N$ với $P \to_\beta P'$. Với mọi $N'' \in \mathrm{Red}_A$, $P[x := N''] \to_\beta P'[x := N'']$ theo @lem:stlc-subst-step, nên $P'[x := N''] \in \mathrm{Red}_B$ theo CR2. Vậy $P'$ có tính chất của bổ đề, và $\nu(P') < \nu(P)$; giả thiết quy nạp cho $(\lambda x.P') N \in \mathrm{Red}_B$.
 3. Một bước bên trong $N$ cho $(\lambda x.P) N'$ với $N \to_\beta N'$. Khi đó $N' \in \mathrm{Red}_A$ theo CR2 và $\nu(N') < \nu(N)$, nên giả thiết quy nạp cho $(\lambda x.P) N' \in \mathrm{Red}_B$.
+:::
+
+::: lean lem:stlc-abstraction
 :::
 
 ## Bước 3: mọi hạng thức có kiểu đều khả quy
@@ -123,6 +135,9 @@ Nếu quy tắc cuối là ${\to}\mathrm{E}$, thì $M = P Q$ với $\Gamma \vdas
 Nếu quy tắc cuối là ${\to}\mathrm{I}$, trường hợp mang ý tưởng, thì $M = \lambda y.P$ và $B = C \to D$ với $\Gamma, y : C \vdash P : D$. Đổi tên $y$ trong hạng thức và trong phép suy dẫn, như trong chứng minh của @prop:stlc-weakening, để $y$ khác mỗi $x_i$ và không tự do trong $N_i$ nào. Khi đó $M[\vec{x} := \vec{N}] = \lambda y.P[\vec{x} := \vec{N}]$. Cho $N \in \mathrm{Red}_C$. Theo @eq:stlc-simultaneous, $P[\vec{x} := \vec{N}][y := N] = P[\vec{x} := \vec{N}, y := N]$, và giả thiết quy nạp cho phép suy dẫn của $\Gamma, y : C \vdash P : D$, với danh sách $\vec{N}, N$, nói rằng hạng thức này thuộc $\mathrm{Red}_D$. Vậy @lem:stlc-abstraction cho $\lambda y.P[\vec{x} := \vec{N}] \in \mathrm{Red}_{C \to D}$.
 :::
 
+::: lean thm:stlc-tait
+:::
+
 Phép quy nạp là trên phép suy dẫn, và phát biểu đúng cho mọi phép thế cùng một lúc. Đây là lý do của phép thế: với phát biểu đơn giản “nếu $\Gamma \vdash M : B$ thì $M \in \mathrm{Red}_B$”, trường hợp của ${\to}\mathrm{I}$ cần $P[y := N] \in \mathrm{Red}_D$, điều không nói về chính $P$, và giả thiết quy nạp sẽ không áp dụng được.
 
 ## Bước 4: chuẩn hóa mạnh
@@ -133,6 +148,9 @@ Mọi hạng thức định kiểu được của phép tính λ có kiểu đơ
 
 ::: proof
 Cho $x_1 : A_1, \dots, x_n : A_n \vdash M : B$. Mỗi biến $x_i$ thuộc $\mathrm{Red}_{A_i}$ theo @prop:stlc-reducible-sn. Vậy @thm:stlc-tait, với $N_i = x_i$, cho $M = M[x_1 := x_1, \dots, x_n := x_n] \in \mathrm{Red}_B$, và $M \in \mathrm{SN}$ theo CR1. Một hạng thức phong cách Church có bản xóa kiểu chuẩn hóa mạnh, và mỗi phép rút gọn của nó khi xóa kiểu cho một phép rút gọn có cùng độ dài, nên nó cũng chuẩn hóa mạnh.
+:::
+
+::: lean thm:stlc-strong-normalization
 :::
 
 Tính chuẩn hóa yếu (@thm:stlc-weak-normalization) lại suy ra, và còn hơn thế: mọi chiến lược đều đạt tới dạng chuẩn tắc, và theo định lý Church-Rosser của Chương 1 đó là cùng một dạng chuẩn tắc. Vậy hai hạng thức có kiểu chuyển đổi β được cho nhau đúng khi chúng có cùng dạng chuẩn tắc, và điều này có thể được quyết định bằng cách chuẩn hóa cả hai. Lean kiểm tra đẳng thức định nghĩa của nó bằng phép rút gọn theo một cách tương tự, với nhiều quy tắc hơn, dù phép kiểm tra của nó nói chung không phải là một thủ tục quyết định, và Chương 12 quay lại vấn đề này.

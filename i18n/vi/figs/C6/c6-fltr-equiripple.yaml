@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-fltr-equiripple.py in Vietnamese.
+# Alt: Hai đồ thị với các tần số từ 0 đến pi. Bên trái: biên độ gợn sóng quanh 1 cho đến 0.45 pi, giảm xuống, và gợn sóng quanh 0 từ 0.55 pi trở đi. Bên phải: sai số trên hai dải, ở tỉ lệ lớn hơn. Nó lần lượt chạm các mức cộng và trừ 0.0213 tại 18 điểm được đánh dấu, mỗi dải chín điểm.
+'(a)~the amplitude': '(a)~biên độ'
+'(b)~the error': '(b)~sai số'

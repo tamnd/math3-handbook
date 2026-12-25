@@ -23,6 +23,9 @@ For $l \ne c$ the difference $d_{il} - d_{ic}$ is positive, so its term tends to
 For part 2 we prove a little more: if $M_\sigma \to M$ as $\sigma \to 0$, and the points have unique nearest centres in $M$ and no empty clusters, then $E_\sigma(M_\sigma) \to L(M)$. Let $\delta > 0$ be the least gap $d_{il} - d_{ic}$ over all $i$ and all $l \ne c$, computed for $M$. The gaps are continuous in the centres, so for $\sigma$ small they are at least $\delta / 2$ for $M_\sigma$, with the same nearest centres. Each term with $l \ne c$ is then at most $\exp(-\delta / (4\sigma^2))$, so the responsibilities for $M_\sigma$ tend to the indicators of the clusters $C_j$ of $M$. So $N_j \to \lvert C_j \rvert > 0$, and $\sum_i \gamma_{ij} x_i \to \sum_{i \in C_j} x_i$. The quotient tends to the mean of $C_j$, which is the $j$th centre of $L(M)$. Part 2 follows by induction on $t$.
 :::
 
+::: lean thm:gmm-hard-limit
+:::
+
 The assumptions matter. With a tie and $M$ fixed, the limit of part 1 splits the point between the nearest centres. In part 2 a tie can make the limit differ from Lloyd's algorithm with its tie-break. @fig:gmm-hard shows the limit on simulated data, from the same start for all $\sigma$.
 
 ::: figure fig:gmm-hard {fig=c5-gmm-hard width=0.95}

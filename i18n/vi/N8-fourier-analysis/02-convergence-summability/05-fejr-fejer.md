@@ -1,7 +1,7 @@
 ---
 title: "Định lý Fejér"
 source: content/N8-fourier-analysis/02-convergence-summability/05-fejr-fejer.md
-source_hash: "37ec82d4"
+source_hash: "5b7fc7bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 Cho $\sum_{n \ge 0} a_n$ là một chuỗi số phức với các tổng riêng $s_N = a_0 + \dots + a_N$. Ta gọi **trung bình Cesàro** cấp $N$ của chuỗi là
 $$ \sigma_N = \frac{s_0 + s_1 + \dots + s_N}{N + 1} . $$
 Chuỗi khả tổng Cesàro tới $s$ nếu $\sigma_N \to s$. Với $f$ khả tích trên đường tròn, các trung bình Cesàro của chuỗi Fourier của nó là $\sigma_N f = \frac{1}{N + 1} \sum_{k=0}^{N} S_k f$, các trung bình Fejér của $f$.
+:::
+
+::: lean def:fejr-cesaro-mean
 :::
 
 Nếu $s_N \to s$ thì $\sigma_N \to s$. Cho $\varepsilon > 0$, chọn $K$ sao cho $|s_k - s| < \varepsilon$ với $k > K$. Khi đó
@@ -23,7 +26,10 @@ Với $N \ge 0$, **nhân Fejér** là
 $$ F_N(t) = \frac{D_0(t) + D_1(t) + \dots + D_N(t)}{N + 1} . $$
 :::
 
-::: proposition prop:fejr-fejer-formula (Nhân Fejér)
+::: lean def:fejr-fejer-kernel
+:::
+
+::: proposition prop:fejr-fejer-formula (Nhân Fejér) {lean="none: Mathlib has no Fejér kernel"}
 Cho $N \ge 0$.
 
 1. $\sigma_N f = F_N * f$ với mọi $f$ khả tích trên đường tròn.
@@ -41,7 +47,7 @@ Phần 3. Công thức tích của các hàm sin cho $2 \sin \frac{t}{2} \sin \b
 $$ \sum_{k=0}^{N} D_k(t) = \sum_{k=0}^{N} \frac{\sin \big( (k + \frac12) t \big)}{\sin \frac{t}{2}} = \frac{\sin^2 \big( (N + 1) t / 2 \big)}{\sin^2 (t/2)} . $$
 Tại $t = 0$, phần 2 cho $\sum_n \big( 1 - \frac{|n|}{N + 1} \big) = (2N + 1) - \frac{N (N + 1)}{N + 1} = N + 1$.
 
-Phần 4. Phần 3 cho thấy $F_N \ge 0$, và trung bình là hệ số của $e^{i0t}$ trong phần 2, bằng $1$. Theo phần 2 và bất đẳng thức tam giác, $F_N(t) \le F_N(0) = N + 1$. Theo phần 3, $\sin^2 \le 1$ ở tử số, và $|\sin \frac{t}{2}| \ge \frac{|t|}{\pi}$ với $|t| \le \pi$, điều này cho chặn thứ hai.
+Phần 4. Phần 3 cho thấy $F_N \ge 0$, và trung bình là hệ số của $e^{i0t}$ trong phần 2, bằng $1$. Theo phần 2 và bất đẳng thức tam giác, $F_N(t) \le F_N(0) = N + 1$. Theo phần 3, $\sin^2 \le 1$ ở tử số, và $|\sin \frac{t}{2}| \ge \frac{|t|}{\pi}$ với $|t| \le \pi$, điều này cho cận thứ hai.
 :::
 
 @fig:fejr-fejer so sánh hai nhân.
@@ -52,7 +58,7 @@ Nhân Dirichlet $D_N$ (nét mảnh) và nhân Fejér $F_N$ (nét đậm) với (
 
 ## Định lý
 
-::: theorem thm:fejr-fejer (Định lý Fejér)
+::: theorem thm:fejr-fejer (Định lý Fejér) {lean="none: Mathlib has no Fejér kernel and no Cesàro means of Fourier series"}
 Cho $f$ khả tích trên đường tròn.
 
 1. Nếu $f$ liên tục thì $\sigma_N f \to f$ đều trên đường tròn.
@@ -84,7 +90,7 @@ N7, Mục 5.2 đã chứng minh phần 1 bằng định lý Banach-Steinhaus. C�
 
 Theo phần 4 của @prop:fejr-fejer-formula, $F_N$ không vượt quá $N + 1$ và giảm như $t^{-2}$, đúng dáng của các nhân trong N6. Thác triển $f$ từ $[-\pi, \pi)$ thành một hàm tuần hoàn trên $\mathbb{R}$, hàm này khả tích địa phương; một điểm $\theta$ là một điểm Lebesgue của $f$ nếu nó là một điểm Lebesgue của thác triển này theo nghĩa của @def:ldiff-lebesgue-point.
 
-::: corollary cor:fejr-lebesgue-points (Sự hội tụ tại các điểm Lebesgue)
+::: corollary cor:fejr-lebesgue-points (Sự hội tụ tại các điểm Lebesgue) {lean="none: Mathlib has Lebesgue points but no Fejér means of Fourier series"}
 Cho $f \in L^1(\mathbb{T})$. Tại mọi điểm Lebesgue $\theta$ của $f$, $\sigma_N f(\theta) \to f(\theta)$. Vậy $\sigma_N f \to f$ hầu khắp nơi.
 :::
 

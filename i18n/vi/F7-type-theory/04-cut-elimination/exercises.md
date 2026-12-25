@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/04-cut-elimination/exercises.md
-source_hash: "eff46002"
+source_hash: "b28b8102"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Cột cuối của bảng ở @sec:cutel-hauptsatz cho kích thước $g_n$ củ
 
 ::: exercise exr:cutel-lean-term {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh $\neg\neg(\neg\neg A \to A)$ (công thức 16 trong hai mươi công thức) bằng `itauto`, và in các tiên đề của nó. Sau đó viết bằng tay một hạng thức chứng minh cho nó, và cũng kiểm tra nó bằng `#print axioms`. Chạy `itauto` trên công thức 20, $((A \to B) \to B) \to (B \to A) \to A$, và cho biết vì sao nó thất bại.
+:::
+
+::: lean exr:cutel-lean-term
 :::
 
 ::: exercise exr:cutel-lk-tautology {level=2}

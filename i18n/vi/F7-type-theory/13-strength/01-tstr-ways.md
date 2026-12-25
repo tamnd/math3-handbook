@@ -1,7 +1,7 @@
 ---
 title: Hai cách chứng minh tính phi mâu thuẫn
 source: content/F7-type-theory/13-strength/01-tstr-ways.md
-source_hash: "2f81ac2a"
+source_hash: "039b13a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một lý thuyết kiểu có một kiểu rỗng $\bot$ là phi mâu thuẫn kh
 
 Một lý thuyết $T$ là **phi mâu thuẫn tương đối** với một lý thuyết $S$, hay phi mâu thuẫn so với $S$, khi số học Peano chứng minh $\mathrm{Con}_S \to \mathrm{Con}_T$. Khi đó một mâu thuẫn trong $T$ sẽ cho, bằng một phép tính, một mâu thuẫn trong $S$. **Độ mạnh phi mâu thuẫn** của một lý thuyết sắp thứ tự các lý thuyết theo quan hệ này. $S$ mạnh ít nhất bằng $T$ khi $T$ phi mâu thuẫn tương đối với $S$, và hai lý thuyết phi mâu thuẫn ngang nhau khi mỗi lý thuyết phi mâu thuẫn tương đối với lý thuyết kia. $S$ mạnh hơn $T$ khi $S$ chứng minh $\mathrm{Con}_T$.
 
-::: proposition prop:tstr-second-incompleteness (Một chứng minh tính phi mâu thuẫn cần nhiều hơn)
+::: proposition prop:tstr-second-incompleteness (Một chứng minh tính phi mâu thuẫn cần nhiều hơn) {lean="none: Mathlib không có định lý bất toàn thứ hai"}
 Cho $T$ là một lý thuyết phi mâu thuẫn có một tập tiên đề quyết định được và diễn giải được số học Peano. Nếu một lý thuyết $S$ chứng minh $\mathrm{Con}_T$, thì $T$ không chứng minh mọi câu của số học mà $S$ chứng minh. Nói riêng, $T$ không chứng minh $\mathrm{Con}_T$.
 :::
 
@@ -44,6 +44,9 @@ Khi đó không hạng thức đóng nào có kiểu $\bot$.
 
 ::: proof
 Cho $t$ là một hạng thức đóng có kiểu $\bot$. Theo điều kiện 1, $t$ rút gọn về một dạng chuẩn tắc $t'$, và $t'$ đóng, vì phép rút gọn không thêm biến tự do nào. Theo điều kiện 2, $t'$ có kiểu $\bot$. Theo điều kiện 3, đầu của $t'$ là một hàm tạo của $\bot$. Không có hàm tạo nào như vậy, nên không có $t$ nào như vậy.
+:::
+
+::: lean thm:tstr-normalization-consistency
 :::
 
 Phương pháp thứ hai dùng một mô hình. Nó diễn giải mỗi kiểu là một tập hợp và mỗi hạng thức đóng là một phần tử của tập của kiểu của nó, sao cho các quy tắc được thỏa mãn. Nó diễn giải $\bot$ là tập rỗng. Khi đó một hạng thức đóng có kiểu $\bot$ sẽ là một phần tử của $\emptyset$. @sec:tstr-set-model dựng các mô hình như vậy.

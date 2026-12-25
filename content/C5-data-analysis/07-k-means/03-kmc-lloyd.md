@@ -8,6 +8,9 @@ title: Lloyd's algorithm
 **Lloyd's algorithm** starts from centres $M = (m_1, \dots, m_k)$ and repeats two steps. The assignment step puts each point in the cluster of a nearest centre. A point keeps its old label when its old centre is among the nearest ones, and otherwise it takes the least index of a nearest centre. The update step moves each centre to the mean of its cluster, and the centre of an empty cluster stays where it is. The algorithm stops when an assignment step changes no label.
 :::
 
+::: lean def:kmc-lloyd
+:::
+
 The rule for ties matters for the proof below: a point changes its cluster only when another centre is strictly nearer.
 
 ::: algorithm alg:kmc-lloyd (Lloyd's algorithm)
@@ -67,6 +70,9 @@ For part 2, suppose the labels change at each of the steps $1, \dots, t$. By par
 For part 3, let $\mathcal{C}$ be the final partition. Each point lies in the cluster of a nearest centre, and by assumption this centre is the only nearest one. Let $\delta > 0$ be the least gap, over all points, between the distance to the second nearest centre and the distance to the nearest. Let $M'$ have $\lVert m'_j - m_j \rVert < \delta / 2$ for each $j$. By the triangle inequality each distance changes by less than $\delta / 2$, so each point still has $m'_{\ell_i}$ as its only nearest centre in $M'$. So $\varphi(M') = W(\mathcal{C}, M')$. Each nonempty cluster has its mean in $M$, and @prop:kmc-mean gives
 $$ \varphi(M') = W(\mathcal{C}) + \sum_{j : C_j \ne \emptyset} |C_j| \, \lVert m'_j - m_j \rVert^2 \ge W(\mathcal{C}) = \varphi(M) . $$
 If no cluster is empty, the sum is positive for $M' \ne M$.
+:::
+
+::: lean thm:kmc-lloyd-terminates
 :::
 
 The bound $k^n$ is far too large. On @fig:kmc-lloyd the algorithm stops after four steps.

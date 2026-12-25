@@ -14,6 +14,9 @@ at a point $x$ with $f(x) > 0$. For two classes we write $p(x) = p_1(x)$.
 The error rate of a classifier $g$ is $R(g) = P(g(X) \ne Y)$, the expected loss when a wrong class costs 1 and a right class costs 0. The **Bayes classifier** $g^*$ assigns to $x$ a class $k$ with the largest $p_k(x)$, or with the largest $\pi_k f_k(x)$, which is the same; a tie goes to the smallest such $k$. Its error rate $R^* = R(g^*)$ is the **Bayes error**.
 :::
 
+::: lean def:clf-bayes
+:::
+
 ::: theorem thm:clf-bayes-optimal (The Bayes classifier is optimal)
 Every classifier $g$ whose sets $\{x : g(x) = k\}$ are Borel sets has $R(g) \ge R^*$, and
 $$ R^* = 1 - E\Big[ \max_k p_k(X) \Big] . $$
@@ -23,6 +26,9 @@ $$ R^* = 1 - E\Big[ \max_k p_k(X) \Big] . $$
 The probability that $g$ is right is
 $$ P(g(X) = Y) = \sum_{k=1}^K \int_{\{g = k\}} \pi_k f_k(x) \, dx = \int \pi_{g(x)} f_{g(x)}(x) \, dx = E\big[ p_{g(X)}(X) \big] , $$
 since $\pi_k f_k(x) = p_k(x) f(x)$. At each $x$, $p_{g(x)}(x) \le \max_k p_k(x) = p_{g^*(x)}(x)$. Taking the mean gives $1 - R(g) \le E[\max_k p_k(X)] = 1 - R^*$.
+:::
+
+::: lean thm:clf-bayes-optimal
 :::
 
 For two classes, $g^*(x) = 1$ when $p(x) > 1/2$, and $R^* = E[\min(p(X), 1 - p(X))]$. The Bayes error is the error that remains when the law is known: two tumours with the same measurements can still differ in class.
@@ -55,6 +61,9 @@ $$ p(x) > \frac{c_0}{c_0 + c_1} . $$
 As in the proof of @thm:clf-bayes-optimal, the expected cost of $g$ is
 $$ \int \Big( c_1 \, p(x) \, \mathbf{1}\{g(x) = 0\} + c_0 \, (1 - p(x)) \, \mathbf{1}\{g(x) = 1\} \Big) f(x) \, dx . $$
 At each $x$ the integrand is least when $g(x) = 1$ if $c_0 (1 - p(x)) < c_1 p(x)$, which is the stated condition, and $g(x) = 0$ otherwise.
+:::
+
+::: lean prop:clf-cost-threshold
 :::
 
 For $c_0 = c_1$ this is the Bayes classifier. If a missed cancer costs 10 times a false alarm, the threshold is $1/11 \approx 0.091$. In the Gaussian example the boundary moves left to $x = 1 + \frac12 \log \frac{7}{30} = 0.2724$. The probability of a missed class 1 falls from 0.0847 to 0.0126, and that of a false alarm rises from 0.0541 to 0.2749.

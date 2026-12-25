@@ -1,0 +1,5 @@
+# The labels of figs/C6/c6-fftp-weak-tone.py in Vietnamese.
+# Alt: Mức theo đêxiben tại các ngăn từ 40 đến 90. Các chấm rỗng trên một đường nét đứt, ứng với cửa sổ chữ nhật, giảm chậm ở hai bên của âm mạnh và chỉ cho thấy một bậc nhỏ gần ngăn 70. Các chấm đặc trên một đường liền, ứng với cửa sổ Hann, giảm nhanh ở hai bên của âm mạnh và có một ngọn đồi thứ hai gần ngăn 70, thấp hơn ngọn đồi thứ nhất 40 đêxiben.
+'$\text{bin}$': '$\text{ngăn}$'
+"rectangular": "chữ nhật"
+"Hann": "Hann"

@@ -22,6 +22,9 @@ $$ f(x^{*} + e) = \tfrac{1}{2} x^{*\mathsf T} A x^{*} + e^{\mathsf T} A x^{*} + 
 The gradient of $\frac{1}{2} x^{\mathsf T} A x$ is $Ax$ for symmetric $A$, and the gradient of $b^{\mathsf T} x$ is $b$.
 :::
 
+::: lean prop:itm-quadratic
+:::
+
 The level sets of $f$ are ellipsoids around $x^{*}$, with axes along the eigenvectors of $A$. The axis for the eigenvalue $\lambda$ has a length proportional to $\lambda^{-1/2}$. So the ratio of the longest axis to the shortest is $\sqrt{\kappa}$, where $\kappa = \lambda_n/\lambda_1$ is the condition number.
 
 Suppose we are at $x$ with the residual $r$ and walk along a direction $p$. The function $\alpha \mapsto f(x + \alpha p)$ is a parabola, $f(x) - \alpha p^{\mathsf T} r + \frac{1}{2} \alpha^{2} p^{\mathsf T} A p$. Its minimum, the [exact line search]{.idx}, is at
@@ -35,6 +38,9 @@ The function falls fastest along the negative gradient, which is the residual. T
 ::: definition def:itm-steepest-descent (Steepest descent for a linear system)
 Let $A$ be symmetric positive definite. The [steepest descent]{.idx} method for $Ax = b$ starts from $x_0$ and computes, for $k = 0, 1, 2, \dots$,
 $$ r_k = b - A x_k , \qquad \alpha_k = \frac{r_k^{\mathsf T} r_k}{r_k^{\mathsf T} A r_k} , \qquad x_{k + 1} = x_k + \alpha_k r_k . $$ {#eq:itm-steepest}
+:::
+
+::: lean def:itm-steepest-descent
 :::
 
 One product with $A$ per step is enough, since $r_{k + 1} = r_k - \alpha_k A r_k$ reuses the product:
@@ -57,7 +63,7 @@ Non-example: the iteration $x_{k + 1} = x_k + \tau r_k$ with a fixed $\tau$ also
 
 ## The rate
 
-::: theorem thm:itm-descent-rate (Rate of steepest descent)
+::: theorem thm:itm-descent-rate (Rate of steepest descent) {lean="none: the proof needs the Kantorovich inequality, which Mathlib does not have"}
 Let $A$ be symmetric positive definite with the condition number $\kappa$, and $e_k = x^{*} - x_k$. Steepest descent satisfies
 $$ \lVert e_{k + 1} \rVert_A \le \frac{\kappa - 1}{\kappa + 1} \lVert e_k \rVert_A . $$
 :::

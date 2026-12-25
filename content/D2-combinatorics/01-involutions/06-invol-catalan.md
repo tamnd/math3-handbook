@@ -81,7 +81,7 @@ The function `DyckToNC` in `examples/D2/involution` is the stack reading of map 
 
 The third proof of the Catalan formula counts words by their rotations. Let $x = (x_1, \dots, x_N)$ be a sequence of integers, the steps. Its [partial sums]{.idx} are $s_j = x_1 + \dots + x_j$, with $s_0 = 0$. The [rotation]{.idx} of $x$ by $r$, for $0 \le r < N$, is $(x_{r+1}, \dots, x_N, x_1, \dots, x_r)$. Call a rotation good if all its partial sums $s_1, \dots, s_N$ are positive. The **cycle lemma** counts the good rotations.
 
-::: theorem thm:invol-cycle-lemma (The cycle lemma)
+::: theorem thm:invol-cycle-lemma (The cycle lemma) {lean="none: a long combinatorial proof on rotations"}
 Let $x_1, \dots, x_N$ be integers with $x_i \le 1$ for each $i$ and with the sum $k = x_1 + \dots + x_N \ge 1$. Then exactly $k$ of the $N$ rotations of $x$ are good.
 :::
 
@@ -148,7 +148,7 @@ A good word starts with $U$, and the rest stays at height at least 1 and ends at
 
 The same count with $a$ letters $+1$ and $b$ letters $-1$ gives the [[ballot-problem|ballot theorem]] of D1 again.
 
-::: corollary cor:invol-ballot (The ballot theorem by the cycle lemma)
+::: corollary cor:invol-ballot (The ballot theorem by the cycle lemma) {lean="none: rests on the cycle lemma"}
 Let $a > b \ge 0$. Of the $\binom{a+b}{a}$ words with $a$ letters $+1$ and $b$ letters $-1$, exactly $\frac{a - b}{a + b}\binom{a+b}{a}$ have all their partial sums positive.
 :::
 

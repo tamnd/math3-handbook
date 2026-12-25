@@ -8,12 +8,18 @@ Which single number should summarize a posterior? The answer depends on the cost
 A **loss function** is a function $L(\theta, a) \ge 0$ that gives the cost of the estimate $a$ when the parameter is $\theta$. The squared loss is $(\theta - a)^2$, and the absolute loss is $|\theta - a|$. For an estimator $\delta$, the risk is $R(\theta, \delta) = E_\theta L(\theta, \delta(X))$. Given the data, the posterior expected loss of $a$ is $\rho(a \mid x) = E(L(\theta, a) \mid x)$.
 :::
 
+::: lean def:conj-loss
+:::
+
 For the squared loss, the risk is the mean squared error of @def:pest-mse. The risk is a function of $\theta$, and two estimators usually have risks that cross. A prior turns the risk into one number.
 
 ::: definition def:conj-bayes-estimator (Bayes risk and Bayes estimator)
 The **Bayes risk** of an estimator $\delta$ under the prior $\pi$ is
 $$ r(\pi, \delta) = \int_\Theta R(\theta, \delta) \, \pi(\theta) \, d\theta = E\, L(\theta, \delta(X)) , $$
 where the second mean is over the joint law of $(\theta, X)$. An estimator that minimizes $r(\pi, \delta)$ over all estimators is a **Bayes estimator** for $\pi$ and $L$.
+:::
+
+::: lean def:conj-bayes-estimator
 :::
 
 ::: theorem thm:conj-posterior-mean-optimal (The posterior mean is the Bayes estimator for squared loss)
@@ -31,10 +37,16 @@ The right side is smallest at $a = m$.
 2. By the tower rule (@thm:tower-rule), $r(\pi, \delta) = E\big(E((\theta - \delta(X))^2 \mid X)\big) = E \rho(\delta(X) \mid X)$. By part 1, $\rho(\delta(x) \mid x) \ge \rho(\delta^*(x) \mid x)$ for every $x$. Take the mean over $X$.
 :::
 
+::: lean thm:conj-posterior-mean-optimal
+:::
+
 The proof gives a general recipe. To minimize the Bayes risk, minimize the posterior expected loss separately for each $x$. The same recipe gives other estimators for other losses.
 
 ::: proposition prop:conj-posterior-median (The posterior median for absolute loss)
 If $E|\theta| < \infty$, then $\rho(a \mid x) = E(|\theta - a| \mid x)$ is smallest when $a$ is a median of the posterior. So a posterior median is a Bayes estimator for the absolute loss.
+:::
+
+::: lean prop:conj-posterior-median
 :::
 
 The proof is @exr:conj-median. For the loss $L(\theta, a) = 1$ when $|\theta - a| > \varepsilon$, and 0 otherwise, the Bayes estimate tends to the posterior mode as $\varepsilon \to 0$. So the three summaries of @sec:conj-summaries are the answers to three losses.

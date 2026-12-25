@@ -111,11 +111,17 @@ In Mathlib the tensor product of two modules is `TensorProduct R M N`, written `
 2. Explain which part of @thm:tp-basis this checks, and which part it does not.
 :::
 
+::: lean exr:tp-lean-finrank
+:::
+
 ::: exercise exr:tp-lean-trace {level=3 lean=true}
 In Mathlib, `A ⊗ₖ B` is the Kronecker product of matrices (after `open scoped Kronecker`), indexed by pairs, and `Matrix.trace_kronecker` is the rule 4 of @prop:tp-kronecker-rules.
 
 1. Find `Matrix.trace_kronecker` and `Matrix.det_kronecker` in Mathlib and compare their statements with @prop:tp-kronecker-rules and @prop:tp-kronecker-det. Why does `det_kronecker` need a commutative ring and `trace_kronecker` does not?
 2. Prove `Matrix.trace (A ⊗ₖ B) = Matrix.trace A * Matrix.trace B` for square matrices over a commutative ring without `trace_kronecker`. (The lemmas `Matrix.kronecker_apply`, `Fintype.sum_prod_type` and `Finset.sum_mul_sum` help.)
+:::
+
+::: lean exr:tp-lean-trace
 :::
 
 ::: exercise exr:tp-rank-r-vs-c {level=3}
@@ -137,7 +143,7 @@ Make $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ a complex vector space by the 
 :::
 
 ::: exercise exr:tp-winograd {level=4 source=winograd1971}
-Prove that the tensor $\langle 2, 2, 2 \rangle$ of @eq:tp-matmul-tensor has rank exactly 7: no bilinear algorithm multiplies two $2 \times 2$ matrices with six products. Follow Winograd's paper. One way starts from a decomposition with six terms, chooses a product whose linear form in $A$ is not zero, and restricts $A$ to the kernel of that form, so that a bilinear map with fewer products is left. A count of the outputs that this map must still produce gives the contradiction.
+Prove that the tensor $\langle 2, 2, 2 \rangle$ of @eq:tp-matmul-tensor has rank exactly 7: no bilinear algorithm multiplies two $2 \times 2$ matrices with six products. Follow Winograd's paper. One way starts from a decomposition with six terms and chooses a product whose linear form in $A$ is not zero. It then restricts $A$ to the kernel of that form, so that a bilinear map with fewer products is left. A count of the outputs that this map must still produce gives the contradiction.
 :::
 
 ::: exercise exr:tp-alphatensor {level=4 source=fawzi2022 compute=true}

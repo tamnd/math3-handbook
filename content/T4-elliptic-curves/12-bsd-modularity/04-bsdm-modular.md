@@ -72,7 +72,7 @@ The coefficients $b_p$ of the cusp form of level 11 (bars) and the numbers $a_p 
 
 ## From forms to curves and back
 
-The coefficients of $f_{11}$ are multiplicative. Hecke defined operators $T_n$ on $S_2(\Gamma_0(N))$, and a common eigenvector with $b_1 = 1$ has multiplicative coefficients with the recursion of @prop:bsdm-local-factor. A *newform* is such an eigenform that does not come from a lower level. Eichler and Shimura proved that a newform $f \in S_2(\Gamma_0(N))$ with integer coefficients gives an elliptic curve $E_f$ over $\mathbb{Q}$ with $a_p(E_f) = b_p$ for every prime $p \nmid N$; that its conductor is $N$, and $a_p(E_f) = b_p$ for all $p$, is due to Igusa and Carayol [@diamond2005, Chapter 8]. It is a quotient of the Riemann surface of $\Gamma_0(N)$.
+The coefficients of $f_{11}$ are multiplicative. Hecke defined operators $T_n$ on $S_2(\Gamma_0(N))$, and a common eigenvector with $b_1 = 1$ has multiplicative coefficients with the recursion of @prop:bsdm-local-factor. A *newform* is such an eigenform that does not come from a lower level. Eichler and Shimura proved that a newform $f \in S_2(\Gamma_0(N))$ with integer coefficients gives an elliptic curve $E_f$ over $\mathbb{Q}$ with $a_p(E_f) = b_p$ for every prime $p \nmid N$. That its conductor is $N$, and $a_p(E_f) = b_p$ for all $p$, is due to Igusa and Carayol [@diamond2005, Chapter 8]. It is a quotient of the Riemann surface of $\Gamma_0(N)$.
 
 So forms give curves, and Section 12.5 goes the other way. A curve $E$ is *modular* if there is a newform $f$ of level $N$ with $a_n = b_n$ for all $n$, where $N$ is the conductor of $E$.
 

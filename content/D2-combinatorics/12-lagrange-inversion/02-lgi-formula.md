@@ -4,14 +4,14 @@ title: The Lagrange inversion formula
 
 This section states Lagrange's formula for the coefficients of $T$ and of its powers, and proves it with formal Laurent series. The proof is short, but it gives no hint why the factor $1/n$ appears. The proof with trees in @sec:lgi-plane-trees explains it.
 
-::: theorem thm:lgi-lagrange-inversion (The Lagrange inversion formula)
+::: theorem thm:lgi-lagrange-inversion (The Lagrange inversion formula) {lean="none: needs residues of formal Laurent series, not in Mathlib"}
 Let $\phi$ be a formal power series, and let $T$ be the solution of $T = x \, \phi(T)$ with $T(0) = 0$. Then for $n \ge 1$,
 $$ [x^n] \, T = \frac{1}{n} [w^{n-1}] \, \phi(w)^n . $$ {#eq:lgi-lagrange}
 :::
 
 The equation gives each coefficient of $T$ from the coefficients of a power of the known series $\phi$. This is the **Lagrange inversion formula**. The powers of $T$ have a formula of the same kind.
 
-::: theorem thm:lgi-lagrange-powers (Lagrange inversion for powers)
+::: theorem thm:lgi-lagrange-powers (Lagrange inversion for powers) {lean="none: rests on Lagrange inversion"}
 With $\phi$ and $T$ as in @thm:lgi-lagrange-inversion, for $k \ge 1$ and $n \ge 1$,
 $$ [x^n] \, T^k = \frac{k}{n} [w^{n-k}] \, \phi(w)^n . $$ {#eq:lgi-powers}
 For $n < k$ both sides are 0.
@@ -35,7 +35,7 @@ A [formal Laurent series]{.idx} in $w$ is a series $F = \sum_{n \ge -m} a_n w^n$
 
 The coefficient $[w^{-1}] F$ is the [formal residue]{.idx} of $F$. Two facts about it carry the proof.
 
-::: proposition prop:lgi-residue (Two residues)
+::: proposition prop:lgi-residue (Two residues) {lean="none: needs the derivative of formal Laurent series, not in Mathlib"}
 1. For each formal Laurent series $F$, $[w^{-1}] \, F' = 0$.
 2. If $F = w^m U(w)$ with an integer $m$ and a power series $U$ with $U(0) \ne 0$, then $[w^{-1}] \, F'/F = m$.
 :::

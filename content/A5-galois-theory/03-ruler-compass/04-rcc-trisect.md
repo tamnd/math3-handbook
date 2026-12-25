@@ -18,13 +18,16 @@ The number $x = 2\cos 20^\circ$ is a root of $x^3 - 3x - 1$, and this polynomial
 Put $\theta = 20^\circ$ in @eq:rcc-triple: $4c^3 - 3c = \cos 60^\circ = \frac12$. Multiply by 2 and write $x = 2c$; then $x^3 - 3x - 1 = 0$. A rational root of this monic polynomial is an integer dividing 1. But $1 - 3 - 1 = -3$ and $-1 + 3 - 1 = 1$, so there is none, and the cubic is irreducible by @thm:irrt-degree-three. Since $\mathbb{Q}(\cos 20^\circ) = \mathbb{Q}(x)$, both have degree 3.
 :::
 
+::: lean prop:rcc-cos20
+:::
+
 The three roots of $x^3 - 3x - 1$ are $2\cos 20^\circ$, $2\cos 140^\circ$ and $2\cos 260^\circ$, since each of these angles has triple $60^\circ$ up to a multiple of $360^\circ$. @fig:rcc-trisect shows the angle and the cubic.
 
 ::: figure fig:rcc-trisect {fig=a5-rcc-trisect width=0.95}
 Left: the angle of $60^\circ$ at 0, with the point $e^{i\pi/3}$ on the unit circle, and its third, $20^\circ$, with $e^{i\pi/9}$. Right: the graph of $x^3 - 3x - 1$ with its three real roots $2\cos 20^\circ \approx 1.879$, $2\cos 140^\circ \approx -1.532$ and $2\cos 260^\circ \approx -0.347$. None of them is rational, so all have degree 3.
 :::
 
-::: theorem thm:rcc-trisection (The angle of 60 degrees cannot be trisected)
+::: theorem thm:rcc-trisection (The angle of 60 degrees cannot be trisected) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 The angle of $60^\circ$ is constructible, but the angle of $20^\circ$ is not. So no construction with ruler and compass trisects every angle.
 :::
 

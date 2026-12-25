@@ -81,3 +81,6 @@ Use the Go package `examples/F5/hier`.
 ::: exercise exr:ahier-lean {level=2 lean=true}
 In Lean with Mathlib, prove that the codes `c : Nat.Partrec.Code` with `(c.eval 0).Dom` form a c.e. set that is not computable, using `ComputablePred.halting_problem_re` and `ComputablePred.halting_problem`. Where is this set in the hierarchy?
 :::
+
+::: lean exr:ahier-lean
+:::

@@ -1,7 +1,7 @@
 ---
 title: Bao lồi và định lý Carathéodory
 source: content/C4-optimization/01-convex-sets/02-cvxs-hulls.md
-source_hash: "217811db"
+source_hash: "a095acec"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bao của hữu hạn điểm trong mặt phẳng, không cùng nằm trên mộ
 Mười hai điểm trong mặt phẳng và bao lồi của chúng, một lục giác với các góc $(-1, 2)$, $(0, 0)$, $(3, \frac12)$, $(4, 2)$, $(3, 4)$ và $(1, \frac72)$. Điểm $p = (2, 2)$ của bao là tổ hợp lồi $\frac14 (0, 0) + \frac{5}{12} (4, 2) + \frac13 (1, \frac72)$ của ba trong các điểm, như @thm:cvxs-caratheodory hứa hẹn trong mặt phẳng.
 :::
 
-Phương pháp của A. Andrew tìm bao của $m$ điểm trong mặt phẳng với $O(m \log m)$ phép toán [@andrew1979]. Nó sắp xếp các điểm theo tọa độ rồi đi qua chúng hai lần, từ trái sang phải cho phần dưới của biên và quay lại cho phần trên, và giữ một chuỗi điểm rẽ trái ở mỗi bước. Hàm `Hull2D` của gói `convex` chạy phương pháp này, và phép kiểm thử `TestHull2D` kiểm tra nó trên bảy điểm, một điểm bên trong bao và một điểm trên một cạnh.
+Phương pháp của A. Andrew tìm bao của $m$ điểm trong mặt phẳng với $O(m \log m)$ phép toán [@andrew1979]. Nó sắp xếp các điểm theo tọa độ rồi đi qua chúng hai lần, từ trái sang phải cho phần dưới của biên và quay lại cho phần trên. Trong mỗi lượt đi, nó giữ một chuỗi điểm rẽ trái ở mỗi bước. Hàm `Hull2D` của gói `convex` chạy phương pháp này, và phép kiểm thử `TestHull2D` kiểm tra nó trên bảy điểm, một điểm bên trong bao và một điểm trên một cạnh.
 
 ## Định lý Carathéodory
 

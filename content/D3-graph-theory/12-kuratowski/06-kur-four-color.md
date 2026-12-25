@@ -12,7 +12,7 @@ A vertex $v$ of degree 3 cannot occur: color $G - v$ by the choice of $G$, and o
 
 Separating triangles are also excluded. The argument is a first example of a reduction.
 
-::: proposition prop:kur-separating-triangle (No separating triangle)
+::: proposition prop:kur-separating-triangle (No separating triangle) {lean="none: needs the faces of plane triangulations"}
 In a smallest counterexample $G$, every triangle bounds a face.
 :::
 
@@ -24,7 +24,7 @@ G. D. Birkhoff extended this in 1913 to separating cycles of length 4, and to se
 
 ## Configurations
 
-::: definition def:kur-configuration (Reducible configurations and unavoidable sets)
+::: definition def:kur-configuration (Reducible configurations and unavoidable sets) {lean="none: needs the faces of plane triangulations"}
 A **configuration** in a plane triangulation $T$ is a cycle $R$ of $T$, the ring, together with the vertices and edges inside $R$ and the degrees in $T$ of these inner vertices. A configuration is a **reducible configuration** if no smallest counterexample to the four color theorem contains it. A set of configurations is an **unavoidable set** if every plane triangulation with least degree 5 contains one of them.
 :::
 
@@ -36,7 +36,7 @@ To check reducibility, one takes the 4-colorings of the ring $R$, up to a renami
 
 The other half rests on a count. Give each vertex $v$ of a plane triangulation the [charge]{.idx} $\deg(v) - 6$.
 
-::: proposition prop:kur-charge-sum (The total charge)
+::: proposition prop:kur-charge-sum (The total charge) {lean="none: needs Euler's formula for plane triangulations"}
 In a plane triangulation with $n$ vertices,
 $$ \sum_{v} \bigl(\deg(v) - 6\bigr) = -12 . $$ {#eq:kur-charge}
 :::
@@ -47,7 +47,7 @@ The sum of the degrees is $2m = 2(3n - 6)$ by @prop:kur-triangulation-edges, so 
 
 **Discharging** moves charge between vertices by fixed local rules, so that the total stays $-12$. If the rules leave every vertex with a charge at least 0 unless a configuration of a given set is present, then this set is unavoidable. Here is the simplest example, due to P. Wernicke [@wernicke1904].
 
-::: theorem thm:kur-wernicke (Wernicke's theorem)
+::: theorem thm:kur-wernicke (Wernicke's theorem) {lean="none: needs Euler's formula and a discharging argument on plane triangulations"}
 A plane triangulation with least degree 5 has an edge that joins a vertex of degree 5 to a vertex of degree 5 or 6.
 :::
 
@@ -69,7 +69,7 @@ So the vertex of degree 4, an edge between two vertices of degree 5, and an edge
 
 K. Appel and W. Haken completed the proof in 1976 [@appel1977]. They used several hundred discharging rules and an unavoidable set of 1936 configurations, and a computer checked the reducibility of each. N. Robertson, D. Sanders, P. Seymour and R. Thomas gave a shorter proof in the same frame [@robertson1997].
 
-::: theorem thm:kur-rsst (An unavoidable set of reducible configurations)
+::: theorem thm:kur-rsst (An unavoidable set of reducible configurations) {lean="none: a part of the proof of the four color theorem; its computer check is far too large for this library"}
 There is an unavoidable set of 633 reducible configurations, each with a ring of at most 14 vertices. It is found with 32 discharging rules.
 :::
 

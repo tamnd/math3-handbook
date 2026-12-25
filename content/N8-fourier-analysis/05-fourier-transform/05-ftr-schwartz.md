@@ -10,7 +10,10 @@ $$ \lVert f \rVert_{\alpha, \beta} = \sup_{x \in \mathbb{R}^n} \big| x^\alpha \,
 for all multi-indices $\alpha$ and $\beta$. Its elements are the **rapidly decreasing functions**. A sequence $f_k$ converges to $f$ in $\mathcal{S}(\mathbb{R}^n)$ when $\lVert f_k - f \rVert_{\alpha, \beta} \to 0$ for all $\alpha$ and $\beta$.
 :::
 
-The quantities $\lVert \cdot \rVert_{\alpha, \beta}$ are the Schwartz seminorms. Each is a seminorm, and together they separate the functions. N7 Chapter 12 studies spaces with such a family of seminorms in general. Here we need only the convergence of sequences that they define. A linear map $T$ of $\mathcal{S}(\mathbb{R}^n)$ into itself is continuous when each $\lVert Tf \rVert_{\alpha, \beta}$ is at most a constant times a finite sum of seminorms of $f$. Then $f_k \to f$ implies $T f_k \to T f$.
+::: lean def:ftr-schwartz
+:::
+
+The quantities $\lVert \cdot \rVert_{\alpha, \beta}$ are the Schwartz seminorms. Each is a seminorm, and together they separate the functions. N7 Chapter 12 studies spaces with such a family of seminorms in general (@def:lcvx-locally-convex). Here we need only the convergence of sequences that they define. A linear map $T$ of $\mathcal{S}(\mathbb{R}^n)$ into itself is continuous when each $\lVert Tf \rVert_{\alpha, \beta}$ is at most a constant times a finite sum of seminorms of $f$. Then $f_k \to f$ implies $T f_k \to T f$.
 
 The condition says that $\partial^\beta f(x)$ decays faster than any power of $|x|$. Since $(1 + |x|^2)^N$ is a finite sum of monomials $x^{2\alpha}$, and $|x^\alpha| \le (1 + |x|^2)^{|\alpha|}$, it is equivalent to
 $$ \sup_{x} \, (1 + |x|^2)^N |\partial^\beta f(x)| < \infty \quad \text{for all } N \text{ and } \beta . $$ {#eq:ftr-schwartz-weight}
@@ -38,6 +41,9 @@ $$ \lVert \hat f \rVert_{\alpha, \beta} \le (2\pi)^{|\beta| - |\alpha|} \, \lVer
 with $C = (2\pi)^{|\beta| - |\alpha|} \int (1 + |x|^2)^{-n} \, dx$. The Leibniz rule writes $\partial^\alpha (x^\beta f)$ as a finite sum of terms $c \, x^{\beta'} \partial^{\alpha'} f$. Expanding $(1 + |x|^2)^n$, the right side is at most a finite sum of seminorms of $f$. So every seminorm of $\hat f$ is finite, and the map is continuous.
 :::
 
+::: lean thm:ftr-schwartz-invariant
+:::
+
 @fig:ftr-schwartz shows three rapidly decreasing functions with their transforms. The Gaussian is its own transform. The transform of $x e^{-\pi x^2}$ is odd and purely imaginary, by parts 3 and 4 of @prop:ftr-rules, and @exr:ftr-derivative-gaussian computes it. The mollifier has compact support, but its transform does not. A nonzero function and its transform cannot both have compact support, because the transform of a function with compact support extends to an entire function of $\xi$. Chapter 11 proves this as the Paley-Wiener theorem.
 
 ::: figure fig:ftr-schwartz {fig=n8-ftr-schwartz width=0.95}
@@ -52,6 +58,9 @@ Let $1 \le p < \infty$. Then $C_c^\infty(\mathbb{R}^n)$, and so $\mathcal{S}(\ma
 
 ::: proof
 Let $f \in L^p(\mathbb{R}^n)$ and $\varepsilon > 0$. By @thm:lsp-dense there is a continuous $g$ with compact support and $\lVert f - g \rVert_p < \varepsilon$. Let $\varphi$ be a mollifier. By @prop:lsp-mollify, $\lVert g * \varphi_r - g \rVert_p < \varepsilon$ for small $r > 0$. The function $g * \varphi_r$ has compact support. It has derivatives of all orders, since $\partial^\beta (g * \varphi_r) = g * \partial^\beta \varphi_r$ by @thm:mct-parameter-derivative. So $g * \varphi_r \in C_c^\infty(\mathbb{R}^n)$, at the distance less than $2\varepsilon$ from $f$. Finally $\mathcal{S}(\mathbb{R}^n) \subset L^p(\mathbb{R}^n)$: each $f \in \mathcal{S}(\mathbb{R}^n)$ is bounded and integrable, and $|f|^p \le \lVert f \rVert_\infty^{p-1} |f|$.
+:::
+
+::: lean prop:ftr-schwartz-dense
 :::
 
 Mathlib has $\mathcal{S}(\mathbb{R}^n)$ as `SchwartzMap`, with the seminorms of @eq:ftr-seminorm, and the transform as a continuous linear map of it. The notes of the chapter give the names.

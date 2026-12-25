@@ -15,6 +15,9 @@ Depth-first search is shortest to write as a function that calls itself.
 4. $\quad\quad$ set $\mathrm{parent}(v) = u$ and call $\mathrm{visit}(v)$
 :::
 
+::: lean alg:dfs
+:::
+
 ```go file=examples/D1/dfs/dfs.go region=dfs
 var visit func(u int)
 visit = func(u int) {
@@ -59,6 +62,9 @@ Some edges hold a graph together more than others. In @fig:components, the remov
 An edge $e$ of a graph $G$ is a **bridge** when $G - e$ has more components than $G$.
 :::
 
+::: lean def:bridge
+:::
+
 By the proof of @prop:conn-edges-components, the removal of one edge raises the number of components by at most 1. So a bridge $uv$ splits one component into exactly two, one with $u$ and one with $v$.
 
 ::: proposition prop:conn-bridge-cycle (Bridges and cycles)
@@ -69,6 +75,9 @@ An edge $e = uv$ is a bridge if and only if no cycle of $G$ contains $e$.
 Suppose a cycle contains $e$. The rest of the cycle is a path from $u$ to $v$ in $G - e$. Each walk of $G$ that uses $e$ can go along this path instead, so the reachability relation of $G - e$ is that of $G$, and $e$ is not a bridge.
 
 Suppose $e$ is not a bridge. Then $u$ and $v$ lie in one component of $G - e$, since they do in $G$ and the components of $G$ stay whole. So $G - e$ has a path $(v, \dots, u)$ from $v$ to $u$. Together with the edge $uv$ it is a cycle: its vertices are different, and its length is at least 3, since the path does not use $e$ and so has length at least 2.
+:::
+
+::: lean prop:conn-bridge-cycle
 :::
 
 A graph whose degrees are all even has no bridge: in @exr:conn-bridge-even you show it by counting odd degrees in the two parts. A road network with no bridges survives the closure of any one road.

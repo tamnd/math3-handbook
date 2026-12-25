@@ -1,7 +1,7 @@
 ---
 title: "Phức đơn hình và phức Delta"
 source: content/G5-algebraic-topology/06-singular-homology/03-shom-simplicial.md
-source_hash: "669aceb1"
+source_hash: "603a615a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Các đỉnh của nó là các vectơ đơn vị $e_0, \ldots, e_n$. Với $0 \
 $$ \delta_i (t_0, \ldots, t_{n-1}) = (t_0, \ldots, t_{i-1}, 0, t_i, \ldots, t_{n-1}) . $$
 :::
 
-Như vậy $\Delta^0$ là một điểm, $\Delta^1$ là một đoạn thẳng, $\Delta^2$ là một tam giác và $\Delta^3$ là một tứ diện (@fig:shom-simplices). Đơn hình $\Delta^n$ lồi và compact. Ánh xạ mặt $\delta_i$ là ánh xạ affine gửi các đỉnh $e_0, \ldots, e_{n-1}$ của $\Delta^{n-1}$ tới các đỉnh của $\Delta^n$ khác $e_i$, giữ nguyên thứ tự của chúng. Ảnh của nó là mặt đối diện với $e_i$.
+Như vậy $\Delta^0$ là một điểm, $\Delta^1$ là một đoạn thẳng, $\Delta^2$ là một tam giác và $\Delta^3$ là một tứ diện (@fig:shom-simplices). Đơn hình $\Delta^n$ lồi và compact. Ánh xạ mặt $\delta_i$ là ánh xạ afin gửi các đỉnh $e_0, \ldots, e_{n-1}$ của $\Delta^{n-1}$ tới các đỉnh của $\Delta^n$ khác $e_i$, giữ nguyên thứ tự của chúng. Ảnh của nó là mặt đối diện với $e_i$.
 
 ::: figure fig:shom-simplices {fig=g5-shom-simplices width=0.95}
 Các đơn hình $\Delta^0$, $\Delta^1$, $\Delta^2$ và $\Delta^3$ với các đỉnh được sắp thứ tự. Mỗi cạnh có một mũi tên từ đỉnh thấp hơn tới đỉnh cao hơn. Mặt của $\Delta^3$ đối diện với $e_0$ được tô bóng.
@@ -26,7 +26,7 @@ Các đơn hình $\Delta^0$, $\Delta^1$, $\Delta^2$ và $\Delta^3$ với các đ
 Các ánh xạ mặt thỏa mãn một đồng nhất thức. Với $i < j$, hợp thành $\delta_j \circ \delta_i \colon \Delta^{n-2} \to \Delta^n$ đặt các số không vào các vị trí $i$ và $j$. Hợp thành $\delta_i \circ \delta_{j-1}$ trước hết đặt một số không vào vị trí $j - 1$, rồi đặt một số không vào vị trí $i \le j - 1$, việc này đẩy số không thứ nhất sang vị trí $j$. Vậy
 $$ \delta_j \circ \delta_i = \delta_i \circ \delta_{j-1} \qquad \text{for } i < j . $$ {#eq:shom-face-identity}
 
-Tổng quát hơn, cho $v_0, \ldots, v_n$ là các điểm của $\mathbb{R}^m$. Ta viết $[v_0, \ldots, v_n] \colon \Delta^n \to \mathbb{R}^m$ cho ánh xạ affine $(t_0, \ldots, t_n) \mapsto t_0 v_0 + \cdots + t_n v_n$. Khi đó $[v_0, \ldots, v_n] \circ \delta_i = [v_0, \ldots, \hat{v}_i, \ldots, v_n]$, trong đó dấu mũ có nghĩa là bỏ $v_i$ đi.
+Tổng quát hơn, cho $v_0, \ldots, v_n$ là các điểm của $\mathbb{R}^m$. Ta viết $[v_0, \ldots, v_n] \colon \Delta^n \to \mathbb{R}^m$ cho ánh xạ afin $(t_0, \ldots, t_n) \mapsto t_0 v_0 + \cdots + t_n v_n$. Khi đó $[v_0, \ldots, v_n] \circ \delta_i = [v_0, \ldots, \hat{v}_i, \ldots, v_n]$, trong đó dấu mũ có nghĩa là bỏ $v_i$ đi.
 
 ## Phức đơn hình
 
@@ -34,7 +34,7 @@ Tổng quát hơn, cho $v_0, \ldots, v_n$ là các điểm của $\mathbb{R}^m$.
 Một **phức đơn hình** $\mathcal{K}$ trên một tập $V$ là một tập các tập con hữu hạn khác rỗng của $V$, gọi là các đơn hình. Mỗi tập một điểm $\{ v \}$ phải là một đơn hình, và mỗi tập con khác rỗng của một đơn hình phải là một đơn hình. Một đơn hình có $n + 1$ phần tử có số chiều $n$. Phức được gọi là có thứ tự nếu $V$ có một thứ tự toàn phần.
 :::
 
-Với một tập hữu hạn $V = \{ 0, 1, \ldots, m \}$, không gian của $\mathcal{K}$ là hợp $|\mathcal{K}| \subseteq \mathbb{R}^{m+1}$ của các bao lồi của các tập $\{ e_v : v \in s \}$ với $s \in \mathcal{K}$. Chẳng hạn, các tập con của $\{ 0, 1, 2, 3 \}$ có nhiều nhất ba phần tử tạo thành một phức đơn hình, và không gian của nó là biên của tứ diện $\Delta^3$, một mặt cầu. $14$ tam giác $\{ i, i+1, i+3 \}$ và $\{ i, i+2, i+3 \}$ theo modulo $7$ của @fig:cw-triangulation, cùng với mọi tập con của chúng, tạo thành một phức đơn hình có không gian là mặt xuyến. Một phức đơn hình có không gian đồng phôi với $X$ là một phép tam giác phân của $X$.
+Với một tập hữu hạn $V = \{ 0, 1, \ldots, m \}$, không gian của $\mathcal{K}$ là hợp $|\mathcal{K}| \subseteq \mathbb{R}^{m+1}$ của các bao lồi của các tập $\{ e_v : v \in s \}$ với $s \in \mathcal{K}$. Chẳng hạn, các tập con khác rỗng của $\{ 0, 1, 2, 3 \}$ có nhiều nhất ba phần tử tạo thành một phức đơn hình, và không gian của nó là biên của tứ diện $\Delta^3$, một mặt cầu. $14$ tam giác $\{ i, i+1, i+3 \}$ và $\{ i, i+2, i+3 \}$ theo modulo $7$ của @fig:cw-triangulation, cùng với mọi tập con khác rỗng của chúng, tạo thành một phức đơn hình có không gian là mặt xuyến. Một phức đơn hình có không gian đồng phôi với $X$ là một phép tam giác phân của $X$.
 
 Một phức đơn hình là cứng nhắc. Hai cạnh phân biệt có các cặp đầu mút phân biệt, nên một phức có $V$ đỉnh có nhiều nhất $V(V-1)/2$ cạnh. Trong một phép tam giác phân của mặt xuyến, mỗi cạnh nằm trong hai tam giác, nên $2E = 3F$. Cùng với $V - E + F = 0$ (@prop:shom-euler), điều này cho $E = 3V$, và khi đó $3V \le V(V-1)/2$ cho $V \ge 7$. Khái niệm tiếp theo cho phép dán một đơn hình vào chính nó, và nó cho mặt xuyến với một đỉnh.
 
@@ -83,7 +83,7 @@ Như vậy các nhóm $C^\Delta_n(X)$ cùng với biên @eq:shom-boundary tạo 
 Nếu $X$ hữu hạn thì $C^\Delta_n(X) \cong \mathbb{Z}^{c_n}$, với $c_n$ là số đơn hình $n$ chiều, và @thm:shom-snf-homology tính được $H^\Delta_n(X)$. Thoạt nhìn, các nhóm này phụ thuộc vào phức Delta, không chỉ vào không gian của nó. Mục 6.7 phát biểu rằng chúng chỉ phụ thuộc vào không gian.
 
 ::: example ex:shom-tetrahedron (Biên của một tứ diện)
-Cho $X$ là phức đơn hình có thứ tự gồm các tập con thực sự của $\{ 0, 1, 2, 3 \}$. Nó có $4$ đỉnh, $6$ cạnh và $4$ tam giác, và không gian của nó là mặt cầu $S^2$. Mỗi cặp đỉnh được nối bởi một cạnh, nên mỗi đỉnh $j$ đồng điều với đỉnh $0$, và $H^\Delta_0(X) \cong \mathbb{Z}$.
+Cho $X$ là phức đơn hình có thứ tự gồm các tập con thực sự khác rỗng của $\{ 0, 1, 2, 3 \}$. Nó có $4$ đỉnh, $6$ cạnh và $4$ tam giác, và không gian của nó là mặt cầu $S^2$. Mỗi cặp đỉnh được nối bởi một cạnh, nên mỗi đỉnh $j$ đồng điều với đỉnh $0$, và $H^\Delta_0(X) \cong \mathbb{Z}$.
 
 Cho $z$ là một chu trình $1$ chiều. Với $1 \le i < j \le 3$, tam giác $[0, i, j]$ có biên $[i, j] - [0, j] + [0, i]$. Vậy ta có thể trừ khỏi $z$ các bội của các biên này cho tới khi không còn cạnh $[i, j]$ nào với $1 \le i < j$. Phần còn lại là một chu trình $\sum_i m_i [0, i]$, với biên $\sum_i m_i \, i - (\sum_i m_i) \, 0$. Biên này bằng $0$ chỉ khi mọi $m_i = 0$. Vậy mỗi chu trình là một biên, và $H^\Delta_1(X) = 0$.
 

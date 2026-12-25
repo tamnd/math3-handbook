@@ -8,12 +8,15 @@ A polynomial over a field $K$ may have no root in $K$. Chapter 1 adjoined one ro
 2. The polynomial $x^2 - 2$ has no root in $\mathbb{Q}$. In $\mathbb{Q}(\sqrt 2)$ it factors as $(x - \sqrt 2)(x + \sqrt 2)$.
 3. The polynomial $x^2 + x + 1$ has no root in $\mathbb{F}_2$, since it takes the value 1 at 0 and at 1. In $\mathbb{F}_4 = \mathbb{F}_2(\alpha)$ with $\alpha^2 = \alpha + 1$, it factors as $(x - \alpha)(x - \alpha - 1)$. Indeed $\alpha + (\alpha + 1) = 1$ and $\alpha(\alpha + 1) = \alpha^2 + \alpha = 1$, and these are the coefficients, since $-1 = 1$ in $\mathbb{F}_2$.
 
-In each case one root was enough. Once the field contains one root of a quadratic, the other root is the coefficient of $x$ with its sign changed, minus the first root. So the field contains both roots.
+In each case one root was enough. Once the field contains one root of a monic quadratic, the other root is the coefficient of $x$ with its sign changed, minus the first root. So the field contains both roots.
 
 ::: definition def:splf-splits (Splitting of a polynomial)
 Let $L/K$ be an extension and $f \in K[x]$ a polynomial of degree $n \geq 1$. Then $f$ **splits** over $L$ when
 $$ f = c\,(x - \alpha_1)(x - \alpha_2) \cdots (x - \alpha_n) $$
 with $c \in K$ and $\alpha_1, \dots, \alpha_n \in L$. A split polynomial over $L$ is one that splits over $L$.
+:::
+
+::: lean def:splf-splits
 :::
 
 The $\alpha_i$ need not be distinct, and $c$ is the leading coefficient of $f$. If $f$ splits over $L$, then $\alpha_1, \dots, \alpha_n$ are all its roots in $L$, and in every larger field. A root $\beta$ in a larger field gives $c\prod(\beta - \alpha_i) = 0$, so $\beta$ is one of the $\alpha_i$. By the factor theorem (A4, @prop:pring-factor-theorem), $f$ splits over $L$ exactly when it has $n$ roots in $L$ counted with multiplicity.
@@ -24,6 +27,9 @@ Let $L/K$ be an extension and $f = gh$ with $g, h \in K[x]$ of degree at least 1
 
 ::: proof
 If $g$ and $h$ split, then multiplying their factorizations gives one of $f$. Conversely, let $f$ split as in @def:splf-splits. The ring $L[x]$ is a principal ideal domain, so it has unique factorization (A4, @thm:ufd-pid-ufd), and the irreducible factors of $f$ in $L[x]$ are the $x - \alpha_i$. So every factor of $f$ in $L[x]$, and in particular $g$ and $h$, is a constant times a product of some of them.
+:::
+
+::: lean prop:splf-split-factors
 :::
 
 ## The cube roots of 2

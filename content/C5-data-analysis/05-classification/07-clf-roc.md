@@ -14,6 +14,9 @@ $$ F(c) = \frac{\#\{i : y_i = 0, \ s_i > c\}}{n_0} , \qquad T(c) = \frac{\#\{i :
 The **ROC curve** is the broken line through the points $(F(c), T(c))$ in the order of falling $c$, from $(0, 0)$ to $(1, 1)$. A group of equal scores gives one straight segment. The **area under the ROC curve** (**AUC**) is the area between this line and the horizontal axis.
 :::
 
+::: lean def:clf-roc
+:::
+
 $F(c)$ is one minus the specificity, the rate of [[false-positive|false positives]], and $T(c)$ is the sensitivity. The name comes from radar, where it described the receiver operating characteristic of a detector.
 
 ::: algorithm alg:clf-roc (ROC curve and AUC)
@@ -38,6 +41,9 @@ So it is the probability that a random positive scores above a random negative, 
 Number the groups of equal scores $g = 1, 2, \dots$ in the order of falling score, and let group $g$ have $a_g$ positives and $b_g$ negatives. Let $P_g$ be the number of positives in the groups before $g$. The segment of group $g$ starts at the height $P_g / n_1$ and ends at $(P_g + a_g) / n_1$, over a width $b_g / n_0$. The area under it is a trapezoid,
 $$ \frac{b_g}{n_0} \cdot \frac{P_g + a_g / 2}{n_1} = \frac{1}{n_0 n_1} \Big( b_g P_g + \tfrac12 a_g b_g \Big) . $$
 Here $b_g P_g$ is the number of pairs of a negative in group $g$ and a positive with a higher score. Also, $a_g b_g$ is the number of pairs of a negative and a positive both in group $g$. Each pair of a positive and a negative is counted once, at the group of its negative. Summing over $g$ gives @eq:clf-auc.
+:::
+
+::: lean thm:clf-auc
 :::
 
 The sum in @eq:clf-auc is the Mann-Whitney statistic divided by $n_0 n_1$. An AUC of 1 means that every positive scores above every negative, and 1/2 is the value of a score with no information. The AUC does not change when a strictly increasing function is applied to the scores, so it measures the ranking and not the probabilities.

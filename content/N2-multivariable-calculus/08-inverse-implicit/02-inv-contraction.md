@@ -48,6 +48,9 @@ $$ \lVert \mathbf{g}(\mathbf{x}) - \mathbf{c} \rVert \le \lVert \mathbf{g}(\math
 So $\mathbf{g}(\mathbf{x})$ lies in $\bar B$. A closed ball is a closed set, and @thm:contraction-rn gives the fixed point.
 :::
 
+::: lean prop:inv-derivative-contraction
+:::
+
 The second condition says that the centre does not move too far. If $\mathbf{g}$ moves the centre by more than $(1 - L)r$, the ball can be too small to hold the fixed point.
 
 ::: example ex:inv-contraction-system (A system solved by iteration)

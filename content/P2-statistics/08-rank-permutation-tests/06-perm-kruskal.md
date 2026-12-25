@@ -14,9 +14,12 @@ $$ H = \frac{12}{N(N+1)} \sum_{i=1}^k n_i \Bigl(\bar R_i - \frac{N+1}{2}\Bigr)^2
 The **Kruskal-Wallis test** rejects $H_0$ for large $H$.
 :::
 
+::: lean def:perm-kruskal-wallis
+:::
+
 For $k = 2$, $H$ is the square of the standardized rank sum, $\frac{(W - E W)^2}{\operatorname{Var} W}$. In general $H$ is a rank statistic, so its null law is the same for every continuous law, and a program can compute it by permuting the ranks. Its mean and its limit are simple.
 
-::: proposition prop:perm-kruskal-wallis-limit (The mean and the limit of $H$)
+::: proposition prop:perm-kruskal-wallis-limit (The mean and the limit of $H$) {lean="none: needs the central limit theorem for samples without replacement; Mathlib does not have it"}
 Under $H_0$, with no ties, $E H = k - 1$. As every $n_i \to \infty$, $H$ converges in distribution to the [[chi-squared-distribution|chi-squared law]] $\chi^2(k - 1)$.
 :::
 
@@ -48,6 +51,9 @@ For pairs $(X_1, Y_1), \dots, (X_n, Y_n)$, the [[correlation]] measures how clos
 
 ::: definition def:perm-spearman (Spearman's and Kendall's rank correlations)
 The **Spearman rank correlation** $\rho_s$ is the correlation of the pairs $(R_i, S_i)$. Call the pairs $i < j$ concordant when $(X_i - X_j)(Y_i - Y_j) > 0$ and discordant when it is negative. With $C$ concordant and $D$ discordant pairs, **Kendall's tau** is $\tau = \frac{C - D}{n(n-1)/2}$.
+:::
+
+::: lean def:perm-spearman
 :::
 
 Both lie in $[-1, 1]$, and both equal 1 when $Y$ is an increasing function of $X$, even when the function is curved. With no ties, $\sum_i R_i = \sum_i S_i = \frac{n(n+1)}{2}$ and $\sum_i R_i^2 = \sum_i S_i^2 = \frac{n(n+1)(2n+1)}{6}$. With $d_i = R_i - S_i$, this gives the formula

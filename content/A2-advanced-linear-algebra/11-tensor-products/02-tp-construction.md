@@ -5,9 +5,12 @@ title: The tensor product
 The outer product of the last section solves the problem for $F^m$ and $F^n$, but it uses coordinates. We now state the property that we want, with no bases, and then build a space that has it.
 
 ::: definition def:tp-tensor-product (Tensor product)
-Let $V$ and $W$ be vector spaces over $F$. A **tensor product** of $V$ and $W$ is a vector space $V \otimes W$ with a bilinear map $V \times W \to V \otimes W$, written $(v, w) \mapsto v \otimes w$, such that for every vector space $U$ and every bilinear map $\beta : V \times W \to U$ there is exactly one linear map $\tilde\beta : V \otimes W \to U$ with
+Let $V$ and $W$ be vector spaces over $F$. A **tensor product** of $V$ and $W$ is a vector space $V \otimes W$ with a bilinear map $V \times W \to V \otimes W$, written $(v, w) \mapsto v \otimes w$, with the following property. For every vector space $U$ and every bilinear map $\beta : V \times W \to U$ there is exactly one linear map $\tilde\beta : V \otimes W \to U$ with
 $$ \tilde\beta(v \otimes w) = \beta(v, w) \quad \text{for all } v \in V, \ w \in W. $$ {#eq:tp-universal}
 The elements of $V \otimes W$ are called tensors.
+:::
+
+::: lean def:tp-tensor-product
 :::
 
 This is a universal property, as for the quotient space in Chapter 2: the space is described by the maps out of it. The bilinear map $\otimes$ is the most general bilinear map on $V \times W$, in the sense that every other one factors through it.
@@ -22,11 +25,14 @@ Let $V$ and $W$ be vector spaces over $F$.
 ::: proof
 *Uniqueness.* The universal property of $T$, applied to the bilinear map $\otimes'$, gives a linear $\varphi : T \to T'$ with $\varphi(v \otimes w) = v \otimes' w$, and the property of $T'$ gives a linear $\psi$ in the other direction. The composite $\psi \circ \varphi$ and the identity of $T$ both send $v \otimes w$ to $v \otimes w$, so by the uniqueness in the universal property of $T$ they are equal. @exr:tp-unique asks you to complete this argument.
 
-*Existence.* Let $E$ be the vector space with one basis vector $\delta_{(v, w)}$ for each pair $(v, w) \in V \times W$: its elements are the finite sums $\sum_k c_k \delta_{(v_k, w_k)}$, and two such sums are equal only when they have the same coefficient at each pair. Let $R$ be the subspace of $E$ spanned by all vectors of the four forms
+*Existence.* Let $E$ be the vector space with one basis vector $\delta_{(v, w)}$ for each pair $(v, w) \in V \times W$. Its elements are the finite sums $\sum_k c_k \delta_{(v_k, w_k)}$, and two such sums are equal only when they have the same coefficient at each pair. Let $R$ be the subspace of $E$ spanned by all vectors of the four forms
 $$ \delta_{(v + v', w)} - \delta_{(v, w)} - \delta_{(v', w)}, \quad \delta_{(cv, w)} - c\,\delta_{(v, w)}, \quad \delta_{(v, w + w')} - \delta_{(v, w)} - \delta_{(v, w')}, \quad \delta_{(v, cw)} - c\,\delta_{(v, w)}. $$
 Put $T = E / R$ (@def:quo-quotient-space) and let $v \otimes w$ be the class of $\delta_{(v, w)}$. The map $\otimes$ is bilinear because $R$ contains the four differences: for example $(v + v') \otimes w - v \otimes w - v' \otimes w$ is the class of an element of $R$, which is zero.
 
 Let $\beta : V \times W \to U$ be bilinear. By @thm:fld-free-on-basis there is exactly one linear map $L : E \to U$ with $L(\delta_{(v, w)}) = \beta(v, w)$. Since $\beta$ is bilinear, $L$ sends each of the four kinds of generators of $R$ to zero, so $L$ vanishes on $R$. By the universal property of the quotient (@thm:quo-universal) there is a linear map $\tilde\beta : T \to U$ with $\tilde\beta(v \otimes w) = L(\delta_{(v, w)}) = \beta(v, w)$. It is the only one: the vectors $\delta_{(v, w)}$ span $E$, so their classes $v \otimes w$ span $T$, and a linear map is fixed by its values on a spanning set.
+:::
+
+::: lean thm:tp-universal
 :::
 
 By the uniqueness part, we can speak of *the* tensor product, and we write $V \otimes W$ for any space with the property. The space $E$ of the proof is enormous: for $V = W = \mathbb{R}^2$ it has one basis vector for each pair of points of the plane. The construction is used once, to know that the space exists. From then on we use only the universal property and the basis of @thm:tp-basis.
@@ -39,6 +45,9 @@ When the field matters we write $V \otimes_F W$. This happens in @sec:tp-extensi
 A tensor of the form $v \otimes w$ with $v \in V$ and $w \in W$ is a **pure tensor**. Other books say simple or decomposable tensor.
 :::
 
+::: lean def:tp-pure-tensor
+:::
+
 Since $\otimes$ is bilinear, pure tensors obey the rules
 $$ (v + v') \otimes w = v \otimes w + v' \otimes w, \qquad v \otimes (w + w') = v \otimes w + v \otimes w', \qquad (cv) \otimes w = c\,(v \otimes w) = v \otimes (cw), $$
 and in particular $0 \otimes w = v \otimes 0 = 0$. The last part of the proof above shows that the pure tensors span $V \otimes W$. Since a multiple of a pure tensor is pure, this means:
@@ -49,6 +58,9 @@ Every element of $V \otimes W$ is a finite sum $v_1 \otimes w_1 + \dots + v_r \o
 
 ::: proof
 The pure tensors span $V \otimes W$, so every tensor is a combination $\sum_k c_k (v_k \otimes w_k)$, and $c_k(v_k \otimes w_k) = (c_k v_k) \otimes w_k$ is pure.
+:::
+
+::: lean prop:tp-sum-of-pure
 :::
 
 ::: pitfall pit:tp-not-pure (Not every tensor is pure)

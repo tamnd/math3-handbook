@@ -1,7 +1,7 @@
 ---
 title: Đẳng cấu
 source: content/D1-discrete-mathematics/09-graphs/06-isomorphism.md
-source_hash: "dfc5e1ca"
+source_hash: "329a55d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Bây giờ ta đổi tên các đỉnh của lục giác thành $a, b, c, d, e, 
 Cho $G$ và $H$ là các đồ thị. Một **đẳng cấu đồ thị** từ $G$ đến $H$ là một song ánh $f\colon V(G) \to V(H)$ sao cho với mọi đỉnh $u, v$ của $G$,
 $$ uv \in E(G) \iff f(u) f(v) \in E(H) . $$
 Khi có một đẳng cấu từ $G$ đến $H$, hai đồ thị đó là **đẳng cấu**, và ta viết $G \cong H$.
+:::
+
+::: lean def:graph-isomorphism
 :::
 
 Điều kiện này có hai chiều. Một cạnh biến thành một cạnh, và một cặp không là cạnh biến thành một cặp không là cạnh. Vì $f$ là một song ánh, $f$ cho một song ánh từ $E(G)$ đến $E(H)$, nên hai đồ thị đẳng cấu có cùng số cạnh.
@@ -51,12 +54,18 @@ Cho $G = C_5$ với các cạnh $12$, $23$, $34$, $45$, $51$. Đồ thị bù c�
 Một **bất biến đồ thị** là một tính chất hay một con số như nhau đối với hai đồ thị đẳng cấu bất kỳ.
 :::
 
+::: lean def:graph-invariant
+:::
+
 ::: proposition prop:isomorphism-invariants (Một số bất biến)
 Nếu $G \cong H$, thì $G$ và $H$ có cùng số đỉnh, cùng số cạnh, cùng dãy bậc và cùng số tam giác, và $\overline{G} \cong \overline{H}$.
 :::
 
 ::: proof
 Cho $f$ là một đẳng cấu từ $G$ đến $H$. Nó là một song ánh trên các đỉnh, và ta đã thấy nó cho một song ánh trên các cạnh. Với một đỉnh $v$, ánh xạ $f$ biến các đỉnh kề của $v$ thành các đỉnh kề của $f(v)$, và mỗi đỉnh kề của $f(v)$ đều có dạng $f(u)$ với $u$ là một đỉnh kề của $v$. Vậy $f$ biến $N(v)$ thành $N(f(v))$ và $\deg_H f(v) = \deg_G v$. Do đó danh sách bậc của $H$ là danh sách bậc của $G$ theo một thứ tự khác, và hai danh sách đã sắp xếp trùng nhau. Một tam giác $\{u, v, w\}$ của $G$ có cả ba cặp thuộc $E(G)$, nên $\{f(u), f(v), f(w)\}$ là một tam giác của $H$. Cũng lập luận đó với $f^{-1}$ biến các tam giác của $H$ trở lại, nên hai số tam giác bằng nhau. Cuối cùng, $f$ biến cặp không là cạnh thành cặp không là cạnh theo cả hai chiều, và đó chính là điều kiện của một đẳng cấu từ $\overline{G}$ đến $\overline{H}$.
+:::
+
+::: lean prop:isomorphism-invariants
 :::
 
 Mỗi bất biến chỉ có thể phân biệt các đồ thị. Hai đồ thị có thể trùng nhau ở mọi bất biến của @prop:isomorphism-invariants mà vẫn không đẳng cấu, nhưng khi chúng khác nhau ở một bất biến, chúng không đẳng cấu. @fig:non-isomorphic vẽ hai đồ thị có 6 đỉnh, 9 cạnh và dãy bậc $(3, 3, 3, 3, 3, 3)$. Lăng trụ có hai tam giác. Đồ thị $K_{3,3}$ không có tam giác nào, vì nó là đồ thị hai phía và một tam giác sẽ cần hai đỉnh của nó nằm cùng một phía. Vậy chúng không đẳng cấu.
@@ -79,6 +88,9 @@ Số đồ thị trên một tập cố định gồm $n$ đỉnh là $2^{\binom
 
 ::: proof
 Một đồ thị trên $V$ là một cách chọn tập cạnh, và tập cạnh là một tập con bất kỳ của $\binom{n}{2}$ cặp đỉnh của $V$. Một tập có $\binom{n}{2}$ phần tử có $2^{\binom{n}{2}}$ tập con.
+:::
+
+::: lean prop:graph-count-labelled
 :::
 
 Với $n = 3$, công thức cho 8 đồ thị có nhãn, nhưng chỉ có 4 đồ thị nếu không kể đến đẳng cấu, mỗi đồ thị ứng với một số cạnh. Một lớp đẳng cấu chứa nhiều nhất $n!$ đồ thị có nhãn trên $V$, mỗi đồ thị ứng với một song ánh từ $V$ lên chính nó, và thường là ít hơn. Vậy số đồ thị không nhãn trên $n$ đỉnh ít nhất là

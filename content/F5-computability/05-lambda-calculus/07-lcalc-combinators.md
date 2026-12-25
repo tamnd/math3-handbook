@@ -2,7 +2,7 @@
 title: "Combinators"
 ---
 
-Schönfinkel showed in 1924 that they can be removed: two fixed terms and application suffice.
+Schönfinkel showed in 1924 that bound variables can be removed: two fixed terms and application suffice.
 
 A **combinator** is a closed λ-term. Three of them have names:
 $$ \mathsf{I} = \lambda x.\, x, \qquad \mathsf{K} = \lambda x y.\, x, \qquad \mathsf{S} = \lambda x y z.\, x z (y z). $$ {#eq:lcalc-ski}
@@ -20,6 +20,9 @@ Then $x$ does not occur in $[x]\, c$, and $([x]\, c)\, a$ reduces by weak steps 
 
 ::: proof
 By induction on $c$: $\mathsf{S}\, \mathsf{K}\, \mathsf{K}\, a \to \mathsf{K}\, a\, (\mathsf{K}\, a) \to a$, and $\mathsf{K}\, c\, a \to c = c[a/x]$ when $x$ is not in $c$. For $c\, d$ containing $x$: $\mathsf{S}\, ([x]\, c)\, ([x]\, d)\, a \to ([x]\, c)\, a\, (([x]\, d)\, a)$, which reduces to $c[a/x]\, d[a/x] = (c\, d)[a/x]$ by the induction hypothesis.
+:::
+
+::: lean thm:lcalc-bracket
 :::
 
 So $[x]$ does the work of $\lambda x$, and a λ-term is translated from the inside out by @alg:lcalc-ski. Read as a λ-term, the translation is β-equal to the original (@exr:lcalc-bracket-beta). So every λ-definable function is defined by a term built from $\mathsf{S}$ and $\mathsf{K}$ by application.

@@ -13,6 +13,9 @@ The barycentric weights are the numbers
 $$ w_j = \frac{1}{\prod_{k \ne j} (x_j - x_k)} = \frac{1}{\ell'(x_j)} \qquad (j = 0, \dots, n) . $$ {#eq:itp-weights}
 :::
 
+::: lean def:itp-node-polynomial
+:::
+
 The node polynomial has degree $n + 1$ and vanishes exactly at the nodes. The two forms of $w_j$ agree because $\ell'(x_j)$ is the product of the factors of $\ell$ other than $x - x_j$, taken at $x_j$. Since $\ell(x)/(x - x_j) = \prod_{k \ne j} (x - x_k)$, the Lagrange basis is
 $$ \ell_j(x) = \ell(x) \frac{w_j}{x - x_j} \qquad (x \ne x_j) . $$ {#eq:itp-lj-from-ell}
 
@@ -29,6 +32,9 @@ $$ p(x) = \ell(x) \sum_{j = 0}^{n} \frac{w_j}{x - x_j} f_j \qquad \text{and} \qq
 
 ::: proof
 The first form is @eq:itp-lagrange-form with @eq:itp-lj-from-ell. Apply it to the constant $1$, which is its own interpolant: $1 = \ell(x) \sum_j w_j/(x - x_j)$. Divide the first form by this and $\ell(x)$ cancels.
+:::
+
+::: lean prop:itp-barycentric
 :::
 
 The first form is the modified Lagrange formula, and the second is the **barycentric formula**, called so because $p(x)$ is a weighted mean of the $f_j$ with weights that add up to 1. In the second form the weights enter as a quotient, so a common factor of all $w_j$ cancels. The weights cost $O(n^2)$ operations once, and then each value of $p$ costs about $5n$ operations. A new node $x_{n + 1}$ costs $O(n)$: divide each $w_j$ by $x_j - x_{n + 1}$ and compute $w_{n + 1}$.
@@ -77,6 +83,9 @@ $$ w_j = \frac{(-1)^{n - j}}{h^{n} \, n!} \binom{n}{j} . $$
 
 ::: proof
 $\prod_{k \ne j} (x_j - x_k) = h^{n} \prod_{k < j} (j - k) \prod_{k > j} (j - k) = h^{n} \, j! \, (-1)^{n - j} (n - j)!$.
+:::
+
+::: lean prop:itp-weights-equispaced
 :::
 
 The common factor $1/(h^n n!)$ cancels in the second form, so the weights $(-1)^j \binom{n}{j}$ do. Their sizes range from $1$ to about $2^n/\sqrt{n}$. @sec:itp-runge shows that this ratio of sizes is the reason that equispaced nodes go wrong.

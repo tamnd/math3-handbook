@@ -1,7 +1,7 @@
 ---
 title: Đa thức sắc độ
 source: content/D3-graph-theory/05-vertex-coloring/06-vcol-chromatic-polynomial.md
-source_hash: "9e8a363c"
+source_hash: "8753db6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ P(G, k) = P(G - e, k) - P(G / e, k) . $$ {#eq:vcol-deletion-contraction}
 Cho $e = uv$. Các cách tô màu đúng của $G - e$ chia thành hai nhóm. Trong nhóm thứ nhất, $u$ và $v$ có màu khác nhau. Đây là các cách tô màu đúng của $G$. Trong nhóm thứ hai, $u$ và $v$ có cùng màu. Một cách tô như vậy cho một cách tô màu đúng của $G/e$, với màu chung trên đỉnh được nhập. Mỗi cách tô màu đúng của $G/e$ đến từ đúng một cách tô trong nhóm này. Vậy $P(G - e, k) = P(G, k) + P(G/e, k)$.
 :::
 
+::: lean thm:vcol-deletion-contraction
+:::
+
 Các đồ thị ở vế phải có ít cạnh hơn. Một đồ thị không có cạnh nào có $k^n$ cách tô màu, nên quy nạp theo số cạnh cho thấy $P(G, k)$ là một đa thức theo $k$. @fig:vcol-deletion-contraction áp dụng công thức truy hồi cho $C_4$.
 
 ::: figure fig:vcol-deletion-contraction {fig=d3-vcol-deletion-contraction width=0.9}
@@ -44,7 +47,7 @@ $$ P(C_4, k) = k (k - 1)^3 - k (k - 1)(k - 2) = k (k - 1)(k^2 - 3k + 3) = k^4 - 
 Với $k = 2$ công thức này cho hai cách tô màu luân phiên quanh chu trình.
 :::
 
-::: proposition prop:vcol-tree-polynomial (Cây và chu trình)
+::: proposition prop:vcol-tree-polynomial (Cây và chu trình) {lean="none: Mathlib has no chromatic polynomial, and the D3 count of colorings is a number, not a polynomial"}
 Mọi cây $T$ có $n$ đỉnh đều có $P(T, k) = k (k - 1)^{n-1}$. Với $n \ge 3$, chu trình $C_n$ có
 $$ P(C_n, k) = (k - 1)^n + (-1)^n (k - 1) . $$ {#eq:vcol-cycle-polynomial}
 :::
@@ -60,7 +63,7 @@ Các đồ thị khác nhau có thể có cùng một đa thức: mọi cây có
 
 ## Các hệ số
 
-::: proposition prop:vcol-polynomial-coefficients (Các hệ số)
+::: proposition prop:vcol-polynomial-coefficients (Các hệ số) {lean="none: Mathlib has no chromatic polynomial, so its coefficients are not available"}
 Cho $G$ có $n \ge 1$ đỉnh và $m$ cạnh, và viết $P(G, k) = \sum_{i=0}^{n} c_i k^i$. Khi đó:
 
 1. $c_n = 1$ và $c_{n-1} = -m$;
@@ -71,14 +74,14 @@ Cho $G$ có $n \ge 1$ đỉnh và $m$ cạnh, và viết $P(G, k) = \sum_{i=0}^{
 ::: proof
 Dùng quy nạp theo $m$. Nếu $m = 0$, thì $P(G, k) = k^n$, và cả ba khẳng định đều đúng. Cho $m \ge 1$ và cho $e$ là một cạnh. Đồ thị $G - e$ có $n$ đỉnh và $m - 1$ cạnh. Đồ thị $G/e$ có $n - 1 \ge 1$ đỉnh và nhiều nhất $m - 1$ cạnh. Theo giả thiết quy nạp, $P(G - e, k) = k^n - (m - 1) k^{n-1} + \dots$ và $P(G/e, k) = k^{n-1} - \dots$. Trừ như trong @eq:vcol-deletion-contraction cho $c_n = 1$ và $c_{n-1} = -(m - 1) - 1 = -m$.
 
-Về dấu, hệ số của $k^i$ trong $P(G - e, k)$ có dấu $(-1)^{n-i}$ hoặc bằng không. Hệ số của $k^i$ trong $P(G/e, k)$ có dấu $(-1)^{n-1-i}$ hoặc bằng không, nên số đối của nó có dấu $(-1)^{n-i}$ hoặc bằng không. Tổng của hai số cùng dấu có dấu đó. Cả hai số hạng tự do đều bằng không, nên $c_0 = 0$.
+Về dấu, hệ số của $k^i$ trong $P(G - e, k)$ có dấu $(-1)^{n-i}$ hoặc bằng không. Hệ số của $k^i$ trong $P(G/e, k)$ có dấu $(-1)^{n-1-i}$ hoặc bằng không, nên số đối của nó có dấu $(-1)^{n-i}$ hoặc bằng không. Tổng của hai số cùng dấu có dấu đó. Cả hai hạng tử tự do đều bằng không, nên $c_0 = 0$.
 :::
 
 Vậy đa thức sắc độ không có nghiệm âm. Với $x < 0$, mọi số hạng $c_i x^i$ có dấu $(-1)^{n-i} (-1)^i = (-1)^n$ hoặc bằng không, và số hạng $x^n$ khác không. Vậy $(-1)^n P(G, x) > 0$. Số thành phần liên thông là số $i$ nhỏ nhất với $c_i \ne 0$ (@exr:vcol-components).
 
 Giá trị tại $-1$ cũng đếm một thứ. Một phép định hướng của $G$ là [không chu trình]{.idx} nếu nó không có chu trình có hướng nào.
 
-::: theorem thm:vcol-stanley (Định lý Stanley)
+::: theorem thm:vcol-stanley (Định lý Stanley) {lean="none: needs the chromatic polynomial at a negative value and acyclic orientations, which Mathlib does not have"}
 Với mọi đồ thị $G$ có $n$ đỉnh, $(-1)^n P(G, -1)$ là số phép định hướng không chu trình của $G$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Các phép đẳng cự của mặt cầu
 source: content/G2-classical-geometry/07-spherical-geometry/02-sph-isometries.md
-source_hash: "1ae407c5"
+source_hash: "9e1416e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một chuyển động của mặt cầu giữ nguyên mọi khoảng cách. Tro
 
 ::: definition def:sph-isometry (Phép đẳng cự của mặt cầu)
 Một **phép đẳng cự của mặt cầu** là một ánh xạ $f : S^2 \to S^2$ sao cho $d(f(x), f(y)) = d(x, y)$ với mọi $x$ và $y$ trong $S^2$.
+:::
+
+::: lean def:sph-isometry
 :::
 
 Vì $d(x, y) = \arccos \langle x, y \rangle$ và arccos là đơn ánh, một ánh xạ $f$ của mặt cầu là một phép đẳng cự đúng khi nó giữ nguyên tích trong: $\langle f(x), f(y) \rangle = \langle x, y \rangle$ với mọi $x$ và $y$.
@@ -24,6 +27,9 @@ $$\sigma_C(x) = x - 2 \langle x, n \rangle n$$
 từ $S^2$ vào $S^2$.
 :::
 
+::: lean def:sph-reflection
+:::
+
 Ánh xạ $\sigma_C$ giữ cố định mỗi điểm của $C$, và $\sigma_C \circ \sigma_C$ là ánh xạ đồng nhất. Nó là một ma trận trực giao có định thức $-1$, nên nó giữ nguyên tích trong và là một phép đẳng cự. Với xích đạo, $\sigma_C(x_1, x_2, x_3) = (x_1, x_2, -x_3)$.
 
 ::: lemma lem:sph-swap (Phép đối xứng hoán đổi hai điểm)
@@ -34,11 +40,14 @@ Cho $x \ne y$ là các điểm của $S^2$, và cho $C$ là đường tròn lớ
 Ta có $\langle x, x - y \rangle = 1 - \langle x, y \rangle$ và $|x - y|^2 = 2 - 2 \langle x, y \rangle$. Vậy $2 \langle x, n \rangle n = 2 (1 - \langle x, y \rangle)(x - y)/|x - y|^2 = x - y$, và $\sigma_C(x) = x - (x - y) = y$. Vì $\sigma_C$ là nghịch đảo của chính nó, $\sigma_C(y) = x$. Với khẳng định thứ hai, $d(z, x) = d(z, y)$ đúng khi và chỉ khi $\langle z, x \rangle = \langle z, y \rangle$, tức là khi $\langle z, x - y \rangle = 0$.
 :::
 
+::: lean lem:sph-swap
+:::
+
 ## Mọi phép đẳng cự
 
 Mỗi ma trận trực giao $A \in \mathrm{O}(3)$ giữ nguyên tích trong, nên nó biến mặt cầu thành chính nó và là một phép đẳng cự. Điều ngược lại là định lý chính của mục này.
 
-::: theorem thm:sph-isometries (Các phép đẳng cự của mặt cầu)
+::: theorem thm:sph-isometries (Các phép đẳng cự của mặt cầu) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi phép đẳng cự của $S^2$ là thu hẹp của một ma trận trực giao duy nhất. Vậy các phép đẳng cự của mặt cầu tạo thành một nhóm, đó là $\mathrm{O}(3)$.
 :::
 
@@ -56,7 +65,7 @@ Chứng minh cho thấy nhiều hơn: một phép đẳng cự giữ cố địn
 
 Chương 2 chứng minh rằng mỗi phép đẳng cự của mặt phẳng là một tích của nhiều nhất ba phép phản xạ qua các đường thẳng. Điều tương tự đúng trên mặt cầu, với các đường tròn lớn thay cho các đường thẳng. @fig:sph-reflections đi theo chứng minh.
 
-::: theorem thm:sph-three-reflections (Ba phép đối xứng)
+::: theorem thm:sph-three-reflections (Ba phép đối xứng) {lean="none: chứng minh cần mô tả các phép đẳng cự của mặt cầu bằng ma trận trực giao, mà thư viện này chưa phát biểu"}
 Mỗi phép đẳng cự của $S^2$ là một tích của nhiều nhất ba phép đối xứng qua các đường tròn lớn.
 :::
 

@@ -24,7 +24,7 @@ the sum over all tournaments on $[n]$. For $n = 3$ the product has $2^3 = 8$ ter
 
 A tournament is [transitive]{.idx} if its players can be ranked so that each player beats all the players below it in the ranking. Then the scores are $0, 1, \dots, n - 1$ in some order. The converse also holds.
 
-::: lemma lem:invol-distinct-scores (Distinct scores)
+::: lemma lem:invol-distinct-scores (Distinct scores) {lean="none: tournaments are not defined in D2 or Mathlib; the transitivity proof is long"}
 A tournament on $[n]$ whose scores are all different is transitive.
 :::
 

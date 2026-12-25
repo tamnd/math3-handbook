@@ -1,7 +1,7 @@
 ---
 title: Trường vectơ trên đa tạp
 source: content/G4-manifolds/05-vector-fields-flows/01-vff-fields.md
-source_hash: "ac6ea351"
+source_hash: "e323de33"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong N2, một trường vectơ trên một tập mở $U$ của $\mathbb{R}^n$
 
 ::: definition def:vff-vector-field (Trường vectơ)
 Cho $M$ là một đa tạp trơn với phân thớ tiếp xúc $\pi \colon TM \to M$. Một **trường vectơ trên đa tạp** $M$ là một ánh xạ $X \colon M \to TM$ với $\pi \circ X = \mathrm{id}_M$. Như vậy $X$ gán cho mỗi điểm $p$ một vectơ tiếp xúc $X_p \in T_pM$. Nó là một **trường vectơ trơn** khi $X$ trơn với tư cách một ánh xạ giữa các đa tạp $M$ và $TM$. Các trường vectơ trơn trên $M$ tạo thành một không gian vectơ $\mathfrak{X}(M)$.
+:::
+
+::: lean def:vff-vector-field
 :::
 
 Tổng và tích với số được lấy tại từng điểm: $(X + Y)_p = X_p + Y_p$ và $(cX)_p = c X_p$. Ta cũng có thể nhân với một hàm trơn, $(fX)_p = f(p) X_p$. Một điểm với $X_p = 0$ là một không điểm của $X$. Một trường không có không điểm được gọi là không triệt tiêu tại điểm nào.
@@ -30,7 +33,7 @@ Trên $S^1$, cho $\partial_\theta|_p$ là vận tốc tại $0$ của đường 
 
 Nhiều trường trên các đa tạp trong $\mathbb{R}^N$ đến từ các trường của $\mathbb{R}^N$. Cho $M \subseteq \mathbb{R}^N$ là một đa tạp con nhúng (@def:sie-embedded-submanifold). Theo @prop:sie-tangent-subspace, mỗi $T_pM$ là một không gian con của $T_p\mathbb{R}^N = \mathbb{R}^N$, là không gian các vận tốc của các đường cong trong $M$ đi qua $p$.
 
-::: proposition prop:vff-restriction (Thu hẹp một trường của không gian bao quanh)
+::: proposition prop:vff-restriction (Thu hẹp một trường của không gian bao quanh) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $M \subseteq \mathbb{R}^N$ là một đa tạp con nhúng, và cho $V \colon W \to \mathbb{R}^N$ là một trường vectơ trơn trên một tập mở $W \supseteq M$ sao cho $V(p) \in T_pM$ với mọi $p \in M$. Khi đó $p \mapsto V(p)$ là một trường vectơ trơn trên $M$.
 :::
 
@@ -52,7 +55,7 @@ Cho $T^2$ là mặt xuyến tròn xoay @eq:smf-torus với các bản đồ góc
 
 Đường tròn và mặt xuyến mang những trường không có không điểm. Mọi mặt cầu có số chiều lẻ cũng vậy.
 
-::: proposition prop:vff-odd-spheres (Mặt cầu lẻ chiều)
+::: proposition prop:vff-odd-spheres (Mặt cầu lẻ chiều) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Trên $S^{2n - 1} \subseteq \mathbb{R}^{2n}$, trường
 $$ X(x_1, x_2, \dots, x_{2n - 1}, x_{2n}) = (-x_2, x_1, \dots, -x_{2n}, x_{2n - 1}) $$ {#eq:vff-odd-field}
 là một trường vectơ trơn với $\lVert X(p) \rVert = 1$ tại mỗi điểm. Nói riêng, nó không có không điểm nào.
@@ -76,7 +79,7 @@ Một vectơ tiếp xúc lấy đạo hàm các hàm tại một điểm. Một 
 $$ (Xf)(p) = X_p f . $$ {#eq:vff-xf}
 Trong một bản đồ, @eq:vff-components và định nghĩa của $\partial/\partial x^i$ cho $Xf = \sum_i X^i \, \partial \hat{f}/\partial x^i$, trong đó $\hat{f} = f \circ \varphi^{-1}$ và các đạo hàm riêng được tính tại $\varphi(p)$. Trên $S^2$, trường quay của @ex:vff-sphere-rotation áp dụng cho $f(x, y, z) = x$ cho $Zf = -y$. Khi một điểm $(\cos\theta, \sin\theta)$ của xích đạo quay tới $(\cos(\theta + t), \sin(\theta + t))$, tọa độ thứ nhất của nó có đạo hàm $-\sin\theta = -y$ tại $t = 0$.
 
-::: proposition prop:vff-derivation (Trường là phép lấy đạo hàm)
+::: proposition prop:vff-derivation (Trường là phép lấy đạo hàm) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X$ là một trường vectơ trơn trên $M$.
 
 1. Với $f \in C^\infty(M)$, hàm $Xf$ trơn. Ánh xạ $f \mapsto Xf$ tuyến tính trên $C^\infty(M)$ và thỏa $X(fg) = f \, Xg + g \, Xf$.

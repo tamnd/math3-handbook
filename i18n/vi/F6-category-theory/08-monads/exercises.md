@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/08-monads/exercises.md
-source_hash: "e4ee9abe"
+source_hash: "7c7377ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ example {C D : Type*} [Category C] [Category D] {F : C ⥤ D} {G : D ⥤ C}
     adj.toMonad.μ.app X = G.map (adj.counit.app (F.obj X)) :=
   sorry
 ```
+:::
+
+::: lean exr:mnd-lean
 :::
 
 ## Cùng trao đổi

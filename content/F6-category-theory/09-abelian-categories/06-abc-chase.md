@@ -24,6 +24,9 @@ For part 1, let $x \in A_3$ with $a_3(x) = 0$. Then $a_4(f_3(x)) = g_3(a_3(x)) =
 Part 2 is the dual chase, and @exr:abc-prove-five carries it out. Part 3 follows from parts 1 and 2, since a bijective homomorphism of modules is an isomorphism.
 :::
 
+::: lean thm:abc-five
+:::
+
 @fig:abc-five shows the six steps of the chase in part 1.
 
 ::: figure fig:abc-five {fig=f6-abc-five width=0.95}
@@ -60,6 +63,9 @@ Exactness at $\ker c$: for $y \in \ker b$ we may lift $p(y)$ by $y$, and then $b
 Exactness at $\operatorname{coker} a$: the class of $\delta(z)$ maps to the class of $i'(x) = b(y)$ in $\operatorname{coker} b$, which is $0$. Conversely, let $x \in A'$ with $i'(x) = b(y)$ for some $y \in B$. Then $c(p(y)) = p'(b(y)) = p'(i'(x)) = 0$, so $z = p(y) \in \ker c$, and $\delta(z) = x + \operatorname{im} a$ by the definition. Exactness at $\ker b$ and at $\operatorname{coker} b$, and the last two statements, are chases of the same kind, and @exr:abc-prove-snake carries them out.
 :::
 
+::: lean thm:abc-snake
+:::
+
 @fig:abc-snake shows the construction of $\delta$, and an instance where $\delta$ is an isomorphism.
 
 ::: figure fig:abc-snake {fig=f6-abc-snake width=0.95}
@@ -81,6 +87,9 @@ The package computes $\delta$ on finite groups by trying every lift.
 4. | let $e$ be the class of $x$ in $A' / \operatorname{im} a$
 5. | if $d$ is not none and $d \ne e$, fail; otherwise set $d = e$
 6. return $d$
+:::
+
+::: lean alg:abc-snake
 :::
 
 Step 3 searches $A'$, so the cost is $O(|B| \, |A'|)$ evaluations, plus $O(|\operatorname{im} a|)$ additions for each class in step 4. A run that does not fail checks that $\delta(z)$ does not depend on the lift. Here is the body of the loop.
@@ -105,7 +114,7 @@ cls := coset(s.A.Dst, imA, s.A.Dst.Element(x)) // δ(z) = x + im a
 
 ## The three by three lemma
 
-::: lemma lem:abc-three-by-three (The three by three lemma)
+::: lemma lem:abc-three-by-three (The three by three lemma) {lean="none: the proof is three diagram chases on modules with nine objects and twelve maps, or the snake lemma moved over from modules, over 150 lines in all"}
 Consider a commutative diagram of $R$-modules with three rows $0 \to A_1 \to A_2 \to A_3 \to 0$, $0 \to B_1 \to B_2 \to B_3 \to 0$ and $0 \to C_1 \to C_2 \to C_3 \to 0$, and with exact columns $0 \to A_j \to B_j \to C_j \to 0$ for $j = 1, 2, 3$. If the first two rows are exact, then the third row is exact.
 :::
 

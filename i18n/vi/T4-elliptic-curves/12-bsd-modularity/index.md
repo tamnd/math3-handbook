@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết Birch và Swinnerton-Dyer và định lý modula"
 source: content/T4-elliptic-curves/12-bsd-modularity/index.md
-source_hash: "983d9f08"
+source_hash: "f04a3353"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Khoảng năm 1960, Birch và Swinnerton-Dyer đếm số điểm của các đ�
 Lôgarit của $\prod_{p \le X} N_p/p$, trên các số nguyên tố có rút gọn tốt, theo $\log\log X$ với 21 cận $X = 10^{k/4}$ từ $10$ đến $10^6$. Bốn đường cong có độ dẫn 11, 37, 389 và 5077 và hạng 0, 1, 2 và 3. Các đường nét đứt có hệ số góc 0, 1, 2 và 3 được vẽ qua điểm cuối cùng của mỗi đường cong.
 :::
 
-Về hình thức, tích này là giá trị tại $s = 1$ của hàm L của đường cong. Birch và Swinnerton-Dyer phỏng đoán rằng cấp của không điểm của $L(E, s)$ tại $s = 1$ bằng hạng, và họ dự đoán hệ số đầu. Giả thuyết này còn mở, và nó là một trong các Bài toán Thiên niên kỷ của Viện Clay.
+Về hình thức, tích này là giá trị tại $s = 1$ của hàm L của đường cong. Birch và Swinnerton-Dyer phỏng đoán rằng cấp của không điểm của $L(E, s)$ tại $s = 1$ bằng hạng, và họ dự đoán hệ số đầu. Giả thuyết này chưa được chứng minh trong trường hợp tổng quát, và nó là một trong các Bài toán Thiên niên kỷ của Viện Clay.
 
 Hàm L có nghĩa tại $s = 1$ vì các đường cong eliptic trên $\mathbb{Q}$ là modula: hàm L của chúng là hàm L của các dạng cusp trọng số 2. Wiles, Taylor, Breuil, Conrad và Diamond chứng minh điều này từ năm 1995 đến năm 2001, và trường hợp nửa ổn định của nó chứng minh định lý lớn Fermat. Chương này phát biểu cả hai kết quả, kiểm tra chúng trên các đường cong có độ dẫn 11 và 37, và phác thảo chứng minh định lý lớn Fermat.
 
@@ -29,6 +29,6 @@ Sau chương này, bạn có thể:
 
 ## Kiến thức cần có
 
-Từ Chương 3 bạn cần [[good-reduction|rút gọn tốt]] (@def:tors-good-reduction) và [[minimal-weierstrass-equation|các phương trình Weierstrass tối tiểu]] (@sec:tors-reduction). Từ Chương 4 bạn cần [[rank-of-elliptic-curve|hạng của đường cong eliptic]] (@def:mord-rank) và [[canonical-height|độ cao chính tắc]] (@def:mord-canonical), cùng regulator được định nghĩa ngay sau nó. Từ Chương 5 bạn cần [[selmer-group|các nhóm Selmer]] và phần 2 của [[tate-shafarevich-group|nhóm Tate-Shafarevich]] (@def:tdsc-sha). Từ Chương 6 bạn cần [[trace-of-frobenius|vết Frobenius]] $a_p$ (@def:ecff-trace) và chặn Hasse (@thm:ecff-hasse). Từ Chương 8 bạn cần [[real-period|chu kỳ thực]] (@def:ctor-real-period). Chương 9 cho tác động Galois trên môđun Tate (@prop:isog-galois-gl2), và rút gọn của nó theo môđun $p$ là tác động trên $E[p]$.
+Từ Chương 3 bạn cần [[good-reduction|rút gọn tốt]] (@def:tors-good-reduction) và [[minimal-weierstrass-equation|các phương trình Weierstrass tối tiểu]] (@sec:tors-reduction). Từ Chương 4 bạn cần [[rank-of-elliptic-curve|hạng của đường cong eliptic]] (@def:mord-rank) và [[canonical-height|độ cao chính tắc]] (@def:mord-canonical), cùng regulator được định nghĩa ngay sau nó. Từ Chương 5 bạn cần [[selmer-group|các nhóm Selmer]] và phần 2 của [[tate-shafarevich-group|nhóm Tate-Shafarevich]] (@def:tdsc-sha). Từ Chương 6 bạn cần [[trace-of-frobenius|vết Frobenius]] $a_p$ (@def:ecff-trace) và cận Hasse (@thm:ecff-hasse). Từ Chương 8 bạn cần [[real-period|chu kỳ thực]] (@def:ctor-real-period). Chương 9 cho tác động Galois trên môđun Tate (@prop:isog-galois-gl2), và rút gọn của nó theo môđun $p$ là tác động trên $E[p]$.
 
 Từ N5, Chương 12 bạn cần [[euler-product|tích Euler]] của $\zeta$ (@thm:gz-euler-product) và [[analytic-continuation|thác triển giải tích]]. Bạn cũng cần [[gamma-function|hàm gamma]] (@thm:gz-gamma-continuation) và phương trình hàm của $\zeta$ (@thm:gz-functional-equation). Từ N5, Chương 13 bạn cần [[modular-group|nhóm modula]] (@def:ell-modular-group) và miền cơ bản của nó (@prop:ell-fundamental-domain). Từ T1, Chương 9 bạn cần [[fermat-last-theorem|định lý lớn Fermat]] (@def:dio-flt) và trường hợp $n = 4$ của nó (@prop:dio-flt4).

@@ -1,7 +1,7 @@
 ---
 title: Năm điểm
 source: content/G2-classical-geometry/06-conics-quadrics/06-cnq-five-points.md
-source_hash: "2aac2ca4"
+source_hash: "4fdc5ecb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,10 @@ không có hạng tử tự do, vì $q(P) = 0$.
 Đường thẳng đi qua $P$ với phương $v$ là một tiếp tuyến của $q$ tại $P$ nếu $t = 0$ là một nghiệm kép của @eq:cnq-restrict, tức là nếu $\beta = 0$.
 :::
 
-::: proposition prop:cnq-tangent (Tiếp tuyến)
+::: lean def:cnq-tangent
+:::
+
+::: proposition prop:cnq-tangent (Tiếp tuyến) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $P$ là một điểm của cônic $q$. Nếu $A P + b \ne 0$, cônic có đúng một tiếp tuyến tại $P$: đường thẳng
 $$ \hat P^{\mathsf T} \hat A \hat x = 0 , \qquad \text{hay} \qquad (A P + b) \cdot (x - P) = 0 . $$
 Nếu $A P + b = 0$, thì $\hat A \hat P = 0$, mỗi đường thẳng đi qua $P$ là một tiếp tuyến, và $q$ suy biến.
@@ -36,7 +39,7 @@ Công thức $\hat X^{\mathsf T} \hat A \hat x = 0$ có nghĩa với mỗi đi�
 
 Một đường thẳng cắt một cônic tại nhiều nhất hai điểm, vì @eq:cnq-restrict có nhiều nhất hai nghiệm, trừ khi cả đường thẳng nằm trong cônic. Bổ đề sau cho biết khi nào điều đó xảy ra. Ta viết $\ell$ cho một đa thức bậc $1$ và cho đường thẳng $Z(\ell)$ của nó.
 
-::: lemma lem:cnq-line-in-conic (Một đường thẳng nằm trong một cônic)
+::: lemma lem:cnq-line-in-conic (Một đường thẳng nằm trong một cônic) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Nếu một cônic $q$ bằng không tại ba điểm của một đường thẳng $\ell$, thì $q = \ell m$ với một đa thức $m$ bậc nhiều nhất $1$. Đặc biệt $q$ bằng không trên toàn bộ $\ell$, và $q$ suy biến.
 :::
 
@@ -48,7 +51,7 @@ Một đa thức bậc nhiều nhất $1$ bằng không tại ba điểm không 
 
 ## Cônic đi qua năm điểm
 
-::: theorem thm:cnq-five-points (Năm điểm xác định một cônic)
+::: theorem thm:cnq-five-points (Năm điểm xác định một cônic) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $P_1, \dots, P_5$ là năm điểm phân biệt của mặt phẳng.
 
 1. Có một cônic đi qua năm điểm đó.
@@ -84,9 +87,12 @@ Bốn điểm, ít hơn năm một điểm, để lại một tỉ số tự do.
 Cho $q_1$ và $q_2$ là các cônic không là bội của nhau. **Chùm cônic** sinh bởi $q_1$ và $q_2$ là họ các đa thức $s q_1 + t q_2$, với $(s, t) \ne (0, 0)$ và sai khác một thừa số.
 :::
 
+::: lean def:cnq-pencil
+:::
+
 Mỗi phần tử của chùm đi qua mỗi điểm chung của $q_1$ và $q_2$.
 
-::: proposition prop:cnq-pencil (Chùm cônic đi qua bốn điểm)
+::: proposition prop:cnq-pencil (Chùm cônic đi qua bốn điểm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $P_1, \dots, P_4$ là bốn điểm, không có ba điểm nào nằm trên một đường thẳng, và cho $\ell_{ij}$ là đa thức của đường thẳng $P_i P_j$. Các cônic đi qua bốn điểm là các phần tử của chùm sinh bởi $\ell_{12} \ell_{34}$ và $\ell_{13} \ell_{24}$. Mỗi phần tử là một cônic, và có đúng ba phần tử suy biến: các cặp đường thẳng $\ell_{12} \ell_{34}$, $\ell_{13} \ell_{24}$ và $\ell_{14} \ell_{23}$.
 :::
 

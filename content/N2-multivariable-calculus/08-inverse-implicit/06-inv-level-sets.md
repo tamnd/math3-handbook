@@ -17,7 +17,7 @@ The rank $m$ is the largest possible rank of an $m \times n$ matrix. It means th
 
 The words "regular value near $\mathbf{a}$" are justified by continuity. If $D\mathbf{F}(\mathbf{a})$ has rank $m$, then some $m$ of its columns form a matrix with a nonzero determinant. This determinant is a polynomial in the entries of $D\mathbf{F}(\mathbf{x})$ (@thm:det-formula), so it is a continuous function of $\mathbf{x}$, and it stays nonzero on a ball around $\mathbf{a}$. So all the points near $\mathbf{a}$ are regular points too.
 
-::: corollary cor:inv-level-set-graph (Level sets near regular points)
+::: corollary cor:inv-level-set-graph (Level sets near regular points) {lean="none: the statement chooses m of the n coordinates and puts them last, and this library states the implicit function theorem only for a given split of the coordinates"}
 Let $U \subseteq \mathbb{R}^n$ be open, let $\mathbf{F} \colon U \to \mathbb{R}^m$ be of class $C^1$ with $m < n$, and let $\mathbf{a}$ be a regular point of $\mathbf{F}$ with $\mathbf{F}(\mathbf{a}) = \mathbf{c}$. Let $S = \{\mathbf{x} \in U : \mathbf{F}(\mathbf{x}) = \mathbf{c}\}$. Then there are $m$ of the coordinates and an open set $W$ with $\mathbf{a} \in W$ such that the points of $S$ in $W$ form the graph of a $C^1$ map. This map gives these $m$ coordinates as functions of the other $n - m$.
 :::
 
@@ -33,6 +33,9 @@ What are the directions in which you can leave a point $\mathbf{a}$ of a level s
 
 ::: definition def:tangent-space-level-set (Tangent space of a level set)
 Let $S$ be a set of $\mathbb{R}^n$, and let $\mathbf{a} \in S$. A vector $\mathbf{v}$ of $\mathbb{R}^n$ is a tangent vector of $S$ at $\mathbf{a}$ when there are a $\delta > 0$ and a curve $\boldsymbol{\gamma} \colon (-\delta, \delta) \to \mathbb{R}^n$ of class $C^1$ with values in $S$, $\boldsymbol{\gamma}(0) = \mathbf{a}$ and $\boldsymbol{\gamma}'(0) = \mathbf{v}$. The set of the tangent vectors of $S$ at $\mathbf{a}$ is the **tangent space** of $S$ at $\mathbf{a}$, written $T_{\mathbf{a}}S$.
+:::
+
+::: lean def:tangent-space-level-set
 :::
 
 The zero vector is always a tangent vector: take the constant curve. For a level set at a regular point, the tangent space is a subspace, and the Jacobian matrix describes it.
@@ -53,6 +56,9 @@ $$ \boldsymbol{\gamma}'(0) = \big(\mathbf{p}, \ D\boldsymbol{\varphi}(\mathbf{b}
 So $\mathbf{v}$ is a tangent vector. Renumbering the coordinates does not change the argument, since it permutes the coordinates of $\mathbf{v}$ and the columns of $D\mathbf{F}(\mathbf{a})$ in the same way.
 
 The kernel of an $m \times n$ matrix of rank $m$ has the dimension $n - m$, by the rank-nullity theorem (@thm:rank-nullity-maps).
+:::
+
+::: lean prop:tangent-space-kernel
 :::
 
 The kernel consists of the vectors that are orthogonal to all the rows of $D\mathbf{F}(\mathbf{a})$, that is, to the gradients $\nabla F_1(\mathbf{a}), \dots, \nabla F_m(\mathbf{a})$. For one equation, $T_{\mathbf{a}}S$ is the plane orthogonal to $\nabla F(\mathbf{a})$, as in Chapter 5 (@prop:chain-gradient-level-set). The set $\mathbf{a} + T_{\mathbf{a}}S$ is the tangent plane, or the tangent line when $n - m = 1$. When $S$ is the graph of a function of two variables, this is the tangent plane of Chapter 4 (@def:tangent-plane).

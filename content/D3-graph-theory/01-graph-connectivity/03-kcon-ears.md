@@ -23,7 +23,7 @@ An ear decomposition of the Petersen graph: the outer cycle $P_0 = 0\,1\,2\,3\,4
 
 ## Whitney's theorem
 
-::: theorem thm:kcon-whitney-two-connected (Whitney's theorem on 2-connected graphs)
+::: theorem thm:kcon-whitney-two-connected (Whitney's theorem on 2-connected graphs) {lean="none: Mathlib has no vertex connectivity and no ear decompositions; the proof is long"}
 For a graph $G$ with at least three vertices, the following are equivalent:
 
 1. $G$ is 2-connected;
@@ -43,7 +43,7 @@ For a graph $G$ with at least three vertices, the following are equivalent:
 
 The proof of (1) implies (3) shows that any cycle can start the decomposition. Closed ears do the same work for edges, by @exr:kcon-closed-ears.
 
-::: theorem thm:kcon-closed-ears (Closed ears)
+::: theorem thm:kcon-closed-ears (Closed ears) {lean="none: Mathlib has no ear decompositions; the proof is long"}
 A graph with at least two vertices is 2-edge-connected if and only if it has a closed-ear decomposition.
 :::
 
@@ -77,7 +77,7 @@ for _, v := range order {
 }
 ```
 
-::: proposition prop:kcon-chains (The chains are an ear decomposition)
+::: proposition prop:kcon-chains (The chains are an ear decomposition) {lean="none: a statement about the output of the chain algorithm, and Mathlib has no model of it"}
 If $G$ is 2-connected, the chains of @alg:kcon-ears, in the order of output, are an ear decomposition of $G$. The first chain is a cycle through the root, and each later chain is an ear.
 :::
 

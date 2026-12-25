@@ -8,7 +8,7 @@ D1 proved that there are $n^{n-2}$ trees on $[n]$ with a bijection, the Prüfer 
 
 A **rooted labelled tree** on $[n]$ is a tree with the vertex set $[n]$ and one vertex marked as its root. By @thm:lbl-tree-equation, their exponential generating function $T(x) = \sum_n t_n x^n/n!$ satisfies $T = x \, e^T$, so $\phi(w) = e^w$. The proof of the equation in Chapter 8 used only the set construction.
 
-::: theorem thm:lgi-rooted-labelled (Rooted labelled trees)
+::: theorem thm:lgi-rooted-labelled (Rooted labelled trees) {lean="none: rests on Lagrange inversion"}
 For $n \ge 1$ there are $n^{n-1}$ rooted labelled trees on $[n]$.
 :::
 
@@ -17,7 +17,7 @@ By @thm:lgi-lagrange-inversion with $\phi(w) = e^w$,
 $$ \frac{t_n}{n!} = [x^n] \, T = \frac{1}{n} [w^{n-1}] \, e^{nw} = \frac{1}{n} \cdot \frac{n^{n-1}}{(n - 1)!} = \frac{n^{n-1}}{n!} . $$
 :::
 
-::: theorem thm:lgi-cayley (Cayley's formula)
+::: theorem thm:lgi-cayley (Cayley's formula) {lean="none: Mathlib has no Cayley formula; rests on the rooted count"}
 For $n \ge 1$ there are $n^{n-2}$ trees on $[n]$.
 :::
 
@@ -27,7 +27,7 @@ Each tree on $[n]$ has $n$ choices of a root, and each choice gives a different 
 
 A rooted forest on $[n]$ is a set of rooted labelled trees whose vertex sets split $[n]$. Its roots are the roots of its trees.
 
-::: theorem thm:lgi-forests (Forests with given roots)
+::: theorem thm:lgi-forests (Forests with given roots) {lean="none: rests on Lagrange inversion"}
 Let $1 \le k \le n$. The number of rooted forests on $[n]$ with $k$ trees is $\binom{n}{k} \, k \, n^{n-k-1}$. The number of rooted forests on $[n]$ whose roots are $1, 2, \dots, k$ is $k \, n^{n-k-1}$.
 :::
 
@@ -47,7 +47,7 @@ The $2 \cdot 4^{1} = 8$ rooted forests on $\{1, 2, 3, 4\}$ with the roots 1 and 
 
 The degree of a vertex in a tree counts all its neighbours. A tree on $[n]$ has $n - 1$ edges, so the degrees $d_1, \dots, d_n$ have the sum $2n - 2$, and each $d_i \ge 1$ for $n \ge 2$.
 
-::: theorem thm:lgi-labelled-degrees (Trees with given degrees)
+::: theorem thm:lgi-labelled-degrees (Trees with given degrees) {lean="none: needs Prüfer codes, long"}
 Let $n \ge 2$, and let $d_1, \dots, d_n \ge 1$ be integers with the sum $2n - 2$. The number of trees on $[n]$ in which the vertex $i$ has the degree $d_i$ for each $i$ is
 $$ \frac{(n - 2)!}{(d_1 - 1)! \, (d_2 - 1)! \cdots (d_n - 1)!} = \binom{n - 2}{d_1 - 1, \dots, d_n - 1} . $$ {#eq:lgi-labelled-degrees}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Độ khó và các phương pháp toàn cục"
 source: content/C4-optimization/12-nonconvex/05-ncvx-hard.md
-source_hash: "7b22d612"
+source_hash: "d5e4333e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các bảo đảm cho tới giờ đều mang tính địa phương. Mục này 
 
 Một ma trận đối xứng $D$ là đồng dương nếu $x^{\mathsf T} D x \ge 0$ với mọi $x \ge 0$. Mọi ma trận nửa xác định dương đều đồng dương, và mọi ma trận có các phần tử không âm cũng vậy.
 
-::: theorem thm:ncvx-local-min-hard (Murty và Kabadi)
+::: theorem thm:ncvx-local-min-hard (Murty và Kabadi) {lean="none: Mathlib không có lý thuyết về tính NP-khó"}
 Cho $D$ là một ma trận đối xứng cỡ $n \times n$ với các phần tử nguyên. Các bài toán sau là NP-khó:
 
 1. quyết định xem $0$ có là một điểm cực tiểu địa phương của $x^{\mathsf T} D x$ với ràng buộc $x \ge 0$ hay không;
@@ -35,13 +35,13 @@ $$ \ell_k(x) = \max_{1 \le i \le k} \big( f(x_i) - L \lvert x - x_i \rvert \big)
 **Thuật toán Piyavskii** tính $f$ tại $a$ và $b$, rồi tại một điểm thấp nhất của răng cưa hiện tại. Nó dừng khi giá trị tốt nhất tìm được nằm trong phạm vi $\varepsilon$ so với giá trị nhỏ nhất của răng cưa.
 :::
 
-Giá trị nhỏ nhất của $\ell_k$ là một cận dưới của $\min f$, nên khi dừng giá trị tốt nhất nằm trong phạm vi $\varepsilon$ so với $\min f$, một chứng nhận mà không phương pháp địa phương nào cho được.
+Giá trị nhỏ nhất của $\ell_k$ là một cận dưới của $\min f$, nên khi dừng giá trị tốt nhất nằm trong phạm vi $\varepsilon$ so với $\min f$, một chứng chỉ mà không phương pháp địa phương nào cho được.
 
 Điểm thấp nhất dễ tìm. Sắp xếp các điểm, và cho $x_i < x_{i+1}$ là hai điểm kề nhau với các giá trị $f_i$ và $f_{i+1}$. Trên $[x_i, x_{i+1}]$ các hình nón của hai điểm kề nhau này trội hơn các hình nón khác. Với $j < i$, điều kiện Lipschitz cho $f_j - L(x - x_j) = f_j - L(x_i - x_j) - L(x - x_i) \le f_i - L(x - x_i)$, và các điểm bên phải cũng tương tự. Hai hình nón cắt nhau tại điểm thấp nhất của khoảng:
 $$ x = \frac{x_i + x_{i+1}}{2} + \frac{f_i - f_{i+1}}{2L} , \qquad \ell_k(x) = \frac{f_i + f_{i+1}}{2} - \frac{L (x_{i+1} - x_i)}{2} . $$ {#eq:ncvx-sawtooth-min}
 Phương pháp so sánh các khoảng bằng công thức thứ hai và chia khoảng có giá trị nhỏ nhất.
 
-::: algorithm alg:ncvx-piyavskii (Thuật toán Piyavskii)
+::: algorithm alg:ncvx-piyavskii (Thuật toán Piyavskii) {lean="none: thủ tục làm việc với các số dấu phẩy động và một dung sai, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ trên $[a, b]$, một hằng số Lipschitz $L$ và một dung sai $\varepsilon > 0$.
 1. tính $f$ tại $a$ và $b$
 2. lặp lại:
@@ -82,7 +82,7 @@ pts = append(pts, x)
 Thuật toán Piyavskii trên $f(x) = \sin x + \sin(10x/3)$ trên $[2.7, 7.5]$, với $L = \frac{13}{3}$, sau $3$, $6$ và $12$ lần tính giá trị. Hàm này có ba cực tiểu địa phương và cực tiểu toàn cục $-1.8996$ tại $x = 5.1457$. Mỗi ô cho thấy $f$, răng cưa $\ell_k$ bên dưới nó, và các điểm đã tính. Điểm mới luôn nằm ở răng thấp nhất. Sau $12$ lần tính giá trị, có một điểm nằm trong phạm vi $0.03$ so với điểm cực tiểu.
 :::
 
-::: proposition prop:ncvx-piyavskii-count (Số lần tính giá trị của thuật toán Piyavskii)
+::: proposition prop:ncvx-piyavskii-count (Số lần tính giá trị của thuật toán Piyavskii) {lean="none: số lần tính giá trị và cận dưới tương ứng cần một lập luận dài về các lần chạy của phương pháp"}
 Cho $f$ là L-Lipschitz trên $[a, b]$ và cho $0 < \varepsilon < L(b - a)$.
 
 1. Thuật toán Piyavskii dừng sau ít hơn $L(b - a)/\varepsilon + 1$ lần tính giá trị, với một giá trị nằm trong phạm vi $\varepsilon$ so với $\min f$.
@@ -100,7 +100,7 @@ Vậy thuật toán Piyavskii là tối ưu sai khác thừa số $2$ trong trư
 
 Với $n$ biến, chi phí của cùng lập luận đó bị nâng lên lũy thừa $n$.
 
-::: proposition prop:ncvx-lower-bound-dimension (Cực tiểu hóa toàn cục cần số lần tính giá trị theo hàm mũ)
+::: proposition prop:ncvx-lower-bound-dimension (Cực tiểu hóa toàn cục cần số lần tính giá trị theo hàm mũ) {lean="none: lập luận đối thủ trên mọi phương pháp cần một cách dựng dài mà Mathlib không có"}
 Cho $L > 0$ và $\varepsilon > 0$, và cho $M$ là một số nguyên dương với $M < L/(2\varepsilon)$. Cho một phương pháp tính $f$ tại ít hơn $M^n$ điểm của hình lập phương $[0, 1]^n$ và trả về giá trị tốt nhất tìm được. Khi đó có một hàm $f$ L-Lipschitz trên hình lập phương mà với nó giá trị trả về vượt quá $\min f$ hơn $\varepsilon$.
 :::
 
@@ -118,7 +118,7 @@ Lấy bài toán quy hoạch nguyên
 $$ \text{maximize} \quad 5x_1 + 4x_2 \quad \text{subject to} \quad x_1 + x_2 \le 5 , \quad 10x_1 + 6x_2 \le 45 , \quad x_1, x_2 \ge 0 \text{ integers} . $$ {#eq:ncvx-integer-program}
 Tập chấp nhận được của nó là một tập hữu hạn điểm, không lồi. Bỏ điều kiện $x$ nguyên, và kết quả là một [[linear-program|bài toán quy hoạch tuyến tính]] (@def:lpsx-linear-program), phép nới lỏng. Tập chấp nhận được của nó chứa các điểm nguyên, nên với một bài toán cực đại hóa, giá trị tối ưu của nó là một cận trên.
 
-::: algorithm alg:ncvx-branch-bound (Nhánh và cận cho một bài toán quy hoạch nguyên)
+::: algorithm alg:ncvx-branch-bound (Nhánh và cận cho một bài toán quy hoạch nguyên) {lean="none: thủ tục giải các bài toán nới lỏng với số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: một bài toán quy hoạch nguyên cần cực đại hóa, với các cận $\mathrm{lo} \le x \le \mathrm{hi}$ trên các biến của nó.
 1. đặt giá trị tốt nhất $v^* = -\infty$ và đặt gốc, không có cận thêm nào, lên một ngăn xếp
 2. trong khi ngăn xếp chưa rỗng:

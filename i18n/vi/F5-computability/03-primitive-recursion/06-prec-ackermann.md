@@ -1,7 +1,7 @@
 ---
 title: "Hàm Ackermann-Péter"
 source: content/F5-computability/03-primitive-recursion/06-prec-ackermann.md
-source_hash: "b85a6da8"
+source_hash: "4b81bda3"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Phép cộng lặp lại hàm kế tiếp, phép nhân lặp lại phép cộng,
 ::: definition def:prec-ackermann (Hàm Ackermann-Péter)
 **Hàm Ackermann-Péter** $A \colon \mathbb{N}^2 \to \mathbb{N}$ được cho bởi
 $$ A(0, n) = n + 1, \qquad A(m + 1, 0) = A(m, 1), \qquad A(m + 1, n + 1) = A(m, A(m + 1, n)). $$ {#eq:prec-ackermann}
+:::
+
+::: lean def:prec-ackermann
 :::
 
 Các đẳng thức này định nghĩa một hàm. Sắp thứ tự các cặp theo thứ tự từ điển: $(m', n') < (m, n)$ khi $m' < m$, hoặc $m' = m$ và $n' < n$. Mỗi đẳng thức cho $A(m, n)$ từ các giá trị tại các cặp nhỏ hơn: $(m, 1)$ và $(m, A(m + 1, n))$ nằm dưới $(m + 1, \cdot)$, và $(m + 1, n)$ nằm dưới $(m + 1, n + 1)$. Thứ tự từ điển trên $\mathbb{N}^2$ không có dãy giảm vô hạn, nên phép quy nạp dọc theo nó chứng minh rằng có đúng một hàm thỏa @eq:prec-ackermann. Phép đệ quy này là *lồng*: đối số thứ hai của lời gọi ngoài là một giá trị của hàm.
@@ -90,6 +93,9 @@ Ngăn xếp của @alg:prec-ackermann trên đầu vào $2, 1$, một cột cho 
 2. $A$ toàn phần theo định nghĩa của nó. Một chương trình thanh ghi có thể giữ ngăn xếp $a_1, \dots, a_k$, với $a_k$ ở đỉnh, trong một thanh ghi dưới dạng số $\operatorname{code}(a_k, \dots, a_1)$ của @prop:prec-coding, với đỉnh đứng đầu. Khi đó việc lấy ra là $\operatorname{hd}$ và $\operatorname{tl}$, việc đẩy $a$ vào là $z \mapsto \operatorname{cons}(a, z)$, và phép thử cho hai số là $\operatorname{lh}(z) \ge 2$. Các hàm này tính được theo @prop:prec-coding và @thm:prec-computable. Vậy @alg:prec-ackermann là một chương trình macro với một vòng lặp, và @prop:rgm-macro biến nó thành một chương trình thanh ghi. Theo phần 1, nó tính $A$.
 :::
 
+::: lean prop:prec-ackermann-computable
+:::
+
 Số lượt của vòng lặp của chương trình này không được biết trước, và nó tăng theo $A$. Một bước tăng số lớn nhất trên ngăn xếp nhiều nhất $1$, nên lần chạy cần ít nhất $A(m, n) - \max(m, n)$ bước (@exr:prec-compute). Cho $N(m, n)$ là số bước. Theo chứng minh của phần 1,
 $$ N(0, n) = 1, \qquad N(m + 1, 0) = 1 + N(m, 1), \qquad N(m + 1, n + 1) = 1 + N(m + 1, n) + N(m, A(m + 1, n)). $$
 Vậy $N(1, n) = 2n + 2$, và các hàng $m = 2$ và $m = 3$ bắt đầu bằng
@@ -125,7 +131,10 @@ Theo các phần 2 và 4, $A(m, n) \le A(m', n')$ mỗi khi $m \le m'$ và $n \l
 5. Theo nhận xét sau phát biểu, $A(m_1, A(m_2, n)) \le A(K, A(K, n))$. Theo phần 4, $A(K, n) < A(K + 1, n)$, nên theo phần 2, $A(K, A(K, n)) < A(K, A(K + 1, n)) = A(K + 1, n + 1)$. Theo phần 3, $A(K + 1, n + 1) \le A(K + 2, n)$.
 :::
 
-::: theorem thm:prec-ackermann-dominates (Hàm Ackermann-Péter trội hơn)
+::: lean prop:prec-ackermann-monotone
+:::
+
+::: theorem thm:prec-ackermann-dominates (Hàm Ackermann-Péter trội hơn) {lean="none: Mathlib chỉ có chặn bởi hàm Ackermann-Péter cho các hàm một biến"}
 Với mọi hàm đệ quy nguyên thủy $f \colon \mathbb{N}^k \to \mathbb{N}$ có một số $m$ sao cho $f(x) < A(m, \max x)$ với mọi $x \in \mathbb{N}^k$.
 :::
 
@@ -161,6 +170,9 @@ Hàm $n \mapsto A(n, n)$ không là đệ quy nguyên thủy, và $A$ cũng vậ
 
 ::: proof
 Giả sử $d(n) = A(n, n)$ là đệ quy nguyên thủy. Theo @thm:prec-ackermann-dominates có một $m$ với $d(n) < A(m, n)$ với mọi $n$. Tại $n = m$ điều này nói $A(m, m) < A(m, m)$, một điều sai. Nếu $A$ là đệ quy nguyên thủy, thì $d = A \circ (\operatorname{proj}^1_1, \operatorname{proj}^1_1)$ cũng vậy. Cả hai đều tính được theo @prop:prec-ackermann-computable.
+:::
+
+::: lean thm:prec-ackermann-not-pr
 :::
 
 Vậy các hàm đệ quy nguyên thủy không phải là tất cả các hàm toàn phần tính được. Theo @thm:prec-loop, không chương trình LOOP nào tính $A$, bất kể độ sâu của nó: chương trình của @alg:prec-ackermann cần một vòng lặp mà số lượt của nó không được biết khi nó bắt đầu.

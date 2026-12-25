@@ -1,7 +1,7 @@
 ---
 title: Đồ thị có hướng và đường tăng
 source: content/D3-graph-theory/01-graph-connectivity/06-kcon-directed.md
-source_hash: "9579030a"
+source_hash: "c849fcf7"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Mỗi cung có một đuôi và một đầu, nên
 $$ \sum_{v} \deg^{+}(v) = \sum_{v} \deg^{-}(v) = \lvert A(D) \rvert , $$ {#eq:kcon-directed-handshake}
 đây là dạng có hướng của bổ đề bắt tay (@thm:handshake). Một [đường đi có hướng]{.idx} từ $s$ đến $t$ là một dãy các đỉnh khác nhau $s = v_0, v_1, \dots, v_k = t$ trong đó mỗi $v_{i-1}v_i$ là một cung. Các đường đi có hướng là [rời cung]{.idx} khi không cung nào nằm trên hai đường trong số đó.
 
-::: theorem thm:kcon-menger-directed (Định lý Menger cho đồ thị có hướng)
+::: theorem thm:kcon-menger-directed (Định lý Menger cho đồ thị có hướng) {lean="none: needs directed paths and flows, and the Digraph library of Mathlib has no walks"}
 Cho $s \ne t$ là các đỉnh của một đồ thị có hướng $D$. Số lớn nhất các đường đi có hướng rời cung từ $s$ đến $t$ bằng số cung ít nhất mà bỏ đi thì không còn đường đi có hướng nào từ $s$ đến $t$. Hơn nữa, số nhỏ nhất này đạt được bởi tập mọi cung từ $X$ đến $V(D) \setminus X$, với một tập $X$ nào đó chứa $s$ mà không chứa $t$.
 :::
 
@@ -31,7 +31,7 @@ Một bất đẳng thức giống như ở Mục 5, còn bất đẳng thức k
 
 Trong khi thuật toán chạy, một đường đi có thể nhường một cung cho một đường khác, nên thuật toán chỉ giữ tập các cung đang được dùng. Một [luồng đơn vị]{.idx} từ $s$ đến $t$ là một tập $F$ các cung sao cho tại mọi đỉnh khác $s$ và $t$, số cung của $F$ đi vào bằng số cung đi ra. [Giá trị]{.idx} của nó là số cung của $F$ rời $s$ trừ đi số cung đi vào $s$. Hợp của $k$ đường đi rời cung từ $s$ đến $t$ là một luồng đơn vị có giá trị $k$, và điều ngược lại cũng đúng.
 
-::: lemma lem:kcon-flow-paths (Một luồng đơn vị chứa các đường đi của nó)
+::: lemma lem:kcon-flow-paths (Một luồng đơn vị chứa các đường đi của nó) {lean="none: needs network flows and their split into directed paths, which Mathlib does not have"}
 Một luồng đơn vị có giá trị $k$ chứa $k$ đường đi có hướng rời cung từ $s$ đến $t$.
 :::
 

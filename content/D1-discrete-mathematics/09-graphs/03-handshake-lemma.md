@@ -30,6 +30,9 @@ In every graph the number of vertices of odd degree is even.
 Split the sum @eq:graph-handshake into the vertices of even degree and the vertices of odd degree. The total is even, and the part over the even degrees is even, so the part over the odd degrees is even. A sum of odd numbers is even only when it has an even number of terms.
 :::
 
+::: lean thm:odd-degree-even
+:::
+
 These two results give quick tests that a graph does not exist. A graph with the degrees $3, 3, 3, 3, 3, 3, 3$ would have $21/2$ edges, so there is no 3-regular graph on 7 vertices. In general, a $k$-regular graph on $n$ vertices has $nk/2$ edges, so $nk$ must be even.
 
 ::: corollary cor:graph-average-degree (The average degree)
@@ -38,6 +41,9 @@ A graph with $n \ge 1$ vertices and $m$ edges has the average degree $2m/n$, and
 
 ::: proof
 The average of the $n$ degrees is their sum divided by $n$, which is $2m/n$ by @thm:handshake. An average lies between the smallest and the largest of the numbers.
+:::
+
+::: lean cor:graph-average-degree
 :::
 
 ::: example ex:graph-polyhedron-faces (Corners of a solid)
@@ -64,6 +70,9 @@ Let $A = N(v_i) \setminus \{v_j\}$ and $B = N(v_j) \setminus \{v_i\}$. If $v_i v
 Now remove the edges $v_1 v_j$ and $v_i w$, and add the edges $v_1 v_i$ and $v_j w$. The two new edges were not edges before, so the result is a graph. Each of $v_1, v_i, v_j, w$ loses one edge and gains one, so all degrees stay the same. But $v_1$ now has one more neighbour in $S$. This contradicts the choice of $G$. So $N(v_1) = S$, and $G - v_1$, the graph without $v_1$ and its edges, has the degree sequence $d'$ after sorting.
 :::
 
+::: lean thm:graph-havel-hakimi
+:::
+
 The theorem turns into an algorithm. Sort the list, take away the first entry $k$, subtract 1 from the next $k$ entries, and repeat. The list is graphic when we reach a list of zeros, and it is not when an entry becomes negative or when $k$ is larger than the number of entries left.
 
 ::: algorithm alg:havel-hakimi (Is a list graphic?)
@@ -72,6 +81,9 @@ The theorem turns into an algorithm. Sort the list, take away the first entry $k
 3. $\quad$ if the list is empty or its first entry is 0, stop: the list is graphic
 4. $\quad$ remove the first entry $k$; if fewer than $k$ entries are left, stop: not graphic
 5. $\quad$ subtract 1 from each of the first $k$ entries; if one becomes negative, stop: not graphic
+:::
+
+::: lean alg:havel-hakimi
 :::
 
 ```go file=examples/D1/havelhakimi/havelhakimi.go region=havel-hakimi

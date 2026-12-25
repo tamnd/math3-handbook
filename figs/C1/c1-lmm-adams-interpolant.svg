@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.55pt" height="159.26pt" viewBox="0 0 296.55 159.26">
 <!-- figure c1-lmm-adams-interpolant from figs/C1/c1-lmm-adams-interpolant.py, function plot; fig:lmm-adams-interpolant -->
-<metadata id="m3-figure">{"name": "c1-lmm-adams-interpolant", "source": "figs/C1/c1-lmm-adams-interpolant.py", "function": "plot", "labels": ["fig:lmm-adams-interpolant"], "sha256": "822b0303174a74cee16ee98040d08f12f0eeb01ef2993ba877f48e54c093ce61", "alt": "A plot over t from 0 to 3.2. A grey curve g rises from 1 to about 1.6 and falls below 0.6 near t = 3. Three dots mark g at t_n = 0, t_{n+1} = 1 and t_{n+2} = 2. An accent parabola p passes through the three dots and goes on past t = 2. The region under p between t_{n+2} and t_{n+3} is shaded; its area is the increment y_{n+3} - y_{n+2} of the Adams-Bashforth method."}</metadata>
+<metadata id="m3-figure">{"name": "c1-lmm-adams-interpolant", "source": "figs/C1/c1-lmm-adams-interpolant.py", "function": "plot", "labels": ["fig:lmm-adams-interpolant"], "sha256": "d26670bbafd80bd67398f3f9bbbeb07e6f401138646525a6506b074975f0522a", "alt": "A plot over t from 0 to 3.2. A grey curve g rises from 1 to about 1.6 and falls below 0.6 near t = 3. Three dots mark g at t_n = 0, t_{n+1} = 1 and t_{n+2} = 2. An accent parabola p passes through the three dots and goes on past t = 2. The region under p between t_{n+2} and t_{n+3} is shaded; its area is the increment y_{n+3} - y_{n+2} of the Adams-Bashforth method."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -146,6 +146,7 @@
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-6" x="278.439" y="109.66"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 226.47 70.93 L 220.98 70.93 C 220.43 70.93 219.98 71.37 219.98 71.92 L 219.98 78.7 C 219.98 79.24 220.43 79.69 220.98 79.69 L 226.47 79.69 C 227.02 79.69 227.46 79.24 227.46 78.7 L 227.46 71.92 C 227.46 71.37 227.02 70.93 226.47 70.93 Z M 226.47 70.93 "/>
 <g fill="#422c96">
 <use xlink:href="#glyph-1-7" x="221.471" y="76.311"/>
 </g>

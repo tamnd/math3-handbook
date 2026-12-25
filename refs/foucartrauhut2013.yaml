@@ -1,0 +1,9 @@
+key: foucartrauhut2013
+type: book
+authors: ["Simon Foucart", "Holger Rauhut"]
+title: A mathematical introduction to compressive sensing
+publisher: Birkhäuser
+year: 2013
+doi: 10.1007/978-0-8176-4948-7
+open: false
+note: "Basis pursuit, greedy methods, the restricted isometry property and random matrices; the main source of C6, Chapters 9 and 10."

@@ -47,6 +47,9 @@ Let $k \ge 1$. Every $k$-regular bipartite graph has a perfect matching.
 Let the sides be $X$ and $Y$. Each edge has one end in $X$, so the graph has $k \lvert X \rvert$ edges, and in the same way $k \lvert Y \rvert$ edges. So $\lvert X \rvert = \lvert Y \rvert$. Let $S \subseteq X$. The $k \lvert S \rvert$ edges at the vertices of $S$ all end in $N(S)$, and the vertices of $N(S)$ have only $k \lvert N(S) \rvert$ edges together. So $k \lvert S \rvert \le k \lvert N(S) \rvert$, and Hall's condition holds. The matching that covers $X$ covers $Y$ too, since $\lvert X \rvert = \lvert Y \rvert$.
 :::
 
+::: lean cor:match-regular
+:::
+
 When a perfect matching is removed, a $(k-1)$-regular bipartite graph remains. So the edges of a $k$-regular bipartite graph split into $k$ perfect matchings. This was proved by Kőnig in 1916.
 
 ## Latin rectangles

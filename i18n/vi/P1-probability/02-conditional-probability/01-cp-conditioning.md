@@ -1,7 +1,7 @@
 ---
 title: Xác suất có điều kiện
 source: content/P1-probability/02-conditional-probability/01-cp-conditioning.md
-source_hash: "a1f1263b"
+source_hash: "dbc0139b"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Lấy điều kiện như một phép phóng to. (a) 36 kết cục của hai co
 ::: definition def:conditional-probability (Xác suất có điều kiện)
 Cho $(\Omega, \mathcal{F}, \mathbb{P})$ là một không gian xác suất và cho $B$ là một biến cố với $\mathbb{P}(B) > 0$. Với mỗi biến cố $A$, **xác suất có điều kiện** của $A$ khi biết $B$ là
 $$\mathbb{P}(A \mid B) = \frac{\mathbb{P}(A \cap B)}{\mathbb{P}(B)}.$$
+:::
+
+::: lean def:conditional-probability
 :::
 
 Ta đọc $\mathbb{P}(A \mid B)$ là “xác suất của $A$ khi biết $B$”. Biến cố $B$ là điều ta biết. Định nghĩa không nói rằng $B$ xảy ra trước $A$ về thời gian; nó chỉ nói rằng ta tính toán bên trong $B$.

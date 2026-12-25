@@ -1,7 +1,7 @@
 ---
 title: Trường thặng dư và thớ
 source: content/A7-commutative-algebra/02-localization/07-lclz-fibres.md
-source_hash: "987ca29f"
+source_hash: "a97b8bfa"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Mỗi điểm của một phổ đều được gắn với một trường. V�
 Cho $\mathfrak{p}$ là một iđêan nguyên tố của $A$. **Trường thặng dư của một iđêan nguyên tố** $\mathfrak{p}$ là trường $k(\mathfrak{p}) = A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}}$, trường thặng dư của vành địa phương $A_{\mathfrak{p}}$.
 :::
 
+::: lean def:lclz-residue-field
+:::
+
 Theo @eq:lclz-quotient, $k(\mathfrak{p}) \cong (A/\mathfrak{p})_{\mathfrak{p}}$, địa phương hóa của miền nguyên $A/\mathfrak{p}$ tại ảnh của $A \setminus \mathfrak{p}$. Ảnh đó là tập mọi phần tử khác không của $A/\mathfrak{p}$, nên $k(\mathfrak{p})$ là trường các thương của $A/\mathfrak{p}$. Với một iđêan tối đại $\mathfrak{m}$, miền nguyên $A/\mathfrak{m}$ đã là một trường, và $k(\mathfrak{m}) = A/\mathfrak{m}$. Với $k[x, y]$, điểm $(x)$ có trường thặng dư $k(y)$, và điểm $(0)$ có trường thặng dư $k(x, y)$.
 
 ::: definition def:lclz-fibre (Thớ của một đồng cấu vành)
 Cho $\varphi : A \to B$ là một đồng cấu vành và $\mathfrak{p}$ là một iđêan nguyên tố của $A$. **Thớ của một đồng cấu vành** $\varphi$ trên $\mathfrak{p}$ là tập $(\varphi^*)^{-1}(\mathfrak{p})$ gồm các iđêan nguyên tố $\mathfrak{q}$ của $B$ với $\varphi^{-1}(\mathfrak{q}) = \mathfrak{p}$.
+:::
+
+::: lean def:lclz-fibre
 :::
 
 ::: theorem thm:lclz-fibre (Thớ là một phổ)
@@ -26,6 +32,9 @@ Cho $\varphi : A \to B$ là một đồng cấu vành và $\mathfrak{p}$ là m�
 Đặt $S = A \setminus \mathfrak{p}$ và $T = \varphi(S)$. Theo @sec:lclz-modules, $B \otimes_A A_{\mathfrak{p}} \cong T^{-1}B$ như các vành. Lấy tích tensor với $k(\mathfrak{p}) = A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}}$ trên $A_{\mathfrak{p}}$, ta được
 $$ B \otimes_A k(\mathfrak{p}) \cong T^{-1}B / \mathfrak{p}\, T^{-1}B . $$
 Theo @thm:lclz-prime-correspondence, các iđêan nguyên tố của $T^{-1}B$ tương ứng với các iđêan nguyên tố $\mathfrak{q}$ của $B$ không giao với $T$. Mà $\mathfrak{q}$ không giao với $T$ đúng khi $\varphi^{-1}(\mathfrak{q})$ không giao với $S$, tức là khi $\varphi^{-1}(\mathfrak{q}) \subseteq \mathfrak{p}$. Theo @prop:prsp-functorial, các iđêan nguyên tố của vành thương là các iđêan nguyên tố $T^{-1}\mathfrak{q}$ chứa $\mathfrak{p}T^{-1}B$. Vì $T^{-1}\mathfrak{q}$ co về $\mathfrak{q}$, theo @thm:lclz-prime-correspondence, điều này xảy ra đúng khi $\varphi(\mathfrak{p}) \subseteq \mathfrak{q}$, tức là khi $\mathfrak{p} \subseteq \varphi^{-1}(\mathfrak{q})$. Hai điều kiện gộp lại nói rằng $\varphi^{-1}(\mathfrak{q}) = \mathfrak{p}$.
+:::
+
+::: lean thm:lclz-fibre
 :::
 
 Với một vành thương $B = A[x]/(g)$, vành thớ là $k(\mathfrak{p})[x]/(\bar g)$. Với $\mathbb{Z} \to \mathbb{Z}[i] = \mathbb{Z}[x]/(x^2 + 1)$ và một số nguyên tố $p$, vành thớ là $\mathbb{F}_p[x]/(x^2 + 1)$. Có ba trường hợp (@fig:lclz-gaussian-fibres), và chúng chính là các điểm mà @sec:prsp-opening đã tìm bằng tay.
@@ -45,7 +54,7 @@ Các thớ của $\operatorname{Spec}\mathbb{Z}[i] \to \operatorname{Spec}\mathb
 Phép thử này cũng dùng được cho $\mathbb{Z}[\sqrt{d}] = \mathbb{Z}[x]/(x^2 - d)$ với $d$ không chính phương. Chương trình dưới đây phân tích $x^2 - d$ theo môđun $p$ bằng `rings.Fibre`, hàm tìm nghiệm của gói `rings` của A7, và gọi tên trường hợp. Các phép kiểm thử chạy nó cho $\mathbb{Z}[i]$ trên $2, 3, 5, 7, 13$ và cho $\mathbb{Z}[\sqrt{-5}]$ trên $2, 3, 5, 7$.
 
 ::: algorithm alg:lclz-fibre-quadratic (Thớ của $\mathbb{Z} \to \mathbb{Z}[\sqrt{d}]$ trên $p$)
-Đầu vào: một số nguyên $d$ không chính phương, và một số nguyên tố $p$. Đầu ra: phân rã, trơ hoặc rẽ nhánh, cùng các nghiệm của $x^2 - d$ theo môđun $p$.
+Đầu vào: một số nguyên $d$ không chính phương, và một số nguyên tố $p$. Đầu ra: phân rã, trơ hoặc phân nhánh, cùng các nghiệm của $x^2 - d$ theo môđun $p$.
 
 ```go file=examples/A7/localize/localize.go region=fibre-quadratic
 pts := rings.Fibre(0, -d, p) // the roots of x^2 - d in F_p, or one point -1 when there is none

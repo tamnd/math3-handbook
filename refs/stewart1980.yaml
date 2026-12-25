@@ -1,0 +1,12 @@
+key: stewart1980
+type: article
+authors: [G. W. Stewart]
+title: The efficient generation of random orthogonal matrices with an application to condition estimators
+journal: SIAM Journal on Numerical Analysis
+volume: 17
+number: 3
+year: 1980
+pages: 403-409
+doi: 10.1137/0717034
+open: false
+note: Writes a random orthogonal matrix from Haar measure as a product of n - 1 Householder transformations, and uses it to test estimators of the condition number.

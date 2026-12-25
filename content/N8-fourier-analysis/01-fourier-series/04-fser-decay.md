@@ -18,11 +18,14 @@ $$ \int_{t_{j-1}}^{t_j} f'(\theta) e^{-i n \theta} \, d\theta = \Big[ f(\theta) 
 Add over $j$. Since $f$ is continuous, the boundary terms telescope to $f(\pi) e^{-i n \pi} - f(-\pi) e^{i n \pi}$. This is $0$, since $e^{-i n \pi} = e^{i n \pi}$ and $f(\pi) = f(-\pi)$. Divide by $2\pi$.
 :::
 
+::: lean prop:fser-derivative
+:::
+
 ::: pitfall
 The rule needs continuity on $\mathbb{T}$, not only on $(-\pi, \pi)$. The sawtooth has $f' = 1$ on $(-\pi, \pi)$, so $\widehat{f'}(n) = 0$ for $n \ne 0$. But $i n \hat f(n) = i n (-1)^n i / n = (-1)^{n+1}$. The rule fails because the sawtooth jumps at $\pi$, so the boundary terms of the proof do not cancel.
 :::
 
-::: proposition prop:fser-decay (Smoothness gives decay)
+::: proposition prop:fser-decay (Smoothness gives decay) {lean="none: the coefficients of a piecewise C1 derivative; Mathlib has the derivative rule only for smooth periodic functions and no piecewise C1 functions"}
 Let $k \ge 1$, and let $f \in C^{k-1}(\mathbb{T})$ with $f^{(k-1)}$ piecewise $C^1$. Then $\widehat{f^{(k)}}(n) = (i n)^k \hat f(n)$, and for $n \ne 0$
 $$ |\hat f(n)| \le \frac{\lVert f^{(k)} \rVert_1}{|n|^k} . $$ {#eq:fser-decay}
 Moreover $\sum_n |n|^{2k} |\hat f(n)|^2 \le \lVert f^{(k)} \rVert_2^2$, so $|n|^k \hat f(n) \to 0$ as $|n| \to \infty$.
@@ -54,7 +57,7 @@ Since $e^{\cos \theta}$ is $C^k$ for every $k$, @eq:fser-decay bounds its coeffi
 
 The bound @eq:fser-decay with $k = 1$ needs a continuous function. Functions of [[bounded-variation|bounded variation]] (@def:bv-bounded-variation) may jump, and they still have coefficients of order $1/n$.
 
-::: proposition prop:fser-bounded-variation (Coefficients of a function of bounded variation)
+::: proposition prop:fser-bounded-variation (Coefficients of a function of bounded variation) {lean="none: Mathlib has no bound on Fourier coefficients by the variation of a function"}
 Let $f$ have bounded variation $V$ on $[-\pi, \pi]$. Then for $n \ne 0$
 $$ |\hat f(n)| \le \frac{V}{\pi |n|} . $$ {#eq:fser-bv}
 :::

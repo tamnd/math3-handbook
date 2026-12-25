@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/05-system-f/exercises.md
-source_hash: "9bf7f6fe"
+source_hash: "06abccbc"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Cho $T = \exists Y.Y \times (Y \to \mathrm{Bool})$, một kiểu của các đ�
 
 ::: exercise exr:sysf-lean-connectives {level=2 lean=true}
 Theo phong cách của @sec:sysf-logic, hãy định nghĩa trong Lean `ImpOr (A B : Prop) : Prop` và `ImpEx {α : Type} (P : α → Prop) : Prop` bằng các định nghĩa phi vị từ của $\vee$ và $\exists$, chứng minh `ImpOr A B ↔ A ∨ B` và `ImpEx P ↔ ∃ a, P a`, và kiểm tra bằng `#print axioms` rằng các chứng minh không dùng tiên đề nào.
+:::
+
+::: lean exr:sysf-lean-connectives
 :::
 
 ::: exercise exr:sysf-erasure {level=3}

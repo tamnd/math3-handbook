@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/11-kan-extensions/exercises.md
-source_hash: "ea65d0f2"
+source_hash: "61c47c5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ example {C D H : Type*} [Category C] [Category D] [Category H] (L : C ⥤ D)
     Nonempty (L.lan ⊣ (Functor.whiskeringLeft C D H).obj L) := by
   sorry
 ```
+:::
+
+::: lean exr:kan-lean
 :::
 
 ## Cùng trao đổi

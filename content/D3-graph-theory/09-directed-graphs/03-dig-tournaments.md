@@ -24,7 +24,7 @@ A **transitive tournament** is a tournament in which $u \to v$ and $v \to w$ imp
 
 A linear order $v_1, \dots, v_n$ gives a transitive tournament: $v_i \to v_j$ when $i < j$. The next proposition says that every transitive tournament arises in this way.
 
-::: proposition prop:dig-transitive (Transitive tournaments)
+::: proposition prop:dig-transitive (Transitive tournaments) {lean="none: Mathlib has no tournaments, and its Digraph library has no walks or cycles"}
 For a tournament $T$ on $n$ vertices the following are equivalent:
 
 1. $T$ is transitive;
@@ -46,7 +46,7 @@ So up to isomorphism there is exactly one transitive tournament on $n$ vertices,
 
 A [Hamiltonian path]{.idx} of a directed graph is a directed path through all its vertices, and a Hamiltonian cycle is a directed cycle through all its vertices. Chapter 4 showed how hard these are to find in graphs. In tournaments a path always exists. L. Rédei proved this in 1934 [@redei1934].
 
-::: theorem thm:dig-redei (Rédei's theorem)
+::: theorem thm:dig-redei (Rédei's theorem) {lean="none: Mathlib has no tournaments, and its Digraph library has no paths"}
 Every tournament has a Hamiltonian path.
 :::
 
@@ -93,13 +93,13 @@ for v := range n {
 
 A Hamiltonian cycle passes through every vertex, so a tournament with one is strong. P. Camion proved the converse in 1959 [@camion1959].
 
-::: theorem thm:dig-camion (Camion's theorem)
+::: theorem thm:dig-camion (Camion's theorem) {lean="none: Mathlib has no tournaments, and its Digraph library has no cycles and no strong connectivity"}
 A tournament with at least three vertices has a Hamiltonian cycle if and only if it is strong.
 :::
 
 J. W. Moon proved a stronger result in 1966 [@moon1966]. A directed graph on $n$ vertices is [vertex-pancyclic]{.idx} if each vertex lies on a directed cycle of each length $3, 4, \dots, n$.
 
-::: theorem thm:dig-moon (Moon's theorem)
+::: theorem thm:dig-moon (Moon's theorem) {lean="none: Mathlib has no tournaments, and its Digraph library has no cycles and no strong connectivity"}
 Every strong tournament with at least three vertices is vertex-pancyclic.
 :::
 

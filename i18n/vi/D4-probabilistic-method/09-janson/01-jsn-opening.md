@@ -1,7 +1,7 @@
 ---
 title: Xác suất không có tam giác
 source: content/D4-probabilistic-method/09-janson/01-jsn-opening.md
-source_hash: "ef404967"
+source_hash: "0fb07a05"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Các tam giác là một ví dụ của một khung cảnh tổng quát. Một t
 Cho $\Omega$ là một tập hữu hạn, và với mỗi $x \in \Omega$ cho $p_x \in [0, 1]$. Gọi $R$ là tập con ngẫu nhiên của $\Omega$ chứa mỗi $x$ với xác suất $p_x$, một cách độc lập. Cho $B_1, \dots, B_m$ là các tập con của $\Omega$, với $m \ge 0$, và gọi $A_i$ là biến cố $B_i \subseteq R$. Với $i \ne j$, ta viết $i \sim j$ khi $B_i \cap B_j \ne \emptyset$. Đặt
 $$ \mu = \sum_{i=1}^{m} \mathbb{P}(A_i) , \qquad \Delta = \sum_{(i, j) : \, i \sim j} \mathbb{P}(A_i \cap A_j) , $$ {#eq:jsn-mu-delta}
 trong đó $\Delta$ là tổng trên các cặp có thứ tự.
+:::
+
+::: lean def:jsn-setting
 :::
 
 Ở đây $\mathbb{P}(A_i) = \prod_{x \in B_i} p_x$ và $\mathbb{P}(A_i \cap A_j) = \prod_{x \in B_i \cup B_j} p_x$. Các tập $B_i$ không nhất thiết đôi một khác nhau, và $B_i = \emptyset$ cho một biến cố có xác suất $1$. Nếu $i \ne j$ và $i \not\sim j$ thì $A_i$ và $A_j$ phụ thuộc vào hai tập điểm rời nhau, nên chúng độc lập. Vì vậy quan hệ $\sim$ thỏa mãn yêu cầu của @def:smm-delta, và $\mu$, $\Delta$ chính là các tổng của Chương 3. Số biến cố xảy ra, $X = \sum_i \mathbf{1}_{A_i}$, có trung bình $\mu$.

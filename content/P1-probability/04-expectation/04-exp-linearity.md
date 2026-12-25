@@ -67,6 +67,9 @@ $$ \int_{g(J)} |y| \, f_Y(y) \, dy = \int_{g(J)} |y| \, f_X(h(y)) \, h'(y) \, dy
 and the same without the absolute values.
 :::
 
+::: lean thm:lotus
+:::
+
 ::: example ex:exp-lotus-examples (Expectations of functions)
 1. For $X$ uniform on $[0, 1]$: $\mathbb{E}[X^2] = \int_0^1 x^2 \, dx = \frac13$, and $\mathbb{E}[X^2]$ is not $\mathbb{E}[X]^2 = \frac14$.
 2. For $X$ exponential with the rate $\lambda$ and $t < \lambda$: $\mathbb{E}[e^{tX}] = \int_0^\infty e^{tx} \lambda e^{-\lambda x} \, dx = \frac{\lambda}{\lambda - t}$. For $t \ge \lambda$ the integral diverges, and $e^{tX}$ is not integrable.

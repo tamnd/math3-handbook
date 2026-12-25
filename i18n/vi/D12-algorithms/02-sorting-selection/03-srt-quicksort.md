@@ -1,7 +1,7 @@
 ---
 title: "Sắp xếp nhanh"
 source: content/D12-algorithms/02-sorting-selection/03-srt-quicksort.md
-source_hash: "db748de3"
+source_hash: "d24860a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Sắp xếp trộn chia mảng ở giữa mà không nhìn vào các khóa, sắ
 5. đổi chỗ $a_{i+1}$ và $a_{hi}$, và trả về $q = i + 1$
 :::
 
-::: lemma lem:srt-partition (Phân hoạch)
+::: lemma lem:srt-partition (Phân hoạch) {lean="none: thư viện này chưa phát biểu bước phân hoạch như một chương trình trên mảng có đếm số phép so sánh"}
 @alg:srt-partition hoán vị $a_{lo}, \dots, a_{hi}$ với đúng $hi - lo$ phép so sánh, và nó trả về một vị trí $q$ với
 $$
 a_k \le a_q \text{ for } lo \le k < q, \qquad a_q = x, \qquad a_k > a_q \text{ for } q < k \le hi .
@@ -103,6 +103,9 @@ $$
 \mathbb{E}[X] = \sum_{i < j} \frac{2}{j - i + 1} = \sum_{k=2}^{n} (n - k + 1) \frac{2}{k} = 2(n + 1) \sum_{k=2}^{n} \frac1k - 2(n - 1) = 2(n + 1) H_n - 4n ,
 $$
 vì với mỗi $k$ có $n - k + 1$ cặp với $j - i + 1 = k$. Theo @prop:harmonic-log, $H_n \le 1 + \ln n$, nên $\mathbb{E}[X] \le 2n \ln n + 2 \ln n + 2 - 2n \le 2n \ln n$ với $n \ge 1$.
+:::
+
+::: lean thm:srt-quicksort-expected
 :::
 
 Chứng minh không hề dùng thứ tự của đầu vào, chỉ dùng các phần tử chốt ngẫu nhiên, nên cận đúng với mỗi đầu vào. @fig:srt-quicksort-pairs cho thấy các xác suất với $n = 10$. Các phần tử kề nhau trong thứ tự đã sắp xếp luôn được so sánh, còn $z_1$ và $z_{10}$ chỉ được so sánh nếu một trong hai là phần tử chốt đầu tiên trong cả mười khóa.

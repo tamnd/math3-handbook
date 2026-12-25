@@ -1,7 +1,7 @@
 ---
 title: Các chiến lược
 source: content/F7-type-theory/01-untyped-lambda/07-ulc-strategies.md
-source_hash: "dbd6d07f"
+source_hash: "da1da171"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Các redex của một hạng thức được sắp theo vị trí ký hiệu đ
 1. Nếu $M$ không có redex nào, dừng: $M$ ở dạng chuẩn tắc.
 2. Trong thứ tự chuẩn tắc, chọn redex trái nhất. Nó là ngoài cùng, vì một redex chứa một redex khác bắt đầu ở bên trái redex đó. Trong thứ tự áp dụng, chọn redex trong cùng trái nhất.
 3. Co redex đã chọn, và đi tới bước 1 với hạng thức mới, trừ khi đã làm xong $n$ bước.
+:::
+
+::: lean alg:ulc-reduce
 :::
 
 ```go file=examples/F7/ulc/reduce.go region=reduce
@@ -73,7 +76,7 @@ Hai chiến lược trong hai đồ thị rút gọn. Trái, đồ thị của $
 
 Thứ tự áp dụng thất bại trên $(\lambda x.y)\,\Omega$ vì nó rút gọn một đối số mà sau đó hàm xóa đi. Thứ tự chuẩn tắc không bao giờ làm điều này: nó chỉ co một redex khi không redex nào ở bên trái nó có thể xóa hay sao chép nó. Đây là ý tưởng của định lý tiếp theo.
 
-::: theorem thm:ulc-normalization (Chuẩn hóa)
+::: theorem thm:ulc-normalization (Chuẩn hóa) {lean="none: chứng minh cần định lý chuẩn hóa thứ tự, một định lý dài mà Lean chưa có"}
 Nếu $M$ có một dạng chuẩn tắc $N$, thì phép rút gọn của $M$ theo thứ tự chuẩn tắc là hữu hạn và kết thúc tại $N$.
 :::
 
@@ -84,7 +87,7 @@ Ta không chứng minh định lý này ở đây. Chứng minh thông thường
 `ExampleReduce_twenty` chạy cả hai chiến lược trên hai mươi hạng thức, với nhiều nhất $50$ bước. Bảng cho số bước của thứ tự chuẩn tắc (NO) và của thứ tự áp dụng (AO), với một gạch ngang khi không có dạng chuẩn tắc trong vòng $50$ bước, và dạng chuẩn tắc. Ở đây $B = \lambda x.\lambda y.\lambda z.x(y z)$ và $Y = \lambda f.(\lambda x.f(x x))(\lambda x.f(x x))$, với $I$, $K$ và $S$ như trong @sec:ulc-beta-eta.
 
 | | Hạng thức | NO | AO | Dạng chuẩn tắc |
-|---|---|---|---|---|
+|---|-----------|---|---|-----------|
 | 1 | $(\lambda x.x x)((\lambda y.y)z)$ | 3 | 2 | $z z$ |
 | 2 | $(\lambda x.x((\lambda y.y)x))((\lambda z.z)w)$ | 4 | 3 | $w w$ |
 | 3 | $(\lambda x.y)\,\Omega$ | 1 | - | $y$ |

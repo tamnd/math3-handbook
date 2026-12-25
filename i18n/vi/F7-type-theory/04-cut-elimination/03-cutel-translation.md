@@ -1,7 +1,7 @@
 ---
 title: Suy diễn tự nhiên và dãy suy diễn
 source: content/F7-type-theory/04-cut-elimination/03-cutel-translation.md
-source_hash: "207ad9ff"
+source_hash: "4324b4cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Phần 2, bằng quy nạp theo phép suy dẫn, với một hạng thức cho m
 Nếu phép suy dẫn không có phép cắt, mọi phép loại bỏ mà cách dựng này tạo ra là $\operatorname{fst} y$, $\operatorname{snd} y$, $y S$, một phép xét trường hợp trên $y$ hoặc một abort của $y$, với một biến $y$ là phần chính. Các phép thế chỉ đặt các hạng thức $\operatorname{fst} y$, $\operatorname{snd} y$ và $y S$ vào chỗ các biến. Vậy phần chính của mọi phép loại bỏ của $M$ là một biến hoặc một phép loại bỏ thuộc ba loại đầu, không bao giờ là một phép đưa vào, một phép xét trường hợp hay một abort, và $M$ không có đường vòng nào (@def:cuho-detour).
 
 Câu cuối cùng của định lý suy ra từ các phần 1 và 2 và @thm:cuho-curry-howard.
+:::
+
+::: lean thm:cutel-translation
 :::
 
 Phần thứ nhất là hàm `FromTerm`, hàm này kiểm tra kiểu của hạng thức và gọi `fromTerm`. Hàm phụ `left` của `fromTerm` dựng quy tắc trái cho một phép loại bỏ, như trong chứng minh. Khi phần chính không phải là một biến, một phép cắt trên kiểu của nó đến trước, và `left` làm yếu các phép suy dẫn của các phần khác bằng kiểu đó:

@@ -1,7 +1,7 @@
 ---
 title: Phơi bày cạnh và phơi bày đỉnh
 source: content/D4-probabilistic-method/07-exposure-martingales/02-expo-exposure.md
-source_hash: "19c65ca6"
+source_hash: "eccaf03a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong cả chương, các cặp của $[n]$ được xếp theo thứ tự
 $$ \{1, 2\}, \ \{1, 3\}, \ \{2, 3\}, \ \{1, 4\}, \ \{2, 4\}, \ \{3, 4\}, \ \{1, 5\}, \ \dots , $$
 tức là xếp theo đỉnh lớn hơn trước rồi theo đỉnh nhỏ hơn. Ta gọi chúng là $e_1, \dots, e_N$. Có $\binom{i}{2}$ cặp đầu tiên là các cặp nằm trong $[i]$. Với một đồ thị $G$ trên $[n]$, đặt $I_j(G)$ bằng 1 nếu $e_j$ là một cạnh của $G$ và bằng 0 nếu không.
 
-::: definition def:expo-exposure (Martingale phơi bày)
+::: definition def:expo-exposure (Martingale phơi bày) {lean="none: the exposure filtrations of `G(n, p)` need the coordinates of `binomialRandom`, not in Mathlib"}
 Cho $f$ là một hàm thực trên các đồ thị có tập đỉnh $[n]$, và cho $G = G(n, p)$.
 
 1. Với $0 \le i \le N$, đặt $\mathcal{F}_i = \sigma(I_1(G), \dots, I_i(G))$ và $X_i = \mathbb{E}[f(G) \mid \mathcal{F}_i]$. Dãy $X_0, \dots, X_N$ là **martingale phơi bày cạnh** của $f$.
@@ -25,7 +25,7 @@ Cả hai đều là một **martingale phơi bày** của $f$. Không gian là h
 $$ g_i(a) = \sum_{b \in \{0, 1\}^{N - i}} f(G_{a b}) \, p^{|b|} (1 - p)^{N - i - |b|} , $$ {#eq:expo-average}
 trong đó $G_{ab}$ là đồ thị có các biến chỉ báo $a_1, \dots, a_i, b_1, \dots, b_{N - i}$ và $|b|$ là số chữ số 1 trong $b$. Khi đó $X_i = g_i(I_1(G), \dots, I_i(G))$ và $Y_i = X_{\binom{i}{2}}$.
 
-::: proposition prop:expo-doob-exposure (Martingale phơi bày là martingale Doob)
+::: proposition prop:expo-doob-exposure (Martingale phơi bày là martingale Doob) {lean="none: rests on def:expo-exposure"}
 Cho $f$ và $G$ như trong @def:expo-exposure.
 
 1. Dãy $(X_i)$ là một martingale đối với bộ lọc $(\mathcal{F}_i)$, với $X_0 = \mathbb{E}[f(G)]$ và $X_N = f(G)$.
@@ -121,13 +121,16 @@ Cho $f$ là một hàm thực trên các đồ thị có tập đỉnh $[n]$.
 2. Hàm $f$ là một **hàm Lipschitz theo đỉnh** nếu $|f(H) - f(H')| \le 1$ với mọi đồ thị $H$ và $H'$ trùng nhau trên mọi cặp không chứa đỉnh $v$, với một $v \in [n]$ nào đó.
 :::
 
+::: lean def:expo-lipschitz
+:::
+
 Một hàm Lipschitz theo đỉnh thì Lipschitz theo cạnh, vì mỗi cặp chứa một đỉnh. Số cạnh là Lipschitz theo cạnh nhưng không Lipschitz theo đỉnh khi $n \ge 3$. Sắc số là Lipschitz theo đỉnh. Thật vậy, nếu $H$ và $H'$ trùng nhau ngoài đỉnh $v$, ta tô $H' - v$ như $H - v$ và cho $v$ một màu mới, nên $\chi(H') \le \chi(H - v) + 1 \le \chi(H) + 1$. Lập luận này cũng áp dụng cho số clique và số độc lập. Đây là các [[lipschitz-map|ánh xạ Lipschitz]] với hằng số 1 (N3, @def:mcont-lipschitz) đối với khoảng cách đếm số cặp hoặc số đỉnh mà tại đó hai đồ thị khác nhau.
 
 ## Bất đẳng thức hiệu bị chặn
 
 Định lý sau là công cụ chính của chương.
 
-::: theorem thm:expo-bounded-differences (Bất đẳng thức hiệu bị chặn)
+::: theorem thm:expo-bounded-differences (Bất đẳng thức hiệu bị chặn) {lean="none: McDiarmid's inequality is not in Mathlib; the martingale proof is long"}
 Cho $\xi_1, \dots, \xi_N$ là các biến ngẫu nhiên độc lập, trong đó $\xi_k$ nhận giá trị trong một tập hữu hạn $\Omega_k$. Cho $f \colon \Omega_1 \times \cdots \times \Omega_N \to \mathbb{R}$, và cho $c_1, \dots, c_N \ge 0$ thỏa $|f(x) - f(x')| \le c_k$ mỗi khi $x$ và $x'$ chỉ khác nhau ở tọa độ $k$. Đặt $C = \sum_{k=1}^N c_k^2 > 0$ và $Z = f(\xi_1, \dots, \xi_N)$. Khi đó với mỗi $t > 0$,
 $$ \mathbb{P}(Z - \mathbb{E}Z \ge t) \le e^{-2t^2/C} \qquad \text{và} \qquad \mathbb{P}(Z - \mathbb{E}Z \le -t) \le e^{-2t^2/C} . $$ {#eq:expo-bounded-differences}
 :::
@@ -146,7 +149,7 @@ Với một tổng các biến độc lập nhận hữu hạn giá trị, $\xi_
 
 Với một hàm của $G(n, p)$, có hai cách chọn tọa độ tự nhiên.
 
-::: corollary cor:expo-graph-lipschitz (Hàm Lipschitz của đồ thị ngẫu nhiên)
+::: corollary cor:expo-graph-lipschitz (Hàm Lipschitz của đồ thị ngẫu nhiên) {lean="none: rests on thm:expo-bounded-differences"}
 Cho $G = G(n, p)$ với $n \ge 2$, đặt $N = \binom{n}{2}$, và cho $\lambda > 0$.
 
 1. Nếu $f$ là Lipschitz theo cạnh thì $\mathbb{P}\big( f(G) - \mathbb{E}f(G) \ge \lambda \sqrt{N} \big) \le e^{-2\lambda^2}$.

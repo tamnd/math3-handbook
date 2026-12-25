@@ -14,6 +14,9 @@ So the values do not fix the element: $a$ and $a + 6$ have the same values at bo
 The **nilradical** of a ring $A$ is the set $\operatorname{nil}(A)$ of the nilpotent elements of $A$.
 :::
 
+::: lean def:prsp-nilradical
+:::
+
 The nilradical is an ideal. If $f^m = 0$ and $g^n = 0$, then each term $\binom{m + n - 1}{i} f^i g^{m + n - 1 - i}$ of $(f + g)^{m + n - 1}$ has $i \ge m$ or $m + n - 1 - i \ge n$, so it is $0$. And $(af)^m = a^m f^m = 0$ for every $a \in A$. The quotient $A/\operatorname{nil}(A)$ has no nonzero nilpotents: if $f^n \in \operatorname{nil}(A)$, then $f^{nm} = 0$ for some $m$, so $f \in \operatorname{nil}(A)$.
 
 ::: theorem thm:prsp-nilradical (The nilradical is the intersection of the primes)
@@ -32,11 +35,17 @@ $$ f^{m + n} = xy + xsb + ray + rs\,ab \in \mathfrak{p} + (ab) . $$
 If $ab \in \mathfrak{p}$, this puts $f^{m + n}$ in $\mathfrak{p}$, against $\mathfrak{p} \cap S = \emptyset$. So $ab \notin \mathfrak{p}$, and $\mathfrak{p}$ is prime. It does not contain $f$.
 :::
 
+::: lean thm:prsp-nilradical
+:::
+
 For the zero ring both sides of @eq:prsp-nilradical are the whole ring, since an empty intersection of ideals of $A$ is $A$. The proof follows the proof that maximal ideals exist (A4, @prop:rquo-maximal-exists), with the set $S$ in place of the element $1$.
 
 ::: definition def:prsp-radical (Radical of an ideal)
 Let $I$ be an ideal of $A$. The **radical of an ideal** $I$ is
 $$ \operatorname{rad}(I) = \{ f \in A : f^n \in I \text{ for some } n \ge 1 \} . $$
+:::
+
+::: lean def:prsp-radical
 :::
 
 So $\operatorname{nil}(A) = \operatorname{rad}(0)$. Let $\pi : A \to A/I$ be the quotient map. Then $f \in \operatorname{rad}(I)$ exactly when $\pi(f)$ is nilpotent, so $\operatorname{rad}(I) = \pi^{-1}(\operatorname{nil}(A/I))$. This shows that $\operatorname{rad}(I)$ is an ideal that contains $I$. A4 writes $\sqrt{I}$ for the same ideal.
@@ -49,8 +58,14 @@ Let $I$ be an ideal of $A$. Then $\operatorname{rad}(I)$ is the intersection of 
 By the correspondence theorem, $\mathfrak{p} \mapsto \pi(\mathfrak{p})$ is a bijection from the ideals that contain $I$ to the ideals of $A/I$. Since $(A/I)/\pi(\mathfrak{p}) \cong A/\mathfrak{p}$, it matches the primes that contain $I$ with the primes of $A/I$ (A4, @thm:rquo-prime-maximal). Now $f \in \operatorname{rad}(I)$ exactly when $\pi(f)$ is nilpotent. By @thm:prsp-nilradical this holds exactly when $\pi(f) \in \pi(\mathfrak{p})$ for every prime $\mathfrak{p} \supseteq I$. Since $\mathfrak{p} \supseteq I = \ker\pi$, this says $f \in \mathfrak{p}$.
 :::
 
+::: lean cor:prsp-radical-primes
+:::
+
 ::: definition def:prsp-reduced (Reduced ring and radical ideal)
 A ring $A$ is a **reduced ring** if $\operatorname{nil}(A) = 0$. An ideal $I$ of $A$ is a **radical ideal** if $\operatorname{rad}(I) = I$.
+:::
+
+::: lean def:prsp-reduced
 :::
 
 An ideal $I$ is radical exactly when $A/I$ is reduced. Every prime ideal is radical, and so is every intersection of radical ideals, since $f^n \in \bigcap I_j$ gives $f \in I_j$ for each $j$. By @cor:prsp-radical-primes, the radical ideals are exactly the intersections of prime ideals. A domain is reduced, and so is a product of domains. For every ring $A$, the quotient $A/\operatorname{nil}(A)$ is reduced.

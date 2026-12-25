@@ -4,7 +4,7 @@ title: Foster's criterion
 
 The queue with $\rho = 1$ and the queue with $\rho < 1$ are both recurrent. In the first the drift of $x$ is $0$, and in the second it is a negative constant. A constant pull toward a finite set gives a finite mean time to reach it, and so a stationary law.
 
-::: theorem thm:drift-foster (Foster's criterion)
+::: theorem thm:drift-foster (Foster's criterion) {lean="none: this library has the bound for the minimal solution, but not the positive recurrence"}
 Let $F \subseteq S$ be finite and nonempty, let $V : S \to [0, \infty)$ and $\varepsilon > 0$, and suppose that
 $$ PV(x) \le V(x) - \varepsilon \quad (x \notin F) , \qquad PV(x) < \infty \quad (x \in F) . $$ {#eq:drift-foster}
 Then $\mathbb{E}_x[\tau_F] \le V(x) / \varepsilon$ for each $x \in S$. If $P$ is irreducible, then it is positive recurrent.
@@ -19,7 +19,7 @@ Step 2: the return to $F$. Let $\sigma_0 = 0$, and let $\sigma_{j+1}$ be the fir
 $$ \mathbb{E}_x[\sigma_1] = 1 + \sum_y P(x, y) \, \mathbb{E}_y[\tau_F] \le 1 + \frac{PV(x)}{\varepsilon} \le B , \qquad B = 1 + \frac1\varepsilon \max_F PV < \infty . $$
 So from a start in $F$ all $\sigma_j$ are finite almost surely.
 
-Step 3: the return to one state. Now let $P$ be irreducible, and start in $F$. By the strong Markov property $Y_j = X_{\sigma_j}$ is a Markov chain on the finite set $F$. It is irreducible: for $x, y \in F$ the chain $X$ has a path of positive probability from $x$ to $y$, and the states of this path in $F$ are a path of $Y$. Fix $a \in F$, and let $\kappa = \inf\{j \ge 1 : Y_j = a\}$. A finite irreducible chain has finite mean return times (P1, @thm:stationary-exists-unique), so $\mathbb{E}_a[\kappa] < \infty$.
+Step 3: the return to one state. Now let $P$ be irreducible, and start in $F$. By the strong Markov property $Y_j = X_{\sigma_j}$ is a Markov chain on the finite set $F$. It is irreducible: for $x, y \in F$ the chain $X$ has a path of positive probability from $x$ to $y$, and the states of this path in $F$ are a path of $Y$. Fix $a \in F$, and let $\kappa = \inf\{j \ge 1 : Y_j = a\}$. A finite irreducible chain has finite mean return times (@thm:stationary-exists-unique), so $\mathbb{E}_a[\kappa] < \infty$.
 
 The return time to $a$ is $\tau_a^+ = \sigma_\kappa = \sum_{j \ge 0} (\sigma_{j+1} - \sigma_j) \mathbf{1}_{\{\kappa > j\}}$. The event $\{\kappa > j\}$ is known at the time $\sigma_j$. By the strong Markov property at $\sigma_j$ and Step 2,
 $$ \mathbb{E}_a[\tau_a^+] = \sum_{j=0}^{\infty} \mathbb{E}_a\big[ \mathbf{1}_{\{\kappa > j\}} \, \mathbb{E}_{Y_j}[\sigma_1] \big] \le B \sum_{j=0}^{\infty} \mathbb{P}_a(\kappa > j) = B \, \mathbb{E}_a[\kappa] < \infty . $$ {#eq:drift-foster-return}
@@ -30,13 +30,13 @@ This theorem is the **Foster-Lyapunov criterion**, and @eq:drift-foster is its d
 
 ## The queue
 
-::: corollary cor:drift-queue (The queue is stable exactly below the load one)
+::: corollary cor:drift-queue (The queue is stable exactly below the load one) {lean="none: the proof needs the positive recurrence part of the Foster criterion, which is not in Lean yet"}
 The queue @eq:drift-queue is positive recurrent for $\rho < 1$, null recurrent for $\rho = 1$ and transient for $\rho > 1$. For $\rho < 1$,
 $$ \mathbb{E}_x[\tau_0] = \frac{x}{1 - \rho} \ (x \ge 0) , \qquad m_0 = \frac{1}{1 - \rho} , \qquad \pi(0) = 1 - \rho . $$ {#eq:drift-queue-empty}
 :::
 
 ::: proof
-Let $\rho < 1$. By @eq:drift-queue-x the function $V(x) = x$ satisfies @eq:drift-foster with $F = \{0\}$ and $\varepsilon = 1 - \rho$, and $PV(0) = \rho$. So the queue is positive recurrent, and $\mathbb{E}_x[\tau_0] \le x/(1 - \rho) < \infty$. Under $\mathbb{P}_x$ we have $X_{\tau_0} = 0 = x + \sum_{i \le \tau_0} (A_i - 1)$, since the line goes down by at most $1$ in a step and is not empty before $\tau_0$. Wald's identity (P3, @thm:mart-wald) gives $-x = (\rho - 1) \, \mathbb{E}_x[\tau_0]$, the first formula. Then $m_0 = 1 + \mathbb{E}[A_1]/(1 - \rho) = 1/(1 - \rho)$ by the Markov property at the time $1$, and $\pi(0) = 1/m_0$ by @eq:cmc-kac.
+Let $\rho < 1$. By @eq:drift-queue-x the function $V(x) = x$ satisfies @eq:drift-foster with $F = \{0\}$ and $\varepsilon = 1 - \rho$, and $PV(0) = \rho$. So the queue is positive recurrent, and $\mathbb{E}_x[\tau_0] \le x/(1 - \rho) < \infty$. Under $\mathbb{P}_x$ we have $X_{\tau_0} = 0 = x + \sum_{i \le \tau_0} (A_i - 1)$, since the line goes down by at most $1$ in a step and is not empty before $\tau_0$. Wald's identity (@thm:mart-wald) gives $-x = (\rho - 1) \, \mathbb{E}_x[\tau_0]$, the first formula. Then $m_0 = 1 + \mathbb{E}[A_1]/(1 - \rho) = 1/(1 - \rho)$ by the Markov property at the time $1$, and $\pi(0) = 1/m_0$ by @eq:cmc-kac.
 
 Let $\rho = 1$. The queue is recurrent by @ex:drift-recurrent-walks. If it were positive recurrent, then $m_0 = 1 + \sum_y P(0, y) \, \mathbb{E}_y[\tau_0]$ would be finite. As the queue leaves $0$, there is a $y \ge 1$ with $P(0, y) > 0$, and $\mathbb{E}_y[\tau_0]$ would be finite. Wald's identity would give $-y = 0 \cdot \mathbb{E}_y[\tau_0]$, which is false. For $\rho > 1$ the queue is transient by @eq:drift-queue-below.
 :::
@@ -63,7 +63,7 @@ Let a chain on $\mathbb{N}$ go from $x \ge 1$ to $x - 1$, and from $0$ to $k \ge
 
 ## The converse
 
-::: proposition prop:drift-foster-converse (A drift function always exists)
+::: proposition prop:drift-foster-converse (A drift function always exists) {lean="none: the proof rests on recurrence theory for chains, which is not in Lean yet"}
 Let $P$ be irreducible and positive recurrent, and let $F \subseteq S$ be finite and nonempty. Then $V(x) = \mathbb{E}_x[\tau_F]$ is finite, and it satisfies @eq:drift-foster with $\varepsilon = 1$, with equality off $F$.
 :::
 

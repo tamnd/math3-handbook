@@ -28,7 +28,7 @@ if math.Abs(dx) <= tol || math.IsNaN(dx) {
 
 @thm:newton-quadratic bounds the errors by $K e_n^2$. The next theorem gives the exact error and its limit.
 
-::: theorem thm:nle-newton-local (Local convergence of Newton's method)
+::: theorem thm:nle-newton-local (Local convergence of Newton's method) {lean="none: the proof needs Taylor's theorem with a remainder at each step and an induction that keeps the points in the interval, and it is long"}
 Let $f$ be twice continuously differentiable on $I = [p - r, p + r]$ with $f(p) = 0$, $\lvert f' \rvert \ge m > 0$ and $\lvert f'' \rvert \le M$ on $I$, and put $K = M/(2m)$.
 
 1. If $x_n \in I$, then $e_{n + 1} = \dfrac{f''(\xi_n)}{2 f'(x_n)} e_n^2$ for some $\xi_n$ between $x_n$ and $p$.
@@ -44,7 +44,7 @@ Let $f$ be twice continuously differentiable on $I = [p - r, p + r]$ with $f(p) 
 
 For $x^3 - 2x - 5$ and $r = 0.5$ we get $m = f'(p - r) = 5.628$, $M = f''(p + r) = 15.57$ and $K = 1.383$. Then $K r = 0.69 < 1$, so every $x_0$ in $[1.59, 2.59]$ works. The start $x_0 = 3$ lies outside, and the next proposition covers it.
 
-::: proposition prop:nle-newton-convex (Monotone convergence)
+::: proposition prop:nle-newton-convex (Monotone convergence) {lean="none: the proof needs Taylor's theorem with a remainder at each step and a monotone limit, and it is long"}
 Let $f$ be twice differentiable on $[a, b]$ with a root $p$. Let $f'$ have no zero and $f''$ one sign ($\ge 0$ or $\le 0$) on $[a, b]$. If $f' f'' \ge 0$, Newton's method converges monotonically to $p$ from every $x_0 \in [p, b]$; if $f' f'' \le 0$, from every $x_0 \in [a, p]$.
 :::
 
@@ -79,6 +79,9 @@ $$ \frac{N_m(x) - p}{(x - p)^2} \to \frac{h'(p)}{m h(p)} \qquad (x \to p) . $$
 Put $e = x - p$. Then $f'(x) = e^{m - 1} (m h + e h')$, so $f/f' = e h/(m h + e h')$. Hence
 $$ N(x) - p = e \Bigl( 1 - \frac{h}{m h + e h'} \Bigr) , \qquad N_m(x) - p = \frac{e^2 h'}{m h + e h'} , $$
 with $h$ and $h'$ at $x$. Let $x \to p$.
+:::
+
+::: lean prop:nle-multiple-root
 :::
 
 Take $f(x) = (x - 1)^3 (x + 2)$, stored as $x^4 - x^3 - 3x^2 + 5x - 2$, from $x_0 = 2$. The plain errors shrink by $2/3$, and the modified errors satisfy $e_{n + 1} \approx e_n^2/9$, since $h'(1)/(3 h(1)) = 1/9$. The Go example prints the plain errors at $n = 10$ and $30$, the quotient $e_{20}/e_{19}$, and the modified errors:

@@ -14,6 +14,9 @@ When little is known, a flat prior seems natural. For $p \in [0, 1]$ this is $\o
 An **improper prior** is a function $\pi(\theta) \ge 0$ with $\int_\Theta \pi(\theta) \, d\theta = \infty$. If $\int_\Theta \pi(\theta) f(x \mid \theta) \, d\theta < \infty$, the posterior $\pi(\theta \mid x) \propto \pi(\theta) f(x \mid \theta)$ is a proper law, and we use it as in @def:conj-posterior.
 :::
 
+::: lean def:conj-improper
+:::
+
 ::: example ex:conj-flat-normal (A flat prior on a normal mean)
 In @thm:conj-normal-normal, let $\pi(\mu) = 1$ on $\mathbb{R}$. The posterior is proportional to $\exp\big(-\frac{n(\mu - \bar x)^2}{2\sigma^2}\big)$, so $\mu \mid x \sim \operatorname{N}(\bar x, \frac{\sigma^2}{n})$. This is the limit of the theorem as $\tau_0 \to \infty$. The 95% credible interval $\bar x \pm 1.96 \frac{\sigma}{\sqrt n}$ is the confidence interval for a normal mean with a known $\sigma$.
 :::
@@ -32,6 +35,9 @@ A flat prior on $p$ is not flat on the log odds $\eta = \ln\frac{p}{1-p}$. If $p
 For a model with one real parameter and the Fisher information $I(\theta)$ of @def:mle-fisher-information, the **Jeffreys prior** is $\pi_J(\theta) \propto \sqrt{I(\theta)}$.
 :::
 
+::: lean def:conj-jeffreys
+:::
+
 ::: proposition prop:conj-jeffreys-invariant (Invariance of the Jeffreys prior)
 Let $\phi = g(\theta)$ with $g$ smooth and strictly monotone, with $g' \ne 0$. The Jeffreys prior computed in the parameter $\phi$ is the law of $g(\theta)$ when $\theta$ has the Jeffreys prior computed in $\theta$.
 :::
@@ -40,6 +46,9 @@ Let $\phi = g(\theta)$ with $g$ smooth and strictly monotone, with $g' \ne 0$. T
 Write $\theta = h(\phi)$ with $h = g^{-1}$. The log-likelihood in $\phi$ is $\ell(h(\phi))$, so its score is $\ell'(h(\phi)) h'(\phi)$. The information is the variance of the score, so $I_\phi(\phi) = I_\theta(h(\phi)) h'(\phi)^2$, and
 $$ \sqrt{I_\phi(\phi)} = \sqrt{I_\theta(h(\phi))} \, |h'(\phi)| . $$
 The right side is the density of $\phi = g(\theta)$ when $\theta$ has the density $\sqrt{I_\theta}$, by the change of variables formula for densities. Both sides may be improper; the identity holds as an identity of functions.
+:::
+
+::: lean prop:conj-jeffreys-invariant
 :::
 
 ::: example ex:conj-jeffreys-cases (Three Jeffreys priors)

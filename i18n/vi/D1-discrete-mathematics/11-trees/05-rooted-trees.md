@@ -1,7 +1,7 @@
 ---
 title: Cây có gốc và cây nhị phân
 source: content/D1-discrete-mathematics/11-trees/05-rooted-trees.md
-source_hash: "ef49aa82"
+source_hash: "d5abd6b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các cây tìm kiếm của Chương 10 có một đỉnh xuất phát, và mỗ
 
 ::: definition def:rooted-tree (Cây có gốc)
 Một **cây có gốc** là một cây $T$ cùng với một đỉnh được chọn $r$, gọi là gốc. Với một đỉnh $v \ne r$, [đỉnh cha]{.idx} của $v$ là đỉnh đứng sau $v$ trên đường đi từ $v$ tới $r$, và $v$ là một [đỉnh con]{.idx} của đỉnh cha của nó.
+:::
+
+::: lean def:rooted-tree
 :::
 
 Mỗi đỉnh khác gốc có đúng một đỉnh cha, còn gốc thì không có. [Độ sâu]{.idx} của $v$ là độ dài của đường đi từ $v$ tới $r$, và [chiều cao]{.idx} của cây là độ sâu lớn nhất. Các đỉnh trên đường đi từ $v$ tới $r$ là các [tổ tiên]{.idx} của $v$, và $v$ là một [hậu duệ]{.idx} của mỗi đỉnh trong số đó. Mỗi đỉnh $v$ là gốc của cây con gồm các hậu duệ của nó. Trong một cây có gốc, người ta thường gọi một đỉnh không có đỉnh con là một lá. Điều này chỉ khác @def:leaf ở gốc: một gốc có bậc 1 có một đỉnh con.
@@ -45,6 +48,9 @@ Một cây nhị phân có chiều cao $h$ có nhiều nhất $2^{h+1} - 1$ đ�
 
 ::: proof
 Ở độ sâu $d$ có nhiều nhất $2^d$ đỉnh, vì mỗi đỉnh có nhiều nhất hai đỉnh con. Vậy có nhiều nhất $1 + 2 + \dots + 2^h = 2^{h+1} - 1$ đỉnh.
+:::
+
+::: lean prop:tree-binary-height
 :::
 
 Cận này là lý do các cây tìm kiếm nhanh: một cây nhị phân lưu $n$ khóa có thể có chiều cao gần $\log_2 n$, và một lần tìm kiếm đi theo một đường đi từ gốc. Nó cũng là nền tảng của một cận cho việc sắp xếp. Một phương pháp sắp xếp so sánh hai khóa ở mỗi bước đi theo một cây nhị phân có các lá là $n!$ thứ tự có thể, nên có một thứ tự cần ít nhất $\log_2 n!$ phép so sánh, xấp xỉ $n \log_2 n$.

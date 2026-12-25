@@ -2,8 +2,6 @@
 title: Moving between games
 ---
 
-## Moving between games {#sec:secd-game-hopping}
-
 A challenger should send $q$ different random words of $\lambda$ bits, but it is lazy and draws them independently. Does the adversary notice? Only when a word comes twice. Until then the two challengers do the same. The next lemma turns this remark into a bound.
 
 ::: lemma lem:secd-difference (Difference lemma)

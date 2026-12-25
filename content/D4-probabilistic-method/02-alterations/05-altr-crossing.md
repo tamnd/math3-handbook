@@ -6,7 +6,7 @@ A graph is [[planar-graph|planar]] when it has a drawing in the plane in which n
 
 A drawing of a graph $G$ puts each vertex at its own point of the plane, and each edge on a simple curve that joins its two ends and passes through no other vertex. We call a drawing good if it has three properties. Two edges meet in finitely many points. Two edges with a common end meet only at that end. Two edges with no common end meet at most once, where they cross. A crossing is a pair of edges with no common end that meet. Drawings with straight edges in which no three vertices lie on a line are good. @fig:altr-crossing shows two such drawings of $K_6$.
 
-::: definition def:altr-crossing-number (Crossing number)
+::: definition def:altr-crossing-number (Crossing number) {lean="none: drawings of graphs in the plane are not in Mathlib"}
 The **crossing number** $\operatorname{cr}(G)$ of a graph $G$ is the least number of crossings in a good drawing of $G$.
 :::
 
@@ -18,7 +18,7 @@ Two drawings of $K_6$ with straight edges. (a) On a regular hexagon, each set of
 
 ## A bound from Euler's formula
 
-::: proposition prop:altr-crossing-euler (Crossings from Euler's formula)
+::: proposition prop:altr-crossing-euler (Crossings from Euler's formula) {lean="none: needs drawings in the plane and Euler's formula, not in Mathlib"}
 Let $G$ have $n \ge 3$ vertices and $m$ edges. Then $\operatorname{cr}(G) \ge m - 3n + 6$. So $\operatorname{cr}(G) \ge m - 3n$ for every graph $G$.
 :::
 
@@ -34,7 +34,7 @@ For $K_6$ the bound is $15 - 18 + 6 = 3$, and the drawing in @fig:altr-crossing 
 
 ## The crossing lemma
 
-::: theorem thm:altr-crossing-lemma (Crossing lemma)
+::: theorem thm:altr-crossing-lemma (Crossing lemma) {lean="none: rests on the crossing number, which needs drawings in the plane"}
 Let $G$ have $n$ vertices and $m \ge 4n$ edges. Then
 $$ \operatorname{cr}(G) \ge \frac{m^3}{64 n^2} . $$
 :::
@@ -52,7 +52,7 @@ $$ \operatorname{cr}(G) \ge \frac{m^3}{16 n^2} - \frac{3 m^3}{64 n^2} = \frac{m^
 
 For $K_n$ we have $m = n(n - 1)/2$, and $m \ge 4n$ when $n \ge 9$. The lemma gives $\operatorname{cr}(K_n) \ge n(n - 1)^3 / 512$. A. Hill found drawings of $K_n$ with
 $$ H(n) = \frac{1}{4} \left\lfloor \frac{n}{2} \right\rfloor \left\lfloor \frac{n - 1}{2} \right\rfloor \left\lfloor \frac{n - 2}{2} \right\rfloor \left\lfloor \frac{n - 3}{2} \right\rfloor $$
-crossings, about $n^4/64$, and R. K. Guy conjectured that they are optimal. The conjecture is proved for $n \le 12$. So the lemma gives the right order $n^4$, and its constant is too small by a factor of about 8. @fig:altr-crossing-random shows the two bounds against $H(n)$.
+crossings, about $n^4/64$, and R. K. Guy conjectured that they are optimal. The conjecture is proved for $n \le 12$. So the lemma gives the right order $n^4$, and its constant is too small by a factor of about 8. A preprint of OpenAI, dated September 23, 2026, claims a proof of the conjecture for every $n$ [@openai2026y]. It is not refereed at the time of writing, and this chapter does not use it. @fig:altr-crossing-random shows the two bounds against $H(n)$.
 
 ::: figure fig:altr-crossing-random {fig=d4-altr-crossing-random width=1}
 Lower bounds for $\operatorname{cr}(K_n)$ as parts of Hill's count $H(n)$, for $9 \le n \le 80$. The solid curve is the crossing lemma, which tends to $1/8$. The dashed curve is the bound $m - 3n + 6$ of @prop:altr-crossing-euler, which tends to 0.
@@ -92,7 +92,7 @@ The tests of the program count 15 crossings for $K_6$ on a regular hexagon, 5 fo
 
 Let $P$ be a finite set of points and $L$ a finite set of lines in the plane. An incidence is a pair $(q, \ell)$ with $q \in P$, $\ell \in L$ and $q$ on $\ell$. Let $I(P, L)$ be the number of incidences. Two points lie on one line, so a short count gives $I(P, L) \le \lvert P \rvert \lvert L \rvert^{1/2} + \lvert L \rvert$, and E. Szemerédi and W. T. Trotter found the right order [@szemereditrotter1983]. L. A. Székely saw that the crossing lemma gives a short proof [@szekely1997].
 
-::: theorem thm:altr-szemeredi-trotter (Szemerédi and Trotter)
+::: theorem thm:altr-szemeredi-trotter (Szemerédi and Trotter) {lean="none: rests on the crossing lemma"}
 For a finite set $P$ of points and a finite set $L$ of lines in the plane,
 $$ I(P, L) \le 4 \bigl( \lvert P \rvert \lvert L \rvert \bigr)^{2/3} + 4 \lvert P \rvert + \lvert L \rvert . $$
 :::

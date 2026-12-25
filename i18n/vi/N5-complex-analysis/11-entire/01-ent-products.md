@@ -1,7 +1,7 @@
 ---
 title: Tích vô hạn
 source: content/N5-complex-analysis/11-entire/01-ent-products.md
-source_hash: "d3711e58"
+source_hash: "c37bb0d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ |Q_M - Q_N| = |Q_N| \, \Big| \prod_{n = N + 1}^{M} (1 + a_n) - 1 \Big| \le 2 
 Vế phải dần tới $0$ khi $N \to \infty$, nên các $Q_N$ lập thành một dãy Cauchy và có giới hạn $Q$. Vì $|Q_N| \ge 0.35$, cũng có $|Q| \ge 0.35$, và $Q \ne 0$.
 :::
 
+::: lean thm:ent-product-convergence
+:::
+
 Với $a_n \ge 0$ chiều ngược lại cũng đúng. Khai triển tích: $\prod_{n \le N} (1 + a_n) \ge 1 + \sum_{n \le N} a_n$. Vậy tích của các $1 + a_n$ hội tụ đúng khi $\sum a_n$ hội tụ. Với $a_n$ phức, chuỗi $\sum a_n$ có thể hội tụ trong khi tích phân kỳ (@exr:ent-products-converge).
 
 Lôgarit cho một cách nhìn thứ hai. Nếu $|a_n| < 1$, lôgarit chính (@def:cps-principal-log) cho $1 + a_n = e^{\operatorname{Log}(1 + a_n)}$, và $P_N = \exp \sum_{n \le N} \operatorname{Log}(1 + a_n)$. Theo @prop:cps-log-series, $|\operatorname{Log}(1 + a) - a| \le |a|^2$ với $|a| \le \frac{1}{2}$. Vậy với $\sum a_n$ hội tụ tuyệt đối, chuỗi các lôgarit cũng hội tụ tuyệt đối.
@@ -65,6 +68,9 @@ Vậy $(F_N)$ là dãy Cauchy đều trên $K$. Giới hạn $F$ chỉnh hình t
 3. Trên phần trong của $K$, bỏ đi các không điểm của $f_1, \dots, f_{n_0 - 1}$,
 $$ \frac{F'}{F} = \sum_{n < n_0} \frac{f_n'}{f_n} + \frac{Q'}{Q} , \qquad \frac{Q_N'}{Q_N} = \sum_{n = n_0}^{N} \frac{f_n'}{f_n} . $$
 Theo @thm:cif-weierstrass, $Q_N' \to Q'$ đều địa phương. Vì $|Q_N| \ge 0.35$, các thương $Q_N'/Q_N$ hội tụ đều địa phương tới $Q'/Q$.
+:::
+
+::: lean thm:ent-product-holomorphic
 :::
 
 Công thức @eq:ent-log-derivative là lý do khiến tích và tổng gần gũi nhau: đạo hàm lôgarit (@def:argp-log-derivative) biến một tích thành một tổng. @sec:ent-sine dùng nó cho hàm sin.

@@ -1,0 +1,5 @@
+title: Spectral sequences
+budget: 26
+concepts: [spectral-sequence, page-spectral-sequence, exact-couple, convergence-spectral-sequence, edge-morphism, five-term-exact-sequence, extension-problem, multiplicative-spectral-sequence]
+figures: [a10-spsq-opening, a10-spsq-arrows, a10-spsq-shrinking, a10-spsq-couple, a10-spsq-filtration, a10-spsq-edges, a10-spsq-five-term, a10-spsq-two-rows, a10-spsq-extension]
+sources: [leray1946, massey1952, cartaneilenberg1956, zeeman1957, weibel1994, boardman1999, weibel1999, mccleary1999, mccleary2001, mathlib2026]

@@ -1,7 +1,7 @@
 ---
 title: Tính hợp lưu
 source: content/F7-type-theory/01-untyped-lambda/06-ulc-confluence.md
-source_hash: "f5bcf40e"
+source_hash: "15e3e522"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $\to$ là một [[relation|quan hệ hai ngôi]] trên một tập, và cho 
 2. Quan hệ $\to$ là **hợp lưu** nếu $\twoheadrightarrow$ có tính chất kim cương: nếu $M \twoheadrightarrow N_1$ và $M \twoheadrightarrow N_2$, thì $N_1 \twoheadrightarrow P$ và $N_2 \twoheadrightarrow P$ với một $P$ nào đó.
 :::
 
+::: lean def:ulc-confluent
+:::
+
 Kế hoạch đơn giản nhất là chứng minh rằng $\to_\beta$ có tính chất kim cương. Kế hoạch này thất bại vì một lý do nhỏ: $(\lambda x.x)y \to_\beta y$, và $y$ không có bước nào, nên hai bước bằng nhau từ $(\lambda x.x)y$ không thể khép lại. Kế hoạch tiếp theo là cho phép không bước nào, và chứng minh tính chất kim cương cho quan hệ “$M \to_\beta N$ hoặc $M = N$”. Kế hoạch này cũng thất bại, vì một lý do sâu hơn.
 
 ::: proposition prop:ulc-diamond-fails (Nhiều nhất một bước β không có tính chất kim cương)
@@ -25,6 +28,9 @@ Hạng thức $M = (\lambda x.x x)((\lambda y.y)z)$ có các bước $M \to_\bet
 
 ::: proof
 Bước ở gốc cho $(x x)[x := (\lambda y.y)z]$, và bước bên trong đối số cho $(\lambda x.x x)z$. Hạng thức $(\lambda x.x x)z$ có một redex, và kết quả rút gọn một bước duy nhất của nó là $z z$. Hạng thức $(\lambda y.y)z((\lambda y.y)z)$ có hai redex, và các kết quả rút gọn một bước của nó là $z((\lambda y.y)z)$ và $(\lambda y.y)z z$. Vậy hạng thức thứ nhất đạt tới chính nó, $z((\lambda y.y)z)$ và $(\lambda y.y)z z$ trong nhiều nhất một bước, và hạng thức thứ hai đạt tới chính nó và $z z$. Hai tập này không có hạng thức chung nào.
+:::
+
+::: lean prop:ulc-diamond-fails
 :::
 
 @fig:ulc-diamond cho thấy vấn đề. Bước ở gốc đã tạo ra hai bản sao của redex $(\lambda y.y)z$, nên vế trái cần hai bước để bắt kịp một bước ở vế phải. Một bước cũng có thể xóa một redex, như trong $(\lambda x.y)\,\Omega \to_\beta y$, và khi đó vế kia cần không bước nào.
@@ -45,6 +51,9 @@ Viết $M \to^n N$ khi $N$ được đạt tới từ $M$ trong đúng $n$ bư�
 Bây giờ cho $M \to^m N_1$ và $M \twoheadrightarrow N_2$, và quy nạp theo $m$. Với $m = 0$ lấy $P = N_2$. Với $m + 1$, cho $M \to^m N' \to N_1$. Giả thiết quy nạp cho $P'$ với $N' \twoheadrightarrow P'$ và $N_2 \twoheadrightarrow P'$. Phần thứ nhất, áp dụng cho $N' \to N_1$ và $N' \twoheadrightarrow P'$, cho $P$ với $P' \to P$ và $N_1 \twoheadrightarrow P$. Vậy $N_2 \twoheadrightarrow P' \to P$.
 :::
 
+::: lean lem:ulc-tiling
+:::
+
 Bổ đề lát gạch cũng dùng được với một quan hệ thứ hai thay cho $\to$. Nếu $\to \subseteq \Rightarrow \subseteq \twoheadrightarrow$ với một quan hệ $\Rightarrow$ nào đó, thì không hoặc nhiều bước $\Rightarrow$ cũng là không hoặc nhiều bước $\to$. Vậy nếu $\Rightarrow$ có tính chất kim cương, thì $\to$ là hợp lưu. Kế hoạch là tìm một quan hệ $\Rightarrow$ như vậy cho β.
 
 ## Phép rút gọn song song
@@ -60,6 +69,9 @@ Quan hệ $M \Rightarrow N$ trên các hạng thức là quan hệ nhỏ nhất 
 4. Nếu $M \Rightarrow M'$ và $N \Rightarrow N'$, thì $(\lambda x.M) N \Rightarrow M'[x := N']$.
 :::
 
+::: lean def:ulc-parallel
+:::
+
 Quy tắc 3 cho $(\lambda x.M) N$ giữ lại redex, và quy tắc 4 co nó. Một hạng thức $N$ với $M \Rightarrow N$ là một kết quả rút gọn song song của $M$. Vậy hạng thức $(\lambda x.x x)((\lambda y.y)z)$ có bốn kết quả rút gọn song song: chính nó, $(\lambda y.y)z((\lambda y.y)z)$, $(\lambda x.x x)z$ và $z z$. Kết quả cuối cùng co cả hai redex trong một bước song song, và điều này lấp khoảng trống của @prop:ulc-diamond-fails.
 
 ::: lemma lem:ulc-parallel (Phép rút gọn song song)
@@ -71,7 +83,10 @@ Quy tắc 3 cho $(\lambda x.M) N$ giữ lại redex, và quy tắc 4 co nó. M�
 ::: proof
 1. Bằng quy nạp theo kích thước của $M$, với các quy tắc 1, 2 và 3.
 2. Với khẳng định thứ nhất, quy nạp theo bước $M \to_\beta N$. Một bước ở gốc là quy tắc 4 với $M \Rightarrow M$ và $N \Rightarrow N$ từ phần 1. Một bước bên trong một hạng thức là quy tắc 2 hoặc 3, với phần 1 cho phần không thay đổi. Với khẳng định thứ hai, quy nạp theo các quy tắc của $\Rightarrow$. Trong quy tắc 4, giả thiết quy nạp cho $M \twoheadrightarrow_\beta M'$ và $N \twoheadrightarrow_\beta N'$, nên $(\lambda x.M) N \twoheadrightarrow_\beta (\lambda x.M') N' \to_\beta M'[x := N']$. Các quy tắc khác tương tự.
-3. Bằng quy nạp theo các quy tắc của $M \Rightarrow M'$, với bổ đề thế @thm:ulc-substitution-lemma trong trường hợp của quy tắc 4. @exr:ulc-triangle-proof yêu cầu các chi tiết.
+3. Bằng quy nạp theo các quy tắc của $M \Rightarrow M'$, với bổ đề thế (@thm:ulc-substitution-lemma) trong trường hợp của quy tắc 4. @exr:ulc-triangle-proof yêu cầu các chi tiết.
+:::
+
+::: lean lem:ulc-parallel
 :::
 
 Vậy $\to_\beta \subseteq \Rightarrow \subseteq \twoheadrightarrow_\beta$, như kế hoạch cần.
@@ -82,7 +97,10 @@ Một kết quả rút gọn song song của một hạng thức là đặc bi�
 
 ::: definition def:ulc-development (Khai triển đầy đủ)
 **Khai triển đầy đủ** $M^*$ của một hạng thức $M$ được định nghĩa bằng đệ quy theo $M$:
-$$ x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \qquad ((\lambda x.M) N)^* = M^*[x := N^*], \qquad (M N)^* = M^* N^* \text{ nếu } M \text{ không phải là một phép } \lambda\text{-trừu tượng hóa}. $$
+$$ \begin{gathered} x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \\ ((\lambda x.M) N)^* = M^*[x := N^*], \\ (M N)^* = M^* N^* \text{ nếu } M \text{ không phải là một phép } \lambda\text{-trừu tượng hóa}. \end{gathered} $$
+:::
+
+::: lean def:ulc-development
 :::
 
 Theo quy tắc 4 và một phép quy nạp theo $M$, $M \Rightarrow M^*$. Hàm `Develop` của gói đi theo bốn điều kiện trên các hạng thức có chỉ số, với hàm `Beta` của @alg:ulc-subst cho điều kiện thứ ba.
@@ -139,6 +157,9 @@ Bằng quy nạp theo kích thước của $M$.
 4. Nếu $M = (\lambda x.P) Q$, thì $M^* = P^*[x := Q^*]$, và có hai trường hợp. Nếu quy tắc cuối là quy tắc 3, thì $N = (\lambda x.P') Q'$ với $P \Rightarrow P'$ và $Q \Rightarrow Q'$, và quy tắc 4 với giả thiết quy nạp $P' \Rightarrow P^*$ và $Q' \Rightarrow Q^*$ cho $N \Rightarrow P^*[x := Q^*]$. Nếu quy tắc cuối là quy tắc 4, thì $N = P'[x := Q']$ với $P \Rightarrow P'$ và $Q \Rightarrow Q'$, và phần 3 của @lem:ulc-parallel với cùng các giả thiết quy nạp đó cho $N \Rightarrow P^*[x := Q^*]$.
 :::
 
+::: lean thm:ulc-triangle
+:::
+
 @fig:ulc-triangle vẽ hình tam giác và cho thấy nó trên một hạng thức có bốn kết quả rút gọn song song.
 
 ::: figure fig:ulc-triangle {fig=f7-ulc-triangle width=1.0}
@@ -168,6 +189,9 @@ Quan hệ $\to_\beta$ là hợp lưu: nếu $M \twoheadrightarrow_\beta N_1$ và
 Nếu $M \Rightarrow N_1$ và $M \Rightarrow N_2$, thì $N_1 \Rightarrow M^*$ và $N_2 \Rightarrow M^*$ theo @thm:ulc-triangle, nên $\Rightarrow$ có tính chất kim cương. Theo @lem:ulc-parallel, $\to_\beta \subseteq \Rightarrow \subseteq \twoheadrightarrow_\beta$, nên không hoặc nhiều bước $\Rightarrow$ cũng là không hoặc nhiều bước $\to_\beta$. Theo @lem:ulc-tiling, $\twoheadrightarrow_\beta$ có tính chất kim cương.
 :::
 
+::: lean thm:ulc-church-rosser
+:::
+
 Định lý có các hệ quả mà phần còn lại của tập sách dùng liên tục.
 
 ::: proposition prop:ulc-unique-normal-form (Các hệ quả của tính hợp lưu)
@@ -182,6 +206,9 @@ Nếu $M \Rightarrow N_1$ và $M \Rightarrow N_2$, thì $N_1 \Rightarrow M^*$ v�
 3. Nếu $N_1 =_\beta N_2$ ở dạng chuẩn tắc, phần 1 cho một kết quả rút gọn chung, và như ở phần 2, $N_1 = N_2$. Các hạng thức $\lambda x.\lambda y.x$ và $\lambda x.\lambda y.y$ ở dạng chuẩn tắc, và chúng không tương đương α.
 :::
 
+::: lean prop:ulc-unique-normal-form
+:::
+
 Phần 3 là tính phi mâu thuẫn của phép tính: các đẳng thức $M =_\beta N$ không chứng minh mọi đẳng thức. Church và Rosser đã chứng minh định lý của họ vì lý do này [@churchrosser1936].
 
 ## Tính hợp lưu với η
@@ -194,6 +221,9 @@ Nếu $M \to_\eta N_1$ và $M \to_\eta N_2$, thì $N_1 = N_2$ hoặc có một $
 
 ::: proof
 Khẳng định thứ nhất là @exr:ulc-eta. Nó nói rằng quan hệ “$M \to_\eta N$ hoặc $M = N$” có tính chất kim cương. Không hoặc nhiều bước của quan hệ này cũng là không hoặc nhiều bước $\to_\eta$, nên @lem:ulc-tiling cho khẳng định thứ hai.
+:::
+
+::: lean prop:ulc-eta-confluent
 :::
 
 Quan hệ $\to_{\beta\eta}$ cũng hợp lưu. Chứng minh chỉ ra rằng $\twoheadrightarrow_\beta$ và $\twoheadrightarrow_\eta$ giao hoán, rồi ghép hai quan hệ hợp lưu đó lại; xem Barendregt [@barendregt1984, Chapter 3]. Vậy một hạng thức có nhiều nhất một dạng chuẩn tắc βη, và $M =_{\beta\eta} N$ khi và chỉ khi $M \twoheadrightarrow_{\beta\eta} P$ và $N \twoheadrightarrow_{\beta\eta} P$ với một $P$ nào đó.

@@ -1,7 +1,7 @@
 ---
 title: Kiểm định dấu
 source: content/P2-statistics/08-rank-permutation-tests/02-perm-sign.md
-source_hash: "3d46b646"
+source_hash: "5ec74101"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Dưới $H_0$, mỗi $X_i$ lớn hơn $m_0$ với xác suất $\frac12$, một c
 **Kiểm định dấu** của $H_0 : m = m_0$ bác bỏ khi giá trị của $S$ ở xa $\frac n2$. Với một số đếm quan sát được $s$, và $K \sim \operatorname{Bin}(n, \frac12)$, [[p-value|giá trị p]] hai phía của nó là
 $$ p = \min\bigl(1, \, 2 \min\{P(K \le s), P(K \ge s)\}\bigr) . $$
 Các giá trị bằng $m_0$ bị loại bỏ, và $n$ là số giá trị còn lại.
+:::
+
+::: lean def:perm-sign-test
 :::
 
 Một phân phối liên tục cho các giá trị bằng $m_0$ với xác suất 0, nhưng dữ liệu đã làm tròn thì có, và loại bỏ chúng là quy ước thông thường.
@@ -53,6 +56,9 @@ $$ P\bigl(X_{(k)} \le m \le X_{(n+1-k)}\bigr) = 1 - 2 \, P(K \le k - 1) . $$
 
 ::: proof
 Khoảng bỏ lỡ $m$ ở bên trái khi $X_{(k)} > m$, điều xảy ra khi có ít hơn $k$ giá trị không vượt quá $m$. Số giá trị không vượt quá $m$ có phân phối $\operatorname{Bin}(n, F(m)) = \operatorname{Bin}(n, \frac12)$, nên biến cố này có xác suất $P(K \le k - 1)$. Khoảng bỏ lỡ $m$ ở bên phải khi $X_{(n+1-k)} < m$, điều xảy ra khi có ít hơn $k$ giá trị ít nhất bằng $m$. Vì $P(X_i \ge m) = \frac12$ với một phân phối liên tục, biến cố này có cùng xác suất. Hai biến cố rời nhau, vì $X_{(k)} \le X_{(n+1-k)}$. Vậy khoảng bỏ lỡ $m$ với xác suất $2 \, P(K \le k - 1)$.
+:::
+
+::: lean prop:perm-sign-interval
 :::
 
 [[coverage-probability|Xác suất phủ]] (@def:cint-coverage) là như nhau với mọi phân phối liên tục, và ta có thể tính chính xác nó với mọi $n$.

@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp ngẫu nhiên
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/05-nla-randomized.md
-source_hash: "464336c5"
+source_hash: "2e3258de"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ for step := 0; step < q; step++ { // y = orth(a a^T y)
 }
 ```
 
-::: proposition prop:nla-range-exact (Hạng chính xác)
+::: proposition prop:nla-range-exact (Hạng chính xác) {lean="none: phát biểu dùng một ma trận ngẫu nhiên có các phần tử độc lập với phân phối chuẩn tắc, và Mathlib không có định lý về hạng của một ma trận như vậy"}
 Nếu $A$ có hạng $k$ và $\Omega$ có cỡ $n \times k$ với các phần tử độc lập có phân phối chuẩn tắc, thì với xác suất 1, không gian cột của $A \Omega$ là không gian cột của $A$, và $Q Q^{\mathsf T} A = A$.
 :::
 
@@ -39,7 +39,7 @@ $$ \mathbb{E} \, \lVert A - Q Q^{\mathsf T} A \rVert_2 \le \left( 1 + \sqrt{\fra
 Vậy một vài mẫu thêm đưa sai số về trong phạm vi một thừa số vừa phải của giá trị tốt nhất có thể $\sigma_{k + 1}$, trừ khi phần đuôi $\sum_{j > k} \sigma_j^2$ lớn. Khi các giá trị kỳ dị giảm chậm, $q$ bước lũy thừa sẽ giúp ích: lấy mẫu $(A A^{\mathsf T})^q A$ thay cho $A$. Các giá trị kỳ dị của nó là $\sigma_j^{2q + 1}$, nên phần đuôi co lại nhanh hơn nhiều. Mỗi bước lũy thừa tốn thêm hai phép nhân, và đoạn mã trực chuẩn hóa giữa chúng để các giá trị kỳ dị nhỏ không bị mất do làm tròn. @fig:nla-rsvd-error cho thấy sai số với $k = 10$ khi $p$ tăng.
 
 ::: figure fig:nla-rsvd-error {fig=a2-nla-rsvd-error width=0.95}
-Sai số $\lVert A - QQ^{\mathsf T} A \rVert_2$ chia cho $\sigma_{11}$ với một ma trận cỡ $200 \times 150$ có $\sigma_j = 0.85^{j - 1}$, hạng mục tiêu $k = 10$ và lượng lấy mẫu dư $p$, lấy trung bình trên 20 lần rút $\Omega$. Chấm: không có bước lũy thừa. Vòng tròn: một bước lũy thừa. Nét đứt: chặn @eq:nla-halko. Nét liền: $\sigma_{k + p + 1} / \sigma_{11}$, sai số nhỏ nhất của $k + p$ cột bất kỳ.
+Sai số $\lVert A - QQ^{\mathsf T} A \rVert_2$ chia cho $\sigma_{11}$ với một ma trận cỡ $200 \times 150$ có $\sigma_j = 0.85^{j - 1}$, hạng mục tiêu $k = 10$ và lượng lấy mẫu dư $p$, lấy trung bình trên 20 lần rút $\Omega$. Chấm: không có bước lũy thừa. Vòng tròn: một bước lũy thừa. Nét đứt: cận @eq:nla-halko. Nét liền: $\sigma_{k + p + 1} / \sigma_{11}$, sai số nhỏ nhất của $k + p$ cột bất kỳ.
 :::
 
 Các phương pháp của mục này cho một đáp số đúng với xác suất cao, chứ không chắc chắn. Sai số có thể được ước lượng rẻ sau khi tính, từ các chuẩn của $(I - QQ^{\mathsf T}) A \omega$ với một vài vectơ ngẫu nhiên $\omega$ nữa, nên một chương trình có thể tự kiểm tra đáp số của mình và lấy thêm mẫu nếu cần.

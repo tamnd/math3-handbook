@@ -1,0 +1,12 @@
+key: palais1960
+type: article
+authors: [Richard S. Palais]
+title: "Extending diffeomorphisms"
+journal: Proceedings of the American Mathematical Society
+volume: 11
+number: 2
+year: 1960
+pages: 274-277
+doi: 10.1090/s0002-9939-1960-0117741-0
+open: false
+note: "By its zbMATH review, an orientation preserving smooth embedding of a closed ball in Euclidean space extends to a diffeomorphism of the whole space, a result that Cerf proved independently."

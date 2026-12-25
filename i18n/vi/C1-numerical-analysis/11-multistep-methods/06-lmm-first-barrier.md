@@ -1,7 +1,7 @@
 ---
 title: Rào cản Dahlquist thứ nhất
 source: content/C1-numerical-analysis/11-multistep-methods/06-lmm-first-barrier.md
-source_hash: "5b27e3d4"
+source_hash: "bb2423e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một phương pháp $k$ bước có $2k + 1$ hệ số tự do, và bậc $p$ �
 
 ## Rào cản
 
-::: theorem thm:lmm-first-barrier (Rào cản Dahlquist thứ nhất)
+::: theorem thm:lmm-first-barrier (Rào cản Dahlquist thứ nhất) {lean="none: chứng minh cần một chuỗi lũy thừa tại điểm 1 và điều kiện nghiệm, và nó dài"}
 Một phương pháp tuyến tính $k$ bước có tính ổn định không thì có bậc
 $$ p \le k + 2 \ \text{ nếu } k \text{ chẵn} , \qquad p \le k + 1 \ \text{ nếu } k \text{ lẻ} , \qquad p \le k \ \text{ nếu phương pháp là hiện} . $$
 :::
@@ -47,7 +47,7 @@ Một phương pháp có bậc cao nhất $k + 2$ phải trả giá bằng các 
 
 BDF$k$ có bậc $k$, dưới rào cản, và thế mạnh của nó nằm ở chỗ khác (Chương 12). Nhưng nó chỉ có tính ổn định không với $k$ nhỏ.
 
-::: proposition prop:lmm-bdf-zero-stable (Tính ổn định không của BDF)
+::: proposition prop:lmm-bdf-zero-stable (Tính ổn định không của BDF) {lean="none: chứng minh cần nghiệm của sáu đa thức với k không quá 6 và một lập luận khác với k từ 7 trở lên, và nó dài"}
 BDF$k$ có tính ổn định không với $k \le 6$ và không có tính ổn định không với $k \ge 7$.
 :::
 

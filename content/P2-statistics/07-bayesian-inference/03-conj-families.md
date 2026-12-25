@@ -8,6 +8,9 @@ The beta prior worked for binomial data because the likelihood $p^k(1-p)^{n-k}$ 
 Let $\mathcal{P}$ be a family of priors on $\Theta$ for the model $f(x \mid \theta)$. The family is conjugate for the model if, for every prior in $\mathcal{P}$ and all data $x$ with $m(x) > 0$, the posterior is again in $\mathcal{P}$. A member of such a family is a **conjugate prior**.
 :::
 
+::: lean def:conj-conjugate
+:::
+
 The family of all laws on $\Theta$ is conjugate for every model, so the definition is useful only for small families with few parameters. Then the update is a map from the old parameters and the data to the new parameters. @thm:conj-beta-binomial says that the beta laws are conjugate for binomial data, with the map $(a, b) \mapsto (a + k, b + n - k)$.
 
 ## Gamma priors for rates
@@ -24,6 +27,9 @@ Let $\lambda \sim \operatorname{Gamma}(a, b)$ with the shape $a$ and the rate $b
 2. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i \lambda e^{-\lambda x_i} = \lambda^{a+n-1}e^{-(b+s)\lambda}$.
 :::
 
+::: lean prop:conj-gamma-poisson
+:::
+
 For Poisson data the shape counts events and the rate counts units of exposure. The posterior mean is $\frac{a+s}{b+n} = w_n \bar x + (1 - w_n)\frac ab$ with $w_n = \frac{n}{b+n}$, again a weighted mean of the prior mean and the maximum likelihood estimate.
 
 ::: example ex:conj-horse-kicks (The horse kicks)
@@ -31,7 +37,7 @@ Bortkiewicz counted the deaths by horse kicks in 200 corps-years of the Prussian
 :::
 
 ::: example ex:conj-bus (Waiting for the bus)
-Lan times the gaps between 10 buses at her stop. The gaps add up to $s = 85$ minutes. She models them as independent $\operatorname{Exp}(\lambda)$, where $\lambda$ is the rate of buses per minute. Her prior is $\operatorname{Gamma}(2, 20)$, with the mean $0.1$, one bus in 10 minutes, and the weight of 2 gaps in 20 minutes. Part 2 of @prop:conj-gamma-poisson gives the posterior $\operatorname{Gamma}(12, 105)$. Its mean is $\frac{12}{105} = 0.114$ buses per minute, and its standard deviation is $\frac{\sqrt{12}}{105} = 0.033$. The maximum likelihood estimate is $\frac{10}{85} = 0.118$. The 95% equal-tailed interval for $\lambda$ is $[0.059, 0.187]$, so the mean gap $\frac1\lambda$ lies in $[5.3, 16.9]$ minutes with the probability 0.95.
+Lan times 10 gaps between buses at her stop. The gaps add up to $s = 85$ minutes. She models them as independent $\operatorname{Exp}(\lambda)$, where $\lambda$ is the rate of buses per minute. Her prior is $\operatorname{Gamma}(2, 20)$, with the mean $0.1$, one bus in 10 minutes, and the weight of 2 gaps in 20 minutes. Part 2 of @prop:conj-gamma-poisson gives the posterior $\operatorname{Gamma}(12, 105)$. Its mean is $\frac{12}{105} = 0.114$ buses per minute, and its standard deviation is $\frac{\sqrt{12}}{105} = 0.033$. The maximum likelihood estimate is $\frac{10}{85} = 0.118$. The 95% equal-tailed interval for $\lambda$ is $[0.059, 0.187]$, so the mean gap $\frac1\lambda$ lies in $[5.3, 16.9]$ minutes with the probability 0.95.
 :::
 
 Here the roles of the two parameters change places. For exponential data, the shape counts the observations and the rate adds up the waiting times. In both cases the prior acts as earlier data: $a$ events in $b$ units of time.
@@ -51,6 +57,9 @@ $$ \frac{1}{\tau_n^2} = \frac{1}{\tau_0^2} + \frac{n}{\sigma^2} , \qquad \mu_n =
 Since $\sum_i (x_i - \mu)^2 = \sum_i (x_i - \bar x)^2 + n(\bar x - \mu)^2$, the likelihood is proportional to $\exp\big(-\frac{n(\mu - \bar x)^2}{2\sigma^2}\big)$. So
 $$ \pi(\mu \mid x) \propto \exp\Big( -\frac{(\mu - \mu_0)^2}{2\tau_0^2} - \frac{n(\mu - \bar x)^2}{2\sigma^2} \Big) . $$
 The exponent is $-\frac12$ times a quadratic in $\mu$ with the leading coefficient $\frac{1}{\tau_0^2} + \frac{n}{\sigma^2} = \frac{1}{\tau_n^2}$ and the linear coefficient $-2\big(\frac{\mu_0}{\tau_0^2} + \frac{n\bar x}{\sigma^2}\big) = -\frac{2\mu_n}{\tau_n^2}$. Completing the square gives $-\frac{(\mu - \mu_n)^2}{2\tau_n^2}$ plus a constant. This is the exponent of the $\operatorname{N}(\mu_n, \tau_n^2)$ density.
+:::
+
+::: lean thm:conj-normal-normal
 :::
 
 The inverse of a variance is a precision. The theorem says that the precisions add: the posterior precision is the prior precision plus the precision $\frac{n}{\sigma^2}$ of $\bar x$. The posterior mean is the mean of $\mu_0$ and $\bar x$ weighted by their precisions.
@@ -75,6 +84,9 @@ The pairs above are all instances of one theorem. Write the model as an exponent
 For $\nu \in \mathbb{R}^k$ and $n_0 > 0$ with $c(\nu, n_0) = \int \exp(\eta \cdot \nu - n_0 A(\eta)) \, d\eta < \infty$, let
 $$ \pi(\eta \mid \nu, n_0) = \frac{\exp(\eta \cdot \nu - n_0 A(\eta))}{c(\nu, n_0)} . $$
 Given independent $x_1, \dots, x_n$ from the model, the posterior is $\pi(\eta \mid \nu + \sum_i T(x_i), \, n_0 + n)$. So this family is conjugate.
+:::
+
+::: lean thm:conj-expfam-conjugate
 :::
 
 The proof is @exr:conj-expfam. The prior acts like $n_0$ earlier observations with the total $\nu$ of the sufficient statistic. The data enter the posterior only through $\sum_i T(x_i)$, the sufficient statistic of @prop:pest-expfam-sufficient. For a Bernoulli model in the parameter $p$, the prior of the theorem becomes a beta law (@exr:conj-expfam).

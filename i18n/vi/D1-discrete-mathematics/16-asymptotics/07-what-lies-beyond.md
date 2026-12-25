@@ -1,7 +1,7 @@
 ---
 title: Những gì nằm phía trước
 source: content/D1-discrete-mathematics/16-asymptotics/07-what-lies-beyond.md
-source_hash: "e6fc43b6"
+source_hash: "a484c8a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một thuật toán sắp xếp bằng so sánh chỉ biết về đầu vào c�
 
 ::: definition def:asy-decision-tree (Cây quyết định)
 Một **cây quyết định** để sắp xếp $n$ phần tử là một cây nhị phân trong đó mỗi đỉnh có con mang một câu hỏi “$a_i \le a_j$ không?”, với con trái ứng với câu trả lời có và con phải ứng với không. Mỗi lá mang một hoán vị của các vị trí $0, \dots, n - 1$, là thứ tự mà thuật toán đưa ra.
+:::
+
+::: lean def:asy-decision-tree
 :::
 
 Lần chạy của thuật toán trên một đầu vào là đường đi từ gốc đến một lá mà các câu trả lời chọn ra. Số phép so sánh trên đầu vào này là độ dài của đường đi. Vậy số phép so sánh trong trường hợp xấu nhất là chiều cao của cây. @fig:decision-tree cho thấy cây của sắp xếp chèn với $n = 3$.

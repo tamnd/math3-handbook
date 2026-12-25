@@ -12,6 +12,9 @@ An algorithm sees its input as a string of bits. Let $\{0, 1\}^*$ be the set of 
 A **decision problem** is a set $L \subseteq \{0, 1\}^*$. A string $x$ is a yes instance of $L$ if $x \in L$, and a no instance otherwise. An algorithm decides $L$ if it stops on every input $x$ and outputs 1 when $x \in L$ and 0 when $x \notin L$.
 :::
 
+::: lean def:npc-decision-problem
+:::
+
 A set of strings is also called a language. The problems of this chapter have names in capitals. Here are the first four.
 
 - CLIQUE: the pairs $(G, k)$ such that the graph $G$ has a clique of $k$ vertices.
@@ -29,6 +32,9 @@ A graph is not a string of bits. It must be written as one first.
 An **encoding** of a set $I$ of instances is a one-to-one map $e: I \to \{0, 1\}^*$. The size of an instance $i$ under $e$ is $|e(i)|$. The problem of $I$ under $e$ is the set of the strings $e(i)$ for the yes instances $i$.
 :::
 
+::: lean def:npc-encoding
+:::
+
 A graph with the vertices $0, \dots, n - 1$ has several natural encodings. The adjacency matrix gives $n^2$ bits, written row after row. A list of edges writes $n$ and then each edge as a pair of numbers in binary, with $O((m + 1) \log (n + 1))$ bits for $m$ edges. A string that is not the code of any instance must also get an answer. By convention such strings are no instances, and an algorithm detects them by a check of the form.
 
 The size of a number matters more. The number $t$ takes $\lfloor \log_2 t \rfloor + 1$ bits in binary, for $t \ge 1$, and $t$ symbols in unary, the string $1^t$. In Chapter 8 the table for subset sum takes $O(nt)$ steps (@def:dyp-pseudo-polynomial). For an input in unary this is polynomial in the size, since the size is at least $n + t$. For an input in binary the size is about $n \log_2 t$. Then $t$ can be $2^{\sqrt N}$ for an input of size $N$, and the table takes exponential time. A step count must state the encoding of the input.
@@ -41,9 +47,12 @@ Two encodings are interchangeable if each code can be converted into the other f
 Two encodings $e$ and $e'$ of $I$ are polynomially related if there are algorithms that compute $e'(i)$ from $e(i)$ and $e(i)$ from $e'(i)$ in time polynomial in the length of their input.
 :::
 
+::: lean def:npc-related
+:::
+
 The adjacency matrix and the list of edges are polynomially related. From the matrix, a loop over the $n^2$ entries writes the list. From the list, a loop over the edges fills the matrix, in $O(n^2 + m \log n)$ steps. Binary and unary are not polynomially related, since the unary code of $t$ has length $t$, exponential in the length of the binary code.
 
-::: proposition prop:npc-encodings (Encodings do not change polynomial time)
+::: proposition prop:npc-encodings (Encodings do not change polynomial time) {lean="none: the proof composes two machines, and Mathlib has no composition of machines with several stacks"}
 Let $e$ and $e'$ be polynomially related encodings of $I$. If an algorithm decides the problem under $e'$ in polynomial time, then an algorithm decides it under $e$ in polynomial time.
 :::
 

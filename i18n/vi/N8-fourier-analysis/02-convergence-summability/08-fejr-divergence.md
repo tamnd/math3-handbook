@@ -1,7 +1,7 @@
 ---
 title: "Sự phân kỳ"
 source: content/N8-fourier-analysis/02-convergence-summability/08-fejr-divergence.md
-source_hash: "c08219d3"
+source_hash: "dccfe26e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ta cộng các khối nhỏ theo chuẩn sup nhưng có tổng riêng lớn tạ
 $$ Q_n(\theta) = \sum_{k=1}^{n} \frac{\sin k\theta}{k} , $$
 tổng riêng của sóng răng cưa trong A2 Mục 8.7.
 
-::: lemma lem:fejr-sine-sums (Các tổng sin bị chặn)
+::: lemma lem:fejr-sine-sums (Các tổng sin bị chặn) {lean="none: a bound on a trigonometric sum by a careful estimate; Mathlib has no such bound"}
 Với mọi $n \ge 1$ và mọi số thực $\theta$, $|Q_n(\theta)| \le 1 + \pi$.
 :::
 
@@ -40,7 +40,7 @@ trong đó dạng thứ hai đến từ $2 \sin m\theta \sin k\theta = \cos (m -
 $$ S_m B_{m,n}(0) = \sum_{k=1}^{n} \frac1k \ge \log (n + 1) , $$
 khi so sánh tổng với $\int_1^{n+1} \frac{dx}{x}$.
 
-::: theorem thm:fejr-divergent (Hàm liên tục của Fejér có chuỗi phân kỳ)
+::: theorem thm:fejr-divergent (Hàm liên tục của Fejér có chuỗi phân kỳ) {lean="none: Fejér's construction of a continuous function with a divergent Fourier series is not in Mathlib"}
 Đặt $n_q = 2^{q^3}$ và $m_q = 2 n_q$ với $q \ge 1$, và
 $$ f(\theta) = \sum_{q=1}^{\infty} \frac{1}{q^2} B_{m_q, n_q}(\theta) . $$
 Khi đó $f$ liên tục trên đường tròn, $f(0) = 0$, và $S_{m_q} f(0) \ge q \log 2$ với mọi $q$. Vậy chuỗi Fourier của $f$ phân kỳ tại $0$.

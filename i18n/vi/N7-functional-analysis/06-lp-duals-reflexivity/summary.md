@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/summary.md
-source_hash: "d84aa169"
+source_hash: "d7ea76bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $u_f$ | hàm chuẩn hóa của f trong L^p, tức hàm abs(f)^(p-1) sgn f chia cho chuẩn của f lũy thừa p - 1 | @sec:refl-examples |
-| $\varphi_g$ | phiếm hàm f ↦ tích phân của f g trên L^p, với một g trong L^q | @sec:refl-examples |
-| $W^{1,p}$ | không gian các hàm liên tục tuyệt đối f trên [0, 1] với f' trong L^p, với chuẩn bằng chuẩn của f cộng chuẩn của f' trong L^p | @sec:refl-properties |
-| $\operatorname{ba}(\mu)$ | không gian các hàm tập cộng tính bị chặn triệt tiêu trên các tập có độ đo không của một độ đo mu, với biến phân toàn phần | @sec:refl-l1-dual |
-| $\delta_X(\varepsilon)$ | môđun lồi của một không gian định chuẩn X | @sec:refl-milman-pettis |
+| $u_f$ | hàm chuẩn hóa của $f$ trong $L^p$, tức hàm $\lvert f \rvert^{p - 1} \operatorname{sgn} f$ chia cho chuẩn của $f$ lũy thừa $p - 1$ | @sec:refl-examples |
+| $\varphi_g$ | phiếm hàm $f \mapsto \int f g$ trên $L^p$, với một hàm $g$ trong $L^q$ | @sec:refl-examples |
+| $W^{1,p}$ | không gian các hàm liên tục tuyệt đối $f$ trên $[0, 1]$ với $f'$ trong $L^p$, với chuẩn bằng chuẩn của $f$ cộng chuẩn của $f'$ trong $L^p$ | @sec:refl-properties |
+| $\operatorname{ba}(\mu)$ | không gian các hàm tập cộng tính bị chặn triệt tiêu trên các tập có độ đo không của một độ đo $\mu$, với biến phân toàn phần | @sec:refl-l1-dual |
+| $\delta_X(\varepsilon)$ | môđun lồi của một không gian định chuẩn $X$ | @sec:refl-milman-pettis |

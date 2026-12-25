@@ -1,0 +1,11 @@
+key: burgers1948
+type: article
+authors: [Johannes M. Burgers]
+title: A mathematical model illustrating the theory of turbulence
+journal: Advances in Applied Mechanics
+volume: 1
+year: 1948
+pages: 171-199
+doi: 10.1016/S0065-2156(08)70100-5
+open: false
+note: Studies the equation u_t + uu_x = νu_xx and related systems as a simple model of turbulence.

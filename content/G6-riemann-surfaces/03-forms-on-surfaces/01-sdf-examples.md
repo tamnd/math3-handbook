@@ -14,7 +14,7 @@ Section 3.3 makes this precise with the forms of G4. The factor $dz/dw$ is holom
 
 Let $\Lambda \subset \mathbb{C}$ be a lattice. The charts of $\mathbb{C}/\Lambda$ are local inverses of the quotient map, and two of them differ by a constant $\lambda \in \Lambda$ on each connected part of the overlap (@ex:rsurf-torus). Since $d(z + \lambda) = dz$, the expression $dz$ is the same in all these charts.
 
-::: proposition prop:sdf-torus-dz (The differential $dz$ on a torus)
+::: proposition prop:sdf-torus-dz (The differential $dz$ on a torus) {lean="none: this library has only the lattice, not the torus as a complex manifold"}
 The differential $dz$ on $\mathbb{C}$ descends to a differential on $\mathbb{C}/\Lambda$ with no zero and no pole. Each differential on $\mathbb{C}/\Lambda$ without poles is $c \, dz$ for a constant $c \in \mathbb{C}$.
 :::
 
@@ -32,6 +32,9 @@ so it has no zero, and its one pole is a double pole at $\infty$ (@fig:sdf-spher
 
 ::: proof
 From $z = 1/w$ we get $dz/dw = -1/w^2$, which is @eq:sdf-sphere-dz. Let $f(z) \, dz$ have no pole on $\mathbb{P}^1$. Then $f$ is entire, and $-f(1/w)/w^2$ is holomorphic near $w = 0$. So $|f(1/w)| \le C |w|^2$ near $0$, that is $|f(z)| \le C/|z|^2$ for large $|z|$. By Liouville's theorem (@thm:cif-liouville) $f$ is constant, and the constant is $0$.
+:::
+
+::: lean prop:sdf-sphere-dz
 :::
 
 ::: figure fig:sdf-sphere-pole {fig=g6-sdf-sphere-pole width=0.85}

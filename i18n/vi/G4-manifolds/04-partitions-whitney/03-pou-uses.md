@@ -1,7 +1,7 @@
 ---
 title: Các ứng dụng của phân hoạch đơn vị
 source: content/G4-manifolds/04-partitions-whitney/03-pou-uses.md
-source_hash: "42ca4de9"
+source_hash: "45bff0ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,13 +18,16 @@ Cho $M$ là một đa tạp trơn, $A \subseteq M$ đóng và $U \supseteq A$ m�
 Các tập mở $U$ và $M \setminus A$ phủ $M$. Lấy một phân hoạch đơn vị trơn $(\psi_U, \psi_0)$ phụ thuộc phủ này theo @thm:pou-partition-exists, và đặt $\psi = \psi_U$. Khi đó $\operatorname{supp} \psi \subseteq U$. Trên $A$ ta có $\psi_0 = 0$, vì $\operatorname{supp} \psi_0 \subseteq M \setminus A$, nên $\psi = 1 - \psi_0 = 1$. Với khẳng định thứ hai, lấy $U = M \setminus B$.
 :::
 
+::: lean prop:pou-cutoff
+:::
+
 Đây là dạng trơn của bổ đề Urysohn trong G1. Trong Mathlib, nó là `exists_contMDiffMap_zero_one_of_isClosed` (@exr:pou-lean).
 
 ## Mở rộng các hàm trơn
 
 Một hàm trên một tập đóng $A \subseteq M$ là trơn trên $A$ khi mỗi điểm $p \in A$ có một lân cận mở $W_p$ trong $M$ và một hàm trơn trên $W_p$ trùng với $f$ trên $A \cap W_p$. Với một đa tạp con đóng, điều này giống như tính trơn của $f$ như một ánh xạ giữa các đa tạp, nhờ các bản đồ lát cắt của Chương 3.
 
-::: proposition prop:pou-extension (Mở rộng các hàm trơn)
+::: proposition prop:pou-extension (Mở rộng các hàm trơn) {lean="none: thư viện này có các phân hoạch đơn vị trơn, nhưng không có kết quả này"}
 Cho $A \subseteq M$ đóng, $f \colon A \to \mathbb{R}^k$ trơn trên $A$, và $U \supseteq A$ mở. Khi đó có một ánh xạ trơn $F \colon M \to \mathbb{R}^k$ với $F = f$ trên $A$ và $\operatorname{supp} F \subseteq U$.
 :::
 
@@ -42,11 +45,14 @@ Tập $A$ phải đóng. Trên $A = (0, \infty) \subseteq \mathbb{R}$, một t�
 Một hàm liên tục $f \colon M \to \mathbb{R}$ là một **hàm vét cạn** khi mỗi tập mức dưới $f^{-1}\big( (-\infty, c] \big)$, $c \in \mathbb{R}$, của nó đều compact.
 :::
 
+::: lean def:pou-exhaustion
+:::
+
 Trên một đa tạp compact, mọi hàm liên tục đều là hàm vét cạn. Trên $\mathbb{R}^n$, $f(\mathbf{x}) = \lVert \mathbf{x} \rVert^2$ là một hàm vét cạn, với các tập mức dưới là các quả cầu đóng. Trên khoảng mở $(0, 1)$, $f(x) = 1/x + 1/(1 - x)$ là một hàm vét cạn: nó tiến tới $\infty$ ở cả hai đầu. Một hàm vét cạn nhận giá trị lớn ở xa trong $M$. Nó đo một điểm cách một tập compact cố định bao xa, mà không cần khoảng cách nào trên $M$.
 
 Một hàm vét cạn là một ánh xạ riêng theo nghĩa của G1 (@def:tcpt-proper). Một tập compact $K \subseteq \mathbb{R}$ nằm trong một $(-\infty, c]$ nào đó, nên $f^{-1}(K)$ là một tập con đóng của tập compact $f^{-1}\big( (-\infty, c] \big)$, và nó compact. Chiều ngược lại cần một cận dưới: một hàm riêng bị chặn dưới là một hàm vét cạn. Hàm $x \mapsto x$ trên $\mathbb{R}$ là riêng nhưng không phải là hàm vét cạn, vì $(-\infty, 0]$ không compact. Hàm $x \mapsto e^x$ không riêng, vì nghịch ảnh của $[0, 1]$ là $(-\infty, 0]$.
 
-::: proposition prop:pou-exhaustion (Sự tồn tại của hàm vét cạn)
+::: proposition prop:pou-exhaustion (Sự tồn tại của hàm vét cạn) {lean="none: thư viện này có các phân hoạch đơn vị trơn, nhưng không có kết quả này"}
 Mỗi đa tạp trơn $M$ có một hàm vét cạn trơn $f \colon M \to [1, \infty)$.
 :::
 
@@ -72,6 +78,9 @@ $$ f = \sum_{j \ge 1} \frac{b_j}{2^j (1 + c_j)} . $$
 Với mỗi đa chỉ số $\alpha$, chuỗi các đạo hàm riêng $\partial^\alpha$ của các số hạng bị chặn trội bởi $\sum 2^{-j}$ kể từ $j = \lvert \alpha \rvert$, nên nó hội tụ đều. Theo @thm:uniform-limit-derivative, áp dụng cho từng biến một, $f$ trơn và các đạo hàm của nó là tổng các đạo hàm của các số hạng. Hàm $f$ dương đúng trên hợp của các $B_j$, tức là $W$. Ngoài ra $f \le \sum 2^{-j} \le 1$.
 
 Bây giờ cho $M$ là một đa tạp. Lấy một phủ mở của $M$ bởi các miền của các bản đồ $(U_i, \varphi_i)$ và một phân hoạch đơn vị trơn $(\psi_i)$ phụ thuộc phủ đó. Tập $\varphi_i(U_i \setminus A)$ mở trong $\mathbb{R}^n$, nên bước thứ nhất cho một hàm trơn $f_i \colon \mathbb{R}^n \to [0, 1]$ dương đúng trên tập đó. Đặt $f = \sum_i \psi_i \, (f_i \circ \varphi_i)$, mỗi số hạng được đặt bằng $0$ bên ngoài $U_i$. Nó trơn và nhận giá trị trong $[0, 1]$. Nếu $p \in A$ thì mỗi số hạng triệt tiêu tại $p$. Nếu $p \notin A$ thì có $\psi_i(p) > 0$, nên $p \in U_i \setminus A$ và $f_i(\varphi_i(p)) > 0$. Vậy $f(p) > 0$.
+:::
+
+::: lean prop:pou-zero-set
 :::
 
 Vậy trên một đa tạp, các tập đóng chính là các tập không điểm của các hàm trơn. Tập không điểm của các hàm giải tích đặc biệt hơn nhiều: trên $\mathbb{R}$, chúng rời rạc hoặc là toàn bộ $\mathbb{R}$.

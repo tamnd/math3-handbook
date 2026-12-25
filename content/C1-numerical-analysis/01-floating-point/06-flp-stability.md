@@ -16,6 +16,9 @@ $$ \eta(\hat{y}) = \inf \Bigl\{ \frac{\lvert \Delta x \rvert}{\lvert x \rvert} :
 the smallest relative change of the data for which $\hat{y}$ is the exact result. It is $+\infty$ if no such change exists. For data and results in $\mathbb{R}^n$ and $\mathbb{R}^m$ the absolute values become norms.
 :::
 
+::: lean def:flp-forward-backward
+:::
+
 The forward error asks how wrong the answer is; the backward error asks for which problem it is right. An algorithm with a backward error of at most a modest multiple of $u$ for all data has the [[backward-stability|backward stability]] of A2 (@def:nla-backward-stable).
 
 ::: example ex:flp-backward-sum (The backward error of a sum)
@@ -45,6 +48,9 @@ $$ \frac{\lvert \hat{y} - y \rvert}{\lvert y \rvert} \le \Bigl\lvert \frac{x f'(
 The first factor is $\kappa_f(x)$ by @prop:flp-kappa-derivative, and $C = M x^2 / (2 \lvert f(x) \rvert)$.
 :::
 
+::: lean thm:flp-forward-backward
+:::
+
 So a backward stable algorithm gives a forward error of about $\kappa_f(x) \, u$, and no algorithm can promise less, since the data are rounded anyway. A large forward error comes from an ill conditioned problem or from a large backward error, and the theorem separates the two. For a sum it gives back @eq:flp-sum-forward (@exr:flp-condition-examples). This is A2's rule @eq:nla-rule in one variable.
 
 ## An unstable recurrence
@@ -68,6 +74,9 @@ The integrals @eq:flp-integrals satisfy $I_n = 1 - n I_{n - 1}$ and $1/(n + 2) <
 Integration by parts gives
 $$ I_n = \Bigl[ x^{n} e^{x - 1} \Bigr]_0^1 - n \int_0^1 x^{n - 1} e^{x - 1} \, dx = 1 - n I_{n - 1} , $$
 and $I_0 = 1 - e^{-1}$. For $0 < x < 1$ we have $x < e^{x - 1} < 1$; multiply by $x^{n}$ and integrate to get the bound. The errors $\varepsilon_n$ of the forward recurrence satisfy $\varepsilon_n = -n \varepsilon_{n - 1}$, so $\varepsilon_n = (-1)^{n} n! \, \varepsilon_0$. Backwards they satisfy $\varepsilon_{k - 1} = -\varepsilon_k / k$, so $\varepsilon_n = (-1)^{m - n} \varepsilon_m \, n!/m!$.
+:::
+
+::: lean prop:flp-recurrence-unstable
 :::
 
 The stored $I_0$ is too small by $1.24 \cdot 10^{-17}$, and $20!$ times this is $30.24$, the error of the computed $I_{20}$ to four digits. The forward recurrence is unstable: the map $I_0 \mapsto I_{20}$ has a condition number above $10^{19}$. Backwards the factor is $n!/m!$, so even the guess $I_m = 0$ works:

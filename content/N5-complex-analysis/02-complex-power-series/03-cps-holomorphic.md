@@ -18,6 +18,9 @@ $$ \limsup_{n \to \infty} |n a_n|^{1/n} = \limsup_{n \to \infty} n^{1/n} |a_n|^{
 and @thm:cps-cauchy-hadamard gives the same radius. The second derived series is the derived series of the first.
 :::
 
+::: lean lem:cps-derived-radius
+:::
+
 ## Term by term differentiation
 
 The proof for real series in N1 used the mean value theorem, which has no form with equality for complex functions. We use the binomial formula in its place.
@@ -45,6 +48,9 @@ The derived series is again a power series with the radius $R$. So we can apply 
 ::: corollary cor:cps-smooth (All derivatives)
 The sum $f$ of a power series with radius $R > 0$ has complex derivatives of all orders on $D(c, R)$, and
 $$ f^{(k)}(z) = \sum_{n=k}^{\infty} n(n - 1) \cdots (n - k + 1) \, a_n (z - c)^{n-k} . $$
+:::
+
+::: lean cor:cps-smooth
 :::
 
 The coefficients are the values of these derivatives at the centre, divided by factorials, and so the sum determines its coefficients.

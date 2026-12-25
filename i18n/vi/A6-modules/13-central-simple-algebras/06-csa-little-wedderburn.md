@@ -1,7 +1,7 @@
 ---
 title: Định lý nhỏ Wedderburn
 source: content/A6-modules/13-central-simple-algebras/06-csa-little-wedderburn.md
-source_hash: "0ccd289a"
+source_hash: "78cc5704"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trên $\mathbb{R}$ có một đại số chia không giao hoán, đó là các q
 
 ::: theorem thm:csa-little-wedderburn (Định lý nhỏ Wedderburn)
 Mọi vành chia hữu hạn đều giao hoán, nên nó là một trường.
+:::
+
+::: lean thm:csa-little-wedderburn
 :::
 
 Đây là **định lý nhỏ Wedderburn** [@wedderburn1905]. A4 đã đưa ra một chứng minh có hướng dẫn ở @exr:rng-wedderburn, và chứng minh dưới đây đi theo cùng con đường đó.
@@ -32,7 +35,7 @@ Cho $d \mid n$ với $d < n$. Các nhân tử $\Phi_e$ của $t^d - 1$ có $e \m
 $$ \frac{t^n - 1}{t^d - 1} = \Phi_n(t) \cdot \prod_{e \mid n,\ e \nmid d,\ e < n} \Phi_e(t) , $$
 và $\Phi_n(q)$ chia hết số nguyên $(q^n - 1)/(q^d - 1)$. Nó cũng chia hết $q^n - 1$. Theo @eq:csa-class-equation, số nguyên $\Phi_n(q)$ chia hết $q - 1$.
 
-**Bước 4: chặn.** Cho $n \geq 2$, và cho $\zeta \neq 1$ có $|\zeta| = 1$. Khi đó $\operatorname{Re} \zeta < 1$, và $|q - \zeta|^2 = q^2 - 2q \operatorname{Re}\zeta + 1 > (q - 1)^2$. Vậy $|\Phi_n(q)|$ là một tích các nhân tử lớn hơn $q - 1 \geq 1$, và $|\Phi_n(q)| > q - 1$. Điều này mâu thuẫn với Bước 3. Vậy $n = 1$ và $D = Z$.
+**Bước 4: cận.** Cho $n \geq 2$, và cho $\zeta \neq 1$ có $|\zeta| = 1$. Khi đó $\operatorname{Re} \zeta < 1$, và $|q - \zeta|^2 = q^2 - 2q \operatorname{Re}\zeta + 1 > (q - 1)^2$. Vậy $|\Phi_n(q)|$ là một tích các nhân tử lớn hơn $q - 1 \geq 1$, và $|\Phi_n(q)| > q - 1$. Điều này mâu thuẫn với Bước 3. Vậy $n = 1$ và $D = Z$.
 
 ::: example ex:csa-class-equation (Một phương trình lớp không thể đúng)
 Giả sử có một vành chia có tâm $\mathbb{F}_2$ và có $2^6 = 64$ phần tử. Các giá trị có thể của $d_i$ là $2$ và $3$, nên @eq:csa-class-equation sẽ có dạng $63 = 1 + 21a + 9b$ với các số nguyên $a, b \geq 0$. Ở đây $\Phi_6(t) = t^2 - t + 1$ và $\Phi_6(2) = 3$. Số $3$ chia hết $63$, $21$ và $9$, nên nó sẽ chia hết $1$. Không có vành nào như vậy.
@@ -56,7 +59,7 @@ Một đại số chia tâm trên $\mathbb{F}_q$ là một vành chia hữu hạ
 $$ \operatorname{Br}(\mathbb{F}_q) = 0 , $$
 và mọi đại số đơn tâm trên $\mathbb{F}_q$ là một vành ma trận $M_n(\mathbb{F}_q)$. Với $q = p$ lẻ, mỗi $(a, b)_{\mathbb{F}_p}$ là $M_2(\mathbb{F}_p)$. Chuẩn của $x + yi + j$ là $x^2 - ay^2 - b$ theo @eq:csa-norm. Các bình phương $x^2$ với $x \in \mathbb{F}_p$ nhận $(p + 1)/2$ giá trị, và các phần tử $b + ay^2$ cũng vậy. Vì $(p + 1)/2 + (p + 1)/2 > p$, hai tập này giao nhau, và chuẩn có một không điểm. Thuật toán sau biến nó thành các ma trận.
 
-::: algorithm alg:csa-split (Phân rã một đại số quaternion trên một trường nguyên tố)
+::: algorithm alg:csa-split (Phân rã một đại số quaternion trên một trường nguyên tố) {lean="none: phương pháp cần một nghiệm của một phương trình bậc hai trên một trường nguyên tố và các ma trận cụ thể thỏa các hệ thức quaternion, một phép tính dài mà Lean chưa có"}
 Đầu vào: một số nguyên tố lẻ $p$ và $a, b \in \mathbb{F}_p$ với $a, b \neq 0$. Đầu ra: $x, y \in \mathbb{F}_p$ với $x^2 - ay^2 = b$, và các ma trận $I, J \in M_2(\mathbb{F}_p)$ cho một đẳng cấu $(a, b)_{\mathbb{F}_p} \to M_2(\mathbb{F}_p)$ với $i \mapsto I$, $j \mapsto J$.
 
 1. với $x = 0, 1, \dots, p - 1$ và $y = 0, 1, \dots, p - 1$: dừng ở cặp đầu tiên có $x^2 - ay^2 = b$

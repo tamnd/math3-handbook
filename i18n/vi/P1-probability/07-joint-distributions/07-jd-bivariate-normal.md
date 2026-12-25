@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn hai chiều
 source: content/P1-probability/07-joint-distributions/07-jd-bivariate-normal.md
-source_hash: "2849785b"
+source_hash: "ee2a2e10"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ x^2 - 2\rho xy + y^2 = (1 - \rho^2) x^2 + (y - \rho x)^2 . $$ {#eq:jd-complet
 Cho $-1 < \rho < 1$. Một vectơ ngẫu nhiên $(X, Y)$ có **phân phối chuẩn hai chiều** tiêu chuẩn với hệ số tương quan $\rho$ nếu nó có mật độ đồng thời
 $$ f_\rho(x, y) = \frac{1}{2\pi\sqrt{1 - \rho^2}} \exp\Big( -\frac{x^2 - 2\rho xy + y^2}{2(1 - \rho^2)} \Big) . $$
 Tổng quát hơn, với $\mu_1, \mu_2 \in \mathbb{R}$ và $\sigma_1, \sigma_2 > 0$, vectơ $(\mu_1 + \sigma_1 X, \ \mu_2 + \sigma_2 Y)$ có phân phối chuẩn hai chiều với các trung bình $\mu_1, \mu_2$, các độ lệch chuẩn $\sigma_1, \sigma_2$ và hệ số tương quan $\rho$.
+:::
+
+::: lean def:bivariate-normal
 :::
 
 Với $\rho = 0$, mật độ là $\varphi(x) \varphi(y)$, với mật độ chuẩn tắc $\varphi(t) = e^{-t^2/2} / \sqrt{2\pi}$: đây là mũi phi tiêu của @fig:jd-joint-density-surface.
@@ -54,6 +57,9 @@ Cho $(X, Y)$ có một phân phối chuẩn hai chiều với hệ số tương 
 
 ::: proof
 Nếu $X$ và $Y$ độc lập thì chúng không tương quan theo @prop:jd-covariance-rules, nên $\rho = 0$. Ngược lại, với $\rho = 0$ mật độ tiêu chuẩn là $\varphi(x) \varphi(y)$, một tích, nên cặp tiêu chuẩn độc lập theo @thm:independence-product-density. Khi đó cặp tổng quát $(\mu_1 + \sigma_1 X, \mu_2 + \sigma_2 Y)$ độc lập theo @prop:jd-functions-independent.
+:::
+
+::: lean thm:jd-bivariate-normal-independence
 :::
 
 Phần 3 của mệnh đề cũng cho thấy mỗi tổ hợp tuyến tính $aX + bY$ của một cặp chuẩn hai chiều tiêu chuẩn có phân phối chuẩn. Thật vậy, $aX + bY$ có phân phối của $(a + b\rho) Z_1 + b s Z_2$, tổng của hai biến chuẩn độc lập, có phân phối chuẩn theo @ex:jd-normal-sum. Phương sai của nó là $(a + b\rho)^2 + b^2 s^2 = a^2 + 2ab\rho + b^2$, như @thm:variance-of-sum dự đoán.

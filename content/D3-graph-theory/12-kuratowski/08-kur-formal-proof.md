@@ -4,7 +4,7 @@ title: A formal proof of the four color theorem
 
 The proofs of Section 6 leave a question: how do we know that the programs are correct? In 2005 G. Gonthier, with B. Werner, answered it with a proof that a proof assistant checks from end to end [@gonthier2008]. This section describes the parts of that proof that connect with this chapter.
 
-::: theorem thm:kur-gonthier (The four color theorem, checked by Coq)
+::: theorem thm:kur-gonthier (The four color theorem, checked by Coq) {lean="none: a statement about a proof in Coq, so it has no mathematical content to state in Lean"}
 The four color theorem for maps in the plane with finitely many regions has a proof in the logic of the proof assistant Coq, and Coq checks this proof.
 :::
 

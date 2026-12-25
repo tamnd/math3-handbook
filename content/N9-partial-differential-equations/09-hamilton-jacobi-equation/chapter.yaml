@@ -1,0 +1,5 @@
+title: "First-order nonlinear equations and the Hamilton-Jacobi equation"
+budget: 33
+concepts: [eikonal-equation, characteristic-strip, envelope-solution, cauchy-problem-hamilton-jacobi, hopf-lax-formula, semiconcave-function]
+figures: [n9-phj-opening, n9-phj-strip, n9-phj-envelope, n9-phj-parabola, n9-phj-snell, n9-phj-corner, n9-phj-duality, n9-phj-cone, n9-phj-two-solutions]
+sources: [hamilton1828, hopf1950, hopf1965, lax1957, crandalllions1983, couranthilbert1962, zhao2005, felzenszwalbhuttenlocher2012, rademacher1919, clairaut1734, lagrange1779, demidov1982, evans2010, john1982, mathlib2026]

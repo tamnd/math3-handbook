@@ -10,9 +10,12 @@ Throughout, $\langle x, y \rangle = x_1 y_1 + x_2 y_2 - x_3 y_3$ is the Lorentz 
 The **Klein model** of the hyperbolic plane is the open unit disc $D = \{[x] \in \mathbb{RP}^2 : \langle x, x \rangle < 0\}$, which is $\{u \in \mathbb{R}^2 : |u| < 1\}$ in the chart. Its lines are the chords, the nonempty sets $D \cap \ell$ for lines $\ell$ of $\mathbb{RP}^2$. Its motions are the projective transformations of $\mathbb{RP}^2$ that map $C$ onto itself.
 :::
 
+::: lean def:erl-klein-model
+:::
+
 A line through a point $P$ of $D$ meets the circle $C$ in exactly two points, its ends. The distance of two points uses the two ends of their chord, as in @fig:erl-klein-model.
 
-::: definition def:erl-cayley-klein-distance (Cayley-Klein distance)
+::: definition def:erl-cayley-klein-distance (Cayley-Klein distance) {lean="none: the definition uses the cross ratio of four points of a line in the projective plane, which this library has not defined yet"}
 Let $P \ne Q$ be points of $D$, and let $A$ and $B$ be the two points where the line $PQ$ meets $C$. The **Cayley-Klein distance** of $P$ and $Q$ is
 $$d_K(P, Q) = \tfrac12 \left| \log (A, B; P, Q) \right|,$$
 and $d_K(P, P) = 0$.
@@ -26,7 +29,7 @@ a number between $0$ and $1$. As $Q$ moves toward $B$, the factor $b - q$ tends 
 The Klein model. The chord through $P = (-0.2, 0.1)$ and $Q = (0.5, 0.3)$ ends at $A$ and $B$ on the circle $C$. The cross ratio $(A, B; P, Q)$ is $0.196$, so $d_K(P, Q) = \tfrac12 \left| \log 0.196 \right| = 0.815$.
 :::
 
-::: theorem thm:erl-klein-distance (The Klein distance is the hyperbolic distance)
+::: theorem thm:erl-klein-distance (The Klein distance is the hyperbolic distance) {lean="none: the statement uses the Cayley-Klein distance, which this library has not defined yet"}
 For all $x$ and $y$ in $\mathbf{H}^2$, $d(x, y) = d_K(\kappa(x), \kappa(y))$.
 :::
 
@@ -40,7 +43,7 @@ So $d_K(\kappa(x), \kappa(y)) = \tfrac12 \cdot 2t = t$.
 
 From the base point the formula reads $d_K(0, u) = \operatorname{artanh} |u|$. So the point $(\tfrac12, 0)$ lies at the distance $\operatorname{artanh} \tfrac12 = \tfrac12 \log 3 \approx 0.549$ from the centre.
 
-::: theorem thm:erl-klein-isometric (The Klein model is the hyperbolic plane)
+::: theorem thm:erl-klein-isometric (The Klein model is the hyperbolic plane) {lean="none: the statement uses the Cayley-Klein distance, which this library has not defined yet"}
 1. The map $\kappa$ is a bijection from $\mathbf{H}^2$ onto $D$. It maps each line of $\mathbf{H}^2$ onto a chord, and each chord is the image of a line.
 2. A projective transformation $f$ of $\mathbb{RP}^2$ maps $C$ onto itself exactly when $f = f_A$ for some $A$ in $\mathrm{O}^+(2,1)$, and $A$ is unique.
 3. So $\kappa$ is an isometry from $\mathbf{H}^2$ onto $(D, d_K)$, and it carries the isometries of $\mathbf{H}^2$ to the motions of the Klein model.
@@ -64,7 +67,7 @@ The same three lines of $\mathbf{H}^2$ through one point $P$, and a fourth line 
 
 Cayley's construction works with other conics. The conic $x_1^2 + x_2^2 + x_3^2 = 0$ has no real points, but each real line meets it in two complex points. The cross ratio is then a complex number, and its argument gives the distance of the elliptic plane (@def:sph-elliptic-plane).
 
-::: proposition prop:erl-elliptic-cayley-klein (The elliptic distance as a cross ratio)
+::: proposition prop:erl-elliptic-cayley-klein (The elliptic distance as a cross ratio) {lean="none: the statement uses the cross ratio of complex points, which this library has not defined yet"}
 Let $P = [x]$ and $Q = [y]$ be distinct points of $\mathbb{RP}^2$, at the elliptic distance $\theta = \arccos \left( |x \cdot y| / (|x|\,|y|) \right)$. The line $PQ$ meets the conic $x_1^2 + x_2^2 + x_3^2 = 0$ in two complex points $A$ and $B$, and $(A, B; P, Q) = e^{\pm 2 i \theta}$. So $\theta = \tfrac12 \left| \arg (A, B; P, Q) \right|$, with the argument in $(-\pi, \pi]$.
 :::
 
@@ -76,7 +79,7 @@ For $\theta = \pi/2$ the factors with $\infty$ drop out and the value is $(0 - i
 
 Cayley wrote the two cases as one formula. The distance is a constant times the logarithm of a cross ratio with the absolute, with the factor $\tfrac12$ for the hyperbolic plane and $\tfrac{1}{2i}$ for the elliptic plane. The Euclidean plane fits the scheme as a limit, where the absolute moves off to infinity.
 
-::: proposition prop:erl-euclidean-limit (The Euclidean plane as a limit)
+::: proposition prop:erl-euclidean-limit (The Euclidean plane as a limit) {lean="none: this library has not stated it yet"}
 For $R > 0$ let $d_R(P, Q) = \tfrac{R}{2} \left| \log (A, B; P, Q) \right|$, where $A$ and $B$ are the ends of the chord $PQ$ on the circle $|u| = R$. For fixed points $P$ and $Q$ of $\mathbb{R}^2$, $d_R(P, Q) \to |PQ|$ as $R \to \infty$.
 :::
 

@@ -32,9 +32,12 @@ The angle field $\mathbf{A}$ is a closed field on $\mathbb{R}^2 \setminus \{\mat
 We showed above that $\mathbf{A}$ is closed. If $\mathbf{A}$ were conservative, its line integral along each closed curve would be 0 by @thm:gradient-theorem. By @eq:li-angle-circle its line integral along the unit circle is $2\pi$.
 :::
 
+::: lean prop:angle-form-not-exact
+:::
+
 So @thm:poincare-lemma fails on $\mathbb{R}^2 \setminus \{\mathbf{0}\}$. On a set without the hole the field has a potential, the angle of polar coordinates, which explains the name of the field.
 
-::: proposition prop:li-angle-potential (The angle is a potential)
+::: proposition prop:li-angle-potential (The angle is a potential) {lean="none: the proof needs the derivative of the angle on the plane without the negative x-axis, and it is long"}
 Let $U = \mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$ be the plane without the negative $x$-axis and the origin. Each point of $U$ is $(r\cos\theta, r\sin\theta)$ with $r > 0$ and a unique $\theta \in (-\pi, \pi)$. The function $\theta \colon U \to (-\pi, \pi)$ is of class $C^1$, and $\nabla \theta = \mathbf{A}$ on $U$.
 :::
 
@@ -53,13 +56,16 @@ Let $\boldsymbol{\gamma}$ be a closed piecewise smooth curve in $\mathbb{R}^2$ a
 $$ w(\boldsymbol{\gamma}, \mathbf{p}) = \frac{1}{2\pi} \oint_{\boldsymbol{\gamma}} \mathbf{A}_{\mathbf{p}} \cdot d\mathbf{r} = \frac{1}{2\pi} \oint_{\boldsymbol{\gamma}} \frac{-(y - p_2) \, dx + (x - p_1) \, dy}{(x - p_1)^2 + (y - p_2)^2} . $$ {#eq:li-winding}
 :::
 
+::: lean def:winding-number
+:::
+
 By @eq:li-angle-circle the circle about $\mathbf{p}$, run once counterclockwise, has the winding number 1 around $\mathbf{p}$. Run $n$ times, it has the winding number $n$. Run clockwise, it has $-1$, by @thm:line-integral-reparametrization. @fig:li-winding-number shows a curve with three different winding numbers.
 
 ::: figure fig:li-winding-number {fig=n2-winding-number width=0.7}
 The limaçon $\boldsymbol{\gamma}(t) = (r\cos t, r\sin t)$ with $r = \frac12 + \cos t$, $0 \le t \le 2\pi$. It goes twice around the point $\mathbf{p}_1$ in its small inner loop, once around the point $\mathbf{p}_2$ between the loops, and not around the point $\mathbf{p}_3$ outside. The numbers next to the points are the winding numbers $w(\boldsymbol{\gamma}, \mathbf{p}_i)$.
 :::
 
-::: theorem thm:winding-integer (The winding number is an integer)
+::: theorem thm:winding-integer (The winding number is an integer) {lean="none: the proof needs a continuous choice of the angle along the curve, and it is long"}
 Let $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ be a closed piecewise smooth curve and let $\mathbf{p}$ be a point that is not on its trace. Then $w(\boldsymbol{\gamma}, \mathbf{p})$ is an integer.
 :::
 
@@ -81,7 +87,7 @@ The curve is closed, so $\boldsymbol{\gamma}(b) = \boldsymbol{\gamma}(a)$ and $(
 
 The function $\theta$ in the proof is a continuous angle along the curve. The winding number is its total change divided by $2\pi$.
 
-::: proposition prop:li-winding-rules (Rules for the winding number)
+::: proposition prop:li-winding-rules (Rules for the winding number) {lean="none: the proof of rules 2 and 3 needs a potential of the angle field on a half plane, and it is long"}
 Let $\boldsymbol{\gamma}$ be a closed piecewise smooth curve in $\mathbb{R}^2$ and let $\mathbf{p}$ be a point that is not on its trace.
 
 1. $w(-\boldsymbol{\gamma}, \mathbf{p}) = -w(\boldsymbol{\gamma}, \mathbf{p})$.

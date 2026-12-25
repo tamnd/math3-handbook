@@ -12,7 +12,7 @@ Every bipartite graph $H$ is a subgraph of some $K_{s,t}$, so it is enough to fo
 The double count for $s = 2$ and $t = 3$. (a) A vertex of degree 4 is the centre of $\binom{4}{2} = 6$ stars $K_{1,2}$. (b) A set $\{x, y\}$ is the set of leaves of one star for each common neighbour of $x$ and $y$. With no $K_{2,3}$ there are at most two.
 :::
 
-::: theorem thm:tur-kst (The Kővári-Sós-Turán bound)
+::: theorem thm:tur-kst (The Kővári-Sós-Turán bound) {lean="none: Mathlib defines the Zarankiewicz numbers but does not have the Kővári-Sós-Turán bound; the proof is long"}
 Let $1 \le s \le t$. Then
 $$ \operatorname{ex}(n, K_{s,t}) \le \frac{1}{2} (t - 1)^{1/s}\, n^{2 - 1/s} + \frac{(s - 1)\, n}{2} . $$
 :::
@@ -46,7 +46,7 @@ A point $x$ with $x \cdot x = 0$ would be adjacent to itself, and we leave out t
 The polarity graph $\operatorname{ER}_3$, with each point named by its coordinates. It has 13 vertices and 24 edges. The four hollow vertices are the absolute points, of degree 3; the others have degree 4. No two vertices have two common neighbours.
 :::
 
-::: theorem thm:tur-polarity (The polarity graph)
+::: theorem thm:tur-polarity (The polarity graph) {lean="none: needs the projective plane over ZMod p and counts of its points; the proof is long"}
 Let $p$ be a prime.
 
 1. $\operatorname{ER}_p$ has $p + 1$ vertices of degree $p$ and $p^2$ vertices of degree $p + 1$, so it has $\frac{1}{2} p (p + 1)^2$ edges.
@@ -72,7 +72,7 @@ for i, x := range pts {
 
 The test checks both parts of @thm:tur-polarity for $p = 2, 3, 5, 7, 11, 13$, with a count of common neighbours over all pairs of vertices.
 
-::: theorem thm:tur-c4 (The order of $\operatorname{ex}(n, C_4)$)
+::: theorem thm:tur-c4 (The order of $\operatorname{ex}(n, C_4)$) {lean="none: an asymptotic result that needs the polarity graphs and primes in short intervals"}
 As $n \to \infty$, $\operatorname{ex}(n, C_4) = \left(\frac{1}{2} + o(1)\right) n^{3/2}$.
 :::
 

@@ -4,7 +4,7 @@ title: The exterior algebra
 
 So far we have wedged vectors. A $k$-vector and an $l$-vector can also be wedged, and the result is a $(k + l)$-vector. With this product the exterior powers of all degrees form one algebra.
 
-::: proposition prop:wedge-product-exists (Wedge of a $k$-vector and an $l$-vector)
+::: proposition prop:wedge-product-exists (Wedge of a $k$-vector and an $l$-vector) {lean="none: Mathlib has the wedge map of exterior powers, but this library has not stated its uniqueness for the book's exterior power yet"}
 Let $k, l \ge 0$. There is exactly one bilinear map $\Lambda^k V \times \Lambda^l V \to \Lambda^{k+l} V$, written $(\alpha, \beta) \mapsto \alpha \wedge \beta$, with
 $$ (v_1 \wedge \dots \wedge v_k) \wedge (w_1 \wedge \dots \wedge w_l) = v_1 \wedge \dots \wedge v_k \wedge w_1 \wedge \dots \wedge w_l $$
 for all $v_1, \dots, v_k, w_1, \dots, w_l \in V$. For $k = 0$ or $l = 0$ it is the multiplication by a scalar.
@@ -14,11 +14,11 @@ for all $v_1, \dots, v_k, w_1, \dots, w_l \in V$. For $k = 0$ or $l = 0$ it is t
 For fixed $w_1, \dots, w_l$, the map $(v_1, \dots, v_k) \mapsto v_1 \wedge \dots \wedge v_k \wedge w_1 \wedge \dots \wedge w_l$ is $k$-linear and alternating, so @def:wedge-exterior-power gives a linear map $L_w$ on $\Lambda^k V$. For fixed $\alpha$, the map $(w_1, \dots, w_l) \mapsto L_w(\alpha)$ is $l$-linear and alternating, and the universal property gives a linear map $M_\alpha$ on $\Lambda^l V$. Set $\alpha \wedge \beta = M_\alpha(\beta)$. The map is unique because the wedges span $\Lambda^k V$ and $\Lambda^l V$.
 :::
 
-::: definition def:wedge-exterior-product (Exterior product)
+::: definition def:wedge-exterior-product (Exterior product) {lean="none: the definition is the map of the statement on the wedge of a k-vector and an l-vector, which this library has not stated yet"}
 The map of @prop:wedge-product-exists is the **exterior product**, or wedge product, of a $k$-vector and an $l$-vector.
 :::
 
-::: proposition prop:wedge-product-rules (Rules of the wedge product)
+::: proposition prop:wedge-product-rules (Rules of the wedge product) {lean="none: the statement uses the wedge of a k-vector and an l-vector, which this library has not stated yet"}
 Let $\alpha \in \Lambda^k V$, $\beta \in \Lambda^l V$ and $\gamma \in \Lambda^m V$.
 
 1. The product is associative: $(\alpha \wedge \beta) \wedge \gamma = \alpha \wedge (\beta \wedge \gamma)$.
@@ -74,6 +74,9 @@ $$ \Lambda V = \Lambda^0 V \oplus \Lambda^1 V \oplus \dots \oplus \Lambda^n V $$
 with the product that extends the wedge product of @def:wedge-exterior-product by bilinearity: $(\sum_k \alpha_k) \wedge (\sum_l \beta_l) = \sum_{k, l} \alpha_k \wedge \beta_l$, where $\alpha_k \wedge \beta_l = 0$ when $k + l > n$. An element of $\Lambda^k V$ is homogeneous of degree $k$.
 :::
 
+::: lean def:wedge-exterior-algebra
+:::
+
 By @prop:wedge-product-rules the product on $\Lambda V$ is associative and bilinear, and $1 \in \Lambda^0 V$ is a unit. So $\Lambda V$ is an associative algebra with unit. Its dimension is $2^n$, with the basis $e_S$, one for each subset of $\{1, \dots, n\}$ (@fig:wedge-subsets). The elements of even degree commute with everything, by part 2.
 
 ## Independence in one test
@@ -93,7 +96,7 @@ If the vectors are dependent, their wedge is 0 by part 4 of @prop:wedge-alternat
 
 In coordinates, $[v_1 \; \cdots \; v_k]$ has rank $k$ if and only if one of its $k \times k$ minors is not 0.
 
-::: corollary cor:wedge-span (Membership in a span)
+::: corollary cor:wedge-span (Membership in a span) {lean="none: the statement uses the wedge of a vector and a k-vector, which this library has not stated yet"}
 Let $v_1, \dots, v_k$ be linearly independent and $\omega = v_1 \wedge \dots \wedge v_k$. A vector $v$ lies in the span of $v_1, \dots, v_k$ if and only if $v \wedge \omega = 0$.
 :::
 

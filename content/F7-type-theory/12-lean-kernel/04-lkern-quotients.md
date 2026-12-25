@@ -20,6 +20,9 @@ $$ {#eq:lkern-quot-iota}
 The axiom `Quot.sound` has the type $r\,a\,b \to \mathrm{Quot.mk}\,r\,a = \mathrm{Quot.mk}\,r\,b$.
 :::
 
+::: lean def:lkern-quot
+:::
+
 Before it adds the four constants, the kernel checks that the environment has `Eq` with its one constructor `Eq.refl`, since the type of `Quot.lift` mentions `Eq`. The rule @eq:lkern-quot-iota is in `whnf_core` (@def:lkern-whnf, step 3, and @fig:lkern-quot). If the sixth argument of `Quot.lift`, or the fifth of `Quot.ind`, has the weak head normal form `Quot.mk r a`, the kernel applies the function to `a`.
 
 ::: figure fig:lkern-quot {fig=f7-lkern-quot width=1.0}
@@ -32,7 +35,7 @@ The rule for `Quot.ind` builds a proof, and proofs are equal by @prop:lkern-proo
 
 The following theorem, which we only state, is the reason that the axiom `Quot.sound` is safe.
 
-::: theorem thm:lkern-quot-sound (Soundness of Quot.sound)
+::: theorem thm:lkern-quot-sound (Soundness of Quot.sound) {lean="none: the set model of Lean is not defined in Lean"}
 Interpret each type as a set, as in the model of Lean 3 in Carneiro's thesis [@carneiro2019]. Let $\mathrm{Quot}\,r$ be the set of classes of the least equivalence relation that contains $r$, let $\mathrm{Quot.mk}\,r\,a$ be the class of $a$, and let $\mathrm{Quot.lift}\,f\,h$ send the class of $a$ to $f\,a$. Then the four constants of @def:lkern-quot have their types, the rules @eq:lkern-quot-iota hold as equations, and `Quot.sound` is true. So Lean with `Quot.sound` is consistent if Lean without it is consistent in this model.
 :::
 
@@ -72,6 +75,9 @@ The kernel must show that this type is definitionally equal to $f = g$. The two 
 4. a β-step gives $f\,x$, which is the right side.
 
 The same four steps show $e\,(\mathrm{Quot.mk}\,E\,g) \equiv g$. The constants of the term are `Quot`, `Quot.mk`, `Quot.lift`, `Quot.liftOn`, `congrArg`, `Eq` and `Quot.sound`, and only the last is an axiom, so `#print axioms funext` gives `[Quot.sound]`.
+:::
+
+::: lean thm:lkern-funext
 :::
 
 The ι-step at step 3 does the work that F4 did with the rule of @thm:sfq-lift (@exr:lkern-funext-proof).

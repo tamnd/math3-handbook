@@ -36,6 +36,9 @@ Least squares with $p$ independent columns fits $p$ parameters, and the trace of
 The **effective degrees of freedom** of ridge regression with the weight $\lambda \ge 0$ are $\operatorname{df}(\lambda) = \operatorname{tr} H_\lambda$.
 :::
 
+::: lean def:rgl-effective-df
+:::
+
 ::: theorem thm:rgl-effective-df (Degrees of freedom of ridge regression)
 Let $X$ have rank $p$. Then
 $$ \operatorname{df}(\lambda) = \sum_{j=1}^p \frac{d_j^2}{d_j^2 + \lambda} . $$ {#eq:rgl-df}
@@ -46,6 +49,9 @@ So $\operatorname{df}(0) = p$, the function $\operatorname{df}$ is strictly decr
 From $X = UDV^{\mathsf T}$ and $V^{\mathsf T} V = V V^{\mathsf T} = I$ we get $X^{\mathsf T} X + \lambda I = V (D^2 + \lambda I) V^{\mathsf T}$. Its inverse is $V (D^2 + \lambda I)^{-1} V^{\mathsf T}$, so
 $$ H_\lambda = U D V^{\mathsf T} V (D^2 + \lambda I)^{-1} V^{\mathsf T} V D U^{\mathsf T} = U \operatorname{diag}\Big( \frac{d_j^2}{d_j^2 + \lambda} \Big) U^{\mathsf T} . $$
 The trace satisfies $\operatorname{tr}(AB) = \operatorname{tr}(BA)$, and $U^{\mathsf T} U = I$. So $\operatorname{tr} H_\lambda$ is the trace of the diagonal matrix, which is @eq:rgl-df. Each term is 1 at $\lambda = 0$ because $d_j > 0$. Each term is strictly decreasing in $\lambda$ and tends to 0, and so does the sum.
+:::
+
+::: lean thm:rgl-effective-df
 :::
 
 So the weight $\lambda$ moves the model from least squares with $p$ parameters to the constant prediction $\bar y$ with none. @fig:rgl-ridge-path draws the ridge coefficients against $\operatorname{df}(\lambda)$ in place of $\lambda$. This scale does not depend on the units of $\lambda$. On the wines $\operatorname{df}(100) = 9.24$, $\operatorname{df}(224) = 8.07$ and $\operatorname{df}(1000) = 4.99$.
@@ -77,6 +83,9 @@ and the right side is the penalized objective at $\hat\beta_\lambda$. This contr
 2. The posterior density is proportional to the likelihood times the prior. Its logarithm is, up to a constant,
 $$ -\frac{1}{2\sigma^2} \lVert y - Xb \rVert^2 - \frac{1}{2\tau^2} \lVert b \rVert^2 = -\frac{1}{2\sigma^2} \Big( \lVert y - Xb \rVert^2 + \lambda \lVert b \rVert^2 \Big) . $$
 Expand the bracket: it is $b^{\mathsf T} (X^{\mathsf T} X + \lambda I) b - 2 b^{\mathsf T} X^{\mathsf T} y + \lVert y \rVert^2$. Complete the square with $M = X^{\mathsf T} X + \lambda I$. The bracket is $(b - \hat\beta_\lambda)^{\mathsf T} M (b - \hat\beta_\lambda)$ plus a term without $b$. So the posterior is $N(\hat\beta_\lambda, \sigma^2 M^{-1})$. A normal density has its mean at its maximum.
+:::
+
+::: lean prop:rgl-ridge-prior
 :::
 
 A large prior variance $\tau^2$ means a weak belief that the coefficients are small, and it gives a small $\lambda$. @exr:rgl-prior-lasso finds the prior that gives the lasso.

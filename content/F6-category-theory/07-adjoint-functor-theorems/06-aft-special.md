@@ -10,6 +10,9 @@ The solution set condition depends on the functor $G$, and each new functor need
 Let $X$ be an object of a category $\mathcal{C}$. Two [[monomorphism|monomorphisms]] $m \colon A \to X$ and $m' \colon A' \to X$ are equivalent when $m = m' \circ u$ for an isomorphism $u \colon A \to A'$. A **subobject** of $X$ is an equivalence class of monomorphisms into $X$. We write $\operatorname{Sub}(X)$ for the subobjects of $X$, and $[m] \le [m']$ when $m = m' \circ u$ for some morphism $u$.
 :::
 
+::: lean def:aft-subobject
+:::
+
 The morphism $u$ in $m = m' \circ u$ is unique, since $m'$ is a monomorphism, and it is a monomorphism, since $m$ is one. If $[m] \le [m']$ and $[m'] \le [m]$, then $m = m' \circ u$ and $m' = m \circ u'$, so $m \circ u' \circ u = m$ and $u' \circ u = 1$, and in the same way $u \circ u' = 1$. So $\le$ is a partial order on $\operatorname{Sub}(X)$. Four instances follow.
 
 1. In $\mathsf{Set}$, the monomorphisms are the one to one maps (@thm:cat-mono-concrete). Two of them are equivalent exactly when they have the same image. So $\operatorname{Sub}(X)$ is the set of the subsets of $X$, ordered by inclusion. @fig:aft-subobjects shows the case $|X| = 3$.
@@ -27,12 +30,18 @@ An equivalence class can be a proper class, since $A$ can be replaced by any iso
 A category $\mathcal{C}$ is **well-powered** when, for each object $X$, there is a set of monomorphisms into $X$ that contains a member of each subobject of $X$.
 :::
 
+::: lean def:aft-well-powered
+:::
+
 The four categories above are well-powered: the subsets of $X$, the subgroups of $G$, the subsets of $X$ with a topology, and the closed subsets of $K$ each form a set. So are the categories of rings, of modules and of vector spaces. The category $\mathsf{Ord}^{\mathrm{op}}$ is not. Each morphism of a preorder is a monomorphism, and isomorphic ordinals are equal, so the subobjects of $\alpha$ in $\mathsf{Ord}^{\mathrm{op}}$ are the ordinals $\beta \ge \alpha$. These form a proper class.
 
 ## Coseparating sets
 
 ::: definition def:aft-coseparating (Coseparating set)
 A set $Q$ of objects of a category $\mathcal{C}$ is a **coseparating set** when, for each pair of different morphisms $f, g \colon X \to Y$, there are $q \in Q$ and $h \colon Y \to q$ with $h \circ f \ne h \circ g$. An object $q$ is a **coseparator** when $\{q\}$ is a coseparating set.
+:::
+
+::: lean def:aft-coseparating
 :::
 
 Three instances follow.
@@ -47,7 +56,7 @@ A map into $[0, 1]$ that separates two maps of compact Hausdorff spaces. The map
 
 Not every complete category has a coseparating set.
 
-::: proposition prop:aft-grp-no-coseparator (Groups have no coseparating set)
+::: proposition prop:aft-grp-no-coseparator (Groups have no coseparating set) {lean="none: the proof needs simple groups of every large cardinality, and Mathlib proves that alternating groups are simple only on finite sets"}
 The category $\mathsf{Grp}$ has no coseparating set.
 :::
 
@@ -77,6 +86,9 @@ Let $m \colon (A, a) \to (B, b)$ and $m' \colon (A', a') \to (B, b)$ be monomorp
 Let $h \ne k \colon (A, a) \to (B, b)$. Then $h \ne k$ in $\mathcal{D}$, so there are $q \in Q$ and $t \colon B \to q$ with $t \circ h \ne t \circ k$. Then $t$ is a morphism $(B, b) \to (q, G(t) \circ b)$, and $(q, G(t) \circ b) \in Q'$.
 :::
 
+::: lean lem:aft-comma-special
+:::
+
 ::: lemma lem:aft-special-initial (Initial objects from a coseparating set)
 Let $\mathcal{A}$ be a complete, well-powered category with a coseparating set $Q$. Then $\mathcal{A}$ has an initial object.
 :::
@@ -91,12 +103,18 @@ so $e \circ v^{-1} \circ n_i = 1_M$, since $m$ is a monomorphism. So $f = f \cir
 For existence, let $Y$ be an object. Let $J$ be the set of the pairs $(q, h)$ with $q \in Q$ and $h \colon Y \to q$. Let $j \colon Y \to \prod_{(q, h) \in J} q$ have the components $h$, and let $k \colon P \to \prod_{(q, h) \in J} q$ have the components $\pi_q$. If $j \circ a = j \circ b$, then $h \circ a = h \circ b$ for all $(q, h) \in J$, so $a = b$, since $Q$ is coseparating. So $j$ is a monomorphism. Let $(V, v_1, v_2)$ be a pullback of $k$ and $j$, with $v_1 \colon V \to P$ and $v_2 \colon V \to Y$. By @prop:lim-mono-pullback, $v_1$ is a monomorphism, so $[m] \le [v_1]$, and $m = v_1 \circ w$ for some $w$. Then $v_2 \circ w$ is a morphism from $M$ to $Y$, so $Y$ receives a morphism from $M$.
 :::
 
+::: lean lem:aft-special-initial
+:::
+
 ::: theorem thm:aft-special (Special adjoint functor theorem)
 Let $\mathcal{D}$ be a complete, well-powered category with a coseparating set, and let $G \colon \mathcal{D} \to \mathcal{C}$ be a functor. Then $G$ has a left adjoint exactly when $G$ preserves limits.
 :::
 
 ::: proof
 A right adjoint preserves limits (@thm:adj-preserves-limits). Conversely, let $G$ preserve limits. For each object $X$ of $\mathcal{C}$, the category $(X \downarrow G)$ satisfies the conditions of @lem:aft-special-initial, by @lem:aft-comma-special. So it has an initial object, and $G$ has a left adjoint by @lem:aft-comma-initial.
+:::
+
+::: lean thm:aft-special
 :::
 
 This theorem is the **special adjoint functor theorem**. Its proof builds $F(X)$ as the least subobject of $(P, p)$, where $P = \prod_{(q, f) \in Q'} q$ and $p \colon X \to G(P)$ has the components $f$. Three instances show what this gives.

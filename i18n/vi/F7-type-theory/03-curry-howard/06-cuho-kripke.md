@@ -1,7 +1,7 @@
 ---
 title: Mô hình Kripke
 source: content/F7-type-theory/03-curry-howard/06-cuho-kripke.md
-source_hash: "9c9941ae"
+source_hash: "fe00a5d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Hãy nghĩ về một thế giới như một trạng thái hiểu biết, tại
 Một **mô hình Kripke** $K = (W, \leq, V)$ là một tập khác rỗng $W$ các thế giới với một thứ tự bộ phận $\leq$ và một ánh xạ $V$ gán cho mỗi thế giới $w$ một tập $V(w)$ các biến, sao cho $w \leq v$ kéo theo $V(w) \subseteq V(v)$. Mô hình là hữu hạn nếu $W$ hữu hạn. Nếu $w \leq v$, ta nói rằng $v$ ở trên $w$.
 :::
 
+::: lean def:cuho-kripke
+:::
+
 ::: definition def:cuho-forcing (Quan hệ cưỡng bức)
 Trong một mô hình Kripke, quan hệ $w \Vdash A$, đọc là “$w$ cưỡng bức $A$”, được định nghĩa bằng quy nạp theo $A$:
 
@@ -27,7 +30,10 @@ Trong một mô hình Kripke, quan hệ $w \Vdash A$, đọc là “$w$ cưỡng
 Ta viết $w \nVdash A$ nếu $w$ không cưỡng bức $A$, và $w \Vdash \Gamma$ nếu $w$ cưỡng bức mỗi công thức của $\Gamma$.
 :::
 
-Chỉ mệnh đề 4 nhìn sang các thế giới khác. Nó đọc mệnh đề BHK cho phép kéo theo theo ngôn ngữ của hiểu biết: $A \to B$ được xác lập tại $w$ khi tại mỗi giai đoạn sau mà $A$ được xác lập thì $B$ cũng vậy. Với một phủ định, $w \Vdash \neg A$ nếu không thế giới nào ở trên $w$ cưỡng bức $A$: $\neg A$ được xác lập khi $A$ không bao giờ có thể được xác lập. Một mô hình có một thế giới là một phép gán giá trị của F2, và trong nó quan hệ cưỡng bức là chân lý.
+::: lean def:cuho-forcing
+:::
+
+Chỉ mục 4 nhìn sang các thế giới khác. Nó đọc mục BHK cho phép kéo theo theo ngôn ngữ của hiểu biết: $A \to B$ được xác lập tại $w$ khi tại mỗi giai đoạn sau mà $A$ được xác lập thì $B$ cũng vậy. Với một phủ định, $w \Vdash \neg A$ nếu không thế giới nào ở trên $w$ cưỡng bức $A$: $\neg A$ được xác lập khi $A$ không bao giờ có thể được xác lập. Một mô hình có một thế giới là một phép gán giá trị của F2, và trong nó quan hệ cưỡng bức là chân lý.
 
 ::: lemma lem:cuho-persistence (Tính bền vững)
 Nếu $w \Vdash A$ và $w \leq v$, thì $v \Vdash A$.
@@ -35,6 +41,9 @@ Nếu $w \Vdash A$ và $w \leq v$, thì $v \Vdash A$.
 
 ::: proof
 Bằng quy nạp theo $A$. Với một biến đây là điều kiện đặt lên $V$, và với $\bot$ không có gì phải chỉ ra. Các trường hợp $\wedge$ và $\vee$ suy ra từ giả thiết quy nạp. Nếu $w \Vdash A \to B$ và $w \leq v$, thì mỗi $u \geq v$ cũng $\geq w$ theo tính bắc cầu, nên mỗi $u \geq v$ cưỡng bức $A$ đều cưỡng bức $B$.
+:::
+
+::: lean lem:cuho-persistence
 :::
 
 ## Một mô hình bác bỏ luật bài trung
@@ -52,7 +61,10 @@ Nếu $\Gamma \vdash_{\mathrm{i}} A$, thì trong mọi mô hình Kripke mọi th
 :::
 
 ::: proof
-Bằng quy nạp theo một phép suy dẫn trực giác của $A$ có các giả thiết mở nằm trong $\Gamma$, cho mọi $\Gamma$ và $w$ cùng một lúc. Một giả thiết nằm trong $\Gamma$, nên $w$ cưỡng bức nó. Các quy tắc cho $\wedge$ và ${\vee}\mathrm{I}$ suy ra từ các mệnh đề 2 và 3. Với ${\to}\mathrm{E}$, $w \Vdash B \to A$ và $w \Vdash B$ cho $w \Vdash A$, với $v = w$ trong mệnh đề 4. Với ${\to}\mathrm{I}$, với kết luận $A = B \to C$, phép suy dẫn của $C$ có các giả thiết mở nằm trong $\Gamma \cup \{B\}$; lấy $v \geq w$ với $v \Vdash B$. Theo tính bền vững $v \Vdash \Gamma$, nên giả thiết quy nạp tại $v$ cho $v \Vdash C$, và vì thế $w \Vdash B \to C$. Với ${\vee}\mathrm{E}$, $w \Vdash B \vee C$ cho $w \Vdash B$ hoặc $w \Vdash C$, và giả thiết quy nạp cho phép suy dẫn của nhánh tương ứng, với $\Gamma \cup \{B\}$ hoặc $\Gamma \cup \{C\}$, cho $w \Vdash A$. Với ${\bot}\mathrm{E}$, tiền đề sẽ cho $w \Vdash \bot$, điều không bao giờ đúng, nên trường hợp này không xảy ra.
+Bằng quy nạp theo một phép suy dẫn trực giác của $A$ có các giả thiết mở nằm trong $\Gamma$, cho mọi $\Gamma$ và $w$ cùng một lúc. Một giả thiết nằm trong $\Gamma$, nên $w$ cưỡng bức nó. Các quy tắc cho $\wedge$ và ${\vee}\mathrm{I}$ suy ra từ các mục 2 và 3. Với ${\to}\mathrm{E}$, $w \Vdash B \to A$ và $w \Vdash B$ cho $w \Vdash A$, với $v = w$ trong mục 4. Với ${\to}\mathrm{I}$, với kết luận $A = B \to C$, phép suy dẫn của $C$ có các giả thiết mở nằm trong $\Gamma \cup \{B\}$; lấy $v \geq w$ với $v \Vdash B$. Theo tính bền vững $v \Vdash \Gamma$, nên giả thiết quy nạp tại $v$ cho $v \Vdash C$, và vì thế $w \Vdash B \to C$. Với ${\vee}\mathrm{E}$, $w \Vdash B \vee C$ cho $w \Vdash B$ hoặc $w \Vdash C$, và giả thiết quy nạp cho phép suy dẫn của nhánh tương ứng, với $\Gamma \cup \{B\}$ hoặc $\Gamma \cup \{C\}$, cho $w \Vdash A$. Với ${\bot}\mathrm{E}$, tiền đề sẽ cho $w \Vdash \bot$, điều không bao giờ đúng, nên trường hợp này không xảy ra.
+:::
+
+::: lean prop:cuho-kripke-sound
 :::
 
 Quy tắc RAA không đúng đắn đối với các mô hình Kripke: mô hình ở trên cưỡng bức $\neg\neg p$ tại $w_0$, nhưng không cưỡng bức $p$. Vậy chứng minh gãy tại RAA, như nó phải thế.
@@ -61,7 +73,7 @@ Quy tắc RAA không đúng đắn đối với các mô hình Kripke: mô hình
 
 Chương trình thử mọi mô hình nhỏ. Nó lấy các thứ tự là các cây có gốc $w_0$, điều này là đủ theo @exr:cuho-unravel, và nó lấy $V$ được cho bởi một tập thế giới đóng lên trên cho mỗi biến.
 
-::: algorithm alg:cuho-kripke (Tìm một phản mô hình)
+::: algorithm alg:cuho-kripke (Tìm một phản mô hình) {lean="none: thuật toán liệt kê mọi mô hình cây có nhiều nhất m thế giới, và phép liệt kê này dài khi viết bằng Lean"}
 Đầu vào: một công thức $A$ và một số $m$. Đầu ra: một mô hình Kripke có thứ tự là một cây với nhiều nhất $m$ thế giới và gốc của nó không cưỡng bức $A$, với ít thế giới nhất có thể, hoặc câu trả lời rằng không có mô hình nào như thế.
 
 1. Với $n = 1, 2, \dots, m$:
@@ -183,6 +195,9 @@ w0 {}; w1 > w0 {p q}; w2 > w0 {p r}
 Nếu $\nvdash_{\mathrm{i}} A$, thì một mô hình Kripke hữu hạn nào đó có một thế giới không cưỡng bức $A$. Có thể lấy mô hình có nhiều nhất $2^{s}$ thế giới, trong đó $s$ là số công thức trong $\operatorname{Sub}(A)$.
 :::
 
+::: lean thm:cuho-kripke-complete
+:::
+
 Chứng minh dựng một mô hình từ các công thức của $S = \operatorname{Sub}(A)$. Nó dùng phép làm yếu và phép cắt cho các phép suy dẫn trực giác: nếu $\Gamma \vdash_{\mathrm{i}} B$ và $\Gamma \subseteq \Delta$ thì $\Delta \vdash_{\mathrm{i}} B$, và nếu $\Gamma \vdash_{\mathrm{i}} B$ và $\Gamma \cup \{B\} \vdash_{\mathrm{i}} C$ thì $\Gamma \vdash_{\mathrm{i}} C$. Các chứng minh của @prop:pnd-weakening và @prop:pnd-cut trong F2 không dùng RAA, nên chúng đúng cho $\vdash_{\mathrm{i}}$.
 
 Gọi một tập $w \subseteq S$ là một *lý thuyết nguyên tố* của $S$ nếu nó đóng (nếu $B \in S$ và $w \vdash_{\mathrm{i}} B$, thì $B \in w$), phi mâu thuẫn ($w \nvdash_{\mathrm{i}} \bot$), và nguyên tố (nếu $B \vee C \in w$, thì $B \in w$ hoặc $C \in w$). *Mô hình chính tắc* của $A$ có các lý thuyết nguyên tố của $S$ làm các thế giới, quan hệ bao hàm làm thứ tự, và các biến của $w$ làm $V(w)$.
@@ -195,6 +210,9 @@ Cho $\Delta \subseteq S$ và $C \in S$ với $\Delta \nvdash_{\mathrm{i}} C$. Kh
 Trong số các tập $v$ với $\Delta \subseteq v \subseteq S$ và $v \nvdash_{\mathrm{i}} C$, mà $\Delta$ là một tập như thế, lấy một tập lớn nhất, $w$; có một tập như thế, vì $S$ hữu hạn. Nó đóng: nếu $w \vdash_{\mathrm{i}} B$ với $B \in S$ và $B \notin w$, thì $w \cup \{B\} \vdash_{\mathrm{i}} C$ vì $w$ lớn nhất, và phép cắt cho $w \vdash_{\mathrm{i}} C$, điều này sai. Nó phi mâu thuẫn: nếu $w \vdash_{\mathrm{i}} \bot$, thì $w \vdash_{\mathrm{i}} C$ theo ${\bot}\mathrm{E}$. Nó nguyên tố: nếu $B \vee B' \in w$ với $B \notin w$ và $B' \notin w$, thì $w \cup \{B\} \vdash_{\mathrm{i}} C$ và $w \cup \{B'\} \vdash_{\mathrm{i}} C$ vì $w$ lớn nhất, và ${\vee}\mathrm{E}$ cho $w \vdash_{\mathrm{i}} C$.
 :::
 
+::: lean lem:cuho-prime
+:::
+
 ::: lemma lem:cuho-truth (Bổ đề chân lý)
 Trong mô hình chính tắc của $A$, với mỗi lý thuyết nguyên tố $w$ và mỗi $B \in S$: $w \Vdash B$ khi và chỉ khi $B \in w$.
 :::
@@ -203,6 +221,9 @@ Trong mô hình chính tắc của $A$, với mỗi lý thuyết nguyên tố $w
 Bằng quy nạp theo $B$. Với một biến đây là định nghĩa của $V$. Với $\bot$: không thế giới nào cưỡng bức $\bot$, và $\bot \notin w$ vì $w$ phi mâu thuẫn. Với $B \wedge C$: vì $w$ đóng và $B$ và $C$ nằm trong $S$, các quy tắc ${\wedge}\mathrm{E}$ và ${\wedge}\mathrm{I}$ cho rằng $B \wedge C \in w$ khi và chỉ khi $B \in w$ và $C \in w$, và giả thiết quy nạp áp dụng được. Với $B \vee C$: nếu $B \vee C \in w$, thì $B \in w$ hoặc $C \in w$ vì $w$ nguyên tố; nếu $B \in w$, thì $w \vdash_{\mathrm{i}} B \vee C$ theo ${\vee}\mathrm{I}$, nên $B \vee C \in w$, và tương tự cho $C$.
 
 Với $B \to C$, trước hết cho $B \to C \in w$, và cho $v \supseteq w$ là một lý thuyết nguyên tố với $v \Vdash B$. Khi đó $B \in v$ theo giả thiết quy nạp, và $B \to C \in v$, nên $v \vdash_{\mathrm{i}} C$ theo ${\to}\mathrm{E}$ và $C \in v$. Theo giả thiết quy nạp, $v \Vdash C$. Vậy $w \Vdash B \to C$. Bây giờ cho $B \to C \notin w$. Vì $w$ đóng, $w \nvdash_{\mathrm{i}} B \to C$, và vì thế $w \cup \{B\} \nvdash_{\mathrm{i}} C$, vì nếu không thì ${\to}\mathrm{I}$ sẽ cho $w \vdash_{\mathrm{i}} B \to C$. Theo @lem:cuho-prime có một lý thuyết nguyên tố $v \supseteq w \cup \{B\}$ với $v \nvdash_{\mathrm{i}} C$, nên $C \notin v$. Theo giả thiết quy nạp $v \Vdash B$ và $v \nVdash C$, và $v \geq w$. Vậy $w \nVdash B \to C$.
+:::
+
+::: lean lem:cuho-truth
 :::
 
 ::: proof

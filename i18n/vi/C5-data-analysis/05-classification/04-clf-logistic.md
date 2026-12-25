@@ -1,12 +1,12 @@
 ---
 title: "Mô hình hồi quy logistic"
 source: content/C5-data-analysis/05-classification/04-clf-logistic.md
-source_hash: "78721c71"
+source_hash: "067241ad"
 translator: agent
 reviewed_by: ""
 ---
 
-Với các lớp Gauss có hiệp phương sai chung, log tỉ số chênh @eq:clf-lda-odds là một hàm affine của $x$. Cách thứ hai để ước lượng bộ phân loại Bayes lấy điều này làm mô hình, và khớp nó mà không cần mô hình nào cho các mật độ $f_k$.
+Với các lớp Gauss có hiệp phương sai chung, log tỉ số chênh @eq:clf-lda-odds là một hàm afin của $x$. Cách thứ hai để ước lượng bộ phân loại Bayes lấy điều này làm mô hình, và khớp nó mà không cần mô hình nào cho các mật độ $f_k$.
 
 ## Mô hình
 
@@ -18,6 +18,9 @@ $$ P(Y_i = 1) = p_i = \sigma(x_i^T \beta) , \quad \text{that is} \quad \log \fra
 với một vectơ hệ số $\beta \in \mathbb{R}^q$. Bộ phân loại đã khớp gọi $x$ là lớp 1 khi $\sigma(x^T \hat\beta) > 1/2$, tức là khi $x^T \hat\beta > 0$.
 :::
 
+::: lean def:clf-logistic-model
+:::
+
 Một hệ số $\beta_j$ là lượng thay đổi của log tỉ số chênh khi $x_j$ tăng một đơn vị. Vậy $e^{\beta_j}$ là thừa số mà tỉ số chênh được nhân lên.
 
 Với $\eta_i = x_i^T \beta$, hàm log hợp lý là
@@ -27,13 +30,16 @@ $$ \ell(\beta) = \sum_{i=1}^n \big( y_i \log p_i + (1 - y_i) \log (1 - p_i) \big
 ::: proposition prop:clf-concave (Hàm log hợp lý là lõm)
 Cho $p = (p_1, \dots, p_n)$ và $W = \operatorname{diag}(p_i (1 - p_i))$. Gradient và ma trận Hesse của $\ell$ là
 $$ \nabla \ell(\beta) = X^T (y - p) , \qquad \nabla^2 \ell(\beta) = -X^T W X . $$ {#eq:clf-gradient}
-Do đó $\ell$ lõm, và lõm chặt khi $X$ có hạng cột đầy đủ.
+Do đó $\ell$ lõm, và lõm ngặt khi $X$ có hạng cột đầy đủ.
 :::
 
 ::: proof
 Vì $\sigma' = \sigma (1 - \sigma)$, số hạng $y_i \eta - \log (1 + e^{\eta})$ có đạo hàm $y_i - \sigma(\eta)$ và đạo hàm cấp hai $-\sigma(\eta)(1 - \sigma(\eta))$ theo $\eta$. Với $\eta_i = x_i^T \beta$, quy tắc dây chuyền cho gradient $\sum_i (y_i - p_i) x_i$ và ma trận Hesse $-\sum_i p_i (1 - p_i) x_i x_i^T$. Với $v \in \mathbb{R}^q$,
 $$ v^T X^T W X v = \sum_{i=1}^n p_i (1 - p_i) (x_i^T v)^2 \ge 0 . $$
 Mỗi trọng số đều dương. Nếu $X$ có hạng cột đầy đủ và $v \ne 0$ thì $X v \ne 0$ và tổng là dương. Áp dụng phép thử [[hessian-matrix|ma trận Hesse]] (@prop:cvxf-hessian-test) cho $-\ell$, ta được các khẳng định.
+:::
+
+::: lean prop:clf-concave
 :::
 
 Ma trận Hesse không phụ thuộc vào $y$. Điều đó làm cho phương pháp Newton và phương pháp điểm Fisher là cùng một phương pháp trong @sec:clf-irls.
@@ -45,13 +51,16 @@ Một hàm lõm không nhất thiết đạt cận trên đúng của nó. Ở �
 ::: theorem thm:clf-logistic-existence (Albert và Anderson)
 Cho $X$ có hạng cột đầy đủ. Ta gọi các lớp là tách được nếu có một $b \ne 0$ với
 $$ x_i^T b \ge 0 \text{ for every } y_i = 1 \quad \text{and} \quad x_i^T b \le 0 \text{ for every } y_i = 0 . $$
-Sự tách là hoàn toàn nếu mọi bất đẳng thức này đều chặt, và là gần hoàn toàn trong trường hợp còn lại. Ước lượng hợp lý cực đại $\hat\beta$ tồn tại khi và chỉ khi các lớp không tách được, và khi đó nó là duy nhất.
+Sự tách là hoàn toàn nếu mọi bất đẳng thức này đều ngặt, và là gần hoàn toàn trong trường hợp còn lại. Ước lượng hợp lý cực đại $\hat\beta$ tồn tại khi và chỉ khi các lớp không tách được, và khi đó nó là duy nhất.
 :::
 
 ::: proof
-Mỗi số hạng của @eq:clf-loglik, $-\log (1 + e^{-s_i \eta_i})$, tăng theo $s_i \eta_i$. Giả sử các lớp được tách bởi $b$. Khi đó $s_i x_i^T b \ge 0$ với mọi $i$, nên $t \mapsto \ell(\beta + t b)$ không giảm trên $t \ge 0$, với mọi $\beta$. Nếu $\beta$ là một điểm cực đại thì $\ell(\beta + t b) = \ell(\beta)$ với mọi $t \in [0, 1]$. Điều này mâu thuẫn với tính lõm chặt của @prop:clf-concave, vì $b \ne 0$.
+Mỗi số hạng của @eq:clf-loglik, $-\log (1 + e^{-s_i \eta_i})$, tăng theo $s_i \eta_i$. Giả sử các lớp được tách bởi $b$. Khi đó $s_i x_i^T b \ge 0$ với mọi $i$, nên $t \mapsto \ell(\beta + t b)$ không giảm trên $t \ge 0$, với mọi $\beta$. Nếu $\beta$ là một điểm cực đại thì $\ell(\beta + t b) = \ell(\beta)$ với mọi $t \in [0, 1]$. Điều này mâu thuẫn với tính lõm ngặt của @prop:clf-concave, vì $b \ne 0$.
 
-Giả sử các lớp không tách được. Với một vectơ đơn vị $b$, đặt $g(b) = \max_i (-s_i x_i^T b)$. Khi đó $g(b) > 0$ với mọi vectơ đơn vị $b$: nếu $g(b) \le 0$ thì $b$ sẽ tách các lớp. Vì $g$ liên tục trên mặt cầu đơn vị compact, ta có $g(b) \ge m > 0$ trên đó. Viết $\beta = r b$ với $r = |\beta|$ và $|b| = 1$. Có một $i$ với $s_i \eta_i \le -r m$, nên số hạng của nó nhiều nhất là $-\log (1 + e^{r m}) < -r m$. Mọi số hạng khác đều âm, do đó $\ell(\beta) < -r m$. Vậy tập $\{\beta : \ell(\beta) \ge \ell(0)\}$ nằm trong quả cầu bán kính $-\ell(0) / m = n \log 2 / m$. Tập đó đóng và bị chặn, nên hàm liên tục $\ell$ có một điểm cực đại trên nó, và điểm cực đại này là một điểm cực đại trên $\mathbb{R}^q$. Nó là duy nhất vì $\ell$ lõm chặt.
+Giả sử các lớp không tách được. Với một vectơ đơn vị $b$, đặt $g(b) = \max_i (-s_i x_i^T b)$. Khi đó $g(b) > 0$ với mọi vectơ đơn vị $b$: nếu $g(b) \le 0$ thì $b$ sẽ tách các lớp. Vì $g$ liên tục trên mặt cầu đơn vị compact, ta có $g(b) \ge m > 0$ trên đó. Viết $\beta = r b$ với $r = |\beta|$ và $|b| = 1$. Có một $i$ với $s_i \eta_i \le -r m$, nên số hạng của nó nhiều nhất là $-\log (1 + e^{r m}) < -r m$. Mọi số hạng khác đều âm, do đó $\ell(\beta) < -r m$. Vậy tập $\{\beta : \ell(\beta) \ge \ell(0)\}$ nằm trong quả cầu bán kính $-\ell(0) / m = n \log 2 / m$. Tập đó đóng và bị chặn, nên hàm liên tục $\ell$ có một điểm cực đại trên nó, và điểm cực đại này là một điểm cực đại trên $\mathbb{R}^q$. Nó là duy nhất vì $\ell$ lõm ngặt.
+:::
+
+::: lean thm:clf-logistic-existence
 :::
 
 Khi các lớp tách được, $\ell(\beta + t b)$ tiến tới cận trên đúng của nó khi $t \to \infty$. Khi tách hoàn toàn, cận trên đúng đó bằng 0, giá trị của một mô hình gán cho mỗi điểm đúng lớp của nó với xác suất 1.

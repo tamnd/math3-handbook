@@ -1,0 +1,5 @@
+title: "Uncertainty principles"
+budget: 24
+concepts: [heisenberg-uncertainty-principle, hardy-uncertainty-principle, exponential-type, paley-wiener-theorem, short-time-fourier-transform]
+figures: [n8-uncp-opening, n8-uncp-heisenberg, n8-uncp-oscillator, n8-uncp-hardy, n8-uncp-paley-wiener, n8-uncp-finite, n8-uncp-spectrogram, n8-uncp-gabor]
+sources: [heisenberg1927, kennard1927, weyl1928, hardy1933, paleywiener1934, gabor1946, balian1981, low1985, benedicks1985, benedetto1994, donohostark1989, tao2005, hormander1983, steinshakarchi2003, steinshakarchi2003a, mathlib2026]

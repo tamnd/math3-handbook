@@ -1,7 +1,7 @@
 ---
 title: "Tổng hữu hạn và gradient ngẫu nhiên"
 source: content/C4-optimization/11-stochastic-gradient/01-sgd-finite-sums.md
-source_hash: "1df770ba"
+source_hash: "ea3da37e"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Cho các mẫu là $(a_i, y_i)$ với $a_i \in \mathbb{R}^d$ và các nhãn $y_i
 $$ f(x) = \frac1n \sum_{i=1}^n f_i(x) , \qquad f_i(x) = \log\big( 1 + e^{-y_i \langle a_i, x \rangle} \big) + \frac{\lambda}{2} \lVert x \rVert^2 . $$ {#eq:sgd-logistic}
 :::
 
-Mất mát $\ell(m)$ là âm của logarit xác suất của nhãn đúng. Vậy, với $\lambda = 0$, hồi quy logistic chọn các tham số làm cho các nhãn quan sát được có xác suất lớn nhất. @fig:sgd-logistic so sánh nó với hàm mất mát đếm số lỗi và với hàm mất mát bản lề $\max(0, 1 - m)$ của máy vectơ hỗ trợ. Hàm đếm số lỗi có đạo hàm $0$ ở mọi nơi nó khả vi, nên các phương pháp gradient không dùng được nó. Hàm mất mát logistic là một cận lồi trơn cho nó, sai khác một hệ số $1/\log 2$.
+Mất mát $\ell(m)$ là âm của lôgarit xác suất của nhãn đúng. Vậy, với $\lambda = 0$, hồi quy logistic chọn các tham số làm cho các nhãn quan sát được có xác suất lớn nhất. @fig:sgd-logistic so sánh nó với hàm mất mát đếm số lỗi và với hàm mất mát bản lề $\max(0, 1 - m)$ của máy vectơ hỗ trợ. Hàm đếm số lỗi có đạo hàm $0$ ở mọi nơi nó khả vi, nên các phương pháp gradient không dùng được nó. Hàm mất mát logistic là một cận lồi trơn cho nó, sai khác một hệ số $1/\log 2$.
 
 ::: figure fig:sgd-logistic {fig=c4-sgd-logistic width=1}
 Ba hàm mất mát theo lề $m = y \langle a, x \rangle$. Hàm mất mát đếm số lỗi bằng $1$ với $m \le 0$ và bằng $0$ với $m > 0$. Hàm mất mát bản lề $\max(0, 1 - m)$ lồi với một góc tại $m = 1$. Hàm mất mát logistic $\log(1 + e^{-m})$ lồi và trơn, bằng $\log 2 = 0.693$ tại $m = 0$ với độ dốc $-\frac12$ tại đó. Nó nằm trên $\max(0, -m)$, và cao hơn hàm đó không quá $\log 2$.
@@ -76,7 +76,7 @@ $$ \nabla f_i(x) = -\frac{y_i}{1 + e^{m_i}} \, a_i + \lambda x , \qquad \nabla^2
 
 Gradient của một số hạng là một bội của $a_i$, cộng với phần của số hạng phạt. Một mẫu có lề lớn chỉ dịch chuyển $x$ một chút.
 
-::: proposition prop:sgd-logistic-convex (Hồi quy logistic là lồi và trơn)
+::: proposition prop:sgd-logistic-convex (Hồi quy logistic là lồi và trơn) {lean="none: hằng số trơn của tổng cần giá trị riêng lớn nhất của một ma trận, điều dài để liên hệ với tính trơn trong Lean"}
 Mỗi số hạng $f_i$ của @eq:sgd-logistic là lồi và L-trơn với hằng số $\lVert a_i \rVert^2/4 + \lambda$. Tổng $f$ là L-trơn với $L = \lambda_{\max}(A^{\mathsf T} A)/(4n) + \lambda$, trong đó $A$ có các hàng $a_i$. Khi $\lambda > 0$, mỗi $f_i$ và cả $f$ đều lồi mạnh với môđun $\lambda$.
 :::
 

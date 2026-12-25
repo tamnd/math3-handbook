@@ -1,7 +1,7 @@
 ---
 title: "Mọi cặp đỉnh"
 source: content/D12-algorithms/06-graph-algorithms/06-gra-all-pairs.md
-source_hash: "9425dd93"
+source_hash: "fbf6b7e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ func (g *Digraph) FloydWarshall() ([][]int, bool) {
 }
 ```
 
-::: theorem thm:gra-floyd-warshall (Thuật toán Floyd-Warshall là đúng)
+::: theorem thm:gra-floyd-warshall (Thuật toán Floyd-Warshall là đúng) {lean="none: thư viện này chưa phát biểu thuật toán Floyd-Warshall"}
 @alg:gra-floyd-warshall mất $O(n^3)$ bước. Nếu đồ thị không có chu trình âm, nó trả về $D(i, j) = \delta(i, j)$ với mọi cặp. Nếu đồ thị có một chu trình âm, thì lúc kết thúc có $D(i, i) < 0$ nào đó, và thuật toán báo chu trình đó.
 :::
 
@@ -87,6 +87,9 @@ Cho $h$ là một hàm bất kỳ từ các đỉnh vào các số thực, và �
 
 ::: proof
 Trong tổng của $w_h$ dọc theo $p = (u = v_0, \dots, v_k = v)$, mỗi $h(v_i)$ bên trong xuất hiện một lần với dấu $+$ và một lần với dấu $-$. Chỉ còn lại $h(v_0) - h(v_k)$. Mọi hành trình từ $u$ tới $v$ thay đổi cùng một lượng, nên thứ tự theo trọng số của chúng không đổi, và một hành trình đóng giữ nguyên trọng số. Đỉnh mới không có cung nào đi vào, nên nó không nằm trên chu trình nào, và $h(v)$ hữu hạn: $q$ tới được mọi đỉnh. Một hành trình ngắn nhất tới $u$ tiếp theo bởi cung $(u, v)$ là một hành trình tới $v$, nên $\delta(q, v) \le \delta(q, u) + w(u, v)$. Đây chính là $w_h(u, v) \ge 0$.
+:::
+
+::: lean prop:gra-johnson
 :::
 
 ::: algorithm alg:gra-johnson (Thuật toán Johnson)

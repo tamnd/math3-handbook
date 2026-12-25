@@ -12,6 +12,9 @@ Let $L/K$ be an extension. An element $\gamma \in L$ with $L = K(\gamma)$ is a *
 Every finite separable extension $L/K$ has a primitive element. More precisely, let $L = K(\alpha, \beta)$ be finite with $\beta$ separable over $K$, and let $K$ be infinite. Then $L = K(\alpha + c\beta)$ for all but finitely many $c \in K$.
 :::
 
+::: lean thm:sepn-primitive-element
+:::
+
 This is the **primitive element theorem**. Only $\beta$ needs to be separable in the second part; $\alpha$ can be any algebraic element.
 
 ::: proof
@@ -81,7 +84,7 @@ The algorithm assumes that $[L : \mathbb{Q}] = \deg f \cdot \deg g$, which holds
 
 The theorem fails for inseparable extensions. The smallest example needs two variables.
 
-::: proposition prop:sepn-no-primitive (An extension with no primitive element)
+::: proposition prop:sepn-no-primitive (An extension with no primitive element) {lean="none: the statement is about the field of rational functions in two variables over F_p, and the degree computation in Lean is long and left to a later pass"}
 Let $L = \mathbb{F}_p(s, t)$ be the field of rational functions in two variables over $\mathbb{F}_p$, and $K = \mathbb{F}_p(s^p, t^p)$. Then $[L : K] = p^2$, and $L \neq K(\gamma)$ for every $\gamma \in L$.
 :::
 

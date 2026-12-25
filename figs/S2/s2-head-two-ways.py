@@ -11,7 +11,11 @@ from s2kit import check
 WAYS = (("(a) Lan", (58, 88, 90, 94), 2.2), ("(b) Kim", (58, 60, 90, 94), 0.0))
 
 
-@figure("s2-head-two-ways", size=(FULL, 1.9))
+ALT = ("Two empty number lines from 58 to 94, one over the other. (a) Lan: a big hop +30 from 58 to 88, then +2 to "
+       "90, then +4 to 94. (b) Kim: a hop +2 from 58 to 60, then a big hop +30 to 90, then +4 to 94.")
+
+
+@figure("s2-head-two-ways", size=(FULL, 1.9), alt=ALT)
 def twoways(c):
     kid(c)
     for who, stops, y in WAYS:

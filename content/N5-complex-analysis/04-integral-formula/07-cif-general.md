@@ -12,7 +12,7 @@ Recall from @eq:cint-cycle that a cycle $\Gamma$ is a formal sum of closed piece
 The region $U$ is the disc $|z| < 2.5$ (dashed) without two closed discs of radius $0.3$, drawn in grey. The cycle $\Gamma = C(0, 2) - C(-1, 0.6) - C(1, 0.6)$ runs counterclockwise along the large circle and clockwise along the two small ones. Its index is $1$ on the shaded set and $0$ inside the small circles and outside the large one, so it is $0$ at each point off $U$.
 :::
 
-::: theorem thm:cif-general-formula (Cauchy's theorem and formula for cycles)
+::: theorem thm:cif-general-formula (Cauchy's theorem and formula for cycles) {lean="none: Mathlib has no cycles and no winding numbers in the plane, and no homology form of the formula of Cauchy"}
 Let $U$ be open, and let $\Gamma$ be a cycle in $U$ with $n(\Gamma, a) = 0$ for each $a \notin U$. Then for each $f$ holomorphic on $U$,
 $$ n(\Gamma, z) f(z) = \frac{1}{2\pi i} \oint_\Gamma \frac{f(\zeta)}{\zeta - z} \, d\zeta \quad (z \in U \setminus \Gamma^*), \qquad \oint_\Gamma f(\zeta) \, d\zeta = 0 . $$ {#eq:cif-general}
 :::
@@ -29,9 +29,12 @@ The function $g$ is continuous on $U \times U$. For each fixed $\zeta \in U$, th
 :::
 
 ::: proof
-Off the diagonal $\zeta = z$, the function $g$ is a quotient of continuous functions. Let $z_0 \in U$ and $D(z_0, \delta) \subseteq U$. For $\zeta, z$ in this disc, the segment $[z, \zeta]$ lies in the disc, and $f'$ is a primitive there. So for $\zeta \neq z$,
+Off the diagonal $\zeta = z$, the function $g$ is a quotient of continuous functions. Let $z_0 \in U$ and $D(z_0, \delta) \subseteq U$. For $\zeta, z$ in this disc, the segment $[z, \zeta]$ lies in the disc, and $f$ is a primitive of $f'$ there. So for $\zeta \neq z$,
 $$ g(\zeta, z) = \frac{1}{\zeta - z} \int_{[z, \zeta]} f'(w) \, dw = \int_0^1 f'\big(z + t(\zeta - z)\big) \, dt , $$
 and the right side equals $f'(z)$ when $\zeta = z$ too. The function $f'$ is continuous by @cor:cif-smooth, and it is uniformly continuous on a smaller closed disc about $z_0$. So the integral tends to $f'(z_0)$ as $(\zeta, z) \to (z_0, z_0)$. For fixed $\zeta$, the function $z \mapsto g(\zeta, z)$ is holomorphic on $U \setminus \{\zeta\}$ and continuous at $\zeta$, so it is holomorphic on $U$ by Goursat's theorem with one exceptional point (@thm:cint-goursat) and @thm:cif-morera.
+:::
+
+::: lean lem:cif-difference-quotient
 :::
 
 ::: proof

@@ -1,0 +1,11 @@
+key: erdos1962
+type: article
+authors: [P. Erdős]
+title: On a theorem of Rademacher-Turán
+journal: Illinois Journal of Mathematics
+volume: 6
+year: 1962
+pages: 122-127
+doi: 10.1215/ijm/1255631811
+open: false
+note: Treats the number of triangles in graphs with a few more than n^2/4 edges, after a result of Rademacher.

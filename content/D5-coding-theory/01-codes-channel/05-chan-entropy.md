@@ -11,6 +11,9 @@ with $0 \log_2 0 = 0$. For an integer $q \ge 2$, the **q-ary entropy function** 
 $$ h_q(x) = x \log_q (q - 1) - x \log_q x - (1 - x) \log_q (1 - x) \quad (0 \le x \le 1) . $$
 :::
 
+::: lean def:chan-entropy
+:::
+
 So $h_2 = h$, with $h(0.01) = 0.0808$, $h(0.1) = 0.4690$ and $h(1/2) = 1$. Mathlib uses the natural logarithm: `Real.binEntropy` is $h \ln 2$ and `Real.qaryEntropy q` is $h_q \ln q$.
 
 ::: proposition prop:chan-entropy-increasing (The shape of $h_q$)
@@ -23,6 +26,9 @@ $$ h_q'(x) = \log_q \frac{(q - 1)(1 - x)}{x} . $$
 This is positive when $(q - 1)(1 - x) > x$, that is, when $x < 1 - 1/q$.
 :::
 
+::: lean prop:chan-entropy-increasing
+:::
+
 @fig:chan-entropy draws $h_q$ for $q = 2, 3, 4$.
 
 ::: figure fig:chan-entropy {fig=d5-chan-entropy width=1}
@@ -31,7 +37,7 @@ The entropy functions $h_2 = h$, $h_3$ and $h_4$ on $[0, 1]$. Each rises to its 
 
 ## The volume of a ball
 
-::: theorem thm:chan-ball-entropy (Balls and entropy)
+::: theorem thm:chan-ball-entropy (Balls and entropy) {lean="none: Mathlib has no estimate of the sums of binomial coefficients by the entropy function; the proof is long"}
 Let $q \ge 2$ and $n \ge 1$, and let $r$ be an integer with $0 \le r \le (1 - 1/q) n$. Put $x = r/n$. Then
 $$ \frac{1}{n + 1} \, q^{h_q(x) n} \le V_q(n, r) \le q^{h_q(x) n} . $$ {#eq:chan-ball-entropy}
 :::

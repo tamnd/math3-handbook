@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.05pt" height="111.95pt" viewBox="0 0 251.05 111.95">
 <!-- figure g5-cell-local-degree from figs/G5/g5-cell-local-degree.py, function plot; fig:cell-local-degree -->
-<metadata id="m3-figure">{"name": "g5-cell-local-degree", "source": "figs/G5/g5-cell-local-degree.py", "function": "plot", "labels": ["fig:cell-local-degree"], "sha256": "99b8ca658a3ac893a7d2fb44d7cd3b3971e70bc130571597b8e6789011ef70a9", "alt": "Two circles. On the left circle three points x zero, x one, x two, equally spaced, each inside a short highlighted arc with a counterclockwise arrow and the mark plus one. An arrow labelled z cubed leads to the right circle, where the point 1 sits inside a longer highlighted arc with a counterclockwise arrow."}</metadata>
+<metadata id="m3-figure">{"name": "g5-cell-local-degree", "source": "figs/G5/g5-cell-local-degree.py", "function": "plot", "labels": ["fig:cell-local-degree"], "sha256": "529f33c505ca53509b4d088196faa0c20471375705abbca1234e077e1b8277ff", "alt": "Two circles. On the left circle three points x zero, x one, x two, equally spaced, each inside a short highlighted arc with a counterclockwise arrow and the mark plus one. Inside the left circle stands z maps to z cubed. On the right circle the point 1 sits inside a longer highlighted arc with a counterclockwise arrow, and inside the circle stands deg f = 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

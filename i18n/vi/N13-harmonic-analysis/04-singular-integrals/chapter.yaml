@@ -1,0 +1,9 @@
+title: "Các tích phân kỳ dị Calderón-Zygmund"
+budget: 36
+concepts: [calderon-zygmund-decomposition, hormander-condition, calderon-zygmund-kernel, calderon-zygmund-operator, calderon-zygmund-theorem, method-of-rotations, riesz-transform, t1-theorem]
+figures: [n13-hcz-opening, n13-hcz-kernel, n13-hcz-cubes, n13-hcz-good-bad, n13-hcz-cancellation, n13-hcz-truncations, n13-hcz-rotations, n13-hcz-riesz, n13-hcz-type]
+sources: [stein1970, stein1993, duoandikoetxea2001, grafakos2014, calderonzygmund1952, calderonzygmund1956, hormander1960, cotlar1955, benedek1962, davidjourne1984, riesz1928, mathlib2026]
+source: content/N13-harmonic-analysis/04-singular-integrals/chapter.yaml
+source_hash: "7c3563cf"
+translator: agent
+reviewed_by: ""

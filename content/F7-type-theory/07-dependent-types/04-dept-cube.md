@@ -9,9 +9,12 @@ A **pure type system** is given by a set $\mathcal{S}$ of sorts, a set $\mathcal
 $$ t ::= x \mid s \mid \Pi x{:}t.t \mid \lambda x{:}t.t \mid t\,t $$
 with the β-rule $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$ and the β-equality $=_\beta$ of @def:ulc-beta-eta. Its typing rules are
 $$ \dfrac{}{\vdash s_1 : s_2}\ \mathrm{axiom}\ (s_1 : s_2 \in \mathcal{A}) \qquad \dfrac{\Gamma \vdash A : s}{\Gamma, x : A \vdash x : A}\ \mathrm{start} \qquad \dfrac{\Gamma \vdash t : C \quad \Gamma \vdash A : s}{\Gamma, x : A \vdash t : C}\ \mathrm{weakening} $$
-$$ \dfrac{\Gamma \vdash A : s_1 \quad \Gamma, x : A \vdash B : s_2}{\Gamma \vdash \Pi x{:}A.B : s_3}\ \mathrm{product}\ ((s_1, s_2, s_3) \in \mathcal{R}) \qquad \dfrac{\Gamma, x : A \vdash b : B \quad \Gamma \vdash \Pi x{:}A.B : s}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \mathrm{abstraction} $$
+$$ \begin{gathered} \dfrac{\Gamma \vdash A : s_1 \quad \Gamma, x : A \vdash B : s_2}{\Gamma \vdash \Pi x{:}A.B : s_3}\ \mathrm{product}\ ((s_1, s_2, s_3) \in \mathcal{R}) \\[8pt] \dfrac{\Gamma, x : A \vdash b : B \quad \Gamma \vdash \Pi x{:}A.B : s}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \mathrm{abstraction} \end{gathered} $$
 $$ \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \mathrm{application} \qquad \dfrac{\Gamma \vdash t : A \quad \Gamma \vdash B : s \quad A =_\beta B}{\Gamma \vdash t : B}\ \mathrm{conversion} $$
 where $s, s_1, s_2, s_3 \in \mathcal{S}$, and in start and weakening the variable $x$ is not declared in $\Gamma$. A rule $(s_1, s_2)$ stands for $(s_1, s_2, s_2)$.
+:::
+
+::: lean def:dept-pts
 :::
 
 The conversion rule is the rule that @sec:dept-pi took for granted. The **λ-cube** is the family of the eight pure type systems with $\mathcal{S} = \{*, \square\}$, the axiom $* : \square$, the rule $(*, *)$, and any subset of $(\square, *)$, $(*, \square)$ and $(\square, \square)$. The rule $(*, *)$ forms the types $A \to B$ of the simply typed calculus, and $(\square, *)$ forms the types $\Pi X{:}*.A$ of System F. The rule $(*, \square)$ forms the kind $\mathrm{Nat} \to *$ of a family such as $\mathrm{Vec}$, and $(\square, \square)$ forms the kind $* \to *$ of the type operators. @fig:dept-cube draws the eight corners.
@@ -45,7 +48,10 @@ For part 3, induct on the derivation. In the case of application, with $C = B[x 
 For part 4, the Church-Rosser theorem (@thm:ulc-church-rosser) holds with the same proof, as $\Pi$ is one more binder. A reduction of $\Pi x{:}A.B$ stays inside $A$ and $B$, so the common reduct is $\Pi x{:}A_2.B_2$ with $A \twoheadrightarrow_\beta A_2$, $A' \twoheadrightarrow_\beta A_2$, $B \twoheadrightarrow_\beta B_2$ and $B' \twoheadrightarrow_\beta B_2$.
 :::
 
-::: theorem thm:dept-subject-reduction (Subject reduction)
+::: lean lem:dept-pts-basic
+:::
+
+::: theorem thm:dept-subject-reduction (Subject reduction) {lean="none: the proof needs the injectivity of Pi types, which needs the confluence of beta reduction, and the proof is long"}
 In every pure type system, if $\Gamma \vdash t : C$ and $t \to_\beta t'$, then $\Gamma \vdash t' : C$.
 :::
 
@@ -66,6 +72,9 @@ Part 1 holds since a derivation with $\mathcal{R}$ uses only rules of $\mathcal{
 Conversely, let $A : * \vdash \lambda B{:}*.\,\lambda x{:}B.x : C$. Generation gives a type $D$ of $\lambda x{:}B.x$ in $\Gamma = A : *, B : *$ with $A : * \vdash \Pi B{:}*.D : s$, and then $A : * \vdash * : s_1$, $\Gamma \vdash D : s_2$ and a rule $(s_1, s_2, s_3)$. Generation for $*$ gives $s_1 =_\beta \square$, so $s_1 = \square$, as distinct normal terms are not β-equal. Generation for the inner λ gives $D =_\beta B \to B$, and by Church-Rosser and subject reduction $\Gamma \vdash B \to B : s_2$. Both parts of $B \to B$ have the sort $*$, and the only rule of the cube that starts with $(*, *)$ is $(*, *, *)$, so $s_2 = *$. So the rule $(\square, *)$ is in the system.
 :::
 
+::: lean thm:dept-cube
+:::
+
 ::: algorithm alg:dept-pts (Type inference for a pure type system)
 Input: the sorts, axioms and rules of a system, a context, and a term $t$. Output: a type of $t$, or the first rule that fails.
 
@@ -74,6 +83,9 @@ Input: the sorts, axioms and rules of a system, a context, and a term $t$. Outpu
 3. If $t = \Pi x{:}A.B$, infer the sort $s_1$ of $A$ and, with $x : A$ added, the sort $s_2$ of $B$, each up to normalization. Return $s_3$ if $(s_1, s_2, s_3) \in \mathcal{R}$, or fail with "no rule".
 4. If $t = \lambda x{:}A.b$, add $x : A$, infer the type $B$ of $b$, check with step 3 that $\Pi x{:}A.B$ has a sort, and return $\Pi x{:}A.B$.
 5. If $t = f\,a$, normalize the type of $f$ to $\Pi x{:}A.B$, infer the type $A'$ of $a$, compare the normal forms of $A$ and $A'$, and return $B[x := a]$.
+:::
+
+::: lean alg:dept-pts
 :::
 
 The steps follow generation, and normalization uses the method of @sec:dept-checking. Step 3 in `pts.go` reads:
@@ -112,7 +124,7 @@ rule  (*,*) (□,*) (*,□) (□,□)
 
 In $\lambda{\to}$ the polymorphic identity fails at step 3 with `no rule (□, *)`.
 
-::: proposition prop:dept-system-f (System F is λ2)
+::: proposition prop:dept-system-f (System F is λ2) {lean="none: the translation needs one sequence of indices for the type variables and the term variables of System F, and the proof is long"}
 Translate the types and terms of System F (@def:sysf-typing) by $\forall X.A \mapsto \Pi X{:}*.A$, $A \to B \mapsto \Pi y{:}A.B$ with $y$ new, $\Lambda X.M \mapsto \lambda X{:}*.M$ and $M\,[A] \mapsto M\,A$, and write $M'$ for the translation of $M$. If $\Gamma \vdash M : A$ in System F, then $\Theta \vdash M' : A'$ in $\lambda 2$ for each context $\Theta$ that lists $\Gamma'$ and a declaration $X : *$ for each type variable free in $\Gamma$, $M$ or $A$, each before its first use.
 :::
 

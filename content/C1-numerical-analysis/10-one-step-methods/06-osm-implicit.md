@@ -14,6 +14,9 @@ $$ y_{n + 1} = y_n + \tfrac{1}{2} h \big( f(t_n, y_n) + f(t_{n + 1}, y_{n + 1}) 
 In both, $y_{n + 1}$ is defined as the solution of the equation.
 :::
 
+::: lean def:osm-implicit-euler
+:::
+
 The implicit Euler method is also called the backward Euler method. The trapezoidal method applies the [[trapezoidal-rule|trapezoidal rule]] to $\int_{t_n}^{t_{n + 1}} f(t, y(t)) \, dt$; Heun's method is the explicit method that replaces $y_{n + 1}$ on the right by an Euler step. Both methods are Runge-Kutta methods. The implicit Euler method has $s = 1$, $a_{11} = 1$, $b_1 = c_1 = 1$. The trapezoidal method has $c = (0, 1)$, $a_{21} = a_{22} = \frac{1}{2}$, $a_{11} = a_{12} = 0$ and $b = (\frac{1}{2}, \frac{1}{2})$.
 
 ::: proposition prop:osm-implicit-solvable (The implicit equation has a solution)
@@ -26,9 +29,12 @@ has exactly one solution $z \in \mathbb{R}^{n}$, and the fixed point iteration $
 The map $G(z) = y_n + h \theta f(t_{n + 1}, z) + g$ satisfies $\lvert G(z) - G(w) \rvert \le \theta h L \lvert z - w \rvert$. It is a [[contraction]] of $\mathbb{R}^{n}$, which is complete, so @prop:nle-contraction-rn gives the unique fixed point and the rate.
 :::
 
+::: lean prop:osm-implicit-solvable
+:::
+
 With $\theta = 1$ and $g = 0$ this is the implicit Euler step, and with $\theta = \frac{1}{2}$ and $g = \frac{1}{2} h f(t_n, y_n)$ it is the trapezoidal step.
 
-::: theorem thm:osm-trapezoid-order (Orders of the implicit methods)
+::: theorem thm:osm-trapezoid-order (Orders of the implicit methods) {lean="none: the proof needs Taylor's theorem with a remainder for the solution and the implicit equation of each step, and it is long"}
 Let $f$ satisfy @eq:osm-lipschitz, and let $hL \le \frac{1}{2}$. If the solution has a bounded second derivative, the implicit Euler method has order 1. If it has a bounded third derivative, the trapezoidal method has order 2.
 :::
 

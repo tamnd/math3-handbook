@@ -1,7 +1,7 @@
 ---
 title: Chứng minh đẳng thức bằng phép đếm
 source: content/D1-discrete-mathematics/03-binomial/02-identities-by-counting.md
-source_hash: "e107a29e"
+source_hash: "cf474488"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Vế phải đếm các tập con $(k+1)$ phần tử $S$ của $[n+1]$. Phân l
 $$ \binom{n+1}{k+1} = \sum_{m=k+1}^{n+1} \binom{m-1}{k} = \sum_{j=k}^{n} \binom{j}{k} . $$
 :::
 
+::: lean thm:hockey-stick
+:::
+
 Tên gọi này đến từ hình dạng của các số trong @fig:pascal-identities (b): một cán dài dọc theo một đường chéo và một lưỡi ngắn ở đầu cuối. Với $k = 1$, định lý nói rằng $1 + 2 + \dots + n = \binom{n+1}{2} = n(n+1)/2$, tổng của F1 Chương 7, với một chứng minh mới: một tập con 2 phần tử của $[n+1]$ có phần tử lớn nhất là $m$ thì có $m - 1$ lựa chọn cho phần tử nhỏ hơn. Ta gọi công thức của @thm:hockey-stick là **đẳng thức gậy khúc côn cầu**.
 
 ::: example ex:bin-cannonballs (Một đống đạn pháo)
@@ -59,6 +62,9 @@ $$ \sum_{j=0}^{k} \binom{m}{j} \binom{n}{k-j} = \binom{m+n}{k} . $$ {#eq:bin-van
 
 ::: proof
 Một câu lạc bộ có $m$ nữ và $n$ nam, tất cả $m + n$ thành viên, và vế phải đếm các ủy ban $k$ thành viên của câu lạc bộ. Phân loại các ủy ban theo số nữ $j$ trong ủy ban, từ 0 đến $k$. Một ủy ban có $j$ nữ gồm một tập con $j$ phần tử của nhóm nữ và một tập con $(k-j)$ phần tử của nhóm nam. Hai lựa chọn này độc lập với nhau, nên quy tắc nhân cho $\binom{m}{j}\binom{n}{k-j}$ ủy ban như thế. Quy tắc cộng cộng các lớp lại. Các số hạng có $j > m$ hoặc $k - j > n$ bằng 0, đúng như phải thế: không có ủy ban nào như vậy.
+:::
+
+::: lean thm:vandermonde
 :::
 
 @fig:vandermonde minh họa trường hợp 4 nữ, 3 nam và các ủy ban 3 người. Ta gọi @eq:bin-vandermonde là **đẳng thức Vandermonde**, và @exr:bin-vandermonde-two-ways chứng minh nó lần thứ hai bằng đại số.

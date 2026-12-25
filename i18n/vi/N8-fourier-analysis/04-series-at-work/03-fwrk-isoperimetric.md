@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức đẳng chu"
 source: content/N8-fourier-analysis/04-series-at-work/03-fwrk-isoperimetric.md
-source_hash: "2dbb2c6d"
+source_hash: "034ba519"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $z = x + iy$ thuộc lớp $C^1$ trên $\mathbb{R}$ với chu kỳ $2\pi$, v
 $$ \mathcal{A}(z) = \frac12 \int_{-\pi}^{\pi} \big( x(\theta) y'(\theta) - y(\theta) x'(\theta) \big) \, d\theta $$ {#eq:fwrk-signed-area}
 là diện tích có hướng của nó. Với một đường cong đóng đơn được chạy ngược chiều kim đồng hồ, định lý Green ở dạng @prop:area-line-integral nói rằng $\mathcal{A}(z)$ là diện tích của miền nằm bên trong đường cong.
 
-::: proposition prop:fwrk-area (Độ dài và diện tích qua các hệ số)
+::: proposition prop:fwrk-area (Độ dài và diện tích qua các hệ số) {lean="none: Mathlib has no area of a closed curve"}
 Cho $z$ thuộc lớp $C^1$ trên $\mathbb{R}$ với chu kỳ $2\pi$, và đặt $c_n = \hat z(n)$. Khi đó
 $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} |z'(\theta)|^2 \, d\theta = \sum_{n \in \mathbb{Z}} n^2 |c_n|^2 , \qquad \mathcal{A}(z) = \pi \sum_{n \in \mathbb{Z}} n |c_n|^2 . $$ {#eq:fwrk-area}
 :::
@@ -35,7 +35,7 @@ Các số hạng ứng với $n$ và $-n$ có một hình ảnh trực quan. C�
 
 Độ dài của một đường cong thuộc lớp $C^1$ là $L = \int |z'|$. Khi tốc độ $|z'|$ là hằng số, công thức thứ nhất của @eq:fwrk-area cho chính $L$, và đây là chỗ độ dài cung xuất hiện.
 
-::: theorem thm:fwrk-isoperimetric (Bất đẳng thức đẳng chu)
+::: theorem thm:fwrk-isoperimetric (Bất đẳng thức đẳng chu) {lean="none: Mathlib has no area enclosed by a simple closed curve and no isoperimetric inequality"}
 Cho $C$ là một đường cong đóng đơn, được tham số hóa bởi một ánh xạ tuần hoàn thuộc lớp $C^1$ trên $\mathbb{R}$ có vận tốc khác không. Gọi $L$ là độ dài của nó và $A$ là diện tích của miền nằm bên trong nó. Khi đó
 $$ 4\pi A \le L^2 , $$
 với dấu bằng đúng khi $C$ là một đường tròn.
@@ -64,7 +64,7 @@ Elip với các bán trục $2$ và $1$ cho thấy độ lớn của độ hụt
 5. trả về $L$, $A$ và tỉ số $4\pi A/L^2$
 :::
 
-Bước 4 là quy tắc hình thang cho $\int |z'|$, hội tụ nhanh vì $|z'|$ trơn và tuần hoàn khi $z'$ không triệt tiêu.
+Bước 4 là công thức hình thang cho $\int |z'|$, hội tụ nhanh vì $|z'|$ trơn và tuần hoàn khi $z'$ không triệt tiêu.
 
 ```go file=examples/N8/heat/heat.go region=area
 area = 0.0

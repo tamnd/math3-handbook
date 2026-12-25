@@ -8,6 +8,9 @@ In N2 a vector field on an open set $U$ of $\mathbb{R}^n$ is a map $U \to \mathb
 Let $M$ be a smooth manifold with the tangent bundle $\pi \colon TM \to M$. A **vector field on a manifold** $M$ is a map $X \colon M \to TM$ with $\pi \circ X = \mathrm{id}_M$. So $X$ assigns to each point $p$ a tangent vector $X_p \in T_pM$. It is a **smooth vector field** when $X$ is smooth as a map between the manifolds $M$ and $TM$. The smooth vector fields on $M$ form a vector space $\mathfrak{X}(M)$.
 :::
 
+::: lean def:vff-vector-field
+:::
+
 The sum and the multiples are taken at each point: $(X + Y)_p = X_p + Y_p$ and $(cX)_p = c X_p$. We may also multiply by a smooth function, $(fX)_p = f(p) X_p$. A point with $X_p = 0$ is a zero of $X$. A field without zeros is called nowhere zero.
 
 In a chart $(U, (x^i))$ each $X_p$ with $p \in U$ has components, by @eq:tgt-components:
@@ -26,7 +29,7 @@ On $S^1$, let $\partial_\theta|_p$ be the velocity at $0$ of the curve $t \mapst
 
 Many fields on manifolds in $\mathbb{R}^N$ come from fields of $\mathbb{R}^N$. Let $M \subseteq \mathbb{R}^N$ be an embedded submanifold (@def:sie-embedded-submanifold). By @prop:sie-tangent-subspace, each $T_pM$ is a subspace of $T_p\mathbb{R}^N = \mathbb{R}^N$, the space of the velocities of the curves in $M$ through $p$.
 
-::: proposition prop:vff-restriction (Restricting a field of the surrounding space)
+::: proposition prop:vff-restriction (Restricting a field of the surrounding space) {lean="none: this library has not stated it yet"}
 Let $M \subseteq \mathbb{R}^N$ be an embedded submanifold, and let $V \colon W \to \mathbb{R}^N$ be a smooth vector field on an open set $W \supseteq M$ with $V(p) \in T_pM$ for each $p \in M$. Then $p \mapsto V(p)$ is a smooth vector field on $M$.
 :::
 
@@ -48,7 +51,7 @@ Let $T^2$ be the torus of revolution @eq:smf-torus with the angle charts of @ex:
 
 The circle and the torus carry fields without zeros. So does every sphere of odd dimension.
 
-::: proposition prop:vff-odd-spheres (Odd spheres)
+::: proposition prop:vff-odd-spheres (Odd spheres) {lean="none: this library has not stated it yet"}
 On $S^{2n - 1} \subseteq \mathbb{R}^{2n}$ the field
 $$ X(x_1, x_2, \dots, x_{2n - 1}, x_{2n}) = (-x_2, x_1, \dots, -x_{2n}, x_{2n - 1}) $$ {#eq:vff-odd-field}
 is a smooth vector field with $\lVert X(p) \rVert = 1$ at each point. In particular it has no zero.
@@ -72,7 +75,7 @@ A tangent vector differentiates functions at one point. A field differentiates t
 $$ (Xf)(p) = X_p f . $$ {#eq:vff-xf}
 In a chart, @eq:vff-components and the definition of $\partial/\partial x^i$ give $Xf = \sum_i X^i \, \partial \hat{f}/\partial x^i$, where $\hat{f} = f \circ \varphi^{-1}$ and the partial derivatives are evaluated at $\varphi(p)$. On $S^2$, the rotation field of @ex:vff-sphere-rotation applied to $f(x, y, z) = x$ gives $Zf = -y$. As a point $(\cos\theta, \sin\theta)$ of the equator turns to $(\cos(\theta + t), \sin(\theta + t))$, its first coordinate has the derivative $-\sin\theta = -y$ at $t = 0$.
 
-::: proposition prop:vff-derivation (Fields are derivations)
+::: proposition prop:vff-derivation (Fields are derivations) {lean="none: this library has not stated it yet"}
 Let $X$ be a smooth vector field on $M$.
 
 1. For $f \in C^\infty(M)$, the function $Xf$ is smooth. The map $f \mapsto Xf$ is linear on $C^\infty(M)$ and obeys $X(fg) = f \, Xg + g \, Xf$.

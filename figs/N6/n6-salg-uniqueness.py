@@ -25,15 +25,15 @@ assert F(-30) < 1e-9 and abs(F(30) - 1) < 1e-9 and F(0.5) - F(0.5 - 1e-9) > 0.19
 A_, B_ = -0.8, 1.2
 RISE = F(B_) - F(A_)
 assert 0.75 < RISE < 0.9
-ALT = ("Left: three arrows pointing to the left, ending at x1, x2 and x3, the half-lines. Right: the graph of an "
-       "increasing function from 0 to 1 with a jump at 0.5; a bracket at the right shows the rise of the graph from "
-       "a to b, the measure of the interval (a, b].")
+ALT = ("(a) Three arrows pointing left from dots x1, x2, x3, each longer than the one above. (b) The graph of F: it "
+       "rises smoothly from 0, jumps from an open circle to a filled dot just right of the vertical axis, then "
+       "levels off near 1. A brace between its heights at a and b reads mu((a, b]) = F(b) minus F(a).")
 
 
-OPTS = dict(size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=(0.8, 1.2), alt=ALT)
+OPTS = dict(size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=(0.8, 1.2))
 
 
-@figure("n6-salg-uniqueness", **OPTS)
+@figure("n6-salg-uniqueness", alt=ALT, **OPTS)
 def uniqueness(a, b):
     for i, x in enumerate([-0.6, 0.4, 1.3]):
         y = 0.35 * (2 - i)

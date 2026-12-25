@@ -1,20 +1,23 @@
 ---
-title: Phân thớ chính tắc
+title: Phân thớ tự nhiên
 source: content/G4-manifolds/06-vector-bundles/06-vbd-tautological.md
-source_hash: "2ec06aa0"
+source_hash: "f2ef30aa"
 translator: agent
 reviewed_by: ""
 ---
 
-Một điểm của $\mathbb{R}P^n$ là một đường thẳng qua gốc tọa độ của $\mathbb{R}^{n+1}$. Vậy mỗi điểm của $\mathbb{R}P^n$ mang theo một đường thẳng, đó là chính điểm ấy khi được xem như một không gian con. Các đường thẳng này tạo thành một phân thớ đường thẳng trên $\mathbb{R}P^n$, và dải Möbius là trường hợp đầu tiên của nó.
+Một điểm của $\mathbb{R}P^n$ là một đường thẳng qua gốc tọa độ của $\mathbb{R}^{n+1}$. Vậy mỗi điểm của $\mathbb{R}P^n$ mang theo một đường thẳng, đó là chính điểm ấy khi được xem như một không gian con. Các đường thẳng này tạo thành một phân thớ đường trên $\mathbb{R}P^n$, và dải Möbius là trường hợp đầu tiên của nó.
 
-::: definition def:vbd-tautological (Phân thớ chính tắc)
-**Phân thớ chính tắc** trên $\mathbb{R}P^n$ là
+::: definition def:vbd-tautological (Phân thớ tự nhiên)
+**Phân thớ tự nhiên** trên $\mathbb{R}P^n$ là
 $$ \gamma^1_n = \{ ([\mathbf{x}], \mathbf{v}) \in \mathbb{R}P^n \times \mathbb{R}^{n+1} : \mathbf{v} \in \mathbb{R}\mathbf{x} \} , \qquad ([\mathbf{x}], \mathbf{v}) \mapsto [\mathbf{x}] . $$ {#eq:vbd-tautological}
-Thớ phía trên $[\mathbf{x}]$ chính là đường thẳng $\mathbb{R}\mathbf{x}$. Tổng quát hơn, phân thớ chính tắc $\gamma^k(\mathbb{R}^n)$ trên đa tạp Grassmann $\mathrm{Gr}(k, \mathbb{R}^n)$ của @def:smf-grassmannian có thớ $S$ phía trên điểm $S$.
+Thớ phía trên $[\mathbf{x}]$ chính là đường thẳng $\mathbb{R}\mathbf{x}$. Tổng quát hơn, phân thớ tự nhiên $\gamma^k(\mathbb{R}^n)$ trên đa tạp Grassmann $\mathrm{Gr}(k, \mathbb{R}^n)$ của @def:smf-grassmannian có thớ $S$ phía trên điểm $S$.
 :::
 
-Phân thớ $\gamma^1_n$ là một phân thớ đường thẳng con của tích $\mathbb{R}P^n \times \mathbb{R}^{n+1}$. Trên bản đồ afin $U_i = \{ x^i \ne 0 \}$ của @eq:smf-affine-chart, lát cắt
+::: lean def:vbd-tautological
+:::
+
+Phân thớ $\gamma^1_n$ là một phân thớ đường con của tích $\mathbb{R}P^n \times \mathbb{R}^{n+1}$. Trên bản đồ afin $U_i = \{ x^i \ne 0 \}$ của @eq:smf-affine-chart, lát cắt
 $$ s_i[\mathbf{x}] = \Big( [\mathbf{x}], \ \frac{\mathbf{x}}{x^i} \Big) $$
 không phụ thuộc vào cách chọn $\mathbf{x}$ trên đường thẳng, và nó sinh ra thớ. Trong bản đồ, $\mathbf{x}/x^i$ là vectơ $\mathbf{v}$ của @thm:smf-projective, có phần tử $1$ tại vị trí $i$ và các tọa độ bản đồ ở các vị trí còn lại, nên $s_i$ trơn. Theo @thm:vbd-frame-trivial, lát cắt này cho tầm thường hóa địa phương $\Phi_i([\mathbf{x}], \mathbf{v}) = ([\mathbf{x}], v^i)$ trên $U_i$, vì $\mathbf{v} = v^i \, \mathbf{x}/x^i$. Từ đó suy ra các hàm chuyển: nếu $\mathbf{v} = c\,\mathbf{x}/x^j$ thì $v^i = c\,x^i/x^j$. Vậy
 $$ g_{ij}[\mathbf{x}] = \frac{x^i}{x^j} , \qquad [\mathbf{x}] \in U_i \cap U_j . $$ {#eq:vbd-tautological-transition}
@@ -24,7 +27,7 @@ Thương này không phụ thuộc vào cách chọn $\mathbf{x}$, và nó khôn
 
 Không gian $\mathbb{R}P^1$ là một đường tròn. Ánh xạ $h(\cos t, \sin t) = [\cos\tfrac{t}{2} : \sin\tfrac{t}{2}]$ là một vi phôi $S^1 \to \mathbb{R}P^1$: khi $t$ thay đổi một lượng $2\pi$, vectơ $(\cos\tfrac{t}{2}, \sin\tfrac{t}{2})$ đổi thành vectơ đối của nó, và vectơ đối này cho cùng một đường thẳng. Khi điểm đi một vòng quanh $S^1$, đường thẳng quay được nửa vòng. Thớ của $\gamma^1_1$ quay theo, nên nó trở về trong trạng thái bị lật ngược, như trong dải Möbius.
 
-::: proposition prop:vbd-tautological-mobius (Phân thớ chính tắc trên đường thẳng xạ ảnh)
+::: proposition prop:vbd-tautological-mobius (Phân thớ tự nhiên trên đường thẳng xạ ảnh) {lean="none: phát biểu dùng cấu trúc trơn của đường thẳng xạ ảnh, mà thư viện này chưa định nghĩa"}
 Ánh xạ
 $$ [t, v] \mapsto \Big( \big[ \cos\tfrac{t}{2} : \sin\tfrac{t}{2} \big], \ v \big( \cos\tfrac{t}{2}, \sin\tfrac{t}{2} \big) \Big) $$ {#eq:vbd-tautological-mobius}
 là một đẳng cấu phân thớ từ dải Möbius $E_1$ lên $\gamma^1_1$ trên vi phôi $h$. Vậy $\gamma^1_1$ là một dải Möbius.
@@ -42,19 +45,19 @@ là một đẳng cấu phân thớ từ dải Möbius $E_1$ lên $\gamma^1_1$ t
 
 ## Lát cắt nào cũng có không điểm
 
-::: proposition prop:vbd-tautological-nontrivial (Phân thớ chính tắc không tầm thường)
+::: proposition prop:vbd-tautological-nontrivial (Phân thớ tự nhiên không tầm thường) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với $n \ge 1$, mỗi lát cắt liên tục của $\gamma^1_n$ đều có một không điểm. Vậy $\gamma^1_n$ không tầm thường.
 :::
 
 ::: proof
-Cho $s$ là một lát cắt liên tục, và viết $s[\mathbf{x}] = ([\mathbf{x}], \lambda(\mathbf{x})\,\mathbf{x})$ với $\mathbf{x} \in S^n$. Khi đó $\lambda(\mathbf{x}) = \langle s[\mathbf{x}], \mathbf{x} \rangle$, với thành phần thứ hai của $s$, nên $\lambda$ là một hàm liên tục trên $S^n$. Hai điểm $\mathbf{x}$ và $-\mathbf{x}$ cho cùng một đường thẳng, nên $\lambda(-\mathbf{x})(-\mathbf{x}) = \lambda(\mathbf{x})\,\mathbf{x}$, và $\lambda(-\mathbf{x}) = -\lambda(\mathbf{x})$. Nối $\mathbf{x}$ với $-\mathbf{x}$ bằng một đường đi trong $S^n$, tập này liên thông khi $n \ge 1$. Dọc theo đường đi, $\lambda$ đi từ $\lambda(\mathbf{x})$ đến $-\lambda(\mathbf{x})$, nên nó bằng $0$ tại một điểm nào đó, theo định lý giá trị trung gian. Tại điểm đó $s$ bằng không. Theo @thm:vbd-frame-trivial, một phân thớ đường thẳng tầm thường có một lát cắt không có không điểm.
+Cho $s$ là một lát cắt liên tục, và viết $s[\mathbf{x}] = ([\mathbf{x}], \lambda(\mathbf{x})\,\mathbf{x})$ với $\mathbf{x} \in S^n$. Khi đó $\lambda(\mathbf{x}) = \langle s[\mathbf{x}], \mathbf{x} \rangle$, với thành phần thứ hai của $s$, nên $\lambda$ là một hàm liên tục trên $S^n$. Hai điểm $\mathbf{x}$ và $-\mathbf{x}$ cho cùng một đường thẳng, nên $\lambda(-\mathbf{x})(-\mathbf{x}) = \lambda(\mathbf{x})\,\mathbf{x}$, và $\lambda(-\mathbf{x}) = -\lambda(\mathbf{x})$. Nối $\mathbf{x}$ với $-\mathbf{x}$ bằng một đường đi trong $S^n$, tập này liên thông khi $n \ge 1$. Dọc theo đường đi, $\lambda$ đi từ $\lambda(\mathbf{x})$ đến $-\lambda(\mathbf{x})$, nên nó bằng $0$ tại một điểm nào đó, theo định lý giá trị trung gian. Tại điểm đó $s$ bằng không. Theo @thm:vbd-frame-trivial, một phân thớ đường tầm thường có một lát cắt không có không điểm.
 :::
 
 ## Đa tạp Grassmann
 
 Phân thớ $\gamma^k(\mathbb{R}^n)$ trên $\mathrm{Gr}(k, \mathbb{R}^n)$ là một phân thớ con của $\mathrm{Gr}(k, \mathbb{R}^n) \times \mathbb{R}^n$ có hạng $k$. Trên bản đồ $U_Q$ của một phân tách $\mathbb{R}^n = P \oplus Q$, một không gian con $S$ là đồ thị của một ánh xạ tuyến tính $A \colon P \to Q$, theo @eq:smf-grassmann-graph. Với một cơ sở $\mathbf{e}_1, \dots, \mathbf{e}_k$ của $P$, các vectơ $s_i(S) = \mathbf{e}_i + A\mathbf{e}_i$ là một cơ sở của $S$, và chúng trơn theo $S$, vì các phần tử của $A$ là các tọa độ bản đồ. Vậy $s_1, \dots, s_k$ là một khung địa phương của $\gamma^k(\mathbb{R}^n)$ trên $U_Q$. Các phần bù trực giao $S^\perp$ tạo thành một phân thớ con thứ hai, có hạng $n - k$, và $\gamma^k(\mathbb{R}^n) \oplus (\gamma^k(\mathbb{R}^n))^\perp$ là phân thớ tầm thường $\mathrm{Gr}(k, \mathbb{R}^n) \times \mathbb{R}^n$, như với $TM$ và $NM$ trong @prop:vbd-normal-subbundle.
 
-Các phân thớ chính tắc là phổ dụng theo nghĩa sau. Cho $M \subseteq \mathbb{R}^n$ là một đa tạp con nhúng có số chiều $k$. Ánh xạ Gauss $G \colon M \to \mathrm{Gr}(k, \mathbb{R}^n)$, $G(p) = T_pM$, là trơn, và $G^*\gamma^k(\mathbb{R}^n) \cong TM$, vì cả hai đều có thớ $T_pM$ tại $p$. Tương tự, $G^*(\gamma^k(\mathbb{R}^n))^\perp \cong NM$. Mỗi phân thớ vectơ trên một đa tạp compact là kéo lùi của một $\gamma^k(\mathbb{R}^n)$ nào đó, với $n$ lớn, bởi một ánh xạ duy nhất sai khác đồng luân khi $n$ đủ lớn. Đây là khởi đầu của lý thuyết các lớp đặc trưng, trong [@milnorstasheff1974].
+Các phân thớ tự nhiên là phổ dụng theo nghĩa sau. Cho $M \subseteq \mathbb{R}^n$ là một đa tạp con nhúng có số chiều $k$. Ánh xạ Gauss $G \colon M \to \mathrm{Gr}(k, \mathbb{R}^n)$, $G(p) = T_pM$, là trơn, và $G^*\gamma^k(\mathbb{R}^n) \cong TM$, vì cả hai đều có thớ $T_pM$ tại $p$. Tương tự, $G^*(\gamma^k(\mathbb{R}^n))^\perp \cong NM$. Mỗi phân thớ vectơ trên một đa tạp compact là kéo lùi của một $\gamma^k(\mathbb{R}^n)$ nào đó, với $n$ lớn, bởi một ánh xạ duy nhất sai khác đồng luân khi $n$ đủ lớn. Đây là khởi đầu của lý thuyết các lớp đặc trưng, trong [@milnorstasheff1974].
 
 ::: check chk:vbd-tautological
 1. Cho biết hàm chuyển $g_{12}$ của $\gamma^1_2$, như trong @eq:vbd-tautological-transition, tại điểm $[1 : -2 : 3]$.

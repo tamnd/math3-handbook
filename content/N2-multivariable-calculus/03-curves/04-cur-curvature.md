@@ -26,7 +26,7 @@ Two unit speed parametrizations differ by $s \mapsto \pm s + c$, so they have th
 
 The arc length parameter is rarely explicit (@pit:cur-arc-length-explicit), so we need the curvature in terms of the given parameter. In $\mathbb{R}^3$ the cross product gives a formula, and a plane curve is a space curve with third coordinate 0.
 
-::: proposition prop:curvature-plane-formula (Curvature from any parameter)
+::: proposition prop:curvature-plane-formula (Curvature from any parameter) {lean="none: the proof needs the reparametrization by arc length, which this library has not stated yet"}
 Let $\boldsymbol{\gamma}$ be a regular curve of class $C^2$ in $\mathbb{R}^3$. Its curvature is
 $$ \kappa = \frac{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert}{\lVert \boldsymbol{\gamma}' \rVert^3} . $$ {#eq:cur-curvature-space}
 For a plane curve $\boldsymbol{\gamma}(t) = (x(t), y(t))$ this is
@@ -68,6 +68,9 @@ The circle that fits a curve best at a point has the same tangent and the same c
 
 ::: definition def:osculating-circle (Osculating circle)
 Let $\boldsymbol{\gamma}$ be a regular curve of class $C^2$ in the plane with curvature $\kappa(t) > 0$. Let $\mathbf{N}(t) = \mathbf{T}'/\kappa$ be the unit vector in the direction of $\mathbf{T}'$, the derivative taken with respect to arc length. The **osculating circle** of $\boldsymbol{\gamma}$ at $t$ is the circle with the radius $\rho = 1/\kappa(t)$ and the centre $\boldsymbol{\gamma}(t) + \rho \, \mathbf{N}(t)$.
+:::
+
+::: lean def:osculating-circle
 :::
 
 The number $\rho = 1/\kappa$ is the [radius of curvature]{.idx}, and the centre of the osculating circle is the [centre of curvature]{.idx}. The name comes from the Latin osculari, to kiss. The circle passes through $\boldsymbol{\gamma}(t)$, its tangent there is the tangent of the curve, and its curvature $1/\rho$ equals the curvature of the curve. @exr:cur-osculating-contact shows that no other circle agrees with the curve so closely. At a distance $h$ along the curve, the distance from the curve to the circle is at most of order $h^3$. For each other circle tangent to the curve it is of order $h^2$.

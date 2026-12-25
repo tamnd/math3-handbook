@@ -1,0 +1,12 @@
+key: fefferman1973
+type: article
+authors: [Charles Fefferman]
+title: Pointwise convergence of Fourier series
+journal: Annals of Mathematics. Second Series
+volume: 98
+number: 3
+year: 1973
+pages: 551-571
+doi: 10.2307/1970917
+open: false
+note: Gives a second proof of the theorem of Carleson, by a decomposition of the operator of the maximal partial sums. An erratum is in volume 146 (1997), page 239.

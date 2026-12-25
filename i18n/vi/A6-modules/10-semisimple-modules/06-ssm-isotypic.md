@@ -1,7 +1,7 @@
 ---
 title: Thành phần đẳng hình và đế
 source: content/A6-modules/10-semisimple-modules/06-ssm-isotypic.md
-source_hash: "00eecf73"
+source_hash: "ab78c59a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một môđun nửa đơn có thể là tổng trực tiếp của các môđun 
 Cho $M$ là một $R$-môđun trái và $S$ là một $R$-môđun trái đơn. **Thành phần đẳng hình** $M_S$ của $M$ thuộc loại $S$ là tổng của mọi môđun con của $M$ đẳng cấu với $S$.
 :::
 
+::: lean def:ssm-isotypic
+:::
+
 ::: proposition prop:ssm-isotypic (Phân tích đẳng hình)
 Cho $M = \bigoplus_{i \in I} S_i$ với các môđun con đơn $S_i$, và cho $S$ là môđun đơn. Khi đó
 $$ M_S = \bigoplus_{i \,:\, S_i \cong S} S_i , $$ {#eq:ssm-isotypic}
@@ -24,11 +27,14 @@ và $M = \bigoplus_S M_S$, với một $S$ lấy từ mỗi lớp đẳng cấu.
 Cho $T \subseteq M$ là một môđun con với $T \cong S$, và cho $\pi_i : M \to S_i$ là các phép chiếu của tổng trực tiếp. Theo @thm:ssm-schur, thu hẹp của $\pi_i$ lên $T$ bằng $0$ trừ khi $S_i \cong T \cong S$. Mỗi $t \in T$ là tổng các thành phần $\pi_i(t)$ của nó, nên $T \subseteq \bigoplus_{S_i \cong S} S_i$. Điều này cho một chiều bao hàm của @eq:ssm-isotypic, và chiều còn lại là hiển nhiên. Mỗi $S_i$ nằm trong đúng một $M_S$, nên $M = \bigoplus_S M_S$.
 :::
 
+::: lean prop:ssm-isotypic
+:::
+
 Vậy các thành phần đẳng hình không phụ thuộc vào cách phân tích. Khi $M$ là một tổng trực tiếp hữu hạn, số $n_S$ các chỉ số $i$ với $S_i \cong S$ cũng không phụ thuộc vào cách phân tích. Một tổng trực tiếp $S_1 \oplus \dots \oplus S_r$ của các môđun đơn có dãy hợp thành $S_1 \oplus \dots \oplus S_r \supset S_2 \oplus \dots \oplus S_r \supset \dots \supset 0$, với các thương $S_1, \dots, S_r$. Theo định lý Jordan-Hölder (@thm:flen-jordan-holder), $n_S$ là số nhân tử hợp thành của $M$ đẳng cấu với $S$. Đó là *bội* của $S$ trong $M$, và $M_S \cong S^{n_S}$.
 
 Bội có thể tìm được mà không cần một cách phân tích. Đặt $D = \operatorname{End}_R(S)$. Các ánh xạ $S \to M$ tạo thành một không gian vectơ phải $\operatorname{Hom}_R(S, M)$ trên $D$, với $\varphi \cdot d = \varphi \circ d$.
 
-::: proposition prop:ssm-multiplicity (Bội như một số chiều)
+::: proposition prop:ssm-multiplicity (Bội như một số chiều) {lean="none: chứng minh cần Hom từ một tổng trực tiếp và bổ đề Schur trên một vành chia, một lập luận dài mà Lean chưa có"}
 Cho $M = S_1 \oplus \dots \oplus S_r$ với các $S_i$ đơn, và $S$ đơn với $D = \operatorname{End}_R(S)$. Khi đó $n_S = \dim_D \operatorname{Hom}_R(S, M)$.
 :::
 
@@ -55,6 +61,9 @@ nên phép hợp thành chính là tích ma trận. Vậy $f \mapsto (f_{ab})$ l
 Theo @thm:ssm-schur, $f_{ab} = 0$ khi $T_a$ và $T_b$ là bản sao của các $S_i$ khác nhau. Vậy ma trận có các khối chéo, mỗi $i$ một khối, như trong @fig:ssm-isotypic. Khối của $S_i$ là một ma trận $n_i \times n_i$ với các phần tử trong $\operatorname{Hom}_R(S_i, S_i) = D_i$, và tích các khối là tích ma trận trên $D_i$. Điều này cho @eq:ssm-end-isotypic.
 :::
 
+::: lean thm:ssm-end-isotypic
+:::
+
 ::: figure fig:ssm-isotypic {fig=a6-ssm-isotypic width=0.85}
 Môđun $M = S_1^2 \oplus S_2$, với $S_1 \not\cong S_2$, và ma trận của một tự đồng cấu. Các phần tử giữa hai bản sao của $S_1$ nằm trong $D_1 = \operatorname{End}(S_1)$, phần tử của $S_2$ nằm trong $D_2$, và các phần tử giữa $S_1$ và $S_2$ bằng $0$ theo bổ đề Schur. Vậy $\operatorname{End}(M) \cong M_2(D_1) \times D_2$.
 :::
@@ -69,10 +78,13 @@ Một môđun không nửa đơn vẫn có một môđun con nửa đơn lớn n
 **Đế** $\operatorname{soc}(M)$ của một $R$-môđun trái $M$ là tổng của mọi môđun con đơn của $M$, và bằng $0$ khi không có môđun con đơn nào.
 :::
 
+::: lean def:ssm-socle
+:::
+
 Đế là nửa đơn theo chính định nghĩa của nó, và mọi môđun con nửa đơn đều nằm trong nó. Vậy $M$ nửa đơn khi và chỉ khi $\operatorname{soc}(M) = M$. Một ánh xạ $R$-tuyến tính $f : M \to N$ biến mỗi môđun con đơn thành $0$ hoặc thành một môđun con đơn, nên $f(\operatorname{soc} M) \subseteq \operatorname{soc} N$.
 
-::: proposition prop:ssm-socle-zn (Đế của một nhóm cyclic)
-Cho $n \geq 2$, và cho $r$ là tích các số nguyên tố phân biệt chia hết $n$. Khi đó $\operatorname{soc}(\mathbb{Z}/n)$ là nhóm con sinh bởi $n/r$, và nó là nhóm cyclic cấp $r$. Vậy $\mathbb{Z}/n$ nửa đơn khi và chỉ khi $n$ không có nhân tử bình phương. Tương tự, với một trường $k$ và $f \in k[x]$ khác hằng, $\operatorname{soc}(k[x]/(f)) = (f/r)/(f)$, trong đó $r$ là tích các nhân tử bất khả quy monic phân biệt của $f$.
+::: proposition prop:ssm-socle-zn (Đế của một nhóm cyclic) {lean="none: chứng minh cần các nhóm con đơn của một nhóm cyclic hữu hạn, một lập luận dài mà Lean chưa có"}
+Cho $n \geq 2$, và cho $r$ là tích các số nguyên tố phân biệt chia hết $n$. Khi đó $\operatorname{soc}(\mathbb{Z}/n)$ là nhóm con sinh bởi $n/r$, và nó là nhóm cyclic cấp $r$. Vậy $\mathbb{Z}/n$ nửa đơn khi và chỉ khi $n$ không có ước chính phương. Tương tự, với một trường $k$ và $f \in k[x]$ khác hằng, $\operatorname{soc}(k[x]/(f)) = (f/r)/(f)$, trong đó $r$ là tích các nhân tử bất khả quy monic phân biệt của $f$.
 :::
 
 ::: proof

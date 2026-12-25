@@ -1,7 +1,7 @@
 ---
 title: Tô màu đỉnh và sắc số
 source: content/D1-discrete-mathematics/13-colorings-planar/01-vertex-colorings.md
-source_hash: "5e78d419"
+source_hash: "4bd9622c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Hãy lập một đồ thị với một đỉnh cho mỗi kỳ thi và một c�
 Cho $G$ là một đồ thị với tập đỉnh $V$, và cho $k \ge 1$ là một số nguyên. Một **cách tô màu** $G$ bằng $k$ màu, hay một cách tô $k$ màu, là một hàm $c \colon V \to \{1, \dots, k\}$ sao cho $c(u) \ne c(v)$ với mỗi cạnh $uv$ của $G$. Đồ thị $G$ là tô được bằng $k$ màu nếu nó có một cách tô $k$ màu. Với mỗi màu $i$, tập $c^{-1}(i)$ các đỉnh có màu $i$ là một lớp màu.
 :::
 
+::: lean def:coloring
+:::
+
 Một số sách gọi các cách tô màu của ta là các cách tô màu đúng và coi mọi hàm $V \to \{1, \dots, k\}$ là một cách tô màu. Một cách tô $k$ màu không cần dùng hết $k$ màu, nên một đồ thị tô được bằng $k$ màu cũng tô được bằng $(k+1)$ màu.
 
 Một đồ thị có $n$ đỉnh tô được bằng $n$ màu, vì ta có thể cho mỗi đỉnh một màu riêng. Vậy số $k$ nhỏ nhất trong định nghĩa sau tồn tại.
 
 ::: definition def:chromatic-number (Sắc số)
 **Sắc số** $\chi(G)$ của một đồ thị $G$ có ít nhất một đỉnh là số $k$ nhỏ nhất sao cho $G$ tô được bằng $k$ màu.
+:::
+
+::: lean def:chromatic-number
 :::
 
 Để chứng minh $\chi(G) = k$ bạn đưa ra một cách tô bằng $k$ màu, điều này cho thấy $\chi(G) \le k$, và bạn chứng minh rằng không có cách tô nào bằng $k - 1$ màu, điều này cho thấy $\chi(G) \ge k$.
@@ -41,6 +47,9 @@ Một đồ thị có $n$ đỉnh tô được bằng $n$ màu, vì ta có thể
 
 ::: definition def:col-clique-independent (Clique và tập độc lập)
 Cho $G$ là một đồ thị. Một tập $S$ các đỉnh là một **clique** nếu hai đỉnh bất kỳ của $S$ được nối bởi một cạnh. Nó là một **tập độc lập** nếu không có hai đỉnh nào của $S$ được nối bởi một cạnh. **Số clique** $\omega(G)$ là cỡ lớn nhất của một clique, và **số độc lập** $\alpha(G)$ là cỡ lớn nhất của một tập độc lập.
+:::
+
+::: lean def:col-clique-independent
 :::
 
 Mỗi lớp màu của một cách tô màu là một tập độc lập, vì một cạnh bên trong một lớp sẽ có hai đầu mút cùng màu. Vậy một cách tô bằng $k$ màu chính là một phân hoạch tập đỉnh thành $k$ tập độc lập, trong đó ta cho phép các phần rỗng.

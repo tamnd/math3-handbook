@@ -1,7 +1,7 @@
 ---
 title: "Phép co giãn đa chiều cổ điển"
 source: content/C5-data-analysis/03-pca/06-eym-mds.md
-source_hash: "934a9231"
+source_hash: "fcfde2fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $D$ là một ma trận đối xứng $n \times n$ có đường chéo bằn
 
 ::: definition def:eym-double-centring (Quy tâm kép)
 Phép **quy tâm kép** của một ma trận đối xứng $n \times n$ $D$ là ma trận $B = -\frac12 J D J$.
+:::
+
+::: lean def:eym-double-centring
 :::
 
 Cho $r_i = \frac1n \sum_l d_{il}$ là các trung bình hàng của $D$ và $m = \frac{1}{n^2} \sum_{i, l} d_{il}$ là trung bình của nó. Nhân khai triển $J D J$ cho
@@ -32,6 +35,9 @@ $$ \lVert y_i - y_j \rVert^2 = b_{ii} + b_{jj} - 2 b_{ij} = -\tfrac12 \bigl( (-2
 Vậy các hàng của $Y$ là các điểm trong $\mathbb{R}^r$ có bình phương khoảng cách là $D$.
 :::
 
+::: lean thm:eym-torgerson
+:::
+
 W. Torgerson đưa ra phương pháp này năm 1952 [@torgerson1952]. Tiêu chuẩn thì cũ hơn: I. Schoenberg chứng minh nó năm 1935 [@schoenberg1935], và G. Young cùng A. Householder phát biểu nó với $B$ năm 1938 [@younghouseholder1938]. Định lý cho một phép thử dễ chạy. Tính các trị riêng của $B$, và tìm xem có trị riêng âm nào không.
 
 ## Phép nhúng tốt nhất
@@ -43,9 +49,12 @@ Cho $D$ là một ma trận đối xứng $n \times n$ có đường chéo bằn
 $$ Y_k = Q_k \Lambda_k^{1/2} \in \mathbb{R}^{n \times k} . $$ {#eq:eym-mds}
 :::
 
+::: lean def:eym-classical-mds
+:::
+
 Phương pháp này cũng được gọi là co giãn cổ điển hay MDS cổ điển. Tính tối ưu của nó là một trường hợp của @thm:eym-mirsky-approximation cho ma trận $B$.
 
-::: theorem thm:eym-mds-optimal (Co giãn cổ điển là tối ưu)
+::: theorem thm:eym-mds-optimal (Co giãn cổ điển là tối ưu) {lean="none: Mathlib không có định lý Eckart-Young cho xấp xỉ hạng thấp tốt nhất theo chuẩn Frobenius, điều mà co giãn cổ điển dựa vào"}
 Trong bối cảnh của @def:eym-classical-mds, trong mọi ma trận đối xứng nửa xác định dương $n \times n$ $G$ có hạng không vượt quá $k$, ma trận $G = Y_k Y_k^{\mathsf T}$ làm cho $\lVert B - G \rVert_F$ nhỏ nhất, và
 $$ \min_G \lVert B - G \rVert_F^2 = \sum_{j > k} \lambda_j^2 . $$ {#eq:eym-mds-optimal}
 Nếu $D$ chứa bình phương khoảng cách giữa các hàng của một ma trận dữ liệu $X$, thì $B = X_c X_c^{\mathsf T}$, và $Y_k$ cho các điểm thành phần chính $U_k \Sigma_k = X_c V_k$. Nếu $\sigma_1 > \dots > \sigma_k > \sigma_{k+1}$, hai thứ này trùng nhau sai khác dấu của các cột.

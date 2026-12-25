@@ -62,7 +62,7 @@ In [[scientific-notation|scientific notation]], $4000 = 4 \cdot 10^3$ has the ex
 ::: example ex:lsc-heartbeats (An estimate of heartbeats)
 A heart beats about 70 times a minute. About how many times does it beat in a life of 80 years?
 
-We multiply: $70 \cdot 60 \cdot 24 \cdot 365 \cdot 80 \approx 2.9 \cdot 10^9$. Since $\log(2.9 \cdot 10^9) \approx 9.47$, the order of magnitude is 9. A life of 60 or 95 years moves the logarithm by less than 0.1, so the order of magnitude 9 is a safe answer.
+We multiply: $70 \cdot 60 \cdot 24 \cdot 365 \cdot 80 \approx 2.9 \cdot 10^9$. Since $\log(2.9 \cdot 10^9) \approx 9.47$, the order of magnitude is 9. A life of 60 years gives the logarithm $9.34$ and the same order. But $9.47$ is close to the cut at $9.5$: a life of 95 years gives $9.54$, and its order of magnitude is 10. All three counts lie between 2 and 4 billion, so near a cut the number itself says more than its order.
 :::
 
 ## The middle of a logarithmic scale

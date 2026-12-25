@@ -54,6 +54,9 @@ Let $A = \begin{bmatrix} 1 & 1 & 0 & 0 \\ -1 & 3 & 0 & 0 \\ 0 & 0 & 2 & 0 \\ 1 &
 In Lean with Mathlib, the Cayley-Hamilton theorem for a square matrix $M$ over a commutative ring is `Matrix.aeval_self_charpoly M`, which says that `aeval M M.charpoly = 0`. Use it to show that each $2 \times 2$ matrix $A$ over $\mathbb{Q}$ satisfies $A^2 - (\operatorname{tr} A) A + (\det A) I = 0$. The lemma `Matrix.charpoly_fin_two` gives the characteristic polynomial of a $2 \times 2$ matrix.
 :::
 
+::: lean exr:minp-lean
+:::
+
 ::: exercise exr:minp-derivative {level=2}
 1. Find the minimal polynomial of the derivative $D$ on $\mathcal{P}_n$ over $\mathbb{R}$, and of the map $p(x) \mapsto p(x + 1)$ on $\mathcal{P}_n$.
 2. Over $\mathbb{F}_p$, find the minimal polynomial of $D$ on $\mathcal{P}_n$ for $n \geq p$. Note that $D x^p = 0$.

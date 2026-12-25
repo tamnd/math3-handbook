@@ -1,7 +1,7 @@
 ---
 title: 'Liên kết: phép dịch trên không gian Hardy'
 source: content/N7-functional-analysis/08-spectrum/07-sptr-link-n5.md
-source_hash: "b879ea19"
+source_hash: "e2bc63e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cùng vectơ đó cho các giá trị của hàm. Đặt $k_w = (1, \overline{w}
 
 Một không gian con đóng $E$ với $S(E) \subseteq E$ được gọi là bất biến đối với $S$. Beurling đã mô tả tất cả các không gian con đó [@beurling1949]. Ta phát biểu định lý của ông mà không chứng minh. Một hàm chỉnh hình bị chặn $u$ trên $\mathbb{D}$ được gọi là hàm trong nếu $|u| \le 1$ và các giới hạn theo bán kính của $u$ có môđun $1$ tại hầu hết mọi điểm của đường tròn.
 
-::: theorem thm:sptr-beurling (Định lý Beurling)
+::: theorem thm:sptr-beurling (Định lý Beurling) {lean="none: Mathlib has no Hardy space and no inner functions, and the book states the theorem without a proof"}
 Cho $E \ne \{0\}$ là một không gian con đóng của $H^2$ với $S(E) \subseteq E$. Khi đó $E = u H^2 = \{ u F : F \in H^2 \}$ với một hàm trong $u$, duy nhất sai khác một nhân tử có môđun $1$.
 :::
 
@@ -46,19 +46,19 @@ Với $E = E_w$, hàm $u$ là nhân tử $\frac{z - w}{1 - \overline{w} z}$ củ
 
 N5 đã chứng minh rằng các không điểm $a_n$ của một hàm chỉnh hình bị chặn $h$ trên $\mathbb{D}$ thỏa $\sum_n (1 - |a_n|) < \infty$, và rằng tích Blaschke với các không điểm này hội tụ (@thm:ent-blaschke-condition). Chia cho tích đó, $h$ vẫn bị chặn.
 
-::: proposition prop:sptr-blaschke-factorization (Phân tích Blaschke)
+::: proposition prop:sptr-blaschke-factorization (Phân tích Blaschke) {lean="none: Mathlib has no infinite Blaschke products and no Hardy space"}
 Cho $h$ chỉnh hình và bị chặn trên $\mathbb{D}$, không đồng nhất bằng $0$, và đặt $c = \sup_{\mathbb{D}} |h|$. Gọi $B$ là tích Blaschke @eq:ent-blaschke-infinite với các không điểm của $h$, mỗi không điểm được lặp lại theo cấp của nó. Khi đó $h = B u$, trong đó $u$ chỉnh hình trên $\mathbb{D}$, không có không điểm, và $\sup_{\mathbb{D}} |u| = c$.
 :::
 
 ::: proof
 Gọi $m$ là cấp của $h$ tại $0$, và gọi $a_1, a_2, \dots$ là các không điểm khác. Theo @thm:ent-blaschke-condition, $B$ hội tụ đều địa phương trên $\mathbb{D}$, và các không điểm của nó là các không điểm của $h$, với cùng cấp. Gọi $B_N$ là tích của $z^m$ và $N$ nhân tử đầu tiên.
 
-Thương $h/B_N$ có các điểm bất thường bỏ được tại các không điểm của $B_N$, theo @prop:cif-factor. Tích hữu hạn $B_N$ liên tục trên $\overline{\mathbb{D}}$ và có môđun $1$ trên đường tròn. Vậy $\delta_r = \min_{|z| = r} |B_N(z)| \to 1$ khi $r \to 1$. Với $r$ gần $1$, trên đường tròn $|z| = r$ ta có $|h/B_N| \le c/\delta_r$, và theo nguyên lý môđun cực đại (@cor:cif-maximum-boundary), cùng chặn đó đúng trên đĩa $|z| \le r$. Cho $r \to 1$. Khi đó $|h/B_N| \le c$ trên $\mathbb{D}$.
+Thương $h/B_N$ có các điểm kỳ dị bỏ được tại các không điểm của $B_N$, theo @prop:cif-factor. Tích hữu hạn $B_N$ liên tục trên $\overline{\mathbb{D}}$ và có môđun $1$ trên đường tròn. Vậy $\delta_r = \min_{|z| = r} |B_N(z)| \to 1$ khi $r \to 1$. Với $r$ gần $1$, trên đường tròn $|z| = r$ ta có $|h/B_N| \le c/\delta_r$, và theo nguyên lý môđun cực đại (@cor:cif-maximum-boundary), cùng cận đó đúng trên đĩa $|z| \le r$. Cho $r \to 1$. Khi đó $|h/B_N| \le c$ trên $\mathbb{D}$.
 
 Cho $N \to \infty$. Ngoài các không điểm của $B$, $h/B_N \to h/B$, nên $|h/B| \le c$ tại đó. Gần một không điểm $a$ cấp $k$, @prop:cif-factor viết $h = (z - a)^k h_1$ và $B = (z - a)^k B_1$ với $h_1(a) \ne 0$ và $B_1(a) \ne 0$. Vậy $u = h/B$ thác triển thành một hàm chỉnh hình trên $\mathbb{D}$ không có không điểm, và $|u| \le c$ theo tính liên tục. Cuối cùng, $|h| = |B| |u| \le |u|$, vì $|B| \le 1$ trên $\mathbb{D}$, với $B = 1$ khi $h$ không có không điểm. Vậy $\sup |u| \ge c$.
 :::
 
-Như vậy điều N5, Mục 11.8 đã hứa được thực hiện: tích Blaschke mang các không điểm của $h$, còn nhân tử $u$ không có không điểm và có cùng chặn. Với một hàm trong $u$ của @thm:sptr-beurling, nhân tử $u/B$ bị chặn và không có không điểm.
+Như vậy điều N5, Mục 11.8 đã hứa được thực hiện: tích Blaschke mang các không điểm của $h$, còn nhân tử $u$ không có không điểm và có cùng cận. Với một hàm trong $u$ của @thm:sptr-beurling, nhân tử $u/B$ bị chặn và không có không điểm.
 
 ::: check chk:sptr-link-n5
 1. Tìm hàm $F_x$ với $x = (0, 1, \frac12, \frac14, \ldots)$, và tính $S^* F_x$ theo hai cách.

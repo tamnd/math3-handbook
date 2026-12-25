@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/11-identity-types/exercises.md
-source_hash: "6837f6cb"
+source_hash: "eb2ee2ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ Hãy chứng minh @prop:idty-bool-equivs trong lý thuyết kiểu, với $\math
 Hãy tổng quát hóa @thm:idty-not-lean: cho `α : Type` có một tương đương `e : α ≃ α` với `e ≠ Equiv.refl α`, và cho `ua` thỏa mãn `Equiv.cast (ua e) = e` với mọi `e`. Hãy chứng minh `False`, trên giấy và trong Lean.
 :::
 
+::: lean exr:idty-not-lean-general
+:::
+
 ::: exercise exr:idty-groupoid-interpretation {level=4}
 Hãy đọc [@hofmann1998]. Với một kiểu đóng được diễn giải thành một grupoit $G$, hãy viết diễn giải của $\mathrm{Id}$, của $\mathrm{refl}$ và của J, và kiểm tra quy tắc tính toán của J. Sau đó hãy chứng minh rằng UIP không đúng với vũ trụ.
 :::
@@ -74,6 +77,12 @@ Với `idty -whnf`, hãy tính `transport Nat (λ(n : Nat). Id Nat n n) 2 2 (Id.
 Trong Lean, hãy định nghĩa `transport P h u` bằng `Eq.rec` với động cơ `fun x _ => P x`. Hãy chứng minh `transport P rfl u = u` bằng `rfl`, chứng minh luật thứ hai của @prop:idty-transport, và chứng minh rằng `transport P h u = h ▸ u` đúng bằng `rfl`.
 :::
 
+::: lean exr:idty-lean-transport
+:::
+
 ::: exercise exr:idty-lean-bool {level=2 lean=true}
 Trong Lean, hãy dùng `Equiv.ext` và định lý `bool_equivs` của Mục 11.7 để chứng minh `e.trans e = Equiv.refl Bool` với mỗi `e : Bool ≃ Bool`. Điều này nói gì về hai vòng của @fig:idty-bool?
+:::
+
+::: lean exr:idty-lean-bool
 :::

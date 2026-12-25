@@ -1,7 +1,7 @@
 ---
 title: Cônic trong mặt phẳng
 source: content/G2-classical-geometry/06-conics-quadrics/01-cnq-conics.md
-source_hash: "19425047"
+source_hash: "041b83ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ $$ |PF| = e \cdot \operatorname{dist}(P, d) $$
 là cônic với tiêu điểm $F$, đường chuẩn $d$ và tâm sai $e$.
 :::
 
+::: lean def:cnq-conic-focus
+:::
+
 ::: definition def:cnq-eccentricity (Tâm sai và loại)
 Cônic của @def:cnq-conic-focus là một elip khi $e < 1$, một parabol khi $e = 1$ và một hypebol khi $e > 1$. Số $e$ là [[eccentricity|tâm sai]] của nó.
+:::
+
+::: lean def:cnq-eccentricity
 :::
 
 @fig:cnq-focus-directrix cho thấy một cônic của mỗi loại với cùng một tiêu điểm và đường chuẩn.
@@ -42,7 +48,7 @@ Mỗi bước đều có thể đi ngược lại, nên mỗi đường cong tro
 
 ## Hai tiêu điểm
 
-::: theorem thm:cnq-two-foci (Các định nghĩa bằng hai tiêu điểm)
+::: theorem thm:cnq-two-foci (Các định nghĩa bằng hai tiêu điểm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $F_1 \ne F_2$ là các điểm với $|F_1 F_2| = 2c$, và cho $a > 0$.
 
 1. Nếu $a > c$, tập các điểm $P$ với $|PF_1| + |PF_2| = 2a$ là elip với các tiêu điểm $F_1$, $F_2$ và tâm sai $c/a$.
@@ -63,7 +69,7 @@ Phần 2 là cùng phép tính đó với $|PF_1| = |e x - a|$ và $|PF_2| = |e 
 
 Cho $K$ là mặt nón kép $x^2 + y^2 = z^2 \tan^2 \alpha$ trong $\mathbb{R}^3$, với đỉnh $V = 0$, trục $z$ là trục của nó và nửa góc ở đỉnh $\alpha$, $0 < \alpha < \pi/2$. Cho $\Pi$ là một mặt phẳng không chứa $V$, và cho $\beta \in [0, \pi/2]$ là góc giữa $\Pi$ và trục. Một **mặt cầu Dandelin** của $K$ và $\Pi$ là một mặt cầu tiếp xúc với $K$ dọc theo một đường tròn và tiếp xúc với $\Pi$ tại một điểm.
 
-::: theorem thm:cnq-dandelin (Định lý Dandelin)
+::: theorem thm:cnq-dandelin (Định lý Dandelin) {lean="none: phát biểu dùng mặt nón và mặt cầu Dandelin, mà thư viện này chưa định nghĩa"}
 Có một mặt cầu Dandelin $S$ của $K$ và $\Pi$. Cho nó tiếp xúc với $\Pi$ tại $F$ và tiếp xúc với $K$ dọc theo một đường tròn trong mặt phẳng $\sigma$.
 
 1. Nếu $\beta = \pi/2$, thiết diện $\Pi \cap K$ là một đường tròn với tâm $F$.
@@ -92,7 +98,7 @@ Tâm sai $\cos\beta / \cos\alpha$ nhỏ hơn $1$ khi mặt phẳng ít dốc hơ
 
 Một tiếp tuyến của một cônic là một đường thẳng cắt nó tại một điểm kép. @sec:cnq-five-points làm điều này trở nên chính xác (@def:cnq-tangent). Ở đây ta dùng một sự kiện. Cho $q$ là một đa thức bậc $2$ có cônic là tập không điểm. Nếu $q$ dương trên một đường thẳng đi qua một điểm $P$ của cônic, trừ tại $P$, thì đường thẳng đó là tiếp tuyến tại $P$. Thật vậy, $t \mapsto q(P + t v)$ là một đa thức bậc nhiều nhất $2$, bằng $0$ tại $t = 0$ và dương ở mọi chỗ khác, nên $t = 0$ là một nghiệm kép.
 
-::: proposition prop:cnq-reflective (Tính chất phản xạ)
+::: proposition prop:cnq-reflective (Tính chất phản xạ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. Cho $P$ là một điểm của một elip với các tiêu điểm $F_1$ và $F_2$. Tiếp tuyến tại $P$ tạo các góc bằng nhau với $PF_1$ và $PF_2$.
 2. Cho $P$ là một điểm của một parabol với tiêu điểm $F$ và đường chuẩn $d$, và cho $D$ là chân đường vuông góc hạ từ $P$ xuống $d$. Tiếp tuyến tại $P$ chia đôi góc $FPD$.
 :::

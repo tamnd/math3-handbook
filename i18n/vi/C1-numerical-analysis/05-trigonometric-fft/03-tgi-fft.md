@@ -1,7 +1,7 @@
 ---
 title: Thuật toán cơ số 2
 source: content/C1-numerical-analysis/05-trigonometric-fft/03-tgi-fft.md
-source_hash: "1126d87c"
+source_hash: "118f70f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một tích $\omega_N^{-k} O_k$ phục vụ cho hai đầu ra.
 
 ::: definition def:tgi-butterfly (Phép toán cánh bướm)
 Một **phép toán cánh bướm** với hệ số xoay $w$ là ánh xạ $(a, b) \mapsto (a + wb, \; a - wb)$ của $\mathbb{C}^{2}$. Nó tốn một phép nhân phức và hai phép cộng phức.
+:::
+
+::: lean def:tgi-butterfly
 :::
 
 Tên gọi đến từ hình dạng của sơ đồ của nó, gồm hai đường cắt nhau. Hàm Go `FFTRecursive` làm theo @eq:tgi-butterfly:
@@ -49,6 +52,9 @@ Cho $N = 2^{p}$. Phép đệ quy @eq:tgi-butterfly, áp dụng xuống đến c�
 Biến đổi độ dài 1 là $F_0 = f_0$, không cần phép toán nào. Với $N = 2^{p}$ và $p \ge 1$, @eq:tgi-butterfly đúng theo @eq:tgi-split, và nó dùng hai biến đổi độ dài $N/2$ và $N/2$ phép toán cánh bướm. Vậy số $B(N)$ các phép toán cánh bướm thỏa mãn $B(1) = 0$ và $B(N) = 2B(N/2) + N/2$. Khi đó $B(N)/N = B(N/2)/(N/2) + \frac{1}{2}$, nên $B(N)/N = p/2$ và $B(N) = \frac{N}{2} p$.
 :::
 
+::: lean thm:tgi-fft-count
+:::
+
 Số đếm này gồm cả các phép toán cánh bướm với $w = 1$. Có $N - 1$ phép như vậy, mỗi phép nằm trong một trong $N - 1$ biến đổi có độ dài ít nhất 2 của phép đệ quy, nên số phép nhân không tầm thường là $\frac{N}{2} \log_2 N - N + 1$. Một phép nhân phức tốn 4 phép nhân thực và 2 phép cộng thực, nên FFT tốn khoảng $5 N \log_2 N$ phép toán thực. @fig:tgi-cost so sánh các số đếm.
 
 ::: figure fig:tgi-cost {fig=c1-tgi-cost width=0.95}
@@ -63,6 +69,9 @@ Phép đệ quy cấp phát các mảng mới ở mỗi tầng, còn các chươ
 
 ::: definition def:tgi-bit-reversal (Hoán vị đảo bit)
 Cho $N = 2^{p}$, và viết $j = b_{p - 1} 2^{p - 1} + \dots + b_1 2 + b_0$ với các bit $b_i \in \{0, 1\}$. Số đảo bit của nó là $r(j) = b_0 2^{p - 1} + b_1 2^{p - 2} + \dots + b_{p - 1}$. **Hoán vị đảo bit** của một vectơ độ dài $N$ chuyển phần tử có chỉ số $j$ đến chỉ số $r(j)$.
+:::
+
+::: lean def:tgi-bit-reversal
 :::
 
 Vì $r(r(j)) = j$, hoán vị này là nghịch đảo của chính nó. Nó được thực hiện tại chỗ bằng cách đổi chỗ $f_j$ và $f_{r(j)}$ với mỗi $j < r(j)$. @fig:tgi-bit-reversal cho thấy nó với $N = 16$.

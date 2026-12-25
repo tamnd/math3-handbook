@@ -1,7 +1,7 @@
 ---
 title: Dữ liệu là một mẫu
 source: content/P2-statistics/01-descriptive-statistics/01-desc-samples.md
-source_hash: "e2ed20ce"
+source_hash: "b4228c20"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Ta coi mỗi số $x_i$ là giá trị của một biến ngẫu nhiên $X_i$. C
 
 ::: definition def:desc-iid-sample (Mẫu độc lập cùng phân phối)
 Cho $F$ là một hàm phân phối và $n \ge 1$. Một **mẫu độc lập cùng phân phối** cỡ $n$ từ $F$ là một danh sách $X_1, \ldots, X_n$ các biến ngẫu nhiên độc lập trên cùng một không gian xác suất, mỗi biến có hàm phân phối $F$. Trong tiếng Anh, mẫu này được viết tắt là i.i.d., từ “independent and identically distributed”. Dữ liệu $x_1, \ldots, x_n$ là các giá trị $X_1(\omega), \ldots, X_n(\omega)$ tại một kết cục $\omega$.
+:::
+
+::: lean def:desc-iid-sample
 :::
 
 Cuốn sách giữ một quy ước cho các chữ cái. Chữ in hoa, như $X_i$ và $\overline{X}_n$, là biến ngẫu nhiên. Chữ thường, như $x_i$ và $\bar{x}$, là các số: dữ liệu, hoặc một số tóm tắt tính từ dữ liệu. Một thống kê là một hàm của mẫu, như $T = t(X_1, \ldots, X_n)$, và giá trị của nó trên dữ liệu là số $t(x_1, \ldots, x_n)$. Trung bình

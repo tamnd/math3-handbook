@@ -1,0 +1,9 @@
+title: "Không gian tiếp xúc và tính trơn"
+budget: 28
+concepts: [zariski-tangent-space, differential-of-morphism, smooth-point-variety, singular-locus, local-parameters-variety, transversal-varieties, projective-tangent-space, bertini-theorem, dual-variety]
+figures: [g7-tspc-opening, g7-tspc-lines, g7-tspc-cotangent, g7-tspc-singular, g7-tspc-power-series, g7-tspc-bertini, g7-tspc-dual, g7-tspc-char2, g7-tspc-generic]
+sources: [bertini1882, hironaka1964, kleiman1974, kleiman1997, plucker1835, zariski1947, shafarevich2013, reid1988, harris1992, hartshorne1977, mathlib2026]
+source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/chapter.yaml
+source_hash: "432e5380"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,9 @@
+key: daubechies1992
+type: book
+authors: ["Ingrid Daubechies"]
+title: Ten lectures on wavelets
+publisher: Society for Industrial and Applied Mathematics
+year: 1992
+doi: 10.1137/1.9781611970104
+open: false
+note: "Frames, the Balian-Low theorem and orthonormal wavelets with compact support; further reading for C6, Chapters 6 and 7."

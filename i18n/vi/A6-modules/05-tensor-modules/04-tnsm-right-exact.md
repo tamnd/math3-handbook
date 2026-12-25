@@ -1,7 +1,7 @@
 ---
 title: Tính khớp phải
 source: content/A6-modules/05-tensor-modules/04-tnsm-right-exact.md
-source_hash: "2c971a63"
+source_hash: "4232c536"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ \beta(m'', n) = m \otimes n + L . $$
 Giá trị này không phụ thuộc vào $m$: nếu $g(m_1) = m''$ thì $m - m_1 = f(m')$ với một $m'$ nào đó, nên $(m - m_1) \otimes n \in L$. Ánh xạ $\beta$ cân bằng, vì $g(m + m_1) = g(m) + g(m_1)$, $g(mr) = g(m)r$ và $mr \otimes n = m \otimes rn$. Vậy @thm:tnsm-universal cho $h$ với $h(g(m) \otimes n) = m \otimes n + L$. Khi đó $h\bar g$ giữ cố định các lớp $m \otimes n + L$, và các lớp này sinh ra $(M \otimes_R N)/L$, nên $h\bar g = \mathrm{id}$. Do đó $\bar g$ là đơn ánh và $\ker(g \otimes 1) = L$.
 :::
 
+::: lean thm:tnsm-right-exact
+:::
+
 Vậy $M'' \otimes_R N$ là thương của $M \otimes_R N$ theo ảnh của $M' \otimes_R N$. Chương 7 gọi một môđun $N$ là phẳng khi $- \otimes_R N$ biến mọi đơn ánh thành đơn ánh, và do đó biến mọi dãy khớp thành dãy khớp. Theo ví dụ trên, $\mathbb{Z}/2$ không phẳng trên $\mathbb{Z}$.
 
 ## Tổng trực tiếp
@@ -64,6 +67,9 @@ Tương tự, $M \otimes_R \bigoplus_j N_j \cong \bigoplus_j (M \otimes_R N_j)$ 
 
 ::: proof
 Với $m = (m_i)_i$, chỉ có hữu hạn $m_i$ khác không, nên $(m, n) \mapsto (m_i \otimes n)_i$ là một ánh xạ cân bằng vào $\bigoplus_i (M_i \otimes_R N)$. Vậy @thm:tnsm-universal cho $\Phi$ với $\Phi(m \otimes n) = (m_i \otimes n)_i$. Với các phép nhúng $\iota_i$ (@def:modh-direct-sum), đặt $\Psi(x) = \sum_i (\iota_i \otimes 1)(x_i)$. Khi đó $\Psi\Phi(m \otimes n) = m \otimes n$, và $\Phi\Psi(x) = x$ khi $x$ chỉ có một tọa độ khác không $x_k = m_k \otimes n$. Các phần tử như vậy sinh ra tổng trực tiếp, nên $\Phi$ và $\Psi$ là nghịch đảo của nhau.
+:::
+
+::: lean prop:tnsm-direct-sums
 :::
 
 Chẳng hạn, $(\mathbb{Z} \oplus \mathbb{Z}/4) \otimes \mathbb{Z}/10 \cong \mathbb{Z}/10 \oplus \mathbb{Z}/2$.
@@ -86,13 +92,16 @@ Cả hai ánh xạ đều $R$-tuyến tính đối với tác động của @pro
 2. Viết $E = \bigoplus_i R e_i$. Như trong mục 1, @prop:tnsm-direct-sums và @prop:tnsm-unit cho $E \otimes_R F \cong \bigoplus_{i \in I} F$, và $e_i \otimes f_j$ đi tới $f_j$ ở vị trí $i$. Các phần tử này lập thành một cơ sở của $\bigoplus_i F$.
 :::
 
+::: lean thm:tnsm-free
+:::
+
 Với $x = \sum_i x_i e_i$ và $y = \sum_j y_j f_j$, ta có $x \otimes y = \sum_{i, j} x_i y_j\, e_i \otimes f_j$, với ma trận hệ số $x y^{\mathsf T}$. Chẳng hạn, trong $\mathbb{Z}^2 \otimes \mathbb{Z}^3$, $(1, 2) \otimes (3, -1, 4)$ có các hệ số $\begin{pmatrix} 3 & -1 & 4 \\ 6 & -2 & 8 \end{pmatrix}$. Một tensor thuần có ma trận hệ số hạng không quá $1$, nên $e_1 \otimes f_1 + e_2 \otimes f_2$ không phải là một tensor thuần.
 
-## Tích tensor từ một biểu diễn
+## Tích tensor từ một trình bày
 
-Tính khớp phải biến một biểu diễn của $M$ thành một biểu diễn của $M \otimes_R N$. Cho $R$ giao hoán và cho $M = R^l / AR^k$ với $A$ là một ma trận cỡ $l \times k$ (@def:modh-presentation), sao cho $R^k \xrightarrow{A} R^l \to M \to 0$ là khớp. Theo @thm:tnsm-right-exact và mục 1 của @thm:tnsm-free,
+Tính khớp phải biến một trình bày của $M$ thành một trình bày của $M \otimes_R N$. Cho $R$ giao hoán và cho $M = R^l / AR^k$ với $A$ là một ma trận cỡ $l \times k$ (@def:modh-presentation), sao cho $R^k \xrightarrow{A} R^l \to M \to 0$ là khớp. Theo @thm:tnsm-right-exact và mục 1 của @thm:tnsm-free,
 $$ N^k \xrightarrow{\ A\ } N^l \to M \otimes_R N \to 0 $$
-là khớp, trong đó $A$ tác động trên các cột phần tử của $N$: $e_j \otimes n$ đi tới $Ae_j \otimes n = \sum_i a_{ij}\, e_i \otimes n$, tức là cột $(a_{1j} n, \dots, a_{lj} n)$. Vậy $M \otimes_R N \cong N^l / AN^k$. Với $N = R/I$, đây là môđun được biểu diễn bởi $A$ với các phần tử của ma trận được đọc theo modulo $I$.
+là khớp, trong đó $A$ tác động trên các cột phần tử của $N$: $e_j \otimes n$ đi tới $Ae_j \otimes n = \sum_i a_{ij}\, e_i \otimes n$, tức là cột $(a_{1j} n, \dots, a_{lj} n)$. Vậy $M \otimes_R N \cong N^l / AN^k$. Với $N = R/I$, đây là môđun được trình bày bởi $A$ với các phần tử của ma trận được đọc theo modulo $I$.
 
 Lấy $M = \mathbb{Z}^2/A\mathbb{Z}^2$ với $A = \begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$. Theo modulo $2$, $A$ bằng $0$, nên $M \otimes \mathbb{Z}/2 \cong (\mathbb{Z}/2)^2$. Theo modulo $5$, $A$ bằng $\begin{pmatrix} 4 & 1 \\ 1 & 4 \end{pmatrix}$, có hạng $1$ trên $\mathbb{Z}/5$, nên $M \otimes \mathbb{Z}/5 \cong \mathbb{Z}/5$. Dạng chuẩn Smith $\operatorname{diag}(2, 10)$ của $A$ cho $M \cong \mathbb{Z}/2 \oplus \mathbb{Z}/10$, và @eq:tnsm-groups cho cùng kết quả. Phương pháp này không cần dạng chuẩn Smith.
 

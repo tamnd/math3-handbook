@@ -1,0 +1,5 @@
+title: Sobolev spaces
+budget: 33
+concepts: [weak-derivative, sobolev-space-domain, sobolev-space-zero-boundary, meyers-serrin-theorem, bi-lipschitz-map, lipschitz-domain, sobolev-extension-operator, trace-operator, boundary-trace]
+figures: [n11-esb-opening, n11-esb-weak, n11-esb-powers, n11-esb-loglog, n11-esb-meyers-serrin, n11-esb-truncation, n11-esb-lipschitz, n11-esb-reflection, n11-esb-trace]
+sources: [evans2010, brezis2011, gilbargtrudinger2001, sobolev1938, gagliardo1957, meyersserrin1964, friedrichs1944, denylions1954, mathlib2026]

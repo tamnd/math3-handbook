@@ -19,6 +19,9 @@ Let $A_1, A_2, \dots$ be events. The **limit superior of events** $A_n$ is
 $$\limsup_{n \to \infty} A_n = \bigcap_{m=1}^{\infty} \bigcup_{n=m}^{\infty} A_n.$$
 :::
 
+::: lean def:limsup-events
+:::
+
 ::: proposition prop:cp-limsup-infinitely-often (The limit superior is "infinitely often")
 An outcome $\omega$ lies in $\limsup_n A_n$ exactly when $\omega \in A_n$ for infinitely many $n$. So we read $\limsup_n A_n$ as "$A_n$ infinitely often".
 :::
@@ -46,6 +49,9 @@ $$\mathbb{P}\big(\limsup_n A_n\big) \le \mathbb{P}(U_m) \le \sum_{n=m}^{\infty} 
 The right side is the tail of a convergent series, so it tends to $0$ as $m \to \infty$ (N1, Chapter 4). The left side does not depend on $m$, so it is $0$.
 :::
 
+::: lean thm:borel-cantelli-first
+:::
+
 The first lemma needs no independence. In the first game, $\sum 1/n^2 = \pi^2/6$ is finite, so with probability 1 only finitely many heads come.
 
 ::: example ex:cp-long-runs (Long runs of heads)
@@ -68,6 +74,9 @@ We show that the complement $\bigcup_{m} \bigcap_{n \ge m} A_n^c$ has probabilit
 Fix $m$, and let $N \ge m$. By @prop:cp-independent-complements the events $A_n^c$ are mutually independent, so
 $$\mathbb{P}\Big(\bigcap_{n=m}^{N} A_n^c\Big) = \prod_{n=m}^{N} \big(1 - \mathbb{P}(A_n)\big) \le \prod_{n=m}^{N} e^{-\mathbb{P}(A_n)} = \exp\Big(-\sum_{n=m}^{N} \mathbb{P}(A_n)\Big).$$
 The series diverges, so its partial sums from $m$ to $N$ tend to $\infty$ as $N \to \infty$, and the right side tends to $0$. The events $\bigcap_{n=m}^{N} A_n^c$ shrink as $N$ grows, and their intersection is $\bigcap_{n \ge m} A_n^c$. By the continuity of probability from above, $\mathbb{P}\big(\bigcap_{n \ge m} A_n^c\big) = \lim_{N} \mathbb{P}\big(\bigcap_{n=m}^{N} A_n^c\big) = 0$.
+:::
+
+::: lean thm:borel-cantelli-second
 :::
 
 In the second game the tosses are independent and $\sum 1/n = \infty$, so with probability 1 infinitely many heads come. The two lemmas together give a sharp rule for independent events: infinitely many happen with probability $0$ or $1$, according as $\sum \mathbb{P}(A_n)$ is finite or infinite.

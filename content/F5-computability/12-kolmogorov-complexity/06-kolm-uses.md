@@ -14,6 +14,9 @@ There are infinitely many prime numbers.
 Suppose that $p_1, \dots, p_k$ are all the primes. Each $n \ge 1$ is $p_1^{e_1} \cdots p_k^{e_k}$ with $e_i \le \log_2 n$, since $p_i \ge 2$. Let $M$, which knows $k$ and the $p_i$, read $\hat{e}_1 \cdots \hat{e}_k$ and print $\mathrm{str}(p_1^{e_1} \cdots p_k^{e_k})$. Each $\hat{e}_i$ has length at most $2 \log_2(\log_2 n + 1) + 1$. Now let $x$ be incompressible of length $m \ge 1$ and $n = \mathrm{num}(x)$, so $1 \le n < 2^{m + 1}$. By @thm:kolm-invariance, $m \le C(x) \le k(2 \log_2(m + 2) + 1) + c_M$, which fails for large $m$.
 :::
 
+::: lean prop:kolm-primes
+:::
+
 ## Palindromes on one tape
 
 The machine Pal of Chapter 2 takes $\frac{(n + 1)(n + 2)}{2} + 1$ steps on a palindrome of length $n$ (@prop:turm-palindromes). A machine with two tapes needs only $O(n)$ steps. Hennie proved that one tape costs of the order of $n^2$ steps [@hennie1965], and we follow the proof by an incompressible string in [@li2019].
@@ -22,7 +25,7 @@ Number the cells by the integers, with the input in the cells $0, \dots, m - 1$.
 
 Suppose that two runs have the same crossing sequence at $b$. On the left part of the first input followed by the right part of the second, the machine runs like the first run left of $b$ and like the second right of $b$. This is the *cut-and-paste* step.
 
-::: theorem thm:kolm-palindromes (Palindromes need quadratic time on one tape)
+::: theorem thm:kolm-palindromes (Palindromes need quadratic time on one tape) {lean="none: the proof uses crossing sequences of one tape machines, and it is long"}
 Let $M$ be a one-tape Turing machine (@def:turm-machine) with the state set $Q$ that, like Pal, halts on every word over $\{ 0, 1 \}$ with $1$ under the head on a palindrome and $0$ otherwise. Let $k \ge 1$ with $2^k \ge |Q|$. There is a constant $c$ such that for every $n \ge 1$, some palindrome of length $4n$ takes $M$ at least
 $$ \frac{(2n + 1) \bigl( n - 2 \log_2(n + 1) - 2 \log_2(3n + 1) - c \bigr)}{k} $$
 steps.

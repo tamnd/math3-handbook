@@ -12,6 +12,9 @@ The open sets of a space are ordered by inclusion, and an order is a category (@
 Let $X$ be a [[topological-space|topological space]]. The **category of open sets** $\mathsf{Open}(X)$ has the open sets of $X$ as objects and exactly one morphism $U \to V$ when $U \subseteq V$, and none otherwise.
 :::
 
+::: lean def:shv-open-sets
+:::
+
 Composition is the transitivity of inclusion, and the identity of $U$ is $U \subseteq U$. The empty set is an initial object and $X$ is a terminal object. Two open sets $U$ and $V$ have the product $U \cap V$ and the coproduct $U \cup V$, since an open set lies inside both exactly when it lies inside $U \cap V$, and contains both exactly when it contains $U \cup V$.
 
 ::: example ex:shv-open-sets (Three categories of open sets)
@@ -30,6 +33,9 @@ The span space and its category of open sets. Left: the set $X = \{a, b, c\}$ wi
 
 ::: definition def:shv-presheaf (Presheaf on a space)
 A presheaf on a space $X$ is a [[presheaf|presheaf]] on $\mathsf{Open}(X)$ (@def:yon-presheaf), a functor $F \colon \mathsf{Open}(X)^{\mathrm{op}} \to \mathsf{Set}$. An element $s \in F(U)$ is a **section of a presheaf** $F$ over $U$, and an element of $F(X)$ is a global section. For open sets $V \subseteq U$, the map $F(U) \to F(V)$ is the **restriction map**, written $s \mapsto s|_V$. A morphism $\varphi \colon F \to G$ of presheaves is a natural transformation. The presheaves on $X$ form the category $\mathsf{PSh}(X)$.
+:::
+
+::: lean def:shv-presheaf
 :::
 
 Since $\mathsf{Open}(X)$ has at most one morphism between two objects, the functor axioms say only that
@@ -66,6 +72,9 @@ The package `sheaf` stores a finite space by the sets $U_x$, as bit masks, like 
 3. for each pair of open sets $V \subseteq U$
 4. | store the restriction map $F(U) \to F(V)$ as the list of its $n_U$ values
 5. check that each map from $U$ to $U$ is the identity, and that restricting from $U$ to $V$ and then to $W$ is restricting from $U$ to $W$
+:::
+
+::: lean alg:shv-presheaf
 :::
 
 ```go file=examples/F6/sheaf/sheaf.go region=presheaf

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.01pt" height="194.36pt" viewBox="0 0 277.01 194.36">
 <!-- figure a1-trace-det-plane from figs/A1/a1-trace-det-plane.py, function trace_det; fig:trace-det-plane -->
-<metadata id="m3-figure">{"name": "a1-trace-det-plane", "source": "figs/A1/a1-trace-det-plane.py", "function": "trace_det", "labels": ["fig:trace-det-plane"], "sha256": "386450e219e08f7ad8f70e2d469f04eca11195e05456117701bde350da6b79ce", "alt": "A parabola opening upward through the origin in the plane of trace and determinant. The inside of the parabola is tinted and marked complex; below it is marked real. Five matrices are marked as points."}</metadata>
+<metadata id="m3-figure">{"name": "a1-trace-det-plane", "source": "figs/A1/a1-trace-det-plane.py", "function": "trace_det", "labels": ["fig:trace-det-plane"], "sha256": "8d388e2b24775da0f0c7c6dd8590a5eb92ef2b4b28ed344fc741e26cd7114f2e", "alt": "A parabola opening upward through the origin in the plane of trace and determinant. The inside of the parabola is tinted and marked complex; below it is marked real. Five matrices are marked as points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -218,7 +218,7 @@
 <use xlink:href="#glyph-0-5" x="90.362" y="182.365"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="137.731" y="158.402"/>
+<use xlink:href="#glyph-0-6" x="136.798" y="165.333"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="74.744" y="157.513"/>

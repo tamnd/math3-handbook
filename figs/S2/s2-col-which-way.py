@@ -8,7 +8,12 @@ from mhb.figlib.school import kid
 from s2kit import check, columns, hop, mark, open_line
 
 
-@figure("s2-col-which-way", size=(FULL, 1.9), panels=3, ratios=(0.8, 1.2, 0.8))
+ALT = ("Three panels. (a) Count up: a short line with a hop +2 from 298 to 300. (b) A nearby hundred: a line with "
+       "marks 46, 145 and 146, a big hop +100 above it from 46 to 146, and a small hop −1 below it back to 145. (c) "
+       "Columns: 527 plus 386 with carried 1s over the hundreds and the tens, and 913 under the line.")
+
+
+@figure("s2-col-which-way", size=(FULL, 1.9), panels=3, ratios=(0.8, 1.2, 0.8), alt=ALT)
 def which_way(a, b, c):
     for p in (a, b, c):
         kid(p)

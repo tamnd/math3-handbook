@@ -1,7 +1,7 @@
 ---
 title: Tính chuẩn tiệm cận
 source: content/P2-statistics/04-maximum-likelihood/06-mle-asymptotic.md
-source_hash: "5b1814a6"
+source_hash: "eaba792d"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,11 +13,14 @@ Một dãy các ước lượng $\hat\theta_n$ là một **ước lượng chu�
 $$ \sqrt n \, (\hat\theta_n - \theta) \to \mathcal N(0, v(\theta)) \quad \text{theo phân phối dưới } P_\theta , \text{ với mọi } \theta \in \Theta . $$
 :::
 
+::: lean def:mle-asymptotic-normal
+:::
+
 Trung bình mẫu của một phân phối có phương sai $\sigma^2$ là chuẩn tiệm cận với $v = \sigma^2$, theo định lý giới hạn trung tâm (@thm:clt). Một ước lượng chuẩn tiệm cận thì vững, vì $\hat\theta_n - \theta = \frac{1}{\sqrt n} \cdot \sqrt n(\hat\theta_n - \theta)$ dần tới 0 theo xác suất.
 
 ## Định lý
 
-::: theorem thm:mle-asymptotic-normal (Tính chuẩn tiệm cận của MLE)
+::: theorem thm:mle-asymptotic-normal (Tính chuẩn tiệm cận của MLE) {lean="none: Mathlib has no asymptotic theory of the likelihood; the proof is long"}
 Giả sử các điều kiện chính quy của @sec:mle-information, với $0 < I(\theta_0) < \infty$. Giả sử thêm rằng đạo hàm cấp ba $\frac{\partial^3}{\partial\theta^3} \ln f(x; \theta)$ tồn tại, và có $\delta > 0$ và một hàm $K$ với $E_{\theta_0} K(X) < \infty$ và
 $$ \Big| \frac{\partial^3}{\partial\theta^3} \ln f(x; \theta) \Big| \le K(x) \qquad \text{với mọi } x \text{ và mọi } |\theta - \theta_0| < \delta . $$
 Cho $\hat\theta_n$ là các ước lượng với $\hat\theta_n \to \theta_0$ theo xác suất và $P_{\theta_0}(S_n(\hat\theta_n) = 0) \to 1$. Khi đó

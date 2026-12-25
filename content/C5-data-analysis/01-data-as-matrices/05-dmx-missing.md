@@ -8,7 +8,7 @@ Real tables have holes. Of the 398 cars of Auto MPG, 6 have no horsepower in the
 
 Let $R \in \{0, 1\}^{n \times p}$ record the holes, with $r_{ij} = 1$ when $x_{ij}$ is observed. Think of the rows of $X$ and of $R$ as random. Split $X$ into the observed part $X_{\mathrm{obs}}$ and the missing part $X_{\mathrm{mis}}$.
 
-::: definition def:dmx-missing-mechanisms (Mechanisms of missing data)
+::: definition def:dmx-missing-mechanisms (Mechanisms of missing data) {lean="none: MAR asks for the law of R given the part X_obs of the data that R itself selects, and Mathlib has no conditional law given such a random part of a vector"}
 A table with **missing data** has entries that were not observed, recorded by $R$. The values are
 
 1. missing completely at random (MCAR) if the law of $R$ does not depend on $X$;
@@ -30,11 +30,15 @@ A second choice fills each hole of a column with the mean of the observed values
 
 ::: proposition prop:dmx-mean-imputation (Mean imputation shrinks the variance)
 Let $x_1, \ldots, x_m$ be the observed values of a column, with mean $\bar{x}_m$ and sample variance $s_m^2$, and let the other $n - m$ entries be missing, with $2 \le m < n$. Fill each missing entry with $\bar{x}_m$. The filled column has mean $\bar{x}_m$ and sample variance
-$$ s_n^2 = \frac{m - 1}{n - 1} \, s_m^2 < s_m^2 . $$
+$$ s_n^2 = \frac{m - 1}{n - 1} \, s_m^2 . $$
+If $s_m^2 > 0$, then $s_n^2 < s_m^2$.
 :::
 
 ::: proof
 The filled column has $m$ values with sum $m \bar{x}_m$ and $n - m$ values equal to $\bar{x}_m$, so its sum is $n \bar{x}_m$ and its mean is $\bar{x}_m$. The filled entries have deviation 0 from this mean, so the sum of squared deviations is $\sum_{i \le m} (x_i - \bar{x}_m)^2 = (m - 1) s_m^2$. Dividing by $n - 1$ gives the formula, and $m - 1 < n - 1$ gives the inequality when $s_m^2 > 0$.
+:::
+
+::: lean prop:dmx-mean-imputation
 :::
 
 For the horsepower of Auto MPG, $m = 392$ and $n = 398$. The observed variance is 1481.57, and after the six holes are filled with the mean 104.47 it is $1481.57 \cdot 391/397 = 1459.18$. @fig:dmx-missing shows where the filled cars land.

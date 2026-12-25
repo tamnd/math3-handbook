@@ -1,7 +1,7 @@
 ---
 title: Trường vectơ và đường dòng
 source: content/N2-multivariable-calculus/12-line-integrals/01-li-fields.md
-source_hash: "f0c035ef"
+source_hash: "9568a3cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Thả một nút bần nhỏ xuống sông. Nó trôi theo dòng nước, nên t
 Cho $\mathbf{F}$ là một trường vectơ trên $U$. Một **đường dòng** của $\mathbf{F}$ là một đường cong $\boldsymbol{\gamma} \colon I \to U$ thuộc lớp $C^1$ trên một khoảng mở $I$ sao cho
 $$ \boldsymbol{\gamma}'(t) = \mathbf{F}(\boldsymbol{\gamma}(t)) \quad \text{với mọi } t \in I . $$ {#eq:li-flow-line}
 Các đường dòng cũng được gọi là các đường cong tích phân.
+:::
+
+::: lean def:flow-line
 :::
 
 Vậy một đường dòng là một nghiệm của một hệ phương trình vi phân. Trong mặt phẳng, với $\boldsymbol{\gamma} = (x, y)$, hệ là $x' = P(x, y)$, $y' = Q(x, y)$.

@@ -1,0 +1,7 @@
+# The labels of figs/T3/t3-anbv-ranges.py in Vietnamese.
+'$\text{Siegel, Walfisz}$': '$\text{Siegel, Walfisz}$'
+'$\text{each } \chi$': '$\text{từng } \chi$'
+'$\text{mean value}$': '$\text{giá trị trung bình}$'
+'$\text{no gain}$': '$\text{không có lợi}$'
+alt:
+  t3-anbv-ranges: "Một đường thẳng với các mốc tại 1, một lũy thừa của log x, x mũ 1/3 và căn bậc hai của x. Phía trên phần thứ nhất ghi Siegel và Walfisz. Phía trên phần thứ hai và phần thứ ba ghi giá trị trung bình, với các độ dài U = x mũ 1/3 và U = x mũ 2/3 chia cho r. Đường mảnh ở bên kia căn bậc hai của x có dòng chữ “không có lợi”."

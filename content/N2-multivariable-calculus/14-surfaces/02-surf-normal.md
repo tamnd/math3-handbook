@@ -24,11 +24,17 @@ A parametrization can have $\mathbf{N} = \mathbf{0}$ at some points, and it can 
 A parametrized surface $\mathbf{r}$ with the parameter domain $D$ is a **regular surface patch** if $\mathbf{r}$ is one to one on the interior of $D$ and $\mathbf{N}(u, v) \ne \mathbf{0}$ for each $(u, v)$ in the interior of $D$.
 :::
 
+::: lean def:regular-surface-patch
+:::
+
 The boundary of $D$ has content zero, so it does not change the integrals of the next sections. That is why we allow the bad points there.
 
 ::: definition def:surf-tangent-plane (Tangent plane of a patch)
 Let $\mathbf{r}$ be a regular surface patch, let $(u_0, v_0)$ be an interior point of $D$, and let $\mathbf{p} = \mathbf{r}(u_0, v_0)$ and $\mathbf{N} = \mathbf{N}(u_0, v_0)$. The [tangent plane of the patch]{.idx} at $\mathbf{p}$ is the plane through $\mathbf{p}$ spanned by $\mathbf{r}_u(u_0, v_0)$ and $\mathbf{r}_v(u_0, v_0)$. Its equation is
 $$ \mathbf{N} \cdot (\mathbf{x} - \mathbf{p}) = 0 . $$
+:::
+
+::: lean def:surf-tangent-plane
 :::
 
 The two descriptions give the same plane. Both vectors $\mathbf{r}_u$ and $\mathbf{r}_v$ are orthogonal to $\mathbf{N}$, so the points $\mathbf{p} + s\mathbf{r}_u + t\mathbf{r}_v$ satisfy the equation. Conversely, the plane $\mathbf{N} \cdot (\mathbf{x} - \mathbf{p}) = 0$ is two-dimensional, and it contains the plane spanned by $\mathbf{r}_u$ and $\mathbf{r}_v$, which is two-dimensional since $\mathbf{N} \ne \mathbf{0}$.

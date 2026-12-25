@@ -39,6 +39,9 @@ The principal square root maps the slit plane $\mathbb{C}^-$ one to one onto the
 We saw that $\sqrt{z} \in H$, and $(\sqrt z)^2 = z$. Let $w \in H$, and write $w = |w| e^{i\varphi}$ with $\varphi \in (-\pi/2, \pi/2)$. Then $w^2 = |w|^2 e^{2i\varphi}$ with $2\varphi \in (-\pi, \pi)$, so $w^2 \in \mathbb{C}^-$, $\operatorname{Arg}(w^2) = 2\varphi$, and $\sqrt{w^2} = |w| e^{i\varphi} = w$. So the two maps are inverse to each other. The derivative is $\frac12 z^{-1/2} = 1/(2\sqrt z)$ by the rule above.
 :::
 
+::: lean prop:cps-sqrt
+:::
+
 @fig:cps-sqrt shows a polar grid of the slit plane and its image.
 
 ::: figure fig:cps-sqrt {fig=n5-cps-sqrt width=0.75}
@@ -70,6 +73,9 @@ $$ (n + 1) \binom{a}{n+1} + n \binom{a}{n} = a \binom{a}{n} , $$
 and $(1 + z) B' = a B$ on the disc. The principal power $P(z) = (1 + z)^a$ is holomorphic and nonzero on the disc, with $(1 + z) P' = a P$. Then
 $$ \left( \frac{B}{P} \right)' = \frac{B' P - B P'}{P^2} = \frac{1}{P} \left( B' - \frac{a B}{1 + z} \right) = 0 , $$
 so $B/P$ is constant on the disc (@thm:hol-zero-derivative). At $z = 0$ both $B$ and $P$ are $1$, so $B = P$.
+:::
+
+::: lean prop:cps-binomial
 :::
 
 For $a = 1/2$ the proposition gives the series of the principal square root,

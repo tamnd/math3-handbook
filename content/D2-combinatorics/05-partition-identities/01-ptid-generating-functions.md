@@ -69,7 +69,7 @@ The square of side $i$ fits in the diagram exactly when the first $i$ rows have 
 The partition $8 + 7 + 6 + 5 + 3 + 2 + 2 + 1$ of 34 and its Durfee square of side 4, coloured. The cells to the right of the square form $4 + 3 + 2 + 1$, with at most 4 parts. The cells below form $3 + 2 + 2 + 1$, with parts at most 4. The sizes are $16 + 10 + 8 = 34$.
 :::
 
-::: theorem thm:ptid-durfee (The Durfee square identity)
+::: theorem thm:ptid-durfee (The Durfee square identity) {lean="none: needs the Durfee decomposition with partitions in a box"}
 As formal power series in $q$,
 $$ \sum_{d \ge 0} \frac{q^{d^2}}{(q)_d^2} = \frac{1}{(q; q)_\infty} . $$ {#eq:ptid-durfee}
 :::

@@ -20,6 +20,9 @@ $$ \alpha(v_1, \dots, v_i, \dots, v_j, \dots, v_k) = -\alpha(v_1, \dots, v_j, \d
 The alternating $k$-tensors form a subspace $\Lambda^k(V^*)$ of $T^k(V^*)$. We set $\Lambda^0(V^*) = \mathbb{R}$, and $\Lambda^1(V^*) = V^*$, since the condition is empty for $k = 1$.
 :::
 
+::: lean def:dfm-alternating-tensor
+:::
+
 An alternating tensor is an alternating map in the sense of A2 (@def:wedge-alternating): it is $0$ when two arguments are equal. Indeed, if $v_i = v_j$, then the swap gives $\alpha = -\alpha$. Conversely, expand $\alpha(\dots, v + w, \dots, v + w, \dots) = 0$ to get the sign rule. For a permutation $\sigma$ of $\{1, \dots, k\}$, a product of swaps gives
 $$ \alpha(v_{\sigma(1)}, \dots, v_{\sigma(k)}) = \operatorname{sgn}(\sigma) \, \alpha(v_1, \dots, v_k) . $$ {#eq:dfm-alt-permutation}
 An alternating tensor vanishes on dependent vectors. After a reordering, $v_k = \sum_{i<k} c_i v_i$; then linearity in the last slot gives a sum of terms with a repeated argument. So $\Lambda^k(V^*) = 0$ for $k > n$.
@@ -55,7 +58,7 @@ Let $e_1, \dots, e_n$ be a basis of $V$, with the dual basis $\varepsilon^1, \do
 $$ \varepsilon^I = \varepsilon^{i_1} \wedge \dots \wedge \varepsilon^{i_k} . $$
 By @eq:dfm-wedge-det, $\varepsilon^I(e_{j_1}, \dots, e_{j_k})$ is $1$ for $(j_1, \dots, j_k) = I$, and $0$ for every other increasing tuple $J$, since then some row of the matrix $\big( \varepsilon^{i_a}(e_{j_b}) \big)$ is $0$.
 
-::: proposition prop:dfm-wedge-basis (A basis of the alternating tensors)
+::: proposition prop:dfm-wedge-basis (A basis of the alternating tensors) {lean="none: this library has not stated it yet"}
 The tensors $\varepsilon^I$, for the increasing $k$-tuples $I$ of $\{1, \dots, n\}$, form a basis of $\Lambda^k(V^*)$. Each $\alpha \in \Lambda^k(V^*)$ is
 $$ \alpha = \sum_{I} \alpha(e_{i_1}, \dots, e_{i_k}) \, \varepsilon^I , $$ {#eq:dfm-basis-expansion}
 so $\dim \Lambda^k(V^*) = \binom{n}{k}$. For $k = n$ there is one basis element, and $\varepsilon^1 \wedge \dots \wedge \varepsilon^n (v_1, \dots, v_n)$ is the determinant of the matrix of the coordinates of $v_1, \dots, v_n$.
@@ -83,6 +86,9 @@ A vector $v$ turns a $k$-tensor into a $(k - 1)$-tensor: put $v$ into the first 
 For $v \in V$ and $\alpha \in \Lambda^k(V^*)$ with $k \ge 1$, the **interior product** of $v$ and $\alpha$ is the alternating $(k - 1)$-tensor
 $$ (i_v \alpha)(v_1, \dots, v_{k-1}) = \alpha(v, v_1, \dots, v_{k-1}) . $$
 For $k = 0$ we set $i_v \alpha = 0$.
+:::
+
+::: lean def:dfm-interior-product
 :::
 
 For covectors, expand the determinant @eq:dfm-wedge-det along its first column:

@@ -1,18 +1,18 @@
 ---
 title: Bậc modulo 2 và định lý Brouwer
 source: content/G4-manifolds/04-partitions-whitney/07-pou-degree-mod-2.md
-source_hash: "ab6a0f87"
+source_hash: "3711d9d0"
 translator: agent
 reviewed_by: ""
 ---
 
-Ánh xạ $z \mapsto z^3$ của đường tròn, viết trong ký hiệu số phức, phủ đường tròn ba lần. Mỗi điểm có ba tạo ảnh, và mỗi giá trị chính quy của một ánh xạ ở gần đó có một số lẻ tạo ảnh. Mục này chứng minh rằng tính chẵn lẻ của số tạo ảnh là một bất biến của đồng luân trơn. Mục này dùng bất biến đó để chứng minh rằng ánh xạ đồng nhất của một mặt cầu không đồng luân với một ánh xạ hằng, và rằng mỗi ánh xạ liên tục từ một quả cầu đóng vào chính nó có một điểm bất động.
+Ánh xạ $z \mapsto z^3$ của đường tròn, viết trong ký hiệu số phức, phủ đường tròn ba lần. Mỗi điểm có ba nghịch ảnh, và mỗi giá trị chính quy của một ánh xạ ở gần đó có một số lẻ nghịch ảnh. Mục này chứng minh rằng tính chẵn lẻ của số nghịch ảnh là một bất biến của đồng luân trơn. Mục này dùng bất biến đó để chứng minh rằng ánh xạ đồng nhất của một mặt cầu không đồng luân với một ánh xạ hằng, và rằng mỗi ánh xạ liên tục từ một quả cầu đóng vào chính nó có một điểm bất động.
 
 ## Đa tạp compact một chiều
 
 Lập luận về tính chẵn lẻ dựa trên một sự kiện về đường cong: một đường cong compact có một số chẵn đầu mút.
 
-::: proposition prop:pou-one-manifolds (Đa tạp compact một chiều)
+::: proposition prop:pou-one-manifolds (Đa tạp compact một chiều) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi đa tạp trơn $1$ chiều compact liên thông có biên đều vi phôi với đường tròn $S^1$ hoặc với đoạn $[0, 1]$. Vậy biên của mỗi đa tạp trơn $1$ chiều compact có biên có một số chẵn điểm.
 :::
 
@@ -30,7 +30,7 @@ Khẳng định thứ hai suy ra từ đây, vì một đa tạp compact có h�
 
 Từ đây trở đi $M$ và $N$ là các đa tạp trơn có cùng số chiều $n$, với $M$ compact và không có biên, và $F \colon M \to N$ là một ánh xạ trơn.
 
-::: lemma lem:pou-stack (Chồng đĩa hát)
+::: lemma lem:pou-stack (Chồng đĩa hát) {lean="none: chứng minh cần định lý hàm ngược cho đa tạp, mà Mathlib không có"}
 Cho $y$ là một giá trị chính quy của $F$. Khi đó $F^{-1}(y)$ hữu hạn, chẳng hạn $\{ p_1, \dots, p_k \}$, và $y$ có một lân cận mở $V$ sao cho $F^{-1}(V)$ là hợp rời của các tập mở $U_1, \dots, U_k$, mỗi tập được $F$ biến một cách vi phôi lên $V$. Nói riêng, mỗi điểm của $V$ là một giá trị chính quy có đúng $k$ nghịch ảnh.
 :::
 
@@ -38,9 +38,9 @@ Cho $y$ là một giá trị chính quy của $F$. Khi đó $F^{-1}(y)$ hữu h�
 Tại mỗi $p \in F^{-1}(y)$ vi phân $dF_p$ là toàn ánh, nên nó là một đẳng cấu giữa hai không gian có số chiều $n$. Theo định lý hàm ngược (@thm:tgt-inverse-function), $F$ biến một lân cận mở của $p$ một cách vi phôi lên một lân cận mở của $y$. Nói riêng, $p$ là điểm duy nhất của $F^{-1}(y)$ ở gần $p$. Vậy $F^{-1}(y)$ là một tập con đóng của không gian compact $M$ có mọi điểm đều cô lập, nên nó hữu hạn. Lấy các lân cận $U'_i$ như vậy của các $p_i$, đôi một rời nhau, được biến lên các $V_i$. Tập $F(M \setminus \bigcup_i U'_i)$ compact và không chứa $y$. Cho $V$ là giao của các $V_i$ với phần bù của tập compact này, và $U_i = U'_i \cap F^{-1}(V)$.
 :::
 
-Vậy số $\# F^{-1}(y)$ là hằng địa phương trên tập các giá trị chính quy. Nó có thể thay đổi tại một giá trị tới hạn. Với hàm độ cao $(x, y) \mapsto y$ của đường tròn $S^1$, số tạo ảnh bằng $2$ giữa các giá trị tới hạn $\pm 1$ và bằng $0$ bên ngoài chúng. Vậy nó nhảy một lượng $2$ tại mỗi giá trị tới hạn. Tính chẵn lẻ không đổi, và bổ đề tiếp theo cho thấy vì sao.
+Vậy số $\# F^{-1}(y)$ là hằng địa phương trên tập các giá trị chính quy. Nó có thể thay đổi tại một giá trị tới hạn. Với hàm độ cao $(x, y) \mapsto y$ của đường tròn $S^1$, số nghịch ảnh bằng $2$ giữa các giá trị tới hạn $\pm 1$ và bằng $0$ bên ngoài chúng. Vậy nó nhảy một lượng $2$ tại mỗi giá trị tới hạn. Tính chẵn lẻ không đổi, và bổ đề tiếp theo cho thấy vì sao.
 
-::: lemma lem:pou-homotopy-count (Tính bất biến đồng luân của tính chẵn lẻ)
+::: lemma lem:pou-homotopy-count (Tính bất biến đồng luân của tính chẵn lẻ) {lean="none: chứng minh cần phân loại các đa tạp compact một chiều, mà thư viện này chưa phát biểu"}
 Cho $F, G \colon M \to N$ đồng luân trơn với nhau, và cho $y$ là một giá trị chính quy của cả hai. Khi đó $\# F^{-1}(y) \equiv \# G^{-1}(y) \pmod 2$.
 :::
 
@@ -52,11 +52,11 @@ $$ \partial W = \big( F^{-1}(y) \times \{ 0 \} \big) \cup \big( G^{-1}(y) \times
 Theo @prop:pou-one-manifolds, tập này có một số chẵn điểm.
 :::
 
-Chứng minh ghép các tạo ảnh thành từng cặp: mỗi cung của $W$ nối hai tạo ảnh, hoặc hai ở đáy, hoặc hai ở đỉnh, hoặc mỗi đầu một. Các cung quay ngược lại là nơi số đếm thay đổi một lượng $2$.
+Chứng minh ghép các nghịch ảnh thành từng cặp: mỗi cung của $W$ nối hai nghịch ảnh, hoặc hai ở đáy, hoặc hai ở đỉnh, hoặc mỗi đầu một. Các cung quay ngược lại là nơi số đếm thay đổi một lượng $2$.
 
 Để so sánh hai giá trị chính quy của cùng một ánh xạ, ta dời giá trị này sang giá trị kia bằng một vi phôi.
 
-::: lemma lem:pou-homogeneity (Tính thuần nhất)
+::: lemma lem:pou-homogeneity (Tính thuần nhất) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $N$ là một đa tạp trơn liên thông và $y, z \in N$. Khi đó có một vi phôi $\phi \colon N \to N$ đồng luân trơn với ánh xạ đồng nhất, với $\phi(y) = z$.
 :::
 
@@ -70,7 +70,7 @@ Mỗi $\phi_s$ là đơn ánh: nếu $\phi_s(\mathbf{x}) = \phi_s(\mathbf{x}')$ 
 
 ## Bậc modulo 2
 
-::: theorem thm:pou-mod2-degree (Bậc modulo 2 được xác định tốt)
+::: theorem thm:pou-mod2-degree (Bậc modulo 2 được xác định tốt) {lean="none: chứng minh cần định lý Sard cho đa tạp, mà Mathlib không có"}
 Cho $M$ là một đa tạp trơn $n$ chiều compact không có biên, $N$ là một đa tạp trơn $n$ chiều liên thông, và $F \colon M \to N$ là một ánh xạ trơn. Khi đó tính chẵn lẻ của $\# F^{-1}(y)$ là như nhau với mọi giá trị chính quy $y$ của $F$. Nếu $G$ đồng luân trơn với $F$ thì $G$ cho cùng tính chẵn lẻ đó.
 :::
 
@@ -80,36 +80,36 @@ $$ \# F^{-1}(z) \equiv \# (\phi \circ F)^{-1}(z) = \# F^{-1}(y) \pmod 2 . $$
 Với khẳng định thứ hai, lấy một giá trị $y$ chính quy với cả $F$ lẫn $G$; giá trị này tồn tại theo @thm:pou-sard, vì hợp của hai tập có độ đo không cũng có độ đo không. Khi đó ta áp dụng được @lem:pou-homotopy-count.
 :::
 
-::: definition def:pou-mod2-degree (Bậc modulo 2)
+::: definition def:pou-mod2-degree (Bậc modulo 2) {lean="none: thư viện này chưa có bậc modulo 2"}
 Trong tình huống của @thm:pou-mod2-degree, **bậc modulo 2** của $F$ là số $\deg_2 F \in \{ 0, 1 \}$ thỏa $\deg_2 F \equiv \# F^{-1}(y) \pmod 2$ với mọi giá trị chính quy $y$ của $F$.
 :::
 
 Một vài ví dụ, với $n \ge 1$:
 
-1. Ánh xạ đồng nhất của $M$, với $M$ compact và liên thông, có $\deg_2 = 1$: mỗi điểm là một giá trị chính quy có một tạo ảnh.
+1. Ánh xạ đồng nhất của $M$, với $M$ compact và liên thông, có $\deg_2 = 1$: mỗi điểm là một giá trị chính quy có một nghịch ảnh.
 2. Một ánh xạ hằng $F = c$ có $\deg_2 F = 0$: mỗi điểm $y \ne c$ là một giá trị chính quy không có nghịch ảnh nào.
 3. Ánh xạ $z \mapsto z^k$ của $S^1$ có $\deg_2 = k \bmod 2$: mỗi điểm có $\lvert k \rvert$ nghịch ảnh, tất cả đều chính quy khi $k \ne 0$.
-4. Ánh xạ thương $S^2 \to \mathbb{R}P^2$ có $\deg_2 = 0$: mỗi điểm có hai tạo ảnh.
+4. Ánh xạ thương $S^2 \to \mathbb{R}P^2$ có $\deg_2 = 0$: mỗi điểm có hai nghịch ảnh.
 
 Theo các ví dụ 1 và 2, ánh xạ đồng nhất của một đa tạp compact liên thông có số chiều dương không đồng luân trơn với một ánh xạ hằng.
 
 Với một ánh xạ $F \colon S^1 \to S^1$, phép đếm có thể được làm tinh hơn. Tại một điểm chính quy $p$, vi phân $dF_p$ hoặc giữ nguyên hoặc đảo ngược chiều của đường tròn; ta đếm $+1$ hoặc $-1$ tương ứng. Số đếm có dấu của $F^{-1}(y)$ không phụ thuộc vào giá trị chính quy $y$, và nó là bậc nguyên, tức là số lần $F$ quấn đường tròn quanh chính nó. Chương 10 định nghĩa bậc này cho các ánh xạ giữa các đa tạp định hướng có số chiều bất kỳ. @fig:pou-degree cho thấy một ánh xạ bậc $1$ có các nếp gấp.
 
 ::: figure fig:pou-degree {fig=g4-pou-degree width=1.0}
-Một ánh xạ $F \colon S^1 \to S^1$ bậc $1$ gấp ngược lại hai lần, vẽ dưới dạng góc $F(\theta) = \theta + 1.6 \sin 2\theta$ trên $\theta \in [0, 2\pi]$. Các giá trị của $F$ nằm trong $[0, 2\pi]$. (a) Đồ thị cùng các đường nằm ngang ứng với hai giá trị chính quy $y_1 = 3$ và $y_2 = 1.5$. Các tạo ảnh được đánh dấu, tô đặc nơi $F$ tăng và để rỗng nơi nó giảm. (b) Cùng các tạo ảnh đó trên đường tròn nguồn, với dấu của $F'$: $y_1$ có $1$ nghịch ảnh và $y_2$ có $3$, cả hai đều lẻ, và cả hai số đếm có dấu đều bằng $1$.
+Một ánh xạ $F \colon S^1 \to S^1$ bậc $1$ gấp ngược lại hai lần, vẽ dưới dạng góc $F(\theta) = \theta + 1.6 \sin 2\theta$ trên $\theta \in [0, 2\pi]$. Các giá trị của $F$ nằm trong $[0, 2\pi]$. (a) Đồ thị cùng các đường nằm ngang ứng với hai giá trị chính quy $y_1 = 3$ và $y_2 = 1.5$. Các nghịch ảnh được đánh dấu, tô đặc nơi $F$ tăng và để rỗng nơi nó giảm. (b) Cùng các nghịch ảnh đó trên đường tròn nguồn, với dấu của $F'$: $y_1$ có $1$ nghịch ảnh và $y_2$ có $3$, cả hai đều lẻ, và cả hai số đếm có dấu đều bằng $1$.
 :::
 
 ::: algorithm alg:pou-degree (Bậc của một ánh xạ của đường tròn)
 Đầu vào: một ánh xạ trơn $F$ của $S^1$ cho theo góc, một giá trị $y$, và một số $m$ điểm mẫu.
 
 1. Với $i = 0, \dots, m$ đặt $\theta_i = 2\pi i/m$ và $d_i = F(\theta_i) - y$, rút gọn về khoảng $(-\pi, \pi]$.
-2. Với mỗi $i < m$ mà $d_i$ và $d_{i+1}$ trái dấu và $\lvert d_{i+1} - d_i \rvert < \pi$, đếm một tạo ảnh trong $[\theta_i, \theta_{i+1}]$, với dấu $+1$ nếu $d_{i+1} > d_i$ và $-1$ trong trường hợp ngược lại.
-3. Báo cáo số tạo ảnh và tổng các dấu.
+2. Với mỗi $i < m$ mà $d_i$ và $d_{i+1}$ trái dấu và $\lvert d_{i+1} - d_i \rvert < \pi$, đếm một nghịch ảnh trong $[\theta_i, \theta_{i+1}]$, với dấu $+1$ nếu $d_{i+1} > d_i$ và $-1$ trong trường hợp ngược lại.
+3. Báo cáo số nghịch ảnh và tổng các dấu.
 
 Đầu ra: số $\# F^{-1}(y)$, tính chẵn lẻ $\deg_2 F$ của nó, và bậc nguyên.
 :::
 
-Điều kiện $\lvert d_{i+1} - d_i \rvert < \pi$ bỏ qua bước nhảy của hiệu đã rút gọn từ $\pi$ sang $-\pi$, vốn không phải là một tạo ảnh. Với $m$ đủ lớn, mỗi tạo ảnh của một giá trị chính quy được đếm đúng một lần. Gói `examples/G4/whitney` chạy thuật toán trên ánh xạ của @fig:pou-degree, tại nhiều giá trị $y$, và phép thử của gói kiểm tra rằng các số đếm đều lẻ và các số đếm có dấu đều bằng $1$.
+Điều kiện $\lvert d_{i+1} - d_i \rvert < \pi$ bỏ qua bước nhảy của hiệu đã rút gọn từ $\pi$ sang $-\pi$, vốn không phải là một nghịch ảnh. Với $m$ đủ lớn, mỗi nghịch ảnh của một giá trị chính quy được đếm đúng một lần. Gói `examples/G4/whitney` chạy thuật toán trên ánh xạ của @fig:pou-degree, tại nhiều giá trị $y$, và phép thử của gói kiểm tra rằng các số đếm đều lẻ và các số đếm có dấu đều bằng $1$.
 
 ```go file=examples/G4/whitney/degree.go region=degree
 // Reduce returns the angle x reduced to the interval (-pi, pi].
@@ -155,7 +155,7 @@ func Power(k int) func(float64) float64 {
 
 Cho $\bar{B}^n$ là quả cầu đơn vị đóng của $\mathbb{R}^n$, một đa tạp trơn có biên $S^{n-1}$ (@ex:smf-closed-ball). Một ánh xạ trên $\bar{B}^n$ là trơn khi gần mỗi điểm nó mở rộng được thành một ánh xạ trơn, như trong Chương 1.
 
-::: proposition prop:pou-no-retraction (Không có phép co rút từ quả cầu)
+::: proposition prop:pou-no-retraction (Không có phép co rút từ quả cầu) {lean="none: chứng minh cần định lý rằng bậc modulo 2 được xác định tốt, mà thư viện này chưa phát biểu"}
 Không có ánh xạ trơn $r \colon \bar{B}^n \to S^{n-1}$ nào thỏa $r(\mathbf{x}) = \mathbf{x}$ với mọi $\mathbf{x} \in S^{n-1}$.
 :::
 
@@ -167,7 +167,7 @@ $$ H(\mathbf{x}, t) = r\big( h(t) \mathbf{x} \big) , \qquad \mathbf{x} \in S^{n-
 với hàm bậc thang $h$ của @eq:pou-step. Ánh xạ này trơn, vì $h(t)\mathbf{x}$ nằm trong quả cầu và $r$ trơn ở đó. Ta có $H(\mathbf{x}, 0) = r(\mathbf{0})$ là hằng, và $H(\mathbf{x}, 1) = r(\mathbf{x}) = \mathbf{x}$. Vậy ánh xạ đồng nhất của $S^{n-1}$ đồng luân trơn với một ánh xạ hằng. Nhưng $\deg_2$ của ánh xạ đồng nhất bằng $1$ và $\deg_2$ của một ánh xạ hằng bằng $0$, theo @thm:pou-mod2-degree, vì $S^{n-1}$ compact, liên thông và có số chiều $n - 1 \ge 1$.
 :::
 
-::: theorem thm:pou-brouwer (Định lý điểm bất động Brouwer)
+::: theorem thm:pou-brouwer (Định lý điểm bất động Brouwer) {lean="none: Mathlib không có định lý điểm bất động Brouwer"}
 Mỗi ánh xạ liên tục $f \colon \bar{B}^n \to \bar{B}^n$ có một điểm bất động.
 :::
 
@@ -187,7 +187,7 @@ Bây giờ cho $f$ liên tục và không có điểm bất động. Hàm $\lVer
 
 Cùng lập luận đó, kết hợp với định lý xấp xỉ Whitney (@prop:pou-approximation), cho dạng liên tục của @prop:pou-no-retraction, và dạng liên tục của các ví dụ 1 và 2.
 
-::: corollary cor:pou-sphere-identity (Ánh xạ đồng nhất của một mặt cầu)
+::: corollary cor:pou-sphere-identity (Ánh xạ đồng nhất của một mặt cầu) {lean="none: chứng minh cần định lý rằng bậc modulo 2 được xác định tốt, mà thư viện này chưa phát biểu"}
 Với $n \ge 1$, ánh xạ đồng nhất của $S^n$ không đồng luân với một ánh xạ hằng.
 :::
 
@@ -197,6 +197,6 @@ Theo @prop:pou-approximation, phần 2, một đồng luân giữa hai ánh xạ
 
 ::: check chk:pou-degree-mod-2
 1. Tính $\deg_2$ của ánh xạ xuyên tâm đối $\mathbf{x} \mapsto -\mathbf{x}$ của $S^n$.
-2. Tìm mọi nghịch ảnh của giá trị $\pi$ qua ánh xạ $\theta \mapsto 2\theta$ của $S^1$, và kiểm tra rằng số tạo ảnh là chẵn.
+2. Tìm mọi nghịch ảnh của giá trị $\pi$ qua ánh xạ $\theta \mapsto 2\theta$ của $S^1$, và kiểm tra rằng số nghịch ảnh là chẵn.
 3. Ánh xạ $f(\mathbf{x}) = -\mathbf{x}$ của $\bar{B}^2$ có điểm bất động không? Còn phép quay $\bar{B}^2$ một góc $\alpha$ thì sao?
 :::

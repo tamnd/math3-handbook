@@ -10,12 +10,18 @@ $$ H_0 : \theta \in \Theta_0 , \qquad H_1 : \theta \in \Theta_1 . $$
 The **null hypothesis** $H_0$ is the hypothesis that the test may reject. The **alternative hypothesis** $H_1$ is the hypothesis that the test accepts when it rejects $H_0$. A hypothesis is simple when its set has one point, and composite otherwise.
 :::
 
+::: lean def:hyt-hypotheses
+:::
+
 S22 met the null and the alternative as statements about a population, together with the test statistic and the significance level of a school test. Here the hypotheses are sets of parameter values in a model, and the model can be any family of laws.
 
 The two hypotheses do not play equal parts. The null is the statement that we keep unless the data speak against it. In the sleep study, $\Theta$ is the set of means $\mu$ of the gain, and the null is $\mu = 0$: the second drug adds nothing. The alternative $\mu > 0$ is the claim that a researcher wants to support.
 
 ::: definition def:hyt-test (Test)
 A **test statistic** is a [[statistic]] $T = T(X)$ chosen to measure how far the data lie from $H_0$. A test rejects $H_0$ when $T$ falls in a set $R$, the **rejection region**, fixed before the data are seen. When large values of $T$ speak against $H_0$, the region has the form $R = \{t : t > c\}$, and $c$ is the critical value. The test is the function $\phi(x) = 1$ if $T(x) \in R$ and $\phi(x) = 0$ otherwise.
+:::
+
+::: lean def:hyt-test
 :::
 
 The test does not "accept" $H_0$ in a strong sense. When $T \notin R$, it says that the data do not give enough reason to reject $H_0$. @pit:hyt-accept returns to this point.
@@ -38,11 +44,17 @@ $$ \alpha^* = \sup_{\theta \in \Theta_0} P_\theta(T \in R) . $$
 A test has the **significance level** $\alpha$ when its size is at most $\alpha$.
 :::
 
+::: lean def:hyt-size
+:::
+
 For a simple null, the size is the single number $P_{\theta_0}(T \in R)$. For a composite null, the size is the worst case over $\Theta_0$. The usual levels are 0.05 and 0.01; they are habits, not laws of nature.
 
 ::: definition def:hyt-power-function (Power function)
 The **power function** of a test with the rejection region $R$ is
 $$ \beta(\theta) = P_\theta(T \in R) , \qquad \theta \in \Theta . $$
+:::
+
+::: lean def:hyt-power-function
 :::
 
 The power function holds both errors. On $\Theta_0$ it is the chance of a type I error, and the size is its supremum there. On $\Theta_1$ it is the power of the test at $\theta$, the chance of a correct rejection, and $1 - \beta(\theta)$ is the chance of a type II error. A good test has $\beta$ small on $\Theta_0$ and large on $\Theta_1$.
@@ -61,6 +73,9 @@ has the power function $\beta(\mu) = \Phi\bigl(\sqrt n\, d - z_\alpha\bigr)$, wh
 Under $P_\mu$, $\bar X_n \sim \mathcal N(\mu, \frac{\sigma^2}{n})$, so $Z = \sqrt n\, d + W$ with $W \sim \mathcal N(0, 1)$. Then
 $$ \beta(\mu) = P(W > z_\alpha - \sqrt n\, d) = 1 - \Phi(z_\alpha - \sqrt n\, d) = \Phi(\sqrt n\, d - z_\alpha) , $$
 by the symmetry of $\Phi$. Since $\Phi$ is increasing, so is $\beta$ in $\mu$. The supremum of $\beta$ over $\mu \le \mu_0$ is $\beta(\mu_0) = \Phi(-z_\alpha) = \alpha$.
+:::
+
+::: lean prop:hyt-power-normal
 :::
 
 The number $d$ is the effect in units of $\sigma$. The power depends on $\mu$, $\mu_0$, $\sigma$ and $n$ only through $\sqrt n\, d$. @fig:hyt-power draws $\beta$ for three sample sizes.

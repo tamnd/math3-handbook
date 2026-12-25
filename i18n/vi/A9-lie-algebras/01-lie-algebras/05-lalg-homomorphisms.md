@@ -1,7 +1,7 @@
 ---
 title: "Đồng cấu"
 source: content/A9-lie-algebras/01-lie-algebras/05-lalg-homomorphisms.md
-source_hash: "1a321052"
+source_hash: "d814ad98"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:lalg-homomorphism (Đồng cấu đại số Lie)
 Cho $L$ và $L'$ là các đại số Lie trên $k$. Một **đồng cấu đại số Lie** là một ánh xạ tuyến tính $\varphi : L \to L'$ với $\varphi([x, y]) = [\varphi(x), \varphi(y)]$ với mọi $x, y \in L$. Một đẳng cấu đại số Lie là một đồng cấu song ánh.
+:::
+
+::: lean def:lalg-homomorphism
 :::
 
 Ta viết $L \cong L'$ khi có một đẳng cấu. Các phép nhúng của đại số con và các ánh xạ thương là các đồng cấu. Vết $\mathfrak{gl}_n \to k$, với $k$ abel, cũng vậy, vì $\operatorname{tr}[x, y] = 0$. Theo @prop:lalg-so3-cross, $\mathbf{v} \mapsto \hat{\mathbf{v}}$ là một đẳng cấu từ $\mathbb{R}^3$ với tích có hướng lên $\mathfrak{so}_3$.
@@ -39,6 +42,9 @@ Với phần 3, lấy $a, b \in I$ và $x, y \in K$. Khi đó $[a + x, b + y] = 
 Với phần 4, cho $q : L \to L/I$ là ánh xạ thương. Theo @thm:quo-correspondence, $J \mapsto q(J) = J/I$ và $S \mapsto q^{-1}(S)$ là hai song ánh ngược nhau giữa các không gian con của $L$ chứa $I$ và các không gian con của $L/I$, và chúng giữ quan hệ bao hàm. Vì $q([x, y]) = [q(x), q(y)]$ và $q$ là toàn ánh, chúng đưa iđêan đến iđêan.
 :::
 
+::: lean thm:lalg-isomorphism
+:::
+
 ::: example ex:lalg-gl-mod-sl
 Vết là toàn ánh lên $k$ với hạt nhân $\mathfrak{sl}_n$, nên phần 1 cho $\mathfrak{gl}_n / \mathfrak{sl}_n \cong k$. Theo phần 4, các iđêan duy nhất của $\mathfrak{gl}_n$ chứa $\mathfrak{sl}_n$ là $\mathfrak{sl}_n$ và $\mathfrak{gl}_n$, vì $k$ chỉ có các iđêan $0$ và $k$.
 :::
@@ -51,7 +57,7 @@ Với $a \ne b$ đặt $M_{ab} = E_{ba} - E_{ab} = -M_{ba}$. Với $a$, $b$, $c$
 $$ [M_{ab}, M_{bc}] = M_{ca} \quad (a, b, c \text{ khác nhau}), \qquad [M_{ab}, M_{cd}] = 0 \quad (\{a, b\} \cap \{c, d\} = \emptyset) . $$ {#eq:lalg-so-rule}
 Các $M_{ab}$ với $a < b$ tạo thành một cơ sở của $\mathfrak{so}_n$ ngoài đặc số $2$.
 
-::: proposition prop:lalg-so4 ($\mathfrak{so}_3$ và $\mathfrak{so}_4$ trên các số phức)
+::: proposition prop:lalg-so4 ($\mathfrak{so}_3$ và $\mathfrak{so}_4$ trên các số phức) {lean="none: isomorphisms of matrix Lie algebras over ℂ that Mathlib does not have; the proof is a long computation"}
 Trên $\mathbb{C}$, $\mathfrak{so}_3 \cong \mathfrak{sl}_2$ và $\mathfrak{so}_4 \cong \mathfrak{sl}_2 \times \mathfrak{sl}_2$.
 :::
 

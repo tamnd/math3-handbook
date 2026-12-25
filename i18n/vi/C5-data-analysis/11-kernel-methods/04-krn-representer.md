@@ -1,7 +1,7 @@
 ---
 title: "Định lý biểu diễn"
 source: content/C5-data-analysis/11-kernel-methods/04-krn-representer.md
-source_hash: "bc9f3339"
+source_hash: "2a493673"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Cả hai phần vẫn đúng khi hàm mất mát là $L(f(x_1) + \beta, \dots, f
 Không gian con $S$ có số chiều hữu hạn, nên nó có một cơ sở trực chuẩn, và mỗi $f \in \mathcal{H}$ có một hình chiếu trực giao $f_S$ lên $S$ (@def:orthogonal-projection, @prop:orth-projection-formula). Hiệu $f - f_S$ trực giao với mỗi $k(\cdot, x_i)$, nên theo tính chất tái sinh $f(x_i) - f_S(x_i) = \langle f - f_S, k(\cdot, x_i) \rangle_{\mathcal{H}} = 0$. Số hạng mất mát là như nhau với $f$ và $f_S$. Theo định lý Pythagoras (@prop:orth-pythagoras), $\lVert f \rVert^2 = \lVert f_S \rVert^2 + \lVert f - f_S \rVert^2 \ge \lVert f_S \rVert^2$, nên $\Omega(\lVert f_S \rVert) \le \Omega(\lVert f \rVert)$. Điều này chứng minh phần 1. Nếu $f \notin S$ thì $\lVert f - f_S \rVert > 0$ và $\lVert f_S \rVert < \lVert f \rVert$. Với $\Omega$ tăng ngặt, điều này cho $J(f_S) < J(f)$, nên $f$ không phải là một điểm cực tiểu. Hệ số chặn $\beta$ chỉ xuất hiện trong hàm mất mát, và lập luận đúng với mỗi $\beta$ cố định.
 :::
 
+::: lean thm:krn-representer
+:::
+
 Trên $S$, bài toán có $n$ ẩn. Với $f = \sum_i \alpha_i k(\cdot, x_i)$, tính chất tái sinh cho
 $$ f(x_j) = \sum_i \alpha_i k(x_j, x_i) = (K \alpha)_j , \qquad \lVert f \rVert_{\mathcal{H}}^2 = \sum_{i, l} \alpha_i \alpha_l \, k(x_i, x_l) = \alpha^{\mathsf T} K \alpha , $$ {#eq:krn-finite}
 với ma trận Gram $K$ của dữ liệu. Phép khớp cần $K$ và không cần gì khác.
@@ -47,6 +50,9 @@ $$ J(\alpha^* + r) = J(\alpha^*) - 2 r^{\mathsf T} K \big(y - (K + \lambda I) \a
 Vậy $\hat f$ là một điểm cực tiểu. Nếu $r^{\mathsf T} (K^2 + \lambda K) r = 0$ thì $\lVert K r \rVert^2 = 0$ và $r^{\mathsf T} K r = 0$, nên $\sum_i r_i k(\cdot, x_i)$ có chuẩn 0 theo @eq:krn-finite, và hàm không thay đổi. Vậy điểm cực tiểu trong $\mathcal{H}$ là duy nhất. Các giá trị khớp là $K \alpha^*$.
 :::
 
+::: lean prop:krn-ridge
+:::
+
 Với hạch tuyến tính trên $\mathbb{R}^p$, $K = X X^{\mathsf T}$ và $\hat f(x) = x^{\mathsf T} X^{\mathsf T} (X X^{\mathsf T} + \lambda I)^{-1} y$. Theo một đẳng thức của @exr:krn-ridge-linear, nó bằng $x^{\mathsf T} (X^{\mathsf T} X + \lambda I)^{-1} X^{\mathsf T} y$, phép khớp của [[ridge-regression|hồi quy ridge]], mà C3 gọi là chỉnh hóa Tikhonov. Dạng thứ nhất giải một hệ cỡ $n$, dạng thứ hai giải một hệ cỡ $p$.
 
 Trong thực hành, ta khớp các độ lệch $y_i - \bar y$ rồi cộng lại $\bar y$, để ở xa dữ liệu phép khớp Gauss tiến tới trung bình chứ không tiến tới 0.
@@ -61,7 +67,7 @@ Trong thực hành, ta khớp các độ lệch $y_i - \bar y$ rồi cộng lạ
 
 Hàm `Ridge` của gói `kernel` làm theo thuật toán này. Nhân tử Cholesky tốn khoảng $n^3 / 3$ phép tính và ma trận chiếm $n^2$ con số. Đây là chi phí chính của các phương pháp hạch chính xác, và @sec:krn-random-features giảm chi phí này.
 
-## Mức tiêu thụ nhiên liệu theo mã lực
+## Mức tiết kiệm nhiên liệu theo mã lực
 
 Chương 2 đã khớp số dặm trên một galông của 392 xe trong Auto MPG có ghi mã lực [@quinlan1993]. Một đường thẳng để lại tổng bình phương phần dư 9385.9, và một spline hồi quy bậc ba với các nút tại 75, 93 và 125 mã lực để lại 7096.9 (@fig:linm-spline-fit). @fig:krn-ridge khớp cùng dữ liệu đó bằng @alg:krn-ridge với hạch Gauss, mức phạt $\lambda = 1$ và ba độ rộng, tính theo đơn vị mã lực. Trung bình là $\bar y = 23.446$.
 

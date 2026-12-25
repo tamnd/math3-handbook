@@ -1,14 +1,14 @@
 ---
 title: "Đồ thị Moore"
 source: content/D3-graph-theory/11-strongly-regular/05-srg-moore.md
-source_hash: "c20e8ecf"
+source_hash: "f4b088f2"
 translator: agent
 reviewed_by: ""
 ---
 
 [Đường kính]{.idx} của một đồ thị liên thông là khoảng cách lớn nhất giữa hai đỉnh của nó (@def:graph-distance). Một mạng có ít liên kết tại mỗi nút và các đường đi ngắn giữa mọi cặp nút là một đồ thị có bậc lớn nhất nhỏ và đường kính nhỏ. Một đồ thị như vậy có thể có bao nhiêu đỉnh?
 
-::: theorem thm:srg-moore-bound (Cận Moore)
+::: theorem thm:srg-moore-bound (Cận Moore) {lean="none: the bound is short, but the case of equality with girth 5 is long"}
 Cho $G$ là một đồ thị có bậc lớn nhất $k \ge 2$ và đường kính 2. Khi đó $n \le k^2 + 1$. Dấu bằng xảy ra khi và chỉ khi $G$ là $k$-chính quy và có chu vi vòng 5.
 :::
 
@@ -31,7 +31,7 @@ Một đồ thị có đường kính 2 và chu vi vòng 5 là một **đồ th�
 ::: lean def:srg-moore-graph
 :::
 
-::: theorem thm:srg-moore-srg (Đồ thị Moore là chính quy mạnh)
+::: theorem thm:srg-moore-srg (Đồ thị Moore là chính quy mạnh) {lean="none: Mathlib has no Moore graphs; the proof is long"}
 Một đồ thị Moore là $k$-chính quy với một $k \ge 2$ nào đó. Nó có $k^2 + 1$ đỉnh và là chính quy mạnh với các tham số $(k^2 + 1, k, 0, 1)$.
 :::
 
@@ -45,7 +45,7 @@ Vậy bậc không đổi dọc theo mỗi cạnh của phần bù $\bar G$. Gi�
 
 Chu trình $C_5$ là đồ thị Moore với $k = 2$, và đồ thị Petersen là một đồ thị Moore với $k = 3$. Các trị riêng quyết định những bậc nào khác là có thể.
 
-::: theorem thm:srg-hoffman-singleton (Định lý Hoffman-Singleton)
+::: theorem thm:srg-hoffman-singleton (Định lý Hoffman-Singleton) {lean="none: rests on the eigenvalues and multiplicities of strongly regular graphs"}
 Một đồ thị Moore có bậc $k \in \{2, 3, 7, 57\}$.
 :::
 
@@ -59,7 +59,7 @@ Vế trái và $d^4 - 2d^2$ là bội của $d$, nên $d$ chia hết 15. Do đó
 
 Với $k = 3$ chứng minh của @thm:srg-moore-bound làm được nhiều hơn. Nó dựng ra đồ thị.
 
-::: corollary cor:srg-petersen-unique (Đồ thị Petersen là duy nhất)
+::: corollary cor:srg-petersen-unique (Đồ thị Petersen là duy nhất) {lean="none: needs an isomorphism to the Petersen graph; the proof is long"}
 Mọi đồ thị Moore bậc 3 đều đẳng cấu với đồ thị Petersen.
 :::
 

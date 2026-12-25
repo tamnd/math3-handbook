@@ -1,7 +1,7 @@
 ---
 title: Cơ sở siêu việt và bậc siêu việt
 source: content/A5-galois-theory/11-algebraic-closure/05-aclo-bases.md
-source_hash: "5807e2f1"
+source_hash: "2a9003d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cơ sở siêu việt là khái niệm tương tự của cơ sở của một k
 
 ::: definition def:aclo-basis (Cơ sở siêu việt và bậc siêu việt)
 Cho $L/K$ là một mở rộng. Một **cơ sở siêu việt** của $L/K$ là một tập con $B \subseteq L$ độc lập đại số trên $K$ và sao cho $L$ đại số trên $K(B)$. **Bậc siêu việt** của $L/K$, ký hiệu $\operatorname{trdeg}_K L$, là lực lượng của một cơ sở siêu việt.
+:::
+
+::: lean def:aclo-basis
 :::
 
 Định nghĩa của bậc siêu việt chỉ có nghĩa sau @thm:aclo-degree-invariant, định lý chỉ ra rằng mọi cơ sở siêu việt có cùng lực lượng. Một cơ sở siêu việt tách mở rộng thành hai phần (@fig:aclo-tower): một phần siêu việt thuần túy $K(B)/K$ (@def:aclo-pure), đẳng cấu với một trường các hàm hữu tỉ, và một phần đại số $L/K(B)$.
@@ -43,6 +46,9 @@ Nếu $m > n$, phép quy nạp đi tới $k = n$, và $B_n = \{c_1, \dots, c_n\}
 Bây giờ cho $B$ và $C$ là các cơ sở siêu việt vô hạn. Mỗi $b \in B$ đại số trên $K(C)$, nên nó đại số trên $K(C_b)$ với một tập hữu hạn $C_b \subseteq C$. Đặt $C' = \bigcup_{b \in B} C_b$. Khi đó $B \subseteq \operatorname{cl}(C')$, nên $L$ đại số trên $K(C')$. Nếu có một $c \in C$ không nằm trong $C'$ thì $c$ sẽ đại số trên $K(C')$, trái với tính độc lập của $C$. Vậy $C = C'$ là một hợp của $|B|$ tập hữu hạn, và $|C| \leq |B| \cdot \aleph_0$ theo @thm:crd-union-bound. Vì $B$ vô hạn, $|B| \cdot \aleph_0 = |B|$ (@prop:crd-max), nên $|C| \leq |B|$. Theo tính đối xứng, $|B| \leq |C|$, và $|B| = |C|$ theo định lý Schröder-Bernstein (@thm:schroeder-bernstein).
 :::
 
+::: lean thm:aclo-degree-invariant
+:::
+
 Phần 1 là tương tự của @thm:fld-basis-exists cho các không gian vectơ.
 
 ## Tính bậc
@@ -52,7 +58,7 @@ Phần 1 là tương tự của @thm:fld-basis-exists cho các không gian vect�
 2. $L/K$ đại số đúng khi $\operatorname{trdeg}_K L = 0$, với cơ sở rỗng. Vậy $\operatorname{trdeg}_{\mathbb{Q}} \overline{\mathbb{Q}} = 0$ và $\operatorname{trdeg}_{\mathbb{F}_p} \overline{\mathbb{F}}_p = 0$.
 3. Cho $L = \mathbb{Q}(x, y, z)$ với $z = \sqrt{x^2 + y^2}$. Khi đó $\{x, y\}$ là một cơ sở siêu việt, vì $z$ là một nghiệm của $Z^2 - x^2 - y^2$ trên $\mathbb{Q}(x, y)$. Vậy $\operatorname{trdeg}_{\mathbb{Q}} L = 2$. Tập $\{x, z\}$ là một cơ sở khác, vì $y$ là một nghiệm của $Y^2 - (z^2 - x^2)$, và $\{y, z\}$ cũng vậy.
 4. $\mathbb{Q}(e, e^2) = \mathbb{Q}(e)$ có bậc siêu việt 1, vì $e$ siêu việt theo @prop:aclo-hermite-lindemann.
-5. $\mathbb{Q}(e, \pi)$ có bậc siêu việt 1 hoặc 2, và không ai biết là bậc nào.
+5. $\mathbb{Q}(e, \pi)$ có bậc siêu việt 1 hoặc 2. Người ta phỏng đoán rằng bậc này bằng 2 (xem phần ghi chú).
 6. Trường hàm của đường tròn (@prop:aclo-circle) là $\mathbb{Q}(x, y)$ với $x$ siêu việt và $y^2 = 1 - x^2$. Bậc siêu việt của nó là 1, với cơ sở $\{x\}$.
 :::
 
@@ -187,6 +193,9 @@ Cho $L$ và $L'$ là các trường đóng đại số có cùng đặc số, v�
 
 ::: proof
 Cho $B$ và $B'$ là các cơ sở siêu việt của $L/k$ và $L'/k$, và cho $\beta \colon B \to B'$ là một song ánh. Vì $B$ và $B'$ độc lập đại số, $\beta$ mở rộng thành một đẳng cấu $\sigma \colon k(B) \to k(B')$, như trong phần thảo luận sau @def:aclo-independent. Bây giờ $L$ đại số trên $k(B)$ và đóng đại số, nên nó là một bao đóng đại số của $k(B)$. Tương tự, $L'$ là một bao đóng đại số của $k(B')$, và do đó của $k(B)$ thông qua $\sigma$. Theo @thm:aclo-uniqueness, $\sigma$ mở rộng thành một đẳng cấu $L \to L'$.
+:::
+
+::: lean prop:aclo-closed-isomorphic
 :::
 
 Với $\mathbb{C}$, bậc siêu việt trên $\mathbb{Q}$ là lực lượng của $\mathbb{R}$. Một cơ sở siêu việt $B$ không thể đếm được: nếu đếm được thì $\mathbb{Q}(B)$ sẽ đếm được, và các phần tử đại số trên nó cũng vậy, theo chứng minh của @prop:aclo-countable, nhưng các phần tử này là toàn bộ $\mathbb{C}$. Một phép đếm cùng loại nhưng chặt hơn cho $|B| = |\mathbb{R}|$.

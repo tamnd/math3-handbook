@@ -4,7 +4,7 @@ title: Independent sets
 
 A graph with few edges has a large [[independent-set|independent set]]: a small random set of vertices holds few edges, and we remove one end of each.
 
-::: theorem thm:altr-independent (Independent sets by deletion)
+::: theorem thm:altr-independent (Independent sets by deletion) {lean="none: the deletion proof uses a random subset with a real probability; the proof is long"}
 Let $G$ be a graph with $n$ vertices and average degree $d \ge 1$. Then
 $$ \alpha(G) \ge \frac{n}{2d} . $$
 :::

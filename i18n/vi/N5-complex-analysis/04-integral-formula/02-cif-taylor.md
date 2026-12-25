@@ -1,7 +1,7 @@
 ---
 title: Hàm chỉnh hình là giải tích
 source: content/N5-complex-analysis/04-integral-formula/02-cif-taylor.md
-source_hash: "0ffb1aea"
+source_hash: "68872f76"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $$ f^{(n)}(z) = \frac{n!}{2\pi i} \oint_{C(a, r)} \frac{f(\zeta)}{(\zeta - z)^{n
 Cho $F(z)$ là vế phải của @eq:cif-formula. Với $n = 0$, phát biểu chính là @thm:cif-integral-formula. Thương sai phân của tích phân là
 $$ \frac{F(z + h) - F(z)}{h} = \frac{1}{2\pi i} \oint_{C(a, r)} \frac{f(\zeta)}{(\zeta - z - h)(\zeta - z)} \, d\zeta . $$
 Khi $h \to 0$, hàm dưới dấu tích phân hội tụ đều trên đường tròn tới $f(\zeta)/(\zeta - z)^2$, vì $|\zeta - z|$ luôn không nhỏ hơn $r - |z - a| > 0$. Vậy $f'(z)$ là tích phân với bình phương, theo @prop:cint-uniform-limit. Cùng bước đó, áp dụng cho tích phân với lũy thừa $n + 1$, cho đạo hàm tiếp theo với thừa số $n + 1$, và quy nạp theo $n$ hoàn tất chứng minh.
+:::
+
+::: lean thm:cif-derivative-formula
 :::
 
 Công thức có thể đọc theo hai cách. Nó tính đạo hàm từ các giá trị trên một đường tròn, và nó tính tích phân từ đạo hàm. Chẳng hạn,

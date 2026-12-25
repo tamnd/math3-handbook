@@ -1,7 +1,7 @@
 ---
 title: Tương đương liên hợp
 source: content/F6-category-theory/06-adjunctions/07-adj-equivalence.md
-source_hash: "235100e6"
+source_hash: "50cc7e14"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một tương đương phạm trù (@def:eqv-equivalence) có hai đẳng cấu 
 
 ::: definition def:adj-adjoint-equivalence (Tương đương liên hợp)
 Một **tương đương liên hợp** giữa $\mathcal{C}$ và $\mathcal{D}$ là một phép liên hợp $F \dashv G$, với $F \colon \mathcal{C} \to \mathcal{D}$, có đơn vị $\eta$ và đối đơn vị $\varepsilon$ là các đẳng cấu tự nhiên.
+:::
+
+::: lean def:adj-adjoint-equivalence
 :::
 
 Một tương đương liên hợp là một tương đương phạm trù, với các đẳng thức tam giác là điều kiện thêm vào. Lấy nghịch đảo các đẳng thức tam giác cho $F(\eta_X)^{-1} \circ \varepsilon_{F(X)}^{-1} = 1$ và $\eta_{G(Y)}^{-1} \circ G(\varepsilon_Y)^{-1} = 1$. Đây là các đẳng thức tam giác cho đơn vị $\varepsilon^{-1} \colon 1 \Rightarrow F \circ G$ và đối đơn vị $\eta^{-1} \colon G \circ F \Rightarrow 1$, nên trong một tương đương liên hợp ta cũng có $G \dashv F$.
@@ -24,6 +27,9 @@ Hàm tử $G$ là một phần của một tương đương, với tương đư�
 Cho $X$ là một vật của $\mathcal{C}$. Ta chứng minh rằng $(F(X), \eta_X)$ là một mũi tên phổ dụng từ $X$ đến $G$. Cho $f \colon X \to G(Y)$. Một cấu xạ $h \colon F(X) \to Y$ thỏa mãn $G(h) \circ \eta_X = f$ khi và chỉ khi $G(h) = f \circ \eta_X^{-1}$. Vì $G$ đầy đủ và trung thành, có đúng một $h$ có tính chất này.
 
 Theo @thm:adj-universal-arrows, các mũi tên phổ dụng $\eta_X$ cho một liên hợp trái của $G$ với đơn vị $\eta$, và hàm tử của nó là hàm tử duy nhất làm cho $\eta$ tự nhiên. Hàm tử $F$ đã cho làm cho $\eta$ tự nhiên, nên liên hợp trái đó là $F$. Cho $\varepsilon'$ là đối đơn vị của phép liên hợp này. Theo @thm:adj-unit-counit, đối đơn vị được xác định bởi song ánh $\varphi(h) = G(h) \circ \eta_X$, nên nó là duy nhất. Vì $G$ đầy đủ và trung thành, $\varepsilon'$ là một đẳng cấu tự nhiên theo @thm:adj-reflective. Theo nhận xét trước định lý, $G \dashv F$.
+:::
+
+::: lean thm:adj-adjoint-equivalence
 :::
 
 Đặc biệt, một tương đương nghịch đảo của $F$ vừa là một liên hợp trái vừa là một liên hợp phải của $F$. Theo @thm:adj-unique, nó là duy nhất sai khác một đẳng cấu tự nhiên. Sau đây là ba trường hợp cụ thể.
@@ -42,6 +48,9 @@ Cho $F \dashv G$ là một phép liên hợp với $F \colon \mathcal{C} \to \ma
 
 ::: proof
 Cho $X$ thuộc $\mathcal{C}_1$. Đẳng thức tam giác thứ nhất nói rằng $\varepsilon_{F(X)} \circ F(\eta_X) = 1_{F(X)}$. Vì $F(\eta_X)$ là một đẳng cấu, $\varepsilon_{F(X)} = F(\eta_X)^{-1}$ cũng là một đẳng cấu, nên $F(X)$ thuộc $\mathcal{D}_1$. Tương tự, đẳng thức tam giác thứ hai cho $\eta_{G(Y)} = G(\varepsilon_Y)^{-1}$ với $Y$ thuộc $\mathcal{D}_1$, nên $G(Y)$ thuộc $\mathcal{C}_1$. Các thu hẹp của $\eta$ và $\varepsilon$ là các đẳng cấu tự nhiên giữa các hàm tử đã thu hẹp, và chúng thỏa mãn các đẳng thức tam giác, vì các đẳng thức này đúng trong $\mathcal{C}$ và $\mathcal{D}$. Vậy chúng tạo thành một tương đương liên hợp.
+:::
+
+::: lean prop:adj-fixed
 :::
 
 Với một liên thông Galois, @prop:adj-galois-closure nói nhiều hơn: mọi phần tử $f(x)$ đều thuộc $\mathcal{D}_1$ và mọi $g(y)$ đều thuộc $\mathcal{C}_1$. Với các ảnh qua một ánh xạ, $\mathcal{C}_1$ là tập các hợp của các thớ và $\mathcal{D}_1$ là tập các tập con của ảnh, như trong @fig:adj-galois. Với các tập không điểm và các iđêan triệt tiêu của các đa thức trên một trường đóng đại số, $\mathcal{C}_1$ gồm các tập không điểm của các tập đa thức. Định lý Nullstellensatz của Hilbert nói rằng $\mathcal{D}_1$ gồm các iđêan căn. Với một phạm trù con phản xạ, $\varepsilon$ là một đẳng cấu ở mọi nơi, và $\mathcal{C}_1$ là phạm trù con đầy gồm các vật đẳng cấu với các vật của $\mathcal{A}$. Với abel hóa, $\mathcal{C}_1$ chứa các nhóm abel.

@@ -32,7 +32,7 @@ The same vector gives the values of functions. Let $k_w = (1, \overline{w}, \ove
 
 A closed subspace $E$ with $S(E) \subseteq E$ is called invariant under $S$. Beurling described all of them [@beurling1949]. We state his theorem without proof. A bounded holomorphic function $u$ on $\mathbb{D}$ is called inner if $|u| \le 1$ and the radial limits of $u$ have modulus $1$ at almost every point of the circle.
 
-::: theorem thm:sptr-beurling (Beurling's theorem)
+::: theorem thm:sptr-beurling (Beurling's theorem) {lean="none: Mathlib has no Hardy space and no inner functions, and the book states the theorem without a proof"}
 Let $E \ne \{0\}$ be a closed subspace of $H^2$ with $S(E) \subseteq E$. Then $E = u H^2 = \{ u F : F \in H^2 \}$ for an inner function $u$, which is unique up to a factor of modulus $1$.
 :::
 
@@ -42,7 +42,7 @@ For $E = E_w$, the function $u$ is the factor $\frac{z - w}{1 - \overline{w} z}$
 
 N5 proved that the zeros $a_n$ of a bounded holomorphic function $h$ on $\mathbb{D}$ satisfy $\sum_n (1 - |a_n|) < \infty$, and that the Blaschke product with these zeros converges (@thm:ent-blaschke-condition). Dividing by it keeps $h$ bounded.
 
-::: proposition prop:sptr-blaschke-factorization (Blaschke factorization)
+::: proposition prop:sptr-blaschke-factorization (Blaschke factorization) {lean="none: Mathlib has no infinite Blaschke products and no Hardy space"}
 Let $h$ be holomorphic and bounded on $\mathbb{D}$, not $0$ everywhere, and let $c = \sup_{\mathbb{D}} |h|$. Let $B$ be the Blaschke product @eq:ent-blaschke-infinite with the zeros of $h$, repeated by their orders. Then $h = B u$, where $u$ is holomorphic on $\mathbb{D}$, has no zeros, and $\sup_{\mathbb{D}} |u| = c$.
 :::
 

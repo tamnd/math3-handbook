@@ -71,8 +71,8 @@ assert min(high(s) - low(s) for s in SS) > 0.2
 
 ALT = ("Two panels. (a) A slanted parallelogram. A straight arrow line gamma crosses it from its left to its right "
        "side, and above it a wavy line gamma prime does the same; the band between them is shaded. (b) A torus. The "
-       "two lines are closed loops round the ring, one on the outer side and one on the upper side, and the band "
-       "between them is shaded.")
+       "two lines are closed loops round the ring, gamma on the outer side and gamma prime near the hole, and the "
+       "band between them is shaded.")
 
 
 def draw_curve(c, pts, color, width):

@@ -1,7 +1,7 @@
 ---
 title: Vectơ ngẫu nhiên và hàm phân phối đồng thời
 source: content/P1-probability/07-joint-distributions/01-jd-random-vectors.md
-source_hash: "3ba67120"
+source_hash: "35e8dcc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \omega \mapsto \big(X_1(\omega), \ldots, X_n(\omega)\big) $$
 từ $\Omega$ vào $\mathbb{R}^n$ là một **vectơ ngẫu nhiên**. Ta viết nó là $(X_1, \ldots, X_n)$, và với $n = 2$ ta viết $(X, Y)$ và gọi nó là một cặp ngẫu nhiên.
 :::
 
+::: lean def:random-vector
+:::
+
 Các biến cố về một biến ngẫu nhiên là các tập $\{X \in B\}$ với $B$ là các tập Borel của đường thẳng. Với một cặp, ta cần các tập Borel của mặt phẳng. Các hình chữ nhật $(a, b] \times (c, d]$ đóng vai trò của các khoảng: σ-đại số $\mathcal{B}(\mathbb{R}^2)$ các tập Borel của mặt phẳng là σ-đại số nhỏ nhất gồm các tập con của $\mathbb{R}^2$ chứa mọi hình chữ nhật. Mỗi tập mở của mặt phẳng là một hợp đếm được của các hình chữ nhật có đỉnh hữu tỉ, nên các tập mở, tập đóng, hình tròn, tam giác và nửa mặt phẳng đều là tập Borel. Cùng cách xây dựng đó với các hình hộp cho $\mathcal{B}(\mathbb{R}^n)$.
 
 ::: proposition prop:jd-vector-events (Các biến cố của một vectơ ngẫu nhiên)
@@ -25,9 +28,9 @@ là một độ đo xác suất trên $(\mathbb{R}^2, \mathcal{B}(\mathbb{R}^2))
 :::
 
 ::: proof
-Gọi $\mathcal{G}$ là họ các tập $B \subseteq \mathbb{R}^2$ sao cho $\{(X, Y) \in B\}$ là một biến cố. [[preimage]] của một phần bù là phần bù của tạo ảnh, và tạo ảnh của một hợp đếm được là hợp của các tạo ảnh. Vậy $\mathcal{G}$ là một σ-đại số. Với một hình chữ nhật,
+Gọi $\mathcal{G}$ là họ các tập $B \subseteq \mathbb{R}^2$ sao cho $\{(X, Y) \in B\}$ là một biến cố. [[preimage]] của một phần bù là phần bù của nghịch ảnh, và nghịch ảnh của một hợp đếm được là hợp của các nghịch ảnh. Vậy $\mathcal{G}$ là một σ-đại số. Với một hình chữ nhật,
 $$ \{(X, Y) \in (a, b] \times (c, d]\} = \{a < X \le b\} \cap \{c < Y \le d\} , $$
-là giao của hai biến cố, nên $\mathcal{G}$ chứa mọi hình chữ nhật. Vì $\mathcal{B}(\mathbb{R}^2)$ là σ-đại số nhỏ nhất có tính chất này nên $\mathcal{B}(\mathbb{R}^2) \subseteq \mathcal{G}$. Hàm $\mu_{X,Y}$ là một xác suất: $\mu_{X,Y}(\mathbb{R}^2) = \mathbb{P}(\Omega) = 1$, và tạo ảnh của các tập rời nhau thì rời nhau, nên tính cộng tính đếm được chuyển từ $\mathbb{P}$ sang $\mu_{X,Y}$.
+là giao của hai biến cố, nên $\mathcal{G}$ chứa mọi hình chữ nhật. Vì $\mathcal{B}(\mathbb{R}^2)$ là σ-đại số nhỏ nhất có tính chất này nên $\mathcal{B}(\mathbb{R}^2) \subseteq \mathcal{G}$. Hàm $\mu_{X,Y}$ là một xác suất: $\mu_{X,Y}(\mathbb{R}^2) = \mathbb{P}(\Omega) = 1$, và nghịch ảnh của các tập rời nhau thì rời nhau, nên tính cộng tính đếm được chuyển từ $\mathbb{P}$ sang $\mu_{X,Y}$.
 :::
 
 ::: lean prop:jd-vector-events
@@ -43,6 +46,9 @@ Với một biến, xác suất của các nửa đường thẳng $(-\infty, x]
 **Hàm phân phối đồng thời** của một vectơ ngẫu nhiên $(X, Y)$ là hàm $F_{X,Y} : \mathbb{R}^2 \to [0, 1]$,
 $$ F_{X,Y}(x, y) = \mathbb{P}(X \le x, \ Y \le y) . $$
 Với một vectơ ngẫu nhiên $(X_1, \ldots, X_n)$, nó là $F(x_1, \ldots, x_n) = \mathbb{P}(X_1 \le x_1, \ldots, X_n \le x_n)$.
+:::
+
+::: lean def:joint-cdf
 :::
 
 ::: example ex:jd-two-dice-cdf (Hai con xúc xắc)
@@ -69,12 +75,18 @@ $$ F(b, d) = \mathbb{P}(a < X \le b, c < Y \le d) + F(a, d) + F(b, c) - F(a, c) 
 3. đến 5. Do tính đơn điệu, chỉ cần lấy $x = -n$, $y = n$ hoặc $h = k = 1/n$. Các biến cố $\{X \le -n, Y \le y\}$ giảm về tập rỗng, các biến cố $\{X \le x, Y \le n\}$ tăng lên $\{X \le x\}$, và các biến cố $\{X \le x + 1/n, Y \le y + 1/n\}$ giảm về $\{X \le x, Y \le y\}$. Tính liên tục của xác suất (@thm:continuity-of-probability) cho các giới hạn.
 :::
 
+::: lean thm:jd-joint-cdf-properties
+:::
+
 Phần 1 là điều mới so với trường hợp một biến: tính đơn điệu theo từng biến là chưa đủ. Lấy $F(x, y) = 1$ khi $x + y \ge 0$ và $F(x, y) = 0$ trong trường hợp còn lại. Hàm $F$ này không giảm theo từng biến và có các giới hạn 0 và 1. Nhưng với hình vuông $(-1, 1] \times (-1, 1]$, phần 1 sẽ cho $F(1, 1) - F(-1, 1) - F(1, -1) + F(-1, -1) = 1 - 1 - 1 + 0 = -1$. Vậy $F$ này không phải là hàm phân phối đồng thời của bất kỳ vectơ ngẫu nhiên nào.
 
 Như với một biến, hàm phân phối đồng thời xác định phân phối đồng thời. Họ các hình chữ nhật đóng với phép giao và sinh ra $\mathcal{B}(\mathbb{R}^2)$, nên tính duy nhất của độ đo mà ta đã dùng cho @thm:rv-uniqueness áp dụng được.
 
 ::: theorem thm:jd-joint-cdf-determines (Hàm phân phối đồng thời xác định phân phối đồng thời)
 Nếu hai vectơ ngẫu nhiên $(X, Y)$ và $(X', Y')$ có cùng hàm phân phối đồng thời thì $\mathbb{P}((X, Y) \in B) = \mathbb{P}((X', Y') \in B)$ với mọi tập Borel $B \subseteq \mathbb{R}^2$. (Chứng minh trong N6.)
+:::
+
+::: lean thm:jd-joint-cdf-determines
 :::
 
 ## Một ví dụ mẫu

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/10-monoidal-closed/summary.md
-source_hash: "fec36345"
+source_hash: "31f70440"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,6 @@ reviewed_by: ""
 | $\lambda_{A}$ | phép đơn vị trái của một phạm trù monoidal, từ $I \otimes A$ tới $A$ | @sec:mcc-monoidal |
 | $\rho_{A}$ | phép đơn vị phải của một phạm trù monoidal, từ $A \otimes I$ tới $A$ | @sec:mcc-monoidal |
 | $\sigma_{A, B}$ | phép bện của một phạm trù monoidal bện, từ $A \otimes B$ tới $B \otimes A$ | @sec:mcc-braided |
-| $[A, B]$ | hom trong của hai vật A và B của một phạm trù monoidal đóng | @sec:mcc-closed |
-| $B^{A}$ | vật lũy thừa của A và B trong một phạm trù đóng Descartes | @sec:mcc-closed |
-| $\operatorname{ev}$ | cấu xạ thế giá trị của một hom trong hoặc của một vật lũy thừa | @sec:mcc-closed |
+| $[A, B]$ | hom trong của hai vật $A$ và $B$ của một phạm trù monoidal đóng | @sec:mcc-closed |
+| $B^{A}$ | vật lũy thừa của $A$ và $B$ trong một phạm trù đóng Descartes | @sec:mcc-closed |
+| $\operatorname{ev}$ | cấu xạ lấy giá trị của một hom trong hoặc của một vật lũy thừa | @sec:mcc-closed |

@@ -33,7 +33,7 @@ The gap $f(x_k) - f^*$ of gradient descent with $t = 1/L$ on $\frac12 (x^2 + \ka
 
 For a function of class $C^2$ the step of gradient descent is a [[metric-contraction|contraction]] of $\mathbb{R}^n$, and Banach's fixed point theorem (@thm:cmap-banach) gives the rate of the distance.
 
-::: proposition prop:gdes-contraction (The step of gradient descent is a contraction)
+::: proposition prop:gdes-contraction (The step of gradient descent is a contraction) {lean="none: Mathlib has no Hessian bounds for functions of several variables"}
 Let $f$ be of class $C^2$ with $\mu I \preceq \nabla^2 f(x) \preceq L I$ for all $x$, where $0 < \mu \le L$. For $t > 0$ let $T(x) = x - t \nabla f(x)$. Then $T$ is Lipschitz with the constant
 $$ q(t) = \max \big( \lvert 1 - t\mu \rvert , \lvert 1 - tL \rvert \big) . $$ {#eq:gdes-contraction-factor}
 For $0 < t < 2/L$ we have $q(t) < 1$, and the iterates of gradient descent with the step $t$ satisfy
@@ -66,7 +66,7 @@ The best step needs $\mu$, which is often unknown; exact line search avoids this
 
 ## Steps for a tolerance
 
-::: corollary cor:gdes-iteration-count (Steps for a tolerance)
+::: corollary cor:gdes-iteration-count (Steps for a tolerance) {lean="none: the proof needs the convergence rates of gradient descent, which Mathlib does not have"}
 Let $\varepsilon > 0$ and $\delta > 0$.
 
 1. If $f$ is convex and L-smooth with a minimizer $x^*$, gradient descent with $t = 1/L$ has $f(x_k) - f^* \le \varepsilon$ for all $k \ge L \lVert x_0 - x^* \rVert^2 / (2\varepsilon)$.

@@ -12,6 +12,9 @@ The first rule keeps the least $k$ whose components hold a given share of the to
 The **scree plot** of a data matrix is the plot of the variances $\lambda_j$ of its principal components against $j = 1, 2, \dots$.
 :::
 
+::: lean def:eym-scree
+:::
+
 R. Cattell named the plot after the scree, the loose stones at the foot of a cliff [@cattell1966]. The large eigenvalues form the cliff, and the small ones lie in a flat slope of rubble. His rule keeps the components before the slope begins, at the bend or elbow of the plot. The elbow is easy to see in a clean example and hard to see in real data. The digits in @fig:eym-scree fall fast over the first six components and then slowly, with no sharp bend.
 
 ::: figure fig:eym-scree {fig=c5-eym-scree width=0.9}

@@ -1,7 +1,7 @@
 ---
 title: Đại lượng trục
 source: content/P2-statistics/05-interval-estimation/02-cint-pivots.md
-source_hash: "d8f9e072"
+source_hash: "59fc67e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Khoảng của @ex:cint-uniform-max đến từ một đại lượng, $\frac{M}
 
 ::: definition def:cint-pivot (Đại lượng trục)
 Một **đại lượng trục** là một hàm $Q(X, \theta)$ của dữ liệu và tham số sao cho phân phối của nó dưới $P_\theta$ là như nhau với mọi $\theta \in \Theta$, và đã biết.
+:::
+
+::: lean def:cint-pivot
 :::
 
 Một đại lượng trục không phải là một thống kê, vì nó chứa $\theta$. Với một mẫu chuẩn có $\sigma$ đã biết, $\frac{\sqrt n(\bar X_n - \mu)}{\sigma}$ là một đại lượng trục có phân phối $\mathcal N(0, 1)$. Khi $\sigma$ chưa biết, ta thay nó bằng $S_n$: theo @cor:sdist-t-normal-sample, $\frac{\sqrt n(\bar X_n - \mu)}{S_n}$ có phân phối $t(n - 1)$ với mọi $\mu$ và $\sigma$.
@@ -26,6 +29,9 @@ $$ P_\theta(\theta \in C(X)) = G(b) - G(a) = 1 - \alpha_2 - \alpha_1 = 1 - \alph
 Nếu $Q(x, \cdot)$ liên tục và tăng ngặt, thì tập các $\theta$ với $a \le Q(x, \theta) \le b$ là khoảng nằm giữa các nghiệm của $Q(x, \theta) = a$ và $Q(x, \theta) = b$, cắt theo $\Theta$. Một $Q$ giảm cũng vậy, với hai đầu mút đổi chỗ cho nhau.
 :::
 
+::: lean thm:cint-pivot-interval
+:::
+
 Lựa chọn thường dùng là $\alpha_1 = \alpha_2 = \frac\alpha2$, hai đuôi bằng nhau. @fig:cint-pivot cho thấy bước đi từ phân phối của đại lượng trục đến khoảng, với đại lượng trục $t$.
 
 ::: theorem thm:cint-t-interval (Khoảng $t$)
@@ -36,6 +42,9 @@ là một khoảng tin cậy cho $\mu$ với mức chính xác $1 - \alpha$.
 
 ::: proof
 Đại lượng trục $T = \frac{\sqrt n(\bar X_n - \mu)}{S_n}$ có phân phối $t(n - 1)$ với mọi $(\mu, \sigma)$ (@cor:sdist-t-normal-sample), và hàm phân phối của nó liên tục. Lấy $a = -t_{n-1,\alpha/2}$ và $b = t_{n-1,\alpha/2}$; phân phối đối xứng, nên mỗi đuôi có khối lượng $\frac\alpha2$. Ánh xạ $\mu \mapsto T$ giảm ngặt, và $-t_{n-1,\alpha/2} \le T \le t_{n-1,\alpha/2}$ tương đương với $\bar X_n - t_{n-1,\alpha/2} \frac{S_n}{\sqrt n} \le \mu \le \bar X_n + t_{n-1,\alpha/2} \frac{S_n}{\sqrt n}$. @thm:cint-pivot-interval cho mức.
+:::
+
+::: lean thm:cint-t-interval
 :::
 
 Đây là **khoảng t**. Điểm $t_{n-1, \alpha/2}$ lớn hơn $z_{\alpha/2}$, và phần rộng thêm là cái giá cho việc ước lượng $\sigma$. Với $\alpha = 0.05$, $t_{9, 0.025} = 2.262$, $t_{29, 0.025} = 2.045$, và giới hạn là $z_{0.025} = 1.960$.
@@ -60,6 +69,9 @@ là một khoảng tin cậy cho $\sigma^2$ với mức chính xác $1 - \alpha$
 
 ::: proof
 Theo @thm:sdist-normal-sample, $Q = \frac{(n-1) S_n^2}{\sigma^2}$ có phân phối $\chi^2(n - 1)$ với mọi $(\mu, \sigma)$, nên nó là một đại lượng trục có hàm phân phối liên tục. Nó giảm theo $\sigma^2$, và $\chi^2_{n-1,1-\alpha/2} \le Q \le \chi^2_{n-1,\alpha/2}$ cho khoảng. Ánh xạ $\sigma^2 \mapsto \sigma$ tăng, nên các biến cố cho $\sigma^2$ và cho $\sigma$ là một.
+:::
+
+::: lean prop:cint-variance-interval
 :::
 
 ::: example ex:cint-sleep-variance (Độ phân tán của số giờ ngủ thêm)

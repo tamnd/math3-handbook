@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.68pt" height="137.45pt" viewBox="0 0 315.68 137.45">
 <!-- figure n2-operator-norm from figs/N2/n2-operator-norm.py, function operator_norm; fig:rn-operator-norm -->
-<metadata id="m3-figure">{"name": "n2-operator-norm", "source": "figs/N2/n2-operator-norm.py", "function": "operator_norm", "labels": ["fig:rn-operator-norm"], "sha256": "5f40d4779f3ed4f18337bb180e143fdebebce6ee0d94c0e6cba860f2f522825d", "alt": "Two panels with axes. On the left, the unit circle with a unit vector u at an angle of about 58 degrees, and a shorter grey unit vector w at a right angle to it. On the right, the image of the circle under the shear S, a tilted ellipse. The arrow S u is its longest radius, of length about 1.618. A second arrow, at a right angle to it, is the shortest radius, of length about 0.618."}</metadata>
+<metadata id="m3-figure">{"name": "n2-operator-norm", "source": "figs/N2/n2-operator-norm.py", "function": "operator_norm", "labels": ["fig:rn-operator-norm"], "sha256": "33ca1ca7c4ff9583f538140050c6f5334b1b805a3fc70c6e85e0887f8fe0e9d4", "alt": "Two panels with axes. On the left, the unit circle with a unit vector u at an angle of about 58 degrees, and a grey unit vector w at a right angle to it. On the right, the image of the circle under the shear S, a tilted ellipse. The arrow S u is its longest radius, of length about 1.618. A second arrow, at a right angle to it, is the shortest radius, of length about 0.618."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

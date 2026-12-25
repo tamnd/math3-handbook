@@ -86,6 +86,9 @@ theorem krn_feature_gram {X E : Type*} [NormedAddCommGroup E] [InnerProductSpace
 ```
 :::
 
+::: lean exr:krn-lean-gram
+:::
+
 ## Talk about it
 
 - The width and the penalty decide most of the result on the tumours. Who should choose them, and on which data?

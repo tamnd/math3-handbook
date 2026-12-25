@@ -9,6 +9,9 @@ For an integer $n \ge 0$, the **Bell number** $B_n$ is the number of partitions 
 $$ B_n = \sum_{k=0}^{n} S(n, k) . $$
 :::
 
+::: lean def:bell-number
+:::
+
 The row sums of @fig:ptn-stirling-triangle give
 $$ B_0, B_1, \dots, B_{10} = 1, 1, 2, 5, 15, 52, 203, 877, 4140, 21147, 115975 . $$
 The value $B_3 = 5$ is the count of F1 Chapter 6 (@ex:rel-partitions-small). By @thm:equivalence-partition, $B_n$ is also the number of equivalence relations on an $n$-set.
@@ -60,6 +63,9 @@ We use induction on $n$. For $n = 0$ both sides are 1. Let $n \ge 1$, and assume
 Now let $1 \le k \le n$, and assume the formula for $A(n, k - 1)$. By the rule of the triangle and the two formulas,
 $$ A(n, k) = \sum_{j} \binom{k-1}{j} B_{n-k+1+j} + \sum_{j} \binom{k-1}{j} B_{n-k+j} = \sum_{j} \Bigl( \binom{k-1}{j-1} + \binom{k-1}{j} \Bigr) B_{n-k+j} , $$
 where the first sum was shifted from $j$ to $j - 1$. Pascal's rule @eq:bin-pascal-rule turns the bracket into $\binom{k}{j}$. This proves the formula for $k$. For $k = n$ it gives $A(n, n) = \sum_j \binom{n}{j} B_j = B_{n+1}$, again by @eq:ptn-bell-rule.
+:::
+
+::: lean prop:ptn-bell-triangle
 :::
 
 The triangle needs about $n^2/2$ additions for $B_0, \dots, B_n$ and keeps only one row at a time. The Bell numbers grow fast: $B_{25}$ still fits into 64 bits, but $B_{26}$ does not. The Go version in `examples/D1/stirling` uses the big integers of `math/big`:

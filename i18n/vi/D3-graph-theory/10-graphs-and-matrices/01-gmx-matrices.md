@@ -1,7 +1,7 @@
 ---
 title: Các ma trận của một đồ thị
 source: content/D3-graph-theory/10-graphs-and-matrices/01-gmx-matrices.md
-source_hash: "5c8b92e0"
+source_hash: "a3acca1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Một cách đánh số mới cho các đỉnh thay $A$ bởi $P^{\mathsf T}AP$ 
 $$ \sum_i \lambda_i = 0 , \qquad \sum_i \lambda_i^2 = 2m , \qquad \sum_i \lambda_i^3 = 6 \cdot (\text{số tam giác}) . $$
 Với $L$, vectơ $\mathbf{1}$ gồm toàn số 1 thỏa $L\mathbf{1} = \mathbf{0}$, nên $\mu_1 = 0$. Theo @eq:gmx-laplacian-form, $\mathbf{x}^{\mathsf T}L\mathbf{x} \ge 0$ với mọi $\mathbf{x}$, nên mọi $\mu_i \ge 0$. Nếu $G$ là $k$-chính quy, thì $L = kI - A$ và $\mu_i = k - \lambda_i$.
 
-::: proposition prop:gmx-spectra-examples (Một số phổ)
+::: proposition prop:gmx-spectra-examples (Một số phổ) {lean="none: needs the spectra of six families of graphs, and each one is a long computation"}
 1. $K_n$ có trị riêng $n - 1$ một lần và $-1$ với bội $n - 1$.
 2. $K_{p,q}$ có các trị riêng $\sqrt{pq}$ và $-\sqrt{pq}$ mỗi trị một lần, và $0$ với bội $p + q - 2$.
 3. Chu trình $C_n$ có các trị riêng $2\cos(2\pi j/n)$ với $j = 0, 1, \dots, n - 1$.

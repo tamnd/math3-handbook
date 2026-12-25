@@ -42,6 +42,9 @@ where $Ax$ is the product in the $S$-module $(E_{11}N)^n$. So $\varphi_N$ is $S$
 The map $f^n$ commutes with matrices since $f$ is $R$-linear, and $g$ commutes with each matrix, so it maps $E_{11}N$ into $E_{11}N'$ and $g\varphi_N = \varphi_{N'}g^n$.
 :::
 
+::: lean thm:mrt-matrix
+:::
+
 By part 3, $M$ is simple exactly when $M^n$ is simple, and part 4 of @thm:mrt-keeps shows the same for projective modules. The function `Glue` of `examples/A6/morita` computes $\varphi_N$ for modules given by matrices (@alg:mrt-columns).
 
 ::: example ex:mrt-lattices (Two lattices of submodules)
@@ -52,7 +55,7 @@ For $R = k$ and $M = k$, the column module $M^n = k^n$ over $M_n(k)$ has two sub
 Matched lattices over $\mathbb{F}_2$. Left: the submodules of $\mathbb{F}_2^2$ over $M_2(\mathbb{F}_2)$ and of $\mathbb{F}_2$ over $\mathbb{F}_2$, two each. Right: the five left ideals of $M_2(\mathbb{F}_2)$ and the five subspaces of $\mathbb{F}_2^2$.
 :::
 
-::: algorithm alg:mrt-columns (The two passages for modules given by matrices)
+::: algorithm alg:mrt-columns (The two passages for modules given by matrices) {lean="none: the proof needs modules over a free algebra given by matrices and a long computation, which are not in Lean yet"}
 Input: a prime $p$, $n \geq 1$, and a module $N = \mathbb{F}_p^D$ over $M_n(R)$, $R = \mathbb{F}_p\langle t_1, \dots, t_s \rangle$, given by matrices for the $E_{ij}$ and the $t_kI$. Output: the module $E_{11}N$ and the matrix of $\varphi_N$.
 
 1. check that $E_{ij}E_{kl}$ is $E_{il}$ for $j = k$ and $0$ otherwise, that $\sum_i E_{ii} = 1$, and that each $t_kI$ commutes with each $E_{ij}$

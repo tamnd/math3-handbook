@@ -14,6 +14,9 @@ $$ f\big((1 - t)\mathbf{x} + t\mathbf{y}\big) \le (1 - t) f(\mathbf{x}) + t f(\m
 for all $\mathbf{x}, \mathbf{y} \in C$ and all $t \in [0, 1]$. It is **strictly convex** when the inequality is strict for $\mathbf{x} \ne \mathbf{y}$ and $0 < t < 1$.
 :::
 
+::: lean def:convex-function-rn
+:::
+
 The point $(1 - t)\mathbf{x} + t\mathbf{y}$ runs along the segment from $\mathbf{x}$ to $\mathbf{y}$, and the right side of @eq:ext-convex runs along the chord of the graph. So $f$ is convex exactly when, on each segment in $C$, the function of one variable $\varphi(t) = f\big(\mathbf{x} + t(\mathbf{y} - \mathbf{x})\big)$ is convex in the sense of N1. @fig:ext-convex-bowl shows a chord and a restriction.
 
 ::: figure fig:ext-convex-bowl {fig=n2-convex-bowl width=0.95}
@@ -35,7 +38,10 @@ $$ f(\mathbf{x}) \ge f(\mathbf{z}) + \nabla f(\mathbf{z}) \cdot (\mathbf{x} - \m
 Multiply the first by $1 - t$ and the second by $t$, and add. Since $(1 - t)(\mathbf{x} - \mathbf{z}) + t(\mathbf{y} - \mathbf{z}) = \mathbf{0}$, the result is $(1 - t) f(\mathbf{x}) + t f(\mathbf{y}) \ge f(\mathbf{z})$.
 :::
 
-::: proposition prop:ext-convex-hessian (Convexity and the Hessian matrix)
+::: lean prop:ext-convex-tangent
+:::
+
+::: proposition prop:ext-convex-hessian (Convexity and the Hessian matrix) {lean="none: the proof needs Taylor's formula of order two in R^n, which this library has not stated yet"}
 Let $C \subseteq \mathbb{R}^n$ be open and convex, and let $f \colon C \to \mathbb{R}$ be of class $C^2$.
 
 1. The function $f$ is convex if and only if $H_f(\mathbf{x})$ is positive semidefinite for each $\mathbf{x} \in C$.

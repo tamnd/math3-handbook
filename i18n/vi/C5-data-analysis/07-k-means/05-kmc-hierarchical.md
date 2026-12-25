@@ -1,7 +1,7 @@
 ---
 title: "Phân cụm phân cấp"
 source: content/C5-data-analysis/07-k-means/05-kmc-hierarchical.md
-source_hash: "950b2462"
+source_hash: "c090c5f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Một **tiêu chí liên kết** cho độ bất tương đồng $d(A, B)$ của
 4. liên kết Ward: $d(A, B) = W(A \cup B) - W(A) - W(B)$, mức tăng của tổng bình phương trong cụm khi $A$ và $B$ gộp lại.
 :::
 
+::: lean def:kmc-linkage
+:::
+
 Liên kết đơn nhìn vào cặp gần nhất, nên hai cụm gần nhau khi có một chuỗi điểm nối chúng. Liên kết đầy đủ nhìn vào cặp xa nhất, nên nó giữ đường kính của mỗi cụm nhỏ. Liên kết trung bình nằm giữa hai cách này. Liên kết Ward lấy mục tiêu của k-means và gộp hai cụm có hợp làm $W$ tăng ít nhất. Mỗi lần gộp có một độ cao, là độ bất tương đồng $d(A, B)$ của hai cụm mà nó gộp.
 
 ::: proposition prop:kmc-ward (Chi phí của một lần gộp Ward)
@@ -32,6 +35,9 @@ $$ W(A \cup B) - W(A) - W(B) = \frac{a b}{a + b} \, \lVert \bar a - \bar b \rVer
 Trung bình của $A \cup B$ là $m = (a \bar a + b \bar b)/(a + b)$. Áp dụng @eq:kmc-mean cho các điểm của $A$ với $c = m$, và cho các điểm của $B$, rồi cộng lại:
 $$ W(A \cup B) = W(A) + W(B) + a \lVert \bar a - m \rVert^2 + b \lVert \bar b - m \rVert^2 . $$
 Ở đây $\bar a - m = \frac{b}{a + b} (\bar a - \bar b)$ và $\bar b - m = -\frac{a}{a + b} (\bar a - \bar b)$. Vậy hai số hạng cuối bằng $\frac{a b^2 + b a^2}{(a + b)^2} \lVert \bar a - \bar b \rVert^2 = \frac{ab}{a + b} \lVert \bar a - \bar b \rVert^2$.
+:::
+
+::: lean prop:kmc-ward
 :::
 
 Vậy liên kết Ward chỉ cần các kích thước và các trung bình. Với hai điểm, nó bằng $\frac12 e_{il}^2$. Nói chung, thừa số $ab/(a + b)$ nằm giữa $\frac12 \min(a, b)$ và $\min(a, b)$, nên một cụm lớn phải trả nhiều hơn một cụm nhỏ để gộp ở cùng một khoảng cách. Độ cao của mọi lần gộp cộng lại bằng $W$ của một cụm duy nhất, tức tổng $T$ của @eq:kmc-total.
@@ -56,6 +62,9 @@ $$ a \lVert \bar a - \bar c \rVert^2 + b \lVert \bar b - \bar c \rVert^2 = \frac
 Theo @prop:kmc-ward, $(a + c) \, s = a c \lVert \bar a - \bar c \rVert^2$, $(b + c) \, t = b c \lVert \bar b - \bar c \rVert^2$ và $c \, d(A, B) = c \frac{ab}{a + b} \lVert \bar a - \bar b \rVert^2$. Vậy tử số của vế phải của @eq:kmc-lance-williams là
 $$ (a + c) s + (b + c) t - c \, d(A, B) = c (a + b) \lVert m - \bar c \rVert^2 . $$
 Chia cho $a + b + c$, ta được $\frac{(a + b) c}{a + b + c} \lVert m - \bar c \rVert^2 = d(A \cup B, C)$ theo @prop:kmc-ward.
+:::
+
+::: lean thm:kmc-lance-williams
 :::
 
 Công thức cập nhật còn cho thấy các độ cao không bao giờ giảm. Cho $A$ và $B$ là cặp có độ bất tương đồng nhỏ nhất, nên $s, t \ge d(A, B)$. Khi đó $\min(s, t)$, $\max(s, t)$ và một trung bình có trọng số của $s$ và $t$ đều ít nhất bằng $d(A, B)$. Với liên kết Ward, vế phải ít nhất bằng $\frac{(a + c) + (b + c) - c}{a + b + c} \, d(A, B) = d(A, B)$. Vậy không lần gộp nào sau đó thấp hơn lần gộp trước, và các lần gộp có thể được vẽ thành một cây có độ cao.
@@ -95,7 +104,7 @@ Hai dải, mỗi dải 50 điểm, và một nhóm tròn 25 điểm, được c�
 
 Độ bất tương đồng liên kết đơn của hai cụm là cạnh ngắn nhất giữa chúng trong đồ thị đầy đủ trên các điểm, với các khoảng cách $e_{il}$ làm trọng số. Thuật toán Kruskal cũng thêm cạnh ngắn nhất giữa hai thành phần ở mỗi bước (@alg:kruskal). Gower và Ross nhận thấy rằng hai phương pháp là một [@gower1969].
 
-::: theorem thm:kmc-single-mst (Gower và Ross)
+::: theorem thm:kmc-single-mst (Gower và Ross) {lean="none: Mathlib không có cây khung nhỏ nhất, cũng không có thuật toán Kruskal, nên không so sánh được với các lần gộp của liên kết đơn"}
 Cho các khoảng cách $e_{il}$ của các cặp điểm đôi một khác nhau. Cho $e_1, \dots, e_{n-1}$ là các cạnh mà thuật toán Kruskal thêm vào trên đồ thị đầy đủ trên các điểm với các trọng số $e_{il}$, theo thứ tự đó. Chúng tạo thành một cây khung nhỏ nhất $F_{n-1}$ theo @thm:kruskal-correct. Khi đó lần gộp thứ $t$ của liên kết đơn gộp hai cụm mà $e_t$ nối, ở độ cao bằng độ dài của nó. Vậy $k$ cụm của liên kết đơn là các thành phần của $F_{n-1}$ sau khi bỏ $k - 1$ cạnh dài nhất của nó.
 :::
 

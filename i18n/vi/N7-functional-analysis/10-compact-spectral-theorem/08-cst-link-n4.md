@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: bài toán Sturm-Liouville"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/08-cst-link-n4.md
-source_hash: "0a40b2fd"
+source_hash: "e6ff7b81"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $L^2_w$ là $L^2[a, b]$ với tích trong $\langle f, g \rangle_w = \int_a^b
 
 Hạt nhân của $T_G$ là $\{0\}$. Cho $T_G f = 0$, và cho $y$ thuộc lớp $C^2$ thỏa các điều kiện @eq:strm-conditions. Khi đó $g = L y / w$ liên tục và $y = T_G g$, nên $\langle y, f \rangle_w = \langle g, T_G f \rangle_w = 0$. Các hàm $y$ này bao gồm các hàm thuộc lớp $C^2$ triệt tiêu gần $a$ và $b$, và các hàm đó trù mật trong $L^2_w$. Vậy $f = 0$.
 
-::: proposition prop:cst-sturm-liouville (Bài toán Sturm-Liouville và định lý phổ)
+::: proposition prop:cst-sturm-liouville (Bài toán Sturm-Liouville và định lý phổ) {lean="none: Mathlib has no regular Sturm-Liouville problems and no Green function for them"}
 Cho bài toán Sturm-Liouville chính quy có $\lambda_1 > 0$, với các trị riêng $\lambda_1 < \lambda_2 < \cdots$ và các hàm riêng $\varphi_k$ với $\lVert \varphi_k \rVert_w = 1$. Khi đó:
 
 1. các $\varphi_k$ tạo thành một hệ trực chuẩn đầy đủ của $L^2_w$, và $\lambda_k \to \infty$;
@@ -49,7 +49,7 @@ Với $y \in \mathcal{D}$, một phép tích phân từng phần cho $D(\varphi_
 $$ \sum_k \lambda_k \, \langle \varphi_k, y \rangle_w^2 \le D(y, y) , \qquad y \in \mathcal{D} . $$ {#eq:cst-energy-bessel}
 Ở đây $D$ là một tích trong trên $\mathcal{D}$, vì $D(y, y) \ge \lambda_1 \lVert y \rVert_w^2 > 0$ với $y \ne 0$ theo @thm:strm-rayleigh. Phép dịch $q \to q + c w$ dịch $R$ và mỗi $\lambda_k$ đi $c$, nên @eq:strm-minmax không phụ thuộc vào nó.
 
-::: proposition prop:cst-strm-minmax (Công thức min-max của N4)
+::: proposition prop:cst-strm-minmax (Công thức min-max của N4) {lean="none: Mathlib has no regular Sturm-Liouville problems, so their eigenvalues are not in Lean"}
 Cho bài toán có các điều kiện $y(a) = y(b) = 0$. Khi đó @eq:strm-minmax đúng: $\lambda_k$ là cực tiểu, trên các không gian con $E \subseteq \mathcal{D}$ có số chiều $k$, của cực đại của $R[y]$ trên $E \setminus \{0\}$.
 :::
 

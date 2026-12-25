@@ -1,7 +1,7 @@
 ---
 title: Những hệ quả đầu tiên
 source: content/A5-galois-theory/06-galois-fundamental-theorem/07-ftgt-consequences.md
-source_hash: "8e6ab845"
+source_hash: "d0f93be6"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Theo định lý Sylow thứ nhất (A3, @thm:syl-first), $G$ có một nhóm co
 Bây giờ cho $H = \operatorname{Gal}(L/\mathbb{C})$, một nhóm con của $G$ có cấp $2^{k-1}$, vì $[\mathbb{C} : \mathbb{R}] = 2$. Giả sử $k \geq 2$. Theo @prop:jh-p-group-series, $H$ có một nhóm con $H_1$ chỉ số 2. Trường cố định $L^{H_1}$ của nó có bậc $[H : H_1] = 2$ trên $\mathbb{C}$, điều này không thể xảy ra. Vậy $k = 1$ và $L = \mathbb{C}$. Vì $E \subseteq L$ nên $E = \mathbb{C}$.
 :::
 
+::: lean thm:ftgt-fta
+:::
+
 @fig:ftgt-fta vẽ hai nửa của chứng minh. Giải tích chỉ xuất hiện trong hai sự kiện. Định lý Sylow đẩy phần lẻ của bậc xuống $\mathbb{R}$, nơi nó phải biến mất, và 2-nhóm còn lại sẽ cần một mở rộng bậc hai của $\mathbb{C}$.
 
 ::: figure fig:ftgt-fta {fig=a5-ftgt-fta width=0.7}
@@ -41,7 +44,7 @@ Chứng minh của @thm:ftgt-fta dưới dạng hai tháp trên $\mathbb{R}$ bê
 
 @sec:rcc-converse đã phát biểu không chứng minh rằng một số là dựng được đúng khi trường phân rã của đa thức tối tiểu của nó có bậc là một lũy thừa của 2. Định lý cơ bản cho chứng minh.
 
-::: theorem thm:ftgt-constructible-2group (Các số dựng được và các 2-nhóm)
+::: theorem thm:ftgt-constructible-2group (Các số dựng được và các 2-nhóm) {lean="none: chứng minh dựa vào mối liên hệ giữa các bước dựng bằng thước và compa và các mở rộng bậc hai, phần này dài và được để lại cho một lượt sau"}
 Cho $z \in \mathbb{C}$ đại số trên $\mathbb{Q}$, và cho $L \subset \mathbb{C}$ là trường phân rã trên $\mathbb{Q}$ của đa thức tối tiểu của nó. Khi đó $z$ dựng được đúng khi $[L : \mathbb{Q}]$ là một lũy thừa của 2, tức là khi $\operatorname{Gal}(L/\mathbb{Q})$ là một 2-nhóm.
 :::
 
@@ -61,7 +64,7 @@ Trường $M$ chuẩn tắc trên $\mathbb{Q}$ và chứa $z \in K_n$, nên nó 
 
 Khi ghép hai mở rộng Galois với nhau, các nhóm của chúng kết hợp lại. Mệnh đề tiếp theo là công cụ cho việc này, và Chương 7 và 8 dùng nó thường xuyên.
 
-::: proposition prop:ftgt-compositum (Nhóm Galois của các trường hợp thành)
+::: proposition prop:ftgt-compositum (Nhóm Galois của các trường hợp thành) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $K \subseteq L$ và $K \subseteq F$ là các trường nằm trong một trường chung, với $L/K$ là Galois hữu hạn.
 
 1. $LF/F$ là Galois, và phép thu hẹp $\sigma \mapsto \sigma|_L$ là một đẳng cấu $\operatorname{Gal}(LF/F) \to \operatorname{Gal}(L/L \cap F)$. Đặc biệt, $[LF : F] = [L : L \cap F]$.

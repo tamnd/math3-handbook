@@ -16,6 +16,9 @@ Input: a term $M$, a strategy and a bound $n$ on the number of steps. Output: th
 3. Contract the chosen redex, and go to step 1 with the new term, unless $n$ steps are done.
 :::
 
+::: lean alg:ulc-reduce
+:::
+
 ```go file=examples/F7/ulc/reduce.go region=reduce
 // Reduce runs the strategy on m for at most limit steps. It gives the terms
 // of the reduction, m first, and says whether the last one is in normal form.
@@ -69,7 +72,7 @@ Two strategies in two reduction graphs. Left, the graph of $(\lambda x.x x)((\la
 
 Applicative order fails on $(\lambda x.y)\,\Omega$ because it reduces an argument that the function then deletes. Normal order never does this: it contracts a redex only when no redex to its left could delete it or copy it. This is the idea of the next theorem.
 
-::: theorem thm:ulc-normalization (Normalization)
+::: theorem thm:ulc-normalization (Normalization) {lean="none: the proof needs the standardization theorem, which is long and not yet in Lean"}
 If $M$ has a normal form $N$, then the reduction of $M$ in normal order is finite and ends at $N$.
 :::
 
@@ -80,7 +83,7 @@ We do not prove this theorem here. The usual proof goes through the standardizat
 `ExampleReduce_twenty` runs both strategies on twenty terms, with at most $50$ steps. The table gives the number of steps of normal order (NO) and of applicative order (AO), with a dash when there is no normal form within $50$ steps, and the normal form. Here $B = \lambda x.\lambda y.\lambda z.x(y z)$ and $Y = \lambda f.(\lambda x.f(x x))(\lambda x.f(x x))$, with $I$, $K$ and $S$ as in @sec:ulc-beta-eta.
 
 | | Term | NO | AO | Normal form |
-|---|---|---|---|---|
+|---|-----------|---|---|-----------|
 | 1 | $(\lambda x.x x)((\lambda y.y)z)$ | 3 | 2 | $z z$ |
 | 2 | $(\lambda x.x((\lambda y.y)x))((\lambda z.z)w)$ | 4 | 3 | $w w$ |
 | 3 | $(\lambda x.y)\,\Omega$ | 1 | - | $y$ |

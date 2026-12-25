@@ -17,6 +17,9 @@ A **linkage criterion** gives the dissimilarity $d(A, B)$ of two disjoint nonemp
 4. Ward linkage: $d(A, B) = W(A \cup B) - W(A) - W(B)$, the increase of the within-cluster sum of squares when $A$ and $B$ join.
 :::
 
+::: lean def:kmc-linkage
+:::
+
 Single linkage looks at the nearest pair, so two clusters are near when one chain of points links them. Complete linkage looks at the farthest pair, so it keeps the diameter of each cluster small. Average linkage lies between the two. Ward linkage takes the goal of k-means and joins the two clusters whose union raises $W$ the least. Each merge gets a height, the dissimilarity $d(A, B)$ of the two clusters it joins.
 
 ::: proposition prop:kmc-ward (The cost of a Ward merge)
@@ -28,6 +31,9 @@ $$ W(A \cup B) - W(A) - W(B) = \frac{a b}{a + b} \, \lVert \bar a - \bar b \rVer
 The mean of $A \cup B$ is $m = (a \bar a + b \bar b)/(a + b)$. Apply @eq:kmc-mean to the points of $A$ with $c = m$, and to those of $B$, and add:
 $$ W(A \cup B) = W(A) + W(B) + a \lVert \bar a - m \rVert^2 + b \lVert \bar b - m \rVert^2 . $$
 Here $\bar a - m = \frac{b}{a + b} (\bar a - \bar b)$ and $\bar b - m = -\frac{a}{a + b} (\bar a - \bar b)$. So the last two terms are $\frac{a b^2 + b a^2}{(a + b)^2} \lVert \bar a - \bar b \rVert^2 = \frac{ab}{a + b} \lVert \bar a - \bar b \rVert^2$.
+:::
+
+::: lean prop:kmc-ward
 :::
 
 So Ward linkage needs only the sizes and the means. For two points it is $\frac12 e_{il}^2$. In general the factor $ab/(a + b)$ lies between $\frac12 \min(a, b)$ and $\min(a, b)$, so a large cluster pays more to join than a small one at the same distance. The heights of all merges add up to $W$ of one cluster, the total $T$ of @eq:kmc-total.
@@ -52,6 +58,9 @@ $$ a \lVert \bar a - \bar c \rVert^2 + b \lVert \bar b - \bar c \rVert^2 = \frac
 By @prop:kmc-ward, $(a + c) \, s = a c \lVert \bar a - \bar c \rVert^2$, $(b + c) \, t = b c \lVert \bar b - \bar c \rVert^2$ and $c \, d(A, B) = c \frac{ab}{a + b} \lVert \bar a - \bar b \rVert^2$. So the numerator of the right side of @eq:kmc-lance-williams is
 $$ (a + c) s + (b + c) t - c \, d(A, B) = c (a + b) \lVert m - \bar c \rVert^2 . $$
 Divided by $a + b + c$, this is $\frac{(a + b) c}{a + b + c} \lVert m - \bar c \rVert^2 = d(A \cup B, C)$ by @prop:kmc-ward.
+:::
+
+::: lean thm:kmc-lance-williams
 :::
 
 The update also shows that the heights never decrease. Let $A$ and $B$ be the pair with the least dissimilarity, so that $s, t \ge d(A, B)$. Then $\min(s, t)$, $\max(s, t)$ and a weighted mean of $s$ and $t$ are at least $d(A, B)$. For Ward linkage the right side is at least $\frac{(a + c) + (b + c) - c}{a + b + c} \, d(A, B) = d(A, B)$. So no later merge is lower than the last one, and the merges can be drawn as a tree with heights.
@@ -91,7 +100,7 @@ Two strips of 50 points each and a round group of 25 points, cut into three clus
 
 The single linkage dissimilarity of two clusters is the shortest edge between them in the complete graph on the points, with the distances $e_{il}$ as weights. Kruskal's algorithm also adds the shortest edge between two components at each step (@alg:kruskal). Gower and Ross saw that the two methods are the same [@gower1969].
 
-::: theorem thm:kmc-single-mst (Gower and Ross)
+::: theorem thm:kmc-single-mst (Gower and Ross) {lean="none: Mathlib has no minimum spanning trees and no Kruskal algorithm, so no comparison with the merges of single linkage"}
 Let the distances $e_{il}$ of the pairs of points be distinct. Let $e_1, \dots, e_{n-1}$ be the edges that Kruskal's algorithm adds on the complete graph on the points with the weights $e_{il}$, in this order. They form a minimum spanning tree $F_{n-1}$ by @thm:kruskal-correct. Then merge $t$ of single linkage joins the two clusters that $e_t$ joins, at the height of its length. So the $k$ clusters of single linkage are the components of $F_{n-1}$ with its $k - 1$ longest edges removed.
 :::
 

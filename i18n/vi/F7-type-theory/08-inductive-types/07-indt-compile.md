@@ -1,7 +1,7 @@
 ---
 title: "Từ so khớp mẫu tới hàm đệ quy nguyên thủy"
 source: content/F7-type-theory/08-inductive-types/07-indt-compile.md
-source_hash: "75a615cb"
+source_hash: "6da30a4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ g\,l \equiv F\,l\,b_l. $$
 
 ::: proof
 Thành phần thứ hai của $\mathit{go}\,(x :: t)$ có kiểu $\mathrm{motive}\,t \times \mathrm{List.below}\,t$, chính là $\mathrm{List.below}\,(x :: t)$ sau một bước ι, nên định nghĩa có kiểu. Ta chứng minh $\mathit{go}\,l \equiv \langle g\,l, b_l \rangle$ bằng quy nạp theo độ dài của $l$. Với $[\,]$, quy tắc ι cho $\mathit{go}\,[\,] \equiv \langle F\,[\,]\,(), () \rangle$, có thành phần đầu tiên là $g\,[\,]$, và $b_{[\,]} = ()$. Với $x :: t$, quy tắc ι cho $\mathit{go}\,(x :: t) \equiv \langle F\,(x :: t)\,(\mathit{go}\,t), \mathit{go}\,t \rangle$, và theo giả thiết $\mathit{go}\,t \equiv \langle g\,t, b_t \rangle = b_{x :: t}$. Vậy thành phần đầu tiên là $g\,(x :: t) \equiv F\,(x :: t)\,b_{x :: t}$ và thành phần thứ hai là $b_{x :: t}$.
+:::
+
+::: lean prop:indt-compile
 :::
 
 Vậy một định nghĩa mà các lời gọi đệ quy rơi vào các phần đuôi của đối số trở thành $g$ với một $F$ thích hợp. Một lời gọi trên phần đuôi thứ $k$ đọc thành phần đầu tiên của $b$ sau $k - 1$ bước đi vào thành phần thứ hai. Lean dựng `List.brecOn` theo cách này. Với
@@ -86,6 +89,9 @@ với mọi $x$, như một đẳng thức mệnh đề.
 ::: proof
 1. Dùng `Acc.rec` vào `Prop` với động cơ “không có dãy giảm nào bắt đầu tại $x$”. Trong trường hợp `intro x h ih`, một dãy bắt đầu từ $x$ có $r\,x_1\,x$, và $\mathit{ih}\,x_1$ nói rằng không có dãy giảm nào bắt đầu tại $x_1$, nhưng $x_1, x_2, \dots$ là một dãy như vậy.
 2. Viết $\phi\,x\,a = \mathrm{Acc.rec}\,(\lambda x\,h\,\mathit{ih}.\,F\,x\,\mathit{ih})\,a$ với $a : \mathrm{Acc}\,r\,x$, sao cho $\mathit{fix}\,x = \phi\,x\,(\mathit{wf}\,x)$. Quy tắc ι của `Acc` cho $\phi\,x\,(\mathrm{intro}\,x\,h) \equiv F\,x\,(\lambda y\,p.\,\phi\,y\,(h\,y\,p))$. Ta chứng minh $\phi\,x\,a = F\,x\,(\lambda y\,\_.\,\mathit{fix}\,y)$ với mọi $a : \mathrm{Acc}\,r\,x$, bằng phân tích trường hợp theo $a$ vào `Prop`, rồi lấy $a = \mathit{wf}\,x$. Với $a = \mathrm{intro}\,x\,h$, các chứng minh $h\,y\,p$ và $\mathit{wf}\,y$ của `Acc r y` bằng nhau theo định nghĩa, vì tính không phân biệt chứng minh là một quy tắc của đẳng thức định nghĩa trong Lean. Vậy $\lambda y\,p.\,\phi\,y\,(h\,y\,p) \equiv \lambda y\,\_.\,\mathit{fix}\,y$, và quy tắc ι cho khẳng định.
+:::
+
+::: lean prop:indt-acc
 :::
 
 Phương trình của phần 2 là một định lý, không phải một bước: quy tắc ι của `Acc` chỉ kích hoạt trên một chứng minh `intro x h`, còn $\mathit{wf}\,x$ có thể dùng những bổ đề và tiên đề không rút gọn về `intro`. Lean có `WellFounded.fix` và phương trình `WellFounded.fix_eq`, và `bits` ở trên dùng một biến thể cho ℕ. Viết tay:

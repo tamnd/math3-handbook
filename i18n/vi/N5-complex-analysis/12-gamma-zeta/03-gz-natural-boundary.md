@@ -1,7 +1,7 @@
 ---
 title: Biên tự nhiên
 source: content/N5-complex-analysis/12-gamma-zeta/03-gz-natural-boundary.md
-source_hash: "18a4c2fa"
+source_hash: "e26f7e67"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,14 @@ Cho $f(z) = \sum a_n (z - c)^n$ có bán kính $R$ với $0 < R < \infty$, và �
 Đường tròn $|z - c| = R$ là **biên tự nhiên** của chuỗi $f$ nếu mọi điểm của đường tròn đều là điểm kỳ dị của $f$. Tổng quát hơn, cho $f$ chỉnh hình trên một miền $U$. Biên của $U$ là biên tự nhiên của $f$ nếu không có điểm biên nào có một đĩa $E$ quanh nó và một hàm chỉnh hình $g$ trên $E$ trùng với $f$ trên một thành phần liên thông của $E \cap U$.
 :::
 
+::: lean def:gz-natural-boundary
+:::
+
 Nếu đường tròn là biên tự nhiên, không có thác triển nào của $(f, D)$ dọc một đường có thể ra khỏi đĩa đóng. Vậy chuỗi đã cho toàn bộ hàm.
 
 ## Một chuỗi có các khoảng trống
 
-::: proposition prop:gz-lacunary (Một chuỗi không thể thác triển)
+::: proposition prop:gz-lacunary (Một chuỗi không thể thác triển) {lean="none: needs the growth of the series on the radii to all roots of unity of order a power of 2; the proof is long"}
 Chuỗi $f(z) = \sum_{n \ge 0} z^{2^n}$ có bán kính $1$, và đường tròn đơn vị là biên tự nhiên của nó.
 :::
 
@@ -40,7 +43,7 @@ Môđun của $f(z) = \sum z^{2^n}$ dọc các bán kính $rw$, $0 \le r < 1$, t
 
 Chứng minh chỉ dùng các khoảng trống lớn giữa các số mũ. Hadamard chứng minh rằng các khoảng trống lớn luôn là đủ [@hadamard1892].
 
-::: theorem thm:gz-gap (Định lý khoảng trống Hadamard)
+::: theorem thm:gz-gap (Định lý khoảng trống Hadamard) {lean="none: the gap theorem of Hadamard is not in Mathlib; the proof is long"}
 Cho $f(z) = \sum_{k \ge 0} a_k z^{n_k}$ có bán kính $1$, trong đó các số mũ thỏa $n_{k+1} \ge \lambda n_k$ với mọi $k$, với một $\lambda > 1$ cố định. Khi đó đường tròn đơn vị là biên tự nhiên của $f$.
 :::
 

@@ -1,0 +1,5 @@
+title: Sobolev embeddings and the Rellich-Kondrachov theorem
+budget: 34
+concepts: [sobolev-exponent, loomis-whitney-inequality, gagliardo-nirenberg-sobolev-inequality, riesz-potential, morrey-inequality, rellich-kondrachov-theorem, poincare-wirtinger-inequality, trudinger-inequality]
+figures: [n11-esm-opening, n11-esm-exponents, n11-esm-loomis-whitney, n11-esm-morrey, n11-esm-map, n11-esm-concentration, n11-esm-dumbbell, n11-esm-trudinger, n11-esm-extremal]
+sources: [evans2010, gilbargtrudinger2001, brezis2011, sobolev1938, rellich1930, morrey1938, kondrachov1945, gagliardo1958, nirenberg1959, trudinger1967, aubin1976, talenti1976, loomiswhitney1949, moser1971, payneweinberger1960, mathlib2026]

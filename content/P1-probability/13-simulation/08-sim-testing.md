@@ -13,6 +13,9 @@ The **chi-squared statistic** of the counts $O_1, \dots, O_k$ against the probab
 $$ X^2 = \sum_{i=1}^{k} \frac{(O_i - E_i)^2}{E_i} , \qquad E_i = n p_i . $$
 :::
 
+::: lean def:sim-chi-squared
+:::
+
 A large $X^2$ says that some counts are far from their expected values, measured in the natural scale of each cell. The mean of $X^2$ is easy.
 
 ::: proposition prop:sim-chi-squared-mean (The mean of the statistic)
@@ -22,6 +25,9 @@ If the $n$ values are independent and each falls in the cell $i$ with the probab
 ::: proof
 Each $O_i$ is the number of successes in $n$ independent trials with the probability $p_i$, so $O_i$ is binomial with the mean $n p_i$ and the variance $n p_i (1 - p_i)$ (@thm:binomial-mean-variance). So $\mathbb{E}[(O_i - E_i)^2] = n p_i (1 - p_i)$, and
 $$ \mathbb{E}[X^2] = \sum_{i=1}^{k} \frac{n p_i (1 - p_i)}{n p_i} = \sum_{i=1}^{k} (1 - p_i) = k - 1 . $$
+:::
+
+::: lean prop:sim-chi-squared-mean
 :::
 
 Karl Pearson proved in 1900 that the law of $X^2$ tends to the chi-squared law with $k - 1$ degrees of freedom, $\chi^2(k - 1)$ of @def:cl-chi-squared, as $n \to \infty$ [@pearson1900]. We state this without proof. The approximation is good when each $E_i$ is at least 5. The 95 percent points of these laws, the numbers $c$ with $\mathbb{P}(\chi^2(k - 1) > c) = 0.05$, are:
@@ -40,6 +46,9 @@ which a program computes from the sorted sample (@fig:rv-ecdf). The function `KS
 
 ::: proposition prop:sim-ks-free (The law of the distance does not depend on F)
 Let $X_1, \dots, X_n$ be independent with a continuous distribution function $F$. Then the law of $D_n$ is the same for all such $F$: it is the law of $\sup_{0 \le t \le 1} |G_n(t) - t|$, where $G_n$ is the empirical distribution function of $n$ independent uniform variables on $(0, 1)$.
+:::
+
+::: lean prop:sim-ks-free
 :::
 
 We leave the proof to @exr:sim-ks-free. Its plan is to write $X_k = F^{-1}(U_k)$ by @thm:inverse-transform, so that $F_n(x) = G_n(F(x))$.
@@ -81,6 +90,9 @@ Input: an odd seed $x_0 < 2^{31}$. Output: the numbers $u_1, u_2, \dots$ in $(0,
 
 1. For $k = 0, 1, 2, \dots$:
 2. | Set $x_{k+1} = 65539 \, x_k \bmod 2^{31}$ and return $u_{k+1} = x_{k+1} / 2^{31}$.
+:::
+
+::: lean alg:randu
 :::
 
 The multiplier was chosen because $65539 = 2^{16} + 3$, so that the product is a shift and two additions, fast on the machines of the time. It has a fatal property. Its square is

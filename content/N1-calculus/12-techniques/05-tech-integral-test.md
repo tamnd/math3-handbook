@@ -35,7 +35,7 @@ The theorem holds with the same proof for $f$ on $[m, \infty)$ and the series $\
 
 ::: example ex:tech-p-series-real (Series of powers and of logarithms)
 1. For a real $p > 0$, the function $x^{-p}$ decreases on $[1, \infty)$. By @ex:tech-power-integrals and the theorem, $\sum_{k=1}^\infty k^{-p}$ converges exactly when $p > 1$. For $p \le 0$ the terms do not tend to 0. This is @prop:p-series for all real $p$.
-2. The function $f(x) = \frac{1}{x \ln x}$ decreases on $[2, \infty)$. The substitution $u = \ln x$ gives $\int_2^b \frac{dx}{x \ln x} = \ln \ln b - \ln \ln 2$, which tends to $\infty$. So $\sum_{k \ge 2} \frac{1}{k \ln k}$ diverges, although its terms are smaller than those of the harmonic series by the growing factor $\ln k$.
+2. The function $f(x) = \frac{1}{x \ln x}$ decreases on $[2, \infty)$. The substitution $u = \ln x$ gives $\int_2^b \frac{dx}{x \ln x} = \ln \ln b - \ln \ln 2$, which tends to $\infty$. So $\sum_{k \ge 2} \frac{1}{k \ln k}$ diverges, although for $k \ge 3$ its terms are smaller than those of the harmonic series by the growing factor $\ln k$.
 3. For $f(x) = \frac{1}{x (\ln x)^2}$ the same substitution gives $\int_2^b f = \frac{1}{\ln 2} - \frac{1}{\ln b} \to \frac{1}{\ln 2}$. So $\sum_{k \ge 2} \frac{1}{k (\ln k)^2}$ converges.
 :::
 

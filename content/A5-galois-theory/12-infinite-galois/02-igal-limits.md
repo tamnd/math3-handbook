@@ -14,10 +14,16 @@ $$ \varprojlim G_i = \Big\{ (g_i)_{i \in I} \in \prod_{i \in I} G_i : \pi_{ij}(g
 of the product. The map $\pi_i \colon \varprojlim G_i \to G_i$ takes the $i$-th entry.
 :::
 
+::: lean def:igal-inverse-limit
+:::
+
 The condition $\pi_{ij}(g_j) = g_i$ is closed under products and inverses, since each $\pi_{ij}$ is a homomorphism. So the inverse limit is a subgroup. An inverse system of rings, with ring homomorphisms, has an inverse limit that is a ring in the same way.
 
 ::: definition def:igal-profinite-group (Profinite group)
 A **profinite group** is a group of the form $\varprojlim G_i$ for an inverse system of finite groups $G_i$, together with the kernels of the maps $\pi_i$.
+:::
+
+::: lean def:igal-profinite-group
 :::
 
 The kernels matter because they give the group its shape. Two elements are close when they agree in many $G_i$, that is when their quotient lies in a small kernel. @sec:igal-krull turns this into a topology.
@@ -76,7 +82,7 @@ func Inverses(a, p, k int) []int {
 
 A path through the tree of @fig:igal-tree is a sequence of binary digits $b_1, b_2, \dots$, with $x_k = b_1 + 2b_2 + \dots + 2^{k-1}b_k$. Every sequence of digits gives a path. So $\mathbb{Z}_2$ is in bijection with the set of all 0-1 sequences. By Cantor's diagonal argument (@thm:cantor-diagonal), $\mathbb{Z}_2$ is uncountable. The integers form the paths whose digits end in all zeros or all ones.
 
-::: proposition prop:igal-zhat-product (The profinite integers as a product)
+::: proposition prop:igal-zhat-product (The profinite integers as a product) {lean="none: the statement compares the profinite integers with a product of p-adic integers, which is left to a later pass"}
 The map that sends $(a_n)_n \in \widehat{\mathbb{Z}}$ to the family $\big((a_{\ell^k})_{k \geq 1}\big)_{\ell}$, over all primes $\ell$, is an isomorphism of rings
 $$ \widehat{\mathbb{Z}} \to \prod_{\ell \text{ prime}} \mathbb{Z}_\ell . $$
 In particular $\widehat{\mathbb{Z}}$ is uncountable, while its subgroup $\mathbb{Z}$ is countable.

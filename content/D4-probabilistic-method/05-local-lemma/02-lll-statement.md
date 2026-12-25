@@ -8,7 +8,7 @@ The lemma gives each event $A_i$ a weight $x_i$ in $[0, 1)$, a bound for its pro
 
 The following theorem is the **Lovász local lemma**.
 
-::: theorem thm:lll-general (The Lovász local lemma)
+::: theorem thm:lll-general (The Lovász local lemma) {lean="none: the local lemma is not in Mathlib; the induction on conditional probabilities is long"}
 Let $A_1, \dots, A_n$ be events with a dependency graph of events $D$, and let $\Gamma(i)$ be the set of the neighbors of $i$ in $D$. Suppose that there are real numbers $x_1, \dots, x_n$ in $[0, 1)$ with
 $$ \mathbb{P}(A_i) \le x_i \prod_{j \in \Gamma(i)} (1 - x_j) \qquad \text{for each } i \in [n] . $$ {#eq:lll-general}
 Then
@@ -50,7 +50,7 @@ and @thm:lll-general gives $\mathbb{P}(\text{no edge is monochromatic}) \ge (2/3
 
 When all events have the same bound $p$ and the degrees are at most $d$, equal weights give a short condition.
 
-::: corollary cor:lll-symmetric (The symmetric local lemma)
+::: corollary cor:lll-symmetric (The symmetric local lemma) {lean="none: rests on thm:lll-general"}
 Let $A_1, \dots, A_n$ be events with a dependency graph of events in which each vertex has degree at most $d$, and let $\mathbb{P}(A_i) \le p$ for each $i$. If
 $$ e \, p \, (d + 1) \le 1 , $$ {#eq:lll-symmetric}
 then $\mathbb{P}\big( \bigcap_{i} A_i^c \big) > 0$.
@@ -80,7 +80,7 @@ The symmetric local lemma on logarithmic scales, for $1 \le d \le 1000$. The sha
 
 In some uses the events are not independent of their non-neighbors, but they become less likely when the non-neighbors are avoided. The proof of @thm:lll-general used the independence in one place only, the equation $\mathbb{P}(A_i \cap C_{S_2}) = \mathbb{P}(A_i) \, \mathbb{P}(C_{S_2})$. There the inequality $\le$ is enough, and this gives the following form [@erdosspencer1991].
 
-::: proposition prop:lll-lopsided (The lopsided local lemma)
+::: proposition prop:lll-lopsided (The lopsided local lemma) {lean="none: rests on the proof of thm:lll-general"}
 Let $A_1, \dots, A_n$ be events and $D$ a graph on $[n]$ with neighbor sets $\Gamma(i)$. Suppose that
 $$ \mathbb{P}\Big( A_i \;\Big|\; \bigcap_{j \in S} A_j^c \Big) \le \mathbb{P}(A_i) $$
 for each $i$ and each $S \subseteq [n] \setminus (\Gamma(i) \cup \{i\})$ with $\mathbb{P}\big( \bigcap_{j \in S} A_j^c \big) > 0$. If $x_1, \dots, x_n$ in $[0, 1)$ satisfy @eq:lll-general, then @eq:lll-product holds.

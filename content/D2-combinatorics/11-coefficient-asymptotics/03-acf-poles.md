@@ -15,7 +15,7 @@ For a rational function $P/Q$ in lowest terms, the singularities are the roots o
 
 ## Rational functions
 
-::: theorem thm:acf-rational-asymptotics (Rational functions)
+::: theorem thm:acf-rational-asymptotics (Rational functions) {lean="none: needs partial fractions over `ℂ`"}
 Let $A(x) = P(x)/Q(x)$ with $P$ and $Q$ without common root and $Q(0) \ne 0$. Let $\rho$ be a root of $Q$ of the smallest absolute value, with multiplicity $m$, and suppose that each other root of $Q$ with absolute value $\lvert \rho \rvert$ has multiplicity less than $m$. Write $Q(x) = (1 - x/\rho)^m Q_1(x)$. Then
 $$ a_n = \frac{P(\rho)}{Q_1(\rho) \, (m - 1)!} \, n^{m-1} \rho^{-n} \bigl( 1 + O(1/n) \bigr) . $$ {#eq:acf-rational}
 For a simple root, $m = 1$, the constant is $P(\rho)/Q_1(\rho) = -P(\rho)/\bigl(\rho \, Q'(\rho)\bigr)$.
@@ -41,7 +41,7 @@ In the right panel the denominator is a polynomial in $x^2$. It is the denominat
 
 A function is [meromorphic]{.idx} on a disc when it is analytic there except at isolated points where it has the form $f(z)/(z - \zeta)^m$ with $f$ analytic and $f(\zeta) \ne 0$. Such a point is a pole of order $m$. Quotients of analytic functions are meromorphic, with poles at the zeros of the denominator. The next theorem handles one simple pole, and the proof uses the two facts stated in the Link section on the radius.
 
-::: theorem thm:acf-meromorphic (One simple pole)
+::: theorem thm:acf-meromorphic (One simple pole) {lean="none: needs Cauchy estimates for the remainder; long"}
 Let $A(z)$ be analytic on the disc $\lvert z \rvert < R'$ except at one point $\rho$ with $0 < \lvert \rho \rvert < R'$, and suppose that $(1 - z/\rho) A(z)$ tends to a number $c \ne 0$ as $z \to \rho$. Then for each $r$ with $\lvert \rho \rvert < r < R'$,
 $$ a_n = c \, \rho^{-n} + O(r^{-n}) . $$ {#eq:acf-meromorphic}
 :::
@@ -52,7 +52,7 @@ The function $B(z) = A(z) - c/(1 - z/\rho)$ is analytic on the disc $\lvert z \r
 
 The error term is exponentially smaller than the main term. The next pole sets $R'$, and with it the size of the error. The theorem extends to several poles on the way: each pole of order $m$ adds a term like @eq:acf-rational, and the error comes from the next singularity.
 
-::: proposition prop:acf-surjections (Ordered set partitions)
+::: proposition prop:acf-surjections (Ordered set partitions) {lean="none: rests on thm:acf-meromorphic"}
 The numbers $a_n$ of ordered set partitions of $[n]$ satisfy
 $$ \frac{a_n}{n!} = \frac{1}{2 (\log 2)^{n+1}} + O(r^{-n}) $$
 for each $r < \lvert \log 2 + 2\pi i \rvert \approx 6.3213$. So $a_n \sim n! / \bigl( 2 (\log 2)^{n+1} \bigr)$.
@@ -75,7 +75,7 @@ The numbers $D_n$ of [[derangement|derangements]] of $[n]$ satisfy $D_n / n! = e
 :::
 
 ::: proof
-By @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. This function is analytic except at $z = 1$, where $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic applies with each $R' > 1$. For the second claim, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, so $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert \le n!/(n + 1)! = 1/(n + 1)$, which is less than $\tfrac12$ for $n \ge 1$.
+By @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. This function is analytic except at $z = 1$, where $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic applies with each $R' > 1$. For the second claim, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, so $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert < n!/(n + 1)! = 1/(n + 1)$, since the signs alternate and the terms decrease. For $n \ge 1$ this is at most $\tfrac12$.
 :::
 
 ::: lean prop:acf-derangements

@@ -89,6 +89,9 @@ $$ \frac{1}{(z - \omega)^2} - \frac{1}{\omega^2} = \frac{1}{\omega^2} \left( \fr
 Fix $z$ with $|z| = \rho < r$. The double series $\sum'_\omega \sum_k (k + 1) \rho^k |\omega|^{-k-2}$ converges. Indeed, $|\omega|^{-k-2} \le r^{-k+1} |\omega|^{-3}$ for $k \ge 1$, and $\sum_k (k + 1)(\rho/r)^k$ and $\sum'_\omega |\omega|^{-3}$ both converge. So we may sum over $\omega$ first, which gives the coefficient $(k + 1) G_{k + 2}$ of $z^k$. The odd $k$ drop out, since $G_{k + 2} = 0$ for them.
 :::
 
+::: lean prop:ell-wp-laurent
+:::
+
 The constant term of the series is $0$. This fixes the additive constant that @cor:ell-same-poles leaves open: $\wp$ is the only elliptic function with principal parts $(z - \omega)^{-2}$ and with $\wp(z) - z^{-2} \to 0$ as $z \to 0$.
 
 ::: check chk:ell-wp

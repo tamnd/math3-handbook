@@ -1,0 +1,9 @@
+title: Tính hoành
+budget: 39
+concepts: [whitney-approximation-theorem, transversality-homotopy-theorem, transversality-extension-theorem, stable-class-of-maps, strong-c1-topology, jet-of-map, jet-transversality-theorem, fold-point, cusp-point]
+figures: [g9-trnv-opening, g9-trnv-boundary, g9-trnv-retraction, g9-trnv-extension, g9-trnv-double-point, g9-trnv-stability, g9-trnv-rank, g9-trnv-fold-cusp, g9-trnv-count]
+sources: [guillemin1974, hirsch1976, kosinski1993, lee2013, golubitsky1973, whitney1936, whitney1955, thom1954, thom1956, pontryagin1959, mathlib2026]
+source: content/G9-differential-topology/02-transversality/chapter.yaml
+source_hash: "c3883249"
+translator: agent
+reviewed_by: ""

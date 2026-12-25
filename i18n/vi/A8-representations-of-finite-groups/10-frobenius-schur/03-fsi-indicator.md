@@ -1,7 +1,7 @@
 ---
 title: "Chỉ số Frobenius-Schur"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/03-fsi-indicator.md
-source_hash: "d64c871c"
+source_hash: "174bcba3"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,9 +15,12 @@ Cho $\chi$ là một đặc trưng của $G$. Nó có **chỉ số Frobenius-Sch
 $$ \nu(\chi) = \frac{1}{|G|}\sum_{g \in G}\chi(g^2). $$
 :::
 
+::: lean def:fsi-indicator
+:::
+
 Với các lớp $C_1, \dots, C_r$ và $g_t \in C_t$, ta có $\nu(\chi) = \frac{1}{|G|}\sum_t |C_t|\,\chi(g_t^2)$, và $\chi(g_t^2)$ là phần tử nằm ở cột của lớp chứa $g_t^2$.
 
-::: theorem thm:fsi-indicator (Chỉ số cho biết kiểu)
+::: theorem thm:fsi-indicator (Chỉ số cho biết kiểu) {lean="none: chứng minh cần các dạng song tuyến tính bất biến trên một biểu diễn bất khả quy và bổ đề Schur cho chúng, phần này dài và được để lại cho một lượt sau"}
 Cho $\chi$ là một đặc trưng bất khả quy của $G$. Khi đó
 $$ \nu(\chi) = \begin{cases} 1 & \text{nếu } \chi \text{ có kiểu thực,} \\ 0 & \text{nếu } \chi \text{ có kiểu phức,} \\ -1 & \text{nếu } \chi \text{ có kiểu quaternion.} \end{cases} $$
 :::
@@ -30,7 +33,7 @@ $$ a - b = \frac{1}{|G|}\sum_{g \in G}\bigl(\chi_{S^2 V}(g) - \chi_{\Lambda^2 V}
 Theo @prop:fsi-form-type, cặp $(a, b)$ là $(0, 0)$, $(1, 0)$ hoặc $(0, 1)$. Theo @prop:fsi-self-dual nó là $(0, 0)$ đúng khi $\chi$ có kiểu phức. Theo @thm:fsi-real-realizable nó là $(1, 0)$ với kiểu thực và $(0, 1)$ với kiểu quaternion.
 :::
 
-@fig:fsi-types đặt ba trường hợp cạnh nhau. Một biểu diễn kiểu quaternion là một môđun trên $\mathbb{H}$, nên bậc của nó chẵn (@exr:fsi-quaternionic-even). Vậy một đặc trưng nhận giá trị thực có bậc lẻ thì có kiểu thực.
+@fig:fsi-types đặt ba trường hợp cạnh nhau. Một biểu diễn kiểu quaternion là một môđun trên $\mathbb{H}$, nên bậc của nó chẵn (@exr:fsi-quaternionic-even). Vậy một đặc trưng bất khả quy nhận giá trị thực có bậc lẻ thì có kiểu thực.
 
 ::: figure fig:fsi-types {fig=a8-fsi-types width=0.95}
 Ba kiểu, với các ví dụ từ $D_4$, $C_3$ và $Q_8$. Thực: $\nu = 1$ và một dạng đối xứng. Phức: $\nu = 0$ và không có dạng nào. Quaternion: $\nu = -1$, một dạng thay phiên và một tác động của $\mathbb{H}$.
@@ -62,9 +65,9 @@ Các giá trị là các số chính xác của $\mathbb{Q}(\zeta_e)$, như tron
 
 Với $S_3$, các lớp của $1$, $(1\ 2)$ và $(1\ 2\ 3)$ có kích thước $1$, $3$, $2$, và các bình phương nằm trong các lớp của $1$, $1$ và $(1\ 2\ 3)$. Vậy
 $$ \nu(\chi) = \tfrac{1}{6}\bigl(4\chi(1) + 2\chi((1\ 2\ 3))\bigr) , $$
-và giá trị này bằng $1$ với cả ba đặc trưng. Với $D_4$, bình phương của $1$, $r^2$, $r$, $s$, $rs$ là $1$, $1$, $r^2$, $1$, $1$. Vậy $\nu(\chi) = \frac{1}{8}(6\chi(1) + 2\chi(r^2))$, và mọi đặc trưng của $D_4$ có $\nu = 1$. Với $Q_8$, bình phương của $1$, $-1$, $i$, $j$, $k$ là $1$, $1$, $-1$, $-1$, $-1$. Vậy $\nu(\chi) = \frac{1}{8}(2\chi(1) + 6\chi(-1))$. Giá trị này bằng $1$ với bốn đặc trưng tuyến tính và bằng $\frac{1}{8}(4 - 12) = -1$ với $\psi$.
+và giá trị này bằng $1$ với cả ba đặc trưng bất khả quy. Với $D_4$, bình phương của $1$, $r^2$, $r$, $s$, $rs$ là $1$, $1$, $r^2$, $1$, $1$. Vậy $\nu(\chi) = \frac{1}{8}(6\chi(1) + 2\chi(r^2))$, và mọi đặc trưng bất khả quy của $D_4$ có $\nu = 1$. Với $Q_8$, bình phương của $1$, $-1$, $i$, $j$, $k$ là $1$, $1$, $-1$, $-1$, $-1$. Vậy $\nu(\chi) = \frac{1}{8}(2\chi(1) + 6\chi(-1))$. Giá trị này bằng $1$ với bốn đặc trưng tuyến tính và bằng $\frac{1}{8}(4 - 12) = -1$ với $\psi$.
 
-Với $A_4$ (@sec:ctab-small), $(1\ 2)(3\ 4)$ có bình phương $1$, và $(1\ 2\ 3)$ có bình phương $(1\ 3\ 2)$. Vậy $\nu(\chi) = \frac{1}{12}(4\chi(1) + 4\chi((1\ 2\ 3)) + 4\chi((1\ 3\ 2)))$. Công thức này cho $1$, $0$, $0$, $1$ với các đặc trưng $1$, $\chi_2$, $\chi_3$ và $\psi$, vì $1 + \omega + \omega^2 = 0$. Với $A_5$, mọi đặc trưng có $\nu = 1$ (@exr:fsi-a5). @fig:fsi-indicator-tables cho thấy năm bảng cùng với cột $\nu$.
+Với $A_4$ (@sec:ctab-small), $(1\ 2)(3\ 4)$ có bình phương $1$, và $(1\ 2\ 3)$ có bình phương $(1\ 3\ 2)$. Vậy $\nu(\chi) = \frac{1}{12}(4\chi(1) + 4\chi((1\ 2\ 3)) + 4\chi((1\ 3\ 2)))$. Công thức này cho $1$, $0$, $0$, $1$ với các đặc trưng $1$, $\chi_2$, $\chi_3$ và $\psi$, vì $1 + \omega + \omega^2 = 0$. Với $A_5$, mọi đặc trưng bất khả quy có $\nu = 1$ (@exr:fsi-a5). @fig:fsi-indicator-tables cho thấy năm bảng cùng với cột $\nu$.
 
 ::: figure fig:fsi-indicator-tables {fig=a8-fsi-indicator-tables width=0.95}
 Các bảng của $S_3$, $D_4$, $Q_8$, $A_4$ và $A_5$, với ánh xạ bình phương ở dưới các lớp và $\nu$ ở bên phải. Ở đây $\varphi = (1 + \sqrt 5)/2$ và $\varphi' = 1 - \varphi$.

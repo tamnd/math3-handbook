@@ -58,6 +58,9 @@ Input: an integer $n \ge 1$. Output: $\varphi(m)$ for $1 \le m \le n$.
 3. Return $t$.
 :::
 
+::: lean alg:totient-sieve
+:::
+
 Why is this correct? Right before $p$ is handled, $t(m) = m \prod (1 - 1/q)$ over the primes $q < p$ that divide $m$, so $t(p) = p$ exactly when no prime below $p$ divides $p$, that is, when $p$ is prime. When a prime $p$ divides $m$, the number $t(m)$ is still divisible by $p$: it equals $(m / \prod q) \prod (q - 1)$, and $p$ divides $m / \prod q$. So $t(m) - t(m)/p = t(m) (1 - 1/p)$ is an integer, and the steps stay exact. At the end each prime factor of $m$ has been used once, and $t(m) = \varphi(m)$ by @eq:ie-totient.
 
 ```go file=examples/D1/sieve/sieve.go region=totient

@@ -1,0 +1,12 @@
+key: hudson1974
+type: article
+authors: [R. L. Hudson]
+title: When is the Wigner quasi-probability density non-negative?
+journal: Reports on Mathematical Physics
+volume: 6
+number: 2
+year: 1974
+pages: 249-252
+doi: 10.1016/0034-4877(74)90007-X
+open: false
+note: Proves that the Wigner distribution of a function is nonnegative only for Gaussians.

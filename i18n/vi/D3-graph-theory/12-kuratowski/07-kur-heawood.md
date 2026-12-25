@@ -1,12 +1,12 @@
 ---
 title: "Đồ thị trên các mặt"
 source: content/D3-graph-theory/12-kuratowski/07-kur-heawood.md
-source_hash: "78b36a98"
+source_hash: "da0fccab"
 translator: agent
 reviewed_by: ""
 ---
 
-Một đồ thị không phẳng vẫn có thể có một hình vẽ không có điểm cắt trên một mặt khác, chẳng hạn mặt xuyến. Với các cách tô màu trên các mặt như vậy, P. J. Heawood tìm ra một cận năm 1890 [@heawood1890], và trên mọi mặt trừ mặt cầu, cận của ông là câu trả lời chính xác. Mục này mô tả các hình vẽ trên mặt bằng một đối tượng tổ hợp, hệ quay. Nó không cần tôpô nào ngoài các định nghĩa.
+Một đồ thị không phẳng vẫn có thể có một hình vẽ không có điểm cắt trên một mặt khác, chẳng hạn mặt xuyến. Với các cách tô màu trên các mặt như vậy, P. J. Heawood tìm ra một cận năm 1890 [@heawood1890]. Trên mọi mặt đóng trừ chai Klein, cận của ông là câu trả lời chính xác; trên chai Klein nó cho 7, nhưng 6 màu là đủ. Với mặt cầu, cận này là định lý bốn màu, điều mà lập luận của ông không chứng minh được. Mục này mô tả các hình vẽ trên mặt bằng một đối tượng tổ hợp, hệ quay. Nó không cần tôpô nào ngoài các định nghĩa.
 
 ## Hệ quay
 
@@ -59,7 +59,7 @@ Lấy $K_4$ với các đỉnh $0, 1, 2, 3$. Các thứ tự $0: (1, 2, 3)$, $1:
 
 Một hình vẽ của một đồ thị liên thông trong mặt phẳng có $n - m + f = 2$ mặt theo công thức Euler. Với các hệ quay khác, $n - m + f$ nhỏ hơn, và nó giảm theo từng bước 2.
 
-::: theorem thm:kur-genus-integer (Bất đẳng thức Euler cho hệ quay)
+::: theorem thm:kur-genus-integer (Bất đẳng thức Euler cho hệ quay) {lean="none: needs rotation systems and counts of faces; the proof is long"}
 Với một hệ quay của một đồ thị liên thông, $2 - n + m - f$ là một số chẵn và ít nhất 0.
 :::
 
@@ -71,6 +71,9 @@ Nếu $d$ và $d'$ nằm trong hai đường đi mặt khác nhau, hai đường
 
 ::: definition def:kur-genus (Giống)
 **Giống** của một hệ quay của một đồ thị liên thông là $g = (2 - n + m - f)/2$. Giống $\gamma(G)$ của một đồ thị liên thông $G$ là giống nhỏ nhất của các hệ quay của nó.
+:::
+
+::: lean def:kur-genus
 :::
 
 Dán một đa giác vào mỗi đường đi mặt của một hệ quay có giống $g$. Kết quả là một mặt đóng, một mặt cầu với $g$ quai, và đồ thị nằm trên nó không có điểm cắt. Các hệ quay có giống 0 là các hình vẽ trong mặt phẳng, và một đồ thị liên thông là phẳng khi và chỉ khi $\gamma(G) = 0$. Ta không chứng minh các sự kiện này từ tôpô. Chứng minh hình thức của G. Gonthier cho định lý bốn màu lấy chính phương trình $n - m + f = 2$ làm định nghĩa của một bản đồ phẳng [@gonthier2008], và Mục 8 quay lại điều này.
@@ -87,7 +90,7 @@ Với một số nguyên $g \ge 0$, số
 $$ H(g) = \left\lfloor \frac{7 + \sqrt{1 + 48 g}}{2} \right\rfloor $$ {#eq:kur-heawood}
 là **số Heawood** của $g$. Như vậy $H(0) = 4$, $H(1) = 7$, $H(2) = 8$ và $H(3) = 9$. Số $h = H(g)$ là số nguyên lớn nhất với $(h - 3)(h - 4) \le 12 g$.
 
-::: theorem thm:kur-heawood (Định lý Heawood)
+::: theorem thm:kur-heawood (Định lý Heawood) {lean="none: needs graphs on surfaces and Euler's formula for them"}
 Cho $g \ge 1$, và cho $G$ là một đồ thị mà mọi thành phần của nó có giống nhiều nhất $g$. Khi đó $\chi(G) \le H(g)$.
 :::
 
@@ -97,9 +100,9 @@ $$ (h - 1)\, n \le 2m \le 6n - 12 + 12 g , \qquad \text{nên} \qquad h - 7 \le \
 vì $n \ge h$ và $12 g - 12 \ge 0$. Do đó $h^2 - 7h + 12 \le 12 g$, tức là $(h - 3)(h - 4) \le 12 g$, và $h \le H(g)$.
 :::
 
-Với $g = 0$ bước cuối không đúng, vì $12 g - 12 < 0$, và cận $H(0) = 4$ là định lý bốn màu. Vậy mặt cầu là mặt duy nhất mà lập luận của Heawood không chạm tới sự thật.
+Với $g = 0$ bước cuối không đúng, vì $12 g - 12 < 0$, và cận $H(0) = 4$ là định lý bốn màu. Vậy trong các mặt cầu với $g$ quai, trường hợp $g = 0$ là trường hợp duy nhất mà lập luận của Heawood không chạm tới sự thật.
 
-::: corollary cor:kur-k7-torus (Bảy màu trên mặt xuyến)
+::: corollary cor:kur-k7-torus (Bảy màu trên mặt xuyến) {lean="none: needs graphs on the torus; the drawing of K_7 is explicit but long"}
 Các đồ thị trên mặt xuyến 7-tô màu được, và $K_7$ nằm trên mặt xuyến.
 :::
 
@@ -109,7 +112,7 @@ Khẳng định thứ nhất là @thm:kur-heawood với $H(1) = 7$. Với khẳn
 
 @fig:kur-torus vẽ hệ quay này trên một hình vuông có các cạnh đối diện được dán lại, đó là mặt xuyến. Vậy 7 là câu trả lời chính xác cho mặt xuyến. G. Ringel và J. W. T. Youngs hoàn thành việc tính giống của các đồ thị đầy đủ năm 1968 [@ringel1968].
 
-::: theorem thm:kur-ringel-youngs (Giống của $K_n$)
+::: theorem thm:kur-ringel-youngs (Giống của $K_n$) {lean="none: needs graphs on surfaces; the proof is very long"}
 Với $n \ge 3$, $\gamma(K_n) = \lceil (n - 3)(n - 4)/12 \rceil$.
 :::
 

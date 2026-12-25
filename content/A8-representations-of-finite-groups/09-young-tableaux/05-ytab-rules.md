@@ -8,7 +8,7 @@ The standard basis tells us how $S^\lambda$ behaves under the subgroup $S_{n - 1
 
 A box of $\lambda$ is a corner if it is the last box of its row and of its column. Let $r_1 < r_2 < \dots < r_m$ be the rows of the corners, and let $\lambda^i$ be $\lambda$ with the corner of row $r_i$ removed. In a standard tableau, $n$ is the largest number, so it lies in a corner. Removing it gives a standard tableau of a shape $\lambda^i$, and every standard tableau of shape $\lambda^i$ arises once in this way.
 
-::: theorem thm:ytab-branching (The branching rule)
+::: theorem thm:ytab-branching (The branching rule) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 Let $\lambda$ be a partition of $n \ge 2$, with $\lambda^1, \dots, \lambda^m$ as above. Then
 $$ \operatorname{Res}^{S_n}_{S_{n - 1}} S^\lambda \cong S^{\lambda^1} \oplus \dots \oplus S^{\lambda^m}, \qquad \operatorname{Res}^{S_n}_{S_{n - 1}}\chi^\lambda = \sum_{i = 1}^m \chi^{\lambda^i} . $$
 :::
@@ -32,7 +32,7 @@ This is the **branching rule**. The constituents are distinct, so the restrictio
 Young's lattice from level $0$ to level $5$. An edge joins $\mu$ to $\lambda$ when $\mu$ is $\lambda$ with one box removed. By the branching rule, the constituents of the restriction of $\chi^\lambda$ to $S_{n - 1}$ are the diagrams one level below that are joined to $\lambda$. The thick edges below $(3, 2)$ show that the restriction of $\chi^{(3, 2)}$ to $S_4$ is $\chi^{(3, 1)} + \chi^{(2, 2)}$.
 :::
 
-::: proposition prop:ytab-sum-squares (The sum of the squares)
+::: proposition prop:ytab-sum-squares (The sum of the squares) {lean="none: the proof needs the dimensions of the Specht modules or the Robinson-Schensted correspondence, which Mathlib does not have, and is left to a later pass"}
 For each $n \ge 1$,
 $$ \sum_{\lambda \vdash n} (f^\lambda)^2 = n! . $$
 :::
@@ -51,13 +51,16 @@ Let $\mu = (\mu_1, \dots, \mu_l)$ be a partition of $n$. A filling of $\lambda$ 
 Let $\lambda$ and $\mu$ be partitions of $n$. The **Kostka number** $K_{\lambda\mu}$ is the number of fillings of $\lambda$ with content $\mu$ whose rows increase weakly from left to right and whose columns increase strictly from top to bottom.
 :::
 
+::: lean def:ytab-kostka
+:::
+
 A filling with content $(1^n)$ is a filling with $1, \dots, n$, so $K_{\lambda(1^n)} = f^\lambda$. For $\lambda = (3, 1)$ and $\mu = (2, 1, 1)$, the two $1$s fill the first two boxes of the top row, and the fillings are $112|3$ and $113|2$. So $K_{(3, 1)(2, 1, 1)} = 2$.
 
 In such a filling, the entries of column $c$ increase strictly, so the entry in row $r$ is at least $r$. So the entries $\le k$ lie in the first $k$ rows, and $\mu_1 + \dots + \mu_k \le \lambda_1 + \dots + \lambda_k$. Hence $K_{\lambda\mu} \ne 0$ implies $\lambda \trianglerighteq \mu$. If $\lambda = \mu$, the entries $\le k$ fill the first $k$ rows for every $k$, so row $i$ holds only $i$, and $K_{\lambda\lambda} = 1$. The matrix of the Kostka numbers is unitriangular in the dominance order.
 
 ## Young's rule
 
-::: theorem thm:ytab-young-rule (Young's rule)
+::: theorem thm:ytab-young-rule (Young's rule) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 For each partition $\mu$ of $n$,
 $$ \xi^\mu = \sum_{\lambda \vdash n} K_{\lambda\mu}\,\chi^\lambda . $$ {#eq:ytab-young-rule}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị có hướng Euler và dãy de Bruijn"
 source: content/D3-graph-theory/09-directed-graphs/06-dig-de-bruijn.md
-source_hash: "ea18e66b"
+source_hash: "5ea674cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Một [chu trình Euler]{.idx} của một đồ thị có hướng $D$ là mộ
 
 [Đồ thị nền]{.idx} của $D$ quên đi hướng của các cung và bỏ các khuyên.
 
-::: theorem thm:dig-euler-directed (Định lý Euler cho đồ thị có hướng)
+::: theorem thm:dig-euler-directed (Định lý Euler cho đồ thị có hướng) {lean="none: the Digraph library of Mathlib has no walks and no Euler circuits"}
 Cho $D$ là một đồ thị có hướng có ít nhất một cung, với đồ thị nền liên thông. Khi đó $D$ có một chu trình Euler khi và chỉ khi $\deg^{+}(v) = \deg^{-}(v)$ với mọi đỉnh $v$.
 :::
 
@@ -63,7 +63,7 @@ Một **dãy de Bruijn** cho $k$ và $n$ là một dãy vòng gồm $k^n$ chữ 
 
 Vậy một cung bỏ chữ đầu tiên của đuôi của nó và thêm một chữ vào cuối. Mỗi đỉnh có bậc ra $k$, một cung cho mỗi chữ được thêm, và bậc vào $k$, một cung cho mỗi chữ bị bỏ. Đồ thị có $k^n$ cung, một cung cho mỗi từ độ dài $n$. Các từ $0 \dots 0$ và $(k-1) \dots (k-1)$ mang khuyên. @fig:dig-de-bruijn cho $B(2, 3)$.
 
-::: theorem thm:dig-de-bruijn (Dãy de Bruijn tồn tại)
+::: theorem thm:dig-de-bruijn (Dãy de Bruijn tồn tại) {lean="none: rests on Euler's theorem for directed graphs"}
 Với mọi $k \ge 2$ và $n \ge 2$ có một dãy de Bruijn cho $k$ và $n$.
 :::
 

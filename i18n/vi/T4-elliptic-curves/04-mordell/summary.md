@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T4-elliptic-curves/04-mordell/summary.md
-source_hash: "4b0eef3d"
+source_hash: "202e2311"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,12 +17,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $r$ | hạng của nhóm E(Q) của một đường cong eliptic trên Q | @sec:mord-statement |
-| $H(x)$ | độ cao max(\|p\|, \|q\|) của một số hữu tỉ p/q ở dạng tối giản | @sec:mord-heights |
-| $h(x)$ | độ cao logarit log H(x) của một số hữu tỉ, và độ cao ngây thơ h(x(P)) của một điểm | @sec:mord-heights |
-| $T$ | điểm (0, 0) cấp 2 trên y^2 = x^3 + ax^2 + bx | @sec:mord-weak |
-| $\bar{E}$ | đường cong y^2 = x^3 - 2ax^2 + (a^2 - 4b)x đi cặp với y^2 = x^3 + ax^2 + bx qua đẳng giống bậc 2 | @sec:mord-weak |
-| $\phi$ | đẳng giống bậc 2 từ y^2 = x^3 + ax^2 + bx tới y^2 = x^3 - 2ax^2 + (a^2 - 4b)x | @sec:mord-weak |
-| $\psi$ | đẳng giống bậc 2 theo chiều ngược lại, từ y^2 = x^3 - 2ax^2 + (a^2 - 4b)x về y^2 = x^3 + ax^2 + bx | @sec:mord-weak |
-| $\alpha(P)$ | ánh xạ từ E(Q) tới Q^x/Q^x2 gửi một điểm tới lớp của tọa độ x của nó | @sec:mord-weak |
-| $\hat{h}(P)$ | độ cao chính tắc của một điểm P, giới hạn của h(2^n P)/4^n | @sec:mord-canonical |
+| $r$ | hạng của nhóm $E(\mathbb{Q})$ của một đường cong eliptic trên $\mathbb{Q}$ | @sec:mord-statement |
+| $H(x)$ | độ cao $\max(\lvert p \rvert, \lvert q \rvert)$ của một số hữu tỉ $p/q$ ở dạng tối giản | @sec:mord-heights |
+| $h(x)$ | độ cao lôgarit $\log H(x)$ của một số hữu tỉ, và độ cao ngây thơ $h(x(P))$ của một điểm | @sec:mord-heights |
+| $T$ | điểm $(0, 0)$ cấp 2 trên $y^2 = x^3 + ax^2 + bx$ | @sec:mord-weak |
+| $\bar{E}$ | đường cong $y^2 = x^3 - 2ax^2 + (a^2 - 4b)x$ đi cặp với $y^2 = x^3 + ax^2 + bx$ qua đẳng giống bậc 2 | @sec:mord-weak |
+| $\phi$ | đẳng giống bậc 2 từ $y^2 = x^3 + ax^2 + bx$ tới $y^2 = x^3 - 2ax^2 + (a^2 - 4b)x$ | @sec:mord-weak |
+| $\psi$ | đẳng giống bậc 2 theo chiều ngược lại, từ $y^2 = x^3 - 2ax^2 + (a^2 - 4b)x$ về $y^2 = x^3 + ax^2 + bx$ | @sec:mord-weak |
+| $\alpha(P)$ | ánh xạ từ $E(\mathbb{Q})$ tới $\mathbb{Q}^\times/\mathbb{Q}^{\times 2}$ gửi một điểm tới lớp của tọa độ $x$ của nó | @sec:mord-weak |
+| $\hat{h}(P)$ | độ cao chính tắc của một điểm $P$, giới hạn của $h(2^n P)/4^n$ | @sec:mord-canonical |

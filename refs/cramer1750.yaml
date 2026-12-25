@@ -1,0 +1,9 @@
+key: cramer1750
+type: book
+authors: [Gabriel Cramer]
+title: Introduction à l'analyse des lignes courbes algébriques
+publisher: Frères Cramer et Cl. Philibert
+address: Genève
+year: 1750
+open: true
+note: In French. A large book on plane curves by their equations, with their singular points, their branches at infinity and the number of points that determine a curve. An appendix solves systems of linear equations.

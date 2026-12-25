@@ -10,7 +10,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C3 | Numerical Linear Algebra | undergraduate | 3 | C1 | 400 |
 | C4 | Optimization | undergraduate | 3 | N2, N3, A2 | 450 |
 | C5 | Data Analysis | undergraduate | 3 | P2, C3, C4, D3 | 400 |
-| C6 | Signal Processing | undergraduate | 4 | N8, C3 | 350 |
+| C6 | Signal Processing | undergraduate | 4 | N8, C3, P1, C4 | 350 |
 | C8 | Classical Mechanics | undergraduate | 4 | N4, G4 | 400 |
 | C9 | Cryptography | undergraduate | 4 | T4, P1 | 400 |
 | C7 | Combinatorial Optimization | graduate | | C4, D3, D12 | 450 |
@@ -157,10 +157,10 @@ title: Signal Processing
 slug: signal-processing
 level: undergraduate
 year: 4
-prereqs: [N8, C3]
+prereqs: [N8, C3, P1, C4]
 pages: 350
 msc: [94A, 42C, 65T]
-status: planned
+status: writing
 ```
 
 **Why read it.** Sound, images and radio are functions sampled at discrete points. This volume teaches how to sample, filter and compress them, from the sampling theorem and the fast Fourier transform to wavelets and compressed sensing.
@@ -208,7 +208,7 @@ year: 4
 prereqs: [T4, P1]
 pages: 400
 msc: [94A, 11T, 68P]
-status: planned
+status: writing
 ```
 
 **Why read it.** Cryptography turns hard problems of number theory and lattices into secure communication, and it states security as a theorem: breaking the scheme is as hard as solving a known hard problem. This volume teaches the definitions, the reductions and the standard schemes, up to the post-quantum standards of 2024.
@@ -342,7 +342,7 @@ status: planned
 
 **Chapters.** 1 States, observables and measurement; 2 Self-adjoint operators and Stone's theorem; 3 The Schrödinger equation and free motion; 4 The harmonic oscillator; 5 Angular momentum and su(2); 6 The hydrogen atom; 7 Spin and identical particles; 8 Perturbation theory; 9 Scattering theory; 10 Fock space and the Pauli principle; 11 Atoms: Kato's theorem and the HVZ theorem; 12 The semiclassical limit.
 
-**Recent research.** Frank, Hundertmark, Jex and Nam (2021) improved the constant in the Lieb-Thirring inequality. Bourgain and Dyatlov (2018) proved a fractal uncertainty principle, and Dyatlov and Jin (2018) used it to prove that semiclassical measures on hyperbolic surfaces have full support. Holowinsky and Soundararajan (2010) proved quantum unique ergodicity for holomorphic Hecke eigenforms. Cubitt, Perez-Garcia and Wolf (2015) proved that the spectral gap problem is undecidable. The ionization conjecture and the existence of extended states for the Anderson model in three dimensions are open.
+**Recent research.** Frank, Hundertmark, Jex and Nam (2021) improved the constant in the Lieb-Thirring inequality. Bourgain and Dyatlov (2018) proved a fractal uncertainty principle, and Dyatlov and Jin (2018) used it to prove that semiclassical measures on hyperbolic surfaces have full support. Holowinsky and Soundararajan (2010) proved quantum unique ergodicity for holomorphic Hecke eigenforms. Cubitt, Perez-Garcia and Wolf (2015) proved that the spectral gap problem is undecidable. As of December 2026 no refereed proof is known of the ionization conjecture, or of extended states for the Anderson model in three dimensions. Preprints of OpenAI of September 2026 claim both.
 
 **Sources.** Hall, *Quantum Theory for Mathematicians* (2013); Teschl, *Mathematical Methods in Quantum Mechanics* (2nd edition, 2014); Takhtajan, *Quantum Mechanics for Mathematicians* (2008).
 
@@ -392,7 +392,7 @@ status: planned
 
 **Chapters.** 1 Convex sets and separation in infinite dimension; 2 Convex functions and conjugates; 3 Subdifferentials; 4 Fenchel-Rockafellar duality; 5 Monotone operators and proximal maps; 6 Nonsmooth and variational analysis; 7 Polyhedra and the complexity of linear programming; 8 Conic programs; 9 Conic duality and facial reduction; 10 Hyperbolic polynomials and hyperbolic programming; 11 Self-concordant barriers; 12 Path-following interior point methods.
 
-**Recent research.** Santos (2012) disproved the Hirsch conjecture. Cohen, Lee and Song (2019) solved linear programs in the time of matrix multiplication. Scheiderer (2018) proved that not every convex semialgebraic set is a spectrahedral shadow. Bubeck and Eldan (2019) proved that the entropic barrier is self-concordant with near-optimal parameter. Allamigeon, Benchimol, Gaubert and Joswig (2018) proved that log-barrier interior point methods are not strongly polynomial. A strongly polynomial algorithm for linear programming (Smale's ninth problem) and the generalized Lax conjecture are open.
+**Recent research.** Santos (2012) disproved the Hirsch conjecture. Cohen, Lee and Song (2019) solved linear programs in the time of matrix multiplication. Scheiderer (2018) proved that not every convex semialgebraic set is a spectrahedral shadow. Bubeck and Eldan (2019) proved that the entropic barrier is self-concordant with near-optimal parameter. Allamigeon, Benchimol, Gaubert and Joswig (2018) proved that log-barrier interior point methods are not strongly polynomial. As of December 2026 no refereed proof settles Smale's ninth problem, a strongly polynomial algorithm for linear programming, or the generalized Lax conjecture. Preprints of OpenAI claim such an algorithm (November 2026) and a counterexample to the Lax conjecture (September 2026).
 
 **Sources.** Rockafellar, *Convex Analysis* (1970); Bauschke and Combettes, *Convex Analysis and Monotone Operator Theory in Hilbert Spaces* (2nd edition, 2017); Nesterov and Nemirovski, *Interior-Point Polynomial Algorithms in Convex Programming* (1994); Ben-Tal and Nemirovski, *Lectures on Modern Convex Optimization* (2001).
 
@@ -644,7 +644,7 @@ status: planned
 
 **Chapters.** 1 Why randomize; 2 Tools from random matrix theory; 3 Trace estimation: Hutchinson and Hutch++; 4 The randomized range finder and randomized SVD; 5 Power iteration and block Krylov methods; 6 Subspace embeddings; 7 Sketch-and-solve and sketch-and-precondition for least squares; 8 CUR and interpolative decompositions; 9 Nyström approximation and randomly pivoted Cholesky; 10 Fast solvers for Laplacian systems; 11 Random perturbation and pseudospectral shattering; 12 Fast matrix multiplication and open problems.
 
-**Recent research.** Halko, Martinsson and Tropp (2011) analysed the randomized SVD, and Martinsson and Tropp (2020) surveyed the field. Clarkson and Woodruff (2013) gave sparse embeddings in input-sparsity time, and Nelson and Nguyen (2013) gave OSNAP. Avron, Maymounkov and Toledo (2010) built Blendenpik for least squares. Musco and Musco (2015) proved gap-free bounds for block Krylov methods. Meyer, Musco, Musco and Woodruff (2021) gave Hutch++. Chen, Epperly, Tropp and Webber introduced randomly pivoted Cholesky. Peng and Vempala (2021) solved sparse linear systems faster than matrix multiplication. Kyng and Sachdeva (2016) gave a simple approximate Gaussian elimination for Laplacians. Banks, Garza-Vargas, Kulkarni and Srivastava proved that the eigenproblem can be solved in nearly matrix multiplication time. The exponent ω of matrix multiplication is now below 2.372 (papers from 2023 and 2024).
+**Recent research.** Halko, Martinsson and Tropp (2011) analysed the randomized SVD, and Martinsson and Tropp (2020) surveyed the field. Clarkson and Woodruff (2013) gave sparse embeddings in input-sparsity time, and Nelson and Nguyen (2013) gave OSNAP. Avron, Maymounkov and Toledo (2010) built Blendenpik for least squares. Musco and Musco (2015) proved gap-free bounds for block Krylov methods. Meyer, Musco, Musco and Woodruff (2021) gave Hutch++. Chen, Epperly, Tropp and Webber introduced randomly pivoted Cholesky. Peng and Vempala (2021) solved sparse linear systems faster than matrix multiplication. Kyng and Sachdeva (2016) gave a simple approximate Gaussian elimination for Laplacians. Banks, Garza-Vargas, Kulkarni and Srivastava proved that the eigenproblem can be solved in nearly matrix multiplication time. The exponent ω of matrix multiplication is below 2.372 by papers from 2023 and 2024. Preprints of OpenAI of October and November 2026, not refereed, claim ω ≤ 9/4 and ω = 9/4.
 
 **Sources.** Martinsson and Tropp, "Randomized numerical linear algebra: foundations and algorithms" (*Acta Numerica*, 2020); Halko, Martinsson and Tropp, "Finding structure with randomness" (*SIAM Review*, 2011); Woodruff, *Sketching as a Tool for Numerical Linear Algebra* (2014); Tropp, *An Introduction to Matrix Concentration Inequalities* (2015).
 
@@ -969,7 +969,7 @@ status: planned
 
 **Chapters.** 1 Tensor products, symmetry and Fock space; 2 Stability of matter; 3 Second quantization; 4 Hartree and Hartree-Fock theory; 5 The dilute Bose gas and the Lee-Huang-Yang formula; 6 Bose-Einstein condensation in the Gross-Pitaevskii limit; 7 Bogoliubov theory; 8 Derivation of the Gross-Pitaevskii dynamics; 9 Quantum spin systems, C*-dynamics and KMS states; 10 Lieb-Robinson bounds and clustering; 11 Gapped phases, area laws and indices; 12 Open problems.
 
-**Recent research.** Yau and Yin (2009) and Fournais and Solovej (2020) proved the Lee-Huang-Yang formula, and Basti, Cenatiempo and Schlein gave a second proof of the upper bound. Boccato, Brennecke, Cenatiempo and Schlein (2019) proved Bogoliubov theory in the Gross-Pitaevskii regime. Erdős, Schlein and Yau (2010) derived the Gross-Pitaevskii equation. Lewin, Nam and Rougerie (2014) derived Hartree theory from many-body ground states. Hastings (2007) proved the area law in one dimension. Hastings and Michalakis (2015) proved quantization of Hall conductance. Bachmann, Michalakis, Nachtergaele and Sims (2012) proved automorphic equivalence of gapped phases. Ogata defined an index for symmetry-protected phases in one dimension. Imbrie (2016) proved many-body localization for a spin chain under an assumption on level statistics. Cubitt, Perez-Garcia and Wolf (2015) proved that the spectral gap is undecidable. The Haldane conjecture and Bose-Einstein condensation at positive temperature in the thermodynamic limit are open.
+**Recent research.** Yau and Yin (2009) and Fournais and Solovej (2020) proved the Lee-Huang-Yang formula, and Basti, Cenatiempo and Schlein gave a second proof of the upper bound. Boccato, Brennecke, Cenatiempo and Schlein (2019) proved Bogoliubov theory in the Gross-Pitaevskii regime. Erdős, Schlein and Yau (2010) derived the Gross-Pitaevskii equation. Lewin, Nam and Rougerie (2014) derived Hartree theory from many-body ground states. Hastings (2007) proved the area law in one dimension. Hastings and Michalakis (2015) proved quantization of Hall conductance. Bachmann, Michalakis, Nachtergaele and Sims (2012) proved automorphic equivalence of gapped phases. Ogata defined an index for symmetry-protected phases in one dimension. Imbrie (2016) proved many-body localization for a spin chain under an assumption on level statistics. Cubitt, Perez-Garcia and Wolf (2015) proved that the spectral gap is undecidable. As of December 2026 no refereed proof is known of the Haldane conjecture, or of Bose-Einstein condensation at positive temperature in the thermodynamic limit. Preprints of OpenAI claim the conjecture for spin one (September 2026) and condensation for dilute hard spheres (October 2026).
 
 **Sources.** Lieb and Seiringer, *The Stability of Matter in Quantum Mechanics* (2010); Lieb, Seiringer, Solovej and Yngvason, *The Mathematics of the Bose Gas and its Condensation* (2005); Bratteli and Robinson, *Operator Algebras and Quantum Statistical Mechanics I and II*; Naaijkens, *Quantum Spin Systems on Infinite Lattices* (2017).
 
@@ -1126,6 +1126,7 @@ status: planned
 - C2 Algorithms and C11 Computational Complexity leave shelf C. They are on shelf D as D12 Algorithms and D14 Computational Complexity, because shelf D holds 68Q, 68R and 68W. The codes C2 and C11 are not used again.
 - Levels: C1 becomes undergraduate year 2. C3, C4 and C5 become year 3. C6, C8 and C9 become year 4, because their prerequisites N8, G4 and T4 may sit in year 3 or 4. C7 moves up from level 3 to graduate, because it now needs D12 and the polyhedral theory of C4. C10 and C12 to C15 become graduate, and C16 becomes research.
 - Prerequisites: C5 adds C4 (regression and the lasso need convex optimization). C7 replaces C2 with D12. C8 changes [N9, G4] to [N4, G4], because its continuum mechanics chapter moves to C18. C9 changes [C2, T4] to [T4, P1]. C12 drops C4, which C5 now implies. C16 changes C14 to C19, which implies C14 and adds Gibbs measures and the Gaussian free field.
+- C6 Signal Processing: P1 and C4 are new prerequisites ([57_c6.md](../57_c6.md)), because the milestone needs the random matrices and tail bounds of P1 and the convex duality and proximal methods of C4.
 - Chapters: the continuum mechanics chapter of C8 moves to C18. The chapters on randomized methods and matrix functions leave C3; randomized methods get their own volume C26. The quantum information chapter of C14 moves to C38.
 - New graduate volumes give each MSC class a graduate home: C17 Convex Analysis (90, 65K), C18 Continuum Mechanics and Fields (74, 76, 78, 80), C19 Statistical Mechanics (82), C20 Mathematics of the Earth and the Sky (70F, 85, 86), C21 Game Theory (91A, 91B), C22 Mathematical Finance (91G), C23 Mathematical Biology (92), C24 Control Theory (93).
 - New research volumes C25 to C44 give each class at least one research volume: C25 to C28 and C31 for 65; C28 to C30 and C37 for 68; C31 to C33 for 90; C34 and C35 for 91; C36 for 92; C37 for 93; C16, C38 and C39 for 81; C39 for 82; C40 for 83; C41 for 74 and 80; C42 for 78; C43 for 70 and 85; C44 for 76 and 86.

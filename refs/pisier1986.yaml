@@ -1,0 +1,13 @@
+key: pisier1986
+type: incollection
+authors: [Gilles Pisier]
+title: Probabilistic methods in the geometry of Banach spaces
+booktitle: Probability and Analysis
+series: Lecture Notes in Mathematics
+volume: 1206
+publisher: Springer
+year: 1986
+pages: 167-241
+doi: 10.1007/BFb0076302
+open: false
+note: Lectures that prove the concentration of Lipschitz functions of a Gaussian vector by the rotation of two independent copies, and apply it to sections of convex bodies.

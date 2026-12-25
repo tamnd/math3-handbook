@@ -39,6 +39,9 @@ $$ P_{H_0}(\hat p \le \alpha) = \frac{\lfloor \alpha(B + 1) \rfloor}{B + 1} \le 
 Let $R$ be the rank of $T$ from the top among the $B + 1$ values: $R = 1 + \#\{b : T_b^* > T\}$. With distinct values, $\#\{b : T_b^* \ge T\} = R - 1$, so $\hat p = \frac{R}{B+1}$. By exchangeability each of the $B + 1$ values is equally likely to hold any rank, so $R$ is uniform on $\{1, \dots, B + 1\}$. Hence $P(\hat p \le \alpha) = P(R \le \alpha(B + 1)) = \frac{\lfloor \alpha(B+1) \rfloor}{B + 1}$.
 :::
 
+::: lean prop:boot-test-level
+:::
+
 With $B = 999$ and $\alpha = 0.05$, the level is exactly $\frac{50}{1000} = 0.05$. When is the condition true? It holds when $T_1^*, \dots, T_B^*$ are drawn from the exact law of $T$ under $H_0$, independently of each other and of the data. That law is known when $H_0$ fixes the law of $T$. The test of exponentiality in @ex:boot-exponential-test is such a case: $\frac{S}{\bar X}$ has the same law under every exponential law, so drawing from the fitted exponential law gives exact replicates. For the two-sample test, $H_0$ leaves the shapes of the two laws open, the resampling law is only an estimate of a law under $H_0$, and the level is approximate. Its error vanishes as $m$ and $n$ grow, for the reasons of Section 5.
 
 ## Bootstrap and permutation tests

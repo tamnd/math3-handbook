@@ -15,6 +15,9 @@ A **LOOP program** is a finite list of instructions on the registers $R_0, R_1, 
 The program runs its instructions in order. A loop reads the number $n$ in $R_i$ when it starts and runs its body $n$ times. A change to $R_i$ inside the body does not change $n$. The program *computes* $f \colon \mathbb{N}^k \to \mathbb{N}$ when, started with $x_1, \dots, x_k$ in $R_1, \dots, R_k$ and $0$ in every other register, it ends with $f(x)$ in $R_0$, for every $x \in \mathbb{N}^k$.
 :::
 
+::: lean def:prec-loop-program
+:::
+
 The *depth* of a program is the largest number of loops nested inside each other, $0$ for a program without loops. Every LOOP program halts, by induction on the program: an instruction without a loop is one step, and a loop runs a program that halts a fixed number of times. So a LOOP program computes a total function of any number $k \ge 1$ of arguments.
 
 ::: algorithm alg:prec-loop (Run a LOOP program)
@@ -63,7 +66,7 @@ Left, the LOOP program FactL, of depth $3$. Before pass $y$ of the outer loop, $
 
 ## LOOP computes the primitive recursive functions
 
-::: theorem thm:prec-loop (LOOP programs and primitive recursion)
+::: theorem thm:prec-loop (LOOP programs and primitive recursion) {lean="none: this library has no LOOP programs yet"}
 A function $f \colon \mathbb{N}^k \to \mathbb{N}$ is primitive recursive if and only if some LOOP program computes it.
 :::
 

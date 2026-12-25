@@ -1,0 +1,3 @@
+# The alt text of figs/T3/t3-anpt-mobius.py in Vietnamese.
+alt:
+  t3-anpt-mobius: "Tổng M của x với x đến một triệu, một đường cong lởm chởm đi qua 0 nhiều lần và luôn nằm giữa -368 và 368. Hai đường cong nét đứt, căn bậc hai của x và số đối của căn bậc hai này, mở ra như một parabol đến 1000 và -1000, và chứa đường cong lởm chởm ở giữa."

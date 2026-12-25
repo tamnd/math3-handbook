@@ -1,7 +1,7 @@
 ---
 title: Nhóm chia được
 source: content/A6-modules/07-injective-flat/03-injf-divisible.md
-source_hash: "6accc314"
+source_hash: "f8ac78fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,10 @@ $$ \mathbb{Z}(p^\infty) = \{ a/p^k + \mathbb{Z} : a \in \mathbb{Z},\ k \geq 0 \}
 Với $k \geq 0$, cho $H_k$ là nhóm con sinh bởi $1/p^k$.
 :::
 
-::: proposition prop:injf-prufer (Các nhóm Prüfer)
+::: lean def:injf-prufer-group
+:::
+
+::: proposition prop:injf-prufer (Các nhóm Prüfer) {lean="none: thư viện này mới chỉ phát biểu rằng nhóm là chia được, chưa phát biểu danh sách các nhóm con"}
 Cho $p$ là một số nguyên tố.
 
 1. $\mathbb{Z}(p^\infty)$ chia được, nên nó là một $\mathbb{Z}$-môđun nội xạ.
@@ -38,7 +41,7 @@ Nhóm Prüfer $\mathbb{Z}(2^\infty)$ trên đường tròn $\mathbb{R}/\mathbb{Z
 
 Vậy $\mathbb{Z}(p^\infty)$ là hợp của xích các nhóm cyclic $\mathbb{Z}/p \subset \mathbb{Z}/p^2 \subset \cdots$ trong @fig:injf-prufer. Nó không hữu hạn sinh, vì một tập hữu hạn các phần tử nằm trong một $H_k$. Chứng minh của phần 1 là một thuật toán.
 
-::: algorithm alg:injf-prufer (Phép chia trong một nhóm Prüfer)
+::: algorithm alg:injf-prufer (Phép chia trong một nhóm Prüfer) {lean="none: chứng minh cần các nhóm con của nhóm Prüfer, mà Lean chưa có"}
 Đầu vào: một số nguyên tố $p$, một phần tử $x = a/p^k$ của $\mathbb{Z}(p^\infty)$, và $n \geq 1$. Đầu ra: mọi $y \in \mathbb{Z}(p^\infty)$ với $ny = x$.
 
 1. viết $n = p^j m$ với $p \nmid m$
@@ -79,6 +82,9 @@ $$ M^+ = \operatorname{Hom}_{\mathbb{Z}}(M, \mathbb{Q}/\mathbb{Z}) , $$
 là một $R$-môđun phải với $(\varphi r)(m) = \varphi(rm)$. Với một ánh xạ tuyến tính $u: M \to N$, ánh xạ $u^+: N^+ \to M^+$ là $\varphi \mapsto \varphi u$. Môđun đặc trưng của một $R$-môđun phải là một $R$-môđun trái theo cách tương tự.
 :::
 
+::: lean def:injf-character-module
+:::
+
 Với một nhóm abel hữu hạn $A$, ta có $A^+ \cong A$ (@exr:hadj-pontryagin), và $\mathbb{Z}^+ \cong \mathbb{Q}/\mathbb{Z}$ qua $\varphi \mapsto \varphi(1)$.
 
 ::: proposition prop:injf-character (Các đặc trưng tách các phần tử)
@@ -94,6 +100,9 @@ Cho $M$ là một $R$-môđun trái.
 2. Nếu $u$ là đơn ánh, thì mỗi $\varphi: M \to \mathbb{Q}/\mathbb{Z}$ bằng $\psi u$ với một $\psi$ nào đó, vì $\mathbb{Q}/\mathbb{Z}$ nội xạ. Vậy $u^+$ là toàn ánh. Nếu $u(m) = 0$ với $m \neq 0$, lấy $\varphi$ như trong phần 1. Mỗi $\psi u$ bằng $0$ tại $m$, nên $\varphi$ không có dạng $\psi u$.
 :::
 
+::: lean prop:injf-character
+:::
+
 ::: theorem thm:injf-enough-injectives (Có đủ môđun nội xạ)
 Cho $R$ là một vành.
 
@@ -105,6 +114,9 @@ Cho $R$ là một vành.
 1. Cho $i: A \to B$ là đơn ánh và $f: A \to \operatorname{Hom}_{\mathbb{Z}}(R, D)$ tuyến tính. Ánh xạ $f_0(a) = f(a)(1)$ là một đồng cấu $A \to D$. Vì $D$ là một $\mathbb{Z}$-môđun nội xạ, $f_0 = g_0 i$ với một đồng cấu $g_0: B \to D$ nào đó. Đặt $g(b)(s) = g_0(sb)$. Khi đó $g(rb)(s) = g_0(srb) = g(b)(sr) = (r\,g(b))(s)$, nên $g$ tuyến tính. Với $a \in A$, $g(i(a))(s) = g_0(i(sa)) = f(sa)(1) = (s f(a))(1) = f(a)(s)$, nên $gi = f$.
 
 2. Cho $D = \prod_{\varphi \in M^+} \mathbb{Q}/\mathbb{Z}$, một tích các bản sao của $\mathbb{Q}/\mathbb{Z}$, mỗi bản sao ứng với một đặc trưng của $M$. Nó chia được, vì ta có thể chia trong từng tọa độ. Đồng cấu $j: M \to D$, $j(m) = (\varphi(m))_\varphi$, là đơn ánh theo phần 1 của @prop:injf-character. Cho $J(m)$ là ánh xạ $s \mapsto j(sm)$ trong $\operatorname{Hom}_{\mathbb{Z}}(R, D)$. Khi đó $J(rm)(s) = j(srm) = (r J(m))(s)$, nên $J$ tuyến tính, và $J$ là đơn ánh vì $J(m)(1) = j(m)$. Theo phần 1, $J$ đặt $M$ vào bên trong một môđun nội xạ.
+:::
+
+::: lean thm:injf-enough-injectives
 :::
 
 Phần 1 là phép liên hợp của @thm:hadj-adjunction, với $R$ xem như một $(\mathbb{Z}, R)$-song môđun: các ánh xạ $A \to \operatorname{Hom}_{\mathbb{Z}}(R, D)$ tương ứng với các ánh xạ $R \otimes_R A \cong A \to D$, và chứng minh mở rộng các ánh xạ loại thứ hai. Với $D = \mathbb{Q}/\mathbb{Z}$, môđun $\operatorname{Hom}_{\mathbb{Z}}(R, D)$ là môđun đặc trưng của $R$ xem như một $R$-môđun phải. Với $R = \mathbb{Z}$, ta có $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}, D) \cong D$, và chứng minh đặt $M$ vào bên trong một tích các bản sao của $\mathbb{Q}/\mathbb{Z}$. Với $M = \mathbb{Z}/n$, một đặc trưng là đủ: ánh xạ $1 \mapsto 1/n$ là đơn ánh.

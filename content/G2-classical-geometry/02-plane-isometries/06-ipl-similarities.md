@@ -8,10 +8,16 @@ A photograph and its enlargement have the same shape and different sizes. The ma
 Let $k > 0$. A **similarity transformation** with ratio $k$ is a map $f \colon \mathbb{R}^2 \to \mathbb{R}^2$ such that $|f(P) f(Q)| = k |PQ|$ for all points $P$ and $Q$.
 :::
 
+::: lean def:ipl-similarity
+:::
+
 The isometries are the similarities with ratio $1$. The simplest similarities that are not isometries scale the plane from a point.
 
 ::: definition def:ipl-dilation (Dilation)
 Let $C$ be a point and $k \ne 0$ a number. The **dilation** with centre $C$ and factor $k$ is the map $\delta_{C, k}(x) = C + k(x - C)$.
+:::
+
+::: lean def:ipl-dilation
 :::
 
 The dilation $\delta_{C, k}$ is a similarity with ratio $|k|$. It fixes $C$, and it maps each line to a parallel line. The factor $k = -1$ gives the rotation $\rho_{C, \pi}$, the half turn about $C$.
@@ -24,6 +30,9 @@ A map $f$ is a similarity with ratio $k$ exactly when $f(x) = kAx + b$ for an or
 If $f$ is a similarity with ratio $k$, then $g = \delta_{O, 1/k} f$ is an isometry, so $g(x) = Ax + b'$ by @thm:ipl-affine. Then $f = \delta_{O, k} g$, and $f(x) = kAx + kb'$. The converse is a direct computation.
 :::
 
+::: lean prop:ipl-similarity-form
+:::
+
 So a similarity is direct or opposite, by the sign of $\det A$, and it keeps angles. A similarity with ratio $k \ne 1$ has a centre.
 
 ::: theorem thm:ipl-similarity-fixed-point (The centre of a similarity)
@@ -34,6 +43,9 @@ A similarity $f$ with ratio $k \ne 1$ has exactly one fixed point.
 Write $f(x) = kAx + b$. A fixed point is a solution of $(I - kA)x = b$. If $(I - kA)x = 0$, then $\lVert x \rVert = k \lVert Ax \rVert = k \lVert x \rVert$, so $x = 0$. So $I - kA$ is invertible, and the solution exists and is unique.
 :::
 
+::: lean thm:ipl-similarity-fixed-point
+:::
+
 Let $f$ be a direct similarity with ratio $k \ne 1$ and fixed point $c$. Then $A = R_\theta$, and $f(x) = c + kR_\theta(x - c)$. So $f = \delta_{c, k} \rho_{c, \theta}$, a rotation and a dilation with the same centre, which commute. Such a map is a **spiral similarity** with centre $c$, angle $\theta$ and ratio $k$. @fig:ipl-spiral shows how it moves a triangle and a sequence of points.
 
 ::: figure fig:ipl-spiral {fig=g2-ipl-spiral width=0.6}
@@ -42,7 +54,7 @@ A spiral similarity $f$ with centre $c$, angle $30^\circ$ and ratio $0.8$. The t
 
 The similarities have a short form in complex numbers. Identify the point $(x, y)$ with $z = x + iy$. The rotation $R_\theta$ is the product with $e^{i\theta}$, and the reflection in the $x$-axis is the conjugation $z \mapsto \overline{z}$.
 
-::: proposition prop:ipl-complex-form (Similarities in complex form)
+::: proposition prop:ipl-complex-form (Similarities in complex form) {lean="none: this library has not stated it yet"}
 The direct similarities are the maps $z \mapsto az + b$ with $a \ne 0$, and the opposite similarities are the maps $z \mapsto a\overline{z} + b$ with $a \ne 0$. The ratio is $|a|$, so the isometries are the maps with $|a| = 1$. If $a \ne 1$, the map $z \mapsto az + b$ has the fixed point $b/(1 - a)$.
 :::
 

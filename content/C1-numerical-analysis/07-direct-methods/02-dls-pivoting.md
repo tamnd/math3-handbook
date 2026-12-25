@@ -55,6 +55,9 @@ $$ \rho_n = \frac{\max_{i, j, k} \lvert a_{ij}^{(k)} \rvert}{\max_{i, j} \lvert 
 where $A^{(1)} = A, A^{(2)}, \dots, A^{(n)} = U$ are the matrices of the elimination.
 :::
 
+::: lean def:dls-growth-factor
+:::
+
 The Go function `Growth` runs the same loops and keeps the largest entry:
 
 ```go file=examples/C1/linsys/linsys.go region=growth
@@ -72,6 +75,9 @@ Elimination with partial pivoting on an invertible $n \times n$ matrix has $\rho
 
 ::: proof
 This is @prop:nla-growth of A2, and the proof is short. A step replaces $a_{ij}$ by $a_{ij} - l_{ik} a_{kj}$ with $\lvert l_{ik} \rvert \le 1$, so the largest entry at most doubles, and there are $n - 1$ steps. For $W_n$ all the candidates for a pivot have size 1, so no rows are exchanged, and step $k$ doubles the last column below row $k$. The last column of $U$ is $(1, 2, 4, \dots, 2^{n - 1})^{\mathsf T}$.
+:::
+
+::: lean prop:dls-growth-bound
 :::
 
 For $n = 60$ the bound $2^{59} \approx 5.8 \cdot 10^{17}$ times $u$ is larger than 1, so it promises nothing. Yet partial pivoting is the method of every library. @fig:dls-growth shows why: for random matrices the growth is small, and it grows slowly with $n$. Matrices with large growth exist, and some arise in practice, but they are rare [@trefethenbau1997, Lecture 22].

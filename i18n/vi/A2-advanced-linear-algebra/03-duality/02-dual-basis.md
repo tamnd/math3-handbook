@@ -1,7 +1,7 @@
 ---
 title: Cơ sở đối ngẫu
 source: content/A2-advanced-linear-algebra/03-duality/02-dual-basis.md
-source_hash: "651a058f"
+source_hash: "969d7873"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $b_1, \dots, b_n$ là một cơ sở của $V$. Mỗi $v$ trong $V$ viết �
 ::: definition def:dual-basis (Cơ sở đối ngẫu)
 Cho $b_1, \dots, b_n$ là một cơ sở của $V$. **Cơ sở đối ngẫu** là danh sách các phiếm hàm $\varphi_1, \dots, \varphi_n$ với
 $$ \varphi_i(b_j) = \delta_{ij} = \begin{cases} 1 & \text{nếu } i = j , \\ 0 & \text{nếu } i \neq j . \end{cases} $$ {#eq:dual-delta}
+:::
+
+::: lean def:dual-basis
 :::
 
 Theo @thm:fld-free-on-basis, có đúng một ánh xạ tuyến tính $\varphi_i \colon V \to F$ nhận các giá trị này trên cơ sở, nên định nghĩa có nghĩa. Phiếm hàm $\varphi_i$ là tọa độ thứ $i$: $\varphi_i(v) = c_i$. Ký hiệu $\delta_{ij}$ là ký hiệu delta Kronecker.
@@ -87,7 +90,7 @@ Dễ nghĩ rằng $\varphi_1$ được xác định bởi $b_1$. Không phải v
 
 Không gian $F^{n \times n}$ có cơ sở gồm các ma trận đơn vị $E_{ij}$, với phần tử 1 ở vị trí $(i, j)$ và 0 ở các chỗ khác. Theo @thm:dual-basis, cơ sở đối ngẫu gồm các phiếm hàm lấy phần tử $X \mapsto x_{ij}$. Vậy mỗi phiếm hàm trên $F^{n \times n}$ là $f(X) = \sum_{i, j} f(E_{ij}) \, x_{ij}$. Quy tắc nhân $E_{ij} E_{kl} = \delta_{jk} E_{il}$ khi đó xác định hẳn vết.
 
-::: proposition prop:dual-trace-unique (Vết là phiếm hàm duy nhất có f(XY) = f(YX))
+::: proposition prop:dual-trace-unique (Vết là phiếm hàm duy nhất có f(XY) = f(YX)) {lean="none: Mathlib có vết, nhưng không có tính chất này, vốn xác định vết sai khác một vô hướng; chứng minh là một phép tính với các ma trận đơn vị cơ sở"}
 Cho $f$ là một phiếm hàm trên $F^{n \times n}$ với $f(XY) = f(YX)$ với mọi ma trận $X$ và $Y$. Khi đó $f = c \operatorname{tr}$ với một vô hướng $c$.
 :::
 

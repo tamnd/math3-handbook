@@ -14,6 +14,9 @@ $$ \langle T^* y, x \rangle = \langle y, T x \rangle \quad \text{for all } x \in
 which exists by @thm:hilb-riesz-frechet. The map $T^* \colon H_2 \to H_1$ is the **Hilbert space adjoint** of $T$.
 :::
 
+::: lean def:sptr-hilbert-adjoint
+:::
+
 The conjugate of @eq:sptr-adjoint gives the same rule with the slots swapped, $\langle x, T^* y \rangle = \langle T x, y \rangle$. By the uniqueness of $T^* y$, an operator that satisfies @eq:sptr-adjoint in place of $T^*$ is equal to $T^*$.
 
 ::: theorem thm:sptr-adjoint (Properties of the adjoint)
@@ -36,6 +39,9 @@ So $\lVert T^* y \rVert \le \lVert T \rVert \lVert y \rVert$, and $\lVert T^* \r
 For part 4, $\lVert T^* T \rVert \le \lVert T^* \rVert \lVert T \rVert = \lVert T \rVert^2$. Conversely, for each $x \in H_1$,
 $$ \lVert T x \rVert^2 = \langle T x, T x \rangle = \langle T^* T x, x \rangle \le \lVert T^* T \rVert \lVert x \rVert^2 , $$
 so $\lVert T \rVert^2 \le \lVert T^* T \rVert$. For part 5, part 3 gives $T^* (T^{-1})^* = (T^{-1} T)^* = I$ and $(T^{-1})^* T^* = (T T^{-1})^* = I$.
+:::
+
+::: lean thm:sptr-adjoint
 :::
 
 Part 4 links the norm with the product and the adjoint. Section 8.6 uses it to find the spectral radius of a normal operator.
@@ -70,6 +76,9 @@ The same holds with $T$ and $T^*$ exchanged: $\ker T = T^*(H_2)^\perp$ and $\ove
 A vector $y \in H_2$ is in $\ker T^*$ exactly when $\langle T^* y, x \rangle = 0$ for all $x \in H_1$. By @eq:sptr-adjoint this says $\langle y, T x \rangle = 0$ for all $x$, that is, $y \in T(H_1)^\perp$. Take the orthogonal complement of both sides. By @prop:hilb-perp-perp, $(T(H_1)^\perp)^\perp$ is the closure of $T(H_1)$. The last two formulas follow by applying the first two to $T^*$, since $T^{**} = T$.
 :::
 
+::: lean prop:sptr-kernel-range
+:::
+
 So $T$ has a dense range exactly when $T^*$ is one to one. For the right shift, $\ker S^*$ consists of the sequences $(x_1, 0, 0, \ldots)$, and indeed the range of $S$ is the closed subspace $\{ x : x_1 = 0 \}$, whose complement is spanned by $e_1$. For $V$, $V^* g = 0$ gives $\int_y^1 g = 0$ for all $y$, so $g = 0$. Thus $V$ has a dense range, as @prop:bop-volterra-range found by approximation.
 
 ## The Banach space adjoint
@@ -78,6 +87,9 @@ A Banach space has no inner product, but it has a dual. The dual map of A2 (@def
 
 ::: definition def:sptr-banach-adjoint (Banach space adjoint)
 Let $X$ and $Y$ be Banach spaces, and let $T \in B(X, Y)$. The **Banach space adjoint** of $T$ is the map $T' \colon Y^* \to X^*$ with $T' g = g \circ T$, that is, $(T' g)(x) = g(T x)$.
+:::
+
+::: lean def:sptr-banach-adjoint
 :::
 
 The functional $g \circ T$ is linear and bounded, with $\lVert g \circ T \rVert \le \lVert g \rVert \lVert T \rVert$. So $T'$ is a bounded operator, and $\lVert T' \rVert \le \lVert T \rVert$. In fact $\lVert T' \rVert = \lVert T \rVert$. Let $x \in X$ with $T x \ne 0$. The norming functionals of Section 4.3, in their complex form (@exr:hahn-complex-real), give a $g \in Y^*$ with $\lVert g \rVert = 1$ and $g(T x) = \lVert T x \rVert$. Then $\lVert T x \rVert = |(T' g)(x)| \le \lVert T' \rVert \lVert x \rVert$.

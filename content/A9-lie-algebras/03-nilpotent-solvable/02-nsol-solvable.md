@@ -8,6 +8,9 @@ For subspaces $A$ and $B$ of a Lie algebra $L$, $[A, B]$ is the span of the brac
 Let $L$ be a Lie algebra. Put $L^{(0)} = L$ and $L^{(i+1)} = [L^{(i)}, L^{(i)}]$ for $i \ge 0$. The chain $L = L^{(0)} \supseteq L^{(1)} \supseteq L^{(2)} \supseteq \dots$ is the **derived series of a Lie algebra** $L$.
 :::
 
+::: lean def:nsol-derived-series
+:::
+
 By the remark above and induction on $i$, each $L^{(i)}$ is an ideal of $L$. The chain goes down, since $L^{(1)} \subseteq L$, and if $L^{(i)} \subseteq L^{(i-1)}$ then $L^{(i+1)} = [L^{(i)}, L^{(i)}] \subseteq [L^{(i-1)}, L^{(i-1)}] = L^{(i)}$. Also $(L^{(i)})^{(j)} = L^{(i + j)}$ for all $i$ and $j$, by induction on $j$. It copies the derived series of a group in A3 (@def:solv-derived-series). @fig:nsol-derived-b3 shows the series of $\mathfrak{b}_3$ from @ex:nsol-b3-derived, with the brackets that make each term.
 
 ::: figure fig:nsol-derived-b3 {fig=a9-nsol-derived-b3 width=0.9}
@@ -16,6 +19,9 @@ The derived series of $\mathfrak{b}_3$, with dimensions $6$, $3$, $1$ and $0$. E
 
 ::: definition def:nsol-solvable (Solvable Lie algebra)
 A Lie algebra $L$ is a **solvable Lie algebra** when $L^{(n)} = 0$ for some $n \ge 0$.
+:::
+
+::: lean def:nsol-solvable
 :::
 
 In A3 a group is solvable when it has a subnormal series with abelian factors (@def:solv-solvable), and @prop:solv-derived-criterion links this with the derived series. The same holds here: $L$ is solvable exactly when it has a chain of subalgebras $L = L_0 \supseteq \dots \supseteq L_n = 0$, each an ideal of the one before, with $[L_i, L_i] \subseteq L_{i+1}$. Indeed $L^{(i)} \subseteq L_i$ by induction, and the derived series is such a chain.
@@ -73,6 +79,9 @@ Let $L$ be a Lie algebra.
 4. The sum $I + J$ is an ideal, since $[x, a + b] = [x, a] + [x, b]$. By the isomorphism theorems of Chapter 1, $(I + J)/J$ is isomorphic to $I/(I \cap J)$, which is solvable by part 2. Also $J$ is a solvable ideal of $I + J$. So $I + J$ is solvable by part 3.
 :::
 
+::: lean prop:nsol-solvable-closed
+:::
+
 ::: pitfall
 Part 4 needs ideals. In $\mathfrak{sl}_2$ the lines $k e$ and $k f$ are abelian subalgebras, so both are solvable. But a subalgebra that contains $e$ and $f$ contains $h = [e, f]$, so the smallest subalgebra that contains both lines is $\mathfrak{sl}_2$, which is not solvable.
 :::
@@ -85,8 +94,14 @@ Let $L$ be a Lie algebra of finite dimension. Then $L$ has a solvable ideal that
 The ideal $0$ is solvable, so there are solvable ideals. Since $L$ has finite dimension, we can choose a solvable ideal $R$ of the largest dimension. Let $S$ be any solvable ideal. By @prop:nsol-solvable-closed, part 4, $R + S$ is a solvable ideal. It contains $R$ and has dimension at most $\dim R$, so $R + S = R$ and $S \subseteq R$. If $R'$ has the same property, then $R \subseteq R'$ and $R' \subseteq R$.
 :::
 
+::: lean prop:nsol-radical
+:::
+
 ::: definition def:nsol-radical (Radical of a Lie algebra)
 The ideal of @prop:nsol-radical is the **radical of a Lie algebra** $L$, written $\operatorname{Rad} L$.
+:::
+
+::: lean def:nsol-radical
 :::
 
 If $L$ is solvable, then $\operatorname{Rad} L = L$, as for $\mathfrak{b}_n$. Let $k$ have characteristic other than $2$. Chapter 1 shows that the only ideals of $\mathfrak{sl}_2$ are $0$ and $\mathfrak{sl}_2$. The second is not solvable, so $\operatorname{Rad} \mathfrak{sl}_2 = 0$.

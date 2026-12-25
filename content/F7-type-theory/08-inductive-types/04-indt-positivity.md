@@ -8,6 +8,9 @@ The recipe of @def:indt-recursor gives a recursor for any declaration, but for s
 Let $T$ be the type being declared. A type $A$ is **strictly positive** in $T$ if $T$ does not occur in $A$, or if $A = (y_1 : B_1) \to \cdots \to (y_k : B_k) \to T\,\vec{p}\,\vec{\imath}$ with $k \ge 0$ and the parameters $\vec{p}$, where $T$ occurs in no $B_j$ and in no index $\vec{\imath}$. A declaration is strictly positive if each argument type of each constructor is strictly positive in $T$, and each constructor returns $T\,\vec{p}$ applied to indices in which $T$ does not occur.
 :::
 
+::: lean def:indt-positive
+:::
+
 Read an arrow as a change of sign: the place to its left is negative, and the place to its right is positive, so $T$ in $(T \to \mathrm{Bool}) \to \mathrm{Bool}$ is positive again. Strict positivity asks more: $T$ may occur only as the final result of an argument, never to the left of an arrow, and not inside the argument of another type, as in `List T`. Lean accepts such nested types by a translation that Chapter 9 describes.
 
 ## A type with a negative constructor
@@ -26,6 +29,9 @@ With $H = \lambda y.\,D.\mathrm{rec}\,F\,(\omega\,y)$, the term reduces as
 $$ \omega\,\delta \to_\beta D.\mathrm{rec}\,F\,\delta\,\delta \to_\iota F\,\omega\,H\,\delta \to_\beta (\lambda h.\,\omega)\,H\,\delta \to_\beta \omega\,\delta. $$
 The redexes inside $H$ are $\omega\,y$, which gives $H' = \lambda y.\,D.\mathrm{rec}\,F\,(D.\mathrm{rec}\,F\,y\,y)$, and $H'$ has no redex, since $y$ is a variable. The terms $\omega$, $F$ and $\delta$ have no redex. So the set of the four terms of the cycle, with $H$ or $H'$ in the places of $H$, is closed under one step of reduction, in any place. Each term in the set has a redex at its head, so none is normal. All reducts of $\Omega$ lie in the set, so $\Omega$ has no normal form.
 2. Let `notBad : Bad → False` be `fun b => Bad.rec' (fun f => f b) b`, with `C := False`: the case receives `f : Bad → False` and applies it to `b`. Then `notBad (Bad.mk notBad) : False`.
+:::
+
+::: lean thm:indt-negative
 :::
 
 Both parts use only case analysis, since $F$ drops the induction hypothesis, so the fault lies in the constructor, not in the strength of the recursor. @fig:indt-negative draws the cycle: $\delta$ holds the function $\omega$, and $\omega$ applied to $\delta$ unfolds $\delta$ again.

@@ -16,6 +16,9 @@ Let $\mathbf{Z}$ be a standard normal vector in $\mathbb{R}^n$ and let $Q$ be an
 By @thm:sdist-mvn-affine, $Q\mathbf{X}$ is normal with the mean $Q\boldsymbol{\mu}$ and the covariance matrix $Q(\sigma^2 I)Q^{\mathsf T} = \sigma^2 QQ^{\mathsf T} = \sigma^2 I$, since $Q$ is orthogonal (@def:orthogonal-matrix). The first statement is the case $\boldsymbol{\mu} = \mathbf{0}$, $\sigma = 1$.
 :::
 
+::: lean prop:sdist-orthogonal-invariance
+:::
+
 The proposition needs a covariance matrix of the form $\sigma^2 I$. For another $\Sigma$, the covariance matrix $Q\Sigma Q^{\mathsf T}$ of $Q\mathbf{X}$ is in general not $\Sigma$, and a rotation turns the axes of the ellipses of @fig:sdist-mvn-contours.
 
 Let $\mathbf{u}_1, \ldots, \mathbf{u}_n$ be an orthonormal basis of $\mathbb{R}^n$ (@def:orthonormal). The coordinates of $\mathbf{Z}$ in this basis are the numbers $\mathbf{u}_i^{\mathsf T}\mathbf{Z}$, and they are the components of $Q\mathbf{Z}$, where $Q$ is the matrix with the rows $\mathbf{u}_i^{\mathsf T}$. This $Q$ is orthogonal, so the proposition gives:
@@ -40,6 +43,9 @@ Let $\mathbf{Z}$ be a standard normal vector in $\mathbb{R}^n$ and let $P_1, \ld
 Stack the vectors into one vector $B\mathbf{Z}$ of length $mn$, where $B$ is the $mn \times n$ matrix with the blocks $P_1, \ldots, P_m$ on top of each other. By @thm:sdist-mvn-affine, $B\mathbf{Z}$ is normal with the covariance matrix $BB^{\mathsf T}$, whose block $(i, j)$ is $P_iP_j^{\mathsf T} = P_iP_j$. For $i \ne j$ this block is 0, so the blocks $P_j\mathbf{Z}$ are independent by @thm:sdist-mvn-independence. The block $(j, j)$ is $P_j^2 = P_j$.
 :::
 
+::: lean cor:sdist-independent-projections
+:::
+
 For normal data, uncorrelated pieces of the data carry independent information. For a sample with the mean $\mu\mathbf{1}$, the projection onto the line of $\mathbf{1} = (1, \ldots, 1)^{\mathsf T}$ holds $\overline{X}$, and the projection onto its orthogonal complement holds the deviations $X_i - \overline{X}$. @sec:sdist-normal-sample uses exactly this split.
 
 ## The Helmert matrix
@@ -49,6 +55,9 @@ An orthonormal basis that starts with the direction of $\mathbf{1}$ makes the sp
 ::: definition def:sdist-helmert-matrix (Helmert matrix)
 The **Helmert matrix** of order $n \ge 2$ is the $n \times n$ matrix $H$ with the first row $\frac{1}{\sqrt n}(1, 1, \ldots, 1)$ and, for $k = 1, \ldots, n - 1$, the row $k + 1$
 $$ \mathbf{h}_{k+1}^{\mathsf T} = \frac{1}{\sqrt{k(k + 1)}} (\underbrace{1, \ldots, 1}_{k}, -k, 0, \ldots, 0) . $$
+:::
+
+::: lean def:sdist-helmert-matrix
 :::
 
 The matrix is orthogonal. The row $k + 1$ has the squared length $\frac{k + k^2}{k(k + 1)} = 1$, and its entries add to 0, so it is orthogonal to the first row. For $k < l$, the row $l + 1$ is constant on the first $k + 1$ places, which hold the nonzero entries of the row $k + 1$, so the two rows are orthogonal. For $n = 4$:

@@ -12,9 +12,12 @@ To use algebra we put the plane in coordinates and identify the point $(x, y)$ w
 A complex number $z$ is a **constructible number** when the point $z$ can be reached from the points 0 and 1 by finitely many steps with ruler and compass. A real number is constructible when it is constructible as a complex number.
 :::
 
+::: lean def:rcc-constructible-number
+:::
+
 The plane needs a second axis, and we can draw it. The line through 0 and 1 is the real axis, and its perpendicular at 0 is the imaginary axis (@prop:cns-perpendiculars). The circle with centre 0 through 1 meets the imaginary axis at $i$ and $-i$, so $i$ is a constructible number. From a point $z = x + iy$ we drop perpendiculars to the two axes. They give the points $x$ and $iy$, and the circle with centre 0 through $iy$ gives $y$ on the real axis. Back from $x$ and $y$ to $z$, we draw perpendiculars at $x$ and at $iy$ and take their meeting point. So:
 
-::: proposition prop:rcc-coordinates (Coordinates)
+::: proposition prop:rcc-coordinates (Coordinates) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 A complex number $x + iy$ with $x, y \in \mathbb{R}$ is constructible exactly when the real numbers $x$ and $y$ are constructible. A positive real number is constructible exactly when it is a constructible length in the sense of S16 (@def:cns-constructible).
 :::
 

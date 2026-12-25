@@ -1,15 +1,15 @@
 ---
 title: Hàm sinh hữu tỉ và phương pháp ma trận chuyển
 source: content/D2-combinatorics/06-transfer-matrix/index.md
-source_hash: "39fe30d4"
+source_hash: "64546b89"
 translator: agent
 reviewed_by: ""
 ---
 
-Một dải gồm 3 hàng và 4 cột ô vuông đơn vị có thể được phủ bởi các quân domino theo 11 cách. @fig:tfm-opening vẽ chúng. Với một dải 3 hàng và $n$ cột, các số đếm là $1, 3, 11, 41, 153, 571, \dots$ với $n = 0, 2, 4, \dots$, và mỗi số bằng bốn lần số đứng trước nó, trừ đi số đứng trước số đó. Quy tắc này từ đâu ra, và làm sao tìm ra nó cho 8 hàng, khi chưa thấy quy tắc nào?
+Một dải gồm 3 hàng và 4 cột ô vuông đơn vị có thể được phủ bởi sáu quân domino theo 11 cách. @fig:tfm-opening vẽ chúng. Với một dải 3 hàng và $n$ cột, các số đếm là $1, 3, 11, 41, 153, 571, \dots$ với $n = 0, 2, 4, \dots$, và mỗi số bằng bốn lần số đứng trước nó, trừ đi số đứng trước số đó. Quy tắc này từ đâu ra, và làm sao tìm ra nó cho 8 hàng, khi chưa thấy quy tắc nào?
 
 ::: figure fig:tfm-opening {fig=d2-tfm-opening width=1.0}
-11 phép lát domino của một dải 3 hàng và 4 cột. Các quân domino dựng đứng được tô một màu và các quân nằm ngang được tô một màu khác. Mỗi phép lát, khi bị cắt giữa hai cột, có một số quân nằm ngang vắt qua nhát cắt, và hình mẫu của nhát cắt là trạng thái của ma trận chuyển ở @sec:tfm-tilings.
+11 phép lát domino của một dải 3 hàng và 4 cột. Các quân domino dựng đứng được tô một màu và các quân nằm ngang được tô một màu khác. Một nhát cắt giữa hai cột có thể đi qua các quân nằm ngang, và hình mẫu của nhát cắt là trạng thái của ma trận chuyển ở @sec:tfm-tilings.
 :::
 
 Câu trả lời là cắt dải thành các cột và theo dõi những gì vắt qua mỗi nhát cắt. Chỉ có ít hình mẫu các quân domino vắt qua. Một phép lát là một hành trình qua các hình mẫu, mỗi cột một bước, và đếm các phép lát là đếm các hành trình trong một đồ thị nhỏ. A1 đã đếm các hành trình bằng các lũy thừa của ma trận kề, và chương này thêm hàm sinh của các hành trình. Nó là một phân thức có mẫu số $\det(I - xA)$, nên các số đếm thỏa mãn một hệ thức truy hồi tuyến tính, và trị riêng lớn nhất của $A$ cho tốc độ tăng của chúng.

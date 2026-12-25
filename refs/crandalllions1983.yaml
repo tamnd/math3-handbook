@@ -1,0 +1,12 @@
+key: crandalllions1983
+type: article
+authors: [Michael G. Crandall, Pierre-Louis Lions]
+title: Viscosity solutions of Hamilton-Jacobi equations
+journal: Transactions of the American Mathematical Society
+volume: 277
+number: 1
+year: 1983
+pages: 1-42
+doi: 10.1090/S0002-9947-1983-0690039-8
+open: true
+note: Introduces viscosity solutions, and proves uniqueness and stability for equations in which H need not be convex.

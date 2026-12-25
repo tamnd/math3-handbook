@@ -16,13 +16,16 @@ There is no total computable function $b$ such that for every $e \in K$ the run 
 Suppose that $b$ is such a function. To decide whether $e \in K$, compute $b(e)$, run $P_e$ on $e$ for $b(e)$ steps, and answer $1$ if the run has halted by then and $0$ if not. The run of $b(e)$ steps is computable: start from $\operatorname{init}_1(e, e)$ and apply $\operatorname{step}$ at most $b(e)$ times, testing $\operatorname{Halt}$ each time (@thm:murec-step-primitive). If $e \in K$, the run halts within $b(e)$ steps and the answer is $1$. If $e \notin K$, the run never halts and the answer is $0$. So $\chi_K$ is computable, which contradicts @thm:halt-halting.
 :::
 
+::: lean prop:halt-time-bound
+:::
+
 The running time of $P_e$ on $e$ is itself partial computable, with domain $K$; what the proposition rules out is a total computable bound.
 
 ## The busy beaver
 
 Chapter 2 defined Radó's function $\Sigma(n)$, the largest number of $1$s that a machine with $n$ states leaves on the blank tape when it halts (@def:turm-busy-beaver). The search of Chapter 2 gives only lower bounds, and Lin proved them exact for $n = 3$. A search cannot do more, because it cannot tell a machine that halts late from one that never halts. The next theorem says that no method can.
 
-::: theorem thm:halt-busy-beaver (Radó)
+::: theorem thm:halt-busy-beaver (Radó) {lean="none: this library has no busy beaver function yet"}
 For every total computable function $f \colon \mathbb{N} \to \mathbb{N}$ there is an $n_0$ with $\Sigma(n) > f(n)$ for all $n \ge n_0$. In particular $\Sigma$ is not computable, and neither is $S$.
 :::
 
@@ -58,6 +61,9 @@ The partial function $\psi(e) \simeq \varphi_e(e) + 1$ is partial computable, it
 
 ::: proof
 $\psi(e) \simeq \Phi(e, e) + 1$ is partial computable by @thm:halt-universal, and it is defined exactly when $\varphi_e(e) \downarrow$. Let $g$ be total computable, and let $d$ be an index of $g$. Then $\varphi_d(d) = g(d)$ is defined, so $d \in K$. If $g$ extended $\psi$, then $g(d) = \psi(d) = \varphi_d(d) + 1 = g(d) + 1$, which is false.
+:::
+
+::: lean thm:halt-no-extension
 :::
 
 The set $\{ e : \varphi_e \text{ total} \}$ is not decidable either (@exr:halt-total-set), and Chapter 8 shows that it is not even listable.

@@ -8,10 +8,16 @@ Every point of a spectrum has a field attached to it. For $\mathbb{Z}$ the point
 Let $\mathfrak{p}$ be a prime of $A$. The **residue field of a prime ideal** $\mathfrak{p}$ is the field $k(\mathfrak{p}) = A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}}$, the residue field of the local ring $A_{\mathfrak{p}}$.
 :::
 
+::: lean def:lclz-residue-field
+:::
+
 By @eq:lclz-quotient, $k(\mathfrak{p}) \cong (A/\mathfrak{p})_{\mathfrak{p}}$, the localization of the domain $A/\mathfrak{p}$ at the image of $A \setminus \mathfrak{p}$. That image is the set of all nonzero elements of $A/\mathfrak{p}$, so $k(\mathfrak{p})$ is the field of fractions of $A/\mathfrak{p}$. For a maximal ideal $\mathfrak{m}$ the domain $A/\mathfrak{m}$ is already a field, and $k(\mathfrak{m}) = A/\mathfrak{m}$. For $k[x, y]$ the point $(x)$ has residue field $k(y)$, and the point $(0)$ has $k(x, y)$.
 
 ::: definition def:lclz-fibre (Fibre of a ring homomorphism)
 Let $\varphi : A \to B$ be a ring map and $\mathfrak{p}$ a prime of $A$. The **fibre of a ring homomorphism** $\varphi$ over $\mathfrak{p}$ is the set $(\varphi^*)^{-1}(\mathfrak{p})$ of the primes $\mathfrak{q}$ of $B$ with $\varphi^{-1}(\mathfrak{q}) = \mathfrak{p}$.
+:::
+
+::: lean def:lclz-fibre
 :::
 
 ::: theorem thm:lclz-fibre (The fibre is a spectrum)
@@ -22,6 +28,9 @@ Let $\varphi : A \to B$ be a ring map and $\mathfrak{p}$ a prime of $A$. The pri
 Put $S = A \setminus \mathfrak{p}$ and $T = \varphi(S)$. By @sec:lclz-modules, $B \otimes_A A_{\mathfrak{p}} \cong T^{-1}B$ as rings. Tensoring with $k(\mathfrak{p}) = A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}}$ over $A_{\mathfrak{p}}$ then gives
 $$ B \otimes_A k(\mathfrak{p}) \cong T^{-1}B / \mathfrak{p}\, T^{-1}B . $$
 By @thm:lclz-prime-correspondence, the primes of $T^{-1}B$ match the primes $\mathfrak{q}$ of $B$ that miss $T$. Now $\mathfrak{q}$ misses $T$ exactly when $\varphi^{-1}(\mathfrak{q})$ misses $S$, that is, when $\varphi^{-1}(\mathfrak{q}) \subseteq \mathfrak{p}$. By @prop:prsp-functorial, the primes of the quotient are the primes $T^{-1}\mathfrak{q}$ that contain $\mathfrak{p}T^{-1}B$. Since $T^{-1}\mathfrak{q}$ contracts to $\mathfrak{q}$, by @thm:lclz-prime-correspondence, this happens exactly when $\varphi(\mathfrak{p}) \subseteq \mathfrak{q}$, that is, when $\mathfrak{p} \subseteq \varphi^{-1}(\mathfrak{q})$. Both conditions together say $\varphi^{-1}(\mathfrak{q}) = \mathfrak{p}$.
+:::
+
+::: lean thm:lclz-fibre
 :::
 
 For a quotient $B = A[x]/(g)$, the fibre ring is $k(\mathfrak{p})[x]/(\bar g)$. For $\mathbb{Z} \to \mathbb{Z}[i] = \mathbb{Z}[x]/(x^2 + 1)$ and a prime $p$, the fibre ring is $\mathbb{F}_p[x]/(x^2 + 1)$. Three cases occur (@fig:lclz-gaussian-fibres), and they are the points that @sec:prsp-opening found by hand.

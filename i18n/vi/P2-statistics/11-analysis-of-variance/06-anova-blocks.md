@@ -1,7 +1,7 @@
 ---
 title: "Các khối"
 source: content/P2-statistics/11-analysis-of-variance/06-anova-blocks.md
-source_hash: "25038a03"
+source_hash: "0df0e31c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hai mươi thửa của Lan nằm trên năm dải của cánh đồng, và đ�
 Trong một **thiết kế khối ngẫu nhiên**, các đơn vị được chia thành $b$ khối gồm $k$ đơn vị tương tự nhau. Mỗi cách xử lý trong $k$ cách xử lý được áp dụng cho một đơn vị của mỗi khối, theo một thứ tự ngẫu nhiên trong khối. Mô hình là
 $$ Y_{ij} = \mu + \tau_i + \beta_j + \varepsilon_{ij} , \qquad \textstyle\sum_i \tau_i = \sum_j \beta_j = 0 , $$
 với các $\varepsilon_{ij} \sim \mathcal{N}(0, \sigma^2)$ độc lập, cho cách xử lý $i$ trong khối $j$.
+:::
+
+::: lean def:anova-block-design
 :::
 
 Đây là mô hình hai nhân tố với $n = 1$ và không có tương tác. Các tổng bình phương của các cách xử lý và các khối là $\operatorname{SS}_{\text{tr}} = b\sum_i (\overline{Y}_{i\cdot} - \overline{Y})^2$ và $\operatorname{SS}_{\text{bl}} = k\sum_j (\overline{Y}_{\cdot j} - \overline{Y})^2$. Sai số là phần trước đây là tương tác:
@@ -61,6 +64,9 @@ $$ F = \Big(\frac{\overline{d}}{s_d/\sqrt b}\Big)^2 . $$
 Với $k = 2$, $\overline{Y}_{1\cdot} - \overline{Y} = \frac{\overline{d}}{2}$ và $\overline{Y}_{2\cdot} - \overline{Y} = -\frac{\overline{d}}{2}$, nên $\operatorname{SS}_{\text{tr}} = 2b\frac{\overline{d}^2}{4} = \frac{b\overline{d}^2}{2}$. Phần dư của đơn vị $(1, j)$ là
 $$ Y_{1j} - \tfrac12(Y_{1j} + Y_{2j}) - \overline{Y}_{1\cdot} + \overline{Y} = \tfrac12 d_j - \tfrac12\overline{d} , $$
 và phần dư của $(2, j)$ là số đối của nó. Vậy $\operatorname{SSE} = \frac12\sum_j (d_j - \overline{d})^2 = \frac{(b - 1)s_d^2}{2}$ với $b - 1$ bậc tự do. Khi đó $F = \frac{b\overline{d}^2/2}{s_d^2/2} = \frac{b\overline{d}^2}{s_d^2}$.
+:::
+
+::: lean prop:anova-paired-as-block
 :::
 
 ::: example ex:anova-sleep-blocks (Dữ liệu giấc ngủ của Student)

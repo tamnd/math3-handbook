@@ -1,7 +1,7 @@
 ---
 title: Ramsey vô hạn và cấp số cộng
 source: content/D1-discrete-mathematics/14-ramsey/06-infinite-ramsey.md
-source_hash: "f818ddf3"
+source_hash: "2a827098"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Ta chọn lần lượt từng bước các đỉnh $v_1, v_2, \dots$, các màu
 Ở bước $i \ge 1$, tập $X_{i-1}$ là vô hạn. Gọi $v_i$ là phần tử nhỏ nhất của nó. Mỗi phần tử của $X_{i-1} \setminus \{v_i\}$ được nối với $v_i$ bằng một cạnh đỏ hoặc xanh. Điều này chia tập vô hạn $X_{i-1} \setminus \{v_i\}$ thành hai phần, nên theo @thm:pigeonhole-infinite một trong hai phần là vô hạn. Gọi $X_i$ là một phần vô hạn và $c_i$ là màu của nó.
 
 Bây giờ lấy $i < j$. Khi đó $v_j \in X_{j-1} \subseteq X_i$, nên cạnh $\{v_i, v_j\}$ có màu $c_i$. Màu của một cạnh chỉ phụ thuộc vào đầu mút đứng trước của nó. Dãy $c_1, c_2, \dots$ nhận hai giá trị, nên lại theo @thm:pigeonhole-infinite, có một giá trị, chẳng hạn đỏ, xuất hiện với vô hạn chỉ số $i$. Gọi $H$ là tập các $v_i$ với $c_i$ đỏ. Các $v_i$ phân biệt, nên $H$ là vô hạn. Mỗi cạnh trong $H$ có đầu mút đứng trước là một $v_i$ với $c_i$ đỏ, nên cạnh đó đỏ.
+:::
+
+::: lean prop:ramsey-infinite-pairs
 :::
 
 @fig:infinite-ramsey minh họa các bước đầu của chứng minh. Mỗi đỉnh được chọn giữ lại phía của phép chia vẫn còn vô hạn, và nó nhận màu của phía đó.

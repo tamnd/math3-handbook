@@ -14,6 +14,9 @@ $$ \operatorname{area}(S) = \iint_D \lVert \mathbf{r}_u \times \mathbf{r}_v \rVe
 We write $dS = \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \, du \, dv$ for the [area element]{.idx}. The area of a surface made of finitely many patches whose images meet only along their edges is the sum of the areas of the patches.
 :::
 
+::: lean def:surface-area
+:::
+
 The integrand is continuous on the closed and bounded region $D$, so the integral exists by Chapter 10. In @sec:surf-reparametrization we prove that the area does not depend on the regular patch that we use for $S$. For a flat patch $\mathbf{r}(u, v) = (u, v, 0)$ we get $\mathbf{N} = (0, 0, 1)$ and the area of $D$, as it must be.
 
 ## Spheres and graphs
@@ -39,6 +42,9 @@ $$ \iint_D \sqrt{1 + f_x^2 + f_y^2} \, dA . $$
 
 ::: proof
 By @eq:surf-graph-normal the graph has $\mathbf{N} = (-f_x, -f_y, 1)$, whose length is $\sqrt{f_x^2 + f_y^2 + 1}$.
+:::
+
+::: lean prop:graph-surface-area
 :::
 
 The factor $\sqrt{1 + f_x^2 + f_y^2}$ is at least 1, and it is 1 where the tangent plane is horizontal. It is $1 / \cos\alpha$, where $\alpha$ is the angle between the normal $\mathbf{N}$ and the $z$-axis, since $\mathbf{N} \cdot \mathbf{e}_3 = 1$. A small piece of a tilted plane is larger than its shadow on the $xy$-plane by this factor.
@@ -109,6 +115,9 @@ $$ A(m, n) = 2m \sin\frac{\pi}{m} \sqrt{1 + n^2 \Big( 1 - \cos\frac{\pi}{m} \Big
 All the triangles are congruent, so we compute one. Take the base from $(1, 0, 0)$ to $(\cos(2\pi/m), \sin(2\pi/m), 0)$ on the bottom circle. It has the length $2\sin(\pi/m)$, and its midpoint $\mathbf{q}$ lies at the distance $\cos(\pi/m)$ from the axis in the direction of the angle $\pi/m$. The third corner $\mathbf{c}$ lies on the next circle at the angle $\pi/m$, at the distance 1 from the axis and the height $1/n$. The vector $\mathbf{c} - \mathbf{q}$ has the horizontal part $1 - \cos(\pi/m)$ along the direction of the angle $\pi/m$ and the vertical part $1/n$, so it is orthogonal to the base. The height of the triangle is therefore
 $$ \lVert \mathbf{c} - \mathbf{q} \rVert = \sqrt{\frac{1}{n^2} + \Big( 1 - \cos\frac{\pi}{m} \Big)^2} . $$
 The area of the $2mn$ triangles is $2mn \cdot \tfrac{1}{2} \cdot 2\sin(\pi/m)$ times this height, which is the formula.
+:::
+
+::: lean prop:schwarz-lantern
 :::
 
 The factor $2m \sin(\pi/m)$ tends to $2\pi$ as $m \to \infty$. The factor under the root depends on how fast $n$ grows with $m$. By the Taylor series of the cosine, $1 - \cos(\pi/m)$ is close to $\pi^2 / (2m^2)$. So if both $m$ and $n$ tend to $\infty$ and all triangles become small:

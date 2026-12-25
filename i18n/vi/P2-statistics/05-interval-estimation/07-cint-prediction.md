@@ -1,7 +1,7 @@
 ---
 title: Dự báo và cỡ mẫu
 source: content/P2-statistics/05-interval-estimation/07-cint-prediction.md
-source_hash: "093bd817"
+source_hash: "7f98d533"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một khoảng tin cậy nói về một tham số. Một bệnh nhân đang câ
 ::: definition def:cint-prediction-interval (Khoảng dự báo)
 Cho $X_1, \ldots, X_n, X_{n+1}$ là i.i.d. với phân phối $P_\theta$, trong đó $X_{n+1}$ là một giá trị tương lai mà ta không thấy. Một **khoảng dự báo** với mức $1 - \alpha$ là một khoảng ngẫu nhiên $[L, U]$, tính từ $X_1, \ldots, X_n$, với
 $$ P_\theta(L \le X_{n+1} \le U) \ge 1 - \alpha \quad \text{với mọi } \theta . $$
+:::
+
+::: lean def:cint-prediction-interval
 :::
 
 Cả $[L, U]$ và $X_{n+1}$ đều ngẫu nhiên. Xác suất tính đến hai nguồn sai số: sai số trong các giá trị ước lượng của phân phối, và độ tản mát của giá trị mới quanh trung bình của nó.
@@ -25,6 +28,9 @@ là một khoảng dự báo cho $X_{n+1}$ với mức chính xác $1 - \alpha$.
 Giá trị mới $X_{n+1}$ độc lập với $(\bar X_n, S_n^2)$, và $\bar X_n$ độc lập với $S_n^2$ (@thm:sdist-normal-sample). Vậy $X_{n+1} - \bar X_n$ có phân phối chuẩn với trung bình 0 và phương sai $\sigma^2 (1 + \frac1n)$, và nó độc lập với $\frac{(n-1)S_n^2}{\sigma^2} \sim \chi^2(n - 1)$. Theo @def:sdist-t,
 $$ \frac{X_{n+1} - \bar X_n}{S_n \sqrt{1 + 1/n}} \sim t(n - 1) , $$
 với mọi $\mu$ và $\sigma$. Biến cố $|\,\cdot\,| \le t_{n-1,\alpha/2}$ là biến cố trong phát biểu, và xác suất của nó là $1 - \alpha$.
+:::
+
+::: lean prop:cint-prediction
 :::
 
 ::: example ex:cint-sleep-prediction (Một bệnh nhân mới)
@@ -54,6 +60,9 @@ Trước một nghiên cứu, ta có thể chọn $n$ để khoảng có một n
 
 ::: proof
 Phần 1 là bất đẳng thức $z_{\alpha/2} \frac{\sigma}{\sqrt n} \le E$, giải theo $n$. Với phần 2, $\hat p(1 - \hat p) \le \frac14$ với mọi $\hat p \in [0, 1]$, với dấu bằng tại $\frac12$, nên nửa độ rộng không quá $\frac{z_{\alpha/2}}{2\sqrt n}$, và ta áp dụng phần 1 với $\sigma = \frac12$.
+:::
+
+::: lean prop:cint-sample-size
 :::
 
 ::: example ex:cint-poll (Một cuộc thăm dò và một phép thử pin)

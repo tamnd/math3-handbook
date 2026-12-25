@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G1-topology/03-subspaces-products-quotients/summary.md
-source_hash: "a4121c5e"
+source_hash: "2da8b5ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\prod_i X_i$ | tích của các không gian $X_i$ | @sec:spq-products |
-| $X/{\sim}$ | thương của X theo quan hệ $\sim$ | @sec:spq-quotients |
-| $X/A$ | X với tập con A co về một điểm | @sec:spq-quotients |
-| $X \vee Y$ | tổng nêm của X và Y | @sec:spq-gluing |
-| $X \sqcup Y$ | hợp rời của X và Y | @sec:spq-gluing |
-| $X/G$ | không gian quỹ đạo của một nhóm G tác động lên X | @sec:spq-groups |
-| $\mathbb{R}P^n$ | không gian xạ ảnh thực chiều n | @sec:spq-groups |
+| $X/{\sim}$ | thương của $X$ theo quan hệ $\sim$ | @sec:spq-quotients |
+| $X/A$ | $X$ với tập con $A$ co về một điểm | @sec:spq-quotients |
+| $X \vee Y$ | tổng nêm của $X$ và $Y$ | @sec:spq-gluing |
+| $X \sqcup Y$ | hợp rời của $X$ và $Y$ | @sec:spq-gluing |
+| $X/G$ | không gian quỹ đạo của một nhóm $G$ tác động lên $X$ | @sec:spq-groups |
+| $\mathbb{R}P^n$ | không gian xạ ảnh thực chiều $n$ | @sec:spq-groups |

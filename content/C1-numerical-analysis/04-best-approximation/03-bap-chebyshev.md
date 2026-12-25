@@ -17,6 +17,9 @@ For $n \ge 0$ the Chebyshev polynomial $T_n$ is the function on $[-1, 1]$ with
 $$ T_n(\cos \theta) = \cos n\theta \qquad (0 \le \theta \le \pi) . $$ {#eq:bap-chebyshev-t}
 :::
 
+::: lean def:bap-chebyshev-t
+:::
+
 So $T_0 = 1$ and $T_1 = x$. The identity $\cos (n + 1)\theta + \cos (n - 1)\theta = 2 \cos \theta \cos n\theta$ gives the recurrence
 $$ T_{n + 1}(x) = 2x \, T_n(x) - T_{n - 1}(x) \qquad (n \ge 1) . $$ {#eq:bap-chebyshev-rec}
 By induction $T_n$ is a polynomial of degree $n$ with leading coefficient $2^{n - 1}$ for $n \ge 1$, and $T_n$ is even or odd with $n$. The first ones are
@@ -57,7 +60,7 @@ since both sides satisfy the recurrence with the same $T_0$ and $T_1$. So $T_n(1
 
 ## The minimal property
 
-::: theorem thm:bap-chebyshev-minimal (Minimal property of Chebyshev polynomials)
+::: theorem thm:bap-chebyshev-minimal (Minimal property of Chebyshev polynomials) {lean="none: Mathlib has the Chebyshev polynomials, but not their minimal property in the maximum norm"}
 Let $n \ge 1$. Every monic polynomial $p$ of degree $n$ satisfies
 $$ \max_{-1 \le x \le 1} \lvert p(x) \rvert \ge 2^{1 - n} , $$
 with equality for $p = 2^{1 - n} T_n$.
@@ -71,7 +74,7 @@ The theorem says that $2^{1 - n} T_n$ is a monic polynomial of least norm. It is
 
 For the node polynomial, the theorem gives $\lVert \ell \rVert_\infty \ge 2^{-n}$ for any $n + 1$ nodes in $[-1, 1]$. Equality holds for the zeros of $T_{n + 1}$, where $\ell = 2^{-n} T_{n + 1}$. With these nodes @thm:itp-error gives
 $$ \lVert f - p_n \rVert_\infty \le \frac{\lVert f^{(n + 1)} \rVert_\infty}{2^{n} (n + 1)!} , $$ {#eq:bap-chebyshev-nodes}
-the best bound of this form. The extreme points $\eta_j$ of Chapter 3 give $\lVert \ell \rVert_\infty = 2^{1 - n}$, a factor 2 worse, which costs less than one bit. For equispaced nodes $\lVert \ell \rVert_\infty$ is larger by a factor that grows exponentially with $n$; for $n = 4$ it is already $0.1135/0.0625 = 1.8$. A non-example: the theorem is about the max norm only. In the 2-norm on $[-1, 1]$ with $w = 1$ the monic polynomial of least norm is a multiple of the Legendre polynomial $P_n$, by @prop:bap-unique-2-norm.
+the best bound of this form. The extreme points $\eta_j$ of Chapter 3 give $\lVert \ell \rVert_\infty \le 2^{1 - n}$, at most a factor 2 worse, which costs at most one bit. For equispaced nodes $\lVert \ell \rVert_\infty$ is larger by a factor that grows exponentially with $n$; for $n = 4$ it is already $0.1135/0.0625 = 1.8$. A non-example: the theorem is about the max norm only. In the 2-norm on $[-1, 1]$ with $w = 1$ the monic polynomial of least norm is a multiple of the Legendre polynomial $P_n$, by @prop:bap-unique-2-norm.
 
 ::: pitfall pit:bap-chebyshev-leading
 The polynomial $T_n$ itself is not monic: its leading coefficient is $2^{n - 1}$. The claim "$T_n$ is the smallest polynomial on $[-1, 1]$" is false as stated, since $\lVert T_n \rVert_\infty = 1$ and the zero polynomial is smaller. The minimal property compares monic polynomials, or, equivalently, polynomials with the same leading coefficient.

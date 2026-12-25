@@ -1,0 +1,5 @@
+title: Factorization of ideals in rings of integers
+budget: 31
+concepts: [prime-of-number-field, norm-of-ideal, hermite-normal-form-ideal, half-factorial-domain, ideal-number]
+figures: [t2-idfn-opening, t2-idfn-lattice, t2-idfn-norm, t2-idfn-counting, t2-idfn-ideals, t2-idfn-hermite, t2-idfn-classes, t2-idfn-lengths, t2-idfn-ideal-number]
+sources: [kummer1847, kummer1850, dedekind1871, dedekind1877, dedekind1996, dedekindweber1882, carlitz1960, edwards1977, gebelpethozimmer1998, marcus2018, stewarttall2015, neukirch1999, mathlib2026]

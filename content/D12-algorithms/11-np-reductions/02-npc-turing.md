@@ -14,6 +14,9 @@ $$
 The tape is a row of cells $0, 1, 2, \dots$. At the start the input $x$ is in the cells $0, \dots, |x| - 1$, all other cells hold $\sqcup$, the head is at cell 0 and the state is $q_0$. In a step with $\delta(q, a) = (q', b, D)$, where $a$ is the symbol under the head, the machine writes $b$, moves the head one cell left or right, and enters $q'$. A move left at cell 0 keeps the head at cell 0. The machine halts when it enters $q_{\mathrm{acc}}$ or $q_{\mathrm{rej}}$, and it accepts $x$ in the first case.
 :::
 
+::: lean def:npc-turing-machine
+:::
+
 A configuration is the state, the contents of the tape and the place of the head. Each step changes the configuration in one place, and the run on $x$ is the sequence of configurations from the start. The machine is deterministic: each configuration has at most one successor. A machine decides $L$ if it halts on every input and accepts exactly the strings of $L$. Its time on $x$ is the number of steps of its run, and its running time is
 $$
 t_M(n) = \max \{ \text{time of } M \text{ on } x : |x| = n \} .
@@ -73,6 +76,9 @@ The word RAM is also simulated with a loss that is polynomial. The sketch: a mac
 
 ::: definition def:npc-class-p (Polynomial time and the class P)
 A machine runs in **polynomial time** if $t_M(n) = O(n^k)$ for a constant $k$. The **class P** is the set of the decision problems that some Turing machine decides in polynomial time.
+:::
+
+::: lean def:npc-class-p
 :::
 
 By the simulations above, P stays the same for machines with several tapes and for the word RAM with words of $O(\log n)$ bits. By @prop:npc-encodings it does not depend on the choice among polynomially related encodings. A. Cobham proposed in 1965 to take the functions computable in polynomial time as the feasible ones, and argued that this class does not depend on the model [@cobham1965]. In the same year J. Edmonds called an algorithm good if its time is bounded by a polynomial in the size of the input, and gave an algorithm of this kind for matchings in general graphs [@edmonds1965]. The thesis of Cobham and Edmonds identifies the problems that can be solved in practice with P.

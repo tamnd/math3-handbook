@@ -1,0 +1,11 @@
+key: lemmermeyer1995
+type: article
+authors: [Franz Lemmermeyer]
+title: The Euclidean algorithm in algebraic number fields
+journal: Expositiones Mathematicae
+volume: 13
+number: 5
+year: 1995
+pages: 385-416
+open: true
+note: A survey, read in the author's updated version of February 14, 2004. Theorem 4.4 there gives the 16 real quadratic fields that are Euclidean for the norm, followed by the history of the proof, with Fox and Berg in 1935 for m = 2, 3 mod 4, Chatland and Davenport in 1950, and the removal of m = 97 by Barnes and Swinnerton-Dyer in 1952.

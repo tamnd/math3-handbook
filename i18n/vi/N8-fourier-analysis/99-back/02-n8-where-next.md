@@ -1,12 +1,12 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/N8-fourier-analysis/99-back/02-n8-where-next.md
-source_hash: "d433315d"
+source_hash: "da822613"
 translator: agent
 reviewed_by: ""
 ---
 
-Giờ đây bạn có thể tính hệ số Fourier và biến đổi Fourier, và quyết định khi nào một chuỗi Fourier hội tụ và hội tụ theo nghĩa nào. Bạn có thể lấy tổng một chuỗi bằng các nhân của Fejér và Poisson, và bạn có thể dùng đẳng thức Parseval và định lý Plancherel. Bạn có thể chứng minh công thức tổng Poisson và tính biến đổi của một phân bố tăng chậm. Bạn đã gặp biến đổi trên các nhóm abel hữu hạn cùng với biến đổi Fourier nhanh, đối ngẫu Pontryagin, các nguyên lý bất định, và những ứng dụng đầu tiên của biến đổi vào phương trình vi phân. Những kỹ năng này mở ra nhiều con đường.
+Giờ đây bạn có thể tính hệ số Fourier và biến đổi Fourier, và quyết định khi nào một chuỗi Fourier hội tụ và hội tụ theo nghĩa nào. Bạn có thể lấy tổng một chuỗi bằng các nhân của Fejér và Poisson, và bạn có thể dùng đẳng thức Parseval và định lý Plancherel. Bạn có thể chứng minh công thức tổng Poisson và tính biến đổi của một phân bố ôn hòa. Bạn đã gặp biến đổi trên các nhóm abel hữu hạn cùng với biến đổi Fourier nhanh, đối ngẫu Pontryagin, các nguyên lý bất định, và những ứng dụng đầu tiên của biến đổi vào phương trình vi phân. Những kỹ năng này mở ra nhiều con đường.
 
 ## N9 Phương trình đạo hàm riêng và N11 Phương trình eliptic
 
@@ -18,7 +18,7 @@ Các nhân tử của Chương 12 là các hàm của $-\Delta$, đọc qua bi�
 
 ## N13 Giải tích điều hòa
 
-Mục 6.6 đã gặp biến đổi Hilbert, và Mục 6.7 gặp biến đổi trên $L^p$. Chương 2 đã dùng hàm cực đại của N6 cho các trung bình của một chuỗi Fourier. N13 chứng minh các chặn đứng sau những công cụ này: bất đẳng thức cực đại, các định lý nội suy của Riesz-Thorin và Marcinkiewicz, và bất đẳng thức Hausdorff-Young. Cột mốc của nó là định lý của Calderón và Zygmund, nói rằng biến đổi Hilbert và các biến đổi họ hàng của nó bị chặn trên $L^p(\mathbb{R}^n)$ với $1 < p < \infty$. Nó cũng xét định lý Carleson, mà sách này phát biểu không chứng minh.
+Mục 6.6 đã gặp biến đổi Hilbert, và Mục 6.7 gặp biến đổi trên $L^p$. Chương 2 đã dùng hàm cực đại của N6 cho các trung bình của một chuỗi Fourier. N13 chứng minh các cận đứng sau những công cụ này: bất đẳng thức cực đại, các định lý nội suy của Riesz-Thorin và Marcinkiewicz, và bất đẳng thức Hausdorff-Young. Cột mốc của nó là định lý của Calderón và Zygmund, nói rằng biến đổi Hilbert và các biến đổi họ hàng của nó bị chặn trên $L^p(\mathbb{R}^n)$ với $1 < p < \infty$. Nó cũng xét định lý Carleson, mà sách này phát biểu không chứng minh.
 
 ## N23 Hàm đặc biệt, tiệm cận và xấp xỉ
 
@@ -30,7 +30,7 @@ Chương 12 đã giải một phương trình dạng tích chập trên toàn đ
 
 ## C6 Xử lý tín hiệu
 
-Mục 7.6 đã chứng minh định lý lấy mẫu, Chương 9 đã xây dựng biến đổi Fourier nhanh, và Mục 11.7 đã đo một tín hiệu đồng thời theo thời gian và theo tần số. C6 dùng các công cụ này cho âm thanh và hình ảnh. Nó thiết kế các bộ lọc, nghiên cứu biến đổi rời rạc trong thực hành, rồi đi tới wavelet và cảm biến nén. Nó cũng cần C3 Đại số tuyến tính số.
+Mục 7.6 đã chứng minh định lý lấy mẫu, Chương 9 đã xây dựng biến đổi Fourier nhanh, và Mục 11.7 đã đo một tín hiệu đồng thời theo thời gian và theo tần số. C6 dùng các công cụ này cho âm thanh và hình ảnh. Nó thiết kế các bộ lọc, nghiên cứu biến đổi rời rạc trong thực hành, rồi đi tới wavelet và cảm biến nén. Nó cũng cần C3 Đại số tuyến tính số, P1 Xác suất và C4 Tối ưu hóa.
 
 ## D8 Tổ hợp cộng tính
 

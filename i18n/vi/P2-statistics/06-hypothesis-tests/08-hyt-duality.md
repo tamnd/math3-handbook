@@ -1,7 +1,7 @@
 ---
 title: Kiểm định, khoảng tin cậy và nhiều kiểm định
 source: content/P2-statistics/06-hypothesis-tests/08-hyt-duality.md
-source_hash: 33f42b79
+source_hash: "05c47a17"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ P_\theta\bigl(\theta \in C(X)\bigr) = P_\theta\bigl(X \in A(\theta)\bigr) \ge
 vì kiểm định của $\theta$ bác bỏ một $\theta$ đúng với xác suất không vượt quá $\alpha$. Đây là @def:cint-confidence-set. Với phần 2, kiểm định bác bỏ một $\theta_0$ đúng với xác suất $P_{\theta_0}(\theta_0 \notin C(X)) \le \alpha$.
 :::
 
+::: lean thm:hyt-duality
+:::
+
 Chứng minh chỉ có hai dòng, nhưng định lý nối mọi kiểm định của chương này với một khoảng và ngược lại. @fig:hyt-duality cho thấy điều này với phương sai của một mẫu chuẩn. Trong mặt phẳng $(\sigma^2, s^2)$, kiểm định của $\sigma^2 = \sigma_0^2$ với 9 bậc tự do chấp nhận khi
 $$ 0.300\, \sigma_0^2 \le s^2 \le 2.114\, \sigma_0^2 , $$
 vì $\frac{9 s^2}{\sigma_0^2}$ có phân phối $\chi^2(9)$ dưới $H_0$, với $\chi^2_{9, 0.975} = 2.700$ và $\chi^2_{9, 0.025} = 19.023$. Các miền này tạo thành một dải. Một lát cắt thẳng đứng qua dải tại $\sigma_0^2$ là miền chấp nhận của một kiểm định. Một lát cắt nằm ngang tại $s^2$ quan sát được là tập tin cậy. Với các hiệu số giấc ngủ, $s^2 = 1.513$, và lát cắt là $[0.716, 5.042]$, khoảng của @prop:cint-variance-interval.
@@ -39,6 +42,9 @@ Một nghiên cứu kiểm định $m$ giả thuyết, mỗi giả thuyết ở 
 
 ::: definition def:hyt-fwer (Tỉ lệ sai lầm theo họ)
 Với các kiểm định của $m$ giả thuyết không $H_1, \ldots, H_m$, **tỉ lệ sai lầm theo họ** là xác suất để ít nhất một giả thuyết không đúng bị bác bỏ. Một thủ tục kiểm soát nó ở mức $\alpha$ khi xác suất này không vượt quá $\alpha$, bất kể tập các giả thuyết không đúng là gì.
+:::
+
+::: lean def:hyt-fwer
 :::
 
 S22 đã gặp hiệu chỉnh Bonferroni: kiểm định mỗi giả thuyết ở mức $\frac{\alpha}{m}$. Theo cận hợp (@thm:union-bound), tỉ lệ sai lầm theo họ không vượt quá $m_0 \cdot \frac\alpha m \le \alpha$, trong đó $m_0$ là số giả thuyết không đúng. Đây là dạng kiểm định của @prop:cint-bonferroni, và Carlo Emilio Bonferroni chứng minh các bất đẳng thức đằng sau nó năm 1936 [@bonferroni1936]. Hiệu chỉnh này làm mỗi kiểm định chặt hơn nhiều. Năm 1979, Sture Holm tìm ra một thủ tục có cùng bảo đảm nhưng bác bỏ nhiều hơn [@holm1979].
@@ -79,6 +85,9 @@ $$ P(E^c) \le \sum_{i \in I_0} P\Bigl(p_i \le \frac{\alpha}{m_0}\Bigr) \le m_0 \
 Ta chứng minh rằng trên $E$, thủ tục không bác bỏ giả thuyết không đúng nào. Cho $j$ là vị trí trong danh sách đã sắp xếp của giá trị p nhỏ nhất của một giả thuyết không đúng. $j - 1$ giả thuyết đứng trước nó là các giả thuyết không sai, nên $j - 1 \le m - m_0$, và $\frac{\alpha}{m - j + 1} \le \frac{\alpha}{m_0}$. Trên $E$, $p_{(j)} > \frac{\alpha}{m_0} \ge \frac{\alpha}{m - j + 1}$, nên thủ tục dừng tại bước $j$ hoặc trước đó, và không giả thuyết không đúng nào bị bác bỏ. Vậy xác suất của một bác bỏ sai không vượt quá $P(E^c) \le \alpha$.
 
 Với khẳng định thứ hai, hiệu chỉnh Bonferroni bác bỏ các giả thuyết có $p_i \le \frac\alpha m$, là những giả thuyết đứng đầu trong danh sách đã sắp xếp. Mỗi ngưỡng $\frac{\alpha}{m - j + 1}$ ít nhất bằng $\frac{\alpha}{m}$, nên thủ tục Holm không dừng trước khi đã bác bỏ tất cả chúng.
+:::
+
+::: lean prop:hyt-holm
 :::
 
 Giả thiết về các $p_i$ đúng theo @thm:hyt-p-uniform. Đây là **thủ tục Holm**. Chứng minh không dùng tính độc lập: cận hợp đúng với mọi biến cố. Một kiểm thử Go kiểm tra khẳng định thứ hai trên 2000 bộ giá trị p ngẫu nhiên với một hạt giống cố định.

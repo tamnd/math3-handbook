@@ -37,7 +37,7 @@ Input: a sequence $a_1, \dots, a_n$ of numbers.
 
 The array $T$ holds the tops of the piles of @alg:patience-sorting. The proposition below reads them as a table of a dynamic program.
 
-::: proposition prop:dyp-lis-patience (The tops are the least ends)
+::: proposition prop:dyp-lis-patience (The tops are the least ends) {lean="none: this library has not stated patience sorting yet"}
 After step $j$ of @alg:dyp-lis, for each $k \le L$, the entry $T[k]$ is the least last term of an increasing subsequence of length $k$ in $a_1, \dots, a_j$, and no increasing subsequence of length $L + 1$ exists. So $T[1] < T[2] < \dots < T[L]$, and the output $L$ is the length of a longest increasing subsequence.
 :::
 
@@ -57,6 +57,9 @@ A sequence $z$ is a *subsequence* of $x$ if $z$ comes from $x$ by deleting some 
 Let $x = x_1 \cdots x_m$ and $y = y_1 \cdots y_n$ be words over an alphabet. A **longest common subsequence** of $x$ and $y$ is a word of largest length that is a subsequence of both $x$ and $y$. Write $\operatorname{lcs}(x, y)$ for its length.
 :::
 
+::: lean def:dyp-lcs
+:::
+
 The subproblems are the pairs of prefixes. Let $x_{\le i} = x_1 \cdots x_i$ and $c(i, j) = \operatorname{lcs}(x_{\le i}, y_{\le j})$.
 
 ::: theorem thm:dyp-lcs (The recurrence for common subsequences)
@@ -72,6 +75,9 @@ An empty word has only the empty subsequence, so the first line holds. Let $i, j
 Let $x_i = y_j$. If $z_k \ne x_i$, or $z$ is empty, then $z x_i$ is a longer common subsequence, which is false. So $z_k = x_i = y_j$. We may take the term $z_k$ from position $i$ of $x$ and from position $j$ of $y$, since both are the last letters. Then $z_1 \cdots z_{k-1}$ is a common subsequence of $x_{\le i-1}$ and $y_{\le j-1}$, so $k - 1 \le c(i-1, j-1)$. Conversely, a common subsequence of the shorter prefixes, followed by $x_i$, is one of $x_{\le i}$ and $y_{\le j}$. So $c(i, j) = c(i-1, j-1) + 1$.
 
 Let $x_i \ne y_j$. The last term of $z$ cannot use both $x_i$ and $y_j$. If it does not use $x_i$, then $z$ is a common subsequence of $x_{\le i-1}$ and $y_{\le j}$. If it does not use $y_j$, then $z$ is one of $x_{\le i}$ and $y_{\le j-1}$. So $k$ is at most the maximum, and the maximum is at most $k$, since a common subsequence of shorter prefixes is one of $x_{\le i}$ and $y_{\le j}$.
+:::
+
+::: lean thm:dyp-lcs
 :::
 
 ::: algorithm alg:dyp-lcs (Longest common subsequence)
@@ -119,6 +125,9 @@ The changes are easier to count in a picture. Write $x$ above $y$, letter by let
 The *edit distance* $d(x, y)$ of two words $x$ and $y$ is the least cost of an alignment of $x$ and $y$.
 :::
 
+::: lean def:dyp-edit-distance
+:::
+
 Each alignment of cost $k$ gives a list of $k$ changes that turns $x$ into $y$. Wagner and Fischer showed the converse: the least number of changes that turns $x$ into $y$ is the least cost of an alignment [@wagner1974]. So $d(x, y)$ is the least number of insertions, deletions and substitutions that turns $x$ into $y$. This is the distance that Levenshtein used for codes that correct such errors [@levenshtein1966]. For example $d(\text{kitten}, \text{sitting}) = 3$: substitute k by s and e by i, and insert g.
 
 ::: theorem thm:dyp-edit-distance (The recurrence for edit distance)
@@ -131,6 +140,9 @@ where $[x_i \ne y_j]$ is 1 if the letters differ and 0 if they are equal.
 
 ::: proof
 An alignment of $x_{\le i}$ with the empty word has $i$ columns $(a, -)$, so $d(i, 0) = i$, and in the same way $d(0, j) = j$. Let $i, j \ge 1$. The last column of an alignment of $x_{\le i}$ and $y_{\le j}$ is $(x_i, -)$, $(-, y_j)$ or $(x_i, y_j)$. When it is removed, the rest is an alignment of $x_{\le i-1}$ and $y_{\le j}$, of $x_{\le i}$ and $y_{\le j-1}$, or of $x_{\le i-1}$ and $y_{\le j-1}$. The cost of the last column is 1, 1 or $[x_i \ne y_j]$. So the cost of an optimal alignment is at least the minimum. Conversely, each of the three cases, with an optimal alignment of the smaller prefixes, gives an alignment of $x_{\le i}$ and $y_{\le j}$ with that cost. So $d(i, j)$ is at most the minimum.
+:::
+
+::: lean thm:dyp-edit-distance
 :::
 
 ::: algorithm alg:dyp-edit-distance (Edit distance)

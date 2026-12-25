@@ -26,6 +26,9 @@ $$ \Big| \int_{S_R} f(z) e^{iaz} \, dz \Big| \le M(R) \, 2 \int_0^{\pi/2} e^{-aR
 The last factor is less than $1$.
 :::
 
+::: lean thm:res-jordan-lemma
+:::
+
 This is **Jordan's lemma**. The length estimate gives the bound $\pi R M(R)$, and Jordan's lemma removes the factor $R$. The reason is that $e^{iaz}$ is small on most of the arc, and close to $1$ in modulus only near its two ends.
 
 ::: example ex:res-cauchy-fourier (The integral of $\cos ax/(1 + x^2)$)
@@ -54,9 +57,12 @@ Let $f$ have a simple pole at $c$ with the residue $b$, and let $T_\varepsilon(t
 Near $c$, $f(z) = \frac{b}{z - c} + g(z)$ with $g$ holomorphic, so $|g| \le K$ on a small disc about $c$. The first term gives $\int_0^\pi \frac{b}{\varepsilon e^{it}} \, i \varepsilon e^{it} \, dt = \pi i b$. The second gives at most $\pi \varepsilon K$, by the length estimate.
 :::
 
+::: lean lem:res-small-arc
+:::
+
 A half circle collects half of the residue. @exr:res-small-arc treats arcs of other angles.
 
-::: proposition prop:res-dirichlet-integral (The Dirichlet integral)
+::: proposition prop:res-dirichlet-integral (The Dirichlet integral) {lean="none: the Dirichlet integral is not in Mathlib; the proof with an indented contour is long"}
 $$ \int_0^\infty \frac{\sin x}{x} \, dx = \lim_{R \to \infty} \int_0^R \frac{\sin x}{x} \, dx = \frac{\pi}{2} . $$
 :::
 

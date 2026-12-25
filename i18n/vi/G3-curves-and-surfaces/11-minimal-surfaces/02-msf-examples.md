@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/02-msf-examples.md
-source_hash: "0a82300f"
+source_hash: "bd865b32"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mục này tập hợp các mặt cực tiểu cổ điển: mặt phẳng, mặ
 
 ## Mặt phẳng
 
-Một mặt phẳng có $N$ không đổi, nên $dN_p = 0$ và $H = 0$ tại mọi điểm. Một mặt liên thông với $k_1 = k_2 = 0$ ở khắp nơi là một mảnh của một mặt phẳng theo @thm:gmap-umbilical. Vậy mặt phẳng là mặt cực tiểu duy nhất mà mọi điểm của nó đều là [[planar-point|điểm dẹt]].
+Một mặt phẳng có $N$ không đổi, nên $dN_p = 0$ và $H = 0$ tại mọi điểm. Một mặt liên thông với $k_1 = k_2 = 0$ ở khắp nơi là một mảnh của một mặt phẳng theo @thm:gmap-umbilical. Vậy các mảnh mở liên thông của mặt phẳng là những mặt cực tiểu liên thông duy nhất mà mọi điểm đều là [[planar-point|điểm dẹt]].
 
 ## Mặt dây xích
 
@@ -46,7 +46,7 @@ Một mặt cực tiểu tròn xoay liên thông là một mảnh của một m�
 ::: proof
 Cho đường cong sinh là một đường cong $(r(s), z(s))$ có tốc độ đơn vị với $r > 0$, với $s$ thuộc một khoảng mở $I$. Gọi $J$ là tập mở các $s \in I$ có $z'(s) \ne 0$.
 
-**Bước 1: các mảnh nơi $z' \ne 0$.** Cho $(\alpha, \beta)$ là một khoảng của $J$. Ở đó $z$ đơn điệu chặt, và đường cong sinh là một đồ thị $r = \rho(z)$. Theo @lem:msf-revolution-mean, $\rho'' = (1 + \rho'^2)/\rho$. Tại một điểm $z_0$, đặt $\rho_0 = \rho(z_0)$, $\rho_1 = \rho'(z_0)$, $a = \rho_0 / \sqrt{1 + \rho_1^2}$ và $b = z_0 - a\operatorname{arsinh}\rho_1$. Khi đó $a\cosh((z - b)/a)$ có giá trị $\rho_0$ và độ dốc $\rho_1$ tại $z_0$, và nó là nghiệm của cùng phương trình cấp hai. Theo @thm:scv-picard-lindelof hai nghiệm trùng nhau trên khoảng đó. Vậy ở đó đường cong sinh là một đường dây xích, và $\lvert z' \rvert = 1/\cosh((z - b)/a) = a/r$.
+**Bước 1: các mảnh nơi $z' \ne 0$.** Cho $(\alpha, \beta)$ là một khoảng của $J$. Ở đó $z$ đơn điệu ngặt, và đường cong sinh là một đồ thị $r = \rho(z)$. Theo @lem:msf-revolution-mean, $\rho'' = (1 + \rho'^2)/\rho$. Tại một điểm $z_0$, đặt $\rho_0 = \rho(z_0)$, $\rho_1 = \rho'(z_0)$, $a = \rho_0 / \sqrt{1 + \rho_1^2}$ và $b = z_0 - a\operatorname{arsinh}\rho_1$. Khi đó $a\cosh((z - b)/a)$ có giá trị $\rho_0$ và độ dốc $\rho_1$ tại $z_0$, và nó là nghiệm của cùng phương trình cấp hai. Theo @thm:scv-picard-lindelof hai nghiệm trùng nhau trên khoảng đó. Vậy ở đó đường cong sinh là một đường dây xích, và $\lvert z' \rvert = 1/\cosh((z - b)/a) = a/r$.
 
 **Bước 2: $J$ đóng trong $I$.** Giả sử $\beta \in I$ là một đầu mút của một khoảng của $J$. Trên khoảng đó $\lvert z' \rvert = a/r$ theo Bước 1, và $r$ bị chặn gần $\beta$. Vậy $\lvert z'(\beta) \rvert = a/r(\beta) > 0$ theo tính liên tục, và $\beta \in J$. Điều này không thể xảy ra với một đầu mút của một khoảng của tập mở $J$.
 

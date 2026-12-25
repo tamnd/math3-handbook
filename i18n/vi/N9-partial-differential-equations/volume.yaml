@@ -1,0 +1,24 @@
+code: N9
+title: Phương trình đạo hàm riêng
+slug: partial-differential-equations
+level: undergraduate
+year: 4
+budget: 450
+prerequisites: [N4, N8]
+lean_lib: N9
+chapters:
+  - 01-examples-classification
+  - 02-transport-characteristics
+  - 03-laplace-equation
+  - 04-green-poisson
+  - 05-heat-equation
+  - 06-wave-equation
+  - 07-separation-eigenfunctions
+  - 08-energy-methods
+  - 09-hamilton-jacobi-equation
+  - 10-conservation-laws
+  - 11-fourier-fundamental
+source: content/N9-partial-differential-equations/volume.yaml
+source_hash: "9f9998d8"
+translator: agent
+reviewed_by: ""

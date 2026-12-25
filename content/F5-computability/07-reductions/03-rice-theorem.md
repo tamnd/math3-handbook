@@ -8,6 +8,9 @@ The sets of @sec:rice-programs ask about the function a program computes, not ab
 A set $A \subseteq \mathbb{N}$ is an **index set** if for all $a$ and $b$, $a \in A$ and $\varphi_a = \varphi_b$ imply $b \in A$. Equivalently, $A = \{ e : \varphi_e \in \mathcal{C} \}$ for a set $\mathcal{C}$ of partial computable functions of one argument. The index set is *trivial* if it is $\emptyset$ or $\mathbb{N}$.
 :::
 
+::: lean def:rice-index-set
+:::
+
 $\mathrm{Tot}$, $E$ and $\{ e : \varphi_e(0) \downarrow \}$ are index sets. The set of programs with at most $10$ instructions is not one: by the padding lemma (@prop:halt-padding), a program with $10$ instructions has the same function as one with $11$.
 
 ::: theorem thm:rice-rice (Rice's theorem)
@@ -24,10 +27,13 @@ If $u \in A$, then $u \notin \mathbb{N} \setminus A$. The complement is also an 
 In either case @prop:rice-transitive and @prop:rice-down show that $A$ is not decidable, since $K$ is not.
 :::
 
+::: lean thm:rice-rice
+:::
+
 @fig:rice-rice draws the two programs. The proof uses nothing about $A$ but one index inside and one outside, so it settles every question about the function at once. Whether $\varphi_e$ is total, is constant, has a finite domain, takes the value $7$, is a polynomial, or equals one given function: none of these can be decided from $e$.
 
 ::: figure fig:rice-rice {fig=f5-rice-rice width=0.9}
-The program $P_{h(x)}$ in the proof of Rice's theorem, with $u \notin A$ and $a \in A$. It first runs $P_x$ on $x$. If that run halts, $P_{h(x)}$ goes on to compute $\varphi_a$, an element of $A$; if not, it computes nothing, as $P_u$ does. A decider for $A$ would tell the two cases apart.
+The program $P_{h(x)}$ in the proof of Rice's theorem, with $u \notin A$ and $a \in A$. It first runs $P_x$ on $x$. If that run halts, $P_{h(x)}$ goes on to compute $\varphi_a$, where $a \in A$; if not, it computes nothing, as $P_u$ does. A decider for $A$ would tell the two cases apart.
 :::
 
 ## What the theorem does not say

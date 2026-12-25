@@ -10,7 +10,7 @@ Gödel's second theorem limits every proof of consistency. For a theory $T$ with
 
 A theory $T$ is **relatively consistent** to a theory $S$, or consistent relative to $S$, when Peano arithmetic proves $\mathrm{Con}_S \to \mathrm{Con}_T$. Then a contradiction in $T$ would give, by a computation, a contradiction in $S$. The **consistency strength** of a theory orders theories by this relation. $S$ is at least as strong as $T$ when $T$ is consistent relative to $S$, and the two are equiconsistent when each is consistent relative to the other. $S$ is stronger than $T$ when $S$ proves $\mathrm{Con}_T$.
 
-::: proposition prop:tstr-second-incompleteness (A proof of consistency needs more)
+::: proposition prop:tstr-second-incompleteness (A proof of consistency needs more) {lean="none: Mathlib does not have the second incompleteness theorem"}
 Let $T$ be a consistent theory with a decidable set of axioms that interprets Peano arithmetic. If a theory $S$ proves $\mathrm{Con}_T$, then $T$ does not prove all the sentences of arithmetic that $S$ proves. In particular $T$ does not prove $\mathrm{Con}_T$.
 :::
 
@@ -40,6 +40,9 @@ Then no closed term has the type $\bot$.
 
 ::: proof
 Let $t$ be a closed term of type $\bot$. By condition 1, $t$ reduces to a normal form $t'$, and $t'$ is closed, since reduction adds no free variable. By condition 2, $t'$ has the type $\bot$. By condition 3, the head of $t'$ is a constructor of $\bot$. There is no such constructor, so there is no such $t$.
+:::
+
+::: lean thm:tstr-normalization-consistency
 :::
 
 The second method uses a model. It interprets each type as a set and each closed term as a member of the set of its type, so that the rules hold. It interprets $\bot$ as the empty set. Then a closed term of the type $\bot$ would be a member of $\emptyset$. @sec:tstr-set-model builds such models.

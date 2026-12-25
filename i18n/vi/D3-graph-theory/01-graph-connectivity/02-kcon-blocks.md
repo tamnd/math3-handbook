@@ -1,7 +1,7 @@
 ---
 title: Đỉnh cắt và khối
 source: content/D3-graph-theory/01-graph-connectivity/02-kcon-blocks.md
-source_hash: "9d544b8a"
+source_hash: "fead2a42"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Một đồ thị có mười hai đỉnh và năm khối: tam giác $B_1$, kh�
 
 Mỗi cạnh nằm trong một khối, và mệnh đề sau cho thấy khối này là duy nhất.
 
-::: proposition prop:kcon-blocks-meet (Hai khối gặp nhau tại nhiều nhất một đỉnh)
+::: proposition prop:kcon-blocks-meet (Hai khối gặp nhau tại nhiều nhất một đỉnh) {lean="none: Mathlib has no blocks of a graph; a block library over subgraphs is a long proof"}
 Hai khối khác nhau $B_1$ và $B_2$ của $G$ có chung nhiều nhất một đỉnh. Nếu chúng có chung một đỉnh $v$, thì $v$ là một đỉnh cắt của $G$. Ngược lại, mỗi đỉnh cắt của $G$ nằm trong ít nhất hai khối.
 :::
 
@@ -57,7 +57,7 @@ Với chiều ngược lại, cho $v$ là một đỉnh cắt, và cho $x$ và $
 ::: lean def:kcon-block-graph
 :::
 
-::: theorem thm:kcon-block-tree (Các khối tạo thành một cây)
+::: theorem thm:kcon-block-tree (Các khối tạo thành một cây) {lean="none: Mathlib has no blocks and no block-cutvertex graph; the tree proof is long"}
 Nếu $G$ liên thông, đồ thị khối - đỉnh cắt của nó là một [[tree|cây]].
 :::
 
@@ -77,7 +77,7 @@ D1 đã tìm các cầu bằng một lần [[depth-first-search|tìm kiếm theo
 $$ \mathrm{low}(u) = \min\bigl( \{\mathrm{pre}(u)\} \cup \{\mathrm{pre}(w) : uw \text{ là một cạnh ngược đi lên}\} \cup \{\mathrm{low}(v) : v \text{ là một con của } u\} \bigr) , $$ {#eq:kcon-low}
 nên phép tìm kiếm tính được nó khi kết thúc lần thăm $u$.
 
-::: proposition prop:kcon-lowpoint (Phép thử điểm thấp)
+::: proposition prop:kcon-lowpoint (Phép thử điểm thấp) {lean="none: a statement about a run of depth-first search, and Mathlib has no model of this algorithm"}
 Chạy tìm kiếm theo chiều sâu trên một đồ thị liên thông từ gốc $r$. Khi đó:
 
 1. gốc $r$ là một đỉnh cắt khi và chỉ khi nó có ít nhất hai con;

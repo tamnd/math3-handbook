@@ -79,6 +79,9 @@ If $a_3 \neq a_0$, so that $N \notin \Pi$, this is the equation of a circle, a p
 Conversely, a circle $|z - c|^2 = \rho^2$ with $c = c_1 + ic_2$ and $\rho > 0$ has the equation $x^2 + y^2 - 2c_1 x - 2c_2 y + |c|^2 - \rho^2 = 0$. It is @eq:hol-circle-equation for $a_1 = -c_1$, $a_2 = -c_2$, and $a_3, a_0$ with $a_3 - a_0 = 1$ and $a_3 + a_0 = \rho^2 - |c|^2$. A line $2a_1 x + 2a_2 y = 2a_0$ is @eq:hol-circle-equation with $a_3 = a_0$. In both cases $P$ maps the curve into $\Pi \cap S$, and by the first part $P^{-1}(\Pi \cap S)$ is a circle or line with the same equation, so the image is all of $\Pi \cap S$.
 :::
 
+::: lean thm:hol-stereographic-circles
+:::
+
 Chapter 9 uses @thm:hol-stereographic-circles to treat circles and lines as one family. On the sphere, the inversion $z \mapsto 1/z$ is a rotation by the angle $\pi$ about the real axis (@exr:hol-inversion-sphere).
 
 ::: check chk:hol-riemann-sphere

@@ -1,0 +1,9 @@
+title: "Các ước lượng Schauder"
+budget: 37
+concepts: [holder-space, campanato-characterization, freezing-coefficients, schauder-estimate, a-priori-estimate, method-of-continuity, elliptic-bootstrapping]
+figures: [n11-esc-opening, n11-esc-spaces, n11-esc-campanato, n11-esc-iteration, n11-esc-freezing, n11-esc-reflection, n11-esc-cover, n11-esc-continuity, n11-esc-exponent]
+sources: [gilbargtrudinger2001, hanlin2011, giaquinta1983, holder1882, bernstein1906, petrini1908, kellogg1931, schauder1934, campanato1963, campanato1965, agmon1959, mathlib2026]
+source: content/N11-elliptic-equations/06-schauder-estimates/chapter.yaml
+source_hash: "9ab6d8a1"
+translator: agent
+reviewed_by: ""

@@ -70,7 +70,7 @@ Let $M$ be a color class. The vertices of $C$ are covered by edges of $M$ inside
 :::
 
 ::: solution exr:ecol-petersen-line
-$L(P)$ has 15 vertices. Each edge $uv$ has $d(u) + d(v) - 2 = 4$ neighbours, so $L(P)$ is 4-regular with 30 edges. The Petersen graph has no triangle, so by @exr:ecol-line-k4 its cliques in $L(P)$ lie at one vertex, and $\omega(L(P)) = 3$. By @thm:ecol-line-chromatic and @thm:ecol-petersen-class-two, $\chi(L(P)) = 4$. The program agrees: `LineGraph` gives 15 vertices and 30 edges, and `Colorable` on $P$ is false with three colors and true with four.
+$L(P)$ has 15 vertices. Each edge $uv$ has $d(u) + d(v) - 2 = 4$ neighbours, so $L(P)$ is 4-regular with 30 edges. The Petersen graph has no triangle, so by @exr:ecol-line-k4 its cliques in $L(P)$ lie at one vertex, and $\omega(L(P)) = 3$. By @thm:ecol-line-chromatic and @thm:ecol-petersen-class-two, $\chi(L(P)) = 4$. The program agrees: `LineGraph` gives 15 vertices and 30 edges. The function `Colorable` looks for an edge coloring, and on $P$ it is false with three colors and true with four.
 :::
 
 ::: solution exr:ecol-hamiltonian-tait

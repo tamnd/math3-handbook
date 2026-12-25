@@ -12,6 +12,9 @@ Let $\nu \subseteq \lambda$ be partitions, with the diagram of $\nu$ inside that
 A skew diagram $\gamma = \lambda/\nu$ is a **border strip** of $\lambda$ if it has these properties. It is not empty, any two of its boxes are joined by a chain of adjacent boxes of $\gamma$, and it contains no $2 \times 2$ square of boxes. Its size $|\gamma|$ is the number of its boxes, and its height $\operatorname{ht}(\gamma)$ is the number of its rows minus $1$.
 :::
 
+::: lean def:ytab-border-strip
+:::
+
 A border strip is also called a rim hook. It runs along the lower right edge of $\lambda$, and removing it leaves the diagram $\nu$. @fig:ytab-border-strips shows the three border strips of size $3$ of $(4, 3, 2, 1)$.
 
 ::: figure fig:ytab-border-strips {fig=a8-ytab-border-strips width=0.95}
@@ -22,7 +25,7 @@ The strips of size $1$ are the corners, with the height $0$. A diagram $\lambda$
 
 ## The rule
 
-::: theorem thm:ytab-murnaghan-nakayama (The Murnaghan-Nakayama rule)
+::: theorem thm:ytab-murnaghan-nakayama (The Murnaghan-Nakayama rule) {lean="none: Mathlib does not have the Murnaghan-Nakayama rule, and its proof is long and left to a later pass"}
 Let $\lambda$ be a partition of $n$, and let $\sigma \in S_n$ have the cycles of the lengths $\rho_1, \dots, \rho_l$, in any order. Let $\sigma'$ be a permutation of $n - \rho_1$ numbers with the cycles of the lengths $\rho_2, \dots, \rho_l$. Then
 $$ \chi^\lambda(\sigma) = \sum_\gamma (-1)^{\operatorname{ht}(\gamma)}\,\chi^{\lambda \setminus \gamma}(\sigma') , $$ {#eq:ytab-murnaghan-nakayama}
 where $\gamma$ runs over the border strips of $\lambda$ of size $\rho_1$, $\lambda \setminus \gamma$ is the diagram that remains, and $\chi^\emptyset = 1$.
@@ -40,7 +43,7 @@ The tree of the Murnaghan-Nakayama rule for $\chi^{(3, 3)}$ at the cycle type $(
 
 ## The value at an n-cycle
 
-::: proposition prop:ytab-n-cycle (Characters at an $n$-cycle)
+::: proposition prop:ytab-n-cycle (Characters at an $n$-cycle) {lean="none: the proof rests on the Murnaghan-Nakayama rule, which is left to a later pass"}
 Let $c \in S_n$ be an $n$-cycle. Then $\chi^\lambda(c) = (-1)^k$ if $\lambda = (n - k, 1^k)$ for some $k$, and $\chi^\lambda(c) = 0$ otherwise.
 :::
 

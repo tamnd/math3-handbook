@@ -12,6 +12,9 @@ A [weighted graph]{.idx} is a graph $G$ with a number $w(e)$, the weight of $e$,
 A **minimum spanning tree** of a connected weighted graph $G$ is a spanning tree $T$ of $G$ with the smallest weight $w(T)$ among all spanning trees of $G$.
 :::
 
+::: lean def:minimum-spanning-tree
+:::
+
 A connected graph has finitely many spanning trees, so a minimum spanning tree exists. There can be several, when weights are equal. Weights may be negative, and nothing below needs them to be positive.
 
 For a set $S$ of vertices with $S \ne \emptyset$ and $S \ne V$, the [cut]{.idx} of $S$ is the set of edges with one end in $S$ and one end outside $S$. A spanning tree must contain an edge of each cut: the path in the tree from a vertex of $S$ to a vertex outside $S$ leaves $S$ at some edge.
@@ -45,6 +48,9 @@ Kruskal's algorithm looks at the edges in the order of their weights and takes a
 5. return $F$
 :::
 
+::: lean alg:kruskal
+:::
+
 @fig:kruskal-steps shows a run. The algorithm takes the edges of weights 1, 2, 3, 4 and 5, rejects 6, since $b$ and $d$ are already joined, takes 7 and rejects all the rest. The tree has the weight $1 + 2 + 3 + 4 + 5 + 7 = 22$.
 
 ::: figure fig:kruskal-steps {fig=d1-kruskal-steps width=1.0}
@@ -61,6 +67,9 @@ We show that after each step $F$ lies in some minimum spanning tree. This holds 
 At the end, $F$ lies in a minimum spanning tree $T$. Suppose $F \ne T$. Then $(V, F)$ is a forest with fewer than $n - 1$ edges, so it has at least two components by @prop:tree-forest-edges. Since $G$ is connected, some edge of $G$ joins two of them. When the algorithm looked at this edge, its ends were in different components, which are smaller than the present ones, so the algorithm took it. This is a contradiction, so $F = T$.
 :::
 
+::: lean thm:kruskal-correct
+:::
+
 ## Union-find
 
 Step 3 of @alg:kruskal asks whether two vertices lie in one component of the forest built so far. The answer need not come from a search. A [union-find]{.idx} structure keeps a partition of $V$ into blocks with two operations: $\mathrm{Find}(x)$ returns a name for the block of $x$, and $\mathrm{Union}(x, y)$ joins the blocks of $x$ and $y$. Step 3 asks whether $\mathrm{Find}(u) \ne \mathrm{Find}(v)$, and step 4 calls $\mathrm{Union}(u, v)$.
@@ -69,6 +78,9 @@ Step 3 of @alg:kruskal asks whether two vertices lie in one component of the for
 1. each block is a rooted tree; each element $x$ stores $\mathrm{parent}(x)$, and the root has $\mathrm{parent}(r) = r$
 2. $\mathrm{Find}(x)$: follow parents from $x$ to the root $r$; then set $\mathrm{parent}(y) = r$ for each $y$ on the way; return $r$
 3. $\mathrm{Union}(x, y)$: find the roots $r$ and $s$; if $r \ne s$, hang the root of the smaller tree below the other root
+:::
+
+::: lean alg:union-find
 :::
 
 The block of $x$ is named by the root of its tree. The resetting of parents in step 2 is [path compression]{.idx}, shown in @fig:union-find. The functions `Find` and `Union` of `examples/D1/mst` do these steps:
@@ -117,6 +129,9 @@ With union by size, each tree of height $h$ has at least $2^h$ elements. So $\ma
 We use induction on the number of unions, and path compression only lowers heights. At the start each tree has height 0 and 1 element. A union hangs the root $s$ of the smaller tree, of size $b$ and height $h_s$, below the root $r$ of a tree of size $a \ge b$. The new height is at most the larger of $h_r$ and $h_s + 1$. The new tree has $a + b \ge 2b \ge 2 \cdot 2^{h_s}$ elements, and also at least $2^{h_r}$. So it has at least $2^{h}$ elements for its new height $h$. A tree has at most $n$ elements, so $2^h \le n$.
 :::
 
+::: lean prop:tree-union-size
+:::
+
 With path compression as well, Tarjan proved that $k$ operations on $n$ elements take time proportional to $k \, \alpha(n)$, where $\alpha$ grows so slowly that $\alpha(n) \le 4$ for every $n$ that fits in a computer [@tarjan1975]. Sorting the edges then costs more than the rest, and Kruskal's algorithm runs in time proportional to $m \log m$. The function `Kruskal` of `examples/D1/mst` sorts the edges and then does this:
 
 ```go file=examples/D1/mst/mst.go region=kruskal
@@ -141,6 +156,9 @@ Prim's algorithm grows one tree from a start vertex. At each step it adds the li
 3. $\quad$ let $e = uv$ be an edge of the cut of $S$ with the smallest weight, with $u \in S$
 4. $\quad$ add $e$ to $F$ and $v$ to $S$
 5. return $F$
+:::
+
+::: lean alg:prim
 :::
 
 Prim's algorithm is correct by the same argument. Before each step $F$ is a tree with the vertex set $S$, so no edge of $F$ is in the cut of $S$, and @thm:cut-property applies to the chosen edge. On the graph of @fig:kruskal-steps from $s = a$ it takes $ad$, $de$, $eg$, $ab$, $ac$ and $cf$, the same tree in another order. A [heap]{.idx} holds the edges that leave the tree and gives the lightest one fast. The function `Prim` puts each edge into the heap when its first end joins the tree. It skips an edge that comes out of the heap with both ends in the tree:

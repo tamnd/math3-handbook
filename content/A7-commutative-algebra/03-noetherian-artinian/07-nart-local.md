@@ -8,6 +8,9 @@ The structure theorem reduces the study of Artinian rings to the local case. A6 
 An **Artinian local ring** is a ring that is Artinian and local. We write it $(A, \mathfrak{m}, k)$, with maximal ideal $\mathfrak{m}$ and residue field $k = A/\mathfrak{m}$.
 :::
 
+::: lean def:nart-artinian-local
+:::
+
 In an Artinian local ring, $\mathfrak{m}$ is the only prime, by @prop:nart-primes-maximal. So $\mathfrak{m}$ is the nilradical, every element of $\mathfrak{m}$ is nilpotent, and every element outside $\mathfrak{m}$ is a unit.
 
 ::: proposition prop:nart-local-length (The length of an Artinian local ring)
@@ -17,6 +20,9 @@ $$ \ell(A) = \sum_{i = 0}^{n - 1} \dim_k \mathfrak{m}^i/\mathfrak{m}^{i + 1} . $
 
 ::: proof
 @cor:nart-artinian-radical with $r = 1$ gives $\mathfrak{m}^n = 0$. Apply the proof of @lem:nart-chain-length to $\mathfrak{m}_1 = \dots = \mathfrak{m}_n = \mathfrak{m}$. The factors of the chain $A \supseteq \mathfrak{m} \supseteq \dots \supseteq \mathfrak{m}^n = 0$ are the spaces $\mathfrak{m}^i/\mathfrak{m}^{i + 1}$, of finite dimension since $A$ is Artinian. A $k$-vector space of dimension $d$ has length $d$ as an $A$-module, since its $A$-submodules are its subspaces. Length adds along the chain (A6, @thm:flen-length-additive).
+:::
+
+::: lean prop:nart-local-length
 :::
 
 ::: example ex:nart-local-small (Small Artinian local rings)
@@ -93,6 +99,9 @@ $$ \dim_k A = \sum_{i = 1}^{r} \ell(A_{\mathfrak{m}_i}) \, [A/\mathfrak{m}_i : k
 In particular $r \le \dim_k A$.
 :::
 
+::: lean prop:nart-finite-algebra
+:::
+
 The first claim is A4, @prop:noeth-artinian-examples. For the formula, @thm:nart-structure splits $A$ into the local rings $A_{\mathfrak{m}_i}$, with residue fields $A/\mathfrak{m}_i$. A composition series of $A_{\mathfrak{m}_i}$ has $\ell(A_{\mathfrak{m}_i})$ factors, each a copy of $A/\mathfrak{m}_i$. The details are @exr:nart-finite-algebra.
 
 For $\mathbb{Q}[x]/(x^4 - 1)$ the formula reads $4 = 1 \cdot 1 + 1 \cdot 1 + 1 \cdot 2$. For the ring of @ex:nart-spec-eight it reads $8 = 3 \cdot 1 + 1 \cdot 1 + 2 \cdot 2$. These are the lengths of @fig:nart-spec-artinian.
@@ -109,6 +118,9 @@ For a Noetherian ring $A$ the following are equivalent.
 
 ::: proof
 Part 1 gives part 2 by @prop:nart-primes-maximal and @prop:nart-finite-maximal. Part 2 gives part 3 by the argument after @cor:nart-artinian-radical. If part 3 holds, every point $\mathfrak{p}$ is closed, so $V(\mathfrak{p}) = \{\mathfrak{p}\}$ by @eq:prsp-closure-point. No prime strictly contains $\mathfrak{p}$, so $\mathfrak{p}$ is maximal. Then @thm:nart-akizuki gives part 1.
+:::
+
+::: lean cor:nart-discrete
 :::
 
 ::: figure fig:nart-map {fig=a7-nart-map width=0.95}

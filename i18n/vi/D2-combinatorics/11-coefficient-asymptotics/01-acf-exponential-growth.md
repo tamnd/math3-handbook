@@ -1,7 +1,7 @@
 ---
 title: Tốc độ tăng mũ
 source: content/D2-combinatorics/11-coefficient-asymptotics/01-acf-exponential-growth.md
-source_hash: "d90b6ad5"
+source_hash: "bf483ba8"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,9 +41,12 @@ Cho $a_n > 0$, và giả sử $a_{n+1} / a_n \to K$. Khi đó $a_n^{1/n} \to K$.
 :::
 
 ::: proof
-Cho $\varepsilon > 0$, và chọn $N$ với $K - \varepsilon \le a_{m+1}/a_m \le K + \varepsilon$ khi $m \ge N$. Nhân các chặn này với $m = N, \dots, n - 1$:
+Cho $\varepsilon > 0$, và chọn $N$ với $K - \varepsilon \le a_{m+1}/a_m \le K + \varepsilon$ khi $m \ge N$. Nhân các cận này với $m = N, \dots, n - 1$:
 $$ a_N (K - \varepsilon)^{n - N} \le a_n \le a_N (K + \varepsilon)^{n - N} . $$
 Lấy căn bậc $n$. Vì $c^{1/n} \to 1$ với mỗi hằng số $c > 0$, căn bậc $n$ của hai vế dần tới $K - \varepsilon$ và $K + \varepsilon$. Vậy $K - 2\varepsilon \le a_n^{1/n} \le K + 2\varepsilon$ với mọi $n$ đủ lớn.
+:::
+
+::: lean lem:acf-ratio
 :::
 
 Chiều ngược lại không đúng. Dãy với $a_n = 2^n$ khi $n$ chẵn và $a_n = 2^{n+1}$ khi $n$ lẻ có $a_n^{1/n} \to 2$, nhưng các tỉ số của nó lần lượt là 4 và 1. @fig:acf-ratio cho thấy các tỉ số của ba dãy trong cuốn sách này. Các tỉ số của các số Fibonacci đạt tới $\varphi$ nhanh. Các tỉ số của các số Catalan là $C_{n+1}/C_n = 2(2n + 1)/(n + 2) = 4 - 6/(n + 2)$, và chúng tiến tới 4 chỉ như $1/n$.
@@ -60,16 +63,16 @@ Với các số Catalan, $4 - 6/(n + 2) = 4 (1 - \frac{3}{2n} + \dots)$, nên c�
 
 Chương 6 tìm tốc độ tăng của một dãy có hàm sinh hữu tỉ từ nghiệm của mẫu số có giá trị tuyệt đối nhỏ nhất (@eq:tfm-dominant). Mệnh đề sau là dạng tổng quát của quy tắc này cho tốc độ tăng.
 
-::: proposition prop:acf-rational-growth (Tốc độ tăng của một hàm hữu tỉ)
+::: proposition prop:acf-rational-growth (Tốc độ tăng của một hàm hữu tỉ) {lean="none: needs partial fractions over `ℂ`"}
 Cho $A(x) = P(x)/Q(x)$, trong đó các đa thức $P$ và $Q$ không có nghiệm chung, $Q(0) \ne 0$, và $Q$ có nghiệm. Cho $\rho$ là giá trị tuyệt đối nhỏ nhất của một nghiệm phức của $Q$. Khi đó các hệ số $a_n$ của $A$ có tốc độ tăng mũ $1/\rho$.
 :::
 
 ::: proof
 Theo phân tích thành phân thức đơn giản (@rem:gf-partial-fractions), với $n$ lớn hơn $\deg P$,
 $$ a_n = \sum_{i} q_i(n) \, \lambda_i^n , $$
-trong đó các $1/\lambda_i$ là các nghiệm khác nhau của $Q$ và $q_i$ là một đa thức có bậc nhỏ hơn bội của nghiệm một đơn vị. Không $q_i$ nào bằng 0, vì $P$ và $Q$ không có nghiệm chung. Chặn trên của @def:acf-growth-rate rõ ràng từ tổng này: $\lvert a_n \rvert \le c \, n^{d} \rho^{-n}$ với các hằng số $c$ và $d$.
+trong đó các $1/\lambda_i$ là các nghiệm khác nhau của $Q$ và $q_i$ là một đa thức có bậc nhỏ hơn bội của nghiệm một đơn vị. Không $q_i$ nào bằng 0, vì $P$ và $Q$ không có nghiệm chung. Cận trên của @def:acf-growth-rate rõ ràng từ tổng này: $\lvert a_n \rvert \le c \, n^{d} \rho^{-n}$ với các hằng số $c$ và $d$.
 
-Với chặn dưới, cho $d$ là bậc lớn nhất của các $q_i$ với $\lvert \lambda_i \rvert = 1/\rho$, và cho $c_i$ là hệ số của $n^d$ trong các $q_i$ này. Nó bằng 0 với một số đa thức trong đó, và khác 0 với ít nhất một đa thức. Viết $\lambda_i = \omega_i / \rho$ với $\lvert \omega_i \rvert = 1$. Khi đó
+Với cận dưới, cho $d$ là bậc lớn nhất của các $q_i$ với $\lvert \lambda_i \rvert = 1/\rho$, và cho $c_i$ là hệ số của $n^d$ trong các $q_i$ này. Nó bằng 0 với một số đa thức trong đó, và khác 0 với ít nhất một đa thức. Viết $\lambda_i = \omega_i / \rho$ với $\lvert \omega_i \rvert = 1$. Khi đó
 $$ \frac{a_n \rho^n}{n^d} = S(n) + o(1), \qquad S(n) = \sum_i c_i \, \omega_i^n . $$
 Trung bình của $\lvert S(n) \rvert^2$ trên $n = 0, \dots, N - 1$ là
 $$ \sum_i \lvert c_i \rvert^2 + \sum_{i \ne j} c_i \bar c_j \, \frac1N \sum_{n=0}^{N-1} (\omega_i / \omega_j)^n . $$

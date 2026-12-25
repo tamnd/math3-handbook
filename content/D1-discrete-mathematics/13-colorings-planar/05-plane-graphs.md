@@ -12,6 +12,9 @@ To keep the geometry simple we draw edges as polygonal arcs. A polygonal arc is 
 A drawing of a graph $G$ in the plane puts each vertex at a point, with distinct points for distinct vertices. It draws each edge $uv$ as a polygonal arc from the point of $u$ to the point of $v$. Two arcs may meet only at a common end, and an arc passes through no vertex other than its two ends. A **plane graph** is a graph together with such a drawing. A graph is a **planar graph** if it has a drawing in the plane.
 :::
 
+::: lean def:plane-graph
+:::
+
 A planar graph has many drawings, and a plane graph is one of them. The graph of @fig:map-coloring is planar, as panel (b) shows. The complete graph $K_4$ is planar: draw a triangle and put the fourth vertex inside, joined to the three corners.
 
 ## Faces
@@ -20,6 +23,9 @@ Remove the points and arcs of a drawing from the plane. What is left falls apart
 
 ::: definition def:face (Face)
 The **faces** of a plane graph are the regions into which its drawing divides the rest of the plane. Exactly one face is unbounded; it is the outer face. The length of a face is the number of edges on its boundary, where an edge counts twice if the face lies on both of its sides.
+:::
+
+::: lean def:face
 :::
 
 @fig:plane-graph-faces shows a plane graph with its four faces.
@@ -32,7 +38,7 @@ Each edge has two sides, and each side lies in exactly one face, so the lengths 
 
 We need one fact from the geometry of the plane. A closed polygon is a closed curve made of finitely many segments that does not cross itself.
 
-::: theorem thm:col-jordan (The Jordan curve theorem for polygons)
+::: theorem thm:col-jordan (The Jordan curve theorem for polygons) {lean="none: Mathlib has no Jordan curve theorem, not even for polygons; the elementary proof is long"}
 A closed polygon divides the rest of the plane into exactly two regions, a bounded inside and an unbounded outside. Every polygonal arc from a point inside to a point outside meets the polygon.
 :::
 
@@ -42,7 +48,7 @@ The proof for polygons is elementary but long; see [@diestel2017, Section 4.1]. 
 
 The numbers of corners, edges and faces of a convex solid satisfy $v - e + f = 2$; a cube has $8 - 12 + 6 = 2$. The same holds for every connected plane graph. In the figure above, $7 - 9 + 4 = 2$.
 
-::: theorem thm:euler-formula (Euler's formula)
+::: theorem thm:euler-formula (Euler's formula) {lean="none: rests on thm:col-jordan for the faces of a drawing"}
 Let $G$ be a connected plane graph with $v$ vertices, $e$ edges and $f$ faces. Then
 $$ v - e + f = 2 . $$ {#eq:col-euler}
 :::

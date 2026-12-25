@@ -1,7 +1,7 @@
 ---
 title: Các bất đẳng thức FKG và Holley
 source: content/D4-probabilistic-method/08-correlation-inequalities/04-corr-fkg.md
-source_hash: "94bfa79c"
+source_hash: "eb55768a"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \mathbb{E}[(f + a)(g + b)] - \mathbb{E}[f + a] \, \mathbb{E}[g + b] = \mathbb
 vì $\mu$ có tổng khối lượng $1$. Trường hợp trên cho kết quả.
 :::
 
+::: lean thm:corr-fkg
+:::
+
 Một độ đo tích là log-siêu môđula (@sec:corr-four-functions), nên @thm:corr-fkg bao hàm @thm:corr-harris. Như trong @prop:corr-decreasing, một hàm tăng và một hàm giảm tương quan âm theo một độ đo log-siêu môđula.
 
 Độ đo của @fig:corr-fkg là một *mô hình Ising* nhỏ với tương tác dương. Tổng quát, cho $h_1, \dots, h_n$ là các số thực và $J_{ij} \ge 0$ với $i < j$, và cho $\mu(S)$ tỉ lệ với $\exp\big(\sum_{i \in S} h_i + \sum_{i < j, \ i, j \in S} J_{ij}\big)$. Lập luận ở trên cho $e(S)$ chỉ ra rằng $\mu$ log-siêu môđula, vì mỗi $J_{ij}$ đều lớn hơn hoặc bằng $0$. Bài kiểm thử của gói rút $1000$ độ đo như vậy với $n \le 6$, kiểm tra @eq:corr-lsm, và kiểm tra khoảng chênh với các tập trên ngẫu nhiên.
@@ -56,6 +59,9 @@ Cho $\mathcal{U}$ là một tập trên. Nếu $\mathcal{U}$ rỗng thì cả ha
 Cho $f$ tăng, với các giá trị $t_0 < t_1 < \dots < t_r$. Khi đó
 $$ f = t_0 + \sum_{k=1}^{r} (t_k - t_{k-1}) \, \mathbf{1}_{\mathcal{U}_k} , \qquad \mathcal{U}_k = \{ S : f(S) \ge t_k \} , $$
 và mỗi $\mathcal{U}_k$ là một tập trên vì $f$ tăng. Các hệ số $t_k - t_{k-1}$ dương, nên phần thứ nhất cho phần thứ hai.
+:::
+
+::: lean thm:corr-holley
 :::
 
 Bất đẳng thức Holley cho một chứng minh thứ hai của @prop:gnp-monotone-coupling: với $p \le q$, các độ đo $\mu_p$ và $\mu_q$ thỏa mãn @eq:corr-holley (@exr:corr-holley-monotone). Nó cũng cho lại bất đẳng thức FKG (@exr:corr-holley-to-fkg).

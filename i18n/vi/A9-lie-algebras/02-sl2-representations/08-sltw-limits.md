@@ -1,7 +1,7 @@
 ---
 title: "Nơi lý thuyết dừng lại"
 source: content/A9-lie-algebras/02-sl2-representations/08-sltw-limits.md
-source_hash: "f91335a3"
+source_hash: "a09ba97a"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Hai chứng minh dừng lại ở đây. Trong chứng minh của @prop:sltw-pri
 
 Trở lại trên $\mathbb{C}$, các công thức @eq:sltw-action có nghĩa với mọi $\lambda \in \mathbb{C}$, và dãy các vectơ không nhất thiết dừng lại.
 
-::: proposition prop:sltw-infinite (Các môđun bất khả quy vô hạn chiều)
+::: proposition prop:sltw-infinite (Các môđun bất khả quy vô hạn chiều) {lean="none: a construction of modules of infinite dimension in an explicit basis; Mathlib has no such modules"}
 Cho $\lambda \in \mathbb{C}$, và cho $M$ là không gian vectơ phức với cơ sở $v_0, v_1, v_2, \dots$ Đặt $v_{-1} = 0$ và cho $e$, $h$, $f$ tác động theo @eq:sltw-action. Khi đó $M$ là một môđun trên $\mathfrak{sl}_2$. Nếu $\lambda$ không phải là một số nguyên $\ge 0$, thì $M$ là bất khả quy.
 :::
 

@@ -10,6 +10,9 @@ $$ \sum_{i \in S} \pi(i) \, P(i, j) = \pi(j) \quad \text{for each } j \in S . $$
 In the row form this is $\pi P = \pi$.
 :::
 
+::: lean def:stationary-distribution
+:::
+
 If $X_0$ has the law $\pi$, then $X_1$ has the law $\pi P = \pi$ by @thm:chapman-kolmogorov, and by induction each $X_n$ has the law $\pi$. More is true. By @prop:markov-path, the sequence $X_1, X_2, \dots$ is a chain with the transition matrix $P$ and the initial law $\pi P = \pi$. So it has the same law as $X_0, X_1, \dots$: a chain started from $\pi$ looks the same from each time on. The chain still moves; only its law stays fixed.
 
 Equation @eq:markov-stationary is a balance of flows. Think of $\pi(i)$ as an amount of sand at $i$, and move the fraction $P(i, j)$ of it to $j$ at each step. The sand that arrives at $j$ is $\sum_i \pi(i) P(i, j)$, and the law is stationary when this equals the sand that was there.
@@ -66,6 +69,9 @@ $$ \pi(k) \sum_{n=1}^{N} \mathbb{P}_k(T_k \ge n) = 1 - b_{N-1} . $$
 As $N \to \infty$, the left side tends to $\pi(k) \mathbb{E}_k[T_k]$ by the tail formula. On the right, $b_{N-1} \le \sum_i \pi(i) \mathbb{P}_i(H_k > N - 1)$, which tends to 0 by @lem:markov-geometric-tail. So $\pi(k) \mathbb{E}_k[T_k] = 1$ for each $k$. This fixes $\pi$, so the stationary law is unique, and it is the law of the existence part.
 :::
 
+::: lean thm:stationary-exists-unique
+:::
+
 The formula @eq:markov-kac is Kac's lemma, after Mark Kac, who proved it in 1947 for general stationary processes [@kac1947]. It turns a law into a time: a state with the stationary probability $\pi(k)$ is visited once every $\frac{1}{\pi(k)}$ steps on average. In the weather chain, a rainy day is followed by the next rainy day after $\frac{46}{12} \approx 3.83$ days on average, and a sunny day by the next sunny day after $\frac{46}{21} \approx 2.19$ days.
 
 ## Computing the stationary law
@@ -80,6 +86,9 @@ Input: a transition matrix $P$ on the states $0, \dots, m - 1$, a tolerance $\de
 3. | Compute $\mu' = \mu P$, that is, $\mu'(j) = \sum_i \mu(i) P(i, j)$.
 4. | If $\frac12 \sum_j |\mu'(j) - \mu(j)| < \delta$, return $\mu'$.
 5. | Set $\mu = \mu'$.
+:::
+
+::: lean alg:power-iteration
 :::
 
 The quantity in step 4 is the distance of Section 7 between two laws. The method `PowerIteration` of the Go package is the algorithm, with `Forward` for step 3.

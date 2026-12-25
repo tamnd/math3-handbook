@@ -44,6 +44,9 @@ The vertex count is $n = \lvert S \rvert + \sum_K \lvert K \rvert$, summed over 
 Let $M$ be a matching. If an odd component $K$ is covered by edges of $M$ inside $K$, then $\lvert K \rvert$ is even. So each odd component has a vertex that is free or matched to a vertex outside $K$. That vertex lies in $S$, since no edge joins two components of $G - S$. At most $\lvert S \rvert$ odd components get a partner in $S$, so at least $\operatorname{odd}(G - S) - \lvert S \rvert$ of them contain a free vertex. A matching covers $2\lvert M \rvert$ vertices, so $2\lvert M \rvert \le n - \operatorname{def}_G(S)$ for every $S$.
 :::
 
+::: lean prop:gmat-deficiency-parity
+:::
+
 ::: example
 In @fig:gmat-opening the set $S = \{s, t\}$ gives $\operatorname{odd}(G - S) - \lvert S \rvert = 4 - 2 = 2$. So every matching leaves at least two students free, and $\nu(G) \le 5$. The matching $\{sa, bc, de, tf, hi\}$ has five edges, so $\nu(G) = 5$ and $\operatorname{def}(G) = 2$.
 :::

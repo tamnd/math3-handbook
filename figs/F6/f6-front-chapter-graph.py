@@ -52,7 +52,7 @@ def closed(chapters):
 
 # The reading paths of the front matter: each one must contain the chapters that its chapters use.
 CORE = [1, 2, 4, 5, 6]
-PATHS = {"core": CORE, "A10": CORE + [3, 9], "G13": CORE + [10, 12], "F10": CORE + [7, 8, 10, 12],
+PATHS = {"core": CORE, "A10": CORE + [3, 9, 11, 12], "G13": CORE + [10, 12], "F10": CORE + [7, 8, 10, 12],
          "F14": CORE + [8, 10, 11], "formal": [1, 2, 4, 5, 6, 13], "semester": [1, 2, 3, 4, 5, 6, 7, 9]}
 assert all(closed(p) for p in PATHS.values())
 

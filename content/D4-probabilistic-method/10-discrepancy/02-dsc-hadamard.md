@@ -10,6 +10,9 @@ title: Lower bounds
 Let $n \ge 1$. A **Hadamard matrix** of order $n$ is an $n \times n$ matrix $H$ with entries in $\{-1, 1\}$ such that $H^{\mathsf T} H = n I$.
 :::
 
+::: lean def:dsc-hadamard
+:::
+
 The condition says that two different columns of $H$ agree in exactly half of their entries. The matrix $Q = H/\sqrt{n}$ has $Q^{\mathsf T} Q = I$, so it is an [[orthogonal-matrix|orthogonal matrix]] (@def:orthogonal-matrix). By @prop:orthogonal-matrix, also $H H^{\mathsf T} = n I$, and
 $$ \lVert H x \rVert^2 = n \lVert x \rVert^2 \quad \text{for every } x \in \mathbb{R}^n . $$ {#eq:dsc-hadamard-norm}
 In the words of A1, the [[symmetric-matrix|symmetric matrix]] $H^{\mathsf T} H = n I$ has the single [[eigenvalue|eigenvalue]] $n$, and its [[rayleigh-quotient|Rayleigh quotient]] (@def:rayleigh-quotient) is $n$ at every $x \ne 0$. If we multiply a row of $H$ by $-1$, the products $H^{\mathsf T} H$ do not change. So from each Hadamard matrix we get one whose first column is all ones.
@@ -18,7 +21,7 @@ The Sylvester matrices are $H_1 = (1)$ and, for each order $k$ that is a power o
 $$ H_{2k} = \begin{pmatrix} H_k & H_k \\ H_k & -H_k \end{pmatrix} . $$
 The product $H_{2k}^{\mathsf T} H_{2k}$ has the blocks $2 H_k^{\mathsf T} H_k = 2k I$ on the diagonal and $H_k^{\mathsf T} H_k - H_k^{\mathsf T} H_k = 0$ off it. So $H_{2k}$ is a Hadamard matrix, and its first column is all ones. For $n \ge 2$ the first two columns of a Hadamard matrix agree in exactly $n/2$ places, so $n$ is even. For $n \ge 3$, a count of the rows on which the first three columns agree shows that 4 divides $n$. The Hadamard conjecture says that a Hadamard matrix exists for each multiple of 4, and it is open.
 
-::: theorem thm:dsc-hadamard-lower (Hadamard sets)
+::: theorem thm:dsc-hadamard-lower (Hadamard sets) {lean="none: a linear algebra argument with the Hadamard matrix; the proof is long"}
 Let $H$ be a Hadamard matrix of order $n$ whose first column is all ones, and let $S_i = \{j : H_{ij} = 1\}$ for $i = 1, \dots, n$. Then the system $\mathcal{S} = (S_1, \dots, S_n)$ on $[n]$ has $\operatorname{disc}(\mathcal{S}) \ge \sqrt{n}/2$.
 :::
 
@@ -44,7 +47,7 @@ The Sylvester matrix $H_{16}$, with a shaded cell where $H_{ij} = 1$. The first 
 
 Most systems of $n$ sets have discrepancy of order $\sqrt{n}$ too. The proof needs a bound on the largest probability of a binomial distribution.
 
-::: lemma lem:dsc-central (The largest binomial probability)
+::: lemma lem:dsc-central (The largest binomial probability) {lean="none: Mathlib has no upper bound of the central binomial coefficient by `2^n/√n`; the proof is long"}
 Let $n \ge 1$. Then $\binom{n}{k} 2^{-n} < 1/\sqrt{n}$ for every $k$.
 :::
 
@@ -54,7 +57,7 @@ $$ P_m^2 < \prod_{k=1}^{m} \frac{2k - 1}{2k + 1} = \frac{1}{2m + 1} . $$
 For $n = 2m$ the largest of the numbers $\binom{n}{k} 2^{-n}$ is $P_m < 1/\sqrt{n + 1}$. For $n = 2m + 1$ it is $\binom{2m+1}{m} 2^{-2m-1} = P_m (2m + 1)/(2m + 2)$. This is less than $\sqrt{2m + 1}/(2m + 2) < 1/\sqrt{2m + 1}$.
 :::
 
-::: proposition prop:dsc-random-lower (Random sets)
+::: proposition prop:dsc-random-lower (Random sets) {lean="none: rests on lem:dsc-central and a union bound over colorings"}
 Let $n \ge 64$, and let $S_1, \dots, S_n$ be independent uniform random subsets of $[n]$. Then
 $$ \mathbb{P} \left( \operatorname{disc}(\mathcal{S}) \le \frac{\sqrt{n}}{8} \right) \le \left( \frac{3}{4} \right)^n . $$
 :::

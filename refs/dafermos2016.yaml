@@ -1,0 +1,12 @@
+key: dafermos2016
+type: book
+authors: [Constantine M. Dafermos]
+title: Hyperbolic Conservation Laws in Continuum Physics
+edition: 4
+publisher: Springer
+series: Grundlehren der mathematischen Wissenschaften 325
+year: 2016
+isbn: 978-3-662-49449-3
+doi: 10.1007/978-3-662-49451-6
+open: false
+note: The standard work on the theory. Chapter 6 treats entropy solutions of a scalar law in the mean, and Chapter 11 scalar laws in one space dimension.

@@ -1,0 +1,9 @@
+title: "Sàng lớn"
+budget: 30
+concepts: [large-sieve-inequality, well-spaced-points, hilbert-inequality-generalized, brun-titchmarsh-inequality, multiplicative-large-sieve, dirichlet-polynomial]
+figures: [t3-anls-opening, t3-anls-farey, t3-anls-gallagher, t3-anls-hilbert, t3-anls-sieve, t3-anls-brun-titchmarsh, t3-anls-mean-square, t3-anls-nonresidue, t3-anls-constant]
+sources: [montgomery1978, davenport2000, iwanieckowalski2004, montgomeryvaughan1973, montgomeryvaughan1974]
+source: content/T3-analytic-number-theory/10-large-sieve/chapter.yaml
+source_hash: "19629631"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,12 @@
+key: rothruckenstein2000
+type: article
+authors: [Ron M. Roth, Gitit Ruckenstein]
+title: Efficient decoding of Reed-Solomon codes beyond half the minimum distance
+journal: IEEE Transactions on Information Theory
+volume: 46
+number: 1
+year: 2000
+pages: 246-257
+doi: 10.1109/18.817522
+open: false
+note: Finds the factors y - f(x) of a polynomial in two variables coefficient by coefficient, and speeds up Sudan's algorithm.

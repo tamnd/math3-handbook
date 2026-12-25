@@ -6,7 +6,7 @@ The complete graphs and the odd cycles reach the greedy bound $\chi(G) \le \Delt
 
 ## The statement
 
-::: theorem thm:brooks (Brooks's theorem)
+::: theorem thm:brooks (Brooks's theorem) {lean="none: Brooks's theorem is not in Mathlib; the regular case is a long proof"}
 Let $G$ be a connected graph. If $G$ is neither a complete graph nor a cycle of odd length, then
 $$ \chi(G) \le \Delta(G) . $$ {#eq:col-brooks}
 :::
@@ -15,7 +15,7 @@ $$ \chi(G) \le \Delta(G) . $$ {#eq:col-brooks}
 
 When some vertex has degree less than $\Delta(G)$, a good order for greedy is easy to find: color that vertex last, and color every other vertex while one of its neighbours is still uncolored.
 
-::: proposition prop:col-brooks-nonregular (Brooks for graphs that are not regular)
+::: proposition prop:col-brooks-nonregular (Brooks for graphs that are not regular) {lean="none: needs greedy coloring in the order of decreasing distance to r; the proof is long"}
 Let $G$ be a connected graph with a vertex $r$ of degree less than $\Delta(G)$. Then $\chi(G) \le \Delta(G)$.
 :::
 

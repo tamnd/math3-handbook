@@ -1,7 +1,7 @@
 ---
 title: "Lớp thực và đặc trưng thực"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/05-fsi-real-classes.md
-source_hash: "69ba8367"
+source_hash: "8647a3a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Theo @prop:chor-basic, $\chi(g^{-1}) = \overline{\chi(g)}$, nên một đặc tr
 Một phần tử $g \in G$ là một **phần tử thực** nếu $g$ liên hợp với $g^{-1}$. Một lớp liên hợp là một **lớp thực** nếu nó chứa nghịch đảo của các phần tử của nó.
 :::
 
+::: lean def:fsi-real-class
+:::
+
 Theo @sec:ctab-columns, cột của $g^{-1}$ là liên hợp của cột của $g$, nên một lớp là thực đúng khi cột của nó là thực. Trong $S_n$, mọi lớp đều thực, vì $\sigma$ và $\sigma^{-1}$ có cùng kiểu chu trình. Trong $A_4$, các lớp của $1$ và $(1\ 2)(3\ 4)$ là thực, còn các lớp của $(1\ 2\ 3)$ và $(1\ 3\ 2)$ là nghịch đảo của nhau. Trong $C_7$, chỉ lớp của $1$ là thực (@fig:fsi-real-classes).
 
 ::: figure fig:fsi-real-classes {fig=a8-fsi-real-classes width=0.95}
@@ -22,7 +25,7 @@ Theo @sec:ctab-columns, cột của $g^{-1}$ là liên hợp của cột của $
 
 Trong $A_4$ có hai lớp thực và hai đặc trưng nhận giá trị thực, $1$ và $\psi$. Trong $C_7$ có một lớp thực và một đặc trưng nhận giá trị thực. Đây không phải là ngẫu nhiên.
 
-::: proposition prop:fsi-real-count (Đặc trưng thực và lớp thực)
+::: proposition prop:fsi-real-count (Đặc trưng thực và lớp thực) {lean="none: chứng minh cần bổ đề hoán vị của Brauer về bảng đặc trưng, bổ đề này được để lại cho một lượt sau"}
 Số đặc trưng bất khả quy nhận giá trị thực của $G$ bằng số lớp thực của $G$.
 :::
 
@@ -40,7 +43,7 @@ Phép liên hợp phức trên bảng của $A_4$ hoán đổi các hàng $\chi_
 
 ## Nhóm cấp lẻ
 
-::: corollary cor:fsi-odd-order (Nhóm cấp lẻ)
+::: corollary cor:fsi-odd-order (Nhóm cấp lẻ) {lean="none: chứng minh dựa vào việc đếm các đặc trưng bất khả quy nhận giá trị thực bằng các lớp thực, điều này được để lại cho một lượt sau"}
 Cho $|G|$ lẻ. Khi đó đặc trưng tầm thường là đặc trưng bất khả quy nhận giá trị thực duy nhất của $G$. Mọi đặc trưng bất khả quy khác có kiểu phức.
 :::
 

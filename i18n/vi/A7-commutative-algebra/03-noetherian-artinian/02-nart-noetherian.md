@@ -1,7 +1,7 @@
 ---
 title: "Vành Noether"
 source: content/A7-commutative-algebra/03-noetherian-artinian/02-nart-noetherian.md
-source_hash: "6fe04ee7"
+source_hash: "294a201f"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $A$ là một vành Noether.
 Phần 1 là A4, @prop:noeth-quotient, và phần 2 là @prop:lclz-noetherian. Với phần 3, ánh xạ $A[x_1, \dots, x_n] \to B$ với $x_i \mapsto b_i$ là toàn ánh. Vành đa thức là Noether theo A4, @cor:noeth-polynomials, nên $B$ là Noether theo phần 1. Với phần 4, mọi iđêan của $A \times A'$ đều có dạng $I \times I'$, vì cùng với mỗi phần tử $(a, a')$ của nó, iđêan đó chứa $(1, 0)(a, a') = (a, 0)$. Một xích tăng $I_n \times I'_n$ dừng khi cả hai xích $I_n$ và $I'_n$ đều dừng.
 :::
 
+::: lean prop:nart-stability
+:::
+
 Vậy $\mathbb{Z}[i]$, $k[x, y]/(xy)$, $\mathbb{Z}[\tfrac12]$ và $\mathbb{Z}[x]_{(2, x)}$ là các vành Noether. Một vành con của một vành Noether không nhất thiết là Noether (A4, @pit:noeth-subring).
 
 ## Quy nạp Noether
@@ -29,6 +32,9 @@ Dạng tối đại của điều kiện dây chuyền cho ta một cách chứn
 
 ::: definition def:nart-noetherian-induction (Quy nạp Noether)
 Cho $A$ là một vành và $P$ là một tính chất của các iđêan của $A$. Chứng minh $P$ cho mọi iđêan bằng **quy nạp Noether** là chứng minh một bước: nếu $P$ đúng với mọi iđêan chứa thực sự $I$, thì nó đúng với $I$.
+:::
+
+::: lean def:nart-noetherian-induction
 :::
 
 Bước này bao gồm cả trường hợp $I = A$, khi không có iđêan nào chứa thực sự $I$, nên phải chứng minh trực tiếp $P(A)$. Đây là bản tương tự của quy nạp mạnh trên $\mathbb{N}$, chạy ngược xuống từ iđêan lớn nhất. Người ta thường phát biểu bước này cho các iđêan thực sự, và kiểm tra $P(A)$ bằng tay.
@@ -41,6 +47,9 @@ Cho $A$ là một vành Noether. Nếu bước của @def:nart-noetherian-induct
 Giả sử tập $\Sigma$ các iđêan không có tính chất $P$ khác rỗng. Vì $A$ là Noether, tập $\Sigma$ có một phần tử tối đại $I$. Mọi iđêan chứa thực sự $I$ đều nằm ngoài $\Sigma$, nên có tính chất $P$. Theo bước quy nạp, $I$ có tính chất $P$, mâu thuẫn.
 :::
 
+::: lean prop:nart-noetherian-induction
+:::
+
 Cùng lập luận ấy áp dụng cho các tập đóng của một không gian Noether, với các phần tử tối tiểu. Đó là phần tồn tại trong chứng minh của @thm:prsp-components. @exr:nart-product-primes cho thêm một ứng dụng: trong một vành Noether, mọi iđêan thực sự đều chứa một tích của các iđêan nguyên tố chứa nó.
 
 ## Căn và các lũy thừa của căn
@@ -49,6 +58,9 @@ Trong một vành tổng quát, căn của $I$ có thể khác xa $I$. Trong m�
 
 ::: proposition prop:nart-radical-power (Một lũy thừa của căn)
 Cho $A$ là một vành Noether và $I$ là một iđêan. Khi đó $\operatorname{rad}(I)^N \subseteq I$ với một $N \ge 1$ nào đó. Đặc biệt, căn lũy linh $\operatorname{nil}(A)$ là lũy linh.
+:::
+
+::: lean prop:nart-radical-power
 :::
 
 Chứng minh là @exr:nart-radical-power. Iđêan $\operatorname{rad}(I)$ có hữu hạn phần tử sinh, và mỗi phần tử sinh có một lũy thừa nằm trong $I$. Một lũy thừa đủ cao của iđêan là tổng của các tích, mà trong mỗi tích có một phần tử sinh xuất hiện nhiều lần. Trường hợp $I = 0$ cho khẳng định thứ hai, vì $\operatorname{rad}(0) = \operatorname{nil}(A)$.

@@ -1,7 +1,7 @@
 ---
 title: "Dữ liệu trong Hệ F"
 source: content/F7-type-theory/05-system-f/03-sysf-encodings.md
-source_hash: "224afbee"
+source_hash: "53ac3832"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,8 +13,11 @@ Hệ F không có kiểu cơ sở, vậy mà nó định nghĩa được giá tr
 ::: definition def:sysf-encoding (Các phép mã hóa dữ liệu)
 Các kiểu của giá trị chân lý, số tự nhiên, tích, tổng, danh sách và kiểu rỗng là
 $$ \mathrm{Bool} = \forall X.X \to X \to X, \qquad \mathrm{Nat} = \forall X.(X \to X) \to X \to X, \qquad \bot = \forall X.X, $$
-$$ A \times B = \forall X.(A \to B \to X) \to X, \qquad A + B = \forall X.(A \to X) \to (B \to X) \to X, \qquad \mathrm{List}\,A = \forall X.(A \to X \to X) \to X \to X, $$
+$$ \begin{gathered} A \times B = \forall X.(A \to B \to X) \to X, \qquad A + B = \forall X.(A \to X) \to (B \to X) \to X, \\ \mathrm{List}\,A = \forall X.(A \to X \to X) \to X \to X, \end{gathered} $$
 trong đó $X$ không tự do trong $A$ hay $B$. Các hàm tạo là các hạng thức $\mathrm{true}$, $\mathrm{false}$, các số $\overline{n} = \Lambda X.\lambda f{:}X \to X.\lambda x{:}X.f^n x$, $\mathrm{succ}$, $\mathrm{pair}$, $\mathrm{inl}$, $\mathrm{inr}$, $\mathrm{nil}$ và $\mathrm{cons}$ của thư viện dưới đây. Đây là các **mã hóa phi vị từ** của các kiểu dữ liệu.
+:::
+
+::: lean def:sysf-encoding
 :::
 
 Bộ kiểm tra kiểu định kiểu cho mọi mục của thư viện, và `sysf -defs` in ra các kiểu, chẳng hạn $\mathrm{pair} : \forall A.\forall B.A \to B \to A \times B$ và $\mathrm{map} : \forall A.\forall B.(A \to B) \to \mathrm{List}\,A \to \mathrm{List}\,B$:
@@ -68,6 +71,9 @@ Một hạng thức đóng chuẩn tắc không phải là một biến được
 2. Một hạng thức đóng chuẩn tắc của $\mathrm{Nat}$ là $\Lambda X.\lambda f{:}X \to X.N$ với $f : X \to X \vdash N : X \to X$. Hoặc $N = f$, hoặc $N = \lambda x{:}X.N'$ với $f : X \to X, x : X \vdash N' : X$. Trong trường hợp thứ hai, $N'$ là một biến được áp dụng cho các đối số, và quy nạp theo $N'$, nó là $x$ hoặc $f\,N''$ với một $N''$ như vậy, nên $N' = f^n x$ với một $n$ nào đó.
 :::
 
+::: lean prop:sysf-booleans
+:::
+
 Với định lý Girard của Chương 6, mọi hạng thức đóng có một dạng chuẩn tắc, và với @thm:sysf-church-rosser, dạng này là duy nhất. Vậy mọi hạng thức đóng của $\mathrm{Bool}$ rút gọn về đúng một trong hai $\mathrm{true}$ và $\mathrm{false}$.
 
 ::: proposition prop:sysf-numerals (Số học trên các số)
@@ -83,6 +89,9 @@ Với mọi kiểu $A$, mọi hạng thức đóng $f : A \to A$ và $a : A$, v�
 3. Theo phần 1, $\mathrm{iszero}\,\overline{n} \twoheadrightarrow_\beta (\lambda b{:}\mathrm{Bool}.\mathrm{false})^n\,\mathrm{true}$, hạng thức này là $\mathrm{true}$ khi $n = 0$ và rút gọn về $\mathrm{false}$ trong trường hợp còn lại.
 :::
 
+::: lean prop:sysf-numerals
+:::
+
 Các số của Chương 2 có kiểu $N_A = (A \to A) \to A \to A$ với một $A$ cố định, và @prop:stlc-no-predecessor đã chỉ ra rằng hàm đứng trước không định nghĩa được trên chúng. Trong Hệ F, một số duy nhất được dùng ở mọi kiểu, và một hàm trên $\mathrm{Nat}$ có thể lặp ở một kiểu được dựng từ chính $\mathrm{Nat}$. Hàm đứng trước lặp trên các cặp: từ $(0, 0)$, bước $(a, b) \mapsto (b, b + 1)$ áp dụng $n$ lần cho $(n - 1, n)$ với $n \ge 1$, và thành phần thứ nhất là câu trả lời.
 
 ::: proposition prop:sysf-predecessor (Hàm đứng trước)
@@ -91,6 +100,9 @@ $\mathrm{pred}\,\overline{0} \twoheadrightarrow_\beta \overline{0}$, và $\mathr
 
 ::: proof
 Viết $\langle a, b \rangle$ thay cho $\mathrm{pair}\,[\mathrm{Nat}]\,[\mathrm{Nat}]\,a\,b$, và $\mathrm{snd}$ và $\mathrm{fst}$ thay cho các thể hiện của chúng tại $\mathrm{Nat}$, $\mathrm{Nat}$. Nếu $p \twoheadrightarrow_\beta \langle \overline{a}, \overline{b} \rangle$ thì $\mathrm{step}\,p \twoheadrightarrow_\beta \langle \mathrm{snd}\,p, \mathrm{succ}\,(\mathrm{snd}\,p) \rangle \twoheadrightarrow_\beta \langle \overline{b}, \overline{b + 1} \rangle$ theo @prop:sysf-numerals. Quy nạp theo $k$, $\mathrm{step}^k \langle \overline{0}, \overline{0} \rangle$ rút gọn về $\langle \overline{0}, \overline{0} \rangle$ khi $k = 0$ và về $\langle \overline{k - 1}, \overline{k} \rangle$ khi $k \ge 1$. Bây giờ $\mathrm{pred}\,\overline{n} \twoheadrightarrow_\beta \mathrm{fst}\,(\overline{n}\,[\mathrm{Nat} \times \mathrm{Nat}]\,\mathrm{step}\,\langle \overline{0}, \overline{0} \rangle) \twoheadrightarrow_\beta \mathrm{fst}\,(\mathrm{step}^n \langle \overline{0}, \overline{0} \rangle)$ theo phần 1 của @prop:sysf-numerals, và $\mathrm{fst}$ lấy thành phần thứ nhất.
+:::
+
+::: lean prop:sysf-predecessor
 :::
 
 Lệnh `sysf -norm "pred 3"` rút gọn hạng thức theo thứ tự chuẩn tắc và in ra:

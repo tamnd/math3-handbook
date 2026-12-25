@@ -14,6 +14,9 @@ $$ S_n(\theta) = \ell_n'(\theta) = \sum_{i=1}^n \frac{\partial}{\partial\theta} 
 We write $S(\theta; x) = \frac{\partial}{\partial\theta} \ln f(x; \theta)$ for the score of one observation.
 :::
 
+::: lean def:mle-score
+:::
+
 ::: example ex:mle-poisson-score
 For Poisson counts, $\ln f(x; \lambda) = x \ln\lambda - \lambda - \ln x!$, so $S(\lambda; x) = \frac{x}{\lambda} - 1$ and $S_n(\lambda) = \frac{T}{\lambda} - n$ with $T = \sum_i x_i$. @fig:mle-score draws $S_{20}$ for five simulated samples of size 20 from the law with $\lambda = 3$. Each curve falls, and it crosses 0 at its own mean $\frac{T}{20}$: at 3.35, 2.6, 3.25, 2.8 and 3.3. At the true value $\lambda = 3$ the five scores are scattered around 0.
 :::
@@ -32,6 +35,9 @@ $$ E_\theta S(\theta; X) = \int \frac{\partial}{\partial\theta} f(x; \theta) \, 
 where we exchange the derivative and the integral by the regularity conditions.
 :::
 
+::: lean prop:mle-score-mean-zero
+:::
+
 In the Poisson example, $E_\lambda S(\lambda; X) = \frac{E X}{\lambda} - 1 = 0$. The mean is 0 only at the true value. Under $P_3$ the score at $\lambda = 2.5$ has the mean $\frac{3}{2.5} - 1 = 0.2$ per observation.
 
 ## Fisher information
@@ -40,6 +46,9 @@ In the Poisson example, $E_\lambda S(\lambda; X) = \frac{E X}{\lambda} - 1 = 0$.
 The **Fisher information** of one observation is
 $$ I(\theta) = E_\theta \big[ S(\theta; X)^2 \big] = \operatorname{Var}_\theta S(\theta; X) . $$
 The information of a sample $X_1, \dots, X_n$ is $I_n(\theta) = \operatorname{Var}_\theta S_n(\theta)$.
+:::
+
+::: lean def:mle-fisher-information
 :::
 
 The two forms agree by @prop:mle-score-mean-zero. A large information means that the score varies strongly with the data. Then the slope of $\ell_n$ at $\theta$ is a sensitive signal, and the data separate $\theta$ well from its neighbours. The next theorem gives a second formula, which is often easier to compute and which ties the information to the curvature of $\ell$.
@@ -55,6 +64,9 @@ $$ \frac{\partial^2}{\partial\theta^2} \ln f = \frac{\partial}{\partial\theta} \
 Take the mean under $P_\theta$. The first term has the mean $\int f''(x; \theta) \, dx = \frac{d^2}{d\theta^2} \int f(x; \theta) \, dx = 0$, by the second exchange of derivative and integral. So $E_\theta \frac{\partial^2}{\partial\theta^2} \ln f = -E_\theta S^2 = -I(\theta)$.
 :::
 
+::: lean thm:mle-information-identity
+:::
+
 ::: example ex:mle-information-examples
 For a Bernoulli trial, $\ln f(x; p) = x \ln p + (1 - x) \ln(1 - p)$, whose second derivative is $-\frac{x}{p^2} - \frac{1-x}{(1-p)^2}$. Its mean is $-\frac1p - \frac{1}{1-p}$, so $I(p) = \frac{1}{p(1-p)}$. For the Poisson law, the second derivative is $-\frac{x}{\lambda^2}$, so $I(\lambda) = \frac{1}{\lambda}$. For $\mathcal N(\mu, \sigma^2)$ with $\sigma$ known, the second derivative in $\mu$ is the constant $-\frac{1}{\sigma^2}$, so $I(\mu) = \frac{1}{\sigma^2}$. In each case the information is the inverse of the variance of one observation, a coincidence of these three models that the next section explains.
 :::
@@ -65,6 +77,9 @@ For an i.i.d. sample, $I_n(\theta) = n \, I(\theta)$.
 
 ::: proof
 $S_n(\theta) = \sum_i S(\theta; X_i)$ is a sum of independent terms, so its variance is the sum of the variances, by @thm:variance-of-sum.
+:::
+
+::: lean prop:mle-information-additive
 :::
 
 ## Information and curvature

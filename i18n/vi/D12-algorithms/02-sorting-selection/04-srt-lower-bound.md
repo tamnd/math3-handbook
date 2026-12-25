@@ -1,7 +1,7 @@
 ---
 title: "Cận dưới cho các thuật toán sắp xếp dựa trên so sánh"
 source: content/D12-algorithms/02-sorting-selection/04-srt-lower-bound.md
-source_hash: "09cec677"
+source_hash: "c8e1926f"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Hàm $f(x) = x \log_2 x$ lồi trên $x > 0$, vì $f''(x) = 1/(x \ln 2) > 0$. V�
 Với khẳng định thứ hai, xóa khỏi cây quyết định mỗi lá mà không đầu vào nào tới, rồi xóa mỗi nút trong không có lá nào bên dưới. Độ sâu của các lá còn lại không đổi. Cây mới có đúng $N = n!$ lá, mỗi lá cho một thứ tự của các khóa. Số phép so sánh trung bình là $D(T)/N \ge \log_2 N = \log_2 n!$.
 :::
 
+::: lean thm:srt-average-lower-bound
+:::
+
 @fig:srt-decision-average cho thấy cây của sắp xếp chèn trên ba khóa. Sáu lá của nó có độ sâu trung bình $16/6 \approx 2.67$, và $\log_2 6 \approx 2.58$. Cận $N \log_2 N$ chỉ đạt được khi $N$ là một lũy thừa của 2 và mọi lá có cùng độ sâu.
 
 ::: figure fig:srt-decision-average {fig=d12-srt-decision-average width=0.85}
@@ -52,7 +55,7 @@ Chèn nhị phân, tức là tìm vị trí của mỗi khóa mới bằng tìm 
 
 Trộn hai danh sách đã sắp xếp, mỗi danh sách $n$ khóa, dễ hơn sắp xếp. Phép trộn của D1 (@lem:asy-merge) thực hiện nhiều nhất $2n - 1$ phép so sánh, vì mỗi phép so sánh đưa ra một khóa và khóa cuối không cần phép so sánh nào. Lập luận đếm cho một cận dưới yếu hơn ở đây. Đầu ra được xác định bởi tập các vị trí mà danh sách thứ nhất chiếm trong nó, nên có $\binom{2n}{n}$ đầu ra có thể. Vì $\binom{2n}{n} \le 4^n$, cây quyết định chỉ cần chiều cao $\log_2 \binom{2n}{n} \le 2n$. Cận $\log_2 \binom{2n}{n}$ bằng $2n - O(\log n)$, nhỏ hơn $2n - 1$ một chút. Một lập luận đối thủ lấp khoảng trống này. Thuật toán đặt câu hỏi, và một đối thủ trả lời chúng như đầu vào xấu nhất sẽ trả lời, mà không cố định đầu vào từ trước.
 
-::: proposition prop:srt-merge-lower-bound (Trộn cần 2n − 1 phép so sánh)
+::: proposition prop:srt-merge-lower-bound (Trộn cần 2n − 1 phép so sánh) {lean="none: chứng minh là một lập luận đối thủ trên các phép so sánh của một thuật toán trộn, mà thư viện này chưa có mô hình cho các thuật toán như vậy"}
 Mọi phương pháp so sánh trộn hai danh sách đã sắp xếp $a_1 < \dots < a_n$ và $b_1 < \dots < b_n$ gồm các khóa phân biệt đều thực hiện ít nhất $2n - 1$ phép so sánh trên một đầu vào nào đó.
 :::
 

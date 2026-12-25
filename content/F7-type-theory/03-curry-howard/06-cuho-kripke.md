@@ -12,6 +12,9 @@ Think of a world as a state of knowledge, at a stage of research. At each stage 
 A **Kripke model** $K = (W, \leq, V)$ is a nonempty set $W$ of worlds with a partial order $\leq$ and a map $V$ that gives each world $w$ a set $V(w)$ of variables, such that $w \leq v$ implies $V(w) \subseteq V(v)$. The model is finite if $W$ is finite. If $w \leq v$, we say that $v$ is above $w$.
 :::
 
+::: lean def:cuho-kripke
+:::
+
 ::: definition def:cuho-forcing (Forcing)
 In a Kripke model, the relation $w \Vdash A$, read "$w$ forces $A$", is defined by induction on $A$:
 
@@ -23,6 +26,9 @@ In a Kripke model, the relation $w \Vdash A$, read "$w$ forces $A$", is defined 
 We write $w \nVdash A$ if $w$ does not force $A$, and $w \Vdash \Gamma$ if $w$ forces each formula of $\Gamma$.
 :::
 
+::: lean def:cuho-forcing
+:::
+
 Only clause 4 looks at other worlds. It reads the BHK clause for implication in terms of knowledge: $A \to B$ is established at $w$ when at each later stage at which $A$ is established, $B$ is too. For a negation, $w \Vdash \neg A$ if no world above $w$ forces $A$: $\neg A$ is established when $A$ can never be established. A model with one world is a valuation of F2, and in it forcing is truth.
 
 ::: lemma lem:cuho-persistence (Persistence)
@@ -31,6 +37,9 @@ If $w \Vdash A$ and $w \leq v$, then $v \Vdash A$.
 
 ::: proof
 By induction on $A$. For a variable this is the condition on $V$, and for $\bot$ there is nothing to show. The cases $\wedge$ and $\vee$ follow from the induction hypothesis. If $w \Vdash A \to B$ and $w \leq v$, then each $u \geq v$ is also $\geq w$ by transitivity, so each $u \geq v$ that forces $A$ forces $B$.
+:::
+
+::: lean lem:cuho-persistence
 :::
 
 ## A model that refutes the excluded middle
@@ -51,13 +60,16 @@ If $\Gamma \vdash_{\mathrm{i}} A$, then in every Kripke model every world $w$ wi
 By induction on an intuitionistic derivation of $A$ whose open assumptions are in $\Gamma$, for all $\Gamma$ and $w$ at once. An assumption is in $\Gamma$, so $w$ forces it. The rules for $\wedge$ and ${\vee}\mathrm{I}$ follow from clauses 2 and 3. For ${\to}\mathrm{E}$, $w \Vdash B \to A$ and $w \Vdash B$ give $w \Vdash A$, with $v = w$ in clause 4. For ${\to}\mathrm{I}$, with the conclusion $A = B \to C$, the derivation of $C$ has its open assumptions in $\Gamma \cup \{B\}$; let $v \geq w$ with $v \Vdash B$. By persistence $v \Vdash \Gamma$, so the induction hypothesis at $v$ gives $v \Vdash C$, and so $w \Vdash B \to C$. For ${\vee}\mathrm{E}$, $w \Vdash B \vee C$ gives $w \Vdash B$ or $w \Vdash C$, and the induction hypothesis for the derivation of the matching branch, with $\Gamma \cup \{B\}$ or $\Gamma \cup \{C\}$, gives $w \Vdash A$. For ${\bot}\mathrm{E}$, the premise would give $w \Vdash \bot$, which never holds, so the case does not occur.
 :::
 
+::: lean prop:cuho-kripke-sound
+:::
+
 The rule RAA is not sound for Kripke models: the model above forces $\neg\neg p$ at $w_0$, but not $p$. So the proof breaks at RAA, as it must.
 
 ## The search for a countermodel
 
 The program tries all small models. It takes the orders to be trees with the root $w_0$, which is enough by @exr:cuho-unravel, and it takes $V$ to be given by a set of worlds for each variable, closed upwards.
 
-::: algorithm alg:cuho-kripke (Search for a countermodel)
+::: algorithm alg:cuho-kripke (Search for a countermodel) {lean="none: the algorithm lists all tree models with at most m worlds, and this enumeration is long to write in Lean"}
 Input: a formula $A$ and a number $m$. Output: a Kripke model whose order is a tree with at most $m$ worlds and whose root does not force $A$, with the fewest worlds possible, or the answer that none exists.
 
 1. For $n = 1, 2, \dots, m$:
@@ -179,6 +191,9 @@ w0 {}; w1 > w0 {p q}; w2 > w0 {p r}
 If $\nvdash_{\mathrm{i}} A$, then some finite Kripke model has a world that does not force $A$. The model can be taken to have at most $2^{s}$ worlds, where $s$ is the number of formulas in $\operatorname{Sub}(A)$.
 :::
 
+::: lean thm:cuho-kripke-complete
+:::
+
 The proof builds one model from the formulas of $S = \operatorname{Sub}(A)$. It uses weakening and cut for intuitionistic derivations: if $\Gamma \vdash_{\mathrm{i}} B$ and $\Gamma \subseteq \Delta$ then $\Delta \vdash_{\mathrm{i}} B$, and if $\Gamma \vdash_{\mathrm{i}} B$ and $\Gamma \cup \{B\} \vdash_{\mathrm{i}} C$ then $\Gamma \vdash_{\mathrm{i}} C$. The proofs of @prop:pnd-weakening and @prop:pnd-cut in F2 do not use RAA, so they hold for $\vdash_{\mathrm{i}}$.
 
 Call a set $w \subseteq S$ a *prime theory* of $S$ if it is closed (if $B \in S$ and $w \vdash_{\mathrm{i}} B$, then $B \in w$), consistent ($w \nvdash_{\mathrm{i}} \bot$), and prime (if $B \vee C \in w$, then $B \in w$ or $C \in w$). The *canonical model* of $A$ has the prime theories of $S$ as its worlds, inclusion as its order, and the variables of $w$ as $V(w)$.
@@ -191,6 +206,9 @@ Let $\Delta \subseteq S$ and $C \in S$ with $\Delta \nvdash_{\mathrm{i}} C$. The
 Among the sets $v$ with $\Delta \subseteq v \subseteq S$ and $v \nvdash_{\mathrm{i}} C$, of which $\Delta$ is one, take a largest one, $w$; there is one, since $S$ is finite. It is closed: if $w \vdash_{\mathrm{i}} B$ with $B \in S$ and $B \notin w$, then $w \cup \{B\} \vdash_{\mathrm{i}} C$ since $w$ is largest, and cut gives $w \vdash_{\mathrm{i}} C$, which is false. It is consistent: if $w \vdash_{\mathrm{i}} \bot$, then $w \vdash_{\mathrm{i}} C$ by ${\bot}\mathrm{E}$. It is prime: if $B \vee B' \in w$ with $B \notin w$ and $B' \notin w$, then $w \cup \{B\} \vdash_{\mathrm{i}} C$ and $w \cup \{B'\} \vdash_{\mathrm{i}} C$ since $w$ is largest, and ${\vee}\mathrm{E}$ gives $w \vdash_{\mathrm{i}} C$.
 :::
 
+::: lean lem:cuho-prime
+:::
+
 ::: lemma lem:cuho-truth (Truth lemma)
 In the canonical model of $A$, for each prime theory $w$ and each $B \in S$: $w \Vdash B$ if and only if $B \in w$.
 :::
@@ -199,6 +217,9 @@ In the canonical model of $A$, for each prime theory $w$ and each $B \in S$: $w 
 By induction on $B$. For a variable this is the definition of $V$. For $\bot$: no world forces $\bot$, and $\bot \notin w$ since $w$ is consistent. For $B \wedge C$: since $w$ is closed and $B$ and $C$ are in $S$, the rules ${\wedge}\mathrm{E}$ and ${\wedge}\mathrm{I}$ give that $B \wedge C \in w$ if and only if $B \in w$ and $C \in w$, and the induction hypothesis applies. For $B \vee C$: if $B \vee C \in w$, then $B \in w$ or $C \in w$ since $w$ is prime; if $B \in w$, then $w \vdash_{\mathrm{i}} B \vee C$ by ${\vee}\mathrm{I}$, so $B \vee C \in w$, and the same for $C$.
 
 For $B \to C$, let first $B \to C \in w$, and let $v \supseteq w$ be a prime theory with $v \Vdash B$. Then $B \in v$ by the induction hypothesis, and $B \to C \in v$, so $v \vdash_{\mathrm{i}} C$ by ${\to}\mathrm{E}$ and $C \in v$. By the induction hypothesis, $v \Vdash C$. So $w \Vdash B \to C$. Now let $B \to C \notin w$. Since $w$ is closed, $w \nvdash_{\mathrm{i}} B \to C$, and so $w \cup \{B\} \nvdash_{\mathrm{i}} C$, since otherwise ${\to}\mathrm{I}$ would give $w \vdash_{\mathrm{i}} B \to C$. By @lem:cuho-prime there is a prime theory $v \supseteq w \cup \{B\}$ with $v \nvdash_{\mathrm{i}} C$, so $C \notin v$. By the induction hypothesis $v \Vdash B$ and $v \nVdash C$, and $v \geq w$. So $w \nVdash B \to C$.
+:::
+
+::: lean lem:cuho-truth
 :::
 
 ::: proof

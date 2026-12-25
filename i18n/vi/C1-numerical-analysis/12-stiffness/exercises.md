@@ -54,7 +54,7 @@ Dùng `Radau`, `BDF2`, `Robertson`, `RobertsonJac` từ `examples/C1/stiff/` và
 :::
 
 ::: exercise exr:stf-explicit-bound {level=3}
-@thm:stf-explicit-not-a-stable nói rằng miền của một phương pháp Runge-Kutta hiện là bị chặn. Hãy định lượng điều này: nếu một phương pháp hiện $s$ nấc với bậc ít nhất 1 ổn định trên khoảng thực $[-\beta, 0]$ thì $\beta \le 2 s^{2}$. Chứng tỏ rằng $R(z) = T_s(1 + z/s^{2})$ đạt chặn này, với $T_s$ là đa thức Chebyshev.
+@thm:stf-explicit-not-a-stable nói rằng miền của một phương pháp Runge-Kutta hiện là bị chặn. Hãy định lượng điều này: nếu một phương pháp hiện $s$ nấc với bậc ít nhất 1 ổn định trên khoảng thực $[-\beta, 0]$ thì $\beta \le 2 s^{2}$. Chứng tỏ rằng $R(z) = T_s(1 + z/s^{2})$ đạt cận này, với $T_s$ là đa thức Chebyshev.
 :::
 
 ::: exercise exr:stf-pade {level=3}

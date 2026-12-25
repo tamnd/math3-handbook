@@ -10,9 +10,12 @@ A **planarity test** is an algorithm that decides whether a graph is planar. A g
 Let $H$ be a subgraph of $G$. A **fragment** of $G$ with respect to $H$ is of one of two kinds. It is either an edge of $G$ that is not in $H$ but has both ends in $H$, or a component $D$ of $G - V(H)$ together with the edges from $D$ to $H$ and their ends. The vertices of a fragment that lie in $H$ are its **attachments**. If $H$ is drawn, a face of $H$ is [admissible]{.idx} for a fragment when all attachments of the fragment lie on the boundary of the face.
 :::
 
+::: lean def:kur-fragment
+:::
+
 Each edge of $G$ outside $H$ lies in exactly one fragment. In a drawing of $G$ that extends the drawing of $H$, a fragment $B$ meets $H$ only at its attachments, so $B$ lies in one face of $H$, and this face is admissible for $B$. Two fragments in the same face must not get in each other's way. Let $C$ be a cycle. Two fragments with respect to $C$ [overlap]{.idx} if they have three common attachments, or if they have alternating attachments. The second case means attachments $a_1, b_1$ of the first and $a_2, b_2$ of the second, four different vertices, in the order $a_1, a_2, b_1, b_2$ around $C$.
 
-::: proposition prop:kur-fragments-conflict (Overlapping fragments)
+::: proposition prop:kur-fragments-conflict (Overlapping fragments) {lean="none: needs plane drawings and the Jordan curve theorem"}
 Let $C$ be a cycle in a plane graph. Two fragments with respect to $C$ that both lie inside $C$ do not overlap.
 :::
 
@@ -80,7 +83,7 @@ for len(edgeH) < m {
 }
 ```
 
-::: theorem thm:kur-dmp (Correctness of the test)
+::: theorem thm:kur-dmp (Correctness of the test) {lean="none: a statement about a planarity test algorithm"}
 @alg:kur-dmp stops after fewer than $m$ rounds of the loop. It outputs a drawing of $G$ if $G$ is planar, and "not planar" otherwise.
 :::
 
@@ -98,7 +101,7 @@ A graph is planar if and only if each of its blocks is planar. Indeed, two drawi
 
 A drawing given by its faces is easy to check: trace the faces and test Euler's formula, as in @def:kur-rotation-system. The answer "not planar" also needs a proof, and Kuratowski's theorem says that one always exists.
 
-::: corollary cor:kur-certificate (Kuratowski subgraphs can be found)
+::: corollary cor:kur-certificate (Kuratowski subgraphs can be found) {lean="none: rests on Kuratowski's theorem"}
 Let $G$ be a graph that is not planar. Remove the edges of $G$ one at a time, and put each edge back at once if the rest is planar. The edges that remain form a Kuratowski subgraph of $G$.
 :::
 

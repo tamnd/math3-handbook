@@ -40,13 +40,16 @@ The first type says that $\Omega$ lies in each inductive class. Let $p$ be a cla
 For $\ell_2$, let $h_0$ be a proof that $\Omega$ lies in each inductive class. First, $\Delta$ is inductive. Let $x : U$ and $h_2 : \sigma\,x\,\Delta$, and let $h_3 : \Pi p{:}\mathcal{P}U.\,\sigma\,x\,p \to p\,(\tau\,(\sigma\,x))$; we derive $\bot$, which proves $\Delta\,x$. The term $h_3\,\Delta\,h_2$ proves $\Delta\,(\tau\,(\sigma\,x))$, a negation, so it needs a proof that $\sigma\,(\tau\,(\sigma\,x))\,p$ implies $p\,(\tau\,(\sigma\,(\tau\,(\sigma\,x))))$ for every $p$. By @eq:univ-sigma-tau the hypothesis is $\sigma\,x\,p'$, and $h_3\,p'$ sends it to $p'\,(\tau\,(\sigma\,x))$, which is the conclusion. So $h_0\,\Delta\,(\dots)$ proves $\Delta\,\Omega$, that is $\neg\,\Pi p.\,\sigma\,\Omega\,p \to p\,(\tau\,(\sigma\,\Omega))$. Last, for each $p$ a proof of $\sigma\,\Omega\,p$ says that $p'$ is inductive, by @eq:univ-sigma-tau, and $h_0\,p'$ turns it into $p'\,\Omega = p\,(\tau\,(\sigma\,\Omega))$. This is the argument that $\Delta\,\Omega$ refutes, and $\ell_2$ is typed. Each step uses only the rules of λU⁻ and conversion by β.
 :::
 
+::: lean thm:univ-hurkens
+:::
+
 In the reading above, $\Omega$ is well founded, since it lies in each inductive class, and the proof of $\ell_2$ shows that $\tau\,(\sigma\,\Omega)$ is a predecessor of $\Omega$, while $\Delta\,\Omega$ says that it is not. It is the order of all well-founded orders, which is well founded and smaller than itself, as in the paradox of Burali-Forti (@thm:wo-burali-forti). @fig:univ-hurkens draws the chain of terms.
 
 ::: figure fig:univ-hurkens {fig=f7-univ-hurkens width=1.0}
 The steps of Hurkens's paradox as a chain of terms. From the left: the universe $U$ and the maps $\tau$ and $\sigma$, the equation $\sigma\,(\tau\,t)\,p = t\,(\lambda y.\,p\,(\tau\,(\sigma\,y)))$, then the point $\Omega$ and the class $\Delta$. Two boxes below give $\ell_1$, "$\Omega$ lies in every inductive class", and $\ell_2$, "this is false"; both use the equation, drawn as dashed arrows. The chain ends in $\ell_2\,\ell_1 : \bot$.
 :::
 
-::: theorem thm:univ-girard (Girard)
+::: theorem thm:univ-girard (Girard) {lean="none: the closed term of the paradox in a pure type system and the proof of its type are long"}
 Let a pure type system have a sort $s$ with the axiom $s : s$ and the rule $(s, s)$. Then the type $\Pi q{:}s.\,q$ has a closed term, so in every context each type $A : s$ has a term. In λ* this term has no normal form.
 :::
 
@@ -60,7 +63,7 @@ Suppose that the term had a normal form $n$ in λ*. By subject reduction (@thm:d
 
 The checker of Chapter 7, `examples/F7/dept`, takes the sorts, axioms and rules of a system as data (@alg:dept-pts). With one sort `*` and the axiom `* : *` it is λ*, and with three sorts it is λU⁻. `univ` writes out the definitions of @eq:univ-hurkens-defs, types the result, and reduces it in normal order with a limit on the steps.
 
-::: algorithm alg:univ-hurkens (Hurkens's term with Type : Type)
+::: algorithm alg:univ-hurkens (Hurkens's term with Type : Type) {lean="none: the algorithm runs the reduction of the term of Hurkens, which is not written as a term in Lean"}
 Input: a limit $N$ on the steps and a step $K$ for the trace. Output: the types of the term, the size of the term every $K$ steps, and how the run ended.
 
 1. Expand the definitions into one closed term $P$.

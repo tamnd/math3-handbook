@@ -1,7 +1,7 @@
 ---
 title: "Đường đi ngắn nhất và cung âm"
 source: content/D12-algorithms/06-graph-algorithms/05-gra-bellman-ford.md
-source_hash: "92cf1a7a"
+source_hash: "ba55f81a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bây giờ mỗi cung $(u, v)$ có một trọng số $w(u, v)$, một số th�
 
 ::: definition def:gra-shortest-weight (Trọng số đường đi ngắn nhất)
 Trong một đồ thị có hướng có trọng số, **trọng số đường đi ngắn nhất** $\delta(u, v)$ là cận dưới đúng của các trọng số của các hành trình từ $u$ tới $v$. Nó bằng $\infty$ nếu $v$ không tới được từ $u$, và bằng $-\infty$ nếu có các hành trình có trọng số nhỏ tùy ý. Một **chu trình âm** là một chu trình có trọng số âm. Một hành trình từ $u$ tới $v$ có trọng số $\delta(u, v)$ là một đường đi ngắn nhất.
+:::
+
+::: lean def:gra-shortest-weight
 :::
 
 Một hành trình đi qua một đỉnh của một chu trình âm có thể đi vòng quanh chu trình đó $k$ lần, và trọng số của nó tiến tới $-\infty$ khi $k$ tăng. Vậy $\delta(u, v) = -\infty$ khi một hành trình từ $u$ tới $v$ gặp một chu trình âm. Ngược lại, $\delta(u, v)$ là trọng số của một đường đi. Một hành trình lặp lại một đỉnh chứa một hành trình đóng, và hành trình đóng này tách thành các chu trình. Các chu trình này gặp hành trình, nên trọng số của chúng ít nhất là 0, và việc cắt bỏ hành trình đóng không làm tăng trọng số. Có hữu hạn đường đi, nên trọng số nhỏ nhất đạt được. Nói riêng, một đường đi ngắn nhất có nhiều nhất $n - 1$ cung.
@@ -22,6 +25,9 @@ Các thuật toán cho một nguồn $s$ giữ một ước lượng $D(v)$ củ
 
 ::: definition def:gra-relax (Phép nới lỏng)
 **Phép nới lỏng** cung $(u, v)$ là bước: nếu $D(u) + w(u, v) < D(v)$, đặt $D(v) = D(u) + w(u, v)$ và $P(v) = u$.
+:::
+
+::: lean def:gra-relax
 :::
 
 D1 nới lỏng các cạnh theo cùng cách trong thuật toán Dijkstra (@alg:dijkstra, dòng 5). Các thuật toán chỉ khác nhau ở thứ tự của các phép nới lỏng.
@@ -37,6 +43,9 @@ Bắt đầu với các ước lượng ở trên và nới lỏng các cung the
 Với khẳng định thứ nhất, dùng quy nạp theo số phép nới lỏng. Lúc bắt đầu, $D(s) = 0$ là trọng số của hành trình độ dài 0. Một phép nới lỏng đặt $D(v) = D(u) + w(u, v)$, trọng số của một hành trình tới $u$ tiếp theo bởi cung $(u, v)$. Một ước lượng chỉ giảm xuống, và nó không bao giờ xuống dưới $\delta(s, v)$, nên nó giữ nguyên ở $\delta(s, v)$ một khi đã tới đó.
 
 Với khẳng định thứ hai, không có chu trình âm nào tới được, nên $\delta(s, s) = 0 = D(s)$, và $D(s)$ giữ nguyên bằng 0. Sau phép nới lỏng của $(v_{i-1}, v_i)$, ta có $D(v_i) \le D(v_{i-1}) + w(v_{i-1}, v_i)$. Theo quy nạp theo $i$, tại thời điểm đó $D(v_{i-1}) = \delta(s, v_{i-1})$, và phần của đường đi tới $v_i$ là một đường đi ngắn nhất. Vậy $D(v_i) \le \delta(s, v_i)$, và khẳng định thứ nhất cho dấu bằng, và dấu bằng này được giữ nguyên.
+:::
+
+::: lean prop:gra-relaxation
 :::
 
 Thuật toán Dijkstra chạy được trên các đồ thị có hướng với $w \ge 0$. Chứng minh của @thm:dijkstra-correct đúng nguyên văn khi thay các cạnh bằng các cung. Với một cung âm, nó thất bại.
@@ -89,7 +98,7 @@ func (g *Digraph) BellmanFord(s int) (dist, parent []int, ok bool) {
 }
 ```
 
-::: theorem thm:gra-bellman-ford (Thuật toán Bellman-Ford là đúng)
+::: theorem thm:gra-bellman-ford (Thuật toán Bellman-Ford là đúng) {lean="none: thư viện này có phép nới lỏng, nhưng không có các lượt của thuật toán Bellman-Ford"}
 Cho $G$ có $n$ đỉnh, $m$ cung và các trọng số, và cho $s$ là một đỉnh. Nếu không có chu trình âm nào tới được từ $s$, thì @alg:gra-bellman-ford trả về $D(v) = \delta(s, v)$ với mọi đỉnh $v$, và các cha cho các đường đi ngắn nhất. Nếu có một chu trình âm tới được từ $s$, thuật toán báo nó. Thuật toán mất $O(n(n + m))$ bước.
 :::
 

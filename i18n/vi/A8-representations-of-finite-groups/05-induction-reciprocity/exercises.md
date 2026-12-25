@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/exercises.md
-source_hash: "eafd9319"
+source_hash: "ce4b0f23"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Cho $W$ là một biểu diễn của $H$ và $V$ là một biểu diễn của 
 :::
 
 ::: exercise exr:indr-rank-reciprocity {level=2}
-Cho $G$ tác động bắc cầu lên $X$ và lên $Y$, với các đặc trưng hoán vị $\pi_X$ và $\pi_Y$, và cho $H$ giữ cố định một điểm của $X$. Chứng minh rằng $\langle \pi_X, \pi_Y \rangle$ là số quỹ đạo của $G$ trên $X \times Y$, và cũng là số quỹ đạo của $H$ trên $Y$. Tính nó cho $S_4$ trên các điểm và trên các cạnh.
+Cho $G$ tác động bắc cầu lên $X$ và lên $Y$, với các đặc trưng hoán vị $\pi_X$ và $\pi_Y$, và cho $H$ là nhóm con ổn định của một điểm của $X$. Chứng minh rằng $\langle \pi_X, \pi_Y \rangle$ là số quỹ đạo của $G$ trên $X \times Y$, và cũng là số quỹ đạo của $H$ trên $Y$. Tính nó cho $S_4$ trên các điểm và trên các cạnh.
 :::
 
 ::: exercise exr:indr-dihedral {level=2}
@@ -62,6 +62,9 @@ example {k G V W : Type*} [Field k] [Group G] [AddCommGroup V] [Module k V]
     (ρ.tprod σ).character g = ρ.character g * σ.character g := by
   sorry
 ```
+:::
+
+::: lean exr:indr-lean-char-tensor
 :::
 
 ::: exercise exr:indr-doubly-transitive-commutant {level=3}

@@ -1,0 +1,12 @@
+key: rademacher1919
+type: article
+authors: [Hans Rademacher]
+title: Über partielle und totale Differenzierbarkeit von Funktionen mehrerer Variabeln und über die Transformation der Doppelintegrale
+journal: Mathematische Annalen
+volume: 79
+number: 4
+year: 1919
+pages: 340-359
+doi: 10.1007/BF01498415
+open: false
+note: In German. Proves that a Lipschitz function of several variables is differentiable almost everywhere.

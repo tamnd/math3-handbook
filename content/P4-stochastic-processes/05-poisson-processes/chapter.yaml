@@ -1,0 +1,5 @@
+title: Poisson processes
+budget: 29
+concepts: [point-process, intensity-measure, poisson-point-process, poisson-mapping-theorem, marking-theorem, campbell-theorem, nonhomogeneous-poisson-process, compound-poisson-process, levy-process]
+figures: [p4-ppp-opening, p4-ppp-map, p4-ppp-earthquakes, p4-ppp-plane, p4-ppp-mapping, p4-ppp-thinning, p4-ppp-marks, p4-ppp-shot-noise, p4-ppp-coal, p4-ppp-compound]
+sources: [clarke1946, usgs2026, jarrett1979, canty2025, lundberg1903, bortkiewicz1898, erlang1909, levy1937, kingman1993, lastpenrose2017, applebaum2009, mathlib2026]

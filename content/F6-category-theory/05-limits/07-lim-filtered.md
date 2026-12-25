@@ -18,6 +18,9 @@ A category $J$ is a **filtered category** when the following three conditions ho
 A **filtered colimit** is a colimit of a diagram $D \colon J \to \mathcal{C}$ with $J$ small and filtered.
 :::
 
+::: lean def:lim-filtered
+:::
+
 Three kinds of categories are filtered.
 
 1. A directed set, as a preorder. Condition 3 holds with $w = 1_j$, since a preorder has at most one morphism $i \to j$. The chain $\mathbb{N}$ is an example.
@@ -39,6 +42,9 @@ By condition 2 again, all $j_e$ have morphisms $b_e \colon j_e \to j_1$ to one o
 $$ w \circ a_{k'} \circ F(e) = c \circ b_e \circ w_e \circ a_{k'} \circ F(e) = c \circ b_e \circ w_e \circ a_k = w \circ a_k . $$
 :::
 
+::: lean lem:lim-finite-cocone
+:::
+
 ## Filtered colimits of sets
 
 In the colimit of @prop:lim-set, the relation $\sim$ is generated, and two elements can be equal through a long chain of steps. For a filtered shape, one step is enough.
@@ -55,6 +61,9 @@ so $(i, x) \approx (l, z)$.
 The relation $\approx$ contains the generating pairs of $\sim$: for $u \colon i \to j$, take $u$ and $1_j$. If $(i, x) \approx (j, y)$ by $u$ and $v$, then $(i, x) \sim (k, D(u)(x)) = (k, D(v)(y)) \sim (j, y)$. So $\approx$ is the smallest equivalence relation that contains the generating pairs, which is $\sim$.
 
 For the last claim, let $s_i(x) = s_i(x')$, by $u, v \colon i \to k$ with $D(u)(x) = D(v)(x')$. Condition 3 gives $c$ with $c \circ u = c \circ v$, and $w = c \circ u$ works. The converse is clear from the definition of $\approx$.
+:::
+
+::: lean prop:lim-filtered-set
 :::
 
 @fig:lim-filtered draws the first rows of a chain of groups whose union is $\mathbb{Q}$.
@@ -86,6 +95,9 @@ $$ D(j^\ast, e)(z_k) = D(b, k')(D(j, e)(y_k)) = D(b, k')(y_{k'}) = z_{k'} , $$
 and $z = (z_k)$ is a compatible family of $D(j^\ast, -)$. Its image is $\varphi([j^\ast, z]) = ([j^\ast, z_k])_k = (c_k)$.
 
 *Injective.* Let $[j, x]$ and $[j', x']$ have the same image. By condition 2 we can move both to one object, so let $j = j'$. For each object $k$, $[j, x_k] = [j, x'_k]$ in $C(k)$, so there is $w_k \colon j \to m_k$ with $D(w_k, k)(x_k) = D(w_k, k)(x'_k)$. By @lem:lim-finite-cocone the finite diagram of the $w_k$ has a cocone, with a morphism $b \colon j \to m$ that factors through each $w_k$. Then $D(b, k)(x_k) = D(b, k)(x'_k)$ for all $k$. So the image of $x$ and the image of $x'$ in $\lim_k D(m, k)$ are equal, and $[j, x] = [j, x']$.
+:::
+
+::: lean thm:lim-filtered-commute
 :::
 
 The two hypotheses are needed. Two examples show this, and a third shows the theorem at work.

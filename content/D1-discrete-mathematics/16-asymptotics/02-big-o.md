@@ -13,6 +13,9 @@ We write $f(n) = O(g(n))$, and say that $f$ is **big O** of $g$, if there are a 
 $$ |f(n)| \le C \, |g(n)| \qquad \text{for all } n \ge n_0 . $$ {#eq:asy-big-o}
 :::
 
+::: lean def:big-o
+:::
+
 @fig:big-o-definition shows the picture. The constant $C$ absorbs the differences between machines, and $n_0$ lets us ignore small inputs.
 
 ::: figure fig:big-o-definition {fig=d1-big-o-definition width=0.9}
@@ -43,9 +46,15 @@ Big O gives an upper bound. Two more symbols give a lower bound and both bounds 
 We write $f(n) = \Omega(g(n))$, and say that $f$ is **big Omega** of $g$, if there are a real number $c > 0$ and a natural number $n_0$ such that $|f(n)| \ge c \, |g(n)|$ for all $n \ge n_0$.
 :::
 
+::: lean def:big-omega
+:::
+
 ::: definition def:big-theta (Big Theta)
 We write $f(n) = \Theta(g(n))$, and say that $f$ is **big Theta** of $g$, if $f(n) = O(g(n))$ and $f(n) = \Omega(g(n))$. So there are $c > 0$, $C > 0$ and $n_0$ with
 $$ c \, |g(n)| \le |f(n)| \le C \, |g(n)| \qquad \text{for all } n \ge n_0 . $$
+:::
+
+::: lean def:big-theta
 :::
 
 So $f(n) = \Omega(g(n))$ exactly when $g(n) = O(f(n))$: take $C = 1/c$. And $f(n) = \Theta(g(n))$ says that $f$ and $g$ have the same growth, up to constant factors. In @ex:asy-quadratic, $T(n) \ge 3n^2$ for all $n$, so $T(n) = \Theta(n^2)$.
@@ -87,6 +96,9 @@ $$ p(n) \ge a_d n^d - A n^{d-1} = n^{d-1} (a_d n - A) \ge \tfrac{a_d}{2} n^d $$
 as soon as $n \ge 2A / a_d$.
 :::
 
+::: lean cor:asy-polynomial
+:::
+
 ## Sums
 
 Loops add up costs, so we often need the growth of a sum.
@@ -98,6 +110,9 @@ $$ \sum_{k=1}^{n} k^d = \Theta(n^{d+1}) . $$
 
 ::: proof
 Each of the $n$ terms is at most $n^d$, so the sum is at most $n^{d+1}$. For the lower bound, keep only the terms with $k \ge n/2$. There are at least $n/2$ of them, and each is at least $(n/2)^d$. So the sum is at least $(n/2)^{d+1} = 2^{-d-1} n^{d+1}$.
+:::
+
+::: lean prop:asy-power-sum
 :::
 
 The trick of the lower bound, to keep the upper half of the terms, works for many sums. The exact values $\sum k = n(n+1)/2$ and $\sum k^2 = n(n+1)(2n+1)/6$ agree with the proposition.

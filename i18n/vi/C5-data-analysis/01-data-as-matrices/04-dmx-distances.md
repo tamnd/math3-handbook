@@ -1,7 +1,7 @@
 ---
 title: "Khoảng cách và độ tương đồng"
 source: content/C5-data-analysis/01-data-as-matrices/04-dmx-distances.md
-source_hash: "ea3fe3ac"
+source_hash: "ea772161"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Phép chuẩn hóa chia mỗi cột cho độ phân tán của nó, nhưng bỏ 
 Cho $S \in \mathbb{R}^{p \times p}$ đối xứng và xác định dương. **Khoảng cách Mahalanobis** của $x, y \in \mathbb{R}^p$ ứng với $S$ là
 $$ d_M(x, y) = \sqrt{(x - y)^{\mathsf T} S^{-1} (x - y)} . $$
 Khi $S$ là ma trận hiệp phương sai mẫu của $X$, ta gọi $d_M$ là khoảng cách Mahalanobis của dữ liệu.
+:::
+
+::: lean def:dmx-mahalanobis
 :::
 
 Nếu $S$ là hiệp phương sai mẫu và ta chỉ giữ lại đường chéo $D_s^2$ của nó, thì $d_M$ là khoảng cách Euclid của dữ liệu chuẩn hóa. Nếu $S = I$, nó là khoảng cách Euclid. Tập các điểm $x$ với $d_M(x, \bar{x}) = r$ là một ellipsoid quanh trung bình, với các trục dọc theo các vectơ riêng của $S$ và các bán trục $r \sqrt{\lambda_k}$. Với dữ liệu từ một [[multivariate-normal-distribution|phân phối chuẩn nhiều chiều]] có hiệp phương sai $S$, các ellipsoid này là các đường mức của hàm mật độ (@prop:sdist-mvn-density).
@@ -53,6 +56,9 @@ $$ (A u)^{\mathsf T} S_Y^{-1} (A u) = u^{\mathsf T} A^{\mathsf T} A^{-\mathsf T}
 Lấy căn bậc hai.
 :::
 
+::: lean thm:dmx-mahalanobis-invariance
+:::
+
 Định lý bao hàm phép đổi đơn vị, khi $A$ là ma trận đường chéo, và cả các phép quay và các phép trộn biến. Khoảng cách Euclid chỉ bất biến dưới các $A$ trực giao, còn khoảng cách của dữ liệu chuẩn hóa chỉ bất biến dưới các $A$ đường chéo và các phép hoán vị.
 
 ## Phép làm trắng
@@ -63,6 +69,9 @@ Một [[cholesky-factorization|phân tích Cholesky]] $S = L L^{\mathsf T}$ bi�
 Cho $X$ có trung bình $\bar{x}$ và ma trận hiệp phương sai mẫu xác định dương $S = L L^{\mathsf T}$, với $L$ tam giác dưới. Đặt $w_i = L^{-1}(x_i - \bar{x})$, và cho $W$ có các hàng $w_i^{\mathsf T}$. Khi đó $W$ có trung bình 0 và hiệp phương sai mẫu $I$, và
 $$ d_M(x_i, x_j) = \lVert w_i - w_j \rVert_2 \quad \text{for all } i, j . $$
 Với mỗi ma trận trực giao $Q$, các hàng $Q w_i$ có cùng hai tính chất đó.
+:::
+
+::: lean prop:dmx-whitening
 :::
 
 Ánh xạ từ $X$ sang $W$ được gọi là **phép làm trắng**, vì kết quả có hiệp phương sai của nhiễu trắng. Chứng minh là một trường hợp của @thm:dmx-mahalanobis-invariance với $A = L^{-1}$, và @exr:dmx-whitening yêu cầu bạn viết nó ra. Với Old Faithful,
@@ -108,6 +117,9 @@ Một số phương pháp chỉ dùng các tích trong hoặc các khoảng các
 Cho $X \in \mathbb{R}^{n \times p}$ có các hàng $x_1^{\mathsf T}, \ldots, x_n^{\mathsf T}$. Ma trận Gram của các hàng là $G = X X^{\mathsf T} \in \mathbb{R}^{n \times n}$, với $g_{ij} = x_i^{\mathsf T} x_j$. Ma trận các bình phương khoảng cách là $D \in \mathbb{R}^{n \times n}$ với $d_{ij} = \lVert x_i - x_j \rVert_2^2$. Tổng quát hơn, một ma trận đối xứng có các phần tử không âm và đường chéo bằng không là một **ma trận bất tương đồng**.
 :::
 
+::: lean def:dmx-gram
+:::
+
 Ma trận Gram nửa xác định dương, vì $v^{\mathsf T} G v = \lVert X^{\mathsf T} v \rVert_2^2 \ge 0$. Một ma trận bất tương đồng có thể đến từ bất cứ đâu: thời gian đi lại giữa các thành phố, hay số bước giữa các thành viên của một câu lạc bộ trong một đồ thị tình bạn. Chương 3 hỏi khi nào một ma trận như vậy chứa các bình phương khoảng cách của những điểm nào đó.
 
 ::: theorem thm:dmx-gram-distance (Khoảng cách từ ma trận Gram)
@@ -117,6 +129,9 @@ $$ D = g \mathbf{1}^{\mathsf T} + \mathbf{1} g^{\mathsf T} - 2 G . $$ {#eq:dmx-g
 
 ::: proof
 Khai triển bình phương: $d_{ij} = (x_i - x_j)^{\mathsf T}(x_i - x_j) = x_i^{\mathsf T} x_i + x_j^{\mathsf T} x_j - 2 x_i^{\mathsf T} x_j = g_i + g_j - 2 g_{ij}$. Ma trận $g \mathbf{1}^{\mathsf T}$ có phần tử $g_i$ ở hàng $i$ và cột $j$, còn $\mathbf{1} g^{\mathsf T}$ có phần tử $g_j$.
+:::
+
+::: lean thm:dmx-gram-distance
 :::
 
 Phương trình có thể đọc theo chiều ngược lại. Đặt $J = I - \frac1n \mathbf{1} \mathbf{1}^{\mathsf T}$, ma trận quy tâm một vectơ. Khi đó $-\frac12 J D J = X_c X_c^{\mathsf T}$, ma trận Gram của các hàng đã quy tâm (@exr:dmx-gram-distance). Vậy các khoảng cách xác định các tích trong của các điểm đã quy tâm, và do đó xác định các điểm sai khác một ánh xạ trực giao (một phép quay hoặc một phép phản xạ) và một phép tịnh tiến.

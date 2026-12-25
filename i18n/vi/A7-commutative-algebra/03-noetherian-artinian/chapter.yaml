@@ -1,9 +1,9 @@
 title: "Vành Noether và vành Artin"
-budget: 26
+budget: 24
 concepts: [noetherian-induction, artinian-structure-theorem, artinian-local-ring]
 figures: [a7-nart-opening, a7-nart-lattice-z12, a7-nart-staircase, a7-nart-cohen, a7-nart-spec-artinian, a7-nart-structure, a7-nart-fat-points, a7-nart-length, a7-nart-map]
 sources: [noether1921, akizuki1935, hopkins1939, levitzki1940, cohen1950, atiyahmacdonald1969, eisenbud1995, matsumura1986, mathlib2026]
 source: content/A7-commutative-algebra/03-noetherian-artinian/chapter.yaml
-source_hash: "9c11b714"
+source_hash: "61bcce58"
 translator: agent
 reviewed_by: ""

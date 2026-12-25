@@ -52,6 +52,9 @@ Let $E$ be the set of points of $U$ with a neighbourhood on which $u = M$. It is
 2. The set $\bar U$ is compact, so $u$ takes its maximum at some point $b$. If $b \in U$, part 1 makes $u$ constant on $U$, and by continuity on $\bar U$. Then the maximum is also taken on $\partial U$, which is not empty since $U$ is bounded. The same holds for the minimum.
 :::
 
+::: lean thm:harm-maximum
+:::
+
 The proof of part 1 shows more: a harmonic function on a region that is constant on a nonempty open subset is constant. N2 proved part 2 by another method (@prop:hder-no-interior-max).
 
 ## The Dirichlet problem
@@ -71,6 +74,9 @@ The Dirichlet problem for a bounded region has at most one solution.
 
 ::: proof
 Let $u_1$ and $u_2$ be solutions. Then $w = u_1 - u_2$ is continuous on $\bar U$, harmonic on $U$ and $0$ on $\partial U$. By @thm:harm-maximum its maximum and its minimum over $\bar U$ are $0$. So $w = 0$.
+:::
+
+::: lean cor:harm-uniqueness
 :::
 
 The corollary also gives stability. If $u_1$ and $u_2$ solve the problem with boundary values $g_1$ and $g_2$, then $|u_1 - u_2| \le \max_{\partial U} |g_1 - g_2|$ on $\bar U$. Small errors in the boundary values give small errors inside.

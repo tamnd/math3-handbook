@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/03-curry-howard/exercises.md
-source_hash: "c24d4a0c"
+source_hash: "09a78864"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Hạng thức thứ hai có các redex. Tìm các đường vòng mà chúng t�
 
 ::: exercise exr:cuho-remove-detour {level=2}
 Cho $M$ là hạng thức
-$$ (\lambda f{:}(p \to p) \vee q \to q \vee (p \to p).f(\operatorname{inl}_q(\lambda y{:}p.y)))(\lambda s{:}(p \to p) \vee q.\operatorname{case} s \operatorname{of} \operatorname{inl} u \Rightarrow \operatorname{inr}_q u \mid \operatorname{inr} v \Rightarrow \operatorname{inl}_{p \to p} v). $$
+$$ \begin{aligned} &(\lambda f{:}(p \to p) \vee q \to q \vee (p \to p).f(\operatorname{inl}_q(\lambda y{:}p.y))) \\ &\quad (\lambda s{:}(p \to p) \vee q.\operatorname{case} s \operatorname{of} \operatorname{inl} u \Rightarrow \operatorname{inr}_q u \mid \operatorname{inr} v \Rightarrow \operatorname{inl}_{p \to p} v). \end{aligned} $$
 
 1. Cho kiểu của $M$, và vẽ phép suy dẫn của nó.
 2. Chuẩn hóa $M$ bằng @alg:cuho-normalize. Cho loại của mỗi đường vòng và phép suy dẫn sau mỗi bước.
@@ -79,6 +79,9 @@ Trong Lean, chứng minh các mệnh đề sau bằng các hạng thức, không
 4. `p → ¬p → q`
 
 Dùng `#print axioms` để kiểm tra rằng không chứng minh nào dùng một tiên đề. Sau đó chứng minh `¬¬p → p` bằng `Classical.byContradiction`, và nói `#print axioms` in ra gì cho nó và tại sao.
+:::
+
+::: lean exr:cuho-lean-terms
 :::
 
 ::: exercise exr:cuho-negative-compute {level=2 compute=true}

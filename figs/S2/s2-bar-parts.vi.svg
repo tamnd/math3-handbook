@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="73.08pt" viewBox="0 0 302.16 73.08">
 <!-- figure s2-bar-parts from figs/S2/s2-bar-parts.py, function parts; fig:bar-parts -->
-<metadata id="m3-figure">{"name": "s2-bar-parts", "source": "figs/S2/s2-bar-parts.py", "function": "parts", "labels": ["fig:bar-parts"], "sha256": "c8cb86700c7cd69c958b8c416d363bb063d5f7bd0df7c415ea816e5af82596cb"}</metadata>
+<metadata id="m3-figure">{"name": "s2-bar-parts", "source": "figs/S2/s2-bar-parts.py", "function": "parts", "labels": ["fig:bar-parts"], "sha256": "5acc731e36084cf03f6a9da78509c144e43fa0273d1fbcdb75d5b15aeee63caf", "alt": "Một đoạn thẳng chia thành hai phần: phần tô màu 236 bên trái, bên dưới ghi Lớp 1, và phần dài hơn 358 bên phải, bên dưới ghi Lớp 2. Một dấu ngoặc ở trên cả đoạn có một dấu chấm hỏi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

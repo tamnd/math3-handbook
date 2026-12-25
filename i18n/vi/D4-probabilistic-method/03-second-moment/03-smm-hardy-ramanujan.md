@@ -1,7 +1,7 @@
 ---
 title: Số ước nguyên tố
 source: content/D4-probabilistic-method/03-second-moment/03-smm-hardy-ramanujan.md
-source_hash: "1c7a56fe"
+source_hash: "af127487"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ trong đó tổng lấy trên các số nguyên tố $p \le x$ và $M \approx 0.
 
 ## Chứng minh của Turán
 
-::: theorem thm:smm-hardy-ramanujan (Hardy và Ramanujan)
+::: theorem thm:smm-hardy-ramanujan (Hardy và Ramanujan) {lean="none: needs Mertens' estimate that the sum of 1/p over the primes p ≤ N is ln ln N + O(1), which is not in Mathlib"}
 Cho $g(N) \to \infty$ khi $N \to \infty$, và cho $n$ có phân phối đều trong $[N]$. Khi đó
 $$ \mathbb{P}\Bigl( \lvert \omega(n) - \ln \ln N \rvert > g(N) \sqrt{\ln \ln N} \Bigr) \to 0 , $$
 và điều tương tự đúng với $\Omega(n)$ thay cho $\omega(n)$.
@@ -54,7 +54,7 @@ G. H. Hardy và S. Ramanujan chứng minh định lý này năm 1917 [@hardyrama
 
 Phân phối của $\omega(n)$ có hình dạng của [[normal-distribution|phân phối chuẩn]], với trung bình và phương sai $\ln \ln N$.
 
-::: proposition prop:smm-erdos-kac (Erdős và Kac)
+::: proposition prop:smm-erdos-kac (Erdős và Kac) {lean="none: a central limit theorem for `ω(n)`, far beyond Mathlib"}
 Cho $n$ có phân phối đều trong $[N]$. Với mọi số thực $x$,
 $$ \mathbb{P}\Bigl( \frac{\omega(n) - \ln \ln N}{\sqrt{\ln \ln N}} \le x \Bigr) \to \Phi(x) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{x} e^{-t^2/2} \, dt \quad \text{khi } N \to \infty . $$
 Điều tương tự đúng với $\Omega(n)$.

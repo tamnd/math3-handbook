@@ -1,7 +1,7 @@
 ---
 title: Hệ tuyến tính phẳng
 source: content/N4-ordinary-differential-equations/02-linear-systems/04-lsys-planar.md
-source_hash: "cd78113e"
+source_hash: "b320d081"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ Tích các trị riêng là $D$ và tổng của chúng là $T$. Nếu $T^2/4 - 
 Mặt phẳng vết-định thức. Bên dưới trục $D = 0$ là các điểm yên ngựa. Bên trên trục, parabol $D = T^2/4$ (tô màu nhấn) tách các điểm nút (bên ngoài) khỏi các điểm tiêu (bên trong), và nửa trục $T = 0$, $D > 0$ mang các tâm. Nửa bên trái ổn định, nửa bên phải không ổn định. Mỗi miền có một chân dung nhỏ.
 :::
 
-Một điểm trong các miền mở của mặt phẳng vẫn ở trong miền của nó khi các phần tử của $A$ thay đổi một chút, vì $T$ và $D$ phụ thuộc liên tục vào các phần tử. Vậy các điểm yên ngựa, các điểm nút có trị riêng phân biệt và các điểm tiêu giữ nguyên loại của chúng dưới các thay đổi nhỏ. Một tâm thì không: một thay đổi nhỏ của $A$ làm $T \ne 0$, và các quỹ đạo đóng mở ra thành các đường xoắn ốc. Các điểm nút hình sao và điểm nút suy biến trên parabol cũng không. Chương 10 trở lại điểm này, vì nó quyết định khi nào một hệ phi tuyến gần một điểm cân bằng trông giống phần tuyến tính của nó.
+Một điểm trong các miền mở của mặt phẳng vẫn ở trong miền của nó khi các phần tử của $A$ thay đổi một chút, vì $T$ và $D$ phụ thuộc liên tục vào các phần tử. Vậy các điểm yên ngựa, các điểm nút có trị riêng phân biệt và các điểm tiêu giữ nguyên loại của chúng dưới các thay đổi nhỏ. Một tâm thì không: một thay đổi nhỏ của $A$ làm $T \ne 0$, và các quỹ đạo đóng mở ra thành các đường xoắn ốc. Các điểm nút hình sao và điểm nút suy biến trên parabol cũng không. Chương 9 trở lại điểm này, vì nó quyết định khi nào một hệ phi tuyến gần một điểm cân bằng trông giống phần tuyến tính của nó.
 
 ## Các trường hợp suy biến
 

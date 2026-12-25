@@ -10,6 +10,9 @@ $$ y' = \lambda y , \qquad y(0) = 1 , \qquad \lambda \in \mathbb{C} , $$ {#eq:st
 with the solution $y(t) = e^{\lambda t}$. It decays when $\operatorname{Re} \lambda < 0$.
 :::
 
+::: lean def:stf-test-equation
+:::
+
 The number $\lambda$ is complex, since real matrices can have complex eigenvalues, such as $\pm i \omega$ for an oscillator. A method applied to @eq:stf-test with the step $h$ depends on $h$ and $\lambda$ only through the product $z = h \lambda$. We want the computed values to decay, or at least to stay bounded, when the exact solution decays.
 
 ## The stability function
@@ -24,8 +27,14 @@ So $R$ is a rational function whose numerator and denominator have degree at mos
 Write $K_i = h k_i$ for the stages of @eq:osm-runge-kutta. On $f(t, y) = \lambda y$ they satisfy $K_i = z (y_0 + \sum_j a_{ij} K_j)$, that is $(I - z A) K = z y_0 \mathbb{1}$. Then $y_1 = y_0 + b^{T} K = (1 + z b^{T} (I - z A)^{-1} \mathbb{1}) \, y_0$. For the second form, the matrix determinant lemma $\det (M + u v^{T}) = \det M \, (1 + v^{T} M^{-1} u)$ with $M = I - z A$, $u = z \mathbb{1}$ and $v = b$ gives the quotient. Each determinant is a polynomial of degree at most $s$ in $z$, since each entry has degree at most 1. For an explicit method $A$ is strictly lower triangular, so $\det (I - z A) = 1$. A method of order $p$ has the local error $O(h^{p + 1})$ on the smooth problem @eq:stf-test with fixed $\lambda$. Since $y(h) = e^{z}$, this gives $R(z) - e^{z} = O(z^{p + 1})$.
 :::
 
+::: lean thm:stf-stability-function
+:::
+
 ::: definition def:stf-stability-function (Stability function)
 The rational function $R$ of @eq:stf-stability-function is the **stability function** of the Runge-Kutta method.
+:::
+
+::: lean def:stf-stability-function
 :::
 
 For explicit Euler, $R(z) = 1 + z$, which is @eq:stf-euler-factor with $z = -50 h$. For implicit Euler, $R(z) = 1/(1 - z)$, and for the trapezoidal method, $R(z) = (1 + z/2)/(1 - z/2)$. For an explicit method with $s$ stages and order $p = s \le 4$, the polynomial $R$ agrees with $e^{z}$ up to $z^{s}$, so it is the Taylor polynomial $1 + z + \dots + z^{s}/s!$. For RK4 this is
@@ -60,6 +69,9 @@ $$ \mathcal{S} = \{ z \in \mathbb{C} : \lvert R(z) \rvert \le 1 \} . $$ {#eq:stf
 For a linear multistep method @eq:lmm-method, $\mathcal{S}$ is the set of $z$ with $\alpha_k - z \beta_k \ne 0$ for which the polynomial $\rho(\zeta) - z \sigma(\zeta)$ satisfies the root condition of @def:lmm-root-condition.
 :::
 
+::: lean def:stf-region
+:::
+
 For $z \in \mathcal{S}$ the values $y_n = R(z)^{n}$ stay bounded. When $\lvert R(z) \rvert > 1$ they grow like $\lvert R(z) \rvert^{n}$, while the exact solution may decay. @sec:stf-multistep-regions explains the multistep case. The figures of this chapter compute $\mathcal{S}$ on a grid: the program evaluates a test at each grid point, and the boundary of the region is drawn as a contour of $\lvert R \rvert = 1$.
 
 ```go file=examples/C1/stiff/stiff.go region=region-grid
@@ -85,7 +97,7 @@ The regions of absolute stability of explicit Euler, Heun's method, RK3, RK4 and
 
 The scalar regions decide the stability of linear systems with a diagonalizable matrix. Here $\kappa(V) = \lVert V \rVert_2 \lVert V^{-1} \rVert_2$ is the [[condition-number|condition number]] of $V$.
 
-::: proposition prop:stf-linear-system (Stability for a linear system)
+::: proposition prop:stf-linear-system (Stability for a linear system) {lean="none: the proof needs the spectral norm of the matrix V and its condition number, and it is long"}
 Let $J = V \Lambda V^{-1}$ with $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_m)$, and apply a Runge-Kutta method with the step $h$ to $y' = J y$. Then
 $$ \lVert y_n \rVert_2 \le \kappa(V) \, \max_i \lvert R(h \lambda_i) \rvert^{n} \, \lVert y_0 \rVert_2 . $$ {#eq:stf-system-bound}
 In particular, if $h \lambda_i \in \mathcal{S}$ for all $i$, then $\lVert y_n \rVert_2 \le \kappa(V) \lVert y_0 \rVert_2$ for all $n$.

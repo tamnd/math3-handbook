@@ -1,7 +1,7 @@
 ---
 title: Số Ramsey của đồ thị hai phía thưa
 source: content/D4-probabilistic-method/06-dependent-random-choice/04-drch-ramsey.md
-source_hash: "956ce03a"
+source_hash: "2cad0e89"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,11 +12,14 @@ D1 Chương 14 định nghĩa [[ramsey-number|số Ramsey]] $R(s, t)$ cho các �
 Cho $H$ là một đồ thị. **Số Ramsey của đồ thị** $H$, ký hiệu $r(H)$, là số nguyên dương nhỏ nhất $N$ sao cho mọi cách tô các cạnh của $K_N$ bằng màu đỏ và màu xanh đều có một bản sao [[monochromatic|đơn sắc]] của $H$. Một bản sao đơn sắc là một [[subgraph|đồ thị con]] của $K_N$, đẳng cấu với $H$, có mọi cạnh cùng một màu.
 :::
 
+::: lean def:drch-graph-ramsey
+:::
+
 Cho $H$ có $k$ đỉnh. Khi đó $H$ là một đồ thị con của $K_k$, nên $r(H) \le R(k, k)$, và $r(H)$ tồn tại theo @thm:ramsey-finite. Ngoài ra $r(H) \ge k$, vì $K_{k-1}$ có quá ít đỉnh. Với đồ thị đầy đủ, $r(K_k) = R(k, k)$, và $R(k, k) > 2^{k/2}$ theo @thm:erdos-lower-bound. Vậy $r(H)$ có thể lớn theo hàm mũ của số đỉnh của $H$.
 
 Với các đồ thị thưa, tình hình khác hẳn. Burr và Erdős [@burrerdos1975] phỏng đoán rằng $r(H) \le c(\Delta) \, n$ với mọi đồ thị $H$ có $n$ đỉnh và bậc lớn nhất $\Delta$, trong đó $c(\Delta)$ chỉ phụ thuộc vào $\Delta$. Chvátal, Rödl, Szemerédi và Trotter đã chứng minh điều này, và một số đồ thị hai phía cần $c(\Delta) \ge 2^{c \Delta}$ với một hằng số $c > 0$ [@foxsudakov2011, Section 6]. Với đồ thị hai phía, lựa chọn ngẫu nhiên phụ thuộc cho một cận có dạng $2^{c \Delta} n$.
 
-::: theorem thm:drch-ramsey-bipartite (Đồ thị hai phía có bậc bị chặn)
+::: theorem thm:drch-ramsey-bipartite (Đồ thị hai phía có bậc bị chặn) {lean="none: rests on dependent random choice for colorings and an embedding; the proof is long"}
 Cho $H$ là một đồ thị hai phía có $n$ đỉnh và bậc lớn nhất $\Delta \ge 1$. Khi đó
 $$ r(H) \le \Delta \, 2^{\Delta + 3} \, n \le 2^{2 \Delta + 3} \, n . $$
 :::
@@ -76,7 +79,7 @@ Bước 1 chọn cùng một tập ngẫu nhiên $A$ như @thm:drch-lemma, nhưn
 Các hình lập phương $Q_3$ và $Q_4$, các từ có trọng số chẵn tô màu nhấn và các từ có trọng số lẻ vẽ bằng mực. (a) $Q_3$ có 8 đỉnh chia thành hai phần 4 đỉnh, và 12 cạnh. (b) $Q_4$ có 16 đỉnh chia thành hai phần 8 đỉnh, và 32 cạnh.
 :::
 
-::: corollary cor:drch-cube (Số Ramsey của các hình lập phương)
+::: corollary cor:drch-cube (Số Ramsey của các hình lập phương) {lean="none: rests on thm:drch-ramsey-bipartite"}
 Với mỗi $d \ge 1$,
 $$ r(Q_d) \le d \, 2^{2d + 3} . $$
 :::
@@ -87,7 +90,7 @@ Hình lập phương $Q_d$ là đồ thị hai phía có $n = 2^d$ đỉnh và b
 
 Với $Q_3$, cận là $3 \cdot 2^9 = 1536$, và với $Q_4$ nó là $4 \cdot 2^{11} = 8192$. Bổ đề cơ bản cho $r(Q_d) \le 2^{3d}$ với $t = 3d/2$ đỉnh ngẫu nhiên [@foxsudakov2011, Theorem 3.4], và đó là @exr:drch-cube-basic.
 
-Số đỉnh của $Q_d$ là $2^d$, nên $r(Q_d) \ge 2^d$. Burr và Erdős phỏng đoán rằng $r(Q_d) \le c \, 2^d$ với một hằng số $c$, và điều này vẫn còn mở. Hệ quả cho $r(Q_d) \le 2^{2d + 3 + \log_2 d}$, nên số mũ khoảng gấp đôi số mũ trong giả thuyết.
+Số đỉnh của $Q_d$ là $2^d$, nên $r(Q_d) \ge 2^d$. Burr và Erdős phỏng đoán rằng $r(Q_d) \le c \, 2^d$ với một hằng số $c$. Một bản thảo của OpenAI, đề ngày 23 tháng 9 năm 2026, tuyên bố một chứng minh [@openai2026z]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Hệ quả cho $r(Q_d) \le 2^{2d + 3 + \log_2 d}$, nên số mũ khoảng gấp đôi số mũ trong giả thuyết.
 
 ::: check chk:drch-ramsey
 1. Vì sao $r(H) \ge \lvert V(H) \rvert$ đúng với mọi đồ thị $H$?

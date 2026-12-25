@@ -1,20 +1,20 @@
 ---
 title: Khử cắt
 source: content/F7-type-theory/04-cut-elimination/04-cutel-hauptsatz.md
-source_hash: "b3d05099"
+source_hash: "e5eace6a"
 translator: agent
 reviewed_by: ""
 ---
 
 Mục này chứng minh Hauptsatz của Gentzen, định lý chính trong bài báo của ông [@gentzen1935]. Chứng minh là một chương trình khử các phép cắt từng cái một, và nó cho thấy cái giá phải trả: một phép suy dẫn có thể tăng theo hàm mũ.
 
-::: theorem thm:cutel-hauptsatz (Hauptsatz, Gentzen)
+::: theorem thm:cutel-hauptsatz (Hauptsatz, Gentzen) {lean="none: chứng minh việc khử phép cắt bằng quy nạp theo công thức cắt và theo độ cao là dài"}
 Nếu một dãy suy diễn suy dẫn được trong LJ + Cut thì nó suy dẫn được trong LJ.
 :::
 
 Định lý này là **khử cắt**. Cốt lõi của nó là một bổ đề về một phép cắt có các tiền đề không chứa phép cắt nào. Ta đo một công thức $D$ bằng số $|D|$ các phép nối của nó, và đo một phép suy dẫn $d$ bằng chiều cao $h(d)$ của nó (@def:cutel-height).
 
-::: lemma lem:cutel-cut (Một phép cắt)
+::: lemma lem:cutel-cut (Một phép cắt) {lean="none: chứng minh khử một phép cắt bằng quy nạp theo công thức cắt và theo độ cao là dài"}
 Nếu $d_1$ suy dẫn $\Gamma \Rightarrow D$ và $d_2$ suy dẫn $\Gamma, D \Rightarrow C$ trong LJ, thì $\Gamma \Rightarrow C$ suy dẫn được trong LJ.
 :::
 
@@ -122,7 +122,7 @@ func elim(d1, d2 *Deriv, steps *int) *Deriv {
 }
 ```
 
-::: algorithm alg:cutel-eliminate (Khử các phép cắt)
+::: algorithm alg:cutel-eliminate (Khử các phép cắt) {lean="none: thuật toán cần việc khử một phép cắt, lem:cutel-cut, mà Lean chưa có"}
 Đầu vào: một phép suy dẫn $d$ trong LJ + Cut. Đầu ra: một phép suy dẫn trong LJ có cùng dãy suy diễn cuối, và một bản ghi cho mỗi phép cắt.
 
 1. Thay phép suy dẫn của mỗi tiền đề của quy tắc cuối của $d$ bằng kết quả của nó qua thuật toán này, sao cho các tiền đề không có phép cắt nào.
@@ -176,7 +176,7 @@ tất cả với các nguyên tử phân biệt. Dãy suy diễn $\Gamma_n \Righ
 $$ \dfrac{L_1 \qquad \dfrac{L_2 \qquad \dfrac{\vdots}{\Gamma_n, q_1, q_2 \Rightarrow q_n}}{\Gamma_n, q_1 \Rightarrow q_n}\ \mathrm{Cut}}{\Gamma_n \Rightarrow q_n}\ \mathrm{Cut} $$
 trong đó $L_i$ suy dẫn $\Gamma_n, q_1, \ldots, q_{i-1} \Rightarrow q_i$ bằng $\mathrm{L}{\vee}$ trên $a_i \vee b_i$, và trong nhánh của $a_i$ bằng $\mathrm{L}{\to}$ trên $q_{i-1} \to a_i \to q_i$ và trên $a_i \to q_i$, trên ba tiên đề; nhánh của $b_i$ cũng vậy. Đỉnh của cột bên phải là tiên đề $\Gamma_n, q_1, \ldots, q_n \Rightarrow q_n$.
 
-::: proposition prop:cutel-growth (Sự tăng trưởng của khử cắt)
+::: proposition prop:cutel-growth (Sự tăng trưởng của khử cắt) {lean="none: phép đếm các quy tắc mà thuật toán tạo ra cần thuật toán khử phép cắt, mà Lean chưa có"}
 Phép suy dẫn $D_n$ có $n$ phép cắt và $12n + 1$ quy tắc. Phép suy dẫn không có phép cắt mà @alg:cutel-eliminate tạo ra từ nó có $10 \cdot 2^n - 9$ quy tắc.
 :::
 
@@ -205,10 +205,10 @@ n  cuts  rules  cut-free  G4ip
 10 10    121    10231     30723
 ```
 
-@fig:cutel-growth vẽ ba cột này. Mệnh đề nói về đầu ra của một thuật toán. Nó không nói rằng mọi phép suy dẫn không có phép cắt của $\Gamma_n \Rightarrow q_n$ đều lớn, và ta không chứng minh điều đó ở đây. Từ $n = 3$ trở đi, các phép suy dẫn mà G4ip tìm được còn lớn hơn nữa, và tỉ số của chúng với cột không có phép cắt tăng theo $n$ (@exr:cutel-growth-g4ip), vì bộ chứng minh tách trường hợp trên các phép tuyển mà không dùng bổ đề. Mỗi phép cắt trong $D_n$ có công thức cắt là một nguyên tử, nên sự tăng trưởng đến từ việc sao chép chứ không phải từ trường hợp chính. Với các công thức cắt phức hợp, và trong logic vị từ, sự tăng trưởng có thể lớn hơn nhiều; [@troelstra2000] đưa ra các chặn.
+@fig:cutel-growth vẽ ba cột này. Mệnh đề nói về đầu ra của một thuật toán. Nó không nói rằng mọi phép suy dẫn không có phép cắt của $\Gamma_n \Rightarrow q_n$ đều lớn, và ta không chứng minh điều đó ở đây. Từ $n = 3$ trở đi, các phép suy dẫn mà G4ip tìm được còn lớn hơn nữa, và tỉ số của chúng với cột không có phép cắt tăng theo $n$ (@exr:cutel-growth-g4ip), vì bộ chứng minh tách trường hợp trên các phép tuyển mà không dùng bổ đề. Mỗi phép cắt trong $D_n$ có công thức cắt là một nguyên tử, nên sự tăng trưởng đến từ việc sao chép chứ không phải từ trường hợp chính. Với các công thức cắt phức hợp, và trong logic vị từ, sự tăng trưởng có thể lớn hơn nhiều; [@troelstra2000] đưa ra các cận.
 
 ::: figure fig:cutel-growth {fig=f7-cutel-growth width=0.8}
-Kích thước của ba phép suy dẫn của $\Gamma_n \Rightarrow q_n$, theo thang logarit, với $n = 0, \ldots, 10$. Đó là phép suy dẫn $D_n$ với $n$ phép cắt ($12n + 1$ quy tắc), phép suy dẫn không có phép cắt được tạo ra từ nó bởi @alg:cutel-eliminate ($10 \cdot 2^n - 9$ quy tắc), và phép suy dẫn mà bộ chứng minh G4ip tìm được. Các giá trị là những giá trị được in ra bởi `seq -growth 10`.
+Kích thước của ba phép suy dẫn của $\Gamma_n \Rightarrow q_n$, theo thang lôgarit, với $n = 0, \ldots, 10$. Đó là phép suy dẫn $D_n$ với $n$ phép cắt ($12n + 1$ quy tắc), phép suy dẫn không có phép cắt được tạo ra từ nó bởi @alg:cutel-eliminate ($10 \cdot 2^n - 9$ quy tắc), và phép suy dẫn mà bộ chứng minh G4ip tìm được. Các giá trị là những giá trị được in ra bởi `seq -growth 10`.
 :::
 
 ::: check chk:cutel-hauptsatz

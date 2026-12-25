@@ -12,6 +12,9 @@ $$ \mathbf{Y} = X\boldsymbol{\beta} + \boldsymbol{\varepsilon} , \qquad \boldsym
 with the unknown parameters $\boldsymbol{\beta} \in \mathbb{R}^p$ and $\sigma^2 > 0$. Equivalently, $\mathbf{Y} \sim \mathcal{N}_n(X\boldsymbol{\beta}, \sigma^2 I_n)$.
 :::
 
+::: lean def:nlm-normal-linear-model
+:::
+
 This is the [[linear-regression-model|linear regression model]] of @def:ols-linear-model with normal errors. The [[design-matrix|design matrix]] $X$ is fixed. When the regressors are random, as in a survey, we work conditionally on their observed values, and all the statements of the chapter hold given $X$.
 
 The model says three things about the errors: they have mean $\mathbf{0}$, the covariance $\sigma^2 I_n$, and a normal law. Only the first two are needed for the theorem of Gauss and Markov in @sec:nlm-gauss-markov. The normal law is needed for the exact laws of @sec:nlm-cochran and @sec:nlm-f-test. @sec:nlm-robustness asks what is left when the third or the second condition fails.
@@ -34,6 +37,9 @@ and the maximum of the log likelihood is $-\frac{n}{2}\big(\ln(2\pi\hat{\sigma}^
 
 ::: proof
 The log likelihood is $\ell(\mathbf{b}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{1}{2s}\lVert \mathbf{y} - X\mathbf{b} \rVert^2$ for $s > 0$. For each fixed $s$, @eq:nlm-split shows that $\ell$ is largest at $\mathbf{b} = \hat{\boldsymbol{\beta}}$, which does not depend on $s$. So we maximize the profile $\ell(\hat{\boldsymbol{\beta}}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{\operatorname{RSS}}{2s}$, as in @def:mle-profile. Its derivative $-\frac{n}{2s} + \frac{\operatorname{RSS}}{2s^2}$ is positive for $s < \frac{\operatorname{RSS}}{n}$ and negative after. So the maximum is at $s = \frac{\operatorname{RSS}}{n}$, and the value there is $-\frac{n}{2}\ln(2\pi\hat{\sigma}^2) - \frac{n}{2}$.
+:::
+
+::: lean prop:nlm-mle
 :::
 
 The estimator of $\boldsymbol{\beta}$ is the same as in Chapter 10: under normal errors, least squares is maximum likelihood. The estimator of $\sigma^2$ is not $s^2 = \frac{\operatorname{RSS}}{n - p}$ but $\hat{\sigma}^2 = \frac{\operatorname{RSS}}{n}$. By @prop:ols-rss-expectation, $E\operatorname{RSS} = (n - p)\sigma^2$, so

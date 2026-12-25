@@ -20,6 +20,9 @@ The fish problem has the shape of every problem in this book. The data are a val
 Let $X$ be a random object with values in a set $\mathcal{X}$, the sample space. A **statistical model** for $X$ is a family $\{P_\theta : \theta \in \Theta\}$ of laws on $\mathcal{X}$. The index $\theta$ is the parameter, and the set $\Theta$ is the parameter space. The model is parametric when $\Theta$ is a subset of $\mathbb{R}^k$ for some $k$. We assume that $X$ has the law $P_\theta$ for one value of $\theta$, the true value, which is not known.
 :::
 
+::: lean def:pest-model
+:::
+
 We write $P_\theta(X \in B)$ for a probability, and $E_\theta$ and $\operatorname{Var}_\theta$ for the mean and the variance, when $X$ has the law $P_\theta$. The subscript reminds us that each of these numbers is a function of $\theta$.
 
 ::: example ex:pest-models-list
@@ -45,6 +48,9 @@ A model can have two parameter values with the same law. Then no amount of data 
 
 ::: definition def:pest-identifiable (Identifiable model)
 A model $\{P_\theta : \theta \in \Theta\}$ is **identifiable** when the map $\theta \mapsto P_\theta$ is one to one: if $\theta \ne \theta'$, then $P_\theta \ne P_{\theta'}$, so some event $B$ has $P_\theta(X \in B) \ne P_{\theta'}(X \in B)$.
+:::
+
+::: lean def:pest-identifiable
 :::
 
 The six models of @ex:pest-models-list are identifiable. For the normal model, the law $\mathcal{N}(\mu, \sigma^2)$ has the mean $\mu$ and the variance $\sigma^2$, so two different pairs give two laws with different moments. For the capture model, the mean $\frac{nM}{N}$ of $K$ changes with $N$.

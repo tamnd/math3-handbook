@@ -17,7 +17,7 @@ Input: a directed graph with lists of out-neighbours.
 6. $\quad$ set $t = t + 1$ and $f(u) = t$, and colour $u$ black
 :::
 
-::: definition def:gra-dfs-times (Discovery and finish times)
+::: definition def:gra-dfs-times (Discovery and finish times) {lean="none: this library has no depth-first search yet"}
 In a run of @alg:gra-dfs-times, the discovery time $d(u)$ and the finish time $f(u)$ are the values set in lines 4 and 6. The interval of $u$ is $[d(u), f(u)]$. The parent links form the search forest, whose roots are the vertices of line 2. A vertex $v$ is a descendant of $u$ if the path of parent links from $v$ goes through $u$, and then $u$ is an ancestor of $v$. Each vertex is its own descendant.
 :::
 
@@ -65,7 +65,7 @@ where $ab$ is the arc $(a, b)$. The lists are in alphabetical order, and the sea
 The intervals $[d(v), f(v)]$ of a depth-first search of the running example, on a time axis from 1 to 16. The interval of each vertex lies inside the interval of its parent, and two intervals either nest or do not meet. The two trees of the search forest have the roots $a$ and $g$.
 :::
 
-::: lemma lem:gra-parenthesis (Parenthesis lemma)
+::: lemma lem:gra-parenthesis (Parenthesis lemma) {lean="none: the statement uses the discovery and finish times of a depth-first search, which this library has not stated yet"}
 In a depth-first search, any two intervals $[d(u), f(u)]$ and $[d(v), f(v)]$ either do not meet or one of them contains the other. The interval of $v$ lies inside the interval of $u$ exactly when $v$ is a descendant of $u$.
 :::
 
@@ -75,7 +75,7 @@ Let $d(u) < d(v)$. If $d(v) < f(u)$, then $v$ was discovered while $u$ was grey,
 
 The name comes from writing "$(u$" at $d(u)$ and "$u)$" at $f(u)$: the result is a well-formed expression of parentheses. The next theorem tells which vertices end up below $u$ by the colours at the time $d(u)$.
 
-::: theorem thm:gra-white-path (White-path theorem)
+::: theorem thm:gra-white-path (White-path theorem) {lean="none: the statement uses the discovery and finish times of a depth-first search, which this library has not stated yet"}
 Consider a depth-first search of a directed graph. The vertex $v$ is a descendant of $u$ exactly when, at the time $d(u)$, there is a path from $u$ to $v$ whose vertices other than $u$ are all white.
 :::
 
@@ -102,7 +102,7 @@ In the running example the tree arcs are $ab, bc, bd, de, ef, gh$, the back arcs
 The search forest of the running example with its two trees. Tree arcs are solid and black. The back arcs $ca$, $fd$ and $hg$ are dashed and in the accent colour, the forward arc $ac$ is dotted, and the cross arc $he$ is grey. Each vertex carries its interval $d/f$.
 :::
 
-::: proposition prop:gra-back-arc (Cycles and back arcs)
+::: proposition prop:gra-back-arc (Cycles and back arcs) {lean="none: the statement uses the back arcs of a depth-first search, which this library has not stated yet"}
 A directed graph has a cycle exactly when a depth-first search of it finds a back arc. This holds for every order of the vertices and of the lists.
 :::
 

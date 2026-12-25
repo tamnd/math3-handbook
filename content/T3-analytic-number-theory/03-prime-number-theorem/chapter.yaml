@@ -1,0 +1,5 @@
+title: The prime number theorem
+budget: 32
+concepts: [logarithmic-integral, newman-tauberian-theorem, mertens-function, selberg-symmetry-formula, wiener-ikehara-theorem]
+figures: [t3-anpt-opening, t3-anpt-ratio, t3-anpt-li, t3-anpt-line, t3-anpt-swing, t3-anpt-contour, t3-anpt-mobius, t3-anpt-selberg, t3-anpt-legendre]
+sources: [newman1980, zagier1997, korevaar1982, montgomeryvaughan2007, ingham1932]

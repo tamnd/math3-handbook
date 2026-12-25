@@ -8,9 +8,12 @@ The diagonal of the sets c.e. in $A$ gives a set harder than $A$.
 The **Turing jump** of a set $A$ is $A' = \{ e : \varphi^A_e(e) \downarrow \}$. Its iterates are $A^{(0)} = A$ and $A^{(n + 1)} = (A^{(n)})'$. In particular $\emptyset^{(n)}$ is the $n$-th jump of the empty set, and $\emptyset'' = \emptyset^{(2)}$.
 :::
 
+::: lean def:ahier-jump
+:::
+
 With the oracle $\emptyset$ every answer is no, so an oracle program acts as an ordinary program.
 
-::: proposition prop:ahier-empty-jump ($\emptyset'$ is $K$)
+::: proposition prop:ahier-empty-jump ($\emptyset'$ is $K$) {lean="none: the proof needs a universal oracle machine, which this library has not stated yet"}
 $\emptyset' \le_1 K$ and $K \le_1 \emptyset'$.
 :::
 
@@ -20,7 +23,7 @@ Given an oracle program $e$, replace each $\mathrm{ask}(r, k)$ by $\mathrm{dec}(
 
 The Go function `Plain` makes this replacement. On the oracle programs $0, \dots, 19999$ and the inputs $0$, $1$ and $2$, the two runs agree for $300$ steps.
 
-::: theorem thm:ahier-jump (Jump theorem)
+::: theorem thm:ahier-jump (Jump theorem) {lean="none: the proof needs a universal oracle machine, which this library has not stated yet"}
 For every set $A$:
 
 1. $A'$ is c.e. in $A$;
@@ -36,7 +39,7 @@ For every set $A$:
 
 Part 3 with $A = \emptyset$ says again that $K$ is $\Sigma_1$-complete, via @prop:ahier-empty-jump.
 
-::: proposition prop:ahier-jump-monotone (The jump is monotone)
+::: proposition prop:ahier-jump-monotone (The jump is monotone) {lean="none: the proof needs a universal oracle machine, which this library has not stated yet"}
 If $A \le_T B$, then $A' \le_1 B'$. So $A \equiv_T B$ implies $A' \equiv_T B'$.
 :::
 

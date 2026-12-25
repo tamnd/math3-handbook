@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="110.57pt" height="113.69pt" viewBox="0 0 110.57 113.69">
 <!-- figure s2-carry-hundred-written from figs/S2/s2-carry-hundred-written.py, function written; fig:carry-hundred-written -->
-<metadata id="m3-figure">{"name": "s2-carry-hundred-written", "source": "figs/S2/s2-carry-hundred-written.py", "function": "written", "labels": ["fig:carry-hundred-written"], "sha256": "bd0bf9c33f3fbd7150fc111df8db17d1c77459cdac89e5954c1c0d15939988dc"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-hundred-written", "source": "figs/S2/s2-carry-hundred-written.py", "function": "written", "labels": ["fig:carry-hundred-written"], "sha256": "2a8faeffc6e098a266e4fce7530cbf39676779306c5245b22ce58abd207d681f", "alt": "254 plus 172 written in columns, with a small carried 1 over the hundreds and the answer 426 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

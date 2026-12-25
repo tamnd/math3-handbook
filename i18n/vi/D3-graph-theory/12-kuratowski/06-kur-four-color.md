@@ -1,7 +1,7 @@
 ---
 title: "Định lý bốn màu"
 source: content/D3-graph-theory/12-kuratowski/06-kur-four-color.md
-source_hash: "1a0702f2"
+source_hash: "2b198e21"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một đỉnh $v$ bậc 3 không thể xuất hiện: tô màu $G - v$ theo các
 
 Các tam giác tách cũng bị loại trừ. Lập luận này là một ví dụ đầu tiên về một phép rút gọn.
 
-::: proposition prop:kur-separating-triangle (Không có tam giác tách)
+::: proposition prop:kur-separating-triangle (Không có tam giác tách) {lean="none: needs the faces of plane triangulations"}
 Trong một phản ví dụ nhỏ nhất $G$, mọi tam giác đều bao một mặt.
 :::
 
@@ -28,7 +28,7 @@ G. D. Birkhoff mở rộng điều này năm 1913 cho các chu trình tách đ�
 
 ## Cấu hình
 
-::: definition def:kur-configuration (Cấu hình khả quy và tập không tránh được)
+::: definition def:kur-configuration (Cấu hình khả quy và tập không tránh được) {lean="none: needs the faces of plane triangulations"}
 Một **cấu hình** trong một tam giác phân phẳng $T$ là một chu trình $R$ của $T$, gọi là vành, cùng với các đỉnh và cạnh bên trong $R$ và bậc trong $T$ của các đỉnh trong này. Một cấu hình là một **cấu hình khả quy** nếu không có phản ví dụ nhỏ nhất nào cho định lý bốn màu chứa nó. Một tập cấu hình là một **tập không tránh được** nếu mọi tam giác phân phẳng có bậc nhỏ nhất 5 chứa một cấu hình trong tập đó.
 :::
 
@@ -40,7 +40,7 @@ Một đỉnh bậc 4 với bốn đỉnh kề của nó làm vành là một c�
 
 Nửa kia dựa trên một phép đếm. Gán cho mỗi đỉnh $v$ của một tam giác phân phẳng [điện tích]{.idx} $\deg(v) - 6$.
 
-::: proposition prop:kur-charge-sum (Tổng điện tích)
+::: proposition prop:kur-charge-sum (Tổng điện tích) {lean="none: needs Euler's formula for plane triangulations"}
 Trong một tam giác phân phẳng với $n$ đỉnh,
 $$ \sum_{v} \bigl(\deg(v) - 6\bigr) = -12 . $$ {#eq:kur-charge}
 :::
@@ -51,7 +51,7 @@ Tổng các bậc là $2m = 2(3n - 6)$ theo @prop:kur-triangulation-edges, nên 
 
 **Phóng điện** chuyển điện tích giữa các đỉnh theo các quy tắc cục bộ cố định, sao cho tổng vẫn là $-12$. Nếu các quy tắc để lại cho mọi đỉnh một điện tích ít nhất 0 trừ khi có mặt một cấu hình của một tập cho trước, thì tập này không tránh được. Đây là ví dụ đơn giản nhất, của P. Wernicke [@wernicke1904].
 
-::: theorem thm:kur-wernicke (Định lý Wernicke)
+::: theorem thm:kur-wernicke (Định lý Wernicke) {lean="none: needs Euler's formula and a discharging argument on plane triangulations"}
 Một tam giác phân phẳng có bậc nhỏ nhất 5 có một cạnh nối một đỉnh bậc 5 với một đỉnh bậc 5 hoặc 6.
 :::
 
@@ -73,7 +73,7 @@ Vậy đỉnh bậc 4, một cạnh giữa hai đỉnh bậc 5, và một cạnh
 
 K. Appel và W. Haken hoàn thành chứng minh năm 1976 [@appel1977]. Họ dùng vài trăm quy tắc phóng điện và một tập không tránh được gồm 1936 cấu hình, và một máy tính kiểm tra tính khả quy của từng cấu hình. N. Robertson, D. Sanders, P. Seymour và R. Thomas đưa ra một chứng minh ngắn hơn trong cùng khung đó [@robertson1997].
 
-::: theorem thm:kur-rsst (Một tập không tránh được gồm các cấu hình khả quy)
+::: theorem thm:kur-rsst (Một tập không tránh được gồm các cấu hình khả quy) {lean="none: a part of the proof of the four color theorem; its computer check is far too large for this library"}
 Có một tập không tránh được gồm 633 cấu hình khả quy, mỗi cấu hình có một vành với nhiều nhất 14 đỉnh. Tập này được tìm với 32 quy tắc phóng điện.
 :::
 

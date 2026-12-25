@@ -1,7 +1,7 @@
 ---
 title: Hạng của một ánh xạ trơn
 source: content/G4-manifolds/03-submersions-immersions/01-sie-rank.md
-source_hash: "eb56c3bd"
+source_hash: "07c7ce62"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Vi phân $dF_p$ của một ánh xạ trơn là một ánh xạ tuyến tính gi
 Cho $F \colon M \to N$ là một ánh xạ trơn giữa các đa tạp, và cho $p \in M$. **Hạng của ánh xạ trơn** $F$ tại $p$ là [[rank-of-map|hạng]] của ánh xạ tuyến tính $dF_p \colon T_pM \to T_{F(p)}N$, ký hiệu là $\operatorname{rank}_p F$. Ánh xạ $F$ có **hạng không đổi** $r$ khi $\operatorname{rank}_p F = r$ tại mọi điểm $p$ của $M$.
 :::
 
+::: lean def:sie-rank
+:::
+
 Theo @prop:tgt-jacobian, ma trận của $dF_p$ trong các vectơ tiếp xúc tọa độ là ma trận Jacobi của một biểu diễn địa phương $\hat{F} = \psi \circ F \circ \varphi^{-1}$ tại $\varphi(p)$. Vậy $\operatorname{rank}_p F$ là hạng của ma trận này, và ta tính nó trong một cặp bản đồ bất kỳ. Một cặp bản đồ khác nhân ma trận này ở cả hai phía với các ma trận Jacobi khả nghịch của các ánh xạ chuyển, và điều đó không làm thay đổi hạng của nó.
 
 Cho $M$ có số chiều $m$ và $N$ có số chiều $n$. Vì $dF_p$ đi từ một không gian có số chiều $m$ vào một không gian có số chiều $n$, hạng của nó không vượt quá $\min(m, n)$. Hai trường hợp hạng lớn nhất có tên riêng.
@@ -22,8 +25,14 @@ Cho $M$ có số chiều $m$ và $N$ có số chiều $n$. Vì $dF_p$ đi từ m
 Một ánh xạ trơn $F \colon M \to N$ là một **phép dìm** khi $dF_p$ là đơn ánh tại mọi điểm $p \in M$, tức là $\operatorname{rank}_p F = \dim M$ với mọi $p$.
 :::
 
+::: lean def:sie-immersion
+:::
+
 ::: definition def:sie-submersion (Phép ngập)
 Một ánh xạ trơn $F \colon M \to N$ là một **phép ngập** khi $dF_p$ là toàn ánh tại mọi điểm $p \in M$, tức là $\operatorname{rank}_p F = \dim N$ với mọi $p$.
+:::
+
+::: lean def:sie-submersion
 :::
 
 Ta cũng nói $F$ là một phép dìm tại $p$, hoặc một phép ngập tại $p$, khi điều kiện đúng tại riêng điểm $p$. Một phép dìm đòi hỏi $m \le n$ và một phép ngập đòi hỏi $m \ge n$. Một ánh xạ vừa là phép dìm vừa là phép ngập là một vi phôi địa phương, theo định lý hàm ngược (@thm:tgt-inverse-function).
@@ -69,7 +78,7 @@ Hai đầu của khoảng chạy vào điểm $\beta(0) = (0, 0)$, vì $\beta(t)
 
 Hạng có thể giảm tại một điểm, như tại bốn điểm của mặt xuyến, nhưng nó không thể giảm ở gần một điểm.
 
-::: proposition prop:sie-rank-semicontinuous (Ở gần, hạng chỉ có thể tăng)
+::: proposition prop:sie-rank-semicontinuous (Ở gần, hạng chỉ có thể tăng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $F \colon M \to N$ trơn và $\operatorname{rank}_p F = r$. Khi đó $p$ có một lân cận $U$ sao cho $\operatorname{rank}_q F \ge r$ với mọi $q \in U$. Nói riêng, nếu $F$ là một phép dìm hoặc một phép ngập tại $p$ thì nó cũng vậy trên một lân cận của $p$.
 :::
 

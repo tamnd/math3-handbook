@@ -63,6 +63,9 @@ Correctness. The invariant is: the items of the queue, from the oldest to the ne
 Cost. Charge 3 for each enqueue and 1 for each dequeue. An enqueue pays 1 for its push and leaves 2 credits on the new item. An item that moves costs one pop from $\mathit{In}$ and one push onto $\mathit{Out}$, paid by its 2 credits. The pop in line 5 is paid by the charge of the dequeue. So the invariant "each item on $\mathit{In}$ holds 2 credits" holds throughout, and the credits never become negative.
 :::
 
+::: lean prop:amz-two-stack-queue
+:::
+
 The test of the package runs $10^5$ random operations on the Go queue and on a Go slice used as a queue. It checks that both give the same items, and that the cost stays below $3m$.
 
 ::: check chk:amz-accounting

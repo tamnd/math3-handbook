@@ -1,0 +1,12 @@
+key: sharp1977
+type: article
+authors: [Rodney Y. Sharp]
+title: The dimension of the tensor product of two field extensions
+journal: Bulletin of the London Mathematical Society
+volume: 9
+number: 1
+year: 1977
+pages: 42-48
+doi: 10.1112/blms/9.1.42
+open: false
+note: Shows that the Krull dimension of the tensor product of two extension fields is the smaller of the two transcendence degrees.

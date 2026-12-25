@@ -1,7 +1,7 @@
 ---
 title: Mở rộng vô hướng
 source: content/A2-advanced-linear-algebra/11-tensor-products/06-tp-extension.md
-source_hash: "e2caa024"
+source_hash: "ad7ae974"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,9 +18,12 @@ Các quy tắc của @prop:tp-map-product cho $z \cdot (z' \cdot t) = (zz') \cdo
 **Phức hóa** của một không gian vectơ thực $V$ là không gian vectơ phức $V_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} V$, với phép nhân với vô hướng phức ở trên. Phức hóa của một ánh xạ tuyến tính thực $T : V \to W$ là $T_{\mathbb{C}} = \mathrm{id}_{\mathbb{C}} \otimes T : V_{\mathbb{C}} \to W_{\mathbb{C}}$.
 :::
 
+::: lean def:tp-complexification
+:::
+
 Ánh xạ $T_{\mathbb{C}}$ là tuyến tính phức: $T_{\mathbb{C}}$ và $m_z \otimes \mathrm{id}$ giao hoán, vì theo @prop:tp-map-product cả hai ánh xạ hợp đều là $m_z \otimes T$.
 
-::: proposition prop:tp-complex-basis (Vectơ và cơ sở của $V_{\mathbb{C}}$)
+::: proposition prop:tp-complex-basis (Vectơ và cơ sở của $V_{\mathbb{C}}$) {lean="none: thư viện này có phức hóa, nhưng không có cơ sở của nó từ một cơ sở thực hay ma trận của ánh xạ phức hóa"}
 Cho $V$ là một không gian vectơ thực.
 
 1. Mọi phần tử của $V_{\mathbb{C}}$ viết được theo đúng một cách dưới dạng $1 \otimes x + i \otimes y$ với $x, y \in V$. Ta viết nó là $x + iy$.
@@ -40,7 +43,7 @@ Không gian $V_{\mathbb{C}}$ có một phép liên hợp, $\overline{x + iy} = x
 
 Một vectơ riêng phức của $T_{\mathbb{C}}$ cho một mặt phẳng thực mà $T$ ánh xạ vào chính nó.
 
-::: proposition prop:tp-real-plane (Mặt phẳng của một trị riêng phức)
+::: proposition prop:tp-real-plane (Mặt phẳng của một trị riêng phức) {lean="none: chứng minh cần phần thực và phần ảo của một vectơ của phức hóa, mà thư viện này chưa phát biểu"}
 Cho $T$ là một toán tử trên một không gian vectơ thực $V$, và cho $\lambda = a + ib$ với $b \ne 0$ là một trị riêng của $T_{\mathbb{C}}$ với vectơ riêng $u = x + iy$. Khi đó $x$ và $y$ độc lập tuyến tính, và
 $$ Tx = ax - by, \qquad Ty = bx + ay. $$ {#eq:tp-real-plane}
 Vậy mặt phẳng $P$ sinh bởi $x$ và $y$ bất biến dưới $T$, và ma trận của $T$ trên $P$ trong cơ sở $x, y$ là $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$.
@@ -50,17 +53,17 @@ Vậy mặt phẳng $P$ sinh bởi $x$ và $y$ bất biến dưới $T$, và ma 
 Theo phần 3 của @prop:tp-complex-basis, $T_{\mathbb{C}} u = Tx + i\,Ty$, và $\lambda u = (ax - by) + i(bx + ay)$. Theo tính duy nhất trong phần 1, các phần thực và các phần ảo bằng nhau, đó là @eq:tp-real-plane. Nếu $x$ và $y$ phụ thuộc thì $u = (s + ir) \cdot (1 \otimes w)$ với một vectơ thực $w \ne 0$, nên $1 \otimes Tw = \lambda \cdot (1 \otimes w)$; phần ảo cho $bw = 0$, điều này sai.
 :::
 
-Đây là nguồn gốc của các mặt phẳng bất biến của @prop:inv-real-invariant. Viết $\lambda = r(\cos\theta + i \sin\theta)$ với $r = |\lambda|$. Ma trận $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ bằng $r$ nhân với ma trận quay góc $-\theta$. Vậy trên mặt phẳng $P$, trong các tọa độ của cơ sở $x, y$, toán tử $T$ quay mỗi vectơ một góc $\theta$ và nhân độ dài của nó với $r$.
+Đây là nguồn gốc của các mặt phẳng bất biến của @prop:inv-real-invariant. Viết $\lambda = r(\cos\theta + i \sin\theta)$ với $r = |\lambda|$. Ma trận $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ bằng $r$ nhân với ma trận quay góc $-\theta$. Vậy trên mặt phẳng $P$, trong các tọa độ của cơ sở $x, y$, toán tử $T$ quay mỗi vectơ một góc $-\theta$ và nhân độ dài của nó với $r$.
 
 Với ma trận $A$ ở đầu mục, $\lambda = 0.75 + 0.5454\,i$ có $r = \sqrt{0.86} \approx 0.927$, nên mọi quỹ đạo $p, Ap, A^2 p, \dots$ xoắn ốc vào phía 0 và quay một góc $\theta \approx 36^\circ$ ở mỗi bước. @fig:tp-spiral cho thấy một quỹ đạo và hai vectơ $x$ và $y$.
 
 ::: figure fig:tp-spiral {fig=a2-tp-spiral width=0.8}
-Quỹ đạo của $p = (1.6, 0.4)$ dưới $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7 \end{bmatrix}$: các chấm là $A^k p$ với $k = 0, \dots, 14$. Các mũi tên đen là phần thực $x$ và phần ảo $y$ của một vectơ riêng của $A$ ứng với $\lambda = 0.75 + 0.5454\,i$. Trong cơ sở $x, y$, ma trận $A$ bằng $0.927$ nhân với một phép quay khoảng $36^\circ$, nên quỹ đạo quay và co lại theo cùng một hệ số ở mỗi bước.
+Quỹ đạo của $p = (1.6, 0.4)$ dưới $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7 \end{bmatrix}$: các chấm là $A^k p$ với $k = 0, \dots, 14$. Các mũi tên đen là phần thực $x$ và phần ảo $y$ của một vectơ riêng của $A$ ứng với $\lambda = 0.75 + 0.5454\,i$. Trong cơ sở $x, y$, ma trận $A$ bằng $0.927$ nhân với một phép quay khoảng $-36^\circ$, nên quỹ đạo quay và co lại theo cùng một hệ số ở mỗi bước.
 :::
 
 ## Các trường khác
 
-Không có gì trong cách xây dựng là riêng cho $\mathbb{R}$ và $\mathbb{C}$. Với một trường $K$ chứa $F$, chẳng hạn $\mathbb{Q} \subset \mathbb{R}$ hoặc $\mathbb{F}_2 \subset \mathbb{F}_4$, không gian $K \otimes_F V$ là một không gian vectơ trên $K$ với $\dim_K (K \otimes_F V) = \dim_F V$, theo cùng chứng minh như @prop:tp-complex-basis với một cơ sở của $K$ trên $F$. Đây là phép mở rộng vô hướng từ $F$ lên $K$.
+Không có gì trong cách xây dựng là riêng cho $\mathbb{R}$ và $\mathbb{C}$. Với một trường $K$ chứa $F$, chẳng hạn $\mathbb{Q} \subset \mathbb{R}$ hoặc $\mathbb{F}_2 \subset \mathbb{F}_4$, không gian $K \otimes_F V$ là một không gian vectơ trên $K$ với $\dim_K (K \otimes_F V) = \dim_F V$. Chứng minh giống như của @prop:tp-complex-basis, với một cơ sở của $K$ trên $F$. Đây là phép mở rộng vô hướng từ $F$ lên $K$.
 
 ::: pitfall pit:tp-base-field (Trường dưới dấu tensor có vai trò)
 Không gian $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ không phải là $\mathbb{C}$. Theo @thm:tp-basis nó có cơ sở thực $1 \otimes 1$, $1 \otimes i$, $i \otimes 1$, $i \otimes i$, nên số chiều thực của nó là 4, và như một không gian phức (theo thừa số bên trái) nó có số chiều 2. Trong $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ bạn không thể chuyển $i$ qua dấu tensor: $i \otimes 1 \ne 1 \otimes i$. @exr:tp-c-tensor-c tìm xem $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ là gì.

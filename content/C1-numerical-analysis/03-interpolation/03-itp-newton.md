@@ -12,6 +12,9 @@ for one number $c$. Newton's form builds $p_n$ from such corrections, and the nu
 Let $x_0, \dots, x_k$ be distinct and $f$ a function defined at them. The **divided difference** $f[x_0, \dots, x_k]$ is the coefficient of $x^{k}$ in the polynomial $p \in \mathcal{P}_k$ that interpolates $f$ at $x_0, \dots, x_k$.
 :::
 
+::: lean def:itp-divided-difference
+:::
+
 So $f[x_0] = f(x_0)$, and $f[x_0, x_1] = (f(x_1) - f(x_0))/(x_1 - x_0)$ is the slope of the chord. The interpolant does not depend on the order of the nodes, so neither does $f[x_0, \dots, x_k]$.
 
 ::: proposition prop:itp-divided-symmetric (Symmetry and recurrence)
@@ -25,9 +28,12 @@ $$ q(x) = \frac{(x - x_0) q_1(x) - (x - x_k) q_0(x)}{x_k - x_0} $$
 is in $\mathcal{P}_k$. It takes the value $f(x_0)$ at $x_0$ and $f(x_k)$ at $x_k$, and at $x_i$ with $0 < i < k$ it gives $\bigl( (x_i - x_0) - (x_i - x_k) \bigr) f(x_i)/(x_k - x_0) = f(x_i)$. So $q$ is the interpolant at $x_0, \dots, x_k$, and its coefficient of $x^k$ is the right side of @eq:itp-divided-rec.
 :::
 
+::: lean prop:itp-divided-symmetric
+:::
+
 ## Newton's form
 
-::: proposition prop:itp-newton (Newton's form)
+::: proposition prop:itp-newton (Newton's form) {lean="none: Mathlib has Lagrange interpolation, but not divided differences"}
 The polynomial $p_n \in \mathcal{P}_n$ that interpolates $f$ at the distinct nodes $x_0, \dots, x_n$ is
 $$ p_n(x) = \sum_{k = 0}^{n} f[x_0, \dots, x_k] \prod_{i = 0}^{k - 1} (x - x_i) . $$ {#eq:itp-newton}
 This expression is the **Newton form** of $p_n$.
@@ -75,7 +81,7 @@ The test of the package checks that this value agrees with the barycentric formu
 
 ## Divided differences and derivatives
 
-::: theorem thm:itp-divided-mean (Divided differences and derivatives)
+::: theorem thm:itp-divided-mean (Divided differences and derivatives) {lean="none: Mathlib has no divided differences, and the proof needs Rolle's theorem n times"}
 Let $f \in C^{n}[a, b]$ and let $x_0, \dots, x_n$ be distinct points of $[a, b]$. Then there is a $\xi$ between the least and the largest node with
 $$ f[x_0, \dots, x_n] = \frac{f^{(n)}(\xi)}{n!} . $$
 :::

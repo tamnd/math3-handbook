@@ -61,7 +61,7 @@ Let $\Sigma_2$ be the surface of genus $2$, the union of two open sets $U$ and $
 
 1. Show that the torus without a point has the Betti numbers $1, 2, 0$. Use Mayer-Vietoris for the torus as the union of the torus without a point and a small disc.
 2. Show that the torus without a closed disc has the same groups as the torus without a point.
-3. Use Mayer-Vietoris for $\Sigma_2 = U \cup V$ to prove $b_1(\Sigma_2) = 4$ and $b_2(\Sigma_2) = 1$. You may use $H^2(\Sigma_2) \ne 0$ (part 2 of @thm:drc-top-cohomology).
+3. Use Mayer-Vietoris for $\Sigma_2 = U \cup V$ to prove $b_1(\Sigma_2) = 4$ and $b_2(\Sigma_2) = 1$. You may use $H^2(\Sigma_2) \ne 0$ (part 1 of @thm:drc-top-cohomology, since $\Sigma_2$ is orientable).
 :::
 
 ::: exercise exr:drc-fixed-points {level=3}
@@ -112,4 +112,7 @@ example (f : ℝ → ℝ) (s : Set ℝ) (hs : IsOpen s) (hc : IsPreconnected s)
     (hx : x ∈ s) (hy : y ∈ s) : f x = f y := by
   sorry
 ```
+:::
+
+::: lean exr:drc-lean
 :::

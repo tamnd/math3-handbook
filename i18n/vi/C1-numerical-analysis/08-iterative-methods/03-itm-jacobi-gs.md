@@ -1,7 +1,7 @@
 ---
 title: Jacobi và Gauss-Seidel
 source: content/C1-numerical-analysis/08-iterative-methods/03-itm-jacobi-gs.md
-source_hash: "98d97f4e"
+source_hash: "412f6d79"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Viết $A = D - L - U$, trong đó $D$ là đường chéo của $A$, $-L$ là p
 Cho $A$ có đường chéo khác không. **Phép lặp Jacobi** là phép lặp của phép tách $M = D$, $N = L + U$:
 $$ x_{k + 1} = D^{-1} \bigl( (L + U) x_k + b \bigr) , \qquad (x_{k + 1})_i = \frac{1}{a_{ii}} \Bigl( b_i - \sum_{j \ne i} a_{ij} (x_k)_j \Bigr) . $$ {#eq:itm-jacobi}
 Ma trận lặp của nó là $G_J = D^{-1}(L + U) = I - D^{-1} A$.
+:::
+
+::: lean def:itm-jacobi
 :::
 
 Mỗi thành phần mới chỉ dùng vectơ cũ, nên mọi thành phần có thể được tính cùng lúc. Với bài toán mẫu, giá trị mới là trung bình của bốn giá trị lân cận cũ cộng với $h^{2} f_{ij}/4$:
@@ -62,6 +65,9 @@ $$ \lVert G_J \rVert_\infty = \max_i \sum_{j \ne i} \frac{\lvert a_{ij} \rvert}{
 theo tính chéo trội ngặt. Khi đó $\lVert e_k \rVert_\infty = \lVert G_J^{k} e_0 \rVert_\infty \le \lVert G_J \rVert_\infty^{k} \lVert e_0 \rVert_\infty$.
 :::
 
+::: lean thm:itm-jacobi-dominant
+:::
+
 ::: pitfall pit:itm-weak-dominance
 Bài toán mẫu không chéo trội ngặt. Tại một điểm có bốn điểm lân cận bên trong, $\lvert a_{ii} \rvert = 4/h^{2}$ bằng tổng của các phần tử còn lại, và định lý chỉ cho $\lVert G_J \rVert_\infty = 1$. Phép lặp Jacobi có hội tụ trên bài toán mẫu, nhưng ta cần các trị riêng để thấy điều đó. Nói chung, tính xác định dương cũng không giúp được: phép lặp Jacobi có thể phân kỳ với một ma trận đối xứng xác định dương (@exr:itm-jacobi-spd-diverges).
 :::
@@ -76,13 +82,16 @@ $$ (x_{k + 1})_i = \frac{1}{a_{ii}} \Bigl( b_i - \sum_{j < i} a_{ij} (x_{k + 1})
 Ma trận lặp của nó là $G_{GS} = (D - L)^{-1} U$.
 :::
 
+::: lean def:itm-gauss-seidel
+:::
+
 Dưới dạng ma trận, $(D - L) x_{k + 1} = U x_k + b$, một hệ tam giác dưới. Trong thực tế, ta ghi đè $x$ tại chỗ và chỉ cần một vectơ. Kết quả phụ thuộc vào thứ tự của các ẩn. Mã Go của mục tiếp theo với $\omega = 1$ là phép lặp Gauss-Seidel theo thứ tự từng hàng.
 
 Ví dụ: trên hệ $3 \times 3$ ở trên, phép lặp Gauss-Seidel cho $x_1 = (0.75, 0.6875, 0.921875)$ và $x_2 = (0.921875, 0.9609375, 0.990234375)$. Sai số sau hai bước khoảng $0.08$, so với $0.125$ của phép lặp Jacobi.
 
 Phản ví dụ: phép lặp Gauss-Seidel không phải là một phương pháp đối xứng. Với $A$ đối xứng, $M = D - L$ của nó không đối xứng, và một vòng quét theo thứ tự ngược lại cho một kết quả khác. Một vòng quét xuôi tiếp theo bởi một vòng quét ngược là phương pháp [Gauss-Seidel đối xứng]{.idx}.
 
-::: proposition prop:itm-gauss-seidel-spd (Phép lặp Gauss-Seidel hội tụ với các ma trận xác định dương)
+::: proposition prop:itm-gauss-seidel-spd (Phép lặp Gauss-Seidel hội tụ với các ma trận xác định dương) {lean="none: chứng minh cần chuẩn năng lượng của một ma trận xác định dương và bán kính phổ của một ma trận, và nó dài"}
 Nếu $A$ là ma trận thực đối xứng xác định dương thì $\rho(G_{GS}) < 1$, và phép lặp Gauss-Seidel hội tụ với mọi điểm xuất phát.
 :::
 
@@ -100,7 +109,7 @@ Tử số nhỏ hơn mẫu số khi và chỉ khi $a^{2} < (\delta - a)^{2}$, t�
 
 Với bài toán mẫu, ta có thể tìm chính xác cả hai bán kính phổ, từ một tính chất của thứ tự từng hàng. Gán cho điểm $(i, j)$ [mức]{.idx} $s = i + j$. Một điểm lân cận đứng trước $(i, j)$ trong thứ tự, $(i - 1, j)$ hoặc $(i, j - 1)$, có mức $s - 1$, và một điểm lân cận đứng sau nó có mức $s + 1$. Vậy $L$ nối mỗi mức với mức ngay dưới, và $U$ nối nó với mức ngay trên.
 
-::: proposition prop:itm-model-rates (Jacobi và Gauss-Seidel trên bài toán mẫu)
+::: proposition prop:itm-model-rates (Jacobi và Gauss-Seidel trên bài toán mẫu) {lean="none: chứng minh cần mọi trị riêng của bài toán mẫu, và thư viện này chỉ có một số trị riêng"}
 Với bài toán mẫu với $h = 1/(m + 1)$, theo thứ tự từng hàng,
 $$ \rho(G_J) = \cos \pi h , \qquad \rho(G_{GS}) = \cos^{2} \pi h . $$
 Chính xác hơn, mọi trị riêng khác không của $G_{GS}$ là bình phương của một trị riêng của $G_J$.

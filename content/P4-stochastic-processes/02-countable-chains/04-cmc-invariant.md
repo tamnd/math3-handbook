@@ -2,7 +2,7 @@
 title: Invariant measures
 ---
 
-On a finite set an irreducible chain has one stationary law. P1 built it from the excursions: the expected number of visits to $y$ in an excursion from $x$, divided by the mean return time (P1, @thm:stationary-exists-unique). On a countable set the same expected numbers still make sense, but their sum $m_x$ can be infinite. So we drop the condition that the total mass is $1$.
+On a finite set an irreducible chain has one stationary law. P1 built it from the excursions: the expected number of visits to $y$ in an excursion from $x$, divided by the mean return time (@thm:stationary-exists-unique). On a countable set the same expected numbers still make sense, but their sum $m_x$ can be infinite. So we drop the condition that the total mass is $1$.
 
 ::: definition def:cmc-invariant-measure (Invariant measure of a chain)
 Let $P$ be a transition matrix on a countable set $S$. An **invariant measure of a chain** with the matrix $P$ is a function $\lambda : S \to [0, \infty)$, not identically $0$, with
@@ -10,14 +10,17 @@ $$ \sum_{x \in S} \lambda(x) \, P(x, y) = \lambda(y) \quad \text{for each } y \i
 In the row form this is $\lambda P = \lambda$.
 :::
 
-The sum in @eq:cmc-invariant has terms in $[0, \infty)$, so it has a value in $[0, \infty]$ for each $\lambda$, and the condition asks that the value is $\lambda(y)$. An invariant measure with $\sum_x \lambda(x) = 1$ is a stationary law (P1, @def:stationary-distribution). If $\sum_x \lambda(x)$ is finite, then $\lambda / \sum_x \lambda(x)$ is a stationary law. If the sum is infinite, no multiple of $\lambda$ is a law. Induction on $n$ gives $\lambda P^n = \lambda$ for each $n$.
+::: lean def:cmc-invariant-measure
+:::
+
+The sum in @eq:cmc-invariant has terms in $[0, \infty)$, so it has a value in $[0, \infty]$ for each $\lambda$, and the condition asks that the value is $\lambda(y)$. An invariant measure with $\sum_x \lambda(x) = 1$ is a stationary law (@def:stationary-distribution). If $\sum_x \lambda(x)$ is finite, then $\lambda / \sum_x \lambda(x)$ is a stationary law. If the sum is infinite, no multiple of $\lambda$ is a law. Induction on $n$ gives $\lambda P^n = \lambda$ for each $n$.
 
 Fix a state $x$, and let $\tau_x^+$ be its first return time (@def:cmc-return-time). The excursion measure of $x$ counts the visits to each state in the first excursion from $x$:
 $$ \mu_x(y) = \mathbb{E}_x\Big[\sum_{k=0}^{\tau_x^+ - 1} \mathbf{1}_{\{X_k = y\}}\Big] = \sum_{k=0}^{\infty} \mathbb{P}_x(X_k = y, \ k < \tau_x^+) . $$ {#eq:cmc-excursion-measure}
 The second form follows from Tonelli's theorem for sums of nonnegative terms. It has $\mu_x(x) = 1$, since the only visit to $x$ before $\tau_x^+$ is at the time $0$. Summing over $y$ counts all the times before $\tau_x^+$, so
 $$ \sum_{y \in S} \mu_x(y) = \mathbb{E}_x[\tau_x^+] = m_x . $$ {#eq:cmc-excursion-mass}
 
-::: theorem thm:cmc-invariant-measure (The excursion measure is invariant)
+::: theorem thm:cmc-invariant-measure (The excursion measure is invariant) {lean="none: the invariant measure built from excursions needs recurrence theory for chains, which Mathlib does not have"}
 Let $P$ be irreducible and recurrent, and let $x \in S$. Then $\mu_x$ is an invariant measure with $\mu_x(x) = 1$ and $0 < \mu_x(y) < \infty$ for each $y$. Each invariant measure $\lambda$ has $0 < \lambda(x) < \infty$ and $\lambda = \lambda(x) \, \mu_x$.
 :::
 
@@ -34,12 +37,12 @@ Let $\lambda$ be an invariant measure, and first let $\lambda(x) = 1$. Split the
 $$ \lambda(y) = \sum_{k=1}^{n} \mathbb{P}_x(X_k = y, \ k \le \tau) + \sum_{z_1, \ldots, z_n \ne x} \lambda(z_n) P(z_n, z_{n-1}) \cdots P(z_1, y) \ge \sum_{k=1}^{n} \mathbb{P}_x(X_k = y, \ k \le \tau) , $$
 since the $k$-th term of the first sum is the sum of $P(x, z_{k-1}) P(z_{k-1}, z_{k-2}) \cdots P(z_1, y)$ over $z_1, \ldots, z_{k-1} \ne x$. Let $n \to \infty$. By the first part of the proof the right side tends to $\mu_x(y)$, so $\lambda \ge \mu_x$. Now $\nu = \lambda - \mu_x$ takes values in $[0, \infty)$, satisfies $\nu P = \nu$, and $\nu(x) = 0$. For each $z$ choose $m$ with $P^m(z, x) > 0$. Then $0 = \nu(x) = (\nu P^m)(x) \ge \nu(z) P^m(z, x)$, so $\nu(z) = 0$. So $\lambda = \mu_x$.
 
-The same argument with $\nu = \lambda$ shows that $\lambda(x) = 0$ forces $\lambda = 0$, which is not a measure. So $\lambda(x) > 0$, and the case $\lambda(x) = 1$ applied to $\lambda / \lambda(x)$ gives $\lambda = \lambda(x) \mu_x$.
+The same argument with $\nu = \lambda$ shows that $\lambda(x) = 0$ forces $\lambda = 0$, which is not an invariant measure. So $\lambda(x) > 0$, and the case $\lambda(x) = 1$ applied to $\lambda / \lambda(x)$ gives $\lambda = \lambda(x) \mu_x$.
 :::
 
 So an irreducible recurrent chain has one invariant measure up to a positive factor. The choice of $x$ changes only the factor: $\mu_y = \mu_x / \mu_x(y)$. The listing estimates $\mu_x$ by running excursions and counting the visits.
 
-::: algorithm alg:cmc-excursion-measure (Estimate the excursion measure)
+::: algorithm alg:cmc-excursion-measure (Estimate the excursion measure) {lean="none: the proof that the method is correct rests on the fact that the excursions are independent and identically distributed, which is not in Lean yet"}
 ```go file=examples/P4/chains/chains.go region=excursion-measure
 // ExcursionMeasure runs the chain from x until it has come back to x runs times. It returns the mean number of
 // visits to each state y in one excursion, counting the time 0 and not the return, and the mean length of an
@@ -81,10 +84,13 @@ Let $0 < p < 1$ with $p \ne \frac12$, and let $q = 1 - p$. The walk on $\mathbb{
 :::
 
 ::: proof
-Write $X_n = X_0 + \xi_1 + \cdots + \xi_n$ with i.i.d. steps $\xi_k = \pm 1$ of the mean $p - q \ne 0$. By the strong law (P3, @thm:slaw-kolmogorov), $X_n / n \to p - q$ almost surely. So $\lvert X_n \rvert \to \infty$, and the walk visits $0$ finitely often. By P1, @prop:markov-returns-geometric, the state $0$ is transient, and so is each state. At $y$ the sum in @eq:cmc-invariant is $\lambda(y - 1) p + \lambda(y + 1) q$. For $\lambda_1$ it is $p + q = 1$. For $\lambda_2$ it is $(p/q)^{y} (q + p) = (p/q)^y$. The ratio $\lambda_2 / \lambda_1$ is not constant, since $p \ne q$.
+Write $X_n = X_0 + \xi_1 + \cdots + \xi_n$ with i.i.d. steps $\xi_k = \pm 1$ of the mean $p - q \ne 0$. By the strong law (@thm:slaw-kolmogorov), $X_n / n \to p - q$ almost surely. So $\lvert X_n \rvert \to \infty$, and the walk visits $0$ finitely often. By @prop:markov-returns-geometric, the state $0$ is transient, and so is each state. At $y$ the sum in @eq:cmc-invariant is $\lambda(y - 1) p + \lambda(y + 1) q$. For $\lambda_1$ it is $p + q = 1$. For $\lambda_2$ it is $(p/q)^{y} (q + p) = (p/q)^y$. The ratio $\lambda_2 / \lambda_1$ is not constant, since $p \ne q$.
 :::
 
-For $p = \frac12$ the two measures agree, and the walk is recurrent (P1, @thm:polya-recurrence). By @thm:cmc-invariant-measure the counting measure is then its only invariant measure up to a factor, and $\mu_0(y) = 1$ for each $y$. An excursion of the simple random walk from $0$ visits each state $y$ once on average, however far $y$ is.
+::: lean prop:cmc-transient-invariant
+:::
+
+For $p = \frac12$ the two measures agree, and the walk is recurrent (@thm:polya-recurrence). By @thm:cmc-invariant-measure the counting measure is then its only invariant measure up to a factor, and $\mu_0(y) = 1$ for each $y$. An excursion of the simple random walk from $0$ visits each state $y$ once on average, however far $y$ is.
 
 ::: check chk:cmc-invariant
 1. Find all invariant measures of the rain chain @eq:cmc-rain-chain.

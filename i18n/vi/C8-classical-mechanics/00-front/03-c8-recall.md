@@ -14,7 +14,7 @@ Cuốn sách này không định nghĩa lại những gì N4, G4 và phần còn
 
 **Khối lượng, tốc độ và chu kỳ.** Các cuốn sách phổ thông đo khối lượng (S4), tốc độ góc của một điểm quay (@def:rad-angular-speed) và chu kỳ của một hàm tuần hoàn (@def:wav-periodic). Chương 1 dùng chúng cho chuyển động của các điểm.
 
-**Khối tâm và mômen quán tính.** N2 đã định nghĩa khối tâm của một vật có mật độ và mômen quán tính của nó đối với một trục (@def:centre-of-mass, @def:moment-of-inertia). Chương 1 dùng khối tâm của một hệ điểm, và Chương 6 dựng tenxơ quán tính từ các mômen.
+**Khối tâm và mômen quán tính.** N2 đã định nghĩa khối tâm của một vật có mật độ và mômen quán tính của nó đối với một trục (@def:centre-of-mass, @def:moment-of-inertia). Chương 1 dùng khối tâm của một hệ điểm, và Chương 6 dựng tensor quán tính từ các mômen.
 
 **Trường bảo toàn.** Một trường $\mathbf{F}$ là bảo toàn khi $\mathbf{F} = \nabla f$ với một hàm $f$, hàm thế của nó (@def:conservative-field). Các tích phân đường của nó chỉ phụ thuộc vào hai đầu mút (@thm:conservative-iff-path-independent). Chương 1 lấy lực là $-\nabla U$ và chứng minh rằng năng lượng toàn phần không đổi.
 
@@ -34,7 +34,7 @@ Cuốn sách này không định nghĩa lại những gì N4, G4 và phần còn
 
 **Phân thớ tiếp xúc và đối tiếp xúc.** Phân thớ tiếp xúc $TM$ chứa các vận tốc tại mọi điểm của $M$ (@def:tgt-tangent-bundle). Không gian đối tiếp xúc $T_p^*M$ là đối ngẫu của $T_pM$, và các phần tử của nó là các đối vectơ (@def:tgt-cotangent-space). Chúng tạo thành phân thớ đối tiếp xúc $T^*M$ (@def:tgt-cotangent-bundle). Lagrangian sống trên $TQ$ trong Chương 2, và hàm Hamilton sống trên $T^*Q$ trong Chương 7.
 
-**Mêtric và trường Killing.** Một mêtric Riemann là một tích trong trơn trên mỗi không gian tiếp xúc (@def:tlie-riemannian-metric). Đạo hàm Lie đo sự thay đổi của một tenxơ dọc theo một dòng (@def:tlie-lie-derivative), và một trường Killing giữ nguyên mêtric (@def:tlie-killing). Động năng của Chương 2 là một mêtric trên $Q$. Chương 3 dùng các độ dài của nó, và Chương 5 dùng các trường Killing của nó.
+**Mêtric và trường Killing.** Một mêtric Riemann là một tích trong trơn trên mỗi không gian tiếp xúc (@def:tlie-riemannian-metric). Đạo hàm Lie đo sự thay đổi của một tensor dọc theo một dòng (@def:tlie-lie-derivative), và một trường Killing giữ nguyên mêtric (@def:tlie-killing). Động năng của Chương 2 là một mêtric trên $Q$. Chương 3 dùng các độ dài của nó, và Chương 5 dùng các trường Killing của nó.
 
 **Định lý Frobenius.** Một phân bố là đối hợp khi móc của hai trường của nó lại nằm trong nó (@def:frb-involutive). Định lý Frobenius nói rằng điều này đúng khi và chỉ khi phân bố khả tích (@def:frb-integrable, @thm:frb-frobenius). Chương 2 dùng định lý này để phân biệt ràng buộc trên vận tốc với ràng buộc trên vị trí, và Chương 10 dùng lại nó.
 

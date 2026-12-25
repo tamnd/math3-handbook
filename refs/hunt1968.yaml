@@ -1,0 +1,9 @@
+key: hunt1968
+type: incollection
+authors: [Richard A. Hunt]
+title: On the convergence of Fourier series
+booktitle: "Orthogonal Expansions and their Continuous Analogues (Proc. Conf., Southern Illinois Univ., Edwardsville, 1967)"
+year: 1968
+pages: 235-255
+open: false
+note: Extends the theorem of Carleson to the spaces L^p of the circle with 1 < p < infinity, by a bound for the maximal partial sums. zbMATH 0159.35701.

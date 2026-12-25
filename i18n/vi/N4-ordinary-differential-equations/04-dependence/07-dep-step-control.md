@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-@thm:dep-global-error nói sai số giảm như thế nào theo bước, nhưng các hằng số $C$ và $\Lambda$ của nó không biết được trong thực hành, và chặn thường quá lớn. Một chương trình cần một cách khác để chọn bước. Nó ước lượng sai số địa phương của mỗi bước từ các giá trị đã tính, và nó lấy bước nhỏ ở nơi nghiệm thay đổi nhanh và bước dài ở nơi nghiệm thay đổi chậm. Mục này xây dựng một bộ giải như vậy từ một cặp phương pháp Runge-Kutta.
+@thm:dep-global-error nói sai số giảm như thế nào theo bước, nhưng các hằng số $C$ và $\Lambda$ của nó không biết được trong thực hành, và cận thường quá lớn. Một chương trình cần một cách khác để chọn bước. Nó ước lượng sai số địa phương của mỗi bước từ các giá trị đã tính, và nó lấy bước nhỏ ở nơi nghiệm thay đổi nhanh và bước dài ở nơi nghiệm thay đổi chậm. Mục này xây dựng một bộ giải như vậy từ một cặp phương pháp Runge-Kutta.
 
 ## Hai bước so với một bước
 
 Ý tưởng đầu tiên so sánh hai cách tính cùng một bước. Cho một phương pháp cấp $p$ có sai số địa phương $\boldsymbol{\tau} \approx \mathbf{C} h^{p+1}$, trong đó $\mathbf{C}$ phụ thuộc vào điểm nhưng thay đổi ít trong một bước. Một bước cỡ $2h$ từ $\mathbf{y}_k$ cho một giá trị $\mathbf{u}$ với sai số khoảng $\mathbf{C} (2h)^{p+1}$. Hai bước cỡ $h$ cho một giá trị $\mathbf{w}$ với sai số khoảng $2\mathbf{C} h^{p+1}$, tổng của hai sai số địa phương. Hiệu là
 $$ \mathbf{u} - \mathbf{w} \approx \mathbf{C} h^{p+1} \big( 2^{p+1} - 2 \big) , \qquad \text{nên} \qquad \text{sai số của } \mathbf{w} \approx \frac{\mathbf{u} - \mathbf{w}}{2^p - 1} . $$
-Hai cách tính cho một ước lượng của sai số với cái giá là thêm một bước. Ước lượng này không phải là một chặn. Nó dựa trên giả thiết rằng số hạng $\mathbf{C} h^{p+1}$ trội hơn, điều này đúng với $h$ nhỏ và một nghiệm trơn.
+Hai cách tính cho một ước lượng của sai số với cái giá là thêm một bước. Ước lượng này không phải là một cận. Nó dựa trên giả thiết rằng số hạng $\mathbf{C} h^{p+1}$ trội hơn, điều này đúng với $h$ nhỏ và một nghiệm trơn.
 
 ## Cặp nhúng
 

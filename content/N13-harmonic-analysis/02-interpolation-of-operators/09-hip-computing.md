@@ -1,0 +1,57 @@
+---
+title: Computing norms
+---
+
+How large is the norm of a given matrix $A$ from $\ell^p$ to $\ell^q$? Three cases have formulas. From $\ell^1$ to $\ell^q$ it is the largest $\ell^q$ norm of a column. From $\ell^p$ to $\ell^\infty$ it is the largest $\ell^{p'}$ norm of a row. From $\ell^2$ to $\ell^2$ it is the largest singular value. In general $\lVert Ax \rVert_q$ can have many local maxima on the unit sphere of $\ell^p$.
+
+For a vector $y \ne 0$ and $1 < q < \infty$ let $D_q(y)$ be the vector with the entries $\operatorname{sgn}(y_i) |y_i|^{q-1}$, divided by its norm in $\ell^{q'}$. This is the case of equality in Hölder's inequality: $D_q(y)$ is the only vector $u$ with $\lVert u \rVert_{q'} = 1$ and $\sum_i y_i \overline{u_i} = \lVert y \rVert_q$.
+
+::: algorithm alg:hip-norm (Power method for a norm)
+1. input: a matrix $A \ne 0$, exponents $1 < p, q < \infty$, a start $x$ with $\lVert x \rVert_p = 1$ and $Ax \ne 0$, and a number $N$ of steps
+2. repeat $N$ times: set $u = D_q(Ax)$, then $z = A^* u$, then $x = D_{p'}(z)$
+3. return $\lVert Ax \rVert_q$ and $x$
+:::
+
+```go file=examples/N13/interpolation/interpolation.go region=power
+value := Norm(Mul(a, x), q)
+for k := 0; k < steps && value > 0; k++ {
+    u := Dual(Mul(a, x), q)
+    x = Dual(MulAdj(a, u), Conj(p))
+    value = Norm(Mul(a, x), q)
+}
+```
+
+For $p = q = 2$ this is the usual power method for the matrix $A^* A$.
+
+::: proposition prop:hip-power (What the method finds) {lean="none: Mathlib has no norms of matrices between two different spaces of this kind computed by iteration"}
+Let $1 < p, q < \infty$, and let $\lVert A \rVert$ be the norm of $A \ne 0$ from $\ell^p$ to $\ell^q$.
+
+1. The values $\lVert Ax \rVert_q$ never fall from one step to the next, and none is above $\lVert A \rVert$.
+2. Let $A$ have entries at least $0$, and let $p \ge q$. If a vector $x$ with entries $x_j > 0$ and $\lVert x \rVert_p = 1$ satisfies $A^{T} (Ax)^{q-1} = \lambda^q x^{p-1}$ with $\lambda > 0$, and with powers taken entry by entry, then $\lVert A \rVert = \lambda$.
+3. If all entries of $A$ are positive and $p \ge q$, then the values converge to $\lVert A \rVert$ from each start with entries at least $0$.
+:::
+
+::: proof
+1. Let $y = Ax$, $u = D_q(y)$, $z = A^* u$ and $x^+ = D_{p'}(z)$. By Hölder's inequality
+$$ \lVert Ax \rVert_q = \sum_i y_i \overline{u_i} = \sum_j x_j \overline{z_j} \le \lVert z \rVert_{p'} = \sum_j x_j^+ \overline{z_j} = \sum_i (A x^+)_i \overline{u_i} \le \lVert A x^+ \rVert_q . $$ {#eq:hip-power}
+
+2. Let $f$ be a vector. Since $|Af| \le A|f|$, we may take $f_j \ge 0$. Let $y = Ax$. The function $t \mapsto t^q$ is convex, and $\sum_j a_{ij} x_j = y_i$. So Jensen's inequality gives
+$$ (Af)_i^q = \Big( \sum_j a_{ij} x_j \, \frac{f_j}{x_j} \Big)^q \le y_i^{q-1} \sum_j a_{ij} x_j \Big( \frac{f_j}{x_j} \Big)^q . $$
+The sum over $i$ and the equation for $x$ give $\lVert Af \rVert_q^q \le \lambda^q \sum_j x_j^p (f_j / x_j)^q$. Since $\sum_j x_j^p = 1$ and $q \le p$, this sum is at most $\big( \sum_j x_j^p (f_j / x_j)^p \big)^{q/p} = \lVert f \rVert_p^q$. For $f = x$ all steps are equalities.
+
+3. This is the first part of @exr:hip-hilbert-compute.
+:::
+
+::: example ex:hip-power (Three runs)
+Let $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$, $p = 3$ and $q = 2$, with the start $(1, 0)$. The values are $3.162278$, $6.089615$, $6.089672$, and the limit is $6.089671801$, at $x = (0.719185, 0.856362)$. By part 3 it is the norm. @thm:hip-riesz-thorin with the end points $\ell^2 \to \ell^2$ and $\ell^\infty \to \ell^2$ gives the bound $5.4650^{2/3} \cdot 7.6158^{1/3} = 6.1042$.
+
+For the matrix of @ex:hip-real-complex, $p = 4$ and $q = \frac43$, the best of 20 real starts gives $1.732051$, and the best of 20 complex starts gives $2$. The matrix has a negative entry, so a run gives only a lower bound.
+
+For the identity from $\ell^2$ to $\ell^4$ the start $\frac{1}{\sqrt2} (1, 1)$ does not move. Its value is $0.8409$, but the norm is $1$. Here $p < q$.
+:::
+
+::: check chk:hip-computing
+1. What is the norm of $\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ from $\ell^1$ to $\ell^2$, and from $\ell^2$ to $\ell^\infty$?
+2. A run for a matrix with entries of both signs ends at the value $5$. What do you know about the norm?
+3. Which step of the proof of part 2 fails for $p < q$?
+:::

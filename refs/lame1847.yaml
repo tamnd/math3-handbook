@@ -1,0 +1,10 @@
+key: lame1847
+type: article
+authors: [Gabriel Lamé]
+title: Démonstration générale du théorème de Fermat, sur l'impossibilité, en nombres entiers, de l'équation x^n + y^n = z^n
+journal: Comptes rendus hebdomadaires des séances de l'Académie des sciences
+volume: 24
+year: 1847
+pages: 310-315
+open: true
+note: In French. The proof that Lamé announced on 1 March 1847. It factors the sum of two powers with roots of unity and assumes unique factorization. The last page was read in a scan at French Wikisource.

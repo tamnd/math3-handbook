@@ -50,6 +50,9 @@ $$ (1 + x^{2^j})(1 + x)^r = \sum_k \binom{r}{k} x^k + \sum_k \binom{r}{k} x^{k +
 The coefficient of $x^k$ on the right is $\binom{r}{k} + \binom{r}{k - 2^j}$, and on the left it is $\binom{2^j + r}{k}$.
 :::
 
+::: lean prop:pascal-mod-2
+:::
+
 Part 3 is the pattern of @fig:sierpinski-pascal. Since $r < 2^j$, the term $\binom{r}{k}$ is 0 for $k > r$, and the term $\binom{r}{k - 2^j}$ is 0 for $k < 2^j$. So row $2^j + r$ is row $r$ at its left end, a copy of row $r$ at its right end, and even entries between. Rows $2^j$ to $2^{j+1} - 1$ thus repeat the top $2^j$ rows twice, side by side, around a triangle of even entries.
 
 ::: corollary cor:bin-odd-entries (Odd entries of a row)
@@ -58,6 +61,9 @@ Let $s(n)$ be the number of digits 1 in the binary form of $n$. Row $n$ of Pasca
 
 ::: proof
 By strong induction on $n$. Row 0 has one entry, 1, and $s(0) = 0$. For $n \ge 1$, let $2^j$ be the largest power of 2 with $2^j \le n$, and write $n = 2^j + r$ with $0 \le r < 2^j$. The binary form of $n$ is a digit 1 followed by the binary form of $r$, so $s(n) = s(r) + 1$. By part 3 of @prop:pascal-mod-2 and the remark after it, the odd entries of row $n$ are those of row $r$ and their copies, shifted by $2^j$, and the two sets do not overlap. So row $n$ has twice as many odd entries as row $r$, that is, $2 \cdot 2^{s(r)} = 2^{s(n)}$.
+:::
+
+::: lean cor:bin-odd-entries
 :::
 
 For example, $10 = 1010$ in binary, so row 10 has $2^2 = 4$ odd entries: $\binom{10}{0} = 1$, $\binom{10}{2} = 45$, $\binom{10}{8} = 45$ and $\binom{10}{10} = 1$.
@@ -71,6 +77,9 @@ Let $p$ be a prime, and write $n$ and $k$ in base $p$:
 $$ n = n_0 + n_1 p + \dots + n_r p^r , \qquad k = k_0 + k_1 p + \dots + k_r p^r , $$
 with all digits $n_i, k_i$ in $\{0, 1, \dots, p - 1\}$. Then
 $$ \binom{n}{k} \equiv \binom{n_0}{k_0} \binom{n_1}{k_1} \cdots \binom{n_r}{k_r} \pmod{p} . $$
+:::
+
+::: lean thm:lucas
 :::
 
 We prove the theorem in @exr:bin-lucas, from @prop:bin-prime-row, as we proved part 3 of @prop:pascal-mod-2. A factor $\binom{n_i}{k_i}$ is 0 when $k_i > n_i$. So $p$ divides $\binom{n}{k}$ exactly when some digit of $k$ is larger than the digit of $n$ at the same place. For $p = 2$ the digits are 0 and 1, and each factor is 1 unless $k_i = 1$ and $n_i = 0$. So $\binom{n}{k}$ is odd exactly when the digits 1 of $k$ sit at places where $n$ has a digit 1, and there are $2^{s(n)}$ such $k$; this is @cor:bin-odd-entries again.

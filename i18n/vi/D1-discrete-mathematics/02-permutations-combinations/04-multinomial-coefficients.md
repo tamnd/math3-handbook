@@ -1,7 +1,7 @@
 ---
 title: Hệ số đa thức
 source: content/D1-discrete-mathematics/02-permutations-combinations/04-multinomial-coefficients.md
-source_hash: "e2b5bf61"
+source_hash: "3c4dac02"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Có $4! = 24$ cách sắp xếp B, O$_1$, O$_2$, K, trong đó hai chữ O đư�
 ::: definition def:multinomial-coefficient (Hệ số đa thức)
 Cho $k_1, \dots, k_m \ge 0$ là các số nguyên có tổng bằng $n$. **Hệ số đa thức** là
 $$ \binom{n}{k_1, k_2, \dots, k_m} = \frac{n!}{k_1! \, k_2! \cdots k_m!} . $$
+:::
+
+::: lean def:multinomial-coefficient
 :::
 
 Với $m = 2$, hệ số đa thức $\binom{n}{k, n - k}$ chính là hệ số nhị thức $\binom{n}{k}$. Định nghĩa không cho thấy thương này là một số nguyên. Định lý tiếp theo cho thấy điều đó, vì một số đếm luôn là số nguyên.
@@ -60,6 +63,9 @@ trong đó tổng lấy trên mọi danh sách $(k_1, \dots, k_m)$ gồm các s�
 
 ::: proof
 Khai triển tích của $n$ thừa số $(x_1 + \cdots + x_m)$ mà không gom các số hạng. Mỗi số hạng của khai triển lấy một biến từ mỗi thừa số. Vậy các số hạng tương ứng với các từ độ dài $n$ trên $\{x_1, \dots, x_m\}$, và từ $w$ cho số hạng bằng tích các chữ cái của nó. Số hạng đó là $x_1^{k_1} \cdots x_m^{k_m}$, trong đó $k_i$ là số lần $x_i$ xuất hiện trong $w$. Theo @thm:multinomial-count, có đúng $\binom{n}{k_1, \dots, k_m}$ từ cho số hạng này.
+:::
+
+::: lean thm:sel-multinomial-theorem
 :::
 
 Chẳng hạn, hệ số của $a^2 b c$ trong $(a + b + c)^4$ là $\binom{4}{2, 1, 1} = 12$, bằng số từ đảo chữ của AABC. Tổng mọi hệ số là giá trị tại $x_1 = \cdots = x_m = 1$, tức là $m^n$: mỗi từ độ dài $n$ trên $m$ chữ cái có một danh sách số lần xuất hiện của các chữ cái nào đó. Trường hợp $m = 2$ là định lý nhị thức, mà Chương 3 sẽ nghiên cứu.

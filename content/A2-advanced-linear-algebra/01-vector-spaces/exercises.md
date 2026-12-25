@@ -100,3 +100,6 @@ Use `CountSubspaces` and `GaussianBinomial` of `examples/A2/field` to tabulate t
 ::: exercise exr:fld-lean-zmod5 {level=1 lean=true}
 In Lean with Mathlib, `ZMod 5` is the field $\mathbb{F}_5$, and the tactic `decide` checks a statement about its finitely many elements by computation. Prove with `decide` that $3 \cdot 2 = 1$ and $3 + 4 = 2$ in `ZMod 5`, that every nonzero element of `ZMod 5` has an inverse, that some nonzero element of `ZMod 4` has none, and that $a^5 = a$ for every $a$ in `ZMod 5`.
 :::
+
+::: lean exr:fld-lean-zmod5
+:::

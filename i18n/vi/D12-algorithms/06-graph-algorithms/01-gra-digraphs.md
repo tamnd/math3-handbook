@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị có hướng và cách lưu trữ"
 source: content/D12-algorithms/06-graph-algorithms/01-gra-digraphs.md
-source_hash: "972c5087"
+source_hash: "65c0dc81"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một con phố một chiều, một liên kết từ một trang web tới mộ
 Một đồ thị có hướng $G = (V, E)$ là một tập hữu hạn $V$ các đỉnh và một tập $E$ các cặp có thứ tự $(u, v)$ gồm hai đỉnh khác nhau, gọi là các cung. Cung $(u, v)$ rời đuôi $u$ của nó và đi vào đầu $v$ của nó. Khi đó $v$ là một láng giềng ra của $u$, và $u$ là một láng giềng vào của $v$. Bậc ra $d^+(u)$ là số cung rời $u$, và bậc vào $d^-(v)$ là số cung đi vào $v$.
 
 Một hành trình có hướng từ $u$ tới $v$ là một dãy đỉnh $u = v_0, v_1, \dots, v_k = v$ trong đó mỗi $(v_{i-1}, v_i)$ là một cung. Độ dài của nó là $k$, và $k = 0$ được cho phép. Nó là một đường đi có hướng nếu các đỉnh của nó khác nhau, và là một chu trình có hướng nếu $k \ge 2$, $v_k = v_0$ và các đỉnh $v_0, \dots, v_{k-1}$ khác nhau. Đỉnh $v$ tới được từ $u$ nếu có một hành trình có hướng từ $u$ tới $v$.
+:::
+
+::: lean def:gra-digraph
 :::
 
 Ta viết $n = |V|$ và $m = |E|$, và trong chương này “đường đi” và “chu trình” luôn có nghĩa là đường đi và chu trình có hướng. Mỗi cung rời một đỉnh và đi vào một đỉnh, nên $\sum_u d^+(u) = \sum_v d^-(v) = m$. Hai cung $(u, v)$ và $(v, u)$ là khác nhau, và cả hai có thể cùng có mặt, nên $m \le n(n - 1)$. Một hành trình từ $u$ tới $v$ chứa một đường đi từ $u$ tới $v$: như trong @prop:walk-contains-path, cắt bỏ phần giữa hai lần đi qua cùng một đỉnh cho tới khi không đỉnh nào lặp lại.

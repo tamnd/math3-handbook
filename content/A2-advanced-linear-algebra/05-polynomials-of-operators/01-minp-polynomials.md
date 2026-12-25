@@ -66,6 +66,9 @@ With $b = x - c$ the remainder is a constant, and setting $x = c$ shows that it 
 Let $a$ and $b$ be polynomials over $F$, not both zero. A [greatest common divisor]{.idx} of $a$ and $b$ is a monic polynomial $g$ that divides $a$ and $b$ and is divisible by each common divisor of $a$ and $b$. We write $g = \gcd(a, b)$. When $\gcd(a, b) = 1$, the polynomials $a$ and $b$ are coprime.
 :::
 
+::: lean def:minp-gcd
+:::
+
 Two monic polynomials that divide each other are equal. So there is at most one gcd. The next proposition shows that there is one, and that it is a combination of $a$ and $b$.
 
 ::: proposition prop:minp-bezout (Bézout)
@@ -76,6 +79,9 @@ It is the monic polynomial of least degree of the form $sa + tb$.
 
 ::: proof
 The set $I = \{sa + tb : s, t \in F[x]\}$ contains a nonzero polynomial. Let $g$ be a polynomial of least degree in $I \setminus \{0\}$, and divide it by its leading coefficient, so that $g$ is monic and still in $I$. Divide $a$ by $g$: $a = qg + r$ with $\deg r < \deg g$. Then $r = a - qg$ is in $I$, and its degree is less than that of $g$, so $r = 0$. Thus $g \mid a$, and in the same way $g \mid b$. If $d$ divides $a$ and $b$, then $d$ divides $sa + tb = g$. So $g$ is the gcd.
+:::
+
+::: lean prop:minp-bezout
 :::
 
 The proof gives no method to find $s$ and $t$. [[euclidean-algorithm|Euclid's algorithm]] does. Divide $a$ by $b$, then $b$ by the remainder, and go on until the remainder is $0$:
@@ -122,6 +128,9 @@ Let $a = x^3 - 1$ and $b = x^2 - 1$ over $\mathbb{Q}$. The first division gives 
 A polynomial $p$ over $F$ of degree at least $1$ is an **irreducible polynomial** over $F$ when it is not a product of two polynomials over $F$ of smaller degree.
 :::
 
+::: lean def:minp-irreducible
+:::
+
 Irreducibility depends on the field. Each polynomial of degree $1$ is irreducible. A polynomial of degree $2$ or $3$ that is not irreducible has a factor of degree $1$, so it is irreducible over $F$ exactly when it has no root in $F$.
 
 ::: example ex:minp-irreducible (The same polynomial over four fields)
@@ -141,6 +150,9 @@ Let $p$ be irreducible. If $p$ divides $ab$, then $p$ divides $a$ or $p$ divides
 The monic divisors of $p$ are $1$ and $p$ divided by its leading coefficient. If $p$ does not divide $a$, then $\gcd(p, a) = 1$, so $sp + ta = 1$ for some $s$ and $t$. Multiply by $b$: $b = spb + tab$. The polynomial $p$ divides both terms, so it divides $b$.
 :::
 
+::: lean lem:minp-euclid
+:::
+
 ::: proposition prop:minp-unique-factorization (Unique factorization)
 Each monic polynomial $a$ over $F$ of degree at least $1$ is a product $a = p_1 p_2 \cdots p_k$ of monic irreducible polynomials. The factors are unique up to their order.
 :::
@@ -149,6 +161,9 @@ Each monic polynomial $a$ over $F$ of degree at least $1$ is a product $a = p_1 
 Existence, by induction on the degree. If $a$ is irreducible, take $k = 1$. Otherwise $a = bc$ with $b$ and $c$ of smaller degree, which we can take monic. Factor $b$ and $c$, and join the lists.
 
 Uniqueness, by induction on $k$. Let $p_1 \cdots p_k = p'_1 \cdots p'_l$. By @lem:minp-euclid, applied again and again, $p_1$ divides some $p'_j$. Both are monic and irreducible, so $p_1 = p'_j$. Cancel it, and apply the induction to the two shorter products.
+:::
+
+::: lean prop:minp-unique-factorization
 :::
 
 We group equal factors and write $a = p_1^{e_1} \cdots p_k^{e_k}$ with distinct monic irreducible $p_i$. Then the monic divisors of $a$ are the products $p_1^{d_1} \cdots p_k^{d_k}$ with $0 \leq d_i \leq e_i$, and $\gcd(a, b)$ takes for each $p_i$ the smaller exponent. When a polynomial is a product of factors of degree $1$, we say that it [splits]{.idx} over $F$. Each polynomial splits over $\mathbb{C}$.

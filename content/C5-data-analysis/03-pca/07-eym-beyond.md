@@ -32,9 +32,12 @@ $$ x = \mu + W y + \varepsilon , $$ {#eq:eym-ppca}
 with $\mu \in \mathbb{R}^p$, $W \in \mathbb{R}^{p \times q}$, $y \sim N(0, I_q)$ and $\varepsilon \sim N(0, \sigma^2 I_p)$ independent, and $\sigma^2 > 0$.
 :::
 
+::: lean def:eym-ppca
+:::
+
 The name is often shortened to probabilistic PCA. Under the model $x$ has the [[multivariate-normal-distribution|multivariate normal distribution]] $N(\mu, C)$ with $C = W W^{\mathsf T} + \sigma^2 I_p$. Here $C$ is the covariance matrix of the law of the rows, as in P2. The vector $y$ holds $q$ hidden factors, and the noise $\varepsilon$ has the same variance in every direction. Replacing $W$ by $W R$ for an orthogonal $R$ does not change $C$, so only the column space of $W$ can be estimated.
 
-::: theorem thm:eym-ppca (Tipping and Bishop)
+::: theorem thm:eym-ppca (Tipping and Bishop) {lean="none: Mathlib has no maximum likelihood theory for the normal model with the covariance W W^T + sigma^2 I"}
 Let $x_1, \dots, x_n$ be independent draws from the model @eq:eym-ppca. Let $S_n = X_c^{\mathsf T} X_c / n$ have the eigenvalues $\lambda_1 \ge \dots \ge \lambda_p$ and orthonormal eigenvectors $v_1, \dots, v_p$, with $\lambda_q > \lambda_{q+1}$ and $\lambda_{q+1} + \dots + \lambda_p > 0$, so that $\hat \sigma^2 > 0$ below. Then a [[maximum-likelihood-estimator|maximum likelihood estimate]] of $(\mu, W, \sigma^2)$ is
 $$ \hat \mu = \bar x , \qquad \hat \sigma^2 = \frac{\lambda_{q+1} + \dots + \lambda_p}{p - q} , \qquad \hat W = V_q \bigl( \Lambda_q - \hat \sigma^2 I_q \bigr)^{1/2} R , $$ {#eq:eym-ppca-mle}
 with $\Lambda_q = \operatorname{diag}(\lambda_1, \dots, \lambda_q)$ and any orthogonal $R \in \mathbb{R}^{q \times q}$. Every maximum likelihood estimate has this form.

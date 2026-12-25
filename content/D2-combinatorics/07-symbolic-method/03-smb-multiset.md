@@ -10,7 +10,7 @@ Let $A(x)$ be a formal power series with the constant term 0. Then $A^k$ has no 
 $$ \exp A = \sum_{k \ge 0} \frac{A^k}{k!} , \qquad \log \frac{1}{1 - A} = \sum_{k \ge 1} \frac{A^k}{k} $$ {#eq:smb-exp-log}
 are formal power series, and the coefficient of $x^n$ in each is a finite sum over $k \le n$. For $A = x$ the first is the series $E(x)$ of @prop:gf-exp-add.
 
-::: lemma lem:smb-exp-log (Rules for exp and log)
+::: lemma lem:smb-exp-log (Rules for exp and log) {lean="none: needs `exp` and `log` of power series under `subst`; `log` is not in Mathlib"}
 Let $A$ and $B$ be formal power series with the constant term 0.
 
 1. $\exp(A + B) = \exp A \cdot \exp B$.
@@ -39,7 +39,7 @@ A multiset is a [[multiset-selection|multiset]] in the sense of D1, a collection
 A multiset of size 10 from a class of rooted trees, with the size the number of vertices. The trees are grouped by kind, each kind in its own colour, with its multiplicity $m_\beta$ under the group. Each kind $\beta$ gives the factor $1/(1 - x^{\lvert \beta \rvert})$ of @eq:smb-multiset, and the multiset takes the term $x^{m_\beta \lvert \beta \rvert}$ from it.
 :::
 
-::: theorem thm:smb-multiset (The multiset construction)
+::: theorem thm:smb-multiset (The multiset construction) {lean="none: needs Euler products over an infinite class, and `exp`/`log`"}
 Let $\mathcal{B}$ be a class with $b_0 = 0$. Then $\operatorname{MSET}(\mathcal{B})$ is a class, and its generating function is
 $$ \operatorname{MSET}(\mathcal{B})(x) = \prod_{n \ge 1} \frac{1}{(1 - x^n)^{b_n}} = \exp \Bigl( \sum_{k \ge 1} \frac{B(x^k)}{k} \Bigr) . $$ {#eq:smb-multiset}
 :::
@@ -56,7 +56,7 @@ which agrees with $\sum_k B(x^k)/k$ up to $x^N$.
 
 The series on the right of @eq:smb-multiset is the [Pólya exponential]{.idx} of $B$. It is not $\exp B(x)$. The terms with $k \ge 2$ correct for the repeated objects, and Chapter 8 shows that the plain series $\exp B(x)$ counts sets of labelled objects. The integer partitions are the first example.
 
-::: corollary cor:smb-partitions-again (Partitions as multisets)
+::: corollary cor:smb-partitions-again (Partitions as multisets) {lean="none: rests on the log derivative of the Euler product"}
 Let $\mathcal{I}$ be the class of the positive integers. Then $\operatorname{MSET}(\mathcal{I})$ is the class of the integer partitions, and its series is Euler's product @eq:gf-euler-product. Moreover
 $$ n \, p(n) = \sum_{k=1}^{n} \sigma(k) \, p(n - k) \qquad (n \ge 1) , $$ {#eq:smb-sigma-recurrence}
 where $\sigma(k)$ is the sum of the divisors of $k$.
@@ -120,13 +120,16 @@ For $\mathcal{B} = \mathcal{I}$ this is the series $\prod_n (1 + x^n)$ of the pa
 Let $\mathcal{B}$ be a class with $b_0 = 0$. A cycle of $\mathcal{B}$ is a sequence $(\beta_1, \dots, \beta_k)$ with $k \ge 1$ up to rotation: the sequences $(\beta_1, \dots, \beta_k)$ and $(\beta_{j+1}, \dots, \beta_k, \beta_1, \dots, \beta_j)$ give the same cycle. The **cycle construction** $\operatorname{CYC}(\mathcal{B})$ is the class of these cycles, with the size of the sequence.
 :::
 
-::: theorem thm:smb-cycle (The cycle construction)
+::: lean def:smb-cycle
+:::
+
+::: theorem thm:smb-cycle (The cycle construction) {lean="none: needs `log` of power series and the Möbius computation"}
 Let $\mathcal{B}$ be a class with $b_0 = 0$, and let $\varphi$ be Euler's function. Then
 $$ \operatorname{CYC}(\mathcal{B})(x) = \sum_{k \ge 1} \frac{\varphi(k)}{k} \log \frac{1}{1 - B(x^k)} . $$ {#eq:smb-cycle}
 :::
 
 ::: proof
-Fix $k \ge 1$, and let the rotation $\rho$ send $(\beta_1, \dots, \beta_k)$ to $(\beta_2, \dots, \beta_k, \beta_1)$. The cycles with $k$ terms are the classes of sequences under the powers of $\rho$. For a sequence $s$, the set of $j \in \{0, \dots, k-1\}$ with $\rho^j s = s$ is closed under addition modulo $k$. So it is the set of multiples of its least positive element $d$, which divides $k$. Then $s, \rho s, \dots, \rho^{d-1} s$ are different, and the cycle of $s$ has $d$ sequences, each fixed by $k/d$ rotations. So each cycle gives exactly $k$ pairs $(s, j)$ with $\rho^j s = s$, and the cycles with $k$ terms are $1/k$ times these pairs.
+Fix $k \ge 1$, and let the rotation $\rho$ send $(\beta_1, \dots, \beta_k)$ to $(\beta_2, \dots, \beta_k, \beta_1)$. The cycles with $k$ terms are the classes of sequences under the powers of $\rho$. For a sequence $s$, the set of $j \in \{0, \dots, k-1\}$ with $\rho^j s = s$ is closed under addition modulo $k$. Let $d$ be the least positive element of this set, or $d = k$ if the set is $\{0\}$. Then $d$ divides $k$, and the set consists of the multiples of $d$. So $s, \rho s, \dots, \rho^{d-1} s$ are different, and the cycle of $s$ has $d$ sequences, each fixed by $k/d$ rotations. So each cycle gives exactly $k$ pairs $(s, j)$ with $\rho^j s = s$, and the cycles with $k$ terms are $1/k$ times these pairs.
 
 Count the pairs by $j$. Let $g = \gcd(j, k)$. A sequence is fixed by $\rho^j$ exactly when $\beta_i = \beta_{i+g}$ for all $i$, with indices modulo $k$, because the multiples of $j$ modulo $k$ are the multiples of $g$. Such a sequence is a block of $g$ terms repeated $k/g$ times, with the series $B(x^{k/g})^g$. The $j$ with $\gcd(j, k) = g$ are $g j'$ with $\gcd(j', k/g) = 1$, and there are $\varphi(k/g)$ of them. With $d = k/g$, the cycles with $k$ terms have the series
 $$ \frac{1}{k} \sum_{d \mid k} \varphi(d) \, B(x^d)^{k/d} . $$

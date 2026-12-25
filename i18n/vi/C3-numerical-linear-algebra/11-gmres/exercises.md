@@ -59,15 +59,15 @@ Cho $A = \operatorname{diag}(1, -2)$, $b = (1, 1)^{\mathsf T}$, $x_0 = 0$ và $\
 
 ::: exercise exr:gmr-qmr-bound {level=2}
 1. Cho $V$ có $k + 1$ cột có chuẩn 1. Chứng minh rằng $\lVert V \rVert \le \sqrt{k + 1}$.
-2. Chứng minh chặn của phần dư QMR trong @sec:gmr-bicg.
-3. Chứng minh rằng chặn trở thành đẳng thức với thừa số 1 thay cho $\sqrt{k + 1}$ khi các cột của $V_{k + 1}$ trực chuẩn.
+2. Chứng minh cận của phần dư QMR trong @sec:gmr-bicg.
+3. Chứng minh rằng cận trở thành đẳng thức với thừa số 1 thay cho $\sqrt{k + 1}$ khi các cột của $V_{k + 1}$ trực chuẩn.
 :::
 
 ::: exercise exr:gmr-chebyshev-interval {level=2}
 Cho $A$ chéo hóa được với các trị riêng thực trong $[a, b]$, $0 < a$, và đặt $\kappa = b / a$.
 
 1. Chứng minh rằng $\lVert r_k \rVert / \lVert r_0 \rVert \le 2 \kappa(X) \bigl( (\sqrt{\kappa} - 1) / (\sqrt{\kappa} + 1) \bigr)^k$.
-2. Áp dụng điều này cho ma trận của @fig:gmr-pseudospectra. Khi nào chặn xuống dưới 1?
+2. Áp dụng điều này cho ma trận của @fig:gmr-pseudospectra. Khi nào cận xuống dưới 1?
 :::
 
 ::: exercise exr:gmr-any-curve-2x2 {level=2}
@@ -78,8 +78,8 @@ Theo chứng minh của @thm:gmr-any-curve với $n = 2$, $W = I$, $f_0 = f_1 = 
 Cho $\Gamma$ là đường tròn $\lvert z - 2 \rvert = \rho$.
 
 1. Chứng minh rằng @eq:gmr-pseudo với $p(z) = (1 - z / 2)^k$ cho $\lVert r_k \rVert / \lVert r_0 \rVert \le (\rho / \varepsilon) (\rho / 2)^k$.
-2. Với ma trận của @fig:gmr-pseudospectra, lấy $\varepsilon = 10^{-2}$ và $\rho = 1.93$. Tìm chặn tại $k = 30$ và $k$ đầu tiên mà tại đó nó xuống dưới 1.
-3. GMRES cho $r_{40} = 0$ với ma trận này. Vì sao chặn không cho thấy điều này?
+2. Với ma trận của @fig:gmr-pseudospectra, lấy $\varepsilon = 10^{-2}$ và $\rho = 1.93$. Tìm cận tại $k = 30$ và $k$ đầu tiên mà tại đó nó xuống dưới 1.
+3. GMRES cho $r_{40} = 0$ với ma trận này. Vì sao cận không cho thấy điều này?
 :::
 
 ::: exercise exr:gmr-two-sided {level=3}

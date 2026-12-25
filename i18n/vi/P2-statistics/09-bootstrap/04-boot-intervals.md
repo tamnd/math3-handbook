@@ -1,7 +1,7 @@
 ---
 title: Khoảng tin cậy bootstrap
 source: content/P2-statistics/09-bootstrap/04-boot-intervals.md
-source_hash: "77831bfd"
+source_hash: "e321bc11"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Khoảng chuẩn chỉ dùng sai số chuẩn: $\hat\theta \pm z_{\alpha/2} \, \
 **Khoảng phân vị bootstrap** mức $1 - \alpha$ là $\big[ q_{\alpha/2}^*, \; q_{1 - \alpha/2}^* \big]$.
 :::
 
+::: lean def:boot-percentile
+:::
+
 Khoảng phân vị đọc câu trả lời trực tiếp từ biểu đồ tần số ghép nhóm. Khoảng cơ bản thì bắt đầu từ sai số. Bootstrap xấp xỉ phân phối của $\hat\theta - \theta$ bằng phân phối của $\hat\theta^* - \hat\theta$, có các phân vị là $q_p^* - \hat\theta$. Khi đó
 $$ P\big( q_{\alpha/2}^* - \hat\theta \le \hat\theta - \theta \le q_{1-\alpha/2}^* - \hat\theta \big) \approx 1 - \alpha , $$
 và giải theo $\theta$ cho khoảng cơ bản $\big[ 2\hat\theta - q_{1-\alpha/2}^*, \; 2\hat\theta - q_{\alpha/2}^* \big]$. Đó là khoảng phân vị lấy đối xứng qua $\hat\theta$. Khi phân phối bootstrap có đuôi phải dài, khoảng cơ bản có nhánh trái dài.
@@ -28,6 +31,9 @@ Cách thứ tư bootstrap một sai số chuẩn hóa Student, như Student đã
 Cho $\widehat{\operatorname{se}}$ là một sai số chuẩn tính từ dữ liệu, và $\widehat{\operatorname{se}}_b^*$ là cùng công thức đó áp dụng cho mẫu lấy lại $b$. Cho $t_p^*$ là phân vị mẫu bậc $p$ của các giá trị
 $$ Z_b^* = \frac{\hat\theta_b^* - \hat\theta}{\widehat{\operatorname{se}}_b^*} , \qquad b = 1, \dots, B . $$
 **Khoảng bootstrap-t** mức $1 - \alpha$ là $\big[ \hat\theta - t_{1-\alpha/2}^* \, \widehat{\operatorname{se}}, \; \hat\theta - t_{\alpha/2}^* \, \widehat{\operatorname{se}} \big]$.
+:::
+
+::: lean def:boot-bootstrap-t
 :::
 
 Với trung bình, $Z^*$ là bản sao bootstrap của [[studentized-mean|trung bình chuẩn hóa Student]] (@cor:sdist-studentized-mean). Khoảng bootstrap-t thay các phân vị của phân phối t của Student bằng các phân vị tính từ dữ liệu.
@@ -96,7 +102,10 @@ Cho $m$ là một hàm tăng ngặt, và ước lượng $\varphi = m(\theta)$ b
 Vì $m$ tăng ngặt, $\hat\theta_a^* < \hat\theta_b^*$ khi và chỉ khi $m(\hat\theta_a^*) < m(\hat\theta_b^*)$. Vậy sắp xếp các giá trị $m(\hat\theta_b^*)$ đặt chúng theo thứ tự của các $\hat\theta_b^*$, và giá trị thứ $k$ theo thứ tự mới là $m$ của giá trị thứ $k$ theo thứ tự cũ. Lấy $k = \lceil \frac\alpha2 B \rceil$ và $k = \lceil (1 - \frac\alpha2) B \rceil$.
 :::
 
-Khoảng chuẩn và khoảng cơ bản không có tính chất này, vì $m(2\hat\theta - q) \ne 2m(\hat\theta) - m(q)$ trừ khi $m$ là affine. Khoảng bootstrap-t cũng không có [@efron2016, Section 11.2]. Tính chất này giải thích khi nào khoảng phân vị hoạt động tốt. Giả sử có một hàm tăng $m$ làm cho cả $m(\hat\theta) - m(\theta)$ lẫn bản sao bootstrap $m(\hat\theta^*) - m(\hat\theta)$ của nó đều có phân phối chuẩn với trung bình 0 và cùng phương sai. Khi đó khoảng phân vị cho $m(\theta)$ là đúng, và ảnh của nó cho $\theta$ cũng vậy. Ta không cần biết $m$.
+::: lean prop:boot-percentile-invariance
+:::
+
+Khoảng chuẩn và khoảng cơ bản không có tính chất này, vì $m(2\hat\theta - q) \ne 2m(\hat\theta) - m(q)$ trừ khi $m$ là afin. Khoảng bootstrap-t cũng không có [@efron2016, Section 11.2]. Tính chất này giải thích khi nào khoảng phân vị hoạt động tốt. Giả sử có một hàm tăng $m$ làm cho cả $m(\hat\theta) - m(\theta)$ lẫn bản sao bootstrap $m(\hat\theta^*) - m(\hat\theta)$ của nó đều có phân phối chuẩn với trung bình 0 và cùng phương sai. Khi đó khoảng phân vị cho $m(\theta)$ là đúng, và ảnh của nó cho $\theta$ cũng vậy. Ta không cần biết $m$.
 
 ## Xác suất phủ
 

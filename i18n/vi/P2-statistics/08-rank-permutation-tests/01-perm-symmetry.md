@@ -1,7 +1,7 @@
 ---
 title: Kiểm định từ tính đối xứng
 source: content/P2-statistics/08-rank-permutation-tests/01-perm-symmetry.md
-source_hash: "0607592f"
+source_hash: "5b7e5f15"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các kiểm định của Chương 5 và 6 tính [[p-value|giá trị p]] từ m
 Các biến ngẫu nhiên $Z_1, \dots, Z_N$ là **hoán đổi được** khi, với mọi hoán vị $\pi$ của $\{1, \dots, N\}$, vectơ $(Z_{\pi(1)}, \dots, Z_{\pi(N)})$ có cùng phân phối đồng thời với $(Z_1, \dots, Z_N)$.
 :::
 
+::: lean def:perm-exchangeable
+:::
+
 Một [[iid-sample|mẫu i.i.d.]] là hoán đổi được, vì phân phối đồng thời của nó là tích của các thừa số bằng nhau, và một tích không thay đổi khi ta sắp xếp lại các thừa số. Chiều ngược lại không đúng. Rút $N$ quả bóng không hoàn lại từ một bình có $r$ quả đỏ và $N - r$ quả trắng, và cho $Z_i = 1$ khi lần rút thứ $i$ ra quả đỏ. Mọi thứ tự của các màu có cùng xác suất, nên các $Z_i$ hoán đổi được, nhưng $P(Z_2 = 1 \mid Z_1 = 1) = \frac{r - 1}{N - 1}$ khác $P(Z_2 = 1) = \frac{r}{N}$. Số quả đỏ trong $m$ lần rút đầu tiên có [[hypergeometric-distribution|phân phối siêu bội]] (@def:hypergeometric).
 
 Với một vectơ $z = (z_1, \dots, z_N)$ và một hoán vị $\pi$, viết $z \circ \pi = (z_{\pi(1)}, \dots, z_{\pi(N)})$. Khi đó $Z$ hoán đổi được khi $Z \circ \pi$ có phân phối của $Z$ với mọi $\pi$.
@@ -22,6 +25,9 @@ Với một vectơ $z = (z_1, \dots, z_N)$ và một hoán vị $\pi$, viết $z
 
 ::: definition def:perm-rank (Hạng)
 Hạng của $z_i$ trong $z_1, \dots, z_N$ là $r_i = \#\{j : z_j \le z_i\}$. Khi các $z_i$ phân biệt, $r = (r_1, \dots, r_N)$ là một hoán vị của $\{1, \dots, N\}$, và $z_i$ là giá trị nhỏ thứ $r_i$. Một **thống kê hạng** là một [[test-statistic|thống kê kiểm định]] chỉ phụ thuộc vào dữ liệu qua các hạng của chúng.
+:::
+
+::: lean def:perm-rank
 :::
 
 Các hạng của 4.1, 0.5, 2.7 là 3, 1, 2. Khi các giá trị bằng nhau, ta gán cho mỗi giá trị trung bình của các hạng mà chúng chiếm, gọi là hạng trung bình của nó: các hạng của 3, 1, 4, 1, 5 là 3, 1.5, 4, 1.5, 5. Một thống kê hạng không thay đổi khi ta áp dụng một ánh xạ tăng cho mọi giá trị, chẳng hạn một hàm lôgarit hay một phép đổi đơn vị.
@@ -38,6 +44,9 @@ Khi $\sigma$ chạy qua mọi hoán vị, $r \circ \sigma^{-1}$ cũng chạy qua
 Với một mẫu i.i.d. từ một phân phối liên tục $F$, mẫu hoán đổi được, và với $i \ne j$, tính độc lập cho $P(Z_i = Z_j) = \int P(Z_j = x) \, dF(x) = 0$, vì $F$ không có nguyên tử.
 :::
 
+::: lean thm:perm-ranks-uniform
+:::
+
 Vậy mỗi hạng $R_i$ có phân phối đều trên $\{1, \dots, N\}$, với trung bình $\frac{N+1}{2}$ và phương sai $\frac{N^2 - 1}{12}$. Phân phối của một thống kê hạng dưới giả thuyết là như nhau với mọi phân phối liên tục: nó là một phép đếm trên các hoán vị. Vì lý do này, các kiểm định xây dựng trên hạng được gọi là không phụ thuộc phân phối.
 
 ## Phân phối hoán vị
@@ -46,6 +55,9 @@ Tính hoán đổi được nói nhiều hơn những gì các hạng nói đư�
 
 ::: definition def:perm-permutation-distribution (Phân phối hoán vị)
 Cho $T$ là một thống kê của một vectơ $N$ giá trị, và $z$ là dữ liệu. **Phân phối hoán vị** của $T$ là phân phối của $T(z \circ \Pi)$ với một hoán vị $\Pi$ được rút đều từ $N!$ hoán vị, trong khi $z$ được giữ cố định.
+:::
+
+::: lean def:perm-permutation-distribution
 :::
 
 Phân phối hoán vị là một phân phối mà ta có thể tính từ dữ liệu, bằng một phép đếm. Khi dữ liệu hoán đổi được dưới một giả thuyết, nó là phân phối của $T$ khi biết các giá trị của dữ liệu (Mục 5 chứng minh điều mà một kiểm định cần từ đây). Fisher đặt ý tưởng này làm nền tảng cho thiết kế thí nghiệm: người làm thí nghiệm phân các cách xử lý một cách ngẫu nhiên, và việc phân ngẫu nhiên tạo ra tính đối xứng.

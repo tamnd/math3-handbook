@@ -16,7 +16,10 @@ $$ E\big(Y^0 - \hat f(x_0)\big)^2 = \sigma^2 + \big(f(x_0) - E \hat f(x_0)\big)^
 ::: proof
 Put $c = \hat f(x_0)$ and $m = f(x_0)$. For all real numbers,
 $$ (y - c)^2 = (y - m)^2 + 2(y - m)(m - c) + (m - c)^2 . $$
-With $y = Y^0$ we have $y - m = \varepsilon^0$. The mean of $(y - m)^2$ is $\sigma^2$. The factor $m - c$ depends only on the training data, so it is independent of $\varepsilon^0$, and the mean of the middle term is $2\,E\varepsilon^0\,E(m - c) = 0$. The last term is the mean squared error of $c$ as an estimator of $m$. By @thm:pest-bias-variance it is $\operatorname{Var} c + (m - E c)^2$.
+With $y = Y^0$ we have $y - m = \varepsilon^0$. The mean of $(y - m)^2$ is $\sigma^2$. The factor $m - c$ depends only on the training data, so it is independent of $\varepsilon^0$, and the mean of the middle term is $2\,E\varepsilon^0\,E(m - c) = 0$. The mean of the last term is the mean squared error of $c$ as an estimator of $m$. By @thm:pest-bias-variance it is $\operatorname{Var} c + (m - E c)^2$.
+:::
+
+::: lean thm:msel-bias-variance
 :::
 
 The three terms behave differently. The noise $\sigma^2$ does not depend on the fit. The squared bias $\big(f(x_0) - E\hat f(x_0)\big)^2$ measures how far the mean fit is from the truth, and it usually falls as the model grows. The variance measures how much the fit moves from one training set to another, and it usually rises as the model grows. The **bias-variance decomposition** @eq:msel-bias-variance, averaged over the points $x_0$, says that the expected test error is least where the sum of the last two terms is least.
@@ -50,6 +53,9 @@ $$ E\hat f(x_0) - f(x_0) = \frac{1}{k} \sum_{j \in N_k(x_0)} f(x_j) - f(x_0) , \
 
 ::: proof
 The set $N_k(x_0)$ depends only on the design, so the fit is a linear smoother with $s_j(x_0) = 1/k$ for $j \in N_k(x_0)$ and $s_j(x_0) = 0$ otherwise. Then @eq:msel-smoother-bv gives the mean, and the variance is $\sigma^2 \cdot k \cdot (1/k)^2 = \sigma^2/k$.
+:::
+
+::: lean prop:msel-knn-bias-variance
 :::
 
 The variance falls as $1/k$ whatever the truth is. The bias is small while the $k$ neighbours stay close to $x_0$, and it grows as they reach parts of the curve where $f$ differs. @fig:msel-knn shows the two terms on the simulated data.

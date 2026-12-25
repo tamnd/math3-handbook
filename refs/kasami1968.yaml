@@ -1,0 +1,12 @@
+key: kasami1968
+type: article
+authors: [Tadao Kasami, Shu Lin, W. Wesley Peterson]
+title: "New generalizations of the Reed-Muller codes. I: Primitive codes"
+journal: IEEE Transactions on Information Theory
+volume: 14
+number: 2
+year: 1968
+pages: 189-199
+doi: 10.1109/tit.1968.1054127
+open: false
+note: The source of the minimum distance of the generalized Reed-Muller codes, as later papers cite it.

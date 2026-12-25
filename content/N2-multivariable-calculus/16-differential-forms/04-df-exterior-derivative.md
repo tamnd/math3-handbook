@@ -10,6 +10,9 @@ $$ d\omega = \sum_I da_I \wedge dx_I = \sum_I \sum_{j=1}^{n} \frac{\partial a_I}
 For $k = 0$ this is the differential $df$.
 :::
 
+::: lean def:exterior-derivative
+:::
+
 So we differentiate the coefficients and leave each $dx_I$ as it is. The rule also holds when the factors of $dx_I$ are not in increasing order, because sorting them changes $dx_I$ and $d(a_I \, dx_I)$ by the same sign. To keep the statements short, from now on the forms and the maps of this chapter are smooth, of class $C^\infty$, when we do not name a class.
 
 ## Grad, curl and div
@@ -26,7 +29,7 @@ The forms of each degree on $\mathbb{R}^3$, top row, and the functions and field
 
 ## Two rules
 
-::: proposition prop:df-d-product (Product rule)
+::: proposition prop:df-d-product (Product rule) {lean="none: the statement uses the wedge product of forms, which this library has not defined yet"}
 Let $\alpha$ be a $k$-form and $\beta$ an $l$-form of class $C^1$ on $U$. Then
 $$ d(\alpha \wedge \beta) = d\alpha \wedge \beta + (-1)^k \, \alpha \wedge d\beta . $$ {#eq:df-d-product}
 :::
@@ -58,8 +61,14 @@ With @eq:df-grad-curl-div, the theorem on a function in $\mathbb{R}^3$ says $\op
 A $k$-form $\omega$ on $U$ is a **closed form** if $d\omega = 0$.
 :::
 
+::: lean def:closed-form
+:::
+
 ::: definition def:exact-form (Exact form)
 Let $k \ge 1$. A $k$-form $\omega$ on $U$ is an **exact form** if there is a $(k - 1)$-form $\eta$ on $U$ with $d\eta = \omega$.
+:::
+
+::: lean def:exact-form
 :::
 
 By @thm:d-squared-zero each exact form is closed: if $\omega = d\eta$, then $d\omega = d(d\eta) = 0$. For a 1-form $\omega = \sum_i a_i \, dx_i$, @eq:df-d gives

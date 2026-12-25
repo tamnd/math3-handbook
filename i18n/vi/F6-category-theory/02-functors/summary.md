@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-category-theory/02-functors/summary.md
-source_hash: "882aa735"
+source_hash: "d3a1fd5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,12 +20,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\pi_0(X)$ | tập các thành phần liên thông đường của một không gian X, viết là pi_0(X) | @sec:fnt-functors |
+| $\pi_0(X)$ | tập các thành phần liên thông đường của một không gian $X$ | @sec:fnt-functors |
 | $\mathcal{P}(X)$ | tập lũy thừa của một tập, tức là tập các tập con của nó | @sec:fnt-functors |
 | $V^{*}$ | không gian đối ngẫu của một không gian vectơ | @sec:fnt-contravariant |
 | $T'$ | ánh xạ đối ngẫu của một ánh xạ tuyến tính | @sec:fnt-contravariant |
-| $C(X, \mathbb{R})$ | vành các hàm thực liên tục trên một không gian X, viết là C(X, R) | @sec:fnt-contravariant |
-| $F \Rightarrow G$ | một phép biến đổi tự nhiên từ một hàm tử F đến một hàm tử G, viết là F => G | @sec:fnt-natural |
-| $[\mathcal{C}, \mathcal{D}]$ | phạm trù hàm tử của hai phạm trù C và D, với các hàm tử từ C đến D làm vật | @sec:fnt-functor-categories |
+| $C(X, \mathbb{R})$ | vành các hàm thực liên tục trên một không gian $X$ | @sec:fnt-contravariant |
+| $F \Rightarrow G$ | một phép biến đổi tự nhiên từ một hàm tử $F$ đến một hàm tử $G$ | @sec:fnt-natural |
+| $[\mathcal{C}, \mathcal{D}]$ | phạm trù hàm tử của hai phạm trù $\mathcal{C}$ và $\mathcal{D}$, với các hàm tử từ $\mathcal{C}$ đến $\mathcal{D}$ làm vật | @sec:fnt-functor-categories |
 | $\beta \ast \alpha$ | cái hợp thành ngang của hai phép biến đổi tự nhiên | @sec:fnt-functor-categories |
 | $\mathsf{Cat}$ | phạm trù các phạm trù nhỏ và các hàm tử | @sec:fnt-cat |

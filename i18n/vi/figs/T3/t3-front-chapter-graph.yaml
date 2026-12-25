@@ -1,0 +1,19 @@
+# The labels of figs/T3/t3-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'1 Dirichlet series': '1 Chuỗi Dirichlet'
+'2 Zeta function': '2 Hàm zeta'
+'3 Prime numbers': '3 Số nguyên tố'
+'4 Characters': '4 Đặc trưng'
+'5 Progressions': '5 Cấp số cộng'
+'6 Zero-free regions': '6 Không điểm'
+'7 Explicit formula': '7 Công thức'
+'8 Siegel-Walfisz': '8 Siegel-Walfisz'
+'9 Exponential sums': '9 Tổng mũ'
+'10 Large sieve': '10 Sàng lớn'
+'11 Many moduli': '11 Nhiều môđun'
+'12 The hypothesis': '12 Giả thuyết'
+alt:
+  t3-front-chapter-graph: "Mười hai ô nhỏ, mỗi ô cho một chương của cuốn sách, với số của chương và một tên ngắn, nằm trong bốn khung có ghi tên của bốn phần. Ô của Chương 11, chương chứa cột mốc, được tô màu. Phần I là hàng trên cùng, với các Chương 1, 2 và 3 từ trái sang phải, một mũi tên từ 1 đến 2, và một mũi tên từ 1 vòng qua phía trên 2 đến 3. Phần II là hàng bên dưới, với Chương 4 ở bên trái, Chương 5 ở bên phải và một mũi tên từ 4 đến 5. Một mũi tên đi từ 2 xuống dưới và sang trái đến 4, và một mũi tên đi từ 3 thẳng xuống 5. Phần III là một cột ở bên phải, với Chương 6 ở trên cùng, Chương 7 bên dưới và Chương 8 ở dưới cùng, cùng các mũi tên đi xuống từ 6 đến 7 và từ 7 đến 8. Một mũi tên đi từ 5 sang phải và lên trên đến 6. Phần IV chiếm phía dưới bên trái, với các Chương 10, 11 và 9 từ trái sang phải và Chương 12 ở dưới Chương 11. Có một mũi tên từ 4 xuống 10 và một mũi tên từ 8 sang trái đến 9. Từ 10 và từ 9, mỗi ô có một mũi tên đến ô 11 nằm ở giữa, và một mũi tên đi xuống rồi đi ngang đến 12."

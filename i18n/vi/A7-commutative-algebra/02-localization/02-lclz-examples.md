@@ -1,7 +1,7 @@
 ---
 title: Địa phương hóa tại một phần tử và tại một iđêan nguyên tố
 source: content/A7-commutative-algebra/02-localization/02-lclz-examples.md
-source_hash: "710a7aa7"
+source_hash: "8d074989"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Có hai loại tập nhân gặp đi gặp lại: các lũy thừa của một p
 Cho $f \in A$ và $S = \{1, f, f^2, \dots\}$. Vành $A_f = S^{-1}A$ là địa phương hóa của $A$ tại phần tử $f$. Các phần tử của nó là các phân số $a/f^n$.
 :::
 
-Nếu $f$ lũy linh, với $f^n = 0$, thì $0 \in S$ và $A_f = 0$. @exr:lclz-nilpotent chứng minh chiều ngược lại. Vành $A_f$ cũng có một biểu diễn bằng cách thêm một biến.
+::: lean def:lclz-away
+:::
+
+Nếu $f$ lũy linh, với $f^n = 0$, thì $0 \in S$ và $A_f = 0$. @exr:lclz-nilpotent chứng minh chiều ngược lại. Vành $A_f$ cũng có một trình bày bằng cách thêm một biến.
 
 ::: proposition prop:lclz-away-quotient (Nghịch đảo một phần tử)
 Với $f \in A$ có một đẳng cấu $A[x]/(fx - 1) \to A_f$, trùng với ánh xạ chính tắc trên $A$ và biến $x$ thành $1/f$.
+:::
+
+::: lean prop:lclz-away-quotient
 :::
 
 Chứng minh là @exr:lclz-away-quotient. Trong $B = A[x]/(fx - 1)$ lớp của $f$ là phần tử khả nghịch với nghịch đảo $x$, nên @thm:lclz-universal cho một ánh xạ theo chiều ngược lại. Vậy $k[x]_x \cong k[x, y]/(xy - 1)$, vành của hypebol, và $k[x, y]_x \cong k[x, y, z]/(xz - 1)$, một mặt trong không gian. Phổ của $k[x, y]_x$ là $D(x)$, mặt phẳng bỏ đi một đường thẳng (@fig:lclz-away), như @sec:lclz-ideals chứng minh.
@@ -28,6 +34,9 @@ Với một iđêan nguyên tố $\mathfrak{p}$, tập $A \setminus \mathfrak{p}
 
 ::: definition def:lclz-at-prime (Địa phương hóa tại một iđêan nguyên tố)
 Cho $\mathfrak{p}$ là một iđêan nguyên tố của $A$ và $S = A \setminus \mathfrak{p}$. Vành $A_{\mathfrak{p}} = S^{-1}A$ là địa phương hóa của $A$ tại iđêan nguyên tố $\mathfrak{p}$. Các phần tử của nó là các phân số $a/s$ với $s \notin \mathfrak{p}$.
+:::
+
+::: lean def:lclz-at-prime
 :::
 
 Các phần tử nằm ngoài $\mathfrak{p}$ là các hàm không triệt tiêu tại điểm $\mathfrak{p}$. Vậy $A_{\mathfrak{p}}$ nhận làm mẫu số mọi hàm khác không tại $\mathfrak{p}$. Với $A = \mathbb{Z}$ và $\mathfrak{p} = (p)$, ta được $\mathbb{Z}_{(p)}$, các phân số $a/b$ với $p \nmid b$ của A4 (@prop:idom-local). Với một miền nguyên và $\mathfrak{p} = (0)$, ta được trường các thương. Trong $k[x, y]_{(x, y)}$ các mẫu số là các đa thức $h$ với $h(0, 0) \neq 0$. Các phần tử của nó là các hàm hữu tỉ xác định tại gốc tọa độ. @sec:lclz-ideals tìm các iđêan nguyên tố của $A_{\mathfrak{p}}$: chúng là các iđêan nguyên tố nằm trong $\mathfrak{p}$. Với $\mathbb{Z}_{(5)}$ đó là $(0)$ và $(5)$ (@fig:lclz-z-p).
@@ -50,6 +59,9 @@ Ta có $(\mathbb{Z}/12)_{(2)} \cong \mathbb{Z}/4$ và $(\mathbb{Z}/12)_{(3)} \co
 
 ::: proof
 Tại $(2)$ tập $S$ gồm các lớp lẻ. Ánh xạ $\mathbb{Z}/12 \to \mathbb{Z}/4$ biến các lớp lẻ thành phần tử khả nghịch, nên @thm:lclz-universal cho $\psi(a/s) = as^{-1}$, và ánh xạ này là toàn ánh. Nếu $as^{-1} = 0$ trong $\mathbb{Z}/4$ thì $4 \mid a$, nên $3a = 0$ trong $\mathbb{Z}/12$. Vì $3 \in S$ nên $a/s = 0$, và $\psi$ là đơn ánh. Tại $(3)$, lập luận tương tự đúng với $\mathbb{Z}/3$, dùng việc $4 \notin (3)$ triệt tiêu mọi bội của $3$.
+:::
+
+::: lean prop:lclz-z12
 :::
 
 Hạt nhân của $\mathbb{Z}/12 \to (\mathbb{Z}/12)_{(2)}$ là $(4)$: thừa số $3$ của $12$ trở thành phần tử khả nghịch, và chỉ còn lại thừa số $4$. Tương tự, $(\mathbb{Z}/n)_{(p)} \cong \mathbb{Z}/p^e$, trong đó $p^e$ là lũy thừa lớn nhất của $p$ chia hết $n$ (@exr:lclz-z12).

@@ -12,11 +12,11 @@ The angle form on $\mathbb{R}^2 \setminus \{0\}$. (a) The level rays of the angl
 
 The two words are the ones of N2 (@def:closed-form, @def:exact-form), now on a manifold.
 
-::: definition def:dfm-closed (Closed form)
+::: definition def:dfm-closed (Closed form) {lean="none: the definition uses the exterior derivative on a manifold, which this library has not defined yet"}
 A form $\omega \in \Omega^k(M)$ is closed if $d\omega = 0$.
 :::
 
-::: definition def:dfm-exact (Exact form)
+::: definition def:dfm-exact (Exact form) {lean="none: the definition uses the exterior derivative on a manifold, which this library has not defined yet"}
 A form $\omega \in \Omega^k(M)$ with $k \ge 1$ is exact if $\omega = d\eta$ for some $\eta \in \Omega^{k-1}(M)$.
 :::
 
@@ -28,7 +28,7 @@ The closed forms of degree $k$ form a vector space, and the exact ones form a su
 
 The angle form $d\theta = (-y \, dx + x \, dy)/(x^2 + y^2)$ on $\mathbb{R}^2 \setminus \{0\}$ is closed, and it is not exact (@prop:tlie-angle-form). Its pullback to the circle $S^1$ is the $1$-form $d\theta$ of the circle. On $S^1$ every $1$-form is closed, and the closed forms can be listed.
 
-::: proposition prop:dfm-angle-form (The closed forms of the circle)
+::: proposition prop:dfm-angle-form (The closed forms of the circle) {lean="none: this library has not stated it yet"}
 Let $\eta$ be a $1$-form on $S^1$, and let $c = \frac{1}{2\pi} \int_{S^1} \eta$, the line integral of @def:tlie-line-integral once around in the sense of increasing $\theta$. Then there is a smooth function $f$ on $S^1$, unique up to a constant, with
 $$ \eta = c \, d\theta + df . $$ {#eq:dfm-circle-forms}
 So $\eta$ is exact if and only if its integral is $0$, and $d\theta$ is not exact.
@@ -44,7 +44,7 @@ The closed $1$-forms of $S^1$ modulo the exact ones are thus a line, spanned by 
 
 The area form $\omega$ of $S^2$ is closed. It is the pullback of a closed form on $\mathbb{R}^3 \setminus \{0\}$ that is the flux form of the field $p/\lvert p \rvert^3$ of a point charge.
 
-::: proposition prop:dfm-area-form-closed (The area form is closed)
+::: proposition prop:dfm-area-form-closed (The area form is closed) {lean="none: this library has not stated it yet"}
 Let $r = \lvert p \rvert$, and let $\sigma = \Phi / r^3$ on $\mathbb{R}^3 \setminus \{0\}$, with $\Phi$ as in @eq:dfm-area-form-r3.
 
 1. $\sigma$ is closed.

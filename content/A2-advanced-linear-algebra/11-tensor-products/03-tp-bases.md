@@ -17,6 +17,9 @@ So every pure tensor is a combination of the $e_i \otimes f_j$, and by @prop:tp-
 *Independence.* Let $\varepsilon_1, \dots, \varepsilon_m$ be the dual basis of $V^{*}$ and $\varphi_1, \dots, \varphi_n$ the dual basis of $W^{*}$ (@thm:dual-basis): $\varepsilon_k(v) = v_k$ and $\varphi_l(w) = w_l$. For each pair $(k, l)$ the map $(v, w) \mapsto \varepsilon_k(v)\varphi_l(w)$ is bilinear, so there is a linear map $c_{kl} : V \otimes W \to F$ with $c_{kl}(v \otimes w) = v_k w_l$. In particular $c_{kl}(e_i \otimes f_j)$ is 1 when $(i, j) = (k, l)$ and 0 otherwise. If $\sum_{i, j} t_{ij}\, e_i \otimes f_j = 0$, apply $c_{kl}$ to get $t_{kl} = 0$. This holds for every $(k, l)$.
 :::
 
+::: lean thm:tp-basis
+:::
+
 The same proof works for spaces of infinite dimension with bases $(e_i)_{i \in I}$ and $(f_j)_{j \in J}$: the $e_i \otimes f_j$ form a basis of $V \otimes W$. In particular $F[x] \otimes F[y]$ has the basis $x^a \otimes y^b$, and it is isomorphic to the space $F[x, y]$ of polynomials in two variables by $p \otimes q \mapsto p(x)q(y)$.
 
 ## Tensors as matrices
@@ -34,9 +37,12 @@ The tensor depends only on $v$ and $w$; the matrix depends also on the bases. If
 The **tensor rank** of $t \in V \otimes W$ is the least number $r$ such that $t$ is a sum of $r$ pure tensors. The zero tensor has rank 0.
 :::
 
+::: lean def:tp-tensor-rank
+:::
+
 The nonzero pure tensors are the tensors of rank 1. For a tensor in two factors the rank is a familiar number.
 
-::: proposition prop:tp-rank-matrix (Tensor rank is matrix rank)
+::: proposition prop:tp-rank-matrix (Tensor rank is matrix rank) {lean="none: this library has the tensor rank, but not its link with the rank of the coefficient matrix; the proof is long"}
 The tensor rank of $t \in V \otimes W$ is the rank of its coefficient matrix in any pair of bases.
 :::
 
@@ -60,6 +66,9 @@ $$ (V_1 \oplus V_2) \otimes W \to (V_1 \otimes W) \oplus (V_2 \otimes W), \qquad
 
 ::: proof
 Each map comes from a bilinear map by the universal property, which also makes it unique, and it sends a basis to a basis by @thm:tp-basis. For the first, $(v, w) \mapsto w \otimes v$ is bilinear, and the map sends $e_i \otimes f_j$ to $f_j \otimes e_i$. @ex:tp-f-tensor-v did the third. The second needs one more step, because $(U \otimes V) \otimes W$ is built from the space $U \otimes V$; @exr:tp-associative does it, and @exr:tp-distributive does the fourth.
+:::
+
+::: lean thm:tp-isomorphisms
 :::
 
 The isomorphisms hold for spaces of any dimension, with the same proofs and inverse maps in place of bases [@roman2008, Chapter 14]. Because of the second one we write $U \otimes V \otimes W$ and $u \otimes v \otimes w$ without brackets.

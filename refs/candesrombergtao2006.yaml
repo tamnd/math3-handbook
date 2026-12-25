@@ -1,0 +1,12 @@
+key: candesrombergtao2006
+type: article
+authors: [Emmanuel J. Candès, Justin Romberg, Terence Tao]
+title: "Robust uncertainty principles: exact signal reconstruction from highly incomplete frequency information"
+journal: "IEEE Transactions on Information Theory"
+volume: 52
+number: 2
+year: 2006
+pages: 489-509
+doi: 10.1109/TIT.2005.862083
+open: false
+note: "Recovers sparse signals from a few random Fourier coefficients, and shows a phantom that total variation recovers from data on 22 lines."

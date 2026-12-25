@@ -11,6 +11,9 @@ Let $\psi$ be a class function on $H$ and $\varphi$ a class function on $G$. The
 $$ \langle \operatorname{Ind}_H^G\psi, \varphi \rangle_G = \langle \psi, \operatorname{Res}^G_H\varphi \rangle_H. $$
 :::
 
+::: lean thm:indr-frobenius-reciprocity
+:::
+
 We call this identity **Frobenius reciprocity**. It says that $\operatorname{Ind}$ and $\operatorname{Res}$ are adjoint for the inner products of class functions.
 
 ::: proof
@@ -38,7 +41,7 @@ The degrees agree: $\operatorname{Ind}\psi(1) = 2\psi(1)$ is $2$ in each case.
 The irreducible characters of $S_3$ (top) and of $C_3$ (bottom). An edge joins $\chi$ and $\psi$ when $m(\chi, \psi) = \langle \operatorname{Res}\chi, \psi \rangle = \langle \chi, \operatorname{Ind}\psi \rangle$ is not $0$, and here each such number is $1$. The edges below a character of $S_3$ give its restriction. The edges above a character of $C_3$ give its induced character.
 :::
 
-::: corollary cor:indr-constituent (Constituents of induced characters)
+::: corollary cor:indr-constituent (Constituents of induced characters) {lean="none: Mathlib has induced representations but not the formula for their characters, and the proof is left to a later pass"}
 Let $\chi \in \operatorname{Irr}(G)$.
 
 1. There is a $\psi \in \operatorname{Irr}(H)$ with $m(\chi, \psi) \ne 0$. Each such $\psi$ is a constituent of $\operatorname{Res}\chi$, and $\chi$ is then a constituent of $\operatorname{Ind}\psi$.
@@ -62,6 +65,9 @@ In particular, $\operatorname{Ind}\operatorname{Res}\varphi = \varphi \cdot \ope
 
 ::: proof
 For $x, g \in G$, if $x^{-1}gx \in H$, then $\varphi(x^{-1}gx) = \varphi(g)$. So $(\psi \cdot \operatorname{Res}\varphi)^{\circ}(x^{-1}gx) = \psi^{\circ}(x^{-1}gx)\varphi(g)$ for all $x$, and this holds also when $x^{-1}gx \notin H$, since then both sides are $0$. Sum over $x$ and divide by $|H|$. The second claim is the case $\psi = 1$.
+:::
+
+::: lean prop:indr-push-pull
 :::
 
 The module form is $\operatorname{Ind}(W \otimes \operatorname{Res}V) \cong \operatorname{Ind}W \otimes V$ (@exr:indr-push-pull-modules). For example, let $H = C_2 = \{1, (1\ 2)\}$ in $S_3$, so that $\operatorname{Ind}1 = 3, 1, 0$. Then

@@ -1,7 +1,7 @@
 ---
 title: Bảy nhóm diềm
 source: content/G2-classical-geometry/04-wallpaper-groups/02-wpg-frieze.md
-source_hash: "83c485bf"
+source_hash: "e27a0165"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bảy nhóm diềm. Mỗi hàng là quỹ đạo của một lá cờ dưới t�
 Một **nhóm diềm** là một nhóm rời rạc các phép đẳng cự $G$ có tập các vectơ tịnh tiến là $\Lambda = \mathbb{Z}\mathbf{u}$ với một vectơ $\mathbf{u} \ne 0$.
 :::
 
+::: lean def:wpg-frieze-group
+:::
+
 Nhóm của hàng trên cùng trong @fig:wpg-friezes được sinh bởi $\tau_{(1, 0)}$. Nó là một nhóm diềm. Nhóm của bàn cờ trong @ex:wpg-chessboard không phải là một nhóm diềm, vì nó có hai phép tịnh tiến độc lập. Các nhóm hữu hạn của @thm:ipl-leonardo cũng không phải là nhóm diềm.
 
 Cho $G$ là một nhóm diềm. Ta liên hợp $G$ bởi một phép đồng dạng $x \mapsto kQx$, với $k > 0$ và $Q$ là một ma trận quay, biến $\mathbf{u}$ thành $(1, 0)$. Theo @prop:ipl-conjugation, nhóm liên hợp lại là một nhóm các phép đẳng cự, và các phép tịnh tiến của nó là các lũy thừa của $\tau = \tau_{(1, 0)}$. Vậy từ đây trở đi $\Lambda = \mathbb{Z}(1, 0)$. Như trong @prop:ipl-o2, ta viết $S_0 = \operatorname{diag}(1, -1)$ và $S_{\pi/2} = \operatorname{diag}(-1, 1)$ cho các ma trận phản xạ qua trục $x$ và qua trục $y$.
@@ -26,7 +29,7 @@ Theo @prop:wpg-point-group-acts, mỗi $A$ thuộc $G_0$ biến $\Lambda$ lên $
 - Một phần tử $r(x) = S_{\pi/2}x + b$ có $r^2 = \tau_{S_{\pi/2}b + b} = \tau_{(0, 2b_2)}$. Phần tử này thuộc $T$ chỉ khi $b_2 = 0$, và khi đó $r$ là phép phản xạ qua đường thẳng đứng $x = b_1/2$.
 - Một phần tử $s(x) = S_0 x + b$ có $s^2 = \tau_{(2b_1, 0)}$, nên $2b_1$ là một số nguyên. Nếu $b_1$ là một số nguyên thì $\tau^{-b_1}s$ là phép phản xạ qua đường thẳng nằm ngang $y = b_2/2$. Nếu $b_1$ là một số nguyên cộng $1/2$ thì $s$ là một phép đối xứng trượt dọc theo đường thẳng đó, và không có phần tử nào với ma trận $S_0$ là một phép phản xạ.
 
-::: theorem thm:wpg-seven-friezes (Bảy nhóm diềm)
+::: theorem thm:wpg-seven-friezes (Bảy nhóm diềm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi nhóm diềm liên hợp qua một phép đồng dạng với đúng một trong bảy nhóm của bảng. Mỗi nhóm của bảng được sinh bởi $\tau = \tau_{(1, 0)}$ và các ánh xạ ở cột cuối.
 
 | Tên | Quốc tế | Orbifold | $G_0$ | Phần tử sinh ngoài $\tau$ |

@@ -2,10 +2,10 @@
 title: Polygonal regions and the axioms of area
 ---
 
-A triangle, in this book, is three segments. Its area belongs to the part of the plane that the segments fence in. So first we name that part. A point is inside the triangle $ABC$ when three things hold. It lies on the side of the line $BC$ where $A$ is, on the side of the line $CA$ where $B$ is, and on the side of the line $AB$ where $C$ is (Axiom 3, @def:prf-axiom-plane). The triangle together with the points inside it is the *triangular region* $ABC$.
+A triangle, in this book, is three segments. Its area belongs to the part of the plane that the segments fence in. So first we name that part. A point is inside the triangle $ABC$ when three things hold. It lies on the same side of the line $BC$ as $A$, of the line $CA$ as $B$, and of the line $AB$ as $C$ (Axiom 3, @def:prf-axiom-plane). The triangle together with the points inside it is the *triangular region* $ABC$.
 
 ::: definition def:ara-polygonal-region (Polygonal region)
-A **polygonal region** is a figure that can be cut into finitely many triangular regions, so that any two of the triangular regions meet in at most a common vertex or a piece of a common side. Two regions *do not overlap* when no point is inside both of them. They may share points of their edges.
+A **polygonal region** is a figure that can be cut into finitely many triangular regions, so that any two of them meet in at most a common vertex or a piece of a common side. Two regions *do not overlap* when no point is inside both of them. They may share points of their edges.
 :::
 
 The region of a convex polygon is a polygonal region: the diagonals from one vertex cut it into triangles, as in the proof of @thm:pll-polygon-sum. @fig:ara-regions shows a region with a dent, cut into triangles in two ways. The L of @fig:ara-opening is a polygonal region, and so is a figure made of two squares that touch only at a corner. A circular disc is not, because no finite set of triangles fills it exactly.

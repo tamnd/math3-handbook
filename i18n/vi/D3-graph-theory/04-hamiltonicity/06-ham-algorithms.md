@@ -1,7 +1,7 @@
 ---
 title: Thuật toán
 source: content/D3-graph-theory/04-hamiltonicity/06-ham-algorithms.md
-source_hash: "4db60608"
+source_hash: "6295a637"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chưa biết một phép kiểm tra hiệu quả nào cho chu trình Hamilton. B
 
 Một phép tìm kiếm qua mọi thứ tự của các đỉnh mất thời gian tỉ lệ với $n!$. Bellman, và trong cùng năm đó Held và Karp, đưa ra một phương pháp dựa trên các tập hợp [@bellman1962; @held1962]. Cố định một đỉnh $0$. Với một tập $S$ chứa $0$ và một đỉnh $v \in S$, gọi $R(S, v)$ là đúng khi có một đường đi từ $0$ tới $v$ có tập đỉnh đúng bằng $S$.
 
-::: theorem thm:ham-held-karp (Bellman, Held và Karp)
+::: theorem thm:ham-held-karp (Bellman, Held và Karp) {lean="none: a statement about the running time of an algorithm"}
 Giá trị $R(\{0\}, 0)$ là đúng, và với $\lvert S \rvert \ge 2$ và $v \in S - \{0\}$,
 $$ R(S, v) = \bigvee_{w \in S - \{v\},\ wv \in E} R(S - \{v\}, w) . $$
 Đồ thị $G$ với $n \ge 3$ là đồ thị Hamilton khi và chỉ khi $R(V, v)$ đúng với một láng giềng $v$ nào đó của $0$. Phép kiểm tra mất thời gian tỉ lệ với $2^n n^2$.

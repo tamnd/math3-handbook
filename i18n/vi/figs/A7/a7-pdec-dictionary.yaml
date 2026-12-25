@@ -1,0 +1,9 @@
+# The labels of figs/A7/a7-pdec-dictionary.py in Vietnamese.
+'$\text{primary component } \mathfrak{q}_i$': '$\text{thành phần nguyên sơ } \mathfrak{q}_i$'
+'a piece of $V(I)$ with extra structure': 'một mảnh của $V(I)$ có thêm cấu trúc'
+'$\text{associated prime } \mathfrak{p}_i$': '$\text{iđêan nguyên tố liên kết } \mathfrak{p}_i$'
+'the generic point of that piece': 'điểm tổng quát của mảnh đó'
+'$\text{isolated prime } (x)$': '$\text{iđêan nguyên tố cô lập } (x)$'
+'an irreducible component: the line $x = 0$': 'một thành phần bất khả quy: đường thẳng $x = 0$'
+'$\text{embedded prime } (x, y)$': '$\text{iđêan nguyên tố nhúng } (x, y)$'
+'an embedded point: the origin': 'một điểm nhúng: gốc tọa độ'

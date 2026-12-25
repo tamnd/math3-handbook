@@ -1,3 +1,6 @@
 # The labels of figs/S16/s16-prf-logic.py in Vietnamese.
 'rectangles': 'hình chữ nhật'
 'squares': 'hình vuông'
+alt:
+  s16-prf-converse: Một hình tròn lớn được tô màu, ghi hình chữ nhật. Bên trong, lệch về bên phải, là một hình tròn nhỏ hơn ghi hình vuông, không tô màu. Một chấm R nằm trong hình tròn lớn, ở ngoài hình tròn nhỏ.
+  s16-prf-three-lines: 'Ba đường thẳng đi qua O: AD nằm ngang, A ở bên trái; BE từ B ở trên bên trái đến E ở dưới bên phải; FC từ F ở dưới bên trái đến C ở trên bên phải. Góc AOB ghi 40 độ và góc BOC ghi 75 độ; không có góc nào khác được ghi.'

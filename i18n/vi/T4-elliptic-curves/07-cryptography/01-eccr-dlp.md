@@ -1,19 +1,19 @@
 ---
-title: Logarit rời rạc trên một đường cong
+title: Lôgarit rời rạc trên một đường cong
 source: content/T4-elliptic-curves/07-cryptography/01-eccr-dlp.md
 source_hash: "305a16a6"
 translator: agent
 reviewed_by: ""
 ---
 
-T1 đã dựng [[diffie-hellman|trao đổi khóa Diffie-Hellman]] trên các lũy thừa của một căn nguyên thủy modulo một số nguyên tố $p$. Độ an toàn của nó dựa trên [[discrete-logarithm|logarit rời rạc]]: từ $g$ và $g^k$, tìm $k$. Mọi nhóm cyclic hữu hạn đều cho cùng bài toán đó. Mục này dùng nhóm các điểm của một đường cong eliptic trên một trường hữu hạn, viết theo lối cộng.
+T1 đã dựng [[diffie-hellman|trao đổi khóa Diffie-Hellman]] trên các lũy thừa của một căn nguyên thủy modulo một số nguyên tố $p$. Độ an toàn của nó dựa trên [[discrete-logarithm|lôgarit rời rạc]]: từ $g$ và $g^k$, tìm $k$. Mọi nhóm cyclic hữu hạn đều cho cùng bài toán đó. Mục này dùng nhóm các điểm của một đường cong eliptic trên một trường hữu hạn, viết theo lối cộng.
 
 ## Bài toán
 
 Cho $E$ là một đường cong eliptic trên $\mathbb{F}_q$, và cho $G \in E(\mathbb{F}_q)$ có cấp $n$. Ánh xạ $k \mapsto kG$ là một song ánh từ $\{0, 1, \dots, n - 1\}$ lên nhóm con cyclic $\langle G \rangle$. Các lũy thừa $g^k$ trở thành các bội $kG$, và các tích trở thành các tổng.
 
-::: definition def:eccr-dlp (Logarit rời rạc trên đường cong eliptic)
-Cho $E$ là một đường cong eliptic trên một trường hữu hạn $\mathbb{F}_q$, cho $G \in E(\mathbb{F}_q)$ là một điểm cấp $n$, và cho $Q \in \langle G \rangle$. **Bài toán logarit rời rạc trên đường cong eliptic** là tìm số nguyên $k$ với $0 \leq k < n$ và $Q = kG$. Số $k$ này là logarit rời rạc của $Q$ theo cơ số $G$.
+::: definition def:eccr-dlp (Lôgarit rời rạc trên đường cong eliptic)
+Cho $E$ là một đường cong eliptic trên một trường hữu hạn $\mathbb{F}_q$, cho $G \in E(\mathbb{F}_q)$ là một điểm cấp $n$, và cho $Q \in \langle G \rangle$. **Bài toán lôgarit rời rạc trên đường cong eliptic** là tìm số nguyên $k$ với $0 \leq k < n$ và $Q = kG$. Số $k$ này là lôgarit rời rạc của $Q$ theo cơ số $G$.
 :::
 
 Ánh xạ thuận thì nhanh: @sec:eccr-scalar tính $kG$ bằng khoảng $2 \log_2 k$ phép toán nhóm. Chưa có phương pháp nào được biết là đảo ngược được nó cho một đường cong tổng quát trong thời gian đa thức theo $\log n$. @sec:eccr-attacks mô tả các phương pháp hiện có.
@@ -23,7 +23,7 @@ Lấy $E : y^2 = x^3 + x + 1$ trên $\mathbb{F}_{101}$ và $G = (8, 4)$, là m�
 $$ x(2G) = 62^2 - 2 \cdot 8 \equiv 91 , \qquad y(2G) = 62(8 - 91) - 4 \equiv 1 . $$
 Dây cung qua $G$ và $2G$ có hệ số góc $(1 - 4)/(91 - 8) = -3/83 \equiv 17$, và cho $3G = (89, 33)$. Tiếp tuyến tại $3G$ có hệ số góc $29/66 \equiv 54$, và cho $6G = (11, 38)$.
 
-Điểm $G$ có cấp 105. Thật vậy, $105G = O$, còn $35G$, $21G$ và $15G$ đều khác $O$. Vậy 105 chia hết $\#E(\mathbb{F}_{101})$. Chặn Hasse (@thm:ecff-hasse) cho $\#E(\mathbb{F}_{101}) \leq 102 + 2\sqrt{101} < 123$, nên $\#E(\mathbb{F}_{101}) = 105$ và $G$ sinh ra cả nhóm.
+Điểm $G$ có cấp 105. Thật vậy, $105G = O$, còn $35G$, $21G$ và $15G$ đều khác $O$. Vậy 105 chia hết $\#E(\mathbb{F}_{101})$. Cận Hasse (@thm:ecff-hasse) cho $\#E(\mathbb{F}_{101}) \leq 102 + 2\sqrt{101} < 123$, nên $\#E(\mathbb{F}_{101}) = 105$ và $G$ sinh ra cả nhóm.
 :::
 
 Các bội của $G$ đi qua cả 105 điểm, theo một thứ tự trông như ngẫu nhiên (@fig:eccr-opening). Điểm $Q = (64, 66)$ là $47G$, nhưng không có gì trong các tọa độ cho biết điều đó.
@@ -52,9 +52,9 @@ Trên đường cong của @ex:eccr-f101, Alice lấy $a = 6$ và gửi $A = 6G 
 Bob tính $11A$ và cũng được $(32, 28)$. Cả hai đều tìm ra $66G$, và không ai biết được số bí mật của người kia.
 :::
 
-Một kẻ nghe lén, Eve, thấy $E$, $G$, $A$ và $B$, và muốn có $abG$. Nếu giải được bài toán logarit rời rạc, cô tìm $a$ từ $A$ rồi tính $aB$. Trong trường hợp tổng quát, người ta chưa biết có cách nào nhanh hơn để lấy $abG$ từ $A$ và $B$ hay không.
+Một kẻ nghe lén, Eve, thấy $E$, $G$, $A$ và $B$, và muốn có $abG$. Nếu giải được bài toán lôgarit rời rạc, cô tìm $a$ từ $A$ rồi tính $aB$. Trong trường hợp tổng quát, người ta chưa biết có cách nào nhanh hơn để lấy $abG$ từ $A$ và $B$ hay không.
 
-Vì sao chuyển từ $(\mathbb{Z}/p\mathbb{Z})^\times$ sang các đường cong? Trong $(\mathbb{Z}/p\mathbb{Z})^\times$, các phương pháp sàng tìm logarit rời rạc trong thời gian dưới mũ, nên $p$ phải có hàng nghìn bit. Thời gian như vậy chậm hơn mọi lũy thừa của $\log p$ nhưng nhanh hơn mọi lũy thừa của $p$ (@eq:eccr-subexp). Miller nhận xét rằng sàng không có bản tương tự nào được biết trên một đường cong tổng quát [@miller1986]. Koblitz đưa ra cùng đề xuất một cách độc lập [@koblitz1987]. Vậy một nhóm đường cong có khoảng $2^{256}$ phần tử cho độ an toàn của một nhóm nhân lớn hơn nhiều (@sec:eccr-attacks).
+Vì sao chuyển từ $(\mathbb{Z}/p\mathbb{Z})^\times$ sang các đường cong? Trong $(\mathbb{Z}/p\mathbb{Z})^\times$, các phương pháp sàng tìm lôgarit rời rạc trong thời gian dưới mũ, nên $p$ phải có hàng nghìn bit. Thời gian như vậy chậm hơn mọi lũy thừa của $\log p$ nhưng nhanh hơn mọi lũy thừa của $p$ (@eq:eccr-subexp). Miller nhận xét rằng sàng không có bản tương tự nào được biết trên một đường cong tổng quát [@miller1986]. Koblitz đưa ra cùng đề xuất một cách độc lập [@koblitz1987]. Vậy một nhóm đường cong có khoảng $2^{256}$ phần tử cho độ an toàn của một nhóm nhân lớn hơn nhiều (@sec:eccr-attacks).
 
 Gói `examples/T4/ecc` có một phiên bản đồ chơi của phép trao đổi. Nhóm `Toy` của nó là một đường cong trên $\mathbb{F}_p$ với $p = 2^{61} - 1$, có cấp nhóm là một số nguyên tố $N$ gần $2^{61}$. Mỗi bên giữ một số bí mật $d$, công bố $dG$, và lấy tọa độ $x$ của $d$ nhân với khóa công khai của bên kia làm khóa dùng chung.
 

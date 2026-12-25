@@ -54,7 +54,7 @@ so the two limits are equal, and the number of correct digits roughly doubles at
 The arithmetic-geometric mean of $\sqrt2$ and $1$. Row $n$ shows the interval $[b_n, a_n]$. The lengths of the intervals are $0.414$, $0.018$, $3.3 \cdot 10^{-5}$ and $1.2 \cdot 10^{-10}$, and the last row is the point $M(\sqrt 2, 1) = 1.19814023$.
 :::
 
-::: theorem thm:ell-agm-period (Gauss)
+::: theorem thm:ell-agm-period (Gauss) {lean="none: needs the substitution of Gauss in an elliptic integral and a limit under the integral; the proof is long"}
 For $a \ge b > 0$,
 $$ \int_0^{\pi/2} \frac{d\varphi}{\sqrt{a^2 \cos^2 \varphi + b^2 \sin^2 \varphi}} = \int_0^{\infty} \frac{dt}{\sqrt{(t^2 + a^2)(t^2 + b^2)}} = \frac{\pi}{2 M(a, b)} . $$ {#eq:ell-agm-period}
 :::

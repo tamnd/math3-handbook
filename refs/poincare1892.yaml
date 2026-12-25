@@ -1,0 +1,10 @@
+key: poincare1892
+type: book
+authors: [Henri Poincaré]
+title: Les méthodes nouvelles de la mécanique céleste, tome I
+publisher: Gauthier-Villars
+address: Paris
+year: 1892
+url: https://archive.org/details/lesmthodesnouv001poin
+open: true
+note: Solutions périodiques, non-existence des intégrales uniformes, solutions asymptotiques. Chapter 5 proves that, outside exceptional cases, canonical equations with a small parameter have no analytic uniform integral other than F = const.

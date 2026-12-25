@@ -14,6 +14,9 @@ $$ f(x; \eta) = h(x) \exp\big( \eta \cdot T(x) - A(\eta) \big) , \qquad A(\eta) 
 with a sum in place of the integral for mass functions. Then $\eta$ is the **natural parameter**, and $A$ is the **log-normalizer**. The natural parameter space is the set of $\eta$ with $A(\eta) < \infty$.
 :::
 
+::: lean def:pest-exponential-family
+:::
+
 The function $A$ is not a free choice. It is the logarithm of the constant that makes $f$ a mass or density function, so it is fixed by $h$ and $T$. The set where $h(x) > 0$ is the same for all parameters. This is a strong restriction, and we return to it in @pit:pest-expfam-support.
 
 ::: example ex:pest-expfam-cases
@@ -42,6 +45,9 @@ and the vector of sums $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$ is 
 The product of the exponentials is the exponential of the sum, which gives the formula. It has the form $g(t(x); \theta) \, h_n(x)$ of @thm:pest-factorization, with $t(x)$ the vector of sums, $h_n(x) = \prod_i h(x_i)$ and $g(t; \theta) = \exp\big( \sum_j \eta_j(\theta) t_j - n B(\theta) \big)$.
 :::
 
+::: lean prop:pest-expfam-sufficient
+:::
+
 So for any $n$ the data reduce to $k$ numbers: $\sum_i X_i$ for the Bernoulli, Poisson and exponential models, $(\sum_i X_i, \sum_i X_i^2)$ for the normal model, and $(\sum_i \ln X_i, \sum_i X_i)$ for the gamma model.
 
 The log-normalizer carries the moments of $T$. @fig:pest-expfam shows it for the Poisson model.
@@ -56,6 +62,9 @@ In particular $A$ is convex on the interior of the natural parameter space.
 We write the proof for densities; for mass functions replace the integrals by sums. For $s$ so small that $\eta + s$ is in the natural parameter space,
 $$ E_\eta e^{sT} = \int h(x) \, e^{(\eta + s) T(x) - A(\eta)} \, dx = e^{A(\eta + s) - A(\eta)} \int h(x) \, e^{(\eta + s) T(x) - A(\eta + s)} \, dx = e^{A(\eta + s) - A(\eta)} , $$
 because the last integral is the total mass of the law with the parameter $\eta + s$. So the moment generating function $M(s) = e^{A(\eta + s) - A(\eta)}$ of $T$ is finite near $s = 0$ (@def:mgf). Then $M$ has derivatives of all orders at 0, and so does $A(\eta + s) = A(\eta) + \ln M(s)$. By @thm:mgf-moments, $E_\eta T = M'(0) = A'(\eta)$ and $E_\eta T^2 = M''(0) = A''(\eta) + A'(\eta)^2$. So $\operatorname{Var}_\eta T = A''(\eta) \ge 0$, and $A$ is convex.
+:::
+
+::: lean prop:pest-expfam-moments
 :::
 
 ::: figure fig:pest-expfam {fig=p2-pest-expfam width=0.75}

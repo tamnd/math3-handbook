@@ -12,6 +12,9 @@ $$ g \circ_T f = \mu_Z \circ T(g) \circ f , $$
 and the identity of $X$ is $\eta_X$.
 :::
 
+::: lean def:mnd-kleisli
+:::
+
 The laws of a category follow from the laws of the monad. For $f \colon X \to T(Y)$, naturality of $\eta$ and the left unit law give $f \circ_T \eta_X = \mu_Y \circ T(f) \circ \eta_X = \mu_Y \circ \eta_{T(Y)} \circ f = f$. The right unit law gives $\eta_Y \circ_T f = \mu_Y \circ T(\eta_Y) \circ f = f$. For $h \colon Z \to T(W)$, naturality of $\mu$ and the associative law give
 $$ h \circ_T (g \circ_T f) = \mu_W \circ \mu_{T(W)} \circ T(T(h)) \circ T(g) \circ f = \mu_W \circ T(\mu_W \circ T(h) \circ g) \circ f = (h \circ_T g) \circ_T f . $$
 
@@ -23,6 +26,9 @@ The Kleisli category of the maybe monad is isomorphic to the category $\mathsf{P
 
 ::: proof
 Each partial function from $X$ to $Y$ comes from exactly one map $X \to Y + 1$, so the functor is a bijection on each hom-set. The identity $\eta_X$ is the inclusion $X \to X + 1$, which is defined everywhere. Let $f \colon X \to Y + 1$ and $g \colon Y \to Z + 1$. The map $T(g)$ is $g$ on $Y$ and sends $\ast$ to the outer new point, and $\mu_Z$ merges the two new points. So $(g \circ_T f)(x)$ is $g(f(x))$ when $f(x) \in Y$, and $\ast$ when $f(x) = \ast$. This is the composite of partial functions: it is defined at $x$ when $f$ is defined at $x$ and $g$ is defined at $f(x)$.
+:::
+
+::: lean prop:mnd-maybe-partial
 :::
 
 @fig:mnd-kleisli computes one composite of partial functions in this way.
@@ -45,6 +51,9 @@ The package `monad` composes Kleisli morphisms by @alg:mnd-kleisli.
 4. return $h$
 :::
 
+::: lean alg:mnd-kleisli
+:::
+
 The cost is $O(|X|)$ steps after the tables of step 1, which cost $O(|T(Y)| + |T(T(Z))|)$. Here is the loop.
 
 ```go file=examples/F6/monad/monad.go region=kleisli
@@ -62,6 +71,9 @@ for x, y := range f {
 Let $T$ be a monad on $\mathcal{C}$. The **Eilenberg-Moore category** $\mathcal{C}^T$ has the algebras for $T$ as its objects and the morphisms of algebras as its morphisms. The forgetful functor $U^T \colon \mathcal{C}^T \to \mathcal{C}$ sends $(X, a)$ to $X$.
 :::
 
+::: lean def:mnd-eilenberg-moore
+:::
+
 By @sec:mnd-algebras, the Eilenberg-Moore category of the list monad is $\mathsf{Mon}$, and that of the maybe monad is the category of pointed sets. That of the power set monad is the category of complete lattices and maps that preserve least upper bounds.
 
 ::: theorem thm:mnd-eilenberg-moore (Every monad comes from an adjunction)
@@ -74,6 +86,9 @@ Let $T$ be a monad on $\mathcal{C}$.
 ::: proof
 1. The pair $(T(X), \mu_X)$ is the free algebra of @sec:mnd-algebras, and $T(f)$ is a morphism of algebras. The associative law $b \circ \mu_Y = b \circ T(b)$ says that $b \colon (T(Y), \mu_Y) \to (Y, b)$ is a morphism of algebras. For a morphism of algebras $h \colon (Y, b) \to (Y', b')$, naturality of the counit is $h \circ b = b' \circ T(h)$, which is the definition. The triangle identities are $\mu_X \circ T(\eta_X) = 1$ and $b \circ \eta_Y = 1$, the right unit law and the unit law of the algebra. By @thm:adj-unit-counit this is an adjunction. Its monad is $U^T F^T = T$, with unit $\eta$ and multiplication $U^T(\mu_X) = \mu_X$.
 2. The functor $F_T$ preserves composites, since $F_T(g) \circ_T F_T(f) = \mu \circ T(\eta) \circ T(g) \circ \eta \circ f = \eta \circ g \circ f$ by the unit law and the naturality of $\eta$. The functor $G_T$ preserves composites, since $G_T(g \circ_T f) = \mu \circ T(\mu) \circ T(T(g)) \circ T(f) = \mu \circ T(g) \circ \mu \circ T(f)$ by the associative law and the naturality of $\mu$. Both preserve identities, since $F_T(1_X) = \eta_X$ and $G_T(\eta_X) = \mu_X \circ T(\eta_X) = 1$. The hom-sets $\mathcal{C}_T(F_T(X), Y)$ and $\mathcal{C}(X, G_T(Y))$ are both the set of morphisms $X \to T(Y)$. In terms of unit and counit, the unit is $\eta_X$ and the counit at $Y$ is $1_{T(Y)}$, read as a Kleisli morphism $T(Y) \to Y$. The triangle identities are $1_{T(X)} \circ_T (\eta_{T(X)} \circ \eta_X) = \eta_X$ and $\mu_Y \circ \eta_{T(Y)} = 1$. For $g \colon Y \to T(Y')$, naturality of the counit says $\mu_{Y'} \circ T(g) = \mu_{Y'} \circ \eta_{T(Y')} \circ \mu_{Y'} \circ T(g)$, which is the left unit law. Last, $G_T F_T(f) = \mu_Y \circ T(\eta_Y) \circ T(f) = T(f)$ and $G_T(1_{T(X)}) = \mu_X$.
+:::
+
+::: lean thm:mnd-eilenberg-moore
 :::
 
 ## Kleisli is initial, Eilenberg-Moore is terminal
@@ -89,6 +104,9 @@ Let $F \dashv G$ be an adjunction with unit $\eta$, counit $\varepsilon$ and mon
 
 1. There is exactly one functor $K \colon \mathcal{D} \to \mathcal{C}^T$ with $U^T \circ K = G$ and $K \circ F = F^T$. It is $K(Y) = (G(Y), G(\varepsilon_Y))$ and $K(h) = G(h)$.
 2. There is exactly one functor $L \colon \mathcal{C}_T \to \mathcal{D}$ with $G \circ L = G_T$ and $L \circ F_T = F$. It is $L(X) = F(X)$ and $L(f) = \varepsilon_{F(Y)} \circ F(f)$ for $f \colon X \to T(Y)$.
+:::
+
+::: lean thm:mnd-initial-terminal
 :::
 
 The functor $K$ is the **comparison functor** of the adjunction.

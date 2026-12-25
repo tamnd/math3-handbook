@@ -1,7 +1,7 @@
 ---
 title: Tích phân chu tuyến
 source: content/N5-complex-analysis/03-cauchy-theorem/02-cint-contour-integral.md
-source_hash: "569b843a"
+source_hash: "a13285d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Cho $\gamma$, $\gamma_1$ và $\gamma_2$ là các đường cong trơn từng kh�
 
 ::: proof
 Phần 1 đúng vì tích phân trên $[a, b]$ là tuyến tính. Phần 2 và 3 suy ra từ @eq:cint-real-parts và @thm:line-integral-reparametrization, hoặc trực tiếp từ phép đổi biến $t = \varphi(s)$, với $\varphi(s) = a + b - s$ cho phần 3. Phần 4 đúng vì đường cong nối là $\gamma_1$ trên một khoảng và là một phép tịnh tiến của $\gamma_2$ trên khoảng tiếp theo.
+:::
+
+::: lean prop:cint-reparametrization
 :::
 
 ## Lũy thừa trên đường tròn
@@ -110,6 +113,9 @@ Cho $\gamma$ là một đường cong trơn từng khúc, và cho $f_n$ là các
 
 ::: proof
 Giới hạn $f$ liên tục theo @thm:nsp-uniform-limit. Đặt $M_n = \max_{\gamma^*} |f_n - f|$, dần tới $0$. Theo ước lượng theo độ dài, $|\int_\gamma f_n \, dz - \int_\gamma f \, dz| \le M_n L(\gamma) \to 0$. Với chuỗi, áp dụng điều này cho các tổng riêng.
+:::
+
+::: lean prop:cint-uniform-limit
 :::
 
 ::: example ex:cint-coefficients (Các hệ số của một chuỗi lũy thừa)

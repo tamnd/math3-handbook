@@ -24,6 +24,9 @@ The inverse is also a forward transform: $f = \frac{1}{N} \overline{G}$, where $
 By @prop:cip-dft-unitary the matrix $U$ with the entries $\omega^{jk}/\sqrt{N}$ is unitary, and $F = \sqrt{N} \, U^{*} f$. So $f = U U^{*} f = \frac{1}{\sqrt{N}} U F$, which is @eq:tgi-inverse. For the second claim, $G_j = \sum_k \overline{F_k} \, \omega^{-jk}$, so $\overline{G_j} = \sum_k F_k \, \omega^{jk} = N f_j$.
 :::
 
+::: lean prop:tgi-inverse
+:::
+
 So a program for the forward transform also computes the inverse, with two conjugations and a division by $N$.
 
 ## The interpolant
@@ -34,6 +37,9 @@ $$ p(x) = \sum_{k = -n}^{n} \tilde{c}_k \, e^{ikx} . $$
 For even $N = 2n$ it is
 $$ p(x) = \sum_{k = -n + 1}^{n - 1} \tilde{c}_k \, e^{ikx} + \tilde{c}_n \cos nx . $$ {#eq:tgi-interpolant}
 In both cases $\tilde{c}_k$ is given by @eq:tgi-coefficients.
+:::
+
+::: lean def:tgi-interpolant
 :::
 
 We write $\mathcal{T}_N$ for the space spanned by the waves of the definition: $e^{ikx}$ with $\lvert k \rvert \le n$ for odd $N$, and $e^{ikx}$ with $\lvert k \rvert < n$ together with $\cos nx$ for even $N$. In both cases it has dimension $N$.
@@ -48,6 +54,9 @@ At $x_j$ we have $e^{ikx_j} = \omega^{jk}$, and for even $N$ also $\cos nx_j = (
 The map that sends a function of $\mathcal{T}_N$ to its $N$ values at the points is linear from a space of dimension $N$ to $\mathbb{C}^{N}$. We have shown that it is onto, so it is also one-to-one, and the interpolant in $\mathcal{T}_N$ is unique.
 
 For real $f_j$, $\overline{\tilde{c}_k} = \frac{1}{N} \sum_j f_j \, \omega^{jk} = \tilde{c}_{-k}$. So the terms for $k$ and $-k$ are conjugate and their sum is real, the term $k = 0$ is real, and for even $N$ the coefficient $\tilde{c}_n = \frac{1}{N} \sum_j (-1)^{j} f_j$ is real.
+:::
+
+::: lean thm:tgi-interpolant
 :::
 
 For real data the pair of terms $k$ and $-k$ is $2 \operatorname{Re}(\tilde{c}_k e^{ikx}) = a_k \cos kx + b_k \sin kx$ with $a_k = 2 \operatorname{Re} \tilde{c}_k$ and $b_k = -2 \operatorname{Im} \tilde{c}_k$. So $p$ is a sum of cosines and sines, with the top cosine halved in the sense that its coefficient is $\tilde{c}_n$ and not $2\tilde{c}_n$.

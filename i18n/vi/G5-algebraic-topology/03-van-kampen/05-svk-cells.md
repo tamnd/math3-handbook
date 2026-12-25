@@ -1,7 +1,7 @@
 ---
 title: "Dán các ô"
 source: content/G5-algebraic-topology/03-van-kampen/05-svk-cells.md
-source_hash: "40b71bda"
+source_hash: "d4d355c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Phép nhúng $X \to Y$ cảm sinh một toàn cấu $\pi_1(X, x_0) \to \pi_1(Y, 
 :::
 
 ::: proof
-Cho $c$ là ảnh của tâm đĩa, và đặt $U = Y \setminus \{ c \}$ và $V = e$. Tạo ảnh của chúng trong $X \sqcup D^2$ là $X \sqcup (D^2 \setminus \{ 0 \})$ và đĩa mở, nên cả hai đều mở. Tập $V$ là một đĩa mở, nên nó co rút được. Đồng luân xuyên tâm $(z, t) \mapsto (1 - t) z + t z / |z|$ của $D^2 \setminus \{ 0 \}$ giữ cố định $S^1$, nên cùng với ánh xạ đồng nhất trên $X$ nó tương thích với phép dán. Tạo ảnh của $U$ là mở và bão hòa, nên ánh xạ thương thu hẹp thành một ánh xạ thương lên $U$, như trong @ex:htpy-punctured-torus. Theo @cor:htpy-quotient-homotopy, đồng luân này cho một phép co rút biến dạng của $U$ lên $X$. Vậy $\pi_1(U, x_0) \cong \pi_1(X, x_0)$ qua phép nhúng. Giao $U \cap V$ là một đĩa mở bỏ đi tâm, liên thông đường và có nhóm $\mathbb{Z}$, sinh bởi một đường tròn quanh tâm (@prop:htpy-punctured-space, @thm:fgrp-circle).
+Cho $c$ là ảnh của tâm đĩa, và đặt $U = Y \setminus \{ c \}$ và $V = e$. Nghịch ảnh của chúng trong $X \sqcup D^2$ là $X \sqcup (D^2 \setminus \{ 0 \})$ và đĩa mở, nên cả hai đều mở. Tập $V$ là một đĩa mở, nên nó co rút được. Đồng luân xuyên tâm $(z, t) \mapsto (1 - t) z + t z / |z|$ của $D^2 \setminus \{ 0 \}$ giữ cố định $S^1$, nên cùng với ánh xạ đồng nhất trên $X$ nó tương thích với phép dán. Nghịch ảnh của $U$ là mở và bão hòa, nên ánh xạ thương thu hẹp thành một ánh xạ thương lên $U$, như trong @ex:htpy-punctured-torus. Theo @cor:htpy-quotient-homotopy, đồng luân này cho một phép co rút biến dạng của $U$ lên $X$. Vậy $\pi_1(U, x_0) \cong \pi_1(X, x_0)$ qua phép nhúng. Giao $U \cap V$ là một đĩa mở bỏ đi tâm, liên thông đường và có nhóm $\mathbb{Z}$, sinh bởi một đường tròn quanh tâm (@prop:htpy-punctured-space, @thm:fgrp-circle).
 
 Điểm gốc của @thm:svk-van-kampen phải nằm trong $U \cap V$, nên ta lấy $y_0$, ảnh của $\frac12 \in D^2$. Cho $\lambda$ là vòng tại $y_0$ là ảnh của đường tròn bán kính $\frac12$. Cho $\delta$ là ảnh của đoạn thẳng từ $\frac12$ đến $1$, một đường trong $U$ từ $y_0$ đến $x_0$. Đẩy đường tròn bán kính $\frac12$ ra bán kính $1$ là một đồng luân trong $U$ từ $\lambda$ đến vòng $\varphi$, có điểm gốc di chuyển dọc $\delta$. Theo phần 1 của @thm:fgrp-homotopy-invariance, áp dụng cho đồng luân này giữa các ánh xạ $S^1 \to U$, ta có $[\lambda] = [\delta \cdot \varphi \cdot \bar{\delta}]$ trong $\pi_1(U, y_0)$.
 
@@ -47,7 +47,7 @@ Giả sử mỗi chữ cái của $S$ xuất hiện trong $w$, và phép dán đ
 :::
 
 ::: example ex:svk-torus-cell (Lại là xuyến)
-Hình vuông với từ $a b a^{-1} b^{-1}$ dán cả bốn góc vào một điểm, như C1 đã kiểm tra. Theo @lem:svk-polygon, xuyến là hình số tám được dán một đĩa dọc theo vòng của $a b a^{-1} b^{-1}$, như trong @fig:svk-attach-disc. Theo @thm:svk-attach-cell và @ex:svk-figure-eight,
+Hình vuông với từ $a b a^{-1} b^{-1}$ dán cả bốn góc vào một điểm, như Chương 1 đã kiểm tra. Theo @lem:svk-polygon, xuyến là hình số tám được dán một đĩa dọc theo vòng của $a b a^{-1} b^{-1}$, như trong @fig:svk-attach-disc. Theo @thm:svk-attach-cell và @ex:svk-figure-eight,
 $$ \pi_1(T^2) \cong \langle a, b \mid a b a^{-1} b^{-1} \rangle \cong \mathbb{Z}^2 , $$
 khớp với công thức tích của Chương 2 (@prop:fgrp-product, @prop:pres-z2).
 :::

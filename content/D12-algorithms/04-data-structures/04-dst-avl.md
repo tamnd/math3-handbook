@@ -20,10 +20,16 @@ A rotation changes three links, in $O(1)$ steps. It keeps the in-order sequence 
 A right rotation changes the parent link of $y$ to $x$, the right link of $x$ to $y$, and the left link of $y$ to $B$. Before it, the in-order sequence of the subtree is $A, x, B, y, C$: the left subtree of $y$ lists $A, x, B$. After it, $x$ comes after its left subtree $A$ and before its right subtree, whose sequence is $B, y, C$. So it is $A, x, B, y, C$ again, and the rest of the tree does not change. The last claim follows from @prop:dst-inorder.
 :::
 
+::: lean prop:dst-rotation
+:::
+
 ## The balance condition
 
 ::: definition def:dst-avl (AVL tree)
 An **AVL tree** is a binary search tree in which, at each node, the heights of the left and the right subtree differ by at most 1. The empty subtree has height $-1$.
+:::
+
+::: lean def:dst-avl
 :::
 
 Each node stores its height, so that the balance at a node takes $O(1)$ steps to check. The question is how small an AVL tree of height $h$ can be. Let $N(h)$ be the least number of nodes of an AVL tree of height $h$. Then $N(0) = 1$ and $N(1) = 2$. A smallest tree of height $h \ge 2$ has one subtree of height $h - 1$ and, to be small, the other of height $h - 2$, and both are smallest AVL trees of their heights. So
@@ -49,6 +55,9 @@ $$
 n + 2 \ge N(h) + 2 = F_{h+3} + 1 > \phi^{h+3}/\sqrt5 .
 $$
 Take logarithms to the base $\phi$: $h < \log_\phi(n + 2) + \log_\phi \sqrt5 - 3$. Now $\log_\phi x = \log_2 x / \log_2 \phi$ with $1/\log_2 \phi = 1.44042\ldots$, and $\log_\phi \sqrt5 - 3 = -1.32772\ldots$. This gives the bound.
+:::
+
+::: lean thm:dst-avl-height
 :::
 
 The bound is close to the truth: the trees of @fig:dst-avl-fibonacci have the height $h$ and $F_{h+3} - 1$ nodes. So an AVL tree can be about 44 percent higher than a perfect tree, but no higher. Search, Min and Successor cost $O(\log n)$ steps.

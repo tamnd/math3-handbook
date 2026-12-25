@@ -1,7 +1,7 @@
 ---
 title: Một tiêu chuẩn
 source: content/F6-category-theory/03-equivalences/04-eqv-criterion.md
-source_hash: "1c06742c"
+source_hash: "9258d021"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ Với một hàm tử giữa các phạm trù hữu hạn, cả hai tính chất
 3. | tìm trong các vật $x$ của $\mathcal{C}$ một cấu xạ $F(x) \to y$ có nghịch đảo
 4. | nếu không có, $F$ không phải là một tương đương
 5. $F$ là một tương đương khi và chỉ khi nó đầy đủ và trung thành và phép tìm thành công với mọi $y$
+:::
+
+::: lean alg:eqv-check
 :::
 
 ```go file=examples/F6/equiv/equiv.go region=check

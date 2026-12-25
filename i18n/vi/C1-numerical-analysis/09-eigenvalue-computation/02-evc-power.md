@@ -1,7 +1,7 @@
 ---
 title: Phương pháp lũy thừa
 source: content/C1-numerical-analysis/09-eigenvalue-computation/02-evc-power.md
-source_hash: "ca05dd0b"
+source_hash: "2b75245d"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ for i := range x {
 
 Khối lượng mỗi bước là một phép nhân với $A$, nên phương pháp hợp với các ma trận thưa lớn. Với góc giữa hai đường thẳng, ta viết $\angle(x, v) \in [0, \pi/2]$, với $\cos \angle(x, v) = \lvert x^{*} v \rvert / (\lVert x \rVert \lVert v \rVert)$.
 
-::: theorem thm:evc-power-rate (Tốc độ của phương pháp lũy thừa)
+::: theorem thm:evc-power-rate (Tốc độ của phương pháp lũy thừa) {lean="none: chứng minh cần khai triển các bước lặp theo một cơ sở vectơ riêng và các cận của góc, và nó dài"}
 Cho $A$ chéo hóa được với một trị riêng trội $\lambda_1$ và vectơ riêng $v_1$, và cho $x_0$ có một thành phần khác không $c_1$ theo $v_1$ trong cơ sở vectơ riêng. Khi đó các vectơ lặp $x_k$ của phương pháp lũy thừa thỏa mãn $\sin \angle(x_k, v_1) \le C \lvert \lambda_2 / \lambda_1 \rvert^{k}$ với một hằng số $C$ phụ thuộc vào $A$ và $x_0$. Nếu $A$ đối xứng thực, thì
 $$ \tan \angle(x_k, v_1) \le \Bigl\lvert \frac{\lambda_2}{\lambda_1} \Bigr\rvert^{k} \tan \angle(x_0, v_1) . $$ {#eq:evc-power-tan}
 :::
@@ -54,6 +54,9 @@ Vậy trong phương pháp lũy thừa $\lvert R(x_k) - \lambda_1 \rvert \le (\l
 Viết $x = \sum_i c_i v_i$ với $\lVert x \rVert = 1$, nên $\lvert c_j \rvert = \cos\theta$ và $\sum_{i \ne j} c_i^{2} = \sin^{2}\theta$. Khi đó
 $$ R(x) - \lambda_j = \sum_i c_i^{2} \lambda_i - \lambda_j \sum_i c_i^{2} = \sum_{i \ne j} c_i^{2} (\lambda_i - \lambda_j) , $$
 và mỗi $\lvert \lambda_i - \lambda_j \rvert \le \lambda_{\max} - \lambda_{\min}$. Với phương pháp lũy thừa, dùng $\sin \le \tan$ và @eq:evc-power-tan.
+:::
+
+::: lean thm:evc-rayleigh-symmetric
 :::
 
 @fig:evc-power chạy phương pháp trên một ma trận đối xứng $6 \times 6$ có các trị riêng $10, 8, 5, 3, 2, 1$. Góc giảm theo hệ số $0.8$ mỗi bước và sai số của thương giảm theo hệ số $0.64$, đúng như hai định lý dự đoán. Mười bước cho một chữ số của vectơ và hai chữ số của trị riêng.

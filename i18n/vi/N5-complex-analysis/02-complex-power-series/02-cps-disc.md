@@ -1,7 +1,7 @@
 ---
 title: Đĩa hội tụ
 source: content/N5-complex-analysis/02-complex-power-series/02-cps-disc.md
-source_hash: "12a4d383"
+source_hash: "e4c88fb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ |a_n z^n| \le \left( \frac{r}{s} \right)^n , $$
 và $\sum (r/s)^n$ là một chuỗi hình học hội tụ. Tiêu chuẩn M (@prop:cps-m-test), áp dụng cho các số hạng với $n \ge N$, cho sự hội tụ tuyệt đối tại mỗi điểm và sự hội tụ đều trên $|z| \le r$. Mỗi $z$ với $|z| < R$ nằm trong một đĩa như vậy, nên các phần 1 và 3 được chứng minh.
 
 Cho $|z| > R$. Khi đó $1/|z| < \rho$, nên $|a_n|^{1/n} > 1/|z|$ với vô số $n$. Với các $n$ này ta có $|a_n z^n| > 1$. Vậy các số hạng không dần tới $0$, và chuỗi phân kỳ.
+:::
+
+::: lean thm:cps-cauchy-hadamard
 :::
 
 ::: definition def:cps-disc-of-convergence (Đĩa hội tụ)

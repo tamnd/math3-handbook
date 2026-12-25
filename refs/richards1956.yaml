@@ -1,0 +1,12 @@
+key: richards1956
+type: article
+authors: [Paul I. Richards]
+title: Shock waves on the highway
+journal: Operations Research
+volume: 4
+number: 1
+year: 1956
+pages: 42-51
+doi: 10.1287/opre.4.1.42
+open: false
+note: The traffic model with a speed that falls linearly with the density, found independently of Lighthill and Whitham.

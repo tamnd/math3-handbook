@@ -4,7 +4,7 @@ title: Ramsey numbers by deletion
 
 Color each edge of $K_n$ red or blue, each color with probability $1/2$, independently of the other edges. Erdős's proof of $R(k, k) > 2^{k/2}$ for $k \ge 3$ (@thm:erdos-lower-bound) asks that the mean number of [[monochromatic|monochromatic]] copies of $K_k$ is less than 1. We now allow a larger mean and repair the coloring.
 
-::: theorem thm:altr-ramsey-deletion (Ramsey numbers by deletion)
+::: theorem thm:altr-ramsey-deletion (Ramsey numbers by deletion) {lean="none: Ramsey numbers are not in Mathlib; the deletion proof needs a mean over colorings and a deletion step"}
 For all integers $n \ge 1$ and $k \ge 2$,
 $$ R(k, k) > n - \binom{n}{k} 2^{1 - \binom{k}{2}} . $$ {#eq:altr-ramsey-deletion}
 :::
@@ -33,7 +33,7 @@ For $k = 10$ the mean number of monochromatic $K_{10}$ is $\binom{n}{10} 2^{-44}
 
 For large $k$ the best $n$ gives a bound larger by a factor $\sqrt{2}$ than the first moment method.
 
-::: corollary cor:altr-ramsey-asymptotic (Order of the bound)
+::: corollary cor:altr-ramsey-asymptotic (Order of the bound) {lean="none: an asymptotic bound that rests on thm:altr-ramsey-deletion"}
 As $k \to \infty$,
 $$ R(k, k) > (1 + o(1)) \frac{k \, 2^{k/2}}{e} . $$
 :::

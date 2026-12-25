@@ -19,6 +19,9 @@ Part 1. By @prop:cif-factor, $f(z) - f(a) = (z - a)^m g(z)$ with $g$ holomorphic
 Part 2. The zeros of $f - f(a)$ and, for $m \ge 2$, of $f'$ are isolated (@prop:cif-zeros-isolated); for $m = 1$, $f'(a) \ne 0$. So there is $\varepsilon > 0$ such that $\bar D(a, \varepsilon)$ lies in the domain, $f(z) \ne f(a)$ for $0 < |z - a| \le \varepsilon$, and $f'(z) \ne 0$ for $0 < |z - a| \le \varepsilon$. Let $\delta = \min_{|z - a| = \varepsilon} |f(z) - f(a)| > 0$. For $|w - f(a)| < \delta$, compare $F = f - f(a)$ and $G = f - w$ on $C(a, \varepsilon)$: $|F - G| = |w - f(a)| < \delta \le |F|$. By @thm:argp-rouche, $f - w$ has $m$ zeros in $D(a, \varepsilon)$, counted with their orders. For $w \ne f(a)$ none of them is $a$, so $f' \ne 0$ at each, and each is a simple zero. So there are $m$ distinct preimages.
 :::
 
+::: lean thm:argp-local-form
+:::
+
 So in the coordinate $\zeta = \varphi(z)$ the map is $\zeta \mapsto f(a) + \zeta^m$. @fig:argp-local-form shows $w = z^3$: each of the three sectors of angle $2\pi/3$ at $0$ is mapped onto the disc with a radius removed, and each $w_0 \ne 0$ has one preimage in each sector.
 
 ::: figure fig:argp-local-form {fig=n5-argp-local-form width=1}
@@ -55,7 +58,7 @@ A **univalent function** on an open set $U$ is a holomorphic function $f \colon 
 ::: lean def:argp-univalent
 :::
 
-::: proposition prop:argp-univalent-derivative (The derivative of a univalent function)
+::: proposition prop:argp-univalent-derivative (The derivative of a univalent function) {lean="none: needs the exact number of the preimages near a zero of the derivative; the proof is long"}
 If $f$ is univalent on $U$, then $f'(z) \ne 0$ for all $z \in U$.
 :::
 
@@ -65,7 +68,7 @@ Let $a \in U$. The function $f$ is not constant near $a$, since it is injective.
 
 The real function $x^3$ is injective with $(x^3)' = 0$ at $0$, so the proposition has no real analogue. The converse fails: $(e^z)' \ne 0$, but $e^z$ is univalent only on smaller sets such as the strip $|\operatorname{Im} z| < \pi$.
 
-::: theorem thm:argp-inverse (Inverse of a univalent function)
+::: theorem thm:argp-inverse (Inverse of a univalent function) {lean="none: rests on prop:argp-univalent-derivative"}
 Let $f$ be univalent on an open set $U$. Then $V = f(U)$ is open, and the inverse $f^{-1} \colon V \to U$ is holomorphic with
 $$ (f^{-1})'(w) = \frac{1}{f'(f^{-1}(w))} . $$ {#eq:argp-inverse-derivative}
 :::

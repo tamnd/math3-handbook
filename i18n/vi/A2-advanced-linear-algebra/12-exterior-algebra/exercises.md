@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/exercises.md
-source_hash: "9860eec1"
+source_hash: "d41f7959"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,8 +96,14 @@ Trong Mathlib lũy thừa ngoài là `⋀[R]^n M`, và `exteriorPower.finrank_eq
 2. Điều này kiểm tra phần nào của @thm:wedge-basis?
 :::
 
+::: lean exr:wedge-lean-finrank
+:::
+
 ::: exercise exr:wedge-lean-dependent {level=2 lean=true}
 Trong Mathlib một ánh xạ thay phiên của các vectơ $v : \iota \to M$ là một hạng tử của `M [⋀^ι]→ₗ[R] N`. Tìm bổ đề `AlternatingMap.map_linearDependent` và dùng nó để chứng minh: nếu `f : M [⋀^Fin 3]→ₗ[ℚ] N` và `¬ LinearIndependent ℚ v`, thì `f v = 0`. Đây là phần nào của @prop:wedge-alternating-rules?
+:::
+
+::: lean exr:wedge-lean-dependent
 :::
 
 ::: exercise exr:wedge-go-volume {level=2 compute=true}

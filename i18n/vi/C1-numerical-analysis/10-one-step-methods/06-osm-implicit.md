@@ -1,7 +1,7 @@
 ---
 title: Phương pháp một bước ẩn
 source: content/C1-numerical-analysis/10-one-step-methods/06-osm-implicit.md
-source_hash: "b0b57836"
+source_hash: "476da60c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ y_{n + 1} = y_n + \tfrac{1}{2} h \big( f(t_n, y_n) + f(t_{n + 1}, y_{n + 1}) 
 Trong cả hai, $y_{n + 1}$ được định nghĩa là nghiệm của phương trình.
 :::
 
+::: lean def:osm-implicit-euler
+:::
+
 Phương pháp Euler ẩn còn được gọi là phương pháp Euler lùi. Phương pháp hình thang áp dụng [[trapezoidal-rule|công thức hình thang]] cho $\int_{t_n}^{t_{n + 1}} f(t, y(t)) \, dt$; phương pháp Heun là phương pháp hiện thay $y_{n + 1}$ ở vế phải bằng một bước Euler. Cả hai phương pháp đều là phương pháp Runge-Kutta. Phương pháp Euler ẩn có $s = 1$, $a_{11} = 1$, $b_1 = c_1 = 1$. Phương pháp hình thang có $c = (0, 1)$, $a_{21} = a_{22} = \frac{1}{2}$, $a_{11} = a_{12} = 0$ và $b = (\frac{1}{2}, \frac{1}{2})$.
 
 ::: proposition prop:osm-implicit-solvable (Phương trình ẩn có nghiệm)
@@ -30,9 +33,12 @@ có đúng một nghiệm $z \in \mathbb{R}^{n}$, và phép lặp điểm bất 
 Ánh xạ $G(z) = y_n + h \theta f(t_{n + 1}, z) + g$ thỏa $\lvert G(z) - G(w) \rvert \le \theta h L \lvert z - w \rvert$. Nó là một [[contraction|ánh xạ co]] của $\mathbb{R}^{n}$, vốn đầy đủ, nên @prop:nle-contraction-rn cho điểm bất động duy nhất và tốc độ hội tụ.
 :::
 
+::: lean prop:osm-implicit-solvable
+:::
+
 Với $\theta = 1$ và $g = 0$, đây là bước Euler ẩn, và với $\theta = \frac{1}{2}$ và $g = \frac{1}{2} h f(t_n, y_n)$, đây là bước hình thang.
 
-::: theorem thm:osm-trapezoid-order (Bậc của các phương pháp ẩn)
+::: theorem thm:osm-trapezoid-order (Bậc của các phương pháp ẩn) {lean="none: chứng minh cần định lý Taylor với phần dư cho nghiệm và phương trình ẩn của mỗi bước, và nó dài"}
 Cho $f$ thỏa @eq:osm-lipschitz, và cho $hL \le \frac{1}{2}$. Nếu nghiệm có đạo hàm cấp hai bị chặn, phương pháp Euler ẩn có bậc 1. Nếu nghiệm có đạo hàm cấp ba bị chặn, phương pháp hình thang có bậc 2.
 :::
 

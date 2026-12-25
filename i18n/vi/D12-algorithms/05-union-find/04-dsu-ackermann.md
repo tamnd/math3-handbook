@@ -1,7 +1,7 @@
 ---
 title: "Hàm Ackermann"
 source: content/D12-algorithms/05-union-find/04-dsu-ackermann.md
-source_hash: "8e3533ab"
+source_hash: "331239ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hàm tháp $t(j)$ đến từ việc lặp $x \mapsto 2^x$. Cận tốt hơn c�
 Với các số nguyên $k \geq 0$ và $j \geq 0$, **hàm Ackermann** là
 $$ A_0(j) = j + 1, \qquad A_k(j) = A_{k-1}^{(j+1)}(j) \quad (k \geq 1) , $$
 trong đó $f^{(i)}$ là $f$ được áp dụng $i$ lần, và $f^{(0)}$ là hàm đồng nhất.
+:::
+
+::: lean def:dsu-ackermann
 :::
 
 Vậy $A_k$ áp dụng $A_{k-1}$ vào $j$ đúng $j + 1$ lần. Mức $k$ cho biết phép lặp được lồng bao nhiêu lần. Dạng này là dạng của [@cormen2022, Section 19.4]. Các sách khác dùng các dạng khác có cùng tốc độ tăng, và @sec:dsu-lean cho thấy dạng của Mathlib.
@@ -35,6 +38,9 @@ Với tính chất 3, $A_0^{(i)}(j) = j + i$, nên $A_1(j) = j + (j + 1) = 2j + 
 Với tính chất 4, $A_3(1) = A_2(A_2(1)) = A_2(7) = 2^8 \cdot 8 - 1 = 2047$. Khi đó $A_4(1) = A_3(A_3(1)) = A_3(2047)$. Theo tính chất 2, giá trị này ít nhất bằng $A_2(2047) = 2^{2048} \cdot 2048 - 1 > 2^{2048}$.
 :::
 
+::: lean prop:dsu-ackermann-values
+:::
+
 Cận cho $A_4(1)$ là yếu. $A_3(2047)$ áp dụng $A_2$ vào 2047 đúng 2048 lần, và mỗi lần áp dụng gần như lấy 2 mũ số đó. Vậy $A_4(1)$ là một tháp gồm khoảng 2048 số hai. @fig:dsu-ackermann đo các giá trị trên thang của lôgarit lặp, thang đếm chiều cao của một tháp. Các giá trị của $A_0$, $A_1$ và $A_2$ ở gần đáy. $A_3(j)$ leo khoảng một bậc cho mỗi bậc của $j$, và $A_4(1)$ ở cao xa phía trên hình.
 
 ::: figure fig:dsu-ackermann {fig=d12-dsu-ackermann width=0.9}
@@ -48,6 +54,9 @@ Với một số nguyên $n \geq 1$, **hàm Ackermann ngược** là
 $$ \alpha(n) = \min \{ k \geq 0 : A_k(1) \geq n \} . $$
 :::
 
+::: lean def:dsu-inverse-ackermann
+:::
+
 Các giá trị $A_k(1)$ là 2, 3, 7, 2047 với $k = 0, 1, 2, 3$, và $A_4(1)$ lớn hơn $2^{2048}$. Vậy $\alpha(n) = 0$ với $n \le 2$, $\alpha(3) = 1$, $\alpha(n) = 2$ với $4 \le n \le 7$, và $\alpha(n) = 3$ với $8 \le n \le 2047$. Hàm $\alpha$ không giảm, và nó không bị chặn: với mỗi $k$, $\alpha(A_k(1) + 1) > k$.
 
 ::: proposition prop:dsu-alpha-small (Hàm ngược là nhỏ)
@@ -56,6 +65,9 @@ $\alpha(n) \le 4$ với mọi $n \le 2^{2048}$. Nói riêng, $\alpha(n) \le 4$ v
 
 ::: proof
 $A_4(1) > 2^{2048}$ theo @prop:dsu-ackermann-values, nên $k = 4$ nằm trong tập của @def:dsu-inverse-ackermann với mỗi $n \le 2^{2048}$. Và $10^{616} < 2^{2048}$, vì $2^{2048}$ có 617 chữ số thập phân.
+:::
+
+::: lean prop:dsu-alpha-small
 :::
 
 Một máy tính có $10^{80}$ bit không thể chứa nhiều hơn $10^{80}$ phần tử, nên trong mỗi ứng dụng thực tế $\alpha(n) \le 4$. Hàm này tăng chậm hơn $\log^{*}$. Với $n \geq 2$, $\alpha(n) \le \log^{*} n + 1$, vì $A_k(1) \geq t(k - 1)$ với $k \geq 2$ (@exr:dsu-alpha-small).

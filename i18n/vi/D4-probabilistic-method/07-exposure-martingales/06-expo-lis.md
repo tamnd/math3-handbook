@@ -1,7 +1,7 @@
 ---
 title: Dãy con tăng dài nhất
 source: content/D4-probabilistic-method/07-exposure-martingales/06-expo-lis.md
-source_hash: "f24fab72"
+source_hash: "84a878c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Phép thử `TestKnown` kiểm tra thứ tự đồng nhất, thứ tự đảo 
 
 Gọi $D_n$ là độ dài của một dãy con giảm dài nhất của $\sigma$. Theo định lý Erdős-Szekeres (D1, @thm:erdos-szekeres), một dãy gồm $n$ số thực phân biệt với $L_n \le r$ và $D_n \le s$ có $n \le rs$. Với $r = L_n$ và $s = D_n$, điều này cho $L_n D_n \ge n$ với mọi hoán vị.
 
-::: proposition prop:expo-lis-size (Cỡ của $L_n$)
+::: proposition prop:expo-lis-size (Cỡ của $L_n$) {lean="none: random permutations and increasing subsequences; the proof is long"}
 Cho $n \ge 1$.
 
 1. Ta có $\mathbb{E} L_n \ge \sqrt{n}$.
@@ -67,9 +67,9 @@ Vershik và Kerov [@vershik1977] cùng Logan và Shepp [@logan1977] đã chứng
 
 ## Một cửa sổ cỡ $n^{1/4}$
 
-Bất đẳng thức hiệu bị chặn áp dụng được cho $L_n$. Cho $U_1, \dots, U_n$ độc lập và phân phối đều trên $[0, 1]$. Với xác suất 1, các giá trị của chúng phân biệt, và thứ hạng của chúng tạo thành một hoán vị ngẫu nhiên đều. Vì vậy độ dài của một dãy con tăng dài nhất của $U_1, \dots, U_n$ có phân phối của $L_n$. Đổi một $U_i$ làm độ dài này thay đổi không quá 1. Không gian của các $U_i$ không hữu hạn, nhưng dạng tổng quát [@mcdiarmid1989], hoặc phép rời rạc hóa trong chứng minh của @thm:expo-lis, cho $\mathbb{P}(|L_n - \mathbb{E} L_n| \ge u) \le 2 e^{-2u^2/n}$. Cận này chỉ nhỏ khi $u$ có cỡ $\sqrt{n}$, tức là cỡ của chính $L_n$. Bất đẳng thức Talagrand làm tốt hơn, vì $L_n$ là một hàm có chứng nhận.
+Bất đẳng thức hiệu bị chặn áp dụng được cho $L_n$. Cho $U_1, \dots, U_n$ độc lập và phân phối đều trên $[0, 1]$. Với xác suất 1, các giá trị của chúng phân biệt, và thứ hạng của chúng tạo thành một hoán vị ngẫu nhiên đều. Vì vậy độ dài của một dãy con tăng dài nhất của $U_1, \dots, U_n$ có phân phối của $L_n$. Đổi một $U_i$ làm độ dài này thay đổi không quá 1. Không gian của các $U_i$ không hữu hạn, nhưng dạng tổng quát [@mcdiarmid1989], hoặc phép rời rạc hóa trong chứng minh của @thm:expo-lis, cho $\mathbb{P}(|L_n - \mathbb{E} L_n| \ge u) \le 2 e^{-2u^2/n}$. Cận này chỉ nhỏ khi $u$ có cỡ $\sqrt{n}$, tức là cỡ của chính $L_n$. Bất đẳng thức Talagrand làm tốt hơn, vì $L_n$ là một hàm có chứng chỉ.
 
-::: theorem thm:expo-lis (Sự tập trung của dãy con tăng dài nhất)
+::: theorem thm:expo-lis (Sự tập trung của dãy con tăng dài nhất) {lean="none: rests on thm:expo-certifiable"}
 Cho $n \ge 1$, cho $m_n$ là trung vị trong @prop:expo-lis-size, và cho $0 < s \le n^{1/4}$. Khi đó
 $$ \mathbb{P}\big( |L_n - m_n| \ge s n^{1/4} \big) \le 4 e^{-s^2/16} . $$ {#eq:expo-lis}
 :::
@@ -77,7 +77,7 @@ $$ \mathbb{P}\big( |L_n - m_n| \ge s n^{1/4} \big) \le 4 e^{-s^2/16} . $$ {#eq:e
 ::: proof
 Trước hết ta chứng minh rằng với mỗi số nguyên $b \ge 1$ và mỗi $t > 0$,
 $$ \mathbb{P}\big( L_n \le b - t\sqrt{b} \big) \, \mathbb{P}(L_n \ge b) \le e^{-t^2/4} . $$ {#eq:expo-lis-product}
-Không gian của các $U_i$ không hữu hạn, nên ta dùng một không gian hữu hạn. Cho $K \ge 2$, đặt $\xi_i = \lceil K U_i \rceil$, và gọi $f_K(\xi)$ là độ dài của một dãy con tăng ngặt dài nhất của $\xi_1, \dots, \xi_n$. Các $\xi_i$ độc lập và phân phối đều trên $[K]$. Hàm $f_K$ là một hàm có chứng nhận: nếu $f_K(y) \ge s$ thì $s$ vị trí của một dãy con tăng ngặt có độ dài $s$ chứng nhận điều đó. Đổi một tọa độ làm $f_K$ thay đổi không quá 1. Vậy @thm:expo-certifiable cho @eq:expo-lis-product với $f_K(\xi)$ thay cho $L_n$. Nếu các $\xi_i$ phân biệt thì chúng có cùng thứ tự với các $U_i$, và $f_K(\xi)$ bằng độ dài ứng với các $U_i$. Hai $\xi_i$ cho trước bằng nhau với xác suất $1/K$, nên cận hợp cho thấy hai độ dài khác nhau với xác suất không quá $\binom{n}{2}/K$. Do đó mỗi xác suất trong @eq:expo-lis-product cho $f_K(\xi)$ khác xác suất tương ứng cho $L_n$ không quá $\binom{n}{2}/K$. Cho $K \to \infty$.
+Không gian của các $U_i$ không hữu hạn, nên ta dùng một không gian hữu hạn. Cho $K \ge 2$, đặt $\xi_i = \lceil K U_i \rceil$, và gọi $f_K(\xi)$ là độ dài của một dãy con tăng ngặt dài nhất của $\xi_1, \dots, \xi_n$. Các $\xi_i$ độc lập và phân phối đều trên $[K]$. Hàm $f_K$ là một hàm có chứng chỉ: nếu $f_K(y) \ge s$ thì $s$ vị trí của một dãy con tăng ngặt có độ dài $s$ chứng nhận điều đó. Đổi một tọa độ làm $f_K$ thay đổi không quá 1. Vậy @thm:expo-certifiable cho @eq:expo-lis-product với $f_K(\xi)$ thay cho $L_n$. Nếu các $\xi_i$ phân biệt thì chúng có cùng thứ tự với các $U_i$, và $f_K(\xi)$ bằng độ dài ứng với các $U_i$. Hai $\xi_i$ cho trước bằng nhau với xác suất $1/K$, nên cận hợp cho thấy hai độ dài khác nhau với xác suất không quá $\binom{n}{2}/K$. Do đó mỗi xác suất trong @eq:expo-lis-product cho $f_K(\xi)$ khác xác suất tương ứng cho $L_n$ không quá $\binom{n}{2}/K$. Cho $K \to \infty$.
 
 Đặt $u = s n^{1/4}$ và $m = m_n$, và lưu ý rằng $m \ge 1$ vì $L_n \ge 1$. Với đuôi dưới, ta lấy $b = m$ và $t = u/\sqrt{m}$ trong @eq:expo-lis-product, rồi chia cho $\mathbb{P}(L_n \ge m) \ge 1/2$. Vì $m \le 3\sqrt{n}$,
 $$ \mathbb{P}(L_n \le m - u) \le 2 e^{-u^2/(4m)} \le 2 e^{-u^2/(12\sqrt{n})} = 2 e^{-s^2/12} . $$

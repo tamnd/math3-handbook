@@ -34,13 +34,13 @@ reviewed_by: ""
 
 ::: answer chk:rotn-denjoy
 1. $F'(x) = 1 + \frac12 \cos 2\pi x$ giảm từ $\frac32$ tại $x = 0$ xuống $\frac12$ tại $x = \frac12$ rồi tăng trở lại $\frac32$. Vậy $\log F'$ giảm $\log 3$ và tăng $\log 3$, và $V = 2 \log 3 = 2.197$.
-2. Ví dụ này có một khoảng lang thang, nên theo định lý thì $\log f'$ không thể có biến phân bị chặn. Nói riêng, ngay cả phiên bản $C^1$ cũng không thuộc lớp $C^2$. Phiên bản affine thậm chí không khả vi tại các đầu mút của các cung $I_n$.
+2. Ví dụ này có một khoảng lang thang, nên theo định lý thì $\log f'$ không thể có biến phân bị chặn. Nói riêng, ngay cả phiên bản $C^1$ cũng không thuộc lớp $C^2$. Phiên bản afin thậm chí không khả vi tại các đầu mút của các cung $I_n$.
 3. Không. Nó là một phép đồng phôi, nhưng $F_{\omega, 1}'(\frac12) = 0$, nên ánh xạ ngược của nó không khả vi tại $f(\frac12)$.
 :::
 
 ::: answer chk:rotn-staircase
 1. Độ dời $F(x) - x = \omega + \frac{1}{4\pi} \sin 2\pi x$ nhận mọi giá trị trong $[\omega - \frac{1}{4\pi}, \omega + \frac{1}{4\pi}]$. Vậy $f$ có một điểm bất động đúng khi khoảng này chứa một số nguyên, tức là khi $\omega$ cách một số nguyên không quá $1/4\pi = 0.0796$: $\omega \in [0, 0.0796] \cup [0.9204, 1)$.
-2. Với $K = 0$, $\rho(\omega) = \omega$ tăng chặt, nên nó không hằng trên khoảng nào.
+2. Với $K = 0$, $\rho(\omega) = \omega$ tăng ngặt, nên nó không hằng trên khoảng nào.
 3. $F_{\omega + 1, 1} = F_{\omega, 1} + 1$, nên $\rho(\omega + 1) = \rho(\omega) + 1$. Giá trị $\frac32$ được nhận trên $[1.4630, 1.5370]$.
 :::
 

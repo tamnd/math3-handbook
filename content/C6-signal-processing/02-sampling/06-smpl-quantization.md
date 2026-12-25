@@ -1,0 +1,89 @@
+---
+title: Rounding the samples
+---
+
+A computer stores a sample with finitely many bits. With $16$ bits there are $2^{16} = 65536$ values, and each sample is rounded to one of them. This section measures the error and then changes its character.
+
+## The staircase
+
+::: definition def:smpl-quantizer (Uniform quantizer)
+Let $\Delta > 0$. The **uniform quantizer** with the step $\Delta$ is the function $Q(x) = \Delta \lfloor \frac x\Delta + \frac12 \rfloor$, which sends $x$ to the nearest multiple of $\Delta$. The **quantization error** of $x$ is $Q(x) - x$. A quantizer with $B$ bits has $2^B$ values, so it covers a range of the length $2^B \Delta$.
+:::
+
+::: lean def:smpl-quantizer
+:::
+
+By the definition of the floor, $-\frac\Delta2 < Q(x) - x \le \frac\Delta2$. A value half way between two multiples goes up. We always assume that the input stays inside the range of the $2^B$ values. @fig:smpl-quantizer shows the staircase and the error.
+
+::: figure fig:smpl-quantizer {fig=c6-smpl-quantizer width=0.9}
+(a) The uniform quantizer. The thin line is $y = x$. (b) Its error $Q(x) - x$, a saw between $-\frac\Delta2$ and $\frac\Delta2$.
+:::
+
+When the input moves through many steps, the error runs along the teeth of the saw. So one treats it as a random number that is uniform on an interval of length $\Delta$. This is a model and not a theorem. Its [[variance]] is $\frac{\Delta^2}{12}$.
+
+::: proposition prop:smpl-quantization-snr (Six decibels for each bit)
+Let the input be a sine with the amplitude $2^{B-1} \Delta$, half of the range of a quantizer with $B$ bits. Suppose that the error has the mean square of a uniform random number on $(-\frac\Delta2, \frac\Delta2]$. Then the ratio of the mean square of the sine to that of the error is $\frac32 \cdot 4^B$. In decibels it is
+$$ 10 \log_{10}\Big( \frac32 \cdot 4^B \Big) = 6.02\, B + 1.76 , $$ {#eq:smpl-snr}
+with both numbers rounded to two decimals.
+:::
+
+::: proof
+The mean square of a sine with the amplitude $A$ is $\frac{A^2}{2}$, here $\frac{4^{B-1} \Delta^2}{2} = \frac{4^B \Delta^2}{8}$. The mean square of the error is $\frac1\Delta \int_{-\Delta/2}^{\Delta/2} e^2 \, de = \frac{\Delta^2}{12}$. The quotient is $\frac{12}{8} \cdot 4^B$. Finally $10 \log_{10} 4 = 6.0206$ and $10 \log_{10} \frac32 = 1.7609$.
+:::
+
+::: lean prop:smpl-quantization-snr
+:::
+
+The ratio in @eq:smpl-snr is the signal-to-noise ratio. One more bit halves the step and adds $6.02$ dB. With $16$ bits the ratio is $98.09$ dB. With $8$ bits it is $49.93$ dB, and our program measured $50.02$ dB.
+
+::: example ex:smpl-quiet-tone (A quiet tone)
+Let $\Delta = 1$, and let the input be $0.4 \sin(2\pi \nu t)$. Every rounded value is $0$. The tone is gone, and the error is the tone itself with a minus sign, which is far from random. A louder tone, $0.75 \sin(2\pi \nu t)$, becomes a list of the values $-1$, $0$ and $1$. Its spectrum has new tones at $3\nu$, $5\nu$ and at many folded frequencies (@fig:smpl-dither). The strongest is only about $12$ dB below the rounded tone.
+:::
+
+## Noise that helps
+
+The repair is a surprise: add noise before the rounding.
+
+::: definition def:smpl-dither (Dither)
+Let $D$ be a random number that is uniform on $[-\frac\Delta2, \frac\Delta2)$ and independent of the input $X$. The quantizer with subtracted **dither** has the output $Y = Q(X + D) - D$.
+:::
+
+::: lean def:smpl-dither
+:::
+
+In practice $D$ comes from a random number generator, and the receiver runs the same generator with the same seed.
+
+::: theorem thm:smpl-dither (Dither makes the error independent) {lean="none: the independence of the error and the input needs a computation with the law of a sum of independent variables and the uniform law modulo the step, which Mathlib does not give as a short proof"}
+Let $X$ be any real random variable, and let $D$ and $Y$ be as in @def:smpl-dither. Then the error $Y - X$ is uniform on $(-\frac\Delta2, \frac\Delta2]$ and independent of $X$.
+
+The same holds for a list of inputs with any joint law, if each has its own dither, and the dithers are independent of each other and of the whole list. Then the errors are uniform and independent of each other and of the whole list.
+:::
+
+::: proof
+Let $\psi(u) = Q(u) - u$. Then $Y - X = Q(X + D) - (X + D) = \psi(X + D)$. The function $\psi$ has the period $\Delta$, and $\psi(u) = -u$ for $-\frac\Delta2 \le u < \frac\Delta2$.
+
+Fix a number $x$ and a bounded Borel function $h$. When $D$ runs over its interval, $u = x + D$ runs over one period of $\psi$. So the mean of $h(\psi(x + D))$ is $c(h) = \frac1\Delta \int_{-\Delta/2}^{\Delta/2} h(-u) \, du$. This is the mean of $h$ under the uniform law on $(-\frac\Delta2, \frac\Delta2]$, and it does not contain $x$.
+
+Now let $k$ be another bounded Borel function. Since $X$ and $D$ are independent, we may first take the mean over $D$ with $X = x$ fixed (@thm:fub-fubini). This gives $\mathbb{E}[k(X)\, h(\psi(X + D))] = \mathbb{E}[k(X)]\, c(h)$. With indicator functions $k$ and $h$ this says that the error is uniform and [[independent-random-variables|independent]] of $X$.
+
+For a list fix all inputs. The errors $\psi(x_j + D_j)$ are then functions of different independent numbers, so the mean of a product $h_1 \cdots h_m$ of functions of them is $c(h_1) \cdots c(h_m)$, whatever the $x_j$ are. The rest is the same.
+:::
+
+The errors of all samples are [[white-noise|white noise]] with the variance $\frac{\Delta^2}{12}$ (@def:ltis-white-noise), and this is no longer a model.
+
+::: figure fig:smpl-dither {fig=c6-smpl-dither width=0.95}
+The spectrum of $0.75 \sin(2\pi \nu t)$ after rounding with the step $1$, for $1000$ samples and $\nu = 0.051 F$. (a) Without dither the error is a set of new tones (black lines). (b) With subtracted dither the error is a flat floor. The levels are relative to the input tone. In (b) they are the mean of $200$ runs.
+:::
+
+::: example ex:smpl-dithered-tone (The quiet tone again)
+Take the input $0.4 \sin(2\pi \nu t)$ of @ex:smpl-quiet-tone, with dither. One rounded value $Q(X + D)$ is still $-1$, $0$ or $1$, but now $1$ is more frequent near the top of the wave. For the input $0.4$ the sum $0.4 + D$ is at least $\frac12$ when $D \ge 0.1$, and this has the probability $0.4$. So the mean of the rounded values is $0.4$. The tone is there, under a noise.
+:::
+
+::: pitfall pit:smpl-no-subtract
+If the dither is not subtracted, the output is $Q(X + D)$, and @thm:smpl-dither does not describe it. The mean is still right, but the variance of $Q(X + D)$ depends on the input (@exr:smpl-constant-input).
+:::
+
+::: check chk:smpl-quantization
+1. A converter has the range from $-1$ to $1$ volt and $12$ bits. How large are the step and the largest rounding error?
+2. The input is always $0.3\, \Delta$. What are the error without dither and the law of the error with subtracted dither?
+:::

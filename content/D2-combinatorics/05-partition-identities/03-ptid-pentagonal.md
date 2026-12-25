@@ -61,7 +61,7 @@ The two exceptions are drawn in @fig:ptid-franklin-exceptions. In the first, the
 The two partitions with three parts on which both moves fail: $5 + 4 + 3$ of 12 and $6 + 5 + 4$ of 15. The slope runs through all the rows and meets the base, coloured, in its last cell. In the first $s = t = r$, and in the second $s = t + 1$ and $t = r$.
 :::
 
-::: proposition prop:ptid-franklin-involution (Franklin's involution)
+::: proposition prop:ptid-franklin-involution (Franklin's involution) {lean="none: a long case analysis on `Nat.Partition`"}
 For each $n \ge 0$, the map $\varphi$ is a sign-reversing involution of $D_n$. Its only fixed point is $(2k - 1) + \dots + k$ when $n = k(3k - 1)/2$ with $k \ge 1$, the partition $2k + \dots + (k + 1)$ when $n = k(3k + 1)/2$ with $k \ge 1$, and $\varnothing$ when $n = 0$. For the other $n$ it has no fixed point.
 :::
 

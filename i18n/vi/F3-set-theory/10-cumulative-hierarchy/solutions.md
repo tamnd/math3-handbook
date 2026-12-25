@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-set-theory/10-cumulative-hierarchy/solutions.md
-source_hash: "789b6144"
+source_hash: "b82aa0ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Theo @def:cum-rank, $\operatorname{rank}(x) \le \alpha$ cho $x \subseteq V_{\ope
 :::
 
 ::: solution exr:cum-v-omega-countable
-Phép mã hóa Ackermann của @thm:zfc-ackermann là một song ánh từ $V_\omega$ lên $\omega$, nên $V_\omega$ đếm được, và chứng minh định nghĩa song ánh mà không dùng tiên đề chọn. Với khẳng định thứ hai, dùng quy nạp theo $\alpha$. Với $\alpha = 0$, $|V_\omega| = \aleph_0 = \beth_0$. Với một số thứ tự kế tiếp, $|V_{\omega + \alpha + 1}| = 2^{|V_{\omega + \alpha}|} = 2^{\beth_\alpha} = \beth_{\alpha + 1}$. Với một số thứ tự giới hạn $\lambda$, $V_{\omega + \lambda}$ là hợp của các $V_{\omega + \alpha}$ với $\alpha < \lambda$. Lực lượng của nó ít nhất bằng mỗi $\beth_\alpha$, và không quá $|\lambda| \cdot \sup_{\alpha < \lambda} \beth_\alpha = \beth_\lambda$ theo @thm:crd-union-bound. Chặn của hợp cần tiên đề chọn, để chọn một song ánh cho mỗi tập của hợp; việc dùng bản số cho các tập không được sắp thứ tự tốt cũng vậy.
+Phép mã hóa Ackermann của @thm:zfc-ackermann là một song ánh từ $V_\omega$ lên $\omega$, nên $V_\omega$ đếm được, và chứng minh định nghĩa song ánh mà không dùng tiên đề chọn. Với khẳng định thứ hai, dùng quy nạp theo $\alpha$. Với $\alpha = 0$, $|V_\omega| = \aleph_0 = \beth_0$. Với một số thứ tự kế tiếp, $|V_{\omega + \alpha + 1}| = 2^{|V_{\omega + \alpha}|} = 2^{\beth_\alpha} = \beth_{\alpha + 1}$. Với một số thứ tự giới hạn $\lambda$, $V_{\omega + \lambda}$ là hợp của các $V_{\omega + \alpha}$ với $\alpha < \lambda$. Lực lượng của nó ít nhất bằng mỗi $\beth_\alpha$, và không quá $|\lambda| \cdot \sup_{\alpha < \lambda} \beth_\alpha = \beth_\lambda$ theo @thm:crd-union-bound. Cận của hợp cần tiên đề chọn, để chọn một song ánh cho mỗi tập của hợp; việc dùng bản số cho các tập không được sắp thứ tự tốt cũng vậy.
 :::
 
 ::: solution exr:cum-compute-sizes
@@ -90,7 +90,7 @@ Giả sử mỗi tập thuộc $\mathrm{WF}$, và cho $x$ là một tập khác 
 :::
 
 ::: solution exr:cum-omega-one
-Mỗi quan hệ $R \subseteq \omega \times \omega$ có hạng không quá $\omega + 1$, nên $R \in V_{\omega + 2}$, và tập $W$ các thứ tự tốt trên $\omega$ thuộc $V_{\omega + 2}$. Mỗi số thứ tự đếm được $\beta$ là kiểu thứ tự của một $R \in W$ nào đó, và mỗi kiểu thứ tự của một $R \in W$ là đếm được. Phép co Mostowski của $R$ là một đẳng cấu lên $\beta$, một tập các cặp có hạng nhỏ hơn $\omega_1$, nên nó thuộc $V_{\omega_1}$. Vậy công thức “$\beta$ là kiểu thứ tự của $R$” có cùng nghĩa trong $V_{\omega_1}$ như trong $V$. Tiên đề thay thế trong $V_{\omega_1}$ sẽ làm cho ảnh $\omega_1$ của ánh xạ này là một phần tử của $V_{\omega_1}$, nhưng $\operatorname{rank}(\omega_1) = \omega_1$.
+Mỗi quan hệ $R \subseteq \omega \times \omega$ có hạng không quá $\omega$, nên $R \in V_{\omega + 1}$, và tập $W$ các thứ tự tốt trên $\omega$ thuộc $V_{\omega + 2}$. Mỗi số thứ tự vô hạn đếm được $\beta$ là kiểu thứ tự của một $R \in W$ nào đó, và mỗi kiểu thứ tự của một $R \in W$ là vô hạn đếm được. Phép co Mostowski của $R$ là một đẳng cấu lên $\beta$, một tập các cặp có hạng nhỏ hơn $\omega_1$, nên nó thuộc $V_{\omega_1}$. Vậy công thức “$\beta$ là kiểu thứ tự của $R$” có cùng nghĩa trong $V_{\omega_1}$ như trong $V$. Tiên đề thay thế trong $V_{\omega_1}$ sẽ làm cho ảnh $\omega_1 \setminus \omega$ của ánh xạ này là một phần tử của $V_{\omega_1}$, nhưng hạng của ảnh này là $\omega_1$.
 :::
 
 ::: solution exr:cum-inaccessible-model

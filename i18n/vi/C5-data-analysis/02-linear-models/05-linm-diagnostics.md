@@ -1,7 +1,7 @@
 ---
 title: "Chẩn đoán trên dữ liệu thực"
 source: content/C5-data-analysis/02-linear-models/05-linm-diagnostics.md
-source_hash: "d5563f0b"
+source_hash: "258e04e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Một độ phân tán tăng theo kỳ vọng vi phạm giả thiết phương s
 
 ## Các phép biến đổi biến đáp ứng
 
-Mức tiết kiệm nhiên liệu $y$ là một quãng đường trên mỗi galông. Mức tiêu thụ nhiên liệu $100/y$, tính bằng galông trên 100 dặm, là nghịch đảo của nó. Vật lý gợi ý rằng mức tiêu thụ nhiên liệu xấp xỉ tuyến tính theo khối lượng, vì lực cản lăn và công để tăng tốc xe tăng theo khối lượng của nó. Lôgarit $\log y$ nằm giữa hai thang này. Bảng sau khớp mỗi biến đáp ứng theo khối lượng, theo mã lực hoặc theo cả hai.
+Mức tiết kiệm nhiên liệu $y$ là một quãng đường trên mỗi galông. Mức tiêu thụ nhiên liệu $100/y$, tính bằng galông trên 100 dặm, bằng 100 lần nghịch đảo của nó. Vật lý gợi ý rằng mức tiêu thụ nhiên liệu xấp xỉ tuyến tính theo khối lượng, vì lực cản lăn và công để tăng tốc xe tăng theo khối lượng của nó. Lôgarit $\log y$ nằm giữa hai thang này. Bảng sau khớp mỗi biến đáp ứng theo khối lượng, theo mã lực hoặc theo cả hai.
 
 | biến đáp ứng | $R^2$ theo khối lượng | $R^2$ theo hp | $R^2$ theo cả hai |
 | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Các giá trị $R^2$ này đo những biến đáp ứng khác nhau. Khi đổi
 | $\log y$ | 0.141 | 0.178 | 0.172 | 1.3 |
 | $100/y$ | 0.591 | 0.777 | 0.916 | 1.5 |
 
-Mức tiêu thụ nhiên liệu đảo ngược hình mẫu: bây giờ các xe nặng phân tán nhiều nhất. Lôgarit cho độ phân tán đều nhất. Đường thẳng của nó là $\log y = 4.142 - 0.3505\, x$, với $x$ tính bằng 1000 pound, nên mỗi 1000 pound thêm vào làm mức tiết kiệm nhiên liệu giảm khoảng 29.6 phần trăm. Mức tiêu thụ nhiên liệu có đường thẳng $100/y = -0.380 + 1.734\, x$, với hệ số chặn gần 0, như vật lý gợi ý. Ta giữ chính $y$, vì các mô hình khớp vững và khớp phân vị xử lý một độ phân tán thay đổi theo cách riêng của chúng.
+Mức tiêu thụ nhiên liệu đảo ngược hình mẫu: bây giờ các xe nặng phân tán nhiều nhất. Lôgarit cho độ phân tán đều nhất. Đường thẳng của nó là $\log y = 4.142 - 0.3505\, x$, với $x$ tính bằng 1000 pound, nên mỗi 1000 pound thêm vào làm mức tiết kiệm nhiên liệu giảm khoảng 29.6 phần trăm. Mức tiêu thụ nhiên liệu có đường thẳng $100/y = -0.380 + 1.734\, x$, với hệ số chặn gần 0, như vật lý gợi ý. Ta giữ chính $y$, vì các mô hình khớp Huber và khớp phân vị xử lý một độ phân tán thay đổi theo cách riêng của chúng.
 
 ## Giá trị mũ và khoảng cách Cook
 

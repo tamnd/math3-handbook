@@ -10,6 +10,9 @@ $$ \mathrm{isContr}(A) = \Sigma c{:}A.\,\Pi x{:}A.\,\mathrm{Id}_A(c, x). $$
 It is a proposition if it has a term of $\mathrm{isProp}(A) = \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y)$, and a set if it has a term of $\mathrm{isSet}(A) = \Pi x\,y{:}A.\,\mathrm{isProp}(\mathrm{Id}_A(x, y))$.
 :::
 
+::: lean def:idty-contractible
+:::
+
 A contractible type has one point up to a path, with the center $c$ and a path to every point. A proposition has at most one point up to a path, so a proposition with a point is contractible. A set is a type whose identity types are propositions. So $\mathrm{isSet}(A)$ is UIP for $A$, in the form of @def:idty-uip. These are the first three h-levels: $A$ has level $n + 1$ when each identity type $\mathrm{Id}_A(x, y)$ has level $n$, and the contractible types have level 0. @fig:idty-hlevels draws the three levels. By Hedberg's theorem, `Nat` and `Bool` are sets, and the universe of the groupoid model is not.
 
 ::: figure fig:idty-hlevels {fig=f7-idty-hlevels width=1.0}
@@ -22,6 +25,9 @@ A function between spaces that has an inverse up to homotopy is an equivalence. 
 A function $f : A \to B$ is a **bi-invertible map** if it has a term of
 $$ \mathrm{biinv}(f) = (\Sigma g{:}B \to A.\,\Pi x{:}A.\,\mathrm{Id}(g\,(f\,x), x)) \times (\Sigma h{:}B \to A.\,\Pi y{:}B.\,\mathrm{Id}(f\,(h\,y), y)). $$
 The type of equivalences is $A \simeq B = \Sigma f{:}A \to B.\,\mathrm{biinv}(f)$.
+:::
+
+::: lean def:idty-equivalence
 :::
 
 The definition asks for a left inverse $g$ and a right inverse $h$, which may differ. Then $g\,y = g\,(f\,(h\,y)) = h\,y$ by paths for each $y$, so each one is a two-sided inverse up to paths. One inverse with both paths gives the same equivalences, but its type is not a proposition in general. With function extensionality, the type $\mathrm{biinv}(f)$ is a proposition, so an equivalence is $f$ with a property and no extra structure [@hottbook2013, Chapter 4]. The identity of $A$ is an equivalence, with $g = h = \mathrm{id}$ and the paths $\mathrm{refl}$.
@@ -38,6 +44,9 @@ by path induction: at $\mathrm{refl}_A$ it gives the identity equivalence of $A$
 The **univalence axiom** for a universe $\mathrm{Type}$ states that $\mathrm{idtoeqv}$ is an equivalence for all $A, B : \mathrm{Type}$. Its inverse is written $\mathrm{ua} : A \simeq B \to \mathrm{Id}_{\mathrm{Type}}(A, B)$.
 :::
 
+::: lean def:idty-univalence
+:::
+
 So univalence states $\mathrm{Id}_{\mathrm{Type}}(A, B) \simeq (A \simeq B)$: paths between types are the same as equivalences. @fig:idty-univalence draws the two maps. Voevodsky proposed the axiom, and with it a type theory in which equivalent structures are equal and all constructions respect equivalence.
 
 ::: figure fig:idty-univalence {fig=f7-idty-univalence width=1.0}
@@ -46,7 +55,7 @@ The univalence axiom. On the left the type of the paths from $A$ to $B$ in the u
 
 Univalence decides the question of function extensionality from Section 11.5.
 
-::: theorem thm:idty-ua-funext (Univalence implies function extensionality)
+::: theorem thm:idty-ua-funext (Univalence implies function extensionality) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
 In Martin-Löf type theory with Π-types, Σ-types, identity types and a universe $\mathrm{Type}$ that satisfies the univalence axiom, function extensionality holds for all functions $f, g : \Pi x{:}A.\,B\,x$ with $A : \mathrm{Type}$ and $B : A \to \mathrm{Type}$. The proof is due to Voevodsky [@hottbook2013, Section 4.9].
 :::
 
@@ -62,6 +71,9 @@ Input: sizes $n$ and $m$. Output: the bi-invertible maps $\mathrm{Fin}\,n \to \m
 1. List the $m^n$ maps $\mathrm{Fin}\,n \to \mathrm{Fin}\,m$ as lists of values.
 2. For each map $f$, search the $n^m$ maps $g : \mathrm{Fin}\,m \to \mathrm{Fin}\,n$ for a left inverse, with $g\,(f\,i) = i$ for each $i$, and for a right inverse, with $f\,(g\,j) = j$ for each $j$.
 3. Keep $f$ when it has both.
+:::
+
+::: lean alg:idty-equivs
 :::
 
 The example `Example_equivs` prints the four maps $\mathrm{Bool} \to \mathrm{Bool}$, with `false` as 0 and `true` as 1, and then the counts $k/M$ for $n, m \le 3$:

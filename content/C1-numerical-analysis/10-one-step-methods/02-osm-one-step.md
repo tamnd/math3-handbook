@@ -12,6 +12,9 @@ $$ y_{n + 1} = y_n + h \, \Phi(t_n, y_n; h) , $$ {#eq:osm-one-step}
 with an [increment function]{.idx} $\Phi : [t_0, T] \times \mathbb{R}^{n} \times (0, h_0] \to \mathbb{R}^{n}$ that is built from $f$. The value $y_n$ is the approximation to $y(t_n)$.
 :::
 
+::: lean def:osm-one-step
+:::
+
 For Euler's method $\Phi(t, y; h) = f(t, y)$. For Heun's method
 $$ \Phi(t, y; h) = \tfrac{1}{2} \big( f(t, y) + f(t + h, y + h f(t, y)) \big) . $$
 The program makes steps with any such method. It computes $t_n$ as $t_0 + nh$ and not as a running sum, so that rounding errors in $t$ do not pile up.
@@ -35,6 +38,9 @@ $$ \tau_{n + 1} = y(t_{n + 1}) - y(t_n) - h \, \Phi(t_n, y(t_n); h) . $$ {#eq:os
 The **global error** at step $n$ is $e_n = y(t_n) - y_n$.
 :::
 
+::: lean def:osm-local-error
+:::
+
 For Euler's method Taylor's theorem gives $\tau_{n + 1} = \frac{1}{2} h^{2} y''(\xi)$ in the scalar case, as in the proof of @prop:euler-method-error. For a system the same holds for each component, with its own point $\xi$, so $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h^{2} \max \lvert y'' \rvert$ in the max norm.
 
 @fig:osm-local-global shows how the two parts combine for Euler's method on $y' = y$ with four steps of $h = 0.25$. Through each point $(t_n, y_n)$ runs a solution of the equation, $y_n e^{t - t_n}$. The step from $y_n$ misses this solution by the local error $y_n (e^{h} - 1 - h)$. The solution through the new point then carries this jump to $t = 1$, and the jump grows by $e^{1 - t_{n + 1}}$ on the way. The four carried jumps are $0.072$, $0.070$, $0.068$ and $0.066$, and their sum is the global error $e - 1.25^{4} = 0.277$.
@@ -47,14 +53,20 @@ Euler's method for $y' = y$, $y(0) = 1$ with $h = 0.25$. Through each Euler poin
 The method @eq:osm-one-step is a **consistent method** for @eq:osm-ivp if $\Phi(t, y; 0) = f(t, y)$ for all $t$ and $y$, where $\Phi(t, y; 0)$ is the limit of $\Phi(t, y; h)$ as $h \to 0$.
 :::
 
+::: lean def:osm-consistent
+:::
+
 ::: definition def:osm-order (Order of a method)
 The method @eq:osm-one-step has order $p \ge 1$ if for every $f$ with enough continuous derivatives there are $C$ and $h_0 > 0$ with
 $$ \lvert \tau_{n + 1} \rvert \le C h^{p + 1} \quad \text{for all } 0 < h \le h_0 \text{ and all } n \text{ with } t_{n + 1} \le T . $$ {#eq:osm-order}
 :::
 
+::: lean def:osm-order
+:::
+
 The largest such $p$ is the **order of the method**. The local error has the power $p + 1$, one more than the order. The reason is that about $(T - t_0)/h$ local errors add up to the global error, and the global error will be of size $h^{p}$. Euler's method has order 1, and Heun's method has order 2.
 
-::: proposition prop:osm-consistent-order-one (Consistency and order one)
+::: proposition prop:osm-consistent-order-one (Consistency and order one) {lean="none: the proof needs Taylor's theorem with a remainder for the solution and limits that are uniform in n, and it is long"}
 Let the solution $y$ of @eq:osm-ivp have a bounded second derivative on $[t_0, T]$, and let $\lvert \Phi(t, z; h) - \Phi(t, z; 0) \rvert \le M h$ for all $t$, $z$ and $h$. If the method is consistent, it has order at least 1. Conversely, if $\tau_{n + 1} / h \to 0$ as $h \to 0$ for every solution of every start value, uniformly in $n$, then the method is consistent.
 :::
 
@@ -79,6 +91,9 @@ $$ a_n \le e^{n h \Lambda} a_0 + \frac{\delta}{h \Lambda} \big( e^{n h \Lambda} 
 By induction on $n$, $a_n \le (1 + h \Lambda)^{n} a_0 + \delta \sum_{j = 0}^{n - 1} (1 + h \Lambda)^{j}$. The geometric sum is $((1 + h \Lambda)^{n} - 1) / (h \Lambda)$, and $1 + h \Lambda \le e^{h \Lambda}$.
 :::
 
+::: lean lem:osm-discrete-gronwall
+:::
+
 This is the **discrete Gronwall lemma**, the counterpart of Grönwall's inequality (@thm:gronwall) for sequences. The factor $e^{n h \Lambda} = e^{\Lambda (t_n - t_0)}$ is the same as in @eq:osm-growth.
 
 ::: theorem thm:osm-convergence (Convergence of one-step methods)
@@ -88,6 +103,9 @@ $$ \lvert y(t_n) - y_n \rvert \le e^{\Lambda (t_n - t_0)} \lvert y(t_0) - y_0 \r
 
 ::: proof
 Take norms in @eq:osm-error-recursion and use the Lipschitz condition: $\lvert e_{n + 1} \rvert \le (1 + h \Lambda) \lvert e_n \rvert + C h^{p + 1}$. @lem:osm-discrete-gronwall with $\delta = C h^{p + 1}$ gives @eq:osm-convergence, since $\delta / (h \Lambda) = C h^{p} / \Lambda$ and $n h = t_n - t_0$.
+:::
+
+::: lean thm:osm-convergence
 :::
 
 A method is a **convergent method** if $\max_{t_n \le T} \lvert y(t_n) - y_n \rvert \to 0$ as $h \to 0$ and $y_0 \to y(t_0)$, for every $f$ with enough continuous derivatives. By @thm:osm-convergence a consistent method with a Lipschitz increment function converges, and the global error of a method of order $p$ is $O(h^{p})$. For Euler's method $\Phi = f$, so $\Lambda = L$, and with $C = \frac{1}{2} K$ the theorem gives the bound @eq:ode-euler-bound of N1. For Heun's method $\Phi$ is Lipschitz with $\Lambda = L (1 + \frac{1}{2} h L)$ (@exr:osm-heun-tableau).

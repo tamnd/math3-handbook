@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/10-laws-of-large-numbers/exercises.md
-source_hash: "ff371b4d"
+source_hash: "d57330b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Bài tập này dùng gói `examples/P1/montecarlo`.
 :::
 
 ::: exercise exr:lln-lean-strong-law {level=2 lean=true}
-Trong Mathlib, `ProbabilityTheory.strong_law_ae_real` là luật mạnh cho các biến thực. Các điều kiện của nó là: `X 0` khả tích, các `X i` độc lập đôi một, và mỗi `X i` có phân phối của `X 0` (`ProbabilityTheory.IdentDistrib`). Hãy hoàn thành chứng minh.
+Trong Mathlib, `ProbabilityTheory.strong_law_ae_real` là luật mạnh cho các biến thực. Các điều kiện của nó là: `X 0` khả tích, các `X i` độc lập từng đôi, và mỗi `X i` có phân phối của `X 0` (`ProbabilityTheory.IdentDistrib`). Hãy hoàn thành chứng minh.
 
 ```lean
 open MeasureTheory ProbabilityTheory Filter Topology Finset
@@ -118,7 +118,10 @@ example {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure
   sorry
 ```
 
-Sau đó hãy giải thích bằng lời cách `MeasureTheory.tendstoInMeasure_of_tendsto_ae` biến kết quả này thành luật yếu. Định lý của Mathlib chỉ đòi hỏi tính độc lập đôi một. Hãy so sánh điều này với @thm:strong-law.
+Sau đó hãy giải thích bằng lời cách `MeasureTheory.tendstoInMeasure_of_tendsto_ae` biến kết quả này thành luật yếu. Định lý của Mathlib chỉ đòi hỏi tính độc lập từng đôi. Hãy so sánh điều này với @thm:strong-law.
+:::
+
+::: lean exr:lln-lean-strong-law
 :::
 
 ::: exercise exr:lln-strong-law-details {level=3}

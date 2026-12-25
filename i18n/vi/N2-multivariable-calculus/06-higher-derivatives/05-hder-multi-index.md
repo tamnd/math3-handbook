@@ -1,7 +1,7 @@
 ---
 title: Công thức Taylor cấp cao
 source: content/N2-multivariable-calculus/06-higher-derivatives/05-hder-multi-index.md
-source_hash: "9e417538"
+source_hash: "316067ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Số các đa chỉ số cấp $m$ với $n$ biến là số cách viết $m$ th
 $$ (h_1 + \dots + h_n)^m = \sum_{|\alpha| = m} \frac{m!}{\alpha!} \, \mathbf{h}^\alpha . $$ {#eq:hder-multinomial}
 Hệ số $m!/\alpha!$ đếm các dãy chỉ số $(i_1, \dots, i_m)$ trong đó mỗi $i$ xuất hiện $\alpha_i$ lần. Có $m!$ thứ tự của $m$ vị trí, và $\alpha_i!$ thứ tự của các vị trí chứa $i$ cho cùng một dãy.
 
-::: lemma lem:hder-derivatives-along-segment (Các đạo hàm dọc theo một đoạn thẳng)
+::: lemma lem:hder-derivatives-along-segment (Các đạo hàm dọc theo một đoạn thẳng) {lean="none: phát biểu dùng đa chỉ số và các đạo hàm riêng theo đa chỉ số, mà thư viện này chưa định nghĩa"}
 Cho $f$ thuộc lớp $C^m$ trên một tập mở $U \subseteq \mathbb{R}^n$, và cho $\varphi(t) = f(\mathbf{a} + t\mathbf{h})$ trên một khoảng mở các giá trị $t$ với $\mathbf{a} + t\mathbf{h} \in U$. Khi đó
 $$ \frac{\varphi^{(m)}(t)}{m!} = \sum_{|\alpha| = m} \frac{\partial^\alpha f(\mathbf{a} + t\mathbf{h})}{\alpha!} \, \mathbf{h}^\alpha . $$ {#eq:hder-phi-m}
 :::
@@ -40,7 +40,7 @@ Với $j = 0$ đây là định nghĩa của $\varphi$. Nếu nó đúng với $
 
 Với bổ đề này, định lý của N1 mở rộng cho mọi cấp, theo cùng cách như trong @sec:hder-taylor.
 
-::: theorem thm:taylor-higher-order-rn (Công thức Taylor cấp $k$)
+::: theorem thm:taylor-higher-order-rn (Công thức Taylor cấp $k$) {lean="none: phát biểu dùng đa chỉ số và các đạo hàm riêng theo đa chỉ số, mà thư viện này chưa định nghĩa"}
 Cho $U \subseteq \mathbb{R}^n$ mở, $k \ge 1$, và $[\mathbf{a}, \mathbf{a} + \mathbf{h}] \subseteq U$.
 
 1. Nếu $f$ thuộc lớp $C^{k+1}$ trên $U$, tồn tại một điểm $\mathbf{c}$ trên đoạn thẳng $[\mathbf{a}, \mathbf{a} + \mathbf{h}]$ sao cho
@@ -53,7 +53,7 @@ $$ f(\mathbf{a} + \mathbf{h}) = \sum_{|\alpha| \le k} \frac{\partial^\alpha f(\m
 1. Hàm $\varphi(t) = f(\mathbf{a} + t\mathbf{h})$ khả vi $k + 1$ lần trên một khoảng mở chứa $[0, 1]$. Theo @thm:taylor-lagrange tồn tại $\tau \in (0, 1)$ sao cho
 $$ \varphi(1) = \sum_{m=0}^{k} \frac{\varphi^{(m)}(0)}{m!} + \frac{\varphi^{(k+1)}(\tau)}{(k+1)!} . $$
 Thay mỗi số hạng bằng @eq:hder-phi-m, và đặt $\mathbf{c} = \mathbf{a} + \tau\mathbf{h}$.
-2. Lấy một quả cầu $B(\mathbf{a}, r) \subseteq U$ và $\lVert \mathbf{h} \rVert < r$. Phần 1 với $k - 1$ thay cho $k$ (với $k = 1$ đây là định lý giá trị trung bình @prop:chain-mvt-scalar) cho một điểm $\mathbf{c}$ trên đoạn thẳng sao cho
+2. Lấy một quả cầu $B(\mathbf{a}, r) \subseteq U$ và $\lVert \mathbf{h} \rVert < r$. Phần 1 với $k - 1$ thay cho $k$ (với $k = 1$ đây là định lý giá trị trung bình (@prop:chain-mvt-scalar)) cho một điểm $\mathbf{c}$ trên đoạn thẳng sao cho
 $$ f(\mathbf{a} + \mathbf{h}) = \sum_{|\alpha| \le k} \frac{\partial^\alpha f(\mathbf{a})}{\alpha!} \, \mathbf{h}^\alpha + \sum_{|\alpha| = k} \frac{\partial^\alpha f(\mathbf{c}) - \partial^\alpha f(\mathbf{a})}{\alpha!} \, \mathbf{h}^\alpha . $$
 Mỗi tọa độ thỏa mãn $|h_i| \le \lVert \mathbf{h} \rVert$, nên $|\mathbf{h}^\alpha| \le \lVert \mathbf{h} \rVert^k$ với $|\alpha| = k$. Vì $\alpha! \ge 1$, tổng cuối cùng không vượt quá $\lVert \mathbf{h} \rVert^k$ nhân với $\sum_{|\alpha| = k} |\partial^\alpha f(\mathbf{c}) - \partial^\alpha f(\mathbf{a})|$, và tổng hữu hạn số hạng này dần tới 0 khi $\mathbf{h} \to \mathbf{0}$, do tính liên tục của các đạo hàm cấp $k$ tại $\mathbf{a}$.
 :::

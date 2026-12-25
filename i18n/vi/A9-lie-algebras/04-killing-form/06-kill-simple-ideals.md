@@ -1,7 +1,7 @@
 ---
 title: "Các iđêan đơn"
 source: content/A9-lie-algebras/04-killing-form/06-kill-simple-ideals.md
-source_hash: "fe304591"
+source_hash: "297f05d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Theo @prop:kill-perp-ideal, $I^{\perp}$ là một iđêan, và $J = I \cap I^{\p
 Cho $U$ là một iđêan của $I$. Khi đó $[L, U] \subseteq [I, U] + [I^{\perp}, U] \subseteq U$, vì $[I^{\perp}, U] \subseteq [I^{\perp}, I] = 0$. Vậy $U$ là một iđêan của $L$. Nói riêng một iđêan abel của $I$ là một iđêan abel của $L$, và do đó nó bằng $0$. Theo @prop:nsol-no-abelian, $I$ bằng $0$ hoặc nửa đơn. Điều tương tự đúng cho $I^{\perp}$, vì $(I^{\perp})^{\perp} = I$ (@exr:form-perp-dim).
 :::
 
+::: lean lem:kill-split
+:::
+
 ::: theorem thm:kill-simple-ideals (Các iđêan đơn của một đại số nửa đơn)
 Cho $L$ là một đại số Lie nửa đơn trên $k \subseteq \mathbb{C}$. Khi đó có các iđêan $L_1, \dots, L_m$ của $L$, mỗi iđêan là một đại số Lie đơn, với
 $$ L = L_1 \oplus \dots \oplus L_m . $$
@@ -34,11 +37,14 @@ Mọi iđêan đơn của $L$ là một trong các $L_i$. Với $i \neq j$, $[L_
 *Khẳng định cuối.* Với $i \neq j$, $[L_i, L_j] \subseteq L_i \cap L_j = 0$. Vậy với $x \in L_i$ và $y \in L_j$ ánh xạ $\operatorname{ad} y$ đưa $L$ vào $L_j$, và $\operatorname{ad} x$ đưa $L_j$ đến $0$. Do đó $\operatorname{ad} x \operatorname{ad} y = 0$, và $\kappa(x, y) = 0$.
 :::
 
+::: lean thm:kill-simple-ideals
+:::
+
 Ngược lại, cho $L = L_1 \oplus \dots \oplus L_m$ với $m \ge 1$ và các iđêan đơn $L_i$. Như trong phần cuối của chứng minh, $\kappa(L_i, L_j) = 0$ với $i \neq j$. Trên $L_i$, $\kappa$ là dạng Killing của $L_i$, một dạng không suy biến. Vậy $\kappa$ không suy biến, và $L$ là nửa đơn.
 
 ## Mọi iđêan và mọi thương
 
-::: corollary cor:kill-ideals (Iđêan, đại số dẫn xuất và thương)
+::: corollary cor:kill-ideals (Iđêan, đại số dẫn xuất và thương) {lean="none: needs Cartan's criterion for ideals and quotients, which Mathlib does not have"}
 Cho $L = L_1 \oplus \dots \oplus L_m$ là nửa đơn, với các iđêan đơn $L_i$.
 
 1. Mọi iđêan của $L$ là tổng của các $L_i$ mà nó chứa. Vậy $L$ có đúng $2^m$ iđêan.

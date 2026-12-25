@@ -1,7 +1,7 @@
 ---
 title: "Các cận dưới"
 source: content/D4-probabilistic-method/10-discrepancy/02-dsc-hadamard.md
-source_hash: "106703aa"
+source_hash: "ef15afee"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Cho $n \ge 1$. Ta gọi **ma trận Hadamard** cấp $n$ là một ma trận cỡ $n \times n$, ký hiệu là $H$, có các phần tử thuộc $\{-1, 1\}$ sao cho $H^{\mathsf T} H = n I$.
 :::
 
+::: lean def:dsc-hadamard
+:::
+
 Điều kiện này nói rằng hai cột khác nhau của $H$ trùng nhau ở đúng một nửa số phần tử. Ma trận $Q = H/\sqrt{n}$ có $Q^{\mathsf T} Q = I$, nên nó là một [[orthogonal-matrix|ma trận trực giao]] (@def:orthogonal-matrix). Theo @prop:orthogonal-matrix, ta cũng có $H H^{\mathsf T} = n I$, và
 $$ \lVert H x \rVert^2 = n \lVert x \rVert^2 \quad \text{với mọi } x \in \mathbb{R}^n . $$ {#eq:dsc-hadamard-norm}
 Theo ngôn ngữ của A1, ma trận [[symmetric-matrix|đối xứng]] $H^{\mathsf T} H = n I$ có một [[eigenvalue|trị riêng]] duy nhất $n$, và [[rayleigh-quotient|thương Rayleigh]] của nó (@def:rayleigh-quotient) bằng $n$ tại mọi $x \ne 0$. Nếu ta nhân một hàng của $H$ với $-1$, các tích $H^{\mathsf T} H$ không đổi. Vậy từ mỗi ma trận Hadamard ta được một ma trận Hadamard có cột đầu tiên toàn số một.
@@ -22,7 +25,7 @@ Các ma trận Sylvester là $H_1 = (1)$ và, với mỗi cấp $k$ là một l�
 $$ H_{2k} = \begin{pmatrix} H_k & H_k \\ H_k & -H_k \end{pmatrix} . $$
 Tích $H_{2k}^{\mathsf T} H_{2k}$ có các khối $2 H_k^{\mathsf T} H_k = 2k I$ trên đường chéo và $H_k^{\mathsf T} H_k - H_k^{\mathsf T} H_k = 0$ ở ngoài đường chéo. Vậy $H_{2k}$ là một ma trận Hadamard, và cột đầu tiên của nó toàn số một. Với $n \ge 2$, hai cột đầu tiên của một ma trận Hadamard trùng nhau ở đúng $n/2$ vị trí, nên $n$ chẵn. Với $n \ge 3$, đếm các hàng mà trên đó ba cột đầu tiên trùng nhau cho thấy 4 chia hết $n$. Giả thuyết Hadamard nói rằng với mỗi bội của 4 đều có một ma trận Hadamard, và nó vẫn còn mở.
 
-::: theorem thm:dsc-hadamard-lower (Các tập Hadamard)
+::: theorem thm:dsc-hadamard-lower (Các tập Hadamard) {lean="none: a linear algebra argument with the Hadamard matrix; the proof is long"}
 Cho $H$ là một ma trận Hadamard cấp $n$ có cột đầu tiên toàn số một, và đặt $S_i = \{j : H_{ij} = 1\}$ với $i = 1, \dots, n$. Khi đó hệ $\mathcal{S} = (S_1, \dots, S_n)$ trên $[n]$ có $\operatorname{disc}(\mathcal{S}) \ge \sqrt{n}/2$.
 :::
 
@@ -48,7 +51,7 @@ Ma trận Sylvester $H_{16}$, với một ô được tô đậm ở chỗ $H_{i
 
 Phần lớn các hệ gồm $n$ tập cũng có độ lệch cỡ $\sqrt{n}$. Chứng minh cần một cận cho xác suất lớn nhất của một phân phối nhị thức.
 
-::: lemma lem:dsc-central (Xác suất nhị thức lớn nhất)
+::: lemma lem:dsc-central (Xác suất nhị thức lớn nhất) {lean="none: Mathlib has no upper bound of the central binomial coefficient by `2^n/√n`; the proof is long"}
 Cho $n \ge 1$. Khi đó $\binom{n}{k} 2^{-n} < 1/\sqrt{n}$ với mọi $k$.
 :::
 
@@ -58,7 +61,7 @@ $$ P_m^2 < \prod_{k=1}^{m} \frac{2k - 1}{2k + 1} = \frac{1}{2m + 1} . $$
 Với $n = 2m$, số lớn nhất trong các số $\binom{n}{k} 2^{-n}$ là $P_m < 1/\sqrt{n + 1}$. Với $n = 2m + 1$, nó là $\binom{2m+1}{m} 2^{-2m-1} = P_m (2m + 1)/(2m + 2)$. Số này nhỏ hơn $\sqrt{2m + 1}/(2m + 2) < 1/\sqrt{2m + 1}$.
 :::
 
-::: proposition prop:dsc-random-lower (Các tập ngẫu nhiên)
+::: proposition prop:dsc-random-lower (Các tập ngẫu nhiên) {lean="none: rests on lem:dsc-central and a union bound over colorings"}
 Cho $n \ge 64$, và cho $S_1, \dots, S_n$ là các tập con ngẫu nhiên đều, độc lập của $[n]$. Khi đó
 $$ \mathbb{P} \left( \operatorname{disc}(\mathcal{S}) \le \frac{\sqrt{n}}{8} \right) \le \left( \frac{3}{4} \right)^n . $$
 :::

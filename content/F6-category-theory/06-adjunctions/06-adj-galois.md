@@ -10,13 +10,16 @@ $$ f(x) \le y \iff x \le g(y) $$ {#eq:adj-galois}
 for all $x \in P$ and $y \in Q$. We call $f$ the lower adjoint and $g$ the upper adjoint. Some books use maps $f$ and $g$ that reverse the order, with $y \le f(x) \iff x \le g(y)$. Such a pair is a Galois connection between $P$ and the opposite poset $Q^{\mathrm{op}}$.
 :::
 
+::: lean def:adj-galois
+:::
+
 A Galois connection is an adjunction $f \dashv g$ between the categories of $P$ and $Q$. The unit says $x \le g(f(x))$, and the counit says $f(g(y)) \le y$. Here are three instances.
 
 1. *Floor and ceiling.* Let $i \colon \mathbb{Z} \to \mathbb{R}$ be the inclusion. For $n \in \mathbb{Z}$ and $r \in \mathbb{R}$, $n \le r$ exactly when $n \le \lfloor r \rfloor$, and $r \le n$ exactly when $\lceil r \rceil \le n$. So $\lceil - \rceil \dashv i \dashv \lfloor - \rfloor$.
 2. *Images.* For a map of sets $f \colon X \to Y$, $f_\ast \dashv f^\ast \dashv \forall_f$, as in @sec:adj-gallery.
 3. *Closure.* Let $X$ be a topological space, let $\mathcal{F}$ be the poset of its closed sets and let $j \colon \mathcal{F} \to \mathcal{P}(X)$ be the inclusion. For a subset $A$ and a closed set $C$, $\overline{A} \subseteq C$ exactly when $A \subseteq C$, since $\overline{A}$ is the least closed set that contains $A$. So the closure is left adjoint to $j$.
 
-Two classical connections reverse the order. Let $k$ be a field. For a set $S$ of polynomials in $k[x_1, \dots, x_n]$, let $V(S) \subseteq k^n$ be the set of their common zeros, and for a set $A \subseteq k^n$, let $I(A)$ be the set of the polynomials that vanish on $A$. Then $A \subseteq V(S)$ exactly when $S \subseteq I(A)$. Both conditions say that each polynomial of $S$ vanishes at each point of $A$. In the same way, for a field extension $L/K$, an intermediate field $E$ is contained in the fixed field of a group $H$ of automorphisms of $L$ over $K$ exactly when each element of $H$ fixes $E$. This is the connection of Galois theory, which A5 studies, and it gave the notion its name.
+Two classical connections reverse the order. Let $k$ be a field. For a set $S$ of polynomials in $k[x_1, \dots, x_n]$, let $V(S) \subseteq k^n$ be the set of their common zeros, and for a set $A \subseteq k^n$, let $I(A)$ be the set of the polynomials that vanish on $A$. Then $A \subseteq V(S)$ exactly when $S \subseteq I(A)$. Both conditions say that each polynomial of $S$ vanishes at each point of $A$. In the same way, let $L/K$ be a field extension, $E$ an intermediate field and $H$ a group of automorphisms of $L$ over $K$. Then $E$ is contained in the fixed field of $H$ exactly when each element of $H$ fixes $E$. This is the connection of Galois theory, which A5 studies, and it gave the notion its name.
 
 ## Closed elements
 
@@ -36,6 +39,9 @@ Let $f \colon P \to Q$ and $g \colon Q \to P$ be a Galois connection, and let $c
 4. By @eq:adj-galois, the set of the $x$ with $f(x) \le y$ is the set of the $x$ with $x \le g(y)$, and its greatest element is $g(y)$. The second statement is the same.
 :::
 
+::: lean prop:adj-galois-closure
+:::
+
 By part 4, a monotone map has at most one upper adjoint and at most one lower adjoint, which is @thm:adj-unique for posets. In a poset a limit is a greatest lower bound and a colimit is a least upper bound. So @thm:adj-preserves-limits says that a lower adjoint preserves all least upper bounds that exist, and an upper adjoint preserves all greatest lower bounds. For example, $f^\ast$ preserves unions and intersections, since it has adjoints on both sides, while $f_\ast$ preserves unions but need not preserve intersections. For complete lattices the converse holds, with no size condition.
 
 ::: proposition prop:adj-galois-meets (Adjoints between complete lattices)
@@ -45,6 +51,9 @@ $$ f(x) = \bigwedge \{ y \in Q : x \le g(y) \} . $$
 
 ::: proof
 Let $T_x = \{ y : x \le g(y) \}$. Since $g$ preserves greatest lower bounds, $g(f(x)) = \bigwedge_{y \in T_x} g(y)$, and $x$ is a lower bound of these elements, so $x \le g(f(x))$. If $f(x) \le y$, then $x \le g(f(x)) \le g(y)$. If $x \le g(y)$, then $y \in T_x$, so $f(x) \le y$. The map $f$ is monotone, since $x \le x'$ gives $T_{x'} \subseteq T_x$.
+:::
+
+::: lean prop:adj-galois-meets
 :::
 
 The closure of a space is an instance. The closed sets of $X$ form a complete lattice, the inclusion $j$ preserves intersections, and the formula gives $\overline{A}$ as the intersection of the closed sets that contain $A$. @prop:adj-galois-closure then gives two of the Kuratowski axioms of G1, @thm:tsp-closure-axioms, namely $A \subseteq \overline{A}$ and $\overline{\overline{A}} = \overline{A}$, and also $\overline{A} \subseteq \overline{B}$ for $A \subseteq B$. The other two axioms hold because $\varnothing$ is closed and a union of two closed sets is closed. The closed elements of $\mathcal{P}(X)$ are the closed sets. @fig:adj-closure shows this for a space with three points.
@@ -69,6 +78,9 @@ Part 4 of @prop:adj-galois-closure is an algorithm. For finite posets, the packa
 3. | if some $y \in T_x$ has $\ell \not\le y$, stop: $T_x$ has no least element and there is no lower adjoint
 4. | put $F(x) = \ell$
 5. check @eq:adj-galois for all $x$ and $y$; if it fails, $G$ is not monotone and there is no lower adjoint
+:::
+
+::: lean alg:adj-galois
 :::
 
 Step 2 runs through $Q$ once and keeps a candidate. If $T_x$ has a least element, the candidate becomes this element when the loop meets it, and then stays. Step 3 checks that the candidate is below all of $T_x$. Each step takes $O(|Q|)$ comparisons per $x$, and step 5 takes $O(|P| \, |Q|)$, so the whole algorithm takes $O(|P| \, |Q|)$ time. Here is the loop.

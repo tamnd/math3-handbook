@@ -1,7 +1,7 @@
 ---
 title: Các đẳng thức Rogers-Ramanujan
 source: content/D2-combinatorics/05-partition-identities/06-ptid-rogers-ramanujan.md
-source_hash: "65e7741d"
+source_hash: "1d136aa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các đẳng thức của chương này cho đến giờ đều có chứng minh
 
 ## Hai dạng của các đẳng thức
 
-::: theorem thm:ptid-rogers-ramanujan (Các đẳng thức Rogers-Ramanujan)
+::: theorem thm:ptid-rogers-ramanujan (Các đẳng thức Rogers-Ramanujan) {lean="none: a long proof"}
 Dưới dạng chuỗi lũy thừa hình thức theo $q$,
 $$ \sum_{k \ge 0} \frac{q^{k^2}}{(q)_k} = \prod_{n \ge 0} \frac{1}{(1 - q^{5n+1})(1 - q^{5n+4})} , $$ {#eq:ptid-rr-first}
 $$ \sum_{k \ge 0} \frac{q^{k^2 + k}}{(q)_k} = \prod_{n \ge 0} \frac{1}{(1 - q^{5n+2})(1 - q^{5n+3})} . $$ {#eq:ptid-rr-second}
@@ -20,7 +20,7 @@ $$ \sum_{k \ge 0} \frac{q^{k^2 + k}}{(q)_k} = \prod_{n \ge 0} \frac{1}{(1 - q^{5
 
 Vế phải của @eq:ptid-rr-first đếm các phân hoạch thành các phần đồng dư với 1 hoặc 4 theo modulo 5, như trong @sec:ptid-generating-functions. Vế trái cũng đếm các phân hoạch. Một phân hoạch thành $k$ phần $\lambda_1 > \lambda_2 > \dots > \lambda_k$ với $\lambda_i - \lambda_{i+1} \ge 2$ chứa bậc thang $2k - 1, 2k - 3, \dots, 3, 1$, có $k^2$ ô. Bỏ nó đi: các số $\lambda_i - (2k - 2i + 1)$ là một phân hoạch có nhiều nhất $k$ phần, được bổ sung bằng các số không. Đây là một song ánh, nên theo @prop:ptid-at-most-k-parts, số hạng $q^{k^2}/(q)_k$ đếm các phân hoạch thành $k$ phần hơn kém nhau ít nhất 2. Với đẳng thức thứ hai, bậc thang là $2k, 2k - 2, \dots, 2$, có $k^2 + k$ ô, và phần nhỏ nhất ít nhất bằng 2.
 
-::: corollary cor:ptid-rr-partitions (Các đẳng thức dưới dạng mệnh đề về phân hoạch)
+::: corollary cor:ptid-rr-partitions (Các đẳng thức dưới dạng mệnh đề về phân hoạch) {lean="none: rests on Rogers-Ramanujan"}
 Với mỗi $n \ge 0$:
 
 1. các phân hoạch của $n$ có các phần hơn kém nhau ít nhất 2 nhiều như các phân hoạch của $n$ thành các phần đồng dư với $\pm 1$ theo modulo 5;

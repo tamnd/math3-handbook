@@ -1,7 +1,7 @@
 ---
 title: "Phép đếm của Brauer"
 source: content/A8-representations-of-finite-groups/11-modular-representations/03-modr-count.md
-source_hash: "d2359852"
+source_hash: "dc14b30e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trên $\mathbb{C}$, số biểu diễn bất khả quy bằng số lớp (@thm:c
 Cho $p$ là một số nguyên tố. Một phần tử $g \in G$ là một **phần tử p-chính quy** nếu $p$ không chia hết cấp của nó. Một lớp là $p$-chính quy nếu mọi phần tử của nó đều như vậy.
 :::
 
+::: lean def:modr-p-regular
+:::
+
 Mỗi $g$ là một tích $g = g_pg_{p'}$ của các lũy thừa giao hoán của $g$, trong đó cấp của $g_p$ là một lũy thừa của $p$ và $g_{p'}$ là $p$-chính quy. Thật vậy, cho $g$ có cấp $p^bc$ với $p \nmid c$, và lấy các số nguyên $u, v$ với $up^b + vc = 1$. Đặt $g_{p'} = g^{up^b}$ và $g_p = g^{vc}$.
 
 Các lớp của $S_4$ là các lớp của $1$, $(1\,2)$, $(1\,2)(3\,4)$, $(1\,2\,3)$ và $(1\,2\,3\,4)$. Với $p = 2$, các lớp $p$-chính quy là các lớp của $1$ và $(1\,2\,3)$. Với $p = 3$, mọi lớp trừ lớp của $(1\,2\,3)$ đều là $p$-chính quy (@fig:modr-regular-classes).
@@ -24,7 +27,7 @@ Năm lớp của $S_4$, cùng với cỡ của chúng, được tô đậm khi c
 
 ## Phép đếm
 
-::: theorem thm:modr-number-simples (Phép đếm các môđun đơn của Brauer)
+::: theorem thm:modr-number-simples (Phép đếm các môđun đơn của Brauer) {lean="none: Mathlib chưa có lý thuyết đặc trưng Brauer và biểu diễn modular của nhóm hữu hạn, và chứng minh được để lại cho một lượt sau"}
 Cho $k$ là một trường đóng đại số có đặc số $p$. Khi đó số các $k[G]$-môđun đơn, sai khác đẳng cấu, bằng số lớp $p$-chính quy của $G$.
 :::
 
@@ -37,7 +40,7 @@ Hơn nữa $(ab)^p = a\bigl(b(ab)^{p-1}\bigr) \equiv \bigl(b(ab)^{p-1}\bigr)a = 
 
 Bước 2. Cho $A = k[G]$ và $B = A/J \cong M_{n_1}(k) \times \dots \times M_{n_l}(k)$, như trong @sec:modr-indecomposable. Cho $\pi: A \to B$ là ánh xạ thương. Khi đó $\pi(T(A)) \subseteq T(B)$. Ngược lại, nếu $\pi(a)^{p^n} \in [B, B] = \pi([A, A])$ thì $a^{p^n} = c + j$ với $c \in [A, A]$ và $j \in J$. Với $N$ đủ lớn, $j^{p^N} = 0$, nên $a^{p^{n+N}} \equiv c^{p^N} \equiv 0$ theo bước 1. Vậy $T(A) = \pi^{-1}(T(B))$, và $A/T(A) \cong B/T(B)$.
 
-Bước 3. Với $M = M_n(k)$, các giao hoán tử $E_{ij} = E_{ij}E_{jj} - E_{jj}E_{ij}$ với $i \ne j$ và $E_{ii} - E_{jj} = E_{ij}E_{ji} - E_{ji}E_{ij}$ sinh ra các ma trận có vết $0$. Vết triệt tiêu $[M, M]$, nên $[M, M]$ là không gian các ma trận có vết $0$. Nếu $a$ có các trị riêng $\lambda_i$ thì $\operatorname{tr}(a^p) = \sum \lambda_i^p = (\operatorname{tr} a)^p$. Vậy $a \in T(M)$ đúng khi $\operatorname{tr} a = 0$, và $T(M)$ có đối chiều $1$. Vì $T(B)$ là tích của các không gian $T(M_{n_i}(k))$, ta có $\dim B/T(B) = l$, là số môđun đơn.
+Bước 3. Với $M = M_n(k)$, các hoán tử $E_{ij} = E_{ij}E_{jj} - E_{jj}E_{ij}$ với $i \ne j$ và $E_{ii} - E_{jj} = E_{ij}E_{ji} - E_{ji}E_{ij}$ sinh ra các ma trận có vết $0$. Vết triệt tiêu $[M, M]$, nên $[M, M]$ là không gian các ma trận có vết $0$. Nếu $a$ có các trị riêng $\lambda_i$ thì $\operatorname{tr}(a^p) = \sum \lambda_i^p = (\operatorname{tr} a)^p$. Vậy $a \in T(M)$ đúng khi $\operatorname{tr} a = 0$, và $T(M)$ có đối chiều $1$. Vì $T(B)$ là tích của các không gian $T(M_{n_i}(k))$, ta có $\dim B/T(B) = l$, là số môđun đơn.
 
 Bước 4. Trong $A = k[G]$, ta có $gh - hg = x - hxh^{-1}$ với $x = gh$. Vậy $[A, A]$ là không gian sinh bởi hiệu của các phần tử liên hợp, và các lớp cho một cơ sở của $A/[A, A]$. Cho $g = g_pg_{p'}$, trong đó $g_p$ có cấp $p^b$. Khi đó $(g - g_{p'})^{p^b} \equiv g^{p^b} - g_{p'}^{p^b} = 0$, nên $g \equiv g_{p'} \pmod{T(A)}$. Vậy các lớp $p$-chính quy sinh $A/T(A)$. Cho $x_1, \dots, x_l$ là các đại diện của chúng, và cho $a = \sum \lambda_ix_i \in T(A)$. Khi đó $a^{p^n} \in [A, A]$ với mọi $n$ đủ lớn. Lấy một $n$ như vậy với $x^{p^n} = x$ cho mọi phần tử $p$-chính quy $x$. Theo bước 1, $a^{p^n} \equiv \sum \lambda_i^{p^n}x_i$, nên mỗi $\lambda_i^{p^n} = 0$. Vậy các lớp $p$-chính quy cho một cơ sở của $A/T(A)$, và bước 2 cùng bước 3 kết thúc chứng minh.
 :::

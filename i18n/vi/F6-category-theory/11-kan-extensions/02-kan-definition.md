@@ -1,7 +1,7 @@
 ---
 title: Mở rộng Kan trái và phải
 source: content/F6-category-theory/11-kan-extensions/02-kan-definition.md
-source_hash: "c2575e6e"
+source_hash: "28c8da92"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ $$ \alpha = \beta K \circ \eta . $$ {#eq:kan-left}
 Ta viết $\operatorname{Lan}_K F$ cho $L$, và ta gọi $\eta$ là đơn vị.
 :::
 
+::: lean def:kan-left
+:::
+
 ::: definition def:kan-right (Mở rộng Kan phải)
 Một **mở rộng Kan phải** của $F$ dọc theo $K$ là một hàm tử $R \colon \mathcal{D} \to \mathcal{E}$ cùng với một phép biến đổi tự nhiên $\varepsilon \colon R \circ K \Rightarrow F$ sao cho với mỗi hàm tử $S \colon \mathcal{D} \to \mathcal{E}$ và mỗi $\alpha \colon S \circ K \Rightarrow F$, có đúng một $\beta \colon S \Rightarrow R$ với $\alpha = \varepsilon \circ \beta K$. Ta viết $\operatorname{Ran}_K F$ cho $R$, và ta gọi $\varepsilon$ là đối đơn vị.
+:::
+
+::: lean def:kan-right
 :::
 
 @fig:kan-left vẽ tam giác của một mở rộng Kan trái, và một ví dụ trong đó $\mathcal{D}$ là phạm trù $\mathsf{2}$ với một cấu xạ $0 \to 1$ không phải là cấu xạ đồng nhất.
@@ -50,6 +56,9 @@ với đơn vị $\eta$. Một cách đối ngẫu, nếu mỗi $F$ có một m�
 Với một phép biến đổi $\alpha \colon F \Rightarrow K^\ast S$, một phép biến đổi $\beta \colon \operatorname{Lan}_K F \Rightarrow S$ với $K^\ast \beta \circ \eta_F = \alpha$ chính là $\beta$ của @eq:kan-left. Vậy $(\operatorname{Lan}_K F, \eta_F)$ là một mũi tên phổ dụng từ $F$ tới $K^\ast$ (@def:adj-universal-arrow), và @thm:adj-universal-arrows cho hàm tử và phép liên hợp. Khẳng định về các mở rộng Kan phải là khẳng định đối ngẫu.
 :::
 
+::: lean thm:kan-adjoint
+:::
+
 Ngược lại, đơn vị của một phép liên hợp là một mũi tên phổ dụng. Vậy nếu $K^\ast$ có một liên hợp trái $L$ với đơn vị $\eta$, thì mỗi $(L(F), \eta_F)$ là một mở rộng Kan trái của $F$ dọc theo $K$.
 
 Với phép bao hàm $i \colon \mathsf{B}H \to \mathsf{B}G$, @thm:kan-induced cho cả hai liên hợp của $i^\ast$. Vậy $\operatorname{Lan}_i X = G \times_H X$, với đơn vị $x \mapsto [e, x]$, và $\operatorname{Ran}_i X = \operatorname{Hom}_H(G, X)$, với đối đơn vị $\varphi \mapsto \varphi(e)$.
@@ -64,6 +73,9 @@ Cho $F \colon \mathcal{C} \to \mathcal{E}$ là một hàm tử. Một cặp $(T,
 
 ::: proof
 Một phép biến đổi $\alpha \colon F \Rightarrow \Delta S$ là một đối nón với đỉnh $S$ (@def:lim-cone). Một phép biến đổi $T \Rightarrow S$ giữa các hàm tử $\mathsf{1} \to \mathcal{E}$ là một cấu xạ $\beta \colon T \to S$, và $\beta ! \circ \eta$ có các thành phần $\beta \circ \eta_c$. Vậy @eq:kan-left nói rằng mỗi đối nón phân tích qua $\eta$ bởi đúng một $\beta$, và đó là định nghĩa của đối giới hạn (@def:lim-limit). Lập luận đối ngẫu cho các giới hạn.
+:::
+
+::: lean prop:kan-limits
 :::
 
 Cùng với @thm:kan-adjoint, mệnh đề này nói rằng $\operatorname{colim} \dashv \Delta \dashv \lim$ khi mọi đối giới hạn và giới hạn có hình dạng $\mathcal{C}$ tồn tại. Đây là mô tả của Kan về giới hạn trong @exr:lim-kan. Ba hình dạng cho ba ví dụ.

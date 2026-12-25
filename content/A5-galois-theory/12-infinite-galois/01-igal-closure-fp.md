@@ -12,7 +12,7 @@ Let $K_1 = \mathbb{F}_p$, and for $n \geq 2$ let $K_n$ be a splitting field of $
 
 The fields $K_1 \subseteq K_2 \subseteq \cdots$ form a chain. Their union $\Omega$ is a field: two elements lie in a common $K_n$, and their sum, product and quotient are computed there.
 
-::: proposition prop:igal-closure-fp (The algebraic closure of a finite field)
+::: proposition prop:igal-closure-fp (The algebraic closure of a finite field) {lean="none: the statement is about the union of a chosen tower of finite fields, which is left to a later pass"}
 Let $\Omega = \bigcup_n K_n$ as above.
 
 1. For each $d \geq 1$, $\Omega$ has exactly one subfield with $p^d$ elements, the set $\{a \in \Omega : a^{p^d} = a\}$. Call it $\mathbb{F}_{p^d}$.
@@ -117,9 +117,12 @@ Let $G = \operatorname{Aut}(\overline{\mathbb{F}}_p/\mathbb{F}_p)$. The Frobeniu
 A compatible family is a sequence $(a_n)_{n \geq 1}$ with $a_n \in \mathbb{Z}/n$ and $a_n \equiv a_m \pmod m$ whenever $m \mid n$. The **profinite integers** $\widehat{\mathbb{Z}}$ are the compatible families, added and multiplied level by level.
 :::
 
+::: lean def:igal-zhat
+:::
+
 The integer $k$ gives the family $(k \bmod n)_n$, and different integers give different families, so $\mathbb{Z} \subseteq \widehat{\mathbb{Z}}$. @sec:igal-limits shows that $\widehat{\mathbb{Z}}$ has many more elements.
 
-::: theorem thm:igal-galois-fp (The Galois group of the algebraic closure of a finite field)
+::: theorem thm:igal-galois-fp (The Galois group of the algebraic closure of a finite field) {lean="none: Mathlib has no isomorphism from the Galois group of the algebraic closure of a finite field to the profinite integers"}
 The map $\sigma \mapsto (a_n(\sigma))_{n \geq 1}$ is an isomorphism of groups
 $$ \operatorname{Aut}(\overline{\mathbb{F}}_p/\mathbb{F}_p) \to \widehat{\mathbb{Z}} , $$
 with addition on the right. It sends $\operatorname{Fr}^k$ to the family of the integer $k$.

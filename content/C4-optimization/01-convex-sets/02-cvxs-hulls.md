@@ -24,7 +24,7 @@ The hull of finitely many points in the plane, not all on one line, is a convex 
 Twelve points in the plane and their convex hull, a hexagon with the corners $(-1, 2)$, $(0, 0)$, $(3, \frac12)$, $(4, 2)$, $(3, 4)$ and $(1, \frac72)$. The point $p = (2, 2)$ of the hull is the convex combination $\frac14 (0, 0) + \frac{5}{12} (4, 2) + \frac13 (1, \frac72)$ of three of the points, as @thm:cvxs-caratheodory promises in the plane.
 :::
 
-A. Andrew's method finds the hull of $m$ points in the plane in $O(m \log m)$ operations [@andrew1979]. It sorts the points by their coordinates and then walks over them twice, from left to right for the lower part of the boundary and back for the upper part, and keeps a chain of points that turns left at each step. The function `Hull2D` of the package `convex` runs it, and the test `TestHull2D` checks it on seven points, one inside the hull and one on an edge.
+A. Andrew's method finds the hull of $m$ points in the plane in $O(m \log m)$ operations [@andrew1979]. It sorts the points by their coordinates and then walks over them twice, from left to right for the lower part of the boundary and back for the upper part. On each walk it keeps a chain of points that turns left at each step. The function `Hull2D` of the package `convex` runs it, and the test `TestHull2D` checks it on seven points, one inside the hull and one on an edge.
 
 ## Carathéodory's theorem
 

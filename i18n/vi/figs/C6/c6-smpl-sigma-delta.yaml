@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-smpl-sigma-delta.py in Vietnamese.
+# Alt: Hai đồ thị với thời gian từ -2 đến 4. Bên trái: một đường cong trơn có đỉnh tại 0 và đáy tại 2, và các bit là những chấm ở các độ cao 1 và -1. Gần đỉnh, hầu hết các chấm ở trên, và gần đáy, hầu hết các chấm ở dưới. Bên phải: cùng đường cong đó và các bit sau khi lọc, bám sát đường cong.
+"(a)~the function and the bits": "(a)~hàm và các bit"
+"(b)~the function and the filtered bits": "(b)~hàm và các bit sau khi lọc"

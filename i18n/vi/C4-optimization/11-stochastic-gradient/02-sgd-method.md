@@ -1,7 +1,7 @@
 ---
 title: "Hạ gradient ngẫu nhiên"
 source: content/C4-optimization/11-stochastic-gradient/02-sgd-method.md
-source_hash: "31429b7f"
+source_hash: "de1e98e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho $f$ là một tổng hữu hạn @eq:sgd-finite-sum. **Hạ gradient ngẫu 
 $$ x_{k+1} = x_k - \alpha_k \nabla f_{i_k}(x_k) . $$ {#eq:sgd-step}
 :::
 
-::: algorithm alg:sgd-basic (Hạ gradient ngẫu nhiên)
+::: algorithm alg:sgd-basic (Hạ gradient ngẫu nhiên) {lean="none: thủ tục rút các chỉ số ngẫu nhiên, nên kết quả của nó là ngẫu nhiên và không có giá trị chính xác để chứng minh"}
 Đầu vào: các số hạng $f_1, \dots, f_n$ cùng một quy tắc tính $\nabla f_i$, một điểm xuất phát $x_0$, các bước $\alpha_k$, một số bước $K$, và một nguồn chỉ số ngẫu nhiên.
 1. đặt $x = x_0$
 2. với $k = 0, 1, \dots, K - 1$:
@@ -46,7 +46,7 @@ với mọi vectơ $v_k$ chỉ phụ thuộc vào $i_0, \dots, i_{k-1}$. Trong n
 Trên ví dụ trung bình của @sec:sgd-finite-sums, mọi thứ đều tính được. Một bước của SGD đưa $x_k$ về phía số $a_{i_k}$:
 $$ x_{k+1} = (1 - \alpha_k) x_k + \alpha_k a_{i_k} . $$
 
-::: proposition prop:sgd-mean-example (SGD trên trung bình của n số)
+::: proposition prop:sgd-mean-example (SGD trên trung bình của n số) {lean="none: khẳng định nói về các kỳ vọng trên các dãy chỉ số ngẫu nhiên, điều cần xác suất dài để thiết lập trong Lean"}
 Chạy SGD trên ví dụ trung bình từ $x_0$, và đặt $e_0 = (x_0 - \bar a)^2$.
 
 1. Với các bước $\alpha_k = 1/(k + 1)$, điểm lặp $x_k$ với $k \ge 1$ là trung bình $\frac1k (a_{i_0} + \dots + a_{i_{k-1}})$ của các số đã rút đến lúc đó, và $\mathbb{E} (x_k - \bar a)^2 = \sigma^2/k$.
@@ -75,7 +75,7 @@ Công thức @eq:sgd-mean-floor có hai phần. Phần $(1 - \alpha)^{2k} e_0$ l
 Bước quyết định cả hai giai đoạn. Mức nền $F = \alpha \sigma^2/(2 - \alpha)$ xấp xỉ $\alpha \sigma^2/2$, tỉ lệ với $\alpha$. Giai đoạn đầu kết thúc khi $(1 - \alpha)^{2k} e_0 = F$, sau khoảng $\log(e_0/F)/(2\alpha)$ bước. @fig:sgd-two-phases cho thấy điều này với ba bước. Một bước nhỏ hơn mười lần cho mức nền thấp hơn mười lần, và cần hơn mười lần thời gian để đạt tới mức đó, vì $\log(e_0/F)$ cũng tăng (@exr:sgd-floor).
 
 ::: figure fig:sgd-two-phases {fig=c4-sgd-two-phases width=1}
-Sai số bình phương trung bình $\mathbb{E}(x_k - \bar a)^2$ của SGD trên ví dụ trung bình của @fig:sgd-mean, từ $e_0 = 9.22$, theo $k$ trên thang logarit. Các đường liền là công thức @eq:sgd-mean-floor cho các bước hằng $\alpha = 0.1$, $0.01$ và $0.001$, và các chấm là trung bình trên $1000$ lần chạy. Mỗi đường giảm như phương pháp hạ gradient rồi dừng ở mức nền $F$ của nó (đường chấm chấm). Đường nét đứt là $\sigma^2/k$, sai số của các bước $1/(k + 1)$, đường này đạt tới mỗi mức nền sớm hơn bước hằng tương ứng một chút.
+Sai số bình phương trung bình $\mathbb{E}(x_k - \bar a)^2$ của SGD trên ví dụ trung bình của @fig:sgd-mean, từ $e_0 = 9.22$, theo $k$ trên thang lôgarit. Các đường liền là công thức @eq:sgd-mean-floor cho các bước hằng $\alpha = 0.1$, $0.01$ và $0.001$, và các chấm là trung bình trên $1000$ lần chạy. Mỗi đường giảm như phương pháp hạ gradient rồi dừng ở mức nền $F$ của nó (đường chấm chấm). Đường nét đứt là $\sigma^2/k$, sai số của các bước $1/(k + 1)$, đường này đạt tới mỗi mức nền sớm hơn bước hằng tương ứng một chút.
 :::
 
 Các bước $1/(k + 1)$ làm tốt hơn mọi bước hằng. Sai số $\sigma^2/k$ của chúng tiến tới $0$, và ở bước $k$ nó xấp xỉ gấp đôi mức nền $\alpha \sigma^2/2$ của bước hằng $\alpha = 1/k$. Một bước giảm theo $k$ đi qua các mức nền của mọi bước hằng.

@@ -4,7 +4,7 @@ title: Rotations of space
 
 Hold a ball with its centre fixed, turn it about one direction, and then about a second direction. The ball ends up turned about a single third direction. The composite of two rotations about lines through $0$ is a rotation about a line through $0$, and in this section we prove it. The tool is an eigenvector of an orthogonal matrix.
 
-::: theorem thm:isp-euler (Euler's rotation theorem)
+::: theorem thm:isp-euler (Euler's rotation theorem) {lean="none: the proof is long and is left to a later pass"}
 Each matrix $A$ in $SO(3)$ is a rotation $R_{\mathbf{u}, \theta}$ about a line through $0$, with a unit vector $\mathbf{u}$ and an angle $\theta$ with $0 \le \theta \le \pi$. If $A \ne I$, the vectors that $A$ fixes are exactly the multiples of $\mathbf{u}$.
 :::
 
@@ -22,6 +22,9 @@ If $A \ne I$ then $\theta \ne 0$, so $R_\theta - I$ is invertible and $A$ fixes 
 
 ::: definition def:isp-axis (Axis and angle)
 For $A \ne I$ in $SO(3)$, the line $\mathbb{R}\mathbf{u}$ of @thm:isp-euler is the **axis of rotation** of $A$, and $\theta$ is its angle.
+:::
+
+::: lean def:isp-axis
 :::
 
 @fig:isp-euler shows a rotation of this kind. The proof has a second consequence. In odd dimension the same determinant trick finds the eigenvalue $1$, so a rotation of $\mathbb{R}^3$ always fixes a line. In $\mathbb{R}^2$ and $\mathbb{R}^4$ it can fix only $0$.
@@ -45,6 +48,9 @@ $$K = \begin{pmatrix} 0 & -u_3 & u_2 \\ u_3 & 0 & -u_1 \\ -u_2 & u_1 & 0 \end{pm
 and the entries below the diagonal give the formula.
 :::
 
+::: lean prop:isp-trace-angle
+:::
+
 When $0 < \theta < \pi$ the last formula gives $\mathbf{u}$ with its sign. When $\theta = \pi$ it gives $0$, but then $A = 2\mathbf{u}\mathbf{u}^{\mathsf{T}} - I$, and each nonzero column of $A + I$ is a multiple of $\mathbf{u}$.
 
 ::: example ex:isp-cyclic
@@ -65,9 +71,12 @@ As a matrix, $R_{\mathbf{u}, \theta} = I + \sin\theta \, K + (1 - \cos\theta) K^
 Write $x = (\mathbf{u} \cdot x)\mathbf{u} + x_\perp$ with $x_\perp$ in $\mathbf{u}^\perp$. The rotation fixes the first part. In the plane $\mathbf{u}^\perp$ the vector $\mathbf{u} \times x_\perp$ is $x_\perp$ turned by $\pi/2$ in the positive sense, since $\mathbf{u} \times \mathbf{v} = \mathbf{w}$ and $\mathbf{u} \times \mathbf{w} = -\mathbf{v}$. So the rotation maps $x_\perp$ to $\cos\theta \, x_\perp + \sin\theta \, (\mathbf{u} \times x_\perp)$. Now use $x_\perp = x - (\mathbf{u} \cdot x)\mathbf{u}$ and $\mathbf{u} \times x_\perp = \mathbf{u} \times x$. For the matrix form, $K^2 x = \mathbf{u} \times (\mathbf{u} \times x) = (\mathbf{u} \cdot x)\mathbf{u} - x$.
 :::
 
+::: lean thm:isp-rodrigues
+:::
+
 ## Rotations from reflections
 
-::: proposition prop:isp-two-reflections (Two reflections in planes)
+::: proposition prop:isp-two-reflections (Two reflections in planes) {lean="none: the proof is long and is left to a later pass"}
 Let $\Pi_1$ and $\Pi_2$ be planes. If they meet in a line $\ell$ at the angle $\varphi$, then $\sigma_{\Pi_2} \sigma_{\Pi_1}$ is the rotation about $\ell$ by $2\varphi$. If they are parallel, it is the translation by twice the vector from $\Pi_1$ to $\Pi_2$.
 :::
 
@@ -79,7 +88,7 @@ So each rotation is a product of two reflections, in any two planes through its 
 
 ## The classification
 
-::: theorem thm:isp-classification (Classification of isometries of space)
+::: theorem thm:isp-classification (Classification of isometries of space) {lean="none: the proof is long and is left to a later pass"}
 Each direct isometry of space is the identity, a translation, a rotation about a line or a screw motion. Each opposite isometry is a reflection in a plane, a glide reflection or a rotary reflection.
 :::
 

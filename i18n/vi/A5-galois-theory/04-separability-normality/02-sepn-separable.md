@@ -1,7 +1,7 @@
 ---
 title: Đa thức tách được
 source: content/A5-galois-theory/04-separability-normality/02-sepn-separable.md
-source_hash: "d0269ab0"
+source_hash: "88b1561c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $K$ là một trường.
 1. Một đa thức $f \in K[x]$ bậc ít nhất 1 là một **đa thức tách được** khi nó không có nghiệm bội nào trong một trường phân rã. Trong trường hợp ngược lại, $f$ là một **đa thức không tách được**.
 2. Cho $L/K$ là một mở rộng. Một phần tử $\alpha \in L$ đại số trên $K$ là một **phần tử tách được** trên $K$ khi đa thức tối tiểu $m_\alpha$ của nó trên $K$ tách được.
 3. Một mở rộng đại số $L/K$ là một **mở rộng tách được** khi mọi phần tử của $L$ đều tách được trên $K$.
+:::
+
+::: lean def:sepn-separable
 :::
 
 Theo @thm:sepn-multiple-root, $f$ tách được đúng khi $\gcd(f, f') = 1$, và điều này không phụ thuộc vào trường phân rã. Đa thức $x^2 - 2$ tách được trên $\mathbb{Q}$. Đa thức $(x - 1)^2$ thì không, trên bất kỳ trường nào. Một số sách cũ gọi một đa thức là tách được khi mỗi nhân tử bất khả quy của nó có các nghiệm phân biệt, nên $(x - 1)^2$ sẽ thỏa. Ta theo Mathlib, nơi `Polynomial.Separable f` nói rằng $f$ và $f'$ nguyên tố cùng nhau.
@@ -35,6 +38,9 @@ Cho $f \in K[x]$ bất khả quy.
 2. Cho $f = a_nx^n + \dots + a_0$ với $n \geq 1$ và $a_n \neq 0$. Hệ số của $x^{n-1}$ trong $f'$ là $na_n$, khác 0 trong đặc số 0. Vậy $f' \neq 0$, và phần 1 áp dụng được. Với một mở rộng đại số, mỗi đa thức tối tiểu là bất khả quy nên tách được.
 :::
 
+::: lean thm:sepn-char-zero
+:::
+
 Vậy trên $\mathbb{Q}$, $\mathbb{R}$ và $\mathbb{C}$, mọi đa thức bất khả quy đều có các nghiệm phân biệt, và mọi mở rộng đại số đều tách được. Giả thiết “bất khả quy” là quan trọng: $x^2$ không tách được trên $\mathbb{Q}$.
 
 ## Đặc số $p$
@@ -52,6 +58,9 @@ Cho $K$ có đặc số $p > 0$ và $f \in K[x]$.
 1. Hệ số của $x^{i-1}$ trong $f'$ là $ia_i$. Trong một trường đặc số $p$, $i \cdot 1 = 0$ đúng khi $p \mid i$. Vậy $ia_i = 0$ đúng khi $a_i = 0$ hoặc $p \mid i$. Mọi hệ số này đều bằng 0 đúng khi $a_i = 0$ với mọi $i$ nguyên tố cùng nhau với $p$.
 
 2. Theo @thm:sepn-char-zero, một đa thức $f$ bất khả quy và không tách được có $f' = 0$, và phần 1 áp dụng được.
+:::
+
+::: lean prop:sepn-inseparable-form
 :::
 
 Trên chính $\mathbb{F}_p$, một đa thức $f$ như vậy không bao giờ bất khả quy, như mục tiếp theo chỉ ra. Ta cần một trường lớn hơn. Cho $K = \mathbb{F}_p(t)$ là trường các thương của $\mathbb{F}_p[t]$, tức các hàm phân thức theo một biến $t$ (A4, @thm:idom-fraction-field).
@@ -74,15 +83,15 @@ Trái: năm nghiệm của $x^5 - 2$ trong $\mathbb{C}$, phân biệt và trải
 
 Phần tử $\beta$ của ví dụ là đại số trên $K$ với bậc $p$, và nó không tách được. Vậy $K(\beta)/K$ là một mở rộng bậc $p$ không tách được. Điều này không thể xảy ra trên $\mathbb{Q}$, theo @thm:sepn-char-zero.
 
-## Phân tích không chứa bình phương
+## Phân tích không có nhân tử bình phương
 
 Ước chung lớn nhất với đạo hàm làm được nhiều hơn việc phát hiện nghiệm bội. Lặp lại nhiều lần, nó phân loại các nhân tử của $f$ theo bội của chúng. Trên $\mathbb{Q}$, viết
 $$ f = c\,a_1a_2^2a_3^3\cdots a_k^k , $$
-trong đó các $a_i$ là monic, có các nghiệm phân biệt, và đôi một không có nghiệm chung. Đây là phân tích không chứa bình phương của $f$. Mỗi $a_i$ là tích các nhân tử bất khả quy bội $i$ của $f$, nhưng ta tìm nó mà không cần phân tích thành nhân tử.
+trong đó các $a_i$ là monic, có các nghiệm phân biệt, và đôi một không có nghiệm chung. Đây là phân tích không có nhân tử bình phương của $f$. Mỗi $a_i$ là tích các nhân tử bất khả quy bội $i$ của $f$, nhưng ta tìm nó mà không cần phân tích thành nhân tử.
 
 Theo phần 4 của @thm:sepn-multiple-root, $g = \gcd(f, f') = a_2a_3^2\cdots a_k^{k-1}$. Vậy $b = f/g$ chứa mỗi nghiệm của $f$ đúng một lần. Thuật toán Yun sau đó tách lần lượt $a_1$, $a_2$, ... ra từng cái một.
 
-::: algorithm alg:sepn-squarefree (Phân tích không chứa bình phương)
+::: algorithm alg:sepn-squarefree (Phân tích không có nhân tử bình phương)
 1. $g \gets \gcd(f, f')$, $b \gets f/g$, $c \gets f'/g$, $d \gets c - b'$
 2. trong khi $\deg b > 0$:
 3. | $a \gets \gcd(b, d)$ và thêm $a$ vào danh sách

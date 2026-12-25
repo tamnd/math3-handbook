@@ -1,7 +1,7 @@
 ---
 title: Không gian xạ ảnh và đa tạp Grassmann
 source: content/G4-manifolds/01-smooth-manifolds/05-smf-projective.md
-source_hash: "7a223ac6"
+source_hash: "1c177779"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mỗi điểm của mặt phẳng xạ ảnh của @sec:smf-four-examples là m�
 **Không gian xạ ảnh thực** $\mathbb{R}P^n$ là tập các đường thẳng qua $0$ trong $\mathbb{R}^{n+1}$. Ta viết $[\mathbf{x}] = [x^1 : \dots : x^{n+1}]$ cho đường thẳng qua $\mathbf{x} \ne \mathbf{0}$, nên $[\mathbf{x}] = [\lambda\mathbf{x}]$ với mỗi $\lambda \ne 0$. Tôpô của nó là tôpô của không gian quỹ đạo $S^n/\{ \pm 1 \}$ trong G1, qua song ánh $\{ \pm \mathbf{x} \} \mapsto [\mathbf{x}]$ với $\mathbf{x} \in S^n$.
 :::
 
+::: lean def:smf-real-projective-space
+:::
+
 Các số $x^1, \dots, x^{n+1}$ là các tọa độ thuần nhất của điểm $[\mathbf{x}]$. Chúng không phải là tọa độ theo nghĩa của một bản đồ, vì mọi bội khác không của chúng đều chỉ cùng một điểm. Các bản đồ có được bằng cách chia cho một trong các tọa độ đó. Với $i = 1, \dots, n + 1$, cho
 $$ U_i = \{ [\mathbf{x}] : x^i \ne 0 \} , \qquad \varphi_i[\mathbf{x}] = \Big( \frac{x^1}{x^i}, \dots, \frac{x^{i-1}}{x^i}, \frac{x^{i+1}}{x^i}, \dots, \frac{x^{n+1}}{x^i} \Big) . $$ {#eq:smf-affine-chart}
 Giá trị này không phụ thuộc vào cách chọn $\mathbf{x}$ trên đường thẳng, vì thừa số $\lambda$ triệt tiêu. Điểm $\varphi_i[\mathbf{x}]$ ghi lại nơi đường thẳng cắt mặt phẳng afin $x^i = 1$, như @fig:smf-projective cho thấy với $n = 2$. Đây là các bản đồ afin của $\mathbb{R}P^n$.
@@ -22,7 +25,7 @@ Giá trị này không phụ thuộc vào cách chọn $\mathbf{x}$ trên đư�
 Các bản đồ afin của $\mathbb{R}P^2$. Một đường thẳng $\ell$ qua $0$ cắt mỗi mặt phẳng $x = 1$, $y = 1$ và $z = 1$ tại một điểm, cho ta tọa độ của nó trong ba bản đồ. Đường nét đứt $\ell'$ nằm trong mặt phẳng $x = 0$. Nó không cắt mặt phẳng $x = 1$, nên nó không nằm trong miền $U_1$.
 :::
 
-::: theorem thm:smf-projective (Không gian xạ ảnh là một đa tạp)
+::: theorem thm:smf-projective (Không gian xạ ảnh là một đa tạp) {lean="none: Mathlib có không gian xạ ảnh của một không gian vectơ, nhưng không có cấu trúc đa tạp của nó"}
 $\mathbb{R}P^n$ là một $n$-đa tạp tôpô compact, và $n + 1$ bản đồ afin tạo thành một tập bản đồ trơn của nó. Các ánh xạ chuyển của chúng là
 $$ \varphi_j \circ \varphi_i^{-1}(\mathbf{u}) = \varphi_j[\mathbf{v}] , \qquad \mathbf{v} = (u^1, \dots, u^{i-1}, 1, u^i, \dots, u^n) , $$
 trên tập mở các $\mathbf{u}$ với $v^j \ne 0$.
@@ -54,13 +57,16 @@ Một đường thẳng qua $0$ là một không gian con có số chiều $1$. 
 Cho $0 < k < n$. **Đa tạp Grassmann** $\mathrm{Gr}(k, \mathbb{R}^n)$ là tập các không gian con tuyến tính $k$ chiều của $\mathbb{R}^n$.
 :::
 
+::: lean def:smf-grassmannian
+:::
+
 Vậy $\mathrm{Gr}(1, \mathbb{R}^{n+1})$ là tập $\mathbb{R}P^n$. Để tìm các bản đồ, ta cố định một phân tích $\mathbb{R}^n = P \oplus Q$ với $\dim P = k$ và $\dim Q = n - k$. Cho $U_Q$ là tập các không gian con $k$ chiều $S$ với $S \cap Q = \{ \mathbf{0} \}$. Mỗi $S$ như vậy là đồ thị của đúng một ánh xạ tuyến tính $A \colon P \to Q$:
 $$ S = \{ \mathbf{p} + A\mathbf{p} : \mathbf{p} \in P \} . $$ {#eq:smf-grassmann-graph}
 Thật vậy, phép chiếu $S$ lên $P$ dọc theo $Q$ là đơn ánh, vì hạt nhân của nó là $S \cap Q = \{ \mathbf{0} \}$, nên theo số chiều nó là toàn ánh lên $P$. Ánh xạ $A$ đưa $\mathbf{p}$ tới phần $Q$ của điểm của $S$ nằm trên $\mathbf{p}$. Ngược lại, đồ thị của mỗi ánh xạ tuyến tính $A \colon P \to Q$ nằm trong $U_Q$. Cho $\varphi_{P,Q}(S) = A$, và đồng nhất không gian các ánh xạ tuyến tính từ $P$ vào $Q$ với $\mathbb{R}^{k(n-k)}$ nhờ các cơ sở của $P$ và $Q$.
 
 Trong tọa độ, ta chọn $k$ trong $n$ chỉ số, một tập $I$, và cho $P$ được sinh bởi các vectơ tọa độ $\mathbf{e}_i$ với $i \in I$, còn $Q$ được sinh bởi các vectơ còn lại. Một không gian con $S$ là không gian cột của một ma trận $X$ cỡ $n \times k$ có hạng $k$. Khi đó $S \in U_Q$ khi và chỉ khi ma trận $X_I$ cỡ $k \times k$ gồm các hàng có chỉ số trong $I$ là khả nghịch. Ma trận $X X_I^{-1}$ cũng sinh ra $S$, và các hàng có chỉ số trong $I$ của nó tạo thành ma trận đơn vị. $n - k$ hàng còn lại của nó tạo thành ma trận cỡ $(n - k) \times k$ của $A$.
 
-::: proposition prop:smf-grassmannian-dimension (Đa tạp Grassmann là một đa tạp có số chiều $k(n - k)$)
+::: proposition prop:smf-grassmannian-dimension (Đa tạp Grassmann là một đa tạp có số chiều $k(n - k)$) {lean="none: Mathlib không có cấu trúc trơn trên đa tạp Grassmann"}
 Các bản đồ $(U_Q, \varphi_{P,Q})$, với mọi phân tích $\mathbb{R}^n = P \oplus Q$ có $\dim P = k$, thỏa các điều kiện của @thm:smf-chart-lemma. Vậy $\mathrm{Gr}(k, \mathbb{R}^n)$ là một đa tạp trơn có số chiều $k(n - k)$. Với $k = 1$, nó là $\mathbb{R}P^{n-1}$, với cùng tôpô và cùng cấu trúc trơn.
 :::
 

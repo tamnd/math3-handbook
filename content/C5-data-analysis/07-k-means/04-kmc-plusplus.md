@@ -10,6 +10,9 @@ $$ \frac{D(x_i)^2}{\sum_{l=1}^{n} D(x_l)^2} , $$ {#eq:kmc-d2}
 where $D$ refers to the centres chosen so far. This rule is called $D^2$ sampling.
 :::
 
+::: lean def:kmc-plusplus
+:::
+
 A point that is already a centre has $D = 0$, so it is never chosen twice. If all $D(x_l)$ are 0, the points are fewer than $k$ distinct ones, and a program stops. Lloyd's algorithm then starts from the $k$ seeds.
 
 ::: algorithm alg:kmc-plusplus (k-means++ seeding)
@@ -51,7 +54,7 @@ for len(M) < k {
 
 ## The guarantee
 
-::: theorem thm:kmc-plusplus (Arthur and Vassilvitskii)
+::: theorem thm:kmc-plusplus (Arthur and Vassilvitskii) {lean="none: Mathlib has no model of the k-means++ seeding as a random sequence of centres, over which the proof runs its induction; lem:kmc-uncovered-cluster is stated for one step"}
 Let $M$ be the $k$ centres of k-means++ seeding. Then
 $$ E \, \varphi(M) \le 8 (\ln k + 2) \, W_k . $$
 :::
@@ -69,6 +72,9 @@ By @eq:kmc-pairs,
 $$ E \, \varphi_A(\{x_a\}) = \frac{1}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert^2 = 2 W(A) . $$
 :::
 
+::: lean lem:kmc-first-centre
+:::
+
 The second lemma says that a later centre does almost as well, though it is drawn by @eq:kmc-d2 and not uniformly. Given that $D^2$ sampling picks a point of $A$, the point is $x_a$ with the probability $D(x_a)^2 / \sum_{i \in A} D(x_i)^2$.
 
 ::: lemma lem:kmc-uncovered-cluster (A cluster without a centre)
@@ -82,6 +88,9 @@ $$ D(x_a)^2 \le \frac{2}{|A|} \sum_{l \in A} D(x_l)^2 + \frac{2}{|A|} \sum_{l \i
 Put $\Sigma = \sum_{l \in A} D(x_l)^2$. Then
 $$ E \, \varphi_A(M \cup \{x_a\}) = \sum_{a \in A} \frac{D(x_a)^2}{\Sigma} \sum_{i \in A} \min \bigl( D(x_i), \lVert x_i - x_a \rVert \bigr)^2 . $$
 Replace $D(x_a)^2$ by its bound. In the first part bound the minimum by $\lVert x_i - x_a \rVert^2$, and in the second part by $D(x_i)^2$. The first part becomes $\frac{2}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert^2$. In the second part the factor $\sum_{i \in A} D(x_i)^2 = \Sigma$ cancels, and it becomes $\frac{2}{|A|} \sum_{a \in A} \sum_{l \in A} \lVert x_l - x_a \rVert^2$. By @eq:kmc-pairs each part is $2 \cdot 2 W(A)$, so the sum is at most $8 W(A)$.
+:::
+
+::: lean lem:kmc-uncovered-cluster
 :::
 
 The theorem follows from the lemmas by induction on the number of optimal clusters without a centre. A draw can land in a cluster that has a centre already, and these wasted draws multiply the factor 8 by $1 + H_{k-1}$, with the harmonic number $H_{k-1} = 1 + \frac12 + \dots + \frac{1}{k-1} \le 1 + \ln k$. This gives $8 (\ln k + 2)$.

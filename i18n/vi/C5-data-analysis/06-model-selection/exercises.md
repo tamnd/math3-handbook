@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/06-model-selection/exercises.md
-source_hash: "d6c2a8f7"
+source_hash: "3a322632"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ example (y c m : ℝ) :
     (y - c) ^ 2 = (y - m) ^ 2 + 2 * (y - m) * (m - c) + (m - c) ^ 2 := by
   sorry
 ```
+:::
+
+::: lean exr:msel-lean
 :::
 
 ::: exercise exr:msel-ridge-cv {level=2 compute=true}

@@ -1,20 +1,23 @@
 ---
 title: "Độ lệch di truyền"
 source: content/D4-probabilistic-method/10-discrepancy/06-dsc-hereditary.md
-source_hash: "ab48fee6"
+source_hash: "be6c643a"
 translator: agent
 reviewed_by: ""
 ---
 
 Một hệ có thể có độ lệch 0 vì một lý do dễ bị phá vỡ. Lấy một hệ bất kỳ $(T_1, \dots, T_m)$ trên $[n]$, và đặt $S_i = T_i \cup \{j + n : j \in T_i\}$ trên $[2n]$. Cho bản sao $j + n$ của mỗi điểm màu ngược lại; khi đó mọi tổng đều bằng 0. Nếu ta xóa các bản sao, hệ cũ trở lại, với độ lệch riêng của nó.
 
-Với một hệ $\mathcal{S} = (S_1, \dots, S_m)$ trên $X$ và một tập khác rỗng $J \subseteq X$, hạn chế $\mathcal{S}|_J$ là hệ $(S_1 \cap J, \dots, S_m \cap J)$ trên $J$.
+Với một hệ $\mathcal{S} = (S_1, \dots, S_m)$ trên $X$ và một tập khác rỗng $J \subseteq X$, thu hẹp $\mathcal{S}|_J$ là hệ $(S_1 \cap J, \dots, S_m \cap J)$ trên $J$.
 
 ::: definition def:dsc-hereditary (Độ lệch di truyền và độ lệch tuyến tính)
 Cho $\mathcal{S} = (S_1, \dots, S_m)$ là một hệ tập trên $[n]$, với $n, m \ge 1$. Ta gọi số sau là **độ lệch di truyền** của $\mathcal{S}$:
 $$ \operatorname{herdisc}(\mathcal{S}) = \max_{J} \operatorname{disc}(\mathcal{S}|_J) , $$
 cực đại lấy trên mọi tập khác rỗng $J \subseteq [n]$. Ta gọi số sau là **độ lệch tuyến tính** của $\mathcal{S}$:
 $$ \operatorname{lindisc}(\mathcal{S}) = \max_{w \in [-1, 1]^n} \; \min_{x \in \{-1, 1\}^n} \; \max_i \Bigl\lvert \sum_{j \in S_i} (x_j - w_j) \Bigr\rvert . $$ {#eq:dsc-lindisc}
+:::
+
+::: lean def:dsc-hereditary
 :::
 
 Cực đại theo $w$ tồn tại: cực tiểu trên hữu hạn vectơ $x$ là một hàm liên tục của $w$ trên hình lập phương đóng $[-1, 1]^n$.
@@ -29,7 +32,7 @@ Cho $\mathcal{S}$ là hệ các khoảng của $[n]$ trong @ex:dsc-intervals, v�
 
 Lovász, Spencer và Vesztergombi chứng minh rằng độ lệch di truyền nhỏ cho một cách làm tròn tốt với mọi vectơ [@lovaszspencervesztergombi1986]. Chứng minh làm tròn mỗi lần một chữ số nhị phân.
 
-::: theorem thm:dsc-lindisc (Lovász, Spencer và Vesztergombi)
+::: theorem thm:dsc-lindisc (Lovász, Spencer và Vesztergombi) {lean="none: a rounding argument over binary digits; the proof is long"}
 Mọi hệ tập $\mathcal{S}$ trên $[n]$, với $n, m \ge 1$, có $\operatorname{lindisc}(\mathcal{S}) \le 2 \operatorname{herdisc}(\mathcal{S})$.
 :::
 
@@ -51,7 +54,7 @@ Với các khoảng của @ex:dsc-herdisc-intervals, định lý cho $\operatorn
 
 Một cấp số cộng trong $[n]$ là một tập $\{a, a + d, \dots, a + (k - 1) d\} \subseteq [n]$ với $k \ge 1$ và $d \ge 1$. Gọi $\mathcal{P}_n$ là hệ gồm mọi cấp số cộng trong $[n]$, mỗi tập được liệt kê một lần.
 
-::: proposition prop:dsc-progressions (Cấp số cộng và phép tô màu ngẫu nhiên)
+::: proposition prop:dsc-progressions (Cấp số cộng và phép tô màu ngẫu nhiên) {lean="none: rests on thm:dsc-random"}
 Với mỗi $n \ge 1$, hệ $\mathcal{P}_n$ có không quá $n^3$ tập, và $\operatorname{disc}(\mathcal{P}_n) \le \sqrt{6 n \ln(2n)}$.
 :::
 
@@ -67,7 +70,7 @@ Một phép tô màu ngẫu nhiên đều của $[64]$ (hạt giống 3), với 
 
 Ở đây một phép tô màu ngẫu nhiên còn xa sự thật. Roth chứng minh một cận dưới có cỡ nhỏ hơn.
 
-::: proposition prop:dsc-roth (Roth)
+::: proposition prop:dsc-roth (Roth) {lean="none: Roth's lower bound uses Fourier analysis; the proof is long"}
 Có một hằng số $c > 0$ sao cho $\operatorname{disc}(\mathcal{P}_n) \ge c \, n^{1/4}$ với mọi $n \ge 1$.
 :::
 

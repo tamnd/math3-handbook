@@ -28,9 +28,12 @@ Take a colouring with the three colours of $T$, $F$ and $B$.
 2. If $a$ has the colour of $T$, give $p$ the colour of $F$, $q$ the colour of $B$ and $r$ the colour of $T$. The edge $bq$ is fine, since $b$ is not coloured $B$. If $b$ has the colour of $T$, exchange the roles of $p$ and $q$.
 :::
 
+::: lean lem:ckl-or-gadget
+:::
+
 ## The reduction
 
-::: theorem thm:ckl-colouring (Colouring with three colours is NP-complete)
+::: theorem thm:ckl-colouring (Colouring with three colours is NP-complete) {lean="none: the proof needs the NP-completeness of 3-SAT, which this library has not stated yet"}
 3-COLOURING is NP-complete, and so is $k$-COLOURING for each $k \ge 3$.
 :::
 

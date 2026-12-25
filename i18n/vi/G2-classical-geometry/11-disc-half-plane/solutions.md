@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G2-classical-geometry/11-disc-half-plane/solutions.md
-source_hash: "fb036f33"
+source_hash: "c38c3939"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:pdh-half-plane
 1. $\cosh d = 1 + 1/2 = 3/2$, nên $d = \ln((3 + \sqrt{5})/2) \approx 0.962$.
 2. Nửa đường tròn $|z| = \sqrt{2}$, với các đầu mút $\pm \sqrt{2}$.
-3. Ma trận có các hàng $(0, -1)$ và $(1, 0)$, là ma trận thực với định thức $1$. Các điểm cố định là nghiệm của $z^2 = -1$, và điểm nằm trong $\mathbb{U}$ là $i$.
+3. Ma trận có các hàng $(0, -1)$ và $(1, 0)$, là ma trận thực với định thức $1$. Các điểm bất động là nghiệm của $z^2 = -1$, và điểm nằm trong $\mathbb{U}$ là $i$.
 :::
 
 ::: answer chk:pdh-metric
@@ -64,7 +64,7 @@ $d(i, 2i) = \ln 2$. Với khoảng cách thứ hai, $\cosh d = 1 + 4/2 = 3$, nê
 :::
 
 ::: solution exr:pdh-cross-ratio-conjugate
-Viết $\iota(z) = M(\overline{z})$ với một ánh xạ Möbius $M$. Tỉ số kép là một thương của các tích của các hiệu, nên phép liên hợp $z \mapsto \overline{z}$ biến nó thành số liên hợp của nó, còn $M$ giữ nguyên nó (@prop:pdh-three-points). Nếu một điểm là $\infty$, dùng công thức của @lem:pmap-cross-ratio-coordinates với các thừa số chứa $\infty$ bị bỏ đi, và lập luận vẫn đúng.
+Viết $\iota(z) = M(\overline{z})$ với một ánh xạ Möbius $M$. Tỉ số kép là một thương của các tích của các hiệu, nên phép liên hợp $z \mapsto \overline{z}$ biến nó thành số liên hợp của nó, còn $M$ giữ nguyên nó (@thm:pmap-cross-ratio-invariant). Nếu một điểm là $\infty$, dùng công thức của @lem:pmap-cross-ratio-coordinates với các thừa số chứa $\infty$ bị bỏ đi, và lập luận vẫn đúng.
 :::
 
 ::: solution exr:pdh-half-turn
@@ -87,7 +87,7 @@ Diện tích là $\pi - \pi/2 - \pi/4 - \pi/6 = \pi/12$. Cạnh dài nhất là 
 :::
 
 ::: solution exr:pdh-classify-half
-Cả ba ma trận đều có định thức $1$. Ánh xạ $(2z + 1)/(z + 1)$ có các điểm cố định $z^2 - z - 1 = 0$, nên là $(1 \pm \sqrt{5})/2$ trên biên. Nó là phép tịnh tiến dọc theo nửa đường tròn giữa hai điểm đó, và vết $3$ của nó lớn hơn $2$. Ánh xạ $(z - 1)/z$ có $z^2 - z + 1 = 0$, nên là $\omega = (1 + i\sqrt{3})/2$ trong $\mathbb{U}$. Nó là eliptic, phép quay quanh $\omega$ cấp $3$ của @ex:pdh-two-inversions. Ánh xạ $z/(z + 1)$ có $z^2 = 0$, nên chỉ có điểm lý tưởng $0$. Nó là parabolic, với vết $2$.
+Cả ba ma trận đều có định thức $1$. Ánh xạ $(2z + 1)/(z + 1)$ có các điểm bất động $z^2 - z - 1 = 0$, nên là $(1 \pm \sqrt{5})/2$ trên biên. Nó là phép tịnh tiến dọc theo nửa đường tròn giữa hai điểm đó, và vết $3$ của nó lớn hơn $2$. Ánh xạ $(z - 1)/z$ có $z^2 - z + 1 = 0$, nên là $\omega = (1 + i\sqrt{3})/2$ trong $\mathbb{U}$. Nó là eliptic, phép quay quanh $\omega$ cấp $3$ của @ex:pdh-two-inversions. Ánh xạ $z/(z + 1)$ có $z^2 = 0$, nên chỉ có điểm lý tưởng $0$. Nó là parabolic, với vết $2$.
 :::
 
 ::: solution exr:pdh-horocycle-length

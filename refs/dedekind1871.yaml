@@ -1,0 +1,9 @@
+key: dedekind1871
+type: book
+authors: [Peter Gustav Lejeune Dirichlet, Richard Dedekind]
+title: Vorlesungen über Zahlentheorie
+publisher: Vieweg
+edition: 2
+year: 1871
+open: true
+note: In German. Dirichlet's lectures edited by Dedekind. Supplement X of this edition defines the integers of a field of algebraic numbers as the roots of monic integer polynomials, and introduces ideals.

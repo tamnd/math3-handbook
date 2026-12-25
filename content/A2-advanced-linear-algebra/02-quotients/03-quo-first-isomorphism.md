@@ -32,6 +32,9 @@ $$ V / \ker T \cong \operatorname{im} T . $$ {#eq:quo-first-iso}
 Apply @thm:quo-universal with $W = \ker T$, and view $\bar{T}$ as a map onto $\operatorname{im} T$. It is onto, since each $T(v)$ is $\bar{T}(v + \ker T)$. It is one-to-one: if $\bar{T}(v + \ker T) = 0$, then $T(v) = 0$, so $v$ lies in $\ker T$ and $v + \ker T$ is the zero coset.
 :::
 
+::: lean thm:quo-first-isomorphism
+:::
+
 The cosets of $\ker T$ are the fibres of $T$: $v + \ker T$ is the set of all $x$ with $T(x) = T(v)$, by @thm:solution-structure. So the theorem says that collapsing each fibre to a point gives a copy of the image. @fig:quo-first-isomorphism shows this for $T(x, y) = x + y$ from $\mathbb{R}^2$ to $\mathbb{R}$.
 
 ::: figure fig:quo-first-isomorphism {fig=a2-quo-first-isomorphism width=0.95}

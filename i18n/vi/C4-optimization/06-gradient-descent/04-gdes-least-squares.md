@@ -1,7 +1,7 @@
 ---
 title: "Bình phương tối thiểu làm bài toán thử"
 source: content/C4-optimization/06-gradient-descent/04-gdes-least-squares.md
-source_hash: "99ee6dd8"
+source_hash: "5f530597"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $A$ là một ma trận $m \times n$ và $b \in \mathbb{R}^m$, và đặt
 $$ f(x) = \frac12 \lVert Ax - b \rVert^2 , \qquad \nabla f(x) = A^{\mathsf T} (Ax - b) , \qquad \nabla^2 f(x) = A^{\mathsf T} A . $$ {#eq:gdes-ls}
 Các điểm cực tiểu của $f$ là các [[least-squares-solution|nghiệm bình phương tối thiểu]] của $Ax = b$. Cho $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_n \ge 0$ là các [[singular-value|giá trị kỳ dị]] của $A$, với $\sigma_i = 0$ khi $i > m$ nếu $m < n$.
 
-::: proposition prop:gdes-least-squares-constants (Các hằng số của bình phương tối thiểu)
+::: proposition prop:gdes-least-squares-constants (Các hằng số của bình phương tối thiểu) {lean="none: chứng minh cần giá trị kỳ dị của ma trận, mà Mathlib không liên hệ với các hằng số trơn"}
 Hàm $f$ của @eq:gdes-ls là lồi và L-trơn với $L = \sigma_1^2$, và đây là $L$ nhỏ nhất như vậy. Nó lồi mạnh khi và chỉ khi $A$ có hạng $n$, và khi đó môđun tốt nhất là $\mu = \sigma_n^2$, nên
 $$ \kappa = \frac{L}{\mu} = \Big( \frac{\sigma_1}{\sigma_n} \Big)^2 . $$
 :::
@@ -58,7 +58,7 @@ Ta thử điều này trên ma trận Hilbert $H$ cấp $10$, với các phần 
 Phương pháp hạ gradient với $t = 1/L$ từ $x_0 = 0$ làm tốt hơn nhiều. Sai số là $\sqrt{10}$ tại $k = 0$, $1.23$ tại $k = 10$ và $0.339$ tại $k = 1000$, nhỏ nhất, $0.191$, tại $k = 2949$, rồi tăng lên $1.16$ tại $k = 10^5$ và $4.77$ tại $k = 10^6$ (`TestSemiconvergence`). @fig:gdes-least-squares (a) vẽ sai số, và ô (b) giải thích nó. Tại $k = 2949$ hệ số lọc vượt qua $\frac12$ gần $\sigma = \sigma_1 \sqrt{(\log 2)/k} \approx 0.027$, nên chỉ ba giá trị kỳ dị lớn nhất, $1.75$, $0.343$ và $0.0357$, được khớp. Bảy thành phần còn lại chủ yếu mang nhiễu và bị giữ lại. Sau $10^6$ bước, chỗ cắt ở gần $0.0015$, và thêm một thành phần nhiễu đã đi vào.
 
 ::: figure fig:gdes-least-squares {fig=c4-gdes-least-squares width=0.95}
-Phương pháp hạ gradient với bước $1/L$ trên $\frac12 \lVert Hx - b \rVert^2$, trong đó $H$ là ma trận Hilbert cấp $10$ và $b$ có sai số một phần trăm. (a) Sai số $\lVert x_k - \bar x \rVert$ theo $k$ trên thang logarit. (b) Hệ số lọc $\varphi(\sigma) = 1 - (1 - \sigma^2/L)^k$ với $k = 10$, $2949$ và $10^6$, có các chấm tại mười giá trị kỳ dị của $H$ cho $k = 2949$.
+Phương pháp hạ gradient với bước $1/L$ trên $\frac12 \lVert Hx - b \rVert^2$, trong đó $H$ là ma trận Hilbert cấp $10$ và $b$ có sai số một phần trăm. (a) Sai số $\lVert x_k - \bar x \rVert$ theo $k$ trên thang lôgarit. (b) Hệ số lọc $\varphi(\sigma) = 1 - (1 - \sigma^2/L)^k$ với $k = 10$, $2949$ và $10^6$, có các chấm tại mười giá trị kỳ dị của $H$ cho $k = 2949$.
 :::
 
 Trong thực hành, $\bar x$ không được biết, và một quy tắc phải chọn lúc dừng từ dữ liệu. Giả sử biết độ lớn $\delta$ của sai số $e$. [Nguyên lý độ lệch]{.idx} dừng tại $k$ đầu tiên có $\lVert A x_k - b \rVert \le \tau \delta$, với một $\tau$ cố định lớn hơn $1$ một chút. Khớp dữ liệu sát hơn mức nhiễu là vô ích. Hansen mô tả quy tắc này và các quy tắc khác [@hansen2010]. @sec:gdes-link-c1 so sánh phép lặp Landweber với các phương pháp cho hệ phương trình chuẩn.

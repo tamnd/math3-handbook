@@ -4,7 +4,7 @@ title: Large-sample intervals from the likelihood
 
 Pivots with an exact law are rare. Chapter 4 gives an approximate one in every regular model: the [[maximum-likelihood-estimator|maximum likelihood estimator]] $\hat\theta_n$ is approximately normal with the variance $\frac{1}{n I(\theta)}$ (@thm:mle-asymptotic-normal). This section turns that fact into intervals, and shows how a change of the parameter can improve them.
 
-::: theorem thm:cint-wald-asymptotic (The Wald interval)
+::: theorem thm:cint-wald-asymptotic (The Wald interval) {lean="none: rests on thm:mle-asymptotic-normal"}
 Assume the conditions of @thm:mle-asymptotic-normal, and let the [[fisher-information|Fisher information]] $I$ be continuous and positive on $\Theta$. Then for every $\theta \in \Theta$,
 $$ P_\theta\Bigl( \hat\theta_n - \frac{z_{\alpha/2}}{\sqrt{n I(\hat\theta_n)}} \le \theta \le \hat\theta_n + \frac{z_{\alpha/2}}{\sqrt{n I(\hat\theta_n)}} \Bigr) \to 1 - \alpha \quad (n \to \infty) . $$
 The same holds with the observed information $J_n(\hat\theta_n)$ in place of $n I(\hat\theta_n)$ when $\frac{J_n(\hat\theta_n)}{n} \to I(\theta)$ in probability.
@@ -42,6 +42,9 @@ is a confidence set with the asymptotic level $1 - \alpha$.
 
 ::: proof
 By the delta method, the limit law is $\mathcal N(0, g'(\theta)^2 v(\theta)) = \mathcal N(0, 1)$. The variable $\sqrt n\bigl(g(\hat\theta_n) - g(\theta)\bigr)$ is then an approximate pivot, and the probability of the event tends to $1 - \alpha$ as in @thm:cint-wald-asymptotic. Since $g$ is strictly increasing, the set is the interval with the ends $g^{-1}\bigl(g(\hat\theta_n) \pm \frac{z_{\alpha/2}}{\sqrt n}\bigr)$, cut to the range of $g$.
+:::
+
+::: lean prop:cint-variance-stabilizing
 :::
 
 A map $g$ with this property is a **variance-stabilizing transformation**. Two cases are classical.

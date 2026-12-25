@@ -29,6 +29,9 @@ In particular, a bounded set contains only finitely many points of $\Lambda$, an
 The distance from $m \omega_1 + n \omega_2$ to the line $\mathbb{R} \omega_1$ is the height of a parallelogram with base $|\omega_1|$ and area $|n| A$, so it is $|n| A / |\omega_1|$. In the same way the distance to the line $\mathbb{R} \omega_2$ is $|m| A / |\omega_2|$. The modulus of a point is at least its distance to any line through $0$, so $|m \omega_1 + n \omega_2| \ge \max(|n| A / |\omega_1|, |m| A / |\omega_2|) \ge h \max(|m|, |n|)$. A disc of radius $R$ can contain $m \omega_1 + n \omega_2$ only if $\max(|m|, |n|) \le R / h$, which allows finitely many pairs.
 :::
 
+::: lean lem:ell-lattice-bound
+:::
+
 Different bases can span the same lattice. The pair $(\omega_1 + \omega_2, \omega_2)$ spans the same lattice as $(\omega_1, \omega_2)$, but $(2\omega_1, \omega_2)$ spans a smaller one. @sec:ell-modular describes all bases of a lattice.
 
 Lattices are the only sets of periods in two directions. Let $f$ be a nonconstant meromorphic function on $\mathbb{C}$. Its periods form a subgroup of $\mathbb{C}$, and this subgroup is discrete. If periods $\omega_k \ne 0$ tended to $0$, then $f(z_0 + \omega_k) = f(z_0)$ at a point $z_0$ where $f$ is holomorphic, and $f$ would be constant by the identity theorem (@thm:cif-identity). A discrete subgroup of $\mathbb{C}$ is $\{ 0 \}$, a group $\mathbb{Z} \omega$, or a lattice. @exr:ell-period-group asks for the proof.

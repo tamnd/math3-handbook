@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Newton tắt dần và độ giảm Newton"
 source: content/C4-optimization/08-newton-quasi-newton/02-qnwt-damped.md
-source_hash: "763dbeb7"
+source_hash: "8214a785"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ \lambda(x) = \big( \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) \bi
 
 Với bước Newton $p$, ta có $\lambda(x)^2 = -\nabla f(x)^{\mathsf T} p = p^{\mathsf T} \nabla^2 f(x) p$. Vậy $\lambda(x)$ là độ dài của bước Newton trong chuẩn $(v^{\mathsf T} \nabla^2 f(x) v)^{1/2}$ cho bởi ma trận Hesse. Nó bất biến afin: với $g(y) = f(Ay + b)$, các công thức trong chứng minh của @prop:qnwt-affine-invariance cho $\lambda_g(y) = \lambda_f(Ay + b)$ (@exr:qnwt-affine-decrement).
 
-::: proposition prop:qnwt-decrement-bound (Độ giảm đo khoảng cách giá trị)
+::: proposition prop:qnwt-decrement-bound (Độ giảm đo khoảng cách giá trị) {lean="none: phần thứ hai cần các cận của ma trận Hesse cho hàm nhiều biến, mà Mathlib không có"}
 Cho $\nabla^2 f(x)$ xác định dương.
 
 1. Mô hình @eq:qnwt-model tại $x$ có giá trị nhỏ nhất $f(x) - \frac12 \lambda(x)^2$.
@@ -48,7 +48,7 @@ Phần 1 nói rằng $\frac12 \lambda(x)^2$ là mức giảm mà mô hình dự 
 
 Điều kiện Armijo @eq:gdes-armijo dọc theo bước Newton có dạng $f(x + tp) \le f(x) - \alpha t \lambda(x)^2$, vì $\nabla f(x)^{\mathsf T} p = -\lambda(x)^2$. Phép tìm kiếm quay lui thử $t = 1$ trước, nên phương pháp đi trọn bước Newton mỗi khi bước đó làm $f$ giảm đủ.
 
-::: algorithm alg:qnwt-damped-newton (Phương pháp Newton tắt dần)
+::: algorithm alg:qnwt-damped-newton (Phương pháp Newton tắt dần) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$, gradient và ma trận Hesse của nó, một điểm xuất phát $x_0$, các hằng số $\alpha \in (0, \frac12)$ và $\beta \in (0, 1)$, một dung sai $\varepsilon > 0$ và một số bước $n$.
 1. đặt $x = x_0$
 2. với $k = 0, 1, \dots, n - 1$:
@@ -83,7 +83,7 @@ Trên hàm Rosenbrock từ $(-1.2, 1)$ với $\alpha = 10^{-4}$ và $\beta = \fr
 
 Lý thuyết hội tụ của Boyd và Vandenberghe [@boyd2004, Section 9.5.3] chia quá trình chạy thành hai pha. Khi gradient còn lớn, mỗi bước làm $f$ giảm ít nhất một lượng cố định. Khi gradient đã nhỏ, bước trọn được chấp nhận và sự hội tụ là bậc hai.
 
-::: theorem thm:qnwt-damped (Hai pha của phương pháp Newton tắt dần)
+::: theorem thm:qnwt-damped (Hai pha của phương pháp Newton tắt dần) {lean="none: Mathlib không có kết quả hội tụ cho phương pháp Newton tắt dần"}
 Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$, và cho $0 < \mu \le M$ và $L > 0$ là các hằng số sao cho, với mọi $x, y \in \mathbb{R}^n$,
 $$ \mu I \preceq \nabla^2 f(x) \preceq M I , \qquad \lVert \nabla^2 f(x) - \nabla^2 f(y) \rVert \le L \lVert x - y \rVert . $$
 Chạy các bước của @alg:qnwt-damped-newton, không có phép thử dừng, với $\alpha \in (0, \frac12)$ và $\beta \in (0, 1)$, và đặt
@@ -105,12 +105,12 @@ Số hạng thứ hai của @eq:qnwt-count là nhỏ: với $\varepsilon = 10^{-
 
 ## Hai pha trong một lần chạy
 
-Cho $f(x, y) = \log (e^{x + y} + e^{-x} + e^{-y})$, lồi chặt với điểm cực tiểu $(0, 0)$ và $f^* = \log 3$. Ở xa gốc tọa độ, một hàm mũ chiếm ưu thế, và ma trận Hesse gần bằng $0$. Tại $(10, 2)$, bước Newton có độ dài $8.9 \cdot 10^8$. Với $\alpha = \frac14$ và $\beta = \frac12$, phép tìm kiếm quay lui cắt nó còn $t = 2^{-26}$, và điểm tiếp theo là $(-1.87, 7.93)$. Các bước là
+Cho $f(x, y) = \log (e^{x + y} + e^{-x} + e^{-y})$, lồi ngặt với điểm cực tiểu $(0, 0)$ và $f^* = \log 3$. Ở xa gốc tọa độ, một hàm mũ chiếm ưu thế, và ma trận Hesse gần bằng $0$. Tại $(10, 2)$, bước Newton có độ dài $8.9 \cdot 10^8$. Với $\alpha = \frac14$ và $\beta = \frac12$, phép tìm kiếm quay lui cắt nó còn $t = 2^{-26}$, và điểm tiếp theo là $(-1.87, 7.93)$. Các bước là
 $$ 2^{-26}, \; 2^{-15}, \; \tfrac18, \; 1, \; 1, \; 1, \; 1 , $$
 và các độ giảm $\lambda(x_k)$ là $1.996 \cdot 10^4$, $367.2$, $2.952$, $0.6347$, $0.1782$, $0.008457$, $2.56 \cdot 10^{-5}$ và $2.32 \cdot 10^{-10}$ (`TestDampedPhases`). Từ $k = 3$ trở đi, $\lambda(x_{k+1}) \le \lambda(x_k)^2$. Hàm này không lồi mạnh trên toàn $\mathbb{R}^2$, nên định lý không áp dụng nguyên văn, nhưng @fig:qnwt-damped cho thấy hai pha. Phương pháp Newton thuần từ $(6, 6)$ nhảy tới khoảng $(-7.3 \cdot 10^6, -7.3 \cdot 10^6)$.
 
 ::: figure fig:qnwt-damped {fig=c4-qnwt-damped width=0.8}
-Độ giảm Newton $\lambda(x_k)$ trên thang logarit cho phương pháp Newton tắt dần trên $\log (e^{x + y} + e^{-x} + e^{-y})$ với $\alpha = \frac14$ và $\beta = \frac12$, từ ba điểm xuất phát. Các điểm rỗng đánh dấu một bước bị cắt ($t < 1$) từ $x_k$. Đường chấm đánh dấu chỗ bắt đầu pha thuần của lần chạy từ $(10, 2)$. Từ $(6, 6)$ các bước là $2^{-20}$, $\frac14$, $1$, $1$, và từ $(-8, 4)$ chúng là $2^{-12}$, $\frac12$, $1$, $1$, $1$.
+Độ giảm Newton $\lambda(x_k)$ trên thang lôgarit cho phương pháp Newton tắt dần trên $\log (e^{x + y} + e^{-x} + e^{-y})$ với $\alpha = \frac14$ và $\beta = \frac12$, từ ba điểm xuất phát. Các điểm rỗng đánh dấu một bước bị cắt ($t < 1$) từ $x_k$. Đường chấm đánh dấu chỗ bắt đầu pha thuần của lần chạy từ $(10, 2)$. Từ $(6, 6)$ các bước là $2^{-20}$, $\frac14$, $1$, $1$, và từ $(-8, 4)$ chúng là $2^{-12}$, $\frac12$, $1$, $1$, $1$.
 :::
 
 ::: check chk:qnwt-damped

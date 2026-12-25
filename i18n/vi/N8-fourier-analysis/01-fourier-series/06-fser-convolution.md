@@ -1,7 +1,7 @@
 ---
 title: "Tích chập trên đường tròn"
 source: content/N8-fourier-analysis/01-fourier-series/06-fser-convolution.md
-source_hash: "d67dd75b"
+source_hash: "8097d7b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,12 @@ $$ (f * g)(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta - \varphi) \, g(\
 tại mỗi $\theta$ mà ở đó tích phân hội tụ tuyệt đối.
 :::
 
+::: lean def:fser-convolution
+:::
+
 Theo @eq:fser-shift, $f * g$ có chu kỳ $2\pi$, và tích phân có thể lấy trên một khoảng bất kỳ có độ dài $2\pi$.
 
-::: theorem thm:fser-convolution (Tích chập trên đường tròn)
+::: theorem thm:fser-convolution (Tích chập trên đường tròn) {lean="none: Mathlib has no convolution on the circle and no transform of a convolution of coefficients"}
 Cho $f, g, k \in L^1(\mathbb{T})$.
 
 1. Tích phân @eq:fser-convolution hội tụ tuyệt đối với hầu hết mọi $\theta$, và $\lVert f * g \rVert_1 \le \lVert f \rVert_1 \lVert g \rVert_1$.
@@ -60,7 +63,7 @@ Các hệ số của $f * h_\delta$ là $\hat f(n) \hat h_\delta(n)$. Theo @eq:f
 
 ## Tính một tích chập
 
-Lấy mẫu $f$ và $g$ tại $\theta_j = 2\pi j / M$ và áp dụng quy tắc hình thang cho @eq:fser-convolution, ta được tổng vòng $\frac{1}{M} \sum_{k} f(\theta_{j - k}) g(\theta_k)$, trong đó chỉ số $j - k$ lấy theo modulo $M$. Biến đổi rời rạc biến tổng này thành một tích, đúng như phần 2 làm với tích phân.
+Lấy mẫu $f$ và $g$ tại $\theta_j = 2\pi j / M$ và áp dụng công thức hình thang cho @eq:fser-convolution, ta được tổng vòng $\frac{1}{M} \sum_{k} f(\theta_{j - k}) g(\theta_k)$, trong đó chỉ số $j - k$ lấy theo modulo $M$. Biến đổi rời rạc biến tổng này thành một tích, đúng như phần 2 làm với tích phân.
 
 ::: algorithm alg:fser-convolution (Tích chập bằng biến đổi rời rạc)
 1. đầu vào: các hàm $f$ và $g$ trên $\mathbb{T}$, số mẫu $M$

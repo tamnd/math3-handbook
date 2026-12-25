@@ -10,7 +10,11 @@ from s2kit import cube, flat, rod
 U = 0.2
 
 
-@figure("s2-one-ten-hundred", size=(WIDE, 1.75), panels=3, ratios=(0.6, 0.6, 1.4))
+ALT = ("Three blocks side by side, drawn to the same scale. (a) 1: a single small cube. (b) 10: a rod of 10 small "
+       "squares. (c) 100: a flat square of 10 by 10 small squares.")
+
+
+@figure("s2-one-ten-hundred", size=(WIDE, 1.75), panels=3, ratios=(0.6, 0.6, 1.4), alt=ALT)
 def one_ten_hundred(a, b, c):
     for p in (a, b, c):
         kid(p)

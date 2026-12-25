@@ -18,6 +18,9 @@ Insertion sort takes the elements one by one, and it inserts each one into its p
 5. $\quad$ set $a_j = x$
 :::
 
+::: lean alg:insertion-sort
+:::
+
 Line 4 shifts a larger element one place to the right, and line 5 puts $x$ into the gap. @fig:insertion-sort-trace shows a run on the list $5, 2, 4, 6, 1, 3$. The function `InsertionSort` of `examples/D1/sorting` counts the comparisons of line 3 between $a_{j-1}$ and $x$.
 
 ::: figure fig:insertion-sort-trace {fig=d1-insertion-sort-trace width=0.9}
@@ -32,6 +35,9 @@ Insertion sort turns the list into a sorted list with the same elements.
 The loop of lines 1 to 5 has this invariant. Before the pass for $i$, the elements $a_0, \dots, a_{i-1}$ are the first $i$ elements of the input in increasing order, and $a_i, \dots, a_{n-1}$ are still the input elements in their places. It holds for $i = 1$, since a list of one element is sorted. In the pass for $i$, the inner loop of lines 3 and 4 moves the elements of $a_0, \dots, a_{i-1}$ that are larger than $x$ one place to the right. It stops at the first position $j$ with $j = 0$ or $a_{j-1} \le x$. @exr:asy-insertion-invariant proves this with an invariant of the inner loop. Then line 5 puts $x$ at position $j$. All elements before $j$ are at most $x$, all elements after $j$ up to position $i$ are larger than $x$, and both parts are still sorted. So $a_0, \dots, a_i$ is sorted, and it consists of the first $i + 1$ input elements. When the loop ends, $i = n$, and the whole list is sorted.
 :::
 
+::: lean prop:asy-insertion-correct
+:::
+
 ## Counting with inversions
 
 How many comparisons does insertion sort make? It depends on how far the input is from being sorted. An [inversion]{.idx} of a list is a pair of positions $i < j$ with $a_i > a_j$. A sorted list has no inversions, and the list $n - 1, n - 2, \dots, 0$ has all $\binom{n}{2}$ pairs as inversions. The list of @fig:insertion-sort-trace has 9 inversions: the 5 is before 2, 4, 1 and 3, and so on.
@@ -42,6 +48,9 @@ Let the input have $I$ inversions. Then insertion sort makes exactly $I$ shifts 
 
 ::: proof
 A shift in line 4 happens when $a_{j-1} > x$, and in effect it exchanges two neighbours that form an inversion. Such an exchange removes this one inversion and changes no other pair. The algorithm stops with a sorted list, which has no inversions. So there are exactly $I$ shifts. Each comparison of line 3 is followed by a shift, except the last comparison of a pass, when the loop stops with $a_{j-1} \le x$. There are $n - 1$ passes, so the number of comparisons is between $I$ and $I + n - 1$. The list in decreasing order has $I = \binom{n}{2}$, and in each pass every comparison leads to a shift, so it takes $\binom{n}{2}$ comparisons. No input takes more, since each pass $i$ makes at most $i$ comparisons and $1 + 2 + \dots + (n-1) = \binom{n}{2}$.
+:::
+
+::: lean prop:asy-insertion-cost
 :::
 
 So the running time of insertion sort is $\Theta(n^2)$. On a sorted list it makes only $n - 1$ comparisons, and on a list with few inversions it is fast. On a uniformly random order of $n$ distinct numbers, each pair is an inversion with probability $1/2$. So the mean number of inversions is $n(n-1)/4$, and the average time is still $\Theta(n^2)$.
@@ -61,6 +70,9 @@ To sort a list $a$ of length $n$:
 To merge sorted lists $x_0 \le \dots \le x_{p-1}$ and $y_0 \le \dots \le y_{q-1}$: start with $i = j = 0$ and an empty output. While $i < p$ and $j < q$, compare $x_i$ with $y_j$, append the smaller one to the output (take $x_i$ if they are equal) and move past it. At the end, append the rest of the list that is not used up.
 :::
 
+::: lean alg:merge-sort
+:::
+
 The functions `MergeSort` and `Merge` of `examples/D1/sorting` do these steps and count the comparisons.
 
 ::: lemma lem:asy-merge (Merging)
@@ -69,6 +81,9 @@ The merge of sorted lists $x$ and $y$ of lengths $p$ and $q$ is a sorted list th
 
 ::: proof
 We leave the proof to @exr:asy-merge-proof.
+:::
+
+::: lean lem:asy-merge
 :::
 
 ::: theorem thm:merge-sort-correct (Merge sort is correct)
@@ -95,6 +110,9 @@ Let $C(n)$ be the largest number of comparisons that merge sort makes on a list 
 ::: proof
 By strong induction on $n$. For $n = 1$ there is no comparison. Let $n \ge 2$ and $k = \lceil \log_2 n \rceil$, so that $2^{k-1} < n \le 2^k$. The halves have the lengths $\lfloor n/2 \rfloor$ and $\lceil n/2 \rceil$, both at most $2^{k-1}$. So $\lceil \log_2 m \rceil \le k - 1$ for each of the two lengths $m$. By the induction hypothesis and @lem:asy-merge,
 $$ C(n) \le \lfloor n/2 \rfloor (k - 1) + \lceil n/2 \rceil (k - 1) + (n - 1) = n(k - 1) + n - 1 < n k . $$
+:::
+
+::: lean prop:asy-merge-cost
 :::
 
 The exact worst case is $C(n) = n \lceil \log_2 n \rceil - 2^{\lceil \log_2 n \rceil} + 1$, which is $0, 1, 3, 5, 8, 11, 14, 17$ for $n = 1, \dots, 8$.

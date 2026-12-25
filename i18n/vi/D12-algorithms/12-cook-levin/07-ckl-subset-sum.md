@@ -1,7 +1,7 @@
 ---
 title: "Tổng tập con, cái túi và phân hoạch"
 source: content/D12-algorithms/12-cook-levin/07-ckl-subset-sum.md
-source_hash: "eaf29f5c"
+source_hash: "f87bbf33"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Mọi chữ số khác bằng 0. Ở mỗi vị trí có nhiều nhất năm s�
 Các số cho $C_1 = (x_1 \vee \neg x_2 \vee x_3)$ và $C_2 = (\neg x_1 \vee x_2 \vee x_3)$, một chữ số cho mỗi biến và mỗi mệnh đề tuyển. Các hàng được tô sáng, cho $x_1 = x_2 = 1$ và $x_3 = 0$, cùng với cả bốn số bù, có tổng bằng đích 11133.
 :::
 
-::: theorem thm:ckl-subset-sum (Tổng tập con là NP-đầy đủ)
+::: theorem thm:ckl-subset-sum (Tổng tập con là NP-đầy đủ) {lean="none: chứng minh là một phép quy dẫn từ 3-SAT với các số được viết theo từng chữ số, và chứng minh này dài"}
 $\varphi$ thỏa được khi và chỉ khi có một số số trong các số ở trên có tổng bằng $t$. Vậy SUBSET-SUM là NP-đầy đủ.
 :::
 
@@ -66,7 +66,7 @@ return nums, target
 Các phép kiểm thử kiểm tra phép quy dẫn bằng một phép tìm kiếm trên mọi tập con. Chú ý kích thước của đích: nó có $n + m$ chữ số, nên $t \ge 10^{n+m-1}$. Trên các thể hiện này bảng của Chương 8, với $O(kt)$ bước, tốn thời gian mũ. Vậy @thm:ckl-subset-sum không mâu thuẫn với thuật toán [[pseudo-polynomial-time|giả đa thức]] (@def:dyp-pseudo-polynomial). Tính khó cần các số có nhiều chữ số. Nếu các số được viết ở dạng đơn phân, hoặc bị chặn bởi một đa thức theo $k$, bảng chạy trong thời gian đa thức. @fig:ckl-pseudo-polynomial so sánh hai loại cận.
 
 ::: figure fig:ckl-pseudo-polynomial {fig=d12-ckl-pseudo-polynomial width=0.85}
-Số bước của bảng tổng tập con, $n \cdot 2^b$ với $n = 20$ số $b$ bit, so với kích thước $n b$ của đầu vào và bình phương của nó, trên thang logarit. Bảng chạy nhanh khi $b$ vào khoảng $\log_2 n$ và chậm khi $b$ tăng như $n$.
+Số bước của bảng tổng tập con, $n \cdot 2^b$ với $n = 20$ số $b$ bit, so với kích thước $n b$ của đầu vào và bình phương của nó, trên thang lôgarit. Bảng chạy nhanh khi $b$ vào khoảng $\log_2 n$ và chậm khi $b$ tăng như $n$.
 :::
 
 Các bài toán khác của chương này vẫn là NP-đầy đủ khi mọi số trong chúng đều nhỏ. Các bài toán như vậy được gọi là NP-đầy đủ theo nghĩa mạnh [@garey1979]. Tổng tập con không thuộc loại này, trừ khi $\mathrm{P} = \mathrm{NP}$, vì bảng của nó chạy trong thời gian đa thức với các số nhỏ.
@@ -75,7 +75,7 @@ Các bài toán khác của chương này vẫn là NP-đầy đủ khi mọi s�
 
 **Bài toán phân hoạch** hỏi các số nguyên dương $a_1, \dots, a_k$ có thể chia thành hai tập có tổng bằng nhau không.
 
-::: corollary cor:ckl-knapsack-partition (Cái túi và phân hoạch)
+::: corollary cor:ckl-knapsack-partition (Cái túi và phân hoạch) {lean="none: chứng minh cần tính NP-đầy đủ của bài toán tổng tập con, mà thư viện này chưa phát biểu"}
 Dạng quyết định của [[knapsack-problem|bài toán cái túi]] (@def:dyp-knapsack), “có một tập khả thi có giá trị ít nhất $V$ không?”, và PARTITION là NP-đầy đủ.
 :::
 

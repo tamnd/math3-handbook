@@ -1,7 +1,7 @@
 ---
 title: Suy luận, rút gọn và đẳng thức định nghĩa
 source: content/F7-type-theory/12-lean-kernel/03-lkern-checking.md
-source_hash: "901bb53e"
+source_hash: "2f7a33bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bên trong phép kiểm tra đẳng thức định nghĩa, nhân kiểm tra ch�
 
 ## Dạng chuẩn tắc đầu yếu
 
-::: definition def:lkern-whnf (Dạng chuẩn tắc đầu yếu trong Lean)
+::: definition def:lkern-whnf (Dạng chuẩn tắc đầu yếu trong Lean) {lean="none: các bước cho hàm đệ quy, phép chiếu và hằng số trên Lean.Expr cần toàn bộ môi trường của nhân, một việc dài khi viết"}
 Nhân kiểm tra đưa một biểu thức $e$ về dạng chuẩn tắc đầu yếu bằng cách lặp lại bước đầu tiên áp dụng được, cho tới khi không còn bước nào áp dụng được:
 
 1. β: $(\lambda x{:}A.\,b)\,a\,\vec{c} \to b[x := a]\,\vec{c}$;
@@ -51,6 +51,9 @@ Nhân kiểm tra quyết định $t \equiv s$ bằng bước đầu tiên trong 
 11. nếu kiểu của $t$ là một cấu trúc không có trường nào, trả lời có khi các kiểu bằng nhau.
 :::
 
+::: lean def:lkern-defeq
+:::
+
 Đây là các bước của hàm `is_def_eq_core` trong tệp `type_checker.cpp` của Lean 4.36.0, theo đúng thứ tự của hàm đó. Bước 2 là lối đi dành cho `decide`: hạng thức chứng minh của nó cho `Eq.refl true` kiểu `decide p = true`, và bước 2 tính `decide p` đến cùng. Các bước 1, 3 và 5 đến 8 làm công việc của @alg:cic-defeq, nhưng nhanh hơn. Các bước 4, 9 và 11 là mới: chúng là các đẳng thức mà không phép rút gọn nào cho ra. Trong Lean, tất cả các đẳng thức sau được chứng minh bằng `rfl`:
 
 ```lean
@@ -79,6 +82,9 @@ và phép kiểm tra của @def:lkern-defeq chứng minh điều đó. Nếu $n 
 Gọi vế phải là $s$. Cho $t$ ở dạng chuẩn tắc đầu yếu, không có định nghĩa ở đầu và không phải là một phép áp dụng hàm tạo, chẳng hạn như một biến; @exr:lkern-eta-structure-proof xét các trường hợp còn lại. Khi đó nhân kiểm tra đi tới bước 9 trên $t$ và $s$: $s$ là một hàm tạo áp dụng vào $n$ trường còn $t$ thì không, và các bước trước đó so sánh các đầu khác nhau. Bước 9 kiểm tra rằng $s$ là hàm tạo áp dụng vào tất cả các tham số và các trường của nó, rằng $S$ có một hàm tạo, không có chỉ số và không có trường đệ quy, và rằng $t$ và $s$ có các kiểu bằng nhau. Cả hai đều có kiểu $S\,\vec{p}$. Sau đó nó so sánh trường $i$ của $s$, tức hạng thức $\mathrm{proj}\,S\,i\,t$, với $\mathrm{proj}\,S\,i\,t$, vốn là cùng một biểu thức. Vậy mọi phép so sánh đều thành công. Nếu $n = 0$, bước 11 áp dụng cho mọi $t, t' : S\,\vec{p}$, vì các kiểu của chúng bằng nhau.
 :::
 
+::: lean prop:lkern-eta-structure
+:::
+
 Quy tắc **η cho cấu trúc** là đẳng thức @eq:lkern-eta-structure. Nó không phải là một phép rút gọn: không bước nào của @def:lkern-whnf biến $t$ thành $S.\mathrm{mk}\,\vec{p}\,\dots$, và cũng không bước nào làm điều ngược lại. Lean đòi các điều kiện của mệnh đề vì với một kiểu có hai hàm tạo, hoặc có chỉ số, đẳng thức này sẽ sai: một hạng thức `b : Bool` không bằng một hàm tạo cố định nào.
 
 ::: proposition prop:lkern-proof-irrelevance (Tính không phân biệt chứng minh trong nhân kiểm tra)
@@ -88,6 +94,9 @@ Quy tắc **η cho cấu trúc** là đẳng thức @eq:lkern-eta-structure. Nó
 
 ::: proof
 Bước 4 suy luận kiểu $p$ của $h_1$ và hỏi $p$ có phải là một mệnh đề không, tức là kiểu của $p$ có rút gọn về `Sort 0` không. Nếu có, nó trả lời câu hỏi $p \equiv q$ cho kiểu $q$ của $h_2$, và câu trả lời của phép kiểm tra này là câu trả lời cho $h_1 \equiv h_2$. Trong phần 1, $q$ là $p$, và phép kiểm tra nhanh trả lời có. Trong phần 2, phép kiểm tra trả lời không, và phép kiểm tra dừng với câu trả lời này. Trong cả hai trường hợp, phép kiểm tra đều không so sánh $h_1$ với $h_2$.
+:::
+
+::: lean prop:lkern-proof-irrelevance
 :::
 
 Phần 1 là @prop:univ-irrelevance, nhìn từ nhân kiểm tra. Cùng với phép khử lớn của `Acc`, quy tắc này làm cho đẳng thức định nghĩa không quyết định được [@carneiro2019], nên phép kiểm tra của Lean đúng đắn nhưng không đầy đủ (@sec:cic-limits).
@@ -104,7 +113,7 @@ Mở ra lười theo độ cao trên hai phép kiểm tra, với `two := twice s
 
 ## Literal và số học
 
-::: proposition prop:lkern-nat-literals (Literal và số học trong nhân kiểm tra)
+::: proposition prop:lkern-nat-literals (Literal và số học trong nhân kiểm tra) {lean="none: phát biểu nói về các phép kiểm tra của nhân trên hằng số, điều mà một phát biểu trong Lean không diễn đạt được"}
 Đọc literal `natVal n` là $\mathrm{Nat.succ}^n\,\mathrm{Nat.zero}$, và `strVal s` là `String.ofList` của danh sách các `Char.ofNat c` với các điểm mã $c$ của $s$. Khi đó:
 
 1. một literal có kiểu `Nat` hoặc `String`, và nhân kiểm tra biến nó thành hạng thức này khi một hàm đệ quy nguyên thủy hoặc một phép chiếu cần một hàm tạo;

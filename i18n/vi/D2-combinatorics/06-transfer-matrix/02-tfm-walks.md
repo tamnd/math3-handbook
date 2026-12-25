@@ -1,7 +1,7 @@
 ---
 title: Hành trình và định thức của I - xA
 source: content/D2-combinatorics/06-transfer-matrix/02-tfm-walks.md
-source_hash: "af5b79bc"
+source_hash: "807847ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Chứng minh này là tổng của chuỗi hình học của D1 (@thm:geometric-
 ::: proposition prop:tfm-cramer-entries (Các phần tử là thương của các định thức)
 Cho $A$ là một ma trận $m \times m$ và $Q(x) = \det(I - xA)$. Khi đó
 $$ \sum_{n \ge 0} (A^n)_{ij} x^n = \frac{(-1)^{i+j} \det (I - xA)_{(j,i)}}{Q(x)} . $$ {#eq:tfm-cramer-entries}
-Mẫu số có số hạng tự do 1 và bậc nhiều nhất $m$, và tử số có bậc nhiều nhất $m - 1$. Đa thức $Q$ là $x^m p_A(1/x)$, trong đó $p_A$ là đa thức đặc trưng của $A$, và
+Mẫu số có hạng tử tự do 1 và bậc nhiều nhất $m$, và tử số có bậc nhiều nhất $m - 1$. Đa thức $Q$ là $x^m p_A(1/x)$, trong đó $p_A$ là đa thức đặc trưng của $A$, và
 $$ Q(x) = 1 - (\operatorname{tr} A) x + \dots + (-1)^m (\det A) x^m . $$
 :::
 
@@ -52,7 +52,7 @@ Theo @eq:gf-fibonacci phần tử $(1, 2)$ là $\sum F_n x^n$, nên $A^n$ có ph
 
 Một hành trình đóng độ dài $n$ bắt đầu và kết thúc tại cùng một đỉnh. Số hành trình đóng bắt đầu tại $i$ là $(A^n)_{ii}$, và số tất cả các hành trình đóng có đánh dấu điểm xuất phát là vết $\operatorname{tr}(A^n)$. Hàm sinh của nó chỉ phụ thuộc vào $Q$.
 
-::: theorem thm:tfm-cycle-trace (Hành trình đóng và đạo hàm lôgarit)
+::: theorem thm:tfm-cycle-trace (Hành trình đóng và đạo hàm lôgarit) {lean="none: needs the log derivative of `det(I - xA)` over power series, long"}
 Cho $A$ là một ma trận $m \times m$ và $Q(x) = \det(I - xA)$. Khi đó
 $$ \sum_{n \ge 1} \operatorname{tr}(A^n) \, x^n = \frac{-x Q'(x)}{Q(x)} . $$ {#eq:tfm-cycle-trace}
 :::

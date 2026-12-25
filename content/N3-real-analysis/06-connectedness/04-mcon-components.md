@@ -87,7 +87,7 @@ Let $\varepsilon > 0$. Each ε-component of a metric space $X$ is open and close
 Let $E$ be the ε-component of $x$. If $y \in E$ and $d(y, z) < \varepsilon$, then a chain from $x$ to $y$ followed by $z$ is a chain from $x$ to $z$. So $B(y, \varepsilon) \subseteq E$, and $E$ is open. The complement of $E$ is the union of the other ε-components, so it is open, and $E$ is closed. If $X$ is connected, then $E = X$ by @prop:mcon-two-values.
 :::
 
-Each component lies in one ε-component, by part 3 of @thm:mcon-components. The converse of the proposition fails. Any two points of $\mathbb{Q}$ are joined by an ε-chain for each $\varepsilon$, with steps of rational length less than $\varepsilon$, but $\mathbb{Q}$ is not connected. For compact spaces the converse holds (@exr:mcon-epsilon-chains).
+Each component is connected by part 1 of @thm:mcon-components, so by the proposition it lies in one ε-component. The converse of the proposition fails. Any two points of $\mathbb{Q}$ are joined by an ε-chain for each $\varepsilon$, with steps of rational length less than $\varepsilon$, but $\mathbb{Q}$ is not connected. For compact spaces the converse holds (@exr:mcon-epsilon-chains).
 
 A program can compute the ε-components of a finite set of points. The set is a graph in which two points are neighbours when their distance is less than $\varepsilon$, and the ε-components are the connected parts of this graph. A union-find forest keeps the classes found so far. Each class is a tree, and its root names it.
 

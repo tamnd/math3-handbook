@@ -1,7 +1,7 @@
 ---
 title: Hạng không cần tọa độ
 source: content/A2-advanced-linear-algebra/03-duality/06-dual-rank.md
-source_hash: "906ff12a"
+source_hash: "eff90837"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Bây giờ áp dụng điều này cho một ma trận. Cho $A$ là một ma tr�
 
 ::: corollary cor:dual-row-rank (Hạng hàng bằng hạng cột)
 Với mỗi ma trận $A$ trên một trường, không gian hàng và không gian cột có cùng số chiều.
+:::
+
+::: lean cor:dual-row-rank
 :::
 
 Chứng minh không dùng dạng bậc thang và không dùng phần tử trụ. Nó dùng việc một không gian con và linh hóa tử của nó có số chiều bù nhau, và việc $T'$ triệt tiêu đúng những phiếm hàm triệt tiêu trên ảnh của $T$. Phần còn lại là định lý hạng và số khuyết.

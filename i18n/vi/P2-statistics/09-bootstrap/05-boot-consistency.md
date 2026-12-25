@@ -1,7 +1,7 @@
 ---
 title: Vì sao bootstrap hoạt động
 source: content/P2-statistics/09-bootstrap/05-boot-consistency.md
-source_hash: "fb245888"
+source_hash: "84d5f4fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $H_n(x) = P\big( \sqrt n (\bar X_n - \mu) \le x \big)$ là hàm phân phối
 $$ \hat H_n(x) = P^*\big( \sqrt n (\bar X_n^* - \bar X_n) \le x \big) , $$
 một hàm ngẫu nhiên, vì nó phụ thuộc vào dữ liệu $X_1, \dots, X_n$. Ta chứng minh rằng khoảng cách lớn nhất giữa hai hàm này tiến về 0.
 
-::: theorem thm:boot-mean-consistent (Bootstrap của trung bình là vững)
+::: theorem thm:boot-mean-consistent (Bootstrap của trung bình là vững) {lean="none: Mathlib không có định lý Berry và Esseen"}
 Cho $X_1, X_2, \dots$ là i.i.d. với trung bình $\mu$, phương sai $\sigma^2 > 0$ và $\rho = E|X_1 - \mu|^3 < \infty$. Khi đó, hầu chắc chắn,
 $$ \sup_{x \in \mathbb{R}} \big| \hat H_n(x) - H_n(x) \big| \to 0 . $$
 :::
@@ -27,6 +27,9 @@ Với $c > 0$, $\sup_u |\Phi(cu) - \Phi(u)| \le \dfrac{|c - 1|}{\min(1, c) \sqrt
 
 ::: proof
 Cố định $u \ne 0$. Theo định lý giá trị trung bình, $\Phi(cu) - \Phi(u) = (c - 1) u \, \varphi(\xi)$ với một $\xi$ nào đó nằm giữa $u$ và $cu$. Với $k = \min(1, c)$ ta có $|\xi| \ge k|u|$, nên $\varphi(\xi) \le \varphi(ku)$. Hàm $y \mapsto |y| \varphi(y)$ có giá trị lớn nhất $\varphi(1) = \frac{1}{\sqrt{2\pi e}}$ tại $y = \pm 1$. Vậy $|u| \varphi(ku) = \frac1k |ku| \varphi(ku) \le \frac{1}{k\sqrt{2\pi e}}$.
+:::
+
+::: lean lem:boot-normal-scale
 :::
 
 ::: proof (Chứng minh định lý)
@@ -63,6 +66,9 @@ Vậy hàm phân phối bootstrap của $n(X_{(n)} - X_{(n)}^*)$ khác hàm phâ
 Mẫu lấy lại bỏ sót giá trị dữ liệu lớn nhất khi và chỉ khi không chỉ số nào trong $n$ chỉ số độc lập $J_j$ trỏ tới nó. Mỗi chỉ số bỏ sót nó với xác suất $1 - \frac1n$, nên $P^*(X_{(n)}^* < X_{(n)}) = (1 - \frac1n)^n$. Vì $\ln(1 - u) \le -u$, ta có $(1 - \frac1n)^n \le e^{-1}$, và @lem:clt-exp-limit với $c_n = -1$ cho giới hạn $e^{-1}$.
 
 Với phân phối thật, $n(\theta - X_{(n)}) > t$ khi và chỉ khi mọi $X_i < \theta - \frac tn$. Điều này có xác suất $(1 - \frac{t}{n\theta})^n$, và @lem:clt-exp-limit với $c_n = -\frac t\theta$ cho giới hạn. Tại $t = 0$, hàm phân phối thật bằng 0, trong khi hàm phân phối bootstrap bằng $P^*(X_{(n)}^* = X_{(n)}) \ge 1 - e^{-1}$.
+:::
+
+::: lean thm:boot-max-fails
 :::
 
 @fig:boot-max cho thấy bước nhảy tại 0 với một mẫu.

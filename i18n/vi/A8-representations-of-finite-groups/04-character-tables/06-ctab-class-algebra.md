@@ -1,7 +1,7 @@
 ---
 title: "Đại số lớp"
 source: content/A8-representations-of-finite-groups/04-character-tables/06-ctab-class-algebra.md
-source_hash: "a927aeec"
+source_hash: "9e5a87ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,14 @@ Với một lớp $C$, gọi $z_C = \sum_{x \in C} x$ là tổng lớp của nó
 **Hằng số đại số lớp** $a_{ijk}$ là số các cặp $(x, y) \in C_i \times C_j$ với $xy = g_k$.
 :::
 
+::: lean def:ctab-class-constants
+:::
+
 Số này không phụ thuộc vào cách chọn $g_k$ trong $C_k$. Nếu $g_k' = hg_kh^{-1}$ thì $(x, y) \mapsto (hxh^{-1}, hyh^{-1})$ là một song ánh giữa hai tập cặp. Hệ số của $g_k$ trong $z_iz_j$ là $a_{ijk}$, và do đó
 $$ z_iz_j = \sum_{k=1}^{r} a_{ijk}z_k . $$
 Đây là các hằng số $a_{CDE}$ của @prop:chor-class-sums. Frobenius bắt đầu lý thuyết của mình từ chúng vào năm 1896. Bảng đặc trưng cho ta các hằng số này.
 
-::: theorem thm:ctab-class-constants (Các hằng số lớp từ bảng)
+::: theorem thm:ctab-class-constants (Các hằng số lớp từ bảng) {lean="none: chứng minh cần việc các đặc trưng bất khả quy lập thành một cơ sở của không gian các hàm lớp, điều mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Với mọi lớp $C_i, C_j, C_k$,
 $$ a_{ijk} = \frac{|C_i|\,|C_j|}{|G|}\sum_{\chi \in \operatorname{Irr}(G)}\frac{\chi(g_i)\chi(g_j)\overline{\chi(g_k)}}{\chi(1)} . $$
 :::
@@ -51,6 +54,9 @@ Cho $G$ có $k$ lớp. Số các cặp $(x, y) \in G \times G$ với $xy = yx$ l
 
 ::: proof
 Với một $x$ cố định, số các $y$ là $|C_G(x)|$. Lớp $C$ của $x$ có $|G|/|C_G(x)|$ phần tử theo @prop:act-class-size, nên mỗi lớp đóng góp $|C| \cdot |G|/|C| = |G|$. Có $k$ lớp.
+:::
+
+::: lean prop:ctab-commuting-pairs
 :::
 
 Bảng đặc trưng cho một chứng minh thứ hai. Theo @thm:ctab-column-orthogonality, $|C_G(x)| = \sum_\chi |\chi(x)|^2$. Cộng theo $x$ ta được $\sum_\chi |G|\langle \chi, \chi \rangle = k|G|$. @exr:ctab-commuting-proof cho một chứng minh thứ ba qua bổ đề Burnside. Vậy $S_3$ có $18$ cặp giao hoán, $D_4$ và $Q_8$ mỗi nhóm có $40$, $S_4$ có $120$ và $A_5$ có $300$.

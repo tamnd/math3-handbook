@@ -1,0 +1,11 @@
+key: seward2022
+type: article
+authors: [Brandon Seward]
+title: Bernoulli shifts with bases of equal entropy are isomorphic
+journal: Journal of Modern Dynamics
+volume: 18
+year: 2022
+pages: 345-362
+doi: 10.3934/jmd.2022011
+open: true
+note: Proves the theorem of Ornstein for the Bernoulli shifts of all countably infinite groups. The introduction tells the history from the question of von Neumann on.

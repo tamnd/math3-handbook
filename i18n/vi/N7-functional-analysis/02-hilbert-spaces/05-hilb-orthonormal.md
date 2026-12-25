@@ -1,7 +1,7 @@
 ---
 title: Cơ sở trực chuẩn
 source: content/N7-functional-analysis/02-hilbert-spaces/05-hilb-orthonormal.md
-source_hash: "6eeaf337"
+source_hash: "ccddbdc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Vậy có không quá đếm được số $\langle e_i, x \rangle$ khác không
 Với mỗi tập hữu hạn $F \subseteq I$, danh sách $(e_i)_{i \in F}$ là trực chuẩn, và @prop:cip-bessel cho $\sum_{i \in F} |\langle e_i, x \rangle|^2 \le \lVert x \rVert^2$. Chứng minh của @prop:cip-bessel cũng đúng cho vô hướng thực. Lấy cận trên đúng theo $F$.
 :::
 
+::: lean prop:hilb-bessel
+:::
+
 Tiếp theo ta tính tổng của chuỗi $\sum c_k e_k$ trong một không gian Hilbert.
 
 ::: lemma lem:hilb-series (Chuỗi trực giao)
@@ -31,9 +34,12 @@ Cho $(e_k)_{k \ge 1}$ là một dãy trực chuẩn trong một không gian Hilb
 :::
 
 ::: proof
-Đặt $S_n = \sum_{k \le n} c_k e_k$. Theo định lý Pythagoras, $\lVert S_n - S_m \rVert^2 = \sum_{m < k \le n} |c_k|^2$ với $m < n$. Vậy $(S_n)$ là một dãy Cauchy khi và chỉ khi $\sum |c_k|^2 < \infty$. Vì $H$ đầy đủ, một dãy Cauchy thì hội tụ. Chuẩn của tổng là giới hạn của $\lVert S_n \rVert^2 = \sum_{k \le n} |c_k|^2$.
+Đặt $S_n = \sum_{k \le n} c_k e_k$. Theo định lý Pythagoras, $\lVert S_n - S_m \rVert^2 = \sum_{m < k \le n} |c_k|^2$ với $m < n$. Vậy $(S_n)$ là một dãy Cauchy khi và chỉ khi $\sum |c_k|^2 < \infty$. Vì $H$ đầy đủ, một dãy Cauchy thì hội tụ. Bình phương chuẩn của tổng là giới hạn của $\lVert S_n \rVert^2 = \sum_{k \le n} |c_k|^2$.
 
 Cho $s$ và $s'$ là tổng của chuỗi theo hai thứ tự. Với mỗi $j$, $\langle e_j, s \rangle = c_j = \langle e_j, s' \rangle$, do tính liên tục của tích trong. Vậy $s - s' \perp e_j$ với mọi $j$. Cả $s$ và $s'$ đều là giới hạn của các tổ hợp hữu hạn của các $e_k$, nên do tính liên tục $\langle s - s', s \rangle = \langle s - s', s' \rangle = 0$. Do đó $\lVert s - s' \rVert^2 = \langle s - s', s \rangle - \langle s - s', s' \rangle = 0$.
+:::
+
+::: lean lem:hilb-series
 :::
 
 Vậy với một họ $(e_i)_{i \in I}$ và $\sum_{i \in I} |c_i|^2 < \infty$, tổng $\sum_{i \in I} c_i e_i$ trên đếm được các $c_i$ khác không là có nghĩa.
@@ -42,6 +48,9 @@ Vậy với một họ $(e_i)_{i \in I}$ và $\sum_{i \in I} |c_i|^2 < \infty$, 
 
 ::: definition def:hilb-complete-system (Hệ trực chuẩn đầy đủ)
 Một họ trực chuẩn $(e_i)_{i \in I}$ trong một không gian Hilbert $H$ là một **hệ trực chuẩn đầy đủ** nếu vectơ duy nhất trực giao với mọi $e_i$ là $0$.
+:::
+
+::: lean def:hilb-complete-system
 :::
 
 Theo @prop:hilb-perp-perp, họ là đầy đủ khi và chỉ khi các tổ hợp hữu hạn của các $e_i$ trù mật trong $H$. Các tên gọi khác là cơ sở trực chuẩn và cơ sở Hilbert, dù hầu hết các vectơ là tổng vô hạn của các $e_i$. Trong $\ell^2$, các vectơ đơn vị tạo thành một hệ trực chuẩn đầy đủ: nếu $\langle e_k, x \rangle = x_k = 0$ với mọi $k$, thì $x = 0$. Họ $e_2, e_3, \ldots$ không đầy đủ, vì $e_1$ trực giao với nó.
@@ -61,6 +70,9 @@ Giả sử có 1, và cho $x \in H$. Theo @prop:hilb-bessel và @lem:hilb-series
 Giả sử có 2. Cho $S_n$ và $T_n$ là các tổng riêng của chuỗi của $x$ và $y$, trên cùng các tập chỉ số hữu hạn tăng dần chứa các hệ số khác không của cả hai. Khi đó $\langle S_n, T_n \rangle$ là một tổng hữu hạn của các tích $\overline{\langle e_i, x \rangle} \langle e_i, y \rangle$, và nó tiến tới $\langle x, y \rangle$. Đây là 4. Khẳng định 3 là 4 với $y = x$. Cuối cùng, giả sử có 3, và cho $x$ trực giao với mọi $e_i$. Khi đó $\lVert x \rVert^2 = 0$, nên họ là đầy đủ.
 :::
 
+::: lean thm:hilb-parseval
+:::
+
 Đẳng thức trong phần 3, và dạng của nó trong phần 4, là **đẳng thức Parseval**. Phần 2 là khai triển của $x$, với các hệ số Fourier $\langle e_i, x \rangle$ của A1.
 
 Với một họ đầy đủ, định lý và @lem:hilb-series cùng nói rằng ánh xạ $x \mapsto (\langle e_i, x \rangle)_{i \in I}$ là một song ánh tuyến tính từ $H$ lên $\ell^2(I)$, không gian các họ $(c_i)_{i \in I}$ với $\sum |c_i|^2 < \infty$. Nó bảo toàn tích trong, theo phần 4. Một ánh xạ như vậy là unita, như trong A2.
@@ -73,6 +85,9 @@ Mỗi họ trực chuẩn trong một không gian Hilbert $H$ là một phần c
 
 ::: proof
 Cho $\mathcal{E}$ là một tập trực chuẩn trong $H$. Sắp thứ tự các tập trực chuẩn chứa $\mathcal{E}$ theo quan hệ bao hàm. Hợp của một xích các tập như vậy là trực chuẩn, vì hai vectơ bất kỳ của nó nằm trong cùng một tập của xích. Theo bổ đề Zorn (@thm:fld-zorn) có một tập trực chuẩn tối đại $\mathcal{B} \supseteq \mathcal{E}$. Nếu có $x \ne 0$ trực giao với toàn bộ $\mathcal{B}$, thì $\mathcal{B} \cup \{ x / \lVert x \rVert \}$ sẽ là một tập trực chuẩn lớn hơn. Vậy $\mathcal{B}$ là đầy đủ. Với $H \ne \{0\}$, bắt đầu với $\mathcal{E} = \{ x / \lVert x \rVert \}$ với một $x \ne 0$ nào đó.
+:::
+
+::: lean prop:hilb-zorn
 :::
 
 Chứng minh không cho công thức nào. Trong thực hành, một hệ đầy đủ đến từ quá trình Gram-Schmidt. Cho $x_1, x_2, \ldots$ là các vectơ độc lập tuyến tính có các tổ hợp hữu hạn trù mật trong $H$. Quá trình Gram-Schmidt (@alg:cip-gram-schmidt) cho một dãy trực chuẩn $(e_n)$ với $\operatorname{span}\{e_1, \dots, e_n\} = \operatorname{span}\{x_1, \dots, x_n\}$ với mọi $n$. Vậy các tổ hợp hữu hạn của các $e_n$ trù mật, và $(e_n)$ là đầy đủ.
@@ -120,6 +135,9 @@ Các hàm $q_n = v_n / \lVert v_n \rVert$, $n \ge 0$, tạo thành một hệ tr
 Các $v_n$ trực giao, nên các $q_n$ trực chuẩn. Bao tuyến tính của $q_0, \dots, q_n$ là bao tuyến tính của $1, x, \dots, x^n$, nên các tổ hợp hữu hạn của các $q_n$ là các đa thức. Cho $f \in L^2[-1, 1]$ và $\varepsilon > 0$. Theo @thm:lsp-dense có một hàm liên tục $g$ trên $[-1, 1]$ với $\lVert f - g \rVert_2 < \varepsilon$. Lấy $g$ có giá compact trong $\mathbb{R}$ rồi thu hẹp nó về $[-1, 1]$. Theo định lý Weierstrass (@thm:sw-weierstrass) có một đa thức $p$ với $|g - p| < \varepsilon$ trên $[-1, 1]$, nên $\lVert g - p \rVert_2 \le \sqrt2 \, \varepsilon$. Vậy các đa thức trù mật, và hệ là đầy đủ.
 :::
 
+::: lean prop:hilb-legendre
+:::
+
 Từ các chuẩn của các $P_n$, ta có $q_n = \sqrt{(2n + 1)/2} \, P_n$.
 
 ::: example ex:hilb-legendre-abs (Chuỗi Legendre của $|x|$)
@@ -144,6 +162,9 @@ Một không gian Hilbert có một tập con đếm được trù mật (@def:m
 
 ::: theorem thm:hilb-separable (Không gian Hilbert khả li)
 Cho $H$ là một không gian Hilbert. Khi đó $H$ khả li khi và chỉ khi nó có một hệ trực chuẩn đầy đủ đếm được. Trong trường hợp này có một ánh xạ unita từ $H$ lên $\mathbb{K}^n$ với một $n$ nào đó, hoặc lên $\ell^2$.
+:::
+
+::: lean thm:hilb-separable
 :::
 
 @exr:hilb-separable đưa ra chứng minh. Một chiều áp dụng quá trình Gram-Schmidt cho một dãy trù mật. Chiều kia dùng các tổ hợp hữu hạn của các $e_k$ với hệ số hữu tỉ.

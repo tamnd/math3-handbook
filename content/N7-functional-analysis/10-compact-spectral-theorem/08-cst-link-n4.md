@@ -14,7 +14,7 @@ Let $L^2_w$ be $L^2[a, b]$ with the inner product $\langle f, g \rangle_w = \int
 
 The kernel of $T_G$ is $\{0\}$. Let $T_G f = 0$, and let $y$ be of class $C^2$ with the conditions @eq:strm-conditions. Then $g = L y / w$ is continuous and $y = T_G g$, so $\langle y, f \rangle_w = \langle g, T_G f \rangle_w = 0$. These $y$ include the functions of class $C^2$ that vanish near $a$ and $b$, which are dense in $L^2_w$. So $f = 0$.
 
-::: proposition prop:cst-sturm-liouville (Sturm-Liouville problems and the spectral theorem)
+::: proposition prop:cst-sturm-liouville (Sturm-Liouville problems and the spectral theorem) {lean="none: Mathlib has no regular Sturm-Liouville problems and no Green function for them"}
 Let the regular Sturm-Liouville problem have $\lambda_1 > 0$, with eigenvalues $\lambda_1 < \lambda_2 < \cdots$ and eigenfunctions $\varphi_k$ with $\lVert \varphi_k \rVert_w = 1$. Then:
 
 1. the $\varphi_k$ form a complete orthonormal system of $L^2_w$, and $\lambda_k \to \infty$;
@@ -45,7 +45,7 @@ For $y \in \mathcal{D}$, an integration by parts gives $D(\varphi_k, y) = \lambd
 $$ \sum_k \lambda_k \, \langle \varphi_k, y \rangle_w^2 \le D(y, y) , \qquad y \in \mathcal{D} . $$ {#eq:cst-energy-bessel}
 Here $D$ is an inner product on $\mathcal{D}$, since $D(y, y) \ge \lambda_1 \lVert y \rVert_w^2 > 0$ for $y \ne 0$ by @thm:strm-rayleigh. The shift $q \to q + c w$ moves $R$ and each $\lambda_k$ by $c$, so @eq:strm-minmax does not depend on it.
 
-::: proposition prop:cst-strm-minmax (The min-max formula of N4)
+::: proposition prop:cst-strm-minmax (The min-max formula of N4) {lean="none: Mathlib has no regular Sturm-Liouville problems, so their eigenvalues are not in Lean"}
 Let the problem have the conditions $y(a) = y(b) = 0$. Then @eq:strm-minmax holds: $\lambda_k$ is the minimum, over the subspaces $E \subseteq \mathcal{D}$ of dimension $k$, of the maximum of $R[y]$ on $E \setminus \{0\}$.
 :::
 

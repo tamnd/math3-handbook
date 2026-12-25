@@ -12,7 +12,7 @@ The three lines through $0$ in $\mathbb{F}_2^2$, and the three left ideals of $M
 
 The reason is that left multiplication acts on rows. Row $i$ of $BA$ is $\sum_k b_{ik} \cdot (\text{row } k \text{ of } A)$, a combination of the rows of $A$ with coefficients on the left. The same holds over each division ring $D$. Write $D^{1 \times n}$ for the row space, a left vector space over $D$, and let $E_{ij}$ be the matrix units.
 
-::: proposition prop:artw-left-ideals (Left ideals and subspaces)
+::: proposition prop:artw-left-ideals (Left ideals and subspaces) {lean="none: the bijection with subspaces needs a row by row argument with matrix units, a long argument that is not in Lean yet"}
 Let $D$ be a division ring and $n \geq 1$. For a left subspace $W$ of $D^{1 \times n}$, let $L_W$ be the set of matrices in $M_n(D)$ whose rows all lie in $W$. Then $W \mapsto L_W$ is a bijection from the left subspaces of $D^{1 \times n}$ to the left ideals of $M_n(D)$, and it keeps inclusions.
 :::
 
@@ -26,6 +26,9 @@ So the left ideals of $M_n(D)$ form the same lattice as the left subspaces of $D
 A **minimal left ideal** of a ring $R$ is a left ideal $L \neq 0$ that contains no left ideal except $0$ and $L$.
 :::
 
+::: lean def:artw-minimal-left-ideal
+:::
+
 A minimal left ideal is the same thing as a simple submodule of ${}_R R$. In $M_n(D)$ the minimal left ideals are the $L_W$ with $\dim W = 1$. For $W = D e_1$ this is the set $C_1$ of matrices that are $0$ outside the first column, as in @prop:ssm-matrix-simple. The ring $\mathbb{Z}$ has no minimal ideal, since $n\mathbb{Z} \supsetneq 2n\mathbb{Z} \neq 0$ for every $n \geq 1$.
 
 ## Simple rings
@@ -34,6 +37,9 @@ The two-sided ideals of $M_n(D)$ are much fewer than the left ideals. A4 proved 
 
 ::: definition def:artw-simple-ring (Simple ring)
 A ring $R$ is a **simple ring** when $R \neq 0$ and its only two-sided ideals are $0$ and $R$.
+:::
+
+::: lean def:artw-simple-ring
 :::
 
 A division ring is simple, since each nonzero element is a unit. A commutative ring is simple exactly when it is a field (@thm:rng-field-ideals). A simple ring need not be a simple module over itself: $M_2(\mathbb{F}_2)$ is a simple ring with three left ideals other than $0$ and $M_2(\mathbb{F}_2)$.
@@ -48,6 +54,9 @@ $$ (a_{kl}^{-1} I) \, E_{ik} \, A \, E_{lj} = a_{kl}^{-1} a_{kl} E_{ij} = E_{ij}
 and this lies in $J$. So $I = E_{11} + \dots + E_{nn} \in J$ and $J = M_n(D)$.
 
 Each left ideal is a left subspace of $M_n(D) \cong D^{n^2}$ for the scalar matrices $dI$, so a strictly descending chain of left ideals has length at most $n^2$. The same holds for right ideals. So $M_n(D)$ is left and right Artinian (see also @def:flen-left-artinian). The last statements are @prop:ssm-matrix-ring, @prop:ssm-matrix-simple and @ex:ssm-end-column.
+:::
+
+::: lean thm:artw-matrix-simple
 :::
 
 The rest of this chapter proves the converse. A simple ring that is left Artinian is some $M_n(D)$ (@thm:artw-wedderburn), and a semisimple ring is a product of such rings (@thm:artw-artin-wedderburn).

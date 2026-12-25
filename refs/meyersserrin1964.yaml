@@ -1,0 +1,12 @@
+key: meyersserrin1964
+type: article
+authors: [Norman G. Meyers, James Serrin]
+title: H = W
+journal: Proceedings of the National Academy of Sciences
+volume: 51
+number: 6
+pages: 1055-1056
+year: 1964
+doi: 10.1073/pnas.51.6.1055
+open: true
+note: Proves that the smooth functions are dense in the Sobolev space of every open set.

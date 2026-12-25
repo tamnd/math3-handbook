@@ -10,10 +10,16 @@ The number of heads in three tosses takes four values, and four numbers describe
 A random variable $X$ is a **discrete random variable** when there is a countable set $S \subseteq \mathbb{R}$ with $\mathbb{P}(X \in S) = 1$.
 :::
 
+::: lean def:rv-discrete
+:::
+
 The set $S$ may be finite or countably infinite. A countable set is a Borel set, since it is a countable union of points and each point $\{x\} = [x, x]$ is a closed interval. So $\mathbb{P}(X \in S)$ has a meaning.
 
 ::: definition def:pmf (Probability mass function)
 The **probability mass function** (pmf) of a random variable $X$ is the function $p_X : \mathbb{R} \to [0, 1]$ with $p_X(x) = \mathbb{P}(X = x)$.
+:::
+
+::: lean def:pmf
 :::
 
 By part 4 of @thm:cdf-properties, $p_X(x)$ is the jump of $F_X$ at $x$. The next result says that for a discrete random variable the pmf determines all the probabilities.

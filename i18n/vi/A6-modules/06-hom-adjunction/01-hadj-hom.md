@@ -1,7 +1,7 @@
 ---
 title: Hom của các môđun
 source: content/A6-modules/06-hom-adjunction/01-hadj-hom.md
-source_hash: "c3acb1e0"
+source_hash: "c6016ebb"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ N[I] = \{ n \in N : an = 0 \text{ với mọi } a \in I \} . $$
 1. Đặt $n = f(1 + I)$. Với $a \in I$, $an = f(a + I) = f(0) = 0$, nên $n \in N[I]$. Ngược lại, với $n \in N[I]$, đặt $f_n(r + I) = rn$. Nếu $r + I = r' + I$ thì $r - r' \in I$ và $(r - r')n = 0$, nên $f_n$ xác định tốt, và nó $R$-tuyến tính. Vì $f(r + I) = rf(1 + I)$ nên các ánh xạ $f \mapsto f(1 + I)$ và $n \mapsto f_n$ là nghịch đảo của nhau. Cả hai đều cộng tính.
 
 2. Ở đây $R$ giao hoán, nên $N[I]$ là một môđun con và ánh xạ của phần 1 là $R$-tuyến tính. Đặt $N = R/(b)$ và $I = (a)$. Viết $a = da'$ và $b = db'$ với $a'$ và $b'$ nguyên tố cùng nhau. Với $x \in R$, $b \mid ax$ đúng khi $b' \mid a'x$, tức là khi $b' \mid x$. Vậy $N[(a)]$ là tập các lớp $cb' + (b)$. Ánh xạ $c \mapsto cb' + (b)$ từ $R$ lên $N[(a)]$ có hạt nhân $\{c : db' \mid cb'\} = (d)$. Theo phần 1, đồng cấu gửi $1 + (a)$ đến $cb' + (b)$ là $x + (a) \mapsto cb'x + (b)$.
+:::
+
+::: lean prop:hadj-cyclic-hom
 :::
 
 Với $R = \mathbb{Z}$, phần 2 là @prop:modh-hom-cyclic. Với $\mathbb{Z}/4 \to \mathbb{Z}/6$, ta có $d = 2$ và $b/d = 3$, nên hai đồng cấu là $x \mapsto 0$ và $x \mapsto 3x$. @fig:hadj-cyclic vẽ đồng cấu thứ hai. Với $R = k[x]$, phần 2 là công cụ của @sec:hadj-commuting.
@@ -61,6 +64,9 @@ Cho $(M_i)_{i \in I}$ và $(N_j)_{j \in J}$ là các họ $R$-môđun trái, và
 3. Với $J$ hữu hạn, tổng trực tiếp và tích là cùng một môđun. Theo phần 1 và 2, $f$ được xác định bởi các ánh xạ $f_{ji} = \pi_j f \iota_i$. Với $g$ đi ra từ $\bigoplus_j N_j$, quy tắc $\sum_j \iota_j \pi_j = 1$ cho $\pi_k g f \iota_i = \sum_j (\pi_k g \iota_j)(\pi_j f \iota_i)$.
 :::
 
+::: lean prop:hadj-sums-products
+:::
+
 Phần 3 cần $J$ hữu hạn. Với $J$ vô hạn, một ánh xạ vào $\bigoplus_j N_j$ có thể có vô hạn tọa độ $\pi_j f$ khác không, nên $\operatorname{Hom}(M, \bigoplus_j N_j)$ có thể lớn hơn $\bigoplus_j \operatorname{Hom}(M, N_j)$. Cho $M = \bigoplus_{n \geq 1} \mathbb{Z}$ và $J = \{1, 2, \dots\}$. Ánh xạ đồng nhất của $M$ nằm trong $\operatorname{Hom}(M, \bigoplus_j \mathbb{Z})$, nhưng mọi tọa độ của nó đều khác không, nên nó không nằm trong $\bigoplus_j \operatorname{Hom}(M, \mathbb{Z})$. Tương tự, phần 1 cho một tích chứ không phải một tổng: $\operatorname{Hom}_{\mathbb{Z}}\bigl(\bigoplus_{n \geq 1} \mathbb{Z}, \mathbb{Z}\bigr) \cong \prod_{n \geq 1} \mathbb{Z}$, là một nhóm không đếm được.
 
 ## Nhóm abel hữu hạn
@@ -69,7 +75,7 @@ Cho $A = \bigoplus_i \mathbb{Z}/a_i$ và $B = \bigoplus_j \mathbb{Z}/b_j$. Theo 
 $$ \operatorname{Hom}_{\mathbb{Z}}(A, B) \cong \bigoplus_{i, j} \mathbb{Z}/\gcd(a_i, b_j) . $$ {#eq:hadj-hom-groups}
 Đây là cùng danh sách các nhóm cyclic như đối với $A \otimes B$ trong @eq:tnsm-groups. Vậy $\operatorname{Hom}(A, B) \cong A \otimes B$ với các nhóm abel hữu hạn, với các nhân tử bất biến của @alg:tnsm-groups. Đẳng cấu này phụ thuộc vào các phân tích đã chọn của $A$ và $B$.
 
-::: algorithm alg:hadj-hom-groups (Hom giữa các nhóm abel hữu hạn)
+::: algorithm alg:hadj-hom-groups (Hom giữa các nhóm abel hữu hạn) {lean="none: chứng minh cần phần thứ hai của kết quả về Hom giữa các nhóm cyclic, mà Lean chưa có"}
 Đầu vào: các nhân tử bất biến $a_1 \mid \dots \mid a_s$ của $A$, với các phần tử sinh $u_i$, và $b_1 \mid \dots \mid b_t$ của $B$, với các phần tử sinh $w_j$. Đầu ra: các nhân tử bất biến của $\operatorname{Hom}(A, B)$, và một phần tử sinh của mỗi hạng tử cyclic của @eq:hadj-hom-groups.
 
 1. với mỗi cặp $(i, j)$: $g_{ij} \gets \gcd(a_i, b_j)$

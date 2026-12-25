@@ -12,12 +12,18 @@ Let $\omega \ge 0$ be a weight function on $[a, b]$ with $\int_a^b \omega > 0$, 
 The Gauss rule with $n$ nodes for the weight $\omega$ is the interpolatory rule (@prop:qdr-interpolatory) whose nodes $x_1, \dots, x_n$ are the zeros of $p_n$. **Gaussian quadrature** is integration with Gauss rules. For $\omega = 1$ on $[-1, 1]$, where $p_n$ is a multiple of the Legendre polynomial $P_n$, it is called Gauss-Legendre quadrature.
 :::
 
+::: lean def:qdr-gauss
+:::
+
 ::: theorem thm:qdr-gauss-exact (Exactness of Gauss rules)
 The Gauss rule with $n$ nodes is exact for every polynomial of degree at most $2n - 1$.
 :::
 
 ::: proof
 Let $\deg q \le 2n - 1$. Divide by $p_n$: $q = s \, p_n + r$ with $\deg s \le n - 1$ and $\deg r \le n - 1$. Then $\int \omega s p_n = \langle s, p_n \rangle = 0$, since $p_n$ is orthogonal to all polynomials of lower degree, and so $I(q) = I(r)$. At the nodes $p_n(x_j) = 0$, so $Q_n(q) = Q_n(r)$. The rule is interpolatory with $n$ nodes, so it is exact for $r$, and $Q_n(q) = Q_n(r) = I(r) = I(q)$.
+:::
+
+::: lean thm:qdr-gauss-exact
 :::
 
 No rule with $n$ nodes is exact for all polynomials of degree $2n$: apply it to $\prod_j (x - x_j)^{2}$, which @exr:qdr-no-degree-2n does. So Gauss rules have the highest possible degree.
@@ -30,13 +36,16 @@ The weights of a Gauss rule are positive, and $\sum_j w_j = \int_a^b \omega$.
 The polynomial $\ell_j^{2}$ has degree $2n - 2$, so the rule is exact for it: $\int \omega \ell_j^{2} = \sum_i w_i \ell_j(x_i)^{2} = w_j$. The left side is positive, since $\ell_j^{2} \ge 0$ and it is not zero on any interval. The sum is the rule applied to $f = 1$.
 :::
 
+::: lean prop:qdr-gauss-weights-positive
+:::
+
 So $\sum_j \lvert w_j \rvert = \int \omega$, and the rule never amplifies errors in the values of $f$, unlike the Newton-Cotes rules of @sec:qdr-interpolatory. For Gauss-Legendre with $n = 3$ the nodes are $0, \pm \sqrt{3/5}$ with the weights $\frac{8}{9}, \frac{5}{9}, \frac{5}{9}$. For $\int_{-1}^{1} e^{x}$ the rules with $n = 2$ and $3$ have the errors $7.7 \cdot 10^{-3}$ and $6.5 \cdot 10^{-5}$, compared with $1.2 \cdot 10^{-2}$ for Simpson's rule with three values.
 
 A second example: for $\omega(x) = (1 - x^{2})^{-1/2}$ on $[-1, 1]$ the orthogonal polynomials are the Chebyshev polynomials $T_n$ of @def:bap-chebyshev-t. The nodes are $\cos((2j - 1)\pi/(2n))$, and all the weights equal $\pi/n$. This Gauss-Chebyshev rule is the midpoint rule for $\int_0^\pi F(\theta) \, d\theta$ after the substitution $x = \cos \theta$.
 
 ## Error and convergence
 
-::: theorem thm:qdr-gauss-error (Error of Gauss rules)
+::: theorem thm:qdr-gauss-error (Error of Gauss rules) {lean="none: the proof needs Hermite interpolation and its error, which Mathlib does not have"}
 Let $f \in C^{2n}[a, b]$ and let $\ell(x) = \prod_{j = 1}^{n} (x - x_j)$. There is a $\xi \in [a, b]$ with
 $$ I(f) - Q_n(f) = \frac{f^{(2n)}(\xi)}{(2n)!} \int_a^b \omega(x) \, \ell(x)^{2} \, dx . $$ {#eq:qdr-gauss-error}
 :::
@@ -49,7 +58,7 @@ For Gauss-Legendre, $\int_{-1}^{1} \ell^{2} = \frac{2^{2n + 1} (n!)^{4}}{(2n + 1
 
 The error formula needs $2n$ derivatives. Positivity gives convergence with none.
 
-::: theorem thm:qdr-gauss-convergence (Convergence of Gauss rules)
+::: theorem thm:qdr-gauss-convergence (Convergence of Gauss rules) {lean="none: the proof needs the best uniform approximation by polynomials, which Mathlib does not have"}
 Let $[a, b]$ be bounded and $f$ continuous on it. Then
 $$ \lvert I(f) - Q_n(f) \rvert \le 2 \Bigl( \int_a^b \omega \Bigr) E_{2n - 1}(f) , $$ {#eq:qdr-gauss-convergence}
 where $E_{2n - 1}(f)$ is the error of the best uniform approximation by polynomials of degree at most $2n - 1$. So $Q_n(f) \to I(f)$ as $n \to \infty$.
@@ -102,7 +111,7 @@ return x, w
 
 The Go test checks the nodes for $n = 5$ against tables to $10^{-15}$. For general weights the three-term recurrence gives a cleaner method.
 
-::: proposition prop:qdr-golub-welsch (Golub-Welsch)
+::: proposition prop:qdr-golub-welsch (Golub-Welsch) {lean="none: Mathlib has no orthogonal polynomials for a general weight and no Gauss rules"}
 Let the monic orthogonal polynomials satisfy @eq:bap-three-term with the numbers $\alpha_k$ and $\beta_k > 0$, and let $J_n$ be the symmetric tridiagonal matrix with diagonal $\alpha_0, \dots, \alpha_{n - 1}$ and off-diagonal $\sqrt{\beta_1}, \dots, \sqrt{\beta_{n - 1}}$. Then the nodes of the Gauss rule with $n$ nodes are the eigenvalues of $J_n$. If $v^{(j)}$ is a unit eigenvector for $x_j$, the weight is $w_j = \bigl( \int \omega \bigr) (v^{(j)}_1)^{2}$.
 :::
 

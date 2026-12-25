@@ -1,7 +1,7 @@
 ---
 title: "Danh sách và tính chọn được"
 source: content/D3-graph-theory/07-list-coloring/01-lcol-lists.md
-source_hash: "2035e6dc"
+source_hash: "ae7f08da"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ Cho $k \ge 2$ và $m = \binom{2k-1}{k}$. Khi đó đồ thị hai phía đầy �
 Cho $S = \{1, \dots, 2k - 1\}$. Tập $S$ có đúng $m$ tập con kích thước $k$. Hãy gán $m$ tập con này làm danh sách cho $m$ đỉnh của phía $X$, mỗi đỉnh một tập con, và làm tương tự ở phía $Y$. Giả sử $c$ là một $L$-tô màu. Cho $A$ là tập các màu mà $c$ dùng trên $X$, và $B$ là tập các màu dùng trên $Y$.
 
 Giả sử $|A| \le k - 1$. Khi đó $S \setminus A$ có ít nhất $k$ phần tử, nên nó chứa một tập con kích thước $k$. Tập con này là danh sách của một đỉnh $x \in X$ nào đó, và khi đó $c(x) \notin A$, điều này không thể xảy ra. Vậy $|A| \ge k$, và tương tự $|B| \ge k$. Mỗi đỉnh của $X$ kề với mỗi đỉnh của $Y$, nên $A$ và $B$ là hai tập con rời nhau của $S$. Khi đó $|S| \ge |A| + |B| \ge 2k$, mâu thuẫn với $|S| = 2k - 1$.
+:::
+
+::: lean thm:lcol-bipartite-not-choosable
 :::
 
 Với $k = 2$, định lý cho $m = 3$, và các danh sách là các danh sách của @fig:lcol-opening. Các đồ thị $K_{m,m}$ đều có sắc số 2. Vậy hiệu $\operatorname{ch}(G) - \chi(G)$ có thể lớn tùy ý, ngay cả với các đồ thị hai phía.

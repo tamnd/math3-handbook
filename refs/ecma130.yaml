@@ -1,0 +1,11 @@
+key: ecma130
+type: report
+authors: [Ecma International]
+last_names: [Ecma International]
+title: Data interchange on read-only 120 mm optical data disks (CD-ROM)
+series: Standard ECMA-130, 2nd edition
+publisher: Ecma International
+year: 1996
+url: https://ecma-international.org/publications-and-standards/standards/ecma-130/
+open: true
+note: The physical and logical format of the CD-ROM. Annex C describes the two interleaved Reed-Solomon codes.

@@ -1,7 +1,7 @@
 ---
 title: "Nhân Dirichlet"
 source: content/N8-fourier-analysis/02-convergence-summability/02-fejr-dirichlet.md
-source_hash: "d29a7a60"
+source_hash: "10f25d0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,9 +11,12 @@ Với $N \ge 0$, **nhân Dirichlet** là đa thức lượng giác
 $$ D_N(t) = \sum_{n=-N}^{N} e^{int} = 1 + 2 \sum_{k=1}^{N} \cos kt . $$
 :::
 
+::: lean def:fejr-dirichlet-kernel
+:::
+
 Đó là nhân của @eq:baire-dirichlet-kernel trong N3, và Chương 1 đã viết $S_N f = D_N * f$.
 
-::: proposition prop:fejr-dirichlet-formula (Các tổng riêng dưới dạng một tích chập)
+::: proposition prop:fejr-dirichlet-formula (Các tổng riêng dưới dạng một tích chập) {lean="none: Mathlib has no Dirichlet kernel and no partial sums as a convolution"}
 Cho $f$ khả tích trên đường tròn và $N \ge 0$.
 
 1. $S_N f = D_N * f$, tức là $S_N f(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta - t) D_N(t) \, dt$ với mọi $\theta$.
@@ -87,7 +90,7 @@ Các hằng số Lebesgue $L_N$ với $N = 1, \dots, 100$ (các chấm) so với
 
 ## Vì sao nhân Dirichlet thất bại
 
-Mục 2.4 chỉ ra rằng ba tính chất buộc phải có hội tụ: trung bình bằng $1$, một chặn chung cho các trung bình của $|K_N|$, và khối lượng rời khỏi mỗi tập $\delta \le |t| \le \pi$. Nhân Dirichlet chỉ có tính chất thứ nhất.
+Mục 2.4 chỉ ra rằng ba tính chất buộc phải có hội tụ: trung bình bằng $1$, một cận chung cho các trung bình của $|K_N|$, và khối lượng rời khỏi mỗi tập $\delta \le |t| \le \pi$. Nhân Dirichlet chỉ có tính chất thứ nhất.
 
 ::: check chk:fejr-dirichlet
 1. Viết $D_1(t) = 1 + 2 \cos t$ và tìm các không điểm của nó trong $[-\pi, \pi]$. So chúng với các không điểm $\frac{2\pi j}{2N + 1}$ của dạng đóng.

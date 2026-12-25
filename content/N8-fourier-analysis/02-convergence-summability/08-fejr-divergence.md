@@ -8,7 +8,7 @@ We add blocks that are small in the sup norm but have large partial sums at $0$.
 $$ Q_n(\theta) = \sum_{k=1}^{n} \frac{\sin k\theta}{k} , $$
 the partial sum of the sawtooth of A2 Section 8.7.
 
-::: lemma lem:fejr-sine-sums (The sine sums are bounded)
+::: lemma lem:fejr-sine-sums (The sine sums are bounded) {lean="none: a bound on a trigonometric sum by a careful estimate; Mathlib has no such bound"}
 For every $n \ge 1$ and every real $\theta$, $|Q_n(\theta)| \le 1 + \pi$.
 :::
 
@@ -36,7 +36,7 @@ where the second form comes from $2 \sin m\theta \sin k\theta = \cos (m - k)\the
 $$ S_m B_{m,n}(0) = \sum_{k=1}^{n} \frac1k \ge \log (n + 1) , $$
 by the comparison of the sum with $\int_1^{n+1} \frac{dx}{x}$.
 
-::: theorem thm:fejr-divergent (Fejér's continuous function with a divergent series)
+::: theorem thm:fejr-divergent (Fejér's continuous function with a divergent series) {lean="none: Fejér's construction of a continuous function with a divergent Fourier series is not in Mathlib"}
 Let $n_q = 2^{q^3}$ and $m_q = 2 n_q$ for $q \ge 1$, and
 $$ f(\theta) = \sum_{q=1}^{\infty} \frac{1}{q^2} B_{m_q, n_q}(\theta) . $$
 Then $f$ is continuous on the circle, $f(0) = 0$, and $S_{m_q} f(0) \ge q \log 2$ for every $q$. So the Fourier series of $f$ diverges at $0$.

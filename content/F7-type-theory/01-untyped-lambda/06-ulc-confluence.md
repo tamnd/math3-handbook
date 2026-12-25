@@ -13,6 +13,9 @@ Let $\to$ be a [[relation|binary relation]] on a set, and let $\twoheadrightarro
 2. The relation $\to$ is **confluent** if $\twoheadrightarrow$ has the diamond property: if $M \twoheadrightarrow N_1$ and $M \twoheadrightarrow N_2$, then $N_1 \twoheadrightarrow P$ and $N_2 \twoheadrightarrow P$ for some $P$.
 :::
 
+::: lean def:ulc-confluent
+:::
+
 The simplest plan is to prove that $\to_\beta$ has the diamond property. This fails for a small reason: $(\lambda x.x)y \to_\beta y$, and $y$ has no step, so the two equal steps from $(\lambda x.x)y$ cannot be closed. The next plan is to allow zero steps, and to prove the diamond property for the relation "$M \to_\beta N$ or $M = N$". This fails too, for a better reason.
 
 ::: proposition prop:ulc-diamond-fails (At most one β-step does not have the diamond property)
@@ -21,6 +24,9 @@ The term $M = (\lambda x.x x)((\lambda y.y)z)$ has the steps $M \to_\beta (\lamb
 
 ::: proof
 The step at the root gives $(x x)[x := (\lambda y.y)z]$, and the step inside the argument gives $(\lambda x.x x)z$. The term $(\lambda x.x x)z$ has one redex, and its only one-step reduct is $z z$. The term $(\lambda y.y)z((\lambda y.y)z)$ has two redexes, and its one-step reducts are $z((\lambda y.y)z)$ and $(\lambda y.y)z z$. So the first term reaches itself, $z((\lambda y.y)z)$ and $(\lambda y.y)z z$ in at most one step, and the second term reaches itself and $z z$. The two sets have no common term.
+:::
+
+::: lean prop:ulc-diamond-fails
 :::
 
 @fig:ulc-diamond shows the problem. The step at the root made two copies of the redex $(\lambda y.y)z$, so the left side needs two steps to catch up with the one step on the right. A step can also delete a redex, as in $(\lambda x.y)\,\Omega \to_\beta y$, and then the other side needs zero steps.
@@ -41,6 +47,9 @@ Write $M \to^n N$ when $N$ is reached from $M$ in exactly $n$ steps. First we pr
 Now let $M \to^m N_1$ and $M \twoheadrightarrow N_2$, and induct on $m$. For $m = 0$ take $P = N_2$. For $m + 1$, let $M \to^m N' \to N_1$. The induction hypothesis gives $P'$ with $N' \twoheadrightarrow P'$ and $N_2 \twoheadrightarrow P'$. The first part, applied to $N' \to N_1$ and $N' \twoheadrightarrow P'$, gives $P$ with $P' \to P$ and $N_1 \twoheadrightarrow P$. So $N_2 \twoheadrightarrow P' \to P$.
 :::
 
+::: lean lem:ulc-tiling
+:::
+
 The tiling lemma also works with a second relation in place of $\to$. If $\to \subseteq \Rightarrow \subseteq \twoheadrightarrow$ for some relation $\Rightarrow$, then zero or more steps of $\Rightarrow$ are the same as zero or more steps of $\to$. So if $\Rightarrow$ has the diamond property, $\to$ is confluent. The plan is to find such a relation $\Rightarrow$ for β.
 
 ## Parallel reduction
@@ -56,6 +65,9 @@ The relation $M \Rightarrow N$ on terms is the least relation with these four ru
 4. If $M \Rightarrow M'$ and $N \Rightarrow N'$, then $(\lambda x.M) N \Rightarrow M'[x := N']$.
 :::
 
+::: lean def:ulc-parallel
+:::
+
 Rule 3 for $(\lambda x.M) N$ keeps the redex, and rule 4 contracts it. A term $N$ with $M \Rightarrow N$ is a parallel reduct of $M$. So the term $(\lambda x.x x)((\lambda y.y)z)$ has four parallel reducts: itself, $(\lambda y.y)z((\lambda y.y)z)$, $(\lambda x.x x)z$ and $z z$. The last one contracts both redexes in one parallel step, and this closes the gap of @prop:ulc-diamond-fails.
 
 ::: lemma lem:ulc-parallel (Parallel reduction)
@@ -67,7 +79,10 @@ Rule 3 for $(\lambda x.M) N$ keeps the redex, and rule 4 contracts it. A term $N
 ::: proof
 1. By induction on the size of $M$, with rules 1, 2 and 3.
 2. For the first claim, induct on the step $M \to_\beta N$. A step at the root is rule 4 with $M \Rightarrow M$ and $N \Rightarrow N$ from part 1. A step inside a term is rule 2 or 3, with part 1 for the part that does not change. For the second claim, induct on the rules of $\Rightarrow$. In rule 4, the induction hypothesis gives $M \twoheadrightarrow_\beta M'$ and $N \twoheadrightarrow_\beta N'$, so $(\lambda x.M) N \twoheadrightarrow_\beta (\lambda x.M') N' \to_\beta M'[x := N']$. The other rules are similar.
-3. By induction on the rules of $M \Rightarrow M'$, with the substitution lemma @thm:ulc-substitution-lemma in the case of rule 4. @exr:ulc-triangle-proof asks for the details.
+3. By induction on the rules of $M \Rightarrow M'$, with the substitution lemma (@thm:ulc-substitution-lemma) in the case of rule 4. @exr:ulc-triangle-proof asks for the details.
+:::
+
+::: lean lem:ulc-parallel
 :::
 
 So $\to_\beta \subseteq \Rightarrow \subseteq \twoheadrightarrow_\beta$, as the plan needs.
@@ -78,7 +93,10 @@ One parallel reduct of a term is special: the one that contracts all of its rede
 
 ::: definition def:ulc-development (Complete development)
 The **complete development** $M^*$ of a term $M$ is defined by recursion on $M$:
-$$ x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \qquad ((\lambda x.M) N)^* = M^*[x := N^*], \qquad (M N)^* = M^* N^* \text{ if } M \text{ is not a } \lambda\text{-abstraction}. $$
+$$ \begin{gathered} x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \\ ((\lambda x.M) N)^* = M^*[x := N^*], \\ (M N)^* = M^* N^* \text{ if } M \text{ is not a } \lambda\text{-abstraction}. \end{gathered} $$
+:::
+
+::: lean def:ulc-development
 :::
 
 By rule 4 and an induction on $M$, $M \Rightarrow M^*$. The function `Develop` of the package follows the four clauses on terms with indices, with the function `Beta` of @alg:ulc-subst for the third clause.
@@ -135,6 +153,9 @@ By induction on the size of $M$.
 4. If $M = (\lambda x.P) Q$, then $M^* = P^*[x := Q^*]$, and there are two cases. If the last rule is rule 3, then $N = (\lambda x.P') Q'$ with $P \Rightarrow P'$ and $Q \Rightarrow Q'$, and rule 4 with the induction hypothesis $P' \Rightarrow P^*$ and $Q' \Rightarrow Q^*$ gives $N \Rightarrow P^*[x := Q^*]$. If the last rule is rule 4, then $N = P'[x := Q']$ with $P \Rightarrow P'$ and $Q \Rightarrow Q'$, and part 3 of @lem:ulc-parallel with the same induction hypotheses gives $N \Rightarrow P^*[x := Q^*]$.
 :::
 
+::: lean thm:ulc-triangle
+:::
+
 @fig:ulc-triangle draws the triangle and shows it on one term with four parallel reducts.
 
 ::: figure fig:ulc-triangle {fig=f7-ulc-triangle width=1.0}
@@ -164,6 +185,9 @@ The relation $\to_\beta$ is confluent: if $M \twoheadrightarrow_\beta N_1$ and $
 If $M \Rightarrow N_1$ and $M \Rightarrow N_2$, then $N_1 \Rightarrow M^*$ and $N_2 \Rightarrow M^*$ by @thm:ulc-triangle, so $\Rightarrow$ has the diamond property. By @lem:ulc-parallel, $\to_\beta \subseteq \Rightarrow \subseteq \twoheadrightarrow_\beta$, so zero or more steps of $\Rightarrow$ are the same as zero or more steps of $\to_\beta$. By @lem:ulc-tiling, $\twoheadrightarrow_\beta$ has the diamond property.
 :::
 
+::: lean thm:ulc-church-rosser
+:::
+
 The theorem has consequences that the rest of the volume uses all the time.
 
 ::: proposition prop:ulc-unique-normal-form (Consequences of confluence)
@@ -178,6 +202,9 @@ The theorem has consequences that the rest of the volume uses all the time.
 3. If $N_1 =_\beta N_2$ are in normal form, part 1 gives a common reduct, and as in part 2, $N_1 = N_2$. The terms $\lambda x.\lambda y.x$ and $\lambda x.\lambda y.y$ are in normal form, and they are not α-equivalent.
 :::
 
+::: lean prop:ulc-unique-normal-form
+:::
+
 Part 3 is the consistency of the calculus: the equations $M =_\beta N$ do not prove every equation. Church and Rosser proved their theorem for this reason [@churchrosser1936].
 
 ## Confluence with η
@@ -190,6 +217,9 @@ If $M \to_\eta N_1$ and $M \to_\eta N_2$, then $N_1 = N_2$ or there is a $P$ wit
 
 ::: proof
 The first claim is @exr:ulc-eta. It says that the relation "$M \to_\eta N$ or $M = N$" has the diamond property. Zero or more steps of this relation are the same as zero or more steps of $\to_\eta$, so @lem:ulc-tiling gives the second claim.
+:::
+
+::: lean prop:ulc-eta-confluent
 :::
 
 The relation $\to_{\beta\eta}$ is confluent too. The proof shows that $\twoheadrightarrow_\beta$ and $\twoheadrightarrow_\eta$ commute, and then joins the two confluent relations; see Barendregt [@barendregt1984, Chapter 3]. So a term has at most one βη-normal form, and $M =_{\beta\eta} N$ if and only if $M \twoheadrightarrow_{\beta\eta} P$ and $N \twoheadrightarrow_{\beta\eta} P$ for some $P$.

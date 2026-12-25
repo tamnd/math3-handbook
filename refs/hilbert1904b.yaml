@@ -1,0 +1,12 @@
+key: hilbert1904b
+type: article
+authors: [David Hilbert]
+title: Über das Dirichletsche Prinzip
+journal: Mathematische Annalen
+volume: 59
+number: 1-2
+year: 1904
+pages: 161-186
+doi: 10.1007/BF01444753
+open: false
+note: In German. Reprint of a paper in the Göttingen Festschrift of 1901. Proves on a Riemann surface of finitely many sheets that a harmonic function with a given jump across a closed curve exists, as the limit of a minimizing sequence for the Dirichlet integral.

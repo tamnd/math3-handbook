@@ -1,0 +1,9 @@
+title: "Mở rộng nguyên, tính đi lên và tính đi xuống"
+budget: 31
+concepts: [integral-element, integral-extension, finite-algebra, integral-closure, integrally-closed-domain, lying-over, going-up, going-down, incomparability]
+figures: [a7-intx-opening, a7-intx-determinant-trick, a7-intx-quadratic, a7-intx-lying-over, a7-intx-going-up, a7-intx-going-down, a7-intx-gaussian, a7-intx-counterexample, a7-intx-trace, a7-intx-map]
+sources: [dedekind1871, noether1927, cohenseidenberg1946, swansonhuneke2006, atiyahmacdonald1969, eisenbud1995, matsumura1986, mathlib2026]
+source: content/A7-commutative-algebra/05-integral-extensions/chapter.yaml
+source_hash: "6d52a36a"
+translator: agent
+reviewed_by: ""

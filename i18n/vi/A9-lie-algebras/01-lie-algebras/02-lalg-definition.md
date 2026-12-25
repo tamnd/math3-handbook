@@ -1,7 +1,7 @@
 ---
 title: "Định nghĩa"
 source: content/A9-lie-algebras/01-lie-algebras/02-lalg-definition.md
-source_hash: "d2de4f99"
+source_hash: "5f0f39d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một **đại số Lie trên một trường** $k$ là một không gian vectơ
 
 1. $[x, x] = 0$;
 2. $[x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0$.
+:::
+
+::: lean def:lalg-lie-algebra
 :::
 
 Quy tắc 2 là đồng nhất thức Jacobi. Ta nói gọn là đại số Lie, và số chiều của nó hữu hạn trừ khi ta nói khác. Quy tắc 1 cho tính phản giao hoán: khai triển $[x + y, x + y] = 0$ để được $[y, x] = -[x, y]$. Nếu đặc số của $k$ khác $2$, điều ngược lại cũng đúng, vì $[x, x] = -[x, x]$ cho $[x, x] = 0$. Với tính phản giao hoán, đồng nhất thức Jacobi có dạng
@@ -31,6 +34,9 @@ $\mathbb{R}^3$ với tích có hướng là một đại số Lie thực, theo @
 Một đại số Lie $L$ là một **đại số Lie abel** nếu $[x, y] = 0$ với mọi $x, y \in L$.
 :::
 
+::: lean def:lalg-abelian
+:::
+
 Mọi đại số Lie có số chiều $1$ là abel, vì $[ax, bx] = ab[x, x] = 0$.
 
 ## Hằng số cấu trúc
@@ -39,9 +45,12 @@ Mọi đại số Lie có số chiều $1$ là abel, vì $[ax, bx] = ab[x, x] = 
 Cho $x_1, \dots, x_n$ là một cơ sở của một đại số Lie $L$. Các **hằng số cấu trúc** của $L$ trong cơ sở này là các vô hướng $c_{ij}^{k}$ với $[x_i, x_j] = \sum_{k=1}^{n} c_{ij}^{k} x_k$ khi $1 \le i, j \le n$.
 :::
 
+::: lean def:lalg-structure-constants
+:::
+
 Do tính song tuyến tính các hằng số này quyết định móc. Quy tắc 1 cho $c_{ii}^{k} = 0$ và $c_{ji}^{k} = -c_{ij}^{k}$, và quy tắc 2 là một hệ phương trình bậc $2$ theo chúng. Tích có hướng có $c_{12}^{3} = c_{23}^{1} = c_{31}^{2} = 1$, các số đối cho các cặp đổi chỗ, và $0$ cho phần còn lại.
 
-::: proposition prop:lalg-jacobi-basis (Đồng nhất thức Jacobi trên một cơ sở)
+::: proposition prop:lalg-jacobi-basis (Đồng nhất thức Jacobi trên một cơ sở) {lean="none: a check on structure constants in a chosen basis; Mathlib has no structure constants for Lie algebras"}
 Cho $L$ là một không gian vectơ với cơ sở $x_1, \dots, x_n$, và với một ánh xạ song tuyến tính $[\,\cdot\,, \cdot\,]$ sao cho $[x, x] = 0$ với mọi $x \in L$. Nếu đồng nhất thức Jacobi đúng với $x_i$, $x_j$, $x_k$ mỗi khi $i < j < k$, thì nó đúng với mọi $x, y, z \in L$, và $L$ là một đại số Lie. Nói riêng, nếu $n \le 2$ thì $L$ là một đại số Lie.
 :::
 
@@ -106,11 +115,14 @@ Cho $A$ là một đại số kết hợp trên $k$. Khi đó $A$ với móc $[a
 Móc là song tuyến tính, và $[a, a] = 0$. Đồng nhất thức Jacobi là phép khai triển của Mục 1.1, vốn chỉ dùng tính song tuyến tính và tính kết hợp. Cuối cùng, $[a, b] = 0$ có nghĩa là $ab = ba$.
 :::
 
+::: lean prop:lalg-associative
+:::
+
 Đại số Weyl $A_1(k)$ của @def:lmod-weyl-algebra cho một đại số Lie vô hạn chiều, với $[\partial, X] = 1$ theo @eq:lmod-weyl. Một không gian con đóng với $ab - ba$ cũng là một đại số Lie, ngay cả khi nó không đóng với $ab$, như các ma trận có vết $0$ cho thấy.
 
 ## Số chiều hai
 
-::: proposition prop:lalg-dim-two (Các đại số Lie có số chiều 2)
+::: proposition prop:lalg-dim-two (Các đại số Lie có số chiều 2) {lean="none: a classification up to isomorphism; Mathlib has no classification of Lie algebras of small dimension"}
 Cho $L$ là một đại số Lie có số chiều $2$ trên $k$. Hoặc $L$ là abel, hoặc $L$ có một cơ sở $x, y$ với $[x, y] = y$. Hai đại số Lie thuộc loại thứ hai thì [[lie-algebra-homomorphism>|đẳng cấu]], và không đại số nào trong chúng đẳng cấu với đại số abel.
 :::
 

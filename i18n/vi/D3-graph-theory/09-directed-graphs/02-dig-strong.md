@@ -1,7 +1,7 @@
 ---
 title: "Liên thông mạnh"
 source: content/D3-graph-theory/09-directed-graphs/02-dig-strong.md
-source_hash: "10320df1"
+source_hash: "c54b1938"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Năm 1972, R. Tarjan tìm ra các thành phần liên thông mạnh bằng một
 
 Số $\operatorname{low}(v)$ là chỉ số nhỏ nhất mà phép tìm kiếm có thể thấy từ các đỉnh bên dưới $v$ qua một cung tới một đỉnh trên ngăn xếp. Phép tìm kiếm tới các đỉnh của một thành phần liên thông mạnh $C$ lần đầu tại một trong số chúng, mà ta gọi là [gốc]{.idx} của $C$. Trong khi $\operatorname{visit}(r)$ chạy với gốc $r$, mọi đỉnh khác của $C$ đều tới được từ $r$ qua các đỉnh chưa được tới. Vậy mọi đỉnh của $C$ được tới bên trong $\operatorname{visit}(r)$, như một hậu duệ của $r$ trong cây tìm kiếm.
 
-::: proposition prop:dig-tarjan (Thuật toán Tarjan đúng)
+::: proposition prop:dig-tarjan (Thuật toán Tarjan đúng) {lean="none: a statement about Tarjan's algorithm, and Mathlib has no model of it"}
 Bước 3 xuất ra đúng các thành phần liên thông mạnh của $D$. Một đỉnh $v$ được lấy ra như đỉnh cuối cùng của một thành phần đúng khi $v$ là gốc của thành phần của nó, và các đỉnh được lấy ra cùng nó là các đỉnh khác của thành phần đó.
 :::
 
@@ -123,7 +123,7 @@ Một **định hướng mạnh** của một đồ thị $G$ là một định 
 ::: lean def:dig-strong-orientation
 :::
 
-::: theorem thm:dig-robbins (Định lý Robbins)
+::: theorem thm:dig-robbins (Định lý Robbins) {lean="none: the Digraph library of Mathlib has no walks and no strong connectivity"}
 Một đồ thị có ít nhất hai đỉnh có một định hướng mạnh khi và chỉ khi nó 2-liên thông cạnh.
 :::
 

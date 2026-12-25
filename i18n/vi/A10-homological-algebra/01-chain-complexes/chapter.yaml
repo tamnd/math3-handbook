@@ -1,0 +1,9 @@
+title: "Phức xích và đồng điều"
+budget: 30
+concepts: [cochain-complex, morphism-of-complexes, homotopy-of-complexes, homotopy-category-complexes, contractible-complex, acyclic-complex, quasi-isomorphism, shift-of-complex, truncation-of-complex, hom-complex, tensor-product-of-complexes, double-complex-commuting, total-complex]
+figures: [a10-chcx-derivative, a10-chcx-anatomy, a10-chcx-cover, a10-chcx-homotopy, a10-chcx-periodic, a10-chcx-shift, a10-chcx-truncation, a10-chcx-total, a10-chcx-staircase]
+sources: [weibel1994, gelfandmanin2003, kashiwaraschapira2006, noether1925, mayer1929, kelley1947, eilenbergsteenrod1952, cartaneilenberg1956, buchsbaum1955, grothendieck1957, weibel1999, maclane1963, walker2017, iyengarwalker2018, dumasheckenbachsaunderswelker2003, mathlib2026]
+source: content/A10-homological-algebra/01-chain-complexes/chapter.yaml
+source_hash: "17879831"
+translator: agent
+reviewed_by: ""

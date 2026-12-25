@@ -12,6 +12,9 @@ Let $M$ be a matching in a graph $G$. An [alternating path]{.idx} is a path (@de
 Let $M$ be a matching in a graph $G$. An **augmenting path** for $M$ is an alternating path with at least one edge whose two ends are free.
 :::
 
+::: lean def:augmenting-path
+:::
+
 The first and the last edge of an augmenting path are not in $M$, since their ends are free. So an augmenting path has $k$ edges of $M$ and $k + 1$ edges outside $M$, for some $k \ge 0$. A single edge whose ends are both free is an augmenting path with $k = 0$.
 
 In the left panel of @fig:augmenting-path the path $(x_4, y_1, x_1, y_2, x_3, y_4)$ is augmenting for the greedy matching. Its edges $x_4 y_1$, $x_1 y_2$ and $x_3 y_4$ are outside $M$, the edges $y_1 x_1$ and $y_2 x_3$ are in $M$, and its ends $x_4$ and $y_4$ are free. We remove the two edges of $M$ on the path and add the three others. The new set has four edges, and it is the matching of @fig:matching.
@@ -28,6 +31,9 @@ If $P$ is an augmenting path for a matching $M$, then $M \mathbin{\triangle} E(P
 
 ::: proof
 The switch removes the $k$ edges of $M$ on $P$ and adds the $k + 1$ other edges of $P$, so the size grows by one. An inner vertex of $P$ was covered by one edge of $P$ in $M$, and after the switch it is covered by the other edge of $P$ at it. The two ends of $P$ were free, and after the switch each is covered by one edge of $P$. A vertex outside $P$ keeps its edge of $M$, if it has one, and that edge does not touch $P$. So no vertex is an end of two edges of the new set.
+:::
+
+::: lean prop:match-switch
 :::
 
 ## Berge's theorem
@@ -63,6 +69,9 @@ Let $G$ be bipartite with the sides $X$ and $Y$. An alternating path from a free
 5. return $M$
 :::
 
+::: lean alg:bipartite-matching
+:::
+
 The function `Max` of `examples/D1/matching` does these steps. The function `try` searches from a vertex $u$ of $X$. A neighbour $v$ ends an augmenting path if it is free. Otherwise the search continues from the partner of $v$. When the search succeeds, the recursion switches the edges on the way back:
 
 ```go file=examples/D1/matching/matching.go region=augment
@@ -91,7 +100,7 @@ for u := 0; u < g.L; u++ {
 
 Each search looks at each edge at most once, so it takes time proportional to $n + m$ for $n$ vertices and $m$ edges. The whole algorithm takes time proportional to $n (n + m)$.
 
-::: theorem thm:match-bipartite-correct (The algorithm is correct)
+::: theorem thm:match-bipartite-correct (The algorithm is correct) {lean="none: needs the other direction of Berge's theorem and an invariant of the search in `matchBipartite`; the proof is long"}
 For a bipartite graph, @alg:bipartite-matching returns a maximum matching.
 :::
 
@@ -108,7 +117,7 @@ Hopcroft and Karp found in 1973 a faster method [@hopcroft1973]. Each round find
 When the algorithm stops, the last searches also give a proof that the matching is maximum. Let $Z$ be the set of vertices that an alternating path from some free vertex of $X$ reaches, the free vertices of $X$ included. Let
 $$ C = (X \setminus Z) \cup (Y \cap Z) , \qquad S = X \cap Z . $$
 
-::: proposition prop:match-cover-from-search (The search gives a cover and a Hall set)
+::: proposition prop:match-cover-from-search (The search gives a cover and a Hall set) {lean="none: needs the state of the last search of `matchBipartite`; the proof is long"}
 Let $M$ be a maximum matching of a bipartite graph. Then $C$ is a vertex cover with $\lvert C \rvert = \lvert M \rvert$. Also $N(S) = Y \cap Z$, and $\lvert S \rvert - \lvert N(S) \rvert$ is the number of free vertices of $X$.
 :::
 

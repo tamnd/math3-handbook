@@ -14,6 +14,9 @@ A **disjoint-set structure** keeps a family of disjoint sets. Each set has one o
 3. $\mathrm{Union}(x, y)$ replaces the sets of $x$ and $y$ by their union, if they are different, and gives the union a representative.
 :::
 
+::: lean def:dsu-disjoint-sets
+:::
+
 A disjoint-set structure is also called a union-find structure. Two elements $x$ and $y$ lie in one set exactly when $\mathrm{Find}(x) = \mathrm{Find}(y)$, as long as no union comes between the two finds. In this chapter, $n$ is the number of MakeSet operations and $m$ is the number of all operations, so $m \geq n$. The sets are the blocks of a partition of the $n$ elements, and the partition only becomes coarser.
 
 The problem has many uses:
@@ -42,7 +45,7 @@ l.members[a] = append(l.members[a], l.members[b]...)
 l.members[b] = nil
 ```
 
-::: proposition prop:dsu-lists (Lists with the smaller list relabelled)
+::: proposition prop:dsu-lists (Lists with the smaller list relabelled) {lean="none: this library has not stated the linked lists with the smaller list relabelled as a program with a count of its steps"}
 With linked lists and the rule that the shorter list is relabelled, a sequence of $m$ operations that contains $n$ MakeSet operations costs $O(m + n \log n)$ steps.
 :::
 

@@ -10,7 +10,7 @@ Let $H_n(x) = P\big( \sqrt n (\bar X_n - \mu) \le x \big)$ be the distribution f
 $$ \hat H_n(x) = P^*\big( \sqrt n (\bar X_n^* - \bar X_n) \le x \big) , $$
 a random function, since it depends on the data $X_1, \dots, X_n$. We show that the largest distance between the two functions tends to 0.
 
-::: theorem thm:boot-mean-consistent (The bootstrap of the mean is consistent)
+::: theorem thm:boot-mean-consistent (The bootstrap of the mean is consistent) {lean="none: Mathlib has no theorem of Berry and Esseen"}
 Let $X_1, X_2, \dots$ be i.i.d. with the mean $\mu$, the variance $\sigma^2 > 0$ and $\rho = E|X_1 - \mu|^3 < \infty$. Then, almost surely,
 $$ \sup_{x \in \mathbb{R}} \big| \hat H_n(x) - H_n(x) \big| \to 0 . $$
 :::
@@ -23,6 +23,9 @@ For $c > 0$, $\sup_u |\Phi(cu) - \Phi(u)| \le \dfrac{|c - 1|}{\min(1, c) \sqrt{2
 
 ::: proof
 Fix $u \ne 0$. By the mean value theorem, $\Phi(cu) - \Phi(u) = (c - 1) u \, \varphi(\xi)$ for some $\xi$ between $u$ and $cu$. With $k = \min(1, c)$ we have $|\xi| \ge k|u|$, so $\varphi(\xi) \le \varphi(ku)$. The function $y \mapsto |y| \varphi(y)$ has its largest value $\varphi(1) = \frac{1}{\sqrt{2\pi e}}$ at $y = \pm 1$. So $|u| \varphi(ku) = \frac1k |ku| \varphi(ku) \le \frac{1}{k\sqrt{2\pi e}}$.
+:::
+
+::: lean lem:boot-normal-scale
 :::
 
 ::: proof (Proof of the theorem)
@@ -59,6 +62,9 @@ So the bootstrap distribution function of $n(X_{(n)} - X_{(n)}^*)$ differs from 
 The resample misses the largest data value exactly when none of the $n$ independent indices $J_j$ points to it. Each index misses it with the probability $1 - \frac1n$, so $P^*(X_{(n)}^* < X_{(n)}) = (1 - \frac1n)^n$. Since $\ln(1 - u) \le -u$, we get $(1 - \frac1n)^n \le e^{-1}$, and @lem:clt-exp-limit with $c_n = -1$ gives the limit $e^{-1}$.
 
 For the true law, $n(\theta - X_{(n)}) > t$ exactly when all $X_i < \theta - \frac tn$. This has the probability $(1 - \frac{t}{n\theta})^n$, and @lem:clt-exp-limit with $c_n = -\frac t\theta$ gives the limit. At $t = 0$ the true distribution function is 0, while the bootstrap one is $P^*(X_{(n)}^* = X_{(n)}) \ge 1 - e^{-1}$.
+:::
+
+::: lean thm:boot-max-fails
 :::
 
 @fig:boot-max shows the jump at 0 for one sample.

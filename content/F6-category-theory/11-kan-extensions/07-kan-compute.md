@@ -16,6 +16,9 @@ Let $K \colon \mathcal{C} \to \mathcal{D}$ be a functor between finite categorie
 5. compose the morphisms as in $\mathcal{C}$, and return the category
 :::
 
+::: lean alg:kan-comma
+:::
+
 For $(d \downarrow K)$, the objects use $a \colon d \to K(c)$, and the test in line 4 is $K(h) \circ a_i = a_j$.
 
 The objects take $O(|\mathcal{C}_0| \, |\mathcal{D}_1|)$ steps, and the morphisms $O(n^2 \, |\mathcal{C}_1|)$ for $n$ objects of the comma category.
@@ -31,6 +34,9 @@ The function `Lan` applies @eq:kan-pointwise at each object $d$. It computes the
 4. for each morphism $g \colon d \to e$ of $\mathcal{D}$
 5. | set $L(g)[(c, a), x] = [(c, g \circ a), x]$
 6. let $\eta_c(x) = [(c, 1_{K(c)}), x]$, and return $(L, \eta)$
+:::
+
+::: lean alg:kan-lan
 :::
 
 ```go file=examples/F6/kan/kan.go region=lan
@@ -61,13 +67,16 @@ Line 5 is well defined: a morphism $h$ from $(c, a)$ to $(c', a')$ in $(K \downa
 5. let $\varepsilon_c(t) = t_{(c, 1_{K(c)})}$, and return $(R, \varepsilon)$
 :::
 
+::: lean alg:kan-ran
+:::
+
 The function `Nats` lists the natural transformations between two functors to finite sets by a search over all families of maps. With it, `IsLan` checks that $\beta \mapsto \beta K \circ \eta$ is a bijection, as in @eq:kan-left, for a given functor $S$. The function `IsRan` checks the dual map $\beta \mapsto \varepsilon \circ \beta K$. The search grows as $|S(d)|^{|L(d)|}$, so the tests use sets of at most $3$ elements.
 
 ## Induced G-sets
 
 For a subgroup $H$ of a group $G$ of permutations, the function `Induced` builds $G \times_H X$ of @eq:kan-induced. It numbers the pair $(g, x)$ as $g |X| + x$ and merges the classes with a union-find structure, as in @alg:lim-coeq.
 
-::: algorithm alg:kan-induced (Induced G-set)
+::: algorithm alg:kan-induced (Induced G-set) {lean="none: the output is the induced G-set of the theorem on induced G-sets, which has no Lean form yet"}
 1. make one class for each pair $(g, x)$ in $G \times X$
 2. for each $g \in G$, $h \in H$ and $x \in X$
 3. | merge the classes of $(g h, x)$ and $(g, h \cdot x)$

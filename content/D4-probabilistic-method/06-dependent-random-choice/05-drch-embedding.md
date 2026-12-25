@@ -4,7 +4,7 @@ title: Embedding bipartite graphs
 
 This section finds a copy of a sparse bipartite graph with the help of the set $U$ of @thm:drch-lemma. The map is greedy: one part of $H$ goes into $U$ in any way, and the other part goes into common neighborhoods, one vertex at a time.
 
-::: lemma lem:drch-embedding (Embedding into a rich set)
+::: lemma lem:drch-embedding (Embedding into a rich set) {lean="none: a greedy embedding of a bipartite graph; the proof is long"}
 Let $H$ be a [[bipartite-graph|bipartite graph]] with parts $A$ and $B$, where $\lvert A \rvert = a$ and $\lvert B \rvert = b$, and let $r \ge 1$. Suppose that each vertex of $B$ has at most $r$ neighbors. Let $G$ be a graph with a set $U$ of vertices such that $\lvert U \rvert \ge \max(a, r)$ and every $r$ vertices of $U$ have at least $a + b$ common neighbors. Then $G$ contains $H$.
 :::
 

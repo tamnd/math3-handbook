@@ -10,6 +10,9 @@ A map between two Riemann surfaces is holomorphic when it is holomorphic in char
 Let $X$ and $Y$ be Riemann surfaces. A continuous map $F \colon X \to Y$ is a **holomorphic map** if $\psi \circ F \circ \varphi^{-1}$ is holomorphic on $\varphi(U \cap F^{-1}(U'))$ for each chart $\varphi \colon U \to V$ of $X$ and each chart $\psi \colon U' \to V'$ of $Y$. A **biholomorphic map** is a bijective holomorphic map whose inverse is holomorphic. An automorphism of $X$ is a biholomorphic map of $X$ onto itself, and the automorphisms form a group $\operatorname{Aut}(X)$ under composition.
 :::
 
+::: lean def:rsurf-holomorphic-map
+:::
+
 As for functions, it is enough to check one atlas of $X$ and one of $Y$. A holomorphic function on $X$ is a holomorphic map to $\mathbb{C}$, and a composite of holomorphic maps is holomorphic. The charts of $X$ are biholomorphic maps onto open sets of $\mathbb{C}$. The quotient map $\pi \colon \mathbb{C} \to \mathbb{C}/\Lambda$ is holomorphic, and so is the map $E$ of @ex:rsurf-cylinder, which is biholomorphic.
 
 A holomorphic map $F$ that is constant on a nonempty open set of $X$ is constant. Indeed, let $q$ be the value, and let $A$ be the interior of $F^{-1}(q)$. If $x$ lies in the closure of $A$, then $F(x) = q$ by continuity. In charts at $x$ and at $q$, the function $\psi \circ F \circ \varphi^{-1}$ is constant on an open part of a disc, so on the whole disc by @thm:cif-identity. So $A$ is open and closed, and it is $X$ since $X$ is connected.
@@ -22,6 +25,9 @@ in these charts. Each point near $F(p)$, other than $F(p)$, has exactly $k$ prei
 
 ::: proof
 Take charts $\varphi$ centred at $p$ and $w$ centred at $F(p)$, and let $g = w \circ F \circ \varphi^{-1}$ near $0$. Then $g(0) = 0$, and $g$ is not constant near $0$ by the paragraph above. So $g$ has a zero of some order $k \ge 1$ at $0$. By @thm:argp-local-form, $g = h^k$ on a disc about $0$, with $h(0) = 0$ and $h'(0) \ne 0$. So $h$ is univalent on a smaller disc, with a holomorphic inverse by @thm:argp-inverse, and $z = h \circ \varphi$ is a chart centred at $p$. If $u = \varphi(x)$ and $z = h(u)$, then $w(F(x)) = g(u) = h(u)^k = z^k$, which is @eq:rsurf-normal-form. A point $w_0 \neq 0$ near $0$ has exactly the $k$ preimages $z$ with $z^k = w_0$, all near $0$. This count is the same for all charts, so $k$ is unique.
+:::
+
+::: lean thm:rsurf-local-normal-form
 :::
 
 @fig:rsurf-local-form shows the case $k = 3$.
@@ -42,6 +48,9 @@ A holomorphic map $F \colon X \to Y$ that is not constant is open.
 Let $W \subseteq X$ be open and $p \in W$. In the charts of @thm:rsurf-local-normal-form, with the disc $|z| < r$ inside $W$, the image of this disc is the disc $|w| < r^k$. So $F(W)$ contains a neighbourhood of $F(p)$.
 :::
 
+::: lean thm:rsurf-open-mapping
+:::
+
 ::: proposition prop:rsurf-onto (Maps from a compact surface)
 Let $X$ be compact, and let $F \colon X \to Y$ be holomorphic and not constant. Then $F$ is onto, and $Y$ is compact.
 :::
@@ -50,9 +59,12 @@ Let $X$ be compact, and let $F \colon X \to Y$ be holomorphic and not constant. 
 The image $F(X)$ is open by @thm:rsurf-open-mapping. It is compact, so it is closed in the Hausdorff space $Y$. It is not empty, and $Y$ is connected, so $F(X) = Y$, and $Y$ is compact as a continuous image of $X$.
 :::
 
+::: lean prop:rsurf-onto
+:::
+
 The proposition gives @thm:rsurf-compact-constant again, since $\mathbb{C}$ is not compact. It also shows that a nonconstant holomorphic map from $\mathbb{P}^1$ or a torus can only go to a compact surface.
 
-::: proposition prop:rsurf-meromorphic-maps (Meromorphic functions are maps to the sphere)
+::: proposition prop:rsurf-meromorphic-maps (Meromorphic functions are maps to the sphere) {lean="none: the statement is about maps to the Riemann sphere, which Mathlib does not make a complex manifold"}
 Let $X$ be a Riemann surface. Setting $F(p) = \infty$ at the poles of $f$ gives a bijection from the meromorphic functions $f$ on $X$ to the holomorphic maps $F \colon X \to \mathbb{P}^1$ that are not the constant $\infty$.
 :::
 
@@ -64,7 +76,7 @@ So a meromorphic function on a compact surface $X$ takes every value in $\mathbb
 
 ## Automorphisms
 
-::: theorem thm:rsurf-automorphisms (Automorphisms of the simplest surfaces)
+::: theorem thm:rsurf-automorphisms (Automorphisms of the simplest surfaces) {lean="none: part 1 needs the Riemann sphere as a complex manifold, which Mathlib does not have, and Mathlib does not describe all the automorphisms of the plane and of the disc"}
 1. The automorphisms of $\mathbb{P}^1$ are the [[mobius-transformation|Möbius maps]] $z \mapsto (az + b)/(cz + d)$ with $ad - bc \neq 0$.
 2. The automorphisms of $\mathbb{C}$ are the maps $z \mapsto az + b$ with $a \neq 0$.
 3. The automorphisms of $\mathbb{D}$ are the maps $e^{i \theta} (z - a)/(1 - \bar{a} z)$ with $a \in \mathbb{D}$ and $\theta \in \mathbb{R}$, and those of $H$ are the maps $(az + b)/(cz + d)$ with real $a, b, c, d$ and $ad - bc = 1$.

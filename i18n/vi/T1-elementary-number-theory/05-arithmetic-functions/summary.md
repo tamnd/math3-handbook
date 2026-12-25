@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-elementary-number-theory/05-arithmetic-functions/summary.md
-source_hash: "1a67e224"
+source_hash: "ee3cb6ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\tau(n)$ | số các ước dương của n | @sec:arf-functions |
-| $\sigma(n)$ | tổng các ước dương của n | @sec:arf-functions |
-| $\sigma_k(n)$ | tổng các lũy thừa bậc k của các ước dương của n | @sec:arf-functions |
-| $\omega(n)$ | số các ước nguyên tố phân biệt của n | @sec:arf-functions |
-| $\Omega(n)$ | số các thừa số nguyên tố của n, tính cả bội | @sec:arf-functions |
-| $\mu(n)$ | hàm Möbius, bằng 0 khi một số chính phương lớn hơn 1 chia hết n và bằng (-1)^k khi n là tích của k số nguyên tố phân biệt | @sec:arf-functions |
-| $\lambda(n)$ | hàm Liouville (-1)^Omega(n) | @sec:arf-functions |
-| $\Lambda(n)$ | hàm von Mangoldt, bằng log p khi n là một lũy thừa của số nguyên tố p và bằng 0 trong trường hợp còn lại | @sec:arf-functions |
-| $f * g$ | tích chập Dirichlet của hai hàm số học, tổng của f(d) g(n/d) trên các ước d của n | @sec:arf-convolution |
+| $\tau(n)$ | số các ước dương của $n$ | @sec:arf-functions |
+| $\sigma(n)$ | tổng các ước dương của $n$ | @sec:arf-functions |
+| $\sigma_k(n)$ | tổng các lũy thừa bậc $k$ của các ước dương của $n$ | @sec:arf-functions |
+| $\omega(n)$ | số các ước nguyên tố phân biệt của $n$ | @sec:arf-functions |
+| $\Omega(n)$ | số các thừa số nguyên tố của $n$, tính cả bội | @sec:arf-functions |
+| $\mu(n)$ | hàm Möbius, bằng 0 khi một số chính phương lớn hơn 1 chia hết $n$ và bằng $(-1)^k$ khi $n$ là tích của $k$ số nguyên tố phân biệt | @sec:arf-functions |
+| $\lambda(n)$ | hàm Liouville $(-1)^{\Omega(n)}$ | @sec:arf-functions |
+| $\Lambda(n)$ | hàm von Mangoldt, bằng $\log p$ khi $n$ là một lũy thừa của số nguyên tố $p$ và bằng 0 trong trường hợp còn lại | @sec:arf-functions |
+| $f * g$ | tích chập Dirichlet của hai hàm số học, tổng của $f(d) g(n/d)$ trên các ước $d$ của $n$ | @sec:arf-convolution |

@@ -64,7 +64,7 @@ Quy luật không bị phá vỡ. Nó bị che đi bởi các phép nhớ.
 
 Khi tất cả các số hạng đều dương, ta có thể bỏ đi một số số hạng và được một bất đẳng thức.
 
-::: proposition prop:bnt-lower (Một chặn dưới cho một lũy thừa)
+::: proposition prop:bnt-lower (Một cận dưới cho một lũy thừa)
 Với mọi số $x \ge 0$ và mọi số tự nhiên $n \ge 2$,
 $$ (1 + x)^n \ge 1 + nx + \frac{n(n - 1)}{2} x^2 \ge 1 + nx. $$
 :::

@@ -1,0 +1,12 @@
+key: kapitza1951
+type: article
+authors: [Pyotr L. Kapitza]
+title: Mayatnik s vibriruyushchim podvesom (A pendulum with a vibrating suspension)
+journal: Uspekhi Fizicheskikh Nauk
+volume: 44
+pages: 7-20
+year: 1951
+doi: 10.3367/UFNr.0044.195105b.0007
+url: https://ufn.ru/ufn51/ufn51_5/Russian/r515_b.pdf
+open: true
+note: In Russian; an English translation is in the Collected Papers, volume 2 (Pergamon, 1965). Splits the angle into a slow and a fast part, finds the mean potential energy, and shows the stable upright rod with a motor of a sewing machine. Says that the condition for stability was known from the Mathieu equation.

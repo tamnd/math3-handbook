@@ -100,6 +100,9 @@ theorem kmc_midpoint (a b c : ℝ) :
 ```
 :::
 
+::: lean exr:kmc-lean-midpoint
+:::
+
 ## Talk about it
 
 - The silhouette picks two clusters of penguins, the gap statistic five and the species say three. Which would you report to a biologist, and how would you explain the others?

@@ -1,7 +1,7 @@
 ---
 title: Không gian thương
 source: content/A2-advanced-linear-algebra/02-quotients/02-quo-quotient-space.md
-source_hash: "5057041c"
+source_hash: "8c65133b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Nếu $u + W = u' + W$ và $v + W = v' + W$, thì $(u + v) + W = (u' + v') + W$ 
 Theo @prop:quo-coset-equal, $u - u'$ và $v - v'$ thuộc $W$. Khi đó $(u + v) - (u' + v') = (u - u') + (v - v')$ thuộc $W$, vì $W$ đóng với phép cộng, và $cu - cu' = c(u - u')$ thuộc $W$, vì $W$ đóng với phép nhân với vô hướng. Lại theo @prop:quo-coset-equal, các lớp kề bằng nhau.
 :::
 
+::: lean prop:quo-well-defined
+:::
+
 @fig:quo-coset-sum minh họa chứng minh này cho một đường thẳng $W$ trong mặt phẳng. Hai cách chọn đại diện cho hai vectơ khác nhau $u + v$ và $u' + v'$, nhưng cả hai nằm trên cùng một đường song song.
 
 ::: figure fig:quo-coset-sum {fig=a2-quo-coset-sum width=0.8}
@@ -32,10 +35,16 @@ Cộng các lớp kề $u + W$ và $v + W$ của đường thẳng $W$ sinh bở
 Tập các lớp kề của $W$ trong $V$, với các phép toán @eq:quo-operations, là **không gian thương** $V/W$, đọc là “$V$ modulo $W$”.
 :::
 
+::: lean def:quo-quotient-space
+:::
+
 Tám quy tắc của không gian vectơ (@def:vector-space) đúng trong $V/W$ vì chúng đúng trong $V$: mỗi quy tắc cho lớp kề chính là quy tắc đó cho các đại diện. Phần tử không của $V/W$ là lớp kề $0 + W = W$, và phần tử đối của $v + W$ là $-v + W$. Lưu ý rằng $v + W$ là phần tử không của $V/W$ khi và chỉ khi $v$ thuộc $W$.
 
 ::: definition def:quo-quotient-map (Ánh xạ thương)
 **Ánh xạ thương** $q \colon V \to V/W$ biến $v$ thành $v + W$.
+:::
+
+::: lean def:quo-quotient-map
 :::
 
 Theo @eq:quo-operations, $q(u + v) = q(u) + q(v)$ và $q(cv) = c\,q(v)$, nên $q$ là tuyến tính. Nó là toàn ánh, vì mỗi lớp kề $v + W$ là $q(v)$, và hạt nhân của nó là $W$. Nó là ánh xạ thương của F1 (@def:quotient-set) cho quan hệ $u - v \in W$, giờ là một ánh xạ tuyến tính.
@@ -80,7 +89,7 @@ for i, col := range w.Pivots {
 }
 ```
 
-::: proposition prop:quo-normal-form (Dạng chuẩn)
+::: proposition prop:quo-normal-form (Dạng chuẩn) {lean="none: dạng chuẩn dùng các cột trụ của một cơ sở của W ở dạng bậc thang rút gọn, mà Mathlib không có"}
 Dạng chuẩn của $v$ thuộc $v + W$ và bằng không ở mỗi cột trụ. Hai vectơ $u$ và $v$ nằm trong cùng một lớp kề khi và chỉ khi dạng chuẩn của chúng bằng nhau.
 :::
 

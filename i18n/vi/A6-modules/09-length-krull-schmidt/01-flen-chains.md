@@ -1,7 +1,7 @@
 ---
 title: Điều kiện dây chuyền cho môđun
 source: content/A6-modules/09-length-krull-schmidt/01-flen-chains.md
-source_hash: "790143de"
+source_hash: "8fbfb544"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ N_1 \supseteq N_2 \supseteq N_3 \supseteq \cdots $$
 đều dừng: có một $n$ với $N_m = N_n$ với mọi $m \geq n$.
 :::
 
+::: lean def:flen-artinian-module
+:::
+
 Cũng như với các dây chuyền tăng, $M$ là Artin đúng khi mỗi tập khác rỗng $S$ các môđun con có một phần tử tối tiểu. Nếu $S$ không có phần tử tối tiểu, chọn $N_1 \in S$, rồi $N_2 \in S$ với $N_2 \subsetneq N_1$, và cứ thế. Ta được một dây chuyền không dừng. Nếu mỗi tập khác rỗng $S$ có một phần tử tối tiểu, thì tập các $N_i$ của một dây chuyền có một phần tử tối tiểu $N_n$, và dây chuyền dừng tại $N_n$.
 
 ## Bốn ví dụ
@@ -29,7 +32,7 @@ $$ \mathbb{Z} \supset 2\mathbb{Z} \supset 4\mathbb{Z} \supset 8\mathbb{Z} \supse
 không dừng.
 4. Nhóm Prüfer $\mathbb{Z}(p^\infty)$ của @def:injf-prufer-group thì ngược lại.
 
-::: proposition prop:flen-prufer (Nhóm Prüfer)
+::: proposition prop:flen-prufer (Nhóm Prüfer) {lean="none: chứng minh cần dãy các nhóm con của nhóm Prüfer, mà Lean chưa có"}
 Cho $p$ là một số nguyên tố. $\mathbb{Z}$-môđun $\mathbb{Z}(p^\infty)$ là Artin và không là Noether.
 :::
 
@@ -55,6 +58,9 @@ Cho $N$, $A$ và $B$ là các môđun con của $M$ với $A \subseteq B$. Nếu
 Cho $b \in B$. Vì $b \in B + N = A + N$, ta có $b = a + n$ với $a \in A$ và $n \in N$. Khi đó $n = b - a$ thuộc $B$, vì $A \subseteq B$, nên $n \in B \cap N = A \cap N$. Vậy $b = a + n \in A$.
 :::
 
+::: lean lem:flen-modular
+:::
+
 ::: proposition prop:flen-extension (Môđun con, thương và mở rộng)
 Cho $N$ là một môđun con của $M$. Khi đó $M$ là Artin đúng khi $N$ và $M/N$ là Artin. Điều tương tự đúng cho tính Noether.
 :::
@@ -65,6 +71,9 @@ Một dây chuyền trong $N$ là một dây chuyền trong $M$. Một dây chuy
 Bây giờ cho $N$ và $M/N$ là Artin, và cho $L_1 \supseteq L_2 \supseteq \cdots$ là một dây chuyền trong $M$. Các dây chuyền $L_i \cap N$ trong $N$ và $(L_i + N)/N$ trong $M/N$ dừng, nên có một $n$ với $L_m \cap N = L_n \cap N$ và $L_m + N = L_n + N$ với mọi $m \geq n$. Theo @lem:flen-modular với $A = L_m$ và $B = L_n$, ta có $L_m = L_n$. Với tính Noether, dùng các dây chuyền tăng và $A = L_n$, $B = L_m$.
 :::
 
+::: lean prop:flen-extension
+:::
+
 Vì $(M \oplus M')/M \cong M'$, tổng trực tiếp của hai môđun Artin là Artin. Theo quy nạp, $M^n$ cũng vậy với một $M$ Artin.
 
 ::: corollary cor:flen-finitely-generated (Môđun hữu hạn sinh)
@@ -73,6 +82,9 @@ Cho $R$ là Artin như một môđun trái trên chính nó. Khi đó mỗi $R$-
 
 ::: proof
 Nếu $M$ được sinh bởi $m_1, \dots, m_n$, thì $(r_1, \dots, r_n) \mapsto \sum r_i m_i$ biến $R^n$ lên $M$. Vậy $M$ là một thương của $R^n$, môđun này là Artin theo @prop:flen-extension.
+:::
+
+::: lean cor:flen-finitely-generated
 :::
 
 Giả thiết hữu hạn sinh là cần thiết. Một trường $k$ là một vành Artin, nhưng $k$-môđun $k^{(\mathbb{N})}$ gồm các dãy hữu hạn không là Artin. Các không gian con $W_k$ gồm các dãy bằng $0$ ở $k$ vị trí đầu tiên giảm xuống mãi mãi.

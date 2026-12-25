@@ -38,6 +38,9 @@ $$ \mathbb{E}[\varphi(X)] \ge \varphi(m) + c \, (\mathbb{E}[X] - m) = \varphi(m)
 For a concave $\varphi$, apply this to the convex function $-\varphi$.
 :::
 
+::: lean thm:jensen
+:::
+
 @fig:exp-jensen shows the proof. The supporting line at the mean lies below the graph. The mean of $\varphi(X)$ is at least the mean of the line, and the mean of the line is the value of the line at $\mathbb{E}[X]$, which is $\varphi(\mathbb{E}[X])$.
 
 ::: figure fig:exp-jensen {fig=p1-jensen width=0.85}

@@ -1,7 +1,7 @@
 ---
 title: "Tính thỏa được"
 source: content/D12-algorithms/12-cook-levin/01-ckl-sat.md
-source_hash: "6b48904e"
+source_hash: "3563976e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một biến Boole nhận giá trị đúng hoặc sai. Một literal là một 
 
 ::: definition def:ckl-cnf-sat (CNF-SAT)
 **Bài toán CNF-SAT** là bài toán quyết định: cho một công thức $\varphi$ ở dạng chuẩn hội, có một phép gán nào thỏa mãn $\varphi$ không? Một công thức có một phép gán như vậy là thỏa được.
+:::
+
+::: lean def:ckl-cnf-sat
 :::
 
 Kích thước của $\varphi$ là số literal của nó, đếm trong mọi mệnh đề tuyển. Nó sai khác số bit của mã không quá một thừa số $O(\log n)$, với $n$ là số biến. Mệnh đề tuyển rỗng không có literal nào để làm đúng, nên không phép gán nào thỏa mãn nó. Công thức rỗng không có mệnh đề tuyển nào, và mọi phép gán đều thỏa mãn nó.
@@ -26,7 +29,7 @@ Phép gán $x_1 = x_2 = 1$, $x_3 = 0$ thỏa mãn nó: $x_1$ đúng trong $C_1$,
 
 Mọi hàm Boole của $n$ biến đều có một công thức CNF: lấy một mệnh đề tuyển cho mỗi phép gán mà tại đó hàm sai, với các literal mà phép gán này làm sai. Công thức này có thể có $2^n$ mệnh đề tuyển. Dù vậy, các công thức nhỏ vẫn diễn đạt được nhiều điều kiện, và đó là lý do tính thỏa được là một bài toán đầu tiên hữu ích.
 
-::: proposition prop:ckl-sat-in-np (CNF-SAT thuộc NP)
+::: proposition prop:ckl-sat-in-np (CNF-SAT thuộc NP) {lean="none: chứng minh cần một bộ kiểm chứng cho các công thức CNF dưới dạng một máy với nhiều ngăn xếp, và chứng minh này dài"}
 CNF-SAT thuộc NP.
 :::
 

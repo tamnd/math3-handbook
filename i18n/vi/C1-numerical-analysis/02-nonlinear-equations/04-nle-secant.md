@@ -1,7 +1,7 @@
 ---
 title: Phương pháp cát tuyến
 source: content/C1-numerical-analysis/02-nonlinear-equations/04-nle-secant.md
-source_hash: "32b23528"
+source_hash: "56abb1ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phương pháp Newton cần $f'$. Nhiều khi $f'$ không có công thức, ho�
 Từ hai điểm xuất phát $x_0 \ne x_1$, **phương pháp cát tuyến** lấy
 $$ x_{n + 1} = x_n - f(x_n) \frac{x_n - x_{n - 1}}{f(x_n) - f(x_{n - 1})} \qquad (n \ge 1) , $$ {#eq:nle-secant}
 không điểm của đường thẳng qua $(x_{n - 1}, f(x_{n - 1}))$ và $(x_n, f(x_n))$, miễn là $f(x_n) \ne f(x_{n - 1})$.
+:::
+
+::: lean def:nle-secant
 :::
 
 ```go file=examples/C1/roots/newton.go region=secant
@@ -42,7 +45,7 @@ Sau đó $x_6$ có sai số $1.1 \cdot 10^{-12}$ và $x_7 = p$. Các thương ti
 
 ## Bậc của phương pháp cát tuyến
 
-::: theorem thm:nle-secant-order (Phương pháp cát tuyến có bậc φ)
+::: theorem thm:nle-secant-order (Phương pháp cát tuyến có bậc φ) {lean="none: chứng minh cần công thức sai số của nội suy tuyến tính ở mỗi bước và một phép quy nạp với các số Fibonacci, và nó dài"}
 Cho $f$ khả vi liên tục hai lần trên $I = [p - r, p + r]$ với $f(p) = 0$, $\lvert f' \rvert \ge m > 0$ và $\lvert f'' \rvert \le M$ trên $I$, và đặt $K = M/(2m)$.
 
 1. Nếu $x_{n - 1} \ne x_n$ nằm trong $I$ thì $e_{n + 1} = \dfrac{f''(\xi_n)}{2 f'(\eta_n)} e_n e_{n - 1}$ với một số $\xi_n, \eta_n \in I$ nào đó.

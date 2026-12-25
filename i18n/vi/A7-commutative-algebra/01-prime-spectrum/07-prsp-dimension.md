@@ -1,7 +1,7 @@
 ---
 title: "Chiều Krull"
 source: content/A7-commutative-algebra/01-prime-spectrum/07-prsp-dimension.md
-source_hash: "abee67de"
+source_hash: "a3f43387"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,14 +12,23 @@ Một điểm nằm trên một đường cong, và một đường cong nằm t
 Một **xích iđêan nguyên tố** có độ dài $n$ trong một vành $A$ là một dãy $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_n$ gồm các iđêan nguyên tố của $A$.
 :::
 
+::: lean def:prsp-chain
+:::
+
 Độ dài đếm các bao hàm thực sự, không đếm các iđêan nguyên tố. Một iđêan nguyên tố đơn lẻ là một xích có độ dài $0$.
 
 ::: definition def:prsp-krull-dimension (Chiều Krull)
 Ta gọi **chiều Krull** $\dim A$ của một vành khác không $A$ là cận trên đúng của độ dài các xích iđêan nguyên tố của $A$. Nó là một số $0, 1, 2, \dots$ hoặc $\infty$. Với vành không, ta đặt $\dim 0 = -\infty$.
 :::
 
+::: lean def:prsp-krull-dimension
+:::
+
 ::: definition def:prsp-height (Độ cao của một iđêan nguyên tố)
 Ta gọi **độ cao của iđêan nguyên tố** $\mathfrak{p}$ của $A$ là cận trên đúng $\operatorname{ht}(\mathfrak{p})$ của độ dài các xích iđêan nguyên tố $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_n = \mathfrak{p}$ kết thúc tại $\mathfrak{p}$.
+:::
+
+::: lean def:prsp-height
 :::
 
 Vành không không có xích nào, và cận trên đúng của tập rỗng là $-\infty$. Độ cao của $\mathfrak{p}$ nhìn xuống từ $\mathfrak{p}$, và các iđêan nguyên tố tối tiểu là các iđêan nguyên tố có độ cao $0$. Chương 2 cho thấy $\operatorname{ht}(\mathfrak{p})$ là số chiều của một vành chỉ nhìn thấy các iđêan nguyên tố nằm trong $\mathfrak{p}$, đó là địa phương hóa tại $\mathfrak{p}$.
@@ -39,7 +48,10 @@ $\dim\mathbb{Z}[x] = 2$.
 ::: proof
 Xích $(0) \subsetneq (2) \subsetneq (2, x)$ có độ dài $2$. Ở đây $(2)$ là nguyên tố vì $\mathbb{Z}[x]/(2) \cong \mathbb{F}_2[x]$ là một miền nguyên, và $(2, x)$ là tối đại vì $\mathbb{Z}[x]/(2, x) \cong \mathbb{F}_2$. Các bao hàm là thực sự, vì $x \notin (2)$ và $2 \neq 0$. Vậy $\dim\mathbb{Z}[x] \ge 2$.
 
-Với chặn theo chiều ngược lại, ta dùng hai sự kiện mà @exr:prsp-dim-zx chứng minh. Thứ nhất, một iđêan nguyên tố khác không $P$ với $P \cap \mathbb{Z} = 0$ có dạng $(f)$ với một $f$ bất khả quy có bậc dương. Thứ hai, mọi iđêan nguyên tố lớn thực sự hơn một $(f)$ như vậy đều chứa một số nguyên tố. Cho $P_0 \subsetneq \dots \subsetneq P_n$ là một xích. Các iđêan $P_i \cap \mathbb{Z}$ là các iđêan nguyên tố của $\mathbb{Z}$ tăng theo $i$, nên vài iđêan đầu bằng $0$ và các iđêan còn lại là cùng một iđêan $(p)$. Theo sự kiện thứ hai, có nhiều nhất hai iđêan nguyên tố của xích giao $\mathbb{Z}$ theo $0$, cụ thể là $(0)$ và một $(f)$. Các iđêan nguyên tố với $P_i \cap \mathbb{Z} = (p)$ nằm trong $V(p) \cong \operatorname{Spec}\mathbb{F}_p[x]$, có số chiều $1$, nên có nhiều nhất hai iđêan như vậy. Nếu có hai, iđêan nhỏ hơn là $(p)$, điểm tổng quát của thớ. Vậy một xích có độ dài $3$ sẽ là $(0) \subsetneq (f) \subsetneq (p) \subsetneq P_3$. Khi đó $p$ chia hết $f$, điều không thể xảy ra với một $f$ bất khả quy có bậc dương. Vậy $n \le 2$.
+Với cận theo chiều ngược lại, ta dùng hai sự kiện mà @exr:prsp-dim-zx chứng minh. Thứ nhất, một iđêan nguyên tố khác không $P$ với $P \cap \mathbb{Z} = 0$ có dạng $(f)$ với một $f$ bất khả quy có bậc dương. Thứ hai, mọi iđêan nguyên tố lớn thực sự hơn một $(f)$ như vậy đều chứa một số nguyên tố. Cho $P_0 \subsetneq \dots \subsetneq P_n$ là một xích. Các iđêan $P_i \cap \mathbb{Z}$ là các iđêan nguyên tố của $\mathbb{Z}$ tăng theo $i$, nên vài iđêan đầu bằng $0$ và các iđêan còn lại là cùng một iđêan $(p)$. Theo sự kiện thứ hai, có nhiều nhất hai iđêan nguyên tố của xích giao $\mathbb{Z}$ theo $0$, cụ thể là $(0)$ và một $(f)$. Các iđêan nguyên tố với $P_i \cap \mathbb{Z} = (p)$ nằm trong $V(p) \cong \operatorname{Spec}\mathbb{F}_p[x]$, có số chiều $1$, nên có nhiều nhất hai iđêan như vậy. Nếu có hai, iđêan nhỏ hơn là $(p)$, điểm tổng quát của thớ. Vậy một xích có độ dài $3$ sẽ là $(0) \subsetneq (f) \subsetneq (p) \subsetneq P_3$. Khi đó $p$ chia hết $f$, điều không thể xảy ra với một $f$ bất khả quy có bậc dương. Vậy $n \le 2$.
+:::
+
+::: lean prop:prsp-dim-zx
 :::
 
 Cùng phép đếm đó cho thấy ba loại điểm là gì. Các điểm đóng $(p, f)$ có độ cao $2$, các iđêan nguyên tố $(p)$ và $(f)$ có độ cao $1$, và $(0)$ có độ cao $0$. @fig:prsp-chain cho thấy xích trong chứng minh như một mặt, một đường cong và một điểm.
@@ -57,7 +69,10 @@ $$ \operatorname{ht}(\mathfrak{p}) + \dim A/\mathfrak{p} \le \dim A . $$ {#eq:pr
 Lấy một xích $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_r = \mathfrak{p}$ trong $A$ và một xích $\mathfrak{q}_0 \subsetneq \dots \subsetneq \mathfrak{q}_s$ trong $A/\mathfrak{p}$. Theo định lý tương ứng, các $\mathfrak{q}_i$ là $\mathfrak{p}'_i/\mathfrak{p}$ với các iđêan nguyên tố $\mathfrak{p} \subseteq \mathfrak{p}'_0 \subsetneq \dots \subsetneq \mathfrak{p}'_s$ của $A$. Khi đó $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_r \subseteq \mathfrak{p}'_0 \subsetneq \dots \subsetneq \mathfrak{p}'_s$, và bỏ $\mathfrak{p}'_0$ nếu nó bằng $\mathfrak{p}$ thì còn lại một xích có độ dài ít nhất $r + s$. Vậy $r + s \le \dim A$, và lấy cận trên đúng theo cả hai xích ta được @eq:prsp-height-dim.
 :::
 
-Bất đẳng thức có thể chặt. Cho $A = k[x] \times k$. Theo @eq:prsp-spec-product, $\operatorname{Spec} A$ là một đường thẳng cùng với một điểm nữa, iđêan nguyên tố $\mathfrak{p} = k[x] \times 0$. Khi đó $\dim A = 1$, trong khi $\operatorname{ht}(\mathfrak{p}) = 0$ và $\dim A/\mathfrak{p} = \dim k = 0$. Với các miền nguyên kiểu hữu hạn trên một trường, Chương 6 cho thấy đẳng thức xảy ra.
+::: lean prop:prsp-height-dim
+:::
+
+Bất đẳng thức có thể ngặt. Cho $A = k[x] \times k$. Theo @eq:prsp-spec-product, $\operatorname{Spec} A$ là một đường thẳng cùng với một điểm nữa, iđêan nguyên tố $\mathfrak{p} = k[x] \times 0$. Khi đó $\dim A = 1$, trong khi $\operatorname{ht}(\mathfrak{p}) = 0$ và $\dim A/\mathfrak{p} = \dim k = 0$. Với các miền nguyên kiểu hữu hạn trên một trường, Chương 6 cho thấy đẳng thức xảy ra.
 
 ## Vành đa thức
 

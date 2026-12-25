@@ -13,6 +13,9 @@ A **preadditive category** is a category $\mathcal{C}$ together with the structu
 $$ h \circ (f + g) = h \circ f + h \circ g , \qquad (f + g) \circ k = f \circ k + g \circ k . $$
 :::
 
+::: lean def:abc-preadditive
+:::
+
 Bilinearity gives $h \circ 0 = 0$ and $0 \circ k = 0$, and $h \circ (-f) = -(h \circ f)$. Three instances follow.
 
 1. The categories $\mathsf{Ab}$, $\mathsf{Mod}_R$ and $\mathsf{Vect}_K$ are preadditive, with the pointwise sum of homomorphisms. For a commutative ring $R$, each $\operatorname{Hom}(M, N)$ is even an $R$-module (@prop:modh-hom-module).
@@ -46,12 +49,18 @@ So $A \oplus B$ is a product. The axioms of a preadditive category and of a bipr
 For part 2, the four equations $p_k i_j$ hold by the choice of $i_1$ and $i_2$. Put $e = i_1 p_1 + i_2 p_2$. Then $p_1 e = p_1 i_1 p_1 + p_1 i_2 p_2 = p_1$, and $p_2 e = p_2$ in the same way. The identity $1_P$ also satisfies $p_1 1_P = p_1$ and $p_2 1_P = p_2$. By the uniqueness in the universal property of the product, $e = 1_P$. The dual argument proves the statement for a coproduct.
 :::
 
+::: lean thm:abc-biproduct
+:::
+
 So in a preadditive category, a finite product and a finite coproduct of the same objects are the same object. In $\mathsf{Ab}$ the product $A \times B$ and the direct sum $A \oplus B$ agree, as A3 shows. In $\mathsf{Grp}$ the product $G \times H$ and the free product $G \ast H$ differ, and @exr:abc-grp-not-additive shows that $\mathsf{Grp}$ has no preadditive structure. @exr:abc-prove-biproduct writes out the coproduct half of part 1 without duality.
 
 ## Additive categories and additive functors
 
 ::: definition def:abc-additive (Additive category and additive functor)
 An **additive category** is a preadditive category that has a zero object and a biproduct of each two objects. A functor $F \colon \mathcal{C} \to \mathcal{D}$ between preadditive categories is an **additive functor** if $F(f + g) = F(f) + F(g)$ for all morphisms $f, g \colon X \to Y$ of $\mathcal{C}$.
+:::
+
+::: lean def:abc-additive
 :::
 
 An additive category has a biproduct of each finite family of objects, by induction on the number of objects. An additive functor keeps the five equations of a biproduct, since they use only composites, sums, zeros and identities. So it sends each biproduct to a biproduct. It also sends zero morphisms to zero morphisms, since $F(0) = F(0 + 0) = F(0) + F(0)$. Three instances of additive categories follow.
@@ -85,6 +94,9 @@ so $f \mapsto (f_{ij})$ is a bijection from $\operatorname{Hom}(A, B)$ to the $m
 ::: proof
 Insert $1_B = \sum_i i_i p_i$ and $1_A = \sum_j i_j p_j$ on both sides of $f$. Bilinearity gives $f = \sum_{i, j} i_i (p_i f i_j) p_j$, which is the displayed formula. So the entries determine $f$. Conversely, for any matrix $(h_{ij})$ the morphism $h = \sum_{i, j} i_i h_{ij} p_j$ has $p_k h i_l = h_{kl}$, since $p_k i_i = 0$ for $i \ne k$ and $p_j i_l = 0$ for $j \ne l$. So the map is a bijection. The sum is entrywise by bilinearity. For the composite,
 $$ (g f)_{kj} = p_k g f i_j = p_k g \Big( \sum_i i_i p_i \Big) f i_j = \sum_i g_{ki} f_{ij} . $$
+:::
+
+::: lean prop:abc-matrices
 :::
 
 In $\mathsf{Ab}$ with $A_j = B_i = \mathbb{Z}$, each $f_{ij}$ is multiplication by an integer, and @prop:abc-matrices gives the integer matrix of $f$ (@prop:modh-free-matrices). The biproduct maps themselves are matrices: $i_1 = \left(\begin{smallmatrix} 1 \\ 0 \end{smallmatrix}\right)$ and $p_1 = \left(\begin{smallmatrix} 1 & 0 \end{smallmatrix}\right)$. For a ring $R$ and a module $M$, the endomorphisms of $M^n$ are the $n \times n$ matrices over the ring $\operatorname{End}(M)$. For $M = R$ this ring is $R^{\mathrm{op}}$ when maps act on the left, and the matrices of A4 come back.

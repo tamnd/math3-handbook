@@ -1,7 +1,7 @@
 ---
 title: "ADMM"
 source: content/C4-optimization/10-proximal-methods/06-prox-admm.md
-source_hash: "b2cca48a"
+source_hash: "0355377e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Vectơ $u_k$ là tổng tích lũy của các phần dư: $u_k = u_0 + \sum_{j=1
 
 Phương pháp cần hai con số để dừng. Phần dư gốc $r_k = Ax_k + Bz_k - c$ đo ràng buộc. Phần dư đối ngẫu $s_k = \rho A^{\mathsf T} B (z_k - z_{k-1})$ đo điều kiện tối ưu theo $x$: do tính cực tiểu của $x_{k+1}$, vectơ $-A^{\mathsf T} y_{k+1} + s_{k+1}$ là một dưới gradient của $f$ tại $x_{k+1}$, và tại một nghiệm nó sẽ là $-A^{\mathsf T} y_{k+1}$. Điều kiện theo $z$ đúng sau mỗi bước: $-B^{\mathsf T} y_{k+1} \in \partial g(z_{k+1})$.
 
-::: theorem thm:prox-admm-convergence (Sự hội tụ của ADMM)
+::: theorem thm:prox-admm-convergence (Sự hội tụ của ADMM) {lean="none: Mathlib không có kết quả hội tụ cho phương pháp ADMM"}
 Cho $f$ và $g$ chính thường, lồi và đóng, cho các phép cực tiểu hóa trong @eq:prox-admm có nghiệm, và cho hàm Lagrange $\mathcal{L}_0$ của @eq:prox-admm-problem có một điểm yên ngựa $(x^*, z^*, y^*)$. Khi đó với mọi $\rho > 0$, khi $k \to \infty$:
 
 1. các phần dư tiến tới $0$: $r_k \to 0$ và $s_k \to 0$;
@@ -53,7 +53,7 @@ Kế hoạch chứng minh có hai bước, và ta lấy các chi tiết từ S. 
 
 Năng lượng $V_k$ đóng vai trò của $E_k$ trong @prop:nest-lyapunov. Định lý đúng với mọi $\rho$, nhưng $\rho$ thay đổi tốc độ. Trong thực hành ADMM đạt độ chính xác vừa phải sau vài chục bước rồi chậm lại.
 
-::: algorithm alg:prox-admm (ADMM ở dạng co giãn)
+::: algorithm alg:prox-admm (ADMM ở dạng co giãn) {lean="none: thủ tục làm việc với các số dấu phẩy động và một dung sai, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: bài toán @eq:prox-admm-problem cùng các bộ giải cho hai phép cực tiểu hóa của @eq:prox-admm-scaled, một tham số $\rho > 0$, một dung sai $\varepsilon$, và một số bước $n$.
 1. đặt $z = z_0$ và $u = 0$
 2. với $k = 0, 1, \dots, n - 1$:
@@ -94,7 +94,7 @@ Trên lasso của @sec:prox-fista với $\rho = 1$, cả hai phần dư xuống 
 @fig:prox-admm cho thấy $\rho$ quan trọng đến mức nào. Giới hạn $z$ giải bài toán bình phương tối thiểu xếp chồng với cả $50$ hàng, tới độ chính xác của phép kiểm thử (`TestConsensus`). Các quy tắc tăng $\rho$ khi $r_k$ lớn hơn nhiều so với $s_k$ và giảm nó trong trường hợp ngược lại giữ hai phần dư cân bằng [@boyd2011, Section 3.4].
 
 ::: figure fig:prox-admm {fig=c4-prox-admm width=1}
-ADMM trên một bài toán bình phương tối thiểu đồng thuận với $N = 10$ khối, mỗi khối gồm một ma trận $A_i$ cỡ $5 \times 3$ và một vectơ $b_i$, từ $z = u_i = 0$. (a) Phần dư gốc $r_k$ và phần dư đối ngẫu $s_k$ với $\rho = 1$, trên thang logarit. Cả hai xuống dưới $10^{-6}$ tại $k = 46$. (b) Phần dư lớn hơn trong hai phần dư với $\rho = 0.1$, $1$ và $10$. Chúng xuống dưới $10^{-6}$ tại $k = 413$, $46$ và $109$. Một $\rho$ nhỏ để các bản sao lệch nhau lâu, và một $\rho$ lớn ép chúng lại với nhau trước khi chúng khớp với dữ liệu.
+ADMM trên một bài toán bình phương tối thiểu đồng thuận với $N = 10$ khối, mỗi khối gồm một ma trận $A_i$ cỡ $5 \times 3$ và một vectơ $b_i$, từ $z = u_i = 0$. (a) Phần dư gốc $r_k$ và phần dư đối ngẫu $s_k$ với $\rho = 1$, trên thang lôgarit. Cả hai xuống dưới $10^{-6}$ tại $k = 46$. (b) Phần dư lớn hơn trong hai phần dư với $\rho = 0.1$, $1$ và $10$. Chúng xuống dưới $10^{-6}$ tại $k = 413$, $46$ và $109$. Một $\rho$ nhỏ để các bản sao lệch nhau lâu, và một $\rho$ lớn ép chúng lại với nhau trước khi chúng khớp với dữ liệu.
 :::
 
 *Các tên khác.* ADMM là phép tách Douglas-Rachford của P.-L. Lions và B. Mercier [@lions1979] áp dụng cho bài toán đối ngẫu, như Gabay đã chỉ ra vài năm sau. Với $\rho = 0$ trong hai phép cực tiểu hóa và một bước riêng trong cập nhật của $y$, các cập nhật của @eq:prox-admm là phương pháp tăng đối ngẫu, một phương pháp gradient trên hàm đối ngẫu của Chương 4. Phương pháp tăng đối ngẫu cần các phép cực tiểu hóa có nghiệm duy nhất, và số hạng tăng cường bỏ được điều kiện này.

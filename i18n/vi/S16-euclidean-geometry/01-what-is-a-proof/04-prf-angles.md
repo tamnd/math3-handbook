@@ -1,7 +1,7 @@
 ---
 title: Góc và thước đo góc
 source: content/S16-euclidean-geometry/01-what-is-a-proof/04-prf-angles.md
-source_hash: "36e6e256"
+source_hash: "06bb84e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Theo Tiên đề 4 (d), hai góc kề bù có tổng bằng $180^\circ$. Như �
 Cho hai đường thẳng cắt nhau tại một điểm $O$. Hai góc tại $O$ là *hai góc đối đỉnh* nếu mỗi cạnh của góc này là tia đối của một cạnh của góc kia.
 :::
 
-Trong @fig:prf-vertical (ở mục sau), góc 1 và góc 3 là hai góc đối đỉnh: cạnh $OA$ của góc 1 là tia đối của cạnh $OB$ của góc 3, và $OC$ là tia đối của $OD$. Đây là tên mà S12, Chương 1 đã dùng. Nhiều sách tiếng Anh gọi chúng là vertical angles.
+Trong @fig:prf-vertical (ở mục sau), cạnh $OA$ của góc 1 là tia đối của cạnh $OB$ của góc 3, và $OC$ là tia đối của $OD$. Vậy góc 1 và góc 3 là hai góc đối đỉnh. Đây là tên mà S12, Chương 1 đã dùng. Nhiều sách tiếng Anh gọi chúng là vertical angles.
 
 ::: example ex:prf-linear-pair-algebra (Một phương trình từ hai góc kề bù)
 Hai góc $\angle AOC = (3x + 10)^\circ$ và $\angle COB = (2x - 5)^\circ$ là hai góc kề bù. Tìm số đo của chúng.

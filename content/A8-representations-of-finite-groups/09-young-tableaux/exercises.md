@@ -29,6 +29,9 @@ example (μ ν : YoungDiagram) (h : μ.transpose = ν.transpose) : μ = ν := by
 ```
 :::
 
+::: lean exr:ytab-lean-transpose
+:::
+
 ::: exercise exr:ytab-n-cycle-mn {level=2}
 Prove @prop:ytab-n-cycle again with @thm:ytab-murnaghan-nakayama. Show that $\lambda$ has a border strip of size $n$ only if $\lambda$ is a hook $(n - k, 1^k)$, and find its height.
 :::

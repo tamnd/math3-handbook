@@ -1,0 +1,9 @@
+title: "Các cận: Singleton, Hamming, Plotkin và Gilbert-Varshamov"
+budget: 24
+concepts: [singleton-bound, mds-code, hamming-bound, plotkin-bound, gilbert-varshamov-bound, asymptotically-good-codes]
+figures: [d5-cbd-opening, d5-cbd-singleton, d5-cbd-hamming, d5-cbd-plotkin, d5-cbd-greedy, d5-cbd-varshamov, d5-cbd-asymptotic, d5-cbd-qary]
+sources: [singleton1964, plotkin1960, gilbert1952, varshamov1957, mceliece1977, justesen1972, ball2012, tsfasman1982, jiang2004, barg2026, best1978, macwilliams1977, roth2006, vanlint1999, huffmanpless2003]
+source: content/D5-coding-theory/04-bounds/chapter.yaml
+source_hash: "c99bb707"
+translator: agent
+reviewed_by: ""

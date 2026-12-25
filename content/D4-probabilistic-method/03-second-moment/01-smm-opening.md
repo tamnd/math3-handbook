@@ -19,6 +19,9 @@ $$ \mathbb{P}\bigl(\lvert X - \mathbb{E} X \rvert \ge \varepsilon \, \mathbb{E} 
 If $X = 0$, then $\lvert X - \mathbb{E} X \rvert = \mathbb{E} X$, so the event $\{X = 0\}$ is part of the event $\{\lvert X - \mathbb{E} X \rvert \ge \mathbb{E} X\}$. This gives the first inequality. Chebyshev's inequality with $t = \varepsilon \, \mathbb{E} X > 0$ gives @eq:smm-concentration, and $\varepsilon = 1$ gives the second inequality of @eq:smm-second-moment.
 :::
 
+::: lean thm:smm-second-moment
+:::
+
 Now let $X = X_n$ depend on a parameter $n$, as the number of copies of $K_4$ in $G(n, p)$ does. An event $E_n$ holds **with high probability**, written whp, when $\mathbb{P}(E_n) \to 1$ as $n \to \infty$. If $\operatorname{Var} X_n = o((\mathbb{E} X_n)^2)$, then @eq:smm-second-moment gives $X_n > 0$ whp. And @eq:smm-concentration gives that $X_n / \mathbb{E} X_n$ [[convergence-in-probability|converges in probability]] to 1 (@def:convergence-in-probability).
 
 The **second moment method** proves that a count is positive whp in three steps. First, write $X$ as a sum of indicators and compute $\mathbb{E} X$. Second, bound $\operatorname{Var} X$. Third, show that $\operatorname{Var} X = o((\mathbb{E} X)^2)$ and apply @thm:smm-second-moment. With the first moment method, it often finds a threshold, where the probability of a structure jumps from 0 to 1.
@@ -35,6 +38,9 @@ $$ \mu = \sum_{i \in I} \mathbb{P}(A_i) , \qquad \Delta = \sum_{(i, j) : \, i \s
 where $\Delta$ is a sum over the ordered pairs. Here $i \sim j$ is read "$i$ and $j$ may be dependent".
 :::
 
+::: lean def:smm-delta
+:::
+
 A larger relation is allowed, and it gives a larger $\Delta$. In the random graph $G(n, p)$, the event $A_S$ that a set $S$ of vertices spans a copy of $K_4$ depends only on the edges inside $S$. The natural relation is $S \sim T$ when $S \ne T$ and the two sets share an edge, so when $\lvert S \cap T \rvert \ge 2$.
 
 ::: proposition prop:smm-variance-indicators (The variance of a count)
@@ -45,6 +51,9 @@ So, if $\mu > 0$, then $\mathbb{P}(X = 0) \le 1/\mu + \Delta / \mu^2$.
 
 ::: proof
 Linearity of expectation gives $\mathbb{E} X = \mu$. In the formula for $\operatorname{Var} X$ above, each variance is $\mathbb{P}(A_i)(1 - \mathbb{P}(A_i)) \le \mathbb{P}(A_i)$, and their sum is at most $\mu$. For a pair $i \ne j$ with $i \not\sim j$, the events are independent, so the covariance is 0. For a pair with $i \sim j$, the covariance is $\mathbb{P}(A_i \cap A_j) - \mathbb{P}(A_i) \mathbb{P}(A_j) \le \mathbb{P}(A_i \cap A_j)$. The sum of these terms is at most $\Delta$. This proves @eq:smm-var-delta. The last claim is @eq:smm-second-moment with $\mathbb{E} X = \mu$.
+:::
+
+::: lean prop:smm-variance-indicators
 :::
 
 So the count is positive whp when

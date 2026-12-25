@@ -1,7 +1,7 @@
 ---
 title: "Kỳ vọng của các bình phương trung bình và lực"
 source: content/P2-statistics/11-analysis-of-variance/03-anova-expected.md
-source_hash: "954df67f"
+source_hash: "e19e3336"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \mathbb{E}[\operatorname{MSW}] = \sigma^2 , \qquad \mathbb{E}[\operatorname{M
 Gọi $P$ là một ma trận chiếu hạng $r$ và $\mathbf{Y} = \boldsymbol{\mu} + \boldsymbol{\varepsilon}$ với $\mathbb{E}[\boldsymbol{\varepsilon}] = \mathbf{0}$ và hiệp phương sai $\sigma^2 I$. Vì $P$ đối xứng với $P^2 = P$,
 $$ \mathbb{E}\lVert P\mathbf{Y} \rVert^2 = \lVert P\boldsymbol{\mu} \rVert^2 + 2\boldsymbol{\mu}^{\mathsf T}P\,\mathbb{E}[\boldsymbol{\varepsilon}] + \mathbb{E}[\boldsymbol{\varepsilon}^{\mathsf T}P\boldsymbol{\varepsilon}] = \lVert P\boldsymbol{\mu} \rVert^2 + \sigma^2 \operatorname{tr} P , $$
 bởi vì $\mathbb{E}[\boldsymbol{\varepsilon}^{\mathsf T}P\boldsymbol{\varepsilon}] = \sum_{a,b} P_{ab}\mathbb{E}[\varepsilon_a\varepsilon_b] = \sigma^2\sum_a P_{aa}$, và $\operatorname{tr} P = r$. Dùng các phép chiếu trong chứng minh của @thm:anova-f-null. Với $P = I - P_T$, $P\boldsymbol{\mu} = \mathbf{0}$ và $r = N - k$, nên $\mathbb{E}[\operatorname{SSW}] = (N - k)\sigma^2$. Với $P = P_T - P_0$, $P\boldsymbol{\mu}$ lặp lại $\mu_i - \mu = \alpha_i$ tại $n_i$ vị trí của nhóm $i$, vì $\mu$ là trung bình có trọng số của các $\mu_i$. Vậy $\lVert P\boldsymbol{\mu} \rVert^2 = \sum_i n_i\alpha_i^2$, $r = k - 1$, và công thức cho $\operatorname{MSB}$ được suy ra.
+:::
+
+::: lean thm:anova-expected-mean-squares
 :::
 
 Định lý không cần tính chuẩn. Nó nói rằng $\operatorname{MSB}$ ước lượng $\sigma^2$ cộng với một số đo độ phân tán của các hiệu ứng, với các trọng số $n_i$. Đây là lý do các giá trị lớn của $F$ là bằng chứng chống lại $H_0$, và cũng là lý do của miền bác bỏ một phía.

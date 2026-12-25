@@ -1,7 +1,7 @@
 ---
 title: Đa tạp có biên
 source: content/G4-manifolds/01-smooth-manifolds/07-smf-boundary.md
-source_hash: "c9560dd5"
+source_hash: "2256890a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \mathbb{H}^n = \{ (x^1, \dots, x^n) \in \mathbb{R}^n : x^n \ge 0 \} , $$
 với tôpô con. Phần trong của nó trong $\mathbb{R}^n$ là tập $x^n > 0$, và biên của nó là siêu phẳng $x^n = 0$, mà ta viết là $\partial \mathbb{H}^n$ và đồng nhất với $\mathbb{R}^{n-1}$.
 :::
 
+::: lean def:smf-half-space
+:::
+
 Các tập mở của $\mathbb{H}^n$ là các tập $O \cap \mathbb{H}^n$ với $O$ mở trong $\mathbb{R}^n$. Một tập như vậy có thể chứa các điểm của $\partial \mathbb{H}^n$, như nửa đĩa $\{ \lVert \mathbf{x} \rVert < 1, x^n \ge 0 \}$. Một ánh xạ trên tập đó cần một nghĩa của tính trơn tại các điểm này, nơi không có quả cầu nhỏ nào nằm gọn trong miền.
 
 Một ánh xạ $F$ từ một tập $A \subseteq \mathbb{R}^n$ vào $\mathbb{R}^k$ là trơn khi mỗi điểm của $A$ có một lân cận mở $O$ trong $\mathbb{R}^n$ và một ánh xạ trơn $\tilde F \colon O \to \mathbb{R}^k$ trùng với $F$ trên $O \cap A$. Với một tập mở $A$ của $\mathbb{R}^n$, đây là nghĩa thông thường. Với một ánh xạ trên một tập mở của $\mathbb{H}^n$, các đạo hàm riêng của $\tilde F$ tại một điểm của $\partial \mathbb{H}^n$ là giới hạn của các tỉ sai phân của $F$ từ bên trong $\mathbb{H}^n$. Vì vậy chúng không phụ thuộc vào cách mở rộng.
@@ -26,17 +29,23 @@ Một ánh xạ $F$ từ một tập $A \subseteq \mathbb{R}^n$ vào $\mathbb{R}
 Về mặt tôpô, một **đa tạp có biên** có số chiều $n$ là một không gian Hausdorff, đếm được thứ hai $M$ trông giống $\mathbb{H}^n$ về mặt địa phương. Nghĩa là, mỗi điểm của $M$ có một lân cận mở $U$ với một phép đồng phôi $\varphi$ từ $U$ lên một tập mở của $\mathbb{H}^n$. Một cặp $(U, \varphi)$ như vậy là một bản đồ của $M$. Một tập bản đồ trơn của $M$ là một họ các bản đồ phủ $M$, với các ánh xạ chuyển trơn theo nghĩa trên. Một đa tạp trơn có biên là một không gian như vậy cùng với một tập bản đồ trơn cực đại.
 :::
 
-Mỗi điểm của một $n$-đa tạp có một bản đồ lên một quả cầu mở của $\mathbb{R}^n$, và một phép tịnh tiến đưa quả cầu vào tập mở $x^n > 0$ của $\mathbb{H}^n$. Vậy mỗi đa tạp là một đa tạp có biên. Các kết quả của @sec:smf-atlases vẫn đúng với cùng chứng minh: mỗi tập bản đồ trơn nằm trong đúng một tập bản đồ cực đại.
+::: lean def:smf-manifold-with-boundary
+:::
+
+Mỗi điểm của một $n$-đa tạp có một bản đồ lên một quả cầu mở của $\mathbb{R}^n$, và một phép tịnh tiến đưa quả cầu vào tập mở $x^n > 0$ của $\mathbb{H}^n$. Vậy mỗi đa tạp là một đa tạp có biên. Các kết quả của @sec:smf-atlases vẫn đúng với cùng chứng minh: mỗi tập bản đồ trơn nằm trong đúng một tập bản đồ tối đại.
 
 ::: definition def:smf-boundary (Biên và phần trong)
 Cho $M$ là một đa tạp có biên. Một điểm $p \in M$ là một điểm trong nếu có một bản đồ tại $p$ đưa nó vào phần trong $x^n > 0$ của $\mathbb{H}^n$, và là một điểm biên nếu có một bản đồ đưa nó vào $\partial \mathbb{H}^n$. **Biên của đa tạp** $M$ là tập $\partial M$ các điểm biên của nó. **Phần trong của đa tạp** $M$ là tập $\operatorname{Int} M$ các điểm trong của nó.
+:::
+
+::: lean def:smf-boundary
 :::
 
 Các từ này khác với biên và phần trong của một tập con trong tôpô, vốn phụ thuộc vào một không gian bao quanh tập con đó. Đĩa mở, xem là một tập con của $\mathbb{R}^2$, có biên tôpô là đường tròn. Xem là một đa tạp, nó có biên rỗng, vì ánh xạ đồng nhất là một bản đồ vào $\mathbb{R}^2$. Với đĩa đóng $\bar D$, hai nghĩa cho cùng một đường tròn, nhưng vì một lý do cần chứng minh: @ex:smf-closed-ball.
 
 Một điểm có thể vừa là điểm trong vừa là điểm biên không? Khi đó một bản đồ sẽ đưa nó vào $x^n > 0$ và một bản đồ thứ hai đưa nó vào $\partial \mathbb{H}^n$. Ánh xạ chuyển sẽ là một phép đồng phôi từ một tập mở của $\mathbb{R}^n$ lên một lân cận trong $\mathbb{H}^n$ của một điểm thuộc $\partial \mathbb{H}^n$. Điều này không thể xảy ra. Với đa tạp trơn, Chương 2 chứng minh điều đó bằng định lý hàm ngược, và với đa tạp tôpô, G5 chứng minh nó bằng các công cụ của tính bất biến của số chiều. Ta dùng nó ngay bây giờ.
 
-::: theorem thm:smf-boundary-manifold (Biên là một đa tạp)
+::: theorem thm:smf-boundary-manifold (Biên là một đa tạp) {lean="none: Mathlib có phần trong và biên của một đa tạp, nhưng không có cấu trúc trơn của biên"}
 Cho $M$ là một $n$-đa tạp trơn có biên, $n \ge 2$. Khi đó $M = \operatorname{Int} M \cup \partial M$, một hợp rời. Phần trong $\operatorname{Int} M$ mở trong $M$, và nó là một $n$-đa tạp trơn. Biên $\partial M$ đóng trong $M$, và nó là một đa tạp trơn không có biên với số chiều $n - 1$, với các bản đồ
 $$ \big( U \cap \partial M, \ \varphi|_{U \cap \partial M} \big) $$
 với $(U, \varphi)$ chạy qua các bản đồ của $M$, trong đó ta đọc $\varphi(U \cap \partial M) \subseteq \partial \mathbb{H}^n = \mathbb{R}^{n-1}$.

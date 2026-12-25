@@ -1,0 +1,12 @@
+key: balogh2021
+type: incollection
+authors: [József Balogh, Felix Christian Clemen, Bernard Lidický]
+title: Max Cuts in Triangle-Free Graphs
+booktitle: Extended Abstracts EuroComb 2021
+publisher: Birkhäuser
+series: Trends in Mathematics
+year: 2021
+pages: 509-514
+doi: 10.1007/978-3-030-83823-2_82
+open: false
+note: Proves that every triangle-free graph on n vertices becomes bipartite after the deletion of at most n^2/23.5 edges, and proves the conjecture of Erdős for edge densities at most 0.2486 and at least 0.3197.

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F6-category-theory/12-sheaves/notes.md
-source_hash: "7d443d5d"
+source_hash: "8925635c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bài báo của Serre về các bó mạch lạc đưa bó vào hình học đ�
 
 ## Đi tiếp từ đây
 
-G13 dựng các lược đồ từ các bó vành trên các không gian, G7 dùng các bó hàm trơn trên các đa tạp, và G5 liên hệ các bó hằng địa phương với các không gian phủ. Điều kiện bó chỉ phụ thuộc vào các phủ. Thay các tập mở bằng các vật của một phạm trù có một khái niệm phủ, ta được các bó trên một site và các topos của Grothendieck.
+G13 dựng các lược đồ từ các bó vành trên các không gian, và G7 nghiên cứu các hàm chính quy trên các đa tạp đại số, chúng tạo thành một bó. G4 làm việc với các hàm trơn trên đa tạp, chúng cũng tạo thành một bó, và G5 liên hệ các bó hằng địa phương với các không gian phủ. Điều kiện bó chỉ phụ thuộc vào các phủ. Thay các tập mở bằng các vật của một phạm trù có một khái niệm phủ, ta được các bó trên một site và các topos của Grothendieck.
 
 Gói `sheaf` cài đặt các thuật toán của chương, và các phép thử của nó kiểm tra các phép đếm của @sec:shv-sheaves trên không gian Sierpiński và không gian span. Trên tất cả $29$ tôpô trên $3$ điểm, chúng kiểm tra rằng bó hóa là một bó có cùng các thớ.
 

@@ -1,0 +1,12 @@
+key: rader1968
+type: article
+authors: [Charles M. Rader]
+title: Discrete Fourier transforms when the number of data samples is prime
+journal: Proceedings of the IEEE
+volume: 56
+number: 6
+year: 1968
+pages: 1107-1108
+doi: 10.1109/PROC.1968.6477
+open: false
+note: Orders the samples by a primitive root, so that a transform of prime length p becomes a circular convolution of length p - 1.

@@ -1,0 +1,12 @@
+key: cohendahmendevore2009
+type: article
+authors: [Albert Cohen, Wolfgang Dahmen, Ronald DeVore]
+title: "Compressed sensing and best k-term approximation"
+journal: "Journal of the American Mathematical Society"
+volume: 22
+number: 1
+year: 2009
+pages: 211-231
+doi: 10.1090/S0894-0347-08-00610-3
+open: false
+note: "Compares the error of a decoder with the error of the best k-term approximation, and treats the null space property in general."

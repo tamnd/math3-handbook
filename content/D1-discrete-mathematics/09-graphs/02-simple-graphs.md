@@ -19,6 +19,9 @@ An edge $\{u, v\}$ is a set of two different vertices, so a simple graph has no 
 Let $G = (V, E)$ be a graph. Two vertices $u$ and $v$ are **adjacent** when $uv \in E$. Then $u$ is a [neighbour]{.idx} of $v$, the edge $uv$ [joins]{.idx} $u$ and $v$, and $u$ and $v$ are the [ends]{.idx} of the edge. The **neighbourhood** of $v$ is the set $N(v) = \{u \in V : uv \in E\}$ of its neighbours.
 :::
 
+::: lean def:graph-adjacent
+:::
+
 A graph is the same thing as a relation with two properties. Let $R$ be a [[relation]] on $V$ with $u \mathrel{R} v$ exactly when $uv \in E$. Then $R$ is [[symmetric-relation|symmetric]], since $uv = vu$, and no vertex is related to itself, since there are no loops. Conversely, a symmetric relation on a finite set $V$ in which no element is related to itself gives a graph: take as edges the sets $\{u, v\}$ with $u \mathrel{R} v$. So the two views carry the same information. The view by sets is better for counting edges, and the view by relations is better for proofs about adjacency.
 
 ::: example ex:graph-small (A graph with five vertices)
@@ -33,10 +36,16 @@ A graph on $n$ vertices has at most $\binom{n}{2} = n(n-1)/2$ edges, since each 
 The **degree** of a vertex $v$ in a graph $G$ is the number of its neighbours, $\deg(v) = \lvert N(v) \rvert$. It is also the number of edges that contain $v$. When we need to name the graph, we write $\deg_G(v)$.
 :::
 
+::: lean def:degree
+:::
+
 A vertex of degree 0 is [isolated]{.idx}. The smallest degree of $G$ is $\delta(G)$ and the largest is $\Delta(G)$. The **degree sequence** of $G$ is the list of the degrees of its vertices, written in decreasing order. For the graph of @ex:graph-small the degrees of $1, 2, 3, 4, 5$ are $2, 2, 3, 2, 1$, so its degree sequence is $(3, 2, 2, 2, 1)$, with $\delta(G) = 1$ and $\Delta(G) = 3$.
 
 ::: definition def:graph-regular (Regular graph)
 A graph is **regular** of degree $k$, or $k$-regular, when each of its vertices has degree $k$.
+:::
+
+::: lean def:graph-regular
 :::
 
 A 0-regular graph has no edges. A 1-regular graph is a set of edges with no common ends, such as the pairs of dancers on a dance floor. A 2-regular graph is a union of cycles, as Chapter 10 proves. A 3-regular graph is also called [cubic]{.idx}, after the cube, whose corners and edges form a 3-regular graph with 8 vertices.

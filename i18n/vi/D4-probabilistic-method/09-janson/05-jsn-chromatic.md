@@ -1,7 +1,7 @@
 ---
 title: Sắc số của G(n, 1/2)
 source: content/D4-probabilistic-method/09-janson/05-jsn-chromatic.md
-source_hash: "c6cc06b0"
+source_hash: "00b3301a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một cách tô màu đúng của một đồ thị chia tập đỉnh của nó
 
 ## Định lý Bollobás
 
-::: theorem thm:jsn-chromatic (Sắc số của G(n, 1/2))
+::: theorem thm:jsn-chromatic (Sắc số của G(n, 1/2)) {lean="none: rests on thm:jsn-clique-tail; the proof is long"}
 Với mọi $\varepsilon > 0$,
 $$ \mathbb{P}\Big( (1 - \varepsilon) \frac{n}{2 \log_2 n} \le \chi(G(n, 1/2)) \le (1 + \varepsilon) \frac{n}{2 \log_2 n} \Big) \to 1 . $$
 :::

@@ -1,0 +1,19 @@
+code: C6
+title: Signal Processing
+slug: signal-processing
+level: undergraduate
+year: 4
+budget: 350
+prerequisites: [N8, C3, P1, C4]
+lean_lib: C6
+chapters:
+  - 01-lti-systems
+  - 02-sampling
+  - 03-discrete-fourier-transform
+  - 04-filters
+  - 05-z-transform
+  - 06-time-frequency
+  - 07-wavelets
+  - 08-image-processing
+  - 09-sparse-representations
+  - 10-compressed-sensing

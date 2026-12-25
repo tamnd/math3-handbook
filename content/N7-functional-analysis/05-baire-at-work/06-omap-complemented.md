@@ -16,6 +16,9 @@ Let $X$ be a Banach space.
 2. Chapter 1 proved that the range of a bounded projection is complemented. Conversely, let $X = M + N$ with $N$ closed and $M \cap N = \{0\}$. Each $x$ is $m + n$ in exactly one way, and $P(m + n) = m$ is a linear projection with the range $M$ and the kernel $N$. By part 1 it is bounded.
 :::
 
+::: lean thm:omap-complemented
+:::
+
 Part 1 needs the closed kernel. Let $X$ be a Banach space of infinite dimension, let $\varphi$ be an unbounded linear functional on $X$ as in @exr:bop-unbounded-functional, and choose $x_0$ with $\varphi(x_0) = 1$. Then $P x = \varphi(x) x_0$ has $P^2 x = \varphi(x) \varphi(x_0) x_0 = P x$, and its range is the closed line through $x_0$. Its kernel is the kernel of $\varphi$, which is not closed. And $P$ is not bounded, since $\lVert P x \rVert = |\varphi(x)| \, \lVert x_0 \rVert$.
 
 The norm of the projection depends on the angle between $M$ and $N$. Let $M$ be the first axis of $\mathbb{R}^2$ with the Euclidean norm, and $N$ the line at the angle $30^\circ$ to it. The projection onto $M$ along $N$ is $P(x, y) = (x - \sqrt{3} \, y, 0)$. By the Cauchy-Schwarz inequality, $|x - \sqrt3 \, y| \le 2 \lVert (x, y) \rVert$, with equality at $v = (\frac12, -\frac{\sqrt3}{2})$. So $\lVert P \rVert = 2$, as @fig:omap-projection shows. A smaller angle gives a larger norm, and as the angle shrinks to $0$, the norm grows without bound.

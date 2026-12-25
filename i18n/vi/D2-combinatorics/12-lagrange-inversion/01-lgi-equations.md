@@ -1,7 +1,7 @@
 ---
 title: "Phương trình dạng T = x φ(T)"
 source: content/D2-combinatorics/12-lagrange-inversion/01-lgi-equations.md
-source_hash: "cfd5988f"
+source_hash: "b45133d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Theo @thm:lgi-unique-solution, một chuỗi $F$ với $F(0) = 0$ có nghịch �
 ::: example ex:lgi-inverse-plane-trees (Hai nghịch đảo)
 Các cây phẳng thỏa mãn $P = x/(1 - P)$, tức là $P - P^2 = x$. Vậy $P$ là nghịch đảo hợp của $\psi(w) = w - w^2$, và $\phi(w) = 1/(1 - w)$. Công thức nghiệm của phương trình bậc hai, với dấu cho $P(0) = 0$, cho $P = \bigl(1 - \sqrt{1 - 4x}\bigr)/2$, chuỗi của D1 cho các số Catalan, $P = x + x^2 + 2x^3 + 5x^4 + \dots$.
 
-Các cây có gốc được gán nhãn thỏa mãn $T e^{-T} = x$. Vậy $T$ là nghịch đảo hợp của $\psi(w) = w \, e^{-w}$. Không có công thức nào với căn hay logarit cho ra $T$. Các hệ số của nó đến từ công thức Lagrange trong @sec:lgi-cayley.
+Các cây có gốc được gán nhãn thỏa mãn $T e^{-T} = x$. Vậy $T$ là nghịch đảo hợp của $\psi(w) = w \, e^{-w}$. Không có công thức nào với căn hay lôgarit cho ra $T$. Các hệ số của nó đến từ công thức Lagrange trong @sec:lgi-cayley.
 :::
 
 ## Phép lặp
@@ -54,7 +54,7 @@ Các cây có gốc được gán nhãn thỏa mãn $T e^{-T} = x$. Vậy $T$ l�
 Chứng minh của @thm:lgi-unique-solution tính $t_n$ từ các hệ số trước đó, nhưng mỗi bước lại phải khai triển $\phi(T)$. Một sơ đồ đơn giản hơn lặp lại chính phương trình. Đặt $T_0 = 0$ và
 $$ T_{j+1} = x \, \phi(T_j) \qquad (j \ge 0) . $$ {#eq:lgi-iteration}
 
-::: proposition prop:lgi-iteration (Phép lặp)
+::: proposition prop:lgi-iteration (Phép lặp) {lean="none: needs the solution `T` of `T = x φ(T)`, which is not stated yet (part 1 of thm:lgi-unique-solution)"}
 Với mỗi $j \ge 0$, các chuỗi $T_j$ và $T$ có cùng các hệ số của $x^0, x^1, \dots, x^j$.
 :::
 

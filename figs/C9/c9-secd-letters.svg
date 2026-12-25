@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.85pt" height="141.02pt" viewBox="0 0 376.85 141.02">
-<!-- figure c9-secd-letters from figs/C9/c9-secd-letters.py, function letters; no label -->
-<metadata id="m3-figure">{"name": "c9-secd-letters", "source": "figs/C9/c9-secd-letters.py", "function": "letters", "labels": [], "sha256": "6eb0d010c8a43d0cc82fd499810fe199235e29b8824cbf7ec275893bda648a4a", "alt": "Three bar charts with one bar for each letter from A to Z. In the first, the text, a few bars are high, the highest at E. In the second, the substitution cipher, the same heights stand in another order, the highest at T. In the third, the one-time pad, all bars are near a dashed line at the mean."}</metadata>
+<!-- figure c9-secd-letters from figs/C9/c9-secd-letters.py, function letters; fig:secd-letters -->
+<metadata id="m3-figure">{"name": "c9-secd-letters", "source": "figs/C9/c9-secd-letters.py", "function": "letters", "labels": ["fig:secd-letters"], "sha256": "6eb0d010c8a43d0cc82fd499810fe199235e29b8824cbf7ec275893bda648a4a", "alt": "Three bar charts with one bar for each letter from A to Z. In the first, the text, a few bars are high, the highest at E. In the second, the substitution cipher, the same heights stand in another order, the highest at T. In the third, the one-time pad, all bars are near a dashed line at the mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

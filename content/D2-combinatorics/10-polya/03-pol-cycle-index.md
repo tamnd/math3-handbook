@@ -24,7 +24,7 @@ and there are $(16 + 4 + 12 + 16)/8 = 6$ colourings of the corners with two colo
 
 ## Cyclic and dihedral groups
 
-::: proposition prop:pol-cyclic-cycle-index (The cyclic group)
+::: proposition prop:pol-cyclic-cycle-index (The cyclic group) {lean="none: needs the cycle type of a rotation of `ZMod n`"}
 $$ Z(C_n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, p_d^{n/d} . $$
 :::
 
@@ -32,7 +32,7 @@ $$ Z(C_n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, p_d^{n/d} . $$
 By the proof of @thm:pol-necklaces, $\rho^r$ has $\gcd(r, n)$ cycles of length $n/\gcd(r, n)$, and $\varphi(d)$ turns have $\gcd(r, n) = n/d$.
 :::
 
-::: proposition prop:pol-dihedral-cycle-index (The dihedral group)
+::: proposition prop:pol-dihedral-cycle-index (The dihedral group) {lean="none: rests on the cyclic case and the reflections"}
 For $n \ge 3$,
 $$ Z(D_n) = \frac{1}{2} Z(C_n) + \begin{cases} \tfrac{1}{2} \, p_1 \, p_2^{(n-1)/2} & n \text{ odd} , \\ \tfrac{1}{4} \bigl( p_2^{n/2} + p_1^2 \, p_2^{(n-2)/2} \bigr) & n \text{ even} . \end{cases} $$
 :::
@@ -81,7 +81,7 @@ The five kinds of rotations of a cube, with one axis of each kind drawn dashed. 
 
 The kinds hold $1 + 6 + 3 + 8 + 6 = 24$ rotations, which is the order found in @sec:pol-groups. So the list is complete.
 
-::: proposition prop:pol-cube (The rotations of a cube)
+::: proposition prop:pol-cube (The rotations of a cube) {lean="none: needs the rotation group of the cube as a permutation group"}
 The cycle indices of the group of rotations of a cube on its faces, its corners and its edges are
 $$ \begin{aligned} Z_{\text{faces}} &= \tfrac{1}{24} \bigl( p_1^6 + 6 p_1^2 p_4 + 3 p_1^2 p_2^2 + 8 p_3^2 + 6 p_2^3 \bigr) , \\ Z_{\text{corners}} &= \tfrac{1}{24} \bigl( p_1^8 + 6 p_4^2 + 3 p_2^4 + 8 p_1^2 p_3^2 + 6 p_2^4 \bigr) , \\ Z_{\text{edges}} &= \tfrac{1}{24} \bigl( p_1^{12} + 6 p_4^3 + 3 p_2^6 + 8 p_3^4 + 6 p_1^2 p_2^5 \bigr) . \end{aligned} $$ {#eq:pol-cube}
 :::

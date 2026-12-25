@@ -4,7 +4,7 @@ title: Limits of deletion
 
 The Ramsey number $R(3, k)$ is the least $n$ such that each graph on $n$ vertices has a triangle or an independent set of $k$ vertices. A random graph with a small $p$ has few triangles, and the deletion method removes them. We may also remove a vertex from each large independent set, but this costs too much unless such sets are rare. So $p$ must be small for the triangles and large for the independent sets.
 
-::: proposition prop:altr-r3k (Deletion for $R(3, k)$)
+::: proposition prop:altr-r3k (Deletion for $R(3, k)$) {lean="none: an asymptotic random construction; the proof is long"}
 For every $k \ge 11$,
 $$ R(3, k) > \frac{1}{300} \left( \frac{k}{\ln k} \right)^{3/2} . $$
 :::

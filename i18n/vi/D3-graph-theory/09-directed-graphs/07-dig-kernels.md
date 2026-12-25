@@ -1,7 +1,7 @@
 ---
 title: "Nhân và nửa nhân"
 source: content/D3-graph-theory/09-directed-graphs/07-dig-kernels.md
-source_hash: "697296c1"
+source_hash: "d1da09d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một tập $K$ là một nhân khi và chỉ khi mỗi đỉnh $v$ thỏa mãn 
 $$ v \in K \iff \text{không có cung nào đi từ } v \text{ vào } K . $$ {#eq:dig-kernel-rule}
 Thật vậy, chiều từ trái sang phải nói rằng $K$ độc lập, và chiều kia nói rằng mỗi đỉnh ngoài $K$ có một cung đi vào $K$.
 
-::: proposition prop:dig-acyclic-kernel (Đồ thị không chu trình có một nhân)
+::: proposition prop:dig-acyclic-kernel (Đồ thị không chu trình có một nhân) {lean="none: the Digraph library of Mathlib has no kernels and no cycles"}
 Mọi đồ thị có hướng không chu trình có đúng một nhân.
 :::
 
@@ -24,7 +24,7 @@ Lấy một thứ tự tôpô $v_1, \dots, v_n$ theo @thm:dig-topological-order,
 
 Đặc biệt, mỗi đích nằm trong nhân. Hàm `AcyclicKernel` trong `examples/D3/digraph` đi theo chứng minh này. Năm 1953, M. Richardson đã mở rộng phần tồn tại cho một lớp lớn hơn nhiều [@richardson1953]. Ta phát biểu định lý của ông mà không chứng minh. @exr:dig-richardson-strong chứng minh trường hợp đồ thị mạnh.
 
-::: theorem thm:dig-richardson (Định lý Richardson)
+::: theorem thm:dig-richardson (Định lý Richardson) {lean="none: Richardson's theorem is not in Mathlib; the proof is long"}
 Mọi đồ thị có hướng không có chu trình có hướng độ dài lẻ đều có một nhân.
 :::
 
@@ -43,7 +43,7 @@ Một **nửa nhân** của một đồ thị có hướng $D$ là một tập �
 
 Mọi nhân đều là một nửa nhân. Chvátal và Lovász dùng các cung theo chiều ngược lại, với các đường đi từ $S$ tới các đỉnh khác. Hai dạng là cùng một định lý, áp dụng cho $D$ và cho $D$ với mọi cung bị đảo chiều.
 
-::: theorem thm:dig-semi-kernel (Chvátal và Lovász)
+::: theorem thm:dig-semi-kernel (Chvátal và Lovász) {lean="none: Mathlib has no semi-kernels; the proof is long"}
 Mọi đồ thị có hướng đều có một nửa nhân.
 :::
 

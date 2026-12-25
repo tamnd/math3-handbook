@@ -1,0 +1,9 @@
+key: keevash2014
+type: preprint
+authors: [Peter Keevash]
+title: The existence of designs
+year: 2014
+arxiv: "1401.3665"
+url: https://arxiv.org/abs/1401.3665
+open: true
+note: "Proves that designs exist when the divisibility conditions hold and the number of points is large, which answers a question of Steiner from 1853."

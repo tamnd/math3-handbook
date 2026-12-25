@@ -1,7 +1,7 @@
 ---
 title: Tích chập
 source: content/C1-numerical-analysis/05-trigonometric-fft/04-tgi-convolution.md
-source_hash: "853be13c"
+source_hash: "3a4c74da"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Phép biến đổi coi đầu vào của nó là tuần hoàn, nên đối tác
 $$ (a \circledast b)_j = \sum_{m = 0}^{N - 1} a_m \, b_{(j - m) \bmod N}, \qquad j = 0, \dots, N - 1 . $$
 :::
 
+::: lean def:tgi-circular-convolution
+:::
+
 Chỉ số của $b$ quay vòng qua cuối vectơ. Với $N = 4$, $(a \circledast b)_0 = a_0 b_0 + a_1 b_3 + a_2 b_2 + a_3 b_1$. Phép nhân này giao hoán, vì phép thế $m \mapsto j - m$ đổi vai trò của $a$ và $b$. Ở dạng ma trận, $a \circledast b = C b$, trong đó $C$ là ma trận tuần hoàn có cột $m$ là $a$ dịch vòng xuống $m$ vị trí.
 
 Ta viết $\hat{a}$ cho biến đổi không chuẩn hóa của $a$, như trong @eq:tgi-coefficients.
@@ -31,6 +34,9 @@ $$ \widehat{a \circledast b}_k = \hat{a}_k \, \hat{b}_k, \qquad k = 0, \dots, N 
 ::: proof
 Đặt $l = (j - m) \bmod N$. Khi $j$ chạy qua $0, \dots, N - 1$ với $m$ cố định thì $l$ cũng vậy, và $\omega^{-jk} = \omega^{-mk} \omega^{-lk}$ vì $j \equiv m + l \pmod N$. Vậy
 $$ \widehat{a \circledast b}_k = \sum_{j} \sum_{m} a_m b_{(j - m) \bmod N} \, \omega^{-jk} = \sum_{m} a_m \omega^{-mk} \sum_{l} b_l \, \omega^{-lk} = \hat{a}_k \hat{b}_k . $$
+:::
+
+::: lean thm:tgi-convolution
 :::
 
 Kết quả này là **định lý tích chập**. Cùng với @prop:tgi-inverse, nó cho một thuật toán: biến đổi $a$ và $b$, nhân các biến đổi theo từng phần tử, rồi biến đổi ngược lại. Với $N = 2^{p}$, đó là ba FFT và $N$ tích, khoảng $\frac{3}{2} N \log_2 N + N$ phép nhân phức so với $N^{2}$ cho tổng. Theo ngôn ngữ ma trận, cơ sở Fourier chéo hóa mọi ma trận tuần hoàn, và $\hat{a}$ liệt kê các trị riêng của nó.
@@ -51,6 +57,9 @@ Cho $a$ có độ dài $L$ và $b$ có độ dài $M$, và cho $N \ge L + M - 1$
 
 ::: proof
 Cố định $j$ với $0 \le j \le N - 1$. Một số hạng $a_m b_{(j - m) \bmod N}$ với $m \ge L$ bằng không. Với $m < L$ và $m > j$, chỉ số $(j - m) \bmod N = N + j - m$ ít nhất là $N - L + 1 \ge M$, nên $b$ đã đệm bằng không ở đó. Các số hạng còn lại có $0 \le j - m$, không có quay vòng, và chúng là các số hạng của tích chập tuyến tính. Với $j \ge L + M - 1$, mỗi số hạng đó có $j - m \ge M$, nên tất cả đều triệt tiêu.
+:::
+
+::: lean prop:tgi-zero-padding
 :::
 
 Hàm Go đệm đến lũy thừa nhỏ nhất của 2 mà ít nhất bằng $L + M - 1$ rồi gọi tích chập vòng:

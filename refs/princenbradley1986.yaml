@@ -1,0 +1,12 @@
+key: princenbradley1986
+type: article
+authors: [John P. Princen, Alan Bernard Bradley]
+title: Analysis/synthesis filter bank design based on time domain aliasing cancellation
+journal: IEEE Transactions on Acoustics, Speech, and Signal Processing
+volume: 34
+number: 5
+year: 1986
+pages: 1153-1161
+doi: 10.1109/TASSP.1986.1164954
+open: false
+note: Cosine transforms of overlapping blocks whose aliasing terms cancel when neighboring blocks are added.

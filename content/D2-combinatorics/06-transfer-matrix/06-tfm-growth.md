@@ -10,7 +10,7 @@ Let $a_n$ have a rational generating function $P(x)/Q(x)$ with $Q(0) = 1$, and w
 $$ a_n = C \rho^n + O(r^n) \quad \text{for each } r \text{ with } \lvert \lambda_j \rvert < r < \rho \text{ for } j \ne i , $$ {#eq:tfm-dominant}
 where $C$ is a constant, which is not 0 unless $P$ has the factor $1 - \rho x$. For the walks in a graph the $\lambda_i$ are the eigenvalues of $A$, by @prop:tfm-cramer-entries, since $x^m p_A(1/x) = \prod (1 - \lambda x)$ over the eigenvalues $\lambda$ with multiplicity. For a matrix with nonnegative entries, the theorem of Perron and Frobenius says when such a $\rho$ exists.
 
-::: theorem thm:tfm-growth (Perron and Frobenius)
+::: theorem thm:tfm-growth (Perron and Frobenius) {lean="none: Perron-Frobenius is not in Mathlib, and A2 is not importable from D2"}
 Let $A$ be a square matrix with nonnegative entries, and suppose that some power $A^N$ has all its entries positive. Then $A$ has a positive eigenvalue $\rho$ of algebraic multiplicity 1, each other eigenvalue $\lambda$ has $\lvert \lambda \rvert < \rho$, and there are vectors $\mathbf{v}$ and $\mathbf{u}$ with positive entries such that $A \mathbf{v} = \rho \mathbf{v}$ and $\mathbf{u}^{\mathsf T} A = \rho \mathbf{u}^{\mathsf T}$. For all $i$ and $j$,
 $$ (A^n)_{ij} = \frac{v_i u_j}{\mathbf{u}^{\mathsf T} \mathbf{v}} \, \rho^n + O(r^n) $$
 for some $r < \rho$.

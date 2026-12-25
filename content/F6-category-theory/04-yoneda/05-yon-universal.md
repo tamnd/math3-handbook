@@ -12,12 +12,18 @@ By the Yoneda lemma, a natural transformation $\operatorname{Hom}(-, A) \Rightar
 Let $\mathcal{C}$ be a locally small category, and let $F$ be a presheaf on $\mathcal{C}$. A **universal element** of $F$ is a pair $(A, a)$ of an object $A$ and an element $a \in F(A)$ such that for each object $Y$ and each $y \in F(Y)$ there is exactly one morphism $f \colon Y \to A$ with $F(f)(a) = y$. For a functor $G \colon \mathcal{C} \to \mathsf{Set}$, a universal element is a pair $(A, a)$ with $a \in G(A)$ such that for each $Y$ and $y \in G(Y)$ there is exactly one $f \colon A \to Y$ with $G(f)(a) = y$.
 :::
 
+::: lean def:yon-universal-element
+:::
+
 ::: proposition prop:yon-universal (Universal elements are representations)
 Let $F$ be a presheaf on a locally small category. A pair $(A, a)$ is a universal element of $F$ exactly when $\alpha^a \colon \operatorname{Hom}(-, A) \Rightarrow F$ is a natural isomorphism. So the representations $(A, \alpha)$ of $F$ match the universal elements, by $\alpha \mapsto (A, \alpha_A(1_A))$. The same holds for a functor $\mathcal{C} \to \mathsf{Set}$, with $\operatorname{Hom}(A, -)$.
 :::
 
 ::: proof
 The map $\alpha^a_Y$ sends $f$ to $F(f)(a)$. So $(A, a)$ is universal exactly when each $\alpha^a_Y$ is a bijection, which is when the natural transformation $\alpha^a$ is an isomorphism, by @thm:fnt-componentwise-iso. By @thm:yon-lemma, every $\alpha \colon \operatorname{Hom}(-, A) \Rightarrow F$ is $\alpha^a$ for exactly one $a$, namely $a = \alpha_A(1_A)$. The covariant case follows in the same way from @cor:yon-covariant.
+:::
+
+::: lean prop:yon-universal
 :::
 
 When a theorem says that $(A, a)$ is a universal element of some functor, we say that $A$, with $a$, has a **universal property**. The examples of @sec:yon-representable are universal properties. For the power set, $(\{0, 1\}, \{1\})$ is a universal element of $\mathcal{P}$: each subset $T \subseteq Y$ is $f^{-1}(\{1\})$ for exactly one map $f \colon Y \to \{0, 1\}$. For groups, $(\mathbb{Z}, 1)$ is a universal element of the forgetful functor.
@@ -52,6 +58,9 @@ Let $F$ be a presheaf on a locally small category, and let $(A, a)$ and $(B, b)$
 
 ::: proof
 By @prop:yon-universal, $\alpha^a \colon \operatorname{Hom}(-, A) \Rightarrow F$ and $\alpha^b \colon \operatorname{Hom}(-, B) \Rightarrow F$ are natural isomorphisms. So $\gamma = (\alpha^b)^{-1} \circ \alpha^a$ is a natural isomorphism from $\operatorname{Hom}(-, A)$ to $\operatorname{Hom}(-, B)$. By @cor:yon-iso, $\gamma = \operatorname{Hom}(-, h)$ for an isomorphism $h \colon A \to B$, with $h = \gamma_A(1_A)$. Then $\alpha^b_A(h) = \alpha^a_A(1_A)$, which says $F(h)(b) = a$. If $h' \colon A \to B$ also has $F(h')(b) = a$, then $\alpha^b_A(h') = \alpha^b_A(h)$, and $h' = h$ since $\alpha^b_A$ is injective. The covariant case is the same with @cor:yon-covariant, or it follows by applying the first case to $\mathcal{C}^{\mathrm{op}}$.
+:::
+
+::: lean thm:yon-unique
 :::
 
 Applied to @ex:yon-universal, the theorem says the following. Two free groups on $S$ are isomorphic by exactly one isomorphism that fixes $S$. Two tensor products of $V$ and $W$ are isomorphic by exactly one linear map that sends $v \otimes w$ to $v \otimes' w$, which is part 2 of A2, @thm:tp-universal. Two products of $X$ and $Y$ are homeomorphic by exactly one map that respects the projections. Each of these was a separate proof before, and now each is one line.

@@ -23,6 +23,9 @@ $$ S(x) = \frac{1}{N} \Bigl( \sum_{k = -n + 1}^{n - 1} e^{ikx} + \cos nx \Bigr) 
 where the middle step sums a geometric series and the last uses $\sin (n - \frac{1}{2}) x = \sin nx \cos \frac{x}{2} - \cos nx \sin \frac{x}{2}$. Then $D_{jl} = S'(x_j - x_l)$. At $x = mh$ with $m \ne 0$, $\sin nx = \sin \pi m = 0$ and $\cos nx = (-1)^{m}$, so only the term with $\frac{d}{dx} \sin nx$ survives: $S'(mh) = \frac{1}{N} n (-1)^{m} \cot \frac{mh}{2} = \frac{1}{2} (-1)^{m} \cot \frac{mh}{2}$. At $m = 0$, $S$ is even, so $S'(0) = 0$.
 :::
 
+::: lean prop:tgi-spectral-derivative
+:::
+
 For $N = 4$, $h = \pi/2$, and @eq:tgi-spectral-matrix gives the rows $D_{0,\cdot} = (0, \frac{1}{2}, 0, -\frac{1}{2})$ and their cyclic shifts. So the spectral derivative is $(f_{j + 1} - f_{j - 1})/2$, while the central difference divides by $2h = \pi$. For $\sin x$, with samples $(0, 1, 0, -1)$, the spectral formula gives $(1, 0, -1, 0)$, the exact values of $\cos x$. The central difference gives $2/\pi$ times these.
 
 The matrix is dense, and each row uses all samples. It costs $N^{2}$ operations to apply, while @eq:tgi-spectral-transform costs two FFTs and $N$ products. The Go function uses the transform:

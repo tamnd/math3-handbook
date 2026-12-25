@@ -1,14 +1,14 @@
 ---
 title: Ma trận tam giác khối
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/04-inv-block-triangular.md
-source_hash: "b2274840"
+source_hash: "237fbb0c"
 translator: agent
 reviewed_by: ""
 ---
 
 Một không gian con bất biến hiện ra trong ma trận của $T$ dưới dạng một khối số không, khi cơ sở bắt đầu bằng một cơ sở của không gian con đó. Trong mục này $V$ có số chiều $n$, và $U$ là một không gian con số chiều $m$ với $0 < m < n$. Ta lấy một cơ sở $u_1, \dots, u_m$ của $U$ và mở rộng nó thành một cơ sở $\mathcal{B} = (u_1, \dots, u_m, w_1, \dots, w_{n-m})$ của $V$. Đặt $W = \operatorname{span}(w_1, \dots, w_{n-m})$, một phần bù của $U$.
 
-::: theorem thm:inv-block-triangular (Không gian con bất biến và các khối)
+::: theorem thm:inv-block-triangular (Không gian con bất biến và các khối) {lean="none: Mathlib có ma trận tam giác khối, nhưng không có liên hệ giữa một không gian con bất biến và các khối của ma trận trong một cơ sở phù hợp"}
 1. $U$ bất biến dưới $T$ đúng khi
 $$ [T]_{\mathcal{B}} = \begin{bmatrix} A & B \\ 0 & D \end{bmatrix} $$ {#eq:inv-block}
 với $A$ cỡ $m \times m$, $D$ cỡ $(n - m) \times (n - m)$, và một khối không cỡ $(n - m) \times m$. Khi đó $A$ là ma trận của $T|_U$ trong cơ sở $u_1, \dots, u_m$.
@@ -37,9 +37,12 @@ Khối $D$ cũng có một ý nghĩa: nó là ma trận của một toán tử t
 Cho $U$ bất biến dưới $T$. **Toán tử thương** $T/U \colon V/U \to V/U$ được cho bởi $(T/U)(v + U) = Tv + U$.
 :::
 
+::: lean def:inv-quotient-operator
+:::
+
 Công thức không phụ thuộc vào cách chọn $v$ trong lớp kề của nó. Nếu $v + U = v' + U$ thì $v - v'$ thuộc $U$, nên $Tv - Tv' = T(v - v')$ thuộc $U$, và $Tv + U = Tv' + U$. Ở đây ta dùng việc $U$ bất biến. Toán tử $T/U$ tuyến tính vì $T$ tuyến tính.
 
-::: proposition prop:inv-quotient-block (Khối của toán tử thương)
+::: proposition prop:inv-quotient-block (Khối của toán tử thương) {lean="none: Mathlib có toán tử thương theo một không gian con bất biến, nhưng không có ma trận của nó như một khối của ma trận của T"}
 Cho $U$ bất biến dưới $T$, với @eq:inv-block. Các lớp kề $w_1 + U, \dots, w_{n-m} + U$ là một cơ sở của $V/U$, và $D$ là ma trận của $T/U$ trong cơ sở này.
 :::
 
@@ -69,6 +72,9 @@ Nếu $U$ bất biến dưới $T$, thì đa thức đặc trưng của $T$ là 
 
 ::: proof
 Với @eq:inv-block, $xI - [T]_{\mathcal{B}}$ là tam giác khối với các khối chéo $xI - A$ và $xI - D$. Áp dụng @lem:inv-block-det, và dùng @prop:inv-quotient-block cho $D$.
+:::
+
+::: lean cor:inv-charpoly-factors
 :::
 
 Vậy các trị riêng của $T$, tính cả bội đại số, là các trị riêng của $T|_U$ cùng với các trị riêng của $T/U$. Trong ví dụ mở đầu, mặt phẳng $U$ cho $x^2 - 2x + 2$, và toán tử thương là ma trận cỡ $1 \times 1$ là $[2]$.

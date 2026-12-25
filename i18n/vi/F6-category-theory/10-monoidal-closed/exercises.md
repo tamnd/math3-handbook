@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/10-monoidal-closed/exercises.md
-source_hash: "eec54007"
+source_hash: "21142aec"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Trong phạm trù đóng Descartes $\mathsf{Set}$, chứng minh rằng $B^1 \con
 :::
 
 ::: exercise exr:mcc-discrete {level=1}
-Cho $(M, \cdot, e)$ là một vị nhóm. Chứng minh rằng phạm trù rời rạc trên $M$ với $m \otimes n = m \cdot n$ và $I = e$ là một phạm trù monoidal chặt. Chứng minh rằng trên nó tồn tại một phép bện khi và chỉ khi $M$ giao hoán, và khi đó phép bện là duy nhất.
+Cho $(M, \cdot, e)$ là một vị nhóm. Chứng minh rằng phạm trù rời rạc trên $M$ với $m \otimes n = m \cdot n$ và $I = e$ là một phạm trù monoidal ngặt. Chứng minh rằng trên nó tồn tại một phép bện khi và chỉ khi $M$ giao hoán, và khi đó phép bện là duy nhất.
 :::
 
 ::: exercise exr:mcc-set-pentagon {level=2}
@@ -87,6 +87,9 @@ example {C : Type*} [Category C] [MonoidalCategory C] [MonoidalClosed C] (A X Y 
     (A ⊗ X ⟶ Y) ≃ (X ⟶ (ihom A).obj Y) := by
   sorry
 ```
+:::
+
+::: lean exr:mcc-lean
 :::
 
 ## Cùng trao đổi

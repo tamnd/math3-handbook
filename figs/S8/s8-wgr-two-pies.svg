@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.74pt" height="133.43pt" viewBox="0 0 313.74 133.43">
 <!-- figure s8-wgr-two-pies from figs/S8/s8-wgr-pies.py, function two; fig:wgr-two-pies -->
-<metadata id="m3-figure">{"name": "s8-wgr-two-pies", "source": "figs/S8/s8-wgr-pies.py", "function": "two", "labels": ["fig:wgr-two-pies"], "sha256": "b7e66040f18b81797d3cd4999fe5cf81cc8b021edce42179580ff14209bb8beb"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-two-pies", "source": "figs/S8/s8-wgr-pies.py", "function": "two", "labels": ["fig:wgr-two-pies"], "sha256": "cef09f13a1c7ba1282d2073ad967d3a22c2f9cc259d38762c36674861450f43e", "alt": "Two pie charts of the same size. (a) Kim's class: 30 children. Football fills the right half and other the left half. (b) The school: 400 children. Football is the top right quarter and other fills the rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

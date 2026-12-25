@@ -10,11 +10,14 @@ The natural cubic spline of Chapter 3 with 1,000 knots needs the solution of the
 An $n \times n$ matrix $A$ is a **band matrix** with lower bandwidth $p$ and upper bandwidth $q$ if $a_{ij} = 0$ whenever $i > j + p$ or $j > i + q$. A band matrix with $p = q = 1$ is a **tridiagonal matrix**.
 :::
 
+::: lean def:dls-band
+:::
+
 Example: the matrix of @eq:itp-spline-system is tridiagonal. The matrix of the second difference $-u_{i - 1} + 2u_i - u_{i + 1}$ on a line is tridiagonal; on a square grid of $m \times m$ points, numbered row by row, it is a band matrix with $p = q = m$.
 
 Non-example: a matrix with a full last row and last column and a diagonal elsewhere (an arrow pointing down and right) has bandwidth $n - 1$, although it has only $3n - 2$ nonzero entries. Bandwidth depends on the order of the unknowns.
 
-::: proposition prop:dls-band-lu (LU of a band matrix)
+::: proposition prop:dls-band-lu (LU of a band matrix) {lean="none: the proof is long: an induction on the steps of elimination that follows the zero entries"}
 Let $A$ have lower bandwidth $p$ and upper bandwidth $q$.
 
 1. If elimination without pivoting runs to the end, then $L$ has lower bandwidth $p$, $U$ has upper bandwidth $q$, and the factorization costs at most $n(2pq + p)$ flops.
@@ -59,7 +62,7 @@ for j := 0; j < n; j++ {
 
 No pivoting is needed because the entries cannot grow. Row $i$ of $L L^{\mathsf T} = A$ gives $\sum_{k \le i} l_{ik}^{2} = a_{ii}$, so $\lvert l_{ik} \rvert \le \sqrt{a_{ii}}$ for every $k$. The rounding errors are bounded in the same way.
 
-::: theorem thm:dls-cholesky-stable (Backward error of Cholesky)
+::: theorem thm:dls-cholesky-stable (Backward error of Cholesky) {lean="none: the proof is long: an induction on the columns in the standard model of this library"}
 Let $A$ be symmetric positive definite of order $n$ with $(n + 1) u < 1$, and suppose that the Cholesky factorization in floating point runs to the end with computed factor $\hat{L}$. Then $\hat{L} \hat{L}^{\mathsf T} = A + \Delta A$ with
 $$ \lvert \Delta a_{ij} \rvert \le \frac{\gamma_{n + 1}}{1 - \gamma_{n + 1}} \sqrt{a_{ii} a_{jj}} \quad \text{for all } i, j . $$
 :::
@@ -76,6 +79,9 @@ The bound has no growth factor, so Cholesky is backward stable for every positiv
 A square matrix $A$ is **strictly diagonally dominant** by rows if $\lvert a_{ii} \rvert > \sum_{j \ne i} \lvert a_{ij} \rvert$ for every $i$, and by columns if $A^{\mathsf T}$ is strictly diagonally dominant by rows.
 :::
 
+::: lean def:dls-diagonally-dominant
+:::
+
 Example: the spline matrix has the diagonal entry $2(h_{i - 1} + h_i)$ and the off-diagonal sum $h_{i - 1} + h_i$, so it is strictly diagonally dominant by rows. The matrix of the second difference, with rows $(-1, 2, -1)$, is not: equality holds in the inner rows. It is positive definite instead.
 
 ::: theorem thm:dls-diagonal-dominance (Elimination on diagonally dominant matrices)
@@ -88,6 +94,9 @@ $$ \sum_{j \ge 2, \, j \ne i} \lvert a'_{ij} \rvert \le \sum_{j \ge 2, \, j \ne 
 Subtract: $\lvert a'_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a'_{ij} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a_{ij} \rvert - \frac{\lvert a_{i1} \rvert}{\lvert a_{11} \rvert} \sum_{j \ge 2} \lvert a_{1j} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ne i} \lvert a_{ij} \rvert > 0$, where we used $\sum_{j \ge 2} \lvert a_{1j} \rvert \le \lvert a_{11} \rvert$. So the remaining block is strictly diagonally dominant by rows, and by induction every pivot is nonzero.
 
 For the growth, the same estimate without the term $j = i$ removed gives $\sum_{j \ge 2} \lvert a'_{ij} \rvert \le \sum_{j \ge 2} \lvert a_{ij} \rvert + \lvert a_{i1} \rvert = \sum_{j} \lvert a_{ij} \rvert$. So the sum of the absolute values in a row never increases during the elimination, and every entry of every intermediate matrix in row $i$ is at most $\sum_j \lvert a_{ij} \rvert < 2 \lvert a_{ii} \rvert \le 2 \max \lvert a_{ij} \rvert$. Hence $\rho_n \le 2$.
+:::
+
+::: lean thm:dls-diagonal-dominance
 :::
 
 By @thm:dls-wilkinson and @cor:dls-normwise, elimination without pivoting is then backward stable. For a matrix that is strictly diagonally dominant by columns, partial pivoting makes no exchanges at all (@exr:dls-dominance-columns), and again $\rho_n \le 2$.
@@ -105,6 +114,9 @@ and costs $8n - 7$ flops.
 
 ::: proof
 The recurrences for $m_i$ and $u_i$ are step $i - 1$ of elimination: only one multiplier is nonzero, and only the diagonal entry of the next row changes. The recurrence for $y_i$ is forward substitution with the unit bidiagonal $L$, and the last line is back substitution with the bidiagonal $U$. The forward sweep costs one division, two multiplications and two subtractions for each $i \ge 2$, so $5(n - 1)$ flops. The back sweep costs $1 + 3(n - 1)$. The total is $8(n - 1) + 1 = 8n - 7$.
+:::
+
+::: lean prop:dls-thomas
 :::
 
 The solve of a tridiagonal system by these recurrences is called the **Thomas algorithm**. The Go function `Thomas` overwrites a copy of $d$ by $y$ and then by $x$:

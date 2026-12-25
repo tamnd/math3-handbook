@@ -1,0 +1,5 @@
+title: "Interpolation: the theorems of Riesz-Thorin and Marcinkiewicz"
+budget: 33
+concepts: [three-lines-theorem, riesz-thorin-theorem, schur-test, sublinear-operator, marcinkiewicz-interpolation-theorem, decreasing-rearrangement, lorentz-space, restricted-weak-type, hardy-littlewood-sobolev-inequality, analytic-family-of-operators, stein-interpolation-theorem]
+figures: [n13-hip-opening, n13-hip-three-lines, n13-hip-real-complex, n13-hip-marcinkiewicz, n13-hip-constant, n13-hip-rearrangement, n13-hip-hls, n13-hip-hedberg, n13-hip-strip]
+sources: [young1912, hausdorff1923, rieszm1926, thorin1939, thorin1948, marcinkiewicz1939, zygmund1956, hardylittlewood1928, sobolev1938, hedberg1972, stein1956, steinweiss1959, lorentz1950, hunt1966, babenko1961, beckner1975, stein1970, steinweiss1971, grafakos2014, mathlib2026]

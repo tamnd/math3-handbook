@@ -18,6 +18,9 @@ $$ a_k = \frac{2}{\pi} \int_{-1}^{1} \frac{f(x) T_k(x)}{\sqrt{1 - x^2}} \, dx = 
 and $a_0$ is half of this expression with $k = 0$. The **Chebyshev series** of $f$ is $\sum_{k \ge 0} a_k T_k(x)$, and $f_n = \sum_{k = 0}^{n} a_k T_k$ is its truncation of degree $n$.
 :::
 
+::: lean def:bap-chebyshev-series
+:::
+
 The $a_k$ are the [[fourier-coefficient|Fourier coefficients]] of $F$, the continuous form of the discrete ones in A1 (@def:fourier-coefficient). By @eq:bap-chebyshev-orth they are also the coefficients @eq:bap-ls-orth of the orthogonal basis $T_k$, so $f_n$ is the best approximation of degree $n$ in the 2-norm with the weight $(1 - x^2)^{-1/2}$. For example, $a_k = 2 I_k(1)$ for $e^{x}$, with the Bessel function $I_k$:
 $$ e^{x} = 1.2661 + 1.1303 \, T_1(x) + 0.2715 \, T_2(x) + 0.0443 \, T_3(x) + 0.0055 \, T_4(x) + \cdots . $$
 A non-example: the Taylor coefficients of $e^{x}$, $1, 1, \frac{1}{2}, \frac{1}{6}, \frac{1}{24}$, fall more slowly. The Taylor series is the best expansion near one point, and the Chebyshev series spreads the accuracy over the interval.
@@ -52,7 +55,7 @@ return c
 
 The first rate concerns functions with finitely many derivatives. For a function $g$ that is continuously differentiable on $[-1, 1]$ except at finitely many points, where it may jump, we let $V(g)$ be $\int_{-1}^{1} \lvert g' \rvert \, dx$ plus the sum of the sizes of the jumps. This is the total variation of $g$.
 
-::: proposition prop:bap-bv-decay (Decay for limited smoothness)
+::: proposition prop:bap-bv-decay (Decay for limited smoothness) {lean="none: Mathlib has no Chebyshev series, and the proof needs integration by parts against a function of bounded variation"}
 Let $\nu \ge 0$, let $f, f', \dots, f^{(\nu - 1)}$ be continuous on $[-1, 1]$, and let $f^{(\nu)}$ be of the kind above with total variation $V$. Then for $k > \nu$
 $$ \lvert a_k \rvert \le \frac{2V}{\pi \, k (k - 1) \cdots (k - \nu)} . $$
 :::
@@ -75,13 +78,16 @@ Runge's function is smooth on $[-1, 1]$, but its coefficients fall at the geomet
 For $\rho > 1$ the **Bernstein ellipse** $E_\rho$ is the image of the circle $\lvert z \rvert = \rho$ under the map $x = \frac{1}{2}(z + z^{-1})$. It is an ellipse with foci $\pm 1$ and semi-axes $\frac{1}{2}(\rho + \rho^{-1})$ and $\frac{1}{2}(\rho - \rho^{-1})$.
 :::
 
+::: lean def:bap-bernstein-ellipse
+:::
+
 The map sends the unit circle onto $[-1, 1]$, twice, and the annulus $1 < \lvert z \rvert < \rho$ onto the region inside $E_\rho$ minus the interval. A point $x_0$ lies on $E_\rho$ for $\rho = \lvert x_0 + \sqrt{x_0^2 - 1} \rvert$, with the root chosen to make this at least $1$. For $x_0 = i/5$ this gives $\rho = \frac{1}{5} + \sqrt{1.04} = 1.2198$, as @fig:bap-bernstein-ellipses shows.
 
 ::: figure fig:bap-bernstein-ellipses {fig=c1-bap-bernstein-ellipses width=0.7}
 Bernstein ellipses $E_\rho$ for $\rho = 1.22$, $1.5$ and $2$ around the interval $[-1, 1]$ (thick). The poles $\pm i/5$ of Runge's function (dots) lie on the ellipse with $\rho = 1.2198$ (accent).
 :::
 
-::: theorem thm:bap-analytic-decay (Decay for analytic functions)
+::: theorem thm:bap-analytic-decay (Decay for analytic functions) {lean="none: the proof needs Chebyshev series and a contour integral on the Bernstein ellipse, which Mathlib does not have"}
 Let $f$ be analytic in the open region bounded by $E_\rho$, with $\lvert f \rvert \le M$ there. Then
 1. $\lvert a_k \rvert \le 2M \rho^{-k}$ for $k \ge 1$;
 2. $\lVert f - f_n \rVert_\infty \le \dfrac{2M \rho^{-n}}{\rho - 1}$ for the truncation $f_n$;

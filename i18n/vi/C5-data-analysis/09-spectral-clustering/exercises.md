@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/09-spectral-clustering/exercises.md
-source_hash: "e6cfc318"
+source_hash: "741d4f32"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,6 +97,9 @@ theorem spc_lap_ones {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V)
     G.lapMatrix ℝ *ᵥ (fun _ => (1 : ℝ)) = 0 := by
   sorry
 ```
+:::
+
+::: lean exr:spc-lean-ones
 :::
 
 ## Cùng trao đổi

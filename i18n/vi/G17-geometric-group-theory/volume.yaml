@@ -1,0 +1,24 @@
+code: G17
+title: "Lý thuyết nhóm hình học"
+slug: geometric-group-theory
+level: graduate
+year: 5
+budget: 400
+prerequisites: [G3, G5, N7]
+lean_lib: G17
+chapters:
+  - 01-cayley-graphs
+  - 02-quasi-isometries
+  - 03-growth
+  - 04-hyperbolic-groups
+  - 05-ends-of-groups
+  - 06-bass-serre-theory
+  - 07-amenability
+  - 08-property-t
+  - 09-cat-zero-spaces
+  - 10-mapping-class-groups
+  - 11-cube-complexes
+source: content/G17-geometric-group-theory/volume.yaml
+source_hash: "9c68b19b"
+translator: agent
+reviewed_by: ""

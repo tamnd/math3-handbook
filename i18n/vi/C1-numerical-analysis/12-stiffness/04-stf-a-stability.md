@@ -1,7 +1,7 @@
 ---
 title: "Tính A-ổn định và tính L-ổn định"
 source: content/C1-numerical-analysis/12-stiffness/04-stf-a-stability.md
-source_hash: "c19cd12a"
+source_hash: "a0b38fd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một bài toán cứng có các trị riêng $\lambda$ với phần thực âm 
 ::: definition def:stf-a-stable (Phương pháp A-ổn định)
 Một phương pháp là **A-ổn định** nếu miền ổn định tuyệt đối của nó chứa nửa mặt phẳng trái đóng:
 $$ \mathbb{C}^{-} = \{ z \in \mathbb{C} : \operatorname{Re} z \le 0 \} \subseteq \mathcal{S} . $$
+:::
+
+::: lean def:stf-a-stable
 :::
 
 Theo @prop:stf-linear-system, một phương pháp Runge-Kutta A-ổn định áp dụng cho $y' = J y$, với $J$ chéo hóa được có các trị riêng thỏa $\operatorname{Re} \lambda_i \le 0$, cho $\lVert y_n \rVert_2 \le \kappa(V) \lVert y_0 \rVert_2$ với mọi $h > 0$. Cỡ bước không bị tính ổn định giới hạn.
@@ -27,6 +30,9 @@ $$ \lvert R(z) \rvert = \frac{\lvert 2 + z \rvert}{\lvert 2 - z \rvert} = \frac{
 không quá 1 đúng khi $z$ gần $-2$ ít nhất bằng gần $2$, tức là khi $\operatorname{Re} z \le 0$.
 :::
 
+::: lean prop:stf-trapezoid-a-stable
+:::
+
 Các phương pháp hiện không làm được điều này. Lý do đơn giản: hàm ổn định của chúng là đa thức, và một đa thức khác hằng thì không bị chặn.
 
 ::: theorem thm:stf-explicit-not-a-stable (Các phương pháp hiện không A-ổn định)
@@ -39,11 +45,14 @@ Với một phương pháp Runge-Kutta hiện, $R$ là một đa thức theo @th
 Với một phương pháp đa bước hiện, $\beta_k = 0$ và $\alpha_k = 1$, nên $\rho - z \sigma$ có bậc $k$ và hệ số cao nhất 1 với mọi $z$. Tính nhất quán cho $\sigma(1) = \rho'(1)$, và tính ổn định không làm nghiệm 1 của $\rho$ là nghiệm đơn, nên $\sigma(1) \ne 0$. Cho $\beta_m \ne 0$ là hệ số khác không của $\sigma$ có chỉ số $m$ lớn nhất; khi đó $m < k$. Hệ số của $\zeta^{m}$ trong $\rho - z \sigma$ là $\alpha_m - z \beta_m$. Theo các công thức Viète, nó bằng, sai khác một dấu, tổng các tích của $k - m$ trong $k$ nghiệm. Nếu mọi nghiệm nằm trong hình tròn đơn vị đóng thì tổng này có độ lớn không quá $\binom{k}{m}$. Nhưng $\lvert \alpha_m - z \beta_m \rvert \to \infty$ khi $\lvert z \rvert \to \infty$. Vậy với $\lvert z \rvert$ lớn, có một nghiệm nằm ngoài hình tròn, và $z \notin \mathcal{S}$.
 :::
 
+::: lean thm:stf-explicit-not-a-stable
+:::
+
 ## Phép thử bằng nguyên lý cực đại
 
 Để kiểm tra tính A-ổn định của một hàm hữu tỉ $R$, ta không cần thử mọi điểm của nửa mặt phẳng. Chỉ biên là đủ.
 
-::: proposition prop:stf-maximum-principle (Phép thử trên trục ảo)
+::: proposition prop:stf-maximum-principle (Phép thử trên trục ảo) {lean="none: chứng minh cần nguyên lý môđun cực đại cho một hàm hữu tỉ trên nửa mặt phẳng trái, và nó dài"}
 Một phương pháp Runge-Kutta với hàm ổn định $R$ là A-ổn định khi và chỉ khi $R$ không có cực điểm trong $\mathbb{C}^{-}$ và $\lvert R(i y) \rvert \le 1$ với mọi $y$ thực.
 :::
 
@@ -61,6 +70,9 @@ Riêng tính A-ổn định thì không làm các thành phần nhanh biến m�
 Một phương pháp Runge-Kutta là **L-ổn định** nếu nó A-ổn định và $\lim_{z \to \infty} R(z) = 0$.
 :::
 
+::: lean def:stf-l-stable
+:::
+
 Phương pháp Euler ẩn là L-ổn định. Phương pháp hình thang và mọi phương pháp Gauss thì không. @fig:stf-l-stability so sánh $\lvert R(-x) \rvert$ với $e^{-x}$ cho bốn phương pháp. Với $x \le 1$, cả bốn trùng với hàm mũ, và chúng khác nhau khi $x$ lớn, ở đó chỉ các phương pháp L-ổn định làm tắt dần. Sự tắt dần của một phương pháp L-ổn định có thể yếu khi $x$ vừa phải: Radau IIA bậc 5 có $R(z) \approx -3/z$, lớn hơn giá trị $1/(1 + x)$ của phương pháp Euler ẩn khi $x > 15$, nhưng nó tiến về 0.
 
 ::: figure fig:stf-l-stability {fig=c1-stf-l-stability width=0.8}
@@ -73,6 +85,9 @@ Với các phương pháp đa bước, rào cản thứ hai của @sec:stf-secon
 
 ::: definition def:stf-a-alpha (Phương pháp A(α)-ổn định)
 Cho $0 < \alpha \le \pi/2$. Một phương pháp là **A(α)-ổn định** nếu miền của nó chứa hình quạt $\{ z \ne 0 : \lvert \arg(-z) \rvert \le \alpha \}$.
+:::
+
+::: lean def:stf-a-alpha
 :::
 
 Tính A-ổn định là tính A($\pi/2$)-ổn định. Trong @fig:stf-bdf-regions, các tia nét đứt đánh dấu hình quạt lớn nhất như vậy với BDF1 đến BDF6. Góc này là giá trị nhỏ nhất của $\lvert \arg(-z) \rvert$ trên các điểm $z$ của quỹ tích biên nằm trong nửa mặt phẳng trái. BDF1 và BDF2 là A-ổn định, và BDF3 đến BDF6 có $\alpha = 86.03°$, $73.35°$, $51.84°$ và $17.84°$. Một $\alpha$ nhỏ là một giới hạn thật: một trị riêng có $\arg(-\lambda)$ gần $90°$, như với một dao động tắt dần yếu, có thể không ổn định với BDF6 ở một bước vừa phải.

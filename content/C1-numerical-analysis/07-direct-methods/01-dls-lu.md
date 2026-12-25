@@ -22,6 +22,9 @@ $$ y_i = \Bigl( b_i - \sum_{j < i} l_{ij} y_j \Bigr) \Big/ l_{ii} , \qquad i = 1
 [[back-substitution|Back substitution]] solves $Ux = y$ for an upper triangular $U$ in the same way from the bottom up.
 :::
 
+::: lean def:dls-forward-substitution
+:::
+
 ```go file=examples/C1/linsys/linsys.go region=forward-sub
 for i := 0; i < n; i++ {
     s := b[i]
@@ -66,6 +69,9 @@ $$ \sum_{m = 1}^{n - 1} (2m^{2} + m) = \frac{(n - 1) n (2n - 1)}{3} + \frac{n(n 
 Row $i$ of back substitution costs $n - i$ multiplications, $n - i$ subtractions and one division, and $\sum_{i = 1}^{n} (2(n - i) + 1) = n^{2}$. With a unit diagonal the divisions go, which leaves $n^{2} - n$.
 :::
 
+::: lean prop:dls-flops
+:::
+
 @fig:dls-flops shows the time of the Go program against $n$. The slope of the line through the points is close to 3, as the count predicts. The speed is between $5 \cdot 10^{8}$ and $10^{9}$ flops per second, and it is lower for large $n$, when the matrix no longer fits in the fast memory of the processor. Library programs reorder the loops into blocks and reach far higher speeds on the same machine, with the same rounding errors.
 
 ::: figure fig:dls-flops {fig=c1-dls-flops width=0.85}
@@ -76,7 +82,7 @@ The time of the Go function `Factor` with partial pivoting against $n$, on scale
 
 Each line of forward substitution is an inner product followed by a division, so the rounding errors of Chapter 1 apply.
 
-::: theorem thm:dls-triangular-backward (Backward error of a triangular solve)
+::: theorem thm:dls-triangular-backward (Backward error of a triangular solve) {lean="none: the proof is long: an induction on the rows in the standard model of this library"}
 Let $L$ be lower triangular of order $n$ with $nu < 1$, and let $\hat{y}$ be computed by forward substitution in floating point. Then
 $$ (L + \Delta L) \hat{y} = b , \qquad \lvert \Delta l_{ij} \rvert \le \gamma_n \lvert l_{ij} \rvert \ \text{for all } i, j . $$ {#eq:dls-triangular-backward}
 The same holds for back substitution with an upper triangular matrix.

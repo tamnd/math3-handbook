@@ -1,7 +1,7 @@
 ---
 title: "Các bộ ba sl2"
 source: content/A9-lie-algebras/02-sl2-representations/05-sltw-triples.md
-source_hash: "d920cb37"
+source_hash: "d5eaa929"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:sltw-triple (Bộ ba sl2)
 Cho $L$ là một đại số Lie trên $\mathbb{C}$. Một **bộ ba sl2** trong $L$ là một bộ ba $(x, t, y)$ các phần tử của $L$, không cùng bằng $0$, với
 $$ [t, x] = 2x, \qquad [t, y] = -2y, \qquad [x, y] = t . $$ {#eq:sltw-triple}
+:::
+
+::: lean def:sltw-triple
 :::
 
 Đây là các móc @eq:lalg-sl2-table với $x, t, y$ thay cho $e, h, f$. Vậy một bộ ba sl2 cũng chính là một [[lie-algebra-homomorphism|đồng cấu đại số Lie]] khác không $\varphi : \mathfrak{sl}_2 \to L$, với $\varphi(e) = x$, $\varphi(h) = t$ và $\varphi(f) = y$. Hạt nhân của $\varphi$ là một iđêan của $\mathfrak{sl}_2$ khác $\mathfrak{sl}_2$, và $\mathfrak{sl}_2$ đơn (@thm:lalg-sl2-simple), nên $\varphi$ là đơn ánh. Vậy $x$, $t$, $y$ độc lập tuyến tính, và không gian sinh bởi chúng là một đại số con đẳng cấu với $\mathfrak{sl}_2$.
@@ -30,7 +33,7 @@ Thật vậy $[t', E_{12}] = (2 - 0)E_{12}$ và $[t', E_{23}] = (0 + 2)E_{23}$, 
 
 Hai bộ ba tác động lên môđun tự nhiên $\mathbb{C}^3$ theo hai cách khác nhau. Dưới @eq:sltw-root-triple, $t$ có các trị riêng $1, -1, 0$, và $\mathbb{C}^3 = V(1) \oplus V(0)$, với các hạng tử $\langle \mathbf{e}_1, \mathbf{e}_2 \rangle$ và $\langle \mathbf{e}_3 \rangle$. Dưới @eq:sltw-principal-triple, $t'$ có các trị riêng $2, 0, -2$. Vectơ $\mathbf{e}_1$ nguyên thủy có trọng $2$, nên nó sinh ra một bản sao của $V(2)$, và đó là toàn bộ $\mathbb{C}^3$.
 
-::: proposition prop:sltw-sl3-restrictions (Môđun phụ hợp của $\mathfrak{sl}_3$ dưới hai bộ ba)
+::: proposition prop:sltw-sl3-restrictions (Môđun phụ hợp của $\mathfrak{sl}_3$ dưới hai bộ ba) {lean="none: a computation with explicit matrices of sl3 and two triples; Mathlib has no such example"}
 Như một môđun trên $\mathfrak{sl}_2$, môđun phụ hợp của $\mathfrak{sl}_3(\mathbb{C})$ đẳng cấu với
 
 1. $V(2) \oplus V(1) \oplus V(1) \oplus V(0)$ dưới bộ ba @eq:sltw-root-triple;

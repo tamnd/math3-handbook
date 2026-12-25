@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/11-coefficient-asymptotics/exercises.md
-source_hash: "ccb251d9"
+source_hash: "0651c2bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Tìm các điểm kỳ dị trội của mỗi hàm và dạng tiệm cận củ
 :::
 
 ::: exercise exr:acf-factorial-bound {level=1}
-1. Dùng @thm:acf-saddle-bound với $A(r) = e^{r}$ và $r = n/2$, $r = n$ và $r = 2n$ để chặn $1/n!$, và so sánh ba chặn khi $n = 10$.
+1. Dùng @thm:acf-saddle-bound với $A(r) = e^{r}$ và $r = n/2$, $r = n$ và $r = 2n$ để chặn $1/n!$, và so sánh ba cận khi $n = 10$.
 2. Dùng $A(r) = e^{2r}$ để chặn $2^n/n!$, và tìm $r$ tốt nhất.
 3. Chứng minh rằng $\binom{m}{n} \le (em/n)^n$ với $A(r) = (1 + r)^m \le e^{mr}$.
 :::
@@ -43,19 +43,19 @@ Tìm các điểm kỳ dị trội của mỗi hàm và dạng tiệm cận củ
 
 ::: exercise exr:acf-no-short-cycles {level=2}
 1. Chứng minh rằng các hoán vị của $[n]$ không có chu trình độ dài 1 hoặc 2 có hàm sinh mũ $e^{-z - z^2/2}/(1 - z)$.
-2. Chứng minh rằng số các hoán vị này là số nguyên gần $n! \, e^{-3/2}$ nhất khi $n$ lớn, và tìm số hạng sai số của @thm:acf-meromorphic.
+2. Gọi $a_n$ là số các hoán vị này. Chứng minh rằng $a_n / n! = e^{-3/2} + O(r^{-n})$ với mọi $r > 1$, nên $a_n \sim n! \, e^{-3/2}$. Số $a_n$ có phải là số nguyên gần $n! \, e^{-3/2}$ nhất hay không, như với các hoán vị không điểm bất động của @prop:acf-derangements? Hãy thử $n = 5$ và $n = 10$.
 3. Tổng quát hóa cho các hoán vị không có chu trình độ dài nhiều nhất $m$.
 :::
 
 ::: exercise exr:acf-bell-bound {level=2}
 1. Dùng @prop:acf-bell-bound với $r = \log n$ thay cho điểm yên ngựa để chứng minh $B_n \le n! \, e^{n - 1}/(\log n)^n$ với $n \ge 2$.
 2. Với $\log n! \le \log n + n \log n - n + 1$ từ chứng minh của @prop:acf-partition-lower, suy ra $B_n \le n \, (n/\log n)^n$.
-3. So sánh chặn này với $B_{10} = 115975$ và với chặn tại điểm yên ngựa.
+3. So sánh cận này với $B_{10} = 115975$ và với cận tại điểm yên ngựa.
 :::
 
 ::: exercise exr:acf-motzkin-growth {level=2}
 1. Chứng minh rằng $M_n \le 3^n$, vì một đường Motzkin là một từ trên ba chữ cái.
-2. Dùng $M_n = \sum_k \binom{n}{2k} C_k$ của @eq:smb-motzkin, chặn dưới của @ex:acf-catalan-growth và $\sum_k \binom{n}{2k} 4^k = \bigl(3^n + (-1)^n\bigr)/2$ để chứng minh $M_n \ge (3^n - 1)/\bigl(2(n + 1)^2\bigr)$.
+2. Dùng $M_n = \sum_k \binom{n}{2k} C_k$ của @eq:smb-motzkin, cận dưới của @ex:acf-catalan-growth và $\sum_k \binom{n}{2k} 4^k = \bigl(3^n + (-1)^n\bigr)/2$ để chứng minh $M_n \ge (3^n - 1)/\bigl(2(n + 1)^2\bigr)$.
 3. Kết luận rằng tốc độ tăng là 3, và so sánh với @ex:acf-motzkin.
 :::
 
@@ -124,7 +124,7 @@ Bài báo của Hayman mở rộng công thức Stirling cho một lớp hàm.
 ::: exercise exr:acf-erdos {level=4 source=erdos1942}
 Erdős đưa ra một chứng minh sơ cấp của @thm:acf-partition-log.
 
-1. Chứng minh $n \, p(n) = \sum_{k=1}^n \sigma(k) \, p(n - k)$ bằng cách lấy đạo hàm logarit của tích cho $P(x)$.
+1. Chứng minh $n \, p(n) = \sum_{k=1}^n \sigma(k) \, p(n - k)$ bằng cách lấy đạo hàm lôgarit của tích cho $P(x)$.
 2. Theo phép quy nạp của ông để chứng minh $p(n) \ge e^{(c - \varepsilon)\sqrt n}$ với $n$ lớn, với $c = \pi \sqrt{2/3}$.
 3. Erdős cũng chứng minh $p(n) \sim a \, e^{c\sqrt n}/n$ với một hằng số $a$ chưa biết. Hardy và Ramanujan đã tìm ra hằng số nào?
 :::

@@ -18,12 +18,18 @@ So the sum of squared deviations from $c$ is smallest at $c = \bar{x}$, and only
 Write $x_i - c = (x_i - \bar{x}) + (\bar{x} - c)$ and expand the square. The sum of the cross terms is $2 (\bar{x} - c) \sum_i (x_i - \bar{x})$, and $\sum_i (x_i - \bar{x}) = n\bar{x} - n\bar{x} = 0$. The last term $n (\bar{x} - c)^2$ is positive unless $c = \bar{x}$.
 :::
 
+::: lean prop:desc-mean-minimizes
+:::
+
 ::: proposition prop:desc-median-minimizes (A median minimizes absolute deviations)
 Let $g(c) = \sum_{i=1}^n \lvert x_i - c \rvert$. If $n$ is odd, $g$ has its least value at the median $x_{((n+1)/2)}$ only. If $n$ is even, $g$ has its least value at each point of the interval $[x_{(n/2)}, x_{(n/2+1)}]$, and so at the median.
 :::
 
 ::: proof
 Each term $\lvert x_i - c \rvert$ is a continuous function of $c$ with the slope $-1$ for $c < x_i$ and $+1$ for $c > x_i$. So $g$ is continuous and piecewise linear. At a point $c$ that is not a data value, its slope is $L(c) - R(c)$, where $L(c)$ is the number of values below $c$ and $R(c) = n - L(c)$ the number above $c$. The slope is negative while fewer than $\frac{n}{2}$ values lie below $c$, and positive once more than $\frac{n}{2}$ do. For odd $n$ the slope changes sign at $x_{((n+1)/2)}$, so $g$ decreases up to this point and increases after it. For even $n$ the slope is 0 between $x_{(n/2)}$ and $x_{(n/2+1)}$, so $g$ is constant there. It decreases before this interval and increases after it.
+:::
+
+::: lean prop:desc-median-minimizes
 :::
 
 @fig:desc-mean-median shows the two functions for the sleep data. The sum of squares is a parabola with its vertex at $\bar{x} = 1.58$. The sum of absolute values is a broken line with its least value on $[1.3, 1.3]$, the one point 1.3, because the two middle values are equal.
@@ -40,6 +46,9 @@ The mean uses all the values with equal weight, and the median uses only the mid
 Let $0 \le \alpha < \frac12$ and $g = \lfloor \alpha n \rfloor$. The **trimmed mean** of the data at the level $\alpha$ is
 $$ \bar{x}_\alpha = \frac{1}{n - 2g} \sum_{i = g + 1}^{n - g} x_{(i)} , $$
 the mean of the values that remain after the $g$ least and the $g$ greatest values are removed.
+:::
+
+::: lean def:desc-trimmed-mean
 :::
 
 For $\alpha = 0$ the trimmed mean is the mean. When $\alpha$ is close to $\frac12$, it keeps only the one or two middle values, so it is the median. The levels $\alpha = 0.1$ and $\alpha = 0.2$ are common. Judges of diving and figure skating use the same idea when they drop the highest and the lowest scores. The code sorts the data and adds the middle part:
@@ -69,6 +78,9 @@ $$ S_n^2 = \frac{1}{n - 1} \sum_{i=1}^n (X_i - \overline{X}_n)^2 , $$
 and its square root $S_n$ is the sample standard deviation. The same sum divided by $n$ is written $\hat{\sigma}_n^2$, so $\hat{\sigma}_n^2 = \frac{n - 1}{n} S_n^2$.
 :::
 
+::: lean def:desc-sample-variance
+:::
+
 On data, $s^2$ and $s$ are the values of $S_n^2$ and $S_n$; $s$ is the sample standard deviation of S22. The divisor $n - 1$ has a reason, and the next proposition gives it.
 
 ::: proposition prop:desc-variance-identity (The variance identity)
@@ -81,6 +93,9 @@ If $X_1, \ldots, X_n$ is an i.i.d. sample from a law with the variance $\sigma^2
 The first claim is @prop:desc-mean-minimizes with $c = 0$. For the second, let $\mu$ be the mean of the law and use @prop:desc-mean-minimizes with $c = \mu$:
 $$ \sum_{i=1}^n (X_i - \mu)^2 = \sum_{i=1}^n (X_i - \overline{X}_n)^2 + n (\overline{X}_n - \mu)^2 . $$
 Take expectations. The left side has the mean $n \sigma^2$. By @thm:variance-of-sum the mean $\overline{X}_n$ has the variance $\frac{\sigma^2}{n}$, so the last term has the mean $\sigma^2$. So the middle sum has the mean $(n - 1) \sigma^2$, and dividing by $n - 1$ gives $\mathbb{E}[S_n^2] = \sigma^2$.
+:::
+
+::: lean prop:desc-variance-identity
 :::
 
 ## Computing the variance
@@ -125,6 +140,9 @@ The sample standard deviation uses squares, so one wild value can make it as lar
 
 ::: definition def:desc-mad (Median absolute deviation)
 Let $m$ be the median of the data $x_1, \ldots, x_n$. The **median absolute deviation** is the median of the distances $\lvert x_1 - m \rvert, \ldots, \lvert x_n - m \rvert$. We write it $\operatorname{MAD}$.
+:::
+
+::: lean def:desc-mad
 :::
 
 For normal data the MAD is smaller than the standard deviation. If $X$ is normal with mean $\mu$ and standard deviation $\sigma$, then the median of $\lvert X - \mu \rvert$ is $\sigma \, \Phi^{-1}(\frac34) \approx 0.6745 \, \sigma$. So $1.4826 \cdot \operatorname{MAD}$ estimates $\sigma$ for normal data, and the package has this factor as the constant `MADNormal`.

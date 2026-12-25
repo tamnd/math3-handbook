@@ -30,6 +30,9 @@ The product $Ax$ costs $2 \operatorname{nnz}(A)$ flops, where $\operatorname{nnz
 Let $A = LU$ be computed by elimination. An entry $(i, j)$ with $a_{ij} = 0$ and $l_{ij} \ne 0$ or $u_{ij} \ne 0$ is a **fill-in** entry. The fill-in of the factorization is the set of these entries.
 :::
 
+::: lean def:dls-fill-in
+:::
+
 The fill-in depends strongly on the order of the unknowns. @fig:dls-arrow shows the extreme case.
 
 ::: figure fig:dls-arrow {fig=c1-dls-arrow width=0.8}
@@ -44,7 +47,7 @@ Non-example: a band matrix without pivoting has fill only inside its band (@prop
 
 For a matrix with a symmetric pattern of nonzeros, such as a positive definite matrix, the fill is best seen on a graph. The graph $G(A)$ has the vertices $1, \dots, n$ and an edge $\{i, j\}$ whenever $i \ne j$ and $a_{ij} \ne 0$.
 
-::: proposition prop:dls-graph-elimination (Elimination on the graph)
+::: proposition prop:dls-graph-elimination (Elimination on the graph) {lean="none: the statement uses the assumption that no numbers cancel exactly, which is not a property of the matrix alone"}
 Let $A$ have a symmetric pattern, and eliminate the unknown $k$ first. Unless numbers cancel exactly, the graph of the remaining block is obtained from $G(A)$ by deleting the vertex $k$ and joining every two neighbours of $k$ by an edge. The new edges are the fill-in of the step.
 :::
 

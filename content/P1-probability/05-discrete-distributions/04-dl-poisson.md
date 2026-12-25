@@ -12,6 +12,9 @@ $$ \mathbb{P}(X = k) = e^{-\lambda} \frac{\lambda^k}{k!} , \qquad k = 0, 1, 2, \
 We write $X \sim \operatorname{Poisson}(\lambda)$.
 :::
 
+::: lean def:poisson
+:::
+
 The numbers are positive, and they add up to $e^{-\lambda} e^{\lambda} = 1$ by the exponential series. So the definition gives a probability mass function. Siméon Denis Poisson found the law in 1837, as a limit of the binomial law [@poisson1837].
 
 ::: theorem thm:poisson-mean-variance (Mean and variance of the Poisson law)
@@ -56,6 +59,9 @@ $$ -x - 2x^2 \le -\frac{x}{1 - x} \le \log(1 - x) \le -x . $$
 The left inequality holds because $\frac{x}{1-x} = x + \frac{x^2}{1 - x}$ and $\frac{1}{1-x} \le 2$. Put $x = p_n$ and multiply by $n$:
 $$ -n p_n - 2 (n p_n) p_n \le n \log(1 - p_n) \le -n p_n . $$
 Both bounds tend to $-\lambda$, since $n p_n \to \lambda$ and $p_n \to 0$. So $n \log(1 - p_n) \to -\lambda$. The exponential function is continuous, so $(1 - p_n)^n = e^{n \log(1 - p_n)} \to e^{-\lambda}$.
+:::
+
+::: lean thm:poisson-limit
 :::
 
 With $p_n = \lambda / n$, the limit $(1 - \lambda/n)^n \to e^{-\lambda}$ is the limit $(1 + x/n)^n \to e^x$ of the calculus course (@prop:elem-exp-limit). The proof above works for every sequence with $n p_n \to \lambda$. @fig:dl-poisson-limit shows how fast the binomial laws approach the limit.

@@ -1,7 +1,7 @@
 ---
 title: "Một nhân nhỏ"
 source: content/F7-type-theory/09-inductive-constructions/06-cic-kernel.md
-source_hash: "448339b2"
+source_hash: "ce17c7ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Luồng dữ liệu của nhân. Một khai báo được phân tích cú pháp 
 Để kiểm tra $t : A$, ta tìm ra rằng $A$ có một loại, suy ra một kiểu của $t$, và kiểm tra rằng kiểu đó chuyển đổi được thành $A$. Để thêm một khai báo, ta kiểm tra năm điều kiện của @def:cic-inductive theo thứ tự. Để thêm một định nghĩa $c : A := d$, ta kiểm tra $d : A$ và cho $c$ độ cao lớn hơn một so với độ cao lớn nhất của một định nghĩa trong $d$.
 :::
 
+::: lean alg:cic-kernel
+:::
+
 Bước 5 là chỗ duy nhất mà nhân so sánh các kiểu, trong vùng `cic-infer-app` của `kernel.go`.
 
 ::: algorithm alg:cic-whnf (Dạng chuẩn tắc đầu yếu)
@@ -36,7 +39,10 @@ Bước 5 là chỗ duy nhất mà nhân so sánh các kiểu, trong vùng `cic-
 5. Ngược lại, trả về $t$.
 :::
 
-::: algorithm alg:cic-defeq (Phép chuyển đổi với các bước được in ra)
+::: lean alg:cic-whnf
+:::
+
+::: algorithm alg:cic-defeq (Phép chuyển đổi với các bước được in ra) {lean="none: chỉ câu trả lời có được chứng minh là đúng; việc câu trả lời không nghĩa là các hạng thức không chuyển đổi được cần tính hợp lưu, mà Lean chưa có"}
 Đầu vào: hai hạng thức $a$ và $b$. Đầu ra: $a \equiv b$ hay không, và danh sách các bước đã dùng.
 
 1. Nếu $a$ và $b$ bằng nhau sai khác tên của các biến bị buộc, trả về có.
@@ -78,6 +84,9 @@ Nhân in ra, từ phán đoán trong cùng ra ngoài,
 Mỗi dòng là một quy tắc của @def:cic-judgement: const hai lần, app hai lần, λ, và quy tắc chuyển đổi ở cuối, với các bước biện minh cho $\mathrm{Nat.add}\,n\,0 \equiv n$. Với phán đoán thứ hai, kiểu suy ra vẫn như vậy, và phép kiểm tra chuyển đổi đi tới việc so $\mathrm{Nat.rec}\,(\lambda \_.\,\mathrm{Nat})\,0\,(\lambda (k\,\mathit{ih} : \mathrm{Nat}).\,\mathrm{Nat.succ}\,\mathit{ih})\,n$ với $n$. Hạng thức thứ nhất là một hàm đệ quy nguyên thủy có tiền đề chính là biến $n$, nên cả hai đều là dạng chuẩn tắc đầu yếu, với các đầu khác nhau, và phép kiểm tra trả lời không.
 :::
 
+::: lean prop:cic-nat-add
+:::
+
 @fig:cic-trace vẽ vết này thành một cây. Không có η, hai hạng thức là hai dạng chuẩn tắc phân biệt, nên theo phần 1 của @thm:cic-confluence chúng không chuyển đổi được thành nhau, và phán đoán thứ hai không đúng. Nhân dừng với thông báo `Π(n : Nat). Eq Nat n n ≢ Π(n : Nat). Eq Nat (Nat.add 0 n) n`. Mệnh đề này vẫn đúng, bằng quy nạp: một hạng thức với $\mathrm{Nat.rec}.\{0\}$ và `Eq.rec` chứng minh nó, và nhân chấp nhận hạng thức đó với 65 dòng vết. Trong Lean, `example (n : Nat) : n + 0 = n := rfl` được chấp nhận, còn cùng câu lệnh đó với `0 + n` thất bại với lỗi không khớp kiểu.
 
 ::: figure fig:cic-trace {fig=f7-cic-trace width=1.0}
@@ -90,6 +99,9 @@ Nếu nhân chấp nhận các khai báo của một môi trường $\mathcal{E}
 
 ::: proof
 Trước hết, mỗi bước mà @alg:cic-whnf thực hiện là một bước của $\to$. Mỗi câu trả lời có của @alg:cic-defeq đến từ đẳng thức sai khác tên biến bị buộc, từ các bước của $\to$, từ tính tương đẳng trên các phần, hoặc từ η. Vậy $a \equiv b$ mỗi khi phép kiểm tra nói có. Tiếp theo, bằng quy nạp theo các lời gọi của @alg:cic-kernel, một kiểu $B$ được trả về cho $t$ trong $\Gamma$ cho ta $\mathcal{E}; \Gamma \vdash t : B$. Các ngữ cảnh nảy sinh đều hợp lệ, vì một ràng buộc $x : A$ chỉ được thêm vào sau khi $A$ có một loại. Các bước 1 đến 3 là các quy tắc cho loại, biến, hằng và Π. Ở bước 4, kiểu $B$ của thân là một loại hoặc có một loại, theo việc định kiểu của các kiểu, nên $\Pi x{:}A.B$ có một loại và quy tắc cho λ áp dụng được. Ở bước 5, kiểu của $f$ chuyển đổi thành $\Pi x{:}A.B$, và kiểu của $a$ chuyển đổi thành $A$. Kiểu Π có một loại nhờ tính bảo toàn kiểu qua rút gọn, và hai lần dùng quy tắc chuyển đổi cùng quy tắc cho phép áp dụng cho ta $f\,a : B[x := a]$. Một phép kiểm tra $t : A$ thêm một lần dùng quy tắc chuyển đổi nữa, với loại của $A$ được tìm trước. Về môi trường, mỗi định nghĩa được kiểm tra trước khi nó đi vào. Mỗi khai báo chỉ được chấp nhận khi hàm tạo kiểu và các hàm tạo của nó có loại, khi tính dương ngặt đúng với các tham số đồng nhất, như `indt.Positive` kiểm tra, và khi các cấp thỏa mãn điều kiện 5, nên nó chấp nhận được.
+:::
+
+::: lean prop:cic-kernel-sound
 :::
 
 Chiều ngược lại là tính đầy đủ: nhân chấp nhận mọi phán đoán đúng. Nó cần tính chuẩn hóa, để mỗi lời gọi đều kết thúc, và nó không đúng với Lean, như @sec:cic-limits cho thấy.

@@ -1,0 +1,12 @@
+key: stein1956
+type: article
+authors: [Elias M. Stein]
+title: Interpolation of linear operators
+journal: Transactions of the American Mathematical Society
+volume: 83
+number: 2
+year: 1956
+pages: 482-492
+doi: 10.1090/S0002-9947-1956-0082586-0
+open: true
+note: Extends the convexity theorem of Riesz and Thorin to families of operators that depend analytically on a parameter in a strip.

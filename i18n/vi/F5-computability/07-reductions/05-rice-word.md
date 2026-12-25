@@ -1,7 +1,7 @@
 ---
 title: Từ, nhóm và viên gạch
 source: content/F5-computability/07-reductions/05-rice-word.md
-source_hash: "0c8712c0"
+source_hash: "8c7d36b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,10 @@ Cho $\Sigma$ là một bảng chữ cái hữu hạn.
 3. **Bài toán từ cho nửa nhóm** hỏi, với một hệ Thue và hai từ $x$ và $y$, có $x \sim y$ hay không.
 :::
 
-Quan hệ $\sim$ là một quan hệ tương đương, và $x \sim y$ kéo theo $z x z' \sim z y z'$. Vậy các lớp của những từ khác rỗng lập thành một nửa nhóm với phép ghép nối, nửa nhóm có các phần tử sinh $\Sigma$ và các hệ thức $u = v$. Mọi nửa nhóm có biểu diễn hữu hạn đều xuất hiện theo cách này, và $x \sim y$ nói rằng $x$ và $y$ là cùng một phần tử.
+::: lean def:rice-thue-system
+:::
+
+Quan hệ $\sim$ là một quan hệ tương đương, và $x \sim y$ kéo theo $z x z' \sim z y z'$. Vậy các lớp của những từ khác rỗng lập thành một nửa nhóm với phép ghép nối, nửa nhóm có các phần tử sinh $\Sigma$ và các hệ thức $u = v$. Mọi nửa nhóm có trình bày hữu hạn đều xuất hiện theo cách này, và $x \sim y$ nói rằng $x$ và $y$ là cùng một phần tử.
 
 ## Hệ của một máy
 
@@ -33,8 +36,8 @@ Mỗi quy tắc có đúng một trạng thái ở mỗi vế, nên mọi từ m
 Phép suy dẫn $[H]$ từ $[A]$ trong hệ của hải ly bận rộn có hai trạng thái. Mỗi mũi tên là một quy tắc, được ghi tên ở bên trái: các quy tắc $A] \to A \sqcup]$ và $B] \to B \sqcup]$ thêm một ký hiệu trống, các hàng của máy thực hiện các bước, và các quy tắc của $H$ xóa băng. Các bước mà máy thực hiện chiếm $6$ trong $12$ bước.
 :::
 
-::: theorem thm:rice-word-semigroups (Post, Markov)
-Có một hệ Thue $T$ sao cho $K \le_m \{ \pi(x, y) : x \sim y \text{ in } T \}$, với các từ được mã hóa bằng số. Vậy bài toán từ cho nửa nhóm là không quyết định được, ngay cả với một nửa nhóm cố định có biểu diễn hữu hạn.
+::: theorem thm:rice-word-semigroups (Post, Markov) {lean="none: chứng minh cần phép mã hóa các lần chạy của máy bằng quy tắc viết lại, và chứng minh này dài"}
+Có một hệ Thue $T$ sao cho $K \le_m \{ \pi(x, y) : x \sim y \text{ in } T \}$, với các từ được mã hóa bằng số. Vậy bài toán từ cho nửa nhóm là không quyết định được, ngay cả với một nửa nhóm cố định có trình bày hữu hạn.
 :::
 
 ::: proof
@@ -47,7 +50,7 @@ Chứng minh của Post cho thấy vì sao tính tất định quan trọng. M�
 
 Với nhóm, các hệ thức theo định nghĩa đúng theo cả hai chiều, và mỗi phần tử sinh có một phần tử nghịch đảo. Khi đó máy phải được mô phỏng bên trong một nhóm, việc này khó hơn nhiều.
 
-::: theorem thm:rice-word-groups (Novikov, Boone; chỉ phát biểu)
+::: theorem thm:rice-word-groups (Novikov, Boone; chỉ phát biểu) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Có một nhóm với hữu hạn phần tử sinh và hữu hạn hệ thức mà bài toán từ của nó không quyết định được.
 :::
 
@@ -72,7 +75,7 @@ Bên trái, bốn viên gạch đếm, với các màu $0$ và $1$ trên các c�
 
 Một cách lát mặt phẳng cho một cách lát mọi hình vuông. Ngược lại, giả sử mọi hình vuông cạnh $2n + 1$ đều có một cách lát. Khi đó mặt phẳng có một cách lát: các cách lát của những hình vuông quanh gốc tọa độ lập thành một cây vô hạn với hữu hạn nhánh tại mỗi nút, và bổ đề König cho một đường đi vô hạn. Vậy một tập viên gạch không lát được mặt phẳng thì thất bại trên một hình vuông nào đó, và một cuộc tìm kiếm trên các hình vuông sẽ tìm ra nó. Các tập không lát được mặt phẳng là liệt kê được.
 
-::: theorem thm:rice-tiling (Berger; chỉ phát biểu)
+::: theorem thm:rice-tiling (Berger; chỉ phát biểu) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Không có thuật toán nào quyết định, với mỗi tập hữu hạn các viên gạch Wang, nó có lát được mặt phẳng hay không.
 :::
 

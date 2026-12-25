@@ -1,7 +1,7 @@
 ---
 title: Mẫu chuẩn
 source: content/P1-probability/13-simulation/05-sim-normal.md
-source_hash: "ffb34118"
+source_hash: "2a6c4129"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ R = \sqrt{-2 \ln U_1} , \qquad \Theta = 2\pi U_2 , \qquad Z_1 = R \cos\Theta 
 Khi đó $Z_1$ và $Z_2$ độc lập, và mỗi biến có phân phối chuẩn tắc.
 :::
 
+::: lean thm:box-muller
+:::
+
 Chứng minh được để lại cho @exr:sim-box-muller-full. Bài tập đó tính mật độ của $(Z_1, Z_2)$ như trong @ex:jd-polar-normal, và dùng @thm:jd-change-of-variables của Chương 7, mà chứng minh dựa vào N2. Định lý ấy nói rằng nếu $T$ là một song ánh trơn giữa hai tập mở của mặt phẳng với ánh xạ ngược $S$ trơn, thì $T(X, Y)$ có mật độ $f(S(u, v)) \, |J_S(u, v)|$. Ở đây $f$ là mật độ của $(X, Y)$, và $J_S$ là định thức Jacobi của $S$.
 
 ::: algorithm alg:box-muller (Phép biến đổi Box-Muller)
@@ -24,6 +27,9 @@ Chứng minh được để lại cho @exr:sim-box-muller-full. Bài tập đó 
 1. Lấy $U_1$ đều trên $(0, 1]$ và $U_2$ đều trên $[0, 1)$.
 2. Đặt $R = \sqrt{-2 \ln U_1}$ và $\Theta = 2\pi U_2$.
 3. Trả về $R \cos\Theta$ và $R \sin\Theta$.
+:::
+
+::: lean alg:box-muller
 :::
 
 @fig:box-muller cho thấy ánh xạ làm gì. Dải $u_1 < e^{-2} \approx 0.135$ đi tới phần bên ngoài đường tròn bán kính 2, và đây là xác suất $\mathbb{P}(Z_1^2 + Z_2^2 > 4) = e^{-2}$.
@@ -42,7 +48,7 @@ Lấy $V_1$ và $V_2$ đều trên $(-1, 1)$, độc lập, cho đến khi $S = 
 
 ## Các phân phối chuẩn khác
 
-Phân phối chuẩn tắc cho mọi phân phối chuẩn khác qua các ánh xạ affine (@thm:normal-affine): $\mu + \sigma Z$ có phân phối $\mathcal N(\mu, \sigma^2)$. Các cặp có một hệ số tương quan cho trước cũng được tạo theo cách tương tự.
+Phân phối chuẩn tắc cho mọi phân phối chuẩn khác qua các ánh xạ afin (@thm:normal-affine): $\mu + \sigma Z$ có phân phối $\mathcal N(\mu, \sigma^2)$. Các cặp có một hệ số tương quan cho trước cũng được tạo theo cách tương tự.
 
 ::: example ex:sim-bivariate-normal (Một ví dụ mẫu: các cặp chuẩn tương quan)
 Cho $Z_1$ và $Z_2$ độc lập và có phân phối chuẩn tắc, cho $-1 < \rho < 1$, và đặt $X = Z_1$ và $Y = \rho Z_1 + \sqrt{1 - \rho^2} \, Z_2$. Khi đó $\operatorname{Var}(Y) = \rho^2 + (1 - \rho^2) = 1$ theo @thm:variance-of-sum, và $\operatorname{Cov}(X, Y) = \rho$ theo @prop:jd-covariance-rules. Vậy $(X, Y)$ là cặp chuẩn hai chiều chuẩn tắc với hệ số tương quan $\rho$ của @def:bivariate-normal.

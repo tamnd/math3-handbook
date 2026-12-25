@@ -54,7 +54,7 @@ A colouring of the places is a word of length $n$, so a necklace is a word up to
 The 6 turns of the places of a necklace with 6 beads. In each hexagon the arrows join $i$ to $i + r$, and each cycle of $\rho^r$ has its own colour. Below each hexagon are the number $\gcd(r, 6)$ of cycles and the number $2^{\gcd(r, 6)}$ of binary words that $\rho^r$ fixes. The mean of $64, 2, 4, 8, 4, 2$ is $84/6 = 14$.
 :::
 
-::: theorem thm:pol-necklaces (Counting necklaces)
+::: theorem thm:pol-necklaces (Counting necklaces) {lean="none: needs the count `k^gcd(r,n)` of colourings fixed by a rotation, which needs the cycles of rotations of `ZMod n`"}
 The number of necklaces with $n$ beads in $k$ colours is
 $$ N_k(n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, k^{n/d} . $$ {#eq:pol-necklaces}
 :::
@@ -99,7 +99,7 @@ Each bracelet is one necklace or the union of two necklaces that are mirror imag
 The words $001011$ and $001101$ are in different necklaces: no turn takes one to the other. A reflection does, so they are one bracelet. The right circle is the mirror image of the left one in the dashed line, and each word is read clockwise from the bead with the coloured mark.
 :::
 
-::: theorem thm:pol-bracelets (Counting bracelets)
+::: theorem thm:pol-bracelets (Counting bracelets) {lean="none: rests on necklaces and the reflections"}
 The number of bracelets with $n$ beads in $k$ colours is
 $$ \frac{1}{2} N_k(n) + \begin{cases} \tfrac{1}{2} k^{(n+1)/2} & n \text{ odd} , \\ \tfrac{1}{4} \bigl( k^{n/2} + k^{n/2 + 1} \bigr) & n \text{ even} . \end{cases} $$ {#eq:pol-bracelets}
 :::

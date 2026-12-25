@@ -1,14 +1,14 @@
 ---
 title: Dạng chính tắc gần một điểm chính quy
 source: content/G4-manifolds/05-vector-fields-flows/07-vff-canonical.md
-source_hash: "f5c94064"
+source_hash: "75e81f72"
 translator: agent
 reviewed_by: ""
 ---
 
 Một điểm $p$ với $X_p \ne 0$ là một điểm chính quy của trường $X$, và một điểm với $X_p = 0$ là một điểm kỳ dị. Gần một điểm chính quy, mọi trường đều trông giống nhau: sau một phép đổi bản đồ, nó là trường hằng $\partial/\partial x^1$. Các đường cong tích phân trở thành các đường thẳng song song $x^2, \dots, x^n$ bằng hằng số, như trong @fig:vff-flow-box.
 
-::: theorem thm:vff-flow-box (Định lý hộp dòng)
+::: theorem thm:vff-flow-box (Định lý hộp dòng) {lean="none: chứng minh cần định lý hàm ngược cho đa tạp, mà Mathlib không có"}
 Cho $X$ là một trường vectơ trơn trên $M$ và $p \in M$ với $X_p \ne 0$. Có một bản đồ trơn $(U, (x^i))$ tại $p$ mà trong đó $X = \partial/\partial x^1$ trên $U$.
 :::
 

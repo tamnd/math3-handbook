@@ -1,7 +1,7 @@
 ---
 title: Định lý trù mật
 source: content/F6-category-theory/11-kan-extensions/05-kan-density.md
-source_hash: "7534b45f"
+source_hash: "df9af634"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Mỗi tiền bó là một đối giới hạn của các tiền bó biểu di�
 
 ::: proof
 Theo dạng đối ngẫu của @thm:lim-pointwise, ta chỉ cần kiểm tra đối giới hạn tại mỗi vật $x$. Theo @prop:lim-set, đối giới hạn của các tập $\mathsf{y}(c)(x) = \mathcal{C}(x, c)$ là tập các cặp $[(c, p), f]$ với $f \colon x \to c$, lấy thương theo quan hệ sinh bởi $[(c', p'), g] \sim [(c, p), f \circ g]$ với mỗi cấu xạ $f \colon (c', p') \to (c, p)$. Đối nón biến $[(c, p), f]$ thành $P(f)(p)$. Cấu xạ $f \colon (x, P(f)(p)) \to (c, p)$ của $\operatorname{el}(P)$ cho $[(x, P(f)(p)), 1_x] \sim [(c, p), f]$. Vậy mỗi lớp chứa một cặp $[(x, q), 1_x]$, và ánh xạ biến cặp này thành $q$. Hai lớp có cùng ảnh $q$ đều chứa $[(x, q), 1_x]$, nên chúng bằng nhau, và ánh xạ là một song ánh.
+:::
+
+::: lean thm:kan-density
 :::
 
 Kết quả này là **định lý trù mật**: các tiền bó biểu diễn được là trù mật, vì mỗi tiền bó được dán từ chúng. @fig:kan-density tính đối giới hạn cho một tiền bó trên $\mathsf{2}$.
@@ -54,6 +57,9 @@ Một vật của $(\mathsf{y} \downarrow P)$ là một cặp $(c, a)$ với $a 
 Với ý 2, một cấu xạ từ đối giới hạn @eq:kan-realization tới $e$ là một đối nón, tức là một họ cấu xạ $F(c) \to e$, nghĩa là một họ phần tử của $R(e)(c)$. Điều kiện đối nón nói rằng họ này là một phép biến đổi tự nhiên $P \Rightarrow R(e)$, và @exr:kan-yoneda-unique kiểm tra các chi tiết.
 
 Với ý 3, viết $P$ dưới dạng đối giới hạn @eq:kan-density. Khi đó $L(P) \cong \operatorname{colim} L(\mathsf{y}(c)) \cong \operatorname{colim} F(c)$, và các đẳng cấu này tự nhiên theo $P$.
+:::
+
+::: lean thm:kan-yoneda-extension
 :::
 
 Ý 3 nói rằng $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$ là đối đầy đủ hóa tự do của $\mathcal{C}$: một hàm tử từ nó bảo toàn đối giới hạn được xác định bởi các giá trị của nó trên các tiền bó biểu diễn được. @fig:kan-yoneda-extension tính một mở rộng.

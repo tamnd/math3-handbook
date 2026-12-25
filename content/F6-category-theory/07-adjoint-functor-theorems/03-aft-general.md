@@ -10,6 +10,9 @@ This section puts the two previous ones together. A left adjoint at $X$ is an in
 Let $G \colon \mathcal{D} \to \mathcal{C}$ be a functor, and let $X$ be an object of $\mathcal{C}$. The **comma category** $(X \downarrow G)$ has as objects the pairs $(A, a)$ of an object $A$ of $\mathcal{D}$ and a morphism $a \colon X \to G(A)$. A morphism $(A, a) \to (B, b)$ is a morphism $h \colon A \to B$ of $\mathcal{D}$ with $G(h) \circ a = b$. Composites and identities are those of $\mathcal{D}$.
 :::
 
+::: lean def:aft-comma
+:::
+
 The functor $(A, a) \mapsto A$ is the forgetful functor of $(X \downarrow G)$ to $\mathcal{D}$. The hom-set from $(A, a)$ to $(B, b)$ is a subset of $\mathcal{D}(A, B)$, so $(X \downarrow G)$ is locally small. When $\mathcal{C} = \mathsf{Set}$ and $X = \{\ast\}$, a morphism $\{\ast\} \to G(A)$ is an element of $G(A)$. Then $(\{\ast\} \downarrow G)$ is the category of elements $\operatorname{el}(G)$ of @def:yon-elements. In general, $(X \downarrow G) = \operatorname{el}(\mathcal{C}(X, G(-)))$. Three instances follow.
 
 1. Let $U \colon \mathsf{Grp} \to \mathsf{Set}$ be the forgetful functor, and let $S$ be a set. An object of $(S \downarrow U)$ is a group $H$ with a map $f \colon S \to H$, and a morphism is a homomorphism that commutes with the maps from $S$.
@@ -24,6 +27,9 @@ A pair $(A, \eta)$ is a universal arrow from $X$ to $G$ exactly when it is an in
 By @def:adj-universal-arrow, $(A, \eta)$ is universal when each object $(Y, f)$ of $(X \downarrow G)$ has exactly one $h \colon A \to Y$ with $G(h) \circ \eta = f$. These $h$ are the morphisms $(A, \eta) \to (Y, f)$, so this says that $(A, \eta)$ is initial. The second statement follows by @thm:adj-universal-arrows.
 :::
 
+::: lean lem:aft-comma-initial
+:::
+
 ::: lemma lem:aft-comma-complete (Comma categories are complete)
 Let $\mathcal{D}$ be complete, and let $G \colon \mathcal{D} \to \mathcal{C}$ preserve limits. Then $(X \downarrow G)$ is complete for each object $X$ of $\mathcal{C}$, and its forgetful functor to $\mathcal{D}$ preserves limits.
 :::
@@ -34,12 +40,18 @@ Let $K \colon J \to (X \downarrow G)$ be a diagram with $J$ small, with $K(j) = 
 Let $(B, b)$ be an object with a cone of morphisms $q_j \colon (B, b) \to (A_j, a_j)$. The $q_j$ form a cone over $j \mapsto A_j$ in $\mathcal{D}$, so there is exactly one $m \colon B \to L$ with $p_j \circ m = q_j$ for all $j$. Then $G(p_j) \circ G(m) \circ b = G(q_j) \circ b = a_j$ for all $j$, so $G(m) \circ b = \ell$ by the uniqueness of $\ell$. So $m$ is a morphism $(B, b) \to (L, \ell)$, and it is the only one with $p_j \circ m = q_j$. Thus $(L, \ell)$ is a limit of $K$, with the legs $p_j$.
 :::
 
+::: lean lem:aft-comma-complete
+:::
+
 ## The solution set condition
 
 When $\mathcal{D}$ is complete and $G$ preserves limits, @lem:aft-comma-complete, @thm:aft-initial and @lem:aft-comma-initial give a left adjoint as soon as each comma category has a weakly initial set. This is Freyd's condition.
 
 ::: definition def:aft-solution-set (Solution set condition)
 A functor $G \colon \mathcal{D} \to \mathcal{C}$ satisfies the **solution set condition** when each object $X$ of $\mathcal{C}$ has a set of morphisms $f_i \colon X \to G(A_i)$, $i \in I$, with the following property. Each morphism $f \colon X \to G(Y)$ is $f = G(h) \circ f_i$ for some $i \in I$ and some $h \colon A_i \to Y$. The set of the pairs $(A_i, f_i)$ is a solution set at $X$.
+:::
+
+::: lean def:aft-solution-set
 :::
 
 So a solution set at $X$ is a weakly initial set of $(X \downarrow G)$. The morphism $h$ need not be unique. @fig:aft-solution-set shows the condition, and a finite case of it. Four instances follow.
@@ -72,6 +84,9 @@ Conversely, let $G$ preserve limits and satisfy the solution set condition, and 
 By @lem:aft-comma-initial, $(E, x)$ is a universal arrow from $X$ to $G$. Since $X$ was arbitrary, $G$ has a left adjoint, by @thm:adj-universal-arrows.
 :::
 
+::: lean thm:aft-general
+:::
+
 This theorem is the **general adjoint functor theorem**. The proof builds $F(X)$ as an equalizer in a product of the objects of a solution set. @fig:aft-general shows the steps, and runs them in a case where each step can be seen.
 
 ::: figure fig:aft-general {fig=f6-aft-general width=0.95}
@@ -93,6 +108,9 @@ the product of the comma category $(x \downarrow G)$, since the equalizer step d
 4. | if $x \not\le G(m)$, stop: there is no left adjoint
 5. | put $F(x) = m$
 6. check that $x \le G(y)$ exactly when $F(x) \le y$, for all $x$ and $y$
+:::
+
+::: lean alg:aft-poset
 :::
 
 When $G$ preserves greatest lower bounds, $G(m)$ is the greatest lower bound of $G(T_x)$, so $x \le G(m)$ and step 4 does not stop. Then $m$ is the least element of $T_x$, so @alg:aft-poset returns the same map as @alg:adj-galois. Step 2 takes $O(|Q|)$ comparisons for each $x$. In step 3, `Meet` tests each element of $Q$ against all of $T_x$, which takes $O(|Q|^2)$ comparisons. Step 6 takes $O(|P| \, |Q|)$, so the whole algorithm takes $O(|P| \, |Q|^2)$ time. Here is the loop.

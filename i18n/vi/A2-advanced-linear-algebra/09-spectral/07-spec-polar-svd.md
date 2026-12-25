@@ -1,7 +1,7 @@
 ---
 title: Phân tích cực và phân tích giá trị kỳ dị
 source: content/A2-advanced-linear-algebra/09-spectral/07-spec-polar-svd.md
-source_hash: "7bd389fd"
+source_hash: "c371d278"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một **phân tích cực** của một toán tử $T$ trên một không gian t
 ::: lean def:spec-polar
 :::
 
-::: theorem thm:spec-polar (Phân tích cực)
+::: theorem thm:spec-polar (Phân tích cực) {lean="none: Mathlib không có phân tích cực của một toán tử"}
 Mọi toán tử $T$ trên một không gian tích trong phức hữu hạn chiều $V$ có một phân tích cực $T = U\sqrt{T^*T}$. Trong mọi phân tích cực $T = UP$ nhân tử $P$ là $\sqrt{T^*T}$. Nếu $T$ khả nghịch thì $U$ cũng duy nhất.
 :::
 
@@ -47,7 +47,7 @@ Phân tích cực $T = UP$ của phép trượt $T = \begin{pmatrix} 1 & 2 \\ 0 
 
 Phân tích cực cùng với định lý phổ cho $P$ cho ta phân tích giá trị kỳ dị, dưới một dạng không dùng tọa độ.
 
-::: corollary cor:spec-svd (Phân tích giá trị kỳ dị của một toán tử)
+::: corollary cor:spec-svd (Phân tích giá trị kỳ dị của một toán tử) {lean="none: Mathlib không có phân tích giá trị kỳ dị của một toán tử"}
 Cho $T$ là một toán tử trên một không gian tích trong phức $V$ có số chiều $n$. Có các cơ sở trực chuẩn $e_1, \dots, e_n$ và $f_1, \dots, f_n$ của $V$ và các số $\sigma_1 \ge \dots \ge \sigma_n \ge 0$ với
 $$ Tv = \sigma_1\langle e_1, v \rangle f_1 + \dots + \sigma_n\langle e_n, v \rangle f_n \quad \text{với mọi } v \text{ trong } V . $$
 Các số $\sigma_k$ là các trị riêng của $\sqrt{T^*T}$, các [[singular-value|giá trị kỳ dị]] của $T$.

@@ -1,7 +1,7 @@
 ---
 title: Tác động và không gian thuần nhất
 source: content/G4-manifolds/12-lie-groups/06-lgp-actions.md
-source_hash: "41dc8f4e"
+source_hash: "98e35a65"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Nhóm $SO(3)$ di chuyển các điểm của $S^2$, và nó có thể đưa mỗ
 Một **tác động trơn** của một nhóm Lie $G$ lên một đa tạp $M$ là một ánh xạ trơn $G \times M \to M$, $(g, x) \mapsto g \cdot x$, với $e \cdot x = x$ và $g \cdot (h \cdot x) = (gh) \cdot x$ với mọi $g, h \in G$ và $x \in M$.
 :::
 
+::: lean def:lgp-smooth-action
+:::
+
 Quỹ đạo $G \cdot x$ và nhóm con ổn định $G_x$ là quỹ đạo và nhóm con ổn định của tác động nhóm nền (@def:act-stabilizer), và tác động là bắc cầu nếu chỉ có một quỹ đạo. Với mỗi $g$, ánh xạ $\theta_g(x) = g \cdot x$ là một vi phôi với ánh xạ ngược $\theta_{g^{-1}}$. Một vài ví dụ:
 
 1. $\mathrm{GL}_n(\mathbb{R})$ tác động lên $\mathbb{R}^n$ bởi $A \cdot x = Ax$, với hai quỹ đạo $\{0\}$ và $\mathbb{R}^n \setminus \{0\}$. Nhóm con $SO(n)$ của nó tác động lên mỗi mặt cầu $\lVert x \rVert = r$.
@@ -20,7 +23,7 @@ Quỹ đạo $G \cdot x$ và nhóm con ổn định $G_x$ là quỹ đạo và n
 4. Một nhóm Lie tác động lên chính nó bởi các phép tịnh tiến trái, và bởi các phép liên hợp $C_g$.
 5. $S^1$ tác động lên $S^3 \subset \mathbb{C}^2$ bởi $\lambda \cdot (z_1, z_2) = (\lambda z_1, \lambda z_2)$. Các quỹ đạo là các đường tròn của ánh xạ Hopf trong @prop:sie-hopf-map, và mọi nhóm con ổn định đều tầm thường.
 
-::: proposition prop:lgp-sphere-quotient (Mặt cầu như một thương)
+::: proposition prop:lgp-sphere-quotient (Mặt cầu như một thương) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Ánh xạ $\pi \colon SO(3) \to S^2$, $\pi(A) = A e_3$, là một phép ngập toàn ánh, và thớ của nó qua $A$ là lớp kề $A \, SO(2)$, trong đó $SO(2)$ là nhóm các phép quay quanh trục $z$.
 :::
 
@@ -40,7 +43,10 @@ Khuôn mẫu này đúng với mọi tác động bắc cầu.
 Một **không gian thuần nhất trơn** của một nhóm Lie $G$ là một đa tạp $M$ cùng với một tác động trơn bắc cầu của $G$. Đó là một không gian thuần nhất theo nghĩa của @def:erl-homogeneous-space, có thêm tính trơn.
 :::
 
-::: theorem thm:lgp-homogeneous (Không gian thuần nhất là thương)
+::: lean def:lgp-homogeneous-space
+:::
+
+::: theorem thm:lgp-homogeneous (Không gian thuần nhất là thương) {lean="none: chứng minh cần định lý nhóm con đóng, mà Mathlib không có"}
 Cho $G$ tác động trơn và bắc cầu lên $M$, cho $x \in M$, và đặt $H = G_x$.
 
 1. $H$ là một nhóm con đóng của $G$, nên là một nhóm Lie.

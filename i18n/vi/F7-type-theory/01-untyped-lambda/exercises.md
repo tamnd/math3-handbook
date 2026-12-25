@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/01-untyped-lambda/exercises.md
-source_hash: "91609e12"
+source_hash: "11e66156"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ Hãy rút gọn bằng tay các hàng 5, 13 và 19 của bảng trong @sec:ulc-s
 
 ::: exercise exr:ulc-lean-shift {level=2 lean=true}
 Hãy định nghĩa trong Lean các hạng thức có chỉ số và không có biến có tên như một kiểu quy nạp `Tm` với các hàm tạo `var`, `lam` và `app`, và phép dịch chuyển $\mathrm{shift}^1_c$ của @def:ulc-shift như một hàm `Tm.shift (c : Nat) : Tm → Tm`. Hãy kiểm tra $\mathrm{shift}^1_0(M) = 1\,(\lambda.0\,2)$ với $M = 0\,(\lambda.0\,1)$ bằng `rfl`. Rồi hãy định nghĩa kích thước của một hạng thức và chứng minh rằng một phép dịch chuyển không thay đổi nó.
+:::
+
+::: lean exr:ulc-lean-shift
 :::
 
 ::: exercise exr:ulc-substitution-alpha {level=3}

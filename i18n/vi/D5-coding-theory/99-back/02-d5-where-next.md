@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/D5-coding-theory/99-back/02-d5-where-next.md
-source_hash: "0bc135d6"
+source_hash: "2f0520b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Hai cuốn sách về sau bắt đầu từ D16. D22 Lý thuyết đồ thị ph
 
 ## Song song với cuốn sách này
 
-P5 Lý thuyết thông tin trình bày entropy và dung lượng kênh, và chứng minh định lý Shannon cho mọi kênh rời rạc không nhớ; Chương 1 đã chứng minh nó cho một kênh. D4 Phương pháp xác suất chứng minh cận Gilbert-Varshamov bằng cách xóa các từ khỏi một mã ngẫu nhiên, còn Chương 4 chọn từng từ một. G2 Hình học cổ điển trình bày các mặt phẳng xạ ảnh hữu hạn, mà Chương 3 và 11 đã gặp dưới dạng bảy bộ ba của mã Hamming. T1 Lý thuyết số sơ cấp chứng minh các sự kiện về bình phương theo modulo một số nguyên tố mà Mục 6.6 đã phát biểu. A8 Biểu diễn của nhóm hữu hạn trình bày các đặc trưng của mọi nhóm hữu hạn, còn Chương 10 đã dùng các đặc trưng của nhóm cộng của một trường.
+P5 Lý thuyết thông tin trình bày entropy và dung lượng kênh, và chứng minh định lý Shannon cho mọi kênh rời rạc không nhớ; Chương 1 đã chứng minh nó cho một kênh. D4 Phương pháp xác suất chứng minh cận Gilbert-Varshamov bằng cách xóa các từ khỏi một mã ngẫu nhiên, còn Chương 4 chọn từng từ một. G2 Hình học cổ điển trình bày các mặt phẳng xạ ảnh hữu hạn, mà Chương 3 và 11 đã gặp dưới dạng bảy bộ ba của mã Hamming. T1 Lý thuyết số sơ cấp chứng minh luật thuận nghịch bậc hai. Luật này cho biết khi nào một số nguyên tố $q$ là một bình phương modulo một số nguyên tố $p$, và Mục 6.6 đã trả lời câu hỏi này cho $q = 2$. A8 Biểu diễn của nhóm hữu hạn trình bày các đặc trưng của mọi nhóm hữu hạn, còn Chương 10 đã dùng các đặc trưng của nhóm cộng của một trường.
 
 ## Sách
 

@@ -1,7 +1,7 @@
 ---
 title: "Định lý tình bạn"
 source: content/D3-graph-theory/11-strongly-regular/06-srg-friendship.md
-source_hash: "3294ddd0"
+source_hash: "461ca406"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,13 +21,13 @@ Mọi cối xay gió đều là một đồ thị tình bạn (@fig:srg-windmill
 (a) Đồ thị cối xay gió với 4 cánh. Hai đỉnh $x$ và $y$ của hai cánh khác nhau có tâm $w$ là đỉnh kề chung duy nhất. (b) Cùng đồ thị đó sau khi xóa $w$: 8 đỉnh còn lại tạo thành một cặp ghép hoàn hảo.
 :::
 
-::: theorem thm:srg-friendship (Định lý tình bạn)
+::: theorem thm:srg-friendship (Định lý tình bạn) {lean="none: proved only in the Archive of Mathlib as `Theorems100.friendship_theorem`, which math3-lean does not import; a copy is long"}
 Mọi đồ thị tình bạn hữu hạn đều là một đồ thị cối xay gió.
 :::
 
 Chứng minh có hai bước. Bước thứ nhất là một lập luận đếm, và bước thứ hai dùng các trị riêng.
 
-::: proposition prop:srg-friendship-regular (Đồ thị tình bạn không có tâm)
+::: proposition prop:srg-friendship-regular (Đồ thị tình bạn không có tâm) {lean="none: proved only in the Archive of Mathlib, which math3-lean does not import; a copy is long"}
 Cho $G$ là một đồ thị tình bạn hữu hạn. Khi đó:
 
 1. $G$ không có chu trình độ dài 4;

@@ -18,6 +18,9 @@ $$ \sum_{k = -\infty}^{\infty} (-1)^k \, p\bigl(n - k(3k - 1)/2\bigr) = 0 . $$
 The term $k = 0$ is $p(n)$. Move the other terms to the right side, and group $k$ with $-k$.
 :::
 
+::: lean thm:ptid-euler-recurrence
+:::
+
 The sum stops when the pentagonal numbers pass $n$. For $n = 30$ the generalized pentagonal numbers up to 30 are $1, 2, 5, 7, 12, 15, 22, 26$, and
 $$ p(30) = p(29) + p(28) - p(25) - p(23) + p(18) + p(15) - p(8) - p(4) . $$
 With the values $4565, 3718, 1958, 1255, 385, 176, 22, 5$ this is $5604$. @fig:ptid-recurrence marks these eight terms on the graph of $p(n)$.
@@ -67,7 +70,7 @@ for m := 1; m <= n; m++ {
 ```
 
 The tests compare `Numbers` with the product of the series $1/(1 - q^j)$ for $n \le 1000$, and with the number of partitions listed one by one for $n \le 30$. They also check the values
-$$ p(100) = 190569292 , \quad p(200) = 3972999029388 , \quad p(1000) = 24061467864032622473692149727991 . $$
+$$ \begin{gathered} p(100) = 190569292 , \quad p(200) = 3972999029388 , \\ p(1000) = 24061467864032622473692149727991 . \end{gathered} $$
 D1 computed $p(n)$ in `examples/D1/partitions` by the product. That program and this one agree, and the theorem of the previous section explains why.
 
 ## MacMahon's table
@@ -78,7 +81,7 @@ In 1918 G. H. Hardy and S. Ramanujan found a formula that gives $p(n)$ as a sum 
 
 Let $\sigma(n)$ be the sum of the positive divisors of $n$, so $\sigma(6) = 1 + 2 + 3 + 6 = 12$. This function comes from multiplication and $p(n)$ comes from addition, but Euler found that $\sigma(n)$ satisfies the recurrence of $p(n)$ with one change.
 
-::: theorem thm:ptid-sigma-recurrence (Euler's recurrence for the sum of divisors)
+::: theorem thm:ptid-sigma-recurrence (Euler's recurrence for the sum of divisors) {lean="none: needs the logarithmic derivative of the Euler product"}
 Put $\sigma(m) = 0$ for $m < 0$. For each $n \ge 1$,
 $$ \sigma(n) = \sum_{k \ge 1} (-1)^{k+1} \Bigl( \sigma\bigl(n - \tfrac{k(3k-1)}{2}\bigr) + \sigma\bigl(n - \tfrac{k(3k+1)}{2}\bigr) \Bigr) , $$ {#eq:ptid-sigma-recurrence}
 where a term $\sigma(0)$ is read as $n$.

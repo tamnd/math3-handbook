@@ -8,6 +8,9 @@ In the earlier chapters the parameter $\theta$ is a fixed unknown number, and on
 Let $\{f(x \mid \theta) : \theta \in \Theta\}$ be a model with mass or density functions. A **prior distribution** is a law on $\Theta$ with the mass or density function $\pi(\theta)$. The pair of the prior and the model defines a joint law of $(\theta, X)$ with the density $\pi(\theta) f(x \mid \theta)$.
 :::
 
+::: lean def:conj-prior
+:::
+
 We write $f(x \mid \theta)$ in place of $f(x; \theta)$, since the model is now the [[conditional-density|conditional density]] of $X$ given $\theta$. For a sample $x = (x_1, \dots, x_n)$, $f(x \mid \theta) = \prod_i f(x_i \mid \theta)$ is the likelihood $L_n(\theta)$ of @def:mle-likelihood. The marginal law of $X$ has the density
 $$ m(x) = \int_\Theta \pi(\theta) f(x \mid \theta) \, d\theta , $$ {#eq:conj-marginal}
 with a sum in place of the integral when $\Theta$ is countable.
@@ -15,6 +18,9 @@ with a sum in place of the integral when $\Theta$ is countable.
 ::: definition def:conj-posterior (Posterior)
 The **posterior distribution** is the conditional law of $\theta$ given $X = x$. When $m(x) > 0$, its density is
 $$ \pi(\theta \mid x) = \frac{\pi(\theta) f(x \mid \theta)}{m(x)} . $$ {#eq:conj-posterior}
+:::
+
+::: lean def:conj-posterior
 :::
 
 For a finite $\Theta$, @eq:conj-posterior is Bayes's rule (@thm:bayes) with the events $\{\theta = \theta_j\}$ as the causes and $\{X = x\}$ as the effect. For densities it is the definition of the conditional density in @def:conditional-density. The denominator $m(x)$ does not depend on $\theta$. So we usually write

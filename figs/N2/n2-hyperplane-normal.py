@@ -36,8 +36,8 @@ def hyperplane(c):
     c.label(P + 0.4 * (X - P), r"\mathbf{x} - \mathbf{p}", pos="left")
     c.point(X, r"\mathbf{x}", pos="left")
     s = 0.3
-    e2 = A / np.linalg.norm(A)
-    sq = [P + s * E1, P + s * E1 + s * e2, P + s * e2]
+    e1, e2 = (X - P) / np.linalg.norm(X - P), A / np.linalg.norm(A)
+    sq = [P + s * e1, P + s * e1 + s * e2, P + s * e2]
     c.segment3(sq[0], sq[1], width=0.5)
     c.segment3(sq[1], sq[2], width=0.5)
     c.arrow3(P, TIP, color="accent", width=1.2, label=r"\mathbf{a}", pos="right")

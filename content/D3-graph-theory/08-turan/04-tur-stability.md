@@ -22,6 +22,9 @@ $$ \sum_{v \in C} \deg v \le 2\ell + 2(n - \ell) = 2n . $$
 But each degree is more than $2n/5$, so the sum is more than $\ell \cdot 2n/5 \ge 2n$. This contradiction proves the theorem.
 :::
 
+::: lean thm:tur-andrasfai
+:::
+
 ## The bound is sharp
 
 ::: proposition prop:tur-blowup (The blow-up of $C_5$)
@@ -30,6 +33,9 @@ Let $t \ge 1$. Replace each vertex of the 5-cycle by an independent set of $t$ v
 
 ::: proof
 Two vertices are adjacent only if their sets come from adjacent vertices of $C_5$. A triangle would come from three pairwise adjacent vertices of $C_5$, and $C_5$ has none. Each vertex has $t$ neighbours in each of the two neighbouring sets. One vertex from each set gives a 5-cycle, so the graph is not bipartite.
+:::
+
+::: lean prop:tur-blowup
 :::
 
 The graph is the [blow-up]{.idx} of $C_5$, drawn in @fig:tur-blowup. So the constant $2/5$ in @thm:tur-andrasfai cannot be lowered. Note what the theorem says in terms of edges. A graph with $\delta > 2n/5$ has more than $n^2/5$ edges, far below the $n^2/4$ of Mantel. A condition on the minimum degree is stronger than a condition on the edge count, and it gives the exact structure.
@@ -48,7 +54,7 @@ $$ \delta(G) > \frac{3r - 4}{3r - 1}\, n $$
 is $r$-colorable. For $r = 2$ the constant is $2/5$. Take the blow-up of $C_5$ with parts of size $a$ and the graph $T_{r-2}(3a(r-2))$, and join every vertex of one to every vertex of the other. This graph is regular of degree $(3r-4)a$ on $(3r-1)a$ vertices, has no $K_{r+1}$, and needs $r + 1$ colors. So the constant is sharp.
 :::
 
-A second kind of stability counts edges, not degrees. Erdős and Simonovits proved that a graph with no $K_{r+1}$ and $t_r(n) - o(n^2)$ edges can be changed into $T_r(n)$ by adding and removing $o(n^2)$ edges. So the graphs close to extremal are close to the extremal graph. D7 Extremal Combinatorics proves this with the regularity lemma.
+A second kind of stability counts edges, not degrees. Erdős and Simonovits proved that a graph with no $K_{r+1}$ and $t_r(n) - o(n^2)$ edges can be changed into $T_r(n)$ by adding and removing $o(n^2)$ edges. So the graphs close to extremal are close to the extremal graph. D7 Extremal Combinatorics, Chapter 1 proves this with an explicit bound for the number of changes.
 
 ::: check chk:tur-stability
 1. Why does the proof of @thm:tur-andrasfai need a shortest odd cycle, not any odd cycle?

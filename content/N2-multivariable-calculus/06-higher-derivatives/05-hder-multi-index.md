@@ -23,7 +23,7 @@ The number of multi-indices of order $m$ in $n$ variables is the number of ways 
 $$ (h_1 + \dots + h_n)^m = \sum_{|\alpha| = m} \frac{m!}{\alpha!} \, \mathbf{h}^\alpha . $$ {#eq:hder-multinomial}
 The coefficient $m!/\alpha!$ counts the lists $(i_1, \dots, i_m)$ of indices in which each $i$ occurs $\alpha_i$ times. There are $m!$ orders of $m$ places, and the $\alpha_i!$ orders of the places that hold $i$ give the same list.
 
-::: lemma lem:hder-derivatives-along-segment (Derivatives along a segment)
+::: lemma lem:hder-derivatives-along-segment (Derivatives along a segment) {lean="none: the statement uses multi-indices and the partial derivatives for them, which this library has not defined yet"}
 Let $f$ be of class $C^m$ on an open set $U \subseteq \mathbb{R}^n$, and let $\varphi(t) = f(\mathbf{a} + t\mathbf{h})$ on an open interval of values $t$ with $\mathbf{a} + t\mathbf{h} \in U$. Then
 $$ \frac{\varphi^{(m)}(t)}{m!} = \sum_{|\alpha| = m} \frac{\partial^\alpha f(\mathbf{a} + t\mathbf{h})}{\alpha!} \, \mathbf{h}^\alpha . $$ {#eq:hder-phi-m}
 :::
@@ -36,7 +36,7 @@ For $j = 0$ this is the definition of $\varphi$. If it holds for $j < m$, each t
 
 With the lemma the theorem of N1 carries over to all orders, in the same way as in @sec:hder-taylor.
 
-::: theorem thm:taylor-higher-order-rn (Taylor's formula of order $k$)
+::: theorem thm:taylor-higher-order-rn (Taylor's formula of order $k$) {lean="none: the statement uses multi-indices and the partial derivatives for them, which this library has not defined yet"}
 Let $U \subseteq \mathbb{R}^n$ be open, let $k \ge 1$, and let $[\mathbf{a}, \mathbf{a} + \mathbf{h}] \subseteq U$.
 
 1. If $f$ is of class $C^{k+1}$ on $U$, there is a point $\mathbf{c}$ on the segment $[\mathbf{a}, \mathbf{a} + \mathbf{h}]$ with
@@ -49,7 +49,7 @@ $$ f(\mathbf{a} + \mathbf{h}) = \sum_{|\alpha| \le k} \frac{\partial^\alpha f(\m
 1. The function $\varphi(t) = f(\mathbf{a} + t\mathbf{h})$ is $k + 1$ times differentiable on an open interval that contains $[0, 1]$. By @thm:taylor-lagrange there is a $\tau \in (0, 1)$ with
 $$ \varphi(1) = \sum_{m=0}^{k} \frac{\varphi^{(m)}(0)}{m!} + \frac{\varphi^{(k+1)}(\tau)}{(k+1)!} . $$
 Replace each term by @eq:hder-phi-m, and let $\mathbf{c} = \mathbf{a} + \tau\mathbf{h}$.
-2. Take a ball $B(\mathbf{a}, r) \subseteq U$ and $\lVert \mathbf{h} \rVert < r$. Part 1 with $k - 1$ in place of $k$ (for $k = 1$ this is the mean value theorem @prop:chain-mvt-scalar) gives a point $\mathbf{c}$ on the segment with
+2. Take a ball $B(\mathbf{a}, r) \subseteq U$ and $\lVert \mathbf{h} \rVert < r$. Part 1 with $k - 1$ in place of $k$ (for $k = 1$ this is the mean value theorem, @prop:chain-mvt-scalar) gives a point $\mathbf{c}$ on the segment with
 $$ f(\mathbf{a} + \mathbf{h}) = \sum_{|\alpha| \le k} \frac{\partial^\alpha f(\mathbf{a})}{\alpha!} \, \mathbf{h}^\alpha + \sum_{|\alpha| = k} \frac{\partial^\alpha f(\mathbf{c}) - \partial^\alpha f(\mathbf{a})}{\alpha!} \, \mathbf{h}^\alpha . $$
 Each coordinate satisfies $|h_i| \le \lVert \mathbf{h} \rVert$, so $|\mathbf{h}^\alpha| \le \lVert \mathbf{h} \rVert^k$ for $|\alpha| = k$. Since $\alpha! \ge 1$, the last sum is at most $\lVert \mathbf{h} \rVert^k$ times $\sum_{|\alpha| = k} |\partial^\alpha f(\mathbf{c}) - \partial^\alpha f(\mathbf{a})|$, and this sum of finitely many terms tends to 0 as $\mathbf{h} \to \mathbf{0}$, by the continuity of the derivatives of order $k$ at $\mathbf{a}$.
 :::

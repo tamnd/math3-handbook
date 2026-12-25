@@ -1,7 +1,7 @@
 ---
 title: Bổ đề giao cắt
 source: content/D4-probabilistic-method/02-alterations/05-altr-crossing.md
-source_hash: "39ce247e"
+source_hash: "b658ca5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một đồ thị là [[planar-graph|đồ thị phẳng]] khi nó có một hì
 
 Một hình vẽ của đồ thị $G$ đặt mỗi đỉnh tại một điểm riêng của mặt phẳng, và mỗi cạnh trên một đường cong đơn nối hai đầu mút của nó và không đi qua đỉnh nào khác. Ta gọi một hình vẽ là tốt nếu nó có ba tính chất. Hai cạnh gặp nhau tại hữu hạn điểm. Hai cạnh có chung một đầu mút chỉ gặp nhau tại đầu mút đó. Hai cạnh không có đầu mút chung gặp nhau nhiều nhất một lần, và tại đó chúng cắt nhau. Một giao điểm là một cặp cạnh không có đầu mút chung mà gặp nhau. Các hình vẽ có cạnh thẳng trong đó không có ba đỉnh nào thẳng hàng đều là hình vẽ tốt. @fig:altr-crossing cho thấy hai hình vẽ như vậy của $K_6$.
 
-::: definition def:altr-crossing-number (Số giao cắt)
+::: definition def:altr-crossing-number (Số giao cắt) {lean="none: drawings of graphs in the plane are not in Mathlib"}
 **Số giao cắt** $\operatorname{cr}(G)$ của một đồ thị $G$ là số giao điểm nhỏ nhất trong một hình vẽ tốt của $G$.
 :::
 
@@ -22,7 +22,7 @@ Hai hình vẽ của $K_6$ với các cạnh thẳng. (a) Trên một lục giá
 
 ## Một cận từ công thức Euler
 
-::: proposition prop:altr-crossing-euler (Giao điểm từ công thức Euler)
+::: proposition prop:altr-crossing-euler (Giao điểm từ công thức Euler) {lean="none: needs drawings in the plane and Euler's formula, not in Mathlib"}
 Cho $G$ có $n \ge 3$ đỉnh và $m$ cạnh. Khi đó $\operatorname{cr}(G) \ge m - 3n + 6$. Do đó $\operatorname{cr}(G) \ge m - 3n$ với mọi đồ thị $G$.
 :::
 
@@ -38,7 +38,7 @@ Với $K_6$ cận là $15 - 18 + 6 = 3$, và hình vẽ trong @fig:altr-crossing
 
 ## Bổ đề giao cắt
 
-::: theorem thm:altr-crossing-lemma (Bổ đề giao cắt)
+::: theorem thm:altr-crossing-lemma (Bổ đề giao cắt) {lean="none: rests on the crossing number, which needs drawings in the plane"}
 Cho $G$ có $n$ đỉnh và $m \ge 4n$ cạnh. Khi đó
 $$ \operatorname{cr}(G) \ge \frac{m^3}{64 n^2} . $$
 :::
@@ -56,7 +56,7 @@ $$ \operatorname{cr}(G) \ge \frac{m^3}{16 n^2} - \frac{3 m^3}{64 n^2} = \frac{m^
 
 Với $K_n$ ta có $m = n(n - 1)/2$, và $m \ge 4n$ khi $n \ge 9$. Bổ đề cho $\operatorname{cr}(K_n) \ge n(n - 1)^3 / 512$. A. Hill tìm được các hình vẽ của $K_n$ với
 $$ H(n) = \frac{1}{4} \left\lfloor \frac{n}{2} \right\rfloor \left\lfloor \frac{n - 1}{2} \right\rfloor \left\lfloor \frac{n - 2}{2} \right\rfloor \left\lfloor \frac{n - 3}{2} \right\rfloor $$
-giao điểm, khoảng $n^4/64$, và R. K. Guy đưa ra giả thuyết rằng chúng là tối ưu. Giả thuyết này đã được chứng minh với $n \le 12$. Do đó bổ đề cho đúng bậc $n^4$, còn hằng số của nó quá nhỏ, sai khác một thừa số khoảng 8. @fig:altr-crossing-random so sánh hai cận với $H(n)$.
+giao điểm, khoảng $n^4/64$, và R. K. Guy đưa ra giả thuyết rằng chúng là tối ưu. Giả thuyết này đã được chứng minh với $n \le 12$. Do đó bổ đề cho đúng bậc $n^4$, còn hằng số của nó quá nhỏ, sai khác một thừa số khoảng 8. Một bản thảo của OpenAI, đề ngày 23 tháng 9 năm 2026, tuyên bố một chứng minh của giả thuyết cho mọi $n$ [@openai2026y]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. @fig:altr-crossing-random so sánh hai cận với $H(n)$.
 
 ::: figure fig:altr-crossing-random {fig=d4-altr-crossing-random width=1}
 Các cận dưới của $\operatorname{cr}(K_n)$, tính theo tỷ lệ so với số đếm $H(n)$ của Hill, với $9 \le n \le 80$. Đường nét liền là bổ đề giao cắt, tiến tới $1/8$. Đường nét đứt là cận $m - 3n + 6$ của @prop:altr-crossing-euler, tiến tới 0.
@@ -96,7 +96,7 @@ Các phép thử của chương trình đếm được 15 giao điểm cho $K_6$
 
 Cho $P$ là một tập hữu hạn các điểm và $L$ là một tập hữu hạn các đường thẳng trong mặt phẳng. Một liên thuộc là một cặp $(q, \ell)$ với $q \in P$, $\ell \in L$ và $q$ nằm trên $\ell$. Cho $I(P, L)$ là số liên thuộc. Hai điểm cùng nằm trên nhiều nhất một đường thẳng, nên một phép đếm ngắn cho $I(P, L) \le \lvert P \rvert \lvert L \rvert^{1/2} + \lvert L \rvert$, và E. Szemerédi và W. T. Trotter đã tìm ra bậc đúng [@szemereditrotter1983]. L. A. Székely nhận ra rằng bổ đề giao cắt cho một chứng minh ngắn [@szekely1997].
 
-::: theorem thm:altr-szemeredi-trotter (Szemerédi và Trotter)
+::: theorem thm:altr-szemeredi-trotter (Szemerédi và Trotter) {lean="none: rests on the crossing lemma"}
 Với một tập hữu hạn $P$ các điểm và một tập hữu hạn $L$ các đường thẳng trong mặt phẳng,
 $$ I(P, L) \le 4 \bigl( \lvert P \rvert \lvert L \rvert \bigr)^{2/3} + 4 \lvert P \rvert + \lvert L \rvert . $$
 :::

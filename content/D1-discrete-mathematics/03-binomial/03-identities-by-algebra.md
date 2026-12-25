@@ -43,6 +43,9 @@ $$ \sum_{k=0}^{m} (-1)^k \binom{n}{k} = \sum_{k=0}^{m} (-1)^k \binom{n-1}{k} - \
 Put $b_k = (-1)^k \binom{n-1}{k}$. The sum is $\sum_{k=0}^{m} (b_k - b_{k-1}) = b_m - b_{-1} = b_m$, since the terms cancel in pairs and $b_{-1} = 0$.
 :::
 
+::: lean prop:bin-partial-alternating
+:::
+
 For $n = 6$ and $m = 2$: $1 - 6 + 15 = 10 = \binom{5}{2}$. For $m \ge n$ the right side is 0, which is @eq:bin-alternating again. Sums of this kind come back in Chapter 5, where the terms of inclusion and exclusion alternate in sign, and the partial sums give bounds.
 
 ## Derivatives
@@ -58,6 +61,9 @@ $$ \sum_{k=0}^{n} k (k-1) \binom{n}{k} = n (n-1) \, 2^{n-2} . $$ {#eq:bin-second
 
 ::: proof
 The derivative of @eq:bin-expansion is $n (1 + x)^{n-1} = \sum_k k \binom{n}{k} x^{k-1}$. Put $x = 1$ for @eq:bin-first-moment. The derivative once more is $n(n-1)(1 + x)^{n-2} = \sum_k k(k-1) \binom{n}{k} x^{k-2}$, and $x = 1$ gives @eq:bin-second-moment.
+:::
+
+::: lean prop:bin-moments
 :::
 
 A count proves @eq:bin-first-moment too. Both sides count the pairs $(S, c)$ where $S$ is a subset of $[n]$ and $c \in S$ is its chair. Sorted by the size $k$ of $S$, there are $k \binom{n}{k}$ pairs; sorted by the chair, there are $n$ chairs and $2^{n-1}$ subsets of the other elements to join each one. In the same way @eq:bin-second-moment counts the subsets with a chair and a secretary.

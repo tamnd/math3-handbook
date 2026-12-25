@@ -119,7 +119,7 @@ The code was checked with Lean 4.36.0 and Mathlib. On `Finset`, the order `S ≤
 :::
 
 ::: solution exr:kkc-compute-ratio
-The test `TestQBelowPc` of `examples/D4/thresholds/` does this, with the generator PCG seeded with $(5, 6)$ and $4$ to $8$ points. On its $50$ families the largest ratio $p_c / (q \ln \ell)$ is $1.72$, more than $26$ times below $46.2$. Other seeds give other numbers. The family of the sets that contain $\{1, 2\}$ gives $1/\ln 2 \approx 1.44$, as in @sec:kkc-open.
+The test `TestQBelowPc` of `examples/D4/thresholds/` does this, with the generator PCG seeded with $(5, 6)$ and $4$ to $8$ points. On its $50$ families the largest ratio $p_c / (q \ln \ell)$ is $1.72$, more than $26$ times below $46.2$. Other seeds give other numbers. The family of the sets that contain $\{1, 2\}$ gives $1/\ln 2 \approx 1.44$, by the table of @sec:kkc-expectation.
 :::
 
 ::: hint exr:kkc-fragment-uniform

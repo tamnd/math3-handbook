@@ -1,7 +1,7 @@
 ---
 title: Quá trình phân nhánh
 source: content/P1-probability/09-generating-functions-and-transforms/03-gf-branching.md
-source_hash: "437a5aad"
+source_hash: "978bdeb6"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $(p_k)_{k \ge 0}$ là một hàm khối xác suất trên $\{0, 1, 2, \ldots
 $$ Z_{n+1} = \xi_{n,1} + \xi_{n,2} + \cdots + \xi_{n, Z_n} , \qquad n \ge 0 , $$
 với $Z_{n+1} = 0$ khi $Z_n = 0$. Dãy $Z_0, Z_1, Z_2, \ldots$ là một **quá trình phân nhánh**, còn gọi là quá trình Galton-Watson. **Xác suất tuyệt chủng** là
 $$ q = \mathbb{P}(Z_n = 0 \text{ với ít nhất một } n) . $$
+:::
+
+::: lean def:branching-process
 :::
 
 Ở đây $Z_n$ là kích thước của thế hệ $n$, và $\xi_{n,i}$ là số con của thành viên thứ $i$ của thế hệ $n$. Ta viết $\mu = \sum_k k p_k$ cho số con trung bình, có thể bằng $+\infty$.
@@ -71,6 +74,9 @@ Cho $\mu \le 1$, và cho $0 \le s < 1$. Theo định lý giá trị trung bình 
 Cho $\mu > 1$. Chọn $s_0 < 1$ với $G'(s_0) > 1$, và cho $s_0 < s < 1$. Định lý giá trị trung bình cho $c \in (s, 1)$ với $h(1) - h(s) = h'(c)(1 - s)$, và $h'(c) > G'(s_0) - 1 > 0$. Vậy $h(s) < 0$. Vì $h(0) \ge 0$, định lý giá trị trung gian (@thm:intermediate-value) cho một không điểm của $h$ trong $[0, s]$. Vậy $G$ có một điểm bất động nhỏ hơn 1, và $q < 1$ theo phần 1.
 :::
 
+::: lean thm:extinction-probability
+:::
+
 Trường hợp $p_1 = 1$ bị bỏ ra vì nó tầm thường: mỗi người có đúng một con trai, $Z_n = 1$ với mọi $n$, và $q = 0$ dù $\mu = 1$. Với phân phối ở phần mở đầu, $\mu = 1.25 > 1$, và định lý xác nhận $q = \frac12$.
 
 ## Mô phỏng
@@ -86,6 +92,9 @@ Ta có thể kiểm tra định lý bằng mô phỏng. Ta chạy quá trình nh
 6. | | lấy $z$ giá trị từ phân phối số con, và đặt $z$ bằng tổng của chúng
 7. | nếu $z = 0$ thì cộng 1 vào $e$
 8. trả về $e / N$, tỉ lệ các lần chạy bị tuyệt chủng
+:::
+
+::: lean alg:branching
 :::
 
 Bản Go lấy mỗi giá trị bằng phép nghịch đảo: nó so sánh một số đều với các tổng riêng $p_0, p_0 + p_1, \ldots$ của phân phối.

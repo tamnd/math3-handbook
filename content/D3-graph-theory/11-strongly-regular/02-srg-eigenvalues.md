@@ -18,7 +18,7 @@ The entry of $A^2$ at $(u, v)$ is the number of walks of length 2 from $u$ to $v
 
 Since $G$ is $k$-regular, $A\mathbf 1 = k\mathbf 1$, and $k$ is an eigenvalue. The equation fixes the others.
 
-::: theorem thm:srg-three-eigenvalues (Three eigenvalues)
+::: theorem thm:srg-three-eigenvalues (Three eigenvalues) {lean="none: Mathlib has the matrix equation of a strongly regular graph as `IsSRGWith.matrix_eq`, but not the eigenvalues that follow from it"}
 Let $G$ be a connected strongly regular graph with the parameters $(n, k, a, c)$. Then $G$ has exactly three distinct eigenvalues: $k$ with multiplicity 1, and the two roots $r > s$ of
 $$ x^2 - (a - c)x - (k - c) = 0 . $$ {#eq:srg-quadratic}
 Thus $r$ and $s$ are $\frac12\big((a - c) \pm \sqrt{\Delta}\big)$ with $\Delta = (a - c)^2 + 4(k - c)$.
@@ -34,7 +34,7 @@ Let $f$ and $g$ be the multiplicities of $r$ and $s$. Two linear equations fix t
 $$ 1 + f + g = n , \qquad k + fr + gs = 0 . $$
 We solve, with $r - s = \sqrt\Delta$ and $r + s = a - c$.
 
-::: theorem thm:srg-multiplicities (The multiplicities)
+::: theorem thm:srg-multiplicities (The multiplicities) {lean="none: rests on thm:srg-three-eigenvalues and a count with traces"}
 The eigenvalues $r$ and $s$ of @thm:srg-three-eigenvalues have the multiplicities
 $$ f, \ g = \frac12\left( (n - 1) \mp \frac{2k + (n - 1)(a - c)}{\sqrt\Delta} \right) . $$ {#eq:srg-multiplicities}
 :::

@@ -1,0 +1,11 @@
+key: oneill1966
+type: article
+authors: [Barrett O'Neill]
+title: The Fundamental Equations of a Submersion
+journal: Michigan Mathematical Journal
+volume: 13
+year: 1966
+pages: 459-469
+doi: 10.1307/mmj/1028999604
+open: true
+note: Introduces two tensors that measure how far a Riemannian submersion is from a product, and computes the curvatures of the total space, the base and the fibres from them.

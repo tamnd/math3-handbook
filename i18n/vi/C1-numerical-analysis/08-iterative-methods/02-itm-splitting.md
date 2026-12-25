@@ -1,7 +1,7 @@
 ---
 title: Phép tách và sự hội tụ
 source: content/C1-numerical-analysis/08-iterative-methods/02-itm-splitting.md
-source_hash: "7829afaa"
+source_hash: "76a6bda2"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ M x_{k + 1} = N x_k + b , \qquad \text{tức là,} \qquad x_{k + 1} = x_k + M
 và $G = M^{-1} N = I - M^{-1} A$ là [ma trận lặp]{.idx} của nó.
 :::
 
+::: lean def:itm-splitting
+:::
+
 Hai dạng trong @eq:itm-splitting trùng nhau vì $N = M - A$. Nếu $Ax^{*} = b$ thì $M x^{*} = N x^{*} + b$, nên nghiệm là một điểm bất động. Trừ hai phương trình cho nhau để được sai số $e_k = x^{*} - x_k$:
 $$ e_{k + 1} = G e_k , \qquad e_k = G^{k} e_0 . $$ {#eq:itm-error}
 Mỗi bước nhân sai số với cùng một ma trận. Hai đòi hỏi kéo về hai hướng ngược nhau. Một hệ với ma trận $M$ phải giải được với chi phí thấp, nên $M$ nên là ma trận chéo hoặc tam giác. Và $G = I - M^{-1}A$ phải nhỏ, nên $M$ nên gần với $A$.
@@ -26,13 +29,13 @@ Phản ví dụ: $A = M - N$ với $M = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmat
 
 ## Khi nào phép lặp hội tụ
 
-::: theorem thm:itm-splitting-converges (Sự hội tụ của một phép tách)
+::: theorem thm:itm-splitting-converges (Sự hội tụ của một phép tách) {lean="none: Mathlib có công thức Gelfand trong một đại số Banach, nhưng không có dạng của nó cho các trị riêng của một ma trận và cận với rho cộng epsilon"}
 Cho $A = M - N$ là một phép tách của một ma trận khả nghịch và $G = M^{-1} N$. Phép lặp @eq:itm-splitting hội tụ đến $x^{*} = A^{-1} b$ với mọi $b$ và mọi điểm xuất phát $x_0$ khi và chỉ khi $\rho(G) < 1$. Khi đó, với mọi $\varepsilon > 0$, có một hằng số $C$ sao cho
 $$ \lVert e_k \rVert \le C (\rho(G) + \varepsilon)^{k} \lVert e_0 \rVert \qquad \text{với mọi } k . $$
 :::
 
 ::: proof
-Giả sử $\rho(G) < 1$, và cho $\varepsilon > 0$ với $\rho(G) + \varepsilon < 1$. Theo công thức Gelfand (@thm:man-gelfand), $\lVert G^{k} \rVert^{1/k} \to \rho(G)$, nên $\lVert G^{k} \rVert \le (\rho(G) + \varepsilon)^{k}$ với mọi $k$ lớn hơn một $k_0$ nào đó. Cho $C$ là số lớn nhất trong số 1 và các số $\lVert G^{k} \rVert / (\rho(G) + \varepsilon)^{k}$ với $k \le k_0$. Khi đó @eq:itm-error cho chặn trên, và $e_k \to 0$.
+Giả sử $\rho(G) < 1$, và cho $\varepsilon > 0$ với $\rho(G) + \varepsilon < 1$. Theo công thức Gelfand (@thm:man-gelfand), $\lVert G^{k} \rVert^{1/k} \to \rho(G)$, nên $\lVert G^{k} \rVert \le (\rho(G) + \varepsilon)^{k}$ với mọi $k$ lớn hơn một $k_0$ nào đó. Cho $C$ là số lớn nhất trong số 1 và các số $\lVert G^{k} \rVert / (\rho(G) + \varepsilon)^{k}$ với $k \le k_0$. Khi đó @eq:itm-error cho cận trên, và $e_k \to 0$.
 
 Ngược lại, giả sử $\rho(G) \ge 1$. Cho $\lambda$ là một trị riêng với $\lvert \lambda \rvert \ge 1$ và $v = a + \mathrm{i} c$ là một vectơ riêng, với $a, c$ thực. Khi đó $G^{k} v = \lambda^{k} v$ không tiến đến 0. Vì $G^{k} v = G^{k} a + \mathrm{i}\, G^{k} c$ và $G$ thực, $G^{k} a$ hoặc $G^{k} c$ không tiến đến 0. Lấy $x_0 = x^{*} - a$ hoặc $x_0 = x^{*} - c$ để có một điểm xuất phát thực mà với nó $e_k$ không tiến đến 0.
 :::

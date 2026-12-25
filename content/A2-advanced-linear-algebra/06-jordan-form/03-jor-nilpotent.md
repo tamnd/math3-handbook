@@ -27,7 +27,7 @@ $$ S^{-1} N S = \begin{bmatrix} 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 0 
 The chain basis of @ex:jor-chains. Each arrow is one step of $N = A - 2I$. The chain of $e_1$ has length $3$ and the chain of $e_4$ has length $1$. Both chains end in $\ker N$, and the last arrows go to $0$.
 :::
 
-::: lemma lem:jor-chain-independent (A chain is independent)
+::: lemma lem:jor-chain-independent (A chain is independent) {lean="none: this library proves it only inside the chain basis theorem, and it has not stated it alone yet"}
 The vectors of a chain are linearly independent.
 :::
 
@@ -53,15 +53,18 @@ $$ \sum_{i=1}^{s} \sum_{j=0}^{k_i} a_{ij} N^j u_i + \sum_{l=1}^{t} c_l z_l = 0. 
 Apply $N$. The terms with $j = k_i$ and the $z_l$ go to $0$, and what remains is $\sum_i \sum_{j < k_i} a_{ij} N^j w_i = 0$. These are the vectors of the chain basis of $W$, so $a_{ij} = 0$ for $j < k_i$. What remains is $\sum_i a_{i k_i} N^{k_i} u_i + \sum_l c_l z_l = 0$, a combination of a basis of $\ker N$. So all the coefficients are $0$.
 :::
 
+::: lean thm:jor-nilpotent-structure
+:::
+
 The proof is an algorithm, but there is a faster way to know the lengths of the chains, with no basis at all. Write the chains as columns of dots, side by side, longest first. Put the first vector of each chain, the eigenvector, in the top row. Then $N$ moves each dot up one row, and sends the dots of the top row to $0$.
 
-::: definition def:jor-dot-diagram (Dot diagram)
+::: definition def:jor-dot-diagram (Dot diagram) {lean="none: the dot diagram is a picture of the lengths of the chains, and this library gives these lengths as numbers, not as a diagram"}
 Let $N$ have a chain basis with chains of lengths $k_1 \geq k_2 \geq \dots \geq k_s$. The **dot diagram** of the chain basis has $s$ columns of dots, aligned at the top, with $k_i$ dots in column $i$.
 :::
 
 The columns of the dot diagram give the lengths $k_1 \geq \dots \geq k_s$, a [partition]{.idx} of $n$. The rows give a second partition of $n$, the conjugate partition: row $j$ holds one dot for each chain of length at least $j$. The next proposition reads the rows off the ranks.
 
-::: proposition prop:jor-dot-rows (The rows of the dot diagram)
+::: proposition prop:jor-dot-rows (The rows of the dot diagram) {lean="none: the statement uses the rows of the dot diagram as sets of vectors, which this library does not have"}
 Let $N$ be nilpotent, with ranks $r_k = \operatorname{rank} N^k$. In the dot diagram of each chain basis of $N$:
 
 1. the dots in rows $1$ to $k$ form a basis of $\ker N^k$;

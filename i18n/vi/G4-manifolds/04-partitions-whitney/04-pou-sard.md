@@ -1,7 +1,7 @@
 ---
 title: Độ đo không và định lý Sard
 source: content/G4-manifolds/04-partitions-whitney/04-pou-sard.md
-source_hash: "9a9385ed"
+source_hash: "64f7cfa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ N2 và N3 đã định nghĩa tập có độ đo không bằng các phủ đế
 
 ::: definition def:pou-measure-zero (Độ đo không)
 Một tập $A \subseteq \mathbb{R}^n$ có độ đo không khi với mỗi $\varepsilon > 0$ có đếm được các khối lập phương đóng $Q_1, Q_2, \dots$ phủ $A$ với $\sum_j \operatorname{vol}(Q_j) < \varepsilon$. Một tập con $A$ của một đa tạp trơn $n$ chiều $M$ có độ đo không trong $M$ khi $\varphi(A \cap U)$ có độ đo không trong $\mathbb{R}^n$ với mỗi bản đồ trơn $(U, \varphi)$ của $M$. Đây là khái niệm **độ đo không trong đa tạp**.
+:::
+
+::: lean def:pou-measure-zero
 :::
 
 Hộp và khối lập phương cho cùng các tập có độ đo không, vì một hộp có thể được phủ bởi hữu hạn khối lập phương nhỏ có tổng thể tích gần thể tích của hộp bao nhiêu tùy ý. Khối lập phương mở và khối lập phương đóng cũng cho cùng các tập: chỉ cần phóng to mỗi khối lập phương một chút. Ba sự kiện sau trong $\mathbb{R}^n$ được dùng đi dùng lại.
@@ -36,13 +39,16 @@ Tập mở $U$ là hợp đếm được của các khối lập phương đóng
 Cho $\varepsilon > 0$, và phủ $A \cap K$ bởi các khối lập phương đóng $Q_j$ có tổng thể tích nhỏ hơn $\varepsilon$. Ta có thể lấy mỗi cạnh nhỏ hơn khoảng cách giữa $K$ và biên của $K'$, và bỏ đi các khối không gặp $K$. Khi đó mỗi $Q_j$ nằm trong $K'$. Một khối lập phương cạnh $s$ có đường kính $\sqrt{n} \, s$, nên ảnh của nó nằm trong một quả cầu bán kính $L \sqrt{n} \, s$, và do đó nằm trong một khối lập phương cạnh $2L\sqrt{n} \, s$. Vậy $F(A \cap K)$ được phủ bởi các khối lập phương có tổng thể tích nhỏ hơn $(2L\sqrt{n})^n \varepsilon$. Vì $\varepsilon$ tùy ý, $F(A \cap K)$ có độ đo không.
 :::
 
+::: lean prop:pou-measure-zero-invariant
+:::
+
 Cho $\mathcal{A}$ là một tập bản đồ trơn của $M$, và giả sử $\varphi(A \cap U)$ có độ đo không với mỗi bản đồ của $\mathcal{A}$. Cho $(V, \psi)$ là một bản đồ trơn bất kỳ. Theo tiên đề đếm được thứ hai, có đếm được các bản đồ $(U_i, \varphi_i)$ của $\mathcal{A}$ phủ $M$, và
 $$ \psi(A \cap V) = \bigcup_i (\psi \circ \varphi_i^{-1}) \big( \varphi_i(A \cap U_i \cap V) \big) . $$
 Mỗi mảnh là ảnh của một tập có độ đo không qua một ánh xạ chuyển trơn, nên nó có độ đo không, và hợp của chúng cũng vậy. Vậy độ đo không trong $M$ có thể kiểm tra trong một tập bản đồ, và một vi phôi giữ nguyên các tập có độ đo không. Ba sự kiện trên cũng đúng trong $M$: đặc biệt, một tập có độ đo không trong $M$ có phần bù trù mật.
 
 ## Ảnh của một đa tạp có số chiều nhỏ hơn
 
-::: proposition prop:pou-mini-sard (Ảnh của đa tạp có số chiều nhỏ hơn)
+::: proposition prop:pou-mini-sard (Ảnh của đa tạp có số chiều nhỏ hơn) {lean="none: thư viện này có các tập có độ đo không, nhưng không có kết quả này"}
 Cho $M$ là một đa tạp trơn $m$ chiều và $N$ là một đa tạp trơn $n$ chiều với $m < n$, và cho $F \colon M \to N$ là ánh xạ trơn. Khi đó $F(M)$ có độ đo không trong $N$.
 :::
 
@@ -70,7 +76,10 @@ Cho $K \subseteq \mathbb{R} \times \mathbb{R}^{n-1}$ là tập compact, và gi�
 Cho $K \subseteq [a, b] \times \mathbb{R}^{n-1}$ và $\varepsilon > 0$. Mỗi lát cắt $K_t$ compact, nên nó được phủ bởi hữu hạn khối lập phương mở có tổng thể tích nhỏ hơn $\varepsilon$; gọi $O_t$ là hợp của chúng. Tập compact $K$ không gặp tập đóng $\{ t \} \times (\mathbb{R}^{n-1} \setminus O_t)$, nên nó cách tập này một khoảng dương. Do đó có một khoảng mở $I_t \ni t$ với $K \cap (I_t \times \mathbb{R}^{n-1}) \subseteq I_t \times O_t$. Hữu hạn khoảng $I_t$ phủ $[a, b]$, và ta có thể bỏ bớt các khoảng cho đến khi mỗi điểm của $[a, b]$ nằm trong nhiều nhất hai khoảng. Khi đó tổng độ dài của chúng không vượt quá $2(b - a + 2)$ nếu mỗi khoảng có độ dài không quá $1$. Các hộp $I_t \times O_t$ phủ $K$ với tổng thể tích nhỏ hơn $2(b - a + 2)\varepsilon$.
 :::
 
-::: theorem thm:pou-sard (Định lý Sard)
+::: lean lem:pou-fubini
+:::
+
+::: theorem thm:pou-sard (Định lý Sard) {lean="none: Mathlib chỉ có định lý Sard cho các ánh xạ từ một không gian vectơ vào chính nó"}
 Cho $M$ và $N$ là các đa tạp trơn, và cho $F \colon M \to N$ là ánh xạ trơn. Khi đó tập các giá trị tới hạn của $F$ có độ đo không trong $N$.
 :::
 

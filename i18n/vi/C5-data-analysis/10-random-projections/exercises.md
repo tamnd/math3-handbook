@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/10-random-projections/exercises.md
-source_hash: "9f4e51fd"
+source_hash: "72ea3dc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ theorem jll_mgf_std_normal (t : ℝ) :
     mgf id (gaussianReal 0 1) t = Real.exp (t ^ 2 / 2) := by
   sorry
 ```
+:::
+
+::: lean exr:jll-lean-mgf
 :::
 
 ::: exercise exr:jll-chi-best {level=3}

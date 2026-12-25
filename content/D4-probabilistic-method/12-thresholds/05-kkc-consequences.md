@@ -14,9 +14,12 @@ $$ \ln m^{\underline{s}} \ge \int_{m-s}^{m} \ln x \, dx = m \ln m - (m - s) \ln 
 with $0 \ln 0 = 0$. Since $\ln (m - s) \le \ln m$, the right side is at least $m \ln m - (m - s) \ln m - s = s \ln m - s$.
 :::
 
+::: lean lem:kkc-falling
+:::
+
 ## Hamilton cycles
 
-::: theorem thm:kkc-hamilton (Hamilton cycles)
+::: theorem thm:kkc-hamilton (Hamilton cycles) {lean="none: rests on cor:kkc-fknp"}
 Let $n \ge 3$, and let $\mathcal{F}$ be the up-set of the graphs on $[n]$ with a Hamilton cycle. Then
 $$ p_c(\mathcal{F}) \le \frac{32 e \big( \lfloor \log_2 n \rfloor + 1 \big)}{n - 1} . $$
 :::
@@ -41,7 +44,7 @@ Hamilton cycles in $G(n, p)$, with $n p$ against $n$ on logarithmic axes. The to
 
 The opening asked for the threshold of a perfect matching in a random $3$-uniform hypergraph. The same method answers it up to a constant factor, for each uniformity $k$.
 
-::: theorem thm:kkc-hypergraph-matching (Perfect matchings of uniform hypergraphs)
+::: theorem thm:kkc-hypergraph-matching (Perfect matchings of uniform hypergraphs) {lean="none: rests on cor:kkc-fknp"}
 Let $k \ge 2$ and let $n \ge k$ be a multiple of $k$. Let $\mathcal{F}$ be the up-set of the $k$-uniform hypergraphs on $[n]$ with a perfect matching, on the set $X$ of the $\binom{n}{k}$ subsets of size $k$. Then
 $$ p_c(\mathcal{F}) \le 16 \Big( \frac{e k}{n} \Big)^{k-1} \Big( \Big\lfloor \log_2 \frac{n}{k} \Big\rfloor + 1 \Big) . $$
 :::
@@ -58,7 +61,7 @@ by @lem:kkc-falling with $m = n/k$. So the law of $M$ is $\tau$-spread with $\ta
 
 For $k = 3$ the bound is of order $\ln n / n^2$, the order that the opening found from the isolated vertices. For $k = 2$ it gives $p_c \le 32 e \big( \lfloor \log_2 (n/2) \rfloor + 1 \big)/n$ for the perfect matchings of $G(n, p)$. Johansson, Kahn and Vu proved more.
 
-::: proposition prop:kkc-jkv (Shamir's problem, stated)
+::: proposition prop:kkc-jkv (Shamir's problem, stated) {lean="none: a cited result, stated without proof in the book"}
 For each $k \ge 2$ there is a constant $C_k$ as follows. Let $p = C_k \ln n / n^{k-1}$, and let $n \to \infty$ through the multiples of $k$. Then the random $k$-uniform hypergraph on $[n]$ has a perfect matching with probability tending to $1$ [@johanssonkahnvu2008].
 :::
 
@@ -68,7 +71,7 @@ For each $k \ge 2$ there is a constant $C_k$ as follows. Let $p = C_k \ln n / n^
 
 Let $Y$ be a tree on $[n]$ with $n \ge 2$ and largest degree $\Delta$. A *copy* of $Y$ is the edge set $\sigma(Y) = \{ \sigma(u) \sigma(v) : uv \in Y \}$ for a permutation $\sigma$ of $[n]$. Let $\mathcal{F}$ be the up-set of the graphs on $[n]$ that contain a copy of $Y$. Its minimal elements are the copies, each with $\ell = n - 1$ edges.
 
-::: proposition prop:kkc-spanning-tree (Spanning trees)
+::: proposition prop:kkc-spanning-tree (Spanning trees) {lean="none: rests on cor:kkc-fknp"}
 For a tree $Y$ on $[n]$ with $n \ge 2$ and largest degree $\Delta$,
 $$ p_c(\mathcal{F}) \le \frac{16 e^2 \Delta \big( \lfloor \log_2 (n - 1) \rfloor + 1 \big)}{n} . $$
 :::
@@ -83,7 +86,7 @@ So the law of $S$ is $\tau$-spread with $\tau = e^2 \Delta / n$, and @cor:kkc-fk
 
 For a path, $\Delta = 2$, and the bound is of order $\ln n / n$, the right order since a graph with a spanning path has no isolated vertex. For a star, $\Delta = n - 1$, and the bound is useless, as it should be: the star needs a vertex of degree $n - 1$, which appears only for $p$ near $1$. Montgomery proved the bound of the right order in the bounded case, which Kahn had conjectured.
 
-::: proposition prop:kkc-montgomery (Spanning trees, stated)
+::: proposition prop:kkc-montgomery (Spanning trees, stated) {lean="none: a cited result, stated without proof in the book"}
 For each $\Delta$ there is a constant $C_\Delta$ as follows. For each $n$, let $Y_n$ be a tree on $[n]$ with largest degree at most $\Delta$. Then the random graph $G(n, C_\Delta \ln n / n)$ contains a copy of $Y_n$ with probability tending to $1$ [@montgomery2019].
 :::
 

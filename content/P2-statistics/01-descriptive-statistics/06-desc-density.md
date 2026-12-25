@@ -31,6 +31,9 @@ Let $K$ be a probability density on $\mathbb{R}$ and $h > 0$. The **kernel densi
 $$ \hat{f}_h(x) = \frac{1}{nh} \sum_{i=1}^n K\Bigl( \frac{x - X_i}{h} \Bigr) , \qquad x \in \mathbb{R} . $$
 :::
 
+::: lean def:desc-kde
+:::
+
 The usual kernel is the standard normal density $K(u) = \frac{1}{\sqrt{2\pi}} e^{-u^2/2}$. Then each bump is a normal density with the mean $X_i$ and the standard deviation $h$, and the estimate is their mean. Murray Rosenblatt and Emanuel Parzen introduced these estimates and proved their first properties [@rosenblatt1956; @parzen1962].
 
 ::: proposition prop:desc-kde-density (A kernel estimate is a density)
@@ -42,6 +45,9 @@ $$ \mathbb{E}[\hat{f}_h(x)] = \int_{\mathbb{R}} K(u) \, f(x - hu) \, du . $$
 Each term is at least 0, so $\hat{f}_h \ge 0$. For one term, the substitution $u = \frac{x - X_i}{h}$, $dx = h \, du$ gives $\int \frac1h K(\frac{x - X_i}{h}) \, dx = \int K(u) \, du = 1$. The mean of $n$ such integrals is 1. For the mean, all terms have the same law, so
 $$ \mathbb{E}[\hat{f}_h(x)] = \frac1h \int K\Bigl(\frac{x - y}{h}\Bigr) f(y) \, dy = \int K(u) \, f(x - hu) \, du , $$
 with the substitution $y = x - hu$.
+:::
+
+::: lean prop:desc-kde-density
 :::
 
 The mean is a weighted average of $f$ near $x$, over a window of width about $h$. So the kernel estimate has the same trade-off as the histogram. Let $K$ be symmetric with $\int u^2 K(u) \, du = 1$, as the normal kernel is, and let $f$ have a bounded second derivative. A Taylor expansion of $f(x - hu)$ to the second order gives a bias of about $\frac{h^2}{2} f''(x)$; the first order term cancels, because $K$ is symmetric. The variance is about $\frac{f(x)}{nh} \int K^2$. The mean squared error is about $C_1 h^4 + \frac{C_2}{nh}$, which is smallest when $h$ is of the order $n^{-1/5}$.

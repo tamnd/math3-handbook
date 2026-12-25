@@ -1,7 +1,7 @@
 ---
 title: Số chiều
 source: content/A2-advanced-linear-algebra/01-vector-spaces/05-fld-dimension.md
-source_hash: "dd3155f2"
+source_hash: "755fafa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Mọi cơ sở của $\mathbb{R}$ trên $\mathbb{Q}$ đều không đếm đư�
 Giả sử $\mathbb{R}$ có một cơ sở hữu hạn hay đếm được trên $\mathbb{Q}$. Khi đó chứng minh của @prop:fld-sequences-no-countable-basis sẽ chỉ ra rằng $\mathbb{R}$ đếm được. Với mỗi $n$, các tổ hợp của $n$ vectơ đầu tiên lập thành một tập đếm được, và $\mathbb{R}$ sẽ là hợp đếm được của các tập này. Nhưng $\mathbb{R}$ không đếm được theo lập luận đường chéo của Cantor (@thm:cantor-diagonal).
 :::
 
+::: lean prop:fld-r-over-q
+:::
+
 Hữu hạn số thực chỉ sinh ra một phần nhỏ của $\mathbb{R}$, nhưng phần đó có thể trù mật. @fig:fld-q-span cho thấy điều này với bao tuyến tính của $1$ và $\sqrt{2}$.
 
 ::: figure fig:fld-q-span {fig=a2-fld-q-span width=0.95}
@@ -52,7 +55,7 @@ Các số $a + b\sqrt{2}$ trong $[0, 1]$ với $a$ và $b$ nguyên và $|b| \le 
 
 Trên một trường $\mathbb{F}_q$ có $q$ phần tử, không gian $\mathbb{F}_q^n$ là hữu hạn, với $q^n$ vectơ, và ta có thể đếm các không gian con của nó. Các đường thẳng của mặt phẳng trên $\mathbb{F}_3$ là trường hợp đầu tiên: $\mathbb{F}_3^2$ có 4 không gian con có số chiều 1.
 
-::: proposition prop:fld-count-subspaces (Số không gian con)
+::: proposition prop:fld-count-subspaces (Số không gian con) {lean="none: Mathlib không có phép đếm các không gian con có số chiều cho trước của một không gian vectơ hữu hạn, tức hệ số nhị thức Gauss"}
 Gọi $q$ là số phần tử của một trường hữu hạn $F$. Số không gian con có số chiều $k$ trong $F^n$ là
 $$ \binom{n}{k}_{q} = \frac{(q^n - 1)(q^n - q) \cdots (q^n - q^{k - 1})}{(q^k - 1)(q^k - q) \cdots (q^k - q^{k - 1})} . $$ {#eq:fld-gaussian-binomial}
 :::

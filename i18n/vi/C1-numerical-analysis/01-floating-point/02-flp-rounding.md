@@ -1,7 +1,7 @@
 ---
 title: Làm tròn và mô hình chuẩn
 source: content/C1-numerical-analysis/01-floating-point/02-flp-rounding.md
-source_hash: "783f1827"
+source_hash: "6d2e63e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \lvert \operatorname{fl}(x) - x \rvert \le \frac{1}{2} \beta^{e - p + 1} = \f
 Đặt $\delta = (\operatorname{fl}(x) - x)/x$. Với dạng thứ hai, $\operatorname{fl}(x) \ge \beta^{e}$, vì $\beta^{e}$ thuộc $F$ và phép làm tròn giữ thứ tự, nên cùng cận đó không quá $u \operatorname{fl}(x)$; đặt $\eta = (x - \operatorname{fl}(x))/\operatorname{fl}(x)$.
 :::
 
+::: lean thm:flp-rounding
+:::
+
 Đây là @prop:num-rounding của N1 cho một hệ bất kỳ. Với trường hợp hòa $x = 1 + u$, $\lvert \delta \rvert = u/(1 + u)$, trường hợp xấu nhất. @fig:flp-rounding cho thấy sai số tương đối với nhiều số thực.
 
 ::: figure fig:flp-rounding {fig=c1-flp-rounding width=0.9}
@@ -44,6 +47,9 @@ $$ \operatorname{fl}(x \operatorname{op} y) = (x \operatorname{op} y)(1 + \delta
 và $\operatorname{fl}(\sqrt{x}) = \sqrt{x} (1 + \delta)$ với $\lvert \delta \rvert \le u$, miễn là không có kết quả nào bị tràn hoặc có độ lớn rơi xuống dưới $\beta^{e_{\min}}$. Số $\delta$ có thể khác nhau với mỗi phép toán.
 :::
 
+::: lean def:flp-standard-model
+:::
+
 Theo dạng thứ hai của @thm:flp-rounding, ta cũng có thể dùng $\operatorname{fl}(x \operatorname{op} y) = (x \operatorname{op} y) / (1 + \eta)$ với $\lvert \eta \rvert \le u$. Mô hình cho phép mọi sai số có độ lớn $u$, nên các cận của nó đúng trên mọi máy tính theo chuẩn. Một số sự kiện chính xác của phần cứng không suy ra được từ nó, và một vài thuật toán dùng chúng. Đây là sự kiện có ích nhất.
 
 ::: lemma lem:flp-sterbenz (Bổ đề Sterbenz)
@@ -54,6 +60,9 @@ Cho $x$ và $y$ là các số của $F$ với $\beta = 2$ và $y/2 \le x \le 2y$
 Cả hai số đều dương. Giả sử $y \le x$; trường hợp kia giống vậy, với $x$ và $y$ đổi chỗ cho nhau. Cho $y = M_y 2^{e - p + 1}$ với $e$ là số mũ của $y$ và một số nguyên $0 < M_y < 2^{p}$. Số mũ của $x$ ít nhất là $e$, nên $x = M_x 2^{e - p + 1}$ với một số nguyên $M_x$. Khi đó
 $$ x - y = (M_x - M_y) \, 2^{e - p + 1} , \qquad 0 \le x - y \le 2y - y = y , $$
 nên $0 \le M_x - M_y \le M_y < 2^{p}$. Mọi $M 2^{e - p + 1}$ với một số nguyên $0 \le M < 2^{p}$ và $e \ge e_{\min}$ đều thuộc $F$, nên $x - y$ thuộc $F$.
+:::
+
+::: lean lem:flp-sterbenz
 :::
 
 Vậy phép trừ hai số gần nhau không tạo ra sai số mới. Nhưng @sec:flp-cancellation chỉ ra mặt tối: nó giữ lại các sai số cũ của $x$ và $y$, và các sai số này trở nên lớn so với kết quả.

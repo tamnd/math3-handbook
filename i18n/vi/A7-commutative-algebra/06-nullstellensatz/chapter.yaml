@@ -1,0 +1,9 @@
+title: "Định lý không điểm Hilbert"
+budget: 30
+concepts: [affine-algebra, zariski-lemma, hilbert-nullstellensatz, rabinowitsch-trick, coordinate-ring, noether-normalization, jacobson-ring]
+figures: [a7-nlst-opening, a7-nlst-maximal, a7-nlst-dictionary, a7-nlst-rabinowitsch, a7-nlst-normalization, a7-nlst-bad-projection, a7-nlst-chain, a7-nlst-jacobson, a7-nlst-z-residue, a7-nlst-map]
+sources: [hilbert1893, rabinowitsch1930, zariski1947b, noether1926, krull1951, goldman1951, hermann1926, kollar1988, krickpardosombra2001, stevens2023, goelpatilverma2018, reid1970, atiyahmacdonald1969, eisenbud1995, matsumura1986, mathlib2026]
+source: content/A7-commutative-algebra/06-nullstellensatz/chapter.yaml
+source_hash: "70421de6"
+translator: agent
+reviewed_by: ""

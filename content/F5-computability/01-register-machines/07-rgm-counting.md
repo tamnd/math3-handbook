@@ -10,7 +10,7 @@ Give each instruction a number:
 $$ \#\mathrm{halt} = 0, \qquad \#\mathrm{inc}(r) = 2r + 1, \qquad \#\mathrm{dec}(r, k) = 2\pi(r, k) + 2. $$
 Every number is the number of exactly one instruction: $0$ is halt, an odd number $2r + 1$ is $\mathrm{inc}(r)$, and an even number $c \ge 2$ is $\mathrm{dec}(\pi_1(\tfrac{c - 2}{2}), \pi_2(\tfrac{c - 2}{2}))$, since $\pi$ is a bijection. The number of the program $I_1, \dots, I_n$ is the code $\operatorname{code}(\# I_1, \dots, \# I_n)$ of @thm:rgm-sequence-coding.
 
-::: proposition prop:rgm-numbering (Numbering of programs)
+::: proposition prop:rgm-numbering (Numbering of programs) {lean="none: the proof needs the sequence coding, which this library has not stated yet"}
 Every natural number $e$ is the number of exactly one program, written $P_e$. The maps $e \mapsto P_e$ and $P \mapsto$ (its number) are given by algorithms.
 :::
 
@@ -32,6 +32,9 @@ is total and not computable. So the set $D = \{ e : \varphi_e(e) \downarrow \tex
 ::: proof
 1. Every computable function of one argument is $\varphi_e$ for some $e$, so $e \mapsto \varphi_e$ maps $\mathbb{N}$ onto the computable functions, which are therefore countable. The functions $\mathbb{N} \to \{ 0, 1 \}$ are the indicator functions of the subsets of $\mathbb{N}$, and by @thm:cantor-diagonal there are uncountably many. A countable set cannot contain an uncountable one, so some of these functions are not computable.
 2. The function $d$ is total, since each case gives a value. Let $e$ be any number. If $\varphi_e(e)$ is defined and equal to $0$, then $d(e) = 1 \neq \varphi_e(e)$. Otherwise $d(e) = 0$, while $\varphi_e(e)$ is undefined or different from $0$. In both cases $d$ and $\varphi_e$ differ at $e$, so $d \neq \varphi_e$. Since $e$ was any number, $d$ is not computable.
+:::
+
+::: lean thm:rgm-uncomputable-exists
 :::
 
 The proof of part 2 is Cantor's diagonal argument of F1, run on the list $\varphi_0, \varphi_1, \varphi_2, \dots$ of the computable functions. @fig:rgm-counting shows its first rows. The value $d(e)$ is read off the diagonal cell of row $e$ and changed, so that $d$ differs from row $e$ in column $e$.

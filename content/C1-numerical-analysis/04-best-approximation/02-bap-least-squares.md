@@ -10,6 +10,9 @@ The matrix has a famous name.
 The **Hilbert matrix** of order $n$ is the $n \times n$ matrix $H_n$ with the entries $(H_n)_{ij} = 1/(i + j + 1)$, $i, j = 0, \dots, n - 1$. It is the Gram matrix $\int_0^1 x^{i} x^{j} \, dx$ of the monomials on $[0, 1]$.
 :::
 
+::: lean def:bap-hilbert
+:::
+
 $H_n$ is symmetric and positive definite, since $c^{\mathsf T} H_n c = \int_0^1 p(x)^2 \, dx > 0$ for $c \ne 0$. But its condition number grows fast, as @fig:bap-hilbert shows. For $n = 12$ it passes $10^{16}$, so the normal equations of degree 11 in double precision can lose all digits. The reason is that $x^{10}$ and $x^{11}$ are nearly parallel in the 2-norm: the angle between them is about $0.045$ radians, less than 3 degrees.
 
 ::: figure fig:bap-hilbert {fig=c1-bap-hilbert width=0.75}
@@ -27,13 +30,16 @@ $$ \langle f, g \rangle = \int_a^b f(x) g(x) w(x) \, dx . $$ {#eq:bap-weighted}
 A sequence $p_0, p_1, p_2, \dots$ of polynomials with $\deg p_k = k$ and $\langle p_j, p_k \rangle = 0$ for $j \ne k$ is a sequence of **orthogonal polynomials** for the weight $w$. It is monic if each $p_k$ has leading coefficient 1.
 :::
 
+::: lean def:bap-orthogonal-polynomials
+:::
+
 The [[gram-schmidt|Gram-Schmidt process]] (@thm:gram-schmidt) applied to $1, x, x^2, \dots$ gives such a sequence. It is unique up to a factor in each $p_k$: the polynomials of degree at most $k$ orthogonal to $\mathcal{P}_{k - 1}$ form a space of dimension 1. Since $p_0, \dots, p_n$ is an orthogonal basis of $\mathcal{P}_n$, the best approximation of degree $n$ in the weighted 2-norm is
 $$ p^*(x) = \sum_{k = 0}^{n} \frac{\langle f, p_k \rangle}{\langle p_k, p_k \rangle} \, p_k(x) . $$ {#eq:bap-ls-orth}
 No matrix is solved, and raising the degree adds one term without changing the others.
 
 Gram-Schmidt costs $O(n^2)$ inner products and can lose orthogonality in floating point. A much shorter route exists.
 
-::: theorem thm:bap-three-term (Three-term recurrence)
+::: theorem thm:bap-three-term (Three-term recurrence) {lean="none: Mathlib has no orthogonal polynomials for a general weight"}
 The monic orthogonal polynomials for a weight $w$ satisfy $p_0 = 1$, $p_1 = x - \alpha_0$ and the **three-term recurrence**
 $$ p_{k + 1}(x) = (x - \alpha_k) \, p_k(x) - \beta_k \, p_{k - 1}(x) \qquad (k \ge 1) , $$ {#eq:bap-three-term}
 with
@@ -76,7 +82,7 @@ For $e^{x}$ on $[-1, 1]$, @eq:bap-ls-orth with $\langle e^{x}, 1 \rangle = e - e
 
 The zeros of $P_k$ in @fig:bap-legendre are real, simple and inside the interval. This holds for every weight, and Chapter 6 uses these zeros as the nodes of Gauss quadrature.
 
-::: proposition prop:bap-zeros-real (Zeros of orthogonal polynomials)
+::: proposition prop:bap-zeros-real (Zeros of orthogonal polynomials) {lean="none: Mathlib has no orthogonal polynomials for a general weight"}
 For $k \ge 1$ the orthogonal polynomial $p_k$ for a weight $w$ on $(a, b)$ has $k$ distinct real zeros, all in $(a, b)$.
 :::
 

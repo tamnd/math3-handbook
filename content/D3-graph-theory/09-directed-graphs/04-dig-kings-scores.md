@@ -23,6 +23,9 @@ In every tournament, a vertex of largest score is a king.
 Let $v$ have the largest score, and let $w \ne v$ be a vertex that $v$ does not beat, so $w \to v$. Suppose that no vertex that $v$ beats beats $w$. Then $w$ beats every vertex that $v$ beats, and it beats $v$ as well. So $s(w) \ge s(v) + 1$, against the choice of $v$. So $v \to x \to w$ for some $x$.
 :::
 
+::: lean thm:dig-landau-king
+:::
+
 @fig:dig-king shows the paths from a king. A tournament can have many kings: in the directed cycle of length 3 all three vertices are kings. A vertex that beats all others is the only king. If no vertex beats all others, there are at least three kings (@exr:dig-three-kings).
 
 ::: figure fig:dig-king {fig=d3-dig-king width=0.62}
@@ -40,7 +43,7 @@ The **score sequence** of a tournament on $n$ vertices is the list of its scores
 
 The scores satisfy a simple necessary condition. Any $k$ vertices play $\binom{k}{2}$ games among themselves, and each of these games gives a point to one of the $k$. So the $k$ smallest scores add up to at least $\binom{k}{2}$. Landau proved that this condition is enough.
 
-::: theorem thm:dig-landau-scores (Landau's theorem on score sequences)
+::: theorem thm:dig-landau-scores (Landau's theorem on score sequences) {lean="none: Mathlib has no tournaments and no score sequences; the proof is long"}
 Integers $0 \le s_1 \le s_2 \le \dots \le s_n$ are the score sequence of a tournament if and only if
 $$ \sum_{i=1}^{k} s_i \ge \binom{k}{2} \quad \text{for } k = 1, \dots, n, \quad \text{with equality for } k = n . $$ {#eq:dig-landau}
 :::

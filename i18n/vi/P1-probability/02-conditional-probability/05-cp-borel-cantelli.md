@@ -1,7 +1,7 @@
 ---
 title: Các bổ đề của Borel và Cantelli
 source: content/P1-probability/02-conditional-probability/05-cp-borel-cantelli.md
-source_hash: "0cb13b57"
+source_hash: "6aa91d29"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $A_1, A_2, \dots$ là các biến cố. Ta cần biến cố “vô hạn bi
 ::: definition def:limsup-events (Giới hạn trên của dãy biến cố)
 Cho $A_1, A_2, \dots$ là các biến cố. **Giới hạn trên của dãy biến cố** $A_n$ là
 $$\limsup_{n \to \infty} A_n = \bigcap_{m=1}^{\infty} \bigcup_{n=m}^{\infty} A_n.$$
+:::
+
+::: lean def:limsup-events
 :::
 
 ::: proposition prop:cp-limsup-infinitely-often (Giới hạn trên là “vô hạn lần”)
@@ -50,6 +53,9 @@ $$\mathbb{P}\big(\limsup_n A_n\big) \le \mathbb{P}(U_m) \le \sum_{n=m}^{\infty} 
 Vế phải là phần dư của một chuỗi hội tụ, nên nó dần tới $0$ khi $m \to \infty$ (N1, Chương 4). Vế trái không phụ thuộc vào $m$, nên nó bằng $0$.
 :::
 
+::: lean thm:borel-cantelli-first
+:::
+
 Bổ đề thứ nhất không cần tính độc lập. Trong trò chơi thứ nhất, $\sum 1/n^2 = \pi^2/6$ hữu hạn, nên với xác suất 1 chỉ có hữu hạn mặt ngửa xuất hiện.
 
 ::: example ex:cp-long-runs (Những loạt mặt ngửa dài)
@@ -72,6 +78,9 @@ Ta chứng minh rằng phần bù $\bigcup_{m} \bigcap_{n \ge m} A_n^c$ có xác
 Cố định $m$, và cho $N \ge m$. Theo @prop:cp-independent-complements, các biến cố $A_n^c$ độc lập toàn phần, nên
 $$\mathbb{P}\Big(\bigcap_{n=m}^{N} A_n^c\Big) = \prod_{n=m}^{N} \big(1 - \mathbb{P}(A_n)\big) \le \prod_{n=m}^{N} e^{-\mathbb{P}(A_n)} = \exp\Big(-\sum_{n=m}^{N} \mathbb{P}(A_n)\Big).$$
 Chuỗi phân kỳ, nên các tổng riêng của nó từ $m$ đến $N$ dần tới $\infty$ khi $N \to \infty$, và vế phải dần tới $0$. Các biến cố $\bigcap_{n=m}^{N} A_n^c$ co lại khi $N$ tăng, và giao của chúng là $\bigcap_{n \ge m} A_n^c$. Theo tính liên tục từ trên của xác suất, $\mathbb{P}\big(\bigcap_{n \ge m} A_n^c\big) = \lim_{N} \mathbb{P}\big(\bigcap_{n=m}^{N} A_n^c\big) = 0$.
+:::
+
+::: lean thm:borel-cantelli-second
 :::
 
 Trong trò chơi thứ hai, các lần tung độc lập và $\sum 1/n = \infty$, nên với xác suất 1 có vô hạn mặt ngửa xuất hiện. Gộp hai bổ đề lại, ta được một quy tắc rõ ràng cho các biến cố độc lập: vô hạn biến cố trong số đó xảy ra với xác suất $0$ hoặc $1$, tùy theo $\sum \mathbb{P}(A_n)$ hữu hạn hay vô hạn.

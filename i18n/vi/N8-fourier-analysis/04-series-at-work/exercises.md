@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N8-fourier-analysis/04-series-at-work/exercises.md
-source_hash: "9a5fc374"
+source_hash: "265c6ee2"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Cho $f$ thuộc lớp $C^1$ trên $[0, \pi]$ với $\int_0^\pi f = 0$. Thác tri
 :::
 
 ::: exercise exr:fwrk-log {level=2}
-Cho $x_n = \log n$, logarit tự nhiên. Gọi $c(N)$ là số các $n \le N$ có phần lẻ $\log n - \lfloor \log n \rfloor$ nằm trong $[0, \frac12)$.
+Cho $x_n = \log n$, lôgarit tự nhiên. Gọi $c(N)$ là số các $n \le N$ có phần lẻ $\log n - \lfloor \log n \rfloor$ nằm trong $[0, \frac12)$.
 
 1. Chứng minh rằng $c(N)/N \to \frac{1}{1 + \sqrt e} = 0.37754$ dọc theo $N = \lfloor e^M \rfloor$, $M = 1, 2, \dots$
 2. Chứng minh rằng $c(N)/N \to \frac{\sqrt e}{1 + \sqrt e} = 0.62246$ dọc theo $N = \lfloor e^{M + 1/2} \rfloor$. Kết luận rằng $\log n$ không phân bố đều modulo $1$.
@@ -113,7 +113,7 @@ Hurwitz viết chứng minh của mình bằng chuỗi thực. Cho một đườ
 ::: exercise exr:fwrk-counts-compute {level=2 compute=true}
 Dùng chương trình của @alg:fwrk-equidistribution với $\alpha = \sqrt2$.
 
-1. Đếm các phần lẻ của $n\sqrt2$, $n \le N$, nằm trong $[0, \frac12)$ với $N = 1000$ và $N = 10^6$. Kiểm tra các số đếm $501$ và $500002$ bằng số nguyên, như Mục 4.4 giải thích.
+1. Đếm các phần lẻ của $n\sqrt2$, $n \le N$, nằm trong $[0, \frac12)$ với $N = 1000$ và $N = 10^6$. Kiểm tra các số đếm $501$ và $500002$ bằng số nguyên: phần lẻ của $n\sqrt2$ nằm trong $[0, \frac12)$ đúng khi $\lfloor 2n\sqrt2 \rfloor = \lfloor \sqrt{8n^2} \rfloor$ là số chẵn.
 2. Sắp xếp các phần lẻ $x_{(1)} \le \dots \le x_{(N)}$ và tính $D_N = \max_i \max\big( \frac iN - x_{(i)}, x_{(i)} - \frac{i - 1}{N} \big)$ với $N = 10^2, 10^3, \dots, 10^6$. Đây là sai số lớn nhất của các số đếm trên các khoảng $[0, t)$. Lập bảng $N D_N / \log N$.
 :::
 

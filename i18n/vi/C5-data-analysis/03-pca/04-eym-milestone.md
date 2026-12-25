@@ -1,7 +1,7 @@
 ---
 title: Định lý Eckart-Young-Mirsky
 source: content/C5-data-analysis/03-pca/04-eym-milestone.md
-source_hash: "76848f36"
+source_hash: "e5483a1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $A$ là một ma trận thực $m \times n$, $\nu = \min(m, n)$, với các 
 
 ::: definition def:eym-symmetric-gauge (Hàm cỡ đối xứng)
 Một hàm $\Phi : \mathbb{R}^\nu \to \mathbb{R}$ là một **hàm cỡ đối xứng** nếu nó là một chuẩn và $\Phi(Px) = \Phi(x)$ và $\Phi(Dx) = \Phi(x)$ với mọi $x$, mọi ma trận hoán vị $P$ và mọi ma trận chéo $D$ có các phần tử chéo $\pm 1$.
+:::
+
+::: lean def:eym-symmetric-gauge
 :::
 
 Các chuẩn $p$ của vectơ là các hàm cỡ đối xứng, với $1 \le p \le \infty$. Tổng của $j$ giá trị $\lvert x_i \rvert$ lớn nhất cũng vậy. Chuẩn $\lvert x_1 \rvert + 2 \lvert x_2 \rvert$ trên $\mathbb{R}^2$ không phải là hàm cỡ đối xứng, vì việc đổi chỗ hai phần tử làm thay đổi nó. @fig:eym-gauge vẽ ba quả cầu đơn vị.
@@ -38,6 +41,9 @@ Tương tự, cho $D$ là ma trận chéo có các phần tử $\pm 1$, và $\ti
 Với chiều ngược lại, $\Phi(\sigma(A))$ không đổi khi nhân với các thừa số trực giao, vì chúng không làm thay đổi $\sigma(A)$. Nó dương với $A \ne 0$, và $\sigma(cA) = \lvert c \rvert \sigma(A)$. Bất đẳng thức tam giác là phần khó. Nó suy ra từ bất đẳng thức vết von Neumann @eq:cond-trace-inequality, và @exr:eym-mirsky-gauge đề nghị bạn chứng minh.
 :::
 
+::: lean prop:eym-ui-gauge
+:::
+
 Chiều ngược lại cho thấy mỗi hàm cỡ đối xứng cho một chuẩn. Với các chuẩn Ky Fan, C3 đã chứng minh trực tiếp bất đẳng thức tam giác [@fan1951]. Ta cần thêm hai sự kiện. Sự kiện thứ nhất là một hàm cỡ tăng theo các trị tuyệt đối của các phần tử của nó.
 
 ::: proposition prop:eym-gauge-monotone (Hàm cỡ đơn điệu)
@@ -48,6 +54,9 @@ Cho $\Phi$ là một hàm cỡ đối xứng trên $\mathbb{R}^\nu$. Nếu $\lve
 Việc đổi dấu không làm thay đổi $\Phi$, nên ta có thể giả sử $0 \le x_i \le y_i$ với mọi $i$. Ta thay đổi từng phần tử một. Cho $x$ và $y$ chỉ khác nhau ở phần tử $i$, với $0 \le x_i \le y_i$; khi $y_i = 0$ chúng bằng nhau. Đặt $t = x_i / y_i \in [0, 1]$, và cho $D_i$ đổi dấu phần tử $i$. Khi đó
 $$ x = \frac{1 + t}{2} \, y + \frac{1 - t}{2} \, D_i y , $$
 vì phần tử $i$ của vế phải là $\frac{1 + t}{2} y_i - \frac{1 - t}{2} y_i = t y_i$ và các phần tử khác là các phần tử của $y$. Bất đẳng thức tam giác cho $\Phi(x) \le \frac{1 + t}{2} \Phi(y) + \frac{1 - t}{2} \Phi(D_i y) = \Phi(y)$. Trong trường hợp tổng quát, đi từ $y$ đến $x$ qua $\nu$ bước như vậy, mỗi bước một phần tử, và $\Phi$ không tăng ở bước nào.
+:::
+
+::: lean prop:eym-gauge-monotone
 :::
 
 Hình hộp trong @fig:eym-gauge minh họa mệnh đề: mọi điểm có $\lvert x_i \rvert \le \lvert y_i \rvert$ đều nằm trong quả cầu chuẩn 2 có $y$ trên biên. Chứng minh chỉ dùng tính chất chuẩn và việc đổi dấu. Sự kiện thứ hai là một dạng của bất đẳng thức Weyl.
@@ -68,13 +77,16 @@ Ma trận $A - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ có các giá tr
 $$ \lVert A - B \rVert = \Phi(\sigma(A - B)) \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0) = \lVert A - A_k \rVert . $$
 :::
 
+::: lean thm:eym-mirsky-approximation
+:::
+
 Đây là **định lý Eckart-Young-Mirsky**. C. Eckart và G. Young chứng minh trường hợp Frobenius năm 1936 [@eckart1936], và L. Mirsky chứng minh trường hợp tổng quát năm 1960 [@mirsky1960]. Nói bằng lời: xấp xỉ hạng $k$ tốt nhất theo mọi chuẩn bất biến unita là SVD cắt cụt, và sai số của nó là chuẩn của phần đuôi $(\sigma_{k+1}, \dots, \sigma_\nu)$ của các giá trị kỳ dị. Với chuẩn max của $\sigma$, đây là $\sigma_{k+1}$, và với chuẩn 2 của $\sigma$, nó là $(\sigma_{k+1}^2 + \dots + \sigma_\nu^2)^{1/2}$. Đây là hai trường hợp của @thm:eckart-young, mà A1 đã chứng minh bằng những cách khác.
 
-Kết quả nhiễu loạn của Mirsky, @thm:svdc-mirsky, cho chặn này trong một dòng. Đặt $E = B - A$, nên $A + E = B$. Khi đó $\lVert A - B \rVert \ge \lVert \Sigma(A) - \Sigma(B) \rVert$. Đường chéo của $\Sigma(A) - \Sigma(B)$ có các phần tử $\sigma_i(A) - \sigma_i(B)$ với $i \le k$ và $\sigma_i(A)$ với $i > k$. Vậy @prop:eym-gauge-monotone và một phép hoán vị cho $\lVert A - B \rVert \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$. Cả hai chứng minh dựa trên cùng một ý: các giá trị kỳ dị dịch chuyển không quá chuẩn của sự thay đổi.
+Kết quả nhiễu loạn của Mirsky, @thm:svdc-mirsky, cho cận này trong một dòng. Đặt $E = B - A$, nên $A + E = B$. Khi đó $\lVert A - B \rVert \ge \lVert \Sigma(A) - \Sigma(B) \rVert$. Đường chéo của $\Sigma(A) - \Sigma(B)$ có các phần tử $\sigma_i(A) - \sigma_i(B)$ với $i \le k$ và $\sigma_i(A)$ với $i > k$. Vậy @prop:eym-gauge-monotone và một phép hoán vị cho $\lVert A - B \rVert \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$. Cả hai chứng minh dựa trên cùng một ý: các giá trị kỳ dị dịch chuyển không quá chuẩn của sự thay đổi.
 
 ## Hai hệ quả
 
-::: corollary cor:eym-ky-fan (Các chuẩn Ky Fan)
+::: corollary cor:eym-ky-fan (Các chuẩn Ky Fan) {lean="none: Mathlib không có phân tích giá trị kỳ dị của ma trận chữ nhật, nên không có các chuẩn Ky Fan và định lý Eckart-Young"}
 Với $1 \le j \le \nu$ và $0 \le k < \nu$,
 $$ \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_{(j)} = \sigma_{k+1} + \sigma_{k+2} + \dots + \sigma_{k+j} , $$
 trong đó $\sigma_i = 0$ khi $i > \nu$.
@@ -84,7 +96,7 @@ trong đó $\sigma_i = 0$ khi $i > \nu$.
 Chuẩn Ky Fan $j$ là $\Phi(\sigma(A))$ với $\Phi(x)$ là tổng của $j$ giá trị $\lvert x_i \rvert$ lớn nhất. Hàm $\Phi$ này là một hàm cỡ đối xứng, và @thm:eym-mirsky-approximation áp dụng được. $j$ phần tử lớn nhất của $(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$ là $\sigma_{k+1}, \dots, \sigma_{k+j}$.
 :::
 
-::: corollary cor:eym-nuclear (Chuẩn hạt nhân và các chuẩn Schatten)
+::: corollary cor:eym-nuclear (Chuẩn hạt nhân và các chuẩn Schatten) {lean="none: Mathlib không có phân tích giá trị kỳ dị của ma trận chữ nhật, nên không có chuẩn hạt nhân và các chuẩn Schatten"}
 Với $0 \le k < \nu$ và $1 \le p < \infty$,
 $$ \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_* = \sum_{j > k} \sigma_j , \qquad \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_{S_p} = \Bigl( \sum_{j > k} \sigma_j^p \Bigr)^{1/p} . $$ {#eq:eym-nuclear}
 :::
@@ -97,7 +109,7 @@ Chuẩn Schatten $p$ là chuẩn $p$ của $\sigma(A)$, một hàm cỡ đối x
 
 Điểm cực tiểu không nhất thiết duy nhất. Với $A = \operatorname{diag}(2, 1)$ và $k = 1$, mọi $B = \operatorname{diag}(b, 0)$ với $1 \le b \le 3$ đều có $\lVert A - B \rVert_2 = 1$, giá trị nhỏ nhất (@exr:eym-two-norm-unique). Nếu $\sigma_k = \sigma_{k+1}$, bản thân SVD cắt cụt không duy nhất. Theo chuẩn Frobenius, đây là những trường hợp thất bại duy nhất.
 
-::: theorem thm:eym-frobenius-unique (Tính duy nhất theo chuẩn Frobenius)
+::: theorem thm:eym-frobenius-unique (Tính duy nhất theo chuẩn Frobenius) {lean="none: Mathlib không có phân tích giá trị kỳ dị của ma trận chữ nhật, nên không có phép cắt cụt A_k và định lý Eckart-Young"}
 Cho $1 \le k < \nu$ và $\sigma_k > \sigma_{k+1}$. Nếu $\operatorname{rank} B \le k$ và $\lVert A - B \rVert_F = \lVert A - A_k \rVert_F$, thì $B = A_k$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi Fourier hội tụ tuyệt đối"
 source: content/N8-fourier-analysis/03-l2-theory/05-ltwo-absolute.md
-source_hash: "fe6dfd58"
+source_hash: "87b1acbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ theo phần 2 của @exr:ltwo-polarized, vì $f$ và $g$ nằm trong $L^2(\mathb
 
 @thm:ltwo-sobolev-embedding đặt $H^s(\mathbb{T})$ vào trong đại số Wiener khi $s > \frac12$. Tính liên tục là chưa đủ: có những hàm liên tục mà chuỗi Fourier phân kỳ tại một điểm (@thm:fejr-divergent), và các hàm đó không thể có $\sum |\hat f(n)| < \infty$. Một điều kiện trơn được phát biểu không cần đạo hàm là tính liên tục Hölder (@def:mcont-holder). Ta nói một hàm $f$ trên đường tròn là Hölder cấp $\alpha$ nếu $|f(x) - f(y)| \le C |x - y|^{\alpha}$ với mọi số thực $x, y$, trong đó $f$ được xem như một hàm tuần hoàn chu kỳ $2\pi$.
 
-::: theorem thm:ltwo-bernstein (Định lý Bernstein về hội tụ tuyệt đối)
+::: theorem thm:ltwo-bernstein (Định lý Bernstein về hội tụ tuyệt đối) {lean="none: Mathlib has no Bernstein theorem on absolute convergence for Hölder functions"}
 Cho $\frac12 < \alpha \le 1$, và cho $f$ là Hölder cấp $\alpha$ trên đường tròn với hằng số $C$. Khi đó $\sum_{n \in \mathbb{Z}} |\hat f(n)| < \infty$, và chuỗi Fourier của $f$ hội tụ tuyệt đối và đều tới $f$.
 :::
 
@@ -39,7 +39,7 @@ $$ \sum_{n \in \mathbb{Z}} |\hat f(n)| = 2 \hat f(0) = \frac{2}{2\pi} \int_{-\pi
 @fig:ltwo-holder so sánh các tổng riêng này với các tổng riêng của sóng vuông, vốn tăng như $\frac{2}{\pi} \log N$.
 
 ::: figure fig:ltwo-holder {fig=n8-ltwo-holder width=0.95}
-(a) Hàm $|\theta|^{0.6}$ trên $[-\pi, \pi]$, Hölder cấp $0.6$. (b) Các tổng riêng $\sum_{|n| \le N} |\hat f(n)|$ với $N$ tới $1000$, trên trục $N$ theo thang logarit. Với $|\theta|^{0.6}$, chúng tăng tới $\pi^{0.6}/0.8 \approx 2.4843$ (nét đứt). Với sóng vuông, chúng tăng không bị chặn, như $\frac{2}{\pi} \log N$.
+(a) Hàm $|\theta|^{0.6}$ trên $[-\pi, \pi]$, Hölder cấp $0.6$. (b) Các tổng riêng $\sum_{|n| \le N} |\hat f(n)|$ với $N$ tới $1000$, trên trục $N$ theo thang lôgarit. Với $|\theta|^{0.6}$, chúng tăng tới $\pi^{0.6}/0.8 \approx 2.4843$ (nét đứt). Với sóng vuông, chúng tăng không bị chặn, như $\frac{2}{\pi} \log N$.
 :::
 
 Đại số Wiener có một tính chất nghịch đảo mà Wiener đã chứng minh trong công trình của ông về các định lý Tauber [@wiener1932]. Nếu $\sum |\hat f(n)| < \infty$ và $f(\theta) \ne 0$ với mọi $\theta$, thì $1/f$ cũng có chuỗi Fourier hội tụ tuyệt đối. Đây là bổ đề Wiener. Các hệ số của $1/f$ không có công thức hữu hạn theo các $\hat f(n)$, nên không thể ước lượng trực tiếp. Chứng minh của Gelfand [@gelfand1941] tìm các iđêan tối đại của đại số Wiener, chính là các phép lấy giá trị tại điểm, và được trình bày ở Chương 11 của N7. @exr:ltwo-wiener-inverse kiểm tra bổ đề với $2 + \cos \theta$.

@@ -1,16 +1,16 @@
 ---
 title: Công thức Tutte-Berge
 source: content/D3-graph-theory/02-general-matchings/03-gmat-tutte-berge.md
-source_hash: "90aaa4b4"
+source_hash: "a7d95bd7"
 translator: agent
 reviewed_by: ""
 ---
 
-Chặn của @prop:gmat-deficiency-parity là chính xác. Định lý Tutte, áp dụng cho một đồ thị lớn hơn, cho một công thức tính $\nu(G)$, và các tập đạt được công thức này chứng minh rằng một cặp ghép là cực đại.
+Cận của @prop:gmat-deficiency-parity là chính xác. Định lý Tutte, áp dụng cho một đồ thị lớn hơn, cho một công thức tính $\nu(G)$, và các tập đạt được công thức này chứng minh rằng một cặp ghép là cực đại.
 
 ## Công thức
 
-::: theorem thm:gmat-tutte-berge (Công thức Tutte-Berge)
+::: theorem thm:gmat-tutte-berge (Công thức Tutte-Berge) {lean="none: Mathlib has Tutte's theorem only for perfect matchings; the form with the deficiency is a long proof"}
 Với mọi đồ thị $G$ có $n$ đỉnh,
 $$ \nu(G) = \frac{n - \operatorname{def}(G)}{2} = \min_{S \subseteq V(G)} \frac{n + \lvert S \rvert - \operatorname{odd}(G - S)}{2} . $$ {#eq:gmat-tutte-berge}
 :::
@@ -36,7 +36,7 @@ Một đồ thị có thể có nhiều rào chắn. Nếu $G$ có cặp ghép h
 Tập rỗng ruột $S = \{s_1, s_2, s_3\}$ là một rào chắn. Đồ thị $G - S$ có các thành phần lẻ $u_1$, $u_2$, $u_3$, $abc$ và $def$ và thành phần chẵn $gh$, nên $\operatorname{def}(G) = 5 - 3 = 2$ và $\nu(G) = (14 - 2)/2 = 6$.
 :::
 
-::: corollary cor:gmat-barrier-maximum (Rào chắn và cặp ghép cực đại)
+::: corollary cor:gmat-barrier-maximum (Rào chắn và cặp ghép cực đại) {lean="none: rests on the Tutte-Berge formula"}
 1. Cho $M$ là một cặp ghép của $G$ và $S$ là một tập đỉnh với $2\lvert M \rvert = n - \operatorname{odd}(G - S) + \lvert S \rvert$. Khi đó $M$ là một cặp ghép cực đại và $S$ là một rào chắn.
 2. Cho $S$ là một rào chắn và $M$ là một cặp ghép cực đại. Khi đó $M$ ghép mỗi đỉnh của $S$ với một đỉnh của một thành phần lẻ của $G - S$, các đỉnh khác nhau của $S$ ứng với các thành phần khác nhau. Trong mỗi thành phần lẻ $K$ của $G - S$, có đúng một đỉnh không được ghép với một đỉnh của $K$. Mỗi thành phần chẵn của $G - S$ được phủ bởi các cạnh của $M$ nằm bên trong nó.
 :::

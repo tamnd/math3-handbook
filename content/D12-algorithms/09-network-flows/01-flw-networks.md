@@ -8,6 +8,9 @@ A network has places and links between them, and each link carries goods in one 
 A **flow network** $N = (V, E, c, s, t)$ is a directed graph $(V, E)$ (@def:gra-digraph) with a capacity $c(u, v) \ge 0$ for each arc $(u, v) \in E$ and two different vertices, the source $s$ and the sink $t$. We set $c(u, v) = 0$ for each pair $(u, v)$ that is not an arc.
 :::
 
+::: lean def:flw-network
+:::
+
 We write $n = |V|$ and $m = |E|$, as in Chapter 6. Both arcs $(u, v)$ and $(v, u)$ may be present, each with its own capacity. The capacities are real numbers, and from @sec:flw-mfmc on they are often integers. For two sets $A, B \subseteq V$ and a function $g$ on pairs of vertices we write
 $$g(A, B) = \sum_{u \in A} \sum_{v \in B} g(u, v).$$
 For one vertex we write $g(v, B)$ for $g(\{v\}, B)$.
@@ -19,6 +22,9 @@ A **flow** in $N$ is a function $f$ on the pairs of vertices with these two prop
 2. Conservation: $f(V, v) = f(v, V)$ for each vertex $v \ne s, t$.
 
 The **value of the flow** is $|f| = f(s, V) - f(V, s)$, the flow out of $s$ minus the flow into $s$.
+:::
+
+::: lean def:flw-flow
 :::
 
 The capacity condition gives $f(u, v) = 0$ when $(u, v)$ is not an arc, so a flow is a number on each arc. Conservation says that each vertex other than $s$ and $t$ passes on all it receives. The zero flow, with $f(u, v) = 0$ for all pairs, is a flow of value 0. The value counts what $s$ sends out, net of what comes back to $s$. Most networks of this chapter have no arc into $s$, and then $|f| = f(s, V)$.

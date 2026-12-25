@@ -1,7 +1,7 @@
 ---
 title: Trị riêng của ma trận Hermite
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/05-man-min-max.md
-source_hash: "850a7874"
+source_hash: "df9e1d75"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Theo @thm:spec-complex, $A$ có một cơ sở trực chuẩn gồm các vectơ 
 $$ R_A(x) = \frac{\sum_i \lambda_i |c_i|^2}{\sum_i |c_i|^2} , $$ {#eq:man-rayleigh-average}
 một trung bình có trọng số của các trị riêng. Điều này cho $\lambda_n \le R_A(x) \le \lambda_1$, như trong @thm:rayleigh. Định lý tiếp theo tìm mọi $\lambda_k$ theo cùng cách.
 
-::: theorem thm:man-courant-fischer (Courant và Fischer)
+::: theorem thm:man-courant-fischer (Courant và Fischer) {lean="none: Mathlib có trị riêng lớn nhất và nhỏ nhất như cực trị của thương Rayleigh, nhưng không có công thức min-max cho mỗi trị riêng"}
 Cho $A$ là một ma trận Hermite $n \times n$ và $1 \le k \le n$. Khi đó
 $$ \lambda_k(A) = \max_{\dim S = k} \; \min_{x \in S, \, x \ne 0} R_A(x) = \min_{\dim S = n - k + 1} \; \max_{x \in S, \, x \ne 0} R_A(x) , $$ {#eq:man-courant-fischer}
 trong đó $S$ chạy trên các không gian con của $\mathbb{C}^n$ có số chiều đã cho.
@@ -24,21 +24,21 @@ Cho $S$ có số chiều $k$, và cho $T$ là bao tuyến tính của $u_k, \dot
 
 Định lý mô tả $\lambda_k$ mà không cần các vectơ riêng, và nhờ đó nó so sánh được các trị riêng của các ma trận khác nhau. Kết quả thứ nhất là bất đẳng thức năm 1912 của H. Weyl [@weyl1912].
 
-::: corollary cor:man-weyl (Weyl)
+::: corollary cor:man-weyl (Weyl) {lean="none: chứng minh cần công thức Courant-Fischer, mà Mathlib không có"}
 Cho $A$ và $E$ là các ma trận Hermite $n \times n$. Với mọi $k$,
 $$ \lambda_k(A) + \lambda_n(E) \le \lambda_k(A + E) \le \lambda_k(A) + \lambda_1(E) . $$
 Vậy $|\lambda_k(A + E) - \lambda_k(A)| \le \lVert E \rVert_2$.
 :::
 
 ::: proof
-Với mọi $x \ne 0$, $R_{A + E}(x) = R_A(x) + R_E(x)$ và $\lambda_n(E) \le R_E(x) \le \lambda_1(E)$. Đưa các chặn này vào dạng thứ nhất của @eq:man-courant-fischer. Với khẳng định cuối, $\lVert E \rVert_2$ là số lớn nhất trong các $|\lambda_i(E)|$, vì $E$ chuẩn tắc.
+Với mọi $x \ne 0$, $R_{A + E}(x) = R_A(x) + R_E(x)$ và $\lambda_n(E) \le R_E(x) \le \lambda_1(E)$. Đưa các cận này vào dạng thứ nhất của @eq:man-courant-fischer. Với khẳng định cuối, $\lVert E \rVert_2$ là số lớn nhất trong các $|\lambda_i(E)|$, vì $E$ chuẩn tắc.
 :::
 
 Vậy các trị riêng của một ma trận Hermite di chuyển không quá cỡ của thay đổi, và trị riêng thứ $k$ di chuyển tới trị riêng thứ $k$. Đây là dạng Hermite của Bauer và Fike, kèm một phép ghép cặp các trị riêng. A1 đã chứng minh một bất đẳng thức tương tự cho giá trị kỳ dị trong @lem:weyl-singular, và @exr:man-weyl-general cho dạng tổng quát với trị riêng.
 
 Kết quả thứ hai so sánh $A$ với một ma trận con chính, tức là phần còn lại sau khi ta xóa một số hàng và các cột cùng chỉ số.
 
-::: corollary cor:man-interlacing (Tính xen kẽ Cauchy)
+::: corollary cor:man-interlacing (Tính xen kẽ Cauchy) {lean="none: chứng minh cần công thức Courant-Fischer, mà Mathlib không có"}
 Cho $A$ là một ma trận Hermite $n \times n$, và cho $B$ là ma trận $(n - 1) \times (n - 1)$ còn lại sau khi ta xóa hàng $i$ và cột $i$. Khi đó
 $$ \lambda_1(A) \ge \lambda_1(B) \ge \lambda_2(A) \ge \lambda_2(B) \ge \dots \ge \lambda_{n - 1}(B) \ge \lambda_n(A) . $$
 :::

@@ -12,6 +12,9 @@ Let $x$ be a point of $X$. The open sets that contain $x$, with the reversed inc
 Let $F$ be a presheaf on $X$ and $x \in X$. The **stalk** of $F$ at $x$ is the filtered colimit $F_x = \operatorname{colim}_{U \ni x} F(U)$ over the open sets $U$ that contain $x$. The image of a section $s \in F(U)$ in $F_x$ is the **germ** $[s]_x$ of $s$ at $x$.
 :::
 
+::: lean def:shv-stalk
+:::
+
 By @prop:lim-filtered-set, the stalk is the set of the sections over open sets around $x$, up to agreement near $x$:
 $$ [s]_x = [t]_x \iff s|_W = t|_W \text{ for some open set } W \text{ with } x \in W \subseteq U \cap V , \qquad s \in F(U), \ t \in F(V) . $$ {#eq:shv-germ}
 Each element of $F_x$ is a germ, and $[s|_W]_x = [s]_x$ for $x \in W \subseteq U$. A morphism $\varphi \colon F \to G$ gives the map $\varphi_x \colon F_x \to G_x$ with $\varphi_x([s]_x) = [\varphi_U(s)]_x$, which is well defined by naturality. So the stalk at $x$ is a functor $\mathsf{PSh}(X) \to \mathsf{Set}$. For a presheaf of abelian groups, the stalk is an abelian group, since filtered colimits of abelian groups are computed on the underlying sets.
@@ -34,6 +37,9 @@ On a finite space the program computes stalks and germs by the third instance, w
 3. for a section $s \in F(U)$ with $x \in U$, return the germ $[s]_x = s|_{U_x}$
 :::
 
+::: lean alg:shv-stalks
+:::
+
 ## Sections are determined by germs
 
 In a sheaf, a section is determined by its germs. In a presheaf it need not be.
@@ -46,6 +52,9 @@ Let $F$ be a sheaf on $X$, and let $s, t \in F(U)$ with $[s]_x = [t]_x$ for each
 For each $x \in U$, @eq:shv-germ gives an open set $W_x$ with $x \in W_x \subseteq U$ and $s|_{W_x} = t|_{W_x}$. The sets $W_x$ cover $U$, so locality gives $s = t$.
 :::
 
+::: lean prop:shv-germs-equal
+:::
+
 For the presheaf $F$ on the discrete space $\{p, q\}$ in @ex:shv-non-sheaves, with $F(\{p, q\}) = \{0, 1\}$, the stalks are points. So the two global sections have the same germs everywhere and are still different.
 
 ::: theorem thm:shv-stalks-iso (Stalks detect isomorphisms)
@@ -56,6 +65,9 @@ Let $\varphi \colon F \to G$ be a morphism of sheaves on $X$. Each $\varphi_U$ i
 Let each $\varphi_U$ be injective. If $\varphi_x([s]_x) = \varphi_x([t]_x)$, then $\varphi_W(s|_W) = \varphi_W(t|_W)$ for an open set $W$ around $x$, so $s|_W = t|_W$ and $[s]_x = [t]_x$. Conversely, let each $\varphi_x$ be injective, and let $\varphi_U(s) = \varphi_U(t)$. Then $\varphi_x([s]_x) = \varphi_x([t]_x)$, so $[s]_x = [t]_x$ for each $x \in U$, and $s = t$ by @prop:shv-germs-equal.
 
 An isomorphism gives bijections on stalks, since the stalk is a functor. Conversely, let each $\varphi_x$ be a bijection. Then each $\varphi_U$ is injective, and we show that it is onto. Let $t \in G(U)$. For each $x \in U$, $[t]_x = \varphi_x([s]_x)$ for some section $s$ near $x$. By @eq:shv-germ there are an open set $W_x$ around $x$ and $s^x \in F(W_x)$ with $\varphi_{W_x}(s^x) = t|_{W_x}$. On $W_x \cap W_y$ both $s^x$ and $s^y$ map to the restriction of $t$, so they agree there by injectivity. Gluing in $F$ gives $s \in F(U)$ with $s|_{W_x} = s^x$. Then $\varphi_U(s)$ and $t$ agree on each $W_x$, so they are equal by locality in $G$. The inverse maps form a natural transformation by @thm:fnt-componentwise-iso.
+:::
+
+::: lean thm:shv-stalks-iso
 :::
 
 ::: example ex:shv-stalks-iso (Testing morphisms on stalks)

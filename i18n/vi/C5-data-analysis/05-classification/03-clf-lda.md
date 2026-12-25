@@ -1,7 +1,7 @@
 ---
 title: "Phân tích biệt thức"
 source: content/C5-data-analysis/05-classification/03-clf-lda.md
-source_hash: "4740675a"
+source_hash: "7e0bc1ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,15 @@ $$ \delta_k(x) = \log \pi_k - \tfrac12 \log \det \Sigma_k - \tfrac12 (x - \mu_k)
 ::: theorem thm:clf-lda-linear (Hiệp phương sai chung cho các biên tuyến tính)
 Giả sử mọi lớp có cùng hiệp phương sai $\Sigma$. Khi đó bộ phân loại Bayes chọn một lớp $k$ có giá trị lớn nhất của
 $$ \delta_k(x) = x^T \Sigma^{-1} \mu_k - \tfrac12 \mu_k^T \Sigma^{-1} \mu_k + \log \pi_k , $$
-một hàm affine của $x$. Nếu $\mu_k \ne \mu_l$, tập mà tại đó hai lớp $k$ và $l$ hòa nhau là một siêu phẳng. Với hai lớp, log tỉ số chênh là
+một hàm afin của $x$. Nếu $\mu_k \ne \mu_l$, tập mà tại đó hai lớp $k$ và $l$ hòa nhau là một siêu phẳng. Với hai lớp, log tỉ số chênh là
 $$ \log \frac{p_1(x)}{p_0(x)} = w^T x + c , \qquad w = \Sigma^{-1} (\mu_1 - \mu_0) , \quad c = \log \frac{\pi_1}{\pi_0} - \tfrac12 (\mu_1 + \mu_0)^T w . $$ {#eq:clf-lda-odds}
 :::
 
 ::: proof
-Trong @eq:clf-qda-score với $\Sigma_k = \Sigma$, số hạng $-\frac12 \log \det \Sigma$ và số hạng $-\frac12 x^T \Sigma^{-1} x$ của dạng toàn phương khai triển như nhau với mọi lớp. Bỏ chúng đi, ta còn $\delta_k$ như đã nêu. Hiệu $\delta_k - \delta_l$ là affine với gradient $\Sigma^{-1} (\mu_k - \mu_l)$, khác không khi $\mu_k \ne \mu_l$, nên tập không điểm của nó là một siêu phẳng. Với hai lớp, $\log (p_1 / p_0) = \log (\pi_1 f_1) - \log (\pi_0 f_0) = \delta_1 - \delta_0$, và khai triển ra ta được $w$ và $c$.
+Trong @eq:clf-qda-score với $\Sigma_k = \Sigma$, số hạng $-\frac12 \log \det \Sigma$ và số hạng $-\frac12 x^T \Sigma^{-1} x$ của dạng toàn phương khai triển như nhau với mọi lớp. Bỏ chúng đi, ta còn $\delta_k$ như đã nêu. Hiệu $\delta_k - \delta_l$ là afin với gradient $\Sigma^{-1} (\mu_k - \mu_l)$, khác không khi $\mu_k \ne \mu_l$, nên tập không điểm của nó là một siêu phẳng. Với hai lớp, $\log (p_1 / p_0) = \log (\pi_1 f_1) - \log (\pi_0 f_0) = \delta_1 - \delta_0$, và khai triển ra ta được $w$ và $c$.
+:::
+
+::: lean thm:clf-lda-linear
 :::
 
 Khi các tiên nghiệm bằng nhau, $\delta_k$ lớn nhất thuộc về trung bình $\mu_k$ gần $x$ nhất theo [[mahalanobis-distance|khoảng cách Mahalanobis]] của $\Sigma$. Khi các hiệp phương sai khác nhau, số hạng $-\frac12 x^T \Sigma_k^{-1} x$ không còn triệt tiêu, và các biên là các mặt bậc hai.
@@ -33,6 +36,9 @@ $$ \hat\Sigma = \frac{1}{n - K} \sum_{k=1}^K (n_k - 1) \, \hat\Sigma_k . $$
 
 ::: definition def:clf-lda (Phân tích biệt thức tuyến tính và bậc hai)
 Phép **phân tích biệt thức tuyến tính** (**LDA**) là bộ phân loại chọn điểm số @eq:clf-qda-score lớn nhất, với $\pi_k$, $\mu_k$ và mọi $\Sigma_k$ được thay bằng $\hat\pi_k$, $\hat\mu_k$ và hiệp phương sai gộp $\hat\Sigma$. Phép **phân tích biệt thức bậc hai** (**QDA**) làm như vậy với $\Sigma_k$ được thay bằng $\hat\Sigma_k$.
+:::
+
+::: lean def:clf-lda
 :::
 
 Các quy tắc này dùng công thức Bayes như thể các ước lượng là đúng. LDA ước lượng $Kp$ trung bình và $p(p+1)/2$ phần tử hiệp phương sai; QDA ước lượng $K p (p+1) / 2$ phần tử hiệp phương sai. Với 10 số đo trung bình của các khối u, đó là 55 phần tử cho LDA và 110 cho QDA.
@@ -66,6 +72,9 @@ với $\bar x$ là trung bình của cả $n$ điểm. Lưu ý rằng $S_W = (n 
 Cho $S_W$ xác định dương. Với $w \ne 0$, đặt $J(w) = w^T B w / w^T S_W w$. Một **biệt thức tuyến tính Fisher** là một hướng $w_1$ làm cực đại $J$. Với $j > 1$, hướng $w_j$ làm cực đại $J$ trong số các $w \ne 0$ có $w^T S_W w_i = 0$ với mọi $i < j$. Các giá trị $w_j^T x$ là các tọa độ biệt thức của $x$.
 :::
 
+::: lean def:clf-fisher
+:::
+
 ::: theorem thm:clf-fisher (Các hướng Fisher giải một bài toán trị riêng suy rộng)
 Cho $S_W = L L^T$ là phân tích Cholesky, và cho $C = L^{-1} B L^{-T}$ có các trị riêng $\lambda_1 \ge \dots \ge \lambda_p \ge 0$ với các vectơ riêng trực chuẩn $v_1, \dots, v_p$. Khi đó $w_j = L^{-T} v_j$ thỏa mãn
 $$ B w_j = \lambda_j S_W w_j , \qquad J(w_j) = \lambda_j , $$
@@ -78,6 +87,9 @@ $$ J(w) = \frac{\sum_{i \ge j} \lambda_i c_i^2}{\sum_{i \ge j} c_i^2} \le \lambd
 với dấu bằng tại $v = v_j$. Vì $B = L C L^T$, ta được $B w_j = L C v_j = \lambda_j L v_j = \lambda_j S_W w_j$. Cuối cùng, $B = \sum_k n_k d_k d_k^T$ với $d_k = \hat\mu_k - \bar x$ và $\sum_k n_k d_k = 0$, nên các $d_k$ sinh ra nhiều nhất $K - 1$ chiều. Do đó $C$ có hạng nhiều nhất $K - 1$, và vì vậy có nhiều nhất $K - 1$ trị riêng dương.
 :::
 
+::: lean thm:clf-fisher
+:::
+
 Phương trình $B w = \lambda S_W w$ là một bài toán trị riêng suy rộng, và nhân tử Cholesky biến nó thành một bài toán đối xứng thông thường. Với hai lớp, hướng Fisher là pháp tuyến của biên LDA.
 
 ::: proposition prop:clf-fisher-lda (Fisher và LDA trùng nhau với hai lớp)
@@ -86,6 +98,9 @@ Cho $K = 2$ và $d = \hat\mu_1 - \hat\mu_0 \ne 0$. Khi đó $B = (n_0 n_1 / n) \
 
 ::: proof
 Vì $\bar x = (n_0 \hat\mu_0 + n_1 \hat\mu_1) / n$, ta có $\hat\mu_0 - \bar x = -(n_1 / n) d$ và $\hat\mu_1 - \bar x = (n_0 / n) d$. Do đó $B = (n_0 n_1^2 + n_1 n_0^2) n^{-2} \, d d^T = (n_0 n_1 / n) \, d d^T$. Ma trận này khác 0, nên $C = L^{-1} B L^{-T}$ nửa xác định dương và khác không, và $\lambda_1 > 0$. Khi đó $B w_1 = (n_0 n_1 / n)(d^T w_1) \, d$, và $B w_1 = \lambda_1 S_W w_1$ với $\lambda_1 > 0$ cho $S_W w_1 \propto d$. Cuối cùng, $S_W = (n - 2) \hat\Sigma$.
+:::
+
+::: lean prop:clf-fisher-lda
 :::
 
 Fisher cho một hướng mà không cho ngưỡng; LDA thêm ngưỡng $c$ của @eq:clf-lda-odds từ các tiên nghiệm. Trên các khối u, chương trình thấy hướng Fisher và pháp tuyến LDA song song đến 15 chữ số.

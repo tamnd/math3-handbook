@@ -1,0 +1,11 @@
+key: openai2026aa
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Hilbert's tenth problem over the rational numbers
+series: Preprint of October 6, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026/main.pdf
+open: true
+note: Claims that no algorithm decides whether a polynomial with integer coefficients has a rational zero. Not refereed.

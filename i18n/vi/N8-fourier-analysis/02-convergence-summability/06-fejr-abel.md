@@ -1,7 +1,7 @@
 ---
 title: "Trung bình Abel và nhân Poisson"
 source: content/N8-fourier-analysis/02-convergence-summability/06-fejr-abel.md
-source_hash: "18a00ba1"
+source_hash: "49f83675"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,13 +13,16 @@ Cho $\sum_{n \ge 0} a_n$ là một chuỗi số phức với $\sum_n a_n r^n$ h�
 $$ A_r f(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} \hat f(n) e^{in\theta} . $$ {#eq:fejr-abel-mean}
 :::
 
+::: lean def:fejr-abel-mean
+:::
+
 Ở đây chuỗi Fourier được đọc là $\sum_{n \ge 0} a_n$ với $a_0 = \hat f(0)$ và $a_n = \hat f(n) e^{in\theta} + \hat f(-n) e^{-in\theta}$, có các tổng riêng là các $S_N f(\theta)$. Vì $|\hat f(n)| \le \lVert f \rVert_1$, @eq:fejr-abel-mean hội tụ tuyệt đối khi $r < 1$.
 
 Với chuỗi Grandi $1 - 1 + 1 - \dots$, trung bình Abel là $\sum (-1)^n r^n = \frac{1}{1 + r}$, dần tới $\frac12$, tức tổng Cesàro.
 
 ## Nhân Poisson là một nhân tốt
 
-::: proposition prop:fejr-poisson-good (Trung bình Abel là tích phân Poisson)
+::: proposition prop:fejr-poisson-good (Trung bình Abel là tích phân Poisson) {lean="none: Mathlib has no Abel means of Fourier series and no Poisson kernel on the circle"}
 Cho $f$ khả tích trên đường tròn và $0 \le r < 1$.
 
 1. $A_r f = P_r * f$, với nhân Poisson $P_r(t) = \sum_{n} r^{|n|} e^{int} = \dfrac{1 - r^2}{1 - 2r \cos t + r^2}$ của @def:harm-poisson-kernel.
@@ -35,7 +38,7 @@ Dạng đóng là @eq:harm-kernel.
 Phần 2. Tính dương và trung bình là các phần 1 và 2 của @prop:harm-kernel-properties. Mẫu số $(1 - r)^2 + 2r (1 - \cos t)$ không nhỏ hơn $2r (1 - \cos \delta)$ khi $\delta \le |t| \le \pi$. Vậy $\int_{\delta \le |t| \le \pi} P_r \le \frac{2\pi (1 - r^2)}{2r(1 - \cos \delta)} \to 0$ khi $r \to 1$.
 :::
 
-::: corollary cor:fejr-dirichlet-problem (Trung bình Abel và bài toán Dirichlet)
+::: corollary cor:fejr-dirichlet-problem (Trung bình Abel và bài toán Dirichlet) {lean="none: Mathlib has no Poisson integral for the disc and no Dirichlet problem"}
 1. Nếu $f$ liên tục trên đường tròn thì $A_r f \to f$ đều khi $r \to 1$. Hàm $u$ với $u(re^{i\theta}) = A_r f(\theta)$ khi $r < 1$ và $u(e^{i\theta}) = f(\theta)$ là hàm điều hòa trong hình tròn đơn vị mở và liên tục trên hình tròn đóng.
 2. Nếu $f \in L^p(\mathbb{T})$ với $1 \le p < \infty$ thì $\lVert A_r f - f \rVert_p \to 0$.
 3. Nếu $f$ bị chặn và có các giới hạn một phía tại $\theta$ thì $A_r f(\theta) \to \frac12 \big( f(\theta+) + f(\theta-) \big)$.
@@ -52,7 +55,7 @@ Vậy các trung bình Abel của một hàm liên tục $f$ chính là nghiệm
 ::: example ex:fejr-square-abel (Các trung bình Abel của sóng vuông)
 Theo @eq:fejr-square-sum, với $z = re^{i\theta}$,
 $$ A_r w(\theta) = \frac{4}{\pi} \sum_{k \text{ odd}} \frac{r^k \sin k\theta}{k} = \frac{4}{\pi} \operatorname{Im} \sum_{k \text{ odd}} \frac{z^k}{k} = \frac{2}{\pi} \operatorname{Im} \log \frac{1 + z}{1 - z} , $$
-ở đây ta dùng $\sum_{k \text{ odd}} z^k / k = \frac12 \log \frac{1 + z}{1 - z}$ khi $|z| < 1$, với nhánh chính của logarit. Như trong N5, $\frac{1 + z}{1 - z} = \frac{1 - r^2 + 2ir \sin \theta}{|1 - z|^2}$, có phần thực dương. Vậy
+ở đây ta dùng $\sum_{k \text{ odd}} z^k / k = \frac12 \log \frac{1 + z}{1 - z}$ khi $|z| < 1$, với nhánh chính của lôgarit. Như trong N5, $\frac{1 + z}{1 - z} = \frac{1 - r^2 + 2ir \sin \theta}{|1 - z|^2}$, có phần thực dương. Vậy
 $$ A_r w(\theta) = \frac{2}{\pi} \arctan \frac{2r \sin \theta}{1 - r^2} . $$ {#eq:fejr-square-abel}
 Với $0 < \theta < \pi$, giá trị này nằm ngặt giữa $0$ và $1$, nên các trung bình Abel không bao giờ vượt quá, và nó dần tới $1$ khi $r \to 1$. Tại $\theta = 0$ và $\theta = \pi$, nó bằng $0$.
 :::
@@ -63,7 +66,7 @@ Với $0 < \theta < \pi$, giá trị này nằm ngặt giữa $0$ và $1$, nên 
 
 ## Cesàro và Abel
 
-::: proposition prop:fejr-cesaro-abel (Chuỗi khả tổng Cesàro thì khả tổng Abel)
+::: proposition prop:fejr-cesaro-abel (Chuỗi khả tổng Cesàro thì khả tổng Abel) {lean="none: Mathlib has no Cesàro or Abel summability of series"}
 Nếu $\sum a_n$ khả tổng Cesàro về $s$ thì nó khả tổng Abel về $s$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả
 source: content/F5-computability/06-halting-problem/05-halt-consequences.md
-source_hash: "5b3c92f8"
+source_hash: "eac53361"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,13 +20,16 @@ Không có hàm toàn phần tính được $b$ nào sao cho với mọi $e \in 
 Giả sử $b$ là một hàm như vậy. Để quyết định xem $e \in K$ hay không, ta tính $b(e)$, chạy $P_e$ trên $e$ trong $b(e)$ bước, và trả lời $1$ nếu lần chạy đã dừng tới lúc đó và $0$ nếu chưa. Lần chạy $b(e)$ bước là tính được: bắt đầu từ $\operatorname{init}_1(e, e)$ và áp dụng $\operatorname{step}$ nhiều nhất $b(e)$ lần, mỗi lần kiểm tra $\operatorname{Halt}$ (@thm:murec-step-primitive). Nếu $e \in K$, lần chạy dừng trong vòng $b(e)$ bước và câu trả lời là $1$. Nếu $e \notin K$, lần chạy không bao giờ dừng và câu trả lời là $0$. Vậy $\chi_K$ tính được, điều này mâu thuẫn với @thm:halt-halting.
 :::
 
+::: lean prop:halt-time-bound
+:::
+
 Bản thân thời gian chạy của $P_e$ trên $e$ là bộ phận tính được, với miền xác định $K$; điều mà mệnh đề loại trừ là một cận toàn phần tính được.
 
 ## Hải ly bận rộn
 
 Chương 2 đã định nghĩa hàm $\Sigma(n)$ của Radó, số lớn nhất các chữ số $1$ mà một máy với $n$ trạng thái để lại trên băng trống khi nó dừng (@def:turm-busy-beaver). Phép tìm kiếm của Chương 2 chỉ cho các cận dưới, và Lin đã chứng minh chúng là chính xác với $n = 3$. Một phép tìm kiếm không thể làm hơn, vì nó không thể phân biệt một máy dừng muộn với một máy không bao giờ dừng. Định lý tiếp theo nói rằng không phương pháp nào làm được.
 
-::: theorem thm:halt-busy-beaver (Radó)
+::: theorem thm:halt-busy-beaver (Radó) {lean="none: thư viện này chưa có hàm hải ly bận rộn"}
 Với mọi hàm toàn phần tính được $f \colon \mathbb{N} \to \mathbb{N}$ có một $n_0$ với $\Sigma(n) > f(n)$ với mọi $n \ge n_0$. Nói riêng, $\Sigma$ không tính được, và $S$ cũng vậy.
 :::
 
@@ -49,7 +52,7 @@ Nếu $\Sigma$ tính được thì định lý với $f = \Sigma$ sẽ cho $\Sig
 @fig:halt-busy-beaver so sánh các giá trị đã biết với hai hàm tăng nhanh. Cho tới $n = 4$ các giá trị còn nhỏ: $\Sigma(4) = 13$ nhỏ hơn $2^4 = 16$. Tại $n = 5$, $\Sigma(5) = 4098$ lớn hơn $34$ lần $5! = 120$, và $S(5)$ gấp khoảng $393\,000$ lần số đó.
 
 ::: figure fig:halt-busy-beaver {fig=f5-halt-busy-beaver width=0.85}
-Các hàm hải ly bận rộn $\Sigma(n)$ và $S(n)$ với $n \le 5$, bên cạnh $2^n$ và $n!$, trên thang logarit. Các giá trị của $\Sigma$ và $S$ là các giá trị trong bảng ở Chương 2.
+Các hàm hải ly bận rộn $\Sigma(n)$ và $S(n)$ với $n \le 5$, bên cạnh $2^n$ và $n!$, trên thang lôgarit. Các giá trị của $\Sigma$ và $S$ là các giá trị trong bảng ở Chương 2.
 :::
 
 ## Các hàm không có mở rộng toàn phần
@@ -62,6 +65,9 @@ Hàm bộ phận $\psi(e) \simeq \varphi_e(e) + 1$ là bộ phận tính đượ
 
 ::: proof
 $\psi(e) \simeq \Phi(e, e) + 1$ là bộ phận tính được theo @thm:halt-universal, và nó xác định đúng khi $\varphi_e(e) \downarrow$. Cho $g$ là toàn phần tính được, và gọi $d$ là một chỉ số của $g$. Khi đó $\varphi_d(d) = g(d)$ xác định, nên $d \in K$. Nếu $g$ mở rộng $\psi$ thì $g(d) = \psi(d) = \varphi_d(d) + 1 = g(d) + 1$, điều này sai.
+:::
+
+::: lean thm:halt-no-extension
 :::
 
 Tập $\{ e : \varphi_e \text{ total} \}$ cũng không quyết định được (@exr:halt-total-set), và Chương 8 chứng minh rằng nó thậm chí không liệt kê được.

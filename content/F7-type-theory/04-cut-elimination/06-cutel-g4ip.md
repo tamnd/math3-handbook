@@ -22,6 +22,9 @@ $$ \dfrac{\Gamma, p, E \Rightarrow C}{\Gamma, p, p \to E \Rightarrow C}\ \mathrm
 $$ \dfrac{\Gamma, A \to E, B \to E \Rightarrow C}{\Gamma, (A \vee B) \to E \Rightarrow C}\ \mathrm{L}{\vee}{\to} \qquad \dfrac{\Gamma, B \to E \Rightarrow A \to B \qquad \Gamma, E \Rightarrow C}{\Gamma, (A \to B) \to E \Rightarrow C}\ \mathrm{L}{\to}{\to} $$
 :::
 
+::: lean def:cutel-g4ip
+:::
+
 The calculus G4ip is a **contraction-free sequent calculus**: no premise of a rule has its principal formula again, so no rule has a hidden contraction. A formula $\bot \to E$ gets no rule; it is equivalent to $\top$, and it stays on the left without use. Each of the four rules is sound: the new left formulas of each premise follow from the left side of the conclusion in LJ, so the conclusion follows from the premises. In $\mathrm{L}0{\to}$, the atom $p$ and $p \to E$ give $E$; in $\mathrm{L}{\wedge}{\to}$ and $\mathrm{L}{\vee}{\to}$, the new formulas follow from the old one. In $\mathrm{L}{\to}{\to}$, the formula $B \to E$ follows from $(A \to B) \to E$, and if $A \to B$ follows from it, then so does $E$.
 
 The rule $\mathrm{L}{\to}{\to}$ is the one that removes the loop. It reads: to use $(A \to B) \to E$, prove $A \to B$, but with the weaker $B \to E$ in place of $(A \to B) \to E$. This is enough, since the assumption $(A \to B) \to E$ is only of use in a proof of $A \to B$ once $A$ is in hand, and then $A \to B$ is the same as $B$, so $B \to E$ does the same work.
@@ -29,7 +32,7 @@ The rule $\mathrm{L}{\to}{\to}$ is the one that removes the loop. It reads: to u
 ## The search stops
 
 We give each formula a weight:
-$$ w(p) = w(\bot) = 1, \quad w(A \wedge B) = w(A) + w(B) + 2, \quad w(A \vee B) = w(A) + w(B) + 1, \quad w(A \to B) = w(A) + w(B) + 1. $$
+$$ \begin{gathered} w(p) = w(\bot) = 1, \quad w(A \wedge B) = w(A) + w(B) + 2, \\ w(A \vee B) = w(A) + w(B) + 1, \quad w(A \to B) = w(A) + w(B) + 1. \end{gathered} $$
 Let $M$ and $N$ be two finite multisets of numbers. We write $N \prec M$ if $N$ comes from $M$ by the removal of at least one element, and the addition, for each removed element, of finitely many elements smaller than it. The *weight* of a sequent $\Gamma \Rightarrow C$ is the multiset of the weights of the formulas of $\Gamma$ and of $C$.
 
 ::: theorem thm:cutel-g4ip-terminates (G4ip terminates)
@@ -46,7 +49,10 @@ The relation $\prec$ is well-founded on the weights of sequents. All weights in 
 The search tree of a sequent branches finitely: at each node there are finitely many rules and principal formulas to try. Each branch is finite, so by König's lemma (@thm:psc-konig) the tree is finite, and the search stops.
 :::
 
-::: proposition prop:cutel-g4ip-equivalent (G4ip and LJ)
+::: lean thm:cutel-g4ip-terminates
+:::
+
+::: proposition prop:cutel-g4ip-equivalent (G4ip and LJ) {lean="none: the proof of the equivalence of G4ip and LJ by the method of Dyckhoff is long"}
 A sequent is derivable in G4ip if and only if it is derivable in LJ.
 :::
 
@@ -62,7 +68,7 @@ The function `ToLJ` is the first half of the proof, and `Eliminate` then makes a
 
 The prover tries the rules in an order that saves work: the search can apply an invertible rule (@sec:cutel-structural) and never go back. In G4ip, every rule is invertible except $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ and $\mathrm{L}{\to}{\to}$, and the right premise of $\mathrm{L}{\to}{\to}$ is derivable whenever its conclusion is [@dyckhoff1992]. So only these three rules need a second try.
 
-::: algorithm alg:cutel-g4ip (Search in G4ip)
+::: algorithm alg:cutel-g4ip (Search in G4ip) {lean="none: the search needs the list of all premises of each rule on a multiset, which is long to write in Lean"}
 Input: a sequent $\Gamma \Rightarrow C$. Output: a derivation in G4ip, or a branch on which the search failed.
 
 1. If $C$ is an atom in $\Gamma$, or $\bot$ is in $\Gamma$, return the axiom or $\mathrm{L}{\bot}$.

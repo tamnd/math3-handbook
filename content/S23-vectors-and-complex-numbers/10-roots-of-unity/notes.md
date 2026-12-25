@@ -12,7 +12,7 @@ The link between the roots of unity and the regular polygons gave the first new 
 
 Chapter 11 starts from the factors of $z^n - 1$. Every polynomial with complex coefficients splits into factors of the form $z - c$, and the $n$-th roots of unity are the roots of one example. The sums of @sec:sums-and-products are a first case of the formulas of Viète that join the roots of a polynomial to its coefficients.
 
-The sum rule @prop:uni-power-sums is the base of the discrete Fourier transform of N8 Fourier Analysis. That transform writes a list of $n$ numbers as a combination of the lists $1, \omega^k, \omega^{2k}, \dots$, and it is the method by which computers handle sound and pictures. The polynomial whose roots are the primitive $n$-th roots of unity has whole coefficients. The algebra volumes study it, and they prove the statement of Gauss on regular polygons.
+The sum rule @prop:uni-power-sums is the base of the discrete Fourier transform of N8 Fourier Analysis. That transform writes a list of $n$ numbers as a combination of the lists $1, \omega^k, \omega^{2k}, \dots$, and it is the method by which computers handle sound and pictures. The polynomial whose roots are the primitive $n$-th roots of unity has integer coefficients. The algebra volumes study it, and they prove the statement of Gauss on regular polygons.
 
 In the Lean library of this book the $n$-th roots of unity form the group `rootsOfUnity n` of units of the complex numbers, and a primitive one satisfies `IsPrimitiveRoot`. The number $\omega$ of @eq:uni-omega is a primitive root by `Complex.isPrimitiveRoot_exp`.
 

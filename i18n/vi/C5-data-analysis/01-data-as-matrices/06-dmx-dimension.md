@@ -1,7 +1,7 @@
 ---
 title: "Lời nguyền của số chiều"
 source: content/C5-data-analysis/01-data-as-matrices/06-dmx-dimension.md
-source_hash: "ce92b26e"
+source_hash: "3274ce01"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,13 +18,16 @@ $$ V_d = \frac{\pi^{d/2}}{\Gamma(d/2 + 1)} , $$
 với [[gamma-function|hàm gamma]] $\Gamma$. Tỷ phần $V_d / 2^d$ của hình lập phương $[-1, 1]^d$ nằm trong quả cầu giảm về 0 khi $d \to \infty$, và $V_d \to 0$ cũng vậy.
 :::
 
+::: lean prop:dmx-ball-volume
+:::
+
 @exr:dmx-ball-volume chứng minh công thức bằng quy nạp theo $d$ và các giới hạn bằng công thức Stirling. Các tỷ phần là 0.785 trong mặt phẳng, 0.524 trong không gian, 0.164 với $d = 5$, 0.0025 với $d = 10$ và $2.5 \times 10^{-8}$ với $d = 20$. Một điểm được rút đều từ hình lập phương trong $\mathbb{R}^{20}$ hầu như không bao giờ rơi vào quả cầu. Nó nằm gần biên và lệch về một góc, và một góc cách tâm một khoảng $\sqrt{d}$ trong khi các mặt chỉ cách tâm một khoảng 1.
 
 ## Các khoảng cách tập trung lại
 
 Bộ mặt thứ hai liên quan đến khoảng cách giữa các điểm ngẫu nhiên. Trong số chiều cao, mọi khoảng cách đó đều gần bằng nhau.
 
-::: theorem thm:dmx-distance-concentration (Sự tập trung của khoảng cách)
+::: theorem thm:dmx-distance-concentration (Sự tập trung của khoảng cách) {lean="none: Mathlib có các luật số lớn cho một dãy, nhưng không có giới hạn theo số chiều của tỉ số giữa khoảng cách lớn nhất và nhỏ nhất trong n khoảng cách, với các tọa độ mới cho mỗi d"}
 Cho $\xi$ là một biến ngẫu nhiên có phương sai $\sigma^2 > 0$ và $\operatorname{E} \xi^4 < \infty$. Với mỗi $d$, cho $q$ và $x_1, \ldots, x_n$ là các vectơ ngẫu nhiên độc lập trong $\mathbb{R}^d$ mà $(n + 1)d$ tọa độ của chúng là các bản sao độc lập của $\xi$. Cho $D_{\max}$ và $D_{\min}$ là khoảng cách lớn nhất và nhỏ nhất trong các khoảng cách $\lVert x_i - q \rVert_2$. Khi đó với $n$ cố định và mọi $\varepsilon > 0$,
 $$ \lim_{d \to \infty} P\Big( \frac{D_{\max}}{D_{\min}} > 1 + \varepsilon \Big) = 0 . $$
 :::

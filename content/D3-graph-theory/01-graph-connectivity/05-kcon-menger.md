@@ -23,7 +23,7 @@ Three internally disjoint paths from $s$ to $t$, and the set $\{x_1, x_2, x_3\}$
 
 ## The theorem
 
-::: theorem thm:kcon-menger (Menger's theorem)
+::: theorem thm:kcon-menger (Menger's theorem) {lean="none: Menger's theorem is not in Mathlib; the proof is long"}
 1. For every graph $G$ and all sets $A, B \subseteq V(G)$, the least size of a set that separates $A$ from $B$ equals the largest number of disjoint $A$-$B$ paths.
 2. For two vertices $x$ and $y$ that are not adjacent, the least size of a set of vertices that separates $x$ from $y$ equals the largest number of internally disjoint paths from $x$ to $y$.
 :::
@@ -46,7 +46,7 @@ For the second part, apply the first part to $G - \{x, y\}$ with $A = N(x)$ and 
 
 The [[edge-connectivity|edge connectivity]] has its own form of the theorem. Two paths are [edge-disjoint]{.idx} when they share no edge.
 
-::: theorem thm:kcon-menger-edge (Menger's theorem for edges)
+::: theorem thm:kcon-menger-edge (Menger's theorem for edges) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 For two different vertices $x$ and $y$ of a graph, the least number of edges whose removal leaves no path from $x$ to $y$ equals the largest number of edge-disjoint paths from $x$ to $y$.
 :::
 
@@ -60,7 +60,10 @@ If $G$ is $k$-connected with $k \ge 1$ and $e$ is an edge, then $G - e$ is $(k -
 Suppose $S$ has at most $k - 2$ vertices and $G - e - S$ is disconnected. As $G - S$ is connected, $e = xy$ is a bridge of $G - S$, and $G - S - e$ has two components $X \ni x$ and $Y \ni y$. They have $n - \lvert S \rvert \ge 3$ vertices together, so one of them, say $X$, has a vertex other than $x$. Then $G - (S \cup \{x\})$ is disconnected, while $S \cup \{x\}$ has fewer than $k$ vertices. This is impossible.
 :::
 
-::: theorem thm:kcon-whitney-k-connected (Whitney's theorem)
+::: lean lem:kcon-delete-edge
+:::
+
+::: theorem thm:kcon-whitney-k-connected (Whitney's theorem) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 Let $G$ have at least two vertices.
 
 1. $G$ is $k$-connected if and only if every two vertices are joined by $k$ internally disjoint paths.
@@ -86,7 +89,10 @@ If $G$ is $k$-connected and $G'$ is $G$ with a new vertex $y$ adjacent to at lea
 Let $S$ have fewer than $k$ vertices. If $y \in S$, then $G' - S = G - (S \setminus \{y\})$ is connected. If $y \notin S$, then $G - S$ is connected and $y$ has a neighbour outside $S$. Also $G'$ has more than $k + 1$ vertices.
 :::
 
-::: lemma lem:kcon-fan (Fan lemma)
+::: lean lem:kcon-expansion
+:::
+
+::: lemma lem:kcon-fan (Fan lemma) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 Let $G$ be $k$-connected, $x$ a vertex and $U$ a set of at least $k$ vertices that does not contain $x$. Then $G$ has $k$ paths from $x$ to $U$ that share only $x$ and that meet $U$ only at their last vertices.
 :::
 
@@ -100,7 +106,7 @@ Such a set of paths is a [fan]{.idx} from $x$ to $U$. @fig:kcon-fan shows one in
 A fan from $x = 0$ to $U = \{4, 5, 6, 7\}$ in the 4-connected graph on ten vertices in which each vertex is adjacent to the two nearest vertices on each side. The four paths $0\,2\,4$, $0\,1\,3\,5$, $0\,8\,6$ and $0\,9\,7$ share only $0$.
 :::
 
-::: corollary cor:kcon-two-paths (Paths between two sets)
+::: corollary cor:kcon-two-paths (Paths between two sets) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 If $G$ is $k$-connected and $A, B \subseteq V(G)$ have at least $k$ vertices each, then $G$ has $k$ disjoint $A$-$B$ paths.
 :::
 
@@ -110,7 +116,7 @@ Let $X$ have fewer than $k$ vertices. Then $G - X$ is connected, and it has a ve
 
 Dirac extended @thm:kcon-whitney-two-connected from two vertices to $k$ [@dirac1960].
 
-::: proposition prop:kcon-dirac-cycle (Dirac's theorem on cycles)
+::: proposition prop:kcon-dirac-cycle (Dirac's theorem on cycles) {lean="none: rests on Menger's theorem and the fan lemma"}
 Let $k \ge 2$. In a $k$-connected graph, every $k$ vertices lie on a common cycle.
 :::
 

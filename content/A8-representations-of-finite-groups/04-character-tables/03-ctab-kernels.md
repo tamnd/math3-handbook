@@ -10,6 +10,9 @@ A representation $\rho$ has a kernel $\ker\rho$, a normal subgroup of $G$. The c
 The **kernel of a character** $\chi$ of $G$ is $\ker\chi = \{g \in G : \chi(g) = \chi(1)\}$. A character is faithful if its kernel is $\{1\}$.
 :::
 
+::: lean def:ctab-kernel
+:::
+
 ::: proposition prop:ctab-kernel (The kernel is read from the row)
 Let $\chi$ be the character of a representation $\rho$.
 
@@ -22,6 +25,9 @@ Let $\chi$ be the character of a representation $\rho$.
 2. By Maschke's theorem $\rho$ is equivalent to a direct sum of $a_i$ copies of a representation $\rho_i$ with the character $\chi_i$, for each $i$. A block diagonal matrix is $I$ exactly when each block is $I$. So $\ker\rho = \bigcap_i \ker\rho_i$, and part 1 turns this into the claim.
 :::
 
+::: lean prop:ctab-kernel
+:::
+
 The row of $\chi$ in the table shows the classes where $\chi$ takes the value $\chi(1)$. Their union is $\ker\chi$, and the sum of their sizes is $|\ker\chi|$. For $S_4$, the row $\chi_2 = 2, 0, 2, -1, 0$ takes the value $2$ at the classes of $1$ and of $(1\ 2)(3\ 4)$. So $\ker\chi_2$ has $1 + 3 = 4$ elements. It is the Klein group $V_4$.
 
 ## Lifted characters
@@ -32,7 +38,10 @@ Let $N$ be a normal subgroup of $G$, and let $\pi: G \to G/N$ be the quotient ma
 The **lift of a character** $\psi$ of $G/N$ to $G$ is the character $\tilde{\chi} = \psi \circ \pi$, with $\tilde{\chi}(g) = \psi(gN)$.
 :::
 
-::: proposition prop:ctab-lift (Lifting is a bijection)
+::: lean def:ctab-lift
+:::
+
+::: proposition prop:ctab-lift (Lifting is a bijection) {lean="none: the proof needs that a representation of G/N is irreducible exactly when its lift to G is, which is left to a later pass"}
 The map $\psi \mapsto \psi \circ \pi$ is a bijection from $\operatorname{Irr}(G/N)$ onto the set of the $\chi \in \operatorname{Irr}(G)$ with $N \subseteq \ker\chi$. It keeps the degrees.
 :::
 
@@ -46,7 +55,7 @@ So the table of $G/N$ sits inside the table of $G$. Its rows are the rows whose 
 
 ## Normal subgroups from the table
 
-::: theorem thm:ctab-normal-subgroups (Normal subgroups from the table)
+::: theorem thm:ctab-normal-subgroups (Normal subgroups from the table) {lean="none: the proof needs that the kernels of the irreducible characters meet in the trivial subgroup, which rests on the decomposition of the regular representation and is left to a later pass"}
 The normal subgroups of $G$ are exactly the intersections $\bigcap_{\chi \in S}\ker\chi$ for the subsets $S \subseteq \operatorname{Irr}(G)$, with the empty intersection equal to $G$.
 :::
 
@@ -60,7 +69,7 @@ The table gives each kernel as a union of classes, and so it gives every normal 
 The normal subgroups of $S_4$ from the table. Each character points to its kernel: $1$ to $S_4$, $\operatorname{sgn}$ to $A_4$, $\chi_2$ to $V_4$, and the faithful $\chi_3$ and $\chi_3'$ to $1$. The intersections give nothing new, so $1 \subset V_4 \subset A_4 \subset S_4$ are all the normal subgroups, with the orders $1, 4, 12, 24$.
 :::
 
-::: corollary cor:ctab-simple (Simplicity from the table)
+::: corollary cor:ctab-simple (Simplicity from the table) {lean="none: the proof needs that the kernels of the irreducible characters meet in the trivial subgroup, which rests on the decomposition of the regular representation and is left to a later pass"}
 A group $G \ne 1$ is simple exactly when every irreducible character other than $1$ is faithful, that is, when $\chi(g) \ne \chi(1)$ for all $\chi \ne 1$ and all $g \ne 1$.
 :::
 
@@ -72,7 +81,7 @@ If every $\chi \ne 1$ is faithful, then every intersection of kernels is $1$ or 
 
 Two more subgroups are read from the table. The first uses the columns.
 
-::: proposition prop:ctab-centre (The center from the table)
+::: proposition prop:ctab-centre (The center from the table) {lean="none: the proof needs that the kernels of the irreducible characters meet in the trivial subgroup, which rests on the decomposition of the regular representation and is left to a later pass"}
 An element $g$ lies in $Z(G)$ exactly when $|\chi(g)| = \chi(1)$ for every $\chi \in \operatorname{Irr}(G)$.
 :::
 
@@ -84,7 +93,7 @@ Equality holds exactly when $|\chi(g)| = \chi(1)$ for all $\chi$. It also holds 
 
 The center is also the union of the classes of size $1$, and the class sizes come from the columns. The proposition says more: if $g$ is central, then $\rho(g)$ is a scalar for every irreducible $\rho$, which is @cor:rgal-center-scalar.
 
-::: proposition prop:ctab-derived (The derived subgroup from the table)
+::: proposition prop:ctab-derived (The derived subgroup from the table) {lean="none: the proof needs that the kernels of the irreducible characters meet in the trivial subgroup, which rests on the decomposition of the regular representation and is left to a later pass"}
 The derived subgroup is $G' = \bigcap_{\chi(1) = 1}\ker\chi$, the intersection over the linear characters. The index $|G : G'|$ is the number of linear characters.
 :::
 

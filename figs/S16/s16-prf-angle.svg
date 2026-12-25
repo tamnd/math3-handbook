@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.44pt" height="112.08pt" viewBox="0 0 338.44 112.08">
 <!-- figure s16-prf-angle from figs/S16/s16-prf-axioms.py, function angle; fig:prf-angle -->
-<metadata id="m3-figure">{"name": "s16-prf-angle", "source": "figs/S16/s16-prf-axioms.py", "function": "angle", "labels": ["fig:prf-angle"], "sha256": "f08ae7add9998ab99edeeb9295de21d084bfb65aa00517e1e86563f13b745481"}</metadata>
+<metadata id="m3-figure">{"name": "s16-prf-angle", "source": "figs/S16/s16-prf-axioms.py", "function": "angle", "labels": ["fig:prf-angle"], "sha256": "5c5b27d3ed3d71c1b302aea589aab597690236d08ad3366c275f5c53e2432639", "alt": "(a) the interior of the angle: rays OA to the right and OB up to the right from O, the region between them shaded; D inside it, on a dashed ray from O. (b) a linear pair, x + y = 180: a line AOB with a ray OC rising to the right; arc x marks angle AOC, arc y angle COB."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

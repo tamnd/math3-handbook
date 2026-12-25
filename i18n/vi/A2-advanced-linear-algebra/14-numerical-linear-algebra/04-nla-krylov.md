@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp Krylov
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/04-nla-krylov.md
-source_hash: "a56ac35e"
+source_hash: "32a13931"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Các ma trận của khoa học và kỹ thuật thường lớn và thưa: $n$ 
 ::: definition def:nla-krylov-subspace (Không gian con Krylov)
 Cho $A$ là một ma trận cỡ $n \times n$ và $b \neq 0$. **Không gian con Krylov** cấp $k$ là
 $$ \mathcal{K}_k(A, b) = \operatorname{span} \{ b, Ab, A^2 b, \dots, A^{k - 1} b \} . $$
+:::
+
+::: lean def:nla-krylov-subspace
 :::
 
 Các vectơ $A^j b$ quay dần về phía vectơ riêng trội, như trong phương pháp lũy thừa, nên chúng là một cơ sở kém. Thay vào đó, phương pháp Arnoldi [@arnoldi1951] dựng một cơ sở trực chuẩn bằng Gram-Schmidt: $q_1 = b / \lVert b \rVert_2$, và với $j = 1, 2, \dots$ nó đặt $w = A q_j$, $h_{ij} = q_i^{\mathsf T} w$ với $i \le j$, $w \leftarrow w - \sum_{i \le j} h_{ij} q_i$, $h_{j + 1, j} = \lVert w \rVert_2$ và $q_{j + 1} = w / h_{j + 1, j}$.
@@ -105,7 +108,7 @@ for k := 1; k <= maxSteps && math.Sqrt(rr) > stop; k++ {
 }
 ```
 
-::: theorem thm:nla-cg-optimal (Gradient liên hợp cực tiểu hóa sai số)
+::: theorem thm:nla-cg-optimal (Gradient liên hợp cực tiểu hóa sai số) {lean="none: chứng minh cần tính trực giao của các phần dư của phương pháp gradient liên hợp bằng quy nạp trên các bước, và nó dài"}
 Nếu $r_0, \dots, r_{k - 1} \neq 0$ thì $x_k$ là vectơ duy nhất của $\mathcal{K}_k(A, b)$ cực tiểu hóa $\lVert x - y \rVert_A$ trên $y \in \mathcal{K}_k(A, b)$. Các phần dư $r_0, \dots, r_k$ trực giao với nhau, nên $r_k = 0$ với một $k \le n$ nào đó và khi đó $x_k = x$.
 :::
 
@@ -120,10 +123,10 @@ Bây giờ đặt $e_k = x - x_k$. Khi đó $A e_k = b - A x_k = r_k$, vectơ n�
 Định lý này biến tốc độ của phương pháp thành một câu hỏi về đa thức. Một vectơ $y \in \mathcal{K}_k$ có dạng $q(A) b$ với một đa thức $q$ bậc nhỏ hơn $k$, và khi đó $x - y = p(A) x$ với $p(t) = 1 - t q(t)$. Khai triển $x$ theo các vectơ riêng trực chuẩn của $A$ để được $\lVert p(A) x \rVert_A \le \max_i \lvert p(\lambda_i) \rvert \, \lVert x \rVert_A$. Các đa thức Chebyshev làm cho giá trị lớn nhất này nhỏ trên $[\lambda_{\min}, \lambda_{\max}]$ (@exr:nla-cg-chebyshev), và với $\kappa = \lambda_{\max} / \lambda_{\min}$ điều này cho
 $$ \lVert x - x_k \rVert_A \le \min_{p(0) = 1, \ \deg p \le k} \ \max_i \lvert p(\lambda_i) \rvert \, \lVert x \rVert_A \le 2 \left( \frac{\sqrt{\kappa} - 1}{\sqrt{\kappa} + 1} \right)^{k} \lVert x \rVert_A . $$ {#eq:nla-cg-bound}
 
-Vậy cứ khoảng $\sqrt{\kappa}$ bước thì được thêm một chữ số, so với khoảng $\kappa$ bước của phương pháp giảm nhanh nhất. Một ma trận chỉ có $m$ trị riêng phân biệt cần nhiều nhất $m$ bước, vì có một $p$ bậc $m$ triệt tiêu tại tất cả các trị riêng đó. @fig:nla-cg-convergence so sánh chặn này với sai số thực tế. Trong thực tế người ta giải $M^{-1} A x = M^{-1} b$ với một ma trận tiền điều kiện $M$ làm cho $\kappa$ nhỏ, một chủ đề của C3.
+Vậy cứ khoảng $\sqrt{\kappa}$ bước thì được thêm một chữ số, so với khoảng $\kappa$ bước của phương pháp giảm nhanh nhất. Một ma trận chỉ có $m$ trị riêng phân biệt cần nhiều nhất $m$ bước, vì có một $p$ bậc $m$ triệt tiêu tại tất cả các trị riêng đó. @fig:nla-cg-convergence so sánh cận này với sai số thực tế. Trong thực tế người ta giải $M^{-1} A x = M^{-1} b$ với một ma trận tiền điều kiện $M$ làm cho $\kappa$ nhỏ, một chủ đề của C3.
 
 ::: figure fig:nla-cg-convergence {fig=a2-nla-cg-convergence width=0.95}
-Sai số tương đối theo chuẩn A của phương pháp gradient liên hợp theo bước $k$, với các ma trận đường chéo cấp 300 có các trị riêng trải đều trên $[1, \kappa]$, với $\kappa = 10$ và $\kappa = 1000$. Các đường nét đứt là chặn @eq:nla-cg-bound. Với $\kappa = 1000$, sai số giảm nhanh hơn chặn ở các bước sau, vì chặn chỉ dùng hai đầu của phổ.
+Sai số tương đối theo chuẩn A của phương pháp gradient liên hợp theo bước $k$, với các ma trận đường chéo cấp 300 có các trị riêng trải đều trên $[1, \kappa]$, với $\kappa = 10$ và $\kappa = 1000$. Các đường nét đứt là cận @eq:nla-cg-bound. Với $\kappa = 1000$, sai số giảm nhanh hơn cận ở các bước sau, vì cận chỉ dùng hai đầu của phổ.
 :::
 
 ::: check chk:nla-krylov

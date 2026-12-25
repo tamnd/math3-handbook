@@ -12,6 +12,9 @@ Throughout the chapter, $G$ is a finite group, $H$ is a subgroup, and representa
 Let $\rho: G \to \mathrm{GL}(V)$ be a representation. The **restriction of a representation** $\rho$ to $H$ is the representation $\operatorname{Res}^G_H \rho = \rho|_H$ of $H$ on the same space $V$. If $\rho$ has the character $\chi$, then the restricted representation has the restricted character $\operatorname{Res}^G_H \chi = \chi|_H$. For a class function $\varphi$ on $G$, $\operatorname{Res}^G_H \varphi = \varphi|_H$ in the same way.
 :::
 
+::: lean def:indr-restriction
+:::
+
 In the language of A6, $\operatorname{Res}^G_H V$ is the $\mathbb{C}[G]$-module $V$ with its scalars restricted to $\mathbb{C}[H]$, the module that A6 writes as $\operatorname{Res} V$. We drop $G$ and $H$ from the notation when they are clear.
 
 Restriction keeps the degree, and it turns direct sums, duals and tensor products into the same operations for $H$. So $\operatorname{Res}$ sends characters to characters, and it is additive and multiplicative on class functions. If $K \le H \le G$, then $\operatorname{Res}^H_K \operatorname{Res}^G_H = \operatorname{Res}^G_K$. A class function of $G$ restricts to a class function of $H$, since elements that are conjugate in $H$ are conjugate in $G$. The converse fails: two elements of $H$ can be conjugate in $G$ and not in $H$. For example, the $3$-cycles $(1\ 2\ 3)$ and $(1\ 3\ 2)$ are conjugate in $S_4$, but not in $A_4$, as Section 5.5 shows.
@@ -24,7 +27,7 @@ Restrict $V$ to $C_3 = \langle r \rangle$ with $r = (1\ 2\ 3)$. The rotation $r$
 
 Restrict $V$ to $C_2 = \langle (1\ 2) \rangle$ instead. The reflection $(1\ 2)$ has the eigenvalues $1$ and $-1$. So $\operatorname{Res}\chi = 1 + \varepsilon$, where $\varepsilon$ is the nontrivial character of $C_2$.
 
-In both cases the degree $2$ of $\chi$ is split among characters of degree $1$. A group that is abelian has only characters of degree $1$ (@thm:rgal-abelian-degree-one), so the restriction of any representation to an abelian subgroup is a sum of lines. Section 5.5 turns this around: the restrictions to a subgroup bound the degrees of the irreducible characters of $G$.
+In both cases the degree $2$ of $\chi$ is split among characters of degree $1$. The irreducible characters of an abelian group all have degree $1$ (@thm:rgal-abelian-degree-one), so the restriction of any representation to an abelian subgroup is a sum of lines. Section 5.5 turns this around: the restrictions to a subgroup bound the degrees of the irreducible characters of $G$.
 
 ## Inner products on two groups
 

@@ -1,7 +1,7 @@
 ---
 title: Bài toán nội suy
 source: content/C1-numerical-analysis/03-interpolation/01-itp-problem.md
-source_hash: "760d6965"
+source_hash: "5bc4143d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Theo S17, đa thức nội suy này tồn tại và duy nhất (@thm:rft-interpo
 $$ V = \begin{pmatrix} 1 & x_0 & x_0^2 & \cdots & x_0^n \\ \vdots & \vdots & \vdots & & \vdots \\ 1 & x_n & x_n^2 & \cdots & x_n^n \end{pmatrix} , \qquad V \mathbf{a} = \mathbf{f} . $$ {#eq:itp-vandermonde}
 :::
 
+::: lean def:itp-vandermonde
+:::
+
 ::: proposition prop:itp-vandermonde-det (Định thức Vandermonde)
 $$ \det V = \prod_{0 \le i < j \le n} (x_j - x_i) . $$
 Vậy $V$ khả nghịch khi và chỉ khi các nút phân biệt, và khi đó @eq:itp-problem có đúng một nghiệm trong $\mathcal{P}_n$.
@@ -26,6 +29,9 @@ Vậy $V$ khả nghịch khi và chỉ khi các nút phân biệt, và khi đó 
 
 ::: proof
 Quy nạp theo $n$; với $n = 0$ cả hai vế đều bằng $1$. Thay $x_n$ bằng một biến $t$ ở hàng cuối. Khai triển theo hàng này cho thấy $D(t) = \det V$ là một đa thức theo $t$ bậc không quá $n$, và hệ số của $t^n$ là định thức Vandermonde của $x_0, \dots, x_{n - 1}$. Với $t = x_i$, $i < n$, hai hàng bằng nhau, nên $D(x_i) = 0$. Do đó $D(t) = c \prod_{i < n} (t - x_i)$ với $c$ là hệ số của $t^n$, và giả thiết quy nạp cho $c = \prod_{0 \le i < j \le n - 1} (x_j - x_i)$. Thay $t = x_n$.
+:::
+
+::: lean prop:itp-vandermonde-det
 :::
 
 ::: example ex:itp-four-points (Một đa thức bậc ba từ hệ Vandermonde)

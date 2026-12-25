@@ -16,6 +16,9 @@ From now on the data $x_1, \dots, x_n$ are fixed. We write $P^*$, $E^*$ and $\op
 A **bootstrap sample** is a sample $X_1^*, \dots, X_n^*$ that is i.i.d. from $F_n$: each $X_j^* = x_{J_j}$, where $J_1, \dots, J_n$ are independent and uniform on $\{1, \dots, n\}$. The value $\hat\theta^* = s(X_1^*, \dots, X_n^*)$ is a bootstrap replicate of $\hat\theta$. Its law under $P^*$ is the **bootstrap distribution** of $\hat\theta$. The **bootstrap** estimates a property of the sampling distribution of $\hat\theta$ by the same property of the bootstrap distribution.
 :::
 
+::: lean def:boot-bootstrap-law
+:::
+
 A bootstrap sample is also called a resample. It is determined by the counts $M_i = \#\{j : J_j = i\}$, the number of copies of $x_i$. The vector $(M_1, \dots, M_n)$ has the multinomial law with $n$ trials and the probabilities $\frac1n$, so a resample with the counts $m_1, \dots, m_n$ has the probability
 $$ \frac{n!}{m_1! \cdots m_n!} \cdot \frac{1}{n^n} . $$ {#eq:boot-multinomial}
 
@@ -25,6 +28,9 @@ Count two resamples as the same when they have the same counts $(m_1, \dots, m_n
 
 ::: proof
 A resample is a vector of integers $m_i \ge 0$ with $m_1 + \dots + m_n = n$. Write it as a row of $n$ stars and $n - 1$ bars: $m_1$ stars, a bar, $m_2$ stars, a bar, and so on. Each vector gives one row of $2n - 1$ symbols, and each row with $n$ stars gives one vector. A row is fixed by the places of its $n$ stars among the $2n - 1$ places, so there are $\binom{2n-1}{n}$ rows.
+:::
+
+::: lean thm:boot-distinct-resamples
 :::
 
 For $n = 3$ there are 10 distinct resamples, for $n = 10$ there are 92378, and for $n = 20$ about $6.9 \cdot 10^{10}$. The most likely resample is the data, with all counts 1, but even it has a small probability: $\frac{n!}{n^n}$, which is $0.00036$ for $n = 10$.
@@ -66,6 +72,9 @@ Over the random data, $\operatorname{Var} \hat G_B(x) = \operatorname{Var} G_n(x
 Given the data, the indicators $\mathbf{1}\{\hat\theta_b^* - \hat\theta \le x\}$ are independent Bernoulli variables with the parameter $G_n(x)$. So $B \hat G_B(x)$ is binomial with $B$ trials, which gives the conditional mean and variance, and $p(1 - p) \le \frac14$. The law of total variance (@thm:total-variance) gives
 $$ \operatorname{Var} \hat G_B(x) = E\big[\operatorname{Var}(\hat G_B(x) \mid \text{data})\big] + \operatorname{Var}\big(E(\hat G_B(x) \mid \text{data})\big) , $$
 which is the last formula.
+:::
+
+::: lean prop:boot-mc-error
 :::
 
 The first term does not depend on $B$, and the second falls like $\frac1B$. So once $B$ is large compared with $n$, more resamples do not help: the statistical error dominates.

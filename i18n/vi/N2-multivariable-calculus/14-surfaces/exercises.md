@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/14-surfaces/exercises.md
-source_hash: "ecf618f7"
+source_hash: "6ffa46fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,6 +112,9 @@ Trong Mathlib, tích có hướng của hai vectơ `u v : Fin 3 → R` là `cros
 1. $\mathbf{v} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{v})$ và $\mathbf{u} \cdot (\mathbf{u} \times \mathbf{v}) = 0$;
 2. $(\mathbf{u} \times \mathbf{v}) \cdot (\mathbf{u} \times \mathbf{v}) = (\mathbf{u} \cdot \mathbf{u})(\mathbf{v} \cdot \mathbf{v}) - (\mathbf{u} \cdot \mathbf{v})^2$, đẳng thức làm cơ sở cho @prop:cross-orthogonal;
 3. $\mathbf{u} \times \mathbf{v} \ne \mathbf{0}$ khi và chỉ khi $\mathbf{u}$ và $\mathbf{v}$ độc lập tuyến tính, đó là điều kiện của @def:regular-surface-patch.
+:::
+
+::: lean exr:surf-cross-lean
 :::
 
 ::: exercise exr:surf-hat-box {level=4 source=heath1897}

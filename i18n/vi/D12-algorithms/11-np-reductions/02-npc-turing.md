@@ -1,7 +1,7 @@
 ---
 title: "Máy Turing và thời gian đa thức"
 source: content/D12-algorithms/11-np-reductions/02-npc-turing.md
-source_hash: "d22bf58a"
+source_hash: "296d9f5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$
 \delta: (Q \setminus \{q_{\mathrm{acc}}, q_{\mathrm{rej}}\}) \times \Gamma \to Q \times \Gamma \times \{\mathrm{L}, \mathrm{R}\} .
 $$
 Băng là một hàng ô $0, 1, 2, \dots$. Lúc bắt đầu, đầu vào $x$ nằm trong các ô $0, \dots, |x| - 1$, mọi ô khác chứa $\sqcup$, đầu đọc ở ô 0 và trạng thái là $q_0$. Trong một bước với $\delta(q, a) = (q', b, D)$, trong đó $a$ là ký hiệu dưới đầu đọc, máy viết $b$, dịch đầu đọc một ô sang trái hoặc sang phải, và chuyển sang $q'$. Một bước dịch sang trái tại ô 0 giữ đầu đọc ở ô 0. Máy dừng khi nó chuyển sang $q_{\mathrm{acc}}$ hoặc $q_{\mathrm{rej}}$, và nó chấp nhận $x$ trong trường hợp thứ nhất.
+:::
+
+::: lean def:npc-turing-machine
 :::
 
 Một cấu hình gồm trạng thái, nội dung của băng và vị trí của đầu đọc. Mỗi bước thay đổi cấu hình tại một chỗ, và lần chạy trên $x$ là dãy các cấu hình từ lúc bắt đầu. Máy là tất định: mỗi cấu hình có nhiều nhất một cấu hình kế tiếp. Một máy quyết định $L$ nếu nó dừng trên mọi đầu vào và chấp nhận đúng các xâu của $L$. Thời gian của nó trên $x$ là số bước của lần chạy, và thời gian chạy của nó là
@@ -77,6 +80,9 @@ Máy RAM theo từ cũng được mô phỏng với một mức mất mát đa t
 
 ::: definition def:npc-class-p (Thời gian đa thức và lớp P)
 Một máy chạy trong **thời gian đa thức** nếu $t_M(n) = O(n^k)$ với một hằng số $k$. **Lớp P** là tập các bài toán quyết định mà một máy Turing nào đó quyết định trong thời gian đa thức.
+:::
+
+::: lean def:npc-class-p
 :::
 
 Theo các phép mô phỏng ở trên, P không đổi với các máy nhiều băng và với máy RAM theo từ có các từ $O(\log n)$ bit. Theo @prop:npc-encodings, nó không phụ thuộc vào việc chọn giữa các mã hóa liên hệ đa thức. A. Cobham đề xuất năm 1965 coi các hàm tính được trong thời gian đa thức là các hàm khả thi, và lập luận rằng lớp này không phụ thuộc vào mô hình [@cobham1965]. Cùng năm đó, J. Edmonds gọi một thuật toán là tốt nếu thời gian của nó bị chặn bởi một đa thức theo kích thước của đầu vào, và đưa ra một thuật toán loại này cho cặp ghép trong đồ thị tổng quát [@edmonds1965]. Luận đề Cobham-Edmonds đồng nhất các bài toán giải được trong thực tế với P.

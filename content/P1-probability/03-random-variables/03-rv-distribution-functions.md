@@ -12,6 +12,9 @@ $$ F_X(x) = \mathbb{P}(X \le x) = \mu_X\big((-\infty, x]\big) . $$
 Many books call it the cumulative distribution function, or the cdf. We write $F$ for $F_X$ when only one random variable is in play.
 :::
 
+::: lean def:distribution-function
+:::
+
 Let $X$ be the number of heads in three tosses of a fair coin. For $x < 0$ the event $\{X \le x\}$ is empty, so $F(x) = 0$. For $0 \le x < 1$ it is $\{X = 0\}$, so $F(x) = \frac18$. For $1 \le x < 2$ it is $\{X \le 1\}$, with the probability $\frac18 + \frac38 = \frac48$. Then $F(x) = \frac78$ on $[2, 3)$, and $F(x) = 1$ for $x \ge 3$. @fig:rv-cdf-discrete shows the graph, a staircase that jumps at the values of $X$. The size of each jump is the probability of the value.
 
 ::: figure fig:rv-cdf-discrete {fig=p1-cdf-discrete width=0.8}
@@ -84,6 +87,9 @@ The function $F_X$ gives the probability of each interval. Does it give $\mu_X(B
 Let $\mu$ and $\nu$ be probability measures on $(\mathbb{R}, \mathcal{B}(\mathbb{R}))$ with $\mu((-\infty, x]) = \nu((-\infty, x])$ for each $x \in \mathbb{R}$. Then $\mu(B) = \nu(B)$ for each Borel set $B$.
 :::
 
+::: lean thm:rv-uniqueness
+:::
+
 We do not prove this theorem here. It follows from a general result on the uniqueness of measures, because the half-lines are closed under intersections and generate $\mathcal{B}(\mathbb{R})$, and N6 proves it in full. This is the same kind of fact as the uniqueness half of @thm:uniform-interval-exists. Billingsley (1995) gives the proof in the setting of probability [@billingsley1995].
 
 ::: theorem thm:cdf-determines-distribution (A distribution function determines the distribution)
@@ -92,6 +98,9 @@ Let $X$ and $Y$ be random variables, possibly on different probability spaces. I
 
 ::: proof
 The distributions $\mu_X$ and $\mu_Y$ are probability measures on $(\mathbb{R}, \mathcal{B}(\mathbb{R}))$ by @prop:rv-distribution-is-probability, and $\mu_X((-\infty, x]) = F_X(x) = F_Y(x) = \mu_Y((-\infty, x])$ for each $x$. Now @thm:rv-uniqueness gives $\mu_X = \mu_Y$.
+:::
+
+::: lean thm:cdf-determines-distribution
 :::
 
 Without the uniqueness theorem we can still go a long way: the formulas for intervals above show by hand that $\mu_X$ and $\mu_Y$ agree on all intervals and on all finite unions of disjoint intervals. @exr:rv-cdf-determines asks you to do this. The theorem adds all the other Borel sets.

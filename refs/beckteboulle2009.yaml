@@ -1,0 +1,12 @@
+key: beckteboulle2009
+type: article
+authors: [Amir Beck, Marc Teboulle]
+title: Fast gradient-based algorithms for constrained total variation image denoising and deblurring problems
+journal: IEEE Transactions on Image Processing
+volume: 18
+number: 11
+year: 2009
+pages: 2419-2434
+doi: 10.1109/TIP.2009.2028250
+open: false
+note: The accelerated projected gradient method for the dual problem of total variation denoising.

@@ -7,7 +7,7 @@ This section matches the derivations of natural deduction with the typed terms o
 ## Two systems side by side
 
 Here are the rules for implication in F2 and the typing rules for $\lambda$ and application in Chapter 2:
-$$ \dfrac{\begin{matrix} [A]^{n} \\ \vdots \\ B \end{matrix}}{A \to B}\ {\to}\mathrm{I}^{n} \qquad \dfrac{A \to B \quad A}{B}\ {\to}\mathrm{E} \qquad\qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} $$
+$$ \begin{gathered} \dfrac{\begin{matrix} [A]^{n} \\ \vdots \\ B \end{matrix}}{A \to B}\ {\to}\mathrm{I}^{n} \qquad \dfrac{A \to B \quad A}{B}\ {\to}\mathrm{E} \\[8pt] \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} \end{gathered} $$
 If we erase the terms and the contexts from the typing rules, we get the rules of logic. The terms record what the derivation does. A variable $x$ in the context is an assumption, and the rule var, which derives $\Gamma \vdash x : A$ when $x : A$ is in $\Gamma$, is the leaf $A$ of a derivation. The rule ${\to}\mathrm{I}$ removes $x$ from the context, and the $\lambda$ binds it: this is the discharge of the assumptions with the label $n$. The rule ${\to}\mathrm{E}$ is modus ponens, and the application $M N$ records which derivation of $A \to B$ and which derivation of $A$ it combines.
 
 The name of a variable plays the part of a label. Two assumptions of the same formula with different labels can be discharged by different rules, and the variables keep them apart. The formula $p \to p \to p$ has two derivations that differ only in their labels: in one, the rule ${\to}\mathrm{I}^{1}$ at the bottom discharges the leaf $p$; in the other, the upper rule ${\to}\mathrm{I}^{2}$ discharges it. They are the terms $\lambda x{:}p.\lambda y{:}p.x$ and $\lambda x{:}p.\lambda y{:}p.y$, which are different functions.
@@ -16,10 +16,13 @@ The name of a variable plays the part of a label. Two assumptions of the same fo
 
 ::: definition def:cuho-proof-term (Proof term)
 A [[proof-term|proof term]] is a term in the style of Church of Chapter 2 whose types are formulas, built by the grammar
-$$ M ::= x \mid \lambda x{:}A.M \mid M N \mid \langle M, N \rangle \mid \operatorname{fst} M \mid \operatorname{snd} M \mid \operatorname{inl}_B M \mid \operatorname{inr}_A M \mid \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \mid \operatorname{abort}_A M. $$
+$$ \begin{aligned} M ::= {} & x \mid \lambda x{:}A.M \mid M N \mid \langle M, N \rangle \mid \operatorname{fst} M \mid \operatorname{snd} M \mid \operatorname{inl}_B M \mid \operatorname{inr}_A M \\ &\mid \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \mid \operatorname{abort}_A M. \end{aligned} $$
 The typing rules are var, ${\to}\mathrm{I}$ and ${\to}\mathrm{E}$ of @def:stlc-typing, the rules of @sec:stlc-rules for products and sums with $A \wedge B$ written for $A \times B$ and $A \vee B$ for $A + B$, and one rule for $\bot$:
 $$ \dfrac{\Gamma \vdash M : \bot}{\Gamma \vdash \operatorname{abort}_A M : A}\ {\bot}\mathrm{E} $$
 A proof term of $A$ in the context $\Gamma$ is a term $M$ with $\Gamma \vdash M : A$.
+:::
+
+::: lean def:cuho-proof-term
 :::
 
 The context $\Gamma$ is a list of distinct variables with formulas, as in @def:stlc-context. A term in which only $\lambda$ and application occur is a term of the implicational fragment; the rest of this section is about these terms, and @sec:cuho-connectives treats the others. Since each term former has one typing rule, each term has at most one type in a given context, and the derivation of $\Gamma \vdash M : A$ is determined by $M$, as for @prop:stlc-unique-type.
@@ -28,7 +31,7 @@ The context $\Gamma$ is a list of distinct variables with formulas, as in @def:s
 
 The map from derivations to terms reads the derivation from the conclusion upwards. Each assumption with the label $n$ becomes the variable $x_n$; an assumption that no rule discharges keeps its variable in the context.
 
-::: algorithm alg:cuho-extract (Proof terms of derivations)
+::: algorithm alg:cuho-extract (Proof terms of derivations) {lean="none: the input is a derivation in the format of another volume, which is not defined in Lean"}
 Input: an intuitionistic derivation $D$ in the format of @alg:pnd-check. Output: a proof term $M$ and a context $\Delta$ of the open assumptions with $\Delta \vdash M : A$, where $A$ is the conclusion of $D$.
 
 1. If $D$ is an assumption of $B$ with the label $n$, then $M = x_n$. If no rule below discharges the label $n$, add $x_n : B$ to $\Delta$, unless it is there. If $n = 0$, or if $x_n$ is in $\Delta$ with another formula, use a new variable $u_k$ for $B$ in place of $x_n$, one for each formula.
@@ -162,12 +165,18 @@ Part 1 is by induction on $D$, and we give the cases for implication. If $D$ is 
 Part 2 is by induction on the derivation of $\Delta \vdash M : A$, and each typing rule becomes the rule of logic of the same name. The rule var becomes a leaf with the label of the variable, and ${\to}\mathrm{E}$ becomes the rule ${\to}\mathrm{E}$. The rule ${\to}\mathrm{I}$ for $\lambda x{:}B.M_1$ becomes the rule ${\to}\mathrm{I}$ with the label of $x$, which discharges the leaves of $x$ and no others, since the labels of different variables differ. Part 3 holds because each step of one map undoes one step of the other.
 :::
 
+::: lean prop:cuho-proof-to-term
+:::
+
 ::: theorem thm:cuho-curry-howard (Curry-Howard correspondence)
 Let $\Gamma = B_1, \dots, B_k$ be formulas. Then $\Gamma \vdash_{\mathrm{i}} A$ if and only if there is a proof term $M$ with $x_1 : B_1, \dots, x_k : B_k \vdash M : A$. In particular $\vdash_{\mathrm{i}} A$ if and only if $A$, read as a type, has a closed term.
 :::
 
 ::: proof
 If $\Gamma \vdash_{\mathrm{i}} A$, take an intuitionistic derivation $D$ of $A$ with open assumptions in $\Gamma$. Part 1 of @prop:cuho-proof-to-term gives $\Delta \vdash M : A$ with the formulas of $\Delta$ in $\Gamma$. Replace each variable of $\Delta$ of the formula $B_i$ by $x_i$; two variables of the same formula become one, which keeps the type of $M$. Weakening adds the $x_i$ that do not occur. Conversely, part 2 turns a term into an intuitionistic derivation of $A$ whose open assumptions have formulas among $B_1, \dots, B_k$.
+:::
+
+::: lean thm:cuho-curry-howard
 :::
 
 The correspondence holds for each connective: @sec:cuho-connectives gives the cases of the proof for $\wedge$, $\vee$ and $\bot$. It is the **Curry-Howard correspondence**: formulas are types, intuitionistic derivations are proof terms, and the derivable formulas are the types that have closed terms.

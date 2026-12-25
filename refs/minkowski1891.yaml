@@ -1,0 +1,11 @@
+key: minkowski1891
+type: article
+authors: [Hermann Minkowski]
+title: Ueber die positiven quadratischen Formen und über kettenbruchähnliche Algorithmen
+journal: Journal für die reine und angewandte Mathematik
+volume: 107
+year: 1891
+pages: 278-297
+doi: 10.1515/crll.1891.107.278
+open: true
+note: In German. Puts equal bodies around the points of a lattice to bound the minimum of a positive quadratic form, and applies the bound to ideals. Contains a proof that every discriminant of a number field other than the rational field has a prime factor.

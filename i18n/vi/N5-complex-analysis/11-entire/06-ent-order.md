@@ -1,7 +1,7 @@
 ---
 title: Cấp của một hàm nguyên
 source: content/N5-complex-analysis/11-entire/06-ent-order.md
-source_hash: "302b7a01"
+source_hash: "6ec974f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Với $f$ khác hằng, $M(r) \to \infty$ theo [[liouville-theorem|định lý L
 $$ \rho = \limsup_{r \to \infty} \frac{\log \log M(r)}{\log r} . $$ {#eq:ent-order-limsup}
 Thật vậy, $M(r) \le e^{r^{\lambda}}$ nói rằng $\log \log M(r) \le \lambda \log r$. Vậy cấp là độ dốc của $\log \log M(r)$ theo $\log r$ khi $r$ lớn, như @fig:ent-order cho thấy.
 
-::: proposition prop:ent-order-examples (Cấp của một số hàm nguyên)
+::: proposition prop:ent-order-examples (Cấp của một số hàm nguyên) {lean="none: needs a separate growth estimate for each of the functions; the proof is long"}
 1. Một đa thức có cấp $0$.
 2. Với mỗi số nguyên $k \ge 1$, hàm $e^{z^k}$ có cấp $k$. Các hàm $\sin z$ và $\cos z$ có cấp $1$.
 3. Hàm $\cos \sqrt{z} = \sum_{n \ge 0} \frac{(-1)^n z^n}{(2n)!}$ là hàm nguyên và có cấp $\frac{1}{2}$.
@@ -59,7 +59,7 @@ Cho $a_1, a_2, \dots$ là các số phức khác không với $|a_n| \to \infty$
 
 Số mũ hội tụ của các không điểm của $\sin z$, các điểm $k\pi$ với $k \ne 0$, là $1$. Các không điểm $((k + \frac{1}{2})\pi)^2$ của $\cos \sqrt{z}$ có số mũ $\frac{1}{2}$, vì $\sum k^{-2s}$ hội tụ đúng khi $s > \frac{1}{2}$. Các số $\log n$ có số mũ $\infty$.
 
-::: proposition prop:ent-zero-count (Không điểm của hàm có cấp hữu hạn)
+::: proposition prop:ent-zero-count (Không điểm của hàm có cấp hữu hạn) {lean="none: needs a count of the zeros by the formula of Jensen and a sum by parts; the proof is long"}
 Cho $f$ là hàm nguyên có cấp hữu hạn $\rho$ với $f(0) \ne 0$, và cho $a_1, a_2, \dots$ là các không điểm của nó, lặp lại theo cấp của chúng. Cho $\varepsilon > 0$. Khi đó:
 
 1. $n(r) \le r^{\rho + \varepsilon}$ với mọi $r$ lớn;

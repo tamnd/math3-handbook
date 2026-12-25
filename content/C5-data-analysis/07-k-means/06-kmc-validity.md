@@ -26,6 +26,9 @@ $$ s(i) = \frac{b(i) - a(i)}{\max(a(i), b(i))} . $$
 The number $s(i)$ is the silhouette of $x_i$. The mean of the silhouettes of all points is the **silhouette coefficient** of $\mathcal{C}$.
 :::
 
+::: lean def:kmc-silhouette
+:::
+
 So $a(i)$ is the mean distance of $x_i$ to the rest of its cluster, and $b(i)$ the mean distance to the nearest other cluster. Always $-1 \le s(i) \le 1$. A silhouette near 1 means that the point sits well inside its cluster. A value near 0 means that it lies between two clusters, and a negative value means that it lies nearer, on the mean, to another cluster than to its own. The silhouette needs all distances, so it costs $O(n^2 p)$ operations.
 
 ::: algorithm alg:kmc-silhouette (Silhouettes)
@@ -65,6 +68,9 @@ $$ I = \sum_{a, b} \binom{n_{ab}}{2} , \qquad R = \sum_{a} \binom{u_a}{2} , \qqu
 The **adjusted Rand index** is
 $$ \operatorname{ARI}(\mathcal{U}, \mathcal{V}) = \frac{I - E}{\frac12 (R + K) - E} , $$ {#eq:kmc-ari}
 with $\operatorname{ARI} = 1$ when the denominator is 0.
+:::
+
+::: lean def:kmc-ari
 :::
 
 Here $I$ counts the pairs that are together in both partitions, and $R$ and $K$ count the pairs that are together in each. Let the points of $\mathcal{V}$ be permuted uniformly at random, with the cluster sizes kept. A pair together in $\mathcal{U}$ is then together in $\mathcal{V}$ with the probability $K / \binom{n}{2}$. So $E$ is the expected value of $I$, and the [[expected-value|expected value]] of the adjusted Rand index is 0. Since $I \le \min(R, K) \le \frac12 (R + K)$, the index is at most 1. It is 1 for two equal partitions (@exr:kmc-ari-self), and it can be negative.

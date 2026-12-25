@@ -1,0 +1,11 @@
+key: gordon1988
+type: incollection
+authors: [Yehoram Gordon]
+title: "On Milman's inequality and random subspaces which escape through a mesh in $\\mathbb{R}^n$"
+booktitle: Geometric Aspects of Functional Analysis
+publisher: Springer
+year: 1988
+pages: 84-106
+doi: 10.1007/bfb0081737
+open: false
+note: Lecture Notes in Mathematics. Proves that a random subspace misses a set on the sphere when the Gaussian width of the set is small against the codimension.

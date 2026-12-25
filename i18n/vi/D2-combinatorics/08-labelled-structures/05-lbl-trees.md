@@ -1,7 +1,7 @@
 ---
 title: Cây gán nhãn và ánh xạ
 source: content/D2-combinatorics/08-labelled-structures/05-lbl-trees.md
-source_hash: "d91181f5"
+source_hash: "86017a9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Gọi $\mathcal{T}$ là lớp các [[rooted-tree|cây có gốc]] có tập đ�
 Một cây có gốc trên $[9]$ với gốc 6 ở trên cùng. Ba cây con của nó, trên các tập nhãn $\{1, 4, 8\}$, $\{2, 9\}$ và $\{3, 5, 7\}$, mỗi cây một màu riêng. Cây là tích gán nhãn của gốc và tập ba cây con.
 :::
 
-::: theorem thm:lbl-tree-equation (Phương trình cây)
+::: theorem thm:lbl-tree-equation (Phương trình cây) {lean="none: needs labelled rooted trees and Lagrange inversion"}
 Gọi $t_n$ là số cây có gốc trên $[n]$, và đặt $T(x) = \sum_{n \ge 1} t_n x^n/n!$. Khi đó
 $$ \mathcal{T} \cong \mathcal{Z} \star \operatorname{SET}(\mathcal{T}) , \qquad T(x) = x \exp T(x) , $$ {#eq:lbl-tree-equation}
 và $T(x)$ là chuỗi duy nhất có số hạng tự do 0 thỏa mãn phương trình này. Hơn nữa $t_n = n^{n-1}$.
@@ -48,7 +48,7 @@ Một ánh xạ của $[n]$ là một hàm $f \colon [n] \to [n]$. **Đồ thị
 Có $n^n$ ánh xạ của $[n]$, theo phép đếm các hàm của D1. @fig:lbl-mapping vẽ đồ thị hàm của một ánh xạ của $[12]$. Mỗi đỉnh có đúng một cung đi ra. Đi theo các cung từ một điểm $i$: các điểm $i, f(i), f^2(i), \dots$ nằm trong một tập hữu hạn, nên có hai điểm bằng nhau, và từ đó trở đi đường đi chạy quanh một chu trình.
 
 ::: figure fig:lbl-mapping {fig=d2-lbl-mapping width=0.9}
-Đồ thị hàm của một ánh xạ của $[12]$. Nó có hai thành phần. Các điểm tuần hoàn 3, 7 và 11 tạo thành một chu trình, và điểm tuần hoàn 5 là một điểm cố định. Mỗi điểm tuần hoàn là gốc của một cây gồm các điểm đến nó đầu tiên, và mỗi cây có màu riêng. Các cung hướng về các chu trình.
+Đồ thị hàm của một ánh xạ của $[12]$. Nó có hai thành phần. Các điểm tuần hoàn 3, 7 và 11 tạo thành một chu trình, và điểm tuần hoàn 5 là một điểm bất động. Mỗi điểm tuần hoàn là gốc của một cây gồm các điểm đến nó đầu tiên, và mỗi cây có màu riêng. Các cung hướng về các chu trình.
 :::
 
 ::: theorem thm:lbl-mappings (Ánh xạ)

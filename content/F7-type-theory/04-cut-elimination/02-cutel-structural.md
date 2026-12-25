@@ -18,6 +18,9 @@ If $\Gamma \Rightarrow C$ has a derivation of height $h$, then $\Gamma, A \Right
 Add $A$ to the left side of every sequent of the derivation. Every step stays an instance of its rule, since each rule of LJ allows any context. An axiom $\Gamma, p \Rightarrow p$ becomes the axiom $\Gamma, A, p \Rightarrow p$, and in every other rule $A$ goes into the context of the conclusion and of each premise. The tree has the same shape, so the same height.
 :::
 
+::: lean lem:cutel-weaken
+:::
+
 ```go file=examples/F7/seq/admissible.go region=cutel-weaken
 // Weaken adds a to the left side of every sequent of d: a derivation of Γ ⇒ C becomes one of Γ, a ⇒ C with the
 // same height (lem:cutel-weaken).
@@ -46,6 +49,9 @@ Let $h$ be the height of a derivation of the sequent on the left. Each sequent o
 We prove part 1 by induction on $h$; @exr:cutel-admissible-proof asks for the other parts, whose proofs are of the same kind. Let $d$ be a derivation of $\Gamma, A \wedge B \Rightarrow C$ of height $h$, and look at its last rule.
 
 If it is $\mathrm{L}{\wedge}$ acting on $A \wedge B$, its premise is $\Gamma, A, B \Rightarrow C$, with a derivation of height $h - 1$. If it is $\mathrm{Ax}$, then $C$ is an atom of the left side, which is not $A \wedge B$, so $C$ is in $\Gamma$ and $\Gamma, A, B \Rightarrow C$ is an axiom too. If it is $\mathrm{L}{\bot}$, then $\bot$ is in $\Gamma$ and the same holds. In every other case the rule acts on the right side or on a formula of $\Gamma$, and each of its premises has $A \wedge B$ on the left. The reason is that a left rule removes only its principal formula, and the left premise of $\mathrm{L}{\to}$ removes nothing. The premises have heights less than $h$, so the induction hypothesis replaces $A \wedge B$ by $A, B$ in each of them, with no greater height, and the same rule gives $\Gamma, A, B \Rightarrow C$ with height at most $h$.
+:::
+
+::: lean prop:cutel-inversion
 :::
 
 The functions `InvOr` and `InvImpL` for parts 2 and 3 have the same form as `InvAnd` for part 1. Here are `InvAnd` and the function `InvImpR` for part 4, which must weaken:
@@ -105,6 +111,9 @@ If $A = B \to D$, the premises are $\Gamma, A, A \Rightarrow B$, since the left 
 The case where $A$ is an atom or $\bot$ cannot occur here, since no rule acts on an atom or on $\bot$ on the left. In each case the new derivation has height at most $h$.
 :::
 
+::: lean thm:cutel-admissible
+:::
+
 The proof is a program. The function `Contract` follows it case by case.
 
 ```go file=examples/F7/seq/admissible.go region=cutel-contract
@@ -136,6 +145,9 @@ func Contract(d *Deriv, a *P) *Deriv {
 The **cut rule** is the rule
 $$ \dfrac{\Gamma \Rightarrow D \qquad \Gamma, D \Rightarrow C}{\Gamma \Rightarrow C}\ \mathrm{Cut} $$
 for any multiset $\Gamma$ and formulas $D$ and $C$. The formula $D$ is the *cut formula*. LJ with the cut rule is the calculus LJ + Cut.
+:::
+
+::: lean def:cutel-cut
 :::
 
 The cut is how a mathematician uses a lemma: prove $D$ from $\Gamma$, then use $D$ with $\Gamma$ to prove $C$. It is sound for the reading of sequents, and it is the rule that makes derivations short. It is also the only rule that breaks the subformula property. The cut formula $D$ does not occur in the conclusion, so a search that reads the cut from the bottom up would have to guess it out of infinitely many formulas. Gentzen's Hauptsatz, in @sec:cutel-hauptsatz, says that the cut rule is admissible in LJ. @sec:cutel-translation first shows that cuts are what natural deduction makes of its eliminations.

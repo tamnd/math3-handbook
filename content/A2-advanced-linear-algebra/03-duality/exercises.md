@@ -69,6 +69,9 @@ In Lean with Mathlib, `Module.Dual K V` is the dual space, and `b.dualBasis` is 
 3. If `V` is finite-dimensional, then `finrank K U + finrank K U.dualAnnihilator = finrank K V`.
 :::
 
+::: lean exr:dual-lean
+:::
+
 ::: exercise exr:dual-annihilator-basis-proof {level=3}
 Let $V$ have dimension $n$. Extend a basis $b_1, \dots, b_k$ of a subspace $W$ to a basis $b_1, \dots, b_n$ of $V$, with the dual basis $\varphi_1, \dots, \varphi_n$. Show that $\varphi_{k+1}, \dots, \varphi_n$ is a basis of $W^0$. This gives a second proof of @eq:dual-annihilator-dimension.
 :::

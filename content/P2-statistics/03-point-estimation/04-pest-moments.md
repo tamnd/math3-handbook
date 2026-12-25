@@ -16,6 +16,9 @@ for the moments of the model and the sample moments. The map $\mu(\theta) = (\mu
 Suppose that the moment map $\mu$ is one to one on $\Theta$, with the image $U \subseteq \mathbb{R}^k$. When the vector $\hat m = (\hat m_1, \dots, \hat m_k)$ lies in $U$, the **method of moments** estimator is the unique $\hat\theta \in \Theta$ with $\mu(\hat\theta) = \hat m$, that is $\hat\theta = \mu^{-1}(\hat m)$. When $\hat m$ lies outside $U$, the estimator takes some fixed value in $\Theta$.
 :::
 
+::: lean def:pest-method-of-moments
+:::
+
 We can also match the mean and the central moments, such as the variance, in place of $\mu_2, \dots, \mu_k$. These carry the same information, because $E X^2 = \operatorname{Var} X + (E X)^2$ and so on, and the answers agree. The sample variance that matches $\operatorname{Var}_\theta X$ is then $\hat\sigma_n^2 = \hat m_2 - \hat m_1^2$, with the divisor $n$.
 
 ::: example ex:pest-moments-simple
@@ -49,6 +52,9 @@ Suppose that $E_\theta |X_1|^k < \infty$ for every $\theta$, that the moment map
 Fix $\theta \in \Theta$, and let $\hat m^{(n)}$ be the vector of the first $k$ sample moments of $X_1, \dots, X_n$. Since $E_\theta |X_1|^j < \infty$ for $j \le k$, the strong law (@thm:strong-law) gives $\hat m_j^{(n)} \to \mu_j(\theta)$ almost surely for each $j$. So there is an event $A$ with $P_\theta(A) = 1$ on which $\hat m^{(n)} \to \mu(\theta)$.
 
 Fix an outcome in $A$. The point $\mu(\theta)$ lies in the open set $U$, so some ball around it lies in $U$, and $\hat m^{(n)}$ is in this ball for all large $n$. For these $n$ the estimator is $\hat\theta_n = \mu^{-1}(\hat m^{(n)})$, by @def:pest-method-of-moments. Since $\mu^{-1}$ is continuous at $\mu(\theta)$, we get $\hat\theta_n \to \mu^{-1}(\mu(\theta)) = \theta$, as in the proof of @lem:pest-continuous-map. This holds on $A$, so $\hat\theta_n \to \theta$ almost surely.
+:::
+
+::: lean thm:pest-moments-consistent
 :::
 
 For the gamma model, the moment map in terms of the mean and the variance is $(\alpha, \beta) \mapsto (\frac\alpha\beta, \frac{\alpha}{\beta^2})$, from $(0, \infty)^2$ onto $(0, \infty)^2$, with the continuous inverse $(m, v) \mapsto (\frac{m^2}{v}, \frac mv)$. In terms of raw moments, the image is the open set $U = \{(m_1, m_2) : m_1 > 0, \ m_2 > m_1^2\}$. So $\hat\alpha$ and $\hat\beta$ are strongly consistent. A sample from a continuous law falls outside $U$ only when all the $X_i$ are equal, which has the probability 0.

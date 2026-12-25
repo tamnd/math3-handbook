@@ -1,0 +1,11 @@
+key: poincare1900a
+type: article
+authors: [Henri Poincaré]
+title: "Sur les groupes continus"
+journal: "Transactions of the Cambridge Philosophical Society"
+volume: 18
+year: 1900
+pages: 220-255
+url: https://zbmath.org/31.0386.01
+open: false
+note: Works with polynomials in the infinitesimal transformations of a continuous group. Poincaré says that the commutation relations bring every such polynomial, in exactly one way, to a normal form, in which terms that differ only by the order of the factors have equal coefficients.

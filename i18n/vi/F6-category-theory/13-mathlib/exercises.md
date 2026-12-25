@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/13-mathlib/exercises.md
-source_hash: "c18310f7"
+source_hash: "9883d00f"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,6 +95,9 @@ def double : ℕ ⥤ ℕ := Monotone.functor (f := fun n : ℕ => 2 * n) (by sor
 
 example : double.obj 3 = 6 := rfl
 ```
+:::
+
+::: lean exr:ctml-lean
 :::
 
 ## Cùng trao đổi

@@ -1,7 +1,7 @@
 ---
 title: Không gian étalé
 source: content/F6-category-theory/12-sheaves/05-shv-etale.md
-source_hash: "de5372ce"
+source_hash: "ecc877e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mục này dán các thớ của một tiền bó thành một không gian trên
 Cho $F$ là một tiền bó trên $X$. **Không gian étalé** $\operatorname{Et}(F)$ của nó là hợp rời của các thớ $F_x$ với $x \in X$, cùng với ánh xạ $\pi \colon \operatorname{Et}(F) \to X$ gửi $F_x$ tới $x$. Tôpô của nó có cơ sở gồm các tập $\{ [s]_x : x \in U \}$ với các tập mở $U$ và các lát cắt $s \in F(U)$.
 :::
 
+::: lean def:shv-etale
+:::
+
 Các tập này tạo thành một cơ sở. Nếu một mầm $g$ nằm trong tập của $s \in F(U)$ và tập của $t \in F(V)$, thì $g = [s]_x = [t]_x$, nên $s$ và $t$ trùng nhau trên một tập mở $W$ quanh $x$. Tập của $s|_W$ chứa $g$ và nằm trong cả hai tập. Mỗi lát cắt $s \in F(U)$ cho ánh xạ $\hat{s} \colon U \to \operatorname{Et}(F)$, $x \mapsto [s]_x$, với $\pi \circ \hat{s} = 1_U$. Ánh xạ này liên tục, vì nghịch ảnh của tập của $t \in F(V)$ là tập các điểm tại đó $s$ và $t$ có cùng mầm, và tập này mở theo @eq:shv-germ.
 
 Ánh xạ $\pi$ liên tục, và nó là một *phép đồng phôi địa phương*: mỗi mầm có một lân cận mở, là tập của một $s \in F(U)$ nào đó, mà $\pi$ ánh xạ song ánh lên tập mở $U$. Vì $\pi$ cũng ánh xạ các tập mở cơ sở thành các tập mở, song ánh này là một [[homeomorphism|phép đồng phôi]], với nghịch đảo $\hat{s}$.
@@ -22,7 +25,7 @@ Các tập này tạo thành một cơ sở. Nếu một mầm $g$ nằm trong t
 
 Với một phép đồng phôi địa phương $p \colon E \to X$, các lát cắt $\Gamma(-, p)$ tạo thành một bó theo @prop:shv-continuous. Không gian étalé đi theo chiều ngược lại, và hai cách dựng này là nghịch đảo của nhau trên các bó.
 
-::: theorem thm:shv-etale-equivalence (Bó chính là phép đồng phôi địa phương)
+::: theorem thm:shv-etale-equivalence (Bó chính là phép đồng phôi địa phương) {lean="none: Mathlib có không gian étalé như một kiểu nhưng không có tôpô trên nó, không có chứng minh rằng phép chiếu là một phép đồng phôi địa phương và không có phép tương đương giữa bó và các phép đồng phôi địa phương"}
 Cho $X$ là một không gian.
 
 1. Với một tiền bó $F$ trên $X$, các ánh xạ $s \mapsto \hat{s}$ tạo thành một cấu xạ $F \to \Gamma(-, \pi)$, và cấu xạ này là một đẳng cấu khi và chỉ khi $F$ là một bó.
@@ -45,6 +48,9 @@ Với một tập $A$, các thớ của tiền bó hằng $P_A$ đều là $A$, 
 
 ::: definition def:shv-constant (Bó hằng và bó hằng địa phương)
 Cho $A$ là một tập. **Bó hằng** $\underline{A}$ trên $X$ có các lát cắt trên $U$ là các hàm hằng địa phương $U \to A$, tức là các ánh xạ liên tục ứng với tôpô rời rạc trên $A$. Một bó $F$ là một **bó hằng địa phương** khi mỗi điểm có một lân cận mở $U$ sao cho thu hẹp của $F$ về các tập con mở của $U$ đẳng cấu với một bó hằng.
+:::
+
+::: lean def:shv-constant
 :::
 
 Với $A$ rời rạc, $\underline{A} = C(-, A)$, nên nó là một bó theo @prop:shv-continuous. Khi $U$ có các [[top-component|thành phần liên thông]] $U_1, \dots, U_n$, mỗi thành phần đều mở, một hàm hằng địa phương là một cách chọn một giá trị trên mỗi thành phần, và $\underline{A}(U) \cong A^n$. @fig:shv-etale vẽ không gian étalé của $\underline{\{0, 1\}}$ trên $\mathbb{R}$.

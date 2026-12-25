@@ -1,7 +1,7 @@
 ---
 title: Đa thức đối xứng
 source: content/A5-galois-theory/02-splitting-fields/07-splf-symmetric.md
-source_hash: "7a95f434"
+source_hash: "b630643f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ e_k = \sum_{i_1 < i_2 < \dots < i_k} x_{i_1}x_{i_2}\cdots x_{i_k}, \qquad k =
 với $e_0 = 1$ và $e_k = 0$ với $k > n$. Các **tổng lũy thừa** là $p_k = x_1^k + x_2^k + \dots + x_n^k$ với $k \geq 1$.
 :::
 
+::: lean def:splf-symmetric
+:::
+
 Với $n = 3$, với các biến $x, y, z$:
 $$ e_1 = x + y + z, \qquad e_2 = xy + xz + yz, \qquad e_3 = xyz . $$
 Tổng và tích của các đa thức đối xứng là đối xứng, nên các đa thức đối xứng tạo thành một vành con. Vành con này chứa mọi đa thức theo $e_1, \dots, e_n$. Các đa thức đối xứng sơ cấp là các hệ số của đa thức có các nghiệm $x_1, \dots, x_n$. Khai triển tích cho
@@ -27,24 +30,27 @@ vì hệ số của $t^{n-k}$ gom một tích của $k$ trong các $x_i$ cho m�
 
 ## Định lý cơ bản
 
-Chứng minh sắp thứ tự các đơn thức. Viết $x^a = x_1^{a_1}\cdots x_n^{a_n}$ với $a = (a_1, \dots, a_n)$. Sắp các số mũ theo thứ tự từ điển: $a > b$ khi phần tử khác không đầu tiên của $a - b$ là dương. Vậy $x^3 > x^2y^5 > x^2y > xyz$. Đây là một thứ tự toàn phần, và nó tôn trọng phép nhân: nếu $a > b$ thì $a + c > b + c$. Số hạng cao nhất của một $p$ khác không là số hạng $c\,x^a$ của nó với $a$ lớn nhất. Số hạng cao nhất của một tích là tích của các số hạng cao nhất. Điều này cần tích của các hệ số cao nhất khác không, điều đúng khi $R$ là một miền nguyên, hoặc khi một trong các hệ số đó bằng 1.
+Chứng minh sắp thứ tự các đơn thức. Viết $x^a = x_1^{a_1}\cdots x_n^{a_n}$ với $a = (a_1, \dots, a_n)$. Sắp các số mũ theo thứ tự từ điển: $a > b$ khi phần tử khác không đầu tiên của $a - b$ là dương. Vậy $x^3 > x^2y^5 > x^2y > xyz$. Đây là một thứ tự toàn phần, và nó tôn trọng phép nhân: nếu $a > b$ thì $a + c > b + c$. Hạng tử cao nhất của một $p$ khác không là hạng tử $c\,x^a$ của nó với $a$ lớn nhất. Hạng tử cao nhất của một tích là tích của các hạng tử cao nhất. Điều này cần tích của các hệ số cao nhất khác không, điều đúng khi $R$ là một miền nguyên, hoặc khi một trong các hệ số đó bằng 1.
 
-Hai sự kiện về số hạng cao nhất dẫn dắt chứng minh.
+Hai sự kiện về hạng tử cao nhất dẫn dắt chứng minh.
 
-1. Nếu $p$ đối xứng với số hạng cao nhất $c\,x^a$, thì $a_1 \geq a_2 \geq \dots \geq a_n$. Thật vậy, nếu $a_i < a_{i+1}$, thì đổi chỗ $x_i$ và $x_{i+1}$ cho số hạng $c\,x^{a'}$ của $p$ với $a_i$ và $a_{i+1}$ đổi chỗ. Khi đó $a' > a$, mâu thuẫn với cách chọn $a$.
-2. Số hạng cao nhất của $e_k$ là $x_1x_2\cdots x_k$. Vậy số hạng cao nhất của $e_1^{b_1}e_2^{b_2}\cdots e_n^{b_n}$ là
+1. Nếu $p$ đối xứng với hạng tử cao nhất $c\,x^a$, thì $a_1 \geq a_2 \geq \dots \geq a_n$. Thật vậy, nếu $a_i < a_{i+1}$, thì đổi chỗ $x_i$ và $x_{i+1}$ cho hạng tử $c\,x^{a'}$ của $p$ với $a_i$ và $a_{i+1}$ đổi chỗ. Khi đó $a' > a$, mâu thuẫn với cách chọn $a$.
+2. Hạng tử cao nhất của $e_k$ là $x_1x_2\cdots x_k$. Vậy hạng tử cao nhất của $e_1^{b_1}e_2^{b_2}\cdots e_n^{b_n}$ là
 $$ x_1^{b_1 + b_2 + \dots + b_n}\, x_2^{b_2 + \dots + b_n} \cdots x_n^{b_n} . $$
 
-Cho $a_1 \geq \dots \geq a_n$, cách chọn $b_i = a_i - a_{i+1}$ (với $a_{n+1} = 0$) làm cho số hạng cao nhất này bằng $x^a$. Vậy trừ $c\,e_1^{b_1}\cdots e_n^{b_n}$ khỏi $p$ sẽ loại bỏ số hạng cao nhất của nó.
+Cho $a_1 \geq \dots \geq a_n$, cách chọn $b_i = a_i - a_{i+1}$ (với $a_{n+1} = 0$) làm cho hạng tử cao nhất này bằng $x^a$. Vậy trừ $c\,e_1^{b_1}\cdots e_n^{b_n}$ khỏi $p$ sẽ loại bỏ hạng tử cao nhất của nó.
 
 ::: theorem thm:splf-symmetric-fundamental (Định lý cơ bản về đa thức đối xứng)
 Mọi đa thức đối xứng $p \in R[x_1, \dots, x_n]$ là một đa thức theo $e_1, \dots, e_n$ với hệ số trong $R$: có $q \in R[y_1, \dots, y_n]$ với $p = q(e_1, \dots, e_n)$. Đa thức $q$ là duy nhất.
 :::
 
 ::: proof
-Sự tồn tại. Cho $p \neq 0$ đối xứng có bậc toàn phần $d$, với số hạng cao nhất $c\,x^a$. Theo sự kiện 1, $a_1 \geq \dots \geq a_n$. Với $b_i = a_i - a_{i+1}$, đặt $p' = p - c\,e_1^{b_1}\cdots e_n^{b_n}$. Theo sự kiện 2, $p'$ không có số hạng $x^a$, nên nó bằng không hoặc số mũ cao nhất của nó nhỏ hơn $a$. Nó đối xứng, và bậc toàn phần của nó nhiều nhất là $d$, vì $e_1^{b_1}\cdots e_n^{b_n}$ thuần nhất bậc $b_1 + 2b_2 + \dots + nb_n = a_1 + \dots + a_n \le d$. Có hữu hạn số mũ có bậc toàn phần nhiều nhất là $d$, nên lặp lại bước này sẽ đi tới 0 sau hữu hạn bước. Cộng các số hạng đã trừ đi viết $p$ thành một đa thức theo các $e_k$.
+Sự tồn tại. Cho $p \neq 0$ đối xứng có bậc toàn phần $d$, với hạng tử cao nhất $c\,x^a$. Theo sự kiện 1, $a_1 \geq \dots \geq a_n$. Với $b_i = a_i - a_{i+1}$, đặt $p' = p - c\,e_1^{b_1}\cdots e_n^{b_n}$. Theo sự kiện 2, $p'$ không có hạng tử $x^a$, nên nó bằng không hoặc số mũ cao nhất của nó nhỏ hơn $a$. Nó đối xứng, và bậc toàn phần của nó nhiều nhất là $d$, vì $e_1^{b_1}\cdots e_n^{b_n}$ thuần nhất bậc $b_1 + 2b_2 + \dots + nb_n = a_1 + \dots + a_n \le d$. Có hữu hạn số mũ có bậc toàn phần nhiều nhất là $d$, nên lặp lại bước này sẽ đi tới 0 sau hữu hạn bước. Cộng các hạng tử đã trừ đi viết $p$ thành một đa thức theo các $e_k$.
 
 Tính duy nhất. Chỉ cần chỉ ra rằng $q(e_1, \dots, e_n) \neq 0$ với $q \neq 0$. Cho $q = \sum c_b\,y^b$. Theo sự kiện 2, $b \mapsto (b_1 + \dots + b_n, b_2 + \dots + b_n, \dots, b_n)$ là số mũ cao nhất của $e^b = e_1^{b_1}\cdots e_n^{b_n}$, và ánh xạ này là đơn ánh. Vậy các tích $e^b$ với $c_b \neq 0$ có các số mũ cao nhất phân biệt. Số mũ lớn nhất trong chúng chỉ xuất hiện trong một $e^b$, với hệ số $c_b \neq 0$, và không số hạng nào khác triệt tiêu nó.
+:::
+
+::: lean thm:splf-symmetric-fundamental
 :::
 
 Chứng minh là một thuật toán. @fig:splf-symmetric-reduction chạy nó trên $x^3 + y^3 + z^3$.
@@ -52,22 +58,22 @@ Chứng minh là một thuật toán. @fig:splf-symmetric-reduction chạy nó t
 ::: algorithm alg:splf-symmetric-reduce (Một đa thức đối xứng theo các đa thức đối xứng sơ cấp)
 1. đặt $q = 0$
 2. trong khi $p \neq 0$
-3. | cho $c\,x^a$ là số hạng cao nhất của $p$, với $a_1 \geq \dots \geq a_n$
+3. | cho $c\,x^a$ là hạng tử cao nhất của $p$, với $a_1 \geq \dots \geq a_n$
 4. | đặt $b_i = a_i - a_{i+1}$ với $i = 1, \dots, n$, với $a_{n+1} = 0$
 5. | cộng $c\,y_1^{b_1}\cdots y_n^{b_n}$ vào $q$, và trừ $c\,e_1^{b_1}\cdots e_n^{b_n}$ khỏi $p$
 6. trả về $q$
 :::
 
 ::: example ex:splf-sum-cubes (Tổng của ba lập phương)
-Cho $p = x^3 + y^3 + z^3$. Số hạng cao nhất của nó là $x^3$, với $a = (3, 0, 0)$ và $b = (3, 0, 0)$. Vì $e_1^3 = p + 3\sum x^2y + 6xyz$, trong đó $\sum x^2y$ là tổng của sáu số hạng $x^2y, x^2z, y^2x, y^2z, z^2x, z^2y$,
+Cho $p = x^3 + y^3 + z^3$. Hạng tử cao nhất của nó là $x^3$, với $a = (3, 0, 0)$ và $b = (3, 0, 0)$. Vì $e_1^3 = p + 3\sum x^2y + 6xyz$, trong đó $\sum x^2y$ là tổng của sáu hạng tử $x^2y, x^2z, y^2x, y^2z, z^2x, z^2y$,
 $$ p - e_1^3 = -3\textstyle\sum x^2y - 6xyz . $$
-Số hạng cao nhất của nó là $-3x^2y$, với $a = (2, 1, 0)$ và $b = (1, 1, 0)$. Vì $e_1e_2 = \sum x^2y + 3xyz$,
+Hạng tử cao nhất của nó là $-3x^2y$, với $a = (2, 1, 0)$ và $b = (1, 1, 0)$. Vì $e_1e_2 = \sum x^2y + 3xyz$,
 $$ p - e_1^3 + 3e_1e_2 = 3xyz = 3e_3 . $$
 Vậy $x^3 + y^3 + z^3 = e_1^3 - 3e_1e_2 + 3e_3$.
 :::
 
 ::: figure fig:splf-symmetric-reduction {fig=a5-splf-symmetric-reduction width=0.95}
-Thuật toán số hạng cao nhất trên $x^3 + y^3 + z^3$. Các số mũ $(a_1, a_2, a_3)$ bậc 3 với $a_1 \geq a_2 \geq a_3$ được liệt kê theo thứ tự từ điển từ trái sang phải: $(3,0,0)$, $(2,1,0)$, $(1,1,1)$. Mỗi bước loại bỏ số hạng cao nhất, và số hạng cao nhất tiếp theo nhỏ hơn. Ba bước trừ đi $e_1^3$, $-3e_1e_2$ và $3e_3$.
+Thuật toán hạng tử cao nhất trên $x^3 + y^3 + z^3$. Các số mũ $(a_1, a_2, a_3)$ bậc 3 với $a_1 \geq a_2 \geq a_3$ được liệt kê theo thứ tự từ điển từ trái sang phải: $(3,0,0)$, $(2,1,0)$, $(1,1,1)$. Mỗi bước loại bỏ hạng tử cao nhất, và hạng tử cao nhất tiếp theo nhỏ hơn. Ba bước trừ đi $e_1^3$, $-3e_1e_2$ và $3e_3$.
 :::
 
 Hàm `Reduce` của gói `symmetric` chạy thuật toán với các hệ số hữu tỉ chính xác, và ghi lại mỗi bước.
@@ -92,7 +98,7 @@ for !p.IsZero() {
 
 Định lý có hệ quả mà Lagrange đã dùng.
 
-::: corollary cor:splf-symmetric-roots (Hàm đối xứng của các nghiệm)
+::: corollary cor:splf-symmetric-roots (Hàm đối xứng của các nghiệm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f \in K[x]$ monic bậc $n$, và giả sử nó tách được hoàn toàn trên $L$ dưới dạng $\prod(x - \alpha_i)$. Nếu $p \in K[x_1, \dots, x_n]$ đối xứng, thì $p(\alpha_1, \dots, \alpha_n) \in K$.
 :::
 
@@ -120,6 +126,9 @@ $$ \prod_{j \neq i}(1 - x_jt) \equiv E(t)\,(1 + x_it + \dots + x_i^mt^m) \pmod{t
 Nhân với $x_it$ và lấy tổng theo $i$. Ta được
 $$ -tE'(t) \equiv E(t)\,(p_1t + p_2t^2 + \dots + p_mt^m) \pmod{t^{m+1}} . $$
 Hệ số của $t^m$ ở vế trái là $-m(-1)^m e_m$. Ở vế phải nó là $\sum_{k=0}^{m-1}(-1)^k e_k p_{m-k}$. Chuyển mọi thứ về một vế cho đẳng thức cần chứng minh.
+:::
+
+::: lean prop:splf-newton-identities
 :::
 
 Các trường hợp $m = 1, 2, 3$ là
@@ -169,13 +178,16 @@ Cho $f = a\prod_{i=1}^m(x - \alpha_i)$ và $g = b\prod_{j=1}^n(x - \beta_j)$ có
 $$ \operatorname{Res}(f, g) = a^n\prod_{i=1}^m g(\alpha_i) = a^nb^m\prod_{i=1}^m\prod_{j=1}^n(\alpha_i - \beta_j) . $$
 :::
 
+::: lean def:splf-resultant
+:::
+
 Tích $\prod_i g(\alpha_i)$ là một đa thức đối xứng theo các $\alpha_i$ với hệ số trong $K$. Vậy $\operatorname{Res}(f, g)$ nằm trong $K$, theo @cor:splf-symmetric-roots áp dụng cho $f/a$. Nó bằng 0 đúng khi có một $\alpha_i$ bằng một $\beta_j$, tức là khi $f$ và $g$ có một nghiệm chung. Chẳng hạn $\operatorname{Res}((x - 1)(x - 2), x^2 + 1) = g(1)g(2) = 2 \cdot 5 = 10$.
 
 Kết thức có thể tính được mà không cần các nghiệm. Ma trận Sylvester của $f = \sum_0^m a_ix^i$ và $g = \sum_0^n b_jx^j$ là một ma trận vuông cỡ $m + n$. $n$ hàng đầu của nó chứa các hệ số $a_m, \dots, a_0$ của $f$, mỗi hàng dịch sang phải một chỗ so với hàng trên. $m$ hàng cuối của nó chứa $b_n, \dots, b_0$ theo cùng cách. Với $m = n = 2$:
 $$ S(f, g) = \begin{pmatrix} a_2 & a_1 & a_0 & 0 \\ 0 & a_2 & a_1 & a_0 \\ b_2 & b_1 & b_0 & 0 \\ 0 & b_2 & b_1 & b_0 \end{pmatrix} . $$
 Khi đó $\operatorname{Res}(f, g) = \det S(f, g)$ (@exr:splf-sylvester). Vậy kết thức là một đa thức theo các hệ số của $f$ và $g$ với hệ số nguyên, và nó có nghĩa khi các hệ số nằm trong một vành như $K[y]$.
 
-::: proposition prop:splf-resultant-sum (Một đa thức cho tổng của hai nghiệm)
+::: proposition prop:splf-resultant-sum (Một đa thức cho tổng của hai nghiệm) {lean="none: công thức tích cho kết thức của f(x) và g(y - x) dài và được để lại cho một lượt sau"}
 Cho $f, g \in K[x]$ monic có bậc $m$ và $n$, với các nghiệm $\alpha_1, \dots, \alpha_m$ và $\beta_1, \dots, \beta_n$. Khi đó
 $$ h(y) = \operatorname{Res}_x\bigl(f(x), g(y - x)\bigr) = \prod_{i=1}^m\prod_{j=1}^n(y - \alpha_i - \beta_j) . $$
 Nó là một đa thức monic trong $K[y]$ có bậc $mn$, và mỗi tổng $\alpha_i + \beta_j$ là một nghiệm của nó.

@@ -1,7 +1,7 @@
 ---
 title: Tính duy nhất, phép hợp thành và giới hạn
 source: content/F6-category-theory/06-adjunctions/05-adj-preserves.md
-source_hash: "176f21ca"
+source_hash: "a4352ddb"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ G(\theta_{X'} \circ F(u)) \circ \eta_X = G(\theta_{X'}) \circ \eta_{X'} \circ
 Cả $F'(u) \circ \theta_X$ và $\theta_{X'} \circ F(u)$ đều là các cấu xạ $h \colon F(X) \to F'(X')$ với $G(h) \circ \eta_X = \eta'_{X'} \circ u$, nên chúng bằng nhau. Phát biểu cho liên hợp phải là phát biểu đối ngẫu, với các mũi tên phổ dụng từ $F$ tới các vật $Y$.
 :::
 
+::: lean thm:adj-unique
+:::
+
 Vậy ta có thể nói về liên hợp trái của một hàm tử. Mỗi cách mô tả một liên hợp trái cho cùng một vật, sai khác một đẳng cấu duy nhất tương thích với các đơn vị. Chẳng hạn, nhóm abel tự do trên $S$ có thể dựng thành $\mathbb{Z}^{(S)}$, thành nhóm tự do modulo nhóm con hoán tử của nó, hoặc thành $\mathbb{Z}$-môđun tự do trên $S$. @thm:adj-unique nói rằng ba cách dựng này trùng nhau, không cần tính toán gì, một khi đã biết mỗi cách là một liên hợp trái của cùng một hàm tử quên.
 
 ## Các phép liên hợp hợp thành được
@@ -36,6 +39,9 @@ $$ \mathcal{E}(F'(F(X)), Z) \xrightarrow{\ \varphi'\ } \mathcal{D}(F(X), G'(Z)) 
 Hợp thành của hai song ánh là một song ánh. Với $u \colon X_1 \to X$, $h \colon F'(F(X)) \to Z$ và $k \colon Z \to Z_1$, @eq:adj-natural cho $\varphi'$, với $F(u)$ ở vị trí của $u$, cho $\varphi'(k \circ h \circ F'(F(u))) = G'(k) \circ \varphi'(h) \circ F(u)$. Khi đó @eq:adj-natural cho $\varphi$, với $G'(k)$ ở vị trí của $k$, cho
 $$ \varphi(\varphi'(k \circ h \circ F'(F(u)))) = G(G'(k)) \circ \varphi(\varphi'(h)) \circ u , $$
 chính là @eq:adj-natural cho hợp thành.
+:::
+
+::: lean prop:adj-compose
 :::
 
 Ba ví dụ cho thấy @prop:adj-compose và @thm:adj-unique phối hợp với nhau thế nào.
@@ -54,6 +60,9 @@ Cho $F \dashv G$ là một phép liên hợp, với $G \colon \mathcal{D} \to \m
 Cho $D \colon J \to \mathcal{D}$ là một biểu đồ có một giới hạn $(L, p)$. Khi đó $(G(L), G p)$ là một nón trên $G \circ D$, vì $G$ là một hàm tử. Cho $(T, t)$ là một nón trên $G \circ D$, với $t_i \colon T \to G(D(i))$. Với $u \colon i \to j$ trong $J$, @eq:adj-natural-inverse cho
 $$ D(u) \circ \varphi^{-1}(t_i) = \varphi^{-1}(G(D(u)) \circ t_i) = \varphi^{-1}(t_j) , $$
 nên các chuyển vị $\varphi^{-1}(t_i) \colon F(T) \to D(i)$ tạo thành một nón trên $D$. Với $v \colon T \to G(L)$, @eq:adj-natural-inverse cho $\varphi^{-1}(G(p_i) \circ v) = p_i \circ \varphi^{-1}(v)$. Vì $\varphi^{-1}$ là đơn ánh, $G(p_i) \circ v = t_i$ đúng khi và chỉ khi $p_i \circ \varphi^{-1}(v) = \varphi^{-1}(t_i)$. Theo @def:lim-limit có đúng một $m \colon F(T) \to L$ với $p_i \circ m = \varphi^{-1}(t_i)$ với mọi $i$. Vậy $v = \varphi(m)$ là cấu xạ duy nhất với $G(p_i) \circ v = t_i$ với mọi $i$, và $(G(L), G p)$ là một giới hạn của $G \circ D$. Phát biểu cho $F$ là phát biểu đối ngẫu.
+:::
+
+::: lean thm:adj-preserves-limits
 :::
 
 @fig:adj-preserves viết chứng minh thành một chuỗi song ánh, tự nhiên theo $X$. Song ánh thứ nhất và thứ ba đến từ phép liên hợp, và song ánh thứ hai đến từ giới hạn, như trong @prop:lim-representation.

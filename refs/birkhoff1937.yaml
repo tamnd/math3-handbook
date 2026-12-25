@@ -1,0 +1,12 @@
+key: birkhoff1937
+type: article
+authors: [Garrett Birkhoff]
+title: "Representability of Lie algebras and Lie groups by matrices"
+journal: "Annals of Mathematics (2)"
+volume: 38
+number: 2
+year: 1937
+pages: 526-532
+doi: 10.2307/1968569
+open: false
+note: Embeds a Lie algebra over a field with a well-ordered basis in an associative algebra with a basis of ordered products. The proof replaces neighbours in the wrong order step by step and shows that the end result does not depend on the order of the steps.

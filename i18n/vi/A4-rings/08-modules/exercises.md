@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A4-rings/08-modules/exercises.md
-source_hash: "d0b0e9b0"
+source_hash: "46eb8093"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,8 +31,8 @@ Cái nào dưới đây là môđun? Nêu lý do cho từng câu trả lời.
 :::
 
 ::: exercise exr:modh-presentation-z2-z {level=1}
-1. Viết các ma trận biểu diễn của $\mathbb{Z}/2 \oplus \mathbb{Z}$, của $\mathbb{Z}/4 \oplus \mathbb{Z}/6$ và của $\mathbb{Z}^3$.
-2. Ma trận $\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ biểu diễn môđun nào trên $\mathbb{Z}$?
+1. Viết các ma trận trình bày của $\mathbb{Z}/2 \oplus \mathbb{Z}$, của $\mathbb{Z}/4 \oplus \mathbb{Z}/6$ và của $\mathbb{Z}^3$.
+2. Ma trận $\begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ trình bày môđun nào trên $\mathbb{Z}$?
 :::
 
 ::: exercise exr:modh-hom-zm-zn {level=2}
@@ -96,7 +96,7 @@ Cho $F$ là một trường và $R = F[x_1, x_2, x_3, \dots]$, vành các đa th
 
 1. Chứng minh rằng iđêan $I = (x_1, x_2, x_3, \dots)$ không hữu hạn sinh.
 2. Suy ra rằng một môđun con của một môđun hữu hạn sinh không nhất thiết hữu hạn sinh.
-3. Môđun $R/I$ là cyclic. Chứng minh rằng môđun các quan hệ của nó với phần tử sinh $1 + I$ là $I$, nên phần tử sinh này không cho ma trận biểu diễn nào có hữu hạn cột.
+3. Môđun $R/I$ là cyclic. Chứng minh rằng môđun các quan hệ của nó với phần tử sinh $1 + I$ là $I$, nên phần tử sinh này không cho ma trận trình bày nào có hữu hạn cột.
 :::
 
 ::: exercise exr:modh-noether {level=4 source=noether1927}
@@ -114,7 +114,7 @@ Một $R$-môđun $P$ là *xạ ảnh* khi mọi dãy khớp ngắn $0 \to N \to
 ::: exercise exr:modh-zmodule-compute {level=2 compute=true}
 Dùng gói `examples/A4/zmodule`.
 
-1. Tìm cấp của các môđun được biểu diễn bởi $\begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$, bởi $\begin{pmatrix} 2 & 4 & 6 \\ 3 & 6 & 9 \end{pmatrix}$ và bởi $\begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{pmatrix}$.
+1. Tìm cấp của các môđun được trình bày bởi $\begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$, bởi $\begin{pmatrix} 2 & 4 & 6 \\ 3 & 6 & 9 \end{pmatrix}$ và bởi $\begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{pmatrix}$.
 2. Liệt kê các phần tử của $\mathbb{Z}^2 / A\mathbb{Z}^2$ với $A = \begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix}$, và tìm cấp của lớp của $e_1$.
 3. Lấy $10^5$ ma trận $2 \times 2$ ngẫu nhiên với các phần tử từ $-N$ đến $N$, với $N = 5$, $20$ và $100$. Đếm số lần môđun bằng $0$, tức là số lần $\det A = \pm 1$, và số lần nó vô hạn.
 :::
@@ -122,6 +122,6 @@ Dùng gói `examples/A4/zmodule`.
 ## Cùng trao đổi
 
 - Một không gian vectơ có cơ sở, và các không gian con của nó có phần bù. Một môđun trên $\mathbb{Z}$ có thể không có cả hai thứ đó. Thảo luận với một người bạn xem những chứng minh nào của A1 dùng phép chia cho một vô hướng khác không, và những chứng minh nào vẫn đúng trên $\mathbb{Z}$.
-- Định lý về hạng đi từ $R$ sang một trường $R/\mathfrak{m}$. Giải thích cho một người bạn vì sao cùng ý tưởng đó không phân biệt được $\mathbb{Z}/4$ với $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ modulo $2\mathbb{Z}$, và công cụ nào khác thì làm được.
+- Định lý về hạng đi từ $R$ sang một trường $R/\mathfrak{m}$. Giải thích cho một người bạn vì sao cùng ý tưởng đó không phân biệt được $\mathbb{Z}/4$ với $\mathbb{Z}/2$ modulo $2\mathbb{Z}$, và công cụ nào khác thì làm được.
 - Các ma trận đồng dạng cho các môđun đẳng cấu $V_A \cong V_B$. Trao đổi về cách điều này biến câu hỏi “$A$ và $B$ có đồng dạng không?” thành một câu hỏi về môđun.
 - Một dự án nhỏ: với mỗi $n$ đến $30$, đếm các môđun con của $\mathbb{Z}/n \oplus \mathbb{Z}/n$ bằng tìm kiếm, và so sánh các số đếm với số ước của $n$.

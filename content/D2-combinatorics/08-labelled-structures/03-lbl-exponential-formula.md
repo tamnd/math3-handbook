@@ -6,7 +6,7 @@ Many labelled objects fall apart into pieces that cannot be split further: a gra
 
 ## Objects made of connected parts
 
-::: theorem thm:lbl-exponential-formula (The exponential formula)
+::: theorem thm:lbl-exponential-formula (The exponential formula) {lean="none: same, plus the decomposition into parts"}
 Let $\mathcal{G}$ and $\mathcal{C}$ be labelled classes with $c_0 = 0$ and $\mathcal{G} \cong \operatorname{SET}(\mathcal{C})$, with the series $G(x)$ and $C(x)$.
 
 1. $G(x) = \exp C(x)$.
@@ -37,7 +37,7 @@ A **connected labelled graph** is a connected graph on the vertex set $[n]$ for 
 A graph on the labels 1 to 12 with four connected components, each in its own colour. Its parts lie on the label sets $\{1, 5, 9, 12\}$, $\{2, 6, 7\}$, $\{3, 8, 10, 11\}$ and $\{4\}$, which split $[12]$.
 :::
 
-::: theorem thm:lbl-connected-graphs (Connected labelled graphs)
+::: theorem thm:lbl-connected-graphs (Connected labelled graphs) {lean="none: rests on the exponential formula"}
 Let $c_n$ be the number of connected labelled graphs on $[n]$, with $c_0 = 0$. Then
 $$ \sum_{n \ge 1} c_n \frac{x^n}{n!} = \log \sum_{n \ge 0} 2^{\binom{n}{2}} \frac{x^n}{n!} , $$ {#eq:lbl-connected}
 and $c_n = 2^{\binom{n}{2}} - \sum_{k=1}^{n-1} \binom{n-1}{k-1} c_k \, 2^{\binom{n-k}{2}}$ for $n \ge 1$.

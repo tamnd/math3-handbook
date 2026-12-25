@@ -1,0 +1,9 @@
+title: "Quá trình phân nhánh"
+budget: 28
+concepts: [offspring-distribution, subcritical-branching-process, critical-branching-process, supercritical-branching-process, size-biased-law, kesten-stigum-theorem, total-progeny, multitype-branching-process, reed-frost-model, basic-reproduction-number]
+figures: [p4-brp-opening, p4-brp-fixed-point, p4-brp-regimes, p4-brp-critical, p4-brp-martingale, p4-brp-spine, p4-brp-progeny, p4-brp-borel, p4-brp-epidemic, p4-brp-map]
+sources: [watson1875, lotka1931, kendall1966, harris1963, athreyaney1972, kestenstigum1966, dwass1969, lyonspemantleperes1995, kermack1927, anderssonbritton2000, seneta2006, mathlib2026]
+source: content/P4-stochastic-processes/08-branching-processes/chapter.yaml
+source_hash: "2e95056a"
+translator: agent
+reviewed_by: ""

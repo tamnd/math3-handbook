@@ -1,0 +1,12 @@
+key: lax1957
+type: article
+authors: [Peter D. Lax]
+title: Hyperbolic systems of conservation laws II
+journal: Communications on Pure and Applied Mathematics
+volume: 10
+number: 4
+year: 1957
+pages: 537-566
+doi: 10.1002/cpa.3160100406
+open: false
+note: Solves the scalar conservation law with a convex flux by an explicit minimum formula, and treats shocks for systems.

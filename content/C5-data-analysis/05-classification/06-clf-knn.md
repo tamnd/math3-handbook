@@ -10,6 +10,9 @@ The third way to estimate the Bayes classifier uses no model at all. Points near
 Let $x_1, \dots, x_n$ be training points with classes $y_1, \dots, y_n$, and let $1 \le k \le n$. For a new point $x$, order the training points by their Euclidean distance to $x$, with ties broken by the index, and let $N_k(x)$ be the first $k$. The **k-nearest neighbour classifier** (**k-NN**) assigns to $x$ the class that occurs most often in $N_k(x)$. A tie in this vote goes to the tied class with the nearest point in $N_k(x)$.
 :::
 
+::: lean def:clf-knn
+:::
+
 For two classes, the fraction $\hat p(x)$ of class 1 in $N_k(x)$ estimates $p(x)$, and the rule calls class 1 when $\hat p(x) > 1/2$, up to ties. With $k = 1$ the rule copies the class of the nearest training point.
 
 ::: algorithm alg:clf-knn (The k-nearest neighbour classifier)
@@ -32,7 +35,7 @@ The k-NN regions for $k = 1$, 5 and 25 (left to right) on simulated data (seed 2
 
 A small $k$ follows the noise of the training set, and a large $k$ averages over regions where $p(x)$ changes. In the limit $k = n$ the rule calls every point the majority class. Even $k = 1$ is not hopeless, as Cover and Hart showed.
 
-::: proposition prop:clf-cover-hart (Cover and Hart)
+::: proposition prop:clf-cover-hart (Cover and Hart) {lean="none: Mathlib has no convergence of the nearest neighbour in a sample to the query point, on which the limit of the 1-NN error rests"}
 Let the training pairs be independent copies of $(X, Y)$, with two classes, posterior $p(x)$ and any law of $X$ on $\mathbb{R}^p$. As $n \to \infty$, the expected error rate of the 1-NN classifier tends to $R_{\mathrm{NN}} = E[2 p(X) (1 - p(X))]$, and
 $$ R^* \le R_{\mathrm{NN}} \le 2 R^* (1 - R^*) \le 2 R^* . $$
 :::

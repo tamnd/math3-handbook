@@ -88,6 +88,9 @@ $$ [x^n] \frac{1}{(1 - x^{v_1}) (1 - x^{v_2}) \cdots (1 - x^{v_s})} . $$
 A way to pay is a tuple $(e_1, \dots, e_s)$ of integers $e_i \ge 0$, where $e_i$ is the number of coins of value $v_i$, with $e_1 v_1 + \dots + e_s v_s = n$. The factor $\frac{1}{1 - x^{v_i}} = \sum_{e \ge 0} x^{e v_i}$ is the generating function of the choices of $e_i$, counted by their value $e_i v_i$. By @prop:convolution-product the coefficient of $x^n$ in the product is the number of tuples whose values add up to $n$.
 :::
 
+::: lean prop:gf-change
+:::
+
 With the five coins of 1, 5, 10, 25 and 50 cents, a computer multiplies the five series up to $x^{100}$. It finds 292 ways to pay a dollar, and without the coin of 50 cents there are 242. The function `Change` of `examples/D1/partitions` does this, one factor at a time, as Section 5 explains for the partitions.
 
 ::: check chk:gf-recurrences

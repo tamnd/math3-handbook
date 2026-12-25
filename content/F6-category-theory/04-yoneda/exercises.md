@@ -111,6 +111,9 @@ example {C : Type*} [Category C] (X Y : C) (e : yoneda.obj X ≅ yoneda.obj Y) :
 The bijection of @thm:yon-lemma is `yonedaEquiv`, and a representation of a presheaf `F` by `X` is the structure `F.RepresentableBy X`.
 :::
 
+::: lean exr:yon-lean-iso
+:::
+
 ## Talk about it
 
 - Explain to a friend who knows groups why "a group is known by its action on itself" and "an object is known by the morphisms into it" are the same statement.

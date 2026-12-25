@@ -68,7 +68,7 @@ $$ Q(B, \pi_n) \le \max_k \lvert \Delta_k \rvert \cdot V(B, \pi_n) . $$
 By @thm:brown-quadratic-variation, applied to the shifted motion of @thm:brown-invariance, $Q(B, \pi_n) \to t - s > 0$ almost surely. The path is uniformly continuous on $[s, t]$, so $\max_k \lvert \Delta_k \rvert \to 0$. Hence $V(B, \pi_n) \to \infty$. The rational pairs are countable, and each interval contains one.
 :::
 
-The mean variation in the table is $\mathbb{E} \lvert \Delta_k \rvert = \sqrt{2 h / \pi}$ summed over $2^j$ pieces of length $h = 2^{-j}$, which gives $\sqrt{2/\pi} \, 2^{j/2}$. So a Stieltjes integral $\int f \, dB$ cannot be defined path by path for general continuous integrands, such as $f = B$. Itô's integral in P4 uses @thm:brown-quadratic-variation instead, through the rule $(dB_t)^2 = dt$.
+The mean variation in the table is $\mathbb{E} \lvert \Delta_k \rvert = \sqrt{2 h / \pi}$ summed over $2^j$ pieces of length $h = 2^{-j}$, which gives $\sqrt{2/\pi} \, 2^{j/2}$. So a Stieltjes integral $\int f \, dB$ cannot be defined path by path for general continuous integrands, such as $f = B$. Itô's integral in P6 uses @thm:brown-quadratic-variation instead, through the rule $(dB_t)^2 = dt$.
 
 ## No derivative anywhere
 

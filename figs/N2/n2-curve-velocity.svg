@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.52pt" height="204.64pt" viewBox="0 0 177.52 204.64">
 <!-- figure n2-curve-velocity from figs/N2/n2-curve-velocity.py, function curve_velocity; fig:cur-curve-velocity -->
-<metadata id="m3-figure">{"name": "n2-curve-velocity", "source": "figs/N2/n2-curve-velocity.py", "function": "curve_velocity", "labels": ["fig:cur-curve-velocity"], "sha256": "532051b42e8301514154ed57945c2f9f8f1c933a11d9cf197aec5b43bfcc121a", "alt": "A curve in the plane shaped like a fish: it starts at the upper right, comes down to the left, turns at the origin, goes back to the right below the x-axis, crosses itself at the point (1, 0), and ends at the lower right. Five arrows along the curve show the velocity at five times; at the crossing point two arrows point in different directions."}</metadata>
+<metadata id="m3-figure">{"name": "n2-curve-velocity", "source": "figs/N2/n2-curve-velocity.py", "function": "curve_velocity", "labels": ["fig:cur-curve-velocity"], "sha256": "6af30245b0448ab87112d853906c620666f31eae66ac1e8c332317d1a1ff9101", "alt": "A curve in the plane shaped like a fish: it starts at the lower right, goes up through the point (1, 0), runs back above the x-axis to the origin, goes to the right below the x-axis, crosses itself at (1, 0), and ends at the upper right. Five arrows along the curve show the velocity at five times; at the crossing point two arrows point in different directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

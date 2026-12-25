@@ -1,7 +1,7 @@
 ---
 title: Giới hạn ngược và nhóm profinite
 source: content/A5-galois-theory/12-infinite-galois/02-igal-limits.md
-source_hash: "d9cd5d0a"
+source_hash: "37ad2386"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ $$ \varprojlim G_i = \Big\{ (g_i)_{i \in I} \in \prod_{i \in I} G_i : \pi_{ij}(g
 của tích. Ánh xạ $\pi_i \colon \varprojlim G_i \to G_i$ lấy thành phần thứ $i$.
 :::
 
+::: lean def:igal-inverse-limit
+:::
+
 Điều kiện $\pi_{ij}(g_j) = g_i$ đóng với phép nhân và phép lấy nghịch đảo, vì mỗi $\pi_{ij}$ là một đồng cấu. Vậy giới hạn ngược là một nhóm con. Theo cùng cách đó, một hệ ngược các vành, với các đồng cấu vành, có giới hạn ngược là một vành.
 
 ::: definition def:igal-profinite-group (Nhóm profinite)
 Một **nhóm profinite** là một nhóm có dạng $\varprojlim G_i$ với một hệ ngược các nhóm hữu hạn $G_i$, cùng với các hạt nhân của các ánh xạ $\pi_i$.
+:::
+
+::: lean def:igal-profinite-group
 :::
 
 Các hạt nhân quan trọng vì chúng cho nhóm hình dạng của nó. Hai phần tử gần nhau khi chúng trùng nhau trong nhiều $G_i$, tức là khi thương của chúng nằm trong một hạt nhân nhỏ. @sec:igal-krull biến điều này thành một tôpô.
@@ -80,7 +86,7 @@ func Inverses(a, p, k int) []int {
 
 Một đường đi trong cây của @fig:igal-tree là một dãy các chữ số nhị phân $b_1, b_2, \dots$, với $x_k = b_1 + 2b_2 + \dots + 2^{k-1}b_k$. Mọi dãy chữ số đều cho một đường đi. Vậy $\mathbb{Z}_2$ song ánh với tập mọi dãy 0-1. Theo lập luận đường chéo của Cantor (@thm:cantor-diagonal), $\mathbb{Z}_2$ không đếm được. Các số nguyên là các đường đi có dãy chữ số kết thúc bằng toàn số 0 hoặc toàn số 1.
 
-::: proposition prop:igal-zhat-product (Các số nguyên profinite như một tích)
+::: proposition prop:igal-zhat-product (Các số nguyên profinite như một tích) {lean="none: phát biểu so sánh các số nguyên profinite với một tích các số nguyên p-adic, và được để lại cho một lượt sau"}
 Ánh xạ gửi $(a_n)_n \in \widehat{\mathbb{Z}}$ tới họ $\big((a_{\ell^k})_{k \geq 1}\big)_{\ell}$, trên mọi số nguyên tố $\ell$, là một đẳng cấu vành
 $$ \widehat{\mathbb{Z}} \to \prod_{\ell \text{ nguyên tố}} \mathbb{Z}_\ell . $$
 Đặc biệt, $\widehat{\mathbb{Z}}$ không đếm được, trong khi nhóm con $\mathbb{Z}$ của nó đếm được.

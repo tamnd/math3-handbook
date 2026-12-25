@@ -11,6 +11,9 @@ Let $B$ be an event with $\mathbb{P}(B) > 0$. The **conditional probability** of
 $$ \mathbb{P}(A \mid B) = \frac{\mathbb{P}(A \cap B)}{\mathbb{P}(B)} . $$
 :::
 
+::: lean def:conditional-probability-finite
+:::
+
 In the uniform space this is a ratio of counts, $\mathbb{P}(A \mid B) = \lvert A \cap B \rvert / \lvert B \rvert$: the outcomes of $B$ form a new uniform space, and we count the outcomes of $A$ in it. For two dice, the event $B$ "the sum is at least 10" has the 6 outcomes $(4, 6), (5, 5), (6, 4), (5, 6), (6, 5), (6, 6)$. Three of them have a 6 on the red die, so the conditional probability of a red 6 is $3/6 = 1/2$, against $1/6$ without the information.
 
 The function $A \mapsto \mathbb{P}(A \mid B)$ is again a probability on $\Omega$: it gives each outcome $\omega \in B$ the weight $p(\omega) / \mathbb{P}(B)$ and each other outcome the weight 0. So the rules of @prop:dp-rules hold for it.
@@ -50,6 +53,9 @@ $$ \mathbb{P}(B_j \mid A) = \frac{\mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j)}{\su
 
 ::: proof
 By the definition and the multiplication rule, $\mathbb{P}(B_j \mid A) = \mathbb{P}(A \cap B_j) / \mathbb{P}(A) = \mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j) / \mathbb{P}(A)$. Replace $\mathbb{P}(A)$ by the sum @eq:dp-total.
+:::
+
+::: lean thm:bayes-finite
 :::
 
 ::: example ex:dp-test (A medical test)

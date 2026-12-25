@@ -1,7 +1,7 @@
 ---
 title: Gradient và các đẳng cấu nhạc
 source: content/G4-manifolds/07-tensors-lie-derivative/04-tlie-gradient.md
-source_hash: "4a30220b"
+source_hash: "8ab36cab"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Cho $(M, g)$ là một đa tạp Riemann và $f \in C^\infty(M)$. **Gradient Rie
 $$ \langle \operatorname{grad} f(p), v \rangle_g = df_p(v) = v f \qquad \text{với mọi } v \in T_pM . $$ {#eq:tlie-gradient}
 :::
 
+::: lean def:tlie-gradient
+:::
+
 Trong một bản đồ, @eq:tlie-musical và các thành phần $\partial f/\partial x^j$ của $df$ cho
 $$ \operatorname{grad} f = \sum_{i, j} g^{ij} \, \frac{\partial f}{\partial x^j} \, \frac{\partial}{\partial x^i} . $$ {#eq:tlie-gradient-coordinates}
 Với $\bar{g}$, đây là gradient của N2. Trong tọa độ cực, với $g = dr^2 + r^2 \, dt^2$ và $g^{-1} = \operatorname{diag}(1, r^{-2})$, nó là $\operatorname{grad} f = f_r \, \partial_r + r^{-2} f_t \, \partial_t$. Số hạng $r^{-2}$ cho thấy gradient không phải là vectơ các đạo hàm riêng, trừ khi bản đồ là trực chuẩn.
@@ -38,7 +41,7 @@ Các tính chất của gradient trong N2 suy ra từ @eq:tlie-gradient và đú
 
 Gradient phụ thuộc vào mêtric, còn vi phân thì không. Trên một đa tạp con của $\mathbb{R}^N$ với mêtric cảm sinh, gradient là một hình chiếu.
 
-::: proposition prop:tlie-gradient-height (Gradient của hàm độ cao trên mặt cầu)
+::: proposition prop:tlie-gradient-height (Gradient của hàm độ cao trên mặt cầu) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $M \subseteq \mathbb{R}^N$ là một đa tạp con nhúng với mêtric cảm sinh, và cho $f = F|_M$ với $F$ là một hàm trơn trên một tập mở của $\mathbb{R}^N$ chứa $M$. Khi đó $\operatorname{grad} f(p)$ là hình chiếu trực giao của $\nabla F(p)$ lên $T_pM$. Với hàm độ cao $h(x, y, z) = z$ trên mặt cầu tròn $S^2$,
 $$ \operatorname{grad} h(p) = \mathbf{e}_3 - z \, p , \qquad p = (x, y, z) . $$ {#eq:tlie-gradient-height}
 Trường này bằng $0$ chỉ tại hai cực. Tại mọi điểm khác, nó tiếp xúc với kinh tuyến đi qua $p$, nó chỉ về cực bắc, và nó có độ dài $\sqrt{1 - z^2}$.

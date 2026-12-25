@@ -55,7 +55,7 @@ return order, d
 
 The search for $v$ takes $n$ steps, so the program takes time $O(n^2 + m)$. Buckets of vertices by degree give time $O(n + m)$.
 
-::: theorem thm:vcol-szekeres-wilf (Szekeres and Wilf)
+::: theorem thm:vcol-szekeres-wilf (Szekeres and Wilf) {lean="none: the smallest-last order is an algorithm, and its link to induced subgraphs is a long proof"}
 Let $G$ have at least one vertex, and let $d$ be the largest degree that a vertex has at the moment when @alg:vcol-smallest-last chooses it. Then $d = \max_H \delta(H)$, over the induced subgraphs $H$ of $G$. Each vertex has at most $d$ neighbours before it in the order, and
 $$ \chi(G) \le \operatorname{col}(G) = 1 + \max_{H} \delta(H) . $$ {#eq:vcol-szekeres-wilf}
 :::
@@ -97,7 +97,7 @@ An **interval graph** is a graph whose vertices are closed intervals $[a_v, b_v]
 
 Two lectures that overlap in time need different rooms, so the least number of rooms is the chromatic number of the interval graph.
 
-::: proposition prop:vcol-interval (Interval graphs need $\omega$ colors)
+::: proposition prop:vcol-interval (Interval graphs need $\omega$ colors) {lean="none: Mathlib has no interval graphs and no greedy coloring in a given order"}
 Order the intervals of an interval graph $G$ by their left ends. Greedy in this order uses $\omega(G)$ colors, so $\chi(G) = \omega(G)$.
 :::
 

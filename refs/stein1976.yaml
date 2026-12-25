@@ -1,0 +1,12 @@
+key: stein1976
+type: article
+authors: [Elias M. Stein]
+title: "Maximal functions: Spherical means"
+journal: Proceedings of the National Academy of Sciences
+volume: 73
+number: 7
+year: 1976
+pages: 2174-2175
+doi: 10.1073/pnas.73.7.2174
+open: true
+note: Announces the bound in L^p of the maximal function on spheres for n at least 3 and p > n/(n - 1).

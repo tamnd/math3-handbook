@@ -1,3 +1,5 @@
 # The labels of figs/N6/n6-salg-continuity.py in Vietnamese.
 '(a)~increasing sets': '(a)~dãy tập tăng'
 '(b)~decreasing sets, counting measure': '(b)~dãy tập giảm, độ đo đếm'
+alt:
+  n6-salg-continuity: '(a) Năm thanh từ 0 có độ dài 1/2, 3/4, 7/8, 15/16 và 31/32, ghi m(A1) đến m(A5), phía dưới là thanh đậm m(hợp các An) = 1, trên thang 0 đến 1. (b) Các hàng A1 đến A4 gồm các chấm trên 1 đến 8, mỗi hàng bắt đầu muộn hơn một chỗ và kéo dài mãi. Bên dưới: mu(An) = vô cùng, giao bằng rỗng.'

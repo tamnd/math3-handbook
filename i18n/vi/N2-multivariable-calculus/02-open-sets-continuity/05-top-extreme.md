@@ -1,7 +1,7 @@
 ---
 title: Giá trị lớn nhất, nhỏ nhất và tính liên tục đều
 source: content/N2-multivariable-calculus/02-open-sets-continuity/05-top-extreme.md
-source_hash: "5124a2b0"
+source_hash: "2daabe43"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,10 @@ Một hàm liên tục $\mathbf{f} \colon K \to \mathbb{R}^m$ trên một tập 
 :::
 
 ::: proof
-Giả sử không. Khi đó có một $\varepsilon > 0$ sao cho với mỗi $k$ có các điểm $\mathbf{x}_k, \mathbf{y}_k \in K$ với $\lVert \mathbf{x}_k - \mathbf{y}_k \rVert < 1/k$ và $\lVert \mathbf{f}(\mathbf{x}_k) - \mathbf{f}(\mathbf{y}_k) \rVert \ge \varepsilon$. Một dãy con $\mathbf{x}_{k_j}$ hội tụ tới một $\mathbf{a} \in K$ nào đó. Khi đó $\mathbf{y}_{k_j} \to \mathbf{a}$ cũng vậy, vì $\lVert \mathbf{y}_{k_j} - \mathbf{a} \rVert \le 1/k_j + \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert$. Theo tính liên tục tại $\mathbf{a}$, cả $\mathbf{f}(\mathbf{x}_{k_j})$ và $\mathbf{f}(\mathbf{y}_{k_j})$ đều dần tới $\mathbf{f}(\mathbf{a})$, nên khoảng cách giữa chúng dần tới 0. Điều này mâu thuẫn với chặn $\ge \varepsilon$.
+Giả sử không. Khi đó có một $\varepsilon > 0$ sao cho với mỗi $k$ có các điểm $\mathbf{x}_k, \mathbf{y}_k \in K$ với $\lVert \mathbf{x}_k - \mathbf{y}_k \rVert < 1/k$ và $\lVert \mathbf{f}(\mathbf{x}_k) - \mathbf{f}(\mathbf{y}_k) \rVert \ge \varepsilon$. Một dãy con $\mathbf{x}_{k_j}$ hội tụ tới một $\mathbf{a} \in K$ nào đó. Khi đó $\mathbf{y}_{k_j} \to \mathbf{a}$ cũng vậy, vì $\lVert \mathbf{y}_{k_j} - \mathbf{a} \rVert \le 1/k_j + \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert$. Theo tính liên tục tại $\mathbf{a}$, cả $\mathbf{f}(\mathbf{x}_{k_j})$ và $\mathbf{f}(\mathbf{y}_{k_j})$ đều dần tới $\mathbf{f}(\mathbf{a})$, nên khoảng cách giữa chúng dần tới 0. Điều này mâu thuẫn với cận $\ge \varepsilon$.
+:::
+
+::: lean thm:uniform-continuity-rn
 :::
 
 Đây là cùng chứng minh như cho @thm:heine-cantor trong N1. Định lý được dùng trong Chương 10 để chứng minh rằng các hàm liên tục trên một hình hộp đóng là khả tích.

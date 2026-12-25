@@ -1,12 +1,12 @@
 ---
 title: Tính khả nghịch địa phương
 source: content/N2-multivariable-calculus/08-inverse-implicit/01-inv-local.md
-source_hash: "552278a4"
+source_hash: "28d9c31c"
 translator: agent
 reviewed_by: ""
 ---
 
-Ta bắt đầu với các ánh xạ tuyến tính, ở đó câu trả lời là trọn vẹn. Cho $T \colon \mathbb{R}^n \to \mathbb{R}^n$ tuyến tính, với ma trận $A$. Theo định lý ma trận khả nghịch của A1 (@thm:invertible-matrix), các khẳng định sau tương đương: $T$ là đơn ánh, $T$ là toàn ánh, $A$ khả nghịch, $\det A \ne 0$. Khi đó ánh xạ ngược là tuyến tính, với ma trận $A^{-1}$. Một ánh xạ affine $\mathbf{x} \mapsto \mathbf{c} + A\mathbf{x}$ khả nghịch với cùng điều kiện, và ánh xạ ngược của nó là $\mathbf{y} \mapsto A^{-1}(\mathbf{y} - \mathbf{c})$.
+Ta bắt đầu với các ánh xạ tuyến tính, ở đó câu trả lời là trọn vẹn. Cho $T \colon \mathbb{R}^n \to \mathbb{R}^n$ tuyến tính, với ma trận $A$. Theo định lý ma trận khả nghịch của A1 (@thm:invertible-matrix), các khẳng định sau tương đương: $T$ là đơn ánh, $T$ là toàn ánh, $A$ khả nghịch, $\det A \ne 0$. Khi đó ánh xạ ngược là tuyến tính, với ma trận $A^{-1}$. Một ánh xạ afin $\mathbf{x} \mapsto \mathbf{c} + A\mathbf{x}$ khả nghịch với cùng điều kiện, và ánh xạ ngược của nó là $\mathbf{y} \mapsto A^{-1}(\mathbf{y} - \mathbf{c})$.
 
 Với một ánh xạ tuyến tính, điều kiện mang tính toàn cục: nếu $A$ khả nghịch, thì $T$ là một song ánh của toàn bộ không gian $\mathbb{R}^n$ lên chính nó. Một ánh xạ chỉ khả vi thì gần với một ánh xạ tuyến tính gần một điểm, và ta chỉ có thể chờ đợi một ánh xạ ngược gần điểm đó. Mục này đặt tên cho một ánh xạ ngược địa phương như vậy và tìm một điều kiện mà nó cần.
 
@@ -20,7 +20,10 @@ Cho $V$ và $W$ là các tập mở của $\mathbb{R}^n$. Một ánh xạ $\math
 Cho $U \subseteq \mathbb{R}^n$ mở, cho $\mathbf{f} \colon U \to \mathbb{R}^n$ thuộc lớp $C^1$, và cho $\mathbf{a} \in U$. Ánh xạ $\mathbf{f}$ là một **vi phôi địa phương** tại $\mathbf{a}$ khi có các tập mở $V \subseteq U$ và $W$ với $\mathbf{a} \in V$ và $\mathbf{f}(\mathbf{a}) \in W$, sao cho thu hẹp của $\mathbf{f}$ trên $V$ là một vi phôi từ $V$ lên $W$.
 :::
 
-Ánh xạ ngược của thu hẹp của $\mathbf{f}$ trên $V$ là một ánh xạ ngược địa phương của $\mathbf{f}$ gần $\mathbf{a}$. Một ánh xạ affine khả nghịch của $\mathbb{R}^n$ là một vi phôi từ $\mathbb{R}^n$ lên chính nó, vì cả ánh xạ đó và ánh xạ ngược của nó đều có ma trận Jacobi hằng. Hàm $x^3$ là một song ánh thuộc lớp $C^1$, nhưng nó không là một vi phôi từ $\mathbb{R}$ lên $\mathbb{R}$, và nó không là một vi phôi địa phương tại $0$.
+::: lean def:local-diffeomorphism
+:::
+
+Ánh xạ ngược của thu hẹp của $\mathbf{f}$ trên $V$ là một ánh xạ ngược địa phương của $\mathbf{f}$ gần $\mathbf{a}$. Một ánh xạ afin khả nghịch của $\mathbb{R}^n$ là một vi phôi từ $\mathbb{R}^n$ lên chính nó, vì cả ánh xạ đó và ánh xạ ngược của nó đều có ma trận Jacobi hằng. Hàm $x^3$ là một song ánh thuộc lớp $C^1$, nhưng nó không là một vi phôi từ $\mathbb{R}$ lên $\mathbb{R}$, và nó không là một vi phôi địa phương tại $0$.
 
 ## Một điều kiện từ quy tắc dây chuyền
 

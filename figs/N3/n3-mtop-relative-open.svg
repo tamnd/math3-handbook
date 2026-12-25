@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.48pt" height="104.47pt" viewBox="0 0 172.48 104.47">
 <!-- figure n3-mtop-relative-open from figs/N3/n3-mtop-relative-open.py, function relopen; fig:mtop-relative-open -->
-<metadata id="m3-figure">{"name": "n3-mtop-relative-open", "source": "figs/N3/n3-mtop-relative-open.py", "function": "relopen", "labels": ["fig:mtop-relative-open"], "sha256": "4f6cfd6c0f4af97fe53d69658ecacbd4359af4ea83dafedaa6bdb7b1a77a3800", "alt": "A number line from -1 to 1.5. The space Y = [0, 1] is a thick grey segment with filled ends. Above the line, a dashed open interval from -1 to 1 with hollow ends. On Y, the part from 0, filled, to 1, hollow, is drawn in colour: the trace [0, 1). Below the line, a shorter coloured piece from 0 to 1/2 marks the ball of Y about 0, next to a dashed interval from -1/2 to 1/2."}</metadata>
+<metadata id="m3-figure">{"name": "n3-mtop-relative-open", "source": "figs/N3/n3-mtop-relative-open.py", "function": "relopen", "labels": ["fig:mtop-relative-open"], "sha256": "8cccd248516d0eaaf556a2ee1195dad06702da2fd0259f17666ccad4bd926508", "alt": "A number line from -1 to 1.5. The space Y = [0, 1] is a thick grey segment. Above the line, a dashed open interval from -1 to 1 with hollow ends. On Y, the part from 0, filled, to 1, hollow, is drawn in colour: the trace [0, 1). Below the line, a shorter coloured piece from 0 to 1/2 marks the ball of Y about 0, next to a dashed interval from -1/2 to 1/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

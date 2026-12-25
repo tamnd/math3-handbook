@@ -1,0 +1,12 @@
+key: strassen1964
+type: article
+authors: [Volker Strassen]
+title: An invariance principle for the law of the iterated logarithm
+journal: Zeitschrift für Wahrscheinlichkeitstheorie und Verwandte Gebiete
+volume: 3
+number: 3
+year: 1964
+pages: 211-226
+doi: 10.1007/BF00534910
+open: false
+note: The paper that connects the law of the iterated logarithm for partial sums with that for the paths of Brownian motion.

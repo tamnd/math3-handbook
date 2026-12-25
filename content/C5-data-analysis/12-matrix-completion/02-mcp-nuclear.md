@@ -13,13 +13,16 @@ Let $A \in \mathbb{R}^{m \times n}$ have the singular values $\sigma_1 \ge \dots
 $$ \lVert A \rVert_* = \sum_{i=1}^\nu \sigma_i . $$
 :::
 
+::: lean def:mcp-nuclear
+:::
+
 It is the Schatten 1-norm of @def:cond-schatten, so it is a unitarily invariant norm, and @cor:eym-nuclear gives its best approximations of low rank. For $B$ with $\lVert B \rVert_2 \le 1$ the trace inequality @eq:cond-trace-inequality gives $|\langle B, A \rangle| \le \sum_i \sigma_i(A) \sigma_i(B) \le \lVert A \rVert_*$. If $A = U \Sigma V^{\mathsf T}$, the matrix $B = U V^{\mathsf T}$ reaches the bound. So, as in the duality of C3,
 $$ \lVert A \rVert_* = \max \{ \langle B, A \rangle : \lVert B \rVert_2 \le 1 \} , $$ {#eq:mcp-dual}
 and the nuclear norm is the dual norm (@def:cond-dual-norm) of the spectral norm. A positive semidefinite matrix has its eigenvalues as singular values, so its nuclear norm is its trace (@exr:mcp-psd-trace). This explains the second name.
 
 The next result says that on the spectral unit ball no convex function below the rank is larger than the nuclear norm. We state it without proof.
 
-::: proposition prop:mcp-fazel (Convex envelope of the rank)
+::: proposition prop:mcp-fazel (Convex envelope of the rank) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear norm and no spectral norm"}
 Let $\mathcal{B} = \{ A \in \mathbb{R}^{m \times n} : \lVert A \rVert_2 \le 1 \}$. If $g \colon \mathcal{B} \to \mathbb{R}$ is convex and $g(A) \le \operatorname{rank} A$ for all $A \in \mathcal{B}$, then $g(A) \le \lVert A \rVert_*$ for all $A \in \mathcal{B}$ [@fazel2002].
 :::
 
@@ -35,7 +38,7 @@ The unit balls of the nuclear norm (shaded), the Frobenius norm and the spectral
 
 The nuclear norm is not differentiable at a matrix of low rank, in the same way as $|x|$ at 0. Its subdifferential (@def:cvxf-subgradient) is a set.
 
-::: theorem thm:mcp-subdifferential (Subdifferential of the nuclear norm)
+::: theorem thm:mcp-subdifferential (Subdifferential of the nuclear norm) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear and spectral norms, from which the subdifferential is built"}
 Let $A \in \mathbb{R}^{m \times n}$ have rank $r$ and the compact SVD $A = U_r \Sigma_r V_r^{\mathsf T}$, with $U_r \in \mathbb{R}^{m \times r}$ and $V_r \in \mathbb{R}^{n \times r}$. Then
 $$ \partial \lVert A \rVert_* = \{ G : \lVert G \rVert_2 \le 1 , \ \langle G, A \rangle = \lVert A \rVert_* \} = \{ U_r V_r^{\mathsf T} + W : U_r^{\mathsf T} W = 0 , \ W V_r = 0 , \ \lVert W \rVert_2 \le 1 \} . $$
 :::
@@ -54,7 +57,7 @@ At $A = 0$ the subdifferential is the spectral unit ball. For $A$ of full rank $
 
 A matrix of rank at most $k$ is a product $U V^{\mathsf T}$ with $k$ columns in each factor. The nuclear norm is the least cost of such a product.
 
-::: theorem thm:mcp-variational (Variational form of the nuclear norm)
+::: theorem thm:mcp-variational (Variational form of the nuclear norm) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear norm"}
 Let $Z \in \mathbb{R}^{m \times n}$ and $k \ge \operatorname{rank} Z$. Then
 $$ \lVert Z \rVert_* = \min \Big\{ \tfrac12 \big( \lVert U \rVert_F^2 + \lVert V \rVert_F^2 \big) : U \in \mathbb{R}^{m \times k} , \ V \in \mathbb{R}^{n \times k} , \ U V^{\mathsf T} = Z \Big\} . $$ {#eq:mcp-variational}
 :::

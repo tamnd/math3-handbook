@@ -1,0 +1,11 @@
+key: talagrand1996c
+type: article
+authors: [Michel Talagrand]
+title: Transportation cost for Gaussian and other product measures
+journal: Geometric and Functional Analysis
+volume: 6
+year: 1996
+pages: 587-600
+doi: 10.1007/BF02249265
+open: false
+note: Proves the transportation cost inequality with the quadratic cost for the Gaussian measure.

@@ -10,6 +10,9 @@ A chart turns a function on a piece of a Riemann surface into a function on an o
 Let $X$ be a Riemann surface and $W \subseteq X$ an open set. A function $f \colon W \to \mathbb{C}$ is *holomorphic* if $f \circ \varphi^{-1}$ is holomorphic on $\varphi(U \cap W)$ for each chart $\varphi \colon U \to V$ of $X$. Let $P \subseteq X$ be a set without limit points in $X$. A **meromorphic function on a Riemann surface** $X$ is a holomorphic function $f$ on $X \setminus P$ such that $f \circ \varphi^{-1}$ has a pole at $\varphi(p)$ for each $p \in P$ and each chart $\varphi$ at $p$. The points of $P$ are the poles of $f$.
 :::
 
+::: lean def:rsurf-meromorphic
+:::
+
 It is enough to check the charts of one atlas. If $\psi$ is another chart, then $f \circ \psi^{-1} = (f \circ \varphi^{-1}) \circ (\varphi \circ \psi^{-1})$ near each point, and the transition map is holomorphic. For the same reason, a pole in one chart is a pole in every chart. A function $f$ is meromorphic exactly when each point has a chart in which $f$ is a [[meromorphic-function]] in the sense of N5 (@def:laur-meromorphic). A pole is a point where $|f(x)| \to \infty$ as $x \to p$, by @thm:laur-pole-order.
 
 Let $f$ be meromorphic near $p$, and let $z$ be a chart centred at $p$. Then $f$ has a Laurent series $f = \sum_{n \ge m} c_n z^n$ near $p$, with $c_m \neq 0$ unless $f$ is $0$ near $p$. The order of $f$ at $p$ is
@@ -26,6 +29,9 @@ Let $X$ be a Riemann surface, and let $f$ and $g$ be holomorphic on $X$. If $f =
 Let $A$ be the set of points $x \in X$ such that $f = g$ on a neighbourhood of $x$. It is open by its definition. Let $a$ be a limit point of $E$, and take a chart $\varphi \colon U \to D$ at $a$ onto a disc. The functions $f \circ \varphi^{-1}$ and $g \circ \varphi^{-1}$ agree on $\varphi(E \cap U)$, which has the limit point $\varphi(a)$. So they agree on $D$ by @thm:cif-identity, and $a \in A$. Let $x$ lie in the closure of $A$, and take a chart $\psi \colon U' \to D'$ at $x$ onto a disc. The set $A \cap U'$ is open and not empty, so the two functions agree on an open set of $D'$, and on all of $D'$ by @thm:cif-identity. So $x \in A$, and $A$ is closed. Since $X$ is connected and $A$ is not empty, $A = X$.
 :::
 
+::: lean prop:rsurf-identity
+:::
+
 So the zeros of a holomorphic function that is not $0$ have no limit point in $X$. The same holds for a meromorphic function, applied on $X$ minus its poles, which is connected because the poles are isolated. So if $f$ is meromorphic and not $0$, then $1/f$ is meromorphic, with poles at the zeros of $f$. The meromorphic functions on $X$ form a field, which contains the holomorphic functions.
 
 ::: theorem thm:rsurf-compact-constant (Holomorphic functions on a compact surface)
@@ -36,11 +42,14 @@ Let $X$ be a compact Riemann surface. Each holomorphic function on $X$ is consta
 Let $f$ be holomorphic on $X$. The continuous function $|f|$ has a maximum on the compact space $X$, at a point $p$. Take a chart $\varphi \colon U \to D$ at $p$ onto a disc. Then $|f \circ \varphi^{-1}|$ has a maximum at $\varphi(p)$, so $f \circ \varphi^{-1}$ is constant on $D$ by the [[maximum-modulus-principle]] (@thm:cif-maximum-modulus). So $f = f(p)$ on the open set $U$, and $f = f(p)$ on $X$ by @prop:rsurf-identity.
 :::
 
+::: lean thm:rsurf-compact-constant
+:::
+
 A meromorphic function on a compact surface $X$ has finitely many poles, since a set without limit points in a compact space is finite. By @thm:rsurf-compact-constant, a meromorphic function without poles is constant. So two meromorphic functions with the same poles and the same principal parts in some charts differ by a constant. Whether a compact surface has any nonconstant meromorphic function at all is a hard question. Part II answers it.
 
 ## The sphere and the tori
 
-::: proposition prop:rsurf-sphere-functions (Meromorphic functions on the sphere)
+::: proposition prop:rsurf-sphere-functions (Meromorphic functions on the sphere) {lean="none: Mathlib does not make the Riemann sphere a complex manifold"}
 The meromorphic functions on $\mathbb{P}^1$ are the rational functions. If $f = p/q$ with polynomials $p \ne 0$ and $q$ without common zero, then
 $$ \operatorname{ord}_\infty f = \deg q - \deg p , \qquad \sum_{x \in \mathbb{P}^1} \operatorname{ord}_x f = 0 . $$ {#eq:rsurf-sphere-orders}
 :::

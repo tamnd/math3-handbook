@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G5-algebraic-topology/11-poincare-duality/solutions.md
-source_hash: "67101452"
+source_hash: "dca1a1f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,7 +130,7 @@ Vậy ở các bậc $k \ne n$ cả hai nhóm đều bằng $0$, và ở bậc $
 :::
 
 ::: solution exr:pdual-cp2-sum
-Đặt $M' = M \setminus B$ và $N' = N \setminus B'$, với các hình cầu mở nhỏ, sao cho $M \# N = M' \cup N'$ với $M' \cap N'$ là một vành cổ $S^3 \times (-1, 1)$ của mặt cầu dán $S$. Dãy Mayer-Vietoris, với $H^1(S^3) = H^2(S^3) = 0$, cho $H^2(M \# N) \cong H^2(M') \oplus H^2(N')$. Cùng lập luận cho $M = M' \cup \bar{B}$ cho $H^2(M) \cong H^2(M')$, và tương tự với $N$. Phép co $c \colon M \# N \to M \vee N$ co $S$ về một điểm cảm sinh các đẳng cấu này. Nó bảo toàn tích cup, và theo @prop:cup-wedge, tích của các lớp từ $M$ và từ $N$ triệt tiêu. Hợp của $c$ với phép co $M \vee N \to M$ là một phép đồng phôi gần mỗi điểm của $M'$, nên nó gửi $[M \# N]$ tới $[M]$ theo @thm:pdual-top-homology. Do đó $Q_{M \# N} = Q_M \oplus Q_N$.
+Đặt $M' = M \setminus B$ và $N' = N \setminus B'$, với các hình cầu mở nhỏ, sao cho $M \# N = M' \cup N'$ với $M' \cap N'$ là một vành cổ $S^3 \times (-1, 1)$ của mặt cầu dán $S$. Dãy Mayer-Vietoris, với $H^1(S^3) = H^2(S^3) = 0$, cho $H^2(M \# N) \cong H^2(M') \oplus H^2(N')$. Cùng lập luận cho $M = M' \cup \bar{B}$ cho $H^2(M) \cong H^2(M')$, và tương tự với $N$. Phép co $c \colon M \# N \to M \vee N$ co $S$ về một điểm cảm sinh các đẳng cấu này. Nó bảo toàn tích cup, và theo @prop:cup-wedge, tích của các lớp từ $M$ và từ $N$ triệt tiêu. Hợp của $c$ với phép co $M \vee N \to M$ là một phép đồng phôi gần mỗi điểm trong của $M'$, nên nó gửi $[M \# N]$ tới $[M]$ theo @thm:pdual-top-homology. Do đó $Q_{M \# N} = Q_M \oplus Q_N$.
 
 Theo @thm:cup-kunneth, $H^2(S^2 \times S^2)$ có cơ sở $a = \mathrm{pr}_1^* u$, $b = \mathrm{pr}_2^* u$, với $a^2 = b^2 = 0$ và $a b$ là một phần tử sinh của $H^4$. Vậy ma trận là $\left( \begin{smallmatrix} 0 & 1 \\ 1 & 0 \end{smallmatrix} \right)$, có ký số $0$. Dạng của $\mathbb{C}P^2 \# \mathbb{C}P^2$ là $\left( \begin{smallmatrix} 1 & 0 \\ 0 & 1 \end{smallmatrix} \right)$, có ký số $2$. Một tương đương đồng luân $h$ gửi $[X]$ tới $\pm [Y]$ và cho $Q_Y(a, b) = \pm Q_X(h^* a, h^* b)$ theo @prop:pdual-cap-cup. Vậy nó bảo toàn giá trị tuyệt đối của ký số, và hai không gian khác nhau.
 
@@ -152,7 +152,7 @@ Với một đơn hình $k$ chiều $s$, ô đối ngẫu $s^\vee$ có số chi�
 :::
 
 ::: solution exr:pdual-lefschetz1926
-Đường cong $c_1$ là $t \mapsto t (p, q)$ với $t \in [0, 1)$, và $c_2$ là $u \mapsto u (r, s)$. Chúng cắt nhau tại nơi $t (p, q) - u (r, s) \in \mathbb{Z}^2$, tức là nơi $A (t, u) \in \mathbb{Z}^2$ với ma trận $A$ có các cột $(p, q)$ và $(- r, - s)$. Tập $A^{-1} \mathbb{Z}^2$ là một lưới chứa $\mathbb{Z}^2$ với chỉ số $|\det A| = |p s - q r|$. Các điểm của nó trong $[0, 1)^2$ biểu diễn các lớp kề, nên có $|p s - q r|$ giao điểm. Tại mỗi giao điểm, các vectơ tiếp xúc là $(p, q)$ và $(r, s)$, nên mọi giao điểm đều có dấu của $p s - q r$.
+Đường cong $c_1$ là $t \mapsto t (p, q)$ với $t \in [0, 1)$, và $c_2$ là $u \mapsto u (r, s)$. Chúng cắt nhau tại nơi $t (p, q) - u (r, s) \in \mathbb{Z}^2$, tức là nơi $A (t, u) \in \mathbb{Z}^2$ với ma trận $A$ có các cột $(p, q)$ và $(- r, - s)$. Tập $A^{-1} \mathbb{Z}^2$ là một dàn chứa $\mathbb{Z}^2$ với chỉ số $|\det A| = |p s - q r|$. Các điểm của nó trong $[0, 1)^2$ biểu diễn các lớp kề, nên có $|p s - q r|$ giao điểm. Tại mỗi giao điểm, các vectơ tiếp xúc là $(p, q)$ và $(r, s)$, nên mọi giao điểm đều có dấu của $p s - q r$.
 
 Trong đồng điều, $[c_1] = p [a] + q [b]$ và $[c_2] = r [a] + s [b]$. Vì $\alpha \frown [T] = [b]$ và $\beta \frown [T] = - [a]$, các lớp là $a_1 = q \alpha - p \beta$ và $a_2 = s \alpha - r \beta$. Theo phần 2 của @prop:pdual-cap-cup,
 $$ Q_T(a_1, a_2) = \langle a_2, a_1 \frown [T] \rangle = (s \alpha - r \beta)(p a + q b) = p s - q r . $$

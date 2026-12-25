@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/G5-algebraic-topology/00-front/01-g5-how-to-use.md
-source_hash: "7222ad27"
+source_hash: "4e62fbf5"
 translator: agent
 reviewed_by: ""
 ---

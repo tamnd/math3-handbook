@@ -1,7 +1,7 @@
 ---
 title: "Quy tắc rẽ nhánh và quy tắc Young"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/05-ytab-rules.md
-source_hash: "7d3cbdfc"
+source_hash: "822b8a40"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cơ sở chuẩn cho ta biết $S^\lambda$ hành xử ra sao dưới nhóm con $
 
 Một ô của $\lambda$ là một góc nếu nó là ô cuối cùng của hàng và của cột chứa nó. Cho $r_1 < r_2 < \dots < r_m$ là các hàng chứa góc, và cho $\lambda^i$ là $\lambda$ sau khi bỏ góc ở hàng $r_i$. Trong một bảng chuẩn, $n$ là số lớn nhất, nên nó nằm ở một góc. Bỏ nó đi cho ta một bảng chuẩn có hình dạng $\lambda^i$ nào đó, và mỗi bảng chuẩn có hình dạng $\lambda^i$ xuất hiện đúng một lần theo cách này.
 
-::: theorem thm:ytab-branching (Quy tắc rẽ nhánh)
+::: theorem thm:ytab-branching (Quy tắc rẽ nhánh) {lean="none: chứng minh cần lý thuyết các module Specht, mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Cho $\lambda$ là một phân hoạch của $n \ge 2$, với $\lambda^1, \dots, \lambda^m$ như trên. Khi đó
 $$ \operatorname{Res}^{S_n}_{S_{n - 1}} S^\lambda \cong S^{\lambda^1} \oplus \dots \oplus S^{\lambda^m}, \qquad \operatorname{Res}^{S_n}_{S_{n - 1}}\chi^\lambda = \sum_{i = 1}^m \chi^{\lambda^i} . $$
 :::
@@ -36,7 +36,7 @@ Bây giờ $V^{(m)} = S^\lambda$ bất biến dưới $S_{n - 1}$. Nếu $V^{(i)
 Dàn Young từ tầng $0$ đến tầng $5$. Một cạnh nối $\mu$ với $\lambda$ khi $\mu$ là $\lambda$ bỏ đi một ô. Theo quy tắc rẽ nhánh, các thành phần của thu hẹp của $\chi^\lambda$ về $S_{n - 1}$ là các biểu đồ ở tầng ngay dưới được nối với $\lambda$. Các cạnh đậm bên dưới $(3, 2)$ cho thấy thu hẹp của $\chi^{(3, 2)}$ về $S_4$ là $\chi^{(3, 1)} + \chi^{(2, 2)}$.
 :::
 
-::: proposition prop:ytab-sum-squares (Tổng các bình phương)
+::: proposition prop:ytab-sum-squares (Tổng các bình phương) {lean="none: chứng minh cần số chiều của các module Specht hoặc tương ứng Robinson-Schensted, mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Với mỗi $n \ge 1$,
 $$ \sum_{\lambda \vdash n} (f^\lambda)^2 = n! . $$
 :::
@@ -55,13 +55,16 @@ Cho $\mu = (\mu_1, \dots, \mu_l)$ là một phân hoạch của $n$. Một cách
 Cho $\lambda$ và $\mu$ là các phân hoạch của $n$. Ta gọi **số Kostka** $K_{\lambda\mu}$ là số các cách điền $\lambda$ với nội dung $\mu$ sao cho các hàng tăng không ngặt từ trái sang phải và các cột tăng ngặt từ trên xuống dưới.
 :::
 
+::: lean def:ytab-kostka
+:::
+
 Một cách điền với nội dung $(1^n)$ là một cách điền bằng $1, \dots, n$, nên $K_{\lambda(1^n)} = f^\lambda$. Với $\lambda = (3, 1)$ và $\mu = (2, 1, 1)$, hai số $1$ lấp hai ô đầu của hàng trên cùng, và các cách điền là $112|3$ và $113|2$. Vậy $K_{(3, 1)(2, 1, 1)} = 2$.
 
 Trong một cách điền như vậy, các phần tử của cột $c$ tăng ngặt, nên phần tử ở hàng $r$ ít nhất bằng $r$. Vậy các phần tử $\le k$ nằm trong $k$ hàng đầu, và $\mu_1 + \dots + \mu_k \le \lambda_1 + \dots + \lambda_k$. Do đó $K_{\lambda\mu} \ne 0$ kéo theo $\lambda \trianglerighteq \mu$. Nếu $\lambda = \mu$ thì các phần tử $\le k$ lấp đầy $k$ hàng đầu với mọi $k$, nên hàng $i$ chỉ chứa $i$, và $K_{\lambda\lambda} = 1$. Ma trận các số Kostka là tam giác đơn vị theo thứ tự trội.
 
 ## Quy tắc Young
 
-::: theorem thm:ytab-young-rule (Quy tắc Young)
+::: theorem thm:ytab-young-rule (Quy tắc Young) {lean="none: chứng minh cần lý thuyết các module Specht, mà Mathlib chưa có, và được để lại cho một lượt sau"}
 Với mỗi phân hoạch $\mu$ của $n$,
 $$ \xi^\mu = \sum_{\lambda \vdash n} K_{\lambda\mu}\,\chi^\lambda . $$ {#eq:ytab-young-rule}
 :::

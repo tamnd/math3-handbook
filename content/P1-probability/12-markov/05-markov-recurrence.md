@@ -14,6 +14,9 @@ with $T_i = \infty$ if the chain never comes back. Note $n \ge 1$: the time 0 do
 A state $i$ is **recurrent** if $f_i = 1$, so that the chain started at $i$ comes back to $i$ with probability 1. It is **transient** if $f_i < 1$.
 :::
 
+::: lean def:recurrent-state
+:::
+
 A recurrent state is visited again and again. A transient state is visited only finitely often.
 
 ::: proposition prop:markov-returns-geometric (The number of returns)
@@ -51,6 +54,9 @@ If $f_i = 1$, suppose that the series converges, with the sum $U$. Fix $M$, and 
 For the exact sum in the transient case, let $N \to \infty$ in @eq:markov-renewal-sum. The right side tends to $f_i U$: it is at most $f_i U$, and at least $\sum_{m \le M} g_m U_{N - M}$ for each fixed $M$. So $U - 1 = f_i U$.
 :::
 
+::: lean thm:recurrence-criterion
+:::
+
 By linearity of expectation (@thm:linearity-expectation), $U_N$ is the mean number of visits to $i$ at the times $0, 1, \dots, N$. So the criterion says: $i$ is recurrent when the mean number of visits is infinite.
 
 Recurrence is shared inside a class, like the period.
@@ -67,6 +73,9 @@ Let $C$ be a class that is not closed: there are $i \in C$ and $j \notin C$ with
 Let $C$ be a finite closed class and $i \in C$. The chain from $i$ stays in $C$, so $\sum_{j \in C} P^n(i, j) = 1$ for each $n$, and $\sum_{j \in C} \sum_n P^n(i, j) = \infty$. A finite sum of series is infinite only if one series is infinite, so $\sum_n P^n(i, j) = \infty$ for some $j \in C$. Take $a$ with $P^a(j, i) > 0$, which exists because $C$ is a class. By @eq:markov-ck-lower, $P^{a+n}(j, j) \ge P^a(j, i) P^n(i, j)$, and adding over $n$ shows $\sum_m P^m(j, j) = \infty$. So $j$ is recurrent, and $i$ is recurrent by the first part.
 :::
 
+::: lean prop:markov-recurrence-class
+:::
+
 In the chain of @ex:markov-classes, the states 1 and 2 are transient, and the states 3, 4 and 5 are recurrent. In the gambler's ruin, the states $1, \dots, N - 1$ are transient. A transient state of a finite chain is left for good: the chain spends only finitely many steps in the transient states, and then it is in a closed class.
 
 ## Pólya's theorem
@@ -75,6 +84,9 @@ In 1921 Pólya asked whether the simple random walk on the lattice $\mathbb{Z}^d
 
 ::: theorem thm:polya-recurrence (Pólya's theorem)
 The simple random walk on $\mathbb{Z}^d$ is recurrent for $d = 1$ and $d = 2$, and transient for $d = 3$.
+:::
+
+::: lean thm:polya-recurrence
 :::
 
 The walk is irreducible, so by @prop:markov-recurrence-class it is enough to study the state 0. The walk has period 2, so $P^n(0, 0) = 0$ for odd $n$. We need the sizes of $P^{2n}(0, 0)$.
@@ -86,6 +98,9 @@ $$ \frac{1}{2 \sqrt n} \le a_n \le \frac{1}{\sqrt{2n + 1}} . $$
 
 ::: proof
 We leave the proof to @exr:markov-central-binomial.
+:::
+
+::: lean lem:markov-central-binomial
 :::
 
 Stirling's formula (@thm:stirling) gives the exact size: $a_n \sim \frac{1}{\sqrt{\pi n}}$. The bounds of the lemma are enough for the proof.
@@ -118,6 +133,9 @@ A recurrent state comes back, but the mean time of the return can be infinite.
 
 ::: definition def:positive-recurrent (Positive and null recurrence)
 A recurrent state $i$ is **positive recurrent** if $\mathbb{E}_i[T_i] < \infty$, and [null recurrent]{.idx} if $\mathbb{E}_i[T_i] = \infty$.
+:::
+
+::: lean def:positive-recurrent
 :::
 
 ::: example ex:markov-walk-null (The walk on the line is null recurrent)

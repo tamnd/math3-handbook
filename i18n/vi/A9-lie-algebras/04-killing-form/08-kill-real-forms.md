@@ -1,7 +1,7 @@
 ---
 title: "Các dạng thực"
 source: content/A9-lie-algebras/04-killing-form/08-kill-real-forms.md
-source_hash: "cb303bab"
+source_hash: "040dc89d"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \operatorname{tr}(\operatorname{ad} \varphi(x) \operatorname{ad} \varphi(y)) 
 Cho $k = \mathbb{R}$. Một không gian con $U$ của $L$ mà trên đó $\kappa_L(x, x) > 0$ với $x \neq 0$ đi đến một không gian con $\varphi(U)$ có cùng tính chất, và đi ngược lại bằng $\varphi^{-1}$. Điều tương tự đúng với $< 0$. Theo định luật Sylvester (@thm:form-sylvester) ký số là cặp các số chiều lớn nhất của những không gian con như vậy.
 :::
 
+::: lean prop:kill-iso
+:::
+
 Ta viết ký số thành cặp (số bình phương dương, số bình phương âm), như trong A2 (@def:form-signature). Với $\mathfrak{sl}_2(\mathbb{R})$, các vectơ $h$, $e + f$ và $e - f$ trực giao đối với $\kappa$, với các giá trị $8$, $8$ và $-8$. Với $\mathfrak{so}_3$ ta có $\kappa(u, u) = -2|u|^2$. Vậy các ký số là $(2, 1)$ và $(0, 3)$ (@fig:kill-signature).
 
 ::: figure fig:kill-signature {fig=a9-kill-signature width=0.95}
@@ -28,7 +31,7 @@ Các mặt $\kappa(x, x) = -1$. Trái (a): trong $\mathfrak{so}_3$ với các t�
 
 [[complexification|Phức hóa]] của một đại số Lie thực $L$ là không gian vectơ phức $L_{\mathbb{C}}$ của A2 (@def:tp-complexification), với mở rộng song tuyến tính phức của móc.
 
-::: corollary cor:kill-real-forms (Hai đại số thực với cùng một phức hóa)
+::: corollary cor:kill-real-forms (Hai đại số thực với cùng một phức hóa) {lean="none: needs real forms and complexification of Lie algebras, which Mathlib does not have"}
 Các đại số Lie thực $\mathfrak{sl}_2(\mathbb{R})$ và $\mathfrak{so}_3$ không đẳng cấu, nhưng các phức hóa của chúng đều đẳng cấu với $\mathfrak{sl}_2(\mathbb{C})$.
 :::
 

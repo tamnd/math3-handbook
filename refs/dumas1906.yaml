@@ -1,0 +1,11 @@
+key: dumas1906
+type: article
+authors: [Gustave Dumas]
+title: Sur quelques cas d'irréductibilité des polynômes à coefficients rationnels
+journal: Journal de Mathématiques Pures et Appliquées
+series: 6e série
+volume: 2
+year: 1906
+pages: 191-258
+open: true
+note: In French. Uses the Newton polygon of a polynomial for a prime number to prove irreducibility. Listed in zbMATH as JFM 37.0096.01.

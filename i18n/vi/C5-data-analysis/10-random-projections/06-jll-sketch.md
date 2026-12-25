@@ -1,7 +1,7 @@
 ---
 title: "Phác thảo rồi giải"
 source: content/C5-data-analysis/10-random-projections/06-jll-sketch.md
-source_hash: "63bdad84"
+source_hash: "f5a3aee0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \lVert S(Xb - y) \rVert = \lVert (SX) b - Sy \rVert , $$
 một bài toán bình phương tối thiểu có $m$ hàng. Ma trận $SX$ và vectơ $Sy$ là bản phác thảo của bài toán.
 :::
 
+::: lean def:jll-sketch
+:::
+
 ::: theorem thm:jll-sketch (Sarlós)
 Cho $S$ là một $\varepsilon$-phép nhúng không gian con cho không gian cột của $[X \ y]$. Khi đó $SX$ có hạng $p$, nên $\tilde b$ duy nhất, và
 $$ \lVert X \tilde b - y \rVert^2 \le \frac{1 + \varepsilon}{1 - \varepsilon} \, \lVert X \hat b - y \rVert^2 . $$ {#eq:jll-sketch}
@@ -25,6 +28,9 @@ $$ \lVert X \tilde b - y \rVert^2 \le \frac{1 + \varepsilon}{1 - \varepsilon} \,
 Cho $V$ là không gian cột của $[X \ y]$. Với mỗi $b$, phần dư $Xb - y = [X \ y] \begin{bmatrix} b \\ -1 \end{bmatrix}$ nằm trong $V$, và $Xc$ cũng vậy với mỗi $c$. Nếu $SXc = 0$, thì $(1 - \varepsilon) \lVert Xc \rVert^2 \le \lVert SXc \rVert^2 = 0$ theo @eq:jll-embedding, nên $Xc = 0$ và $c = 0$, vì $X$ có hạng $p$. Vậy $SX$ có hạng $p$. Bây giờ
 $$ (1 - \varepsilon) \lVert X \tilde b - y \rVert^2 \le \lVert S(X \tilde b - y) \rVert^2 \le \lVert S(X \hat b - y) \rVert^2 \le (1 + \varepsilon) \lVert X \hat b - y \rVert^2 . $$
 Bước đầu và bước cuối là @eq:jll-embedding, và bước giữa đúng vì $\tilde b$ cực tiểu hóa phần dư sau khi phác thảo.
+:::
+
+::: lean thm:jll-sketch
 :::
 
 T. Sarlós đã chứng minh các cận loại này [@sarlos2006]. Theo @thm:jll-subspace với $d = p + 1$, một bản phác thảo Gauss với
@@ -45,7 +51,7 @@ Hàm `SketchRatios` của `examples/C5/sketch/ls.go` rút một ma trận dấu,
 Bài toán thứ nhất là mô phỏng, với $n = 5000$ hàng và $p = 10$ cột gồm các số độc lập theo phân phối chuẩn tắc. Biến đáp ứng của mỗi hàng là tổng các phần tử của hàng đó cộng với một nhiễu chuẩn tắc (hạt giống 13). Bài toán thứ hai là dữ liệu rượu vang của @sec:jll-subspace, với $[\mathbf{1} \ X]$ có $p = 12$ cột và phần dư nhỏ nhất $\lVert X \hat b - y \rVert = 25.815$. @fig:jll-sketch cho thấy 20 bản phác thảo dấu của mỗi bài toán.
 
 ::: figure fig:jll-sketch {fig=c5-jll-sketch width=1}
-Bình phương tối thiểu sau khi phác thảo bằng các ma trận dấu. Mỗi chấm là tỉ số $\lVert X \tilde b - y \rVert / \lVert X \hat b - y \rVert$ của một trong 20 bản phác thảo, với $m$ trên thang logarit. Đường liền nối các giá trị giữa, tức là tỉ số thứ 11 trong 20 tỉ số. Trái: bài toán mô phỏng (các bản phác thảo với hạt giống 14). Phải: dữ liệu rượu vang (các bản phác thảo với hạt giống 16).
+Bình phương tối thiểu sau khi phác thảo bằng các ma trận dấu. Mỗi chấm là tỉ số $\lVert X \tilde b - y \rVert / \lVert X \hat b - y \rVert$ của một trong 20 bản phác thảo, với $m$ trên thang lôgarit. Đường liền nối các giá trị giữa, tức là tỉ số thứ 11 trong 20 tỉ số. Trái: bài toán mô phỏng (các bản phác thảo với hạt giống 14). Phải: dữ liệu rượu vang (các bản phác thảo với hạt giống 16).
 :::
 
 Tại $m = 100$ tỉ số giữa là 1.052 với bài toán mô phỏng và 1.059 với dữ liệu rượu vang, và cả 20 tỉ số mô phỏng đều không quá 1.088. Các tỉ số gần 1 hơn nhiều so với điều định lý hứa, vì định lý đòi bản phác thảo giữ mọi vectơ của $V$.

@@ -12,6 +12,9 @@ $$ \mathbb{H}^n = \{ (x^1, \dots, x^n) \in \mathbb{R}^n : x^n \ge 0 \} , $$
 with the subspace topology. Its interior in $\mathbb{R}^n$ is the set $x^n > 0$, and its boundary is the hyperplane $x^n = 0$, which we write $\partial \mathbb{H}^n$ and identify with $\mathbb{R}^{n-1}$.
 :::
 
+::: lean def:smf-half-space
+:::
+
 The open sets of $\mathbb{H}^n$ are the sets $O \cap \mathbb{H}^n$ with $O$ open in $\mathbb{R}^n$. Such a set may contain points of $\partial \mathbb{H}^n$, like the half-disc $\{ \lVert \mathbf{x} \rVert < 1, x^n \ge 0 \}$. A map on it needs a meaning of smoothness at those points, where no small ball fits in the domain.
 
 A map $F$ from a set $A \subseteq \mathbb{R}^n$ to $\mathbb{R}^k$ is smooth when each point of $A$ has an open neighbourhood $O$ in $\mathbb{R}^n$ and a smooth map $\tilde F \colon O \to \mathbb{R}^k$ that agrees with $F$ on $O \cap A$. For an open set $A$ of $\mathbb{R}^n$ this is the usual meaning. For a map on an open set of $\mathbb{H}^n$, the partial derivatives of $\tilde F$ at a point of $\partial \mathbb{H}^n$ are limits of difference quotients of $F$ from inside $\mathbb{H}^n$. So they do not depend on the extension.
@@ -22,17 +25,23 @@ A map $F$ from a set $A \subseteq \mathbb{R}^n$ to $\mathbb{R}^k$ is smooth when
 A topological **manifold with boundary** of dimension $n$ is a Hausdorff, second countable space $M$ that looks locally like $\mathbb{H}^n$. That is, each point of $M$ has an open neighbourhood $U$ with a homeomorphism $\varphi$ of $U$ onto an open set of $\mathbb{H}^n$. Such a pair $(U, \varphi)$ is a chart of $M$. A smooth atlas of $M$ is a family of charts that cover $M$, with smooth transition maps in the sense above. A smooth manifold with boundary is such a space with a maximal smooth atlas.
 :::
 
+::: lean def:smf-manifold-with-boundary
+:::
+
 Each point of an $n$-manifold has a chart onto an open ball of $\mathbb{R}^n$, and a translation moves the ball into the open set $x^n > 0$ of $\mathbb{H}^n$. So each manifold is a manifold with boundary. The results of @sec:smf-atlases hold with the same proofs: each smooth atlas lies in exactly one maximal atlas.
 
 ::: definition def:smf-boundary (Boundary and interior)
 Let $M$ be a manifold with boundary. A point $p \in M$ is an interior point if some chart at $p$ maps it into the interior $x^n > 0$ of $\mathbb{H}^n$, and a boundary point if some chart maps it into $\partial \mathbb{H}^n$. The **boundary of a manifold** $M$ is the set $\partial M$ of its boundary points. The **interior of a manifold** $M$ is the set $\operatorname{Int} M$ of its interior points.
 :::
 
+::: lean def:smf-boundary
+:::
+
 These words differ from the boundary and the interior of a subset in topology, which depend on a space around the subset. The open disc, as a subset of $\mathbb{R}^2$, has the circle as its topological boundary. As a manifold it has an empty boundary, since the identity is a chart into $\mathbb{R}^2$. For the closed disc $\bar D$ the two meanings give the same circle, but for a reason that needs proof: @ex:smf-closed-ball.
 
 Could a point be both an interior point and a boundary point? Then a chart would map it into $x^n > 0$ and a second chart into $\partial \mathbb{H}^n$. The transition map would be a homeomorphism from an open set of $\mathbb{R}^n$ onto a neighbourhood of a point of $\partial \mathbb{H}^n$ in $\mathbb{H}^n$. This is impossible. For smooth manifolds Chapter 2 proves it with the inverse function theorem, and for topological manifolds G5 proves it with the tools of the invariance of dimension. We use it now.
 
-::: theorem thm:smf-boundary-manifold (The boundary is a manifold)
+::: theorem thm:smf-boundary-manifold (The boundary is a manifold) {lean="none: Mathlib has the interior and the boundary of a manifold, but not the smooth structure of the boundary"}
 Let $M$ be a smooth $n$-manifold with boundary, $n \ge 2$. Then $M = \operatorname{Int} M \cup \partial M$, a disjoint union. The interior $\operatorname{Int} M$ is open in $M$, and it is a smooth $n$-manifold. The boundary $\partial M$ is closed in $M$, and it is a smooth manifold of dimension $n - 1$ without boundary, with the charts
 $$ \big( U \cap \partial M, \ \varphi|_{U \cap \partial M} \big) $$
 for the charts $(U, \varphi)$ of $M$, where we read $\varphi(U \cap \partial M) \subseteq \partial \mathbb{H}^n = \mathbb{R}^{n-1}$.

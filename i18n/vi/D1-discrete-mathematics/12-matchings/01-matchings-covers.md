@@ -1,7 +1,7 @@
 ---
 title: Cặp ghép và phủ đỉnh
 source: content/D1-discrete-mathematics/12-matchings/01-matchings-covers.md
-source_hash: "1cedafdc"
+source_hash: "0907d946"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Một **cặp ghép** trong một đồ thị $G$ là một tập $M$ các cạnh của $G$ sao cho không có hai cạnh nào của $M$ có đầu mút chung. Một đỉnh [được phủ]{.idx} bởi $M$ khi nó là một đầu mút của một cạnh của $M$, và là đỉnh [tự do]{.idx} trong trường hợp ngược lại.
 :::
 
+::: lean def:matching
+:::
+
 Một cặp ghép có số cạnh lớn nhất là một [cặp ghép lớn nhất]{.idx}, và cỡ của nó được ký hiệu là $\nu(G)$. Một cặp ghép là [tối đại]{.idx} khi không thể thêm cạnh nào của $G$ vào nó. Mỗi cặp ghép lớn nhất là tối đại, nhưng điều ngược lại không đúng: trong đường đi $(a, b, c, d)$, cặp ghép $\{bc\}$ là tối đại, còn $\{ab, cd\}$ lớn hơn.
 
 Trong @fig:matching, hai phía là $X = \{x_1, \dots, x_5\}$ và $Y = \{y_1, \dots, y_5\}$, và các lân cận là
@@ -20,6 +23,9 @@ Cặp ghép $\{x_1 y_2, x_2 y_3, x_3 y_4, x_4 y_1\}$ có 4 cạnh. Ta sẽ sớm
 
 ::: definition def:perfect-matching (Cặp ghép hoàn hảo)
 Một cặp ghép $M$ trong một đồ thị $G$ là một **cặp ghép hoàn hảo** khi nó phủ mọi đỉnh của $G$.
+:::
+
+::: lean def:perfect-matching
 :::
 
 Một cặp ghép hoàn hảo của một đồ thị có $n$ đỉnh có $n/2$ cạnh, nên $n$ phải chẵn. Trong một đồ thị hai phía với hai phía $X$ và $Y$, ta thường đòi hỏi ít hơn: một cặp ghép phủ $X$. Nó có $\lvert X \rvert$ cạnh, và nó hoàn hảo khi $\lvert X \rvert = \lvert Y \rvert$.
@@ -36,6 +42,9 @@ cặp ghép hoàn hảo: đỉnh nhỏ nhất có $2n - 1$ cách chọn bạn gh
 
 ::: definition def:vertex-cover (Phủ đỉnh)
 Một **phủ đỉnh** của một đồ thị $G$ là một tập $C$ các đỉnh của $G$ sao cho mỗi cạnh của $G$ có ít nhất một đầu mút trong $C$.
+:::
+
+::: lean def:vertex-cover
 :::
 
 Cỡ nhỏ nhất của một phủ đỉnh được ký hiệu là $\beta(G)$. Tập mọi đỉnh là một phủ đỉnh, và tập mọi đỉnh trừ một đỉnh cũng vậy. Trong @fig:matching, tập $\{x_1, x_3, y_1, y_3\}$ là một phủ đỉnh: các cạnh tại $x_1$ và $x_3$ có một đầu mút trong tập đó, và mỗi đỉnh $x_2$, $x_4$ và $x_5$ có mọi đỉnh kề nằm trong $y_1$ và $y_3$.

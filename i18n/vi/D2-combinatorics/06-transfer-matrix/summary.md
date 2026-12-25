@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D2-combinatorics/06-transfer-matrix/summary.md
-source_hash: "cc78a0fe"
+source_hash: "e0b3a1bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,4 +21,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $c_{w}(x)$ | đa thức tương quan c_w(x) của một từ w, tổng các x^i trên các độ dịch i mà tại đó w khớp với chính nó | @sec:tfm-automata |
+| $c_{w}(x)$ | đa thức tương quan $c_w(x)$ của một từ $w$, tổng các $x^i$ trên các độ dịch $i$ mà tại đó $w$ khớp với chính nó | @sec:tfm-automata |

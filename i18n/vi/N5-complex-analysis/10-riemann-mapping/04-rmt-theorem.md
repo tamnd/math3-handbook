@@ -1,7 +1,7 @@
 ---
 title: Định lý ánh xạ Riemann
 source: content/N5-complex-analysis/10-riemann-mapping/04-rmt-theorem.md
-source_hash: "c5e575cb"
+source_hash: "35b00841"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Riemann phát biểu định lý trong luận án năm 1851 của ông và chứ
 
 ## Phát biểu
 
-::: theorem thm:rmt-riemann-mapping (Định lý ánh xạ Riemann)
+::: theorem thm:rmt-riemann-mapping (Định lý ánh xạ Riemann) {lean="none: rests on prop:rmt-extremal and prop:rmt-onto"}
 Cho $U \ne \mathbb{C}$ là một miền đơn liên và cho $a \in U$. Khi đó có duy nhất một ánh xạ bảo giác $f$ từ $U$ lên $\mathbb{D}$ với $f(a) = 0$ và $f'(a) > 0$.
 :::
 
@@ -30,11 +30,14 @@ $$ e^{i\theta} = T'(0) = \frac{f_2'(a)}{f_1'(a)} > 0 , $$
 nên $e^{i\theta} = 1$ và $f_2 = T \circ f_1 = f_1$.
 :::
 
+::: lean thm:rmt-uniqueness
+:::
+
 ## Các hệ quả
 
 Định lý phân loại các miền đơn liên. Tương đương bảo giác là một quan hệ tương đương (@def:conf-equivalent, @prop:conf-inverse), và định lý xếp mọi miền đơn liên khác $\mathbb{C}$ vào lớp của $\mathbb{D}$.
 
-::: corollary cor:rmt-two-classes (Hai lớp)
+::: corollary cor:rmt-two-classes (Hai lớp) {lean="none: rests on thm:rmt-riemann-mapping"}
 Hai miền đơn liên bất kỳ khác $\mathbb{C}$ đều tương đương bảo giác. Sai khác một tương đương bảo giác, có đúng hai miền đơn liên, $\mathbb{C}$ và $\mathbb{D}$.
 :::
 

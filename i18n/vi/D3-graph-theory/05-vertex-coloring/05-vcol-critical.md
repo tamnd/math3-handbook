@@ -1,7 +1,7 @@
 ---
 title: Đồ thị tới hạn
 source: content/D3-graph-theory/05-vertex-coloring/05-vcol-critical.md
-source_hash: "7afa368c"
+source_hash: "c9d017a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,9 +35,12 @@ Mọi đồ thị $k$-tới hạn $G$ đều có $\delta(G) \ge k - 1$.
 Giả sử một đỉnh $v$ có bậc nhiều nhất $k - 2$. Đồ thị $G - v$ là một đồ thị con thực sự, nên nó có một cách tô màu đúng bằng $k - 1$ màu. Các đỉnh kề của $v$ dùng nhiều nhất $k - 2$ trong số các màu này, nên còn một màu trống cho $v$. Điều này tô $G$ bằng $k - 1$ màu, một điều không thể.
 :::
 
+::: lean thm:vcol-critical-degree
+:::
+
 Một tập đỉnh $S$ [tách]{.idx} một đồ thị liên thông $G$ nếu $G - S$ không liên thông. Một [clique tách]{.idx} là một tập tách đồng thời là một clique. Một đỉnh cắt là một clique tách cỡ 1.
 
-::: proposition prop:vcol-critical-no-cut (Không có clique tách)
+::: proposition prop:vcol-critical-no-cut (Không có clique tách) {lean="none: Mathlib has no critical graphs; to glue colorings over a clique is long"}
 Một đồ thị $k$-tới hạn không có clique tách. Đặc biệt, một đồ thị $k$-tới hạn với $k \ge 3$ là 2-liên thông.
 :::
 
@@ -51,7 +54,7 @@ Với khẳng định thứ hai, một đỉnh cắt là một clique tách cỡ
 
 Một đồ thị $k$-tới hạn cũng khó bị cắt bằng các cạnh [@dirac1952b]. Chứng minh ghép hai cách tô màu qua một lát cắt, và định lý Kőnig ghép cặp các màu của chúng.
 
-::: theorem thm:vcol-dirac-edge-connected (Định lý Dirac về độ liên thông cạnh)
+::: theorem thm:vcol-dirac-edge-connected (Định lý Dirac về độ liên thông cạnh) {lean="none: needs critical graphs and edge cuts; the proof is long"}
 Mọi đồ thị $k$-tới hạn với $k \ge 2$ đều là $(k - 1)$-liên thông cạnh.
 :::
 
@@ -71,7 +74,7 @@ Cận này là chính xác với $K_k$, đồ thị $(k - 1)$-liên thông cạn
 
 Ta phát biểu thêm hai định lý mà không chứng minh. Định lý thứ nhất nói về các đỉnh có bậc nhỏ nhất $k - 1$. Một [cây Gallai]{.idx} là một đồ thị liên thông trong đó mọi khối đều là một đồ thị đầy đủ hoặc một chu trình lẻ.
 
-::: theorem thm:vcol-gallai-low (Định lý Gallai về các đỉnh bậc thấp)
+::: theorem thm:vcol-gallai-low (Định lý Gallai về các đỉnh bậc thấp) {lean="none: needs Gallai trees and list coloring; the proof is long"}
 Cho $G$ là $k$-tới hạn với $k \ge 4$, và cho $L$ là tập các đỉnh bậc $k - 1$. Khi đó mọi thành phần liên thông của $G[L]$ đều là một cây Gallai.
 :::
 
@@ -83,7 +86,7 @@ T. Gallai chứng minh điều này năm 1963 [@gallai1963]. Các khối là cá
 Phép nối Hajós của hai bản sao của $K_4$. (a) Hai bản sao có chung đỉnh $x$, và các cạnh nét đứt $x y_1$ và $x y_2$ bị bỏ đi. (b) Cạnh mới $y_1 y_2$ hoàn tất phép nối. Kết quả là con thoi Moser, với 7 đỉnh và 11 cạnh. Nó là 4-tới hạn.
 :::
 
-::: proposition prop:vcol-hajos-join (Phép nối giữ $k$ màu)
+::: proposition prop:vcol-hajos-join (Phép nối giữ $k$ màu) {lean="none: Mathlib has no Hajós join; the proof is long"}
 Nếu $\chi(G_1) \ge k$ và $\chi(G_2) \ge k$, thì phép nối Hajós $G$ của chúng có $\chi(G) \ge k$.
 :::
 
@@ -91,7 +94,7 @@ Nếu $\chi(G_1) \ge k$ và $\chi(G_2) \ge k$, thì phép nối Hajós $G$ của
 Giả sử $G$ có một cách tô màu đúng $c$ bằng $k - 1$ màu, và cho $x$ là đỉnh được nhập. Thu hẹp của $c$ về phần đến từ $G_1$ là một cách tô màu đúng của $G_1 - x_1 y_1$. Nếu $c(x) \ne c(y_1)$, nó sẽ là một cách tô màu đúng của $G_1$ bằng $k - 1$ màu. Vậy $c(x) = c(y_1)$. Tương tự, $c(x) = c(y_2)$. Khi đó $c(y_1) = c(y_2)$, nhưng $y_1 y_2$ là một cạnh.
 :::
 
-::: theorem thm:vcol-hajos (Định lý Hajós)
+::: theorem thm:vcol-hajos (Định lý Hajós) {lean="none: Hajós's theorem is not in Mathlib; the proof is long"}
 Một đồ thị có sắc số ít nhất $k$ khi và chỉ khi nó chứa một đồ thị con dựng được từ các bản sao của $K_k$ bằng các phép nối Hajós và bằng cách nhập hai đỉnh không kề nhau thành một.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Số clique của một đồ thị ngẫu nhiên
 source: content/D4-probabilistic-method/03-second-moment/06-smm-clique.md
-source_hash: "e03416f0"
+source_hash: "b93aa2e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Gọi $k_0 = k_0(n)$ là $k$ lớn nhất với $f(k) \ge 1$. @fig:smm-clique-f 
 Số trung bình $f(k)$ các clique có kích thước $k$ trong $G(1000, 1/2)$, theo thang $\log_2$, với $k = 1, \dots, 21$. Giá trị lớn nhất đạt tại $k = 7$. Giá trị $k$ cuối cùng với $f(k) \ge 1$ là $k_0 = 15$. Đường nét đứt đánh dấu $2 \log_2 1000 = 19.93$.
 :::
 
-::: proposition prop:smm-clique-k0 (Điểm mà trung bình xuống dưới 1)
+::: proposition prop:smm-clique-k0 (Điểm mà trung bình xuống dưới 1) {lean="none: real estimates of `f(k)` near `2 log_2 n`; the proof is long"}
 1. Với $1 \le k < n$,
 $$ \frac{f(k + 1)}{f(k)} = \frac{n - k}{(k + 1) \, 2^k} . $$ {#eq:smm-clique-ratio}
 Nếu $k \ge \frac32 \log_2 n$ thì tỉ số này nhiều nhất là $n^{-1/2}$.
@@ -40,7 +40,7 @@ Theo mômen bậc nhất, $\mathbb{P}(\omega(G) \ge k) = \mathbb{P}(X_k > 0) \le
 
 ## Mômen bậc hai của số đếm clique
 
-::: lemma lem:smm-clique-variance (Phương sai của số đếm clique)
+::: lemma lem:smm-clique-variance (Phương sai của số đếm clique) {lean="none: the variance of the clique count in `G(n, 1/2)`; the proof is long"}
 Với mọi $n$ đủ lớn và mỗi $k$ với $\frac32 \log_2 n \le k \le 2 \log_2 n + 1$,
 $$ \mathbb{P}(\omega(G) < k) = \mathbb{P}(X_k = 0) \le \frac{2}{f(k)} + \frac{4 k^4}{n} . $$ {#eq:smm-clique-lemma}
 :::
@@ -65,7 +65,7 @@ Các cặp có phần giao nhỏ gần như độc lập, và chúng chỉ đón
 
 ## Hai giá trị
 
-::: theorem thm:smm-clique-two-point (Sự tập trung tại hai điểm của số clique)
+::: theorem thm:smm-clique-two-point (Sự tập trung tại hai điểm của số clique) {lean="none: rests on lem:smm-clique-variance"}
 Với mọi $n$ đủ lớn có một số nguyên $k \in \{k_0 - 1, k_0\}$ sao cho
 $$ \mathbb{P}\bigl( \omega(G(n, 1/2)) \in \{k, k + 1\} \bigr) \ge 1 - 3 n^{-1/4} - \frac{4 (2 \log_2 n + 1)^4}{n} . $$
 Nói riêng, $\omega(G(n, 1/2)) / (2 \log_2 n) \to 1$ theo xác suất.
@@ -85,7 +85,7 @@ Một biến ngẫu nhiên nhận một trong hai giá trị whp được gọi 
 
 Với hầu hết các $n$, hai giá trị thu về một. Ta gọi $n$ là tốt khi $f(k_0) \ge \ln n$ và $f(k_0 + 1) \le 1 / \ln n$.
 
-::: corollary cor:smm-clique-one-value (Một giá trị với hầu hết các $n$)
+::: corollary cor:smm-clique-one-value (Một giá trị với hầu hết các $n$) {lean="none: rests on thm:smm-clique-two-point"}
 Với mọi $n$ tốt đủ lớn,
 $$ \mathbb{P}\bigl( \omega(G(n, 1/2)) = k_0 \bigr) \ge 1 - \frac{3}{\ln n} - \frac{4 (2 \log_2 n + 1)^4}{n} . $$
 Số các $n \le N$ không tốt là $O(N \ln \ln N / \ln N)$.

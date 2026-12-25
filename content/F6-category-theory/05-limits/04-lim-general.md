@@ -10,6 +10,9 @@ Products, equalizers, pullbacks and terminal objects have one shape in common. E
 Let $\mathcal{C}$ be a category and $J$ a small category. A **diagram in a category** $\mathcal{C}$ of shape $J$ is a functor $D \colon J \to \mathcal{C}$. It is finite when $J$ has finitely many morphisms.
 :::
 
+::: lean def:lim-diagram
+:::
+
 The shape says which objects and morphisms the diagram has, and the functor $D$ draws them in $\mathcal{C}$. Here are the shapes of the earlier sections.
 
 1. The empty category: the empty diagram.
@@ -25,6 +28,9 @@ Let $D \colon J \to \mathcal{C}$ be a diagram. A **cone over a diagram** $D$ is 
 A **cocone over a diagram** $D$ is an object $S$ with morphisms $s_i \colon D(i) \to S$ such that $s_j \circ D(u) = s_i$ for each $u \colon i \to j$.
 :::
 
+::: lean def:lim-cone
+:::
+
 The cones over $D$ and their morphisms form a category, with the composition of $\mathcal{C}$. A cone over a diagram $D \colon J \to \mathcal{C}$ is a cocone over the diagram $D^{\mathrm{op}} \colon J^{\mathrm{op}} \to \mathcal{C}^{\mathrm{op}}$.
 
 A cone with apex $T$ is a natural transformation. Let $\Delta T \colon J \to \mathcal{C}$ be the constant functor, with $\Delta T(i) = T$ and $\Delta T(u) = 1_T$. A natural transformation $t \colon \Delta T \Rightarrow D$ has components $t_i \colon T \to D(i)$, and its square for $u \colon i \to j$ reads $D(u) \circ t_i = t_j \circ 1_T$. This is the condition of a cone.
@@ -33,6 +39,9 @@ A cone with apex $T$ is a natural transformation. Let $\Delta T \colon J \to \ma
 
 ::: definition def:lim-limit (Limit and colimit)
 A **limit of a diagram** $D \colon J \to \mathcal{C}$ is a cone $(L, p)$ over $D$ such that for each cone $(T, t)$ over $D$ there is exactly one morphism $u \colon T \to L$ with $p_i \circ u = t_i$ for every object $i$ of $J$. A **colimit of a diagram** $D$ is a cocone $(S, s)$ such that for each cocone $(T, t)$ there is exactly one $v \colon S \to T$ with $v \circ s_i = t_i$ for every $i$.
+:::
+
+::: lean def:lim-limit
 :::
 
 So a limit is a terminal object of the category of cones over $D$, and a colimit is an initial object of the category of cocones. We write $\lim D$ for the apex of a limit, and $\operatorname{colim} D$ for the apex of a colimit. The morphisms $p_i$ are the projections of the limit, and the $s_i$ are the inclusions of the colimit, even when they are not projections or inclusions of sets. @fig:lim-cone draws a cone, a limit and the factorization for the cospan shape.
@@ -51,6 +60,9 @@ Let $(L, p)$ and $(L', p')$ be limits of one diagram $D$. There is exactly one m
 The two limits are terminal objects of the category of cones over $D$. By @prop:lim-terminal-unique, there is exactly one morphism of cones $m \colon (L', p') \to (L, p)$, and it is an isomorphism of cones. Its inverse is a morphism of cones, so it is an isomorphism of $\mathcal{C}$. The case of colimits is the dual statement.
 :::
 
+::: lean thm:lim-unique
+:::
+
 The theorem does not say that two limits are equal, and it does not say that $L$ and $L'$ have only one isomorphism between them. It says that one isomorphism respects the projections, and only one. For a product $X \times X$ of a set $X$ with two or more elements, the swap of the two coordinates is an isomorphism of $X \times X$ that does not respect the projections.
 
 ## Limits as representations
@@ -63,6 +75,9 @@ Let $\mathcal{C}$ be a locally small category, and let $D \colon J \to \mathcal{
 
 ::: proof
 A universal element of $\operatorname{Cone}(-, D)$ is an object $L$ and an element $p \in \operatorname{Cone}(L, D)$ such that each element $t \in \operatorname{Cone}(T, D)$ is $\operatorname{Cone}(u, D)(p) = p \circ u$ for exactly one $u \colon T \to L$ (@def:yon-universal-element). This is the condition of @def:lim-limit. By @prop:yon-universal, a universal element gives the natural isomorphism $u \mapsto p \circ u$.
+:::
+
+::: lean prop:lim-representation
 :::
 
 With this proposition, @thm:lim-unique is a case of @thm:yon-unique. The proposition also says that $\operatorname{Hom}(T, \lim D)$ is the set of the cones with apex $T$. In this sense the limit is the object of all cones.
@@ -83,6 +98,9 @@ Let $D \colon J \to \mathsf{Set}$ be a diagram, with $J$ small.
 2. The maps $s_i$ form a cocone, since $(i, x) \sim (j, D(u)(x))$. Let $(T, t)$ be a cocone. The relation $t_i(x) = t_j(y)$ on pairs $(i, x)$ and $(j, y)$ is an equivalence relation, and it contains the generating pairs, since $t_j(D(u)(x)) = t_i(x)$. So $v([(i, x)]) = t_i(x)$ is well defined, with $v \circ s_i = t_i$. It is the only such map, since every class is some $s_i(x)$.
 :::
 
+::: lean prop:lim-set
+:::
+
 For a cospan this gives the fibre product of @ex:lim-pullbacks, and for a parallel pair it gives the equalizer and the coequalizer of @ex:lim-equalizers and @ex:lim-coequalizers.
 
 ## Computing limits of finite sets
@@ -96,6 +114,9 @@ The package `finlim` stores a diagram of finite sets as a functor from a finite 
 4. | | set $x_k = v$
 5. | | if each morphism $u \colon i \to j$ with $i, j \le k$ and $k \in \{i, j\}$ has $D(u)(x_i) = x_j$
 6. | | | fill the entry at $k + 1$
+:::
+
+::: lean alg:lim-finset
 :::
 
 ```go file=examples/F6/finlim/finlim.go region=limit
@@ -131,6 +152,9 @@ The search uses @prop:lim-set, so its answer still needs a check against @def:li
 1. for each cone $q$ over $D$ with the apex $\{0, \dots, t - 1\}$
 2. | count the maps $u$ from the apex to $L$ with $p_i \circ u = q_i$ for each object $i$
 3. | if the count is not $1$, report that $(L, p)$ is not a limit
+:::
+
+::: lean alg:lim-check
 :::
 
 ```go file=examples/F6/finlim/finlim.go region=check

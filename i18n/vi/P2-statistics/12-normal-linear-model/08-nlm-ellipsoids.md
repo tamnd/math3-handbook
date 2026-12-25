@@ -1,7 +1,7 @@
 ---
 title: "Các ellipsoid tin cậy"
 source: content/P2-statistics/12-normal-linear-model/08-nlm-ellipsoids.md
-source_hash: "1870c168"
+source_hash: "52276ee6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ E_\alpha = \big\{\mathbf{b} \in \mathbb{R}^p : (\hat{\boldsymbol{\beta}} - \m
 Với $q$ tổ hợp độc lập $C\boldsymbol{\beta}$, ellipsoid là $\{\mathbf{d} \in \mathbb{R}^q : (C\hat{\boldsymbol{\beta}} - \mathbf{d})^{\mathsf T}M^{-1}(C\hat{\boldsymbol{\beta}} - \mathbf{d}) \le q\,s^2F_{q, n-p, \alpha}\}$, với $M = CGC^{\mathsf T}$.
 :::
 
+::: lean def:nlm-confidence-ellipsoid
+:::
+
 ::: proposition prop:nlm-ellipsoid (Ellipsoid có độ phủ đúng)
 Trong mô hình tuyến tính chuẩn, $\mathbb{P}(\boldsymbol{\beta} \in E_\alpha) = 1 - \alpha$ với mọi $\boldsymbol{\beta}$ và $\sigma^2$. Điều tương tự đúng với ellipsoid của $C\boldsymbol{\beta}$.
 :::
@@ -26,6 +29,9 @@ Trong mô hình tuyến tính chuẩn, $\mathbb{P}(\boldsymbol{\beta} \in E_\alp
 Theo @thm:ols-normal-inference, $\hat{\boldsymbol{\beta}} - \boldsymbol{\beta} \sim \mathcal{N}_p(\mathbf{0}, \sigma^2G)$. Vậy $\frac{1}{\sigma^2}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})^{\mathsf T}G^{-1}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta}) = \lVert\sigma^{-1}G^{-1/2}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})\rVert^2 \sim \chi^2(p)$, vì vectơ bên trong là chuẩn tắc. Nó là một hàm của $\hat{\boldsymbol{\beta}}$, nên nó độc lập với $\frac{\operatorname{RSS}}{\sigma^2} \sim \chi^2(n - p)$. Do đó tỉ số
 $$ \frac{(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})^{\mathsf T}X^{\mathsf T}X(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})/p}{s^2} $$
 có phân phối $F(p, n - p)$, và $\boldsymbol{\beta} \in E_\alpha$ đúng khi tỉ số này không vượt quá $F_{p, n-p, \alpha}$. Với $C\boldsymbol{\beta}$, hãy dùng $C\hat{\boldsymbol{\beta}} - C\boldsymbol{\beta} \sim \mathcal{N}_q(\mathbf{0}, \sigma^2M)$ theo cùng cách.
+:::
+
+::: lean prop:nlm-ellipsoid
 :::
 
 Ellipsoid là tập các giá trị $\mathbf{b}$ mà kiểm định $F$ của $H_0 : \boldsymbol{\beta} = \mathbf{b}$ không bác bỏ, như trong tính đối ngẫu giữa kiểm định và tập tin cậy (@thm:hyt-duality). Theo @eq:nlm-split, nó cũng là tập các $\mathbf{b}$ với $\lVert\mathbf{y} - X\mathbf{b}\rVert^2 \le \operatorname{RSS}(1 + \frac{p}{n - p}F_{p, n-p, \alpha})$: các vectơ hệ số có phép khớp không tệ hơn nhiều so với phép khớp tốt nhất.
@@ -48,6 +54,9 @@ Khoảng $\{\mathbf{a}^{\mathsf T}\mathbf{b} : \mathbf{b} \in E_\alpha\}$ là b�
 Đặt $k = p\,s^2F_{p, n-p, \alpha}$ và $\mathbf{u} = \mathbf{b} - \hat{\boldsymbol{\beta}}$. Trên $\mathbb{R}^p$, $\langle\mathbf{v}, \mathbf{w}\rangle = \mathbf{v}^{\mathsf T}G^{-1}\mathbf{w}$ là một tích trong, vì $G^{-1} = X^{\mathsf T}X$ xác định dương. Với tích trong này, $\mathbf{a}^{\mathsf T}\mathbf{u} = \langle G\mathbf{a}, \mathbf{u}\rangle$ và $\langle G\mathbf{a}, G\mathbf{a}\rangle = \mathbf{a}^{\mathsf T}G\mathbf{a}$. Theo bất đẳng thức Cauchy-Schwarz (@thm:cauchy-schwarz),
 $$ |\mathbf{a}^{\mathsf T}\mathbf{u}| \le \sqrt{\mathbf{a}^{\mathsf T}G\mathbf{a}}\,\sqrt{\mathbf{u}^{\mathsf T}G^{-1}\mathbf{u}} , $$
 với đẳng thức khi $\mathbf{u}$ là một bội của $G\mathbf{a}$. Vậy giá trị lớn nhất của $\mathbf{a}^{\mathsf T}\mathbf{u}$ trên $\mathbf{u}^{\mathsf T}G^{-1}\mathbf{u} \le k$ là $\sqrt{k\,\mathbf{a}^{\mathsf T}G\mathbf{a}}$, điều này chứng minh khẳng định về bóng. Nếu $\boldsymbol{\beta} \in E_\alpha$, thì $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ nằm trong mọi bóng, nên @eq:nlm-scheffe đúng với mọi $\mathbf{a}$. Ngược lại, nếu @eq:nlm-scheffe đúng với mọi $\mathbf{a}$, lấy $\mathbf{a} = G^{-1}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})$: khi đó $\mathbf{a}^{\mathsf T}G\mathbf{a} = Q$ và $|\mathbf{a}^{\mathsf T}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})| = Q$, trong đó $Q = (\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})^{\mathsf T}G^{-1}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})$, nên $Q \le \sqrt{kQ}$ và $Q \le k$. Hai biến cố bằng nhau, và biến cố thứ nhất có xác suất $1 - \alpha$ theo @prop:nlm-ellipsoid.
+:::
+
+::: lean prop:nlm-scheffe-shadows
 :::
 
 Các khoảng đúng với mọi $\mathbf{a}$, kể cả những $\mathbf{a}$ được chọn sau khi xem dữ liệu. Cái giá phải trả là hệ số nhân $\sqrt{p\,F_{p, n-p, \alpha}}$ thay cho $t_{n-p, \alpha/2}$. Nếu các tổ hợp cần quan tâm nằm trong một không gian con có số chiều $d$, chẳng hạn không gian $k - 1$ chiều của các [[contrast|tương phản]] của $k$ trung bình nhóm, cùng chứng minh đó cho hệ số nhân $\sqrt{d\,F_{d, n-p, \alpha}}$. Henry Scheffé công bố phương pháp này cho mọi tương phản trong phân tích phương sai vào năm 1953 [@scheffe1953], và Chương 11 dùng nó dưới tên [[scheffe-method|phương pháp Scheffé]] (@thm:anova-scheffe).
@@ -84,6 +93,9 @@ $$ \beta_0 + \beta_1x \in \hat\beta_0 + \hat\beta_1x \pm \sqrt{2F_{2, n-2, \alph
 
 ::: proof
 Lấy $\mathbf{a} = (1, x)$ trong @prop:nlm-scheffe-shadows với $p = 2$. Khi đó $\mathbf{a}^{\mathsf T}G\mathbf{a} = q(x)$ theo @prop:ols-mean-response. Biến cố của @prop:nlm-scheffe-shadows có xác suất $1 - \alpha$, và nó kéo theo biến cố của dải.
+:::
+
+::: lean prop:nlm-working-hotelling
 :::
 
 Tập mọi đường thẳng nằm trong dải chính là tập mọi đường thẳng có $(\beta_0, \beta_1)$ trong elip, như @fig:nlm-working-hotelling cho thấy với lò xo. **Dải Working-Hotelling** được Holbrook Working và Harold Hotelling đưa ra vào năm 1929 [@working1929].

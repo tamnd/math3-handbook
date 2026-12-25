@@ -1,7 +1,7 @@
 ---
 title: Vật đầu từ tập đầu yếu
 source: content/F6-category-theory/07-adjoint-functor-theorems/02-aft-initial.md
-source_hash: "45eecba9"
+source_hash: "550805a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một vật đầu là một giới hạn của toàn bộ phạm trù. Mục n�
 
 ::: definition def:aft-weakly-initial (Tập đầu yếu)
 Cho $\mathcal{C}$ là một phạm trù. Một tập $W$ các vật của $\mathcal{C}$ là một **tập đầu yếu** khi mỗi vật $X$ của $\mathcal{C}$ có ít nhất một cấu xạ $w \to X$ từ một $w \in W$ nào đó.
+:::
+
+::: lean def:aft-weakly-initial
 :::
 
 Một vật đầu $I$ cho tập đầu yếu $\{I\}$. Điểm khác biệt là các cấu xạ từ $W$ không nhất thiết duy nhất. Sau đây là ba ví dụ.
@@ -46,6 +49,9 @@ $$ h = h \circ m \circ r \circ e = k \circ m \circ r \circ e = k , $$
 vì $h \circ m = k \circ m$. Vậy mỗi vật nhận đúng một cấu xạ từ $E$, và $E$ là vật đầu.
 :::
 
+::: lean thm:aft-initial
+:::
+
 Trong ví dụ thứ ba, tích của tập đầu yếu là $(P, p)$ với $P = \mathbb{Z}/1 \times \mathbb{Z}/2 \times \mathbb{Z}/3 \times \mathbb{Z}/6$ và $p = (0, 1, 1, 1)$, sai khác một đẳng cấu, đây chính là cặp $(\mathbb{Z}/2 \times \mathbb{Z}/3 \times \mathbb{Z}/6, (1, 1, 1))$ trong hình. Một tự đồng cấu của $(P, p)$ cố định $p$, nên nó cố định mỗi bội của $p$. Chương trình đứng sau @fig:aft-weakly-initial tìm ra rằng $6$ bội này là các điểm bất động chung duy nhất. Vậy $E = \langle p \rangle$, và $(E, p) \cong (\mathbb{Z}/6, 1)$, đây là vật đầu: một đồng cấu $\mathbb{Z}/6 \to G$ với $1 \mapsto g$ tồn tại và duy nhất, vì $g^6 = 1$. Phạm trù $\mathcal{E}$ không đầy đủ. Một tích $(Q, q)$ của một họ đếm được các bản sao của $(\mathbb{Z}/2, 0)$ sẽ cho một song ánh từ tập hữu hạn $\mathcal{E}((\mathbb{Z}/2, 0), (Q, q))$ lên $\prod_n \mathcal{E}((\mathbb{Z}/2, 0), (\mathbb{Z}/2, 0))$. Tích các tập này có $2^{\aleph_0}$ phần tử, vì mỗi nhân tử có $2$ phần tử, là $0$ và ánh xạ đồng nhất. Vậy không có tích như vậy trong $\mathcal{E}$. Chứng minh chỉ dùng tích của bốn cặp và một bộ cân bằng của một tập hữu hạn các cấu xạ, và những thứ này tồn tại trong $\mathcal{E}$.
 
 ## Một phạm trù nhỏ đầy đủ là một tiền thứ tự
@@ -60,6 +66,9 @@ Cho $\mathcal{C}$ là một phạm trù nhỏ đầy đủ. Khi đó giữa hai 
 Giả sử $f \ne g$ là hai cấu xạ $X \to Y$. Cho $I$ là tập mọi cấu xạ của $\mathcal{C}$, và cho $Y^I = \prod_{i \in I} Y$. Với mỗi tập con $T \subseteq I$, cho $u_T \colon X \to Y^I$ là cấu xạ có thành phần tại $i$ là $f$ khi $i \in T$ và là $g$ khi $i \notin T$. Các tập con khác nhau cho các thành phần khác nhau, nên $T \mapsto u_T$ là đơn ánh, theo tính duy nhất trong @def:lim-product. Mỗi $u_T$ là một cấu xạ của $\mathcal{C}$, nên điều này cho một đơn ánh $j \colon \mathcal{P}(I) \to I$. Ánh xạ $I \to \mathcal{P}(I)$ gửi $j(T)$ đến $T$ và mỗi phần tử khác đến $\varnothing$ là toàn ánh, điều này mâu thuẫn với @thm:cantor-power-set.
 :::
 
+::: lean thm:aft-freyd-preorder
+:::
+
 Vậy tập đầu yếu trong @thm:aft-initial không thể là tập mọi vật, trừ khi phạm trù là một tiền thứ tự. Một phạm trù đầy đủ không phải là tiền thứ tự có một lớp thực sự các vật, và định lý cần một tập trong số đó có cấu xạ đến mọi vật. Trong $\mathsf{Ord}^{\mathrm{op}}$ không có tập nào như vậy: một tập $W$ các số thứ tự có cận trên $\gamma = \bigcup W$, và số thứ tự $\gamma + 1$ không nhận cấu xạ nào từ $W$ trong $\mathsf{Ord}^{\mathrm{op}}$.
 
 ## Trường hợp tiền thứ tự hữu hạn
@@ -72,6 +81,9 @@ Trong một tiền thứ tự, mỗi tự đồng cấu là một cấu xạ đ�
 3. cho $m$ là cận dưới lớn nhất của $W$; nếu nó không tồn tại, dừng
 4. nếu có $x \in P$ với $m \not\le x$, dừng
 5. trả về $m$
+:::
+
+::: lean alg:aft-initial
 :::
 
 Khi $W$ đầu yếu và $m$ tồn tại, mỗi $x$ nằm trên một $w \in W$ nào đó, và do đó nằm trên $m$. Vậy bước 4 không bao giờ dừng, nhưng chương trình vẫn kiểm tra nó. Bước 2 cần $O(|P| \, |W|)$ phép so sánh, và hàm `Meet` cần thêm $O(|P| \, |W|)$. Đây là vòng lặp.

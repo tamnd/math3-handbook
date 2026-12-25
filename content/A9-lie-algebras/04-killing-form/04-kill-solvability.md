@@ -6,7 +6,7 @@ From here on $k$ is a subfield of $\mathbb{C}$. We ask when a Lie algebra $L$ of
 
 ## The trace lemma
 
-::: lemma lem:kill-trace-lemma (The trace lemma)
+::: lemma lem:kill-trace-lemma (The trace lemma) {lean="none: Mathlib has only an auxiliary form of the trace lemma for Cartan's criterion"}
 Let $V$ be a vector space of finite dimension over $\mathbb{C}$, and let $A \subseteq B$ be subspaces of $\mathfrak{gl}(V)$. Put
 $$ M = \{x \in \mathfrak{gl}(V) : [x, B] \subseteq A\} . $$
 If $x \in M$ and $\operatorname{tr}(xy) = 0$ for all $y \in M$, then $x$ is nilpotent.
@@ -34,7 +34,7 @@ Let $x = \operatorname{diag}(\sqrt2, 1, -1 - \sqrt2)$. The space $E$ has the bas
 
 ## The criterion
 
-::: theorem thm:kill-cartan-solvable (Cartan's criterion for solvability)
+::: theorem thm:kill-cartan-solvable (Cartan's criterion for solvability) {lean="none: Mathlib has only an auxiliary form of Cartan's criterion, not the criterion for solvability"}
 Let $V$ be a vector space of finite dimension over $k \subseteq \mathbb{C}$, and let $L$ be a Lie subalgebra of $\mathfrak{gl}(V)$. If $\operatorname{tr}(xy) = 0$ for all $x \in [L, L]$ and $y \in L$, then $L$ is solvable.
 :::
 
@@ -62,9 +62,12 @@ Let $L$ be a Lie algebra over $k \subseteq \mathbb{C}$. If $\kappa(x, y) = 0$ fo
 The algebra $\operatorname{ad} L \subseteq \mathfrak{gl}(L)$ has the derived algebra $\operatorname{ad} [L, L]$, and $\operatorname{tr}(\operatorname{ad} x \operatorname{ad} y) = \kappa(x, y)$. So $\operatorname{ad} L$ is solvable by @thm:kill-cartan-solvable. The kernel of $\operatorname{ad}$ is $Z(L)$, which is abelian, and $L/Z(L) \cong \operatorname{ad} L$. So $L$ is solvable by @prop:nsol-solvable-closed.
 :::
 
+::: lean cor:kill-solvable-killing
+:::
+
 The converse is where Lie's theorem enters. It holds for every module.
 
-::: proposition prop:kill-solvable-converse (Trace forms of a solvable algebra)
+::: proposition prop:kill-solvable-converse (Trace forms of a solvable algebra) {lean="none: needs Lie's theorem in flag form, which Mathlib does not state"}
 Let $L$ be a solvable Lie algebra over $k \subseteq \mathbb{C}$, and let $V$ be an $L$-module. Then $\beta_V(x, y) = 0$ for all $x \in [L, L]$ and $y \in L$. In particular $L$ is solvable if and only if $\kappa([L, L], L) = 0$.
 :::
 

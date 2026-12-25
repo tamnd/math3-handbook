@@ -1,7 +1,7 @@
 ---
 title: Không gian xác suất hữu hạn
 source: content/D1-discrete-mathematics/15-probability/01-finite-spaces.md
-source_hash: "b0966f63"
+source_hash: "69d09954"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ $$ \sum_{\omega \in \Omega} p(\omega) = 1 . $$
 Các phần tử của $\Omega$ là các kết cục, $\Omega$ là không gian mẫu, và $p(\omega)$ là trọng số của kết cục $\omega$.
 :::
 
+::: lean def:finite-probability-space
+:::
+
 ::: definition def:event (Biến cố)
 Một **biến cố** là một tập con $A \subseteq \Omega$. Xác suất của nó là tổng các trọng số của các kết cục của nó:
 
 $$ \mathbb{P}(A) = \sum_{\omega \in A} p(\omega) . $$
+:::
+
+::: lean def:event
 :::
 
 Biến cố $A$ xảy ra khi kết cục của phép thử nằm trong $A$. Trong @fig:sample-space-dice, biến cố “tổng bằng 7” là tập $\{(1, 6), (2, 5), \dots, (6, 1)\}$ gồm sáu kết cục, nên xác suất của nó là $6/36 = 1/6$. Một kết cục đơn lẻ $\omega$ cho biến cố $\{\omega\}$ với $\mathbb{P}(\{\omega\}) = p(\omega)$.

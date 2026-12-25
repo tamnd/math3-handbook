@@ -1,7 +1,7 @@
 ---
 title: "Biến và cách mã hóa"
 source: content/C5-data-analysis/01-data-as-matrices/02-dmx-variables.md
-source_hash: "90b937a5"
+source_hash: "c200623f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một ma trận chứa các con số, nên một cột phân loại phải trở
 Cho một biến phân loại nhận giá trị trong một tập gồm $k$ mức $\{1, \ldots, k\}$, và cho $c_i$ là giá trị của nó tại đối tượng $i$. **Mã hóa one-hot** của biến là ma trận $E \in \{0, 1\}^{n \times k}$ với $e_{ij} = 1$ nếu $c_i = j$ và $e_{ij} = 0$ trong trường hợp ngược lại.
 :::
 
+::: lean def:dmx-one-hot
+:::
+
 Mỗi hàng của $E$ có đúng một phần tử bằng 1, nên $E \mathbf{1} = \mathbf{1}$. Tổng các cột đếm số đối tượng ở mỗi mức. Với 342 con chim cánh cụt và biến đảo, tổng các cột là 167 cho Biscoe, 124 cho Dream và 51 cho Torgersen. Cả ba khoảng cách giữa hai hàng của $E$ thuộc hai mức khác nhau đều bằng $\sqrt 2$, nên cách mã hóa này không đặt mức nào gần một mức khác hơn.
 
 Các cột của $E$ là các [[indicator-variable|biến chỉ thị]] của các mức. P2 đã dùng chúng làm biến hồi quy và cảnh báo việc dùng đầy đủ các biến chỉ thị bên cạnh một hệ số chặn (@pit:ols-dummy-trap).
@@ -28,6 +31,9 @@ Cho $E \in \{0, 1\}^{n \times k}$ là một mã hóa one-hot trong đó mỗi m�
 Với mỗi mức $j$, chọn một đối tượng $i_j$ với $c_{i_j} = j$. Các hàng $i_1, \ldots, i_k$ của $E$ tạo thành ma trận đơn vị $k \times k$, nên $E$ có $k$ hàng độc lập và có [[rank-of-matrix|hạng]] $k$. Cột $\mathbf{1}$ bằng $E \mathbf{1}$, một tổng các cột của $E$. Vậy $[\mathbf{1} \ E]$ có cùng không gian cột với $E$, và hạng của nó là $k$. $k + 1$ cột của nó phụ thuộc, với vectơ khác không $(1, -1, \ldots, -1)$ nằm trong không gian null của nó.
 
 Xóa cột $j$ của $E$ và gọi phần còn lại là $E'$. Cột $e_j$ bằng $\mathbf{1} - E' \mathbf{1}$, nên không gian cột của $[\mathbf{1} \ E']$ chứa mọi cột của $E$. Nó lại nằm trong không gian cột của $E$, nên hai không gian bằng nhau và hạng là $k$. Ma trận có $k$ cột, nên các cột đó độc lập.
+:::
+
+::: lean prop:dmx-one-hot-rank
 :::
 
 Một [[design-matrix|ma trận thiết kế]] cho một mô hình tuyến tính có hệ số chặn và một biến phân loại dùng $k - 1$ biến chỉ thị. Mức mà ta bỏ cột là mức tham chiếu, và hệ số của một mức khác là hiệu giữa trung bình biến đáp ứng của mức đó và của mức tham chiếu. Các giá trị khớp không phụ thuộc vào việc ta bỏ mức nào, vì không gian cột vẫn như cũ. @exr:dmx-one-hot-rank hỏi về hạng khi có hai biến phân loại.

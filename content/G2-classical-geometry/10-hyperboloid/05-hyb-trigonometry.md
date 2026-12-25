@@ -8,9 +8,12 @@ The law of cosines of @thm:hyb-triangle-inequality starts a full trigonometry. I
 A **hyperbolic triangle** consists of three points $A$, $B$, $C$ of $\mathbf{H}^2$ that do not lie on one line, and the three segments between them. Its sides are $a = d(B, C)$, $b = d(C, A)$ and $c = d(A, B)$, and its angles at $A$, $B$, $C$ are $\alpha$, $\beta$, $\gamma$.
 :::
 
+::: lean def:hyb-triangle
+:::
+
 Each angle lies in $(0, \pi)$, and the triangle inequality is strict. In the proofs we write $x = \cosh a$, $y = \cosh b$ and $z = \cosh c$.
 
-::: theorem thm:hyb-law-cosines (Law of cosines)
+::: theorem thm:hyb-law-cosines (Law of cosines) {lean="none: the proof needs the hyperbolic triangle inequality, which this library has not stated yet"}
 In a hyperbolic triangle, $\cosh c = \cosh a \cosh b - \sinh a \sinh b \cos \gamma$.
 :::
 
@@ -20,11 +23,11 @@ Apply @thm:hyb-triangle-inequality at the vertex $C$.
 
 Put $i a$ and $i b$ in place of $a$ and $b$. Since $\cosh(i a) = \cos a$ and $\sinh(i a) = i \sin a$, the law becomes the spherical law of @thm:sph-law-cosines. The hyperbolic plane behaves like a sphere of imaginary radius. For $\gamma = \pi / 2$ we get the next fact.
 
-::: theorem thm:hyb-pythagoras (Right triangles)
+::: theorem thm:hyb-pythagoras (Right triangles) {lean="none: the proof needs the hyperbolic law of cosines, which this library has not stated yet"}
 If $\gamma = \pi / 2$, then $\cosh c = \cosh a \cosh b$.
 :::
 
-::: theorem thm:hyb-law-sines (Law of sines)
+::: theorem thm:hyb-law-sines (Law of sines) {lean="none: the proof needs the hyperbolic law of cosines, which this library has not stated yet"}
 In a hyperbolic triangle,
 $$\frac{\sin \alpha}{\sinh a} = \frac{\sin \beta}{\sinh b} = \frac{\sin \gamma}{\sinh c}.$$
 :::
@@ -35,7 +38,7 @@ $$\sin^2 \gamma = \frac{(x^2 - 1)(y^2 - 1) - (x y - z)^2}{\sinh^2 a \sinh^2 b} =
 So $\sin^2 \gamma / \sinh^2 c = \Delta / (\sinh^2 a \sinh^2 b \sinh^2 c)$, which is symmetric in $a$, $b$, $c$.
 :::
 
-::: theorem thm:hyb-dual-law-cosines (Law of cosines for angles)
+::: theorem thm:hyb-dual-law-cosines (Law of cosines for angles) {lean="none: this library has not stated it yet"}
 In a hyperbolic triangle, $\cos \gamma = -\cos \alpha \cos \beta + \sin \alpha \sin \beta \cosh c$.
 :::
 
@@ -49,7 +52,7 @@ This law has no Euclidean analogue. The angles fix the sides, so there are no si
 
 For the right triangle with the legs $1$ and $1$, $\cosh c = \cosh^2 1$ and $c \approx 1.513$, while the Euclidean value is $\sqrt{2} \approx 1.414$. Small triangles are nearly Euclidean, as on the sphere (@prop:sph-small-triangles), but the third side comes out longer.
 
-::: theorem thm:hyb-angle-sum (Angle sum)
+::: theorem thm:hyb-angle-sum (Angle sum) {lean="none: the proof is long and is left to a later pass"}
 The angles of a hyperbolic triangle satisfy $\alpha + \beta + \gamma < \pi$.
 :::
 
@@ -61,6 +64,9 @@ Since $c > |a - b|$, this is positive. So $\cos \alpha > \cos(\pi - \beta)$ and 
 
 ::: definition def:hyb-defect (Defect)
 The **defect of a triangle** in $\mathbf{H}^2$ is the number $\delta = \pi - (\alpha + \beta + \gamma)$.
+:::
+
+::: lean def:hyb-defect
 :::
 
 The defect is positive. In each Hilbert plane the angle sum is at most $\pi$ (@thm:hax-saccheri-legendre), and in $\mathbf{H}^2$ it never equals $\pi$. On the sphere the angle sum exceeds $\pi$ by the excess (@def:sph-excess), which is the area (@thm:sph-girard). Chapter 11 proves that the defect is the area of a hyperbolic triangle.

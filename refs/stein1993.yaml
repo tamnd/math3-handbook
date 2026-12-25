@@ -1,0 +1,11 @@
+key: stein1993
+type: book
+authors: [Elias M. Stein]
+title: "Harmonic Analysis: Real-Variable Methods, Orthogonality, and Oscillatory Integrals"
+publisher: Princeton University Press
+series: Princeton Mathematical Series
+year: 1993
+isbn: 0-691-03216-5
+doi: 10.1515/9781400883929
+open: false
+note: A graduate text. Chapter I treats maximal functions for general families of balls, and Chapter II vector-valued and weighted bounds and maximal functions near the boundary.

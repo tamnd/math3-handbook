@@ -20,6 +20,9 @@ $$ \mathbb{E} \bigl[ \lvert S \rvert - Y \bigr] = 2^n q - \frac{2^n (V - 1)}{2} 
 Fix an outcome with $\lvert S \rvert - Y$ at least this mean. Remove one word of each close pair in $S$. At most $Y$ words go, and no close pair remains. So the words that remain form a code with minimum distance at least $d$ and at least $2^{n - 1}/V$ words.
 :::
 
+::: lean thm:altr-codes
+:::
+
 The proof is the proof of @thm:altr-independent in another graph. The words are the vertices, the close pairs are the edges, and every vertex has degree $V - 1$. A greedy choice does better by a factor 2. Take any word, remove all words close to it, and repeat. Each step removes at most $V$ words, so it makes at least $2^n / V$ steps. This is the Gilbert-Varshamov bound [@gilbert1952].
 
 An upper bound comes from balls. Let $t = \lfloor (d - 1)/2 \rfloor$. The balls of radius $t$ around the words of a code with minimum distance $d$ are disjoint, by the triangle inequality for $d_H$. So the code has at most $2^n / V(n, t)$ words. This is the Hamming bound.

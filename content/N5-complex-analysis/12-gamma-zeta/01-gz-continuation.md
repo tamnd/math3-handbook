@@ -34,6 +34,9 @@ Let $\gamma \colon [0, 1] \to \mathbb{C}$ be a [[path]]. An **analytic continuat
 We say that $(f_n, D_n)$ is obtained from $(f_0, D_0)$ by continuation along $\gamma$.
 :::
 
+::: lean def:gz-continuation-path
+:::
+
 The point $\gamma(s_{j+1})$ lies in $D_j$ and in $D_{j+1}$, so the two discs meet. @fig:gz-chain shows a chain. Here each element is a power series, and each disc lies inside the disc of convergence of the series at its centre.
 
 ::: figure fig:gz-chain {fig=n5-gz-chain width=0.55}
@@ -44,7 +47,7 @@ A chain of discs $D_0, \dots, D_5$ along the path $\gamma(s) = 4s + 1.2 i \sin(\
 
 Two chains along the same path can use different discs and different points $s_j$. The next theorem says that the end result does not depend on these choices.
 
-::: theorem thm:gz-uniqueness (Uniqueness of continuation along a path)
+::: theorem thm:gz-uniqueness (Uniqueness of continuation along a path) {lean="none: needs a common subdivision of two continuations along a path; the proof is long"}
 Let $(f_0, D_0), \dots, (f_n, D_n)$ with the points $s_j$, and $(g_0, E_0), \dots, (g_m, E_m)$ with the points $t_k$, be two continuations along the same path $\gamma$. If $f_0 = g_0$ near $\gamma(0)$, then $f_n = g_m$ on $D_n \cap E_m$.
 :::
 

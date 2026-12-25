@@ -11,7 +11,7 @@ chapters:
   - 02-linear-codes
   - 03-hamming-golay
   - 04-bounds
-  - 05-finite-fields
+  - 05-finite-fields-coding
   - 06-cyclic-codes
   - 07-reed-solomon-bch
   - 08-berlekamp-welch
@@ -21,6 +21,6 @@ chapters:
   - 12-expander-codes
   - 13-list-decoding
 source: content/D5-coding-theory/volume.yaml
-source_hash: "14842754"
+source_hash: "4f46fc91"
 translator: agent
 reviewed_by: ""

@@ -1,7 +1,7 @@
 ---
 title: Định lý Menger
 source: content/D3-graph-theory/01-graph-connectivity/05-kcon-menger.md
-source_hash: "38127911"
+source_hash: "7e418cdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Ba đường đi rời trong từ $s$ đến $t$, và tập $\{x_1, x_2, x_3\}$ 
 
 ## Định lý
 
-::: theorem thm:kcon-menger (Định lý Menger)
+::: theorem thm:kcon-menger (Định lý Menger) {lean="none: Menger's theorem is not in Mathlib; the proof is long"}
 1. Với mọi đồ thị $G$ và mọi tập $A, B \subseteq V(G)$, kích thước nhỏ nhất của một tập tách $A$ khỏi $B$ bằng số lớn nhất các đường đi $A$-$B$ rời nhau.
 2. Với hai đỉnh $x$ và $y$ không kề nhau, kích thước nhỏ nhất của một tập đỉnh tách $x$ khỏi $y$ bằng số lớn nhất các đường đi rời trong từ $x$ đến $y$.
 :::
@@ -50,7 +50,7 @@ Với phần thứ hai, áp dụng phần thứ nhất cho $G - \{x, y\}$ với 
 
 [[edge-connectivity|Độ liên thông cạnh]] có một dạng riêng của định lý. Hai đường đi là [rời cạnh]{.idx} khi chúng không chung cạnh nào.
 
-::: theorem thm:kcon-menger-edge (Định lý Menger cho cạnh)
+::: theorem thm:kcon-menger-edge (Định lý Menger cho cạnh) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 Với hai đỉnh khác nhau $x$ và $y$ của một đồ thị, số cạnh ít nhất mà bỏ đi thì không còn đường đi nào từ $x$ đến $y$ bằng số lớn nhất các đường đi rời cạnh từ $x$ đến $y$.
 :::
 
@@ -64,7 +64,10 @@ Nếu $G$ là $k$-liên thông với $k \ge 1$ và $e$ là một cạnh, thì $G
 Giả sử $S$ có nhiều nhất $k - 2$ đỉnh và $G - e - S$ không liên thông. Vì $G - S$ liên thông, $e = xy$ là một cầu của $G - S$, và $G - S - e$ có hai thành phần liên thông $X \ni x$ và $Y \ni y$. Chúng có tổng cộng $n - \lvert S \rvert \ge 3$ đỉnh, nên một trong hai, chẳng hạn $X$, có một đỉnh khác $x$. Khi đó $G - (S \cup \{x\})$ không liên thông, trong khi $S \cup \{x\}$ có ít hơn $k$ đỉnh. Điều này không thể xảy ra.
 :::
 
-::: theorem thm:kcon-whitney-k-connected (Định lý Whitney)
+::: lean lem:kcon-delete-edge
+:::
+
+::: theorem thm:kcon-whitney-k-connected (Định lý Whitney) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 Cho $G$ có ít nhất hai đỉnh.
 
 1. $G$ là $k$-liên thông khi và chỉ khi mọi hai đỉnh được nối bởi $k$ đường đi rời trong.
@@ -90,7 +93,10 @@ Nếu $G$ là $k$-liên thông và $G'$ là $G$ thêm một đỉnh mới $y$ k�
 Cho $S$ có ít hơn $k$ đỉnh. Nếu $y \in S$, thì $G' - S = G - (S \setminus \{y\})$ liên thông. Nếu $y \notin S$, thì $G - S$ liên thông và $y$ có một láng giềng nằm ngoài $S$. Hơn nữa $G'$ có nhiều hơn $k + 1$ đỉnh.
 :::
 
-::: lemma lem:kcon-fan (Bổ đề quạt)
+::: lean lem:kcon-expansion
+:::
+
+::: lemma lem:kcon-fan (Bổ đề quạt) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 Cho $G$ là $k$-liên thông, $x$ là một đỉnh và $U$ là một tập gồm ít nhất $k$ đỉnh không chứa $x$. Khi đó $G$ có $k$ đường đi từ $x$ đến $U$ chỉ chung $x$ và chỉ gặp $U$ tại đỉnh cuối của chúng.
 :::
 
@@ -104,7 +110,7 @@ Một tập đường đi như vậy là một [quạt]{.idx} từ $x$ đến $U
 Một quạt từ $x = 0$ đến $U = \{4, 5, 6, 7\}$ trong đồ thị 4-liên thông có mười đỉnh, trong đó mỗi đỉnh kề với hai đỉnh gần nhất ở mỗi phía. Bốn đường đi $0\,2\,4$, $0\,1\,3\,5$, $0\,8\,6$ và $0\,9\,7$ chỉ chung $0$.
 :::
 
-::: corollary cor:kcon-two-paths (Đường đi giữa hai tập)
+::: corollary cor:kcon-two-paths (Đường đi giữa hai tập) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 Nếu $G$ là $k$-liên thông và $A, B \subseteq V(G)$ mỗi tập có ít nhất $k$ đỉnh, thì $G$ có $k$ đường đi $A$-$B$ rời nhau.
 :::
 
@@ -114,7 +120,7 @@ Cho $X$ có ít hơn $k$ đỉnh. Khi đó $G - X$ liên thông, và nó có m�
 
 Dirac mở rộng @thm:kcon-whitney-two-connected từ hai đỉnh lên $k$ đỉnh [@dirac1960].
 
-::: proposition prop:kcon-dirac-cycle (Định lý Dirac về chu trình)
+::: proposition prop:kcon-dirac-cycle (Định lý Dirac về chu trình) {lean="none: rests on Menger's theorem and the fan lemma"}
 Cho $k \ge 2$. Trong một đồ thị $k$-liên thông, mọi $k$ đỉnh cùng nằm trên một chu trình.
 :::
 

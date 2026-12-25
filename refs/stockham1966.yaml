@@ -1,0 +1,11 @@
+key: stockham1966
+type: inproceedings
+authors: [Thomas G. Stockham]
+title: High-speed convolution and correlation
+venue: Proceedings of the AFIPS Spring Joint Computer Conference, April 26-28, 1966
+publisher: ACM Press
+pages: 229-233
+year: 1966
+doi: 10.1145/1464182.1464209
+open: false
+note: Computes long convolutions with the fast Fourier transform and compares the times.

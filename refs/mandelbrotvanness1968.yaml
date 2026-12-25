@@ -1,0 +1,12 @@
+key: mandelbrotvanness1968
+type: article
+authors: [Benoit B. Mandelbrot, John W. Van Ness]
+title: Fractional Brownian motions, fractional noises and applications
+journal: SIAM Review
+volume: 10
+number: 4
+year: 1968
+pages: 422-437
+doi: 10.1137/1010093
+open: false
+note: Studies a family of Gaussian processes with one parameter H between 0 and 1 under the name fractional Brownian motion.

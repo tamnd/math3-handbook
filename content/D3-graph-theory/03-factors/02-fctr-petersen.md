@@ -8,7 +8,7 @@ D1 proved Petersen's theorem: a cubic graph without bridges has a perfect matchi
 
 As in Chapter 1, for a set $X$ of vertices, $[X, \overline{X}]$ is the set of the edges with exactly one end in $X$.
 
-::: theorem thm:fctr-regular-edge-connected (Plesník)
+::: theorem thm:fctr-regular-edge-connected (Plesník) {lean="none: needs Tutte's theorem with a count of the edges from odd components; the proof is long"}
 Let $r \ge 2$, and let $G$ be an $r$-regular, $(r - 1)$-edge-connected graph with an even number of vertices. Then for every set $F$ of at most $r - 1$ edges, the graph $G - F$ has a perfect matching.
 :::
 
@@ -28,7 +28,7 @@ Both conditions are needed. The set $F$ of the $r$ edges at one vertex leaves th
 
 For $r = 3$ the theorem says that a cubic graph without bridges keeps a perfect matching after the removal of any two edges. This is due to Schönberger.
 
-::: theorem thm:fctr-schonberger (Schönberger)
+::: theorem thm:fctr-schonberger (Schönberger) {lean="none: a long proof on cubic graphs without bridges"}
 Let $G$ be a cubic graph without bridges, and let $e$ and $f$ be two edges of $G$. Then $G$ has a perfect matching that contains neither $e$ nor $f$.
 :::
 
@@ -38,7 +38,7 @@ A cubic graph has $3n = 2m$, so $n$ is even, and the same holds for each compone
 
 Two edges is the most we can ask for: a perfect matching of $K_4$ meets each triangle (@exr:fctr-small). The theorem also puts a perfect matching through any given edge. This answers @exr:gmat-edge-through.
 
-::: theorem thm:fctr-every-edge (Every edge in a perfect matching)
+::: theorem thm:fctr-every-edge (Every edge in a perfect matching) {lean="none: rests on thm:fctr-schonberger"}
 In a cubic graph without bridges, every edge lies in some perfect matching.
 :::
 
@@ -58,7 +58,7 @@ If $M$ is a perfect matching of a cubic graph $G$, then $G - M$ is 2-regular, so
 
 A bridge gives the opposite result: it forces itself into every perfect matching.
 
-::: proposition prop:fctr-bridge-no-matching (Bridges in cubic graphs)
+::: proposition prop:fctr-bridge-no-matching (Bridges in cubic graphs) {lean="none: needs the parity of the two sides of a bridge in a cubic graph; the proof is long"}
 Let $G$ be a cubic graph with a bridge $e$. Then every perfect matching of $G$ contains $e$. So $G$ has no 1-factorization.
 :::
 

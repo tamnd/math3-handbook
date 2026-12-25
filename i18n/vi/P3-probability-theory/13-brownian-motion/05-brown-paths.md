@@ -1,7 +1,7 @@
 ---
 title: Biến phân bậc hai và quỹ đạo gồ ghề
 source: content/P3-probability-theory/13-brownian-motion/05-brown-paths.md
-source_hash: "04d52950"
+source_hash: "4facd8be"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $$ Q(B, \pi_n) \le \max_k \lvert \Delta_k \rvert \cdot V(B, \pi_n) . $$
 Theo @thm:brown-quadratic-variation, áp dụng cho chuyển động được dịch của @thm:brown-invariance, $Q(B, \pi_n) \to t - s > 0$ hầu chắc chắn. Quỹ đạo liên tục đều trên $[s, t]$, nên $\max_k \lvert \Delta_k \rvert \to 0$. Do đó $V(B, \pi_n) \to \infty$. Các cặp số hữu tỉ là đếm được, và mỗi khoảng chứa một cặp như vậy.
 :::
 
-Biến phân trung bình trong bảng là $\mathbb{E} \lvert \Delta_k \rvert = \sqrt{2 h / \pi}$ cộng lại trên $2^j$ phần có độ dài $h = 2^{-j}$, cho ra $\sqrt{2/\pi} \, 2^{j/2}$. Vậy không thể định nghĩa tích phân Stieltjes $\int f \, dB$ theo từng quỹ đạo cho các hàm dưới dấu tích phân liên tục tổng quát, chẳng hạn $f = B$. Thay vào đó, tích phân Itô trong P4 dùng @thm:brown-quadratic-variation, qua quy tắc $(dB_t)^2 = dt$.
+Biến phân trung bình trong bảng là $\mathbb{E} \lvert \Delta_k \rvert = \sqrt{2 h / \pi}$ cộng lại trên $2^j$ phần có độ dài $h = 2^{-j}$, cho ra $\sqrt{2/\pi} \, 2^{j/2}$. Vậy không thể định nghĩa tích phân Stieltjes $\int f \, dB$ theo từng quỹ đạo cho các hàm dưới dấu tích phân liên tục tổng quát, chẳng hạn $f = B$. Thay vào đó, tích phân Itô trong P6 dùng @thm:brown-quadratic-variation, qua quy tắc $(dB_t)^2 = dt$.
 
 ## Không đâu có đạo hàm
 

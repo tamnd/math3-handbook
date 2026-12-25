@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/exercises.md
-source_hash: "fc2d3920"
+source_hash: "cde5a8eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Trong các số $1, \dots, 120$:
 :::
 
 ::: exercise exr:ie-small-derangements {level=1}
-1. Liệt kê các hoán vị của $[4]$ có đúng một điểm cố định, và kiểm tra rằng có $4 D_3$ hoán vị như thế.
+1. Liệt kê các hoán vị của $[4]$ có đúng một điểm bất động, và kiểm tra rằng có $4 D_3$ hoán vị như thế.
 2. Tính $D_9$ và $D_{10}$ bằng @prop:ie-derangement-step, bắt đầu từ $D_8 = 14833$.
 3. Kiểm tra $D_5$ bằng @eq:ie-derangements.
 :::
@@ -41,7 +41,7 @@ Trong các số $1, \dots, 1000$:
 :::
 
 ::: exercise exr:ie-derangement-recurrence {level=2}
-Chứng minh rằng $D_n = (n - 1)(D_{n-1} + D_{n-2})$ với $n \ge 2$ bằng phép đếm, không dùng @eq:ie-derangements. (Gợi ý: gọi $\sigma$ là một hoán vị không điểm cố định của $[n]$ và $i = \sigma(n)$. Xét riêng trường hợp $\sigma(i) = n$ và trường hợp $\sigma(i) \ne n$.)
+Chứng minh rằng $D_n = (n - 1)(D_{n-1} + D_{n-2})$ với $n \ge 2$ bằng phép đếm, không dùng @eq:ie-derangements. (Gợi ý: gọi $\sigma$ là một hoán vị không điểm bất động của $[n]$ và $i = \sigma(n)$. Xét riêng trường hợp $\sigma(i) = n$ và trường hợp $\sigma(i) \ne n$.)
 :::
 
 ::: exercise exr:ie-secret-santa {level=2}
@@ -64,10 +64,10 @@ Sáu người bạn, mỗi người viết tên mình lên một tấm thẻ, r�
 :::
 
 ::: exercise exr:ie-derangements-compute {level=2 compute=true}
-Viết một chương trình đếm các hoán vị không điểm cố định của $[n]$ với $n \le 9$ bằng cách liệt kê mọi hoán vị, chẳng hạn bằng quy tắc tìm hoán vị kế tiếp ở Chương 2.
+Viết một chương trình đếm các hoán vị không điểm bất động của $[n]$ với $n \le 9$ bằng cách liệt kê mọi hoán vị, chẳng hạn bằng quy tắc tìm hoán vị kế tiếp ở Chương 2.
 
 1. So sánh các số đếm được với @eq:ie-derangements và với @prop:ie-derangement-step.
-2. Đếm cả các hoán vị của $[n]$ có đúng $k$ điểm cố định, và so sánh với @ex:ie-fixed-points.
+2. Đếm cả các hoán vị của $[n]$ có đúng $k$ điểm bất động, và so sánh với @ex:ie-fixed-points.
 3. Chương trình của bạn chạy mất bao lâu với $n = 9$, $10$ và $11$? Giải thích tốc độ tăng của thời gian chạy.
 :::
 
@@ -76,6 +76,9 @@ Trong Lean với Mathlib, `Nat.totient n` là $\varphi(n)$, và `Nat.totient_pri
 
 1. Chứng minh `Nat.totient 8 = 4` từ `Nat.totient_prime_pow` và `Nat.prime_two`.
 2. Phát biểu công thức $\varphi(p^a) = p^a - p^{a-1}$ của @ex:ie-totient-values trong Lean, với một số nguyên tố $p$ và $a \ge 1$, rồi chứng minh nó từ `Nat.totient_prime_pow`.
+:::
+
+::: lean exr:ie-totient-lean
 :::
 
 ::: exercise exr:ie-exactly-k {level=3}

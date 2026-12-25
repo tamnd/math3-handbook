@@ -18,7 +18,7 @@ assert all(D[i] > D[i + 1] > G for i in range(N - 1))
 assert abs(D[-1] - 0.6020) < 1e-4 and abs(D[-1] - G - 0.0248) < 1e-4 and abs(1 / 40 - 0.025) < 1e-12
 
 
-@figure("n1-harmonic-log", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt="Left: dots for the harmonic sums H_n for n from 1 to 20, which climb slowly, with the curve ln x below them and the curve ln x plus gamma through them. Right: dots for H_n minus ln n, which fall from 1 toward a dashed horizontal line at gamma, about 0.5772.")
+@figure("n1-harmonic-log", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt="Left: dots for the harmonic sums H_n for n from 1 to 20, which climb slowly, with the curve ln x below them and the curve ln x plus gamma just under them, which they approach. Right: dots for H_n minus ln n, which fall from 1 toward a dashed horizontal line at gamma, about 0.5772.")
 def harmonic_log(p, q):
     p.axes(0, 21, 0, 3.8, xlabel="n", ylabel="y", xticks=[1, 5, 10, 15, 20], yticks=[1, 2, 3])
     p.function(math.log, 1, 20.5, color="muted")

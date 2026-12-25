@@ -1,7 +1,7 @@
 ---
 title: "Lát cắt và các phép nới lỏng của chúng"
 source: content/C5-data-analysis/09-spectral-clustering/04-spc-cuts.md
-source_hash: "3b1eb34f"
+source_hash: "bed634db"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,9 +17,15 @@ Với một phân hoạch của $V$ thành các tập khác rỗng $A_1, \dots, 
 $$ \operatorname{RatioCut}(A_1, \dots, A_k) = \sum_{j = 1}^k \frac{w(A_j, \bar A_j)}{\lvert A_j \rvert} . $$
 :::
 
+::: lean def:spc-ratio-cut
+:::
+
 ::: definition def:spc-normalized-cut (Lát cắt chuẩn hóa)
 Với một phân hoạch của $V$ thành các tập $A_1, \dots, A_k$ có thể tích dương, **lát cắt chuẩn hóa** là
 $$ \operatorname{Ncut}(A_1, \dots, A_k) = \sum_{j = 1}^k \frac{w(A_j, \bar A_j)}{\operatorname{vol} A_j} . $$
+:::
+
+::: lean def:spc-normalized-cut
 :::
 
 Với hai nhóm, cả hai đều là lát cắt nhân với một mức phạt: $\operatorname{RatioCut}(A, \bar A) = w(A, \bar A) (1 / \lvert A \rvert + 1 / \lvert \bar A \rvert)$, và tương tự với thể tích cho $\operatorname{Ncut}$. Với tổng cố định $\lvert A \rvert + \lvert \bar A \rvert = n$, mức phạt nhỏ nhất khi hai kích thước bằng nhau, nên các nhóm nhỏ phải trả giá. Lát cắt tỉ lệ đo kích thước của một nhóm bằng số đỉnh, còn lát cắt chuẩn hóa đo bằng các cạnh.
@@ -44,6 +50,9 @@ $$ \Big( \sqrt{b / a} + \sqrt{a / b} \Big)^2 = \frac{b}{a} + 2 + \frac{a}{b} = \
 Vậy $f^{\mathsf T} L f = w(A, \bar A) \, n \, (1/a + 1/b) = n \operatorname{RatioCut}(A, \bar A)$. Vectơ $\mathbf{1}$ là một vectơ riêng của $L$ ứng với $\lambda_1 = 0$, và $f$ trực giao với nó. Nguyên lý minimax (@thm:man-courant-fischer) cho $\lambda_2(L) \le f^{\mathsf T} L f / f^{\mathsf T} f = \operatorname{RatioCut}(A, \bar A)$.
 :::
 
+::: lean thm:spc-ratio-cut-relaxation
+:::
+
 ::: theorem thm:spc-ncut-relaxation (Nới lỏng lát cắt chuẩn hóa)
 Cho $A \subset V$ với $\operatorname{vol} A > 0$ và $\operatorname{vol} \bar A > 0$, và cho
 $$ f_i = \sqrt{\operatorname{vol} \bar A / \operatorname{vol} A} \ \text{ for } i \in A, \qquad f_i = - \sqrt{\operatorname{vol} A / \operatorname{vol} \bar A} \ \text{ for } i \in \bar A . $$
@@ -52,6 +61,9 @@ Khi đó $f^{\mathsf T} D \mathbf{1} = 0$, $f^{\mathsf T} D f = \operatorname{vo
 
 ::: proof
 Chứng minh của @thm:spc-ratio-cut-relaxation vẫn áp dụng được với $a = \operatorname{vol} A$, $b = \operatorname{vol} \bar A$ và $a + b = \operatorname{vol} V$. Giờ đây mỗi tổng theo các đỉnh của một tập tính đỉnh $i$ với trọng số $d_i$, nên $f^{\mathsf T} D \mathbf{1} = a \sqrt{b / a} - b \sqrt{a / b} = 0$ và $f^{\mathsf T} D f = a (b / a) + b (a / b) = \operatorname{vol} V$. Các cạnh nối giữa hai tập cho $f^{\mathsf T} L f = w(A, \bar A) \operatorname{vol} V (1 / a + 1 / b)$. Vậy $R(f) = \operatorname{Ncut}(A, \bar A)$, và @eq:spc-lambda2 cho cận.
+:::
+
+::: lean thm:spc-ncut-relaxation
 :::
 
 Hai định lý biến một bài toán rời rạc thành một thương của các dạng toàn phương. Lát cắt tỉ lệ nhỏ nhất là giá trị nhỏ nhất của $f^{\mathsf T} L f / f^{\mathsf T} f$ trên các vectơ $f \perp \mathbf{1}$ có dạng hai giá trị đặc biệt. Bỏ dạng đó đi, thì giá trị nhỏ nhất trên mọi $f \perp \mathbf{1}$ là $\lambda_2(L)$, đạt tại một vectơ Fiedler. Cũng vậy, lát cắt chuẩn hóa nhỏ nhất được nới lỏng thành @eq:spc-lambda2, có nghiệm là một vectơ riêng $u$ của $L_{\mathrm{rw}}$, tức là một nghiệm của $L u = \lambda D u$. Đây là phương pháp của Shi và Malik [@shimalik2000].

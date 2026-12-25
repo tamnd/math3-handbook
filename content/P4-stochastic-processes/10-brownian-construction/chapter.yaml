@@ -1,0 +1,5 @@
+title: The construction of Brownian motion
+budget: 28
+concepts: [modification-of-process, indistinguishable-processes, kolmogorov-chentsov-theorem, wiener-series, multidimensional-brownian-motion]
+figures: [p4-bmc-opening, p4-bmc-modification, p4-bmc-dyadic, p4-bmc-holder, p4-bmc-quadratic, p4-bmc-wiener-series, p4-bmc-three-constructions, p4-bmc-planar, p4-bmc-sheet, p4-bmc-map]
+sources: [bachelier1900, einstein1905, wiener1923, paley1933b, levy1948, chentsov1956, billingsley1999, morters2010, durrett2019, mathlib2026]

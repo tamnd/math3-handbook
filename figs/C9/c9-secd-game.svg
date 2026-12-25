@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.95pt" viewBox="0 0 378.1 147.95">
-<!-- figure c9-secd-game from figs/C9/c9-secd-game.py, function game; no label -->
-<metadata id="m3-figure">{"name": "c9-secd-game", "source": "figs/C9/c9-secd-game.py", "function": "game", "labels": [], "sha256": "c6989516410eaa8ab5c4a7f9273d586ee9144e109d6ca20242d2decb35e93304", "alt": "Two diagrams side by side, one for each value of the hidden bit b. In each, a box for the challenger stands left of a box for the adversary. The adversary sends the messages m0 and m1. The challenger draws a key and sends back the encryption of m0 in the first diagram and of m1 in the second. The adversary outputs b prime."}</metadata>
+<!-- figure c9-secd-game from figs/C9/c9-secd-game.py, function game; fig:secd-game -->
+<metadata id="m3-figure">{"name": "c9-secd-game", "source": "figs/C9/c9-secd-game.py", "function": "game", "labels": ["fig:secd-game"], "sha256": "c6989516410eaa8ab5c4a7f9273d586ee9144e109d6ca20242d2decb35e93304", "alt": "Two diagrams side by side, one for each value of the hidden bit b. In each, a box for the challenger stands left of a box for the adversary. The adversary sends the messages m0 and m1. The challenger draws a key and sends back the encryption of m0 in the first diagram and of m1 in the second. The adversary outputs b prime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

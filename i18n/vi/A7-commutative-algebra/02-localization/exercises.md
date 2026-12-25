@@ -73,7 +73,7 @@ Krull gọi một vành Noether có một iđêan tối đại duy nhất là St
 :::
 
 ::: exercise exr:lclz-chevalley {level=4 source=chevalley1943}
-Cho $V$ là một đa tạp affine trên một trường đóng đại số $k$, với vành tọa độ $A$, và cho $P$ là một điểm với iđêan tối đại $\mathfrak{m}$. Giả sử $A$ là một miền nguyên với trường các thương $K$. Một hàm hữu tỉ $f \in K$ xác định tại $P$ khi $f = g/h$ với $g, h \in A$ và $h(P) \neq 0$.
+Cho $V$ là một đa tạp afin trên một trường đóng đại số $k$, với vành tọa độ $A$, và cho $P$ là một điểm với iđêan tối đại $\mathfrak{m}$. Giả sử $A$ là một miền nguyên với trường các thương $K$. Một hàm hữu tỉ $f \in K$ xác định tại $P$ khi $f = g/h$ với $g, h \in A$ và $h(P) \neq 0$.
 
 1. Chứng minh rằng $A_{\mathfrak{m}}$ là vành các hàm hữu tỉ xác định tại $P$. Đây là vành địa phương của $V$ tại $P$, và Chevalley đã đặt tên vành địa phương cho những vành như vậy.
 2. Chứng minh rằng $\bigcap_{\mathfrak{m}} A_{\mathfrak{m}} = A$ bên trong $K$: một hàm xác định tại mọi điểm thì nằm trong $A$.

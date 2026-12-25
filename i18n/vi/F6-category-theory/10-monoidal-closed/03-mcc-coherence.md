@@ -1,7 +1,7 @@
 ---
 title: Tính nhất quán và hàm tử monoidal
 source: content/F6-category-theory/10-monoidal-closed/03-mcc-coherence.md
-source_hash: "4ff68474"
+source_hash: "d0b1b8ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,10 @@ Bốn vật có năm cách đặt dấu ngoặc, là năm đỉnh của ngũ gi�
 Để phát biểu định lý, ta cố định các biến $x_1, x_2, \dots$. Một từ là một biểu thức dựng từ các biến và một hằng $I$ bằng $\otimes$, chẳng hạn $(x_1 \otimes I) \otimes (x_2 \otimes x_3)$. Một cấu xạ hình thức giữa hai từ là một hợp thành của các cấu xạ mà $\otimes$ dựng từ các cấu xạ đồng nhất và từ các thành phần của $\alpha$, $\lambda$, $\rho$ cùng các nghịch đảo của chúng. Trong một phạm trù monoidal $\mathcal{C}$, một cách chọn vật cho các biến biến mỗi từ thành một vật và mỗi cấu xạ hình thức thành một cấu xạ của $\mathcal{C}$.
 
 ::: theorem thm:mcc-coherence (Định lý nhất quán)
-Cho $\mathcal{C}$ là một phạm trù monoidal. Với hai từ $W$ và $W'$ và mỗi cách chọn các vật của $\mathcal{C}$ cho các biến, hai cấu xạ hình thức bất kỳ từ $W$ tới $W'$ cho cùng một cấu xạ của $\mathcal{C}$. Hơn nữa, $\mathcal{C}$ tương đương với một phạm trù monoidal chặt qua một hàm tử monoidal mạnh (@def:mcc-monoidal-functor).
+Cho $\mathcal{C}$ là một phạm trù monoidal. Với hai từ $W$ và $W'$ và mỗi cách chọn các vật của $\mathcal{C}$ cho các biến, hai cấu xạ hình thức bất kỳ từ $W$ tới $W'$ cho cùng một cấu xạ của $\mathcal{C}$. Hơn nữa, $\mathcal{C}$ tương đương với một phạm trù monoidal ngặt qua một hàm tử monoidal mạnh (@def:mcc-monoidal-functor).
+:::
+
+::: lean thm:mcc-coherence
 :::
 
 Đây là **định lý nhất quán**. Mac Lane chứng minh nó năm 1963, cùng với một phiên bản cho phép đối xứng [@maclane1963natural], và về sau Kelly chỉ ra rằng một số tiên đề của ông suy ra từ các tiên đề còn lại. Ta trình bày ý tưởng cho các từ không chứa $I$. Ta gọi một từ là đặt ngoặc về bên phải khi nó có dạng $x_1 \otimes (x_2 \otimes (x_3 \otimes \cdots))$. Một bước áp dụng một phép kết hợp $\alpha$, không phải nghịch đảo của nó, dời các dấu ngoặc sang phải, và một số hữu hạn bước như vậy đưa mỗi từ về từ đặt ngoặc về bên phải. Hai bước đầu tiên khác nhau có thể tác động lên các phần tách rời của từ, và khi đó chúng giao hoán vì $\otimes$ là một hàm tử và $\alpha$ tự nhiên. Nếu không, chúng chồng lên nhau trên bốn nhân tử, và ngũ giác lấp chỗ hở. Bằng quy nạp theo độ dài của đường đi dài nhất, hai đường đi bất kỳ gồm các bước như vậy từ $W$ tới từ đặt ngoặc về bên phải đều bằng nhau. Khi đó một cấu xạ hình thức $W \to W'$ bằng đường đi từ $W$ tới từ đặt ngoặc về bên phải, tiếp theo là nghịch đảo của đường đi từ $W'$. Để xử lý vật đơn vị, ta cần tam giác và hai đẳng thức suy ra từ ngũ giác và tam giác, $\lambda_{A \otimes B} \circ \alpha_{I, A, B} = \lambda_A \otimes 1_B$ và $\lambda_I = \rho_I$. @exr:mcc-coherence yêu cầu bạn làm các chi tiết của phần thứ nhất.
@@ -43,6 +46,9 @@ Với các không gian vectơ, gói kiểm tra ngũ giác bằng ma trận.
 4. trả về $P = Q$ hay không
 :::
 
+::: lean alg:mcc-pentagon
+:::
+
 Với $N$ là tích của bốn số chiều, ba phép nhân ma trận tốn $O(N^3)$ phép tính. Câu trả lời là “có” với mọi số chiều, theo @sec:mcc-monoidal, và hàm `Pentagon` xác nhận điều này cho @fig:mcc-pentagon và cho các không gian phân bậc của @sec:mcc-braided.
 
 ```go file=examples/F6/monoidal/monoidal.go region=pentagon
@@ -60,7 +66,10 @@ Một hàm tử giữa các phạm trù monoidal có thể bảo toàn tích sai
 Cho $\mathcal{C}$ và $\mathcal{D}$ là các phạm trù monoidal. Một **hàm tử monoidal lỏng** $(F, \varphi, \varphi_0) \colon \mathcal{C} \to \mathcal{D}$ là một hàm tử $F \colon \mathcal{C} \to \mathcal{D}$ cùng với một cấu xạ $\varphi_0 \colon I \to F(I)$ và một phép biến đổi tự nhiên $\varphi_{A, B} \colon F(A) \otimes F(B) \to F(A \otimes B)$, sao cho
 $$ F(\alpha_{A, B, C}) \circ \varphi_{A \otimes B, C} \circ (\varphi_{A, B} \otimes 1_{F(C)}) = \varphi_{A, B \otimes C} \circ (1_{F(A)} \otimes \varphi_{B, C}) \circ \alpha_{F(A), F(B), F(C)} , $$
 $$ F(\lambda_A) \circ \varphi_{I, A} \circ (\varphi_0 \otimes 1_{F(A)}) = \lambda_{F(A)} , \qquad F(\rho_A) \circ \varphi_{A, I} \circ (1_{F(A)} \otimes \varphi_0) = \rho_{F(A)} $$
-với mọi vật $A$, $B$ và $C$. Nó là một **hàm tử monoidal mạnh** khi $\varphi_0$ và mỗi $\varphi_{A, B}$ là đẳng cấu, và là chặt khi chúng là các cấu xạ đồng nhất. Mathlib và nhiều sách gọi một hàm tử monoidal mạnh là **hàm tử monoidal**, và ta theo cách gọi đó.
+với mọi vật $A$, $B$ và $C$. Nó là một **hàm tử monoidal mạnh** khi $\varphi_0$ và mỗi $\varphi_{A, B}$ là đẳng cấu, và là ngặt khi chúng là các cấu xạ đồng nhất. Mathlib và nhiều sách gọi một hàm tử monoidal mạnh là **hàm tử monoidal**, và ta theo cách gọi đó.
+:::
+
+::: lean def:mcc-monoidal-functor
 :::
 
 Sau đây là ba ví dụ.
@@ -79,6 +88,9 @@ làm cho $X \mapsto K^{(X)}$ thành một hàm tử monoidal mạnh từ $(\math
 Ánh xạ $(u, v) \mapsto \sum_{x, y} u_x v_y e_{(x, y)}$ song tuyến tính, nên theo @thm:tp-universal nó cho một ánh xạ tuyến tính $\varphi_{X, Y}$ với $\varphi(e_x \otimes e_y) = e_{(x, y)}$. Ánh xạ tuyến tính $\psi$ với $\psi(e_{(x, y)}) = e_x \otimes e_y$ được xác định trên một cơ sở. Khi đó $\varphi \psi$ cố định mỗi $e_{(x, y)}$, và $\psi \varphi$ cố định mỗi $e_x \otimes e_y$, và các tensor này sinh ra $K^{(X)} \otimes K^{(Y)}$, vì $u \otimes v = \sum_{x, y} u_x v_y \, e_x \otimes e_y$. Vậy $\varphi$ là một đẳng cấu, và $\varphi_0$ cũng vậy.
 
 Với các ánh xạ $f \colon X \to X'$ và $g \colon Y \to Y'$, cả $\varphi \circ (K^{(f)} \otimes K^{(g)})$ lẫn $K^{(f \times g)} \circ \varphi$ đều gửi $e_x \otimes e_y$ tới $e_{(f(x), g(y))}$, nên $\varphi$ tự nhiên. Trong đẳng thức thứ nhất của @def:mcc-monoidal-functor, cả hai vế đều gửi $(e_x \otimes e_y) \otimes e_z$ tới $e_{(x, (y, z))}$. Trong đẳng thức thứ hai, cả hai vế đều gửi $c \otimes e_x$ tới $c e_x$, và đẳng thức thứ ba cũng vậy. Các vectơ này sinh ra các miền nguồn, nên các đẳng thức đúng.
+:::
+
+::: lean prop:mcc-free-strong
 :::
 
 Với các tập hữu hạn, mệnh đề cho $|X \times Y| = |X| \cdot |Y|$ như một đẳng thức về số chiều.

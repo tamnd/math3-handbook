@@ -1,12 +1,12 @@
 ---
 title: Cận trên và cận trên nhỏ nhất
 source: content/F1-proofs/06-relations/07-upper-bounds.md
-source_hash: "00fd3b7c"
+source_hash: "f394f29c"
 translator: agent
 reviewed_by: ""
 ---
 
-Số nào là phần tử lớn nhất của khoảng $[0, 1)$? Không có số nào: với mỗi $x < 1$, số $\frac{x + 1}{2}$ lớn hơn số đó mà vẫn nhỏ hơn 1. Nhưng số 1 là chặn tốt nhất từ phía trên, dù nó không nằm trong tập. Mục này đặt tên cho những ý tưởng ấy trong một thứ tự bộ phận bất kỳ. Tập sách về giải tích bắt đầu từ chúng: nó mô tả các số thực bằng tính chất mọi tập bị chặn đều có cận trên nhỏ nhất. Trong mục này, $(A, \preceq)$ là một tập sắp thứ tự bộ phận.
+Số nào là phần tử lớn nhất của khoảng $[0, 1)$? Không có số nào: với mỗi $x < 1$, số $\frac{x + 1}{2}$ lớn hơn số đó mà vẫn nhỏ hơn 1. Nhưng số 1 là cận tốt nhất từ phía trên, dù nó không nằm trong tập. Mục này đặt tên cho những ý tưởng ấy trong một thứ tự bộ phận bất kỳ. Tập sách về giải tích bắt đầu từ chúng: nó mô tả các số thực bằng tính chất mọi tập khác rỗng bị chặn trên đều có cận trên nhỏ nhất. Trong mục này, $(A, \preceq)$ là một tập sắp thứ tự bộ phận.
 
 ## Phần tử lớn nhất và phần tử tối đại
 

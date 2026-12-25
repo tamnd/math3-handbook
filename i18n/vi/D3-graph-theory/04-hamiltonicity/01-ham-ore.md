@@ -1,7 +1,7 @@
 ---
 title: Dirac và Ore
 source: content/D3-graph-theory/04-hamiltonicity/01-ham-ore.md
-source_hash: "e013e1f8"
+source_hash: "20d97bee"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,11 +25,14 @@ Một đồ thị $G$ có ít nhất hai đỉnh có đường đi Hamilton khi 
 Cho $v_1, \dots, v_n$ là một đường đi Hamilton của $G$. Khi đó $y, v_1, \dots, v_n, y$ là một chu trình Hamilton của $G \vee K_1$. Ngược lại, bỏ $y$ khỏi một chu trình Hamilton của $G \vee K_1$. Phần còn lại là một đường đi qua mọi đỉnh của $G$.
 :::
 
+::: lean prop:ham-traceable
+:::
+
 ## Lập luận bắt chéo
 
 Chứng minh định lý Dirac trong D1 có một bước làm phần việc thực sự. Một đường đi qua một số đỉnh khép lại thành một chu trình qua cùng các đỉnh đó khi hai đầu của nó có nhiều láng giềng. Ta tách riêng bước này.
 
-::: lemma lem:ham-crossing (Bổ đề bắt chéo)
+::: lemma lem:ham-crossing (Bổ đề bắt chéo) {lean="none: the crossing argument on a Hamiltonian path is long; the D1 proof of Dirac's theorem has about 200 lines"}
 Cho $G$ có $n \ge 3$ đỉnh, và cho $v_1, \dots, v_n$ là một đường đi Hamilton của $G$. Nếu $v_1$ và $v_n$ không kề nhau và $\deg(v_1) + \deg(v_n) \ge n$, thì $G$ là đồ thị Hamilton.
 :::
 
@@ -51,7 +54,7 @@ Bổ đề bắt chéo với $n = 9$. Đỉnh $v_1$ có các láng giềng $v_2,
 
 Dirac đòi hỏi bậc lớn tại mọi đỉnh. Ore nhận thấy rằng chứng minh chỉ cần bậc lớn tại hai đầu của đường đi, và hai đầu này không kề nhau [@ore1960].
 
-::: theorem thm:ham-ore (Định lý Ore)
+::: theorem thm:ham-ore (Định lý Ore) {lean="none: rests on the crossing lemma"}
 Cho $G$ có $n \ge 3$ đỉnh, và giả sử rằng $\deg(u) + \deg(v) \ge n$ với mọi hai đỉnh $u$ và $v$ không kề nhau. Khi đó $G$ là đồ thị Hamilton.
 :::
 

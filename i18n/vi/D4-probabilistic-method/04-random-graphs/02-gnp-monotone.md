@@ -1,7 +1,7 @@
 ---
 title: Tính chất đơn điệu và ngưỡng
 source: content/D4-probabilistic-method/04-random-graphs/02-gnp-monotone.md
-source_hash: "7a39daf0"
+source_hash: "3955eae4"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $Q$ là một tính chất của các đồ thị trên $[n]$, đóng với 
 Một dãy $Q = (Q_n)$ là tăng, giảm hay không tầm thường khi $Q_n$ có tính chất đó, với mọi $n$ đủ lớn.
 :::
 
+::: lean def:gnp-monotone
+:::
+
 Chứa một tam giác và liên thông là các tính chất tăng, tức là các [tính chất đồ thị tăng]{.idx}, còn không chứa tam giác là một tính chất giảm. Một tính chất tăng không tầm thường chứa $K_n$ nhưng không chứa đồ thị rỗng.
 
 ## Ghép cặp mọi G(n, p) cùng một lúc
@@ -29,7 +32,7 @@ Một mẫu gồm các số ngẫu nhiên đều lồng các đồ thị với m
 Phép ghép cặp với $n = 6$, $p = 0.3$ và $p' = 0.6$ (hạt giống 17). (a) Một số đều $U_e$ trên mỗi cặp. (b) $G_p$ (nét liền) gồm các cặp có $U_e \le p$, và $G_{p'}$ thêm các cặp nét đứt có $p < U_e \le p'$.
 :::
 
-::: proposition prop:gnp-monotone-coupling (Xác suất của một tính chất tăng tăng theo p)
+::: proposition prop:gnp-monotone-coupling (Xác suất của một tính chất tăng tăng theo p) {lean="none: a coupling with uniform variables, not in Mathlib's `binomialRandom` API"}
 Cho $(U_e)$ là các biến ngẫu nhiên đều độc lập trên $[0, 1]$, mỗi biến cho một cặp $e$ của $[n]$, và với $0 \le p \le 1$, gọi $G_p$ là đồ thị có các cạnh $\{e : U_e \le p\}$.
 
 1. Mỗi $G_p$ có phân phối của $G(n, p)$, và $G_p \subseteq G_q$ với $p \le q$.
@@ -50,7 +53,7 @@ Phần 3. Nếu mọi $U_e$ nằm trong $(p, q]$ thì $G_p$ rỗng và $G_q$ đ�
 
 Hàm $p \mapsto \mathbb{P}_p(Q)$ là một đa thức:
 $$ \mathbb{P}_p(Q) = \sum_{G \in Q} p^{e(G)} (1 - p)^{N - e(G)} . $$ {#eq:gnp-polynomial}
-Với một $Q$ tăng không tầm thường, nó đi từ 0 đến 1 và tăng chặt, nên có đúng một $p^*$ trong $(0, 1)$ có $\mathbb{P}_{p^*}(Q) = 1/2$.
+Với một $Q$ tăng không tầm thường, nó đi từ 0 đến 1 và tăng ngặt, nên có đúng một $p^*$ trong $(0, 1)$ có $\mathbb{P}_{p^*}(Q) = 1/2$.
 
 ## Hàm ngưỡng
 
@@ -61,6 +64,9 @@ Cho $Q = (Q_n)$ là một tính chất tăng không tầm thường. Một hàm 
 2. nếu $p / p^* \to \infty$ thì $\mathbb{P}_p(Q_n) \to 1$.
 :::
 
+::: lean def:gnp-threshold
+:::
+
 Một ngưỡng là một cấp độ lớn: với $p^*$ là ngưỡng, mỗi $a p^*$ với một hằng số $a > 0$ cũng là một ngưỡng.
 
 ::: example ex:gnp-has-edge (Tính chất có một cạnh)
@@ -69,7 +75,7 @@ $$ 1 - e^{-pN} \le \mathbb{P}_p(Q) \le pN . $$
 Vậy $1/n^2$ là một ngưỡng, vì $pN \sim pn^2/2$. Tại $p = a / n^2$, số cạnh hội tụ tới phân phối Poisson với trung bình $a/2$ theo @thm:poisson-limit, nên $\mathbb{P}_{a / n^2}(Q) \to 1 - e^{-a/2}$. Xác suất thay đổi trên cả miền $p = \Theta(1/n^2)$.
 :::
 
-::: theorem thm:gnp-bollobas-thomason (Bollobás và Thomason)
+::: theorem thm:gnp-bollobas-thomason (Bollobás và Thomason) {lean="none: rests on the coupling of prop:gnp-monotone-coupling"}
 Cho $Q$ là một tính chất tăng không tầm thường của các đồ thị trên $[n]$, và cho $p^*$ là giá trị có $\mathbb{P}_{p^*}(Q) = 1/2$. Cho $\omega \ge 1$ là một số thực và $k = \lfloor \omega \rfloor$.
 
 1. Nếu $p \le p^* / \omega$ thì $\mathbb{P}_p(Q) \le (\ln 2) / k$.
@@ -80,7 +86,7 @@ Do đó, với một dãy tăng không tầm thường $Q = (Q_n)$, hàm $p^*(n)
 
 Chứng minh dùng hợp của $k$ bản sao độc lập của $G(n, p)$.
 
-::: lemma lem:gnp-union (Hợp của các bản sao độc lập)
+::: lemma lem:gnp-union (Hợp của các bản sao độc lập) {lean="none: rests on the coupling of prop:gnp-monotone-coupling"}
 Cho $Q$ tăng, cho $k \ge 1$ là một số nguyên, và cho $0 \le p \le 1/k$. Khi đó
 $$ 1 - \mathbb{P}_{kp}(Q) \le \big( 1 - \mathbb{P}_p(Q) \big)^k . $$ {#eq:gnp-union}
 :::

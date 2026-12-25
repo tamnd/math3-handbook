@@ -1,7 +1,7 @@
 ---
 title: Chỉnh hợp
 source: content/D1-discrete-mathematics/02-permutations-combinations/01-arrangements.md
-source_hash: "163c7817"
+source_hash: "b5d0bff0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Một cách sắp xếp đặt một số đối tượng thành một hàng, v�
 Cho $A$ là một tập hữu hạn. Một **hoán vị** của $A$ là một song ánh từ $A$ tới $A$. Với $A = [n]$, ta viết hoán vị $\sigma$ dưới dạng từ $\sigma(1)\sigma(2)\cdots\sigma(n)$, từ này chứa mỗi phần tử của $[n]$ đúng một lần. Tổng quát hơn, với $0 \le k \le \lvert A \rvert$, một [chỉnh hợp]{.idx} chập $k$ của $A$ là một từ độ dài $k$ trên $A$ có $k$ chữ cái đôi một khác nhau.
 :::
 
+::: lean def:permutation
+:::
+
 Các hoán vị của $[3]$ là sáu từ 123, 132, 213, 231, 312 và 321, chính là các lá của @fig:permutations-tree khi thay $a, b, c$ bằng $1, 2, 3$. Từ 121 là một từ độ dài 3 trên $[3]$ nhưng không phải là một hoán vị: chữ cái 1 xuất hiện hai lần và chữ cái 3 không xuất hiện lần nào. Một chỉnh hợp chập $k$ cũng chính là một đơn ánh từ $[k]$ tới $A$, nhờ song ánh giữa các từ và các hàm ở Chương 1.
 
 ::: definition def:falling-factorial (Giai thừa giảm)
 Với các số nguyên $n$ và $k \ge 0$, **giai thừa giảm** là
 $$ n^{\underline{k}} = n (n - 1) (n - 2) \cdots (n - k + 1) , $$
 tích của $k$ thừa số bắt đầu từ $n$ và giảm dần mỗi lần 1 đơn vị. Với $k = 0$, tích là tích rỗng và $n^{\underline{0}} = 1$.
+:::
+
+::: lean def:falling-factorial
 :::
 
 Chẳng hạn, $8^{\underline{3}} = 8 \cdot 7 \cdot 6 = 336$, $5^{\underline{5}} = 120$ và $3^{\underline{5}} = 3 \cdot 2 \cdot 1 \cdot 0 \cdot (-1) = 0$. Tổng quát, $n^{\underline{n}} = n!$, và $n^{\underline{k}} = 0$ khi $0 \le n < k$, vì khi đó một trong các thừa số bằng 0. Ký hiệu có gạch dưới số mũ lấy từ [@graham1994]; các sách khác viết $(n)_k$ hoặc $P(n, k)$.
@@ -43,6 +49,9 @@ Một tập hữu hạn có $n$ phần tử có đúng $n!$ hoán vị.
 
 ::: proof
 Đặt $\lvert A \rvert = n$. Một song ánh từ $A$ tới $A$ là một đơn ánh, nên theo @thm:count-injections có nhiều nhất $n^{\underline{n}} = n!$ song ánh như thế. Ngược lại, cho $f \colon A \to A$ là một đơn ánh. Khi đó $f$ là một song ánh từ $A$ lên ảnh $f(A)$ của nó, nên $\lvert f(A) \rvert = n$ theo @prop:cnt-same-size. Các tập $f(A)$ và $A \setminus f(A)$ rời nhau và có hợp là $A$, nên quy tắc cộng cho $\lvert A \setminus f(A) \rvert = n - n = 0$. Do đó $f(A) = A$, và $f$ là toàn ánh. Vậy các hoán vị của $A$ chính là các đơn ánh từ $A$ tới $A$, và có $n!$ hoán vị.
+:::
+
+::: lean thm:count-permutations
 :::
 
 ::: example ex:sel-podium (Bục trao giải và cách xếp hàng)
@@ -70,6 +79,9 @@ Thứ tự từ điển so sánh hai từ như cách một cuốn từ điển l
 2. Tìm $j$ lớn nhất sao cho $a_j > a_i$.
 3. Đổi chỗ $a_i$ và $a_j$.
 4. Đảo ngược thứ tự của $a_{i+1}, \dots, a_n$.
+:::
+
+::: lean alg:next-permutation
 :::
 
 Với 2431, bước 1 tìm được $i = 1$, vì $2 < 4$ và đuôi 431 giảm. Bước 2 tìm được $a_3 = 3$, phần tử cuối cùng lớn hơn 2. Phép đổi chỗ cho 3421, và việc đảo ngược đuôi cho 3124. Không có hoán vị nào nằm giữa 2431 và 3124 theo thứ tự từ điển: các hoán vị bắt đầu bằng 2 kết thúc ở 2431, hoán vị lớn nhất trong số đó, và 3124 là hoán vị nhỏ nhất bắt đầu bằng 3.

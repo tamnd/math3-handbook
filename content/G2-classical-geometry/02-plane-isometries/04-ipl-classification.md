@@ -4,7 +4,7 @@ title: The classification
 
 By @thm:ipl-three-reflections each isometry is a product of at most three reflections. We first find all products of two.
 
-::: proposition prop:ipl-two-reflections (Two reflections)
+::: proposition prop:ipl-two-reflections (Two reflections) {lean="none: the proof is long and is left to a later pass"}
 Let $\ell$ and $m$ be lines.
 
 1. If $\ell$ and $m$ are parallel, let $\mathbf{w}$ be the vector from a point of $\ell$ to the nearest point of $m$. Then $\sigma_m \sigma_\ell = \tau_{2\mathbf{w}}$, the translation by twice the vector from $\ell$ to $m$.
@@ -32,13 +32,16 @@ Products of three reflections give one new type.
 A **glide reflection** is a map $\tau_{\mathbf{v}} \sigma_\ell$, where $\ell$ is a line and $\mathbf{v} \ne 0$ is a vector parallel to $\ell$. The line $\ell$ is its [axis]{.idx sub="of a glide reflection"}.
 :::
 
+::: lean def:ipl-glide
+:::
+
 The reflection and the translation commute, since $\sigma_\ell(x + \mathbf{v}) = \sigma_\ell(x) + \mathbf{v}$ when $\mathbf{v}$ is parallel to $\ell$. A glide reflection has no fixed point, because it moves each point of $\ell$ by $\mathbf{v}$ and each other point across $\ell$. Its square is the translation $\tau_{2\mathbf{v}}$. A trail of footprints in the sand is the pattern of a glide reflection, as in @fig:ipl-glide.
 
 ::: figure fig:ipl-glide {fig=g2-ipl-glide width=0.85}
 Footprints along the axis $\ell$ of a glide reflection $g$. The map $g$ moves each left foot to the next right foot and each right foot to the next left foot. The map $g^2$ is the translation that moves each foot to the next foot of the same side.
 :::
 
-::: theorem thm:ipl-chasles (Classification of plane isometries)
+::: theorem thm:ipl-chasles (Classification of plane isometries) {lean="none: the proof is long and is left to a later pass"}
 Each isometry of the plane is exactly one of the following:
 
 1. the identity;

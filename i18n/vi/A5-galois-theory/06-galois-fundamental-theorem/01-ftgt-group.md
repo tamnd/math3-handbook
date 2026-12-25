@@ -1,7 +1,7 @@
 ---
 title: Nhóm Galois
 source: content/A5-galois-theory/06-galois-fundamental-theorem/01-ftgt-group.md
-source_hash: "6195019b"
+source_hash: "eb1e2026"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ $$ \operatorname{Gal}(L/K) = \operatorname{Aut}(L/K) $$
 gồm các tự đẳng cấu trường của $L$ giữ cố định mọi phần tử của $K$, với phép hợp thành.
 :::
 
+::: lean def:ftgt-galois-group
+:::
+
 Cái tên chủ yếu được dùng khi $L/K$ là một mở rộng Galois, định nghĩa ở @sec:ftgt-galois, và một số sách chỉ dùng nó cho trường hợp đó. Với các mở rộng khác, nhóm quá nhỏ để nói được nhiều. Với $L = \mathbb{Q}(\sqrt[3]{2})$, nhóm là tầm thường (@ex:splf-cbrt2-trivial), dù $[L : \mathbb{Q}] = 3$. Theo @prop:sepn-aut-equality, luôn có $\lvert\operatorname{Gal}(L/K)\rvert \le [L : K]$, với dấu bằng đúng khi $L/K$ chuẩn tắc và tách được.
 
-Một phần tử của $\operatorname{Gal}(L/K)$ là một ánh xạ tuyến tính của $L$ xem như một không gian vectơ trên $K$, vì nó giữ cố định các vô hướng. Nó cũng bảo toàn tích. Vậy nó vừa là một tự đẳng cấu vành vừa là một ánh xạ $K$-tuyến tính, và cả hai cách nhìn đều hữu ích. Cách nhìn tuyến tính cho chặn $\lvert\operatorname{Gal}(L/K)\rvert \le [L : K]$ một chứng minh thứ hai, bằng định lý Dedekind về tính độc lập (@exr:ftgt-dedekind-embeddings).
+Một phần tử của $\operatorname{Gal}(L/K)$ là một ánh xạ tuyến tính của $L$ xem như một không gian vectơ trên $K$, vì nó giữ cố định các vô hướng. Nó cũng bảo toàn tích. Vậy nó vừa là một tự đẳng cấu vành vừa là một ánh xạ $K$-tuyến tính, và cả hai cách nhìn đều hữu ích. Cách nhìn tuyến tính cho cận $\lvert\operatorname{Gal}(L/K)\rvert \le [L : K]$ một chứng minh thứ hai, bằng định lý Dedekind về tính độc lập (@exr:ftgt-dedekind-embeddings).
 
 ## Nhóm của một đa thức
 
@@ -26,6 +29,9 @@ Trong thực hành, phần lớn các nhóm Galois đến từ một đa thức.
 
 ::: definition def:ftgt-poly-group (Nhóm Galois của một đa thức)
 Cho $f \in K[x]$ là một đa thức tách được và $L$ là một trường phân rã của $f$ trên $K$. **Nhóm Galois của một đa thức** $f$ trên $K$ là $\operatorname{Gal}(f) = \operatorname{Gal}(L/K)$. Khi trường cơ sở quan trọng, ta viết $\operatorname{Gal}_K(f)$.
+:::
+
+::: lean def:ftgt-poly-group
 :::
 
 Một trường phân rã khác $L'$ cho một nhóm đẳng cấu: một đẳng cấu $\varphi \colon L \to L'$ trên $K$ tồn tại theo @thm:splf-uniqueness, và $\sigma \mapsto \varphi\sigma\varphi^{-1}$ là một đẳng cấu từ $\operatorname{Gal}(L/K)$ lên $\operatorname{Gal}(L'/K)$.
@@ -48,6 +54,9 @@ Cho $f \in K[x]$ tách được bậc $n$, với các nghiệm $\alpha_1, \dots,
 1. Cho $\alpha, \beta$ là các nghiệm của $g$. Theo @thm:splf-extension, có một đẳng cấu $K(\alpha) \to K(\beta)$ trên $K$ với $\alpha \mapsto \beta$. Trường $L$ là một trường phân rã của $f$ trên cả $K(\alpha)$ lẫn $K(\beta)$, nên theo @thm:splf-uniqueness, đẳng cấu này mở rộng thành một tự đẳng cấu $\sigma$ của $L$. Nó giữ cố định $K$, nên $\sigma \in G$, và $\sigma(\alpha) = \beta$. Vậy các nghiệm của $g$ nằm trong một quỹ đạo. Ngược lại, mọi $\sigma \in G$ gửi một nghiệm của $g$ tới một nghiệm của $g$ (@prop:splf-roots-permuted). Vậy quỹ đạo đúng bằng tập các nghiệm của $g$.
 2. Nếu $f$ bất khả quy, phần 1 với $g = f$ nói rằng tác động là bắc cầu. Giả sử $f = gh$ với $g, h$ có bậc dương, và cho $g_1$ là một nhân tử bất khả quy của $g$. Theo phần 1, các nghiệm của $g_1$ tạo thành một quỹ đạo. Vì $f$ tách được, các nghiệm của $h$ không là nghiệm của $g_1$. Vậy quỹ đạo không phải là toàn bộ tập nghiệm, và tác động không bắc cầu.
 3. Theo định lý quỹ đạo-nhóm con ổn định (A3, @thm:act-orbit-stabilizer), $\lvert G\rvert$ bằng $n$ nhân với cấp của nhóm con ổn định của $\alpha_1$.
+:::
+
+::: lean prop:ftgt-transitive
 :::
 
 Vậy một nhóm hoán vị [[transitive-action|bắc cầu]] là dấu hiệu của một đa thức bất khả quy. Với $f = x^4 - x - 1$ của @ex:rcc-quartic, nhóm là một nhóm con bắc cầu của $S_4$, và cấp của nó là một bội của 4. Chương 10 chỉ ra rằng nó là toàn bộ $S_4$.

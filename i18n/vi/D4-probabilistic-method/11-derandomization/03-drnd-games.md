@@ -1,7 +1,7 @@
 ---
 title: "Định lý Erdős-Selfridge"
 source: content/D4-probabilistic-method/11-derandomization/03-drnd-games.md
-source_hash: "995614a7"
+source_hash: "c82b06af"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong một trò chơi, các nước đi của đối thủ không ngẫu nhiên
 
 ## Trò chơi Maker-Breaker
 
-::: definition def:drnd-maker-breaker (Trò chơi Maker-Breaker)
+::: definition def:drnd-maker-breaker (Trò chơi Maker-Breaker) {lean="none: games and strategies are not modeled"}
 Cho $V$ là một tập hữu hạn các điểm, và cho $\mathcal{F}$ là một họ các tập con của $V$, gọi là các tập thắng. Trong **trò chơi Maker-Breaker** trên $(V, \mathcal{F})$, hai người chơi Maker và Breaker lần lượt đi, và Maker đi trước. Mỗi nước đi, một người chơi chiếm một điểm mà chưa ai chiếm. Maker thắng nếu Maker chiếm hết các điểm của một tập thắng nào đó. Breaker thắng nếu mọi điểm đã bị chiếm và Maker không có tập thắng nào.
 :::
 
@@ -29,7 +29,7 @@ Với một điểm tự do $y$, gọi trọng số $w(y)$ là tổng của $2^{
 2. chiếm một điểm tự do có trọng số lớn nhất
 :::
 
-::: theorem thm:drnd-erdos-selfridge (Erdős và Selfridge)
+::: theorem thm:drnd-erdos-selfridge (Erdős và Selfridge) {lean="none: rests on def:drnd-maker-breaker"}
 Cho $\mathcal{F}$ là một họ các tập thắng trên một tập hữu hạn $V$ với
 $$ \sum_{A \in \mathcal{F}} 2^{-\lvert A \rvert} < \frac12 . $$ {#eq:drnd-es-condition}
 Khi đó chiến lược của @alg:drnd-breaker giúp Breaker thắng trò chơi Maker-Breaker trên $(V, \mathcal{F})$.
@@ -90,7 +90,7 @@ Hàm thế trong một ván 40 nước đi trên 40 điểm, với 120 tập th�
 
 Cho các điểm là các cạnh của $K_n$, và các tập thắng là các tập cạnh của các bản sao $K_k$. Cuối ván, Maker có khoảng một nửa số cạnh. Một nửa ngẫu nhiên sẽ chứa một clique có kích thước gần $2 \log_2 n$ (@thm:smm-clique-two-point). Breaker có thể ngăn điều này.
 
-::: proposition prop:drnd-ramsey-game (Trò chơi Ramsey)
+::: proposition prop:drnd-ramsey-game (Trò chơi Ramsey) {lean="none: rests on thm:drnd-erdos-selfridge"}
 Cho $n \ge 1$ và $k \ge 3$ là các số nguyên với $k \ge 2 \log_2 n$. Trong trò chơi Maker-Breaker trên các cạnh của $K_n$ với các tập thắng là các bản sao $K_k$, Breaker có một chiến lược thắng.
 :::
 

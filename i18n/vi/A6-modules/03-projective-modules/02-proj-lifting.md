@@ -1,7 +1,7 @@
 ---
 title: Môđun xạ ảnh
 source: content/A6-modules/03-projective-modules/02-proj-lifting.md
-source_hash: "63d2e604"
+source_hash: "c3cdea63"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:proj-projective (Môđun xạ ảnh)
 Một $R$-môđun trái $P$ là một **môđun xạ ảnh** khi với mọi đồng cấu toàn ánh $p: M \to N$ của các $R$-môđun trái và mọi đồng cấu $f: P \to N$, có một đồng cấu $g: P \to M$ với $pg = f$.
+:::
+
+::: lean def:proj-projective
 :::
 
 Theo @lem:proj-free-lift, mọi môđun tự do đều xạ ảnh. Nói chung ánh xạ nâng không duy nhất, và định nghĩa chỉ đòi hỏi một ánh xạ nâng. Để chỉ ra một môđun không xạ ảnh, ta cần một toàn ánh và một ánh xạ không có ánh xạ nâng. Môđun $\mathbb{Z}/2$ trên $\mathbb{Z}$ là một môđun như vậy (@fig:proj-opening): một ánh xạ nâng của ánh xạ đồng nhất của $\mathbb{Z}/2$ qua $\mathbb{Z} \to \mathbb{Z}/2$ sẽ là một đồng cấu $g: \mathbb{Z}/2 \to \mathbb{Z}$ với $g(1) \neq 0$, nhưng $2g(1) = g(0) = 0$ buộc $g(1) = 0$.
@@ -37,6 +40,9 @@ Nếu $P$ được sinh bởi $n$ phần tử thì có thể lấy $F$ trong 3 v
 3 và 4 tương đương theo @thm:lmod-summands-idempotents. Một phân tích $F = P \oplus Q$ cho phép chiếu $e$ lên $P$ dọc theo $Q$, một lũy đẳng với $eF = P$. Một lũy đẳng $e$ cho $F = eF \oplus (1 - e)F$.
 :::
 
+::: lean thm:proj-equivalent
+:::
+
 Mỗi dạng có công dụng riêng. Dạng thứ nhất là định nghĩa, và là dạng cần kiểm tra khi có sẵn một ánh xạ. Dạng thứ hai nói rằng một toàn ánh lên một môđun xạ ảnh luôn có một lát cắt. Dạng thứ ba cho các ví dụ, và dạng thứ tư biến một môđun xạ ảnh hữu hạn sinh thành một ma trận vuông $e$ với $e^2 = e$, thứ mà @sec:proj-idempotents dùng để tính toán.
 
 Dạng thứ hai cũng giải thích phần cuối của @sec:proj-free. Dãy $0 \to 2\mathbb{Z} \to \mathbb{Z} \to \mathbb{Z}/2 \to 0$ không chẻ ra, nên $\mathbb{Z}/2$ không xạ ảnh trên $\mathbb{Z}$. Dãy $0 \to Se_{22} \to S \to k^2 \to 0$ trên $S = M_2(k)$ chẻ ra, và trong @sec:proj-examples, môđun cột $k^2$ hóa ra là xạ ảnh.
@@ -55,6 +61,9 @@ Một tổng trực tiếp $P = \bigoplus_{i \in I} P_i$ của các $R$-môđun 
 Giả sử mỗi $P_i$ là xạ ảnh. Cho $p: M \to N$ là toàn ánh và $f: P \to N$. Với mỗi $i$, thu hẹp $f_i$ của $f$ lên $P_i$ nâng được thành $g_i: P_i \to M$ với $pg_i = f_i$. Một đồng cấu đi ra từ một tổng trực tiếp được cho bởi một họ bất kỳ các đồng cấu đi ra từ các hạng tử, nên có $g: P \to M$ có thu hẹp lên mỗi $P_i$ là $g_i$. Khi đó $pg$ và $f$ trùng nhau trên mỗi $P_i$, nên $pg = f$.
 
 Ngược lại, giả sử $P$ là xạ ảnh, và cố định $j$. Theo dạng 3, $P \oplus Q = F$ với $F$ tự do. Khi đó $P_j \oplus \bigl(\bigoplus_{i \neq j} P_i \oplus Q\bigr) = F$, nên $P_j$ là một hạng tử trực tiếp của $F$, và nó xạ ảnh theo dạng 3.
+:::
+
+::: lean prop:proj-direct-sum
 :::
 
 Nói riêng, một hạng tử trực tiếp của một môđun xạ ảnh là xạ ảnh, và $P \oplus Q$ là xạ ảnh khi $P$ và $Q$ là xạ ảnh. Tập chỉ số $I$ có thể vô hạn. Một môđun xạ ảnh không hữu hạn sinh là một hạng tử của một môđun tự do có hạng vô hạn.

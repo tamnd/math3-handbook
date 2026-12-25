@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/03-random-variables/exercises.md
-source_hash: "3ef6aefe"
+source_hash: "600de234"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,6 +107,9 @@ example (μ : Measure ℝ) [IsProbabilityMeasure μ] :
 ```
 
 Định lý nào của chương này nói rằng điểm $x$ của mệnh đề thứ hai cho một cận trên của trung vị $F^{-1}(\frac12)$?
+:::
+
+::: lean exr:rv-lean-cdf-limits
 :::
 
 ::: exercise exr:rv-ecdf-compute {level=2 compute=true}

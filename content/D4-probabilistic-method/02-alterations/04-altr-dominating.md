@@ -6,9 +6,12 @@ title: Dominating sets
 A set $D$ of vertices of a graph $G$ is a **dominating set** if each vertex of $G$ is in $D$ or has a neighbor in $D$. The [domination number]{.idx} $\gamma(G)$ is the least size of a dominating set of $G$.
 :::
 
+::: lean def:altr-dominating-set
+:::
+
 The set of all vertices dominates, so $\gamma(G) \le n$. Let $\Delta$ be the maximum degree. Each vertex dominates at most $\Delta + 1$ vertices, so $\gamma(G) \ge n / (\Delta + 1)$. A random set dominates most vertices when its vertices have many neighbors, and a repair step adds the vertices that it misses.
 
-::: theorem thm:altr-dominating (Dominating sets by a random set)
+::: theorem thm:altr-dominating (Dominating sets by a random set) {lean="none: a random set with a real probability and the estimate `(1 - p)^(δ + 1) ≤ exp(-p(δ + 1))`; the proof is long"}
 Let $G$ be a graph with $n$ vertices and minimum degree $\delta$. Then
 $$ \gamma(G) \le \frac{n \bigl( 1 + \ln(\delta + 1) \bigr)}{\delta + 1} . $$ {#eq:altr-dominating}
 :::
@@ -112,7 +115,7 @@ for left > 0 {
 return d
 ```
 
-::: proposition prop:altr-greedy-dominating (The greedy bound)
+::: proposition prop:altr-greedy-dominating (The greedy bound) {lean="none: an algorithm and its analysis; algorithms are not modeled"}
 Let $G$ have $n$ vertices and minimum degree $\delta$. @alg:altr-greedy-dominating returns a dominating set with fewer than
 $$ 1 + \frac{n \bigl( 1 + \ln(\delta + 1) \bigr)}{\delta + 1} $$
 vertices.
@@ -134,7 +137,7 @@ Dominating sets of graphs $G(400, q)$, as a part of $n$, against the minimum deg
 
 For a fixed $\delta$, the bound of @thm:altr-dominating is close to the truth for some graphs. N. Alon proved this with a random construction [@alon1990].
 
-::: proposition prop:altr-dominating-sharp (Alon)
+::: proposition prop:altr-dominating-sharp (Alon) {lean="none: a random construction with an asymptotic bound; the proof is long"}
 For each $\delta \ge 1$ there are graphs $G$ with minimum degree $\delta$, and with as many vertices $n$ as we like, such that
 $$ \gamma(G) \ge (1 + o(1)) \frac{n \ln(\delta + 1)}{\delta + 1} , $$
 where $o(1)$ tends to 0 as $\delta \to \infty$.

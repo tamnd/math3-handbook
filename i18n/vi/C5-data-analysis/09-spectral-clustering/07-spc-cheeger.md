@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Cheeger"
 source: content/C5-data-analysis/09-spectral-clustering/07-spc-cheeger.md
-source_hash: "fdcefda5"
+source_hash: "92b383ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \varphi(S) = \frac{w(S, \bar S)}{\min(\operatorname{vol} S, \operatorname{vol
 và độ dẫn của đồ thị là $\varphi(G) = \min_S \varphi(S)$.
 :::
 
+::: lean def:spc-conductance
+:::
+
 Độ dẫn là một lát cắt chuẩn hóa chỉ tính phía nhỏ hơn. Vì $1 / \min(a, b) \le 1/a + 1/b \le 2 / \min(a, b)$ với $a, b > 0$, ta có $\varphi(S) \le \operatorname{Ncut}(S, \bar S) \le 2 \varphi(S)$. Với bước ngẫu nhiên của @sec:spc-laplacians, $\varphi(S)$ là xác suất để một bước đi từ phân phối dừng, với điều kiện bắt đầu ở phía nhỏ hơn, rời khỏi phía đó. Một độ dẫn nhỏ là một nút thắt cổ chai đối với bước ngẫu nhiên [@sinclair1989].
 
 ::: lemma lem:spc-cheeger-easy (Nửa dễ)
@@ -26,11 +29,14 @@ $\lambda_2(L_{\mathrm{sym}}) \le 2 \varphi(G)$.
 Với mỗi $S$, @thm:spc-ncut-relaxation cho $\lambda_2(L_{\mathrm{sym}}) \le \operatorname{Ncut}(S, \bar S) \le 2 \varphi(S)$. Lấy $S$ với $\varphi(S) = \varphi(G)$.
 :::
 
+::: lean lem:spc-cheeger-easy
+:::
+
 ## Lát cắt quét
 
 Nửa khó làm tròn một vectơ thành một tập bằng một ngưỡng. Một vectơ $y$ và một số $t$ cho tập mức $\{ i : y_i > t \}$. Khi $t$ giảm, các tập mức lớn dần, mỗi lần một đỉnh, theo thứ tự của các phần tử.
 
-::: proposition prop:spc-sweep (Một tập mức tốt)
+::: proposition prop:spc-sweep (Một tập mức tốt) {lean="none: Mathlib không có thể tích hay độ dẫn của một tập đỉnh trong một đồ thị có trọng số, cũng không có phép quét qua các tập mức của một vectơ"}
 Cho $y \in \mathbb{R}^n$ với $y \ge 0$, $y \ne 0$ và $\operatorname{vol} \{ i : y_i > 0 \} \le \operatorname{vol} V / 2$. Khi đó có một tập mức $S_t = \{ i : y_i^2 > t \}$ với $0 \le t < \max_i y_i^2$ thỏa $\varphi(S_t) \le \sqrt{2 R(y)}$, trong đó $R$ là thương Rayleigh của @eq:spc-lambda2.
 :::
 
@@ -64,6 +70,9 @@ $$ (z_i - z_j)^2 \ge (z^+_i - z^+_j)^2 + (z^-_i - z^-_j)^2 . $$
 Khi $z_i$ và $z_j$ cùng dấu, một số hạng ở vế phải bằng 0 và số hạng kia bằng vế trái. Khi $z_i > 0 > z_j$, vế trái là $(z_i + \lvert z_j \rvert)^2 \ge z_i^2 + z_j^2$, chính là vế phải. Lấy tổng theo các cạnh được $z^{\mathsf T} L z \ge (z^+)^{\mathsf T} L z^+ + (z^-)^{\mathsf T} L z^-$. Giá của $z^+$ và $z^-$ rời nhau, nên $z^{\mathsf T} D z = (z^+)^{\mathsf T} D z^+ + (z^-)^{\mathsf T} D z^-$. Với $a_1, a_2 \ge 0$ và $b_1, b_2 > 0$, $(a_1 + a_2) / (b_1 + b_2) \ge \min(a_1 / b_1, a_2 / b_2)$. Vậy một trong hai vectơ $z^+$ và $z^-$ khác không và có thương Rayleigh không quá $R(z) \le \lambda_2$. Nếu một trong hai bằng không, vectơ kia bằng $\pm z$.
 
 Gọi vectơ này là $y$. Giá của nó có thể tích không quá $\operatorname{vol} V / 2$, nên @prop:spc-sweep áp dụng được và cho một tập mức $S$ với $\varphi(S) \le \sqrt{2 \lambda_2}$. Với $y = z^+$ các tập mức là $\{ i : g_i > m + \sqrt t \}$, gồm các đỉnh cuối cùng theo thứ tự. Với $y = z^-$ chúng là $\{ i : g_i < m - \sqrt t \}$, gồm các đỉnh đầu tiên. Vì $\varphi(S) = \varphi(\bar S)$, trong cả hai trường hợp có một tập $\{v_1, \dots, v_j\}$ có độ dẫn không quá $\sqrt{2 \lambda_2}$.
+:::
+
+::: lean thm:spc-cheeger
 :::
 
 Cả hai vế của bất đẳng thức đều chặt, sai khác hằng số. Với đồ thị siêu lập phương $Q_d$ vế trái đạt được: $\lambda_2 = 2/d$ và $\varphi = 1/d$. Với chu trình $C_n$ có $n$ chẵn, $\lambda_2 = 1 - \cos(2\pi/n)$ xấp xỉ $2 \pi^2 / n^2$, trong khi $\varphi = 2/n$ xấp xỉ $\sqrt{2 \lambda_2} / \pi$. Vậy không thể bỏ căn bậc hai (@exr:spc-cheeger-tight).

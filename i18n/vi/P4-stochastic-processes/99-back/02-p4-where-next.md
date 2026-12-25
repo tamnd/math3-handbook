@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/P4-stochastic-processes/99-back/02-p4-where-next.md
-source_hash: "33822e39"
+source_hash: "754a64b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,8 +26,8 @@ Cuốn C13 Phương pháp Monte Carlo chạy phương pháp Monte Carlo xích Ma
 
 ## D15 và D18
 
-Cuốn D15 Thuật toán ngẫu nhiên dùng các xích để lấy mẫu và để đếm. Nó chặn thời gian chạy của một bộ lấy mẫu bằng phép ghép cặp và độ dẫn của Chương 4, và nó nghiên cứu các bước ngẫu nhiên trên đồ thị bằng các hàm điều hòa của Chương 3. Cuốn D18 Đồ thị ngẫu nhiên khám phá một đồ thị ngẫu nhiên từ một đỉnh, và quá trình khám phá đó là một quá trình phân nhánh. Nó tìm thành phần khổng lồ bằng tổng số hậu duệ của Chương 8.
+Cuốn D15 Thuật toán ngẫu nhiên dùng các xích để lấy mẫu và để đếm. Nó chặn thời gian chạy của một bộ lấy mẫu bằng phép ghép cặp và độ dẫn của Chương 4, và nó nghiên cứu các bước ngẫu nhiên trên đồ thị bằng các hàm điều hòa của Chương 3. Cuốn D18 Đồ thị ngẫu nhiên khám phá một đồ thị ngẫu nhiên từ một đỉnh, và quá trình khám phá đó là một quá trình phân nhánh. Nó tìm thành phần khổng lồ bằng tổng số con cháu của Chương 8.
 
 ## Sách
 
-Cuốn Markov Chains của Norris trình bày các Chương 2, 3 và 6 với nhiều ví dụ [@norris1997]. Cuốn Essentials of Stochastic Processes của Durrett trình bày các xích, các quá trình Poisson, lý thuyết đổi mới và các hàng đợi ở mức nhẹ hơn [@durrett2016]. Cuốn Probability: Theory and Examples của ông trình bày phần lớn cuốn sách này với chứng minh đầy đủ [@durrett2019]. Cuốn Markov Chains and Mixing Times của Levin, Peres và Wilmer đi tiếp Chương 4 [@levin2017]. Cuốn Poisson Processes của Kingman đi tiếp Chương 5 [@kingman1993]. Cuốn Brownian Motion của Mörters và Peres đi tiếp các Chương 10 đến 12 [@morters2010]. Cuốn Convergence of Probability Measures của Billingsley đưa Chương 13 tới các phân phối trên không gian quỹ đạo [@billingsley1999].
+Cuốn Markov Chains của Norris trình bày các Chương 2, 3 và 6 với nhiều ví dụ [@norris1997]. Cuốn Essentials of Stochastic Processes của Durrett trình bày các xích, các quá trình Poisson, lý thuyết đổi mới và các hàng đợi ở mức nhẹ hơn [@durrett2016]. Cuốn Probability: Theory and Examples của ông trình bày phần lớn cuốn sách này với chứng minh đầy đủ [@durrett2019]. Cuốn Markov Chains and Mixing Times của Levin, Peres và Wilmer đi tiếp Chương 4 [@levin2017]. Cuốn Poisson Processes của Kingman đi tiếp Chương 5 [@kingman1993]. Cuốn Brownian Motion của Mörters và Peres đi tiếp các Chương 10 đến 12 [@morters2010]. Cuốn Convergence of Probability Measures của Billingsley đi tiếp Chương 13 tới các không gian quỹ đạo có bước nhảy [@billingsley1999].

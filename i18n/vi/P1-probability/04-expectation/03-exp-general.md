@@ -1,7 +1,7 @@
 ---
 title: Định nghĩa tổng quát
 source: content/P1-probability/04-expectation/03-exp-general.md
-source_hash: "4b631cdd"
+source_hash: "3a047b69"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $X \ge 0$ là một biến ngẫu nhiên trên một không gian xác suất
 $$ \mathbb{E}[X] = \lim_{n \to \infty} \mathbb{E}[\psi_n(X)] \in [0, \infty] $$
 của một dãy tăng. Bây giờ cho $X$ là một biến ngẫu nhiên bất kỳ, và đặt $X^+ = \max(X, 0)$ và $X^- = \max(-X, 0)$, sao cho $X = X^+ - X^-$ và $|X| = X^+ + X^-$. Ta nói $X$ **khả tích** khi $\mathbb{E}[|X|] < \infty$. Khi đó $\mathbb{E}[X^+]$ và $\mathbb{E}[X^-]$ hữu hạn, và kỳ vọng của $X$ là
 $$ \mathbb{E}[X] = \mathbb{E}[X^+] - \mathbb{E}[X^-] . $$
+:::
+
+::: lean def:expectation-general
 :::
 
 Kỳ vọng của $X$ là tích phân của $X$ trên $\Omega$ theo $\mathbb{P}$, và nó cũng được viết là $\int_\Omega X \, d\mathbb{P}$. Mỗi $\mathbb{E}[\psi_n(X)]$ chỉ dùng các xác suất $\mathbb{P}(a \le X < b)$ và $\mathbb{P}(X \ge n)$. Vậy kỳ vọng chỉ phụ thuộc vào phân phối của $X$: hai biến ngẫu nhiên có cùng phân phối thì có cùng kỳ vọng, hoặc cùng không có kỳ vọng.

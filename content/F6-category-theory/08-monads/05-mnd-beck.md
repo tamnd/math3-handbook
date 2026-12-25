@@ -11,6 +11,9 @@ A **split coequalizer** in a category is a diagram of morphisms $f, g \colon A \
 $$ e \circ f = e \circ g , \qquad e \circ s = 1_C , \qquad f \circ t = 1_B , \qquad g \circ t = s \circ e . $$
 :::
 
+::: lean def:mnd-split-coequalizer
+:::
+
 The name is justified: $e$ is a [[coequalizer]] of $f$ and $g$. Let $h \colon B \to Z$ satisfy $h \circ f = h \circ g$. Then
 $$ h = h \circ f \circ t = h \circ g \circ t = h \circ s \circ e , $$
 so $h$ factors through $e$ by $h \circ s$. The factorization is unique, since $e$ is a [[split-epimorphism|split epimorphism]] and so an epimorphism (@def:cat-split). The four equations are equations between composites, so every functor sends a split coequalizer to a split coequalizer. This is the reason for the definition: split coequalizers are coequalizers that every functor preserves. @fig:mnd-split draws the diagram and the main instance.
@@ -31,6 +34,9 @@ Let $G \colon \mathcal{D} \to \mathcal{C}$ be a functor. A pair $f, g \colon A \
 
 ::: definition def:mnd-monadic (Monadic functor)
 A functor $G \colon \mathcal{D} \to \mathcal{C}$ is **monadic** when it has a left adjoint $F$ and the comparison functor $K \colon \mathcal{D} \to \mathcal{C}^T$ of the monad $T = G F$ is an [[equivalence-of-categories|equivalence of categories]].
+:::
+
+::: lean def:mnd-monadic
 :::
 
 So the objects of $\mathcal{D}$ are the algebras for $T$, up to equivalence. Three instances follow.
@@ -55,9 +61,12 @@ By step 3, $k = h \circ \varepsilon_Y$ for some $h \colon Y \to Y'$. Then $G(h) 
 5. *Conclusion.* $K$ is fully faithful and [[essentially-surjective-functor|essentially surjective]], so it is an equivalence (@thm:eqv-criterion).
 :::
 
+::: lean thm:mnd-beck
+:::
+
 ## Algebraic categories are monadic
 
-::: proposition prop:mnd-grp-monadic (Groups, rings and modules are monadic)
+::: proposition prop:mnd-grp-monadic (Groups, rings and modules are monadic) {lean="none: Mathlib has the theorem of Beck but not its hypotheses for groups, rings and modules, and each case needs the creation of split coequalizers, which is long"}
 The forgetful functors from $\mathsf{Grp}$, $\mathsf{CRing}$ and $\mathsf{Mod}_R$ to $\mathsf{Set}$ are monadic.
 :::
 
@@ -81,6 +90,9 @@ The forgetful functor $U \colon \mathsf{Top} \to \mathsf{Set}$ has a left adjoin
 The left adjoint is the discrete space functor $D$ (@prop:adj-discrete-indiscrete). The bijection of the adjunction sends a map to itself, so the unit and the counit are identity maps. So the monad $U D$ is the identity monad. By the third instance after @thm:mnd-initial-terminal, $K = U$, which is not full. So $K$ is not an equivalence.
 
 In terms of @thm:mnd-beck, $U$ does not reflect coequalizers of $U$-split pairs. Let $Y$ be the discrete space on $\{0, 1\}$ and $Y'$ the indiscrete space. The identity map $q \colon Y \to Y'$ coequalizes the pair $1_Y, 1_Y$, and $U(q)$ is a split coequalizer of $1, 1$ in $\mathsf{Set}$. But $1_Y$ does not factor through $q$, since the identity map $Y' \to Y$ is not continuous.
+:::
+
+::: lean prop:mnd-top-not-monadic
 :::
 
 So the algebras for the monad of a forgetful functor see only the operations and the equations. A topology is not of this form. @sec:mnd-ultrafilter shows that compact Hausdorff spaces are of this form, with ultrafilters in place of lists.

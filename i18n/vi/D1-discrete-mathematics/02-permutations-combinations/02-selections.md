@@ -1,7 +1,7 @@
 ---
 title: Chọn không kể thứ tự
 source: content/D1-discrete-mathematics/02-permutations-combinations/02-selections.md
-source_hash: "301a6ea4"
+source_hash: "83428e7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một ủy ban 3 người chọn từ 8 người không có ai giành vàng hay 
 
 ::: definition def:combination (Tổ hợp)
 Cho $A$ là một tập hữu hạn và $k \ge 0$ là một số nguyên. Một **tổ hợp** chập $k$ của $A$, còn gọi là một tập con $k$ phần tử của $A$, là một tập con của $A$ có đúng $k$ phần tử. Ta viết $\binom{A}{k}$ cho tập tất cả các tập con $k$ phần tử của $A$.
+:::
+
+::: lean def:combination
 :::
 
 Các tập con 2 phần tử của $[4]$ là $\{1,2\}$, $\{1,3\}$, $\{1,4\}$, $\{2,3\}$, $\{2,4\}$ và $\{3,4\}$, tất cả là sáu tập. Một chỉnh hợp chập 2 như 31 cho tập con $\{1, 3\}$, và 13 cũng vậy. Mỗi tập con 2 phần tử đến từ 2 chỉnh hợp, và có $4^{\underline{2}} = 12$ chỉnh hợp, nên có $12 / 2 = 6$ tập con.
@@ -60,6 +63,9 @@ Cho $m, n \ge 0$. Số đường đi trên lưới từ $(0, 0)$ tới $(m, n)$ 
 
 ::: proof
 Ghi một đường đi thành từ gồm các bước của nó, một từ độ dài $m + n$ trên $\{\mathrm{E}, \mathrm{N}\}$ có đúng $m$ chữ cái E. Đường đi và từ xác định lẫn nhau, nên đây là một song ánh. Đến lượt mình, một từ như thế được xác định bởi tập các vị trí chứa E, một tập con $m$ phần tử của $[m + n]$, và mỗi tập con $m$ phần tử cho một từ. Vậy số đường đi bằng số tập con $m$ phần tử của $[m + n]$, tức là $\binom{m + n}{m}$ theo @thm:count-combinations.
+:::
+
+::: lean prop:sel-lattice-paths
 :::
 
 @fig:lattice-paths (a) vẽ một đường đi và từ của nó.

@@ -49,7 +49,7 @@ title: Solutions
 :::
 
 ::: solution exr:rn-lines-planes
-1. The direction is $(2, 0, 4) - (1, 2, 3) = (1, -2, 1)$, so the line is the set of the points $(1 + t, 2 - 2t, 3 + t)$. On the plane, $(1 + t) + (2 - 2t) + (3 + t) = 6$ for each $t$, which is never 3. So the line does not meet the plane: its direction is orthogonal to the normal vector $(1, 1, 1)$, and the line runs parallel to the plane $x + y + z = 6$. On the second plane, $2(1 + t) + (2 - 2t) + (3 + t) = 7 + t$, which is 3 for $t = -4$. So the line meets it at $(-3, 10, -1)$.
+1. The direction is $(2, 0, 4) - (1, 2, 3) = (1, -2, 1)$, so the line is the set of the points $(1 + t, 2 - 2t, 3 + t)$. On the plane, $(1 + t) + (2 - 2t) + (3 + t) = 6$ for each $t$, which is never 3. So the line does not meet the plane: its direction is orthogonal to the normal vector $(1, 1, 1)$, and the line lies in the parallel plane $x + y + z = 6$. On the second plane, $2(1 + t) + (2 - 2t) + (3 + t) = 7 + t$, which is 3 for $t = -4$. So the line meets it at $(-3, 10, -1)$.
 2. Two directions in the plane are $(0, 1, 1) - (1, 1, 0) = (-1, 0, 1)$ and $(1, 0, 1) - (1, 1, 0) = (0, -1, 1)$. Their cross product is $(1, 1, 1)$, and $(1, 1, 0)$ gives $1 + 1 + 0 = 2$. So the plane is $x + y + z = 2$, which the three points satisfy.
 3. Here $\mathbf{a} = (1, -1, 2, -3, 1)$ with $\lVert \mathbf{a} \rVert^2 = 16$. The distance is $|0 - 8|/4 = 2$, and the foot is $\mathbf{0} + \tfrac{8}{16}\mathbf{a} = (\tfrac12, -\tfrac12, 1, -\tfrac32, \tfrac12)$.
 :::

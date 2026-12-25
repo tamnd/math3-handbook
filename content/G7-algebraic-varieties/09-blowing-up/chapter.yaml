@@ -1,0 +1,5 @@
+title: Blowing up
+budget: 31
+concepts: [blow-up-at-point, exceptional-curve, total-transform, strict-transform, tangent-cone-variety, resolution-of-curve, infinitely-near-point, geometric-genus-plane-curve, divisor-class-on-surface]
+figures: [g7-blw-opening, g7-blw-surface, g7-blw-charts, g7-blw-cone, g7-blw-cusp, g7-blw-a-series, g7-blw-near, g7-blw-noether, g7-blw-cremona, g7-blw-quadric]
+sources: [noether1871, brillnoether1874, duval1934, zariski1939, hironaka1964, kollar2007, fulton1969, harris1992, shafarevich2013, mathlib2026]

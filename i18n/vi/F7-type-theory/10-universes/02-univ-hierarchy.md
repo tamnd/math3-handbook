@@ -1,7 +1,7 @@
 ---
 title: "Các hệ thứ bậc"
 source: content/F7-type-theory/10-universes/02-univ-hierarchy.md
-source_hash: "5032427c"
+source_hash: "00b3835d"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Martin-Löf phát biểu các vũ trụ sau này của ông theo phong cách nà
 
 ::: definition def:univ-cumulative (Vũ trụ tích lũy)
 Một tháp các vũ trụ $U_0 : U_1 : U_2 : \cdots$ là một hệ thứ bậc **vũ trụ tích lũy** nếu mỗi kiểu của một vũ trụ cũng là một kiểu của mọi vũ trụ ở trên nó: từ $\Gamma \vdash A : U_i$ và $i \le j$ ta có thể kết luận $\Gamma \vdash A : U_j$.
+:::
+
+::: lean def:univ-cumulative
 :::
 
 Với tính tích lũy, một hạng thức có thể có nhiều kiểu, mỗi kiểu trong một vũ trụ kể từ một cấp nào đó trở lên. Coq có các vũ trụ tích lũy: một kiểu của `Type@{i}` là một kiểu của `Type@{j}` với $i \le j$, và quy tắc chuyển đổi trở thành một quy tắc kiểu con. Lean không có tính tích lũy, và Agda mặc định cũng không. Trong Lean mỗi hạng thức có một kiểu duy nhất sai khác một đẳng thức định nghĩa, nên `ℕ : Type` chứ không phải `ℕ : Type 1`.
@@ -48,6 +51,9 @@ Cho `α : Type u` và cho `v` là một cấp. Khi đó `ULift.{v} α : Type (ma
 
 ::: proof
 Một cấu trúc có thể được khai báo trong mọi vũ trụ chặn trên vũ trụ của mỗi trường. Trường `down : α` nằm trong `Type u`, và $u \le \max\,u\,v$, nên vũ trụ được khai báo `Type (max u v)` là hợp lệ. Phép chiếu `down` là hàm đệ quy nguyên thủy tại động cơ `fun _ => α` với trường hợp `fun a => a`. Quy tắc ι của nó (@def:indt-recursor) cho `(ULift.up a).down ≡ a`. Với phương trình thứ hai, Lean có quy tắc η cho cấu trúc: một hạng thức `x` thuộc một kiểu cấu trúc bằng nhau theo định nghĩa với hàm tạo áp dụng lên các phép chiếu của nó, tức là `ULift.up x.down`. Chứng minh cho `PLift` cũng vậy, với `PLift.up` và `PLift.down`.
+:::
+
+::: lean prop:univ-ulift
 :::
 
 Mathlib phát biểu mệnh đề này dưới dạng các tương đương `Equiv.ulift` và `Equiv.plift`. Lean yêu cầu người dùng chèn `ULift.up` và `ULift.down` ở những chỗ mà một hệ tích lũy không chèn gì cả. Đổi lại, kiểu của mỗi hạng thức là duy nhất, và phép kiểm tra chuyển đổi không cần kiểu con.

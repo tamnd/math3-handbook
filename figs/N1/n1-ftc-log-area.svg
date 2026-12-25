@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.37pt" height="132.94pt" viewBox="0 0 299.37 132.94">
 <!-- figure n1-ftc-log-area from figs/N1/n1-ftc-log-area.py, function log_area; fig:ftc-log-area -->
-<metadata id="m3-figure">{"name": "n1-ftc-log-area", "source": "figs/N1/n1-ftc-log-area.py", "function": "log_area", "labels": ["fig:ftc-log-area"], "sha256": "c293c27f0d04c8e3adee9eb5cf112efe733339e5954ad18855b4dd81e00a6831", "alt": "The hyperbola y = 1 over t. The region under it from 1 to 2.5 is shaded dark, and the region from 0.4 to 1 is shaded grey; the two regions have the same area."}</metadata>
+<metadata id="m3-figure">{"name": "n1-ftc-log-area", "source": "figs/N1/n1-ftc-log-area.py", "function": "log_area", "labels": ["fig:ftc-log-area"], "sha256": "57a6729e5f0ebb58fe75753e4024468aee4c584c208584f50562e28157969fda", "alt": "The hyperbola y = 1 over t. The region under it from 1 to x, with x = 2.5 in this picture, is shaded in a light colour, and the region from 0.4 to 1 is shaded grey; the two regions have the same area."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Tương quan âm
 source: content/D4-probabilistic-method/08-correlation-inequalities/07-corr-limits.md
-source_hash: "68558b51"
+source_hash: "0d402a13"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các bất đẳng thức của chương này cần một độ đo tích, hoặ
 
 Cho $G$ là một đồ thị liên thông với tập cạnh $E$, và cho $T$ là một [[spanning-tree|cây khung]] của $G$, được chọn đều trong số mọi cây khung. Phân phối của $T$ là một độ đo trên các tập con của $E$, và biến cố $e \in T$ là biến cố tăng. Nếu kết luận của @thm:corr-harris đúng với phân phối này thì hai cạnh sẽ tương quan dương. Điều ngược lại mới đúng.
 
-::: proposition prop:corr-spanning-tree (Các cạnh của một cây khung ngẫu nhiên đều)
+::: proposition prop:corr-spanning-tree (Các cạnh của một cây khung ngẫu nhiên đều) {lean="none: needs uniform spanning trees and electrical networks; the proof is long"}
 Cho $G$ là một đồ thị liên thông, cho $T$ là một cây khung ngẫu nhiên đều của $G$, và cho $e \ne f$ là các cạnh của $G$. Khi đó
 $$ \mathbb{P}(e \in T, \, f \in T) \le \mathbb{P}(e \in T) \, \mathbb{P}(f \in T) . $$ {#eq:corr-spanning-tree}
 :::

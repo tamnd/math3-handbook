@@ -1,7 +1,7 @@
 ---
 title: "Tính tự tương hợp"
 source: content/C4-optimization/09-interior-point/04-ipm-self-concordance.md
-source_hash: "003227c4"
+source_hash: "900b281e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ với mọi $s$ sao cho $x + sv \in D$.
 
 Các hàm tuyến tính và các hàm bậc hai lồi là tự tương hợp, vì $\phi''' = 0$. Với $\phi(s) = -\log s$ ta được $\phi'' = 1/s^2$ và $\phi''' = -2/s^3$, nên @eq:ipm-self-concordant đúng với dấu bằng. Hằng số $2$ chỉ là một cách chọn thang đo, chọn sao cho $-\log$ thỏa mãn nó đúng với dấu bằng. Hàm $e^s$ không tự tương hợp, vì $\phi'''/\phi''^{3/2} = e^{-s/2}$ không bị chặn (@exr:ipm-log-self-concordant).
 
-::: proposition prop:ipm-self-concordant-calculus (Các quy tắc cho tính tự tương hợp)
+::: proposition prop:ipm-self-concordant-calculus (Các quy tắc cho tính tự tương hợp) {lean="none: ba quy tắc cần đạo hàm cấp ba của tổng và hợp, điều dài để xử lý trong Lean"}
 1. Nếu $f$ tự tương hợp và $a \ge 1$ thì $a f$ tự tương hợp.
 2. Nếu $f_1$ và $f_2$ tự tương hợp thì $f_1 + f_2$ tự tương hợp trên giao của các miền xác định của chúng.
 3. Nếu $f$ tự tương hợp thì $x \mapsto f(Bx + d)$ tự tương hợp, với mọi ma trận $B$ và vectơ $d$.
@@ -30,7 +30,7 @@ Vậy $t \langle c, x \rangle - \sum_i \log (b_i - a_i^{\mathsf T} x)$ tự tư�
 
 ## Phương pháp Newton trên một hàm tự tương hợp
 
-::: theorem thm:ipm-self-concordant-newton (Newton tắt dần trên một hàm tự tương hợp)
+::: theorem thm:ipm-self-concordant-newton (Newton tắt dần trên một hàm tự tương hợp) {lean="none: Mathlib không có kết quả hội tụ cho phương pháp Newton trên các hàm tự tương hợp"}
 Cho $f$ lồi ngặt và tự tương hợp, với các tập mức dưới đóng và giá trị nhỏ nhất $p^*$. Chạy @alg:qnwt-damped-newton với $\alpha \in (0, \frac12)$ và $\beta \in (0, 1)$, và đặt
 $$ \eta = \frac{1 - 2\alpha}{4} , \qquad \gamma = \frac{\alpha \beta \eta^2}{1 + \eta} . $$
 1. Nếu $\lambda(x_k) > \eta$ thì $f(x_{k+1}) \le f(x_k) - \gamma$.
@@ -53,7 +53,7 @@ Cận này không chứa số chiều hay bất kỳ hằng số nào của $f$.
 
 Ma trận Hesse của một hàm tự tương hợp cũng cho biết một bước có thể đi xa tới đâu. Ellipsoid $\{ y : (y - x)^{\mathsf T} \nabla^2 f(x) (y - x) < 1 \}$ quanh $x$ nằm trong miền xác định của $f$ [@nesterov2018, Section 5.1]. I. Dikin đã dùng các ellipsoid này cho các quy hoạch tuyến tính năm 1967 [@dikin1967]. Với hàm chắn của một đa diện, chứng minh rất ngắn. Với $s_i = b_i - a_i^{\mathsf T} x$, @prop:ipm-barrier-convex cho
 $$ (y - x)^{\mathsf T} \nabla^2 \varphi(x) (y - x) = \sum_i \Big( \frac{a_i^{\mathsf T} (y - x)}{s_i} \Big)^2 . $$
-Nếu tổng này nhỏ hơn $1$ thì mỗi số hạng nhỏ hơn $1$, và $b_i - a_i^{\mathsf T} y = s_i - a_i^{\mathsf T}(y - x) > 0$. Vậy $y$ chấp nhận được chặt. @fig:ipm-self-concordance cho thấy các ellipsoid như vậy.
+Nếu tổng này nhỏ hơn $1$ thì mỗi số hạng nhỏ hơn $1$, và $b_i - a_i^{\mathsf T} y = s_i - a_i^{\mathsf T}(y - x) > 0$. Vậy $y$ chấp nhận được ngặt. @fig:ipm-self-concordance cho thấy các ellipsoid như vậy.
 
 ::: figure fig:ipm-self-concordance {fig=c4-ipm-self-concordance width=0.75}
 Các elip $(y - x)^{\mathsf T} \nabla^2 \varphi(x) (y - x) < 1$ của hàm chắn của tứ giác trong @fig:ipm-central-path, tại tâm giải tích, tại điểm $(1.5, 0.9)$ gần cạnh $3x + y = 6$, và tại $(0.25, 1.75)$ gần góc $(0, 2)$. Mỗi elip nằm trong tứ giác và mỏng theo các hướng của các cạnh ở gần.

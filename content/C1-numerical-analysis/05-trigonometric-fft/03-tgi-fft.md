@@ -16,6 +16,9 @@ One product $\omega_N^{-k} O_k$ serves two outputs.
 A **butterfly** with the twiddle factor $w$ is the map $(a, b) \mapsto (a + wb, \; a - wb)$ of $\mathbb{C}^{2}$. It costs one complex multiplication and two complex additions.
 :::
 
+::: lean def:tgi-butterfly
+:::
+
 The name comes from the shape of its diagram, two lines that cross. The Go function `FFTRecursive` follows @eq:tgi-butterfly:
 
 ```go file=examples/C1/fourier/fourier.go region=fft-recursive
@@ -45,6 +48,9 @@ Let $N = 2^{p}$. The recursion @eq:tgi-butterfly, applied down to transforms of 
 The transform of length 1 is $F_0 = f_0$, with no operation. For $N = 2^{p}$ with $p \ge 1$, @eq:tgi-butterfly is correct by @eq:tgi-split, and it uses two transforms of length $N/2$ and $N/2$ butterflies. So the number $B(N)$ of butterflies satisfies $B(1) = 0$ and $B(N) = 2B(N/2) + N/2$. Then $B(N)/N = B(N/2)/(N/2) + \frac{1}{2}$, so $B(N)/N = p/2$ and $B(N) = \frac{N}{2} p$.
 :::
 
+::: lean thm:tgi-fft-count
+:::
+
 The count includes the butterflies with $w = 1$. There are $N - 1$ of them, one in each of the $N - 1$ transforms of length at least 2 in the recursion, so the number of nontrivial multiplications is $\frac{N}{2} \log_2 N - N + 1$. A complex multiplication costs 4 real multiplications and 2 real additions, so the FFT costs about $5 N \log_2 N$ real operations. @fig:tgi-cost compares the counts.
 
 ::: figure fig:tgi-cost {fig=c1-tgi-cost width=0.95}
@@ -59,6 +65,9 @@ The recursion allocates new arrays at each level, and production programs work i
 
 ::: definition def:tgi-bit-reversal (Bit-reversal permutation)
 Let $N = 2^{p}$, and write $j = b_{p - 1} 2^{p - 1} + \dots + b_1 2 + b_0$ with bits $b_i \in \{0, 1\}$. Its bit reversal is $r(j) = b_0 2^{p - 1} + b_1 2^{p - 2} + \dots + b_{p - 1}$. The **bit-reversal permutation** of a vector of length $N$ moves the entry with index $j$ to the index $r(j)$.
+:::
+
+::: lean def:tgi-bit-reversal
 :::
 
 Since $r(r(j)) = j$, the permutation is its own inverse. It is done in place by swapping $f_j$ and $f_{r(j)}$ for each $j < r(j)$. @fig:tgi-bit-reversal shows it for $N = 16$.

@@ -13,6 +13,9 @@ with $Z_{n+1} = 0$ when $Z_n = 0$. The sequence $Z_0, Z_1, Z_2, \ldots$ is a **b
 $$ q = \mathbb{P}(Z_n = 0 \text{ for some } n) . $$
 :::
 
+::: lean def:branching-process
+:::
+
 Here $Z_n$ is the size of generation $n$, and $\xi_{n,i}$ is the number of children of the $i$-th member of generation $n$. We write $\mu = \sum_k k p_k$ for the mean number of children, which may be $+\infty$.
 
 The size $Z_{n+1}$ is a random sum. Its number of terms $Z_n$ depends only on the variables $\xi_{m,i}$ with $m < n$, so it is independent of the terms $\xi_{n,1}, \xi_{n,2}, \ldots$. So @prop:gf-random-sum applies with $N = Z_n$ and gives $G_{Z_{n+1}}(s) = G_{Z_n}(G(s))$. Since $G_{Z_0}(s) = s$, induction gives the next proposition.
@@ -67,6 +70,9 @@ Let $\mu \le 1$, and let $0 \le s < 1$. By the mean value theorem (@thm:mean-val
 Let $\mu > 1$. Choose $s_0 < 1$ with $G'(s_0) > 1$, and let $s_0 < s < 1$. The mean value theorem gives $c \in (s, 1)$ with $h(1) - h(s) = h'(c)(1 - s)$, and $h'(c) > G'(s_0) - 1 > 0$. So $h(s) < 0$. Since $h(0) \ge 0$, the intermediate value theorem (@thm:intermediate-value) gives a zero of $h$ in $[0, s]$. So $G$ has a fixed point below 1, and $q < 1$ by part 1.
 :::
 
+::: lean thm:extinction-probability
+:::
+
 The case $p_1 = 1$ is left out because it is trivial: each man has exactly one son, $Z_n = 1$ for all $n$, and $q = 0$ although $\mu = 1$. For the law of the opening $\mu = 1.25 > 1$, and the theorem confirms $q = \frac12$.
 
 ## Simulation
@@ -82,6 +88,9 @@ The theorem can be tested by simulation. We run the process many times and count
 6. | | draw $z$ values from the offspring law, and set $z$ to their sum
 7. | if $z = 0$ then add 1 to $e$
 8. return $e / N$, the fraction of runs that died out
+:::
+
+::: lean alg:branching
 :::
 
 The Go version draws each value by inversion: it compares a uniform number with the partial sums $p_0, p_0 + p_1, \ldots$ of the law.

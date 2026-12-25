@@ -21,11 +21,14 @@ A graph $G$ with at least two vertices is traceable if and only if $G \vee K_1$ 
 Let $v_1, \dots, v_n$ be a Hamiltonian path of $G$. Then $y, v_1, \dots, v_n, y$ is a Hamiltonian cycle of $G \vee K_1$. Conversely, remove $y$ from a Hamiltonian cycle of $G \vee K_1$. What is left is a path through all vertices of $G$.
 :::
 
+::: lean prop:ham-traceable
+:::
+
 ## The crossing argument
 
 The proof of Dirac's theorem in D1 has one step that does the real work. A path through some vertices closes to a cycle through the same vertices when its two ends have many neighbours. We isolate this step.
 
-::: lemma lem:ham-crossing (The crossing lemma)
+::: lemma lem:ham-crossing (The crossing lemma) {lean="none: the crossing argument on a Hamiltonian path is long; the D1 proof of Dirac's theorem has about 200 lines"}
 Let $G$ have $n \ge 3$ vertices, and let $v_1, \dots, v_n$ be a Hamiltonian path of $G$. If $v_1$ and $v_n$ are not adjacent and $\deg(v_1) + \deg(v_n) \ge n$, then $G$ is Hamiltonian.
 :::
 
@@ -47,7 +50,7 @@ The crossing lemma for $n = 9$. The vertex $v_1$ has the neighbours $v_2, v_3, v
 
 Dirac asks for a large degree at every vertex. Ore saw that the proof only needs large degrees at the two ends of the path, and these ends are not adjacent [@ore1960].
 
-::: theorem thm:ham-ore (Ore's theorem)
+::: theorem thm:ham-ore (Ore's theorem) {lean="none: rests on the crossing lemma"}
 Let $G$ have $n \ge 3$ vertices, and suppose that $\deg(u) + \deg(v) \ge n$ for every two vertices $u$ and $v$ that are not adjacent. Then $G$ is Hamiltonian.
 :::
 

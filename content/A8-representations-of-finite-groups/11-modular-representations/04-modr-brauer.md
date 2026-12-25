@@ -26,6 +26,9 @@ Let $k$ be a field that contains $F$. Let $V$ be a $k[G]$-module and let $g$ be 
 The **Brauer character** of $V$ is the function $\varphi_V(g) = \iota(\lambda_1) + \dots + \iota(\lambda_d)$ on the $p$-regular elements of $G$.
 :::
 
+::: lean def:modr-brauer-character
+:::
+
 It is a class function with $\varphi_V(1) = \dim V$. A submodule $U$ gives a basis in which $\rho(g)$ is block triangular, so $\varphi_V = \varphi_U + \varphi_{V/U}$. So $\varphi_V$ is the sum of the Brauer characters of the composition factors. A module over a subfield of $F$, such as $\mathbb{F}_p$, first has its scalars extended to $F$.
 
 For $G = C_7 = \langle g \rangle$ and $p = 2$, the module $F$, with $g$ acting as $\bar x$, gives $\varphi(g^j) = \zeta^j$. The same space $F$ over $\mathbb{F}_2$ is a simple $\mathbb{F}_2[G]$-module of dimension $3$. Over $F$, $g$ has the eigenvalues $\bar x$, $\bar x^2$ and $\bar x^4$, so $\varphi(g) = \zeta + \zeta^2 + \zeta^4 = (-1 + i\sqrt 7)/2$. The module is defined over $\mathbb{F}_2$, and its Brauer character is not real.
@@ -38,7 +41,10 @@ A representation $\rho: G \to \mathrm{GL}_d(\mathbb{C})$ can be given by matrice
 Let $\rho$ have its matrices in $\mathrm{GL}_d(R)$. Then $\bar\rho = \theta \circ \rho: G \to \mathrm{GL}_d(F)$ is a **reduction modulo p of a representation** $\rho$. Its module is $F^d$, or $k^d$ for $k \supseteq F$.
 :::
 
-::: proposition prop:modr-reduction-character (The Brauer character of a reduction)
+::: lean def:modr-reduction
+:::
+
+::: proposition prop:modr-reduction-character (The Brauer character of a reduction) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 For each $p$-regular $g$, $\varphi_{\bar\rho}(g) = \chi_\rho(g)$.
 :::
 
@@ -48,7 +54,7 @@ The characteristic polynomial of $\rho(g)$ is $c(x) = \prod_i(x - \varepsilon_i)
 
 A representation has many $R$-forms, and their reductions need not be isomorphic. For $C_2$ and $p = 2$, the trivial module plus the sign module and the permutation module of $\mathbb{Z}^2$ are two $R$-forms of $1 + \operatorname{sgn}$. Their reductions are $k \oplus k$ and $J_2$. The composition factors agree.
 
-::: theorem thm:modr-brauer-nesbitt (Brauer and Nesbitt)
+::: theorem thm:modr-brauer-nesbitt (Brauer and Nesbitt) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 Let $k \supseteq F$ be algebraically closed. The Brauer characters of the simple $k[G]$-modules are linearly independent over $\mathbb{C}$. So two $k[G]$-modules have the same composition factors exactly when they have the same Brauer character.
 :::
 

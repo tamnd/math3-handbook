@@ -106,5 +106,5 @@ R. M. Corless and his coauthors named the Lambert W function and collected its u
 :::
 
 ::: exercise exr:lgi-progeny {level=4 source=dwass1969}
-Read Dwass's paper and Otter's paper of 1949 [@otter1949]. Prove @eq:lgi-critical for a critical offspring law with a finite variance from the local limit theorem. Then show that a supercritical process, conditioned to die out, is a subcritical process with the offspring pgf $\phi(qw)/q$, where $q$ is the extinction probability.
+Read Dwass's paper and Otter's paper of 1949 [@otter1949]. Prove @eq:lgi-critical for a critical offspring law with a finite variance $\sigma^2 > 0$ that is not concentrated on a lattice $d\mathbb{Z}$ with $d > 1$, from the local limit theorem. Then show that a supercritical process with $p_0 > 0$, conditioned to die out, is a subcritical process with the offspring pgf $\phi(qw)/q$, where $q$ is the extinction probability.
 :::

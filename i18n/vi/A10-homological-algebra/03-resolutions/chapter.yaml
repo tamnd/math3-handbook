@@ -1,0 +1,9 @@
+title: "Giải thức xạ ảnh và nội xạ"
+budget: 28
+concepts: [projective-object, injective-object, enough-injectives, injective-resolution, comparison-theorem-resolutions, horseshoe-lemma, grothendieck-category, schanuel-lemma, syzygy-module, projective-dimension, injective-dimension, essential-extension, injective-hull]
+figures: [a10-resl-three-rings, a10-resl-lift, a10-resl-homotopy, a10-resl-horseshoe, a10-resl-skyscrapers, a10-resl-no-projective, a10-resl-complex, a10-resl-schanuel, a10-resl-hull]
+sources: [weibel1994, kashiwaraschapira2006, gelfandmanin2003, hilbert1890, hopf1945, baer1940, eckmannschopf1953, cartaneilenberg1956, buchsbaum1955, grothendieck1957, bass1960, weibel1999, cummings2024, mathlib2026, openai2026v]
+source: content/A10-homological-algebra/03-resolutions/chapter.yaml
+source_hash: "2a9574be"
+translator: agent
+reviewed_by: ""

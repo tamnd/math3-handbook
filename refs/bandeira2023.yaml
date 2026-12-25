@@ -1,0 +1,13 @@
+key: bandeira2023
+type: article
+authors: [Afonso S. Bandeira, March T. Boedihardjo, Ramon van Handel]
+title: Matrix concentration inequalities and free probability
+journal: Inventiones mathematicae
+volume: 234
+number: 1
+year: 2023
+pages: 419-487
+doi: 10.1007/s00222-023-01204-6
+url: https://arxiv.org/abs/2108.06312
+open: true
+note: Bounds for Gaussian matrices in which the logarithm of the dimension has a small factor when the coefficients do not commute.

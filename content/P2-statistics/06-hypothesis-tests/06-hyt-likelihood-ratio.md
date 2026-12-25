@@ -10,6 +10,9 @@ $$ \Lambda_n = \frac{\sup_{\theta \in \Theta_0} L_n(\theta)}{\sup_{\theta \in \T
 The **likelihood ratio test** rejects $H_0$ when $\Lambda_n$ is small, that is, when $-2 \ln \Lambda_n$ is larger than a critical value.
 :::
 
+::: lean def:hyt-lrt
+:::
+
 Always $0 \le \Lambda_n \le 1$, because the supremum over the larger set is at least as large. If $\hat\theta_n$ maximizes $L_n$ over $\Theta$ and $\hat\theta_{0}$ maximizes it over $\Theta_0$, then
 $$ -2 \ln \Lambda_n = 2\bigl(\ell_n(\hat\theta_n) - \ell_n(\hat\theta_0)\bigr) , $$
 twice the drop in the [[log-likelihood]] that the null forces. For a simple null and a simple alternative, the test is the test of the Neyman-Pearson lemma. In general it is not always best, but it is defined in every model with a likelihood, and its level is known for large samples.
@@ -30,13 +33,16 @@ $$ \Lambda_n^{-2/n} = 1 + \frac{n (\bar x - \mu_0)^2}{(n - 1) s^2} = 1 + \frac{T
 Since $\Lambda_n$ decreases in $|T|$, rejecting for small $\Lambda_n$ is rejecting for large $|T|$.
 :::
 
+::: lean prop:hyt-t-test-lrt
+:::
+
 So the t test, which Student found from the law of his statistic, also comes out of a general rule. The two-sample t test and the F test of @sec:hyt-t-tests are likelihood ratio tests in the same way (@exr:hyt-t-lrt).
 
 ## Wilks's theorem
 
 In the t test the law of $\Lambda_n$ is exact. In most models it is not, but for large $n$ the law of $-2 \ln \Lambda_n$ under $H_0$ does not depend on the model.
 
-::: theorem thm:hyt-wilks (Wilks)
+::: theorem thm:hyt-wilks (Wilks) {lean="none: rests on thm:mle-asymptotic-normal"}
 1. Let $\Theta \subseteq \mathbb R$ be an open interval, let the model satisfy the conditions of @thm:mle-asymptotic-normal, and let $H_0 : \theta = \theta_0$. Under $\theta_0$, $-2 \ln \Lambda_n$ converges in law to $\chi^2(1)$.
 2. Let $\Theta \subseteq \mathbb R^k$ be open, and let $\Theta_0$ be the set where $r$ smooth functions of $\theta$ vanish, with independent gradients. Under regularity conditions and for $\theta_0 \in \Theta_0$, $-2 \ln \Lambda_n$ converges in law to $\chi^2(r)$ under $\theta_0$.
 :::

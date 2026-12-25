@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:inx-derange
 1. $D_6 = 720 - 720 + 360 - 120 + 30 - 6 + 1 = 265$.
 2. Các hoán vị là 1 2 3, 1 3 2, 2 1 3, 2 3 1, 3 1 2 và 3 2 1. Chỉ có 2 3 1 và 3 1 2 di chuyển mọi đối tượng.
-3. Chọn học sinh đó, có 6 cách. 5 bài kiểm tra còn lại tạo thành một hoán vị không điểm cố định, có $D_5 = 44$ cách. Vậy có $6 \cdot 44 = 264$ cách.
+3. Chọn học sinh đó, có 6 cách. 5 bài kiểm tra còn lại tạo thành một hoán vị không điểm bất động, có $D_5 = 44$ cách. Vậy có $6 \cdot 44 = 264$ cách.
 4. Tổng trong ngoặc của @thm:inx-derange gần với $\frac{1}{e}$, nên $D_n$ gần với $\frac{n!}{e}$. Ở đây $\frac{720}{e} \approx 264.87$, và $D_6 = 265$ là số tự nhiên gần nhất.
 :::
 
@@ -93,17 +93,17 @@ Theo @prop:inx-fixed, đúng 2 người nhận tên của chính mình trong $\b
 :::
 
 ::: hint exr:inx-recurrence
-Trong một hoán vị không điểm cố định, đối tượng 1 đi đến một vị trí $j \ne 1$ nào đó. Hãy phân loại các hoán vị không điểm cố định theo việc đối tượng $j$ có đi đến vị trí 1 hay không.
+Trong một hoán vị không điểm bất động, đối tượng 1 đi đến một vị trí $j \ne 1$ nào đó. Hãy phân loại các hoán vị không điểm bất động theo việc đối tượng $j$ có đi đến vị trí 1 hay không.
 :::
 
 ::: solution exr:inx-recurrence
-Trong một hoán vị không điểm cố định của $1, \dots, n$, đối tượng 1 đi đến một vị trí $j \ne 1$, có $n - 1$ cách. Cố định $j$. Có hai loại hoán vị không điểm cố định.
+Trong một hoán vị không điểm bất động của $1, \dots, n$, đối tượng 1 đi đến một vị trí $j \ne 1$, có $n - 1$ cách. Cố định $j$. Có hai loại hoán vị không điểm bất động.
 
-Nếu đối tượng $j$ đi đến vị trí 1, thì 1 và $j$ đổi chỗ cho nhau. $n - 2$ đối tượng còn lại điền vào $n - 2$ vị trí còn lại, không đối tượng nào ở đúng vị trí của nó. Có $D_{n-2}$ hoán vị không điểm cố định như vậy.
+Nếu đối tượng $j$ đi đến vị trí 1, thì 1 và $j$ đổi chỗ cho nhau. $n - 2$ đối tượng còn lại điền vào $n - 2$ vị trí còn lại, không đối tượng nào ở đúng vị trí của nó. Có $D_{n-2}$ hoán vị không điểm bất động như vậy.
 
-Nếu đối tượng $j$ không đi đến vị trí 1, thì $n - 1$ đối tượng khác 1 điền vào $n - 1$ vị trí khác $j$. Mỗi đối tượng $i \ne j$ phải tránh vị trí $i$, và đối tượng $j$ phải tránh vị trí 1. Hãy coi vị trí 1 là vị trí của chính $j$. Khi đó đây là các hoán vị không điểm cố định của $n - 1$ đối tượng, và có $D_{n-1}$ hoán vị như vậy.
+Nếu đối tượng $j$ không đi đến vị trí 1, thì $n - 1$ đối tượng khác 1 điền vào $n - 1$ vị trí khác $j$. Mỗi đối tượng $i \ne j$ phải tránh vị trí $i$, và đối tượng $j$ phải tránh vị trí 1. Hãy coi vị trí 1 là vị trí của chính $j$. Khi đó đây là các hoán vị không điểm bất động của $n - 1$ đối tượng, và có $D_{n-1}$ hoán vị như vậy.
 
-Vậy với mỗi $j$ có $D_{n-1} + D_{n-2}$ hoán vị không điểm cố định, và tổng cộng có $(n - 1)(D_{n-1} + D_{n-2})$. Kiểm tra: $D_5 = 4(9 + 2) = 44$ và $D_6 = 5(44 + 9) = 265$.
+Vậy với mỗi $j$ có $D_{n-1} + D_{n-2}$ hoán vị không điểm bất động, và tổng cộng có $(n - 1)(D_{n-1} + D_{n-2})$. Kiểm tra: $D_5 = 4(9 + 2) = 44$ và $D_6 = 5(44 + 9) = 265$.
 :::
 
 ::: hint exr:inx-exactly-one

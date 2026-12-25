@@ -8,7 +8,7 @@ D1 proved that every planar graph is 5-colorable (@thm:five-color). The proof re
 
 We use plane graphs as in D1 (@def:plane-graph, @def:face), and some facts that Chapter 12 explains in full. Every simple plane graph with at least three vertices is a spanning subgraph of a plane triangulation, a simple plane graph in which every face is bounded by a triangle. A cycle of a plane graph is a closed polygon or curve, and by the Jordan curve theorem (@thm:col-jordan) it has an inside and an outside.
 
-::: definition def:lcol-near-triangulation (Near-triangulation)
+::: definition def:lcol-near-triangulation (Near-triangulation) {lean="none: needs the faces of plane graphs, which Mathlib does not have"}
 A **near-triangulation** is a plane graph with at least three vertices in which every face other than the outer face is bounded by a triangle. Its outer face must be bounded by a cycle $C$, the [outer cycle]{.idx}. The vertices not on $C$ are the inner vertices. A [chord]{.idx} of $C$ is an edge that joins two vertices of $C$ and is not an edge of $C$.
 :::
 
@@ -25,7 +25,7 @@ The induction uses two facts that follow from the Jordan curve theorem. We use t
 
 ## The stronger statement
 
-::: theorem thm:lcol-thomassen (Thomassen's theorem)
+::: theorem thm:lcol-thomassen (Thomassen's theorem) {lean="none: needs the faces of plane graphs, which Mathlib does not have"}
 Let $G$ be a near-triangulation with the outer cycle $C = v_1 v_2 \dots v_k$. Let $L$ be a list assignment with these properties:
 
 - $v_1$ and $v_2$ already have different colors, $\alpha$ and $\beta$;
@@ -59,7 +59,7 @@ Case 2 of the proof. Left: the outer cycle has no chord, and $v_k$ has the neigh
 
 The induction works because the statement is stronger than the result we want. In Case 2 the vertices $u_i$ move to the outer cycle with lists of size 3, and in Case 1 the second part starts with two colored vertices. A statement with lists of size 5 everywhere would not survive either step.
 
-::: theorem thm:lcol-five-choosable (Planar graphs are 5-choosable)
+::: theorem thm:lcol-five-choosable (Planar graphs are 5-choosable) {lean="none: rests on Thomassen's theorem on near-triangulations"}
 Every planar graph is 5-choosable.
 :::
 

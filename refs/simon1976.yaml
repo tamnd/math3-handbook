@@ -1,0 +1,11 @@
+key: simon1976
+type: article
+authors: [Barry Simon]
+title: The bound state of weakly coupled Schrödinger operators in one and two dimensions
+journal: Annals of Physics
+volume: 97
+year: 1976
+pages: 279-288
+doi: 10.1016/0003-4916(76)90038-5
+open: false
+note: Shows that -Δ + λV in one and two dimensions has a bound state for every small λ > 0 when the integral of V is negative, and finds the leading term of its energy, of order λ² in one dimension and exponentially small in two.

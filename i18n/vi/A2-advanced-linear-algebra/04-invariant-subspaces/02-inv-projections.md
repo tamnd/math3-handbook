@@ -1,7 +1,7 @@
 ---
 title: Phần bù và phép chiếu
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/02-inv-projections.md
-source_hash: "44b05d6d"
+source_hash: "38e92097"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một tổng trực tiếp $V = U \oplus W$ cắt mỗi vectơ thành một ph�
 
 ::: definition def:inv-complement (Phần bù)
 Cho $U$ là một không gian con của $V$. Một không gian con $W$ của $V$ là một **phần bù** của $U$ khi $V = U \oplus W$.
+:::
+
+::: lean def:inv-complement
 :::
 
 ::: theorem thm:inv-complement-exists (Phần bù tồn tại)
@@ -37,6 +40,9 @@ Cho $V = U \oplus W$. Mỗi vectơ tách theo đúng một cách thành $v = u +
 Một ánh xạ tuyến tính $P \colon V \to V$ là một **phép chiếu** khi $P^2 = P$.
 :::
 
+::: lean def:inv-projection
+:::
+
 ::: theorem thm:inv-projection-correspondence (Phép chiếu và phần bù)
 1. Cho $V = U \oplus W$, và cho $P$ là phép chiếu lên $U$ dọc theo $W$. Khi đó $P$ là một phép chiếu, với ảnh $U$ và hạt nhân $W$.
 2. Cho $P$ là một phép chiếu trên $V$. Khi đó $V = \operatorname{im} P \oplus \ker P$, và $P$ là phép chiếu lên $\operatorname{im} P$ dọc theo $\ker P$.
@@ -53,6 +59,9 @@ Vậy các phép chiếu trên $V$ tương ứng với các cặp $(U, W)$ với
 3. $(I - P)^2 = I - 2P + P^2 = I - P$. Tiếp theo, $(I - P)v = v$ với $v$ thuộc $\ker P$, và $(I - P)v = v - Pv$ thuộc $\ker P$ theo phần 2, nên ảnh của $I - P$ là $\ker P$. Cuối cùng, $(I - P)v = 0$ đúng khi $Pv = v$, và điều này đúng khi $v$ thuộc $\operatorname{im} P$.
 
 Phần 1 và 2 xây dựng một phép chiếu từ một cặp và một cặp từ một phép chiếu. Mỗi cách xây dựng đảo ngược cách kia, nên tương ứng là một đối một.
+:::
+
+::: lean thm:inv-projection-correspondence
 :::
 
 @fig:inv-projection-pair cho thấy hai phép chiếu: $v = Pv + (I - P)v$ là cách tách của $v$ theo $U \oplus W$.
@@ -99,7 +108,7 @@ return p, nil
 
 Khi $W = U^\perp$ trong $\mathbb{R}^n$, phép chiếu là phép chiếu trực giao của A1 (@def:orthogonal-projection). Ma trận $P$ của nó thỏa mãn $P^2 = P$ và $P^{\mathsf T} = P$ (A1, @prop:orth-projection-matrix). Phương trình thứ hai phân biệt các phép chiếu trực giao với các phép chiếu khác.
 
-::: proposition prop:inv-orthogonal-case (Phép chiếu trực giao)
+::: proposition prop:inv-orthogonal-case (Phép chiếu trực giao) {lean="none: thư viện này chưa có dạng ma trận của một phép chiếu trực giao trên R mũ n, và chứng minh cần phân tích trực giao của R mũ n"}
 Một ma trận chiếu $P$ trên $\mathbb{R}^n$, với $P^2 = P$, là phép chiếu trực giao lên ảnh của nó đúng khi $P^{\mathsf T} = P$.
 :::
 
@@ -117,7 +126,7 @@ Một phép chiếu trực giao không bao giờ làm một vectơ dài ra: $\|v
 
 Một tổng trực tiếp của nhiều không gian con cho nhiều phép chiếu theo cùng cách đó.
 
-::: proposition prop:inv-projection-family (Một họ phép chiếu)
+::: proposition prop:inv-projection-family (Một họ phép chiếu) {lean="none: Mathlib có tổng trực tiếp trong, nhưng không có họ phép chiếu của một tổng trực tiếp với ba tính chất này"}
 Cho $V = V_1 \oplus \dots \oplus V_k$, và cho $P_j$ gửi mỗi vectơ tới phần của nó trong $V_j$. Khi đó mỗi $P_j$ là một phép chiếu với ảnh $V_j$, $P_i P_j = 0$ với $i \neq j$, và $P_1 + \dots + P_k = I$.
 :::
 

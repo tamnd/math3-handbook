@@ -1,7 +1,7 @@
 ---
 title: "Tính các dạng Killing"
 source: content/A9-lie-algebras/04-killing-form/03-kill-computing.md
-source_hash: "96a81fec"
+source_hash: "a3a7ce69"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong mục này $k$ là một trường bất kỳ, và ta nêu đặc số c�
 
 ## Đại số tuyến tính tổng quát
 
-::: lemma lem:kill-sandwich (Vết của một tích hai phía)
+::: lemma lem:kill-sandwich (Vết của một tích hai phía) {lean="none: a trace computation over the basis of matrix units; Mathlib does not state the trace of the maps z to azb and z to azᵀb"}
 Cho $a$ và $b$ là các ma trận $n \times n$ trên $k$. Ánh xạ tuyến tính $z \mapsto azb$ trên các ma trận $n \times n$ có vết $\operatorname{tr} a \operatorname{tr} b$. Ánh xạ $z \mapsto az^{\mathsf T}b$ có vết $\operatorname{tr}(ab^{\mathsf T})$.
 :::
 
@@ -18,7 +18,7 @@ Cho $a$ và $b$ là các ma trận $n \times n$ trên $k$. Ánh xạ tuyến tí
 Vết của một ánh xạ tuyến tính là tổng, trên một cơ sở, của hệ số của mỗi vectơ cơ sở trong ảnh của chính nó. Cơ sở là $E_{ij}$. Phần tử $(i, j)$ của $aE_{ij}b$ là $a_{ii}b_{jj}$, và tổng theo $i$ và $j$ là $\operatorname{tr} a \operatorname{tr} b$. Phần tử $(i, j)$ của $aE_{ji}b$ là $a_{ij}b_{ij}$, và tổng là $\sum_{i,j} a_{ij}b_{ij} = \operatorname{tr}(ab^{\mathsf T})$.
 :::
 
-::: proposition prop:kill-sl-n (Các dạng Killing của $\mathfrak{gl}_n$ và $\mathfrak{sl}_n$)
+::: proposition prop:kill-sl-n (Các dạng Killing của $\mathfrak{gl}_n$ và $\mathfrak{sl}_n$) {lean="none: a computation of the Killing form in a basis; Mathlib does not state the Killing form of gl n or sl n"}
 Cho $k$ là một trường bất kỳ.
 
 1. Trên $\mathfrak{gl}_n$, $\kappa(x, y) = 2n\operatorname{tr}(xy) - 2\operatorname{tr} x \operatorname{tr} y$.
@@ -51,7 +51,7 @@ Ma trận $8 \times 8$ của $\kappa$ trên $\mathfrak{sl}_3$ trong cơ sở $E_
 
 Viết $\mathfrak{so}_n$ cho các ma trận phản đối xứng $n \times n$, và $\mathfrak{sp}_{2n}$ cho các ma trận $2n \times 2n$ $x$ với $x^{\mathsf T}J + Jx = 0$. Ở đây $J$ có các khối $0$, $I_n$ ở các hàng trên và $-I_n$, $0$ ở các hàng dưới. Vậy $J^{\mathsf T} = -J = J^{-1}$.
 
-::: proposition prop:kill-classical (Các dạng Killing của $\mathfrak{so}_n$ và $\mathfrak{sp}_{2n}$)
+::: proposition prop:kill-classical (Các dạng Killing của $\mathfrak{so}_n$ và $\mathfrak{sp}_{2n}$) {lean="none: a computation of the Killing forms of so n and sp 2n in a basis; Mathlib does not state them"}
 Cho đặc số của $k$ khác $2$.
 
 1. Trên $\mathfrak{so}_n$, $\kappa(x, y) = (n - 2)\operatorname{tr}(xy)$.

@@ -1,7 +1,7 @@
 ---
 title: Vật vị nhóm
 source: content/F6-category-theory/10-monoidal-closed/05-mcc-monoid-objects.md
-source_hash: "e85e4260"
+source_hash: "400bea91"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Các tiên đề của một [[monoid]] $M$ (@def:cat-monoid) là các đẳng t
 Cho $\mathcal{C}$ là một phạm trù monoidal. Một **vật vị nhóm** $(M, \mu, \eta)$ của $\mathcal{C}$ là một vật $M$ cùng các cấu xạ $\mu \colon M \otimes M \to M$ và $\eta \colon I \to M$ sao cho
 $$ \mu \circ (\mu \otimes 1_M) = \mu \circ (1_M \otimes \mu) \circ \alpha_{M, M, M} , \qquad \mu \circ (\eta \otimes 1_M) = \lambda_M , \qquad \mu \circ (1_M \otimes \eta) = \rho_M . $$
 Một cấu xạ giữa các vật vị nhóm $f \colon (M, \mu, \eta) \to (N, \mu', \eta')$ là một cấu xạ $f \colon M \to N$ với $f \circ \mu = \mu' \circ (f \otimes f)$ và $f \circ \eta = \eta'$.
+:::
+
+::: lean def:mcc-monoid-object
 :::
 
 Đẳng thức đầu tiên là luật kết hợp, như @fig:mcc-monoid-object cho thấy, và hai đẳng thức còn lại là các luật đơn vị. Trong một phạm trù monoidal đối xứng, một vật vị nhóm là giao hoán khi $\mu \circ \sigma_{M, M} = \mu$.
@@ -40,6 +43,9 @@ Trong mỗi trường hợp, các cấu xạ giữa các vật vị nhóm là c�
 4. Lập luận của phần 1 vẫn áp dụng được. Một ánh xạ đi ra từ không gian một điểm luôn liên tục, nên điều kiện mới duy nhất là $\mu$ liên tục.
 :::
 
+::: lean thm:mcc-monoid-objects
+:::
+
 Các vật vị nhóm giao hoán là các vị nhóm giao hoán, các vành giao hoán và các đại số giao hoán. Vì $\mathbb{Z}/6 \otimes \mathbb{Z}/6$ là cyclic với phần tử sinh $1 \otimes 1$, một cấu trúc vành trên nhóm $\mathbb{Z}/6$ được xác định bởi $k = \mu(1 \otimes 1)$, và phần tử này phải khả nghịch. @fig:mcc-monoid-object cho thấy trường hợp $k = 1$.
 
 Một hàm tử monoidal lỏng $(F, \varphi, \varphi_0)$ gửi một vật vị nhóm $(M, \mu, \eta)$ đến vật vị nhóm $(F(M), F(\mu) \circ \varphi_{M, M}, F(\eta) \circ \varphi_0)$, như một phép kiểm tra các tiên đề cho thấy. Sau đây là ba trường hợp.
@@ -50,18 +56,21 @@ Một hàm tử monoidal lỏng $(F, \varphi, \varphi_0)$ gửi một vật vị
 
 ## Đơn tử là vật vị nhóm
 
-Các tự hàm tử $[\mathcal{C}, \mathcal{C}]$ với $F \otimes G = F \circ G$ lập thành một phạm trù monoidal chặt (@sec:mcc-monoidal). Một vật vị nhóm trong đó là một hàm tử $T \colon \mathcal{C} \to \mathcal{C}$ cùng các phép biến đổi tự nhiên $\mu \colon T \circ T \Rightarrow T$ và $\eta \colon 1_{\mathcal{C}} \Rightarrow T$.
+Các tự hàm tử $[\mathcal{C}, \mathcal{C}]$ với $F \otimes G = F \circ G$ lập thành một phạm trù monoidal ngặt (@sec:mcc-monoidal). Một vật vị nhóm trong đó là một hàm tử $T \colon \mathcal{C} \to \mathcal{C}$ cùng các phép biến đổi tự nhiên $\mu \colon T \circ T \Rightarrow T$ và $\eta \colon 1_{\mathcal{C}} \Rightarrow T$.
 
 ::: theorem thm:mcc-endofunctor-monads (Đơn tử là vật vị nhóm)
 Cho $\mathcal{C}$ là một phạm trù. Một bộ ba $(T, \eta, \mu)$ là một đơn tử trên $\mathcal{C}$ (@def:mnd-monad) đúng khi $(T, \mu, \eta)$ là một vật vị nhóm của $([\mathcal{C}, \mathcal{C}], \circ, 1_{\mathcal{C}})$.
 :::
 
 ::: proof
-Phạm trù monoidal này chặt, nên $\alpha$, $\lambda$ và $\rho$ là các cấu xạ đồng nhất. Tích của các cấu xạ là hợp thành ngang, với $(\theta \ast \psi)_X = F'(\psi_X) \circ \theta_{G(X)}$ cho $\theta \colon F \Rightarrow F'$ và $\psi \colon G \Rightarrow G'$ (@def:fnt-horizontal). Vậy
+Phạm trù monoidal này ngặt, nên $\alpha$, $\lambda$ và $\rho$ là các cấu xạ đồng nhất. Tích của các cấu xạ là hợp thành ngang, với $(\theta \ast \psi)_X = F'(\psi_X) \circ \theta_{G(X)}$ cho $\theta \colon F \Rightarrow F'$ và $\psi \colon G \Rightarrow G'$ (@def:fnt-horizontal). Vậy
 $$ (\mu \otimes 1_T)_X = T(1_{T(X)}) \circ \mu_{T(X)} = \mu_{T(X)} , \qquad (1_T \otimes \mu)_X = T(\mu_X) . $$
 Tương tự, $(\eta \otimes 1_T)_X = \eta_{T(X)}$ và $(1_T \otimes \eta)_X = T(\eta_X)$. Tại vật $X$, ba đẳng thức của @def:mcc-monoid-object trở thành
 $$ \mu_X \circ \mu_{T(X)} = \mu_X \circ T(\mu_X) , \qquad \mu_X \circ \eta_{T(X)} = 1_{T(X)} , \qquad \mu_X \circ T(\eta_X) = 1_{T(X)} , $$
 và đây là các luật của @def:mnd-monad. Hai phép biến đổi tự nhiên bằng nhau khi các thành phần của chúng bằng nhau, nên hai hệ điều kiện trùng nhau.
+:::
+
+::: lean thm:mcc-endofunctor-monads
 :::
 
 Đây là ý nghĩa của câu nói “một đơn tử là một vị nhóm trong phạm trù các tự hàm tử”. @fig:mcc-endofunctors lần theo luật kết hợp cho đơn tử $T = M \times -$ của một vị nhóm $M$, là đơn tử mà trường hợp thứ ba ở trên cho. Phép nhân của nó là $\mu_X(m, (n, x)) = (m n, x)$ và đơn vị của nó là $\eta_X(x) = (e, x)$.

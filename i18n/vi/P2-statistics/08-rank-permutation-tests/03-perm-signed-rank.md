@@ -1,7 +1,7 @@
 ---
 title: Kiểm định hạng có dấu Wilcoxon
 source: content/P2-statistics/08-rank-permutation-tests/03-perm-signed-rank.md
-source_hash: "976d62d0"
+source_hash: "ac946811"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ W^+ = \sum_{i : X_i > 0} R_i^+ . $$
 **Kiểm định hạng có dấu Wilcoxon** của $H_0 : \theta = 0$ bác bỏ khi $W^+$ ở xa $\frac{n(n+1)}{4}$.
 :::
 
+::: lean def:perm-signed-rank
+:::
+
 ::: theorem thm:perm-signed-rank-null (Phân phối của thống kê hạng có dấu dưới giả thuyết không)
 Dưới $H_0$, $W^+$ có phân phối của $\sum_{k=1}^n k B_k$, trong đó $B_1, \dots, B_n$ là các biến Bernoulli độc lập với tham số $\frac12$. Hàm sinh xác suất của nó là
 $$ E z^{W^+} = 2^{-n} \prod_{k=1}^n (1 + z^k) , $$
@@ -30,6 +33,9 @@ Cho $X$ có một phân phối liên tục đối xứng quanh 0, và $t \ge 0$.
 Cho $D_k$ là chỉ số của giá trị có độ lớn mang hạng $k$, và $B_k = 1$ khi $X_{D_k} > 0$. Các chỉ số $D_k$ chỉ phụ thuộc vào các độ lớn, nên khi biết các độ lớn, $B_1, \dots, B_n$ là những đồng xu cân đối độc lập. Phân phối của chúng không phụ thuộc vào các độ lớn, nên chúng cũng là những đồng xu cân đối độc lập khi không có điều kiện. Bây giờ $W^+ = \sum_k k B_k$. Hàm sinh của $k B_k$ là $\frac{1 + z^k}{2}$, và hàm sinh của một tổng các số hạng độc lập là tích (@thm:pgf-sum-independent). Thay mỗi $B_k$ bằng $1 - B_k$ giữ nguyên phân phối và biến $W^+$ thành $\frac{n(n+1)}{2} - W^+$, điều này cho tính đối xứng.
 :::
 
+::: lean thm:perm-signed-rank-null
+:::
+
 Phân phối này không phụ thuộc vào phân phối đối xứng của dữ liệu. Khai triển tích sẽ cho nó: hệ số của $z^w$ đếm các tập con của $\{1, \dots, n\}$ có tổng bằng $w$. Với $n = 3$, $(1 + z)(1 + z^2)(1 + z^3) = 1 + z + z^2 + 2z^3 + z^4 + z^5 + z^6$, nên $P(W^+ = 3) = \frac{2}{8}$.
 
 ::: proposition prop:perm-signed-rank-moments (Trung bình và phương sai)
@@ -38,6 +44,9 @@ Dưới $H_0$, $E W^+ = \frac{n(n+1)}{4}$ và $\operatorname{Var} W^+ = \frac{n(
 
 ::: proof
 Theo @thm:perm-signed-rank-null, $E W^+ = \sum_k \frac k2 = \frac{n(n+1)}{4}$, và theo tính độc lập, $\operatorname{Var} W^+ = \sum_k \frac{k^2}{4} = \frac{n(n+1)(2n+1)}{24}$.
+:::
+
+::: lean prop:perm-signed-rank-moments
 :::
 
 Với $n$ lớn hơn, $W^+$ gần với phân phối chuẩn có các mômen này. Dạng tích cho một thuật toán chính xác, nhân vào từng thừa số $1 + z^k$ một.
@@ -89,13 +98,19 @@ Khi không có độ lớn nào bằng nhau, $W^+$ là số trung bình Walsh d�
 Một trung bình Walsh $\frac{X_i + X_j}{2}$ dương khi giá trị có độ lớn lớn hơn là dương. Một $X_j$ dương có độ lớn mang hạng $r$ là giá trị có độ lớn lớn hơn trong đúng $r$ cặp $\{i, j\}$, tính cả cặp với $i = j$. Lấy tổng trên các giá trị dương cho $W^+$.
 :::
 
+::: lean lem:perm-walsh
+:::
+
 Vậy kiểm định của $H_0 : \theta = \theta_0$ dùng số trung bình Walsh lớn hơn $\theta_0$. Dưới giả thuyết, số này có tâm tại một nửa số trung bình. Giá trị của $\theta_0$ đặt một nửa số trung bình Walsh ở mỗi phía là trung vị của chúng.
 
 ::: definition def:perm-hodges-lehmann (Ước lượng Hodges-Lehmann)
 **Ước lượng Hodges-Lehmann** của tâm $\theta$ của một phân phối đối xứng là trung vị của các trung bình Walsh $\frac{X_i + X_j}{2}$, $1 \le i \le j \le n$.
 :::
 
-Với dữ liệu của Darwin, 120 trung bình Walsh có trung vị 25 phần tám inch, tức là 3.1 inch (@fig:perm-walsh). Trung bình là 20.9 và trung vị là 24. Ước lượng nằm giữa hai giá trị này: giống trung vị, nó chống chịu được một vài giá trị bất thường, và giống trung bình, nó dùng toàn bộ dữ liệu. Hodges và Lehmann đề xuất nó năm 1963 [@hodges1963].
+::: lean def:perm-hodges-lehmann
+:::
+
+Với dữ liệu của Darwin, 120 trung bình Walsh có trung vị 25 phần tám inch, tức là 3.1 inch (@fig:perm-walsh). Trung bình là 20.9 và trung vị là 24. Ước lượng 25 cao hơn cả hai một chút. Giống trung vị, ước lượng Hodges-Lehmann chống chịu được một vài giá trị bất thường, và giống trung bình, nó dùng toàn bộ dữ liệu. Hodges và Lehmann đề xuất nó năm 1963 [@hodges1963].
 
 ::: figure fig:perm-walsh {fig=p2-perm-walsh width=0.82}
 15 hiệu số của Darwin (hàng trên cùng) và 120 trung bình Walsh của chúng (các chấm bên dưới, xếp chồng trong các ô rộng 4). Đường nét đứt là trung vị của các trung bình Walsh, 25, giá trị ước lượng Hodges-Lehmann.

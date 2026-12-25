@@ -12,6 +12,9 @@ Chapter 2 counted the lattice paths from $(0, 0)$ by their words in E and N. Her
 Let $(a, b)$ and $(c, d)$ be points with integer coordinates, with $a \le c$ and $b \le d$. A **lattice path** from $(a, b)$ to $(c, d)$ is a sequence of points $P_0 = (a, b), P_1, \dots, P_r = (c, d)$ in which each step $P_i - P_{i-1}$ is $(1, 0)$, a step E, or $(0, 1)$, a step N. The path touches a line $L$ if some point $P_i$ lies on $L$.
 :::
 
+::: lean def:lattice-path
+:::
+
 The number of steps is $r = (c - a) + (d - b)$, since each step adds 1 to one coordinate. A move by $(-a, -b)$ maps the paths from $(a, b)$ to $(c, d)$ one to one onto the paths from $(0, 0)$ to $(c - a, d - b)$. So by @prop:sel-lattice-paths the number of lattice paths from $(a, b)$ to $(c, d)$ is
 $$ \binom{(c - a) + (d - b)}{c - a} . $$ {#eq:bin-paths-count}
 When $c < a$ or $d < b$ there is no such path, and we count 0.
@@ -50,6 +53,9 @@ $$ \binom{m+n}{n} - \binom{m+n}{n-1} = \frac{m - n + 1}{m + 1} \binom{m+n}{n} . 
 A point with integer coordinates has $y > x$ exactly when $y \ge x + 1$, and a path with such a point touches the line $L$: $y = x + 1$. This is because $y - x$ changes in steps of 1 from the value 0 at the start. So the paths we want are all paths minus those that touch $L$. Both $(0, 0)$ and $(m, n)$ are below $L$. By @thm:reflection-principle the paths that touch $L$ match the paths from $\sigma(0, 0) = (-1, 1)$ to $(m, n)$, with $m + 1$ steps E and $n - 1$ steps N, and @eq:bin-paths-count counts them as $\binom{m+n}{n-1}$. For the second form, $\binom{m+n}{n-1} = \frac{n}{m+1}\binom{m+n}{n}$ by @eq:bin-factorial-formula.
 :::
 
+::: lean cor:bin-paths-below
+:::
+
 For $m = n$ the corollary counts the paths from $(0, 0)$ to $(n, n)$ that never go above the diagonal: there are $\frac{1}{n+1}\binom{2n}{n}$ of them. These are the Catalan numbers $1, 1, 2, 5, 14, 42, \dots$, the subject of Chapter 7. @exr:bin-catalan-paths lists the five paths for $n = 3$.
 
 ## The ballot problem
@@ -66,6 +72,9 @@ An order of counting is a word of length $a + b$ with $a$ letters A and $b$ lett
 Such a path must begin with E, to the point $(1, 0)$. After that it is a path from $(1, 0)$ to $(a, b)$ that does not touch $L$. Both points are below $L$, since $b < a$. By @thm:reflection-principle with $t = 0$, the paths from $(1, 0)$ to $(a, b)$ that touch $L$ match all paths from $\sigma(1, 0) = (0, 1)$ to $(a, b)$. By @eq:bin-paths-count the number we want is
 $$ \binom{a + b - 1}{a - 1} - \binom{a + b - 1}{a} = \frac{a}{a+b}\binom{a+b}{a} - \frac{b}{a+b}\binom{a+b}{a} = \frac{a - b}{a + b}\binom{a+b}{a} , $$
 where the middle step uses @eq:bin-factorial-formula.
+:::
+
+::: lean thm:ballot
 :::
 
 When all orders of counting are equally likely, the chance that $A$ leads from start to end is $(a - b)/(a + b)$. In the opening election this is $2/10 = 1/5$, and of the $\binom{10}{6} = 210$ orders, 42 keep $A$ ahead. The answer depends only on the margin as a share of all votes: 60 percent against 40 percent gives $1/5$ whether there are 10 voters or ten million. @fig:ballot-paths shows the five good orders for $a = 4$ and $b = 2$, where $\frac{2}{6} \binom{6}{4} = 5$.

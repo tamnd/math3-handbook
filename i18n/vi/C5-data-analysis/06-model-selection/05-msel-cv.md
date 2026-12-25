@@ -1,7 +1,7 @@
 ---
 title: "Kiểm định chéo"
 source: content/C5-data-analysis/06-model-selection/05-msel-cv.md
-source_hash: "92fee083"
+source_hash: "b9dd93a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Kiểm định chéo để riêng một phần dữ liệu huấn luyện, khớ
 ::: definition def:msel-kfold (Kiểm định chéo k phần)
 Chia các hàng $1, \dots, n$ thành $k$ phần có cỡ gần bằng nhau, và gọi $\kappa(i)$ là phần chứa hàng $i$. Gọi $\hat f^{-j}$ là mô hình khớp trên các hàng nằm ngoài phần $j$. Sai số **kiểm định chéo k phần** là
 $$ \operatorname{CV} = \frac{1}{n} \sum_{i=1}^n L\big(y_i, \hat f^{-\kappa(i)}(x_i)\big) . $$ {#eq:msel-kfold}
+:::
+
+::: lean def:msel-kfold
 :::
 
 Với $k = n$ mỗi phần là một hàng, và CV là sai số bỏ một của P2. Mỗi phép khớp dùng $n(k-1)/k$ hàng, nên CV ước lượng sai số kiểm tra của một mô hình khớp trên ít hàng hơn số hàng ta có. Với $k = 5$ hoặc $k = 10$ độ chệch này nhỏ, và $k$ phép khớp tốn ít hơn $n$ phép khớp.
@@ -81,6 +84,9 @@ $$ \hat y_{-i} = \sum_{j \ne i} S_{ij} y_j + S_{ii} \hat y_{-i} = \hat y_i - S_{
 Vậy $\hat y_i - \hat y_{-i} = S_{ii}(y_i - \hat y_{-i})$. Lấy $y_i - \hat y_{-i}$ trừ đi cả hai vế: $y_i - \hat y_i = (1 - S_{ii})(y_i - \hat y_{-i})$. Chia cho $1 - S_{ii} > 0$.
 :::
 
+::: lean thm:msel-smoother-loocv
+:::
+
 ::: algorithm alg:msel-loocv-smoother (Sai số bỏ một của một phép khớp có phạt)
 Đầu vào: $X$, $y$, $\Omega$ và $\lambda$ với $A = X^{\mathsf T} X + \lambda\Omega$ khả nghịch.
 1. phân tích $A$, và giải $A\hat b = X^{\mathsf T} y$
@@ -105,6 +111,9 @@ Với một bộ làm trơn tuyến tính $\hat y = Sy$ có $\operatorname{tr} S
 $$ \operatorname{GCV} = \frac{1}{n} \sum_{i=1}^n \Big(\frac{y_i - \hat y_i}{1 - \operatorname{tr}(S)/n}\Big)^2 . $$
 :::
 
+::: lean def:msel-gcv
+:::
+
 Nó thay mỗi $S_{ii}$ trong @eq:msel-loocv-shortcut bằng trung bình của chúng. Golub, Heath và Wahba đã chỉ ra rằng GCV là sai số bỏ một sau một phép quay dữ liệu làm cho mọi phần tử đường chéo của $S$ bằng nhau [@golub1979] (@exr:msel-gcv-rotation). Với hồi quy ridge, vết bằng $1 + \operatorname{df}(\lambda)$, và SVD cho giá trị này với mọi $\lambda$ cùng một lúc. Khi $\operatorname{tr}(S)/n$ nhỏ, GCV gần với Cp (@exr:msel-gcv-ls).
 
 ::: algorithm alg:msel-gcv (Kiểm định chéo tổng quát hóa)
@@ -124,7 +133,7 @@ trong đó $s_e$ là độ lệch chuẩn mẫu của $e_1, \dots, e_k$. Cách n
 Ta chọn trọng số của lasso trên các mẫu rượu vang theo cách này (@fig:msel-cv-curve). Lưới gồm 100 trọng số của Chương 4, từ $\lambda_{\max} = 0.39$ xuống $\lambda_{\max}/1000$. Các phần lấy từ hạt giống 6. Mỗi phần chuẩn hóa các phép đo bằng các trung bình và thang đo của chính các hàng huấn luyện của nó, để các hàng để riêng không tham gia vào phép khớp.
 
 ::: figure fig:msel-cv-curve {fig=c5-msel-cv-curve width=0.85}
-Sai số kiểm định chéo 10 phần của lasso trên 1199 mẫu rượu vang huấn luyện theo trọng số, trên một thang logarit giảm dần sang phải, và cứ bốn trọng số lại có một thanh một sai số chuẩn. Đường chấm chấm nằm ngang là sai số nhỏ nhất cộng sai số chuẩn của nó. Các đường chấm chấm thẳng đứng đánh dấu sai số nhỏ nhất, tại $\lambda = 0.0042$, và lựa chọn của quy tắc một sai số chuẩn, tại $\lambda = 0.045$, nơi đường cong lần đầu gặp đường nằm ngang.
+Sai số kiểm định chéo 10 phần của lasso trên 1199 mẫu rượu vang huấn luyện theo trọng số, trên một thang lôgarit giảm dần sang phải, và cứ bốn trọng số lại có một thanh một sai số chuẩn. Đường chấm chấm nằm ngang là sai số nhỏ nhất cộng sai số chuẩn của nó. Các đường chấm chấm thẳng đứng đánh dấu sai số nhỏ nhất, tại $\lambda = 0.0042$, và lựa chọn của quy tắc một sai số chuẩn, tại $\lambda = 0.045$, nơi đường cong lần đầu gặp đường nằm ngang.
 :::
 
 Sai số bằng 0.66 tại $\lambda_{\max}$, nơi mọi hệ số bằng 0. Nó nhỏ nhất tại $\lambda = 0.00422$: bằng 0.422, với sai số chuẩn 0.013 và mười hệ số khác không. Quy tắc một sai số chuẩn chuyển tới $\lambda = 0.0453$, với bảy hệ số khác không: độ axit cố định, độ axit bay hơi, clorua, lưu huỳnh đioxit toàn phần, pH, sulphat và nồng độ cồn. Trên 400 mẫu rượu vang kiểm tra, hai lựa chọn có sai số kiểm tra 0.435 và 0.434. Mô hình đơn giản hơn dự đoán tốt ngang vậy, và lần này tập kiểm tra không tham gia vào việc chọn.

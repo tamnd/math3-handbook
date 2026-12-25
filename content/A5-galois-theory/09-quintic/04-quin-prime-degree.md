@@ -14,13 +14,16 @@ Let $p$ be a prime and let $f \in \mathbb{Q}[x]$ be irreducible of degree $p$, w
 Let $G$ be the Galois group, acting on the $p$ roots. Since $f$ is irreducible, $p$ divides $\lvert G\rvert$ (@prop:ftgt-transitive), so $G$ has an element of order $p$ (@thm:act-cauchy). In $S_p$ an element of order $p$ is a $p$-cycle, because the least common multiple of its cycle lengths is $p$ and no cycle is longer than $p$. Complex conjugation restricts to a transposition in $G$ (@prop:quin-conjugation). By @prop:quin-cycle-transposition, $G = S_p$. For $p \ge 5$ the group $S_p$ is not solvable (@thm:solv-sn), and Galois's criterion (@thm:kumm-criterion) finishes the proof.
 :::
 
+::: lean thm:quin-prime-two-nonreal
+:::
+
 The hypothesis on the roots cannot be weakened to "some nonreal roots". With four nonreal roots, conjugation is a product of two transpositions, and the group generated with a 5-cycle may be $D_5$, as for $x^5 - 5x + 12$ (@sec:quin-solvable). The degree must also be prime. In degree 4 a 4-cycle and a transposition can generate a group of order 8.
 
 ## A polynomial in each prime degree
 
 For every prime $p \ge 5$ there is an irreducible polynomial of degree $p$ with exactly $p - 2$ real roots. The construction starts from a polynomial whose real roots are known exactly and then moves it down a little.
 
-::: proposition prop:quin-build-prime (Polynomials with group $S_p$)
+::: proposition prop:quin-build-prime (Polynomials with group $S_p$) {lean="none: the proof is long and is left to a later pass"}
 Let $p \ge 5$ be prime and $m = (p - 3)/2$. Put
 $$
 g(x) = (x^2 + 2)\, x\, (x^2 - 2^2)(x^2 - 4^2) \cdots (x^2 - (2m)^2),

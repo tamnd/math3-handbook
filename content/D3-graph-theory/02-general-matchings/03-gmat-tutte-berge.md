@@ -6,7 +6,7 @@ The bound of @prop:gmat-deficiency-parity is exact. Tutte's theorem, applied to 
 
 ## The formula
 
-::: theorem thm:gmat-tutte-berge (The Tutte-Berge formula)
+::: theorem thm:gmat-tutte-berge (The Tutte-Berge formula) {lean="none: Mathlib has Tutte's theorem only for perfect matchings; the form with the deficiency is a long proof"}
 For every graph $G$ with $n$ vertices,
 $$ \nu(G) = \frac{n - \operatorname{def}(G)}{2} = \min_{S \subseteq V(G)} \frac{n + \lvert S \rvert - \operatorname{odd}(G - S)}{2} . $$ {#eq:gmat-tutte-berge}
 :::
@@ -32,7 +32,7 @@ A graph can have many barriers. If $G$ has a perfect matching, the empty set is 
 The hollow set $S = \{s_1, s_2, s_3\}$ is a barrier. The graph $G - S$ has the odd components $u_1$, $u_2$, $u_3$, $abc$ and $def$ and the even component $gh$, so $\operatorname{def}(G) = 5 - 3 = 2$ and $\nu(G) = (14 - 2)/2 = 6$.
 :::
 
-::: corollary cor:gmat-barrier-maximum (Barriers and maximum matchings)
+::: corollary cor:gmat-barrier-maximum (Barriers and maximum matchings) {lean="none: rests on the Tutte-Berge formula"}
 1. Let $M$ be a matching of $G$ and $S$ a set of vertices with $2\lvert M \rvert = n - \operatorname{odd}(G - S) + \lvert S \rvert$. Then $M$ is a maximum matching and $S$ is a barrier.
 2. Let $S$ be a barrier and $M$ a maximum matching. Then $M$ matches each vertex of $S$ to a vertex of an odd component of $G - S$, with different components for different vertices of $S$. In each odd component $K$ of $G - S$, exactly one vertex is not matched to a vertex of $K$. Each even component of $G - S$ is covered by edges of $M$ inside it.
 :::

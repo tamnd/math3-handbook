@@ -45,6 +45,9 @@ Let $T$ act on $V$ and $T'$ act on $V'$, both over $F$.
 5. Each submodule that contains $v$ contains each $p(T)v$. The set of these vectors is a submodule, because $q \cdot p(T)v = (qp)(T)v$.
 :::
 
+::: lean prop:rcf-dictionary
+:::
+
 @fig:rcf-dictionary sets the two languages side by side. The rest of the chapter works in both. The statements are about matrices and similarity. The proofs often read better for modules.
 
 ::: figure fig:rcf-dictionary {fig=a2-rcf-dictionary width=0.85}

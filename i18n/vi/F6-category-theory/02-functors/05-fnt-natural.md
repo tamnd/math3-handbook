@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi tự nhiên
 source: content/F6-category-theory/02-functors/05-fnt-natural.md
-source_hash: "26961e03"
+source_hash: "0acad644"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Tính tự nhiên là một điều kiện mạnh. Các phép biến đổi tự
 
 ## Song đối ngẫu
 
-A2 đã định nghĩa ánh xạ thế giá trị $E_V \colon V \to V^{**}$, $E_V(v)(\varphi) = \varphi(v)$, và chứng minh rằng nó là một đẳng cấu khi $V$ hữu hạn chiều (A2, @thm:dual-double-dual). Song đối ngẫu là một hàm tử hiệp biến $\mathsf{Vect}_K \to \mathsf{Vect}_K$: nó là hàm tử không gian đối ngẫu áp dụng hai lần, và nó gửi $T$ đến $T'' = (T')'$.
+A2 đã định nghĩa ánh xạ lấy giá trị $E_V \colon V \to V^{**}$, $E_V(v)(\varphi) = \varphi(v)$, và chứng minh rằng nó là một đẳng cấu khi $V$ hữu hạn chiều (A2, @thm:dual-double-dual). Song đối ngẫu là một hàm tử hiệp biến $\mathsf{Vect}_K \to \mathsf{Vect}_K$: nó là hàm tử không gian đối ngẫu áp dụng hai lần, và nó gửi $T$ đến $T'' = (T')'$.
 
 ::: theorem thm:fnt-double-dual (Song đối ngẫu là tự nhiên)
 Các ánh xạ $E_V$ tạo thành một phép biến đổi tự nhiên $E$ từ hàm tử đồng nhất của $\mathsf{Vect}_K$ đến hàm tử song đối ngẫu. Trên các không gian hữu hạn chiều, mỗi $E_V$ là một đẳng cấu.
@@ -130,6 +130,9 @@ Giữa các hàm tử của các phạm trù hữu hạn, ta có thể liệt k�
 ::: algorithm alg:fnt-natural (Liệt kê các phép biến đổi tự nhiên từ F đến G)
 1. với mỗi cách chọn $a_x \in \mathcal{D}(F(x), G(x))$, một phần tử cho mỗi vật $x$
 2. | nếu $G(f) \circ a_x = a_y \circ F(f)$ với mỗi $f \colon x \to y$, xuất ra $(a_x)$
+:::
+
+::: lean alg:fnt-natural
 :::
 
 ```go file=examples/F6/functors/functors.go region=natural

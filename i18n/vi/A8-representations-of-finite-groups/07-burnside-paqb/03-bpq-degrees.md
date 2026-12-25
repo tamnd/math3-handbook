@@ -1,7 +1,7 @@
 ---
 title: "Bậc chia hết cấp"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/03-bpq-degrees.md
-source_hash: "40a88fc8"
+source_hash: "b818191a"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Các bậc của $S_4$ là $1, 1, 2, 3, 3$, và mỗi bậc chia hết $24$. Cá
 Cho $\chi \in \operatorname{Irr}(G)$, và cho $C$ là một lớp với tổng lớp $z_C$ (@prop:chor-class-sums). Theo @def:chor-central-character, $z_C$ tác động trên biểu diễn của $\chi$ như vô hướng $\omega_\chi(z_C)$. Ta viết $\omega_\chi(C)$ cho vô hướng này. Với $g \in C$,
 $$ \omega_\chi(C) = \frac{|C|\,\chi(g)}{\chi(1)} . $$
 
-::: proposition prop:bpq-central-integral (Đặc trưng trung tâm là nguyên)
+::: proposition prop:bpq-central-integral (Đặc trưng trung tâm là nguyên) {lean="none: chứng minh cần đặc trưng tâm của một biểu diễn bất khả quy trên các tổng lớp của đại số nhóm, phần này dài và được để lại cho một lượt sau"}
 Cho $\chi \in \operatorname{Irr}(G)$. Với mỗi lớp $C$ của $G$, $\omega_\chi(C)$ là một số nguyên đại số.
 :::
 
@@ -31,7 +31,7 @@ Bên trái: bảng của $S_4$, với các cỡ lớp $1, 6, 3, 8, 6$ ở trên 
 
 ## Định lý
 
-::: theorem thm:bpq-degree-divides (Bậc chia hết cấp)
+::: theorem thm:bpq-degree-divides (Bậc chia hết cấp) {lean="none: chứng minh cần đặc trưng tâm của một biểu diễn bất khả quy trên các tổng lớp của đại số nhóm, phần này dài và được để lại cho một lượt sau"}
 Với mỗi $\chi \in \operatorname{Irr}(G)$, bậc $\chi(1)$ chia hết $|G|$.
 :::
 
@@ -45,7 +45,7 @@ Mỗi $\omega_\chi(C_k)$ là một số nguyên đại số theo @prop:bpq-centr
 
 Phép kiểm tra @alg:ctab-check của Chương 4 kiểm tra tính chia hết này cho mỗi bảng mà nó dựng. Một cận chặt hơn thay $|G|$ bằng chỉ số của tâm.
 
-::: corollary cor:bpq-center-degree (Bậc chia hết chỉ số của tâm)
+::: corollary cor:bpq-center-degree (Bậc chia hết chỉ số của tâm) {lean="none: chứng minh cần đặc trưng tâm của một biểu diễn bất khả quy trên các tổng lớp của đại số nhóm, phần này dài và được để lại cho một lượt sau"}
 Với mỗi $\chi \in \operatorname{Irr}(G)$, bậc $\chi(1)$ chia hết $[G : Z(G)]$.
 :::
 
@@ -65,6 +65,9 @@ Cho $|G| = p^n$ với $n \le 3$. Mỗi bậc chia hết $p^n$ theo @thm:bpq-degr
 
 1. Với $n = 2$ mỗi bậc là $1$ hoặc $p$. Một đặc trưng bậc $p$ cùng đặc trưng tầm thường sẽ cho $1 + p^2 > |G|$ trong @cor:chor-sum-squares. Vậy mọi bậc đều là $1$, $\ell = |G|$, và $G' = 1$.
 2. Với $n = 3$ mỗi bậc là $1$ hoặc $p$, vì $p^4 > p^3$. Giả sử có $k$ đặc trưng bậc $p$, khi đó $p^3 = \ell + kp^2$. Vì $G$ không abel, $G' \ne 1$ và $\ell < p^3$. Vậy $k \ge 1$, và $\ell = p^3 - kp^2$ là một bội của $p^2$ nhỏ hơn $p^3$. Vậy $\ell = p^2$ và $k = p - 1$.
+:::
+
+::: lean cor:bpq-order-p2
 :::
 
 A3 đã chứng minh phần 1 bằng tâm (A3, @cor:act-order-p-squared). Với $p = 2$, phần 2 cho các bậc $1, 1, 1, 1, 2$ của $D_4$ và của $Q_8$.

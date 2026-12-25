@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ tốt nhất trong không gian định chuẩn
 source: content/C1-numerical-analysis/04-best-approximation/01-bap-normed.md
-source_hash: "b4b8ab05"
+source_hash: "c53a3e50"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $V$ là một không gian định chuẩn, $W$ là một không gian con tuy
 $$ E_n(f) = \min_{p \in \mathcal{P}_n} \lVert f - p \rVert_\infty . $$
 :::
 
+::: lean def:bap-best
+:::
+
 Vì $\mathcal{P}_n \subseteq \mathcal{P}_{n + 1}$, các số $E_n(f)$ giảm khi $n$ tăng. Theo định lý xấp xỉ Weierstrass (@thm:weierstrass-approximation), chúng tiến đến $0$ với mỗi hàm liên tục $f$. Định lý không nói gì về tốc độ; @sec:bap-series liên hệ tốc độ với độ trơn của $f$. Định lý tiếp theo nói rằng giá trị nhỏ nhất trong định nghĩa của $E_n(f)$ đạt được.
 
 ::: theorem thm:bap-existence (Sự tồn tại của xấp xỉ tốt nhất)
@@ -39,6 +42,9 @@ Cho $W$ là một không gian con hữu hạn chiều của một không gian đ
 Cho $\varphi_1, \dots, \varphi_m$ là một cơ sở của $W$ và đặt $\nu(c) = \lVert c_1 \varphi_1 + \dots + c_m \varphi_m \rVert$ với $c \in \mathbb{R}^{m}$. Vì các $\varphi_i$ độc lập, $\nu$ là một chuẩn trên $\mathbb{R}^{m}$, nên nó tương đương với chuẩn Euclid (@thm:norms-equivalent). Hàm $g(c) = \lVert f - \sum c_i \varphi_i \rVert$ thỏa mãn $\lvert g(c) - g(d) \rvert \le \nu(c - d)$, nên nó liên tục. Tập $K = \{ c : \nu(c) \le 2 \lVert f \rVert \}$ là đóng, và bị chặn theo sự tương đương của các chuẩn, nên nó compact (@thm:heine-borel). Do đó $g$ đạt giá trị nhỏ nhất trên $K$ tại một $c^*$ nào đó. Với $c \notin K$,
 $$ g(c) \ge \nu(c) - \lVert f \rVert > \lVert f \rVert = g(0) \ge g(c^*) , $$
 vì $0 \in K$. Vậy $c^*$ cho giá trị nhỏ nhất trên toàn bộ $\mathbb{R}^{m}$.
+:::
+
+::: lean thm:bap-existence
 :::
 
 Chứng minh dùng số chiều hữu hạn ở một chỗ: các tập đóng và bị chặn là compact. Không có điều này, định lý sai; có những không gian con đóng vô hạn chiều không có điểm gần nhất với một $f$ nào đó.
@@ -52,9 +58,12 @@ Cho $V$ là một không gian tích trong và $W$ là một không gian con hữ
 :::
 
 ::: proof
-Cho $w_1$ và $w_2$ là các xấp xỉ tốt nhất, với $\lVert f - w_1 \rVert = \lVert f - w_2 \rVert = d$. Luật hình bình hành cho $u = f - w_1$ và $v = f - w_2$ cho
+Cho $w_1$ và $w_2$ là các xấp xỉ tốt nhất, với $\lVert f - w_1 \rVert = \lVert f - w_2 \rVert = d$. Đẳng thức hình bình hành cho $u = f - w_1$ và $v = f - w_2$ cho
 $$ \Bigl\lVert f - \frac{w_1 + w_2}{2} \Bigr\rVert^2 = \frac{2 \lVert u \rVert^2 + 2 \lVert v \rVert^2 - \lVert u - v \rVert^2}{4} = d^2 - \frac{\lVert w_1 - w_2 \rVert^2}{4} . $$
 Vì $(w_1 + w_2)/2 \in W$, vế trái ít nhất bằng $d^2$, nên $w_1 = w_2$. Theo Gram-Schmidt, $W$ có một cơ sở trực chuẩn, nên phép chiếu tồn tại, và theo @thm:best-approximation, nó gần $f$ hơn mọi điểm khác của $W$.
+:::
+
+::: lean prop:bap-unique-2-norm
 :::
 
 Với đường thẳng của @fig:bap-norms, các điều kiện $\langle e^{x} - a - bx, 1 \rangle = 0$ và $\langle e^{x} - a - bx, x \rangle = 0$ trên $[-1, 1]$ cho $2a = e - e^{-1}$ và $\frac{2}{3} b = 2 e^{-1}$, nên $a = \sinh 1 = 1.1752$ và $b = 3/e = 1.1036$.

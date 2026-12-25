@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/12-line-integrals/exercises.md
-source_hash: "ade248b3"
+source_hash: "8242070a"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,10 +82,10 @@ Dùng hàm `Polyline` của `examples/N2/lineint`, hàm tính @eq:li-polyline, v
 :::
 
 ::: exercise exr:li-flow-no-cycle {level=3}
-Cho $U \subseteq \mathbb{R}^n$ là tập mở, cho $f \colon U \to \mathbb{R}$ thuộc lớp $C^1$, và cho $\boldsymbol{\gamma} \colon [a, b] \to U$ là một đường dòng của $\nabla f$.
+Cho $U \subseteq \mathbb{R}^n$ là tập mở, cho $f \colon U \to \mathbb{R}$ thuộc lớp $C^1$, và cho $\boldsymbol{\gamma} \colon I \to U$ là một đường dòng của $\nabla f$ trên một khoảng mở $I$.
 
 1. Chứng minh rằng $\frac{d}{dt} f(\boldsymbol{\gamma}(t)) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2$. Vậy $f$ tăng dọc theo mỗi đường dòng của gradient của nó.
-2. Giả sử $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$. Chứng minh rằng $\boldsymbol{\gamma}$ là hằng.
+2. Giả sử $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ với hai điểm $a < b$ của $I$. Chứng minh rằng $\boldsymbol{\gamma}$ là hằng trên $[a, b]$.
 3. Trường quay có các đường dòng đóng, đó là các đường tròn tâm tại gốc tọa độ. Phần 2 cho biết điều gì về trường này?
 :::
 
@@ -116,6 +116,9 @@ theorem gradient_theorem (f : ℝ × ℝ → ℝ) (γ : ℝ → ℝ × ℝ) (hf 
     ∫ t in a..b, fderiv ℝ f (γ t) (deriv γ t) = f (γ b) - f (γ a)
 ```
 Hàm dưới dấu tích phân `fderiv ℝ f (γ t) (deriv γ t)` chính là $\nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$.
+:::
+
+::: lean exr:li-gradient-lean
 :::
 
 ::: exercise exr:li-fta {level=4 source=gauss1799}

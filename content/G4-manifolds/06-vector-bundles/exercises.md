@@ -127,3 +127,6 @@ example (B F : Type*) [TopologicalSpace B] [NormedAddCommGroup F] [NormedSpace â
   sorry
 ```
 :::
+
+::: lean exr:vbd-lean
+:::

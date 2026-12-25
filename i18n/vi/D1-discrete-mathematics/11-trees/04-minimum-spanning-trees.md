@@ -1,7 +1,7 @@
 ---
 title: Cây khung nhỏ nhất
 source: content/D1-discrete-mathematics/11-trees/04-minimum-spanning-trees.md
-source_hash: "1cbff97e"
+source_hash: "eb5b28a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một [đồ thị có trọng số]{.idx} là một đồ thị $G$ cùng với
 
 ::: definition def:minimum-spanning-tree (Cây khung nhỏ nhất)
 Một **cây khung nhỏ nhất** của một đồ thị có trọng số liên thông $G$ là một cây khung $T$ của $G$ có trọng số $w(T)$ nhỏ nhất trong mọi cây khung của $G$.
+:::
+
+::: lean def:minimum-spanning-tree
 :::
 
 Một đồ thị liên thông có hữu hạn cây khung, nên cây khung nhỏ nhất tồn tại. Có thể có nhiều cây khung nhỏ nhất khi có các trọng số bằng nhau. Trọng số có thể âm, và không có điều gì dưới đây cần chúng dương.
@@ -49,6 +52,9 @@ Thuật toán Kruskal xét các cạnh theo thứ tự trọng số của chúng
 5. trả về $F$
 :::
 
+::: lean alg:kruskal
+:::
+
 @fig:kruskal-steps cho thấy một lần chạy. Thuật toán lấy các cạnh có trọng số 1, 2, 3, 4 và 5, loại cạnh 6, vì $b$ và $d$ đã được nối, lấy cạnh 7 và loại mọi cạnh còn lại. Cây có trọng số $1 + 2 + 3 + 4 + 5 + 7 = 22$.
 
 ::: figure fig:kruskal-steps {fig=d1-kruskal-steps width=1.0}
@@ -65,6 +71,9 @@ Ta chứng minh rằng sau mỗi bước, $F$ nằm trong một cây khung nhỏ
 Khi kết thúc, $F$ nằm trong một cây khung nhỏ nhất $T$. Giả sử $F \ne T$. Khi đó $(V, F)$ là một rừng có ít hơn $n - 1$ cạnh, nên nó có ít nhất hai thành phần liên thông theo @prop:tree-forest-edges. Vì $G$ liên thông nên có một cạnh của $G$ nối hai thành phần trong số đó. Khi thuật toán xét cạnh này, hai đầu của nó nằm trong hai thành phần liên thông khác nhau, nhỏ hơn các thành phần hiện tại, nên thuật toán đã lấy nó. Đây là một mâu thuẫn, nên $F = T$.
 :::
 
+::: lean thm:kruskal-correct
+:::
+
 ## Union-find
 
 Bước 3 của @alg:kruskal hỏi hai đỉnh có nằm trong cùng một thành phần liên thông của rừng đã dựng cho tới lúc đó hay không. Câu trả lời không cần đến từ một phép tìm kiếm. Một cấu trúc [union-find]{.idx} giữ một phân hoạch của $V$ thành các khối với hai phép toán: $\mathrm{Find}(x)$ trả về một tên cho khối chứa $x$, và $\mathrm{Union}(x, y)$ hợp khối chứa $x$ với khối chứa $y$. Bước 3 hỏi $\mathrm{Find}(u) \ne \mathrm{Find}(v)$ hay không, và bước 4 gọi $\mathrm{Union}(u, v)$.
@@ -73,6 +82,9 @@ Bước 3 của @alg:kruskal hỏi hai đỉnh có nằm trong cùng một thàn
 1. mỗi khối là một cây có gốc; mỗi phần tử $x$ lưu $\mathrm{parent}(x)$, và gốc có $\mathrm{parent}(r) = r$
 2. $\mathrm{Find}(x)$: đi theo các đỉnh cha từ $x$ tới gốc $r$; sau đó đặt $\mathrm{parent}(y) = r$ với mỗi $y$ trên đường đi; trả về $r$
 3. $\mathrm{Union}(x, y)$: tìm các gốc $r$ và $s$; nếu $r \ne s$, treo gốc của cây nhỏ hơn xuống dưới gốc kia
+:::
+
+::: lean alg:union-find
 :::
 
 Khối chứa $x$ được đặt tên bằng gốc của cây chứa nó. Việc đặt lại các đỉnh cha ở bước 2 là [nén đường đi]{.idx}, được minh họa trong @fig:union-find. Các hàm `Find` và `Union` của `examples/D1/mst` thực hiện các bước này:
@@ -121,6 +133,9 @@ Với hợp theo cỡ, mỗi cây có chiều cao $h$ có ít nhất $2^h$ phầ
 Ta quy nạp theo số lần hợp, và nén đường đi chỉ làm giảm chiều cao. Lúc bắt đầu, mỗi cây có chiều cao 0 và 1 phần tử. Một lần hợp treo gốc $s$ của cây nhỏ hơn, có cỡ $b$ và chiều cao $h_s$, xuống dưới gốc $r$ của một cây có cỡ $a \ge b$. Chiều cao mới nhiều nhất là số lớn hơn trong hai số $h_r$ và $h_s + 1$. Cây mới có $a + b \ge 2b \ge 2 \cdot 2^{h_s}$ phần tử, và cũng có ít nhất $2^{h_r}$ phần tử. Vậy nó có ít nhất $2^{h}$ phần tử với chiều cao mới $h$ của nó. Một cây có nhiều nhất $n$ phần tử, nên $2^h \le n$.
 :::
 
+::: lean prop:tree-union-size
+:::
+
 Khi có thêm nén đường đi, Tarjan đã chứng minh rằng $k$ phép toán trên $n$ phần tử mất thời gian tỉ lệ với $k \, \alpha(n)$, trong đó $\alpha$ tăng chậm tới mức $\alpha(n) \le 4$ với mọi $n$ vừa trong một máy tính [@tarjan1975]. Khi đó việc sắp xếp các cạnh tốn nhiều hơn phần còn lại, và thuật toán Kruskal chạy trong thời gian tỉ lệ với $m \log m$. Hàm `Kruskal` của `examples/D1/mst` sắp xếp các cạnh rồi làm như sau:
 
 ```go file=examples/D1/mst/mst.go region=kruskal
@@ -145,6 +160,9 @@ Thuật toán Prim cho một cây lớn dần từ một đỉnh xuất phát. �
 3. $\quad$ cho $e = uv$ là một cạnh của lát cắt của $S$ có trọng số nhỏ nhất, với $u \in S$
 4. $\quad$ thêm $e$ vào $F$ và $v$ vào $S$
 5. trả về $F$
+:::
+
+::: lean alg:prim
 :::
 
 Thuật toán Prim đúng theo cùng lập luận. Trước mỗi bước, $F$ là một cây có tập đỉnh $S$, nên không cạnh nào của $F$ nằm trong lát cắt của $S$, và @thm:cut-property áp dụng được cho cạnh được chọn. Trên đồ thị của @fig:kruskal-steps, xuất phát từ $s = a$, thuật toán lấy $ad$, $de$, $eg$, $ab$, $ac$ và $cf$, cùng một cây nhưng theo thứ tự khác. Một [đống]{.idx} (heap) giữ các cạnh rời khỏi cây và cho ra cạnh nhẹ nhất một cách nhanh chóng. Hàm `Prim` đưa mỗi cạnh vào đống khi đầu thứ nhất của nó gia nhập cây. Nó bỏ qua một cạnh lấy ra từ đống mà có cả hai đầu đã nằm trong cây:

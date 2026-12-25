@@ -1,7 +1,7 @@
 ---
 title: Định lý de Moivre và Laplace
 source: content/P1-probability/11-central-limit-theorem/03-clt-de-moivre.md
-source_hash: "4c66e5d6"
+source_hash: "af9609c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Năm 1889, Francis Galton mô tả một cỗ máy minh họa định lý [@galt
 4. | với $r = 1, \ldots, n$: với xác suất $\frac12$, đặt $k = k + 1$
 5. | đặt $c_k = c_k + 1$
 6. trả về $c_0, \ldots, c_n$
+:::
+
+::: lean alg:galton-board
 :::
 
 Hàm Go `Board` của `examples/P1/galton` chính là thuật toán. Một lời gọi `rng.IntN(2)` là một đồng xu cân đối.

@@ -1,7 +1,7 @@
 ---
 title: Sắp xếp
 source: content/D1-discrete-mathematics/16-asymptotics/04-sorting.md
-source_hash: "f0c839de"
+source_hash: "ad99f2ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Sắp xếp chèn lấy từng phần tử một, và chèn mỗi phần tử v�
 5. $\quad$ đặt $a_j = x$
 :::
 
+::: lean alg:insertion-sort
+:::
+
 Dòng 4 dịch một phần tử lớn hơn sang phải một chỗ, và dòng 5 đặt $x$ vào chỗ trống. @fig:insertion-sort-trace cho thấy một lần chạy trên danh sách $5, 2, 4, 6, 1, 3$. Hàm `InsertionSort` của `examples/D1/sorting` đếm các phép so sánh ở dòng 3 giữa $a_{j-1}$ và $x$.
 
 ::: figure fig:insertion-sort-trace {fig=d1-insertion-sort-trace width=0.9}
@@ -36,6 +39,9 @@ Sắp xếp chèn biến danh sách thành một danh sách đã sắp xếp v�
 Vòng lặp ở các dòng 1 đến 5 có bất biến sau. Trước lượt với $i$, các phần tử $a_0, \dots, a_{i-1}$ là $i$ phần tử đầu tiên của đầu vào theo thứ tự tăng dần, và $a_i, \dots, a_{n-1}$ vẫn là các phần tử đầu vào ở đúng chỗ của chúng. Nó đúng với $i = 1$, vì một danh sách một phần tử là đã sắp xếp. Trong lượt với $i$, vòng lặp trong ở các dòng 3 và 4 dịch các phần tử của $a_0, \dots, a_{i-1}$ lớn hơn $x$ sang phải một chỗ. Nó dừng tại vị trí đầu tiên $j$ với $j = 0$ hoặc $a_{j-1} \le x$. @exr:asy-insertion-invariant chứng minh điều này bằng một bất biến của vòng lặp trong. Sau đó dòng 5 đặt $x$ tại vị trí $j$. Mọi phần tử trước $j$ đều không quá $x$, mọi phần tử sau $j$ cho đến vị trí $i$ đều lớn hơn $x$, và cả hai phần vẫn đã được sắp xếp. Vậy $a_0, \dots, a_i$ đã được sắp xếp, và nó gồm $i + 1$ phần tử đầu tiên của đầu vào. Khi vòng lặp kết thúc, $i = n$, và cả danh sách đã được sắp xếp.
 :::
 
+::: lean prop:asy-insertion-correct
+:::
+
 ## Đếm bằng nghịch thế
 
 Sắp xếp chèn thực hiện bao nhiêu phép so sánh? Điều đó phụ thuộc vào việc đầu vào còn cách trạng thái đã sắp xếp bao xa. Một [nghịch thế]{.idx} của một danh sách là một cặp vị trí $i < j$ với $a_i > a_j$. Một danh sách đã sắp xếp không có nghịch thế nào, và danh sách $n - 1, n - 2, \dots, 0$ có cả $\binom{n}{2}$ cặp là nghịch thế. Danh sách của @fig:insertion-sort-trace có 9 nghịch thế: số 5 đứng trước 2, 4, 1 và 3, và cứ thế.
@@ -46,6 +52,9 @@ Giả sử đầu vào có $I$ nghịch thế. Khi đó sắp xếp chèn thực
 
 ::: proof
 Một lần dịch ở dòng 4 xảy ra khi $a_{j-1} > x$, và thực chất nó đổi chỗ hai phần tử kề nhau tạo thành một nghịch thế. Một lần đổi chỗ như vậy loại bỏ đúng nghịch thế này và không thay đổi cặp nào khác. Thuật toán dừng với một danh sách đã sắp xếp, không có nghịch thế nào. Vậy có đúng $I$ lần dịch. Mỗi phép so sánh ở dòng 3 được theo sau bởi một lần dịch, trừ phép so sánh cuối cùng của một lượt, khi vòng lặp dừng với $a_{j-1} \le x$. Có $n - 1$ lượt, nên số phép so sánh nằm giữa $I$ và $I + n - 1$. Danh sách theo thứ tự giảm dần có $I = \binom{n}{2}$, và trong mỗi lượt, mọi phép so sánh đều dẫn đến một lần dịch, nên nó cần $\binom{n}{2}$ phép so sánh. Không đầu vào nào cần nhiều hơn, vì mỗi lượt $i$ thực hiện nhiều nhất $i$ phép so sánh và $1 + 2 + \dots + (n-1) = \binom{n}{2}$.
+:::
+
+::: lean prop:asy-insertion-cost
 :::
 
 Vậy thời gian chạy của sắp xếp chèn là $\Theta(n^2)$. Trên một danh sách đã sắp xếp, nó chỉ thực hiện $n - 1$ phép so sánh, và trên một danh sách có ít nghịch thế, nó chạy nhanh. Trên một thứ tự ngẫu nhiên đều của $n$ số phân biệt, mỗi cặp là một nghịch thế với xác suất $1/2$. Vậy số nghịch thế trung bình là $n(n-1)/4$, và thời gian trung bình vẫn là $\Theta(n^2)$.
@@ -65,6 +74,9 @@ Sắp xếp trộn chia danh sách thành hai nửa, sắp xếp mỗi nửa b�
 Để trộn các danh sách đã sắp xếp $x_0 \le \dots \le x_{p-1}$ và $y_0 \le \dots \le y_{q-1}$: bắt đầu với $i = j = 0$ và một đầu ra rỗng. Chừng nào $i < p$ và $j < q$, so sánh $x_i$ với $y_j$, nối phần tử nhỏ hơn vào đầu ra (lấy $x_i$ nếu chúng bằng nhau) và đi qua nó. Cuối cùng, nối phần còn lại của danh sách chưa dùng hết.
 :::
 
+::: lean alg:merge-sort
+:::
+
 Các hàm `MergeSort` và `Merge` của `examples/D1/sorting` thực hiện các bước này và đếm các phép so sánh.
 
 ::: lemma lem:asy-merge (Trộn)
@@ -73,6 +85,9 @@ Kết quả trộn của các danh sách đã sắp xếp $x$ và $y$ có độ 
 
 ::: proof
 Chứng minh được để lại cho @exr:asy-merge-proof.
+:::
+
+::: lean lem:asy-merge
 :::
 
 ::: theorem thm:merge-sort-correct (Sắp xếp trộn là đúng)
@@ -99,6 +114,9 @@ Gọi $C(n)$ là số phép so sánh lớn nhất mà sắp xếp trộn thực 
 ::: proof
 Bằng quy nạp mạnh theo $n$. Với $n = 1$, không có phép so sánh nào. Cho $n \ge 2$ và $k = \lceil \log_2 n \rceil$, để $2^{k-1} < n \le 2^k$. Các nửa có độ dài $\lfloor n/2 \rfloor$ và $\lceil n/2 \rceil$, cả hai đều không quá $2^{k-1}$. Vậy $\lceil \log_2 m \rceil \le k - 1$ với mỗi độ dài $m$ trong hai độ dài đó. Theo giả thiết quy nạp và @lem:asy-merge,
 $$ C(n) \le \lfloor n/2 \rfloor (k - 1) + \lceil n/2 \rceil (k - 1) + (n - 1) = n(k - 1) + n - 1 < n k . $$
+:::
+
+::: lean prop:asy-merge-cost
 :::
 
 Trường hợp xấu nhất chính xác là $C(n) = n \lceil \log_2 n \rceil - 2^{\lceil \log_2 n \rceil} + 1$, tức là $0, 1, 3, 5, 8, 11, 14, 17$ với $n = 1, \dots, 8$.

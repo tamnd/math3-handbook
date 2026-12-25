@@ -1,0 +1,13 @@
+key: arikan2009
+type: article
+authors: [Erdal Arıkan]
+title: "Channel polarization: A method for constructing capacity-achieving codes for symmetric binary-input memoryless channels"
+journal: IEEE Transactions on Information Theory
+volume: 55
+number: 7
+year: 2009
+pages: 3051-3073
+doi: 10.1109/tit.2009.2021379
+arxiv: "0807.3917"
+open: true
+note: Introduces polar codes and proves that they achieve the symmetric capacity of every binary-input discrete memoryless channel, with encoding and decoding in O(N log N) steps.

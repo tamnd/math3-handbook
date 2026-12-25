@@ -8,6 +8,9 @@ title: Homomorphisms
 Let $L$ and $L'$ be Lie algebras over $k$. A **homomorphism of Lie algebras** is a linear map $\varphi : L \to L'$ with $\varphi([x, y]) = [\varphi(x), \varphi(y)]$ for all $x, y \in L$. An isomorphism of Lie algebras is a bijective homomorphism.
 :::
 
+::: lean def:lalg-homomorphism
+:::
+
 We write $L \cong L'$ when an isomorphism exists. Inclusions of subalgebras and quotient maps are homomorphisms. So is the trace $\mathfrak{gl}_n \to k$, with $k$ abelian, since $\operatorname{tr}[x, y] = 0$. By @prop:lalg-so3-cross, $\mathbf{v} \mapsto \hat{\mathbf{v}}$ is an isomorphism from $\mathbb{R}^3$ with the cross product onto $\mathfrak{so}_3$.
 
 The kernel of a homomorphism is an ideal, since $\varphi(y) = 0$ gives $\varphi([x, y]) = [\varphi(x), 0] = 0$. The image is a Lie subalgebra.
@@ -35,6 +38,9 @@ For part 3, take $a, b \in I$ and $x, y \in K$. Then $[a + x, b + y] = ([a, b] +
 For part 4, let $q : L \to L/I$ be the quotient map. By @thm:quo-correspondence, $J \mapsto q(J) = J/I$ and $S \mapsto q^{-1}(S)$ are inverse bijections between the subspaces of $L$ that contain $I$ and the subspaces of $L/I$, and they keep inclusion. Since $q([x, y]) = [q(x), q(y)]$ and $q$ is onto, they take ideals to ideals.
 :::
 
+::: lean thm:lalg-isomorphism
+:::
+
 ::: example ex:lalg-gl-mod-sl
 The trace is onto $k$ with kernel $\mathfrak{sl}_n$, so part 1 gives $\mathfrak{gl}_n / \mathfrak{sl}_n \cong k$. By part 4, the only ideals of $\mathfrak{gl}_n$ that contain $\mathfrak{sl}_n$ are $\mathfrak{sl}_n$ and $\mathfrak{gl}_n$, since $k$ has only the ideals $0$ and $k$.
 :::
@@ -47,7 +53,7 @@ For $a \ne b$ put $M_{ab} = E_{ba} - E_{ab} = -M_{ba}$. For distinct $a$, $b$, $
 $$ [M_{ab}, M_{bc}] = M_{ca} \quad (a, b, c \text{ distinct}), \qquad [M_{ab}, M_{cd}] = 0 \quad (\{a, b\} \cap \{c, d\} = \emptyset) . $$ {#eq:lalg-so-rule}
 The $M_{ab}$ with $a < b$ form a basis of $\mathfrak{so}_n$ outside characteristic $2$.
 
-::: proposition prop:lalg-so4 ($\mathfrak{so}_3$ and $\mathfrak{so}_4$ over the complex numbers)
+::: proposition prop:lalg-so4 ($\mathfrak{so}_3$ and $\mathfrak{so}_4$ over the complex numbers) {lean="none: isomorphisms of matrix Lie algebras over ℂ that Mathlib does not have; the proof is a long computation"}
 Over $\mathbb{C}$, $\mathfrak{so}_3 \cong \mathfrak{sl}_2$ and $\mathfrak{so}_4 \cong \mathfrak{sl}_2 \times \mathfrak{sl}_2$.
 :::
 

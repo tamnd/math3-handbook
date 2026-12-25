@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.38pt" height="134.83pt" viewBox="0 0 260.38 134.83">
 <!-- figure s2-chart-246 from figs/S2/s2-chart-246.py, function chart; fig:chart-246 -->
-<metadata id="m3-figure">{"name": "s2-chart-246", "source": "figs/S2/s2-chart-246.py", "function": "chart", "labels": ["fig:chart-246"], "sha256": "9079213accd304906c29bca5cf03dcb950f124acb33d4f2c9576c2c1deacc8a3"}</metadata>
+<metadata id="m3-figure">{"name": "s2-chart-246", "source": "figs/S2/s2-chart-246.py", "function": "chart", "labels": ["fig:chart-246"], "sha256": "19bacdb16b7d5b02e10b1296ce8f218fb54d461fb0577928ce21cbf82f4edebe", "alt": "Một bảng giá trị theo hàng có ba cột: trăm, chục và đơn vị. Cột trăm có 2 tấm, cột chục có 4 thanh, cột đơn vị có 6 khối nhỏ, bên dưới các cột ghi 2, 4 và 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

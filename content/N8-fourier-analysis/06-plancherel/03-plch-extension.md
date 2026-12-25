@@ -10,6 +10,9 @@ The map $f \mapsto \hat f$ from $\mathcal{S}(\mathbb{R}^n)$ into $L^2(\mathbb{R}
 The **Fourier-Plancherel transform** is the continuous map $\mathcal{F} \colon L^2(\mathbb{R}^n) \to L^2(\mathbb{R}^n)$ with $\mathcal{F} f = \hat f$ for $f \in \mathcal{S}(\mathbb{R}^n)$. If $f_k \in \mathcal{S}(\mathbb{R}^n)$ and $\lVert f_k - f \rVert_2 \to 0$, then $\mathcal{F} f$ is the limit in $L^2$ of $\hat f_k$.
 :::
 
+::: lean def:plch-transform-l2
+:::
+
 ::: figure fig:plch-extension {fig=n8-plch-extension width=0.85}
 The extension. Schwartz functions $f_k \to f$ have transforms $\hat f_k$ at the same mutual distances, so these converge, and their limit is $\mathcal{F} f$.
 :::
@@ -29,6 +32,9 @@ Part 2. Let $f \in L^1 \cap L^2$. By dominated convergence (@thm:mct-dominated),
 Now $|\hat f_k(\xi) - \hat f(\xi)| \le \lVert f_k - f \rVert_1$ for every $\xi$, so $\hat f_k \to \hat f$ at every point. Also $\hat f_k \to \mathcal{F} f$ in $L^2$. By @prop:lsp-modes and @prop:lsp-riesz-subsequence, a subsequence of $(\hat f_k)$ converges to $\mathcal{F} f$ almost everywhere. Hence $\mathcal{F} f = \hat f$ almost everywhere.
 :::
 
+::: lean thm:plch-plancherel
+:::
+
 This is **Plancherel's theorem**. By part 1, $\mathcal{F}$ is a [[unitary-operator|unitary operator]] in the sense of A2, now on a space of infinite dimension. Part 1 keeps the promise of N7 that N8 would prove this. By part 2 we may write $\hat f$ for $\mathcal{F} f$ without confusion, and we often do.
 
 Part 2 is not automatic. The transform $\mathcal{F} f$ is a class of functions equal almost everywhere, with no value at a point, and part 2 says that this class contains the continuous function $\hat f$.
@@ -37,7 +43,7 @@ Part 2 is not automatic. The transform $\mathcal{F} f$ is a class of functions e
 
 For $f \in L^2$ the integral $\int f(x) e^{-2\pi i x \cdot \xi} \, dx$ may diverge, but its truncations converge in $L^2$.
 
-::: proposition prop:plch-limit (The transform as a limit of integrals)
+::: proposition prop:plch-limit (The transform as a limit of integrals) {lean="none: Mathlib defines the transform on L2 by density from Schwartz functions and has no truncated integrals converging to it"}
 Let $f \in L^2(\mathbb{R}^n)$, and for $R > 0$ let
 $$ F_R(\xi) = \int_{|x| \le R} f(x) \, e^{-2\pi i x \cdot \xi} \, dx . $$
 Then $F_R(\xi)$ is defined for every $\xi$, and $\lVert F_R - \mathcal{F} f \rVert_2 \to 0$ as $R \to \infty$.

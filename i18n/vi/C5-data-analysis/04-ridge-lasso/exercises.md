@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/04-ridge-lasso/exercises.md
-source_hash: "2875deff"
+source_hash: "6ca6a64b"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ example {n p : ℕ} (X : Matrix (Fin n) (Fin p) ℝ) {t : ℝ} (ht : 0 < t) :
     (Xᵀ * X + t • (1 : Matrix (Fin p) (Fin p) ℝ)).PosDef := by
   sorry
 ```
+:::
+
+::: lean exr:rgl-lean
 :::
 
 ::: exercise exr:rgl-kkt-direct {level=3}

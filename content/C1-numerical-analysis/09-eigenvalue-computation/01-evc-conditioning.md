@@ -13,11 +13,14 @@ Let $\lambda$ be a simple eigenvalue of $A$, with a right eigenvector $x$ and a 
 $$ \kappa(\lambda) = \frac{\lVert y \rVert_2 \, \lVert x \rVert_2}{\lvert y^{*} x \rvert} . $$ {#eq:evc-condition}
 :::
 
+::: lean def:evc-eigenvalue-condition
+:::
+
 The number does not change when $x$ or $y$ is scaled, and $\kappa(\lambda) \ge 1$ by the Cauchy-Schwarz inequality. The denominator is not zero. Since $\lambda$ is simple, $\mathbb{C}^{n}$ is the direct sum of the line of $x$ and the range of $A - \lambda I$. The row $y^{*}$ is zero on that range, because $y^{*}(A - \lambda I) = 0$. If also $y^{*} x = 0$, then $y^{*}$ is zero on all of $\mathbb{C}^{n}$, and $y = 0$.
 
 Example: for $A = \begin{pmatrix} 1 & a \\ 0 & 2 \end{pmatrix}$ and $\lambda = 1$, $x = (1, 0)$ and $y = (1, -a)$, so $y^{*} x = 1$ and $\kappa(1) = \sqrt{1 + a^{2}}$. For $a = 50$ the eigenvalue 1 is about 50 times more sensitive than the entries.
 
-::: proposition prop:evc-condition-first-order (First-order change of an eigenvalue)
+::: proposition prop:evc-condition-first-order (First-order change of an eigenvalue) {lean="none: the proof needs the implicit function theorem for a simple root of the characteristic polynomial, and it is long"}
 Let $\lambda$ be a simple eigenvalue of $A$, with right and left eigenvectors $x$ and $y$, and let $E$ be a matrix. For small $\lvert t \rvert$, $A + tE$ has an eigenvalue $\lambda(t)$ that depends smoothly on $t$, with $\lambda(0) = \lambda$ and
 $$ \lambda'(0) = \frac{y^{*} E x}{y^{*} x} , \qquad \lvert \lambda(t) - \lambda \rvert \le \kappa(\lambda) \, \lVert E \rVert_2 \, \lvert t \rvert + O(t^{2}) . $$ {#eq:evc-first-order}
 :::
@@ -38,7 +41,7 @@ For a [[normal-operator|normal]] matrix the eigenvectors can be chosen orthonorm
 
 A multiple eigenvalue without a full set of eigenvectors behaves far worse. A2 showed (@prop:jor-perturbation) that $\varepsilon$ in the corner $(n, 1)$ of the [[jordan-block|Jordan block]] $J_n(0)$ moves its eigenvalue to the $n$ points $\varepsilon^{1/n} e^{2\pi i k/n}$. For $n = 6$ and $\varepsilon = 10^{-6}$ this is a move of $0.1$. The next result shows that no small change does worse.
 
-::: proposition prop:evc-jordan-perturbation (A Jordan block under any small change)
+::: proposition prop:evc-jordan-perturbation (A Jordan block under any small change) {lean="none: the proof needs a bound of the determinant of a perturbed Jordan block, and it is long"}
 Let $J = J_n(\lambda)$ be a Jordan block, and let $\lVert E \rVert_2 = \varepsilon \le 1/n$. Then every eigenvalue $\mu$ of $J + E$ satisfies $\lvert \mu - \lambda \rvert \le (n \varepsilon)^{1/n}$.
 :::
 

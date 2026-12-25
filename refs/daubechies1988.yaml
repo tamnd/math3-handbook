@@ -1,0 +1,12 @@
+key: daubechies1988
+type: article
+authors: [Ingrid Daubechies]
+title: Orthonormal bases of compactly supported wavelets
+journal: Communications on Pure and Applied Mathematics
+volume: 41
+number: 7
+year: 1988
+pages: 909-996
+doi: 10.1002/cpa.3160410705
+open: false
+note: Constructs orthonormal wavelets with compact support and any number of vanishing moments.

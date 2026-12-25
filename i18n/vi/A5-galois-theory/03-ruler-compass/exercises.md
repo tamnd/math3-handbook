@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/03-ruler-compass/exercises.md
-source_hash: "2e0ef206"
+source_hash: "465e4a34"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Chứng minh rằng $\cos 22.5^\circ = \frac12\sqrt{2 + \sqrt 2}$, và góc $22.
 :::
 
 ::: exercise exr:rcc-golden {level=1}
-Đường chéo của một ngũ giác đều cạnh 1 là tỉ lệ vàng $\phi = \frac{1 + \sqrt 5}{2}$. Chứng minh rằng $\phi = 1 + 2\cos 72^\circ$ và $\phi^2 = \phi + 1$. Cho tháp mở rộng bậc hai có độ dài 1 chứa $\phi$.
+Đường chéo của một ngũ giác đều cạnh 1 là tỉ số vàng $\phi = \frac{1 + \sqrt 5}{2}$. Chứng minh rằng $\phi = 1 + 2\cos 72^\circ$ và $\phi^2 = \phi + 1$. Cho tháp mở rộng bậc hai có độ dài 1 chứa $\phi$.
 :::
 
 ::: exercise exr:rcc-first-step {level=1}
@@ -57,6 +57,9 @@ Dùng `Phi` và `Constructible` của gói `examples/A5/construct` để liệt 
 example (n : ℕ) : ¬ (3 ∣ 2 ^ n) := by
   sorry
 ```
+:::
+
+::: lean exr:rcc-lean-power-of-two
 :::
 
 ::: exercise exr:rcc-phi-power-two {level=3}

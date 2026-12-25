@@ -1,7 +1,7 @@
 ---
 title: Đồ thị không chứa vuốt
 source: content/D3-graph-theory/03-factors/04-fctr-claw-free.md
-source_hash: "d8dd91e7"
+source_hash: "698cc1c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Trái: vuốt $K_{1,3}$. Phải: chu trình 8 đỉnh với các dây cung $02$,
 
 ## Định lý Sumner
 
-::: theorem thm:fctr-sumner (Sumner, Las Vergnas)
+::: theorem thm:fctr-sumner (Sumner, Las Vergnas) {lean="none: Mathlib has no claw-free graphs; the proof is long"}
 Mọi đồ thị liên thông không chứa vuốt có số đỉnh chẵn đều có một cặp ghép hoàn hảo.
 :::
 

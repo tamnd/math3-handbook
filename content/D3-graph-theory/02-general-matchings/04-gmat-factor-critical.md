@@ -30,7 +30,7 @@ An ear with $\ell$ edges brings $\ell - 1$ new vertices, an even number. So a gr
 An odd ear decomposition: $P_0 = w$, the closed ear $P_1 = w\,x\,y\,w$, the ear $P_2 = x\,p\,q\,y$, the closed ear $P_3 = w\,s\,t\,w$ and the ear $P_4 = qs$. Each has an odd number of edges.
 :::
 
-::: theorem thm:gmat-factor-critical-ears (Lovász's ear theorem)
+::: theorem thm:gmat-factor-critical-ears (Lovász's ear theorem) {lean="none: Mathlib has no odd ear decompositions; the proof is long"}
 A graph is factor-critical if and only if it has an odd ear decomposition. Then for each vertex $w$ there is an odd ear decomposition with $P_0 = w$.
 :::
 
@@ -52,7 +52,7 @@ Then $P = u\,v\,Q[v, z]$ has an odd number of edges, its inner vertices lie outs
 
 A vertex $v$ is missed by some maximum matching of $G$ if and only if $\nu(G - v) = \nu(G)$. In a factor-critical graph every vertex has this property. For connected graphs the converse holds. This lemma of Gallai is the step from single vertices to the structure of @sec:gmat-gallai-edmonds.
 
-::: lemma lem:gmat-gallai (Gallai's lemma)
+::: lemma lem:gmat-gallai (Gallai's lemma) {lean="none: Mathlib has no matching number; the proof is long"}
 Let $G$ be connected, and let every vertex of $G$ be missed by some maximum matching. Then $G$ is factor-critical.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Một dự án nhỏ
 source: content/F6-category-theory/13-mathlib/07-ctml-project.md
-source_hash: "bbce2277"
+source_hash: "ae730505"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho `α` và `β` là các tiền thứ tự, và cho `f : α → β` đơn đi�
 Cấu xạ `i ⟶ j` cho `i ≤ j` qua `leOfHom`, nên `h` cho `f i ≤ f j`, và `homOfLE` cho cấu xạ `f i ⟶ f j`. Các tiên đề `map_id` và `map_comp` so sánh hai cấu xạ `f i ⟶ f k`, và hai cấu xạ bất kỳ như vậy đều bằng nhau.
 :::
 
+::: lean prop:ctml-functor-monotone
+:::
+
 Hàm số liền sau trên $\mathbb{N}$ là một ví dụ. Bổ đề `Nat.succ_le_succ` chuyển $m \le n$ thành $m + 1 \le n + 1$, nên nó chứng minh tính đơn điệu.
 ```lean
 def succF : ℕ ⥤ ℕ := Monotone.functor (f := Nat.succ) (fun _ _ h => Nat.succ_le_succ h)
@@ -48,6 +51,9 @@ Cho `α` và `β` là các tiền thứ tự, và cho `gc : GaloisConnection l u
 Theo @prop:ctml-preorder-thin, kiểu `l a ⟶ b` có một phần tử khi `l a ≤ b` và không có phần tử nào trong trường hợp ngược lại. Kiểu `a ⟶ u b` có một phần tử khi `a ≤ u b` và không có phần tử nào trong trường hợp ngược lại. Theo liên thông Galois, hai điều kiện này tương đương, nên có một song ánh giữa hai kiểu. Các phương trình về tính tự nhiên của `Adjunction.mkOfHomEquiv` so sánh hai cấu xạ của một tiền thứ tự có cùng nguồn và đích, nên chúng đúng. Mathlib dựng `gc.adjunction` theo cách này.
 :::
 
+::: lean thm:ctml-galois-adjunction
+:::
+
 Với `dbl` và `half`, liên thông Galois nói rằng $2i \le j$ khi và chỉ khi $i \le \lfloor j/2 \rfloor$. Tactic `omega` chứng minh điều này sau khi các định nghĩa được mở ra.
 ```lean
 theorem gc : GaloisConnection dbl half := by
@@ -64,7 +70,7 @@ Bổ đề `Fin.le_iff_val_le_val` biến `i ≤ j` trong `Fin n` thành cùng b
 Đơn vị của `adjDH` tại $i$ là cấu xạ $i \to \lfloor 2i/2 \rfloor = i$, và đối đơn vị tại $j$ là cấu xạ $2 \lfloor j/2 \rfloor \to j$. Đơn vị là một cấu xạ đồng nhất, và đối đơn vị là cấu xạ đồng nhất khi và chỉ khi $j$ chẵn. @fig:ctml-project vẽ hai hàm tử.
 
 ::: figure fig:ctml-project {fig=f6-ctml-project width=0.95}
-Dự án của mục này. Trái: các tập sắp thứ tự bộ phận `Fin 4` và `Fin 8` như hai xích, với `dbl` gửi $i$ tới $2i$ và `half` gửi $j$ tới $\lfloor j/2 \rfloor$. Phải: đối đơn vị $2 \lfloor j/2 \rfloor \le j$, là cấu xạ đồng nhất với $4$ giá trị chẵn của $j$ và là một bất đẳng thức chặt với $4$ giá trị lẻ của $j$. Chương trình kiểm tra rằng $2i \le j$ khi và chỉ khi $i \le \lfloor j/2 \rfloor$, với cả $32$ cặp.
+Dự án của mục này. Trái: các tập sắp thứ tự bộ phận `Fin 4` và `Fin 8` như hai xích, với `dbl` gửi $i$ tới $2i$ và `half` gửi $j$ tới $\lfloor j/2 \rfloor$. Phải: đối đơn vị $2 \lfloor j/2 \rfloor \le j$, là cấu xạ đồng nhất với $4$ giá trị chẵn của $j$ và là một bất đẳng thức ngặt với $4$ giá trị lẻ của $j$. Chương trình kiểm tra rằng $2i \le j$ khi và chỉ khi $i \le \lfloor j/2 \rfloor$, với cả $32$ cặp.
 :::
 
 Một đẳng thức tam giác là một đẳng thức giữa hai cấu xạ của một tiền thứ tự có cùng nguồn và đích, nên nó đúng theo @prop:ctml-preorder-thin. Trong Lean, `Subsingleton.elim` chứng minh nó.

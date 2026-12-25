@@ -17,8 +17,8 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\Omega$ | the sample space, the set of all outcomes | @sec:finite-spaces |
-| $\mathbb{P}(A)$ | the probability of the event A, the sum of the weights of its outcomes; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B | @sec:finite-spaces |
+| $\mathbb{P}(A)$ | the probability of the event $A$, the sum of the weights of its outcomes; with a bar, $\mathbb{P}(A \mid B)$ is the conditional probability of $A$ given $B$ | @sec:finite-spaces |
 | $\chi_{A}$ | the indicator function of a subset, with the value 1 on the subset and 0 off it | @sec:expectation-finite |
-| $\mathbb{E}[X]$ | the expectation of the random variable X | @sec:expectation-finite |
-| $\operatorname{Var}(X)$ | the variance of the random variable X | @sec:variance-chebyshev |
-| $H_{n}$ | the n-th harmonic number 1 + 1/2 + ... + 1/n | @sec:birthdays-coupons |
+| $\mathbb{E}[X]$ | the expectation of the random variable $X$ | @sec:expectation-finite |
+| $\operatorname{Var}(X)$ | the variance of the random variable $X$ | @sec:variance-chebyshev |
+| $H_{n}$ | the $n$-th harmonic number $1 + 1/2 + \dots + 1/n$ | @sec:birthdays-coupons |

@@ -1,7 +1,7 @@
 ---
 title: "Bộ phân loại Bayes"
 source: content/C5-data-analysis/05-classification/02-clf-bayes.md
-source_hash: "589feb3f"
+source_hash: "d9f414da"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ tại một điểm $x$ với $f(x) > 0$. Với hai lớp, ta viết $p(x) = p_1
 Tỉ lệ sai của một bộ phân loại $g$ là $R(g) = P(g(X) \ne Y)$, tổn thất kỳ vọng khi một lớp sai tốn 1 và một lớp đúng tốn 0. Một **bộ phân loại Bayes** $g^*$ gán cho $x$ một lớp $k$ có $p_k(x)$ lớn nhất, hay có $\pi_k f_k(x)$ lớn nhất, hai điều này như nhau; khi hòa, ta chọn $k$ nhỏ nhất trong số đó. Tỉ lệ sai $R^* = R(g^*)$ của nó là **sai số Bayes**.
 :::
 
+::: lean def:clf-bayes
+:::
+
 ::: theorem thm:clf-bayes-optimal (Bộ phân loại Bayes là tối ưu)
 Mọi bộ phân loại $g$ có các tập $\{x : g(x) = k\}$ là tập Borel đều có $R(g) \ge R^*$, và
 $$ R^* = 1 - E\Big[ \max_k p_k(X) \Big] . $$
@@ -27,6 +30,9 @@ $$ R^* = 1 - E\Big[ \max_k p_k(X) \Big] . $$
 Xác suất để $g$ đúng là
 $$ P(g(X) = Y) = \sum_{k=1}^K \int_{\{g = k\}} \pi_k f_k(x) \, dx = \int \pi_{g(x)} f_{g(x)}(x) \, dx = E\big[ p_{g(X)}(X) \big] , $$
 vì $\pi_k f_k(x) = p_k(x) f(x)$. Tại mỗi $x$, $p_{g(x)}(x) \le \max_k p_k(x) = p_{g^*(x)}(x)$. Lấy trung bình, ta được $1 - R(g) \le E[\max_k p_k(X)] = 1 - R^*$.
+:::
+
+::: lean thm:clf-bayes-optimal
 :::
 
 Với hai lớp, $g^*(x) = 1$ khi $p(x) > 1/2$, và $R^* = E[\min(p(X), 1 - p(X))]$. Sai số Bayes là sai số còn lại khi đã biết quy luật: hai khối u có cùng các số đo vẫn có thể khác lớp.
@@ -59,6 +65,9 @@ $$ p(x) > \frac{c_0}{c_0 + c_1} . $$
 Như trong chứng minh của @thm:clf-bayes-optimal, chi phí kỳ vọng của $g$ là
 $$ \int \Big( c_1 \, p(x) \, \mathbf{1}\{g(x) = 0\} + c_0 \, (1 - p(x)) \, \mathbf{1}\{g(x) = 1\} \Big) f(x) \, dx . $$
 Tại mỗi $x$, hàm dưới dấu tích phân nhỏ nhất khi $g(x) = 1$ nếu $c_0 (1 - p(x)) < c_1 p(x)$, đó chính là điều kiện đã nêu, và khi $g(x) = 0$ trong trường hợp còn lại.
+:::
+
+::: lean prop:clf-cost-threshold
 :::
 
 Với $c_0 = c_1$, đây là bộ phân loại Bayes. Nếu bỏ sót một ca ung thư tốn gấp 10 lần một báo động giả, ngưỡng là $1/11 \approx 0.091$. Trong ví dụ Gauss, biên dịch sang trái đến $x = 1 + \frac12 \log \frac{7}{30} = 0.2724$. Xác suất bỏ sót lớp 1 giảm từ 0.0847 xuống 0.0126, còn xác suất báo động giả tăng từ 0.0541 lên 0.2749.

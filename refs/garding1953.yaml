@@ -1,0 +1,11 @@
+key: garding1953
+type: article
+authors: [Lars Gårding]
+title: Dirichlet's problem for linear elliptic partial differential equations
+journal: Mathematica Scandinavica
+volume: 1
+year: 1953
+pages: 55-72
+doi: 10.7146/math.scand.a-10364
+open: true
+note: Proves that the quadratic form of an elliptic operator of any even order is coercive up to a multiple of the square of the norm in L^2.

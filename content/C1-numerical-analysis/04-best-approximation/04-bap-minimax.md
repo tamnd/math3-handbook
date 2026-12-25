@@ -10,10 +10,13 @@ The error curve of @fig:bap-opening has six extreme points of equal size and alt
 Let $f \in C[a, b]$ and $n \ge 0$. A polynomial $p^* \in \mathcal{P}_n$ with $\lVert f - p^* \rVert_\infty = E_n(f)$ is a **minimax approximation** of degree $n$ to $f$. The name comes from $E_n(f) = \min_{p} \max_{x} \lvert f(x) - p(x) \rvert$.
 :::
 
+::: lean def:bap-minimax
+:::
+
 By @thm:bap-existence a minimax approximation exists. We say that $e = f - p$ equioscillates at $m$ points if there are points $a \le x_1 < x_2 < \dots < x_m \le b$ and a sign $\sigma = \pm 1$ with
 $$ e(x_i) = \sigma \, (-1)^{i} \, \lVert e \rVert_\infty \qquad (i = 1, \dots, m) . $$ {#eq:bap-alternation}
 
-::: theorem thm:bap-equioscillation (Equioscillation theorem)
+::: theorem thm:bap-equioscillation (Equioscillation theorem) {lean="none: Mathlib has no theory of best uniform approximation by polynomials, and the proof is long"}
 Let $f \in C[a, b]$ and $p \in \mathcal{P}_n$. Then $p$ is a minimax approximation of degree $n$ to $f$ if and only if $f - p$ equioscillates at $n + 2$ points of $[a, b]$. The minimax approximation is unique.
 :::
 
@@ -39,7 +42,7 @@ A non-example: equioscillation at fewer points is not enough. For $f = x^2$ on $
 
 The sufficiency argument proves more: any alternation of sign, even with unequal sizes, gives a lower bound for $E_n(f)$.
 
-::: proposition prop:bap-de-la-vallee-poussin (Lower bound of de la Vallée Poussin)
+::: proposition prop:bap-de-la-vallee-poussin (Lower bound of de la Vallée Poussin) {lean="none: the proof needs the best uniform approximation E_n of f, which Mathlib does not have"}
 Let $p \in \mathcal{P}_n$, and let $a \le x_1 < \dots < x_{n + 2} \le b$ be points at which $f - p$ is nonzero with alternating signs. Then
 $$ \min_{i} \lvert f(x_i) - p(x_i) \rvert \le E_n(f) \le \lVert f - p \rVert_\infty . $$
 :::

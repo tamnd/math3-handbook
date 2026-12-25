@@ -1,7 +1,7 @@
 ---
 title: Ma trận Tutte
 source: content/D3-graph-theory/10-graphs-and-matrices/04-gmx-tutte-matrix.md
-source_hash: "7fdf420d"
+source_hash: "1fd812ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Cho $G$ là một đồ thị với các đỉnh $1, \dots, n$, và lấy một 
 
 Ma trận này phản đối xứng: $T^{\mathsf T} = -T$. Định thức của nó là một đa thức theo các biến $x_{ij}$, với hệ số nguyên. @exr:gmat-tutte-matrix đã yêu cầu định lý sau của Tutte [@tutte1947]. Ở đây ta chứng minh nó.
 
-::: theorem thm:gmx-tutte-matrix (Định lý định thức của Tutte)
+::: theorem thm:gmx-tutte-matrix (Định lý định thức của Tutte) {lean="none: the Tutte matrix is not in Mathlib; the expansion of its determinant is long"}
 Đa thức $\det T(G)$ khác không khi và chỉ khi $G$ có một cặp ghép hoàn hảo. Với mỗi cặp ghép hoàn hảo $M$, đơn thức $\prod_{e \in M} x_e^2$ có hệ số 1 trong $\det T(G)$.
 :::
 
@@ -53,7 +53,10 @@ Quy nạp theo $m$. Với $m = 1$, một đa thức bậc $d$ khác không có n
 $$ \Pr[p = 0] \le \Pr[A] + \Pr[p = 0 \text{ và không } A] \le \frac{d - t}{\lvert S \rvert} + \frac{t}{\lvert S \rvert} . $$
 :::
 
-::: corollary cor:gmx-random-matching-test (Một phép thử ngẫu nhiên cho cặp ghép hoàn hảo)
+::: lean thm:gmx-schwartz-zippel
+:::
+
+::: corollary cor:gmx-random-matching-test (Một phép thử ngẫu nhiên cho cặp ghép hoàn hảo) {lean="none: rests on Tutte's determinant theorem"}
 Cho $G$ có $n$ đỉnh và cho $q$ là một số nguyên tố. Gán cho mỗi biến của $T(G)$ một giá trị từ $\{0, 1, \dots, q - 1\}$, độc lập và đều, và tính định thức theo môđun $q$. Nếu $G$ không có cặp ghép hoàn hảo, kết quả luôn bằng 0. Nếu $G$ có một cặp ghép như vậy, kết quả bằng 0 với xác suất nhiều nhất $n/q$.
 :::
 
@@ -90,7 +93,7 @@ return RankModP(t) == n // the determinant is nonzero modulo P
 
 Phép khử Gauss cần khoảng $n^3$ phép tính. Hạng còn cho kích thước của một cặp ghép cực đại, theo một định lý của L. Lovász [@lovasz1979].
 
-::: theorem thm:gmx-lovasz-rank (Hạng của ma trận Tutte)
+::: theorem thm:gmx-lovasz-rank (Hạng của ma trận Tutte) {lean="none: rests on the Tutte matrix and the Tutte-Berge formula"}
 Hạng của $T(G)$ trên trường các hàm hữu tỉ theo các biến $x_{ij}$ bằng $2\nu(G)$.
 :::
 
@@ -100,9 +103,9 @@ Ta chỉ chứng minh cận dưới. Cho $M$ là một cặp ghép cực đại,
 
 Một quân domino phủ hai ô kề nhau của một bàn cờ. Một cách lát bàn cờ $m \times n$ bằng domino là một cặp ghép hoàn hảo của đồ thị lưới $P_m \square P_n$: mỗi quân domino là một cạnh giữa hai ô. Với $m = 2$, cột bên trái chứa một quân domino dọc hoặc hai quân nằm ngang, nên số cách lát $f(n)$ thỏa $f(n) = f(n - 1) + f(n - 2)$, với $f(1) = 1$ và $f(2) = 2$. Đây là các số Fibonacci, và $f(5) = 8$. @fig:gmx-dominoes cho thấy tám cách lát.
 
-Với các bàn cờ rộng hơn, người ta không biết hệ thức truy hồi ngắn nào như vậy. P. W. Kasteleyn, và độc lập với ông là H. N. V. Temperley và M. E. Fisher, đã tìm ra một công thức tích [@kasteleyn1961; @temperley1961].
+Với mỗi $m$ cố định, các số này thỏa mãn một hệ thức truy hồi tuyến tính theo $n$, chẳng hạn $f(n) = 4f(n - 2) - f(n - 4)$ với $m = 3$, nhưng các hệ thức truy hồi trở nên dài khi $m$ tăng. P. W. Kasteleyn, và độc lập với ông là H. N. V. Temperley và M. E. Fisher, đã tìm ra một công thức tích cho mọi $m$ và $n$ [@kasteleyn1961; @temperley1961].
 
-::: theorem thm:gmx-kasteleyn (Công thức Kasteleyn)
+::: theorem thm:gmx-kasteleyn (Công thức Kasteleyn) {lean="none: needs Pfaffians and plane graphs, which Mathlib does not have"}
 Số cách lát một bàn cờ $m \times n$ bằng domino là
 $$ \prod_{j=1}^{\lceil m/2 \rceil} \prod_{k=1}^{\lceil n/2 \rceil} \left( 4\cos^2\frac{\pi j}{m+1} + 4\cos^2\frac{\pi k}{n+1} \right) . $$
 :::

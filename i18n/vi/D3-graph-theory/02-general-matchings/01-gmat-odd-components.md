@@ -1,7 +1,7 @@
 ---
 title: Chu trình lẻ và thành phần lẻ
 source: content/D3-graph-theory/02-general-matchings/01-gmat-odd-components.md
-source_hash: "b5e8336e"
+source_hash: "a2d12261"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ trong đó $S$ chạy qua mọi tập đỉnh, kể cả tập rỗng.
 
 Tập rỗng cho $\operatorname{def}(G) \ge \operatorname{odd}(G) \ge 0$. Điều kiện Tutte nói rằng $\operatorname{def}(G) = 0$.
 
-::: proposition prop:gmat-deficiency-parity (Chặn theo độ thiếu hụt)
+::: proposition prop:gmat-deficiency-parity (Cận theo độ thiếu hụt)
 Cho $G$ có $n$ đỉnh, và cho $S$ là một tập đỉnh.
 
 1. $\operatorname{odd}(G - S) - \lvert S \rvert \equiv n \pmod 2$.
@@ -48,11 +48,14 @@ Số đỉnh là $n = \lvert S \rvert + \sum_K \lvert K \rvert$, lấy tổng th
 Cho $M$ là một cặp ghép. Nếu một thành phần lẻ $K$ được phủ bởi các cạnh của $M$ nằm trong $K$ thì $\lvert K \rvert$ chẵn. Vậy mỗi thành phần lẻ có một đỉnh tự do hoặc được ghép với một đỉnh nằm ngoài $K$. Đỉnh ngoài đó nằm trong $S$, vì không có cạnh nào nối hai thành phần liên thông của $G - S$. Nhiều nhất $\lvert S \rvert$ thành phần lẻ có được bạn cặp trong $S$, nên ít nhất $\operatorname{odd}(G - S) - \lvert S \rvert$ thành phần trong số đó chứa một đỉnh tự do. Một cặp ghép phủ $2\lvert M \rvert$ đỉnh, nên $2\lvert M \rvert \le n - \operatorname{def}_G(S)$ với mọi $S$.
 :::
 
+::: lean prop:gmat-deficiency-parity
+:::
+
 ::: example
 Trong @fig:gmat-opening, tập $S = \{s, t\}$ cho $\operatorname{odd}(G - S) - \lvert S \rvert = 4 - 2 = 2$. Vậy mọi cặp ghép để lại ít nhất hai sinh viên tự do, và $\nu(G) \le 5$. Cặp ghép $\{sa, bc, de, tf, hi\}$ có năm cạnh, nên $\nu(G) = 5$ và $\operatorname{def}(G) = 2$.
 :::
 
-@sec:gmat-tutte-berge chứng minh rằng chặn của mệnh đề luôn đạt được. Có một tập $S$ làm phép đếm trở nên chính xác.
+@sec:gmat-tutte-berge chứng minh rằng cận của mệnh đề luôn đạt được. Có một tập $S$ làm phép đếm trở nên chính xác.
 
 ::: check chk:gmat-odd-components
 1. Tìm $\nu$ và $\operatorname{def}$ của hình sao $K_{1,3}$ và của đường đi $P_5$.

@@ -8,7 +8,7 @@ This section divides a compact Riemann surface $X$ by a finite group of automorp
 
 Let $G$ be a finite group of automorphisms of a compact Riemann surface $X$, and for $p \in X$ let $G_p$ be the stabilizer of $p$. We write $hk$ for $h \circ k$.
 
-::: lemma lem:brc-stabilizer-cyclic (Stabilizers are cyclic)
+::: lemma lem:brc-stabilizer-cyclic (Stabilizers are cyclic) {lean="none: the proof needs a chart that the stabilizer keeps, made by an average over the stabilizer, and Mathlib has no such construction"}
 Let $p \in X$ and $m = |G_p|$. There is a chart $w$ at $p$, with $w(p) = 0$, whose domain is a disc $|w| < \varepsilon$ mapped onto itself by $G_p$, and a generator $h_0$ of $G_p$ with $w \circ h_0 = e^{2 \pi i / m} w$. In particular $G_p$ is cyclic, and a point $p$ with $G_p \ne 1$ is an isolated fixed point of each $h \in G_p$, $h \ne 1$.
 :::
 
@@ -22,7 +22,7 @@ So the points with a nontrivial stabilizer form a discrete subset of the compact
 
 ## The quotient surface
 
-::: theorem thm:brc-quotient (Quotient by a finite group)
+::: theorem thm:brc-quotient (Quotient by a finite group) {lean="none: Mathlib has no complex structure on the quotient of a surface by a finite group with fixed points, and no Riemann-Hurwitz formula"}
 Let $X$ be a compact Riemann surface of genus $g$, let $G$ be a finite group of automorphisms of $X$, and let $q \colon X \to Y = X / G$ be the map to the orbit space (@def:spq-orbit-space). Then $Y$ is a compact Riemann surface, $q$ is holomorphic of degree $|G|$, and $e_p = |G_p|$ for each $p \in X$. If $Y$ has genus $h$, and $y_1, \dots, y_r$ are the branch points of $q$, with $m_i = |G_p|$ for $p$ over $y_i$, then
 $$ 2g - 2 = |G| \Big( 2h - 2 + \sum_{i=1}^{r} \Big( 1 - \frac{1}{m_i} \Big) \Big) . $$ {#eq:brc-quotient-rh}
 :::
@@ -49,7 +49,7 @@ The quotient of a torus by $z \mapsto -z$. On the left, the period parallelogram
 
 ## Hurwitz's bound
 
-::: theorem thm:brc-hurwitz-bound (Hurwitz's automorphism theorem)
+::: theorem thm:brc-hurwitz-bound (Hurwitz's automorphism theorem) {lean="none: the proof needs quotients of surfaces by finite groups and the Riemann-Hurwitz formula, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g \ge 2$, and $G$ a finite group of automorphisms of $X$. Then $|G| \le 84 (g - 1)$. Equality holds exactly when $X / G$ has genus $0$ and the signature is $(0; 2, 3, 7)$.
 :::
 
@@ -85,6 +85,9 @@ The curve $K$ is smooth by @prop:rsurf-fermat-klein-smooth, so it has genus $(4 
 Under $\alpha$ the three monomials of $F$ are multiplied by $\zeta^{3 + 4}$, $\zeta^{12 + 2}$ and $\zeta^{6 + 1}$, all equal to $1$. Under $\beta$ they are permuted cyclically. So both maps keep $K$, and they are automorphisms of $\mathbb{P}^2$ that restrict to automorphisms of $K$. The power $\alpha^k$ multiplies the coordinates by $\zeta^k$, $\zeta^{4k}$ and $\zeta^{2k}$. For $k \not\equiv 0 \pmod 7$ these are three distinct numbers, so $\alpha^k \ne 1$, and its fixed points in $\mathbb{P}^2$ are the eigenlines $(1 : 0 : 0)$, $(0 : 1 : 0)$ and $(0 : 0 : 1)$, which lie on $K$. Next, $\beta \alpha \beta^{-1} (x : y : z) = \beta (\zeta z : \zeta^4 x : \zeta^2 y) = (\zeta^4 x : \zeta^2 y : \zeta z)$, and this is $\alpha^4$, since $\zeta^{16} = \zeta^2$ and $\zeta^8 = \zeta$. So $\langle \alpha \rangle$ is normal in $\langle \alpha, \beta \rangle$, which has order $7 \cdot 3 = 21$.
 
 The three fixed points of $\alpha$ have stabilizer $\langle \alpha \rangle$, of order $7$, and the other points have trivial stabilizer. So @eq:brc-quotient-rh reads $4 = 7 (2h - 2 + 3 \cdot \frac{6}{7}) = 14 h + 4$, and $h = 0$. The fixed points of $\beta$ are the points with $(y, z, x) = \lambda (x, y, z)$, that is $(1 : \lambda : \lambda^2)$ with $\lambda^3 = 1$. Since $F(1, \lambda, \lambda^2) = \lambda + \lambda^5 + \lambda^6$, which is $3$ for $\lambda = 1$ and $0$ for $\lambda = e^{\pm 2 \pi i / 3}$, two of them lie on $K$. So $4 = 3 (2h - 2 + 2 \cdot \frac{2}{3}) = 6 h - 2$, and $h = 1$.
+:::
+
+::: lean prop:brc-klein-automorphisms
 :::
 
 The group of order $21$ is a subgroup of the whole group of automorphisms of $K$. Klein showed that this group has order $168$ and is isomorphic to $\operatorname{PSL}(2, \mathbb{F}_7)$ [@klein1879; @elkies1999], which we state without proof. Since $168 = 84 (3 - 1)$, the Klein quartic reaches the Hurwitz bound, and by @thm:brc-hurwitz-bound its quotient is $\mathbb{P}^1$ with signature $(0; 2, 3, 7)$.

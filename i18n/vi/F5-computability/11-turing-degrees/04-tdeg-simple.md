@@ -1,7 +1,7 @@
 ---
 title: "Các tập đơn"
 source: content/F5-computability/11-turing-degrees/04-tdeg-simple.md
-source_hash: "184e82b8"
+source_hash: "d1c16e02"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Mọi tập sáng tạo đều là một bản sao của $K$. Post đi tìm mộ
 
 ::: definition def:tdeg-simple (Tập đơn)
 Một tập c.e. $S$ là **đơn** nếu $\overline{S}$ vô hạn và $\overline{S}$ không chứa tập c.e. vô hạn nào. Một cách tương đương, $\overline{S}$ vô hạn và $S$ giao với mọi $W_e$ vô hạn.
+:::
+
+::: lean def:tdeg-simple
 :::
 
 Một tập đơn không quyết định được: nếu nó quyết định được, thì $\overline{S}$ sẽ là một tập c.e. vô hạn nằm trong $\overline{S}$. Cho $W_{e, s}$ là tập các $x < s$ sao cho $P_e$ dừng trên $x$ trong vòng $s$ bước. Với mỗi $x$, “$x \in W_{e, s}$” quyết định được theo $e$, $x$ và $s$. Ngoài ra $W_{e, s} \subseteq W_{e, s + 1}$, và $W_e$ là hợp của các $W_{e, s}$.
@@ -30,7 +33,7 @@ for x := 2*e + 1; x < s; x++ {
 }
 ```
 
-::: theorem thm:tdeg-post-simple (Post)
+::: theorem thm:tdeg-post-simple (Post) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Tập $S$ dựng bởi @alg:tdeg-simple, khi chạy qua mọi giai đoạn, là đơn.
 :::
 
@@ -44,7 +47,7 @@ $S$ là c.e.: các giai đoạn tạo thành một phép tính, và $S$ là tậ
 Một lần chạy `Simple` qua $40$ giai đoạn. Hàng $e$ đánh dấu các phần tử của $W_e$ nhỏ hơn $16$, và vạch đánh dấu $2e$. Số được khoanh tròn là phần tử mà $e$ đưa vào $S$, kèm theo giai đoạn. Ở đây $S = \{ 1, 6, 9 \}$.
 :::
 
-::: proposition prop:tdeg-simple-not-creative (Các tập đơn không sáng tạo)
+::: proposition prop:tdeg-simple-not-creative (Các tập đơn không sáng tạo) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Một tập sản sinh có một tập con c.e. vô hạn. Vậy một tập đơn không sáng tạo, và theo @thm:tdeg-myhill-creative nó không đầy đủ m: $K \not\le_m S$.
 :::
 

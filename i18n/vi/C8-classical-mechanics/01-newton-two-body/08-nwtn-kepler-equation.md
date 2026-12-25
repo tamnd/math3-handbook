@@ -1,7 +1,7 @@
 ---
 title: "Thời gian trên quỹ đạo"
 source: content/C8-classical-mechanics/01-newton-two-body/08-nwtn-kepler-equation.md
-source_hash: "187c366a"
+source_hash: "0e40e0be"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ (1 - e\cos u) \, u' = \sqrt{\frac{k}{ma^3}} = n . $$
 Lấy tích phân từ $t_0$ đến $t$ với $u(t_0) = 0$. Ta được @eq:nwtn-kepler-equation. Khi $u$ tăng $2\pi$, điểm chạy một vòng quanh đường elip, và $t$ tăng $2\pi/n$.
 :::
 
+::: lean prop:nwtn-kepler-equation
+:::
+
 Công thức $T = 2\pi/n = 2\pi\sqrt{ma^3/k}$ là một chứng minh thứ hai của định luật thứ ba của Kepler, @prop:nwtn-third-law. Số $n$ là chuyển động trung bình. Góc $\ell = n(t - t_0)$, gọi là dị thường trung bình, tăng đều theo thời gian. Ta gọi $u - e\sin u = \ell$ là **phương trình Kepler**. Nó biến thời gian thành dị thường tâm sai, và $u$ cho điểm $(a(\cos u - e), b\sin u)$.
 
 ## Một nghiệm cho mỗi thời điểm
@@ -40,6 +43,9 @@ Cho $0 \le e < 1$. Với mỗi $\ell \in \mathbb{R}$, phương trình $u - e\sin
 
 ::: proof
 Đặt $g(u) = u - e\sin u$. Khi đó $g'(u) = 1 - e\cos u \ge 1 - e > 0$, nên $g$ tăng ngặt và có nhiều nhất một điểm với $g(u) = \ell$. Ngoài ra $g(u) \ge u - e$ và $g(u) \le u + e$, nên $g(u) \to \pm\infty$ khi $u \to \pm\infty$, và theo định lý giá trị trung gian $g$ nhận giá trị $\ell$. Nếu $0 \le \ell \le \pi$, thì $g(0) = 0 \le \ell$ và $g(\pi) = \pi \ge \ell$, nên nghiệm nằm trong $[0, \pi]$. Cuối cùng $g(-u) = -g(u)$ và $g(u + 2\pi) = g(u) + 2\pi$, và tính duy nhất cho hai khẳng định cuối.
+:::
+
+::: lean prop:nwtn-kepler-unique
 :::
 
 ## Phương pháp Newton

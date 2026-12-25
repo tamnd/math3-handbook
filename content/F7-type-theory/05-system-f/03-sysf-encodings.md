@@ -9,8 +9,11 @@ System F has no base types, yet it can define Booleans, numbers, pairs, sums and
 ::: definition def:sysf-encoding (Encodings of data)
 The types of Booleans, natural numbers, products, sums, lists and the empty type are
 $$ \mathrm{Bool} = \forall X.X \to X \to X, \qquad \mathrm{Nat} = \forall X.(X \to X) \to X \to X, \qquad \bot = \forall X.X, $$
-$$ A \times B = \forall X.(A \to B \to X) \to X, \qquad A + B = \forall X.(A \to X) \to (B \to X) \to X, \qquad \mathrm{List}\,A = \forall X.(A \to X \to X) \to X \to X, $$
+$$ \begin{gathered} A \times B = \forall X.(A \to B \to X) \to X, \qquad A + B = \forall X.(A \to X) \to (B \to X) \to X, \\ \mathrm{List}\,A = \forall X.(A \to X \to X) \to X \to X, \end{gathered} $$
 where $X$ is not free in $A$ or $B$. The constructors are the terms $\mathrm{true}$, $\mathrm{false}$, the numerals $\overline{n} = \Lambda X.\lambda f{:}X \to X.\lambda x{:}X.f^n x$, $\mathrm{succ}$, $\mathrm{pair}$, $\mathrm{inl}$, $\mathrm{inr}$, $\mathrm{nil}$ and $\mathrm{cons}$ of the library below. These are the **impredicative encodings** of the data types.
+:::
+
+::: lean def:sysf-encoding
 :::
 
 The checker types every entry of the library, and `sysf -defs` prints the types, for example $\mathrm{pair} : \forall A.\forall B.A \to B \to A \times B$ and $\mathrm{map} : \forall A.\forall B.(A \to B) \to \mathrm{List}\,A \to \mathrm{List}\,B$:
@@ -64,6 +67,9 @@ A closed normal term is not a variable applied to arguments, since its head woul
 2. A closed normal term of $\mathrm{Nat}$ is $\Lambda X.\lambda f{:}X \to X.N$ with $f : X \to X \vdash N : X \to X$. Either $N = f$, or $N = \lambda x{:}X.N'$ with $f : X \to X, x : X \vdash N' : X$. In the second case $N'$ is a variable applied to arguments, and by induction on $N'$ it is $x$ or $f\,N''$ for such an $N''$, so $N' = f^n x$ for some $n$.
 :::
 
+::: lean prop:sysf-booleans
+:::
+
 With Girard's theorem of Chapter 6 every closed term has a normal form, and with @thm:sysf-church-rosser this form is unique. So every closed term of $\mathrm{Bool}$ reduces to exactly one of $\mathrm{true}$ and $\mathrm{false}$.
 
 ::: proposition prop:sysf-numerals (Arithmetic on numerals)
@@ -79,6 +85,9 @@ For all types $A$, closed terms $f : A \to A$ and $a : A$, and all $m, n \ge 0$:
 3. By part 1, $\mathrm{iszero}\,\overline{n} \twoheadrightarrow_\beta (\lambda b{:}\mathrm{Bool}.\mathrm{false})^n\,\mathrm{true}$, which is $\mathrm{true}$ for $n = 0$ and reduces to $\mathrm{false}$ otherwise.
 :::
 
+::: lean prop:sysf-numerals
+:::
+
 The numerals of Chapter 2 have the type $N_A = (A \to A) \to A \to A$ for one fixed $A$, and @prop:stlc-no-predecessor showed that the predecessor is not definable on them. In System F a single numeral is used at every type, and a function on $\mathrm{Nat}$ can iterate at a type built from $\mathrm{Nat}$ itself. The predecessor iterates on pairs: from $(0, 0)$, the step $(a, b) \mapsto (b, b + 1)$ applied $n$ times gives $(n - 1, n)$ for $n \ge 1$, and the first component is the answer.
 
 ::: proposition prop:sysf-predecessor (Predecessor)
@@ -87,6 +96,9 @@ $\mathrm{pred}\,\overline{0} \twoheadrightarrow_\beta \overline{0}$, and $\mathr
 
 ::: proof
 Write $\langle a, b \rangle$ for $\mathrm{pair}\,[\mathrm{Nat}]\,[\mathrm{Nat}]\,a\,b$, and $\mathrm{snd}$ and $\mathrm{fst}$ for their instances at $\mathrm{Nat}$, $\mathrm{Nat}$. If $p \twoheadrightarrow_\beta \langle \overline{a}, \overline{b} \rangle$, then $\mathrm{step}\,p \twoheadrightarrow_\beta \langle \mathrm{snd}\,p, \mathrm{succ}\,(\mathrm{snd}\,p) \rangle \twoheadrightarrow_\beta \langle \overline{b}, \overline{b + 1} \rangle$ by @prop:sysf-numerals. By induction on $k$, $\mathrm{step}^k \langle \overline{0}, \overline{0} \rangle$ reduces to $\langle \overline{0}, \overline{0} \rangle$ for $k = 0$ and to $\langle \overline{k - 1}, \overline{k} \rangle$ for $k \ge 1$. Now $\mathrm{pred}\,\overline{n} \twoheadrightarrow_\beta \mathrm{fst}\,(\overline{n}\,[\mathrm{Nat} \times \mathrm{Nat}]\,\mathrm{step}\,\langle \overline{0}, \overline{0} \rangle) \twoheadrightarrow_\beta \mathrm{fst}\,(\mathrm{step}^n \langle \overline{0}, \overline{0} \rangle)$ by part 1 of @prop:sysf-numerals, and $\mathrm{fst}$ takes the first component.
+:::
+
+::: lean prop:sysf-predecessor
 :::
 
 The command `sysf -norm "pred 3"` reduces the term in normal order and prints:

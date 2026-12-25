@@ -14,6 +14,9 @@ Every formula in a derivation in LJ is a subformula of a formula of its end sequ
 For each rule of LJ, every formula of a premise is a subformula of a formula of the conclusion. The right rules and the left rules for $\wedge$ and $\vee$ replace a formula by its parts. The premises of $\mathrm{L}{\to}$ have $A$ on the right and $B$ on the left, both parts of $A \to B$. Induction on the height gives the claim for the whole derivation.
 :::
 
+::: lean prop:cutel-subformula
+:::
+
 With @thm:cutel-hauptsatz, a sequent derivable in LJ + Cut has a derivation in which every formula is a subformula of the end sequent.
 
 ## Consistency and the disjunction property
@@ -28,13 +31,16 @@ If $\Rightarrow A \vee B$ is derivable in LJ + Cut, then $\Rightarrow A$ or $\Ri
 Take a derivation in LJ, by @thm:cutel-hauptsatz. The left side of its end sequent is empty, so its last rule is not an axiom, $\mathrm{L}{\bot}$ or a left rule. It is a right rule for $\vee$, and its premise is $\Rightarrow A$ or $\Rightarrow B$.
 :::
 
+::: lean prop:cutel-disjunction
+:::
+
 The proof looks at the last rule only. Compare @prop:cuho-disjunction, which needed the shape of all normal terms.
 
 ## Decidability
 
 The subformula property limits the formulas, but not the number of copies of a formula on the left, and the rule $\mathrm{L}{\to}$ keeps its principal formula in its left premise. So the search of @sec:cutel-sequents can go on for ever, and @sec:cutel-g4ip shows a sequent on which it does. The structural rules of @sec:cutel-structural give a bound on the height that we need to search.
 
-::: proposition prop:cutel-decidable (LJ is decidable)
+::: proposition prop:cutel-decidable (LJ is decidable) {lean="none: the proof needs the equivalence of G4ip and LJ or the Hauptsatz, which are not yet in Lean"}
 There is an algorithm that decides, for each sequent, if it is derivable in LJ.
 :::
 
@@ -52,7 +58,7 @@ So $S$ is derivable if and only if it has a derivation of height at most $s \cdo
 
 If $A \to B$ is a tautology of classical logic and $A$ and $B$ share some atoms, then there is a formula $I$ in the shared atoms such that $A \to I$ and $I \to B$ are tautologies. Take for $I$ the formula that says "some assignment to the atoms of $A$ outside $B$ makes $A$ true", written with $\vee$ over the finitely many choices. Craig proved the theorem for predicate logic with a cut-free calculus [@craig1957]. For intuitionistic logic the truth tables are not available, but the cut-free derivation gives the formula.
 
-::: theorem thm:cutel-interpolation (Craig interpolation)
+::: theorem thm:cutel-interpolation (Craig interpolation) {lean="none: the proof needs the Hauptsatz, which is not yet in Lean"}
 Let $\Gamma_1, \Gamma_2 \Rightarrow C$ be derivable in LJ. Then there is a formula $I$ such that $\Gamma_1 \Rightarrow I$ and $\Gamma_2, I \Rightarrow C$ are derivable in LJ, and every atom of $I$ occurs both in $\Gamma_1$ and in $\Gamma_2, C$. In particular, if $A \Rightarrow B$ is derivable, there is a formula $I$ with $A \Rightarrow I$ and $I \Rightarrow B$ derivable, whose atoms occur in both $A$ and $B$.
 :::
 

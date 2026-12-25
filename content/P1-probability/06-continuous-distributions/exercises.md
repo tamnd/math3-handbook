@@ -87,6 +87,9 @@ example (μ : ℝ) (v : ℝ≥0) (hv : v ≠ 0) :
 ```
 :::
 
+::: lean exr:cl-lean-normal-integrates
+:::
+
 ::: exercise exr:cl-memoryless-characterization {level=3}
 Let $T$ be a random variable with values in $[0, \infty)$, with $G(t) = \mathbb{P}(T > t) > 0$ for all $t \ge 0$. Suppose that $T$ has no memory: $\mathbb{P}(T > s + t \mid T > s) = \mathbb{P}(T > t)$ for all $s, t \ge 0$.
 

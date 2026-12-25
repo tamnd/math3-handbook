@@ -4,7 +4,7 @@ title: Moore graphs
 
 The [diameter]{.idx} of a connected graph is the largest distance between two of its vertices (@def:graph-distance). A network with few links at each node and short paths between all nodes is a graph with small maximum degree and small diameter. How many vertices can such a graph have?
 
-::: theorem thm:srg-moore-bound (The Moore bound)
+::: theorem thm:srg-moore-bound (The Moore bound) {lean="none: the bound is short, but the case of equality with girth 5 is long"}
 Let $G$ be a graph with maximum degree $k \ge 2$ and diameter 2. Then $n \le k^2 + 1$. Equality holds if and only if $G$ is $k$-regular and has girth 5.
 :::
 
@@ -27,7 +27,7 @@ A graph with diameter 2 and girth 5 is a **Moore graph**.
 ::: lean def:srg-moore-graph
 :::
 
-::: theorem thm:srg-moore-srg (Moore graphs are strongly regular)
+::: theorem thm:srg-moore-srg (Moore graphs are strongly regular) {lean="none: Mathlib has no Moore graphs; the proof is long"}
 A Moore graph is $k$-regular for some $k \ge 2$. It has $k^2 + 1$ vertices and is strongly regular with the parameters $(k^2 + 1, k, 0, 1)$.
 :::
 
@@ -41,7 +41,7 @@ So the degree is constant along each edge of the complement $\bar G$. Suppose $\
 
 The cycle $C_5$ is the Moore graph with $k = 2$, and the Petersen graph is one with $k = 3$. The eigenvalues decide which other degrees are possible.
 
-::: theorem thm:srg-hoffman-singleton (The Hoffman-Singleton theorem)
+::: theorem thm:srg-hoffman-singleton (The Hoffman-Singleton theorem) {lean="none: rests on the eigenvalues and multiplicities of strongly regular graphs"}
 A Moore graph has degree $k \in \{2, 3, 7, 57\}$.
 :::
 
@@ -55,7 +55,7 @@ The left side and $d^4 - 2d^2$ are multiples of $d$, so $d$ divides 15. Thus $d 
 
 For $k = 3$ the proof of @thm:srg-moore-bound does more. It builds the graph.
 
-::: corollary cor:srg-petersen-unique (The Petersen graph is unique)
+::: corollary cor:srg-petersen-unique (The Petersen graph is unique) {lean="none: needs an isomorphism to the Petersen graph; the proof is long"}
 Every Moore graph of degree 3 is isomorphic to the Petersen graph.
 :::
 

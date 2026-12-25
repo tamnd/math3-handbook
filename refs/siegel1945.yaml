@@ -1,0 +1,12 @@
+key: siegel1945
+type: article
+authors: [Carl Ludwig Siegel]
+title: Some remarks on discontinuous groups
+journal: Annals of Mathematics
+volume: 46
+number: 4
+year: 1945
+pages: 708-718
+doi: 10.2307/1969206
+open: false
+note: Proves that the least area of a fundamental region of a Fuchsian group is pi/21, and compares the arithmetic of the proof with that of Hurwitz's bound 84(g - 1).

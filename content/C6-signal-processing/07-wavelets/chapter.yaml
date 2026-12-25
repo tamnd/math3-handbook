@@ -1,0 +1,5 @@
+title: "Wavelets and multiresolution analysis"
+budget: 38
+concepts: [haar-wavelet, wavelet, multiresolution-analysis, scaling-function, refinement-equation, conjugate-mirror-filter, filter-bank, fast-wavelet-transform, cascade-algorithm, vanishing-moments, daubechies-wavelet, biorthogonal-wavelet, lifting-scheme]
+figures: [c6-wvlt-haar, c6-wvlt-spaces, c6-wvlt-tilings, c6-wvlt-tree, c6-wvlt-cascade, c6-wvlt-cohen, c6-wvlt-jump, c6-wvlt-daubechies, c6-wvlt-image]
+sources: [haar1910, mallat1989, daubechies1988, cohen1990, cohendaubechiesfeauveau1992, sweldens1996, mallat2009, daubechies1992, mathlib2026]

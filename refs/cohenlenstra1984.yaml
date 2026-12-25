@@ -1,0 +1,12 @@
+key: cohenlenstra1984
+type: incollection
+authors: [Henri Cohen, Hendrik W. Lenstra Jr.]
+title: Heuristics on class groups of number fields
+booktitle: Number Theory Noordwijkerhout 1983
+series: Lecture Notes in Mathematics 1068
+publisher: Springer
+year: 1984
+pages: 33-62
+doi: 10.1007/BFb0099440
+open: false
+note: Conjectures how often a given finite abelian group is the odd part of the class group of a quadratic field, by giving each group a weight that is the inverse of the number of its automorphisms.

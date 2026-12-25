@@ -15,7 +15,7 @@ The 9 unlabelled rooted trees with 5 vertices, with the root at the top. Deletin
 Let $\mathcal{H}$ be the class of unlabelled rooted trees, with $h_n$ trees of size $n$. Delete the root of a tree. The subtrees of the children of the root are rooted trees, and their kinds form a multiset. Two rooted trees are isomorphic exactly when these multisets are equal. Indeed, an isomorphism maps the children of one root to the children of the other and each subtree to an isomorphic subtree. Conversely, isomorphisms of the subtrees, paired up, give an isomorphism of the trees. So
 $$ \mathcal{H} \cong \mathcal{Z} \times \operatorname{MSET}(\mathcal{H}) . $$ {#eq:smb-rooted-class}
 
-::: theorem thm:smb-rooted-trees (Rooted trees)
+::: theorem thm:smb-rooted-trees (Rooted trees) {lean="none: needs unlabelled rooted trees as multisets, and `exp`"}
 The series $H(x) = \sum_n h_n x^n$ of the unlabelled rooted trees satisfies
 $$ H(x) = x \prod_{n \ge 1} \frac{1}{(1 - x^n)^{h_n}} = x \exp \Bigl( \sum_{k \ge 1} \frac{H(x^k)}{k} \Bigr) . $$ {#eq:smb-rooted-trees}
 So $h_1 = 1$ and, with $c_k = \sum_{d \mid k} d \, h_d$,
@@ -67,7 +67,7 @@ Its test compares $h_n$ for $n \le 11$ with a search that builds all the trees a
 
 A tree without a root is a free tree. Its unlabelled version is a class of isomorphic trees, and a tree with $n$ vertices gives at most $n$ rooted trees, one for each vertex as the root, fewer when the tree has symmetries. Otter found the exact relation in 1948 [@otter1948].
 
-::: theorem thm:smb-otter (Otter's formula)
+::: theorem thm:smb-otter (Otter's formula) {lean="none: dissimilarity theorem, long"}
 The series $F(x) = \sum_{n \ge 1} f_n x^n$ of the unlabelled [free trees]{.idx} satisfies
 $$ F(x) = H(x) - \frac{1}{2} \bigl( H(x)^2 - H(x^2) \bigr) . $$ {#eq:smb-otter}
 :::

@@ -6,7 +6,7 @@ The recursion finds $\mu$ on any finite poset, but a formula is better. For the 
 
 ## Divisors
 
-::: theorem thm:mob-divisor (The Möbius function of divisors)
+::: theorem thm:mob-divisor (The Möbius function of divisors) {lean="none: needs the divisibility order as a locally finite poset type"}
 Order the positive integers by divisibility, and let $a \mid b$. Then $\mu(a, b) = \mu(b/a)$, where $\mu(m) = (-1)^r$ when $m$ is a product of $r$ different primes, and $\mu(m) = 0$ when the square of a prime divides $m$.
 :::
 
@@ -37,7 +37,7 @@ By @eq:mob-classical with $f = \varphi$ and $g(n) = n$, $\varphi(n) = \sum_{d \m
 
 In $L_n(p)$, an interval $[U, W]$ with $\dim W - \dim U = k$ is isomorphic to $L_k(p)$. To see this, take a basis of $U$ and extend it to a basis of $W$. The $k$ new vectors span a subspace $Y$ with $U \cap Y = \{\mathbf{0}\}$ and $U + Y = W$. The map $Z \mapsto Z \cap Y$ sends $[U, W]$ to the subspaces of $Y$, and $X \mapsto U + X$ goes back. Both keep the order, and $U + (Z \cap Y) = Z$ for each $Z \supseteq U$, since a vector $z \in Z$ is $u + y$ with $u \in U$, $y \in Y$, and then $y = z - u \in Z$. So $\mu(U, W)$ depends only on $k$, and we compute $\mu(\{\mathbf{0}\}, \mathbb{F}_p^k)$.
 
-::: theorem thm:mob-subspace (The Möbius function of subspaces)
+::: theorem thm:mob-subspace (The Möbius function of subspaces) {lean="none: needs the subspace lattice and Gaussian binomials, long"}
 Let $U \subseteq W$ be subspaces of $\mathbb{F}_p^n$ with $\dim W - \dim U = k$. Then
 $$ \mu(U, W) = (-1)^k p^{\binom{k}{2}} . $$
 :::
@@ -56,7 +56,7 @@ For $p = 2$ and $k = 3$ the values $\mu(\{\mathbf{0}\}, W)$ on @fig:mob-subspace
 
 The same idea works on $\Pi_n$, with all maps in place of the linear ones. A map $h : [n] \to [x]$ has a kernel: the set partition of $[n]$ whose blocks are the nonempty sets $h^{-1}(c)$.
 
-::: theorem thm:mob-partition-lattice (The Möbius function of $\Pi_n$)
+::: theorem thm:mob-partition-lattice (The Möbius function of $\Pi_n$) {lean="none: rests on prop:mob-partition-intervals"}
 In $\Pi_n$, $\mu(\hat{0}, \hat{1}) = (-1)^{n-1} (n - 1)!$. More generally, let $\sigma \le \tau$, and let the blocks of $\tau$ contain $c_1, \dots, c_m$ blocks of $\sigma$. Then
 $$ \mu(\sigma, \tau) = \prod_{j=1}^{m} (-1)^{c_j - 1} (c_j - 1)! . $$ {#eq:mob-partition-mu}
 :::
@@ -77,7 +77,7 @@ A graph on $[n]$ has a partition of the vertices into its connected components. 
 $$ a(\sigma) = \sum_{\tau \le \sigma} c(\tau) , \qquad a(\sigma) = \prod_{B \in \sigma} 2^{\binom{\lvert B \rvert}{2}} , $$
 since the edges inside the blocks are free.
 
-::: proposition prop:mob-connected-graphs (Connected graphs by inversion)
+::: proposition prop:mob-connected-graphs (Connected graphs by inversion) {lean="none: rests on the partition lattice"}
 The number of connected graphs on $[n]$ is
 $$ c_n = \sum_{\tau \in \Pi_n} (-1)^{\lvert \tau \rvert - 1} (\lvert \tau \rvert - 1)! \prod_{B \in \tau} 2^{\binom{\lvert B \rvert}{2}} . $$ {#eq:mob-connected}
 :::

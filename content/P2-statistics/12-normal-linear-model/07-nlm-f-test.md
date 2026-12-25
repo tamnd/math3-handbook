@@ -10,6 +10,9 @@ Every question of the opening of the chapter has the same form: some linear comb
 In the normal linear model, let $C$ be a known $q \times p$ matrix of rank $q$, with $1 \le q \le p$. The hypothesis $H_0 : C\boldsymbol{\beta} = \mathbf{0}$ is a **general linear hypothesis** with $q$ constraints.
 :::
 
+::: lean def:nlm-linear-hypothesis
+:::
+
 Three cases cover most uses. The hypothesis $\beta_j = 0$ has $q = 1$ and $C = \mathbf{e}_j^{\mathsf T}$. The hypothesis that all coefficients except the intercept are zero has $q = p - 1$. The hypothesis that $k$ group means are equal, $\mu_1 = \mu_2 = \dots = \mu_k$, has $q = k - 1$ constraints $\mu_1 - \mu_i = 0$. A hypothesis $C\boldsymbol{\beta} = \mathbf{d}$ with $\mathbf{d} \ne \mathbf{0}$ reduces to this form: choose $\boldsymbol{\beta}_0$ with $C\boldsymbol{\beta}_0 = \mathbf{d}$ and replace $\mathbf{Y}$ by $\mathbf{Y} - X\boldsymbol{\beta}_0$.
 
 Under $H_0$, the mean $X\boldsymbol{\beta}$ lies in the subspace $L_0 = \{X\mathbf{b} : C\mathbf{b} = \mathbf{0}\}$ of the column space $L$ of $X$. The null space of $C$ has dimension $p - q$, and $X$ is one to one, so $\dim L_0 = p - q$. The reduced model is again a linear model, with a design matrix whose $p - q$ columns span $L_0$. Let $\operatorname{RSS}_0$ be its residual sum of squares, the smallest value of $\lVert\mathbf{y} - X\mathbf{b}\rVert^2$ over the vectors $\mathbf{b}$ with $C\mathbf{b} = \mathbf{0}$.
@@ -36,6 +39,9 @@ so the minimum is at $\mathbf{b} = \tilde{\boldsymbol{\beta}}$, and its value is
 3. Under $H_0$, $C\boldsymbol{\beta} = \mathbf{0}$, so $\lambda = 0$. The rest follows from part 2.
 :::
 
+::: lean thm:nlm-f-test
+:::
+
 Part 1 computes the test from one fit: the numerator measures how far $C\hat{\boldsymbol{\beta}}$ is from $\mathbf{0}$, in the metric of its own covariance $\sigma^2 M$. This form is the Wald statistic. Part 2 gives the same number as a difference of two fits. In the picture of @fig:nlm-opening, the numerator is the squared leg $\lVert\hat{\mathbf{y}} - \hat{\mathbf{y}}_0\rVert^2$ and the denominator comes from the squared residual $\lVert\mathbf{y} - \hat{\mathbf{y}}\rVert^2$.
 
 ## Three special cases
@@ -48,6 +54,9 @@ For $H_0 : \beta_j = 0$, the statistic @eq:nlm-f equals $T_j^2$, where $T_j = \f
 With $C = \mathbf{e}_j^{\mathsf T}$, $M = c_{jj}$, the entry $(j, j)$ of $G$. Part 1 of @thm:nlm-f-test gives $\operatorname{RSS}_0 - \operatorname{RSS} = \frac{\hat\beta_j^2}{c_{jj}}$, so $F = \frac{\hat\beta_j^2}{s^2c_{jj}} = T_j^2$. Since $F_{1, n-p, \alpha} = t_{n-p, \alpha/2}^2$ (@prop:sdist-t-squared-f), the rejection regions agree.
 :::
 
+::: lean cor:nlm-t-test
+:::
+
 ::: corollary cor:nlm-anova-f (The overall F test and the one-way layout)
 1. If the first column of $X$ is $\mathbf{1}$, the test of $\beta_2 = \dots = \beta_p = 0$ has $\operatorname{RSS}_0 = \operatorname{TSS}$ and
 $$ F = \frac{(\operatorname{TSS} - \operatorname{RSS})/(p - 1)}{\operatorname{RSS}/(n - p)} = \frac{R^2/(p - 1)}{(1 - R^2)/(n - p)} \sim F(p - 1, n - p) \text{ under } H_0 . $$
@@ -58,6 +67,9 @@ $$ F = \frac{\sum_i n_i(\bar{Y}_i - \bar{Y})^2/(k - 1)}{\sum_{i,j}(Y_{ij} - \bar
 ::: proof
 1. The reduced model has the single column $\mathbf{1}$, its fit is $\bar y\mathbf{1}$, and its residual sum of squares is $\operatorname{TSS}$. Divide the numerator and the denominator by $\operatorname{TSS}$ and use $R^2 = 1 - \frac{\operatorname{RSS}}{\operatorname{TSS}}$.
 2. The reduced model is $L_0 = \operatorname{span}\{\mathbf{1}\}$ and the full model is the span of the group indicators, so $p = k$ and $q = k - 1$. The sums of squares and the noncentrality are those of @ex:nlm-one-way-cochran.
+:::
+
+::: lean cor:nlm-anova-f
 :::
 
 Part 2 is the [[f-test|F test]] of the analysis of variance in Chapter 11 (@thm:anova-f-null), now with its law under every alternative. @fig:nlm-cochran shows its three pieces.
@@ -92,6 +104,9 @@ So $F$ is a decreasing function of $\Lambda$, and the $F$ test of the level $\al
 
 ::: proof
 By @prop:nlm-mle, the largest log likelihood of the full model is $-\frac n2(\ln(2\pi\frac{\operatorname{RSS}}{n}) + 1)$. The reduced model is a normal linear model with the design of $L_0$, so its largest log likelihood is the same expression with $\operatorname{RSS}_0$. The difference gives $\ln\Lambda = -\frac n2\ln\frac{\operatorname{RSS}_0}{\operatorname{RSS}}$. Then $\Lambda^{-2/n} = \frac{\operatorname{RSS}_0}{\operatorname{RSS}}$, and $F = \frac{n - p}{q}(\frac{\operatorname{RSS}_0}{\operatorname{RSS}} - 1)$ by @eq:nlm-f.
+:::
+
+::: lean prop:nlm-f-lrt
 :::
 
 Chapter 6 used [[wilks-theorem|Wilks's theorem]] to give the likelihood ratio test an approximate chi-squared law. In the normal linear model the law is exact. For large $n$, $-2\ln\Lambda = n\ln(1 + \frac{qF}{n - p})$ is close to $qF$, and $qF(q, n - p)$ is close to $\chi^2(q)$, so the two answers agree.

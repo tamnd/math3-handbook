@@ -9,6 +9,9 @@ Fix a signature of constants and definitions $c := d$. Conversion $A \equiv B$ i
 $$ \dfrac{\Gamma \vdash t : A \quad \Gamma \vdash B : s \quad A \equiv B}{\Gamma \vdash t : B}\ \mathrm{conversion} $$
 :::
 
+::: lean def:dept-conversion
+:::
+
 With no Σ-types and no definitions, $\equiv$ is β-equality, and this is the conversion rule of @def:dept-pts. @fig:dept-conversion shows a judgement that needs it.
 
 ::: figure fig:dept-conversion {fig=f7-dept-conversion width=1.0}
@@ -17,7 +20,7 @@ A judgement that needs the conversion rule. The expected type is normalized by a
 
 A pure type system is functional if $s : s'$ and $s : s''$ give $s' = s''$, and rules $(s_1, s_2, s_3)$ and $(s_1, s_2, s_3')$ give $s_3 = s_3'$. The conclusion of the conversion rule has the same term as its premise, so a checker must know where to use it, and it must decide $A \equiv B$. The theorem below solves the second problem, and bidirectional checking the first.
 
-::: theorem thm:dept-decidable (Deciding conversion)
+::: theorem thm:dept-decidable (Deciding conversion) {lean="none: the proof needs the confluence of beta reduction on all terms and the normalization of typed terms, which are long"}
 1. The steps of @def:dept-conversion are confluent, and $A \equiv B$ holds exactly when $A$ and $B$ reduce to a common term.
 2. If $A$ and $B$ are strongly normalizing, then $A \equiv B$ holds exactly when their normal forms are equal up to the names of bound variables. So conversion is decidable on strongly normalizing terms.
 3. In a functional pure type system whose typed terms are strongly normalizing, such as each corner of the λ-cube, the judgement $\Gamma \vdash t : A$ is decidable.
@@ -42,7 +45,7 @@ In this section we take as a hypothesis that every typed term of $\lambda C$ wit
 Part 3 of @thm:dept-decidable needs the domain of each λ. **Bidirectional type checking** has two judgements: in inference, $\Gamma \vdash t \Rightarrow A$, the type comes out of the term, and in checking, $\Gamma \vdash t \Leftarrow A$, the type is given. A λ and a pair are checked, so they need no domain. The checkable terms $c$ and the inferable terms $e$ are
 $$ c ::= \lambda x.\,c \mid (c, c) \mid e, \qquad e ::= x \mid e\,c \mid \mathrm{fst}\,e \mid \mathrm{snd}\,e \mid (c : e) \mid \mathrm{Type} \mid \Pi x{:}e.\,e \mid \Sigma x{:}e.\,e. $$
 The term $(c : A)$ is an annotation. The rules are
-$$ \dfrac{x : A \in \Gamma}{\Gamma \vdash x \Rightarrow A} \qquad \dfrac{\Gamma \vdash A \Rightarrow s \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash (c : A) \Rightarrow A} \qquad \dfrac{\Gamma \vdash e \Rightarrow \Pi x{:}A.B \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash e\,c \Rightarrow B[x := c]} \qquad \dfrac{\Gamma \vdash e \Rightarrow \Sigma x{:}A.B}{\Gamma \vdash \mathrm{snd}\,e \Rightarrow B[x := \mathrm{fst}\,e]} $$ {#eq:dept-infer}
+$$ \begin{gathered} \dfrac{x : A \in \Gamma}{\Gamma \vdash x \Rightarrow A} \qquad \dfrac{\Gamma \vdash A \Rightarrow s \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash (c : A) \Rightarrow A} \\[8pt] \dfrac{\Gamma \vdash e \Rightarrow \Pi x{:}A.B \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash e\,c \Rightarrow B[x := c]} \qquad \dfrac{\Gamma \vdash e \Rightarrow \Sigma x{:}A.B}{\Gamma \vdash \mathrm{snd}\,e \Rightarrow B[x := \mathrm{fst}\,e]} \end{gathered} $$ {#eq:dept-infer}
 for inference, with the rule for $\mathrm{fst}$ like the last and the rules for $\mathrm{Type}$ and Π as in @def:dept-pts and for Σ as in @def:dept-sigma, and
 $$ \dfrac{\Gamma, x : A \vdash c \Leftarrow B}{\Gamma \vdash \lambda x.\,c \Leftarrow \Pi x{:}A.B} \qquad \dfrac{\Gamma \vdash c_1 \Leftarrow A \quad \Gamma \vdash c_2 \Leftarrow B[x := c_1]}{\Gamma \vdash (c_1, c_2) \Leftarrow \Sigma x{:}A.B} \qquad \dfrac{\Gamma \vdash e \Rightarrow A' \quad A' \equiv A}{\Gamma \vdash e \Leftarrow A} $$ {#eq:dept-check}
 for checking. Types are kept in normal form, so the premise $e \Rightarrow \Pi x{:}A.B$ means that the type found for $e$ normalizes to a Π-type. @fig:dept-modes draws the rules.
@@ -64,9 +67,12 @@ Part 1 is by induction on the derivation. A variable uses start and weakening. F
 For part 2, a normal term is a λ, a pair, a sort, a Π-type, a Σ-type, or a neutral term. A neutral term is $h\,u_1 \cdots u_n$ with $h$ a variable and each $u_i$ an argument or a projection. By induction on $t$ we prove also that a neutral $t$ with $\Gamma \vdash t : A$ infers a type $A'' \equiv A$. For a variable, generation gives $x : B \in \Gamma$ with $B \equiv A$, and the rule for variables infers $B$. For a neutral $f\,u$, the induction hypothesis infers a type $C$ for $f$, and generation gives $C \equiv \Pi x{:}D.E$ with $\Gamma \vdash u : D$ and $A \equiv E[x := u]$. A common reduct of $C$ and $\Pi x{:}D.E$ (@thm:dept-decidable) is a Π-type, so $C$ normalizes to some $\Pi x{:}D'.E'$, and injectivity gives $D' \equiv D$ and $E' \equiv E$. The induction hypothesis checks $u^\circ \Leftarrow D'$, so the rule of application infers $E'[x := u]$, which is convertible with $A$. For $t = \lambda x{:}B.b$, generation gives $A' \equiv A \equiv \Pi x{:}B.E$ with $\Gamma, x : B \vdash b : E$, so as before the normal form of $A'$ is $\Pi x{:}B'.E'$ with $B' \equiv B$ and $E' \equiv E$. Conversion in the context gives $\Gamma, x : B' \vdash b : E$, the induction hypothesis gives $b^\circ \Leftarrow E'$ there, and the rule of λ applies. A neutral term infers a type $A''$ with $A'' \equiv A \equiv A'$, and the change of mode applies. Generation and injectivity hold for Σ-types with the same proofs, so a pair is like a λ, and a projection is like an application. Sorts, Π-types and Σ-types are like neutral terms.
 :::
 
+::: lean thm:dept-bidirectional
+:::
+
 A term that is not normal needs annotations: in $(\lambda x.\,x)\,\mathrm{zero}$ the head λ can only be checked, but $(\lambda x.\,x : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero}$ infers $\mathrm{Nat}$.
 
-::: algorithm alg:dept-check (Bidirectional checking for Π and Σ)
+::: algorithm alg:dept-check (Bidirectional checking for Π and Σ) {lean="none: the terms in Lean have no Sigma types, no pairs and no signature"}
 Input: a signature, a context, and $c$ with a type $A$, or $e$. Output: success or the type of $e$, with a log of the modes, or the first rule that fails.
 
 1. To check $c \Leftarrow A$: if $c$ is a λ and $A$ a Π-type, or $c$ a pair and $A$ a Σ-type, use the rule of @eq:dept-check. Otherwise infer $c \Rightarrow A'$ and test $A' \equiv A$.
@@ -126,7 +132,7 @@ dept: Vec zero and Vec (succ zero) are not convertible
 
 **Normalization by evaluation** gives a term a meaning in the host language and reads it back as a normal term. A λ becomes a Go closure, so the host language does each β-step. A value is a closure, a pair, a sort, a Π-type or Σ-type, or a neutral value with a variable at its head.
 
-::: algorithm alg:dept-nbe (Normalization by evaluation)
+::: algorithm alg:dept-nbe (Normalization by evaluation) {lean="none: the evaluation into closures needs a domain of values, which is not yet defined in Lean"}
 Input: a term $t$ and a value for each free variable. Output: the normal form of $t$.
 
 1. Evaluate. A variable gets its value, and a defined constant the value of its definition. A λ becomes a closure that evaluates the body with its argument added. For $f\,a$, call the closure of $f$ on the value of $a$, or build a neutral application if $f$ gives no closure. Projections are alike, and an annotation $(c : A)$ evaluates as $c$.
@@ -180,7 +186,7 @@ fst ((λz. z), w) a  ⇝  a
 Normalization by evaluation of $(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$. Evaluation gives a closure. The read back calls it on a fresh variable $x$, which gives the neutral value $\mathrm{succ}\,(\mathrm{succ}\,x)$, and reads that back under $\lambda x$.
 :::
 
-::: proposition prop:dept-nbe (Normalization by evaluation is correct)
+::: proposition prop:dept-nbe (Normalization by evaluation is correct) {lean="none: the proof needs a model of normalization by evaluation, which is long"}
 Let $t$ be a strongly normalizing term. Then @alg:dept-nbe on $t$, with each free variable sent to itself as a neutral value, terminates and returns the normal form of $t$ up to the names of bound variables.
 :::
 

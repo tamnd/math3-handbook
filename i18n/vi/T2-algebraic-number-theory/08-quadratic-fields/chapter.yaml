@@ -1,0 +1,9 @@
+title: "Trường bậc hai"
+budget: 42
+concepts: [quadratic-field, fundamental-discriminant, quadratic-field-character, norm-euclidean-field, narrow-class-group, form-class-group, composition-of-forms, cycle-of-reduced-forms, genus-of-forms, principal-genus, ambiguous-class]
+figures: [t2-qfld-opening, t2-qfld-character, t2-qfld-euclidean, t2-qfld-reduction, t2-qfld-shapes, t2-qfld-composition, t2-qfld-cycles, t2-qfld-genus, t2-qfld-euler, t2-qfld-class-numbers]
+sources: [euler1772, lagrange1775, legendre1798, gauss1801, rabinowitsch1913, siegel1935, motzkin1949, chatlanddavenport1950, heegner1952, baker1966, stark1967, weil1984, cohen1993, lemmermeyer1995, harper2004, cox2013, stewarttall2015, marcus2018, mathlib2026]
+source: content/T2-algebraic-number-theory/08-quadratic-fields/chapter.yaml
+source_hash: "77ec7544"
+translator: agent
+reviewed_by: ""

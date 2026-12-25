@@ -1,7 +1,7 @@
 ---
 title: "Tính đúng: bất biến và biến thiên"
 source: content/D12-algorithms/01-ram-amortized/02-amz-invariants.md
-source_hash: "82388262"
+source_hash: "8c6d7cd9"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Theo quy nạp trên số lượt, bất biến đúng sau mọi lượt. Nhưng
 Một **biến thiên vòng lặp** của một vòng lặp là một hàm $V$ của các biến của thuật toán, nhận giá trị trong $\mathbb{N}$, sao cho mỗi lượt qua vòng lặp làm giá trị của $V$ nhỏ đi.
 :::
 
+::: lean def:amz-variant
+:::
+
 Nếu $V$ có giá trị $V_0$ trước lượt đầu tiên thì sau $k$ lượt nó nhiều nhất là $V_0 - k$. Vì $V \geq 0$, vòng lặp thực hiện nhiều nhất $V_0$ lượt. Một số tự nhiên không thể giảm mãi, và đó là toàn bộ lập luận. Một biến thiên cũng thường cho một cận về chi phí. Nếu $V$ giảm ít nhất một nửa ở mỗi lượt thì vòng lặp thực hiện nhiều nhất $\lfloor \log_2 V_0 \rfloor + 1$ lượt khi $V \geq 1$.
 
 Thuật toán Euclid (@alg:euclid) thay $(a, b)$ bằng $(b, a \bmod b)$ chừng nào $b \neq 0$. Bất biến của nó là $\gcd(a, b) = \gcd(a_0, b_0)$ với đầu vào $(a_0, b_0)$, và F1 đã chứng minh điều này ở @thm:euclid-algorithm. Biến thiên của nó là $b$.
@@ -36,6 +39,9 @@ Cho $a, b \in \mathbb{N}$. Trong @alg:euclid, số thứ hai $b$ là một biế
 
 ::: proof
 Một lượt thay $b$ bằng $a \bmod b$, và $a \bmod b < b$ khi $b \geq 1$. Vậy $b$ là một biến thiên. Giờ hãy xét hai lượt, từ $(a, b)$ sang $(b, r)$ rồi sang $(r, b \bmod r)$, với $r = a \bmod b \geq 1$. Vì $b \geq r \geq 1$, @prop:div-euclid-halving cho $b \bmod r < b/2$. Vậy sau $2k$ lượt, số thứ hai nhỏ hơn $b/2^k$, nếu vòng lặp chưa dừng. Lấy $k = \lfloor \log_2 b \rfloor + 1$. Khi đó $b < 2^k$, nên số thứ hai nhỏ hơn 1, tức là bằng 0. Vòng lặp đã dừng sau nhiều nhất $2k$ lượt.
+:::
+
+::: lean prop:amz-euclid-variant
 :::
 
 Với $(89, 55)$ vòng lặp thực hiện 9 lượt, và cận là $2 \cdot 5 + 2 = 12$. @sec:amz-lean đếm các lượt này trong Lean.

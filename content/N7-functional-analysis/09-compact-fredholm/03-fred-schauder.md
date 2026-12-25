@@ -14,6 +14,9 @@ So $A' \nu$ is the measure with the density $c \, y$, where $c = \int_0^1 x \, d
 Let $X$ and $Y$ be Banach spaces, and let $T \in B(X, Y)$. Then $T$ is compact if and only if $T'$ is compact.
 :::
 
+::: lean thm:fred-schauder
+:::
+
 This is **Schauder's theorem on the adjoint**. The proof of the forward direction turns the functionals in the unit ball of $Y^*$ into continuous functions on a compact metric space, and uses the Arzelà-Ascoli theorem.
 
 ::: proof

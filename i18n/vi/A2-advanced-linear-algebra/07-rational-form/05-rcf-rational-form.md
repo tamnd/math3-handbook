@@ -1,14 +1,14 @@
 ---
 title: Dạng chính tắc hữu tỉ
 source: content/A2-advanced-linear-algebra/07-rational-form/05-rcf-rational-form.md
-source_hash: "d2f393a7"
+source_hash: "bb4fdb0f"
 translator: agent
 reviewed_by: ""
 ---
 
 Bây giờ ta chứng minh rằng các nhân tử bất biến quyết định sự đồng dạng. Chứng minh đọc môđun $V_A$ từ ma trận $xI - A$. Không gian $F[x]^n$ gồm các cột $n$ đa thức là một môđun trên $F[x]$, với tích của một đa thức và một cột được tính theo từng phần tử. Nó là một không gian vectơ trên $F$ có số chiều vô hạn, với cơ sở $x^k e_i$.
 
-::: lemma lem:rcf-presentation (Một biểu diễn của $V_A$)
+::: lemma lem:rcf-presentation (Một trình bày của $V_A$) {lean="none: Mathlib có môđun trên F[x] cho bởi một toán tử, nhưng không có trình bày này bằng ma trận x I trừ A"}
 Cho $A$ là ma trận cỡ $n \times n$ trên $F$, và định nghĩa $\varphi: F[x]^n \to F^n$ bởi
 $$ \varphi(f_1, \dots, f_n) = f_1(A) e_1 + \dots + f_n(A) e_n . $$
 Khi đó $\varphi$ tuyến tính và toàn ánh, $\varphi(x f) = A \varphi(f)$, và hạt nhân của $\varphi$ là $(xI - A) F[x]^n$, tập các cột $(xI - A) g$ với $g$ trong $F[x]^n$. Vậy $V_A$ đẳng cấu, như một môđun, với thương $F[x]^n / (xI - A) F[x]^n$.
@@ -29,7 +29,7 @@ Một ma trận ở **dạng chính tắc hữu tỉ** nếu nó là $C(d_1) \op
 ::: lean def:rcf-rational-form
 :::
 
-::: theorem thm:rcf-rational-form (Dạng chính tắc hữu tỉ)
+::: theorem thm:rcf-rational-form (Dạng chính tắc hữu tỉ) {lean="none: Mathlib có định lý cấu trúc cho các môđun xoắn hữu hạn sinh trên một miền iđêan chính, nhưng không có các nhân tử bất biến của một ma trận hay dạng chính tắc hữu tỉ"}
 Cho $A$ là ma trận cỡ $n \times n$ trên $F$, với các nhân tử bất biến $d_1 \mid \dots \mid d_s$. Khi đó $A$ đồng dạng với $C(d_1) \oplus \dots \oplus C(d_s)$, và không đồng dạng với ma trận nào khác ở dạng chính tắc hữu tỉ. Hơn nữa $m_A = d_s$ và $\chi_A = d_1 \cdots d_s$.
 :::
 
@@ -47,7 +47,7 @@ Công thức tích là @eq:rcf-product. Đa thức tối tiểu của một ma t
 
 Vậy các nhân tử bất biến là một danh sách đầy đủ các bất biến của sự đồng dạng, và dạng chính tắc hữu tỉ là một ma trận được chọn trong mỗi lớp đồng dạng.
 
-::: theorem thm:rcf-similarity (Phép kiểm tra đồng dạng)
+::: theorem thm:rcf-similarity (Phép kiểm tra đồng dạng) {lean="none: Mathlib không có các nhân tử bất biến của một ma trận, cũng không có dạng chính tắc hữu tỉ"}
 Với các ma trận $A$ và $B$ cỡ $n \times n$ trên $F$, các điều sau tương đương:
 
 1. $A$ và $B$ đồng dạng;
@@ -60,18 +60,18 @@ Với các ma trận $A$ và $B$ cỡ $n \times n$ trên $F$, các điều sau t
 1 suy ra 2 theo @prop:rcf-similar-same. 2 suy ra 3 theo tính duy nhất của dạng Smith, và 3 suy ra 4 theo định nghĩa. Nếu 4 đúng, $A$ và $B$ đồng dạng với cùng một ma trận, nên đồng dạng với nhau (A1, @prop:similar-equivalence).
 :::
 
-::: corollary cor:rcf-cyclic-test (Toán tử xyclic)
-Một toán tử $T$ là xyclic khi và chỉ khi $m_T = \chi_T$, tức là khi $T$ có một nhân tử bất biến.
+::: corollary cor:rcf-cyclic-test (Toán tử cyclic) {lean="none: Mathlib không có các nhân tử bất biến của một toán tử, và chứng minh cần dạng chính tắc hữu tỉ"}
+Một toán tử $T$ là cyclic khi và chỉ khi $m_T = \chi_T$, tức là khi $T$ có một nhân tử bất biến.
 :::
 
 ::: proof
-Nếu $T$ có một nhân tử bất biến $d_1$ thì $T$ có ma trận $C(d_1)$ trong một cơ sở nào đó, nên $e_1$ của cơ sở đó là một vectơ xyclic. Nếu $T$ xyclic thì $m_T = \chi_T$ theo @thm:rcf-cyclic-companion. Nếu $m_T = \chi_T$ thì $d_s = d_1 \cdots d_s$, nên $s = 1$.
+Nếu $T$ có một nhân tử bất biến $d_1$ thì $T$ có ma trận $C(d_1)$ trong một cơ sở nào đó, nên $e_1$ của cơ sở đó là một vectơ cyclic. Nếu $T$ cyclic thì $m_T = \chi_T$ theo @thm:rcf-cyclic-companion. Nếu $m_T = \chi_T$ thì $d_s = d_1 \cdots d_s$, nên $s = 1$.
 :::
 
 ::: example ex:rcf-rational-jordan (Một dạng chính tắc hữu tỉ)
 $J = J_2(2) \oplus J_1(2)$ có các nhân tử bất biến $x - 2$ và $(x - 2)^2 = x^2 - 4x + 4$ (@ex:rcf-invariant-jordan). Vậy
 $$ J \sim C(x - 2) \oplus C(x^2 - 4x + 4) = \begin{bmatrix} 2 & 0 & 0 \\ 0 & 0 & -4 \\ 0 & 1 & 4 \end{bmatrix}. $$
-Nó không xyclic: $m_J = (x - 2)^2$ và $\chi_J = (x - 2)^3$.
+Nó không cyclic: $m_J = (x - 2)^2$ và $\chi_J = (x - 2)^3$.
 :::
 
 Các thuật toán ngắn gọn khi đã có dạng Smith. Dạng chính tắc hữu tỉ đặt các ma trận đồng hành của các nhân tử bất biến trên đường chéo.
@@ -90,7 +90,7 @@ for _, f := range InvariantFactors(a) {
 return BlockDiagonal(blocks)
 ```
 
-Phép kiểm tra đồng dạng so sánh hai danh sách đa thức. Nó không bao giờ tìm ra một ma trận $S$ với $B = SAS^{-1}$. Để tìm một ma trận như vậy, tính $S_A$ và $S_B$ với $S_A^{-1} A S_A = R = S_B^{-1} B S_B$, từ các vectơ xyclic như trong @ex:rcf-cyclic-three. Khi đó $S = S_B S_A^{-1}$.
+Phép kiểm tra đồng dạng so sánh hai danh sách đa thức. Nó không bao giờ tìm ra một ma trận $S$ với $B = SAS^{-1}$. Để tìm một ma trận như vậy, tính $S_A$ và $S_B$ với $S_A^{-1} A S_A = R = S_B^{-1} B S_B$, từ các vectơ cyclic như trong @ex:rcf-cyclic-three. Khi đó $S = S_B S_A^{-1}$.
 
 ::: algorithm alg:rcf-similarity-test (Phép kiểm tra đồng dạng)
 1. nếu các cỡ khác nhau, trả về false
@@ -119,5 +119,5 @@ Với $n \leq 3$, $m_A$ và $\chi_A$ quyết định các nhân tử bất biế
 :::
 
 ::: check chk:rcf-rational-form
-Tìm các nhân tử bất biến và dạng chính tắc hữu tỉ của $\operatorname{diag}(1, 1, 2)$. Nó có xyclic không?
+Tìm các nhân tử bất biến và dạng chính tắc hữu tỉ của $\operatorname{diag}(1, 1, 2)$. Nó có cyclic không?
 :::

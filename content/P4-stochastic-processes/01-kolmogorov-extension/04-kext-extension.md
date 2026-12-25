@@ -9,7 +9,10 @@ Let $S$ be a Polish space, $T$ a nonempty set, and $(\mu_J)$ a projective family
 $$ \mu \circ \pi_J^{-1} = \mu_J \qquad \text{for each finite nonempty } J \subseteq T . $$ {#eq:kext-extension}
 :::
 
-This is **Kolmogorov's extension theorem**. For $S = \mathbb{R}$ and $T = \mathbb{N}$ it is P3, @thm:indep-kolmogorov-extension, since a consistent sequence $\nu_n$ on $\mathbb{R}^n$ gives a projective family by @eq:kext-permute and @eq:kext-remove.
+::: lean thm:kext-extension
+:::
+
+This is **Kolmogorov's extension theorem**. For $S = \mathbb{R}$ and $T = \mathbb{N}$ it is @thm:indep-kolmogorov-extension, since a consistent sequence $\nu_n$ on $\mathbb{R}^n$ gives a projective family by @eq:kext-permute and @eq:kext-remove.
 
 The plan of the proof is the plan of N6 for the Lebesgue measure. The measurable cylinders form an algebra $\mathcal{A}$, by @prop:kext-cylinder-product. On $\mathcal{A}$ the formula
 $$ \mu_0\big(\pi_J^{-1}(B)\big) = \mu_J(B) $$ {#eq:kext-mu0}
@@ -29,6 +32,9 @@ Let $K_0$ be the intersection over $n$ of these finite unions. It is closed, and
 Next, let $\mathcal{G}$ be the family of Borel sets $B$ such that for each $\varepsilon > 0$ there are a closed $F$ and an open $G$ with $F \subseteq B \subseteq G$ and $\mu(G \setminus F) < \varepsilon$. A closed set $F$ is in $\mathcal{G}$, since the open sets $G_n = \{x : d(x, F) < 1/n\}$ decrease to $F$. If $F \subseteq B \subseteq G$, then $S \setminus G \subseteq S \setminus B \subseteq S \setminus F$, so $\mathcal{G}$ is closed under complements. Let $B_k \in \mathcal{G}$, with $F_k \subseteq B_k \subseteq G_k$ and $\mu(G_k \setminus F_k) < \varepsilon 2^{-k-1}$, and let $G = \bigcup_k G_k$. For a large $N$ the closed set $F = F_1 \cup \cdots \cup F_N$ has $\mu(G \setminus F) < \varepsilon$. So $\mathcal{G}$ is a σ-algebra that contains the closed sets, and it is the Borel σ-algebra. Then for a Borel set $B$ take such an $F$. The set $K = F \cap K_0$ is compact, $K \subseteq B$, and $\mu(B \setminus K) \le \mu(B \setminus F) + \mu(S \setminus K_0) < 2 \varepsilon$.
 :::
 
+::: lean lem:kext-ulam
+:::
+
 For a finite $J$, the product $S^J$ is again Polish, with the metric $\max_{t \in J} d(x_t, y_t)$. So Ulam's lemma applies to each $\mu_J$. The second lemma says that cylinders with compact bases cannot shrink to the empty set while each finite part is nonempty.
 
 ::: lemma lem:kext-compact-class (Cylinders with compact bases)
@@ -37,6 +43,9 @@ Let $J_1 \subseteq J_2 \subseteq \cdots$ be finite subsets of $T$, let $K_n \sub
 
 ::: proof
 Pick $x^n \in C_1 \cap \cdots \cap C_n$. For $k \le n$, the restriction $x^n|_{J_k}$ lies in the compact metric space $K_k$. So for $k = 1$ a subsequence of $(x^n|_{J_1})$ converges, a further subsequence converges on $J_2$, and so on. The diagonal sequence $(x^{n_i})$ converges on each $J_k$, to a point $y_k \in K_k$, since $K_k$ is closed. The limits agree: $y_{k+1}|_{J_k} = y_k$. Fix a point $s_0 \in S$, and let $y(t) = y_k(t)$ for $t \in J_k$ and $y(t) = s_0$ for $t$ outside $\bigcup_k J_k$. Then $y|_{J_k} = y_k \in K_k$, so $y \in C_k$ for each $k$.
+:::
+
+::: lean lem:kext-compact-class
 :::
 
 @fig:kext-compact shows both lemmas at work.

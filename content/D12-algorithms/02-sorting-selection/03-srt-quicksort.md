@@ -14,7 +14,7 @@ Merge sort splits the array in the middle without looking at the keys, sorts the
 5. exchange $a_{i+1}$ and $a_{hi}$, and return $q = i + 1$
 :::
 
-::: lemma lem:srt-partition (Partition)
+::: lemma lem:srt-partition (Partition) {lean="none: this library has not stated the partition step as a program on an array with a count of its comparisons"}
 @alg:srt-partition permutes $a_{lo}, \dots, a_{hi}$ with exactly $hi - lo$ comparisons, and it returns a position $q$ with
 $$
 a_k \le a_q \text{ for } lo \le k < q, \qquad a_q = x, \qquad a_k > a_q \text{ for } q < k \le hi .
@@ -99,6 +99,9 @@ $$
 \mathbb{E}[X] = \sum_{i < j} \frac{2}{j - i + 1} = \sum_{k=2}^{n} (n - k + 1) \frac{2}{k} = 2(n + 1) \sum_{k=2}^{n} \frac1k - 2(n - 1) = 2(n + 1) H_n - 4n ,
 $$
 since for each $k$ there are $n - k + 1$ pairs with $j - i + 1 = k$. By @prop:harmonic-log, $H_n \le 1 + \ln n$, so $\mathbb{E}[X] \le 2n \ln n + 2 \ln n + 2 - 2n \le 2n \ln n$ for $n \ge 1$.
+:::
+
+::: lean thm:srt-quicksort-expected
 :::
 
 The proof never used the order of the input, only the random pivots, so the bound holds for each input. @fig:srt-quicksort-pairs shows the probabilities for $n = 10$. Neighbours in the sorted order are always compared, while $z_1$ and $z_{10}$ are compared only if one of them is the first pivot among all ten keys.

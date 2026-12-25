@@ -2,9 +2,9 @@
 title: The ergodic theorem
 ---
 
-P1 stated the ergodic theorem for finite chains and sketched its proof (P1, @thm:markov-ergodic). The excursions give the full proof on a countable set. Each excursion from a fixed state adds an independent term to the sum, and the strong law does the rest. For a law $\pi$ on $S$ and a function $f : S \to \mathbb{R}$ with $\sum_y \pi(y) |f(y)| < \infty$ we write $\pi(f) = \sum_y \pi(y) f(y)$.
+P1 stated the ergodic theorem for finite chains and sketched its proof (@thm:markov-ergodic). The excursions give the full proof on a countable set. Each excursion from a fixed state adds an independent term to the sum, and the strong law does the rest. For a law $\pi$ on $S$ and a function $f : S \to \mathbb{R}$ with $\sum_y \pi(y) |f(y)| < \infty$ we write $\pi(f) = \sum_y \pi(y) f(y)$.
 
-::: theorem thm:cmc-ergodic (Ergodic theorem for Markov chains)
+::: theorem thm:cmc-ergodic (Ergodic theorem for Markov chains) {lean="none: the ergodic theorem for chains needs recurrence theory, which Mathlib does not have"}
 Let $P$ be irreducible and positive recurrent, with the stationary law $\pi$. Let $f : S \to \mathbb{R}$ satisfy $\sum_y \pi(y) |f(y)| < \infty$. Then for each initial law $\mu$,
 $$ \frac1n \sum_{k=0}^{n-1} f(X_k) \to \pi(f) \quad \mathbb{P}_\mu\text{-almost surely} . $$ {#eq:cmc-ergodic}
 :::
@@ -12,7 +12,7 @@ $$ \frac1n \sum_{k=0}^{n-1} f(X_k) \to \pi(f) \quad \mathbb{P}_\mu\text{-almost 
 ::: proof
 First let $f \ge 0$, and let $\mu = \delta_x$ for a fixed state $x$. Let
 $$ Y_k = \sum_{j = \tau_x^{(k-1)}}^{\tau_x^{(k)} - 1} f(X_j) $$
-be the sum of $f$ over the $k$-th excursion from $x$. It is a function of $E_k$, so by @prop:cmc-excursions-iid the $Y_k$ are i.i.d. under $\mathbb{P}_x$. The sum $Y_1$ counts $f(y)$ once for each visit to $y$ in the first excursion, so $\mathbb{E}_x[Y_1] = \sum_y \mu_x(y) f(y)$ by @eq:cmc-excursion-measure. By @thm:cmc-invariant-measure and @eq:cmc-kac, $\mu_x = m_x \pi$, so $\mathbb{E}_x[Y_1] = m_x \pi(f) < \infty$. By the strong law for i.i.d. variables with a finite mean (P3, @prop:slaw-iid-truncation), $(Y_1 + \cdots + Y_k)/k \to m_x \pi(f)$ almost surely.
+be the sum of $f$ over the $k$-th excursion from $x$. It is a function of $E_k$, so by @prop:cmc-excursions-iid the $Y_k$ are i.i.d. under $\mathbb{P}_x$. The sum $Y_1$ counts $f(y)$ once for each visit to $y$ in the first excursion, so $\mathbb{E}_x[Y_1] = \sum_y \mu_x(y) f(y)$ by @eq:cmc-excursion-measure. By @thm:cmc-invariant-measure and @eq:cmc-kac, $\mu_x = m_x \pi$, so $\mathbb{E}_x[Y_1] = m_x \pi(f) < \infty$. By the strong law for i.i.d. variables with a finite mean (@prop:slaw-iid-truncation), $(Y_1 + \cdots + Y_k)/k \to m_x \pi(f)$ almost surely.
 
 Let $N = V_x(n)$ be the number of visits to $x$ before the time $n$. The times $0, \ldots, n - 1$ contain the first $N - 1$ excursions and lie in the first $N$. Since $f \ge 0$,
 $$ \sum_{k=1}^{N-1} Y_k \le \sum_{j=0}^{n-1} f(X_j) \le \sum_{k=1}^{N} Y_k . $$
@@ -20,10 +20,10 @@ By @eq:cmc-visit-fraction, $N / n \to 1/m_x$, and in particular $N \to \infty$. 
 
 Now let $A$ be the event that the averages of $f$ tend to $\pi(f)$, and let $y \in S$. Under $\mathbb{P}_y$ the hitting time $T = \tau_x$ is finite almost surely, by @prop:cmc-recurrent-closed. For $n > T$,
 $$ \frac1n \sum_{k=0}^{n-1} f(X_k) = \frac1n \sum_{k=0}^{T - 1} f(X_k) + \frac{n - T}{n} \cdot \frac{1}{n - T} \sum_{j=0}^{n - T - 1} f(X_{T + j}) . $$
-The first term is a finite sum divided by $n$, so it tends to $0$, and $(n - T)/n \to 1$. So $\mathbf{1}_A = \mathbf{1}_A \circ \theta_T$ on $\{T < \infty\}$. Since $X_T = x$, the strong Markov property (P3, @thm:mkv-strong-markov) gives $\mathbb{P}_y(A) = \mathbb{P}_x(A) = 1$. Finally $\mathbb{P}_\mu(A) = \sum_y \mu(y) \mathbb{P}_y(A) = 1$.
+The first term is a finite sum divided by $n$, so it tends to $0$, and $(n - T)/n \to 1$. So $\mathbf{1}_A = \mathbf{1}_A \circ \theta_T$ on $\{T < \infty\}$. Since $X_T = x$, the strong Markov property (@thm:mkv-strong-markov) gives $\mathbb{P}_y(A) = \mathbb{P}_x(A) = 1$. Finally $\mathbb{P}_\mu(A) = \sum_y \mu(y) \mathbb{P}_y(A) = 1$.
 :::
 
-This is the **ergodic theorem for Markov chains**. The proof does not use the period, so the theorem holds for periodic chains too. If $f \ge 0$ and $\pi(f) = \infty$, the same sandwich with P3, @prop:slaw-infinite-mean shows that the averages tend to $\infty$. With $f = \mathbf{1}_{\{y\}}$ the theorem says that the fraction $V_y(n)/n$ of the time spent at $y$ tends to $\pi(y)$ from each start. This extends @eq:cmc-visit-fraction, which needed the start at $y$. Since $0 \le V_y(n)/n \le 1$, dominated convergence then gives
+This is the **ergodic theorem for Markov chains**. The proof does not use the period, so the theorem holds for periodic chains too. If $f \ge 0$ and $\pi(f) = \infty$, the same sandwich with @prop:slaw-infinite-mean shows that the averages tend to $\infty$. With $f = \mathbf{1}_{\{y\}}$ the theorem says that the fraction $V_y(n)/n$ of the time spent at $y$ tends to $\pi(y)$ from each start. This extends @eq:cmc-visit-fraction, which needed the start at $y$. Since $0 \le V_y(n)/n \le 1$, dominated convergence then gives
 $$ \frac1n \sum_{k=0}^{n-1} P^k(x, y) \to \pi(y) \quad \text{for all } x, y \in S . $$ {#eq:cmc-cesaro}
 
 ::: example ex:cmc-rain-ergodic (What the rain chain predicts)
@@ -42,12 +42,12 @@ From $40$ the reflected walk with $p = 0.4$ needs on average $40/(1 - 2p) = 200$
 
 A chain that is not positive recurrent has no stationary law, and it spends a vanishing fraction of the time at each state.
 
-::: proposition prop:cmc-null-fraction (Chains that are not positive recurrent)
+::: proposition prop:cmc-null-fraction (Chains that are not positive recurrent) {lean="none: the proof rests on the ergodic theorem for Markov chains, which is not in Lean yet"}
 Let $P$ be irreducible and not positive recurrent. For each initial law $\mu$ and each state $y$, $V_y(n)/n \to 0$ $\mathbb{P}_\mu$-almost surely. So for each finite set $F \subseteq S$, the fraction of the times $k < n$ with $X_k \in F$ tends to $0$.
 :::
 
 ::: proof
-Let the chain be transient. By P1, @prop:markov-returns-geometric, the number of visits to $y$ is finite $\mathbb{P}_y$-almost surely. Under $\mathbb{P}_\mu$, the path after the first visit to $y$ is a chain from $y$, by the strong Markov property at $\tau_y$. So the number of visits is finite $\mathbb{P}_\mu$-almost surely, and $V_y(n)$ stays bounded. Let the chain be null recurrent. Then $V_y(n)/n \to 1/m_y = 0$ $\mathbb{P}_y$-almost surely, by @eq:cmc-visit-fraction. The last part of the proof of @thm:cmc-ergodic, with $x = y$ and $f = \mathbf{1}_{\{y\}}$, carries this to $\mathbb{P}_\mu$. For the finite set $F$, add the fractions for $y \in F$.
+Let the chain be transient. By @prop:markov-returns-geometric, the number of visits to $y$ is finite $\mathbb{P}_y$-almost surely. Under $\mathbb{P}_\mu$, the path after the first visit to $y$ is a chain from $y$, by the strong Markov property at $\tau_y$. So the number of visits is finite $\mathbb{P}_\mu$-almost surely, and $V_y(n)$ stays bounded. Let the chain be null recurrent. Then $V_y(n)/n \to 1/m_y = 0$ $\mathbb{P}_y$-almost surely, by @eq:cmc-visit-fraction. The last part of the proof of @thm:cmc-ergodic, with $x = y$ and $f = \mathbf{1}_{\{y\}}$, carries this to $\mathbb{P}_\mu$. For the finite set $F$, add the fractions for $y \in F$.
 :::
 
 So for every irreducible chain and every start, $V_y(n)/n \to 1/m_y$, with $1/\infty = 0$. A transient state has $m_y = \infty$, since $\tau_y^+ = \infty$ with a positive probability. The simple random walk on $\mathbb{Z}$ with the seed $4$ spends a fraction $0.0003$ of $10^6$ steps at $0$. The walk is null recurrent, and $P^{2n}(0, 0) \approx 1/\sqrt{\pi n}$ predicts a fraction of the order $10^{-3}$.

@@ -14,6 +14,9 @@ $$ p(z) = \frac{1}{N!} \, \#\{\pi : T(z \circ \pi) \ge T(z)\} . $$
 The **permutation test** at the level $\alpha$ rejects $H_0$ when $p(z) \le \alpha$.
 :::
 
+::: lean def:perm-permutation-test
+:::
+
 When $T$ depends only on which values fall in each group, each of the $\binom{N}{m}$ splits arises from $m! \, n!$ permutations, and $p(z)$ is a share of the splits. The p-value is the upper tail of the permutation distribution of $T$ (@def:perm-permutation-distribution) at its observed value. The level rests on a counting fact.
 
 ::: lemma lem:perm-count (Few values sit in a thin upper tail)
@@ -24,6 +27,9 @@ Let $t_1, \dots, t_M$ be real numbers, $q_k = \frac1M \#\{j : t_j \ge t_k\}$, an
 If no $q_k$ is at most $\alpha$, there is nothing to prove. Otherwise, among the $k$ with $q_k \le \alpha$, pick $k^*$ with the smallest $t_k$. Every such $k$ has $t_k \ge t_{k^*}$, so it lies in the set $\{j : t_j \ge t_{k^*}\}$, which has $M q_{k^*} \le \alpha M$ elements.
 :::
 
+::: lean lem:perm-count
+:::
+
 ::: theorem thm:perm-exact-level (Permutation tests have their level)
 If $Z$ is exchangeable under $H_0$, then $P_{H_0}(p(Z) \le \alpha) \le \alpha$ for every $\alpha \in (0, 1)$ and every statistic $T$.
 :::
@@ -32,6 +38,9 @@ If $Z$ is exchangeable under $H_0$, then $P_{H_0}(p(Z) \le \alpha) \le \alpha$ f
 Let $\Sigma$ be a uniform random permutation, independent of $Z$. For any event $A$, exchangeability gives $P(Z \circ \Sigma \in A) = \frac{1}{N!} \sum_\sigma P(Z \circ \sigma \in A) = P(Z \in A)$, so $Z \circ \Sigma$ has the law of $Z$. Hence
 $$ P(p(Z) \le \alpha) = P(p(Z \circ \Sigma) \le \alpha) . $$
 Fix a value $z$ of $Z$ and write $t_\sigma = T(z \circ \sigma)$. As $\pi$ runs over all permutations, so does $\sigma \circ \pi$, so $p(z \circ \sigma) = \frac{1}{N!} \#\{\pi : t_\pi \ge t_\sigma\}$. By @lem:perm-count with $M = N!$, at most $\alpha N!$ permutations $\sigma$ have $p(z \circ \sigma) \le \alpha$, and $\Sigma$ hits one of them with probability at most $\alpha$. Averaging over the law of $Z$ gives the claim.
+:::
+
+::: lean thm:perm-exact-level
 :::
 
 Ties among the $T$ values are allowed, and no model of the data enters the proof. The price is the hypothesis: exchangeability of all $N$ values under $H_0$.
@@ -78,6 +87,9 @@ Let $\Sigma$ be another uniform permutation, independent of the rest. The map $(
 Now $\hat p = \frac{1}{B+1} \#\{k : T_k \ge T_0\}$, with $k$ from 0 to $B$. Write $q_k$ for the same share with $T_k$ in place of $T_0$. By exchangeability $P(q_0 \le \alpha) = P(q_k \le \alpha)$ for each $k$, so
 $$ P(\hat p \le \alpha) = \frac{1}{B+1} E \, \#\{k : q_k \le \alpha\} \le \alpha $$
 by @lem:perm-count with $M = B + 1$.
+:::
+
+::: lean prop:perm-monte-carlo-valid
 :::
 
 Chapter 9 proved the same bound for exchangeable replicates with no ties (@prop:boot-test-level). Here ties are allowed, and the replicates come from permutations of the data. For the bus waits, $B = 999$ random splits (numpy generator, seed 80) gave 67 values with $T_b \ge 0.949$ and $\hat p = \frac{68}{1000} = 0.068$. @fig:perm-mc-pvalue shows how $\hat p$ settles near the exact 0.075 as $B$ grows.

@@ -18,6 +18,9 @@ Martin-Löf stated his later universes in this style. A universe à la Tarski is
 A tower of universes $U_0 : U_1 : U_2 : \cdots$ is a **cumulative universe** hierarchy if each type of a universe is also a type of every universe above it: from $\Gamma \vdash A : U_i$ and $i \le j$ we may conclude $\Gamma \vdash A : U_j$.
 :::
 
+::: lean def:univ-cumulative
+:::
+
 With cumulativity a term may have many types, one in each universe from some level on. Coq has cumulative universes: a type of `Type@{i}` is a type of `Type@{j}` for $i \le j$, and the conversion rule becomes a rule of subtyping. Lean is not cumulative, and Agda is not by default. In Lean each term has one type up to definitional equality, so `ℕ : Type` and not `ℕ : Type 1`.
 
 A tower without cumulativity needs a way to move a type up. Agda has a record type `Lift` in its standard library, and Lean has `ULift` for types and `PLift` for propositions. @fig:univ-cumulative sets the two towers side by side.
@@ -44,6 +47,9 @@ Let `α : Type u` and let `v` be a level. Then `ULift.{v} α : Type (max u v)`, 
 
 ::: proof
 A structure may be declared in each universe that bounds the universe of each field. The field `down : α` lives in `Type u`, and $u \le \max\,u\,v$, so the declared universe `Type (max u v)` is valid. The projection `down` is the recursor at the motive `fun _ => α` with the case `fun a => a`. Its ι-rule (@def:indt-recursor) gives `(ULift.up a).down ≡ a`. For the second equation, Lean has the η-rule for structures: a term `x` of a structure type is definitionally equal to the constructor applied to its projections, which is `ULift.up x.down`. The proof for `PLift` is the same, with `PLift.up` and `PLift.down`.
+:::
+
+::: lean prop:univ-ulift
 :::
 
 Mathlib states the proposition as the equivalences `Equiv.ulift` and `Equiv.plift`. Lean asks the user to insert `ULift.up` and `ULift.down` where a cumulative system would insert nothing. In exchange, the type of each term is unique, and the conversion check needs no subtyping.

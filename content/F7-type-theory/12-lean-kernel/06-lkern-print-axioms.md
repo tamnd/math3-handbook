@@ -12,7 +12,10 @@ The command `#print axioms` is the function `CollectAxioms.collect` of the file 
 In an environment, a declaration $d$ *uses* a constant $c$ if $c$ occurs in the type of $d$. It also uses $c$ if $d$ is a definition, a theorem or an opaque constant and $c$ occurs in its value, or if $d$ is an inductive type and $c$ is one of its constructors. A recursor uses only the constants of its type, and the four constants of quotients use nothing. The **axioms of a declaration** $d$, written $D(d)$, are the axioms reached from $d$ by a chain of zero or more uses.
 :::
 
-::: proposition prop:lkern-print-axioms (What #print axioms prints)
+::: lean def:lkern-axiom-dependency
+:::
+
+::: proposition prop:lkern-print-axioms (What #print axioms prints) {lean="none: the statement is about the output of a command, which a statement in Lean cannot express"}
 For a declaration $d$ of the environment, `#print axioms d` prints the names of $D(d)$, sorted by the order `Name.lt`, in the form `'d' depends on axioms: [a, b, c]`, or `'d' does not depend on any axioms` if $D(d)$ is empty.
 :::
 
@@ -30,6 +33,9 @@ Let $E$ be an environment that the kernel accepts, and $d$ a declaration of $E$.
 Since $D(d) \subseteq D(d)$, the declaration $d$ is in $E'$. If $e$ uses $c$, then $D(c) \subseteq D(e)$, since a chain from $c$ is a chain from $e$; so if $e$ is in $E'$, then $c$ is in $E'$. A recursor $R$ of an inductive type $I$ is in $E'$ if $I$ is. Its type names $I$ and, in its minor premises, the constructors of $I$ and the constants of their types, and all of these are used by $I$ or by its constructors. Let $K$ be the constants that the kernel brings in by its own code: `Nat`, `Nat.zero`, `Nat.succ`, `String`, `String.ofList`, `Char`, `Char.ofNat`, `List`, `List.nil`, `List.cons`, `Bool`, `Bool.true`, `Bool.false` and `Eq`. In Lean 4.36.0, `#print axioms` gives no axiom for each of them, so $D(k) = \emptyset$ and $K$ is in $E'$. The operations of @prop:lkern-nat-literals are not in $K$, since the kernel computes with one only where the term names it: `Nat.land`, `Nat.lor` and `Nat.xor` depend on `propext`.
 
 Now check $E'$ in order, and let $e$ be its next declaration. The check of $e$ in $E$ consulted only declarations before $e$, and we show that it consulted only declarations of $E'$. It infers types, puts terms in weak head normal form and compares them (@def:lkern-defeq), starting from the type and value of $e$. Each step introduces only constants of three kinds. The first are the constants of the type or the value of a constant already present (by inference or a δ-step). The second are the constants of the rule of a recursor already present and of the constructor it meets (by an ι-step). The third are constants of $K$ (by a literal, the arithmetic of @prop:lkern-nat-literals, step 2 of @def:lkern-defeq, or the quotient rule). By induction on the steps, each constant is in $E'$. A declaration of $E'$ has the same type and value as in $E$, so each step gives the same answer, and the check of $e$ succeeds in $E'$ as it did in $E$.
+:::
+
+::: lean thm:lkern-axiom-closure
 :::
 
 The theorem is the reason that `#print axioms` can be trusted as a list: an axiom outside the list could be deleted, with the proof still accepted. It does not say that each axiom of the list is needed: `Classical.em` lists `Quot.sound` only because `funext` is proved from it. @fig:lkern-axioms shows the closure for three theorems of Mathlib.
@@ -50,7 +56,7 @@ The last lines of the export of the definition `twice` beside the tree of its va
 
 We wrote the Lean file `Tiny.lean` with the prelude off: the axioms `N`, `z`, `s`, `P` and `p0`, the definitions `twice` and `two` of @fig:lkern-lazy, and two theorems. The `leanexport` of Lean 4.36.0, which is `lean4export` 3.1.0, writes its export in 60 lines.
 
-::: algorithm alg:lkern-export (Reading an export)
+::: algorithm alg:lkern-export (Reading an export) {lean="none: the algorithm parses export files in JSON, and no such parser is written in Lean"}
 Input: an export file. Output: the environment it describes, or the first bad line.
 
 1. Start three tables, with the number 0 for the empty name and for the level zero.
@@ -91,7 +97,7 @@ func Read(r io.Reader) (*Env, error) {
 
 The steps 3 and 4 are the function `line`. A line that refers to a number not yet defined stops the reader, so the file cannot hold a cycle. On `Tiny.lean` the reader finds the nine declarations in the order of dependencies, with `P` and `p0` before `s`.
 
-::: algorithm alg:lkern-axioms (The axioms of each declaration)
+::: algorithm alg:lkern-axioms (The axioms of each declaration) {lean="none: the algorithm uses the method of Tarjan on the graph of uses, which is long to write in Lean"}
 Input: an environment. Output: $D(d)$ for each declaration $d$, in the form of `#print axioms`.
 
 1. Build the graph of uses of @def:lkern-axiom-dependency, with the function `Deps` below.
@@ -148,7 +154,7 @@ The directory `bin` of the toolchain of Lean 4.36.0 holds all four, and also `le
 
 We ran `con-leche`, `con-ron` and `nanoda` on the export of `Classical.em`, `Nat.add_comm`, `funext`, `propext` and `Quot.sound` with all their dependencies, 3,981 lines. `con-leche` and `con-ron` each accepted 126 declarations: 69 definitions, 37 theorems, 3 axioms and 17 inductive types. `nanoda` checked 166 with no type error, since it also counts the 19 constructors, 17 recursors and 4 constants of quotients. `lean4lean` refused the files of Lean 4.36.0 with an incompatible header. On `Tiny.lean`, `con-leche` and `con-ron` refused the axiom `N` as an axiom that is not standard.
 
-::: algorithm alg:lkern-check (Checking an export in the kernel of Chapter 9)
+::: algorithm alg:lkern-check (Checking an export in the kernel of Chapter 9) {lean="none: the algorithm needs the reader of export files, alg:lkern-export, which is not written in Lean"}
 Input: an environment read by @alg:lkern-export. Output: a trace of the check of each declaration, or the first declaration that is not accepted or not in the fragment.
 
 1. For each declaration $d$, in order, stop if $d$ has universe parameters or is not an axiom, a definition, a theorem or an opaque constant.

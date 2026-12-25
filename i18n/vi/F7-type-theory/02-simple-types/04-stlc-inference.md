@@ -1,7 +1,7 @@
 ---
 title: Suy luận kiểu
 source: content/F7-type-theory/02-simple-types/04-stlc-inference.md
-source_hash: "74e15516"
+source_hash: "6a05e682"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Phép thế giữ các phép suy dẫn: nếu $\Gamma \vdash M : A$, thì $s(\Ga
 3. Một **kiểu chính** của một hạng thức thuần đóng $M$ là một kiểu $A$ với $\vdash M : A$ sao cho mọi kiểu $B$ với $\vdash M : B$ là một trường hợp riêng của $A$.
 :::
 
+::: lean def:stlc-unifier
+:::
+
 Hàm đồng nhất $\lambda x.x$ có kiểu chính $\alpha \to \alpha$: mỗi kiểu của nó là $B \to B$ với một $B$ nào đó, tức là trường hợp riêng $\alpha := B$. Hai kiểu chính của một hạng thức là trường hợp riêng của nhau, nên chúng chỉ khác nhau ở tên các biến, và ta nói về kiểu chính.
 
 Ở phần 2 điều kiện nói rằng $s = s \circ \sigma$, nên $s$ trước hết làm điều $\sigma$ làm rồi làm thêm. Vậy $s(A)$ là một trường hợp riêng của $\sigma(A)$ cho mọi $A$: phép thế hợp nhất tổng quát nhất đưa ra ít lựa chọn nhất.
@@ -36,7 +39,7 @@ Với $S = \lambda x.\lambda y.\lambda z.x z(y z)$ các biến của $x$, $y$ v�
 $$ t_1 = t_3 \to t_4, \qquad t_2 = t_3 \to t_5, \qquad t_4 = t_5 \to t_6, $$
 và $\tau(S) = t_1 \to t_2 \to t_3 \to t_6$.
 
-::: proposition prop:stlc-equations (Các kiểu là các nghiệm của các phương trình)
+::: proposition prop:stlc-equations (Các kiểu là các nghiệm của các phương trình) {lean="none: các phương trình kiểu được định nghĩa trên các hạng thức có tên với các biến buộc khác nhau, và chứng minh cả hai phần đều dài"}
 Cho $M$ là một hạng thức thuần đóng có các biến ràng buộc đều khác nhau, và $\tau(M)$ và $E(M)$ như trên.
 
 1. Nếu $s$ là một phép thế hợp nhất của $E(M)$, thì $\vdash M : s(\tau(M))$.
@@ -64,6 +67,9 @@ Vậy các kiểu của $M$ là các giá trị $s(\tau(M))$ của các phép th
 6. Nếu không, nếu $A = A_1 \to A_2$ và $B = B_1 \to B_2$, đặt hai phương trình $A_1 = B_1$ và $A_2 = B_2$ vào đầu $E$.
 7. Nếu không, thất bại: phương trình đặt một kiểu cơ sở bằng một kiểu cơ sở khác hoặc bằng một mũi tên.
 8. Quay lại bước 2.
+:::
+
+::: lean alg:stlc-infer
 :::
 
 Bước 5 là bước giải cho một biến, và phép thử trong đó là phép kiểm tra xuất hiện. Phương trình $t_1 = t_1 \to t_2$ của hạng thức $\lambda x.x x$ thất bại ở đó: không cây nào bằng một cây có nó là một phần thực sự. Các bước 4 tới 7 là hàm `Unify`, hàm viết một dòng nhật ký ở mỗi bước: “drop” cho bước 4, “put” cho bước 5, “split” cho bước 6 và “fail”.
@@ -115,7 +121,7 @@ func Unify(eqs []Equation, log *[]string) (Subst, error) {
 
 ```
 
-::: proposition prop:stlc-unification (Phép hợp nhất của Robinson)
+::: proposition prop:stlc-unification (Phép hợp nhất của Robinson) {lean="none: chứng minh tính dừng và tính tổng quát nhất của phép hợp nhất cần một lập luận dài bằng độ đo trên các phương trình"}
 Các bước 3 tới 8 của @alg:stlc-infer dừng trên mọi danh sách hữu hạn $E$ các phương trình kiểu. Nếu chúng thất bại, $E$ không có phép thế hợp nhất nào. Nếu chúng dừng với $E$ rỗng, phép thế $\sigma$ là một phép thế hợp nhất tổng quát nhất của danh sách mà chúng bắt đầu.
 :::
 
@@ -129,7 +135,7 @@ Nếu bước 5 thất bại, thì $\alpha$ xuất hiện trong $C$ và $C \ne \
 Nếu các bước dừng với $E$ rỗng, bất biến nói rằng các phép thế hợp nhất của $E_0$ là các phép thế hợp nhất của $\bar{\sigma}$. Phép thế $\sigma$ là một phép như vậy: $\sigma(\sigma(\alpha)) = \sigma(\alpha)$, vì $\sigma(\alpha)$ không chứa biến nào thuộc miền của $\sigma$. Mọi phép thế hợp nhất $s$ thỏa mãn $s(\alpha) = s(\sigma(\alpha))$ với $\alpha$ thuộc miền của $\sigma$, và với mọi biến khác $\sigma(\alpha) = \alpha$. Vậy $s(\sigma(A)) = s(A)$ cho mọi kiểu $A$, và $\sigma$ là tổng quát nhất.
 :::
 
-::: theorem thm:stlc-principal (Kiểu chính)
+::: theorem thm:stlc-principal (Kiểu chính) {lean="none: chứng minh cần tính đúng đắn của phép hợp nhất và của các phương trình kiểu, mà Lean chưa có"}
 Một hạng thức thuần đóng $M$ là định kiểu được đúng khi @alg:stlc-infer thành công trên nó, và khi đó đầu ra là một kiểu chính của $M$.
 :::
 

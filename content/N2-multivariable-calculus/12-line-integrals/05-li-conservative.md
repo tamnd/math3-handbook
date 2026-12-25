@@ -10,6 +10,9 @@ This section asks which fields are gradients. Each gradient passes a test with p
 Let $U \subseteq \mathbb{R}^n$ be open and let $\mathbf{F} \colon U \to \mathbb{R}^n$ be continuous. The field $\mathbf{F}$ is a **conservative field** if there is a function $f \colon U \to \mathbb{R}$ of class $C^1$ with $\nabla f = \mathbf{F}$ on $U$. Such a function $f$ is a **potential function** of $\mathbf{F}$, or a potential for short. We also say that $\mathbf{F}$ is a gradient field.
 :::
 
+::: lean def:conservative-field
+:::
+
 If $f$ is a potential, so is $f + c$ for each constant $c$. On a path-connected open set there are no others. If $f$ and $g$ are potentials, then $\nabla(f - g) = \mathbf{0}$, and by @thm:gradient-theorem $f - g$ has the same value at the two ends of each piecewise smooth curve in $U$. The next lemma gives such a curve between each two points.
 
 ::: lemma lem:li-polygonal (Polygonal paths)
@@ -22,6 +25,9 @@ Let $\mathbf{p}, \mathbf{q} \in U$ and let $\boldsymbol{\gamma} \colon [0, 1] \t
 The point $\boldsymbol{\gamma}(s^*)$ lies in the open set $U$, so a ball $B = B(\boldsymbol{\gamma}(s^*), r)$ lies in $U$. Since $\boldsymbol{\gamma}$ is continuous, there is $\delta > 0$ with $\boldsymbol{\gamma}(s) \in B$ for all $s \in [0, 1]$ with $|s - s^*| < \delta$. By the definition of the supremum there is $s_1 \in S$ with $s_1 > s^* - \delta$, so $\boldsymbol{\gamma}(s_1) \in B$. Now let $s \in [0, 1]$ with $|s - s^*| < \delta$. Go along a polygonal path from $\mathbf{p}$ to $\boldsymbol{\gamma}(s_1)$, and then along the segment from $\boldsymbol{\gamma}(s_1)$ to $\boldsymbol{\gamma}(s)$. The segment lies in the ball $B$, since a ball is convex, and so in $U$. So $s \in S$.
 
 If $s^* < 1$, this gives points of $S$ larger than $s^*$, which is not possible. So $s^* = 1$, and the argument with $s = 1$ shows $1 \in S$. So $\mathbf{q} = \boldsymbol{\gamma}(1)$ is joined to $\mathbf{p}$ by a polygonal path in $U$.
+:::
+
+::: lean lem:li-polygonal
 :::
 
 A field $\mathbf{F}$ on $U$ has path-independent line integrals if $\int_{\boldsymbol{\gamma}_1} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}_2} \mathbf{F} \cdot d\mathbf{r}$ for each two piecewise smooth curves $\boldsymbol{\gamma}_1$ and $\boldsymbol{\gamma}_2$ in $U$ with the same start and the same end.
@@ -73,12 +79,18 @@ $$ \frac{\partial F_i}{\partial x_j} = \frac{\partial F_j}{\partial x_i} \quad \
 In the plane, with $\mathbf{F} = (P, Q)$, the condition is $\partial P / \partial y = \partial Q / \partial x$.
 :::
 
+::: lean def:closed-field
+:::
+
 ::: proposition prop:li-conservative-closed (Conservative fields are closed)
 A conservative field of class $C^1$ is closed.
 :::
 
 ::: proof
 This is the computation before @def:closed-field.
+:::
+
+::: lean prop:li-conservative-closed
 :::
 
 The name "closed" comes from the language of differential forms, which N3 introduces, and has nothing to do with closed sets. In $\mathbb{R}^3$, with $\mathbf{F} = (P, Q, R)$, there are three conditions: $\partial P / \partial y = \partial Q / \partial x$, $\partial P / \partial z = \partial R / \partial x$ and $\partial Q / \partial z = \partial R / \partial y$.
@@ -97,6 +109,9 @@ The converse of @prop:li-conservative-closed holds on sets without holes. The si
 A set $U \subseteq \mathbb{R}^n$ is **star-shaped** with respect to a point $\mathbf{c} \in U$ if the segment from $\mathbf{c}$ to $\mathbf{x}$ lies in $U$ for each $\mathbf{x} \in U$.
 :::
 
+::: lean def:star-shaped
+:::
+
 A [[convex-set|convex set]] is star-shaped with respect to each of its points. So balls, boxes and $\mathbb{R}^n$ are star-shaped. The plane without a half line, such as $\mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$, is star-shaped with respect to $(1, 0)$ but not convex. A ring is not star-shaped (@fig:li-star-shaped).
 
 ::: figure fig:li-star-shaped {fig=n2-star-shaped width=0.85}
@@ -105,7 +120,7 @@ A [[convex-set|convex set]] is star-shaped with respect to each of its points. S
 
 The proof of the converse differentiates an integral along the segments from $\mathbf{c}$ with respect to the end point, a variable that is not the variable of integration.
 
-::: lemma lem:li-differentiate-under (Differentiation under the integral)
+::: lemma lem:li-differentiate-under (Differentiation under the integral) {lean="none: the proof needs a bound of the partial derivative near each point from its continuity, and it is long"}
 Let $V \subseteq \mathbb{R}^n$ be open and let $\varphi \colon [0, 1] \times V \to \mathbb{R}$ be continuous. Suppose that the partial derivative $\partial \varphi / \partial x_i$ with respect to the $i$-th coordinate of $\mathbf{x} \in V$ exists and is continuous on $[0, 1] \times V$. Then $h(\mathbf{x}) = \int_0^1 \varphi(t, \mathbf{x}) \, dt$ has the partial derivative
 $$ \frac{\partial h}{\partial x_i}(\mathbf{x}) = \int_0^1 \frac{\partial \varphi}{\partial x_i}(t, \mathbf{x}) \, dt , $$ {#eq:li-differentiate-under}
 and this is a continuous function of $\mathbf{x}$ on $V$.
@@ -121,7 +136,7 @@ $$ \Big| \frac{h(\mathbf{x} + s\mathbf{e}_i) - h(\mathbf{x})}{s} - \int_0^1 \psi
 This proves @eq:li-differentiate-under. For the continuity, $\big| \int_0^1 \psi(t, \mathbf{y}) \, dt - \int_0^1 \psi(t, \mathbf{x}) \, dt \big| \le \varepsilon$ for $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$, by the same choice of $\delta$.
 :::
 
-::: theorem thm:poincare-lemma (Closed fields on star-shaped sets)
+::: theorem thm:poincare-lemma (Closed fields on star-shaped sets) {lean="none: the proof needs differentiation under the integral, which this library has not stated yet"}
 Let $U \subseteq \mathbb{R}^n$ be open and star-shaped with respect to $\mathbf{c}$, and let $\mathbf{F} \colon U \to \mathbb{R}^n$ be a closed field. Then $\mathbf{F}$ is conservative, and
 $$ f(\mathbf{x}) = \int_0^1 \mathbf{F}\big( \mathbf{c} + t(\mathbf{x} - \mathbf{c}) \big) \cdot (\mathbf{x} - \mathbf{c}) \, dt $$ {#eq:li-poincare}
 is a potential. It is the line integral of $\mathbf{F}$ along the segment from $\mathbf{c}$ to $\mathbf{x}$.

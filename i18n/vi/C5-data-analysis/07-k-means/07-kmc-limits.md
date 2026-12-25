@@ -1,7 +1,7 @@
 ---
 title: "Những gì phân cụm không làm được"
 source: content/C5-data-analysis/07-k-means/07-kmc-limits.md
-source_hash: "0ff733cf"
+source_hash: "5136dd11"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $S$ là một tập gồm $n \ge 2$ điểm. Một hàm khoảng cách trên
 
 ::: theorem thm:kmc-kleinberg (Kleinberg)
 Với $n \ge 2$, không có hàm phân cụm nào trên một tập $n$ điểm vừa bất biến theo thang đo, vừa phong phú, vừa nhất quán.
+:::
+
+::: lean thm:kmc-kleinberg
 :::
 
 Ta phát biểu định lý mà không chứng minh, và @exr:kmc-kleinberg đi theo chứng minh. Kleinberg dùng liên kết đơn với ba quy tắc dừng gộp để chỉ ra rằng mỗi hai trong ba tính chất có thể cùng đúng. Dừng ở $k$ cụm cho bất biến theo thang đo và tính nhất quán, nhưng không cho tính phong phú, vì số cụm cố định. Chỉ gộp các cặp gần hơn một $r$ cố định cho tính phong phú và tính nhất quán, nhưng không cho bất biến theo thang đo. Chỉ gộp các cặp gần hơn $\alpha$ lần khoảng cách lớn nhất cho bất biến theo thang đo và tính phong phú, nhưng không cho tính nhất quán.

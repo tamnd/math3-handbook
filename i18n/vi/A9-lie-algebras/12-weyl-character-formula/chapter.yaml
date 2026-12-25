@@ -1,0 +1,9 @@
+title: "Công thức đặc trưng Weyl"
+budget: 38
+concepts: [formal-character, weyl-vector, weyl-denominator, infinitesimal-character, harish-chandra-theorem, freudenthal-formula, weyl-character-formula, weyl-dimension-formula]
+figures: [a9-wchf-opening, a9-wchf-sl2-character, a9-wchf-rho, a9-wchf-alternating-sum, a9-wchf-freudenthal-steps, a9-wchf-64, a9-wchf-g2-27, a9-wchf-kostant, a9-wchf-dimensions, a9-wchf-tensor-sl3, a9-wchf-torus]
+sources: [weyl1925, harishchandra1951, freudenthal1954, kostant1959, kac1990, carter2005, humphreys1972, etingof2024, etingof2022, mathlib2026]
+source: content/A9-lie-algebras/12-weyl-character-formula/chapter.yaml
+source_hash: "4d907863"
+translator: agent
+reviewed_by: ""

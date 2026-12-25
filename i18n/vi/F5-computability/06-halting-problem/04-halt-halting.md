@@ -1,7 +1,7 @@
 ---
 title: Bài toán dừng
 source: content/F5-computability/06-halting-problem/04-halt-halting.md
-source_hash: "6a9c1ff7"
+source_hash: "6ad7845f"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Chương trình phổ dụng chạy $P_e$ trên $x$ và chờ. Nếu lần chạ
 ::: definition def:halt-halting-set (Tập dừng)
 **Tập dừng** là $K = \{ e \in \mathbb{N} : \varphi_e(e) \downarrow \}$, tập các chương trình dừng trên chính số của chúng. Tập dừng cho các cặp là
 $$ K_0 = \{ \pi(e, x) : \varphi_e(x) \downarrow \}. $$
+:::
+
+::: lean def:halt-halting-set
 :::
 
 $K_0$ là bài toán dừng như đã phát biểu ở trên, được mã hóa thành một tập số. $K$ là đường chéo của nó, nơi đầu vào là số của chính chương trình. Từ các ví dụ của @sec:halt-indices, $2 \in K$ và $56 \in K$, còn $22 \notin K$ và $3566 \notin K$.
@@ -27,6 +30,9 @@ Giả sử $K$ quyết định được, tức là hàm đặc trưng $\chi_K$ c
 $D$ là một chương trình, nên $D = P_d$ với một $d$ nào đó, và $P_d$ dừng trên $e$ đúng khi $e \notin K$. Lấy $e = d$: $P_d$ dừng trên $d$ đúng khi $d \notin K$, tức là khi $P_d$ không dừng trên $d$. Đây là một mâu thuẫn, nên $K$ không quyết định được.
 :::
 
+::: lean thm:halt-halting
+:::
+
 @fig:halt-diagonal vẽ $D$ và lần chạy của nó trên chính số của nó. Chứng minh này là lập luận đường chéo của @thm:rgm-uncomputable-exists, chạy trên bảng của @fig:halt-opening. $D$ biến đường chéo của bảng thành hàng của riêng nó, với mọi ô bị đổi, nên hàng của nó không có trong bảng. Điều mới là $D$ sẽ là một chương trình, nếu $K$ quyết định được. Vậy mâu thuẫn rơi vào bộ quyết định chứ không rơi vào $D$.
 
 ::: figure fig:halt-diagonal {fig=f5-halt-diagonal width=1.0}
@@ -39,6 +45,9 @@ $K_0$ không quyết định được. Vậy không có chương trình nào quy
 
 ::: proof
 $e \in K$ đúng khi $\pi(e, e) \in K_0$. Nếu $\chi_{K_0}$ tính được thì $\chi_K(e) = \chi_{K_0}(\pi(e, e))$ cũng tính được, theo @thm:rgm-pairing-computable và phép hợp. Điều này mâu thuẫn với @thm:halt-halting.
+:::
+
+::: lean prop:halt-pairs
 :::
 
 Đây là phép quy dẫn đầu tiên của tập sách: một ánh xạ tính được biến một câu hỏi về $K$ thành một câu hỏi về $K_0$. Chương 7 biến điều này thành lý thuyết về các phép quy dẫn.

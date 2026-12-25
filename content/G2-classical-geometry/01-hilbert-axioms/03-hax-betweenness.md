@@ -13,10 +13,16 @@ The **axioms of order** are these four statements.
 - B4: the axiom of Pasch, @def:hax-pasch below.
 :::
 
+::: lean def:hax-betweenness
+:::
+
 B2 says that a line goes on past each of its points, which is Euclid's second postulate. B3 rules out a line that closes up like a circle, on which each of three points is between the other two in some sense.
 
 ::: definition def:hax-segment (Segments and rays)
 Let $A \ne B$. The [segment]{.idx} $AB$ is the set that holds $A$, $B$ and all points between $A$ and $B$. The [ray]{.idx} from $A$ through $B$ is the set of the points $P$ of the line $AB$ such that $A$ is not between $P$ and $B$. The point $A$ is its vertex.
+:::
+
+::: lean def:hax-segment
 :::
 
 So the ray from $A$ through $B$ holds $A$, the points of the segment $AB$, and the points $P$ such that $B$ is between $A$ and $P$. Let $A$, $B$, $C$ be three points that are not collinear. The triangle $ABC$ is the union of the segments $AB$, $BC$ and $CA$, its sides; $A$, $B$ and $C$ are its corners.
@@ -25,13 +31,16 @@ So the ray from $A$ through $B$ holds $A$, the points of the segment $AB$, and t
 **Pasch's axiom** is the statement B4: let $ABC$ be a triangle and $\ell$ a line that passes through none of $A$, $B$, $C$. If $\ell$ meets the segment $AB$, then $\ell$ also meets the segment $AC$ or the segment $BC$.
 :::
 
+::: lean def:hax-pasch
+:::
+
 @fig:hax-pasch shows the axiom. A line that enters a triangle through one side must leave it through another. Moritz Pasch stated this axiom in 1882 [@pasch1882]. Euclid uses it many times without a word.
 
 ::: figure fig:hax-pasch {fig=g2-hax-pasch width=0.55}
 Pasch's axiom. The line $\ell$ meets the side $AB$ at $D$ and passes through no corner, so it meets one of the other two sides; here it meets $AC$ at $E$.
 :::
 
-::: lemma lem:hax-pasch-two-sides (A line meets zero or two sides)
+::: lemma lem:hax-pasch-two-sides (A line meets zero or two sides) {lean="none: the proof is long and is left to a later pass"}
 Let $ABC$ be a triangle and $\ell$ a line that passes through none of its corners. Then $\ell$ meets either none of the three sides or exactly two of them.
 :::
 
@@ -45,7 +54,7 @@ The points $A$, $D$, $F$ are not collinear, since the lines $AB$ and $AC$ meet o
 
 Let $\ell$ be a line. Two points $A$ and $B$ not on $\ell$ are on the same side of $\ell$ when $A = B$ or the segment $AB$ does not meet $\ell$.
 
-::: theorem thm:hax-plane-separation (Plane separation)
+::: theorem thm:hax-plane-separation (Plane separation) {lean="none: the proof is long and is left to a later pass"}
 Let $\ell$ be a line. "On the same side of $\ell$" is an equivalence relation on the points not on $\ell$, and it has exactly two classes.
 :::
 
@@ -63,11 +72,14 @@ At least two classes. By I3 some point $A$ is not on $\ell$. Let $D$ be a point 
 At most two classes. Let $A \not\sim B$ and $B \not\sim C$; we show $A \sim C$. If $A$, $B$, $C$ are not collinear, $\ell$ meets the sides $AB$ and $BC$ of the triangle $ABC$, so by @lem:hax-pasch-two-sides it does not meet $AC$. The case of three collinear points is @exr:hax-separation-collinear. So a point not on $\ell$ is in the class of $A$ or in the class of $E$, which are the only classes.
 :::
 
+::: lean def:hax-side
+:::
+
 ## Angles and the crossbar theorem
 
 An [angle]{.idx} is the union of two rays with a common vertex that do not lie on one line. For three points $A$, $B$, $C$ that are not collinear, $\angle BAC$ is the union of the ray from $A$ through $B$ and the ray from $A$ through $C$. A point $D$ is in the interior of $\angle BAC$ when two conditions hold, as in @fig:hax-crossbar. The point $D$ is on the same side of the line $AB$ as $C$, and on the same side of the line $AC$ as $B$.
 
-::: theorem thm:hax-crossbar (Crossbar theorem)
+::: theorem thm:hax-crossbar (Crossbar theorem) {lean="none: the proof needs plane separation, which this library has not stated yet"}
 If $D$ is in the interior of $\angle BAC$, then the ray from $A$ through $D$ meets the segment $BC$ at a point between $B$ and $C$.
 :::
 

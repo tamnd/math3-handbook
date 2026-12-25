@@ -12,8 +12,14 @@ Let $m$ be a monic polynomial of least degree among the nonzero polynomials that
 If $p = qm$, then $p(T) = q(T) m(T) = 0$. Conversely, let $p(T) = 0$ and divide: $p = qm + r$ with $\deg r < \deg m$. Then $r(T) = p(T) - q(T) m(T) = 0$, so $r$ kills $T$. By the choice of $m$, $r = 0$. If $m'$ is a second monic polynomial of the same degree that kills $T$, then $m \mid m'$, and two monic polynomials of the same degree with $m \mid m'$ are equal.
 :::
 
+::: lean lem:minp-killing
+:::
+
 ::: definition def:minp-minimal-polynomial (Minimal polynomial)
 The **minimal polynomial** $m_T$ of $T$ is the monic polynomial of least degree with $m_T(T) = 0$. The minimal polynomial $m_A$ of a square matrix $A$ is defined in the same way.
+:::
+
+::: lean def:minp-minimal-polynomial
 :::
 
 Similar matrices have the same minimal polynomial, because $p(S^{-1} A S) = S^{-1} p(A) S$. So $m_T$ is the minimal polynomial of the matrix of $T$ in any basis. The degree of $m_T$ is at least $1$, since $V \neq \{0\}$ and so $I \neq 0$.
@@ -46,6 +52,9 @@ The theorem gives the eigenvalues without a determinant. The characteristic poly
 An operator $N$ is a **nilpotent operator** when $N^k = 0$ for some $k \geq 1$.
 :::
 
+::: lean def:minp-nilpotent
+:::
+
 If $N^k = 0$, then $m_N$ divides $x^k$, so $m_N = x^j$ for some $j \leq k$. By part 2 of @thm:minp-minimal-polynomial, the only eigenvalue of $N$ is $0$. The next section shows that $j \leq n$, so $N^n = 0$ for each nilpotent $N$ on a space of dimension $n$. The shift and the derivative of @ex:minp-nilpotent-shift are nilpotent with $j = n$.
 
 The possible minimal polynomials of $D = \operatorname{diag}(2, 2, 3)$ and of $A$ above are the monic divisors of $(x - 2)^2 (x - 3)$ that have both roots $2$ and $3$ (@fig:minp-divisor-lattice). Section 5.4 explains why $m_T$ is always among the divisors of $\chi_T$.
@@ -66,7 +75,7 @@ with $m_{T,v}(T) v = 0$. The argument of @lem:minp-killing, with $v$ in place of
 The Krylov sequence of $v = (1, 1, 0)$ for $A = \begin{bmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{bmatrix}$. The vectors $v$, $Av = (3, 2, 0)$ and $A^2 v = (8, 4, 0)$ lie in the plane $z = 0$, and $A^2 v = 4Av - 4v$. So $m_{A,v} = (x - 2)^2$.
 :::
 
-::: proposition prop:minp-lcm (The minimal polynomial from vectors)
+::: proposition prop:minp-lcm (The minimal polynomial from vectors) {lean="none: Mathlib has the minimal polynomial and the least common multiple, but not the minimal polynomial as the least common multiple of the local minimal polynomials of a basis"}
 If $v_1, \dots, v_n$ is a basis of $V$, then $m_T$ is the least common multiple of $m_{T,v_1}, \dots, m_{T,v_n}$: the monic polynomial of least degree that each of them divides.
 :::
 

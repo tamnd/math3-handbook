@@ -12,6 +12,9 @@ Let $\Sigma$ be a finite alphabet.
 3. The **Post correspondence problem** asks, for an instance, whether it has a match. The *modified problem* asks whether it has a match with $i_1 = 1$.
 :::
 
+::: lean def:rice-pcp
+:::
+
 @fig:rice-pcp shows an instance with four dominoes and its match $1, 2, 3, 1, 4$. Without the fourth domino there is no match. Let a match use domino $i$ $n_i$ times. Counting the letters $b$ on top and below gives $n_2 = n_1$, counting $c$ gives $n_3 = n_2$, and counting $a$ gives $n_1 + n_3 = n_1 + n_2 + n_3$. So $n_2 = 0$, then $n_1 = n_3 = 0$, and the match is empty, which a match is not.
 
 ::: figure fig:rice-pcp {fig=f5-rice-pcp width=1.0}
@@ -36,6 +39,9 @@ Let every domino have words over $\{ a \}$, $\frac{a^{p_i}}{a^{q_i}}$. The insta
 
 ::: proof
 A domino with $p_i = q_i$ is a match by itself. If $p_i > q_i$ and $p_j < q_j$, take domino $i$ $q_j - p_j$ times and domino $j$ $p_i - q_i$ times, in any order. The top is longer than the bottom by $(q_j - p_j)(p_i - q_i) + (p_i - q_i)(p_j - q_j) = 0$ letters, and two words over one letter of the same length are equal. If neither holds, then $p_i > q_i$ for all $i$ or $p_i < q_i$ for all $i$, so the top of every sequence is longer than its bottom, or shorter.
+:::
+
+::: lean prop:rice-pcp-unary
 :::
 
 ## The instance of a machine
@@ -69,7 +75,7 @@ for _, a := range g {
 inst = append(inst, Domino{s(h, '#', '#'), "#"})
 ```
 
-::: lemma lem:rice-pcp-run (Matches spell runs)
+::: lemma lem:rice-pcp-run (Matches spell runs) {lean="none: the proof needs the coding of machine runs by dominoes, and it is long"}
 $D_{M, w}$ has a match that starts with its first domino exactly when the run of $M$ on $w$ enters $h$.
 :::
 
@@ -96,7 +102,7 @@ To leave the modified problem, add a letter $\star$ between the letters. For a w
 
 Since no word is empty, the first new domino is the only one whose two words start with the same letter, so every match starts with it. The last is the only one whose two words end with the same letter. A match of the old instance from domino $1$ gives a match of the new one, which starts with the first new domino and ends with the last. Conversely, cut a match of the new instance after its first $\$$ and delete the letters $\star$ and $\$$. What is left is a match of the old instance that starts with domino $1$. The Go function `ToPCP` builds the new instance. The words of $D_{M, w}$ are nonempty. For $\mathrm{BB}_2$ the new instance has $20$ dominoes, and `Search` finds a match of $36$ dominoes and $102$ letters after $14\,133$ states.
 
-::: theorem thm:rice-pcp (Post)
+::: theorem thm:rice-pcp (Post) {lean="none: the proof needs the coding of machine runs by dominoes, which this library has not stated yet"}
 $K \le_m \mathrm{PCP}$, where $\mathrm{PCP}$ is the set of codes of instances that have a match. So the Post correspondence problem is not decidable, and neither is the modified problem.
 :::
 

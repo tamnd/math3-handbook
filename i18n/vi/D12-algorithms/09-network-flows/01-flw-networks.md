@@ -1,7 +1,7 @@
 ---
 title: "Mạng luồng"
 source: content/D12-algorithms/09-network-flows/01-flw-networks.md
-source_hash: "ad47194a"
+source_hash: "fefe0aae"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một mạng có các địa điểm và các đường nối giữa chúng, và
 
 ::: definition def:flw-network (Mạng luồng)
 Một **mạng luồng** $N = (V, E, c, s, t)$ là một đồ thị có hướng $(V, E)$ (@def:gra-digraph) cùng với một khả năng thông qua $c(u, v) \ge 0$ cho mỗi cung $(u, v) \in E$ và hai đỉnh khác nhau, đỉnh phát $s$ và đỉnh thu $t$. Ta đặt $c(u, v) = 0$ cho mỗi cặp $(u, v)$ không phải là một cung.
+:::
+
+::: lean def:flw-network
 :::
 
 Ta viết $n = |V|$ và $m = |E|$, như trong Chương 6. Cả hai cung $(u, v)$ và $(v, u)$ có thể cùng có mặt, mỗi cung với khả năng thông qua riêng. Các khả năng thông qua là số thực, và từ @sec:flw-mfmc trở đi chúng thường là số nguyên. Với hai tập $A, B \subseteq V$ và một hàm $g$ trên các cặp đỉnh, ta viết
@@ -23,6 +26,9 @@ Một **luồng** trong $N$ là một hàm $f$ trên các cặp đỉnh có hai 
 2. Bảo toàn: $f(V, v) = f(v, V)$ với mỗi đỉnh $v \ne s, t$.
 
 **Giá trị của luồng** là $|f| = f(s, V) - f(V, s)$, luồng đi ra khỏi $s$ trừ luồng đi vào $s$.
+:::
+
+::: lean def:flw-flow
 :::
 
 Điều kiện khả năng thông qua cho $f(u, v) = 0$ khi $(u, v)$ không phải là một cung, nên một luồng là một số trên mỗi cung. Điều kiện bảo toàn nói rằng mỗi đỉnh khác $s$ và $t$ chuyển tiếp tất cả những gì nó nhận được. Luồng không, với $f(u, v) = 0$ cho mọi cặp, là một luồng có giá trị 0. Giá trị đếm những gì $s$ gửi đi, sau khi trừ những gì quay trở lại $s$. Phần lớn các mạng của chương này không có cung nào đi vào $s$, và khi đó $|f| = f(s, V)$.

@@ -8,13 +8,13 @@ A surface can be cut into triangles, and a manifold of dimension $n$ into simpli
 
 A simplex of dimension $k$ in $\mathbb{R}^N$ is the convex hull of $k + 1$ points in general position: a segment, a triangle, a tetrahedron, and so on. A simplicial complex $K$ is a family of simplices in $\mathbb{R}^N$ that contains the faces of its members and in which two members meet in a common face or not at all. Also, each point has a neighbourhood that meets finitely many members. Its union $\lvert K \rvert$ is a closed subset of $\mathbb{R}^N$.
 
-::: definition def:pou-triangulation (Triangulation of a manifold)
+::: definition def:pou-triangulation (Triangulation of a manifold) {lean="none: this library has no triangulations of manifolds yet"}
 Let $M$ be a smooth $n$-manifold. A **triangulation of a manifold** $M$ is a simplicial complex $K$ with a homeomorphism $t \colon \lvert K \rvert \to M$. It is smooth when the restriction of $t$ to each closed simplex $\sigma$ of $K$ extends to a smooth map on a neighbourhood of $\sigma$ in its plane. This map must have an injective differential at each point of $\sigma$.
 :::
 
 The torus of revolution has a smooth triangulation with $9$ vertices: divide the square $[0, 2\pi]^2$ of the angles into a $3 \times 3$ grid of squares and cut each square along a diagonal. Then map the $18$ triangles to the torus. The grid needs $3$ squares in each direction. With $2$, two different triangles would have the same three vertices, which a simplicial complex does not allow.
 
-::: theorem thm:pou-triangulation (Smooth manifolds have triangulations)
+::: theorem thm:pou-triangulation (Smooth manifolds have triangulations) {lean="none: Mathlib has no triangulations of manifolds"}
 Each smooth manifold has a smooth triangulation. Two smooth triangulations of one manifold have subdivisions that are isomorphic as simplicial complexes.
 :::
 

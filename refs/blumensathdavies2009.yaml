@@ -1,0 +1,12 @@
+key: blumensathdavies2009
+type: article
+authors: [Thomas Blumensath, Mike E. Davies]
+title: "Iterative hard thresholding for compressed sensing"
+journal: "Applied and Computational Harmonic Analysis"
+volume: 27
+number: 3
+year: 2009
+pages: 265-274
+doi: 10.1016/j.acha.2009.04.002
+open: false
+note: "Bounds the error of iterative hard thresholding by the restricted isometry constant of order 3k."

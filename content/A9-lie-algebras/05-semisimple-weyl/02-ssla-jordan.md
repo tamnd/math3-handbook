@@ -6,7 +6,7 @@ A semisimple Lie algebra $L$ comes with one module that needs no choice, the adj
 
 ## The parts of a derivation
 
-::: lemma lem:ssla-derivation-parts (The parts of a derivation)
+::: lemma lem:ssla-derivation-parts (The parts of a derivation) {lean="none: needs the Jordan decomposition of a derivation as derivations; Mathlib does not state it"}
 Let $L$ be a Lie algebra of finite dimension over $\mathbb{C}$, and let $D$ be a derivation of $L$. Let $D = D_s + D_n$ be its Jordan-Chevalley decomposition as an operator on $L$. Then $D_s$ and $D_n$ are derivations of $L$.
 :::
 
@@ -24,7 +24,7 @@ Both sides are bilinear in $x$ and $y$, and the spaces $L_a$ span $L$. So $D_s$ 
 
 ## The decomposition in $L$
 
-::: theorem thm:ssla-abstract-jordan (Abstract Jordan decomposition)
+::: theorem thm:ssla-abstract-jordan (Abstract Jordan decomposition) {lean="none: Mathlib has no abstract Jordan decomposition in a semisimple Lie algebra"}
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$, and let $x \in L$. There are unique elements $x_s$ and $x_n$ in $L$ with
 
 1. $x = x_s + x_n$;
@@ -44,12 +44,15 @@ For uniqueness, let $x = s + n$ have the three properties. Then $\operatorname{a
 Last, let $[x, y] = 0$. Then $Dy = 0$, so $y \in L_0$, and $D_s$ is $0$ on $L_0$. So $[x_s, y] = D_sy = 0$ and $[x_n, y] = Dy - D_sy = 0$.
 :::
 
-::: definition def:ssla-abstract-jordan (Abstract Jordan decomposition)
+::: definition def:ssla-abstract-jordan (Abstract Jordan decomposition) {lean="none: Mathlib has no abstract Jordan decomposition in a semisimple Lie algebra"}
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$ and $x \in L$. The equation $x = x_s + x_n$ of @thm:ssla-abstract-jordan is the **abstract Jordan decomposition** of $x$. We call $x_s$ the semisimple part and $x_n$ the nilpotent part of $x$.
 :::
 
 ::: definition def:ssla-semisimple-element (Semisimple element)
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$. An element $x \in L$ is a **semisimple element of a Lie algebra** when $\operatorname{ad} x$ is diagonalizable.
+:::
+
+::: lean def:ssla-semisimple-element
 :::
 
 So $x$ is semisimple exactly when $x_n = 0$. It is [[ad-nilpotent-element|ad-nilpotent]] (@def:nsol-ad-nilpotent) exactly when $x_s = 0$. Only $x = 0$ is both: an operator that is diagonalizable and nilpotent is $0$, and $\operatorname{ad}$ is injective.

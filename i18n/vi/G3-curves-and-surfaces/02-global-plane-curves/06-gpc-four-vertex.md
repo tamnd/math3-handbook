@@ -49,15 +49,15 @@ Một đường cong phẳng đóng chính quy thuộc lớp $C^2$ có $\kappa_s
 Cho $\boldsymbol{\beta}$ là một đường oval có độ dài $L$, theo độ dài cung.
 
 1. Với mọi $s$, hàm độ cao @eq:gpc-height có $h_s(u) > 0$ với mọi $u$ không sai khác $s$ một bội của $L$. Vậy $\boldsymbol{\beta}$ là đơn và lồi.
-2. Cho $p < q < p + L$, và cho $\mathbf{w} \ne \mathbf{0}$ trực giao với $\boldsymbol{\beta}(q) - \boldsymbol{\beta}(p)$. Khi đó hàm $g(s) = (\boldsymbol{\beta}(s) - \boldsymbol{\beta}(p)) \cdot \mathbf{w}$ có một dấu chặt trên $(p, q)$ và dấu chặt ngược lại trên $(q, p + L)$.
+2. Cho $p < q < p + L$, và cho $\mathbf{w} \ne \mathbf{0}$ trực giao với $\boldsymbol{\beta}(q) - \boldsymbol{\beta}(p)$. Khi đó hàm $g(s) = (\boldsymbol{\beta}(s) - \boldsymbol{\beta}(p)) \cdot \mathbf{w}$ có một dấu ngặt trên $(p, q)$ và dấu ngặt ngược lại trên $(q, p + L)$.
 :::
 
 ::: proof
-1. Cho $\theta$ là một hàm góc. Nó tăng chặt, vì $\theta' = \kappa_s > 0$, và $\theta(s + L) = \theta(s) + 2\pi$. Vì $J\mathbf{T}(s) = \mathbf{e}(\theta(s) + \pi/2)$,
+1. Cho $\theta$ là một hàm góc. Nó tăng ngặt, vì $\theta' = \kappa_s > 0$, và $\theta(s + L) = \theta(s) + 2\pi$. Vì $J\mathbf{T}(s) = \mathbf{e}(\theta(s) + \pi/2)$,
 $$ h_s'(u) = \mathbf{T}(u) \cdot J\mathbf{T}(s) = \sin\big( \theta(u) - \theta(s) \big) . $$
 Cho $u^*$ là tham số trong $(s, s + L)$ với $\theta(u^*) = \theta(s) + \pi$. Khi đó $h_s' > 0$ trên $(s, u^*)$ và $h_s' < 0$ trên $(u^*, s + L)$. Vậy $h_s$ tăng từ $h_s(s) = 0$ rồi giảm về $h_s(s + L) = 0$, và $h_s > 0$ trên $(s, s + L)$. Đặc biệt ở đó $\boldsymbol{\beta}(u) \ne \boldsymbol{\beta}(s)$, nên đường cong là đơn, và nó lồi theo @def:gpc-convex-curve.
 
-2. Trước hết, không có ba điểm nào của đường cong thẳng hàng. Giả sử $\boldsymbol{\beta}(s_1), \boldsymbol{\beta}(s_2), \boldsymbol{\beta}(s_3)$ thẳng hàng, với $\boldsymbol{\beta}(s_2) = \lambda\boldsymbol{\beta}(s_1) + (1 - \lambda)\boldsymbol{\beta}(s_3)$ cho một $0 < \lambda < 1$ nào đó. Hàm $\mathbf{x} \mapsto (\mathbf{x} - \boldsymbol{\beta}(s_2)) \cdot J\mathbf{T}(s_2)$ là affine, nên $0 = h_{s_2}(s_2) = \lambda h_{s_2}(s_1) + (1 - \lambda) h_{s_2}(s_3) > 0$ theo phần 1, mâu thuẫn. Vậy $g$ không có không điểm nào trong $[p, p + L)$ ngoài $p$ và $q$, và nó có một dấu chặt trên mỗi cung mở trong hai cung. Giả sử hai dấu như nhau, chẳng hạn $g \ge 0$ ở mọi nơi. Khi đó $g$ đạt cực tiểu tại $p$, nên $g'(p) = \mathbf{T}(p) \cdot \mathbf{w} = 0$, và $\mathbf{T}(p)$ song song với dây cung. Khi đó $\boldsymbol{\beta}(q)$ nằm trên tiếp tuyến tại $\boldsymbol{\beta}(p)$, mâu thuẫn với $h_p(q) > 0$.
+2. Trước hết, không có ba điểm nào của đường cong thẳng hàng. Giả sử $\boldsymbol{\beta}(s_1), \boldsymbol{\beta}(s_2), \boldsymbol{\beta}(s_3)$ thẳng hàng, với $\boldsymbol{\beta}(s_2) = \lambda\boldsymbol{\beta}(s_1) + (1 - \lambda)\boldsymbol{\beta}(s_3)$ cho một $0 < \lambda < 1$ nào đó. Hàm $\mathbf{x} \mapsto (\mathbf{x} - \boldsymbol{\beta}(s_2)) \cdot J\mathbf{T}(s_2)$ là afin, nên $0 = h_{s_2}(s_2) = \lambda h_{s_2}(s_1) + (1 - \lambda) h_{s_2}(s_3) > 0$ theo phần 1, mâu thuẫn. Vậy $g$ không có không điểm nào trong $[p, p + L)$ ngoài $p$ và $q$, và nó khác không và không đổi dấu trên mỗi cung mở trong hai cung. Giả sử hai dấu như nhau, chẳng hạn $g \ge 0$ ở mọi nơi. Khi đó $g$ đạt cực tiểu tại $p$, nên $g'(p) = \mathbf{T}(p) \cdot \mathbf{w} = 0$, và $\mathbf{T}(p)$ song song với dây cung. Khi đó $\boldsymbol{\beta}(q)$ nằm trên tiếp tuyến tại $\boldsymbol{\beta}(p)$, mâu thuẫn với $h_p(q) > 0$.
 :::
 
 ## Định lý
@@ -71,7 +71,7 @@ Một đường oval thuộc lớp $C^3$ có ít nhất bốn đỉnh.
 ::: proof
 Cho $\boldsymbol{\beta}$ là đường oval, theo độ dài cung với chu kỳ $L$. Nếu nó có vô hạn đỉnh trong $[0, L)$ thì không có gì phải chứng minh. Nếu không, $\kappa_s'$ có hữu hạn không điểm trong một chu kỳ, và giữa hai không điểm kề nhau nó có dấu không đổi. Đi một vòng quanh đường cong, dấu đổi một số chẵn lần. Nếu nó không bao giờ đổi thì $\kappa_s' \ge 0$ ở mọi nơi hoặc $\kappa_s' \le 0$ ở mọi nơi. Vì $\int_0^L \kappa_s' = 0$ theo @lem:gpc-moment, khi đó $\kappa_s' = 0$ ở mọi nơi, và mọi điểm đều là đỉnh.
 
-Giả sử dấu đổi đúng hai lần, tại các tham số $p < q < p + L$. Khi đó $\kappa_s'$ có một dấu trên $(p, q)$ và dấu kia trên $(q, p + L)$, và nó không bằng $0$ trên toàn bộ $(p, q)$. Lấy $\mathbf{w}$ và $g$ như trong phần 2 của @prop:gpc-oval. Khi đó $g$ có một dấu chặt trên $(p, q)$ và dấu ngược lại trên $(q, p + L)$. Vậy tích $\kappa_s'\,g$ có cùng một dấu, $\ge 0$ hoặc $\le 0$, trên cả chu kỳ. Theo @lem:gpc-moment,
+Giả sử dấu đổi đúng hai lần, tại các tham số $p < q < p + L$. Khi đó $\kappa_s'$ có một dấu trên $(p, q)$ và dấu kia trên $(q, p + L)$, và nó không bằng $0$ trên toàn bộ $(p, q)$. Lấy $\mathbf{w}$ và $g$ như trong phần 2 của @prop:gpc-oval. Khi đó $g$ có một dấu ngặt trên $(p, q)$ và dấu ngược lại trên $(q, p + L)$. Vậy tích $\kappa_s'\,g$ có cùng một dấu, $\ge 0$ hoặc $\le 0$, trên cả chu kỳ. Theo @lem:gpc-moment,
 $$ \int_0^L \kappa_s'(s)\,g(s)\,ds = \Big( \int_0^L \kappa_s'\,\boldsymbol{\beta}\,ds \Big) \cdot \mathbf{w} - \big( \boldsymbol{\beta}(p) \cdot \mathbf{w} \big) \int_0^L \kappa_s'\,ds = 0 . $$
 Một hàm liên tục có một dấu với tích phân $0$ thì bằng $0$ ở mọi nơi. Vậy $\kappa_s'\,g = 0$, và vì $g \ne 0$ trên $(p, q)$, $\kappa_s' = 0$ trên $(p, q)$, mâu thuẫn.
 

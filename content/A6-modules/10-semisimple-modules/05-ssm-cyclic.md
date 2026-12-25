@@ -6,7 +6,7 @@ title: Group algebras of cyclic groups
 
 Let $C_n = \langle g \rangle$ be the cyclic group of order $n$, and $k$ a field. By Chapter 1, $k[C_n] \cong k[x]/(x^n - 1)$, with $g \mapsto x$ (@def:lmod-group-algebra). A $k[C_n]$-module is a vector space $V$ with an operator $A$, the action of $g$, such that $A^n = I$ (@prop:lmod-group-action). Its submodules are the $A$-invariant subspaces. So the results on operators apply.
 
-::: theorem thm:ssm-cyclic-group (The group algebra of a cyclic group)
+::: theorem thm:ssm-cyclic-group (The group algebra of a cyclic group) {lean="none: this library has only one direction of part 1, and not the splitting over the rational numbers"}
 Let $k$ be a field and $n \geq 1$.
 
 1. $k[C_n]$ is a semisimple module over itself exactly when $\operatorname{char} k$ does not divide $n$.
@@ -38,7 +38,7 @@ Over $\mathbb{C}$ the polynomial $x^n - 1$ has $n$ distinct roots $\zeta^j$, wit
 $$ e_j = \frac{1}{n} \sum_{t=0}^{n-1} \zeta^{-jt} g^t . $$ {#eq:ssm-fourier}
 A shift of the index $t$ gives $g e_j = \zeta^j e_j$. So $g^t e_l = \zeta^{lt} e_l$, and $e_j e_l = \frac{1}{n} \sum_t \zeta^{(l - j)t} e_l = \delta_{jl} e_l$. The sum $\sum_j \zeta^{-jt}$ is $n$ for $t = 0$ and $0$ otherwise, so $\sum_j e_j = 1$. So $\mathbb{C}[C_n] = \bigoplus_j \mathbb{C} e_j$, and the coordinates of an element in the basis $e_j$ are its discrete Fourier transform. For $n = 2$ the two idempotents are $(1 + g)/2$ and $(1 - g)/2$. Over $\mathbb{F}_p$ with $p \nmid n$, A4 found the factors: $\Phi_d$ splits into $\varphi(d)/e$ irreducible factors of degree $e$, the order of $p$ modulo $d$ (@prop:irrt-cyclotomic-mod-q). For example, $x^7 - 1 = (x + 1)(x^3 + x + 1)(x^3 + x^2 + 1)$ over $\mathbb{F}_2$, so $\mathbb{F}_2[C_7] \cong \mathbb{F}_2 \times \mathbb{F}_8 \times \mathbb{F}_8$.
 
-::: algorithm alg:ssm-cyclic (The simple summands of a cyclic group algebra)
+::: algorithm alg:ssm-cyclic (The simple summands of a cyclic group algebra) {lean="none: the proof that the method is correct needs the factors of x^n - 1 by cyclotomic polynomials over the rationals and over finite fields, a long argument that is not in Lean yet"}
 Input: $n \geq 1$, and $p = 0$ for the field $\mathbb{Q}$ or a prime $p$ for $\mathbb{F}_p$. Output: the dimensions of the simple summands of $k[C_n]$, or "not semisimple".
 
 1. if $p > 0$ and $p \mid n$: return "not semisimple"
@@ -71,7 +71,7 @@ The tests check the dimensions over $\mathbb{Q}$ for $n \leq 30$, and the degree
 
 ## The smallest case that fails
 
-::: proposition prop:ssm-f2-c2 (The group algebra of $C_2$ over $\mathbb{F}_2$)
+::: proposition prop:ssm-f2-c2 (The group algebra of $C_2$ over $\mathbb{F}_2$) {lean="none: the list of all submodules needs the group algebra as a concrete type and a case check, a long computation that is not in Lean yet"}
 The ring $\mathbb{F}_2[C_2] = \{0, 1, g, 1 + g\}$ has exactly three submodules as a module over itself: $0$, $L = \{0, 1 + g\}$ and the whole ring. So $L$ has no complement, and $\mathbb{F}_2[C_2]$ is not semisimple.
 :::
 

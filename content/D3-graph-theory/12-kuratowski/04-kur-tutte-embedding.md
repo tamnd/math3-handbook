@@ -6,7 +6,7 @@ D1 drew edges as polygonal arcs. This section shows that straight segments are e
 
 ## Convex drawings
 
-::: definition def:kur-convex-drawing (Convex drawing)
+::: definition def:kur-convex-drawing (Convex drawing) {lean="none: needs the faces of straight-line drawings, which Mathlib does not have"}
 A **convex drawing** of a graph $G$ is a drawing in which each edge is a straight segment and each inner face is the inside of a convex polygon. The outer face must be the outside of a convex polygon.
 :::
 
@@ -14,7 +14,7 @@ Let $G$ be a connected graph, and let $C$ be a cycle $c_1 c_2 \dots c_k$ of $G$.
 $$ \deg(v)\, p_v = \sum_{w \in N(v)} p_w \qquad \text{for each inner vertex } v . $$ {#eq:kur-barycentre}
 So each inner vertex lies at the [barycentre]{.idx} of its neighbours. The two coordinates give two systems of linear equations with the same matrix.
 
-::: proposition prop:kur-barycentre-solution (The spring equations have one solution)
+::: proposition prop:kur-barycentre-solution (The spring equations have one solution) {lean="none: needs the spring equations and the faces of a drawing; the proof is long"}
 Let $G$ be connected. Then @eq:kur-barycentre has exactly one solution. If $G$ is 3-connected, every inner vertex lies strictly inside the polygon.
 :::
 
@@ -28,7 +28,7 @@ Now let $G$ be 3-connected, and let $\ell$ be a linear function on the plane wit
 
 The rest of Tutte's theorem needs a longer argument on the order of the neighbours around each vertex, and we only state it.
 
-::: theorem thm:kur-tutte-embedding (Tutte's theorem)
+::: theorem thm:kur-tutte-embedding (Tutte's theorem) {lean="none: Tutte's embedding theorem is not in Mathlib, and it needs the faces of drawings"}
 Let $G$ be a 3-connected planar graph, and let $C$ be the boundary of a face of some drawing of $G$. Put the vertices of $C$ on a convex polygon in their order, and solve @eq:kur-barycentre. Then the segments $p_v p_w$ for the edges $vw$ form a convex drawing of $G$ with $C$ as the outer face.
 :::
 
@@ -85,7 +85,7 @@ Tutte drawings. (a) The cube: the inner square is the outer square scaled by $1/
 
 ## Straight edges for every planar graph
 
-::: theorem thm:kur-fary (Fáry's theorem)
+::: theorem thm:kur-fary (Fáry's theorem) {lean="none: Fáry's theorem is not in Mathlib, and it needs straight-line drawings"}
 Every planar graph has a drawing in which every edge is a straight segment.
 :::
 
@@ -99,7 +99,7 @@ I. Fáry proved this in 1948 by a direct induction [@fary1948]. Tutte's method g
 
 For a 3-connected planar graph the faces do not depend on the drawing. A cycle $C$ of a 3-connected plane graph bounds a face if and only if $C$ is an induced cycle and $G - V(C)$ is connected [@diestel2017, Chapter 4]. This condition does not mention the drawing, and it gives the following theorem of H. Whitney.
 
-::: theorem thm:kur-whitney-unique (Whitney's theorem on unique drawings)
+::: theorem thm:kur-whitney-unique (Whitney's theorem on unique drawings) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 In all drawings of a 3-connected planar graph, the same cycles bound the faces.
 :::
 

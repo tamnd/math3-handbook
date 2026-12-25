@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ tuyến tính và chuẩn của chúng
 source: content/N2-multivariable-calculus/01-rn/04-rn-linear-maps.md
-source_hash: "9e3f178b"
+source_hash: "3fdc3065"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Theo A1, mỗi ánh xạ tuyến tính $T \colon \mathbb{R}^n \to \mathbb{R}^m$ 
 
 Xét phép trượt $S = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$. Nó biến $\mathbf{e}_1$ thành $(1, 0)$, có độ dài 1, và biến $\mathbf{e}_2$ thành $(1, 1)$, có độ dài $\sqrt 2 \approx 1.414$. Vectơ đơn vị $(1, 1)/\sqrt 2$ được biến thành $(2, 1)/\sqrt 2$, có độ dài $\sqrt{5/2} \approx 1.581$. Một số vectơ đơn vị bị kéo dãn nhiều hơn các vectơ khác, và hệ số lớn nhất là độ lớn ta cần. Trước hết ta chứng tỏ rằng các hệ số này bị chặn.
 
-::: proposition prop:operator-norm-bound (Các chặn từ các phần tử)
+::: proposition prop:operator-norm-bound (Các cận từ các phần tử)
 Cho $A = (a_{ij})$ là một ma trận cỡ $m \times n$. Với mỗi $\mathbf{x}$ trong $\mathbb{R}^n$,
 $$ \lVert A\mathbf{x} \rVert \le \Big( \sum_{i=1}^{m} \sum_{j=1}^{n} a_{ij}^2 \Big)^{1/2} \lVert \mathbf{x} \rVert , $$ {#eq:rn-frobenius-bound}
 và với mỗi $i$ và $j$ có một vectơ đơn vị $\mathbf{x}$ với $\lVert A\mathbf{x} \rVert \ge |a_{ij}|$.
@@ -35,15 +35,18 @@ $$ \lVert T \rVert = \sup \{ \lVert T\mathbf{x} \rVert : \mathbf{x} \in \mathbb{
 Chuẩn toán tử của một ma trận là chuẩn toán tử của ánh xạ của nó.
 :::
 
+::: lean def:operator-norm
+:::
+
 Với mỗi $\mathbf{x} \ne \mathbf{0}$, vectơ $\mathbf{x} / \lVert \mathbf{x} \rVert$ có chuẩn 1, nên $\lVert T\mathbf{x} \rVert / \lVert \mathbf{x} \rVert \le \lVert T \rVert$. Điều này cho bất đẳng thức mà ta dùng nhiều nhất:
 $$ \lVert T\mathbf{x} \rVert \le \lVert T \rVert \, \lVert \mathbf{x} \rVert \quad \text{với mọi } \mathbf{x} \text{ trong } \mathbb{R}^n . $$ {#eq:rn-operator-inequality}
 Ngược lại, nếu $\lVert T\mathbf{x} \rVert \le M \lVert \mathbf{x} \rVert$ với mọi $\mathbf{x}$ thì mỗi số trong tập của định nghĩa không vượt quá $M$, và $\lVert T \rVert \le M$. Vậy $\lVert T \rVert$ là số $M$ nhỏ nhất làm cho @eq:rn-operator-inequality đúng. Theo @prop:operator-norm-bound,
 $$ \max_{i, j} |a_{ij}| \le \lVert A \rVert \le \lVert A \rVert_F . $$ {#eq:rn-entry-bounds}
 
-A1 đã định nghĩa cùng số này với một giá trị lớn nhất thay cho cận trên đúng: đó là chuẩn phổ (@def:spectral-norm), và theo @thm:norm-sigma nó là giá trị kỳ dị lớn nhất $\sigma_1$ của $A$. Hai định nghĩa trùng nhau, vì A1 chứng tỏ rằng hệ số lớn nhất $\sigma_1$ đạt được tại một vectơ đơn vị. Với nhu cầu của ta, các chặn @eq:rn-entry-bounds thường là đủ, và chúng không cần đến giá trị kỳ dị.
+A1 đã định nghĩa cùng số này với một giá trị lớn nhất thay cho cận trên đúng: đó là chuẩn phổ (@def:spectral-norm), và theo @thm:norm-sigma nó là giá trị kỳ dị lớn nhất $\sigma_1$ của $A$. Hai định nghĩa trùng nhau, vì A1 chứng tỏ rằng hệ số lớn nhất $\sigma_1$ đạt được tại một vectơ đơn vị. Với nhu cầu của ta, các cận @eq:rn-entry-bounds thường là đủ, và chúng không cần đến giá trị kỳ dị.
 
 ::: example ex:rn-shear-norm (Chuẩn của phép trượt)
-Với phép trượt $S$ ở trên, $S^{\mathsf T} S = \begin{bmatrix} 1 & 1 \\ 1 & 2 \end{bmatrix}$ có các trị riêng $(3 \pm \sqrt 5)/2$. Vậy $\lVert S \rVert = \sigma_1 = \sqrt{(3 + \sqrt 5)/2} = (1 + \sqrt 5)/2 \approx 1.618$, tỉ lệ vàng; bạn có thể kiểm tra rằng $\big((1 + \sqrt 5)/2\big)^2 = (3 + \sqrt 5)/2$. Các chặn @eq:rn-entry-bounds cho $1 \le \lVert S \rVert \le \sqrt 3 \approx 1.732$. @fig:rn-operator-norm cho thấy ảnh của đường tròn đơn vị, một elip có bán kính dài nhất là $\lVert S \rVert$.
+Với phép trượt $S$ ở trên, $S^{\mathsf T} S = \begin{bmatrix} 1 & 1 \\ 1 & 2 \end{bmatrix}$ có các trị riêng $(3 \pm \sqrt 5)/2$. Vậy $\lVert S \rVert = \sigma_1 = \sqrt{(3 + \sqrt 5)/2} = (1 + \sqrt 5)/2 \approx 1.618$, tỉ số vàng; bạn có thể kiểm tra rằng $\big((1 + \sqrt 5)/2\big)^2 = (3 + \sqrt 5)/2$. Các cận @eq:rn-entry-bounds cho $1 \le \lVert S \rVert \le \sqrt 3 \approx 1.732$. @fig:rn-operator-norm cho thấy ảnh của đường tròn đơn vị, một elip có bán kính dài nhất là $\lVert S \rVert$.
 :::
 
 ::: figure fig:rn-operator-norm {fig=n2-operator-norm width=0.8}
@@ -63,6 +66,9 @@ Cho $S$ và $T$ là các ánh xạ tuyến tính từ $\mathbb{R}^n$ vào $\math
 Nếu $\lVert T \rVert = 0$ thì $T\mathbf{x} = \mathbf{0}$ với mọi $\mathbf{x}$ theo @eq:rn-operator-inequality, nên $T = 0$. Phần 2 đúng vì $\lVert cT\mathbf{x} \rVert = |c| \, \lVert T\mathbf{x} \rVert$ với mọi $\mathbf{x}$. Với phần 3, $\lVert (S + T)\mathbf{x} \rVert \le \lVert S\mathbf{x} \rVert + \lVert T\mathbf{x} \rVert \le (\lVert S \rVert + \lVert T \rVert) \lVert \mathbf{x} \rVert$, và nhận xét theo chiều ngược lại sau @eq:rn-operator-inequality cho khẳng định. Với phần 4, áp dụng @eq:rn-operator-inequality hai lần: $\lVert R(T\mathbf{x}) \rVert \le \lVert R \rVert \, \lVert T\mathbf{x} \rVert \le \lVert R \rVert \, \lVert T \rVert \, \lVert \mathbf{x} \rVert$.
 :::
 
+::: lean prop:rn-operator-norm-rules
+:::
+
 Phần 1 đến 3 nói rằng chuẩn toán tử là một chuẩn trên các ma trận cỡ $m \times n$, chúng tạo thành không gian $\mathbb{R}^{mn}$. Theo @thm:norms-equivalent, nó tương đương với mọi chuẩn khác trên đó, và @eq:rn-entry-bounds cho các hằng số đối với chuẩn max của các phần tử và đối với chuẩn Frobenius. Phần 4 không có điều tương tự với hầu hết các chuẩn của $\mathbb{R}^{mn}$, và đó là lý do để ưu tiên chuẩn toán tử: Chương 5 dùng nó để chặn đạo hàm của một hàm hợp.
 
 ## Ánh xạ tuyến tính là liên tục
@@ -75,6 +81,9 @@ Nói riêng, nếu $\lVert \mathbf{x}_k - \mathbf{a} \rVert \to 0$ thì $\lVert 
 
 ::: proof
 Theo tính tuyến tính $T\mathbf{x} - T\mathbf{y} = T(\mathbf{x} - \mathbf{y})$, và @eq:rn-operator-inequality chặn chuẩn của nó. Khẳng định thứ hai suy ra từ định lý kẹp (@thm:squeeze).
+:::
+
+::: lean prop:linear-maps-continuous
 :::
 
 Một hàm với $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ với một $L$ cố định được gọi là [Lipschitz]{.idx}, với hằng số $L$. Vậy mỗi ánh xạ tuyến tính là Lipschitz, với hằng số $\lVert T \rVert$. Theo ngôn ngữ của Chương 2, nó liên tục, thậm chí liên tục đều: với mỗi $\varepsilon > 0$, số $\delta = \varepsilon / \lVert T \rVert$ dùng được tại mọi điểm cùng lúc, khi $T \ne 0$. Trên các không gian vô hạn chiều, một ánh xạ tuyến tính có thể không liên tục, và đây là thêm một chỗ mà số chiều hữu hạn của $\mathbb{R}^n$ giúp ta.

@@ -12,6 +12,9 @@ $$ \frac{m}{s} + \frac{m'}{s'} = \frac{s'm + sm'}{ss'}, \qquad \frac{r}{t} \cdot
 For a prime ideal $\mathfrak{p}$ of $R$, $M_{\mathfrak{p}}$ is $S^{-1}M$ for $S = R \setminus \mathfrak{p}$. For $R = \mathbb{Z}$ and a prime $p$ we write $M_{(p)}$ for $M_{p\mathbb{Z}}$.
 :::
 
+::: lean def:injf-localized-module
+:::
+
 The relation is transitive. If $u(s'm - sm') = 0$ and $v(s''m' - s'm'') = 0$, then
 $$ uvs'(s''m - sm'') = vs'' \cdot u(s'm - sm') + us \cdot v(s''m' - s'm'') = 0 , $$
 and $uvs' \in S$. The checks that the operations @eq:injf-operations are well defined and obey the rules of a module are of the same kind. For $M = R$ they give the ring $S^{-1}R$, and $S^{-1}M$ is an $S^{-1}R$-module. If $R$ is a domain and $0 \notin S$, the factor $u$ can be cancelled, and $S^{-1}R$ is the ring of fractions of @def:idom-ring-of-fractions. So $\mathbb{Z}_{(p)}$ is the ring of the fractions $a/b$ with $p \nmid b$ (@ex:idom-rings-of-fractions).
@@ -42,11 +45,14 @@ $$ \frac1s \otimes m = \frac{us'}{uss'} \otimes m = \frac{1}{uss'} \otimes us'm 
 so $\psi$ is well defined. It is additive, since $(1/ss') \otimes (s'm + sm') = (1/s) \otimes m + (1/s') \otimes m'$. Now $\varphi\psi(m/s) = m/s$, and $\psi\varphi((r/s) \otimes m) = (1/s) \otimes rm = (r/s) \otimes m$. The pure tensors generate $S^{-1}R \otimes_R M$, so $\psi\varphi$ is the identity. By @eq:injf-operations, $\varphi$ is $S^{-1}R$-linear.
 :::
 
+::: lean thm:injf-localization-tensor
+:::
+
 So $\mathbb{Q} \otimes M \cong S^{-1}M$ with $S = \mathbb{Z} \setminus \{0\}$, which kills the torsion of $M$, as @prop:tnsm-q-torsion found. Let $n = p^e m$ with $p \nmid m$. By @prop:snf-crt-split, $\mathbb{Z}/n \cong \mathbb{Z}/p^e \oplus \mathbb{Z}/m$. The number $m$ lies in $S = \mathbb{Z} \setminus p\mathbb{Z}$ and kills $\mathbb{Z}/m$, so $(\mathbb{Z}/m)_{(p)} = 0$. Each $s \in S$ is a unit modulo $p^e$, so $\lambda: \mathbb{Z}/p^e \to (\mathbb{Z}/p^e)_{(p)}$ is injective, and it is onto, since $x/s = s^{-1}x/1$. By @prop:tnsm-direct-sums, localization keeps direct sums, so
 $$ \mathbb{Z}_{(p)} \otimes \mathbb{Z}/n \cong (\mathbb{Z}/n)_{(p)} \cong \mathbb{Z}/p^e . $$ {#eq:injf-zp-zn}
 This gives the localizations of each finite abelian group from its invariant factors.
 
-::: algorithm alg:injf-localize (Localizing a finite abelian group)
+::: algorithm alg:injf-localize (Localizing a finite abelian group) {lean="none: the proof needs the localization of a finite cyclic group at a prime and the bookkeeping of invariant factors, which Mathlib does not have"}
 Input: the invariant factors $d_1 \mid d_2 \mid \dots \mid d_k$ of a finite abelian group $A$, and a prime $p$. Output: the invariant factors of $A_{(p)}$.
 
 1. for each $i$: $e_i \gets$ the exponent of $p$ in $d_i$
@@ -81,6 +87,9 @@ Let $R$ be a commutative ring and $S$ a multiplicative set. For a linear map $f:
 1. Since $gf = 0$, $S^{-1}g\, S^{-1}f = 0$. Let $g(b)/s = 0$ in $S^{-1}C$. Then $u\,g(b) = 0$ for some $u \in S$, so $g(ub) = 0$ and $ub = f(a)$ for some $a \in A$. Thus $b/s = ub/(us) = S^{-1}f(a/(us))$.
 
 2. Let $f: A \to B$ be injective. By @thm:injf-localization-tensor and the isomorphism $a \otimes x \mapsto x \otimes a$ from $A \otimes S^{-1}R$ to $S^{-1}R \otimes A$, the map $f \otimes 1$ becomes $S^{-1}f$. By part 1, with the exact sequence $0 \to A \to B$, the map $S^{-1}f$ is injective.
+:::
+
+::: lean prop:injf-localization-exact
 :::
 
 So $\mathbb{Z}_{(p)}$, $\mathbb{Z}[1/2]$ and $\mathbb{Q}$ are flat $\mathbb{Z}$-modules, and none of them is projective (@prop:injf-q-not-projective, @exr:injf-zp-not-projective). This gives a second proof that $\mathbb{Q}$ is flat, without @lem:injf-finite.

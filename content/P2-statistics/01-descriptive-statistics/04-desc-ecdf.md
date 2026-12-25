@@ -11,6 +11,9 @@ Let $X_1, \ldots, X_n$ be a sample. Its **empirical distribution function** is
 $$ F_n(x) = \frac1n \sum_{i=1}^n \mathbf{1}\{X_i \le x\} , \qquad x \in \mathbb{R} . $$
 :::
 
+::: lean def:desc-ecdf
+:::
+
 For each outcome $\omega$, $x \mapsto F_n(x)$ is a step function. It is 0 left of $X_{(1)}$, it is 1 from $X_{(n)}$ on, and it jumps by $\frac{m}{n}$ at a value that occurs $m$ times in the sample. It does not decrease, it is continuous from the right, and it has the limits 0 and 1. So it is a [[distribution-function|distribution function]]. It is the distribution function of one value picked at random from the data, each of the $n$ places with the probability $\frac1n$. We call this law the empirical law of the sample. @fig:desc-ecdf-steps draws $F_{10}$ for the sleep data.
 
 ::: figure fig:desc-ecdf-steps {fig=p2-desc-ecdf-steps width=1}
@@ -31,6 +34,9 @@ For $0 < p \le 1$ and $k = \lceil np \rceil$, $\inf \{ x : F_n(x) \ge p \} = X_{
 The number $n F_n(x)$ of sample values at most $x$ is a whole number. So $F_n(x) \ge p$ holds if and only if $n F_n(x) \ge \lceil np \rceil = k$, and this holds if and only if $X_{(k)} \le x$. So the set $\{ x : F_n(x) \ge p \}$ is $[X_{(k)}, \infty)$, and its least point is $X_{(k)}$.
 :::
 
+::: lean prop:desc-ecdf-quantile
+:::
+
 This gives a general rule for building estimators. If a number $T(F)$ describes the law, such as its mean, a quantile or $\mathbb{P}(X > 3)$, then $T(F_n)$ estimates it. The rule is called plug-in. Chapter 9 applies it a second time, to the law of an estimator, and calls the result the bootstrap.
 
 ## One point at a time
@@ -46,6 +52,9 @@ $$ \mathbb{E}[F_n(x)] = F(x), \qquad \operatorname{Var}(F_n(x)) = \frac{F(x) \bi
 The indicators $\mathbf{1}\{X_i \le x\}$ are independent, as functions of independent variables, and each one is 1 with the probability $F(x)$. Their sum is binomial with the parameters $n$ and $F(x)$, with the mean $nF(x)$ and the variance $nF(x)(1 - F(x))$. Divide the mean by $n$ and the variance by $n^2$. The bound holds because $t(1 - t) \le \frac14$ for every $t$.
 :::
 
+::: lean prop:desc-ecdf-moments
+:::
+
 So $F_n(x)$ is right on average, and its standard deviation is at most $\frac{1}{2\sqrt n}$. With 100 values, $F_n(x)$ is typically within 0.05 of $F(x)$, and with 10000 values within 0.005. The error is largest where $F(x)$ is near $\frac12$ and smallest in the tails, where both $F$ and $1 - F$ are small.
 
 ::: theorem thm:desc-ecdf-pointwise (Convergence at each point)
@@ -54,6 +63,9 @@ Let $X_1, X_2, \ldots$ be i.i.d. with the distribution function $F$, and fix $x$
 
 ::: proof
 The indicators $\mathbf{1}\{X_i \le x\}$ are i.i.d., bounded, and have the mean $F(x)$. By the strong law of large numbers, @thm:strong-law, their mean $F_n(x)$ converges almost surely to $F(x)$. This is @cor:lln-frequency for the event $\{X \le x\}$. For the second claim use the indicators $\mathbf{1}\{X_i < x\}$, with the mean $\mathbb{P}(X_1 < x) = F(x^-)$. Their mean is $F_n(x^-)$, the limit from the left of the step function at $x$.
+:::
+
+::: lean thm:desc-ecdf-pointwise
 :::
 
 @fig:desc-ecdf-converge shows the theorem at work for normal samples of size 10, 100 and 1000. The step function comes close to the curve of $\Phi$ at every point, not at one point only. The theorem as stated is weaker than the picture. It gives one event of probability 1 for each $x$, and there are uncountably many points. A countable family of points is no problem: the intersection of countably many events of probability 1 has probability 1. So $F_n(q) \to F(q)$ for all rational $q$ at once, almost surely. The step from a countable set to the whole line, with a uniform distance, is the subject of Section 5.

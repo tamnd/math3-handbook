@@ -1,7 +1,7 @@
 ---
 title: Tự đẳng cấu Frobenius
 source: content/A5-galois-theory/05-finite-fields/05-ffld-frobenius.md
-source_hash: "dc57ba7c"
+source_hash: "de48cbf0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ A4 đã gặp ánh xạ Frobenius $\operatorname{Fr}(a) = a^p$ như một đồn
 
 ::: definition def:ffld-frobenius (Tự đẳng cấu Frobenius)
 Cho $q = p^n$. **Tự đẳng cấu Frobenius** của $\mathbb{F}_q$ là ánh xạ $\operatorname{Fr} : \mathbb{F}_q \to \mathbb{F}_q$, $\operatorname{Fr}(a) = a^p$.
+:::
+
+::: lean def:ffld-frobenius
 :::
 
 Cái tên được biện minh ngay. $\operatorname{Fr}$ là một đồng cấu vành theo @prop:idom-frobenius-hom. Nó là đơn ánh, vì mọi đồng cấu trường đều là đơn ánh (@prop:fext-hom-injective). Một đơn ánh từ một tập hữu hạn vào chính nó là toàn ánh. Nó giữ cố định mỗi phần tử của $\mathbb{F}_p$, theo định lý Fermat nhỏ. Vậy $\operatorname{Fr}$ là một phần tử của $\operatorname{Aut}(\mathbb{F}_q/\mathbb{F}_p)$. Đây cũng là lý do các trường hữu hạn là hoàn chỉnh (@thm:sepn-perfect-fields).
@@ -28,6 +31,9 @@ Mặt khác, $\mathbb{F}_q$ là trường phân rã của $x^q - x$, đa thức 
 Với khẳng định thứ hai, một tự đẳng cấu giữ cố định $\mathbb{F}_{p^m}$ đúng khi nó là $\operatorname{Fr}^k$ với $a^{p^k} = a$ với mọi $a \in \mathbb{F}_{p^m}$, tức là với $m \mid k$. Bước cuối đúng vì $\operatorname{Fr}$ có cấp $m$ trên $\mathbb{F}_{p^m}$, theo khẳng định thứ nhất áp dụng cho $\mathbb{F}_{p^m}$. Các lũy thừa của $\operatorname{Fr}$ với $m \mid k$ tạo thành nhóm con sinh bởi $\operatorname{Fr}^m$, có cấp $n/m$.
 :::
 
+::: lean thm:ffld-galois-cyclic
+:::
+
 Vậy $\lvert\operatorname{Aut}(\mathbb{F}_q/\mathbb{F}_p)\rvert = [\mathbb{F}_q : \mathbb{F}_p]$, và theo @prop:sepn-aut-equality, mở rộng $\mathbb{F}_q/\mathbb{F}_p$ chuẩn tắc và tách được. Ta cũng có thể thấy điều này trực tiếp: $\mathbb{F}_q$ là một trường phân rã, và $\mathbb{F}_p$ hoàn chỉnh. Chương 6 sẽ gọi một mở rộng như vậy là mở rộng Galois, và định lý này nói rằng nhóm Galois của nó là $\mathbb{Z}/n\mathbb{Z}$.
 
 ::: example ex:ffld-frob-f9 (Frobenius là phép liên hợp trên trường có chín phần tử)
@@ -38,7 +44,7 @@ Trong $\mathbb{F}_9 = \mathbb{F}_3[i]$, ánh xạ $\operatorname{Fr}(a + bi) = (
 
 Các liên hợp của một phần tử là các nghiệm khác của đa thức tối tiểu của nó. Trên một trường hữu hạn, chúng là các ảnh của phần tử đó qua các lũy thừa của $\operatorname{Fr}$.
 
-::: proposition prop:ffld-conjugates (Các liên hợp và ánh xạ Frobenius)
+::: proposition prop:ffld-conjugates (Các liên hợp và ánh xạ Frobenius) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $a \in \mathbb{F}_{p^n}$, và gọi $d$ là số $k \geq 1$ nhỏ nhất với $a^{p^k} = a$. Khi đó:
 
 1. các phần tử $a, a^p, a^{p^2}, \dots, a^{p^{d-1}}$ phân biệt;

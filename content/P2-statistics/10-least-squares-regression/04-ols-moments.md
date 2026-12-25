@@ -22,6 +22,9 @@ $$ \operatorname{Cov}\hat{\boldsymbol{\beta}} = A(\sigma^2 I)A^{\mathsf T} = \si
 For the residuals, $(I - H)X = 0$ gives $\mathbf{e} = (I - H)\mathbf{Y} = (I - H)\boldsymbol{\varepsilon}$. So $E\mathbf{e} = \mathbf{0}$ and $\operatorname{Cov}\mathbf{e} = \sigma^2(I - H)(I - H)^{\mathsf T} = \sigma^2(I - H)$, by @prop:ols-hat-properties.
 :::
 
+::: lean thm:ols-moments
+:::
+
 So $\hat{\boldsymbol{\beta}}$ is an unbiased estimator of $\boldsymbol{\beta}$ (@def:pest-bias). The covariance matrix depends on the design through $(X^{\mathsf T}X)^{-1}$ and on the noise through $\sigma^2$. The residuals do not have equal variances: a point with a large $h_{ii}$ has a residual with a small variance. @sec:ols-diagnostics returns to this fact.
 
 ## An unbiased estimator of the variance
@@ -40,6 +43,9 @@ $$ E\operatorname{RSS} = \sigma^2 \sum_i (I - H)_{ii} = \sigma^2 \operatorname{t
 by @prop:ols-hat-properties.
 :::
 
+::: lean prop:ols-rss-expectation
+:::
+
 The divisor $n - p$ counts the dimensions left for the residuals after the fit uses $p$ of them. For $p = 1$ and $X = \mathbf{1}$, the fitted values are all $\bar Y$, and $s^2$ is the sample variance with the divisor $n - 1$. The square root $s$ estimates $\sigma$, and we call it the residual standard error. The standard error of $\hat\beta_j$ is $\operatorname{se}_j = s\sqrt{c_{jj}}$, where $c_{jj}$ is the entry $(j, j)$ of $(X^{\mathsf T}X)^{-1}$.
 
 ## Simple regression
@@ -54,6 +60,9 @@ In particular $\operatorname{Var}\hat\beta_1 = \frac{\sigma^2}{S_{xx}}$, $\opera
 
 ::: proof
 Here $X^{\mathsf T}X$ has the entries $n$, $\sum x_i = n\bar x$ and $\sum x_i^2 = S_{xx} + n\bar x^2$. Its determinant is $n(S_{xx} + n\bar x^2) - n^2\bar x^2 = nS_{xx}$, and the inverse of a $2 \times 2$ matrix gives the formula. Then $h_{ii} = (1, x_i)(X^{\mathsf T}X)^{-1}(1, x_i)^{\mathsf T} = \frac1n + \frac{\bar x^2 - 2x_i\bar x + x_i^2}{S_{xx}}$. The variances follow from @thm:ols-moments.
+:::
+
+::: lean prop:ols-simple-formulas
 :::
 
 The variance of the slope falls as $S_{xx}$ grows. To measure a slope well, spread the $x_i$ out. The intercept and the slope are negatively correlated when $\bar x > 0$: a line that is too steep must start too low to pass near the point of means. If we centre the $x_i$, so that $\bar x = 0$, the two estimates are uncorrelated.

@@ -1,7 +1,7 @@
 ---
 title: Bậc nguyên tố với hai nghiệm không thực
 source: content/A5-galois-theory/09-quintic/04-quin-prime-degree.md
-source_hash: "af707322"
+source_hash: "59ca47e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,13 +18,16 @@ Cho $p$ là một số nguyên tố và $f \in \mathbb{Q}[x]$ bất khả quy b�
 Cho $G$ là nhóm Galois, tác động lên $p$ nghiệm. Vì $f$ bất khả quy, $p$ chia hết $\lvert G\rvert$ (@prop:ftgt-transitive), nên $G$ có một phần tử cấp $p$ (@thm:act-cauchy). Trong $S_p$, một phần tử cấp $p$ là một $p$-chu trình, vì bội chung nhỏ nhất của các độ dài chu trình của nó là $p$ và không chu trình nào dài hơn $p$. Phép liên hợp phức hạn chế thành một chuyển vị trong $G$ (@prop:quin-conjugation). Theo @prop:quin-cycle-transposition, $G = S_p$. Với $p \ge 5$, nhóm $S_p$ không giải được (@thm:solv-sn), và tiêu chuẩn Galois (@thm:kumm-criterion) hoàn tất chứng minh.
 :::
 
+::: lean thm:quin-prime-two-nonreal
+:::
+
 Giả thiết về các nghiệm không thể làm yếu thành “có một số nghiệm không thực”. Với bốn nghiệm không thực, phép liên hợp là tích của hai chuyển vị, và nhóm sinh ra cùng với một 5-chu trình có thể là $D_5$, như với $x^5 - 5x + 12$ (@sec:quin-solvable). Bậc cũng phải là số nguyên tố. Ở bậc 4, một 4-chu trình và một chuyển vị có thể sinh ra một nhóm cấp 8.
 
 ## Một đa thức ở mỗi bậc nguyên tố
 
 Với mọi số nguyên tố $p \ge 5$, có một đa thức bất khả quy bậc $p$ với đúng $p - 2$ nghiệm thực. Phép dựng bắt đầu từ một đa thức có các nghiệm thực được biết chính xác rồi dịch nó xuống một chút.
 
-::: proposition prop:quin-build-prime (Các đa thức có nhóm $S_p$)
+::: proposition prop:quin-build-prime (Các đa thức có nhóm $S_p$) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $p \ge 5$ là số nguyên tố và $m = (p - 3)/2$. Đặt
 $$
 g(x) = (x^2 + 2)\, x\, (x^2 - 2^2)(x^2 - 4^2) \cdots (x^2 - (2m)^2),

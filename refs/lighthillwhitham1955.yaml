@@ -1,0 +1,12 @@
+key: lighthillwhitham1955
+type: article
+authors: [M. James Lighthill, Gerald B. Whitham]
+title: On kinematic waves II. A theory of traffic flow on long crowded roads
+journal: Proceedings of the Royal Society of London. Series A
+volume: 229
+number: 1178
+year: 1955
+pages: 317-345
+doi: 10.1098/rspa.1955.0089
+open: false
+note: Models traffic by a conservation law in which the flux is a function of the density, with shocks at the end of a queue.

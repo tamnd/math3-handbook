@@ -1,7 +1,7 @@
 ---
 title: "Tứ giác nội tiếp"
 source: content/S16-euclidean-geometry/08-circle-theorems/04-cir-cyclic.md
-source_hash: "86fff680"
+source_hash: "573df91b"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Hình chữ nhật có $\angle A + \angle C = 90^\circ + 90^\circ = 180^\circ$, 
 Cho một điểm $B$ của đường tròn di chuyển dần về một điểm cố định $A$. Đường thẳng $AB$ quay, và nó tiến dần đến tiếp tuyến tại $A$. Vậy ta có thể đoán rằng góc giữa tiếp tuyến tại $A$ và dây cung $AB$ cũng giống như một góc nội tiếp chắn $AB$. Dự đoán này đúng.
 
 ::: theorem thm:cir-tangent-chord (Góc tạo bởi tiếp tuyến và dây cung)
-Cho $AB$ là một dây cung của một đường tròn, $T$ là một điểm của tiếp tuyến tại $A$ khác $A$, và $C$ là một điểm của đường tròn nằm khác phía với $T$ đối với đường thẳng $AB$. Khi đó $\angle TAB = \angle ACB$.
+Cho $AB$ là một dây cung của một đường tròn và $T$ là một điểm của tiếp tuyến tại $A$ khác $A$. Cho $C$ là một điểm của đường tròn nằm khác phía với $T$ đối với đường thẳng $AB$. Khi đó $\angle TAB = \angle ACB$.
 :::
 
 @fig:cir-tangent-chord cho thấy hai góc bằng nhau.

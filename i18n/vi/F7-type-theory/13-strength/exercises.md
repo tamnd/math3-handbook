@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F7-type-theory/13-strength/exercises.md
-source_hash: "fea9bc89"
+source_hash: "20a47ebc"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Hãy chạy mô hình tập hợp hữu hạn trên mọi hạng thức có ki�
 Trong Lean với Mathlib, hãy chạy `#check ZFSet` và `#check @Cardinal.IsInaccessible.univ`. Hãy đọc các cấp vũ trụ trong đầu ra: `ZFSet.{u}` nằm trong vũ trụ nào, và định lý nói bản số nào là không đạt tới được? Hãy chứng minh bằng Mathlib rằng `Cardinal.univ.{0, 1}` là không đạt tới được và là bản số của `Cardinal.{0}`, và liên hệ nó với $\kappa_0$ của @fig:tstr-universes.
 :::
 
+::: lean exr:tstr-lean-zfset
+:::
+
 ::: exercise exr:tstr-system-t {level=3}
 Trong Hệ T của Gödel ở @exr:stlc-tait1967, hãy chứng minh rằng mỗi hạng thức chuẩn tắc đóng có kiểu $\mathbb{N}$ là một chữ số $S(\cdots(S\,0))$. Cùng với tính chuẩn hóa của Hệ T, hãy suy ra tính chính tắc cho Hệ T. Sau đó hãy giải thích vì sao số học Peano chứng minh được, với mỗi hạng thức đóng có kiểu $\mathbb{N}$, rằng hạng thức đó rút gọn về một chữ số, nhưng không chứng minh được điều này cho mọi hạng thức đóng cùng một lúc (@thm:indt-system-t-pa).
 :::
@@ -71,7 +74,7 @@ Hãy chứng tỏ rằng trong mô hình trên một tập vô hạn $X$, các c
 :::
 
 ::: exercise exr:tstr-werner1997 {level=4 source=werner1997}
-Werner mã hóa một tập hợp thành một hạng thức của kiểu quy nạp `Set` với hàm tạo duy nhất `sup : Π(A : Type). (A → Set) → Set`. Hãy định nghĩa đẳng thức và quan hệ thuộc trên `Set` như trong @sec:tstr-weak, chứng minh rằng đẳng thức là một quan hệ tương đương, và chứng minh các tiên đề mở rộng, tập rỗng và cặp cho cách mã hóa này.
+Werner mã hóa một tập hợp thành một hạng thức của kiểu quy nạp `Set` với hàm tạo duy nhất `sup : Π(A : Type). (A → Set) → Set`. Hãy định nghĩa đẳng thức và quan hệ thuộc trên `Set` như trong @sec:tstr-weak, chứng minh rằng đẳng thức là một quan hệ tương đương, và chứng minh các tiên đề ngoại diên, tập rỗng và cặp cho cách mã hóa này.
 :::
 
 ::: exercise exr:tstr-aczel1978 {level=4 source=aczel1978}

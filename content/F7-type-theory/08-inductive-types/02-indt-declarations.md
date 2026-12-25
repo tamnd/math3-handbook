@@ -10,6 +10,9 @@ $$ c : (a_1 : A_1) \to \cdots \to (a_m : A_m) \to T\,\vec{p}, $$
 in which each $A_l$ may use $\vec{p}$ and $a_1, \dots, a_{l-1}$. An argument $a_l$ is recursive if $T$ occurs in $A_l$. Then $A_l$ must have the form $(y_1 : B_1) \to \cdots \to (y_r : B_r) \to T\,\vec{p}$ with $T$ in no $B_j$, and $r = 0$ is allowed.
 :::
 
+::: lean def:indt-declaration
+:::
+
 The condition on a recursive argument is strict positivity, the subject of @sec:indt-positivity. In Lean the declaration is written with `inductive`, the parameters after the name and the constructors after `|`. The parameters are the same in each constructor, so Lean leaves them out of the constructor types and makes them implicit arguments of the constructors. Mathlib has its own `Tree`, so with Mathlib open, put this block in a namespace:
 
 ```lean

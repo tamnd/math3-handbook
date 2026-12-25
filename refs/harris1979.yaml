@@ -1,0 +1,12 @@
+key: harris1979
+type: article
+authors: [Joe Harris]
+title: Galois groups of enumerative problems
+journal: Duke Mathematical Journal
+volume: 46
+number: 4
+pages: 685-724
+year: 1979
+doi: 10.1215/S0012-7094-79-04635-0
+open: false
+note: Computes monodromy groups of problems with finitely many solutions, among them the 27 lines on a cubic surface.

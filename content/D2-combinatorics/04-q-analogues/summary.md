@@ -16,7 +16,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $[n]_q$ | the q-integer 1 + q + ... + q^(n-1) | @sec:qan-integers |
-| $[n]_q!$ | the q-factorial [1]_q [2]_q ... [n]_q | @sec:qan-integers |
+| $[n]_q$ | the $q$-integer $1 + q + \dots + q^{n - 1}$ | @sec:qan-integers |
+| $[n]_q!$ | the $q$-factorial $[1]_q [2]_q \cdots [n]_q$ | @sec:qan-integers |
 | $\binom{n}{k}_q$ | the Gaussian binomial coefficient | @sec:qan-gaussian-binomial |
-| $\binom{n}{k_1, \dots, k_r}_q$ | the q-multinomial coefficient | @sec:qan-chains |
+| $\binom{n}{k_1, \dots, k_r}_q$ | the $q$-multinomial coefficient | @sec:qan-chains |

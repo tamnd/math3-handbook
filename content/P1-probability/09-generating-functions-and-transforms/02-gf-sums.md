@@ -37,6 +37,9 @@ The sum $X_1 + \cdots + X_{n-1}$ is a function of the first $n - 1$ variables, s
 Let $X_1, \ldots, X_n$ be independent with values in $\{0, 1, 2, \ldots\}$, and let $S = X_1 + \cdots + X_n$. Then $G_S(s) = G_{X_1}(s) \cdots G_{X_n}(s)$ for $|s| \le 1$. If all $X_i$ have the same pgf $G$, then $G_S = G^n$.
 :::
 
+::: lean cor:gf-pgf-sum-many
+:::
+
 With the uniqueness of pgfs (@prop:gf-pgf-properties, part 3), the product rule identifies the law of a sum. This gives short proofs of facts that took work in Chapter 5.
 
 ::: example ex:gf-sum-laws (Example: sums of classic laws)
@@ -68,6 +71,9 @@ $$ \mathbb{P}(S = k) = \sum_{n \ge 0} \mathbb{P}(N = n, \, S_n = k) = \sum_{n \g
 Multiply by $s^k$ and add over $k$. For $|s| \le 1$ the double series converges absolutely, because the absolute values of its terms add up to at most $\sum_{n, k} \mathbb{P}(N = n) \mathbb{P}(S_n = k) = 1$. So we can add over $k$ first:
 $$ G_S(s) = \sum_{n \ge 0} \mathbb{P}(N = n) \sum_{k \ge 0} \mathbb{P}(S_n = k) s^k = \sum_{n \ge 0} \mathbb{P}(N = n) \, G_X(s)^n = G_N\big( G_X(s) \big) , $$
 by @cor:gf-pgf-sum-many. The last step uses $|G_X(s)| \le 1$, so the series for $G_N$ converges at $G_X(s)$.
+:::
+
+::: lean prop:gf-random-sum
 :::
 
 ::: example ex:gf-eggs (Example: eggs that hatch)

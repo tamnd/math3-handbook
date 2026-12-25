@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm riêng liên tục
 source: content/N2-multivariable-calculus/04-total-derivative/05-tot-c1.md
-source_hash: "dcccd848"
+source_hash: "ff18e4ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Một ánh xạ $\mathbf{f} \colon U \to \mathbb{R}^m$ thuộc lớp $C^1$ trên
 
 ::: theorem thm:c1-implies-differentiable (Đạo hàm riêng liên tục cho đạo hàm)
 Cho $\mathbf{f} \colon U \to \mathbb{R}^m$ thuộc lớp $C^1$ trên $U$. Khi đó $\mathbf{f}$ khả vi tại mọi điểm $\mathbf{a}$ của $U$, và $D\mathbf{f}(\mathbf{a})\mathbf{h} = J_{\mathbf{f}}(\mathbf{a})\mathbf{h}$.
+:::
+
+::: lean thm:c1-implies-differentiable
 :::
 
 Ý tưởng của chứng minh là đi từ $\mathbf{a}$ tới $\mathbf{a} + \mathbf{h}$ dọc theo các trục, mỗi lần một tọa độ, như trong @fig:tot-c1-proof-path. Trên mỗi đoạn của đường đi chỉ có một tọa độ thay đổi, nên định lý giá trị trung bình của N1 áp dụng được. Sau đó tính liên tục của các đạo hàm riêng kiểm soát các sai số.
@@ -48,7 +51,7 @@ không liên tục tại gốc tọa độ. Nó bằng $1/y$ trên đường th�
 :::
 
 Các phép kéo theo giữa các khái niệm của ta tạo thành một chuỗi:
-$$ C^1 \text{ trên một lân cận của } \mathbf{a} \;\Longrightarrow\; \text{khả vi tại } \mathbf{a} \;\Longrightarrow\; \text{có mọi đạo hàm theo hướng tại } \mathbf{a} \;\Longrightarrow\; \text{có mọi đạo hàm riêng tại } \mathbf{a} . $$
+$$ \begin{aligned} C^1 \text{ trên một lân cận của } \mathbf{a} &\;\Longrightarrow\; \text{khả vi tại } \mathbf{a} \\ &\;\Longrightarrow\; \text{có mọi đạo hàm theo hướng tại } \mathbf{a} \\ &\;\Longrightarrow\; \text{có mọi đạo hàm riêng tại } \mathbf{a} . \end{aligned} $$
 Các ví dụ của @sec:tot-not-enough cho thấy hai mũi tên cuối không đảo ngược được.
 
 ::: pitfall pit:tot-c1-not-necessary (Một ánh xạ khả vi không nhất thiết thuộc lớp $C^1$)

@@ -1,7 +1,7 @@
 ---
 title: Đồ thị tới hạn nhân tử
 source: content/D3-graph-theory/02-general-matchings/04-gmat-factor-critical.md
-source_hash: "cead8956"
+source_hash: "178c6715"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Một tai có $\ell$ cạnh mang tới $\ell - 1$ đỉnh mới, một số ch�
 Một phân tích tai lẻ: $P_0 = w$, tai đóng $P_1 = w\,x\,y\,w$, tai $P_2 = x\,p\,q\,y$, tai đóng $P_3 = w\,s\,t\,w$ và tai $P_4 = qs$. Mỗi tai có số cạnh lẻ.
 :::
 
-::: theorem thm:gmat-factor-critical-ears (Định lý tai của Lovász)
+::: theorem thm:gmat-factor-critical-ears (Định lý tai của Lovász) {lean="none: Mathlib has no odd ear decompositions; the proof is long"}
 Một đồ thị là tới hạn nhân tử khi và chỉ khi nó có một phân tích tai lẻ. Khi đó với mỗi đỉnh $w$ có một phân tích tai lẻ với $P_0 = w$.
 :::
 
@@ -56,7 +56,7 @@ Theo định lý, đồ thị của @fig:gmat-odd-ears là tới hạn nhân t�
 
 Một đỉnh $v$ bị một cặp ghép cực đại nào đó của $G$ bỏ sót khi và chỉ khi $\nu(G - v) = \nu(G)$. Trong một đồ thị tới hạn nhân tử, mọi đỉnh đều có tính chất này. Với các đồ thị liên thông, điều ngược lại đúng. Bổ đề này của Gallai là bước đi từ các đỉnh đơn lẻ tới cấu trúc của @sec:gmat-gallai-edmonds.
 
-::: lemma lem:gmat-gallai (Bổ đề Gallai)
+::: lemma lem:gmat-gallai (Bổ đề Gallai) {lean="none: Mathlib has no matching number; the proof is long"}
 Cho $G$ liên thông, và cho mỗi đỉnh của $G$ đều bị một cặp ghép cực đại nào đó bỏ sót. Khi đó $G$ là tới hạn nhân tử.
 :::
 

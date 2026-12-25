@@ -1,7 +1,7 @@
 ---
 title: "Matroid"
 source: content/D12-algorithms/07-greedy/05-grd-matroids.md
-source_hash: "6c1ef7c9"
+source_hash: "0f2acf2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,13 +20,19 @@ Một **matroid** là một cặp $M = (E, \mathcal{I})$ gồm một tập hữu
 Một cặp có các tính chất 1 và 2 là một hệ độc lập. Tính chất 3 là tiên đề trao đổi.
 :::
 
+::: lean def:grd-matroid
+:::
+
 Các cột của một ma trận tạo thành một matroid, với các tập cột độc lập tuyến tính là các tập độc lập. Khi đó tiên đề trao đổi là bổ đề trao đổi Steinitz của đại số tuyến tính. Một ví dụ thứ hai không có cấu trúc gì cả. Matroid đều $U_{k,n}$ có $n$ phần tử, và các tập độc lập của nó là các tập có nhiều nhất $k$ phần tử. Tiên đề trao đổi đúng, vì có thể thêm bất kỳ phần tử nào của $J \setminus I$ vào $I$ khi $|I| < |J| \le k$.
 
 ::: definition def:grd-graphic-matroid (Matroid đồ thị)
 **Matroid đồ thị** $M(G)$ của một đồ thị $G = (V, E)$ có tập nền $E$, và một tập cạnh là độc lập nếu nó là một [[forest|rừng]], tức là nếu nó không chứa chu trình nào.
 :::
 
-::: proposition prop:grd-graphic-is-matroid (Các rừng tạo thành một matroid)
+::: lean def:grd-graphic-matroid
+:::
+
+::: proposition prop:grd-graphic-is-matroid (Các rừng tạo thành một matroid) {lean="none: tiên đề trao đổi cho các rừng cần đếm số thành phần của một rừng, và chứng minh dài"}
 Với mỗi đồ thị $G$, matroid đồ thị $M(G)$ là một matroid.
 :::
 
@@ -46,6 +52,9 @@ Không phải hệ độc lập nào cũng là một matroid. Trong đường đ
 
 ::: definition def:grd-matroid-base (Cơ sở và hạng)
 Một **cơ sở của matroid** là một tập độc lập tối đại: không thể thêm phần tử nào vào nó. Hạng $r(A)$ của một tập $A \subseteq E$ là kích thước lớn nhất của một tập con độc lập của $A$.
+:::
+
+::: lean def:grd-matroid-base
 :::
 
 Mọi cơ sở của một matroid có cùng kích thước. Thật vậy, nếu $B$ và $B'$ là các cơ sở với $|B| < |B'|$, tiên đề trao đổi sẽ cho một phần tử của $B'$ có thể thêm vào $B$, nên $B$ sẽ không tối đại. Cùng lập luận đó bên trong một tập $A$ cho thấy mọi tập con độc lập tối đại của $A$ có $r(A)$ phần tử. Trong matroid đồ thị của một đồ thị liên thông, các cơ sở là các cây khung, và hạng của $E$ là $n - 1$. Trong $U_{k,n}$, các cơ sở là các tập có $k$ phần tử.
@@ -77,7 +86,7 @@ Hàm Go `MatroidGreedy` nhận phép thử tính độc lập dưới dạng m�
 
 Định lý tiếp theo nói rằng tiên đề trao đổi chính là điều mà tham lam cần.
 
-::: theorem thm:grd-rado-edmonds (Rado và Edmonds)
+::: theorem thm:grd-rado-edmonds (Rado và Edmonds) {lean="none: thư viện này có matroid, nhưng không có thuật toán tham lam trên một hệ tập có trọng số"}
 Cho $(E, \mathcal{I})$ là một hệ độc lập. @alg:grd-matroid-greedy trả về một tập độc lập có trọng số lớn nhất với mọi cách chọn trọng số $w \ge 0$ khi và chỉ khi $(E, \mathcal{I})$ là một matroid.
 :::
 
@@ -89,7 +98,7 @@ Giả sử không phải vậy, và cho $r$ là chỉ số nhỏ nhất với $w
 Bây giờ giả sử hệ độc lập không thỏa mãn tiên đề trao đổi. Có các tập độc lập $I$ và $J$ với $|I| < |J|$ sao cho $I \cup \{e\}$ phụ thuộc với mỗi $e \in J \setminus I$. Cho $k = |I|$, khi đó $k \ge 1$, vì một tập $\{e\} \subseteq J$ độc lập theo tính chất 2. Đặt $w(e) = k + 2$ trên $I$, $w(e) = k + 1$ trên $J \setminus I$, và $w(e) = 0$ ở những chỗ khác. Thuật toán trước hết thử các phần tử của $I$ và thêm tất cả chúng. Sau đó nó thử các phần tử của $J \setminus I$ và loại tất cả chúng. Đầu ra của nó nặng $k(k + 2) = k^2 + 2k$. Nhưng $J$ nặng ít nhất $(k + 1)^2 = k^2 + 2k + 1$. Vậy tham lam không tối ưu với các trọng số này.
 :::
 
-Với các cặp ghép của đường đi $a, b, c, d$, chứng minh với $I = \{bc\}$, $J = \{ab, cd\}$ và $k = 1$ cho các trọng số $w(bc) = 3$ và $w(ab) = w(cd) = 2$. Tham lam chỉ giữ $bc$, với trọng số 3, trong khi $\{ab, cd\}$ nặng 4. Các cặp ghép có trọng số lớn nhất cần các phương pháp khác, mà C9 và D13 có đề cập.
+Với các cặp ghép của đường đi $a, b, c, d$, chứng minh với $I = \{bc\}$, $J = \{ab, cd\}$ và $k = 1$ cho các trọng số $w(bc) = 3$ và $w(ab) = w(cd) = 2$. Tham lam chỉ giữ $bc$, với trọng số 3, trong khi $\{ab, cd\}$ nặng 4. Các cặp ghép có trọng số lớn nhất cần các phương pháp khác, mà Chương 9 và D13 có đề cập.
 
 ::: check chk:grd-matroids
 1. Họ mọi tập con của $E$ có phải là một matroid không? Các cơ sở của nó là gì?

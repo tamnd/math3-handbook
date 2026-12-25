@@ -18,6 +18,9 @@ The coefficients are the $k \times k$ minors of the Jacobian matrix, smooth func
 A **differential form on a manifold** $M$, of degree $k$ or a $k$-form, is a smooth section $\omega$ of $\Lambda^kT^*M$: an alternating $k$-tensor $\omega_p$ on $T_pM$ at each point $p$, smooth in $p$. A $0$-form is a smooth function. We write $\Omega^k(M)$ for the vector space of the $k$-forms on $M$.
 :::
 
+::: lean def:dfm-k-form
+:::
+
 So a $k$-form is an alternating covariant tensor field of order $k$ (@def:tlie-tensor-field). In a chart it is
 $$ \omega = \sum_{I} \omega_I \, dx^I = \sum_{i_1 < \dots < i_k} \omega_{i_1 \dots i_k} \, dx^{i_1} \wedge \dots \wedge dx^{i_k} , $$ {#eq:dfm-form-coordinates}
 with the components @eq:dfm-components, and $\omega$ is smooth exactly when its components are smooth in each chart of an atlas. Since $\Lambda^k(T_p^*M) = 0$ for $k > n$, there are no nonzero forms of degree above $n$. The forms of degree $n$ are the top forms, and in a chart each one is $f \, dx^1 \wedge \dots \wedge dx^n$.

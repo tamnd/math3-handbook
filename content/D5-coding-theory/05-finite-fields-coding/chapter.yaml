@@ -1,0 +1,5 @@
+title: Finite fields for coding
+budget: 18
+concepts: [primitive-polynomial-finite-field, zech-logarithm, cyclotomic-coset, trace-dual-basis, finite-field-fourier-transform, chien-search]
+figures: [d5-ffc-opening, d5-ffc-lfsr, d5-ffc-primitive, d5-ffc-cosets, d5-ffc-trace, d5-ffc-fourier, d5-ffc-euclid, d5-ffc-chien]
+sources: [lidl1997, berlekamp1967, galois1830, macwilliams1977, roth2006, huffmanpless2003]

@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn
 source: content/P1-probability/06-continuous-distributions/03-cl-normal.md
-source_hash: "d1d25304"
+source_hash: "e27dfa8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\mu \in \mathbb{R}$ và $\sigma > 0$. Một biến ngẫu nhiên $X$ có **
 $$ f(x) = \frac{1}{\sigma \sqrt{2\pi}} \exp\Big( -\frac{(x - \mu)^2}{2 \sigma^2} \Big) , \qquad x \in \mathbb{R} . $$ {#eq:cl-normal-density}
 Ta viết $X \sim \mathcal{N}(\mu, \sigma^2)$. Phân phối $\mathcal{N}(0, 1)$ là **phân phối chuẩn tắc**, và mật độ của nó là
 $$ \varphi(x) = \frac{1}{\sqrt{2\pi}} e^{-x^2/2} . $$
+:::
+
+::: lean def:normal-law
 :::
 
 Phân phối chuẩn còn được gọi là phân phối Gauss. Chữ $Z$ thường dùng để chỉ một biến chuẩn tắc. Giáo trình giải tích đã gặp $\varphi$ như một ví dụ về tích phân suy rộng (@ex:tech-normal-density).
@@ -47,7 +50,7 @@ Ví dụ về các biến gần với phân phối chuẩn:
 
 Một phản ví dụ: thu nhập của một người chọn ngẫu nhiên. Mật độ có một đuôi dài về bên phải và không đối xứng. Phân phối lôga chuẩn trong @sec:cl-normal-functions mô tả thu nhập tốt hơn.
 
-## Kỳ vọng, phương sai và các ánh xạ affine
+## Kỳ vọng, phương sai và các ánh xạ afin
 
 ::: proposition prop:cl-standard-normal-moments (Kỳ vọng và phương sai của phân phối chuẩn tắc)
 Nếu $Z \sim \mathcal{N}(0, 1)$ thì $\mathbb{E}[Z] = 0$ và $\operatorname{Var}(Z) = 1$.
@@ -61,9 +64,12 @@ $$ \int_{-b}^{b} z^2 \varphi(z) \, dz = \big[ -z \varphi(z) \big]_{-b}^{b} + \in
 Khi $b \to \infty$, $b \varphi(b) \to 0$, vì $b e^{-b^2/2} \le b e^{-b} \to 0$ với $b \ge 2$ (@prop:exp-dominates-polynomials). Tích phân cuối tiến tới 1 theo @thm:normal-density-integrates. Vậy $\mathbb{E}[Z^2] = 1$ theo @thm:lotus, và $\operatorname{Var}(Z) = 1 - 0^2 = 1$.
 :::
 
+::: lean prop:cl-standard-normal-moments
+:::
+
 Mọi phân phối chuẩn đều là phân phối chuẩn tắc đã được dịch chuyển và co giãn.
 
-::: theorem thm:normal-affine (Ánh xạ affine của các biến chuẩn)
+::: theorem thm:normal-affine (Ánh xạ afin của các biến chuẩn)
 Cho $X \sim \mathcal{N}(\mu, \sigma^2)$, và cho $a \neq 0$ và $b$ là các số thực. Khi đó
 $$ aX + b \sim \mathcal{N}(a\mu + b, \, a^2 \sigma^2) . $$
 Nói riêng, $Z = (X - \mu)/\sigma \sim \mathcal{N}(0, 1)$, và nếu $Z \sim \mathcal{N}(0, 1)$ thì $\mu + \sigma Z \sim \mathcal{N}(\mu, \sigma^2)$.
@@ -75,6 +81,9 @@ $$ f_Y(y) = \frac{1}{\lvert a \rvert \sigma \sqrt{2\pi}} \exp\Big( -\frac{\big( 
 vì $\big( (y - b)/a - \mu \big)^2 = (y - b - a\mu)^2 / a^2$. Đây là @eq:cl-normal-density với kỳ vọng $a\mu + b$ và độ lệch chuẩn $\lvert a \rvert \sigma$. Hai trường hợp đặc biệt là $a = 1/\sigma$, $b = -\mu/\sigma$ và $a = \sigma$, $b = \mu$.
 :::
 
+::: lean thm:normal-affine
+:::
+
 Với $X = \mu + \sigma Z$, tính tuyến tính và @prop:variance-formula cho $\mathbb{E}[X] = \mu$ và $\operatorname{Var}(X) = \sigma^2$. Vậy các tham số của $\mathcal{N}(\mu, \sigma^2)$ là kỳ vọng và phương sai của nó, và $\sigma$ là độ lệch chuẩn của nó.
 
 ## Hàm phân phối
@@ -82,6 +91,9 @@ Với $X = \mu + \sigma Z$, tính tuyến tính và @prop:variance-formula cho $
 ::: definition def:standard-normal-cdf (Hàm phân phối chuẩn tắc)
 Hàm phân phối của $\mathcal{N}(0, 1)$ là
 $$ \Phi(x) = \int_{-\infty}^{x} \varphi(t) \, dt = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{x} e^{-t^2/2} \, dt , \qquad x \in \mathbb{R} . $$
+:::
+
+::: lean def:standard-normal-cdf
 :::
 
 Do tính đối xứng của $\varphi$, $\Phi(0) = \frac12$ và $\Phi(-x) = 1 - \Phi(x)$. Theo @thm:normal-affine, mọi xác suất của phân phối chuẩn đều là một giá trị của $\Phi$: nếu $X \sim \mathcal{N}(\mu, \sigma^2)$ thì

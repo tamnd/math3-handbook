@@ -10,13 +10,19 @@ $$ \dfrac{\Gamma \vdash a : A \quad \Gamma \vdash b : A}{\Gamma \vdash \mathrm{I
 A term $p : \mathrm{Id}_A(a, b)$ is a proof of the equation, or a path from $a$ to $b$, and $\mathrm{refl}_a$ is the reflexivity path.
 :::
 
+::: lean def:idty-identity
+:::
+
 The elimination rule says how to use a path. Its motive is a family $C$ that may depend on both end points and on the path.
 
 ::: definition def:idty-j (The eliminator J)
 Let $\Gamma, x : A, y : A, p : \mathrm{Id}_A(x, y) \vdash C : \mathrm{Type}$, and let $\Gamma, x : A \vdash c : C[x, y, p := x, x, \mathrm{refl}_x]$. Then
 $$ \dfrac{\Gamma \vdash a : A \quad \Gamma \vdash b : A \quad \Gamma \vdash q : \mathrm{Id}_A(a, b)}{\Gamma \vdash \mathrm{J}_C(c, a, b, q) : C[x, y, p := a, b, q]}\ \mathrm{IdE} $$
 with the computation rule $\mathrm{J}_C(c, a, a, \mathrm{refl}_a) \to c[x := a]$. As one constant,
-$$ \mathrm{J} : \Pi A{:}\mathrm{Type}.\,\Pi C{:}(\Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to \mathrm{Type}).\,(\Pi x{:}A.\,C\,x\,x\,\mathrm{refl}_x) \to \Pi x\,y{:}A.\,\Pi p{:}\mathrm{Id}_A(x, y).\,C\,x\,y\,p. $$
+$$ \begin{aligned} \mathrm{J} : {} & \Pi A{:}\mathrm{Type}.\,\Pi C{:}(\Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to \mathrm{Type}). \\ &(\Pi x{:}A.\,C\,x\,x\,\mathrm{refl}_x) \to \Pi x\,y{:}A.\,\Pi p{:}\mathrm{Id}_A(x, y).\,C\,x\,y\,p. \end{aligned} $$
+:::
+
+::: lean def:idty-j
 :::
 
 Read as a proof rule, J says: to prove $C\,x\,y\,p$ for all $x$, $y$ and all paths $p$ from $x$ to $y$, it is enough to prove $C\,x\,x\,\mathrm{refl}_x$ for each $x$. This rule is **path induction**. It looks like the induction principle of the natural numbers with one case, and the computation rule is its ι-step. @fig:idty-j draws the idea: a path with a free end point can be pulled back along itself until it becomes the constant path, and the property moves with it.
@@ -39,7 +45,7 @@ Lean's `Eq.rec` is the based form, with the motive into any sort $\mathrm{Sort}\
 
 The kernel of Chapter 9 already accepts the declaration of `Id` above. Its recursor `Id.rec.{1}` is based path induction with the motive into `Type`, and all the operations on paths of this chapter are definitions on top of it.
 
-::: algorithm alg:idty-j (The identity type and J in the kernel)
+::: algorithm alg:idty-j (The identity type and J in the kernel) {lean="none: the kernel of Chapter 9 has no inductive declarations, so Id and its recursor cannot be checked by it"}
 Input: the environment of @alg:cic-kernel with `Nat` and `Bool`. Output: the environment with `Id`, its recursor, and the definition `J`, each one checked.
 
 1. Add the declaration of `Id`. The kernel checks the five conditions of @def:cic-inductive and makes the type former, the constructor `Id.refl` and the recursor `Id.rec.{u}`.

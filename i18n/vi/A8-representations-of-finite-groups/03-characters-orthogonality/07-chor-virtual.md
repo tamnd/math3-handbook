@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng ảo"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/07-chor-virtual.md
-source_hash: "e7821514"
+source_hash: "2787b45d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,12 @@ Tổng và tích của các đặc trưng là đặc trưng, nhưng hiệu thì 
 Một **đặc trưng ảo** của $G$ là một hiệu $\chi - \psi$ của hai đặc trưng của $G$. Các đặc trưng ảo tạo thành tập $R(G) \subset \mathcal{C}(G)$.
 :::
 
+::: lean def:chor-virtual
+:::
+
 Mỗi đặc trưng là một tổng của các đặc trưng bất khả quy, nên các đặc trưng ảo là các tổ hợp nguyên $\sum_{\chi}a_\chi\chi$ của các đặc trưng bất khả quy, với $a_\chi \in \mathbb{Z}$. Các hệ số này là duy nhất theo @thm:chor-basis. Vậy $R(G)$ là một nhóm abel tự do với cơ sở $\operatorname{Irr}(G)$. Theo @prop:chor-constructions, nó đóng đối với phép nhân, nên nó là một vành, vành các đặc trưng ảo. Một đặc trưng ảo là một đặc trưng đúng khi mọi hệ số của nó đều lớn hơn hoặc bằng $0$.
 
-::: proposition prop:chor-virtual-irreducible (Tính bất khả quy của các đặc trưng ảo)
+::: proposition prop:chor-virtual-irreducible (Tính bất khả quy của các đặc trưng ảo) {lean="none: chứng minh cần việc các đặc trưng bất khả quy là một cơ sở trực chuẩn của các đặc trưng ảo, điều này được để lại cho một lượt sau"}
 Cho $\theta \in R(G)$ với $\langle \theta, \theta \rangle = 1$ và $\theta(1) > 0$. Khi đó $\theta$ là một đặc trưng bất khả quy.
 :::
 

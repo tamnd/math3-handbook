@@ -1,7 +1,7 @@
 ---
 title: Bảo toàn và tạo giới hạn
 source: content/F6-category-theory/05-limits/06-lim-preservation.md
-source_hash: "57e7d48d"
+source_hash: "a845bace"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $F \colon \mathcal{C} \to \mathcal{E}$ là một hàm tử, và cho $D \colo
 Bảo toàn, phản ánh và tạo đối giới hạn là các tính chất đối ngẫu.
 :::
 
+::: lean def:lim-preserves
+:::
+
 Hai sự kiện giúp các tính chất này dễ dùng. Thứ nhất, một nón $(T, t)$ đẳng cấu với một giới hạn $(L, p)$ qua một đẳng cấu nón $m \colon T \to L$ thì chính nó cũng là một giới hạn. Một nón $(S, s)$ phân tích qua $L$ bởi đúng một $h$, nên nó phân tích qua $T$ bởi $m^{-1} \circ h$ và không bởi cấu xạ nào khác. Thứ hai, theo @thm:lim-unique, một hàm tử bảo toàn giới hạn của $D$ ngay khi nó biến một giới hạn của $D$ thành một giới hạn.
 
 Tạo giới hạn là tính chất mạnh nhất trong ba tính chất.
@@ -32,6 +35,9 @@ Cho $F$ tạo các giới hạn của $D$, và giả sử $F \circ D$ có một 
 
 ::: proof
 Cho $(M, q)$ là một giới hạn của $F \circ D$. Theo định nghĩa, có một nón $(T, t)$ trên $D$ với $(F(T), F t)$ đẳng cấu với $(M, q)$. Theo sự kiện thứ nhất ở trên, $(F(T), F t)$ là một giới hạn của $F \circ D$. Vì $F$ phản ánh các giới hạn của $D$, $(T, t)$ là một giới hạn của $D$. Vì $F$ biến giới hạn này thành một giới hạn, nó bảo toàn giới hạn của $D$.
+:::
+
+::: lean lem:lim-creates-preserves
 :::
 
 ## Hàm tử Hom
@@ -48,6 +54,9 @@ với mỗi biểu đồ $D$ có giới hạn, qua ánh xạ $h \mapsto (p_i \ci
 Cho $(L, p)$ là một giới hạn của $D \colon J \to \mathcal{C}$. Theo @prop:lim-set, một giới hạn của biểu đồ $i \mapsto \operatorname{Hom}(X, D(i))$ là tập $K$ các họ tương thích: các họ $(h_i)$ với $h_i \colon X \to D(i)$ và $D(u) \circ h_i = h_j$ với mỗi $u \colon i \to j$. Một họ như vậy là một nón trên $D$ với đỉnh $X$. Theo @def:lim-limit, nó là $(p_i \circ h)_i$ với đúng một $h \colon X \to L$. Vậy ánh xạ $h \mapsto (p_i \circ h)_i$ là một song ánh từ $\operatorname{Hom}(X, L)$ lên $K$.
 
 Song ánh này là một đẳng cấu nón: ảnh của nón $\operatorname{Hom}(X, p)$ có các cạnh $h \mapsto p_i \circ h$, và đây là các phép chiếu của $K$ sau song ánh. Vậy $\operatorname{Hom}(X, L)$ với các cạnh này là một giới hạn, theo sự kiện thứ nhất của mục này.
+:::
+
+::: lean thm:lim-hom-preserves
 :::
 
 Định lý nói rằng một cấu xạ vào một giới hạn là một họ tương thích các cấu xạ vào các mảnh. Có ba trường hợp quen thuộc.
@@ -72,6 +81,9 @@ Cho $D \colon J \to \mathsf{Grp}$ là một biểu đồ với $J$ nhỏ, và ch
 Về tính phản ánh, cho $(T, t)$ là một nón trong $\mathsf{Grp}$ có ảnh là một giới hạn trong $\mathsf{Set}$. Hai phần tử $a, b \in T$ với $t_i(a) = t_i(b)$ với mọi $i$ thì bằng nhau. Thật vậy, các ánh xạ từ một tập một điểm tới $a$ và tới $b$ cùng phân tích một nón trên $U \circ D$, và một nón chỉ phân tích qua một giới hạn theo một cách duy nhất. Cho $(S, s)$ là một nón các nhóm. Có đúng một ánh xạ $h \colon S \to T$ với $t_i \circ h = s_i$. Với $x, y \in S$,
 $$ t_i(h(xy)) = s_i(xy) = s_i(x) s_i(y) = t_i(h(x)) \, t_i(h(y)) = t_i(h(x) h(y)) $$
 với mọi $i$, nên $h(xy) = h(x) h(y)$. Vậy $h$ là một đồng cấu, và nó là đồng cấu duy nhất phân tích nón đó, vì nó là ánh xạ tập hợp duy nhất làm được điều này.
+:::
+
+::: lean prop:lim-grp-creates
 :::
 
 Cùng chứng minh đó cho thấy các hàm tử quên từ $\mathsf{Ab}$, $\mathsf{Ring}$, $\mathsf{CRing}$ và $\mathsf{Mod}_R$ vào $\mathsf{Set}$ tạo giới hạn. Các phạm trù này có mọi giới hạn vì $\mathsf{Set}$ có chúng, theo @lem:lim-creates-preserves. Các hàm tử quên không bảo toàn đối giới hạn.
@@ -110,6 +122,9 @@ $$ p_{i, Y} \circ L(f) \circ m_X = D(i)(f) \circ t_{i, X} = t_{i, Y} \circ T(f) 
 Chúng phân tích cùng một nón trên $D_Y$, nên chúng bằng nhau, và $m$ là tự nhiên. Nó là cấu xạ nón duy nhất, vì mỗi thành phần là duy nhất.
 :::
 
+::: lean thm:lim-pointwise
+:::
+
 Phát biểu đối ngẫu tính đối giới hạn tại từng vật, nên $[\mathcal{C}, \mathsf{Set}]$ là đầy đủ và đối đầy đủ. Sau đây là ba ví dụ.
 
 1. *Tác động.* Các $G$-tập là các hàm tử $\mathsf{B}G \to \mathsf{Set}$. Tích của hai $G$-tập $X$ và $Y$ là $X \times Y$ với $g \cdot (x, y) = (g \cdot x, g \cdot y)$. Đối tích là hợp rời, với $G$ tác động trên từng phần.
@@ -125,6 +140,9 @@ $$ \lim_{i} \lim_{j} D(i, j) \cong \lim_{(i, j)} D(i, j) \cong \lim_{j} \lim_{i}
 
 ::: proof
 Một nón với đỉnh $T$ trên biểu đồ $i \mapsto \lim_j D(i, j)$ là một họ các cấu xạ $T \to \lim_j D(i, j)$ tương thích theo $i$. Theo @def:lim-limit, mỗi cấu xạ như vậy là một họ $T \to D(i, j)$ tương thích theo $j$. Vậy nón đó là một họ $t_{ij} \colon T \to D(i, j)$ tương thích với các cấu xạ của $I$ và của $J$. Các cấu xạ này sinh ra các cấu xạ của $I \times J$, nên đây là một nón trên $D$. Tương ứng này tự nhiên theo $T$, nên hai giới hạn biểu diễn cùng một tiền bó $\operatorname{Cone}(-, D)$, và chúng đẳng cấu theo @prop:lim-representation và @thm:yon-unique. Đẳng cấu thứ hai suy ra do tính đối xứng.
+:::
+
+::: lean cor:lim-commute
 :::
 
 Chẳng hạn, $(X \times Y) \times Z \cong X \times (Y \times Z)$, vì cả hai đều là giới hạn của biểu đồ rời rạc trên ba vật. Hạt nhân của $f \times f' \colon A \times A' \to B \times B'$ trong $\mathsf{Grp}$ là $\ker f \times \ker f'$, vì hạt nhân là một bộ cân bằng, và bộ cân bằng giao hoán với tích. Nói chung, giới hạn không giao hoán với đối giới hạn. @sec:lim-filtered tìm một trường hợp mà chúng giao hoán.

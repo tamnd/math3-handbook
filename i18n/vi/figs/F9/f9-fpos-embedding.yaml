@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-fpos-embedding.py in Vietnamese.
+'(b)~the tree of height 2': '(b)~cây có chiều cao 2'
+alt:
+  f9-fpos-embedding: "Hai sơ đồ cạnh nhau. Bên trái, chín điều kiện của Fn(2, 2) trong ba hàng. Bên phải, bảy dãy có độ dài không vượt quá 2: dãy rỗng, 0 và 1, rồi 00, 01, 10 và 11. Trong cả hai sơ đồ, hàng dưới cùng 00, 01, 10, 11 được tô màu."

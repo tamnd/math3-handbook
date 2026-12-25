@@ -1,7 +1,7 @@
 ---
 title: Lá và quy nạp trên cây
 source: content/D1-discrete-mathematics/11-trees/02-leaves.md
-source_hash: "209ce395"
+source_hash: "77876a12"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một cây có nhiều đỉnh thì có những đỉnh ở đầu mút, nơi kh
 
 ::: definition def:leaf (Lá)
 Một **lá** của một đồ thị là một đỉnh có bậc 1. Một đỉnh của cây không phải là lá được gọi là một [đỉnh trong]{.idx}.
+:::
+
+::: lean def:leaf
 :::
 
 ::: proposition prop:tree-two-leaves (Hai lá)
@@ -43,6 +46,9 @@ Cho $T$ là một cây có $n \ge 2$ đỉnh và cho $v$ là một lá. Khi đó
 
 ::: proof
 $T - v$ không có chu trình, vì $T$ không có chu trình. Cho $x$, $y$ là các đỉnh của $T - v$. Đường đi từ $x$ tới $y$ trong $T$ không đi qua $v$, vì một đỉnh ở giữa của một đường đi có hai đỉnh kề trên đường đi đó, còn $v$ chỉ có một. Vậy đường đi nằm trong $T - v$, và $T - v$ liên thông. Với chiều ngược lại, đồ thị mới liên thông, và nó có $n' + 1$ đỉnh và $n'$ cạnh khi $T'$ có $n'$ đỉnh, nên nó là một cây theo @thm:tree-characterizations.
+:::
+
+::: lean prop:tree-remove-leaf
 :::
 
 Vậy mỗi cây được dựng từ một đỉnh bằng cách thêm từng lá một, và một mệnh đề về mọi cây có thể được chứng minh bằng quy nạp theo $n$. Bước quy nạp lấy một cây $T$ có $n + 1$ đỉnh, bỏ một lá $v$, áp dụng giả thiết quy nạp cho cây $T - v$, rồi đặt $v$ trở lại.

@@ -1,7 +1,7 @@
 ---
 title: "Dấu vân tay"
 source: content/D12-algorithms/10-strings/02-str-rabin-karp.md
-source_hash: "63c3cf42"
+source_hash: "986592cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:str-fingerprint (Dấu vân tay)
 Cho $q$ là một số nguyên tố lớn hơn mọi chữ cái, và cho $b \in \{0, \dots, q - 1\}$. **Dấu vân tay** của một từ $x = x_0 \cdots x_{m-1}$ là
 $$ h_b(x) = \Bigl(\sum_{j=0}^{m-1} x_j \, b^{m-1-j}\Bigr) \bmod q . $$
+:::
+
+::: lean def:str-fingerprint
 :::
 
 Các từ bằng nhau có dấu vân tay bằng nhau. Các từ khác nhau có thể có chung một dấu vân tay, và khi đó ta nói đến một lần khớp giả. Quy tắc Horner tính $h_b(x)$ với $m$ phép nhân và phép cộng modulo $q$, bằng $h \leftarrow (hb + x_j) \bmod q$ với $j = 0, \dots, m - 1$. Trên máy RAM theo từ với $q < 2^{31}$, mỗi bước là $O(1)$, vì tích của hai số dư vừa trong 64 bit.
@@ -81,6 +84,9 @@ Cho $q$ là một số nguyên tố lớn hơn mọi chữ cái, và cho $b$ ph�
 Phần 1. Cho $D(z) = \sum_{j=0}^{m-1} (x_j - y_j) z^{m-1-j}$, một đa thức với các hệ số modulo $q$. Khi đó $h_b(x) - h_b(y) \equiv D(b) \pmod q$. Hai từ khác nhau tại một $j$ nào đó, và $0 < |x_j - y_j| < q$ vì các chữ cái nhỏ hơn $q$. Vậy $D$ không phải là đa thức không modulo $q$, và bậc của nó nhiều nhất là $m - 1$. Trên trường các số dư modulo $q$, một đa thức khác không bậc $d$ có nhiều nhất $d$ nghiệm: mỗi nghiệm $r$ tách ra một nhân tử $z - r$, và bậc giảm đi một. Vậy nhiều nhất $m - 1$ trong $q$ cơ số cho $h_b(x) = h_b(y)$.
 
 Phần 2. Với mỗi độ dịch $s$ có $t[s:s+m] \ne p$, cho $X_s$ bằng 1 nếu các dấu vân tay trùng nhau và bằng 0 trong trường hợp ngược lại. Theo phần 1, $E[X_s] \le (m - 1)/q$. Số lần khớp giả là $\sum_s X_s$, và tính tuyến tính của kỳ vọng (@thm:linearity-expectation) cho cận thứ nhất. Mỗi lần xuất hiện và mỗi lần khớp giả tốn nhiều nhất $m$ phép so sánh, và các độ dịch khác không tốn phép nào.
+:::
+
+::: lean thm:str-rabin-karp
 :::
 
 Lấy $q = 2^{31} - 1$, một số nguyên tố, như trong Go. Với một văn bản có $10^6$ chữ cái và một mẫu có 100 chữ cái, số lần khớp giả kỳ vọng nhỏ hơn $10^6 \cdot 100 / 2^{31} < 0.05$. Vậy thời gian kỳ vọng là $O(n + m)$ cộng thêm $m$ cho mỗi lần xuất hiện. Trường hợp xấu nhất vẫn là $O(nm)$. Một lần khớp giả tốn $m$ phép so sánh, và cận chỉ đúng khi lấy trung bình trên cơ số, với mọi văn bản và mẫu cố định.

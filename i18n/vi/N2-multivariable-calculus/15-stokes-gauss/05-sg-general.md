@@ -1,14 +1,14 @@
 ---
 title: Các định lý tổng quát và giả thiết của chúng
 source: content/N2-multivariable-calculus/15-stokes-gauss/05-sg-general.md
-source_hash: "63f5888f"
+source_hash: "6f2eeb51"
 translator: agent
 reviewed_by: ""
 ---
 
 Ta đã chứng minh định lý Gauss cho các khối sơ cấp. Hầu hết các khối mà ta gặp có thể được cắt thành hữu hạn khối sơ cấp, như trong Chương 13 ta đã cắt các miền phẳng thành các miền sơ cấp (@prop:green-pieces). Khi đó định lý đúng cho toàn bộ khối. Mỗi mặt bên trong thuộc về hai mảnh, và hai pháp tuyến hướng ra ngoài tại đó ngược nhau, nên các thông lượng qua các mặt bên trong triệt tiêu nhau. Phần còn lại là thông lượng qua biên của toàn bộ khối.
 
-::: theorem thm:gauss-general (Định lý Gauss, hay định lý divergence)
+::: theorem thm:gauss-general (Định lý Gauss, hay định lý divergence) {lean="none: phát biểu dùng các mặt kín ghép từ nhiều mảnh với pháp tuyến hướng ra ngoài, mà thư viện này chưa định nghĩa"}
 Cho $E \subseteq \mathbb{R}^3$ là một tập compact có biên $\partial E$ là hợp của hữu hạn mặt kín, mỗi mặt gồm hữu hạn mảnh mặt chính quy, và cho $\partial E$ có pháp tuyến hướng ra ngoài $\mathbf{n}$. Cho $\mathbf{F}$ là một trường vectơ thuộc lớp $C^1$ trên một tập mở chứa $E$. Khi đó
 $$ \iint_{\partial E} \mathbf{F} \cdot \mathbf{n} \, dS = \iiint_E \operatorname{div} \mathbf{F} \, dV . $$ {#eq:sg-gauss-general}
 :::

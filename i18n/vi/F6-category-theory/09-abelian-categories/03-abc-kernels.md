@@ -1,7 +1,7 @@
 ---
 title: Hạt nhân và đối hạt nhân
 source: content/F6-category-theory/09-abelian-categories/03-abc-kernels.md
-source_hash: "749bba1f"
+source_hash: "5056be66"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hạt nhân của một đồng cấu $f \colon A \to B$ giữa các nhóm abel 
 
 ::: definition def:abc-kernel (Hạt nhân và đối hạt nhân)
 Cho $\mathcal{C}$ là một phạm trù có một vật không, và cho $f \colon X \to Y$ là một cấu xạ. Một **hạt nhân của cấu xạ** $f$ là một cấu xạ $k \colon K \to X$ thỏa $f k = 0$, sao cho với mỗi cấu xạ $g \colon W \to X$ thỏa $f g = 0$ có đúng một $u \colon W \to K$ thỏa $g = k u$. Một **đối hạt nhân** của $f$ là một cấu xạ $c \colon Y \to C$ thỏa $c f = 0$, sao cho với mỗi $h \colon Y \to V$ thỏa $h f = 0$ có đúng một $v \colon C \to V$ thỏa $h = v c$.
+:::
+
+::: lean def:abc-kernel
 :::
 
 Ta viết $\ker f \to X$ cho một hạt nhân và $Y \to \operatorname{coker} f$ cho một đối hạt nhân, và ta cũng viết $\ker f$ và $\operatorname{coker} f$ cho các vật của chúng. Một hạt nhân của $f$ là một [[equalizer]] của $f$ và $0 \colon X \to Y$ (@def:lim-equalizer), vì $f g = 0 g$ nói rằng $f g = 0$. Trong $\mathsf{Ab}$ đây là @prop:lim-kernel-equalizer. Một đối hạt nhân là một [[coequalizer]] của $f$ và $0$. Vậy một hạt nhân là duy nhất sai khác một đẳng cấu duy nhất, giống như mọi [[categorical-limit|giới hạn]]. Một hạt nhân là một đơn cấu: nếu $k u = k u'$, thì $g = k u$ thỏa $f g = 0$, và tính duy nhất của $u$ cho $u = u'$. Theo đối ngẫu, một đối hạt nhân là một toàn cấu. Sau đây là bốn ví dụ.
@@ -40,13 +43,16 @@ Với phần 1, cho $g \colon W \to X$ thỏa $f g = 0$. Khi đó $f g = f 0$, n
 Với phần 2, phát biểu thứ nhất suy ra phát biểu thứ hai, như trong phần 1. Giả sử có phát biểu thứ hai, và cho $f g = f g'$. Khi đó $f (g - g') = f g - f g' = 0$ theo tính song tuyến tính, nên $g - g' = 0$ và $g = g'$. Vậy $f$ là đơn cấu. Phát biểu thứ hai và phát biểu thứ ba tương đương, vì một cấu xạ $g \colon W \to X$ phân tích qua $0 \to X$ khi và chỉ khi $g = 0$.
 :::
 
+::: lean prop:abc-mono-kernel
+:::
+
 Phần 2 sai khi không có cấu trúc tiền cộng tính. Trong $\mathsf{Set}_\ast$, cho $f \colon \{\ast, a, b\} \to \{\ast, c\}$ gửi $\ast$ tới $\ast$ và cả $a$ lẫn $b$ tới $c$. Nghịch ảnh của điểm gốc là $\{\ast\}$, nên hạt nhân của $f$ là $0$. Nhưng $f$ không đơn ánh, nên nó không phải là một đơn cấu. Đối ngẫu của @prop:abc-mono-kernel nói rằng trong một phạm trù tiền cộng tính, $f$ là một [[epimorphism]] khi và chỉ khi $Y \to 0$ là một đối hạt nhân của $f$. Trong $\mathsf{Ab}$, điều này nói rằng một toàn cấu là toàn ánh, vì $B / \operatorname{im} f = 0$.
 
 ## Tính hạt nhân của các ma trận nguyên
 
 Một ma trận nguyên cỡ $n \times k$, gọi là $A$, là một đồng cấu $\mathbb{Z}^k \to \mathbb{Z}^n$. Hạt nhân của nó trong $\mathsf{Ab}$ là một nhóm con của $\mathbb{Z}^k$, và nhóm con này tự do (@thm:snf-submodule-free). Đối hạt nhân của nó là nhóm $\mathbb{Z}^n / A \mathbb{Z}^k$. [[smith-normal-form|Dạng chuẩn Smith]] $P A Q = D$ (@thm:snf-smith) tìm được cả hai. Ở đây $P$ và $Q$ là các ma trận nguyên khả nghịch, và $D$ có các phần tử đường chéo $d_1 \mid d_2 \mid \dots \mid d_r$, tất cả đều khác không, và các số không ở những chỗ khác.
 
-::: algorithm alg:abc-kernel (Hạt nhân và đối hạt nhân của một ma trận nguyên)
+::: algorithm alg:abc-kernel (Hạt nhân và đối hạt nhân của một ma trận nguyên) {lean="none: Mathlib chỉ chứng minh rằng dạng chuẩn Smith tồn tại mà không tính hai ma trận khả nghịch và ma trận đường chéo, và các bước còn lại đọc ra từ dạng này"}
 1. tính $P$, $Q$ và $D = P A Q$ ở dạng chuẩn Smith, với hạng $r$
 2. gọi $K$ là ma trận cỡ $k \times (k - r)$ gồm các cột $r + 1, \dots, k$ của $Q$
 3. gọi $T$ là danh sách các $d_i$ với $d_i > 1$

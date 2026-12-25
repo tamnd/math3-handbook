@@ -1,7 +1,7 @@
 ---
 title: Xác suất đều trên một khoảng
 source: content/P1-probability/01-probability-spaces/07-ps-uniform-interval.md
-source_hash: "eeda1b06"
+source_hash: "233d3690"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Ta lấy $\Omega = [0, 1]$ và σ-đại số $\mathcal{B}([0, 1])$ của các t
 **Xác suất đều** trên $[0, 1]$ là một độ đo xác suất $\mathbb{P}$ trên $([0, 1], \mathcal{B}([0, 1]))$ sao cho
 $$ \mathbb{P}([c, d]) = d - c \quad \text{với mọi } 0 \le c \le d \le 1 . $$
 Một điểm $\omega$ được chọn theo xác suất này gọi là một điểm đều trong $[0, 1]$.
+:::
+
+::: lean def:uniform-interval
 :::
 
 Định nghĩa đòi hỏi một thứ mà ta chưa xây dựng. Nó chỉ ấn định các giá trị trên các khoảng, trong khi một tập Borel có thể phức tạp hơn nhiều so với một hợp các khoảng. Một độ đo như vậy có tồn tại không, và nó có duy nhất không? Cả hai câu trả lời đều là có.
@@ -53,6 +56,9 @@ Cho $\mathbb{P}$ là xác suất đều trên $[0, 1]$.
 2. Chẳng hạn, với $c < d$ ta có $[c, d] = (c, d) \cup \{c\} \cup \{d\}$, một hợp rời nhau. Theo phần 1 và tính cộng tính hữu hạn, $\mathbb{P}((c, d)) = \mathbb{P}([c, d]) = d - c$. Các khoảng nửa mở được xử lý tương tự.
 3. Liệt kê $C = \{x_1, x_2, \ldots\}$ không lặp lại. Khi đó $C$ là hợp rời nhau của các tập $\{x_k\}$, và tính cộng tính đếm được cho $\mathbb{P}(C) = \sum_k 0 = 0$. Các số hữu tỉ trong $[0, 1]$ tạo thành một tập đếm được.
 4. Đây chính là tính cộng tính đếm được, với các giá trị của phần 2.
+:::
+
+::: lean prop:ps-uniform-consequences
 :::
 
 Thoạt nhìn, phần 3 gây ngạc nhiên. Các số hữu tỉ có mặt ở khắp nơi trong $[0, 1]$: mỗi khoảng, dù ngắn đến đâu, cũng chứa một số hữu tỉ. Vậy mà một điểm đều là số hữu tỉ với xác suất 0. Các số vô tỉ có xác suất 1.
@@ -92,6 +98,9 @@ $$ \frac{\ell / 2}{\pi d / 4} = \frac{2 \ell}{\pi d} . $$
 4. | lấy $x$ đều trong $[0, d/2]$ và một góc $\theta$ đều trong $[0, \pi/2]$
 5. | nếu $x \le \frac{\ell}{2} \sin\theta$ thì đặt $h = h + 1$
 6. trả về ước lượng $2 \ell n / (d h)$ của $\pi$
+:::
+
+::: lean alg:buffon
 :::
 
 Hàm Go dưới đây chạy vòng lặp của @alg:buffon. Hàm không dùng $\pi$ để lấy góc: nó lấy một điểm của hình vuông đơn vị cho đến khi điểm đó rơi vào phần tư hình tròn, và góc của điểm đó có phân phối đều. Vì vậy chương trình cho một ước lượng trung thực của $\pi$, chỉ dựa vào các cây kim.

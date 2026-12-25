@@ -1,7 +1,7 @@
 ---
 title: "Định lý Akra-Bazzi"
 source: content/D12-algorithms/03-divide-conquer/03-dac-akra-bazzi.md
-source_hash: "0d5988d4"
+source_hash: "3b17022f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ T(x) = \sum_{i=1}^{k} a_i T(b_i x) + g(x) \qquad \text{với } x > x_0 .
 $$
 :::
 
+::: lean def:dac-akra-bazzi-recurrence
+:::
+
 Điều kiện $x_0 \ge 1/b_i$ làm cho $b_i x \ge 1$ với $x > x_0$, để hệ thức truy hồi chỉ dùng các giá trị của $T$ trên $[1, \infty)$. Hàm $g$ không được thay đổi quá nhanh, theo nghĩa sau.
 
 ::: definition def:dac-polynomial-growth (Tăng trưởng đa thức)
@@ -26,6 +29,9 @@ Một hàm $g$ từ $[1, \infty)$ vào $[0, \infty)$ có tăng trưởng đa th�
 $$
 c_1 g(x) \le g(u) \le c_2 g(x) \qquad \text{khi } x \ge x_1 \text{ và } bx \le u \le x .
 $$
+:::
+
+::: lean def:dac-polynomial-growth
 :::
 
 Mỗi hàm $x^c (\log x)^d$ với $c \ge 0$ và $d \ge 0$ có tăng trưởng đa thức, và mỗi hằng số dương cũng vậy. Hàm $2^x$ thì không, vì $2^{x/2}/2^x = 2^{-x/2}$ dần tới 0.
@@ -40,7 +46,7 @@ Hàm $\varphi(p) = \sum_i a_i b_i^p$ với ba hệ thức truy hồi, và đư�
 
 Với một phần, $a b^p = 1$ cho $p = \log_{1/b} a$, số mũ của các lá trong định lý thợ. Trong trường hợp tổng quát, $x^p$ là một số đếm có trọng số của các lá của cây đệ quy, và tích phân dưới đây cộng công việc $g$ của mọi mức.
 
-::: theorem thm:dac-akra-bazzi (Định lý Akra-Bazzi)
+::: theorem thm:dac-akra-bazzi (Định lý Akra-Bazzi) {lean="none: Mathlib chỉ có định lý Akra-Bazzi cho các hệ thức truy hồi trên các số tự nhiên, với một tổng thay cho tích phân"}
 Giả sử $T$ thỏa một hệ thức truy hồi Akra-Bazzi (@def:dac-akra-bazzi-recurrence) có hàm $g$ với tăng trưởng đa thức (@def:dac-polynomial-growth), và gọi $p$ là số thực với $\sum_i a_i b_i^p = 1$. Khi đó
 $$
 T(x) = \Theta\Bigl( x^p \Bigl( 1 + \int_1^x \frac{g(u)}{u^{p+1}} \, du \Bigr) \Bigr) .

@@ -1,0 +1,12 @@
+key: daubechiesgrossmannmeyer1986
+type: article
+authors: [Ingrid Daubechies, A. Grossmann, Y. Meyer]
+title: Painless nonorthogonal expansions
+journal: Journal of Mathematical Physics
+volume: 27
+number: 5
+year: 1986
+pages: 1271-1283
+doi: 10.1063/1.527388
+open: false
+note: Constructs tight frames of moved and modulated windows with compact support, and frames of wavelets.

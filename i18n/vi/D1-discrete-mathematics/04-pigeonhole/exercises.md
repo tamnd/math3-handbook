@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/04-pigeonhole/exercises.md
-source_hash: "7da20355"
+source_hash: "f35c0259"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ Trong Lean với Mathlib, `Fintype.exists_ne_map_eq_of_card_lt` nói rằng nế
 1. Phát biểu và chứng minh trong Lean rằng mỗi hàm `f : Fin 13 → Fin 12` đều thỏa mãn `f a = f b` với hai phần tử `a ≠ b` nào đó: trong 13 người, có hai người có sinh nhật trong cùng một tháng.
 2. Phát biểu và chứng minh rằng không có `f : Fin (n + 1) → Fin n` nào là đơn ánh.
 3. Phát biểu và chứng minh rằng mỗi hàm `f : ℕ → Fin 10` đều có một thớ `f ⁻¹' {d}` vô hạn, như với các chữ số của $\pi$ ở Mục 6.
+:::
+
+::: lean exr:pig-lean
 :::
 
 ::: exercise exr:pig-erdos-szekeres-full {level=3 source=erdos1935}

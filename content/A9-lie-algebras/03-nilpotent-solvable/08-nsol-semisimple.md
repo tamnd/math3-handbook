@@ -8,6 +8,9 @@ The field $k$ is any field until the examples, which are over $\mathbb{C}$.
 A Lie algebra $L$ of finite dimension is a **semisimple Lie algebra** when $L \ne 0$ and $\operatorname{Rad} L = 0$.
 :::
 
+::: lean def:nsol-semisimple
+:::
+
 ::: example ex:nsol-semisimple-examples (Semisimple or not)
 1. Let $L$ be simple, as in Chapter 1: $L$ is not abelian, and its only ideals are $0$ and $L$. Then $[L, L]$ is a nonzero ideal, so $[L, L] = L$ and $L^{(i)} = L$ for all $i$. So $L$ is not solvable, and $\operatorname{Rad} L$ is $0$. Thus each simple Lie algebra is semisimple. In particular $\mathfrak{sl}_2$ is semisimple when $k$ has characteristic other than $2$.
 2. A solvable algebra $L \ne 0$, such as $\mathfrak{b}_n$ or $\mathfrak{n}_n$, has $\operatorname{Rad} L = L$, so it is not semisimple.
@@ -18,7 +21,7 @@ A Lie algebra $L$ of finite dimension is a **semisimple Lie algebra** when $L \n
 The hypothesis on the characteristic in item 1 matters. If $k$ has characteristic $2$, then $[h, e] = 2e = 0$ and $[h, f] = -2f = 0$ in $\mathfrak{sl}_2$, and $[e, f] = h$. So $h$ is central, and $\mathfrak{sl}_2$ is the Heisenberg algebra. It is nilpotent, and $\operatorname{Rad} \mathfrak{sl}_2 = \mathfrak{sl}_2$.
 :::
 
-::: proposition prop:nsol-quotient-semisimple (The quotient by the radical)
+::: proposition prop:nsol-quotient-semisimple (The quotient by the radical) {lean="none: Mathlib has the radical but does not state that the quotient by it is semisimple"}
 Let $L$ be a Lie algebra of finite dimension that is not solvable. Then $L/\operatorname{Rad} L$ is semisimple.
 :::
 
@@ -32,6 +35,9 @@ Let $L \ne 0$ be a Lie algebra of finite dimension. Then $L$ is semisimple if an
 
 ::: proof
 An abelian ideal is solvable, so it lies in $\operatorname{Rad} L$. Thus if $L$ is semisimple, every abelian ideal is $0$. Conversely, suppose that $R = \operatorname{Rad} L \ne 0$. Since $R$ is solvable, some derived term $R^{(m)}$ is not $0$ while $R^{(m+1)} = 0$. Each $R^{(i)}$ is an ideal of $L$, by induction on $i$, since $[I, J]$ is an ideal of $L$ when $I$ and $J$ are ideals (@sec:nsol-solvable). So $R^{(m)}$ is a nonzero ideal of $L$, and $[R^{(m)}, R^{(m)}] = R^{(m+1)} = 0$ shows that it is abelian.
+:::
+
+::: lean prop:nsol-no-abelian
 :::
 
 @exr:nsol-no-abelian replaces abelian ideals by nilpotent ideals.

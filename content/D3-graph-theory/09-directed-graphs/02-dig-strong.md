@@ -62,7 +62,7 @@ Input: a directed graph $D$. For each vertex $v$ not yet reached, call $\operato
 
 The number $\operatorname{low}(v)$ is the least index that the search can see from the vertices below $v$ by one arc to a vertex on the stack. The search reaches the vertices of a strong component $C$ for the first time at one of them, which we call the [root]{.idx} of $C$. While $\operatorname{visit}(r)$ runs for the root $r$, every other vertex of $C$ can be reached from $r$ along vertices not yet reached. So every vertex of $C$ is reached inside $\operatorname{visit}(r)$, as a descendant of $r$ in the tree of the search.
 
-::: proposition prop:dig-tarjan (Tarjan's algorithm is correct)
+::: proposition prop:dig-tarjan (Tarjan's algorithm is correct) {lean="none: a statement about Tarjan's algorithm, and Mathlib has no model of it"}
 Step 3 outputs exactly the strong components of $D$. A vertex $v$ is popped as the last vertex of a component exactly when $v$ is the root of its component, and the vertices popped with it are the other vertices of the component.
 :::
 
@@ -119,7 +119,7 @@ A **strong orientation** of a graph $G$ is an orientation of $G$ (@def:lcol-orie
 ::: lean def:dig-strong-orientation
 :::
 
-::: theorem thm:dig-robbins (Robbins's theorem)
+::: theorem thm:dig-robbins (Robbins's theorem) {lean="none: the Digraph library of Mathlib has no walks and no strong connectivity"}
 A graph with at least two vertices has a strong orientation if and only if it is 2-edge-connected.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Định lý Gauss-Markov"
 source: content/P2-statistics/12-normal-linear-model/03-nlm-gauss-markov.md
-source_hash: "6a8343bc"
+source_hash: "7c85c509"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \operatorname{Var}\mathbf{c}^{\mathsf T}\mathbf{Y} = \sigma^2\lVert \mathbf{c
 2. Kỳ vọng là $E\,C\mathbf{Y} = CX\boldsymbol{\beta} = \boldsymbol{\beta}$. Đặt $A = (X^{\mathsf T}X)^{-1}X^{\mathsf T}$ và $D = C - A$. Khi đó $DX = CX - AX = I_p - I_p = 0$. Vậy $AD^{\mathsf T} = (X^{\mathsf T}X)^{-1}(DX)^{\mathsf T} = 0$ và $DA^{\mathsf T} = 0$. Do đó
 $$ \operatorname{Cov}\tilde{\boldsymbol{\beta}} = \sigma^2 CC^{\mathsf T} = \sigma^2(A + D)(A + D)^{\mathsf T} = \sigma^2 AA^{\mathsf T} + \sigma^2 DD^{\mathsf T} = \operatorname{Cov}\hat{\boldsymbol{\beta}} + \sigma^2 DD^{\mathsf T} . $$
 Ma trận $DD^{\mathsf T}$ nửa xác định dương, vì $\mathbf{u}^{\mathsf T}DD^{\mathsf T}\mathbf{u} = \lVert D^{\mathsf T}\mathbf{u} \rVert^2 \ge 0$.
+:::
+
+::: lean thm:nlm-gauss-markov
 :::
 
 Hai phần nói cùng một điều. Phần 2 cho $\mathbf{a}^{\mathsf T}(\operatorname{Cov}\tilde{\boldsymbol{\beta}} - \operatorname{Cov}\hat{\boldsymbol{\beta}})\mathbf{a} \ge 0$, chính là phần 1 cho ước lượng $\mathbf{a}^{\mathsf T}C\mathbf{Y}$. Ngược lại, phần 1 với mọi $\mathbf{a}$ cho phần 2, theo @def:positive-semidefinite. Dạng ma trận có nhiều ứng dụng hơn. Nó nói rằng vết của $\operatorname{Cov}\tilde{\boldsymbol{\beta}}$, tức tổng các phương sai của các tọa độ, ít nhất bằng vết của bình phương tối thiểu. Nó cũng nói rằng mọi ellipsoid dạng $\{\mathbf{b} : \mathbf{b}^{\mathsf T}\Sigma^{-1}\mathbf{b} \le k\}$ của $\hat{\boldsymbol{\beta}}$ nằm bên trong ellipsoid tương ứng của $\tilde{\boldsymbol{\beta}}$ (@exr:nlm-ellipsoid-order).

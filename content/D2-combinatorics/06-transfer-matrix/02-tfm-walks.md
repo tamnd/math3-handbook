@@ -48,7 +48,7 @@ By @eq:gf-fibonacci the entry $(1, 2)$ is $\sum F_n x^n$, so $A^n$ has the entry
 
 A closed walk of length $n$ starts and ends at the same vertex. The number of closed walks that start at $i$ is $(A^n)_{ii}$, and the number of all closed walks with a marked start is the trace $\operatorname{tr}(A^n)$. Its generating function depends only on $Q$.
 
-::: theorem thm:tfm-cycle-trace (Closed walks and the logarithmic derivative)
+::: theorem thm:tfm-cycle-trace (Closed walks and the logarithmic derivative) {lean="none: needs the log derivative of `det(I - xA)` over power series, long"}
 Let $A$ be an $m \times m$ matrix and $Q(x) = \det(I - xA)$. Then
 $$ \sum_{n \ge 1} \operatorname{tr}(A^n) \, x^n = \frac{-x Q'(x)}{Q(x)} . $$ {#eq:tfm-cycle-trace}
 :::

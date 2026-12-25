@@ -12,15 +12,21 @@ A plane through $0$ cuts the sphere in a circle of radius $1$.
 A **great circle** is the intersection of $S^2$ with a plane through $0$. For a unit vector $n$, the great circle with the pole $n$ is the set $C_n = \{ x \in S^2 : \langle n, x \rangle = 0 \}$.
 :::
 
+::: lean def:sph-great-circle
+:::
+
 The vectors $n$ and $-n$ give the same great circle, so each great circle has two poles. The equator is the great circle with the poles $(0, 0, \pm 1)$, and the meridians are the great circles through these two poles. The other parallels of latitude are not great circles.
 
 ::: definition def:sph-antipodal (Antipodal points)
 The points $x$ and $-x$ of $S^2$ are **antipodal points**. The point $-x$ is the antipode of $x$, and the map $x \mapsto -x$ is the antipodal map.
 :::
 
+::: lean def:sph-antipodal
+:::
+
 If $x$ lies on a great circle, then $-x$ lies on it too, since $\langle n, -x \rangle = -\langle n, x \rangle$. So each great circle is a union of antipodal pairs.
 
-::: proposition prop:sph-great-circles-meet (Great circles and points)
+::: proposition prop:sph-great-circles-meet (Great circles and points) {lean="none: this library has not stated it yet"}
 1. Two distinct great circles meet in exactly two points, and these points are antipodal.
 2. Two points $x$ and $y$ of $S^2$ with $y \ne \pm x$ lie on exactly one great circle. Its pole is $(x \times y) / |x \times y|$.
 3. Two antipodal points lie on infinitely many great circles.
@@ -46,6 +52,9 @@ By part (1), two lines always meet, so there are no parallels. Part (3) shows th
 The **spherical distance** of two points $x$ and $y$ of $S^2$ is $d(x, y) = \arccos \langle x, y \rangle$, a number in $[0, \pi]$.
 :::
 
+::: lean def:sph-distance
+:::
+
 The distance is $0$ exactly when $x = y$, and it is $\pi$ exactly when $y = -x$. It is also a length. Let $y \ne \pm x$, and let $u$ be the unit vector in the direction of $y - \langle x, y \rangle x$, the part of $y$ orthogonal to $x$. With $d = d(x, y)$ we get $y = \cos d \, x + \sin d \, u$. The curve
 
 $$\gamma(t) = \cos t \, x + \sin t \, u, \quad 0 \le t \le d,$$
@@ -68,6 +77,9 @@ $$\langle x, z \rangle = \cos a \cos b + \sin a \sin b \, \langle u, v \rangle \
 since $\langle u, v \rangle \ge -1$ and $\sin a \sin b > 0$. The function arccos decreases on $[-1, 1]$, so $d(x, z) \le a + b$.
 
 Equality holds exactly when $\langle u, v \rangle = -1$, that is, when $v = -u$. Then $x$, $y$ and $z$ lie on the great circle through $y$ in the plane of $y$ and $u$. The point $x$ is at the angle $a$ on one side of $y$ and $z$ is at the angle $b$ on the other side, so $y$ lies on the arc $xz$.
+:::
+
+::: lean thm:sph-triangle-inequality
 :::
 
 So $(S^2, d)$ is a metric space, and the arcs of great circles are its shortest paths. They play the part of the segments of the plane.

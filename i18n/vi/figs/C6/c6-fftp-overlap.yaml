@@ -1,0 +1,3 @@
+# The labels of figs/C6/c6-fftp-overlap.py in Vietnamese.
+# Alt: Năm hàng trên cùng một trục từ 0 đến 68. Hàng đầu: 60 mẫu vẽ thành các thanh đứng, với các đường cắt thẳng đứng nét đứt tại 20 và 40. Ba hàng tiếp theo: các khối đã lọc, mỗi khối dài 28, bắt đầu tại 0, 20 và 40. Mỗi khối đi lên ở chỗ bắt đầu và đi xuống ở chỗ kết thúc. Hàng cuối: tổng của chúng, một đường cong trơn. Các chỗ từ 20 đến 27 và từ 40 đến 47 được tô bóng.
+# All labels of this figure are formulas, so the map is empty.

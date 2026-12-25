@@ -8,8 +8,14 @@ An [[inner-product|inner product]] on a vector space measures lengths and angles
 A **Riemannian metric** on a smooth manifold $M$ is a smooth symmetric covariant $2$-tensor field $g$ on $M$ that is positive definite at each point: $g_p(v, v) > 0$ for each $p \in M$ and each $v \ne 0$ in $T_pM$.
 :::
 
+::: lean def:tlie-riemannian-metric
+:::
+
 ::: definition def:tlie-riemannian-manifold (Riemannian manifold)
 A **Riemannian manifold** is a pair $(M, g)$ of a smooth manifold $M$ and a Riemannian metric $g$ on $M$.
+:::
+
+::: lean def:tlie-riemannian-manifold
 :::
 
 We write $\langle v, w \rangle_g = g_p(v, w)$ and $\lvert v \rvert_g = \sqrt{g_p(v, v)}$ for $v, w \in T_pM$. In a chart,
@@ -20,7 +26,7 @@ with the symmetric products of @eq:tlie-symmetric-product. At each point the mat
 
 Most metrics in this chapter come from $\mathbb{R}^N$. A tangent vector of a submanifold of $\mathbb{R}^N$ is a vector of $\mathbb{R}^N$, so the dot product measures it. In general, a metric pulls back along each immersion (@def:sie-immersion).
 
-::: proposition prop:tlie-induced-metric (Induced metrics)
+::: proposition prop:tlie-induced-metric (Induced metrics) {lean="none: this library has not stated it yet"}
 Let $F \colon M \to N$ be an immersion and $h$ a Riemannian metric on $N$. Then $F^*h$ is a Riemannian metric on $M$. In particular, an embedded submanifold $M \subseteq \mathbb{R}^N$ has the metric $\iota^*\bar{g}$, with $\iota^*\bar{g}(v, w) = v \cdot w$ for $v, w \in T_pM \subseteq \mathbb{R}^N$. If $\psi$ is the inverse of a chart of $M$, its components are
 $$ g_{ij} = \frac{\partial \psi}{\partial u^i} \cdot \frac{\partial \psi}{\partial u^j} . $$ {#eq:tlie-induced-components}
 :::
@@ -31,7 +37,7 @@ The tensor field $F^*h$ is smooth and symmetric, by @eq:tlie-pullback-tensor. Fo
 
 The metric $\iota^*\bar{g}$ is the **induced metric** of the submanifold. The **round metric** of the sphere $S^n$ is the metric induced from $\mathbb{R}^{n + 1}$. In longitude and latitude $(\theta, \varphi)$ it is $\cos^2\varphi \, d\theta^2 + d\varphi^2$, by @eq:tlie-induced-components, which is @eq:ffm-sphere of G3. In the stereographic chart it has a simple form.
 
-::: proposition prop:tlie-round-metric (The round metric in the stereographic chart)
+::: proposition prop:tlie-round-metric (The round metric in the stereographic chart) {lean="none: this library has not stated it yet"}
 In the stereographic chart $\varphi_N$ of @eq:smf-stereographic, with the coordinates $(u, v)$, the round metric of $S^2$ is
 $$ g = \frac{4 \, (du^2 + dv^2)}{(1 + u^2 + v^2)^2} . $$ {#eq:tlie-round-metric}
 :::
@@ -62,7 +68,7 @@ Both are metrics on one manifold, the torus $T^2$, with the same angle charts. I
 
 Inner products on a vector space form a convex cone. If $g_1$ and $g_2$ are inner products and $s, t \ge 0$ are not both $0$, then $s g_1 + t g_2$ is an inner product, since $s g_1(v, v) + t g_2(v, v) > 0$ for $v \ne 0$. A partition of unity takes such sums of local metrics.
 
-::: theorem thm:tlie-metric-exists (Existence of Riemannian metrics)
+::: theorem thm:tlie-metric-exists (Existence of Riemannian metrics) {lean="none: this library has Riemannian metrics and smooth partitions of unity, but not this result"}
 Every smooth manifold $M$ has a Riemannian metric.
 :::
 
@@ -84,6 +90,9 @@ A metric on $S^1$ glued from two charts, in the angle $\theta$. (a) A partition 
 Let $(M, g)$ be a Riemannian manifold, and let $\gamma \colon [a, b] \to M$ be piecewise smooth. Its length is
 $$ L_g(\gamma) = \int_a^b \lvert \gamma'(t) \rvert_g \, dt , $$ {#eq:tlie-length}
 the sum of the integrals over the intervals of a partition on which $\gamma$ is smooth.
+:::
+
+::: lean def:tlie-length
 :::
 
 In a chart, $\lvert \gamma'(t) \rvert_g = \big( \sum_{i, j} g_{ij}(\gamma(t)) \, (\gamma^i)'(t) \, (\gamma^j)'(t) \big)^{1/2}$. A change of parameter does not change the length, by the substitution rule, since the speed is multiplied by $\lvert \phi'(s) \rvert$. For the induced metric of a submanifold of $\mathbb{R}^N$, $\lvert \gamma'(t) \rvert_g$ is the Euclidean length of $\gamma'(t)$. So $L_g(\gamma)$ is the [[arc-length|arc length]] of $\gamma$ as a curve in $\mathbb{R}^N$, and on a surface of G3 it is the length of @def:ffm-length. In the stereographic chart, the circle of radius $\rho$ about $0$ has the speed $2\rho/(1 + \rho^2)$ for the metric @eq:tlie-round-metric when it is run as $t \mapsto (\rho\cos t, \rho\sin t)$, with the speed $\rho$ in the plane. So its length on $S^2$ is $4\pi\rho/(1 + \rho^2)$. This is a circle of latitude, and the unit circle is the equator, of length $2\pi$.
@@ -170,13 +179,16 @@ Let $(M, g)$ be a connected Riemannian manifold. The **Riemannian distance** of 
 $$ d_g(p, q) = \inf \{ L_g(\gamma) : \gamma \text{ is a piecewise smooth curve from } p \text{ to } q \} . $$ {#eq:tlie-distance}
 :::
 
+::: lean def:tlie-riemannian-distance
+:::
+
 On $\mathbb{R}^n$ with $\bar{g}$, $d_g(p, q) = \lVert p - q \rVert$, since the segment is the shortest curve. On the round $S^2$ the distance is the angle $\arccos(p \cdot q)$ between the two points, the length of the shorter arc of a great circle (@exr:tlie-sphere-distance). @fig:tlie-distance compares this arc with another curve between the same two points.
 
 ::: figure fig:tlie-distance {fig=g4-tlie-distance width=1.0}
 Two curves on the round $S^2$ between the points $p$ and $q$ of the latitude $45°$ whose longitudes differ by $90°$. (a) The arc of the circle of latitude, of length $\pi/(2\sqrt{2}) \approx 1.1107$, and the arc of the great circle through $p$ and $q$, of length $\pi/3 \approx 1.0472$. (b) The same curves in the stereographic chart, where the great circle is an arc of a circle and the circle of latitude is an arc about the origin. The great circle looks longer in the chart, but the metric @eq:tlie-round-metric weighs it less.
 :::
 
-::: theorem thm:tlie-distance-metrizes (The Riemannian distance gives the topology)
+::: theorem thm:tlie-distance-metrizes (The Riemannian distance gives the topology) {lean="none: the proof is long and is left to a later pass"}
 Let $(M, g)$ be a connected Riemannian manifold. Then $d_g$ is a [[metric-space|metric]] on $M$, and the open sets of the metric space $(M, d_g)$ are the open sets of $M$.
 :::
 
@@ -199,6 +211,9 @@ Each manifold has a metric by @thm:tlie-metric-exists, and each of its component
 
 ::: definition def:tlie-isometry (Isometry)
 Let $(M, g)$ and $(N, h)$ be Riemannian manifolds. An **isometry of Riemannian manifolds** is a diffeomorphism $F \colon M \to N$ with $F^*h = g$, so that $\langle dF_p v, dF_p w \rangle_h = \langle v, w \rangle_g$ for all $p$ and all $v, w \in T_pM$. A local diffeomorphism with $F^*h = g$ is a local isometry.
+:::
+
+::: lean def:tlie-isometry
 :::
 
 An isometry keeps the lengths of curves, since $\lvert (F \circ \gamma)'(t) \rvert_h = \lvert dF(\gamma'(t)) \rvert_h = \lvert \gamma'(t) \rvert_g$. It maps the curves from $p$ to $q$ onto the curves from $F(p)$ to $F(q)$, so it keeps distances: $d_h(F(p), F(q)) = d_g(p, q)$. The isometries of $(M, g)$ onto itself form a group under composition.

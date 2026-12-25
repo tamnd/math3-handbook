@@ -1,0 +1,5 @@
+title: "List decoding: the Sudan and Guruswami-Sudan algorithms"
+budget: 26
+concepts: [decoding-radius, list-decoding, johnson-bound, list-decoding-capacity, weighted-degree, sudan-algorithm, hasse-derivative, point-multiplicity, guruswami-sudan-algorithm]
+figures: [d5-ldec-opening, d5-ldec-ball, d5-ldec-johnson, d5-ldec-tradeoff, d5-ldec-sudan, d5-ldec-monomials, d5-ldec-multiplicity, d5-ldec-gs-radius, d5-ldec-roots, d5-ldec-folded]
+sources: [elias1957, wozencraft1958, johnson1962, sudan1997, guruswamisudan1999, rothruckenstein2000, koettervardy2003, goldreichlevin1989, parvaresh2005, guruswamirudra2008, alrabiah2025, kumarronzewi2026, brakensiek2026, roth2006]

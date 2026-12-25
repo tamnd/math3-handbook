@@ -18,6 +18,9 @@ If $u + W = u' + W$ and $v + W = v' + W$, then $(u + v) + W = (u' + v') + W$ and
 By @prop:quo-coset-equal, $u - u'$ and $v - v'$ lie in $W$. Then $(u + v) - (u' + v') = (u - u') + (v - v')$ lies in $W$, since $W$ is closed under sums, and $cu - cu' = c(u - u')$ lies in $W$, since $W$ is closed under multiples. By @prop:quo-coset-equal again, the cosets are equal.
 :::
 
+::: lean prop:quo-well-defined
+:::
+
 @fig:quo-coset-sum shows the proof for a line $W$ in the plane. Two choices of representatives give two different vectors $u + v$ and $u' + v'$, but both lie on the same parallel line.
 
 ::: figure fig:quo-coset-sum {fig=a2-quo-coset-sum width=0.8}
@@ -28,10 +31,16 @@ Adding the cosets $u + W$ and $v + W$ of the line $W$ spanned by $(1, 1)$. The r
 The set of the cosets of $W$ in $V$, with the operations @eq:quo-operations, is the **quotient space** $V/W$, read "$V$ modulo $W$".
 :::
 
+::: lean def:quo-quotient-space
+:::
+
 The eight rules of a vector space (@def:vector-space) hold in $V/W$ because they hold in $V$: each rule for cosets is the same rule for representatives. The zero of $V/W$ is the coset $0 + W = W$, and the negative of $v + W$ is $-v + W$. Note that $v + W$ is the zero of $V/W$ exactly when $v$ is in $W$.
 
 ::: definition def:quo-quotient-map (Quotient map)
 The **quotient map** $q \colon V \to V/W$ sends $v$ to $v + W$.
+:::
+
+::: lean def:quo-quotient-map
 :::
 
 By @eq:quo-operations, $q(u + v) = q(u) + q(v)$ and $q(cv) = c\,q(v)$, so $q$ is linear. It is onto, since each coset $v + W$ is $q(v)$, and its kernel is $W$. It is the quotient map of F1 (@def:quotient-set) for the relation $u - v \in W$, now a linear map.
@@ -76,7 +85,7 @@ for i, col := range w.Pivots {
 }
 ```
 
-::: proposition prop:quo-normal-form (The normal form)
+::: proposition prop:quo-normal-form (The normal form) {lean="none: the normal form uses the pivot columns of a basis of W in reduced row echelon form, which Mathlib does not have"}
 The normal form of $v$ lies in $v + W$ and is zero in each pivot column. Two vectors $u$ and $v$ lie in the same coset exactly when their normal forms are equal.
 :::
 

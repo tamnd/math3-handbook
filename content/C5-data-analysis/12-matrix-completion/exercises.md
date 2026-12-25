@@ -83,3 +83,6 @@ theorem mcp_rank_gram {m n : Type*} [Fintype m] [Fintype n] (X : Matrix m n ℝ)
   sorry
 ```
 :::
+
+::: lean exr:mcp-lean-rank
+:::

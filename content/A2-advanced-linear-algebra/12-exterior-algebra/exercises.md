@@ -92,8 +92,14 @@ In Mathlib the exterior power is `⋀[R]^n M`, and `exteriorPower.finrank_eq` sa
 2. Which part of @thm:wedge-basis does this check?
 :::
 
+::: lean exr:wedge-lean-finrank
+:::
+
 ::: exercise exr:wedge-lean-dependent {level=2 lean=true}
 In Mathlib an alternating map of the vectors $v : \iota \to M$ is a term of `M [⋀^ι]→ₗ[R] N`. Find the lemma `AlternatingMap.map_linearDependent` and use it to prove: if `f : M [⋀^Fin 3]→ₗ[ℚ] N` and `¬ LinearIndependent ℚ v`, then `f v = 0`. Which part of @prop:wedge-alternating-rules is this?
+:::
+
+::: lean exr:wedge-lean-dependent
 :::
 
 ::: exercise exr:wedge-go-volume {level=2 compute=true}

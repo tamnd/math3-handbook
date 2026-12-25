@@ -11,6 +11,9 @@ Let $f = x^n + c_{n-1}x^{n-1} + \dots + c_1x + c_0 \in \mathbb{F}_2[x]$. The **l
 $$ (c_0s_{n-1},\ s_0 + c_1s_{n-1},\ s_1 + c_2s_{n-1},\ \dots,\ s_{n-2} + c_{n-1}s_{n-1}) . $$
 :::
 
+::: lean def:ffld-lfsr
+:::
+
 Each bit moves up one cell, and the bit leaving the top cell is added into the cells $i$ with $c_i = 1$. In hardware this is a row of flip-flops and a few XOR gates.
 
 The algebra is multiplication by $x$. Read the state as the class $s = s_0 + s_1x + \dots + s_{n-1}x^{n-1}$ in $\mathbb{F}_2[x]/(f)$. Then
@@ -21,7 +24,7 @@ and $x^n = c_0 + c_1x + \dots + c_{n-1}x^{n-1}$ modulo $f$, since $-1 = 1$. So o
 Top: the register of $f = x^4 + x + 1$, with cells $s_0, \dots, s_3$. The bit of $s_3$ returns to $s_0$ and is added into $s_1$. Bottom: the fifteen states from $1000$, the class 1, written $s_0s_1s_2s_3$. The state after $k$ steps is $x^k$ modulo $f$, the register passes through every nonzero state once, and after 15 steps it returns to $1000$.
 :::
 
-::: proposition prop:ffld-lfsr-period (The period of a register)
+::: proposition prop:ffld-lfsr-period (The period of a register) {lean="none: the statement needs the order of x in F_2[x]/(f) and the period of a register, and the proof is left to a later pass"}
 Let $f \in \mathbb{F}_2[x]$ have degree $n$ and $f(0) = 1$.
 
 1. The class of $x$ is a unit in $\mathbb{F}_2[x]/(f)$, and the register started at the state $1$ returns to it for the first time after $e$ steps, where $e$ is the order of $x$.

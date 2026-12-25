@@ -1,7 +1,7 @@
 ---
 title: "Phép nhân nhanh các số nguyên"
 source: content/D12-algorithms/03-divide-conquer/05-dac-karatsuba.md
-source_hash: "2ad19c6c"
+source_hash: "65d5486f"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ Với $s = 1$, @alg:dac-karatsuba thực hiện đúng $3^k = n^{\log_2 3}$ tíc
 Thuật toán đúng theo quy nạp mạnh theo $n$, nhờ đẳng thức cho số hạng giữa. Gọi $K(n)$ là số tích chữ số với $n = 2^k$. Khi đó $K(1) = 1$ và $K(2^k) = 3K(2^{k-1})$, nên $K(2^k) = 3^k$, và $3^k = 2^{k \log_2 3} = n^{\log_2 3}$. Với mọi $n$, số bước thỏa $T(n) = T(\lfloor n/2 \rfloor) + 2T(\lceil n/2 \rceil) + \Theta(n)$, vì các tổng, các hiệu và các phép dịch cần $\Theta(n)$ bước. Đây là một hệ thức truy hồi Akra-Bazzi có phần nguyên trên và $\sum_i a_i b_i^p = 3 \cdot 2^{-p}$. Vậy $p = \log_2 3$, và tích phân của @thm:dac-akra-bazzi bị chặn, như trong @ex:dac-master-case.
 :::
 
+::: lean thm:dac-karatsuba
+:::
+
 @fig:dac-karatsuba so sánh hai số đếm. Tại $n = 1024$, phương pháp ở trường thực hiện 1,048,576 tích chữ số và phương pháp Karatsuba thực hiện 59,049, ít hơn khoảng 18 lần. Mỗi lời gọi cũng thực hiện các phép cộng, và chúng làm cho chi phí thực lớn hơn số tích. Trong gói Go với $s = 32$, phương pháp này nhanh hơn phương pháp ở trường từ khoảng 256 chữ số trong cơ số $10^4$.
 
 ::: figure fig:dac-karatsuba {fig=d12-dac-karatsuba width=0.7}
@@ -79,7 +82,7 @@ Năm 1963, A. L. Toom tách mỗi số thành ba phần [@knuth1997, Section 4.3
 Năm 1971, A. Schönhage và V. Strassen nhân với $O(n \log n \log \log n)$ phép toán bit [@schonhage1971]. Phương pháp của họ dùng biến đổi Fourier nhanh của @sec:dac-fft. Năm 2021, D. Harvey và J. van der Hoeven đạt tới $O(n \log n)$ phép toán bit [@harvey2021]. @fig:dac-multiplication-history cho thấy các số mũ theo năm.
 
 ::: figure fig:dac-multiplication-history {fig=d12-dac-multiplication-history width=0.8}
-Số mũ của phương pháp tốt nhất đã biết để nhân hai số có $n$ chữ số, theo năm. Nó là 2 với phương pháp ở trường, $\log_2 3$ với Karatsuba (1962) và $\log_3 5$ với Toom (1963). Nó là 1 với các thừa số $\log n \log \log n$ (1971) và $\log n$ (2021). Đường cong nét đứt cho thấy các số mũ $\log_k(2k - 1)$ của cách tách của Toom thành $k$ phần, được vẽ không có năm.
+Số mũ của phương pháp tốt nhất đã biết để nhân hai số có $n$ chữ số, theo năm, tính đến năm 2021. Nó là 2 với phương pháp ở trường, $\log_2 3$ với Karatsuba (1962) và $\log_3 5$ với Toom (1963). Nó là 1 với các thừa số $\log n \log \log n$ (1971) và $\log n$ (2021). Đường cong nét đứt cho thấy các số mũ $\log_k(2k - 1)$ của cách tách của Toom thành $k$ phần, được vẽ không có năm.
 :::
 
 ::: check chk:dac-karatsuba

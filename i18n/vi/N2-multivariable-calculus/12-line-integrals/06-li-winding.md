@@ -1,7 +1,7 @@
 ---
 title: Trường góc và số vòng quấn
 source: content/N2-multivariable-calculus/12-line-integrals/06-li-winding.md
-source_hash: "3fd92f41"
+source_hash: "81311701"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,9 +36,12 @@ Trường góc $\mathbf{A}$ là một trường đóng trên $\mathbb{R}^2 \setm
 Ở trên ta đã chứng tỏ rằng $\mathbf{A}$ đóng. Nếu $\mathbf{A}$ bảo toàn, thì tích phân đường của nó dọc theo mỗi đường cong đóng sẽ bằng 0 theo @thm:gradient-theorem. Theo @eq:li-angle-circle, tích phân đường của nó dọc theo đường tròn đơn vị bằng $2\pi$.
 :::
 
+::: lean prop:angle-form-not-exact
+:::
+
 Vậy @thm:poincare-lemma không đúng trên $\mathbb{R}^2 \setminus \{\mathbf{0}\}$. Trên một tập không có lỗ đó, trường có một hàm thế, là góc của tọa độ cực, và điều này giải thích tên gọi của trường.
 
-::: proposition prop:li-angle-potential (Góc là một hàm thế)
+::: proposition prop:li-angle-potential (Góc là một hàm thế) {lean="none: chứng minh cần đạo hàm của góc trên mặt phẳng bỏ đi nửa trục x âm, và chứng minh này dài"}
 Cho $U = \mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$ là mặt phẳng bỏ đi nửa âm của trục $x$ và gốc tọa độ. Mỗi điểm của $U$ có dạng $(r\cos\theta, r\sin\theta)$ với $r > 0$ và một $\theta \in (-\pi, \pi)$ duy nhất. Hàm $\theta \colon U \to (-\pi, \pi)$ thuộc lớp $C^1$, và $\nabla \theta = \mathbf{A}$ trên $U$.
 :::
 
@@ -57,13 +60,16 @@ Cho $\boldsymbol{\gamma}$ là một đường cong đóng trơn từng khúc tro
 $$ w(\boldsymbol{\gamma}, \mathbf{p}) = \frac{1}{2\pi} \oint_{\boldsymbol{\gamma}} \mathbf{A}_{\mathbf{p}} \cdot d\mathbf{r} = \frac{1}{2\pi} \oint_{\boldsymbol{\gamma}} \frac{-(y - p_2) \, dx + (x - p_1) \, dy}{(x - p_1)^2 + (y - p_2)^2} . $$ {#eq:li-winding}
 :::
 
+::: lean def:winding-number
+:::
+
 Theo @eq:li-angle-circle, đường tròn quanh $\mathbf{p}$, đi một lần ngược chiều kim đồng hồ, có số vòng quấn quanh $\mathbf{p}$ bằng 1. Đi $n$ lần, nó có số vòng quấn $n$. Đi theo chiều kim đồng hồ, nó có số vòng quấn $-1$, theo @thm:line-integral-reparametrization. @fig:li-winding-number cho thấy một đường cong có ba số vòng quấn khác nhau.
 
 ::: figure fig:li-winding-number {fig=n2-winding-number width=0.7}
 Đường ốc sên $\boldsymbol{\gamma}(t) = (r\cos t, r\sin t)$ với $r = \frac12 + \cos t$, $0 \le t \le 2\pi$. Nó đi hai vòng quanh điểm $\mathbf{p}_1$ trong vòng nhỏ bên trong, một vòng quanh điểm $\mathbf{p}_2$ nằm giữa hai vòng, và không đi quanh điểm $\mathbf{p}_3$ ở bên ngoài. Các số cạnh các điểm là các số vòng quấn $w(\boldsymbol{\gamma}, \mathbf{p}_i)$.
 :::
 
-::: theorem thm:winding-integer (Số vòng quấn là một số nguyên)
+::: theorem thm:winding-integer (Số vòng quấn là một số nguyên) {lean="none: chứng minh cần một cách chọn góc liên tục dọc theo đường cong, và chứng minh này dài"}
 Cho $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ là một đường cong đóng trơn từng khúc và cho $\mathbf{p}$ là một điểm không nằm trên vết của nó. Khi đó $w(\boldsymbol{\gamma}, \mathbf{p})$ là một số nguyên.
 :::
 
@@ -85,7 +91,7 @@ Vậy $\mathbf{q}$ là hằng trên mỗi khúc, và vì nó liên tục, nó l�
 
 Hàm $\theta$ trong chứng minh là một góc liên tục dọc theo đường cong. Số vòng quấn là tổng độ thay đổi của nó chia cho $2\pi$.
 
-::: proposition prop:li-winding-rules (Các quy tắc cho số vòng quấn)
+::: proposition prop:li-winding-rules (Các quy tắc cho số vòng quấn) {lean="none: chứng minh các quy tắc 2 và 3 cần một hàm thế của trường góc trên một nửa mặt phẳng, và chứng minh này dài"}
 Cho $\boldsymbol{\gamma}$ là một đường cong đóng trơn từng khúc trong $\mathbb{R}^2$ và cho $\mathbf{p}$ là một điểm không nằm trên vết của nó.
 
 1. $w(-\boldsymbol{\gamma}, \mathbf{p}) = -w(\boldsymbol{\gamma}, \mathbf{p})$.

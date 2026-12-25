@@ -12,6 +12,9 @@ $$ \hat\theta_n = \frac1n \sum_{k=1}^{n} h(X_k) . $$
 With the sample variance $s_n^2 = \frac{1}{n - 1} \sum_{k=1}^{n} \big( h(X_k) - \hat\theta_n \big)^2$, the number $s_n / \sqrt n$ is the [standard error]{.idx} of the estimate.
 :::
 
+::: lean def:monte-carlo-estimator
+:::
+
 The estimator covers many cases. A probability $\mathbb{P}(X \in A)$ is the mean of $h = \mathbf{1}_A$. An integral $\int_0^1 h(u) \, du$ is $\mathbb{E}[h(U)]$ for a uniform $U$.
 
 ::: theorem thm:monte-carlo-error (The error of a Monte Carlo estimate)
@@ -25,6 +28,9 @@ $$ \mathbb{P}\Big( |\hat\theta_n - \theta| \le z \frac{\sigma}{\sqrt n} \Big) \t
 
 ::: proof
 The variables $Y_k = h(X_k)$ are independent with the law of $h(X)$ (@prop:jd-functions-independent), with the mean $\theta$ and the variance $\sigma^2$. Part 1 is linearity of expectation and @thm:variance-of-sum for independent variables: $\operatorname{Var}(\hat\theta_n) = \frac{1}{n^2} \cdot n \sigma^2$. Part 2 is the strong law of large numbers (@thm:strong-law) for the $Y_k$. For part 3, the standardized sum $Z_n = \sqrt n (\hat\theta_n - \theta) / \sigma$ converges in distribution to $\mathcal N(0, 1)$ by @thm:clt. Since $\Phi$ is continuous, $\mathbb{P}(-z \le Z_n \le z) \to \Phi(z) - \Phi(-z) = 2\Phi(z) - 1$.
+:::
+
+::: lean thm:monte-carlo-error
 :::
 
 In practice $\sigma$ is unknown, and the program uses $s_n$ in its place. The interval $\hat\theta_n \pm 1.96 \, s_n / \sqrt n$ then has the asymptotic level $0.95$, as @def:confidence-interval and the remark after it say.
@@ -75,6 +81,9 @@ If $h$ is monotone, then $\rho \le 0$, so $\operatorname{Var}(A) \le \frac{\sigm
 The variables $h(U)$ and $h(1 - U)$ have the same law, so the same variance $\sigma^2$. By @thm:variance-of-sum,
 $$ \operatorname{Var}(A) = \frac14 \big( \sigma^2 + \sigma^2 + 2 \rho \sigma^2 \big) = \frac{\sigma^2}{2} (1 + \rho) . $$
 We leave the proof of $\rho \le 0$ for a monotone $h$ to @exr:sim-antithetic-monotone.
+:::
+
+::: lean prop:sim-antithetic
 :::
 
 A pair costs two evaluations of $h$. The fair comparison is with the mean of two independent samples, of the variance $\frac{\sigma^2}{2}$. So antithetic pairs reduce the variance by the factor $1 + \rho$, and they help exactly when $\rho < 0$. For a function $h$ that is far from monotone the method can lose: for $h(u) = (u - \frac12)^2$, $h(1 - u) = h(u)$, and $\rho = 1$.

@@ -1,7 +1,7 @@
 ---
 title: Dãy khớp và hàm tử khớp
 source: content/F6-category-theory/09-abelian-categories/05-abc-exact.md
-source_hash: "5735b743"
+source_hash: "2696d943"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Gói kiểm tra tính khớp của một dãy các ánh xạ giữa các nhóm a
 4. trả về đúng
 :::
 
+::: lean alg:abc-exact
+:::
+
 Bước 2 áp dụng $f_k$ cho $|A_k|$ phần tử của $A_k$ và $f_{k + 1}$ cho $|A_{k + 1}|$ phần tử của $A_{k + 1}$. Vậy chi phí là $O(|A_1| + \dots + |A_m|)$ lần tính giá trị của các ma trận. Một dãy khớp ngắn còn cần $f_1$ là đơn cấu và $f_m$ là toàn cấu, và các phương thức `IsMono` và `IsEpi` kiểm tra điều này. Đây là vòng lặp.
 
 ```go file=examples/F6/abelian/abelian.go region=exact
@@ -46,6 +49,9 @@ Một [[additive-functor|hàm tử cộng tính]] gửi các cấu xạ không �
 Cho $F \colon \mathcal{A} \to \mathcal{B}$ là một hàm tử cộng tính giữa các phạm trù abel. Khi đó $F$ là một **hàm tử khớp trái** nếu với mỗi dãy khớp ngắn $0 \to A \to B \to C \to 0$ của $\mathcal{A}$, dãy $0 \to F(A) \to F(B) \to F(C)$ là khớp. Nó là một **hàm tử khớp phải** nếu $F(A) \to F(B) \to F(C) \to 0$ khớp với mỗi dãy như vậy. Nó là một **hàm tử khớp** nếu nó khớp trái và khớp phải, tức là nếu nó gửi các dãy khớp ngắn đến các dãy khớp ngắn.
 :::
 
+::: lean def:abc-exact-functor
+:::
+
 Một hàm tử khớp trái gửi mỗi dãy khớp $0 \to A \to B \to C$ đến một dãy khớp. Thật vậy, $A \to B \to \operatorname{im}(B \to C) \to 0$ là khớp ngắn, và $\operatorname{im}(B \to C) \to C$ là đơn cấu. Một hàm tử khớp trái bảo toàn các đơn cấu, như trường hợp $0 \to A \to B \to B/A \to 0$ cho thấy. Vậy $F(\operatorname{im}) \to F(C)$ là đơn cấu, và hạt nhân của $F(B) \to F(C)$ là $F(A)$. Vậy một hàm tử là khớp trái đúng khi nó bảo toàn các hạt nhân. Đối ngẫu lại, một hàm tử là khớp phải đúng khi nó bảo toàn các đối hạt nhân.
 
 ::: theorem thm:abc-hom-left-exact (Các hàm tử Hom là khớp trái)
@@ -58,6 +64,9 @@ là một dãy khớp các nhóm abel, trong đó $f_\ast(h) = f h$. Nếu $A \x
 Các ánh xạ $f_\ast$ và $g_\ast$ là đồng cấu nhờ tính song tuyến tính. Vì $f$ là đơn cấu, $f h = f h'$ cho $h = h'$, nên $f_\ast$ là đơn ánh. Vì $g f = 0$, ta có $g_\ast f_\ast = 0$, nên ảnh của $f_\ast$ nằm trong hạt nhân của $g_\ast$. Cho $h \colon X \to B$ với $g h = 0$. Cấu xạ $f$ là một hạt nhân của $g$, nên $h = f u$ với một $u \colon X \to A$ nào đó, và $h = f_\ast(u)$. Vậy hạt nhân của $g_\ast$ nằm trong ảnh của $f_\ast$, và dãy là khớp.
 
 Khẳng định thứ hai là khẳng định thứ nhất cho phạm trù abel $\mathcal{A}^{\mathrm{op}}$, trong đó $C \to B \to A \to 0$ đảo chiều thành $0 \to C \to B \to A$, và $\operatorname{Hom}_{\mathcal{A}^{\mathrm{op}}}(X, -) = \operatorname{Hom}_{\mathcal{A}}(-, X)$. Đây là nguyên lý đối ngẫu (@thm:cat-duality).
+:::
+
+::: lean thm:abc-hom-left-exact
 :::
 
 Chứng minh này là tính chất phổ dụng của hạt nhân, đọc trên các phần tử của $\operatorname{Hom}(X, B)$. Nó cũng suy ra từ @thm:lim-hom-preserves, vì hạt nhân là một giới hạn. Hàm tử $\operatorname{Hom}(X, -)$ không nhất thiết khớp phải. @fig:abc-left-exact áp dụng $\operatorname{Hom}(\mathbb{Z}/2, -)$ cho một dãy khớp ngắn, và @exr:abc-hom-not-right-exact kiểm tra các chi tiết.
@@ -74,6 +83,9 @@ Cho $F \colon \mathcal{A} \to \mathcal{B}$ và $G \colon \mathcal{B} \to \mathca
 
 ::: proof
 Hàm tử $G$ là một [[right-adjoint|liên hợp phải]], nên nó bảo toàn mọi giới hạn (@thm:adj-preserves-limits). Một hạt nhân của $g \colon B \to C$ là một bộ cân bằng của $g$ và $0$, và $G(0) = 0$. Vậy $G$ gửi một hạt nhân của $g$ đến một hạt nhân của $G(g)$. Nếu $0 \to A \to B \to C$ khớp, thì $A \to B$ là một hạt nhân của $B \to C$. Vậy $G(A) \to G(B)$ là một hạt nhân của $G(B) \to G(C)$, và $0 \to G(A) \to G(B) \to G(C)$ là khớp. Khẳng định cho $F$ là đối ngẫu, và @exr:abc-prove-adjoint viết nó ra.
+:::
+
+::: lean prop:abc-adjoint-exact
 :::
 
 Sau đây là ba ví dụ.

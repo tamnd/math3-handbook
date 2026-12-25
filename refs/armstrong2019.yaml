@@ -1,0 +1,12 @@
+key: armstrong2019
+type: book
+authors: [Scott Armstrong, Tuomo Kuusi, Jean-Christophe Mourrat]
+title: Quantitative Stochastic Homogenization and Large-Scale Regularity
+publisher: Springer
+series: Grundlehren der mathematischen Wissenschaften
+volume: 352
+year: 2019
+isbn: 978-3-030-15544-5
+doi: 10.1007/978-3-030-15545-2
+open: false
+note: Rates of convergence for random coefficients, built on the regularity of solutions on large scales.

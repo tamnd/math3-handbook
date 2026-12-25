@@ -10,7 +10,7 @@ A left ideal $I$ is *nilpotent* when $I^m = 0$ for some $m$, where $I^m$ is the 
 
 The converse needs an idempotent inside each minimal left ideal.
 
-::: lemma lem:artw-brauer (Brauer's lemma)
+::: lemma lem:artw-brauer (Brauer's lemma) {lean="none: Brauer's lemma needs an annihilator and a minimality argument in several steps, a long argument that is not in Lean yet"}
 Let $L$ be a minimal left ideal of a ring $R$ with $L^2 \neq 0$. Then $L = Re$ for an idempotent $e \in L$.
 :::
 
@@ -40,6 +40,9 @@ for some minimal left ideals $L_1, \dots, L_m$, with $m \geq 0$. It contains $R$
 Suppose $J \neq 0$. Then $J$ contains a minimal left ideal $L$, a minimal element of the nonzero left ideals inside $J$. By @lem:artw-brauer, $L = Re$ with $e^2 = e$. Let $J' = J \cap R(1 - e)$. Each $x \in J$ is $x = xe + x(1 - e)$. Here $xe \in L \subseteq J$, so $x(1 - e) \in J'$. If $y = re = s(1 - e)$ lies in $L \cap J'$, then $y = ye = s(1 - e)e = 0$. So $J = L \oplus J'$ and
 $$ R = L_1 \oplus \dots \oplus L_m \oplus L \oplus J' . $$
 Thus $J' \in \mathcal{J}$, and $J' \subsetneq J$ since $L \neq 0$. This contradicts the choice of $J$. So $J = 0$, and $R$ is a direct sum of minimal left ideals, which are simple left modules. So $R$ is semisimple. The second statement adds the converse shown above.
+:::
+
+::: lean thm:artw-no-nilpotent
 :::
 
 In every ring the left and two-sided versions agree. If $L$ is a nilpotent left ideal with $L^m = 0$, then $LR$ is a two-sided ideal, and $(LR)^m \subseteq L^m R = 0$, since $RL \subseteq L$. So for an algebra of finite dimension, @thm:artw-no-nilpotent is Wedderburn's condition. Without the Artinian condition the theorem fails: $\mathbb{Z}$ has no nilpotent ideal other than $0$, and it is not semisimple. Chapter 12 studies the largest nilpotent ideal of an Artinian ring, the Jacobson radical.

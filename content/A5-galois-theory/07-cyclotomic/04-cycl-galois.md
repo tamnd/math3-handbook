@@ -20,6 +20,9 @@ Let $\sigma \in G$. Then $\sigma(\zeta)$ is a root of $\Phi_n$, the minimal poly
 It is a homomorphism. If $\sigma(\zeta) = \zeta^a$ and $\tau(\zeta) = \zeta^b$, then $\sigma\tau(\zeta) = \sigma(\zeta^b) = \sigma(\zeta)^b = \zeta^{ab}$. It is injective, since $\sigma$ is determined by $\sigma(\zeta)$. Both groups have $\varphi(n)$ elements, so $\omega$ is an isomorphism. Its inverse sends $a$ to $\sigma_a$.
 :::
 
+::: lean thm:cycl-galois-group
+:::
+
 The group $(\mathbb{Z}/n\mathbb{Z})^\times$ is the group $U(n)$ of A3. Its structure is known from A3 (@prop:fab-units-structure, @cor:fab-units-cyclic). It is cyclic when $n$ is $1, 2, 4, p^k$ or $2p^k$ for an odd prime $p$, and for other $n$ it is a product of cyclic groups. Complex conjugation is the automorphism $\sigma_{-1}$, since $\bar\zeta = \zeta^{-1}$.
 
 Each subgroup of an abelian group is normal. So by @thm:ftgt-fundamental every subfield of $\mathbb{Q}(\zeta_n)$ is Galois over $\mathbb{Q}$, with an abelian group that is a quotient of $(\mathbb{Z}/n\mathbb{Z})^\times$.
@@ -54,7 +57,7 @@ The fundamental theorem for $\mathbb{Q}(\zeta_8) = \mathbb{Q}(i, \sqrt 2)$. Left
 
 Cyclotomic fields of different levels fit together by the gcd and the lcm.
 
-::: proposition prop:cycl-compositum (Composites and intersections of cyclotomic fields)
+::: proposition prop:cycl-compositum (Composites and intersections of cyclotomic fields) {lean="none: the proof is long and is left to a later pass"}
 Let $m, n \geq 1$, $d = \gcd(m, n)$ and $l = \operatorname{lcm}(m, n)$. Then $\mathbb{Q}(\zeta_m)\mathbb{Q}(\zeta_n) = \mathbb{Q}(\zeta_l)$ and $\mathbb{Q}(\zeta_m) \cap \mathbb{Q}(\zeta_n) = \mathbb{Q}(\zeta_d)$.
 :::
 

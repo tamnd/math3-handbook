@@ -128,7 +128,7 @@ Now let the cipher be perfectly secret. For a fixed key the map $m \mapsto \math
 2. Let $\mathcal{D}$ be an efficient distinguisher for the images. Let $\mathcal{D}'(1^\lambda, z) = \mathcal{D}(1^\lambda, f(1^\lambda, z))$. Its time is at most the sum of the two polynomials for $f$ and $\mathcal{D}$, so it is efficient. Its advantage between $X$ and $Y$ is that of $\mathcal{D}$ between the images, and it is negligible. The images are words of polynomial length, since $f$ has no time to write more.
 3. For each $\lambda$, @prop:secd-tv-optimal bounds the advantage of every $\mathcal{D}$ by $\Delta(X_\lambda, Y_\lambda)$. Rule 1 of @prop:secd-negligible-rules applies.
 
-For a chain of $\lambda$ steps the triangle inequality gives a sum of $\lambda$ functions. Each one is negligible, but their $\lambda_0$ may grow from step to step, as in the pitfall @pit:secd-common-bound. One needs a common bound, for example one distinguisher that takes a random step.
+For a chain of $\lambda$ steps the triangle inequality gives a sum of $\lambda$ functions. Each one is negligible, but their $\lambda_0$ may grow from step to step, as in @pit:secd-common-bound. One needs a common bound, for example one distinguisher that takes a random step.
 :::
 
 ::: solution exr:secd-approximate-secrecy

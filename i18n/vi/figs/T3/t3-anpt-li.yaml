@@ -1,0 +1,6 @@
+# The labels of figs/T3/t3-anpt-li.py in Vietnamese.
+'one term': 'một số hạng'
+'two': 'hai'
+'three': 'ba'
+alt:
+  t3-anpt-li: "Ba đường cong theo x trên một trục lôgarit từ một trăm đến 10 mũ 12: tổng của một, hai và ba số hạng, chia cho li của x. Cả ba đường cong đều tiến về độ cao 1 ở bên phải. Đường cong nét liền của một số hạng tăng từ 0.75 đến 0.96, và đường nét đứt của hai số hạng tăng từ 0.91 đến 0.997. Đường chấm chấm của ba số hạng lúc đầu giảm một chút rồi mới tăng, và là đường gần độ cao 1 nhất."

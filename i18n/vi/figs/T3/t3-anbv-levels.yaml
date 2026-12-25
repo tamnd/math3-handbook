@@ -1,0 +1,6 @@
+# The labels of figs/T3/t3-anbv-levels.py in Vietnamese.
+'$\text{all classes, proved}$': '$\text{mọi lớp, đã chứng minh}$'
+'$\text{special cases}$': '$\text{trường hợp riêng}$'
+'$\text{conjecture}$': '$\text{giả thuyết}$'
+alt:
+  t3-anbv-levels: "Một đường thẳng từ 0 đến 1. Phần đến 1/2 là nét đậm, phần từ 1/2 đến 4/7 là nét đậm màu khác, và phần còn lại là nét mảnh, kết thúc tại 1. Một đường ngắn ở bên dưới phóng to phần gần 1/2, với hai điểm 1/2 và 1/2 + 1/584."

@@ -21,16 +21,16 @@ Cho $s = \overline{01}$, $t = \overline{0}$ và $r = 0\overline{1}$ trong $\Sigm
 :::
 
 ::: exercise exr:symb-golden-trace {level=1}
-Cho $A = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}$ là ma trận của phép dịch tỉ lệ vàng.
+Cho $A = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}$ là ma trận của phép dịch tỉ số vàng.
 
 1. Tính $A^2$, $A^4$ và $A^5$, và chứng minh rằng $\operatorname{tr} A^5 = 11$.
-2. Liệt kê $11$ điểm của phép dịch tỉ lệ vàng với $\sigma^5(s) = s$, dưới dạng các từ độ dài $5$ được lặp lại trong đó $11$ không xuất hiện, kể cả ở chỗ nối cuối với đầu.
+2. Liệt kê $11$ điểm của phép dịch tỉ số vàng với $\sigma^5(s) = s$, dưới dạng các từ độ dài $5$ được lặp lại trong đó $11$ không xuất hiện, kể cả ở chỗ nối cuối với đầu.
 3. Chứng minh rằng $\operatorname{tr} A^n = \varphi^n + (-1/\varphi)^n$, và kiểm tra giá trị tại $n = 5$.
 :::
 
 ::: exercise exr:symb-prime-six {level=2}
 1. Dùng @eq:orb-divisor-sum và @thm:symb-shift để tìm số điểm có chu kỳ nguyên tố $6$ của phép dịch của $\Sigma_2$, và số quỹ đạo của chúng.
-2. Làm tương tự cho phép dịch tỉ lệ vàng, với @thm:symb-trace.
+2. Làm tương tự cho phép dịch tỉ số vàng, với @thm:symb-trace.
 3. Chứng minh rằng số quỹ đạo có chu kỳ nguyên tố $n$ trong $\Sigma_2$ là $\frac1n \sum_{d \mid n} \mu_M(n/d) 2^d$, với hàm Möbius $\mu_M$. Chứng minh rằng đây là số vòng cổ nhị phân độ dài $n$ không phải là sự lặp lại của một từ ngắn hơn.
 :::
 
@@ -45,7 +45,7 @@ $$ A = \begin{bmatrix} 0 & 1 & 1 \\ 1 & 0 & 0 \\ 1 & 0 & 0 \end{bmatrix} . $$
 :::
 
 ::: exercise exr:symb-golden-entropy {level=2}
-1. Chứng minh rằng số từ độ dài $n$ trong phép dịch tỉ lệ vàng thỏa mãn $W_{n+2} = W_{n+1} + W_n$, bằng cách xét ký hiệu cuối cùng, và suy ra $W_n = F_{n+2}$.
+1. Chứng minh rằng số từ độ dài $n$ trong phép dịch tỉ số vàng thỏa mãn $W_{n+2} = W_{n+1} + W_n$, bằng cách xét ký hiệu cuối cùng, và suy ra $W_n = F_{n+2}$.
 2. Dùng công thức Binet để chứng minh rằng $\frac1n \log W_n \to \log \varphi = 0.4812$, như @thm:symb-growth khẳng định.
 3. Cho $X$ là dịch con của $\Sigma_2$ trong đó sau mỗi số $1$ có ít nhất hai số $0$. Viết $X$ dưới dạng $\Sigma_{A'}$ trên một bảng chữ cái thích hợp, và tìm tốc độ tăng của nó.
 :::
@@ -68,12 +68,12 @@ Cho $T$ là ánh xạ lều, và dùng các điểm $0, \frac13, \frac12, \frac2
 
 ::: exercise exr:symb-invariants {level=2}
 1. Cho $h$ là một phép liên hợp từ phép dịch của $\Sigma_A$ tới phép dịch của $\Sigma_{A'}$. Chứng minh rằng $h$ biến các điểm với $\sigma^n(s) = s$ lên các điểm như vậy của $\Sigma_{A'}$, và suy ra $\operatorname{tr} A^n = \operatorname{tr} A'^n$ với mọi $n$.
-2. Chứng minh rằng không có hai hệ nào trong số phép dịch đầy đủ trên hai ký hiệu, phép dịch tỉ lệ vàng và phép dịch của ma trận $B$ của @eq:symb-matrix-b liên hợp với nhau.
+2. Chứng minh rằng không có hai hệ nào trong số phép dịch đầy đủ trên hai ký hiệu, phép dịch tỉ số vàng và phép dịch của ma trận $B$ của @eq:symb-matrix-b liên hợp với nhau.
 3. Chứng minh rằng $\Sigma_A$ và $\Sigma_{A^{\mathsf T}}$ có cùng số điểm tuần hoàn. Chứng minh rằng phép đảo ngược các dãy, $R(s)_i = s_{-i}$, là một phép liên hợp từ phép dịch hai phía của $A$ tới nghịch đảo của phép dịch hai phía của $A^{\mathsf T}$.
 :::
 
 ::: exercise exr:symb-zeta-golden {level=2}
-1. Khai triển $1/(1 - t - t^2)$, hàm zeta của phép dịch tỉ lệ vàng, tới $t^6$, và kiểm tra các hệ số với @eq:symb-euler bằng số quỹ đạo lấy từ @thm:symb-trace.
+1. Khai triển $1/(1 - t - t^2)$, hàm zeta của phép dịch tỉ số vàng, tới $t^6$, và kiểm tra các hệ số với @eq:symb-euler bằng số quỹ đạo lấy từ @thm:symb-trace.
 2. Tính $\frac{d}{dt} \log \zeta(t)$ với $\zeta(t) = 1/(1 - t - t^2)$, và tìm lại $\operatorname{tr} A^n$ với $n \le 5$.
 3. Một ánh xạ có hàm zeta $1/(1 - 2t - t^2)$. Nó có bao nhiêu điểm bất động, và bao nhiêu điểm có chu kỳ nguyên tố $2$?
 :::
@@ -89,13 +89,13 @@ tính $W_n$ và $N_n$ với $n \le 12$ từ các lũy thừa, và kiểm tra ch�
 :::
 
 ::: exercise exr:symb-lean {level=2 lean=true}
-Trong Lean, hãy định nghĩa ma trận của phép dịch tỉ lệ vàng là `!![1, 1; 1, 0]` có kiểu `Matrix (Fin 2) (Fin 2) ℕ`. Chứng minh rằng vết của lũy thừa bậc năm của nó là $11$, số điểm có chu kỳ $5$ của @exr:symb-golden-trace. Khai triển lũy thừa bằng `pow_succ`, rồi để `simp` với `Matrix.trace_fin_two` tính các phần tử.
+Trong Lean, hãy định nghĩa ma trận của phép dịch tỉ số vàng là `!![1, 1; 1, 0]` có kiểu `Matrix (Fin 2) (Fin 2) ℕ`. Chứng minh rằng vết của lũy thừa bậc năm của nó là $11$, số điểm có chu kỳ $5$ của @exr:symb-golden-trace. Khai triển lũy thừa bằng `pow_succ`, rồi để `simp` với `Matrix.trace_fin_two` tính các phần tử.
 :::
 
 ::: exercise exr:symb-shift-proof {level=3}
 Chứng minh phần 2 và phần 5 của @thm:symb-shift.
 
-1. Chứng minh rằng $\sigma$ biến $[w_0 w_1 \ldots w_{n-1}]$ lên $[w_1 \ldots w_{n-1}]$ với $n \ge 2$ và $[w_0]$ lên $\Sigma_N$, và mọi $s$ có đúng $N$ tạo ảnh $j s$, $0 \le j < N$.
+1. Chứng minh rằng $\sigma$ biến $[w_0 w_1 \ldots w_{n-1}]$ lên $[w_1 \ldots w_{n-1}]$ với $n \ge 2$ và $[w_0]$ lên $\Sigma_N$, và mọi $s$ có đúng $N$ nghịch ảnh $j s$, $0 \le j < N$.
 2. Suy ra rằng $\sigma$ biến tập mở thành tập mở.
 3. Cho $s \ne t$, khác nhau lần đầu tại vị trí $n$. Chứng minh rằng $d(\sigma^n(s), \sigma^n(t)) \ge 1$.
 4. Chứng minh rằng phép dịch hai phía có cùng tính chất với $\sigma^n$ với một $n \in \mathbb{Z}$ nào đó, và rằng với phép dịch một phía không thể thay hằng số $1$ bằng một số lớn hơn nào.

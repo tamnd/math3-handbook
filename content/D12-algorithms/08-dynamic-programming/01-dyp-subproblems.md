@@ -46,11 +46,14 @@ The two programs share a structure. A problem is solved by the answers to smalle
 The **subproblem graph** of a recurrence is the directed graph with a vertex for each subproblem and an arc from $P$ to $Q$ when the recurrence for $P$ uses the answer to $Q$ directly.
 :::
 
+::: lean def:dyp-subproblem-graph
+:::
+
 The subproblem graph of the Fibonacci recursion has the vertices $0, \dots, n$ and, for each $k \ge 2$, the arcs from $k$ to $k - 1$ and to $k - 2$. @fig:dyp-opening draws it for $n = 6$, next to the tree of calls. The tree unfolds the graph: each path from the root of the graph becomes a node of the tree. A small graph can have an exponential number of paths, and the plain recursion pays for each path.
 
 The graph must be acyclic. A cycle $P \to \dots \to P$ would mean that the answer to $P$ depends on itself, and the recursion would not stop. Memoization visits the graph in the order of a depth-first search from the top problem, and a subproblem is finished after all subproblems that it uses. Bottom-up filling needs an order in which each subproblem comes after the subproblems that it uses. This is a topological order of the reversed graph (@def:gra-topological). In most problems the order is natural: increasing $k$, increasing prefixes, or increasing lengths of intervals.
 
-::: proposition prop:dyp-memo-cost (The cost of a dynamic program)
+::: proposition prop:dyp-memo-cost (The cost of a dynamic program) {lean="none: the statement counts the calls of a recursion with memoization, and this library has no model of memoization yet"}
 Let a recurrence have the set $V$ of subproblems, and let the answer to $P \in V$ take $w(P)$ steps once the answers that it uses are known. If each table lookup takes $O(1)$ steps, then memoization and bottom-up filling in a topological order both take $O\bigl(\sum_{P \in V} (1 + w(P))\bigr)$ steps.
 :::
 

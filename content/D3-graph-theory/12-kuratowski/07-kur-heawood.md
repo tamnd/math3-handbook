@@ -2,7 +2,7 @@
 title: Graphs on surfaces
 ---
 
-A graph that is not planar may still have a drawing without crossings on another surface, such as a torus. For colorings on such surfaces P. J. Heawood found a bound in 1890 [@heawood1890], and on every surface except the sphere his bound is the exact answer. This section describes drawings on surfaces by a combinatorial object, the rotation system. It needs no topology beyond the definitions.
+A graph that is not planar may still have a drawing without crossings on another surface, such as a torus. For colorings on such surfaces P. J. Heawood found a bound in 1890 [@heawood1890]. On every closed surface except the Klein bottle his bound is the exact answer; on the Klein bottle it gives 7, but 6 colors are enough. For the sphere the bound is the four color theorem, which his argument does not prove. This section describes drawings on surfaces by a combinatorial object, the rotation system. It needs no topology beyond the definitions.
 
 ## Rotation systems
 
@@ -55,7 +55,7 @@ Take $K_4$ with the vertices $0, 1, 2, 3$. The orders $0: (1, 2, 3)$, $1: (0, 3,
 
 A drawing of a connected graph in the plane has $n - m + f = 2$ faces by Euler's formula. For other rotation systems $n - m + f$ is smaller, and it drops in steps of 2.
 
-::: theorem thm:kur-genus-integer (Euler's inequality for rotation systems)
+::: theorem thm:kur-genus-integer (Euler's inequality for rotation systems) {lean="none: needs rotation systems and counts of faces; the proof is long"}
 For a rotation system of a connected graph, $2 - n + m - f$ is an even number and at least 0.
 :::
 
@@ -67,6 +67,9 @@ If $d$ and $d'$ lie in two different face walks, these two walks join into one, 
 
 ::: definition def:kur-genus (Genus)
 The **genus** of a rotation system of a connected graph is $g = (2 - n + m - f)/2$. The genus $\gamma(G)$ of a connected graph $G$ is the least genus of its rotation systems.
+:::
+
+::: lean def:kur-genus
 :::
 
 Glue a polygon onto each face walk of a rotation system of genus $g$. The result is a closed surface, a sphere with $g$ handles, and the graph lies on it without crossings. Rotation systems of genus 0 are the drawings in the plane, and a connected graph is planar if and only if $\gamma(G) = 0$. We do not prove these facts from topology. G. Gonthier's formal proof of the four color theorem takes the equation $n - m + f = 2$ itself as the definition of a plane map [@gonthier2008], and Section 8 returns to this.
@@ -83,7 +86,7 @@ For an integer $g \ge 0$, the number
 $$ H(g) = \left\lfloor \frac{7 + \sqrt{1 + 48 g}}{2} \right\rfloor $$ {#eq:kur-heawood}
 is the **Heawood number** of $g$. Thus $H(0) = 4$, $H(1) = 7$, $H(2) = 8$ and $H(3) = 9$. The number $h = H(g)$ is the largest integer with $(h - 3)(h - 4) \le 12 g$.
 
-::: theorem thm:kur-heawood (Heawood's theorem)
+::: theorem thm:kur-heawood (Heawood's theorem) {lean="none: needs graphs on surfaces and Euler's formula for them"}
 Let $g \ge 1$, and let $G$ be a graph whose components all have genus at most $g$. Then $\chi(G) \le H(g)$.
 :::
 
@@ -93,9 +96,9 @@ $$ (h - 1)\, n \le 2m \le 6n - 12 + 12 g , \qquad \text{so} \qquad h - 7 \le \fr
 since $n \ge h$ and $12 g - 12 \ge 0$. Hence $h^2 - 7h + 12 \le 12 g$, that is, $(h - 3)(h - 4) \le 12 g$, and $h \le H(g)$.
 :::
 
-For $g = 0$ the last step fails, since $12 g - 12 < 0$, and the bound $H(0) = 4$ is the four color theorem. So the sphere is the one surface where Heawood's argument does not reach the truth.
+For $g = 0$ the last step fails, since $12 g - 12 < 0$, and the bound $H(0) = 4$ is the four color theorem. So among the spheres with $g$ handles, the case $g = 0$ is the only one where Heawood's argument does not reach the truth.
 
-::: corollary cor:kur-k7-torus (Seven colors on the torus)
+::: corollary cor:kur-k7-torus (Seven colors on the torus) {lean="none: needs graphs on the torus; the drawing of K_7 is explicit but long"}
 Graphs on the torus are 7-colorable, and $K_7$ lies on the torus.
 :::
 
@@ -105,7 +108,7 @@ The first claim is @thm:kur-heawood with $H(1) = 7$. For the second take the ver
 
 @fig:kur-torus draws this rotation system on a square whose opposite sides are glued, which is the torus. So 7 is the exact answer for the torus. G. Ringel and J. W. T. Youngs completed the computation of the genus of the complete graphs in 1968 [@ringel1968].
 
-::: theorem thm:kur-ringel-youngs (The genus of $K_n$)
+::: theorem thm:kur-ringel-youngs (The genus of $K_n$) {lean="none: needs graphs on surfaces; the proof is very long"}
 For $n \ge 3$, $\gamma(K_n) = \lceil (n - 3)(n - 4)/12 \rceil$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi và phân thức đơn giản
 source: content/D1-discrete-mathematics/07-generating-functions/03-gf-recurrences.md
-source_hash: "3eef4309"
+source_hash: "34aa4b92"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ $$ [x^n] \frac{1}{(1 - x^{v_1}) (1 - x^{v_2}) \cdots (1 - x^{v_s})} . $$
 
 ::: proof
 Một cách trả là một bộ $(e_1, \dots, e_s)$ số nguyên $e_i \ge 0$, trong đó $e_i$ là số đồng xu mệnh giá $v_i$, với $e_1 v_1 + \dots + e_s v_s = n$. Nhân tử $\frac{1}{1 - x^{v_i}} = \sum_{e \ge 0} x^{e v_i}$ là hàm sinh của các lựa chọn $e_i$, đếm theo giá trị $e_i v_i$ của chúng. Theo @prop:convolution-product, hệ số của $x^n$ trong tích là số các bộ có tổng giá trị bằng $n$.
+:::
+
+::: lean prop:gf-change
 :::
 
 Với năm loại đồng xu 1, 5, 10, 25 và 50 xu, máy tính nhân năm chuỗi tới $x^{100}$. Nó tìm được 292 cách trả một đô la, và không có đồng 50 xu thì có 242 cách. Hàm `Change` của `examples/D1/partitions` làm việc này, mỗi lần một nhân tử, như Mục 5 giải thích cho các phân hoạch.

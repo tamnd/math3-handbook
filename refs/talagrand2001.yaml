@@ -1,0 +1,12 @@
+key: talagrand2001
+type: article
+authors: [Michel Talagrand]
+title: Majorizing measures without measures
+journal: The Annals of Probability
+volume: 29
+number: 1
+year: 2001
+pages: 411-417
+doi: 10.1214/aop/1008956336
+open: true
+note: States the majorizing measure theorem with sequences of partitions in place of a measure.

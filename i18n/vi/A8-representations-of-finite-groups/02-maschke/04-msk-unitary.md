@@ -1,7 +1,7 @@
 ---
 title: "Tích trong bất biến"
 source: content/A8-representations-of-finite-groups/02-maschke/04-msk-unitary.md
-source_hash: "76d1ed47"
+source_hash: "9b90555b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ $$ \langle \rho(h)u, \rho(h)v \rangle_G = \frac{1}{|G|}\sum_{g \in G} \langle \r
 vì $gh$ chạy khắp $G$ khi $g$ chạy khắp nhóm này.
 :::
 
+::: lean thm:msk-invariant-inner-product
+:::
+
 Cùng chứng minh ấy trên $\mathbb{R}$ cho một tích trong thực bất biến.
 
 ::: definition def:msk-unitary (Biểu diễn unita)
 Một **biểu diễn unita** của $G$ là một biểu diễn $\rho$ trên một không gian tích trong phức $V$ sao cho mỗi $\rho(g)$ là một toán tử unita (A2, @def:cip-unitary), tức là $\langle \rho(g)u, \rho(g)v \rangle = \langle u, v \rangle$. Một biểu diễn ma trận là unita khi $\rho(g)^*\rho(g) = I$ với mọi $g$.
+:::
+
+::: lean def:msk-unitary
 :::
 
 Theo @thm:msk-invariant-inner-product, mọi biểu diễn trên $\mathbb{C}$ đều unita đối với $\langle \cdot , \cdot \rangle_G$. Trong một cơ sở trực chuẩn đối với $\langle \cdot , \cdot \rangle_G$, các ma trận là unita, theo A2, @thm:cip-unitary-equivalent. Quá trình Gram-Schmidt (A2, @alg:cip-gram-schmidt) tìm ra một cơ sở như vậy. Vậy mọi biểu diễn ma trận của một nhóm hữu hạn trên $\mathbb{C}$ đều tương đương với một biểu diễn unita.
@@ -34,6 +40,9 @@ Cho $V$ là một biểu diễn unita và $W$ là một biểu diễn con. Khi �
 
 ::: proof
 Lấy $u \in W^{\perp}$, $w \in W$ và $g \in G$. Khi đó $\rho(g)^{-1}w \in W$, nên $\langle w, \rho(g)u \rangle = \langle \rho(g)^{-1}w, u \rangle = 0$, ở đây ta dùng việc $\rho(g)^{-1}$ là unita. Vậy $\rho(g)u \in W^{\perp}$. Đẳng thức $V = W \oplus W^{\perp}$ đúng trong mọi không gian tích trong.
+:::
+
+::: lean cor:msk-unitary-complement
 :::
 
 ## Làm cho tam giác thành unita
@@ -58,6 +67,9 @@ Cho $\rho$ là một biểu diễn của $G$ trên $\mathbb{C}$, và cho $g \in 
 
 ::: proof
 Vì $\rho(g)^n = \rho(g^n) = I$, đa thức tối tiểu của $\rho(g)$ chia hết $x^n - 1$. Đa thức này có $n$ nghiệm phân biệt $e^{2\pi i j/n}$ trong $\mathbb{C}$. Vậy đa thức tối tiểu tách thành nhân tử với các nghiệm phân biệt, và $\rho(g)$ chéo hóa được theo A2, @thm:minp-diagonalizable. Mỗi trị riêng là một nghiệm của đa thức tối tiểu, nên nó là một căn bậc $n$ của đơn vị.
+:::
+
+::: lean prop:msk-diagonalizable
 :::
 
 @fig:msk-eigen cho thấy các trị riêng của $24$ ma trận hoán vị của $S_4$ trên $\mathbb{C}^4$, mỗi kiểu chu trình một khung. Mỗi vết là số điểm bất động: với một $3$-chu trình, $1 + 1 + \omega + \omega^2 = 1$. Phép trượt $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ không chéo hóa được, nên trên $\mathbb{C}$ nó không là $\rho(g)$ với bất kỳ nhóm hữu hạn nào.

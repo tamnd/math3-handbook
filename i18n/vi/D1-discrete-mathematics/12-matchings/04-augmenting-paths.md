@@ -1,7 +1,7 @@
 ---
 title: Đường tăng
 source: content/D1-discrete-mathematics/12-matchings/04-augmenting-paths.md
-source_hash: "f423ddb3"
+source_hash: "be113842"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $M$ là một cặp ghép trong một đồ thị $G$. Một [đường đi 
 
 ::: definition def:augmenting-path (Đường tăng)
 Cho $M$ là một cặp ghép trong một đồ thị $G$. Một **đường tăng** đối với $M$ là một đường đi luân phiên có ít nhất một cạnh và có hai đầu mút đều tự do.
+:::
+
+::: lean def:augmenting-path
 :::
 
 Cạnh đầu tiên và cạnh cuối cùng của một đường tăng không nằm trong $M$, vì các đầu mút của chúng tự do. Vậy một đường tăng có $k$ cạnh của $M$ và $k + 1$ cạnh nằm ngoài $M$, với một $k \ge 0$ nào đó. Một cạnh đơn lẻ có cả hai đầu mút tự do là một đường tăng với $k = 0$.
@@ -32,6 +35,9 @@ Nếu $P$ là một đường tăng đối với một cặp ghép $M$ thì $M \
 
 ::: proof
 Phép đổi bỏ $k$ cạnh của $M$ trên $P$ và thêm $k + 1$ cạnh còn lại của $P$, nên cỡ tăng thêm một. Một đỉnh ở giữa của $P$ được phủ bởi một cạnh của $P$ trong $M$, và sau phép đổi nó được phủ bởi cạnh kia của $P$ tại nó. Hai đầu mút của $P$ đã tự do, và sau phép đổi mỗi đầu mút được phủ bởi một cạnh của $P$. Một đỉnh nằm ngoài $P$ giữ nguyên cạnh của $M$ của nó, nếu nó có, và cạnh đó không chạm tới $P$. Vậy không đỉnh nào là đầu mút của hai cạnh của tập mới.
+:::
+
+::: lean prop:match-switch
 :::
 
 ## Định lý Berge
@@ -67,6 +73,9 @@ Cho $G$ là đồ thị hai phía với hai phía $X$ và $Y$. Một đường �
 5. trả về $M$
 :::
 
+::: lean alg:bipartite-matching
+:::
+
 Hàm `Max` của `examples/D1/matching` thực hiện các bước này. Hàm `try` tìm kiếm từ một đỉnh $u$ của $X$. Một đỉnh kề $v$ kết thúc một đường tăng nếu nó tự do. Trong trường hợp ngược lại, phép tìm kiếm tiếp tục từ bạn ghép của $v$. Khi phép tìm kiếm thành công, phép đệ quy đổi các cạnh trên đường quay về:
 
 ```go file=examples/D1/matching/matching.go region=augment
@@ -95,7 +104,7 @@ for u := 0; u < g.L; u++ {
 
 Mỗi phép tìm kiếm xét mỗi cạnh nhiều nhất một lần, nên nó mất thời gian tỉ lệ với $n + m$ với $n$ đỉnh và $m$ cạnh. Toàn bộ thuật toán mất thời gian tỉ lệ với $n (n + m)$.
 
-::: theorem thm:match-bipartite-correct (Thuật toán là đúng)
+::: theorem thm:match-bipartite-correct (Thuật toán là đúng) {lean="none: needs the other direction of Berge's theorem and an invariant of the search in `matchBipartite`; the proof is long"}
 Với một đồ thị hai phía, @alg:bipartite-matching trả về một cặp ghép lớn nhất.
 :::
 
@@ -112,7 +121,7 @@ Năm 1973 Hopcroft và Karp đã tìm ra một phương pháp nhanh hơn [@hopcr
 Khi thuật toán dừng, các lần tìm kiếm cuối cùng cũng cho một chứng minh rằng cặp ghép là lớn nhất. Cho $Z$ là tập các đỉnh mà một đường đi luân phiên từ một đỉnh tự do nào đó của $X$ đi tới được, kể cả các đỉnh tự do của $X$. Cho
 $$ C = (X \setminus Z) \cup (Y \cap Z) , \qquad S = X \cap Z . $$
 
-::: proposition prop:match-cover-from-search (Phép tìm kiếm cho một phủ đỉnh và một tập Hall)
+::: proposition prop:match-cover-from-search (Phép tìm kiếm cho một phủ đỉnh và một tập Hall) {lean="none: needs the state of the last search of `matchBipartite`; the proof is long"}
 Cho $M$ là một cặp ghép lớn nhất của một đồ thị hai phía. Khi đó $C$ là một phủ đỉnh với $\lvert C \rvert = \lvert M \rvert$. Ngoài ra $N(S) = Y \cap Z$, và $\lvert S \rvert - \lvert N(S) \rvert$ là số đỉnh tự do của $X$.
 :::
 

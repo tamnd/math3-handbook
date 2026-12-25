@@ -52,9 +52,12 @@ Let $\mathcal{A}$ be a labelled class with $a_0 = 0$, and let $k \ge 0$. An obje
 2. For $k \ge 1$, the class $\operatorname{CYC}_k(\mathcal{A})$ has the objects of $\operatorname{SEQ}_k(\mathcal{A})$ up to rotation, so that $(\gamma_1, \dots, \gamma_k)$ and $(\gamma_{j+1}, \dots, \gamma_k, \gamma_1, \dots, \gamma_j)$ give the same cycle. The **labelled cycle construction** $\operatorname{CYC}(\mathcal{A})$ is the sum of these classes over $k \ge 1$.
 :::
 
+::: lean def:lbl-set-construction
+:::
+
 The parts of a labelled object have label sets that do not meet, and each is nonempty because $a_0 = 0$. So the parts are $k$ different objects. This is the fact behind the next theorem, and it fails for unlabelled objects, where two parts can be equal.
 
-::: theorem thm:lbl-set-cycle (Sets and cycles)
+::: theorem thm:lbl-set-cycle (Sets and cycles) {lean="none: needs `exp` and `log` of power series under `subst` (no `log` in Mathlib)"}
 Let $\mathcal{A}$ be a labelled class with $a_0 = 0$. Then
 $$ \operatorname{SET}_k(\mathcal{A})(x) = \frac{A(x)^k}{k!} , \qquad \operatorname{CYC}_k(\mathcal{A})(x) = \frac{A(x)^k}{k} , $$
 and so

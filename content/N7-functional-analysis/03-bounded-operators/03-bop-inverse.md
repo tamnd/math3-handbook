@@ -4,7 +4,7 @@ title: Inverses and the Neumann series
 
 An operator $T \in B(X, Y)$ is an **invertible operator** if there is an $R \in B(Y, X)$ with $R T = I$ on $X$ and $T R = I$ on $Y$. Then $R$ is unique, and we write $R = T^{-1}$. The equation $T x = y$ then has exactly one solution $x = T^{-1} y$ for each $y$, and $\lVert x \rVert \le \lVert T^{-1} \rVert \, \lVert y \rVert$. So a small change in $y$ makes a small change in $x$.
 
-For a matrix, a linear map that is one to one is also onto. For operators this fails in both directions.
+For a square matrix, a linear map that is one to one is also onto. For operators this fails in both directions.
 
 - The right shift $S$ is one to one, but $e_1$ is not in its range. The left shift $S^*$ is onto, but $S^* e_1 = 0$.
 - The operator $M$ is one to one, since $x f(x) = 0$ almost everywhere forces $f = 0$ almost everywhere. But $1$ is not in its range, since $1/x$ is not in $L^2[0, 1]$.
@@ -32,6 +32,9 @@ $$ \lVert V^n \rVert^2 \le \int_0^1 \!\! \int_0^x \frac{(x - y)^{2n-2}}{\big( (n
 Since $n^2 \le 2n (2n - 1)$ for $n \ge 1$, this is at most $1/n!^2$.
 :::
 
+::: lean prop:bop-volterra-powers
+:::
+
 So $\lVert V^n \rVert^{1/n} \le (1/n!)^{1/n} \to 0$, although $\lVert V \rVert = 2/\pi$. Chapter 8 calls the limit of $\lVert T^n \rVert^{1/n}$ the spectral radius of $T$, and it shows that the spectrum of $V$ is $\{0\}$. @fig:bop-volterra-powers shows the functions $V^n 1 = x^n/n!$.
 
 ::: figure fig:bop-volterra-powers {fig=n7-bop-volterra-powers width=0.7}
@@ -47,6 +50,9 @@ $$ r_\lambda(x, y) = \lambda \, e^{\lambda (x - y)} \ \text{ for } y < x , \qqua
 By @prop:bop-volterra-powers, $\sum_n \lVert \lambda^n V^n \rVert \le \sum_n |\lambda|^n/n! = e^{|\lambda|}$. So @prop:cmap-neumann makes $I - \lambda V$ invertible, with the inverse $\sum_{n \ge 0} \lambda^n V^n$ of norm at most $e^{|\lambda|}$. The partial sum $\sum_{n = 1}^N \lambda^n V^n$ is the integral operator with the kernel
 $$ \rho_N(x, y) = \sum_{n = 1}^N \lambda^n \frac{(x - y)^{n-1}}{(n - 1)!} \qquad (y < x) , $$
 and $\rho_N = 0$ for $y \ge x$. These kernels converge to $r_\lambda$ uniformly on the square, so also in $L^2([0, 1]^2)$. By @prop:bop-kernel-bound applied to $\rho_N - r_\lambda$, the partial sums converge in $B(L^2[0, 1])$ to $R_\lambda$. So $\sum_{n \ge 1} \lambda^n V^n = R_\lambda$.
+:::
+
+::: lean thm:bop-volterra-inverse
 :::
 
 The theorem solves the Volterra equation $f - \lambda V f = g$ for every $g \in L^2[0, 1]$:

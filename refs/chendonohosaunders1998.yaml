@@ -1,0 +1,12 @@
+key: chendonohosaunders1998
+type: article
+authors: [Scott Shaobing Chen, David L. Donoho, Michael A. Saunders]
+title: Atomic decomposition by basis pursuit
+journal: SIAM Journal on Scientific Computing
+volume: 20
+number: 1
+year: 1998
+pages: 33-61
+doi: 10.1137/S1064827596304010
+open: false
+note: Introduces basis pursuit, the representation with the smallest 1-norm in a redundant dictionary, and computes it by linear programming.

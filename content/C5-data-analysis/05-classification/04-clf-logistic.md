@@ -14,6 +14,9 @@ $$ P(Y_i = 1) = p_i = \sigma(x_i^T \beta) , \quad \text{that is} \quad \log \fra
 for a coefficient vector $\beta \in \mathbb{R}^q$. The fitted classifier calls $x$ class 1 when $\sigma(x^T \hat\beta) > 1/2$, that is when $x^T \hat\beta > 0$.
 :::
 
+::: lean def:clf-logistic-model
+:::
+
 A coefficient $\beta_j$ is the change in the log odds when $x_j$ grows by one unit. So $e^{\beta_j}$ is the factor by which the odds change.
 
 With $\eta_i = x_i^T \beta$, the log-likelihood is
@@ -32,6 +35,9 @@ $$ v^T X^T W X v = \sum_{i=1}^n p_i (1 - p_i) (x_i^T v)^2 \ge 0 . $$
 Each weight is positive. If $X$ has full column rank and $v \ne 0$, then $X v \ne 0$ and the sum is positive. The [[hessian-matrix|Hessian]] test (@prop:cvxf-hessian-test) applied to $-\ell$ gives the claims.
 :::
 
+::: lean prop:clf-concave
+:::
+
 The Hessian does not depend on $y$. That fact makes Newton's method and Fisher scoring the same method in @sec:clf-irls.
 
 ## When the estimate exists
@@ -48,6 +54,9 @@ The separation is complete if all these inequalities are strict, and quasi-compl
 Each term of @eq:clf-loglik, $-\log (1 + e^{-s_i \eta_i})$, increases with $s_i \eta_i$. Suppose the classes are separated by $b$. Then $s_i x_i^T b \ge 0$ for all $i$, so $t \mapsto \ell(\beta + t b)$ does not decrease on $t \ge 0$, for every $\beta$. If $\beta$ were a maximizer, then $\ell(\beta + t b) = \ell(\beta)$ for all $t \in [0, 1]$. This contradicts the strict concavity of @prop:clf-concave, since $b \ne 0$.
 
 Suppose the classes are not separated. For a unit vector $b$, let $g(b) = \max_i (-s_i x_i^T b)$. Then $g(b) > 0$ for every unit $b$: if $g(b) \le 0$, then $b$ would separate the classes. As $g$ is continuous on the compact unit sphere, $g(b) \ge m > 0$ there. Write $\beta = r b$ with $r = |\beta|$ and $|b| = 1$. Some $i$ has $s_i \eta_i \le -r m$, so its term is at most $-\log (1 + e^{r m}) < -r m$. All the other terms are negative, hence $\ell(\beta) < -r m$. So the set $\{\beta : \ell(\beta) \ge \ell(0)\}$ lies in the ball of radius $-\ell(0) / m = n \log 2 / m$. That set is closed and bounded, so the continuous $\ell$ has a maximizer on it, and this maximizer is a maximizer on $\mathbb{R}^q$. It is unique since $\ell$ is strictly concave.
+:::
+
+::: lean thm:clf-logistic-existence
 :::
 
 Under separation, $\ell(\beta + t b)$ tends to its supremum as $t \to \infty$. Under complete separation that supremum is 0, the value of a model that gives every point its own class with probability 1.

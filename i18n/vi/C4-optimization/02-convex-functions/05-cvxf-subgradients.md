@@ -1,7 +1,7 @@
 ---
 title: "Dưới gradient"
 source: content/C4-optimization/02-convex-functions/05-cvxf-subgradients.md
-source_hash: "af98903a"
+source_hash: "4c5b8ec9"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Theo ngôn ngữ của Chương 1, $g$ là một dưới gradient tại $x$ khi 
 
 Dưới vi phân $\partial f(x)$ là giao của các nửa không gian đóng của $\mathbb{R}^n$, mỗi nửa không gian ứng với một $y$, nên nó đóng và lồi. Nó có thể rỗng tại một điểm của miền xác định: hàm $f(x) = -\sqrt{x}$ với $x \ge 0$ và $+\infty$ với $x < 0$ không có dưới gradient tại $0$, vì $-\sqrt{x} \ge gx$ sai với $x > 0$ nhỏ.
 
-::: theorem thm:cvxf-subgradient-exists (Dưới gradient tồn tại tại các điểm trong)
+::: theorem thm:cvxf-subgradient-exists (Dưới gradient tồn tại tại các điểm trong) {lean="none: Mathlib không có kết quả về sự tồn tại của dưới gradient của hàm lồi"}
 Cho $x$ là một điểm trong của $\operatorname{dom} f$. Khi đó $\partial f(x)$ khác rỗng và bị chặn.
 :::
 
@@ -62,11 +62,11 @@ Với $g = 0$, @eq:cvxf-subgradient trở thành $f(y) \ge f(x^*)$ với mọi $
 
 Đây là dạng của các điều kiện tối ưu mà các Chương 3 và 10 dùng. Để cực tiểu hóa một hàm lồi khả vi $f \colon \mathbb{R}^n \to \mathbb{R}$ trên một tập lồi đóng $C$, áp dụng nó cho $f + \iota_C$. Vì $f$ hữu hạn khắp nơi, dưới vi phân tại $x \in C$ là $\nabla f(x) + N_C(x)$ [@rockafellar1970, Theorem 23.8], trong đó
 $$ N_C(x) = \partial \iota_C(x) = \{ g : \langle g, y - x \rangle \le 0 \text{ với mọi } y \in C \} $$ {#eq:cvxf-normal-cone}
-là nón pháp tuyến của $C$ tại $x$, mà Chương 3 nghiên cứu (@exr:cvxf-normal-cone). Vậy $x^*$ cực tiểu hóa $f$ trên $C$ khi và chỉ khi $-\nabla f(x^*) \in N_C(x^*)$, tức là $\langle \nabla f(x^*), y - x^* \rangle \ge 0$ với mọi $y \in C$. Với $f(x) = \frac12 \lVert x - z \rVert^2$, đó là @eq:cvxs-obtuse, tiêu chuẩn cho hình chiếu của $z$ lên $C$ trong @thm:cvxs-projection. Tại một điểm trong của $C$, nón pháp tuyến là $\{ 0 \}$, và điều kiện là $\nabla f(x^*) = 0$. Tại một góc của một đa giác, nó là nón nằm giữa các pháp tuyến ngoài của hai cạnh.
+là nón pháp tuyến của $C$ tại $x$, mà Chương 3 nghiên cứu (@exr:cvxf-normal-cone). Vậy $x^*$ cực tiểu hóa $f$ trên $C$ khi và chỉ khi $-\nabla f(x^*) \in N_C(x^*)$, tức là $\langle \nabla f(x^*), y - x^* \rangle \ge 0$ với mọi $y \in C$. Với $f(x) = \frac12 \lVert x - z \rVert^2$, đó là @eq:cvxs-obtuse, tiêu chuẩn cho hình chiếu của $z$ lên $C$ trong @thm:cvxs-projection. Tại một điểm trong của $C$, nón pháp tuyến là $\{ 0 \}$, và điều kiện là $\nabla f(x^*) = 0$. Tại một góc của một đa giác, nó là nón nằm giữa các pháp tuyến hướng ra ngoài của hai cạnh.
 
 ## Phép tính dưới vi phân
 
-::: proposition prop:cvxf-subdifferential-rules (Các quy tắc cho dưới vi phân)
+::: proposition prop:cvxf-subdifferential-rules (Các quy tắc cho dưới vi phân) {lean="none: quy tắc tổng cần một lập luận tách cho dưới vi phân mà Mathlib không có"}
 Cho $f_1, f_2$ lồi và hữu hạn trên toàn bộ $\mathbb{R}^n$, và cho $c > 0$.
 
 1. $\partial (c f_1)(x) = c \, \partial f_1(x)$.

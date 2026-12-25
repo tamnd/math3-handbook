@@ -1,0 +1,21 @@
+code: N13
+title: Harmonic Analysis
+slug: harmonic-analysis
+level: graduate
+year: 5
+budget: 475
+prerequisites: [N8]
+lean_lib: N13
+chapters:
+  - 01-maximal-function
+  - 02-interpolation-of-operators
+  - 03-hilbert-transform
+  - 04-singular-integrals
+  - 05-littlewood-paley
+  - 06-multipliers
+  - 07-bmo
+  - 08-hardy-spaces
+  - 09-weights
+  - 10-oscillatory-integrals
+  - 11-restriction
+  - 12-kakeya

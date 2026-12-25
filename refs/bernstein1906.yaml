@@ -1,0 +1,11 @@
+key: bernstein1906
+type: article
+authors: [Sergei Bernstein]
+title: Sur la généralisation du problème de Dirichlet. Première partie
+journal: Mathematische Annalen
+volume: 62
+year: 1906
+pages: 253-271
+doi: 10.1007/BF01449980
+open: false
+note: In French. Solves the Dirichlet problem for equations with a parameter by going from one value of the parameter to the next with bounds for the solutions.

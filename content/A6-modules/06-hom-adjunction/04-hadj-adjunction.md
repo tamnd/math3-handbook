@@ -44,6 +44,9 @@ So $\beta$ is balanced (@def:tnsm-balanced-map), and @thm:tnsm-universal gives a
 3. Both sides send $n' \in N'$ to the map $m \mapsto v\bigl(f(m \otimes u(n'))\bigr)$.
 :::
 
+::: lean thm:hadj-adjunction
+:::
+
 The isomorphism $\Phi$ is the **tensor-Hom adjunction**. Part 3 says that $\Phi$ is compatible with maps in $N$ and in $P$. @sec:hadj-functors uses it to compare exact sequences. When $R$ is commutative and $S = R$, each $R$-module $M$ is an $(R, R)$-bimodule with $mr = rm$. Then the theorem reads
 $$ \operatorname{Hom}_R(M \otimes_R N, P) \cong \operatorname{Hom}_R(N, \operatorname{Hom}_R(M, P)) , $$
 and both sides are the $R$-bilinear maps $M \times N \to P$. Here $\Phi$ is an isomorphism of $R$-modules.

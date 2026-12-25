@@ -1,7 +1,7 @@
 ---
 title: Tổng của các biến độc lập
 source: content/P1-probability/09-generating-functions-and-transforms/02-gf-sums.md
-source_hash: "2b4049eb"
+source_hash: "13f134bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Tổng $X_1 + \cdots + X_{n-1}$ là một hàm của $n - 1$ biến đầu tiên
 Cho $X_1, \ldots, X_n$ độc lập và nhận giá trị trong $\{0, 1, 2, \ldots\}$, và đặt $S = X_1 + \cdots + X_n$. Khi đó $G_S(s) = G_{X_1}(s) \cdots G_{X_n}(s)$ với $|s| \le 1$. Nếu mọi $X_i$ có cùng hàm sinh xác suất $G$ thì $G_S = G^n$.
 :::
 
+::: lean cor:gf-pgf-sum-many
+:::
+
 Cùng với tính duy nhất của hàm sinh xác suất (@prop:gf-pgf-properties, phần 3), quy tắc tích xác định phân phối của một tổng. Điều này cho các chứng minh ngắn của những sự kiện từng tốn công sức ở Chương 5.
 
 ::: example ex:gf-sum-laws (Ví dụ: tổng của các phân phối kinh điển)
@@ -72,6 +75,9 @@ $$ \mathbb{P}(S = k) = \sum_{n \ge 0} \mathbb{P}(N = n, \, S_n = k) = \sum_{n \g
 Nhân với $s^k$ và cộng theo $k$. Với $|s| \le 1$ chuỗi kép hội tụ tuyệt đối, vì giá trị tuyệt đối của các số hạng cộng lại không quá $\sum_{n, k} \mathbb{P}(N = n) \mathbb{P}(S_n = k) = 1$. Vậy ta có thể cộng theo $k$ trước:
 $$ G_S(s) = \sum_{n \ge 0} \mathbb{P}(N = n) \sum_{k \ge 0} \mathbb{P}(S_n = k) s^k = \sum_{n \ge 0} \mathbb{P}(N = n) \, G_X(s)^n = G_N\big( G_X(s) \big) , $$
 theo @cor:gf-pgf-sum-many. Bước cuối dùng $|G_X(s)| \le 1$, nên chuỗi của $G_N$ hội tụ tại $G_X(s)$.
+:::
+
+::: lean prop:gf-random-sum
 :::
 
 ::: example ex:gf-eggs (Ví dụ: trứng nở)

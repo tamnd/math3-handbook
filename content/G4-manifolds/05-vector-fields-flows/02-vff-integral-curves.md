@@ -10,6 +10,9 @@ $$ \gamma'(t) = X_{\gamma(t)} \qquad \text{for all } t \in J . $$ {#eq:vff-integ
 If $0 \in J$, the point $\gamma(0)$ is its starting point.
 :::
 
+::: lean def:vff-integral-curve
+:::
+
 In a chart $(U, (x^i))$ write $\hat{\gamma}^i = x^i \circ \gamma$ for the coordinates of the curve and $\hat{X}^i = X^i \circ \varphi^{-1}$ for the components of the field as functions on $\varphi(U)$. By @def:tgt-velocity, $\gamma'(t) = \sum_i (\hat{\gamma}^i)'(t) \, \partial/\partial x^i$. So while the curve stays in $U$, @eq:vff-integral-curve is the system of differential equations
 $$ (\hat{\gamma}^i)'(t) = \hat{X}^i\big( \hat{\gamma}^1(t), \dots, \hat{\gamma}^n(t) \big) , \qquad i = 1, \dots, n . $$ {#eq:vff-ode}
 An integral curve with the starting point $p$ is a solution of the initial value problem of @eq:vff-ode with $\hat{\gamma}(0) = \varphi(p)$, in the sense of N1 (@def:solution-ivp).
@@ -28,7 +31,7 @@ lies on $S^2$ and has the velocity $(-r\sin(\alpha + t), r\cos(\alpha + t), 0) =
 
 The theorems of N3 give the solutions of @eq:vff-ode. They need a Lipschitz condition on all of $\mathbb{R}^n$, so we first cut the field off.
 
-::: lemma lem:vff-cutoff (Cutting off a field)
+::: lemma lem:vff-cutoff (Cutting off a field) {lean="none: this library has not stated it yet"}
 Let $F \colon W \to \mathbb{R}^n$ be smooth on an open set $W \subseteq \mathbb{R}^n$, and let $\bar{B}$ be a closed ball in $W$. There is a smooth map $\tilde{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ that equals $F$ on $\bar{B}$, vanishes outside a compact subset of $W$, and is [[lipschitz-map|Lipschitz]] on $\mathbb{R}^n$.
 :::
 
@@ -50,13 +53,16 @@ Let $X$ be a smooth vector field on $M$ and $p \in M$.
 3. Let $J_p$ be the union of the domains of all integral curves that start at $p$. It is an open interval, as a union of open intervals that contain $0$. For $t \in J_p$, put $\gamma_p(t) = \gamma(t)$ for any such curve $\gamma$ whose domain contains $t$. By item 2 the value does not depend on the choice of $\gamma$. Near each $t$, $\gamma_p$ agrees with one integral curve, so it is an integral curve.
 :::
 
+::: lean thm:vff-integral-curves
+:::
+
 The curve $\gamma_p$ is the **maximal integral curve** of $X$ that starts at $p$. Maximal means that it cannot be extended to an integral curve on a larger interval. In N2 a flow line is only required to be of class $C^1$, but by the argument of item 1 the flow lines of a smooth field are smooth.
 
 ## Linear flows on the torus
 
 On the torus the integral curves of a constant field are lines in the angle charts. Their behaviour depends on the slope, as in @fig:vff-kronecker.
 
-::: proposition prop:vff-kronecker (Kronecker flows)
+::: proposition prop:vff-kronecker (Kronecker flows) {lean="none: this library has not stated it yet"}
 Let $\alpha \in \mathbb{R}$, and let $X = \partial/\partial u + \alpha \, \partial/\partial v$ on the torus $T^2$ of @eq:smf-torus. The maximal integral curve through $\mathbf{x}(u_0, v_0)$ is
 $$ \gamma(t) = \mathbf{x}(u_0 + t, \ v_0 + \alpha t) , \qquad t \in \mathbb{R} . $$ {#eq:vff-kronecker}
 

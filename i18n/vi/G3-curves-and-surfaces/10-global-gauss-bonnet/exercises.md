@@ -43,7 +43,7 @@ Cho $S$ là một mặt compact giống $2$.
 
 1. Tìm $\iint_S K\,dA$.
 2. Cho $A$ là tích phân của $K$ trên tập mà $K > 0$, và $B$ là tích phân trên tập mà $K < 0$. Chứng tỏ rằng $A > 0$ và $B = -4\pi - A$.
-3. Thừa nhận rằng $A \ge 4\pi$ với mỗi mặt compact, một sự kiện được chứng minh giống như @exr:gcv-total-at-least. Chứng tỏ rằng $B \le -8\pi$. Chặn tương ứng cho một mặt giống $g \ge 1$ là gì?
+3. Thừa nhận rằng $A \ge 4\pi$ với mỗi mặt compact, một sự kiện được chứng minh giống như @exr:gcv-total-at-least. Chứng tỏ rằng $B \le -8\pi$. Cận tương ứng cho một mặt giống $g \ge 1$ là gì?
 :::
 
 ::: exercise exr:ggb-hemisphere-geodesic {level=2}
@@ -130,7 +130,7 @@ Radó chứng minh năm 1925 rằng mọi mặt đều có một phép tam giác
 
 1. Trong một phép tam giác phân, mỗi cặp đỉnh được nối bởi nhiều nhất một cạnh. Chứng tỏ rằng $E \le V(V - 1)/2$.
 2. Với một mặt compact, $3F = 2E$. Chứng tỏ rằng $E = 3(V - \chi)$.
-3. Suy ra rằng một phép tam giác phân của mặt cầu có $V \ge 4$, và một phép tam giác phân của mặt xuyến có $V \ge 7$. Những phép tam giác phân nào của @sec:ggb-triangulations đạt được các chặn này?
+3. Suy ra rằng một phép tam giác phân của mặt cầu có $V \ge 4$, và một phép tam giác phân của mặt xuyến có $V \ge 7$. Những phép tam giác phân nào của @sec:ggb-triangulations đạt được các cận này?
 :::
 
 ::: exercise exr:ggb-mesh-compute {level=2 compute=true}

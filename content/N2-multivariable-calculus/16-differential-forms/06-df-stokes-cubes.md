@@ -21,6 +21,9 @@ $$ \int_c \omega = \int_{[0, 1]^k} c^{*} \omega , $$ {#eq:df-integral-cube}
 with the right side as in @eq:df-integral-top. For a singular 0-cube, a point $\mathbf{p}$, and a function $f$, the integral is $f(\mathbf{p})$. Over a chain, $\int_{m_1 c_1 + \dots + m_r c_r} \omega = m_1 \int_{c_1} \omega + \dots + m_r \int_{c_r} \omega$.
 :::
 
+::: lean def:integral-form-cube
+:::
+
 For $k = 1$ this is the line integral of @eq:df-line-integral along the curve $c$. For $k = 2$ in $\mathbb{R}^3$, let $\omega$ be the flux form of $\mathbf{F}$. By @eq:df-pullback-value and @eq:df-two-form-flux, $c^{*} \omega = \mathbf{F}(c) \cdot (c_u \times c_v) \, du \wedge dv$. So $\int_c \omega$ is the flux of $\mathbf{F}$ through the patch $c$ with the normal $c_u \times c_v$, as in @def:flux-integral.
 
 ## The boundary
@@ -37,7 +40,7 @@ The unit square $I^2$ and its four faces. The face $(i, \alpha)$ fixes the coord
 
 ## The theorem
 
-::: theorem thm:stokes-cube (Stokes's theorem for cubes)
+::: theorem thm:stokes-cube (Stokes's theorem for cubes) {lean="none: the statement uses the boundary of a singular cube, which this library has not defined yet"}
 Let $k \ge 1$, let $\omega$ be a $(k - 1)$-form of class $C^1$ on $U$, and let $c$ be a singular $k$-cube in $U$. Then
 $$ \int_c d\omega = \int_{\partial c} \omega . $$ {#eq:df-stokes-cube}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý tổng quát
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/02-general-principle.md
-source_hash: "a1b7dbcf"
+source_hash: "4090a416"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ \sum_{j=0}^{n} (-1)^j \binom{n}{j} a_j . $$
 
 ::: proof
 Nhóm các số hạng của @eq:ie-general theo $j = \lvert J \rvert$. Có $\binom{n}{j}$ tập $J$ có $j$ phần tử, mỗi tập ứng với số hạng $(-1)^j a_j$.
+:::
+
+::: lean cor:ie-symmetric
 :::
 
 ::: example ex:ie-digits (Các xâu chứa 1, 2 và 3)

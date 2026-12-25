@@ -17,15 +17,15 @@ assert all(a < b < 1 for a, b in zip(LEFT, LEFT[1:]))
 RIGHT = [list(range(n, 9)) for n in range(1, 5)]
 assert all(set(b) <= set(a) for a, b in zip(RIGHT, RIGHT[1:]))
 H = 0.3
-ALT = ("Left: five stacked intervals that start at 0 and get longer, 1/2, 3/4, 7/8, 15/16, 31/32, above the "
-       "interval [0, 1). Right: four rows of dots on the natural numbers, starting at 1, 2, 3 and 4, each row "
-       "going on without end, each with measure infinity.")
+ALT = ("(a) Five bars from 0 with lengths 1/2, 3/4, 7/8, 15/16 and 31/32, labelled m(A1) to m(A5), over a bold bar "
+       "m(union of the An) = 1, on a scale 0 to 1. (b) Rows A1 to A4 of dots over 1 to 8, each starting one place "
+       "later and going on. Below: mu(An) = infinity, intersection empty.")
 
 
-OPTS = dict(size=(FULL * 0.95, 2.0), panels=2, share=False, aspect="auto", ratios=(1.1, 1.0), alt=ALT)
+OPTS = dict(size=(FULL * 0.95, 2.0), panels=2, share=False, aspect="auto", ratios=(1.1, 1.0))
 
 
-@figure("n6-salg-continuity", **OPTS)
+@figure("n6-salg-continuity", alt=ALT, **OPTS)
 def continuity(a, b):
     for i, r in enumerate(LEFT):
         y = -H * i

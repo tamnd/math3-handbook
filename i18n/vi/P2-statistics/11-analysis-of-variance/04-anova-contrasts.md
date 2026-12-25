@@ -1,7 +1,7 @@
 ---
 title: "Tương phản và so sánh bội"
 source: content/P2-statistics/11-analysis-of-variance/04-anova-contrasts.md
-source_hash: "78c6a24e"
+source_hash: "0dcb89aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kiểm định $F$ nói rằng các loại phân bón khác nhau, nhưng không 
 Một **tương phản** của các trung bình nhóm là $\psi = \sum_i c_i\mu_i$ với $\sum_i c_i = 0$. Ước lượng của nó là $\hat\psi = \sum_i c_i\overline{Y}_{i\cdot}$.
 :::
 
+::: lean def:anova-contrast
+:::
+
 Vì $\sum_i c_i = 0$, một tương phản không phụ thuộc vào $\mu$: $\psi = \sum_i c_i\alpha_i$. Hiệu $\mu_2 - \mu_1$ là một tương phản với $c = (-1, 1, 0, 0)$, và hiệu ứng của nitơ, $\frac12(\mu_B + \mu_D) - \frac12(\mu_A + \mu_C)$, cũng vậy. Các trung bình nhóm độc lập với các phương sai $\frac{\sigma^2}{n_i}$, nên $\hat\psi$ không chệch với phương sai $\sigma^2\sum_i \frac{c_i^2}{n_i}$.
 
 ::: proposition prop:anova-contrast-interval (Một khoảng cho một tương phản)
@@ -24,6 +27,9 @@ và $\hat\psi \pm t_{N-k,\alpha/2}\, s\sqrt{\sum_i c_i^2/n_i}$ là một khoản
 
 ::: proof
 $\hat\psi$ là một hàm tuyến tính của các trung bình nhóm chuẩn, nên $U = \frac{\hat\psi - \psi}{\sigma\sqrt{\sum_i c_i^2/n_i}} \sim \mathcal{N}(0, 1)$. Theo @thm:anova-f-null, $V = \frac{(N - k)s^2}{\sigma^2} \sim \chi^2(N - k)$ và $V$ độc lập với các trung bình nhóm, do đó độc lập với $U$. Khi đó $T = \frac{U}{\sqrt{V/(N - k)}}$ có phân phối $t(N - k)$ của @def:sdist-t.
+:::
+
+::: lean prop:anova-contrast-interval
 :::
 
 ## Các tương phản trực giao
@@ -44,6 +50,9 @@ Với một tương phản $c$, gọi $\mathbf{v}_c$ là vectơ của $\mathbb{R
 2. $\operatorname{SS}_l = \frac{(\mathbf{v}_l^{\mathsf T}\mathbf{Y})^2}{\lVert\mathbf{v}_l\rVert^2}$ là bình phương độ dài hình chiếu của $\mathbf{Y}$ lên đường thẳng của $\mathbf{v}_l$. $k - 1$ vectơ trực giao $\mathbf{v}_l$ sinh ra $L$, có số chiều $k - 1$. Vậy tổng các $\operatorname{SS}_l$ là bình phương độ dài hình chiếu lên $L$, tức là $\operatorname{SSB}$.
 :::
 
+::: lean prop:anova-orthogonal-contrasts
+:::
+
 ::: example ex:anova-factorial-contrasts (Nitơ và kali)
 Với $n_i = 5$ và $s^2 = 3$, lấy ba tương phản trực giao
 $$ \text{nitơ: } \tfrac12(-1, 1, -1, 1), \qquad \text{kali: } \tfrac12(-1, -1, 1, 1), \qquad \text{cả hai: } \tfrac12(1, -1, -1, 1) . $$
@@ -58,7 +67,7 @@ Mỗi khoảng của @prop:anova-contrast-interval có mức $1 - \alpha$, nhưn
 
 *Tukey.* Với mọi $\binom{k}{2}$ hiệu các trung bình khi các nhóm có cùng cỡ $n$, dùng phân phối của khoảng biến thiên Student hóa. Gọi $Z_1, \ldots, Z_k$ độc lập có phân phối $\mathcal{N}(0, 1)$ và $V \sim \chi^2(\nu)$ độc lập với chúng. Phân phối của $Q = \frac{\max_i Z_i - \min_i Z_i}{\sqrt{V/\nu}}$ là phân phối khoảng biến thiên Student hóa với các tham số $k$ và $\nu$, và $q_{k,\nu,\alpha}$ là điểm $\alpha$ trên của nó.
 
-::: proposition prop:anova-tukey (Các khoảng Tukey)
+::: proposition prop:anova-tukey (Các khoảng Tukey) {lean="none: phân vị của studentized range được định nghĩa bằng phân phối này; môđun không có phân phối của studentized range"}
 Với $k$ nhóm, mỗi nhóm $n$ đơn vị, dưới mô hình chuẩn, với $s^2 = \operatorname{MSW}$ và $\nu = k(n - 1)$,
 $$ \mathbb{P}\Big(|(\overline{Y}_{i\cdot} - \overline{Y}_{j\cdot}) - (\mu_i - \mu_j)| \le q_{k,\nu,\alpha}\frac{s}{\sqrt n} \text{ với mọi } i < j\Big) = 1 - \alpha . $$
 :::
@@ -82,6 +91,9 @@ $$ (\hat\psi_c - \psi_c)^2 \le \Big(\sum_i \frac{c_i^2}{n_i}\Big) \sum_i n_i(D_i
 với dấu bằng khi $c_i = n_i(D_i - \overline{D})$, và đây là một tương phản. Vậy
 $$ \max_c \frac{(\hat\psi_c - \psi_c)^2}{s^2\sum_i c_i^2/n_i} = \frac{\sum_i n_i(D_i - \overline{D})^2}{s^2} = (k - 1)F^* , $$
 trong đó $F^*$ là thống kê $F$ của dữ liệu $Y_{ij} - \mu_i$. Dữ liệu này tuân theo mô hình với mọi hiệu ứng bằng 0 và có cùng $\operatorname{SSW}$. Theo @thm:anova-f-null, $F^* \sim F(k - 1, N - k)$. Mọi khoảng đều đúng khi và chỉ khi $F^* \le F_{k-1,N-k,\alpha}$.
+:::
+
+::: lean thm:anova-scheffe
 :::
 
 @fig:anova-scheffe vẽ chứng minh cho ba nhóm. Chứng minh cũng cho thấy kiểm định $F$ bác bỏ $H_0$ khi và chỉ khi có một tương phản mà khoảng Scheffé của nó không chứa 0.

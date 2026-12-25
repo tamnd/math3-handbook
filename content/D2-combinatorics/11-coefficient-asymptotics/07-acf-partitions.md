@@ -6,7 +6,7 @@ The partition numbers $p(n)$ of Chapter 5 grow faster than any power of $n$ and 
 
 ## A lower bound
 
-::: proposition prop:acf-partition-lower (A lower bound for partitions)
+::: proposition prop:acf-partition-lower (A lower bound for partitions) {lean="none: an explicit lower bound for `p(n)`, long"}
 For all $n \ge 1$, $\log p(n) \ge 2\sqrt n - 2 \log n - 6$.
 :::
 
@@ -20,7 +20,7 @@ With $k > \sqrt n - 1$ and $\log k \le \tfrac12 \log n$, this is at least $2\sqr
 
 So $\log p(n)$ lies between $2\sqrt n - O(\log n)$ and $2.565\sqrt n$. The lower bound counts only the partitions with about $\sqrt n$ parts, and a partition of $n$ typically has about $\frac{\sqrt{6n}}{2\pi} \log n$ parts, which is why it loses the constant. A finer count gives the full result.
 
-::: theorem thm:acf-partition-log (The logarithm of p(n))
+::: theorem thm:acf-partition-log (The logarithm of p(n)) {lean="none: rests on the two bounds"}
 $\log p(n) \sim \pi \sqrt{2n/3}$.
 :::
 
@@ -28,7 +28,7 @@ The upper half is @prop:acf-partition-bound. P. Erdős gave an elementary proof 
 
 ## The formula of Hardy and Ramanujan
 
-::: theorem thm:acf-hardy-ramanujan (Hardy and Ramanujan)
+::: theorem thm:acf-hardy-ramanujan (Hardy and Ramanujan) {lean="none: the circle method, long"}
 $$ p(n) \sim \frac{1}{4\sqrt3 \, n} \, e^{\pi \sqrt{2n/3}} . $$ {#eq:acf-hardy-ramanujan}
 :::
 

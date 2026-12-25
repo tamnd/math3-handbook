@@ -1,7 +1,7 @@
 ---
 title: "Bootstrap cho sai số dự đoán"
 source: content/C5-data-analysis/06-model-selection/07-msel-bootstrap.md
-source_hash: "d9ea95cd"
+source_hash: "02774a5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,10 +22,13 @@ Trong một mẫu bootstrap cỡ $n$, một hàng cho trước xuất hiện v�
 Mỗi lần rút trong $n$ lần rút bỏ qua hàng $i$ với xác suất $1 - 1/n$, độc lập với các lần khác. Vậy mọi lần rút đều bỏ qua nó với xác suất $(1 - 1/n)^n$. Số hàng phân biệt là tổng của $n$ biến chỉ thị của các biến cố hàng $i$ xuất hiện, và trung bình của nó là $n(1 - (1 - 1/n)^n)$. Cuối cùng $n \log(1 - 1/n) \to -1$, vì $\log(1 - h)/h \to -1$ khi $h \to 0$, nên $(1 - 1/n)^n \to e^{-1}$.
 :::
 
+::: lean prop:msel-bootstrap-distinct
+:::
+
 Xác suất này bằng 0.75 với $n = 2$, 0.651 với $n = 10$ và 0.632 với $n = 1000$ (@fig:msel-bootstrap). Phép kiểm thử `TestBootstrap` rút 1000 mẫu cỡ 1000 với hạt giống 1 và thấy tỉ lệ trung bình của các hàng phân biệt nằm trong phạm vi 0.01 quanh 0.632. Vậy khoảng 63 phần trăm các hàng trong ước lượng đơn thuần là những hàng mà mô hình khớp đã thấy.
 
 ::: figure fig:msel-bootstrap {fig=c5-msel-bootstrap width=0.85}
-Xác suất $1 - (1 - 1/n)^n$ để một hàng cho trước xuất hiện trong một mẫu bootstrap cỡ $n$, theo $n$ từ 1 đến 1000 trên một thang logarit. Nó giảm từ 1 tại $n = 1$ về phía giới hạn chấm chấm $1 - 1/e = 0.632$.
+Xác suất $1 - (1 - 1/n)^n$ để một hàng cho trước xuất hiện trong một mẫu bootstrap cỡ $n$, theo $n$ từ 1 đến 1000 trên một thang lôgarit. Nó giảm từ 1 tại $n = 1$ về phía giới hạn chấm chấm $1 - 1/e = 0.632$.
 :::
 
 ## Bỏ ra các hàng đã thấy

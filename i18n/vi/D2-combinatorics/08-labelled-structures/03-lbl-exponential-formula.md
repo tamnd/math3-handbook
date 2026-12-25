@@ -1,7 +1,7 @@
 ---
 title: Công thức mũ
 source: content/D2-combinatorics/08-labelled-structures/03-lbl-exponential-formula.md
-source_hash: "5d5de63b"
+source_hash: "3d0c6768"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nhiều đối tượng gán nhãn tách thành các mảnh không thể chia nh
 
 ## Đối tượng gồm các phần liên thông
 
-::: theorem thm:lbl-exponential-formula (Công thức mũ)
+::: theorem thm:lbl-exponential-formula (Công thức mũ) {lean="none: same, plus the decomposition into parts"}
 Cho $\mathcal{G}$ và $\mathcal{C}$ là các lớp gán nhãn với $c_0 = 0$ và $\mathcal{G} \cong \operatorname{SET}(\mathcal{C})$, với các chuỗi $G(x)$ và $C(x)$.
 
 1. $G(x) = \exp C(x)$.
@@ -41,7 +41,7 @@ Một **đồ thị gán nhãn liên thông** là một đồ thị liên thông
 Một đồ thị trên các nhãn 1 đến 12 với bốn thành phần liên thông, mỗi thành phần một màu riêng. Các phần của nó nằm trên các tập nhãn $\{1, 5, 9, 12\}$, $\{2, 6, 7\}$, $\{3, 8, 10, 11\}$ và $\{4\}$, chia $[12]$.
 :::
 
-::: theorem thm:lbl-connected-graphs (Đồ thị gán nhãn liên thông)
+::: theorem thm:lbl-connected-graphs (Đồ thị gán nhãn liên thông) {lean="none: rests on the exponential formula"}
 Gọi $c_n$ là số đồ thị gán nhãn liên thông trên $[n]$, với $c_0 = 0$. Khi đó
 $$ \sum_{n \ge 1} c_n \frac{x^n}{n!} = \log \sum_{n \ge 0} 2^{\binom{n}{2}} \frac{x^n}{n!} , $$ {#eq:lbl-connected}
 và $c_n = 2^{\binom{n}{2}} - \sum_{k=1}^{n-1} \binom{n-1}{k-1} c_k \, 2^{\binom{n-k}{2}}$ với $n \ge 1$.

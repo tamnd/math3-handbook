@@ -1,7 +1,7 @@
 ---
 title: Lát cắt và khung
 source: content/G4-manifolds/06-vector-bundles/03-vbd-sections.md
-source_hash: "548aba3c"
+source_hash: "e5c05349"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Một trường vectơ trên $M$ chọn một vectơ tiếp xúc tại mỗi đi
 Cho $\pi \colon E \to M$ là một phân thớ vectơ. Một **lát cắt của phân thớ** $E$ là một ánh xạ $s \colon M \to E$ với $\pi \circ s = \mathrm{id}_M$, tức là $s(p) \in E_p$ với mọi $p$. Nó là một lát cắt trơn khi $s$ trơn. Một lát cắt trên một tập mở $U$ là một lát cắt của phân thớ $\pi^{-1}(U) \to U$, gọi là một lát cắt địa phương. Các lát cắt trơn của $E$ tạo thành một không gian vectơ $\Gamma(E)$, với các phép toán trong từng thớ, và ta có thể nhân chúng với các hàm trơn: $(fs)(p) = f(p) s(p)$.
 :::
 
+::: lean def:vbd-section
+:::
+
 Mỗi phân thớ có lát cắt không $p \mapsto 0_p$, phần tử không của $E_p$. Nó trơn, vì trong một tầm thường hóa địa phương nó có dạng $p \mapsto (p, \mathbf{0})$. Tổng quát, một tầm thường hóa địa phương $\Phi$ trên $U$ biến một lát cắt $s$ trên $U$ thành một ánh xạ $\sigma \colon U \to \mathbb{R}^k$ với $\Phi(s(p)) = (p, \sigma(p))$, và $s$ trơn đúng khi $\sigma$ trơn. Các lát cắt của $TM$ là các trường vectơ của Chương 5, và các lát cắt của $T^*M$ là các trường đối vectơ, mà Chương 8 gọi là các $1$-dạng.
 
 ::: definition def:vbd-frame (Khung địa phương)
 Cho $E$ là một phân thớ hạng $k$. Một **khung địa phương** của $E$ trên một tập mở $U$ là một họ các lát cắt trơn $s_1, \dots, s_k$ trên $U$ sao cho $s_1(p), \dots, s_k(p)$ là một cơ sở của $E_p$ với mỗi $p \in U$. Nó là một khung toàn cục khi $U = M$.
+:::
+
+::: lean def:vbd-frame
 :::
 
 ::: example ex:vbd-coordinate-frame (Khung tọa độ)
@@ -26,7 +32,10 @@ Một bản đồ $(U, (x^i))$ cho khung địa phương $\partial/\partial x^1,
 Một phân thớ vectơ $E$ hạng $k$ trên $M$ là một **phân thớ tầm thường** nếu nó đẳng cấu với tích $M \times \mathbb{R}^k$, tức là nếu nó có một tầm thường hóa toàn cục. Ta viết $\varepsilon^k$ cho phân thớ tích $M \times \mathbb{R}^k$.
 :::
 
-::: theorem thm:vbd-frame-trivial (Khung và tầm thường hóa)
+::: lean def:vbd-trivial
+:::
+
+::: theorem thm:vbd-frame-trivial (Khung và tầm thường hóa) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $E$ là một phân thớ vectơ hạng $k$ trên $M$, và $U \subseteq M$ là một tập mở. Với mỗi khung địa phương $s_1, \dots, s_k$ trên $U$, có đúng một tầm thường hóa địa phương $\Phi$ trên $U$ với $\Phi(s_i(p)) = (p, \mathbf{e}_i)$. Nói riêng, $E$ tầm thường khi và chỉ khi nó có một khung toàn cục.
 :::
 
@@ -34,7 +43,7 @@ Cho $E$ là một phân thớ vectơ hạng $k$ trên $M$, và $U \subseteq M$ l
 Cho $F \colon U \times \mathbb{R}^k \to \pi^{-1}(U)$ là ánh xạ $F(p, c) = \sum_i c^i s_i(p)$. Nó tuyến tính trên mỗi thớ và là một song ánh, vì các $s_i(p)$ là một cơ sở của $E_p$. Nó trơn: trong một tầm thường hóa địa phương $\Psi$ trên một tập $V \subseteq U$, với $\Psi(s_i(p)) = (p, \sigma_i(p))$, nó có dạng $(p, c) \mapsto (p, S(p) c)$, trong đó $S(p)$ là ma trận có các cột $\sigma_i(p)$. Vậy $F$ là một đồng cấu phân thớ trên $U$, là đẳng cấu trên mỗi thớ, và theo @lem:vbd-fibrewise-iso nó là một đẳng cấu phân thớ. Nghịch đảo $\Phi = F^{-1}$ của nó là một tầm thường hóa địa phương với $\Phi(s_i(p)) = (p, \mathbf{e}_i)$, và điều kiện này xác định $\Phi$ trên mỗi thớ nhờ tính tuyến tính. Ngược lại, một tầm thường hóa toàn cục $\Phi$ cho khung toàn cục $\Phi^{-1}(p, \mathbf{e}_i)$ của @ex:vbd-coordinate-frame.
 :::
 
-Vậy một phân thớ đường thẳng là tầm thường đúng khi nó có một lát cắt trơn không có không điểm. Theo @ex:vbd-mobius-section, dải Möbius không có lát cắt như vậy, và nó không tầm thường.
+Vậy một phân thớ đường là tầm thường đúng khi nó có một lát cắt trơn không có không điểm. Theo @ex:vbd-mobius-section, dải Möbius không có lát cắt như vậy, và nó không tầm thường.
 
 ## Đa tạp khả song
 
@@ -42,9 +51,12 @@ Vậy một phân thớ đường thẳng là tầm thường đúng khi nó có
 Một đa tạp trơn $M$ là **khả song** nếu phân thớ tiếp xúc $TM$ của nó tầm thường, tức là nếu $TM$ có một khung toàn cục.
 :::
 
+::: lean def:vbd-parallelizable
+:::
+
 Mọi tập mở của $\mathbb{R}^n$ đều khả song, với khung $\partial/\partial x^1, \dots, \partial/\partial x^n$. Đường tròn khả song với khung $\partial_\theta$ của @sec:vbd-pictures. Trên mặt xuyến tròn xoay @eq:smf-torus, các trường góc $\partial/\partial u$ và $\partial/\partial v$ trơn trên toàn bộ $T^2$, vì hai bản đồ góc sai khác nhau một phép tịnh tiến, và chúng là một cơ sở của mỗi mặt phẳng tiếp xúc. Vậy mặt xuyến khả song (@exr:vbd-tt2). Mặt cầu $S^3$ là ví dụ tiếp theo. Viết một điểm của $\mathbb{R}^4$ dưới dạng một quaternion $q = x_1 + x_2 i + x_3 j + x_4 k$, với $i^2 = j^2 = k^2 = ijk = -1$.
 
-::: proposition prop:vbd-ts3-trivial (Mặt cầu S^3 khả song)
+::: proposition prop:vbd-ts3-trivial (Mặt cầu S^3 khả song) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với $q \in S^3$, đặt $X_1(q) = iq$, $X_2(q) = jq$ và $X_3(q) = kq$, là các tích quaternion. Trong tọa độ,
 $$ X_1 = (-x_2, x_1, -x_4, x_3) , \quad X_2 = (-x_3, x_4, x_1, -x_2) , \quad X_3 = (-x_4, -x_3, x_2, x_1) . $$ {#eq:vbd-s3-frame}
 Đây là các trường vectơ trơn trên $S^3$, và tại mỗi điểm $q$ chúng là một cơ sở trực chuẩn của $T_qS^3$. Vậy $TS^3$ tầm thường.
@@ -62,7 +74,7 @@ Khung $X_1, X_2, X_3$ của @prop:vbd-ts3-trivial tại tám điểm của một
 
 Cùng cách dựng đó với các octonion cho thấy $S^7$ khả song. Một định lý năm 1958, của Bott và Milnor và của Kervaire, nói rằng $S^0$, $S^1$, $S^3$ và $S^7$ là các mặt cầu khả song duy nhất. Mặt cầu $S^2$ không khả song.
 
-::: theorem thm:vbd-ts2-nontrivial (Phân thớ tiếp xúc của S^2)
+::: theorem thm:vbd-ts2-nontrivial (Phân thớ tiếp xúc của S^2) {lean="none: chứng minh cần định lý quả cầu lông, mà Mathlib không có"}
 Phân thớ tiếp xúc $TS^2$ không tầm thường: không có hai trường vectơ trơn nào trên $S^2$ tạo thành một cơ sở của $T_pS^2$ tại mỗi điểm $p$.
 :::
 

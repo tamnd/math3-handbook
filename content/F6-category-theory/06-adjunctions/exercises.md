@@ -116,6 +116,9 @@ example {C D : Type*} [Category C] [Category D] {F : C ⥤ D} {G : D ⥤ C}
 Note that Mathlib writes composition in the order of the arrows: `f ≫ g` is $g \circ f$.
 :::
 
+::: lean exr:adj-lean-triangle
+:::
+
 ## Talk about it
 
 - The free group, the free abelian group, the free module and the polynomial ring were four constructions in earlier volumes. Explain to a friend what @def:adj-adjunction says about all four at once, and why naturality is part of the definition.

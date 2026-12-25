@@ -1,7 +1,7 @@
 ---
 title: Lát domino
 source: content/D2-combinatorics/06-transfer-matrix/04-tfm-tilings.md
-source_hash: "2f570566"
+source_hash: "d5041ff2"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Sáu trạng thái của các nhát cắt của một dải $3 \times n$ có th�
 
 Các trạng thái 2 và 5 không bao giờ xuất hiện, vì từ 2 các hàng trống 0 và 2 không kề nhau và cả hai đều cần quân domino nằm ngang, điều này cho 5, và từ 5 trạng thái tiếp theo là 2.
 
-::: proposition prop:tfm-domino-3n (Lát một dải 3 nhân n)
+::: proposition prop:tfm-domino-3n (Lát một dải 3 nhân n) {lean="none: needs a transfer matrix for the `3 × n` strip, long"}
 Gọi $t_n$ là số phép lát domino của một dải $3 \times n$. Khi đó
 $$ \sum_{n \ge 0} t_n x^n = \frac{1 - x^2}{1 - 4x^2 + x^4} , $$ {#eq:tfm-domino-3n}
 nên $t_n = 0$ với $n$ lẻ, và $t_n = 4 t_{n-2} - t_{n-4}$ với $n \ge 4$ chẵn, trong đó $t_0 = 1$ và $t_2 = 3$.
@@ -102,7 +102,7 @@ Hàm `Domino(m, n)` nhân vectơ của trạng thái 0 với $T_m$ $n$ lần và
 
 Với chiều cao $m$ cố định, hàm sinh của các phép lát các bảng $m \times n$ là hữu tỉ, theo @thm:tfm-transfer, với mẫu số bậc nhiều nhất $2^m$. Bậc này tăng nhanh theo $m$, và với các bảng vuông $n \times n$ ma trận chuyển không cho dạng đóng nào. Kasteleyn, cùng Temperley và Fisher, đã tìm ra một dạng đóng năm 1961 bằng một phương pháp khác, viết số đếm thành định thức của một ma trận có dấu của đồ thị lưới.
 
-::: theorem thm:tfm-kasteleyn (Kasteleyn, Temperley và Fisher)
+::: theorem thm:tfm-kasteleyn (Kasteleyn, Temperley và Fisher) {lean="none: Kasteleyn matrices and their eigenvalues, long"}
 Số phép lát domino của một bảng gồm $m$ hàng và $n$ cột là
 $$ \prod_{j=1}^{\lceil m/2 \rceil} \prod_{k=1}^{\lceil n/2 \rceil} \Bigl( 4 \cos^2 \frac{j \pi}{m + 1} + 4 \cos^2 \frac{k \pi}{n + 1} \Bigr) . $$ {#eq:tfm-kasteleyn}
 :::

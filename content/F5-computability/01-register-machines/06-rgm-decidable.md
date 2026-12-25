@@ -12,13 +12,16 @@ Recall from F1 that the indicator function $\chi_A$ of a subset $A$ of $\mathbb{
 A subset $A$ of $\mathbb{N}^k$ is a **decidable set** when its indicator function $\chi_A \colon \mathbb{N}^k \to \mathbb{N}$ is computable. A property of $k$ numbers is a decidable predicate when the set of the tuples that have it is decidable.
 :::
 
+::: lean def:rgm-decidable
+:::
+
 So $A$ is decidable when some program halts on every input $x$, with $1$ in $R_0$ when $x \in A$ and $0$ when $x \notin A$. Such a program decides $A$. Decidable sets are also called computable or recursive sets.
 
 Every finite set is decidable: a program can compare the input with each element in turn, using $\mathrm{dec}$ as a test for $0$. The set of even numbers is decidable, by the program IsEven of the package, which flips $R_0$ between $1$ and $0$ once for each unit of $x$. The set of primes is decidable: the macro program IsPrime tries the divisors $d = 2, \dots, x - 1$, with a call of Rem for each, and returns $0$ as soon as one divides $x$. Its expansion has $73$ instructions. The set of pairs $(x, y)$ with $x < y$ is decidable too, since $x < y$ exactly when $(x + 1) \mathbin{\dot -} y = 0$.
 
 ## Closure under the Boolean operations
 
-::: theorem thm:rgm-decidable-closure (Closure of the decidable sets)
+::: theorem thm:rgm-decidable-closure (Closure of the decidable sets) {lean="none: the proof needs the macros, which this library has not stated yet"}
 Let $A$ and $B$ be decidable subsets of $\mathbb{N}^k$. Then the complement $\mathbb{N}^k \setminus A$, the union $A \cup B$ and the intersection $A \cap B$ are decidable.
 :::
 

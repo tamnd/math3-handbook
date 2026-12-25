@@ -83,7 +83,7 @@ $$ x_{i1} \vee \dots \vee x_{in} \quad (1 \leq i \leq n + 1), \qquad \neg x_{ij}
 Các mệnh đề tuyển thứ nhất đặt mỗi con chim vào một chuồng, và các mệnh đề tuyển thứ hai không cho hai con chim ở cùng một chuồng. $P_n$ không thỏa được, và nó có $n(n + 1)$ biến. Trên $P_n$, chương trình ở trên thực hiện $2 \cdot n! - 1$ lời gọi với $n \leq 8$, và thời gian chạy của nó tăng theo cùng cách (@fig:bool-pigeonhole). Với $n = 8$ nó thực hiện 80639 lời gọi.
 
 ::: figure fig:bool-pigeonhole {fig=f2-bool-pigeonhole width=0.5}
-Số lời gọi của DPLL trên các công thức chuồng bồ câu $P_n$ với $n$ từ 1 đến 8, trên thang logarit, đo bằng examples/F2/sat. Các số đếm là $2 \cdot n! - 1$: 1, 3, 11, 47, 239, 1439, 10079 và 80639. Thời gian tăng từ vài micro giây với $n \leq 2$ tới 7 giây với $n = 8$.
+Số lời gọi của DPLL trên các công thức chuồng bồ câu $P_n$ với $n$ từ 1 đến 8, trên thang lôgarit, đo bằng examples/F2/sat. Các số đếm là $2 \cdot n! - 1$: 1, 3, 11, 47, 239, 1439, 10079 và 80639. Thời gian tăng từ vài micro giây với $n \leq 2$ tới 7 giây với $n = 8$.
 :::
 
 Đây không phải là điểm yếu của cách ta chọn literal. A. Haken chứng minh năm 1985 rằng mỗi phép bác bỏ $P_n$ bằng phép hợp giải, một quy tắc kết hợp hai mệnh đề tuyển, có số bước mũ theo $n$ [@haken1985]. Một lần chạy DPLL kết thúc với “không thỏa được” có thể biến thành một phép bác bỏ bằng hợp giải có cỡ gần như vậy, nên mỗi lần chạy DPLL trên $P_n$ tốn thời gian mũ, bất kể thứ tự tách nhánh.

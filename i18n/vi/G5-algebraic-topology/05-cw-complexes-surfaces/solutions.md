@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/solutions.md
-source_hash: "61f9d872"
+source_hash: "51ce4dca"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Các ô tích là các tích của một ô của đường tròn thứ nhất v
 :::
 
 ::: solution exr:cw-genus-two-word
-Theo @prop:cw-sum-words, $M_2 \cong X_w$ với $w = a b a^{-1} b^{-1} c d c^{-1} d^{-1}$. Đánh số các đỉnh $v_0, \ldots, v_7$. Chữ cái $a$ dán $v_0$ với $v_3$ và $v_1$ với $v_2$. Chữ cái $b$ dán $v_1$ với $v_4$ và $v_2$ với $v_3$. Chữ cái $c$ dán $v_4$ với $v_7$ và $v_5$ với $v_6$, còn $d$ dán $v_5$ với $v_0$ và $v_6$ với $v_7$. Vậy cả tám đỉnh nằm trong một lớp, và $\chi = 1 - 4 + 1 = -2$. Cây cực đại là một đỉnh duy nhất, nên
+Theo @prop:cw-sum-words, $M_2 \cong X_w$ với $w = a b a^{-1} b^{-1} c d c^{-1} d^{-1}$. Đánh số các đỉnh $v_0, \ldots, v_7$. Chữ cái $a$ dán $v_0$ với $v_3$ và $v_1$ với $v_2$. Chữ cái $b$ dán $v_1$ với $v_4$ và $v_2$ với $v_3$. Chữ cái $c$ dán $v_4$ với $v_7$ và $v_5$ với $v_6$, còn $d$ dán $v_5$ với $v_0$ và $v_6$ với $v_7$. Vậy cả tám đỉnh nằm trong một lớp, và $\chi = 1 - 4 + 1 = -2$. Cây tối đại là một đỉnh duy nhất, nên
 $$ \pi_1(M_2) \cong \langle a, b, c, d \mid a b a^{-1} b^{-1} c d c^{-1} d^{-1} \rangle . $$
 :::
 
@@ -86,7 +86,7 @@ Nó là toàn ánh, vì ánh xạ thương và phép đồng phôi đều là to
 ::: solution exr:cw-s-infinity
 1. Ảnh của một vòng $\gamma \colon I \to S^\infty$ là compact. Theo @thm:cw-compact-finite, nó chỉ gặp hữu hạn ô mở, nên nó nằm trong một khung hữu hạn, tức một $S^n$ nào đó. Khi đó $\gamma$ cũng nằm trong $S^{n+1}$, và nó đồng luân không ở đó theo @prop:fgrp-sphere. Phép đồng luân này cũng là một phép đồng luân trong $S^\infty$. Hai điểm bất kỳ nằm trong một $S^n$ chung với $n \ge 1$, nên $S^\infty$ cũng liên thông đường.
 2. Cho $x_k$ là tọa độ khác không đầu tiên của $x$. Tọa độ thứ $k$ của $O(x)$ bằng $0$ với $k$ lẻ, và bằng $x_{k/2} = 0$ với $k$ chẵn, vì $k/2 < k$. Vậy tọa độ thứ $k$ của $(1 - t) x + t O(x)$ là $(1 - t) x_k$, khác không với $t < 1$. Với $t = 1$, vectơ đó là $O(x)$, một vectơ đơn vị. Tọa độ thứ nhất của $O(x)$ bằng $0$, nên $O(x)$ trực giao với $e_1$. Do đó $|\cos(\pi t / 2) O(x) + \sin(\pi t / 2) e_1|^2 = \cos^2(\pi t / 2) + \sin^2(\pi t / 2) = 1$.
-3. Cho $F'(x, t)$ là vectơ thứ nhất của phần 2 chia cho độ dài của nó, và đặt $G'(x, t) = \cos(\pi t / 2) O(x) + \sin(\pi t / 2) e_1$. Khi đó $F'$ là một phép đồng luân từ ánh xạ đồng nhất đến $O$, và $G'$ là một phép đồng luân từ $O$ đến ánh xạ hằng tại $e_1$. Trên $S^n \times I$ cả hai công thức là các ánh xạ liên tục vào $S^{2n}$, tiếp theo là phép bao hàm $S^{2n}$ vào $S^\infty$. Theo điều kiện 3 của @def:cw-complex và @lem:htpy-quotient-product, chúng liên tục trên $S^\infty \times I$, như trong chứng minh của @prop:cw-s-infinity. Nối lại, chúng co rút $S^\infty$.
+3. Cho $F'(x, t)$ là vectơ thứ nhất của phần 2 chia cho độ dài của nó, và đặt $G'(x, t) = \cos(\pi t / 2) O(x) + \sin(\pi t / 2) e_1$. Khi đó $F'$ là một phép đồng luân từ ánh xạ đồng nhất đến $O$, và $G'$ là một phép đồng luân từ $O$ đến ánh xạ hằng tại $e_1$. Trên $S^n \times I$ cả hai công thức là các ánh xạ liên tục vào $S^{2n+1}$, tiếp theo là phép bao hàm $S^{2n+1}$ vào $S^\infty$. Mặt cầu ở đây là $S^{2n+1}$ vì $O$ chuyển tọa độ thứ $n + 1$ đến vị trí $2n + 2$. Theo điều kiện 3 của @def:cw-complex và @lem:htpy-quotient-product, chúng liên tục trên $S^\infty \times I$, như trong chứng minh của @prop:cw-s-infinity. Nối lại, chúng co rút $S^\infty$.
 :::
 
 ::: solution exr:cw-name-words
@@ -146,8 +146,8 @@ Theo @prop:cw-sum-words, một tổng liên thông của các mặt trong danh s
 
 ::: solution exr:cw-dehn1907
 1. Các từ $x x H_g$ và $x x y y H_g$ mỗi từ có một lớp đỉnh, vì $x x$, $x x y y$ và $H_g$ có một lớp. Vậy $\chi(x x H_g) = 1 - (1 + 2g) + 1 = 1 - 2g$ và $\chi(x x y y H_g) = 1 - (2 + 2g) + 1 = -2g$. Cả hai từ đều không định hướng được. Theo @thm:cw-classification chúng là $N_{2g+1}$ và $N_{2g+2}$. Vậy một $h$ lẻ cần dạng thứ nhất với $g = (h - 1)/2$, và một $h$ chẵn cần dạng thứ hai với $g = (h - 2)/2$. Không dạng nào khác cho $N_h$, vì các dạng khác nhau về $\chi$.
-2. Mỗi từ có một đỉnh, nên mọi chữ cái đều là phần tử sinh. Các nhóm là $\langle x, c_i, d_i \mid x^2 \prod [c_i, d_i] \rangle$ và $\langle x, y, c_i, d_i \mid x^2 y^2 \prod [c_i, d_i] \rangle$. Trong abel hóa, các giao hoán tử biến mất, và các quan hệ trở thành $2x = 0$ và $2(x + y) = 0$. Với cơ sở $x + y$, $y$, $c_i$, $d_i$, các abel hóa là $\mathbb{Z}^{2g} \oplus \mathbb{Z}/2$ và $\mathbb{Z}^{2g+1} \oplus \mathbb{Z}/2$, như @prop:cw-surface-groups khẳng định.
-3. Theo @prop:cw-sum-words, $X_{x x y y H_g} \cong X_{x x y y} \# X_{H_g}$. Theo @lem:cw-twisted, $X_{x x y y} \cong K$, như sau @fig:cw-normal-form. Vậy mặt đó là $K \# M_g$.
+2. Mỗi từ có một đỉnh, nên mọi chữ cái đều là phần tử sinh. Các nhóm là $\langle x, c_i, d_i \mid x^2 \prod [c_i, d_i] \rangle$ và $\langle x, y, c_i, d_i \mid x^2 y^2 \prod [c_i, d_i] \rangle$. Trong abel hóa, các hoán tử biến mất, và các quan hệ trở thành $2x = 0$ và $2(x + y) = 0$. Với cơ sở $x + y$, $y$, $c_i$, $d_i$, các abel hóa là $\mathbb{Z}^{2g} \oplus \mathbb{Z}/2$ và $\mathbb{Z}^{2g+1} \oplus \mathbb{Z}/2$, như @prop:cw-surface-groups khẳng định.
+3. Theo @prop:cw-sum-words, $X_{x x y y H_g} \cong X_{x x y y} \# X_{H_g}$. Theo @lem:cw-twisted, $X_{x x y y} \cong K$, như trong đoạn trước @fig:cw-normal-form. Vậy mặt đó là $K \# M_g$.
 :::
 
 ::: solution exr:cw-brahana1921

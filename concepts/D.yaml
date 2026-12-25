@@ -198,10 +198,10 @@
 - id: derangement
   term:
     en: derangement
-    vi: hoán vị không điểm cố định
+    vi: hoán vị không điểm bất động
   forms:
     en: [derangements]
-    vi: [các hoán vị không điểm cố định]
+    vi: [các hoán vị không điểm bất động]
   home: D1/05-inclusion-exclusion/03-derangements
   prerequisites: [permutation, inclusion-exclusion]
   mathlib: derangements
@@ -362,6 +362,7 @@
     vi: đồ thị đơn
   forms:
     en: [simple graphs, graph, graphs]
+    vi: [đồ thị]
   home: D1/09-graphs/02-simple-graphs
   prerequisites: [set, subset]
   mathlib: SimpleGraph
@@ -516,6 +517,7 @@
     vi: đẳng cấu đồ thị
   forms:
     en: [isomorphism, isomorphic, isomorphisms]
+    vi: [đẳng cấu]
   home: D1/09-graphs/06-isomorphism
   prerequisites: [simple-graph, bijective]
   mathlib: SimpleGraph.Iso
@@ -587,6 +589,7 @@
     vi: thành phần liên thông
   forms:
     en: [connected components, component, components]
+    vi: [thành phần]
   home: D1/10-connectivity/02-connected-components
   prerequisites: [connected-graph, equivalence-class]
   mathlib: SimpleGraph.ConnectedComponent
@@ -775,6 +778,7 @@
     vi: clique
   forms:
     en: [cliques, clique number]
+    vi: [số clique]
   home: D1/13-colorings-planar/01-vertex-colorings
   prerequisites: [simple-graph, complete-graph, subset]
   mathlib: SimpleGraph.IsClique
@@ -784,6 +788,7 @@
     vi: tập độc lập
   forms:
     en: [independent sets, independence number]
+    vi: [số độc lập]
   home: D1/13-colorings-planar/01-vertex-colorings
   prerequisites: [simple-graph, adjacent-vertices, subset]
   mathlib: SimpleGraph.IsIndepSet
@@ -2018,10 +2023,10 @@
 - id: saddle-point-bound
   term:
     en: saddle point bound
-    vi: chặn điểm yên ngựa
+    vi: cận điểm yên ngựa
   forms:
     en: [saddle point bounds]
-    vi: [các chặn điểm yên ngựa]
+    vi: [các cận điểm yên ngựa]
   home: D2/11-coefficient-asymptotics/04-acf-saddle-bound
   prerequisites: [exponential-growth-rate, exponential-generating-function]
 - id: saddle-point-method
@@ -2629,7 +2634,7 @@
 - id: caro-wei-bound
   term:
     en: Caro-Wei bound
-    vi: chặn Caro-Wei
+    vi: cận Caro-Wei
   forms:
     en: [Caro-Wei theorem]
     vi: [định lý Caro-Wei]
@@ -4436,10 +4441,10 @@
 - id: strictly-balanced-graph
   term:
     en: strictly balanced graph
-    vi: đồ thị cân bằng chặt
+    vi: đồ thị cân bằng ngặt
   forms:
     en: [strictly balanced graphs]
-    vi: [các đồ thị cân bằng chặt]
+    vi: [các đồ thị cân bằng ngặt]
   home: D4/04-random-graphs/03-gnp-subgraphs
   prerequisites: [balanced-graph]
 - id: giant-component
@@ -4547,10 +4552,10 @@
 - id: certifiable-function
   term:
     en: certifiable function
-    vi: hàm có chứng nhận
+    vi: hàm có chứng chỉ
   forms:
     en: [certifiable functions]
-    vi: [các hàm có chứng nhận]
+    vi: [các hàm có chứng chỉ]
   home: D4/07-exposure-martingales/05-expo-talagrand
   prerequisites: [talagrand-inequality, median]
 - id: up-set
@@ -4983,3 +4988,1410 @@
     vi: [các bảng chuẩn]
   home: D5/02-linear-codes/05-lcod-syndrome
   prerequisites: [coset-leader]
+# D5 Coding Theory, Chapter 3
+- id: perfect-code
+  term:
+    en: perfect code
+    vi: mã hoàn hảo
+  forms:
+    en: [perfect codes]
+    vi: [các mã hoàn hảo]
+  home: D5/03-hamming-golay/01-hgol-opening
+  prerequisites: [block-code, minimum-distance]
+- id: hamming-code
+  term:
+    en: Hamming code
+    vi: mã Hamming
+  forms:
+    en: [Hamming codes]
+    vi: [các mã Hamming]
+  home: D5/03-hamming-golay/02-hgol-hamming
+  prerequisites: [parity-check-matrix, perfect-code]
+- id: extended-code
+  term:
+    en: extended code
+    vi: mã mở rộng
+  forms:
+    en: [extended codes, extension of a code]
+    vi: [các mã mở rộng, mở rộng của một mã]
+  home: D5/03-hamming-golay/03-hgol-modify
+  prerequisites: [linear-code]
+- id: punctured-code
+  term:
+    en: punctured code
+    vi: mã đục lỗ
+  forms:
+    en: [punctured codes, puncturing]
+    vi: [các mã đục lỗ]
+  home: D5/03-hamming-golay/03-hgol-modify
+  prerequisites: [linear-code]
+- id: shortened-code
+  term:
+    en: shortened code
+    vi: mã rút ngắn
+  forms:
+    en: [shortened codes, shortening]
+    vi: [các mã rút ngắn]
+  home: D5/03-hamming-golay/03-hgol-modify
+  prerequisites: [linear-code]
+- id: simplex-code
+  term:
+    en: simplex code
+    vi: mã đơn hình
+  forms:
+    en: [simplex codes]
+    vi: [các mã đơn hình]
+  home: D5/03-hamming-golay/04-hgol-simplex
+  prerequisites: [dual-code, hamming-code]
+- id: golay-code
+  term:
+    en: binary Golay code
+    vi: mã Golay nhị phân
+  forms:
+    en: [Golay code, Golay codes, extended Golay code]
+    vi: [mã Golay, các mã Golay, mã Golay mở rộng]
+  home: D5/03-hamming-golay/05-hgol-golay
+  prerequisites: [self-dual-code, extended-code, punctured-code]
+- id: ternary-golay-code
+  term:
+    en: ternary Golay code
+    vi: mã Golay tam phân
+  forms:
+    en: [extended ternary Golay code]
+    vi: [mã Golay tam phân mở rộng]
+  home: D5/03-hamming-golay/06-hgol-ternary
+  prerequisites: [self-dual-code, punctured-code]
+# D5 Coding Theory, Chapter 4
+- id: singleton-bound
+  term:
+    en: Singleton bound
+    vi: cận Singleton
+  forms:
+    en: [Singleton bounds]
+    vi: [các cận Singleton]
+  home: D5/04-bounds/02-cbd-singleton
+  prerequisites: [minimum-distance]
+- id: mds-code
+  term:
+    en: MDS code
+    vi: mã MDS
+  forms:
+    en: [MDS codes, maximum distance separable code]
+    vi: [các mã MDS, mã tách được khoảng cách cực đại]
+  home: D5/04-bounds/02-cbd-singleton
+  prerequisites: [singleton-bound]
+- id: hamming-bound
+  term:
+    en: Hamming bound
+    vi: cận Hamming
+  forms:
+    en: [sphere packing bound]
+    vi: [cận xếp cầu]
+  home: D5/04-bounds/03-cbd-hamming
+  prerequisites: [minimum-distance]
+- id: plotkin-bound
+  term:
+    en: Plotkin bound
+    vi: cận Plotkin
+  forms:
+    en: [Plotkin bounds]
+    vi: [các cận Plotkin]
+  home: D5/04-bounds/04-cbd-plotkin
+  prerequisites: [minimum-distance, double-counting]
+- id: gilbert-varshamov-bound
+  term:
+    en: Gilbert-Varshamov bound
+    vi: cận Gilbert-Varshamov
+  forms:
+    en: [GV bound, Varshamov bound]
+    vi: [cận GV, cận Varshamov]
+  home: D5/04-bounds/05-cbd-gv
+  prerequisites: [minimum-distance, linear-code]
+- id: asymptotically-good-codes
+  term:
+    en: asymptotically good family of codes
+    vi: họ mã tốt tiệm cận
+  forms:
+    en: [asymptotically good codes]
+    vi: [các mã tốt tiệm cận]
+  home: D5/04-bounds/06-cbd-asymptotic
+  prerequisites: [gilbert-varshamov-bound]
+# D5 Coding Theory, Chapter 5
+- id: primitive-polynomial-finite-field
+  term:
+    en: primitive polynomial over a finite field
+    vi: đa thức nguyên thủy trên trường hữu hạn
+  forms:
+    en: [primitive polynomials over a finite field]
+    vi: [các đa thức nguyên thủy trên trường hữu hạn]
+  home: D5/05-finite-fields-coding/02-ffc-primitive
+  prerequisites: [multiplicative-generator, element-minimal-polynomial]
+- id: zech-logarithm
+  term:
+    en: Zech logarithm
+    vi: lôgarit Zech
+  forms:
+    en: [Zech logarithms]
+    vi: [các lôgarit Zech]
+  home: D5/05-finite-fields-coding/02-ffc-primitive
+  prerequisites: [discrete-logarithm-field]
+- id: cyclotomic-coset
+  term:
+    en: cyclotomic coset
+    vi: lớp kề chia đường tròn
+  forms:
+    en: [cyclotomic cosets]
+    vi: [các lớp kề chia đường tròn]
+  home: D5/05-finite-fields-coding/03-ffc-cyclotomic
+  prerequisites: [finite-field]
+- id: trace-dual-basis
+  term:
+    en: trace dual basis
+    vi: cơ sở đối ngẫu theo vết
+  forms:
+    en: [trace dual bases]
+    vi: [các cơ sở đối ngẫu theo vết]
+  home: D5/05-finite-fields-coding/04-ffc-trace
+  prerequisites: [field-trace, dual-basis]
+- id: finite-field-fourier-transform
+  term:
+    en: Fourier transform over a finite field
+    vi: biến đổi Fourier trên trường hữu hạn
+  forms:
+    en: [finite field Fourier transform]
+    vi: [các biến đổi Fourier trên trường hữu hạn]
+  home: D5/05-finite-fields-coding/05-ffc-fourier
+  prerequisites: [multiplicative-generator, discrete-fourier-transform]
+- id: chien-search
+  term:
+    en: Chien search
+    vi: tìm kiếm Chien
+  home: D5/05-finite-fields-coding/06-ffc-polynomials
+  prerequisites: [multiplicative-generator]
+# D5 Coding Theory, Chapter 6
+- id: cyclic-code
+  term:
+    en: cyclic code
+    vi: mã cyclic
+  forms:
+    en: [cyclic codes]
+    vi: [các mã cyclic]
+  home: D5/06-cyclic-codes/01-cycc-opening
+  prerequisites: [linear-code, quotient-ring]
+- id: generator-polynomial
+  term:
+    en: generator polynomial
+    vi: đa thức sinh
+  forms:
+    en: [generator polynomials, generator polynomial of a cyclic code]
+    vi: [các đa thức sinh, đa thức sinh của mã cyclic]
+  home: D5/06-cyclic-codes/02-cycc-ideals
+  prerequisites: [cyclic-code, principal-ideal]
+- id: check-polynomial
+  term:
+    en: check polynomial
+    vi: đa thức kiểm tra
+  forms:
+    en: [check polynomials]
+    vi: [các đa thức kiểm tra]
+  home: D5/06-cyclic-codes/02-cycc-ideals
+  prerequisites: [generator-polynomial, parity-check-matrix]
+- id: burst-error
+  term:
+    en: burst of errors
+    vi: cụm lỗi
+  forms:
+    en: [bursts of errors, burst error, burst errors, cyclic burst]
+    vi: [các cụm lỗi, cụm lỗi cyclic]
+  home: D5/06-cyclic-codes/03-cycc-encoding
+  prerequisites: [cyclic-code]
+- id: defining-set
+  term:
+    en: defining set of a cyclic code
+    vi: tập xác định của mã cyclic
+  forms:
+    en: [defining set, defining sets]
+    vi: [tập xác định]
+  home: D5/06-cyclic-codes/04-cycc-zeros
+  prerequisites: [generator-polynomial, cyclotomic-coset]
+- id: generating-idempotent
+  term:
+    en: generating idempotent
+    vi: lũy đẳng sinh
+  forms:
+    en: [generating idempotents]
+    vi: [các lũy đẳng sinh]
+  home: D5/06-cyclic-codes/05-cycc-idempotent
+  prerequisites: [generator-polynomial, idempotent-element]
+- id: quadratic-residue-code
+  term:
+    en: quadratic residue code
+    vi: mã thặng dư bậc hai
+  forms:
+    en: [quadratic residue codes]
+    vi: [các mã thặng dư bậc hai]
+  home: D5/06-cyclic-codes/06-cycc-qr
+  prerequisites: [defining-set]
+# D5 Coding Theory, Chapter 7
+- id: evaluation-code
+  term:
+    en: evaluation code
+    vi: mã giá trị
+  forms:
+    en: [evaluation codes]
+    vi: [các mã giá trị]
+  home: D5/07-reed-solomon-bch/01-rsb-opening
+  prerequisites: [linear-code, interpolating-polynomial]
+- id: reed-solomon-code
+  term:
+    en: Reed-Solomon code
+    vi: mã Reed-Solomon
+  forms:
+    en: [Reed-Solomon codes, RS code, RS codes]
+    vi: [các mã Reed-Solomon, mã RS]
+  home: D5/07-reed-solomon-bch/02-rsb-rs
+  prerequisites: [evaluation-code, minimum-distance]
+- id: generalized-reed-solomon-code
+  term:
+    en: generalized Reed-Solomon code
+    vi: mã Reed-Solomon tổng quát
+  forms:
+    en: [generalized Reed-Solomon codes, GRS code, GRS codes]
+    vi: [các mã Reed-Solomon tổng quát, mã GRS]
+  home: D5/07-reed-solomon-bch/02-rsb-rs
+  prerequisites: [reed-solomon-code]
+- id: bch-bound
+  term:
+    en: BCH bound
+    vi: cận BCH
+  home: D5/07-reed-solomon-bch/04-rsb-bch
+  prerequisites: [defining-set, minimum-distance]
+- id: bch-code
+  term:
+    en: BCH code
+    vi: mã BCH
+  forms:
+    en: [BCH codes]
+    vi: [các mã BCH]
+  home: D5/07-reed-solomon-bch/04-rsb-bch
+  prerequisites: [bch-bound, cyclotomic-coset]
+- id: designed-distance
+  term:
+    en: designed distance
+    vi: khoảng cách thiết kế
+  forms:
+    en: [designed distances]
+  home: D5/07-reed-solomon-bch/04-rsb-bch
+  prerequisites: [bch-bound]
+- id: subfield-subcode
+  term:
+    en: subfield subcode
+    vi: mã con trên trường con
+  forms:
+    en: [subfield subcodes]
+    vi: [các mã con trên trường con]
+  home: D5/07-reed-solomon-bch/05-rsb-subfield
+  prerequisites: [linear-code]
+- id: concatenated-code
+  term:
+    en: concatenated code
+    vi: mã nối tiếp
+  forms:
+    en: [concatenated codes, concatenation of codes, outer code, inner code, outer codes, inner codes]
+    vi: [các mã nối tiếp, mã ngoài, mã trong]
+  home: D5/07-reed-solomon-bch/06-rsb-concatenation
+  prerequisites: [linear-code, reed-solomon-code]
+- id: interleaved-code
+  term:
+    en: interleaved code
+    vi: mã xen kẽ
+  forms:
+    en: [interleaved codes, interleaving, depth of interleaving]
+    vi: [các mã xen kẽ, xen kẽ, độ sâu xen kẽ]
+  home: D5/07-reed-solomon-bch/07-rsb-practice
+  prerequisites: [linear-code, burst-error]
+# D5 Coding Theory, Chapter 8
+- id: bounded-distance-decoding
+  term:
+    en: bounded distance decoding
+    vi: giải mã khoảng cách giới hạn
+  forms:
+    en: [bounded distance decoder, unique decoding radius]
+    vi: [bán kính giải mã duy nhất]
+  home: D5/08-berlekamp-welch/01-bwd-opening
+  prerequisites: [minimum-distance]
+- id: berlekamp-welch-algorithm
+  term:
+    en: Berlekamp-Welch algorithm
+    vi: thuật toán Berlekamp-Welch
+  home: D5/08-berlekamp-welch/02-bwd-welch
+  prerequisites: [bounded-distance-decoding, reed-solomon-code]
+- id: error-locator-polynomial
+  term:
+    en: error locator polynomial
+    vi: đa thức định vị lỗi
+  forms:
+    en: [error locator polynomials, error locator]
+    vi: [các đa thức định vị lỗi]
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [syndrome, reed-solomon-code]
+- id: error-evaluator-polynomial
+  term:
+    en: error evaluator polynomial
+    vi: đa thức tính giá trị lỗi
+  forms:
+    en: [error evaluator polynomials, error evaluator]
+    vi: [các đa thức tính giá trị lỗi]
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [error-locator-polynomial]
+- id: key-equation
+  term:
+    en: key equation
+    vi: phương trình khóa
+  home: D5/08-berlekamp-welch/03-bwd-syndromes
+  prerequisites: [error-locator-polynomial, error-evaluator-polynomial]
+- id: linear-complexity
+  term:
+    en: linear complexity
+    vi: độ phức tạp tuyến tính
+  forms:
+    en: [linear complexity of a sequence]
+    vi: [độ phức tạp tuyến tính của một dãy]
+  home: D5/08-berlekamp-welch/06-bwd-massey
+  prerequisites: [linear-feedback-shift-register]
+- id: berlekamp-massey-algorithm
+  term:
+    en: Berlekamp-Massey algorithm
+    vi: thuật toán Berlekamp-Massey
+  home: D5/08-berlekamp-welch/06-bwd-massey
+  prerequisites: [linear-complexity, key-equation]
+# D5 Coding Theory, Chapter 9
+- id: reed-muller-code
+  term:
+    en: Reed-Muller code
+    vi: mã Reed-Muller
+  forms:
+    en: [Reed-Muller codes, RM code, RM codes]
+    vi: [các mã Reed-Muller, mã RM]
+  home: D5/09-reed-muller/02-rmc-definition
+  prerequisites: [linear-code, multivariate-polynomial-ring]
+- id: u-u-plus-v-construction
+  term:
+    en: "(u | u + v) construction"
+    vi: "phép dựng (u | u + v)"
+  forms:
+    en: [Plotkin construction]
+    vi: [phép dựng Plotkin]
+  home: D5/09-reed-muller/03-rmc-plotkin
+  prerequisites: [linear-code, minimum-distance]
+- id: majority-logic-decoding
+  term:
+    en: majority logic decoding
+    vi: giải mã theo đa số
+  forms:
+    en: ["Reed's algorithm", majority vote decoding]
+    vi: [thuật toán Reed]
+  home: D5/09-reed-muller/05-rmc-majority
+  prerequisites: [reed-muller-code]
+- id: hadamard-code
+  term:
+    en: Hadamard code
+    vi: mã Hadamard
+  forms:
+    en: [Hadamard codes]
+    vi: [các mã Hadamard]
+  home: D5/09-reed-muller/06-rmc-hadamard
+  prerequisites: [linear-code]
+# D5 Coding Theory, Chapter 10
+- id: weight-distribution
+  term:
+    en: weight distribution
+    vi: phân bố trọng số
+  forms:
+    en: [weight distributions, weight distribution of a code]
+    vi: [các phân bố trọng số, phân bố trọng số của một mã]
+  home: D5/10-macwilliams/01-macw-opening
+  prerequisites: [linear-code, hamming-weight]
+- id: weight-enumerator
+  term:
+    en: weight enumerator
+    vi: đa thức trọng số
+  forms:
+    en: [weight enumerators, weight enumerator of a code]
+    vi: [các đa thức trọng số, đa thức trọng số của một mã]
+  home: D5/10-macwilliams/01-macw-opening
+  prerequisites: [weight-distribution]
+- id: additive-character
+  term:
+    en: additive character of a finite field
+    vi: đặc trưng cộng tính của trường hữu hạn
+  forms:
+    en: [additive characters of a finite field]
+    vi: [các đặc trưng cộng tính của trường hữu hạn]
+  home: D5/10-macwilliams/02-macw-characters
+  prerequisites: [field-trace]
+  mathlib: AddChar
+- id: macwilliams-identity
+  term:
+    en: MacWilliams identity
+    vi: đồng nhất thức MacWilliams
+  forms:
+    en: [MacWilliams identities]
+    vi: [các đồng nhất thức MacWilliams]
+  home: D5/10-macwilliams/03-macw-identity
+  prerequisites: [weight-enumerator, dual-code, additive-character]
+- id: krawtchouk-polynomial
+  term:
+    en: Krawtchouk polynomial
+    vi: đa thức Krawtchouk
+  forms:
+    en: [Krawtchouk polynomials]
+    vi: [các đa thức Krawtchouk]
+  home: D5/10-macwilliams/04-macw-krawtchouk
+  prerequisites: [macwilliams-identity]
+- id: pless-power-moments
+  term:
+    en: Pless power moments
+    vi: các mômen lũy thừa Pless
+  forms:
+    en: [Pless power moment]
+    vi: [mômen lũy thừa Pless]
+  home: D5/10-macwilliams/04-macw-krawtchouk
+  prerequisites: [macwilliams-identity, stirling-second-kind]
+- id: gleason-weight-enumerator-theorem
+  term:
+    en: Gleason's theorem on weight enumerators
+    vi: định lý Gleason về đa thức trọng số
+  home: D5/10-macwilliams/05-macw-gleason
+  prerequisites: [macwilliams-identity, self-dual-code]
+- id: linear-programming-bound
+  term:
+    en: linear programming bound
+    vi: cận quy hoạch tuyến tính
+  forms:
+    en: [Delsarte's linear programming bound, linear programming bounds]
+    vi: [cận quy hoạch tuyến tính của Delsarte, các cận quy hoạch tuyến tính]
+  home: D5/10-macwilliams/06-macw-lp
+  prerequisites: [krawtchouk-polynomial]
+# D5 Coding Theory, Chapter 11
+- id: codeword-support
+  term:
+    en: support of a codeword
+    vi: giá của một từ mã
+  forms:
+    en: [supports of codewords]
+    vi: [giá của các từ mã]
+  home: D5/11-assmus-mattson/01-asm-opening
+  prerequisites: [linear-code, hamming-weight]
+- id: t-design
+  term:
+    en: t-design
+    vi: t-thiết kế
+  forms:
+    en: [t-designs, "t-(v, k, λ) design", blocks of a design]
+    vi: [các t-thiết kế, "thiết kế t-(v, k, λ)", các khối của một thiết kế]
+  home: D5/11-assmus-mattson/02-asm-designs
+  prerequisites: [double-counting]
+- id: steiner-system
+  term:
+    en: Steiner system
+    vi: hệ Steiner
+  forms:
+    en: [Steiner systems]
+    vi: [các hệ Steiner]
+  home: D5/11-assmus-mattson/02-asm-designs
+  prerequisites: [t-design]
+- id: fisher-inequality
+  term:
+    en: Fisher's inequality
+    vi: bất đẳng thức Fisher
+  home: D5/11-assmus-mattson/02-asm-designs
+  prerequisites: [t-design, rank-of-matrix]
+- id: assmus-mattson-theorem
+  term:
+    en: Assmus-Mattson theorem
+    vi: định lý Assmus-Mattson
+  home: D5/11-assmus-mattson/04-asm-theorem
+  prerequisites: [t-design, codeword-support, macwilliams-identity, dual-code]
+- id: witt-design
+  term:
+    en: Witt design
+    vi: thiết kế Witt
+  forms:
+    en: [Witt designs]
+    vi: [các thiết kế Witt]
+  home: D5/11-assmus-mattson/06-asm-witt
+  prerequisites: [steiner-system, golay-code, ternary-golay-code]
+# D5 Coding Theory, Chapter 12
+- id: tanner-graph
+  term:
+    en: Tanner graph
+    vi: đồ thị Tanner
+  forms:
+    en: [Tanner graphs]
+    vi: [các đồ thị Tanner]
+  home: D5/12-expander-codes/01-expc-opening
+  prerequisites: [linear-code, bipartite-graph]
+- id: low-density-parity-check-code
+  term:
+    en: low-density parity-check code
+    vi: mã kiểm tra chẵn lẻ mật độ thấp
+  forms:
+    en: [low-density parity-check codes, LDPC code, LDPC codes]
+    vi: [các mã kiểm tra chẵn lẻ mật độ thấp, mã LDPC]
+  home: D5/12-expander-codes/02-expc-ldpc
+  prerequisites: [tanner-graph]
+- id: bipartite-expander
+  term:
+    en: bipartite expander
+    vi: đồ thị giãn nở hai phía
+  forms:
+    en: [bipartite expanders, bipartite expander graph]
+    vi: [các đồ thị giãn nở hai phía]
+  home: D5/12-expander-codes/03-expc-expanders
+  prerequisites: [bipartite-graph]
+- id: unique-neighbour
+  term:
+    en: unique neighbour
+    vi: láng giềng duy nhất
+  forms:
+    en: [unique neighbours, unique neighbor]
+    vi: [các láng giềng duy nhất]
+  home: D5/12-expander-codes/03-expc-expanders
+  prerequisites: [bipartite-graph]
+- id: expander-code
+  term:
+    en: expander code
+    vi: mã giãn nở
+  forms:
+    en: [expander codes]
+    vi: [các mã giãn nở]
+  home: D5/12-expander-codes/04-expc-distance
+  prerequisites: [tanner-graph, bipartite-expander]
+- id: bit-flipping-algorithm
+  term:
+    en: bit flipping algorithm
+    vi: thuật toán lật bit
+  forms:
+    en: [bit flipping, bit flipping decoder]
+    vi: [lật bit]
+  home: D5/12-expander-codes/05-expc-flipping
+  prerequisites: [tanner-graph]
+# D5 Coding Theory, Chapter 13
+- id: decoding-radius
+  term:
+    en: decoding radius
+    vi: bán kính giải mã
+  forms:
+    en: [decoding radii]
+    vi: [các bán kính giải mã]
+  home: D5/13-list-decoding/01-ldec-opening
+  prerequisites: [bounded-distance-decoding]
+- id: list-decoding
+  term:
+    en: list decoding
+    vi: giải mã danh sách
+  forms:
+    en: [list decodable, list decodable code, list decodable codes, list decoder, list decoders]
+    vi: [giải mã được theo danh sách, mã giải mã được theo danh sách, bộ giải mã danh sách]
+  home: D5/13-list-decoding/01-ldec-opening
+  prerequisites: [decoding-radius]
+- id: johnson-bound
+  term:
+    en: Johnson bound
+    vi: cận Johnson
+  home: D5/13-list-decoding/02-ldec-johnson
+  prerequisites: [list-decoding, minimum-distance]
+- id: list-decoding-capacity
+  term:
+    en: list decoding capacity
+    vi: dung lượng giải mã danh sách
+  home: D5/13-list-decoding/03-ldec-capacity
+  prerequisites: [list-decoding, q-ary-entropy-function]
+- id: weighted-degree
+  term:
+    en: weighted degree
+    vi: bậc có trọng số
+  forms:
+    en: [weighted degrees]
+    vi: [các bậc có trọng số]
+  home: D5/13-list-decoding/04-ldec-sudan
+- id: sudan-algorithm
+  term:
+    en: Sudan's algorithm
+    vi: thuật toán Sudan
+  home: D5/13-list-decoding/04-ldec-sudan
+  prerequisites: [list-decoding, weighted-degree, reed-solomon-code]
+- id: hasse-derivative
+  term:
+    en: Hasse derivative
+    vi: đạo hàm Hasse
+  forms:
+    en: [Hasse derivatives]
+    vi: [các đạo hàm Hasse]
+  home: D5/13-list-decoding/05-ldec-multiplicity
+  mathlib: Polynomial.hasseDeriv
+- id: point-multiplicity
+  term:
+    en: multiplicity at a point
+    vi: bội tại một điểm
+  home: D5/13-list-decoding/05-ldec-multiplicity
+  prerequisites: [hasse-derivative, root-multiplicity]
+- id: guruswami-sudan-algorithm
+  term:
+    en: Guruswami-Sudan algorithm
+    vi: thuật toán Guruswami-Sudan
+  home: D5/13-list-decoding/06-ldec-gs
+  prerequisites: [sudan-algorithm, point-multiplicity]
+# D7 Extremal Combinatorics
+# Chapter 2 The Erdős-Stone-Simonovits theorem
+- id: hypergraph-turan-density
+  term:
+    en: Turán density of a hypergraph
+    vi: mật độ Turán của siêu đồ thị
+  forms:
+    en: [Turán densities of hypergraphs]
+    vi: [các mật độ Turán của siêu đồ thị]
+  home: D7/02-erdos-stone-simonovits/02-esst-density
+  prerequisites: [turan-density, uniform-hypergraph]
+- id: supersaturation
+  term:
+    en: supersaturation
+    vi: siêu bão hòa
+  home: D7/02-erdos-stone-simonovits/02-esst-density
+  prerequisites: [hypergraph-turan-density]
+- id: complete-partite-hypergraph
+  term:
+    en: complete k-partite hypergraph
+    vi: siêu đồ thị k-phần đầy đủ
+  forms:
+    en: [complete k-partite hypergraphs]
+    vi: [các siêu đồ thị k-phần đầy đủ]
+  home: D7/02-erdos-stone-simonovits/03-esst-partite
+  prerequisites: [uniform-hypergraph, complete-multipartite-graph]
+- id: erdos-stone-theorem
+  term:
+    en: Erdős-Stone theorem
+    vi: định lý Erdős-Stone
+  home: D7/02-erdos-stone-simonovits/04-esst-blowup
+  prerequisites: [supersaturation, complete-partite-hypergraph, turan-graph]
+- id: hypergraph-jump
+  term:
+    en: jump
+    vi: điểm nhảy
+  forms:
+    en: [jumps]
+    vi: [các điểm nhảy]
+  home: D7/02-erdos-stone-simonovits/08-esst-jumps
+  prerequisites: [hypergraph-turan-density]
+# Chapter 1 Stability and the removal of edges
+- id: clique-supersaturation
+  term:
+    en: supersaturation of cliques
+    vi: siêu bão hòa clique
+  home: D7/01-turan-stability/02-tstb-supersaturation
+  prerequisites: [complete-graph, turan-graph]
+- id: degree-majorization
+  term:
+    en: degree majorization
+    vi: tính trội về bậc
+  home: D7/01-turan-stability/03-tstb-majorization
+  prerequisites: [vertex-degree]
+- id: edit-distance-graphs
+  term:
+    en: edit distance of graphs
+    vi: khoảng cách chỉnh sửa của đồ thị
+  home: D7/01-turan-stability/05-tstb-stability
+  prerequisites: [simple-graph]
+- id: turan-stability-theorem
+  term:
+    en: stability theorem
+    vi: định lý ổn định
+  home: D7/01-turan-stability/05-tstb-stability
+  prerequisites: [turan-graph, edit-distance-graphs]
+- id: andrasfai-erdos-sos-theorem
+  term:
+    en: Andrásfai-Erdős-Sós theorem
+    vi: định lý Andrásfai-Erdős-Sós
+  home: D7/01-turan-stability/06-tstb-minimum-degree
+  prerequisites: [vertex-degree, chromatic-number]
+# Chapter 3 Bipartite Turán problems
+- id: zarankiewicz-function
+  term:
+    en: Zarankiewicz function
+    vi: hàm Zarankiewicz
+  home: D7/03-bipartite-turan/01-zara-opening
+  prerequisites: [complete-bipartite-graph, bipartite-graph]
+- id: kovari-sos-turan-theorem
+  term:
+    en: Kővári-Sós-Turán theorem
+    vi: định lý Kővári-Sós-Turán
+  home: D7/03-bipartite-turan/02-zara-matrix
+  prerequisites: [zarankiewicz-function, extremal-number]
+- id: norm-graph
+  term:
+    en: norm graph
+    vi: đồ thị chuẩn
+  forms:
+    en: [norm graphs]
+    vi: [các đồ thị chuẩn]
+  home: D7/03-bipartite-turan/04-zara-norm-graph
+  prerequisites: [simple-graph]
+- id: theta-graph
+  term:
+    en: theta graph
+    vi: đồ thị theta
+  forms:
+    en: [theta graphs]
+    vi: [các đồ thị theta]
+  home: D7/03-bipartite-turan/05-zara-even-cycles
+  prerequisites: [cycle-graph]
+- id: unit-distance-graph
+  term:
+    en: unit distance graph
+    vi: đồ thị khoảng cách đơn vị
+  forms:
+    en: [unit distance graphs]
+    vi: [các đồ thị khoảng cách đơn vị]
+  home: D7/03-bipartite-turan/08-zara-unit-distances
+  prerequisites: [simple-graph]
+# Chapter 4 Szemerédi's regularity lemma
+- id: edge-density
+  term:
+    en: edge density
+    vi: mật độ cạnh
+  home: D7/04-regularity-lemma/02-szrl-regular-pairs
+  prerequisites: [simple-graph]
+- id: epsilon-regular-pair
+  term:
+    en: ε-regular pair
+    vi: cặp ε-chính quy
+  forms:
+    en: [ε-regular pairs]
+  home: D7/04-regularity-lemma/02-szrl-regular-pairs
+  prerequisites: [edge-density]
+- id: partition-energy
+  term:
+    en: energy of a partition
+    vi: năng lượng của phân hoạch
+  home: D7/04-regularity-lemma/03-szrl-energy
+  prerequisites: [edge-density, partition]
+- id: regular-partition
+  term:
+    en: regular partition
+    vi: phân hoạch chính quy
+  forms:
+    en: [regular partitions]
+  home: D7/04-regularity-lemma/03-szrl-energy
+  prerequisites: [epsilon-regular-pair, partition]
+- id: szemeredi-regularity-lemma
+  term:
+    en: Szemerédi's regularity lemma
+    vi: bổ đề chính quy Szemerédi
+  home: D7/04-regularity-lemma/04-szrl-regularity
+  prerequisites: [regular-partition, partition-energy]
+- id: equitable-partition
+  term:
+    en: equitable partition
+    vi: phân hoạch cân bằng
+  forms:
+    en: [equitable partitions]
+  home: D7/04-regularity-lemma/04-szrl-regularity
+  prerequisites: [partition]
+- id: reduced-graph
+  term:
+    en: reduced graph
+    vi: đồ thị rút gọn
+  forms:
+    en: [reduced graphs]
+  home: D7/04-regularity-lemma/04-szrl-regularity
+  prerequisites: [regular-partition]
+- id: half-graph
+  term:
+    en: half graph
+    vi: đồ thị nửa
+  forms:
+    en: [half graphs]
+  home: D7/04-regularity-lemma/05-szrl-bounds
+  prerequisites: [bipartite-graph]
+- id: weak-regularity-lemma
+  term:
+    en: weak regularity lemma
+    vi: bổ đề chính quy yếu
+  home: D7/04-regularity-lemma/06-szrl-weak
+  prerequisites: [edge-density, partition-energy]
+- id: quasirandom-graph
+  term:
+    en: quasirandom graph
+    vi: đồ thị tựa ngẫu nhiên
+  forms:
+    en: [quasirandom graphs]
+  home: D7/04-regularity-lemma/07-szrl-quasirandom
+  prerequisites: [edge-density, graph-spectrum]
+# Chapter 5 Counting and removal lemmas
+- id: triangle-removal-lemma
+  term:
+    en: triangle removal lemma
+    vi: bổ đề xóa bỏ tam giác
+  home: D7/05-counting-removal/02-rmvl-triangle-removal
+  prerequisites: [szemeredi-regularity-lemma, edit-distance-graphs]
+- id: ruzsa-szemeredi-theorem
+  term:
+    en: Ruzsa-Szemerédi theorem
+    vi: định lý Ruzsa-Szemerédi
+  home: D7/05-counting-removal/03-rmvl-ruzsa-szemeredi
+  prerequisites: [triangle-removal-lemma, uniform-hypergraph]
+- id: corners-theorem
+  term:
+    en: corners theorem
+    vi: định lý về các góc
+  home: D7/05-counting-removal/04-rmvl-corners
+  prerequisites: [triangle-removal-lemma]
+- id: embedding-lemma
+  term:
+    en: embedding lemma
+    vi: bổ đề nhúng
+  home: D7/05-counting-removal/05-rmvl-graph-removal
+  prerequisites: [reduced-graph, complete-multipartite-graph]
+- id: counting-lemma
+  term:
+    en: counting lemma
+    vi: bổ đề đếm
+  home: D7/05-counting-removal/05-rmvl-graph-removal
+  prerequisites: [embedding-lemma]
+- id: graph-removal-lemma
+  term:
+    en: graph removal lemma
+    vi: bổ đề xóa bỏ đồ thị
+  home: D7/05-counting-removal/05-rmvl-graph-removal
+  prerequisites: [counting-lemma, triangle-removal-lemma]
+- id: color-critical-graph
+  term:
+    en: color-critical graph
+    vi: đồ thị có cạnh tới hạn
+  forms:
+    en: [color-critical graphs]
+    vi: [các đồ thị có cạnh tới hạn]
+  home: D7/05-counting-removal/07-rmvl-critical
+  prerequisites: [chromatic-number, turan-stability-theorem]
+- id: property-testing
+  term:
+    en: property testing
+    vi: kiểm tra tính chất
+  home: D7/05-counting-removal/08-rmvl-testing
+  prerequisites: [randomized-algorithm, edit-distance-graphs, triangle-removal-lemma]
+# D7 Chapter 6 Set systems
+- id: sperner-family
+  term:
+    en: Sperner family
+    vi: họ Sperner
+  forms:
+    en: [Sperner families]
+    vi: [các họ Sperner]
+  home: D7/06-set-systems/02-sset-sperner
+  prerequisites: [power-set]
+- id: lym-inequality
+  term:
+    en: LYM inequality
+    vi: bất đẳng thức LYM
+  home: D7/06-set-systems/02-sset-sperner
+  prerequisites: [sperner-family, binomial-coefficient]
+- id: sperner-theorem
+  term:
+    en: Sperner's theorem
+    vi: định lý Sperner
+  home: D7/06-set-systems/02-sset-sperner
+  prerequisites: [sperner-family, lym-inequality]
+- id: symmetric-chain-decomposition
+  term:
+    en: symmetric chain decomposition
+    vi: phân tích thành xích đối xứng
+  forms:
+    en: [symmetric chain decompositions]
+    vi: [các phân tích thành xích đối xứng]
+  home: D7/06-set-systems/03-sset-symmetric-chains
+  prerequisites: [power-set, binomial-coefficient]
+- id: intersecting-family
+  term:
+    en: intersecting family
+    vi: họ giao nhau
+  forms:
+    en: [intersecting families]
+    vi: [các họ giao nhau]
+  home: D7/06-set-systems/04-sset-intersecting
+  prerequisites: [power-set]
+- id: erdos-ko-rado-theorem
+  term:
+    en: Erdős-Ko-Rado theorem
+    vi: định lý Erdős-Ko-Rado
+  home: D7/06-set-systems/04-sset-intersecting
+  prerequisites: [intersecting-family]
+- id: compression-set-family
+  term:
+    en: compression
+    vi: phép nén
+  forms:
+    en: [compressions]
+    vi: [các phép nén]
+  home: D7/06-set-systems/04-sset-intersecting
+  prerequisites: [power-set]
+- id: shadow-set-family
+  term:
+    en: shadow
+    vi: bóng
+  forms:
+    en: [shadows]
+    vi: [các bóng]
+  home: D7/06-set-systems/06-sset-shadows
+  prerequisites: [power-set]
+- id: colexicographic-order
+  term:
+    en: colexicographic order
+    vi: thứ tự đối từ điển
+  home: D7/06-set-systems/06-sset-shadows
+  prerequisites: [total-order]
+- id: cascade-representation
+  term:
+    en: cascade representation
+    vi: biểu diễn thác
+  forms:
+    en: [cascade representations]
+    vi: [các biểu diễn thác]
+  home: D7/06-set-systems/06-sset-shadows
+  prerequisites: [binomial-coefficient, colexicographic-order]
+- id: kruskal-katona-theorem
+  term:
+    en: Kruskal-Katona theorem
+    vi: định lý Kruskal-Katona
+  home: D7/06-set-systems/07-sset-kruskal-katona
+  prerequisites: [shadow-set-family, colexicographic-order, compression-set-family]
+# D7 Chapter 7 Sunflowers
+- id: delta-system-method
+  term:
+    en: delta-system method
+    vi: phương pháp hệ delta
+  home: D7/07-sunflowers/05-sunf-delta-systems
+  prerequisites: [sunflower]
+- id: union-closed-family
+  term:
+    en: union-closed family
+    vi: họ đóng với phép hợp
+  forms:
+    en: [union-closed families]
+    vi: [các họ đóng với phép hợp]
+  home: D7/07-sunflowers/08-sunf-union-closed
+  prerequisites: [power-set]
+- id: union-closed-conjecture
+  term:
+    en: union-closed sets conjecture
+    vi: giả thuyết về họ đóng với phép hợp
+  home: D7/07-sunflowers/08-sunf-union-closed
+  prerequisites: [union-closed-family]
+# D7 Chapter 8 The linear algebra method
+- id: oddtown
+  term:
+    en: Oddtown
+    vi: thị trấn lẻ
+  home: D7/08-linear-algebra-method/02-ldim-oddtown
+  prerequisites: [prime-field, linear-independence]
+- id: nonuniform-fisher-inequality
+  term:
+    en: nonuniform Fisher inequality
+    vi: bất đẳng thức Fisher không đều
+  home: D7/08-linear-algebra-method/02-ldim-oddtown
+  prerequisites: [incidence-matrix, linear-independence]
+- id: graham-pollak-theorem
+  term:
+    en: Graham-Pollak theorem
+    vi: định lý Graham-Pollak
+  home: D7/08-linear-algebra-method/03-ldim-graham-pollak
+  prerequisites: [complete-graph, complete-bipartite-graph]
+- id: two-distance-set
+  term:
+    en: two-distance set
+    vi: tập hai khoảng cách
+  forms:
+    en: [two-distance sets]
+    vi: [các tập hai khoảng cách]
+  home: D7/08-linear-algebra-method/04-ldim-two-distance
+  prerequisites: [linear-independence]
+- id: ray-chaudhuri-wilson-theorem
+  term:
+    en: Ray-Chaudhuri-Wilson theorem
+    vi: định lý Ray-Chaudhuri-Wilson
+  home: D7/08-linear-algebra-method/05-ldim-intersections
+  prerequisites: [rank-of-matrix, intersecting-family]
+- id: frankl-wilson-theorem
+  term:
+    en: Frankl-Wilson theorem
+    vi: định lý Frankl-Wilson
+  home: D7/08-linear-algebra-method/05-ldim-intersections
+  prerequisites: [ray-chaudhuri-wilson-theorem, prime-field]
+- id: borsuk-problem
+  term:
+    en: Borsuk's problem
+    vi: bài toán Borsuk
+  home: D7/08-linear-algebra-method/07-ldim-borsuk
+  prerequisites: [set-diameter]
+- id: skew-set-pairs-theorem
+  term:
+    en: skew set-pairs theorem
+    vi: định lý cặp tập lệch
+  home: D7/08-linear-algebra-method/08-ldim-skew-pairs
+  prerequisites: [determinant]
+- id: weakly-saturated-graph
+  term:
+    en: weakly saturated graph
+    vi: đồ thị bão hòa yếu
+  forms:
+    en: [weakly saturated graphs]
+    vi: [các đồ thị bão hòa yếu]
+  home: D7/08-linear-algebra-method/08-ldim-skew-pairs
+  prerequisites: [complete-graph]
+# D7 Chapter 9 The polynomial method and the cap set problem
+- id: cap-set
+  term:
+    en: cap set
+    vi: tập mũ
+  forms:
+    en: [cap sets]
+    vi: [các tập mũ]
+  home: D7/09-polynomial-method/01-capm-opening
+  prerequisites: [field]
+- id: combinatorial-nullstellensatz
+  term:
+    en: Combinatorial Nullstellensatz
+    vi: Nullstellensatz tổ hợp
+  home: D7/09-polynomial-method/02-capm-nullstellensatz
+  prerequisites: [field]
+- id: slice-rank
+  term:
+    en: slice rank
+    vi: hạng lát
+  forms:
+    en: [slice ranks]
+    vi: [các hạng lát]
+  home: D7/09-polynomial-method/04-capm-slice-rank
+  prerequisites: [rank-of-matrix]
+- id: croot-lev-pach-lemma
+  term:
+    en: Croot-Lev-Pach lemma
+    vi: bổ đề Croot-Lev-Pach
+  home: D7/09-polynomial-method/05-capm-cap-sets
+  prerequisites: [rank-of-matrix]
+# D7 Chapter 12 Hypergraph containers
+- id: independent-set-hypergraph
+  term:
+    en: independent set of a hypergraph
+    vi: tập độc lập của siêu đồ thị
+  forms:
+    en: [independent sets of a hypergraph, independent sets of hypergraphs]
+    vi: [các tập độc lập của siêu đồ thị]
+  home: D7/12-hypergraph-containers/03-hcon-lemma
+  prerequisites: [uniform-hypergraph]
+- id: maximum-codegree
+  term:
+    en: maximum codegree
+    vi: bậc chung lớn nhất
+  forms:
+    en: [maximum codegrees]
+    vi: [các bậc chung lớn nhất]
+  home: D7/12-hypergraph-containers/03-hcon-lemma
+  prerequisites: [uniform-hypergraph]
+- id: fingerprint-container
+  term:
+    en: fingerprint of an independent set
+    vi: dấu vân tay của tập độc lập
+  forms:
+    en: [fingerprints of independent sets]
+    vi: [các dấu vân tay của tập độc lập]
+  home: D7/12-hypergraph-containers/03-hcon-lemma
+  prerequisites: [independent-set-hypergraph]
+- id: hypergraph-container
+  term:
+    en: container
+    vi: container
+  forms:
+    en: [containers]
+    vi: [các container]
+  home: D7/12-hypergraph-containers/03-hcon-lemma
+  prerequisites: [independent-set-hypergraph, fingerprint-container]
+- id: container-lemma
+  term:
+    en: hypergraph container lemma
+    vi: bổ đề container cho siêu đồ thị
+  home: D7/12-hypergraph-containers/03-hcon-lemma
+  prerequisites: [hypergraph-container, maximum-codegree]
+- id: two-density
+  term:
+    en: 2-density
+    vi: 2-mật độ
+  forms:
+    en: [2-densities]
+    vi: [các 2-mật độ]
+  home: D7/12-hypergraph-containers/05-hcon-main
+  prerequisites: [subgraph]
+- id: random-turan-theorem
+  term:
+    en: random Turán theorem
+    vi: định lý Turán cho đồ thị ngẫu nhiên
+  home: D7/12-hypergraph-containers/07-hcon-random-turan
+  prerequisites: [turan-density, binomial-random-graph, two-density]
+# D7 Chapter 10 Flag algebras
+- id: graph-flag
+  term:
+    en: flag of a type
+    vi: cờ của một kiểu
+  forms:
+    en: [flags of a type]
+    vi: [các cờ của một kiểu]
+  home: D7/10-flag-algebras/02-flga-flags
+  prerequisites: [induced-subgraph, graph-isomorphism]
+- id: flag-density
+  term:
+    en: flag density
+    vi: mật độ cờ
+  forms:
+    en: [flag densities]
+    vi: [các mật độ cờ]
+  home: D7/10-flag-algebras/02-flga-flags
+  prerequisites: [graph-flag]
+- id: flag-algebra
+  term:
+    en: flag algebra
+    vi: đại số cờ
+  forms:
+    en: [flag algebras]
+    vi: [các đại số cờ]
+  home: D7/10-flag-algebras/03-flga-algebra
+  prerequisites: [flag-density]
+- id: positive-homomorphism
+  term:
+    en: positive homomorphism
+    vi: đồng cấu dương
+  forms:
+    en: [positive homomorphisms]
+    vi: [các đồng cấu dương]
+  home: D7/10-flag-algebras/03-flga-algebra
+  prerequisites: [flag-algebra]
+- id: goodman-theorem
+  term:
+    en: Goodman's theorem
+    vi: định lý Goodman
+  home: D7/10-flag-algebras/04-flga-averaging
+  prerequisites: [flag-algebra]
+- id: semidefinite-method
+  term:
+    en: semidefinite method
+    vi: phương pháp nửa xác định
+  home: D7/10-flag-algebras/05-flga-semidefinite
+  prerequisites: [flag-algebra, positive-semidefinite]
+
+# D14 Computational Complexity
+# Chapter 1 Turing machines, time and the hierarchy theorems
+- id: multitape-time-class
+  term:
+    en: class DTIME
+    vi: lớp DTIME
+  home: D14/01-time-hierarchy/02-tihi-machines
+  prerequisites: [multitape-turing-machine, time-complexity]
+- id: linear-speedup-theorem
+  term:
+    en: linear speedup theorem
+    vi: định lý tăng tốc tuyến tính
+  home: D14/01-time-hierarchy/02-tihi-machines
+  prerequisites: [multitape-time-class]
+- id: time-constructible-function
+  term:
+    en: time-constructible function
+    vi: hàm dựng được theo thời gian
+  forms:
+    en: [time-constructible, time-constructible functions]
+    vi: [dựng được theo thời gian, các hàm dựng được theo thời gian]
+  home: D14/01-time-hierarchy/03-tihi-clocks
+  prerequisites: [multitape-time-class]
+- id: oblivious-turing-machine
+  term:
+    en: oblivious Turing machine
+    vi: máy Turing có đầu đọc không phụ thuộc đầu vào
+  forms:
+    en: [oblivious machine, oblivious machines, oblivious Turing machines]
+    vi: [máy lãng quên, các máy lãng quên]
+  home: D14/01-time-hierarchy/04-tihi-universal
+  prerequisites: [multitape-turing-machine]
+- id: time-hierarchy-theorem
+  term:
+    en: time hierarchy theorem
+    vi: định lý phân cấp thời gian
+  home: D14/01-time-hierarchy/05-tihi-hierarchy
+  prerequisites: [time-constructible-function, universal-turing-machine, diagonal-argument]
+- id: complexity-class-exp
+  term:
+    en: class EXP
+    vi: lớp EXP
+  home: D14/01-time-hierarchy/05-tihi-hierarchy
+  prerequisites: [multitape-time-class]
+- id: ntime-class
+  term:
+    en: class NTIME
+    vi: lớp NTIME
+  home: D14/01-time-hierarchy/06-tihi-ntime
+  prerequisites: [multitape-time-class, complexity-class-np]
+- id: gap-theorem-complexity
+  term:
+    en: gap theorem of Borodin
+    vi: định lý khoảng trống của Borodin
+  home: D14/01-time-hierarchy/07-tihi-gap
+  prerequisites: [multitape-time-class, computable-function]
+- id: padding-argument
+  term:
+    en: padding argument
+    vi: phương pháp chèn thêm ký hiệu
+  home: D14/01-time-hierarchy/08-tihi-padding
+  prerequisites: [ntime-class, complexity-class-exp]
+# D7 Chapter 11 Graph limits and Sidorenko's conjecture
+- id: graphon
+  term:
+    en: graphon
+    vi: graphon
+  forms:
+    en: [graphons]
+    vi: [các graphon]
+  home: D7/11-graph-limits/02-glim-graphons
+  prerequisites: [borel-measurable-function, lebesgue-integral]
+- id: homomorphism-density
+  term:
+    en: homomorphism density
+    vi: mật độ đồng cấu
+  forms:
+    en: [homomorphism densities]
+    vi: [các mật độ đồng cấu]
+  home: D7/11-graph-limits/02-glim-graphons
+  prerequisites: [graphon]
+- id: cut-norm
+  term:
+    en: cut norm
+    vi: chuẩn lát cắt
+  home: D7/11-graph-limits/03-glim-cut-distance
+  prerequisites: [graphon]
+- id: cut-distance
+  term:
+    en: cut distance
+    vi: khoảng cách lát cắt
+  forms:
+    en: [cut distances]
+  home: D7/11-graph-limits/03-glim-cut-distance
+  prerequisites: [cut-norm]
+- id: w-random-graph
+  term:
+    en: W-random graph
+    vi: đồ thị W-ngẫu nhiên
+  forms:
+    en: [W-random graphs]
+    vi: [các đồ thị W-ngẫu nhiên]
+  home: D7/11-graph-limits/05-glim-sampling
+  prerequisites: [graphon, binomial-random-graph]
+- id: sidorenko-property
+  term:
+    en: Sidorenko property
+    vi: tính chất Sidorenko
+  home: D7/11-graph-limits/07-glim-sidorenko
+  prerequisites: [homomorphism-density, bipartite-graph]
+- id: sidorenko-conjecture
+  term:
+    en: Sidorenko's conjecture
+    vi: giả thuyết Sidorenko
+  home: D7/11-graph-limits/07-glim-sidorenko
+  prerequisites: [sidorenko-property]
+- id: forcing-graph
+  term:
+    en: forcing graph
+    vi: đồ thị cưỡng bức
+  forms:
+    en: [forcing graphs]
+    vi: [các đồ thị cưỡng bức]
+  home: D7/11-graph-limits/08-glim-status
+  prerequisites: [sidorenko-property, quasirandom-graph]
+
+# Chapter 2 P, NP and NP-completeness revisited
+- id: tally-set
+  term:
+    en: tally set
+    vi: tập đơn ký hiệu
+  forms:
+    en: [tally sets]
+    vi: [các tập đơn ký hiệu]
+  home: D14/02-np-revisited/03-npcr-tally
+  prerequisites: [complexity-class-np]
+- id: sparse-set
+  term:
+    en: sparse set
+    vi: tập thưa
+  forms:
+    en: [sparse sets]
+    vi: [các tập thưa]
+  home: D14/02-np-revisited/03-npcr-tally
+  prerequisites: [tally-set]
+- id: np-intermediate
+  term:
+    en: NP-intermediate set
+    vi: tập NP-trung gian
+  forms:
+    en: [NP-intermediate, NP-intermediate sets]
+    vi: [NP-trung gian, các tập NP-trung gian]
+  home: D14/02-np-revisited/04-npcr-ladner
+  prerequisites: [np-complete, p-versus-np]
+- id: ladner-theorem
+  term:
+    en: Ladner's theorem
+    vi: định lý Ladner
+  home: D14/02-np-revisited/04-npcr-ladner
+  prerequisites: [np-intermediate, polynomial-time-reduction]
+- id: polynomially-isomorphic-sets
+  term:
+    en: isomorphic in polynomial time
+    vi: đẳng cấu trong thời gian đa thức
+  home: D14/02-np-revisited/05-npcr-isomorphism
+  prerequisites: [polynomial-time-reduction]
+- id: paddable-set
+  term:
+    en: paddable set
+    vi: tập chèn được
+  forms:
+    en: [paddable, paddable sets]
+    vi: [chèn được, các tập chèn được]
+  home: D14/02-np-revisited/05-npcr-isomorphism
+  prerequisites: [polynomial-time]
+- id: berman-hartmanis-conjecture
+  term:
+    en: isomorphism conjecture of Berman and Hartmanis
+    vi: giả thuyết đẳng cấu của Berman và Hartmanis
+  home: D14/02-np-revisited/05-npcr-isomorphism
+  prerequisites: [polynomially-isomorphic-sets, np-complete]
+- id: mahaney-theorem
+  term:
+    en: Mahaney's theorem
+    vi: định lý Mahaney
+  home: D14/02-np-revisited/06-npcr-sparse
+  prerequisites: [sparse-set, np-hard, p-versus-np]
+- id: left-set
+  term:
+    en: left set
+    vi: tập trái của một bài toán
+  forms:
+    en: [left sets]
+    vi: [tập trái, các tập trái]
+  home: D14/02-np-revisited/06-npcr-sparse
+  prerequisites: [cnf-sat]
+- id: universal-search
+  term:
+    en: universal search
+    vi: tìm kiếm phổ dụng
+  home: D14/02-np-revisited/07-npcr-universal-search
+  prerequisites: [polynomial-time, cnf-sat]
+- id: tfnp-class
+  term:
+    en: class TFNP
+    vi: lớp TFNP
+  home: D14/02-np-revisited/08-npcr-tfnp
+  prerequisites: [np-verifier, complexity-class-conp]

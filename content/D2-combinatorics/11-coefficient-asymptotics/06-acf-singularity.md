@@ -21,6 +21,9 @@ $$ \binom{2n}{n} = \frac{(2n)!}{(n!)^2} \sim \frac{\sqrt{4\pi n} \, (2n/e)^{2n}}
 So $c_n(\tfrac12) \sim n^{-1/2}/\sqrt\pi$, and $\Gamma(\tfrac12) = \sqrt\pi$ by N1. Going up and down by 1 gives all $\alpha = \tfrac12 + k$ with $k$ an integer. The general case uses a property of the gamma function, $\Gamma(n + \alpha)/\Gamma(n + 1) \sim n^{\alpha - 1}$, with $c_n(\alpha) = \Gamma(n + \alpha)/\bigl(\Gamma(\alpha) \, \Gamma(n + 1)\bigr)$.
 :::
 
+::: lean thm:acf-standard-scale
+:::
+
 The most used case is $\alpha = -\tfrac12$. Here $\Gamma(-\tfrac12) = \Gamma(\tfrac12)/(-\tfrac12) = -2\sqrt\pi$, so
 $$ [z^n] \sqrt{1 - z} \sim -\frac{1}{2\sqrt\pi \, n^{3/2}} . $$ {#eq:acf-sqrt}
 @fig:acf-scale shows the scale. On a logarithmic scale in $n$ and in the coefficient, each $\alpha$ gives a line of slope $\alpha - 1$. A singularity at $\rho$ in place of 1 multiplies the coefficients by $\rho^{-n}$, since $[z^n] f(z/\rho) = \rho^{-n} [z^n] f(z)$.
@@ -38,6 +41,9 @@ By D1, $C(z) = \bigl(1 - \sqrt{1 - 4z}\bigr)/(2z)$, so $C_n = -\tfrac12 [z^{n+1}
 $$ C_n \sim \frac12 \cdot \frac{4^{n+1}}{2\sqrt\pi \, (n + 1)^{3/2}} \sim \frac{4^n}{\sqrt\pi \, n^{3/2}} . $$
 :::
 
+::: lean prop:acf-catalan
+:::
+
 The ratio of $C_n$ to the formula is $0.81$ for $n = 5$, $0.90$ for $n = 10$ and $0.99$ for $n = 100$, as @fig:acf-catalan shows. It approaches 1 like $1 - \frac{9}{8n}$, so the error is a relative $O(1/n)$, as for the binomial coefficients.
 
 ## Transfer
@@ -46,7 +52,7 @@ The Catalan function is an exact square root. The Motzkin function is not: $\sqr
 $$ A(z) = c_0 + c_1 (1 - z/\rho)^{1/2} + c_2 (1 - z/\rho) + c_3 (1 - z/\rho)^{3/2} + \cdots , $$
 and each term has its coefficients from @thm:acf-standard-scale. The integer powers are polynomials and add nothing for large $n$. The theorem that justifies this term by term reading is the **transfer theorem** of P. Flajolet and A. Odlyzko [@flajoletodlyzko1990]. It needs $A$ to be analytic on a region a little larger than the disc, a [Delta domain]{.idx}: a disc $\lvert z \rvert < R$ with $R > \rho$, without a thin wedge around the half line from $\rho$ outwards. In such a domain the square root has a single value.
 
-::: theorem thm:acf-transfer (Transfer for square roots)
+::: theorem thm:acf-transfer (Transfer for square roots) {lean="none: Delta domains and Hankel contours, long"}
 Let $A$ be analytic on a Delta domain at $\rho > 0$, and suppose that as $z \to \rho$ in this domain,
 $$ A(z) = c_0 + c_1 \sqrt{1 - z/\rho} + O(1 - z/\rho) . $$
 Then

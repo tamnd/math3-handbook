@@ -1,7 +1,7 @@
 ---
 title: Spline bậc ba
 source: content/C1-numerical-analysis/03-interpolation/07-itp-splines.md
-source_hash: "c401c601"
+source_hash: "fd706b83"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Tám điểm dữ liệu tại $x = 0, \dots, 7$. Màu đen: đa thức nội su
 Cho $a = x_0 < x_1 < \dots < x_n = b$ là các nút. Một **spline bậc ba** trên các nút đó là một hàm $s \in C^2[a, b]$ là đa thức bậc không quá 3 trên mỗi $[x_i, x_{i + 1}]$. Một **spline bậc ba tự nhiên** còn thỏa mãn $s''(a) = s''(b) = 0$.
 :::
 
+::: lean def:itp-spline
+:::
+
 Tên gọi này đến từ chiếc thước gỗ mỏng, spline, mà những người vẽ kỹ thuật uốn qua các chốt; Schoenberg đưa ra định nghĩa toán học [@schoenberg1946]. Hãy đếm các điều kiện cho một spline nội suy: $n$ đa thức bậc ba có $4n$ hệ số, và các giá trị tại các nút cùng tính liên tục của $s'$ và $s''$ tại $n - 1$ nút trong cho $2n + 2(n - 1) = 4n - 2$ điều kiện. Còn lại hai điều kiện, mỗi đầu một điều kiện. Spline tự nhiên lấy $s'' = 0$ tại đó.
 
 Đặt $h_i = x_{i + 1} - x_i$, cho $d_i = (y_{i + 1} - y_i)/h_i$ là hệ số góc của dây cung, và cho $M_i = s''(x_i)$ là các đạo hàm cấp hai chưa biết. Trên $[x_i, x_{i + 1}]$, hàm $s''$ là tuyến tính, đi từ $M_i$ đến $M_{i + 1}$. Lấy tích phân hai lần và khớp các giá trị $y_i, y_{i + 1}$ cho
@@ -25,7 +28,7 @@ $$ s(x) = M_i \frac{(x_{i + 1} - x)^3}{6 h_i} + M_{i + 1} \frac{(x - x_i)^3}{6 h
 Hàm $s$ này liên tục và có $s''$ liên tục với mọi $M_i$. Hệ số góc tại $x_i$ từ bên phải là $d_i - h_i (2 M_i + M_{i + 1})/6$ và từ bên trái là $d_{i - 1} + h_{i - 1} (M_{i - 1} + 2 M_i)/6$. Chúng bằng nhau khi
 $$ h_{i - 1} M_{i - 1} + 2 (h_{i - 1} + h_i) M_i + h_i M_{i + 1} = 6 (d_i - d_{i - 1}), \qquad i = 1, \dots, n - 1 . $$ {#eq:itp-spline-system}
 
-::: proposition prop:itp-spline-system (Hệ phương trình spline)
+::: proposition prop:itp-spline-system (Hệ phương trình spline) {lean="none: Mathlib không có spline, các đa thức bậc ba từng khúc có hai đạo hàm liên tục"}
 Với mọi tập nút và giá trị, có đúng một spline bậc ba tự nhiên $s$ với $s(x_i) = y_i$. Các đạo hàm cấp hai $M_1, \dots, M_{n - 1}$ của nó là nghiệm của @eq:itp-spline-system với $M_0 = M_n = 0$.
 :::
 
@@ -62,7 +65,7 @@ và hệ vẫn trội đường chéo. Hàm `Spline` nhận một cờ cho trư�
 
 Spline tự nhiên có một tính chất giải thích tên gọi của nó.
 
-::: theorem thm:itp-holladay (Định lý Holladay)
+::: theorem thm:itp-holladay (Định lý Holladay) {lean="none: Mathlib không có spline, các đa thức bậc ba từng khúc có hai đạo hàm liên tục"}
 Cho $s$ là spline bậc ba tự nhiên với $s(x_i) = y_i$, $i = 0, \dots, n$, $n \ge 1$. Với mọi $g \in C^2[a, b]$ thỏa mãn $g(x_i) = y_i$,
 $$ \int_a^b s''(x)^2 \, dx \le \int_a^b g''(x)^2 \, dx , $$
 với dấu bằng chỉ khi $g = s$ [@holladay1957].

@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi của Euler cho p(n)
 source: content/D2-combinatorics/05-partition-identities/04-ptid-recurrence.md
-source_hash: "b3857fb4"
+source_hash: "666d6f05"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,15 @@ $$ \sum_{k = -\infty}^{\infty} (-1)^k \, p\bigl(n - k(3k - 1)/2\bigr) = 0 . $$
 Số hạng $k = 0$ là $p(n)$. Chuyển các số hạng khác sang vế phải, và nhóm $k$ với $-k$.
 :::
 
+::: lean thm:ptid-euler-recurrence
+:::
+
 Tổng dừng khi các số ngũ giác vượt quá $n$. Với $n = 30$, các số ngũ giác mở rộng đến 30 là $1, 2, 5, 7, 12, 15, 22, 26$, và
 $$ p(30) = p(29) + p(28) - p(25) - p(23) + p(18) + p(15) - p(8) - p(4) . $$
 Với các giá trị $4565, 3718, 1958, 1255, 385, 176, 22, 5$, tổng này bằng $5604$. @fig:ptid-recurrence đánh dấu tám số hạng này trên đồ thị của $p(n)$.
 
 ::: figure fig:ptid-recurrence {fig=d2-ptid-recurrence width=0.95}
-Các số phân hoạch $p(n)$ với $n \le 60$, trên thang logarit. Tám số hạng của @eq:ptid-euler-recurrence cho $p(30) = 5604$ được tô màu: tô đầy với các số hạng mang dấu $+$ và rỗng với các số hạng mang dấu $-$. Các số hạng lớn nhất đến từ các số ngũ giác nhỏ nhất.
+Các số phân hoạch $p(n)$ với $n \le 60$, trên thang lôgarit. Tám số hạng của @eq:ptid-euler-recurrence cho $p(30) = 5604$ được tô màu: tô đầy với các số hạng mang dấu $+$ và rỗng với các số hạng mang dấu $-$. Các số hạng lớn nhất đến từ các số ngũ giác nhỏ nhất.
 :::
 
 Các số hạng có $p$ lớn đến trước, và tổng của hai số hạng đầu đã vượt quá $p(n)$. Các dấu đi theo cặp, $+ + - - + + \dots$, làm các tổng riêng dao động lên trên và xuống dưới $p(n)$, với biên độ nhỏ dần mỗi lần. Điều này không chứng minh gì, nhưng nó cho thấy các số hạng triệt tiêu nhau thế nào.
@@ -71,7 +74,7 @@ for m := 1; m <= n; m++ {
 ```
 
 Các phép kiểm thử so sánh `Numbers` với tích các chuỗi $1/(1 - q^j)$ với $n \le 1000$, và với số phân hoạch được liệt kê từng cái một với $n \le 30$. Chúng cũng kiểm tra các giá trị
-$$ p(100) = 190569292 , \quad p(200) = 3972999029388 , \quad p(1000) = 24061467864032622473692149727991 . $$
+$$ \begin{gathered} p(100) = 190569292 , \quad p(200) = 3972999029388 , \\ p(1000) = 24061467864032622473692149727991 . \end{gathered} $$
 D1 tính $p(n)$ trong `examples/D1/partitions` bằng tích. Chương trình đó và chương trình này cho kết quả giống nhau, và định lý của mục trước giải thích vì sao.
 
 ## Bảng của MacMahon
@@ -82,7 +85,7 @@ Năm 1918, G. H. Hardy và S. Ramanujan tìm ra một công thức cho $p(n)$ d�
 
 Cho $\sigma(n)$ là tổng các ước dương của $n$, nên $\sigma(6) = 1 + 2 + 3 + 6 = 12$. Hàm này đến từ phép nhân còn $p(n)$ đến từ phép cộng, nhưng Euler phát hiện rằng $\sigma(n)$ thỏa mãn hệ thức truy hồi của $p(n)$ với một thay đổi.
 
-::: theorem thm:ptid-sigma-recurrence (Hệ thức truy hồi của Euler cho tổng các ước)
+::: theorem thm:ptid-sigma-recurrence (Hệ thức truy hồi của Euler cho tổng các ước) {lean="none: needs the logarithmic derivative of the Euler product"}
 Đặt $\sigma(m) = 0$ với $m < 0$. Với mỗi $n \ge 1$,
 $$ \sigma(n) = \sum_{k \ge 1} (-1)^{k+1} \Bigl( \sigma\bigl(n - \tfrac{k(3k-1)}{2}\bigr) + \sigma\bigl(n - \tfrac{k(3k+1)}{2}\bigr) \Bigr) , $$ {#eq:ptid-sigma-recurrence}
 trong đó một số hạng $\sigma(0)$ được đọc là $n$.
@@ -98,7 +101,7 @@ vì $e_0 = 1$. Số hạng $-n e_n$ chỉ khác không khi $n = k(3k \mp 1)/2$, 
 
 Với $n = 12$, hệ thức truy hồi cho
 $$ \sigma(12) = \sigma(11) + \sigma(10) - \sigma(7) - \sigma(5) + 12 = 12 + 18 - 8 - 6 + 12 = 28 , $$
-và quả thật $1 + 2 + 3 + 4 + 6 + 12 = 28$. Euler gọi kết quả này là một quy luật phi thường nhất của các con số. Chứng minh cho thấy vì sao nó đúng: $\sigma(n)$ đi vào qua đạo hàm logarit của $(q; q)_\infty$, và định lý số ngũ giác làm cho tích đó thưa. T1 nghiên cứu $\sigma(n)$ bằng các công cụ của lý thuyết số.
+và quả thật $1 + 2 + 3 + 4 + 6 + 12 = 28$. Euler gọi kết quả này là một quy luật phi thường nhất của các con số. Chứng minh cho thấy vì sao nó đúng: $\sigma(n)$ đi vào qua đạo hàm lôgarit của $(q; q)_\infty$, và định lý số ngũ giác làm cho tích đó thưa. T1 nghiên cứu $\sigma(n)$ bằng các công cụ của lý thuyết số.
 
 ::: check chk:ptid-recurrence
 1. Tính $p(13)$ từ các giá trị $p(0), \dots, p(12)$ của D1 Chương 7.

@@ -37,7 +37,7 @@ The reverse-delete algorithm takes the edges from the heaviest down and removes 
 :::
 
 ::: exercise exr:grd-ternary-huffman {level=3}
-A ternary code uses the digits $0, 1, 2$. Show that an optimal ternary prefix code has a full tree in which each inner node has three children, after adding letters of frequency 0, if $n$ is odd. Extend @alg:grd-huffman to merge three trees at a time, and prove it optimal along the lines of @thm:grd-huffman. What goes wrong for $n = 4$ without the extra letter?
+A ternary code uses the digits $0, 1, 2$. Show that an optimal ternary prefix code has a full tree in which each inner node has three children, after adding a letter of frequency 0 if $n$ is even. Extend @alg:grd-huffman to merge three trees at a time, and prove it optimal along the lines of @thm:grd-huffman. What goes wrong for $n = 4$ without the extra letter?
 :::
 
 ::: exercise exr:grd-any-weights {level=3}

@@ -50,5 +50,5 @@ def opening(c):
             color="muted")
     c.label((230, math.log10(RES["Gauss-Seidel"][230])), "Gauss-Seidel", pos="below", math=False,
             size="footnotesize")
-    c.label((175, math.log10(RES["SOR"][175])), "SOR", pos="right", math=False, size="footnotesize", gap=5)
+    c.label((175, math.log10(RES["SOR"][175])), "SOR", pos="right", math=False, size="footnotesize", gap=5, halo=True)
     c.label((80, math.log10(RES["CG"][80])), "CG", pos="left", math=False, size="footnotesize", color="accent", gap=5)

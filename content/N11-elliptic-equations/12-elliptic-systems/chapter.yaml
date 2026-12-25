@@ -1,0 +1,5 @@
+title: "Elliptic systems and De Giorgi's counterexample"
+budget: 38
+concepts: [elliptic-system, linear-elasticity-system, legendre-condition, legendre-hadamard-condition, garding-inequality, korn-inequality, partial-regularity, singular-set-elliptic]
+figures: [n11-esy-opening, n11-esy-ellipticity, n11-esy-shear, n11-esy-de-giorgi, n11-esy-exponent, n11-esy-hedgehog, n11-esy-density, n11-esy-dimensions]
+sources: [degiorgi1968, giustimiranda1968, giustimiranda1968b, korn1909, garding1953, vanhove1947, horgan1995, nitsche1981, schoenuhlenbeck1982, breziscoronlieb1986, lin1987, riviere1995, sverakyan2002, mooneysavin2016, degiorgi1957, morrey1938, giaquinta1983, hanlin2011, evans2010, mathlib2026]

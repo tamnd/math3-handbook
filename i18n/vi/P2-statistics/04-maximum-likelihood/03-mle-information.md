@@ -1,7 +1,7 @@
 ---
 title: Hàm điểm và thông tin
 source: content/P2-statistics/04-maximum-likelihood/03-mle-information.md
-source_hash: "b40fda90"
+source_hash: "893ba4af"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong mục này và ba mục tiếp theo, tham số là một số thực trong
 **Hàm điểm** của một mẫu là đạo hàm của hàm log hợp lý,
 $$ S_n(\theta) = \ell_n'(\theta) = \sum_{i=1}^n \frac{\partial}{\partial\theta} \ln f(x_i; \theta) . $$
 Ta viết $S(\theta; x) = \frac{\partial}{\partial\theta} \ln f(x; \theta)$ cho hàm điểm của một quan sát.
+:::
+
+::: lean def:mle-score
 :::
 
 ::: example ex:mle-poisson-score
@@ -36,6 +39,9 @@ $$ E_\theta S(\theta; X) = \int \frac{\partial}{\partial\theta} f(x; \theta) \, 
 trong đó ta đổi chỗ đạo hàm và tích phân nhờ các điều kiện chính quy.
 :::
 
+::: lean prop:mle-score-mean-zero
+:::
+
 Trong ví dụ Poisson, $E_\lambda S(\lambda; X) = \frac{E X}{\lambda} - 1 = 0$. Trung bình bằng 0 chỉ tại giá trị thật. Dưới $P_3$, hàm điểm tại $\lambda = 2.5$ có trung bình $\frac{3}{2.5} - 1 = 0.2$ trên mỗi quan sát.
 
 ## Thông tin Fisher
@@ -44,6 +50,9 @@ Trong ví dụ Poisson, $E_\lambda S(\lambda; X) = \frac{E X}{\lambda} - 1 = 0$.
 **Thông tin Fisher** của một quan sát là
 $$ I(\theta) = E_\theta \big[ S(\theta; X)^2 \big] = \operatorname{Var}_\theta S(\theta; X) . $$
 Thông tin của một mẫu $X_1, \dots, X_n$ là $I_n(\theta) = \operatorname{Var}_\theta S_n(\theta)$.
+:::
+
+::: lean def:mle-fisher-information
 :::
 
 Hai dạng trùng nhau theo @prop:mle-score-mean-zero. Thông tin lớn nghĩa là hàm điểm biến đổi mạnh theo dữ liệu. Khi đó hệ số góc của $\ell_n$ tại $\theta$ là một tín hiệu nhạy, và dữ liệu phân biệt tốt $\theta$ với các giá trị lân cận. Định lý tiếp theo cho một công thức thứ hai, thường dễ tính hơn và gắn thông tin với độ cong của $\ell$.
@@ -59,6 +68,9 @@ $$ \frac{\partial^2}{\partial\theta^2} \ln f = \frac{\partial}{\partial\theta} \
 Lấy trung bình dưới $P_\theta$. Số hạng thứ nhất có trung bình $\int f''(x; \theta) \, dx = \frac{d^2}{d\theta^2} \int f(x; \theta) \, dx = 0$, nhờ phép đổi chỗ thứ hai giữa đạo hàm và tích phân. Vậy $E_\theta \frac{\partial^2}{\partial\theta^2} \ln f = -E_\theta S^2 = -I(\theta)$.
 :::
 
+::: lean thm:mle-information-identity
+:::
+
 ::: example ex:mle-information-examples
 Với một phép thử Bernoulli, $\ln f(x; p) = x \ln p + (1 - x) \ln(1 - p)$, có đạo hàm cấp hai là $-\frac{x}{p^2} - \frac{1-x}{(1-p)^2}$. Trung bình của nó là $-\frac1p - \frac{1}{1-p}$, nên $I(p) = \frac{1}{p(1-p)}$. Với phân phối Poisson, đạo hàm cấp hai là $-\frac{x}{\lambda^2}$, nên $I(\lambda) = \frac{1}{\lambda}$. Với $\mathcal N(\mu, \sigma^2)$ khi $\sigma$ đã biết, đạo hàm cấp hai theo $\mu$ là hằng số $-\frac{1}{\sigma^2}$, nên $I(\mu) = \frac{1}{\sigma^2}$. Trong mỗi trường hợp, thông tin là nghịch đảo của phương sai của một quan sát, một sự trùng hợp của ba mô hình này mà mục sau sẽ giải thích.
 :::
@@ -69,6 +81,9 @@ Với một mẫu i.i.d., $I_n(\theta) = n \, I(\theta)$.
 
 ::: proof
 $S_n(\theta) = \sum_i S(\theta; X_i)$ là tổng của các số hạng độc lập, nên phương sai của nó là tổng các phương sai, theo @thm:variance-of-sum.
+:::
+
+::: lean prop:mle-information-additive
 :::
 
 ## Thông tin và độ cong

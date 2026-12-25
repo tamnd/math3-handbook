@@ -1,7 +1,7 @@
 ---
 title: Phạm trù monoidal
 source: content/F6-category-theory/10-monoidal-closed/02-mcc-monoidal.md
-source_hash: "b13b4171"
+source_hash: "b7e897a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,10 @@ $$ \alpha_{A, B, C} \colon (A \otimes B) \otimes C \to A \otimes (B \otimes C) ,
 sao cho với mọi vật $A$, $B$, $C$ và $D$, ngũ giác và tam giác giao hoán:
 $$ (1_A \otimes \alpha_{B, C, D}) \circ \alpha_{A, B \otimes C, D} \circ (\alpha_{A, B, C} \otimes 1_D) = \alpha_{A, B, C \otimes D} \circ \alpha_{A \otimes B, C, D} , $$ {#eq:mcc-pentagon}
 $$ (1_A \otimes \lambda_B) \circ \alpha_{A, I, B} = \rho_A \otimes 1_B . $$ {#eq:mcc-triangle}
-Hàm tử $\otimes$ là tích monoidal, $I$ là **vật đơn vị**, $\alpha$ là phép kết hợp, và $\lambda$ và $\rho$ là phép đơn vị trái và phép đơn vị phải. Phạm trù monoidal là chặt khi $\alpha$, $\lambda$ và $\rho$ là các cấu xạ đồng nhất.
+Hàm tử $\otimes$ là tích monoidal, $I$ là **vật đơn vị**, $\alpha$ là phép kết hợp, và $\lambda$ và $\rho$ là phép đơn vị trái và phép đơn vị phải. Phạm trù monoidal là ngặt khi $\alpha$, $\lambda$ và $\rho$ là các cấu xạ đồng nhất.
+:::
+
+::: lean def:mcc-monoidal
 :::
 
 Phép kết hợp là tự nhiên theo cả ba biến cùng lúc, như trong @sec:mcc-opening. Ngũ giác so sánh hai cách chuyển các dấu ngoặc của $((A \otimes B) \otimes C) \otimes D$ sang phải, như trong @fig:mcc-pentagon. Tam giác liên hệ phép kết hợp với các phép đơn vị.
@@ -36,15 +39,15 @@ Sau đây là bảy ví dụ.
 2. *Đối tích.* Một cách đối ngẫu, một phạm trù có một vật đầu $0$ và các đối tích $A + B$ là monoidal, với $\alpha$ cho bởi các phép nhúng của đối tích. Trong $\mathsf{Set}$, đây là hợp rời $A + B$ với tập rỗng là vật đơn vị (@exr:mcc-set-sum).
 3. *Không gian vectơ.* $(\mathsf{Vect}_K, \otimes, K)$ là monoidal, với các đẳng cấu của @sec:mcc-opening và $\rho(v \otimes c) = c v$. Cả hai vế của @eq:mcc-pentagon gửi $((a \otimes b) \otimes c) \otimes d$ tới $a \otimes (b \otimes (c \otimes d))$. Trong @eq:mcc-triangle, cả hai vế gửi $(a \otimes c) \otimes b$ tới $c (a \otimes b)$ với $c \in K$. Các tensor thuần sinh ra các không gian, nên cả hai đẳng thức đều đúng.
 4. *Nhóm abel và môđun.* $(\mathsf{Ab}, \otimes, \mathbb{Z})$ là monoidal với tích tensor của các nhóm abel, theo cùng các công thức. Với một vành giao hoán $R$, các $R$-môđun với $\otimes_R$ và vật đơn vị $R$ lập thành một phạm trù monoidal theo cùng cách. A6 xây dựng tích tensor của các môđun.
-5. *Tự hàm tử.* Với một phạm trù $\mathcal{C}$, đặt $F \otimes G = F \circ G$ cho các vật của $[\mathcal{C}, \mathcal{C}]$. Với các phép biến đổi tự nhiên $\theta \colon F \Rightarrow F'$ và $\psi \colon G \Rightarrow G'$, đặt $\theta \otimes \psi = \theta \ast \psi \colon F \circ G \Rightarrow F' \circ G'$ là hợp thành ngang (@def:fnt-horizontal). Luật hoán đổi (@thm:fnt-interchange) nói rằng $\otimes$ là một hàm tử. Với $I = 1_{\mathcal{C}}$, đây là một phạm trù monoidal chặt.
-6. *Một vị nhóm.* Cho $(M, \cdot, e)$ là một vị nhóm. Phạm trù rời rạc trên tập $M$ (@def:cat-discrete) chỉ có các cấu xạ đồng nhất. Với $m \otimes n = m \cdot n$, $1_m \otimes 1_n = 1_{m \cdot n}$ và $I = e$, nó là một phạm trù monoidal chặt (@exr:mcc-discrete).
-7. *Ma trận.* Trong phạm trù $\mathrm{Mat}_K$ các ma trận (@def:cat-matrices), đặt $m \otimes n = m n$ và cho $A \otimes B$ là tích Kronecker. Quy tắc $(A \otimes B)(C \otimes D) = A C \otimes B D$ của @prop:tp-kronecker-rules nói rằng $\otimes$ là một hàm tử. Với $I = 1$, đây là một phạm trù monoidal chặt, vì $(A \otimes B) \otimes C = A \otimes (B \otimes C)$ và $(1) \otimes A = A = A \otimes (1)$.
+5. *Tự hàm tử.* Với một phạm trù $\mathcal{C}$, đặt $F \otimes G = F \circ G$ cho các vật của $[\mathcal{C}, \mathcal{C}]$. Với các phép biến đổi tự nhiên $\theta \colon F \Rightarrow F'$ và $\psi \colon G \Rightarrow G'$, đặt $\theta \otimes \psi = \theta \ast \psi \colon F \circ G \Rightarrow F' \circ G'$ là hợp thành ngang (@def:fnt-horizontal). Luật hoán đổi (@thm:fnt-interchange) nói rằng $\otimes$ là một hàm tử. Với $I = 1_{\mathcal{C}}$, đây là một phạm trù monoidal ngặt.
+6. *Một vị nhóm.* Cho $(M, \cdot, e)$ là một vị nhóm. Phạm trù rời rạc trên tập $M$ (@def:cat-discrete) chỉ có các cấu xạ đồng nhất. Với $m \otimes n = m \cdot n$, $1_m \otimes 1_n = 1_{m \cdot n}$ và $I = e$, nó là một phạm trù monoidal ngặt (@exr:mcc-discrete).
+7. *Ma trận.* Trong phạm trù $\mathrm{Mat}_K$ các ma trận (@def:cat-matrices), đặt $m \otimes n = m n$ và cho $A \otimes B$ là tích Kronecker. Quy tắc $(A \otimes B)(C \otimes D) = A C \otimes B D$ của @prop:tp-kronecker-rules nói rằng $\otimes$ là một hàm tử. Với $I = 1$, đây là một phạm trù monoidal ngặt, vì $(A \otimes B) \otimes C = A \otimes (B \otimes C)$ và $(1) \otimes A = A = A \otimes (1)$.
 
 Trong bốn ví dụ đầu, phép kết hợp không phải là cấu xạ đồng nhất. Một phạm trù monoidal có tích là tích phạm trù được gọi là Descartes, và $(\mathsf{Vect}_K, \otimes, K)$ không phải là Descartes (@sec:mcc-opening).
 
 ## Ngũ giác trong tọa độ
 
-Ví dụ cuối giải thích các phép kết hợp của các không gian vectơ trong tọa độ. Cho $U$, $V$ và $W$ có các cơ sở $e_i$, $f_k$ và $g_l$ với $0 \le i < m$, $0 \le k < n$ và $0 \le l < p$. Sắp thứ tự cơ sở của $U \otimes V$ như tích Kronecker vẫn làm, với $e_i \otimes f_k$ ở vị trí $i n + k$. Khi đó $(e_i \otimes f_k) \otimes g_l$ ở vị trí $(i n + k) p + l$ của $(U \otimes V) \otimes W$, và $e_i \otimes (f_k \otimes g_l)$ ở vị trí $i (n p) + (k p + l)$ của $U \otimes (V \otimes W)$. Hai số này bằng nhau. Vậy ma trận của $\alpha_{U, V, W}$ là ma trận đơn vị cỡ $m n p$. Hàm tử $\mathrm{Mat}_K \to \mathsf{Vect}_K$ gửi $n$ tới $K^n$ là một tương đương lên các không gian hữu hạn chiều (@thm:eqv-mat-vect), và nó biến cấu trúc chặt của $\mathrm{Mat}_K$ thành cấu trúc của $\mathsf{Vect}_K$. @fig:mcc-pentagon kiểm tra điều này cho bốn không gian.
+Ví dụ cuối giải thích các phép kết hợp của các không gian vectơ trong tọa độ. Cho $U$, $V$ và $W$ có các cơ sở $e_i$, $f_k$ và $g_l$ với $0 \le i < m$, $0 \le k < n$ và $0 \le l < p$. Sắp thứ tự cơ sở của $U \otimes V$ như tích Kronecker vẫn làm, với $e_i \otimes f_k$ ở vị trí $i n + k$. Khi đó $(e_i \otimes f_k) \otimes g_l$ ở vị trí $(i n + k) p + l$ của $(U \otimes V) \otimes W$, và $e_i \otimes (f_k \otimes g_l)$ ở vị trí $i (n p) + (k p + l)$ của $U \otimes (V \otimes W)$. Hai số này bằng nhau. Vậy ma trận của $\alpha_{U, V, W}$ là ma trận đơn vị cỡ $m n p$. Hàm tử $\mathrm{Mat}_K \to \mathsf{Vect}_K$ gửi $n$ tới $K^n$ là một tương đương lên các không gian hữu hạn chiều (@thm:eqv-mat-vect), và nó biến cấu trúc ngặt của $\mathrm{Mat}_K$ thành cấu trúc của $\mathsf{Vect}_K$. @fig:mcc-pentagon kiểm tra điều này cho bốn không gian.
 
 Gói `monoidal` tính tích tensor của hai ma trận bằng thuật toán sau.
 
@@ -53,6 +56,9 @@ Gói `monoidal` tính tích tensor của hai ma trận bằng thuật toán sau.
 2. với $0 \le i < n$, $0 \le j < m$, $0 \le k < p$ và $0 \le l < q$
 3. | đặt $c_{i p + k, j q + l} = a_{ij} b_{kl}$
 4. trả về $C$
+:::
+
+::: lean alg:mcc-kronecker
 :::
 
 Thuật toán dùng $n m p q$ phép nhân. Gọi $e_i$ và $f_k$ là các cơ sở của đích của $A$ và $B$, còn $e'_j$ và $f'_l$ là các cơ sở của nguồn của chúng. Hàng $i p + k$ của $C$ ứng với $e_i \otimes f_k$ và cột $j q + l$ ứng với $e'_j \otimes f'_l$, nên $C$ là ma trận của $A \otimes B$ theo thứ tự Kronecker.

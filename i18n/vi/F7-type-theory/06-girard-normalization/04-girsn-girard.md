@@ -1,7 +1,7 @@
 ---
 title: "Định lý của Girard"
 source: content/F7-type-theory/06-girard-normalization/04-girsn-girard.md
-source_hash: "421a4a8a"
+source_hash: "d2accde5"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $R$ và $S$ là các ứng viên. Nếu $P[x := N] \in S$ với mọi $N \in
 
 ::: proof
 Chứng minh của @lem:stlc-abstraction chỉ dùng CR1, CR2 và CR3 cho $\mathrm{Red}_A$ và $\mathrm{Red}_B$, và @lem:stlc-subst-step. Với $R$ và $S$ ở vị trí của chúng, nó chứng minh bổ đề.
+:::
+
+::: lean lem:girsn-abstraction
 :::
 
 Như trong @thm:stlc-tait, phát biểu đặt các hạng thức vào mọi biến tự do cùng một lúc, với phép thế đồng thời $M[\vec{x} := \vec{N}]$ của @sec:stlc-tait và tính chất @eq:stlc-simultaneous của nó.
@@ -40,7 +43,10 @@ Nếu quy tắc cuối là ${\forall}\mathrm{I}$, thì $B = \forall X.A$ với $
 Nếu quy tắc cuối là ${\forall}\mathrm{E}$, thì $B = A[X := C]$ với $\Gamma \vdash M : \forall X.A$. Giả thiết quy nạp cho $M[\vec{x} := \vec{N}] \in [\![\forall X.A]\!]\rho$. Tập $[\![C]\!]\rho$ là một ứng viên theo @thm:girsn-candidates, nên nó là một trong các $R$ của phép giao, và $M[\vec{x} := \vec{N}] \in [\![A]\!]\rho[X \mapsto [\![C]\!]\rho] = [\![A[X := C]]\!]\rho$ theo @prop:girsn-substitution.
 :::
 
-Trường hợp ${\forall}\mathrm{E}$ là chỗ tính phi vị từ đi vào. Ứng viên $[\![C]\!]\rho$ có thể là diễn giải của một kiểu lớn hơn $\forall X.A$, thậm chí của chính $\forall X.A$, và phép giao bao được nó vì phép giao chạy trên mọi ứng viên. Mệnh đề @eq:girsn-tait-forall của Tait thất bại đúng tại chỗ này.
+::: lean thm:girsn-adequacy
+:::
+
+Trường hợp ${\forall}\mathrm{E}$ là chỗ tính phi vị từ đi vào. Ứng viên $[\![C]\!]\rho$ có thể là diễn giải của một kiểu lớn hơn $\forall X.A$, thậm chí của chính $\forall X.A$, và phép giao bao được nó vì phép giao chạy trên mọi ứng viên. Mục @eq:girsn-tait-forall của Tait thất bại đúng tại chỗ này.
 
 @fig:girsn-adequacy theo dõi phép quy nạp trên một phép suy dẫn của $\vdash \lambda x.x : \mathrm{Nat} \to \mathrm{Nat}$, mà quy tắc cuối lấy $C = \mathrm{Nat}$.
 
@@ -56,6 +62,9 @@ Mọi hạng thức định kiểu được trong Hệ F, theo phong cách Churc
 
 ::: proof
 Cho $x_1 : A_1, \dots, x_n : A_n \vdash M : B$ theo phong cách Curry. Cho $\rho$ gửi mọi biến kiểu tới SN, một ứng viên theo @prop:girsn-sn-candidate. Mỗi $[\![A_i]\!]\rho$ là một ứng viên theo @thm:girsn-candidates, nên nó chứa biến $x_i$. @thm:girsn-adequacy với $N_i = x_i$ cho $M \in [\![B]\!]\rho$, và $[\![B]\!]\rho \subseteq \mathrm{SN}$ theo CR1. Một phép suy dẫn theo phong cách Church khi xóa kiểu cho một phép suy dẫn theo phong cách Curry của hạng thức đã xóa kiểu. Vậy một hạng thức $M$ theo phong cách Church có $|M| \in \mathrm{SN}$, và $M$ chuẩn hóa mạnh theo @lem:girsn-erasure.
+:::
+
+::: lean thm:girsn-girard
 :::
 
 Đây là **định lý chuẩn hóa của Girard**. Cùng với @thm:sysf-church-rosser, mỗi hạng thức có kiểu có đúng một dạng chuẩn, và mọi phép rút gọn đều đạt tới nó. Vậy các hạng thức đóng của $\mathrm{Bool}$ rút gọn về $\mathrm{true}$ hoặc về $\mathrm{false}$, như @sec:sysf-encodings đã báo trước, và hai hạng thức có kiểu là β-bằng nhau đúng khi các dạng chuẩn của chúng bằng nhau, điều mà một chương trình quyết định được.
@@ -123,5 +132,5 @@ func (l *Longest) Nu(m *ulc.Term) (int, error) {
 Trong bảng, với $n \ge 1$, thứ tự chuẩn tìm được một phép rút gọn dài nhất. Với $n = 0$ và $m \ge 2$ thì không: $\overline{0}$ bỏ đi đối số thứ nhất của nó, và thứ tự chuẩn bỏ đi các redex bên trong đối số đó trước khi rút gọn chúng. Số hạng thức tăng nhanh hơn $\nu$ (@fig:girsn-longest). Lệnh `girsn -nu` với hạng thức $\overline{3}\,\overline{3}$ và giới hạn $300000$ cho $\nu = 26$ sau khi tìm kiếm $175646$ hạng thức, việc này mất vài phút.
 
 ::: figure fig:girsn-longest {fig=f7-girsn-longest width=1.0}
-Bảng được vẽ thành đồ thị, có thêm dòng $\overline{3}\,\overline{3}$. Bên trái, $\nu(\overline{m}\,\overline{n})$ theo $n$ với $m = 1, 2, 3$. Bên phải, số hạng thức trong đồ thị rút gọn, theo thang logarit. Với $m = 3$, từ $n = 2$ đến $n = 3$, số này đi từ $412$ đến $175646$ trong khi $\nu$ đi từ $14$ đến $26$.
+Bảng được vẽ thành đồ thị, có thêm dòng $\overline{3}\,\overline{3}$. Bên trái, $\nu(\overline{m}\,\overline{n})$ theo $n$ với $m = 1, 2, 3$. Bên phải, số hạng thức trong đồ thị rút gọn, theo thang lôgarit. Với $m = 3$, từ $n = 2$ đến $n = 3$, số này đi từ $412$ đến $175646$ trong khi $\nu$ đi từ $14$ đến $26$.
 :::

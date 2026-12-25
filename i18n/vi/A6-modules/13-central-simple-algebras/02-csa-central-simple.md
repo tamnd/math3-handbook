@@ -1,7 +1,7 @@
 ---
 title: Đại số đơn tâm
 source: content/A6-modules/13-central-simple-algebras/02-csa-central-simple.md
-source_hash: "0201eebe"
+source_hash: "61637ebd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các đại số quaternion có chung hai tính chất với các vành ma trậ
 
 ::: definition def:csa-central-simple (Đại số đơn tâm)
 Một đại số $A$ trên $k$ là một **đại số đơn tâm** trên $k$ khi $A$ có số chiều hữu hạn trên $k$, $A$ là một vành đơn (@def:artw-simple-ring), và tâm của $A$ là $k = k \cdot 1$. Một **đại số chia** trên $k$ là một đại số có số chiều hữu hạn trên $k$ mà là một vành chia. Ta nói nó là một đại số chia tâm khi tâm của nó là $k$.
+:::
+
+::: lean def:csa-central-simple
 :::
 
 Vậy $M_n(k)$ là đơn tâm trên $k$, theo @thm:artw-matrix-simple và @exr:artw-center-mnd. Mỗi đại số quaternion $(a, b)_k$ là đơn tâm theo @prop:csa-quaternion-simple. Trường $\mathbb{C}$ là đơn, nhưng tâm của nó là $\mathbb{C}$, nên nó không đơn tâm trên $\mathbb{R}$. Đại số $k \times k$ có tâm $k \times k$, và nó không đơn.
@@ -34,9 +37,12 @@ $$ h(a \otimes b)\, h(a' \otimes b') = f(a)g(b)f(a')g(b') = f(a)f(a')g(b)g(b') =
 Cả hai vế của $h(xy) = h(x)h(y)$ đều song tuyến tính theo $x$ và $y$, và các tensor thuần sinh ra $A \otimes B$. Vậy $h$ là một đồng cấu. Nó là duy nhất, vì các giá trị của nó trên các tensor thuần đã được xác định.
 :::
 
+::: lean lem:csa-commuting
+:::
+
 Trong định lý tiếp theo $B$ có thể có số chiều vô hạn, chẳng hạn một trường $K \supseteq k$.
 
-::: theorem thm:csa-tensor (Tích tensor với một đại số đơn tâm)
+::: theorem thm:csa-tensor (Tích tensor với một đại số đơn tâm) {lean="none: các iđêan và tâm của tích tensor cần một lập luận tổng ngắn nhất trên các tensor, một lập luận dài mà Lean chưa có"}
 Cho $A$ là đơn tâm trên $k$, và cho $B$ là một đại số trên $k$.
 
 1. Mỗi iđêan hai phía $J$ của $A \otimes B$ là $A \otimes I$, trong đó $I = \{ b \in B : 1 \otimes b \in J \}$ là một iđêan hai phía của $B$.
@@ -67,7 +73,7 @@ Cho $K \supseteq k$ là một trường, và đặt $A_K = A \otimes K$. Trườ
 
 Vành đối $A^{\mathrm{op}}$ (@def:lmod-opposite-ring) là một đại số trên $k$ với cùng các vô hướng. Các iđêan hai phía và tâm của nó trùng với các iđêan hai phía và tâm của $A$, nên $A^{\mathrm{op}}$ là đơn tâm khi $A$ là đơn tâm.
 
-::: proposition prop:csa-opposite (Một đại số đơn tâm và đại số đối của nó)
+::: proposition prop:csa-opposite (Một đại số đơn tâm và đại số đối của nó) {lean="none: chứng minh dựa vào tính đơn của một tích tensor với một đại số đơn tâm, mà Lean chưa có"}
 Cho $A$ là đơn tâm trên $k$ với $\dim_k A = N$. Ánh xạ $A \otimes A^{\mathrm{op}} \to \operatorname{End}_k(A)$ với $a \otimes b \mapsto (x \mapsto axb)$ là một đẳng cấu đại số. Vậy $A \otimes A^{\mathrm{op}} \cong M_N(k)$.
 :::
 
@@ -77,7 +83,7 @@ Cho $f(a)$ là ánh xạ $x \mapsto ax$, và $g(b)$ là ánh xạ $x \mapsto xb$
 
 ## Số chiều là một số chính phương
 
-::: proposition prop:csa-dimension-square (Số chiều là một số chính phương)
+::: proposition prop:csa-dimension-square (Số chiều là một số chính phương) {lean="none: chứng minh cần phép đổi cơ sở của một đại số đơn tâm lên một bao đóng đại số, một lập luận dài mà Lean chưa có"}
 Cho $A$ là đơn tâm trên $k$. Khi đó $\dim_k A = n^2$ với một số nguyên $n \geq 1$. Nếu $\bar k$ là một bao đóng đại số của $k$, thì $A \otimes \bar k \cong M_n(\bar k)$.
 :::
 

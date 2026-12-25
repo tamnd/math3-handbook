@@ -1,7 +1,7 @@
 ---
 title: Môđun tự do ổn định
 source: content/A6-modules/03-projective-modules/06-proj-stably-free.md
-source_hash: "01773048"
+source_hash: "b8573e00"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:proj-stably-free (Môđun tự do ổn định)
 Một $R$-môđun trái $P$ là một **môđun tự do ổn định** khi $P \oplus R^m \cong R^n$ với $m$ và $n$ nào đó.
+:::
+
+::: lean def:proj-stably-free
 :::
 
 Một môđun tự do hạng hữu hạn là tự do ổn định, với $m = 0$, và một môđun tự do ổn định là xạ ảnh, vì nó là một hạng tử trực tiếp của $R^n$. Iđêan $I$ của @sec:proj-ideal là xạ ảnh nhưng không tự do ổn định. Theo phần 3 của @thm:proj-steinitz, áp dụng cho $I \oplus R^m = R^{(m + 1) - 1} \oplus I$ và $R^n = R^{n - 1} \oplus R$, một đẳng cấu $I \oplus R^m \cong R^n$ sẽ đòi hỏi $n = m + 1$ và $I = \lambda R$, mà $I$ không phải iđêan chính. Vậy ba lớp này khác nhau:
@@ -24,7 +27,7 @@ Vậy hạt nhân của một hàng unimodular là tự do ổn định. Với $
 
 Cho $R = \mathbb{R}[x, y, z]/(x^2 + y^2 + z^2 - 1)$. Mỗi phần tử của $R$ là một hàm đa thức trên mặt cầu $S^2 = \{p \in \mathbb{R}^3 : |p| = 1\}$, vì đa thức $x^2 + y^2 + z^2 - 1$ bằng $0$ trên $S^2$. Hàng $w = (x, y, z)$ là unimodular, với $b = w$, vì $x^2 + y^2 + z^2 = 1$ trong $R$. Cho $K$ là hạt nhân của $w: R^3 \to R$. Một phần tử $u = (u_1, u_2, u_3)$ của $K$ thỏa mãn $xu_1 + yu_2 + zu_3 = 0$, nên tại mỗi điểm $p$ của mặt cầu, vectơ $u(p)$ trực giao với $p$. Vậy $K$ là một môđun gồm các trường vectơ tiếp xúc trên mặt cầu, với tọa độ là các đa thức.
 
-::: proposition prop:proj-sphere (Môđun tiếp xúc của mặt cầu)
+::: proposition prop:proj-sphere (Môđun tiếp xúc của mặt cầu) {lean="none: chứng minh cần định lý quả cầu lông, mà Mathlib không có"}
 Cho $R$, $w$ và $K$ như trên. Khi đó $R^3 = K \oplus Rw$, nên $K \oplus R \cong R^3$ và $K$ là tự do ổn định. Môđun $K$ không tự do.
 :::
 
@@ -46,7 +49,7 @@ Cũng môđun này cho các phần tử lũy đẳng đã hứa trong @sec:proj-
 
 Trên chính vành đa thức $\mathbb{R}[x, y, z]$ thì không có ví dụ nào như vậy. Năm 1955, Serre đặt câu hỏi liệu mọi môđun xạ ảnh hữu hạn sinh trên một vành đa thức $k[x_1, \dots, x_n]$ trên một trường có phải là tự do không [@serre1955]. Quillen và Suslin trả lời câu hỏi này năm 1976, độc lập với nhau và bằng những phương pháp khác nhau [@quillen1976; @suslin1976].
 
-::: theorem thm:proj-quillen-suslin (Quillen-Suslin)
+::: theorem thm:proj-quillen-suslin (Quillen-Suslin) {lean="none: định lý Quillen-Suslin không có trong Mathlib"}
 Cho $k$ là một trường. Mọi môđun xạ ảnh hữu hạn sinh trên $k[x_1, \dots, x_n]$ đều tự do.
 :::
 

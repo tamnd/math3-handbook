@@ -1,14 +1,14 @@
 ---
 title: Nghịch đảo và chuỗi Neumann
 source: content/N7-functional-analysis/03-bounded-operators/03-bop-inverse.md
-source_hash: "73890ce2"
+source_hash: "6e26033a"
 translator: agent
 reviewed_by: ""
 ---
 
 Một toán tử $T \in B(X, Y)$ là một **toán tử khả nghịch** nếu có một $R \in B(Y, X)$ với $R T = I$ trên $X$ và $T R = I$ trên $Y$. Khi đó $R$ là duy nhất, và ta viết $R = T^{-1}$. Lúc này phương trình $T x = y$ có đúng một nghiệm $x = T^{-1} y$ với mỗi $y$, và $\lVert x \rVert \le \lVert T^{-1} \rVert \, \lVert y \rVert$. Vậy một thay đổi nhỏ của $y$ chỉ gây ra một thay đổi nhỏ của $x$.
 
-Với ma trận, một ánh xạ tuyến tính là đơn ánh thì cũng là toàn ánh. Với toán tử, điều này sai theo cả hai chiều.
+Với ma trận vuông, một ánh xạ tuyến tính là đơn ánh thì cũng là toàn ánh. Với toán tử, điều này sai theo cả hai chiều.
 
 - Toán tử dịch phải $S$ là đơn ánh, nhưng $e_1$ không thuộc ảnh của nó. Toán tử dịch trái $S^*$ là toàn ánh, nhưng $S^* e_1 = 0$.
 - Toán tử $M$ là đơn ánh, vì $x f(x) = 0$ hầu khắp nơi kéo theo $f = 0$ hầu khắp nơi. Nhưng $1$ không thuộc ảnh của nó, vì $1/x$ không thuộc $L^2[0, 1]$.
@@ -36,6 +36,9 @@ $$ \lVert V^n \rVert^2 \le \int_0^1 \!\! \int_0^x \frac{(x - y)^{2n-2}}{\big( (n
 Vì $n^2 \le 2n (2n - 1)$ với $n \ge 1$, đại lượng này không quá $1/n!^2$.
 :::
 
+::: lean prop:bop-volterra-powers
+:::
+
 Vậy $\lVert V^n \rVert^{1/n} \le (1/n!)^{1/n} \to 0$, dù $\lVert V \rVert = 2/\pi$. Chương 8 gọi giới hạn của $\lVert T^n \rVert^{1/n}$ là bán kính phổ của $T$, và chỉ ra rằng phổ của $V$ là $\{0\}$. @fig:bop-volterra-powers vẽ các hàm $V^n 1 = x^n/n!$.
 
 ::: figure fig:bop-volterra-powers {fig=n7-bop-volterra-powers width=0.7}
@@ -51,6 +54,9 @@ $$ r_\lambda(x, y) = \lambda \, e^{\lambda (x - y)} \ \text{ với } y < x , \qq
 Theo @prop:bop-volterra-powers, $\sum_n \lVert \lambda^n V^n \rVert \le \sum_n |\lambda|^n/n! = e^{|\lambda|}$. Vậy @prop:cmap-neumann cho $I - \lambda V$ khả nghịch, với nghịch đảo $\sum_{n \ge 0} \lambda^n V^n$ có chuẩn không quá $e^{|\lambda|}$. Tổng riêng $\sum_{n = 1}^N \lambda^n V^n$ là toán tử tích phân với nhân
 $$ \rho_N(x, y) = \sum_{n = 1}^N \lambda^n \frac{(x - y)^{n-1}}{(n - 1)!} \qquad (y < x) , $$
 và $\rho_N = 0$ với $y \ge x$. Các nhân này hội tụ đều về $r_\lambda$ trên hình vuông, nên cũng hội tụ trong $L^2([0, 1]^2)$. Áp dụng @prop:bop-kernel-bound cho $\rho_N - r_\lambda$, các tổng riêng hội tụ trong $B(L^2[0, 1])$ về $R_\lambda$. Vậy $\sum_{n \ge 1} \lambda^n V^n = R_\lambda$.
+:::
+
+::: lean thm:bop-volterra-inverse
 :::
 
 Định lý này giải phương trình Volterra $f - \lambda V f = g$ với mọi $g \in L^2[0, 1]$:

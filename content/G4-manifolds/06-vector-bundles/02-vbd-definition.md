@@ -13,8 +13,14 @@ Let $M$ be a smooth manifold and $k \ge 0$ an integer. A smooth **vector bundle*
 The manifold $E$ is the total space, $M$ is the base and $\pi$ is the projection. A bundle of rank $1$ is a line bundle.
 :::
 
+::: lean def:vbd-vector-bundle
+:::
+
 ::: definition def:vbd-trivialization (Local trivialization)
 A map $\Phi$ as in condition 2 of @def:vbd-vector-bundle is a **local trivialization** of $E$ over $U$. We write $\Phi(\xi) = (\pi(\xi), \Phi_p(\xi))$ for $\xi \in E_p$, so that $\Phi_p \colon E_p \to \mathbb{R}^k$ is a linear isomorphism. A local trivialization over all of $M$ is a global trivialization.
+:::
+
+::: lean def:vbd-trivialization
 :::
 
 @fig:vbd-trivialization draws two local trivializations of one line bundle over overlapping intervals.
@@ -47,6 +53,9 @@ $$ \Phi_\alpha \circ \Phi_\beta^{-1}(p, v) = \big( p, \, g_{\alpha\beta}(p) \, v
 The map $g_{\alpha\beta} \colon U_\alpha \cap U_\beta \to \mathrm{GL}(k, \mathbb{R})$ is the **transition function** from $\Phi_\beta$ to $\Phi_\alpha$.
 :::
 
+::: lean def:vbd-transition
+:::
+
 The transition function is smooth. Its column $j$ at $p$ is the second component of $\Phi_\alpha \circ \Phi_\beta^{-1}(p, \mathbf{e}_j)$, a smooth function of $p$.
 
 ::: example ex:vbd-tangent-transition (The transition functions of TM)
@@ -63,6 +72,9 @@ On the equator $\lVert \mathbf{u} \rVert = 1$ this is $I - 2\mathbf{u}\mathbf{u}
 1. Let $(\Phi_\alpha)$ be local trivializations of a vector bundle of rank $k$ over the sets $U_\alpha$, with the transition functions $g_{\alpha\beta}$. Then $g_{\alpha\alpha}(p) = I$ for $p \in U_\alpha$, and
 $$ g_{\alpha\beta}(p) \, g_{\beta\gamma}(p) = g_{\alpha\gamma}(p) , \qquad p \in U_\alpha \cap U_\beta \cap U_\gamma . $$ {#eq:vbd-cocycle}
 2. Conversely, let $(U_\alpha)$ be an open cover of a smooth $n$-manifold $M$, and let $g_{\alpha\beta} \colon U_\alpha \cap U_\beta \to \mathrm{GL}(k, \mathbb{R})$ be smooth maps with $g_{\alpha\alpha} = I$ and @eq:vbd-cocycle. Then there is a vector bundle $\pi \colon E \to M$ of rank $k$ with local trivializations $\Phi_\alpha$ over $U_\alpha$ whose transition functions are the maps $g_{\alpha\beta}$.
+:::
+
+::: lean thm:vbd-cocycle
 :::
 
 The rule @eq:vbd-cocycle is the **cocycle condition**, and a family $(g_{\alpha\beta})$ that obeys it is a cocycle. With $\gamma = \alpha$ it gives $g_{\alpha\beta} \, g_{\beta\alpha} = I$, so $g_{\beta\alpha}(p) = g_{\alpha\beta}(p)^{-1}$.
@@ -245,9 +257,12 @@ The test `TestCocycle` samples $1000$ random points on each of the triple overla
 Let $\pi \colon E \to M$ and $\pi' \colon E' \to M'$ be vector bundles. A **bundle homomorphism** over a smooth map $f \colon M \to M'$ is a smooth map $F \colon E \to E'$ with $\pi' \circ F = f \circ \pi$ that is linear on each fibre, as a map $E_p \to E'_{f(p)}$. When $M' = M$ and $f = \mathrm{id}$, it is a bundle homomorphism over $M$. A bundle isomorphism is a bundle homomorphism over $M$ with an inverse that is also a bundle homomorphism. Isomorphic bundles are written $E \cong E'$.
 :::
 
+::: lean def:vbd-bundle-map
+:::
+
 In local trivializations over $U$, a bundle homomorphism over $M$ has the form $(p, v) \mapsto (p, A(p) v)$ for a smooth map $A$ from $U$ to the $k' \times k$ matrices.
 
-::: lemma lem:vbd-fibrewise-iso (Isomorphisms on the fibres)
+::: lemma lem:vbd-fibrewise-iso (Isomorphisms on the fibres) {lean="none: this library has not stated it yet"}
 A bundle homomorphism $F \colon E \to E'$ over $M$ that is a linear isomorphism on each fibre is a bundle isomorphism.
 :::
 
@@ -257,7 +272,7 @@ $F$ is a bijection, and its inverse is linear on each fibre. Near each point cho
 
 Two cocycles on one cover give isomorphic bundles when $g'_{\alpha\beta} = \lambda_\alpha \, g_{\alpha\beta} \, \lambda_\beta^{-1}$ for smooth maps $\lambda_\alpha \colon U_\alpha \to \mathrm{GL}(k, \mathbb{R})$: the maps $[\alpha, p, v] \mapsto [\alpha, p, \lambda_\alpha(p) v]$ fit together into an isomorphism. A bundle $E$ with trivializations $\Phi_\alpha$ is isomorphic to the bundle that @thm:vbd-cocycle builds from its transition functions, by $\xi \mapsto [\alpha, \pi(\xi), \Phi_{\alpha, \pi(\xi)}(\xi)]$. So that bundle is unique up to isomorphism.
 
-::: proposition prop:vbd-mobius (The Möbius bundle)
+::: proposition prop:vbd-mobius (The Möbius bundle) {lean="none: this library has not stated it yet"}
 Cover $S^1$ by $U_1 = S^1 \setminus \{ (1, 0) \}$ and $U_2 = S^1 \setminus \{ (-1, 0) \}$. Their overlap is the union of the open upper half $A$ and the open lower half $B$ of the circle. Let
 $$ g_{12} = 1 \ \text{on } A , \qquad g_{12} = -1 \ \text{on } B , $$ {#eq:vbd-mobius-cocycle}
 with $g_{21} = g_{12}^{-1} = g_{12}$ and $g_{11} = g_{22} = 1$. This is a cocycle, and its bundle is the Möbius band $E_1$: the maps @eq:vbd-mobius-chart for $t_0 = 0$ and $t_0 = -\pi$ are local trivializations with this transition function. The constant cocycle $1$ gives the cylinder $E_0$. The two bundles are not isomorphic.

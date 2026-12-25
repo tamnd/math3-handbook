@@ -1,7 +1,7 @@
 ---
 title: "Polytabloid và môđun Specht"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/02-ytab-specht.md
-source_hash: "d954f748"
+source_hash: "361b5cf4"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ e_t = \kappa_t\{t\} = \sum_{q \in C_t} \varepsilon(q)\, \{qt\} $$
 của $M^\lambda$.
 :::
 
+::: lean def:ytab-polytabloid
+:::
+
 Các tabloid $\{qt\}$ trong tổng này đôi một khác nhau. Thật vậy, $\{qt\} = \{q't\}$ nghĩa là $q^{-1}q' \in R_t$, và $q^{-1}q' \in C_t$, nên $q = q'$ vì $R_t \cap C_t = 1$. Vậy $e_t \ne 0$, và hệ số của $\{t\}$ trong $e_t$ bằng $1$. @fig:ytab-polytabloid vẽ trường hợp $t = 12|3$. Các cột của nó là $\{1, 3\}$ và $\{2\}$, nên $C_t = \{1, (1\ 3)\}$ và
 $$ e_{12|3} = \{12|3\} - \{23|1\} , $$
 trong đó $\{ab|c\}$ là tabloid có các hàng $\{a, b\}$ và $\{c\}$.
@@ -28,7 +31,7 @@ trong đó $\{ab|c\}$ là tabloid có các hàng $\{a, b\}$ và $\{c\}$.
 Bảng $t = 12|3$ có hình dạng $(2, 1)$, nhóm cột $C_t = \{1, (1\ 3)\}$ của nó, và polytabloid $e_t$ của nó viết thành một tổng có dấu của hai tabloid. Phép chuyển vị $(1\ 3)$ đổi chỗ các số ở cột đầu và cho tabloid mang dấu $-1$.
 :::
 
-::: lemma lem:ytab-polytabloid-action (Tác động lên các polytabloid)
+::: lemma lem:ytab-polytabloid-action (Tác động lên các polytabloid) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $t$ là một bảng Young và $\sigma \in S_n$.
 
 1. $\sigma e_t = e_{\sigma t}$.
@@ -44,6 +47,9 @@ Cho $t$ là một bảng Young và $\sigma \in S_n$.
 
 ::: definition def:ytab-specht (Môđun Specht)
 Ta gọi **môđun Specht** $S^\lambda$ là không gian con của $M^\lambda$ sinh bởi các polytabloid $e_t$ của mọi bảng Young $t$ có hình dạng $\lambda$.
+:::
+
+::: lean def:ytab-specht
 :::
 
 Theo phần 1 của @lem:ytab-polytabloid-action, $S^\lambda$ là một môđun con của $M^\lambda$. Vì $S_n$ tác động bắc cầu lên các bảng có hình dạng $\lambda$, một polytabloid bất kỳ cũng sinh ra nó: $S^\lambda$ được sinh bởi các $\sigma e_t = e_{\sigma t}$ với một $t$ cố định. Vậy $S^\lambda$ là một môđun cyclic. Mỗi $e_t$ có tọa độ nguyên trong cơ sở các tabloid.

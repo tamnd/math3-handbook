@@ -50,7 +50,7 @@ A rectangle has $\angle A + \angle C = 90^\circ + 90^\circ = 180^\circ$, so it i
 Let a point $B$ of the circle move towards a fixed point $A$. The line $AB$ turns, and it comes closer and closer to the tangent at $A$. So we may guess that the angle between the tangent at $A$ and a chord $AB$ behaves like an inscribed angle on $AB$. The guess is right.
 
 ::: theorem thm:cir-tangent-chord (The angle between a tangent and a chord)
-Let $AB$ be a chord of a circle, let $T$ be a point of the tangent at $A$ other than $A$, and let $C$ be a point of the circle on the other side of the line $AB$ from $T$. Then $\angle TAB = \angle ACB$.
+Let $AB$ be a chord of a circle, and let $T$ be a point of the tangent at $A$ other than $A$. Let $C$ be a point of the circle on the other side of the line $AB$ from $T$. Then $\angle TAB = \angle ACB$.
 :::
 
 @fig:cir-tangent-chord shows the two equal angles.

@@ -8,7 +8,7 @@ Pólya wrote his theorem to count chemical compounds, and his main examples are 
 
 Let $Z(S_0) = 1$.
 
-::: theorem thm:pol-symmetric-cycle-index (The symmetric groups together)
+::: theorem thm:pol-symmetric-cycle-index (The symmetric groups together) {lean="none: needs `exp` of power series over polynomials and the cycle type count"}
 In the power series in $t$ with coefficients in the polynomials in $p_1, p_2, \dots$,
 $$ \sum_{n \ge 0} Z(S_n) \, t^n = \exp \Bigl( \sum_{k \ge 1} \frac{p_k \, t^k}{k} \Bigr) . $$ {#eq:pol-symmetric-gf}
 :::

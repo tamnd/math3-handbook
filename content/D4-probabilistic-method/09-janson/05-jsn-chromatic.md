@@ -6,7 +6,7 @@ A proper coloring of a graph splits its vertices into independent sets (@def:chr
 
 ## Bollobás's theorem
 
-::: theorem thm:jsn-chromatic (The chromatic number of G(n, 1/2))
+::: theorem thm:jsn-chromatic (The chromatic number of G(n, 1/2)) {lean="none: rests on thm:jsn-clique-tail; the proof is long"}
 For each $\varepsilon > 0$,
 $$ \mathbb{P}\Big( (1 - \varepsilon) \frac{n}{2 \log_2 n} \le \chi(G(n, 1/2)) \le (1 + \varepsilon) \frac{n}{2 \log_2 n} \Big) \to 1 . $$
 :::

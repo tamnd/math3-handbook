@@ -8,6 +8,9 @@ A road has a shape that does not depend on how fast we drive along it. A curve h
 Let $\boldsymbol{\gamma} \colon I \to \mathbb{R}^n$ be a curve of class $C^1$ and let $\varphi \colon J \to I$ be a bijection between intervals, of class $C^1$, with $\varphi'(u) \ne 0$ for each $u \in J$. The curve $\boldsymbol{\delta} = \boldsymbol{\gamma} \circ \varphi \colon J \to \mathbb{R}^n$ is a **reparametrization** of $\boldsymbol{\gamma}$. It keeps the direction if $\varphi' > 0$ and reverses it if $\varphi' < 0$.
 :::
 
+::: lean def:reparametrization
+:::
+
 The two curves have the same trace. By the chain rule the velocity of $\boldsymbol{\delta}$ is $\boldsymbol{\delta}'(u) = \varphi'(u) \, \boldsymbol{\gamma}'(\varphi(u))$, a multiple of the velocity of $\boldsymbol{\gamma}$ at the same point. So the tangent line does not change, and a reparametrization of a regular curve is regular. Since $\varphi'$ is continuous and never 0, it has one sign on $J$ by the intermediate value theorem.
 
 ::: proposition prop:cur-length-invariant (Length does not depend on the parameter)
@@ -33,9 +36,12 @@ By @thm:arc-length-integral, $s(t)$ is the length of $\boldsymbol{\gamma}$ on $[
 A curve $\boldsymbol{\beta}$ of class $C^1$ has **unit speed**, or is parametrized by arc length, if $\lVert \boldsymbol{\beta}'(s) \rVert = 1$ for each $s$.
 :::
 
+::: lean def:unit-speed
+:::
+
 For a curve of unit speed on $[0, L]$, the length of the piece from $s_0$ to $s_1$ is $\int_{s_0}^{s_1} 1 \, ds = s_1 - s_0$. The parameter is then the distance along the curve, as the mile markers along a road.
 
-::: theorem thm:arc-length-parametrization (Reparametrization by arc length)
+::: theorem thm:arc-length-parametrization (Reparametrization by arc length) {lean="none: the proof needs a C^1 inverse of the arc length function, and it is long"}
 Let $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ be a regular curve of length $L$, and let $s$ be its arc length function. Then $s$ is a bijection from $[a, b]$ to $[0, L]$ with an inverse $t = s^{-1}$ of class $C^1$, and the reparametrization
 $$ \boldsymbol{\beta}(\sigma) = \boldsymbol{\gamma}(t(\sigma)) , \qquad 0 \le \sigma \le L , $$
 has unit speed.

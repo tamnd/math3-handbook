@@ -1,7 +1,7 @@
 ---
 title: "Đo một bộ phân loại"
 source: content/C5-data-analysis/05-classification/07-clf-roc.md
-source_hash: "65aec7f7"
+source_hash: "dfa5eab2"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Ta gọi các khối u ác tính là dương tính. Với một ngưỡng $c$, [
 Cho $s_1, \dots, s_n$ là điểm số của các điểm có lớp $y_i \in \{0, 1\}$, với $n_1 \ge 1$ điểm thuộc lớp 1 và $n_0 \ge 1$ điểm thuộc lớp 0. Với một ngưỡng $c$, đặt
 $$ F(c) = \frac{\#\{i : y_i = 0, \ s_i > c\}}{n_0} , \qquad T(c) = \frac{\#\{i : y_i = 1, \ s_i > c\}}{n_1} . $$
 Ta gọi đường gấp khúc đi qua các điểm $(F(c), T(c))$ theo thứ tự $c$ giảm dần, từ $(0, 0)$ đến $(1, 1)$, là **đường cong ROC**. Một nhóm điểm số bằng nhau cho một đoạn thẳng. Phần diện tích giữa đường này và trục hoành được gọi là **diện tích dưới đường cong ROC** (**AUC**).
+:::
+
+::: lean def:clf-roc
 :::
 
 $F(c)$ bằng một trừ độ đặc hiệu, tức là tỉ lệ [[false-positive|dương tính giả]], và $T(c)$ là độ nhạy. Cái tên đến từ ngành radar, nơi nó mô tả đặc tính hoạt động của bộ thu (receiver operating characteristic) của một máy dò.
@@ -42,6 +45,9 @@ Vậy nó là xác suất để một điểm dương tính ngẫu nhiên có đ
 Đánh số các nhóm điểm số bằng nhau $g = 1, 2, \dots$ theo thứ tự điểm số giảm dần, và giả sử nhóm $g$ có $a_g$ điểm dương tính và $b_g$ điểm âm tính. Gọi $P_g$ là số điểm dương tính trong các nhóm đứng trước $g$. Đoạn thẳng của nhóm $g$ bắt đầu ở độ cao $P_g / n_1$ và kết thúc ở $(P_g + a_g) / n_1$, trên một bề rộng $b_g / n_0$. Diện tích bên dưới nó là một hình thang,
 $$ \frac{b_g}{n_0} \cdot \frac{P_g + a_g / 2}{n_1} = \frac{1}{n_0 n_1} \Big( b_g P_g + \tfrac12 a_g b_g \Big) . $$
 Ở đây $b_g P_g$ là số cặp gồm một điểm âm tính trong nhóm $g$ và một điểm dương tính có điểm số cao hơn. Ngoài ra, $a_g b_g$ là số cặp gồm một điểm âm tính và một điểm dương tính cùng nằm trong nhóm $g$. Mỗi cặp gồm một điểm dương tính và một điểm âm tính được đếm đúng một lần, tại nhóm của điểm âm tính. Lấy tổng theo $g$ ta được @eq:clf-auc.
+:::
+
+::: lean thm:clf-auc
 :::
 
 Tổng trong @eq:clf-auc là thống kê Mann-Whitney chia cho $n_0 n_1$. AUC bằng 1 nghĩa là mọi điểm dương tính đều có điểm số cao hơn mọi điểm âm tính, còn 1/2 là giá trị của một điểm số không mang thông tin. AUC không đổi khi ta áp một hàm tăng ngặt lên các điểm số, nên nó đo thứ hạng chứ không đo các xác suất.

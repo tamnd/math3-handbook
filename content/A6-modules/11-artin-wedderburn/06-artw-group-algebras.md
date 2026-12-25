@@ -24,7 +24,7 @@ Let $S_3$ permute the coordinates of $k^3$, and let $V = \{ v \in k^3 : v_1 + v_
 $$ \rho(t) = \begin{bmatrix} -1 & 1 \\ 0 & 1 \end{bmatrix} , \qquad \rho(c) = \begin{bmatrix} 0 & -1 \\ 1 & -1 \end{bmatrix} , \qquad \rho(tc) = \begin{bmatrix} 1 & 0 \\ 1 & -1 \end{bmatrix} . $$
 The other two modules have dimension $1$. On the trivial module $\varepsilon(g) = 1$ for all $g$, and on the sign module $g$ acts as $\operatorname{sgn}(g) = \pm 1$.
 
-::: proposition prop:artw-cs3 (The group algebra of $S_3$)
+::: proposition prop:artw-cs3 (The group algebra of $S_3$) {lean="none: the isomorphism needs explicit matrices for the representation of dimension 2 and a dimension count, a long computation that is not in Lean yet"}
 Let $k$ be $\mathbb{Q}$, $\mathbb{R}$ or $\mathbb{C}$. The map $\theta : x \mapsto (\varepsilon(x), \operatorname{sgn}(x), \rho(x))$ is an isomorphism
 $$ k[S_3] \cong k \times k \times M_2(k) . $$
 The trivial, sign and $2$-dimensional modules are the simple $k[S_3]$-modules, and $6 = 1^2 + 1^2 + 2^2$.
@@ -42,7 +42,7 @@ Over $\mathbb{C}$ this is the picture of @fig:artw-opening. The proof also shows
 
 Let $Q_8 = \{\pm 1, \pm i, \pm j, \pm k\}$ be the quaternion group (@def:cos-quaternion), and write $z = -1 \in Q_8$. In $\mathbb{R}[Q_8]$ the element $z$ is a basis vector, not the number $-1$. It is central with $z^2 = 1$, and the idempotents $\tfrac{1}{2}(1 \pm z)$ split the algebra into two parts (@fig:artw-rq8).
 
-::: proposition prop:artw-rq8 (The real group algebra of $Q_8$)
+::: proposition prop:artw-rq8 (The real group algebra of $Q_8$) {lean="none: the isomorphism needs the quaternion representation and a dimension count, a long computation that is not in Lean yet"}
 $\mathbb{R}[Q_8] \cong \mathbb{R}^4 \times \mathbb{H}$. So $\mathbb{R}[Q_8]$ has five simple modules: four of dimension $1$, and $\mathbb{H}$ of dimension $4$.
 :::
 
@@ -70,6 +70,9 @@ The class sums $z_C = \sum_{g \in C} g$, one for each class $C$, form a basis of
 By Maschke's theorem $\mathbb{C}[G]$ is a semisimple $\mathbb{C}$-algebra. By @cor:artw-closed it is $\prod_{i=1}^{r} M_{n_i}(\mathbb{C})$ for some $r$, with $|G| = \sum n_i^2$. The center of $M_n(\mathbb{C})$ is $\mathbb{C} I$ (@prop:rng-matrix-center), so the center of the product has dimension $r$. Let $x = \sum_g a_g g$. For $h \in G$, $hxh^{-1} = \sum_g a_g \, hgh^{-1}$. Since $G$ spans $\mathbb{C}[G]$, $x$ is central exactly when it commutes with each $h \in G$. As $G$ is a basis, this holds exactly when $a_{hgh^{-1}} = a_g$ for all $g$ and $h$, that is, when $g \mapsto a_g$ is constant on each conjugacy class (@def:act-conjugacy-class). The class sums are a basis of these $x$, so $r$ is the number of classes.
 :::
 
+::: lean thm:artw-sum-of-squares
+:::
+
 The trivial module gives one $n_i = 1$. For $S_3$, with $3$ classes, $6 = 1 + n_2^2 + n_3^2$ forces $1 + 1 + 4$. The groups $D_4$ and $Q_8$ both have $5$ classes, of sizes $1, 1, 2, 2, 2$. Then $8 = 1 + n_2^2 + \dots + n_5^2$ forces $8 = 1 + 1 + 1 + 1 + 4$, so
 $$ \mathbb{C}[D_4] \cong \mathbb{C}[Q_8] \cong \mathbb{C}^4 \times M_2(\mathbb{C}) . $$
 The groups are not isomorphic, since $D_4$ has $5$ elements of order $2$ and $Q_8$ has one (@fig:artw-dimensions). So the complex group algebra does not determine the group.
@@ -82,7 +85,7 @@ The groups $D_4$ and $Q_8$. On the left, the sizes $1, 1, 2, 2, 2$ of their conj
 
 The proof of @thm:artw-sum-of-squares gives the center of a group algebra from the classes. It works over $\mathbb{Q}$ as well.
 
-::: algorithm alg:artw-center (The center of a group algebra)
+::: algorithm alg:artw-center (The center of a group algebra) {lean="none: the proof that the method is correct needs that the class sums form a basis of the center of the group algebra, which is not in Lean yet"}
 Input: the multiplication table of a finite group $G$. Output: a basis of the center of $\mathbb{Q}[G]$.
 
 1. split $G$ into conjugacy classes $C_1, \dots, C_r$
@@ -114,7 +117,7 @@ return sums
 
 For an abelian group $G = C_{n_1} \times \dots \times C_{n_k}$ the ring $\mathbb{Q}[G]$ is commutative, so all its factors are fields. Each factor $K$ is spanned by the image of $G$, a finite subgroup of $K^\times$. This subgroup is cyclic (@prop:fab-field-cyclic), say of order $d$, so $K = \mathbb{Q}(\zeta)$ for a primitive $d$-th root of unity $\zeta \in K$. As $\Phi_d$ is irreducible (@thm:cycl-irreducible), $K \cong \mathbb{Q}(\zeta_d)$. Count the ring maps $\mathbb{Q}[G] \to \mathbb{C}$. They are the group maps $G \to \mathbb{C}^\times$, which send each generator of $C_{n_i}$ to an $n_i$-th root of unity. So they form a group isomorphic to $G$, and the maps with image of order $d$ are as many as the elements of order $d$. On the other side, each such map factors through one field $\mathbb{Q}(\zeta_d)$, which has $\varphi(d)$ embeddings in $\mathbb{C}$. So $\mathbb{Q}(\zeta_d)$ occurs $a_d$ times, where $a_d \varphi(d)$ is the number of elements of order $d$ in $G$.
 
-::: algorithm alg:artw-blocks (Blocks of small group algebras)
+::: algorithm alg:artw-blocks (Blocks of small group algebras) {lean="none: the proof needs the splitting of the rational group algebra of a cyclic group by cyclotomic polynomials, a long argument that is not in Lean yet"}
 Input: an abelian group $G = C_{n_1} \times \dots \times C_{n_k}$, or $G = S_3$. Output: the factors of $\mathbb{Q}[G]$.
 
 1. if $G$ is abelian: for each $d$, let $a_d$ be the number of elements of order $d$ divided by $\varphi(d)$, and return the factors $\mathbb{Q}(\zeta_d)^{a_d}$

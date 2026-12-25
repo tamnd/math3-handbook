@@ -18,6 +18,9 @@ $$ \lim_{n \to \infty} P_\theta \big( |T_n - g(\theta)| > \varepsilon \big) = 0 
 It is **strongly consistent** when $T_n \to g(\theta)$ almost surely under $P_\theta$, for every $\theta$ (@def:almost-sure-convergence).
 :::
 
+::: lean def:pest-consistent
+:::
+
 Strong consistency implies consistency (@prop:as-implies-probability). In this book "consistent" without a qualifier means the first kind. The condition must hold for every $\theta$, as for unbiasedness, because we do not know which $\theta$ is true. Consistency is a weak demand: it says nothing about the size of the error for a given $n$.
 
 ## Consistency from the mean squared error
@@ -32,6 +35,9 @@ If $\operatorname{MSE}_{T_n}(\theta) \to 0$ as $n \to \infty$ for every $\theta 
 Fix $\theta$ and $\varepsilon > 0$. Markov's inequality (@thm:markov-inequality) applied to $(T_n - g(\theta))^2$ gives
 $$ P_\theta \big( |T_n - g(\theta)| > \varepsilon \big) \le P_\theta \big( (T_n - g(\theta))^2 \ge \varepsilon^2 \big) \le \frac{\operatorname{MSE}_{T_n}(\theta)}{\varepsilon^2} \to 0 . $$
 By @thm:pest-bias-variance the mean squared error is the sum of the two terms $\operatorname{Var}_\theta T_n \ge 0$ and $b_{T_n}(\theta)^2 \ge 0$, and a sum of two terms that are not negative tends to 0 exactly when both terms do.
+:::
+
+::: lean prop:pest-mse-consistent
 :::
 
 ::: example ex:pest-mse-consistent-cases
@@ -56,6 +62,9 @@ Let $U_n$ and $V_n$ be random variables with $U_n \to a$ and $V_n \to b$ in prob
 Let $\varepsilon > 0$. By continuity there is a $\delta > 0$ such that $|h(u, v) - h(a, b)| \le \varepsilon$ whenever $|u - a| < \delta$ and $|v - b| < \delta$. So the event $\{|h(U_n, V_n) - h(a, b)| > \varepsilon\}$ is contained in $\{|U_n - a| \ge \delta\} \cup \{|V_n - b| \ge \delta\}$, and
 $$ \mathbb{P} \big( |h(U_n, V_n) - h(a, b)| > \varepsilon \big) \le \mathbb{P}(|U_n - a| \ge \delta) + \mathbb{P}(|V_n - b| \ge \delta) \to 0 . $$
 For almost sure convergence, fix an outcome $\omega$ with $U_n(\omega) \to a$ and $V_n(\omega) \to b$. Then $h(U_n(\omega), V_n(\omega)) \to h(a, b)$ by continuity, and such outcomes have the probability 1. More sequences need only more terms in the union.
+:::
+
+::: lean lem:pest-continuous-map
 :::
 
 ::: example ex:pest-variance-consistent

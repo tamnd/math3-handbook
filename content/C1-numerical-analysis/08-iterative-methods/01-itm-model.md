@@ -18,6 +18,9 @@ $$ (A_2 u)_{ij} = \frac{4 u_{ij} - u_{i - 1, j} - u_{i + 1, j} - u_{i, j - 1} - 
 where $u_{ij} = 0$ when $i$ or $j$ is 0 or $m + 1$. The system $A_2 u = f$, with $f_{ij} = f(jh, ih)$, is the [model problem]{.idx} of this chapter.
 :::
 
+::: lean def:itm-discrete-laplacian
+:::
+
 The formula @eq:itm-five-point is the five-point [stencil]{.idx}: the weight 4 at the point and $-1$ at its four neighbours. If we number the unknowns row by row, with $u_{ij}$ in place $(i - 1) m + j$, then $A_2$ is block tridiagonal:
 $$ A_2 = \frac{1}{h^{2}} \begin{pmatrix} T & -I & & \\ -I & T & \ddots & \\ & \ddots & \ddots & -I \\ & & -I & T \end{pmatrix} , \qquad T = \begin{pmatrix} 4 & -1 & & \\ -1 & 4 & \ddots & \\ & \ddots & \ddots & -1 \\ & & -1 & 4 \end{pmatrix} , $$
 with $m$ blocks of order $m$. @fig:itm-laplacian shows the stencil and the pattern for $m = 4$. In the language of Chapter 7, $A_2$ is a band matrix with bandwidths $p = q = m$, and it has at most five nonzero entries in a row.
@@ -72,6 +75,9 @@ For $j = 1$ the first term is $\sin 0 = 0$, and for $j = m$ the last term is $\s
 2. The five-point formula is the sum of the one-dimensional formula in $j$ (along a row of the grid) and in $i$ (along a column): $(A_2 u)_{ij} = h^{-2}(2u_{ij} - u_{i, j - 1} - u_{i, j + 1}) + h^{-2}(2u_{ij} - u_{i - 1, j} - u_{i + 1, j})$. For $u = v_{kl}$ the first part is $\lambda_k v_{kl}$ by item 1 applied in $j$ with $i$ fixed, and the second is $\lambda_l v_{kl}$. The $m^{2}$ vectors $v_{kl}$ are orthogonal, because the $v_k$ are eigenvectors of the symmetric matrix $A_1$ for distinct eigenvalues, and $v_{kl}$ is the product of $v_k$ in $j$ and $v_l$ in $i$. So they are a basis of $\mathbb{R}^{n}$, and there are no other eigenvalues.
 
 3. Both matrices are symmetric with positive eigenvalues, so they are positive definite, and $\kappa_2$ is the largest eigenvalue over the smallest. For $A_1$ this is $\sin^{2}(m\pi h/2) / \sin^{2}(\pi h/2)$. Since $m\pi h/2 = \pi/2 - \pi h/2$, the numerator is $\cos^{2}(\pi h/2)$, and the quotient is $\cot^{2}(\pi h/2)$. For $A_2$ the quotient is $2\lambda_m / 2\lambda_1$, the same number. Finally $\cot x \approx 1/x$ for small $x$.
+:::
+
+::: lean prop:itm-laplacian-eigen
 :::
 
 @fig:itm-eigenvectors shows three eigenvectors for $m = 7$. In the language of Chapter 5, the eigenvectors are the discrete sine waves, and the index $k$ is a frequency.

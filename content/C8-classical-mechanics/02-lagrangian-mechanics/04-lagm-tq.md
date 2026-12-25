@@ -10,10 +10,16 @@ In @sec:lagm-equations the manifold $Q$ lay in $\mathbb{R}^d$, and $L$ came from
 Let $Q$ be a smooth manifold. A **Lagrangian** on $Q$ is a smooth function $L \colon TQ \to \mathbb{R}$. A Lagrangian that depends on the time is a smooth function $L \colon TQ \times J \to \mathbb{R}$ with an open interval $J$.
 :::
 
+::: lean def:lagm-lagrangian
+:::
+
 A chart $q = (q^i)$ of $Q$ gives the natural chart $(q, v) = (q^1, \dots, q^n, v^1, \dots, v^n)$ of $TQ$ (@eq:tgt-natural-chart). In it $L$ is a function $L(q, v, t)$ of $2n + 1$ numbers. A smooth curve $\gamma$ in $Q$ has the lift $t \mapsto (\gamma(t), \gamma'(t))$ in $TQ$, with the coordinates $(q(t), q'(t))$.
 
 ::: definition def:lagm-lagrangian-system (Lagrangian system)
 A **Lagrangian system** is a pair $(Q, L)$ of a manifold $Q$ and a Lagrangian $L$ on $Q$. A motion of the system is a smooth curve in $Q$ that satisfies Lagrange's equations @eq:lagm-lagrange in each chart that it meets.
+:::
+
+::: lean def:lagm-lagrangian-system
 :::
 
 ::: pitfall pit:lagm-partial (Two kinds of derivative)
@@ -24,6 +30,9 @@ In $\partial L/\partial q^i$ and $\partial L/\partial v^i$ the letters $q$ and $
 Let $g$ be a [[riemannian-metric|Riemannian metric]] on $Q$ (@def:tlie-riemannian-metric) and $U \colon Q \to \mathbb{R}$ smooth. The Lagrangian system with
 $$ L(p, v) = T - U = \tfrac12 \langle v, v \rangle_g - U(p) , \qquad L(q, v) = \tfrac12\sum_{i,j} g_{ij}(q)v^i v^j - U(q) , $$ {#eq:lagm-natural}
 is a **natural mechanical system** with the kinetic energy $T = \frac12\lvert v\rvert_g^2$ and the potential energy $U$.
+:::
+
+::: lean def:lagm-natural-system
 :::
 
 A system of points with a holonomic constraint that does not move, and forces with a potential $U(\mathbf{x})$, is of this kind. For $\mathbf{v}, \mathbf{w} \in T_{\mathbf{x}}Q$ take $\langle\mathbf{v}, \mathbf{w}\rangle_g = \mathbf{v} \cdot m\mathbf{w}$. This is positive definite since all masses are positive, and $g_{ij} = \partial\mathbf{X}/\partial q^i \cdot m \, \partial\mathbf{X}/\partial q^j$. So the kinetic energy is a metric on the configuration space, and the masses are part of the geometry. For the spherical pendulum, @eq:lagm-spherical-l gives $m\ell^2$ times the metric of the unit sphere. Lagrange's equations of a natural system are
@@ -39,6 +48,9 @@ $$ \mathcal{E}_i = \frac{d}{dt}\frac{\partial L}{\partial v^i} - \frac{\partial 
 along the curve. Then
 $$ \mathcal{E}_i = \sum_{j=1}^n \frac{\partial\tilde{q}^j}{\partial q^i} \, \tilde{\mathcal{E}}_j , \qquad i = 1, \dots, n . $$ {#eq:lagm-covector}
 So the curve satisfies Lagrange's equations in one chart exactly when it satisfies them in the other.
+:::
+
+::: lean thm:lagm-coordinate-free
 :::
 
 By the chain rule (@thm:tgt-chain-rule), $L(q, v, t) = \tilde{L}(\tau(q), D\tau(q)v, t)$. The proof differentiates this formula, and you do it in @exr:lagm-coordinate-free. The last sentence follows from @eq:lagm-covector, since the matrix $D\tau$ is invertible. The rule @eq:lagm-covector is the rule @eq:tgt-covector-change of a covector. So along each curve the numbers $\mathcal{E}_i$ are the components of a covector on $Q$, minus the sum of the known forces and the force of inertia.

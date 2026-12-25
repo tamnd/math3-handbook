@@ -1,0 +1,5 @@
+# The labels of figs/N20/n20-mdns-light-cone.py in Vietnamese.
+'upper sheet': 'tầng trên'
+'lower sheet': 'tầng dưới'
+alt:
+  n20-mdns-light-cone: "Hai hình con. (a) Hai tia từ gốc tọa độ, nghiêng 45 độ ở phía trên và phía dưới trục hoành. Một nửa đường tròn có tâm tại gốc tọa độ. Quanh một điểm a của tia trên có hai đường tròn. Đường tròn nhỏ chỉ gặp tia trên. Đường tròn lớn gặp cả hai tia và bị cắt cụt tại trục tung. (b) Ba đường cong theo r từ 0 đến 2.6: khối lượng trên tầng trên, khối lượng trên tầng dưới, bắt đầu tại căn bậc hai của 2, và tổng của hai khối lượng này."

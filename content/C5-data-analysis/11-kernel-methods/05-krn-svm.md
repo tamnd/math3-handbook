@@ -12,6 +12,9 @@ A classifier $g = f + \beta$ predicts the label of $x$ by the sign of $g(x)$. On
 The **hinge loss** of a margin $m \in \mathbb{R}$ is $\max(0, 1 - m)$.
 :::
 
+::: lean def:krn-hinge
+:::
+
 The hinge loss lies above the 0-1 loss, which is 1 for $m \le 0$ and 0 for $m > 0$, so the sum of hinge losses bounds the number of training errors. @fig:krn-hinge compares it with two other convex losses that replace the 0-1 loss.
 
 ::: figure fig:krn-hinge {fig=c5-krn-hinge width=0.95}
@@ -28,6 +31,9 @@ In the RKHS of the linear kernel the norm of $\langle w, \cdot \rangle$ is $\lVe
 Let $k$ be a positive definite kernel on $\mathcal{X}$ with the RKHS $\mathcal{H}$, let $(x_i, y_i)$, $i = 1, \dots, n$, be labelled points with $y_i \in \{-1, +1\}$, and let $C > 0$. The **soft-margin support vector machine** minimizes
 $$ \frac12 \lVert f \rVert_{\mathcal{H}}^2 + C \sum_{i = 1}^n \max\big(0, \, 1 - y_i (f(x_i) + \beta)\big) $$ {#eq:krn-soft-svm}
 over $f \in \mathcal{H}$ and $\beta \in \mathbb{R}$, and it classifies $x$ by the sign of $f(x) + \beta$.
+:::
+
+::: lean def:krn-soft-svm
 :::
 
 ::: theorem thm:krn-svm-dual (The kernel dual)
@@ -50,6 +56,9 @@ $$ f^*(x) + \beta^* = \sum_{i = 1}^n \lambda^*_i y_i \, k(x, x_i) + \beta^* . $$
 *Duality.* The same point has strict inequalities $y_i (\langle w, a_i \rangle + \beta) = 0 > 1 - \xi_i = -1$ and $\xi_i > 0$, so it satisfies Slater's condition. By @thm:ldual-strong-duality the dual has a maximizer and the same value. The dual of the soft margin problem is @eq:ldual-svm-dual with the box, and $\lVert \sum_i \lambda_i y_i a_i \rVert^2 = \sum_{i, l} \lambda_i \lambda_l y_i y_l K_{il}$ turns it into @eq:krn-svm-dual. For a maximizer $\lambda^*$, the minimizer $(w^*, \beta^*, \xi^*)$ minimizes the Lagrangian at $\lambda^*$ (@thm:kkt-convex-slater). The Lagrangian is $\frac12 \lVert w \rVert^2 - \sum_i \lambda^*_i y_i \langle w, a_i \rangle$ plus terms free of $w$, so $w^* = \sum_i \lambda^*_i y_i a_i$. Then $f^*(x) = \sum_i \lambda^*_i y_i k(x, x_i)$, which is the claim.
 :::
 
+::: lean thm:krn-svm-dual
+:::
+
 The decision function needs $k(x, x_i)$ for the points with $\lambda^*_i > 0$, the [[support-vector|support vectors]]. The complementary slackness of C4 tells which they are.
 
 ::: proposition prop:krn-support-vectors (Support vectors and the KKT conditions)
@@ -60,6 +69,9 @@ So a point with $m_i > 1$ has $\lambda^*_i = 0$, a point with $m_i < 1$ has $\la
 
 ::: proof
 Let $\eta_i \ge 0$ be the multiplier of $\xi_i \ge 0$. As in C4, stationarity in $\xi_i$ gives $\lambda^*_i + \eta^*_i = C$, and by @thm:kkt-convex-slater complementary slackness gives $\lambda^*_i (1 - \xi^*_i - m_i) = 0$ and $\eta^*_i \xi^*_i = 0$. If $\lambda^*_i < C$, then $\eta^*_i > 0$, so $\xi^*_i = 0$ and feasibility gives $m_i \ge 1$. If $\lambda^*_i > 0$, then $m_i = 1 - \xi^*_i \le 1$. Both hold when $0 < \lambda^*_i < C$, so $m_i = 1$, and then $f^*(x_i) + \beta^* = y_i$ since $y_i^2 = 1$.
+:::
+
+::: lean prop:krn-support-vectors
 :::
 
 ## Sequential minimal optimization

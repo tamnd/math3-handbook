@@ -18,11 +18,14 @@ Two great circles through a point $x$ also meet at $-x$, and they cut the sphere
 A **lune** is the region between two half great circles from a point $x$ to its antipode $-x$. Its angle is the angle $\theta$ between the two half circles at $x$, with $0 < \theta < 2\pi$.
 :::
 
+::: lean def:sph-lune
+:::
+
 ::: figure fig:sph-lune {fig=g2-sph-lune width=0.38}
 A lune with the angle $\theta$ between the north pole $N$ and the south pole $-N$. Its area is $2\theta$.
 :::
 
-::: proposition prop:sph-lune-area (The area of a lune)
+::: proposition prop:sph-lune-area (The area of a lune) {lean="none: the proof needs the area measure on the sphere, and it is long"}
 A lune with the angle $\theta$ has the area $2\theta$.
 :::
 
@@ -44,7 +47,10 @@ The area of the triangle is the area of $T$.
 The **spherical excess** of a triangle with the angles $A$, $B$, $C$ is $A + B + C - \pi$.
 :::
 
-::: theorem thm:sph-girard (Girard's theorem)
+::: lean def:sph-excess
+:::
+
+::: theorem thm:sph-girard (Girard's theorem) {lean="none: the proof needs the area of a lune, which this library has not stated yet"}
 The area of a spherical triangle is its spherical excess:
 $$\operatorname{area}(T) = A + B + C - \pi.$$
 :::
@@ -69,7 +75,7 @@ Each spherical triangle has the angle sum greater than $\pi$, since its area is 
 
 ## No similar triangles
 
-::: corollary cor:sph-no-similar (Equal angles give congruent triangles)
+::: corollary cor:sph-no-similar (Equal angles give congruent triangles) {lean="none: the proof needs the dual law of cosines, which this library has not stated yet"}
 If two spherical triangles $ABC$ and $A_1 B_1 C_1$ have equal angles at the corresponding corners, then an isometry of the sphere maps $A$, $B$, $C$ to $A_1$, $B_1$, $C_1$.
 :::
 
@@ -85,7 +91,7 @@ Compare @thm:hax-parallel-equivalents: the sphere has no parallels and no simila
 
 Adrien-Marie Legendre used Girard's theorem in 1794 to prove Euler's formula for polyhedra [@legendre1794]. A convex polygon on the sphere with $n$ sides that lies in a hemisphere is cut by the arcs from one corner into $n - 2$ triangles. Their angles add up to the angles of the polygon. So by @thm:sph-girard, its area is its angle sum minus $(n - 2)\pi$.
 
-::: theorem thm:sph-legendre-euler (Euler's formula)
+::: theorem thm:sph-legendre-euler (Euler's formula) {lean="none: the statement uses the vertices, edges and faces of a convex polyhedron, which this library has not defined yet"}
 A convex polyhedron with $V$ vertices, $E$ edges and $F$ faces satisfies $V - E + F = 2$.
 :::
 

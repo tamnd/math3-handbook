@@ -20,12 +20,12 @@ Cho $t$ là một hạng thức và $x$ là một biến. Với một hạng th�
 Phép toán này là **phép thế hạng thức** $t$ cho $x$.
 :::
 
-Vậy $\varphi[t/x]$ thay đúng các xuất hiện tự do của $x$: mệnh đề 3 dừng lại tại một lượng từ trên $x$. Nếu $x \notin \operatorname{FV}(\varphi)$, thì $\varphi[t/x] = \varphi$, bằng quy nạp theo $\varphi$. Khi ta viết $\varphi(x)$ cho một công thức, ta viết $\varphi(t)$ cho $\varphi[t/x]$, như trong F1, nơi một vị từ $P(x)$ cho mệnh đề $P(a)$.
+Vậy $\varphi[t/x]$ thay đúng các xuất hiện tự do của $x$: mục 3 dừng lại tại một lượng từ trên $x$. Nếu $x \notin \operatorname{FV}(\varphi)$, thì $\varphi[t/x] = \varphi$, bằng quy nạp theo $\varphi$. Khi ta viết $\varphi(x)$ cho một công thức, ta viết $\varphi(t)$ cho $\varphi[t/x]$, như trong F1, nơi một vị từ $P(x)$ cho mệnh đề $P(a)$.
 
 Chẳng hạn, cho $\varphi$ là $\exists y \, (x < y)$, công thức nói trong một thứ tự rằng $x$ không phải là phần tử lớn nhất. Khi đó $\varphi[S(z)/x]$ là $\exists y \, (S(z) < y)$, và nó nói rằng $S(z)$ không phải là phần tử lớn nhất, như ta mong đợi. Nhưng $\varphi[y/x]$ là $\exists y \, (y < y)$, và nó nói một điều khác: rằng có một phần tử nằm dưới chính nó. Chữ $y$ mới đã bị lượng từ $\exists y$ *bắt*. @fig:fol-capture cho thấy hai trường hợp.
 
 ::: figure fig:fol-capture {fig=f2-fol-capture width=0.95}
-Sự bắt biến. Bên trái: trong $\exists y \, (x < y)$ chữ $x$ tự do được thay bởi hạng thức $y$, và chữ $y$ mới rơi vào dưới lượng từ $\exists y$, lượng từ ràng buộc nó; kết quả $\exists y \, (y < y)$ sai trong mỗi thứ tự chặt. Bên phải: trước hết đổi tên chữ $y$ ràng buộc thành một biến mới $z$, rồi mới thay; kết quả $\exists z \, (y < z)$ nói rằng $y$ không phải là phần tử lớn nhất, đúng như ý muốn.
+Sự bắt biến. Bên trái: trong $\exists y \, (x < y)$ chữ $x$ tự do được thay bởi hạng thức $y$, và chữ $y$ mới rơi vào dưới lượng từ $\exists y$, lượng từ ràng buộc nó; kết quả $\exists y \, (y < y)$ sai trong mỗi thứ tự ngặt. Bên phải: trước hết đổi tên chữ $y$ ràng buộc thành một biến mới $z$, rồi mới thay; kết quả $\exists z \, (y < z)$ nói rằng $y$ không phải là phần tử lớn nhất, đúng như ý muốn.
 :::
 
 ## Hạng thức thế được
@@ -38,7 +38,7 @@ Một hạng thức $t$ là **thế được** cho $x$ trong $\varphi$ khi đi�
 3. $\varphi$ là $\forall y \, \psi$ hoặc $\exists y \, \psi$, và hoặc $x \notin \operatorname{FV}(\varphi)$, hoặc $y \notin \operatorname{var}(t)$ và $t$ thế được cho $x$ trong $\psi$.
 :::
 
-Nói bằng lời, $t$ thế được cho $x$ trong $\varphi$ khi không có xuất hiện tự do nào của $x$ trong $\varphi$ nằm trong phạm vi của một lượng từ $\forall y$ hoặc $\exists y$ với $y$ là một biến của $t$. Hai trường hợp luôn an toàn. Một hạng thức đóng thế được cho mỗi biến trong mỗi công thức, và một biến không xuất hiện trong $\varphi$ cũng vậy. Hạng thức $y$ không thế được cho $x$ trong $\exists y \, (x < y)$, theo mệnh đề 3.
+Nói bằng lời, $t$ thế được cho $x$ trong $\varphi$ khi không có xuất hiện tự do nào của $x$ trong $\varphi$ nằm trong phạm vi của một lượng từ $\forall y$ hoặc $\exists y$ với $y$ là một biến của $t$. Hai trường hợp luôn an toàn. Một hạng thức đóng thế được cho mỗi biến trong mỗi công thức, và một biến không xuất hiện trong $\varphi$ cũng vậy. Hạng thức $y$ không thế được cho $x$ trong $\exists y \, (x < y)$, theo mục 3.
 
 Trước hết ta cần một bổ đề về hạng thức. Giá trị của $u[t/x]$ là giá trị của $u$ khi $x$ được cho giá trị của $t$.
 
@@ -50,7 +50,7 @@ $$
 :::
 
 ::: proof
-Đặt $b = t^{\mathfrak{A}}[s]$, và dùng quy nạp theo $u$. Nếu $u = x$, cả hai vế là $b$. Nếu $u$ là một biến khác $y$, cả hai vế là $s(y)$. Nếu $u$ là một ký hiệu hằng $c$, cả hai vế là $c^{\mathfrak{A}}$. Nếu $u = f(u_1, \dots, u_n)$, thì $u[t/x] = f(u_1[t/x], \dots, u_n[t/x])$, và khẳng định suy ra từ giả thiết quy nạp cho mỗi $u_i$ và mệnh đề 3 của @prop:fol-term-value.
+Đặt $b = t^{\mathfrak{A}}[s]$, và dùng quy nạp theo $u$. Nếu $u = x$, cả hai vế là $b$. Nếu $u$ là một biến khác $y$, cả hai vế là $s(y)$. Nếu $u$ là một ký hiệu hằng $c$, cả hai vế là $c^{\mathfrak{A}}$. Nếu $u = f(u_1, \dots, u_n)$, thì $u[t/x] = f(u_1[t/x], \dots, u_n[t/x])$, và khẳng định suy ra từ giả thiết quy nạp cho mỗi $u_i$ và mục 3 của @prop:fol-term-value.
 :::
 
 ::: lean lem:fol-term-substitution
@@ -114,7 +114,7 @@ Cho $\psi$ và $\psi'$ tương đương logic, và cho $\varphi'$ là kết qu�
 :::
 
 ::: proof
-Quy nạp theo $\varphi$, như trong @prop:plf-replacement. Nếu lần xuất hiện đó là chính $\varphi$, khẳng định là giả thiết. Nếu không, lần xuất hiện nằm trong một phần của $\varphi$, và giả thiết quy nạp nói rằng phần đó và phần thay thế của nó được thỏa mãn bởi cùng các cấu trúc và phép gán. Khi đó $\varphi$ và $\varphi'$ cũng vậy, theo mệnh đề của @def:fol-satisfaction cho phép nối hoặc lượng từ ở ngoài. Với một lượng từ, giả thiết được dùng dưới mỗi phép gán $s(x \mid a)$, và đây là lý do tương đương logic được định nghĩa với mọi phép gán chứ không chỉ cho các câu.
+Quy nạp theo $\varphi$, như trong @prop:plf-replacement. Nếu lần xuất hiện đó là chính $\varphi$, khẳng định là giả thiết. Nếu không, lần xuất hiện nằm trong một phần của $\varphi$, và giả thiết quy nạp nói rằng phần đó và phần thay thế của nó được thỏa mãn bởi cùng các cấu trúc và phép gán. Khi đó $\varphi$ và $\varphi'$ cũng vậy, theo mục của @def:fol-satisfaction cho phép nối hoặc lượng từ ở ngoài. Với một lượng từ, giả thiết được dùng dưới mỗi phép gán $s(x \mid a)$, và đây là lý do tương đương logic được định nghĩa với mọi phép gán chứ không chỉ cho các câu.
 :::
 
 Với @prop:fol-renaming và @lem:fol-replacement, mỗi công thức tương đương logic với một công thức trong đó không biến nào vừa tự do vừa ràng buộc, và mỗi lượng từ ràng buộc một biến khác nhau. Và với một hạng thức $t$ cho trước, ta có thể đổi tên mỗi biến ràng buộc của $\varphi$ xuất hiện trong $t$ thành một biến mới. Trong kết quả, $t$ thế được cho mỗi biến.

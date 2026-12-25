@@ -12,11 +12,14 @@ The terms in this section and the next are Church-style terms with the arrow as 
 The degree $\delta(A)$ of a type $A$ is its height as a tree: $\delta(A) = 1$ for an atom, and $\delta(A \to B) = 1 + \max(\delta(A), \delta(B))$. The degree of a redex $(\lambda x{:}A.P) Q$ is the degree $\delta(A \to B)$ of the type $A \to B$ of its function $\lambda x{:}A.P$. The degree of a term is the largest degree of its redexes, and $0$ if it has none.
 :::
 
+::: lean def:stlc-degree
+:::
+
 So $\delta(o \to o) = 2$ and $\delta((o \to o) \to o \to o) = 3$, and every redex has degree at least $2$. Write $N_A$ for the type $(A \to A) \to A \to A$, $N$ for $N_o$, and $2_A = \lambda f{:}A \to A.\lambda x{:}A.f(f x)$ for the Church numeral $2$ at the type $A$, which has the type $N_A$. The term $2_{o \to o}\,2_o$ applies the function "apply twice" at the type $N_{o \to o}$ to the same function at $N$. Its function has the type $N_{o \to o} = ((o \to o) \to o \to o) \to (o \to o) \to o \to o$, of degree $4$, so its one redex has degree $4$.
 
 The proof needs to know where the redexes of a term come from after a step. Let $M \to_\beta M'$ contract the redex $R = (\lambda x{:}A.P) Q$, where $P$ has the type $B$. A redex of $M'$ is a residual of a redex $R'$ of $M$ if it is what $R'$ becomes, and there are five cases. The redex $R$ itself has no residual. If $R'$ is outside $R$, it has one residual, in the same place. If $R'$ contains $R$, it has one residual, in the same place, with the contractum of $R$ in place of $R$. If $R'$ is inside $P$, it has one residual in $P[x := Q]$, with $Q$ put for $x$ in it. If $R'$ is inside $Q$, it has one residual in each copy of $Q$, one for each free occurrence of $x$ in $P$, so possibly none and possibly many. A residual has the same degree as the redex it comes from. The reason is that a substitution of a term of type $A$ for a variable of type $A$ does not change the type of a subterm (@prop:stlc-substitution).
 
-::: lemma lem:stlc-created (Created redexes)
+::: lemma lem:stlc-created (Created redexes) {lean="none: the proof needs the residuals of redexes, which are not yet defined in Lean"}
 Let $M \to_\beta M'$ contract the redex $R = (\lambda x{:}A.P) Q$ of degree $\delta(A \to B)$. Every redex of $M'$ that is not a residual of a redex of $M$ has the degree $\delta(A)$ or $\delta(B)$, so its degree is smaller than the degree of $R$.
 :::
 
@@ -44,9 +47,12 @@ Let $M$ be a typed term. To each term assign the pair $(d, n)$, where $d$ is its
 So the pair goes down in the lexicographic order at each step. There is no infinite strictly decreasing sequence of pairs of natural numbers in this order. The first entries can decrease only finitely often, and between two decreases of the first entry the second entry decreases at each step. So the strategy stops after finitely many steps, at a term with the pair $(0, 0)$, which is a normal form of $M$.
 :::
 
+::: lean thm:stlc-weak-normalization
+:::
+
 The choice of the redex matters. A redex of degree $d$ inside $Q$ would be copied by the step, once for each occurrence of $x$ in $P$, and the count $n$ could go up. Choosing the rightmost redex of the largest degree avoids this, and the proof shows that one step of this strategy removes one redex of the largest degree and creates none of that degree. The proof gives an algorithm.
 
-::: algorithm alg:stlc-normalize (Normalization by degrees)
+::: algorithm alg:stlc-normalize (Normalization by degrees) {lean="none: the algorithm needs the degree of each redex and the trace of the pairs, which are not yet defined in Lean"}
 Input: a term $M$ with the arrow as the only type former, typed in a context $\Gamma$. Output: the normal form of $M$, with a trace of the pairs $(d, n)$.
 
 1. List the redexes of $M$ from left to right, by the place of their first symbol, each with its degree, computed from the type of its function.

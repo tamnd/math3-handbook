@@ -1,7 +1,7 @@
 ---
 title: Phạm trù con phản xạ
 source: content/F6-category-theory/06-adjunctions/04-adj-reflective.md
-source_hash: "380d39a1"
+source_hash: "77f9ae84"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong @prop:adj-abelianization, liên hợp phải là phép bao hàm của các
 
 ::: definition def:adj-reflective (Phạm trù con phản xạ)
 Cho $\mathcal{A}$ là một phạm trù con đầy của một phạm trù $\mathcal{C}$, với hàm tử bao hàm $I \colon \mathcal{A} \to \mathcal{C}$. Khi đó $\mathcal{A}$ là một **phạm trù con phản xạ** của $\mathcal{C}$ khi $I$ có một liên hợp trái $R \colon \mathcal{C} \to \mathcal{A}$. Ta gọi $R(X)$ là phản xạ của $X$ trong $\mathcal{A}$.
+:::
+
+::: lean def:adj-reflective
 :::
 
 Theo @thm:adj-universal-arrows, $\mathcal{A}$ là phản xạ khi và chỉ khi mỗi vật $X$ của $\mathcal{C}$ có một cấu xạ $\eta_X \colon X \to R(X)$ vào một vật của $\mathcal{A}$ với tính chất sau. Mỗi cấu xạ từ $X$ tới một vật của $\mathcal{A}$ phân tích qua $\eta_X$ theo đúng một cách. Định lý tiếp theo chỉ ra rằng phép phản xạ không thay đổi các vật của $\mathcal{A}$. Định lý đúng với mọi phép liên hợp có liên hợp phải đầy đủ và trung thành.
@@ -26,6 +29,9 @@ Cho $F \dashv G$ là một phép liên hợp, với $F \colon \mathcal{C} \to \m
 $$ \varphi(b \circ \varepsilon_Y) = G(b) \circ \varphi(\varepsilon_Y) = G(b) . $$
 Vậy ánh xạ $b \mapsto G(b)$ từ $\mathcal{D}(Y, Y')$ tới $\mathcal{C}(G(Y), G(Y'))$ là ánh xạ $\varepsilon_Y^\ast \colon b \mapsto b \circ \varepsilon_Y$, theo sau bởi song ánh $\varphi$. Do đó $G$ đầy đủ và trung thành khi và chỉ khi $\varepsilon_Y^\ast \colon \mathcal{D}(Y, Y') \to \mathcal{D}(F(G(Y)), Y')$ là một song ánh với mọi $Y$ và $Y'$. Nếu $\varepsilon_Y$ là một đẳng cấu, thì phép hợp thành với $\varepsilon_Y^{-1}$ là nghịch đảo của $\varepsilon_Y^\ast$. Ngược lại, giả sử mỗi $\varepsilon_Y^\ast$ là một song ánh. Với $Y' = F(G(Y))$, có một $s \colon Y \to F(G(Y))$ với $s \circ \varepsilon_Y = 1_{F(G(Y))}$. Khi đó $(\varepsilon_Y \circ s) \circ \varepsilon_Y = \varepsilon_Y = 1_Y \circ \varepsilon_Y$, và vì $\varepsilon_Y^\ast$ là đơn ánh với $Y' = Y$, nên $\varepsilon_Y \circ s = 1_Y$. Vậy $\varepsilon_Y$ là một đẳng cấu với nghịch đảo $s$.
 2. Cho $a \colon X \to X'$ trong $\mathcal{C}$. Đơn vị là $\eta_{X'} = \varphi(1_{F(X')})$. Đặt $k = 1$, $f = \eta_{X'}$ và $u = a$ trong @eq:adj-natural-inverse: $\varphi^{-1}(\eta_{X'} \circ a) = F(a)$. Vậy $a \mapsto F(a)$ là ánh xạ $a \mapsto \eta_{X'} \circ a$, theo sau bởi song ánh $\varphi^{-1}$. Như ở phần 1, các ánh xạ này là song ánh với mọi $X$ và $X'$ khi và chỉ khi mỗi $\eta_{X'}$ là một đẳng cấu.
+:::
+
+::: lean thm:adj-reflective
 :::
 
 Với một phạm trù con phản xạ, @thm:adj-reflective nói rằng đối đơn vị $\varepsilon_A \colon R(I(A)) \to A$ là một đẳng cấu với mỗi vật $A$ của $\mathcal{A}$. Theo đẳng thức tam giác thứ hai, $I(\varepsilon_A) \circ \eta_{A} = 1_A$, nên $\eta_A$ cũng là một đẳng cấu. Một vật đã nằm trong $\mathcal{A}$ là phản xạ của chính nó.
@@ -48,6 +54,9 @@ Với ${\sim}$ thuộc $E$, ánh xạ thương $X \to X/{\sim}$ là hằng trên
 Cho $f \colon X \to H$ liên tục, và đặt $x \sim_f x'$ khi $f(x) = f(x')$. Theo @thm:spq-quotient-universal, $f$ cảm sinh một đơn ánh liên tục $X/{\sim_f} \to H$, nên $X/{\sim_f}$ là một không gian Hausdorff, và ${\sim_f}$ thuộc $E$. Vậy $R \subseteq {\sim_f}$, và $f$ là hằng trên mỗi lớp của $R$. Lại theo @thm:spq-quotient-universal, $f = \bar f \circ q$ với đúng một ánh xạ liên tục $\bar f$.
 :::
 
+::: lean prop:adj-hausdorff
+:::
+
 Phản xạ thứ tư là compact hóa Stone-Čech của G1. Cho $\mathsf{CHaus}$ là phạm trù con đầy của $\mathsf{Top}$ gồm các không gian Hausdorff compact. G1 dựng $\beta X$ cho một không gian chính quy hoàn toàn $X$, nhưng cách dựng này dùng được cho mọi không gian.
 
 ::: proposition prop:adj-stone-cech (Các không gian Hausdorff compact là phản xạ)
@@ -56,6 +65,9 @@ Cho $X$ là một không gian tôpô, cho $J$ là tập các ánh xạ liên t�
 
 ::: proof
 Hãy đọc phần tồn tại trong chứng minh của @thm:tych-stone-cech cho $X$ này. Chứng minh đó chỉ dùng tính chính quy hoàn toàn của $X$ để chỉ ra rằng $e$ là một phép nhúng. Phần còn lại, gồm tính compact của $\beta X$, cách dựng $\bar f = e_K^{-1} \circ \varphi$ và tính duy nhất của nó suy từ tính trù mật của $e(X)$, đúng với mọi không gian $X$. Vậy $(\beta X, e)$ là một mũi tên phổ dụng từ $X$ tới phép bao hàm $\mathsf{CHaus} \to \mathsf{Top}$, và @thm:adj-universal-arrows cho liên hợp trái $\beta$.
+:::
+
+::: lean prop:adj-stone-cech
 :::
 
 Khi $X$ chính quy hoàn toàn, $e$ là một phép nhúng và $\beta X$ là [[stone-cech-compactification|compact hóa Stone-Čech]] của G1. Khi $X$ không chính quy hoàn toàn, đơn vị $e$ có thể đồng nhất các điểm. @fig:adj-stone-cech cho thấy trường hợp cực đoan của một không gian hữu hạn. Một không gian Hausdorff hữu hạn là rời rạc, và một ánh xạ liên tục vào một không gian rời rạc là hằng trên mỗi [[top-component|thành phần liên thông]] (G1, @thm:tcon-image). Một không gian hữu hạn có hữu hạn thành phần liên thông, mỗi thành phần đều đóng, nên mỗi thành phần cũng mở. Vậy một ánh xạ từ $X$ tới một không gian Hausdorff compact là liên tục khi và chỉ khi nó hằng trên các thành phần liên thông, và phản xạ của một không gian hữu hạn là tập rời rạc các thành phần liên thông của nó.

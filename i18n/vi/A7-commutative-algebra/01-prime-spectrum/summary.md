@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A7-commutative-algebra/01-prime-spectrum/summary.md
-source_hash: "3ef704f0"
+source_hash: "02d8504b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,12 +20,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{Spec} A$ | phổ nguyên tố của một vành A | @sec:prsp-opening |
-| $\operatorname{nil}(A)$ | căn lũy linh của A | @sec:prsp-radical |
-| $\operatorname{rad}(I)$ | căn của một iđêan I | @sec:prsp-radical |
-| $V(I)$ | các iđêan nguyên tố chứa I, một tập đóng | @sec:prsp-zariski |
-| $D(f)$ | các iđêan nguyên tố không chứa f, một tập mở cơ bản | @sec:prsp-zariski |
-| $I(Y)$ | giao của các iđêan nguyên tố trong một tập Y | @sec:prsp-correspondence |
-| $\overline{Y}$ | bao đóng của một tập điểm Y | @sec:prsp-correspondence |
-| $\dim A$ | chiều Krull của A | @sec:prsp-dimension |
+| $\operatorname{Spec} A$ | phổ nguyên tố của một vành $A$ | @sec:prsp-opening |
+| $\operatorname{nil}(A)$ | căn lũy linh của $A$ | @sec:prsp-radical |
+| $\operatorname{rad}(I)$ | căn của một iđêan $I$ | @sec:prsp-radical |
+| $V(I)$ | các iđêan nguyên tố chứa $I$, một tập đóng | @sec:prsp-zariski |
+| $D(f)$ | các iđêan nguyên tố không chứa $f$, một tập mở cơ bản | @sec:prsp-zariski |
+| $I(Y)$ | giao của các iđêan nguyên tố trong một tập $Y$ | @sec:prsp-correspondence |
+| $\overline{Y}$ | bao đóng của một tập điểm $Y$ | @sec:prsp-correspondence |
+| $\dim A$ | chiều Krull của $A$ | @sec:prsp-dimension |
 | $\operatorname{ht}(\mathfrak{p})$ | độ cao của một iđêan nguyên tố | @sec:prsp-dimension |

@@ -1,0 +1,10 @@
+key: hadamard1902
+type: article
+authors: [Jacques Hadamard]
+title: Sur les problèmes aux dérivées partielles et leur signification physique
+journal: Princeton University Bulletin
+volume: 13
+year: 1902
+pages: 49-52
+open: false
+note: In French. States that a problem with a physical meaning should have exactly one solution, and that the Cauchy problem for the Laplace equation does not.

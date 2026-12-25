@@ -10,6 +10,9 @@ A problem to which every problem in NP reduces is at least as hard as all of the
 A decision problem $B$ is **NP-hard** if $A \le_p B$ for every $A \in \mathrm{NP}$. It is **NP-complete** if it is NP-hard and $B \in \mathrm{NP}$.
 :::
 
+::: lean def:npc-complete
+:::
+
 An NP-hard problem need not be in NP. The halting problem, the set of the machines with inputs on which they halt, is NP-hard and not decidable at all (@exr:npc-halting). The word is also used for problems that are not decision problems: an optimization problem is NP-hard if its solution would decide an NP-hard problem with polynomial extra work. In this sense the travelling salesman problem of Chapter 8 is NP-hard.
 
 ::: theorem thm:npc-complete-in-p (One NP-complete problem in P)
@@ -24,6 +27,9 @@ Let $B$ be NP-complete.
 1. Let $A \in \mathrm{NP}$. Then $A \le_p B$, and $B \in \mathrm{P}$, so $A \in \mathrm{P}$ by @prop:npc-p-closed. Hence $\mathrm{NP} \subseteq \mathrm{P}$, and @thm:npc-p-in-np gives the other inclusion.
 2. For $A \in \mathrm{NP}$, $A \le_p B$ and $B \le_p C$ give $A \le_p C$ by @thm:npc-reduction-transitive. So $C$ is NP-hard, and it is in NP.
 3. Each of the two is in NP, and the other is NP-hard.
+:::
+
+::: lean thm:npc-complete-in-p
 :::
 
 So the NP-complete problems stand or fall together. If one of them has an algorithm in polynomial time, all problems in NP have one. If one of them has none, none of them has one. After decades of effort no such algorithm is known, and this is the practical meaning of a proof of NP-completeness: it is strong evidence that no fast exact algorithm will be found.
@@ -88,7 +94,7 @@ for v := range h {
 return c
 ```
 
-::: theorem thm:npc-search-decision (Search reduces to decision for clique)
+::: theorem thm:npc-search-decision (Search reduces to decision for clique) {lean="none: the statement counts the calls to a decision procedure, and this library has no model of such calls yet"}
 @alg:npc-search-clique makes at most $n + 1$ calls of $D$. If $G$ has a clique of $k$ vertices, it returns one. So if CLIQUE is in P, a clique of $k$ vertices can be found in polynomial time.
 :::
 

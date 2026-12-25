@@ -39,6 +39,9 @@ So the Möbius maps are closed under composition and inversion. Each one has a m
 3. If $N = \lambda M$, the vectors $Nv$ and $Mv$ are proportional. Conversely, let $T_M = T_N$. Then $P = M^{-1} N$ has $T_P = T_I$. The map $T_P$ fixes $0$, $\infty$ and $1$, so $P \binom01$ is a multiple of $\binom01$, $P \binom10$ is a multiple of $\binom10$, and $P$ is diagonal, $P = \operatorname{diag}(\lambda, \mu)$. Then $T_P(1) = \frac{\lambda}{\mu} = 1$, so $P = \lambda I$ and $N = \lambda M$. If $\det M = 1$, then $\lambda M$ has determinant $1$ exactly when $\lambda^2 = 1$.
 :::
 
+::: lean thm:conf-mobius-group
+:::
+
 In the language of algebra, the Möbius maps form a group under composition, and this group is the group of invertible matrices modulo the nonzero scalar matrices. The program of the chapter stores a Möbius map as a $2 \times 2$ complex matrix, composes maps by the [[matrix-product]] and inverts them with the matrix of part 2.
 
 ## Four kinds of factors
@@ -53,7 +56,7 @@ By a *circle in* $\hat{\mathbb{C}}$ we mean a circle in $\mathbb{C}$ or a line i
 $$ A z \bar z + \bar\beta z + \beta \bar z + D = 0 , \qquad A, D \in \mathbb{R}, \quad \beta \in \mathbb{C}, \quad |\beta|^2 > AD . $$ {#eq:conf-circle}
 For $A \ne 0$ this is the circle with the centre $-\beta/A$ and the radius $\sqrt{|\beta|^2 - AD}/|A|$, and for $A = 0$ it is a line. This is @eq:hol-circle-equation in complex form.
 
-::: theorem thm:conf-circles (Circles go to circles)
+::: theorem thm:conf-circles (Circles go to circles) {lean="none: needs the circles of the extended plane and a split of a map into simple maps; the proof is long"}
 A Möbius transformation maps each circle in $\hat{\mathbb{C}}$ onto a circle in $\hat{\mathbb{C}}$.
 :::
 

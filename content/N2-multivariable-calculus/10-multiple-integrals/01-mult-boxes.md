@@ -20,7 +20,7 @@ In $\mathbb{R}^2$ the volume is the area, and in $\mathbb{R}^1$ a box is a close
 
 To cut a box into smaller boxes, cut each side into intervals, as in @def:ri-partition.
 
-::: definition def:box-partition (Partition of a box)
+::: definition def:box-partition (Partition of a box) {lean="none: this library uses the Lebesgue integral of Mathlib and has no partitions of a box"}
 Let $Q = [a_1, b_1] \times \dots \times [a_n, b_n]$ be a box. A **partition of the box** $Q$ is a list $P = (P_1, \dots, P_n)$, where each $P_i$ is a partition of the interval $[a_i, b_i]$. If $P_i$ cuts $[a_i, b_i]$ into the intervals $I_{i,1}, \dots, I_{i,k_i}$, then the sub-boxes of $P$ are the boxes
 $$ R = I_{1,j_1} \times I_{2,j_2} \times \dots \times I_{n,j_n} , $$
 one for each choice of the indices $j_1, \dots, j_n$. A partition $P'$ of $Q$ is a refinement of $P$ if each $P'_i$ contains all the points of $P_i$.
@@ -32,7 +32,7 @@ A partition has $k_1 k_2 \cdots k_n$ sub-boxes. @fig:mult-box-partition shows a 
 A partition of the box $Q = [0, 3] \times [0, 2]$. The side $[0, 3]$ is cut at $0.8$, $1.5$ and $2.3$, and the side $[0, 2]$ at $0.7$ and $1.2$. There are $4 \cdot 3 = 12$ sub-boxes, and the sub-box $[0.8, 1.5] \times [1.2, 2]$ is shaded.
 :::
 
-::: lemma lem:mult-volume-sum (The volumes add up)
+::: lemma lem:mult-volume-sum (The volumes add up) {lean="none: the statement uses partitions of a box, which this library has not defined yet"}
 Let $P$ be a partition of the box $Q$. Then the volumes of the sub-boxes of $P$ add up to $v(Q)$.
 :::
 
@@ -52,7 +52,7 @@ The lower sum and the upper sum of $f$ for $P$ are
 $$ L(f, P) = \sum_R m_R(f) \, v(R) , \qquad U(f, P) = \sum_R M_R(f) \, v(R) , $$ {#eq:mult-sums}
 with one term for each sub-box $R$ of $P$. When $f \ge 0$ and $n = 2$, the term $m_R(f) \, v(R)$ is the volume of a column with base $R$ that lies under the graph of $f$, as in @fig:mult-riemann-boxes at the start of this chapter. So the lower sum is the volume of a solid of columns under the graph, and the upper sum is the volume of a solid of columns that contains the region under the graph.
 
-::: lemma lem:mult-refinement (Refinement)
+::: lemma lem:mult-refinement (Refinement) {lean="none: the statement uses lower and upper sums over partitions of a box, which this library has not defined yet"}
 Let $f \colon Q \to \mathbb{R}$ be bounded.
 
 1. If $P'$ is a refinement of $P$, then $L(f, P) \le L(f, P')$ and $U(f, P') \le U(f, P)$.
@@ -71,7 +71,7 @@ $$ L(f, P) \le L(f, P'') \le U(f, P'') \le U(f, P') . $$
 
 So each lower sum is at most each upper sum. The definition of the integral now runs as in N1.
 
-::: definition def:riemann-integral-box (Integral over a box)
+::: definition def:riemann-integral-box (Integral over a box) {lean="none: this library uses the Lebesgue integral of Mathlib and has no lower and upper integrals"}
 Let $Q$ be a box in $\mathbb{R}^n$ and let $f \colon Q \to \mathbb{R}$ be bounded. The lower integral of $f$ is the supremum of $L(f, P)$ over all partitions $P$ of $Q$, and the upper integral is the infimum of $U(f, P)$. If they are equal, $f$ is integrable on $Q$, and their common value is the integral of $f$ over $Q$,
 $$ \int_Q f = \int_Q f(\mathbf{x}) \, d\mathbf{x} . $$
 For $n = 2$ we also write $\iint_Q f(x, y) \, dA$ and call it a **double integral**. For $n = 3$ we write $\iiint_Q f(x, y, z) \, dV$ and call it a **triple integral**. All of these are **multiple integrals**.
@@ -79,7 +79,7 @@ For $n = 2$ we also write $\iint_Q f(x, y) \, dA$ and call it a **double integra
 
 By @lem:mult-refinement the lower integral is at most the upper integral. The criterion of N1 (@thm:riemann-criterion) carries over with the same proof.
 
-::: proposition prop:mult-riemann-criterion (Riemann's criterion on a box)
+::: proposition prop:mult-riemann-criterion (Riemann's criterion on a box) {lean="none: the statement uses lower and upper sums over partitions of a box, which this library has not defined yet"}
 A bounded function $f \colon Q \to \mathbb{R}$ is integrable if and only if for each $\varepsilon > 0$ there is a partition $P$ of $Q$ with $U(f, P) - L(f, P) < \varepsilon$. Then $L(f, P) \le \int_Q f \le U(f, P)$ for each partition $P$.
 :::
 

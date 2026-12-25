@@ -27,9 +27,12 @@ Here are three examples.
 Let $B$ be an alternating form on $V$. A **symplectic basis** for $B$ is a basis $e_1, \dots, e_m, f_1, \dots, f_m, z_1, \dots, z_r$ of $V$ with $B(e_k, f_k) = 1$ for each $k$, and $B(x, y) = 0$ for every other pair of basis vectors $x$ and $y$ with $x$ listed before $y$.
 :::
 
+::: lean def:form-symplectic-basis
+:::
+
 Since $B$ is skew-symmetric, $B(f_k, e_k) = -1$. In a symplectic basis the matrix of $B$ is $J_m$ with $r$ zero rows and columns added, and the vectors $z_j$ span the radical.
 
-::: theorem thm:form-symplectic-basis (Symplectic bases)
+::: theorem thm:form-symplectic-basis (Symplectic bases) {lean="none: Mathlib has the symplectic group, but not the symplectic basis of an alternating form"}
 Every alternating form $B$ on a finite-dimensional space $V$ over any field has a symplectic basis. So the rank of $B$ is an even number $2m$, and two alternating forms on $V$ have congruent matrices exactly when they have the same rank.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Các trường bậc hai và các mở rộng abel
 source: content/A5-galois-theory/07-cyclotomic/06-cycl-quadratic.md
-source_hash: "9ce5eebf"
+source_hash: "a7cc34c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với $p = 5$, $7$, $13$ và $17$, các chu kỳ độ dài $(p - 1)/2$ cho các
 
 Cho $p$ là một số nguyên tố lẻ. Nhóm $(\mathbb{Z}/p\mathbb{Z})^\times$ là cyclic có cấp chẵn $p - 1$. Vậy nó có đúng một nhóm con chỉ số 2, tập $S$ các bình phương, và $\mathbb{Q}(\zeta_p)$ có đúng một trường con bậc hai. Định nghĩa $\chi(a) = 1$ khi $a \in S$ và $\chi(a) = -1$ trong trường hợp còn lại. Khi đó $\chi$ là một đồng cấu lên $\{\pm 1\}$ có hạt nhân $S$, và $\chi(-1) = (-1)^{(p-1)/2}$. Sự kiện cuối đúng vì $-1 = g^{(p-1)/2}$ với một phần tử sinh $g$, và một phần tử $g^k$ nằm trong $S$ đúng khi $k$ chẵn.
 
-::: proposition prop:cycl-quadratic-subfield (Trường con bậc hai)
+::: proposition prop:cycl-quadratic-subfield (Trường con bậc hai) {lean="none: phát biểu cần bình phương của một tổng Gauss và trường con bậc hai của Q(zeta_p), phần này được để lại cho một lượt sau"}
 Cho $p$ là một số nguyên tố lẻ, $\zeta = \zeta_p$, và $p^* = (-1)^{(p-1)/2}p$. Cho $\eta_0$ và $\eta_1$ là tổng các $\zeta^a$ trên các bình phương $a$ và trên các số không phải bình phương, và $\tau = \eta_0 - \eta_1$. Khi đó $\tau^2 = p^*$. Vậy trường con bậc hai của $\mathbb{Q}(\zeta_p)$ là $\mathbb{Q}(\sqrt{p^*})$.
 :::
 
@@ -34,7 +34,7 @@ Mười hai căn $\zeta^a$, $\zeta = e^{2\pi i/13}$. Các bình phương $a = 1,
 $\mathbb{Q}(\zeta_7)$ chứa $\sqrt{-7}$ nhưng không chứa $\sqrt 7$. Trường con bậc hai duy nhất của nó là $\mathbb{Q}(\sqrt{-7})$, và $\sqrt 7 \notin \mathbb{Q}(\sqrt{-7})$. Trường $\mathbb{Q}(\sqrt 7)$ nằm trong $\mathbb{Q}(\zeta_{28})$, vì $\sqrt 7 = -i\sqrt{-7}$ sai khác một dấu và $i = \zeta_{28}^7$.
 :::
 
-::: corollary cor:cycl-quadratic-cyclotomic (Mọi trường bậc hai đều nằm trong một trường chia đường tròn)
+::: corollary cor:cycl-quadratic-cyclotomic (Mọi trường bậc hai đều nằm trong một trường chia đường tròn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $d \neq 0, 1$ là một số nguyên không có ước chính phương. Khi đó $\mathbb{Q}(\sqrt d) \subseteq \mathbb{Q}(\zeta_{4\lvert d\rvert})$.
 :::
 
@@ -48,11 +48,14 @@ Viết $\lvert d\rvert = 2^k p_1 \cdots p_r$ với $k \in \{0, 1\}$ và các s�
 Một mở rộng Galois hữu hạn $L/K$ là một **mở rộng abel** khi nhóm Galois $\operatorname{Gal}(L/K)$ của nó là abel.
 :::
 
+::: lean def:cycl-abelian-extension
+:::
+
 Mọi trường con $E$ của $\mathbb{Q}(\zeta_n)$ đều là một mở rộng abel của $\mathbb{Q}$. Nhóm của nó là một thương của nhóm abel $(\mathbb{Z}/n\mathbb{Z})^\times$ theo phần 3 của @thm:ftgt-fundamental. Các trường bậc hai, $\mathbb{Q}(\cos(2\pi/7))$, và trường $\mathbb{Q}(\xi_0)$ bậc 4 bên trong $\mathbb{Q}(\zeta_{17})$ là các ví dụ. Trường phân rã của $x^3 - 2$ không abel: nhóm của nó là $S_3$ (@prop:ftgt-s3). Vậy nó không nằm trong trường chia đường tròn nào.
 
 Chiều ngược lại khó hơn nhiều. Kronecker phát biểu nó năm 1853, Weber công bố một chứng minh có lỗ hổng năm 1886, và Hilbert đưa ra chứng minh đầy đủ đầu tiên năm 1896. Một chứng minh cần số học của các trường số, vượt ra ngoài phạm vi tập sách này.
 
-::: theorem thm:cycl-kronecker-weber (Định lý Kronecker-Weber)
+::: theorem thm:cycl-kronecker-weber (Định lý Kronecker-Weber) {lean="none: định lý Kronecker-Weber không có trong Mathlib, và chứng minh của nó vượt ra ngoài tập này"}
 Mọi mở rộng abel hữu hạn của $\mathbb{Q}$ đều nằm trong một trường chia đường tròn $\mathbb{Q}(\zeta_n)$ với một $n$ nào đó.
 :::
 

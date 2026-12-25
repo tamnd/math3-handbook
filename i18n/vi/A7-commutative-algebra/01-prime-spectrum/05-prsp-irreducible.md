@@ -1,7 +1,7 @@
 ---
 title: "Tập bất khả quy và điểm tổng quát"
 source: content/A7-commutative-algebra/01-prime-spectrum/05-prsp-irreducible.md
-source_hash: "12cefef5"
+source_hash: "937a69d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Cho $A = k[x, y]/(xy)$, vành của hai trục tọa độ. Phổ của nó là 
 
 ::: definition def:prsp-irreducible (Không gian bất khả quy và thành phần bất khả quy)
 Một không gian tôpô $X$ được gọi là một **không gian tôpô bất khả quy** nếu $X$ khác rỗng và $X$ không là hợp của hai tập con đóng đều khác $X$. Một tập con của $X$ là bất khả quy khi nó bất khả quy với tôpô của một tập con. Một **thành phần bất khả quy** của $X$ là một tập con bất khả quy không nằm trong tập con bất khả quy nào lớn hơn.
+:::
+
+::: lean def:prsp-irreducible
 :::
 
 Lấy phần bù, ta thấy $X$ bất khả quy đúng khi $X \ne \emptyset$ và hai tập mở khác rỗng bất kỳ của $X$ đều giao nhau. Khi đó mọi tập mở khác rỗng đều trù mật. Một điểm đơn lẻ là bất khả quy. Mặt phẳng $\mathbb{R}^2$ với tôpô thông thường không bất khả quy, vì hai đĩa nhỏ có thể không giao nhau.
@@ -23,6 +26,9 @@ Theo sự kiện 2 và bổ đề Zorn, mỗi tập con bất khả quy nằm tr
 
 ::: definition def:prsp-generic-point (Điểm tổng quát)
 Cho $Z$ là một tập con đóng của một không gian tôpô. Một điểm $z \in Z$ được gọi là một **điểm tổng quát** của $Z$ nếu bao đóng của $\{z\}$ là $Z$.
+:::
+
+::: lean def:prsp-generic-point
 :::
 
 Theo sự kiện 1, một tập có điểm tổng quát thì bất khả quy. Trong $\mathbb{R}^2$ chỉ các điểm đơn lẻ có điểm tổng quát. Trong một phổ, mọi tập đóng bất khả quy đều có một điểm tổng quát, và chỉ một.
@@ -39,6 +45,9 @@ Ngược lại, cho $Z$ là một tập đóng bất khả quy, và đặt $P = 
 Nếu $\mathfrak{q}$ là một điểm tổng quát của $Z = V(\mathfrak{p})$, thì $V(\mathfrak{q}) = V(\mathfrak{p})$. Cả hai đều là iđêan căn, nên $\mathfrak{q} = \mathfrak{p}$ theo @thm:prsp-correspondence. Điều này chứng minh tính duy nhất và $\mathfrak{p} = I(Z)$, và song ánh suy ra từ đó.
 :::
 
+::: lean thm:prsp-irreducible
+:::
+
 Vậy một điểm của $\operatorname{Spec} A$ cũng chính là một tập đóng bất khả quy. Điểm $(p)$ của $\operatorname{Spec}\mathbb{Z}[x]$ đại diện cho thớ trên $p$, điểm $(x^2 + 1)$ cho đường cong, và $(0)$ cho toàn bộ mặt.
 
 ## Iđêan nguyên tố tối tiểu
@@ -53,12 +62,18 @@ Cho $I$ là một iđêan của $A$ và $\mathfrak{p}$ là một iđêan nguyên
 Gọi $\Sigma$ là tập các iđêan nguyên tố $\mathfrak{q}$ với $I \subseteq \mathfrak{q} \subseteq \mathfrak{p}$, sắp thứ tự theo bao hàm ngược. Nó chứa $\mathfrak{p}$. Cho $(\mathfrak{q}_j)$ là một xích khác rỗng trong $\Sigma$, và đặt $\mathfrak{q} = \bigcap_j \mathfrak{q}_j$. Nó chứa $I$ và không chứa $1$. Cho $ab \in \mathfrak{q}$ với $a \notin \mathfrak{q}$, chẳng hạn $a \notin \mathfrak{q}_k$. Khi đó $b \in \mathfrak{q}_k$, nên $b$ nằm trong mỗi $\mathfrak{q}_j \supseteq \mathfrak{q}_k$. Mỗi $\mathfrak{q}_j \subseteq \mathfrak{q}_k$ không chứa $a$, nên nó chứa $b$. Do đó $b \in \mathfrak{q}$, và $\mathfrak{q}$ là nguyên tố. Nó là một cận của xích trong $\Sigma$. Theo bổ đề Zorn, $\Sigma$ có một phần tử tối đại theo thứ tự ngược, đó là một iđêan nguyên tố tối tiểu trên $I$ nằm trong $\mathfrak{p}$.
 :::
 
+::: lean prop:prsp-minimal-exist
+:::
+
 ::: corollary cor:prsp-minimal-components (Iđêan nguyên tố tối tiểu và thành phần bất khả quy)
 Các thành phần bất khả quy của $\operatorname{Spec} A$ là các tập $V(\mathfrak{p})$ với các iđêan nguyên tố tối tiểu $\mathfrak{p}$ của $A$, và các điểm tổng quát của chúng là các iđêan nguyên tố tối tiểu. Tương tự, các thành phần bất khả quy của $V(I)$ là các tập $V(\mathfrak{p})$ với các iđêan nguyên tố $\mathfrak{p}$ tối tiểu trên $I$.
 :::
 
 ::: proof
 Các thành phần là đóng và bất khả quy, nên theo @thm:prsp-irreducible mỗi thành phần có dạng $V(\mathfrak{p})$ với một iđêan nguyên tố $\mathfrak{p}$. Vì $V(\mathfrak{p}) \subseteq V(\mathfrak{q})$ đúng khi $\mathfrak{q} \subseteq \mathfrak{p}$, tập $V(\mathfrak{p})$ là tối đại trong các tập đóng bất khả quy đúng khi $\mathfrak{p}$ là tối tiểu. Mỗi tập bất khả quy nằm trong bao đóng của nó, vốn bất khả quy. Vậy các tập bất khả quy tối đại là các tập đóng bất khả quy tối đại. Với $V(I)$, áp dụng điều này cho $A/I$ cùng với @prop:prsp-functorial.
+:::
+
+::: lean cor:prsp-minimal-components
 :::
 
 Vì mọi iđêan nguyên tố đều chứa một iđêan nguyên tố tối tiểu, @cor:prsp-radical-primes cho $\operatorname{nil}(A) = \bigcap \mathfrak{p}$ lấy trên các iđêan nguyên tố tối tiểu $\mathfrak{p}$.

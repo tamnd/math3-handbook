@@ -13,6 +13,9 @@ Let $(E, \mathcal{E})$ be a measurable space and $T$ a nonempty set. For each fi
 $$ \mu_J \circ \pi_{JI}^{-1} = \mu_I \qquad \text{for all finite nonempty } I \subseteq J \subseteq T . $$ {#eq:kext-projective}
 :::
 
+::: lean def:kext-projective-family
+:::
+
 The finite-dimensional distributions of each process form a projective family. The extension theorem of @sec:kext-extension is the converse.
 
 In practice the laws come with ordered lists of times. Let $\nu_{t_1 \ldots t_k}$ be a law on $E^k$ for each list $t_1, \ldots, t_k$ of distinct times. Such a family defines a projective family exactly when, for all sets $B_i \in \mathcal{E}$ and each permutation $\sigma$ of $\{1, \ldots, k\}$,
@@ -38,6 +41,9 @@ Let $m \colon T \to \mathbb{R}$, and let $K$ be positive semidefinite on $T \tim
 The law $\mu_J$ exists by part 1 of @prop:lind-gaussian-linear. For $I \subseteq J$ the map $\pi_{JI}$ is linear, $y \mapsto Ay$, where $A$ is the $I \times J$ matrix with $A_{tt} = 1$ for $t \in I$ and the other entries $0$. Let $Y \sim \mathcal{N}(m_J, K_J)$. By part 2 of @prop:lind-gaussian-linear, $AY \sim \mathcal{N}(A m_J, A K_J A^{\mathsf T})$. The vector $A m_J$ is $m_I$, and the matrix $A K_J A^{\mathsf T}$ keeps the rows and columns of $K_J$ indexed by $I$, so it is $K_I$. Hence $\mu_J \circ \pi_{JI}^{-1} = \mu_I$.
 :::
 
+::: lean prop:kext-gaussian-consistent
+:::
+
 The covariance $\min(s, t)$ of @eq:kext-min-cov is positive semidefinite on $[0, \infty)$. Indeed $\min(s, t) = \int_0^\infty \mathbf{1}_{[0, s]}(u) \mathbf{1}_{[0, t]}(u) \, du$, so
 $$ \sum_{i, j} a_i a_j \min(t_i, t_j) = \int_0^\infty \Big( \sum_i a_i \mathbf{1}_{[0, t_i]}(u) \Big)^2 du \ge 0 . $$
 @fig:kext-consistency checks the consistency for the times $1, 2, 3$ and $1, 3$. The Go test integrates the density of $\mu_{\{1, 2, 3\}}$ over the middle value at three points $(y_1, y_3)$, and it agrees with the density of $\mu_{\{1, 3\}}$ to $10^{-9}$. At $(0.5, 1)$ both are $0.093299$.
@@ -48,7 +54,7 @@ Two marginals of the Gaussian family with the covariance $\min(s, t)$ agree. (a)
 
 To sample $\mathcal{N}(0, K_J)$, factor $K_J = L L^{\mathsf T}$ with a lower triangular $L$, and take $LZ$ for independent standard normal $Z_i$. This is part 1 of @prop:lind-gaussian-linear.
 
-::: algorithm alg:kext-gaussian-sample (Sampling a Gaussian family at finitely many times)
+::: algorithm alg:kext-gaussian-sample (Sampling a Gaussian family at finitely many times) {lean="none: this library has not stated the Cholesky factor and its correctness yet"}
 ```go file=examples/P4/projective/projective.go region=gaussian
 // CovMatrix returns the matrix K with K[i][j] = k(t[i], t[j]).
 func CovMatrix(t []float64, k func(s, u float64) float64) [][]float64 {
@@ -183,6 +189,9 @@ func Inconsistency(f Family, times []int) float64 {
 }
 
 ```
+:::
+
+::: lean alg:kext-consistency
 :::
 
 Take the chain on $\{0, 1, 2\}$ with the rows $(0.9, 0.1, 0)$, $(0.2, 0.5, 0.3)$ and $(0, 0.4, 0.6)$, started at $0$. On the lists of times $(0, 2, 5)$, $(7, 1, 3, 4)$ and $(2, 0)$ the test returns at most $10^{-12}$. The law at the times $(1, 2)$ gives $(0, 0)$ the mass $0.81$, $(0, 1)$ the mass $0.09$ and $(1, 1)$ the mass $0.05$. A family that fails is the law of $\lvert J \rvert$ independent coins with $\mathbb{P}(1) = 1 / (\lvert J \rvert + 1)$. On the times $(4, 0, 9)$ the test returns $0.1181$.

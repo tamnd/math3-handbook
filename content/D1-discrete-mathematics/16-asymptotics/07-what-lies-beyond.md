@@ -12,6 +12,9 @@ An algorithm that sorts by comparisons learns about its input only through the a
 A **decision tree** for sorting $n$ elements is a binary tree in which each vertex with children carries a question "$a_i \le a_j$?", with the left child for the answer yes and the right child for no. Each leaf carries a permutation of the positions $0, \dots, n - 1$, the order that the algorithm outputs.
 :::
 
+::: lean def:asy-decision-tree
+:::
+
 The run of the algorithm on an input is the path from the root to a leaf that the answers choose. The number of comparisons on this input is the length of the path. So the worst case number of comparisons is the height of the tree. @fig:decision-tree shows the tree of insertion sort for $n = 3$.
 
 ::: figure fig:decision-tree {fig=d1-decision-tree width=1.0}

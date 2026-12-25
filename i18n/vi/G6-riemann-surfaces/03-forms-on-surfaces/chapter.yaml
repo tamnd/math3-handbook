@@ -1,0 +1,9 @@
+title: "Dạng vi phân trên một mặt"
+budget: 30
+concepts: [type-of-one-form, dolbeault-operator, holomorphic-differential, meromorphic-differential, period-of-closed-form, residue-of-differential, residue-theorem-surface]
+figures: [g6-sdf-opening, g6-sdf-sphere-pole, g6-sdf-type, g6-sdf-zeros-poles, g6-sdf-cycles, g6-sdf-hyperelliptic-cycles, g6-sdf-agm, g6-sdf-residues, g6-sdf-star]
+sources: [abel1841, jacobi1832, riemann1857, cox1984, dolbeault1953, rohrlich1978, springer1957, forster1981, mathlib2026]
+source: content/G6-riemann-surfaces/03-forms-on-surfaces/chapter.yaml
+source_hash: "028fa2a8"
+translator: agent
+reviewed_by: ""

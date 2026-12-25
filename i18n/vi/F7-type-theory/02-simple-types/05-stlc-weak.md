@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa yếu
 source: content/F7-type-theory/02-simple-types/05-stlc-weak.md
-source_hash: "1c976c83"
+source_hash: "d4ea2e71"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,11 +16,14 @@ Các hạng thức trong mục này và mục sau là các hạng thức phong c
 Bậc $\delta(A)$ của một kiểu $A$ là chiều cao của nó như một cây: $\delta(A) = 1$ với một nguyên tử, và $\delta(A \to B) = 1 + \max(\delta(A), \delta(B))$. Bậc của một redex $(\lambda x{:}A.P) Q$ là bậc $\delta(A \to B)$ của kiểu $A \to B$ của hàm $\lambda x{:}A.P$ của nó. Bậc của một hạng thức là bậc lớn nhất trong các bậc của các redex của nó, và là $0$ nếu nó không có redex nào.
 :::
 
+::: lean def:stlc-degree
+:::
+
 Vậy $\delta(o \to o) = 2$ và $\delta((o \to o) \to o \to o) = 3$, và mọi redex có bậc ít nhất $2$. Viết $N_A$ cho kiểu $(A \to A) \to A \to A$, $N$ cho $N_o$, và $2_A = \lambda f{:}A \to A.\lambda x{:}A.f(f x)$ cho số Church $2$ tại kiểu $A$, có kiểu $N_A$. Hạng thức $2_{o \to o}\,2_o$ áp dụng hàm “áp dụng hai lần” tại kiểu $N_{o \to o}$ cho cùng hàm đó tại $N$. Hàm của nó có kiểu $N_{o \to o} = ((o \to o) \to o \to o) \to (o \to o) \to o \to o$, bậc $4$, nên redex duy nhất của nó có bậc $4$.
 
 Chứng minh cần biết các redex của một hạng thức đến từ đâu sau một bước. Cho $M \to_\beta M'$ co redex $R = (\lambda x{:}A.P) Q$, trong đó $P$ có kiểu $B$. Một redex của $M'$ là một phần dư của một redex $R'$ của $M$ nếu nó là cái mà $R'$ trở thành, và có năm trường hợp. Bản thân redex $R$ không có phần dư. Nếu $R'$ nằm ngoài $R$, nó có một phần dư, ở cùng chỗ. Nếu $R'$ chứa $R$, nó có một phần dư, ở cùng chỗ, với contractum của $R$ thay cho $R$. Nếu $R'$ nằm trong $P$, nó có một phần dư trong $P[x := Q]$, với $Q$ đặt vào chỗ $x$ trong nó. Nếu $R'$ nằm trong $Q$, nó có một phần dư trong mỗi bản sao của $Q$, một cho mỗi lần xuất hiện tự do của $x$ trong $P$, nên có thể không có và có thể có nhiều. Một phần dư có cùng bậc với redex mà nó đến từ đó. Lý do là phép thế một hạng thức kiểu $A$ cho một biến kiểu $A$ không thay đổi kiểu của một hạng thức con (@prop:stlc-substitution).
 
-::: lemma lem:stlc-created (Các redex được tạo ra)
+::: lemma lem:stlc-created (Các redex được tạo ra) {lean="none: chứng minh cần các phần dư của redex, mà Lean chưa định nghĩa"}
 Cho $M \to_\beta M'$ co redex $R = (\lambda x{:}A.P) Q$ có bậc $\delta(A \to B)$. Mọi redex của $M'$ không phải là phần dư của một redex của $M$ có bậc $\delta(A)$ hoặc $\delta(B)$, nên bậc của nó nhỏ hơn bậc của $R$.
 :::
 
@@ -48,9 +51,12 @@ Cho $M$ là một hạng thức có kiểu. Gán cho mỗi hạng thức cặp $
 Vậy cặp giảm theo thứ tự từ điển ở mỗi bước. Không có dãy giảm ngặt vô hạn các cặp số tự nhiên theo thứ tự này. Các thành phần thứ nhất chỉ có thể giảm hữu hạn lần, và giữa hai lần giảm của thành phần thứ nhất, thành phần thứ hai giảm ở mỗi bước. Vậy chiến lược dừng sau hữu hạn bước, tại một hạng thức có cặp $(0, 0)$, đó là một dạng chuẩn tắc của $M$.
 :::
 
+::: lean thm:stlc-weak-normalization
+:::
+
 Việc chọn redex là quan trọng. Một redex bậc $d$ bên trong $Q$ sẽ bị bước rút gọn sao chép, một lần cho mỗi lần xuất hiện của $x$ trong $P$, và số đếm $n$ có thể tăng lên. Chọn redex phải nhất có bậc lớn nhất tránh được điều này, và chứng minh chỉ ra rằng một bước của chiến lược này bỏ đi một redex có bậc lớn nhất và không tạo ra redex nào có bậc đó. Chứng minh cho một thuật toán.
 
-::: algorithm alg:stlc-normalize (Chuẩn hóa theo bậc)
+::: algorithm alg:stlc-normalize (Chuẩn hóa theo bậc) {lean="none: thuật toán cần bậc của mỗi redex và vết của các cặp, mà Lean chưa định nghĩa"}
 Đầu vào: một hạng thức $M$ với mũi tên là phép dựng kiểu duy nhất, được định kiểu trong một ngữ cảnh $\Gamma$. Đầu ra: dạng chuẩn tắc của $M$, với một vết của các cặp $(d, n)$.
 
 1. Liệt kê các redex của $M$ từ trái sang phải, theo vị trí ký hiệu đầu tiên của chúng, mỗi redex với bậc của nó, được tính từ kiểu của hàm của nó.
@@ -143,7 +149,7 @@ bước để đạt tới dạng chuẩn tắc. Hàm `Twos` của gói dựng $
 Bậc của $T_k$ là $k + 2$ với $k \ge 2$. Chiến lược của chứng minh mất $5$ và $24$ bước trên $T_2$ và $T_3$, và thứ tự chuẩn tắc mất $6$ và $42$. Hạng thức $T_4$ có dạng chuẩn tắc $\overline{65536}$, gồm $131075$ nút, mà chương trình không đạt tới trong giới hạn bộ nhớ của nó. Dạng chuẩn tắc của $T_5$ là số Church của $2^{65536}$, một số có $19729$ chữ số thập phân. @fig:stlc-tower vẽ sự tăng trưởng này.
 
 ::: figure fig:stlc-tower {fig=f7-stlc-tower width=0.9}
-Các hạng thức $T_k = 2\,2 \cdots 2$ với $k$ số, cho $k = 1, \dots, 5$. Các cột cho thấy số chữ số thập phân của $2 \uparrow\uparrow k$, số mà $T_k$ rút gọn về, trên một thang logarit: $1, 1, 2, 5, 19729$. Hạng thức tăng thêm $8$ nút từ một $k$ sang giá trị tiếp theo. Các nhãn cho số bước của chiến lược của chứng minh và của thứ tự chuẩn tắc ở những chỗ chương trình đã tính được chúng.
+Các hạng thức $T_k = 2\,2 \cdots 2$ với $k$ số, cho $k = 1, \dots, 5$. Các cột cho thấy số chữ số thập phân của $2 \uparrow\uparrow k$, số mà $T_k$ rút gọn về, trên một thang lôgarit: $1, 1, 2, 5, 19729$. Hạng thức tăng thêm $8$ nút từ một $k$ sang giá trị tiếp theo. Các nhãn cho số bước của chiến lược của chứng minh và của thứ tự chuẩn tắc ở những chỗ chương trình đã tính được chúng.
 :::
 
 Vậy tính chuẩn hóa đúng, và nó không chỉ dẫn gì về chi phí của một phép tính. Hạng thức $T_6$ có $47$ nút, và dạng chuẩn tắc của nó, số Church của $2 \uparrow\uparrow 6 = 2^{2^{65536}}$, có nhiều nút hơn số nguyên tử trong vũ trụ quan sát được, khoảng $10^{80}$. Cận của @eq:stlc-tower-lower chỉ dùng kích thước của dạng chuẩn tắc, nên nó đúng với mọi chiến lược, và với tính chuẩn hóa mạnh của @sec:stlc-tait cũng vậy.

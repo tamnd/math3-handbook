@@ -1,0 +1,10 @@
+key: boucheron2013
+type: book
+authors: [Stéphane Boucheron, Gábor Lugosi, Pascal Massart]
+title: "Concentration Inequalities: A Nonasymptotic Theory of Independence"
+publisher: Oxford University Press
+year: 2013
+doi: 10.1093/acprof:oso/9780199535255.001.0001
+isbn: 978-0-19-953525-5
+open: false
+note: Chapter 2 treats sub-Gaussian and sub-gamma variables and the inequalities of Hoeffding, Bennett and Bernstein. Later chapters give the entropy method, isoperimetry and suprema of empirical processes.

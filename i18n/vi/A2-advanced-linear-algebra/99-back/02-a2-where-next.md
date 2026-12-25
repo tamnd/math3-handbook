@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/A2-advanced-linear-algebra/99-back/02-a2-where-next.md
-source_hash: "e77577ec"
+source_hash: "8f506ee4"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ N7 làm đại số tuyến tính trong các không gian vô hạn chiều, như
 
 ## G2 Hình học cổ điển, G3 Đường cong và mặt và G4 Đa tạp
 
-G2 cần A3 và G24 Hình học Euclid bên cạnh cuốn sách này, G3 cần N2, còn G4 cần N2 và G1 Tôpô.
+G2 cần A3 và G24 Hình học Olympic bên cạnh cuốn sách này, G3 cần N2, còn G4 cần N2 và G1 Tôpô.
 
 G2 nghiên cứu một hình học qua nhóm các phép dời của nó. Nó dùng luật quán tính Sylvester của Mục 10.4 để phân loại các đường conic và các mặt bậc hai, và để dựng mặt phẳng hyperbolic từ một dạng toàn phương có ký số $(2, 1)$. Các mặt phẳng xạ ảnh trên một trường hữu hạn của G2 dùng Chương 1. Từ cuốn sách này, G2 dùng Chương 1, 3 và 10.
 

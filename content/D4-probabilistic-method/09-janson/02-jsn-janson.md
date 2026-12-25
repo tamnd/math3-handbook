@@ -8,7 +8,7 @@ The upper bound pays for the dependent pairs with the term $\Delta/2$ in the exp
 
 The following theorem is **Janson's inequality**. The proof is the one of R. Boppana and J. Spencer [@boppanaspencer1989]. It conditions on the earlier events and uses Harris's inequality for each event in turn.
 
-::: theorem thm:jsn-janson (Janson's inequality)
+::: theorem thm:jsn-janson (Janson's inequality) {lean="none: Janson's inequality is not in Mathlib; the proof uses Harris and conditional probabilities"}
 In the setting of @def:jsn-setting,
 $$ \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le e^{-\mu + \Delta/2} . $$ {#eq:jsn-janson}
 :::
@@ -35,7 +35,7 @@ Together with @eq:jsn-harris, the theorem gives two sides. If each $\mathbb{P}(A
 $$ e^{-\mu / (1 - \varepsilon)} \le \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le e^{-\mu + \Delta/2} . $$ {#eq:jsn-two-sides}
 So for a sequence of families with $\varepsilon \to 0$ and $\Delta = o(\mu)$, the logarithm of the probability is $-(1 + o(1)) \mu$.
 
-::: proposition prop:jsn-triangle-free (No triangle in G(n, p))
+::: proposition prop:jsn-triangle-free (No triangle in G(n, p)) {lean="none: rests on thm:jsn-janson"}
 Let $n \ge 3$, let $X$ be the number of triangles of $G(n, p)$, and let $\mu = \binom{n}{3} p^3$ and $\Delta = 3 (n - 3) p^2 \mu$.
 
 1. If $0 \le p < 1$, then $e^{-\mu / (1 - p^3)} \le \mathbb{P}(X = 0) \le e^{-\mu + \Delta/2}$. So if $p > 0$ and $p \, n^{1/2} \to 0$, then $\ln \mathbb{P}(X = 0) = -(1 + o(1)) \mu$.
@@ -85,7 +85,7 @@ The bounds of Harris (gray) and Janson (blue) on the probability that $G(100, p)
 
 For $\Delta \ge \mu$ the bound $e^{-\mu + \Delta/2}$ is at least $e^{-\mu/2}$, and for $\Delta \ge 2\mu$ it is at least $1$. A smaller family of events has a smaller $\Delta$, and the right choice of a subfamily gives a useful bound.
 
-::: theorem thm:jsn-extended (The extended Janson inequality)
+::: theorem thm:jsn-extended (The extended Janson inequality) {lean="none: rests on thm:jsn-janson"}
 In the setting of @def:jsn-setting, suppose that $\Delta \ge \mu > 0$. Then
 $$ \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le e^{-\mu^2 / (2 \Delta)} . $$ {#eq:jsn-extended}
 :::

@@ -1,0 +1,5 @@
+title: Geodesics and the exponential map
+budget: 32
+concepts: [riemannian-geodesic, geodesic-flow, riemannian-exponential-map, normal-coordinates, totally-geodesic-submanifold, injectivity-radius, first-variation-energy, strongly-convex-set]
+figures: [g8-rgeo-opening, g8-rgeo-torus-line, g8-rgeo-exp, g8-rgeo-normal, g8-rgeo-gauss, g8-rgeo-convex, g8-rgeo-clairaut, g8-rgeo-horizontal, g8-rgeo-shooting]
+sources: [gauss1827, jacobi1866, whitehead1932, milnor1963, besse1978, bott1982, docarmo1992, petersen2016, lee2018, mathlib2026]

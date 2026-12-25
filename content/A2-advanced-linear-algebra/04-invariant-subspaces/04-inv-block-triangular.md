@@ -4,7 +4,7 @@ title: Block triangular matrices
 
 An invariant subspace shows in the matrix of $T$ as a block of zeros, when the basis starts with a basis of the subspace. In this section $V$ has dimension $n$, and $U$ is a subspace of dimension $m$ with $0 < m < n$. We take a basis $u_1, \dots, u_m$ of $U$ and extend it to a basis $\mathcal{B} = (u_1, \dots, u_m, w_1, \dots, w_{n-m})$ of $V$. Let $W = \operatorname{span}(w_1, \dots, w_{n-m})$, a complement of $U$.
 
-::: theorem thm:inv-block-triangular (Invariant subspaces and blocks)
+::: theorem thm:inv-block-triangular (Invariant subspaces and blocks) {lean="none: Mathlib has block triangular matrices, but not the link between an invariant subspace and the blocks of the matrix in an adapted basis"}
 1. $U$ is invariant under $T$ exactly when
 $$ [T]_{\mathcal{B}} = \begin{bmatrix} A & B \\ 0 & D \end{bmatrix} $$ {#eq:inv-block}
 with $A$ of size $m \times m$, $D$ of size $(n - m) \times (n - m)$, and a zero block of size $(n - m) \times m$. Then $A$ is the matrix of $T|_U$ in the basis $u_1, \dots, u_m$.
@@ -33,9 +33,12 @@ The block $D$ also has a meaning: it is the matrix of an operator on the quotien
 Let $U$ be invariant under $T$. The **quotient operator** $T/U \colon V/U \to V/U$ is given by $(T/U)(v + U) = Tv + U$.
 :::
 
+::: lean def:inv-quotient-operator
+:::
+
 The formula does not depend on the choice of $v$ in its coset. If $v + U = v' + U$, then $v - v'$ is in $U$, so $Tv - Tv' = T(v - v')$ is in $U$, and $Tv + U = Tv' + U$. Here we use that $U$ is invariant. The operator $T/U$ is linear because $T$ is.
 
-::: proposition prop:inv-quotient-block (The block of the quotient)
+::: proposition prop:inv-quotient-block (The block of the quotient) {lean="none: Mathlib has the quotient of an operator by an invariant subspace, but not its matrix as a block of the matrix of T"}
 Let $U$ be invariant under $T$, with @eq:inv-block. The cosets $w_1 + U, \dots, w_{n-m} + U$ are a basis of $V/U$, and $D$ is the matrix of $T/U$ in this basis.
 :::
 
@@ -65,6 +68,9 @@ If $U$ is invariant under $T$, then the characteristic polynomial of $T$ is the 
 
 ::: proof
 With @eq:inv-block, $xI - [T]_{\mathcal{B}}$ is block triangular with diagonal blocks $xI - A$ and $xI - D$. Apply @lem:inv-block-det, and use @prop:inv-quotient-block for $D$.
+:::
+
+::: lean cor:inv-charpoly-factors
 :::
 
 So the eigenvalues of $T$, with their algebraic multiplicities, are those of $T|_U$ together with those of $T/U$. In the opening example, the plane $U$ gives $x^2 - 2x + 2$, and the quotient is the $1 \times 1$ matrix $[2]$.

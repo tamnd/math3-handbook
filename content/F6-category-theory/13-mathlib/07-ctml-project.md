@@ -25,6 +25,9 @@ Let `α` and `β` be preorders, and let `f : α → β` be monotone. Let `h` be 
 The morphism `i ⟶ j` gives `i ≤ j` by `leOfHom`, so `h` gives `f i ≤ f j`, and `homOfLE` gives the morphism `f i ⟶ f j`. The axioms `map_id` and `map_comp` compare two morphisms `f i ⟶ f k`, and any two of these are equal.
 :::
 
+::: lean prop:ctml-functor-monotone
+:::
+
 The successor on $\mathbb{N}$ is an example. The lemma `Nat.succ_le_succ` takes $m \le n$ to $m + 1 \le n + 1$, so it proves monotonicity.
 ```lean
 def succF : ℕ ⥤ ℕ := Monotone.functor (f := Nat.succ) (fun _ _ h => Nat.succ_le_succ h)
@@ -42,6 +45,9 @@ Let `α` and `β` be preorders, and let `gc : GaloisConnection l u`. Then `gc.ad
 
 ::: proof
 By @prop:ctml-preorder-thin, the type `l a ⟶ b` has one element when `l a ≤ b` and none otherwise. The type `a ⟶ u b` has one element when `a ≤ u b` and none otherwise. By the Galois connection, the two conditions are equivalent, so there is a bijection between the two types. The naturality equations of `Adjunction.mkOfHomEquiv` compare two morphisms of a preorder with the same source and target, so they hold. Mathlib builds `gc.adjunction` this way.
+:::
+
+::: lean thm:ctml-galois-adjunction
 :::
 
 For `dbl` and `half` the Galois connection says that $2i \le j$ exactly when $i \le \lfloor j/2 \rfloor$. The tactic `omega` proves it once the definitions are unfolded.

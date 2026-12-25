@@ -1,0 +1,12 @@
+key: grafakos2014b
+type: book
+authors: [Loukas Grafakos]
+title: Modern Fourier Analysis
+publisher: Springer
+series: Graduate Texts in Mathematics 250
+edition: 3
+year: 2014
+doi: 10.1007/978-1-4939-1230-8
+isbn: 978-1-4939-1229-2
+open: false
+note: The second volume after Classical Fourier Analysis. Chapter 3 treats BMO and Carleson measures, and Chapter 4 the T1 theorem.

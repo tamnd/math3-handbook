@@ -1,0 +1,9 @@
+title: "Lý thuyết nhiễu loạn: định lý Kato-Rellich và các họ giải tích"
+budget: 28
+concepts: [relatively-bounded-operator, kato-rellich-theorem, kato-schrodinger-theorem, klmn-theorem, hardy-inequality-laplacian, delta-potential, riesz-projection, analytic-family-type-a, rayleigh-schrodinger-series, hellmann-feynman-theorem, norm-resolvent-convergence, strong-resolvent-convergence]
+figures: [n12-krel-opening, n12-krel-relative, n12-krel-split, n12-krel-hardy, n12-krel-riesz, n12-krel-crossing, n12-krel-anharmonic, n12-krel-convergence, n12-krel-x4]
+sources: [kato1951, kato1949b, kato1966, rellich1937, schrodinger1926c, hardy1920, benderwu1969, simon1991, reedsimon1975, reedsimon1978, teschl2014, mathlib2026]
+source: content/N12-spectral-theory/07-perturbation-theory/chapter.yaml
+source_hash: "955c7fd5"
+translator: agent
+reviewed_by: ""

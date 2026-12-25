@@ -15,6 +15,9 @@ Let $Y \in \mathbb{R}^{m \times n}$, $\Omega$ a set of positions and $\lambda > 
 $$ Z_{k+1} = \mathcal{D}_\lambda \big( P_\Omega(Y) + P_{\Omega^\perp}(Z_k) \big) . $$
 :::
 
+::: lean def:mcp-soft-impute
+:::
+
 Each step fills the hidden entries with the current guess and thresholds the singular values of the full matrix. At $Z = 0$ the first step is $\mathcal{D}_\lambda(P_\Omega(Y))$, which is $0$ when $\lambda \ge \lambda_{\max} = \lVert P_\Omega(Y) \rVert_2$. So $0$ is a fixed point, and the minimizer, for all larger penalties.
 
 ::: theorem thm:mcp-soft-impute (Soft-impute decreases the objective)
@@ -34,6 +37,9 @@ $$ f(Z_k) = Q_k(Z_k) \ge Q_k(Z_{k+1}) + \tfrac12 \lVert Z_k - Z_{k+1} \rVert_F^2
 *Part 2.* Add part 1 over $k = 0, \dots, K - 1$ and use $f(Z_K) \ge f^*$.
 
 *Part 3.* $Z$ is a fixed point when $Z = \mathcal{D}_\lambda(P_\Omega(Y) + P_{\Omega^\perp}(Z))$. By @thm:mcp-svt and @prop:prox-characterization this holds if and only if $P_\Omega(Y - Z) \in \lambda \partial \lVert Z \rVert_*$. The gradient of the first term of $f$ is $-P_\Omega(Y - Z)$, so this says $0 \in \partial f(Z)$ by @prop:cvxf-subdifferential-rules, and $Z$ minimizes $f$ by @prop:cvxf-optimality-subgradient. By part 1, $\lambda \lVert Z_k \rVert_* \le f(Z_0)$, so the iterates are bounded and have limit points. Let $Z_{k_j} \to \bar Z$. The step $T$ is continuous, since $\mathcal{D}_\lambda$ is firmly nonexpansive by @thm:prox-firmly-nonexpansive. By part 2, $Z_{k_j + 1} - Z_{k_j} \to 0$, so $T(\bar Z) = \lim T(Z_{k_j}) = \lim Z_{k_j + 1} = \bar Z$, a fixed point.
+:::
+
+::: lean thm:mcp-soft-impute
 :::
 
 ## A path of penalties

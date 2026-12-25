@@ -12,7 +12,10 @@ $$ \operatorname{Res}_p \omega = c_{-1} . $$ {#eq:sdf-residue}
 We use the same definition when $p$ is an essential singularity.
 :::
 
-::: proposition prop:sdf-residue-chart (The residue does not depend on the chart)
+::: lean def:sdf-residue
+:::
+
+::: proposition prop:sdf-residue-chart (The residue does not depend on the chart) {lean="none: Mathlib has no rule for the change of Laurent coefficients under a holomorphic change of coordinate"}
 For each small $\rho > 0$, $\operatorname{Res}_p \omega = \frac{1}{2 \pi i} \int_{|z| = \rho} \omega$, where the circle runs counterclockwise. The number $\operatorname{Res}_p \omega$ is the same for each chart centred at $p$.
 :::
 
@@ -27,7 +30,7 @@ $$ \operatorname{Res}_p \frac{df}{f} = \operatorname{ord}_p f . $$ {#eq:sdf-resi
 
 ## The residue theorem
 
-::: theorem thm:sdf-residue-theorem (Residue theorem on a compact surface)
+::: theorem thm:sdf-residue-theorem (Residue theorem on a compact surface) {lean="none: Mathlib has no integration of forms on a compact surface and no theorem of Stokes on a manifold"}
 Let $X$ be a compact Riemann surface, $S \subset X$ a finite set, and $\omega$ a holomorphic differential on $X \setminus S$. Then
 $$ \sum_{p \in S} \operatorname{Res}_p \omega = 0 . $$ {#eq:sdf-residue-theorem}
 In particular, the residues of a meromorphic differential on $X$ add up to $0$.
@@ -52,7 +55,7 @@ $$ \int_{\partial D} \omega = 2 \pi i \sum_{p \in D} \operatorname{Res}_p \omega
 
 *The torus.* A meromorphic function on $\mathbb{C}/\Lambda$ is an elliptic function $f$, and $\operatorname{Res}_{[a]} (f \, dz) = \operatorname{Res}(f, a)$. This gives @thm:ell-residue-sum.
 
-::: proposition prop:sdf-elliptic-residue (No single simple pole)
+::: proposition prop:sdf-elliptic-residue (No single simple pole) {lean="none: the proof needs the residue theorem on a parallelogram, which Mathlib does not have"}
 Let $f$ be a meromorphic function on $\mathbb{C}/\Lambda$. The residues of $f \, dz$ add up to $0$. So $f$ cannot have exactly one pole and that pole simple.
 :::
 

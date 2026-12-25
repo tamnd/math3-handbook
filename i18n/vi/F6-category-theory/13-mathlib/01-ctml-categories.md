@@ -1,7 +1,7 @@
 ---
 title: Phạm trù trong Lean
 source: content/F6-category-theory/13-mathlib/01-ctml-categories.md
-source_hash: "97d337c0"
+source_hash: "e4d7ca64"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Cấu trúc `CategoryStruct` chứa dữ liệu: các cấu xạ, các cấu x�
 
 ::: definition def:ctml-category (Phạm trù trong Mathlib)
 Cho `C : Type u` là một kiểu. Một [[category|phạm trù]] trên `C` trong Mathlib là một thể hiện của lớp `Category.{v} C`. Nó cho một kiểu `X ⟶ Y : Type v` các cấu xạ với mọi vật `X` và `Y`, và một cấu xạ đồng nhất `𝟙 X : X ⟶ X`. Nó cũng cho một hợp thành `f ≫ g : X ⟶ Z` với `f : X ⟶ Y` và `g : Y ⟶ Z`. Các tiên đề `id_comp`, `comp_id` và `assoc` nói rằng $f \circ 1_X = f$, $1_Y \circ f = f$ và $h \circ (g \circ f) = (h \circ g) \circ f$.
+:::
+
+::: lean def:ctml-category
 :::
 
 Hợp thành `f ≫ g` là $g \circ f$ của sách, viết theo thứ tự của các mũi tên: trước là $f$, rồi đến $g$. Đây là ký hiệu $f \gg g$ của phần đầu tập. Mũi tên dài `⟶` của cấu xạ khác với mũi tên `→` của kiểu hàm. Phép hợp thành `≫` kết hợp về bên phải, nên `f ≫ g ≫ h` nghĩa là `f ≫ (g ≫ h)`. Mỗi tiên đề có chứng minh mặc định `by cat_disch`, một tactic của @sec:ctml-automation, nên một thể hiện có thể bỏ qua các tiên đề khi tactic này chứng minh được chúng. @fig:ctml-notation đặt ký hiệu của sách cạnh ký hiệu của Lean.
@@ -71,6 +74,9 @@ Cho `α` là một tiền thứ tự. Trong phạm trù `Preorder.smallCategory 
 
 ::: proof
 Hàm `homOfLE` gửi một chứng minh của `U ≤ V` tới một cấu xạ, và `leOfHom` gửi một cấu xạ tới một chứng minh. Một cấu xạ là một chứng minh của `U ≤ V` nằm trong hai lớp bọc. Trong Lean, hai chứng minh của một mệnh đề thì bằng nhau, nên hai cấu xạ bằng nhau, và Mathlib ghi nhận điều này thành thể hiện `Preorder.subsingleton_hom`.
+:::
+
+::: lean prop:ctml-preorder-thin
 :::
 
 ```lean

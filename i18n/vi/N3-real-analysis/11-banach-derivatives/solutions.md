@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N3-real-analysis/11-banach-derivatives/solutions.md
-source_hash: "4239fd12"
+source_hash: "78097674"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bder-c1
-1. Với $x \ne 0$, $f'(x) = 2|x|$, và tại $0$ thương $f(h)/h = |h|$ tiến tới $0$. Vậy $f' = 2|x|$ liên tục, và $f$ thuộc lớp $C^1$. Theo @prop:bder-c1-strict, đạo hàm chặt tại $0$ là $f'(0) = 0$.
+1. Với $x \ne 0$, $f'(x) = 2|x|$, và tại $0$ thương $f(h)/h = |h|$ tiến tới $0$. Vậy $f' = 2|x|$ liên tục, và $f$ thuộc lớp $C^1$. Theo @prop:bder-c1-strict, đạo hàm ngặt tại $0$ là $f'(0) = 0$.
 2. Ta có $(DF(f) - DF(g)) h = 2 \int_0^1 (f - g) h$, có giá trị tuyệt đối nhiều nhất là $2 \lVert f - g \rVert_1 \lVert h \rVert_\infty$. Với bất đẳng thức ngược lại, cho $h_n = \max(-1, \min(1, n(f - g)))$. Khi đó $\lVert h_n \rVert_\infty \le 1$ và $|(f - g) h_n - |f - g|| \le 1/n$, nên $2 \int (f - g) h_n \to 2 \lVert f - g \rVert_1$.
 3. Theo @eq:bder-strict với $A = 0$, với mỗi $\varepsilon > 0$ có $\delta > 0$ sao cho $\lVert f(x) - f(x') \rVert \le \varepsilon \lVert x - x' \rVert$ với $x, x' \in B(a, \delta)$, $x \ne x'$.
 :::
@@ -94,7 +94,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bder-mean-value-bound
-1. Cho $c = \cos(x + y)$ và $s = \sin(x - y)$. Khi đó $Df(x, y) h = \frac12 \big( c (h_1 + h_2), \, s (h_1 - h_2) \big)$, và
+1. Cho $c = \cos(x + y)$ và $s = \sin(x - y)$. Khi đó $Df(x, y) h = \frac12 \big( c (h_1 + h_2), \, -s (h_1 - h_2) \big)$, và
 $$ |Df(x, y) h|^2 = \tfrac14 \big( c^2 (h_1 + h_2)^2 + s^2 (h_1 - h_2)^2 \big) \le \tfrac14 \big( (h_1 + h_2)^2 + (h_1 - h_2)^2 \big) = \tfrac12 |h|^2 . $$
 Vậy $\lVert Df \rVert \le 1/\sqrt2$. Mặt phẳng là lồi, nên @thm:bder-mean-value cho $|f(p) - f(q)| \le |p - q|/\sqrt2$.
 2. Ta có $f(1) - f(0) = (1, 1)$ và $f'(\xi) = (2\xi, 3\xi^2)$. Tọa độ thứ nhất buộc $\xi = \frac12$, và khi đó $3\xi^2 = \frac34 \ne 1$. Bất đẳng thức đúng: $|(1, 1)| = \sqrt2 \le \max_{[0, 1]} |f'| = \sqrt{13}$.
@@ -111,7 +111,7 @@ $$ \lVert \sin \circ h_n - h_n \rVert_1 = \frac{2}{n\pi} \int_0^\pi (s - \sin s)
 ::: solution exr:bder-strict-needed
 1. $|f(x) - x| \le 2 x^2$, nên $(f(x) - f(0))/x \to 1$.
 2. Với $x \ne 0$, $f'(x) = 1 + 4x \sin(1/x) - 2 \cos(1/x)$. Tại $x = 1/(2\pi n)$ giá trị này bằng $-1$, và tại $x = 1/(2\pi n + \pi)$ nó bằng $3$. Một hàm khả vi đơn ánh trên một khoảng là đơn điệu, nên đạo hàm của nó có một dấu. Mỗi khoảng quanh $0$ chứa các điểm của cả hai loại, nên $f$ không đơn ánh trên đó.
-3. Nếu $f$ có đạo hàm chặt $1$ tại $0$, thì $|f(x) - f(x') - (x - x')| \le \frac12 |x - x'|$ gần $0$, nên $|f(x) - f(x')| \ge \frac12 |x - x'|$, và $f$ sẽ đơn ánh gần $0$. Điều này mâu thuẫn với phần 2. Giả thiết không thỏa mãn là $C^1$: $f'$ không liên tục tại $0$, vì nó nhận các giá trị $-1$ và $3$ gần $0$ tùy ý.
+3. Nếu $f$ có đạo hàm ngặt $1$ tại $0$, thì $|f(x) - f(x') - (x - x')| \le \frac12 |x - x'|$ gần $0$, nên $|f(x) - f(x')| \ge \frac12 |x - x'|$, và $f$ sẽ đơn ánh gần $0$. Điều này mâu thuẫn với phần 2. Giả thiết không thỏa mãn là $C^1$: $f'$ không liên tục tại $0$, vì nó nhận các giá trị $-1$ và $3$ gần $0$ tùy ý.
 :::
 
 ::: solution exr:bder-newton-compute

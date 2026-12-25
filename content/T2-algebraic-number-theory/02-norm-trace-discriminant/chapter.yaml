@@ -1,0 +1,5 @@
+title: Norm, trace and discriminant
+budget: 32
+concepts: [discriminant-of-basis, field-discriminant, order-in-number-field, index-of-algebraic-integer, stickelberger-discriminant-theorem, pure-cubic-field, biquadratic-field]
+figures: [t2-nrmd-opening, t2-nrmd-norm-form, t2-nrmd-area, t2-nrmd-trace-form, t2-nrmd-roots, t2-nrmd-index, t2-nrmd-pure-cubic, t2-nrmd-stickelberger, t2-nrmd-composite]
+sources: [marcus2018, stewarttall2015, neukirch1999, dedekind1878, brill1877, stickelberger1897, hensel1894, kedlaya2012, mathlib2026]

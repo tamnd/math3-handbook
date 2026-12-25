@@ -1,0 +1,9 @@
+key: reedsimon1972
+type: book
+authors: [Michael Reed, Barry Simon]
+title: "Methods of Modern Mathematical Physics I: Functional Analysis"
+publisher: Academic Press
+year: 1972
+isbn: 978-0-12-585001-8
+open: false
+note: The first of four volumes. Chapter VIII treats unbounded operators, with closed operators, adjoints, the basic criterion for self-adjointness in Section VIII.2, the spectral theorem in multiplication form, Stone's theorem and the Trotter product formula. A revised edition appeared in 1980.

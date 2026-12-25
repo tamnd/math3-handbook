@@ -1,28 +1,31 @@
 ---
-title: Điểm bất thường cốt yếu
+title: Điểm kỳ dị cốt yếu
 source: content/N5-complex-analysis/05-laurent/05-laur-essential.md
-source_hash: "07f1546c"
+source_hash: "f8ed4da5"
 translator: agent
 reviewed_by: ""
 ---
 
-Gần một điểm bất thường bỏ được, hàm vẫn bị chặn, và gần một cực điểm nó dần tới $\infty$. Gần một điểm bất thường cốt yếu không điều nào trong hai điều đó xảy ra, và còn nhiều hơn thế. Các giá trị đến gần mọi số phức.
+Gần một điểm kỳ dị bỏ được, hàm vẫn bị chặn, và gần một cực điểm nó dần tới $\infty$. Gần một điểm kỳ dị cốt yếu không điều nào trong hai điều đó xảy ra, và còn nhiều hơn thế. Các giá trị đến gần mọi số phức.
 
 ## Định lý Casorati và Weierstrass
 
 Kết quả đầu tiên về các điểm này là **định lý Casorati-Weierstrass**.
 
 ::: theorem thm:laur-casorati-weierstrass (Định lý Casorati-Weierstrass)
-Cho $f$ có một điểm bất thường cốt yếu tại $a$, và cho $f$ chỉnh hình trên $D'(a, r)$. Khi đó với mỗi $s$ thỏa $0 < s \le r$, tập giá trị $f(D'(a, s))$ trù mật trong $\mathbb{C}$.
+Cho $f$ có một điểm kỳ dị cốt yếu tại $a$, và cho $f$ chỉnh hình trên $D'(a, r)$. Khi đó với mỗi $s$ thỏa $0 < s \le r$, tập giá trị $f(D'(a, s))$ trù mật trong $\mathbb{C}$.
 :::
 
 ::: proof
-Giả sử không phải vậy. Khi đó có $s$, một điểm $w \in \mathbb{C}$ và $\varepsilon > 0$ với $|f(z) - w| \ge \varepsilon$ với mọi $z \in D'(a, s)$. Hàm $h = 1/(f - w)$ chỉnh hình trên $D'(a, s)$, và $|h| \le 1/\varepsilon$. Theo @thm:laur-riemann-removable, $a$ là một điểm bất thường bỏ được của $h$. Hàm $h$ không có không điểm trên $D'(a, s)$, nên nó không đồng nhất bằng $0$.
+Giả sử không phải vậy. Khi đó có $s$, một điểm $w \in \mathbb{C}$ và $\varepsilon > 0$ với $|f(z) - w| \ge \varepsilon$ với mọi $z \in D'(a, s)$. Hàm $h = 1/(f - w)$ chỉnh hình trên $D'(a, s)$, và $|h| \le 1/\varepsilon$. Theo @thm:laur-riemann-removable, $a$ là một điểm kỳ dị bỏ được của $h$. Hàm $h$ không có không điểm trên $D'(a, s)$, nên nó không đồng nhất bằng $0$.
 
-Nếu hàm mở rộng có $h(a) \ne 0$, thì $f = w + 1/h$ chỉnh hình gần $a$, và $a$ là bỏ được đối với $f$. Nếu $h(a) = 0$, thì $h$ có một không điểm cấp hữu hạn $m$ tại $a$. Theo @prop:laur-reciprocal, $f - w = 1/h$ có một cực điểm cấp $m$ tại $a$, và $f$ cũng vậy, vì $f$ và $f - w$ có cùng phần chính. Trong cả hai trường hợp $a$ không phải là một điểm bất thường cốt yếu, mâu thuẫn với giả thiết.
+Nếu hàm mở rộng có $h(a) \ne 0$, thì $f = w + 1/h$ chỉnh hình gần $a$, và $a$ là bỏ được đối với $f$. Nếu $h(a) = 0$, thì $h$ có một không điểm cấp hữu hạn $m$ tại $a$. Theo @prop:laur-reciprocal, $f - w = 1/h$ có một cực điểm cấp $m$ tại $a$, và $f$ cũng vậy, vì $f$ và $f - w$ có cùng phần chính. Trong cả hai trường hợp $a$ không phải là một điểm kỳ dị cốt yếu, mâu thuẫn với giả thiết.
 :::
 
-Cùng với @thm:laur-riemann-removable và @thm:laur-pole-order, định lý phân loại các điểm bất thường theo hành vi của $|f|$ gần $a$. Điểm $a$ là bỏ được khi $f$ bị chặn gần $a$, là một cực điểm khi $|f(z)| \to \infty$, và là cốt yếu khi $f(z)$ không có giới hạn trong $\mathbb{C} \cup \{\infty\}$ khi $z \to a$.
+::: lean thm:laur-casorati-weierstrass
+:::
+
+Cùng với @thm:laur-riemann-removable và @thm:laur-pole-order, định lý phân loại các điểm kỳ dị theo hành vi của $|f|$ gần $a$. Điểm $a$ là bỏ được khi $f$ bị chặn gần $a$, là một cực điểm khi $|f(z)| \to \infty$, và là cốt yếu khi $f(z)$ không có giới hạn trong $\mathbb{C} \cup \{\infty\}$ khi $z \to a$.
 
 ## Hàm $e^{1/z}$
 
@@ -50,14 +53,14 @@ Các điểm $z_k$ với $e^{1/z_k} = 2i$ (chấm đặc) và với $e^{1/z_k} =
 
 Năm 1879 và 1880 Émile Picard chứng minh rằng ví dụ $e^{1/z}$ thể hiện trường hợp tổng quát. Ta phát biểu định lý của ông mà không chứng minh. Các chứng minh cần những công cụ mà cuốn sách này không xây dựng, như hàm modular hay các định lý của Bloch và Montel.
 
-::: theorem thm:laur-picard (Định lý Picard lớn)
-Cho $f$ có một điểm bất thường cốt yếu tại $a$. Khi đó trong mỗi đĩa thủng quanh $a$ trên đó $f$ chỉnh hình, $f$ nhận mọi giá trị phức vô hạn lần, với nhiều nhất một ngoại lệ.
+::: theorem thm:laur-picard (Định lý Picard lớn) {lean="none: the great theorem of Picard is not in Mathlib"}
+Cho $f$ có một điểm kỳ dị cốt yếu tại $a$. Khi đó trong mỗi đĩa thủng quanh $a$ trên đó $f$ chỉnh hình, $f$ nhận mọi giá trị phức vô hạn lần, với nhiều nhất một ngoại lệ.
 :::
 
 Hàm $e^{1/z}$ bỏ qua giá trị $0$, nên một ngoại lệ có thể xảy ra. Một phát biểu liên quan là định lý Picard nhỏ: một hàm nguyên khác hằng nhận mọi giá trị phức với nhiều nhất một ngoại lệ. Hàm $e^z$ bỏ qua $0$. @exr:laur-little-picard chứng minh định lý nhỏ cho các hàm nguyên có cấp hữu hạn, nhờ một định lý phân tích nhân tử của Chương 11.
 
 ::: check chk:laur-essential
 1. Tìm mọi $z$ với $e^{1/z} = 1$, và các $z$ như vậy với $|z| < 0.01$.
-2. Cho $f$ có một điểm bất thường cốt yếu tại $a$. Chứng tỏ rằng có các điểm $z_n \to a$ với $f(z_n) \to 0$.
-3. Chứng tỏ rằng $\sin(1/z)$ có một điểm bất thường cốt yếu tại $0$, và tìm các điểm $z_n \to 0$ với $\sin(1/z_n) = 2$.
+2. Cho $f$ có một điểm kỳ dị cốt yếu tại $a$. Chứng tỏ rằng có các điểm $z_n \to a$ với $f(z_n) \to 0$.
+3. Chứng tỏ rằng $\sin(1/z)$ có một điểm kỳ dị cốt yếu tại $0$, và tìm các điểm $z_n \to 0$ với $\sin(1/z_n) = 2$.
 :::

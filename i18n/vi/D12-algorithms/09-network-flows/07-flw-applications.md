@@ -1,7 +1,7 @@
 ---
 title: "Thêm các phép quy về luồng"
 source: content/D12-algorithms/09-network-flows/07-flw-applications.md
-source_hash: "4ee42f5c"
+source_hash: "b4d55d33"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Nhiều bài toán không nhắc tới luồng trở thành bài toán luồng s
 
 Có bao nhiêu đường đi từ $s$ tới $t$ trong một đồ thị có hướng không có cung chung? Và phải hỏng bao nhiêu cung thì không còn đường đi nào? Năm 1927, K. Menger chứng minh rằng hai số này bằng nhau, ở dạng cho các đỉnh [@menger1927]. D3, Chương 1 chứng minh định lý bằng quy nạp theo số cạnh. Ở đây nó suy ra từ luồng với các khả năng thông qua đơn vị.
 
-::: theorem thm:flw-menger-arcs (Định lý Menger cho các cung)
+::: theorem thm:flw-menger-arcs (Định lý Menger cho các cung) {lean="none: chứng minh cần các luồng nguyên và cách phân tích chúng thành các đường đi, mà thư viện này chưa phát biểu"}
 Cho $s$ và $t$ là hai đỉnh khác nhau của một đồ thị có hướng $G$. Số lớn nhất các đường đi từ $s$ tới $t$ đôi một không có cung chung bằng số ít nhất các cung mà việc bỏ chúng không để lại đường đi nào từ $s$ tới $t$.
 :::
 
@@ -35,6 +35,9 @@ Cho $G = (V, E)$ là một đồ thị có hướng với các khả năng thôn
 $$f(V, v) - f(v, V) = d(v) \quad \text{với mỗi } v \in V.$$
 :::
 
+::: lean def:flw-circulation
+:::
+
 Một đỉnh có $d(v) > 0$ tiêu thụ $d(v)$ đơn vị, và một đỉnh có $d(v) < 0$ cung cấp $-d(v)$ đơn vị. Cộng điều kiện trên mọi $v$ cho $0 = \sum_v d(v)$, như trong @sec:flw-networks. Vậy tổng lượng cung phải bằng tổng nhu cầu $D = \sum_{d(v) > 0} d(v)$, và từ đây ta giả thiết điều này. Ở đây đồ thị không có đỉnh phát hay đỉnh thu. Hãy thêm chúng vào.
 
 ::: proposition prop:flw-circulation (Lưu thông bằng một luồng)
@@ -51,6 +54,9 @@ $$\sum_{v \in A,\, d(v) < 0} \bigl( -d(v) \bigr) + \sum_{v \notin A,\, d(v) > 0}
 Nó ít nhất là $D$ khi và chỉ khi $c(V \setminus A, A) \ge \sum_{v \in A} d(v)$. Mỗi lát cắt của mạng mới có dạng này với một $A$ nào đó. Lát cắt với $T = \{t^*\}$ có khả năng thông qua $D$, nên luồng cực đại nhiều nhất là $D$. Theo @thm:flw-max-flow-min-cut, nó bằng $D$ khi và chỉ khi mọi lát cắt có khả năng thông qua ít nhất là $D$. Khẳng định cuối là @thm:flw-integrality.
 :::
 
+::: lean prop:flw-circulation
+:::
+
 Điều kiện nói rằng nhu cầu của mỗi tập $A$ nhiều nhất bằng lượng có thể chảy vào $A$. Với $A = V$ và $A = \emptyset$, nó cho $0 \le 0$. Các cận dưới trên luồng của các cung cũng quy về nhu cầu (@exr:flw-lower-bounds).
 
 ## Chọn dự án
@@ -59,7 +65,7 @@ Một công ty có thể thực hiện bốn dự án $P_1, \dots, P_4$ với c�
 
 Dựng một mạng với đỉnh phát $s$, một đỉnh cho mỗi dự án và mỗi công cụ, và đỉnh thu $t$. Nó có một cung $(s, P_i)$ với khả năng thông qua bằng lợi nhuận $p_i$, một cung $(T_j, t)$ với khả năng thông qua bằng giá $c_j$, và một cung $(P_i, T_j)$ có khả năng thông qua $\infty$ khi $P_i$ cần $T_j$. Trong thực tế, $\infty$ là một số bất kỳ lớn hơn $\sum_i p_i$.
 
-::: proposition prop:flw-project-selection (Chọn dự án bằng một lát cắt cực tiểu)
+::: proposition prop:flw-project-selection (Chọn dự án bằng một lát cắt cực tiểu) {lean="none: phát biểu dùng mạng của một bài toán chọn dự án, mà thư viện này chưa phát biểu"}
 Cho $P = \sum_i p_i$. Lợi nhuận ròng lớn nhất của một tập dự án bằng $P - c(S, T)$ với một lát cắt cực tiểu $(S, T)$, và các dự án trong $S$ tạo thành một tập tốt nhất.
 :::
 

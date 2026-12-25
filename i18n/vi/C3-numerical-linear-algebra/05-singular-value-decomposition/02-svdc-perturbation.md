@@ -1,7 +1,7 @@
 ---
 title: SVD dưới nhiễu
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/02-svdc-perturbation.md
-source_hash: "d8f78550"
+source_hash: "35a43ab8"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,16 +26,18 @@ $$ \lvert \sigma_i(A + E) - \sigma_i(A) \rvert \le \lVert E \rVert_2 . $$ {#eq:s
 :::
 
 ::: proof
-Giả sử $m \ge n$; nếu không thì chuyển vị. Ánh xạ $J$ của @eq:svdc-jw là tuyến tính, nên $J(A + E) = J(A) + J(E)$. Theo @prop:svdc-jordan-wielandt, các trị riêng của $J(A)$ xếp theo thứ tự giảm dần bắt đầu bằng $\sigma_1(A) \ge \dots \ge \sigma_n(A) \ge 0$, và mọi trị riêng còn lại đều không quá 0. Vậy trị riêng lớn thứ $i$ của $J(A)$ là $\sigma_i(A)$ với $i \le n$, và điều tương tự đúng cho $A + E$. Ngoài ra $\lVert J(E) \rVert_2 = \sigma_1(E) = \lVert E \rVert_2$, vì các trị riêng của $J(E)$ là $\pm \sigma_i(E)$ và các số không. Định lý Weyl @cor:man-weyl cho các ma trận đối xứng $J(A)$ và $J(E)$ cho ta khẳng định.
+Giả sử $m \ge n$; nếu không thì chuyển vị. Ánh xạ $J$ của @eq:svdc-jw là tuyến tính, nên $J(A + E) = J(A) + J(E)$. Theo @prop:svdc-jordan-wielandt, các trị riêng của $J(A)$ xếp theo thứ tự giảm dần bắt đầu bằng $\sigma_1(A) \ge \dots \ge \sigma_n(A) \ge 0$, và mọi trị riêng còn lại đều không quá 0. Vậy trị riêng lớn thứ $i$ của $J(A)$ là $\sigma_i(A)$ với $i \le n$, và điều tương tự đúng cho $A + E$. Ngoài ra $\lVert J(E) \rVert_2 = \sigma_1(E) = \lVert E \rVert_2$, vì các trị riêng của $J(E)$ là $\pm \sigma_i(E)$ và các số không. Định lý Weyl (@cor:man-weyl) cho các ma trận đối xứng $J(A)$ và $J(E)$ cho ta khẳng định.
 :::
 
 Cận này là tuyệt đối: nó cho phép mọi giá trị kỳ dị dịch đi cùng một lượng. Các giá trị kỳ dị lớn được xác định với độ chính xác tương đối cao, còn một giá trị kỳ dị nằm dưới $\lVert E \rVert_2$ có thể bằng không. Một SVD ổn định ngược tính SVD chính xác của $A + E$ với $\lVert E \rVert_2$ là một bội vừa phải của $u \lVert A \rVert_2$. Vậy nó tìm mỗi $\sigma_i$ với sai số khoảng $u \sigma_1$, và đây chính là mức mà tại đó các giá trị trong @fig:svdc-opening chững lại.
+
+@fig:svdc-perturbation cho thấy một trường hợp điển hình: cận được thỏa mãn và còn dư khá nhiều.
 
 ::: figure fig:svdc-perturbation {fig=c3-svdc-perturbation width=0.9}
 Các giá trị kỳ dị của một ma trận $A$ cỡ $8 \times 6$ với $\sigma(A) = (4, 3.2, 3, 1.5, 0.8, 0.3)$ (các chấm đen) và của $A + E$ với một $E$ ngẫu nhiên có chuẩn $\lVert E \rVert_2 = 0.25$ (các chấm màu nhấn). Mỗi $\sigma_i(A + E)$ nằm trong khoảng $\sigma_i(A) \pm 0.25$ (xám) của @thm:svdc-perturbation. Thay đổi lớn nhất là 0.095.
 :::
 
-@fig:svdc-perturbation cho thấy một trường hợp điển hình: cận đúng với nhiều khoảng trống. Với nhiều mục đích, một cận cho mọi thay đổi gộp lại thì tốt hơn. Nhắc lại rằng một chuẩn là [[unitarily-invariant-norm|bất biến unita]] khi $\lVert Q A Z \rVert = \lVert A \rVert$ với mọi ma trận trực giao $Q$ và $Z$.
+Với nhiều mục đích, một cận cho mọi thay đổi gộp lại thì tốt hơn. Nhắc lại rằng một chuẩn là [[unitarily-invariant-norm|bất biến unita]] khi $\lVert Q A Z \rVert = \lVert A \rVert$ với mọi ma trận trực giao $Q$ và $Z$.
 
 ::: theorem thm:svdc-mirsky (Mirsky)
 Cho $\Sigma(A)$ là ma trận cỡ $m \times n$ có $\sigma_1(A), \dots, \sigma_p(A)$ trên đường chéo, $p = \min(m, n)$. Với mọi chuẩn bất biến unita, $\lVert \Sigma(A + E) - \Sigma(A) \rVert \le \lVert E \rVert$. Với chuẩn Frobenius,

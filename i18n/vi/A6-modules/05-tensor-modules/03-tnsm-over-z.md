@@ -1,7 +1,7 @@
 ---
 title: Tính toán trên các số nguyên
 source: content/A6-modules/05-tensor-modules/03-tnsm-over-z.md
-source_hash: "77eca361"
+source_hash: "b518b2ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $m, n \geq 1$ và $d = \gcd(m, n)$. Khi đó $\mathbb{Z}/m \otimes \mathbb{Z
 Mỗi tensor thuần có dạng $a \otimes b = ab\,(1 \otimes 1)$, nên $1 \otimes 1$ sinh ra nhóm. Theo Bézout, $d = um + vn$ với $u, v \in \mathbb{Z}$, và
 $$ d\,(1 \otimes 1) = u\,(m \otimes 1) + v\,(1 \otimes n) = u\,(0 \otimes 1) + v\,(1 \otimes 0) = 0 . $$
 Vậy nhóm có nhiều nhất $d$ phần tử, và toàn ánh $\tilde\mu$ là một song ánh.
+:::
+
+::: lean prop:tnsm-cyclic-groups
 :::
 
 Trong $\mathbb{Z}/4 \otimes \mathbb{Z}/6$ ta có $d = 2$, nên một tensor thuần $a \otimes b$ bằng $1 \otimes 1$ khi $ab$ lẻ và bằng $0$ trong trường hợp còn lại (@fig:tnsm-cyclic).
@@ -41,6 +44,9 @@ Cho $T$ là một nhóm abel xoắn. Khi đó $\mathbb{Q} \otimes T = 0$. Nói r
 ::: proof
 Chỉ cần chứng minh $q \otimes t = 0$ với các tensor thuần. Cho $n \geq 1$ với $nt = 0$. Khi đó
 $$ q \otimes t = \Bigl(n \cdot \frac{q}{n}\Bigr) \otimes t = \frac{q}{n} \otimes nt = \frac{q}{n} \otimes 0 = 0 . $$
+:::
+
+::: lean prop:tnsm-q-torsion
 :::
 
 @fig:tnsm-torsion vẽ chuỗi đẳng thức cho $\frac12 \otimes 1$. Chứng minh chỉ dùng điều sau: mỗi phần tử của $\mathbb{Q}$ bằng $n$ lần một phần tử nào đó, với mỗi $n \geq 1$. Vậy nó chứng minh $D \otimes T = 0$ với mọi nhóm $D$ có tính chất này, như $\mathbb{R}$ hay $\mathbb{Q}/\mathbb{Z}$. Chương 7 gọi các nhóm này là nhóm chia được.
@@ -79,6 +85,9 @@ Vế trái là một $R$-môđun trái theo @prop:tnsm-bimodule. Ánh xạ $\bet
 Để có nghịch đảo, đặt $\psi(m) = (1 + I) \otimes m$. Với $a \in I$, $\psi(am) = (a + I) \otimes m = 0$, nên $\psi$ cảm sinh $\bar\psi : M/IM \to R/I \otimes_R M$. Khi đó $\varphi\bar\psi(m + IM) = m + IM$, và $\bar\psi\varphi((r + I) \otimes m) = (1 + I) \otimes rm = (r + I) \otimes m$. Vậy $\bar\psi\varphi$ là ánh xạ đồng nhất trên các tensor thuần, do đó trên toàn bộ.
 :::
 
+::: lean thm:tnsm-quotient
+:::
+
 Với các iđêan $I$ và $J$ của một vành giao hoán, lấy $M = R/J$ ta được $IM = (I + J)/J$, và do đó $R/I \otimes_R R/J \cong R/(I + J)$ (@thm:modh-isomorphism-theorems). Chẳng hạn, $\mathbb{Q}[x]/(x - 1) \otimes_{\mathbb{Q}[x]} \mathbb{Q}[x]/(x + 1) = 0$, vì $(x + 1) - (x - 1) = 2$ là một phần tử khả nghịch của $\mathbb{Q}[x]$.
 
 ## Nhóm abel hữu hạn
@@ -86,7 +95,7 @@ Với các iđêan $I$ và $J$ của một vành giao hoán, lấy $M = R/J$ ta 
 Một nhóm abel hữu hạn có dạng $A \cong \mathbb{Z}/a_1 \oplus \dots \oplus \mathbb{Z}/a_s$ với các nhân tử bất biến $1 < a_1 \mid \dots \mid a_s$ (@cor:snf-abelian-groups). Với $B \cong \bigoplus_j \mathbb{Z}/b_j$, @prop:tnsm-cyclic-groups và @prop:tnsm-direct-sums (chứng minh trong @sec:tnsm-right-exact) cho
 $$ A \otimes B \cong \bigoplus_{i, j} \mathbb{Z}/\gcd(a_i, b_j) . $$ {#eq:tnsm-groups}
 
-::: algorithm alg:tnsm-groups (Tích tensor của hai nhóm abel hữu hạn)
+::: algorithm alg:tnsm-groups (Tích tensor của hai nhóm abel hữu hạn) {lean="none: thư viện này chỉ có bước cho hai nhóm xiclic"}
 Đầu vào: các nhân tử bất biến $a_1 \mid \dots \mid a_s$ của $A$ và $b_1 \mid \dots \mid b_t$ của $B$. Đầu ra: các nhân tử bất biến của $A \otimes B$.
 
 1. $L \gets$ danh sách các $\gcd(a_i, b_j)$ trên mọi cặp $(i, j)$
@@ -104,7 +113,7 @@ Lấy $A = \mathbb{Z}/2 \oplus \mathbb{Z}/12$ và $B = \mathbb{Z}/4 \oplus \math
 $$ (\mathbb{Z}/2 \oplus \mathbb{Z}/12) \otimes (\mathbb{Z}/4 \oplus \mathbb{Z}/18) \cong \mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/12, $$
 một nhóm cấp $2 \cdot 2 \cdot 4 \cdot 6 = 96$.
 
-Hàm `TensorGroups` trong `examples/A6/tensor` đặt các số $\gcd(a_i, b_j)$ lên đường chéo của một ma trận, và ma trận này biểu diễn nhóm @eq:tnsm-groups. Hàm đọc các nhân tử bất biến từ dạng chuẩn Smith bằng `StructureOf` của `examples/A4/smith`:
+Hàm `TensorGroups` trong `examples/A6/tensor` đặt các số $\gcd(a_i, b_j)$ lên đường chéo của một ma trận, và ma trận này trình bày nhóm @eq:tnsm-groups. Hàm đọc các nhân tử bất biến từ dạng chuẩn Smith bằng `StructureOf` của `examples/A4/smith`:
 
 ```go file=examples/A6/tensor/tensor.go region=groups
 var d []int64

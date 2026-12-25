@@ -1,7 +1,7 @@
 ---
 title: Vành địa phương và bổ đề Nakayama
 source: content/A7-commutative-algebra/02-localization/08-lclz-nakayama.md
-source_hash: "c975af07"
+source_hash: "86f54d23"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,13 +16,19 @@ Cho $M$ là một $A$-môđun hữu hạn sinh và $\mathfrak{p}$ là một iđ�
 Vành $A_{\mathfrak{p}}$ là vành địa phương với iđêan tối đại $\mathfrak{p}A_{\mathfrak{p}}$ và trường thặng dư $k(\mathfrak{p})$, theo @prop:lclz-local. Môđun $M_{\mathfrak{p}}$ được sinh bởi ảnh của các phần tử sinh của $M$. Áp dụng A6, @prop:jrad-minimal-generators, và A6, @cor:jrad-lift-generators, cho $M_{\mathfrak{p}}$ trên $A_{\mathfrak{p}}$.
 :::
 
-Không gian vectơ này cũng là $M \otimes_A k(\mathfrak{p})$. Thật vậy, $N \otimes_R R/I \cong N/IN$ với một môđun $N$ trên một vành $R$, và $M \otimes_A k(\mathfrak{p}) \cong M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} k(\mathfrak{p})$ theo A6, @thm:injf-localization-tensor. Vậy để đếm chỉ cần một ma trận biểu diễn rút gọn vào $k(\mathfrak{p})$. Nếu $M$ có $n$ phần tử sinh và các cột của $P$ sinh ra các quan hệ giữa chúng, thì $M \otimes_A k(\mathfrak{p})$ là đối hạt nhân của $\bar P$, có số chiều $n - \operatorname{rank}\bar P$. Các iđêan Fitting của A6 (@def:talg-fitting-ideal) ghi lại các hạng này cho mọi iđêan nguyên tố cùng một lúc.
+::: lean prop:lclz-generators
+:::
+
+Không gian vectơ này cũng là $M \otimes_A k(\mathfrak{p})$. Thật vậy, $N \otimes_R R/I \cong N/IN$ với một môđun $N$ trên một vành $R$, và $M \otimes_A k(\mathfrak{p}) \cong M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} k(\mathfrak{p})$ theo A6, @thm:injf-localization-tensor. Vậy để đếm chỉ cần một ma trận trình bày rút gọn vào $k(\mathfrak{p})$. Nếu $M$ có $n$ phần tử sinh và các cột của $P$ sinh ra các quan hệ giữa chúng, thì $M \otimes_A k(\mathfrak{p})$ là đối hạt nhân của $\bar P$, có số chiều $n - \operatorname{rank}\bar P$. Các iđêan Fitting của A6 (@def:talg-fitting-ideal) ghi lại các hạng này cho mọi iđêan nguyên tố cùng một lúc.
 
 ::: proposition prop:lclz-fitting-generators (Iđêan Fitting đếm số phần tử sinh địa phương)
 Cho $M$ là một $A$-môđun hữu hạn sinh, $\mathfrak{p}$ là một iđêan nguyên tố và $j \ge 0$. Khi đó $M_{\mathfrak{p}}$ được sinh bởi $j$ phần tử đúng khi $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$.
 :::
 
-Chứng minh là @exr:lclz-fitting-generators. Nó có hai bước. Phép địa phương hóa bảo toàn một biểu diễn, nên $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$, và theo @lem:lclz-ideals iđêan này bằng $A_{\mathfrak{p}}$ đúng khi $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$. Trên một vành địa phương, ta biểu diễn $M$ trên một hệ phần tử sinh tối tiểu. Khi đó mọi quan hệ đều có hệ số trong $\mathfrak{m}$, nên các iđêan Fitting có chỉ số nhỏ hơn số phần tử sinh ít nhất đều nằm trong $\mathfrak{m}$.
+::: lean prop:lclz-fitting-generators
+:::
+
+Chứng minh là @exr:lclz-fitting-generators. Nó có hai bước. Phép địa phương hóa bảo toàn một trình bày, nên $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$, và theo @lem:lclz-ideals iđêan này bằng $A_{\mathfrak{p}}$ đúng khi $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$. Trên một vành địa phương, ta trình bày $M$ trên một hệ phần tử sinh tối tiểu. Khi đó mọi quan hệ đều có hệ số trong $\mathfrak{m}$, nên các iđêan Fitting có chỉ số nhỏ hơn số phần tử sinh ít nhất đều nằm trong $\mathfrak{m}$.
 
 Với $j = 0$, điều này nói rằng $M_{\mathfrak{p}} = 0$ đúng khi $\operatorname{Fitt}_0(M) \not\subseteq \mathfrak{p}$. Vậy $\operatorname{Supp} M = V(\operatorname{Fitt}_0(M))$, cùng một tập đóng với $V(\operatorname{Ann}(M))$ trong @thm:lclz-support. Hai iđêan này có thể khác nhau: A6, @prop:talg-fitting-annihilator, chỉ cho $\operatorname{Fitt}_0(M) \subseteq \operatorname{Ann}(M)$.
 
@@ -46,6 +52,9 @@ Với các $A$-môđun hữu hạn sinh $M$ và $N$, ta có $\operatorname{Supp}
 
 ::: proof
 Theo A6, @thm:injf-localization-tensor, $(M \otimes_A N)_{\mathfrak{p}} \cong M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} N_{\mathfrak{p}}$. Đặt $k = k(\mathfrak{p})$. Lấy tích tensor với $k$ và dùng tính kết hợp của tích tensor, ta được $(M_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} k) \otimes_k (N_{\mathfrak{p}} \otimes_{A_{\mathfrak{p}}} k)$, một tích tensor của hai không gian vectơ. Nó khác không đúng khi cả hai thừa số đều khác không. Theo @prop:lclz-generators, một thừa số bằng $0$ đúng khi môđun tương ứng bằng $0$ tại $\mathfrak{p}$, và điều tương tự đúng cho $M_{\mathfrak{p}} \otimes N_{\mathfrak{p}}$, một môđun hữu hạn sinh.
+:::
+
+::: lean cor:lclz-support-tensor
 :::
 
 Chẳng hạn $\mathbb{Z}/4 \otimes \mathbb{Z}/6 \cong \mathbb{Z}/2$, với giá $\{(2)\} = V(4) \cap V(6)$. Khi không hữu hạn sinh, điều này sai: $\mathbb{Q} \otimes \mathbb{Z}/2 = 0$, dù cả hai giá đều chứa $(2)$.

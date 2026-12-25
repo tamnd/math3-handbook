@@ -1,17 +1,20 @@
 ---
 title: "Tìm kiếm không bị chặn"
 source: content/F5-computability/04-partial-recursive/01-murec-minimization.md
-source_hash: "c692e897"
+source_hash: "52b8c3a0"
 translator: agent
 reviewed_by: ""
 ---
 
-Cực tiểu hóa bị chặn của Chương 3 tìm số $y \le z$ nhỏ nhất có một tính chất, và báo $z + 1$ khi không có số nào. Nó luôn dừng. Nhiều phép tìm kiếm trong toán học không có cận nào được biết trước: số $y$ nhỏ nhất với $y^2 > x$ có cận $x$, nhưng phản ví dụ nhỏ nhất cho một giả thuyết thì không có cận nào. Bỏ cận đi, và phép tìm kiếm có thể chạy mãi.
+Cực tiểu hóa bị chặn của Chương 3 tìm số $y \le z$ nhỏ nhất có một tính chất, và báo $z + 1$ khi không có số nào. Nó luôn dừng. Nhiều phép tìm kiếm trong toán học không có cận nào được biết trước: số $y$ nhỏ nhất với $y^2 > x$ có cận $x + 1$, nhưng phản ví dụ nhỏ nhất cho một giả thuyết thì không có cận nào. Bỏ cận đi, và phép tìm kiếm có thể chạy mãi.
 
 ::: definition def:murec-minimization (Phép cực tiểu hóa)
 Cho $f \colon \mathbb{N}^{k + 1} \rightharpoonup \mathbb{N}$ là một hàm bộ phận. **Phép cực tiểu hóa** của $f$ là hàm bộ phận $\mathbb{N}^k \rightharpoonup \mathbb{N}$
 $$ x \mapsto \mu y \, [\, f(x, y) = 0 \,], $$ {#eq:murec-mu}
 mà giá trị tại $x = (x_1, \dots, x_k)$ là số $y$ sao cho $f(x, y) = 0$ và $f(x, z)$ xác định và khác không với mọi $z < y$. Nếu không có số $y$ như vậy thì giá trị không xác định. Với một quan hệ $P \subseteq \mathbb{N}^{k + 1}$ ta viết $\mu y \, [\, P(x, y) \,]$ cho $\mu y \, [\, \overline{\operatorname{sg}}(\chi_P(x, y)) = 0 \,]$, số $y$ nhỏ nhất với $P(x, y)$.
+:::
+
+::: lean def:murec-minimization
 :::
 
 Toán tử $\mu$ còn được gọi là toán tử μ, hay phép tìm kiếm không bị chặn. Giá trị được tìm bằng thuật toán hiển nhiên: lần lượt tính $f(x, 0)$, $f(x, 1)$, $f(x, 2)$, và cứ thế, và dừng ở giá trị $0$ đầu tiên. Định nghĩa nói chính xác thuật toán này trả về gì. Giá trị của nó không xác định trong hai trường hợp, được vẽ trong @fig:murec-search:

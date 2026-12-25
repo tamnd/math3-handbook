@@ -1,7 +1,7 @@
 ---
 title: "Khi các giả định không thỏa"
 source: content/P2-statistics/12-normal-linear-model/09-nlm-robustness.md
-source_hash: "86c51acf"
+source_hash: "7b274594"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mô hình tuyến tính chuẩn đưa ra ba giả định về các sai số: k�
 
 Với mẫu lớn, phân phối chính xác quay lại dưới dạng một giới hạn. Ước lượng $\hat{\boldsymbol{\beta}} - \boldsymbol{\beta} = G X^{\mathsf T}\boldsymbol{\varepsilon}$ là một tổng có trọng số của các sai số độc lập, và một định lý giới hạn trung tâm làm nó gần chuẩn khi không có trọng số đơn lẻ nào áp đảo. Các trọng số được đo bằng các [[hat-value|giá trị mũ]] $h_{ii}$.
 
-::: proposition prop:nlm-large-sample (Kiểm định F với mẫu lớn)
+::: proposition prop:nlm-large-sample (Kiểm định F với mẫu lớn) {lean="none: chứng minh cần định lý giới hạn trung tâm cho các mảng tam giác trong nhiều chiều, mà Mathlib không có"}
 Giả sử các sai số độc lập và cùng phân phối với kỳ vọng 0 và phương sai hữu hạn $\sigma^2$, và thiết kế thay đổi theo $n$ sao cho $\max_i h_{ii} \to 0$ khi $n \to \infty$, với $p$ và $C$ cố định. Khi đó dưới $H_0 : C\boldsymbol{\beta} = \mathbf{0}$, thống kê $qF$ hội tụ theo phân phối về $\chi^2(q)$, và kiểm định $F$ mức $\alpha$ có xác suất bác bỏ tiến về $\alpha$.
 :::
 
@@ -39,6 +39,9 @@ $$ E\hat V = G\Big(\sum_{i=1}^n E(e_i^2)\,\mathbf{x}_i\mathbf{x}_i^{\mathsf T}\B
 ::: proof
 1. Vì $(I - H)X = 0$, $\mathbf{e} = (I - H)\boldsymbol{\varepsilon}$, nên $e_i = \sum_j(\delta_{ij} - h_{ij})\varepsilon_j$, trong đó $\delta_{ij}$ bằng 1 khi $i = j$ và bằng 0 trong các trường hợp khác. Các $\varepsilon_j$ độc lập với kỳ vọng 0, nên $E\,e_i^2 = \sum_j(\delta_{ij} - h_{ij})^2\sigma_j^2$, đó chính là công thức. Với các phương sai bằng nhau, nó bằng $\sigma^2(1 - 2h_{ii} + \sum_j h_{ij}^2) = \sigma^2(1 - h_{ii})$, vì $\sum_j h_{ij}^2 = (H^2)_{ii} = h_{ii}$.
 2. Ma trận $\hat V$ tuyến tính theo các số $e_i^2$, với các hệ số ma trận cố định. Hãy lấy kỳ vọng của từng số hạng.
+:::
+
+::: lean prop:nlm-sandwich
 :::
 
 Khi mọi $h_{ij}$ nhỏ, $E\,e_i^2$ gần $\sigma_i^2$, và $\hat V$ gần giá trị thật về trung bình. Dưới các điều kiện của @prop:nlm-large-sample với các phương sai không bằng nhau nhưng bị chặn, các khoảng $\hat\beta_j \pm z_{\alpha/2}\sqrt{\hat V_{jj}}$ có độ phủ gần $1 - \alpha$ khi $n$ lớn, dù cấu trúc của các phương sai thế nào. Halbert White chứng minh một kết quả loại này vào năm 1980 và cùng với nó đưa ra một kiểm định cho các phương sai không bằng nhau [@white1980].

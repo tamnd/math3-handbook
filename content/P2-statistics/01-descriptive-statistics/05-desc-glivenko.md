@@ -15,6 +15,9 @@ Let $X_1, X_2, \ldots$ be i.i.d. with the distribution function $F$, and let $F_
 $$ \sup_{x \in \mathbb{R}} \lvert F_n(x) - F(x) \rvert \to 0 \quad \text{almost surely.} $$
 :::
 
+::: lean thm:desc-glivenko-cantelli
+:::
+
 The statement is the **Glivenko-Cantelli theorem**. The proof needs one idea: a distribution function cannot change much between two points of a fine grid on its vertical axis. So it is enough to control $F_n$ at finitely many points, and @thm:desc-ecdf-pointwise does that. @fig:desc-glivenko-grid shows the grid.
 
 ::: figure fig:desc-glivenko-grid {fig=p2-desc-glivenko-grid width=1}
@@ -42,7 +45,7 @@ The proof uses no property of $F$ beyond those of every distribution function. W
 
 The proof gives no rate. @prop:desc-ecdf-moments says that at one point the error is of the order $\frac{1}{\sqrt n}$. A bound for the supremum came in 1956 from Aryeh Dvoretzky, Jack Kiefer and Jacob Wolfowitz, with an unknown constant [@dvoretzky1956]. Pascal Massart found the best constant in 1990 [@massart1990].
 
-::: theorem thm:desc-dkw (The inequality of Dvoretzky, Kiefer and Wolfowitz)
+::: theorem thm:desc-dkw (The inequality of Dvoretzky, Kiefer and Wolfowitz) {lean="none: Mathlib has no inequality of Dvoretzky, Kiefer and Wolfowitz and no empirical process; the proof is long"}
 Let $X_1, \ldots, X_n$ be an i.i.d. sample from any distribution function $F$. For every $\varepsilon > 0$,
 $$ \mathbb{P}\Bigl( \sup_{x \in \mathbb{R}} \lvert F_n(x) - F(x) \rvert > \varepsilon \Bigr) \le 2 e^{-2 n \varepsilon^2} . $$
 :::

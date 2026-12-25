@@ -12,6 +12,9 @@ Why keep the point $(0)$, which is not maximal? A ring map $\varphi : A \to B$ p
 Let $A$ be a commutative ring. The **prime spectrum** of $A$ is the set $\operatorname{Spec} A$ of the prime ideals of $A$. We call its elements the points of $\operatorname{Spec} A$, and we write them as $\mathfrak{p}$, $\mathfrak{q}$, or $\mathfrak{m}$ for a maximal ideal. The value of $f \in A$ at $\mathfrak{p}$ is the image $f(\mathfrak{p})$ of $f$ in the domain $A/\mathfrak{p}$, read inside the field of fractions of $A/\mathfrak{p}$. The element $f$ vanishes at $\mathfrak{p}$ when $f(\mathfrak{p}) = 0$, that is, when $f \in \mathfrak{p}$.
 :::
 
+::: lean def:prsp-spectrum
+:::
+
 The field of fractions of $A/\mathfrak{p}$ is the residue field at $\mathfrak{p}$. At a maximal ideal $\mathfrak{m}$ it is the field $A/\mathfrak{m}$ itself (A4, @thm:rquo-prime-maximal). In this chapter all rings are commutative with $1$. The zero ring has no prime ideals, so its spectrum is empty. Every other ring has a maximal ideal (A4, @prop:rquo-maximal-exists), so its spectrum is not empty.
 
 @fig:prsp-spec-z draws $\operatorname{Spec}\mathbb{Z}$ as a line of dots, one for each prime number, with one more point $(0)$ spread out over the line. @fig:prsp-spec-cx draws $\operatorname{Spec}\mathbb{C}[x]$ as the complex line with the extra point $(0)$. Section 1.4 shows why $(0)$ stands apart: the closure of the point $(0)$ is the whole spectrum, so we call it the generic point. For now, notice that $f$ vanishes at $(0)$ only when $f = 0$.

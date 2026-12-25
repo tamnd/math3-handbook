@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.89pt" height="132.69pt" viewBox="0 0 317.89 132.69">
 <!-- figure n8-ftr-riemann-lebesgue from figs/N8/n8-ftr-riemann-lebesgue.py, function riemann_lebesgue; fig:ftr-riemann-lebesgue -->
-<metadata id="m3-figure">{"name": "n8-ftr-riemann-lebesgue", "source": "figs/N8/n8-ftr-riemann-lebesgue.py", "function": "riemann_lebesgue", "labels": ["fig:ftr-riemann-lebesgue"], "sha256": "f31abbe4421de5dfc9dbafa60641976ef603799883ad0b2bc40c12a6737f6fd6", "alt": "The curve sin(pi xi)/(pi xi) for xi from 0 to 10: it starts at 1, crosses zero at every integer, and its waves shrink slowly between the dashed curves 1/(pi xi) and -1/(pi xi). At xi = 9.5 the wave still has the height 0.0335."}</metadata>
+<metadata id="m3-figure">{"name": "n8-ftr-riemann-lebesgue", "source": "figs/N8/n8-ftr-riemann-lebesgue.py", "function": "riemann_lebesgue", "labels": ["fig:ftr-riemann-lebesgue"], "sha256": "233614907fb96a991277d96ecb1ab0a300f2f819a026e403dc86232644f51f0b", "alt": "The curve sin(pi xi)/(pi xi) for xi from 0 to 10: it starts at 1, crosses zero at every integer, and its waves shrink slowly between the dashed curves 1/(pi xi) and -1/(pi xi). At xi = 9.5, marked by a dot, the value is still -0.0335."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

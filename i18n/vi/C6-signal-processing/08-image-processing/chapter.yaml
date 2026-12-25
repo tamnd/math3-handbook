@@ -1,0 +1,9 @@
+title: "Xử lý ảnh"
+budget: 28
+concepts: [digital-image, pixel, separable-filter, gaussian-filter, scale-space, edge-detection, histogram-equalization, median-filter, deconvolution, discrete-total-variation, total-variation-denoising, dct-type-two, karhunen-loeve-transform, transform-coding, radon-transform, filtered-back-projection]
+figures: [c6-imgp-edges, c6-imgp-masks, c6-imgp-separable, c6-imgp-median, c6-imgp-deblurring, c6-imgp-total-variation, c6-imgp-cosines, c6-imgp-jpeg, c6-imgp-back-projection]
+sources: [mallat2009, natterer2001, radon1917, cormack1963, ramachandran1971, hounsfield1973, ahmed1974, marrhildreth1980, witkin1983, canny1986, rudinosherfatemi1992, wallace1992, chambolle2004, beckteboulle2009, mathlib2026]
+source: content/C6-signal-processing/08-image-processing/chapter.yaml
+source_hash: "63c877f3"
+translator: agent
+reviewed_by: ""

@@ -12,12 +12,18 @@ $$ F(U, V) = \tfrac12 \lVert P_\Omega(Y - U V^{\mathsf T}) \rVert_F^2 + \tfrac{\
 **Alternating least squares**, or **ALS**, starts from $V_0$ and repeats: $U_{t+1}$ minimizes $F(\cdot, V_t)$, then $V_{t+1}$ minimizes $F(U_{t+1}, \cdot)$.
 :::
 
+::: lean def:mcp-als
+:::
+
 For fixed $V$, the function $F(U, V)$ is a sum over the rows of $U$. Let $\Omega_i = \{ j : (i, j) \in \Omega \}$, let $V_i$ hold the rows $j \in \Omega_i$ of $V$, and let $y_i$ hold the entries $Y_{ij}$, $j \in \Omega_i$.
 
 ::: proposition prop:mcp-als-ridge (Each row is a ridge regression)
 For fixed $V$, the minimizer of $F(\cdot, V)$ is unique, and its row $i$ is
 $$ u_i = (V_i^{\mathsf T} V_i + \lambda I)^{-1} V_i^{\mathsf T} y_i , $$
 the ridge regression of $y_i$ on the rows of $V_i$ with the penalty $\lambda$. The same holds for $V$ with $U$ fixed, with the columns of $Y$ in place of the rows.
+:::
+
+::: lean prop:mcp-als-ridge
 :::
 
 The proof is @exr:mcp-als-ridge. Ridge regression is @prop:ols-ridge-svd of P2, and Chapter 4 of this volume studies it. A row with no samples gets $u_i = 0$.
@@ -44,6 +50,9 @@ Let $f$ be @eq:mcp-objective with the same $\lambda$. Then:
 
 ::: proof
 Part 1: each half step minimizes $F$ over one factor with the other fixed, so it does not increase $F$, and $F \ge 0$. Part 2: the proof of @thm:mcp-variational shows $\lVert U V^{\mathsf T} \rVert_* \le \frac12 (\lVert U \rVert_F^2 + \lVert V \rVert_F^2)$ for all $U$ and $V$, so $F(U, V) \ge f(U V^{\mathsf T})$. Part 3: for $U = [U_z \Sigma^{1/2}, 0]$ and $V = [V_z \Sigma^{1/2}, 0]$ from the SVD of $\hat Z$, equality holds in @eq:mcp-variational, so $F(U, V) = f(\hat Z) = f^*$.
+:::
+
+::: lean thm:mcp-als-descent
 :::
 
 So for $k$ at least the rank of the solution, the problem in the factors has the same least value as the convex problem. But $F$ is not convex, and ALS may stop at a point that is not a minimizer. Ge, Lee and Ma studied a symmetric $d \times d$ matrix $M = Z Z^{\mathsf T}$ of rank $r$ and condition number $\kappa$, with incoherence $\mu$. They fit $U U^{\mathsf T}$ to the samples, with $U$ of $r$ columns and a penalty on the rows of $U$ of large norm. Each entry is observed independently with a probability $p$ of the order of a polynomial in $\mu$, $r$ and $\kappa$ times $\log^2 d / d$. They proved that then every local minimum is a global minimum, with high probability [@ge2016]. So local methods do not get stuck there, although nothing in this chapter proves it for $F$.

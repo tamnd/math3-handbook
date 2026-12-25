@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-smpl-prefilter.py in Vietnamese.
+# Alt: Hai đồ thị với thời gian từ -2.5 đến 2.5. Bên trái: một đường mảnh cho f, tức một sóng chậm có gợn nhanh, hàm trơn mà bộ lọc lý tưởng giữ lại, và hàm dựng từ các mẫu của f, đi qua các mẫu được đánh dấu nhưng có hình dạng khác. Bên phải: hai sai số. Khi không có bộ lọc, sai số lớn hơn.
+'(a)~$f$ and its two approximations': '(a)~$f$ và hai xấp xỉ của nó'
+"(b)~the two errors": "(b)~hai sai số"

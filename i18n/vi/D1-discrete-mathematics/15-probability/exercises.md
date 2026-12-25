@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/15-probability/exercises.md
-source_hash: "f3f713c8"
+source_hash: "cc3c9436"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,6 +85,9 @@ def expect {Ω : Type} [Fintype Ω] (p : Ω → ℚ) (X : Ω → ℚ) : ℚ := �
 2. Chứng minh `expect p (fun ω => c * X ω) = c * expect p X`. (Dùng `Finset.mul_sum`.)
 3. Với `A : Finset Ω`, chứng minh rằng kỳ vọng của biến chỉ thị `fun ω => if ω ∈ A then 1 else 0` là `∑ ω ∈ A, p ω`.
 4. Chứng minh nào trong ba chứng minh dùng các điều kiện $p \ge 0$ và $\sum p = 1$?
+:::
+
+::: lean exr:dp-lean-linearity
 :::
 
 ::: exercise exr:dp-coupon-tail {level=3}

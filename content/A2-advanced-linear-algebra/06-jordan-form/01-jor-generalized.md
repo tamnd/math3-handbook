@@ -8,6 +8,9 @@ The shear $\begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ has one eigenvalue, $1$
 Let $\lambda$ be in $F$. A **generalized eigenvector** of $T$ for $\lambda$ is a vector $v \neq 0$ with $(T - \lambda)^k v = 0$ for some $k \geq 1$.
 :::
 
+::: lean def:jor-generalized-eigenvector
+:::
+
 ::: definition def:jor-generalized-eigenspace (Generalized eigenspace)
 The **generalized eigenspace** of $T$ for $\lambda$ is
 $$ G_\lambda(T) = \{ v \in V : (T - \lambda)^k v = 0 \text{ for some } k \geq 1 \}. $$
@@ -26,6 +29,9 @@ If $\ker S^k = \ker S^{k+1}$ for some $k$, then $\ker S^{k+j} = \ker S^k$ for ea
 
 ::: proof
 If $S^k v = 0$, then $S^{k+1} v = S(S^k v) = 0$. So the kernels grow. Let $\ker S^k = \ker S^{k+1}$, and let $S^{k+2} v = 0$. Then $S^{k+1}(Sv) = 0$, so $Sv$ is in $\ker S^{k+1} = \ker S^k$. Thus $S^{k+1} v = S^k(Sv) = 0$, and $\ker S^{k+2} = \ker S^{k+1}$. Induction on $j$ gives the second claim. While the chain grows, each step adds at least $1$ to the dimension, and the dimension is at most $n$. So the chain grows at most $n$ times, and $\ker S^n = \ker S^{n+1}$.
+:::
+
+::: lean lem:jor-kernel-chain
 :::
 
 So $G_\lambda(T) = \ker (T - \lambda)^n$ with $n = \dim V$. For a computation, we compute the ranks $r_k = \operatorname{rank}(A - \lambda I)^k$ until two in a row are equal. Then $\dim \ker (A - \lambda I)^k = n - r_k$.
@@ -58,6 +64,9 @@ Let $\lambda$ be in $F$, and let $G = G_\lambda(T)$.
 2. $(T - \lambda)^n$ is $0$ on $G$.
 3. Let $v$ be in $G$ with $(T - \mu) v = 0$. Then $(T - \lambda) v = (\mu - \lambda) v$, so $0 = (T - \lambda)^n v = (\mu - \lambda)^n v$. Since $\mu \neq \lambda$, $v = 0$. So $T - \mu$ is injective on the finite-dimensional invariant subspace $G$, and therefore invertible on it.
 4. If $\lambda$ is an eigenvalue, its eigenvectors lie in $G$. Conversely, let $v \neq 0$ be in $G$, and let $k \geq 1$ be least with $(T - \lambda)^k v = 0$. Then $w = (T - \lambda)^{k-1} v \neq 0$ and $(T - \lambda) w = 0$, so $w$ is an eigenvector.
+:::
+
+::: lean prop:jor-generalized-invariant
 :::
 
 Part 3 says that a generalized eigenvector for $\lambda$ is not a generalized eigenvector for any other $\mu$. The generalized eigenspaces of distinct eigenvalues meet only at $0$.

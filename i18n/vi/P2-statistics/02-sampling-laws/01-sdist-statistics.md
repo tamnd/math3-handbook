@@ -1,7 +1,7 @@
 ---
 title: Thống kê và phân phối của chúng
 source: content/P2-statistics/02-sampling-laws/01-sdist-statistics.md
-source_hash: "af256b1d"
+source_hash: "6e87866e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Một mẫu là một danh sách các biến ngẫu nhiên $X_1, \ldots, X_n$. T
 Cho $X_1, \ldots, X_n$ là một mẫu. Một **thống kê** là một biến ngẫu nhiên $T = g(X_1, \ldots, X_n)$, trong đó $g$ là một hàm cố định từ $\mathbb{R}^n$ vào $\mathbb{R}^m$ không phụ thuộc vào các tham số chưa biết.
 :::
 
+::: lean def:sdist-statistic
+:::
+
 Một thống kê là một số, hay một danh sách số, mà ta tính được ngay khi thấy dữ liệu. Trung bình mẫu và [[sample-variance|phương sai mẫu]] của Chương 1 (@def:desc-sample-variance) là các thống kê:
 $$ \overline{X} = \frac1n \sum_{i=1}^n X_i , \qquad S^2 = \frac{1}{n - 1} \sum_{i=1}^n (X_i - \overline{X})^2 . $$ {#eq:sdist-mean-variance}
 Giá trị lớn nhất $\max_i X_i$, trung vị và cặp $(\overline{X}, S^2)$ cũng vậy. Khi cần ghi cỡ mẫu, ta viết $\overline{X}_n$ và $S_n^2$. Hàm $g$ phải đo được; mọi hàm trong cuốn sách này đều đo được.
 
 ::: definition def:sdist-sampling-distribution (Phân phối mẫu)
 **Phân phối mẫu** của một thống kê $T$ là phân phối của $T$ xem như một biến ngẫu nhiên: các xác suất $\mathbb{P}(T \in B)$ với các tập giá trị $B$.
+:::
+
+::: lean def:sdist-sampling-distribution
 :::
 
 Phân phối mẫu phụ thuộc vào phân phối của mẫu và vào $n$. Với một phân phối cố định, nó cho biết $T$ thay đổi thế nào từ mẫu này sang mẫu khác.
@@ -44,6 +50,9 @@ Kỳ vọng có tính tuyến tính, nên $\mathbb{E}[\overline{X}] = \frac1n \s
 $$ \operatorname{Var}(\overline{X}) = \frac{1}{n^2} \sum_{i=1}^n \operatorname{Var}(X_i) = \frac{n\sigma^2}{n^2} = \frac{\sigma^2}{n} . $$
 :::
 
+::: lean prop:sdist-mean-of-mean
+:::
+
 P1 đã gặp kết quả này ở @ex:jd-sample-mean. Độ lệch chuẩn của $\overline{X}$ là $\frac{\sigma}{\sqrt n}$, sai số chuẩn của trung bình. Để sai số chuẩn giảm một nửa, Lan phải cân số bao gấp bốn lần.
 
 ::: proposition prop:sdist-unbiased-s2 (Phương sai mẫu không chệch)
@@ -54,6 +63,9 @@ Cho $X_1, \ldots, X_n$ là i.i.d. với phương sai $\sigma^2 < \infty$, và ch
 Gọi $\mu$ là kỳ vọng. Viết $X_i - \mu = (X_i - \overline{X}) + (\overline{X} - \mu)$, bình phương, rồi cộng theo $i$. Các số hạng chéo có tổng $2(\overline{X} - \mu) \sum_i (X_i - \overline{X}) = 0$, vì $\sum_i (X_i - \overline{X}) = n\overline{X} - n\overline{X} = 0$. Vậy
 $$ \sum_{i=1}^n (X_i - \overline{X})^2 = \sum_{i=1}^n (X_i - \mu)^2 - n (\overline{X} - \mu)^2 . $$ {#eq:sdist-sum-squares}
 Lấy kỳ vọng. Mỗi $\mathbb{E}[(X_i - \mu)^2]$ bằng $\sigma^2$, và $\mathbb{E}[(\overline{X} - \mu)^2] = \operatorname{Var}(\overline{X}) = \frac{\sigma^2}{n}$ theo @prop:sdist-mean-of-mean. Vế phải có kỳ vọng $n\sigma^2 - \sigma^2 = (n - 1)\sigma^2$. Chia cho $n - 1$.
+:::
+
+::: lean prop:sdist-unbiased-s2
 :::
 
 Chứng minh giải thích số chia $n - 1$. Các độ lệch so với $\overline{X}$, vốn nằm ở giữa dữ liệu, trung bình nhỏ hơn các độ lệch so với $\mu$. Phần mất đi là một phương sai của $\overline{X}$ cho mỗi số hạng trong $n$ số hạng, tổng cộng là $\sigma^2$. Chương 3 gọi một ước lượng có kỳ vọng đúng là ước lượng không chệch.

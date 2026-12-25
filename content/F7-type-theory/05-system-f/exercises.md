@@ -46,6 +46,9 @@ Let $T = \exists Y.Y \times (Y \to \mathrm{Bool})$, a type of objects with a hid
 In the style of @sec:sysf-logic, define in Lean `ImpOr (A B : Prop) : Prop` and `ImpEx {α : Type} (P : α → Prop) : Prop` by the impredicative definitions of $\vee$ and $\exists$, prove `ImpOr A B ↔ A ∨ B` and `ImpEx P ↔ ∃ a, P a`, and check with `#print axioms` that the proofs use no axiom.
 :::
 
+::: lean exr:sysf-lean-connectives
+:::
+
 ::: exercise exr:sysf-erasure {level=3}
 1. Show that $|M[x := N]| = |M|[x := |N|]$ and $|M[X := B]| = |M|$.
 2. Show that a $\beta$-step $M \to_\beta N$ gives $|M| \to_\beta |N|$, and that a $\beta\forall$-step gives $|M| = |N|$.

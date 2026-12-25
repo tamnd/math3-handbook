@@ -15,9 +15,12 @@ An $m \times n$ integer matrix $H$ is in **Hermite normal form** when, for some 
 4. above each pivot the entries are reduced: $0 \leq h_{k j_i} < h_{i j_i}$ for $k < i$.
 :::
 
+::: lean def:pidm-hermite-form
+:::
+
 Conditions 1 and 2 make a staircase, so the entries below each pivot are $0$. The integer $r$ is the rank of $H$, and the nonzero rows are linearly independent. Over $\mathbb{Z}$ a pivot cannot be made $1$ by row moves in general, and condition 4 replaces "the entries above a pivot are $0$" by "they are remainders modulo the pivot".
 
-::: theorem thm:pidm-hermite (The Hermite normal form)
+::: theorem thm:pidm-hermite (The Hermite normal form) {lean="none: Mathlib has no Hermite normal form"}
 Let $A$ be an $m \times n$ integer matrix.
 
 1. There is an invertible integer matrix $U$ such that $H = UA$ is in Hermite normal form.
@@ -44,7 +47,7 @@ The second step is $R_3 - 5R_2$. The third changes the sign of $R_2$ and reduces
 
 ## The algorithm
 
-::: algorithm alg:pidm-hermite (The Hermite normal form)
+::: algorithm alg:pidm-hermite (The Hermite normal form) {lean="none: the proof that the method is correct rests on the Hermite normal form, which is not in Lean yet"}
 Input: an $m \times n$ integer matrix $A$. Output: $H$ in Hermite normal form and an invertible $U$ with $H = UA$, and the rank $r$.
 
 1. $H \gets A$, $U \gets I_m$, $r \gets 0$
@@ -100,7 +103,7 @@ In $\mathbb{Z}^3$ the same count works with upper triangular matrices. @exr:pidm
 
 The Smith normal form solves linear equations in integers. Let $R$ be a principal ideal domain, $A$ an $m \times n$ matrix over $R$ and $b \in R^m$. We look for all $x \in R^n$ with $Ax = b$.
 
-::: theorem thm:pidm-integer-systems (Linear systems over a principal ideal domain)
+::: theorem thm:pidm-integer-systems (Linear systems over a principal ideal domain) {lean="none: this library has not stated the divisibility test and the form of the solutions yet"}
 Let $D = PAQ$ be the Smith normal form of $A$, with nonzero diagonal entries $d_1, \dots, d_r$, and let $c = Pb$.
 
 1. The system $Ax = b$ has a solution in $R^n$ exactly when $d_i \mid c_i$ for $i \leq r$ and $c_i = 0$ for $r < i \leq m$.
@@ -124,7 +127,7 @@ $$ x = Q y = (-4, 3, 0) + t\,(1, -2, 1), \qquad t \in \mathbb{Z} . $$
 Over $\mathbb{Q}$ the system has a solution for every $b$, since $A$ has rank $2$. Over $\mathbb{Z}$ the right side $b = (1, 0)$ has none, as $2x_1 + 4x_2 + 6x_3$ is even.
 :::
 
-::: algorithm alg:pidm-solve (Integer solutions of a linear system)
+::: algorithm alg:pidm-solve (Integer solutions of a linear system) {lean="none: the method needs the Smith form of an integer matrix as a product with invertible matrices, which Mathlib does not have"}
 Input: an $m \times n$ integer matrix $A$ and $b \in \mathbb{Z}^m$. Output: "no solution", or $x_0$ and a basis $q_{r+1}, \dots, q_n$ of the solutions of $Ax = 0$, as in @eq:pidm-solutions.
 
 1. compute $D = PAQ$ with @alg:snf-smith, and its rank $r$

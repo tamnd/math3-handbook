@@ -1,0 +1,5 @@
+title: Donsker's invariance principle
+budget: 32
+concepts: [donsker-invariance-principle, skorokhod-embedding]
+figures: [p4-dnsk-opening, p4-dnsk-compact, p4-dnsk-modulus, p4-dnsk-fdd, p4-dnsk-maximum, p4-dnsk-arcsine, p4-dnsk-skorokhod, p4-dnsk-embedding, p4-dnsk-lil, p4-dnsk-bridge]
+sources: [erdoskac1946, donsker1951, prokhorov1956, skorokhod1956, hartmanwintner1941, strassen1964, levy1948, billingsley1999, morters2010, usgs2026, mathlib2026]

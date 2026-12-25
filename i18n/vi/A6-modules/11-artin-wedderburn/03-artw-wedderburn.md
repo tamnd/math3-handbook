@@ -1,7 +1,7 @@
 ---
 title: Định lý Wedderburn
 source: content/A6-modules/11-artin-wedderburn/03-artw-wedderburn.md
-source_hash: "b3d556e5"
+source_hash: "aff4008f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các vành ma trận $M_n(D)$ là đơn và Artin trái. Năm 1908, Wedderburn c
 
 ::: theorem thm:artw-wedderburn (Định lý Wedderburn)
 Cho $R$ là một vành đơn Artin trái. Khi đó $R \cong M_n(D)$ với một vành chia $D$ và một số nguyên $n \geq 1$. Số nguyên $n$ là duy nhất, và $D$ là duy nhất sai khác một đẳng cấu.
+:::
+
+::: lean thm:artw-wedderburn
 :::
 
 Chứng minh gồm bốn bước (@fig:artw-wedderburn-plan). Vành $R$ có một iđêan trái tối tiểu $L$. Khi đó ${}_R R$ là tổng của các bản sao của $L$. Các tự đồng cấu của ${}_R R$ lập thành vành $R^{\mathrm{op}}$, và các tự đồng cấu của $L^n$ là các ma trận.
@@ -56,7 +59,7 @@ Vậy $\mathbb{H}_3 \cong M_2(\mathbb{F}_3)$. Điều tương tự đúng với 
 
 Năm 1965, Rieffel đưa ra một chứng minh dài một trang không dùng đến các môđun nửa đơn [@rieffel1965]. Cho $L$ là một iđêan trái khác không của một vành $R$, và đặt $E = \operatorname{End}_R(L)$. Khi đó $L$ là một $E$-môđun trái với $f \cdot x = f(x)$. Mỗi $r \in R$ cho ánh xạ $\lambda(r) : L \to L$, $x \mapsto rx$. Ánh xạ này giao hoán với mọi $f \in E$, nên $\lambda(r) \in \operatorname{End}_E(L)$, và $\lambda : R \to \operatorname{End}_E(L)$ là một đồng cấu vành.
 
-::: proposition prop:artw-rieffel (Định lý Rieffel)
+::: proposition prop:artw-rieffel (Định lý Rieffel) {lean="none: chứng minh của Rieffel cần một chuỗi bước với một iđêan hai phía, một lập luận dài mà Lean chưa có"}
 Cho $R$ là một vành đơn, $L$ là một iđêan trái khác không, và $E = \operatorname{End}_R(L)$. Khi đó $\lambda : R \to \operatorname{End}_E(L)$ là một đẳng cấu vành.
 :::
 

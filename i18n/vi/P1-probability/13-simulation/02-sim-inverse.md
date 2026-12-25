@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi ngược
 source: content/P1-probability/13-simulation/02-sim-inverse.md
-source_hash: "cb1bed54"
+source_hash: "32d15057"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Cho $F$ là một hàm phân phối.
 Phần 1 là @thm:quantile-transform: theo quy tắc đổi chỗ, $\mathbb{P}(X \le x) = \mathbb{P}(U \le F(x)) = F(x)$. Phần 2 được để lại cho @exr:sim-integral-transform.
 :::
 
+::: lean thm:inverse-transform
+:::
+
 Phần 2 được gọi là phép biến đổi tích phân xác suất. Nó cần tính liên tục của $F$: với một đồng xu có $X \in \{0, 1\}$, $F(X)$ chỉ nhận các giá trị $\frac12$ và 1. @sec:sim-testing dùng phần 2 để biến mọi phép kiểm định một bộ lấy mẫu liên tục thành một phép kiểm định các số đều.
 
 ::: algorithm alg:inverse-transform (Lấy mẫu bằng biến đổi ngược)
@@ -30,6 +33,9 @@ Phần 2 được gọi là phép biến đổi tích phân xác suất. Nó c�
 
 1. Rút $U$ đều trên $(0, 1)$. Nếu bộ sinh trả về 0, hãy rút lại.
 2. Trả về $F^{-1}(U)$.
+:::
+
+::: lean alg:inverse-transform
 :::
 
 Hàm Go `Inverse` của `examples/P1/sampling` chính là thuật toán này.

@@ -12,6 +12,9 @@ $$ D_n = \sup_x |F_n(x) - F_0(x)| . $$
 The **Kolmogorov-Smirnov test** of $H_0$: "the law is $F_0$" rejects for large $D_n$.
 :::
 
+::: lean def:perm-ks
+:::
+
 By the [[glivenko-cantelli-theorem|Glivenko-Cantelli theorem]], $D_n \to 0$ almost surely under $H_0$ (@thm:desc-glivenko-cantelli). Under another law $F$, $D_n$ tends to $\sup_x |F(x) - F_0(x)| > 0$. P1 stated that the law of $D_n$ under $H_0$ does not depend on $F_0$ (@prop:sim-ks-free) and left the proof as an exercise. Here is the proof, with a formula that computes $D_n$ in $n$ steps.
 
 ::: theorem thm:perm-ks-distribution-free (The statistic is free of $F_0$)
@@ -24,6 +27,9 @@ and $D_n$ has the law of the same expression with $F_0(X_{(i)})$ replaced by the
 Write $x_{(0)} = -\infty$ and $x_{(n+1)} = \infty$, with $F_0(x_{(0)}) = 0$ and $F_0(x_{(n+1)}) = 1$. On $[x_{(i)}, x_{(i+1)})$ the function $F_n$ equals $\frac in$, and $F_0$ increases from $F_0(x_{(i)})$ to its left limit $F_0(x_{(i+1)})$, by continuity. So the supremum of $|F_n - F_0|$ there is the larger of $|\frac in - F_0(x_{(i)})|$ and $|F_0(x_{(i+1)}) - \frac in|$. Each of $\pm(\frac in - F_0(x_{(i)}))$ and $\pm(F_0(x_{(i+1)}) - \frac in)$ is at most a term of the formula, since $F_0(x_{(i)}) - \frac in < F_0(x_{(i)}) - \frac{i-1}{n}$ and $\frac in - F_0(x_{(i+1)}) < \frac{i+1}{n} - F_0(x_{(i+1)})$. Conversely each term of the formula is a value or a left limit of $F_n - F_0$ or $F_0 - F_n$. So $D_n$ is the maximum of the terms.
 
 Let $U_i = F_0(X_i)$. For $u \in (0, 1)$, let $q = \max\{x : F_0(x) = u\}$, which exists since $F_0$ is continuous and tends to 0 and 1. Then $F_0(x) \le u$ exactly when $x \le q$, so $P(U_i \le u) = F_0(q) = u$: each $U_i$ is uniform on $[0, 1]$, and the $U_i$ are independent. Since $F_0$ is nondecreasing, $F_0(X_{(i)})$ is the $i$-th smallest of the $U_j$. So $D_n$ is the same function of $U_{(1)}, \dots, U_{(n)}$ for every continuous $F_0$.
+:::
+
+::: lean thm:perm-ks-distribution-free
 :::
 
 ```go file=examples/P2/rank/ks.go region=ks

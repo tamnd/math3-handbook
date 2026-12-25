@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/05-classification/exercises.md
-source_hash: "5457377a"
+source_hash: "d458d121"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Cho việc gọi một điểm của lớp $k$ là lớp $l$ tốn $C_{kl} \ge 0
 :::
 
 ::: exercise exr:clf-concave {level=2}
-Hãy chứng minh chiều ngược lại trong @prop:clf-concave: nếu $X$ không có hạng cột đầy đủ thì $\ell$ không lõm chặt. Khi đó các điểm cực đại trông như thế nào, nếu có?
+Hãy chứng minh chiều ngược lại trong @prop:clf-concave: nếu $X$ không có hạng cột đầy đủ thì $\ell$ không lõm ngặt. Khi đó các điểm cực đại trông như thế nào, nếu có?
 :::
 
 ::: exercise exr:clf-softmax-hessian {level=2}
@@ -59,6 +59,9 @@ import Mathlib.Analysis.SpecialFunctions.Sigmoid
 theorem clf_sigmoid_neg (x : ℝ) : Real.sigmoid (-x) = 1 - Real.sigmoid x := by
   sorry
 ```
+:::
+
+::: lean exr:clf-lean-sigmoid
 :::
 
 ::: exercise exr:clf-tumour-four {level=2 compute=true}

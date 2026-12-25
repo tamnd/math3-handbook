@@ -8,6 +8,9 @@ Every creative set is a copy of $K$. Post looked for an undecidable c.e. set tha
 A c.e. set $S$ is **simple** if $\overline{S}$ is infinite and $\overline{S}$ contains no infinite c.e. set. Equivalently, $\overline{S}$ is infinite and $S$ meets every infinite $W_e$.
 :::
 
+::: lean def:tdeg-simple
+:::
+
 A simple set is not decidable: if it were, $\overline{S}$ would be an infinite c.e. set inside $\overline{S}$. Let $W_{e, s}$ be the set of $x < s$ such that $P_e$ halts on $x$ within $s$ steps. For each $x$, "$x \in W_{e, s}$" is decidable in $e$, $x$ and $s$. Also $W_{e, s} \subseteq W_{e, s + 1}$, and $W_e$ is the union of the $W_{e, s}$.
 
 ::: algorithm alg:tdeg-simple (Post's simple set)
@@ -26,7 +29,7 @@ for x := 2*e + 1; x < s; x++ {
 }
 ```
 
-::: theorem thm:tdeg-post-simple (Post)
+::: theorem thm:tdeg-post-simple (Post) {lean="none: the proof is long and is left to a later pass"}
 The set $S$ built by @alg:tdeg-simple, run for all stages, is simple.
 :::
 
@@ -40,7 +43,7 @@ $S$ is c.e.: the stages are a computation, and $S$ is the set of numbers that th
 A run of `Simple` for $40$ stages. Row $e$ marks the members of $W_e$ below $16$, and the bar marks $2e$. The circled number is the member that $e$ puts into $S$, with the stage. Here $S = \{ 1, 6, 9 \}$.
 :::
 
-::: proposition prop:tdeg-simple-not-creative (Simple sets are not creative)
+::: proposition prop:tdeg-simple-not-creative (Simple sets are not creative) {lean="none: the proof is long and is left to a later pass"}
 A productive set has an infinite c.e. subset. So a simple set is not creative, and by @thm:tdeg-myhill-creative it is not m-complete: $K \not\le_m S$.
 :::
 

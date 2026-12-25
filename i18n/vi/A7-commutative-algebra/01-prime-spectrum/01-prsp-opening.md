@@ -1,7 +1,7 @@
 ---
 title: "Các điểm của một vành"
 source: content/A7-commutative-algebra/01-prime-spectrum/01-prsp-opening.md
-source_hash: "2d98eb41"
+source_hash: "adbbc581"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Vì sao lại giữ điểm $(0)$, vốn không tối đại? Một đồng cấ
 
 ::: definition def:prsp-spectrum (Phổ nguyên tố)
 Cho $A$ là một vành giao hoán. Ta gọi **phổ nguyên tố** của $A$ là tập $\operatorname{Spec} A$ gồm các iđêan nguyên tố của $A$. Ta gọi các phần tử của nó là các điểm của $\operatorname{Spec} A$, và viết chúng là $\mathfrak{p}$, $\mathfrak{q}$, hoặc $\mathfrak{m}$ cho một iđêan tối đại. Giá trị của $f \in A$ tại $\mathfrak{p}$ là ảnh $f(\mathfrak{p})$ của $f$ trong miền nguyên $A/\mathfrak{p}$, được đọc bên trong trường các thương của $A/\mathfrak{p}$. Phần tử $f$ triệt tiêu tại $\mathfrak{p}$ khi $f(\mathfrak{p}) = 0$, tức là khi $f \in \mathfrak{p}$.
+:::
+
+::: lean def:prsp-spectrum
 :::
 
 Trường các thương của $A/\mathfrak{p}$ là trường thặng dư tại $\mathfrak{p}$. Tại một iđêan tối đại $\mathfrak{m}$ nó chính là trường $A/\mathfrak{m}$ (A4, @thm:rquo-prime-maximal). Trong chương này mọi vành đều giao hoán và có $1$. Vành không không có iđêan nguyên tố nào, nên phổ của nó là rỗng. Mọi vành khác đều có một iđêan tối đại (A4, @prop:rquo-maximal-exists), nên phổ của nó khác rỗng.
@@ -43,7 +46,7 @@ Bây giờ lấy $A = \mathbb{Z}[x]$. Sau đây là một số iđêan nguyên t
 - Iđêan $(f)$ với mỗi $f \in \mathbb{Z}[x]$ bất khả quy có bậc dương, như $(x)$ hoặc $(x^2 + 1)$. Vì $\mathbb{Z}[x]$ là một miền phân tích duy nhất, một phần tử bất khả quy sinh ra một iđêan nguyên tố.
 - Iđêan $(p, f)$, với một số nguyên tố $p$ và một đa thức monic $f \in \mathbb{Z}[x]$ mà rút gọn $\bar{f}$ của nó theo môđun $p$ là bất khả quy. Ở đây $\mathbb{Z}[x]/(p, f) \cong \mathbb{F}_p[x]/(\bar{f})$ là một trường có $p^{\deg f}$ phần tử, nên $(p, f)$ là tối đại.
 
-Theo định lý tương ứng (A4, @thm:rquo-correspondence), các iđêan nguyên tố chứa một số nguyên tố $p$ là các tạo ảnh ngược của các iđêan nguyên tố của $\mathbb{Z}[x]/(p) \cong \mathbb{F}_p[x]$. Đó là $(p)$ và các iđêan $(p, f)$. Mumford vẽ chúng thành một đường thẳng đứng phía trên điểm $(p)$ của $\operatorname{Spec}\mathbb{Z}$, gọi là thớ trên $p$, như trong @fig:prsp-opening. Trên đường này $(p)$ là điểm tổng quát và các iđêan $(p, f)$ là các điểm đóng.
+Theo định lý tương ứng (A4, @thm:rquo-correspondence), các iđêan nguyên tố chứa một số nguyên tố $p$ là các nghịch ảnh ngược của các iđêan nguyên tố của $\mathbb{Z}[x]/(p) \cong \mathbb{F}_p[x]$. Đó là $(p)$ và các iđêan $(p, f)$. Mumford vẽ chúng thành một đường thẳng đứng phía trên điểm $(p)$ của $\operatorname{Spec}\mathbb{Z}$, gọi là thớ trên $p$, như trong @fig:prsp-opening. Trên đường này $(p)$ là điểm tổng quát và các iđêan $(p, f)$ là các điểm đóng.
 
 Một đa thức $g \in \mathbb{Z}[x]$ có bậc dương cho một đường cong, là tập các iđêan nguyên tố chứa $g$. Nếu $p$ không chia hết mọi hệ số của $g$, đường cong cắt thớ trên $p$ tại các điểm $(p, f)$ với $\bar{f}$ là một nhân tử bất khả quy của $\bar{g}$. Lấy $g = x^2 + 1$.
 
@@ -52,7 +55,7 @@ Một đa thức $g \in \mathbb{Z}[x]$ có bậc dương cho một đường con
 - Theo môđun $5$, $x^2 + 1 = (x - 2)(x - 3)$, và đường cong cắt thớ tại hai điểm $(5, x - 2)$ và $(5, x - 3)$.
 - Theo môđun $7$, $x^2 + 1$ không có nghiệm, và đường cong cắt thớ tại đúng một điểm $(7, x^2 + 1)$.
 
-Đây là ba cách một số nguyên tố hành xử trong các số nguyên Gauss, vì $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$. Số nguyên tố $2$ rẽ nhánh, $3$ và $7$ vẫn nguyên tố, còn $5 = (2 + i)(2 - i)$ phân rã. Chương 10 sẽ quay lại điều này.
+Đây là ba cách một số nguyên tố hành xử trong các số nguyên Gauss, vì $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$. Số nguyên tố $2$ phân nhánh, $3$ và $7$ vẫn nguyên tố, còn $5 = (2 + i)(2 - i)$ phân rã. Chương 10 sẽ quay lại điều này.
 
 Với $p$ nhỏ, một phép tìm kiếm trên các đa thức monic phân tích $\bar{g}$ và tìm ra các điểm này.
 
@@ -60,7 +63,7 @@ Với $p$ nhỏ, một phép tìm kiếm trên các đa thức monic phân tích
 Đầu vào: một đa thức $g \in \mathbb{Z}[x]$ và một số nguyên tố $p$. Đầu ra: các điểm đóng $(p, f)$ chứa $g$, mỗi điểm kèm bội của $\bar{f}$ trong $\bar{g}$, hoặc câu trả lời rằng $p$ chia hết mọi hệ số của $g$.
 
 1. Rút gọn các hệ số của $g$ theo môđun $p$ để được $h$. Nếu $h = 0$, báo rằng mọi điểm của thớ đều chứa $g$, và dừng.
-2. Nhân $h$ với nghịch đảo của hệ số dẫn đầu của nó, để $h$ là monic.
+2. Nhân $h$ với nghịch đảo của hệ số cao nhất của nó, để $h$ là monic.
 3. Với $d = 1, 2, \dots$ chừng nào $2d \le \deg h$, và với mỗi $f$ monic bậc $d$ trên $\mathbb{F}_p$: chia $h$ cho $f$ chừng nào phần dư còn bằng $0$, và ghi lại $f$ cùng số lần đó nếu nó dương.
 4. Nếu cuối cùng $\deg h > 0$, ghi lại $h$ với bội $1$.
 :::

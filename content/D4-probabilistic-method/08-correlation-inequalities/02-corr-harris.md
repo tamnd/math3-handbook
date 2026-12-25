@@ -29,6 +29,9 @@ The two displays give @eq:corr-harris.
 If $f$ and $g$ are decreasing, then $-f$ and $-g$ are increasing, and $\mathbb{E}[(-f)(-g)] \ge \mathbb{E}[-f] \, \mathbb{E}[-g]$ is @eq:corr-harris for $f$ and $g$. For two up-sets or two down-sets, take $f = \mathbf{1}_{\mathcal{A}}$ and $g = \mathbf{1}_{\mathcal{B}}$, so $fg = \mathbf{1}_{\mathcal{A} \cap \mathcal{B}}$. For @eq:corr-kleitman take each $p_i = 1/2$, so that $\mu_p(\mathcal{A}) = |\mathcal{A}|/2^n$, and multiply by $4^n$.
 :::
 
+::: lean thm:corr-harris
+:::
+
 @fig:corr-harris shows the two steps. The first uses the theorem on each half. The second compares the means of the two halves, which are in the same order for $f$ and for $g$. For $n = 1$ the first step is an equality, and the second is the whole proof: $\mathbb{E}[fg] - \mathbb{E}[f] \, \mathbb{E}[g] = p_1 (1 - p_1) \big(f(\{1\}) - f(\emptyset)\big)\big(g(\{1\}) - g(\emptyset)\big)$.
 
 ::: figure fig:corr-harris {fig=d4-corr-harris width=1}
@@ -43,6 +46,9 @@ Let $\mu_p$ be as in @thm:corr-harris, let $f$ be increasing and let $g$ be decr
 
 ::: proof
 The function $-g$ is increasing, so @thm:corr-harris gives $\mathbb{E}[f \cdot (-g)] \ge \mathbb{E}[f] \, \mathbb{E}[-g]$. Multiply by $-1$. For the families take $f = \mathbf{1}_{\mathcal{A}}$ and $g = \mathbf{1}_{\mathcal{D}}$.
+:::
+
+::: lean prop:corr-decreasing
 :::
 
 This explains @fig:corr-opening.
@@ -63,6 +69,9 @@ where $\mathcal{A}_i^c = \mathcal{P}([n]) \setminus \mathcal{A}_i$. The first in
 
 ::: proof
 We use induction on $k$; for $k = 1$ both are equalities. Let $k \ge 2$. The family $\mathcal{B} = \mathcal{A}_1 \cap \dots \cap \mathcal{A}_{k-1}$ is an up-set, so @thm:corr-harris gives $\mu_p(\mathcal{B} \cap \mathcal{A}_k) \ge \mu_p(\mathcal{B}) \, \mu_p(\mathcal{A}_k)$. The induction hypothesis bounds $\mu_p(\mathcal{B})$ from below. The same steps work for down-sets, since intersections of down-sets are down-sets. The complements $\mathcal{A}_i^c$ are down-sets with $\mu_p(\mathcal{A}_i^c) = 1 - \mu_p(\mathcal{A}_i)$, and this gives the second inequality.
+:::
+
+::: lean cor:corr-harris-product
 :::
 
 The second inequality bounds from below the probability that no $\mathcal{A}_i$ occurs. Unlike the local lemma (@thm:lll-general), it needs no condition on the dependencies. Chapter 9 uses it with Janson's inequality.

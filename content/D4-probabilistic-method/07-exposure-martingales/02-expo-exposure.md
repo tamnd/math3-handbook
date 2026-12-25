@@ -10,7 +10,7 @@ Throughout, the pairs of $[n]$ come in the order
 $$ \{1, 2\}, \ \{1, 3\}, \ \{2, 3\}, \ \{1, 4\}, \ \{2, 4\}, \ \{3, 4\}, \ \{1, 5\}, \ \dots , $$
 by the larger vertex first and then by the smaller one. Call them $e_1, \dots, e_N$. The first $\binom{i}{2}$ pairs are the pairs inside $[i]$. For a graph $G$ on $[n]$ let $I_j(G)$ be 1 if $e_j$ is an edge of $G$ and 0 if not.
 
-::: definition def:expo-exposure (Exposure martingales)
+::: definition def:expo-exposure (Exposure martingales) {lean="none: the exposure filtrations of `G(n, p)` need the coordinates of `binomialRandom`, not in Mathlib"}
 Let $f$ be a real function on the graphs with the vertex set $[n]$, and let $G = G(n, p)$.
 
 1. For $0 \le i \le N$ let $\mathcal{F}_i = \sigma(I_1(G), \dots, I_i(G))$ and $X_i = \mathbb{E}[f(G) \mid \mathcal{F}_i]$. The sequence $X_0, \dots, X_N$ is the **edge exposure martingale** of $f$.
@@ -21,7 +21,7 @@ Both are an **exposure martingale** of $f$. The space is finite, so the conditio
 $$ g_i(a) = \sum_{b \in \{0, 1\}^{N - i}} f(G_{a b}) \, p^{|b|} (1 - p)^{N - i - |b|} , $$ {#eq:expo-average}
 where $G_{ab}$ is the graph with the indicators $a_1, \dots, a_i, b_1, \dots, b_{N - i}$ and $|b|$ is the number of ones in $b$. Then $X_i = g_i(I_1(G), \dots, I_i(G))$, and $Y_i = X_{\binom{i}{2}}$.
 
-::: proposition prop:expo-doob-exposure (Exposure martingales are Doob martingales)
+::: proposition prop:expo-doob-exposure (Exposure martingales are Doob martingales) {lean="none: rests on def:expo-exposure"}
 Let $f$ and $G$ be as in @def:expo-exposure.
 
 1. $(X_i)$ is a martingale for the filtration $(\mathcal{F}_i)$, with $X_0 = \mathbb{E}[f(G)]$ and $X_N = f(G)$.
@@ -117,13 +117,16 @@ Let $f$ be a real function on the graphs with the vertex set $[n]$.
 2. $f$ is a **vertex Lipschitz function** if $|f(H) - f(H')| \le 1$ for all graphs $H$ and $H'$ that agree on every pair that does not contain a vertex $v$, for some $v \in [n]$.
 :::
 
+::: lean def:expo-lipschitz
+:::
+
 A vertex Lipschitz function is edge Lipschitz, since a pair contains a vertex. The number of edges is edge Lipschitz but not vertex Lipschitz for $n \ge 3$. The chromatic number is vertex Lipschitz: if $H$ and $H'$ agree off the vertex $v$, color $H' - v$ as $H - v$ and give $v$ a new color, so $\chi(H') \le \chi(H - v) + 1 \le \chi(H) + 1$. The same argument applies to the clique number and the independence number. These are [[lipschitz-map|Lipschitz maps]] with the constant 1 (N3, @def:mcont-lipschitz) for the distance that counts the pairs or the vertices in which two graphs differ.
 
 ## The bounded differences inequality
 
 The next theorem is the main tool of the chapter.
 
-::: theorem thm:expo-bounded-differences (The bounded differences inequality)
+::: theorem thm:expo-bounded-differences (The bounded differences inequality) {lean="none: McDiarmid's inequality is not in Mathlib; the martingale proof is long"}
 Let $\xi_1, \dots, \xi_N$ be independent random variables, where $\xi_k$ takes values in a finite set $\Omega_k$. Let $f \colon \Omega_1 \times \cdots \times \Omega_N \to \mathbb{R}$, and let $c_1, \dots, c_N \ge 0$ satisfy $|f(x) - f(x')| \le c_k$ whenever $x$ and $x'$ differ only in the coordinate $k$. Let $C = \sum_{k=1}^N c_k^2 > 0$ and $Z = f(\xi_1, \dots, \xi_N)$. Then for each $t > 0$,
 $$ \mathbb{P}(Z - \mathbb{E}Z \ge t) \le e^{-2t^2/C} \qquad \text{and} \qquad \mathbb{P}(Z - \mathbb{E}Z \le -t) \le e^{-2t^2/C} . $$ {#eq:expo-bounded-differences}
 :::
@@ -142,7 +145,7 @@ For a sum of independent variables with finitely many values, $\xi_k \in [a_k, b
 
 For a function of $G(n, p)$ there are two natural choices of the coordinates.
 
-::: corollary cor:expo-graph-lipschitz (Lipschitz functions of random graphs)
+::: corollary cor:expo-graph-lipschitz (Lipschitz functions of random graphs) {lean="none: rests on thm:expo-bounded-differences"}
 Let $G = G(n, p)$ with $n \ge 2$, let $N = \binom{n}{2}$, and let $\lambda > 0$.
 
 1. If $f$ is edge Lipschitz, then $\mathbb{P}\big( f(G) - \mathbb{E}f(G) \ge \lambda \sqrt{N} \big) \le e^{-2\lambda^2}$.

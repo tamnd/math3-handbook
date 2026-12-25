@@ -1,7 +1,7 @@
 ---
 title: Đa thức tổng quát
 source: content/A5-galois-theory/09-quintic/01-quin-general.md
-source_hash: "65db68f5"
+source_hash: "8f558783"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ có các hệ số trong $E$ và các nghiệm $t_1, \dots, t_n$ trong $F$. @fig
 
 Mỗi $\pi \in S_n$ hoán vị các biến, nên cho một tự đẳng cấu vành của $K[t_1, \dots, t_n]$ trên $K$. Nó mở rộng lên trường các thương bằng $\pi(p/q) = \pi(p)/\pi(q)$. Vậy $S_n$ tác động lên $F$ bằng các tự đẳng cấu trên $K$, và mỗi tự đẳng cấu đó cố định mọi $e_i$. Tự đẳng cấu của $\pi \neq 1$ di chuyển một $t_i$ nào đó, nên tác động này trung thành.
 
-::: theorem thm:quin-general-group (Nhóm của đa thức tổng quát)
+::: theorem thm:quin-general-group (Nhóm của đa thức tổng quát) {lean="none: Mathlib không tính nhóm Galois của đa thức tổng quát trên trường các hàm đối xứng, và phép tính này được để lại cho một lượt sau"}
 Cho $K$ là một trường, $F = K(t_1, \dots, t_n)$ và $E = K(e_1, \dots, e_n)$. Khi đó:
 
 1. $F$ là một trường phân rã của $f = \prod_i (x - t_i)$ trên $E$;
@@ -50,6 +50,9 @@ Phần 3 nói rằng các hệ số của $f$ hành xử như những chữ cái
 Cho $K$ là một trường và $s_1, \dots, s_n$ là các biến. **Đa thức tổng quát** bậc $n$ trên $K$ là
 $$ g = x^n - s_1x^{n-1} + s_2x^{n-2} - \dots + (-1)^ns_n $$
 trong $K(s_1, \dots, s_n)[x]$.
+:::
+
+::: lean def:quin-general-polynomial
 :::
 
 Theo phần 3 của @thm:quin-general-group, ánh xạ vành $K[s_1, \dots, s_n] \to K[e_1, \dots, e_n]$ với $s_i \mapsto e_i$ là toàn ánh và có hạt nhân 0. Nó là một đẳng cấu, nên mở rộng thành một đẳng cấu trường $K(s_1, \dots, s_n) \to E$ gửi $g$ thành $f$. Theo tính duy nhất của trường phân rã (@thm:splf-uniqueness), đa thức tổng quát $g$ có nhóm Galois $S_n$ trên $K(s_1, \dots, s_n)$. Các nghiệm của nó là $n$ phần tử mới $t_1, \dots, t_n$, và mọi hoán vị của chúng là một tự đẳng cấu.

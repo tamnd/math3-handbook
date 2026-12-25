@@ -1,7 +1,7 @@
 ---
 title: "AIC và BIC"
 source: content/C5-data-analysis/06-model-selection/04-msel-criteria.md
-source_hash: "203713d3"
+source_hash: "c9f97eba"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,9 +17,15 @@ Với mô hình đó, **tiêu chuẩn thông tin Akaike** là
 $$ \operatorname{AIC} = -2\ell(\hat\theta) + 2p . $$
 :::
 
+::: lean def:msel-aic
+:::
+
 ::: definition def:msel-bic (BIC)
 Với mô hình đó, **tiêu chuẩn thông tin Bayes** là
 $$ \operatorname{BIC} = -2\ell(\hat\theta) + p \log n . $$
+:::
+
+::: lean def:msel-bic
 :::
 
 Trong số nhiều mô hình, mỗi tiêu chuẩn chọn mô hình có giá trị nhỏ nhất. Với $n \ge 8$ ta có $\log n > 2$, nên BIC phạt mỗi tham số nặng hơn AIC và chọn các mô hình nhỏ hơn.
@@ -34,7 +40,7 @@ Cho dữ liệu $Y_1, \dots, Y_n$ độc lập với mật độ $g$, và cho m�
 $$ T(\hat\theta) = -2 n \, E_{Z}\big[\log f_{\hat\theta}(Z)\big] , $$
 trong đó $Z$ là một lần rút mới từ $g$, độc lập với dữ liệu. Giá trị $-2\ell(\hat\theta)$ ước lượng $T(\hat\theta)$ bằng chính dữ liệu đã chọn ra $\hat\theta$, nên nó quá nhỏ, như sai số huấn luyện.
 
-::: theorem thm:msel-aic (AIC ước lượng độ phân kỳ kỳ vọng)
+::: theorem thm:msel-aic (AIC ước lượng độ phân kỳ kỳ vọng) {lean="none: Mathlib không có tính chuẩn tiệm cận của các ước lượng hợp lý cực đại, cũng không có sự hội tụ theo phân phối của tỉ số hợp lý, mà khai triển của AIC cần"}
 Cho $g = f_{\theta_0}$ với $\theta_0$ là một điểm trong của một tập tham số $p$ chiều, và cho các điều kiện của dạng nhiều tham số của @thm:mle-asymptotic-normal trong @sec:mle-asymptotic được thỏa mãn. Giả sử thêm rằng $2\ell(\hat\theta) - 2\ell(\theta_0)$ và $T(\hat\theta) - T(\theta_0)$ có trung bình hữu hạn, và các trung bình này hội tụ về trung bình của các phân phối giới hạn của chúng. Khi đó
 $$ E\,T(\hat\theta) - E\big[-2\ell(\hat\theta)\big] \to 2p \qquad (n \to \infty) . $$
 :::
@@ -49,7 +55,7 @@ Theo quan điểm Bayes, mỗi mô hình $M$ có một tiên nghiệm $\pi$ trê
 $$ -2 \log m(y) = -2\ell(\hat\theta) + p \log n + O(1) . $$
 Vậy BIC bằng âm hai lần log hợp lý biên sai khác một số hạng bị chặn, và với các trọng số tiên nghiệm bằng nhau, mô hình có BIC nhỏ nhất có xác suất hậu nghiệm xấp xỉ lớn nhất.
 
-::: theorem thm:msel-bic-consistent (BIC tìm ra mô hình thật)
+::: theorem thm:msel-bic-consistent (BIC tìm ra mô hình thật) {lean="none: Mathlib không có tiệm cận của tỉ số hợp lý giữa các mô hình lồng nhau, tức định lý Wilks mà các giới hạn cho BIC và AIC dựa vào"}
 Cho $M_1 \subset M_2 \subset \cdots \subset M_K$ là các mô hình lồng nhau với $p_1 < \cdots < p_K$ tham số, mỗi mô hình thỏa mãn các điều kiện của dạng nhiều tham số của @thm:mle-asymptotic-normal. Cho dữ liệu là các lần rút độc lập từ một phân phối thuộc $M_{d}$ nhưng không thuộc $M_{d-1}$. Khi đó xác suất để BIC chọn $M_d$ tiến tới 1 khi $n \to \infty$. Nếu $d < K$, xác suất để AIC chọn một mô hình lớn hơn $M_d$ tiến tới một giới hạn dương.
 :::
 

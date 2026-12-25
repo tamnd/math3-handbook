@@ -10,6 +10,9 @@ An estimate needs a measure of its precision. By @thm:mle-asymptotic-normal, the
 The **observed information** of a sample is $J_n(\theta) = -\ell_n''(\theta)$, the curvature of the log-likelihood. At the MLE we write $J_n(\hat\theta)$. For a vector parameter, $J_n(\theta) = -\nabla^2 \ell_n(\theta)$ is minus the Hessian matrix.
 :::
 
+::: lean def:mle-observed-information
+:::
+
 The expected information $I_n(\theta) = E_\theta J_n(\theta)$ is the mean of the observed one, by @thm:mle-information-identity. Both lead to a [[standard-error|standard error]] of the MLE:
 $$ \operatorname{se}_I = \frac{1}{\sqrt{I_n(\hat\theta)}} , \qquad \operatorname{se}_J = \frac{1}{\sqrt{J_n(\hat\theta)}} . $$
 If $I$ is continuous and $\hat\theta_n$ is consistent, then $\frac{I(\hat\theta_n)}{I(\theta_0)} \to 1$ in probability. So $\frac{\hat\theta_n - \theta_0}{\operatorname{se}_I}$ tends to $\mathcal N(0, 1)$ by @thm:sdist-slutsky, and under the conditions of @thm:mle-asymptotic-normal the same holds for $\operatorname{se}_J$. Then
@@ -37,6 +40,9 @@ For the simulated sample with $n = 500$ and $\hat a = 2.623$, this gives $\opera
 ::: definition def:mle-profile (Profile likelihood)
 Let the parameter be $(\psi, \lambda)$, where $\psi$ is of interest and $\lambda$ is a nuisance parameter. The **profile likelihood** of $\psi$ is
 $$ \ell_p(\psi) = \sup_{\lambda} \ell_n(\psi, \lambda) . $$
+:::
+
+::: lean def:mle-profile
 :::
 
 The maximum of $\ell_p$ is at the MLE $\hat\psi$, since maximizing over $\lambda$ and then over $\psi$ is maximizing over both. In the gamma model, $n\,p(a)$ of @ex:mle-gamma-shape is the profile log-likelihood of the shape. Its curvature $n(\psi'(\hat a) - \frac{1}{\hat a})$ is the inverse of $(I_n^{-1})_{11}$ above. This holds in general: the curvature of the profile at its maximum gives the standard error that accounts for the nuisance parameters.

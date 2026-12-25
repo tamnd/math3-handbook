@@ -1,0 +1,112 @@
+---
+title: Exercises
+---
+
+In these exercises $k$ is a field and $P = k[x_1, \dots, x_n]$, with $x_1 > \dots > x_n$ and $x > y > z$ in every order unless another order of the variables is given.
+
+::: exercise exr:grob-order-quadrics {level=1}
+Write the six monomials of degree $2$ in $x, y, z$ from the largest to the smallest in lex, grlex and grevlex. Which two of the three lists are equal, and which monomials change places in the third?
+:::
+
+::: exercise exr:grob-two-remainders {level=1}
+Work in grlex. Write out all steps of the division of $x^2y + xy^2 + y^2$ by $xy - 1$ and $y^2 - 1$, in both orders of the list. Then divide $x^2y^2$ by the same two polynomials in both orders. Find an element of $(xy - 1, y^2 - 1)$ from the two remainders of $x^2y^2$.
+:::
+
+::: exercise exr:grob-leading {level=1}
+Let $I = (y - x^2, z - x^3)$. Find the leading terms of the two generators in lex and in grlex with $x > y > z$, and in lex with $z > y > x$. In which cases do they generate $\operatorname{in}(I)$?
+:::
+
+::: exercise exr:grob-well-ordered {level=2}
+1. Let $>$ be a total order on the monomials of $P$ with property 1 of @def:grob-monomial-order. Prove that $>$ is a well-order exactly when $x^\alpha \ge 1$ for every monomial $x^\alpha$.
+2. In $k[x, y]$ let $x^ay^b > x^cy^d$ when $a + b\sqrt{2} > c + d\sqrt{2}$. Show that this is a monomial order. Where does $y$ lie among the powers of $x$?
+:::
+
+::: exercise exr:grob-unique-remainder {level=2}
+Fix a monomial order and an ideal $I$ of $P$, and let $W$ be the $k$-span of the standard monomials.
+
+1. Show that $P = I \oplus W$, and that the remainder modulo $I$ is the projection of $P$ to $W$. So it is $k$-linear in $f$. Show also that $fg$ and the product of the remainders of $f$ and $g$ have the same remainder.
+2. Let $G$ be a finite set of nonzero elements of $I$. Suppose that every $f \in I$ has the remainder $0$ on division by $G$, for some order of $G$, which may depend on $f$. Show that $G$ is a Gröbner basis of $I$.
+:::
+
+::: exercise exr:grob-s-pair {level=2}
+Compute the S-polynomial of $xy - 1$ and $y^2 - 1$ in lex, and its remainder on division by the two polynomials. Why does it show that they are not a Gröbner basis of the ideal that they generate? For which $a, b \in k$ is $\{xy - a, y^2 - b\}$ a Gröbner basis?
+:::
+
+::: exercise exr:grob-reduced-example {level=2}
+Let $I = (xy - 1, y^2 - 1)$ in $k[x, y]$ with lex. Show that the reduced Gröbner basis is $\{x - y, y^2 - 1\}$. Find $\dim_k k[x, y]/I$, and the remainder modulo $I$ of $x^2y + xy^2 + y^2$, of $x + y + 1$ and of $2x + 1$.
+:::
+
+::: exercise exr:grob-node {level=2}
+Let $I = (x - t^2 + 1,\ y - t^3 + t)$ in $k[t, x, y]$. Find the reduced Gröbner basis in lex with $t > x > y$, and conclude that $I \cap k[x, y] = (x^3 + x^2 - y^2)$. Which two values of $t$ give the node of the curve $y^2 = x^3 + x^2$, if $2 \ne 0$ in $k$?
+:::
+
+::: exercise exr:grob-quotient {level=2}
+Let $I$ be an ideal of $P$ and let $f \in P$ be nonzero. Prove that $(I : f) = \{g/f : g \in I \cap (f)\}$, and that $h_1/f, \dots, h_s/f$ generate $(I : f)$ if $h_1, \dots, h_s$ generate $I \cap (f)$. Compute $(I : x)$ and $(I : y)$ for $I = (x^2, xy)$ in $k[x, y]$.
+:::
+
+::: exercise exr:grob-division {level=3}
+In @thm:grob-division the quotients are not unique. Let $f_1, \dots, f_s$ be nonzero. Prove that for every $f \in P$ there is exactly one choice of $q_1, \dots, q_s, r$ with $f = \sum_i q_i f_i + r$ and these two properties. No term of $r$ is divisible by any $\mathrm{LM}(f_i)$. For all $j < i$, no term of $q_i\,\mathrm{LM}(f_i)$ is divisible by $\mathrm{LM}(f_j)$. Conclude that the quotients and the remainder on division by a fixed list are $k$-linear in $f$.
+:::
+
+::: exercise exr:grob-criterion {level=3}
+Let $g_1, \dots, g_s \in P$ be nonzero, and let $L_{ij}$ be the least common multiple of $\mathrm{LM}(g_i)$ and $\mathrm{LM}(g_j)$. Call the pair $(i, j)$ *good* if $S(g_i, g_j) = \sum_l a_l g_l$ with $\mathrm{LM}(a_l g_l) < L_{ij}$ whenever $a_l \ne 0$.
+
+1. Show that a pair is good if $S(g_i, g_j)$ has a standard representation. Prove that $\{g_1, \dots, g_s\}$ is a Gröbner basis of $(g_1, \dots, g_s)$ if all pairs are good.
+2. Suppose that $\mathrm{LM}(g_l)$ divides $L_{ij}$, and that the pairs $(i, l)$ and $(l, j)$ are good. Prove that $(i, j)$ is good. For the five polynomials $g_1, \dots, g_5$ of @fig:grob-buchberger, find five pairs that need no check.
+:::
+
+::: exercise exr:grob-reduced {level=3}
+1. Let $G$ be a Gröbner basis of $I$. First remove an element $g$ as long as $\mathrm{LM}(g)$ is divisible by $\mathrm{LM}(g')$ for another $g' \in G$. Then replace the elements one after the other by their remainders on division by the others, and make them monic. Prove that the result is the reduced Gröbner basis.
+2. Decide whether $(y - x^2, z - x^3)$ and $(x^2 - y, xy - z)$ are equal in $k[x, y, z]$.
+3. Let $K$ be a field that contains $k$, and let $IK$ be the ideal of $K[x_1, \dots, x_n]$ generated by $I$. Prove that $I$ and $IK$ have the same reduced Gröbner basis, and that $IK \cap P = I$.
+:::
+
+::: exercise exr:grob-elimination {level=3}
+Let $0 < l < n$. A monomial order on $P$ has the *elimination property* for $l$ if every monomial that contains one of $x_1, \dots, x_l$ is larger than every monomial in $x_{l + 1}, \dots, x_n$.
+
+1. Show that @thm:grob-elimination holds for such an order and this $l$.
+2. Compare first the total degree in $x_1, \dots, x_l$, and in the case of equality use grevlex. Prove that this is a monomial order with the elimination property for $l$.
+3. The ideal $(y - x^2, z - x^3)$ has the reduced Gröbner basis $\{x^2 - y, xy - z, y^2 - xz\}$ in grevlex with $x > y > z$. Prove this. Compare its elements in $k[y, z]$ with the ideal $I_1$.
+:::
+
+::: exercise exr:grob-finite {level=3}
+Let $G$ be a Gröbner basis of an ideal $I \ne P$.
+
+1. Prove that $P/I$ has finite dimension over $k$ exactly when for each $i$ some power of $x_i$ is the leading monomial of an element of $G$.
+2. In this case prove that $I$ has at most $\dim_k P/I$ zeros in $\overline{k}^n$. For $m$ different points find polynomials over $\overline{k}$ that are $1$ at one of them and $0$ at the others.
+3. Find the zeros of $(x^3 - y^2, xy^2 - x)$ in $\overline{k}^2$, and compare their number with the dimension $8$ from @fig:grob-staircase. Assume that $6 \ne 0$ in $k$.
+:::
+
+::: exercise exr:grob-buchberger-thesis {level=4 source=buchberger1965}
+Read how Sections 5 and 6 of Buchberger's thesis come from all products of monomials to pairs of generators, and which pairs may be skipped.
+
+1. Prove his rule: if $\mathrm{LM}(f)$ and $\mathrm{LM}(g)$ have no common variable, then $S(f, g)$ has a standard representation by $f$ and $g$.
+2. The first example of the thesis is the ideal $(x^2 - 2y + x,\ xz - z,\ z^2 - 2z + y)$, of $\mathbb{Q}[x, y, z]$, with other names of the variables. Run the algorithm in grlex, and list the pairs that the rule skips. Find the reduced Gröbner basis and a basis of $\mathbb{Q}[x, y, z]/I$.
+:::
+
+::: exercise exr:grob-mayr-meyer {level=4 source=mayrmeyer1982}
+1. For $n \ge 2$ and $d \ge 2$ let $I = (x_1 - x_2^d,\ x_2 - x_3^d,\ \dots,\ x_{n - 1} - x_n^d)$. Find the reduced Gröbner bases in lex and in grevlex, and the largest degree in each.
+2. The degree in part 1 is exponential in $n$. Read how Mayr and Meyer force degrees that are doubly exponential in $n$. Compare their lower bound with the upper bound @eq:nlst-hermann.
+:::
+
+::: exercise exr:grob-compute {level=2 compute=true}
+Write a program for Buchberger's algorithm with rational coefficients. Compute the reduced Gröbner basis of $(y - x^2, z - x^3)$ in lex with $x > y > z$, and compare it with @eq:grob-cubic-lex. Then compute it in lex with $z > y > x$. Explain the difference in size.
+:::
+
+::: exercise exr:grob-lean {level=2 lean=true}
+Prove @thm:grob-division in Lean with Mathlib. There `m.degree f` is the exponent of $\mathrm{LM}(f)$ for the monomial order `m`, and it is $0$ for $f = 0$. The symbol `≼[m]` compares exponents in the order `m`, and `≤` on exponents means that one monomial divides the other.
+
+```lean
+import Mathlib
+
+open scoped MonomialOrder
+
+example (F σ : Type*) [Field F] (m : MonomialOrder σ) (s : ℕ)
+    (b : Fin s → MvPolynomial σ F) (hb : ∀ i, b i ≠ 0) (f : MvPolynomial σ F) :
+    ∃ (q : Fin s → MvPolynomial σ F) (r : MvPolynomial σ F),
+      f = ∑ i, q i * b i + r ∧
+      (∀ i, m.degree (b i * q i) ≼[m] m.degree f) ∧
+      ∀ c ∈ r.support, ∀ i, ¬ m.degree (b i) ≤ c := by
+  sorry
+```
+:::

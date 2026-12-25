@@ -12,6 +12,9 @@ $$ TM = \bigsqcup_{p \in M} T_pM = \{ (p, v) : p \in M , \ v \in T_pM \} , $$
 with the projection $\pi \colon TM \to M$, $\pi(p, v) = p$. The fibre $\pi^{-1}(p)$ is the tangent space $T_pM$.
 :::
 
+::: lean def:tgt-tangent-bundle
+:::
+
 We often write $v$ for $(p, v)$ when $p$ is clear. A chart gives coordinates on the part of $TM$ above it. Let $(U, \varphi) = (x^i)$ be a smooth chart of $M$. Each $v \in T_pM$ with $p \in U$ has the components $v^i = v(x^i)$ of @eq:tgt-components. Define
 $$ \tilde{\varphi} \colon \pi^{-1}(U) \to \varphi(U) \times \mathbb{R}^n , \qquad \tilde{\varphi}\Big( p, \sum_{i=1}^n v^i \frac{\partial}{\partial x^i}\Big|_p \Big) = \big( x^1(p), \dots, x^n(p), v^1, \dots, v^n \big) . $$ {#eq:tgt-natural-chart}
 This is the natural chart of $TM$ for the chart $(U, \varphi)$. It is a bijection, since the coordinate tangent vectors form a basis of each $T_pM$.
@@ -21,7 +24,7 @@ Let $M$ be a smooth $n$-manifold. Then $TM$ has exactly one topology and smooth 
 :::
 
 ::: proof
-We check the conditions of the chart lemma @thm:smf-chart-lemma for the natural charts of all smooth charts of $M$.
+We check the conditions of the chart lemma (@thm:smf-chart-lemma) for the natural charts of all smooth charts of $M$.
 
 1. Each $\tilde{\varphi}$ is one to one, with the open image $\varphi(U) \times \mathbb{R}^n$ in $\mathbb{R}^{2n}$.
 2. For two charts, $\tilde{\varphi}\big( \pi^{-1}(U) \cap \pi^{-1}(V) \big) = \varphi(U \cap V) \times \mathbb{R}^n$, which is open.
@@ -32,6 +35,9 @@ The entries of $D\tau(\mathbf{x})$ are smooth in $\mathbf{x}$, so this map is sm
 5. Let $\xi \ne \eta$ in $TM$. If $\pi(\xi) = \pi(\eta)$, one chart domain contains both. If not, $M$ is Hausdorff, so $\pi(\xi)$ and $\pi(\eta)$ lie in disjoint chart domains $U$ and $V$, and then $\pi^{-1}(U)$ and $\pi^{-1}(V)$ are disjoint.
 
 So $TM$ is a topological $2n$-manifold, and the natural charts form a smooth atlas. In the natural chart and $\varphi$, the local representative of $\pi$ is $(\mathbf{x}, \mathbf{v}) \mapsto \mathbf{x}$, which is smooth.
+:::
+
+::: lean thm:tgt-tangent-bundle
 :::
 
 The transition map @eq:tgt-bundle-transition is linear on each fibre. It moves the base point by $\tau$ and the vector by the matrix $D\tau(\mathbf{x})$. This is the pattern of a vector bundle, which Chapter 6 defines in general.
@@ -66,6 +72,9 @@ Let $F \colon M \to N$ be smooth. The map $dF \colon TM \to TN$, $dF(p, v) = \bi
 In natural charts, by @eq:tgt-differential-coordinates, the local representative of $dF$ is
 $$ (\mathbf{x}, \mathbf{v}) \mapsto \big( \hat{F}(\mathbf{x}), \, D\hat{F}(\mathbf{x}) \mathbf{v} \big) , $$
 which is smooth, since the entries of $D\hat{F}(\mathbf{x})$ are smooth. The composite rule is @thm:tgt-chain-rule at each point.
+:::
+
+::: lean prop:tgt-global-differential
 :::
 
 For example, the differential of the inclusion $\iota \colon S^2 \to \mathbb{R}^3$ is the map $TS^2 \to T\mathbb{R}^3 = \mathbb{R}^3 \times \mathbb{R}^3$ that sends $(\mathbf{p}, v)$ to $(\mathbf{p}, d\iota_{\mathbf{p}}(v))$. Its image is the set of pairs above, and this is the sense in which $TS^2$ is a set of $\mathbb{R}^6$. The differential of a rotation $A$ of $S^2$ is $(\mathbf{p}, \mathbf{v}) \mapsto (A\mathbf{p}, A\mathbf{v})$.

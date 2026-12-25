@@ -23,6 +23,9 @@ The package tests exactness of a sequence of maps between finite abelian groups 
 4. return true
 :::
 
+::: lean alg:abc-exact
+:::
+
 Step 2 applies $f_k$ to the $|A_k|$ elements of $A_k$ and $f_{k + 1}$ to the $|A_{k + 1}|$ elements of $A_{k + 1}$. So the cost is $O(|A_1| + \dots + |A_m|)$ evaluations of the matrices. A short exact sequence also needs $f_1$ mono and $f_m$ epi, which the methods `IsMono` and `IsEpi` test. Here is the loop.
 
 ```go file=examples/F6/abelian/abelian.go region=exact
@@ -42,6 +45,9 @@ An [[additive-functor|additive functor]] sends zero morphisms to zero morphisms,
 Let $F \colon \mathcal{A} \to \mathcal{B}$ be an additive functor between abelian categories. Then $F$ is a **left exact functor** if for each short exact sequence $0 \to A \to B \to C \to 0$ of $\mathcal{A}$ the sequence $0 \to F(A) \to F(B) \to F(C)$ is exact. It is a **right exact functor** if $F(A) \to F(B) \to F(C) \to 0$ is exact for each such sequence. It is an **exact functor** if it is left exact and right exact, that is if it sends short exact sequences to short exact sequences.
 :::
 
+::: lean def:abc-exact-functor
+:::
+
 A left exact functor sends each exact sequence $0 \to A \to B \to C$ to an exact sequence. Indeed $A \to B \to \operatorname{im}(B \to C) \to 0$ is short exact, and $\operatorname{im}(B \to C) \to C$ is mono. A left exact functor keeps monomorphisms, as the case $0 \to A \to B \to B/A \to 0$ shows. So $F(\operatorname{im}) \to F(C)$ is mono, and the kernel of $F(B) \to F(C)$ is $F(A)$. So a functor is left exact exactly when it keeps kernels. Dually, a functor is right exact exactly when it keeps cokernels.
 
 ::: theorem thm:abc-hom-left-exact (Hom-functors are left exact)
@@ -54,6 +60,9 @@ is an exact sequence of abelian groups, where $f_\ast(h) = f h$. If $A \xrightar
 The maps $f_\ast$ and $g_\ast$ are homomorphisms by bilinearity. Since $f$ is mono, $f h = f h'$ gives $h = h'$, so $f_\ast$ is injective. Since $g f = 0$, $g_\ast f_\ast = 0$, so the image of $f_\ast$ lies in the kernel of $g_\ast$. Let $h \colon X \to B$ with $g h = 0$. The morphism $f$ is a kernel of $g$, so $h = f u$ for some $u \colon X \to A$, and $h = f_\ast(u)$. So the kernel of $g_\ast$ lies in the image of $f_\ast$, and the sequence is exact.
 
 The second statement is the first for the abelian category $\mathcal{A}^{\mathrm{op}}$, where $C \to B \to A \to 0$ reverses to $0 \to C \to B \to A$, and $\operatorname{Hom}_{\mathcal{A}^{\mathrm{op}}}(X, -) = \operatorname{Hom}_{\mathcal{A}}(-, X)$. This is the duality principle (@thm:cat-duality).
+:::
+
+::: lean thm:abc-hom-left-exact
 :::
 
 The proof is the universal property of the kernel, read on elements of $\operatorname{Hom}(X, B)$. It also follows from @thm:lim-hom-preserves, since the kernel is a limit. The functor $\operatorname{Hom}(X, -)$ need not be right exact. @fig:abc-left-exact applies $\operatorname{Hom}(\mathbb{Z}/2, -)$ to a short exact sequence, and @exr:abc-hom-not-right-exact checks the details.
@@ -70,6 +79,9 @@ Let $F \colon \mathcal{A} \to \mathcal{B}$ and $G \colon \mathcal{B} \to \mathca
 
 ::: proof
 The functor $G$ is a [[right-adjoint|right adjoint]], so it keeps all limits (@thm:adj-preserves-limits). A kernel of $g \colon B \to C$ is an equalizer of $g$ and $0$, and $G(0) = 0$. So $G$ sends a kernel of $g$ to a kernel of $G(g)$. If $0 \to A \to B \to C$ is exact, then $A \to B$ is a kernel of $B \to C$. So $G(A) \to G(B)$ is a kernel of $G(B) \to G(C)$, and $0 \to G(A) \to G(B) \to G(C)$ is exact. The statement for $F$ is dual, and @exr:abc-prove-adjoint writes it out.
+:::
+
+::: lean prop:abc-adjoint-exact
 :::
 
 Three instances follow.

@@ -16,6 +16,9 @@ Let $M$ be a smooth $n$-manifold and $W \subseteq M$ an open set. The charts $(U
 $W$ is Hausdorff and second countable as a subspace of $M$. The set $U \cap W$ is open in $U$, so $\varphi(U \cap W)$ is open in $\mathbb{R}^n$, and $\varphi$ restricts to a homeomorphism of $U \cap W$ onto it. These domains cover $W$. The transition map of two restricted charts is the restriction of a transition map of $M$ to an open set, so it is smooth.
 :::
 
+::: lean prop:smf-open-subset
+:::
+
 So each open set of $\mathbb{R}^n$ is a smooth manifold, and so is each open set of $S^2$, such as $S^2$ without its poles.
 
 A real vector space $V$ of dimension $n$ has no preferred coordinates. Each basis $\mathbf{b}_1, \dots, \mathbf{b}_n$ gives the linear isomorphism $E \colon \mathbb{R}^n \to V$, $E(\mathbf{x}) = x^1 \mathbf{b}_1 + \dots + x^n \mathbf{b}_n$. We give $V$ the topology that makes $E$ a homeomorphism, and the chart $(V, E^{-1})$. Two bases give charts whose transition map $E'^{-1} \circ E$ is linear and invertible, so smooth with a smooth inverse. So the topology and the smooth structure of $V$ do not depend on the basis. This is the standard smooth structure of $V$. An example is the space $M(m \times n, \mathbb{R})$ of real $m \times n$ matrices, a manifold of dimension $mn$ with the entries as coordinates.
@@ -30,7 +33,7 @@ The group $SO(3)$ lies in $\mathrm{GL}_3(\mathbb{R})$, but it is not open there:
 
 ## Graphs
 
-::: proposition prop:smf-graph-charts (Graphs of smooth maps)
+::: proposition prop:smf-graph-charts (Graphs of smooth maps) {lean="none: this library has not stated it yet"}
 Let $U \subseteq \mathbb{R}^n$ be open and $f \colon U \to \mathbb{R}^k$ smooth. Its graph
 $$ \Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \} \subseteq \mathbb{R}^{n+k} $$
 with the subspace topology is a topological $n$-manifold, and the one chart $\pi(\mathbf{x}, \mathbf{y}) = \mathbf{x}$ is a smooth atlas of it.
@@ -56,6 +59,9 @@ $$ (\psi_1 \times \dots \times \psi_k) \circ (\varphi_1 \times \dots \times \var
 and a map whose components are smooth functions of separate groups of variables is smooth.
 :::
 
+::: lean prop:smf-product
+:::
+
 The circle $S^1$ has the two stereographic charts of @sec:smf-charts, with $n = 1$. It also has angle charts. The map $\theta \mapsto (\cos\theta, \sin\theta)$ is a homeomorphism from $(0, 2\pi)$ onto $S^1 \setminus \{ (1, 0) \}$ and from $(-\pi, \pi)$ onto $S^1 \setminus \{ (-1, 0) \}$. Their inverses $\alpha_0$ and $\alpha_\pi$ are charts. On the upper half circle the transition map $\alpha_\pi \circ \alpha_0^{-1}$ is $\theta \mapsto \theta$, and on the lower half circle it is $\theta \mapsto \theta - 2\pi$. So it is smooth, and in the same way its inverse is smooth. @exr:smf-circle-charts shows that the angle charts are compatible with the stereographic charts. So all four lie in one smooth structure on $S^1$.
 
 ::: example ex:smf-torus (The torus $T^n$)
@@ -78,7 +84,7 @@ By @prop:smf-graph-charts, each $\gamma_i^\pm$ is a homeomorphism onto $B^n$.
 
 The two atlases have a common feature. Each chart is the restriction to $S^n$ of a smooth map on an open set of $\mathbb{R}^{n+1}$, and each inverse chart is smooth as a map into $\mathbb{R}^{n+1}$. This is enough for compatibility.
 
-::: lemma lem:smf-ambient-charts (Charts that come from the ambient space)
+::: lemma lem:smf-ambient-charts (Charts that come from the ambient space) {lean="none: this library has not stated it yet"}
 Let $M \subseteq \mathbb{R}^N$ be a topological $n$-manifold with the subspace topology. Let $(U, \varphi)$ and $(V, \psi)$ be charts of $M$ such that $\varphi^{-1}$ and $\psi^{-1}$ are smooth as maps into $\mathbb{R}^N$. Suppose also that $\varphi$ and $\psi$ are restrictions of smooth maps $\Phi$ and $\Psi$ defined on open sets $O_\varphi \supseteq U$ and $O_\psi \supseteq V$ of $\mathbb{R}^N$. Then the two charts are smoothly compatible.
 :::
 
@@ -86,7 +92,7 @@ Let $M \subseteq \mathbb{R}^N$ be a topological $n$-manifold with the subspace t
 On the open set $\varphi(U \cap V)$ we have $\psi \circ \varphi^{-1} = \Psi \circ \varphi^{-1}$, since $\varphi^{-1}$ takes its values in $U \cap V \subseteq O_\psi$. This is a composition of smooth maps, so it is smooth. Exchange the two charts for the other transition map.
 :::
 
-::: theorem thm:smf-sphere (One smooth structure on the sphere)
+::: theorem thm:smf-sphere (One smooth structure on the sphere) {lean="none: Mathlib has the stereographic atlas of the sphere, but not the graph charts"}
 The stereographic charts and the graph charts of $S^n$ together form a smooth atlas. So the stereographic atlas and the graph atlas define the same smooth structure on $S^n$, the standard smooth structure.
 :::
 

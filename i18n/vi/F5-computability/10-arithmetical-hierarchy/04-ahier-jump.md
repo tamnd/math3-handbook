@@ -1,7 +1,7 @@
 ---
 title: "Bước nhảy"
 source: content/F5-computability/10-arithmetical-hierarchy/04-ahier-jump.md
-source_hash: "f4211e96"
+source_hash: "20fb3bf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,12 @@ reviewed_by: ""
 **Bước nhảy Turing** của một tập $A$ là $A' = \{ e : \varphi^A_e(e) \downarrow \}$. Các lặp của nó là $A^{(0)} = A$ và $A^{(n + 1)} = (A^{(n)})'$. Đặc biệt $\emptyset^{(n)}$ là bước nhảy thứ $n$ của tập rỗng, và $\emptyset'' = \emptyset^{(2)}$.
 :::
 
+::: lean def:ahier-jump
+:::
+
 Với lời sấm $\emptyset$, mọi câu trả lời đều là không, nên một chương trình có lời sấm hoạt động như một chương trình thông thường.
 
-::: proposition prop:ahier-empty-jump ($\emptyset'$ là $K$)
+::: proposition prop:ahier-empty-jump ($\emptyset'$ là $K$) {lean="none: chứng minh cần một máy có lời sấm phổ dụng, mà thư viện này chưa phát biểu"}
 $\emptyset' \le_1 K$ và $K \le_1 \emptyset'$.
 :::
 
@@ -24,7 +27,7 @@ Cho một chương trình có lời sấm $e$, thay mỗi $\mathrm{ask}(r, k)$ b
 
 Hàm Go `Plain` thực hiện phép thay thế này. Trên các chương trình có lời sấm $0, \dots, 19999$ và các đầu vào $0$, $1$ và $2$, hai lần chạy trùng nhau trong $300$ bước.
 
-::: theorem thm:ahier-jump (Định lý bước nhảy)
+::: theorem thm:ahier-jump (Định lý bước nhảy) {lean="none: chứng minh cần một máy có lời sấm phổ dụng, mà thư viện này chưa phát biểu"}
 Với mọi tập $A$:
 
 1. $A'$ là c.e. trong $A$;
@@ -40,7 +43,7 @@ Với mọi tập $A$:
 
 Phần 3 với $A = \emptyset$ nói lại rằng $K$ là $\Sigma_1$-đầy đủ, thông qua @prop:ahier-empty-jump.
 
-::: proposition prop:ahier-jump-monotone (Bước nhảy là đơn điệu)
+::: proposition prop:ahier-jump-monotone (Bước nhảy là đơn điệu) {lean="none: chứng minh cần một máy có lời sấm phổ dụng, mà thư viện này chưa phát biểu"}
 Nếu $A \le_T B$ thì $A' \le_1 B'$. Vậy $A \equiv_T B$ kéo theo $A' \equiv_T B'$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Phương trình bậc hai trá hình"
 source: content/S18-exponentials-and-logarithms/09-exponential-equations/03-xeq-quadratic.md
-source_hash: "8cd179fe"
+source_hash: "06adf213"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Hai nghiệm là hai số đối nhau, vì $\left(2 + \sqrt{3}\right)\left(2 - \
 Đường cong $y = e^x + e^{-x}$ đối xứng qua trục $y$, với điểm thấp nhất tại $(0, 2)$. Đường thẳng $y = 4$ cắt nó tại $x \approx -1.317$ và $x \approx 1.317$.
 :::
 
-Biệt thức của phương trình bậc hai cho ta biết thêm. Với $e^x + e^{-x} = k$ ta được $u^2 - ku + 1 = 0$, với biệt thức $k^2 - 4$. Với $k < 2$ không có nghiệm thực $u$ nào, nên phương trình vô nghiệm. Điều này chứng minh rằng $e^x + e^{-x} \ge 2$ với mọi $x$, như @fig:xeq-symmetric cho thấy.
+Biệt thức của phương trình bậc hai cho ta biết thêm. Với $e^x + e^{-x} = k$ ta được $u^2 - ku + 1 = 0$, với biệt thức $k^2 - 4$. Với $-2 < k < 2$, biệt thức âm, nên không có nghiệm thực $u$ nào. Với $k \le -2$ có các nghiệm thực, nhưng tích của chúng là $1$ và tổng của chúng là $k$, nên cả hai đều âm, mà $u = e^x$ không bao giờ âm. Vậy phương trình vô nghiệm khi $k < 2$. Điều này chứng minh rằng $e^x + e^{-x} \ge 2$ với mọi $x$, như @fig:xeq-symmetric cho thấy.
 
 ::: check chk:xeq-quadratic
 1. Giải $4^x - 3 \cdot 2^x + 2 = 0$.

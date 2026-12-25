@@ -1,7 +1,7 @@
 ---
 title: "EM cho hỗn hợp Gauss"
 source: content/C5-data-analysis/08-mixture-models/04-gmm-gaussian.md
-source_hash: "395f1a41"
+source_hash: "6b7a51ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ Q_j(\hat\mu_j, \Sigma) = -\frac{N_j}{2} \big( g(\Sigma) + p \log(2\pi) \big) 
 Ta chứng minh rằng $g(\Sigma) > g(S)$ với $\Sigma \ne S$. Đặt $B = S^{1/2} \Sigma^{-1} S^{1/2}$, một ma trận đối xứng xác định dương với các trị riêng $\lambda_1, \dots, \lambda_p > 0$. Khi đó $\operatorname{tr} B = \operatorname{tr}(\Sigma^{-1} S)$ và $\det B = \det S / \det \Sigma$, nên
 $$ g(\Sigma) - g(S) = \operatorname{tr} B - \log\det B - p = \sum_{l=1}^{p} (\lambda_l - \log \lambda_l - 1) \ge 0 . $$
 Dấu bằng đòi hỏi $\lambda_l = 1$ với mọi $l$, tức là $B = I$, tức là $\Sigma = S$.
+:::
+
+::: lean thm:gmm-m-step
 :::
 
 Khi mỗi $\gamma_{ij}$ bằng 0 hoặc 1, bước M cho trung bình mẫu và [[sample-covariance|ma trận hiệp phương sai mẫu]] của mỗi cụm, với số chia $N_j$.

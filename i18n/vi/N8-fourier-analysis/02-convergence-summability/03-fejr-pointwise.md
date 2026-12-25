@@ -1,7 +1,7 @@
 ---
 title: "Sự hội tụ tại một điểm"
 source: content/N8-fourier-analysis/02-convergence-summability/03-fejr-pointwise.md
-source_hash: "94a8e383"
+source_hash: "591a7330"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Các kết quả của mục này dựa trên bổ đề Riemann-Lebesgue của 
 Công thức cộng của hàm sin tách dạng đóng của $D_N$:
 $$ D_N(t) = \frac{\sin Nt \cos \frac{t}{2} + \cos Nt \sin \frac{t}{2}}{\sin \frac{t}{2}} = \sin Nt \cot \frac{t}{2} + \cos Nt , \qquad 0 < |t| \le \pi . $$ {#eq:fejr-dirichlet-split}
 
-::: proposition prop:fejr-localization (Địa phương hóa)
+::: proposition prop:fejr-localization (Địa phương hóa) {lean="none: Mathlib has no Dirichlet kernel and no localization principle"}
 1. Cho $g$ khả tích trên $[-\pi, \pi]$ và $0 < \delta \le \pi$. Khi đó $\int_{\delta \le |t| \le \pi} g(t) D_N(t) \, dt \to 0$ khi $N \to \infty$.
 2. Cho $f$ và $g$ khả tích trên đường tròn và bằng nhau trên một khoảng mở chứa $\theta$. Khi đó $S_N f(\theta) - S_N g(\theta) \to 0$ khi $N \to \infty$.
 :::
@@ -39,7 +39,7 @@ Phần 2 là **nguyên lý địa phương hóa Riemann** [@riemann1867]. @fig:f
 Vì $D_N$ là hàm chẵn, phép đổi biến $t \mapsto -t$ trên $[-\pi, 0]$ gập tích phân của @prop:fejr-dirichlet-formula lên $[0, \pi]$. Cùng với $\frac{1}{2\pi} \int_0^\pi D_N = \frac12$, điều này cho, với mọi số $c$,
 $$ S_N f(\theta) - c = \frac{1}{2\pi} \int_0^\pi \varphi(t) D_N(t) \, dt , \qquad \varphi(t) = f(\theta + t) + f(\theta - t) - 2c . $$ {#eq:fejr-symmetric}
 
-::: theorem thm:fejr-dini (Tiêu chuẩn Dini)
+::: theorem thm:fejr-dini (Tiêu chuẩn Dini) {lean="none: Mathlib has no Dini test for pointwise convergence of Fourier series"}
 Cho $f$ khả tích trên đường tròn, $\theta$ là một điểm và $c$ là một số, và $\varphi$ như trong @eq:fejr-symmetric. Nếu
 $$ \int_0^\pi \frac{|\varphi(t)|}{t} \, dt < \infty , $$
 thì $S_N f(\theta) \to c$ khi $N \to \infty$.
@@ -61,9 +61,9 @@ Sóng răng cưa $v(\theta) = \theta$ trên $(-\pi, \pi)$ là Lipschitz với $K
 
 ## Tiêu chuẩn của Dirichlet và Jordan
 
-Tiêu chuẩn thứ hai thay vào đó đòi hỏi biến phân bị chặn gần $\theta$. Chứng minh của nó cần một chặn cho các tích phân của $D_N$ trên các khoảng.
+Tiêu chuẩn thứ hai thay vào đó đòi hỏi biến phân bị chặn gần $\theta$. Chứng minh của nó cần một cận cho các tích phân của $D_N$ trên các khoảng.
 
-::: lemma lem:fejr-dirichlet-integrals (Các tích phân của nhân Dirichlet bị chặn)
+::: lemma lem:fejr-dirichlet-integrals (Các tích phân của nhân Dirichlet bị chặn) {lean="none: Mathlib has no Dirichlet kernel"}
 Số $M = \sup \big\{ \big| \int_a^b D_N(t) \, dt \big| : N \ge 0, \ 0 \le a \le b \le \pi \big\}$ là hữu hạn.
 :::
 
@@ -76,7 +76,7 @@ Tiếp theo, đặt $h(t) = \frac{1}{\sin(t/2)} - \frac{2}{t}$ trên $(0, \pi]$.
 $$ \Big| \int_a^b D_N(t) \, dt \Big| \le 2 \Big| \int_{(N + \frac12) a}^{(N + \frac12) b} \frac{\sin u}{u} \, du \Big| + \pi H \le 6 + \pi H . $$
 :::
 
-::: theorem thm:fejr-jordan (Tiêu chuẩn của Dirichlet và Jordan)
+::: theorem thm:fejr-jordan (Tiêu chuẩn của Dirichlet và Jordan) {lean="none: Mathlib has no Dirichlet-Jordan test for functions of bounded variation"}
 Cho $f$ là hàm giá trị thực, khả tích trên đường tròn, và giả sử $f$ có biến phân bị chặn trên $[\theta - \eta, \theta + \eta]$ với một $\eta \in (0, \pi]$ nào đó. Khi đó các giới hạn một phía $f(\theta+)$ và $f(\theta-)$ tồn tại, và
 $$ S_N f(\theta) \to \tfrac12 \big( f(\theta+) + f(\theta-) \big) \qquad (N \to \infty) . $$
 :::

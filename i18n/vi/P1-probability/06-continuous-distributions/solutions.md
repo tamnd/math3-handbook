@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:cl-uniform
 1. Biến cố $\lvert E \rvert > 0.4$ là hợp của hai khoảng có độ dài 0.1. Theo @prop:cl-uniform-facts, xác suất của nó là $0.2$. Độ lệch chuẩn là $1/\sqrt{12} \approx 0.289$ xu.
 2. Thời gian chờ $W$ có phân phối $\operatorname{Unif}(0, 15)$. Vậy $\mathbb{P}(W > 10) = \frac{5}{15} = \frac13$, và thời gian chờ trung bình là 7.5 phút.
-3. $\mathbb{E}[X^3] = \int_0^2 \frac{x^3}{2} \, dx = 2$. Ánh xạ $x \mapsto 1 - x/2$ là affine và giảm, và nó biến $(0, 2)$ lên $(0, 1)$. Theo @thm:density-transform, $1 - X/2$ có mật độ $2 \cdot \frac12 = 1$ trên $(0, 1)$, nên nó có phân phối $\operatorname{Unif}(0, 1)$.
+3. $\mathbb{E}[X^3] = \int_0^2 \frac{x^3}{2} \, dx = 2$. Ánh xạ $x \mapsto 1 - x/2$ là afin và giảm, và nó biến $(0, 2)$ lên $(0, 1)$. Theo @thm:density-transform, $1 - X/2$ có mật độ $2 \cdot \frac12 = 1$ trên $(0, 1)$, nên nó có phân phối $\operatorname{Unif}(0, 1)$.
 :::
 
 ::: answer chk:cl-exponential

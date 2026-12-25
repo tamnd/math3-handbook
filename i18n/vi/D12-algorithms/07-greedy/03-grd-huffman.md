@@ -1,7 +1,7 @@
 ---
 title: "Mã Huffman"
 source: content/D12-algorithms/07-greedy/03-grd-huffman.md
-source_hash: "6a761253"
+source_hash: "dbe79cc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một máy tính lưu văn bản dưới dạng các xâu bit. Một mã có đ�
 
 ::: definition def:grd-prefix-code (Mã tiền tố)
 Một mã nhị phân cho mỗi chữ cái của một bảng chữ cái một từ khác rỗng trên $\{0, 1\}$, gọi là từ mã của nó. Nó là một **mã tiền tố** nếu không từ mã nào là tiền tố của một từ mã khác. Với các tần số $f_1, \dots, f_n > 0$ của các chữ cái và các từ mã có độ dài $\ell_1, \dots, \ell_n$, chi phí của mã là $\sum_i f_i \ell_i$.
+:::
+
+::: lean def:grd-prefix-code
 :::
 
 Một mã tiền tố là một cây nhị phân. Bắt đầu tại gốc, và đi xuống con trái với 0 và xuống con phải với 1. Mỗi từ mã dẫn tới một nút, và điều kiện tiền tố nói rằng không từ mã nào dẫn tới một tổ tiên của nút của từ mã khác. Vậy ta có thể lấy các từ mã là các lá, và độ dài $\ell_i$ là độ sâu của lá $i$. Để đọc một xâu, đi xuống từ gốc, xuất ra một chữ cái tại mỗi lá, và nhảy về gốc. Chi phí là số bit của một văn bản trong đó chữ cái $i$ xuất hiện $f_i$ lần.
@@ -30,6 +33,9 @@ Một mã tiền tố có các độ dài $\ell_1, \dots, \ell_n$ thỏa mãn $\
 Cho $\ell = \max_i \ell_i$. Một từ mã độ dài $\ell_i$ là tiền tố của đúng $2^{\ell - \ell_i}$ từ độ dài $\ell$. Với một mã tiền tố, các tập từ này rời nhau, vì một từ độ dài $\ell$ có hai từ mã làm tiền tố sẽ làm từ mã ngắn hơn thành tiền tố của từ mã dài hơn. Vậy $\sum_i 2^{\ell - \ell_i} \le 2^\ell$, và bất đẳng thức được suy ra.
 
 Với chiều ngược lại, sắp xếp các độ dài sao cho $\ell_1 \le \dots \le \ell_n$, và đặt $c_i = \sum_{k < i} 2^{-\ell_k}$. Khi đó $c_i < 1$ và $c_i$ là một bội của $2^{-\ell_i}$, vì $\ell_k \le \ell_i$ với $k < i$. Cho từ mã $i$ là $\ell_i$ chữ số nhị phân của $c_i$ sau dấu phẩy. Các phân số nhị phân có các chữ số bắt đầu bằng từ này tạo thành khoảng $[c_i, c_i + 2^{-\ell_i})$. Các khoảng này rời nhau, vì $c_{i+1} = c_i + 2^{-\ell_i}$. Nếu từ mã $i$ là tiền tố của từ mã $j$, thì $c_j$ sẽ nằm trong khoảng của $i$. Vậy mã là một mã tiền tố.
+:::
+
+::: lean prop:grd-kraft
 :::
 
 Với “abracadabra”, mã $a = 0$, $b = 110$, $c = 100$, $d = 101$, $r = 111$ có tổng Kraft $\frac12 + 4 \cdot \frac18 = 1$, và chi phí của nó là $5 \cdot 1 + 6 \cdot 3 = 23$ bit. Tổng bằng 1 với mọi cây đầy đủ, vì mỗi nút trong chuyển trọng số của nó xuống hai con.
@@ -72,7 +78,7 @@ Các trường hợp bằng nhau có thể được phân định theo cách b�
 
 Chứng minh có hai phần của @sec:grd-greedy. Một lập luận trao đổi cho thấy lần gộp đầu tiên là an toàn. Phần còn lại là một bài toán nhỏ hơn cùng loại.
 
-::: lemma lem:grd-siblings (Hai chữ cái hiếm là anh em)
+::: lemma lem:grd-siblings (Hai chữ cái hiếm là anh em) {lean="none: phát biểu dùng các mã tiền tố tối ưu dưới dạng cây nhị phân, mà thư viện này chưa phát biểu"}
 Cho $x$ và $y$ là hai chữ cái có tần số nhỏ nhất. Một mã tiền tố tối ưu nào đó có các từ mã của $x$ và $y$ là hai lá có cùng cha, ở độ sâu lớn nhất của cây.
 :::
 
@@ -80,7 +86,7 @@ Cho $x$ và $y$ là hai chữ cái có tần số nhỏ nhất. Một mã tiền
 Lấy một cây tối ưu $T$. Nó đầy đủ, như ta đã chứng minh ở trên. Cho $a$ là một lá có độ sâu lớn nhất. Cha của nó có một con thứ hai $b$, và $b$ là một lá, vì một con của $b$ sẽ sâu hơn $a$. Sau khi đổi tên $a$ và $b$, ta có thể giả sử $y \ne a$. Đổi chỗ $x$ với $a$. Chi phí thay đổi một lượng $(f_a - f_x)(\ell_x - \ell_a)$, trong đó $\ell$ là độ sâu trong $T$. Thừa số thứ nhất ít nhất là 0, vì $f_x$ nhỏ nhất, và thừa số thứ hai nhiều nhất là 0, vì $a$ sâu nhất. Vậy chi phí không tăng. Đổi chỗ $y$ với $b$ theo cùng cách. Cây mới là tối ưu, và $x$ và $y$ là anh em ở độ sâu lớn nhất.
 :::
 
-::: theorem thm:grd-huffman (Mã Huffman là tối ưu)
+::: theorem thm:grd-huffman (Mã Huffman là tối ưu) {lean="none: chứng minh cần hai chữ cái hiếm của một mã tối ưu, mà thư viện này chưa phát biểu"}
 Với $n \ge 2$ chữ cái, @alg:grd-huffman cho một mã tiền tố có chi phí nhỏ nhất.
 :::
 

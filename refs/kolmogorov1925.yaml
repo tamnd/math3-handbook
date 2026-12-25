@@ -1,0 +1,11 @@
+key: kolmogorov1925
+type: article
+authors: [Andrey Kolmogorov]
+title: Sur les fonctions harmoniques conjuguées et les séries de Fourier
+journal: Fundamenta Mathematicae
+volume: 7
+year: 1925
+pages: 24-29
+doi: 10.4064/fm-7-1-24-29
+open: true
+note: In French. Proves the weak bound for the conjugate function of an integrable function, and deduces bounds for the powers with exponents below 1. zbMATH 51.0216.04.

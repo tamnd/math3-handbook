@@ -1,7 +1,7 @@
 ---
 title: "Từ một nhóm con lên cả nhóm"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/01-indr-opening.md
-source_hash: "976a1309"
+source_hash: "0d27d83e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong suốt chương này, $G$ là một nhóm hữu hạn, $H$ là một nhóm
 Cho $\rho: G \to \mathrm{GL}(V)$ là một biểu diễn. **Thu hẹp của biểu diễn** $\rho$ về $H$ là biểu diễn $\operatorname{Res}^G_H \rho = \rho|_H$ của $H$ trên cùng không gian $V$. Nếu $\rho$ có đặc trưng $\chi$, thì biểu diễn thu hẹp có đặc trưng thu hẹp $\operatorname{Res}^G_H \chi = \chi|_H$. Với một hàm lớp $\varphi$ trên $G$, ta cũng đặt $\operatorname{Res}^G_H \varphi = \varphi|_H$ theo cách ấy.
 :::
 
+::: lean def:indr-restriction
+:::
+
 Theo ngôn ngữ của A6, $\operatorname{Res}^G_H V$ là $\mathbb{C}[G]$-môđun $V$ với vô hướng được thu hẹp về $\mathbb{C}[H]$, tức là môđun mà A6 viết là $\operatorname{Res} V$. Ta bỏ $G$ và $H$ khỏi ký hiệu khi chúng đã rõ.
 
 Phép thu hẹp giữ nguyên bậc, và nó biến tổng trực tiếp, đối ngẫu và tích tensor thành chính các phép toán ấy cho $H$. Vậy $\operatorname{Res}$ biến đặc trưng thành đặc trưng, và nó cộng tính và nhân tính trên các hàm lớp. Nếu $K \le H \le G$, thì $\operatorname{Res}^H_K \operatorname{Res}^G_H = \operatorname{Res}^G_K$. Một hàm lớp của $G$ thu hẹp thành một hàm lớp của $H$, vì các phần tử liên hợp trong $H$ thì liên hợp trong $G$. Chiều ngược lại không đúng: hai phần tử của $H$ có thể liên hợp trong $G$ mà không liên hợp trong $H$. Chẳng hạn, các $3$-chu trình $(1\ 2\ 3)$ và $(1\ 3\ 2)$ liên hợp trong $S_4$, nhưng không liên hợp trong $A_4$, như Mục 5.5 chỉ ra.
@@ -28,7 +31,7 @@ Thu hẹp $V$ về $C_3 = \langle r \rangle$ với $r = (1\ 2\ 3)$. Phép quay $
 
 Thay vào đó, thu hẹp $V$ về $C_2 = \langle (1\ 2) \rangle$. Phép phản xạ $(1\ 2)$ có các trị riêng $1$ và $-1$. Vậy $\operatorname{Res}\chi = 1 + \varepsilon$, trong đó $\varepsilon$ là đặc trưng không tầm thường của $C_2$.
 
-Trong cả hai trường hợp, bậc $2$ của $\chi$ được chia ra cho các đặc trưng bậc $1$. Một nhóm abel chỉ có các đặc trưng bậc $1$ (@thm:rgal-abelian-degree-one), nên thu hẹp của mọi biểu diễn về một nhóm con abel là một tổng các đường thẳng. Mục 5.5 đảo ngược điều này: các thu hẹp về một nhóm con chặn bậc của các đặc trưng bất khả quy của $G$.
+Trong cả hai trường hợp, bậc $2$ của $\chi$ được chia ra cho các đặc trưng bậc $1$. Các đặc trưng bất khả quy của một nhóm abel đều có bậc $1$ (@thm:rgal-abelian-degree-one), nên thu hẹp của mọi biểu diễn về một nhóm con abel là một tổng các đường thẳng. Mục 5.5 đảo ngược điều này: các thu hẹp về một nhóm con chặn bậc của các đặc trưng bất khả quy của $G$.
 
 ## Tích trong trên hai nhóm
 

@@ -2,8 +2,8 @@ title: "Lựa chọn ngẫu nhiên phụ thuộc"
 budget: 24
 concepts: [dependent-random-choice, graph-ramsey-number]
 figures: [d4-drch-opening, d4-drch-lemma, d4-drch-bad-sets, d4-drch-embedding, d4-drch-turan, d4-drch-ramsey, d4-drch-cube, d4-drch-subdivision, d4-drch-subdivision-embed, d4-drch-sizes]
-sources: [foxsudakov2011, foxsudakov2009, alonkrivelevichsudakov2003, furedi1991, kostochkarodl2001, gowers1998, sudakov2003, erdos1967, burrerdos1975, lee2017, diestel2017]
+sources: [foxsudakov2011, foxsudakov2009, alonkrivelevichsudakov2003, furedi1991, kostochkarodl2001, gowers1998, sudakov2003, erdos1967, burrerdos1975, lee2017, diestel2017, openai2026z]
 source: content/D4-probabilistic-method/06-dependent-random-choice/chapter.yaml
-source_hash: "41abfd9d"
+source_hash: "ed724025"
 translator: agent
 reviewed_by: ""

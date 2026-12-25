@@ -1,7 +1,7 @@
 ---
 title: Luật quán tính Sylvester
 source: content/A2-advanced-linear-algebra/10-forms/04-form-inertia.md
-source_hash: "d2baca75"
+source_hash: "02477c71"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,13 +29,16 @@ $$ \dim W \le n - \dim N = p . $$
 Điều này chứng minh khẳng định cho $n_+$. Áp dụng nó cho $-Q$ để được $n_-$. Trong một cơ sở trực giao, căn được sinh bởi các $v_k$ với $d_k = 0$, nên $n_0 = \dim \operatorname{rad} B$.
 :::
 
+::: lean thm:form-sylvester
+:::
+
 @fig:form-sylvester vẽ hai cơ sở trực giao cho $x^2 - y^2$. Mỗi cơ sở có một vectơ với $Q > 0$ và một vectơ với $Q < 0$.
 
 ::: figure fig:form-sylvester {fig=a2-form-sylvester width=0.6}
 Các miền $Q > 0$ (tô màu) và $Q < 0$ (màu xám) của $Q(x, y) = x^2 - y^2$, được chia bởi các đường thẳng đẳng hướng $y = \pm x$. Màu đen: cơ sở chuẩn. Tô màu: cơ sở $w_1 = (2, 1)$, $w_2 = (1, 2)$, trực giao đối với $B$, với $Q(w_1) = 3$ và $Q(w_2) = -3$. Hai vectơ là ảnh gương của nhau qua đường thẳng $y = x$. Mọi cơ sở trực giao đều có một vectơ trong mỗi miền.
 :::
 
-::: theorem thm:form-real-classification (Ma trận đối xứng thực sai khác một phép tương đẳng)
+::: theorem thm:form-real-classification (Ma trận đối xứng thực sai khác một phép tương đẳng) {lean="none: Mathlib có sự tương đương của một dạng toàn phương thực với một tổng bình phương có trọng số 1, trừ 1 và 0, nhưng không có dạng ma trận sai khác một phép tương đẳng"}
 Mọi ma trận đối xứng thực $A$ đều tương đẳng với đúng một ma trận có dạng
 $$ \begin{pmatrix} I_{n_+} & & \\ & -I_{n_-} & \\ & & 0 \end{pmatrix} . $$
 Vậy hai ma trận đối xứng thực $n \times n$ tương đẳng đúng khi chúng có cùng ký số. Hạng là $n_+ + n_-$.

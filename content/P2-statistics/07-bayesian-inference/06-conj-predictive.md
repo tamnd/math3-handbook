@@ -9,6 +9,9 @@ Let $Y$ be a new observation, independent of $X$ given $\theta$, with the mass o
 $$ p(y \mid x) = \int_\Theta g(y \mid \theta) \, \pi(\theta \mid x) \, d\theta . $$
 :::
 
+::: lean def:conj-predictive
+:::
+
 This is the law of $Y$ given $X = x$ under the joint law of $(\theta, X, Y)$. The rule of succession (@prop:conj-rule-of-succession) is the case of one Bernoulli trial.
 
 ::: proposition prop:conj-beta-binomial-predictive (The beta-binomial law)
@@ -21,6 +24,9 @@ This is the **beta-binomial distribution** $\operatorname{BetaBin}(m, a, b)$. It
 By the definition,
 $$ P(Y = j \mid x) = \int_0^1 \binom mj p^j (1-p)^{m-j} \frac{p^{a-1}(1-p)^{b-1}}{\mathrm{B}(a, b)} \, dp = \binom mj \frac{\mathrm{B}(a + j, b + m - j)}{\mathrm{B}(a, b)} , $$
 since the integral of $p^{a+j-1}(1-p)^{b+m-j-1}$ is $\mathrm{B}(a + j, b + m - j)$. Given $p$, $Y$ has the mean $mp$ and the variance $mp(1-p)$. By the tower rule, $E(Y \mid x) = m E(p \mid x) = \frac{ma}{a+b}$. By the law of total variance, $\operatorname{Var}(Y \mid x) = m E(p(1-p) \mid x) + m^2 \operatorname{Var}(p \mid x)$. With $E(p(1-p)) = \frac{ab}{(a+b)(a+b+1)}$ and $\operatorname{Var} p = \frac{ab}{(a+b)^2(a+b+1)}$, this is the stated variance.
+:::
+
+::: lean prop:conj-beta-binomial-predictive
 :::
 
 The variance has the factor $\frac{a+b+m}{a+b+1} > 1$ compared with a binomial law with $p = \frac{a}{a+b}$. The extra spread comes from the uncertainty about $p$. As $a + b \to \infty$ with a fixed mean, the factor tends to 1, and the predictive law tends to the binomial law.

@@ -1,7 +1,7 @@
 ---
 title: "Trường hợp lồi mạnh"
 source: content/C4-optimization/07-acceleration/04-nest-strong.md
-source_hash: "3cf02d90"
+source_hash: "18be8ab7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Với một hàm $f$ $\mu$-lồi mạnh, phương pháp hạ gradient có hệ s
 
 ## Động lượng hằng
 
-::: algorithm alg:nest-agd-strong (Phương pháp Nesterov với động lượng hằng)
+::: algorithm alg:nest-agd-strong (Phương pháp Nesterov với động lượng hằng) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, các hằng số $L$ và $\mu$, một điểm xuất phát $x_0$ và một số bước $n$.
 1. đặt $\beta = (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$ với $\kappa = L/\mu$, và $x = y = x_0$; ghi lại $f(x)$
 2. với $k = 0, 1, \dots, n - 1$:
@@ -33,7 +33,7 @@ for i := range x {
 
 ## Tốc độ tuyến tính
 
-::: theorem thm:nest-strong-rate (Tốc độ của phương pháp Nesterov cho các hàm lồi mạnh)
+::: theorem thm:nest-strong-rate (Tốc độ của phương pháp Nesterov cho các hàm lồi mạnh) {lean="none: Mathlib không có tốc độ hội tụ cho các phương pháp tăng tốc"}
 Cho $f$ là $\mu$-lồi mạnh và L-trơn với điểm cực tiểu $x^*$, và chạy @eq:nest-agd-strong từ $x_{-1} = x_0$. Khi đó với mỗi $k \ge 0$
 $$ f(x_k) - f^* \le \Big( 1 - \frac{1}{\sqrt{\kappa}} \Big)^k \Big( f(x_0) - f^* + \frac{\mu}{2} \lVert x_0 - x^* \rVert^2 \Big) . $$ {#eq:nest-strong-rate}
 :::
@@ -67,7 +67,7 @@ Trên thung lũng $\frac12 (x^2 + 100 y^2)$ từ $(1, 1)$, phương pháp đạt
 Với $\kappa = 10$, $100$, $1000$ và $10^4$, phương pháp hạ gradient cần $63$, $653$, $6558$ và $65609$ bước, còn phương pháp Nesterov cần $23$, $84$, $275$ và $880$ bước (`TestCountsKappa`, @fig:nest-counts). Số điều kiện lớn gấp một trăm lần thì phương pháp hạ gradient tốn khoảng gấp một trăm lần số bước, còn phương pháp Nesterov tốn khoảng gấp mười lần.
 
 ::: figure fig:nest-counts {fig=c4-nest-counts width=0.85}
-Số bước để đạt $f(x_k) < 10^{-6}$ trên $\frac12 (x^2 + \kappa y^2)$ từ $(1, 1)$, theo $\kappa$, trên các trục logarit. Phương pháp hạ gradient với bước $1/L$ nằm trên một đường thẳng có hệ số góc $1$, và phương pháp Nesterov với động lượng hằng @alg:nest-agd-strong nằm gần một đường thẳng có hệ số góc $\frac12$.
+Số bước để đạt $f(x_k) < 10^{-6}$ trên $\frac12 (x^2 + \kappa y^2)$ từ $(1, 1)$, theo $\kappa$, trên các trục lôgarit. Phương pháp hạ gradient với bước $1/L$ nằm trên một đường thẳng có hệ số góc $1$, và phương pháp Nesterov với động lượng hằng @alg:nest-agd-strong nằm gần một đường thẳng có hệ số góc $\frac12$.
 :::
 
 ## Các dãy ước lượng

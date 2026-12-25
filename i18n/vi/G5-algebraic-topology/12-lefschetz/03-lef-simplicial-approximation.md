@@ -16,7 +16,7 @@ Cho $\mathcal{K}$ là một phức đơn hình hữu hạn trên tập đỉnh $
 Cho $\mathcal{K}$ và $\mathcal{L}$ là các phức đơn hình hữu hạn. Một **ánh xạ đơn hình** $g \colon \mathcal{K} \to \mathcal{L}$ là một ánh xạ giữa các đỉnh sao cho $g(s) = \{ g(v) : v \in s \}$ là một đơn hình của $\mathcal{L}$ với mỗi đơn hình $s$ của $\mathcal{K}$. Nó cảm sinh ánh xạ $|g| \colon |\mathcal{K}| \to |\mathcal{L}|$, $x \mapsto \sum_v x_v \, e_{g(v)}$.
 :::
 
-Ánh xạ $|g|$ là thu hẹp của ánh xạ tuyến tính gửi $e_v$ thành $e_{g(v)}$, nên nó liên tục. Nó affine trên mỗi đơn hình đóng và gửi $|s|$ lên $|g(s)|$, một đơn hình có thể có số chiều nhỏ hơn. Ta viết $g$ thay cho $|g|$. Một ánh xạ đơn hình là ánh xạ tế bào đối với các cấu trúc có các ô là các đơn hình mở, vì nó gửi các đơn hình $k$ chiều vào hợp của các đơn hình có số chiều không vượt quá $k$.
+Ánh xạ $|g|$ là thu hẹp của ánh xạ tuyến tính gửi $e_v$ thành $e_{g(v)}$, nên nó liên tục. Nó afin trên mỗi đơn hình đóng và gửi $|s|$ lên $|g(s)|$, một đơn hình có thể có số chiều nhỏ hơn. Ta viết $g$ thay cho $|g|$. Một ánh xạ đơn hình là ánh xạ tế bào đối với các cấu trúc có các ô là các đơn hình mở, vì nó gửi các đơn hình $k$ chiều vào hợp của các đơn hình có số chiều không vượt quá $k$.
 
 ::: definition def:lef-star (Sao mở)
 Ta gọi **sao mở** của một đỉnh $v$ của $\mathcal{K}$ là tập $\operatorname{St} v = \{ x \in |\mathcal{K}| : x_v > 0 \}$.
@@ -55,7 +55,7 @@ Một xấp xỉ đơn hình không nhất thiết tồn tại. Cho $\mathcal{S}
 
 ## Phép chia nhỏ
 
-Phép chia trọng tâm $\operatorname{Sd} \mathcal{K}$ là phức đơn hình có các đỉnh là các đơn hình của $\mathcal{K}$, và có các đơn hình là các xích $s_0 \subsetneq s_1 \subsetneq \cdots \subsetneq s_k$. Gửi một đỉnh $s$ tới trọng tâm $b(s)$ của $|s|$ và mở rộng affine trên mỗi đơn hình. Ánh xạ $|\operatorname{Sd} \mathcal{K}| \to |\mathcal{K}|$ này liên tục. Nó là một song ánh, vì các đơn hình của phép chia nhỏ của mỗi đơn hình phủ đơn hình đó và hai đơn hình bất kỳ trong số chúng gặp nhau theo một mặt chung, như đã nhận xét sau @def:exc-subdivision. Miền xác định của nó compact và đích của nó Hausdorff, nên nó là một phép đồng phôi. Ta dùng nó để xem $\operatorname{Sd} \mathcal{K}$ như một phép tam giác phân mịn hơn của cùng không gian. Lặp lại, ta được $\operatorname{Sd}^r \mathcal{K}$. Cỡ lưới của $\mathcal{K}$ là đường kính lớn nhất của các đơn hình đóng của nó. Nếu $\mathcal{K}$ có số chiều $n$, @lem:exc-diameter cho
+Phép chia trọng tâm $\operatorname{Sd} \mathcal{K}$ là phức đơn hình có các đỉnh là các đơn hình của $\mathcal{K}$, và có các đơn hình là các xích $s_0 \subsetneq s_1 \subsetneq \cdots \subsetneq s_k$. Gửi một đỉnh $s$ tới trọng tâm $b(s)$ của $|s|$ và mở rộng afin trên mỗi đơn hình. Ánh xạ $|\operatorname{Sd} \mathcal{K}| \to |\mathcal{K}|$ này liên tục. Nó là một song ánh, vì các đơn hình của phép chia nhỏ của mỗi đơn hình phủ đơn hình đó và hai đơn hình bất kỳ trong số chúng gặp nhau theo một mặt chung, như đã nhận xét sau @def:exc-subdivision. Miền xác định của nó compact và đích của nó Hausdorff, nên nó là một phép đồng phôi. Ta dùng nó để xem $\operatorname{Sd} \mathcal{K}$ như một phép tam giác phân mịn hơn của cùng không gian. Lặp lại, ta được $\operatorname{Sd}^r \mathcal{K}$. Cỡ lưới của $\mathcal{K}$ là đường kính lớn nhất của các đơn hình đóng của nó. Nếu $\mathcal{K}$ có số chiều $n$, @lem:exc-diameter cho
 $$ \operatorname{mesh} \operatorname{Sd}^r \mathcal{K} \le \Big( \frac{n}{n+1} \Big)^r \operatorname{mesh} \mathcal{K} , $$
 và vế phải dần tới $0$ khi $r \to \infty$.
 
@@ -71,7 +71,7 @@ Ta gọi đây là **định lý xấp xỉ đơn hình**. Chứng minh gồm b�
 4. @lem:lef-approximation-close làm nốt phần còn lại.
 
 ::: proof
-Bước 1. Các sao mở của $\mathcal{L}$ phủ $|\mathcal{L}|$, và $f$ liên tục, nên các tập $f^{-1}(\operatorname{St} w)$ tạo thành một phủ mở của $|\mathcal{K}|$. Không gian $|\mathcal{K}|$ là một hợp hữu hạn các đơn hình đóng, nên nó compact. Một không gian metric compact thì compact dãy, và @thm:cpt-lebesgue-number cho một số Lebesgue $\delta > 0$: mỗi hình cầu $B(x, \delta)$ nằm trong một tập $f^{-1}(\operatorname{St} w)$ nào đó (@def:cpt-lebesgue-number).
+Bước 1. Các sao mở của $\mathcal{L}$ phủ $|\mathcal{L}|$, và $f$ liên tục, nên các tập $f^{-1}(\operatorname{St} w)$ tạo thành một phủ mở của $|\mathcal{K}|$. Không gian $|\mathcal{K}|$ là một hợp hữu hạn các đơn hình đóng, nên nó compact. Một không gian mêtric compact thì compact dãy, và @thm:cpt-lebesgue-number cho một số Lebesgue $\delta > 0$: mỗi hình cầu $B(x, \delta)$ nằm trong một tập $f^{-1}(\operatorname{St} w)$ nào đó (@def:cpt-lebesgue-number).
 
 Bước 2. Chọn $r$ với $\operatorname{mesh} \operatorname{Sd}^r \mathcal{K} < \delta$, và viết $\mathcal{K}' = \operatorname{Sd}^r \mathcal{K}$.
 
@@ -84,7 +84,7 @@ Chứng minh cho ta nhiều hơn thế. Mỗi điểm $g(x)$ nằm trong cùng m
 
 ## Bậc từ các ánh xạ đơn hình
 
-Cho $\mathcal{S}$ là biên của đơn hình trên $\{ 0, \ldots, n+1 \}$, gồm mọi tập con thực sự khác rỗng của nó, nên $|\mathcal{S}| \cong S^n$. Giả sử $f \colon |\mathcal{S}| \to |\mathcal{S}|$ có một xấp xỉ đơn hình $g \colon \operatorname{Sd}^r \mathcal{S} \to \mathcal{S}$. Cố định một đơn hình $n$ chiều $\sigma$ của $\mathcal{S}$ và trọng tâm $y$ của nó. Một đơn hình $n$ chiều $\tau$ của $\operatorname{Sd}^r \mathcal{S}$ chứa một điểm của $g^{-1}(y)$ chỉ khi $g$ ánh xạ các đỉnh của nó một cách song ánh lên các đỉnh của $\sigma$. Khi đó $g$ là một phép đồng phôi affine $|\tau| \to |\sigma|$, và có đúng một điểm như vậy, nằm bên trong $\tau$. Các đơn hình có số chiều thấp hơn được ánh xạ vào các mặt, vốn không chứa $y$. Theo @lem:cell-local-sum,
+Cho $\mathcal{S}$ là biên của đơn hình trên $\{ 0, \ldots, n+1 \}$, gồm mọi tập con thực sự khác rỗng của nó, nên $|\mathcal{S}| \cong S^n$. Giả sử $f \colon |\mathcal{S}| \to |\mathcal{S}|$ có một xấp xỉ đơn hình $g \colon \operatorname{Sd}^r \mathcal{S} \to \mathcal{S}$. Cố định một đơn hình $n$ chiều $\sigma$ của $\mathcal{S}$ và trọng tâm $y$ của nó. Một đơn hình $n$ chiều $\tau$ của $\operatorname{Sd}^r \mathcal{S}$ chứa một điểm của $g^{-1}(y)$ chỉ khi $g$ ánh xạ các đỉnh của nó một cách song ánh lên các đỉnh của $\sigma$. Khi đó $g$ là một phép đồng phôi afin $|\tau| \to |\sigma|$, và có đúng một điểm như vậy, nằm bên trong $\tau$. Các đơn hình có số chiều thấp hơn được ánh xạ vào các mặt, vốn không chứa $y$. Theo @lem:cell-local-sum,
 $$ \deg f = \deg g = p - q , $$ {#eq:lef-degree-count}
 trong đó $p$ và $q$ đếm các đơn hình $n$ chiều $\tau$ mà $g$ ánh xạ lên $\sigma$ thuận và ngược định hướng. Ở đây mỗi bậc địa phương bằng $\pm 1$, như với một phép đồng phôi (@def:cell-local-degree).
 

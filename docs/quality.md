@@ -24,6 +24,8 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | S010 | The tables of the rules in docs/quality.md are the list of mhb (`mhb rules`) | warning |
 | S011 | No bare bar in the inline math of a row of a pipe table, which GitHub reads as the end of the cell: write `\lvert` and `\rvert`, or `\mid` | fault |
 | S012 | Each fenced code block prints as code: a fence that ends a block has nothing after it, and no code block is inside display math or a figure | fault |
+| S013 | No TeX in a row of a pipe table outside `$...$` and code (a command, `x^2`, `x^{n}`, `F_p`), which the page prints as it is | warning |
+| S014 | A row of a pipe table in summary.md has no formula in words outside `$...$` and code: the name of a Greek letter or a sign `=`, `<`, `>`, `->` (names of the subject such as "gamma function" or "beta numbers" are right) | warning |
 
 ### Labels and references (R)
 
@@ -84,6 +86,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | F005 | Text in a figure uses only symbols of the notation registry | planned |
 | F006 | Each SVG picture of a figure, in English or in a language, is at most 300 KB | warning |
 | F007 | A figure program takes its colours from the palette (no hex colour, no colour of xcolor), and a figure uses the accent or the series colours, not both | warning |
+| F008 | The record of each picture of a figure with a decorator, in English or in a language, has an alt text for readers who cannot see it | warning |
 
 ### Style (W)
 
@@ -97,6 +100,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | W006 | No word that the banned list bans in one sense only, used in that sense | warning |
 | W007 | Spelling against a word list of US English plus the words of the registries | planned |
 | W008 | No subscript such as `S_4` in a box title outside `$...$` and backticks, because the PDF prints the underscore | warning |
+| W009 | No `--` or `---`, which pandoc prints as a dash, in the prose of a page outside code and math, or in a text field of `volume.yaml`, `chapter.yaml`, `refs/` or `concepts/`; no em or en dash in `refs/` or `concepts/` | fault |
 
 ### Budgets (B)
 
@@ -115,6 +119,7 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | I004 | No word of the banned list of the language | fault |
 | I005 | The text of a translation is in Unicode NFC | fault |
 | I006 | Each label of a figure of a translated volume is in the sidecar of its program, and each entry of a sidecar is a label of its figures | warning |
+| I007 | Each name in the map `alt:` of a sidecar is a figure of its program, with its alt as text | fault |
 
 ### The web reader (P)
 

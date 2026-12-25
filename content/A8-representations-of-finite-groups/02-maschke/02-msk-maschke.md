@@ -18,6 +18,9 @@ since $hg$ runs over $G$ when $g$ does. So $\bar{\pi}$ is an intertwining map, a
 For the last claim, use induction on $\dim V$. If $V = 0$, it is the empty sum. Otherwise let $W$ be a nonzero subrepresentation of the smallest dimension, which is irreducible. Then $V = W \oplus U$ with $\dim U < \dim V$, and $U$ is a direct sum of irreducible subrepresentations by induction.
 :::
 
+::: lean thm:msk-maschke
+:::
+
 In the language of modules, this is the step that A6, @exr:ssm-maschke1899, gives: averaging a projection makes it $k[G]$-linear. The theorem keeps the promise of A6 that this book proves Maschke's theorem.
 
 ::: example ex:msk-s3-line (A complement in $k^3$)
@@ -90,9 +93,12 @@ If $\operatorname{char} k$ does not divide $|G|$, then $k[G]$ is a semisimple ri
 The regular representation is $k[G]$ as a module over itself, and it has finite dimension $|G|$. By @thm:msk-maschke it is a direct sum of simple submodules, so $k[G]$ is a semisimple ring (A6, @def:ssm-semisimple-ring). The rest is A6, @thm:ssm-ring-modules.
 :::
 
+::: lean cor:msk-semisimple
+:::
+
 The condition on the characteristic cannot be dropped, for any group.
 
-::: proposition prop:msk-converse (The converse of Maschke's theorem)
+::: proposition prop:msk-converse (The converse of Maschke's theorem) {lean="none: the proof needs a submodule of the regular module with no complement in characteristic p, which is long and left to a later pass"}
 If $\operatorname{char} k$ divides $|G|$, then $k[G]$ is not semisimple. The element $N = \sum_{g \in G} g$ spans a subrepresentation $kN$ of the regular representation with no invariant complement, and $N^2 = 0$.
 :::
 

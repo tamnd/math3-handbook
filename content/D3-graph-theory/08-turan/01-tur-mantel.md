@@ -50,7 +50,7 @@ In a graph with no triangle each term on the left of @eq:tur-square-sum is at mo
 
 ## Triangles above the bound
 
-::: proposition prop:tur-triangle-count (Many edges give many triangles)
+::: proposition prop:tur-triangle-count (Many edges give many triangles) {lean="none: a long counting argument over the edges"}
 A graph $G$ with $n$ vertices and $m$ edges has at least $\dfrac{m (4m - n^2)}{3n}$ triangles.
 :::
 

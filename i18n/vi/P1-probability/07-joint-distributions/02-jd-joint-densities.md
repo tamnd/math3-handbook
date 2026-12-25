@@ -1,7 +1,7 @@
 ---
 title: Hàm khối xác suất đồng thời, mật độ đồng thời và phân phối biên
 source: content/P1-probability/07-joint-distributions/02-jd-joint-densities.md
-source_hash: "2358e12b"
+source_hash: "1cd018c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Tung một đồng xu cân đối ba lần. Gọi $X$ là số mặt ngửa tron
 ::: definition def:jd-joint-pmf (Hàm khối xác suất đồng thời)
 Một vectơ ngẫu nhiên $(X, Y)$ là rời rạc nếu nó nhận giá trị trong một tập đếm được $S \subseteq \mathbb{R}^2$. **Hàm khối xác suất đồng thời** của nó là
 $$ p_{X,Y}(x, y) = \mathbb{P}(X = x, \ Y = y) , \qquad (x, y) \in \mathbb{R}^2 . $$
+:::
+
+::: lean def:jd-joint-pmf
 :::
 
 Cặp này rời rạc khi và chỉ khi $X$ và $Y$ rời rạc: nếu $X$ nhận giá trị trong $S_1$ và $Y$ trong $S_2$ thì $(X, Y)$ nhận giá trị trong tập đếm được $S_1 \times S_2$. Hàm khối xác suất đồng thời không âm, bằng 0 ngoài $S$, và các giá trị của nó có tổng bằng 1 theo tính cộng tính đếm được. Với một tập $B$ của mặt phẳng,
@@ -28,6 +31,9 @@ Hàm khối xác suất đồng thời của $X$, số mặt ngửa trong hai l�
 
 ::: definition def:marginal (Phân phối biên)
 Cho $(X, Y)$ là một vectơ ngẫu nhiên. Phân phối của $X$ và phân phối của $Y$ là các **phân phối biên** của $(X, Y)$. Tương tự, các phân phối biên của $(X_1, \ldots, X_n)$ là các phân phối của các tọa độ $X_i$.
+:::
+
+::: lean def:marginal
 :::
 
 ::: proposition prop:jd-marginal-pmf (Hàm khối xác suất biên)
@@ -56,6 +62,9 @@ $$ \mathbb{P}(a < X \le b, \ c < Y \le d) = \int_a^b \!\! \int_c^d f(x, y) \, dy
 với mọi $a < b$ và $c < d$. Ta viết $f_{X,Y}$ cho một mật độ đồng thời của $(X, Y)$. Mật độ đồng thời của $(X_1, \ldots, X_n)$ được định nghĩa tương tự với các hình hộp trong $\mathbb{R}^n$.
 :::
 
+::: lean def:joint-density
+:::
+
 Từ các hình chữ nhật ta có được các miền khác. Cho $B$ là một miền giới hạn bởi hữu hạn đường thẳng và đồ thị. Khi đó
 $$ \mathbb{P}\big((X, Y) \in B\big) = \iint_B f_{X,Y}(x, y) \, dx \, dy . $$
 Hai vế đều là các xác suất trùng nhau trên các hình chữ nhật, và N6 chứng minh rằng chúng trùng nhau trên mọi tập Borel. Nói riêng, $F_{X,Y}(x, y) = \int_{-\infty}^x \int_{-\infty}^y f$, tổng thể tích dưới $f$ bằng 1, và tại một điểm mà $f$ liên tục, $\partial^2 F_{X,Y} / \partial x \, \partial y = f$. @fig:jd-joint-density-surface vẽ một mật độ đồng thời dưới dạng một mặt cong.
@@ -74,6 +83,9 @@ là các mật độ của $X$ và $Y$, tại mỗi điểm mà các tích phân
 Biến cố $\{X \le x\}$ là $\{(X, Y) \in B\}$ với nửa mặt phẳng $B = (-\infty, x] \times \mathbb{R}$. Tính thể tích trên $B$ như một tích phân lặp với tích phân theo $y$ ở bên trong:
 $$ F_X(x) = \iint_B f = \int_{-\infty}^{x} \Big( \int_{-\infty}^{\infty} f(u, y) \, dy \Big) du = \int_{-\infty}^{x} f_X(u) \, du . $$
 Đây là định nghĩa của mật độ (@def:density). Chứng minh cho $Y$ tương tự, với tích phân theo $x$ ở bên trong.
+:::
+
+::: lean prop:jd-marginal-density
 :::
 
 ::: example ex:jd-x-plus-y (Một mật độ trên hình vuông)
@@ -109,6 +121,9 @@ $$ \mathbb{E}[g(X, Y)] = \iint_{\mathbb{R}^2} g(x, y) \, f(x, y) \, dx \, dy . $
 
 ::: proof
 Phần 1 có chứng minh giống hệt phần 1 của @thm:lotus: gom các điểm $(x, y)$ của $S$ theo giá trị của $g$. Phần 2 được chứng minh trong N6. Với một hàm $g$ nhận hữu hạn giá trị $v_k$ trên các miền $B_k$, nó suy ra từ $\mathbb{P}(g(X, Y) = v_k) = \iint_{B_k} f$.
+:::
+
+::: lean thm:jd-lotus
 :::
 
 Chẳng hạn, với mật độ $x + y$ của @ex:jd-x-plus-y, $\mathbb{E}[XY] = \int_0^1 \int_0^1 xy(x + y) \, dy \, dx = 2 \int_0^1 \int_0^1 x^2 y \, dy \, dx = \frac13$.

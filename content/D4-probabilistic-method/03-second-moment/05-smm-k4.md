@@ -8,7 +8,7 @@ The mean is of the order $n^4 p^6 = (p \, n^{2/3})^6$. So it tends to 0 when $p 
 
 ## The theorem
 
-::: theorem thm:smm-k4-threshold (The threshold of $K_4$)
+::: theorem thm:smm-k4-threshold (The threshold of $K_4$) {lean="none: needs copies of `K_4` in `G(n, p)` and their variance; the proof is long"}
 Let $X$ be the number of copies of $K_4$ in $G(n, p)$, with $p = p(n)$.
 
 1. If $p \, n^{2/3} \to 0$, then $X = 0$ whp.

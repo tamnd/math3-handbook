@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.4pt" height="130.78pt" viewBox="0 0 362.4 130.78">
 <!-- figure n4-lvar-wronskian from figs/N4/n4-lvar-wronskian.py, function wronskian; fig:lvar-wronskian -->
-<metadata id="m3-figure">{"name": "n4-lvar-wronskian", "source": "figs/N4/n4-lvar-wronskian.py", "function": "wronskian", "labels": ["fig:lvar-wronskian"], "sha256": "d805f383dd2bf49acbf37af875fe89ab5631904b03a25eee2d2c8e33403da0ab", "alt": "Three panels in the plane of y and y'. Each shows two arrows from the origin and the shaded parallelogram that they span. At t = 0 the arrows are the unit vectors and the parallelogram is the unit square. At t = 1.5 the arrows have turned clockwise and the parallelogram is thinner, of area 0.755. At t = 3 they have turned further and the parallelogram is thinner still, of area 0.325."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lvar-wronskian", "source": "figs/N4/n4-lvar-wronskian.py", "function": "wronskian", "labels": ["fig:lvar-wronskian"], "sha256": "a596264a17598ce4cb6bd6b29a21936bb5f3a2a2f72a29868f9115a6f4412e53", "alt": "Three panels in the plane of y and y'. Each shows two arrows from the origin and the shaded parallelogram that they span. At t = 0 the arrows are the unit vectors and the parallelogram is the unit square. At t = 1.5 the arrows have turned clockwise and the parallelogram is smaller, of area 0.755. At t = 3 they have turned further and the parallelogram is smaller still, of area 0.325."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

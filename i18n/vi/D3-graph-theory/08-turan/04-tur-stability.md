@@ -1,7 +1,7 @@
 ---
 title: "Tính ổn định"
 source: content/D3-graph-theory/08-turan/04-tur-stability.md
-source_hash: "58a5dbfe"
+source_hash: "fefb5a84"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \sum_{v \in C} \deg v \le 2\ell + 2(n - \ell) = 2n . $$
 Nhưng mỗi bậc lớn hơn $2n/5$, nên tổng lớn hơn $\ell \cdot 2n/5 \ge 2n$. Mâu thuẫn này chứng minh định lý.
 :::
 
+::: lean thm:tur-andrasfai
+:::
+
 ## Cận là chặt
 
 ::: proposition prop:tur-blowup (Đồ thị thổi phồng của $C_5$)
@@ -34,6 +37,9 @@ Cho $t \ge 1$. Thay mỗi đỉnh của chu trình 5 đỉnh bằng một tập 
 
 ::: proof
 Hai đỉnh chỉ kề nhau nếu các tập của chúng đến từ hai đỉnh kề nhau của $C_5$. Một tam giác sẽ đến từ ba đỉnh đôi một kề nhau của $C_5$, mà $C_5$ không có ba đỉnh như vậy. Mỗi đỉnh có $t$ láng giềng trong mỗi tập của hai tập kề bên. Lấy mỗi tập một đỉnh cho một chu trình 5 đỉnh, nên đồ thị không phải là đồ thị hai phía.
+:::
+
+::: lean prop:tur-blowup
 :::
 
 Đồ thị này là [đồ thị thổi phồng]{.idx} của $C_5$, được vẽ trong @fig:tur-blowup. Vậy hằng số $2/5$ trong @thm:tur-andrasfai không thể hạ thấp. Hãy để ý định lý nói gì về số cạnh. Một đồ thị với $\delta > 2n/5$ có hơn $n^2/5$ cạnh, thấp hơn nhiều so với $n^2/4$ của Mantel. Một điều kiện về bậc nhỏ nhất mạnh hơn một điều kiện về số cạnh, và nó cho đúng cấu trúc.
@@ -52,7 +58,7 @@ $$ \delta(G) > \frac{3r - 4}{3r - 1}\, n $$
 thì $r$-tô màu được. Với $r = 2$ hằng số là $2/5$. Lấy đồ thị thổi phồng của $C_5$ với các phần kích thước $a$ và đồ thị $T_{r-2}(3a(r-2))$, và nối mỗi đỉnh của đồ thị này với mỗi đỉnh của đồ thị kia. Đồ thị thu được là chính quy bậc $(3r-4)a$ trên $(3r-1)a$ đỉnh, không có $K_{r+1}$, và cần $r + 1$ màu. Vậy hằng số là chặt.
 :::
 
-Một kiểu ổn định thứ hai đếm cạnh, không đếm bậc. Erdős và Simonovits đã chứng minh rằng một đồ thị không có $K_{r+1}$ và có $t_r(n) - o(n^2)$ cạnh có thể biến thành $T_r(n)$ bằng cách thêm và bỏ $o(n^2)$ cạnh. Vậy các đồ thị gần cực trị thì gần đồ thị cực trị. D7 Tổ hợp cực trị chứng minh điều này bằng bổ đề chính quy.
+Một kiểu ổn định thứ hai đếm cạnh, không đếm bậc. Erdős và Simonovits đã chứng minh rằng một đồ thị không có $K_{r+1}$ và có $t_r(n) - o(n^2)$ cạnh có thể biến thành $T_r(n)$ bằng cách thêm và bỏ $o(n^2)$ cạnh. Vậy các đồ thị gần cực trị thì gần đồ thị cực trị. D7 Tổ hợp cực trị, Chương 1 chứng minh điều này với một cận tường minh cho số cạnh phải thêm và bỏ.
 
 ::: check chk:tur-stability
 1. Vì sao chứng minh của @thm:tur-andrasfai cần một chu trình lẻ ngắn nhất, chứ không phải một chu trình lẻ bất kỳ?

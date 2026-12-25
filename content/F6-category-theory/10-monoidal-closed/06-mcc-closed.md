@@ -12,6 +12,9 @@ $$ \mathcal{C}(X \otimes A, Y) \cong \mathcal{C}(X, [A, Y]) , $$ {#eq:mcc-closed
 natural in $X$ and $Y$. The object $[A, Y]$ is the **internal hom** of $A$ and $Y$. The counit of the adjunction is the evaluation $\operatorname{ev} \colon [A, Y] \otimes A \to Y$.
 :::
 
+::: lean def:mcc-closed
+:::
+
 By @thm:adj-unique the right adjoint is unique up to a unique isomorphism, so being closed is a property of a monoidal category. For a morphism $u \colon A' \to A$, the transpose of $\operatorname{ev} \circ (1_{[A, Y]} \otimes u) \colon [A, Y] \otimes A' \to Y$ is a morphism $[A, Y] \to [A', Y]$. So the internal hom is a functor $\mathcal{C}^{\mathrm{op}} \times \mathcal{C} \to \mathcal{C}$, like the hom-functor. Mathlib asks for a right adjoint of $A \otimes -$ instead. In a symmetric monoidal category the braiding turns one form into the other.
 
 ::: theorem thm:mcc-vect-closed (Vector spaces are closed)
@@ -22,6 +25,9 @@ Let $K$ be a field. The monoidal category $(\mathsf{Vect}_K, \otimes, K)$ is clo
 By the universal property of the tensor product (@thm:tp-universal), the linear maps $U \otimes V \to W$ correspond to the bilinear maps $\beta \colon U \times V \to W$, by $h \mapsto (u, v) \mapsto h(u \otimes v)$. A map $\beta$ is bilinear exactly when each $\beta(u, -)$ is linear and $u \mapsto \beta(u, -)$ is a linear map $U \to \operatorname{Hom}(V, W)$. The composite bijection is
 $$ \varphi(h)(u)(v) = h(u \otimes v) . $$
 For linear maps $a \colon U' \to U$ and $k \colon W \to W'$, both $\varphi(k \circ h \circ (a \otimes 1_V))(u')(v)$ and $(k \circ \varphi(h)(a(u')))(v)$ equal $k(h(a(u') \otimes v))$. This is @eq:adj-natural, so $\varphi$ is an adjunction. Its counit is $\varphi^{-1}(1_{\operatorname{Hom}(V, W)})$, the map $f \otimes v \mapsto f(v)$.
+:::
+
+::: lean thm:mcc-vect-closed
 :::
 
 The same proof works for abelian groups with $\operatorname{Hom}(A, B)$ and for modules over a commutative ring. @fig:mcc-evaluation shows the evaluation for $\mathbb{Q}^2$ as a matrix.
@@ -45,6 +51,9 @@ A category $\mathcal{C}$ with finite products is a **cartesian closed category**
 $$ \operatorname{ev} \circ (\hat{f} \times 1_A) = f . $$ {#eq:mcc-transpose}
 :::
 
+::: lean def:mcc-cartesian-closed
+:::
+
 The explicit form is the dual of the universal arrow form of the adjunction (@thm:adj-universal-arrows). So a cartesian closed category is a closed monoidal category whose tensor product is the product.
 
 ::: theorem thm:mcc-set-ccc (Sets are cartesian closed)
@@ -55,6 +64,9 @@ The category $\mathsf{Set}$ is cartesian closed, with $B^A$ the set of all maps 
 Part 1 of @prop:adj-exponential gives the adjunction $- \times A \dashv (-)^A$ by $f \mapsto \hat{f}$, where $\hat{f}(x)(a) = f(x, a)$. By @eq:adj-transpose its counit is the transpose of $1_{B^A}$, the map $(g, a) \mapsto g(a)$.
 :::
 
+::: lean thm:mcc-set-ccc
+:::
+
 @exr:mcc-prove-set-ccc checks @eq:mcc-transpose by elements. A computer stores a map of finite sets as the table of its values, and the algorithm passes between the two tables.
 
 ::: algorithm alg:mcc-curry (Currying and uncurrying)
@@ -62,6 +74,9 @@ Part 1 of @prop:adj-exponential gives the adjunction $- \times A \dashv (-)^A$ b
 2. for each $x$ in $X$
 3. | let $\hat{f}(x)$ be the code $\sum_y f(x, y) |Z|^y$ of the map $y \mapsto f(x, y)$
 4. return $\hat{f}$; for the inverse, list $\operatorname{ev}(g(x), y)$ for all $x$ and $y$
+:::
+
+::: lean alg:mcc-curry
 :::
 
 ```go file=examples/F6/monoidal/monoidal.go region=curry
@@ -89,13 +104,16 @@ Let $\mathcal{C}$ be a small category. The category of presheaves on $\mathcal{C
 For $x \in X(c)$, let $\tilde{x} \colon y(c) \to X$ be the natural transformation with $\tilde{x}_c(1_c) = x$ (@thm:yon-lemma). For $h \colon X \times F \to G$, let $\hat{h}_c(x) = h \circ (\tilde{x} \times 1_F)$. For $g \colon X \to G^F$, let $\check{g}_c(x, s) = g_c(x)_c(1_c, s)$. The two maps are inverse to each other, by the Yoneda lemma, and $\check{g} = \operatorname{ev} \circ (g \times 1_F)$. @exr:mcc-prove-presheaf checks the details.
 :::
 
+::: lean thm:mcc-presheaf-ccc
+:::
+
 For $\mathcal{C}$ with one object and one morphism, this is $\mathsf{Set}$ again. For a group $H$ as a category, a presheaf is a right action $x \mapsto x h$ of $H$ on a set. The rule $h \cdot x = x h^{-1}$ turns it into a left action, so the presheaves are the $H$-sets. The exponential of two $H$-sets is the set of all maps between them, and $h$ acts on a map $f$ by $x \mapsto h f(h^{-1} x)$.
 
 ## Spaces
 
 The category $\mathsf{Top}$ is not cartesian closed. The proof uses the quotient map $q \colon \mathbb{R} \to \mathbb{R}/\mathbb{Z}$ that collapses the integers to one point $\ast$. It is the coequalizer of the inclusion $\mathbb{Z} \to \mathbb{R}$ and the constant map $0$ (@ex:lim-coequalizers).
 
-::: proposition prop:mcc-top-not-ccc (Spaces are not cartesian closed)
+::: proposition prop:mcc-top-not-ccc (Spaces are not cartesian closed) {lean="none: the proof that the product of the quotient map with the identity of the rationals is not a quotient map builds an explicit open set that is a union of fibres, which is long"}
 The functor $- \times \mathbb{Q} \colon \mathsf{Top} \to \mathsf{Top}$ has no right adjoint, since $q \times 1_{\mathbb{Q}}$ is not a quotient map.
 :::
 
@@ -125,6 +143,9 @@ Let $A$ be a locally compact Hausdorff space. Then $- \times A \colon \mathsf{To
 This is part 2 of @prop:adj-exponential, which rests on G1, @thm:fsp-exponential-law. The counit sends $(g, a)$ to $g(a)$, and it is continuous by G1, @thm:fsp-evaluation.
 :::
 
+::: lean prop:mcc-exponential-law
+:::
+
 To get a cartesian closed category of spaces, topologists replace $\mathsf{Top}$ by the compactly generated spaces of @exr:lim-compactly-generated, with a modified product.
 
 ## Products distribute over sums
@@ -135,6 +156,9 @@ Let $\mathcal{C}$ be a cartesian closed category with finite coproducts. Then th
 
 ::: proof
 The functor $- \times C$ is a left adjoint, so it preserves coproducts and initial objects (@thm:adj-preserves-limits). So $(A + B) \times C$ with $i_1 \times 1_C$ and $i_2 \times 1_C$ is a coproduct of $A \times C$ and $B \times C$. The morphism of the statement compares two coproducts, so it is an isomorphism.
+:::
+
+::: lean prop:mcc-distributive
 :::
 
 In a category with a zero object $0$, the terminal object is $0$, so $C \cong 0 \times C$, and $0 \times C$ would be initial. So $\mathsf{Vect}_K$, $\mathsf{Ab}$ and $\mathsf{Grp}$ are not cartesian closed. The vector spaces are closed for $\otimes$, and not for the product $\oplus$.

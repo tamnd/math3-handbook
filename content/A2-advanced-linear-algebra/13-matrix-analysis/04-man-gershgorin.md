@@ -8,6 +8,9 @@ The eigenvalues of a large matrix are expensive to find, but a region that holds
 Let $A$ be an $n \times n$ complex matrix and $R_i = \sum_{j \ne i} |a_{ij}|$. The **Gershgorin disc** number $i$ of $A$ is the closed disc $D_i = \{ z \in \mathbb{C} : |z - a_{ii}| \le R_i \}$.
 :::
 
+::: lean def:man-gershgorin-disc
+:::
+
 ::: theorem thm:man-gershgorin (Gershgorin)
 Let $A$ be an $n \times n$ complex matrix.
 
@@ -39,6 +42,9 @@ If $|a_{ii}| > R_i$ for every $i$, then $A$ is invertible.
 No disc holds $0$, so $0$ is not an eigenvalue.
 :::
 
+::: lean cor:man-diagonally-dominant
+:::
+
 A matrix with $|a_{ii}| > R_i$ for every $i$ is called strictly diagonally dominant. Such matrices come from many discrete models, and the Jacobi iteration of @exr:man-iteration converges for them. The discs of `examples/A2/gershgorin` come from one pass over the rows:
 
 ```go file=examples/A2/gershgorin/gershgorin.go region=discs
@@ -60,7 +66,7 @@ The function `Groups` then joins the discs that overlap, directly or through oth
 
 The discs say where the eigenvalues of $A$ are. A second question is how far they move when $A$ becomes $A + E$. If $A$ is diagonal, the discs of $A + E$ give an answer at once. For a diagonalizable $A$ we change the basis first.
 
-::: proposition prop:man-bauer-fike (Bauer and Fike)
+::: proposition prop:man-bauer-fike (Bauer and Fike) {lean="none: the statement uses the condition number in the p-norms for p equal to 1, 2 and infinity, which this library does not have"}
 Let $A = V \Lambda V^{-1}$ with $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$, and let $p$ be $1$, $2$ or $\infty$. Every eigenvalue $\mu$ of $A + E$ has
 $$ \min_i |\mu - \lambda_i| \le \kappa_p(V) \, \lVert E \rVert_p . $$
 :::

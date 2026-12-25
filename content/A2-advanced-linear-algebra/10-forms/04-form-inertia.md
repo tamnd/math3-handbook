@@ -25,13 +25,16 @@ $$ \dim W \le n - \dim N = p . $$
 This proves the claim for $n_+$. Apply it to $-Q$ to get $n_-$. In an orthogonal basis the radical is spanned by the $v_k$ with $d_k = 0$, so $n_0 = \dim \operatorname{rad} B$.
 :::
 
+::: lean thm:form-sylvester
+:::
+
 @fig:form-sylvester shows two orthogonal bases for $x^2 - y^2$. Each has one vector with $Q > 0$ and one with $Q < 0$.
 
 ::: figure fig:form-sylvester {fig=a2-form-sylvester width=0.6}
 The regions $Q > 0$ (coloured) and $Q < 0$ (grey) of $Q(x, y) = x^2 - y^2$, split by the isotropic lines $y = \pm x$. Black: the standard basis. Coloured: the basis $w_1 = (2, 1)$, $w_2 = (1, 2)$, which is orthogonal for $B$, with $Q(w_1) = 3$ and $Q(w_2) = -3$. The two vectors are mirror images in the line $y = x$. Every orthogonal basis has one vector in each region.
 :::
 
-::: theorem thm:form-real-classification (Real symmetric matrices up to congruence)
+::: theorem thm:form-real-classification (Real symmetric matrices up to congruence) {lean="none: Mathlib has the equivalence of a real quadratic form with a sum of squares with weights 1, minus 1 and 0, but not the matrix form up to congruence"}
 Every real symmetric matrix $A$ is congruent to exactly one matrix of the form
 $$ \begin{pmatrix} I_{n_+} & & \\ & -I_{n_-} & \\ & & 0 \end{pmatrix} . $$
 So two real symmetric $n \times n$ matrices are congruent exactly when they have the same signature. The rank is $n_+ + n_-$.

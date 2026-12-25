@@ -1,7 +1,7 @@
 ---
 title: Phép chiếu nổi
 source: content/G2-classical-geometry/07-spherical-geometry/05-sph-stereographic.md
-source_hash: "331ef4ed"
+source_hash: "8699b0f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Phép chiếu nổi biến mặt cầu thành mặt phẳng. Nó giữ nguyên g
 ::: definition def:sph-stereographic (Phép chiếu nổi)
 **Phép chiếu nổi** của mặt cầu từ $N$ là ánh xạ $s : S^2 \setminus \{ N \} \to \mathbb{R}^2$ biến $x$ thành điểm mà đường thẳng đi qua $N$ và $x$ gặp mặt phẳng $x_3 = 0$:
 $$s(x) = \frac{(x_1, x_2)}{1 - x_3}.$$
+:::
+
+::: lean def:sph-stereographic
 :::
 
 Điểm $N + t(x - N)$ của đường thẳng có tọa độ thứ ba bằng $0$ khi $t = 1/(1 - x_3)$, và điều này cho công thức. Đặt $r^2 = u^2 + v^2$. Ánh xạ ngược là
@@ -25,7 +28,7 @@ $$s^{-1}(u, v) = \frac{(2u, \, 2v, \, r^2 - 1)}{r^2 + 1}.$$
 
 Một đường tròn trên mặt cầu là giao của $S^2$ với một mặt phẳng $\alpha x_1 + \beta x_2 + \gamma x_3 = h$, trong đó $\alpha^2 + \beta^2 + \gamma^2 = 1$ và $|h| < 1$. Nó là một đường tròn lớn khi $h = 0$. Nó đi qua $N$ đúng khi $\gamma = h$.
 
-::: theorem thm:sph-stereographic-circles (Phép chiếu nổi và đường tròn)
+::: theorem thm:sph-stereographic-circles (Phép chiếu nổi và đường tròn) {lean="none: Mathlib có phép chiếu nổi, nhưng không có tác động của nó lên đường tròn"}
 Cho $C$ là đường tròn của $S^2$ nằm trong mặt phẳng $\alpha x_1 + \beta x_2 + \gamma x_3 = h$, như trên.
 
 1. Nếu $C$ đi qua $N$, thì $s$ biến $C \setminus \{ N \}$ lên đường thẳng $\alpha u + \beta v = h$.
@@ -48,7 +51,7 @@ Vế phải dương, nên đây là đường tròn đã nêu.
 
 Góc giữa hai đường cong tại một điểm chung là góc giữa các vectơ tiếp xúc của chúng. Một ánh xạ là bảo giác khi nó giữ nguyên các góc này.
 
-::: theorem thm:sph-stereographic-conformal (Phép chiếu nổi giữ nguyên góc)
+::: theorem thm:sph-stereographic-conformal (Phép chiếu nổi giữ nguyên góc) {lean="none: Mathlib có phép chiếu nổi, nhưng không có sự kiện rằng nó giữ nguyên góc"}
 Nếu hai đường cong trên $S^2 \setminus \{ N \}$ gặp nhau dưới góc $\theta$, thì ảnh của chúng qua $s$ gặp nhau dưới góc $\theta$.
 :::
 

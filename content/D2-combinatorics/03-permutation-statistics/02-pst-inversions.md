@@ -52,7 +52,7 @@ So $c_i$ counts the inversions with the left end at place $i$, and
 $$ \operatorname{inv}(w) = c_1 + c_2 + \dots + c_n . $$ {#eq:pst-inv-code}
 There are $n - i$ places after $i$, so $0 \le c_i \le n - i$. For $w = 35142$ the code is $(2, 3, 0, 1, 0)$: after the 3 come the smaller entries 1 and 2, after the 5 come 1, 4 and 2, and so on.
 
-::: proposition prop:pst-lehmer-bijection (The Lehmer code is a bijection)
+::: proposition prop:pst-lehmer-bijection (The Lehmer code is a bijection) {lean="none: no Lehmer code in Mathlib; injectivity is a long proof"}
 The map $w \mapsto L(w)$ is a bijection from $S_n$ to the set of sequences $(c_1, \dots, c_n)$ of integers with $0 \le c_i \le n - i$.
 :::
 
@@ -93,7 +93,7 @@ which writes the rank in the [factorial number system]{.idx}. The test `TestLehm
 
 ## The generating polynomial
 
-::: theorem thm:pst-inversion-gf (The inversion polynomial)
+::: theorem thm:pst-inversion-gf (The inversion polynomial) {lean="none: needs the insertion bijection on `Perm (Fin n)`"}
 For each $n \ge 1$,
 $$ \sum_{w \in S_n} q^{\operatorname{inv}(w)} = (1)(1 + q)(1 + q + q^2) \cdots (1 + q + \dots + q^{n-1}) . $$ {#eq:pst-inversion-gf}
 :::

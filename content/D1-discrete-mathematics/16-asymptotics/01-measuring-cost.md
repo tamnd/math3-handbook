@@ -17,6 +17,9 @@ Let $A$ be an algorithm, and let each input of $A$ have a size, a natural number
 $$ T_A(n) = \max \{ \text{number of steps of } A \text{ on } x : x \text{ an input of size } n \} . $$
 :::
 
+::: lean def:running-time
+:::
+
 This is the running time in the worst case. The worst case is a guarantee: no input of size $n$ costs more. The cost in the best case uses the minimum instead, and it is rarely useful. The cost on average needs a probability on the inputs of size $n$, and it is the expectation of the number of steps, as in Chapter 15. Section 4 computes such an average for insertion sort.
 
 ::: example ex:asy-linear-search (Linear search)
@@ -41,6 +44,9 @@ Input: numbers $a_0 \le a_1 \le \dots \le a_{n-1}$ and a number $x$.
 4. $\quad$ if $a_{\mathit{mid}} = x$: return $\mathit{mid}$
 5. $\quad$ if $a_{\mathit{mid}} < x$: set $\mathit{lo} = \mathit{mid} + 1$; else set $\mathit{hi} = \mathit{mid}$
 6. return "not found"
+:::
+
+::: lean alg:binary-search
 :::
 
 The positions $i$ with $\mathit{lo} \le i < \mathit{hi}$ form the interval that is left to search. @fig:binary-search shows a search in a list of 16 numbers. The function `Search` of `examples/D1/binsearch` does the same steps and counts the rounds:
@@ -69,6 +75,9 @@ Why is binary search correct? The comments in the code state a property that the
 
 ::: definition def:loop-invariant (Loop invariant)
 A **loop invariant** of a loop is a statement about the variables of the algorithm with two properties. It holds when the loop starts. If it holds before a pass through the loop, then it holds after the pass.
+:::
+
+::: lean def:loop-invariant
 :::
 
 By induction on the number of passes, a loop invariant holds after every pass, and so it holds when the loop stops. To prove a loop correct, we choose an invariant that, together with the condition that stops the loop, gives the result we want.

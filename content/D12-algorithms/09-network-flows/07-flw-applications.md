@@ -8,7 +8,7 @@ Many problems that do not mention flows become flow problems after a small const
 
 How many paths from $s$ to $t$ in a directed graph share no arc? And how many arcs must fail before no path is left? K. Menger proved in 1927 that the two numbers are equal, in the form for vertices [@menger1927]. D3, Chapter 1 proves the theorem by induction on the number of edges. Here it follows from flows with unit capacities.
 
-::: theorem thm:flw-menger-arcs (Menger's theorem for arcs)
+::: theorem thm:flw-menger-arcs (Menger's theorem for arcs) {lean="none: the proof needs integral flows and their decomposition into paths, which this library has not stated yet"}
 Let $s$ and $t$ be two different vertices of a directed graph $G$. The largest number of paths from $s$ to $t$ that pairwise share no arc equals the least number of arcs whose removal leaves no path from $s$ to $t$.
 :::
 
@@ -31,6 +31,9 @@ Let $G = (V, E)$ be a directed graph with capacities $c$, and give each vertex $
 $$f(V, v) - f(v, V) = d(v) \quad \text{for each } v \in V.$$
 :::
 
+::: lean def:flw-circulation
+:::
+
 A vertex with $d(v) > 0$ consumes $d(v)$ units, and a vertex with $d(v) < 0$ supplies $-d(v)$ units. Summing the condition over all $v$ gives $0 = \sum_v d(v)$, as in @sec:flw-networks. So the total supply must equal the total demand $D = \sum_{d(v) > 0} d(v)$, and we assume this from now on. The graph has no source or sink here. Add them.
 
 ::: proposition prop:flw-circulation (Circulations by a flow)
@@ -47,6 +50,9 @@ $$\sum_{v \in A,\, d(v) < 0} \bigl( -d(v) \bigr) + \sum_{v \notin A,\, d(v) > 0}
 It is at least $D$ exactly when $c(V \setminus A, A) \ge \sum_{v \in A} d(v)$. Each cut of the new network has this form for some $A$. The cut with $T = \{t^*\}$ has capacity $D$, so the maximum flow is at most $D$. By @thm:flw-max-flow-min-cut it equals $D$ exactly when all cuts have capacity at least $D$. The last claim is @thm:flw-integrality.
 :::
 
+::: lean prop:flw-circulation
+:::
+
 The condition says that the demand of each set $A$ is at most what can flow into $A$. For $A = V$ and $A = \emptyset$ it gives $0 \le 0$. Lower bounds on the flow of arcs reduce to demands too (@exr:flw-lower-bounds).
 
 ## Project selection
@@ -55,7 +61,7 @@ A firm can run four projects $P_1, \dots, P_4$ with the profits $10, 7, 1, 3$. T
 
 Build a network with the source $s$, a vertex for each project and each tool, and the sink $t$. It has an arc $(s, P_i)$ with capacity the profit $p_i$, an arc $(T_j, t)$ with capacity the cost $c_j$, and an arc $(P_i, T_j)$ of capacity $\infty$ when $P_i$ needs $T_j$. In practice $\infty$ is any number above $\sum_i p_i$.
 
-::: proposition prop:flw-project-selection (Project selection by a minimum cut)
+::: proposition prop:flw-project-selection (Project selection by a minimum cut) {lean="none: the statement uses the network of a project selection problem, which this library has not stated yet"}
 Let $P = \sum_i p_i$. The largest net profit of a set of projects equals $P - c(S, T)$ for a minimum cut $(S, T)$, and the projects in $S$ form a best set.
 :::
 

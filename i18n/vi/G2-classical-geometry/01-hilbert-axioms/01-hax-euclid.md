@@ -1,7 +1,7 @@
 ---
 title: Các định đề của Euclid
 source: content/G2-classical-geometry/01-hilbert-axioms/01-hax-euclid.md
-source_hash: "b48dbaae"
+source_hash: "76bf2c36"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Hai đường thẳng song song khi chúng không có điểm chung. Định đ�
 
 ::: definition def:hax-playfair (Tiên đề Playfair)
 **Tiên đề Playfair** phát biểu: với mỗi đường thẳng $\ell$ và mỗi điểm $P$ không nằm trên $\ell$, có nhiều nhất một đường thẳng đi qua $P$ song song với $\ell$.
+:::
+
+::: lean def:hax-playfair
 :::
 
 Tiên đề đòi hỏi nhiều nhất một đường song song. Trong Mệnh đề I.31, Euclid chứng minh, không cần định đề thứ năm, rằng có ít nhất một đường song song. Ta chứng minh điều này từ các tiên đề của Hilbert trong @prop:hax-alternate-angles. Vậy trong mặt phẳng của Euclid có đúng một đường song song đi qua $P$. Trong @sec:hax-neutral, ta chứng minh rằng, khi các tiên đề khác đúng, tiên đề Playfair tương đương với phát biểu rằng tổng các góc của mỗi tam giác là $180^\circ$. Định đề thứ năm tương đương với tiên đề Playfair trong cùng bối cảnh đó [@hartshorne2000, Chapter 2].

@@ -1,0 +1,9 @@
+title: "Biến đổi z"
+budget: 28
+concepts: [z-transform, region-of-convergence, transfer-function, schur-cohn-test, digital-resonator, notch-filter, all-pass-filter, fejer-riesz-theorem, minimum-phase, butterworth-filter, bilinear-transform, second-order-section]
+figures: [c6-ztrf-echo, c6-ztrf-regions, c6-ztrf-surface, c6-ztrf-triangle, c6-ztrf-distances, c6-ztrf-notch, c6-ztrf-factor, c6-ztrf-bilinear, c6-ztrf-rounding]
+sources: [oppenheimschafer2010, fejer1916, riesz1916, schur1917b, cohn1922, butterworth1930]
+source: content/C6-signal-processing/05-z-transform/chapter.yaml
+source_hash: "846e3c90"
+translator: agent
+reviewed_by: ""

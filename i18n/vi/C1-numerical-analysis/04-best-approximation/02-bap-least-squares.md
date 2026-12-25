@@ -1,7 +1,7 @@
 ---
 title: Bình phương tối thiểu và đa thức trực giao
 source: content/C1-numerical-analysis/04-best-approximation/02-bap-least-squares.md
-source_hash: "5c0e6eb7"
+source_hash: "1f98e44c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ma trận này có một cái tên nổi tiếng.
 
 ::: definition def:bap-hilbert (Ma trận Hilbert)
 **Ma trận Hilbert** cấp $n$ là ma trận $n \times n$ $H_n$ với các phần tử $(H_n)_{ij} = 1/(i + j + 1)$, $i, j = 0, \dots, n - 1$. Nó là ma trận Gram $\int_0^1 x^{i} x^{j} \, dx$ của các đơn thức trên $[0, 1]$.
+:::
+
+::: lean def:bap-hilbert
 :::
 
 $H_n$ đối xứng và xác định dương, vì $c^{\mathsf T} H_n c = \int_0^1 p(x)^2 \, dx > 0$ với $c \ne 0$. Nhưng số điều kiện của nó tăng nhanh, như @fig:bap-hilbert cho thấy. Với $n = 12$, nó vượt quá $10^{16}$, nên hệ phương trình chuẩn bậc 11 trong độ chính xác kép có thể mất mọi chữ số. Lý do là $x^{10}$ và $x^{11}$ gần như song song theo chuẩn 2: góc giữa chúng khoảng $0.045$ radian, nhỏ hơn 3 độ.
@@ -31,13 +34,16 @@ $$ \langle f, g \rangle = \int_a^b f(x) g(x) w(x) \, dx . $$ {#eq:bap-weighted}
 Một dãy $p_0, p_1, p_2, \dots$ các đa thức với $\deg p_k = k$ và $\langle p_j, p_k \rangle = 0$ khi $j \ne k$ là một dãy **đa thức trực giao** với hàm trọng $w$. Dãy là monic nếu mỗi $p_k$ có hệ số cao nhất bằng 1.
 :::
 
+::: lean def:bap-orthogonal-polynomials
+:::
+
 [[gram-schmidt|Quá trình Gram-Schmidt]] (@thm:gram-schmidt) áp dụng cho $1, x, x^2, \dots$ cho một dãy như vậy. Dãy này duy nhất nếu không kể một thừa số ở mỗi $p_k$: các đa thức bậc không quá $k$ trực giao với $\mathcal{P}_{k - 1}$ tạo thành một không gian một chiều. Vì $p_0, \dots, p_n$ là một cơ sở trực giao của $\mathcal{P}_n$, xấp xỉ tốt nhất bậc $n$ theo chuẩn 2 có trọng là
 $$ p^*(x) = \sum_{k = 0}^{n} \frac{\langle f, p_k \rangle}{\langle p_k, p_k \rangle} \, p_k(x) . $$ {#eq:bap-ls-orth}
 Không cần giải ma trận nào, và việc tăng bậc thêm một số hạng mà không thay đổi các số hạng khác.
 
 Gram-Schmidt tốn $O(n^2)$ tích trong và có thể mất tính trực giao trong số học dấu phẩy động. Có một con đường ngắn hơn nhiều.
 
-::: theorem thm:bap-three-term (Hệ thức truy hồi ba số hạng)
+::: theorem thm:bap-three-term (Hệ thức truy hồi ba số hạng) {lean="none: Mathlib không có đa thức trực giao cho một hàm trọng tổng quát"}
 Các đa thức trực giao monic với một hàm trọng $w$ thỏa mãn $p_0 = 1$, $p_1 = x - \alpha_0$ và **hệ thức truy hồi ba số hạng**
 $$ p_{k + 1}(x) = (x - \alpha_k) \, p_k(x) - \beta_k \, p_{k - 1}(x) \qquad (k \ge 1) , $$ {#eq:bap-three-term}
 với
@@ -80,7 +86,7 @@ Với $e^{x}$ trên $[-1, 1]$, @eq:bap-ls-orth cùng $\langle e^{x}, 1 \rangle =
 
 Các không điểm của $P_k$ trong @fig:bap-legendre là thực, đơn và nằm bên trong khoảng. Điều này đúng với mọi hàm trọng, và Chương 6 dùng các không điểm này làm các nút của cầu phương Gauss.
 
-::: proposition prop:bap-zeros-real (Không điểm của đa thức trực giao)
+::: proposition prop:bap-zeros-real (Không điểm của đa thức trực giao) {lean="none: Mathlib không có đa thức trực giao cho một hàm trọng tổng quát"}
 Với $k \ge 1$, đa thức trực giao $p_k$ với một hàm trọng $w$ trên $(a, b)$ có $k$ không điểm thực phân biệt, tất cả nằm trong $(a, b)$.
 :::
 

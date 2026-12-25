@@ -8,7 +8,7 @@ Cayley's formula counts the spanning trees of the complete graph. For other grap
 
 This section uses determinants from A1. Let $G$ be a graph with the vertices $1, \dots, n$. Its [[graph-laplacian|Laplacian matrix]] is $L = D - A$, where $A$ is the [[adjacency-matrix]] and $D$ is the diagonal matrix of the degrees. So $L_{vv} = \deg v$, $L_{uv} = -1$ when $u$ and $v$ are adjacent, and $L_{uv} = 0$ otherwise. Each row of $L$ adds up to 0, so $\det L = 0$. The count of trees is in a smaller [[determinant]].
 
-::: theorem thm:tree-matrix-tree (The matrix-tree theorem)
+::: theorem thm:tree-matrix-tree (The matrix-tree theorem) {lean="none: the matrix-tree theorem is not in Mathlib; Mathlib has the Laplacian `SimpleGraph.lapMatrix`, but not the Cauchy-Binet formula"}
 Let $G$ be a graph with the vertices $1, \dots, n$ and the Laplacian matrix $L$. Let $L_v$ be the matrix that remains when the row and the column of the vertex $v$ are deleted from $L$. Then $\tau(G) = \det L_v$ for each vertex $v$.
 :::
 

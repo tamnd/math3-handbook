@@ -1,7 +1,7 @@
 ---
 title: "Định lý Engel"
 source: content/A9-lie-algebras/03-nilpotent-solvable/04-nsol-engel.md
-source_hash: "fb97b228"
+source_hash: "d213cf7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một toán tử lũy linh $x$ đơn lẻ trên $V \ne 0$ triệt tiêu một ve
 
 ::: theorem thm:nsol-engel-common (Một vectơ chung bị các toán tử lũy linh triệt tiêu)
 Cho $V \ne 0$ là một không gian vectơ hữu hạn chiều trên một trường $k$, và cho $L$ là một đại số con của $\mathfrak{gl}(V)$ mà mọi phần tử là toán tử lũy linh. Khi đó có một vectơ $v \ne 0$ trong $V$ với $xv = 0$ cho mọi $x \in L$.
+:::
+
+::: lean thm:nsol-engel-common
 :::
 
 Chứng minh đi bằng quy nạp theo $\dim L$. Bước chính của nó tìm một iđêan có đối chiều $1$ trong $L$, dưới dạng một đại số con tối đại (@fig:nsol-engel-induction).
@@ -38,8 +41,8 @@ Ba bước của chứng minh. Bên trái: bên trong $L$, một đại số con
 Lấy $L = \mathfrak{n}_3$ tác động lên $V = k^3$. Không gian $K$ sinh bởi $E_{23}$ và $E_{13}$ là một đại số con có số chiều $2$, nên nó tối đại. Nó là một iđêan, vì $[E_{12}, E_{23}] = E_{13}$ và $[E_{12}, E_{13}] = 0$. Một vectơ $w = (w_1, w_2, w_3)$ có $E_{23} w = w_3 e_2$ và $E_{13} w = w_3 e_1$. Vậy $W$ là mặt phẳng $w_3 = 0$, sinh bởi $e_1$ và $e_2$. Phần tử $y = E_{12}$ chuyển $W$ vào $W$, bởi $e_1 \mapsto 0$ và $e_2 \mapsto e_1$. Hạt nhân của nó trong $W$ là $k e_1$. Vậy $v = e_1$ bị cả $\mathfrak{n}_3$ triệt tiêu.
 :::
 
-::: corollary cor:nsol-strict-triangular (Một cờ bị các toán tử lũy linh đẩy xuống)
-Cho $V$ có số chiều $n \ge 1$ và cho $L \subseteq \mathfrak{gl}(V)$ như trong @thm:nsol-engel-common. Khi đó có một cờ $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ (A2, @def:inv-flag) với $x V_i \subseteq V_{i-1}$ cho mọi $x \in L$ và mọi $i \ge 1$. Trong một cơ sở $v_1, \dots, v_n$ với $V_i = \operatorname{span}(v_1, \dots, v_i)$, mọi phần tử của $L$ có ma trận tam giác trên chặt. Nói riêng $L$ là một đại số Lie lũy linh.
+::: corollary cor:nsol-strict-triangular (Một cờ bị các toán tử lũy linh đẩy xuống) {lean="none: the flag form of Engel's theorem; Mathlib states nilpotency, not a flag of subspaces"}
+Cho $V$ có số chiều $n \ge 1$ và cho $L \subseteq \mathfrak{gl}(V)$ như trong @thm:nsol-engel-common. Khi đó có một cờ $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ (A2, @def:inv-flag) với $x V_i \subseteq V_{i-1}$ cho mọi $x \in L$ và mọi $i \ge 1$. Trong một cơ sở $v_1, \dots, v_n$ với $V_i = \operatorname{span}(v_1, \dots, v_i)$, mọi phần tử của $L$ có ma trận tam giác trên ngặt. Nói riêng $L$ là một đại số Lie lũy linh.
 :::
 
 ::: proof
@@ -60,6 +63,9 @@ Cho $L$ là một đại số Lie hữu hạn chiều trên một trường $k$.
 
 ::: proof
 Nếu $L^n = 0$, thì $(\operatorname{ad} x)^n y \in L^n = 0$ với mọi $x$ và $y$, như trong @sec:nsol-nilpotent. Với chiều ngược lại ta dùng quy nạp theo $\dim L$. Nếu $L = 0$ thì không có gì phải chứng minh. Cho $L \ne 0$ và giả sử mọi $\operatorname{ad} x$ lũy linh. Các ánh xạ $\operatorname{ad} x$ tạo thành một đại số con $\operatorname{ad} L$ của $\mathfrak{gl}(L)$, là ảnh của đồng cấu $\operatorname{ad}$ của Chương 1, và các phần tử của nó lũy linh. Theo @thm:nsol-engel-common với $V = L$, có $z \ne 0$ trong $L$ với $[x, z] = 0$ cho mọi $x$. Vậy $Z(L) \ne 0$, và $L/Z(L)$ có số chiều nhỏ hơn. Với $x \in L$, ánh xạ $\operatorname{ad}(x + Z(L))$ trên $L/Z(L)$ được cảm sinh bởi $\operatorname{ad} x$, nên nó lũy linh. Bằng quy nạp $L/Z(L)$ lũy linh, và theo @prop:nsol-center, phần 2, $L$ cũng vậy.
+:::
+
+::: lean thm:nsol-engel
 :::
 
 ::: pitfall

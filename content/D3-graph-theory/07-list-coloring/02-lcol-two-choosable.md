@@ -12,9 +12,12 @@ A vertex of degree 1 has one neighbour. Whatever color the neighbour gets, a lis
 Let $G$ be a connected graph. Remove a vertex of degree 1, and repeat as long as the graph has a vertex of degree 1 and more than one vertex. The graph that is left is the [core]{.idx} of $G$.
 :::
 
+::: lean def:lcol-core
+:::
+
 A tree shrinks to a single vertex, so the core of a tree is $K_1$. If $G$ has a cycle, the core is the largest subgraph of $G$ in which every vertex has degree at least 2. The union of all such subgraphs is one of them, and the removal of a vertex of degree 1 never touches a vertex of this union. So the core does not depend on the order of the removals.
 
-::: lemma lem:lcol-core (The core decides)
+::: lemma lem:lcol-core (The core decides) {lean="none: Mathlib has no list coloring; the reduction to the core is long"}
 A connected graph is 2-choosable if and only if its core is 2-choosable.
 :::
 
@@ -26,13 +29,13 @@ The core is a subgraph, and a coloring of $G$ from lists colors the core too. Co
 
 Let $a, b, c \ge 1$, with at most one of them equal to 1. The graph $\theta_{a,b,c}$ consists of two vertices $x$ and $y$ joined by three paths of lengths $a$, $b$ and $c$ that share only their ends. So $\theta_{2,2,2}$ is $K_{2,3}$, and $\theta_{1,2,2}$ is $K_4$ minus an edge.
 
-::: theorem thm:lcol-ert (The 2-choosable graphs)
+::: theorem thm:lcol-ert (The 2-choosable graphs) {lean="none: rests on lem:lcol-core and the list coloring of theta graphs; the proof is long"}
 A connected graph is 2-choosable if and only if its core is $K_1$, an even cycle $C_{2m+2}$ or $\theta_{2,2,2m}$, for some $m \ge 1$.
 :::
 
 We prove that $K_1$, the even cycles and $\theta_{2,2,2}$ are 2-choosable. For $K_1$ this is clear. The proof for $\theta_{2,2,2m}$ with $m \ge 2$ and the proof that no other core is 2-choosable are in [@erdos1979]. The second part builds bad lists on each other core. An odd cycle is not even 2-colorable. Two cycles joined at a vertex or by a path admit bad lists, and so do the theta graphs other than $\theta_{2,2,2m}$.
 
-::: proposition prop:lcol-even-cycle (Even cycles are 2-choosable)
+::: proposition prop:lcol-even-cycle (Even cycles are 2-choosable) {lean="none: Mathlib has no list coloring; the proof for even cycles is long"}
 Every cycle of even length is 2-choosable.
 :::
 
@@ -44,7 +47,7 @@ Otherwise two consecutive vertices have different lists. Number the cycle so tha
 
 The parity of the length enters only when all lists are equal. This explains the odd cycles: they fail with equal lists, and only with them.
 
-::: proposition prop:lcol-k23 ($K_{2,3}$ is 2-choosable)
+::: proposition prop:lcol-k23 ($K_{2,3}$ is 2-choosable) {lean="none: Mathlib has no list coloring; the case analysis is long"}
 The graph $\theta_{2,2,2} = K_{2,3}$ is 2-choosable.
 :::
 

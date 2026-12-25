@@ -8,6 +8,9 @@ The tasks of a project, the courses of a programme and the cells of a spreadshee
 A directed graph is acyclic if it has no directed cycle. A topological order of a directed graph is a list $v_1, v_2, \dots, v_n$ of all its vertices, each once, such that every arc $(v_i, v_j)$ has $i < j$.
 :::
 
+::: lean def:gra-topological
+:::
+
 D3 studies acyclic graphs and their orders. Here we find an order fast. If the graph has a cycle $w_0, w_1, \dots, w_k = w_0$, no order exists: the positions of $w_0, w_1, \dots, w_k$ in the list would increase strictly, but the last vertex is the first one. The converse holds too, and depth-first search proves it.
 
 ::: theorem thm:gra-topological-sort (Topological sort by finish times)
@@ -16,6 +19,9 @@ A directed graph has a topological order exactly when it is acyclic. In a depth-
 
 ::: proof
 We showed above that a graph with a cycle has no topological order. Let the graph be acyclic and let $(u, v)$ be an arc. By @prop:gra-back-arc the search finds no back arc, so the arc is a tree arc, a forward arc or a cross arc. For a tree or forward arc, $v$ is a descendant of $u$, and $f(v) < f(u)$ by @lem:gra-parenthesis. For a cross arc, $f(v) < d(u) < f(u)$, as we showed in @sec:gra-dfs. So in the order of decreasing finish times, $u$ comes before $v$.
+:::
+
+::: lean thm:gra-topological-sort
 :::
 
 This method is a **topological sort**: it computes the finish times with one search and lists the vertices as they finish, in reverse. The method `TopoSort` of the Go package returns `Order` of @alg:gra-dfs-times, or reports a cycle.
@@ -58,7 +64,7 @@ func (g *Digraph) Kahn() ([]int, bool) {
 }
 ```
 
-::: proposition prop:gra-kahn (Kahn's algorithm is correct)
+::: proposition prop:gra-kahn (Kahn's algorithm is correct) {lean="none: this library has topological orders, but not Kahn's algorithm"}
 @alg:gra-kahn runs in $O(n + m)$ steps. If the graph is acyclic, it outputs all $n$ vertices in a topological order. If the graph has a cycle, no vertex of the cycle is output, and the algorithm reports a cycle.
 :::
 
@@ -80,7 +86,7 @@ The queue may be replaced by a stack or by a heap. Each choice gives some topolo
 
 ## Paths in acyclic graphs
 
-Many questions about paths are easy on an acyclic graph, because a topological order lets a program treat each vertex after all its in-neighbours. This is a dynamic program, and C8 develops the method in general.
+Many questions about paths are easy on an acyclic graph, because a topological order lets a program treat each vertex after all its in-neighbours. This is a dynamic program, and Chapter 8 develops the method in general.
 
 ::: algorithm alg:gra-dag-paths (Paths from s in an acyclic graph)
 Input: an acyclic graph with weights $w(u, v)$, a topological order, and a vertex $s$.

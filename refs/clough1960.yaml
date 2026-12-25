@@ -1,0 +1,12 @@
+key: clough1960
+type: inproceedings
+authors: [Ray W. Clough]
+last_names: [Clough]
+title: The finite element method in plane stress analysis
+booktitle: Proceedings of the 2nd ASCE Conference on Electronic Computation
+publisher: American Society of Civil Engineers
+address: Pittsburgh
+year: 1960
+pages: 345-378
+open: false
+note: The paper that gave the finite element method its name. The page numbers are taken from the reference list of a later article, not from the proceedings.

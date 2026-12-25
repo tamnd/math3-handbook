@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/06-vector-bundles/exercises.md
-source_hash: "224f50af"
+source_hash: "79ab74f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,8 +92,8 @@ Cho $\mathbf{c} \colon \mathbb{R} \to \mathbb{R}^3$ là một đường cong tr�
 :::
 
 ::: exercise exr:vbd-line-bundles {level=3}
-1. Cho $L$ là một phân thớ đường thẳng trên một đa tạp $M$ với các tầm thường hóa địa phương có mọi hàm chuyển đều dương. Chứng minh rằng $L$ tầm thường, bằng một phân hoạch đơn vị như trong chứng minh của @thm:vbd-line-bundles-circle.
-2. Suy ra $L \otimes L$ tầm thường với mỗi phân thớ đường thẳng $L$ trên mỗi đa tạp.
+1. Cho $L$ là một phân thớ đường trên một đa tạp $M$ với các tầm thường hóa địa phương có mọi hàm chuyển đều dương. Chứng minh rằng $L$ tầm thường, bằng một phân hoạch đơn vị như trong chứng minh của @thm:vbd-line-bundles-circle.
+2. Suy ra $L \otimes L$ tầm thường với mỗi phân thớ đường $L$ trên mỗi đa tạp.
 3. Chứng minh rằng $s_1[t] = [t, (\cos\tfrac{t}{2}, \sin\tfrac{t}{2})]$ và $s_2[t] = [t, (-\sin\tfrac{t}{2}, \cos\tfrac{t}{2})]$ là các lát cắt xác định tốt của $E_1 \oplus E_1$, trong đó $[t, (v, w)] = [t + 2\pi, (-v, -w)]$. Suy ra $E_1 \oplus E_1$ tầm thường, mặc dù $E_1$ thì không.
 :::
 
@@ -111,7 +111,7 @@ Hãy đọc các mục đầu của Phần I trong cuốn *The Topology of Fibre
 :::
 
 ::: exercise exr:vbd-milnorstasheff {level=4 source=milnorstasheff1974}
-Hãy đọc Mục 2 và 3 trong cuốn *Characteristic Classes* của Milnor và Stasheff [@milnorstasheff1974]. Hai tác giả đưa ra những ví dụ phân thớ vectơ nào đầu tiên? Họ chứng minh phân thớ đường thẳng chính tắc trên $\mathbb{R}P^n$ không tầm thường như thế nào, và chứng minh đó so với @prop:vbd-tautological-nontrivial ra sao? Họ định nghĩa tổng Whitney thông qua tích Descartes và một phân thớ kéo lùi như thế nào, và vì sao định nghĩa này phù hợp với @def:vbd-whitney-sum?
+Hãy đọc Mục 2 và 3 trong cuốn *Characteristic Classes* của Milnor và Stasheff [@milnorstasheff1974]. Hai tác giả đưa ra những ví dụ phân thớ vectơ nào đầu tiên? Họ chứng minh phân thớ đường tự nhiên trên $\mathbb{R}P^n$ không tầm thường như thế nào, và chứng minh đó so với @prop:vbd-tautological-nontrivial ra sao? Họ định nghĩa tổng Whitney thông qua tích Descartes và một phân thớ kéo lùi như thế nào, và vì sao định nghĩa này phù hợp với @def:vbd-whitney-sum?
 :::
 
 ::: exercise exr:vbd-compute {level=2 compute=true}
@@ -130,4 +130,7 @@ example (B F : Type*) [TopologicalSpace B] [NormedAddCommGroup F] [NormedSpace �
     VectorBundle ℝ F (Bundle.Trivial B F) := by
   sorry
 ```
+:::
+
+::: lean exr:vbd-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Các dãy Pell"
 source: content/F5-computability/13-hilberts-tenth-problem/03-mrdp-pell.md
-source_hash: "09979b63"
+source_hash: "f0c1c0dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Với $a \ge 2$ và $n \ge 0$, các số tự nhiên $x_n(a)$ và $y_n(a)$ đư�
 $$ x_n(a) + y_n(a) \sqrt{d} = (a + \sqrt{d})^n , \qquad d = a^2 - 1 . $$
 :::
 
+::: lean def:mrdp-pell-sequence
+:::
+
 Đây là **các dãy Pell** của $a$. Ta viết $x_n$ và $y_n$ khi $a$ đã cố định. Như vậy $x_0 = 1$, $y_0 = 0$, $x_1 = a$ và $y_1 = 1$. Với $a = 2$ các cặp là $(1, 0)$, $(2, 1)$, $(7, 4)$, $(26, 15)$, $(97, 56)$.
 
 Ánh xạ $r + s \sqrt{d} \mapsto r - s \sqrt{d}$ bảo toàn tổng và tích, nên $x_n - y_n \sqrt{d} = (a - \sqrt{d})^n$. Nhân hai đẳng thức với nhau cho $x_n^2 - d y_n^2 = (a^2 - d)^n = 1$. Vì $(a + \sqrt{d})^{-1} = a - \sqrt{d}$, so sánh $(a + \sqrt{d})^{m \pm n}$ với tích của các lũy thừa cho ta các công thức cộng
@@ -26,7 +29,7 @@ $$ x_{m + 1} = 2a \, x_m - x_{m - 1} , \qquad y_{m + 1} = 2a \, y_m - y_{m - 1} 
 Theo công thức cộng, $y_{m + 1} = x_m + a y_m > y_m$, nên $y_n$ tăng và $y_n \ge n$, và tương tự $x_n$ tăng. Khi đó hệ thức truy hồi cho $(2a - 1) y_m \le y_{m + 1} \le 2a \, y_m$, nên $(2a - 1)^n \le y_{n + 1} \le (2a)^n$ (@fig:mrdp-growth). Một ước chung của $x_n$ và $y_n$ chia hết $x_n^2 - d y_n^2 = 1$, nên $\gcd(x_n, y_n) = 1$.
 
 ::: figure fig:mrdp-growth {fig=f5-mrdp-growth width=0.9}
-$y_n(a)$ với $a = 2, 4, 10$ và $1 \le n \le 12$, trên thang logarit. Mỗi dãy nằm giữa hai đường $(2a - 1)^{n - 1}$ và $(2a)^{n - 1}$, nên độ dốc cho biết $a$.
+$y_n(a)$ với $a = 2, 4, 10$ và $1 \le n \le 12$, trên thang lôgarit. Mỗi dãy nằm giữa hai đường $(2a - 1)^{n - 1}$ và $(2a)^{n - 1}$, nên độ dốc cho biết $a$.
 :::
 
 ::: theorem thm:mrdp-pell-solutions (Mọi nghiệm)
@@ -37,6 +40,9 @@ Cho $a \ge 2$. Các nghiệm $(x, y) \in \mathbb{N}^2$ của $x^2 - (a^2 - 1) y^
 Các cặp này là nghiệm. Với chiều ngược lại, ta dùng quy nạp mạnh theo $y$, với bất biến rằng mọi nghiệm có thành phần thứ hai nhỏ hơn $y$ đều là một $(x_m, y_m)$ nào đó. Cho $(x, y)$ là một nghiệm. Nếu $y = 0$ thì $x = 1 = x_0$. Nếu $y \ge 1$, đặt
 $$ x' + y' \sqrt{d} = (x + y \sqrt{d})(a - \sqrt{d}) , \quad \text{that is,} \quad x' = a x - d y , \; y' = a y - x . $$
 Khi đó $x'^2 - d y'^2 = 1$ theo cùng quy tắc như trên. Ta có $y' < y$, vì $(a - 1)^2 y^2 < 1 + d y^2 = x^2$ do $(a - 1)^2 < d$. Ta có $y' \ge 0$, vì $x^2 = 1 + d y^2 \le a^2 y^2$ do $y \ge 1$. Và $x' > 0$, vì $d^2 y^2 < a^2 (1 + d y^2) = a^2 x^2$ do $d < a^2$. Theo bất biến, $(x', y') = (x_m, y_m)$ với $m$ nào đó, và $x + y \sqrt{d} = (x_m + y_m \sqrt{d})(a + \sqrt{d})$ cho $(x, y) = (x_{m + 1}, y_{m + 1})$.
+:::
+
+::: lean thm:mrdp-pell-solutions
 :::
 
 @fig:mrdp-pell minh họa các bước với $a = 2$.
@@ -65,6 +71,9 @@ Với phần 4, nếu $t = n l$ thì $y_n \mid y_{nl}$ theo quy nạp theo $l$, 
 Với phần 5, các công thức cộng cho $x_{2n} = 2 x_n^2 - 1 \equiv -1$ và $y_{2n} = 2 x_n y_n \equiv 0 \pmod{x_n}$. Vậy $x_{2n + j} = x_{2n} x_j + d \, y_{2n} y_j \equiv -x_j$ với mọi $j \ge 0$, và $x_{2n - j} = x_{2n} x_j - d \, y_{2n} y_j \equiv -x_j$ với $j \le 2n$. Dùng dấu cộng thêm một lần nữa, $x_{4n \pm j} = x_{2n + (2n \pm j)} \equiv -x_{2n \pm j} \equiv x_j$.
 :::
 
+::: lean prop:mrdp-congruences
+:::
+
 Theo phần 5, $x_t \bmod x_n$ tuần hoàn theo $t$ với chu kỳ $4n$. Theo phần 2, các số dư theo môđun $c$ chỉ phụ thuộc vào $a \bmod c$ (@fig:mrdp-congruence).
 
 ::: figure fig:mrdp-congruence {fig=f5-mrdp-congruence width=1.0}
@@ -83,6 +92,9 @@ Trước hết, $2 x_{n - 1} < x_n$ trừ khi $a = 2$ và $n = 1$. Với $n \ge 
 Nếu $j \le 2n$, điều này cho $j = i$, vì $0 < i \le n$ giữ $i$ nằm ngoài sự trùng nhau đó. Nếu $2n < j < 4n$ thì $x_j \equiv x_{4n - j}$ theo phần 5, với $0 < 4n - j < 2n$, nên $4n - j = i$.
 :::
 
+::: lean prop:mrdp-step-down
+:::
+
 ::: figure fig:mrdp-step-down {fig=f5-mrdp-step-down width=1.0}
 Bổ đề bước xuống với $a = 2$ và $n = 3$, với $x_3 = 26$. Hàng trên: $j = 0, \dots, 11$. Hàng dưới: $x_j \bmod 26$. Hàng này đối xứng, $x_j \equiv x_{12 - j}$ với $0 < j < 12$, và không có số dư nào khác lặp lại, nên $x_2 \equiv x_j$ chỉ khi $j = 2$ và $j = 10$.
 :::
@@ -93,7 +105,7 @@ Bổ đề bước xuống với $a = 2$ và $n = 3$, với $x_3 = 26$. Hàng tr
 Đầu vào: $a \ge 2$ và một cận $N$.
 
 1. Đặt $x_0 = 1$, $x_1 = a$, $y_0 = 0$, $y_1 = 1$, và tính $x_k, y_k$ với $k \le N$ theo các hệ thức truy hồi, bằng số nguyên lớn.
-2. Kiểm tra $x_k^2 - d y_k^2 = 1$, các công thức cộng, các chặn của $y_k$, và các phần 1, 3 và 4 của @prop:mrdp-congruences với mọi chỉ số đến $N$. Kiểm tra phần 5 và @prop:mrdp-step-down theo môđun $x_m$ với mỗi $m$ có $4m \le N$.
+2. Kiểm tra $x_k^2 - d y_k^2 = 1$, các công thức cộng, các cận của $y_k$, và các phần 1, 3 và 4 của @prop:mrdp-congruences với mọi chỉ số đến $N$. Kiểm tra phần 5 và @prop:mrdp-step-down theo môđun $x_m$ với mỗi $m$ có $4m \le N$.
 :::
 
 `CheckPell` chạy các phép kiểm tra với mọi $a \le 20$ với $N = 50$ và không gặp lỗi nào, và `TestShift` kiểm tra phần 2.

@@ -1,7 +1,7 @@
 ---
 title: β và η
 source: content/F7-type-theory/01-untyped-lambda/05-ulc-beta-eta.md
-source_hash: "441f9784"
+source_hash: "d05c78f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Một β-redex là một hạng thức $(\lambda x.M) N$, và contractum của n
 4. **Phép chuyển đổi βη** là quan hệ tương đương nhỏ nhất $=_{\beta\eta}$ chứa $\to_{\beta\eta}$.
 
 Một hạng thức không có β-redex nào thì ở dạng chuẩn tắc β, hay gọi tắt là dạng chuẩn tắc; đây là [[normal-form|dạng chuẩn tắc]] của F4 cho quy tắc β. Một hạng thức $N$ ở dạng chuẩn tắc với $M \twoheadrightarrow_\beta N$ là một dạng chuẩn tắc của $M$.
+:::
+
+::: lean def:ulc-beta-eta
 :::
 
 Nếu $M \to_\beta N$, thì $N$ là một kết quả rút gọn một bước của $M$, và nếu $M \twoheadrightarrow_\beta N$, thì $N$ là một kết quả rút gọn của $M$.
@@ -82,6 +85,9 @@ Hạng thức thứ nhất có ba bước: η ở gốc, β ở bên trong, và 
 Một hạng thức $M$ là **chuẩn hóa yếu** nếu nó có một dạng chuẩn tắc. Nó là **chuẩn hóa mạnh** nếu không có dãy vô hạn nào $M = M_0 \to_\beta M_1 \to_\beta M_2 \to_\beta \cdots$. WN và SN là các tập các hạng thức chuẩn hóa yếu và các hạng thức chuẩn hóa mạnh. Với $M \in \mathrm{SN}$, $\nu(M)$ là độ dài của phép rút gọn dài nhất của $M$.
 :::
 
+::: lean def:ulc-normalizing
+:::
+
 Một hạng thức chuẩn hóa mạnh là chuẩn hóa yếu: một phép rút gọn không thể tiếp diễn mãi mãi thì dừng lại, tại một dạng chuẩn tắc. Với $M \in \mathrm{SN}$ số $\nu(M)$ tồn tại, vì một hạng thức có hữu hạn redex, nên các phép rút gọn của $M$ tạo thành một cây phân nhánh hữu hạn không có đường đi vô hạn, và một cây như vậy là hữu hạn (@exr:ulc-nu). Một hạng thức chuẩn hóa mạnh vẫn có thể có một đồ thị lớn và các phép rút gọn dài. Hạng thức $(\lambda f.\lambda x.f(f x))(\lambda f.\lambda x.f(f x))$ tính $2^2$ trong cách mã hóa các số bằng các hạng thức mà mục Liên kết ở cuối chương này nhắc lại. Hạng thức này có $12$ hạng thức trong đồ thị rút gọn của nó và $\nu = 6$. Hàm `Longest` của gói tính $\nu$ bằng một phép tìm kiếm trên đồ thị. Trong bảng, $S = \lambda x.\lambda y.\lambda z.x z(y z)$ và $K = \lambda x.\lambda y.x$, hai trong các tổ hợp tử của Curry, các hạng thức đóng mà ông lấy làm các hàm cơ bản [@curry1958].
 
 ```text
@@ -103,6 +109,9 @@ Không phải hạng thức nào cũng có dạng chuẩn tắc. Hạng thức $
 1. Redex duy nhất của $\Omega$ là chính $\Omega$, vì hai $\lambda$-hạng thức $\lambda x.x x$ ở dạng chuẩn tắc. Contractum của nó là $(x x)[x := \lambda x.x x] = \Omega$. Vậy mọi phép rút gọn của $\Omega$ là $\Omega \to_\beta \Omega \to_\beta \cdots$, và không bao giờ đạt tới một dạng chuẩn tắc.
 2. Co redex ở gốc cho $y[x := \Omega] = y$, một dạng chuẩn tắc. Co $\Omega$ ở bên trong trả lại chính hạng thức đó, nên $(\lambda x.y)\,\Omega \to_\beta (\lambda x.y)\,\Omega \to_\beta \cdots$ là một phép rút gọn vô hạn.
 3. Cho $D = \lambda x.x x x$, có kích thước $6$, và cho $T_k = D D D \cdots D$ với $k + 2$ bản sao của $D$, ngoặc về bên trái, sao cho $T_0 = D D$ và $T_{k+1} = T_k D$. Hạng thức $D$ ở dạng chuẩn tắc, nên redex duy nhất của $T_k$ là $D D$ đầu tiên của nó. Co nó cho $(x x x)[x := D] = D D D$ vào chỗ $D D$, nên $T_k \to_\beta T_{k+1}$, và đây là bước duy nhất của $T_k$. Vậy phép rút gọn duy nhất của $T_0$ là $T_0 \to_\beta T_1 \to_\beta T_2 \to_\beta \cdots$. Kích thước của $T_k$ là $13 + 7k$, và không $T_k$ nào ở dạng chuẩn tắc.
+:::
+
+::: lean prop:ulc-omega
 :::
 
 @fig:ulc-omega vẽ các đồ thị của $\Omega$ và $(\lambda x.y)\,\Omega$, và đồ thị của $K I \Omega$, với $I = \lambda x.x$: hạng thức này đạt tới $\lambda x.x$ trong hai bước, và mỗi hạng thức trong hai hạng thức đầu tiên của nó có một bước tới chính nó.

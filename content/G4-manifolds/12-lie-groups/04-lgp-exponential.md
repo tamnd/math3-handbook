@@ -8,9 +8,12 @@ On $\mathrm{GL}_n(\mathbb{R})$ the left-invariant field of $A$ is $A^L(g) = gA$.
 A **one-parameter subgroup** of a Lie group $G$ is a smooth map $\gamma \colon \mathbb{R} \to G$ that is a homomorphism, $\gamma(s + t) = \gamma(s) \gamma(t)$.
 :::
 
+::: lean def:lgp-one-parameter-subgroup
+:::
+
 The name is traditional: the subgroup is the map, not its image. On $S^1$ the maps $t \mapsto e^{ict}$ are one-parameter subgroups, and on $T^2$ the maps $t \mapsto (e^{iat}, e^{ibt})$. For an irrational $b/a$ the image of the second is dense in $T^2$ (@prop:sie-dense-line).
 
-::: theorem thm:lgp-exponential (One-parameter subgroups)
+::: theorem thm:lgp-exponential (One-parameter subgroups) {lean="none: the statement uses maximal integral curves, which this library has not defined yet"}
 Let $G$ be a Lie group, let $v \in \mathfrak{g}$, and let $\gamma_v$ be the maximal integral curve of $v^L$ with $\gamma_v(0) = e$.
 
 1. The field $v^L$ is complete, and its flow is $\theta_t(g) = g \gamma_v(t)$, the right translation by $\gamma_v(t)$.
@@ -24,13 +27,13 @@ Let $G$ be a Lie group, let $v \in \mathfrak{g}$, and let $\gamma_v$ be the maxi
 
 The flow of a left-invariant field is a right translation. This is no accident: right translations commute with left translations, and the left translations are the maps that the field does not see.
 
-::: definition def:lgp-exponential (Exponential map)
+::: definition def:lgp-exponential (Exponential map) {lean="none: Mathlib has no exponential map of a Lie group"}
 The **exponential map of a Lie group** $G$ is the map $\exp \colon \mathfrak{g} \to G$, $\exp(v) = \gamma_v(1)$.
 :::
 
 For $s \in \mathbb{R}$ the curve $t \mapsto \gamma_v(st)$ is a one-parameter subgroup with velocity $sv$ at $0$. So $\gamma_{sv}(t) = \gamma_v(st)$ by the theorem, and $\exp(tv) = \gamma_v(t)$: the one-parameter subgroups are the curves $t \mapsto \exp(tv)$.
 
-::: proposition prop:lgp-exp-local (Properties of the exponential map)
+::: proposition prop:lgp-exp-local (Properties of the exponential map) {lean="none: the statement uses the exponential map of a Lie group, which this library has not defined yet"}
 1. The map $\exp$ is smooth, and $d\exp_0 \colon \mathfrak{g} \to T_eG$ is the identity. So $\exp$ maps a neighbourhood of $0$ in $\mathfrak{g}$ diffeomorphically onto a neighbourhood of $e$.
 2. If $H$ is a matrix Lie group and $A \in \mathfrak{h}$, then $\exp(A) = e^A$. In particular $e^{tA} \in H$ for all $t$.
 :::
@@ -46,7 +49,7 @@ We write $\log$ for the inverse of $\exp$ near $e$, defined on a neighbourhood o
 
 In $SO(3)$ the exponential map has a closed form.
 
-::: proposition prop:lgp-rodrigues (Rodrigues' formula)
+::: proposition prop:lgp-rodrigues (Rodrigues' formula) {lean="none: this library has not stated it yet"}
 For a unit vector $\mathbf{n}$ and $t \in \mathbb{R}$, with $K = \hat{\mathbf{n}}$,
 $$ \exp(tK) = e^{tK} = I + \sin t \, K + (1 - \cos t) \, K^2 = R(\mathbf{n}, t) . $$ {#eq:lgp-rodrigues}
 So $\exp \colon \mathfrak{so}(3) \to SO(3)$ is onto, and the one-parameter subgroups of $SO(3)$ are the rotations $t \mapsto R(\mathbf{n}, ct)$ about a fixed axis at a constant speed $c$.
@@ -70,7 +73,7 @@ The exponential map is onto for every compact connected Lie group, a theorem tha
 
 For noncompact groups $\exp$ can miss elements, even in a connected group.
 
-::: proposition prop:lgp-sl2-not-onto (The exponential map of SL(2, R) is not onto)
+::: proposition prop:lgp-sl2-not-onto (The exponential map of SL(2, R) is not onto) {lean="none: this library has not stated it yet"}
 For each $X \in \mathfrak{sl}(2, \mathbb{R})$, $\operatorname{tr} e^X \ge -2$, with equality only if $e^X = -I$. So the matrix
 $$ g = \begin{pmatrix} -2 & 0 \\ 0 & -1/2 \end{pmatrix} \in SL(2, \mathbb{R}) $$
 is not $\exp(X)$ for any $X \in \mathfrak{sl}(2, \mathbb{R})$.
@@ -122,7 +125,7 @@ func Exp(a Mat) Mat {
 }
 ```
 
-The tests compare `Exp` of $\hat{\mathbf{w}}$ with @eq:lgp-rodrigues for $200$ random $\mathbf{w}$ with entries in $[-6, 6]$, and find agreement to $10^{-11}$. They check that the results are orthogonal with determinant $1$, so that $\exp$ maps $\mathfrak{so}(3)$ into $SO(3)$. For $500$ random $X \in \mathfrak{sl}(2, \mathbb{R})$ they confirm that no $e^X$ has a trace below $-2$ unless it is $-I$, as @prop:lgp-sl2-not-onto says. They also check $e^{A + B} = e^A e^B$ for two commuting matrices, and its failure for $E$ and $F$, which do not commute.
+The tests compare `Exp` of $\hat{\mathbf{w}}$ with @eq:lgp-rodrigues for $200$ random $\mathbf{w}$ with entries in $[-6, 6]$, and find agreement to $10^{-11}$. They check that the results are orthogonal with determinant $1$, so that $\exp$ maps $\mathfrak{so}(3)$ into $SO(3)$. For $500$ random $X \in \mathfrak{sl}(2, \mathbb{R})$ they confirm that no $e^X$ has a trace of at most $-2$ unless it is $-I$, as @prop:lgp-sl2-not-onto says. They also check $e^{A + B} = e^A e^B$ for two commuting matrices, and its failure for $E$ and $F$, which do not commute.
 
 ::: check chk:lgp-exponential
 1. Compute $\exp$ of $\begin{pmatrix} t & 0 \\ 0 & -t \end{pmatrix}$ and of $\begin{pmatrix} 0 & t \\ 0 & 0 \end{pmatrix}$ in $SL(2, \mathbb{R})$.

@@ -10,12 +10,18 @@ A factory numbers its machines $1, 2, \dots, N$ in the order it makes them. Sara
 Let $\{P_\theta : \theta \in \Theta\}$ be a model for the data $X$, and let $g(\theta)$ be the number we want to know. An **estimator** of $g(\theta)$ is a statistic $T = t(X)$ used to guess $g(\theta)$. Here $t$ is a known function on the sample space, and it does not depend on $\theta$. The value $t(x)$ at the observed data is the estimate.
 :::
 
+::: lean def:pest-estimator
+:::
+
 The definition asks little: the constant $T = 7$ is an estimator. The quality of an estimator is not in the definition. It comes from the law of $T$ under each $P_\theta$, which Chapter 2 calls the [[sampling-distribution|sampling distribution]] of $T$ (@def:sdist-sampling-distribution). An estimator of $\theta$ is often written $\hat\theta$, and $\hat\theta_n$ when we want to show the size $n$ of the sample.
 
 ::: definition def:pest-bias (Bias and unbiased estimators)
 Let $T$ be an estimator of $g(\theta)$ with $E_\theta |T| < \infty$ for each $\theta$. The **bias** of $T$ is the function
 $$ b_T(\theta) = E_\theta T - g(\theta) , \qquad \theta \in \Theta . $$
 The estimator is **unbiased** when $b_T(\theta) = 0$ for every $\theta \in \Theta$.
+:::
+
+::: lean def:pest-bias
 :::
 
 ::: example ex:pest-mean-variance-bias
@@ -45,6 +51,9 @@ The **mean squared error** of an estimator $T$ of $g(\theta)$ is the function
 $$ \operatorname{MSE}_T(\theta) = E_\theta \big( T - g(\theta) \big)^2 , \qquad \theta \in \Theta . $$
 :::
 
+::: lean def:pest-mse
+:::
+
 The square root of the variance of $T$ is the [[standard-error|standard error]] of $T$. The next theorem splits the mean squared error into a part from the bias and a part from the variance.
 
 ::: theorem thm:pest-bias-variance (Bias and variance)
@@ -56,6 +65,9 @@ $$ \operatorname{MSE}_T(\theta) = \operatorname{Var}_\theta T + b_T(\theta)^2 . 
 Fix $\theta$ and put $m = E_\theta T$. Then $T - g(\theta) = (T - m) + b_T(\theta)$, where $b_T(\theta) = m - g(\theta)$ is a number. Square and take the mean:
 $$ E_\theta (T - g(\theta))^2 = E_\theta (T - m)^2 + 2 b_T(\theta) \, E_\theta (T - m) + b_T(\theta)^2 . $$
 The middle term is 0, because $E_\theta(T - m) = 0$. The first term is $\operatorname{Var}_\theta T$ (@def:variance).
+:::
+
+::: lean thm:pest-bias-variance
 :::
 
 So an estimator can fail in two ways. Its values can be centred away from the target, or they can be spread widely around their centre. @fig:pest-bias-variance shows the four cases. For an unbiased estimator the mean squared error is the variance.
@@ -80,7 +92,10 @@ $$ 2(n - 1)u^2 + \big( (n - 1)u - 1 \big)^2 = (n^2 - 1) u^2 - 2(n - 1) u + 1 , $
 a quadratic in $u$ with the minimum at $u = \frac{n-1}{n^2 - 1} = \frac{1}{n+1}$. Its value there is $1 - \frac{n-1}{n+1} = \frac{2}{n+1}$. Finally $\frac{2n-1}{n^2} < \frac{2}{n-1}$, because $(2n - 1)(n - 1) = 2n^2 - 3n + 1 < 2n^2$.
 :::
 
-With $n = 5$ and $\sigma^2 = 4$, the sample variance has the mean squared error $\frac{2 \cdot 16}{4} = 8$, and $\hat\sigma_5^2$ has $\frac{9 \cdot 16}{25} = 5.76$. The biased estimator is better by about 28 percent. It gives up a little bias, and in return its variance falls by the factor $\big(\frac{n-1}{n}\big)^2$. @fig:pest-s2-mse shows the three errors for $n$ from 2 to 20.
+::: lean prop:pest-s2-mse
+:::
+
+With $n = 5$ and $\sigma^2 = 4$, the sample variance has the mean squared error $\frac{2 \cdot 16}{4} = 8$, and $\hat\sigma_5^2$ has $\frac{9 \cdot 16}{25} = 5.76$. The biased estimator is better by about 28 percent. It accepts a little bias, and in return its variance falls by the factor $\big(\frac{n-1}{n}\big)^2$. @fig:pest-s2-mse shows the three errors for $n$ from 2 to 20.
 
 ::: figure fig:pest-s2-mse {fig=p2-pest-s2-mse width=0.75}
 The mean squared errors of $W/(n-1)$, $W/n$ and $W/(n+1)$ as estimators of $\sigma^2 = 1$ for normal samples of size $n = 2, \dots, 20$. The divisor $n + 1$ is the best of the three for each $n$, and the unbiased divisor $n - 1$ is the worst.
@@ -90,7 +105,7 @@ The mean squared errors of $W/(n-1)$, $W/n$ and $W/(n+1)$ as estimators of $\sig
 
 We return to Sara's machines. In the serial number model, the $n$ numbers are drawn without replacement from $1, \dots, N$. Let $M$ be the largest number seen and $\bar X$ the mean of the numbers.
 
-::: proposition prop:pest-uniform-max (Estimators from the maximum)
+::: proposition prop:pest-uniform-max (Estimators from the maximum) {lean="none: needs the law of the maximum of a sample and of a sample without replacement; the proof is long"}
 1. In the uniform model on $(0, \theta)$, the estimator $\frac{n+1}{n} M_n$ is unbiased with the mean squared error $\frac{\theta^2}{n(n+2)}$, and $2 \bar X_n$ is unbiased with the mean squared error $\frac{\theta^2}{3n}$.
 2. In the serial number model, $(1 + \frac1n) M - 1$ and $2 \bar X - 1$ are unbiased estimators of $N$, with the variances
 $$ \frac{(N - n)(N + 1)}{n(n + 2)} \qquad \text{and} \qquad \frac{(N - n)(N + 1)}{3n} . $$

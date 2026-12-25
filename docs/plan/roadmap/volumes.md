@@ -122,7 +122,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [T2](T-number-theory.md#t2-algebraic-number-theory) | Algebraic Number Theory | 4 | T1, A7, N5 | 450 |
 | [D5](D-discrete.md#d5-coding-theory) | Coding Theory | 4 | D2, A5 | 350 |
 | [P4](P-probability.md#p4-stochastic-processes) | Stochastic Processes | 4 | P3 | 450 |
-| [C6](C-computation.md#c6-signal-processing) | Signal Processing | 4 | N8, C3 | 350 |
+| [C6](C-computation.md#c6-signal-processing) | Signal Processing | 4 | N8, C3, P1, C4 | 350 |
 | [C8](C-computation.md#c8-classical-mechanics) | Classical Mechanics | 4 | N4, G4 | 400 |
 | [C9](C-computation.md#c9-cryptography) | Cryptography | 4 | T4, P1 | 400 |
 
@@ -148,7 +148,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [A19](A-algebra.md#a19-quiver-representations) | Quiver Representations | A9, A10 | 400 |
 | [A20](A-algebra.md#a20-kac-moody-algebras) | Kac-Moody Algebras | A9 | 400 |
 | [A21](A-algebra.md#a21-representations-of-p-adic-groups) | Representations of p-adic Groups | A11, T5 | 450 |
-| [N11](N-analysis.md#n11-elliptic-equations) | Elliptic Equations | N9 | 450 |
+| [N11](N-analysis.md#n11-elliptic-equations) | Elliptic Equations | N9 | 500 |
 | [N12](N-analysis.md#n12-spectral-theory) | Spectral Theory | N8 | 400 |
 | [N13](N-analysis.md#n13-harmonic-analysis) | Harmonic Analysis | N8 | 450 |
 | [N14](N-analysis.md#n14-operator-algebras) | Operator Algebras | N12 | 450 |
@@ -156,7 +156,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N16](N-analysis.md#n16-ergodic-theory) | Ergodic Theory | N10, N7, P3 | 400 |
 | [N17](N-analysis.md#n17-calculus-of-variations) | Calculus of Variations | N11, C8 | 400 |
 | [N19](N-analysis.md#n19-microlocal-analysis) | Microlocal Analysis | N11, N13, G4 | 400 |
-| [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N7, G4 | 400 |
+| [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N11, G4 | 400 |
 | [N22](N-analysis.md#n22-evolution-equations) | Evolution Equations | N11, N13 | 450 |
 | [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 450 |
 | [N24](N-analysis.md#n24-integral-equations) | Integral Equations | N8 | 400 |
@@ -165,16 +165,16 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N27](N-analysis.md#n27-smooth-dynamical-systems) | Smooth Dynamical Systems | N16, G4 | 450 |
 | [N28](N-analysis.md#n28-index-theory) | Index Theory | N19, G11 | 400 |
 | [N29](N-analysis.md#n29-geometric-function-theory) | Geometric Function Theory | N13 | 450 |
-| [G8](G-geometry.md#g8-riemannian-geometry) | Riemannian Geometry | G3, G4 | 450 |
+| [G8](G-geometry.md#g8-riemannian-geometry) | Riemannian Geometry | G3, G4, G5 | 450 |
 | [G9](G-geometry.md#g9-differential-topology) | Differential Topology | G4, G5 | 400 |
 | [G10](G-geometry.md#g10-homotopy-theory) | Homotopy Theory | G5, A10 | 450 |
 | [G11](G-geometry.md#g11-characteristic-classes) | Characteristic Classes | G5, G8 | 400 |
-| [G12](G-geometry.md#g12-lie-groups) | Lie Groups | G4, A9 | 450 |
+| [G12](G-geometry.md#g12-lie-groups) | Lie Groups | G4, G5, A9, N7 | 450 |
 | [G13](G-geometry.md#g13-schemes) | Schemes | G7, F6 | 500 |
 | [G14](G-geometry.md#g14-cohomology-of-schemes) | Cohomology of Schemes | G13, A10 | 450 |
 | [G15](G-geometry.md#g15-complex-geometry) | Complex Geometry | G6, G11, N11 | 450 |
 | [G16](G-geometry.md#g16-symplectic-geometry) | Symplectic Geometry | G5, C8 | 450 |
-| [G17](G-geometry.md#g17-geometric-group-theory) | Geometric Group Theory | G5 | 400 |
+| [G17](G-geometry.md#g17-geometric-group-theory) | Geometric Group Theory | G3, G5, N7 | 400 |
 | [G18](G-geometry.md#g18-low-dimensional-topology) | Low-Dimensional Topology | G9, G17 | 450 |
 | [G19](G-geometry.md#g19-étale-cohomology) | Étale Cohomology | G14 | 450 |
 | [G25](G-geometry.md#g25-incidence-geometry-and-buildings) | Incidence Geometry and Buildings | G2, A7 | 400 |
@@ -186,7 +186,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [T5](T-number-theory.md#t5-local-fields) | Local Fields | T2, G1 | 400 |
 | [T6](T-number-theory.md#t6-class-field-theory) | Class Field Theory | T5, A10 | 450 |
 | [T7](T-number-theory.md#t7-modular-forms) | Modular Forms | T3, G6 | 450 |
-| [T8](T-number-theory.md#t8-diophantine-approximation) | Diophantine Approximation | T2 | 350 |
+| [T8](T-number-theory.md#t8-diophantine-approximation) | Diophantine Approximation | T2, N6 | 350 |
 | [T10](T-number-theory.md#t10-abelian-varieties) | Abelian Varieties | T4, G14 | 400 |
 | [T11](T-number-theory.md#t11-automorphic-forms) | Automorphic Forms | T6, T7, G12, N12, A21 | 500 |
 | [T16](T-number-theory.md#t16-arithmetic-of-elliptic-curves) | Arithmetic of Elliptic Curves | T4, T6 | 400 |

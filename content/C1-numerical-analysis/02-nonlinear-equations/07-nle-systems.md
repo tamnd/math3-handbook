@@ -16,6 +16,9 @@ Let $\lVert \cdot \rVert$ be a norm on $\mathbb{R}^n$, let $D \subseteq \mathbb{
 By induction $\lVert \mathbf{x}_{k + 1} - \mathbf{x}_k \rVert \le L^k \lVert \mathbf{x}_1 - \mathbf{x}_0 \rVert$. Summing the geometric series gives $\lVert \mathbf{x}_m - \mathbf{x}_n \rVert \le L^n \lVert \mathbf{x}_1 - \mathbf{x}_0 \rVert / (1 - L)$ for $m > n$. So the sequence is Cauchy, and it has a limit $\mathbf{p}$, in $D$ since $D$ is closed. As $\mathbf{g}$ is continuous, $\mathbf{p} = \mathbf{g}(\mathbf{p})$. Let $m \to \infty$ for the bound. Two fixed points would satisfy $\lVert \mathbf{p} - \mathbf{q} \rVert \le L \lVert \mathbf{p} - \mathbf{q} \rVert$, so they are equal.
 :::
 
+::: lean prop:nle-contraction-rn
+:::
+
 This is @thm:cmap-banach for $\mathbb{R}^n$, and the choice of norm matters. The map $\mathbf{g}(\mathbf{x}) = A \mathbf{x}$ with rows $(0.5, 1)$ and $(0, 0.5)$ has $\lVert A \rVert_\infty = 1.5$. In the norm $\max(\lvert x_1 \rvert, 4 \lvert x_2 \rvert)$ it is a contraction with $L = 0.75$, since $\lvert 0.5 x_1 + x_2 \rvert \le 0.5 \lVert \mathbf{x} \rVert + \lVert \mathbf{x} \rVert/4$.
 
 ## Newton's method for systems
@@ -26,6 +29,9 @@ Near $\mathbf{x}_n$ we have $\mathbf{f}(\mathbf{x}_n + \mathbf{s}) \approx \math
 Let $\mathbf{f} : D \to \mathbb{R}^n$ be differentiable on an open set $D \subseteq \mathbb{R}^n$. **Newton's method for systems** solves the linear system
 $$ J_{\mathbf{f}}(\mathbf{x}_n) \, \mathbf{s}_n = -\mathbf{f}(\mathbf{x}_n) $$ {#eq:nle-newton-system}
 and takes $\mathbf{x}_{n + 1} = \mathbf{x}_n + \mathbf{s}_n$, as long as $J_{\mathbf{f}}(\mathbf{x}_n)$ is invertible.
+:::
+
+::: lean def:nle-newton-system
 :::
 
 A step costs one value of $\mathbf{f}$, one Jacobian with $n^2$ entries, and the solution of a linear system by Gaussian elimination, about $\tfrac23 n^3$ operations (Chapter 7). In Go, with the max norm of the step as the test:
@@ -51,7 +57,7 @@ if size <= tol {
 
 A non-example: solving the first equation for $x$ with $y$ fixed, then the second for $y$ with $x$ fixed, is not Newton's method. It ignores the coupling of the unknowns, and in general it converges only linearly.
 
-::: theorem thm:nle-newton-system (Local convergence of Newton's method for systems)
+::: theorem thm:nle-newton-system (Local convergence of Newton's method for systems) {lean="none: the proof needs the mean value inequality for the Jacobian matrix and the Banach lemma on inverses at each step, and it is long"}
 Let $\mathbf{f}$ be continuously differentiable on an open convex set $D$ with $\mathbf{f}(\mathbf{p}) = \mathbf{0}$. Use the Euclidean norm and its matrix norm. Let $J = J_{\mathbf{f}}$ satisfy $\lVert J(\mathbf{p})^{-1} \rVert \le \beta$ and $\lVert J(\mathbf{x}) - J(\mathbf{y}) \rVert \le \gamma \lVert \mathbf{x} - \mathbf{y} \rVert$ on $D$. Let the ball $B$ of radius $r < 1/(2 \beta \gamma)$ about $\mathbf{p}$ lie in $D$. Then from every $\mathbf{x}_0 \in B$ Newton's method stays in $B$, converges to $\mathbf{p}$, and $\mathbf{e}_n = \mathbf{x}_n - \mathbf{p}$ satisfies
 $$ \lVert \mathbf{e}_{n + 1} \rVert \le 2 \beta \gamma \lVert \mathbf{e}_n \rVert^2 . $$ {#eq:nle-newton-system-bound}
 :::

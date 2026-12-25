@@ -1,7 +1,7 @@
 ---
 title: "Các trị riêng"
 source: content/D3-graph-theory/11-strongly-regular/02-srg-eigenvalues.md
-source_hash: "e74f0a71"
+source_hash: "e2c433c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Phần tử của $A^2$ tại $(u, v)$ là số hành trình độ dài 2 từ $
 
 Vì $G$ là $k$-chính quy, $A\mathbf 1 = k\mathbf 1$, và $k$ là một trị riêng. Phương trình xác định các trị riêng còn lại.
 
-::: theorem thm:srg-three-eigenvalues (Ba trị riêng)
+::: theorem thm:srg-three-eigenvalues (Ba trị riêng) {lean="none: Mathlib has the matrix equation of a strongly regular graph as `IsSRGWith.matrix_eq`, but not the eigenvalues that follow from it"}
 Cho $G$ là một đồ thị chính quy mạnh liên thông với các tham số $(n, k, a, c)$. Khi đó $G$ có đúng ba trị riêng phân biệt: $k$ với bội 1, và hai nghiệm $r > s$ của
 $$ x^2 - (a - c)x - (k - c) = 0 . $$ {#eq:srg-quadratic}
 Do đó $r$ và $s$ bằng $\frac12\big((a - c) \pm \sqrt{\Delta}\big)$ với $\Delta = (a - c)^2 + 4(k - c)$.
@@ -38,7 +38,7 @@ Cho $f$ và $g$ là bội của $r$ và $s$. Hai phương trình tuyến tính x
 $$ 1 + f + g = n , \qquad k + fr + gs = 0 . $$
 Ta giải hệ này, với $r - s = \sqrt\Delta$ và $r + s = a - c$.
 
-::: theorem thm:srg-multiplicities (Các bội)
+::: theorem thm:srg-multiplicities (Các bội) {lean="none: rests on thm:srg-three-eigenvalues and a count with traces"}
 Các trị riêng $r$ và $s$ của @thm:srg-three-eigenvalues có các bội
 $$ f, \ g = \frac12\left( (n - 1) \mp \frac{2k + (n - 1)(a - c)}{\sqrt\Delta} \right) . $$ {#eq:srg-multiplicities}
 :::

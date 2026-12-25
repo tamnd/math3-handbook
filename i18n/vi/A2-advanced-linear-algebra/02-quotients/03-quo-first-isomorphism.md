@@ -1,7 +1,7 @@
 ---
 title: Định lý đẳng cấu thứ nhất
 source: content/A2-advanced-linear-algebra/02-quotients/03-quo-first-isomorphism.md
-source_hash: "3786061b"
+source_hash: "d1a7487a"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ V / \ker T \cong \operatorname{im} T . $$ {#eq:quo-first-iso}
 
 ::: proof
 Áp dụng @thm:quo-universal với $W = \ker T$, và xem $\bar{T}$ là một ánh xạ lên $\operatorname{im} T$. Nó là toàn ánh, vì mỗi $T(v)$ là $\bar{T}(v + \ker T)$. Nó là đơn ánh: nếu $\bar{T}(v + \ker T) = 0$, thì $T(v) = 0$, nên $v$ thuộc $\ker T$ và $v + \ker T$ là lớp kề không.
+:::
+
+::: lean thm:quo-first-isomorphism
 :::
 
 Các lớp kề của $\ker T$ là các thớ của $T$: $v + \ker T$ là tập mọi $x$ với $T(x) = T(v)$, theo @thm:solution-structure. Vậy định lý nói rằng thu mỗi thớ về một điểm cho ta một bản sao của ảnh. @fig:quo-first-isomorphism minh họa điều này cho $T(x, y) = x + y$ từ $\mathbb{R}^2$ vào $\mathbb{R}$.

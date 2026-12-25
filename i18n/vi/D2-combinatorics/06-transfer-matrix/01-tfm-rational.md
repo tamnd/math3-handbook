@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh hữu tỉ
 source: content/D2-combinatorics/06-transfer-matrix/01-tfm-rational.md
-source_hash: "10f2c410"
+source_hash: "c9e76238"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một hàm $f$ từ các số nguyên $n \ge 0$ vào các số phức là một 
 
 Một hàm tuần hoàn, như $(-1)^n$ hay $\zeta^n$ với một căn của đơn vị $\zeta$, là một tựa đa thức bậc 0. Các tích của nó với các đa thức, như $n (-1)^n$, và các tổng của những tích như vậy cũng thế. Định lý tiếp theo nói rằng đó là tất cả các ví dụ mà một hàm hữu tỉ có thể cho.
 
-::: theorem thm:tfm-quasipolynomial (Tựa đa thức và căn của đơn vị)
+::: theorem thm:tfm-quasipolynomial (Tựa đa thức và căn của đơn vị) {lean="none: partial fractions over roots of unity, long"}
 Cho $A(x) = \sum_n a_n x^n = P(x)/Q(x)$, trong đó $\deg P < \deg Q$ và mỗi nghiệm của $Q$ là một căn của đơn vị. Khi đó $a_n$ là một tựa đa thức. Nếu $\zeta^N = 1$ với mỗi nghiệm $\zeta$ của $Q$, thì $N$ là một chu kỳ. Bậc nhỏ hơn bội lớn nhất của một nghiệm của $Q$.
 :::
 
@@ -45,7 +45,7 @@ Theo @prop:gf-change, số cách trả $n$ bằng các đồng xu có mệnh gi�
 $$ c(n) = [x^n] \frac{1}{(1 - x^{v_1}) (1 - x^{v_2}) \cdots (1 - x^{v_s})} . $$ {#eq:tfm-coins}
 Mỗi thừa số $1 - x^{v}$ có các nghiệm $\zeta$ với $\zeta^v = 1$. Vậy các nghiệm của mẫu số là các căn của đơn vị, và $N = \operatorname{lcm}(v_1, \dots, v_s)$ là một chu kỳ theo @thm:tfm-quasipolynomial. Nghiệm 1 là nghiệm của mỗi thừa số, nên nó có bội $s$, và không nghiệm nào khác có bội lớn hơn.
 
-::: proposition prop:tfm-coin-problem (Bài toán đồng xu)
+::: proposition prop:tfm-coin-problem (Bài toán đồng xu) {lean="none: rests on the quasipolynomial theorem"}
 Số cách $c(n)$ để trả $n$ bằng các đồng xu có mệnh giá $v_1, \dots, v_s$ là một tựa đa thức theo $n$ chu kỳ $\operatorname{lcm}(v_1, \dots, v_s)$ và bậc nhiều nhất $s - 1$. Nếu ước chung lớn nhất của các mệnh giá là 1, thì
 $$ c(n) = \frac{n^{s-1}}{(s - 1)! \, v_1 v_2 \cdots v_s} + (\text{một tựa đa thức bậc nhiều nhất } s - 2) . $$ {#eq:tfm-coin-leading}
 :::

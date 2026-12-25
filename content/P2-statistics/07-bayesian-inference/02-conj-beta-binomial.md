@@ -14,6 +14,9 @@ $$ \pi(p \mid k) \propto p^{a-1}(1-p)^{b-1} \cdot \binom{n}{k} p^k (1-p)^{n-k} \
 The right side is the beta density with the parameters $a + k$ and $b + n - k$, up to a constant. Two densities that are proportional are equal, since both integrate to 1. A sequence of Bernoulli trials with $k$ successes has the likelihood $p^k(1-p)^{n-k}$, which differs from the binomial one by the factor $\binom nk$.
 :::
 
+::: lean thm:conj-beta-binomial
+:::
+
 The update adds the number of successes to $a$ and the number of failures to $b$. So $a$ and $b$ act as counts of earlier successes and failures, and $a + b$ is the weight of the prior in units of observations. The prior $\operatorname{Beta}(1, 1)$ is uniform, and it counts as two observations, one of each kind.
 
 ::: example ex:conj-seeds (Minh's seeds)
@@ -27,6 +30,9 @@ $$ E(p \mid k) = \frac{a + k}{a + b + n} = w_n \frac{k}{n} + (1 - w_n) \frac{a}{
 
 ::: proof
 Write $a + k = n \cdot \frac{k}{n} + (a + b) \cdot \frac{a}{a+b}$ and divide by $a + b + n$.
+:::
+
+::: lean prop:conj-posterior-mean-weights
 :::
 
 The posterior mean lies between the maximum likelihood estimate $\frac kn$ and the prior mean, and the data get the weight $w_n$. In @ex:conj-seeds, $w_{20} = \frac{20}{24}$ and $0.667 = \frac{5}{6} \cdot 0.7 + \frac16 \cdot 0.5$. As $n$ grows, $w_n \to 1$, and the prior matters less and less (@fig:conj-weights). The posterior variance is at most $\frac{1}{4(a + b + n + 1)}$, so it tends to 0. @sec:conj-large-samples turns these two facts into a proof that the posterior concentrates at the true $p$.
@@ -49,6 +55,9 @@ So the posterior after $y$, with the prior $\pi(\cdot \mid x)$, is the posterior
 By independence $f(x, y \mid \theta) = f(x \mid \theta) f(y \mid \theta)$. So $\pi(\theta \mid x, y) \propto \pi(\theta) f(x \mid \theta) f(y \mid \theta) \propto \pi(\theta \mid x) f(y \mid \theta)$, since $\pi(\theta \mid x)$ is $\pi(\theta) f(x \mid \theta)$ divided by a constant.
 :::
 
+::: lean prop:conj-sequential
+:::
+
 For the beta prior, each success adds 1 to $a$, and each failure adds 1 to $b$. After all the trials, the order does not matter. Yesterday's posterior is today's prior, and a learner who updates every day reaches the same belief as one who waits for all the data. @fig:conj-sequential shows the posterior after 0, 1, 5, 20 and 100 tosses.
 
 ::: figure fig:conj-sequential {fig=p2-conj-sequential width=0.8}
@@ -65,6 +74,9 @@ With the uniform prior, after $k$ successes in $n$ independent trials, the proba
 
 ::: proof
 The posterior is $\operatorname{Beta}(k + 1, n - k + 1)$, with the mean $\frac{k+1}{n+2}$. Given $p$ and the data, trial $n + 1$ succeeds with the probability $p$, so the predictive probability is $\int_0^1 p \, \pi(p \mid k) \, dp = E(p \mid k)$.
+:::
+
+::: lean prop:conj-rule-of-succession
 :::
 
 After 14 germinations in 20, the rule gives $\frac{15}{22} = 0.682$. After $n$ successes in $n$ trials, it gives $\frac{n+1}{n+2}$, and not 1. Laplace's memoir of 1774 solves this problem for tickets drawn from an urn with an unknown proportion of white tickets [@laplace1774; @stigler1986, Chapter 3]. The rule assumes a uniform prior, and it is only as good as that assumption.

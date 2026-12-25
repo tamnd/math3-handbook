@@ -8,9 +8,12 @@ Throughout the chapter $P$ is a transition matrix on a countable set $S$, with t
 Let $D \subseteq S$. A function $f : S \to \mathbb{R}$ is harmonic on $D$ if $\sum_y P(x, y) |f(y)| < \infty$ and $Pf(x) = f(x)$ for each $x \in D$. If $D = S$, then $f$ is a **harmonic function of a chain** with the matrix $P$.
 :::
 
+::: lean def:drift-harmonic
+:::
+
 For the simple random walk on $\mathbb{Z}^d$ the condition says that $f(x)$ is the mean of the values of $f$ at the $2d$ neighbours of $x$. A [[harmonic-function|harmonic function]] on an open set of $\mathbb{R}^d$ is equal to its mean over each small ball in the set, and this explains the name.
 
-P3 showed what such functions do along a path. If $f$ is bounded and harmonic on $S$, then $f(X_n)$ is a martingale (P3, @prop:mkv-chain-martingale). If $f$ is bounded and harmonic off a set $A$, then $f(X_{n \wedge \tau_A})$ is a martingale. If also $\tau_A < \infty$ almost surely, then $f(x) = \mathbb{E}_x[f(X_{\tau_A})]$ (P3, @prop:mkv-harmonic-hitting).
+P3 showed what such functions do along a path. If $f$ is bounded and harmonic on $S$, then $f(X_n)$ is a martingale (@prop:mkv-chain-martingale). If $f$ is bounded and harmonic off a set $A$, then $f(X_{n \wedge \tau_A})$ is a martingale. If also $\tau_A < \infty$ almost surely, then $f(x) = \mathbb{E}_x[f(X_{\tau_A})]$ (@prop:mkv-harmonic-hitting).
 
 ::: example ex:drift-two-ends (A walk between two ends)
 A walk on $\{0, \ldots, 20\}$ steps up with the probability $p$ and down with $1 - p$, and it stops at $0$ and $20$. The function $f(x) = \mathbb{P}_x(\tau_{20} < \tau_0)$ is harmonic on $\{1, \ldots, 19\}$, with $f(0) = 0$ and $f(20) = 1$. For $p = \frac12$ this gives $f(x) = x/20$. For $p = 0.6$ and $r = (1 - p)/p = \frac23$ it gives $f(x) = (1 - r^x)/(1 - r^{20})$, by the gambler's ruin of P1. @fig:drift-harmonic shows both.
@@ -27,7 +30,7 @@ On an infinite set the equations often have many solutions, and the chain may mi
 Let $A \subseteq S$. Each step before the time $\tau_A$ costs $c(X_k)$, and the arrival in $A$ costs $\varphi(X_{\tau_A})$. The mean total cost is
 $$ u(x) = \mathbb{E}_x\Big[ \sum_{k < \tau_A} c(X_k) + \varphi(X_{\tau_A}) \mathbf{1}_{\{\tau_A < \infty\}} \Big] \in [0, \infty] . $$ {#eq:drift-cost}
 
-::: theorem thm:drift-minimal-solution (The minimal nonnegative solution)
+::: theorem thm:drift-minimal-solution (The minimal nonnegative solution) {lean="none: this library has the minimal solution, but not its value as a mean cost"}
 Let $A \subseteq S$, and let $c : S \setminus A \to [0, \infty)$ and $\varphi : A \to [0, \infty)$. The function $u$ of @eq:drift-cost satisfies
 $$ u = \varphi \ \text{on } A , \qquad u = c + Pu \ \text{on } S \setminus A . $$ {#eq:drift-system}
 If $w : S \to [0, \infty]$ satisfies $w \ge \varphi$ on $A$ and $w \ge c + Pw$ on $S \setminus A$, then $w \ge u$ on $S$.
@@ -43,7 +46,7 @@ $$ u_n(x) = \mathbb{E}_x\Big[ \sum_{k < \min(\tau_A, n)} c(X_k) + \varphi(X_{\ta
 Then $u_0 = 0$. The same step as above gives $u_{n+1} = \varphi$ on $A$ and $u_{n+1} = c + Pu_n$ off $A$. Now $w \ge 0 = u_0$. If $w \ge u_n$, then $w \ge \varphi = u_{n+1}$ on $A$ and $w \ge c + Pw \ge c + Pu_n = u_{n+1}$ off $A$. So $w \ge u_n$ for each $n$, by induction. As $n \to \infty$ the costs increase to the full cost, so $u_n \uparrow u$ by monotone convergence, and $w \ge u$.
 :::
 
-So $u$ is the **minimal nonnegative solution** of the system @eq:drift-system, among all solutions with values in $[0, \infty]$. Two cases come back again and again. With $c = 0$ and $\varphi = 1$ the function $u$ is the hitting probability $h(x) = \mathbb{P}_x(\tau_A < \infty)$. With $c = 1$ and $\varphi = 0$ it is the mean hitting time $\mathbb{E}_x[\tau_A]$. P1 proved these two cases for solutions of the system (P1, @thm:first-step-analysis). We shall need the last sentence of the theorem, where $w$ satisfies only the inequalities.
+So $u$ is the **minimal nonnegative solution** of the system @eq:drift-system, among all solutions with values in $[0, \infty]$. Two cases come back again and again. With $c = 0$ and $\varphi = 1$ the function $u$ is the hitting probability $h(x) = \mathbb{P}_x(\tau_A < \infty)$. With $c = 1$ and $\varphi = 0$ it is the mean hitting time $\mathbb{E}_x[\tau_A]$. P1 proved these two cases for solutions of the system (@thm:first-step-analysis). We shall need the last sentence of the theorem, where $w$ satisfies only the inequalities.
 
 ::: example ex:drift-walk-minimal (The walk on the natural numbers)
 A walk on $\mathbb{N}$ steps up with the probability $p$ and down with $q = 1 - p$. We ask for $h(x) = \mathbb{P}_x(\tau_0 < \infty)$. The system is $h(0) = 1$ and $h(x) = p h(x + 1) + q h(x - 1)$ for $x \ge 1$. With $r = q/p \ne 1$ its solutions are $h(x) = 1 - B + B r^x$ for the real numbers $B$.
@@ -86,6 +89,9 @@ func HitZero(up func(x int) float64, N int) []float64 {
     return h
 }
 ```
+:::
+
+::: lean alg:drift-hitting
 :::
 
 For the walk with $p = 0.6$ the function $\psi(x) = 0.8^x$ is allowed, since $0.6 \cdot 0.8 + 0.4 / 0.8 = 0.98 \le 1$. With $N = 20$, `HitZero` and @eq:drift-truncation place $h(5)$ between $0.13142$ and $0.14145$. With $N = 60$ the two bounds differ by less than $1.4 \cdot 10^{-6}$.

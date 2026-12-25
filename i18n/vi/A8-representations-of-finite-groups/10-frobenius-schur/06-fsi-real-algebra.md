@@ -1,7 +1,7 @@
 ---
 title: "Đại số nhóm thực và chỉ số Schur"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/06-fsi-real-algebra.md
-source_hash: "15acce96"
+source_hash: "e1463c0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Với một biểu diễn thực $W$, đặt $W_{\mathbb{C}} = \mathbb{C} \otime
 $$ \operatorname{Hom}_{\mathbb{C}G}(U_{\mathbb{C}}, W_{\mathbb{C}}) \cong \mathbb{C} \otimes_{\mathbb{R}} \operatorname{Hom}_{\mathbb{R}G}(U, W) , $$ {#eq:fsi-hom-complex}
 và với $U = W$ đây là một đẳng cấu đại số.
 
-::: theorem thm:fsi-real-wedderburn (Đại số nhóm thực)
+::: theorem thm:fsi-real-wedderburn (Đại số nhóm thực) {lean="none: Mathlib có định lý Wedderburn-Artin nhưng chưa có phân tích đại số nhóm thực của một nhóm hữu hạn, và chứng minh được để lại cho một lượt sau"}
 Cho $\chi_1, \dots, \chi_a$ là các đặc trưng bất khả quy kiểu thực của $G$ và $\psi_1, \dots, \psi_b$ là các đặc trưng bất khả quy kiểu quaternion, và cho $\{\theta_1, \overline{\theta_1}\}, \dots, \{\theta_c, \overline{\theta_c}\}$ là các cặp kiểu phức. Khi đó
 $$ \mathbb{R}[G] \cong \prod_{s = 1}^{a} M_{\chi_s(1)}(\mathbb{R}) \times \prod_{t = 1}^{b} M_{\psi_t(1)/2}(\mathbb{H}) \times \prod_{u = 1}^{c} M_{\theta_u(1)}(\mathbb{C}) . $$
 :::
@@ -47,6 +47,9 @@ Trên một trường con $F$ của $\mathbb{C}$, một biểu diễn có thể 
 
 ::: definition def:fsi-schur-index (Chỉ số Schur)
 Cho $\chi$ là một đặc trưng bất khả quy của $G$, và cho $F \subseteq \mathbb{C}$ là một trường chứa mọi giá trị của $\chi$. Khi đó **chỉ số Schur** $m_F(\chi)$ là số $m \ge 1$ nhỏ nhất sao cho $m\chi$ là đặc trưng của một biểu diễn trên $F$.
+:::
+
+::: lean def:fsi-schur-index
 :::
 
 Một số $m$ như vậy tồn tại, và $m_F(\chi) \le \chi(1)$. Thật vậy, $\chi(g^{-1}) = \overline{\chi(g)} \in F$, nên $e_\chi \in F[G]$. Iđêan trái $F[G]e_\chi$ là một biểu diễn trên $F$. Trên $\mathbb{C}$ nó trở thành $\mathbb{C}[G]e_\chi$, và iđêan này chứa $\chi(1)$ bản sao của $V$ theo @thm:chor-central-idempotents và @thm:msk-regular. Schur đã chứng minh rằng $m_F(\chi)$ chia hết $\chi(1)$ [@schur1906].

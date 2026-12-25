@@ -1,0 +1,10 @@
+key: oppenheimschafer2010
+type: book
+authors: ["Alan V. Oppenheim", "Ronald W. Schafer"]
+title: Discrete-time signal processing
+edition: 3
+publisher: Pearson
+year: 2010
+isbn: "9780131988422"
+open: false
+note: "Systems, sampling, the z-transform, filter design and the fast Fourier transform; the main source of C6, Chapters 1 to 5."

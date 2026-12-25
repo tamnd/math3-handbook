@@ -59,19 +59,19 @@ def strip(c, x0, x1, k):
 
 @figure("g5-exc-mv-klein", size=(WIDE, 1.9), panels=2, alt=ALT)
 def plot(a, b):
-    strip(a, 0.0, UL, 0.25)
-    strip(a, UR, 1.0, 0.25)
-    strip(a, VL, VR, 0.12)
+    strip(a, 0.0, UL, 0.72)
+    strip(a, UR, 1.0, 0.72)
+    strip(a, VL, VR, 0.88)
+    for x0, x1 in STRIPS:
+        strip(a, x0, x1, 0.5)
     square(a)
     a.segment((0.5, 0.0), (0.5, 1.0), color="muted", width=0.6, dash="dashed")
     a.label((0.12, 0.5), "U", pos="center")
     a.label((0.5, 0.5), "V", pos="center")
-    a.label((-0.25, -0.2), "(a)", pos="right", math=False)
     for x0, x1 in STRIPS:
-        strip(b, x0, x1, 0.3)
+        strip(b, x0, x1, 0.6)
     square(b)
     g1 = flip(G0)
     b.arrow((G0, 0.0), (G0, 1.0), color="accent", width=1.3, at=0.5)
     b.arrow((g1, 0.0), (g1, 1.0), color="accent", width=1.3, at=0.5)
     b.label((G0, 0.3), "\\gamma", pos="left", color="accent", halo=True)
-    b.label((-0.25, -0.2), "(b)", pos="right", math=False)

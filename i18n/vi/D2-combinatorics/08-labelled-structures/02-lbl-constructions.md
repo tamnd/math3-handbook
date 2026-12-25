@@ -1,7 +1,7 @@
 ---
 title: Phép dựng gán nhãn
 source: content/D2-combinatorics/08-labelled-structures/02-lbl-constructions.md
-source_hash: "6a073f11"
+source_hash: "246d2074"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Một tích gán nhãn xác định $S$, là tập các nhãn của phần thứ
 ::: lean thm:lbl-product
 :::
 
-Tích có tính kết hợp sai khác đẳng cấu. Một tích của $k$ đối tượng chia các nhãn thành $k$ tập theo một thứ tự cố định, và tích của $k$ lớp có chuỗi $A_1(x) \cdots A_k(x)$. Tích với $\mathcal{U}$, lớp các bình, thêm một tập nhãn không mang cấu trúc nào. Chẳng hạn, một hoán vị là một hoán vị không điểm cố định của một tập nhãn nào đó cùng với một bình các điểm cố định, nên $\mathcal{P} \cong \mathcal{D} \star \mathcal{U}$. Đây là phương trình $1/(1 - x) = D(x) \exp x$ mà D1 đã dùng cho các hoán vị không điểm cố định.
+Tích có tính kết hợp sai khác đẳng cấu. Một tích của $k$ đối tượng chia các nhãn thành $k$ tập theo một thứ tự cố định, và tích của $k$ lớp có chuỗi $A_1(x) \cdots A_k(x)$. Tích với $\mathcal{U}$, lớp các bình, thêm một tập nhãn không mang cấu trúc nào. Chẳng hạn, một hoán vị là một hoán vị không điểm bất động của một tập nhãn nào đó cùng với một bình các điểm bất động, nên $\mathcal{P} \cong \mathcal{D} \star \mathcal{U}$. Đây là phương trình $1/(1 - x) = D(x) \exp x$ mà D1 đã dùng cho các hoán vị không điểm bất động.
 
 ## Dãy
 
@@ -56,9 +56,12 @@ Cho $\mathcal{A}$ là một lớp gán nhãn với $a_0 = 0$, và cho $k \ge 0$.
 2. Với $k \ge 1$, lớp $\operatorname{CYC}_k(\mathcal{A})$ có các đối tượng của $\operatorname{SEQ}_k(\mathcal{A})$ sai khác phép quay, sao cho $(\gamma_1, \dots, \gamma_k)$ và $(\gamma_{j+1}, \dots, \gamma_k, \gamma_1, \dots, \gamma_j)$ cho cùng một chu trình. **Phép dựng chu trình gán nhãn** $\operatorname{CYC}(\mathcal{A})$ là tổng của các lớp này trên $k \ge 1$.
 :::
 
+::: lean def:lbl-set-construction
+:::
+
 Các phần của một đối tượng gán nhãn có các tập nhãn không giao nhau, và mỗi phần khác rỗng vì $a_0 = 0$. Vậy các phần là $k$ đối tượng khác nhau. Đây là điều đứng sau định lý tiếp theo, và nó không đúng với các đối tượng không gán nhãn, nơi hai phần có thể bằng nhau.
 
-::: theorem thm:lbl-set-cycle (Tập hợp và chu trình)
+::: theorem thm:lbl-set-cycle (Tập hợp và chu trình) {lean="none: needs `exp` and `log` of power series under `subst` (no `log` in Mathlib)"}
 Cho $\mathcal{A}$ là một lớp gán nhãn với $a_0 = 0$. Khi đó
 $$ \operatorname{SET}_k(\mathcal{A})(x) = \frac{A(x)^k}{k!} , \qquad \operatorname{CYC}_k(\mathcal{A})(x) = \frac{A(x)^k}{k} , $$
 và do đó

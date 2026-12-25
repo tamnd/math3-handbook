@@ -31,6 +31,9 @@ Input: a formula $A$ without $\vee$. Output: a closed normal term of $A$, or the
 In steps 3 to 5, the goal $\Gamma \vdash A$ is added to the list of the goals above for the searches it starts.
 :::
 
+::: lean alg:cuho-inhabit
+:::
+
 ```go file=examples/F7/cuho/inhabit.go region=cuho-inhabit
 // Inhabit searches for a closed term of the type a, a formula built with →, ∧ and ⊥. It gives the term, or nil if
 // there is none, and the search tree. A goal Γ ⊢ A → B becomes Γ, x : A ⊢ B, and Γ ⊢ A ∧ B becomes two goals. For
@@ -175,9 +178,12 @@ The type $((p \to q) \to p) \to p$ has no closed term. So $\nvdash_{\mathrm{i}} 
 Suppose it has a closed term. By @thm:cuho-normalization it has a closed normal term $N$, and by @lem:cuho-normal-shape $N$ is an introduction, since a closed term is not a spine, an abort or a case. So $N = \lambda x{:}(p \to q) \to p.N_1$ with $x : (p \to q) \to p \vdash N_1 : p$. The term $N_1$ is not an introduction, since $p$ is a variable, and it is not a case, since there is no $\vee$. A spine in this context has the head $x$, and its type is $(p \to q) \to p$ or $p$; none ends at $\bot$, so $N_1$ is not an abort, and $N_1 = x\,M$ with $x : (p \to q) \to p \vdash M : p \to q$. A spine in this context does not have the type $p \to q$, and $M$ is not an abort, since no spine type ends at $\bot$, nor a case, since there is no $\vee$. So $M$ is an introduction, $M = \lambda y{:}p.M_1$ with $x : (p \to q) \to p, y : p \vdash M_1 : q$. Now $M_1$ is not an introduction, since $q$ is a variable. It is not a spine or an abort of a spine either. The types of the spines with the heads $x$ and $y$ are $(p \to q) \to p$, $p$ and $p$, and none of them is $q$ or $\bot$. This is a contradiction.
 :::
 
+::: lean prop:cuho-peirce
+:::
+
 ## Decidability
 
-::: theorem thm:cuho-inhabitation-decidable (Inhabitation is decidable)
+::: theorem thm:cuho-inhabitation-decidable (Inhabitation is decidable) {lean="none: the proof that the search stops and is complete needs the subformula property and a long count of the goals"}
 For each formula $A$ without $\vee$, @alg:cuho-inhabit stops, and it returns a closed term of $A$ if and only if $A$ is inhabited. So the provability of formulas without $\vee$ in intuitionistic propositional logic is decidable.
 :::
 
@@ -199,7 +205,7 @@ If $A$ is inhabited, then it has a normal closed term by @thm:cuho-normalization
 
 A branch is short, but the tree can be wide: a node can try many variables and paths, each with its own subtree, and the time of the search can grow exponentially with $A$. Statman proved that no method does much better, unless a well-known open question of complexity theory has an unexpected answer.
 
-::: theorem thm:cuho-statman (Statman)
+::: theorem thm:cuho-statman (Statman) {lean="none: the proof of PSPACE-hardness needs a reduction from quantified Boolean formulas and a model of PSPACE, which Mathlib does not have"}
 The inhabitation problem for the simply typed λ-calculus with $\to$ only, and so the provability problem of the implicational fragment of intuitionistic propositional logic, is PSPACE-complete [@statman1979].
 :::
 

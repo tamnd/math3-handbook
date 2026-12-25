@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa đối xứng
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/07-wedge-symmetric.md
-source_hash: "0ce828d8"
+source_hash: "31df425e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,12 @@ Một ánh xạ $k$-tuyến tính $f : V^k \to W$ là đối xứng nếu $f(v_{
 Cho $V$ là một không gian vectơ trên $F$ và $k \ge 1$. Một **lũy thừa đối xứng** $S^k V$ là một không gian vectơ cùng với một ánh xạ $k$-tuyến tính đối xứng $V^k \to S^k V$, viết là $(v_1, \dots, v_k) \mapsto v_1 v_2 \cdots v_k$. Nó có tính chất phổ dụng sau: với mọi không gian vectơ $W$ và mọi ánh xạ $k$-tuyến tính đối xứng $f : V^k \to W$, có đúng một ánh xạ tuyến tính $L : S^k V \to W$ với $L(v_1 \cdots v_k) = f(v_1, \dots, v_k)$ với mọi $v_1, \dots, v_k$. Ta đặt $S^0 V = F$.
 :::
 
+::: lean def:wedge-symmetric-power
+:::
+
 Cách xây dựng là cách của @prop:wedge-construction với một không gian con khác: $S^k V$ là thương của $V^{\otimes k}$ theo bao tuyến tính của các hiệu $\cdots \otimes v_i \otimes \cdots \otimes v_j \otimes \cdots - \cdots \otimes v_j \otimes \cdots \otimes v_i \otimes \cdots$, trong đó các dấu chấm thay cho cùng các vectơ ở hai vế. Chứng minh vẫn như cũ, và @exr:wedge-symmetric-construction yêu cầu bạn viết nó ra. Trong $S^k V$, các thừa số giao hoán với nhau, nên một tích các vectơ cơ sở chỉ phụ thuộc vào số lần mỗi $e_i$ xuất hiện. Với $a = (a_1, \dots, a_n)$, $a_i \ge 0$, ta viết $e^a = e_1^{a_1} \cdots e_n^{a_n}$ cho tích có $a_i$ thừa số $e_i$.
 
-::: theorem thm:wedge-symmetric-basis (Cơ sở của lũy thừa đối xứng)
+::: theorem thm:wedge-symmetric-basis (Cơ sở của lũy thừa đối xứng) {lean="none: Mathlib có lũy thừa đối xứng, nhưng không có cơ sở đơn thức của nó hay số chiều của nó"}
 Cho $e_1, \dots, e_n$ là một cơ sở của $V$ và $k \ge 0$. Các phần tử $e^a$ với $a_1 + \dots + a_n = k$ lập thành một cơ sở của $S^k V$, và
 $$ \dim S^k V = \binom{n + k - 1}{k} . $$
 Ánh xạ tuyến tính $S^k V \to F[x_1, \dots, x_n]$ với $e^a \mapsto x_1^{a_1} \cdots x_n^{a_n}$ là một đẳng cấu lên các đa thức thuần nhất bậc $k$.
@@ -42,7 +45,7 @@ $$ b(u, v) = \tfrac{1}{2} \big( q(u + v) - q(u) - q(v) \big) . $$ {#eq:wedge-pol
 
 Với $k = 2$, cả hai loại lũy thừa đều là thương của $V \otimes V$, và nếu $1 + 1 \ne 0$ thì chúng tách nó làm hai. Cho $\tau$ là phép đổi chỗ $u \otimes v \mapsto v \otimes u$ của @exr:tp-sym-alt, và cho $\mathrm{Sym}$ và $\mathrm{Alt}$ là các tensor với $\tau t = t$ và $\tau t = -t$.
 
-::: proposition prop:wedge-tensor-square (Bình phương tensor tách làm hai)
+::: proposition prop:wedge-tensor-square (Bình phương tensor tách làm hai) {lean="none: Mathlib không có sự tách bình phương tensor thành phần đối xứng và phần thay phiên"}
 Nếu $1 + 1 \ne 0$ trong $F$ thì $V \otimes V = \mathrm{Sym} \oplus \mathrm{Alt}$. Ánh xạ thương $V \otimes V \to \Lambda^2 V$ biến $\mathrm{Alt}$ một cách đẳng cấu lên $\Lambda^2 V$ và có hạt nhân $\mathrm{Sym}$, còn ánh xạ thương $V \otimes V \to S^2 V$ biến $\mathrm{Sym}$ một cách đẳng cấu lên $S^2 V$ và có hạt nhân $\mathrm{Alt}$. Về số chiều, $n^2 = \binom{n + 1}{2} + \binom{n}{2}$.
 :::
 

@@ -19,6 +19,9 @@ $$ G(\theta_{X'} \circ F(u)) \circ \eta_X = G(\theta_{X'}) \circ \eta_{X'} \circ
 Both $F'(u) \circ \theta_X$ and $\theta_{X'} \circ F(u)$ are morphisms $h \colon F(X) \to F'(X')$ with $G(h) \circ \eta_X = \eta'_{X'} \circ u$, so they are equal. The statement for right adjoints is the dual one, with universal arrows from $F$ to the objects $Y$.
 :::
 
+::: lean thm:adj-unique
+:::
+
 So we may speak of the left adjoint of a functor. Each description of a left adjoint gives the same object, up to a unique isomorphism that respects the units. For example, a free abelian group on $S$ can be built as $\mathbb{Z}^{(S)}$, as the free group modulo its commutator subgroup, or as the free $\mathbb{Z}$-module on $S$. @thm:adj-unique says that these three constructions agree, without any computation, once each is known to be a left adjoint of the same forgetful functor.
 
 ## Adjunctions compose
@@ -32,6 +35,9 @@ $$ \mathcal{E}(F'(F(X)), Z) \xrightarrow{\ \varphi'\ } \mathcal{D}(F(X), G'(Z)) 
 The composite of two bijections is a bijection. For $u \colon X_1 \to X$, $h \colon F'(F(X)) \to Z$ and $k \colon Z \to Z_1$, @eq:adj-natural for $\varphi'$, with $F(u)$ in the place of $u$, gives $\varphi'(k \circ h \circ F'(F(u))) = G'(k) \circ \varphi'(h) \circ F(u)$. Then @eq:adj-natural for $\varphi$, with $G'(k)$ in the place of $k$, gives
 $$ \varphi(\varphi'(k \circ h \circ F'(F(u)))) = G(G'(k)) \circ \varphi(\varphi'(h)) \circ u , $$
 which is @eq:adj-natural for the composite.
+:::
+
+::: lean prop:adj-compose
 :::
 
 Three instances show how @prop:adj-compose and @thm:adj-unique work together.
@@ -50,6 +56,9 @@ Let $F \dashv G$ be an adjunction, with $G \colon \mathcal{D} \to \mathcal{C}$. 
 Let $D \colon J \to \mathcal{D}$ be a diagram with a limit $(L, p)$. Then $(G(L), G p)$ is a cone over $G \circ D$, since $G$ is a functor. Let $(T, t)$ be a cone over $G \circ D$, with $t_i \colon T \to G(D(i))$. For $u \colon i \to j$ in $J$, @eq:adj-natural-inverse gives
 $$ D(u) \circ \varphi^{-1}(t_i) = \varphi^{-1}(G(D(u)) \circ t_i) = \varphi^{-1}(t_j) , $$
 so the transposes $\varphi^{-1}(t_i) \colon F(T) \to D(i)$ form a cone over $D$. For $v \colon T \to G(L)$, @eq:adj-natural-inverse gives $\varphi^{-1}(G(p_i) \circ v) = p_i \circ \varphi^{-1}(v)$. Since $\varphi^{-1}$ is one to one, $G(p_i) \circ v = t_i$ holds exactly when $p_i \circ \varphi^{-1}(v) = \varphi^{-1}(t_i)$. By @def:lim-limit there is exactly one $m \colon F(T) \to L$ with $p_i \circ m = \varphi^{-1}(t_i)$ for all $i$. So $v = \varphi(m)$ is the one morphism with $G(p_i) \circ v = t_i$ for all $i$, and $(G(L), G p)$ is a limit of $G \circ D$. The statement for $F$ is the dual one.
+:::
+
+::: lean thm:adj-preserves-limits
 :::
 
 @fig:adj-preserves writes the proof as a chain of bijections, natural in $X$. The first and the third come from the adjunction, and the second from the limit, as in @prop:lim-representation.

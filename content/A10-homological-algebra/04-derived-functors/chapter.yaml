@@ -1,0 +1,5 @@
+title: Derived functors
+budget: 33
+concepts: [derived-functor, delta-functor, effaceable-functor, acyclic-object, dimension-shifting, derived-limit, mittag-leffler-condition, milnor-exact-sequence, sheaf-cohomology, flasque-sheaf, mayer-vietoris-sheaves]
+figures: [a10-drvf-opening, a10-drvf-recipe, a10-drvf-long, a10-drvf-universal, a10-drvf-shifting, a10-drvf-tower, a10-drvf-logarithm, a10-drvf-flasque, a10-drvf-interval, a10-drvf-circle]
+sources: [cartaneilenberg1956, leray1946, grothendieck1957, godement1958, weibel1999, milnor1962, roos1961, mittagleffler1884, weibel1994, gelfandmanin2003, gray1966, mitchell1973, mathlib2026]

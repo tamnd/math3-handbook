@@ -1,7 +1,7 @@
 ---
 title: "Cặp điểm gần nhất"
 source: content/D12-algorithms/03-divide-conquer/02-dac-closest-pair.md
-source_hash: "38fd164e"
+source_hash: "159c9c6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một kiểm soát viên không lưu theo dõi $n$ máy bay trên một bản đ
 **Bài toán cặp điểm gần nhất** là: cho $n \ge 2$ điểm $p_1, \dots, p_n$ trong mặt phẳng, tìm khoảng cách nhỏ nhất $\delta = \min_{i < j} |p_i - p_j|$ và một cặp đạt khoảng cách đó.
 :::
 
+::: lean def:dac-closest-pair
+:::
+
 Các điểm có thể lặp lại, và khi đó $\delta = 0$. Ở đây mỗi bước của máy RAM theo từ xử lý một tọa độ thực. Thuật toán sắp xếp các điểm theo $x$ một lần, trước lời gọi đầu tiên. Sau đó mỗi lời gọi nhận các điểm của nó đã sắp xếp theo $x$, và trả chúng về đã sắp xếp theo $y$, như sắp xếp trộn làm.
 
 Giả sử $n$ điểm của một lời gọi đã được sắp xếp theo $x$. Đặt $m = \lfloor n/2 \rfloor$ điểm đầu tiên vào nửa trái $P_L$ và các điểm còn lại vào nửa phải $P_R$, và gọi $x_m$ là $x$ của điểm đầu tiên của $P_R$. Mỗi điểm của $P_L$ có $x \le x_m$, và mỗi điểm của $P_R$ có $x \ge x_m$. Hai lời gọi cho các khoảng cách nhỏ nhất $\delta_L$ trong $P_L$ và $\delta_R$ trong $P_R$. Đặt $\delta = \min(\delta_L, \delta_R)$. Một cặp có khoảng cách nhỏ hơn $\delta$ phải có mỗi nửa một điểm. Khi đó cả hai điểm của nó nằm trong dải $|x - x_m| < \delta$, vì các $x$ của chúng chênh nhau ít hơn $\delta$ và nằm ở hai phía của $x_m$. @fig:dac-closest-pair cho thấy dải này.
@@ -24,7 +27,7 @@ Phép tách 24 điểm tại đường nét đứt $x = x_m$, với các khoản
 
 Trong trường hợp xấu nhất, dải chứa cả $n$ điểm, nên việc kiểm tra mọi cặp của nó lại cần $\Theta(n^2)$ bước. Mệnh đề tiếp theo loại bỏ phần lớn các phép kiểm tra này.
 
-::: proposition prop:dac-strip (Bảy điểm trong dải)
+::: proposition prop:dac-strip (Bảy điểm trong dải) {lean="none: chứng minh xếp các điểm vào các hình vuông của dải, và chứng minh này dài"}
 Giả sử các điểm của dải đã được sắp xếp theo $y$, và gọi $p$ là một trong số chúng. Có nhiều nhất bảy điểm đứng sau $p$ theo thứ tự này có $y$ nhỏ hơn $y_p + \delta$.
 :::
 
@@ -86,7 +89,7 @@ func closest(p []Point) float64 {
 }
 ```
 
-::: theorem thm:dac-closest-pair (Cặp điểm gần nhất trong $O(n \log n)$)
+::: theorem thm:dac-closest-pair (Cặp điểm gần nhất trong $O(n \log n)$) {lean="none: chứng minh cần cận cho số điểm trong dải, mà thư viện này chưa phát biểu"}
 @alg:dac-closest-pair, sau một lần sắp xếp theo $x$, trả về khoảng cách nhỏ nhất của $n \ge 2$ điểm trong $O(n \log n)$ bước.
 :::
 

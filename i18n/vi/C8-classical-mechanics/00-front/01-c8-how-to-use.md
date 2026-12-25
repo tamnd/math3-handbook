@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C8-classical-mechanics/00-front/01-c8-how-to-use.md
-source_hash: "0f51a75d"
+source_hash: "059c4fc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Hãy ném một hòn đá với tốc độ 1.2, vuông góc với đường nối đến một ngôi sao có khối lượng $M$, từ khoảng cách 1, theo đơn vị mà $GM = 1$. Hòn đá không thoát đi. Năng lượng của nó là $1.2^2/2 - 1 = -0.28$, nên nó chuyển động trên một đường elip có ngôi sao ở một tiêu điểm. Đường elip có bán trục lớn 1.785714 và tâm sai 0.44, và hòn đá trở về sau thời gian 14.9933. Vì sao là một đường elip, và vì sao quỹ đạo khép kín? N4 có thể tích phân các phương trình chuyển động, và các con số khớp với đường elip đến nhiều chữ số. N4 không nói được vì sao. Cuốn sách này trả lời bằng hình học của các phương trình. Các định luật chuyển động là các phương trình trên đa tạp, một phép đối xứng cho một đại lượng bảo toàn, và khi có đủ đại lượng bảo toàn thì chuyển động buộc phải nằm trên một xuyến, nơi nó đều đặn. @fig:c8-chapter-graph cho thấy mười một chương của cuốn sách và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:c8-chapter-graph {fig=c8-front-chapter-graph width=0.95}
-Mười một chương của cuốn sách này trong bốn phần, với tên rút gọn. Các hộp của mỗi phần có cùng một màu. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên liền nét đến nó. Phía sau một mũi tên đứt nét, bạn chỉ cần những gì mà các mục được nêu dùng đến. Một mũi tên đứt nét nói rằng chỉ một số mục được dùng. Chương 7 dùng các Mục 3.1 đến 3.3, Chương 9 dùng các Mục 8.1 đến 8.3, và Chương 10 dùng các Mục 9.1 đến 9.4.
+Mười một chương của cuốn sách này trong bốn phần, với tên rút gọn. Các hộp của mỗi phần có cùng một màu. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên liền nét đến nó. Phía sau một mũi tên đứt nét, bạn chỉ cần những gì mà các mục được nêu dùng đến. Một mũi tên đứt nét nói rằng chỉ một số mục được dùng. Chương 9 dùng các Mục 8.1 đến 8.3, và Chương 10 dùng các Mục 9.1 đến 9.4. Chương 9 cũng dùng các Chương 1 và 3.
 :::
 
 ## Vì sao nên đọc
@@ -81,7 +81,7 @@ $Q$ là đa tạp cấu hình, có số chiều $n$, với các tọa độ đ�
 $$\{f, g\} = \sum_{i=1}^n \left( \frac{\partial f}{\partial q^i} \frac{\partial g}{\partial p_i} - \frac{\partial f}{\partial p_i} \frac{\partial g}{\partial q^i} \right).$$
 Vì vậy $df/dt = \{f, H\}$ dọc theo một chuyển động, và $[X_f, X_g] = -X_{\{f, g\}}$ cho các trường.
 
-Dòng của một trường là $\varphi_t$, như trong N4; G4 viết $\theta_t$. $R(t)$ là một phép quay, $\mathbb{I}$ là tenxơ quán tính với các mômen chính $I_1$, $I_2$, $I_3$, và $\Omega$ là vận tốc góc trong vật. Trong các Chương 10 và 11, $I = (I_1, \dots, I_n)$ là các biến tác dụng, $\varphi$ là các biến góc và $\nu(I)$ là vectơ tần số. Ký hiệu $\omega$ đứng một mình luôn chỉ dạng symplectic, nên các tần số được viết là $\nu$. $S$ là một hàm sinh hoặc hàm Hamilton-Jacobi. Một tham chiếu như “G4, Định lý 8.8” chỉ đến một kết quả của G4.
+Dòng của một trường là $\varphi_t$, như trong N4; G4 viết $\theta_t$. $R(t)$ là một phép quay, $\mathbb{I}$ là tensor quán tính với các mômen chính $I_1$, $I_2$, $I_3$, và $\Omega$ là vận tốc góc trong vật. Trong các Chương 10 và 11, $I = (I_1, \dots, I_n)$ là các biến tác dụng, $\varphi$ là các biến góc và $\nu(I)$ là vectơ tần số. Ký hiệu $\omega$ đứng một mình luôn chỉ dạng symplectic, nên các tần số được viết là $\nu$. $S$ là một hàm sinh hoặc hàm Hamilton-Jacobi. Một tham chiếu như “G4, Định lý 8.8” chỉ đến một kết quả của G4.
 
 ## Bốn phần
 
@@ -99,7 +99,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Phần cốt lõi, cho mọi người đọc: các Chương 1 đến 3.
 - Lộ trình Lagrange: phần cốt lõi, rồi các Chương 4, 5 và 6.
-- Lộ trình Hamilton: các Chương 1 và 2, các Mục 3.1 đến 3.3, Chương 7, các Mục 8.1 đến 8.3 và 9.1 đến 9.4, và Chương 10. Hãy đọc định nghĩa của tác dụng trong Mục 3.4 trước Mục 9.3.
+- Lộ trình Hamilton: các Chương 1 và 2, các Mục 3.1 đến 3.3, Chương 7, các Mục 8.1 đến 8.3 và 9.1 đến 9.4, và Chương 10. Trước Mục 9.3, hãy đọc định nghĩa của tác dụng trong Mục 3.4 và định nghĩa của tác dụng rút gọn trong Mục 3.7.
 - Lộ trình đến cột mốc: các Chương 1, 2, 3, 5, 7 và 8, các Mục 9.1 đến 9.4, và Chương 10. Mục 8.4 dùng ánh xạ động lượng của Chương 5.
 - Lộ trình đến C14 Cơ học lượng tử: giống lộ trình đến cột mốc. C14 dùng hàm Hamilton, các móc Poisson, ánh xạ động lượng của $SO(3)$ và các biến tác dụng.
 - Lộ trình đến C18 Cơ học môi trường liên tục và trường: các Chương 1 đến 5 và 7.

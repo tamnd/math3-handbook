@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/11-kernel-methods/exercises.md
-source_hash: "0df183e8"
+source_hash: "f64326c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,6 +88,9 @@ theorem krn_feature_gram {X E : Type*} [NormedAddCommGroup E] [InnerProductSpace
     (Matrix.of fun i j => ⟪φ (x i), φ (x j)⟫_ℝ).PosSemidef := by
   sorry
 ```
+:::
+
+::: lean exr:krn-lean-gram
 :::
 
 ## Cùng trao đổi

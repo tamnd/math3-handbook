@@ -1,0 +1,5 @@
+title: Expander codes and linear-time decoding
+budget: 21
+concepts: [tanner-graph, low-density-parity-check-code, bipartite-expander, unique-neighbour, expander-code, bit-flipping-algorithm]
+figures: [d5-expc-opening, d5-expc-ldpc, d5-expc-expansion, d5-expc-random, d5-expc-flip, d5-expc-success, d5-expc-mixing, d5-expc-zemor]
+sources: [gallager1962, tanner1981, sipserspielman1996, spielman1996, zemor2001, capalbo2002, lubotzky1988, hoory2006, kudekar2013, barg2005, ren2023]

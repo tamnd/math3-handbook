@@ -1,0 +1,9 @@
+key: plucker1835
+type: book
+authors: [Julius Plücker]
+title: System der analytischen Geometrie, auf neue Betrachtungsweisen gegründet, und insbesondere eine ausführliche Theorie der Curven dritter Ordnung enthaltend
+publisher: Duncker und Humblot
+address: Berlin
+year: 1835
+open: true
+note: In German. Uses triples of linear functions as coordinates of the plane, so that equations of curves become homogeneous, and gives a detailed theory of the plane curves of degree 3.

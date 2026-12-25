@@ -56,7 +56,7 @@ Let $1 \le p < \infty$ and $\operatorname{rank} B \le k$. Prove $\lVert A - B \r
 :::
 
 ::: exercise exr:eym-direction-stability {level=3}
-Prove the second claim of @thm:eym-direction-stability. Use Weyl's theorem @cor:man-weyl to show $\lambda_k(S) \ge \lambda_k(\Sigma) - \lVert S - \Sigma \rVert_2$, and deduce $\delta \ge g / 2$ when $\lVert S - \Sigma \rVert_2 \le g / 2$. Then let $p = 2$ and $\Sigma = \operatorname{diag}(1, 0)$. For each $\varepsilon > 0$, find $S$ with $\lVert S - \Sigma \rVert_2 = \frac12 + \varepsilon$ whose first direction is perpendicular to that of $\Sigma$. So the condition $\lVert S - \Sigma \rVert_2 \le g / 2$ cannot be weakened.
+Prove the second claim of @thm:eym-direction-stability. Use Weyl's theorem (@cor:man-weyl) to show $\lambda_k(S) \ge \lambda_k(\Sigma) - \lVert S - \Sigma \rVert_2$, and deduce $\delta \ge g / 2$ when $\lVert S - \Sigma \rVert_2 \le g / 2$. Then let $p = 2$ and $\Sigma = \operatorname{diag}(1, 0)$. For each $\varepsilon > 0$, find $S$ with $\lVert S - \Sigma \rVert_2 = \frac12 + \varepsilon$ whose first direction is perpendicular to that of $\Sigma$. So the condition $\lVert S - \Sigma \rVert_2 \le g / 2$ cannot be weakened.
 :::
 
 ::: exercise exr:eym-mirsky-gauge {level=4 source=mirsky1960}
@@ -96,6 +96,9 @@ theorem eym_trace_eq_sum_eigenvalues {n : Type*} [Fintype n] [DecidableEq n]
     S.trace = ∑ i, hS.eigenvalues i := by
   sorry
 ```
+:::
+
+::: lean exr:eym-lean-trace
 :::
 
 ## Talk about it

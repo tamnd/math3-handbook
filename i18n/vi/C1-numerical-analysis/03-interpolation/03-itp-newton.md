@@ -1,7 +1,7 @@
 ---
 title: Dạng Newton và tỉ sai phân
 source: content/C1-numerical-analysis/03-interpolation/03-itp-newton.md
-source_hash: "0435a8c7"
+source_hash: "398b77cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ với một số $c$. Dạng Newton xây dựng $p_n$ từ các hiệu chỉnh n
 
 ::: definition def:itp-divided-difference (Tỉ sai phân)
 Cho $x_0, \dots, x_k$ phân biệt và $f$ là một hàm xác định tại các điểm đó. **Tỉ sai phân** $f[x_0, \dots, x_k]$ là hệ số của $x^{k}$ trong đa thức $p \in \mathcal{P}_k$ nội suy $f$ tại $x_0, \dots, x_k$.
+:::
+
+::: lean def:itp-divided-difference
 :::
 
 Vậy $f[x_0] = f(x_0)$, và $f[x_0, x_1] = (f(x_1) - f(x_0))/(x_1 - x_0)$ là hệ số góc của dây cung. Đa thức nội suy không phụ thuộc vào thứ tự của các nút, nên $f[x_0, \dots, x_k]$ cũng vậy.
@@ -29,9 +32,12 @@ $$ q(x) = \frac{(x - x_0) q_1(x) - (x - x_k) q_0(x)}{x_k - x_0} $$
 thuộc $\mathcal{P}_k$. Nó nhận giá trị $f(x_0)$ tại $x_0$ và $f(x_k)$ tại $x_k$, và tại $x_i$ với $0 < i < k$ nó cho $\bigl( (x_i - x_0) - (x_i - x_k) \bigr) f(x_i)/(x_k - x_0) = f(x_i)$. Vậy $q$ là đa thức nội suy tại $x_0, \dots, x_k$, và hệ số của $x^k$ trong nó là vế phải của @eq:itp-divided-rec.
 :::
 
+::: lean prop:itp-divided-symmetric
+:::
+
 ## Dạng Newton
 
-::: proposition prop:itp-newton (Dạng Newton)
+::: proposition prop:itp-newton (Dạng Newton) {lean="none: Mathlib có nội suy Lagrange, nhưng không có tỉ sai phân"}
 Đa thức $p_n \in \mathcal{P}_n$ nội suy $f$ tại các nút phân biệt $x_0, \dots, x_n$ là
 $$ p_n(x) = \sum_{k = 0}^{n} f[x_0, \dots, x_k] \prod_{i = 0}^{k - 1} (x - x_i) . $$ {#eq:itp-newton}
 Biểu thức này là **dạng Newton** của $p_n$.
@@ -79,7 +85,7 @@ Phép kiểm thử của gói kiểm tra rằng giá trị này khớp với cô
 
 ## Tỉ sai phân và đạo hàm
 
-::: theorem thm:itp-divided-mean (Tỉ sai phân và đạo hàm)
+::: theorem thm:itp-divided-mean (Tỉ sai phân và đạo hàm) {lean="none: Mathlib không có tỉ sai phân, và chứng minh cần định lý Rolle n lần"}
 Cho $f \in C^{n}[a, b]$ và cho $x_0, \dots, x_n$ là các điểm phân biệt của $[a, b]$. Khi đó có một $\xi$ nằm giữa nút nhỏ nhất và nút lớn nhất với
 $$ f[x_0, \dots, x_n] = \frac{f^{(n)}(\xi)}{n!} . $$
 :::

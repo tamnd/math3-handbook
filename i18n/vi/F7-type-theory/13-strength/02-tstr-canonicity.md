@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa và tính chính tắc
 source: content/F7-type-theory/13-strength/02-tstr-canonicity.md
-source_hash: "dcb719d6"
+source_hash: "5087dc13"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ Viết $\underline{k}$ cho chữ số $\mathrm{Nat.succ}\,(\cdots(\mathrm{Nat.su
 Một lý thuyết kiểu có **tính chính tắc** cho `Nat` khi mỗi hạng thức đóng $t : \mathrm{Nat}$ bằng một chữ số $\underline{k}$ theo định nghĩa. Tổng quát hơn, nó có tính chính tắc cho một kiểu quy nạp $T$ khi mỗi hạng thức đóng có kiểu $T$ bằng một hàm tạo của $T$ áp dụng vào các đối số theo định nghĩa.
 :::
 
+::: lean def:tstr-canonicity
+:::
+
 Với tính chính tắc, một hàm $f : \mathrm{Nat} \to \mathrm{Nat}$ là một chương trình: phép rút gọn tìm ra chữ số của $f\,\underline{k}$.
 
-::: theorem thm:tstr-canonicity (Tính chính tắc của phép tính của Chương 9)
+::: theorem thm:tstr-canonicity (Tính chính tắc của phép tính của Chương 9) {lean="none: chứng minh cần tính chuẩn hóa mạnh của phép tính, mà Lean chưa có"}
 Trong phép tính của @thm:cic-sn, khi môi trường không có tiên đề nào, mỗi hạng thức đóng $t : \mathrm{Nat}$ bằng đúng một chữ số theo định nghĩa.
 :::
 
@@ -36,7 +39,7 @@ Cùng chứng minh đó cho các tính chất của chứng minh đóng mà Chư
 
 Lean thêm ba tiên đề vào nhân kiểm tra của nó: `propext`, `Quot.sound` và `Classical.choice` (@sec:lkern-axioms). Một tiên đề là một hằng không có quy tắc rút gọn nào. Vậy chứng minh ở trên thất bại ở một bước: đầu $h$ có thể là một tiên đề. Một hạng thức có một tiên đề ở đầu là chuẩn tắc, và bổ đề hình dạng không đúng cho nó.
 
-::: proposition prop:tstr-choice-breaks-canonicity (Các tiên đề của Lean phá vỡ tính chính tắc)
+::: proposition prop:tstr-choice-breaks-canonicity (Các tiên đề của Lean phá vỡ tính chính tắc) {lean="none: phát biểu nói về đẳng thức định nghĩa mà Lean kiểm tra, điều mà một phát biểu trong Lean không diễn đạt được"}
 Trong Lean với các tiên đề của nó, các hạng thức đóng có kiểu `Nat` sau đây không bằng một chữ số nào theo định nghĩa:
 
 1. `Classical.choice ⟨0⟩`, trong đó `⟨0⟩ : Nonempty Nat`;
@@ -67,6 +70,9 @@ Thuật toán tiếp theo đọc ra chữ số của một hạng thức đóng 
 3. Nếu kết quả là $\mathrm{Nat.zero}$, xuất $\underline{k}$.
 4. Nếu kết quả là $\mathrm{Nat.succ}\,a$, đặt $k := k + 1$ và $t := a$, rồi quay lại bước 2.
 5. Ngược lại, xuất $k$ và kết quả. Nếu đầu của kết quả là một hàm đệ quy nguyên thủy, thì hằng chặn nó là đầu của tiền đề chính của nó.
+:::
+
+::: lean alg:tstr-canonical
 :::
 
 ```go file=examples/F7/tstr/canonical.go region=tstr-canonical

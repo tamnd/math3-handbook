@@ -14,6 +14,9 @@ To state it, fix variables $x_1, x_2, \dots$. A word is an expression built from
 Let $\mathcal{C}$ be a monoidal category. For two words $W$ and $W'$ and each choice of objects of $\mathcal{C}$ for the variables, any two formal morphisms from $W$ to $W'$ give the same morphism of $\mathcal{C}$. Moreover, $\mathcal{C}$ is equivalent to a strict monoidal category by a strong monoidal functor (@def:mcc-monoidal-functor).
 :::
 
+::: lean thm:mcc-coherence
+:::
+
 This is the **coherence theorem**. Mac Lane proved it in 1963, together with a version for a symmetry [@maclane1963natural], and Kelly later showed that some of his axioms follow from the others. We give the idea for words without $I$. Call a word right bracketed when it has the form $x_1 \otimes (x_2 \otimes (x_3 \otimes \cdots))$. A step that applies one associator $\alpha$, not its inverse, moves the brackets to the right, and a finite number of such steps takes each word to the right bracketed word. Two different first steps may act on separate parts of the word, and then they commute because $\otimes$ is a functor and $\alpha$ is natural. Otherwise they overlap on four factors, and the pentagon closes the gap. By induction on the length of the longest path, any two paths of such steps from $W$ to the right bracketed word agree. A formal morphism $W \to W'$ then equals the path from $W$ to the right bracketed word followed by the inverse of the path from $W'$. The units need the triangle and two equations that follow from the pentagon and the triangle, $\lambda_{A \otimes B} \circ \alpha_{I, A, B} = \lambda_A \otimes 1_B$ and $\lambda_I = \rho_I$. @exr:mcc-coherence asks for the details of the first part.
 
 The theorem lets us write $A \otimes B \otimes C$ without brackets and $A$ for $I \otimes A$. It speaks only of formal morphisms: when two different words give the same object, a diagram that mixes an associator with an identity need not commute.
@@ -39,6 +42,9 @@ For vector spaces, the package checks the pentagon by matrices.
 4. return whether $P = Q$
 :::
 
+::: lean alg:mcc-pentagon
+:::
+
 For $N$ the product of the four dimensions, the three matrix products cost $O(N^3)$ operations. The answer is "yes" for all dimensions, by @sec:mcc-monoidal, and the function `Pentagon` confirms this for @fig:mcc-pentagon and for the graded spaces of @sec:mcc-braided.
 
 ```go file=examples/F6/monoidal/monoidal.go region=pentagon
@@ -59,6 +65,9 @@ $$ F(\lambda_A) \circ \varphi_{I, A} \circ (\varphi_0 \otimes 1_{F(A)}) = \lambd
 for all objects $A$, $B$ and $C$. It is a **strong monoidal functor** when $\varphi_0$ and each $\varphi_{A, B}$ are isomorphisms, and strict when they are identities. Mathlib and many texts say **monoidal functor** for a strong monoidal functor, and we follow them.
 :::
 
+::: lean def:mcc-monoidal-functor
+:::
+
 Three instances follow.
 
 1. *The forgetful functor.* Let $U \colon \mathsf{Vect}_K \to \mathsf{Set}$ forget the linear structure. With $\varphi(v, w) = v \otimes w$ and $\varphi_0(\ast) = 1$, it is lax monoidal from $(\mathsf{Vect}_K, \otimes, K)$ to $(\mathsf{Set}, \times, 1)$: both sides of the first equation send $((u, v), w)$ to $u \otimes (v \otimes w)$. It is not strong: the tensor $e_1 \otimes e_1 + e_2 \otimes e_2$ of $K^2 \otimes K^2$ is not a pure tensor, so it is not a value of $\varphi$.
@@ -75,6 +84,9 @@ make $X \mapsto K^{(X)}$ a strong monoidal functor from $(\mathsf{Set}, \times, 
 The map $(u, v) \mapsto \sum_{x, y} u_x v_y e_{(x, y)}$ is bilinear, so by @thm:tp-universal it gives a linear $\varphi_{X, Y}$ with $\varphi(e_x \otimes e_y) = e_{(x, y)}$. The linear map $\psi$ with $\psi(e_{(x, y)}) = e_x \otimes e_y$ is defined on a basis. Then $\varphi \psi$ fixes each $e_{(x, y)}$, and $\psi \varphi$ fixes each $e_x \otimes e_y$, and these tensors span $K^{(X)} \otimes K^{(Y)}$, since $u \otimes v = \sum_{x, y} u_x v_y \, e_x \otimes e_y$. So $\varphi$ is an isomorphism, and so is $\varphi_0$.
 
 For maps $f \colon X \to X'$ and $g \colon Y \to Y'$, both $\varphi \circ (K^{(f)} \otimes K^{(g)})$ and $K^{(f \times g)} \circ \varphi$ send $e_x \otimes e_y$ to $e_{(f(x), g(y))}$, so $\varphi$ is natural. In the first equation of @def:mcc-monoidal-functor both sides send $(e_x \otimes e_y) \otimes e_z$ to $e_{(x, (y, z))}$. In the second, both sides send $c \otimes e_x$ to $c e_x$, and the third is the same. These vectors span the sources, so the equations hold.
+:::
+
+::: lean prop:mcc-free-strong
 :::
 
 For finite sets the proposition gives $|X \times Y| = |X| \cdot |Y|$ as an equation of dimensions.

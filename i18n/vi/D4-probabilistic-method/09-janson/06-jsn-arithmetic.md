@@ -1,7 +1,7 @@
 ---
 title: Các tập số nguyên ngẫu nhiên
 source: content/D4-probabilistic-method/09-janson/06-jsn-arithmetic.md
-source_hash: "a67db5c8"
+source_hash: "25a11157"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ và $n^2/8 \le N_3 \le n^2/4$ với $n \ge 4$. Gọi $R$ là tập con ngẫu nh
 Hai cấp số phụ thuộc nhau khi chúng có chung một hoặc hai số, và khi đó hợp của chúng có $5$ hoặc $4$ số. Một số $x$ nằm trong không quá $n - 1$ cấp số: không quá $(n - x)/2$ cấp số bắt đầu tại $x$, không quá $(x - 1)/2$ cấp số kết thúc tại $x$, và không quá $\min(x - 1, n - x)$ cấp số có $x$ ở giữa. Vậy một cấp số $P$ giao với không quá $3(n - 2)$ cấp số khác. Hai số $x < y$ nằm trong không quá ba cấp số, với số thứ ba là $2x - y$, $(x + y)/2$ hoặc $2y - x$. Vậy $P$ có chung hai số với không quá $6$ cấp số khác, và
 $$ \Delta \le N_3 \big( 3(n - 2) p^5 + 6 p^4 \big) = \mu \big( 3(n - 2) p^2 + 6p \big) . $$ {#eq:jsn-ap-delta}
 
-::: proposition prop:jsn-progressions (Không có cấp số cộng trong một tập ngẫu nhiên)
+::: proposition prop:jsn-progressions (Không có cấp số cộng trong một tập ngẫu nhiên) {lean="none: rests on thm:jsn-janson"}
 Gọi $X$ là số cấp số cộng $3$ số hạng trong $R$.
 
 1. Nếu $n \ge 81$ và $0 \le p \le 1/(3 \sqrt{n})$ thì $e^{-p^3 n^2 / 2} \le \mathbb{P}(X = 0) \le e^{-p^3 n^2 / 16}$.

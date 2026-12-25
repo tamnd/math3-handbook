@@ -53,7 +53,7 @@ func (g *Digraph) FloydWarshall() ([][]int, bool) {
 }
 ```
 
-::: theorem thm:gra-floyd-warshall (Floyd-Warshall algorithm is correct)
+::: theorem thm:gra-floyd-warshall (Floyd-Warshall algorithm is correct) {lean="none: this library has not stated the Floyd-Warshall algorithm yet"}
 @alg:gra-floyd-warshall takes $O(n^3)$ steps. If the graph has no negative cycle, it returns $D(i, j) = \delta(i, j)$ for all pairs. If the graph has a negative cycle, then some $D(i, i) < 0$ at the end, and the algorithm reports it.
 :::
 
@@ -83,6 +83,9 @@ Let $h$ be any function from the vertices to the real numbers, and put $w_h(u, v
 
 ::: proof
 In the sum of $w_h$ along $p = (u = v_0, \dots, v_k = v)$, each inner $h(v_i)$ appears once with $+$ and once with $-$. Only $h(v_0) - h(v_k)$ is left. All walks from $u$ to $v$ change by the same amount, so their order by weight does not change, and a closed walk keeps its weight. The new vertex has no arcs into it, so it lies on no cycle, and $h(v)$ is finite: $q$ reaches every vertex. A shortest walk to $u$ followed by the arc $(u, v)$ is a walk to $v$, so $\delta(q, v) \le \delta(q, u) + w(u, v)$. This is $w_h(u, v) \ge 0$.
+:::
+
+::: lean prop:gra-johnson
 :::
 
 ::: algorithm alg:gra-johnson (Johnson's algorithm)

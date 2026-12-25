@@ -1,0 +1,5 @@
+title: The h-cobordism theorem
+budget: 47
+concepts: [h-cobordism, h-cobordism-theorem, cancellation-of-handles, whitney-disc, whitney-trick, homotopy-sphere, generalized-poincare-conjecture]
+figures: [g9-hcob-opening, g9-hcob-plan, g9-hcob-birth, g9-hcob-field, g9-hcob-normal-form, g9-hcob-disc, g9-hcob-model, g9-hcob-trade, g9-hcob-basis, g9-hcob-two-discs]
+sources: [milnor1965b, kosinski1993, smale1961, smale1962, whitney1944, poincare1904, stallings1960, zeeman1961, freedman1982, donaldson1987, perelman2002, mazur1961, laudenbach1979, milnor1961b, milnor1966, kervaire1965, kervairemilnor1963, whitehead1949, hatcher2002, openai2026k, mathlib2026]

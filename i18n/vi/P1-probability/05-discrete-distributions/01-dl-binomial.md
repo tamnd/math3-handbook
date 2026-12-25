@@ -1,7 +1,7 @@
 ---
 title: Phân phối Bernoulli và phân phối nhị thức
 source: content/P1-probability/05-discrete-distributions/01-dl-binomial.md
-source_hash: "968fce9e"
+source_hash: "75fdca01"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Biến ngẫu nhiên đơn giản nhất nhận hai giá trị. Ta gọi giá tr
 Cho $0 \le p \le 1$. Một biến ngẫu nhiên $X$ có **phân phối Bernoulli** với tham số $p$ nếu $\mathbb{P}(X = 1) = p$ và $\mathbb{P}(X = 0) = 1 - p$. Ta viết $X \sim \operatorname{Ber}(p)$.
 :::
 
+::: lean def:bernoulli
+:::
+
 Hàm chỉ thị $\mathbf{1}_A$ của một biến cố $A$ với $\mathbb{P}(A) = p$ có phân phối $\operatorname{Ber}(p)$, và mỗi biến Bernoulli là hàm chỉ thị của biến cố $\{X = 1\}$. Chương 4 đã tính $\mathbb{E}[\mathbf{1}_A] = p$ và $\operatorname{Var}(\mathbf{1}_A) = p(1 - p)$ (@ex:exp-variance-examples). Các ví dụ là một lần tung đồng xu có xác suất ra mặt ngửa là $p$, một trẻ sơ sinh là bé gái, và một bóng đèn hỏng trong năm đầu tiên. Mỗi ví dụ là một phép thử Bernoulli một khi ta nói rõ kết quả nào là thành công.
 
 ## Nhiều phép thử
@@ -26,6 +29,9 @@ Bây giờ lặp lại phép thử $n$ lần, một cách độc lập. Chương
 Cho $n \ge 1$ là một số nguyên và $0 \le p \le 1$. Một biến ngẫu nhiên $X$ có **phân phối nhị thức** với các tham số $n$ và $p$ nếu
 $$ \mathbb{P}(X = k) = \binom{n}{k} p^k (1 - p)^{n - k}, \qquad k = 0, 1, \ldots, n . $$
 Ta viết $X \sim \operatorname{Bin}(n, p)$.
+:::
+
+::: lean def:binomial
 :::
 
 Số lần thành công trong $n$ phép thử độc lập, mỗi phép thử có xác suất thành công $p$, có phân phối này. Một chuỗi phép thử có đúng $k$ lần thành công là một từ gồm $n$ chữ cái với $k$ chữ số một. Mỗi từ như vậy có xác suất $p^k (1 - p)^{n-k}$, do tính độc lập, và có $\binom{n}{k}$ từ như vậy, mỗi từ ứng với một cách chọn vị trí của các lần thành công. Định lý nhị thức cho thấy tổng các xác suất bằng $(p + 1 - p)^n = 1$, nên định nghĩa cho một hàm khối xác suất. Phân phối $\operatorname{Bin}(1, p)$ chính là $\operatorname{Ber}(p)$.
@@ -74,6 +80,9 @@ Cho $X \sim \operatorname{Bin}(n, p)$ với $0 < p < 1$, và đặt $b(k) = \mat
 Với $0 \le k < n$,
 $$ \frac{b(k + 1)}{b(k)} = \frac{\binom{n}{k+1}}{\binom{n}{k}} \cdot \frac{p}{1 - p} = \frac{(n - k) \, p}{(k + 1)(1 - p)} . $$
 Tỉ số này lớn hơn 1 khi và chỉ khi $(n - k) p > (k + 1)(1 - p)$, tức là khi $k < (n+1)p - 1$. Vậy các giá trị tăng khi $k < (n+1)p - 1$ và giảm sau đó. Giá trị lớn nhất đạt tại $k$ đầu tiên thỏa $k \ge (n+1)p - 1$, tức là $\lceil (n+1)p - 1 \rceil$. Số này bằng $\lfloor (n+1)p \rfloor$ khi $(n+1)p$ không là số nguyên. Khi nó là số nguyên, tỉ số tại $k = (n+1)p - 1$ bằng 1, và cả $k$ lẫn $k + 1$ đều cho giá trị lớn nhất.
+:::
+
+::: lean prop:dl-binomial-mode
 :::
 
 Với bài kiểm tra, $(n + 1)p = \frac{11}{4}$, nên mốt là 2, như @ex:dl-quiz đã tìm ra.

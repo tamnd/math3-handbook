@@ -53,7 +53,7 @@ The line graph has $m$ vertices and up to $\sum_v \binom{d(v)}{2}$ edges. So for
 
 Chapter 1 proved Menger's theorem for edges (@thm:kcon-menger-edge), and @exr:kcon-line-graph asked for a second proof from the form for vertices. Here is that proof.
 
-::: proposition prop:ecol-menger-edge (Menger for edges from Menger for vertices)
+::: proposition prop:ecol-menger-edge (Menger for edges from Menger for vertices) {lean="none: needs the line graph and Menger's theorem, and Menger's theorem is not in Mathlib"}
 Let $x$ and $y$ be two different vertices of $G$. Let $G'$ be $G$ with two new vertices $x'$ and $y'$ and two new edges $a = x'x$ and $b = yy'$. Then:
 
 1. a set $F$ of edges of $G$ meets every path from $x$ to $y$ in $G$ if and only if $F$ separates $a$ from $b$ in $L(G')$;

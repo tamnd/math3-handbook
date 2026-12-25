@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/G4-manifolds/99-back/04-g4-where-next.md
-source_hash: "e053a2e1"
+source_hash: "8a780e8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,11 @@ Giờ bạn làm việc được trên một đa tạp chỉ được cho bởi 
 
 ## G8 Hình học Riemann
 
-Các mêtric của Mục 7.3 là điểm xuất phát của G8. G8 thêm liên thông Levi-Civita, tensor độ cong, các đường trắc địa và ánh xạ mũ của một mêtric. Với một mêtric bất biến trên một nhóm Lie compact, ánh xạ mũ này trùng với ánh xạ mũ của Chương 12. Dạng thể tích Riemann của Mục 9.7 và các trường Killing của Mục 7.7 trở lại, các trường Killing xuất hiện trong phương pháp Bochner dưới các chặn về độ cong. G8 cần G3 và G4.
+Các mêtric của Mục 7.3 là điểm xuất phát của G8. G8 thêm liên thông Levi-Civita, tensor độ cong, các đường trắc địa và ánh xạ mũ của một mêtric. Với một mêtric bất biến trên một nhóm Lie compact, ánh xạ mũ này trùng với ánh xạ mũ của Chương 12. Dạng thể tích Riemann của Mục 9.7 và các trường Killing của Mục 7.7 trở lại, các trường Killing xuất hiện trong phương pháp Bochner dưới các cận về độ cong. G8 cần G3, G4 và G5.
 
 ## G9 Tôpô vi phân
 
-Chương 4 đã chứng minh định lý Sard và định lý nhúng Whitney cho các đa tạp compact, và dùng các giá trị chính quy để định nghĩa bậc modulo $2$. G9 xây dựng tiếp trên các công cụ này và trên tính hoành của Mục 4.6. Một hàm Morse dựng một đa tạp từ các quai, mỗi quai ứng với một điểm tới hạn. Lý thuyết đối bờ phân loại các đa tạp theo các đa tạp mà chúng làm biên, và cột mốc của G9 là định lý h-đối bờ của Smale. G9 cần G4 và G5.
+Chương 4 đã chứng minh định lý Sard và định lý nhúng Whitney cho các đa tạp compact, và dùng các giá trị chính quy để định nghĩa bậc modulo $2$. G9 xây dựng tiếp trên các công cụ này và trên tính hoành của Mục 4.6. Một hàm Morse dựng một đa tạp từ các quai, mỗi quai ứng với một điểm tới hạn. Lý thuyết cobordism phân loại các đa tạp theo các đa tạp mà chúng làm biên, và cột mốc của G9 là định lý h-cobordism của Smale. G9 cần G4 và G5.
 
 ## G11 Các lớp đặc trưng
 
@@ -26,7 +26,7 @@ Hàm dán của $TS^2$ trong Mục 6.7 quay hai vòng, và $\chi(S^2) = 2$. G11 
 
 ## G12 Nhóm Lie
 
-Chương 12 đã tìm đại số Lie của một nhóm Lie, ánh xạ mũ, các nhóm con đóng và phủ kép $SU(2) \to SO(3)$. G12 nghiên cứu các nhóm Lie compact, các xuyến cực đại và các nghiệm của chúng, và các biểu diễn của chúng. G12 cần G4 và A9 Đại số Lie.
+Chương 12 đã tìm đại số Lie của một nhóm Lie, ánh xạ mũ, các nhóm con đóng và phủ kép $SU(2) \to SO(3)$. G12 nghiên cứu các nhóm Lie compact, các xuyến tối đại và các nghiệm của chúng, và các biểu diễn của chúng. G12 cần G4, G5, A9 Đại số Lie và N7 Giải tích hàm.
 
 ## G16 Hình học symplectic
 
@@ -46,4 +46,4 @@ G6 Mặt Riemann nghiên cứu các mặt có một cấu trúc phức. N27 Hệ
 
 ## Bắt đầu từ đâu
 
-Nếu bạn thích các nhóm de Rham, hãy đọc G5, rồi G9 hoặc G11. Nếu bạn muốn tìm hiểu độ cong, hãy đọc G8 rồi G11. Nếu bạn thích Chương 12, hãy đọc A9 rồi G12. Nếu bạn thích các dòng và các dạng chính tắc, hãy đọc C8 rồi G16.
+Nếu bạn thích các nhóm de Rham, hãy đọc G5, rồi G9 hoặc G11. Nếu bạn muốn tìm hiểu độ cong, hãy đọc G8 rồi G11. Nếu bạn thích Chương 12, hãy đọc G5, A9 và N7, rồi đến G12. Nếu bạn thích các dòng và các dạng chính tắc, hãy đọc C8 rồi G16.

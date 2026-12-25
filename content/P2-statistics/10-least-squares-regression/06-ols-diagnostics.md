@@ -22,7 +22,9 @@ The fitted value $\hat Y_i = \sum_j h_{ij}Y_j$ is a weighted sum of the response
 The **hat value** of observation $i$ is the diagonal entry $h_{ii}$ of the hat matrix $H$.
 :::
 
-<!-- mhb:allow W002 the standard name of h_ii in regression -->
+::: lean def:ols-hat-value
+:::
+
 Many books and programs call $h_{ii}$ the leverage of the point. Since $h_{ii} = \frac{\partial \hat Y_i}{\partial Y_i}$, a change of 1 in $Y_i$ moves the fitted value by $h_{ii}$. The hat value depends only on $X$, not on the responses.
 
 ::: proposition prop:ols-hat-value-bounds (Bounds for the hat values)
@@ -32,6 +34,9 @@ $$ \frac1n \le h_{ii} \le 1 \quad \text{for each } i , \qquad \sum_{i=1}^n h_{ii
 
 ::: proof
 The sum is $\operatorname{tr} H = p$, by @prop:ols-hat-properties. Since $H$ is symmetric and idempotent, $h_{ii} = (H^2)_{ii} = \sum_j h_{ij}^2 \ge h_{ii}^2$, so $0 \le h_{ii} \le 1$. The same argument applied to the symmetric idempotent matrix $H - \frac1n\mathbf{1}\mathbf{1}^{\mathsf T}$ gives $h_{ii} \ge \frac1n$ (@exr:ols-line-hat-values).
+:::
+
+::: lean prop:ols-hat-value-bounds
 :::
 
 The mean of the hat values is $\frac pn$. A common rule of thumb flags a point with $h_{ii} > \frac{2p}{n}$. For a line, $h_{ii} = \frac1n + \frac{(x_i - \bar x)^2}{S_{xx}}$ by @prop:ols-simple-formulas, so a large hat value means an $x_i$ far from the others. In Anscombe's set 4, ten hat values are $0.1$ and the point at $x = 19$ has $h_{ii} = 1$: the line passes through it, whatever its $y$ value.
@@ -57,6 +62,9 @@ The **Cook's distance** of observation $i$ is
 $$ D_i = \frac{\lVert X\hat{\boldsymbol{\beta}} - X\hat{\boldsymbol{\beta}}_{(i)} \rVert^2}{p s^2} . $$
 :::
 
+::: lean def:ols-cooks-distance
+:::
+
 It measures how far all the fitted values move when the point is deleted, in units of $s^2$. R. Dennis Cook proposed it in 1977 as a measure of the contribution of each point to the estimate [@cook1977]. The definition needs $n$ fits. The next lemma reduces them to one.
 
 ::: lemma lem:ols-delete-one (Deleting one observation)
@@ -68,6 +76,9 @@ $$ \hat{\boldsymbol{\beta}} - \hat{\boldsymbol{\beta}}_{(i)} = \frac{(X^{\mathsf
 Let $\hat y_{(i)} = \mathbf{x}_i^{\mathsf T}\hat{\boldsymbol{\beta}}_{(i)}$, and let $\mathbf{y}^*$ be the data vector with $Y_i$ replaced by $\hat y_{(i)}$. The sum of squares of $\mathbf{y}^*$ is $\sum_{j \ne i}(Y_j - \mathbf{x}_j^{\mathsf T}\mathbf{b})^2 + (\hat y_{(i)} - \mathbf{x}_i^{\mathsf T}\mathbf{b})^2$. At $\mathbf{b} = \hat{\boldsymbol{\beta}}_{(i)}$ the first sum is at its minimum and the last term is 0. So $\hat{\boldsymbol{\beta}}_{(i)}$ is the least squares estimate for $\mathbf{y}^*$, and
 $$ \hat{\boldsymbol{\beta}} - \hat{\boldsymbol{\beta}}_{(i)} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}(\mathbf{Y} - \mathbf{y}^*) = (X^{\mathsf T}X)^{-1}\mathbf{x}_i(Y_i - \hat y_{(i)}) . $$
 Multiply by $\mathbf{x}_i^{\mathsf T}$ to get $\hat Y_i - \hat y_{(i)} = h_{ii}(Y_i - \hat y_{(i)})$. Then $Y_i - \hat y_{(i)} = e_i + (\hat Y_i - \hat y_{(i)}) = e_i + h_{ii}(Y_i - \hat y_{(i)})$, so $(1 - h_{ii})(Y_i - \hat y_{(i)}) = e_i$. If $h_{ii} = 1$, then $h_{ij} = 0$ for $j \ne i$ by the proof of @prop:ols-hat-value-bounds, and $H\mathbf{u} = \mathbf{u}$ for the unit vector $\mathbf{u}$ of row $i$. So $\mathbf{u} \in C(X)$, and the columns of $X$ without row $i$ are dependent, against the assumption. Hence $h_{ii} < 1$, and we can divide.
+:::
+
+::: lean lem:ols-delete-one
 :::
 
 Put the first formula into the definition. Since $\mathbf{x}_i^{\mathsf T}(X^{\mathsf T}X)^{-1}X^{\mathsf T}X(X^{\mathsf T}X)^{-1}\mathbf{x}_i = h_{ii}$,
@@ -96,6 +107,9 @@ lies in $[0, 1]$. For a line, $R^2 = r^2$, the square of the correlation of $x$ 
 
 ::: proof
 Write $\mathbf{Y} - \bar Y\mathbf{1} = (\hat{\mathbf{Y}} - \bar Y\mathbf{1}) + \mathbf{e}$. The first vector lies in $C(X)$, since $\mathbf{1}$ does, and $\mathbf{e}$ is orthogonal to $C(X)$ by @prop:ols-hat-properties. Pythagoras gives the identity. For a line, $\hat Y_i - \bar Y = \hat\beta_1(x_i - \bar x)$, so $\operatorname{ESS} = \hat\beta_1^2 S_{xx} = \frac{S_{xy}^2}{S_{xx}}$, and $\frac{\operatorname{ESS}}{\operatorname{TSS}} = \frac{S_{xy}^2}{S_{xx}S_{yy}} = r^2$.
+:::
+
+::: lean prop:ols-r2-decomposition
 :::
 
 For the spring, $\operatorname{TSS} = 10$ and $\operatorname{RSS} = 1.9$, so $R^2 = 0.81 = 0.9^2$: the fit explains 81% of the variation of the stretches.

@@ -10,7 +10,7 @@ Hamming worked at Bell Telephone Laboratories. The relay computers built there c
 
 M. J. E. Golay published a note of one page in 1949 [@golay1949]. It gives the binary code of length 23 with $2^{12}$ codewords that corrects three errors and the ternary code of length 11 with $3^6$ codewords that corrects two. Both meet the count of disjoint balls with equality, as $2^{12} \cdot V_2(23, 3) = 2^{23}$ shows. Chapter 3 builds them.
 
-The form of the proof in @sec:chan-shannon follows the one in the book of van Lint [@vanlint1999], which also bounds the number of errors by Chebyshev's inequality.
+Van Lint also proves Shannon's theorem for the binary symmetric channel [@vanlint1999, Chapter 2].
 
 ## Where it goes
 

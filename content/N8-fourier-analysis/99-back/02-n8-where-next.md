@@ -26,7 +26,7 @@ Chapter 12 solved an equation of convolution type on the whole line by dividing 
 
 ## C6 Signal Processing
 
-Section 7.6 proved the sampling theorem, Chapter 9 built the fast Fourier transform, and Section 11.7 measured a signal in time and in frequency at once. C6 uses these tools on sound and images. It designs filters, studies the discrete transform in practice, and goes on to wavelets and compressed sensing. It needs C3 Numerical Linear Algebra as well.
+Section 7.6 proved the sampling theorem, Chapter 9 built the fast Fourier transform, and Section 11.7 measured a signal in time and in frequency at once. C6 uses these tools on sound and images. It designs filters, studies the discrete transform in practice, and goes on to wavelets and compressed sensing. It needs C3 Numerical Linear Algebra, P1 Probability and C4 Optimization as well.
 
 ## D8 Additive Combinatorics
 

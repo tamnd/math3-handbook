@@ -1,0 +1,12 @@
+key: heisenberg1927
+type: article
+authors: [Werner Heisenberg]
+title: Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik
+journal: Zeitschrift für Physik
+volume: 43
+number: 3-4
+year: 1927
+pages: 172-198
+doi: 10.1007/BF01397280
+open: false
+note: In German. Introduces the uncertainty relation for position and momentum, with thought experiments and a computation for Gaussian wave packets.

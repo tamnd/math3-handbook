@@ -8,13 +8,13 @@ A rank test keeps its level for every continuous law. What does it lose in power
 
 Take a one-sample problem with the density $f(x - \theta)$, where $f$ is symmetric about 0 with variance $\sigma^2$, and test $H_0 : \theta = 0$ against $\theta > 0$. Two tests of the level $\alpha$ can be compared by the sample sizes they need for the same [[power-function|power]] at the same alternative. For a fixed alternative both powers tend to 1, so the comparison uses alternatives that approach $H_0$ as $n$ grows.
 
-::: definition def:perm-are (Asymptotic relative efficiency)
+::: definition def:perm-are (Asymptotic relative efficiency) {lean="none: a limit of the least sample sizes over all levels, powers and sequences of alternatives; the module has no families of tests with their power functions"}
 Fix $\alpha$ and a power $\beta \in (\alpha, 1)$. For alternatives $\theta_\nu \to 0$, let $n_1(\nu)$ and $n_2(\nu)$ be the smallest sample sizes for which tests 1 and 2 of the level $\alpha$ reach the power $\beta$ at $\theta_\nu$. The **asymptotic relative efficiency** of test 2 with respect to test 1 is the limit of $\frac{n_1(\nu)}{n_2(\nu)}$, when it exists and does not depend on $\alpha$, $\beta$ and the sequence $\theta_\nu$.
 :::
 
 An efficiency of 0.9 means that test 2 needs about $\frac{1}{0.9} = 1.11$ times as many observations as test 1. Pitman's method computes it from the means and the variances of the statistics [@vandervaart1998, Chapter 14]. Suppose a test rejects for large $T_n$, and near $\theta = 0$, $\sqrt n \, (T_n - \mu(\theta))/\tau(\theta)$ tends to the standard normal law, uniformly enough in $\theta$, with $\mu$ differentiable and $\tau$ continuous. The efficacy of the test is $e = \frac{\mu'(0)^2}{\tau(0)^2}$, and the efficiency of test 2 with respect to test 1 is $\frac{e_2}{e_1}$. We use this result without proof.
 
-::: proposition prop:perm-are-sign (The efficiency of the sign test)
+::: proposition prop:perm-are-sign (The efficiency of the sign test) {lean="none: rests on def:perm-are"}
 Let $f$ be continuous at 0 with $f(0) > 0$. The efficiency of the sign test with respect to the [[t-test]] (@prop:hyt-t-test) is $4 \sigma^2 f(0)^2$. For the normal law it is $\frac{2}{\pi} = 0.637$.
 :::
 
@@ -42,6 +42,9 @@ Moving $f$ does not change $\int f^2$ or $\sigma^2$, and $f_c(x) = \frac1c f(\fr
 Let $a = \frac{3}{20\sqrt5}$, $g(x) = a(5 - x^2)$ for all $x$, and $h = \max(g, 0)$, the density of the statement. For every $x$, $(f - h)^2 \ge 0$ gives $f^2 \ge 2fh - h^2$, and $f \ge 0$ with $h \ge g$ gives $fh \ge fg$. Hence
 $$ \int f^2 \ge 2 \int f g - \int h^2 = 2a(5 - 1) - \int h^2 = \frac{6}{5\sqrt5} - \int h^2 . $$
 A direct integration gives $\int h^2 = a^2 \int_{-\sqrt5}^{\sqrt5} (5 - x^2)^2 \, dx = a^2 \cdot \frac{80\sqrt5}{3} = \frac{3}{5\sqrt5}$. So $\int f^2 \ge \frac{3}{5\sqrt5}$, and $12 (\int f^2)^2 \ge 12 \cdot \frac{9}{125} = \frac{108}{125}$. For $f = h$ every step is an equality, and $h$ has the variance 1.
+:::
+
+::: lean thm:perm-hodges-lehmann-bound
 :::
 
 Hodges and Lehmann proved this bound in 1956 [@hodges1956]. In the worst case the Wilcoxon test needs $\frac{125}{108} = 1.16$ times as many observations as the $t$ test, and for heavy tails it can need far fewer. The sign test has no such floor: for the uniform law, $4 \sigma^2 f(0)^2 = \frac13$.

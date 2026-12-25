@@ -33,7 +33,7 @@ A connected graph with an even number of vertices satisfies the condition for $S
 
 The graph of @fig:tutte-odd has bridges. Petersen proved in 1891 that without bridges this cannot happen [@petersen1891].
 
-::: theorem thm:match-petersen (Petersen's theorem)
+::: theorem thm:match-petersen (Petersen's theorem) {lean="none: Mathlib has Tutte's theorem, but the parity count of the edges from each odd component is a proof of about 200 lines"}
 Every graph in which each vertex has degree 3 and no edge is a bridge has a perfect matching.
 :::
 

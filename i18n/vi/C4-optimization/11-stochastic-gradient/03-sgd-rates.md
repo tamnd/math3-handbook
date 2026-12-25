@@ -1,7 +1,7 @@
 ---
 title: "Tốc độ hội tụ"
 source: content/C4-optimization/11-stochastic-gradient/03-sgd-rates.md
-source_hash: "57419c39"
+source_hash: "eed792fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Ta giả sử một cận cho trung bình bình phương của các gradient ng�
 $$ \mathbb{E} \lVert \nabla f_{i_k}(x_k) \rVert^2 \le G^2 \quad \text{for all } k . $$ {#eq:sgd-bounded}
 Theo @eq:sgd-variance-shortcut, vế trái là $\mathbb{E} \lVert \nabla f(x_k) \rVert^2 + \mathbb{E}\, \sigma^2(x_k)$: cận này bao gồm cả gradient lẫn nhiễu. Một hàm $f$ lồi mạnh có $\lVert \nabla f(x) \rVert \ge \mu \lVert x - x^* \rVert$, nên @eq:sgd-bounded không thể đúng với mọi điểm của $\mathbb{R}^d$. Nó đúng khi các điểm lặp nằm trong một tập bị chặn, chẳng hạn khi mỗi điểm lặp được chiếu lên một quả cầu chứa $x^*$. Phép chiếu không làm tăng khoảng cách tới $x^*$ (@prop:cvxs-nonexpansive), nên các chứng minh dưới đây vẫn đúng khi có nó.
 
-::: proposition prop:sgd-one-step (Một bước của SGD)
+::: proposition prop:sgd-one-step (Một bước của SGD) {lean="none: khẳng định nói về các kỳ vọng trên các dãy chỉ số ngẫu nhiên, điều cần xác suất dài để thiết lập trong Lean"}
 Cho $f$ là một tổng hữu hạn @eq:sgd-finite-sum với một điểm cực tiểu $x^*$, và chạy SGD @eq:sgd-step. Khi đó
 $$ \mathbb{E} \lVert x_{k+1} - x^* \rVert^2 = \mathbb{E} \lVert x_k - x^* \rVert^2 - 2 \alpha_k \mathbb{E} \langle \nabla f(x_k), x_k - x^* \rangle + \alpha_k^2 \mathbb{E} \lVert \nabla f_{i_k}(x_k) \rVert^2 . $$ {#eq:sgd-one-step-identity}
 Nếu $f$ lồi và @eq:sgd-bounded đúng, thì
@@ -33,7 +33,7 @@ Bất đẳng thức @eq:sgd-one-step là @eq:prox-subgradient-one-step của ph
 
 ## Hàm lồi
 
-::: theorem thm:sgd-convex-rate (Tốc độ của SGD cho hàm lồi)
+::: theorem thm:sgd-convex-rate (Tốc độ của SGD cho hàm lồi) {lean="none: Mathlib không có tốc độ hội tụ cho hạ gradient ngẫu nhiên"}
 Cho $f$ là một tổng hữu hạn lồi với một điểm cực tiểu $x^*$, cho $\lVert x_0 - x^* \rVert \le R$, và cho @eq:sgd-bounded đúng. Cố định một số bước $K$, chạy SGD với bước hằng $\alpha = R/(G \sqrt{K})$, và đặt $\bar x_K = \frac1K (x_0 + \dots + x_{K-1})$. Khi đó
 $$ \mathbb{E} f(\bar x_K) - f^* \le \frac{RG}{\sqrt{K}} . $$ {#eq:sgd-convex-rate}
 :::
@@ -51,7 +51,7 @@ Khác biệt so với Chương 10 nằm ở chi phí. Để đạt khoảng các
 
 Với một hàm $f$ lồi mạnh, các bước có thể giảm như $1/k$, như trong ví dụ trung bình.
 
-::: theorem thm:sgd-strong-rate (Tốc độ của SGD cho hàm lồi mạnh)
+::: theorem thm:sgd-strong-rate (Tốc độ của SGD cho hàm lồi mạnh) {lean="none: Mathlib không có tốc độ hội tụ cho hạ gradient ngẫu nhiên"}
 Cho $f$ là một tổng hữu hạn lồi mạnh với môđun $\mu$, với điểm cực tiểu $x^*$, và cho @eq:sgd-bounded đúng. Chạy SGD với các bước $\alpha_k = 1/\big(\mu (k + k_0)\big)$ với một số $k_0 \ge 1$. Khi đó với mỗi $k \ge 1$
 $$ \mathbb{E} \lVert x_k - x^* \rVert^2 \le \frac{C}{k + k_0 - 1} , \qquad C = \max\Big( (k_0 - 1) \lVert x_0 - x^* \rVert^2 , \frac{G^2}{\mu^2} \Big) . $$ {#eq:sgd-strong-rate}
 Với $k_0 = 1$, cận này là $G^2/(\mu^2 k)$. Nếu $f$ còn L-trơn, thì $\mathbb{E} f(x_k) - f^* \le \frac{L}{2} \mathbb{E} \lVert x_k - x^* \rVert^2$.
@@ -68,7 +68,7 @@ Tốc độ $1/k$ tốt hơn tốc độ $1/\sqrt{k}$ của trường hợp lồ
 
 Một bước hằng không hội tụ, nhưng nó là lựa chọn thông dụng trong thực hành.
 
-::: theorem thm:sgd-constant-step (SGD với bước hằng)
+::: theorem thm:sgd-constant-step (SGD với bước hằng) {lean="none: Mathlib không có tốc độ hội tụ cho hạ gradient ngẫu nhiên"}
 Cho $f$ là một tổng hữu hạn lồi mạnh với môđun $\mu$, với điểm cực tiểu $x^*$, và cho @eq:sgd-bounded đúng. Chạy SGD với một bước hằng $0 < \alpha \le 1/(2\mu)$. Khi đó với mỗi $k \ge 0$
 $$ \mathbb{E} \lVert x_k - x^* \rVert^2 \le (1 - 2 \alpha \mu)^k \lVert x_0 - x^* \rVert^2 + \frac{\alpha G^2}{2 \mu} . $$ {#eq:sgd-constant-step}
 :::
@@ -81,10 +81,10 @@ Kế hoạch chứng minh (chi tiết trong @exr:sgd-constant-step-proof):
 Đây là bức tranh của ví dụ trung bình: một giai đoạn tuyến tính, rồi một mức nền tỉ lệ với $\alpha$. @fig:sgd-rates cho thấy điều này trên bài toán bình phương tối thiểu của @fig:sgd-opening. Bước hằng nhỏ hơn đạt tới mức nền của nó muộn hơn khoảng mười lần, và các bước $1/\big(\mu (k + 480)\big)$, bắt đầu từ $0.1$, đi theo tốc độ $1/k$ của @thm:sgd-strong-rate.
 
 ::: figure fig:sgd-rates {fig=c4-sgd-rates width=1}
-Khoảng cách giá trị trung bình $\mathbb{E} f(x_k) - f^*$ trên $100$ lần chạy SGD trên bài toán bình phương tối thiểu của @fig:sgd-opening, theo $k$ trên thang logarit. Bước hằng $0.1$ dừng gần $2.0 \cdot 10^{-3}$ và bước $0.01$ dừng gần $2.0 \cdot 10^{-4}$. Các bước $\alpha_k = 1/\big(\mu (k + 480)\big)$ cho các khoảng cách giá trị $3.8 \cdot 10^{-3}$, $1.34 \cdot 10^{-4}$ và $1.19 \cdot 10^{-5}$ tại $k = 10^3$, $10^4$ và $10^5$. Đường nét đứt có độ dốc $-1$ của tốc độ $1/k$.
+Khoảng cách giá trị trung bình $\mathbb{E} f(x_k) - f^*$ trên $100$ lần chạy SGD trên bài toán bình phương tối thiểu của @fig:sgd-opening, theo $k$ trên thang lôgarit. Bước hằng $0.1$ dừng gần $2.0 \cdot 10^{-3}$ và bước $0.01$ dừng gần $2.0 \cdot 10^{-4}$. Các bước $\alpha_k = 1/\big(\mu (k + 480)\big)$ cho các khoảng cách giá trị $3.8 \cdot 10^{-3}$, $1.34 \cdot 10^{-4}$ và $1.19 \cdot 10^{-5}$ tại $k = 10^3$, $10^4$ và $10^5$. Đường nét đứt có độ dốc $-1$ của tốc độ $1/k$.
 :::
 
-Để đạt $\mathbb{E} \lVert x_k - x^* \rVert^2 \le \varepsilon$ với một bước hằng, chọn $\alpha = \varepsilon \mu/G^2$, để mức nền là $\varepsilon/2$. Việc này mất khoảng $\frac{G^2}{2\mu^2 \varepsilon} \log \frac{2 \lVert x_0 - x^* \rVert^2}{\varepsilon}$ bước. Phương pháp hạ gradient cần khoảng $\frac{L}{\mu} \log \frac{1}{\varepsilon}$ bước, mỗi bước tốn $n$ gradient (@thm:gdes-strong-rate). Với $\varepsilon$ nhỏ, logarit của nó thắng thừa số $1/\varepsilon$ của SGD, như trong @fig:sgd-opening.
+Để đạt $\mathbb{E} \lVert x_k - x^* \rVert^2 \le \varepsilon$ với một bước hằng, chọn $\alpha = \varepsilon \mu/G^2$, để mức nền là $\varepsilon/2$. Việc này mất khoảng $\frac{G^2}{2\mu^2 \varepsilon} \log \frac{2 \lVert x_0 - x^* \rVert^2}{\varepsilon}$ bước. Phương pháp hạ gradient cần khoảng $\frac{L}{\mu} \log \frac{1}{\varepsilon}$ bước, mỗi bước tốn $n$ gradient (@thm:gdes-strong-rate). Với $\varepsilon$ nhỏ, lôgarit của nó thắng thừa số $1/\varepsilon$ của SGD, như trong @fig:sgd-opening.
 
 ::: check chk:sgd-rates
 Trong @thm:sgd-convex-rate, cho $R = 1$ và $G = 10$. Bao nhiêu bước cho cận $0.01$, và bước là bao nhiêu? Trong @thm:sgd-strong-rate với $k_0 = 1$, cho $\mu = 0.1$ và $G = 1$. Sau bao nhiêu bước thì $\mathbb{E} \lVert x_k - x^* \rVert^2 \le 0.01$? @thm:sgd-constant-step cho gì với bước $\alpha = 1/(2\mu)$?

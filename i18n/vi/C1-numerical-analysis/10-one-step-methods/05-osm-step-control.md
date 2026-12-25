@@ -1,7 +1,7 @@
 ---
 title: Ước lượng sai số và điều khiển cỡ bước
 source: content/C1-numerical-analysis/10-one-step-methods/05-osm-step-control.md
-source_hash: "3e19a932"
+source_hash: "235d20b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ y_{n + 1} - \hat y_{n + 1} = \hat\tau_{n + 1} + O(h^{p + 1}) . $$
 
 ::: proof
 Hiệu bằng $(y(t_{n + 1}) - \hat y_{n + 1}) - (y(t_{n + 1}) - y_{n + 1}) = \hat\tau_{n + 1} - \tau_{n + 1}$, và $\tau_{n + 1} = O(h^{p + 1})$ theo bậc của phương pháp thứ nhất.
+:::
+
+::: lean thm:osm-embedded-estimate
 :::
 
 Vậy hiệu này ước lượng sai số của kết quả bậc thấp hơn, vốn có cỡ $h^{q + 1}$. Dù vậy, các chương trình tiếp tục với kết quả bậc cao hơn $y_{n + 1}$, có sai số còn nhỏ hơn nữa. Cách làm này được gọi là [ngoại suy địa phương]{.idx}. Khi đó ước lượng là bi quan với $h$ nhỏ, tức là nghiêng về phía an toàn.

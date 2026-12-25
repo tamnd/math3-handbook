@@ -1,0 +1,19 @@
+# The labels of figs/D7/d7-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'1 Stability': '1 Tính ổn định'
+'2 Erdős-Stone': '2 Erdős-Stone'
+'3 Bipartite Turán': '3 Turán hai phía'
+'4 Regularity lemma': '4 Bổ đề chính quy'
+'5 Removal lemmas': '5 Bổ đề xóa bỏ'
+'6 Set systems': '6 Hệ tập'
+'7 Sunflowers': '7 Hoa hướng dương'
+'8 Linear algebra': '8 Đại số tuyến tính'
+'9 Polynomials': '9 Đa thức'
+'10 Flag algebras': '10 Đại số cờ'
+'11 Graph limits': '11 Giới hạn đồ thị'
+'12 Containers': '12 Container'
+alt:
+  d7-front-chapter-graph: "Mười hai hộp nhỏ, mỗi hộp là một chương của cuốn sách với số và tên ngắn của chương, trong bốn khung có nhãn cho bốn phần. Hộp của Chương 12, chương chứa cột mốc, được tô nền. Phần I là hàng trên cùng, có 1, 2 và 3 từ trái sang phải. Phần II ở dưới nó, bên trái, có 4 và 5. Phần IV là hàng thứ ba, bên phải, có 11, 12 và 10 từ trái sang phải. Phần III là hàng dưới cùng, có 8, 6, 7 và 9 từ trái sang phải. Ba mũi tên đi tới 5: từ 4 ở bên trái nó, từ 2 ở trên nó, và từ 1, mũi tên này chạy sang phải rồi đi xuống. Hai mũi tên rời 5: một đi xuống 11, một chạy sang phải rồi đi xuống 12. Các mũi tên đi từ 6 sang trái tới 8 và sang phải tới 7. Hai mũi tên đi tới 10: một rời 2 ở phía trên, đi qua phía trên 3 rồi đi xuống, và một rời 6 ở phía trên, chạy sang phải rồi đi lên. Hộp 3 và hộp 9 không có mũi tên."

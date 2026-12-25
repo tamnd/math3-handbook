@@ -2,8 +2,6 @@
 title: Perfect secrecy
 ---
 
-## Perfect secrecy {#sec:secd-perfect}
-
 Encipher one of the words NO, OK and MM by a substitution cipher with a uniform key. A ciphertext with two equal letters shows that the message was MM. A ciphertext with two different letters excludes MM. The adversary has learned something, with no key and with no computing at all. What would it mean that a ciphertext teaches nothing?
 
 ::: definition def:secd-perfect-secrecy (Perfect secrecy)
@@ -13,7 +11,7 @@ $$ \Pr[M = m, C = c] = \Pr[M = m] \Pr[C = c] \quad \text{for all } m \in \mathca
 
 The adversary of this definition knows the cipher and the law of $M$, sees one ciphertext $C$, and has no limit on its computing power. It wins when $C$ changes the probability of some message. The words NO, OK and MM show that the substitution cipher on two letters is not perfectly secret.
 
-::: proposition prop:secd-perfect-forms (Two equivalent forms)
+::: proposition prop:secd-perfect-forms (Equivalent forms)
 For a cipher the following are equivalent.
 
 1. The cipher is perfectly secret.

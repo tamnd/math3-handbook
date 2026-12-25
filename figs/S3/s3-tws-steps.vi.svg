@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.93pt" height="159.82pt" viewBox="0 0 298.93 159.82">
 <!-- figure s3-tws-steps from figs/S3/s3-tws-steps.py, function steps; fig:tws-steps -->
-<metadata id="m3-figure">{"name": "s3-tws-steps", "source": "figs/S3/s3-tws-steps.py", "function": "steps", "labels": ["fig:tws-steps"], "sha256": "eac1ab997a111b82bbde6d19118614d11b4a13c4c52147f650ce589621514212"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tws-steps", "source": "figs/S3/s3-tws-steps.py", "function": "steps", "labels": ["fig:tws-steps"], "sha256": "12f7fbb78fd22d4ad41db4e4f4cf39f136b3e822186879a5593f39d3ee676ea4", "alt": "Hai đoạn dài bằng nhau, đoạn này ở trên đoạn kia. Bước 1: 3 phần bằng nhau, mỗi phần 6, trên cả đoạn có dấu ngoặc và dấu chấm hỏi. Bước 2: trên cả đoạn ghi 18; đoạn được chia thành một phần 7, dưới ghi đã dùng, và một phần dài hơn có dấu chấm hỏi, dưới ghi còn lại."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

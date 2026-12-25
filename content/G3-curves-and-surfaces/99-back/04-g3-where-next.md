@@ -6,7 +6,7 @@ You can now compute the curvature and the torsion of a space curve and the curva
 
 ## G8 Riemannian Geometry
 
-G8 drops the space $\mathbb{R}^3$ around the surface and keeps only the metric, as Chapter 7 suggests. A Riemannian metric on a manifold of any dimension takes the place of the first fundamental form, and the covariant derivative of Chapter 8 becomes the Levi-Civita connection. The Gauss curvature becomes the curvature tensor and the sectional curvature. Geodesics, the exponential map and the theorem of Hopf and Rinow from Chapter 12 come back in each dimension. @sec:geo-polar-curvature measured $K$ by the circumference of a small geodesic circle, and in G8 the volume of a small ball measures the scalar curvature in the same way. The comparison theorems of Bonnet and Myers and of Cartan and Hadamard extend the results of Chapter 12 on surfaces of constant curvature. G8 needs G3 and G4.
+G8 drops the space $\mathbb{R}^3$ around the surface and keeps only the metric, as Chapter 7 suggests. A Riemannian metric on a manifold of any dimension takes the place of the first fundamental form, and the covariant derivative of Chapter 8 becomes the Levi-Civita connection. The Gauss curvature becomes the curvature tensor and the sectional curvature. Geodesics, the exponential map and the theorem of Hopf and Rinow from Chapter 12 come back in each dimension. @sec:geo-polar-curvature measured $K$ by the circumference of a small geodesic circle, and in G8 the volume of a small ball measures the scalar curvature in the same way. The comparison theorems of Bonnet and Myers and of Cartan and Hadamard extend the results of Chapter 12 on surfaces of constant curvature. G8 needs G3, G4 and G5.
 
 ## G4 Manifolds
 

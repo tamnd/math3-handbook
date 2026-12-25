@@ -1,0 +1,6 @@
+# The labels of figs/C6/c6-fltr-types.py in Vietnamese.
+# Alt: Hai hàng, mỗi hàng bốn đồ thị. Hàng trên có các hệ số của các loại từ I đến IV: ba hệ số đối xứng, bốn hệ số đối xứng, ba hệ số phản đối xứng với hệ số giữa bằng 0, và bốn hệ số phản đối xứng. Hàng dưới có các biên độ từ 0 đến pi. Loại I giảm từ 1 đến một phần ba. Loại II giảm về 0 tại pi. Loại III bằng 0 ở cả hai đầu. Loại IV bắt đầu từ 0.
+'(a)~type I': '(a)~loại I'
+'(b)~type II': '(b)~loại II'
+'(c)~type III': '(c)~loại III'
+'(d)~type IV': '(d)~loại IV'

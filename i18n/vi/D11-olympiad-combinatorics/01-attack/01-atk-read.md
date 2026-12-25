@@ -1,7 +1,7 @@
 ---
 title: "Đọc bài toán"
 source: content/D11-olympiad-combinatorics/01-attack/01-atk-read.md
-source_hash: "f166777f"
+source_hash: "e850f3a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Người $P$ đã bắt tay mọi người trừ $P$ và người bạn đời c
 Cho $P$ và $Q$ về nhà và nhìn vào $2n$ người ở lại. Mỗi người trong số họ đã bắt tay $P$, vì chỉ $Q$ là không, và không ai trong số họ đã bắt tay $Q$. Vậy mỗi số đếm giảm đúng 1. $2n - 1$ người ở lại, khác ông Smith, trước đó đã nói $1, 2, \dots, 2n - 1$, nên bây giờ họ nói $0, 1, \dots, 2n - 2$, là các số khác nhau. Bữa tiệc nhỏ hơn có $n - 1$ cặp được mời và thỏa mãn các điều kiện, nên theo giả thiết quy nạp bà Smith đã bắt tay $n - 1$ người trong đó. Trong bữa tiệc đầy đủ, bà bắt tay thêm một người, là $P$. Vậy bà đã bắt tay $n$ người.
 :::
 
-Với bữa tiệc của câu đố, $n = 4$, và bà Smith đã bắt tay 4 người. Dự đoán là đúng, nhưng chỉ có chứng minh cho ta biết vì sao, và chứng minh còn cho biết nhiều hơn: phép quy nạp cho về nhà các cặp $8$ và $0$, rồi $7$ và $1$, rồi $6$ và $2$, rồi $5$ và $3$. Nó cũng xác định ai đã bắt tay ai, như @fig:atk-handshake cho thấy.
+Với bữa tiệc của câu đố, $n = 4$, và bà Smith đã bắt tay 4 người. Dự đoán là đúng, nhưng chỉ có chứng minh cho ta biết vì sao. Chứng minh còn cho biết nhiều hơn: phép quy nạp cho về nhà các cặp $8$ và $0$, rồi $7$ và $1$, rồi $6$ và $2$, rồi $5$ và $3$. Nó cũng xác định ai đã bắt tay ai, như @fig:atk-handshake cho thấy.
 
 ::: figure fig:atk-handshake {fig=d11-atk-handshake}
 Bữa tiệc duy nhất phù hợp với câu đố. Mỗi người được đánh dấu bằng số người mà người đó đã bắt tay, và ông Smith được đánh dấu bằng S. Các cặp vợ chồng ngồi cạnh nhau, nối bằng một đường nét đứt. Các cặp là $8$ và $0$, $7$ và $1$, $6$ và $2$, $5$ và $3$, và bà Smith, đánh dấu 4, với ông Smith. Hai người đã bắt tay nhau khi và chỉ khi họ không phải vợ chồng và tổng các số của họ ít nhất là 9, với S được tính là 4.

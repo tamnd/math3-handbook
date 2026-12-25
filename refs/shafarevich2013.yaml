@@ -1,0 +1,11 @@
+key: shafarevich2013
+type: book
+authors: [Igor R. Shafarevich]
+title: "Basic Algebraic Geometry 1: Varieties in Projective Space"
+publisher: Springer
+year: 2013
+edition: 3
+doi: 10.1007/978-3-642-37956-7
+isbn: '9783642379550'
+open: false
+note: Chapter I treats closed sets in affine space, their coordinate rings and polynomial maps, then projective varieties and dimension.

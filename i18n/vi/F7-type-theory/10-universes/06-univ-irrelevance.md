@@ -1,7 +1,7 @@
 ---
 title: "Tính không phân biệt chứng minh và phép khử đơn tử"
 source: content/F7-type-theory/10-universes/06-univ-irrelevance.md
-source_hash: "0ef2353e"
+source_hash: "dff75969"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Phép kiểm tra chuyển đổi của Lean có một quy tắc nhìn vào các 
 Với phần 1, `rfl : h₁ = h₁`, và kiểu `h₁ = h₁` bằng `h₁ = h₂` theo định nghĩa nhờ quy tắc trên, nên quy tắc chuyển đổi cho `rfl : h₁ = h₂`. Với phần 2, lớp `Subsingleton α` chứa một trường, là một chứng minh rằng hai hạng thức bất kỳ của `α` bằng nhau, và `Subsingleton.elim` trả về trường đó. Với một mệnh đề `p`, phần 1 cho trường này.
 :::
 
+::: lean prop:univ-irrelevance
+:::
+
 Với `Eq`, quy tắc này làm cho mỗi chứng minh của `a = a` bằng `rfl`, và phép vận chuyển dọc theo nó không làm gì cả (@exr:univ-subsingleton-proof). Chương 11 quay lại quy tắc này, mà lý thuyết kiểu gọi là K.
 
 ## Những mệnh đề nào khử vào Type
@@ -29,13 +32,16 @@ Với `Eq`, quy tắc này làm cho mỗi chứng minh của `a = a` bằng `rfl
 Một khai báo quy nạp trong `Prop` (@def:indt-declaration), không thuộc một khối tương hỗ, cho phép **phép khử đơn tử** nếu nó không có hàm tạo nào, hoặc nếu nó có một hàm tạo mà mọi đối số của hàm tạo đó đều là chứng minh hoặc chỉ số. Ở đây một chứng minh là một đối số có kiểu là một mệnh đề, và một chỉ số là một trong các chỉ số của kiểu kết quả của hàm tạo. Lean cho một mệnh đề như vậy một hàm đệ quy nguyên thủy với động cơ vào `Sort u` cho mỗi cấp `u`. Mọi mệnh đề quy nạp khác nhận một hàm đệ quy nguyên thủy với động cơ chỉ vào `Prop`.
 :::
 
+::: lean def:univ-subsingleton-elim
+:::
+
 Vậy `False` (không có hàm tạo), `True`, `And` (hai chứng minh), `Eq` (không có đối số) và `Acc` cho phép phép khử lớn. Với `Acc.intro (x : α) (h : ∀ y, r y x → Acc r y) : Acc r x`, đối số `x` là chỉ số của kết quả và `h` là một chứng minh. Đây là phép khử lớn mà @prop:indt-acc đã dùng để định nghĩa các hàm bằng đệ quy có cơ sở. `Or` có hai hàm tạo. Trong `Exists.intro (w : α) (h : p w)`, nhân chứng `w` là dữ liệu, và nó không phải là chỉ số, vì `Exists p` không có chỉ số. @fig:univ-elimination cho bảng tổng hợp.
 
 ::: figure fig:univ-elimination {fig=f7-univ-elimination width=1.0}
 Những mệnh đề quy nạp nào khử vào `Type`. Mỗi hàng cho một mệnh đề, số hàm tạo của nó, các đối số của hàm tạo là dữ liệu chứ không phải chỉ số, và kết luận. Năm hàng đầu, màu xanh lam, khử vào mọi loại. Bốn hàng cuối, màu cam, chỉ khử vào `Prop`.
 :::
 
-::: theorem thm:univ-subsingleton (Phép khử đơn tử là an toàn)
+::: theorem thm:univ-subsingleton (Phép khử đơn tử là an toàn) {lean="none: các hạng thức và đẳng thức định nghĩa của các mệnh đề quy nạp không được định nghĩa trong Lean"}
 Cho một mệnh đề quy nạp $T$ cho phép phép khử đơn tử, với một hàm tạo $c$. Nếu $c\,\vec{a}$ và $c\,\vec{b}$ có cùng kiểu $T\,\vec{p}\,\vec{\imath}$ thì $a_k \equiv b_k$ với mỗi $k$. Vậy các kết quả rút gọn ι của $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{a})$ và của $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{b})$ bằng nhau theo định nghĩa.
 :::
 
@@ -54,6 +60,9 @@ Phép kiểm tra là `LargeElim` trong `examples/F7/univ`, chạy trên các kha
 2. Nếu nó không có hàm tạo nào, trả lời có. Nếu nó có từ hai hàm tạo trở lên, trả lời không.
 3. Với mỗi đối số của hàm tạo duy nhất: nếu kiểu của nó là một mệnh đề, đi tiếp; nếu nó là một trong các chỉ số của kết quả, đi tiếp; nếu không, trả lời không, và nêu tên đối số đó.
 4. Trả lời có.
+:::
+
+::: lean alg:univ-subsingleton
 :::
 
 Bước 3 là vòng lặp của `LargeElim`. Một đối số được tính là một chứng minh khi đầu của kiểu của nó nằm trong `props`: một tham số có kiểu kết thúc bằng `Prop`, chính kiểu đang được khai báo, `True`, `False` hoặc `Eq`.
@@ -96,6 +105,9 @@ Cho `α : Sort u`, `p : α → Prop` và `β : Sort v`. Mọi `f : (∃ x, p x) 
 
 ::: proof
 Kiểu `∃ x, p x` là một mệnh đề, nên `h₁ ≡ h₂` nhờ tính không phân biệt, và `f h₁ ≡ f h₂` nhờ tính tương đẳng. Nếu `w` tồn tại thì `a = w ⟨a, h_a⟩`, `w ⟨a, h_a⟩ ≡ w ⟨b, h_b⟩` và `w ⟨b, h_b⟩ = b`, nên `a = b`.
+:::
+
+::: lean prop:univ-exists-truncated
 :::
 
 Vậy `∃ x, p x` ghi lại rằng có một nhân chứng tồn tại, và không hạng thức nào của Lean đọc ngược lại được nhân chứng đó. Nó là phép cắt cụt (truncation) của kiểu con `{x // p x}` thành một mệnh đề, và `Nonempty α` là phép cắt cụt của `α`. Tiên đề `Classical.choice : Nonempty α → α` của Chương 12 là con đường duy nhất để quay ngược lại.

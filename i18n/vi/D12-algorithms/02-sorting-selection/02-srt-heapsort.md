@@ -1,12 +1,12 @@
 ---
 title: "Đống và sắp xếp vun đống"
 source: content/D12-algorithms/02-sorting-selection/02-srt-heapsort.md
-source_hash: "32d5fe43"
+source_hash: "c894e800"
 translator: agent
 reviewed_by: ""
 ---
 
-Sắp xếp chọn tìm khóa lớn nhất, đặt nó ở cuối, và lặp lại trên phần còn lại. Mỗi lần tìm khóa lớn nhất tốn $n - 1$ phép so sánh, nên phương pháp này thực hiện $\Theta(n^2)$ phép so sánh. Sắp xếp vun đống lặp lại cùng các bước đó, nhưng nó giữ các khóa trong một cây có khóa lớn nhất nằm ở gốc. Khi đó mỗi bước chỉ tốn $O(\log n)$ phép so sánh. Cây không cần con trỏ: nó được lưu ngay trong mảng.
+Sắp xếp chọn tìm khóa lớn nhất, đặt nó ở cuối, và lặp lại trên phần còn lại. Mỗi lần tìm khóa lớn nhất tốn nhiều nhất $n - 1$ phép so sánh, nên phương pháp này thực hiện $\Theta(n^2)$ phép so sánh. Sắp xếp vun đống lặp lại cùng các bước đó, nhưng nó giữ các khóa trong một cây có khóa lớn nhất nằm ở gốc. Khi đó mỗi bước chỉ tốn $O(\log n)$ phép so sánh. Cây không cần con trỏ: nó được lưu ngay trong mảng.
 
 ## Đống
 
@@ -18,6 +18,9 @@ $$
 a_{\lfloor (i-1)/2 \rfloor} \ge a_i \quad \text{với } 1 \le i < n .
 $$
 [Chiều cao của một nút]{.idx} là số cạnh trên đường đi dài nhất từ nút đó xuống một lá, và chiều cao của đống là chiều cao của gốc.
+:::
+
+::: lean def:srt-heap
 :::
 
 Đây là một đống max. Một đống min có thứ tự ngược lại, và mọi điều dưới đây đúng với nó khi đảo ngược thứ tự. @fig:srt-heap cho thấy một đống gồm mười khóa dưới dạng một cây và dưới dạng một mảng. Dọc theo mỗi đường đi từ gốc xuống, các khóa giảm hoặc giữ nguyên, nên gốc $a_0$ giữ khóa lớn nhất. Ngoài điều này, thứ tự khá lỏng: 90 ở vị trí 2 và 85 ở vị trí 6, trong khi 80 ở vị trí 1.
@@ -78,7 +81,7 @@ func SiftDown(a []int, i, n int) int {
 
 Một lá tự nó là một đống, và các vị trí $\lfloor n/2 \rfloor, \dots, n - 1$ là các lá, vì ở đó $2i + 1 \ge n$. Phép sàng xuống tại các vị trí $\lfloor n/2 \rfloor - 1, \dots, 1, 0$, theo thứ tự này, biến một mảng bất kỳ thành một đống. Trước lời gọi tại $i$, các cây con của mọi vị trí lớn hơn $i$ đều là các đống, và trong số đó có các con của $i$. Sau lời gọi tại 0, cả mảng là một đống. Phương pháp từ dưới lên này là của Floyd [@floyd1964], và nó nhanh hơn $n$ phép chèn vào một đống đang lớn lên.
 
-::: proposition prop:srt-build-heap (Dựng một đống trong thời gian tuyến tính)
+::: proposition prop:srt-build-heap (Dựng một đống trong thời gian tuyến tính) {lean="none: thư viện này có đống như một tính chất của mảng, nhưng không có chương trình dựng một đống cùng với số phép so sánh của nó"}
 Cách dựng từ dưới lên biến một mảng $n$ khóa thành một đống nhị phân với nhiều nhất $2(n - 1)$ phép so sánh.
 :::
 
@@ -128,7 +131,7 @@ func Heapsort(a []int) int {
 }
 ```
 
-::: theorem thm:srt-heapsort (Sắp xếp vun đống)
+::: theorem thm:srt-heapsort (Sắp xếp vun đống) {lean="none: thư viện này chưa phát biểu sắp xếp vun đống như một chương trình có đếm số phép so sánh"}
 Sắp xếp vun đống sắp xếp $n$ khóa tại chỗ với nhiều nhất $2(n - 1)(\lfloor \log_2 n \rfloor + 1)$ phép so sánh. Vậy nó chạy trong $O(n \log n)$ bước trong trường hợp xấu nhất.
 :::
 

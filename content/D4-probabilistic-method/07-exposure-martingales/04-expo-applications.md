@@ -12,7 +12,7 @@ Throw $m$ balls into $n$ bins, each ball uniform and independent of the others, 
 
 The independence number $\alpha(G)$ is the largest size of an independent set of $G$ (D1, @def:col-clique-independent).
 
-::: proposition prop:expo-independence (The independence number is close to its mean)
+::: proposition prop:expo-independence (The independence number is close to its mean) {lean="none: rests on cor:expo-graph-lipschitz"}
 Let $G = G(n, p)$ with $n \ge 2$ and $0 \le p \le 1$. For each $\lambda > 0$,
 $$ \mathbb{P}\big( |\alpha(G) - \mathbb{E}\alpha(G)| \ge \lambda \sqrt{n - 1} \big) \le 2 e^{-2\lambda^2} . $$
 :::
@@ -31,7 +31,7 @@ The law of the independence number $\alpha$ of $G(100, 1/2)$ from 400 samples (s
 
 The method applies to any finite product of probability spaces. Let $\Omega = \Omega_1 \times \cdots \times \Omega_N$ with finite sets $\Omega_k$, and let $\xi = (\xi_1, \dots, \xi_N)$ have independent coordinates. Its law is the [[product-measure|product measure]] of the laws of the $\xi_k$ (N6, @def:fub-product-measure). The Hamming distance $d_H(x, y)$ is the number of coordinates in which $x$ and $y$ differ (N3, @def:ms-hamming-distance). For a nonempty set $A \subseteq \Omega$ let $d_H(x, A) = \min_{y \in A} d_H(x, y)$.
 
-::: theorem thm:expo-cube (Most points are near a large set)
+::: theorem thm:expo-cube (Most points are near a large set) {lean="none: rests on thm:expo-bounded-differences"}
 Let $\Omega$ and $\xi$ be as above, let $0 < \varepsilon < 1$, and let $A \subseteq \Omega$ with $\mathbb{P}(\xi \in A) \ge \varepsilon$. Then
 $$ \mathbb{P}\Big( d_H(\xi, A) \ge \sqrt{2 N \ln(1/\varepsilon)} \Big) \le \varepsilon . $$
 In particular, if $A \subseteq \{0, 1\}^n$ has at least $\varepsilon 2^n$ points, then at least $(1 - \varepsilon) 2^n$ points $x$ of the cube satisfy $d_H(x, A) < \sqrt{2 n \ln(1/\varepsilon)}$.

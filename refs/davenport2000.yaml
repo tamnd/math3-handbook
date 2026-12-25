@@ -1,0 +1,11 @@
+key: davenport2000
+type: book
+authors: [Harold Davenport]
+title: Multiplicative Number Theory
+edition: 3
+publisher: Springer
+address: New York
+series: Graduate Texts in Mathematics 74
+year: 2000
+open: false
+note: Revised and with a preface by Hugh L. Montgomery. Short chapters on the distribution of the primes, Dirichlet's L-functions, the large sieve and sums over primes.

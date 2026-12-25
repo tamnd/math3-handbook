@@ -8,6 +8,9 @@ Every connected graph has a tree inside it that reaches all its vertices. This s
 A **spanning tree** of a graph $G$ is a subgraph of $G$ that is a tree and contains all vertices of $G$.
 :::
 
+::: lean def:spanning-tree
+:::
+
 ::: theorem thm:spanning-tree-exists (Spanning trees exist)
 A graph has a spanning tree if and only if it is connected.
 :::
@@ -39,6 +42,9 @@ Let $T$ be a spanning tree of $G$, and let $e = uv$ be an edge of $G$ that is no
 
 ::: proof
 A cycle of $T + e$ must use $e$, since $T$ has none. The rest of the cycle is a path from $v$ to $u$ in $T$, and by @thm:tree-characterizations there is only one. Let $f$ be an edge of this cycle. Then $f$ is not a bridge of $T + e$ (@prop:conn-bridge-cycle), so $T + e - f$ is connected. It has $n$ vertices and $n - 1$ edges, so it is a tree.
+:::
+
+::: lean prop:tree-exchange
 :::
 
 ## How many?

@@ -40,6 +40,9 @@ $$\mathbb{P}(A) = \sum_{i} \mathbb{P}(A \mid B_i) \, \mathbb{P}(B_i).$$
 The sets $A \cap B_i$ are pairwise disjoint, because the $B_i$ are. Their union is $A \cap \bigcup_i B_i = A \cap \Omega = A$. Countable additivity (or finite additivity, for a finite partition) gives $\mathbb{P}(A) = \sum_i \mathbb{P}(A \cap B_i)$, and $\mathbb{P}(A \cap B_i) = \mathbb{P}(A \mid B_i) \, \mathbb{P}(B_i)$ by the multiplication rule.
 :::
 
+::: lean thm:total-probability
+:::
+
 The series in the theorem has nonnegative terms, so its sum does not depend on the order of the terms (N1, Chapter 4). A partition may also contain events of probability $0$; we leave them out of the sum, because $\mathbb{P}(A \cap B_i) \le \mathbb{P}(B_i) = 0$ for them.
 
 ::: example ex:cp-random-number-of-rolls (A random number of rolls)
@@ -61,6 +64,9 @@ $$\mathbb{P}(B_j \mid A) = \frac{\mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j)}{\sum
 
 ::: proof
 By the definition and the multiplication rule, $\mathbb{P}(B_j \mid A) = \mathbb{P}(A \cap B_j)/\mathbb{P}(A) = \mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j)/\mathbb{P}(A)$. The law of total probability writes the denominator $\mathbb{P}(A)$ as the sum.
+:::
+
+::: lean thm:bayes
 :::
 
 With two cases, $B$ and $B^c$, the rule reads

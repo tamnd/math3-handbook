@@ -1,0 +1,12 @@
+key: boardman1999
+type: incollection
+authors: [J. Michael Boardman]
+title: Conditionally convergent spectral sequences
+booktitle: Homotopy Invariant Algebraic Structures
+publisher: American Mathematical Society
+series: Contemporary Mathematics 239
+year: 1999
+pages: 49-84
+doi: 10.1090/conm/239/03597
+open: false
+note: Defines conditional convergence for spectral sequences with infinitely many layers, and says when it implies strong convergence. A preprint existed from 1981.

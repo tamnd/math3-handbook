@@ -8,10 +8,16 @@ Two kinds of multiplicative sets come up again and again: the powers of one elem
 Let $f \in A$ and $S = \{1, f, f^2, \dots\}$. The ring $A_f = S^{-1}A$ is the localization of $A$ at the element $f$. Its elements are the fractions $a/f^n$.
 :::
 
+::: lean def:lclz-away
+:::
+
 If $f$ is nilpotent, with $f^n = 0$, then $0 \in S$ and $A_f = 0$. @exr:lclz-nilpotent proves the converse. The ring $A_f$ also has a presentation by one more variable.
 
 ::: proposition prop:lclz-away-quotient (Inverting one element)
 For $f \in A$ there is an isomorphism $A[x]/(fx - 1) \to A_f$ that is the canonical map on $A$ and sends $x$ to $1/f$.
+:::
+
+::: lean prop:lclz-away-quotient
 :::
 
 The proof is @exr:lclz-away-quotient. In $B = A[x]/(fx - 1)$ the class of $f$ is a unit with inverse $x$, so @thm:lclz-universal gives a map back. So $k[x]_x \cong k[x, y]/(xy - 1)$, the ring of the hyperbola, and $k[x, y]_x \cong k[x, y, z]/(xz - 1)$, a surface in space. The spectrum of $k[x, y]_x$ is $D(x)$, the plane without a line (@fig:lclz-away), as @sec:lclz-ideals proves.
@@ -24,6 +30,9 @@ For a prime $\mathfrak{p}$ the set $A \setminus \mathfrak{p}$ is multiplicative.
 
 ::: definition def:lclz-at-prime (Localization at a prime ideal)
 Let $\mathfrak{p}$ be a prime of $A$ and $S = A \setminus \mathfrak{p}$. The ring $A_{\mathfrak{p}} = S^{-1}A$ is the localization of $A$ at the prime $\mathfrak{p}$. Its elements are the fractions $a/s$ with $s \notin \mathfrak{p}$.
+:::
+
+::: lean def:lclz-at-prime
 :::
 
 The elements outside $\mathfrak{p}$ are the functions that do not vanish at the point $\mathfrak{p}$. So $A_{\mathfrak{p}}$ admits as denominators all functions that are nonzero at $\mathfrak{p}$. For $A = \mathbb{Z}$ and $\mathfrak{p} = (p)$ this gives $\mathbb{Z}_{(p)}$, the fractions $a/b$ with $p \nmid b$ of A4 (@prop:idom-local). For a domain and $\mathfrak{p} = (0)$ it gives the field of fractions. In $k[x, y]_{(x, y)}$ the denominators are the polynomials $h$ with $h(0, 0) \neq 0$. Its elements are the rational functions that are defined at the origin. @sec:lclz-ideals finds the primes of $A_{\mathfrak{p}}$: they are the primes inside $\mathfrak{p}$. For $\mathbb{Z}_{(5)}$ these are $(0)$ and $(5)$ (@fig:lclz-z-p).
@@ -46,6 +55,9 @@ $(\mathbb{Z}/12)_{(2)} \cong \mathbb{Z}/4$ and $(\mathbb{Z}/12)_{(3)} \cong \mat
 
 ::: proof
 At $(2)$ the set $S$ is the odd classes. The map $\mathbb{Z}/12 \to \mathbb{Z}/4$ sends odd classes to units, so @thm:lclz-universal gives $\psi(a/s) = as^{-1}$, which is onto. If $as^{-1} = 0$ in $\mathbb{Z}/4$, then $4 \mid a$, so $3a = 0$ in $\mathbb{Z}/12$. Since $3 \in S$, $a/s = 0$, and $\psi$ is injective. At $(3)$, the same argument works with $\mathbb{Z}/3$, using that $4 \notin (3)$ kills every multiple of $3$.
+:::
+
+::: lean prop:lclz-z12
 :::
 
 The kernel of $\mathbb{Z}/12 \to (\mathbb{Z}/12)_{(2)}$ is $(4)$: the factor $3$ of $12$ becomes a unit, and only the factor $4$ is left. In the same way $(\mathbb{Z}/n)_{(p)} \cong \mathbb{Z}/p^e$, where $p^e$ is the largest power of $p$ that divides $n$ (@exr:lclz-z12).

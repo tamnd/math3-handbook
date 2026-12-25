@@ -116,7 +116,7 @@ Let $X$ be a compact Riemann surface.
 ::: exercise exr:rsurf-rado {level=4 source=rado1925}
 This exercise outlines Radó's theorem: each Riemann surface $X$ has a countable base.
 
-1. Let $Y$ be a connected Hausdorff space that is locally homeomorphic to $\mathbb{R}^2$, and $f \colon Y \to \mathbb{C}$ a continuous map whose fibres are discrete. Show that $Y$ has a countable base. Take the countable family of the relatively compact components of preimages of rational discs.
+1. Let $Y$ be a connected Hausdorff space that is locally homeomorphic to $\mathbb{R}^2$, and $f \colon Y \to \mathbb{C}$ a continuous map whose fibres are discrete. Show that $Y$ has a countable base. Take the family of those components of preimages of rational discs that have a countable base, and show that it is countable.
 2. Let $D \subset X$ be a closed coordinate disc. Grant a harmonic function $u$ on $X \setminus D$ that is not constant, from Perron's method of Chapter 9.
 3. The form $\partial u$ is a holomorphic differential. Integrate it on the universal cover of $X \setminus D$ to get a holomorphic function, and apply part 1. Deduce that $X$ has a countable base.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Các nhóm ma trận
 source: content/G4-manifolds/12-lie-groups/02-lgp-matrix-groups.md
-source_hash: "e1011f26"
+source_hash: "569b13cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,11 +16,14 @@ Cho $H$ là một nhóm con của một nhóm Lie $G$ đồng thời là một �
 Một **nhóm Lie ma trận** là một nhóm con của $\mathrm{GL}_n(\mathbb{R})$ vừa là một tập con đóng vừa là một đa tạp con nhúng của $\mathrm{GL}_n(\mathbb{R})$.
 :::
 
+::: lean def:lgp-matrix-lie-group
+:::
+
 Theo @sec:lgp-closed-subgroups, điều kiện thứ hai suy ra từ điều kiện thứ nhất: mỗi nhóm con đóng của $\mathrm{GL}_n(\mathbb{R})$ là một đa tạp con. Một ma trận phức $A + iB$ tác động trên $\mathbb{C}^n = \mathbb{R}^{2n}$ như ma trận thực $\begin{pmatrix} A & -B \\ B & A \end{pmatrix}$. Điều này đặt $\mathrm{GL}_n(\mathbb{C})$ vào trong $\mathrm{GL}_{2n}(\mathbb{R})$ như một nhóm con đóng, nên các nhóm ma trận phức cũng được tính là nhóm Lie ma trận.
 
 Ta viết $A^* = \bar{A}^{\mathsf{T}}$ cho ma trận chuyển vị liên hợp và $J = \operatorname{diag}(1, 1, -1)$. Các nhóm trong mệnh đề sau là nhóm trực giao $O(n)$, nhóm trực giao đặc biệt $SO(n)$ và nhóm tuyến tính đặc biệt $SL(n, \mathbb{R})$. Chúng cũng gồm nhóm unita $U(n) = \{ A \in \mathrm{GL}_n(\mathbb{C}) : A^* A = I \}$, nhóm unita đặc biệt $SU(n) = \{ A \in U(n) : \det A = 1 \}$ và nhóm $O(2, 1)$ của @prop:sie-lorentz.
 
-::: proposition prop:lgp-dimensions (Các nhóm cổ điển)
+::: proposition prop:lgp-dimensions (Các nhóm cổ điển) {lean="none: Mathlib có các nhóm ma trận cổ điển, nhưng không có cấu trúc nhóm Lie của chúng"}
 Mỗi nhóm trong bảng là một nhóm Lie ma trận, với số chiều và không gian tiếp xúc tại $I$ như được ghi.
 
 | nhóm | số chiều | không gian tiếp xúc tại $I$ |
@@ -68,6 +71,9 @@ Cho $G$ là một nhóm Lie liên thông, và cho $U$ là một tập mở chứ
 
 ::: proof
 Gọi $H$ là tập các tích như vậy, một nhóm con của $G$. Với $h \in H$, tập mở $hU$ nằm trong $H$, nên $H$ mở. Mỗi lớp kề $gH$ cũng mở, vì là ảnh của $H$ qua vi phôi $L_g$. Phần bù của $H$ là một hợp các lớp kề, nên nó mở, và $H$ đóng. Vì $G$ liên thông và $H \ne \emptyset$, ta có $H = G$.
+:::
+
+::: lean lem:lgp-generated
 :::
 
 ## Nhóm Lorentz và hyperboloid

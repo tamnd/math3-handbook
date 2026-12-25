@@ -1,7 +1,7 @@
 ---
 title: Hàm hữu tỉ và hàm phân hình
 source: content/D2-combinatorics/11-coefficient-asymptotics/03-acf-poles.md
-source_hash: "8766ae3d"
+source_hash: "f0fd0b5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Với một hàm hữu tỉ $P/Q$ ở dạng tối giản, các điểm kỳ d�
 
 ## Hàm hữu tỉ
 
-::: theorem thm:acf-rational-asymptotics (Hàm hữu tỉ)
+::: theorem thm:acf-rational-asymptotics (Hàm hữu tỉ) {lean="none: needs partial fractions over `ℂ`"}
 Cho $A(x) = P(x)/Q(x)$ với $P$ và $Q$ không có nghiệm chung và $Q(0) \ne 0$. Cho $\rho$ là một nghiệm của $Q$ có giá trị tuyệt đối nhỏ nhất, với bội $m$, và giả sử mỗi nghiệm khác của $Q$ có giá trị tuyệt đối $\lvert \rho \rvert$ đều có bội nhỏ hơn $m$. Viết $Q(x) = (1 - x/\rho)^m Q_1(x)$. Khi đó
 $$ a_n = \frac{P(\rho)}{Q_1(\rho) \, (m - 1)!} \, n^{m-1} \rho^{-n} \bigl( 1 + O(1/n) \bigr) . $$ {#eq:acf-rational}
 Với một nghiệm đơn, $m = 1$, hằng số là $P(\rho)/Q_1(\rho) = -P(\rho)/\bigl(\rho \, Q'(\rho)\bigr)$.
@@ -45,7 +45,7 @@ Các nghiệm của ba mẫu số trong mặt phẳng phức, với đường tr
 
 Một hàm là [phân hình]{.idx} trên một đĩa khi nó giải tích ở đó trừ tại các điểm cô lập nơi nó có dạng $f(z)/(z - \zeta)^m$ với $f$ giải tích và $f(\zeta) \ne 0$. Một điểm như vậy là một cực điểm cấp $m$. Thương của các hàm giải tích là phân hình, với các cực điểm tại các không điểm của mẫu số. Định lý sau xử lý một cực điểm đơn, và chứng minh dùng hai sự kiện đã phát biểu trong mục Liên kết về bán kính.
 
-::: theorem thm:acf-meromorphic (Một cực điểm đơn)
+::: theorem thm:acf-meromorphic (Một cực điểm đơn) {lean="none: needs Cauchy estimates for the remainder; long"}
 Cho $A(z)$ giải tích trên đĩa $\lvert z \rvert < R'$ trừ tại một điểm $\rho$ với $0 < \lvert \rho \rvert < R'$, và giả sử $(1 - z/\rho) A(z)$ dần tới một số $c \ne 0$ khi $z \to \rho$. Khi đó với mỗi $r$ thỏa mãn $\lvert \rho \rvert < r < R'$,
 $$ a_n = c \, \rho^{-n} + O(r^{-n}) . $$ {#eq:acf-meromorphic}
 :::
@@ -56,7 +56,7 @@ Hàm $B(z) = A(z) - c/(1 - z/\rho)$ giải tích trên đĩa $\lvert z \rvert < 
 
 Số hạng sai số nhỏ hơn số hạng chính theo cấp mũ. Cực điểm tiếp theo quyết định $R'$, và cùng với nó là độ lớn của sai số. Định lý mở rộng được cho nhiều cực điểm trên đường đi: mỗi cực điểm cấp $m$ thêm một số hạng giống @eq:acf-rational, và sai số đến từ điểm kỳ dị tiếp theo.
 
-::: proposition prop:acf-surjections (Phân hoạch tập hợp có thứ tự)
+::: proposition prop:acf-surjections (Phân hoạch tập hợp có thứ tự) {lean="none: rests on thm:acf-meromorphic"}
 Số $a_n$ các phân hoạch tập hợp có thứ tự của $[n]$ thỏa mãn
 $$ \frac{a_n}{n!} = \frac{1}{2 (\log 2)^{n+1}} + O(r^{-n}) $$
 với mỗi $r < \lvert \log 2 + 2\pi i \rvert \approx 6.3213$. Vậy $a_n \sim n! / \bigl( 2 (\log 2)^{n+1} \bigr)$.
@@ -71,15 +71,15 @@ $$ (1 - z/\log 2) A(z) = \frac{-(z - \log 2)/\log 2}{2 - e^z} \to \frac{1}{2 \lo
 @fig:acf-surjections cho thấy công thức tốt tới mức nào. Sai số tương đối của nó giảm khoảng $\log 2 / 6.32 \approx 0.11$ lần sau mỗi bước, như các cực điểm tiếp theo dự đoán. Tại $n = 10$ công thức lệch $5 \cdot 10^{-11}$ giá trị, và làm tròn nó cho đúng $a_n$ với mọi $n \le 16$.
 
 ::: figure fig:acf-surjections {fig=d2-acf-surjections width=0.9}
-Sai số tương đối của $n!/\bigl(2 (\log 2)^{n+1}\bigr)$ khi xấp xỉ số các phân hoạch tập hợp có thứ tự của $[n]$, trên thang logarit, với $n$ từ 1 tới 20. Các điểm nằm trên một đường thẳng tô màu có hệ số góc khoảng $\log_{10} 0.1097 \approx -0.96$, mà cặp cực điểm $\log 2 \pm 2 \pi i$ dự đoán. Dấu của sai số theo mẫu $+, +, -, -$ với chu kỳ khoảng $4.3$, khi các đóng góp của hai cực điểm phức này xoay vòng.
+Sai số tương đối của $n!/\bigl(2 (\log 2)^{n+1}\bigr)$ khi xấp xỉ số các phân hoạch tập hợp có thứ tự của $[n]$, trên thang lôgarit, với $n$ từ 1 tới 20. Các điểm nằm trên một đường thẳng tô màu có hệ số góc khoảng $\log_{10} 0.1097 \approx -0.96$, mà cặp cực điểm $\log 2 \pm 2 \pi i$ dự đoán. Dấu của sai số theo mẫu $+, +, -, -$ với chu kỳ khoảng $4.3$, khi các đóng góp của hai cực điểm phức này xoay vòng.
 :::
 
-::: proposition prop:acf-derangements (Hoán vị không điểm cố định)
-Số $D_n$ các [[derangement|hoán vị không điểm cố định]] của $[n]$ thỏa mãn $D_n / n! = e^{-1} + O(r^{-n})$ với mỗi $r > 1$, và $D_n$ là số nguyên gần $n!/e$ nhất với $n \ge 1$.
+::: proposition prop:acf-derangements (Hoán vị không điểm bất động)
+Số $D_n$ các [[derangement|hoán vị không điểm bất động]] của $[n]$ thỏa mãn $D_n / n! = e^{-1} + O(r^{-n})$ với mỗi $r > 1$, và $D_n$ là số nguyên gần $n!/e$ nhất với $n \ge 1$.
 :::
 
 ::: proof
-Theo @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. Hàm này giải tích trừ tại $z = 1$, nơi $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic áp dụng được với mỗi $R' > 1$. Với khẳng định thứ hai, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, nên $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert \le n!/(n + 1)! = 1/(n + 1)$, nhỏ hơn $\tfrac12$ khi $n \ge 1$.
+Theo @cor:lbl-derangements-egf, $\sum D_n z^n/n! = e^{-z}/(1 - z)$. Hàm này giải tích trừ tại $z = 1$, nơi $(1 - z) A(z) \to e^{-1}$. @thm:acf-meromorphic áp dụng được với mỗi $R' > 1$. Với khẳng định thứ hai, $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$, nên $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert < n!/(n + 1)! = 1/(n + 1)$, vì các dấu luân phiên và các số hạng giảm dần. Với $n \ge 1$, số này không vượt quá $\tfrac12$.
 :::
 
 ::: lean prop:acf-derangements

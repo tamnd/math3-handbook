@@ -12,6 +12,9 @@ $$ R_A\,a\,g\,0 \to a, \qquad R_A\,a\,g\,(S\,n) \to g\,n\,(R_A\,a\,g\,n). $$
 The numeral $\underline{k}$ is $S(S(\cdots(S\,0)))$ with $k$ symbols $S$.
 :::
 
+::: lean def:indt-system-t
+:::
+
 The recursor is primitive recursion at every type. On a numeral it unfolds once for each $S$, and the result is $g$ applied as many times (@fig:indt-system-t). The predecessor is $\mathit{pred} = \lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,0\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.k)\,n$, and addition and multiplication are @exr:indt-add-mul. A recursor at the type $\mathbb{N} \to \mathbb{N}$ defines the Ackermann function, which is not primitive recursive, since the row $m + 1$ is the iteration of the row $m$:
 $$ \mathit{ack} = \lambda m{:}\mathbb{N}.R_{\mathbb{N} \to \mathbb{N}}\,(\lambda n{:}\mathbb{N}.S\,n)\,(\lambda k{:}\mathbb{N}.\lambda f{:}\mathbb{N} \to \mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,(f\,\underline{1})\,(\lambda j{:}\mathbb{N}.\lambda r{:}\mathbb{N}.f\,r)\,n)\,m. $$
 
@@ -61,7 +64,7 @@ example : ackT 2 2 = 7 := rfl
 
 Tait introduced his method of Chapter 2 for this calculus [@tait1967]. The proof needs one new fact, about the recursor, and the rest of the proof of @thm:stlc-tait stays as it is.
 
-::: theorem thm:indt-system-t-sn (Strong normalization of System T)
+::: theorem thm:indt-system-t-sn (Strong normalization of System T) {lean="none: the proof by reducibility for the recursor of System T is long"}
 Every typed term of System T is strongly normalizing.
 :::
 
@@ -77,7 +80,7 @@ The proof of @thm:stlc-tait then shows $M[\vec{x} := \vec{N}] \in \mathrm{Red}_A
 
 The same argument appears as @exr:stlc-tait1967. The proof uses induction on formulas about the sets $\mathrm{Red}_A$, one for each type, and no one induction of first-order arithmetic covers all types. The functions that System T defines match this cost.
 
-::: theorem thm:indt-system-t-pa (Gödel)
+::: theorem thm:indt-system-t-pa (Gödel) {lean="none: the statement needs Peano arithmetic and provable totality, which are not defined in Lean"}
 A function $f : \mathbb{N}^k \to \mathbb{N}$ is defined by a closed term of System T of type $\mathbb{N} \to \cdots \to \mathbb{N} \to \mathbb{N}$ if and only if it is provably total in Peano arithmetic. That is, there is a $\Sigma_1$ formula $\varphi(\vec{x}, y)$ that defines its graph, such that Peano arithmetic proves $\forall \vec{x}\,\exists y\,\varphi(\vec{x}, y)$.
 :::
 

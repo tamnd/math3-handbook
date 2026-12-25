@@ -1,7 +1,7 @@
 ---
 title: Các ví dụ
 source: content/A6-modules/12-jacobson-radical/02-jrad-examples.md
-source_hash: "f990f604"
+source_hash: "d288edc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:jrad-nil-ideal (Iđêan nil và iđêan lũy linh)
 Một iđêan trái $I$ của $R$ là một **iđêan nil** khi mỗi phần tử của $I$ đều lũy linh. Nó là một **iđêan lũy linh** khi $I^m = 0$ với một $m \geq 1$ nào đó, trong đó $I^m$ là tập các tổng của các tích $x_1 \cdots x_m$ với mọi $x_i \in I$.
+:::
+
+::: lean def:jrad-nil-ideal
 :::
 
 Một iđêan trái lũy linh là nil, vì $x^m \in I^m$. Điều ngược lại sai. Trong $R = k[x_1, x_2, \dots]/(x_1^2, x_2^3, x_3^4, \dots)$, cho $I$ là iđêan sinh bởi các $x_i$. Mỗi phần tử của $I$ là một đa thức theo hữu hạn phần tử lũy linh giao hoán với nhau, có hệ số tự do $0$, nên nó lũy linh. Nhưng $x_n^n \neq 0$ nằm trong $I^n$, nên $I^n \neq 0$ với mỗi $n$.
@@ -22,6 +25,9 @@ Mỗi iđêan trái nil $I$ của $R$ nằm trong $J(R)$.
 Cho $x \in I$ và $r \in R$. Khi đó $rx \in I$ lũy linh, nên $1 - rx$ khả nghịch theo @prop:jrad-unit-criterion. Theo @thm:jrad-characterizations, $x \in J(R)$.
 :::
 
+::: lean prop:jrad-nil-in-radical
+:::
+
 Trong một vành giao hoán, các phần tử lũy linh tạo thành một iđêan, nên chúng nằm trong $J(R)$.
 
 ## Số nguyên và vành địa phương
@@ -30,7 +36,7 @@ Trong một vành giao hoán, các phần tử lũy linh tạo thành một iđ�
 
 **Các vành $\mathbb{Z}/n$.** Cho $n \geq 2$, và cho $r$ là tích của các số nguyên tố phân biệt $p$ chia hết $n$. Các iđêan tối đại của $\mathbb{Z}/n$ là các $p\mathbb{Z}/n$ với $p \mid n$, nên
 $$ J(\mathbb{Z}/n) = \bigcap_{p \mid n} p\mathbb{Z}/n = r\mathbb{Z}/n . $$
-Đây cũng là các phần tử lũy linh: $x$ lũy linh modulo $n$ đúng khi mọi ước nguyên tố của $n$ đều chia hết $x$. Vậy $J(\mathbb{Z}/n) = 0$ đúng khi $n$ không có nhân tử bình phương. Với $n = 72$ ta có $r = 6$, $J^2 = (36)$, $J^3 = 0$ và $(\mathbb{Z}/72)/J \cong \mathbb{Z}/6$.
+Đây cũng là các phần tử lũy linh: $x$ lũy linh modulo $n$ đúng khi mọi ước nguyên tố của $n$ đều chia hết $x$. Vậy $J(\mathbb{Z}/n) = 0$ đúng khi $n$ không có ước chính phương. Với $n = 72$ ta có $r = 6$, $J^2 = (36)$, $J^3 = 0$ và $(\mathbb{Z}/72)/J \cong \mathbb{Z}/6$.
 
 **Vành địa phương.** Cho $R$ là vành địa phương, với $\mathfrak{m}$ là tập các phần tử không khả nghịch (@def:flen-local-ring). Theo @prop:flen-local-ideal, $\mathfrak{m}$ là iđêan trái tối đại duy nhất, nên $J(R) = \mathfrak{m}$, và $R/J(R)$ là một vành chia. Ngược lại, cho $R/J(R)$ là một vành chia. Khi đó $R \neq 0$. Mỗi $u \notin J(R)$ có ảnh khả nghịch, nên $u$ khả nghịch theo @prop:jrad-unit-criterion. Hơn nữa $J(R)$ là một iđêan trái thực sự, nên nó không chứa phần tử khả nghịch nào. Vậy các phần tử không khả nghịch chính là $J(R)$, và tổng của hai phần tử không khả nghịch là không khả nghịch. Vậy $R$ là vành địa phương.
 
@@ -40,7 +46,7 @@ Vậy $J(k[[x]]) = (x)$, vì một chuỗi lũy thừa khả nghịch đúng khi
 
 Cho $T_n(k)$ là vành các ma trận tam giác trên cấp $n \times n$ trên một trường $k$, và $N_n$ là tập các ma trận tam giác trên ngặt.
 
-::: proposition prop:jrad-triangular (Căn của một vành tam giác)
+::: proposition prop:jrad-triangular (Căn của một vành tam giác) {lean="none: chứng minh cần vành các ma trận tam giác trên và một phép đếm các phần tử của các lũy thừa của phần tam giác trên ngặt, một phép tính dài mà Lean chưa có"}
 $J(T_n(k)) = N_n$. Lũy thừa $N_n^i$ là tập các ma trận $a$ với $a_{jl} = 0$ trừ khi $l - j \geq i$, nên $N_n^n = 0$ và $\dim_k N_n^i = (n - i)(n - i + 1)/2$.
 :::
 
@@ -60,7 +66,7 @@ Các lũy thừa của căn $J$ của $T_4(k)$. Các chấm tô màu nhấn là 
 
 Cho $k$ là một trường có đặc số $p$, và cho $C_n = \langle g \rangle$. Theo @def:lmod-group-algebra, $k[C_n] \cong k[t]/(t^n - 1)$, với $t = g$. Viết $n = p^a m$ với $p \nmid m$, và $q = p^a$. Vì $(u - 1)^p = u^p - 1$ trong đặc số $p$, ta được $t^n - 1 = (t^m - 1)^q$.
 
-::: proposition prop:jrad-group-algebra (Căn của đại số nhóm cyclic)
+::: proposition prop:jrad-group-algebra (Căn của đại số nhóm cyclic) {lean="none: chứng minh cần đại số nhóm của một nhóm cyclic như một thương của một vành đa thức và một phân tích thành nhân tử trong đặc số p, một lập luận dài mà Lean chưa có"}
 Cho $\operatorname{char} k = p$ và $n = qm$ như trên, và cho $h = t^m - 1$. Khi đó $J(k[C_n]) = (h)$, lũy thừa $J^i$ là $(h^i)$, và $J^i/J^{i+1}$ có số chiều $m$ với $0 \leq i < q$. Vậy $J^q = 0$ và $J^{q-1} \neq 0$. Nói riêng $J(\mathbb{F}_p[C_p]) = (g - 1)$.
 :::
 

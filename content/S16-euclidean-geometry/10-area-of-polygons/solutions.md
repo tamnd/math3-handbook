@@ -55,7 +55,7 @@ The area is $\tfrac12 \cdot 14 \cdot 12 = 84$ cm². By @cor:ara-heights, the hei
 :::
 
 ::: solution exr:ara-grid
-The rectangle with the corners $(1, 1)$ and $(7, 6)$ has the area 30. Outside the quadrilateral lie the triangles with the legs 6 and 1 below, 4 and 1 on the right, 4 and 1 at the top, 1 and 4 on the left, and the unit square at $(1, 5)$. They have the area $3 + 2 + 2 + 2 + 1 = 10$, so the quadrilateral has the area 20. Check: the diagonal from $(1, 1)$ to $(6, 6)$ gives the triangles with the areas 12.5 and 7.5, for example with @exr:ara-shoelace.
+The rectangle with the corners $(1, 1)$ and $(7, 6)$ has the area 30. Outside the quadrilateral lie four triangles and the unit square at $(1, 5)$. The triangles have the legs 6 and 1 below, 4 and 1 on the right, 4 and 1 at the top, and 1 and 4 on the left. They have the area $3 + 2 + 2 + 2 + 1 = 10$, so the quadrilateral has the area 20. Check: the diagonal from $(1, 1)$ to $(6, 6)$ gives the triangles with the areas 12.5 and 7.5, for example with @exr:ara-shoelace.
 :::
 
 ::: solution exr:ara-perimeter

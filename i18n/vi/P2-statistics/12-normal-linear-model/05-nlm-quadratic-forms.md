@@ -1,7 +1,7 @@
 ---
 title: "Dạng toàn phương của các vectơ chuẩn"
 source: content/P2-statistics/12-normal-linear-model/05-nlm-quadratic-forms.md
-source_hash: "3edbb7f4"
+source_hash: "04aa5ed6"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \prod_{j=1}^n (1 - 2\lambda_j t) = (1 - 2t)^r $$
 với mọi $t$ trong một khoảng quanh 0. Cả hai vế là đa thức theo $t$, và hai đa thức trùng nhau trên một khoảng thì bằng nhau. Vế phải có nghiệm duy nhất $t = \frac12$, bội $r$, và bậc $r$. Vế trái có một nghiệm $\frac{1}{2\lambda_j}$ với mỗi $\lambda_j \ne 0$, và bậc của nó là số các $\lambda_j$ khác không. Vậy có đúng $r$ trị riêng khác không, và mỗi trị riêng đó bằng 1. Khi đó $\Lambda^2 = \Lambda$, nên $A^2 = U\Lambda^2U^{\mathsf T} = A$, và $\operatorname{rank} A = r$.
 :::
 
+::: lean thm:nlm-idempotent-chi-squared
+:::
+
 Một ma trận đối xứng với $A^2 = A$ là một [[projection-matrix|ma trận chiếu]] trực giao (@prop:orth-projection-matrix), nên định lý nói: một dạng toàn phương của một vectơ chuẩn tắc có phân phối khi bình phương đúng khi ma trận của nó là một phép chiếu. Khi đó số bậc tự do của nó là hạng, và hạng bằng vết.
 
 @fig:nlm-quadratic-form cho thấy định lý trong một mô phỏng. Riêng kỳ vọng $\operatorname{tr} A$ không xác định được phân phối. Một ma trận có vết đúng nhưng có trị riêng khác 0 và 1 cho một hình dạng khác.
@@ -47,6 +50,9 @@ $$ \mathbf{Z}^{\mathsf T}A\mathbf{Z} = (P_A\mathbf{Z})^{\mathsf T}A(P_A\mathbf{Z
 Dạng thứ nhất là một hàm của $P_A\mathbf{Z}$ và dạng thứ hai là một hàm của $P_B\mathbf{Z}$. Hai vectơ này độc lập theo @cor:sdist-independent-projections, nên hai dạng độc lập. Với khẳng định thứ hai, $A\mathbf{b} = \mathbf{0}$ đặt $\mathbf{b}$ vào phần bù trực giao của $L_A$, và $\mathbf{b}^{\mathsf T}\mathbf{Z} = \mathbf{b}^{\mathsf T}P\mathbf{Z}$, trong đó $P$ là phép chiếu lên đường thẳng của $\mathbf{b}$. Lập luận tương tự áp dụng được.
 :::
 
+::: lean prop:nlm-craig
+:::
+
 Với mô hình tuyến tính, lấy $A = I - H$ và $B = H$. Khi đó $AB = H - H^2 = 0$, và mệnh đề một lần nữa cho tính độc lập của tổng bình phương phần dư và phép khớp.
 
 ## Phân phối khi bình phương không trung tâm
@@ -55,6 +61,9 @@ Dưới một giả thuyết đối, các vectơ tham gia vào một thống kê
 
 ::: definition def:nlm-noncentral-chi-squared (Phân phối khi bình phương và phân phối F không trung tâm)
 Gọi $\mathbf{Y} \sim \mathcal{N}_r(\boldsymbol{\mu}, I_r)$ và $\lambda = \lVert\boldsymbol{\mu}\rVert^2$. Phân phối của $\lVert\mathbf{Y}\rVert^2$ là **phân phối khi bình phương không trung tâm** với $r$ bậc tự do và tham số không trung tâm $\lambda$, ký hiệu $\chi^2(r, \lambda)$. Nếu $U \sim \chi^2(q, \lambda)$ và $W \sim \chi^2(m)$ độc lập, phân phối của $\frac{U/q}{W/m}$ là **phân phối F không trung tâm** $F(q, m, \lambda)$.
+:::
+
+::: lean def:nlm-noncentral-chi-squared
 :::
 
 Với $\lambda = 0$ đây là các phân phối $\chi^2(r)$ và $F(q, m)$ của Chương 2.
@@ -77,6 +86,9 @@ Nhân với $(1 - 2t)^{-(r-1)/2}$ cho $r - 1$ số hạng còn lại.
 $$ \sum_{j=0}^\infty e^{-\lambda/2}\frac{(\lambda/2)^j}{j!}(1 - 2t)^{-r/2 - j} = (1 - 2t)^{-r/2}\exp\Big(-\frac\lambda2 + \frac{\lambda/2}{1 - 2t}\Big) , $$
 và $-\frac\lambda2 + \frac{\lambda/2}{1 - 2t} = \frac{\lambda t}{1 - 2t}$. Hai hàm trùng nhau với $t < \frac12$, nên hai phân phối trùng nhau theo @thm:mgf-uniqueness.
 4. Viết $A = \sum_{j=1}^r \mathbf{u}_j\mathbf{u}_j^{\mathsf T}$ với các $\mathbf{u}_j$ trực chuẩn, theo @thm:spectral-real. Khi đó $\mathbf{Y}^{\mathsf T}A\mathbf{Y} = \sum_{j=1}^r (\mathbf{u}_j^{\mathsf T}\mathbf{Y})^2$. Vectơ $(\mathbf{u}_1^{\mathsf T}\mathbf{Y}, \dots, \mathbf{u}_r^{\mathsf T}\mathbf{Y})$ có phân phối chuẩn với ma trận hiệp phương sai $I_r$ và kỳ vọng $(\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})_j$, có độ dài bình phương là $\sum_j (\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})^2 = \boldsymbol{\mu}^{\mathsf T}A\boldsymbol{\mu}$.
+:::
+
+::: lean prop:nlm-noncentral-mean
 :::
 
 Phần 3 cho một cách tính. Hàm phân phối của $\chi^2(r, \lambda)$ là một trung bình Poisson của các hàm phân phối trung tâm, và hàm `NoncentralChiSquaredCDF` của `linmodel` tính tổng chuỗi này. Phần 1 cho thấy tham số không trung tâm dời kỳ vọng sang phải một lượng $\lambda$ và làm phân phối rộng ra.

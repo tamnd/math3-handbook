@@ -11,7 +11,7 @@ boundary, and that the extreme real and imaginary parts are the extreme eigenval
 
 import numpy as np
 
-from mhb.figlib import WIDE, figure, style, tint
+from mhb.figlib import FILL, WIDE, figure, style, tint
 
 T = np.array([[1 + 1j, 2], [0, 2 - 1j]])
 H = lambda M: (M + M.conj().T) / 2
@@ -40,8 +40,8 @@ ALT = ("The complex plane with a coloured filled ellipse. Two dots inside it, th
 def cartesian(cv):
     cv.axes(-0.3, 3.3, -2.0, 2.0, xlabel=r"\operatorname{Re}", ylabel=r"\operatorname{Im}", xticks=(),
             yticks=(), zero="0")
-    cv.path([(z.real, z.imag) for z in bd], closed=True, color="accent", width=style.CURVE,
-            fill=tint("accent", 0.8))
+    cv.path([(z.real, z.imag) for z in bd], closed=True, color=None, fill=tint("accent", 0.8), layer=FILL)
+    cv.path([(z.real, z.imag) for z in bd], closed=True, color="accent", width=style.CURVE)
     box = [(a1, b1), (a2, b1), (a2, b2), (a1, b2)]
     cv.path(box, closed=True, color="ink", width=style.CTRL, dash="dashed")
     for z, name in zip(sorted(lam, key=lambda z: z.real), (r"\lambda_1", r"\lambda_2")):
@@ -50,4 +50,4 @@ def cartesian(cv):
     cv.label((a2, b1), "a_2", pos="below", size="footnotesize")
     cv.label((a2, b1), "b_1", pos="right", size="footnotesize")
     cv.label((a2, b2), "b_2", pos="right", size="footnotesize")
-    cv.label((1.5, 0), "W(T)", pos="center", color="accent")
+    cv.label((1.5, 0), "W(T)", pos="center", color="accent", halo=True)

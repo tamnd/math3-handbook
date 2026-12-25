@@ -10,13 +10,16 @@ Over an algebraic closure each central simple algebra becomes a matrix ring (@pr
 Let $A$ be central simple over $k$ of degree $n$. A field $K \supseteq k$ splits $A$ when $A \otimes K \cong M_n(K)$ as algebras over $K$. Such a field is a **splitting field of an algebra** $A$.
 :::
 
+::: lean def:csa-splitting-field
+:::
+
 An algebraic closure $\bar k$ splits each $A$, by @prop:csa-dimension-square. The field $k$ splits $A$ exactly when $A \cong M_n(k)$, that is, when $[A] = 1$ in $\operatorname{Br}(k)$. If $K$ splits $A$ and $L \supseteq K$ is a larger field, then $L$ splits $A$, since $A \otimes_k L \cong (A \otimes_k K) \otimes_K L \cong M_n(K) \otimes_K L \cong M_n(L)$.
 
 ## The quaternions over the complex numbers
 
 In this subsection $\mathrm{i}$ denotes the complex number with $\mathrm{i}^2 = -1$, and $i$, $j$ are the quaternions.
 
-::: proposition prop:csa-h-tensor-c (The quaternions over the complex numbers)
+::: proposition prop:csa-h-tensor-c (The quaternions over the complex numbers) {lean="none: the isomorphism needs explicit complex matrices and a dimension count, a long computation that is not in Lean yet"}
 Let
 $$ I = \begin{bmatrix} \mathrm{i} & 0 \\ 0 & -\mathrm{i} \end{bmatrix}, \qquad J = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix}, \qquad IJ = \begin{bmatrix} 0 & \mathrm{i} \\ \mathrm{i} & 0 \end{bmatrix} . $$
 There is an isomorphism of $\mathbb{C}$-algebras $\mathbb{H} \otimes_{\mathbb{R}} \mathbb{C} \to M_2(\mathbb{C})$ with $i \otimes 1 \mapsto I$, $j \otimes 1 \mapsto J$ and $1 \otimes z \mapsto z \cdot 1$. So $\mathbb{C}$ splits $\mathbb{H}$.
@@ -36,7 +39,7 @@ The images of the basis $1, i, j, ij$ of $\mathbb{H}$ under $\mathbb{H} \otimes_
 
 The field $\mathbb{C}$ is a maximal subfield of $\mathbb{H}$. This is the general case.
 
-::: proposition prop:csa-subfield-splits (A maximal subfield splits)
+::: proposition prop:csa-subfield-splits (A maximal subfield splits) {lean="none: the proof rests on the double centralizer theorem, which is not in Lean yet"}
 Let $A$ be central simple over $k$ of degree $n$, and let $K \subseteq A$ be a subfield with $[K : k] = n$. Then $K$ splits $A$. In particular, each maximal subfield of a central division algebra $D$ splits $D$.
 :::
 

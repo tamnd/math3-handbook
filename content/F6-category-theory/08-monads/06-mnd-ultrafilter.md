@@ -24,6 +24,9 @@ On an infinite set, the sets with a finite complement form a filter. By the ultr
 5. | record $\mathcal{F}$
 :::
 
+::: lean alg:mnd-ultrafilter
+:::
+
 There are $2^{2^n}$ families and each test costs $O(4^n)$ steps, so the program stops at $n = 4$. It finds exactly $n$ ultrafilters, all principal. Here is the test of one family, with the subsets as bit masks.
 
 ```go file=examples/F6/monad/monad.go region=ultrafilter
@@ -69,6 +72,9 @@ We prove the first two statements, and @exr:mnd-manes proves the converse. Let $
 Let $\mathfrak{U}$ be an ultrafilter on $\beta X$, and let $y = a(\beta a(\mathfrak{U}))$. Let $V$ be an open set with $y \in V$. Since $\beta a(\mathfrak{U})$ converges to $y$, the set $a^{-1}(V) = \{\mathcal{F} : \lim \mathcal{F} \in V\}$ is in $\mathfrak{U}$. If $\lim \mathcal{F} \in V$, then $V \in \mathcal{F}$, since $V$ is open. So $a^{-1}(V) \subseteq \widehat{V}$, and $\widehat{V} \in \mathfrak{U}$. This says $V \in \mu_X(\mathfrak{U})$. So $\mu_X(\mathfrak{U})$ converges to $y$, and $a(\mu_X(\mathfrak{U})) = y$ by the uniqueness of limits. This is the associative law.
 
 Let $f \colon X \to Y$ be continuous. If $\mathcal{U}$ converges to $x$, then $f(\mathcal{U})$ converges to $f(x)$ (@thm:fil-closure-filters). So $f(\lim \mathcal{U}) = \lim \beta f(\mathcal{U})$, which says that $f$ is a morphism of algebras.
+:::
+
+::: lean thm:mnd-manes
 :::
 
 Three instances follow.

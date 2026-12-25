@@ -27,6 +27,9 @@ $$ \operatorname{Var}\hat\beta_j = \frac{\sigma^2}{S_{jj}(1 - R_j^2)} . $$
 Let $X_{-j}$ be $X$ without the column $\mathbf{x}_j$, let $H_{-j}$ be its hat matrix, and let $\mathbf{u} = (I - H_{-j})\mathbf{x}_j$, the residual of the regression of $\mathbf{x}_j$ on the other columns. Then $\mathbf{u} \ne \mathbf{0}$, because $X$ has rank $p$, and $\mathbf{u}$ lies in $C(X)$ and is orthogonal to $C(X_{-j})$. Write $X\hat{\boldsymbol{\beta}} = X_{-j}\boldsymbol{\gamma} + \hat\beta_j\mathbf{x}_j$. Since $\mathbf{e}$ is orthogonal to $C(X)$, we have $\mathbf{u}^{\mathsf T}\mathbf{Y} = \mathbf{u}^{\mathsf T}X\hat{\boldsymbol{\beta}} = \hat\beta_j\mathbf{u}^{\mathsf T}\mathbf{x}_j = \hat\beta_j\lVert\mathbf{u}\rVert^2$. So $\hat\beta_j = \frac{\mathbf{u}^{\mathsf T}\mathbf{Y}}{\lVert\mathbf{u}\rVert^2}$, and $\operatorname{Var}\hat\beta_j = \frac{\sigma^2}{\lVert\mathbf{u}\rVert^2}$. Finally $\lVert\mathbf{u}\rVert^2$ is the residual sum of squares of the regression of $\mathbf{x}_j$ on $X_{-j}$, which is $S_{jj}(1 - R_j^2)$ by @prop:ols-r2-decomposition.
 :::
 
+::: lean prop:ols-vif
+:::
+
 If the column $j$ were orthogonal to the others after centring, $R_j^2$ would be 0 and the variance would be $\frac{\sigma^2}{S_{jj}}$, as for a line. The factor
 $$ \operatorname{VIF}_j = \frac{1}{1 - R_j^2} $$
 is the **variance inflation factor** of the regressor $j$. A value of 10 means that collinearity multiplies the variance by 10, and the standard error by about $3.2$. In @fig:ols-collinear, $R_1^2 = 0.97^2$ in panel (b), so the factor is about 20.
@@ -41,6 +44,9 @@ $$ \hat{\boldsymbol{\beta}}_\lambda = (X^{\mathsf T}X + \lambda I_p)^{-1}X^{\mat
 It is the unique minimum of $\lVert\mathbf{Y} - X\mathbf{b}\rVert^2 + \lambda\lVert\mathbf{b}\rVert^2$.
 :::
 
+::: lean def:ols-ridge
+:::
+
 The matrix $X^{\mathsf T}X + \lambda I$ is positive definite, so it is invertible even when $X$ has a smaller rank. The penalty $\lambda\lVert\mathbf{b}\rVert^2$ pulls the coefficients towards 0. The penalty depends on the units of the columns, so in practice we centre $\mathbf{Y}$ and the columns, scale each column to the same length, and leave the intercept out of the penalty. Arthur Hoerl and Robert Kennard proposed it in 1970 [@hoerl1970].
 
 The singular value decomposition shows what the penalty does. Let $X = UDV^{\mathsf T}$ with $U$ of size $n \times p$ with orthonormal columns $\mathbf{u}_j$, $V$ orthogonal with the columns $\mathbf{v}_j$, and $D = \operatorname{diag}(d_1, \dots, d_p)$ with $d_1 \ge \dots \ge d_p > 0$ (@thm:svd).
@@ -52,6 +58,9 @@ $$ \hat{\boldsymbol{\beta}} = \sum_{j=1}^p \frac{\mathbf{u}_j^{\mathsf T}\mathbf
 
 ::: proof
 Here $X^{\mathsf T}X = VD^2V^{\mathsf T}$ and $X^{\mathsf T}X + \lambda I = V(D^2 + \lambda I)V^{\mathsf T}$, so $(X^{\mathsf T}X + \lambda I)^{-1}X^{\mathsf T}\mathbf{Y} = V(D^2 + \lambda I)^{-1}DU^{\mathsf T}\mathbf{Y}$. Read this column by column. Put $\lambda = 0$ for $\hat{\boldsymbol{\beta}}$.
+:::
+
+::: lean prop:ols-ridge-svd
 :::
 
 So ridge regression multiplies the component of $\hat{\boldsymbol{\beta}}$ along $\mathbf{v}_j$ by the factor $\frac{d_j^2}{d_j^2 + \lambda}$. The factor is near 1 for a large $d_j$ and near 0 for a small one. The small singular values are the directions where the data say little and where $\hat{\boldsymbol{\beta}}$ has its large variance, so ridge regression shrinks the noisy directions most.
@@ -68,6 +77,9 @@ There is a $\lambda_0 > 0$ with $M(\lambda) < M(0) = E\lVert\hat{\boldsymbol{\be
 
 ::: proof
 The matrix $V$ is orthogonal, so $\lVert\hat{\boldsymbol{\beta}}_\lambda - \boldsymbol{\beta}\rVert^2 = \sum_j (\mathbf{v}_j^{\mathsf T}\hat{\boldsymbol{\beta}}_\lambda - \theta_j)^2$. By @prop:ols-ridge-svd, $\mathbf{v}_j^{\mathsf T}\hat{\boldsymbol{\beta}}_\lambda = \frac{d_j}{d_j^2 + \lambda}\mathbf{u}_j^{\mathsf T}\mathbf{Y}$. Since $\mathbf{u}_j^{\mathsf T}X\boldsymbol{\beta} = d_j\theta_j$, the number $\mathbf{u}_j^{\mathsf T}\mathbf{Y}$ has the mean $d_j\theta_j$ and the variance $\sigma^2$. So the component $j$ has the variance $\frac{\sigma^2 d_j^2}{(d_j^2 + \lambda)^2}$ and the bias $\frac{d_j^2\theta_j}{d_j^2 + \lambda} - \theta_j = -\frac{\lambda\theta_j}{d_j^2 + \lambda}$. Add the variance and the squared bias (@thm:pest-bias-variance), and sum over $j$. The function $M$ is differentiable on $[0, \infty)$. The derivative of the variance term at $\lambda = 0$ is $-\frac{2\sigma^2}{d_j^4}$, and that of the bias term is 0, because it has the factor $\lambda^2$. So $M'(0) = -2\sigma^2\sum_j d_j^{-4} < 0$, and $M$ is smaller than $M(0)$ on some interval $(0, \lambda_0)$.
+:::
+
+::: lean thm:ols-ridge-mse
 :::
 
 The theorem says that some ridge estimator beats least squares for every $\boldsymbol{\beta}$ and $\sigma^2$, but the best $\lambda$ depends on them. @fig:ols-ridge-path shows a case with three regressors, two of them with the correlation $0.97$. Least squares has the total mean squared error $1.11$, and the best ridge estimator, near $\lambda = 5$, has $0.10$. In practice, we choose $\lambda$ from the data, for example by cross-validation (@sec:ols-model-choice). Ridge regression does not contradict the theorem of Gauss and Markov in Chapter 12, which compares only unbiased estimators.

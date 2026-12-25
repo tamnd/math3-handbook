@@ -1,7 +1,7 @@
 ---
 title: Mẫu lớn
 source: content/P2-statistics/02-sampling-laws/08-sdist-large-samples.md
-source_hash: "7e5f5ea9"
+source_hash: "30241a91"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ với mọi $n$ đủ lớn, nên $(Y_n - c)X_n \xrightarrow{\mathbb{P}} 0$. V�
 Phần 3. Vì $y \mapsto \frac1y$ liên tục tại $c \ne 0$, ta có $\frac{1}{Y_n} \xrightarrow{\mathbb{P}} \frac1c$ (@exr:sdist-slutsky-quotient). Áp dụng phần 2 cho $\frac{1}{Y_n}$ và $X_n$.
 :::
 
+::: lean thm:sdist-slutsky
+:::
+
 Định lý cần một giới hạn hằng cho $Y_n$. Với một giới hạn ngẫu nhiên, định lý sai: với $Z$ chuẩn tắc, $X_n = Z$ và $Y_n = -Z$ đều hội tụ theo phân phối về $Z$, nhưng $X_n + Y_n = 0$ không hội tụ theo phân phối về $2Z$. Evgeny Slutsky công bố kết quả này năm 1925, trong một bài báo về giới hạn của các dãy ngẫu nhiên [@slutsky1925].
 
 ## Trung bình chuẩn hóa Student của một phân phối bất kỳ
@@ -47,6 +50,9 @@ $$ \frac{\sqrt n(\overline{X}_n - \mu)}{S_n} \xrightarrow{d} \mathcal{N}(0, 1) .
 Theo định lý giới hạn trung tâm (@thm:clt), $Z_n = \frac{\sqrt n(\overline{X}_n - \mu)}{\sigma} \xrightarrow{d} Z$ với $Z$ chuẩn tắc. Tiếp theo, khai triển bình phương trong $S_n^2$:
 $$ S_n^2 = \frac{n}{n - 1} \Big(\frac1n \sum_{i=1}^n X_i^2 - \overline{X}_n^2\Big) . $$
 Các biến $X_i^2$ là i.i.d. với kỳ vọng hữu hạn $\sigma^2 + \mu^2$. Theo luật mạnh (@thm:strong-law), $\frac1n\sum_i X_i^2 \to \sigma^2 + \mu^2$ và $\overline{X}_n \to \mu$ hầu chắc chắn. Vậy $S_n^2 \to \sigma^2$ hầu chắc chắn, do đó cũng theo xác suất (@prop:as-implies-probability). Vì $|\sqrt u - 1| \le |u - 1|$ với $u \ge 0$, ta cũng có $\frac{S_n}{\sigma} \xrightarrow{\mathbb{P}} 1$. Phần 3 của @thm:sdist-slutsky cho $\frac{Z_n}{S_n/\sigma} \xrightarrow{d} Z$, và tỉ số này chính là trung bình chuẩn hóa Student.
+:::
+
+::: lean cor:sdist-studentized-mean
 :::
 
 Hệ quả này là lý do khiến các khoảng $t$ và các kiểm định $t$ dùng được cho nhiều phân phối khác ngoài phân phối chuẩn. Với $n$ lớn, các điểm của $t(n - 1)$ và của $\mathcal{N}(0, 1)$ gần nhau (@cor:sdist-t-limit), và cả hai đều mô tả tốt trung bình chuẩn hóa Student. Hệ quả không nói gì về tốc độ. @fig:sdist-slutsky cho thấy với dữ liệu lệch, tốc độ có thể chậm.
@@ -75,6 +81,9 @@ $$ \sqrt n\big(g(Y_n) - g(\theta)\big) = \big(g'(\theta) + r(Y_n)\big) \cdot \sq
 và phần 2 của @thm:sdist-slutsky, với thừa số $g'(\theta) + r(Y_n) \xrightarrow{\mathbb{P}} g'(\theta)$, cho giới hạn $g'(\theta)W$ với $W \sim \mathcal{N}(0, \tau^2)$. Theo @thm:normal-affine, $g'(\theta)W \sim \mathcal{N}(0, g'(\theta)^2\tau^2)$.
 :::
 
+::: lean prop:sdist-delta-method
+:::
+
 Gần $\theta$, đồ thị của $g$ gần với tiếp tuyến của nó, và một phân phối hẹp quanh $\theta$ chỉ “nhìn thấy” phần này của đồ thị. Tiếp tuyến là một ánh xạ tuyến tính, biến một phân phối chuẩn thành một phân phối chuẩn với độ lệch chuẩn nhân với $|g'(\theta)|$.
 
 ::: example ex:sdist-rate (Ước lượng một cường độ)
@@ -87,7 +96,7 @@ Với $n = 50$ thời gian chờ và trung bình 4 phút, ước lượng là 0.
 
 Cùng ý tưởng đó cho phân phối của một phân vị mẫu khi mẫu lớn. Cho $F$ là hàm phân phối của phân phối, và cho $\xi_p = F^{-1}(p)$ là phân vị bậc $p$ của nó (@def:quantile-function). Phân vị mẫu $\hat\xi_p$ là thống kê thứ tự $X_{(\lceil np \rceil)}$ (@def:desc-order-statistics).
 
-::: proposition prop:sdist-quantile-asymptotic (Phân vị mẫu xấp xỉ chuẩn)
+::: proposition prop:sdist-quantile-asymptotic (Phân vị mẫu xấp xỉ chuẩn) {lean="none: Mathlib không có phân phối giới hạn của phân vị mẫu; chứng minh cần định lý giới hạn trung tâm cho các phân phối nhị thức có tham số thay đổi theo n"}
 Cho $X_1, X_2, \ldots$ là i.i.d. với hàm phân phối $F$, cho $0 < p < 1$, và cho $F$ có một mật độ $f$ liên tục và dương tại $\xi_p$. Khi đó
 $$ \sqrt n(\hat\xi_p - \xi_p) \xrightarrow{d} \mathcal{N}\Big(0, \frac{p(1 - p)}{f(\xi_p)^2}\Big) . $$
 :::

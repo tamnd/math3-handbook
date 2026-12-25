@@ -1,7 +1,7 @@
 ---
 title: Ứng dụng cho đồ thị ngẫu nhiên và họ tập hợp
 source: content/D4-probabilistic-method/08-correlation-inequalities/05-corr-random-graphs.md
-source_hash: "fa69cc22"
+source_hash: "eee3b53b"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,13 +24,16 @@ $$ \Big| \bigcup_{i=1}^{k} \mathcal{A}_i \Big| \le 2^n - 2^{n-k} . $$ {#eq:corr-
 :::
 
 ::: proof
-Kế hoạch: mở rộng mỗi họ thành một họ giao nhau cực đại, chỉ ra rằng một họ như vậy là một tập trên gồm $2^{n-1}$ tập, rồi áp dụng @cor:corr-harris-product cho các phần bù.
+Kế hoạch: mở rộng mỗi họ thành một họ giao nhau tối đại, chỉ ra rằng một họ như vậy là một tập trên gồm $2^{n-1}$ tập, rồi áp dụng @cor:corr-harris-product cho các phần bù.
 
-Cho $\mathcal{M}$ là một họ giao nhau cực đại: không thể thêm tập nào vào nó. Nó khác rỗng, vì $[n]$ giao với mọi tập khác rỗng. Nó là một tập trên. Thật vậy, nếu $S \in \mathcal{M}$ và $S \subseteq T$ thì $T$ giao với mọi tập mà $S$ giao, và $T \ne \emptyset$, nên $\mathcal{M} \cup \{T\}$ giao nhau và $T \in \mathcal{M}$. Nó chứa đúng một tập của mỗi cặp $\{S, [n] \setminus S\}$. Nó không thể chứa cả hai, vì chúng rời nhau. Nếu $S \notin \mathcal{M}$ thì $S = \emptyset$ hoặc $S$ không giao với một $A \in \mathcal{M}$ nào đó. Trong trường hợp thứ nhất, $[n] \setminus S = [n] \in \mathcal{M}$. Trong trường hợp thứ hai, $A \subseteq [n] \setminus S$, nên $[n] \setminus S \in \mathcal{M}$ vì $\mathcal{M}$ là một tập trên. Vì $n \ge 1$, $2^n$ tập tạo thành $2^{n-1}$ cặp như vậy, nên $|\mathcal{M}| = 2^{n-1}$.
+Cho $\mathcal{M}$ là một họ giao nhau tối đại: không thể thêm tập nào vào nó. Nó khác rỗng, vì $[n]$ giao với mọi tập khác rỗng. Nó là một tập trên. Thật vậy, nếu $S \in \mathcal{M}$ và $S \subseteq T$ thì $T$ giao với mọi tập mà $S$ giao, và $T \ne \emptyset$, nên $\mathcal{M} \cup \{T\}$ giao nhau và $T \in \mathcal{M}$. Nó chứa đúng một tập của mỗi cặp $\{S, [n] \setminus S\}$. Nó không thể chứa cả hai, vì chúng rời nhau. Nếu $S \notin \mathcal{M}$ thì $S = \emptyset$ hoặc $S$ không giao với một $A \in \mathcal{M}$ nào đó. Trong trường hợp thứ nhất, $[n] \setminus S = [n] \in \mathcal{M}$. Trong trường hợp thứ hai, $A \subseteq [n] \setminus S$, nên $[n] \setminus S \in \mathcal{M}$ vì $\mathcal{M}$ là một tập trên. Vì $n \ge 1$, $2^n$ tập tạo thành $2^{n-1}$ cặp như vậy, nên $|\mathcal{M}| = 2^{n-1}$.
 
-Mỗi $\mathcal{A}_i$ nằm trong một họ giao nhau cực đại $\mathcal{M}_i$, và việc mở rộng các họ chỉ có thể làm hợp lớn thêm. Các phần bù $\mathcal{M}_i^c = \mathcal{P}([n]) \setminus \mathcal{M}_i$ là các tập dưới, mỗi tập dưới gồm $2^{n-1}$ tập. Theo @cor:corr-harris-product cho độ đo đều,
+Mỗi $\mathcal{A}_i$ nằm trong một họ giao nhau tối đại $\mathcal{M}_i$, và việc mở rộng các họ chỉ có thể làm hợp lớn thêm. Các phần bù $\mathcal{M}_i^c = \mathcal{P}([n]) \setminus \mathcal{M}_i$ là các tập dưới, mỗi tập dưới gồm $2^{n-1}$ tập. Theo @cor:corr-harris-product cho độ đo đều,
 $$ \frac{1}{2^n} \Big| \bigcap_{i=1}^{k} \mathcal{M}_i^c \Big| \ge \Big( \frac{1}{2} \Big)^k . $$
 Hợp của các $\mathcal{M}_i$ là phần bù của giao này, nên nó có nhiều nhất $2^n - 2^{n-k}$ tập.
+:::
+
+::: lean prop:corr-kleitman-union
 :::
 
 Với $k \le n$, cận này là chặt: hợp của các họ $\{S : i \in S\}$ với $i = 1, \dots, k$ là họ các tập giao với $[k]$, gồm $2^n - 2^{n-k}$ tập. Với $k > n$, cận này không phải là số nguyên, và @exr:corr-kleitman-sharp tìm giá trị lớn nhất thực sự.
@@ -51,6 +54,6 @@ Bài kiểm thử của gói tính khoảng chênh của @ex:corr-counterexample
 
 ::: check chk:corr-random-graphs
 1. Các biến cố “$G(n, p)$ liên thông” và “$G(n, p)$ phẳng” tương quan dương hay tương quan âm?
-2. Chứng minh rằng họ các tập con của $[4]$ có ít nhất $3$ phần tử là giao nhau. Nó có cực đại không?
+2. Chứng minh rằng họ các tập con của $[4]$ có ít nhất $3$ phần tử là giao nhau. Nó có tối đại không?
 3. Thay độ đo của @ex:corr-counterexample bằng độ đo gán trọng số $1/4$ cho mỗi tập $\{1, 2\}$, $\{1, 3\}$, $\{2, 3\}$ và $[3]$. Cặp $S = \{1, 2\}$, $T = \{1, 3\}$ còn vi phạm @eq:corr-lsm không?
 :::

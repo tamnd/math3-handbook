@@ -1,0 +1,11 @@
+key: shelah1974
+type: article
+authors: [Saharon Shelah]
+title: Infinite abelian groups, Whitehead problem and some constructions
+journal: Israel Journal of Mathematics
+volume: 18
+year: 1974
+pages: 243-256
+doi: 10.1007/BF02757281
+open: false
+note: Shows that the usual axioms of set theory do not decide if every abelian group A with Ext(A, Z) = 0 is free.

@@ -1,14 +1,14 @@
 ---
 title: "Các nhóm thay phiên"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/07-symr-alternating.md
-source_hash: "378229e8"
+source_hash: "ba308faa"
 translator: agent
 reviewed_by: ""
 ---
 
 Nhóm $A_n$ có chỉ số $2$ trong $S_n$, và dấu $\varepsilon$ là đặc trưng tuyến tính có hạt nhân $A_n$. Vậy @cor:mck-index-two mô tả thu hẹp của mỗi $\chi^\lambda$ về $A_n$. Theo @prop:symr-conjugate, điều kiện $\chi^\lambda\varepsilon = \chi^\lambda$ ở đó có nghĩa là $\chi^{\lambda'} = \chi^\lambda$, tức là $\lambda' = \lambda$. Một phân hoạch với $\lambda' = \lambda$ được gọi là tự liên hợp.
 
-::: proposition prop:symr-alternating-split (Các đặc trưng của $A_n$)
+::: proposition prop:symr-alternating-split (Các đặc trưng của $A_n$) {lean="none: Mathlib chưa có lý thuyết Clifford, và chứng minh được để lại cho một lượt sau"}
 Cho $n \ge 2$, và cho $\lambda$ là một phân hoạch của $n$.
 
 1. Nếu $\lambda' \ne \lambda$, thì $\operatorname{Res}_{A_n}\chi^\lambda = \operatorname{Res}_{A_n}\chi^{\lambda'}$ bất khả quy.

@@ -6,7 +6,7 @@ title: The degree criterion
 
 ## Wantzel's theorem
 
-::: theorem thm:rcc-wantzel (Wantzel's theorem)
+::: theorem thm:rcc-wantzel (Wantzel's theorem) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 Every constructible number $z$ is algebraic over $\mathbb{Q}$, and its degree $[\mathbb{Q}(z) : \mathbb{Q}]$ is a power of 2.
 :::
 
@@ -18,7 +18,7 @@ The theorem gives a test that needs one number, the degree. To show that $z$ is 
 
 ## Doubling the cube
 
-::: theorem thm:rcc-cube (Cubics and the cube)
+::: theorem thm:rcc-cube (Cubics and the cube) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 (a) Let $f \in \mathbb{Q}[x]$ have degree 3 and no root in $\mathbb{Q}$. Then no root of $f$ in $\mathbb{C}$ is constructible.
 
 (b) The number $\sqrt[3]{2}$ is not constructible, so the cube cannot be doubled with ruler and compass.

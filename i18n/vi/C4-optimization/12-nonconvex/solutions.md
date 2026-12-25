@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C4-optimization/12-nonconvex/solutions.md
-source_hash: "a8b21254"
+source_hash: "3322867e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Các điểm cực tiểu là các điểm của đường thẳng $x_1 + x_2 = 
 :::
 
 ::: answer chk:ncvx-saddles
-Gradient là $(2x, 3y^2)$ và ma trận Hesse là $\operatorname{diag}(2, 6y)$. Tại $0$ gradient triệt tiêu và ma trận Hesse $\operatorname{diag}(2, 0)$ nửa xác định dương, nên $0$ là điểm dừng bậc hai. Vì $f(0, y) = y^3 < 0$ với $y < 0$, nó không phải điểm cực tiểu địa phương. Trên dải, các trị riêng của ma trận Hesse nằm trong $[-1, 2]$, nên $L = 2$ và $t = \frac14 < 1/L$. Một bước biến $(x, y)$ thành $(\frac12 x, y - \frac34 y^2)$. Với $0 < y \le \frac16$, $y^+ = y(1 - \frac34 y)$ nằm trong $(0, y)$, nên $y_k$ giảm về điểm bất động duy nhất $0$, và các điểm lặp hội tụ về $0$. Vậy mọi điểm xuất phát với $0 \le y_0 \le \frac16$ đều hội tụ về $0$, một tập có diện tích dương. (Một điểm xuất phát với $y_0 < 0$ có $y^+ < y$, và các điểm lặp rời khỏi dải về phía dưới.) Giả thiết không được thỏa mãn là $\lambda_{\min}(\nabla^2 f(0)) < 0$. Trị riêng nhỏ nhất bằng $0$, nên $0$ không phải một yên ngựa chặt, và @thm:ncvx-saddle-measure-zero không áp dụng được.
+Gradient là $(2x, 3y^2)$ và ma trận Hesse là $\operatorname{diag}(2, 6y)$. Tại $0$ gradient triệt tiêu và ma trận Hesse $\operatorname{diag}(2, 0)$ nửa xác định dương, nên $0$ là điểm dừng bậc hai. Vì $f(0, y) = y^3 < 0$ với $y < 0$, nó không phải điểm cực tiểu địa phương. Trên dải, các trị riêng của ma trận Hesse nằm trong $[-1, 2]$, nên $L = 2$ và $t = \frac14 < 1/L$. Một bước biến $(x, y)$ thành $(\frac12 x, y - \frac34 y^2)$. Với $0 < y \le \frac16$, $y^+ = y(1 - \frac34 y)$ nằm trong $(0, y)$, nên $y_k$ giảm về điểm bất động duy nhất $0$, và các điểm lặp hội tụ về $0$. Vậy mọi điểm xuất phát với $0 \le y_0 \le \frac16$ đều hội tụ về $0$, một tập có diện tích dương. (Một điểm xuất phát với $y_0 < 0$ có $y^+ < y$, và các điểm lặp rời khỏi dải về phía dưới.) Giả thiết không được thỏa mãn là $\lambda_{\min}(\nabla^2 f(0)) < 0$. Trị riêng nhỏ nhất bằng $0$, nên $0$ không phải một yên ngựa ngặt, và @thm:ncvx-saddle-measure-zero không áp dụng được.
 :::
 
 ::: answer chk:ncvx-escape
@@ -25,7 +25,7 @@ Gradient là $(2x, 3y^2)$ và ma trận Hesse là $\operatorname{diag}(2, 6y)$. 
 :::
 
 ::: answer chk:ncvx-hard
-Ma trận thứ nhất cho $x^{\mathsf T} D x = (x_1 - x_2)^2 \ge 0$ với mọi $x$, nên nó nửa xác định dương và đồng dương. Ma trận thứ hai cho $x_1^2 - 6x_1x_2 + x_2^2$, bằng $-4$ tại $x = (1, 1)$, nên nó không đồng dương. Với thuật toán Piyavskii, $f(0) = f(1) = \frac12$, và răng cưa sau hai lần tính giá trị là $\ell_2(x) = \max(\frac12 - 2x, \frac12 - 2(1 - x))$. Theo @eq:ncvx-sawtooth-min điểm thấp nhất của nó là $x = \frac12$, với $\ell_2 = \frac12 - 1 = -\frac12$. Điểm thứ ba là $\frac12$, tại đó $f = 0$. Bây giờ cả hai khoảng có giá trị nhỏ nhất $0 - \frac12 = -\frac14$ theo @eq:ncvx-sawtooth-min, và hiệu $0 - (-\frac14)$ lớn hơn $\varepsilon$ với mọi $\varepsilon$ nhỏ. Phương pháp tiếp tục chạy, dù nó đã tìm được điểm cực tiểu: với $L = 2$, gấp đôi độ dốc của $f$, các hình nón nằm hẳn dưới đồ thị.
+Ma trận thứ nhất cho $x^{\mathsf T} D x = (x_1 - x_2)^2 \ge 0$ với mọi $x$, nên nó nửa xác định dương và đồng dương. Ma trận thứ hai cho $x_1^2 - 6x_1x_2 + x_2^2$, bằng $-4$ tại $x = (1, 1)$, nên nó không đồng dương. Với thuật toán Piyavskii, $f(0) = f(1) = \frac12$, và răng cưa sau hai lần tính giá trị là $\ell_2(x) = \max(\frac12 - 2x, \frac12 - 2(1 - x))$. Theo @eq:ncvx-sawtooth-min điểm thấp nhất của nó là $x = \frac12$, với $\ell_2 = \frac12 - 1 = -\frac12$. Điểm thứ ba là $\frac12$, tại đó $f = 0$. Bây giờ cả hai khoảng có giá trị nhỏ nhất $\frac14 - \frac12 = -\frac14$ theo @eq:ncvx-sawtooth-min, và hiệu $0 - (-\frac14)$ lớn hơn $\varepsilon$ với mọi $\varepsilon$ nhỏ. Phương pháp tiếp tục chạy, dù nó đã tìm được điểm cực tiểu: với $L = 2$, gấp đôi độ dốc của $f$, các hình nón nằm hẳn dưới đồ thị.
 :::
 
 ::: answer chk:ncvx-benign
@@ -74,7 +74,7 @@ Vậy $\frac12 f'(x)^2 \ge \frac12 (x/2)^2 = x^2/8 \ge f(x)/32$, và $f_{\inf} =
 ::: solution exr:ncvx-factorization
 1. $\nabla f = 2(uv - 1)(v, u)$. Gradient triệt tiêu khi $uv = 1$, hoặc khi $u = v = 0$. Các điểm của hypebol có $f = 0$ và là các điểm cực tiểu toàn cục. Tại gốc tọa độ $f = 1$, trong khi $f(s, s) = (s^2 - 1)^2 < 1$ với $s \ne 0$ nhỏ, nên gốc tọa độ không phải điểm cực tiểu địa phương. Vậy mọi điểm cực tiểu địa phương đều là toàn cục.
 2. Các đạo hàm bậc hai là $f_{uu} = 2v^2$, $f_{vv} = 2u^2$ và $f_{uv} = 4uv - 2$. Trên $uv = 1$ ma trận Hesse có các hàng $(2v^2, 2)$ và $(2, 2u^2)$, tức là $2 (v, u)(v, u)^{\mathsf T}$, có hạng $1$. Nó suy biến vì $f$ là hằng dọc theo hypebol: đường cong $(u e^s, v e^{-s})$ có tiếp tuyến $(u, -v)$, và ma trận Hesse biến vectơ này thành $2(v, u)(vu - uv) = 0$. Tại gốc tọa độ ma trận Hesse có các hàng $(0, -2)$ và $(-2, 0)$, như trong bài.
-3. Tại $(s, -s)$, $uv - 1 = -(s^2 + 1)$ và $\nabla f = 2(s^2 + 1)(s, -s)$. Vậy bước cho $(s, -s)(1 - 2t(1 + s^2))$, vẫn nằm trên đường thẳng, với $s^+ = s (1 - 2t(1 + s^2))$. Nếu $0 < t < 1/(1 + s_0^2)$, hệ số nằm trong $(-1, 1)$ tại $s_0$. Khi đó $\lvert s_1 \rvert < \lvert s_0 \rvert$, điều kiện lại đúng tại $s_1$, và độ lớn của hệ số luôn không vượt quá $c = \max(\lvert 1 - 2t(1 + s_0^2) \rvert, \lvert 1 - 2t \rvert) < 1$. Vậy $s_k \to 0$ theo cấp số nhân. Nếu $s_0 \ne 0$ và $t = 1/(1 + s_0^2)$, hệ số bằng $-1$, và các điểm lặp luân phiên giữa $(s_0, -s_0)$ và $(-s_0, s_0)$. Nếu $t > 1/(1 + s_0^2)$, hệ số nhỏ hơn $-1$, $\lvert s \rvert$ tăng, hệ số càng rời xa $0$, và các điểm lặp phân kỳ.
+3. Tại $(s, -s)$, $uv - 1 = -(s^2 + 1)$ và $\nabla f = 2(s^2 + 1)(s, -s)$. Vậy bước cho $(s, -s)(1 - 2t(1 + s^2))$, vẫn nằm trên đường thẳng, với $s^+ = s (1 - 2t(1 + s^2))$. Nếu $0 < t < 1/(1 + s_0^2)$, hệ số nằm trong $(-1, 1)$ tại $s_0$. Khi đó $\lvert s_1 \rvert \le \lvert s_0 \rvert$, điều kiện lại đúng tại $s_1$, và độ lớn của hệ số luôn không vượt quá $c = \max(\lvert 1 - 2t(1 + s_0^2) \rvert, \lvert 1 - 2t \rvert) < 1$. Vậy $s_k \to 0$ theo cấp số nhân. Nếu $s_0 \ne 0$ và $t = 1/(1 + s_0^2)$, hệ số bằng $-1$, và các điểm lặp luân phiên giữa $(s_0, -s_0)$ và $(-s_0, s_0)$. Nếu $s_0 \ne 0$ và $t > 1/(1 + s_0^2)$, hệ số nhỏ hơn $-1$, $\lvert s \rvert$ tăng, hệ số càng rời xa $0$, và các điểm lặp phân kỳ. Nếu $s_0 = 0$, các điểm lặp ở nguyên tại gốc tọa độ với mọi $t$.
 4. $(cu)(v/c) = uv$. Với $r = 1$ ma trận $G$ là số $c$, và $V G^{-\mathsf T} = v/c$.
 :::
 
@@ -140,7 +140,7 @@ $$ \frac{\lvert f(x) \rvert^\theta}{\lvert f'(x) \rvert} = \frac{\lvert x \rvert
 ::: solution exr:ncvx-murty-kabadi
 1. Cho $x \ge 0$ với $x \ne 0$, và $s = x_1 + \dots + x_n > 0$. Khi đó $x/s$ nằm trong đơn hình và $x^{\mathsf T} D x = s^2 (x/s)^{\mathsf T} D (x/s)$, hai vế cùng dấu. Tại $x = 0$ dạng toàn phương bằng $0$. Đơn hình là compact, nên giá trị nhỏ nhất tồn tại, và $D$ đồng dương khi và chỉ khi giá trị này ít nhất là $0$.
 2. Các vectơ $(1, 0)$ và $(0, 1)$ cho $a \ge 0$ và $c \ge 0$. Nếu $b \ge 0$, mọi số hạng của $a x_1^2 + 2b x_1 x_2 + c x_2^2$ đều không âm với $x \ge 0$. Nếu $-\sqrt{ac} \le b < 0$, dạng toàn phương bằng $(\sqrt a \, x_1 - \sqrt c \, x_2)^2 + 2(b + \sqrt{ac}) x_1 x_2 \ge 0$. Ngược lại, cho $b < -\sqrt{ac}$. Nếu $a, c > 0$, điểm $x = (\sqrt c, \sqrt a)$ cho $2\sqrt{ac}(\sqrt{ac} + b) < 0$. Nếu $a = 0$, điểm $(s, 1)$ cho $2bs + c < 0$ với $s$ lớn, và trường hợp $c = 0$ cũng tương tự.
-3. Dạng toàn phương là liên tục. Nếu $x^{\mathsf T} D x < 0$ với $x \ge 0$, mọi $y \ge 0$ đủ gần $x$ đều có $y^{\mathsf T} D y < 0$, và có một $y$ như vậy với các thành phần hữu tỉ. Với một $y$ hữu tỉ, số $y^{\mathsf T} D y$ được tính chính xác bằng số học hữu tỉ, trong thời gian đa thức theo kích thước của $D$ và $y$. Vậy chỉ một vectơ là đủ để chứng minh $D$ không đồng dương. Murty và Kabadi chứng minh rằng việc quyết định xem một vectơ như vậy có tồn tại hay không là NP-khó. Từ một trường hợp của bài toán tổng tập con, họ xây dựng một ma trận nguyên không đồng dương khi và chỉ khi trường hợp đó có nghiệm. Chứng nhận thì dễ kiểm tra, nhưng khó tìm.
+3. Dạng toàn phương là liên tục. Nếu $x^{\mathsf T} D x < 0$ với $x \ge 0$, mọi $y \ge 0$ đủ gần $x$ đều có $y^{\mathsf T} D y < 0$, và có một $y$ như vậy với các thành phần hữu tỉ. Với một $y$ hữu tỉ, số $y^{\mathsf T} D y$ được tính chính xác bằng số học hữu tỉ, trong thời gian đa thức theo kích thước của $D$ và $y$. Vậy chỉ một vectơ là đủ để chứng minh $D$ không đồng dương. Murty và Kabadi chứng minh rằng việc quyết định xem một vectơ như vậy có tồn tại hay không là NP-khó. Từ một trường hợp của bài toán tổng tập con, họ xây dựng một ma trận nguyên không đồng dương khi và chỉ khi trường hợp đó có nghiệm. Chứng chỉ thì dễ kiểm tra, nhưng khó tìm.
 :::
 
 ::: solution exr:ncvx-random-starts-compute

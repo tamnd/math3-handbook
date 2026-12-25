@@ -1,7 +1,7 @@
 ---
 title: Tìm kiếm theo chiều sâu và cầu
 source: content/D1-discrete-mathematics/10-connectivity/04-depth-first-search.md
-source_hash: "33bcdcfc"
+source_hash: "85b2c14e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cách viết ngắn nhất của tìm kiếm theo chiều sâu là một hàm t�
 2. $\quad$ đánh dấu $u$ là đã thấy
 3. $\quad$ với mỗi đỉnh kề $v$ của $u$ chưa được thấy:
 4. $\quad\quad$ đặt $\mathrm{parent}(v) = u$ và gọi $\mathrm{visit}(v)$
+:::
+
+::: lean alg:dfs
 :::
 
 ```go file=examples/D1/dfs/dfs.go region=dfs
@@ -63,6 +66,9 @@ Có những cạnh giữ cho đồ thị gắn kết nhiều hơn những cạnh
 Một cạnh $e$ của một đồ thị $G$ là một **cầu** khi $G - e$ có nhiều thành phần hơn $G$.
 :::
 
+::: lean def:bridge
+:::
+
 Theo chứng minh của @prop:conn-edges-components, việc bỏ đi một cạnh làm tăng số thành phần nhiều nhất 1. Vì vậy một cầu $uv$ tách một thành phần thành đúng hai thành phần, một chứa $u$ và một chứa $v$.
 
 ::: proposition prop:conn-bridge-cycle (Cầu và chu trình)
@@ -73,6 +79,9 @@ Một cạnh $e = uv$ là một cầu khi và chỉ khi không có chu trình n�
 Giả sử có một chu trình chứa $e$. Phần còn lại của chu trình là một đường đi từ $u$ tới $v$ trong $G - e$. Mỗi hành trình của $G$ dùng $e$ có thể đi theo đường đi này thay vào đó, nên quan hệ đi tới được của $G - e$ trùng với quan hệ đi tới được của $G$, và $e$ không phải là một cầu.
 
 Giả sử $e$ không phải là một cầu. Khi đó $u$ và $v$ nằm trong cùng một thành phần của $G - e$, vì chúng nằm trong cùng một thành phần của $G$ và các thành phần của $G$ vẫn còn nguyên vẹn. Vì vậy $G - e$ có một đường đi $(v, \dots, u)$ từ $v$ tới $u$. Cùng với cạnh $uv$, nó là một chu trình: các đỉnh của nó đôi một khác nhau, và độ dài của nó ít nhất là 3, vì đường đi không dùng $e$ nên có độ dài ít nhất là 2.
+:::
+
+::: lean prop:conn-bridge-cycle
 :::
 
 Một đồ thị mà mọi bậc đều chẵn thì không có cầu: trong @exr:conn-bridge-even bạn chứng minh điều này bằng cách đếm các bậc lẻ trong hai phần. Một mạng lưới đường sá không có cầu vẫn hoạt động khi bất kỳ một con đường nào bị đóng.

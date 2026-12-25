@@ -76,6 +76,9 @@ example {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω} {X Y : Ω → ℝ}
 ```
 :::
 
+::: lean exr:jd-lean-covariance
+:::
+
 ::: exercise exr:jd-bertrand-sim {level=2 compute=true}
 This exercise uses the package `examples/P1/bertrand`.
 

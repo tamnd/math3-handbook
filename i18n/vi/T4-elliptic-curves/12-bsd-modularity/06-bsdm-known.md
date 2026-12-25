@@ -1,16 +1,16 @@
 ---
 title: "Những gì đã được chứng minh"
 source: content/T4-elliptic-curves/12-bsd-modularity/06-bsdm-known.md
-source_hash: "ea9537ff"
+source_hash: "02149837"
 translator: agent
 reviewed_by: ""
 ---
 
-Giả thuyết còn mở, nhưng một số phần của nó đã là định lý. Chúng cần định lý modula, hoặc với các đường cong có phép nhân phức thì cần lý thuyết cũ hơn về các đặc trưng Hecke. Mục này liệt kê chúng mà không chứng minh.
+Giả thuyết chưa được chứng minh trong trường hợp tổng quát, nhưng một số phần của nó đã là định lý. Chúng cần định lý modula, hoặc với các đường cong có phép nhân phức thì cần lý thuyết cũ hơn về các đặc trưng Hecke. Mục này liệt kê chúng mà không chứng minh. Một bản thảo của OpenAI, đề ngày 7 tháng 10 năm 2026, tuyên bố dạng mạnh cho mỗi đường cong mà nhóm Selmer lũy thừa $q$ có đối hạng $0$ hoặc $1$ với một số nguyên tố $q$ nào đó [@openai2026o]. Nếu Ш$(E)$ hữu hạn, đối hạng này bằng hạng của $E(\mathbb{Q})$. Bản thảo không tuyên bố gì khi đối hạng ít nhất là 2. Vào lúc viết sách, nó chưa được bình duyệt, và chương này không dùng đến nó.
 
 ## Hạng giải tích 0 và 1
 
-Kết quả đầu tiên đến với các đường cong có phép nhân phức của Chương 10. Năm 1977, Coates và Wiles chứng minh rằng nếu $E$ có phép nhân phức và $L(E, 1) \ne 0$, thì $E(\mathbb{Q})$ hữu hạn [@coates1977]. Với $y^2 = x^3 - x$, đường cong có phép nhân phức bởi $\mathbb{Z}[i]$, chương trình cho $L(E, 1) = 0.6555143886$. Giá trị này cách xa 0, và một chặn sai số như trong @prop:bsdm-37-check làm cho điều đó chặt chẽ. Vậy hạng bằng 0, điều mà Fermat đã biết bằng phép xuống thang: 1 không là số đồng dư (@thm:cnum-congruent-rank). Trường hợp tổng quát với hạng giải tích không quá 1 đến mười năm sau.
+Kết quả đầu tiên đến với các đường cong có phép nhân phức của Chương 10. Năm 1977, Coates và Wiles chứng minh rằng nếu $E$ có phép nhân phức và $L(E, 1) \ne 0$, thì $E(\mathbb{Q})$ hữu hạn [@coates1977]. Với $y^2 = x^3 - x$, đường cong có phép nhân phức bởi $\mathbb{Z}[i]$, chương trình cho $L(E, 1) = 0.6555143886$. Giá trị này cách xa 0, và một cận sai số như trong @prop:bsdm-37-check làm cho điều đó chặt chẽ. Vậy hạng bằng 0, điều mà Fermat đã biết bằng phép xuống thang: 1 không là số đồng dư (@thm:cnum-congruent-rank). Trường hợp tổng quát với hạng giải tích không quá 1 đến mười năm sau.
 
 ::: theorem thm:bsdm-gross-zagier-kolyvagin (Gross-Zagier và Kolyvagin)
 Cho $E$ là một đường cong eliptic trên $\mathbb{Q}$ với $r_{\mathrm{an}} \le 1$. Khi đó hạng của $E(\mathbb{Q})$ bằng $r_{\mathrm{an}}$, và Ш$(E)$ hữu hạn.

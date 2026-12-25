@@ -1,7 +1,7 @@
 ---
 title: Nhìn lại định lý Cayley
 source: content/F6-category-theory/04-yoneda/01-yon-cayley.md
-source_hash: "9f59478c"
+source_hash: "971f31ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ \sigma(k) = \sigma(\rho_k(1)) = \rho_k(\sigma(1)) = g k = \lambda_g(k) . $$
 Vậy $\sigma = \lambda_g$, và $g$ được xác định bởi $\sigma$ dưới dạng $\sigma(1)$. Kết hợp với định lý Cayley, $g \mapsto \lambda_g$ là một đẳng cấu từ $G$ lên nhóm các song ánh này.
 :::
 
+::: lean thm:yon-cayley
+:::
+
 Chứng minh tìm ra $\sigma$ từ một giá trị, $\sigma(1)$, vì các phép nhân phải đưa $1$ đến mọi phần tử. Bước này là cốt lõi của bổ đề Yoneda.
 
 ## Tập sắp thứ tự bộ phận
@@ -36,6 +39,9 @@ Cho $P$ là một tập sắp thứ tự bộ phận. Với mọi $x, x' \in P$,
 
 ::: proof
 Cho $x \le x'$. Nếu $y \le x$ thì $y \le x'$ theo tính bắc cầu, nên $\mathord{\downarrow} x \subseteq \mathord{\downarrow} x'$. Ngược lại, $x \in \mathord{\downarrow} x$ vì $x \le x$, nên $\mathord{\downarrow} x \subseteq \mathord{\downarrow} x'$ cho $x \le x'$. Ánh xạ này là đơn ánh, vì $\mathord{\downarrow} x = \mathord{\downarrow} x'$ cho $x \le x'$ và $x' \le x$, và do đó $x = x'$.
+:::
+
+::: lean prop:yon-down-sets
 :::
 
 @fig:yon-down-sets cho thấy các ước của $12$, sắp thứ tự theo quan hệ chia hết (@ex:cat-divisors). Tập sắp thứ tự bộ phận này có $10$ tập dưới. Sáu trong số đó có dạng $\mathord{\downarrow} x$, còn bốn tập kia, chẳng hạn $\{1, 2, 3\}$, thì không.

@@ -1,0 +1,11 @@
+key: mitchell1973
+type: article
+authors: [Barry Mitchell]
+title: The cohomological dimension of a directed set
+journal: Canadian Journal of Mathematics
+volume: 25
+year: 1973
+pages: 233-238
+doi: 10.4153/CJM-1973-023-0
+open: true
+note: Proves that a directed set whose smallest cofinal subset has the cardinal number aleph_n has cohomological dimension n + 1, over every nonzero ring.

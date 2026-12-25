@@ -61,6 +61,9 @@ $$ \frac{1}{k+1} \le \ln(k+1) - \ln k \le \frac{1}{k} . $$
 Add the right inequalities for $k = 1, \dots, n$. The differences of logarithms telescope to $\ln(n+1) - \ln 1 = \ln(n+1)$, so $\ln(n+1) \le H_n$. Add the left inequalities for $k = 1, \dots, n - 1$. This gives $H_n - 1 \le \ln n$.
 :::
 
+::: lean prop:harmonic-log
+:::
+
 For example, $H_{10^6}$ lies between $\ln(10^6 + 1) \approx 13.82$ and $1 + 13.82 = 14.82$; its value is about 14.39. Chapter 15 found that the coupon collector needs $n H_n$ boxes on average, so this number is $n \ln n + O(n)$. A sum like $\sum_{k=1}^n 1/k$ also appears when an algorithm does $n/k$ steps in its $k$-th round: the total is $n H_n = \Theta(n \log n)$.
 
 ## Factorials

@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị tương tự"
 source: content/C5-data-analysis/09-spectral-clustering/02-spc-graphs.md
-source_hash: "26e1250a"
+source_hash: "66a9cec7"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Phân cụm phổ làm việc trên một đồ thị. Khi dữ liệu là các 
 ::: definition def:spc-similarity-graph (Đồ thị tương tự)
 Một **đồ thị tương tự** trên tập đỉnh $V = \{1, \dots, n\}$ là một ma trận đối xứng $W = (w_{ij})$ với $w_{ij} \ge 0$ và $w_{ii} = 0$. Các đỉnh $i$ và $j$ được nối bởi một cạnh có trọng số $w_{ij}$ khi $w_{ij} > 0$. Bậc của $i$ là $d_i = \sum_j w_{ij}$, và $D = \operatorname{diag}(d_1, \dots, d_n)$. Với các tập $A, B \subseteq V$,
 $$ w(A, B) = \sum_{i \in A} \sum_{j \in B} w_{ij}, \qquad \operatorname{vol} A = \sum_{i \in A} d_i = w(A, V) . $$
+:::
+
+::: lean def:spc-similarity-graph
 :::
 
 Một đồ thị không có trọng số là trường hợp $w_{ij} \in \{0, 1\}$, và khi đó $W$ là ma trận kề và $d_i$ là số láng giềng. Thể tích đo kích thước của một tập bằng các cạnh của nó, không phải bằng các đỉnh của nó. $\operatorname{vol} V = \sum_i d_i$ bằng hai lần tổng trọng số của các cạnh, và $w(A, A)$ đếm mỗi cạnh nằm trong $A$ hai lần. Với phần bù $\bar A = V \setminus A$, ta có $\operatorname{vol} A = w(A, A) + w(A, \bar A)$. Trọng số $w(A, \bar A)$ là lát cắt giữa $A$ và $\bar A$. Ta giả sử $d_i > 0$ với mọi $i$, vì một đỉnh không có cạnh nào thì không có chỗ trong nhóm nào cả.

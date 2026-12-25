@@ -10,6 +10,9 @@ When the naive matcher fails at a shift, the letters that matched are a prefix o
 A **border** of a word $w$ is a word that is a proper prefix of $w$ and also a suffix of $w$.
 :::
 
+::: lean def:str-border
+:::
+
 The empty word is a border of every nonempty word, and the empty word itself has no border. The word abacaba has the borders aba, a and $\varepsilon$. The word abcd has only $\varepsilon$. A word of length $n$ with a border of length $k$ overlaps itself when shifted by $n - k$ places. @fig:str-borders shows the borders of a longer word.
 
 ::: figure fig:str-borders {fig=d12-str-borders width=0.85}
@@ -26,12 +29,18 @@ For a nonempty word $w$ let $\beta(w)$ be its longest border. The borders of $w$
 Each word in the chain is a border of the one before it, and the relation is transitive: a prefix of a prefix is a prefix, and a suffix of a suffix is a suffix. So each word in the chain is a border of $w$. Conversely let $u$ be a border of $w$. We show by induction on $|w|$ that $u$ is in the chain. If $u = \beta(w)$ this holds. Otherwise $|u| < |\beta(w)|$, and $u$ is a border of $\beta(w)$ by the remark above. The chain of $\beta(w)$ is the chain of $w$ without its first term. By induction $u$ is in it.
 :::
 
+::: lean prop:str-border-chain
+:::
+
 ## The prefix function
 
 The matcher needs the borders of all prefixes of the pattern. By the proposition it is enough to store the length of the longest one.
 
 ::: definition def:str-prefix-function (Prefix function)
 The **prefix function** of a pattern $p$ of length $m$ is the function $\pi$ on $\{1, \dots, m\}$ such that $\pi(q)$ is the length of the longest border of the prefix $p[0:q]$.
+:::
+
+::: lean def:str-prefix-function
 :::
 
 So $0 \le \pi(q) < q$ and $\pi(1) = 0$. For $p = \text{ababaca}$ the values $\pi(1), \dots, \pi(7)$ are $0, 0, 1, 2, 3, 0, 1$. For instance $\pi(5) = 3$, since ababa has the borders aba, a and $\varepsilon$. By @prop:str-border-chain the border lengths of $p[0:q]$ are $\pi(q)$, $\pi(\pi(q))$, and so on down to 0. We write $\pi^*(q)$ for this set of lengths.
@@ -67,7 +76,7 @@ At the start of the loop for $q$, the variable $k$ holds $\pi(q - 1)$, the longe
 
 The inner loop can run many times for one $q$. For $p = a^{m-1}b$ it runs $m - 2$ times at $q = m$, when the letter b is added after a long run of a. The total over all $q$ is still small.
 
-::: proposition prop:str-prefix-function-linear (The prefix function in linear time)
+::: proposition prop:str-prefix-function-linear (The prefix function in linear time) {lean="none: this library has the prefix function, but not the program that computes it with a count of its steps"}
 @alg:str-prefix-function runs the loop of line 3 at most $m - 1$ times in total. So it computes $\pi$ in $O(m)$ steps.
 :::
 

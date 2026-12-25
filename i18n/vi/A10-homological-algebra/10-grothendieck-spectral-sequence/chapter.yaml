@@ -1,0 +1,9 @@
+title: "Dãy phổ Grothendieck"
+budget: 29
+concepts: [cartan-eilenberg-resolution, hyperderived-functor, grothendieck-spectral-sequence, lyndon-hochschild-serre-sequence, inflation-restriction-sequence, transgression-map, hopf-formula, leray-spectral-sequence, cech-complex-cover, cech-to-derived-spectral-sequence]
+figures: [a10-grss-opening, a10-grss-resolution, a10-grss-two-pages, a10-grss-lhs, a10-grss-s3, a10-grss-inflation, a10-grss-transgression, a10-grss-hopf, a10-grss-fibers, a10-grss-cover]
+sources: [schur1904, hopf1942a, leray1946, lyndon1948, hochschildserre1953, cartaneilenberg1956, grothendieck1957, godement1958, evens1961, brown1982, weibel1994, totaro1996, weibel1999, mathlib2026]
+source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/chapter.yaml
+source_hash: "58c519e5"
+translator: agent
+reviewed_by: ""

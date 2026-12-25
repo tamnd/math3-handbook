@@ -12,10 +12,16 @@ $$ Y_{ijl} = \mu + \alpha_i + \beta_j + \gamma_{ij} + \varepsilon_{ijl} , \qquad
 where the $\varepsilon_{ijl}$ are independent $\mathcal{N}(0, \sigma^2)$ and $\sum_i \alpha_i = \sum_j \beta_j = 0$, $\sum_i \gamma_{ij} = 0$ for each $j$, $\sum_j \gamma_{ij} = 0$ for each $i$. The analysis of this model is **two-way analysis of variance**. A design with the same number of units in every cell is **balanced**.
 :::
 
+::: lean def:anova-two-way-model
+:::
+
 The $\alpha_i$ and $\beta_j$ are the main effects. The cell mean is $\mu_{ij} = \mu + \alpha_i + \beta_j + \gamma_{ij}$.
 
 ::: definition def:anova-interaction (Interaction)
 The **interaction** of the cell $(i, j)$ is $\gamma_{ij} = \mu_{ij} - \overline{\mu}_{i\cdot} - \overline{\mu}_{\cdot j} + \overline{\mu}_{\cdot\cdot}$, where a dot is a mean over that index. The factors interact when some $\gamma_{ij} \ne 0$.
+:::
+
+::: lean def:anova-interaction
 :::
 
 Without interaction, the effect of a change of variety is the same under each plan, and the lines of cell means against $j$ are parallel (@fig:anova-interaction).
@@ -38,6 +44,9 @@ In a balanced design, $\operatorname{SST} = \operatorname{SSA} + \operatorname{S
 Write $Y_{ijl} - \overline{Y} = r_i + c_j + g_{ij} + e_{ijl}$ with $r_i = \overline{Y}_{i\cdot\cdot} - \overline{Y}$, $c_j = \overline{Y}_{\cdot j\cdot} - \overline{Y}$, $g_{ij} = \overline{Y}_{ij\cdot} - \overline{Y}_{i\cdot\cdot} - \overline{Y}_{\cdot j\cdot} + \overline{Y}$ and $e_{ijl} = Y_{ijl} - \overline{Y}_{ij\cdot}$. As vectors of $\mathbb{R}^{abn}$ these four parts are orthogonal. For example, $\sum_{i,j,l} r_ic_j = n(\sum_i r_i)(\sum_j c_j) = 0$, because the design is balanced and $\sum_i r_i = 0$. Also $\sum_{i,j,l} r_ig_{ij} = n\sum_i r_i\sum_j g_{ij} = 0$, because each row of $g$ adds to 0. The part $e$ adds to 0 in each cell, and the other three are constant on the cells. The squared lengths are the four sums of squares, and Pythagoras gives the sum.
 
 The four parts are the projections of $\mathbf{Y}$ onto four orthogonal subspaces. Their dimensions are $a - 1$, $b - 1$, $(a - 1)(b - 1)$ and $ab(n - 1)$, from the number of free values under the sum conditions. If all $\alpha_i = 0$, the mean vector has a zero projection onto the row space. Then @thm:sdist-projection-chi-squared, applied to $\frac{\mathbf{Y} - \mathbb{E}\mathbf{Y}}{\sigma}$, makes $\frac{\operatorname{SSA}}{\sigma^2}$ and $\frac{\operatorname{SSE}}{\sigma^2}$ independent $\chi^2(a - 1)$ and $\chi^2(ab(n - 1))$. The ratio has the law of @def:sdist-f. The cases of $B$ and of the interaction are the same.
+:::
+
+::: lean thm:anova-two-way-decomposition
 :::
 
 ::: algorithm alg:anova-two-way (Two-way table)

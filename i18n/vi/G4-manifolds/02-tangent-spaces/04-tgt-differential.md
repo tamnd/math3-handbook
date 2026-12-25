@@ -1,7 +1,7 @@
 ---
 title: Vi phân trong tọa độ
 source: content/G4-manifolds/02-tangent-spaces/04-tgt-differential.md
-source_hash: "73ff970f"
+source_hash: "dfdc75c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một ánh xạ trơn biến đường cong thành đường cong, nên nó ph�
 ::: definition def:tgt-differential (Vi phân)
 Cho $F \colon M \to N$ là một ánh xạ trơn và $p \in M$. **Vi phân** của $F$ tại $p$ là ánh xạ $dF_p \colon T_pM \to T_{F(p)}N$ cho bởi
 $$ dF_p(v)(f) = v(f \circ F) \qquad \text{với } v \in T_pM , \ f \in C^\infty(N) . $$ {#eq:tgt-differential}
+:::
+
+::: lean def:tgt-differential
 :::
 
 Hàm $f \circ F$ trơn trên $M$ theo @prop:tgt-composition, nên vế phải có nghĩa. Ánh xạ $dF_p(v)$ tuyến tính theo $f$, và nó là một đạo hàm tại $F(p)$:
@@ -35,11 +38,14 @@ $$ d(G \circ F)_p(v)(f) = v(f \circ G \circ F) = dF_p(v)(f \circ G) = dG_{F(p)}\
 Ánh xạ đồng nhất cho $d(\mathrm{id})_p(v)(f) = v(f)$. Nếu $F$ có ánh xạ ngược trơn $F^{-1}$, áp dụng @eq:tgt-chain-rule cho $F^{-1} \circ F = \mathrm{id}_M$ và cho $F \circ F^{-1} = \mathrm{id}_N$.
 :::
 
+::: lean thm:tgt-chain-rule
+:::
+
 Hãy so sánh với quy tắc dây chuyền của N2, nơi chứng minh cần các ước lượng phần dư. Ở đây toàn bộ phần giải tích nằm trong @thm:tgt-basis, và quy tắc dây chuyền là một hệ quả hình thức của định nghĩa. Giải tích quay lại khi ta tính $dF_p$ trong tọa độ.
 
 Vi phân cũng tương thích với các tập con mở. Nếu $U \subseteq M$ mở thì $F|_U = F \circ \iota$, và $d(F|_U)_p = dF_p \circ d\iota_p$. Qua phép đồng nhất của @prop:tgt-open-subset, $d\iota_p$ là ánh xạ đồng nhất, nên $d(F|_U)_p = dF_p$. Ta có thể tính vi phân trên bất kỳ tập mở nào chứa $p$.
 
-::: corollary cor:tgt-dimension (Số chiều của không gian tiếp xúc)
+::: corollary cor:tgt-dimension (Số chiều của không gian tiếp xúc) {lean="none: chứng minh cần định lý về không gian tiếp xúc của không gian Euclid, mà thư viện này chưa phát biểu"}
 Cho $M$ là một đa tạp trơn $n$ chiều và $p \in M$. Khi đó $\dim T_pM = n$.
 :::
 
@@ -51,7 +57,7 @@ Cho $(U, \varphi)$ là một bản đồ trơn tại $p$. Theo @prop:tgt-composi
 
 Với một tập mở $U \subseteq \mathbb{R}^n$, ta đồng nhất $T_{\mathbf{a}}U$ với $\mathbb{R}^n$ theo @thm:tgt-basis: vectơ $\mathbf{v}$ đại diện cho đạo hàm $D_{\mathbf{v}}|_{\mathbf{a}}$. Qua phép đồng nhất này, $dF_{\mathbf{a}}$ là gì?
 
-::: proposition prop:tgt-jacobian (Vi phân là ma trận Jacobi)
+::: proposition prop:tgt-jacobian (Vi phân là ma trận Jacobi) {lean="none: thư viện này có không gian tiếp xúc như không gian các đạo hàm tại một điểm, nhưng không có kết quả này"}
 Cho $U \subseteq \mathbb{R}^n$ và $V \subseteq \mathbb{R}^m$ mở, và cho $F \colon U \to V$ trơn. Khi đó
 $$ dF_{\mathbf{a}}\Big( \frac{\partial}{\partial x^j}\Big|_{\mathbf{a}} \Big) = \sum_{i=1}^m \frac{\partial F^i}{\partial x^j}(\mathbf{a}) \, \frac{\partial}{\partial y^i}\Big|_{F(\mathbf{a})} . $$ {#eq:tgt-jacobian}
 Vậy trong các cơ sở gồm các đạo hàm riêng theo tọa độ, $dF_{\mathbf{a}}$ có [[jacobian-matrix|ma trận Jacobi]] $\big( \partial F^i/\partial x^j(\mathbf{a}) \big)$, và $dF_{\mathbf{a}}(D_{\mathbf{v}}) = D_{\mathbf{w}}$ với $\mathbf{w} = DF(\mathbf{a})\mathbf{v}$ cho bởi [[total-derivative|đạo hàm toàn phần]] của N2.
@@ -72,6 +78,9 @@ Một bản đồ biến điều này thành tọa độ trên $T_pM$. Cho $(U, 
 $$ \frac{\partial}{\partial x^i}\Big|_p = (d\varphi_p)^{-1}\Big( \frac{\partial}{\partial x^i}\Big|_{\varphi(p)} \Big) , \qquad i = 1, \dots, n . $$
 Chúng tác động lên một hàm $f$ xác định gần $p$ bằng các đạo hàm riêng của biểu diễn địa phương của nó:
 $$ \frac{\partial}{\partial x^i}\Big|_p f = \frac{\partial \hat{f}}{\partial x^i}\big( \varphi(p) \big) , \qquad \hat{f} = f \circ \varphi^{-1} . $$ {#eq:tgt-coordinate-vector}
+:::
+
+::: lean def:tgt-coordinate-vectors
 :::
 
 Công thức này suy ra từ @eq:tgt-differential với $F = \varphi^{-1}$, vì $(d\varphi_p)^{-1} = d(\varphi^{-1})_{\varphi(p)}$. Theo @cor:tgt-dimension và chứng minh của nó, các vectơ tiếp xúc tọa độ tại $p$ tạo thành một cơ sở của $T_pM$. Mỗi $v \in T_pM$ viết được là
@@ -106,7 +115,7 @@ Vậy ma trận của $dF_I$ là $\begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \end{p
 
 Hai bản đồ tại $p$ cho hai cơ sở của $T_pM$. Chúng liên hệ với nhau thế nào? Áp dụng @eq:tgt-differential-coordinates cho ánh xạ đồng nhất, với bản đồ $\varphi = (x^i)$ ở nguồn và $\tilde{\varphi} = (\tilde{x}^j)$ ở đích. Biểu diễn địa phương là ánh xạ chuyển $\tilde{\varphi} \circ \varphi^{-1}$.
 
-::: proposition prop:tgt-change-of-coordinates (Quy tắc đổi tọa độ)
+::: proposition prop:tgt-change-of-coordinates (Quy tắc đổi tọa độ) {lean="none: thư viện này có không gian tiếp xúc như không gian các đạo hàm tại một điểm, nhưng không có kết quả này"}
 Cho $(x^i)$ và $(\tilde{x}^j)$ là tọa độ của hai bản đồ trơn tại $p$. Khi đó
 $$ \frac{\partial}{\partial x^i}\Big|_p = \sum_{j=1}^n \frac{\partial \tilde{x}^j}{\partial x^i}(p) \, \frac{\partial}{\partial \tilde{x}^j}\Big|_p , $$ {#eq:tgt-change-basis}
 trong đó $\partial \tilde{x}^j/\partial x^i(p)$ là đạo hàm riêng của ánh xạ chuyển $\tilde{\varphi} \circ \varphi^{-1}$ tại $\varphi(p)$. Các thành phần của $v \in T_pM$ thay đổi theo
@@ -141,9 +150,12 @@ $$ \gamma'(t_0) = d\gamma_{t_0}\Big( \frac{d}{dt}\Big|_{t_0} \Big) \in T_{\gamma
 Nó tác động lên các hàm theo $\gamma'(t_0) f = (f \circ \gamma)'(t_0)$.
 :::
 
+::: lean def:tgt-velocity
+:::
+
 Trong một bản đồ $(x^i)$, đường cong có các thành phần $\hat{\gamma}^i = x^i \circ \gamma$, và @eq:tgt-differential-coordinates cho $\gamma'(t_0) = \sum_i (\hat{\gamma}^i)'(t_0) \, \partial/\partial x^i|_{\gamma(t_0)}$. Nếu $M$ là một tập mở của $\mathbb{R}^n$, đây là vectơ vận tốc thông thường của N1 và N2.
 
-::: proposition prop:tgt-velocity-derivation (Mỗi vectơ tiếp xúc là một vận tốc)
+::: proposition prop:tgt-velocity-derivation (Mỗi vectơ tiếp xúc là một vận tốc) {lean="none: thư viện này có không gian tiếp xúc như không gian các đạo hàm tại một điểm, nhưng không có kết quả này"}
 Cho $v \in T_pM$. Tồn tại một đường cong trơn $\gamma \colon (-\delta, \delta) \to M$ với $\gamma(0) = p$ và $\gamma'(0) = v$. Nếu $F \colon M \to N$ trơn thì $(F \circ \gamma)'(0) = dF_p(v)$.
 :::
 
@@ -157,7 +169,7 @@ Vậy lối thứ nhất của @sec:tgt-velocities cũng cho $T_pM$. Hai đườ
 
 Bây giờ ta so sánh $T_pM$ với không gian tiếp xúc của N2 khi $M$ là một tập trong $\mathbb{R}^N$. Ánh xạ bao hàm $\iota \colon M \to \mathbb{R}^N$ có vi phân $d\iota_p \colon T_pM \to T_p\mathbb{R}^N = \mathbb{R}^N$.
 
-::: proposition prop:tgt-level-set (Đạo hàm tại một điểm và vận tốc là một)
+::: proposition prop:tgt-level-set (Đạo hàm tại một điểm và vận tốc là một) {lean="none: thư viện này có không gian tiếp xúc như không gian các đạo hàm tại một điểm, nhưng không có kết quả này"}
 Cho $M \subseteq \mathbb{R}^N$ là một đa tạp trơn $n$ chiều có các bản đồ thỏa mãn các điều kiện của @lem:smf-ambient-charts. Nghĩa là, mỗi bản đồ ngược trơn khi xem là ánh xạ vào $\mathbb{R}^N$, và mỗi bản đồ là thu hẹp của một ánh xạ trơn trên một tập mở của $\mathbb{R}^N$. Khi đó $d\iota_p$ là đơn ánh, và ảnh của nó là không gian tiếp xúc $T_pM$ của tập $M$ theo nghĩa của N2 (@def:tangent-space-level-set). Nếu $M$ là tập mức $\mathbf{G} = \mathbf{c}$ của một ánh xạ trơn $\mathbf{G}$, và $p$ là một điểm chính quy của $\mathbf{G}$, thì ảnh này là $\ker D\mathbf{G}(p)$.
 :::
 

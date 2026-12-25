@@ -1,7 +1,7 @@
 ---
 title: Hàm phi Euler
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/05-euler-totient.md
-source_hash: "ead75906"
+source_hash: "826e0999"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ Sàng Eratosthenes ở F1 Chương 9 (@alg:sieve) liệt kê các số nguyên t
 1. Với mỗi $m \le n$, đặt $t(m) = m$.
 2. Với $p = 2, 3, \dots, n$: nếu $t(p) = p$ thì với mỗi bội $m$ của $p$ mà $m \le n$, thay $t(m)$ bởi $t(m) - t(m)/p$.
 3. Trả về $t$.
+:::
+
+::: lean alg:totient-sieve
 :::
 
 Vì sao thuật toán này đúng? Ngay trước khi xử lý $p$, ta có $t(m) = m \prod (1 - 1/q)$, với tích lấy trên các số nguyên tố $q < p$ chia hết $m$, nên $t(p) = p$ khi và chỉ khi không có số nguyên tố nào nhỏ hơn $p$ chia hết $p$, tức là khi $p$ là số nguyên tố. Khi một số nguyên tố $p$ chia hết $m$, số $t(m)$ vẫn chia hết cho $p$: nó bằng $(m / \prod q) \prod (q - 1)$, và $p$ chia hết $m / \prod q$. Vậy $t(m) - t(m)/p = t(m) (1 - 1/p)$ là một số nguyên, và các bước tính luôn chính xác. Đến cuối, mỗi ước nguyên tố của $m$ đã được dùng đúng một lần, và $t(m) = \varphi(m)$ theo @eq:ie-totient.

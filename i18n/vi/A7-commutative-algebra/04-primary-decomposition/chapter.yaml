@@ -1,0 +1,9 @@
+title: "Phân tích nguyên sơ"
+budget: 28
+concepts: [minimal-primary-decomposition, associated-prime, embedded-prime, isolated-component, symbolic-power, primary-submodule, irreducible-ideal]
+figures: [a7-pdec-opening, a7-pdec-two-decompositions, a7-pdec-staircase, a7-pdec-cone, a7-pdec-colon, a7-pdec-ass-supp, a7-pdec-zero-divisors, a7-pdec-three-lines, a7-pdec-tree, a7-pdec-dictionary]
+sources: [lasker1905, noether1921, macaulay1916, atiyahmacdonald1969, eisenbud1995, matsumura1986, mathlib2026]
+source: content/A7-commutative-algebra/04-primary-decomposition/chapter.yaml
+source_hash: "bf7b52bb"
+translator: agent
+reviewed_by: ""

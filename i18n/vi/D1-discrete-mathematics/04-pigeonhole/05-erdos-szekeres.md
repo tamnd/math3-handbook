@@ -1,7 +1,7 @@
 ---
 title: Định lý Erdős-Szekeres
 source: content/D1-discrete-mathematics/04-pigeonhole/05-erdos-szekeres.md
-source_hash: "071088a2"
+source_hash: "5b377183"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Mọi dãy gồm $N$ số thực đôi một khác nhau đều có một dãy co
 Đặt $r = \lceil \sqrt{N} \rceil - 1$. Khi đó $r < \sqrt{N}$, nên $r^2 + 1 \le N$. Áp dụng @thm:erdos-szekeres với $s = r$ cho $r^2 + 1$ số hạng đầu tiên: có một dãy con đơn điệu độ dài $r + 1 = \lceil \sqrt{N} \rceil$.
 :::
 
+::: lean cor:pig-monotone-sqrt
+:::
+
 ## Sắp xếp patience
 
 **Dãy con tăng dài nhất** của một dãy là một dãy con tăng có độ dài lớn nhất có thể. Có thể có nhiều dãy con như vậy, nhưng chúng đều có cùng độ dài. Các nhãn của Seidenberg tìm ra một dãy con như thế trong thời gian $O(N^2)$: mỗi $u_i$ đòi hỏi xem xét mọi vị trí ở bên trái nó. Một trò chơi bài làm tốt hơn.
@@ -62,6 +65,9 @@ Chia lần lượt các số hạng từ trái sang phải vào các chồng bà
 6. từ lá trên cùng của chồng cuối, đi theo các liên kết ngược, và xuất các số hạng theo thứ tự đảo lại
 :::
 
+::: lean alg:patience-sorting
+:::
+
 Với dãy $3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7$, trò chơi kết thúc với sáu chồng, các lá trên cùng từ trái sang phải là $1, 2, 3, 5, 7, 9$, và các liên kết ngược cho $1, 2, 3, 5, 8, 9$.
 
 ::: proposition prop:patience-sorting (Sắp xếp patience là đúng)
@@ -76,6 +82,9 @@ Gọi $L$ là số chồng lúc kết thúc. Mỗi chồng, đọc từ dưới 
 Khi $a_i$ được đặt lên chồng $j > 0$, liên kết ngược của nó trỏ tới một số hạng đứng trước trên chồng $j - 1$ và nhỏ hơn $a_i$. Bắt đầu từ lá trên cùng của chồng cuối và đi theo các liên kết. Chúng lần lượt qua các chồng $L - 1, L - 2, \dots, 0$, và mỗi bước đi tới một số hạng đứng trước và nhỏ hơn. Vậy các số hạng này, đọc theo thứ tự ngược lại, tạo thành một dãy con tăng độ dài $L$.
 
 Mỗi bước trong $N$ bước là một lần tìm kiếm nhị phân trong không quá $N$ lá trên cùng, tốn thời gian $O(\log N)$.
+:::
+
+::: lean prop:patience-sorting
 :::
 
 Chương trình chia các chồng theo đúng cách đó. Lát cắt `tops` giữ vị trí của các lá trên cùng, và `sort.Search` là phép tìm kiếm nhị phân.

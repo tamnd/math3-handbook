@@ -29,6 +29,9 @@ $$ \mathbb{P}\big(|\overline{X}_n - \mu| > \varepsilon\big) = \mathbb{P}\big(T_n
 The series $\sum_n \frac{1}{n^2}$ converges, so $\sum_n \mathbb{P}(|\overline{X}_n - \mu| > \varepsilon) < \infty$ for each $\varepsilon > 0$. By @lem:lln-fast-convergence, $\overline{X}_n \to \mu$ almost surely.
 :::
 
+::: lean thm:strong-law-fourth-moment
+:::
+
 Chebyshev's inequality would give the bound $\frac{\sigma^2}{n\varepsilon^2}$, and $\sum \frac1n$ diverges. The fourth moment buys the factor $\frac1n$ that makes the series converge. @fig:lln-borel-cantelli shows the mechanism for one run: the times $n$ at which the mean is outside the band $\mu \pm \varepsilon$ are finitely many.
 
 ::: figure fig:lln-borel-cantelli {fig=p1-borel-cantelli-strong width=1}
@@ -45,6 +48,9 @@ Let $A_1, A_2, \ldots$ be independent events with the same probability $p$, and 
 
 ::: proof
 Apply @thm:strong-law-fourth-moment to the indicators $X_i = \mathbf{1}_{A_i}$, with $\mu = p$ and $K = 1$.
+:::
+
+::: lean cor:lln-frequency
 :::
 
 In Chapter 1 we took the axioms of probability as rules for numbers that behave like frequencies. The corollary closes the circle: in the model built on these axioms, frequencies converge to probabilities. It does not prove that the real world obeys the model. It shows that the model is consistent with the experience it was built to describe.

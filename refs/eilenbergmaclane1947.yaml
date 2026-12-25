@@ -1,0 +1,12 @@
+key: eilenbergmaclane1947
+type: article
+authors: [Samuel Eilenberg, Saunders Mac Lane]
+title: Cohomology theory in abstract groups. I
+journal: Annals of Mathematics
+volume: 48
+number: 1
+year: 1947
+pages: 51-78
+doi: 10.2307/1969215
+open: false
+note: Develops the cohomology groups of a group by cochains, with cup products and the relation to group extensions. The second part, on extensions with a kernel that is not abelian, is on pages 326-341 of the same volume.

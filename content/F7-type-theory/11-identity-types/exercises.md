@@ -50,6 +50,9 @@ Prove @prop:idty-bool-equivs in type theory, with $\mathrm{Bool} \simeq \mathrm{
 Generalise @thm:idty-not-lean: let `α : Type` have an equivalence `e : α ≃ α` with `e ≠ Equiv.refl α`, and let `ua` satisfy `Equiv.cast (ua e) = e` for every `e`. Prove `False`, on paper and in Lean.
 :::
 
+::: lean exr:idty-not-lean-general
+:::
+
 ::: exercise exr:idty-groupoid-interpretation {level=4}
 Read [@hofmann1998]. For a closed type interpreted as a groupoid $G$, write the interpretation of $\mathrm{Id}$, of $\mathrm{refl}$ and of J, and check the computation rule of J. Then show that UIP fails for the universe.
 :::
@@ -70,6 +73,12 @@ With `idty -whnf`, compute `transport Nat (λ(n : Nat). Id Nat n n) 2 2 (Id.refl
 In Lean, define `transport P h u` by `Eq.rec` with the motive `fun x _ => P x`. Prove `transport P rfl u = u` by `rfl`, prove the second law of @prop:idty-transport, and show that `transport P h u = h ▸ u` holds by `rfl`.
 :::
 
+::: lean exr:idty-lean-transport
+:::
+
 ::: exercise exr:idty-lean-bool {level=2 lean=true}
 In Lean, use `Equiv.ext` and the theorem `bool_equivs` of Section 11.7 to prove `e.trans e = Equiv.refl Bool` for each `e : Bool ≃ Bool`. What does this say about the two loops of @fig:idty-bool?
+:::
+
+::: lean exr:idty-lean-bool
 :::

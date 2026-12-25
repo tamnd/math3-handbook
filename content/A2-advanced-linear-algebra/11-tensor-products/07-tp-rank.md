@@ -30,6 +30,9 @@ So the rank of $\langle 2, 2, 2 \rangle$ is at most 7.
 Expand each product and keep the entry of $A$ on the left in each term. For $C_{12}$, $M_3 + M_5 = A_{11}B_{12} - A_{11}B_{22} + A_{11}B_{22} + A_{12}B_{22} = A_{11}B_{12} + A_{12}B_{22}$, and @exr:tp-strassen-expand does the other three entries in the same way. No step changes the order of two factors, so the proof holds in every ring. Each $M_k$ is $u_k(A)\,v_k(B)$ for linear forms $u_k$ and $v_k$, and @eq:tp-strassen-sums writes $AB = \sum_{k=1}^{7} u_k(A)\, v_k(B)\, W_k$ for fixed matrices $W_k$ with entries $0$ and $\pm 1$. This is @eq:tp-bilinear-algorithm with $r = 7$.
 :::
 
+::: lean prop:tp-strassen
+:::
+
 @fig:tp-strassen-products draws the seven pure tensors $u_k \otimes v_k \otimes W_k$. The figure script checks that their sum is @eq:tp-matmul-tensor for $m = n = p = 2$, which is a second proof of @prop:tp-strassen.
 
 ::: figure fig:tp-strassen-products {fig=a2-tp-strassen-products width=1}
@@ -51,7 +54,7 @@ The Go function `Strassen` in `examples/A2/strassen/strassen.go` follows these s
 
 Count the operations for $n = 2^k$ and the cutoff $c = 1$. Let $T(n)$ be the number of additions, subtractions and multiplications of numbers. Step 5 makes 10 sums of blocks and step 6 makes 8, each of $(n/2)^2$ entries, so
 $$ T(1) = 1, \qquad T(n) = 7\,T(n/2) + 18 \left(\frac{n}{2}\right)^{2}. $$
-The solution is $T(n) = 7 n^{\log_2 7} - 6 n^2$. Since $\log_2 7 \approx 2.807$, this is $O(n^{2.81})$, against $2n^3 - n^2$ for the school method. The extra additions make Strassen's count the smaller one only above $n = 1024$, so a better plan is to stop at a cutoff. One step of Strassen's method with the school method below it takes $7\bigl(2(n/2)^3 - (n/2)^2\bigr) + 18(n/2)^2 = \tfrac74 n^3 + \tfrac{11}{4} n^2$ operations, fewer than $2n^3 - n^2$ as soon as $n > 15$.
+The solution is $T(n) = 7 n^{\log_2 7} - 6 n^2$. Since $\log_2 7 \approx 2.807$, this is $O(n^{2.81})$, against $2n^3 - n^2$ for the school method. The extra additions make Strassen's count the smaller one only from $n = 1024$ on, so a better plan is to stop at a cutoff. One step of Strassen's method with the school method below it takes $7\bigl(2(n/2)^3 - (n/2)^2\bigr) + 18(n/2)^2 = \tfrac74 n^3 + \tfrac{11}{4} n^2$ operations, fewer than $2n^3 - n^2$ as soon as $n > 15$.
 
 The count of operations is not the time. @fig:tp-strassen-speed shows the times of the two Go functions on one core, with the cutoff 64. Strassen's product is faster from $n = 1536$, and at $n = 2048$ it is 1.51 times faster, while the count of multiplications predicts $(8/7)^5 \approx 1.95$. Each sum of blocks in `Strassen` allocates a new matrix, and libraries that use the method do the sums in place.
 
@@ -61,13 +64,13 @@ Times of the school product `Plain` and of `Strassen` with the cutoff 64, from t
 
 ## The exponent of matrix multiplication
 
-::: definition def:tp-omega (Exponent of matrix multiplication)
-The **exponent of matrix multiplication** over a field $F$ is the number $\omega$, the infimum of all $\tau$ such that two $n \times n$ matrices over $F$ can be multiplied with $O(n^{\tau})$ additions, subtractions and multiplications in $F$.
+::: definition def:tp-omega (Exponent of matrix multiplication) {lean="none: the definition counts the arithmetic operations of an algorithm, and Mathlib has no model of algebraic algorithms and their cost"}
+The **exponent of matrix multiplication** over a field $F$ is the infimum $\omega$ of all $\tau$ such that two $n \times n$ matrices over $F$ can be multiplied with $O(n^{\tau})$ additions, subtractions and multiplications in $F$.
 :::
 
 The product has $n^2$ entries and each needs at least one operation, so $2 \le \omega \le 3$. Strassen's algorithm gives $\omega \le \log_2 7$. The same proof works for every bilinear algorithm.
 
-::: theorem thm:tp-rank-omega (Rank bounds the exponent)
+::: theorem thm:tp-rank-omega (Rank bounds the exponent) {lean="none: the statement uses the exponent of matrix multiplication, which needs a model of algorithms and their cost that Mathlib does not have"}
 If the tensor $\langle m, m, m \rangle$ has rank at most $r$, then $\omega \le \log_m r$.
 :::
 
@@ -79,10 +82,10 @@ Since $r \ge m^2$, this gives $C(k) \le (1 + sk)\, r^k = (1 + s \log_m n)\, n^{\
 
 This turns a question about all sizes $n$ into a question about the rank of fixed tensors. The rank of $\langle 2, 2, 2 \rangle$ is exactly 7 [@winograd1971]. The rank of $\langle 3, 3, 3 \rangle$ is not known, and a rank of 21 or less would beat $\log_2 7$.
 
-The bounds on $\omega$ after 1979 use tensors that are limits of tensors of small rank, like the tensor $t$ of @eq:tp-w-tensor. @fig:tp-omega-bounds shows the record by year. The bound $\omega < 2.3755$ of Coppersmith and Winograd from 1990 stood for twenty years, and the bound $\omega < 2.371552$ is from 2024 [@vassilevskawilliams2024]. Whether $\omega = 2$ is open.
+The bounds on $\omega$ after 1979 use tensors that are limits of tensors of small rank, like the tensor $t$ of @eq:tp-w-tensor. @fig:tp-omega-bounds shows the record by year. The bound $\omega < 2.3755$ of Coppersmith and Winograd from 1990 stood for twenty years. The best published bound as of December 2026 is $\omega < 2.371339$, from 2025 [@almanduan2025]. With the same method, preprints of 2026 lower only the later digits, for example to $2.371177$ [@dupont2026]. It is a conjecture that $\omega = 2$. Two preprints of OpenAI make other claims: $\omega \le \frac94$ over $\mathbb{C}$, dated October 2, 2026 [@openai2026t], and $\omega = \frac94$ over every field, dated November 24, 2026 [@openai2026u]. If the second claim is right, the conjecture is false. They are not refereed at the time of writing, and this chapter does not use them.
 
 ::: figure fig:tp-omega-bounds {fig=a2-tp-omega-bounds width=0.85}
-Upper bounds for $\omega$ by the year of publication, from Strassen's $\log_2 7 \approx 2.807$ in 1969 to $2.371552$ in 2024. Each dot is a published bound, and the step line is the best bound known in each year. The bottom edge at 2 is the lower bound, and the dashed line at 3 is the school method. The list of papers is in the data file next to the figure script.
+Upper bounds for $\omega$ by the year of publication, from Strassen's $\log_2 7 \approx 2.807$ in 1969 to $2.371339$ in 2025. Each dot is a published bound, and the step line is the best of these bounds up to each year. The bottom edge at 2 is the lower bound, and the dashed line at 3 is the school method. The list of papers is in the data file next to the figure script.
 :::
 
 The constants hidden in these bounds are so large that the methods would pay only for matrices far larger than any computer can hold. Strassen's method is the exception, and it has a cost in accuracy. Its rounding errors are bounded only in terms of $\|A\|\,\|B\|$, so a small entry of $AB$ can lose all its digits [@higham2002, Chapter 23]. Chapter 14 returns to the errors of floating point.

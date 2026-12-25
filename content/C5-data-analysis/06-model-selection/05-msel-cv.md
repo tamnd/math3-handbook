@@ -11,6 +11,9 @@ Split the rows $1, \dots, n$ into $k$ folds of nearly equal size, and let $\kapp
 $$ \operatorname{CV} = \frac{1}{n} \sum_{i=1}^n L\big(y_i, \hat f^{-\kappa(i)}(x_i)\big) . $$ {#eq:msel-kfold}
 :::
 
+::: lean def:msel-kfold
+:::
+
 With $k = n$ each fold is one row, and CV is the leave-one-out error of P2. Each fit uses $n(k-1)/k$ rows, so CV estimates the test error of a fit to fewer rows than we have. With $k = 5$ or $k = 10$ this bias is small, and $k$ fits cost less than $n$.
 
 ::: algorithm alg:msel-kfold (k-fold cross-validation)
@@ -77,6 +80,9 @@ $$ \hat y_{-i} = \sum_{j \ne i} S_{ij} y_j + S_{ii} \hat y_{-i} = \hat y_i - S_{
 So $\hat y_i - \hat y_{-i} = S_{ii}(y_i - \hat y_{-i})$. Subtract both sides from $y_i - \hat y_{-i}$: $y_i - \hat y_i = (1 - S_{ii})(y_i - \hat y_{-i})$. Divide by $1 - S_{ii} > 0$.
 :::
 
+::: lean thm:msel-smoother-loocv
+:::
+
 ::: algorithm alg:msel-loocv-smoother (Leave-one-out error of a penalized fit)
 Input: $X$, $y$, $\Omega$ and $\lambda$ with $A = X^{\mathsf T} X + \lambda\Omega$ invertible.
 1. factor $A$, and solve $A\hat b = X^{\mathsf T} y$
@@ -99,6 +105,9 @@ The shortcut needs every $S_{ii}$. Generalized cross-validation needs only their
 ::: definition def:msel-gcv (Generalized cross-validation)
 For a linear smoother $\hat y = Sy$ with $\operatorname{tr} S < n$, the **generalized cross-validation** error is
 $$ \operatorname{GCV} = \frac{1}{n} \sum_{i=1}^n \Big(\frac{y_i - \hat y_i}{1 - \operatorname{tr}(S)/n}\Big)^2 . $$
+:::
+
+::: lean def:msel-gcv
 :::
 
 It replaces each $S_{ii}$ in @eq:msel-loocv-shortcut by their mean. Golub, Heath and Wahba showed that GCV is the leave-one-out error after a rotation of the data that makes all diagonal entries of $S$ equal [@golub1979] (@exr:msel-gcv-rotation). For ridge regression the trace is $1 + \operatorname{df}(\lambda)$, which the SVD gives for every $\lambda$ at once. For small $\operatorname{tr}(S)/n$ it is close to Cp (@exr:msel-gcv-ls).

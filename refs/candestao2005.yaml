@@ -1,0 +1,12 @@
+key: candestao2005
+type: article
+authors: [Emmanuel J. Candès, Terence Tao]
+title: "Decoding by linear programming"
+journal: "IEEE Transactions on Information Theory"
+volume: 51
+number: 12
+year: 2005
+pages: 4203-4215
+doi: 10.1109/TIT.2005.858979
+open: false
+note: "Introduces the restricted isometry constants and proves exact recovery by the 1-norm from them."

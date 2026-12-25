@@ -1,7 +1,7 @@
 ---
 title: Phương pháp một bước
 source: content/C1-numerical-analysis/10-one-step-methods/02-osm-one-step.md
-source_hash: "cbf49b7a"
+source_hash: "8d3ebddb"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Cho $h > 0$ và $t_n = t_0 + nh$. Một **phương pháp một bước** cho @eq:osm-ivp tính $y_1, y_2, \dots$ từ $y_0$ theo
 $$ y_{n + 1} = y_n + h \, \Phi(t_n, y_n; h) , $$ {#eq:osm-one-step}
 với một [hàm số gia]{.idx} $\Phi : [t_0, T] \times \mathbb{R}^{n} \times (0, h_0] \to \mathbb{R}^{n}$ được dựng từ $f$. Giá trị $y_n$ là giá trị xấp xỉ của $y(t_n)$.
+:::
+
+::: lean def:osm-one-step
 :::
 
 Với phương pháp Euler, $\Phi(t, y; h) = f(t, y)$. Với phương pháp Heun,
@@ -39,6 +42,9 @@ $$ \tau_{n + 1} = y(t_{n + 1}) - y(t_n) - h \, \Phi(t_n, y(t_n); h) . $$ {#eq:os
 **Sai số toàn cục** tại bước $n$ là $e_n = y(t_n) - y_n$.
 :::
 
+::: lean def:osm-local-error
+:::
+
 Với phương pháp Euler, định lý Taylor cho $\tau_{n + 1} = \frac{1}{2} h^{2} y''(\xi)$ trong trường hợp vô hướng, như trong chứng minh của @prop:euler-method-error. Với một hệ, điều tương tự đúng cho từng thành phần, mỗi thành phần với điểm $\xi$ riêng của nó, nên $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h^{2} \max \lvert y'' \rvert$ theo chuẩn max.
 
 @fig:osm-local-global cho thấy hai phần kết hợp với nhau thế nào cho phương pháp Euler trên $y' = y$ với bốn bước $h = 0.25$. Qua mỗi điểm $(t_n, y_n)$ có một nghiệm của phương trình, $y_n e^{t - t_n}$. Bước đi từ $y_n$ lệch khỏi nghiệm này một lượng bằng sai số địa phương $y_n (e^{h} - 1 - h)$. Sau đó nghiệm qua điểm mới mang bước nhảy này đến $t = 1$, và trên đường đi bước nhảy tăng theo thừa số $e^{1 - t_{n + 1}}$. Bốn bước nhảy được mang đến là $0.072$, $0.070$, $0.068$ và $0.066$, và tổng của chúng là sai số toàn cục $e - 1.25^{4} = 0.277$.
@@ -51,14 +57,20 @@ Phương pháp Euler cho $y' = y$, $y(0) = 1$ với $h = 0.25$. Qua mỗi điể
 Phương pháp @eq:osm-one-step là một **phương pháp nhất quán** cho @eq:osm-ivp nếu $\Phi(t, y; 0) = f(t, y)$ với mọi $t$ và $y$, trong đó $\Phi(t, y; 0)$ là giới hạn của $\Phi(t, y; h)$ khi $h \to 0$.
 :::
 
+::: lean def:osm-consistent
+:::
+
 ::: definition def:osm-order (Bậc của phương pháp)
 Phương pháp @eq:osm-one-step có bậc $p \ge 1$ nếu với mọi $f$ có đủ nhiều đạo hàm liên tục, tồn tại $C$ và $h_0 > 0$ sao cho
 $$ \lvert \tau_{n + 1} \rvert \le C h^{p + 1} \quad \text{với mọi } 0 < h \le h_0 \text{ và mọi } n \text{ với } t_{n + 1} \le T . $$ {#eq:osm-order}
 :::
 
+::: lean def:osm-order
+:::
+
 Số $p$ lớn nhất như vậy là **bậc của phương pháp**. Sai số địa phương có lũy thừa $p + 1$, lớn hơn bậc một đơn vị. Lý do là khoảng $(T - t_0)/h$ sai số địa phương cộng lại thành sai số toàn cục, và sai số toàn cục sẽ có cỡ $h^{p}$. Phương pháp Euler có bậc 1, và phương pháp Heun có bậc 2.
 
-::: proposition prop:osm-consistent-order-one (Tính nhất quán và bậc một)
+::: proposition prop:osm-consistent-order-one (Tính nhất quán và bậc một) {lean="none: chứng minh cần định lý Taylor với phần dư cho nghiệm và các giới hạn đều theo n, và nó dài"}
 Cho nghiệm $y$ của @eq:osm-ivp có đạo hàm cấp hai bị chặn trên $[t_0, T]$, và cho $\lvert \Phi(t, z; h) - \Phi(t, z; 0) \rvert \le M h$ với mọi $t$, $z$ và $h$. Nếu phương pháp nhất quán, nó có bậc ít nhất là 1. Ngược lại, nếu $\tau_{n + 1} / h \to 0$ khi $h \to 0$ với mọi nghiệm của mọi giá trị ban đầu, đều theo $n$, thì phương pháp nhất quán.
 :::
 
@@ -83,6 +95,9 @@ $$ a_n \le e^{n h \Lambda} a_0 + \frac{\delta}{h \Lambda} \big( e^{n h \Lambda} 
 Quy nạp theo $n$ cho $a_n \le (1 + h \Lambda)^{n} a_0 + \delta \sum_{j = 0}^{n - 1} (1 + h \Lambda)^{j}$. Tổng cấp số nhân bằng $((1 + h \Lambda)^{n} - 1) / (h \Lambda)$, và $1 + h \Lambda \le e^{h \Lambda}$.
 :::
 
+::: lean lem:osm-discrete-gronwall
+:::
+
 Đây là **bổ đề Gronwall rời rạc**, phiên bản cho dãy số của bất đẳng thức Grönwall (@thm:gronwall). Thừa số $e^{n h \Lambda} = e^{\Lambda (t_n - t_0)}$ giống như trong @eq:osm-growth.
 
 ::: theorem thm:osm-convergence (Sự hội tụ của phương pháp một bước)
@@ -92,6 +107,9 @@ $$ \lvert y(t_n) - y_n \rvert \le e^{\Lambda (t_n - t_0)} \lvert y(t_0) - y_0 \r
 
 ::: proof
 Lấy chuẩn hai vế của @eq:osm-error-recursion và dùng điều kiện Lipschitz: $\lvert e_{n + 1} \rvert \le (1 + h \Lambda) \lvert e_n \rvert + C h^{p + 1}$. @lem:osm-discrete-gronwall với $\delta = C h^{p + 1}$ cho @eq:osm-convergence, vì $\delta / (h \Lambda) = C h^{p} / \Lambda$ và $n h = t_n - t_0$.
+:::
+
+::: lean thm:osm-convergence
 :::
 
 Một phương pháp là một **phương pháp hội tụ** nếu $\max_{t_n \le T} \lvert y(t_n) - y_n \rvert \to 0$ khi $h \to 0$ và $y_0 \to y(t_0)$, với mọi $f$ có đủ nhiều đạo hàm liên tục. Theo @thm:osm-convergence, một phương pháp nhất quán với hàm số gia Lipschitz thì hội tụ, và sai số toàn cục của một phương pháp bậc $p$ là $O(h^{p})$. Với phương pháp Euler, $\Phi = f$, nên $\Lambda = L$, và với $C = \frac{1}{2} K$, định lý cho cận @eq:ode-euler-bound của N1. Với phương pháp Heun, $\Phi$ Lipschitz với $\Lambda = L (1 + \frac{1}{2} h L)$ (@exr:osm-heun-tableau).

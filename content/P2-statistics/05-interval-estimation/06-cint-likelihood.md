@@ -10,9 +10,12 @@ $$ \bigl\{ \theta \in \Theta : 2\bigl(\ell_n(\hat\theta_n) - \ell_n(\theta)\bigr
 For $\alpha = 0.05$, $\chi^2_{1, 0.05} = 3.841 = 1.96^2$, so the set keeps the $\theta$ with $\ell_n(\theta) \ge \ell_n(\hat\theta_n) - 1.92$.
 :::
 
+::: lean def:cint-likelihood-interval
+:::
+
 If $\ell_n$ is concave, as in an exponential family (Chapter 3), the set is an interval. In general it may be a union of intervals, and the name is a habit.
 
-::: proposition prop:cint-likelihood-asymptotic (The likelihood interval has the asymptotic level)
+::: proposition prop:cint-likelihood-asymptotic (The likelihood interval has the asymptotic level) {lean="none: rests on thm:mle-asymptotic-normal"}
 Under the conditions of @thm:mle-asymptotic-normal, with $\theta_0$ the true value,
 $$ P_{\theta_0}\Bigl( 2\bigl(\ell_n(\hat\theta_n) - \ell_n(\theta_0)\bigr) \le \chi^2_{1,\alpha} \Bigr) \to 1 - \alpha . $$
 :::

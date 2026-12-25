@@ -1,0 +1,5 @@
+title: Compact Riemann surfaces are algebraic curves
+budget: 34
+concepts: [function-field-surface, very-ample-divisor, projective-algebraic-curve, canonical-map-surface, plane-curve-genus-formula]
+figures: [g6-acrv-opening, g6-acrv-fibre, g6-acrv-separate, g6-acrv-projection, g6-acrv-dictionary, g6-acrv-canonical-hyperelliptic, g6-acrv-chord]
+sources: [riemann1857, dedekindweber1882, noether1880, chow1949, serre1956, fulton1969, kirwan1992, griffithsharris1978, miranda1995, forster1981, mathlib2026]

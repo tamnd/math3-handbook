@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.37pt" height="110.92pt" viewBox="0 0 343.37 110.92">
 <!-- figure a4-idom-cancellation from figs/A4/a4-idom-cancellation.py, function cancellation; fig:idom-cancellation -->
-<metadata id="m3-figure">{"name": "a4-idom-cancellation", "source": "figs/A4/a4-idom-cancellation.py", "function": "cancellation", "labels": ["fig:idom-cancellation"], "sha256": "ca6aa17b7164a78fb4d49c4c2b44a5c3a3f5961fb2f609a9ad8a4e89657664ef", "alt": "Two panels. In each, an upper row of dots holds the elements of a ring and a lower row holds them again, and an arrow joins each x above to 3x below. Left, for Z/6: the arrows from 0, 2 and 4 all end at 0, and the arrows from 1, 3 and 5 all end at 3; the dots 1, 2, 4 and 5 below get no arrow. Right, for Z/7: each dot below gets exactly one arrow."}</metadata>
+<metadata id="m3-figure">{"name": "a4-idom-cancellation", "source": "figs/A4/a4-idom-cancellation.py", "function": "cancellation", "labels": ["fig:idom-cancellation"], "sha256": "6d6208577666d22307b5e79e1404f98a6211c66287d48be9fa7507eeadd53da5", "alt": "Two panels. In each, an upper row of dots holds the elements of a ring and a lower row holds them again, and an arrow joins each x above to 3x below. Left, for Z/6: the arrows from 0, 2 and 4 all end at 0, and the arrows from 1, 3 and 5 all end at 3; the dots 1, 2, 4 and 5 below get no arrow. Right, for Z/7: each dot below gets exactly one arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,29 @@
+---
+title: Summary
+---
+
+- The largest dyadic cubes with a mean above $\alpha$ are disjoint. This gives the weak bound with the constant $1$ and the $L^p$ bound with the constant $p'$, for each Radon measure (@thm:hmx-dyadic).
+- The distribution function gives the integral of each power of $|f|$ (@eq:hmx-power). Weak $L^p$ is defined by $d_f(\alpha) \le C \alpha^{-p}$ (@def:hmx-weak-lp), and on sets of finite measure it lies in $L^q$ for $q < p$ (@prop:hmx-kolmogorov).
+- The set where the means over centred cubes are above $4^n \alpha$ lies in the doubles of the stopping cubes (@prop:hmx-compare). With $2^n$ shifted grids there is a bound at each point (@lem:hmx-shifted-grids).
+- On the line the weak bound for one-sided means is an equality (@lem:hmx-rising-sun). So the constant $2$ is enough for all intervals.
+- By the theorem of Besicovitch (@thm:hmx-besicovitch) the centred maximal function of each Radon measure has the usual bounds (@thm:hmx-radon), and we can differentiate one Radon measure by another (@cor:hmx-differentiation).
+- For $f = 0$ outside a ball $B$, $Mf$ is integrable on $B$ exactly if $|f| \log^+ |f|$ is integrable (@thm:hmx-llogl).
+- With $w$ on the left and $Mw$ on the right, $M$ is bounded for each weight $w$ (@thm:hmx-weighted).
+- Means over rectangles parallel to the axes are bounded on $L^p$ for $p > 1$ (@thm:hmx-strong), with no weak bound at $p = 1$. For rectangles in all directions in the plane there is no bound for $p \le 2$ (@prop:hmx-all-directions).
+- A convolution with $k_t$ is at most $\lVert \psi \rVert_1 Mf$ for a radial majorant $\psi$ of $k$ (@thm:hmx-majorant). The Poisson extension of $f \in L^p$ has the nontangential limit $f(x)$ at each Lebesgue point (@thm:hmx-fatou).
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $Mf$ | the Hardy-Littlewood maximal function of $f$ | @sec:hmx-opening |
+| $\widetilde{M}f$ | the uncentred maximal function of $f$ | @sec:hmx-opening |
+| $\mathcal{D}$ | the set of all dyadic cubes | @sec:hmx-dyadic |
+| $M_d f$, $M_d^\mu f$ | the dyadic maximal function, for Lebesgue measure and for a measure $\mu$ | @sec:hmx-dyadic |
+| $d_f$ | the distribution function of $f$ | @sec:hmx-weak-spaces |
+| $L^{p,\infty}$ | the weak $L^p$ space | @sec:hmx-weak-spaces |
+| $M_c f$ | the maximal function on centred cubes | @sec:hmx-comparison |
+| $M_+ f$, $M_- f$ | the one-sided maximal functions on the line | @sec:hmx-comparison |
+| $M_\mu f$ | the centred maximal function for a measure $\mu$ | @sec:hmx-besicovitch |
+| $M_s f$ | the strong maximal function | @sec:hmx-strong |
+| $P_t$ | the Poisson kernel of the half-space | @sec:hmx-kernels |

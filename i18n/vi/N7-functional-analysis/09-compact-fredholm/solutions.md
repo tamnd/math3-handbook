@@ -70,7 +70,7 @@ Giả sử $d_n \to 0$, và gọi $d^{(N)}$ là dãy giữ $N$ phần tử đầ
 
 ::: solution exr:fred-distance-compact
 1. Theo @prop:wtop-orthonormal, $e_n \rightharpoonup 0$, nên $T e_n \to 0$ theo @prop:fred-weak-to-norm. Khi đó $\lVert S - T \rVert \ge \lVert S e_n - T e_n \rVert \ge 1 - \lVert T e_n \rVert \to 1$.
-2. Ta có $\lVert u_n \rVert^2 = n \cdot \frac1n = 1$. Với $g \in L^2[0, 1]$, bất đẳng thức Cauchy-Schwarz cho $|\langle g, u_n \rangle| \le \sqrt{n} \cdot \frac{1}{\sqrt n} \big( \int_{1 - 1/n}^1 |g|^2 \big)^{1/2}$, và vế phải dần tới $0$ theo định lý hội tụ bị chặn. Theo @thm:hilb-riesz-frechet, đó là tất cả các phiếm hàm, nên $u_n \rightharpoonup 0$. Tiếp theo, $(1 - \frac1n)^2 \le \lVert M u_n \rVert^2 = n \int_{1 - 1/n}^1 x^2 \, dx \le 1$, nên $\lVert M u_n \rVert \to 1$. Như trong phần 1, $\lVert M - T \rVert \ge \lVert M u_n \rVert - \lVert T u_n \rVert \to 1$.
+2. Ta có $\lVert u_n \rVert^2 = n \cdot \frac1n = 1$. Với $g \in L^2[0, 1]$, bất đẳng thức Cauchy-Schwarz cho $|\langle g, u_n \rangle| \le \sqrt{n} \cdot \frac{1}{\sqrt n} \big( \int_{1 - 1/n}^1 |g|^2 \big)^{1/2}$, và vế phải dần tới $0$ theo định lý hội tụ bị trội. Theo @thm:hilb-riesz-frechet, đó là tất cả các phiếm hàm, nên $u_n \rightharpoonup 0$. Tiếp theo, $(1 - \frac1n)^2 \le \lVert M u_n \rVert^2 = n \int_{1 - 1/n}^1 x^2 \, dx \le 1$, nên $\lVert M u_n \rVert \to 1$. Như trong phần 1, $\lVert M - T \rVert \ge \lVert M u_n \rVert - \lVert T u_n \rVert \to 1$.
 :::
 
 ::: solution exr:fred-sum-kernel

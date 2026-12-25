@@ -1,7 +1,7 @@
 ---
 title: Tổng tập con phân biệt
 source: content/D4-probabilistic-method/03-second-moment/04-smm-subset-sums.md
-source_hash: "4afe0455"
+source_hash: "ead1ff2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Không có hai tập con nào của $\{1, 2, 4, \dots, 2^{k - 1}\}$ có cùng t�
 
 ::: definition def:smm-distinct-sums (Tổng tập con phân biệt)
 Một tập $\{x_1, \dots, x_k\}$ gồm $k$ số nguyên dương là một **tập có tổng tập con phân biệt** khi $2^k$ tập con của nó có $2^k$ tổng khác nhau. Ở đây tập con rỗng có tổng 0.
+:::
+
+::: lean def:smm-distinct-sums
 :::
 
 Chẳng hạn, $\{3, 5, 6, 7\}$ có các tổng tập con phân biệt, còn $\{1, 2, 3\}$ thì không, vì $1 + 2 = 3$. Số $n$ nhỏ nhất sao cho $[n]$ chứa một tập gồm $k$ số nguyên có các tổng tập con phân biệt là bao nhiêu? Ta gọi nó là phần tử lớn nhất tối thiểu với $k$. Các lũy thừa của 2 cho thấy nó nhiều nhất là $2^{k - 1}$. @fig:smm-subset-sums cho thấy các tập có phần tử lớn nhất nhỏ hơn.
@@ -22,7 +25,7 @@ Chẳng hạn, $\{3, 5, 6, 7\}$ có các tổng tập con phân biệt, còn $\{
 
 Cận đầu tiên đến từ phép đếm. Cả $2^k$ tổng của một tập trong $[n]$ đều nằm trong $\{0, 1, \dots, kn\}$, và chúng khác nhau, nên $2^k \le kn + 1$. Do đó $n \ge (2^k - 1)/k$, và lấy lôgarit ta được $k \le \log_2 n + \log_2 \log_2 n + O(1)$. Nhưng phần lớn các tổng nằm gần khoảng giữa. Tổng của một tập con ngẫu nhiên có trung bình $\frac12 \sum x_i$ và độ lệch chuẩn cỡ $n \sqrt{k}$, chứ không phải $nk$. Bất đẳng thức Chebyshev làm điều này trở nên chính xác.
 
-::: theorem thm:smm-subset-sums (Erdős và Moser)
+::: theorem thm:smm-subset-sums (Erdős và Moser) {lean="none: a second moment bound with real estimates; the proof is long"}
 Nếu $\{x_1, \dots, x_k\} \subseteq [n]$ có các tổng tập con phân biệt thì
 $$ n \ge \frac{2^{k + 1} - 3}{3 \sqrt{3k}} . $$ {#eq:smm-subset-bound}
 Vậy $k \le \log_2 n + \frac12 \log_2 \log_2 n + O(1)$.

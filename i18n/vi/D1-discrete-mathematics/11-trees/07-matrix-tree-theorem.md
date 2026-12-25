@@ -1,7 +1,7 @@
 ---
-title: Định lý ma trận và cây
+title: Định lý ma trận-cây
 source: content/D1-discrete-mathematics/11-trees/07-matrix-tree-theorem.md
-source_hash: "53bb509e"
+source_hash: "ad15eac9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Công thức Cayley đếm các cây khung của đồ thị đầy đủ. Với
 
 Mục này dùng định thức từ A1. Cho $G$ là một đồ thị có các đỉnh $1, \dots, n$. [[graph-laplacian|Ma trận Laplace]] của nó là $L = D - A$, trong đó $A$ là [[adjacency-matrix]] và $D$ là ma trận đường chéo của các bậc. Vậy $L_{vv} = \deg v$, $L_{uv} = -1$ khi $u$ và $v$ kề nhau, và $L_{uv} = 0$ trong các trường hợp còn lại. Tổng mỗi hàng của $L$ bằng 0, nên $\det L = 0$. Số cây nằm trong một [[determinant|định thức]] nhỏ hơn.
 
-::: theorem thm:tree-matrix-tree (Định lý ma trận và cây)
+::: theorem thm:tree-matrix-tree (Định lý ma trận-cây) {lean="none: the matrix-tree theorem is not in Mathlib; Mathlib has the Laplacian `SimpleGraph.lapMatrix`, but not the Cauchy-Binet formula"}
 Cho $G$ là một đồ thị có các đỉnh $1, \dots, n$ và ma trận Laplace $L$. Cho $L_v$ là ma trận còn lại khi xóa hàng và cột của đỉnh $v$ khỏi $L$. Khi đó $\tau(G) = \det L_v$ với mỗi đỉnh $v$.
 :::
 

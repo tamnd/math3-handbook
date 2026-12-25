@@ -1,7 +1,7 @@
 ---
 title: Logic của một kiểm định
 source: content/P2-statistics/06-hypothesis-tests/01-hyt-logic.md
-source_hash: "9e19ec85"
+source_hash: "92fa77fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ $$ H_0 : \theta \in \Theta_0 , \qquad H_1 : \theta \in \Theta_1 . $$
 **Giả thuyết không** $H_0$ là giả thuyết mà kiểm định có thể bác bỏ. **Giả thuyết đối** $H_1$ là giả thuyết mà kiểm định chấp nhận khi nó bác bỏ $H_0$. Một giả thuyết là đơn khi tập của nó có một điểm, và là hợp trong trường hợp còn lại.
 :::
 
+::: lean def:hyt-hypotheses
+:::
+
 S22 đã gặp giả thuyết không và giả thuyết đối như các phát biểu về một tổng thể, cùng với thống kê kiểm định và mức ý nghĩa của một kiểm định ở trường phổ thông. Ở đây các giả thuyết là các tập giá trị tham số trong một mô hình, và mô hình có thể là một họ phân phối bất kỳ.
 
 Hai giả thuyết không đóng vai trò ngang nhau. Giả thuyết không là phát biểu mà ta giữ lại trừ khi dữ liệu chống lại nó. Trong nghiên cứu giấc ngủ, $\Theta$ là tập các trung bình $\mu$ của mức tăng, và giả thuyết không là $\mu = 0$: thuốc thứ hai không thêm gì. Giả thuyết đối $\mu > 0$ là khẳng định mà một nhà nghiên cứu muốn ủng hộ.
 
 ::: definition def:hyt-test (Kiểm định)
 Một **thống kê kiểm định** là một [[statistic|thống kê]] $T = T(X)$ được chọn để đo dữ liệu nằm xa $H_0$ đến mức nào. Một kiểm định bác bỏ $H_0$ khi $T$ rơi vào một tập $R$, **miền bác bỏ**, được cố định trước khi thấy dữ liệu. Khi các giá trị lớn của $T$ chống lại $H_0$, miền này có dạng $R = \{t : t > c\}$, và $c$ là giá trị tới hạn. Kiểm định là hàm $\phi(x) = 1$ nếu $T(x) \in R$ và $\phi(x) = 0$ trong trường hợp còn lại.
+:::
+
+::: lean def:hyt-test
 :::
 
 Kiểm định không “chấp nhận” $H_0$ theo nghĩa mạnh. Khi $T \notin R$, nó nói rằng dữ liệu không cho đủ lý do để bác bỏ $H_0$. @pit:hyt-accept quay lại điểm này.
@@ -42,11 +48,17 @@ $$ \alpha^* = \sup_{\theta \in \Theta_0} P_\theta(T \in R) . $$
 Một kiểm định có **mức ý nghĩa** $\alpha$ khi kích thước của nó không vượt quá $\alpha$.
 :::
 
+::: lean def:hyt-size
+:::
+
 Với một giả thuyết không đơn, kích thước là một số duy nhất $P_{\theta_0}(T \in R)$. Với một giả thuyết không hợp, kích thước là trường hợp xấu nhất trên $\Theta_0$. Các mức thông dụng là 0.05 và 0.01; chúng là thói quen, không phải quy luật tự nhiên.
 
 ::: definition def:hyt-power-function (Hàm lực)
 **Hàm lực** của một kiểm định với miền bác bỏ $R$ là
 $$ \beta(\theta) = P_\theta(T \in R) , \qquad \theta \in \Theta . $$
+:::
+
+::: lean def:hyt-power-function
 :::
 
 Hàm lực chứa cả hai loại sai lầm. Trên $\Theta_0$, nó là xác suất của một sai lầm loại I, và kích thước là cận trên đúng của nó ở đó. Trên $\Theta_1$, nó là lực của kiểm định tại $\theta$, xác suất của một bác bỏ đúng, và $1 - \beta(\theta)$ là xác suất của một sai lầm loại II. Một kiểm định tốt có $\beta$ nhỏ trên $\Theta_0$ và lớn trên $\Theta_1$.
@@ -65,6 +77,9 @@ có hàm lực $\beta(\mu) = \Phi\bigl(\sqrt n\, d - z_\alpha\bigr)$, trong đó
 Dưới $P_\mu$, $\bar X_n \sim \mathcal N(\mu, \frac{\sigma^2}{n})$, nên $Z = \sqrt n\, d + W$ với $W \sim \mathcal N(0, 1)$. Khi đó
 $$ \beta(\mu) = P(W > z_\alpha - \sqrt n\, d) = 1 - \Phi(z_\alpha - \sqrt n\, d) = \Phi(\sqrt n\, d - z_\alpha) , $$
 theo tính đối xứng của $\Phi$. Vì $\Phi$ tăng nên $\beta$ cũng tăng theo $\mu$. Cận trên đúng của $\beta$ trên $\mu \le \mu_0$ là $\beta(\mu_0) = \Phi(-z_\alpha) = \alpha$.
+:::
+
+::: lean prop:hyt-power-normal
 :::
 
 Số $d$ là hiệu ứng tính theo đơn vị $\sigma$. Lực phụ thuộc vào $\mu$, $\mu_0$, $\sigma$ và $n$ chỉ qua $\sqrt n\, d$. @fig:hyt-power vẽ $\beta$ cho ba cỡ mẫu.

@@ -21,6 +21,9 @@ Let $(M, g)$ be a Riemannian manifold and $f \in C^\infty(M)$. The **Riemannian 
 $$ \langle \operatorname{grad} f(p), v \rangle_g = df_p(v) = v f \qquad \text{for all } v \in T_pM . $$ {#eq:tlie-gradient}
 :::
 
+::: lean def:tlie-gradient
+:::
+
 In a chart, @eq:tlie-musical and the components $\partial f/\partial x^j$ of $df$ give
 $$ \operatorname{grad} f = \sum_{i, j} g^{ij} \, \frac{\partial f}{\partial x^j} \, \frac{\partial}{\partial x^i} . $$ {#eq:tlie-gradient-coordinates}
 For $\bar{g}$ this is the gradient of N2. In polar coordinates, with $g = dr^2 + r^2 \, dt^2$ and $g^{-1} = \operatorname{diag}(1, r^{-2})$, it is $\operatorname{grad} f = f_r \, \partial_r + r^{-2} f_t \, \partial_t$. The term $r^{-2}$ shows that the gradient is not the vector of partial derivatives, unless the chart is orthonormal.
@@ -34,7 +37,7 @@ The properties of the gradient in N2 come from @eq:tlie-gradient and hold on eac
 
 The gradient depends on the metric, while the differential does not. On a submanifold of $\mathbb{R}^N$ with the induced metric it is a projection.
 
-::: proposition prop:tlie-gradient-height (The gradient of the height on the sphere)
+::: proposition prop:tlie-gradient-height (The gradient of the height on the sphere) {lean="none: this library has not stated it yet"}
 Let $M \subseteq \mathbb{R}^N$ be an embedded submanifold with the induced metric, and let $f = F|_M$ for a smooth function $F$ on an open set of $\mathbb{R}^N$ that contains $M$. Then $\operatorname{grad} f(p)$ is the orthogonal projection of $\nabla F(p)$ onto $T_pM$. For the height $h(x, y, z) = z$ on the round $S^2$,
 $$ \operatorname{grad} h(p) = \mathbf{e}_3 - z \, p , \qquad p = (x, y, z) . $$ {#eq:tlie-gradient-height}
 This field is $0$ only at the poles. At every other point it is tangent to the meridian through $p$, it points to the north pole, and it has the length $\sqrt{1 - z^2}$.

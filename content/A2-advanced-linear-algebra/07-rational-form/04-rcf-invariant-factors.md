@@ -8,6 +8,9 @@ Apply the Smith form to the characteristic matrix $xI - A$ of a square matrix $A
 Let $A$ be an $n \times n$ matrix over $F$, and let $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ be the Smith form of $xI - A$, with $\deg d_i \geq 1$. The polynomials $d_1 \mid d_2 \mid \dots \mid d_s$ are the **invariant factors** of $A$. The invariant factors of an operator $T$ are those of its matrix in any basis.
 :::
 
+::: lean def:rcf-invariant-factors
+:::
+
 The last sentence needs the next proposition: a change of basis does not change them. Since $\det P$ and $\det Q$ in $P(xI - A)Q$ are nonzero constants, and the $d_i$ are monic,
 $$ d_1 d_2 \cdots d_s = \det(xI - A) = \chi_A, \qquad \deg d_1 + \dots + \deg d_s = n . $$ {#eq:rcf-product}
 
@@ -24,7 +27,7 @@ $xI - B = S(xI - A)S^{-1}$. By A1, @thm:invertible-elementary, the invertible ma
 
 The converse is the main theorem of the next section. Before it, we find the invariant factors of the blocks that the theorem uses.
 
-::: lemma lem:rcf-companion-smith (The Smith form of a companion matrix)
+::: lemma lem:rcf-companion-smith (The Smith form of a companion matrix) {lean="none: Mathlib has no companion matrix of a polynomial"}
 For monic $p$ of degree $d$, $xI - C(p) \approx \operatorname{diag}(1, \dots, 1, p)$. So $C(p)$ has one invariant factor, $p$.
 :::
 
@@ -34,7 +37,7 @@ Delete row $1$ and column $d$ of $xI - C(p)$. What remains has $-1$ on its diago
 
 For a block diagonal matrix, the characteristic matrix is block diagonal too, and the operations on one block do not touch the others. The next proposition uses this.
 
-::: proposition prop:rcf-block-companion (Invariant factors of a block companion matrix)
+::: proposition prop:rcf-block-companion (Invariant factors of a block companion matrix) {lean="none: Mathlib has no companion matrix of a polynomial"}
 Let $d_1 \mid d_2 \mid \dots \mid d_s$ be monic of degree at least $1$. Then the invariant factors of $C(d_1) \oplus \dots \oplus C(d_s)$ are $d_1, \dots, d_s$.
 :::
 

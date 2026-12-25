@@ -17,6 +17,9 @@ The function $e^{-\pi z^2}$ is entire, so its integral around the rectangle with
 Part 2. The function $e^{-\pi |x|^2}$ is the product of the $e^{-\pi x_j^2}$, and $e^{-2\pi i x \cdot \xi}$ is the product of the $e^{-2\pi i x_j \xi_j}$. By @thm:fub-fubini and part 1, the transform is the product of the $e^{-\pi \xi_j^2}$, which is $e^{-\pi |\xi|^2}$. Part 3 of @prop:ftr-rules with $A = \sqrt{\delta} \, I$ gives the transform of $e^{-\pi \delta |x|^2} = e^{-\pi |\sqrt{\delta} x|^2}$.
 :::
 
+::: lean thm:ftr-gaussian
+:::
+
 ::: figure fig:ftr-gaussian {fig=n8-ftr-gaussian width=0.6}
 The rectangle of the first proof, for $\xi > 0$. The integral of $e^{-\pi z^2}$ along the line $\operatorname{Im} z = \xi$ from $-R + i\xi$ to $R + i\xi$ equals the integral along $[-R, R]$, up to the two vertical sides, whose integrals tend to $0$.
 :::

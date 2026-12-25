@@ -1,7 +1,7 @@
 ---
 title: "Các họ liên hợp"
 source: content/P2-statistics/07-bayesian-inference/03-conj-families.md
-source_hash: "951a8304"
+source_hash: "f41f0333"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tiên nghiệm beta dùng được cho dữ liệu nhị thức vì hàm hợp l
 
 ::: definition def:conj-conjugate (Họ liên hợp)
 Cho $\mathcal{P}$ là một họ tiên nghiệm trên $\Theta$ cho mô hình $f(x \mid \theta)$. Họ này liên hợp với mô hình nếu, với mọi tiên nghiệm trong $\mathcal{P}$ và mọi dữ liệu $x$ với $m(x) > 0$, hậu nghiệm lại thuộc $\mathcal{P}$. Một phần tử của một họ như vậy là một **tiên nghiệm liên hợp**.
+:::
+
+::: lean def:conj-conjugate
 :::
 
 Họ mọi phân phối trên $\Theta$ liên hợp với mọi mô hình, nên định nghĩa chỉ hữu ích cho các họ nhỏ có ít tham số. Khi đó phép cập nhật là một ánh xạ từ các tham số cũ và dữ liệu sang các tham số mới. @thm:conj-beta-binomial nói rằng các phân phối beta liên hợp với dữ liệu nhị thức, với ánh xạ $(a, b) \mapsto (a + k, b + n - k)$.
@@ -28,6 +31,9 @@ Cho $\lambda \sim \operatorname{Gamma}(a, b)$ với hình dạng $a$ và cườn
 2. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i \lambda e^{-\lambda x_i} = \lambda^{a+n-1}e^{-(b+s)\lambda}$.
 :::
 
+::: lean prop:conj-gamma-poisson
+:::
+
 Với dữ liệu Poisson, hình dạng đếm các biến cố và cường độ đếm các đơn vị phơi nhiễm. Kỳ vọng hậu nghiệm là $\frac{a+s}{b+n} = w_n \bar x + (1 - w_n)\frac ab$ với $w_n = \frac{n}{b+n}$, lại là một trung bình có trọng số của kỳ vọng tiên nghiệm và giá trị ước lượng hợp lý cực đại.
 
 ::: example ex:conj-horse-kicks (Những cú ngựa đá)
@@ -35,7 +41,7 @@ Bortkiewicz đếm số ca tử vong do ngựa đá trong 200 quân đoàn-năm 
 :::
 
 ::: example ex:conj-bus (Chờ xe buýt)
-Lan đo các khoảng thời gian giữa 10 chuyến xe buýt tại trạm của cô. Tổng các khoảng này là $s = 85$ phút. Cô mô hình hóa chúng là các biến $\operatorname{Exp}(\lambda)$ độc lập, trong đó $\lambda$ là cường độ xe buýt mỗi phút. Tiên nghiệm của cô là $\operatorname{Gamma}(2, 20)$, với kỳ vọng $0.1$, tức một chuyến trong 10 phút, và trọng lượng 2 khoảng trong 20 phút. Phần 2 của @prop:conj-gamma-poisson cho hậu nghiệm $\operatorname{Gamma}(12, 105)$. Kỳ vọng của nó là $\frac{12}{105} = 0.114$ chuyến mỗi phút, và độ lệch chuẩn của nó là $\frac{\sqrt{12}}{105} = 0.033$. Giá trị ước lượng hợp lý cực đại là $\frac{10}{85} = 0.118$. Khoảng đuôi bằng nhau 95% cho $\lambda$ là $[0.059, 0.187]$, nên khoảng thời gian trung bình $\frac1\lambda$ nằm trong $[5.3, 16.9]$ phút với xác suất 0.95.
+Lan đo 10 khoảng thời gian giữa các chuyến xe buýt tại trạm của cô. Tổng các khoảng này là $s = 85$ phút. Cô mô hình hóa chúng là các biến $\operatorname{Exp}(\lambda)$ độc lập, trong đó $\lambda$ là cường độ xe buýt mỗi phút. Tiên nghiệm của cô là $\operatorname{Gamma}(2, 20)$, với kỳ vọng $0.1$, tức một chuyến trong 10 phút, và trọng lượng 2 khoảng trong 20 phút. Phần 2 của @prop:conj-gamma-poisson cho hậu nghiệm $\operatorname{Gamma}(12, 105)$. Kỳ vọng của nó là $\frac{12}{105} = 0.114$ chuyến mỗi phút, và độ lệch chuẩn của nó là $\frac{\sqrt{12}}{105} = 0.033$. Giá trị ước lượng hợp lý cực đại là $\frac{10}{85} = 0.118$. Khoảng đuôi bằng nhau 95% cho $\lambda$ là $[0.059, 0.187]$, nên khoảng thời gian trung bình $\frac1\lambda$ nằm trong $[5.3, 16.9]$ phút với xác suất 0.95.
 :::
 
 Ở đây vai trò của hai tham số đổi chỗ cho nhau. Với dữ liệu mũ, hình dạng đếm các quan sát và cường độ cộng dồn các thời gian chờ. Trong cả hai trường hợp, tiên nghiệm đóng vai trò dữ liệu trước đó: $a$ biến cố trong $b$ đơn vị thời gian.
@@ -55,6 +61,9 @@ $$ \frac{1}{\tau_n^2} = \frac{1}{\tau_0^2} + \frac{n}{\sigma^2} , \qquad \mu_n =
 Vì $\sum_i (x_i - \mu)^2 = \sum_i (x_i - \bar x)^2 + n(\bar x - \mu)^2$, hàm hợp lý tỉ lệ với $\exp\big(-\frac{n(\mu - \bar x)^2}{2\sigma^2}\big)$. Vậy
 $$ \pi(\mu \mid x) \propto \exp\Big( -\frac{(\mu - \mu_0)^2}{2\tau_0^2} - \frac{n(\mu - \bar x)^2}{2\sigma^2} \Big) . $$
 Số mũ bằng $-\frac12$ nhân với một tam thức bậc hai theo $\mu$ có hệ số bậc cao nhất $\frac{1}{\tau_0^2} + \frac{n}{\sigma^2} = \frac{1}{\tau_n^2}$ và hệ số bậc nhất $-2\big(\frac{\mu_0}{\tau_0^2} + \frac{n\bar x}{\sigma^2}\big) = -\frac{2\mu_n}{\tau_n^2}$. Phép bù bình phương cho $-\frac{(\mu - \mu_n)^2}{2\tau_n^2}$ cộng một hằng số. Đây là số mũ của mật độ $\operatorname{N}(\mu_n, \tau_n^2)$.
+:::
+
+::: lean thm:conj-normal-normal
 :::
 
 Nghịch đảo của một phương sai là một độ chính xác. Định lý nói rằng các độ chính xác cộng lại: độ chính xác hậu nghiệm bằng độ chính xác tiên nghiệm cộng với độ chính xác $\frac{n}{\sigma^2}$ của $\bar x$. Kỳ vọng hậu nghiệm là trung bình của $\mu_0$ và $\bar x$ với trọng số là các độ chính xác của chúng.
@@ -79,6 +88,9 @@ Các cặp ở trên đều là trường hợp riêng của một định lý. 
 Với $\nu \in \mathbb{R}^k$ và $n_0 > 0$ sao cho $c(\nu, n_0) = \int \exp(\eta \cdot \nu - n_0 A(\eta)) \, d\eta < \infty$, đặt
 $$ \pi(\eta \mid \nu, n_0) = \frac{\exp(\eta \cdot \nu - n_0 A(\eta))}{c(\nu, n_0)} . $$
 Khi biết các giá trị độc lập $x_1, \dots, x_n$ từ mô hình, hậu nghiệm là $\pi(\eta \mid \nu + \sum_i T(x_i), \, n_0 + n)$. Vậy họ này liên hợp.
+:::
+
+::: lean thm:conj-expfam-conjugate
 :::
 
 Chứng minh là @exr:conj-expfam. Tiên nghiệm đóng vai trò $n_0$ quan sát trước đó với tổng $\nu$ của thống kê đủ. Dữ liệu đi vào hậu nghiệm chỉ qua $\sum_i T(x_i)$, thống kê đủ của @prop:pest-expfam-sufficient. Với mô hình Bernoulli theo tham số $p$, tiên nghiệm của định lý trở thành một phân phối beta (@exr:conj-expfam).

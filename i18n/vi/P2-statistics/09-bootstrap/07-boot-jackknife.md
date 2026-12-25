@@ -1,7 +1,7 @@
 ---
 title: Phương pháp jackknife
 source: content/P2-statistics/09-bootstrap/07-boot-jackknife.md
-source_hash: "ce3e2baa"
+source_hash: "f2ac792a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trước khi máy tính có thể rút hàng nghìn mẫu lấy lại, các nhà
 Cho $\hat\theta = s(x_1, \dots, x_n)$. Ước lượng bỏ một $\hat\theta_{(i)}$ là thống kê của $n - 1$ giá trị khi bỏ $x_i$, và $\hat\theta_{(\cdot)} = \frac1n \sum_i \hat\theta_{(i)}$ là trung bình của chúng. Các ước lượng theo **phương pháp jackknife** của độ chệch và của phương sai của $\hat\theta$ là
 $$ \hat b_J = (n - 1)\big( \hat\theta_{(\cdot)} - \hat\theta \big) , \qquad v_J = \frac{n - 1}{n} \sum_{i=1}^n \big( \hat\theta_{(i)} - \hat\theta_{(\cdot)} \big)^2 . $$
 Ước lượng đã hiệu chỉnh độ chệch là $\hat\theta_J = \hat\theta - \hat b_J = n\hat\theta - (n - 1)\hat\theta_{(\cdot)}$, và $\sqrt{v_J}$ là sai số chuẩn jackknife.
+:::
+
+::: lean def:boot-jackknife
 :::
 
 Các thừa số $n - 1$ trông có vẻ lạ. Các ước lượng bỏ một gần nhau hơn nhiều so với các bản sao độc lập của $\hat\theta$, vì hai ước lượng bất kỳ chung nhau $n - 2$ giá trị. Các thừa số bù lại điều đó, như hai kết quả tiếp theo cho thấy.
@@ -57,6 +60,9 @@ Mỗi $\hat\theta_{(i)}$ là thống kê của $n - 1$ giá trị i.i.d., nên $
 $$ E\, \hat\theta_J = n\theta + a + \frac bn - (n - 1)\theta - a - \frac{b}{n-1} = \theta + b\Big( \frac1n - \frac{1}{n-1} \Big) = \theta - \frac{b}{n(n-1)} . $$
 :::
 
+::: lean thm:boot-jackknife-bias
+:::
+
 Phương sai thế vào có $E\, \hat\sigma_n^2 = \sigma^2 - \frac{\sigma^2}{n}$ theo @prop:boot-plug-in-variance, nên $a = -\sigma^2$ và $b = 0$, và hiệu chỉnh jackknife của nó là không chệch. @exr:boot-jackknife-variance chỉ ra rằng nó chính là $S_n^2$.
 
 ## Phương sai
@@ -72,6 +78,9 @@ Khi bỏ $x_i$, trung bình là $\hat\theta_{(i)} = \frac{n\bar x - x_i}{n - 1}$
 $$ v_J = \frac{n-1}{n} \sum_{i=1}^n \frac{(x_i - \bar x)^2}{(n-1)^2} = \frac1n \cdot \frac{1}{n-1} \sum_{i=1}^n (x_i - \bar x)^2 = \frac{s^2}{n} . $$
 :::
 
+::: lean prop:boot-jackknife-mean
+:::
+
 Với dữ liệu giấc ngủ, các trung bình bỏ một là $\frac{15.8 - x_i}{9}$, từ 1.24 đến 1.76, và sai số chuẩn jackknife là $\frac{s}{\sqrt{10}} = 0.389$. Với các thống kê trơn, như tỉ số của các trung bình hay một hệ số tương quan, sai số chuẩn jackknife và sai số chuẩn bootstrap gần nhau. Efron mô tả jackknife như một xấp xỉ tuyến tính của bootstrap [@efron1979, p. 1]. @fig:boot-jackknife cho thấy các trung bình bỏ một của dữ liệu giấc ngủ, và cả các trung vị.
 
 ::: figure fig:boot-jackknife {fig=p2-boot-jackknife width=0.68}
@@ -82,7 +91,7 @@ Các ước lượng bỏ một của dữ liệu giấc ngủ. Trên: mười t
 
 @fig:boot-jackknife cho thấy vấn đề. Mọi trung vị bỏ một của dữ liệu giấc ngủ đều bằng 1.3, nên $v_J = 0$, trong khi sai số chuẩn bootstrap là 0.229. Nguyên nhân mang tính tổng quát.
 
-::: proposition prop:boot-jackknife-median (Jackknife của trung vị)
+::: proposition prop:boot-jackknife-median (Jackknife của trung vị) {lean="none: needs the law of the difference of two order statistics of a uniform sample; Mathlib does not have it"}
 Cho $n = 2m$, cho $\hat\theta$ là trung vị, và cho $D = X_{(m+1)} - X_{(m)}$. Khi đó $v_J = \frac{n-1}{4} D^2$. Nếu các $X_i$ có phân phối đều trên $(0, 1)$, thì $P(D > d) = (1 - d)^n$ với $0 \le d \le 1$, và $n v_J$ hội tụ theo phân phối tới $\frac{E^2}{4}$ với $E$ có phân phối mũ trung bình 1. Giá trị đúng là hằng số $\frac14$, phương sai của phân phối giới hạn của $\sqrt n (\hat\theta - \frac12)$.
 :::
 

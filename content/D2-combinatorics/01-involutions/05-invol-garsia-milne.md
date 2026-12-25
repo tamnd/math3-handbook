@@ -6,7 +6,7 @@ Suppose that two signed sets $A$ and $B$ have the same signed sum, and that each
 
 ## The principle
 
-::: theorem thm:invol-garsia-milne (The involution principle)
+::: theorem thm:invol-garsia-milne (The involution principle) {lean="none: the iteration of four maps and its termination is a long proof"}
 Let $A$ and $B$ be finite signed sets, and let $f: A \to B$ be a bijection with $\operatorname{sgn} f(a) = \operatorname{sgn} a$ for all $a$. Let $\alpha$ and $\beta$ be sign-reversing involutions of $A$ and of $B$ whose fixed points are all positive. For $a \in \operatorname{Fix} \alpha$, apply $f$, and then the maps $\beta$, $f^{-1}$, $\alpha$, $f$ in turn, until the first time that an element of $\operatorname{Fix} \beta$ appears after a step $f$. This process stops, and the map $\Phi$ that sends $a$ to that element is a bijection $\operatorname{Fix} \alpha \to \operatorname{Fix} \beta$.
 :::
 

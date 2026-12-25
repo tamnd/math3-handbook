@@ -1,7 +1,7 @@
 ---
 title: "Một cận dưới cho không gian mẫu"
 source: content/D4-probabilistic-method/11-derandomization/06-drnd-lower.md
-source_hash: "217baf35"
+source_hash: "34f94e85"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Không gian đa thức có $p^k$ điểm, khoảng $n^k$ với $n$ biến. Một
 
 ## Cận
 
-::: theorem thm:drnd-sample-lower (Kích thước của một không gian độc lập k-bộ)
+::: theorem thm:drnd-sample-lower (Kích thước của một không gian độc lập k-bộ) {lean="none: a linear algebra rank argument; the proof is long"}
 Cho $k, n \ge 1$, và cho $X_1, \dots, X_n$ là các biến ngẫu nhiên độc lập $k$-bộ trên một không gian xác suất hữu hạn. Giả sử không có $X_j$ nào là hằng trên tập $\Omega'$ các điểm có xác suất dương. Khi đó
 $$ \lvert \Omega' \rvert \ge \sum_{i=0}^{\lfloor k/2 \rfloor} \binom{n}{i} . $$ {#eq:drnd-sample-lower}
 :::
@@ -34,7 +34,7 @@ Với $k$ cố định, cận vào khoảng $n^{\lfloor k/2 \rfloor} / \lfloor k
 Với $k = 2$, cận là $n + 1$, và không gian của @prop:drnd-pairwise-bits đạt cận này với $n = 2^b - 1$. Với $k$ lớn hơn, không gian đa thức, với $p^k$ điểm, còn cách xa cận. Alon, Babai và Itai đã dựng các bit đều độc lập $k$-bộ trên một tập điểm cỡ $n^{\lfloor k/2 \rfloor}$, bằng các mã trên trường hai phần tử [@alonbabaiitai1986]. Vậy số mũ $\lfloor k/2 \rfloor$ là đúng. @fig:drnd-lower so sánh hai kích thước với $k = 4$.
 
 ::: figure fig:drnd-lower {fig=d4-drnd-lower width=1}
-Kích thước của các không gian mẫu độc lập 4-bộ cho $n$ biến, $5 \le n \le 100$, theo thang logarit. Cận dưới $1 + n + \binom{n}{2}$ của @thm:drnd-sample-lower, so với kích thước $p^4$ của không gian đa thức với số nguyên tố nhỏ nhất $p \ge n$. Tại $n = 100$, cận là $5051$ và không gian có $101^4 = 104060401$ điểm.
+Kích thước của các không gian mẫu độc lập 4-bộ cho $n$ biến, $5 \le n \le 100$, theo thang lôgarit. Cận dưới $1 + n + \binom{n}{2}$ của @thm:drnd-sample-lower, so với kích thước $p^4$ của không gian đa thức với số nguyên tố nhỏ nhất $p \ge n$. Tại $n = 100$, cận là $5051$ và không gian có $101^4 = 104060401$ điểm.
 :::
 
 Trong @fig:drnd-lower, với $k = 4$, cận tăng như $n^2$ và không gian đa thức tăng như $n^4$. Định lý đúng cho mọi biến ngẫu nhiên không phải hằng, không chỉ cho các bit.

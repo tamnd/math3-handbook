@@ -14,7 +14,7 @@ The Shannon triangle with $\Delta = 4$. Any two of the six edges share an end, s
 
 In general, the Shannon triangle with largest degree $\Delta$ has $\lfloor \Delta/2 \rfloor$, $\lfloor \Delta/2 \rfloor$ and $\lceil \Delta/2 \rceil$ edges between the three pairs. Its degrees are at most $\Delta$, and it has $\lfloor 3\Delta/2 \rfloor$ edges, which pairwise share an end. C. E. Shannon proved in 1949 that no multigraph needs more colors [@shannon1949]. His question came from the coloring of the wires of an electrical network.
 
-::: theorem thm:ecol-shannon (Shannon's theorem)
+::: theorem thm:ecol-shannon (Shannon's theorem) {lean="none: Mathlib has no edge colorings of multigraphs; the proof is long"}
 Every multigraph $G$ without loops has $\chi'(G) \le \lfloor 3\Delta(G)/2 \rfloor$.
 :::
 
@@ -36,7 +36,7 @@ This gives $2k \le 3\Delta - 2$. But $k = \lfloor 3\Delta/2 \rfloor \ge (3\Delta
 
 The [multiplicity]{.idx} $\mu(G)$ of a multigraph is the largest number of edges that join two vertices. Vizing proved a second bound in the same paper of 1964 [@vizing1964]. Its proof uses fans as in @sec:ecol-vizing, with care for the parallel edges.
 
-::: theorem thm:ecol-vizing-multigraph (Vizing's theorem for multigraphs)
+::: theorem thm:ecol-vizing-multigraph (Vizing's theorem for multigraphs) {lean="none: Mathlib has no edge colorings of multigraphs; the proof is long"}
 Every multigraph $G$ without loops has $\chi'(G) \le \Delta(G) + \mu(G)$.
 :::
 

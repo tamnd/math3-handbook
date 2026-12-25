@@ -1,14 +1,14 @@
 ---
 title: Khi mômen bậc hai thất bại
 source: content/D4-probabilistic-method/03-second-moment/07-smm-limits.md
-source_hash: "ee353834"
+source_hash: "0f6440c5"
 translator: agent
 reviewed_by: ""
 ---
 
 Khi một vài kết cục hiếm mang phần lớn trung bình, phương sai lớn và phương pháp thất bại. Ta tìm toàn bộ khoảng giá trị của $p$ mà điều này xảy ra với đồ thị của @sec:fmm-limits.
 
-## Một đồ thị có một phần đặc
+## Một đồ thị có một phần dày
 
 Cho $H$ là $K_4$ trên các đỉnh 1, 2, 3, 4, cùng với một đỉnh 5 nữa nối với đỉnh 1. Nó có $v = 5$ đỉnh và $e = 7$ cạnh, nên $e/v = 7/5$. Phần $K_4$ của nó có $6/4 = 3/2$ cạnh trên mỗi đỉnh, nhiều hơn chính $H$. @fig:smm-unbalanced vẽ $H$ và các số mũ của $n$ trong trung bình của hai số đếm.
 
@@ -16,7 +16,7 @@ Cho $H$ là $K_4$ trên các đỉnh 1, 2, 3, 4, cùng với một đỉnh 5 n�
 (a) Đồ thị $H$: một $K_4$ trên các đỉnh 1 đến 4, vẽ đậm, và một cạnh treo tới đỉnh 5. Nó có $7/5$ cạnh trên mỗi đỉnh, và $K_4$ của nó có $3/2$. (b) Với $p = n^{-a}$, số mũ $5 - 7a$ của $n$ trong $\mathbb{E} X_H$ và số mũ $4 - 6a$ trong $\mathbb{E} X_{K_4}$, với $0.6 \le a \le 0.8$. Trong dải $2/3 < a < 5/7$ số mũ thứ nhất dương và số mũ thứ hai âm.
 :::
 
-::: proposition prop:smm-unbalanced (Trung bình lớn mà không có bản sao nào)
+::: proposition prop:smm-unbalanced (Trung bình lớn mà không có bản sao nào) {lean="none: copies of a fixed graph in `G(n, p)` and asymptotics; the proof is long"}
 Cho $H$ là đồ thị ở trên, và cho $p = n^{-a}$ với $2/3 < a < 5/7$. Gọi $X_H$ là số bản sao của $H$ trong $G(n, p)$. Khi đó
 $$ \mathbb{E} X_H \to \infty , \qquad \mathbb{P}(X_H > 0) \to 0 , \qquad \frac{\operatorname{Var} X_H}{(\mathbb{E} X_H)^2} \to \infty . $$
 :::
@@ -31,7 +31,7 @@ vì $a > 2/3$. Với khẳng định cuối, trường hợp $\theta = 0$ của 
 
 Nếu một số đếm bằng 0 whp thì mômen bậc hai của nó lớn hơn nhiều so với bình phương trung bình của nó. Phương sai đến từ biến cố hiếm là $G$ có một $K_4$. Khi đó $X_H$ xấp xỉ $4np \to \infty$, vì mỗi đỉnh của $K_4$ có khoảng $np$ láng giềng bên ngoài nó. Hai bản sao của $H$ có cùng $K_4$ và có cạnh treo tại cùng một đỉnh thì chung 6 trong 7 cạnh của chúng, và các cặp này làm $\Delta$ lớn.
 
-Vậy ngưỡng của $H$ không phải là $n^{-5/7}$, nơi trung bình của nó trở nên lớn. Ngưỡng là $n^{-2/3}$, tức ngưỡng của phần đặc nhất của nó. Phía trên $n^{-2/3}$ một $K_4$ xuất hiện, và cùng với nó là một bản sao của $H$. Chương 4 chứng minh rằng ngưỡng của mọi đồ thị cố định đều được xác định theo cách này bởi phần đặc nhất của nó.
+Vậy ngưỡng của $H$ không phải là $n^{-5/7}$, nơi trung bình của nó trở nên lớn. Ngưỡng là $n^{-2/3}$, tức ngưỡng của phần dày nhất của nó. Phía trên $n^{-2/3}$ một $K_4$ xuất hiện, và cùng với nó là một bản sao của $H$. Chương 4 chứng minh rằng ngưỡng của mọi đồ thị cố định đều được xác định theo cách này bởi phần dày nhất của nó.
 
 ## Các giới hạn khác
 

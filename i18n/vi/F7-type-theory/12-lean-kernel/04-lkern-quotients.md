@@ -1,7 +1,7 @@
 ---
 title: Kiểu thương trong nhân kiểm tra
 source: content/F7-type-theory/12-lean-kernel/04-lkern-quotients.md
-source_hash: "eb187979"
+source_hash: "57faaaa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ {#eq:lkern-quot-iota}
 Tiên đề `Quot.sound` có kiểu $r\,a\,b \to \mathrm{Quot.mk}\,r\,a = \mathrm{Quot.mk}\,r\,b$.
 :::
 
+::: lean def:lkern-quot
+:::
+
 Trước khi thêm bốn hằng, nhân kiểm tra xét xem môi trường có `Eq` với hàm tạo duy nhất của nó là `Eq.refl` hay không, vì kiểu của `Quot.lift` nhắc tới `Eq`. Quy tắc @eq:lkern-quot-iota nằm trong `whnf_core` (@def:lkern-whnf, bước 3, và @fig:lkern-quot). Nếu đối số thứ sáu của `Quot.lift`, hoặc đối số thứ năm của `Quot.ind`, có dạng chuẩn tắc đầu yếu `Quot.mk r a`, nhân kiểm tra áp dụng hàm vào `a`.
 
 ::: figure fig:lkern-quot {fig=f7-lkern-quot width=1.0}
@@ -36,7 +39,7 @@ Quy tắc cho `Quot.ind` dựng một chứng minh, và dù sao các chứng min
 
 Định lý sau, mà ta chỉ phát biểu, là lý do tiên đề `Quot.sound` an toàn.
 
-::: theorem thm:lkern-quot-sound (Tính đúng đắn của Quot.sound)
+::: theorem thm:lkern-quot-sound (Tính đúng đắn của Quot.sound) {lean="none: Lean không định nghĩa mô hình tập hợp của Lean"}
 Diễn giải mỗi kiểu như một tập hợp, như trong mô hình của Lean 3 trong luận án của Carneiro [@carneiro2019]. Cho $\mathrm{Quot}\,r$ là tập các lớp của quan hệ tương đương nhỏ nhất chứa $r$, cho $\mathrm{Quot.mk}\,r\,a$ là lớp của $a$, và cho $\mathrm{Quot.lift}\,f\,h$ gửi lớp của $a$ tới $f\,a$. Khi đó bốn hằng của @def:lkern-quot có đúng các kiểu của chúng, các quy tắc @eq:lkern-quot-iota đúng như những đẳng thức, và `Quot.sound` đúng. Vậy Lean với `Quot.sound` là phi mâu thuẫn nếu Lean không có nó là phi mâu thuẫn trong mô hình này.
 :::
 
@@ -76,6 +79,9 @@ Nhân kiểm tra phải chỉ ra rằng kiểu này bằng $f = g$ theo định 
 4. một bước β cho $f\,x$, chính là vế phải.
 
 Cùng bốn bước đó chỉ ra $e\,(\mathrm{Quot.mk}\,E\,g) \equiv g$. Các hằng của hạng thức là `Quot`, `Quot.mk`, `Quot.lift`, `Quot.liftOn`, `congrArg`, `Eq` và `Quot.sound`, và chỉ hằng cuối cùng là một tiên đề, nên `#print axioms funext` cho `[Quot.sound]`.
+:::
+
+::: lean thm:lkern-funext
 :::
 
 Bước ι ở bước 3 làm công việc mà F4 đã làm bằng quy tắc của @thm:sfq-lift (@exr:lkern-funext-proof).

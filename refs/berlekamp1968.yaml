@@ -1,0 +1,8 @@
+key: berlekamp1968
+type: book
+authors: [Elwyn R. Berlekamp]
+title: Algebraic Coding Theory
+publisher: McGraw-Hill
+year: 1968
+open: false
+note: "A book on codes over finite fields. It contains Berlekamp's iterative algorithm for the decoding of BCH codes."

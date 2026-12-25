@@ -1,0 +1,12 @@
+key: chevalleyeilenberg1948
+type: article
+authors: [Claude Chevalley, Samuel Eilenberg]
+title: Cohomology theory of Lie groups and Lie algebras
+journal: Transactions of the American Mathematical Society
+volume: 63
+number: 1
+year: 1948
+pages: 85-124
+doi: 10.1090/S0002-9947-1948-0024908-8
+open: false
+note: The paper that defines the cohomology of a Lie algebra by alternating cochains, with a start from Lie groups.

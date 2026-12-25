@@ -1,7 +1,7 @@
 ---
 title: Các công thức Sigma-một
 source: content/F5-computability/09-incompleteness-theorems/01-ginc-sigma-one.md
-source_hash: "7d891deb"
+source_hash: "6ac39967"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,13 +12,16 @@ F2 đã chứng tỏ rằng $\mathsf{Q}$ quyết định mọi câu bị chặn 
 Một **công thức $\Sigma_1$** của $\mathcal{L}_A$ là một công thức $\exists y_1 \cdots \exists y_n \, \varphi$ với $\varphi$ bị chặn (@def:pa-delta-zero). Một công thức $\Pi_1$ là một công thức có dạng $\forall y_1 \cdots \forall y_n \, \varphi$ với $\varphi$ bị chặn. Một quan hệ $R \subseteq \mathbb{N}^k$ là $\Sigma_1$ khi có một công thức $\Sigma_1$ định nghĩa nó trong $\mathfrak{N}$.
 :::
 
+::: lean def:ginc-sigma-one
+:::
+
 Phủ định của một công thức $\Sigma_1$ tương đương với một công thức $\Pi_1$. Công thức $\exists a \, \exists b \, (x = a \cdot a + b \cdot b)$ định nghĩa các tổng của hai bình phương. Nó là $\Sigma_1$, và cũng tương đương với một công thức bị chặn, vì $a$ và $b$ không vượt quá $x$. Công thức $\exists x \, (x \cdot x = \overline{49})$ là một câu $\Sigma_1$. @fig:ginc-sigma-one kiểm tra các trường hợp $x = 0, 1, 2, \dots$ của nó cho tới nhân chứng $7$.
 
 ::: figure fig:ginc-sigma-one {fig=f5-ginc-sigma-one width=1.0}
 Một câu $\Sigma_1$ được kiểm tra bằng một cuộc tìm kiếm. Với $\exists x \, (x \cdot x = \overline{49})$, phần bị chặn $x \cdot x = \overline{49}$ được quyết định với $x = 0, 1, 2, \dots$, và cuộc tìm kiếm dừng tại nhân chứng $7$. Với $\exists x \, (x \cdot x = \overline{50})$, nó không bao giờ dừng.
 :::
 
-::: theorem thm:ginc-sigma-one-complete (Tính $\Sigma_1$-đầy đủ)
+::: theorem thm:ginc-sigma-one-complete (Tính $\Sigma_1$-đầy đủ) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 Mọi câu $\Sigma_1$ đúng trong $\mathfrak{N}$ đều chứng minh được trong $\mathsf{Q}$.
 :::
 

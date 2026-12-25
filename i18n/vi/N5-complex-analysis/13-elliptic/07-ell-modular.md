@@ -1,7 +1,7 @@
 ---
 title: Dàn sai khác phép co giãn và nhóm modula
 source: content/N5-complex-analysis/13-elliptic/07-ell-modular.md
-source_hash: "d2810b4b"
+source_hash: "5c1c4f8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ g \tau = \frac{a \tau + b}{c \tau + d} , \qquad \operatorname{Im} (g\tau) = \
 Công thức cho phần ảo suy ra từ $\operatorname{Im} \frac{a\tau + b}{c\tau + d} = \frac{\operatorname{Im}((a\tau + b)(c\bar\tau + d))}{|c\tau + d|^2}$ và $ad - bc = 1$. Vậy $g$ ánh xạ $\mathbb{H}$ vào chính nó, và theo @thm:conf-mobius-group tác động này tôn trọng tích. Các ma trận $\pm I$ tác động như ánh xạ đồng nhất. Hai phần tử đóng vai trò đặc biệt:
 $$ T = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} , \quad T\tau = \tau + 1 , \qquad S = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} , \quad S\tau = -\frac{1}{\tau} . $$
 
-::: proposition prop:ell-similar-lattices (Các dàn đồng dạng)
+::: proposition prop:ell-similar-lattices (Các dàn đồng dạng) {lean="none: needs a change between the bases of two lattices with the sign of the determinant; the proof is long"}
 Với $\tau, \tau' \in \mathbb{H}$, các dàn $\Lambda_\tau$ và $\Lambda_{\tau'}$ đồng dạng khi và chỉ khi $\tau' = g\tau$ với một $g \in \mathrm{SL}_2(\mathbb{Z})$ nào đó.
 :::
 
@@ -49,6 +49,9 @@ Cho $F = \{ \tau \in \mathbb{H} : |\operatorname{Re} \tau| \le \frac12, \ |\tau|
 Ta chứng minh khẳng định thứ nhất, với $g$ trong nhóm con $G$ sinh bởi $S$ và $T$. Cố định $\tau$. Với mỗi $y > 0$ chỉ có hữu hạn cặp số nguyên $(c, d)$ thỏa $|c\tau + d| \le y$, vì $\Lambda_\tau$ có hữu hạn điểm trong mỗi đĩa. Theo @eq:ell-modular-action, các giá trị $\operatorname{Im}(g\tau) \ge \operatorname{Im}\tau$ với $g \in G$ đến từ hữu hạn cặp $(c, d)$, nên chúng tạo thành một tập hữu hạn. Vậy có $g \in G$ mà $\operatorname{Im}(g\tau)$ lớn nhất. Một lũy thừa của $T$ không làm thay đổi phần ảo, nên có thể lấy $\tau' = g\tau$ với $|\operatorname{Re}\tau'| \le \frac12$. Nếu $|\tau'| < 1$, thì $\operatorname{Im}(S\tau') = \operatorname{Im}\tau' / |\tau'|^2 > \operatorname{Im}\tau'$, mâu thuẫn với cách chọn $g$. Vậy $\tau' \in F$.
 
 Chứng minh của khẳng định thứ hai so sánh $\operatorname{Im}(g\tau)$ và $\operatorname{Im}\tau$ với $\tau$ và $g\tau$ trong $F$, và xét lần lượt vài giá trị có thể của $c$ [@serre1973, Chapter VII].
+:::
+
+::: lean prop:ell-fundamental-domain
 :::
 
 @fig:ell-fundamental-domain cho thấy $F$ và ba ảnh của nó. Các ảnh của $F$ dưới toàn bộ nhóm phủ $\mathbb{H}$ mà không chồng lên nhau, trừ các biên. Một hệ quả của chứng minh khẳng định thứ hai là $S$ và $T$ sinh ra $\mathrm{SL}_2(\mathbb{Z})$ sai khác dấu $\pm I$.
@@ -74,7 +77,7 @@ Mẫu số khác $0$ theo @prop:ell-distinct-roots. Vậy $j(c\Lambda) = j(\Lamb
 
 Hai giá trị suy ra từ tính đối xứng. Dàn vuông thỏa $i \Lambda_i = \Lambda_i$, nên $G_6(i) = i^{-6} G_6(i) = -G_6(i)$, và $g_3 = 0$. Vậy $j(i) = 1728$. Với $\rho = e^{2\pi i/3}$, $\rho \Lambda_\rho = \Lambda_\rho$, nên $G_4(\rho) = \rho^{-4} G_4(\rho)$ với $\rho^{-4} = \rho^2 \ne 1$, và $g_2 = 0$. Vậy $j(\rho) = 0$.
 
-::: theorem thm:ell-uniformization (Mọi đường cong eliptic đều đến từ một dàn)
+::: theorem thm:ell-uniformization (Mọi đường cong eliptic đều đến từ một dàn) {lean="none: the surjectivity of the modular function j is not in Mathlib; the proof is long"}
 Hàm $j$ ánh xạ $\mathbb{H}$ lên $\mathbb{C}$, và $j(\tau) = j(\tau')$ khi và chỉ khi $\tau' = g\tau$ với một $g \in \mathrm{SL}_2(\mathbb{Z})$ nào đó. Với mọi $g_2, g_3 \in \mathbb{C}$ thỏa $g_2^3 - 27 g_3^2 \ne 0$, có một dàn với các bất biến $g_2$ và $g_3$.
 :::
 

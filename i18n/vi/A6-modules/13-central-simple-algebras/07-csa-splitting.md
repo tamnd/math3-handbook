@@ -1,7 +1,7 @@
 ---
 title: Trường phân rã
 source: content/A6-modules/13-central-simple-algebras/07-csa-splitting.md
-source_hash: "0094fdde"
+source_hash: "a0ab17e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,13 +14,16 @@ Trên một bao đóng đại số, mọi đại số đơn tâm đều trở th
 Cho $A$ là một đại số đơn tâm trên $k$ có bậc $n$. Một trường $K \supseteq k$ phân rã $A$ khi $A \otimes K \cong M_n(K)$ như các đại số trên $K$. Một trường như vậy là một **trường phân rã của đại số** $A$.
 :::
 
+::: lean def:csa-splitting-field
+:::
+
 Một bao đóng đại số $\bar k$ phân rã mọi $A$, theo @prop:csa-dimension-square. Trường $k$ phân rã $A$ khi và chỉ khi $A \cong M_n(k)$, tức là khi $[A] = 1$ trong $\operatorname{Br}(k)$. Nếu $K$ phân rã $A$ và $L \supseteq K$ là một trường lớn hơn, thì $L$ phân rã $A$, vì $A \otimes_k L \cong (A \otimes_k K) \otimes_K L \cong M_n(K) \otimes_K L \cong M_n(L)$.
 
 ## Các quaternion trên các số phức
 
 Trong tiểu mục này $\mathrm{i}$ ký hiệu số phức với $\mathrm{i}^2 = -1$, còn $i$, $j$ là các quaternion.
 
-::: proposition prop:csa-h-tensor-c (Các quaternion trên các số phức)
+::: proposition prop:csa-h-tensor-c (Các quaternion trên các số phức) {lean="none: đẳng cấu cần các ma trận phức cụ thể và một phép đếm số chiều, một phép tính dài mà Lean chưa có"}
 Cho
 $$ I = \begin{bmatrix} \mathrm{i} & 0 \\ 0 & -\mathrm{i} \end{bmatrix}, \qquad J = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix}, \qquad IJ = \begin{bmatrix} 0 & \mathrm{i} \\ \mathrm{i} & 0 \end{bmatrix} . $$
 Có một đẳng cấu $\mathbb{C}$-đại số $\mathbb{H} \otimes_{\mathbb{R}} \mathbb{C} \to M_2(\mathbb{C})$ với $i \otimes 1 \mapsto I$, $j \otimes 1 \mapsto J$ và $1 \otimes z \mapsto z \cdot 1$. Vậy $\mathbb{C}$ phân rã $\mathbb{H}$.
@@ -40,7 +43,7 @@ Có một đẳng cấu $\mathbb{C}$-đại số $\mathbb{H} \otimes_{\mathbb{R}
 
 Trường $\mathbb{C}$ là một trường con tối đại của $\mathbb{H}$. Đây là trường hợp tổng quát.
 
-::: proposition prop:csa-subfield-splits (Một trường con tối đại phân rã)
+::: proposition prop:csa-subfield-splits (Một trường con tối đại phân rã) {lean="none: chứng minh dựa vào định lý tâm hóa tử kép, mà Lean chưa có"}
 Cho $A$ là một đại số đơn tâm trên $k$ có bậc $n$, và cho $K \subseteq A$ là một trường con với $[K : k] = n$. Khi đó $K$ phân rã $A$. Nói riêng, mọi trường con tối đại của một đại số chia tâm $D$ đều phân rã $D$.
 :::
 

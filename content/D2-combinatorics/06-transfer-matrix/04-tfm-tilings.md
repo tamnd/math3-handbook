@@ -42,7 +42,7 @@ The six states of the cuts of a $3 \times n$ strip that can be reached from the 
 
 The states 2 and 5 never appear, since from 2 the free rows 0 and 2 are not adjacent and both need flat dominoes, which gives 5, and from 5 the next state is 2.
 
-::: proposition prop:tfm-domino-3n (Tilings of a 3 by n strip)
+::: proposition prop:tfm-domino-3n (Tilings of a 3 by n strip) {lean="none: needs a transfer matrix for the `3 × n` strip, long"}
 Let $t_n$ be the number of domino tilings of a $3 \times n$ strip. Then
 $$ \sum_{n \ge 0} t_n x^n = \frac{1 - x^2}{1 - 4x^2 + x^4} , $$ {#eq:tfm-domino-3n}
 so $t_n = 0$ for odd $n$, and $t_n = 4 t_{n-2} - t_{n-4}$ for even $n \ge 4$, with $t_0 = 1$ and $t_2 = 3$.
@@ -98,7 +98,7 @@ The function `Domino(m, n)` multiplies the vector of the state 0 by $T_m$ $n$ ti
 
 For a fixed height $m$ the generating function of the tilings of the $m \times n$ boards is rational, by @thm:tfm-transfer, with a denominator of degree at most $2^m$. The degree grows fast with $m$, and for the square $n \times n$ boards the transfer matrix gives no closed form. Kasteleyn, and Temperley and Fisher, found one in 1961 by a different method, which writes the count as a determinant of a signed matrix of the grid graph.
 
-::: theorem thm:tfm-kasteleyn (Kasteleyn, Temperley and Fisher)
+::: theorem thm:tfm-kasteleyn (Kasteleyn, Temperley and Fisher) {lean="none: Kasteleyn matrices and their eigenvalues, long"}
 The number of domino tilings of a board of $m$ rows and $n$ columns is
 $$ \prod_{j=1}^{\lceil m/2 \rceil} \prod_{k=1}^{\lceil n/2 \rceil} \Bigl( 4 \cos^2 \frac{j \pi}{m + 1} + 4 \cos^2 \frac{k \pi}{n + 1} \Bigr) . $$ {#eq:tfm-kasteleyn}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Khi cận và ví dụ gặp nhau
 source: content/D11-olympiad-combinatorics/11-construction-proofs/05-cons-sharp.md
-source_hash: "ad8298e6"
+source_hash: "b6826e50"
 translator: agent
 reviewed_by: ""
 ---

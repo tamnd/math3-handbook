@@ -1,14 +1,14 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/P4-stochastic-processes/00-front/02-p4-are-you-ready.md
-source_hash: "4eaca9b2"
+source_hash: "b5245e13"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ P3 Lý thuyết xác suất. Bài có 15 câu hỏi. Hãy làm bằng bút chì, không dùng máy tính, với một bảng phân phối chuẩn bên cạnh. Phần lớn mọi người cần khoảng 45 phút. Đáp án ở cuối sách, trong @sec:p4-answers, và mỗi đáp án ghi tên mục của P3 dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó ghi tên trước khi bạn đến chương của cuốn sách này cần đến kỹ năng đó. Các câu 1 và 2 cần từ Chương 1 trở đi, và Câu 2 cần lại trong Chương 11. Câu 3 cần cho các Chương 2 và 7. Các câu 4 và 5 cần cho Chương 13, và Câu 6 cho Chương 5. Câu 7 cần cho Chương 9. Câu 8 cần cho các Chương 3 và 12, và Câu 9 cho các Chương 12 và 13. Câu 10 cần cho Chương 8, và Câu 11 cho các Chương 2 và 4. Các câu 12 và 13 cần cho các Chương 5, 6 và 7. Các câu 14 và 15 cần cho các Chương 9 đến 13.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của nó ghi tên trước khi bạn đến chương của cuốn sách này cần đến kỹ năng đó. Các câu 1 và 2 cần từ Chương 1 trở đi, và Câu 2 cần lại trong các Chương 11 và 13. Câu 3 cần cho các Chương 2, 7 và 13. Các câu 4 và 5 cần cho Chương 13, và Câu 6 cho Chương 5. Câu 7 cần cho Chương 9. Câu 8 cần cho các Chương 3 và 12, và Câu 9 cho các Chương 12 và 13. Câu 10 cần cho Chương 8, và Câu 11 cho các Chương 2 và 4. Các câu 12 và 13 cần cho các Chương 5, 6 và 7. Các câu 14 và 15 cần cho các Chương 9 đến 13.
 
 ## Tính độc lập và luật mạnh số lớn
 

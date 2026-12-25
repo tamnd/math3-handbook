@@ -52,6 +52,9 @@ $$ \sum_{j=0}^{n} (-1)^j \binom{n}{j} a_j . $$
 Group the terms of @eq:ie-general by $j = \lvert J \rvert$. There are $\binom{n}{j}$ sets $J$ of size $j$, each with the term $(-1)^j a_j$.
 :::
 
+::: lean cor:ie-symmetric
+:::
+
 ::: example ex:ie-digits (Strings that contain 1, 2 and 3)
 How many strings of 5 decimal digits contain each of the digits 1, 2 and 3 at least once? Let $U$ be the set of all $10^5$ strings, and let $A_i$ be the strings without the digit $i$, for $i = 1, 2, 3$. A string in $A_J$ uses only the $10 - \lvert J \rvert$ other digits, so $\lvert A_J \rvert = (10 - \lvert J \rvert)^5$, which depends only on $\lvert J \rvert$. By @cor:ie-symmetric the answer is
 $$ 10^5 - 3 \cdot 9^5 + 3 \cdot 8^5 - 7^5 = 100\,000 - 177\,147 + 98\,304 - 16\,807 = 4350 . $$

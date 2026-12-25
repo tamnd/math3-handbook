@@ -1,0 +1,11 @@
+key: coffman1984
+type: article
+authors: [Charles V. Coffman]
+title: A non-linear boundary value problem with many positive solutions
+journal: Journal of Differential Equations
+volume: 54
+year: 1984
+pages: 429-437
+doi: 10.1016/0022-0396(84)90153-0
+open: true
+note: In thin plane annuli a semilinear equation has many positive solutions that are zero on the boundary and are not radial. Moving planes do not work in such a domain.

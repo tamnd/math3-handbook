@@ -79,6 +79,9 @@ $$ \Bigl\lvert \alpha - \frac{p}{q} \Bigr\rvert < \frac{1}{q^2} . $$
 Suppose that only finitely many rational numbers $r_1, \dots, r_s$ have the property. Since $\alpha$ is irrational, $\alpha \ne r_i$ for each $i$, so the smallest distance $\delta = \min_i \lvert \alpha - r_i \rvert$ is positive. (If there are no $r_i$ at all, put $\delta = 1$.) Choose $n$ with $1/(n + 1) < \delta$. By @thm:dirichlet-approximation there are $p$ and $1 \le q \le n$ with $\lvert \alpha - p/q \rvert \le 1/(q(n+1)) < 1/q^2$, so $p/q$ has the property. But $\lvert \alpha - p/q \rvert \le 1/(n + 1) < \delta$, so $p/q$ is none of the $r_i$. This is a contradiction.
 :::
 
+::: lean cor:pig-dirichlet-infinite
+:::
+
 For a rational number $\alpha = a/b$ the corollary fails: only finitely many fractions satisfy the inequality, as @exr:pig-rational-dirichlet shows. So the corollary gives a test for irrationality, and number theory uses it in this way. Mathlib states @thm:dirichlet-approximation as `Real.exists_int_int_abs_mul_sub_le`.
 
 ::: check chk:pig-dirichlet

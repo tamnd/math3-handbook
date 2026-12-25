@@ -2,8 +2,6 @@
 title: Security games and advantage
 ---
 
-## Security games and advantage {#sec:secd-games}
-
 Let the adversary choose two messages, ATTACKATDAWN and RETREATSOUTH. We encipher one of them, chosen by a fair coin, with a substitution cipher and a uniform key. The adversary sees the ciphertext and says which message it was. The first message has the letter A four times, and in the second no letter comes more than three times. A substitution keeps these numbers. So the adversary looks for a sign that comes four times, and it is right every time. A blind guess is right half of the time.
 
 This contest fixes what the adversary may do, what it sees and when it wins.

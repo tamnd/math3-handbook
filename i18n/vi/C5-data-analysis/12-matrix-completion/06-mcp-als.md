@@ -1,7 +1,7 @@
 ---
 title: "Bình phương tối thiểu luân phiên"
 source: content/C5-data-analysis/12-matrix-completion/06-mcp-als.md
-source_hash: "1181fead"
+source_hash: "3b8b23ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ $$ F(U, V) = \tfrac12 \lVert P_\Omega(Y - U V^{\mathsf T}) \rVert_F^2 + \tfrac{\
 **Bình phương tối thiểu luân phiên**, hay **ALS**, bắt đầu từ $V_0$ và lặp lại: $U_{t+1}$ cực tiểu hóa $F(\cdot, V_t)$, rồi $V_{t+1}$ cực tiểu hóa $F(U_{t+1}, \cdot)$.
 :::
 
+::: lean def:mcp-als
+:::
+
 Với $V$ cố định, hàm $F(U, V)$ là một tổng theo các hàng của $U$. Đặt $\Omega_i = \{ j : (i, j) \in \Omega \}$, cho $V_i$ chứa các hàng $j \in \Omega_i$ của $V$, và cho $y_i$ chứa các phần tử $Y_{ij}$, $j \in \Omega_i$.
 
 ::: proposition prop:mcp-als-ridge (Mỗi hàng là một hồi quy ridge)
 Với $V$ cố định, điểm cực tiểu của $F(\cdot, V)$ là duy nhất, và hàng $i$ của nó là
 $$ u_i = (V_i^{\mathsf T} V_i + \lambda I)^{-1} V_i^{\mathsf T} y_i , $$
 tức hồi quy ridge của $y_i$ theo các hàng của $V_i$ với tham số phạt $\lambda$. Điều tương tự đúng cho $V$ khi $U$ cố định, với các cột của $Y$ thay cho các hàng.
+:::
+
+::: lean prop:mcp-als-ridge
 :::
 
 Chứng minh là @exr:mcp-als-ridge. Hồi quy ridge là @prop:ols-ridge-svd của P2, và Chương 4 của tập này nghiên cứu nó. Một hàng không có mẫu nào nhận $u_i = 0$.
@@ -50,12 +56,15 @@ Cho $f$ là @eq:mcp-objective với cùng $\lambda$. Khi đó:
 Phần 1: mỗi nửa bước cực tiểu hóa $F$ theo một nhân tử khi nhân tử kia cố định, nên nó không làm tăng $F$, và $F \ge 0$. Phần 2: chứng minh của @thm:mcp-variational cho thấy $\lVert U V^{\mathsf T} \rVert_* \le \frac12 (\lVert U \rVert_F^2 + \lVert V \rVert_F^2)$ với mọi $U$ và $V$, nên $F(U, V) \ge f(U V^{\mathsf T})$. Phần 3: với $U = [U_z \Sigma^{1/2}, 0]$ và $V = [V_z \Sigma^{1/2}, 0]$ lấy từ SVD của $\hat Z$, đẳng thức xảy ra trong @eq:mcp-variational, nên $F(U, V) = f(\hat Z) = f^*$.
 :::
 
+::: lean thm:mcp-als-descent
+:::
+
 Vậy khi $k$ ít nhất bằng hạng của nghiệm, bài toán theo các nhân tử có cùng giá trị nhỏ nhất với bài toán lồi. Nhưng $F$ không lồi, và ALS có thể dừng tại một điểm không phải điểm cực tiểu. Ge, Lee và Ma nghiên cứu một ma trận đối xứng $d \times d$ là $M = Z Z^{\mathsf T}$ có hạng $r$ và số điều kiện $\kappa$, với tính phi kết hợp $\mu$. Họ khớp $U U^{\mathsf T}$ với các mẫu, với $U$ có $r$ cột và một số hạng phạt trên các hàng của $U$ có chuẩn lớn. Mỗi phần tử được quan sát độc lập với một xác suất $p$ cỡ một đa thức theo $\mu$, $r$ và $\kappa$ nhân với $\log^2 d / d$. Họ chứng minh rằng khi đó, với xác suất cao, mọi cực tiểu địa phương đều là cực tiểu toàn cục [@ge2016]. Vậy các phương pháp địa phương không bị mắc kẹt ở đó, dù không có gì trong chương này chứng minh điều đó cho $F$.
 
 @fig:mcp-als chạy ALS trên các chữ số đã quy tâm tại $f = \frac12$ và $\lambda_3 = 105.90$, nơi soft-impute cho một nghiệm hạng 16 và $f^* = 406745.80$. 20 điểm xuất phát $V_0$ chứa các số theo phân phối chuẩn tắc của các hạt giống 1 đến 20. Với $k = 12$ mọi lần chạy đều dừng tại khoảng cách $F - f^*$ gần 362.7: các nhân tử có quá ít cột cho nghiệm hạng 16. Với $k = 16$ khoảng cách sau 100 bước nằm giữa khoảng $10^{-7}$ và $2.9$, vì một số lần chạy ở lâu hơn trên một vùng phẳng. Với $k = 20$ nó nằm giữa $3.6 \times 10^{-3}$ và $8.7 \times 10^{-3}$.
 
 ::: figure fig:mcp-als {fig=c5-mcp-als width=0.85}
-Khoảng cách $F(U_t, V_t) - f^*$ của bình phương tối thiểu luân phiên trên các chữ số đã quy tâm tại $f = \frac12$ và $\lambda = 105.90$, với $k = 12$, 16 và 20 cột, mỗi trường hợp từ 20 điểm xuất phát ngẫu nhiên, trên thang logarit.
+Khoảng cách $F(U_t, V_t) - f^*$ của bình phương tối thiểu luân phiên trên các chữ số đã quy tâm tại $f = \frac12$ và $\lambda = 105.90$, với $k = 12$, 16 và 20 cột, mỗi trường hợp từ 20 điểm xuất phát ngẫu nhiên, trên thang lôgarit.
 :::
 
 ::: check chk:mcp-als

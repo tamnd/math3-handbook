@@ -1,7 +1,7 @@
 ---
 title: Bao đóng đại số của một trường hữu hạn
 source: content/A5-galois-theory/12-infinite-galois/01-igal-closure-fp.md
-source_hash: "4b3d2155"
+source_hash: "aaf5638b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Theo @thm:ffld-subfields, $\mathbb{F}_{p^m}$ nằm trong $\mathbb{F}_{p^n}$ khi 
 
 Các trường $K_1 \subseteq K_2 \subseteq \cdots$ tạo thành một xích. Hợp $\Omega$ của chúng là một trường: hai phần tử bất kỳ nằm trong một $K_n$ chung, và tổng, tích và thương của chúng được tính ở đó.
 
-::: proposition prop:igal-closure-fp (Bao đóng đại số của một trường hữu hạn)
+::: proposition prop:igal-closure-fp (Bao đóng đại số của một trường hữu hạn) {lean="none: phát biểu nói về hợp của một tháp trường hữu hạn đã chọn, và được để lại cho một lượt sau"}
 Đặt $\Omega = \bigcup_n K_n$ như trên.
 
 1. Với mỗi $d \geq 1$, $\Omega$ có đúng một trường con có $p^d$ phần tử, là tập $\{a \in \Omega : a^{p^d} = a\}$. Ta gọi nó là $\mathbb{F}_{p^d}$.
@@ -121,9 +121,12 @@ func code(f []int, p int) int {
 Một họ tương thích là một dãy $(a_n)_{n \geq 1}$ với $a_n \in \mathbb{Z}/n$ và $a_n \equiv a_m \pmod m$ mỗi khi $m \mid n$. Các **số nguyên profinite** $\widehat{\mathbb{Z}}$ là các họ tương thích, được cộng và nhân theo từng tầng.
 :::
 
+::: lean def:igal-zhat
+:::
+
 Số nguyên $k$ cho họ $(k \bmod n)_n$, và các số nguyên khác nhau cho các họ khác nhau, nên $\mathbb{Z} \subseteq \widehat{\mathbb{Z}}$. @sec:igal-limits chỉ ra rằng $\widehat{\mathbb{Z}}$ có nhiều phần tử hơn thế rất nhiều.
 
-::: theorem thm:igal-galois-fp (Nhóm Galois của bao đóng đại số của một trường hữu hạn)
+::: theorem thm:igal-galois-fp (Nhóm Galois của bao đóng đại số của một trường hữu hạn) {lean="none: Mathlib không có đẳng cấu từ nhóm Galois của bao đóng đại số của một trường hữu hạn sang các số nguyên profinite"}
 Ánh xạ $\sigma \mapsto (a_n(\sigma))_{n \geq 1}$ là một đẳng cấu nhóm
 $$ \operatorname{Aut}(\overline{\mathbb{F}}_p/\mathbb{F}_p) \to \widehat{\mathbb{Z}} , $$
 với phép cộng ở vế phải. Nó gửi $\operatorname{Fr}^k$ tới họ của số nguyên $k$.

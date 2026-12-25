@@ -6,7 +6,7 @@ A3 stated Burnside's theorem as @thm:solv-burnside and left the proof to this vo
 
 ## Classes of prime power size
 
-::: theorem thm:bpq-prime-power-class (Prime power classes)
+::: theorem thm:bpq-prime-power-class (Prime power classes) {lean="none: Mathlib does not have Burnside's theorem on groups of order p^a q^b, and its proof rests on Burnside's class lemma, which is left to a later pass"}
 Let $p$ be a prime and $k \ge 1$. If a finite group $G$ has a class with $p^k$ elements, then $G$ is not simple.
 :::
 
@@ -30,7 +30,7 @@ Here the two characters of degree $3$ give $-6$, a multiple of $3$, and the othe
 
 ## The theorem
 
-::: theorem thm:bpq-burnside (Burnside's $p^a q^b$ theorem)
+::: theorem thm:bpq-burnside (Burnside's $p^a q^b$ theorem) {lean="none: Mathlib does not have Burnside's theorem on groups of order p^a q^b, and its proof rests on Burnside's class lemma, which is left to a later pass"}
 Let $p$ and $q$ be primes and $a, b \ge 0$. Each group of order $p^aq^b$ is solvable.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Máy vectơ hỗ trợ"
 source: content/C5-data-analysis/11-kernel-methods/05-krn-svm.md
-source_hash: "8caeebd7"
+source_hash: "17913e06"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một bộ phân loại $g = f + \beta$ dự đoán nhãn của $x$ bằng dấu
 
 ::: definition def:krn-hinge (Hàm mất mát bản lề)
 **Hàm mất mát bản lề** của một lề $m \in \mathbb{R}$ là $\max(0, 1 - m)$.
+:::
+
+::: lean def:krn-hinge
 :::
 
 Hàm mất mát bản lề nằm trên hàm mất mát 0-1, hàm bằng 1 khi $m \le 0$ và bằng 0 khi $m > 0$, nên tổng các hàm mất mát bản lề chặn trên số lỗi huấn luyện. @fig:krn-hinge so sánh nó với hai hàm mất mát lồi khác được dùng thay cho hàm mất mát 0-1.
@@ -34,6 +37,9 @@ $$ \frac12 \lVert f \rVert_{\mathcal{H}}^2 + C \sum_{i = 1}^n \max\big(0, \, 1 -
 trên $f \in \mathcal{H}$ và $\beta \in \mathbb{R}$, và nó phân loại $x$ theo dấu của $f(x) + \beta$.
 :::
 
+::: lean def:krn-soft-svm
+:::
+
 ::: theorem thm:krn-svm-dual (Bài toán đối ngẫu hạch)
 Trong @def:krn-soft-svm, giả sử cả hai nhãn đều xuất hiện, và cho $K$ là ma trận Gram của các điểm.
 
@@ -49,9 +55,12 @@ $$ f^*(x) + \beta^* = \sum_{i = 1}^n \lambda^*_i y_i \, k(x, x_i) + \beta^* . $$
 
 *Đưa về C4.* Hàm mục tiêu có dạng @eq:krn-penalized với một hệ số chặn và $\Omega(t) = t^2 / 2$, nên theo @thm:krn-representer ta có thể lấy $f = \sum_l c_l k(\cdot, x_l)$. Đặt $w = \sum_l c_l a_l$. Theo @eq:krn-finite, $f(x_i) = (K c)_i = \langle w, a_i \rangle$ và $\lVert f \rVert_{\mathcal{H}}^2 = c^{\mathsf T} K c = \lVert w \rVert^2$. Vậy trên các $f$ này, hàm mục tiêu bằng hàm mục tiêu của bài toán lề mềm cho các điểm $a_i$, với $\xi$ đã được khử, tại $w$ thuộc bao tuyến tính của các $a_i$. Một vectơ $w$ nằm ngoài bao tuyến tính là tổng của hình chiếu của nó lên bao tuyến tính và một phần trực giao với mọi $a_i$. Phần đó không làm thay đổi $\langle w, a_i \rangle$ nào và chỉ làm tăng $\lVert w \rVert^2$. Vậy hai bài toán có cùng giá trị nhỏ nhất, và một điểm cực tiểu $w^*$ trong $\mathbb{R}^n$ nằm trong bao tuyến tính và cho một điểm cực tiểu $f^*$.
 
-*Sự tồn tại.* Điểm $w = 0$, $\beta = 0$, $\xi_i = 2$ là chấp nhận được với giá trị $2 C n$. Trên các điểm chấp nhận được có giá trị không quá $2 C n$, ta có $\lVert w \rVert^2 \le 4 C n$ và $0 \le \xi_i \le 2 n$. Một điểm có $y_i = 1$ cho $\beta \ge 1 - \xi_i - \langle w, a_i \rangle$, và một điểm có $y_l = -1$ cho $\beta \le \xi_l - 1 - \langle w, a_l \rangle$. Vậy tập này đóng và bị chặn, và hàm mục tiêu liên tục đạt giá trị nhỏ nhất trên nó. Hàm mục tiêu lồi chặt theo $w$, nên $w^*$ là duy nhất, và $f^*$ cũng duy nhất trong số các điểm cực tiểu thuộc bao tuyến tính $S$ của các $k(\cdot, x_i)$. Vì $\Omega(t) = t^2 / 2$ tăng ngặt với $t \ge 0$, phần 2 của @thm:krn-representer đặt mọi điểm cực tiểu vào $S$, nên $f^*$ là duy nhất.
+*Sự tồn tại.* Điểm $w = 0$, $\beta = 0$, $\xi_i = 2$ là chấp nhận được với giá trị $2 C n$. Trên các điểm chấp nhận được có giá trị không quá $2 C n$, ta có $\lVert w \rVert^2 \le 4 C n$ và $0 \le \xi_i \le 2 n$. Một điểm có $y_i = 1$ cho $\beta \ge 1 - \xi_i - \langle w, a_i \rangle$, và một điểm có $y_l = -1$ cho $\beta \le \xi_l - 1 - \langle w, a_l \rangle$. Vậy tập này đóng và bị chặn, và hàm mục tiêu liên tục đạt giá trị nhỏ nhất trên nó. Hàm mục tiêu lồi ngặt theo $w$, nên $w^*$ là duy nhất, và $f^*$ cũng duy nhất trong số các điểm cực tiểu thuộc bao tuyến tính $S$ của các $k(\cdot, x_i)$. Vì $\Omega(t) = t^2 / 2$ tăng ngặt với $t \ge 0$, phần 2 của @thm:krn-representer đặt mọi điểm cực tiểu vào $S$, nên $f^*$ là duy nhất.
 
-*Đối ngẫu.* Cùng điểm đó thỏa các bất đẳng thức chặt $y_i (\langle w, a_i \rangle + \beta) = 0 > 1 - \xi_i = -1$ và $\xi_i > 0$, nên nó thỏa điều kiện Slater. Theo @thm:ldual-strong-duality, bài toán đối ngẫu có một điểm cực đại và có cùng giá trị. Bài toán đối ngẫu của bài toán lề mềm là @eq:ldual-svm-dual với hộp, và $\lVert \sum_i \lambda_i y_i a_i \rVert^2 = \sum_{i, l} \lambda_i \lambda_l y_i y_l K_{il}$ biến nó thành @eq:krn-svm-dual. Với một điểm cực đại $\lambda^*$, điểm cực tiểu $(w^*, \beta^*, \xi^*)$ cực tiểu hóa hàm Lagrange tại $\lambda^*$ (@thm:kkt-convex-slater). Hàm Lagrange bằng $\frac12 \lVert w \rVert^2 - \sum_i \lambda^*_i y_i \langle w, a_i \rangle$ cộng các số hạng không chứa $w$, nên $w^* = \sum_i \lambda^*_i y_i a_i$. Khi đó $f^*(x) = \sum_i \lambda^*_i y_i k(x, x_i)$, đó chính là khẳng định.
+*Đối ngẫu.* Cùng điểm đó thỏa các bất đẳng thức ngặt $y_i (\langle w, a_i \rangle + \beta) = 0 > 1 - \xi_i = -1$ và $\xi_i > 0$, nên nó thỏa điều kiện Slater. Theo @thm:ldual-strong-duality, bài toán đối ngẫu có một điểm cực đại và có cùng giá trị. Bài toán đối ngẫu của bài toán lề mềm là @eq:ldual-svm-dual với hộp, và $\lVert \sum_i \lambda_i y_i a_i \rVert^2 = \sum_{i, l} \lambda_i \lambda_l y_i y_l K_{il}$ biến nó thành @eq:krn-svm-dual. Với một điểm cực đại $\lambda^*$, điểm cực tiểu $(w^*, \beta^*, \xi^*)$ cực tiểu hóa hàm Lagrange tại $\lambda^*$ (@thm:kkt-convex-slater). Hàm Lagrange bằng $\frac12 \lVert w \rVert^2 - \sum_i \lambda^*_i y_i \langle w, a_i \rangle$ cộng các số hạng không chứa $w$, nên $w^* = \sum_i \lambda^*_i y_i a_i$. Khi đó $f^*(x) = \sum_i \lambda^*_i y_i k(x, x_i)$, đó chính là khẳng định.
+:::
+
+::: lean thm:krn-svm-dual
 :::
 
 Hàm quyết định cần $k(x, x_i)$ cho các điểm có $\lambda^*_i > 0$, tức là [[support-vector|các vectơ hỗ trợ]]. Điều kiện bù của C4 cho biết đó là những điểm nào.
@@ -64,6 +73,9 @@ Vậy một điểm có $m_i > 1$ thì có $\lambda^*_i = 0$, một điểm có 
 
 ::: proof
 Cho $\eta_i \ge 0$ là nhân tử của $\xi_i \ge 0$. Như trong C4, điều kiện dừng theo $\xi_i$ cho $\lambda^*_i + \eta^*_i = C$, và theo @thm:kkt-convex-slater, điều kiện bù cho $\lambda^*_i (1 - \xi^*_i - m_i) = 0$ và $\eta^*_i \xi^*_i = 0$. Nếu $\lambda^*_i < C$ thì $\eta^*_i > 0$, nên $\xi^*_i = 0$ và tính chấp nhận được cho $m_i \ge 1$. Nếu $\lambda^*_i > 0$ thì $m_i = 1 - \xi^*_i \le 1$. Cả hai đều đúng khi $0 < \lambda^*_i < C$, nên $m_i = 1$, và khi đó $f^*(x_i) + \beta^* = y_i$ vì $y_i^2 = 1$.
+:::
+
+::: lean prop:krn-support-vectors
 :::
 
 ## Tối ưu cực tiểu tuần tự

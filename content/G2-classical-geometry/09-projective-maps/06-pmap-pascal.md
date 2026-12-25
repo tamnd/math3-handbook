@@ -8,9 +8,12 @@ A conic gives a map from points to lines. With it, the tangent lines of a conic 
 The **polar** of the point $P = [p]$ with respect to $C_S$ is the line with coordinates $[Sp]$. It is the set of points $[x]$ with $p^{\mathsf T} S x = 0$.
 :::
 
+::: lean def:pmap-polar
+:::
+
 Since $S$ is invertible, every line is the polar of exactly one point: the line $[l]$ is the polar of $[S^{-1} l]$.
 
-::: proposition prop:pmap-polar-symmetry (Polars and tangent lines)
+::: proposition prop:pmap-polar-symmetry (Polars and tangent lines) {lean="none: this library has not stated it yet"}
 1. The point $Q$ lies on the polar of $P$ if and only if $P$ lies on the polar of $Q$.
 2. If $P$ lies on $C$, its polar meets $C$ only at $P$, and every other line through $P$ meets $C$ in a second point. So the polar of $P$ is the tangent line at $P$.
 3. If $P$ is not on $C$ and its polar meets $C$ at $T_1$ and $T_2$, then $PT_1$ and $PT_2$ are the tangent lines at $T_1$ and $T_2$.
@@ -34,7 +37,7 @@ The polar of a point $P$ outside a circle. The two tangent lines from $P$ touch 
 
 Six distinct points $A, B, C, D, E, F$ of a conic, taken in this order, form a hexagon, as in @fig:pmap-pascal, with sides $AB$, $BC$, $CD$, $DE$, $EF$ and $FA$. The sides $AB$ and $DE$ are opposite, and so are $BC$ and $EF$, and $CD$ and $FA$. Two opposite sides are distinct lines, because a line meets a conic in at most two points.
 
-::: theorem thm:pmap-pascal (Pascal's theorem)
+::: theorem thm:pmap-pascal (Pascal's theorem) {lean="none: the proof is long and is left to a later pass"}
 Let $A, B, C, D, E, F$ be six distinct points of a projective conic. Then the points $X = AB \cap DE$, $Y = BC \cap EF$ and $Z = CD \cap FA$ lie on one line.
 :::
 
@@ -56,7 +59,7 @@ We call @thm:pmap-pascal **Pascal's theorem**, and the line through $X$, $Y$ and
 
 A line $[l]$ is tangent to $C_S$ when $l = Sp$ for a point $[p]$ of $C_S$. Since $p = S^{-1}l$, this means $l^{\mathsf T} S^{-1} l = 0$. So the tangent lines of $C_S$ form the conic $C_{S^{-1}}$ of the dual plane. The dual of Pascal's theorem is now a theorem in its own right, drawn in @fig:pmap-brianchon.
 
-::: theorem thm:pmap-brianchon (Brianchon's theorem)
+::: theorem thm:pmap-brianchon (Brianchon's theorem) {lean="none: the proof needs the theorem of Pascal and duality for conics, which this library has not stated yet"}
 Let $a_1, \dots, a_6$ be six distinct tangent lines of a projective conic, and let $V_i = a_i \cap a_{i+1}$, with $a_7 = a_1$. Then the lines $V_1V_4$, $V_2V_5$ and $V_3V_6$ pass through one point.
 :::
 

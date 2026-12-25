@@ -1,7 +1,7 @@
 ---
 title: "Tính dương ngặt"
 source: content/F7-type-theory/08-inductive-types/04-indt-positivity.md
-source_hash: "7bb618f8"
+source_hash: "b9f0c299"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Công thức của @def:indt-recursor cho một hàm đệ quy nguyên thủy v�
 
 ::: definition def:indt-positive (Tính dương ngặt)
 Cho $T$ là kiểu đang được khai báo. Một kiểu $A$ là **dương ngặt** theo $T$ nếu $T$ không xuất hiện trong $A$, hoặc nếu $A = (y_1 : B_1) \to \cdots \to (y_k : B_k) \to T\,\vec{p}\,\vec{\imath}$ với $k \ge 0$ và các tham số $\vec{p}$, trong đó $T$ không xuất hiện trong $B_j$ nào và trong chỉ số nào của $\vec{\imath}$. Một khai báo là dương ngặt nếu mỗi kiểu đối số của mỗi hàm tạo đều dương ngặt theo $T$, và mỗi hàm tạo trả về $T\,\vec{p}$ áp dụng cho các chỉ số mà $T$ không xuất hiện trong đó.
+:::
+
+::: lean def:indt-positive
 :::
 
 Hãy đọc một mũi tên như một lần đổi dấu: vị trí bên trái nó là âm, và vị trí bên phải nó là dương, nên $T$ trong $(T \to \mathrm{Bool}) \to \mathrm{Bool}$ lại dương. Tính dương ngặt đòi hỏi nhiều hơn: $T$ chỉ được xuất hiện như kết quả cuối cùng của một đối số, không bao giờ ở bên trái một mũi tên, và không ở bên trong đối số của một kiểu khác, như trong `List T`. Lean chấp nhận các kiểu lồng nhau như vậy nhờ một phép dịch mà Chương 9 mô tả.
@@ -30,6 +33,9 @@ Với $H = \lambda y.\,D.\mathrm{rec}\,F\,(\omega\,y)$, hạng thức rút gọn
 $$ \omega\,\delta \to_\beta D.\mathrm{rec}\,F\,\delta\,\delta \to_\iota F\,\omega\,H\,\delta \to_\beta (\lambda h.\,\omega)\,H\,\delta \to_\beta \omega\,\delta. $$
 Redex bên trong $H$ là $\omega\,y$, cho ra $H' = \lambda y.\,D.\mathrm{rec}\,F\,(D.\mathrm{rec}\,F\,y\,y)$, và $H'$ không có redex nào, vì $y$ là một biến. Các hạng thức $\omega$, $F$ và $\delta$ không có redex. Vậy tập gồm bốn hạng thức của chu trình, với $H$ hoặc $H'$ ở các vị trí của $H$, đóng dưới một bước rút gọn, ở bất kỳ vị trí nào. Mỗi hạng thức trong tập có một redex ở đầu, nên không hạng thức nào ở dạng chuẩn tắc. Mọi kết quả rút gọn của $\Omega$ đều nằm trong tập, nên $\Omega$ không có dạng chuẩn tắc.
 2. Cho `notBad : Bad → False` là `fun b => Bad.rec' (fun f => f b) b`, với `C := False`: trường hợp nhận `f : Bad → False` và áp dụng nó cho `b`. Khi đó `notBad (Bad.mk notBad) : False`.
+:::
+
+::: lean thm:indt-negative
 :::
 
 Cả hai phần chỉ dùng phép phân tích trường hợp, vì $F$ bỏ đi giả thiết quy nạp, nên lỗi nằm ở hàm tạo, không ở sức mạnh của hàm đệ quy nguyên thủy. @fig:indt-negative vẽ chu trình: $\delta$ chứa hàm $\omega$, và $\omega$ áp dụng cho $\delta$ lại mở $\delta$ ra.

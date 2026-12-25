@@ -14,13 +14,13 @@ The mean $\rho$ of the arrivals per unit of time is the load of the server. Queu
 One path of the queue @eq:drift-queue from $0$ over $10^4$ steps, for three loads. The vertical scales differ. (a) For $\rho = 0.8$ the line is never longer than $18$. (b) For $\rho = 1$ it reaches $172$. (c) For $\rho = 1.2$ it ends at $1899$.
 :::
 
-The path with $\rho = 0.8$ is at $0$ about $20\%$ of the time. The path with $\rho = 1.2$ grows by about $0.2$ in each step. The path with $\rho = 1$ is hard to judge. It leaves $0$ for the last time at the step $611$, and it is at $145$ after $10^4$ steps. Does it ever come back? No simulation can answer this.
+The path with $\rho = 0.8$ is at $0$ about $20\%$ of the time. The path with $\rho = 1.2$ grows by about $0.2$ in each step. The path with $\rho = 1$ is hard to judge. In this run it is at $0$ for the last time at the step $611$, and it is at $145$ after $10^4$ steps. Does it ever come back? No simulation can answer this.
 
 The chain is irreducible. With the probability $e^{-\rho} > 0$ nobody arrives, and then the line gets shorter by $1$. From $0$ every length has a positive probability in one step. So the chain is transient, null recurrent or positive recurrent (@sec:cmc-positive).
 
 One case follows from the strong law. While $X_n \ge 1$ the line changes by $A_{n+1} - 1$, and at $0$ it changes by $A_{n+1}$. So
 $$ X_n \ge X_0 + \sum_{i=1}^{n} (A_i - 1) , $$ {#eq:drift-queue-below}
-with equality as long as the line has not been empty before the time $n$. By P3, @prop:slaw-iid-truncation the sum divided by $n$ tends to $\rho - 1$. If $\rho > 1$, then $X_n \to \infty$ almost surely, and the chain is transient.
+with equality as long as the line has not been empty before the time $n$. By @prop:slaw-iid-truncation the sum divided by $n$ tends to $\rho - 1$. If $\rho > 1$, then $X_n \to \infty$ almost surely, and the chain is transient.
 
 For $\rho \le 1$ this argument says nothing. The method of Chapter 2 asks for an invariant measure $\lambda$, a solution of
 $$ \lambda(y) = \lambda(0) \, e^{-\rho} \frac{\rho^y}{y!} + \sum_{x=1}^{y+1} \lambda(x) \, e^{-\rho} \frac{\rho^{y - x + 1}}{(y - x + 1)!} , \qquad y \ge 0 , $$

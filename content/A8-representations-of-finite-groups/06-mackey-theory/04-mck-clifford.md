@@ -13,13 +13,16 @@ Let $\theta \in \operatorname{Irr}(N)$. The **inertia group of a character** $\t
 $$ I_G(\theta) = \{g \in G : {}^g\theta = \theta\}. $$
 :::
 
+::: lean def:mck-inertia
+:::
+
 The inertia group is a subgroup, and it contains $N$, since ${}^n\theta = \theta$ for $n \in N$. By the orbit-stabilizer theorem, $\theta$ has exactly $[G : I_G(\theta)]$ distinct conjugates.
 
 For $\chi \in \operatorname{Irr}(G)$ and $\theta \in \operatorname{Irr}(N)$, we say that $\chi$ lies over $\theta$ when $\langle \operatorname{Res}_N\chi, \theta \rangle \ne 0$, and we write $\operatorname{Irr}(G \mid \theta)$ for the set of these $\chi$.
 
 ## Clifford's theorem
 
-::: theorem thm:mck-clifford (Clifford's theorem)
+::: theorem thm:mck-clifford (Clifford's theorem) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 Let $\chi \in \operatorname{Irr}(G)$, and let $\theta$ be an irreducible constituent of $\operatorname{Res}_N\chi$. Let $\theta_1 = \theta, \theta_2, \dots, \theta_t$ be the distinct conjugates of $\theta$ under $G$. Then
 $$ \operatorname{Res}_N\chi = e\,(\theta_1 + \theta_2 + \dots + \theta_t), $$
 where $e = \langle \operatorname{Res}_N\chi, \theta \rangle$ and $t = [G : I_G(\theta)]$. In particular, $\chi(1) = et\,\theta(1)$.
@@ -49,7 +52,7 @@ The four linear characters of $V_4$, with their values at the three double trans
 
 Let $\theta \in \operatorname{Irr}(N)$ and $I = I_G(\theta)$. The characters of $G$ over $\theta$ come from those of the smaller group $I$.
 
-::: proposition prop:mck-clifford-correspondence (The Clifford correspondence)
+::: proposition prop:mck-clifford-correspondence (The Clifford correspondence) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 The map $\eta \mapsto \operatorname{Ind}_I^G\eta$ is a bijection from $\operatorname{Irr}(I \mid \theta)$ onto $\operatorname{Irr}(G \mid \theta)$.
 :::
 
@@ -60,7 +63,7 @@ since the cosets $sI$ give each conjugate of $\theta$ once.
 
 Let $\chi$ be an irreducible constituent of $\operatorname{Ind}\eta$. By reciprocity, $\eta$ is a constituent of $\operatorname{Res}_I\chi$, so $\operatorname{Res}_N\chi$ contains $f\theta$. By @thm:mck-clifford, $\operatorname{Res}_N\chi = e(\theta_1 + \dots + \theta_t)$ with $e \ge f$. But $\chi$ is a part of $\operatorname{Ind}\eta$, so $e \le f$. Hence $\operatorname{Res}_N\chi = \operatorname{Res}_N\operatorname{Ind}\eta$, and $\chi(1) = \operatorname{Ind}\eta(1)$. So $\operatorname{Ind}\eta = \chi$ is irreducible, and it lies over $\theta$.
 
-For injectivity, write $\operatorname{Res}_I\chi = \eta + \beta$ with $\beta$ a character. Then $\operatorname{Res}_N\beta = e(\theta_2 + \dots + \theta_t)$ does not contain $\theta$. So $\eta$ is the only constituent of $\operatorname{Res}_I\chi$ over $\theta$. If $\operatorname{Ind}\eta' = \chi$ for some $\eta' \in \operatorname{Irr}(I \mid \theta)$, then $\eta'$ is such a constituent by reciprocity, and $\eta' = \eta$.
+For injectivity, write $\operatorname{Res}_I\chi = \eta + \beta$ with $\beta$ a character or $0$. Then $\operatorname{Res}_N\beta = e(\theta_2 + \dots + \theta_t)$ does not contain $\theta$. So $\eta$ is the only constituent of $\operatorname{Res}_I\chi$ over $\theta$. If $\operatorname{Ind}\eta' = \chi$ for some $\eta' \in \operatorname{Irr}(I \mid \theta)$, then $\eta'$ is such a constituent by reciprocity, and $\eta' = \eta$.
 
 For surjectivity, let $\chi \in \operatorname{Irr}(G \mid \theta)$. Some irreducible constituent $\eta$ of $\operatorname{Res}_I\chi$ has $\theta$ in its restriction to $N$, so $\eta \in \operatorname{Irr}(I \mid \theta)$. By reciprocity $\chi$ is a constituent of $\operatorname{Ind}\eta$, which is irreducible. So $\chi = \operatorname{Ind}\eta$.
 :::
@@ -69,7 +72,7 @@ So the problem for $G$ over $\theta$ becomes the problem for $I$ over $\theta$, 
 
 ## Subgroups of index two
 
-::: corollary cor:mck-index-two (Restriction to a subgroup of index 2)
+::: corollary cor:mck-index-two (Restriction to a subgroup of index 2) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 Let $N$ have index $2$ in $G$, let $\varepsilon$ be the linear character of $G$ with kernel $N$, and let $\chi \in \operatorname{Irr}(G)$. Then either $\operatorname{Res}_N\chi$ is irreducible, or it is the sum of two distinct conjugate irreducible characters of degree $\chi(1)/2$. The second case holds exactly when $\chi = 0$ outside $N$, that is, when $\chi\varepsilon = \chi$.
 :::
 

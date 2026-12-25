@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/07-adjoint-functor-theorems/exercises.md
-source_hash: "bc3f2cf9"
+source_hash: "01461966"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ example {C : Type u} [Category.{v} C] {D : Type u'} [Category.{v} D]
 ```
 
 Lưu ý rằng Mathlib viết `G.IsRightAdjoint` cho mệnh đề rằng $G$ có một liên hợp trái.
+:::
+
+::: lean exr:aft-lean
 :::
 
 ## Cùng trao đổi

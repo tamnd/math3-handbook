@@ -1,7 +1,7 @@
 ---
 title: Vành ma trận trên vành chia
 source: content/A6-modules/11-artin-wedderburn/01-artw-matrix-rings.md
-source_hash: "daa208fc"
+source_hash: "47334876"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ba đường thẳng qua $0$ trong $\mathbb{F}_2^2$, và ba iđêan trái của 
 
 Lý do là phép nhân trái tác động lên các hàng. Hàng $i$ của $BA$ là $\sum_k b_{ik} \cdot (\text{hàng } k \text{ của } A)$, một tổ hợp của các hàng của $A$ với các hệ số ở bên trái. Điều tương tự đúng trên mỗi vành chia $D$. Viết $D^{1 \times n}$ cho không gian hàng, một không gian vectơ trái trên $D$, và cho $E_{ij}$ là các ma trận đơn vị cơ sở.
 
-::: proposition prop:artw-left-ideals (Iđêan trái và không gian con)
+::: proposition prop:artw-left-ideals (Iđêan trái và không gian con) {lean="none: song ánh với các không gian con cần một lập luận theo từng hàng với các ma trận đơn vị cơ sở, một lập luận dài mà Lean chưa có"}
 Cho $D$ là một vành chia và $n \geq 1$. Với một không gian con trái $W$ của $D^{1 \times n}$, cho $L_W$ là tập các ma trận trong $M_n(D)$ có mọi hàng nằm trong $W$. Khi đó $W \mapsto L_W$ là một song ánh từ các không gian con trái của $D^{1 \times n}$ lên các iđêan trái của $M_n(D)$, và nó bảo toàn quan hệ bao hàm.
 :::
 
@@ -30,6 +30,9 @@ Vậy các iđêan trái của $M_n(D)$ tạo thành cùng một dàn như các 
 Một **iđêan trái tối tiểu** của một vành $R$ là một iđêan trái $L \neq 0$ không chứa iđêan trái nào ngoài $0$ và $L$.
 :::
 
+::: lean def:artw-minimal-left-ideal
+:::
+
 Một iđêan trái tối tiểu cũng chính là một môđun con đơn của ${}_R R$. Trong $M_n(D)$, các iđêan trái tối tiểu là các $L_W$ với $\dim W = 1$. Với $W = D e_1$, đây là tập $C_1$ các ma trận bằng $0$ ngoài cột đầu tiên, như trong @prop:ssm-matrix-simple. Vành $\mathbb{Z}$ không có iđêan tối tiểu, vì $n\mathbb{Z} \supsetneq 2n\mathbb{Z} \neq 0$ với mọi $n \geq 1$.
 
 ## Vành đơn
@@ -38,6 +41,9 @@ Các iđêan hai phía của $M_n(D)$ ít hơn nhiều so với các iđêan tr�
 
 ::: definition def:artw-simple-ring (Vành đơn)
 Một vành $R$ là một **vành đơn** khi $R \neq 0$ và các iđêan hai phía duy nhất của nó là $0$ và $R$.
+:::
+
+::: lean def:artw-simple-ring
 :::
 
 Một vành chia là vành đơn, vì mỗi phần tử khác không là một phần tử khả nghịch. Một vành giao hoán là vành đơn khi và chỉ khi nó là một trường (@thm:rng-field-ideals). Một vành đơn không nhất thiết là một môđun đơn trên chính nó: $M_2(\mathbb{F}_2)$ là một vành đơn có ba iđêan trái khác $0$ và $M_2(\mathbb{F}_2)$.
@@ -52,6 +58,9 @@ $$ (a_{kl}^{-1} I) \, E_{ik} \, A \, E_{lj} = a_{kl}^{-1} a_{kl} E_{ij} = E_{ij}
 và phần tử này nằm trong $J$. Vậy $I = E_{11} + \dots + E_{nn} \in J$ và $J = M_n(D)$.
 
 Mỗi iđêan trái là một không gian con trái của $M_n(D) \cong D^{n^2}$ đối với các ma trận vô hướng $dI$, nên một dây chuyền giảm ngặt các iđêan trái có độ dài nhiều nhất là $n^2$. Điều tương tự đúng cho các iđêan phải. Vậy $M_n(D)$ là vành Artin trái và Artin phải (xem thêm @def:flen-left-artinian). Các khẳng định cuối là @prop:ssm-matrix-ring, @prop:ssm-matrix-simple và @ex:ssm-end-column.
+:::
+
+::: lean thm:artw-matrix-simple
 :::
 
 Phần còn lại của chương này chứng minh điều ngược lại. Một vành đơn Artin trái là một $M_n(D)$ nào đó (@thm:artw-wedderburn), và một vành nửa đơn là một tích của các vành như vậy (@thm:artw-artin-wedderburn).

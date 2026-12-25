@@ -6,7 +6,7 @@ The recursion computes $\mu(s, t)$ from the values below $t$. P. Hall found a fo
 
 ## Chains and the Möbius function
 
-::: theorem thm:mob-hall (Hall's theorem)
+::: theorem thm:mob-hall (Hall's theorem) {lean="none: needs chains in the incidence algebra, long"}
 Let $s < t$ in a locally finite poset, and let $c_i$ be the number of chains $s = u_0 < u_1 < \dots < u_i = t$ of length $i$. Then
 $$ \mu(s, t) = -c_1 + c_2 - c_3 + \dots = \sum_{i \ge 1} (-1)^i c_i . $$ {#eq:mob-hall}
 :::
@@ -42,7 +42,7 @@ The words $0001$, $0011$ and $0111$ are Lyndon words. The word $0101 = (01)^2$ i
 The 6 binary necklaces of length 4, each drawn as four beads on a circle with its rotations listed below. The 3 primitive necklaces are coloured, with their Lyndon words $0001$, $0011$ and $0111$ at the top. The necklaces $0000$, $1111$ and $0101$ are powers of shorter words, and they have fewer than 4 rotations.
 :::
 
-::: lemma lem:mob-primitive (Primitive roots)
+::: lemma lem:mob-primitive (Primitive roots) {lean="none: primitive roots of words, long"}
 Each word $w$ of length $n \ge 1$ is $u^{n/d}$ for exactly one primitive word $u$, whose length $d$ divides $n$. A primitive word of length $n$ has $n$ different rotations, and they are all primitive.
 :::
 
@@ -52,7 +52,7 @@ Let $\rho$ rotate a word by one place. The proof of @thm:smb-cycle shows that th
 A word $w$ has exactly $d$ different rotations, so a primitive word has $n$. A rotation of $u^m$ is $(u')^m$, with $u'$ a rotation of $u$, so the rotations of a primitive word are primitive.
 :::
 
-::: theorem thm:mob-lyndon-count (Counting Lyndon words)
+::: theorem thm:mob-lyndon-count (Counting Lyndon words) {lean="none: rests on lem:mob-primitive and Lyndon factorization"}
 The number of Lyndon words of length $n$ over $k$ letters is
 $$ M_k(n) = \frac{1}{n} \sum_{d \mid n} \mu(d) \, k^{n/d} . $$ {#eq:mob-lyndon}
 It is also the number of primitive necklaces of length $n$ over $k$ letters.
@@ -106,7 +106,7 @@ for i < n {
 
 The same count appears in algebra. A polynomial over $\mathbb{F}_p$ is monic if its leading coefficient is 1, and irreducible if it has degree at least 1 and is not a product of two polynomials of smaller degree. We take from algebra the fact that each monic polynomial is a product of monic irreducible ones in exactly one way, up to the order of the factors.
 
-::: corollary cor:mob-irreducible-count (Irreducible polynomials)
+::: corollary cor:mob-irreducible-count (Irreducible polynomials) {lean="none: the count of irreducible polynomials over `F_p` is not in Mathlib; long"}
 Let $I_n$ be the number of monic irreducible polynomials of degree $n$ over $\mathbb{F}_p$. Then
 $$ p^n = \sum_{d \mid n} d \, I_d \quad \text{and} \quad I_n = \frac{1}{n} \sum_{d \mid n} \mu(d) \, p^{n/d} = M_p(n) . $$
 In particular $I_n \ge 1$ for each $n \ge 1$.

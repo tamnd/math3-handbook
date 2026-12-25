@@ -35,6 +35,9 @@ Among any $n + 1$ numbers from $\{1, 2, \dots, 2n\}$, one divides another.
 Each positive integer $x$ can be written in exactly one way as $x = m \cdot 2^k$ with $m$ odd and $k \ge 0$: divide by 2 until the result is odd. Call $m$ the odd part of $x$. For $x \le 2n$ the odd part is one of the $n$ odd numbers $1, 3, \dots, 2n - 1$. These are the boxes. Among $n + 1$ numbers, two have the same odd part $m$, say $x = m 2^k$ and $y = m 2^l$ with $k < l$. Then $y = 2^{l - k} x$, so $x$ divides $y$.
 :::
 
+::: lean prop:divisor-pair
+:::
+
 @fig:divisor-chains shows the ten boxes for $n = 10$. Inside a box the numbers form a chain, in which each number divides the next, so any two numbers of one box form a divisor pair. The bound is sharp. The $n$ numbers $n + 1, n + 2, \dots, 2n$ contain no divisor pair, since $2x > 2n$ for each of them, so no one of them divides a larger one. They lie in $n$ different boxes, one in each.
 
 ::: figure fig:divisor-chains {fig=d1-divisor-chains width=0.95}

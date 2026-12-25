@@ -11,15 +11,21 @@ Let $(U, \varphi)$ and $(V, \psi)$ be charts of a topological $n$-manifold $M$. 
 $$ \psi \circ \varphi^{-1} \colon \varphi(U \cap V) \to \psi(U \cap V) . $$
 :::
 
+::: lean def:smf-transition
+:::
+
 The sets $\varphi(U \cap V)$ and $\psi(U \cap V)$ are open in $\mathbb{R}^n$, since $U \cap V$ is open in $U$ and $V$, and $\varphi$ and $\psi$ are homeomorphisms. The transition map is a homeomorphism between them, with the inverse $\varphi \circ \psi^{-1}$. It is a map between open sets of $\mathbb{R}^n$, so N2 tells us what it means for it to be smooth.
 
 ::: definition def:smf-compatible (Smoothly compatible charts)
 Two charts $(U, \varphi)$ and $(V, \psi)$ of a topological manifold are **smoothly compatible** when $U \cap V = \emptyset$, or both transition maps $\psi \circ \varphi^{-1}$ and $\varphi \circ \psi^{-1}$ are smooth. Then each transition map is a [[diffeomorphism|diffeomorphism]] between open sets of $\mathbb{R}^n$.
 :::
 
+::: lean def:smf-compatible
+:::
+
 Both directions are needed. The map $t \mapsto t^3$ of $\mathbb{R}$ onto $\mathbb{R}$ is smooth and a homeomorphism, but its inverse is not smooth at $0$.
 
-::: proposition prop:smf-stereographic-transition (The stereographic transition map)
+::: proposition prop:smf-stereographic-transition (The stereographic transition map) {lean="none: this library has not stated it yet"}
 The stereographic charts $\varphi_N$ and $\varphi_S$ of $S^2$ overlap in $S^2 \setminus \{ N, S \}$, whose images are $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$. The transition map is
 $$ \varphi_S \circ \varphi_N^{-1}(\mathbf{u}) = \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert^2} , \qquad \mathbf{u} \ne \mathbf{0} , $$ {#eq:smf-inversion}
 and it is its own inverse. Its Jacobian determinant is $-1/\lVert \mathbf{u} \rVert^4$. So the two charts are smoothly compatible.
@@ -45,6 +51,9 @@ The transition map $\mathbf{u} \mapsto \mathbf{u}/\lVert \mathbf{u} \rVert^2$ of
 A **smooth atlas** of a topological $n$-manifold $M$ is a family $\mathcal{A} = \{ (U_\alpha, \varphi_\alpha) \}$ of charts whose domains cover $M$ and which are smoothly compatible in pairs.
 :::
 
+::: lean def:smf-atlas
+:::
+
 The two stereographic charts form a smooth atlas of $S^2$, by @prop:smf-stereographic-transition. One space has many atlases. The six graph charts of @sec:smf-four-examples form a second smooth atlas of $S^2$, and @sec:smf-examples shows that it gives the same calculus as the first one. To say what "the same" means, we collect all the charts that are compatible with an atlas.
 
 ::: lemma lem:smf-compatible-pair (Two charts compatible with an atlas)
@@ -57,13 +66,19 @@ $$ \psi \circ \varphi^{-1} = (\psi \circ \theta^{-1}) \circ (\theta \circ \varph
 Both factors are smooth, by the hypothesis. So $\psi \circ \varphi^{-1}$ is smooth near each point of its domain, and smoothness is a local property. The same argument with $\varphi$ and $\psi$ exchanged shows that $\varphi \circ \psi^{-1}$ is smooth.
 :::
 
+::: lean lem:smf-compatible-pair
+:::
+
 Compatibility is not transitive in general: the charts $t \mapsto t^3$ and $t \mapsto t$ of $\mathbb{R}$ are each compatible with the chart $t \mapsto t^3$ of the open set $(1, 2)$, and they are not compatible with each other. The lemma needs the domains of the middle charts to cover $M$.
 
 ::: definition def:smf-maximal-atlas (Maximal atlas)
 A smooth atlas $\mathcal{A}$ of $M$ is a **maximal atlas** when it is not contained in a larger smooth atlas. Then each chart that is smoothly compatible with all the charts of $\mathcal{A}$ already lies in $\mathcal{A}$.
 :::
 
-::: theorem thm:smf-maximal-atlas (Each atlas lies in one maximal atlas)
+::: lean def:smf-maximal-atlas
+:::
+
+::: theorem thm:smf-maximal-atlas (Each atlas lies in one maximal atlas) {lean="none: this library has not stated it yet"}
 Let $\mathcal{A}$ be a smooth atlas of a topological manifold $M$.
 
 1. The family $\overline{\mathcal{A}}$ of all charts of $M$ that are smoothly compatible with each chart of $\mathcal{A}$ is a maximal smooth atlas. It is the only maximal smooth atlas that contains $\mathcal{A}$.
@@ -82,12 +97,21 @@ It is maximal. Let $(U, \varphi)$ be a chart compatible with each chart of $\ove
 A **smooth structure** on a topological manifold $M$ is a maximal smooth atlas of $M$.
 :::
 
+::: lean def:smf-smooth-structure
+:::
+
 ::: definition def:smf-smooth-manifold (Smooth manifold)
 A **smooth manifold** of dimension $n$ is a topological $n$-manifold $M$ together with a smooth structure on $M$.
 :::
 
+::: lean def:smf-smooth-manifold
+:::
+
 ::: definition def:smf-chart (Smooth chart)
 Let $M$ be a smooth manifold. A **smooth chart** of $M$ is a chart that lies in its smooth structure. A **smooth coordinate ball** is the domain $U$ of a smooth chart $(U, \varphi)$ with $\varphi(U)$ an open ball of $\mathbb{R}^n$.
+:::
+
+::: lean def:smf-chart
 :::
 
 In practice we never write down a maximal atlas. It is far too large: it contains, for example, the restriction of each smooth chart to each open subset of its domain. We give a smooth atlas, and @thm:smf-maximal-atlas makes it a smooth structure. So $S^2$ with the two stereographic charts is a smooth manifold. When we say "a smooth chart of $S^2$", we mean any chart compatible with these two. Each point of a smooth manifold lies in a smooth coordinate ball, since we can restrict a smooth chart to a ball about $\varphi(p)$ in $\varphi(U)$.
@@ -96,7 +120,7 @@ From now on, a manifold means a smooth manifold, and a chart of a manifold means
 
 ## Two structures on the line
 
-::: proposition prop:smf-cube-root (The chart $t^3$)
+::: proposition prop:smf-cube-root (The chart $t^3$) {lean="none: this library has not stated it yet"}
 The maps $\varphi(t) = t$ and $\psi(t) = t^3$ are charts of $\mathbb{R}$ with the domain $\mathbb{R}$. Each one is a smooth atlas by itself, and the two are not smoothly compatible. So they give two different smooth structures on $\mathbb{R}$.
 :::
 
@@ -112,7 +136,7 @@ The transition maps of the charts $\varphi(t) = t$ and $\psi(t) = t^3$ of $\math
 
 The line with two origins has the same lesson in another form.
 
-::: proposition prop:smf-two-origins (The line with two origins has a smooth atlas)
+::: proposition prop:smf-two-origins (The line with two origins has a smooth atlas) {lean="none: this library has not stated it yet"}
 Let $L$ be the line with two origins, with the charts $\varphi_i \colon U_i \to \mathbb{R}$ that take $0_i$ to $0$ and each other point $x$ to $x$. The two charts form a smooth atlas, and $L$ is second countable and not Hausdorff.
 :::
 
@@ -126,7 +150,7 @@ So smooth transition maps do not make a space Hausdorff. This is why the definit
 
 Often we have a set with natural coordinate maps and no topology yet. The next theorem builds the topology and the smooth structure in one step. @sec:smf-projective uses it for the Grassmannians.
 
-::: theorem thm:smf-chart-lemma (The smooth manifold chart lemma)
+::: theorem thm:smf-chart-lemma (The smooth manifold chart lemma) {lean="none: this library has not stated it yet"}
 Let $M$ be a set, and let $\{ U_\alpha \}$ be a family of subsets of $M$ with maps $\varphi_\alpha \colon U_\alpha \to \mathbb{R}^n$. Suppose that:
 
 1. each $\varphi_\alpha$ is one to one, and $\varphi_\alpha(U_\alpha)$ is open in $\mathbb{R}^n$;

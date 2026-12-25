@@ -1,0 +1,12 @@
+key: barg2005
+type: article
+authors: [Alexander Barg, Gilles Zémor]
+title: "Concatenated codes: serial and parallel"
+journal: IEEE Transactions on Information Theory
+volume: 51
+number: 5
+year: 2005
+pages: 1625-1634
+doi: 10.1109/tit.2005.846392
+open: false
+note: "Studies concatenated codes and codes on bipartite graphs. Lemma 2 restates the decoding theorem of Zémor (2001) for codes on the edges of a bipartite graph."

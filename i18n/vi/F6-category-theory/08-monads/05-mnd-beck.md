@@ -1,7 +1,7 @@
 ---
 title: Định lý đơn tử của Beck
 source: content/F6-category-theory/08-monads/05-mnd-beck.md
-source_hash: "f0f3be2a"
+source_hash: "1ce1362f"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Hàm tử so sánh $K \colon \mathcal{D} \to \mathcal{C}^T$ là một đẳng c�
 ::: definition def:mnd-split-coequalizer (Bộ đối cân bằng chẻ)
 Một **bộ đối cân bằng chẻ** trong một phạm trù là một biểu đồ gồm các cấu xạ $f, g \colon A \to B$, $e \colon B \to C$, $s \colon C \to B$ và $t \colon B \to A$ với
 $$ e \circ f = e \circ g , \qquad e \circ s = 1_C , \qquad f \circ t = 1_B , \qquad g \circ t = s \circ e . $$
+:::
+
+::: lean def:mnd-split-coequalizer
 :::
 
 Tên gọi này có lý do: $e$ là một [[coequalizer|bộ đối cân bằng]] của $f$ và $g$. Cho $h \colon B \to Z$ thỏa $h \circ f = h \circ g$. Khi đó
@@ -37,6 +40,9 @@ Cho $G \colon \mathcal{D} \to \mathcal{C}$ là một hàm tử. Một cặp $f, 
 Một hàm tử $G \colon \mathcal{D} \to \mathcal{C}$ **có tính đơn tử** khi nó có một liên hợp trái $F$ và hàm tử so sánh $K \colon \mathcal{D} \to \mathcal{C}^T$ của đơn tử $T = G F$ là một [[equivalence-of-categories|tương đương phạm trù]].
 :::
 
+::: lean def:mnd-monadic
+:::
+
 Vậy các vật của $\mathcal{D}$ chính là các đại số trên $T$, sai khác một tương đương. Sau đây là ba ví dụ.
 
 1. Hàm tử quên $\mathsf{Mon} \to \mathsf{Set}$ có tính đơn tử, và $K$ là một đẳng cấu (@thm:mnd-list-monoids).
@@ -59,9 +65,12 @@ Theo bước 3, $k = h \circ \varepsilon_Y$ với một $h \colon Y \to Y'$ nào
 5. *Kết luận.* $K$ đầy đủ và trung thành và [[essentially-surjective-functor|toàn ánh cốt yếu]], nên nó là một tương đương (@thm:eqv-criterion).
 :::
 
+::: lean thm:mnd-beck
+:::
+
 ## Các phạm trù đại số có tính đơn tử
 
-::: proposition prop:mnd-grp-monadic (Nhóm, vành và môđun có tính đơn tử)
+::: proposition prop:mnd-grp-monadic (Nhóm, vành và môđun có tính đơn tử) {lean="none: Mathlib có định lý Beck nhưng không có các giả thiết của nó cho nhóm, vành và môđun, và mỗi trường hợp cần việc tạo các bộ đối cân bằng chẻ, một việc dài"}
 Các hàm tử quên từ $\mathsf{Grp}$, $\mathsf{CRing}$ và $\mathsf{Mod}_R$ đến $\mathsf{Set}$ có tính đơn tử.
 :::
 
@@ -85,6 +94,9 @@ Hàm tử quên $U \colon \mathsf{Top} \to \mathsf{Set}$ có một liên hợp t
 Liên hợp trái là hàm tử không gian rời rạc $D$ (@prop:adj-discrete-indiscrete). Song ánh của phép liên hợp gửi một ánh xạ tới chính nó, nên đơn vị và đối đơn vị là các ánh xạ đồng nhất. Vậy đơn tử $U D$ là đơn tử đồng nhất. Theo ví dụ thứ ba sau @thm:mnd-initial-terminal, $K = U$, và hàm tử này không đầy. Vậy $K$ không là một tương đương.
 
 Theo ngôn ngữ của @thm:mnd-beck, $U$ không phản ánh các bộ đối cân bằng của các cặp $U$-chẻ. Gọi $Y$ là không gian rời rạc trên $\{0, 1\}$ và $Y'$ là không gian thô. Ánh xạ đồng nhất $q \colon Y \to Y'$ đối cân bằng cặp $1_Y, 1_Y$, và $U(q)$ là một bộ đối cân bằng chẻ của $1, 1$ trong $\mathsf{Set}$. Nhưng $1_Y$ không phân tích qua $q$, vì ánh xạ đồng nhất $Y' \to Y$ không liên tục.
+:::
+
+::: lean prop:mnd-top-not-monadic
 :::
 
 Vậy các đại số trên đơn tử của một hàm tử quên chỉ thấy các phép toán và các đẳng thức. Một tôpô không có dạng này. @sec:mnd-ultrafilter cho thấy các không gian Hausdorff compact có dạng này, với siêu lọc thay cho danh sách.

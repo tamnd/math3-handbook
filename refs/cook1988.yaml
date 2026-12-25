@@ -1,0 +1,12 @@
+key: cook1988
+type: article
+authors: [Stephen A. Cook]
+title: Short propositional formulas represent nondeterministic computations
+venue: Information Processing Letters
+volume: "26"
+number: "5"
+pages: 269-270
+year: 1988
+doi: 10.1016/0020-0190(88)90152-4
+open: false
+note: Writes a nondeterministic computation of T steps as a formula in conjunctive normal form with O(T log T) clauses, with the oblivious simulation on two tapes.

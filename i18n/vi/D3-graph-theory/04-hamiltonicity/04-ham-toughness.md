@@ -1,7 +1,7 @@
 ---
 title: Độ bền
 source: content/D3-graph-theory/04-hamiltonicity/04-ham-toughness.md
-source_hash: "a69eca6e"
+source_hash: "2b06aad1"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Chvátal đã giả thuyết rằng có một số $t_0$ sao cho mọi đồ th�
 
 Câu hỏi này còn mở. Trong nhiều năm $t_0 = 2$ là phỏng đoán tự nhiên. Giá trị này không đúng.
 
-::: theorem thm:ham-bauer (Bauer, Broersma và Veldman)
+::: theorem thm:ham-bauer (Bauer, Broersma và Veldman) {lean="none: needs toughness and an explicit family of graphs; the proof is long"}
 Với mọi $\varepsilon > 0$ có một đồ thị không có chu trình Hamilton mà độ bền của nó ít nhất là $9/4 - \varepsilon$.
 :::
 

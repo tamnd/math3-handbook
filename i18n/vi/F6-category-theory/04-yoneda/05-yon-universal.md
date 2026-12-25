@@ -1,7 +1,7 @@
 ---
 title: Tính chất phổ dụng
 source: content/F6-category-theory/04-yoneda/05-yon-universal.md
-source_hash: "03e50b4a"
+source_hash: "4f0ee796"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Theo bổ đề Yoneda, một phép biến đổi tự nhiên $\operatorname{Hom
 Cho $\mathcal{C}$ là một phạm trù nhỏ địa phương, và cho $F$ là một tiền bó trên $\mathcal{C}$. Một **phần tử phổ dụng** của $F$ là một cặp $(A, a)$ gồm một vật $A$ và một phần tử $a \in F(A)$ sao cho với mỗi vật $Y$ và mỗi $y \in F(Y)$ có đúng một cấu xạ $f \colon Y \to A$ với $F(f)(a) = y$. Với một hàm tử $G \colon \mathcal{C} \to \mathsf{Set}$, một phần tử phổ dụng là một cặp $(A, a)$ với $a \in G(A)$ sao cho với mỗi $Y$ và $y \in G(Y)$ có đúng một $f \colon A \to Y$ với $G(f)(a) = y$.
 :::
 
+::: lean def:yon-universal-element
+:::
+
 ::: proposition prop:yon-universal (Phần tử phổ dụng là phép biểu diễn)
 Cho $F$ là một tiền bó trên một phạm trù nhỏ địa phương. Một cặp $(A, a)$ là một phần tử phổ dụng của $F$ khi và chỉ khi $\alpha^a \colon \operatorname{Hom}(-, A) \Rightarrow F$ là một đẳng cấu tự nhiên. Vì vậy các phép biểu diễn $(A, \alpha)$ của $F$ tương ứng với các phần tử phổ dụng, qua $\alpha \mapsto (A, \alpha_A(1_A))$. Điều tương tự đúng cho một hàm tử $\mathcal{C} \to \mathsf{Set}$, với $\operatorname{Hom}(A, -)$.
 :::
 
 ::: proof
 Ánh xạ $\alpha^a_Y$ biến $f$ thành $F(f)(a)$. Vì vậy $(A, a)$ là phổ dụng khi và chỉ khi mỗi $\alpha^a_Y$ là một song ánh, tức là khi phép biến đổi tự nhiên $\alpha^a$ là một đẳng cấu, theo @thm:fnt-componentwise-iso. Theo @thm:yon-lemma, mọi $\alpha \colon \operatorname{Hom}(-, A) \Rightarrow F$ đều là $\alpha^a$ với đúng một $a$, cụ thể là $a = \alpha_A(1_A)$. Trường hợp hiệp biến suy ra theo cùng cách từ @cor:yon-covariant.
+:::
+
+::: lean prop:yon-universal
 :::
 
 Khi một định lý nói rằng $(A, a)$ là một phần tử phổ dụng của một hàm tử nào đó, ta nói rằng $A$, cùng với $a$, có một **tính chất phổ dụng**. Các ví dụ của @sec:yon-representable là các tính chất phổ dụng. Với tập lũy thừa, $(\{0, 1\}, \{1\})$ là một phần tử phổ dụng của $\mathcal{P}$: mỗi tập con $T \subseteq Y$ là $f^{-1}(\{1\})$ với đúng một ánh xạ $f \colon Y \to \{0, 1\}$. Với các nhóm, $(\mathbb{Z}, 1)$ là một phần tử phổ dụng của hàm tử quên.
@@ -56,6 +62,9 @@ Cho $F$ là một tiền bó trên một phạm trù nhỏ địa phương, và 
 
 ::: proof
 Theo @prop:yon-universal, $\alpha^a \colon \operatorname{Hom}(-, A) \Rightarrow F$ và $\alpha^b \colon \operatorname{Hom}(-, B) \Rightarrow F$ là các đẳng cấu tự nhiên. Vì vậy $\gamma = (\alpha^b)^{-1} \circ \alpha^a$ là một đẳng cấu tự nhiên từ $\operatorname{Hom}(-, A)$ đến $\operatorname{Hom}(-, B)$. Theo @cor:yon-iso, $\gamma = \operatorname{Hom}(-, h)$ với một đẳng cấu $h \colon A \to B$, trong đó $h = \gamma_A(1_A)$. Khi đó $\alpha^b_A(h) = \alpha^a_A(1_A)$, tức là $F(h)(b) = a$. Nếu $h' \colon A \to B$ cũng thỏa $F(h')(b) = a$, thì $\alpha^b_A(h') = \alpha^b_A(h)$, và $h' = h$ vì $\alpha^b_A$ là đơn ánh. Trường hợp hiệp biến cũng vậy với @cor:yon-covariant, hoặc suy ra bằng cách áp dụng trường hợp thứ nhất cho $\mathcal{C}^{\mathrm{op}}$.
+:::
+
+::: lean thm:yon-unique
 :::
 
 Áp dụng cho @ex:yon-universal, định lý nói như sau. Hai nhóm tự do trên $S$ đẳng cấu với nhau qua đúng một đẳng cấu giữ cố định $S$. Hai tích tensor của $V$ và $W$ đẳng cấu với nhau qua đúng một ánh xạ tuyến tính biến $v \otimes w$ thành $v \otimes' w$, đó là phần 2 của A2, @thm:tp-universal. Hai tích của $X$ và $Y$ đồng phôi với nhau qua đúng một ánh xạ tôn trọng các phép chiếu. Trước đây mỗi điều này là một chứng minh riêng, và giờ mỗi điều chỉ cần một dòng.

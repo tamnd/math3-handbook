@@ -27,7 +27,7 @@ T0, T1, D0, D1 = -3.5, 7.6, -2.0, 12.5
 TOP = 2 * D1 ** 0.5
 ALT = ("A parabola opening upward through the origin in the plane of trace and determinant. The inside of the "
        "parabola is tinted and marked complex; below it is marked real. Five matrices are marked as points.")
-POS = {"A": "right", "P": "below right", "R": "right", "S": "right", "Q": "left"}
+POS = {"A": "right", "P": "below right", "R": "right", "S": "below right", "Q": "left"}
 
 
 @figure("a1-trace-det-plane", size=(3.9, 2.8), aspect="auto", alt=ALT)

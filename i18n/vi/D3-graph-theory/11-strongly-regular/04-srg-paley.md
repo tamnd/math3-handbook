@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị Paley"
 source: content/D3-graph-theory/11-strongly-regular/04-srg-paley.md
-source_hash: "5257f13b"
+source_hash: "d8c22a67"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $p$ là một số nguyên tố lẻ. Khi đó:
 1. Nếu $x^2 \equiv y^2$, thì $p$ chia hết $(x - y)(x + y)$, nên $x \equiv y$ hoặc $x \equiv -y$ theo @thm:euclid-lemma. Vì $p$ lẻ, $y \not\equiv -y$ với $y \not\equiv 0$. Vậy mỗi số chính phương có đúng hai căn bậc hai trong các thặng dư khác 0, và có $(p - 1)/2$ số chính phương.
 2. Một tích các số chính phương là bình phương của tích các căn. Cho $q = y^2$ là một số chính phương khác 0, với $y'$ là nghịch đảo của $y$ (@prop:inverse-mod-n). Nếu $qt$ là một số chính phương $z^2$, thì $t = (y'z)^2$ là số chính phương. Vậy một số chính phương nhân với một số không chính phương là số không chính phương. Cố định một số không chính phương $t$. Ánh xạ $x \mapsto tx$ là đơn ánh, nên nó biến $(p - 1)/2$ số chính phương thành $(p - 1)/2$ số không chính phương. Vậy mọi số không chính phương có dạng $tq$ với $q$ là số chính phương, và $(tq)(tq') = t^2qq'$ là số chính phương.
 3. Ghép mỗi $x$ trong $1, \dots, p - 1$ với $-x$. Khi đó $(p - 1)! \equiv (-1)^{(p - 1)/2}\, m^2$ với $m = ((p - 1)/2)!$. Số mũ $(p - 1)/2$ chẵn. Định lý Wilson (@exr:pc-wilson) cho $(p - 1)! \equiv -1$, nên $-1 \equiv m^2$.
+:::
+
+::: lean prop:srg-squares-mod-p
 :::
 
 Với $p = 13$ các số chính phương là $1, 4, 9, 3, 12, 10$, bình phương của $1, \dots, 6$. Với $p \equiv 3 \pmod 4$, $-1$ không phải là số chính phương (@exr:srg-minus-one).
@@ -45,7 +48,10 @@ Cho $t$ là một số không chính phương modulo $p$. Ánh xạ $x \mapsto t
 Ánh xạ này là đơn ánh, vì $t$ có nghịch đảo. Với $x \ne y$, $tx - ty = t(x - y)$ là số không chính phương đúng khi $x - y$ là số chính phương, theo @prop:srg-squares-mod-p. Vậy các đỉnh kề nhau đi tới các đỉnh không kề nhau, và các đỉnh không kề nhau đi tới các đỉnh kề nhau.
 :::
 
-::: theorem thm:srg-paley (Đồ thị Paley là chính quy mạnh)
+::: lean prop:srg-paley-self-complementary
+:::
+
+::: theorem thm:srg-paley (Đồ thị Paley là chính quy mạnh) {lean="none: needs quadratic character sums over ZMod p; the proof is long"}
 Cho $p$ là một số nguyên tố với $p \equiv 1 \pmod 4$. Đồ thị Paley $P(p)$ là một đồ thị hội nghị, với các tham số
 $$ \Big(p, \ \frac{p - 1}{2}, \ \frac{p - 5}{4}, \ \frac{p - 1}{4}\Big) . $$
 :::

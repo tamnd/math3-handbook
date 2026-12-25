@@ -1,7 +1,7 @@
 ---
 title: Không gian thuần nhất
 source: content/G2-classical-geometry/12-erlangen/03-erl-homogeneous.md
-source_hash: "bd6cffe7"
+source_hash: "5026214c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong một hình học Klein, nhóm là đối tượng chính, và tập các 
 
 ::: definition def:erl-homogeneous-space (Không gian thuần nhất)
 Một **không gian thuần nhất** của một nhóm $G$ là một tập $X$ cùng với một tác động bắc cầu của $G$. Với một nhóm con $H$ của $G$, nhóm tác động lên tập $G / H$ các lớp kề trái của $H$ theo $g \cdot (g' H) = (g g') H$.
+:::
+
+::: lean def:erl-homogeneous-space
 :::
 
 Vậy một hình học Klein là một không gian thuần nhất cùng với một cái tên cho các hình của nó.
@@ -28,7 +31,10 @@ Cho $G$ tác động bắc cầu lên $X$, cho $x$ thuộc $X$, và cho $H = G_x
 3. Lớp kề $g K$ là $g \cdot K$, nên quỹ đạo của $K$ là toàn bộ $G / K$. Hơn nữa $g K = K$ khi và chỉ khi $g$ thuộc $K$.
 :::
 
-Theo phần 2, các nhóm con ổn định của mọi điểm liên hợp với nhau, nên một nhóm con $H$ mô tả tất cả chúng. Với ba mặt phẳng metric của tập này, ta lấy điểm gốc $o$: gốc tọa độ của $\mathbb{R}^2$, và điểm $e_3 = (0, 0, 1)$ của $S^2$ và của $\mathbf{H}^2$.
+::: lean thm:erl-homogeneous
+:::
+
+Theo phần 2, các nhóm con ổn định của mọi điểm liên hợp với nhau, nên một nhóm con $H$ mô tả tất cả chúng. Với ba mặt phẳng mêtric của tập này, ta lấy điểm gốc $o$: gốc tọa độ của $\mathbb{R}^2$, và điểm $e_3 = (0, 0, 1)$ của $S^2$ và của $\mathbf{H}^2$.
 
 ::: example ex:erl-three-quotients (Ba mặt phẳng dưới dạng thương)
 1. Theo @prop:ipl-semidirect, nhóm con ổn định của $0$ trong $\mathrm{E}(2)$ là $\mathrm{O}(2)$, nên $\mathrm{E}^2 = \mathrm{E}(2) / \mathrm{O}(2)$.
@@ -44,9 +50,9 @@ Nhóm con ổn định $\mathrm{O}(2)$ của điểm gốc $o$ trong $\mathrm{E}
 
 ## Bất biến của cặp điểm và của bốn điểm
 
-Một hình học metric có khoảng cách của nó là một bất biến của các cặp điểm.
+Một hình học mêtric có khoảng cách của nó là một bất biến của các cặp điểm.
 
-::: proposition prop:erl-invariants-pairs (Bất biến của cặp điểm và của bốn điểm)
+::: proposition prop:erl-invariants-pairs (Bất biến của cặp điểm và của bốn điểm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. Trong mỗi hình học $\mathrm{E}^2$, $S^2$ và $\mathbf{H}^2$, hai cặp điểm $(x, y)$ và $(x', y')$ bằng nhau khi và chỉ khi $d(x, y) = d(x', y')$.
 2. Trong $\mathbb{RP}^2$ với $\mathrm{PGL}_3(\mathbb{R})$, hai cặp bất kỳ gồm các điểm phân biệt đều bằng nhau. Hai danh sách $(A, B, C, D)$ và $(A', B', C', D')$, mỗi danh sách gồm bốn điểm phân biệt nằm trên một đường thẳng, bằng nhau khi và chỉ khi $(A, B; C, D) = (A', B'; C', D')$.
 :::
@@ -56,7 +62,7 @@ Một hình học metric có khoảng cách của nó là một bất biến c�
 2. Một cặp điểm phân biệt $P$, $Q$ mở rộng được thành một mục tiêu xạ ảnh $P, Q, R, S$ (@def:pmap-frame), và $P', Q'$ cũng vậy. Theo @thm:pmap-frame, có một ánh xạ xạ ảnh gửi mục tiêu thứ nhất tới mục tiêu thứ hai. Với bốn điểm trên một đường thẳng, một ánh xạ xạ ảnh giữ tỉ số kép (@thm:pmap-cross-ratio-invariant). Ngược lại, cho các tỉ số kép bằng nhau. Chọn các vectơ với $A = [a]$, $B = [b]$, $C = [a + b]$, điều này làm được vì $C$ nằm trên $AB$ và khác $A$ và $B$, và chọn $a'$, $b'$ theo cùng cách cho danh sách thứ hai. Chọn $e$ nằm ngoài bao tuyến tính của $a$ và $b$, và $e'$ nằm ngoài bao tuyến tính của $a'$ và $b'$. Ánh xạ tuyến tính với $a \mapsto a'$, $b \mapsto b'$, $e \mapsto e'$ cho một ánh xạ xạ ảnh $f$ với $f(A) = A'$, $f(B) = B'$ và $f(C) = C'$. Khi đó $(A', B'; C', f(D)) = (A, B; C, D) = (A', B'; C', D')$. Theo @lem:pmap-cross-ratio-coordinates, tỉ số kép $(c - a)(d - b) / ((c - b)(d - a))$ là một phân thức dạng $(\alpha d + \beta) / (\gamma d + \delta)$ theo $d$, và phân thức này nhận mỗi giá trị nhiều nhất một lần. Vậy $f(D) = D'$.
 :::
 
-Như vậy tỉ số kép đóng trong hình học xạ ảnh vai trò mà khoảng cách đóng trong hình học metric. Mục tiếp theo biến nhận xét này thành một cách dựng: một khoảng cách làm từ một tỉ số kép.
+Như vậy tỉ số kép đóng trong hình học xạ ảnh vai trò mà khoảng cách đóng trong hình học mêtric. Mục tiếp theo biến nhận xét này thành một cách dựng: một khoảng cách làm từ một tỉ số kép.
 
 ::: check chk:erl-homogeneous
 1. Nhóm con ổn định của điểm $(1, 2)$ trong $\mathrm{E}(2)$ là gì? Hãy viết nó dưới dạng $g\,\mathrm{O}(2)\,g^{-1}$.

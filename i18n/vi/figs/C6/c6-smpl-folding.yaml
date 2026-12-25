@@ -1,0 +1,3 @@
+# The labels of figs/C6/c6-smpl-folding.py in Vietnamese.
+# Alt: Một đồ thị với tần số được phát từ 0 đến 16 kilôhéc theo chiều ngang và tần số nghe thấy từ 0 đến 4 kilôhéc theo chiều dọc. Đường này có hình chữ chi: nó đi từ 0 lên 4 tại 4, xuống 0 tại 8, lên 4 tại 12 và xuống 0 tại 16. Điểm có hoành độ 7 và tung độ 1 được đánh dấu.
+'$\text{heard}\;(\mathrm{kHz})$': '$\text{nghe thấy}\;(\mathrm{kHz})$'

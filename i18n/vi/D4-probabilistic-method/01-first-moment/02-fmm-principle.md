@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý mômen bậc nhất
 source: content/D4-probabilistic-method/01-first-moment/02-fmm-principle.md
-source_hash: "9138dd68"
+source_hash: "abee6462"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ $$
 $$ {#eq:fmm-ramsey-mean}
 và $\mathbb{E} X < 1$ cho một cách tô không có $K_k$ đơn sắc nào, nên $R(k,k) > n$. D1 chặn $\binom{n}{k}$ bởi $n^k/k!$ rồi bỏ đi thừa số $k!$. Một cận tốt hơn cho $k!$ cho kết quả mạnh hơn.
 
-::: proposition prop:fmm-ramsey-sharper (Một cận Ramsey chặt hơn)
+::: proposition prop:fmm-ramsey-sharper (Một cận Ramsey chặt hơn) {lean="none: an asymptotic bound from Stirling-type estimates of `C(n, k)`; the proof is long, and Ramsey numbers are not in Mathlib"}
 Cho $k \ge 2$. Khi đó $R(k,k) > n$ với mọi số nguyên $n$ thỏa
 $$
 n \le 2^{-1/k} \frac{k \, 2^{k/2}}{e \sqrt{2}}.

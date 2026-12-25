@@ -1,7 +1,7 @@
 ---
 title: Thứ tự
 source: content/G2-classical-geometry/01-hilbert-axioms/03-hax-betweenness.md
-source_hash: "1bca9fa4"
+source_hash: "96dee203"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,10 +17,16 @@ Nhóm tiên đề thứ hai nói về thêm một khái niệm không định ng
 - B4: tiên đề Pasch, @def:hax-pasch ở dưới.
 :::
 
+::: lean def:hax-betweenness
+:::
+
 B2 nói rằng một đường thẳng tiếp tục đi qua khỏi mỗi điểm của nó, đó là định đề thứ hai của Euclid. B3 loại trừ một đường thẳng khép kín như một đường tròn, trên đó theo một nghĩa nào đó mỗi điểm trong ba điểm đều nằm giữa hai điểm kia.
 
 ::: definition def:hax-segment (Đoạn thẳng và tia)
 Cho $A \ne B$. [Đoạn thẳng]{.idx} $AB$ là tập chứa $A$, $B$ và mọi điểm nằm giữa $A$ và $B$. [Tia]{.idx} từ $A$ qua $B$ là tập các điểm $P$ của đường thẳng $AB$ sao cho $A$ không nằm giữa $P$ và $B$. Điểm $A$ là gốc của nó.
+:::
+
+::: lean def:hax-segment
 :::
 
 Vậy tia từ $A$ qua $B$ chứa $A$, các điểm của đoạn thẳng $AB$, và các điểm $P$ sao cho $B$ nằm giữa $A$ và $P$. Cho $A$, $B$, $C$ là ba điểm không thẳng hàng. Tam giác $ABC$ là hợp của các đoạn thẳng $AB$, $BC$ và $CA$, là các cạnh của nó; $A$, $B$ và $C$ là các đỉnh của nó.
@@ -29,13 +35,16 @@ Vậy tia từ $A$ qua $B$ chứa $A$, các điểm của đoạn thẳng $AB$, 
 **Tiên đề Pasch** là phát biểu B4: cho $ABC$ là một tam giác và $\ell$ là một đường thẳng không đi qua điểm nào trong $A$, $B$, $C$. Nếu $\ell$ gặp đoạn thẳng $AB$, thì $\ell$ cũng gặp đoạn thẳng $AC$ hoặc đoạn thẳng $BC$.
 :::
 
+::: lean def:hax-pasch
+:::
+
 @fig:hax-pasch minh họa tiên đề. Một đường thẳng đi vào một tam giác qua một cạnh thì phải đi ra qua một cạnh khác. Moritz Pasch phát biểu tiên đề này năm 1882 [@pasch1882]. Euclid dùng nó nhiều lần mà không nói một lời.
 
 ::: figure fig:hax-pasch {fig=g2-hax-pasch width=0.55}
 Tiên đề Pasch. Đường thẳng $\ell$ gặp cạnh $AB$ tại $D$ và không đi qua đỉnh nào, nên nó gặp một trong hai cạnh còn lại; ở đây nó gặp $AC$ tại $E$.
 :::
 
-::: lemma lem:hax-pasch-two-sides (Một đường thẳng gặp không cạnh nào hoặc hai cạnh)
+::: lemma lem:hax-pasch-two-sides (Một đường thẳng gặp không cạnh nào hoặc hai cạnh) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $ABC$ là một tam giác và $\ell$ là một đường thẳng không đi qua đỉnh nào của nó. Khi đó $\ell$ hoặc không gặp cạnh nào trong ba cạnh, hoặc gặp đúng hai cạnh.
 :::
 
@@ -49,7 +58,7 @@ Các điểm $A$, $D$, $F$ không thẳng hàng, vì các đường thẳng $AB$
 
 Cho $\ell$ là một đường thẳng. Hai điểm $A$ và $B$ không nằm trên $\ell$ ở cùng phía đối với $\ell$ khi $A = B$ hoặc đoạn thẳng $AB$ không gặp $\ell$.
 
-::: theorem thm:hax-plane-separation (Sự phân chia mặt phẳng)
+::: theorem thm:hax-plane-separation (Sự phân chia mặt phẳng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\ell$ là một đường thẳng. “Ở cùng phía đối với $\ell$” là một quan hệ tương đương trên các điểm không nằm trên $\ell$, và nó có đúng hai lớp.
 :::
 
@@ -67,11 +76,14 @@ Có ít nhất hai lớp. Theo I3, có một điểm $A$ không nằm trên $\el
 Có nhiều nhất hai lớp. Cho $A \not\sim B$ và $B \not\sim C$; ta chứng tỏ $A \sim C$. Nếu $A$, $B$, $C$ không thẳng hàng, $\ell$ gặp các cạnh $AB$ và $BC$ của tam giác $ABC$, nên theo @lem:hax-pasch-two-sides nó không gặp $AC$. Trường hợp ba điểm thẳng hàng là @exr:hax-separation-collinear. Vậy một điểm không nằm trên $\ell$ thuộc lớp của $A$ hoặc thuộc lớp của $E$, và đó là các lớp duy nhất.
 :::
 
+::: lean def:hax-side
+:::
+
 ## Góc và định lý thanh ngang
 
 Một [góc]{.idx} là hợp của hai tia có chung gốc mà không nằm trên một đường thẳng. Với ba điểm $A$, $B$, $C$ không thẳng hàng, $\angle BAC$ là hợp của tia từ $A$ qua $B$ và tia từ $A$ qua $C$. Một điểm $D$ nằm trong miền trong của $\angle BAC$ khi hai điều kiện được thỏa mãn, như trong @fig:hax-crossbar. Điểm $D$ ở cùng phía với $C$ đối với đường thẳng $AB$, và ở cùng phía với $B$ đối với đường thẳng $AC$.
 
-::: theorem thm:hax-crossbar (Định lý thanh ngang)
+::: theorem thm:hax-crossbar (Định lý thanh ngang) {lean="none: chứng minh cần sự phân chia mặt phẳng, mà thư viện này chưa phát biểu"}
 Nếu $D$ nằm trong miền trong của $\angle BAC$, thì tia từ $A$ qua $D$ gặp đoạn thẳng $BC$ tại một điểm nằm giữa $B$ và $C$.
 :::
 

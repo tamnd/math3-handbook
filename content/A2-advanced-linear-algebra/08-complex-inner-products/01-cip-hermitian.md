@@ -59,6 +59,9 @@ For matrices, the row $z^*$ of conjugates has a general form.
 The **conjugate transpose** of an $m \times n$ complex matrix $A$ is the $n \times m$ matrix $A^*$ with the entries $(A^*)_{jk} = \overline{a_{kj}}$. It is the transpose of $A$ with each entry conjugated.
 :::
 
+::: lean def:cip-conjugate-transpose
+:::
+
 For example,
 $$ A = \begin{pmatrix} 1 & i \\ 2 - i & 3 \end{pmatrix}, \qquad A^* = \begin{pmatrix} 1 & 2 + i \\ -i & 3 \end{pmatrix} . $$
 For a real matrix, $A^* = A^{\mathsf T}$. The rules of the transpose carry over, but a scalar comes out conjugated:

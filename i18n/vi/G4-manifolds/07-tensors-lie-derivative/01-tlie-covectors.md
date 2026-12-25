@@ -1,7 +1,7 @@
 ---
 title: Trường đối vectơ
 source: content/G4-manifolds/07-tensors-lie-derivative/01-tlie-covectors.md
-source_hash: "93e376b4"
+source_hash: "12883678"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Chương 2 gắn với mỗi điểm $p$ của một đa tạp $M$ không gian �
 
 ::: definition def:tlie-covector-field (Trường đối vectơ)
 Cho $M$ là một đa tạp trơn. Một **trường đối vectơ** trên $M$ là một lát cắt $\omega$ của phân thớ đối tiếp xúc $T^*M$ (@def:vbd-section): nó gán cho mỗi điểm $p$ một đối vectơ $\omega_p \in T_p^*M$. Nó là một **trường đối vectơ trơn** khi $\omega \colon M \to T^*M$ trơn. Các trường đối vectơ trơn trên $M$ tạo thành một không gian vectơ $\mathfrak{X}^*(M)$.
+:::
+
+::: lean def:tlie-covector-field
 :::
 
 Trường đối vectơ còn được gọi là 1-dạng, như trong N2, nơi một [[one-form|1-dạng]] trên một tập mở của $\mathbb{R}^n$ là một trường các hàm tuyến tính trên $\mathbb{R}^n$ (@def:differential-1-form). Trong một bản đồ $(U, (x^i))$, các đối vectơ $dx^1|_p, \dots, dx^n|_p$ là cơ sở đối ngẫu của $\partial/\partial x^1|_p, \dots, \partial/\partial x^n|_p$ (@prop:tgt-dual-basis). Vậy mỗi trường đối vectơ có các thành phần trên $U$:
@@ -57,6 +60,9 @@ Cho $\omega$ là một trường đối vectơ trơn trên $M$, và cho $\gamma 
 $$ \int_\gamma \omega = \sum_{m=1}^k \int_{t_{m-1}}^{t_m} \omega_{\gamma(t)}\big( \gamma'(t) \big) \, dt . $$ {#eq:tlie-line-integral}
 :::
 
+::: lean def:tlie-line-integral
+:::
+
 Nếu $\gamma$ nằm trong một bản đồ, @eq:tlie-covector-components cho $\omega_{\gamma(t)}(\gamma'(t)) = \sum_i \omega_i(\gamma(t)) \, (\gamma^i)'(t)$. Vậy tích phân đường này là tích phân đường của trường vectơ $(\omega_1, \dots, \omega_n)$ dọc theo đường cong $\gamma$ trong tọa độ, theo nghĩa của @def:line-integral-vector. Ba quy tắc suy ra từ định nghĩa.
 
 1. Một phép đổi tham số giữ nguyên hướng không làm thay đổi $\int_\gamma \omega$, và một phép đổi tham số đảo hướng làm đổi dấu. Đây là quy tắc đổi biến, vì vận tốc của $\gamma \circ \phi$ là $\phi'(s) \, \gamma'(\phi(s))$.
@@ -65,7 +71,7 @@ Nếu $\gamma$ nằm trong một bản đồ, @eq:tlie-covector-components cho $
 
 Vậy tích phân đường của một vi phân dọc theo một đường cong đóng, tức đường cong có $\gamma(a) = \gamma(b)$, bằng $0$.
 
-::: proposition prop:tlie-angle-form (Dạng góc không phải là một vi phân)
+::: proposition prop:tlie-angle-form (Dạng góc không phải là một vi phân) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\omega = (-y \, dx + x \, dy)/(x^2 + y^2)$ trên $\mathbb{R}^2 \setminus \{0\}$, và cho $\iota \colon S^1 \to \mathbb{R}^2 \setminus \{0\}$ là phép bao hàm.
 
 1. $\omega$ thỏa @eq:tlie-closed, và $\omega = d\theta$ trên mỗi tập mở mà trên đó một hàm góc $\theta$ trơn.

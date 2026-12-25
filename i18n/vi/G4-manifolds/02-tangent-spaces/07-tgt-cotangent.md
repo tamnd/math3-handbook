@@ -1,7 +1,7 @@
 ---
 title: Đối vectơ
 source: content/G4-manifolds/02-tangent-spaces/07-tgt-cotangent.md
-source_hash: "63df9570"
+source_hash: "44919388"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,14 @@ Một hàm trơn $f$ trên $M$ có vi phân $df_p \colon T_pM \to T_{f(p)}\mathb
 **Không gian đối tiếp xúc** của $M$ tại $p$ là [[dual-space|không gian đối ngẫu]] $T_p^*M$ của $T_pM$, tức là không gian các ánh xạ tuyến tính $T_pM \to \mathbb{R}$ (@def:dual-space). Các phần tử của nó là **các đối vectơ** tại $p$.
 :::
 
+::: lean def:tgt-cotangent-space
+:::
+
 Với một hàm trơn $f$, đồng nhất $T_{f(p)}\mathbb{R}$ với $\mathbb{R}$ qua $c \, d/dt \mapsto c$. Khi đó $df_p$ trở thành đối vectơ
 $$ df_p(v) = v(f) , \qquad v \in T_pM . $$ {#eq:tgt-df}
 Thật vậy, $df_p(v)$ là đạo hàm tại một điểm $g \mapsto v(g \circ f)$, và hệ số của $d/dt$ trong nó là giá trị $v(f)$ của nó trên hàm tọa độ $t$ của $\mathbb{R}$. Vậy $df_p$ ghi lại các đạo hàm của $f$ theo mọi vectơ tiếp xúc tại $p$. Trong $\mathbb{R}^n$, $df_{\mathbf{a}}(\mathbf{v}) = \nabla f(\mathbf{a}) \cdot \mathbf{v}$: đối vectơ là hàng các đạo hàm riêng, tác động lên các vectơ cột.
 
-::: proposition prop:tgt-dual-basis (Cơ sở đối ngẫu của một bản đồ)
+::: proposition prop:tgt-dual-basis (Cơ sở đối ngẫu của một bản đồ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $(x^i)$ là tọa độ của một bản đồ trơn tại $p$. Các đối vectơ $dx^1|_p, \dots, dx^n|_p$ tạo thành [[dual-basis|cơ sở đối ngẫu]] của cơ sở $\partial/\partial x^1|_p, \dots, \partial/\partial x^n|_p$ (@def:dual-basis). Với một hàm $f$ trơn gần $p$, và với mỗi đối vectơ $\omega \in T_p^*M$,
 $$ df_p = \sum_{i=1}^n \frac{\partial f}{\partial x^i}(p) \, dx^i|_p , \qquad \omega = \sum_{i=1}^n \omega\Big( \frac{\partial}{\partial x^i}\Big|_p \Big) \, dx^i|_p . $$ {#eq:tgt-df-coordinates}
 Nếu $(\tilde{x}^j)$ là tọa độ của một bản đồ thứ hai thì
@@ -58,6 +61,9 @@ Hình ảnh này khớp với phép đổi tọa độ. Kéo giãn mặt phẳng
 
 ::: definition def:tgt-cotangent-bundle (Phân thớ đối tiếp xúc)
 **Phân thớ đối tiếp xúc** của $M$ là hợp rời $T^*M = \bigsqcup_{p \in M} T_p^*M$ của các không gian đối tiếp xúc, với phép chiếu $\pi(p, \omega) = p$. Với một bản đồ trơn $(U, (x^i))$, bản đồ tự nhiên của nó biến $\big( p, \sum_i \xi_i \, dx^i|_p \big)$ thành $(x^1(p), \dots, x^n(p), \xi_1, \dots, \xi_n)$.
+:::
+
+::: lean def:tgt-cotangent-bundle
 :::
 
 Chứng minh của @thm:tgt-tangent-bundle lại dùng được, từng chữ một. Thay đổi duy nhất là ánh xạ chuyển, bây giờ là

@@ -85,6 +85,9 @@ example {C : Type*} [Category C] [MonoidalCategory C] [MonoidalClosed C] (A X Y 
 ```
 :::
 
+::: lean exr:mcc-lean
+:::
+
 ## Talk about it
 
 - The associator of $\mathsf{Set}$ is "obvious", yet the definition asks for it as data. Discuss what goes wrong if a book identifies $(A \times B) \times C$ with $A \times (B \times C)$ as sets.

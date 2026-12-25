@@ -1,0 +1,5 @@
+title: "Designs from codes: the Assmus-Mattson theorem"
+budget: 20
+concepts: [codeword-support, t-design, steiner-system, fisher-inequality, assmus-mattson-theorem, witt-design]
+figures: [d5-asm-opening, d5-asm-incidence, d5-asm-lambda, d5-asm-shorten, d5-asm-golay, d5-asm-octads, d5-asm-table, d5-asm-plane10]
+sources: [assmusmattson1969, fisher1940, witt1938, havlicek2001, curtis1976, bruck1949, lam1989, lam1991, bright2021, teirlinck1987, keevash2014, macwilliams1977, huffmanpless2003]

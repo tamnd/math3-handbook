@@ -1,7 +1,7 @@
 ---
 title: Tích trong Hermite
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/01-cip-hermitian.md
-source_hash: "82b37ae0"
+source_hash: "54f07831"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Với ma trận, hàng $z^*$ gồm các liên hợp có một dạng tổng quá
 
 ::: definition def:cip-conjugate-transpose (Chuyển vị liên hợp)
 **Chuyển vị liên hợp** của một ma trận phức $A$ cỡ $m \times n$ là ma trận $A^*$ cỡ $n \times m$ với các phần tử $(A^*)_{jk} = \overline{a_{kj}}$. Nó là chuyển vị của $A$ với mỗi phần tử được lấy liên hợp.
+:::
+
+::: lean def:cip-conjugate-transpose
 :::
 
 Chẳng hạn,

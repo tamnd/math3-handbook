@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết Clifford"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/04-mck-clifford.md
-source_hash: "d7a203ba"
+source_hash: "3b99d76a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,13 +17,16 @@ Cho $\theta \in \operatorname{Irr}(N)$. **Nhóm quán tính của một đặc t
 $$ I_G(\theta) = \{g \in G : {}^g\theta = \theta\}. $$
 :::
 
+::: lean def:mck-inertia
+:::
+
 Nhóm quán tính là một nhóm con, và nó chứa $N$, vì ${}^n\theta = \theta$ với $n \in N$. Theo định lý quỹ đạo và nhóm con ổn định, $\theta$ có đúng $[G : I_G(\theta)]$ liên hợp phân biệt.
 
 Với $\chi \in \operatorname{Irr}(G)$ và $\theta \in \operatorname{Irr}(N)$, ta nói $\chi$ nằm trên $\theta$ khi $\langle \operatorname{Res}_N\chi, \theta \rangle \ne 0$, và ta viết $\operatorname{Irr}(G \mid \theta)$ cho tập các $\chi$ như vậy.
 
 ## Định lý Clifford
 
-::: theorem thm:mck-clifford (Định lý Clifford)
+::: theorem thm:mck-clifford (Định lý Clifford) {lean="none: Mathlib chưa có lý thuyết Clifford, và chứng minh được để lại cho một lượt sau"}
 Cho $\chi \in \operatorname{Irr}(G)$, và cho $\theta$ là một thành phần bất khả quy của $\operatorname{Res}_N\chi$. Cho $\theta_1 = \theta, \theta_2, \dots, \theta_t$ là các liên hợp phân biệt của $\theta$ dưới $G$. Khi đó
 $$ \operatorname{Res}_N\chi = e\,(\theta_1 + \theta_2 + \dots + \theta_t), $$
 trong đó $e = \langle \operatorname{Res}_N\chi, \theta \rangle$ và $t = [G : I_G(\theta)]$. Đặc biệt, $\chi(1) = et\,\theta(1)$.
@@ -53,7 +56,7 @@ Bốn đặc trưng tuyến tính của $V_4$, cùng các giá trị của chún
 
 Cho $\theta \in \operatorname{Irr}(N)$ và $I = I_G(\theta)$. Các đặc trưng của $G$ nằm trên $\theta$ đến từ các đặc trưng của nhóm nhỏ hơn $I$.
 
-::: proposition prop:mck-clifford-correspondence (Tương ứng Clifford)
+::: proposition prop:mck-clifford-correspondence (Tương ứng Clifford) {lean="none: Mathlib chưa có lý thuyết Clifford, và chứng minh được để lại cho một lượt sau"}
 Ánh xạ $\eta \mapsto \operatorname{Ind}_I^G\eta$ là một song ánh từ $\operatorname{Irr}(I \mid \theta)$ lên $\operatorname{Irr}(G \mid \theta)$.
 :::
 
@@ -64,7 +67,7 @@ vì các lớp kề $sI$ cho mỗi liên hợp của $\theta$ đúng một lần
 
 Cho $\chi$ là một thành phần bất khả quy của $\operatorname{Ind}\eta$. Theo luật thuận nghịch, $\eta$ là một thành phần của $\operatorname{Res}_I\chi$, nên $\operatorname{Res}_N\chi$ chứa $f\theta$. Theo @thm:mck-clifford, $\operatorname{Res}_N\chi = e(\theta_1 + \dots + \theta_t)$ với $e \ge f$. Nhưng $\chi$ là một phần của $\operatorname{Ind}\eta$, nên $e \le f$. Do đó $\operatorname{Res}_N\chi = \operatorname{Res}_N\operatorname{Ind}\eta$, và $\chi(1) = \operatorname{Ind}\eta(1)$. Vậy $\operatorname{Ind}\eta = \chi$ là bất khả quy, và nó nằm trên $\theta$.
 
-Về tính đơn ánh, viết $\operatorname{Res}_I\chi = \eta + \beta$ với $\beta$ là một đặc trưng. Khi đó $\operatorname{Res}_N\beta = e(\theta_2 + \dots + \theta_t)$ không chứa $\theta$. Vậy $\eta$ là thành phần duy nhất của $\operatorname{Res}_I\chi$ nằm trên $\theta$. Nếu $\operatorname{Ind}\eta' = \chi$ với một $\eta' \in \operatorname{Irr}(I \mid \theta)$ nào đó, thì theo luật thuận nghịch $\eta'$ là một thành phần như vậy, và $\eta' = \eta$.
+Về tính đơn ánh, viết $\operatorname{Res}_I\chi = \eta + \beta$ với $\beta$ là một đặc trưng hoặc bằng $0$. Khi đó $\operatorname{Res}_N\beta = e(\theta_2 + \dots + \theta_t)$ không chứa $\theta$. Vậy $\eta$ là thành phần duy nhất của $\operatorname{Res}_I\chi$ nằm trên $\theta$. Nếu $\operatorname{Ind}\eta' = \chi$ với một $\eta' \in \operatorname{Irr}(I \mid \theta)$ nào đó, thì theo luật thuận nghịch $\eta'$ là một thành phần như vậy, và $\eta' = \eta$.
 
 Về tính toàn ánh, cho $\chi \in \operatorname{Irr}(G \mid \theta)$. Có một thành phần bất khả quy $\eta$ của $\operatorname{Res}_I\chi$ mà thu hẹp của nó về $N$ chứa $\theta$, nên $\eta \in \operatorname{Irr}(I \mid \theta)$. Theo luật thuận nghịch, $\chi$ là một thành phần của $\operatorname{Ind}\eta$, và đặc trưng này bất khả quy. Vậy $\chi = \operatorname{Ind}\eta$.
 :::
@@ -73,7 +76,7 @@ Như vậy bài toán cho $G$ trên $\theta$ trở thành bài toán cho $I$ tr�
 
 ## Nhóm con chỉ số hai
 
-::: corollary cor:mck-index-two (Thu hẹp về một nhóm con chỉ số 2)
+::: corollary cor:mck-index-two (Thu hẹp về một nhóm con chỉ số 2) {lean="none: Mathlib chưa có lý thuyết Clifford, và chứng minh được để lại cho một lượt sau"}
 Cho $N$ có chỉ số $2$ trong $G$, cho $\varepsilon$ là đặc trưng tuyến tính của $G$ có hạt nhân $N$, và cho $\chi \in \operatorname{Irr}(G)$. Khi đó hoặc $\operatorname{Res}_N\chi$ bất khả quy, hoặc nó là tổng của hai đặc trưng bất khả quy liên hợp phân biệt có bậc $\chi(1)/2$. Trường hợp thứ hai xảy ra khi và chỉ khi $\chi = 0$ bên ngoài $N$, tức là khi $\chi\varepsilon = \chi$.
 :::
 

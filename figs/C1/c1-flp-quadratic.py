@@ -50,4 +50,5 @@ def quadratic(c):
     c.polyline(sorted((math.log10(b), math.log10(max(e[1], 10.0 ** FLOOR))) for b, e in ERR.items()),
                color="accent", width=style.CURVE)
     c.label((5.0, -1.5), r"\text{school formula}", pos="left", size="footnotesize")
-    c.label((5.0, -16.2), r"\text{stable formula}", pos="above", size="footnotesize", color="accent")
+    c.label((5.0, -16.2), r"\text{stable formula}", pos="above", size="footnotesize", color="accent",
+            halo=True)

@@ -1,0 +1,5 @@
+# The labels of figs/N20/n20-curr-comass.py in Vietnamese.
+'comass': 'đối khối lượng'
+'mass norm': 'chuẩn khối lượng'
+alt:
+  n20-curr-comass: "Hai hình con. (a) Một hình vuông, một đường tròn bên trong nó tiếp xúc với các cạnh của nó, và một hình vuông nhỏ hơn bên trong đường tròn, đứng trên một đỉnh. (b) Hai đồ thị theo góc theta từ không đến pi: hằng số một, và cosin của hai theta."

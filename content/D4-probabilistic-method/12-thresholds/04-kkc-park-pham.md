@@ -4,7 +4,7 @@ title: The theorem of Park and Pham
 
 This section proves the conjecture of Kahn and Kalai, with explicit constants. The proof follows Park and Pham [@parkpham2024], with independent rounds and halving in place of their sets of fixed size. It builds a random set $W$ in a few rounds and shows that $W$ lies in $\mathcal{F}$ with probability at least $1/2$. If it does not, the proof builds from $W$ a cover of $\mathcal{F}$, and a counting lemma shows that this cover is cheap on average. Since $\mathcal{F}$ has no cheap cover above $q(\mathcal{F})$, the failure must be rare.
 
-::: theorem thm:kkc-park-pham (Park-Pham theorem)
+::: theorem thm:kkc-park-pham (Park-Pham theorem) {lean="none: the Park-Pham theorem is a long proof"}
 Let $\mathcal{F}$ be a nontrivial up-set of subsets of a finite set, with $q = q(\mathcal{F})$ and $\ell = \ell(\mathcal{F})$. Then
 $$ p_c(\mathcal{F}) \le 16 \, q \, \big( \lfloor \log_2 \ell \rfloor + 1 \big) . $$ {#eq:kkc-park-pham}
 If $\ell \ge 2$, then $p_c(\mathcal{F}) \le 32 \, q \log_2 \ell < 46.2 \, q \ln \ell$.
@@ -25,12 +25,12 @@ Such an $S''$ exists, since $S$ itself lies inside $W \cup S$. So $|T(S, W)| \le
 3. $T(S, W) \cup W$ contains the member $S''$ of $\mathcal{H}'$.
 
 ::: figure fig:kkc-fragment {fig=d4-kkc-fragment width=1}
-A minimal fragment. The family has four members. Among them, $S$ and $S''$ lie inside $W \cup S$, and so does a third member with $3$ points outside $W$, which is not drawn. The member $S$ has $4$ points outside $W$ and $S''$ has $2$, so $S''$ wins, and the fragment $T(S, W) = S'' \setminus W$ is the pair of larger points. It lies inside $S$ and misses $W$.
+A minimal fragment. The family has four members. Among them, $S$ and $S''$ lie inside $W \cup S$, and so does a third member with $3$ points outside $W$, which is not drawn. The member $S$ has $4$ points outside $W$ and $S''$ has $2$, so $S''$ wins, and the fragment $T(S, W) = S'' \setminus W$ is the pair of larger dots. It lies inside $S$ and misses $W$.
 :::
 
 The fragment is the part of $S$ that is still needed after $W$ is given, in the cheapest way that the family allows. If $W$ is a random set with many points, most fragments are small. The next lemma makes this precise.
 
-::: lemma lem:kkc-fragment (Large fragments are rare)
+::: lemma lem:kkc-fragment (Large fragments are rare) {lean="none: rests on the fragment construction of the Park-Pham proof"}
 Let $\mathcal{H}'$ be a family of subsets of $X$, each with at most $m$ points. Let $0 < \rho \le 1$, and let $W = X_\rho$. For an integer $t \ge 0$, let $M_t$ be the number of distinct sets $T(S, W)$ of size $t$, over $S \in \mathcal{H}'$. Then
 $$ \mathbb{E}[M_t] \le \binom{m}{t} \Big( \frac{1 - \rho}{\rho} \Big)^t . $$
 :::
@@ -89,7 +89,7 @@ The rounds of the proof for $\ell = 8$, so $r = 4$, on a set of $24$ points. Eac
 
 By property 3 and induction on $i$, each member of $\mathcal{H}_i$, together with $W_1 \cup \dots \cup W_i$, contains a member of $\mathcal{H}$. For $i = 0$ this is clear. If $T = T_i(S) \in \mathcal{H}_i$, then $T \cup W_i$ contains a member $S''$ of $\mathcal{H}_{i-1}$, and $S'' \cup W_1 \cup \dots \cup W_{i-1}$ contains a member of $\mathcal{H}$.
 
-::: lemma lem:kkc-cover (The large fragments form a cover)
+::: lemma lem:kkc-cover (The large fragments form a cover) {lean="none: rests on the fragment construction of the Park-Pham proof"}
 If $W \notin \mathcal{F}$, then $\mathcal{G} = \mathcal{G}_1 \cup \dots \cup \mathcal{G}_r$ is a cover of $\mathcal{F}$.
 :::
 
@@ -125,7 +125,7 @@ The tests compute $q$ and $p_c$, as in @sec:kkc-expectation, for $50$ random fam
 
 The theorem of Frankston, Kahn, Narayanan and Park follows at once.
 
-::: corollary cor:kkc-fknp (Fractional expectation thresholds)
+::: corollary cor:kkc-fknp (Fractional expectation thresholds) {lean="none: rests on thm:kkc-park-pham"}
 For each nontrivial up-set $\mathcal{F}$, $p_c(\mathcal{F}) \le 16 \, q_f(\mathcal{F}) \big( \lfloor \log_2 \ell \rfloor + 1 \big)$. If the minimal elements of $\mathcal{F}$ carry a $\tau$-spread measure, then $p_c(\mathcal{F}) \le 16 \, \tau \big( \lfloor \log_2 \ell \rfloor + 1 \big)$.
 :::
 

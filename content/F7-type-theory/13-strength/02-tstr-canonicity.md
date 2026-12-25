@@ -12,9 +12,12 @@ Write $\underline{k}$ for the numeral $\mathrm{Nat.succ}\,(\cdots(\mathrm{Nat.su
 A type theory has **canonicity** for `Nat` when each closed term $t : \mathrm{Nat}$ is definitionally equal to a numeral $\underline{k}$. More generally, it has canonicity for an inductive type $T$ when each closed term of type $T$ is definitionally equal to a constructor of $T$ applied to arguments.
 :::
 
+::: lean def:tstr-canonicity
+:::
+
 With canonicity, a function $f : \mathrm{Nat} \to \mathrm{Nat}$ is a program: reduction finds the numeral of $f\,\underline{k}$.
 
-::: theorem thm:tstr-canonicity (Canonicity of the calculus of Chapter 9)
+::: theorem thm:tstr-canonicity (Canonicity of the calculus of Chapter 9) {lean="none: the proof needs the strong normalization of the calculus, which is not yet in Lean"}
 In the calculus of @thm:cic-sn, with no axioms in the environment, each closed term $t : \mathrm{Nat}$ is definitionally equal to exactly one numeral.
 :::
 
@@ -32,7 +35,7 @@ The same proof gives the properties of closed proofs that Chapter 3 found for th
 
 Lean adds three axioms to its kernel: `propext`, `Quot.sound` and `Classical.choice` (@sec:lkern-axioms). An axiom is a constant with no rule of reduction. So the proof above fails at one step: the head $h$ can be an axiom. A term with an axiom at its head is normal, and the shape lemma does not hold for it.
 
-::: proposition prop:tstr-choice-breaks-canonicity (The axioms of Lean break canonicity)
+::: proposition prop:tstr-choice-breaks-canonicity (The axioms of Lean break canonicity) {lean="none: the statement is about the definitional equality that Lean checks, which a statement in Lean cannot express"}
 In Lean with its axioms, these closed terms of type `Nat` are not definitionally equal to a numeral:
 
 1. `Classical.choice ⟨0⟩`, where `⟨0⟩ : Nonempty Nat`;
@@ -63,6 +66,9 @@ Input: an environment and a closed term $t : \mathrm{Nat}$. Output: a numeral $\
 3. If the result is $\mathrm{Nat.zero}$, output $\underline{k}$.
 4. If it is $\mathrm{Nat.succ}\,a$, set $k := k + 1$ and $t := a$, and go to step 2.
 5. Otherwise output $k$ and the result. If its head is a recursor, the constant that blocks it is the head of its major premise.
+:::
+
+::: lean alg:tstr-canonical
 :::
 
 ```go file=examples/F7/tstr/canonical.go region=tstr-canonical

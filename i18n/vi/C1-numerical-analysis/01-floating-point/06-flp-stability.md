@@ -1,7 +1,7 @@
 ---
 title: Sai số thuận và sai số ngược
 source: content/C1-numerical-analysis/01-floating-point/06-flp-stability.md
-source_hash: "905eb824"
+source_hash: "f9bdce40"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho một thuật toán tính $\hat{y}$ như một giá trị xấp xỉ của $
 **Sai số thuận** tương đối của $\hat{y}$ là $\lvert \hat{y} - y \rvert / \lvert y \rvert$. **Sai số ngược** tương đối của $\hat{y}$ là
 $$ \eta(\hat{y}) = \inf \Bigl\{ \frac{\lvert \Delta x \rvert}{\lvert x \rvert} : f(x + \Delta x) = \hat{y} \Bigr\} , $$ {#eq:flp-backward-error}
 thay đổi tương đối nhỏ nhất của dữ liệu để $\hat{y}$ là kết quả chính xác. Nó bằng $+\infty$ nếu không có thay đổi nào như vậy. Với dữ liệu và kết quả trong $\mathbb{R}^n$ và $\mathbb{R}^m$, các giá trị tuyệt đối trở thành chuẩn.
+:::
+
+::: lean def:flp-forward-backward
 :::
 
 Sai số thuận hỏi đáp số sai đến đâu; sai số ngược hỏi đáp số đúng cho bài toán nào. Một thuật toán có sai số ngược không quá một bội vừa phải của $u$ với mọi dữ liệu thì có [[backward-stability|tính ổn định ngược]] của A2 (@def:nla-backward-stable).
@@ -49,6 +52,9 @@ $$ \frac{\lvert \hat{y} - y \rvert}{\lvert y \rvert} \le \Bigl\lvert \frac{x f'(
 Thừa số đầu là $\kappa_f(x)$ theo @prop:flp-kappa-derivative, và $C = M x^2 / (2 \lvert f(x) \rvert)$.
 :::
 
+::: lean thm:flp-forward-backward
+:::
+
 Vậy một thuật toán ổn định ngược cho một sai số thuận khoảng $\kappa_f(x) \, u$, và không thuật toán nào có thể hứa hẹn ít hơn, vì dù sao dữ liệu cũng bị làm tròn. Một sai số thuận lớn đến từ một bài toán có điều kiện xấu hoặc từ một sai số ngược lớn, và định lý tách hai nguyên nhân này ra. Với một tổng, nó cho lại @eq:flp-sum-forward (@exr:flp-condition-examples). Đây là quy tắc @eq:nla-rule của A2 cho một biến.
 
 ## Một hệ thức truy hồi không ổn định
@@ -72,6 +78,9 @@ Các tích phân @eq:flp-integrals thỏa mãn $I_n = 1 - n I_{n - 1}$ và $1/(n
 Tích phân từng phần cho
 $$ I_n = \Bigl[ x^{n} e^{x - 1} \Bigr]_0^1 - n \int_0^1 x^{n - 1} e^{x - 1} \, dx = 1 - n I_{n - 1} , $$
 và $I_0 = 1 - e^{-1}$. Với $0 < x < 1$, ta có $x < e^{x - 1} < 1$; nhân với $x^{n}$ và lấy tích phân để được cận. Các sai số $\varepsilon_n$ của hệ thức truy hồi thuận thỏa mãn $\varepsilon_n = -n \varepsilon_{n - 1}$, nên $\varepsilon_n = (-1)^{n} n! \, \varepsilon_0$. Theo chiều ngược, chúng thỏa mãn $\varepsilon_{k - 1} = -\varepsilon_k / k$, nên $\varepsilon_n = (-1)^{m - n} \varepsilon_m \, n!/m!$.
+:::
+
+::: lean prop:flp-recurrence-unstable
 :::
 
 Giá trị $I_0$ được lưu nhỏ hơn giá trị đúng $1.24 \cdot 10^{-17}$, và $20!$ nhân với lượng này là $30.24$, sai số của $I_{20}$ tính được đến bốn chữ số. Hệ thức truy hồi thuận không ổn định: ánh xạ $I_0 \mapsto I_{20}$ có số điều kiện trên $10^{19}$. Theo chiều ngược, thừa số là $n!/m!$, nên ngay cả giá trị đoán $I_m = 0$ cũng dùng được:

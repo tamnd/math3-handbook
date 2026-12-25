@@ -1,7 +1,7 @@
 ---
 title: Siêu phẳng và nội suy
 source: content/A2-advanced-linear-algebra/03-duality/07-dual-interpolation.md
-source_hash: "921996d4"
+source_hash: "b97c2487"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Tích có $n$ thừa số bậc 1, nên $l_i$ nằm trong $\mathcal{P}_n$. Tại
 Các đa thức $l_0, \dots, l_n$ của @eq:dual-lagrange tạo thành **cơ sở Lagrange** của $\mathcal{P}_n$ ứng với các nút $t_0, \dots, t_n$.
 :::
 
+::: lean def:dual-lagrange-basis
+:::
+
 ::: proposition prop:dual-lagrange (Nội suy Lagrange)
 Cho $t_0, \dots, t_n$ là các phần tử phân biệt của $F$. Các đa thức $l_0, \dots, l_n$ tạo thành một cơ sở của $\mathcal{P}_n$, và các phép lấy giá trị $\operatorname{ev}_{t_0}, \dots, \operatorname{ev}_{t_n}$ tạo thành cơ sở đối ngẫu của nó. Do đó với mọi $p$ trong $\mathcal{P}_n$ và mọi phiếm hàm $\Lambda$ trên $\mathcal{P}_n$
 $$ p = \sum_{i=0}^{n} p(t_i) \, l_i , \qquad \Lambda = \sum_{i=0}^{n} \Lambda(l_i) \, \operatorname{ev}_{t_i} . $$ {#eq:dual-lagrange-expansions}
@@ -56,6 +59,9 @@ $$ p = \sum_{i=0}^{n} p(t_i) \, l_i , \qquad \Lambda = \sum_{i=0}^{n} \Lambda(l_
 
 ::: proof
 Các $l_i$ độc lập: nếu $\sum_i c_i l_i = 0$, lấy giá trị tại $t_j$ để được $c_j = 0$. Chúng là $n + 1$ vectơ độc lập trong một không gian có số chiều $n + 1$, nên chúng tạo thành một cơ sở. Các phương trình $\operatorname{ev}_{t_j}(l_i) = l_i(t_j) = \delta_{ij}$ nói rằng các phép lấy giá trị là cơ sở đối ngẫu. Hai công thức là @eq:dual-expansions cho cặp cơ sở này.
+:::
+
+::: lean prop:dual-lagrange
 :::
 
 Công thức thứ nhất của @eq:dual-lagrange-expansions là định lý nội suy của S17 (@thm:rft-interpolation), giờ đây trên mọi trường. Cho các giá trị $y_0, \dots, y_n$, đa thức $\sum_i y_i l_i$ là đa thức duy nhất trong $\mathcal{P}_n$ nhận các giá trị đó tại các nút. Chứng minh ở đây không cần lập luận về tính duy nhất dùng nghiệm: tính duy nhất chính là tính độc lập của các phép lấy giá trị. @fig:dual-lagrange-basis cho thấy cơ sở Lagrange ứng với các nút 0, 1, 2, 3.

@@ -13,6 +13,9 @@ Let $S \subseteq M$. A **slice chart** for $S$, of dimension $k$, is a chart $(U
 $$ \varphi(U \cap S) = \varphi(U) \cap (\mathbb{R}^k \times 0) . $$ {#eq:sie-slice}
 :::
 
+::: lean def:sie-slice-chart
+:::
+
 In a slice chart, $S$ is the set where the last $m - k$ coordinates vanish. The unit circle $S^1 \subseteq \mathbb{R}^2$ has the slice chart $\varphi(x, y) = (\theta, r - 1)$ on the plane minus the ray $\{(x, 0) : x \le 0\}$, where $(r, \theta)$ are the polar coordinates with $-\pi < \theta < \pi$. The circle is the set $r - 1 = 0$. @fig:sie-slice draws it.
 
 ::: figure fig:sie-slice {fig=g4-sie-slice width=1.0}
@@ -23,11 +26,14 @@ A slice chart for the circle. (a) The polar grid on an annulus about $S^1$, with
 An **embedded submanifold** of $M$ of dimension $k$ is a subset $S \subseteq M$, with the subspace topology and a smooth structure of dimension $k$, such that the inclusion $\iota \colon S \to M$ is a smooth embedding. Its codimension is $m - k$.
 :::
 
+::: lean def:sie-embedded-submanifold
+:::
+
 Other books call these regular submanifolds. The subspace topology is part of the definition, so the inclusion is a homeomorphism onto its image automatically, and the condition is that $\iota$ is an immersion.
 
 ## The slice chart theorem
 
-::: theorem thm:sie-slice-chart (Slice charts)
+::: theorem thm:sie-slice-chart (Slice charts) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 Let $M$ be a manifold of dimension $m$, let $S \subseteq M$, and let $0 \le k \le m$.
 
 1. If $S$ is an embedded submanifold of dimension $k$, each point of $S$ lies in the domain of a slice chart for $S$ of dimension $k$.
@@ -50,7 +56,7 @@ So "embedded submanifold" is a property of the subset, not extra data: there is 
 
 The images of embeddings are the basic examples. Let $F \colon P \to M$ be a smooth embedding. Then $F(P)$ is an embedded submanifold of $M$, with the same dimension as $P$, and $F$ is a diffeomorphism of $P$ onto $F(P)$. To see this, transport the structure of $P$ to $F(P)$ through the homeomorphism $F$. In this structure $F \colon P \to F(P)$ is a diffeomorphism, and the inclusion of $F(P)$ is $F$ composed with the inverse diffeomorphism, so it is an immersion and a homeomorphism onto its image. By @thm:sie-proper-embedding the torus $X(S^1 \times S^1) \subseteq \mathbb{R}^3$ of @sec:sie-embeddings is an embedded submanifold.
 
-::: proposition prop:sie-graph (Graphs are embedded submanifolds)
+::: proposition prop:sie-graph (Graphs are embedded submanifolds) {lean="none: this library has not stated it yet"}
 Let $U \subseteq \mathbb{R}^m$ be open and $f \colon U \to \mathbb{R}^n$ smooth. The graph $\Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \}$ is an embedded submanifold of $\mathbb{R}^{m+n}$ of dimension $m$.
 :::
 
@@ -66,7 +72,7 @@ Open subsets are embedded submanifolds of codimension $0$, with the identity cha
 
 Let $S \subseteq M$ be an embedded submanifold and $p \in S$. The differential $d\iota_p \colon T_pS \to T_pM$ is one to one, and we identify $T_pS$ with its image, a subspace of dimension $k$ of $T_pM$.
 
-::: proposition prop:sie-tangent-subspace (The tangent space of a submanifold)
+::: proposition prop:sie-tangent-subspace (The tangent space of a submanifold) {lean="none: this library has not stated it yet"}
 Let $S \subseteq M$ be an embedded submanifold of dimension $k$ and $p \in S$.
 
 1. In a slice chart $(U, \varphi) = (U, x^1, \dots, x^m)$ at $p$, the subspace $T_pS$ is spanned by $\partial/\partial x^1|_p, \dots, \partial/\partial x^k|_p$.

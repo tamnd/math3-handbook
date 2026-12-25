@@ -1,16 +1,16 @@
 ---
 title: Khi chỉ còn lại hoán vị đồng nhất
 source: content/D2-combinatorics/02-lgv/03-lgv-noncrossing.md
-source_hash: "fe86d358"
+source_hash: "a163264d"
 translator: agent
 reviewed_by: ""
 ---
 
-Bổ đề trở thành một công thức đếm khi mọi họ không giao nhau đều thuộc về hoán vị đồng nhất. Trên mặt phẳng, điều này xảy ra khi các nguồn và các đích nằm đúng thứ tự, vì hai đường đi buộc phải cắt nhau thì phải gặp nhau. Mục này chứng minh điều đó cho các đường đi trên lưới và áp dụng nó cho hai đường đi, trường hợp mà định thức cho một bất đẳng thức chặt của các hệ số nhị thức.
+Bổ đề trở thành một công thức đếm khi mọi họ không giao nhau đều thuộc về hoán vị đồng nhất. Trên mặt phẳng, điều này xảy ra khi các nguồn và các đích nằm đúng thứ tự, vì hai đường đi buộc phải cắt nhau thì phải gặp nhau. Mục này chứng minh điều đó cho các đường đi trên lưới và áp dụng nó cho hai đường đi, trường hợp mà định thức cho một bất đẳng thức ngặt của các hệ số nhị thức.
 
 ## Nguồn và đích tương thích
 
-::: theorem thm:lgv-noncrossing-count (Đếm bằng một định thức)
+::: theorem thm:lgv-noncrossing-count (Đếm bằng một định thức) {lean="none: rests on thm:lgv-lemma"}
 Giả sử trong bối cảnh của @thm:lgv-lemma mọi họ đường đi không giao nhau đều có $\sigma = \mathrm{id}$. Khi đó
 $$ \det M = \sum_{\mathbf{P}} w(P_1) w(P_2) \cdots w(P_k) , $$
 tổng lấy trên các danh sách đường đi $P_i$ từ $a_i$ tới $b_i$ không gặp nhau. Nếu mọi trọng số bằng 1, $\det M$ là số các danh sách như vậy.
@@ -22,7 +22,7 @@ Trong @eq:lgv-lemma mỗi số hạng có $\operatorname{sgn} \mathrm{id} = 1$.
 
 Điều kiện này đúng với các đường đi trên lưới có các đầu mút nằm theo thứ tự của @fig:lgv-opening. Ta liệt kê các điểm từ góc trên bên trái xuống góc dưới bên phải. Các điểm $p_1, \dots, p_k$ trong $\mathbb{Z}^2$ ở [thứ tự đông nam]{.idx} nếu mỗi $p_{i+1}$ nằm bên phải hoặc thẳng hàng dọc với $p_i$ và nằm dưới hoặc thẳng hàng ngang với nó: $x(p_i) \le x(p_{i+1})$ và $y(p_i) \ge y(p_{i+1})$.
 
-::: lemma lem:lgv-crossing (Các đường đi cắt nhau thì gặp nhau)
+::: lemma lem:lgv-crossing (Các đường đi cắt nhau thì gặp nhau) {lean="none: needs planar lattice-path geometry"}
 Cho $A_1, \dots, A_k$ và $B_1, \dots, B_k$ là hai danh sách điểm ở thứ tự đông nam. Nếu $i < j$ và $l < m$, thì mọi đường đi trên lưới từ $A_i$ tới $B_m$ đều gặp mọi đường đi trên lưới từ $A_j$ tới $B_l$. Vậy trong lưới với các nguồn và các đích này, mọi họ không giao nhau đều có $\sigma = \mathrm{id}$.
 :::
 
@@ -42,7 +42,7 @@ Trong @fig:lgv-opening các nguồn và các đích ở thứ tự đông nam, n
 
 Với $k = 2$, định lý là một phát biểu về một định thức $2 \times 2$.
 
-::: proposition prop:lgv-two-paths (Hai đường đi)
+::: proposition prop:lgv-two-paths (Hai đường đi) {lean="none: rests on thm:lgv-lemma"}
 Cho $A_1, A_2$ và $B_1, B_2$ ở thứ tự đông nam. Số cặp đường đi trên lưới, từ $A_1$ tới $B_1$ và từ $A_2$ tới $B_2$, không gặp nhau là
 $$ m(A_1, B_1)\, m(A_2, B_2) - m(A_1, B_2)\, m(A_2, B_1) . $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Cây AVL"
 source: content/D12-algorithms/04-data-structures/04-dst-avl.md
-source_hash: "c558a2b9"
+source_hash: "410fe5b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,10 +24,16 @@ Một phép quay thay đổi ba liên kết, trong $O(1)$ bước. Nó giữ ngu
 Một phép quay phải đổi liên kết từ nút cha của $y$ thành $x$, liên kết phải của $x$ thành $y$, và liên kết trái của $y$ thành $B$. Trước phép quay, dãy trung thứ tự của cây con là $A, x, B, y, C$: cây con trái của $y$ liệt kê $A, x, B$. Sau phép quay, $x$ đứng sau cây con trái $A$ của nó và trước cây con phải của nó, có dãy là $B, y, C$. Vậy dãy lại là $A, x, B, y, C$, và phần còn lại của cây không đổi. Khẳng định cuối suy ra từ @prop:dst-inorder.
 :::
 
+::: lean prop:dst-rotation
+:::
+
 ## Điều kiện cân bằng
 
 ::: definition def:dst-avl (Cây AVL)
 Một **cây AVL** là một cây tìm kiếm nhị phân trong đó, tại mỗi nút, chiều cao của cây con trái và cây con phải chênh nhau nhiều nhất 1. Cây con rỗng có chiều cao $-1$.
+:::
+
+::: lean def:dst-avl
 :::
 
 Mỗi nút lưu chiều cao của nó, để việc kiểm tra cân bằng tại một nút tốn $O(1)$ bước. Câu hỏi là một cây AVL có chiều cao $h$ có thể nhỏ tới mức nào. Gọi $N(h)$ là số nút nhỏ nhất của một cây AVL có chiều cao $h$. Khi đó $N(0) = 1$ và $N(1) = 2$. Một cây nhỏ nhất có chiều cao $h \ge 2$ có một cây con có chiều cao $h - 1$ và, để nhỏ, cây con kia có chiều cao $h - 2$, và cả hai là các cây AVL nhỏ nhất với chiều cao của chúng. Vậy
@@ -53,6 +59,9 @@ $$
 n + 2 \ge N(h) + 2 = F_{h+3} + 1 > \phi^{h+3}/\sqrt5 .
 $$
 Lấy lôgarit cơ số $\phi$: $h < \log_\phi(n + 2) + \log_\phi \sqrt5 - 3$. Ta có $\log_\phi x = \log_2 x / \log_2 \phi$ với $1/\log_2 \phi = 1.44042\ldots$, và $\log_\phi \sqrt5 - 3 = -1.32772\ldots$. Điều này cho cận trên.
+:::
+
+::: lean thm:dst-avl-height
 :::
 
 Cận này gần với thực tế: các cây của @fig:dst-avl-fibonacci có chiều cao $h$ và $F_{h+3} - 1$ nút. Vậy một cây AVL có thể cao hơn một cây hoàn hảo khoảng 44 phần trăm, nhưng không cao hơn thế. Search, Min và Successor tốn $O(\log n)$ bước.

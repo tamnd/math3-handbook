@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N8-fourier-analysis/02-convergence-summability/solutions.md
-source_hash: "d2112a8d"
+source_hash: "d88feae4"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:fejr-good-kernels
 1. $K_n \ge 0$ và $\frac{1}{2\pi} (n + 1) \frac{2\pi}{n + 1} = 1$, nên các tính chất 1 và 2 đúng với $A = 1$. Với một $\delta$ cho trước, $K_n = 0$ trên $\delta \le |t| \le \pi$ ngay khi $\frac{2\pi}{n + 1} < \delta$. Tích chập $K_n * f(\theta)$ là trung bình của $f$ trên $[\theta - \frac{2\pi}{n+1}, \theta]$, nói chung không phải một đa thức lượng giác.
 2. Nếu $K_n \ge 0$ thì $|K_n| = K_n$ và trung bình của $|K_n|$ bằng $1$.
-3. Tính chất 3. Trung bình của $|1 + 2 \cos nt|$ trên $\delta \le |t| \le \pi$ không dần tới $0$: với $u = nt$, nó dần tới $\frac{\pi - \delta}{\pi}$ nhân với trung bình của $|1 + 2 \cos u|$ trên một chu kỳ.
+3. Tính chất 3. Tích phân của $|1 + 2 \cos nt|$ trên $\delta \le |t| \le \pi$ không dần tới $0$: với $u = nt$, nó dần tới $2(\pi - \delta)$ nhân với trung bình của $|1 + 2 \cos u|$ trên một chu kỳ.
 :::
 
 ::: answer chk:fejr-fejer
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:fejr-abel
 1. $\cos 2\theta = \frac12 (e^{2i\theta} + e^{-2i\theta})$, nên $A_r f(\theta) = r^2 \cos 2\theta$. Với $z = re^{i\theta} = x + iy$, đây là $\operatorname{Re} z^2 = x^2 - y^2$, hàm điều hòa của N5.
-2. $P_{0.8}(\pi) = \frac{0.36}{1 + 1.6 + 0.64} = \frac{1}{9}$, tức $\frac{1 - r}{1 + r}$, giá trị nhỏ nhất của $P_r$. Chặn @eq:fejr-poisson-bound với $\delta = \pi$ là $\frac{0.36}{1.6 \cdot 2} = \frac{9}{80}$, lớn hơn $\frac19$.
+2. $P_{0.8}(\pi) = \frac{0.36}{1 + 1.6 + 0.64} = \frac{1}{9}$, tức $\frac{1 - r}{1 + r}$, giá trị nhỏ nhất của $P_r$. Cận @eq:fejr-poisson-bound với $\delta = \pi$ là $\frac{0.36}{1.6 \cdot 2} = \frac{9}{80}$, lớn hơn $\frac19$.
 3. Trung bình Abel là $\frac{1 - r^2}{1 - r^3} = \frac{1 + r}{1 + r + r^2}$, dần tới $\frac23$.
 :::
 
@@ -136,7 +136,7 @@ $s_N - \sum_n a_n r^n = \sum_{n \le N} a_n (1 - r^n) - \sum_{n > N} a_n r^n$. V�
 :::
 
 ::: solution exr:fejr-gibbs-compute
-Chương trình của @alg:fejr-gibbs cho các đỉnh $1.18233$, $1.17901$ và $1.17898$, tại các điểm lệch không quá $10^{-12}$ so với $\frac{\pi}{N + 1}$, đúng như phần 2 của @thm:fejr-gibbs dự đoán. Quy tắc Simpson cho $\operatorname{Si}(\pi) = 1.85194$ và $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$. Hiệu giữa các đỉnh và giới hạn, nhân với $(N + 1)^2$, gần bằng $\frac13$ với $N = 99$ và $999$. Vậy các đỉnh tiến tới giới hạn như $\frac{1}{3 (N + 1)^2}$, và $N = 999$ đã cho năm chữ số đúng.
+Chương trình của @alg:fejr-gibbs cho các đỉnh $1.18233$, $1.17901$ và $1.17898$, tại các điểm lệch không quá $10^{-12}$ so với $\frac{\pi}{N + 1}$, đúng như phần 2 của @thm:fejr-gibbs dự đoán. Công thức Simpson cho $\operatorname{Si}(\pi) = 1.85194$ và $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$. Hiệu giữa các đỉnh và giới hạn, nhân với $(N + 1)^2$, gần bằng $\frac13$ với $N = 99$ và $999$. Vậy các đỉnh tiến tới giới hạn như $\frac{1}{3 (N + 1)^2}$, và $N = 999$ đã cho năm chữ số đúng.
 :::
 
 ::: solution exr:fejr-lean-summable

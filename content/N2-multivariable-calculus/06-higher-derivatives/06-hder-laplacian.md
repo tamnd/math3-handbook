@@ -16,6 +16,9 @@ $$ \Delta f = \frac{\partial^2 f}{\partial x_1^2} + \dots + \frac{\partial^2 f}{
 A function $u$ of class $C^2$ on an open set $U \subseteq \mathbb{R}^n$ is **harmonic** on $U$ when $\Delta u = 0$ on $U$.
 :::
 
+::: lean def:harmonic
+:::
+
 The equation $\Delta u = 0$ is Laplace's equation. It describes the temperature in a body that has reached equilibrium, the potential of the electric field in a region without charges, and the potential of gravity outside the masses that produce it.
 
 ::: example ex:hder-harmonic-examples (Harmonic functions)
@@ -37,7 +40,7 @@ What does $\Delta u = 0$ say about the values of $u$? Take a point $\mathbf{a}$ 
 The five point stencil on a grid of step $h$. The value at the centre gets the weight $-4$ and each of the four neighbours the weight $1$; the weighted sum divided by $h^2$ approximates the Laplacian at the centre. For a harmonic function the value at the centre is close to the average of the four neighbours.
 :::
 
-::: proposition prop:hder-five-point (The five point formula)
+::: proposition prop:hder-five-point (The five point formula) {lean="none: the proof needs Taylor's formula of order three along each axis, and it is long"}
 Let $u$ be of class $C^4$ on an open set $U \subseteq \mathbb{R}^2$ that contains the square of centre $\mathbf{a}$ and half side $h$. Let $M$ bound $|u_{xxxx}|$ and $|u_{yyyy}|$ on this square. Then
 $$ \Big| \frac{u(\mathbf{a} + h\mathbf{e}_1) + u(\mathbf{a} - h\mathbf{e}_1) + u(\mathbf{a} + h\mathbf{e}_2) + u(\mathbf{a} - h\mathbf{e}_2) - 4u(\mathbf{a})}{h^2} - \Delta u(\mathbf{a}) \Big| \le \frac{M h^2}{6} . $$
 :::
@@ -66,6 +69,9 @@ Let $U \subseteq \mathbb{R}^n$ be open and let $u$ be of class $C^2$ on $U$ with
 
 ::: proof
 Suppose that $u$ has a local maximum at $\mathbf{a} \in U$. For each $i$, the function $g(t) = u(\mathbf{a} + t\mathbf{e}_i)$ of one variable has a local maximum at $t = 0$, so $g'(0) = 0$ (@thm:fermat-extremum). If $g''(0) > 0$, then $g$ has a strict local minimum at $0$ by @thm:second-derivative-test, so $g(t) > g(0)$ for all small $t \ne 0$, which contradicts the maximum. So $g''(0) = \partial_i \partial_i u(\mathbf{a}) \le 0$ for each $i$, and the sum gives $\Delta u(\mathbf{a}) \le 0$, against the hypothesis.
+:::
+
+::: lean prop:hder-no-interior-max
 :::
 
 A harmonic function has $\Delta u = 0$, not $\Delta u > 0$, so the proposition does not apply to it directly. But $u + \varepsilon \lVert \mathbf{x} \rVert^2$ has the Laplacian $2n\varepsilon > 0$, and with this trick @exr:hder-maximum-principle proves that a harmonic function on a bounded open set takes its maximum on the boundary. @fig:hder-harmonic shows an example.

@@ -1,0 +1,12 @@
+key: wiener1924
+type: article
+authors: [Norbert Wiener]
+title: The Dirichlet Problem
+journal: Journal of Mathematics and Physics
+volume: 3
+number: 3
+year: 1924
+pages: 127-146
+doi: 10.1002/sapm192433127
+open: false
+note: Contains the criterion with capacities that decides which boundary points are regular.

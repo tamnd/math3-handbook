@@ -10,7 +10,7 @@ Let $X_n$ be the set of the $\binom{n}{2}$ pairs $\{u, v\}$ of vertices in $[n]$
 
 For $n \ge 3$, two different permutations of $[n]$ move the pairs in different ways, so the pair group has $n!$ elements and its cycle index is a mean over $S_n$. The cycles of $\sigma$ on the pairs depend only on the cycles of $\sigma$ on the vertices.
 
-::: proposition prop:pol-pairs-cycle-index (The cycle index of the pair group)
+::: proposition prop:pol-pairs-cycle-index (The cycle index of the pair group) {lean="none: the cycles on pairs, long"}
 Let $\sigma \in S_n$ have the cycle type $m$. Then $\sigma$ moves the pairs as follows.
 
 1. A cycle of $\sigma$ of odd length $j$ gives $(j - 1)/2$ cycles of length $j$ on the pairs inside it.
@@ -33,7 +33,7 @@ $$ Z(S_4^{(2)}) = \tfrac{1}{24} \bigl( p_1^6 + 9 p_1^2 p_2^2 + 8 p_3^2 + 6 p_2 p
 
 ## The count
 
-::: theorem thm:pol-graph-count (Graphs up to isomorphism)
+::: theorem thm:pol-graph-count (Graphs up to isomorphism) {lean="none: rests on Pólya and the pair group"}
 The number of graphs on $n$ vertices up to isomorphism is
 $$ g_n = \sum_m \frac{2^{c(m)}}{z_m} , $$ {#eq:pol-graph-count}
 summed over the cycle types $m$ of $S_n$, with $c(m)$ from @eq:pol-pair-cycles and $z_m$ from @lem:pol-cycle-type-count. The graphs with $j$ edges up to isomorphism are counted by the coefficient of $y^j$ in the cycle index of $S_n^{(2)}$ with $p_k = 1 + y^k$.

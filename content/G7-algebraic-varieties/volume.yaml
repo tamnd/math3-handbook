@@ -1,0 +1,21 @@
+code: G7
+title: Algebraic Varieties
+slug: algebraic-varieties
+level: undergraduate
+year: 4
+budget: 467
+prerequisites: [A7, G1]
+lean_lib: G7
+chapters:
+  - 01-affine-varieties
+  - 02-projective-varieties
+  - 03-morphisms-rational-maps
+  - 04-dimension-of-varieties
+  - 05-tangent-spaces-of-varieties
+  - 06-plane-curves
+  - 07-bezout-theorem
+  - 08-divisors-riemann-roch
+  - 09-blowing-up
+  - 10-grassmannians
+  - 11-cubic-surfaces
+  - 12-spaces-with-functions

@@ -8,13 +8,16 @@ The rotation of the sphere goes on for all time, while the curves of $x^2 \, \pa
 A smooth vector field $X$ on $M$ is a **complete vector field** when each of its maximal integral curves is defined on all of $\mathbb{R}$, that is, when $\mathcal{D} = \mathbb{R} \times M$.
 :::
 
+::: lean def:vff-complete
+:::
+
 The fields of $S^1$, $S^2$, $T^2$ and $S^3$ in @sec:vff-fields are complete, since we found their curves on $\mathbb{R}$. The field $x^2 \, \partial/\partial x$ on $\mathbb{R}$ is not complete. Neither is $\partial/\partial x$ on $(0, 1)$, while the same formula on $\mathbb{R}$ gives a complete field. So completeness depends on the manifold as well as on the formula.
 
 ## Fields with compact support
 
 The support of a field $X$ is the closure of the set of the points where $X_p \ne 0$.
 
-::: lemma lem:vff-uniform-time (A uniform time)
+::: lemma lem:vff-uniform-time (A uniform time) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 Let $K \subseteq M$ be compact. There is an $\varepsilon > 0$ with $(-\varepsilon, \varepsilon) \times K \subseteq \mathcal{D}$.
 :::
 
@@ -22,7 +25,7 @@ Let $K \subseteq M$ be compact. There is an $\varepsilon > 0$ with $(-\varepsilo
 By @thm:vff-fundamental-flows, $\mathcal{D}$ is open and contains $\{0\} \times K$. So each $p \in K$ has a neighbourhood $(-\varepsilon_p, \varepsilon_p) \times U_p$ in $\mathcal{D}$. Finitely many $U_p$ cover $K$. Let $\varepsilon$ be the least of their $\varepsilon_p$.
 :::
 
-::: theorem thm:vff-compact-complete (Compact support gives completeness)
+::: theorem thm:vff-compact-complete (Compact support gives completeness) {lean="none: this library has not stated it yet"}
 A smooth vector field with compact support is complete. In particular every smooth vector field on a compact manifold is complete.
 :::
 
@@ -34,7 +37,7 @@ Suppose that $J_p = (a, b)$ with $b < \infty$. Take $s \in J_p$ with $s > b - \v
 
 The proof gives more. If a maximal integral curve has a finite end, it cannot stay in a compact set near that end.
 
-::: proposition prop:vff-escape (The escape lemma)
+::: proposition prop:vff-escape (The escape lemma) {lean="none: this library has not stated it yet"}
 Let $\gamma \colon J \to M$ be a maximal integral curve of a smooth field $X$, and let $b = \sup J < \infty$. Then for each compact $K \subseteq M$ there is a $t_0 \in J$ with $\gamma(t) \notin K$ for $t_0 < t < b$.
 :::
 
@@ -52,7 +55,7 @@ The flow of a complete field is a smooth map $\theta \colon \mathbb{R} \times M 
 $$ \theta_0 = \mathrm{id}_M , \qquad \theta_s \circ \theta_t = \theta_{s + t} \quad \text{for all } s, t \in \mathbb{R} . $$ {#eq:vff-one-parameter}
 Each $\theta_t$ is a diffeomorphism of $M$, with the inverse $\theta_{-t}$. A smooth map $\theta \colon \mathbb{R} \times M \to M$ with the properties @eq:vff-one-parameter is a **one-parameter group of diffeomorphisms** of $M$. So $t \mapsto \theta_t$ is a homomorphism from the additive group $\mathbb{R}$ to the group of the diffeomorphisms of $M$.
 
-::: proposition prop:vff-one-parameter (One-parameter groups are flows)
+::: proposition prop:vff-one-parameter (One-parameter groups are flows) {lean="none: this library has not stated it yet"}
 Let $\theta$ be a one-parameter group of diffeomorphisms of $M$. Define $X_p = \frac{d}{dt}\big|_{t = 0} \theta_t(p)$, the velocity at $0$ of the curve $t \mapsto \theta_t(p)$. Then $X$ is a smooth complete vector field, and $\theta$ is its flow.
 :::
 

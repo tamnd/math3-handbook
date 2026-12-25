@@ -1,0 +1,9 @@
+title: "Định lý Riemann-Roch"
+budget: 36
+concepts: [riemann-inequality, laurent-tail-divisor, first-cohomology-divisor, serre-duality, riemann-roch-theorem, clifford-theorem-divisors, weierstrass-gap, weierstrass-point]
+figures: [g6-rroc-opening, g6-rroc-tails, g6-rroc-add-point, g6-rroc-pairing, g6-rroc-clifford, g6-rroc-semigroup, g6-rroc-genus-two, g6-rroc-cubic, g6-rroc-flexes]
+sources: [riemann1857, roch1865, brillnoether1874, clifford1878b, klein1879, hurwitz1893, weil1938, serre1955b, forster1981, miranda1995, elkies1999, delcentina2008, mathlib2026]
+source: content/G6-riemann-surfaces/06-riemann-roch/chapter.yaml
+source_hash: "bd0be16c"
+translator: agent
+reviewed_by: ""

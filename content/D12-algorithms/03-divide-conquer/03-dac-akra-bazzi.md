@@ -15,6 +15,9 @@ T(x) = \sum_{i=1}^{k} a_i T(b_i x) + g(x) \qquad \text{for } x > x_0 .
 $$
 :::
 
+::: lean def:dac-akra-bazzi-recurrence
+:::
+
 The condition $x_0 \ge 1/b_i$ makes $b_i x \ge 1$ for $x > x_0$, so that the recurrence only uses values of $T$ on $[1, \infty)$. The function $g$ must not change too fast, in the following sense.
 
 ::: definition def:dac-polynomial-growth (Polynomial growth)
@@ -22,6 +25,9 @@ A function $g$ from $[1, \infty)$ to $[0, \infty)$ has polynomial growth if for 
 $$
 c_1 g(x) \le g(u) \le c_2 g(x) \qquad \text{whenever } x \ge x_1 \text{ and } bx \le u \le x .
 $$
+:::
+
+::: lean def:dac-polynomial-growth
 :::
 
 Each function $x^c (\log x)^d$ with $c \ge 0$ and $d \ge 0$ has polynomial growth, and so has each positive constant. The function $2^x$ does not, since $2^{x/2}/2^x = 2^{-x/2}$ tends to 0.
@@ -36,7 +42,7 @@ The function $\varphi(p) = \sum_i a_i b_i^p$ for three recurrences, and the line
 
 For one part, $a b^p = 1$ gives $p = \log_{1/b} a$, the exponent of the leaves in the master theorem. In general $x^p$ is a weighted count of the leaves of the recursion tree, and the integral below adds the work $g$ of all levels.
 
-::: theorem thm:dac-akra-bazzi (The Akra-Bazzi theorem)
+::: theorem thm:dac-akra-bazzi (The Akra-Bazzi theorem) {lean="none: Mathlib has the Akra-Bazzi theorem only for recurrences on the natural numbers, with a sum in place of the integral"}
 Let $T$ satisfy an Akra-Bazzi recurrence (@def:dac-akra-bazzi-recurrence) whose function $g$ has polynomial growth (@def:dac-polynomial-growth), and let $p$ be the real number with $\sum_i a_i b_i^p = 1$. Then
 $$
 T(x) = \Theta\Bigl( x^p \Bigl( 1 + \int_1^x \frac{g(u)}{u^{p+1}} \, du \Bigr) \Bigr) .

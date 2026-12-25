@@ -10,9 +10,12 @@ Away from its branch points, a nonconstant holomorphic map of compact surfaces i
 Let $X$ and $Y$ be compact Riemann surfaces. A **branched covering** of $Y$ is a nonconstant holomorphic map $f \colon X \to Y$. Its number of sheets is $\deg f$, and its branch locus is the finite set $B \subset Y$ of its branch points.
 :::
 
+::: lean def:brc-branched-covering
+:::
+
 Since $B$ is finite and $X$ and $Y$ are connected surfaces, the sets $Y \setminus B$ and $X \setminus f^{-1}(B)$ are connected and open.
 
-::: proposition prop:brc-covering-off-branch (A covering off the branch points)
+::: proposition prop:brc-covering-off-branch (A covering off the branch points) {lean="none: the proof uses the degree of a holomorphic map between compact surfaces, which Mathlib does not have"}
 Let $f \colon X \to Y$ be a branched covering of degree $n$ with branch locus $B$. Then $f$ restricts to a covering map $X \setminus f^{-1}(B) \to Y \setminus B$ with $n$ sheets, in the sense of @def:covr-covering.
 :::
 
@@ -34,11 +37,14 @@ $$ \rho \colon \pi_1(Y \setminus B, y_0) \to S_n , \qquad x^{\rho [\gamma]} = x 
 Its image is the **monodromy group** of $f$.
 :::
 
+::: lean def:brc-monodromy
+:::
+
 Since a product of loops lifts to the product of the lifts, $\rho([\gamma][\delta]) = \rho[\gamma] \, \rho[\delta]$. Another numbering of $F$ conjugates $\rho$ by one permutation. So does a path to another basepoint, by lifting. The monodromy group is transitive, since $X \setminus f^{-1}(B)$ is path-connected, as in the proof of @prop:covr-sheets.
 
 Now let $Y = \mathbb{P}^1$ and $B = \{ b_1, \dots, b_m \}$. Choose disjoint closed discs $D_i$ round the $b_i$, and arcs $c_i$ from $y_0$ to a point of the circle $\partial D_i$. The arcs meet only at $y_0$, they leave $y_0$ in the order $c_1, \dots, c_m$ counterclockwise, and they meet the discs only at their ends. Let $\gamma_i$ be the loop that runs along $c_i$, once round $\partial D_i$ counterclockwise, and back along $c_i$. These are standard loops for $B$ (@fig:brc-monodromy). The local monodromy at $b_i$ is $\sigma_i = \rho[\gamma_i]$.
 
-::: proposition prop:brc-monodromy-product (Local monodromy)
+::: proposition prop:brc-monodromy-product (Local monodromy) {lean="none: Mathlib does not make the Riemann sphere a complex manifold and has no generators of the fundamental group of a punctured sphere"}
 Let $f \colon X \to \mathbb{P}^1$ be a branched covering of degree $n$ with branch locus in $B = \{ b_1, \dots, b_m \}$, and let $\sigma_1, \dots, \sigma_m$ be its local monodromies.
 
 1. The permutation $\sigma_i$ has one cycle for each point $p$ over $b_i$, of length $e_p$.
@@ -70,7 +76,7 @@ For the Fermat curve $C_d$, the fibre over $x = 0$ is $\{ (0 : \omega^j : 1) \}$
 
 The Go package `monodromy` computes these permutations by following the roots $y$ of $F(x, y) = 0$ along the loops $\gamma_i$, with the continuation of @alg:rsurf-continue.
 
-::: algorithm alg:brc-monodromy (Monodromy by continuation)
+::: algorithm alg:brc-monodromy (Monodromy by continuation) {lean="none: the proof that the method is correct needs bounds on the distance between the roots along the path, which Mathlib does not have"}
 Input: a polynomial $F(x, y)$ of degree $n$ in $y$, a basepoint $x_0$, and a polygonal loop $\gamma$ at $x_0$ that avoids the branch values.
 
 1. Compute the $n$ roots $y_1, \dots, y_n$ of $F(x_0, y) = 0$, and set $Y_j = y_j$.

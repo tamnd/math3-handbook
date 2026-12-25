@@ -12,6 +12,9 @@ $$ a_n = c_1 a_{n-1} + c_2 a_{n-2} + \dots + c_k a_{n-k} + f(n) \qquad \text{for
 is a **linear recurrence** of order $k$ with constant coefficients. It is homogeneous when $f(n) = 0$ for each $n$. A solution is a [[sequence]] $(a_n)_{n \ge 0}$ that obeys the rule for each $n \ge k$.
 :::
 
+::: lean def:linear-recurrence
+:::
+
 The Fibonacci rule is homogeneous of order 2 with $c_1 = c_2 = 1$. The Hanoi rule has order 1, with $c_1 = 2$ and $f(n) = 1$. The rule $D_n = n D_{n-1} + (-1)^n$ of Chapter 5 is linear, but its coefficient $n$ is not constant, so the methods of this chapter do not apply to it. The rule $a_n = a_{n-1}^2$ is not linear. The condition $c_k \ne 0$ says that the rule reaches back exactly $k$ places.
 
 ::: proposition prop:rec-solutions (Solutions of a linear recurrence)
@@ -41,6 +44,9 @@ The **characteristic polynomial of a recurrence** @eq:rec-linear is
 $$ p(x) = x^k - c_1 x^{k-1} - c_2 x^{k-2} - \dots - c_{k-1} x - c_k . $$
 :::
 
+::: lean def:recurrence-characteristic-polynomial
+:::
+
 The constant term of $p$ is $-c_k \ne 0$, so 0 is not a root of $p$. The rule $F_n = F_{n-1} + F_{n-2}$ has the characteristic polynomial $x^2 - x - 1$, and $a_n = 5a_{n-1} - 6a_{n-2}$ has $x^2 - 5x + 6 = (x - 2)(x - 3)$. To write down $p$, move all terms of the rule to the left, and replace $a_{n-i}$ by $x^{k-i}$.
 
 ::: proposition prop:rec-geometric-solution (Geometric solutions)
@@ -49,6 +55,9 @@ Let $r \ne 0$. The sequence $(r^n)$ solves the homogeneous recurrence with chara
 
 ::: proof
 By the computation above, the rule fails at $n$ by $r^{n-k} p(r)$, and $r^{n-k} \ne 0$.
+:::
+
+::: lean prop:rec-geometric-solution
 :::
 
 So $2^n$ and $3^n$ solve $a_n = 5a_{n-1} - 6a_{n-2}$, and by @prop:rec-solutions, so does $b_1 2^n + b_2 3^n$ for any numbers $b_1$ and $b_2$. Are these all the solutions? Yes, and the reason is that there are enough of them to fit any two start values.
@@ -66,6 +75,9 @@ The sequences of this form are solutions, by @prop:rec-geometric-solution and pa
 Let $k = 2$, with roots $r_1 \ne r_2$, and let $(a_n)$ be a solution. We look for $b_1$ and $b_2$ with
 $$ b_1 + b_2 = a_0 , \qquad b_1 r_1 + b_2 r_2 = a_1 . $$
 Subtract $r_1$ times the first equation from the second: $b_2 (r_2 - r_1) = a_1 - r_1 a_0$. Since $r_2 \ne r_1$, this gives $b_2$, and then $b_1 = a_0 - b_2$. With these numbers the sequence $b_1 r_1^n + b_2 r_2^n$ is a solution with the same first two terms as $(a_n)$. By part 1 of @prop:rec-solutions the two sequences are equal.
+:::
+
+::: lean thm:distinct-roots-solution
 :::
 
 The proof is also the method. To solve a homogeneous recurrence:

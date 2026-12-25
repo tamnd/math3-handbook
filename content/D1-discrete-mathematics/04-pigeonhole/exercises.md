@@ -80,6 +80,9 @@ In Lean with Mathlib, `Fintype.exists_ne_map_eq_of_card_lt` says that for `f : �
 3. State and prove that for each `f : ℕ → Fin 10` some fiber `f ⁻¹' {d}` is infinite, as for the digits of $\pi$ in Section 6.
 :::
 
+::: lean exr:pig-lean
+:::
+
 ::: exercise exr:pig-erdos-szekeres-full {level=3 source=erdos1935}
 1. Let $a_1, \dots, a_N$ be real numbers, not necessarily distinct, with $N = rs + 1$. Show that there is a subsequence of length $r + 1$ that does not decrease, or a strictly decreasing subsequence of length $s + 1$.
 2. Let $a_1, \dots, a_{rs}$ be distinct numbers with no increasing subsequence of length $r + 1$ and no decreasing subsequence of length $s + 1$. Show that each pair $(u, d)$ with $1 \le u \le r$ and $1 \le d \le s$ is the label of exactly one place.

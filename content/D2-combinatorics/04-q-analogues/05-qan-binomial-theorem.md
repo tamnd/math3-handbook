@@ -36,7 +36,7 @@ The second proof is a statement about partitions into distinct parts. A set $S$ 
 
 The product @eq:qan-q-binomial has a second finite form, for the inverses of the factors.
 
-::: proposition prop:qan-negative-q-binomial (The inverse product)
+::: proposition prop:qan-negative-q-binomial (The inverse product) {lean="none: infinite power series identity in two variables, long"}
 For each $n \ge 1$, as formal power series in $x$ with polynomial coefficients in $q$,
 $$ \prod_{i=0}^{n-1} \frac{1}{1 - q^i x} = \sum_{k \ge 0} \binom{n + k - 1}{k}_q x^k . $$ {#eq:qan-inverse-product}
 :::
@@ -53,7 +53,7 @@ Let $n$ grow in @eq:qan-q-binomial and @eq:qan-inverse-product. We work with for
 $$ (q)_k = (1 - q)(1 - q^2) \cdots (1 - q^k) , $$
 with $(q)_0 = 1$, for the denominator of @eq:qan-box-limit.
 
-::: theorem thm:qan-euler-infinite (Euler's two products)
+::: theorem thm:qan-euler-infinite (Euler's two products) {lean="none: infinite products in two variables, long"}
 As formal power series in $x$ and $q$,
 $$ \prod_{i \ge 0} (1 + q^i x) = \sum_{k \ge 0} \frac{q^{\binom{k}{2}}}{(q)_k} \, x^k , $$ {#eq:qan-euler-distinct}
 $$ \prod_{i \ge 0} \frac{1}{1 - q^i x} = \sum_{k \ge 0} \frac{1}{(q)_k} \, x^k . $$ {#eq:qan-euler-all}

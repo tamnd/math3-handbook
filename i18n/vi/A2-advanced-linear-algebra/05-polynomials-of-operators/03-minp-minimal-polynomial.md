@@ -1,7 +1,7 @@
 ---
 title: Đa thức tối tiểu
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/03-minp-minimal-polynomial.md
-source_hash: "b5560f78"
+source_hash: "e318c072"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,8 +16,14 @@ Cho $m$ là một đa thức chuẩn hóa có bậc nhỏ nhất trong các đa 
 Nếu $p = qm$ thì $p(T) = q(T) m(T) = 0$. Ngược lại, cho $p(T) = 0$ và thực hiện phép chia: $p = qm + r$ với $\deg r < \deg m$. Khi đó $r(T) = p(T) - q(T) m(T) = 0$, nên $r$ triệt tiêu $T$. Theo cách chọn $m$, $r = 0$. Nếu $m'$ là một đa thức chuẩn hóa thứ hai cùng bậc triệt tiêu $T$ thì $m \mid m'$, và hai đa thức chuẩn hóa cùng bậc với $m \mid m'$ thì bằng nhau.
 :::
 
+::: lean lem:minp-killing
+:::
+
 ::: definition def:minp-minimal-polynomial (Đa thức tối tiểu)
 **Đa thức tối tiểu** $m_T$ của $T$ là đa thức chuẩn hóa có bậc nhỏ nhất với $m_T(T) = 0$. Đa thức tối tiểu $m_A$ của một ma trận vuông $A$ được định nghĩa theo cùng cách.
+:::
+
+::: lean def:minp-minimal-polynomial
 :::
 
 Các ma trận đồng dạng có cùng đa thức tối tiểu, vì $p(S^{-1} A S) = S^{-1} p(A) S$. Vậy $m_T$ là đa thức tối tiểu của ma trận của $T$ trong một cơ sở bất kỳ. Bậc của $m_T$ ít nhất là $1$, vì $V \neq \{0\}$ nên $I \neq 0$.
@@ -50,6 +56,9 @@ Phần 1 là phép đếm số chiều ở trên cùng với @lem:minp-killing. 
 Một toán tử $N$ là một **toán tử lũy linh** khi $N^k = 0$ với một $k \geq 1$ nào đó.
 :::
 
+::: lean def:minp-nilpotent
+:::
+
 Nếu $N^k = 0$ thì $m_N$ chia hết $x^k$, nên $m_N = x^j$ với một $j \leq k$ nào đó. Theo phần 2 của @thm:minp-minimal-polynomial, trị riêng duy nhất của $N$ là $0$. Mục tiếp theo chỉ ra rằng $j \leq n$, nên $N^n = 0$ với mọi $N$ lũy linh trên một không gian số chiều $n$. Phép dịch và phép lấy đạo hàm của @ex:minp-nilpotent-shift là lũy linh với $j = n$.
 
 Các đa thức tối tiểu có thể có của $D = \operatorname{diag}(2, 2, 3)$ và của $A$ ở trên là các ước chuẩn hóa của $(x - 2)^2 (x - 3)$ có cả hai nghiệm $2$ và $3$ (@fig:minp-divisor-lattice). Mục 5.4 giải thích vì sao $m_T$ luôn nằm trong số các ước của $\chi_T$.
@@ -70,7 +79,7 @@ với $m_{T,v}(T) v = 0$. Lập luận của @lem:minp-killing, với $v$ thay c
 Dãy Krylov của $v = (1, 1, 0)$ với $A = \begin{bmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{bmatrix}$. Các vectơ $v$, $Av = (3, 2, 0)$ và $A^2 v = (8, 4, 0)$ nằm trong mặt phẳng $z = 0$, và $A^2 v = 4Av - 4v$. Vậy $m_{A,v} = (x - 2)^2$.
 :::
 
-::: proposition prop:minp-lcm (Đa thức tối tiểu từ các vectơ)
+::: proposition prop:minp-lcm (Đa thức tối tiểu từ các vectơ) {lean="none: Mathlib có đa thức tối tiểu và bội chung nhỏ nhất, nhưng không có đa thức tối tiểu như bội chung nhỏ nhất của các đa thức tối tiểu của các vectơ trong một cơ sở"}
 Nếu $v_1, \dots, v_n$ là một cơ sở của $V$ thì $m_T$ là bội chung nhỏ nhất của $m_{T,v_1}, \dots, m_{T,v_n}$: đa thức chuẩn hóa có bậc nhỏ nhất chia hết cho từng đa thức đó.
 :::
 

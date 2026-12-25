@@ -1,0 +1,5 @@
+title: Bézout's theorem
+budget: 31
+concepts: [intersection-number-plane-curves, bezout-theorem-plane, max-noether-theorem, cayley-bacharach-cubics, hilbert-polynomial-variety, degree-of-projective-variety]
+figures: [g7-bzt-opening, g7-bzt-move, g7-bzt-cusp-node, g7-bzt-stairs, g7-bzt-resultant, g7-bzt-flexes, g7-bzt-nine, g7-bzt-pascal, g7-bzt-hilbert]
+sources: [fulton1969, harris1992, eisenbudgreenharris1996, bezout1779, cramer1750, euler1750, noether1873, bacharach1886, pascal1640, brieskornknorrer1986, mathlib2026]

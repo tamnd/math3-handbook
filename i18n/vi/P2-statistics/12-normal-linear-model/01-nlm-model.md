@@ -1,7 +1,7 @@
 ---
 title: "Mô hình tuyến tính chuẩn"
 source: content/P2-statistics/12-normal-linear-model/01-nlm-model.md
-source_hash: "a85337f4"
+source_hash: "61dd8cf0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chương 10 chỉ dùng sai số có phân phối chuẩn ở cuối, để tìm
 Cho $X$ là một ma trận $n \times p$ đã biết có hạng $p$, với $p < n$. **Mô hình tuyến tính chuẩn** nói rằng
 $$ \mathbf{Y} = X\boldsymbol{\beta} + \boldsymbol{\varepsilon} , \qquad \boldsymbol{\varepsilon} \sim \mathcal{N}_n(\mathbf{0}, \sigma^2 I_n) , $$
 với các tham số chưa biết $\boldsymbol{\beta} \in \mathbb{R}^p$ và $\sigma^2 > 0$. Một cách tương đương, $\mathbf{Y} \sim \mathcal{N}_n(X\boldsymbol{\beta}, \sigma^2 I_n)$.
+:::
+
+::: lean def:nlm-normal-linear-model
 :::
 
 Đây là [[linear-regression-model|mô hình hồi quy tuyến tính]] của @def:ols-linear-model với sai số có phân phối chuẩn. [[design-matrix|Ma trận thiết kế]] $X$ cố định. Khi các biến hồi quy ngẫu nhiên, như trong một cuộc điều tra, ta làm việc có điều kiện theo các giá trị quan sát được của chúng, và mọi phát biểu của chương đều đúng khi đã biết $X$.
@@ -38,6 +41,9 @@ và giá trị lớn nhất của lôgarit hàm hợp lý là $-\frac{n}{2}\big(
 
 ::: proof
 Lôgarit hàm hợp lý là $\ell(\mathbf{b}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{1}{2s}\lVert \mathbf{y} - X\mathbf{b} \rVert^2$ với $s > 0$. Với mỗi $s$ cố định, @eq:nlm-split cho thấy $\ell$ lớn nhất tại $\mathbf{b} = \hat{\boldsymbol{\beta}}$, điểm này không phụ thuộc vào $s$. Vậy ta cực đại hóa hàm hợp lý profile $\ell(\hat{\boldsymbol{\beta}}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{\operatorname{RSS}}{2s}$, như trong @def:mle-profile. Đạo hàm $-\frac{n}{2s} + \frac{\operatorname{RSS}}{2s^2}$ của nó dương khi $s < \frac{\operatorname{RSS}}{n}$ và âm sau đó. Vậy cực đại đạt tại $s = \frac{\operatorname{RSS}}{n}$, và giá trị tại đó là $-\frac{n}{2}\ln(2\pi\hat{\sigma}^2) - \frac{n}{2}$.
+:::
+
+::: lean prop:nlm-mle
 :::
 
 Ước lượng của $\boldsymbol{\beta}$ giống như trong Chương 10: với sai số có phân phối chuẩn, bình phương tối thiểu chính là hợp lý cực đại. Ước lượng của $\sigma^2$ không phải là $s^2 = \frac{\operatorname{RSS}}{n - p}$ mà là $\hat{\sigma}^2 = \frac{\operatorname{RSS}}{n}$. Theo @prop:ols-rss-expectation, $E\operatorname{RSS} = (n - p)\sigma^2$, nên

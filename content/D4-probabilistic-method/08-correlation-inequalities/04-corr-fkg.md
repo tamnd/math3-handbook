@@ -32,6 +32,9 @@ $$ \mathbb{E}[(f + a)(g + b)] - \mathbb{E}[f + a] \, \mathbb{E}[g + b] = \mathbb
 since $\mu$ has total mass $1$. The case above gives the result.
 :::
 
+::: lean thm:corr-fkg
+:::
+
 A product measure is log-supermodular (@sec:corr-four-functions), so @thm:corr-fkg contains @thm:corr-harris. As in @prop:corr-decreasing, an increasing and a decreasing function are negatively correlated under a log-supermodular measure.
 
 The measure of @fig:corr-fkg is a small *Ising model* with a positive coupling. In general let $h_1, \dots, h_n$ be real and $J_{ij} \ge 0$ for $i < j$, and let $\mu(S)$ be proportional to $\exp\big(\sum_{i \in S} h_i + \sum_{i < j, \ i, j \in S} J_{ij}\big)$. The argument above for $e(S)$ shows that $\mu$ is log-supermodular, since each $J_{ij}$ is at least $0$. The test of the package draws $1000$ such measures with $n \le 6$, checks @eq:corr-lsm, and checks the gap for random up-sets.
@@ -52,6 +55,9 @@ Let $\mathcal{U}$ be an up-set. If $\mathcal{U}$ is empty both sides are $0$, so
 Let $f$ be increasing, with the values $t_0 < t_1 < \dots < t_r$. Then
 $$ f = t_0 + \sum_{k=1}^{r} (t_k - t_{k-1}) \, \mathbf{1}_{\mathcal{U}_k} , \qquad \mathcal{U}_k = \{ S : f(S) \ge t_k \} , $$
 and each $\mathcal{U}_k$ is an up-set since $f$ is increasing. The coefficients $t_k - t_{k-1}$ are positive, so the first part gives the second.
+:::
+
+::: lean thm:corr-holley
 :::
 
 Holley's inequality gives a second proof of @prop:gnp-monotone-coupling: for $p \le q$ the measures $\mu_p$ and $\mu_q$ satisfy @eq:corr-holley (@exr:corr-holley-monotone). It also gives the FKG inequality again (@exr:corr-holley-to-fkg).

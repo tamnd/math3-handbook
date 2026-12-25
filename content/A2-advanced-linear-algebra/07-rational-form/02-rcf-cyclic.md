@@ -20,13 +20,16 @@ Let $p = x^d + a_{d-1} x^{d-1} + \dots + a_1 x + a_0$ be monic of degree $d \geq
 $$ C(p) = \begin{bmatrix} 0 & 0 & \cdots & 0 & -a_0 \\ 1 & 0 & \cdots & 0 & -a_1 \\ 0 & 1 & \cdots & 0 & -a_2 \\ \vdots & & \ddots & & \vdots \\ 0 & 0 & \cdots & 1 & -a_{d-1} \end{bmatrix}. $$
 :::
 
+::: lean def:rcf-companion
+:::
+
 It has ones directly below the diagonal, the negated coefficients of $p$ in its last column, and zeros elsewhere. For $d = 1$, $C(x - a) = [a]$. @fig:rcf-companion-shape draws the shape. Some books put the coefficients in the last row, or use the transpose. The results of this chapter hold for each of these conventions.
 
 ::: figure fig:rcf-companion-shape {fig=a2-rcf-companion-shape width=0.75}
 The companion matrix of $p = x^4 + a_3 x^3 + a_2 x^2 + a_1 x + a_0$. The ones below the diagonal move $e_1 \to e_2 \to e_3 \to e_4$. The last column sends $e_4$ to $-a_0 e_1 - a_1 e_2 - a_2 e_3 - a_3 e_4$.
 :::
 
-::: theorem thm:rcf-cyclic-companion (Cyclic subspaces and companion matrices)
+::: theorem thm:rcf-cyclic-companion (Cyclic subspaces and companion matrices) {lean="none: Mathlib has no companion matrix of a polynomial"}
 Let $v \neq 0$, and let $d = \deg m_{T,v}$.
 
 1. The vectors $v, Tv, \dots, T^{d-1} v$ are a basis of $Z(v)$, so $\dim Z(v) = d$.

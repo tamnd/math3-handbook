@@ -1,7 +1,7 @@
 ---
 title: "Độ chệch và phương sai"
 source: content/C5-data-analysis/06-model-selection/02-msel-bias-variance.md
-source_hash: "006e03cd"
+source_hash: "8a57257a"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,10 @@ $$ E\big(Y^0 - \hat f(x_0)\big)^2 = \sigma^2 + \big(f(x_0) - E \hat f(x_0)\big)^
 ::: proof
 Đặt $c = \hat f(x_0)$ và $m = f(x_0)$. Với mọi số thực,
 $$ (y - c)^2 = (y - m)^2 + 2(y - m)(m - c) + (m - c)^2 . $$
-Với $y = Y^0$ ta có $y - m = \varepsilon^0$. Trung bình của $(y - m)^2$ là $\sigma^2$. Thừa số $m - c$ chỉ phụ thuộc vào dữ liệu huấn luyện, nên nó độc lập với $\varepsilon^0$, và trung bình của số hạng giữa là $2\,E\varepsilon^0\,E(m - c) = 0$. Số hạng cuối là sai số bình phương trung bình của $c$ như một bộ ước lượng của $m$. Theo @thm:pest-bias-variance nó bằng $\operatorname{Var} c + (m - E c)^2$.
+Với $y = Y^0$ ta có $y - m = \varepsilon^0$. Trung bình của $(y - m)^2$ là $\sigma^2$. Thừa số $m - c$ chỉ phụ thuộc vào dữ liệu huấn luyện, nên nó độc lập với $\varepsilon^0$, và trung bình của số hạng giữa là $2\,E\varepsilon^0\,E(m - c) = 0$. Trung bình của số hạng cuối là sai số bình phương trung bình của $c$ như một bộ ước lượng của $m$. Theo @thm:pest-bias-variance nó bằng $\operatorname{Var} c + (m - E c)^2$.
+:::
+
+::: lean thm:msel-bias-variance
 :::
 
 Ba số hạng hành xử khác nhau. Nhiễu $\sigma^2$ không phụ thuộc vào mô hình khớp. Bình phương độ chệch $\big(f(x_0) - E\hat f(x_0)\big)^2$ đo khoảng cách từ mô hình khớp trung bình đến hàm thật, và nó thường giảm khi mô hình lớn lên. Phương sai đo mức mô hình khớp thay đổi từ tập huấn luyện này sang tập huấn luyện khác, và nó thường tăng khi mô hình lớn lên. Lấy trung bình theo các điểm $x_0$, **phân tích độ chệch và phương sai** @eq:msel-bias-variance nói rằng sai số kiểm tra kỳ vọng nhỏ nhất ở nơi tổng của hai số hạng cuối nhỏ nhất.
@@ -36,7 +39,7 @@ Bình phương tối thiểu trên một cơ sở là một bộ làm trơn tuy�
 Lấy $f(x) = e^x \cos 4x$ và $\sigma = 0.5$. 50 điểm thiết kế là $x_i = 2u_i - 1$, trong đó $u_1, \dots, u_{50}$ là các số ngẫu nhiên đều từ SplitMix64 với hạt giống 2. Ta lấy trung bình bình phương độ chệch và phương sai trên 201 điểm cách đều của $[-1, 1]$. @fig:msel-bias-variance cho kết quả với các đa thức bậc 0 đến 12.
 
 ::: figure fig:msel-bias-variance {fig=c5-msel-bias-variance width=1}
-Dữ liệu mô phỏng với $f(x) = e^x \cos 4x$ và $\sigma = 0.5$, 50 điểm từ hạt giống 2. Trái: một biến đáp ứng mô phỏng (hạt giống 3), hàm thật (nét đứt) và mô hình khớp bậc 5. Phải: bình phương độ chệch, phương sai và tổng của chúng với các bậc 0 đến 12, lấy trung bình trên 201 điểm của $[-1, 1]$, trên thang logarit. Tổng nhỏ nhất ở bậc 5.
+Dữ liệu mô phỏng với $f(x) = e^x \cos 4x$ và $\sigma = 0.5$, 50 điểm từ hạt giống 2. Trái: một biến đáp ứng mô phỏng (hạt giống 3), hàm thật (nét đứt) và mô hình khớp bậc 5. Phải: bình phương độ chệch, phương sai và tổng của chúng với các bậc 0 đến 12, lấy trung bình trên 201 điểm của $[-1, 1]$, trên thang lôgarit. Tổng nhỏ nhất ở bậc 5.
 :::
 
 Ở bậc 0 bình phương độ chệch là 1.02 và phương sai là 0.005. Ở bậc 5 bình phương độ chệch là 0.0019 và phương sai 0.038, và tổng 0.040 của chúng là nhỏ nhất. Ở bậc 12 phương sai là 0.399. Trên 50 điểm thiết kế, phương sai trung bình của bậc $d$ đúng bằng $\sigma^2 (d + 1)/50$, như câu hỏi thứ hai của phần tự kiểm tra dưới đây cho thấy. Với $d \ge 1$ lưới cho giá trị lớn hơn, vì nó chạm tới hai đầu của $[-1, 1]$, nơi các điểm thưa và các đa thức dao động mạnh.
@@ -54,6 +57,9 @@ $$ E\hat f(x_0) - f(x_0) = \frac{1}{k} \sum_{j \in N_k(x_0)} f(x_j) - f(x_0) , \
 
 ::: proof
 Tập $N_k(x_0)$ chỉ phụ thuộc vào thiết kế, nên mô hình khớp là một bộ làm trơn tuyến tính với $s_j(x_0) = 1/k$ khi $j \in N_k(x_0)$ và $s_j(x_0) = 0$ trong trường hợp còn lại. Khi đó @eq:msel-smoother-bv cho trung bình, và phương sai là $\sigma^2 \cdot k \cdot (1/k)^2 = \sigma^2/k$.
+:::
+
+::: lean prop:msel-knn-bias-variance
 :::
 
 Phương sai giảm theo $1/k$ bất kể hàm thật là gì. Độ chệch nhỏ chừng nào $k$ láng giềng còn ở gần $x_0$, và nó tăng khi chúng chạm tới những phần của đường cong nơi $f$ khác đi. @fig:msel-knn cho thấy hai số hạng trên dữ liệu mô phỏng.

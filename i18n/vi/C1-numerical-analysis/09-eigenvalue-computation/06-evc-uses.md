@@ -1,7 +1,7 @@
 ---
 title: Nghiệm và nút cầu phương như các trị riêng
 source: content/C1-numerical-analysis/09-eigenvalue-computation/06-evc-uses.md
-source_hash: "6c022b81"
+source_hash: "58e403da"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ for i := range a {
 
 ::: proof
 Khẳng định thứ nhất là @thm:rcf-cyclic-companion. Với khẳng định thứ hai, cột $j < n$ của $C$ là $e_{j + 1}$, nên phần tử $j$ của $w_r C$ là $r^{j} = r \cdot r^{j - 1}$. Cột $n$ là $(-c_0, \dots, -c_{n - 1})^{\mathsf T}$, nên phần tử $n$ của $w_r C$ là $-(c_0 + c_1 r + \dots + c_{n - 1} r^{n - 1}) = r^{n} - p(r) = r \cdot r^{n - 1}$.
+:::
+
+::: lean prop:evc-companion
 :::
 
 Vậy `Roots` gọi `Eig` trên $C$. Phương pháp không cần giá trị khởi đầu và tìm được các nghiệm phức, với chi phí $O(n^{3})$ flop và $O(n^{2})$ bộ nhớ cho một bài toán có $n$ số. Cân bằng trước (một phép đồng dạng đường chéo làm chuẩn các hàng và chuẩn các cột gần nhau) cải thiện độ chính xác khi các hệ số có độ lớn rất khác nhau.

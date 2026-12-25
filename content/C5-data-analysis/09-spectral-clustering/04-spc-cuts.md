@@ -13,9 +13,15 @@ For a partition of $V$ into nonempty sets $A_1, \dots, A_k$, the **ratio cut** i
 $$ \operatorname{RatioCut}(A_1, \dots, A_k) = \sum_{j = 1}^k \frac{w(A_j, \bar A_j)}{\lvert A_j \rvert} . $$
 :::
 
+::: lean def:spc-ratio-cut
+:::
+
 ::: definition def:spc-normalized-cut (Normalized cut)
 For a partition of $V$ into sets $A_1, \dots, A_k$ of positive volume, the **normalized cut** is
 $$ \operatorname{Ncut}(A_1, \dots, A_k) = \sum_{j = 1}^k \frac{w(A_j, \bar A_j)}{\operatorname{vol} A_j} . $$
+:::
+
+::: lean def:spc-normalized-cut
 :::
 
 For two groups both are the cut times a penalty: $\operatorname{RatioCut}(A, \bar A) = w(A, \bar A) (1 / \lvert A \rvert + 1 / \lvert \bar A \rvert)$, and the same with volumes for $\operatorname{Ncut}$. For a fixed sum $\lvert A \rvert + \lvert \bar A \rvert = n$ the penalty is least when the two sizes are equal, so small groups pay. The ratio cut measures the size of a group by its vertices and the normalized cut by its edges.
@@ -40,6 +46,9 @@ $$ \Big( \sqrt{b / a} + \sqrt{a / b} \Big)^2 = \frac{b}{a} + 2 + \frac{a}{b} = \
 So $f^{\mathsf T} L f = w(A, \bar A) \, n \, (1/a + 1/b) = n \operatorname{RatioCut}(A, \bar A)$. The vector $\mathbf{1}$ is an eigenvector of $L$ for $\lambda_1 = 0$, and $f$ is orthogonal to it. The minimax principle (@thm:man-courant-fischer) gives $\lambda_2(L) \le f^{\mathsf T} L f / f^{\mathsf T} f = \operatorname{RatioCut}(A, \bar A)$.
 :::
 
+::: lean thm:spc-ratio-cut-relaxation
+:::
+
 ::: theorem thm:spc-ncut-relaxation (Normalized cut relaxation)
 Let $A \subset V$ with $\operatorname{vol} A > 0$ and $\operatorname{vol} \bar A > 0$, and let
 $$ f_i = \sqrt{\operatorname{vol} \bar A / \operatorname{vol} A} \ \text{ for } i \in A, \qquad f_i = - \sqrt{\operatorname{vol} A / \operatorname{vol} \bar A} \ \text{ for } i \in \bar A . $$
@@ -48,6 +57,9 @@ Then $f^{\mathsf T} D \mathbf{1} = 0$, $f^{\mathsf T} D f = \operatorname{vol} V
 
 ::: proof
 The proof of @thm:spc-ratio-cut-relaxation applies with $a = \operatorname{vol} A$, $b = \operatorname{vol} \bar A$ and $a + b = \operatorname{vol} V$. Each sum over the vertices of a set now counts vertex $i$ with the weight $d_i$, so $f^{\mathsf T} D \mathbf{1} = a \sqrt{b / a} - b \sqrt{a / b} = 0$ and $f^{\mathsf T} D f = a (b / a) + b (a / b) = \operatorname{vol} V$. The edges between the sets give $f^{\mathsf T} L f = w(A, \bar A) \operatorname{vol} V (1 / a + 1 / b)$. So $R(f) = \operatorname{Ncut}(A, \bar A)$, and @eq:spc-lambda2 gives the bound.
+:::
+
+::: lean thm:spc-ncut-relaxation
 :::
 
 The two theorems turn a discrete problem into a quotient of quadratic forms. The least ratio cut is the least of $f^{\mathsf T} L f / f^{\mathsf T} f$ over the vectors $f \perp \mathbf{1}$ of the special two-value form. Drop the form, and the least value over all $f \perp \mathbf{1}$ is $\lambda_2(L)$, attained at a Fiedler vector. In the same way the least normalized cut relaxes to @eq:spc-lambda2, whose solution is an eigenvector $u$ of $L_{\mathrm{rw}}$, that is, a solution of $L u = \lambda D u$. This is the method of Shi and Malik [@shimalik2000].

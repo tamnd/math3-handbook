@@ -1,7 +1,7 @@
 ---
 title: Số quay hữu tỉ
 source: content/N10-dynamical-systems/06-circle-homeomorphisms/03-rotn-rational.md
-source_hash: "7989c1c1"
+source_hash: "94c28ddc"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Giả sử $F^q(x) \ge x + p$. Vì $F^q$ tăng và giao hoán với các phép t
 ::: theorem thm:rotn-rational (Số quay hữu tỉ)
 Cho $f$ là một đồng phôi đường tròn và $p/q$ là một phân số tối giản.
 
-1. $\rho(f) = p/q$ theo modulo $1$ khi và chỉ khi $f$ có một điểm tuần hoàn có chu kỳ nguyên tố $q$. Khi đó, với phép nâng $F$ có $\rho(F) = p/q$, điểm $x$ tuần hoàn đúng khi $F^q(x) = x + p$.
+1. Nếu $\rho(f) = p/q$ theo modulo $1$, thì $f$ có một điểm tuần hoàn có chu kỳ nguyên tố $q$, và với phép nâng $F$ có $\rho(F) = p/q$, điểm $x$ tuần hoàn đúng khi $F^q(x) = x + p$. Ngược lại, nếu $f$ có một điểm tuần hoàn có chu kỳ nguyên tố $q$, thì $\rho(f) = k/q$ theo modulo $1$ với một số nguyên $k$ nào đó nguyên tố cùng nhau với $q$.
 2. Nếu $\rho(f) = p/q$, mọi điểm tuần hoàn của $f$ đều có chu kỳ nguyên tố $q$.
 3. Nếu $\rho(f)$ vô tỉ, $f$ không có điểm tuần hoàn nào.
 :::
@@ -50,7 +50,7 @@ Phép quay theo $p/q$ đẩy các điểm của một quỹ đạo lên trước
 ::: proposition prop:rotn-order (Các quỹ đạo được sắp thứ tự như với phép quay)
 Cho $F$ là một phép nâng của một đồng phôi đường tròn với $\rho(F) = \rho$, và cho $x \in \mathbb{R}$. Nếu $\rho$ vô tỉ, thì với mọi số nguyên $n_1, m_1, n_2, m_2$
 $$ F^{n_1}(x) + m_1 < F^{n_2}(x) + m_2 \iff n_1 \rho + m_1 < n_2 \rho + m_2 . $$ {#eq:rotn-order}
-Nếu $\rho = p/q$ và $F^q(x) = x + p$, điều đó vẫn đúng khi thay cả hai bất đẳng thức chặt bằng $\le$.
+Nếu $\rho = p/q$ và $F^q(x) = x + p$, điều đó vẫn đúng khi thay cả hai bất đẳng thức ngặt bằng $\le$.
 :::
 
 ::: proof

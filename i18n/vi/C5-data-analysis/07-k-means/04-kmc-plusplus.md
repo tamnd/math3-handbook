@@ -1,7 +1,7 @@
 ---
 title: "k-means++"
 source: content/C5-data-analysis/07-k-means/04-kmc-plusplus.md
-source_hash: "d204d451"
+source_hash: "2a568333"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một khởi tạo đều đặt các tâm vào nơi các điểm dày đặc. M
 Cho $M$ là một tập tâm khác rỗng. Với một điểm $x$, đặt $D(x) = \min_{m \in M} \lVert x - m \rVert$. Phép khởi tạo **k-means++** chọn $k$ tâm từ các điểm. Tâm đầu tiên là một điểm được chọn đều. Khi số tâm đã chọn còn ít hơn $k$, tâm tiếp theo là $x_i$ với xác suất
 $$ \frac{D(x_i)^2}{\sum_{l=1}^{n} D(x_l)^2} , $$ {#eq:kmc-d2}
 trong đó $D$ tính theo các tâm đã chọn. Quy tắc này được gọi là lấy mẫu $D^2$.
+:::
+
+::: lean def:kmc-plusplus
 :::
 
 Một điểm đã là tâm có $D = 0$, nên nó không bao giờ được chọn hai lần. Nếu mọi $D(x_l)$ đều bằng 0, thì số điểm phân biệt ít hơn $k$, và chương trình dừng. Thuật toán Lloyd sau đó bắt đầu từ $k$ điểm khởi tạo.
@@ -55,7 +58,7 @@ for len(M) < k {
 
 ## Bảo đảm
 
-::: theorem thm:kmc-plusplus (Arthur và Vassilvitskii)
+::: theorem thm:kmc-plusplus (Arthur và Vassilvitskii) {lean="none: Mathlib không có mô hình của khởi tạo k-means++ như một dãy ngẫu nhiên các tâm, trên đó chứng minh chạy phép quy nạp; lem:kmc-uncovered-cluster được phát biểu cho một bước"}
 Cho $M$ là $k$ tâm của phép khởi tạo k-means++. Khi đó
 $$ E \, \varphi(M) \le 8 (\ln k + 2) \, W_k . $$
 :::
@@ -73,6 +76,9 @@ Theo @eq:kmc-pairs,
 $$ E \, \varphi_A(\{x_a\}) = \frac{1}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert^2 = 2 W(A) . $$
 :::
 
+::: lean lem:kmc-first-centre
+:::
+
 Bổ đề thứ hai nói rằng một tâm chọn sau cũng tốt gần bằng như vậy, dù nó được rút theo @eq:kmc-d2 chứ không đều. Với điều kiện lấy mẫu $D^2$ chọn một điểm của $A$, điểm đó là $x_a$ với xác suất $D(x_a)^2 / \sum_{i \in A} D(x_i)^2$.
 
 ::: lemma lem:kmc-uncovered-cluster (Một cụm chưa có tâm)
@@ -88,6 +94,9 @@ $$ E \, \varphi_A(M \cup \{x_a\}) = \sum_{a \in A} \frac{D(x_a)^2}{\Sigma} \sum_
 Thay $D(x_a)^2$ bằng cận của nó. Trong phần thứ nhất, chặn giá trị nhỏ nhất bởi $\lVert x_i - x_a \rVert^2$, và trong phần thứ hai bởi $D(x_i)^2$. Phần thứ nhất trở thành $\frac{2}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert^2$. Trong phần thứ hai, thừa số $\sum_{i \in A} D(x_i)^2 = \Sigma$ bị triệt tiêu, và nó trở thành $\frac{2}{|A|} \sum_{a \in A} \sum_{l \in A} \lVert x_l - x_a \rVert^2$. Theo @eq:kmc-pairs, mỗi phần bằng $2 \cdot 2 W(A)$, nên tổng không vượt quá $8 W(A)$.
 :::
 
+::: lean lem:kmc-uncovered-cluster
+:::
+
 Định lý suy ra từ các bổ đề bằng quy nạp theo số cụm tối ưu chưa có tâm. Một lần rút có thể rơi vào một cụm đã có tâm, và những lần rút phí này nhân thừa số 8 với $1 + H_{k-1}$, với số điều hòa $H_{k-1} = 1 + \frac12 + \dots + \frac{1}{k-1} \le 1 + \ln k$. Điều này cho $8 (\ln k + 2)$.
 
 ## Một phép thử với tối ưu đã biết
@@ -100,7 +109,7 @@ $$ W(C) \ge \frac{1}{2 |C|} \, |C| (|C| - q) \, \Delta^2 \ge \frac{\Delta^2}{2} 
 @fig:kmc-plusplus chạy thuật toán Lloyd 100 lần từ các điểm khởi tạo đều và 100 lần từ các điểm khởi tạo k-means++. Các điểm khởi tạo đều đạt tối ưu trong 4 lần chạy. Tỉ số trung bình của chúng so với $W^*$ là 63.56, và tệ nhất là 176.34. Các điểm khởi tạo k-means++ đạt tối ưu trong 94 lần chạy, với tỉ số trung bình 2.16 và tệ nhất 22.57. Các điểm khởi tạo của k-means++ có chi phí trung bình $4.29 W^*$ trước khi thuật toán Lloyd bắt đầu, thấp hơn nhiều so với cận $8 (\ln 9 + 2) = 33.58$ của @thm:kmc-plusplus. Các điểm khởi tạo đều có chi phí trung bình $243.65 W^*$.
 
 ::: figure fig:kmc-plusplus {fig=c5-kmc-plusplus width=0.8}
-Tỉ số $W / W^*$ của chi phí cuối cùng của thuật toán Lloyd so với tối ưu, cho 100 lần chạy từ các điểm khởi tạo đều và 100 lần chạy từ các điểm khởi tạo k-means++, trên thang logarit. Mỗi hộp trải trên nửa giữa của các tỉ số, với trung vị là một đường kẻ và các râu kéo tới tỉ số nhỏ nhất và lớn nhất. Các chấm là 100 tỉ số. Các trung vị là 57.67 và 1.
+Tỉ số $W / W^*$ của chi phí cuối cùng của thuật toán Lloyd so với tối ưu, cho 100 lần chạy từ các điểm khởi tạo đều và 100 lần chạy từ các điểm khởi tạo k-means++, trên thang lôgarit. Mỗi hộp trải trên nửa giữa của các tỉ số, với trung vị là một đường kẻ và các râu kéo tới tỉ số nhỏ nhất và lớn nhất. Các chấm là 100 tỉ số. Các trung vị là 57.67 và 1.
 :::
 
 ::: check chk:kmc-plusplus

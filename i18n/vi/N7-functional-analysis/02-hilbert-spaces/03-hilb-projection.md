@@ -1,7 +1,7 @@
 ---
 title: Phép chiếu trực giao
 source: content/N7-functional-analysis/02-hilbert-spaces/03-hilb-projection.md
-source_hash: "d767cc20"
+source_hash: "a67d3392"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \lVert z \rVert^2 \le \lVert z - t u \rVert^2 = \lVert z \rVert^2 - 2 t \oper
 Điều này đúng với mọi $t$ thực, nên $\operatorname{Re} \langle u, z \rangle = 0$. Áp dụng điều này cho $i u$ thay cho $u$. Vì $\langle i u, z \rangle = -i \langle u, z \rangle$, ta được $\operatorname{Im} \langle u, z \rangle = 0$. Vậy $z \in M^\perp$.
 
 Nếu $x = m + z = m' + z'$ là hai cách viết như vậy, thì $m - m' = z' - z$ nằm trong $M$ và trong $M^\perp$. Nó trực giao với chính nó, nên nó bằng $0$. Cuối cùng, $\langle m, z \rangle = 0$ cho $\lVert m + z \rVert^2 = \lVert m \rVert^2 + \lVert z \rVert^2$.
+:::
+
+::: lean thm:hilb-decomposition
 :::
 
 Vectơ $m$ là [[orthogonal-projection|phép chiếu trực giao]] $P_M x$ của $x$ lên $M$, như trong A1. Ta viết $P$ thay cho $P_M$ khi $M$ đã rõ. Người ta nói rằng $H$ là tổng trực giao $M \oplus M^\perp$.
@@ -58,6 +61,9 @@ Cho $M \ne \{0\}$ là một không gian con đóng của một không gian Hilbe
 4. Cách tách $x = z + m$ có $z \in M^\perp$ và $m \in M \subseteq (M^\perp)^\perp$. Theo tính duy nhất trong định lý cho không gian con đóng $M^\perp$, $P_{M^\perp} x = z = x - P x$.
 :::
 
+::: lean prop:hilb-projection-operator
+:::
+
 Ngược lại, một ánh xạ tuyến tính bị chặn $Q$ với $Q^2 = Q$ và $\langle Q x, y \rangle = \langle x, Q y \rangle$ là phép chiếu lên ảnh của nó. @exr:hilb-projection-char chứng minh điều này, và cho thấy $Q^2 = Q$ là chưa đủ.
 
 ## Phần bù kép
@@ -66,6 +72,9 @@ Trong $\mathbb{R}^n$, mọi không gian con $M$ đều có $(M^\perp)^\perp = M$
 
 ::: proposition prop:hilb-perp-perp (Phần bù kép)
 Cho $M$ là một không gian con của một không gian Hilbert $H$, đóng hay không. Khi đó $(M^\perp)^\perp = \overline{M}$. Đặc biệt, $M$ trù mật trong $H$ khi và chỉ khi $M^\perp = \{0\}$.
+:::
+
+::: lean prop:hilb-perp-perp
 :::
 
 @exr:hilb-perp-perp đưa ra chứng minh. Nó áp dụng @thm:hilb-decomposition cho bao đóng của $M$.

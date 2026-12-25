@@ -15,6 +15,9 @@ A map $\mathbf{f} \colon U \to \mathbb{R}^m$ is of class $C^1$ on $U$, or a **co
 Let $\mathbf{f} \colon U \to \mathbb{R}^m$ be of class $C^1$ on $U$. Then $\mathbf{f}$ is differentiable at each point $\mathbf{a}$ of $U$, and $D\mathbf{f}(\mathbf{a})\mathbf{h} = J_{\mathbf{f}}(\mathbf{a})\mathbf{h}$.
 :::
 
+::: lean thm:c1-implies-differentiable
+:::
+
 The idea of the proof is to go from $\mathbf{a}$ to $\mathbf{a} + \mathbf{h}$ along the axes, one coordinate at a time, as in @fig:tot-c1-proof-path. On each piece of the path only one coordinate moves, so the mean value theorem of N1 applies. The continuity of the partial derivatives then controls the errors.
 
 ::: figure fig:tot-c1-proof-path {fig=n2-c1-proof-path width=0.6}
@@ -44,7 +47,7 @@ is not continuous at the origin. It equals $1/y$ on the line $x = 0$, while $f_x
 :::
 
 The implications between our notions form a chain:
-$$ C^1 \text{ on a neighbourhood of } \mathbf{a} \;\Longrightarrow\; \text{differentiable at } \mathbf{a} \;\Longrightarrow\; \text{all directional derivatives at } \mathbf{a} \;\Longrightarrow\; \text{all partial derivatives at } \mathbf{a} . $$
+$$ \begin{aligned} C^1 \text{ on a neighbourhood of } \mathbf{a} &\;\Longrightarrow\; \text{differentiable at } \mathbf{a} \\ &\;\Longrightarrow\; \text{all directional derivatives at } \mathbf{a} \\ &\;\Longrightarrow\; \text{all partial derivatives at } \mathbf{a} . \end{aligned} $$
 The examples of @sec:tot-not-enough show that the last two arrows do not reverse.
 
 ::: pitfall pit:tot-c1-not-necessary (A differentiable map need not be of class $C^1$)

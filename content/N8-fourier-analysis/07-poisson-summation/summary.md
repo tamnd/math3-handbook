@@ -13,9 +13,9 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $f_{\mathrm{per}}$ | the periodization of f, the sum of f(x + n) over the integers n | @sec:psum-periodization |
-| $\operatorname{vol}(L)$ | the volume of a cell of a lattice L | @sec:psum-formula |
-| $L^*$ | the dual lattice of L, the vectors w with w.v an integer for all v in L | @sec:psum-formula |
-| $\vartheta(t)$ | the theta function, the sum of e^{-pi n^2 t} over the integers n | @sec:psum-theta |
-| $G(N)$ | the quadratic Gauss sum, the sum of e^{2 pi i n^2/N} over n mod N | @sec:psum-zeta |
-| $\operatorname{sinc}(u)$ | the function sin(pi u)/(pi u), with the value 1 at 0 | @sec:psum-sampling |
+| $f_{\mathrm{per}}$ | the periodization of $f$, the sum of $f(x + n)$ over the integers $n$ | @sec:psum-periodization |
+| $\operatorname{vol}(L)$ | the volume of a cell of a lattice $L$ | @sec:psum-formula |
+| $L^*$ | the dual lattice of $L$, the vectors $w$ with $w \cdot v$ an integer for all $v$ in $L$ | @sec:psum-formula |
+| $\vartheta(t)$ | the theta function, the sum of $e^{-\pi n^2 t}$ over the integers $n$ | @sec:psum-theta |
+| $G(N)$ | the quadratic Gauss sum, the sum of $e^{2\pi i n^2/N}$ over $n \bmod N$ | @sec:psum-zeta |
+| $\operatorname{sinc}(u)$ | the function $\sin(\pi u)/(\pi u)$, with the value 1 at 0 | @sec:psum-sampling |

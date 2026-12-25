@@ -1,14 +1,14 @@
 ---
 title: "Độ đo và dãy xác định dương"
 source: content/N8-fourier-analysis/03-l2-theory/06-ltwo-measures.md
-source_hash: "3b3b321b"
+source_hash: "7a585f84"
 translator: agent
 reviewed_by: ""
 ---
 
-Một hệ số Fourier là một tích phân của $e^{-in\theta}$, và tích phân này có thể được lấy theo một độ đo thay cho $f(\theta) \, d\theta / 2\pi$. Đường tròn $\mathbb{T}$ là một không gian metric compact, nên mọi độ đo Borel hữu hạn trên nó là một độ đo Radon (@thm:rmk-regular). Một độ đo phức trên $\mathbb{T}$ là $\mu = \nu_1 + i \nu_2$ với $\nu_1, \nu_2$ là các độ đo có dấu (@def:radn-signed) trên các tập Borel, và $\int f \, d\mu = \int f \, d\nu_1 + i \int f \, d\nu_2$.
+Một hệ số Fourier là một tích phân của $e^{-in\theta}$, và tích phân này có thể được lấy theo một độ đo thay cho $f(\theta) \, d\theta / 2\pi$. Đường tròn $\mathbb{T}$ là một không gian mêtric compact, nên mọi độ đo Borel hữu hạn trên nó là một độ đo Radon (@thm:rmk-regular). Một độ đo phức trên $\mathbb{T}$ là $\mu = \nu_1 + i \nu_2$ với $\nu_1, \nu_2$ là các độ đo có dấu (@def:radn-signed) trên các tập Borel, và $\int f \, d\mu = \int f \, d\nu_1 + i \int f \, d\nu_2$.
 
-::: definition def:ltwo-fourier-stieltjes (Hệ số Fourier-Stieltjes)
+::: definition def:ltwo-fourier-stieltjes (Hệ số Fourier-Stieltjes) {lean="none: Mathlib has no Fourier-Stieltjes coefficients of complex measures on the circle"}
 Cho $\mu$ là một độ đo phức trên $\mathbb{T}$. Ta gọi các số sau là **các hệ số Fourier-Stieltjes** của nó:
 $$ \hat\mu(n) = \int_{\mathbb{T}} e^{-in\theta} \, d\mu(\theta) , \qquad n \in \mathbb{Z} . $$
 :::
@@ -21,7 +21,7 @@ Không có thừa số $\frac{1}{2\pi}$. Nếu $d\mu = f(\theta) \, d\theta / 2\
 
 Các hệ số xác định độ đo, như chúng xác định một hàm khả tích (@thm:fser-uniqueness).
 
-::: proposition prop:ltwo-measure-unique (Tính duy nhất cho độ đo)
+::: proposition prop:ltwo-measure-unique (Tính duy nhất cho độ đo) {lean="none: Mathlib has no Fourier-Stieltjes coefficients of complex measures"}
 Nếu $\mu$ là một độ đo phức trên $\mathbb{T}$ với $\hat\mu(n) = 0$ với mọi $n$, thì $\mu = 0$.
 :::
 
@@ -38,9 +38,12 @@ Một dãy $(c_n)_{n \in \mathbb{Z}}$ các số phức được gọi là một 
 $$ \sum_{j, k = 0}^{N} c_{j-k} \, z_j \, \overline{z_k} \ge 0 \qquad \text{với mọi } N \ge 0 \text{ và mọi } z_0, \dots, z_N \in \mathbb{C} . $$
 :::
 
+::: lean def:ltwo-positive-definite
+:::
+
 Vậy mỗi ma trận Toeplitz $(c_{j-k})_{j,k=0}^{N}$ là nửa xác định dương. Với $N = 0$, ta được $c_0 \ge 0$. Vì dạng này nhận giá trị thực, các ma trận là Hermite, nên $c_{-m} = \overline{c_m}$. Ma trận $2 \times 2$ ứng với các chỉ số $0$ và $m$ có định thức $c_0^2 - |c_m|^2 \ge 0$, nên $|c_m| \le c_0$.
 
-::: theorem thm:ltwo-herglotz (Định lý Herglotz)
+::: theorem thm:ltwo-herglotz (Định lý Herglotz) {lean="none: Mathlib has no positive definite sequences and no Herglotz theorem"}
 Một dãy $(c_n)_{n \in \mathbb{Z}}$ là xác định dương khi và chỉ khi có một độ đo Borel dương hữu hạn $\mu$ trên $\mathbb{T}$ với $\hat\mu(n) = c_n$ với mọi $n$. Độ đo này là duy nhất, và $\mu(\mathbb{T}) = c_0$.
 :::
 

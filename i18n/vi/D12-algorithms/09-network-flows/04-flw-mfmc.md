@@ -1,7 +1,7 @@
 ---
 title: "Định lý luồng cực đại lát cắt cực tiểu"
 source: content/D12-algorithms/09-network-flows/04-flw-mfmc.md
-source_hash: "547365da"
+source_hash: "b142574c"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Cả hai số hạng trong tổng đều ít nhất là 0, nên cả hai bằng 
 Với khẳng định cuối, lấy một luồng cực đại $f$. Theo 1 và 3, một lát cắt nào đó có khả năng thông qua $|f|$, và theo @prop:flw-weak-duality, không lát cắt nào có khả năng thông qua nhỏ hơn.
 :::
 
+::: lean thm:flw-max-flow-min-cut
+:::
+
 Chứng minh của “2 kéo theo 3” là một thuật toán. Khi một luồng không còn đường tăng nào, một phép tìm kiếm trong $N_f$ cho một lát cắt cực tiểu.
 
 ::: algorithm alg:flw-min-cut (Một lát cắt cực tiểu từ một luồng cực đại)
@@ -61,7 +64,7 @@ Với luồng của @fig:flw-opening, phép tìm kiếm từ $s$ tới được 
 
 Với các khả năng thông qua nguyên, phương pháp Ford-Fulkerson dừng tại một luồng nguyên, theo @prop:flw-ford-fulkerson-integer, và định lý cho thấy luồng này là cực đại. Đây là **định lý tính nguyên**. Đó là lý do tại sao luồng giải được các bài toán về các đối tượng nguyên vẹn, như cặp ghép và đường đi.
 
-::: theorem thm:flw-integrality (Tính nguyên)
+::: theorem thm:flw-integrality (Tính nguyên) {lean="none: chứng minh cần trường hợp nguyên của phương pháp Ford-Fulkerson, mà thư viện này chưa phát biểu"}
 Nếu mọi khả năng thông qua của $N$ đều là số nguyên, thì $N$ có một luồng cực đại $f$ trong đó mỗi $f(u, v)$ là một số nguyên, và giá trị lớn nhất là một số nguyên. Phương pháp Ford-Fulkerson tìm được một luồng như vậy, với mọi cách chọn đường tăng.
 :::
 

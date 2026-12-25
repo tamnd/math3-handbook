@@ -1,0 +1,11 @@
+key: mordell1914
+type: article
+authors: [L. J. Mordell]
+title: The Diophantine equation y² − k = x³
+journal: Proceedings of the London Mathematical Society, 2nd series
+volume: 13
+year: 1914
+pages: 60-80
+doi: 10.1112/plms/s2-13.1.60
+open: false
+note: Studies the integer solutions of this equation for many values of k.

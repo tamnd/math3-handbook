@@ -1,7 +1,7 @@
 ---
 title: Tính đơn trị và Lean
 source: content/F7-type-theory/11-identity-types/07-idty-lean.md
-source_hash: "e330be4f"
+source_hash: "e4db8c0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kiểu `Bool ≃ Bool` có đúng hai phần tử, `Equiv.refl Bool` và `notEqu
 
 ::: proof
 Hai tương đương bằng nhau khi các hàm của chúng trùng nhau tại mỗi điểm, theo `Equiv.ext`. Một tương đương `e` là đơn ánh, nên `e true` và `e false` khác nhau, và trong bốn trường hợp của hai giá trị này chỉ còn lại hai. Nếu `e true = true` và `e false = false`, thì `e` trùng với hàm đồng nhất tại cả hai điểm. Nếu `e true = false` và `e false = true`, thì `e` trùng với `not`. Hai tương đương này khác nhau, vì chúng khác nhau tại `true`. ∎
+:::
+
+::: lean prop:idty-bool-equivs
 :::
 
 Lean 4.36.0 cùng Mathlib kiểm tra chứng minh này:
@@ -54,6 +57,9 @@ theorem not_univalence_bool (ua : (Bool ≃ Bool) → Bool = Bool)
 ```
 
 ∎
+:::
+
+::: lean thm:idty-not-lean
 :::
 
 Định lý chỉ cần một nửa của tính đơn trị, nửa làm cho $\mathrm{idtoeqv}$ là toàn ánh tại `Bool`. Lệnh `#print axioms not_univalence_bool` liệt kê `propext`, `Classical.choice` và `Quot.sound`, ba tiên đề của Lean mà Chương 12 nghiên cứu. Lập luận của chứng minh không dùng tiên đề nào trong số đó: bước quyết định là tính không phân biệt chứng minh, một quy tắc của nhân kiểm tra. @fig:idty-lean cho thấy `Eq` nằm ở đâu.

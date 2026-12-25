@@ -1,7 +1,7 @@
 ---
 title: "Nghịch lý Girard"
 source: content/F7-type-theory/10-universes/05-univ-girard-paradox.md
-source_hash: "14066abd"
+source_hash: "1331493d"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,13 +44,16 @@ Kiểu thứ nhất nói rằng $\Omega$ thuộc mỗi lớp quy nạp. Cho $p$ 
 Với $\ell_2$, cho $h_0$ là một chứng minh rằng $\Omega$ thuộc mỗi lớp quy nạp. Trước hết, $\Delta$ là quy nạp. Cho $x : U$ và $h_2 : \sigma\,x\,\Delta$, và cho $h_3 : \Pi p{:}\mathcal{P}U.\,\sigma\,x\,p \to p\,(\tau\,(\sigma\,x))$; ta suy ra $\bot$, và điều này chứng minh $\Delta\,x$. Hạng thức $h_3\,\Delta\,h_2$ chứng minh $\Delta\,(\tau\,(\sigma\,x))$, một phủ định, nên nó cần một chứng minh rằng $\sigma\,(\tau\,(\sigma\,x))\,p$ kéo theo $p\,(\tau\,(\sigma\,(\tau\,(\sigma\,x))))$ với mọi $p$. Theo @eq:univ-sigma-tau, giả thiết là $\sigma\,x\,p'$, và $h_3\,p'$ gửi nó tới $p'\,(\tau\,(\sigma\,x))$, chính là kết luận. Vậy $h_0\,\Delta\,(\dots)$ chứng minh $\Delta\,\Omega$, tức là $\neg\,\Pi p.\,\sigma\,\Omega\,p \to p\,(\tau\,(\sigma\,\Omega))$. Cuối cùng, với mỗi $p$, một chứng minh của $\sigma\,\Omega\,p$ nói rằng $p'$ quy nạp, theo @eq:univ-sigma-tau, và $h_0\,p'$ biến nó thành $p'\,\Omega = p\,(\tau\,(\sigma\,\Omega))$. Đây là lập luận mà $\Delta\,\Omega$ bác bỏ, và $\ell_2$ định kiểu được. Mỗi bước chỉ dùng các quy tắc của λU⁻ và phép chuyển đổi theo β.
 :::
 
+::: lean thm:univ-hurkens
+:::
+
 Theo cách đọc ở trên, $\Omega$ bị chặn dưới tốt, vì nó thuộc mỗi lớp quy nạp, và chứng minh của $\ell_2$ cho thấy $\tau\,(\sigma\,\Omega)$ là một phần tử đứng trước của $\Omega$, trong khi $\Delta\,\Omega$ nói rằng nó không phải. Đó là thứ tự của mọi thứ tự bị chặn dưới tốt, một thứ tự bị chặn dưới tốt và nhỏ hơn chính nó, như trong nghịch lý Burali-Forti (@thm:wo-burali-forti). @fig:univ-hurkens vẽ chuỗi các hạng thức.
 
 ::: figure fig:univ-hurkens {fig=f7-univ-hurkens width=1.0}
 Các bước của nghịch lý Hurkens dưới dạng một chuỗi các hạng thức. Từ bên trái: vũ trụ $U$ cùng các ánh xạ $\tau$ và $\sigma$, phương trình $\sigma\,(\tau\,t)\,p = t\,(\lambda y.\,p\,(\tau\,(\sigma\,y)))$, rồi điểm $\Omega$ và lớp $\Delta$. Hai hộp bên dưới cho $\ell_1$, “$\Omega$ thuộc mọi lớp quy nạp”, và $\ell_2$, “điều này sai”; cả hai đều dùng phương trình, được vẽ bằng các mũi tên nét đứt. Chuỗi kết thúc ở $\ell_2\,\ell_1 : \bot$.
 :::
 
-::: theorem thm:univ-girard (Girard)
+::: theorem thm:univ-girard (Girard) {lean="none: hạng thức đóng của nghịch lý trong một hệ kiểu thuần túy và chứng minh kiểu của nó đều dài"}
 Cho một hệ kiểu thuần có một loại $s$ với tiên đề $s : s$ và quy tắc $(s, s)$. Khi đó kiểu $\Pi q{:}s.\,q$ có một hạng thức đóng, nên trong mọi ngữ cảnh, mỗi kiểu $A : s$ đều có một hạng thức. Trong λ*, hạng thức này không có dạng chuẩn tắc.
 :::
 
@@ -64,7 +67,7 @@ Giả sử hạng thức đó có một dạng chuẩn tắc $n$ trong λ*. Theo
 
 Bộ kiểm tra của Chương 7, `examples/F7/dept`, nhận các loại, các tiên đề và các quy tắc của một hệ như dữ liệu (@alg:dept-pts). Với một loại `*` và tiên đề `* : *`, nó là λ*, và với ba loại, nó là λU⁻. `univ` viết ra các định nghĩa của @eq:univ-hurkens-defs, định kiểu kết quả, và rút gọn nó theo thứ tự chuẩn tắc với một giới hạn trên số bước.
 
-::: algorithm alg:univ-hurkens (Hạng thức của Hurkens với Type : Type)
+::: algorithm alg:univ-hurkens (Hạng thức của Hurkens với Type : Type) {lean="none: thuật toán chạy phép rút gọn của hạng thức Hurkens, mà Lean không viết thành một hạng thức"}
 Đầu vào: một giới hạn $N$ trên số bước và một bước nhảy $K$ cho vết. Đầu ra: các kiểu của hạng thức, kích thước của hạng thức sau mỗi $K$ bước, và cách lần chạy kết thúc.
 
 1. Khai triển các định nghĩa thành một hạng thức đóng $P$.

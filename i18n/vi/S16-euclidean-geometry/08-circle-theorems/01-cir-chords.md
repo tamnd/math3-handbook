@@ -1,7 +1,7 @@
 ---
 title: "Dây cung và tâm"
 source: content/S16-euclidean-geometry/08-circle-theorems/01-cir-chords.md
-source_hash: "3c47fbb3"
+source_hash: "9c99af20"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Cho $AB$ là một dây cung của đường tròn tâm $O$, và $M$ là trung �
 ::: proof
 (a) Ta có $OA = OB = r$. Vậy $O$ cách đều $A$ và $B$, và theo @thm:iso-perp-bisector nó nằm trên đường trung trực của $AB$.
 
-(b) Trước hết, $O$ không nằm trên đường thẳng $AB$. Nếu nó nằm trên đó thì $O$ là một điểm của đường thẳng với $OA = OB$, và điểm duy nhất như vậy là trung điểm $M$ (một điểm của đường thẳng nằm ngoài đoạn, phía bên kia $A$ hay phía bên kia $B$, thì gần một đầu hơn đầu kia). Khi đó $AB$ là một đường kính. Vậy $O \ne M$. Đường trung trực của $AB$ đi qua $M$ và, theo (a), đi qua $O$, nên nó là đường thẳng $OM$. Vậy $OM \perp AB$. Theo @thm:pll-perpendicular-exists, chỉ có một đường thẳng qua $O$ vuông góc với đường thẳng $AB$, nên chân của nó là $M$.
+(b) Trước hết, $O$ không nằm trên đường thẳng $AB$. Nếu nó nằm trên đó thì $O$ là một điểm của đường thẳng với $OA = OB$, và điểm duy nhất như vậy là trung điểm $M$. (Một điểm của đường thẳng nằm ngoài đoạn, phía bên kia $A$ hay phía bên kia $B$, thì gần một đầu hơn đầu kia.) Khi đó $AB$ là một đường kính. Vậy $O \ne M$. Đường trung trực của $AB$ đi qua $M$ và, theo (a), đi qua $O$, nên nó là đường thẳng $OM$. Vậy $OM \perp AB$. Theo @thm:pll-perpendicular-exists, chỉ có một đường thẳng qua $O$ vuông góc với đường thẳng $AB$, nên chân của nó là $M$.
 :::
 
 Nói bằng lời: đường vuông góc kẻ từ tâm đến một dây cung cắt dây tại trung điểm của nó, và đường thẳng nối tâm với trung điểm của một dây cung thì vuông góc với dây đó.

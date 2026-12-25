@@ -1,7 +1,7 @@
 ---
 title: Giá trị p
 source: content/P2-statistics/06-hypothesis-tests/02-hyt-p-values.md
-source_hash: "bd53fe3f"
+source_hash: "9b42f867"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong suốt mục này, các giá trị lớn của thống kê kiểm định 
 Cho $t$ là giá trị quan sát được của $T$. **Giá trị p** của dữ liệu là
 $$ p(t) = \sup_{\theta \in \Theta_0} P_\theta(T \ge t) . $$
 Với một giả thuyết không đơn $\Theta_0 = \{\theta_0\}$, nó là xác suất dưới $H_0$ để $T$ có một giá trị ít nhất cũng cực đoan như giá trị quan sát được.
+:::
+
+::: lean def:hyt-p-value
 :::
 
 S22 đã gặp giá trị p như xác suất của một kết quả cực đoan như kết quả quan sát được, nếu giả thuyết không đúng. Định nghĩa ở đây thêm cận trên đúng, để xử lý một giả thuyết không hợp.
@@ -46,6 +49,9 @@ Hàm $G$ không tăng, và $G(t) \to 1$ khi $t \to -\infty$. Vậy tập $A = \{
 Bây giờ cho $T$ có hàm phân phối liên tục $F$ dưới $\theta_0$, và cho $0 < u < 1$. Khi đó $G = 1 - F$ liên tục, với các giới hạn 1 và 0 tại $-\infty$ và $+\infty$. Vậy $A$ không rỗng, $A = [t^*, \infty)$ đóng, và tính liên tục cho $G(t^*) = u$, vì $G > u$ ở bên trái $t^*$. Do đó $P_{\theta_0}(p(T) \le u) = G(t^*) = u$ với mọi $u \in (0, 1)$, và đây là phân phối đều.
 :::
 
+::: lean thm:hyt-p-uniform
+:::
+
 Phần thứ hai là phép biến đổi phân vị của P1 dưới một dạng khác: $F(T)$ có phân phối đều khi $F$ liên tục (@thm:quantile-transform), và $p(T) = 1 - F(T)$. Phần thứ nhất nói rằng một kiểm định bác bỏ khi $p \le \alpha$ có mức $\alpha$ trong mọi mô hình, rời rạc hay không. @fig:hyt-p-uniform cho thấy phân phối của giá trị p dưới giả thuyết không và dưới một giả thuyết đối.
 
 ::: figure fig:hyt-p-uniform {fig=p2-hyt-p-uniform width=1}
@@ -54,7 +60,7 @@ Biểu đồ tần số ghép nhóm của 10,000 giá trị p của kiểm đị
 
 Dưới một giả thuyết đối, phân phối của giá trị p dịch về phía 0, và xác suất để $p \le 0.05$ là lực của kiểm định ở mức 0.05.
 
-Với một thống kê rời rạc, bất đẳng thức là chặt với hầu hết các $u$. Cho $X$ có phân phối nhị thức với các tham số 10 và $\frac12$. Các giá trị p $P(X \ge k)$ chỉ nhận mười một giá trị, và giá trị lớn nhất trong số đó không vượt quá 0.05 là $P(X \ge 9) = 0.0107$. Vậy một kiểm định bác bỏ khi $p \le 0.05$ có kích thước 0.0107, thấp hơn nhiều so với mức của nó. @sec:hyt-neyman-pearson quay lại khoảng cách này.
+Với một thống kê rời rạc, bất đẳng thức là ngặt với hầu hết các $u$. Cho $X$ có phân phối nhị thức với các tham số 10 và $\frac12$. Các giá trị p $P(X \ge k)$ chỉ nhận mười một giá trị, và giá trị lớn nhất trong số đó không vượt quá 0.05 là $P(X \ge 9) = 0.0107$. Vậy một kiểm định bác bỏ khi $p \le 0.05$ có kích thước 0.0107, thấp hơn nhiều so với mức của nó. @sec:hyt-neyman-pearson quay lại khoảng cách này.
 
 ## Điều mà một giá trị p không nói
 

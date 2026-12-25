@@ -1,7 +1,7 @@
 ---
 title: Định lý Hurwitz
 source: content/N5-complex-analysis/07-argument-principle/05-argp-hurwitz.md
-source_hash: "56740d03"
+source_hash: "08911af2"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Phần 1. Giới hạn $f$ chỉnh hình theo @thm:cif-weierstrass. Đường tr
 Phần 2. Giả sử $f(a) = 0$. Vì $f$ không đồng nhất bằng $0$ trên miền $U$, các không điểm của nó là cô lập (@prop:cif-zeros-isolated), nên có $r > 0$ với $\bar D(a, r) \subseteq U$ và $f$ không có không điểm nào trên $\bar D(a, r)$ ngoài $a$. Theo phần 1, $f_n$ có một không điểm trong $D(a, r)$ với $n$ lớn, mâu thuẫn.
 :::
 
+::: lean thm:argp-hurwitz
+:::
+
 Ta gọi @thm:argp-hurwitz là **định lý Hurwitz về không điểm**. Phần 1 với $r$ nhỏ nói rằng các không điểm của $f_n$ hội tụ tới các không điểm của $f$, và mỗi không điểm của $f$ hút về số không điểm của $f_n$ bằng cấp của nó.
 
 ::: example ex:argp-hurwitz-examples (Các giả thiết là cần thiết)
@@ -31,7 +34,7 @@ Các hàm $f_n(z) = z^2 + 1/n$ có hai không điểm đơn $\pm i/\sqrt n$, và
 
 ## Giới hạn của các hàm đơn diệp
 
-::: corollary cor:argp-univalent-limits (Giới hạn của các hàm đơn diệp)
+::: corollary cor:argp-univalent-limits (Giới hạn của các hàm đơn diệp) {lean="none: needs the theorem of Hurwitz on a region without one point and the connectedness of that region, which Mathlib does not have"}
 Cho $U$ là một miền, và cho $f_n$ đơn diệp trên $U$ với $f_n \to f$ đều địa phương trên $U$. Khi đó $f$ đơn diệp hoặc là hằng.
 :::
 

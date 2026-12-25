@@ -11,7 +11,7 @@ title: Summary
 - Efficient means polynomial time in $\lambda$, and negligible means below each $\lambda^{-c}$ in the end (@def:secd-efficient, @def:secd-negligible). Sums need one common bound (@prop:secd-negligible-rules).
 - A reduction turns an adversary into a solver of another problem, with a cost and a loss (@def:secd-reduction). Security for one message gives semantic security with loss 2 (@thm:secd-semantic).
 - Two games that agree outside $F$ differ by at most $\Pr[F]$ (@lem:secd-difference).
-- A majority of $\log(1/\delta)/(2\varepsilon^2)$ runs makes a guess right except with probability $\delta$ (@thm:secd-amplify).
+- A majority of $\log(1/\delta)/(2\varepsilon^2)$ runs makes a guess right except with probability at most $\delta$ (@thm:secd-amplify).
 
 ## Symbols
 

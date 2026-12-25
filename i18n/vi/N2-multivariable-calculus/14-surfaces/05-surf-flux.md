@@ -1,7 +1,7 @@
 ---
 title: Định hướng và thông lượng
 source: content/N2-multivariable-calculus/14-surfaces/05-surf-flux.md
-source_hash: "44ac0502"
+source_hash: "e4aff902"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ $$ \lambda(u) = \mathbf{n}\big( \mathbf{c}(u) \big) \cdot \frac{\mathbf{N}(u, 0)
 Khi đó $\lambda(u)$ bằng $1$ hoặc $-1$ với mỗi $u$, và $\lambda$ liên tục, vì $\mathbf{n}$, $\mathbf{c}$ và $\mathbf{N}$ liên tục. Theo định lý giá trị trung gian, một hàm liên tục trên một khoảng chỉ nhận các giá trị $\pm 1$ là hàm hằng. Nhưng $\mathbf{n}(\mathbf{c}(2\pi)) = \mathbf{n}(\mathbf{c}(0))$ và $\mathbf{N}(2\pi, 0) = -\mathbf{N}(0, 0)$, nên $\lambda(2\pi) = -\lambda(0)$. Đây là một mâu thuẫn.
 :::
 
+::: lean prop:mobius-not-orientable
+:::
+
 @fig:surf-mobius minh họa chứng minh: mang một vectơ pháp tuyến đi một vòng quanh đường tròn tâm, giữ cho nó liên tục, và nó quay về hướng sang phía bên kia. Dải chỉ có một phía. Một con kiến đi dọc theo đường tròn tâm trở về điểm xuất phát trong tư thế lộn ngược: nó đứng trên tờ giấy tại cùng chỗ, nhưng trên mặt giấy đã ở bên dưới nó lúc bắt đầu.
 
 ::: figure fig:surf-mobius {fig=n2-mobius width=0.75}
@@ -59,6 +62,9 @@ Dải Möbius @eq:surf-mobius. Các mũi tên cho thấy pháp tuyến $\mathbf{
 Cho $\mathbf{r}$ là một mảnh mặt chính quy với miền tham số $D$, cho $S = \mathbf{r}(D)$, và cho $\mathbf{F}$ là một trường vectơ liên tục trên một tập mở chứa $S$. **Tích phân thông lượng** của $\mathbf{F}$ qua $S$ là
 $$ \iint_S \mathbf{F} \cdot d\mathbf{S} = \iint_D \mathbf{F}\big( \mathbf{r}(u, v) \big) \cdot \big( \mathbf{r}_u \times \mathbf{r}_v \big) \, dA . $$ {#eq:surf-flux}
 Lấy một mặt định hướng gồm hữu hạn mảnh có các ảnh chỉ gặp nhau dọc theo các cạnh của chúng, và cho mỗi mảnh định hướng của mặt. Khi đó tích phân thông lượng là tổng các tích phân trên các mảnh.
+:::
+
+::: lean def:flux-integral
 :::
 
 Ký hiệu $d\mathbf{S} = (\mathbf{r}_u \times \mathbf{r}_v) \, du \, dv$ là [phần tử diện tích vectơ]{.idx}. Vì $\mathbf{r}_u \times \mathbf{r}_v = \mathbf{n} \, \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert$ bên trong $D$, trong đó $\mathbf{n}$ là định hướng của mảnh, ta có $d\mathbf{S} = \mathbf{n} \, dS$ và

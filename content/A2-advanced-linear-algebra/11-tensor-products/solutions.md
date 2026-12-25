@@ -62,9 +62,9 @@ title: Solutions
 
 ::: solution exr:tp-strassen-expand
 For $C_{11}$,
-$$ \begin{aligned} M_1 + M_4 - M_5 + M_7 &= (A_{11}B_{11} + A_{11}B_{22} + A_{22}B_{11} + A_{22}B_{22}) + (A_{22}B_{21} - A_{22}B_{11}) \\ &\quad - (A_{11}B_{22} + A_{12}B_{22}) + (A_{12}B_{21} + A_{12}B_{22} - A_{22}B_{21} - A_{22}B_{22}) = A_{11}B_{11} + A_{12}B_{21}. \end{aligned} $$
+$$ \begin{aligned} M_1 + M_4 - M_5 + M_7 &= (A_{11}B_{11} + A_{11}B_{22} + A_{22}B_{11} + A_{22}B_{22}) + (A_{22}B_{21} - A_{22}B_{11}) \\ &\quad - (A_{11}B_{22} + A_{12}B_{22}) + (A_{12}B_{21} + A_{12}B_{22} - A_{22}B_{21} - A_{22}B_{22}) \\ &= A_{11}B_{11} + A_{12}B_{21}. \end{aligned} $$
 For $C_{12}$, $C_{21}$ and $C_{22}$,
-$$ \begin{aligned} M_3 + M_5 &= A_{11}B_{12} - A_{11}B_{22} + A_{11}B_{22} + A_{12}B_{22} = A_{11}B_{12} + A_{12}B_{22}, \\ M_2 + M_4 &= A_{21}B_{11} + A_{22}B_{11} + A_{22}B_{21} - A_{22}B_{11} = A_{21}B_{11} + A_{22}B_{21}, \\ M_1 - M_2 + M_3 + M_6 &= A_{11}B_{11} + A_{11}B_{22} + A_{22}B_{11} + A_{22}B_{22} - A_{21}B_{11} - A_{22}B_{11} \\ &\quad + A_{11}B_{12} - A_{11}B_{22} + A_{21}B_{11} + A_{21}B_{12} - A_{11}B_{11} - A_{11}B_{12} = A_{21}B_{12} + A_{22}B_{22}. \end{aligned} $$
+$$ \begin{aligned} M_3 + M_5 &= A_{11}B_{12} - A_{11}B_{22} + A_{11}B_{22} + A_{12}B_{22} = A_{11}B_{12} + A_{12}B_{22}, \\ M_2 + M_4 &= A_{21}B_{11} + A_{22}B_{11} + A_{22}B_{21} - A_{22}B_{11} = A_{21}B_{11} + A_{22}B_{21}, \\ M_1 - M_2 + M_3 + M_6 &= A_{11}B_{11} + A_{11}B_{22} + A_{22}B_{11} + A_{22}B_{22} - A_{21}B_{11} - A_{22}B_{11} \\ &\quad + A_{11}B_{12} - A_{11}B_{22} + A_{21}B_{11} + A_{21}B_{12} - A_{11}B_{11} - A_{11}B_{12} \\ &= A_{21}B_{12} + A_{22}B_{22}. \end{aligned} $$
 :::
 
 ::: solution exr:tp-rank-2x2
@@ -132,7 +132,7 @@ The matrix $R \otimes R'$ has the blocks $r_{ij} R'$, which are zero below the d
 :::
 
 ::: solution exr:tp-strassen-speed
-The numbers depend on the computer. On the server of @fig:tp-strassen-speed, with the cutoff 64, the crossover lies between 1024 and 1536. A smaller cutoff makes Strassen's product slower, because more of the work goes into sums of small blocks; a larger cutoff moves the crossover down a little, as long as the blocks at the cutoff still fit in the cache. Sums into preallocated matrices remove most of the allocation, and the speed-up at $n = 2048$ comes closer to the factor $(8/7)^5 \approx 1.95$ that the count of multiplications gives. A careful report states the processor, the version of Go, the number of runs and how the times were taken (the test takes the best of three).
+The numbers depend on the computer. On the server of @fig:tp-strassen-speed, with the cutoff 64, the crossover lies between 1024 and 1536. A smaller cutoff makes Strassen's product slower, because more of the work goes into sums of small blocks. A larger cutoff moves the crossover down a little, as long as the blocks at the cutoff still fit in the cache. Sums into preallocated matrices remove most of the allocation, and the speed-up at $n = 2048$ comes closer to the factor $(8/7)^5 \approx 1.95$ that the count of multiplications gives. A careful report states the processor, the version of Go, the number of runs and how the times were taken (the test takes the best of three).
 :::
 
 ::: solution exr:tp-lean-finrank

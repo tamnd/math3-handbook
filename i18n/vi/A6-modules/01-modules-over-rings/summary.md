@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A6-modules/01-modules-over-rings/summary.md
-source_hash: "cf40bf48"
+source_hash: "a198e671"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,16 +18,16 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| ${}_RM$ | một R-môđun trái M | @sec:lmod-left |
-| $M_R$ | một R-môđun phải M | @sec:lmod-right |
-| ${}_RM_S$ | một (R, S)-song môđun M | @sec:lmod-right |
-| $V_A$ | k[x]-môđun của ma trận A | @sec:lmod-concrete |
-| $k[G]$ | đại số nhóm của một nhóm G trên k | @sec:lmod-left |
+| ${}_RM$ | một $R$-môđun trái $M$ | @sec:lmod-left |
+| $M_R$ | một $R$-môđun phải $M$ | @sec:lmod-right |
+| ${}_RM_S$ | một $(R, S)$-song môđun $M$ | @sec:lmod-right |
+| $V_A$ | $k[x]$-môđun của ma trận $A$ | @sec:lmod-concrete |
+| $k[G]$ | đại số nhóm của một nhóm $G$ trên $k$ | @sec:lmod-left |
 | $\mathbb{H}$ | các quaternion | @sec:lmod-left |
-| $A_1(k)$ | đại số Weyl trên k | @sec:lmod-left |
+| $A_1(k)$ | đại số Weyl trên $k$ | @sec:lmod-left |
 | $T_2(k)$ | các ma trận tam giác trên cấp 2 | @sec:lmod-left |
-| $R^{\mathrm{op}}$ | vành đối của R, với phép nhân r * s = sr | @sec:lmod-right |
-| $\operatorname{End}_R(M)$ | vành tự đồng cấu của M | @sec:lmod-endomorphisms |
-| $\rho_a$ | phép nhân bên phải với a | @sec:lmod-endomorphisms |
+| $R^{\mathrm{op}}$ | vành đối của $R$, với phép nhân $r * s = sr$ | @sec:lmod-right |
+| $\operatorname{End}_R(M)$ | vành tự đồng cấu của $M$ | @sec:lmod-endomorphisms |
+| $\rho_a$ | phép nhân bên phải với $a$ | @sec:lmod-endomorphisms |
 | $S'$, $S''$ | tâm hóa tử và tâm hóa tử kép của một tập ma trận | @sec:lmod-endomorphisms |
-| $kQ$ | đại số đường đi của một quiver Q trên k | @sec:lmod-quivers |
+| $kQ$ | đại số đường đi của một quiver $Q$ trên $k$ | @sec:lmod-quivers |

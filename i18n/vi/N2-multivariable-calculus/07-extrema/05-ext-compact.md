@@ -1,7 +1,7 @@
 ---
 title: Cực trị toàn cục trên tập compact
 source: content/N2-multivariable-calculus/07-extrema/05-ext-compact.md
-source_hash: "645c78ba"
+source_hash: "c319deb2"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,12 +55,18 @@ Trên một tập không bị chặn, có thể không có giá trị nhỏ nh�
 Một hàm $f \colon \mathbb{R}^n \to \mathbb{R}$ là **bức** khi $f(\mathbf{x}) \to \infty$ khi $\lVert \mathbf{x} \rVert \to \infty$. Nghĩa là, với mỗi $M$ có một $R$ sao cho $f(\mathbf{x}) > M$ với mọi $\mathbf{x}$ thỏa mãn $\lVert \mathbf{x} \rVert > R$.
 :::
 
+::: lean def:coercive
+:::
+
 ::: proposition prop:ext-coercive-min (Một hàm bức có giá trị nhỏ nhất)
 Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ liên tục và bức. Khi đó $f$ có cực tiểu toàn cục. Nếu $f$ khả vi, mỗi điểm đạt cực tiểu là một điểm tới hạn.
 :::
 
 ::: proof
 Lấy một điểm $\mathbf{p}$ bất kỳ, và đặt $M = f(\mathbf{p})$. Chọn $R$ sao cho $f(\mathbf{x}) > M$ với $\lVert \mathbf{x} \rVert > R$. Khi đó $\lVert \mathbf{p} \rVert \le R$. Quả cầu đóng $\overline{B}(\mathbf{0}, R)$ là compact, nên $f$ đạt một giá trị nhỏ nhất trên đó tại một điểm $\mathbf{q}$ nào đó (@thm:extreme-value-rn). Khi đó $f(\mathbf{q}) \le f(\mathbf{p}) = M$, và bên ngoài quả cầu $f > M \ge f(\mathbf{q})$. Vậy $f(\mathbf{q})$ là giá trị nhỏ nhất của $f$ trên $\mathbb{R}^n$. Một cực tiểu toàn cục là một cực tiểu địa phương trên tập mở $\mathbb{R}^n$, nên nó là một điểm tới hạn theo @thm:fermat-rn.
+:::
+
+::: lean prop:ext-coercive-min
 :::
 
 Vậy với một hàm khả vi bức, cực tiểu toàn cục là điểm tới hạn có giá trị nhỏ nhất, và không cần kiểm tra biên nào.

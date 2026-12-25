@@ -12,11 +12,17 @@ A **norm** on $\mathbb{R}^n$ is a function $\nu \colon \mathbb{R}^n \to \mathbb{
 3. $\nu(\mathbf{x} + \mathbf{y}) \le \nu(\mathbf{x}) + \nu(\mathbf{y})$.
 :::
 
+::: lean def:rn-norm
+:::
+
 The Euclidean norm is a norm, by @prop:length-rules and the triangle inequality. A norm gives a distance $\nu(\mathbf{x} - \mathbf{y})$ with the three properties of @prop:rn-distance-rules, by the same proof. We keep the symbol $\lVert \mathbf{x} \rVert$ for the Euclidean norm, and write other norms with a subscript or with a letter such as $\nu$.
 
 ::: definition def:max-norm (Max norm and 1-norm)
 The **max norm** and the **1-norm** of a vector $\mathbf{x}$ in $\mathbb{R}^n$ are
 $$ \lVert \mathbf{x} \rVert_\infty = \max\big( |x_1|, |x_2|, \dots, |x_n| \big) , \qquad \lVert \mathbf{x} \rVert_1 = |x_1| + |x_2| + \dots + |x_n| . $$
+:::
+
+::: lean def:max-norm
 :::
 
 For $\mathbf{x} = (3, -4)$ we get $\lVert \mathbf{x} \rVert_\infty = 4$, $\lVert \mathbf{x} \rVert = 5$ and $\lVert \mathbf{x} \rVert_1 = 7$. The 1-norm is the distance of the taxi, and the max norm is the distance of the king. The names come from a family of norms $\lVert \mathbf{x} \rVert_p = (|x_1|^p + \dots + |x_n|^p)^{1/p}$ for $p \ge 1$, which contains the Euclidean norm as $p = 2$ and which tends to the max norm as $p \to \infty$.
@@ -27,6 +33,9 @@ The functions $\lVert \cdot \rVert_\infty$ and $\lVert \cdot \rVert_1$ are norms
 
 ::: proof
 Both are sums or maxima of the numbers $|x_i| \ge 0$, and both are 0 only when each $x_i$ is 0. Since $|c x_i| = |c| \, |x_i|$, both satisfy rule 2. For rule 3, the triangle inequality of N1 gives $|x_i + y_i| \le |x_i| + |y_i|$ for each $i$. Adding over $i$ gives $\lVert \mathbf{x} + \mathbf{y} \rVert_1 \le \lVert \mathbf{x} \rVert_1 + \lVert \mathbf{y} \rVert_1$. For the max norm, $|x_i| + |y_i| \le \lVert \mathbf{x} \rVert_\infty + \lVert \mathbf{y} \rVert_\infty$ for each $i$, so the largest $|x_i + y_i|$ is at most $\lVert \mathbf{x} \rVert_\infty + \lVert \mathbf{y} \rVert_\infty$.
+:::
+
+::: lean prop:rn-max-one-norms
 :::
 
 The [unit ball]{.idx} of a norm $\nu$ is the set $\{\mathbf{x} : \nu(\mathbf{x}) \le 1\}$. @fig:rn-unit-balls shows the three unit balls in the plane: a square turned on its corner for the 1-norm, a disc for the Euclidean norm and a square for the max norm. In $\mathbb{R}^3$ they are an octahedron, a solid sphere and a cube. Each unit ball is symmetric about the origin, and with two points it contains the segment between them; @exr:rn-minkowski shows that these properties characterize the unit balls of norms.
@@ -44,11 +53,17 @@ $$ \lVert \mathbf{x} \rVert_\infty \le \lVert \mathbf{x} \rVert \le \lVert \math
 Let $|x_j|$ be the largest of the numbers $|x_i|$. Then $\lVert \mathbf{x} \rVert_\infty^2 = x_j^2 \le x_1^2 + \dots + x_n^2 = \lVert \mathbf{x} \rVert^2$, which is the first inequality. Expanding the square of a sum gives $\lVert \mathbf{x} \rVert_1^2 = \sum_i x_i^2 + \sum_{i \ne k} |x_i| |x_k| \ge \lVert \mathbf{x} \rVert^2$, which is the second. The third is @eq:rn-cauchy-schwarz with $|x_i|$ in place of $x_i$ and with $y_i = 1$ for each $i$. The fourth holds because each $x_i^2 \le x_j^2$, so $\lVert \mathbf{x} \rVert^2 \le n x_j^2$.
 :::
 
+::: lean prop:rn-norm-inequalities
+:::
+
 No constant in @eq:rn-norm-inequalities can be made smaller. For $\mathbf{x} = \mathbf{e}_1$ the first two inequalities are equalities, and for $\mathbf{x} = (1, 1, \dots, 1)$ the last two are: $\lVert \mathbf{x} \rVert_1 = n$, $\lVert \mathbf{x} \rVert = \sqrt n$ and $\lVert \mathbf{x} \rVert_\infty = 1$. The constants grow with $n$, so in high dimension the norms can differ by a large factor. For each fixed $n$, though, each norm is at most a fixed multiple of each other one.
 
 ::: definition def:equivalent-norms (Equivalent norms)
 Two norms $\nu$ and $\mu$ on $\mathbb{R}^n$ are **equivalent norms** if there are numbers $c > 0$ and $C > 0$ such that
 $$ c \, \mu(\mathbf{x}) \le \nu(\mathbf{x}) \le C \, \mu(\mathbf{x}) \quad \text{for all } \mathbf{x} \text{ in } \mathbb{R}^n . $$
+:::
+
+::: lean def:equivalent-norms
 :::
 
 In terms of balls, the inequality $\nu(\mathbf{x}) \le C \mu(\mathbf{x})$ says that the ball $\mu(\mathbf{x}) \le r/C$ lies inside the ball $\nu(\mathbf{x}) \le r$. So equivalent norms have nested balls, as in @fig:rn-norm-equivalence: each ball of one norm contains a ball of the other with the same centre, and lies inside another one. By @prop:rn-norm-inequalities, the max norm, the Euclidean norm and the 1-norm are equivalent to each other.

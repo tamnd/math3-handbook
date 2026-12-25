@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/12-markov/exercises.md
-source_hash: "bb77d9ee"
+source_hash: "24d9e1d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,6 +108,9 @@ example {n : Type*} [Fintype n] [DecidableEq n] (P : Matrix n n ℝ)
 ```
 
 Sau đó hãy giải thích ví dụ thứ hai diễn đạt phát biểu nào của chương, và vì sao ví dụ thứ nhất là bước quy nạp của nó.
+:::
+
+::: lean exr:markov-lean
 :::
 
 ::: exercise exr:markov-pagerank-compute {level=2 compute=true}

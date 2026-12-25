@@ -12,7 +12,7 @@ with $\alpha_k = 1$, for a sequence $x_0, x_1, \dots$ of complex numbers. Its ch
 $$ \sum_{j} \alpha_j (n + j) \zeta^{n + j} = \zeta^{n} \big( n \rho(\zeta) + \zeta \rho'(\zeta) \big) = 0 , $$
 so $x_n = n \zeta^{n}$ is a solution too. The theorem says that these are all.
 
-::: theorem thm:lmm-difference-equation (Solutions of a linear difference equation)
+::: theorem thm:lmm-difference-equation (Solutions of a linear difference equation) {lean="none: Mathlib has the geometric solutions of a linear recurrence, but not the general solution when the characteristic polynomial has repeated roots"}
 Let $\alpha_0 \ne 0$, and let $\rho$ have the distinct roots $\zeta_1, \dots, \zeta_r$ with the multiplicities $m_1, \dots, m_r$. A sequence solves @eq:lmm-difference if and only if
 $$ x_n = \sum_{i = 1}^{r} p_i(n) \, \zeta_i^{n} \qquad (n \ge 0) $$ {#eq:lmm-general-solution}
 with polynomials $p_i$ of degree less than $m_i$. The $k$ sequences $n^{l} \zeta_i^{n}$ with $0 \le l < m_i$ are a basis of the space of solutions.
@@ -38,8 +38,14 @@ Solutions $x_0, \dots, x_{30}$ of three difference equations of order 2: (a) $x_
 A polynomial $\rho$ satisfies the **root condition** if all its roots lie in the closed unit disc $\lvert \zeta \rvert \le 1$, and the roots on the circle $\lvert \zeta \rvert = 1$ are simple.
 :::
 
+::: lean def:lmm-root-condition
+:::
+
 ::: definition def:lmm-zero-stable (Zero-stable method)
 A linear multistep method is **zero-stable** if its first characteristic polynomial satisfies the root condition.
+:::
+
+::: lean def:lmm-zero-stable
 :::
 
 By @thm:lmm-difference-equation, zero-stability means that all solutions of $\sum_j \alpha_j y_{n + j} = 0$ are bounded. The name refers to $h = 0$: as $h \to 0$ the right side of @eq:lmm-method vanishes, and the method tends to this recursion. The Adams methods are zero-stable, since the roots of $\zeta^{k - 1} (\zeta - 1)$ are 0 and 1. BDF2 has the roots 1 and $\frac{1}{3}$, and the Milne-Simpson method has the simple roots 1 and $-1$, so both are zero-stable. A consistent method always has the root 1, and zero-stability makes it simple, so $\rho'(1) \ne 0$. The program finds the roots numerically and tests the condition with a tolerance. For the methods in this chapter the roots are far enough from the circle, or exactly on it, for this to be safe.
@@ -72,13 +78,16 @@ $$ y_n = \frac{\varepsilon}{6} \big( 1 - (-5)^{n} \big) . $$
 The order and the constant $C_4 = \frac{1}{6}$ were computed in @sec:lmm-general, and $\sigma(1) = 6$. The roots of $\rho(\zeta) = (\zeta - 1)(\zeta + 5)$ are 1 and $-5$. By @thm:lmm-difference-equation, $y_n = c_1 + c_2 (-5)^{n}$, and $c_1 + c_2 = 0$, $c_1 - 5 c_2 = \varepsilon$ give $c_2 = -\varepsilon/6$ and $c_1 = \varepsilon/6$.
 :::
 
+::: lean prop:lmm-unstable-example
+:::
+
 An error of $10^{-16}$ in $y_1$ grows by the factor $5^{40}/6 \approx 1.5 \cdot 10^{27}$ in 40 steps. On $y' = y$ the same happens: each local error of size $h^{4}$ starts a solution that grows by a factor close to 5 in each step. A smaller step means more steps to $t = 1$ and so more growth, which is @fig:lmm-opening. Order and accuracy of one step do not help when the recursion amplifies.
 
 ## Bounded powers of the companion matrix
 
 The proof of convergence needs zero-stability in a form that works for systems and for perturbed recursions. It is a statement about the matrix @eq:lmm-companion.
 
-::: lemma lem:lmm-companion-norm (The companion matrix and the root condition)
+::: lemma lem:lmm-companion-norm (The companion matrix and the root condition) {lean="none: the proof needs the Jordan form of the companion matrix, and it is long"}
 Let $A$ be the matrix @eq:lmm-companion of $\rho$. The following are equivalent:
 
 1. $\rho$ satisfies the root condition;

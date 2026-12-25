@@ -1,0 +1,11 @@
+key: ccsds2023
+type: report
+authors: [Consultative Committee for Space Data Systems]
+last_names: [Consultative Committee for Space Data Systems]
+title: TM Synchronization and Channel Coding
+series: Recommended Standard CCSDS 131.0-B-5
+publisher: CCSDS Secretariat, National Aeronautics and Space Administration
+year: 2023
+url: https://public.ccsds.org/Pubs/131x0b5.pdf
+open: true
+note: The channel codes for telemetry from spacecraft, with convolutional codes, Reed-Solomon codes of length 255 and their concatenation.

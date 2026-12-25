@@ -1,5 +1,5 @@
 title: The Kolmogorov extension theorem
-budget: 26
+budget: 27
 concepts: [stochastic-process, sample-path, finite-dimensional-distributions, cylinder-sigma-algebra, projective-measure-family, kolmogorov-extension-theorem, canonical-process]
 figures: [p4-kext-opening, p4-kext-map, p4-kext-cylinder, p4-kext-projection, p4-kext-consistency, p4-kext-compact, p4-kext-canonical, p4-kext-countable, p4-kext-ionescu, p4-kext-exchangeable]
 sources: [kolmogorov1933, daniell1918, daniell1919, ionescutulcea1949, doob1953, definetti1937, durrett2019, billingsley1995, billingsley1999, mathlib2026]

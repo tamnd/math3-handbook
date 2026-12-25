@@ -1,0 +1,9 @@
+title: "Lược đồ và phép dán"
+budget: 32
+concepts: [scheme, open-subscheme, ring-valued-point, gluing-of-schemes, projective-space-over-ring, affine-communication-lemma, reduced-scheme, integral-scheme, noetherian-scheme, function-field-of-scheme, quasi-separated-scheme]
+figures: [g13-schm-opening, g13-schm-pieces, g13-schm-point-maps, g13-schm-two-gluings, g13-schm-p2, g13-schm-unimodular, g13-schm-communication, g13-schm-integral, g13-schm-variety]
+sources: [weil1946, serre1955, chevalley1955b, grothendieck1960, hartshorne1977, vakil2025, gortzwedhorn2010, eisenbudharris2000, schwede2005, mathlib2026]
+source: content/G13-schemes/03-schemes-and-gluing/chapter.yaml
+source_hash: "4f186158"
+translator: agent
+reviewed_by: ""

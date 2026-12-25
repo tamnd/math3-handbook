@@ -10,6 +10,9 @@ The easiest lower bound for a threshold is the first moment method of Chapter 4.
 Let $\mathcal{F}$ be a nontrivial up-set of subsets of a finite set $X$, with the family $\mathcal{H}$ of minimal elements. A *cover* of $\mathcal{F}$ is a family $\mathcal{G}$ of subsets of $X$ such that each $S \in \mathcal{H}$ contains a member of $\mathcal{G}$. Its *cost* at $p$ is $\sum_{T \in \mathcal{G}} p^{|T|}$. The up-set is *$p$-small* when it has a cover of cost at most $1/2$ at $p$. The **expectation threshold** $q(\mathcal{F})$ is the largest $p \in [0, 1]$ at which $\mathcal{F}$ is $p$-small.
 :::
 
+::: lean def:kkc-cover
+:::
+
 The cost is a mean: since $\mathbb{P}(T \subseteq X_p) = p^{|T|}$, the cost of $\mathcal{G}$ at $p$ is the mean number of members of $\mathcal{G}$ that lie inside $X_p$. So $\mathcal{F}$ is $p$-small when there is a family such that each member of $\mathcal{F}$ contains one of its members, with a mean count of at most $1/2$. The family $\mathcal{H}$ is a cover, and its cost is the first moment bound of the opening. The $N$ points of $X$, as sets of size $1$, also form a cover, since each minimal element is nonempty.
 
 We check that the largest $p$ exists. A member of a cover that lies inside no minimal element covers nothing and can be dropped. So we may take the covers whose members lie inside minimal elements. There are finitely many, and the cost of each is a polynomial in $p$ that does not decrease on $[0, 1]$. So the least cost $c(p)$ at $p$ is continuous and does not decrease. At $p = 0$ the cover $\mathcal{H}$ has cost $0$, since each $S \in \mathcal{H}$ is nonempty. At $p = 1$ each cover costs at least $1$. So $\mathcal{F}$ is $p$-small exactly for the $p$ in a closed interval $[0, q]$ with $0 < q < 1$, and this $q$ is $q(\mathcal{F})$.
@@ -22,6 +25,9 @@ Let $\mathcal{F}$ be a nontrivial up-set. If $\mathcal{F}$ is $p$-small, then $\
 Let $\mathcal{G}$ be a cover of cost at most $1/2$ at $p$. If $X_p \in \mathcal{F}$, then $X_p$ contains a minimal element $S$, and $S$ contains a member $T$ of $\mathcal{G}$. So the event $X_p \in \mathcal{F}$ lies inside the union of the events $T \subseteq X_p$ over $T \in \mathcal{G}$. By the union bound (@thm:union-bound),
 $$ \mu_p(\mathcal{F}) \le \sum_{T \in \mathcal{G}} \mathbb{P}(T \subseteq X_p) = \sum_{T \in \mathcal{G}} p^{|T|} \le \frac{1}{2} . $$
 The up-set is $q$-small at $q = q(\mathcal{F})$, so $\mu_q(\mathcal{F}) \le 1/2 = \mu_{p_c}(\mathcal{F})$. Since $\mu_p(\mathcal{F})$ is strictly increasing in $p$, this gives $q(\mathcal{F}) \le p_c(\mathcal{F})$.
+:::
+
+::: lean thm:kkc-q-le-pc
 :::
 
 ::: example ex:kkc-q-small (Expectation thresholds of the three up-sets)
@@ -108,7 +114,7 @@ The two thresholds of the perfect matchings of $K_n$, times $n$, against $n$. Th
 
 The next example shows that the ratio $p_c / q$ can grow like $\ln \ell$. So the logarithmic factor in the theorem of @sec:kkc-park-pham cannot be removed.
 
-::: proposition prop:kkc-log-gap (The rows of a grid)
+::: proposition prop:kkc-log-gap (The rows of a grid) {lean="none: real estimates of `q` and `p_c` for the grid; the proof is long"}
 Let $n \ge 2$, let $X = [n] \times [n]$, and let $\mathcal{F}_n$ be the up-set of the subsets of $X$ that meet each row $\{i\} \times [n]$. Then $\ell(\mathcal{F}_n) = n$,
 $$ \frac{1}{2n} \le q(\mathcal{F}_n) < \frac{1}{n} , \qquad \frac{L}{n + L} \le p_c(\mathcal{F}_n) \le \frac{\ln (2n / \ln 2)}{n} , \qquad L = \ln \frac{n}{\ln 2} . $$
 In particular $p_c(\mathcal{F}_n) / q(\mathcal{F}_n) > n L / (n + L)$, which grows like $\ln n$.

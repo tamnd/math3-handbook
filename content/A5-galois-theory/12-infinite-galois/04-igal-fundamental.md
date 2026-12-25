@@ -27,6 +27,9 @@ Part 3. Let $F/K$ be finite, say $F = K(\alpha_1, \dots, \alpha_r)$. By @prop:ig
 Part 4. If $F/K$ is normal, each $\sigma \in G$ maps each $\alpha \in F$ to a root of $m_\alpha$, which lies in $F$. So $\sigma(F) \subseteq F$, and likewise $\sigma^{-1}(F) \subseteq F$, so $\sigma(F) = F$. Then $\sigma\operatorname{Gal}(L/F)\sigma^{-1} = \operatorname{Gal}(L/\sigma(F)) = \operatorname{Gal}(L/F)$. Conversely, if the subgroup is normal, then $\operatorname{Gal}(L/\sigma(F)) = \operatorname{Gal}(L/F)$, and $\sigma(F) = F$ by Step A. Let $\alpha \in F$ and let $\beta \in L$ be a root of $m_\alpha$. By @thm:splf-extension there is a homomorphism $K(\alpha) \to L$ with $\alpha \mapsto \beta$. It extends to some $\sigma \in G$, so $\beta = \sigma(\alpha) \in F$. So $F/K$ is normal, and separable since $L/K$ is. Restriction $G \to \operatorname{Gal}(F/K)$ has kernel $\operatorname{Gal}(L/F)$, and it is onto by @prop:igal-extend.
 :::
 
+::: lean thm:igal-fundamental
+:::
+
 For a finite extension every subgroup is closed, since every subset of a finite $G$ is open: take $E = L$. So, for countable $L$, the theorem contains @thm:ftgt-fundamental. Mathlib proves the theorem for every Galois extension, countable or not, as `InfiniteGalois.IntermediateFieldEquivClosedSubgroup`.
 
 ## The subfields of the algebraic closure of a finite field

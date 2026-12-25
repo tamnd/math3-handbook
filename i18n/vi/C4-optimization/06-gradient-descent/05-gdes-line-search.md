@@ -1,7 +1,7 @@
 ---
 title: "Tìm kiếm theo đường"
 source: content/C4-optimization/06-gradient-descent/05-gdes-line-search.md
-source_hash: "14a5c245"
+source_hash: "39a7dd38"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ t = \frac{g^{\mathsf T} g}{g^{\mathsf T} A g} . $$ {#eq:gdes-exact-step}
 t := gg / convex.Dot(g, mulVec(q.A, g)) // the minimum of the parabola t ↦ f(x − t g)
 ```
 
-::: proposition prop:gdes-exact-line-search (Tốc độ của tìm kiếm theo đường chính xác)
+::: proposition prop:gdes-exact-line-search (Tốc độ của tìm kiếm theo đường chính xác) {lean="none: chứng minh cần bất đẳng thức Kantorovich, mà Mathlib không có"}
 Cho $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ với $A$ đối xứng xác định dương, $\mu$ và $L$ là trị riêng nhỏ nhất và lớn nhất của $A$, và $\kappa = L/\mu$. Phương pháp hạ gradient với các bước @eq:gdes-exact-step thỏa
 $$ f(x_{k+1}) - f^* \le \Big( \frac{\kappa - 1}{\kappa + 1} \Big)^2 \big( f(x_k) - f^* \big) . $$
 :::
@@ -45,7 +45,7 @@ Với hướng $d = -g$ trong đó $g = \nabla f(x)$, điều kiện là $f(x - 
 
 Một phép **tìm kiếm theo đường** là một quy tắc chọn bước $t_k$ từ các giá trị của $f$, và đôi khi của $\nabla f$, dọc theo tia. Quy tắc đơn giản nhất thử một bước rồi làm nó ngắn lại cho đến khi điều kiện Armijo đúng.
 
-::: algorithm alg:gdes-backtracking (Tìm kiếm quay lui)
+::: algorithm alg:gdes-backtracking (Tìm kiếm quay lui) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, một điểm $x$ với $g = \nabla f(x) \ne 0$, một bước thử $t_0 > 0$, một hệ số $\beta \in (0, 1)$ và một hằng số $c \in (0, 1)$.
 1. đặt $t = t_0$
 2. trong khi $f(x - t g) > f(x) - c \, t \lVert g \rVert^2$:
@@ -92,7 +92,7 @@ Với $c = \frac12$ cận này là $t \ge \min(t_0, \beta/L)$.
 
 Bước được chấp nhận có thể dài hơn $2/L$, vì độ cong dọc theo tia thực tế có thể nhỏ hơn $L$ nhiều. Trên thung lũng với $\kappa = 10$ từ $(10, 1)$, với $t_0 = 1$ và $\beta = c = \frac12$, các bước lặp lại mẫu $0.125, 0.5, 0.0625$, đều ít nhất là $\beta/L = 0.05$ (`TestBacktracking`). Giá trị xuống dưới $10^{-3}$ tại $k = 18$, so với $52$ bước cho bước cố định $1/L$.
 
-::: theorem thm:gdes-backtracking (Các tốc độ với tìm kiếm quay lui)
+::: theorem thm:gdes-backtracking (Các tốc độ với tìm kiếm quay lui) {lean="none: Mathlib không có tốc độ hội tụ cho các phương pháp gradient với tìm kiếm theo đường"}
 Cho $f$ là L-trơn, và chạy phương pháp hạ gradient với @alg:gdes-backtracking tại mỗi điểm lặp, với $c = \frac12$, một bước thử $t_0$ và một hệ số $\beta$. Đặt $t_{\min} = \min(t_0, \beta/L)$ và $g_k = \nabla f(x_k)$.
 
 1. Mọi bước thỏa $t_k \ge t_{\min}$ và $f(x_{k+1}) \le f(x_k) - \frac{t_{\min}}{2} \lVert g_k \rVert^2$.

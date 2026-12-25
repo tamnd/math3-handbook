@@ -8,6 +8,9 @@ If 13 objects go into 4 boxes, some box gets at least two, but we can say more. 
 The **ceiling** $\lceil x \rceil$ of a real number $x$ is the smallest integer $c$ with $c \ge x$.
 :::
 
+::: lean def:pig-ceiling
+:::
+
 So $\lceil 13/4 \rceil = 4$, $\lceil 3 \rceil = 3$ and $\lceil -1.5 \rceil = -1$. The ceiling is the partner of the floor $\lfloor x \rfloor$, the largest integer at most $x$, which F1 Chapter 5 used. Two facts follow at once from the definition: $\lceil x \rceil - 1 < x \le \lceil x \rceil$, and for an integer $c$ the inequality $c \ge x$ holds exactly when $c \ge \lceil x \rceil$.
 
 ::: theorem thm:pigeonhole-general (The general pigeonhole principle)
@@ -31,6 +34,9 @@ Let $x_1, \dots, x_n$ be real numbers with average $\mu = (x_1 + \dots + x_n)/n$
 
 ::: proof
 If $x_i < \mu$ for all $i$, then $x_1 + \dots + x_n < n\mu = x_1 + \dots + x_n$, which is false. The second claim follows in the same way.
+:::
+
+::: lean prop:pig-average
 :::
 
 The general principle is @prop:pig-average for integers: some fiber has at least $m/n$ elements, and since its size is an integer, at least $\lceil m/n \rceil$.

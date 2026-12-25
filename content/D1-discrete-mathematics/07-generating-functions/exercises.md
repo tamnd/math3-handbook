@@ -79,6 +79,9 @@ In Mathlib, `catalan : ℕ → ℕ` is defined by the rule @eq:gf-catalan-rule, 
 3. The division in `/` rounds down. Use `succ_mul_catalan_eq_centralBinom`, which says `(n + 1) * catalan n = n.centralBinom`, to explain why the rounding does not matter here.
 :::
 
+::: lean exr:gf-catalan-lean
+:::
+
 ::: exercise exr:gf-catalan-binomial {level=2}
 (Link to N1, optional.) Section 7 writes $C_n = -\frac12 \binom{1/2}{n+1} (-4)^{n+1}$ with the coefficient of the binomial series (@def:ps-binomial-series). Compute $\binom{1/2}{m}$ for $m \ge 1$ as a fraction of factorials, and show that the formula gives $\frac{1}{n+1}\binom{2n}{n}$.
 :::

@@ -10,11 +10,14 @@ An injective immersion puts a copy of $M$ into $N$ with no corners and no self-c
 A **smooth embedding** is a smooth map $F \colon M \to N$ that is an immersion and a [[top-embedding|topological embedding]], that is, a homeomorphism of $M$ onto the subspace $F(M)$ of $N$ (@def:tmap-embedding).
 :::
 
+::: lean def:sie-smooth-embedding
+:::
+
 The two conditions are independent. The cusp $t \mapsto (t^2, t^3)$ of @sec:sie-rank is a topological embedding of $\mathbb{R}$ into $\mathbb{R}^2$, with the continuous inverse $(x, y) \mapsto y^{1/3}$ on its image, but it is not an immersion at $0$. The two examples below are injective immersions that are not topological embeddings.
 
 The figure eight $\beta(t) = (\sin 2t, \sin t)$ of @ex:sie-figure-eight, on the interval $(-\pi, \pi)$, is an injective immersion. Its image $E$ is the full curve, with the origin $\beta(0) = (0, 0)$ as the crossing point. As $t \to \pm\pi$ the point $\beta(t)$ comes back to the origin, along the other branch.
 
-::: proposition prop:sie-figure-eight (The figure eight is not an embedding)
+::: proposition prop:sie-figure-eight (The figure eight is not an embedding) {lean="none: this library has not stated it yet"}
 The injective immersion $\beta \colon (-\pi, \pi) \to \mathbb{R}^2$, $\beta(t) = (\sin 2t, \sin t)$, is not a smooth embedding.
 :::
 
@@ -34,7 +37,7 @@ In the figure, each disc about the origin pulls back to three pieces of $(-\pi, 
 
 The torus $T^2 = S^1 \times S^1 \subseteq \mathbb{C}^2$ is a manifold of dimension $2$. A line of irrational slope winds around it and never closes, as @fig:sie-dense-line shows.
 
-::: proposition prop:sie-dense-line (The dense line)
+::: proposition prop:sie-dense-line (The dense line) {lean="none: this library has not stated it yet"}
 Let $\alpha$ be an irrational number and let $\gamma \colon \mathbb{R} \to T^2$, $\gamma(t) = \big( e^{2\pi i t}, e^{2\pi i \alpha t} \big)$. Then $\gamma$ is an injective immersion, its image is dense in $T^2$, and $\gamma$ is not a smooth embedding.
 :::
 
@@ -64,6 +67,9 @@ Let $F \colon M \to N$ be an injective immersion. If $F$ is proper, then $F$ is 
 
 ::: proof
 A manifold is Hausdorff and locally compact. A proper map into a locally compact Hausdorff space is closed, by @prop:tcpt-proper-closed. So $F$ maps closed sets to closed sets, and $F(M)$ is closed. The map $F \colon M \to F(M)$ is a continuous bijection, and it maps closed sets of $M$ to sets that are closed in $N$, so closed in $F(M)$. So its inverse is continuous, and $F$ is a homeomorphism onto $F(M)$. If $M$ is compact, the preimage of a compact set $K$ is a closed subset of $M$, because $K$ is closed in the Hausdorff space $N$, so it is compact and $F$ is proper.
+:::
+
+::: lean thm:sie-proper-embedding
 :::
 
 Injectivity is needed. The map $S^1 \to \mathbb{R}^2$, $e^{it} \mapsto (\sin 2t, \sin t)$, is an immersion of a compact manifold, but it is not injective, since $e^{i0}$ and $e^{i\pi}$ both go to the origin. The map $(e^{iu}, e^{iv}) \mapsto X(u, v)$ from $S^1 \times S^1$ to $\mathbb{R}^3$, with $X$ the torus of @eq:sie-upright-torus, is injective, and it is an immersion because $\partial X/\partial u$ and $\partial X/\partial v$ are independent. By @thm:sie-proper-embedding it is a smooth embedding.

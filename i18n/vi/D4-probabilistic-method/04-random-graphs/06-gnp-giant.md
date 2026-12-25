@@ -1,7 +1,7 @@
 ---
 title: Thành phần khổng lồ
 source: content/D4-probabilistic-method/04-random-graphs/06-gnp-giant.md
-source_hash: "262f96c7"
+source_hash: "59165e8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Tại $p = c/n$ với $c > 1$, một thành phần chứa một tỉ lệ cố �
 
 ## Tỉ lệ beta(c)
 
-::: lemma lem:gnp-beta (Phương trình của thành phần khổng lồ)
+::: lemma lem:gnp-beta (Phương trình của thành phần khổng lồ) {lean="none: branching processes are not in Mathlib"}
 Cho $c > 1$. Phương trình $1 - \beta = e^{-c\beta}$ có đúng một nghiệm $\beta = \beta(c)$ trong $(0, 1)$. Số $q = 1 - \beta$ là xác suất tuyệt chủng của quá trình phân nhánh có số con cháu phân phối Poisson với trung bình $c$, và $c q < 1$.
 :::
 
@@ -60,7 +60,7 @@ Vậy $A_t$ là một bước ngẫu nhiên với các bước nhảy $\xi_t - 1
 
 Ta cần cả hai đuôi của một số đếm nhị thức. Cả hai đều suy ra từ cận Chernoff.
 
-::: lemma lem:gnp-lower-tail (Các đuôi của phân phối nhị thức)
+::: lemma lem:gnp-lower-tail (Các đuôi của phân phối nhị thức) {lean="none: Chernoff bounds for the binomial law are not in Mathlib in this form"}
 Cho $X$ có phân phối nhị thức với $N$ lần thử và xác suất $r$, đặt $\mu = N r$ và $0 < \delta < 1$. Khi đó
 $$ \mathbb{P}\big( X \le (1 - \delta) \mu \big) \le e^{-\delta^2 \mu / 2} , \qquad \mathbb{P}(X \ge 2\mu) \le (e/4)^{\mu} . $$
 :::
@@ -71,7 +71,7 @@ $$ \mathbb{P}\big( X \le (1 - \delta)\mu \big) \le e^{s(1 - \delta)\mu} \, \math
 theo $1 + x \le e^x$. Chọn $e^{-s} = 1 - \delta$. Số mũ trở thành $-\mu \big( \delta + (1 - \delta) \ln(1 - \delta) \big)$. Hàm $g(\delta) = \delta + (1 - \delta)\ln(1 - \delta)$ có $g(0) = 0$ và $g'(\delta) = -\ln(1 - \delta) \ge \delta$, nên $g(\delta) \ge \delta^2 / 2$. Với đuôi trên, @thm:chernoff-bound với $s = \ln 2$ và cùng cận đó cho $\mathbb{E}[e^{sX}]$ cho $\mathbb{P}(X \ge 2\mu) \le e^{-2\mu \ln 2} e^{\mu(2 - 1)} = (e/4)^\mu$.
 :::
 
-::: theorem thm:gnp-giant (Thành phần khổng lồ)
+::: theorem thm:gnp-giant (Thành phần khổng lồ) {lean="none: the giant component theorem is a long proof"}
 Cho $c > 1$, $p = c/n$, và gọi $\beta = \beta(c)$ là nghiệm của $1 - \beta = e^{-c\beta}$ trong $(0, 1)$. Tồn tại một hằng số $K = K(c)$ sao cho với mọi $\varepsilon > 0$, whp $G(n, p)$ có một thành phần với số đỉnh nằm giữa $(\beta - \varepsilon) n$ và $(\beta + \varepsilon) n$, và mọi thành phần khác có nhiều nhất $K \ln n$ đỉnh.
 :::
 
@@ -79,7 +79,7 @@ Thành phần đó là **thành phần khổng lồ**. Chứng minh có ba bư�
 
 Bước 1 nói rằng một lần khám phá sống sót qua $k_-$ bước thì tiếp tục lớn lên đến $k_+$. Ta phát biểu nó cho một lần khám phá còn phải tránh một tập $D$ gồm nhiều nhất $3c k_+$ đỉnh. Một lần chạy như vậy coi các đỉnh của $D$ không phải trung tính cũng không phải hoạt động, và nó dừng khi xuất hiện một cạnh tới $D$.
 
-::: lemma lem:gnp-exploration (Các lần khám phá sống sót thì tiếp tục lớn lên)
+::: lemma lem:gnp-exploration (Các lần khám phá sống sót thì tiếp tục lớn lên) {lean="none: the exploration process is not modeled"}
 Cho $D$ là một tập ngẫu nhiên gồm nhiều nhất $3c k_+$ đỉnh sao cho, với điều kiện $D$, các cặp không có đầu mút nào trong $D$ vẫn là các cạnh độc lập với xác suất $p$, và cho $v \notin D$. Chạy quá trình khám phá từ $v$ trong $G(n, p)$, tránh $D$. Với $n$ đủ lớn và mỗi $t$ với $k_- \le t \le k_+$, xác suất để lần chạy kéo dài $t$ bước và sau các bước đó có ít hơn $(c - 1)t/2$ đỉnh hoạt động là nhiều nhất $n^{-4}$.
 :::
 

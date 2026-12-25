@@ -46,7 +46,7 @@ The topics below appear in more than one volume. Their homes are fixed now so th
 | Lie group | G4 | G12 recalls it |
 | Simplicial set | G10 | X1 recalls it |
 | Dedekind domain | A7 | T2 recalls it |
-| p-adic numbers | T2 | T5 recalls them and builds local fields |
+| p-adic numbers | N3 | T2 recalls them and adds the p-adic integers, expansions and Hensel's lemma; T5 builds local fields |
 | Group cohomology and Galois cohomology of a profinite group | A10 (chapter 6) | T6 adds the cohomology of local and global fields and Tate duality; A11 and G19 recall A10 |
 | Hodge decomposition | G6 (surfaces) | G15 (compact Kähler manifolds) with `generalizes` |
 | Brownian motion | P3 | P4 constructs it in general and proves the strong Markov property; P6 recalls it |
@@ -58,22 +58,22 @@ The topics below appear in more than one volume. Their homes are fixed now so th
 
 ## 4. Edges between shelves (generated)
 
-The graph has 588 direct edges: 359 inside a shelf and 229 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
+The graph has 597 direct edges: 362 inside a shelf and 235 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
 
 | From \ to | S | F | A | N | G | T | D | P | C | X |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | S | 28 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | F | 0 | 30 | 3 | 1 | 3 | 1 | 2 | 0 | 0 | 2 |
 | A | 0 | 7 | 37 | 3 | 13 | 4 | 5 | 1 | 3 | 6 |
-| N | 0 | 3 | 3 | 73 | 12 | 5 | 2 | 9 | 20 | 3 |
-| G | 0 | 7 | 11 | 13 | 58 | 6 | 2 | 0 | 8 | 12 |
+| N | 0 | 3 | 3 | 73 | 14 | 6 | 2 | 9 | 20 | 3 |
+| G | 0 | 7 | 11 | 13 | 60 | 6 | 2 | 0 | 8 | 12 |
 | T | 0 | 1 | 2 | 0 | 0 | 28 | 0 | 0 | 1 | 5 |
 | D | 0 | 2 | 3 | 0 | 0 | 0 | 33 | 3 | 5 | 2 |
-| P | 0 | 1 | 0 | 5 | 1 | 2 | 5 | 23 | 13 | 0 |
-| C | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 42 | 3 |
+| P | 0 | 1 | 0 | 5 | 1 | 2 | 5 | 23 | 14 | 0 |
+| C | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 43 | 3 |
 | X | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 7 |
 
-Three facts stand out. Shelf C takes from shelves A, N, G, T, D and P and gives only to X, so the applied volumes can be written late without blocking anything. Shelves N, G and A carry most cross edges: they are the core that the other shelves stand on. Shelf S enters the university shelves only through S24 (to F1, A1 and G24 Olympiad Geometry), so the school track and the university track can be written in parallel.
+Three facts stand out. Shelf C takes from shelves A, N, G, T, D and P and gives almost only to X, so the applied volumes can be written late and block little. The two exceptions are the edges from C8 Classical Mechanics to N17 and G16. Shelves N, G and A carry most cross edges: they are the core that the other shelves stand on. Shelf S enters the university shelves only through S24 (to F1, A1 and G24 Olympiad Geometry), so the school track and the university track can be written in parallel.
 
 ## 5. Numbers that order the writing (generated)
 
@@ -86,8 +86,8 @@ The volumes with the most dependents (volumes that have them in their prerequisi
 | elementary | S1 (301), S2 (300), S3 (299), S4 (298), S5 (297), S6 (296), S7 (295), S8 (294) |
 | middle | S9 (292), S10 (291), S11 (290), S12 (289), S13 (289), S14 (288) |
 | high | S15 (287), S17 (285), S18 (283), S20 (282), S16 (281), S19 (280), S21 (280), S23 (279) |
-| undergraduate | F1 (275), A1 (261), N1 (261), N3 (238), A2 (231), F3 (224), G1 (221), N2 (200) |
-| graduate | A10 (55), N11 (42), G8 (31), G13 (28), G14 (26), N13 (22), G11 (20), N12 (20) |
+| undergraduate | F1 (275), A1 (261), N1 (261), N3 (238), A2 (231), F3 (225), G1 (222), N2 (202) |
+| graduate | A10 (55), N11 (46), G8 (31), G13 (28), G14 (26), N13 (22), G11 (20), N12 (20) |
 | research | T12 (6), X1 (6), G23 (4), A12 (3), C16 (3), N21 (3), F25 (2), G21 (2) |
 
 The largest prerequisite closures, in pages (the honest size of the road to a volume):

@@ -4,7 +4,7 @@ title: The integrality condition
 
 The multiplicities $f$ and $g$ count eigenvectors, so they are whole numbers. @eq:srg-multiplicities has a square root in it, and this gives a strong test for a parameter set.
 
-::: theorem thm:srg-integrality (The integrality condition)
+::: theorem thm:srg-integrality (The integrality condition) {lean="none: rests on the multiplicities of the eigenvalues"}
 Let $G$ be a connected strongly regular graph with the parameters $(n, k, a, c)$ and $k < n - 1$. Then one of these holds:
 
 1. $f = g$, and the parameters are $(4c + 1, 2c, c - 1, c)$;
@@ -32,7 +32,7 @@ The condition rules out many parameter sets that pass @eq:srg-relation. Take $(1
 
 Some parameter sets pass both tests and still have no graph. Two more conditions are in the books on the subject [@brouwer2012, Chapter 9]. We state them without proof.
 
-::: theorem thm:srg-krein (The Krein conditions and the absolute bound)
+::: theorem thm:srg-krein (The Krein conditions and the absolute bound) {lean="none: needs the Bose-Mesner algebra and its idempotents; the proof is long"}
 Let $G$ be a strongly regular graph with the parameters $(n, k, a, c)$, with $0 < c < k < n - 1$, and with the eigenvalues $r^f$ and $s^g$. Then
 $$ (r + 1)(k + r + 2rs) \le (k + r)(s + 1)^2 , \qquad (s + 1)(k + s + 2rs) \le (k + s)(r + 1)^2 , $$ {#eq:srg-krein}
 and $n \le \frac12 f(f + 3)$ and $n \le \frac12 g(g + 3)$.

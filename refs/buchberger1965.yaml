@@ -1,0 +1,8 @@
+key: buchberger1965
+type: thesis
+authors: [Bruno Buchberger]
+title: Ein Algorithmus zum Auffinden der Basiselemente des Restklassenringes nach einem nulldimensionalen Polynomideal
+school: Universität Innsbruck
+year: 1965
+open: false
+note: "The dissertation with the algorithm and the criterion. It asks for a basis of the residue class ring and its multiplication table when the ideal has finitely many zeros. English translation: Journal of Symbolic Computation 41 (2006), no. 3-4, 475-511, doi:10.1016/j.jsc.2005.09.007."

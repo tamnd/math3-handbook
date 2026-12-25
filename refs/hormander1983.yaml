@@ -1,0 +1,11 @@
+key: hormander1983
+type: book
+authors: [Lars Hörmander]
+title: "The Analysis of Linear Partial Differential Operators I: Distribution Theory and Fourier Analysis"
+publisher: Springer
+address: Berlin
+series: Grundlehren der mathematischen Wissenschaften 256
+year: 1983
+isbn: 978-3-540-12104-6
+open: false
+note: A graduate text on distributions. Chapter VII treats the Fourier transform, with the tempered distributions in Section 7.1 and the Poisson summation formula and periodic distributions in Section 7.2.

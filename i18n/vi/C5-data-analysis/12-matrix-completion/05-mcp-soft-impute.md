@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán soft-impute"
 source: content/C5-data-analysis/12-matrix-completion/05-mcp-soft-impute.md
-source_hash: "0466b1db"
+source_hash: "1904acfd"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Hàm này lồi, và nó có một điểm cực tiểu vì $f(Z) \ge \lambda \l
 ::: definition def:mcp-soft-impute (Thuật toán soft-impute)
 Cho $Y \in \mathbb{R}^{m \times n}$, $\Omega$ là một tập các vị trí và $\lambda > 0$. **Thuật toán soft-impute** bắt đầu từ một ma trận $Z_0$ và lặp lại
 $$ Z_{k+1} = \mathcal{D}_\lambda \big( P_\Omega(Y) + P_{\Omega^\perp}(Z_k) \big) . $$
+:::
+
+::: lean def:mcp-soft-impute
 :::
 
 Mỗi bước điền vào các phần tử bị ẩn bằng dự đoán hiện tại và ngưỡng hóa các giá trị kỳ dị của ma trận đầy đủ. Tại $Z = 0$ bước đầu tiên là $\mathcal{D}_\lambda(P_\Omega(Y))$, bằng $0$ khi $\lambda \ge \lambda_{\max} = \lVert P_\Omega(Y) \rVert_2$. Vậy $0$ là một điểm bất động, và là điểm cực tiểu, với mọi tham số phạt lớn hơn.
@@ -38,6 +41,9 @@ $$ f(Z_k) = Q_k(Z_k) \ge Q_k(Z_{k+1}) + \tfrac12 \lVert Z_k - Z_{k+1} \rVert_F^2
 *Phần 2.* Cộng phần 1 theo $k = 0, \dots, K - 1$ và dùng $f(Z_K) \ge f^*$.
 
 *Phần 3.* $Z$ là một điểm bất động khi $Z = \mathcal{D}_\lambda(P_\Omega(Y) + P_{\Omega^\perp}(Z))$. Theo @thm:mcp-svt và @prop:prox-characterization, điều này đúng khi và chỉ khi $P_\Omega(Y - Z) \in \lambda \partial \lVert Z \rVert_*$. Gradient của số hạng thứ nhất của $f$ là $-P_\Omega(Y - Z)$, nên điều này nói rằng $0 \in \partial f(Z)$ theo @prop:cvxf-subdifferential-rules, và $Z$ cực tiểu hóa $f$ theo @prop:cvxf-optimality-subgradient. Theo phần 1, $\lambda \lVert Z_k \rVert_* \le f(Z_0)$, nên các điểm lặp bị chặn và có điểm giới hạn. Cho $Z_{k_j} \to \bar Z$. Bước lặp $T$ liên tục, vì $\mathcal{D}_\lambda$ không giãn chặt theo @thm:prox-firmly-nonexpansive. Theo phần 2, $Z_{k_j + 1} - Z_{k_j} \to 0$, nên $T(\bar Z) = \lim T(Z_{k_j}) = \lim Z_{k_j + 1} = \bar Z$, một điểm bất động.
+:::
+
+::: lean thm:mcp-soft-impute
 :::
 
 ## Đường đi theo tham số phạt
@@ -77,13 +83,13 @@ if d <= tol*z {
 Ta quy tâm các chữ số của @sec:mcp-opening tại $f = \frac12$ bằng trung bình của các phần tử quan sát được trong mỗi cột và hoàn thiện $Y$, ma trận đã quy tâm. Khi đó $\lambda_{\max} = 308.75$. @fig:mcp-soft-impute chạy soft-impute từ $Z_0 = 0$ tại $\lambda_7 = 25.43$. Giá trị đầu tiên là $f(Z_1) = 152889.3$, giá trị nhỏ nhất là $f^* = 142162.45$, và nghiệm có hạng 48. Hàm mục tiêu giảm ở mỗi bước, như phần 1 khẳng định, và khoảng cách tới giá trị tối ưu xuống dưới $10^{-2}$ sau 100 bước.
 
 ::: figure fig:mcp-soft-impute {fig=c5-mcp-soft-impute width=0.85}
-Khoảng cách $f(Z_k) - f^*$ của soft-impute từ $Z_0 = 0$ trên các chữ số đã quy tâm tại $f = \frac12$ và $\lambda_7 = 25.43$, theo thang logarit.
+Khoảng cách $f(Z_k) - f^*$ của soft-impute từ $Z_0 = 0$ trên các chữ số đã quy tâm tại $f = \frac12$ và $\lambda_7 = 25.43$, theo thang lôgarit.
 :::
 
 Dọc theo đường đi, cả 14 lần chạy tổng cộng mất 257 bước, và các khởi động ấm làm cho phần lớn các lần chạy ngắn. @fig:mcp-path cho thấy căn bậc hai của sai số bình phương trung bình, tính theo mức xám. Tại $\lambda_1 = 216.13$ nghiệm có hạng 4 và sai số 4.014 trên các phần tử bị ẩn, so với 4.332 của trung bình cột. Tại $\lambda_3 = 105.90$ nghiệm có hạng 16 và sai số 3.412. Tại $\lambda_{14} = 2.09$ nghiệm có hạng 57, sai số 3.171 trên các phần tử bị ẩn và 0.066 trên các phần tử quan sát được. Các tham số phạt nhỏ khớp các mẫu gần như chính xác nhưng cải thiện được ít trên các phần tử bị ẩn, vì các chữ số không có hạng thấp.
 
 ::: figure fig:mcp-path {fig=c5-mcp-path width=0.85}
-Căn bậc hai của sai số bình phương trung bình của soft-impute trên các phần tử bị ẩn và trên các phần tử quan sát được của các chữ số tại $f = \frac12$ dọc theo đường đi, theo $\lambda$ trên thang logarit. Đường nét đứt là trung bình cột.
+Căn bậc hai của sai số bình phương trung bình của soft-impute trên các phần tử bị ẩn và trên các phần tử quan sát được của các chữ số tại $f = \frac12$ dọc theo đường đi, theo $\lambda$ trên thang lôgarit. Đường nét đứt là trung bình cột.
 :::
 
 Một ma trận mô phỏng có hành vi khác. Cho $M = A B^{\mathsf T}$ cỡ $200 \times 200$ và hạng 5, với $A$ và $B$ có các phần tử phân phối chuẩn tắc được rút với hạt giống 5, và quan sát nó với mặt nạ có hạt giống 6 tại $q = 0.4$. Mặt nạ này giữ 16015 phần tử, gấp tám lần $5 \cdot 395 = 1975$ bậc tự do. Dọc theo đường đi $\lambda_{\max} 0.7^j$, với $\varepsilon = 10^{-12}$, sai số tương đối của toàn bộ ma trận là $1.0 \times 10^{-2}$ tại $j = 14$ và $3.7 \times 10^{-5}$ tại $j = 30$. Khi $\lambda \to 0$ các nghiệm tiến tới một nghiệm của @eq:mcp-nuclear-min, và sai số nhỏ cho thấy ở đây nghiệm đó là $M$.

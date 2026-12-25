@@ -12,6 +12,9 @@ Let $V$ be a vector space of dimension $n$ over $k$.
 3. Let $\beta$ be a nondegenerate bilinear form on $V$. If $\beta$ is symmetric, the **orthogonal Lie algebra** $\mathfrak{so}(V, \beta)$ is the space of $x \in \mathfrak{gl}(V)$ with $\beta(xv, w) + \beta(v, xw) = 0$ for all $v, w \in V$. If $\beta$ is alternating, the same condition defines the **symplectic Lie algebra** $\mathfrak{sp}(V, \beta)$.
 :::
 
+::: lean def:lalg-classical
+:::
+
 By @prop:lalg-associative, $\mathfrak{gl}(V)$ and $\mathfrak{gl}_n$ are Lie algebras. For $\mathfrak{sl}_n$, the trace of @def:trace has $\operatorname{tr}(xy) = \operatorname{tr}(yx)$, so $\operatorname{tr}[x, y] = 0$. For the forms, if $x$ and $y$ satisfy the condition, then $\beta(xyv, w) = -\beta(yv, xw) = \beta(v, yxw)$, and in the same way $\beta(yxv, w) = \beta(v, xyw)$. Subtract: $\beta([x, y]v, w) = -\beta(v, [x, y]w)$, which is the condition for $[x, y]$.
 
 The matrix units $E_{ij}$ form a basis of $\mathfrak{gl}_n$, with $E_{ij} E_{kl} = \delta_{jk} E_{il}$ and
@@ -40,6 +43,9 @@ The matrix units give $\dim \mathfrak{gl}_n = n^2$. The trace maps $\mathfrak{gl
 By the remark before the statement, $\mathfrak{sp}(V, \beta)$ has the dimension $2m(2m + 1)/2 = m(2m + 1)$ of the symmetric $2m \times 2m$ matrices. Outside characteristic $2$, a skew-symmetric matrix has zero diagonal, so $\mathfrak{so}(V, \beta)$ has dimension $n(n - 1)/2$.
 :::
 
+::: lean prop:lalg-classical-dimensions
+:::
+
 For $x$ with rows $(a, b)$ and $(c, d)$, $J_1 x$ has rows $(c, d)$ and $(-a, -b)$, and it is symmetric exactly when $d = -a$. So $\mathfrak{sp}_2 = \mathfrak{sl}_2$.
 
 ::: example ex:lalg-block-shapes (Block shapes)
@@ -58,7 +64,7 @@ If $S' = P^{\mathsf T} S P$, then $x \mapsto P^{-1} x P$ takes the algebra of $S
 
 The upper triangular $n \times n$ matrices form a Lie algebra $\mathfrak{b}_n$, and the strictly upper triangular ones form $\mathfrak{n}_n$. Every bracket in $\mathfrak{b}_n$ lies in $\mathfrak{n}_n$.
 
-::: definition def:lalg-heisenberg (Heisenberg Lie algebra)
+::: definition def:lalg-heisenberg (Heisenberg Lie algebra) {lean="none: Mathlib has no Heisenberg Lie algebra in v4.36.0"}
 The **Heisenberg Lie algebra** over $k$ is the Lie algebra with basis $x, y, z$ and the brackets $[x, y] = z, [x, z] = 0, [y, z] = 0$.
 :::
 
@@ -83,6 +89,9 @@ So $\mathbb{R}^3$ with the cross product is isomorphic to the real Lie algebra $
 The map is linear, and it is a bijection since $L_1$, $L_2$, $L_3$ form a basis. The entries of $\hat{\mathbf{v}} \mathbf{w}$ are $v_2 w_3 - v_3 w_2$, $v_3 w_1 - v_1 w_3$ and $v_1 w_2 - v_2 w_1$, the entries of $\mathbf{v} \times \mathbf{w}$ in @def:cross-product.
 
 Both sides of the last rule are bilinear and alternating, so it is enough to check it on the pairs $(\mathbf{e}_1, \mathbf{e}_2)$, $(\mathbf{e}_2, \mathbf{e}_3)$, $(\mathbf{e}_3, \mathbf{e}_1)$. Since $\hat{\mathbf{e}}_i = L_i$, Section 1.1 and @eq:lalg-cross-basis give $\widehat{\mathbf{e}_1 \times \mathbf{e}_2} = L_3 = [L_1, L_2]$, and the other two in the same way.
+:::
+
+::: lean prop:lalg-so3-cross
 :::
 
 @exr:lalg-so3-cross gives a second proof. This explains the opening figure: the bracket of two small rotations is the small rotation about the cross product of their axes.

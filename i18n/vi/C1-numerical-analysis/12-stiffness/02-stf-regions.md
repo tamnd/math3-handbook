@@ -1,7 +1,7 @@
 ---
 title: "Phương trình thử và miền ổn định"
 source: content/C1-numerical-analysis/12-stiffness/02-stf-regions.md
-source_hash: "1e5194eb"
+source_hash: "4bc58474"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phép tuyến tính hóa @eq:stf-linearized đưa câu hỏi về tính ổn đ�
 **Phương trình thử** của Dahlquist là
 $$ y' = \lambda y , \qquad y(0) = 1 , \qquad \lambda \in \mathbb{C} , $$ {#eq:stf-test}
 với nghiệm $y(t) = e^{\lambda t}$. Nghiệm suy giảm khi $\operatorname{Re} \lambda < 0$.
+:::
+
+::: lean def:stf-test-equation
 :::
 
 Số $\lambda$ là số phức, vì các ma trận thực có thể có trị riêng phức, chẳng hạn $\pm i \omega$ cho một bộ dao động. Một phương pháp áp dụng cho @eq:stf-test với bước $h$ chỉ phụ thuộc vào $h$ và $\lambda$ qua tích $z = h \lambda$. Ta muốn các giá trị tính được suy giảm, hoặc ít nhất vẫn bị chặn, khi nghiệm chính xác suy giảm.
@@ -28,8 +31,14 @@ Vậy $R$ là một hàm hữu tỉ có tử và mẫu bậc không quá $s$. V�
 Viết $K_i = h k_i$ cho các nấc của @eq:osm-runge-kutta. Trên $f(t, y) = \lambda y$, chúng thỏa $K_i = z (y_0 + \sum_j a_{ij} K_j)$, tức là $(I - z A) K = z y_0 \mathbb{1}$. Khi đó $y_1 = y_0 + b^{T} K = (1 + z b^{T} (I - z A)^{-1} \mathbb{1}) \, y_0$. Với dạng thứ hai, bổ đề định thức ma trận $\det (M + u v^{T}) = \det M \, (1 + v^{T} M^{-1} u)$ với $M = I - z A$, $u = z \mathbb{1}$ và $v = b$ cho thương. Mỗi định thức là một đa thức bậc không quá $s$ theo $z$, vì mỗi phần tử có bậc không quá 1. Với một phương pháp hiện, $A$ là tam giác dưới ngặt, nên $\det (I - z A) = 1$. Một phương pháp bậc $p$ có sai số địa phương $O(h^{p + 1})$ trên bài toán trơn @eq:stf-test với $\lambda$ cố định. Vì $y(h) = e^{z}$, điều này cho $R(z) - e^{z} = O(z^{p + 1})$.
 :::
 
+::: lean thm:stf-stability-function
+:::
+
 ::: definition def:stf-stability-function (Hàm ổn định)
 Hàm hữu tỉ $R$ của @eq:stf-stability-function là **hàm ổn định** của phương pháp Runge-Kutta.
+:::
+
+::: lean def:stf-stability-function
 :::
 
 Với phương pháp Euler hiện, $R(z) = 1 + z$, chính là @eq:stf-euler-factor với $z = -50 h$. Với phương pháp Euler ẩn, $R(z) = 1/(1 - z)$, và với phương pháp hình thang, $R(z) = (1 + z/2)/(1 - z/2)$. Với một phương pháp hiện có $s$ nấc và bậc $p = s \le 4$, đa thức $R$ trùng với $e^{z}$ đến $z^{s}$, nên nó là đa thức Taylor $1 + z + \dots + z^{s}/s!$. Với RK4, đó là
@@ -64,6 +73,9 @@ $$ \mathcal{S} = \{ z \in \mathbb{C} : \lvert R(z) \rvert \le 1 \} . $$ {#eq:stf
 Với một phương pháp đa bước tuyến tính @eq:lmm-method, $\mathcal{S}$ là tập các $z$ với $\alpha_k - z \beta_k \ne 0$ sao cho đa thức $\rho(\zeta) - z \sigma(\zeta)$ thỏa điều kiện nghiệm của @def:lmm-root-condition.
 :::
 
+::: lean def:stf-region
+:::
+
 Với $z \in \mathcal{S}$, các giá trị $y_n = R(z)^{n}$ vẫn bị chặn. Khi $\lvert R(z) \rvert > 1$, chúng tăng như $\lvert R(z) \rvert^{n}$, trong khi nghiệm chính xác có thể suy giảm. @sec:stf-multistep-regions giải thích trường hợp đa bước. Các hình của chương này tính $\mathcal{S}$ trên một lưới: chương trình kiểm tra một điều kiện tại mỗi điểm lưới, và biên của miền được vẽ như một đường mức của $\lvert R \rvert = 1$.
 
 ```go file=examples/C1/stiff/stiff.go region=region-grid
@@ -89,7 +101,7 @@ Các miền ổn định tuyệt đối của phương pháp Euler hiện, phư�
 
 Các miền vô hướng quyết định tính ổn định của các hệ tuyến tính với một ma trận chéo hóa được. Ở đây $\kappa(V) = \lVert V \rVert_2 \lVert V^{-1} \rVert_2$ là [[condition-number|số điều kiện]] của $V$.
 
-::: proposition prop:stf-linear-system (Tính ổn định cho một hệ tuyến tính)
+::: proposition prop:stf-linear-system (Tính ổn định cho một hệ tuyến tính) {lean="none: chứng minh cần chuẩn phổ của ma trận V và số điều kiện của nó, và nó dài"}
 Cho $J = V \Lambda V^{-1}$ với $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_m)$, và áp dụng một phương pháp Runge-Kutta với bước $h$ cho $y' = J y$. Khi đó
 $$ \lVert y_n \rVert_2 \le \kappa(V) \, \max_i \lvert R(h \lambda_i) \rvert^{n} \, \lVert y_0 \rVert_2 . $$ {#eq:stf-system-bound}
 Đặc biệt, nếu $h \lambda_i \in \mathcal{S}$ với mọi $i$ thì $\lVert y_n \rVert_2 \le \kappa(V) \lVert y_0 \rVert_2$ với mọi $n$.

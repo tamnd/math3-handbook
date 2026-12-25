@@ -2,12 +2,15 @@
 title: "Unbounded search"
 ---
 
-Bounded minimization of Chapter 3 searches for the least $y \le z$ with a property, and reports $z + 1$ when there is none. It always stops. Many searches in mathematics come with no bound known in advance: the least $y$ with $y^2 > x$ has the bound $x$, but the least counterexample to a conjecture has none. Drop the bound, and the search may run for ever.
+Bounded minimization of Chapter 3 searches for the least $y \le z$ with a property, and reports $z + 1$ when there is none. It always stops. Many searches in mathematics come with no bound known in advance: the least $y$ with $y^2 > x$ has the bound $x + 1$, but the least counterexample to a conjecture has none. Drop the bound, and the search may run for ever.
 
 ::: definition def:murec-minimization (Minimization)
 Let $f \colon \mathbb{N}^{k + 1} \rightharpoonup \mathbb{N}$ be a partial function. The **minimization** of $f$ is the partial function $\mathbb{N}^k \rightharpoonup \mathbb{N}$
 $$ x \mapsto \mu y \, [\, f(x, y) = 0 \,], $$ {#eq:murec-mu}
 whose value at $x = (x_1, \dots, x_k)$ is the number $y$ such that $f(x, y) = 0$ and $f(x, z)$ is defined and nonzero for every $z < y$. If there is no such $y$, the value is undefined. For a relation $P \subseteq \mathbb{N}^{k + 1}$ we write $\mu y \, [\, P(x, y) \,]$ for $\mu y \, [\, \overline{\operatorname{sg}}(\chi_P(x, y)) = 0 \,]$, the least $y$ with $P(x, y)$.
+:::
+
+::: lean def:murec-minimization
 :::
 
 The operator $\mu$ is also called the μ operator, or unbounded search. The value is found by the obvious algorithm: compute $f(x, 0)$, $f(x, 1)$, $f(x, 2)$, and so on in turn, and stop at the first value $0$. The definition says exactly what this algorithm returns. Its value is undefined in two cases, drawn in @fig:murec-search:

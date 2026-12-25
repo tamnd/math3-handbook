@@ -1,7 +1,7 @@
 ---
 title: Tập trù mật và không gian khả li
 source: content/N3-real-analysis/02-open-closed/05-mtop-dense.md
-source_hash: "fd5f3157"
+source_hash: "90a856a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Một không gian mêtric là **khả li** khi nó có một tập con trù mậ
 :::
 
 ::: figure fig:mtop-dense-rationals {fig=n3-mtop-dense-rationals width=0.75}
-Trái: các số hữu tỉ có mẫu số không quá 8 trên khoảng $[0, 1]$, vẽ bằng các vạch. Mỗi khoảng, dù ngắn đến đâu, đều chứa một vài số như vậy. Phải: các điểm có tọa độ hữu tỉ với mẫu số không quá 6 trong hình vuông đơn vị, và một hình tròn nhỏ chứa một vài điểm trong số đó.
+Trái: các số hữu tỉ có mẫu số không quá 8 trên khoảng $[0, 1]$, vẽ bằng các vạch. Mỗi khoảng, dù ngắn đến đâu, đều chứa số hữu tỉ. Phải: các điểm có tọa độ hữu tỉ với mẫu số không quá 6 trong hình vuông đơn vị, và một hình tròn nhỏ chứa một vài điểm trong số đó.
 :::
 
 Không phải mọi không gian mêtric đều khả li, và không gian $\ell^\infty$ các dãy bị chặn là ví dụ đầu tiên thuộc loại này.

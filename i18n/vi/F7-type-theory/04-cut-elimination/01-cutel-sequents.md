@@ -1,7 +1,7 @@
 ---
 title: Dãy suy diễn
 source: content/F7-type-theory/04-cut-elimination/01-cutel-sequents.md
-source_hash: "82d0d3cc"
+source_hash: "8906e8e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Các công thức là các công thức của Chương 3: các nguyên tử $p$,
 Một **dãy suy diễn** là một cặp $\Gamma \Rightarrow C$ gồm một đa tập hữu hạn $\Gamma$ các công thức, gọi là *vế trái* của nó, và một công thức $C$, gọi là *vế phải* của nó. Ta đọc nó là “các công thức của $\Gamma$ cho ta $C$”. Ta viết $\Gamma, A$ cho $\Gamma$ với thêm một bản sao của $A$, viết $\Gamma, \Delta$ cho hợp của hai đa tập với các bản sao được cộng lại, và viết $\Rightarrow C$ cho một dãy suy diễn có vế trái rỗng.
 :::
 
+::: lean def:cutel-sequent
+:::
+
 Một đa tập là một tập trong đó một phần tử có thể xuất hiện nhiều hơn một lần: thứ tự của $p, q, p$ không quan trọng, nhưng hai bản sao của $p$ thì có. Vậy $p, q, p \Rightarrow r$ và $q, p, p \Rightarrow r$ là cùng một dãy suy diễn, còn $p, q \Rightarrow r$ là một dãy suy diễn khác.
 
 ::: definition def:cutel-lj (Phép tính LJ)
@@ -25,6 +28,9 @@ $$ \dfrac{\Gamma \Rightarrow A \quad \Gamma \Rightarrow B}{\Gamma \Rightarrow A 
 $$ \dfrac{\Gamma \Rightarrow A}{\Gamma \Rightarrow A \vee B}\ \mathrm{R}{\vee}_1 \qquad \dfrac{\Gamma \Rightarrow B}{\Gamma \Rightarrow A \vee B}\ \mathrm{R}{\vee}_2 \qquad \dfrac{\Gamma, A \Rightarrow C \quad \Gamma, B \Rightarrow C}{\Gamma, A \vee B \Rightarrow C}\ \mathrm{L}{\vee} $$
 $$ \dfrac{\Gamma, A \Rightarrow B}{\Gamma \Rightarrow A \to B}\ \mathrm{R}{\to} \qquad \dfrac{\Gamma, A \to B \Rightarrow A \quad \Gamma, B \Rightarrow C}{\Gamma, A \to B \Rightarrow C}\ \mathrm{L}{\to} $$
 Các dãy suy diễn phía trên vạch là các *tiền đề* và dãy suy diễn phía dưới là *kết luận*. Trong một quy tắc trái, công thức $A \wedge B$, $A \vee B$ hoặc $A \to B$ của kết luận là *công thức chính*, và quy tắc *tác động lên* nó; trong một quy tắc phải, vế phải của kết luận là công thức chính. Đa tập $\Gamma$ là *ngữ cảnh*. Một *phép suy dẫn* là một cây hữu hạn các dãy suy diễn, trong đó mỗi dãy suy diễn cùng với các dãy suy diễn ngay phía trên nó là một trường hợp của một quy tắc. Nó là một phép suy dẫn của dãy suy diễn ở gốc, gọi là *dãy suy diễn cuối*. Một dãy suy diễn là *suy dẫn được trong LJ* nếu nó có một phép suy dẫn.
+:::
+
+::: lean def:cutel-lj
 :::
 
 Các quy tắc phải là các quy tắc đưa vào của suy diễn tự nhiên, với các giả thiết được viết ở bên trái. Các quy tắc trái làm công việc của các quy tắc loại bỏ. Quy tắc $\mathrm{L}{\wedge}$ nói rằng điều gì suy ra từ $A$ và $B$ thì suy ra từ $A \wedge B$, và $\mathrm{L}{\to}$ nói rằng nếu $\Gamma$ cho ta $A$ thì có thể thay $A \to B$ bằng $B$. Tiền đề trái của $\mathrm{L}{\to}$ giữ lại $A \to B$, và không tiền đề nào khác giữ lại công thức chính của nó; @sec:cutel-g4ip cho thấy vì sao điều này quan trọng đối với việc tìm kiếm.
@@ -39,6 +45,9 @@ $$ \dfrac{\dfrac{\dfrac{}{p, q \Rightarrow q}\ \mathrm{Ax} \qquad \dfrac{}{p, q 
 *Chiều cao* của một phép suy dẫn là số quy tắc trên nhánh dài nhất của nó, và *kích thước* của nó là số quy tắc của nó. Một tiên đề $\mathrm{Ax}$ hoặc $\mathrm{L}{\bot}$ đứng một mình có chiều cao $1$ và kích thước $1$.
 :::
 
+::: lean def:cutel-height
+:::
+
 Phép suy dẫn ở trên có chiều cao $3$ và kích thước $4$. Các chứng minh của chương này đi theo quy nạp trên chiều cao. Vì một tiền đề của một quy tắc có một phép suy dẫn với chiều cao nhỏ hơn kết luận của nó, đây là phép quy nạp trên phép suy dẫn của F2 (@lem:pnd-induction-derivations) dưới một dạng khác.
 
 Tiên đề cần một nguyên tử, nhưng $\Gamma, A \Rightarrow A$ với $A$ phức hợp vẫn suy dẫn được: phép suy dẫn tách $A$ ra ở cả hai vế.
@@ -51,13 +60,16 @@ Với mọi đa tập $\Gamma$ và mọi công thức $A$, dãy suy diễn $\Gam
 Quy nạp theo $A$. Nếu $A$ là một nguyên tử, dùng $\mathrm{Ax}$, và nếu $A = \bot$, dùng $\mathrm{L}{\bot}$. Nếu $A = B \wedge C$, giả thiết quy nạp cho $\Gamma, C, B \Rightarrow B$ và $\Gamma, B, C \Rightarrow C$; $\mathrm{R}{\wedge}$ cho $\Gamma, B, C \Rightarrow B \wedge C$ và $\mathrm{L}{\wedge}$ cho $\Gamma, B \wedge C \Rightarrow B \wedge C$. Nếu $A = B \vee C$, giả thiết quy nạp cho $\Gamma, B \Rightarrow B$ và $\Gamma, C \Rightarrow C$, rồi $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ và sau đó $\mathrm{L}{\vee}$ cho $\Gamma, B \vee C \Rightarrow B \vee C$. Nếu $A = B \to C$, giả thiết quy nạp cho $\Gamma, B \to C, B \Rightarrow B$ và $\Gamma, B, C \Rightarrow C$, đó là các tiền đề của $\mathrm{L}{\to}$ với kết luận $\Gamma, B \to C, B \Rightarrow C$, và $\mathrm{R}{\to}$ cho $\Gamma, B \to C \Rightarrow B \to C$.
 :::
 
+::: lean lem:cutel-identity
+:::
+
 Hàm `Id` của gói xây dựng phép suy dẫn này.
 
 ## Một bộ kiểm tra phép suy dẫn
 
 Gói `examples/F7/seq` dùng các công thức của `examples/F7/cuho`. Một `Sequent` có một slice `Gamma` mà nó xem như một đa tập và một công thức `C`. Một `Deriv` có dãy suy diễn cuối của nó, tên quy tắc cuối cùng, công thức chính (công thức cắt đối với phép cắt của @sec:cutel-structural) và các phép suy dẫn của các tiền đề.
 
-::: algorithm alg:cutel-lj (Kiểm tra một phép suy dẫn trong LJ)
+::: algorithm alg:cutel-lj (Kiểm tra một phép suy dẫn trong LJ) {lean="none: Lean kiểm tra các suy diễn qua kiểu của chúng, nên không có bộ kiểm tra cho cây suy diễn thô"}
 Đầu vào: một phép suy dẫn $d$. Đầu ra: không có gì nếu mọi bước của $d$ là một trường hợp của một quy tắc của LJ, và nếu không thì một bước không phải như vậy, cùng với lý do. Các tiền đề của một quy tắc được kiểm tra trước quy tắc, nên bước được báo cáo có các bước đúng phía trên nó.
 
 1. Kiểm tra các phép suy dẫn của các tiền đề của $d$; nếu một trong số chúng thất bại, trả về thất bại đó.

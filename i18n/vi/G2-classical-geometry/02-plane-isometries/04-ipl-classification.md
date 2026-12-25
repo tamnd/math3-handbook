@@ -1,14 +1,14 @@
 ---
 title: Sự phân loại
 source: content/G2-classical-geometry/02-plane-isometries/04-ipl-classification.md
-source_hash: "5410bb16"
+source_hash: "722e0ddd"
 translator: agent
 reviewed_by: ""
 ---
 
 Theo @thm:ipl-three-reflections, mỗi phép đẳng cự là một tích của nhiều nhất ba phép phản xạ. Trước hết ta tìm mọi tích của hai phép phản xạ.
 
-::: proposition prop:ipl-two-reflections (Hai phép phản xạ)
+::: proposition prop:ipl-two-reflections (Hai phép phản xạ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\ell$ và $m$ là các đường thẳng.
 
 1. Nếu $\ell$ và $m$ song song, cho $\mathbf{w}$ là vectơ từ một điểm của $\ell$ đến điểm gần nhất của $m$. Khi đó $\sigma_m \sigma_\ell = \tau_{2\mathbf{w}}$, phép tịnh tiến theo hai lần vectơ từ $\ell$ đến $m$.
@@ -36,13 +36,16 @@ Các tích của ba phép phản xạ cho một loại mới.
 Một **phép đối xứng trượt** là một ánh xạ $\tau_{\mathbf{v}} \sigma_\ell$, trong đó $\ell$ là một đường thẳng và $\mathbf{v} \ne 0$ là một vectơ song song với $\ell$. Đường thẳng $\ell$ là [trục]{.idx sub="của một phép đối xứng trượt"} của nó.
 :::
 
+::: lean def:ipl-glide
+:::
+
 Phép phản xạ và phép tịnh tiến giao hoán, vì $\sigma_\ell(x + \mathbf{v}) = \sigma_\ell(x) + \mathbf{v}$ khi $\mathbf{v}$ song song với $\ell$. Một phép đối xứng trượt không có điểm bất động, vì nó dời mỗi điểm của $\ell$ theo $\mathbf{v}$ và đưa mỗi điểm khác sang phía bên kia của $\ell$. Bình phương của nó là phép tịnh tiến $\tau_{2\mathbf{v}}$. Một chuỗi dấu chân trên cát là hoa văn của một phép đối xứng trượt, như trong @fig:ipl-glide.
 
 ::: figure fig:ipl-glide {fig=g2-ipl-glide width=0.85}
 Các dấu chân dọc theo trục $\ell$ của một phép đối xứng trượt $g$. Ánh xạ $g$ dời mỗi bàn chân trái đến bàn chân phải kế tiếp và mỗi bàn chân phải đến bàn chân trái kế tiếp. Ánh xạ $g^2$ là phép tịnh tiến dời mỗi bàn chân đến bàn chân kế tiếp cùng bên.
 :::
 
-::: theorem thm:ipl-chasles (Phân loại các phép đẳng cự của mặt phẳng)
+::: theorem thm:ipl-chasles (Phân loại các phép đẳng cự của mặt phẳng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi phép đẳng cự của mặt phẳng là đúng một trong các loại sau:
 
 1. ánh xạ đồng nhất;

@@ -1,0 +1,5 @@
+title: Cartan subalgebras and the root space decomposition
+budget: 34
+concepts: [toral-subalgebra, weight-of-module, weight-space, cartan-subalgebra, lie-algebra-root, root-space, root-space-decomposition, coroot, root-string]
+figures: [a9-rtsp-opening, a9-rtsp-matrix-positions, a9-rtsp-weight-spaces, a9-rtsp-additivity, a9-rtsp-orthogonality, a9-rtsp-sl2-of-root, a9-rtsp-string, a9-rtsp-g2-strings, a9-rtsp-so5, a9-rtsp-sp4, a9-rtsp-so4]
+sources: [killing1888, killing1888b, cartan1894, hawkins2000, humphreys1972, erdmannwildon2006, fultonharris1991, mathlib2026]

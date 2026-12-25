@@ -1,0 +1,25 @@
+code: N11
+title: Phương trình eliptic
+slug: elliptic-equations
+level: graduate
+year: 5
+budget: 500
+prerequisites: [N9]
+lean_lib: N11
+chapters:
+  - 01-sobolev-spaces
+  - 02-sobolev-embeddings
+  - 03-weak-solutions
+  - 04-l2-regularity
+  - 05-maximum-principles
+  - 06-schauder-estimates
+  - 07-lp-estimates
+  - 08-eigenvalue-problems
+  - 09-de-giorgi-nash-moser
+  - 10-krylov-safonov
+  - 11-quasilinear-equations
+  - 12-elliptic-systems
+source: content/N11-elliptic-equations/volume.yaml
+source_hash: "2619d433"
+translator: agent
+reviewed_by: ""

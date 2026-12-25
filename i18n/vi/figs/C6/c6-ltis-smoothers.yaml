@@ -1,0 +1,6 @@
+# The labels of figs/C6/c6-ltis-smoothers.py in Vietnamese.
+# Alt: Bốn đồ thị của 200 mẫu nằm giữa -2 và 2, mỗi đồ thị có cùng một đường côsin mảnh gồm hai chu kỳ. Bản ghi nhảy lên xuống quanh côsin. Trung bình cộng của ba số kề nhau và trung bình với các trọng số 1/4, 1/2, 1/4 đi theo côsin với các bước nhảy nhỏ hơn. Bộ lọc đệ quy cho một đường gần như trơn, thấp hơn côsin và dời sang phải khoảng tám mẫu.
+"(a)~the record": "(a)~bản ghi"
+"(b)~average of three": "(b)~trung bình của ba số"
+'(c)~weights $\frac14, \frac12, \frac14$': '(c)~trọng số $\frac14, \frac12, \frac14$'
+"(d)~recursion": "(d)~bộ lọc đệ quy"

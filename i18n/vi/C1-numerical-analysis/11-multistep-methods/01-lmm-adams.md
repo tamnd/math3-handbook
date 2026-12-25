@@ -1,7 +1,7 @@
 ---
 title: Các phương pháp Adams
 source: content/C1-numerical-analysis/11-multistep-methods/01-lmm-adams.md
-source_hash: "9706ee49"
+source_hash: "e63cfb5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Phương trình cho $y_{n + k}$ có dạng $z = g + h \beta_k f(t_{n + k}, z)$ v
 
 Sai số của một bước đến từ sai số của đa thức nội suy. Giả sử các giá trị $y_n, \dots, y_{n + k - 1}$ là đúng, $y_{n + j} = y(t_{n + j})$. Khi đó các giá trị của $f$ là các giá trị của $y'$, và sai số của giá trị mới là tích phân của sai số nội suy của $y'$.
 
-::: proposition prop:lmm-adams-coefficients (Sai số của các phương pháp Adams)
+::: proposition prop:lmm-adams-coefficients (Sai số của các phương pháp Adams) {lean="none: chứng minh cần sai số của phép nội suy đa thức, mà thư viện này chưa phát biểu"}
 Cho $y$ là một nghiệm vô hướng, và cho các giá trị $y_n, \dots, y_{n + k - 1}$ là đúng. Nếu $y \in C^{k + 1}$, phương pháp Adams-Bashforth @eq:lmm-ab cho
 $$ y(t_{n + k}) - y_{n + k} = \gamma_k h^{k + 1} y^{(k + 1)}(\xi) , \qquad \gamma_k = \frac{1}{k!} \int_{k - 1}^{k} s (s - 1) \cdots (s - k + 1) \, ds , $$
 với một $\xi \in (t_n, t_{n + k})$ nào đó. Nếu $y \in C^{k + 2}$ và $y_{n + k}$ là nghiệm của @eq:lmm-am, thì $y(t_{n + k}) - y_{n + k} - h \beta_k (f(t_{n + k}, y(t_{n + k})) - f_{n + k}) = \gamma_{k + 1}^{*} h^{k + 2} y^{(k + 2)}(\xi)$ với $\gamma_{k + 1}^{*} = \frac{1}{(k + 1)!} \int_{k - 1}^{k} s (s - 1) \cdots (s - k) \, ds$. Đặc biệt, phương pháp Adams-Bashforth là đúng khi $y$ là một đa thức bậc không quá $k$, và phương pháp Adams-Moulton là đúng khi $y$ có bậc không quá $k + 1$.

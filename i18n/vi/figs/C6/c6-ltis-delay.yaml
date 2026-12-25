@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-ltis-delay.py in Vietnamese.
+# Alt: Hai đồ thị, đồ thị này ở trên đồ thị kia, của 201 mẫu của một âm có chu kỳ mười mẫu bên trong một đường bao hình chuông. Ở đầu vào, đường bao cao nhất tại 0. Ở đầu ra, nó có chiều cao gần như cũ và cao nhất tại 9, còn các đỉnh của âm bên trong vẫn ở các bội của mười.
+"(a)~the input": "(a)~đầu vào"
+"(b)~the output": "(b)~đầu ra"

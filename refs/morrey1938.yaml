@@ -1,0 +1,12 @@
+key: morrey1938
+type: article
+authors: [Charles B. Morrey]
+title: On the solutions of quasi-linear elliptic partial differential equations
+journal: Transactions of the American Mathematical Society
+volume: 43
+number: 1
+pages: 126-166
+year: 1938
+doi: 10.1090/s0002-9947-1938-1501936-8
+open: true
+note: Derives Hölder continuity from the growth of the Dirichlet integral on small discs.

@@ -26,8 +26,8 @@ def monomial(i, j):
 
 ALT = ("A quarter plane grid with axes alpha 1 to the right and alpha 2 upwards. Ten dots sit at the points with "
        "whole coordinates whose sum is at most 3, each labelled with its monomial: 1 at the origin, x and y next, "
-       "then x^2, xy, y^2, and x^3, x^2 y, x y^2, y^3. Four parallel diagonal lines join the dots of the same order "
-       "0, 1, 2 and 3.")
+       "then x^2, xy, y^2, and x^3, x^2 y, x y^2, y^3. Three parallel diagonal lines join the dots of the same order "
+       "1, 2 and 3.")
 
 
 @figure("n2-multi-index-grid", size=(2.8, 2.6), alt=ALT)

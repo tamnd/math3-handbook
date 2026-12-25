@@ -74,6 +74,9 @@ Let $U = \operatorname{span}((1, 0, 1, 0), (0, 1, 0, 1))$ and $W = \operatorname
 Let $S$ and $T$ be operators on $V$ with $ST = TS$. Prove that $\ker T$ and $\operatorname{im} T$ are invariant under $S$. Give an example of operators $S$ and $T$ on $\mathbb{R}^2$ that do not commute and for which $\ker T$ is not invariant under $S$.
 :::
 
+::: lean exr:inv-lean-kernel
+:::
+
 ::: exercise exr:inv-projection-family {level=3}
 Let $P_1, \dots, P_k$ be operators on $V$ with $P_i P_j = 0$ for $i \neq j$ and $P_1 + \dots + P_k = I$. Prove that each $P_j$ is a projection, that $V = \operatorname{im} P_1 \oplus \dots \oplus \operatorname{im} P_k$, and that $P_j$ is the projection onto $\operatorname{im} P_j$ along the sum of the other images. This is the converse of @prop:inv-projection-family, and for $k = 2$ it is @thm:inv-projection-correspondence.
 :::

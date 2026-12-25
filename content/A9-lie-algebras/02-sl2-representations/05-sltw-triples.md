@@ -9,6 +9,9 @@ Let $L$ be a Lie algebra over $\mathbb{C}$. An **sl2-triple** in $L$ is a triple
 $$ [t, x] = 2x, \qquad [t, y] = -2y, \qquad [x, y] = t . $$ {#eq:sltw-triple}
 :::
 
+::: lean def:sltw-triple
+:::
+
 These are the brackets @eq:lalg-sl2-table with $x, t, y$ in the place of $e, h, f$. So an sl2-triple is the same thing as a nonzero [[lie-algebra-homomorphism|homomorphism]] $\varphi : \mathfrak{sl}_2 \to L$, with $\varphi(e) = x$, $\varphi(h) = t$ and $\varphi(f) = y$. The kernel of $\varphi$ is an ideal of $\mathfrak{sl}_2$ other than $\mathfrak{sl}_2$, and $\mathfrak{sl}_2$ is simple (@thm:lalg-sl2-simple), so $\varphi$ is injective. So $x$, $t$, $y$ are linearly independent, and their span is a subalgebra isomorphic to $\mathfrak{sl}_2$.
 
 If $V$ is a module over $L$, then $\mathfrak{sl}_2$ acts on $V$ by $zv = \varphi(z)v$. So by @prop:sltw-symmetric, $t$ has integer eigenvalues on every module of $L$ of finite dimension. If $\dim L$ is finite, this includes $\operatorname{ad} t$ on $L$.
@@ -26,7 +29,7 @@ Indeed $[t', E_{12}] = (2 - 0)E_{12}$ and $[t', E_{23}] = (0 + 2)E_{23}$, so $[t
 
 The two triples act on the natural module $\mathbb{C}^3$ in different ways. Under @eq:sltw-root-triple, $t$ has the eigenvalues $1, -1, 0$, and $\mathbb{C}^3 = V(1) \oplus V(0)$, with the summands $\langle \mathbf{e}_1, \mathbf{e}_2 \rangle$ and $\langle \mathbf{e}_3 \rangle$. Under @eq:sltw-principal-triple, $t'$ has the eigenvalues $2, 0, -2$. The vector $\mathbf{e}_1$ is primitive of weight $2$, so it generates a copy of $V(2)$, and that is all of $\mathbb{C}^3$.
 
-::: proposition prop:sltw-sl3-restrictions (The adjoint module of $\mathfrak{sl}_3$ under two triples)
+::: proposition prop:sltw-sl3-restrictions (The adjoint module of $\mathfrak{sl}_3$ under two triples) {lean="none: a computation with explicit matrices of sl3 and two triples; Mathlib has no such example"}
 As a module over $\mathfrak{sl}_2$, the adjoint module of $\mathfrak{sl}_3(\mathbb{C})$ is isomorphic to
 
 1. $V(2) \oplus V(1) \oplus V(1) \oplus V(0)$ under the triple @eq:sltw-root-triple;

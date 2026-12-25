@@ -18,6 +18,9 @@ By @prop:ffld-roots-xq, $x^{p^n} - x$ is the product of $x - a$ over $a \in \mat
 Conversely, let $g$ be monic irreducible of degree $d$ dividing $n$. Then $\mathbb{F}_p[x]/(g)$ is a field with $p^d$ elements. The class of $x$ satisfies $x^{p^d} = x$ there, so $g$ divides $x^{p^d} - x$. And $x^{p^d} - x$ divides $x^{p^n} - x$, as in the proof of @thm:ffld-subfields. So $g$ occurs in the product.
 :::
 
+::: lean thm:ffld-factor-xq
+:::
+
 Comparing degrees gives Gauss's formula $\sum_{d \mid n} d\,N_p(d) = p^n$ of @thm:irrt-count, where $N_p(d)$ is the number of monic irreducible polynomials of degree $d$. Möbius inversion solves it:
 $$ N_p(n) = \frac{1}{n} \sum_{d \mid n} \mu(d)\, p^{n/d} . $$
 Here $\mu$ is the Möbius function: $\mu(d) = 0$ when $d$ has a square factor other than 1, and $\mu(d) = (-1)^k$ when $d$ is a product of $k$ distinct primes. For $p = 2$ and $n = 10$ the divisors with $\mu(d) \neq 0$ are 1, 2, 5 and 10, so $N_2(10) = (2^{10} - 2^5 - 2^2 + 2)/10 = 99$. For $p = 3$ and $n = 5$, $N_3(5) = (3^5 - 3)/5 = 48$. The main term $p^n/n$ dominates, and @fig:ffld-irreducible-count shows how fast the other terms fade.
@@ -51,6 +54,9 @@ Let $f \in \mathbb{F}_p[x]$ be monic of degree $n \geq 1$. Then $f$ is irreducib
 Let $f$ be irreducible. Condition 1 holds by @thm:ffld-factor-xq. For condition 2, the gcd divides $f$, so it is 1 or $f$. If it were $f$, then $f$ would divide $x^{p^{n/\ell}} - x$, and $n$ would divide $n/\ell$ by the theorem. That is impossible.
 
 Conversely, let conditions 1 and 2 hold. By condition 1 and the theorem, $f$ is a product of distinct irreducibles whose degrees divide $n$. Suppose one of them, $g$, has degree $d < n$. Then $n/d > 1$ has a prime factor $\ell$, and $d$ divides $n/\ell$. So $g$ divides $x^{p^{n/\ell}} - x$ and $f$, against condition 2. So every factor has degree $n$, and $f$ is irreducible.
+:::
+
+::: lean prop:ffld-rabin
 :::
 
 ::: algorithm alg:ffld-rabin (Rabin's test for irreducibility)

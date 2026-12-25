@@ -1,0 +1,5 @@
+title: Number fields and algebraic integers
+budget: 29
+concepts: [number-field, ring-of-integers, signature-number-field, totally-real-field, integral-basis, power-integral-basis, house-of-integer, kronecker-theorem-unit-disc]
+figures: [t2-nfld-opening, t2-nfld-rings, t2-nfld-lattices, t2-nfld-real-dense, t2-nfld-conjugates, t2-nfld-signature, t2-nfld-cubic-integer, t2-nfld-house, t2-nfld-roots-of-unity]
+sources: [gauss1831, kummer1847, kronecker1857, dedekind1871, dedekind1877, dedekind1996, hilbert1897, siegel1921, schinzelzassenhaus1965, dimitrov2019, marcus2018, stewarttall2015, neukirch1999, mathlib2026]

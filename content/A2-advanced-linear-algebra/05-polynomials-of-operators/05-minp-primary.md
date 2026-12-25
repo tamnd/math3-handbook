@@ -14,7 +14,10 @@ and on $\ker (pq)(T)$ the operator $(tq)(T)$ is the projection onto $\ker p(T)$ 
 Put $T$ into the identity: $s(T) p(T) + t(T) q(T) = I$. Let $E = (tq)(T)$ and $E' = (sp)(T)$, so $E + E' = I$. Let $W = \ker (pq)(T)$. Both $E$ and $E'$ map $W$ into $W$, by @cor:minp-kernel-invariant. For $w$ in $W$, $p(T) E w = t(T) (pq)(T) w = 0$, so $Ew$ is in $\ker p(T)$. In the same way $E'w$ is in $\ker q(T)$. So $w = Ew + E'w$ is a sum of a vector of $\ker p(T)$ and a vector of $\ker q(T)$. Both kernels lie in $W$. If $w$ is in both, then $w = t(T) q(T) w + s(T) p(T) w = 0$. So the sum is direct. Finally, $E$ is $I$ on $\ker p(T)$, since $E' = s(T)p(T)$ is $0$ there, and $E$ is $0$ on $\ker q(T)$. So $E$ is the projection onto $\ker p(T)$ along $\ker q(T)$.
 :::
 
-::: theorem thm:minp-primary-decomposition (Primary decomposition)
+::: lean lem:minp-coprime-kernels
+:::
+
+::: theorem thm:minp-primary-decomposition (Primary decomposition) {lean="none: Mathlib has the direct sum of the generalized eigenspaces, but not the primary decomposition for irreducible factors of the minimal polynomial with its projections as polynomials in T"}
 Let $m_T = p_1^{e_1} \cdots p_k^{e_k}$, with distinct monic irreducible $p_i$, and let $V_i = \ker p_i(T)^{e_i}$. Then:
 
 1. $V = V_1 \oplus \dots \oplus V_k$, and each $V_i$ is invariant under $T$;

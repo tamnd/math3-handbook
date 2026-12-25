@@ -1,7 +1,7 @@
 ---
 title: Một iđêan xạ ảnh nhưng không tự do
 source: content/A6-modules/03-projective-modules/04-proj-ideal.md
-source_hash: "ac336ef0"
+source_hash: "34f5d522"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \psi: R^2 \to I, \quad \psi(r, s) = 2r + (1 + \sqrt{-5})s, \qquad \varphi: I 
 $$ \tfrac{1 - \sqrt{-5}}{2}\,x = (1 - \sqrt{-5})u + 3v , $$
 vì $(1 - \sqrt{-5})(1 + \sqrt{-5}) = 6$. Cả hai ánh xạ đều $R$-tuyến tính.
 
-::: theorem thm:proj-ideal-not-free (Một iđêan xạ ảnh không tự do)
+::: theorem thm:proj-ideal-not-free (Một iđêan xạ ảnh không tự do) {lean="none: chứng minh cần các phép tính trong vành ℤ[√-5], một phép tính dài mà Lean chưa có"}
 Cho $R = \mathbb{Z}[\sqrt{-5}]$ và $I = (2, 1 + \sqrt{-5})$.
 
 1. $\psi\varphi = \mathrm{id}_I$, nên $R^2 \cong I \oplus \ker \psi$ và $I$ là xạ ảnh.
@@ -52,7 +52,7 @@ Vết của nó bằng $1$. Một phép nhân trực tiếp kiểm tra được 
 
 Vành $\mathbb{Z}[\sqrt{-5}]$ là vành số nguyên của trường $\mathbb{Q}(\sqrt{-5})$. Steinitz đã mô tả mọi môđun xạ ảnh hữu hạn sinh trên các vành như vậy [@steinitz1911]. Ta phát biểu định lý của ông mà không chứng minh; A7 chứng minh nó cho các miền Dedekind, và T2 dùng nó.
 
-::: theorem thm:proj-steinitz (Steinitz)
+::: theorem thm:proj-steinitz (Steinitz) {lean="none: phép phân loại Steinitz cho các môđun trên một miền Dedekind không có trong Mathlib"}
 Cho $R$ là vành số nguyên của một trường số.
 
 1. Với các iđêan khác không $J$ và $J'$, ta có $J \oplus J' \cong R \oplus JJ'$.

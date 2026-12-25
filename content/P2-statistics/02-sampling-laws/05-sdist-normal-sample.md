@@ -22,6 +22,9 @@ $$ \overline{X} = \mu + \frac{\sigma}{n} \mathbf{1}^{\mathsf T}P\mathbf{Z} , \qq
 By @thm:sdist-projection-chi-squared with $r = 1$, $\lVert (I - P)\mathbf{Z} \rVert^2 \sim \chi^2(n - 1)$, which is part 2. By the same theorem, $P\mathbf{Z}$ and $(I - P)\mathbf{Z}$ are independent. The mean $\overline{X}$ is a function of $P\mathbf{Z}$ and $S^2$ is a function of $(I - P)\mathbf{Z}$, so they are independent (@prop:jd-functions-independent). This is part 3. Part 1 follows from @thm:sdist-mvn-affine, since $\overline{X} = \frac1n \mathbf{1}^{\mathsf T}\mathbf{X}$ is a linear function of a normal vector, with the mean and the variance of @prop:sdist-mean-of-mean.
 :::
 
+::: lean thm:sdist-normal-sample
+:::
+
 The $n$ deviations $X_i - \overline{X}$ add to 0, so they lie in a subspace of dimension $n - 1$: this is where the $n - 1$ comes from. Helmert's matrix of @sec:sdist-orthogonal is one such basis, and @exr:sdist-normal-sample-helmert redoes the proof with it.
 
 By @prop:sdist-chi-squared-mgf, $\frac{(n - 1)S^2}{\sigma^2}$ has the mean $n - 1$, which gives $\mathbb{E}[S^2] = \sigma^2$ again, and the variance $2(n - 1)$, which gives

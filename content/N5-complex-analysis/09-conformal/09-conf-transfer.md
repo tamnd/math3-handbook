@@ -18,6 +18,9 @@ $$ \frac{\partial}{\partial z} (u \circ f) = \Big( \frac{\partial u}{\partial w}
 Now apply $\frac{\partial}{\partial \bar z}$. The factor $f'$ is holomorphic, so $\frac{\partial f'}{\partial \bar z} = 0$, and the chain rule gives $\frac{\partial}{\partial \bar z} \big( \frac{\partial u}{\partial w} \circ f \big) = \big( \frac{\partial^2 u}{\partial w \, \partial \bar w} \circ f \big) \overline{f'}$. Multiply by $4$.
 :::
 
+::: lean prop:conf-harmonic-composition
+:::
+
 The [[laplacian]] picks up the factor $|f'|^2$, which is the [[determinant]] of the Jacobian matrix of $f$. Harmonic functions do not need the factor: their Laplacian is $0$ before and after.
 
 ## The Dirichlet problem
@@ -30,6 +33,9 @@ Let $f$ be a conformal map of $U$ onto $V$ that extends to a homeomorphism of $\
 
 ::: proof
 The function $u \circ f$ is harmonic on $U$ by @prop:conf-harmonic-composition, continuous on $\overline U$, and equal to $\varphi \circ f$ on $\partial U$, since $f$ maps $\partial U$ onto $\partial V$.
+:::
+
+::: lean cor:conf-dirichlet-transfer
 :::
 
 The same works for unbounded regions and for boundary values with jumps, when we ask $u$ to be bounded and continuous up to the boundary except at the jumps. Three simple solutions on $\mathbb{H}$ start the examples. The function $\operatorname{Im} w$ is harmonic, and so is $\arg w = \operatorname{Im} \operatorname{Log} w$ on $\mathbb{H}$, with values in $(0, \pi)$. The function $\frac{1}{\pi} \arg w$ is $0$ on the positive real axis and $1$ on the negative real axis.

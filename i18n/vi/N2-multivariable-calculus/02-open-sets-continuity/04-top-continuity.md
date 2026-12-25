@@ -1,7 +1,7 @@
 ---
 title: Giới hạn và tính liên tục
 source: content/N2-multivariable-calculus/02-open-sets-continuity/04-top-continuity.md
-source_hash: "11eceb4a"
+source_hash: "887834c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Cho $D \subseteq \mathbb{R}^n$ và $\mathbf{f} \colon D \to \mathbb{R}^m$. Các 
 Cho $\mathbf{a}$ là một điểm tụ của $D$. Hàm $\mathbf{f}$ có giới hạn $\mathbf{L} \in \mathbb{R}^m$ tại $\mathbf{a}$, và ta viết $\lim_{\mathbf{x} \to \mathbf{a}} \mathbf{f}(\mathbf{x}) = \mathbf{L}$, nếu với mỗi $\varepsilon > 0$ có một $\delta > 0$ sao cho $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{L} \rVert < \varepsilon$ với mọi $\mathbf{x} \in D$ có $0 < \lVert \mathbf{x} - \mathbf{a} \rVert < \delta$.
 :::
 
+::: lean def:top-function-limit
+:::
+
 ::: definition def:continuous-rn (Tính liên tục trong $\mathbb{R}^n$)
 Hàm $\mathbf{f}$ liên tục tại $\mathbf{a} \in D$ nếu với mỗi $\varepsilon > 0$ có một $\delta > 0$ sao cho $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{a}) \rVert < \varepsilon$ với mọi $\mathbf{x} \in D$ có $\lVert \mathbf{x} - \mathbf{a} \rVert < \delta$. Hàm liên tục trên $D$ nếu nó liên tục tại mỗi điểm của $D$.
+:::
+
+::: lean def:continuous-rn
 :::
 
 Tại một điểm tụ $\mathbf{a}$ của $D$ nằm trong $D$, tính liên tục có nghĩa là $\lim_{\mathbf{x} \to \mathbf{a}} \mathbf{f}(\mathbf{x}) = \mathbf{f}(\mathbf{a})$. Nói theo hình cầu, $\mathbf{f}$ ánh xạ các điểm của $D$ trong $B(\mathbf{a}, \delta)$ vào $B(\mathbf{f}(\mathbf{a}), \varepsilon)$. @fig:top-surface-continuous cho thấy điều này với một hàm hai biến, có đồ thị là một mặt.
@@ -42,6 +48,9 @@ Hàm $\mathbf{f} \colon D \to \mathbb{R}^m$ liên tục tại $\mathbf{a} \in D$
 Các phần 1 đến 3 suy ra từ tiêu chuẩn dãy cùng với @prop:coordinatewise-convergence và các quy tắc tính giới hạn của N1 (@thm:limit-algebra). Các ánh xạ tuyến tính liên tục theo @prop:linear-maps-continuous, và $\mathbf{x} \mapsto x_i$ là ánh xạ tuyến tính $\mathbf{x} \mapsto \mathbf{e}_i \cdot \mathbf{x}$. Với chuẩn, $\big| \lVert \mathbf{x} \rVert - \lVert \mathbf{a} \rVert \big| \le \lVert \mathbf{x} - \mathbf{a} \rVert$, nên $\delta = \varepsilon$ là đủ.
 :::
 
+::: lean prop:top-continuity-rules
+:::
+
 Vậy mỗi đa thức theo $x_1, \dots, x_n$ liên tục trên $\mathbb{R}^n$, và mỗi thương của các đa thức liên tục tại những nơi mẫu khác 0. Với các hàm sơ cấp của N1, như $\exp$ và $\sin$ (@def:exp, @def:sin), các hàm hợp như $f(x, y) = \exp(-x^2 - y^2) \sin(xy)$ liên tục trên $\mathbb{R}^2$.
 
 ## Giới hạn dọc các đường thẳng là chưa đủ
@@ -58,18 +67,21 @@ Vậy $f$ dần tới 0 dọc mỗi đường thẳng qua gốc tọa độ. Tuy
 Các giá trị của $f(x, y) = x y^2 / (x^2 + y^4)$ tại các điểm $(t, mt)$ của ba đường thẳng, với $m = 1/2, 1, 2$, như các hàm của $t$. Mỗi đường cong dần tới 0 khi $t \to 0$, và mỗi đường có giá trị lớn nhất $1/2$. Tại các điểm $(t^2, t)$ của parabol $x = y^2$, giá trị bằng $1/2$ với mỗi $t \ne 0$.
 :::
 
-Để chứng minh một giới hạn tồn tại, hãy chặn hàm bởi một biểu thức dần tới 0. Với $g(x, y) = x^2 y / (x^2 + y^2)$ ta có $x^2 \le x^2 + y^2$, nên $|g(x, y)| \le |y| \le \lVert (x, y) \rVert$. Do đó $\lim_{(x, y) \to (0, 0)} g(x, y) = 0$, với $\delta = \varepsilon$. Tọa độ cực $x = r\cos\theta$, $y = r\sin\theta$ thường cho một chặn như vậy: ở đây $g = r \cos^2\theta \sin\theta$, và $|g| \le r$.
+Để chứng minh một giới hạn tồn tại, hãy chặn hàm bởi một biểu thức dần tới 0. Với $g(x, y) = x^2 y / (x^2 + y^2)$ ta có $x^2 \le x^2 + y^2$, nên $|g(x, y)| \le |y| \le \lVert (x, y) \rVert$. Do đó $\lim_{(x, y) \to (0, 0)} g(x, y) = 0$, với $\delta = \varepsilon$. Tọa độ cực $x = r\cos\theta$, $y = r\sin\theta$ thường cho một cận như vậy: ở đây $g = r \cos^2\theta \sin\theta$, và $|g| \le r$.
 
 ## Tập mở và hàm liên tục
 
 Các hàm liên tục cho một cách nhanh để chứng minh một tập là mở hoặc đóng.
 
-::: proposition prop:top-preimages (Tạo ảnh của tập mở và tập đóng)
+::: proposition prop:top-preimages (Nghịch ảnh của tập mở và tập đóng)
 Cho $\mathbf{f} \colon \mathbb{R}^n \to \mathbb{R}^m$ liên tục. Nếu $U \subseteq \mathbb{R}^m$ là mở, thì $\mathbf{f}^{-1}(U) = \{\mathbf{x} : \mathbf{f}(\mathbf{x}) \in U\}$ là mở. Nếu $F \subseteq \mathbb{R}^m$ là đóng, thì $\mathbf{f}^{-1}(F)$ là đóng.
 :::
 
 ::: proof
 Cho $\mathbf{a} \in \mathbf{f}^{-1}(U)$. Vì $U$ mở, có một $\varepsilon > 0$ sao cho $B(\mathbf{f}(\mathbf{a}), \varepsilon) \subseteq U$. Tính liên tục cho một $\delta > 0$ sao cho $\lVert \mathbf{x} - \mathbf{a} \rVert < \delta$ kéo theo $\mathbf{f}(\mathbf{x}) \in B(\mathbf{f}(\mathbf{a}), \varepsilon) \subseteq U$. Vậy $B(\mathbf{a}, \delta) \subseteq \mathbf{f}^{-1}(U)$. Với tập đóng, phần bù của $\mathbf{f}^{-1}(F)$ là $\mathbf{f}^{-1}$ của phần bù của $F$, là tập mở.
+:::
+
+::: lean prop:top-preimages
 :::
 
 Với một hàm liên tục $g \colon \mathbb{R}^n \to \mathbb{R}$ và một số $c$, tập $\{g < c\}$ là mở và các tập $\{g \le c\}$ và $\{g = c\}$ là đóng, vì $(-\infty, c)$ là mở còn $(-\infty, c]$ và $\{c\}$ là đóng trong $\mathbb{R}$. Với @prop:top-unions-intersections, tập $\{(x, y) : x^2 + y^2 < 4, \ y > x^2\}$ là mở, vì là giao của hai tập như vậy. Tập $\{g = c\}$ là một [tập mức]{.idx} của $g$. Với $n = 2$ nó là một đường mức, như trên một bản đồ độ cao. @fig:top-level-sets cho thấy các đường mức của $x^2 - y^2$. Chương 5 chứng minh rằng gradient của $g$ trực giao với các tập mức của nó.

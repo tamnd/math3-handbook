@@ -1,7 +1,7 @@
 ---
 title: "Tập độc lập, clique và phủ đỉnh"
 source: content/D12-algorithms/12-cook-levin/04-ckl-independent-set.md
-source_hash: "a313f8bc"
+source_hash: "0e40b210"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Cho một phép gán thỏa mãn $\varphi$. Chọn trong mỗi mệnh đề tuy�
 Ngược lại, cho $I$ là một tập độc lập gồm $m$ đỉnh. Một tam giác chứa nhiều nhất một đỉnh của $I$, nên mỗi tam giác chứa đúng một đỉnh. Các literal của $I$ không chứa cặp đối nhau nào. Vậy phép gán làm mỗi literal của $I$ đúng được xác định tốt. Cho các biến còn lại giá trị bất kỳ. Phép gán làm một literal của mỗi mệnh đề tuyển đúng, nên nó thỏa mãn $\varphi$. Đồ thị có $3m$ đỉnh và $O(m^2)$ cạnh và được dựng trong thời gian đa thức. INDEPENDENT-SET thuộc NP theo Chương 11, nên nó là NP-đầy đủ theo @thm:npc-complete-in-p.
 :::
 
+::: lean prop:ckl-independent-set
+:::
+
 ```go file=examples/D12/sat/reduce.go region=three-sat-to-independent-set
 m := len(f.Clauses)
 g := np.NewGraph(3*m, nil) // the vertex 3j+t is the literal t of the clause j
@@ -56,7 +59,7 @@ return g, m
 
 Khối ghép làm hai việc cùng lúc. Tam giác cho phép một đỉnh từ mỗi mệnh đề tuyển, và các cạnh giữa các literal đối nhau buộc các lựa chọn khớp nhau. Phép dựng này là từ bài báo năm 1972 của R. M. Karp [@karp1972], trong đó tính thỏa được quy dẫn về CLIQUE với phần bù của đồ thị này.
 
-::: corollary cor:ckl-clique-cover (Clique và phủ đỉnh)
+::: corollary cor:ckl-clique-cover (Clique và phủ đỉnh) {lean="none: chứng minh cần tính NP-đầy đủ của 3-SAT, mà thư viện này chưa phát biểu"}
 CLIQUE và VERTEX-COVER là NP-đầy đủ.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Tính chất Markov
 source: content/P1-probability/12-markov/01-markov-property.md
-source_hash: "88f7fdf9"
+source_hash: "75665a73"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ P(i, j) \ge 0 \quad \text{và} \quad \sum_{j \in S} P(i, j) = 1 \quad \text{v
 Hàng của $i$ là danh sách các số $P(i, j)$ với $j \in S$. Mỗi hàng là một phân phối trên $S$.
 :::
 
+::: lean def:transition-matrix
+:::
+
 ::: definition def:markov-chain (Xích Markov)
 Cho $P$ là một ma trận chuyển trên $S$ và $\mu$ là một phân phối trên $S$. Một dãy $X_0, X_1, \dots$ nhận giá trị trong $S$ là một [xích Markov]{.idx} với phân phối ban đầu $\mu$ và ma trận chuyển $P$ nếu $\mathbb{P}(X_0 = i) = \mu(i)$ với mọi $i$, và
 $$ \mathbb{P}(X_{n+1} = j \mid X_0 = i_0, \dots, X_{n-1} = i_{n-1}, X_n = i) = P(i, j) $$ {#eq:markov-property}
 với mọi $n \ge 0$ và mọi trạng thái $i_0, \dots, i_{n-1}, i, j$ với $\mathbb{P}(X_0 = i_0, \dots, X_n = i) > 0$.
+:::
+
+::: lean def:markov-chain
 :::
 
 Phương trình @eq:markov-property là **tính chất Markov**. Nó nói hai điều. Phân phối của trạng thái tiếp theo khi biết toàn bộ quá khứ chỉ phụ thuộc vào trạng thái hiện tại $i$. Và phân phối này như nhau tại mọi thời điểm $n$: hàng $P(i, \cdot)$ không phụ thuộc vào $n$. Các xích có tính chất thứ hai này được gọi là thuần nhất theo thời gian. Trong sách này mọi xích đều thuần nhất theo thời gian.
@@ -59,6 +65,9 @@ Mỗi cặp $(\mu, P)$ đều có một xích. Thuật toán tiếp theo xây d�
 2. | Đặt $i = x_{t-1}$. Lấy $U$ đều trên $[0, 1)$, độc lập với mọi lần lấy trước.
 3. | Đặt $x_t$ là trạng thái $j$ đầu tiên với $U < P(i, 0) + P(i, 1) + \dots + P(i, j)$.
 4. Trả về $x_0, x_1, \dots, x_n$.
+:::
+
+::: lean alg:markov-simulate
 :::
 
 Bước 3 là phương pháp biến đổi ngược của Chương 3 (@thm:quantile-transform) cho phân phối trên hàng $i$: trạng thái $j$ xuất hiện với xác suất $P(i, j)$, bất kể các trạng thái trước là gì. Vậy đường đi thỏa mãn @eq:markov-path với $\mu$ là khối lượng điểm tại $x_0$, và nó là một xích Markov theo @prop:markov-path. Một điểm xuất phát ngẫu nhiên $x_0$ lấy từ $\mu$ cho phân phối ban đầu $\mu$. Gói Go `examples/P1/markov` lưu một xích dưới dạng ma trận `P` của nó. Phương thức `Step` thực hiện bước 3, và vòng lặp của `Simulate` là thuật toán.
@@ -119,6 +128,9 @@ Nói cách khác: biết $A$, dãy $X_m, X_{m+1}, \dots$ là một xích Markov 
 
 ::: proof
 Chứng minh được để lại cho @exr:markov-restart.
+:::
+
+::: lean prop:markov-restart
 :::
 
 Mệnh đề này là lý do vì sao một xích Markov “quên” quá khứ của nó. Hai con bạc mỗi người có 5 đơn vị có cùng một tương lai, bất kể họ đã chơi những ván nào để đến đó.

@@ -1,7 +1,7 @@
 ---
 title: "Các phủ của đồ thị"
 source: content/G5-algebraic-topology/04-covering-spaces/06-covr-graphs.md
-source_hash: "04057797"
+source_hash: "dab4c1f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Mỗi không gian phủ liên thông đường của $X_k$ đẳng cấu với m
 :::
 
 ::: proof
-Ánh xạ $p$ liên tục, vì nó liên tục trên mỗi cạnh đóng. Cho $U$ là sao mở của $x_0$: các điểm có khoảng cách nhỏ hơn $\frac12$ tới $x_0$ dọc theo các đường tròn. Tại mỗi đỉnh của $\Sigma_H$ có đúng một mũi tên của mỗi nhãn bắt đầu và đúng một mũi tên kết thúc, như A3 đã nhận xét, vì phép nhân phải với $a_i$ là một song ánh trên các lớp kề. Vậy $p$ biến sao mở của mỗi đỉnh đồng phôi lên $U$. Tạo ảnh $p^{-1}(U)$ là hợp rời của các sao mở này. Với một điểm bên trong đường tròn $a_i$, một cung mở của đường tròn không chứa $x_0$ được phủ đều, với một cung mở bên trong mỗi mũi tên mang nhãn $a_i$ làm một lá. Vậy $p$ là một ánh xạ phủ.
+Ánh xạ $p$ liên tục, vì nó liên tục trên mỗi cạnh đóng. Cho $U$ là sao mở của $x_0$: các điểm có khoảng cách nhỏ hơn $\frac12$ tới $x_0$ dọc theo các đường tròn. Tại mỗi đỉnh của $\Sigma_H$ có đúng một mũi tên của mỗi nhãn bắt đầu và đúng một mũi tên kết thúc, như A3 đã nhận xét, vì phép nhân phải với $a_i$ là một song ánh trên các lớp kề. Vậy $p$ biến sao mở của mỗi đỉnh đồng phôi lên $U$. Nghịch ảnh $p^{-1}(U)$ là hợp rời của các sao mở này. Với một điểm bên trong đường tròn $a_i$, một cung mở của đường tròn không chứa $x_0$ được phủ đều, với một cung mở bên trong mỗi mũi tên mang nhãn $a_i$ làm một lá. Vậy $p$ là một ánh xạ phủ.
 
 Phép nâng của vòng $\varphi_w$ từ đỉnh $H$ chạy qua các mũi tên mà các chữ của $w$ gọi tên, đi xuôi với $a_i$ và đi ngược với $a_i^{-1}$. Đây là đường đi của $w$ từ $H$ trong A3, và nó kết thúc tại đỉnh $H w$. Vậy đồ thị liên thông, và phép nâng là một vòng đúng khi $H w = H$, tức là khi $w \in H$. Theo @prop:covr-injective, điều này chứng minh @eq:covr-schreier-subgroup. Bó đường tròn liên thông đường, liên thông đường địa phương và nửa địa phương đơn liên, vì nó là một đồ thị. Vậy theo @prop:covr-isomorphic, một không gian phủ liên thông đường với nhóm con $H$ đẳng cấu với $\Sigma_H$, và theo @prop:covr-sheets số lá của nó là chỉ số của $H$.
 :::
@@ -35,7 +35,7 @@ Xét các bộ $k$ phần tử $(\sigma_1, \dots, \sigma_k)$ gồm các hoán v�
 Câu cuối đúng vì các phép biến đổi phủ của một đồ thị phủ là các hoán vị của các đỉnh giao hoán với mỗi $\sigma_i$, được mở rộng theo từng mũi tên.
 
 ::: example ex:covr-figure-eight-covers (Các phủ của hình số tám)
-Một không gian phủ $2$ lá của hình số tám là một cặp $(\sigma, \tau)$ các hoán vị của $\{ 1, 2 \}$, không đồng thời là hoán vị đồng nhất. Có ba cặp như vậy: $\sigma = (1\ 2)$ và $\tau = 1$, hoặc $\sigma = 1$ và $\tau = (1\ 2)$, hoặc $\sigma = \tau = (1\ 2)$. Chúng cho các nhóm con $\langle a^2, b, a b a^{-1} \rangle$, $\langle a, b^2, b a b^{-1} \rangle$ và $\langle a^2, a b, b^2 \rangle$ có chỉ số $2$, là hạt nhân của các ánh xạ $F_2 \to \mathbb{Z}/2$ đếm các chữ $a$, các chữ $b$, hoặc mọi chữ, theo modulo $2$. Cả ba không gian phủ đều chuẩn tắc.
+Một không gian phủ liên thông $2$ lá của hình số tám là một cặp $(\sigma, \tau)$ các hoán vị của $\{ 1, 2 \}$, không đồng thời là hoán vị đồng nhất. Có ba cặp như vậy: $\sigma = (1\ 2)$ và $\tau = 1$, hoặc $\sigma = 1$ và $\tau = (1\ 2)$, hoặc $\sigma = \tau = (1\ 2)$. Chúng cho các nhóm con $\langle a^2, b, a b a^{-1} \rangle$, $\langle a, b^2, b a b^{-1} \rangle$ và $\langle a^2, a b, b^2 \rangle$ có chỉ số $2$, là hạt nhân của các ánh xạ $F_2 \to \mathbb{Z}/2$ đếm các chữ $a$, các chữ $b$, hoặc mọi chữ, theo modulo $2$. Cả ba không gian phủ đều chuẩn tắc.
 
 Cặp $\sigma = (1\ 2)$, $\tau = (2\ 3)$ của A3 cho không gian phủ $3$ lá của @fig:pres-schreier-graph. Nhóm con của nó là nhóm con ổn định của $1$, tự do trên $a^2$, $b$, $a b^2 a^{-1}$ và $a b a b^{-1} a^{-1}$. Chỉ có hoán vị đồng nhất giao hoán với cả $(1\ 2)$ và $(2\ 3)$, vì chúng sinh ra $S_3$, nhóm có tâm tầm thường. Vậy nhóm biến đổi phủ tầm thường, và không gian phủ này không chuẩn tắc. Sai khác đẳng cấu có bảy không gian phủ $3$ lá liên thông (@exr:covr-seven-covers). @fig:covr-figure-eight-covers vẽ sáu trong số mười không gian phủ của ví dụ này.
 :::
@@ -54,7 +54,7 @@ Mỗi nhóm con $H$ của một nhóm tự do $F(S)$ là tự do. Nếu $S$ có 
 Đặt $X = \bigvee_S S^1$, để $\pi_1(X, x_0) = F(S)$. Bó đường tròn là một đồ thị, nên nó liên thông đường, liên thông đường địa phương và nửa địa phương đơn liên. Theo @thm:covr-classification có một không gian phủ liên thông đường $p \colon (X_H, \tilde{x}_H) \to (X, x_0)$ với $p_* \pi_1(X_H, \tilde{x}_H) = H$. Chứng minh của @prop:covr-schreier đúng với mọi tập $S$, nên $X_H$ là đồ thị Schreier của $H$, một đồ thị liên thông. Theo @thm:svk-graph-free nhóm của nó là tự do, và $p_*$ biến nó đẳng cấu lên $H$ (@prop:covr-injective). Nếu $|S| = k$ và chỉ số là $n$, thì $X_H$ có $n$ đỉnh, và $n k$ cạnh, vì mỗi đỉnh là điểm đầu của một mũi tên của mỗi nhãn. Theo @cor:svk-graph-rank nhóm của nó tự do với hạng $n k - n + 1 = n (k - 1) + 1$.
 :::
 
-Đây là @thm:pres-nielsen-schreier của A3, giờ đúng cả cho các nhóm con có chỉ số vô hạn. Chẳng hạn, không gian phủ của nhóm con giao hoán tử của $F_2$ là lưới nguyên trong mặt phẳng. Vô hạn cạnh của nó nằm ngoài một cây cực đại, nên nhóm con này tự do với hạng vô hạn.
+Đây là @thm:pres-nielsen-schreier của A3, giờ đúng cả cho các nhóm con có chỉ số vô hạn. Chẳng hạn, không gian phủ của nhóm con hoán tử của $F_2$ là lưới nguyên trong mặt phẳng. Vô hạn cạnh của nó nằm ngoài một cây tối đại, nên nhóm con này tự do với hạng vô hạn.
 
 ## Phép gấp
 

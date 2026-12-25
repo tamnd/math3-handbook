@@ -10,6 +10,9 @@ A ring $R$ is a left module over itself, and its submodules are the left ideals.
 A ring $R$ is *left Noetherian* (*left Artinian*) when $R$, as a left module over itself, is Noetherian (Artinian). It is *right Noetherian* (*right Artinian*) when $R$, as a right module over itself, is Noetherian (Artinian).
 :::
 
+::: lean def:flen-left-artinian
+:::
+
 A right $R$-module is a left module over the opposite ring $R^{\mathrm{op}}$ (@prop:lmod-right-is-left). So @sec:flen-chains applies to right modules too, and $R$ is right Artinian exactly when $R^{\mathrm{op}}$ is left Artinian. For a commutative ring, left and right ideals are the ideals, and both conditions are the conditions of A4. In general the two sides can differ.
 
 ## A ring that is Noetherian on one side only
@@ -18,7 +21,7 @@ Let $R$ be the ring of the matrices
 $$ \begin{bmatrix} a & b \\ 0 & c \end{bmatrix} \qquad (a \in \mathbb{Z},\ b, c \in \mathbb{Q}) , $$
 with the usual sum and product. The product of two such matrices has the entries $aa'$, $ab' + bc'$ and $cc'$, so it is again in $R$.
 
-::: proposition prop:flen-left-not-right (Noetherian on the right only)
+::: proposition prop:flen-left-not-right (Noetherian on the right only) {lean="none: the proof needs a description of the one-sided ideals of the triangular ring, a long argument that is not in Lean yet"}
 The ring $R$ above is right Noetherian and not left Noetherian. It is neither left Artinian nor right Artinian.
 :::
 

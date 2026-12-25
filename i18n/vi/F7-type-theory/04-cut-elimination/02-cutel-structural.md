@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc cấu trúc
 source: content/F7-type-theory/04-cut-elimination/02-cutel-structural.md
-source_hash: "58b8f758"
+source_hash: "833f3cf7"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Nếu $\Gamma \Rightarrow C$ có một phép suy dẫn chiều cao $h$ thì $\Ga
 
 ::: proof
 Thêm $A$ vào vế trái của mọi dãy suy diễn của phép suy dẫn. Mỗi bước vẫn là một trường hợp của quy tắc của nó, vì mỗi quy tắc của LJ cho phép một ngữ cảnh bất kỳ. Một tiên đề $\Gamma, p \Rightarrow p$ trở thành tiên đề $\Gamma, A, p \Rightarrow p$, và trong mọi quy tắc khác $A$ đi vào ngữ cảnh của kết luận và của mỗi tiền đề. Cây có cùng hình dạng, nên có cùng chiều cao.
+:::
+
+::: lean lem:cutel-weaken
 :::
 
 ```go file=examples/F7/seq/admissible.go region=cutel-weaken
@@ -50,6 +53,9 @@ Cho $h$ là chiều cao của một phép suy dẫn của dãy suy diễn bên t
 Ta chứng minh phần 1 bằng quy nạp theo $h$; @exr:cutel-admissible-proof yêu cầu chứng minh các phần còn lại, có chứng minh cùng loại. Cho $d$ là một phép suy dẫn của $\Gamma, A \wedge B \Rightarrow C$ có chiều cao $h$, và xét quy tắc cuối của nó.
 
 Nếu đó là $\mathrm{L}{\wedge}$ tác động lên $A \wedge B$, tiền đề của nó là $\Gamma, A, B \Rightarrow C$, với một phép suy dẫn chiều cao $h - 1$. Nếu đó là $\mathrm{Ax}$, thì $C$ là một nguyên tử của vế trái, khác $A \wedge B$, nên $C$ nằm trong $\Gamma$ và $\Gamma, A, B \Rightarrow C$ cũng là một tiên đề. Nếu đó là $\mathrm{L}{\bot}$, thì $\bot$ nằm trong $\Gamma$ và điều tương tự đúng. Trong mọi trường hợp khác, quy tắc tác động lên vế phải hoặc lên một công thức của $\Gamma$, và mỗi tiền đề của nó có $A \wedge B$ ở bên trái. Lý do là một quy tắc trái chỉ bỏ đi công thức chính của nó, và tiền đề trái của $\mathrm{L}{\to}$ không bỏ đi gì cả. Các tiền đề có chiều cao nhỏ hơn $h$, nên giả thiết quy nạp thay $A \wedge B$ bằng $A, B$ trong mỗi tiền đề, với chiều cao không lớn hơn, và cùng quy tắc đó cho $\Gamma, A, B \Rightarrow C$ với chiều cao nhiều nhất là $h$.
+:::
+
+::: lean prop:cutel-inversion
 :::
 
 Các hàm `InvOr` và `InvImpL` cho phần 2 và phần 3 có cùng dạng với `InvAnd` cho phần 1. Đây là `InvAnd` và hàm `InvImpR` cho phần 4, hàm này phải làm yếu:
@@ -109,6 +115,9 @@ Nếu $A = B \to D$, các tiền đề là $\Gamma, A, A \Rightarrow B$, vì ti�
 Trường hợp $A$ là một nguyên tử hoặc $\bot$ không thể xảy ra ở đây, vì không quy tắc nào tác động lên một nguyên tử hoặc lên $\bot$ ở bên trái. Trong mỗi trường hợp, phép suy dẫn mới có chiều cao nhiều nhất là $h$.
 :::
 
+::: lean thm:cutel-admissible
+:::
+
 Chứng minh là một chương trình. Hàm `Contract` đi theo nó từng trường hợp một.
 
 ```go file=examples/F7/seq/admissible.go region=cutel-contract
@@ -140,6 +149,9 @@ func Contract(d *Deriv, a *P) *Deriv {
 **Quy tắc cắt** là quy tắc
 $$ \dfrac{\Gamma \Rightarrow D \qquad \Gamma, D \Rightarrow C}{\Gamma \Rightarrow C}\ \mathrm{Cut} $$
 với mọi đa tập $\Gamma$ và mọi công thức $D$ và $C$. Công thức $D$ là *công thức cắt*. LJ cùng với quy tắc cắt là phép tính LJ + Cut.
+:::
+
+::: lean def:cutel-cut
 :::
 
 Phép cắt là cách một nhà toán học dùng một bổ đề: chứng minh $D$ từ $\Gamma$, rồi dùng $D$ cùng với $\Gamma$ để chứng minh $C$. Nó đúng đắn đối với cách đọc các dãy suy diễn, và nó là quy tắc làm cho các phép suy dẫn ngắn lại. Nó cũng là quy tắc duy nhất phá vỡ tính chất công thức con. Công thức cắt $D$ không xuất hiện trong kết luận, nên một quá trình tìm kiếm đọc phép cắt từ dưới lên sẽ phải đoán nó trong vô hạn công thức. Hauptsatz của Gentzen, trong @sec:cutel-hauptsatz, nói rằng quy tắc cắt là chấp nhận được trong LJ. Trước đó, @sec:cutel-translation chỉ ra rằng các phép cắt là những gì suy diễn tự nhiên tạo ra từ các quy tắc loại bỏ của nó.

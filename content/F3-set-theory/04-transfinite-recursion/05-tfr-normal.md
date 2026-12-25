@@ -56,7 +56,7 @@ Part 2 of the theorem needs the supremum of a set of fixed points. The fixed poi
 
 Let $f(\alpha) = \omega + \alpha$, a normal function by @ex:tfr-normal-examples. Its least fixed point is $\beta = \sup_n f^n(0)$, by @thm:tfr-fixed-point. The iterates are
 $$ 0 , \quad \omega , \quad \omega + \omega = \omega \cdot 2 , \quad \omega + \omega \cdot 2 = \omega \cdot 3 , \quad \dots $$
-Here $\omega \cdot k$ is the order type of $k$ copies of $\omega$, one after the other, as in Chapter 3, and $\omega + \omega \cdot k = \omega \cdot (k + 1)$ is one more copy in front. So $\beta = \sup_k \omega \cdot k$. In the plane picture @fig:wo-lex-plane, $\omega \cdot k$ is the set of the points of the first $k$ columns, and the supremum is all of $\omega \times \omega$ in its lexicographic order, the ordinal $\omega^2$.
+Here $\omega \cdot k$ is the order type of $k$ copies of $\omega$, one after the other, as in Chapter 3, and $\omega + \omega \cdot k = \omega \cdot (k + 1)$ is one more copy in front. So $\beta = \sup_k \omega \cdot k$. In the plane picture @fig:wo-lex-plane, $\omega \cdot k$ is the set of the points of the first $k$ rows, and the supremum is all of $\omega \times \omega$ in its lexicographic order, the ordinal $\omega^2$.
 
 So the least ordinal with $\omega + \beta = \beta$ is $\beta = \omega^2$. No smaller ordinal is a fixed point. Let $\gamma < \omega^2$, and let $k$ be the least number with $\gamma < \omega \cdot (k + 1)$. Then $\omega \cdot k \le \gamma$, and as $f$ is increasing, $f(\gamma) \ge f(\omega \cdot k) = \omega \cdot (k + 1) > \gamma$. With the arithmetic of Chapter 5 you can show that the fixed points of $f$ are exactly the ordinals $\beta \ge \omega^2$.
 

@@ -1,7 +1,7 @@
 ---
 title: "Các thành phần chính hạch"
 source: content/C5-data-analysis/11-kernel-methods/06-krn-kpca.md
-source_hash: "fb83bf56"
+source_hash: "2e532cec"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $\varphi$ là một ánh xạ đặc trưng của hạch $k$ vào một khô
 Cho $K$ là ma trận Gram của $x_1, \dots, x_n$, và cho $K_c = J K J$. Viết $K_c = \sum_j \mu_j u_j u_j^{\mathsf T}$ với $\mu_1 \ge \mu_2 \ge \dots \ge 0$ và các $u_j$ trực chuẩn. **Phân tích thành phần chính hạch** cho điểm $i$ điểm số $t_{ij} = \sqrt{\mu_j} \, u_{ij}$ trên thành phần $j$, với mỗi $j$ có $\mu_j > 0$.
 :::
 
+::: lean def:krn-kpca
+:::
+
 ::: proposition prop:krn-centring (Các thành phần chính trong không gian đặc trưng)
 1. $(K_c)_{il} = \langle \tilde\varphi_i, \tilde\varphi_l \rangle$, nên $K_c$ nửa xác định dương.
 2. Với $\mu_j > 0$, đặt $v_j = \mu_j^{-1/2} \sum_i u_{ij} \tilde\varphi_i$. Các $v_j$ trực chuẩn, $\sum_i \langle \tilde\varphi_i, v_j \rangle \tilde\varphi_i = \mu_j v_j$, và $\langle \tilde\varphi_i, v_j \rangle = t_{ij}$.
@@ -25,6 +28,9 @@ Cho $K$ là ma trận Gram của $x_1, \dots, x_n$, và cho $K_c = J K J$. Viế
 Với phần 1, khai triển $\langle \varphi(x_i) - \bar\varphi, \varphi(x_l) - \bar\varphi \rangle$. Nó bằng $K_{il} - r_i - r_l + r$, với các trung bình hàng $r_i = \frac1n \sum_s K_{is}$ và trung bình $r$ của chúng, và đây chính là phần tử $(J K J)_{il}$. Ma trận Gram của các vectơ là nửa xác định dương theo phần 1 của @prop:krn-closure.
 
 Với phần 2, đặt $T c = \sum_i c_i \tilde\varphi_i$ với $c \in \mathbb{R}^n$, và cho $T^{\mathsf T} v$ là vectơ có các phần tử $\langle \tilde\varphi_i, v \rangle$. Phần 1 nói rằng $T^{\mathsf T} T = K_c$, và $v_j = \mu_j^{-1/2} T u_j$. Khi đó $\langle v_j, v_l \rangle = (\mu_j \mu_l)^{-1/2} u_j^{\mathsf T} K_c u_l$, bằng 1 nếu $j = l$ và bằng 0 trong các trường hợp còn lại. Tiếp theo, $T^{\mathsf T} v_j = \mu_j^{-1/2} K_c u_j = \sqrt{\mu_j} \, u_j$, chính là vectơ các điểm số. Cuối cùng $\sum_i \langle \tilde\varphi_i, v_j \rangle \tilde\varphi_i = T T^{\mathsf T} v_j = \sqrt{\mu_j} \, T u_j = \mu_j v_j$.
+:::
+
+::: lean prop:krn-centring
 :::
 
 Vậy $v_j$ là một vectơ riêng của ánh xạ $v \mapsto \sum_i \langle \tilde\varphi_i, v \rangle \tilde\varphi_i$, ánh xạ này bằng $n$ lần hiệp phương sai của các đặc trưng đã quy tâm, ứng với trị riêng $\mu_j$. Đây là phân tích thành phần chính trong không gian đặc trưng, như trong @alg:eym-pca, được tính mà không cần đến các đặc trưng. Tổng các phương sai là $\operatorname{tr} K_c / n$, và thành phần $j$ giải thích tỉ lệ $\mu_j / \operatorname{tr} K_c$. Một điểm mới $x$ nhận điểm số $\langle \varphi(x) - \bar\varphi, v_j \rangle$, một tổ hợp của các số $k(x, x_i)$.

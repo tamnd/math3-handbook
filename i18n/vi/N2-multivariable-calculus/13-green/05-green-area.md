@@ -1,7 +1,7 @@
 ---
 title: Diện tích bằng một tích phân đường
 source: content/N2-multivariable-calculus/13-green/05-green-area.md
-source_hash: "a4368463"
+source_hash: "abec0b9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Với $a = b = r$, đây là diện tích $\pi r^2$ của một hình tròn.
 
 Với một đa giác, tích phân đường trở thành một tổng hữu hạn. Cho các đỉnh của một đa giác là $\mathbf{p}_1 = (x_1, y_1), \dots, \mathbf{p}_n = (x_n, y_n)$, theo thứ tự ngược chiều kim đồng hồ, và đặt $\mathbf{p}_{n+1} = \mathbf{p}_1$.
 
-::: proposition prop:shoelace (Công thức dây giày)
+::: proposition prop:shoelace (Công thức dây giày) {lean="none: chứng minh cần định lý Green tổng quát cho một đa giác, mà thư viện này chưa phát biểu"}
 Nếu biên của đa giác là một đường cong đóng đơn, thì
 $$ \operatorname{area} = \frac{1}{2} \sum_{i=1}^{n} \big( x_i \, y_{i+1} - x_{i+1} \, y_i \big) . $$ {#eq:green-shoelace}
 :::

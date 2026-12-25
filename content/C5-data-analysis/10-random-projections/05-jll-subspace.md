@@ -11,6 +11,9 @@ Let $V$ be a subspace of $\mathbb{R}^n$ and $0 < \varepsilon < 1$. An $m \times 
 $$ (1 - \varepsilon) \lVert v \rVert^2 \le \lVert S v \rVert^2 \le (1 + \varepsilon) \lVert v \rVert^2 \quad \text{for every } v \in V . $$ {#eq:jll-embedding}
 :::
 
+::: lean def:jll-subspace-embedding
+:::
+
 Let the columns of an $n \times d$ matrix $U$ be an orthonormal basis of $V$. Each $v \in V$ is $Uc$ with $\lVert v \rVert = \lVert c \rVert$, so @eq:jll-embedding bounds the Rayleigh quotients of $U^{\mathsf T} S^{\mathsf T} S U$. By @thm:rayleigh, it holds exactly when the singular values of $SU$ lie in $[\sqrt{1 - \varepsilon}, \sqrt{1 + \varepsilon}]$, or when
 $$ \lVert U^{\mathsf T} S^{\mathsf T} S U - I \rVert \le \varepsilon . $$ {#eq:jll-embedding-norm}
 
@@ -28,6 +31,9 @@ Let $d \ge 1$ and $\rho > 0$. The sphere $S^{d-1}$ has a $\rho$-net $T \subseteq
 Call $T \subseteq S^{d-1}$ separated when $\lVert t - t' \rVert \ge \rho$ for all distinct $t, t' \in T$. Then the open balls $B(t, \rho/2)$ with $t \in T$ are disjoint, by the triangle inequality, and they lie in $B(0, 1 + \rho/2)$. A ball of radius $r$ has the volume $c_d r^d$, and
 $$ \lvert T \rvert \, c_d \Big( \frac{\rho}{2} \Big)^d \le c_d \Big( 1 + \frac{\rho}{2} \Big)^d , \qquad \text{so} \qquad \lvert T \rvert \le \Big( 1 + \frac{2}{\rho} \Big)^d . $$
 Add points of the sphere one at a time while the set stays separated. By the bound this stops, with a separated set $T$ to which no point can be added. Then each $y \in S^{d-1}$ has $\lVert y - t \rVert < \rho$ for some $t \in T$, so $T$ is a $\rho$-net.
+:::
+
+::: lean thm:jll-net
 :::
 
 @fig:jll-net shows a net of the circle.
@@ -51,9 +57,12 @@ $$ y^{\mathsf T} A y - t^{\mathsf T} A t = (y - t)^{\mathsf T} A y + t^{\mathsf 
 and each term has the absolute value at most $\lVert y - t \rVert \, \lVert A \rVert \le \frac14 \lVert A \rVert$. So $\lVert A \rVert = \lvert y^{\mathsf T} A y \rvert \le \lvert t^{\mathsf T} A t \rvert + \frac12 \lVert A \rVert$, which gives the bound.
 :::
 
+::: lean lem:jll-net-norm
+:::
+
 ## Random matrices embed subspaces
 
-::: theorem thm:jll-subspace (Gaussian subspace embeddings)
+::: theorem thm:jll-subspace (Gaussian subspace embeddings) {lean="none: the proof applies the chi-squared tail bound thm:jll-chi-squared at each point of a net, and Mathlib has no chi-squared law"}
 Let $V$ be a subspace of $\mathbb{R}^n$ of dimension $d$, let $0 < \varepsilon < 1$ and $0 < \delta < 1$, and let
 $$ m \ge \frac{24}{\varepsilon^2} \Big( d \ln 9 + \ln \frac{2}{\delta} \Big) . $$ {#eq:jll-subspace-rows}
 Let $G$ be an $m \times n$ matrix of independent standard normal entries, and let $S = G/\sqrt{m}$. Then with probability at least $1 - \delta$, $S$ is an $\varepsilon$-subspace embedding for $V$.

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D1-discrete-mathematics/14-ramsey/summary.md
-source_hash: "59672b8c"
+source_hash: "6208151d"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,4 +21,4 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $R(s, t)$ | số Ramsey R(s, t), số n nhỏ nhất sao cho mọi cách tô màu các cạnh của K_n bằng đỏ và xanh đều có một K_s đỏ hoặc một K_t xanh | @sec:ramsey-numbers |
+| $R(s, t)$ | số Ramsey $R(s, t)$, số $n$ nhỏ nhất sao cho mọi cách tô màu các cạnh của $K_n$ bằng đỏ và xanh đều có một $K_s$ đỏ hoặc một $K_t$ xanh | @sec:ramsey-numbers |

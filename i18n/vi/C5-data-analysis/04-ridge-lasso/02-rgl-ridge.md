@@ -1,7 +1,7 @@
 ---
 title: "Hồi quy ridge"
 source: content/C5-data-analysis/04-ridge-lasso/02-rgl-ridge.md
-source_hash: "cef59bf4"
+source_hash: "bae21a21"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Bình phương tối thiểu với $p$ cột độc lập khớp $p$ tham số, 
 **Số bậc tự do hiệu dụng** của hồi quy ridge với trọng số $\lambda \ge 0$ là $\operatorname{df}(\lambda) = \operatorname{tr} H_\lambda$.
 :::
 
+::: lean def:rgl-effective-df
+:::
+
 ::: theorem thm:rgl-effective-df (Số bậc tự do của hồi quy ridge)
 Cho $X$ có hạng $p$. Khi đó
 $$ \operatorname{df}(\lambda) = \sum_{j=1}^p \frac{d_j^2}{d_j^2 + \lambda} . $$ {#eq:rgl-df}
@@ -50,6 +53,9 @@ Vậy $\operatorname{df}(0) = p$, hàm $\operatorname{df}$ giảm ngặt trên $
 Từ $X = UDV^{\mathsf T}$ và $V^{\mathsf T} V = V V^{\mathsf T} = I$ ta được $X^{\mathsf T} X + \lambda I = V (D^2 + \lambda I) V^{\mathsf T}$. Nghịch đảo của nó là $V (D^2 + \lambda I)^{-1} V^{\mathsf T}$, nên
 $$ H_\lambda = U D V^{\mathsf T} V (D^2 + \lambda I)^{-1} V^{\mathsf T} V D U^{\mathsf T} = U \operatorname{diag}\Big( \frac{d_j^2}{d_j^2 + \lambda} \Big) U^{\mathsf T} . $$
 Vết thỏa mãn $\operatorname{tr}(AB) = \operatorname{tr}(BA)$, và $U^{\mathsf T} U = I$. Vậy $\operatorname{tr} H_\lambda$ là vết của ma trận đường chéo, chính là @eq:rgl-df. Mỗi số hạng bằng 1 tại $\lambda = 0$ vì $d_j > 0$. Mỗi số hạng giảm ngặt theo $\lambda$ và tiến về 0, và tổng cũng vậy.
+:::
+
+::: lean thm:rgl-effective-df
 :::
 
 Vậy trọng số $\lambda$ đưa mô hình từ bình phương tối thiểu với $p$ tham số đến dự đoán hằng $\bar y$ không có tham số nào. @fig:rgl-ridge-path vẽ các hệ số ridge theo $\operatorname{df}(\lambda)$ thay cho $\lambda$. Thang này không phụ thuộc vào đơn vị của $\lambda$. Trên các mẫu rượu vang $\operatorname{df}(100) = 9.24$, $\operatorname{df}(224) = 8.07$ và $\operatorname{df}(1000) = 4.99$.
@@ -78,9 +84,12 @@ Cho $\lambda > 0$.
 $$ \lVert y - Xb \rVert^2 + \lambda \lVert b \rVert^2 < \lVert y - X\hat\beta_\lambda \rVert^2 + \lambda t^2 , $$
 và vế phải là hàm mục tiêu có phạt tại $\hat\beta_\lambda$. Điều này mâu thuẫn với tính cực tiểu của $\hat\beta_\lambda$.
 
-2. Mật độ hậu nghiệm tỉ lệ với hàm hợp lý nhân với tiên nghiệm. Sai khác một hằng số, logarit của nó là
+2. Mật độ hậu nghiệm tỉ lệ với hàm hợp lý nhân với tiên nghiệm. Sai khác một hằng số, lôgarit của nó là
 $$ -\frac{1}{2\sigma^2} \lVert y - Xb \rVert^2 - \frac{1}{2\tau^2} \lVert b \rVert^2 = -\frac{1}{2\sigma^2} \Big( \lVert y - Xb \rVert^2 + \lambda \lVert b \rVert^2 \Big) . $$
 Khai triển biểu thức trong ngoặc: nó bằng $b^{\mathsf T} (X^{\mathsf T} X + \lambda I) b - 2 b^{\mathsf T} X^{\mathsf T} y + \lVert y \rVert^2$. Bổ sung thành bình phương với $M = X^{\mathsf T} X + \lambda I$. Biểu thức trong ngoặc bằng $(b - \hat\beta_\lambda)^{\mathsf T} M (b - \hat\beta_\lambda)$ cộng với một số hạng không chứa $b$. Vậy phân phối hậu nghiệm là $N(\hat\beta_\lambda, \sigma^2 M^{-1})$. Một mật độ chuẩn có trung bình tại điểm cực đại của nó.
+:::
+
+::: lean prop:rgl-ridge-prior
 :::
 
 Một phương sai tiên nghiệm $\tau^2$ lớn nghĩa là một niềm tin yếu rằng các hệ số nhỏ, và nó cho một $\lambda$ nhỏ. @exr:rgl-prior-lasso tìm tiên nghiệm cho ra lasso.

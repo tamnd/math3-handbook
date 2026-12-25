@@ -1,7 +1,7 @@
 ---
 title: "FISTA"
 source: content/C4-optimization/10-proximal-methods/05-prox-fista.md
-source_hash: "8ec410ac"
+source_hash: "e2c2f57d"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ x_{k+1} = \operatorname{prox}_{g/L} \Big( y_k - \frac1L \nabla f(y_k) \Big) ,
 
 Tên này viết tắt của thuật toán co rút và lấy ngưỡng lặp nhanh (fast iterative shrinkage-thresholding algorithm). Với $g = 0$ nó là @eq:nest-agd. Với lasso, dòng đầu là bước @eq:prox-ista lấy tại $y_k$. Vậy một bước của FISTA tốn cùng các tích với $A$ và $A^{\mathsf T}$ như một bước của ISTA, cộng thêm $O(n)$ cho động lượng.
 
-::: theorem thm:prox-fista-rate (Tốc độ của FISTA)
+::: theorem thm:prox-fista-rate (Tốc độ của FISTA) {lean="none: Mathlib không có tốc độ hội tụ cho các phương pháp tăng tốc"}
 Cho $f$ lồi và L-trơn, cho $g$ chính thường, lồi và đóng, và cho $x^*$ cực tiểu hóa $F = f + g$. Khi đó các điểm lặp của @eq:prox-fista thỏa mãn, với $k \ge 1$,
 $$ F(x_k) - F^* \le \frac{2L \lVert x_0 - x^* \rVert^2}{(k + 1)^2} . $$ {#eq:prox-fista-rate}
 :::
@@ -30,7 +30,7 @@ Theo cận dưới của @thm:nest-lower-convex, vì $g = 0$ thuộc lớp này,
 
 Giống phương pháp Nesterov, FISTA không phải là một phương pháp giảm: các giá trị $F(x_k)$ có thể tăng lên. Khởi động lại thích nghi (@alg:nest-restart) bỏ động lượng ở mỗi bước mà giá trị tăng.
 
-::: algorithm alg:prox-fista (FISTA với khởi động lại thích nghi)
+::: algorithm alg:prox-fista (FISTA với khởi động lại thích nghi) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, toán tử $\operatorname{prox}_{\lambda g}$, hằng số $L$, một điểm xuất phát $x_0$ và một số bước $n$.
 1. đặt $x = y = x_0$ và $t = 1$
 2. với $k = 0, 1, \dots, n - 1$:
@@ -67,7 +67,7 @@ Cho $A$ là một ma trận cỡ $50 \times 200$ với các phần tử ngẫu n
 @fig:prox-ista-fista so sánh ba phương pháp từ $x_0 = 0$. Cả ba đều nằm xa bên dưới các cận của chúng. Cuối cùng ISTA hội tụ tuyến tính. Gần nghiệm, các điểm lặp của nó giữ cùng $25$ phần tử khác không, $25$ cột của $A$ ứng với chúng độc lập tuyến tính, và do đó $f$ lồi mạnh trên các tọa độ này. FISTA nhanh hơn nhưng không dùng tính lồi mạnh đó, và sai số của nó dao động. Khởi động lại xóa các con sóng và giữ được tốc độ (`TestLassoCounts`).
 
 ::: figure fig:prox-ista-fista {fig=c4-prox-ista-fista width=1}
-Sai số $F(x_k) - F^*$ trên lasso với $200$ biến và $50$ phương trình, từ $x_0 = 0$ với bước $1/L$, trên thang logarit theo $k$. Các đường gạch là các cận $L \lVert x^* \rVert^2/(2k)$ của @thm:prox-gradient-rate và $2L \lVert x^* \rVert^2/(k + 1)^2$ của @thm:prox-fista-rate. Các dấu chấm đánh dấu $k$ đầu tiên có sai số dưới $10^{-6}$ (đường chấm): $k = 602$ cho ISTA, $139$ cho FISTA và $80$ cho FISTA với khởi động lại. FISTA lên xuống thành từng đợt sóng. Lần khởi động lại đầu tiên xảy ra ở bước từ $x_{51}$ đến $x_{52}$, và phương pháp có khởi động lại đạt $10^{-12}$ tại $k = 151$.
+Sai số $F(x_k) - F^*$ trên lasso với $200$ biến và $50$ phương trình, từ $x_0 = 0$ với bước $1/L$, trên thang lôgarit theo $k$. Các đường gạch là các cận $L \lVert x^* \rVert^2/(2k)$ của @thm:prox-gradient-rate và $2L \lVert x^* \rVert^2/(k + 1)^2$ của @thm:prox-fista-rate. Các dấu chấm đánh dấu $k$ đầu tiên có sai số dưới $10^{-6}$ (đường chấm): $k = 602$ cho ISTA, $139$ cho FISTA và $80$ cho FISTA với khởi động lại. FISTA lên xuống thành từng đợt sóng. Lần khởi động lại đầu tiên xảy ra ở bước từ $x_{51}$ đến $x_{52}$, và phương pháp có khởi động lại đạt $10^{-12}$ tại $k = 151$.
 :::
 
 Trọng số có ảnh hưởng. Với $\lambda = 0.05 \lambda_{\max}$ ba phương pháp cần $880$, $155$ và $97$ bước, và với $\lambda = 0.2 \lambda_{\max}$ chúng cần $193$, $80$ và $58$. Ở đây một trọng số nhỏ hơn làm cả ba phương pháp chậm hơn, và @exr:prox-lasso-counts tìm lý do.

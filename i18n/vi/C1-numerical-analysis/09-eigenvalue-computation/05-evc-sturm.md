@@ -1,7 +1,7 @@
 ---
 title: Ma trận ba đường chéo đối xứng, dãy Sturm và phương pháp Jacobi
 source: content/C1-numerical-analysis/09-eigenvalue-computation/05-evc-sturm.md
-source_hash: "980d515d"
+source_hash: "829861b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,14 @@ $$ q_0 = 1 , \qquad q_1 = a_1 - x , \qquad q_i = (a_i - x) \, q_{i - 1} - b_{i -
 [Số đếm Sturm]{.idx} $\nu(x)$ là số lần đổi dấu trong dãy.
 :::
 
+::: lean def:evc-sturm
+:::
+
 Hệ thức truy hồi đến từ việc khai triển $\det(T_i - xI)$ theo hàng cuối của nó. Nó có cùng dạng với hệ thức truy hồi ba số hạng của các đa thức trực giao (@eq:bap-three-term), và đây không phải là ngẫu nhiên, như Mục 6 chỉ ra. Trong dấu phẩy động, ta không tính các $q_i$, vì chúng bị tràn số. Ta tính các tỉ số $d_i = q_i / q_{i - 1}$, chúng là các phần tử trụ của phép khử Gauss trên $T - xI$:
 $$ d_1 = a_1 - x , \qquad d_i = a_i - x - \frac{b_{i - 1}^{2}}{d_{i - 1}} . $$
 Dãy đổi dấu từ $q_{i - 1}$ sang $q_i$ đúng khi $d_i < 0$, nên $\nu(x)$ là số phần tử trụ âm.
 
-::: theorem thm:evc-sturm-count (Số đếm Sturm)
+::: theorem thm:evc-sturm-count (Số đếm Sturm) {lean="none: chứng minh cần định lý xen kẽ Cauchy cho các ma trận con chính góc, mà Mathlib không có"}
 Cho $T$ là ma trận ba đường chéo đối xứng thực, và cho $x$ là một số thực với $q_i(x) \ne 0$ với $i = 1, \dots, n$. Khi đó $\nu(x)$ là số trị riêng của $T$ nhỏ hơn $x$.
 :::
 
@@ -81,7 +84,7 @@ for p := 0; p < n-1; p++ {
 
 Một phép quay sau lấp đầy các phần tử mà một phép quay trước đã làm bằng không, nên phương pháp không kết thúc. Thước đo tiến triển là $\operatorname{off}(A)$, chuẩn Frobenius của phần ngoài đường chéo.
 
-::: proposition prop:evc-jacobi-off (Tiến triển của một phép quay Jacobi)
+::: proposition prop:evc-jacobi-off (Tiến triển của một phép quay Jacobi) {lean="none: thư viện này chưa có phép quay Jacobi dưới dạng ma trận, và chứng minh là một phép tính dài"}
 Một phép quay làm $a_{pq}$ bằng không cho $\operatorname{off}(A')^{2} = \operatorname{off}(A)^{2} - 2 a_{pq}^{2}$. Nếu $\lvert a_{pq} \rvert$ là phần tử ngoài đường chéo lớn nhất, thì
 $$ \operatorname{off}(A')^{2} \le \Bigl( 1 - \frac{2}{n (n - 1)} \Bigr) \operatorname{off}(A)^{2} . $$ {#eq:evc-jacobi-off}
 :::

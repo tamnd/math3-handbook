@@ -1,5 +1,5 @@
 title: Localization
-budget: 28
+budget: 26
 concepts: [ring-localization, total-ring-of-fractions, extended-ideal, contracted-ideal, local-property, module-annihilator, module-support, residue-field-of-prime, ring-map-fibre]
 figures: [a7-lclz-opening, a7-lclz-z-p, a7-lclz-away, a7-lclz-at-prime, a7-lclz-correspondence, a7-lclz-support, a7-lclz-gaussian-fibres, a7-lclz-hyperbola, a7-lclz-nakayama, a7-lclz-local-global]
 sources: [krull1938, chevalley1943, zariskisamuel1958, atiyahmacdonald1969, eisenbud1995, matsumura1986, mathlib2026]

@@ -8,13 +8,16 @@ F2 showed that $\mathsf{Q}$ decides each bounded sentence (@prop:pa-delta-zero-a
 A **$\Sigma_1$ formula** of $\mathcal{L}_A$ is a formula $\exists y_1 \cdots \exists y_n \, \varphi$ with $\varphi$ bounded (@def:pa-delta-zero). A $\Pi_1$ formula is one of the form $\forall y_1 \cdots \forall y_n \, \varphi$ with $\varphi$ bounded. A relation $R \subseteq \mathbb{N}^k$ is $\Sigma_1$ when a $\Sigma_1$ formula defines it in $\mathfrak{N}$.
 :::
 
+::: lean def:ginc-sigma-one
+:::
+
 The negation of a $\Sigma_1$ formula is equivalent to a $\Pi_1$ formula. The formula $\exists a \, \exists b \, (x = a \cdot a + b \cdot b)$ defines the sums of two squares. It is $\Sigma_1$, and also equivalent to a bounded formula, since $a$ and $b$ are at most $x$. The formula $\exists x \, (x \cdot x = \overline{49})$ is a $\Sigma_1$ sentence. @fig:ginc-sigma-one checks its instances $x = 0, 1, 2, \dots$ until the witness $7$.
 
 ::: figure fig:ginc-sigma-one {fig=f5-ginc-sigma-one width=1.0}
 A $\Sigma_1$ sentence is checked by a search. For $\exists x \, (x \cdot x = \overline{49})$ the bounded part $x \cdot x = \overline{49}$ is decided for $x = 0, 1, 2, \dots$, and the search stops at the witness $7$. For $\exists x \, (x \cdot x = \overline{50})$ it never stops.
 :::
 
-::: theorem thm:ginc-sigma-one-complete ($\Sigma_1$-completeness)
+::: theorem thm:ginc-sigma-one-complete ($\Sigma_1$-completeness) {lean="none: Mathlib has no proof system for first order logic"}
 Every $\Sigma_1$ sentence that is true in $\mathfrak{N}$ is provable in $\mathsf{Q}$.
 :::
 

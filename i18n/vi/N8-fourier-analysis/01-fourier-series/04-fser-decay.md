@@ -1,7 +1,7 @@
 ---
 title: "Độ trơn và sự giảm dần"
 source: content/N8-fourier-analysis/01-fourier-series/04-fser-decay.md
-source_hash: "1303204c"
+source_hash: "dcd9130e"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,11 +22,14 @@ $$ \int_{t_{j-1}}^{t_j} f'(\theta) e^{-i n \theta} \, d\theta = \Big[ f(\theta) 
 Cộng theo $j$. Vì $f$ liên tục, các số hạng biên triệt tiêu dần, chỉ còn $f(\pi) e^{-i n \pi} - f(-\pi) e^{i n \pi}$. Số này bằng $0$, vì $e^{-i n \pi} = e^{i n \pi}$ và $f(\pi) = f(-\pi)$. Chia cho $2\pi$.
 :::
 
+::: lean prop:fser-derivative
+:::
+
 ::: pitfall
 Quy tắc này cần tính liên tục trên $\mathbb{T}$, không chỉ trên $(-\pi, \pi)$. Sóng răng cưa có $f' = 1$ trên $(-\pi, \pi)$, nên $\widehat{f'}(n) = 0$ với $n \ne 0$. Nhưng $i n \hat f(n) = i n (-1)^n i / n = (-1)^{n+1}$. Quy tắc thất bại vì sóng răng cưa có bước nhảy tại $\pi$, nên các số hạng biên trong chứng minh không triệt tiêu.
 :::
 
-::: proposition prop:fser-decay (Độ trơn cho sự giảm dần)
+::: proposition prop:fser-decay (Độ trơn cho sự giảm dần) {lean="none: the coefficients of a piecewise C1 derivative; Mathlib has the derivative rule only for smooth periodic functions and no piecewise C1 functions"}
 Cho $k \ge 1$, và cho $f \in C^{k-1}(\mathbb{T})$ với $f^{(k-1)}$ là $C^1$ từng khúc. Khi đó $\widehat{f^{(k)}}(n) = (i n)^k \hat f(n)$, và với $n \ne 0$
 $$ |\hat f(n)| \le \frac{\lVert f^{(k)} \rVert_1}{|n|^k} . $$ {#eq:fser-decay}
 Hơn nữa $\sum_n |n|^{2k} |\hat f(n)|^2 \le \lVert f^{(k)} \rVert_2^2$, nên $|n|^k \hat f(n) \to 0$ khi $|n| \to \infty$.
@@ -49,7 +52,7 @@ Với sóng vuông, $J = 2$ tại $0$ và $J = -2$ tại $\pi$, và $f' = 0$. V�
 Theo bổ đề Riemann-Lebesgue của mục sau, tích phân trong @eq:fser-jumps dần tới $0$. Vậy một bước nhảy duy nhất $J \ne 0$ cho $|n \hat f(n)| \to |J| / 2\pi$, và các hệ số có cấp đúng bằng $1/n$. @fig:fser-coefficients so sánh ba tốc độ: một bước nhảy, một góc, và một hàm có đạo hàm mọi cấp.
 
 ::: figure fig:fser-coefficients {fig=n8-fser-coefficients width=0.6}
-Các độ lớn $|\hat f(n)|$ trên thang logarit. Sóng vuông có $2/(\pi n)$ với $n$ lẻ (chấm đặc, hệ số góc $-1$). Sóng tam giác có $2/(\pi n^2)$ với $n$ lẻ (chấm rỗng, hệ số góc $-2$). Hàm trơn $e^{\cos \theta}$ có các hệ số $0.565$, $0.136$, $0.0222$, $0.00274$, $0.000271$ và $0.0000225$ với $n = 1, \dots, 6$, giảm nhanh hơn mọi lũy thừa của $n$.
+Các độ lớn $|\hat f(n)|$ trên thang lôgarit. Sóng vuông có $2/(\pi n)$ với $n$ lẻ (chấm đặc, hệ số góc $-1$). Sóng tam giác có $2/(\pi n^2)$ với $n$ lẻ (chấm rỗng, hệ số góc $-2$). Hàm trơn $e^{\cos \theta}$ có các hệ số $0.565$, $0.136$, $0.0222$, $0.00274$, $0.000271$ và $0.0000225$ với $n = 1, \dots, 6$, giảm nhanh hơn mọi lũy thừa của $n$.
 :::
 
 Vì $e^{\cos \theta}$ là $C^k$ với mọi $k$, @eq:fser-decay chặn các hệ số của nó bởi một hằng số nhân $|n|^{-k}$ với mọi $k$.
@@ -58,7 +61,7 @@ Vì $e^{\cos \theta}$ là $C^k$ với mọi $k$, @eq:fser-decay chặn các hệ
 
 Cận @eq:fser-decay với $k = 1$ cần một hàm liên tục. Các hàm có [[bounded-variation|biến phân bị chặn]] (@def:bv-bounded-variation) có thể có bước nhảy, và các hệ số của chúng vẫn có cấp $1/n$.
 
-::: proposition prop:fser-bounded-variation (Các hệ số của một hàm có biến phân bị chặn)
+::: proposition prop:fser-bounded-variation (Các hệ số của một hàm có biến phân bị chặn) {lean="none: Mathlib has no bound on Fourier coefficients by the variation of a function"}
 Cho $f$ có biến phân bị chặn $V$ trên $[-\pi, \pi]$. Khi đó với $n \ne 0$
 $$ |\hat f(n)| \le \frac{V}{\pi |n|} . $$ {#eq:fser-bv}
 :::

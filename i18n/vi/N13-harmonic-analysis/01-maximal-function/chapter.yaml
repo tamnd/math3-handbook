@@ -1,0 +1,9 @@
+title: "Hàm cực đại Hardy-Littlewood"
+budget: 34
+concepts: [dyadic-cube, dyadic-maximal-function, distribution-function-measurable, weak-lp-space, strong-type-operator, rising-sun-lemma, besicovitch-covering-theorem, strong-maximal-function, radial-majorant, nontangential-limit]
+figures: [n13-hmx-opening, n13-hmx-dyadic, n13-hmx-distribution, n13-hmx-shifted, n13-hmx-rising-sun, n13-hmx-besicovitch, n13-hmx-weights, n13-hmx-strong, n13-hmx-cone]
+sources: [stein1970, stein1993, duoandikoetxea2001, grafakos2014, hardylittlewood1930, rieszf1932, wiener1939, jessen1935, besicovitch1945, stein1969, feffermanstein1971, stein1976, stein1982, melas2003, mattila1995, mathlib2026]
+source: content/N13-harmonic-analysis/01-maximal-function/chapter.yaml
+source_hash: "9ed77a4b"
+translator: agent
+reviewed_by: ""

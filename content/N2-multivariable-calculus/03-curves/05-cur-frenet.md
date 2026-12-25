@@ -14,6 +14,9 @@ $$ \mathbf{T} = \boldsymbol{\beta}' , \qquad \mathbf{N} = \frac{\mathbf{T}'}{\ka
 all taken at $s$. The vector $\mathbf{N}$ is the [principal normal]{.idx} and $\mathbf{B}$ is the [binormal]{.idx}.
 :::
 
+::: lean def:frenet-frame
+:::
+
 The vectors $\mathbf{T}$ and $\mathbf{N}$ are unit vectors and orthogonal. By @prop:cross-orthogonal, $\mathbf{B}$ is orthogonal to both, and $\lVert \mathbf{B} \rVert^2 = \lVert \mathbf{T} \rVert^2 \lVert \mathbf{N} \rVert^2 - (\mathbf{T} \cdot \mathbf{N})^2 = 1$. So the Frenet frame is an orthonormal basis of $\mathbb{R}^3$ at each point, with the same orientation as the standard basis. The vectors $\mathbf{T}$ and $\mathbf{N}$ span the [osculating plane]{.idx}, the plane that contains the osculating circle. For a regular curve with any parameter, the Frenet frame at $t$ is the frame of its reparametrization by arc length at $s(t)$.
 
 The frame needs $\kappa > 0$. On a piece of a line, $\mathbf{T}' = \mathbf{0}$ and no direction is the normal one.
@@ -27,6 +30,9 @@ So $\mathbf{B}'$ is orthogonal to $\mathbf{T}$. It is also orthogonal to $\mathb
 ::: definition def:torsion (Torsion)
 The **torsion** of $\boldsymbol{\beta}$ at $s$ is the number $\tau(s)$ with
 $$ \mathbf{B}'(s) = -\tau(s) \, \mathbf{N}(s) . $$
+:::
+
+::: lean def:torsion
 :::
 
 The minus sign makes the torsion of a helix that turns like a common screw positive, as @ex:cur-helix-frenet shows. Unlike the curvature, the torsion has a sign. A curve and its mirror image have torsions of opposite signs.
@@ -65,7 +71,7 @@ Two turns of the helix $(\cos t, \sin t, 0.25\,t)$ with its Frenet frame at thre
 
 The torsion measures how a curve leaves a plane. The next proposition makes this exact in one direction, and @exr:cur-planar-torsion asks for the other.
 
-::: proposition prop:cur-torsion-zero-planar (Zero torsion gives a plane curve)
+::: proposition prop:cur-torsion-zero-planar (Zero torsion gives a plane curve) {lean="none: the proof needs the second and third Frenet equations, which this library has not stated yet"}
 Let $\boldsymbol{\beta}$ be a unit speed curve in $\mathbb{R}^3$ of class $C^3$ on an interval, with $\kappa > 0$ and $\tau = 0$ at each point. Then $\boldsymbol{\beta}$ lies in a plane.
 :::
 

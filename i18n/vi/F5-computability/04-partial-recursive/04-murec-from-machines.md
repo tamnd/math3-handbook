@@ -1,7 +1,7 @@
 ---
 title: "Các máy đều đệ quy"
 source: content/F5-computability/04-partial-recursive/04-murec-from-machines.md
-source_hash: "372fa2b4"
+source_hash: "7388f879"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cấu hình đầu tiên $(1; 0, 1, 0, 0)$ của chương trình Add của Chư�
 
 Một bước thay đổi một hoặc hai phần tử: số $\ell$ của lệnh tiếp theo, và có thể một thanh ghi. Việc thay đổi một phần tử của một dãy đã mã hóa là đệ quy nguyên thủy. Cho $\operatorname{set}(z, i, a)$ là mã của dãy $z$ với phần tử thứ $i$ được thay bởi $a$, với $1 \le i \le \operatorname{lh}(z)$.
 
-::: lemma lem:murec-set (Thay đổi một phần tử)
+::: lemma lem:murec-set (Thay đổi một phần tử) {lean="none: chứng minh cần phép mã hóa cấu hình bằng lũy thừa của số nguyên tố, mà thư viện này chưa phát biểu"}
 Hàm $\operatorname{set}$ là đệ quy nguyên thủy.
 :::
 
@@ -30,7 +30,7 @@ $$ \operatorname{set}(z, i, a) = \mu w \le \operatorname{rep}(v, n) \, [\, \oper
 một phép cực tiểu hóa bị chặn của một vị từ đệ quy nguyên thủy (@thm:prec-closure, @prop:prec-coding). Phép tìm kiếm tìm ra mã, vì đúng một dãy có các phần tử này và mã của nó nằm dưới cận.
 :::
 
-::: theorem thm:murec-step-primitive (Một bước là đệ quy nguyên thủy)
+::: theorem thm:murec-step-primitive (Một bước là đệ quy nguyên thủy) {lean="none: chứng minh cần phép mã hóa cấu hình bằng lũy thừa của số nguyên tố, mà thư viện này chưa phát biểu"}
 Với mỗi $k \ge 1$ có các hàm đệ quy nguyên thủy $\operatorname{init}_k(e, x)$ và $\operatorname{step}(e, c)$ và một vị từ đệ quy nguyên thủy $\operatorname{Halt}(e, c)$ sao cho, với mọi chương trình $P_e$ và mọi đầu vào $x \in \mathbb{N}^k$:
 
 1. $\operatorname{init}_k(e, x)$ là mã của cấu hình đầu tiên $(1; 0, x_1, \dots, x_k, 0, \dots, 0)$ của lần chạy của $P_e$ trên $x$;
@@ -56,7 +56,7 @@ với $\operatorname{rep}$ lấy từ chứng minh của @lem:murec-set.
 
 Một lần chạy dừng $c_0, c_1, \dots, c_t$ là một dãy hữu hạn các cấu hình, nên nó cũng có một mã: mã của dãy các mã của các cấu hình của nó.
 
-::: definition def:murec-t-predicate (Vị từ T của Kleene)
+::: definition def:murec-t-predicate (Vị từ T của Kleene) {lean="none: định nghĩa dùng phép mã hóa các lần chạy của máy thanh ghi, mà thư viện này chưa phát biểu"}
 Với $k \ge 1$, **vị từ T của Kleene** $T_k(e, x, s)$, với $e, s \in \mathbb{N}$ và $x \in \mathbb{N}^k$, đúng khi
 $$ s = \operatorname{code}(\ulcorner c_0 \urcorner, \ulcorner c_1 \urcorner, \dots, \ulcorner c_t \urcorner), $$
 trong đó $c_0, c_1, \dots, c_t$ là lần chạy của $P_e$ trên $x$ và $c_t$ là cấu hình dừng đầu tiên của nó. *Hàm đầu ra* là $U(s) = \operatorname{entry}(\operatorname{entry}(s, \operatorname{lh}(s)), 2)$, nội dung của $R_0$ trong cấu hình cuối cùng được mã hóa trong $s$.
@@ -131,7 +131,7 @@ func U(s *big.Int) int {
 Lần chạy của Add trên đầu vào $1, 0$: sáu cấu hình, từ $(1; 0, 1, 0, 0)$ tới cấu hình dừng $(7; 1, 0, 0, 0)$, với các mã $7\,502$, $2\,413$, $3\,318$, $3\,159$, $3\,399$ và $3\,648$. Mã $s$ của lần chạy là mã của sáu số này, một số có $210$ chữ số. $T_2(e, (1, 0), s)$ kiểm tra mã đầu tiên với $\operatorname{init}_2$, mỗi mũi tên với $\operatorname{step}$, và rằng chỉ cấu hình cuối cùng dừng. $U(s) = 1$ đọc $R_0$ trong mã cuối cùng.
 :::
 
-::: theorem thm:murec-normal-form (Dạng chuẩn Kleene)
+::: theorem thm:murec-normal-form (Dạng chuẩn Kleene) {lean="none: chứng minh cần vị từ T của Kleene, mà thư viện này chưa phát biểu"}
 Với mỗi $k \ge 1$, vị từ $T_k$ và hàm $U$ là đệ quy nguyên thủy, và với mọi $e$ và mọi $x \in \mathbb{N}^k$
 $$ \varphi^{(k)}_e(x) \simeq U(\mu s \, [\, T_k(e, x, s) \,]). $$ {#eq:murec-normal-form}
 Đặc biệt, mọi hàm tính được đều là đệ quy bộ phận.
@@ -159,6 +159,9 @@ Mọi hàm đệ quy bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{
 
 ::: proof
 Theo @thm:murec-recursive-computable, $f = \varphi^{(k)}_e$ với một $e$ nào đó. Theo @thm:murec-normal-form, $f(x) \simeq U(\mu s \, [\, T_k(e, x, s) \,])$. Lấy $g(x, s) = \overline{\operatorname{sg}}(\chi_{T_k}(e, x, s))$ và $u = U$; cả hai đều đệ quy nguyên thủy, và các hạng thức của chúng không có $\operatorname{Mu}$. Nếu $f$ toàn phần thì lần chạy dừng trên mọi $x$ và phép tìm kiếm dừng.
+:::
+
+::: lean prop:murec-one-mu
 :::
 
 Một hạng thức có thể dùng nhiều phép tìm kiếm, lồng vào nhau và lồng trong các phép đệ quy. @prop:murec-one-mu nói rằng tất cả chúng có thể được đổi thành một phép tìm kiếm ở ngoài cùng, với cái giá là dịch hạng thức thành một chương trình và tìm kiếm lần chạy.

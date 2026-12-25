@@ -39,6 +39,9 @@ $$ \pi(i) \, P(i, j) = \pi(j) \, P(j, i) \quad \text{for all states } i, j . $$ 
 A chain is **reversible** if it has a law $\pi$ that satisfies @eq:markov-detailed-balance.
 :::
 
+::: lean def:reversible-chain
+:::
+
 ::: proposition prop:detailed-balance-stationary (Detailed balance gives a stationary law)
 If $\pi$ satisfies detailed balance for $P$, then $\pi$ is stationary. Moreover, the chain started from $\pi$ looks the same forward and backward in time: for each $n$, the path $(X_n, X_{n-1}, \dots, X_0)$ has the same law as $(X_0, X_1, \dots, X_n)$.
 :::
@@ -47,6 +50,9 @@ If $\pi$ satisfies detailed balance for $P$, then $\pi$ is stationary. Moreover,
 Add @eq:markov-detailed-balance over $i$: $\sum_i \pi(i) P(i, j) = \pi(j) \sum_i P(j, i) = \pi(j)$, since the row of $j$ adds up to 1. For the second claim, by @eq:markov-path and detailed balance applied to one factor at a time,
 $$ \pi(i_0) P(i_0, i_1) \cdots P(i_{n-1}, i_n) = P(i_1, i_0) \, \pi(i_1) P(i_1, i_2) \cdots P(i_{n-1}, i_n) = \cdots = \pi(i_n) P(i_n, i_{n-1}) \cdots P(i_1, i_0) . $$
 The left side is the probability that $X_0, \dots, X_n$ is the path $i_0, \dots, i_n$, and the right side is the probability that it is the reversed path $i_n, \dots, i_0$.
+:::
+
+::: lean prop:detailed-balance-stationary
 :::
 
 In words, @eq:markov-detailed-balance says that in the stationary state the flow from $i$ to $j$ equals the flow from $j$ to $i$, for each pair. The Ehrenfest chain is reversible: $\binom{M}{k} 2^{-M} \frac{M - k}{M} = \binom{M}{k+1} 2^{-M} \frac{k + 1}{M}$, which is the second identity of @ex:markov-ehrenfest-stationary. Each chain that moves only between neighbouring integers, like the gambler's ruin, has this form.

@@ -12,7 +12,7 @@ A map of the circle of degree $2$. (a) The graph of a lift $\theta \mapsto f(\th
 
 Let $M$ and $N$ be compact connected oriented manifolds of dimension $n \ge 1$ without boundary, and let $F \colon M \to N$ be smooth. By @thm:drc-top-cohomology, the integrals identify $H^n(M)$ and $H^n(N)$ with $\mathbb{R}$. Then $F^* \colon H^n(N) \to H^n(M)$ is a linear map $\mathbb{R} \to \mathbb{R}$, that is, the multiplication by a number.
 
-::: definition def:drc-degree (Degree)
+::: definition def:drc-degree (Degree) {lean="none: the definition uses the integral of a form over a manifold, which this library has not defined yet"}
 The **degree of a smooth map** $F \colon M \to N$ as above is the real number $\deg F$ with
 $$ \int_M F^*\omega = \deg F \int_N \omega \quad \text{for each } n\text{-form } \omega \text{ on } N . $$ {#eq:drc-degree}
 :::
@@ -21,7 +21,7 @@ The definition uses part 1 of @thm:drc-top-cohomology, including the step that w
 
 ## The signed count
 
-::: proposition prop:drc-degree-count (Degree as a count)
+::: proposition prop:drc-degree-count (Degree as a count) {lean="none: the statement uses the degree of a smooth map, which this library has not defined yet"}
 Let $q \in N$ be a regular value of $F$. Then $F^{-1}(q)$ is finite, and
 $$ \deg F = \sum_{p \in F^{-1}(q)} \operatorname{sign} \det dF_p , $$ {#eq:drc-degree-count}
 where the sign is $+1$ if $dF_p$ maps positive bases to positive bases and $-1$ otherwise. In particular $\deg F$ is an integer, and $\deg F = 0$ if $F$ is not onto.
@@ -78,7 +78,7 @@ The same chart is used on both sides of $F$, so its own sign cancels, and the si
 
 ## The antipodal map and the hairy ball
 
-::: proposition prop:drc-antipodal (The antipodal map)
+::: proposition prop:drc-antipodal (The antipodal map) {lean="none: the statement uses the degree of a smooth map, which this library has not defined yet"}
 The antipodal map $a(x) = -x$ of $S^n$ has the degree $(-1)^{n+1}$.
 :::
 
@@ -86,7 +86,7 @@ The antipodal map $a(x) = -x$ of $S^n$ has the degree $(-1)^{n+1}$.
 The reflection $r_i$ that changes the sign of the coordinate $x^i$ is a diffeomorphism of $S^n$ that reverses the orientation. Take the regular value $q$ with $q^i > 0$ and its one preimage $r_i(q)$. So $\deg r_i = -1$. Since $a = r_1 \circ \dots \circ r_{n+1}$, the product rule gives $\deg a = (-1)^{n+1}$.
 :::
 
-::: proposition prop:drc-hairy-ball (Hairy ball theorem)
+::: proposition prop:drc-hairy-ball (Hairy ball theorem) {lean="none: Mathlib has no hairy ball theorem"}
 The sphere $S^n$ has a vector field without zeros if and only if $n$ is odd.
 :::
 
@@ -110,6 +110,9 @@ Each complex polynomial $p(z) = z^n + c_{n-1} z^{n-1} + \dots + c_0$ with $n \ge
 
 ::: proof
 For $t \in \mathbb{R}$ let $p_t(z) = z^n + t(c_{n-1} z^{n-1} + \dots + c_0)$, with $p_t(\infty) = \infty$. In the chart $u = 1/z$ near $\infty$ on both sides, $p_t$ is $u \mapsto u^n / (1 + t c_{n-1} u + \dots + t c_0 u^n)$, which is smooth in $(u, t)$ near $u = 0$. So $(z, t) \mapsto p_t(z)$ is a smooth homotopy of maps of $S^2$ from $z^n$ to $p$, and $\deg p = n \ge 1$. If $p$ had no root, it would miss the value $0$, and its degree would be $0$ by @prop:drc-degree-count.
+:::
+
+::: lean prop:drc-fundamental-algebra
 :::
 
 The second application is the Gauss map. Let $M \subset \mathbb{R}^{n+1}$ be a compact connected hypersurface with the outward normal $N \colon M \to S^n$ (@thm:stk-jordan-brouwer). The pullback of the volume form of $S^n$ by $N$ is the Gauss-Kronecker curvature $K$ times the volume form of $M$. So @eq:drc-degree gives

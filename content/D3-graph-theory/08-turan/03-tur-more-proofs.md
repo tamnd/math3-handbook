@@ -11,6 +11,9 @@ Every graph $G$ satisfies
 $$ \alpha(G) \ge \sum_{v} \frac{1}{\deg v + 1} . $$
 :::
 
+::: lean thm:tur-caro-wei
+:::
+
 The sum on the right is the **Caro-Wei bound** of $G$. For $K_n$ it is $n \cdot \frac{1}{n} = 1$, and for a graph with no edges it is $n$; both are exact.
 
 ::: proof
@@ -64,6 +67,9 @@ $$ n^2 \le \sum_v \frac{1}{\deg v + 1} \cdot \sum_v (\deg v + 1) = \sum_v \frac{
 Divide by $n(d+1)$ and use @thm:tur-caro-wei.
 :::
 
+::: lean cor:tur-independence
+:::
+
 ## Turán from Caro-Wei
 
 Let $G$ have $n$ vertices, $m$ edges and no $K_{r+1}$. Its complement $\overline{G}$ has $\alpha(\overline{G}) = \omega(G) \le r$. The average degree of $\overline{G}$ is $n - 1 - d$, where $d = 2m/n$ is the average degree of $G$. By @cor:tur-independence,
@@ -78,7 +84,7 @@ consider the quadratic form
 $$ f(x) = \sum_{uv \in E} x_u x_v = \tfrac{1}{2}\, x^{\mathsf{T}} A x . $$
 Think of $x$ as a way to share a unit of weight among the vertices; then $f(x)$ is the weight that the edges collect.
 
-::: theorem thm:tur-motzkin-straus (The Motzkin-Straus theorem)
+::: theorem thm:tur-motzkin-straus (The Motzkin-Straus theorem) {lean="none: an optimization over the simplex; the proof is long"}
 For every graph $G$ with at least one vertex,
 $$ \max_{x \in \Delta} f(x) = \frac{1}{2}\left(1 - \frac{1}{\omega(G)}\right) . $$
 :::

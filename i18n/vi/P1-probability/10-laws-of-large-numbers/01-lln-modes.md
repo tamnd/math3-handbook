@@ -1,7 +1,7 @@
 ---
 title: Ba kiểu hội tụ
 source: content/P1-probability/10-laws-of-large-numbers/01-lln-modes.md
-source_hash: "e4b4b668"
+source_hash: "39803435"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \mathbb{P}(|X_n - X| > \varepsilon) \to 0 \quad \text{khi } n \to \infty . $$
 Ta viết $X_n \xrightarrow{\mathbb{P}} X$.
 :::
 
+::: lean def:convergence-in-probability
+:::
+
 Cho $X_n$ có phân phối đều trên $[0, \frac1n]$. Khi đó $\mathbb{P}(|X_n - 0| > \varepsilon) = 0$ ngay khi $\frac1n \le \varepsilon$, nên $X_n \xrightarrow{\mathbb{P}} 0$. Cho $X_n$ bằng $n$ với xác suất $\frac1n$ và bằng 0 trong trường hợp khác. Khi đó $\mathbb{P}(|X_n| > \varepsilon) \le \frac1n$, nên lại có $X_n \xrightarrow{\mathbb{P}} 0$, mặc dù $\mathbb{E}[X_n] = 1$ với mọi $n$. Hội tụ theo xác suất không nói gì về các kỳ vọng: một giá trị lớn với xác suất nhỏ không ảnh hưởng đến nó.
 
 ## Hội tụ hầu chắc chắn
@@ -28,6 +31,9 @@ Kiểu thứ hai xét cả dãy $X_1(\omega), X_2(\omega), \ldots$ với một k
 Cho $X, X_1, X_2, \ldots$ là các biến ngẫu nhiên trên cùng một không gian xác suất. Dãy **hội tụ hầu chắc chắn** về $X$ khi
 $$ \mathbb{P}\big(\{\omega : X_n(\omega) \to X(\omega)\}\big) = 1 . $$
 Ta viết $X_n \to X$ h.c.c., hoặc $X_n \xrightarrow{\text{h.c.c.}} X$.
+:::
+
+::: lean def:almost-sure-convergence
 :::
 
 Tập trong định nghĩa là một biến cố. Theo định nghĩa của giới hạn, $X_n(\omega) \to X(\omega)$ khi với mọi $k \ge 1$ có một $N$ sao cho $|X_n(\omega) - X(\omega)| \le \frac1k$ với mọi $n \ge N$. Vậy
@@ -44,6 +50,9 @@ Kiểu thứ ba chỉ so sánh các phân phối. Nó không cần các biến n
 Cho $X, X_1, X_2, \ldots$ là các biến ngẫu nhiên với các hàm phân phối $F, F_1, F_2, \ldots$. Dãy **hội tụ theo phân phối** về $X$ khi
 $$ F_n(x) \to F(x) \quad \text{với mọi } x \text{ mà tại đó } F \text{ liên tục.} $$
 Ta viết $X_n \xrightarrow{d} X$.
+:::
+
+::: lean def:convergence-in-distribution
 :::
 
 Vì sao chỉ tại các điểm liên tục? Cho $X_n = \frac1n$ và $X = 0$, là các hằng số. Mọi khái niệm hội tụ hợp lý đều phải cho $X_n \to X$. Nhưng $F_n(0) = \mathbb{P}(\frac1n \le 0) = 0$ với mọi $n$, trong khi $F(0) = 1$. Điểm 0 là một bước nhảy của $F$, và định nghĩa bỏ qua nó. Tại mọi $x \ne 0$, ta có $F_n(x) \to F(x)$. Chương 11 nghiên cứu sâu hội tụ theo phân phối, vì định lý giới hạn trung tâm là một khẳng định thuộc loại này.
@@ -71,6 +80,9 @@ $$ F_n(x) \le F(x + \varepsilon) + \mathbb{P}(|X_n - X| > \varepsilon) . $$
 Tương tự, nếu $X \le x - \varepsilon$ thì $X_n \le x$ hoặc $|X_n - X| > \varepsilon$, nên $F(x - \varepsilon) \le F_n(x) + \mathbb{P}(|X_n - X| > \varepsilon)$. Cho $n \to \infty$. Xác suất của một sai số lớn tiến tới 0, và
 $$ F(x - \varepsilon) \le \liminf_n F_n(x) \le \limsup_n F_n(x) \le F(x + \varepsilon) . $$
 Bây giờ cho $\varepsilon \to 0$. Vì $F$ liên tục tại $x$, cả hai đầu đều tiến tới $F(x)$, và do đó $F_n(x) \to F(x)$.
+:::
+
+::: lean prop:lln-probability-implies-distribution
 :::
 
 Các chiều ngược lại sai. @fig:lln-modes cho thấy các phép kéo theo và các ví dụ chặn đường quay lại.
@@ -101,6 +113,9 @@ Cho $X, X_1, X_2, \ldots$ là các biến ngẫu nhiên trên cùng một không
 
 ::: proof
 Cố định $k \ge 1$, và cho $B_k$ là biến cố $|X_n - X| > \frac1k$ với vô hạn $n$. Theo bổ đề thứ nhất của Borel và Cantelli (@thm:borel-cantelli-first), $\mathbb{P}(B_k) = 0$. Cho $B = \bigcup_k B_k$. Theo cận hợp (@thm:union-bound), $\mathbb{P}(B) \le \sum_k \mathbb{P}(B_k) = 0$. Nếu $\omega \notin B$ thì với mỗi $k$ chỉ có hữu hạn $n$ thỏa mãn $|X_n(\omega) - X(\omega)| > \frac1k$. Vậy $X_n(\omega) \to X(\omega)$, và điều này đúng bên ngoài một biến cố có xác suất 0.
+:::
+
+::: lean lem:lln-fast-convergence
 :::
 
 ::: pitfall pit:lln-same-space (Hai biến trên cùng một không gian)

@@ -22,7 +22,7 @@ Over $\mathbb{Q}$ the corner entry is $-2$. Modulo $3$ it is $1$, and then $[y, 
 The maps $x$ and $y$ for $p = 3$ on the basis $e_0, e_1, e_2$, placed on a circle. The arrows of $x$ go once around the circle, and $y$ multiplies $e_i$ by $i$. The bracket $[y, x]$ sends $e_i$ to $(i + 1 - i)e_{i+1}$ for $i = 0, 1$, and $e_2$ to $(0 - 2)e_0 = e_0$, since $-2 = 1$ modulo $3$. So $[y, x] = x$.
 :::
 
-::: proposition prop:nsol-char-p (A solvable algebra with no common eigenvector)
+::: proposition prop:nsol-char-p (A solvable algebra with no common eigenvector) {lean="none: an explicit example in characteristic p; Mathlib has no such example"}
 Let $k$ be a field of characteristic $p > 0$, and let $x$ and $y$ be the maps above on $V = k^p$. Then $[y, x] = x$, so the span $L$ of $x$ and $y$ is a solvable subalgebra of $\mathfrak{gl}(V)$ of dimension $2$. But $x$ and $y$ have no common eigenvector.
 :::
 
@@ -36,7 +36,7 @@ The proof of @thm:nsol-lie breaks in the lemma. Here $K = [L, L] = kx$. Since $x
 
 The Go function `CommonEigenvectorsMod` tries all lines of $\mathbb{F}_p^p$ for $p = 2, 3, 5, 7$. It finds $p$ eigenlines of $y$, one eigenline of $x$, and no common one.
 
-Over $\mathbb{R}$ the eigenvalues may fail to exist. The rotations
+Over $\mathbb{R}$ the eigenvalues may fail to exist. The real multiples of the quarter turn $J$
 
 $$
 L = \mathbb{R} J, \qquad J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix},

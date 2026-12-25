@@ -1,7 +1,7 @@
 ---
 title: Các đa thức bất khả quy
 source: content/A5-galois-theory/05-finite-fields/06-ffld-irreducible.md
-source_hash: "ebbff3eb"
+source_hash: "6f8b01c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,9 +22,12 @@ Theo @prop:ffld-roots-xq, $x^{p^n} - x$ là tích của $x - a$ trên $a \in \ma
 Ngược lại, cho $g$ bất khả quy monic bậc $d$ chia hết $n$. Khi đó $\mathbb{F}_p[x]/(g)$ là một trường có $p^d$ phần tử. Lớp của $x$ thỏa $x^{p^d} = x$ ở đó, nên $g$ chia hết $x^{p^d} - x$. Và $x^{p^d} - x$ chia hết $x^{p^n} - x$, như trong chứng minh của @thm:ffld-subfields. Vậy $g$ có mặt trong tích.
 :::
 
+::: lean thm:ffld-factor-xq
+:::
+
 So sánh bậc cho công thức Gauss $\sum_{d \mid n} d\,N_p(d) = p^n$ của @thm:irrt-count, trong đó $N_p(d)$ là số các đa thức bất khả quy monic bậc $d$. Nghịch đảo Möbius giải nó:
 $$ N_p(n) = \frac{1}{n} \sum_{d \mid n} \mu(d)\, p^{n/d} . $$
-Ở đây $\mu$ là hàm Möbius: $\mu(d) = 0$ khi $d$ có một nhân tử chính phương khác 1, và $\mu(d) = (-1)^k$ khi $d$ là tích của $k$ số nguyên tố phân biệt. Với $p = 2$ và $n = 10$, các ước có $\mu(d) \neq 0$ là 1, 2, 5 và 10, nên $N_2(10) = (2^{10} - 2^5 - 2^2 + 2)/10 = 99$. Với $p = 3$ và $n = 5$, $N_3(5) = (3^5 - 3)/5 = 48$. Số hạng chính $p^n/n$ chiếm ưu thế, và @fig:ffld-irreducible-count cho thấy các số hạng khác mờ đi nhanh đến mức nào.
+Ở đây $\mu$ là hàm Möbius: $\mu(d) = 0$ khi $d$ có một ước chính phương khác 1, và $\mu(d) = (-1)^k$ khi $d$ là tích của $k$ số nguyên tố phân biệt. Với $p = 2$ và $n = 10$, các ước có $\mu(d) \neq 0$ là 1, 2, 5 và 10, nên $N_2(10) = (2^{10} - 2^5 - 2^2 + 2)/10 = 99$. Với $p = 3$ và $n = 5$, $N_3(5) = (3^5 - 3)/5 = 48$. Số hạng chính $p^n/n$ chiếm ưu thế, và @fig:ffld-irreducible-count cho thấy các số hạng khác mờ đi nhanh đến mức nào.
 
 ::: figure fig:ffld-irreducible-count {fig=a5-ffld-irreducible-count width=0.95}
 Số $N_2(n)$ các đa thức bất khả quy monic bậc $n$ trên $\mathbb{F}_2$, với $n = 1, \dots, 20$. Trái: $\log_2 N_2(n)$ dưới dạng các chấm, so với đường cong $\log_2(2^n/n)$. Phải: tỉ số $nN_2(n)/2^n$, bằng $1/2$ tại $n = 2$ và dần tới 1. Chẳng hạn $N_2(10) = 99$ và $N_2(20) = 52377$.
@@ -55,6 +58,9 @@ Cho $f \in \mathbb{F}_p[x]$ monic bậc $n \geq 1$. Khi đó $f$ bất khả quy
 Cho $f$ bất khả quy. Điều kiện 1 đúng theo @thm:ffld-factor-xq. Với điều kiện 2, ước chung lớn nhất chia hết $f$, nên nó bằng 1 hoặc $f$. Nếu nó bằng $f$ thì $f$ chia hết $x^{p^{n/\ell}} - x$, và theo định lý, $n$ chia hết $n/\ell$. Điều đó không thể xảy ra.
 
 Ngược lại, cho các điều kiện 1 và 2 đúng. Theo điều kiện 1 và định lý, $f$ là một tích của các đa thức bất khả quy phân biệt có bậc chia hết $n$. Giả sử một trong số chúng, $g$, có bậc $d < n$. Khi đó $n/d > 1$ có một ước nguyên tố $\ell$, và $d$ chia hết $n/\ell$. Vậy $g$ chia hết $x^{p^{n/\ell}} - x$ và $f$, trái với điều kiện 2. Vậy mọi nhân tử có bậc $n$, và $f$ bất khả quy.
+:::
+
+::: lean prop:ffld-rabin
 :::
 
 ::: algorithm alg:ffld-rabin (Phép thử Rabin cho tính bất khả quy)

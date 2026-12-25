@@ -1,7 +1,7 @@
 ---
 title: Đại số trên một đơn tử
 source: content/F6-category-theory/08-monads/03-mnd-algebras.md
-source_hash: "b6377511"
+source_hash: "b0f62857"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một phần tử của $T(X)$ là một biểu thức hình thức theo các ph
 Cho $(T, \eta, \mu)$ là một đơn tử trên $\mathcal{C}$. Một **đại số** trên $T$ là một cặp $(X, a)$ gồm một vật $X$ và một cấu xạ $a \colon T(X) \to X$, gọi là ánh xạ cấu trúc, sao cho
 $$ a \circ \eta_X = 1_X , \qquad a \circ \mu_X = a \circ T(a) . $$
 Một cấu xạ đại số $f \colon (X, a) \to (Y, b)$ là một cấu xạ $f \colon X \to Y$ với $f \circ a = b \circ T(f)$.
+:::
+
+::: lean def:mnd-algebra
 :::
 
 Luật thứ nhất nói rằng tính giá trị của một phần tử đơn lẻ thì được lại chính phần tử đó. Luật thứ hai nói rằng ta có thể tính giá trị một biểu thức lồng nhau theo hai cách: làm phẳng nó bằng $\mu_X$ rồi tính giá trị, hoặc tính giá trị các biểu thức bên trong rồi đến biểu thức bên ngoài. @fig:mnd-algebra lần theo cả hai luật cho phép cộng trên $\mathbb{Z}/3\mathbb{Z}$.
@@ -43,6 +46,9 @@ Với $n \ge 1$, lấy $L = [[x_1, \dots, x_{n-1}], [x_n]]$. Luật cho $a([x_1,
 Cho $f \colon (X, a) \to (Y, b)$ là một cấu xạ đại số. Phương trình $f \circ a = b \circ T(f)$ tại $[\,]$ và tại $[x, y]$ cho $f(e) = e$ và $f(x y) = f(x) f(y)$. Ngược lại, một đồng cấu vị nhóm bảo toàn tích của $n$ phần tử, nên $f(a(w)) = b(T(f)(w))$ với mỗi danh sách $w$.
 :::
 
+::: lean thm:mnd-list-monoids
+:::
+
 Vậy phạm trù các đại số trên đơn tử danh sách là phạm trù $\mathsf{Mon}$ các vị nhóm, sai khác một đẳng cấu phạm trù. Sau đây là ba ví dụ.
 
 1. $\mathbb{Z}/3\mathbb{Z}$ với phép cộng cho ánh xạ cấu trúc của @fig:mnd-algebra.
@@ -55,7 +61,7 @@ Với đơn tử tập lũy thừa, luật kết hợp của một đại số $
 $$ a\Bigl(\bigcup \mathcal{A}\Bigr) = a(\{a(A) : A \in \mathcal{A}\}) $$
 với mỗi tập $\mathcal{A}$ gồm các tập con của $X$. Luật đơn vị có dạng $a(\{x\}) = x$.
 
-::: proposition prop:mnd-power-set-algebras (Đại số tập lũy thừa là dàn đầy đủ)
+::: proposition prop:mnd-power-set-algebras (Đại số tập lũy thừa là dàn đầy đủ) {lean="none: thứ tự sinh từ ánh xạ đại số, các cận trên nhỏ nhất, chiều ngược lại và các cấu xạ đều cần một lập luận riêng với luật kết hợp trên các họ tập hợp, tổng cộng hơn 150 dòng"}
 Cho $(X, a)$ là một đại số trên đơn tử tập lũy thừa. Đặt $x \le y$ khi $a(\{x, y\}) = y$. Khi đó $\le$ là một thứ tự bộ phận trên $X$, và $a(A)$ là cận trên nhỏ nhất của $A$, nên $X$ là một dàn đầy đủ. Ngược lại, mỗi dàn đầy đủ với $a(A) = \sup A$ là một đại số. Các cấu xạ đại số là các ánh xạ bảo toàn mọi cận trên nhỏ nhất.
 :::
 
@@ -83,6 +89,9 @@ Với một đơn tử trên các tập hữu hạn, gói `monad` liệt kê cá
 3. | tính bảng của $T(a) \colon T(T(X)) \to T(X)$
 4. | nếu $a(\mu_X(s)) = a(T(a)(s))$ với mỗi $s \in T(T(X))$, ghi lại $a$
 5. trả về các ánh xạ đã ghi lại
+:::
+
+::: lean alg:mnd-algebras
 :::
 
 Có nhiều nhất $n^{t - n}$ cách chọn ở bước 2, và mỗi cách tốn $O(|T(T(X))|)$ bước. Với đơn tử maybe trên $3$ điểm, thuật toán tìm ra $3$ cách chọn điểm gốc. Với đơn tử tập lũy thừa trên $2$ điểm, nó tìm ra $2$ thứ tự biến tập thành một xích. Với $\mathbb{Z}/2 \times -$ trên $3$ điểm, nó tìm ra $4$ tác động của $\mathbb{Z}/2$ lên một tập $3$ phần tử. Đơn tử danh sách là vô hạn, nên hàm `ListAlgebras` dùng các danh sách có độ dài không quá $3$, và trên $2$ điểm nó tìm ra $4$ vị nhóm. Sau đây là phép thử của bước 4.

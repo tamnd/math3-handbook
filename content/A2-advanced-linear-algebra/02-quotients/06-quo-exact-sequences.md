@@ -10,6 +10,9 @@ $$ V_0 \xrightarrow{f_1} V_1 \xrightarrow{f_2} V_2 \to \cdots \xrightarrow{f_n} 
 is an **exact sequence** if $\operatorname{im} f_i = \ker f_{i+1}$ for each $i$ from 1 to $n - 1$. A **short exact sequence** is an exact sequence $0 \to U \xrightarrow{f} V \xrightarrow{g} W \to 0$.
 :::
 
+::: lean def:quo-exact-sequence
+:::
+
 In a short exact sequence the unlabelled maps are zero maps. Exactness at $U$ says $\ker f = 0$, so $f$ is one to one. Exactness at $W$ says $\operatorname{im} g = W$, so $g$ is onto. Exactness at $V$ says $\operatorname{im} f = \ker g$. So $V$ contains a copy $f(U)$ of $U$, and by @thm:quo-first-isomorphism the quotient $V/f(U)$ is a copy of $W$.
 
 ::: example ex:quo-ses-quotient (The quotient sequence)
@@ -43,6 +46,9 @@ If $0 \to U \to V \to W \to 0$ is exact and $V$ is finite-dimensional, then $\di
 
 ::: proof
 By @prop:quo-split, $V = f(U) \oplus s(W)$, and $f$ and $s$ are one to one, so the dimensions add (@thm:dimension-of-sum).
+:::
+
+::: lean cor:quo-alternating-sum
 :::
 
 @fig:quo-exact-bars draws the corollary as bars of lengths 2, 5 and 3. For a longer exact sequence $0 \to V_1 \to \cdots \to V_n \to 0$ of finite-dimensional spaces the rule becomes $\sum_i (-1)^i \dim V_i = 0$ (@exr:quo-alternating-proof). Rank-nullity is the case $0 \to \ker T \to V \to \operatorname{im} T \to 0$.

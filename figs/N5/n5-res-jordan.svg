@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.43pt" height="111.67pt" viewBox="0 0 205.43 111.67">
 <!-- figure n5-res-jordan from figs/N5/n5-res-jordan.py, function jordan; fig:res-jordan -->
-<metadata id="m3-figure">{"name": "n5-res-jordan", "source": "figs/N5/n5-res-jordan.py", "function": "jordan", "labels": ["fig:res-jordan"], "sha256": "a13e700097e82a3a00aa416911fc3ee3f0a7165a049be7b032104fa1568be762", "alt": "The graph of sin t for t from 0 to pi, and below it two straight segments, from (0, 0) to (pi/2, 1) and from (pi/2, 1) to (pi, 0). The thin region between the graph and the segments is shaded, and a short vertical line marks its widest point near t = 0.88."}</metadata>
+<metadata id="m3-figure">{"name": "n5-res-jordan", "source": "figs/N5/n5-res-jordan.py", "function": "jordan", "labels": ["fig:res-jordan"], "sha256": "0f53d017337d0546285b6693452c3a0dedc4e571c84a1de16f74e8b22536c352", "alt": "The graph of sin theta for theta from 0 to pi, and below it two straight segments, from (0, 0) to (pi/2, 1) and from (pi/2, 1) to (pi, 0). The thin region between the graph and the segments is shaded, and a short vertical line marks its widest point near theta = 0.88."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

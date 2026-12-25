@@ -8,7 +8,7 @@ D1 stated Brooks's theorem (@thm:brooks): a connected graph $G$ that is neither 
 
 In a $\Delta$-regular graph, the last vertex $x$ of any order has $\Delta$ colored neighbours, so two of them must share a color. Lovász's idea is to color two nonadjacent neighbours $y$ and $z$ of $x$ first, both with color 1. The other vertices follow by decreasing distance from $x$ in $G - y - z$, which must be connected.
 
-::: lemma lem:vcol-lovasz-triple (Lovász's triple)
+::: lemma lem:vcol-lovasz-triple (Lovász's triple) {lean="none: needs 2-connectivity and a long case split"}
 Let $G$ be a 2-connected $\Delta$-regular graph with $\Delta \ge 3$ that is not complete. Then $G$ has a vertex $x$ with two neighbours $y$ and $z$ such that $y$ and $z$ are not adjacent and $G - y - z$ is connected.
 :::
 
@@ -20,7 +20,7 @@ Now suppose that $\kappa(G) = 2$. Then some vertex $x$ has the property that $G 
 The vertices $y$ and $z$ are not adjacent, because an edge between them would lie in one block of $G - x$, and $y$ and $z$ lie in different blocks and are not cut vertices. The graph $B_1 - y$ is connected and contains $c_1$, since $B_1$ is 2-connected, and in the same way $B_2 - z$ is connected and contains $c_2$. So removing $y$ and $z$ from $G - x$ leaves a connected graph. Last, $x$ has degree $\Delta \ge 3$, so it has a neighbour other than $y$ and $z$, and $G - y - z$ is connected.
 :::
 
-::: theorem thm:vcol-brooks (Brooks's theorem)
+::: theorem thm:vcol-brooks (Brooks's theorem) {lean="none: Brooks's theorem is not in Mathlib; the proof is long"}
 Let $G$ be a connected graph that is neither a complete graph nor an odd cycle. Then $\chi(G) \le \Delta(G)$.
 :::
 

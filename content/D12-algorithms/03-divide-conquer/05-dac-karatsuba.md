@@ -62,6 +62,9 @@ With $s = 1$, @alg:dac-karatsuba makes exactly $3^k = n^{\log_2 3}$ digit produc
 The algorithm is correct by strong induction on $n$, from the identity for the middle term. Let $K(n)$ be the number of digit products for $n = 2^k$. Then $K(1) = 1$ and $K(2^k) = 3K(2^{k-1})$, so $K(2^k) = 3^k$, and $3^k = 2^{k \log_2 3} = n^{\log_2 3}$. For every $n$, the steps satisfy $T(n) = T(\lfloor n/2 \rfloor) + 2T(\lceil n/2 \rceil) + \Theta(n)$, since the sums, the differences and the shifts take $\Theta(n)$ steps. This is an Akra-Bazzi recurrence with ceilings and $\sum_i a_i b_i^p = 3 \cdot 2^{-p}$. So $p = \log_2 3$, and the integral of @thm:dac-akra-bazzi is bounded, as in @ex:dac-master-case.
 :::
 
+::: lean thm:dac-karatsuba
+:::
+
 @fig:dac-karatsuba compares the two counts. At $n = 1024$ the school method makes 1,048,576 digit products and Karatsuba's method 59,049, about 18 times fewer. Each call also does additions, and these make the true cost larger than the count of products. In the Go package with $s = 32$, the method beats the school method from about 256 digits in base $10^4$.
 
 ::: figure fig:dac-karatsuba {fig=d12-dac-karatsuba width=0.7}
@@ -75,7 +78,7 @@ A. L. Toom split each number into three parts in 1963 [@knuth1997, Section 4.3.3
 A. Schönhage and V. Strassen multiplied in 1971 with $O(n \log n \log \log n)$ bit operations [@schonhage1971]. Their method uses the fast Fourier transform of @sec:dac-fft. D. Harvey and J. van der Hoeven reached $O(n \log n)$ bit operations in 2021 [@harvey2021]. @fig:dac-multiplication-history shows the exponents by year.
 
 ::: figure fig:dac-multiplication-history {fig=d12-dac-multiplication-history width=0.8}
-The exponent of the best known method to multiply two numbers of $n$ digits, by year. It is 2 for the school method, $\log_2 3$ for Karatsuba (1962) and $\log_3 5$ for Toom (1963). It is 1 with the factors $\log n \log \log n$ (1971) and $\log n$ (2021). The dashed curve shows the exponents $\log_k(2k - 1)$ of Toom's splitting into $k$ parts, which is drawn without dates.
+The exponent of the best known method to multiply two numbers of $n$ digits, by year up to 2021. It is 2 for the school method, $\log_2 3$ for Karatsuba (1962) and $\log_3 5$ for Toom (1963). It is 1 with the factors $\log n \log \log n$ (1971) and $\log n$ (2021). The dashed curve shows the exponents $\log_k(2k - 1)$ of Toom's splitting into $k$ parts, which is drawn without dates.
 :::
 
 ::: check chk:dac-karatsuba

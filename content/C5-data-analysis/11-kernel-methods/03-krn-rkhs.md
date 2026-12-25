@@ -17,6 +17,9 @@ Let $\mathcal{H}$ be a vector space of functions $\mathcal{X} \to \mathbb{R}$ wi
 A space with a reproducing kernel is a **reproducing kernel Hilbert space**, or RKHS. Rule 2 is the **reproducing property**.
 :::
 
+::: lean def:krn-rkhs
+:::
+
 Rule 2 applied to $f = k(\cdot, y)$ gives $k(x, y) = \langle k(\cdot, y), k(\cdot, x) \rangle_{\mathcal{H}}$. So $k$ is a positive definite kernel, by part 1 of @prop:krn-closure, with the feature map $\varphi(x) = k(\cdot, x)$ into $\mathcal{H}$.
 
 For the linear kernel $\langle x, y \rangle$ on $\mathbb{R}^p$, the space is the set of the linear functions $f_w(x) = \langle w, x \rangle$ with $\langle f_w, f_v \rangle_{\mathcal{H}} = \langle w, v \rangle$. It is complete, as $\mathbb{R}^p$ is, it contains $k(\cdot, x) = f_x$, and $\langle f_w, f_x \rangle_{\mathcal{H}} = \langle w, x \rangle = f_w(x)$. So the norm of a linear function is the length of its weight vector, the quantity that the support vector machine of C4 minimizes.
@@ -31,6 +34,9 @@ So if $\lVert f_m - f \rVert_{\mathcal{H}} \to 0$, then $f_m(x) \to f(x)$ at eac
 
 ::: proof
 By the reproducing property and the Cauchy-Schwarz inequality (@thm:orth-cauchy-schwarz), $|f(x)| = |\langle f, k(\cdot, x) \rangle_{\mathcal{H}}| \le \lVert f \rVert_{\mathcal{H}} \lVert k(\cdot, x) \rVert_{\mathcal{H}}$, and $\lVert k(\cdot, x) \rVert_{\mathcal{H}}^2 = k(x, x)$. In the same way $f(x) - f(y) = \langle f, k(\cdot, x) - k(\cdot, y) \rangle_{\mathcal{H}}$, and the squared norm of $k(\cdot, x) - k(\cdot, y)$ is $k(x, x) + k(y, y) - 2 k(x, y)$. The last claim is the first bound applied to $f_m - f$.
+:::
+
+::: lean prop:krn-evaluation
 :::
 
 For the Gaussian kernel the second bound reads $|f(x) - f(y)| \le \lVert f \rVert_{\mathcal{H}} \sqrt{2 - 2 k(x, y)}$. A function of small norm changes little between points at distance well below $\sigma$. A penalty on the norm is therefore a penalty on roughness at the scale $\sigma$, and @sec:krn-representer uses it so.
@@ -59,13 +65,16 @@ $$ \tfrac14 \lVert h_m - h_l \rVert^2 = \tfrac12 \lVert g - h_m \rVert^2 + \tfra
 which tends to 0. So $h_m$ converges to some $h \in \mathcal{H}_k$ with $\lVert g - h \rVert = d$. For $u \in \mathcal{H}_k$ and real $t$, $\lVert g - h - t u \rVert^2 \ge d^2$, so $\langle g - h, u \rangle_{\mathcal{G}} = 0$. With $u = k(\cdot, x)$ this gives $(g - h)(x) = 0$ for each $x$. So $g = h \in \mathcal{H}_k$, and $\mathcal{G} = \mathcal{H}_k$.
 :::
 
+::: lean thm:krn-moore-aronszajn
+:::
+
 The theorem answers the question of @sec:krn-opening. A function $k$ is an inner product of some feature map exactly when it is a positive definite kernel, and $\varphi(x) = k(\cdot, x) \in \mathcal{H}_k$ is a feature map for it.
 
 ## Mercer's theorem
 
 On a compact interval a continuous kernel has a feature map made of eigenfunctions, as a Gram matrix has one made of eigenvectors by the spectral theorem.
 
-::: theorem thm:krn-mercer (Mercer)
+::: theorem thm:krn-mercer (Mercer) {lean="none: Mathlib has no spectral theorem for a compact self-adjoint integral operator on L^2 with continuous eigenfunctions, on which the series of Mercer rests"}
 Let $k$ be a continuous positive definite kernel on $[a, b]$, and let $T f(x) = \int_a^b k(x, y) f(y) \, dy$ for continuous $f$. There are numbers $\mu_1 \ge \mu_2 \ge \dots \ge 0$ and continuous functions $e_1, e_2, \dots$ with $T e_j = \mu_j e_j$ and $\int_a^b e_j e_l = 1$ if $j = l$ and $0$ otherwise, such that
 $$ k(x, y) = \sum_j \mu_j \, e_j(x) \, e_j(y) , $$
 where the series converges absolutely and uniformly on $[a, b] \times [a, b]$.

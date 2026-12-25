@@ -1,0 +1,12 @@
+key: davidjourne1984
+type: article
+authors: [Guy David, Jean-Lin Journé]
+title: A boundedness criterion for generalized Calderón-Zygmund operators
+journal: Annals of Mathematics
+volume: 120
+number: 2
+year: 1984
+pages: 371-397
+doi: 10.2307/2006946
+open: false
+note: Proves the T1 theorem, which decides by two test functions and a weak condition if an operator with a Calderón-Zygmund kernel is bounded on L^2.

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một phương pháp số thay phương trình bằng một quy tắc đi từ một điểm của lưới tới điểm tiếp theo. Ở mỗi bước nó mắc một sai số nhỏ, gọi là sai số địa phương. Sau đó phương trình mang sai số này tới cuối khoảng, nơi nó có thể đã tăng lên hoặc giảm đi. Một dạng rời rạc của bất đẳng thức Grönwall chặn sai số toàn cục ở cuối khoảng. Mục này chứng minh chặn đó và kiểm tra nó bằng một chương trình.
+Một phương pháp số thay phương trình bằng một quy tắc đi từ một điểm của lưới tới điểm tiếp theo. Ở mỗi bước nó mắc một sai số nhỏ, gọi là sai số địa phương. Sau đó phương trình mang sai số này tới cuối khoảng, nơi nó có thể đã tăng lên hoặc giảm đi. Một dạng rời rạc của bất đẳng thức Grönwall chặn sai số toàn cục ở cuối khoảng. Mục này chứng minh cận đó và kiểm tra nó bằng một chương trình.
 
 ## Phương pháp một bước
 
@@ -80,7 +80,7 @@ $$ e_k \le e^{ka} e_0 + \frac{b}{a} \big( e^{ka} - 1 \big) \qquad \text{khi } e_
 ::: proof
 Quy nạp theo $k$,
 $$ e_k \le (1 + a)^k e_0 + b \big( 1 + (1 + a) + \dots + (1 + a)^{k-1} \big) = (1 + a)^k e_0 + \frac{b}{a} \big( (1 + a)^k - 1 \big) . $$
-Thật vậy, bước từ $k$ sang $k + 1$ nhân chặn này với $1 + a$ và cộng thêm $b$, điều đó cho chặn với $k + 1$. Vì $1 + a \le e^a$ nên $(1 + a)^k \le e^{ka}$, và vế phải tăng khi $(1 + a)^k$ tăng.
+Thật vậy, bước từ $k$ sang $k + 1$ nhân cận này với $1 + a$ và cộng thêm $b$, điều đó cho cận với $k + 1$. Vì $1 + a \le e^a$ nên $(1 + a)^k \le e^{ka}$, và vế phải tăng khi $(1 + a)^k$ tăng.
 :::
 
 ::: lean prop:dep-discrete-gronwall
@@ -104,7 +104,7 @@ Vậy $e_{k+1} \le (1 + h\Lambda) e_k + C h^{p+1}$. @prop:dep-discrete-gronwall 
 
 Với một điểm xuất phát chính xác, một phương pháp cấp $p$ có sai số toàn cục không quá một hằng số nhân $h^p$ trên một khoảng cố định. Chia đôi bước sẽ chia sai số cho khoảng $2^p$. Hằng số chứa thừa số $e^{\Lambda (T - t_0)}$, như trong @thm:dep-continuous, và trên một khoảng dài nó có thể rất lớn.
 
-Điều kiện Lipschitz toàn cục quá mạnh với hầu hết các phương trình, nhưng chứng minh của @lem:dep-near bỏ được nó. Lấy một ống compact bán kính $r$ quanh đồ thị của $\mathbf{x}$ và một hằng số $\Lambda$ cho $\boldsymbol{\Phi}$ trên ống đó. Chừng nào các điểm $\mathbf{y}_k$ còn ở trong ống, chứng minh cho @eq:dep-global-error, và với $h$ nhỏ chặn này nhỏ hơn $r$, nên theo quy nạp mọi điểm ở lại trong ống.
+Điều kiện Lipschitz toàn cục quá mạnh với hầu hết các phương trình, nhưng chứng minh của @lem:dep-near bỏ được nó. Lấy một ống compact bán kính $r$ quanh đồ thị của $\mathbf{x}$ và một hằng số $\Lambda$ cho $\boldsymbol{\Phi}$ trên ống đó. Chừng nào các điểm $\mathbf{y}_k$ còn ở trong ống, chứng minh cho @eq:dep-global-error, và với $h$ nhỏ cận này nhỏ hơn $r$, nên theo quy nạp mọi điểm ở lại trong ống.
 
 @fig:dep-local-global minh họa chứng minh cho phương pháp Euler trên $y' = y$, với một bước lớn đến mức có thể nhìn thấy các sai số. Qua mỗi điểm $(t_k, y_k)$ có một nghiệm chính xác. Sai số địa phương của bước tiếp theo là khoảng cách giữa nghiệm này và $y_{k+1}$. Phương trình mang mỗi khoảng cách tới cuối khoảng, dọc theo các nghiệm chính xác, và nhân nó với $e^{T - t_{k+1}}$. Ở cuối khoảng các khoảng cách đã được mang tới nằm cạnh nhau, và chúng cộng lại thành sai số toàn cục. Hairer, Nørsett và Wanner gọi hình này là chiếc quạt của Lady Windermere [@hairer1993].
 

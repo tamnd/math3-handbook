@@ -1,7 +1,7 @@
 ---
 title: Liên thông Galois
 source: content/F6-category-theory/06-adjunctions/06-adj-galois.md
-source_hash: "80ca9f5e"
+source_hash: "6005b05c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,13 +14,16 @@ $$ f(x) \le y \iff x \le g(y) $$ {#eq:adj-galois}
 với mọi $x \in P$ và $y \in Q$. Ta gọi $f$ là liên hợp dưới và $g$ là liên hợp trên. Một số sách dùng các ánh xạ $f$ và $g$ đảo ngược thứ tự, với $y \le f(x) \iff x \le g(y)$. Một cặp như vậy là một liên thông Galois giữa $P$ và tập sắp thứ tự đối $Q^{\mathrm{op}}$.
 :::
 
+::: lean def:adj-galois
+:::
+
 Một liên thông Galois là một phép liên hợp $f \dashv g$ giữa các phạm trù ứng với $P$ và $Q$. Đơn vị nói rằng $x \le g(f(x))$, và đối đơn vị nói rằng $f(g(y)) \le y$. Sau đây là ba ví dụ.
 
 1. *Phần nguyên và phần nguyên trên.* Cho $i \colon \mathbb{Z} \to \mathbb{R}$ là phép bao hàm. Với $n \in \mathbb{Z}$ và $r \in \mathbb{R}$, $n \le r$ khi và chỉ khi $n \le \lfloor r \rfloor$, và $r \le n$ khi và chỉ khi $\lceil r \rceil \le n$. Vậy $\lceil - \rceil \dashv i \dashv \lfloor - \rfloor$.
 2. *Ảnh.* Với một ánh xạ giữa các tập $f \colon X \to Y$, $f_\ast \dashv f^\ast \dashv \forall_f$, như trong @sec:adj-gallery.
 3. *Bao đóng.* Cho $X$ là một không gian tôpô, cho $\mathcal{F}$ là tập sắp thứ tự bộ phận các tập đóng của nó và cho $j \colon \mathcal{F} \to \mathcal{P}(X)$ là phép bao hàm. Với một tập con $A$ và một tập đóng $C$, $\overline{A} \subseteq C$ khi và chỉ khi $A \subseteq C$, vì $\overline{A}$ là tập đóng nhỏ nhất chứa $A$. Vậy bao đóng là liên hợp trái của $j$.
 
-Hai liên thông cổ điển đảo ngược thứ tự. Cho $k$ là một trường. Với một tập $S$ các đa thức trong $k[x_1, \dots, x_n]$, cho $V(S) \subseteq k^n$ là tập các không điểm chung của chúng, và với một tập $A \subseteq k^n$, cho $I(A)$ là tập các đa thức triệt tiêu trên $A$. Khi đó $A \subseteq V(S)$ khi và chỉ khi $S \subseteq I(A)$. Cả hai điều kiện đều nói rằng mỗi đa thức của $S$ triệt tiêu tại mỗi điểm của $A$. Tương tự, với một mở rộng trường $L/K$, một trường trung gian $E$ nằm trong trường cố định của một nhóm $H$ các tự đẳng cấu của $L$ trên $K$ khi và chỉ khi mỗi phần tử của $H$ cố định $E$. Đây là liên thông của lý thuyết Galois, mà A5 nghiên cứu, và nó đã đặt tên cho khái niệm này.
+Hai liên thông cổ điển đảo ngược thứ tự. Cho $k$ là một trường. Với một tập $S$ các đa thức trong $k[x_1, \dots, x_n]$, cho $V(S) \subseteq k^n$ là tập các không điểm chung của chúng, và với một tập $A \subseteq k^n$, cho $I(A)$ là tập các đa thức triệt tiêu trên $A$. Khi đó $A \subseteq V(S)$ khi và chỉ khi $S \subseteq I(A)$. Cả hai điều kiện đều nói rằng mỗi đa thức của $S$ triệt tiêu tại mỗi điểm của $A$. Tương tự, cho $L/K$ là một mở rộng trường, $E$ là một trường trung gian và $H$ là một nhóm các tự đẳng cấu của $L$ trên $K$. Khi đó $E$ nằm trong trường cố định của $H$ khi và chỉ khi mỗi phần tử của $H$ cố định $E$. Đây là liên thông của lý thuyết Galois, mà A5 nghiên cứu, và nó đã đặt tên cho khái niệm này.
 
 ## Các phần tử đóng
 
@@ -40,6 +43,9 @@ Cho $f \colon P \to Q$ và $g \colon Q \to P$ là một liên thông Galois, và
 4. Theo @eq:adj-galois, tập các $x$ với $f(x) \le y$ là tập các $x$ với $x \le g(y)$, và phần tử lớn nhất của nó là $g(y)$. Phát biểu thứ hai cũng vậy.
 :::
 
+::: lean prop:adj-galois-closure
+:::
+
 Theo phần 4, một ánh xạ đơn điệu có nhiều nhất một liên hợp trên và nhiều nhất một liên hợp dưới, và đó là @thm:adj-unique cho các tập sắp thứ tự bộ phận. Trong một tập sắp thứ tự bộ phận, một giới hạn là một cận dưới lớn nhất và một đối giới hạn là một cận trên nhỏ nhất. Vậy @thm:adj-preserves-limits nói rằng một liên hợp dưới bảo toàn mọi cận trên nhỏ nhất tồn tại, và một liên hợp trên bảo toàn mọi cận dưới lớn nhất. Chẳng hạn, $f^\ast$ bảo toàn hợp và giao, vì nó có liên hợp ở cả hai phía, còn $f_\ast$ bảo toàn hợp nhưng không nhất thiết bảo toàn giao. Với các dàn đầy đủ, mệnh đề đảo đúng, không cần điều kiện về kích thước.
 
 ::: proposition prop:adj-galois-meets (Liên hợp giữa các dàn đầy đủ)
@@ -49,6 +55,9 @@ $$ f(x) = \bigwedge \{ y \in Q : x \le g(y) \} . $$
 
 ::: proof
 Đặt $T_x = \{ y : x \le g(y) \}$. Vì $g$ bảo toàn cận dưới lớn nhất, $g(f(x)) = \bigwedge_{y \in T_x} g(y)$, và $x$ là một cận dưới của các phần tử này, nên $x \le g(f(x))$. Nếu $f(x) \le y$ thì $x \le g(f(x)) \le g(y)$. Nếu $x \le g(y)$ thì $y \in T_x$, nên $f(x) \le y$. Ánh xạ $f$ đơn điệu, vì $x \le x'$ cho $T_{x'} \subseteq T_x$.
+:::
+
+::: lean prop:adj-galois-meets
 :::
 
 Bao đóng của một không gian là một ví dụ. Các tập đóng của $X$ tạo thành một dàn đầy đủ, phép bao hàm $j$ bảo toàn giao, và công thức cho $\overline{A}$ là giao của các tập đóng chứa $A$. Khi đó @prop:adj-galois-closure cho hai trong các tiên đề Kuratowski của G1, @thm:tsp-closure-axioms, cụ thể là $A \subseteq \overline{A}$ và $\overline{\overline{A}} = \overline{A}$, và cả $\overline{A} \subseteq \overline{B}$ với $A \subseteq B$. Hai tiên đề còn lại đúng vì $\varnothing$ là tập đóng và hợp của hai tập đóng là tập đóng. Các phần tử đóng của $\mathcal{P}(X)$ là các tập đóng. @fig:adj-closure cho thấy điều này với một không gian có ba điểm.
@@ -73,6 +82,9 @@ Phần 4 của @prop:adj-galois-closure là một thuật toán. Với các tậ
 3. | nếu có $y \in T_x$ với $\ell \not\le y$, dừng: $T_x$ không có phần tử nhỏ nhất và không có liên hợp dưới
 4. | đặt $F(x) = \ell$
 5. kiểm tra @eq:adj-galois với mọi $x$ và $y$; nếu nó không đúng thì $G$ không đơn điệu và không có liên hợp dưới
+:::
+
+::: lean alg:adj-galois
 :::
 
 Bước 2 duyệt qua $Q$ một lần và giữ một ứng viên. Nếu $T_x$ có phần tử nhỏ nhất thì ứng viên trở thành phần tử này khi vòng lặp gặp nó, và sau đó không đổi. Bước 3 kiểm tra rằng ứng viên nằm dưới mọi phần tử của $T_x$. Mỗi bước tốn $O(|Q|)$ phép so sánh cho mỗi $x$, và bước 5 tốn $O(|P| \, |Q|)$, nên cả thuật toán tốn thời gian $O(|P| \, |Q|)$. Đây là vòng lặp.

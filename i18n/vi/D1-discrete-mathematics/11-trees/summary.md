@@ -13,10 +13,10 @@ reviewed_by: ""
 - Một cạnh nhẹ nhất của một lát cắt nằm trong một cây khung nhỏ nhất (@def:minimum-spanning-tree, @thm:cut-property). Thuật toán Kruskal xét các cạnh từ nhẹ nhất trở lên và giữ những cạnh không khép chu trình nào (@thm:kruskal-correct). Union-find với hợp theo cỡ và nén đường đi làm cho phép thử này nhanh (@alg:union-find). Thuật toán Prim cho một cây lớn dần nhờ một đống (@alg:prim).
 - Một cây có gốc có một đỉnh cha cho mỗi đỉnh trừ gốc (@def:rooted-tree). Số cây nhị phân có $n$ đỉnh là số Catalan $C_n$, và một cây nhị phân có $n$ đỉnh có chiều cao ít nhất là $\log_2(n + 1) - 1$.
 - Mã Prüfer là một từ có độ dài $n - 2$, trong đó mỗi đỉnh $v$ xuất hiện $\deg v - 1$ lần (@def:pruefer-code, @prop:tree-code-degree). Nó là một song ánh, nên có $n^{n-2}$ cây trên $n$ đỉnh có nhãn (@thm:cayley-formula).
-- Định lý ma trận và cây đếm các cây khung của một đồ thị bất kỳ bằng một định thức của ma trận Laplace của nó.
+- Định lý ma trận-cây đếm các cây khung của một đồ thị bất kỳ bằng một định thức của ma trận Laplace của nó.
 
 ## Ký hiệu
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\tau(G)$ | số cây khung của một đồ thị G | @sec:spanning-trees |
+| $\tau(G)$ | số cây khung của một đồ thị $G$ | @sec:spanning-trees |

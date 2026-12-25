@@ -1,0 +1,11 @@
+key: strauss2008
+type: book
+authors: [Walter A. Strauss]
+title: "Partial Differential Equations: An Introduction"
+edition: 2
+publisher: Wiley
+address: Hoboken
+year: 2008
+isbn: 978-0-470-05456-7
+open: false
+note: An undergraduate text. Chapter 1 derives the wave and heat equations, and treats well-posed problems and the types of second-order equations.

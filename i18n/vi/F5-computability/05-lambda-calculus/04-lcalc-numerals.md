@@ -1,7 +1,7 @@
 ---
 title: "Số, giá trị chân lý và cặp"
 source: content/F5-computability/05-lambda-calculus/04-lcalc-numerals.md
-source_hash: "0736199d"
+source_hash: "902cb90a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,13 @@ $$ c_n = \lambda f x.\, f^n x, $$ {#eq:lcalc-numeral}
 trong đó $f^0 x = x$ và $f^{n + 1} x = f (f^n x)$. Vậy $c_0 = \lambda f x.\, x$, $c_1 = \lambda f x.\, f x$ và $c_2 = \lambda f x.\, f (f x)$.
 :::
 
+::: lean def:lcalc-church-numeral
+:::
+
 Các số Church là dạng chuẩn, nên theo @thm:lcalc-unique-normal-form, hai số Church khác nhau thì không bằng nhau theo β. Vì $c_n F A \twoheadrightarrow_\beta F^n A$, các phép toán là
 $$ \begin{aligned} \mathsf{succ} &= \lambda n f x.\, f (n f x), & \mathsf{add} &= \lambda m n f x.\, m f (n f x), \\ \mathsf{mult} &= \lambda m n f.\, m (n f), & \mathsf{exp} &= \lambda m n.\, n m. \end{aligned} $$ {#eq:lcalc-arith}
 
-::: proposition prop:lcalc-arithmetic (Số học trên các số Church)
+::: proposition prop:lcalc-arithmetic (Số học trên các số Church) {lean="none: chứng minh theo dõi các phép rút gọn của các số hạng cho mọi số Church, và chứng minh này dài"}
 Với mọi $m, n \in \mathbb{N}$: $\mathsf{succ}\, c_n \twoheadrightarrow_\beta c_{n + 1}$, $\mathsf{add}\, c_m c_n \twoheadrightarrow_\beta c_{m + n}$, $\mathsf{mult}\, c_m c_n \twoheadrightarrow_\beta c_{m n}$, và $\mathsf{exp}\, c_m c_n \twoheadrightarrow_\beta c_{m^n}$ với $n \ge 1$.
 :::
 
@@ -57,7 +60,7 @@ Vậy $\mathsf{fst}\, (\mathsf{pair}\, a b) \twoheadrightarrow_\beta a$ và $\ma
 Cộng một vào một số Church thì dễ, nhưng một số Church không thể áp dụng $f$ ít đi một lần. Kleene tìm ra cách vào năm 1932: lặp trên các cặp, và giữ lại giá trị trước đó. Đặt
 $$ \mathsf{next} = \lambda p.\, \mathsf{pair}\, (\mathsf{snd}\, p)\, (\mathsf{succ}\, (\mathsf{snd}\, p)), \qquad \mathsf{pred} = \lambda n.\, \mathsf{fst}\, (n\, \mathsf{next}\, (\mathsf{pair}\, c_0 c_0)). $$ {#eq:lcalc-pred}
 
-::: proposition prop:lcalc-predecessor (Hàm đứng trước)
+::: proposition prop:lcalc-predecessor (Hàm đứng trước) {lean="none: chứng minh theo dõi các phép rút gọn của các số hạng cho mọi số Church, và chứng minh này dài"}
 $\mathsf{pred}\, c_0 \twoheadrightarrow_\beta c_0$, và $\mathsf{pred}\, c_{n + 1} \twoheadrightarrow_\beta c_n$ với mọi $n$.
 :::
 

@@ -12,6 +12,9 @@ $$ \mu_X \circ T(\mu_X) = \mu_X \circ \mu_{T(X)} , \qquad \mu_X \circ \eta_{T(X)
 The transformation $\eta$ is the unit and $\mu$ is the multiplication. The first equation is the associative law and the other two are the unit laws.
 :::
 
+::: lean def:mnd-monad
+:::
+
 A monad is a [[functor]] $T$ with two [[natural-transformation|natural transformations]], and the laws compare morphisms out of $T(T(T(X)))$ and $T(X)$. @fig:mnd-laws traces the laws for lists.
 
 ::: figure fig:mnd-laws {fig=f6-mnd-laws width=0.95}
@@ -32,6 +35,9 @@ The package `monad` stores a monad on finite sets by tables. A set with $n$ elem
 3. if $\mu_X \circ T(\eta_X) \ne 1$, stop: the right unit law fails
 4. if $\mu_X \circ T(\mu_X) \ne \mu_X \circ \mu_{T(X)}$ on $T(T(T(X)))$, stop: the associative law fails
 5. return true
+:::
+
+::: lean alg:mnd-laws
 :::
 
 Steps 2 and 3 take $O(t)$ steps, and step 4 takes $O(|T(T(T(X)))|)$ steps. For the power set monad on $2$ points, $t = 4$ and $|T(T(T(X)))| = 2^{16}$. The function `CheckLaws` also checks naturality on all maps between small sets. Here are the three laws.
@@ -74,6 +80,9 @@ Let $P$ be a poset. A monad on $P$ is the same as a monotone map $c \colon P \to
 A functor $c \colon P \to P$ is a map on objects that sends $x \le y$ to $c(x) \le c(y)$, since each hom-set has at most one element. A natural transformation $1 \Rightarrow c$ is a family of morphisms $x \to c(x)$, so it exists exactly when $x \le c(x)$ for all $x$, and then it is unique. The naturality squares commute, since two morphisms with the same ends are equal. In the same way, a natural transformation $c \circ c \Rightarrow c$ exists exactly when $c(c(x)) \le c(x)$ for all $x$. The three laws are equations between morphisms with the same ends, so they hold. Last, $c(x) \le c(c(x))$ by $x \le c(x)$ at the element $c(x)$, so $c(c(x)) = c(x)$.
 :::
 
+::: lean prop:mnd-closure-operator
+:::
+
 Three instances follow.
 
 1. Let $X$ be a topological space. The closure $A \mapsto \overline{A}$ on the poset $(\mathcal{P}(X), \subseteq)$ satisfies $A \subseteq \overline{A}$ and $\overline{\overline{A}} = \overline{A}$. It preserves finite unions, so it is monotone (@thm:tsp-closure-axioms). So each [[kuratowski-closure-operator|closure operator]] of Kuratowski is a monad on $\mathcal{P}(X)$. @fig:mnd-closure shows one on $3$ points.
@@ -102,6 +111,9 @@ $$ \mu_X \circ T(\eta_X) = G(\varepsilon_{F(X)}) \circ G(F(\eta_X)) = G(\varepsi
 For the associative law, apply naturality of $\varepsilon$ to the morphism $\varepsilon_{F(X)} \colon F G F(X) \to F(X)$. This gives $\varepsilon_{F(X)} \circ F G(\varepsilon_{F(X)}) = \varepsilon_{F(X)} \circ \varepsilon_{F G F(X)}$. Applying $G$ gives
 $$ \mu_X \circ T(\mu_X) = G(\varepsilon_{F(X)}) \circ G(\varepsilon_{F G F(X)}) = \mu_X \circ \mu_{T(X)} . $$
 The comonad part is the same proof with the roles of $\eta$ and $\varepsilon$ exchanged, and @exr:mnd-from-adjunction writes it out.
+:::
+
+::: lean thm:mnd-from-adjunction
 :::
 
 Three instances follow.

@@ -16,6 +16,9 @@ Besides the number of steps, two properties of a sorting method matter in practi
 A sorting method is a **stable sort** if records with equal keys appear in the output in the same order as in the input. An algorithm is an **in-place algorithm** if it uses, besides its input array, only $O(1)$ extra words of memory, or $O(\log n)$ words for a stack of recursive calls.
 :::
 
+::: lean def:srt-stable
+:::
+
 Stability matters when records are sorted twice. Sort a class list by name and then, with a stable sort, by mark. Then the students with equal marks stay in alphabetical order. Radix sort in @sec:srt-linear uses this idea for each digit of the keys. Memory matters when the data barely fit into the memory of the machine. A method that needs a second array of $n$ records then fails, while an in-place method still works.
 
 ::: example ex:srt-stable-sorts
@@ -30,6 +33,9 @@ How far is a sequence from being sorted? One measure counts the pairs in the wro
 
 ::: definition def:srt-inversion (Inversion)
 Let $a_0, \dots, a_{n-1}$ be a sequence of keys. An **inversion of a sequence** is a pair of indices $(i, j)$ with $i < j$ and $a_i > a_j$. The number of inversions of $a$ is written $\operatorname{inv}(a)$.
+:::
+
+::: lean def:srt-inversion
 :::
 
 The sequence $5, 2, 4, 6, 1, 3$ has 9 inversions: $(5, 2)$, $(5, 4)$, $(5, 1)$, $(5, 3)$, $(2, 1)$, $(4, 1)$, $(4, 3)$, $(6, 1)$ and $(6, 3)$, written by their keys. A sorted sequence has no inversions, and a sequence of $n$ distinct keys in decreasing order has all $\binom{n}{2} = n(n-1)/2$ pairs as inversions. For a permutation of $\{1, \dots, n\}$ this is the inversion of a permutation that D2 uses to define the sign.
@@ -47,6 +53,9 @@ An exchange of two neighbours $a_k$ and $a_{k+1}$ with $a_k > a_{k+1}$ removes e
 $$
 \mathbb{E}[\operatorname{inv}(a)] = \sum_{i < j} \mathbb{E}[X_{ij}] = \binom{n}{2} \cdot \frac12 = \frac{n(n-1)}{4} .
 $$
+:::
+
+::: lean prop:srt-insertion-inversions
 :::
 
 So insertion sort makes between $n(n-1)/4$ and $n(n-1)/4 + n - 1$ comparisons on average. Its average cost is $\Theta(n^2)$, the same order as its worst case. Part 1 says more: each method that moves records only by exchanges of neighbours, such as [bubble sort]{.idx}, has average cost $\Omega(n^2)$. A fast sort must move records over long distances. Merge sort moves them into a second array, heapsort moves them between the root and the leaves of a tree, and quicksort moves them across a pivot.

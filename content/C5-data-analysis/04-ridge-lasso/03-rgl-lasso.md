@@ -25,7 +25,10 @@ $$ \partial F(\hat b) = -\frac{1}{n} X^{\mathsf T} r + \lambda \, \partial \lVer
 By @eq:cvxf-l1-subdifferential, $\partial \lVert \cdot \rVert_1(\hat b)$ is the set of vectors $g$ with $g_j = \operatorname{sign}(\hat b_j)$ where $\hat b_j \ne 0$ and $g_j \in [-1, 1]$ where $\hat b_j = 0$. So $0 \in \partial F(\hat b)$ means $X^{\mathsf T} r / n = \lambda g$ for such a $g$. Entry by entry, this is @eq:rgl-kkt.
 :::
 
-The number $x_j^{\mathsf T} r / n$ is the covariance of the column $j$ with the residual. At a solution, every column in the model has the covariance $\pm\lambda$ with the residual, with the sign of its coefficient. No column outside the model has a larger covariance. Least squares makes all these covariances 0. The lasso stops each coefficient at the point where the gain in fit no longer pays the price $\lambda$ per unit of 1-norm.
+::: lean thm:rgl-lasso-kkt
+:::
+
+The number $x_j^{\mathsf T} r / n$ is the covariance of the column $j$ with the residual. At a solution, every column in the model has the covariance $\pm\lambda$ with the residual, with the sign of its coefficient. No column outside the model has a larger covariance in absolute value. Least squares makes all these covariances 0. The lasso stops each coefficient at the point where the gain in fit no longer pays the price $\lambda$ per unit of 1-norm.
 
 ## Corners of the ball
 
@@ -57,6 +60,9 @@ The last two terms do not depend on $b$. So each of the three problems is a sum 
 1. The lasso minimizes $\frac12 (b_j - z_j)^2 + \lambda \lvert b_j \rvert$ for each $j$. Its unique minimizer is $\operatorname{prox}_{\lambda \lvert \cdot \rvert}(z_j) = S_\lambda(z_j)$, by @prop:prox-soft-thresholding.
 2. Multiply @eq:rgl-orthonormal by $2n$: ridge regression minimizes $n (b_j - z_j)^2 + \lambda b_j^2$ for each $j$. The derivative $2n(b_j - z_j) + 2\lambda b_j$ vanishes at $b_j = n z_j / (n + \lambda)$.
 3. For each $j$ the choice $b_j \ne 0$ costs at least $\frac{\lambda^2}{2}$, with the least cost at $b_j = z_j$. The choice $b_j = 0$ costs $\frac12 z_j^2$. The first is smaller exactly when $\lvert z_j \rvert > \lambda$.
+:::
+
+::: lean thm:rgl-orthonormal
 :::
 
 @fig:rgl-soft draws the three maps with $\lambda = 1$ for the lasso and hard thresholding and $\lambda = n$ for ridge regression. Soft thresholding is continuous, but it moves every large coefficient towards 0 by $\lambda$, a bias that does not fade. Hard thresholding keeps large coefficients as they are, but it jumps at $\pm\lambda$, so a small change in the data can add or drop a variable. Ridge regression never gives 0. The penalty of part 3 counts the variables, and for general $X$ its minimizer is the best subset of a size that the weight chooses, a search over $2^p$ subsets. The lasso is its convex relative.

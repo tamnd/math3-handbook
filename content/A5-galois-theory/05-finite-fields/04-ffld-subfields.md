@@ -23,6 +23,9 @@ By @prop:ffld-roots-xq, $x^{p^n} - x$ splits over $\mathbb{F}_{p^n}$ with distin
 For uniqueness, let $E'$ be any subfield with $p^m$ elements. By @prop:ffld-roots-xq applied to $E'$, every element of $E'$ is a root of $x^{p^m} - x$, so $E' \subseteq E$. Both have $p^m$ elements, so $E' = E$.
 :::
 
+::: lean thm:ffld-subfields
+:::
+
 So $\mathbb{F}_{16}$ contains $\mathbb{F}_2$ and $\mathbb{F}_4$, and not $\mathbb{F}_8$, since 3 does not divide 4. In @ex:ffld-f16 the subfield $\mathbb{F}_4$ is the set of solutions of $a^4 = a$: these are $0$ and the elements of order dividing 3, namely $1$, $\alpha^5 = \alpha^2 + \alpha$ and $\alpha^{10} = \alpha^2 + \alpha + 1$. You can check that $\alpha^5$ is a root of $x^2 + x + 1$, as an element of $\mathbb{F}_4 \setminus \mathbb{F}_2$ must be.
 
 In the cyclic group $\mathbb{F}_{p^n}^\times$ of order $p^n - 1$, the subfield $\mathbb{F}_{p^m}$ gives the unique subgroup of order $p^m - 1$. If $\alpha$ generates $\mathbb{F}_{p^n}^\times$, then $\alpha^{(p^n - 1)/(p^m - 1)}$ generates $\mathbb{F}_{p^m}^\times$. For $\mathbb{F}_4 \subset \mathbb{F}_{16}$ the exponent is $15/3 = 5$.

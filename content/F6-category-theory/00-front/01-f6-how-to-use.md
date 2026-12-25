@@ -83,7 +83,7 @@ Part I, Chapters 1 to 4, gives the language. It starts with the categories made 
 You can read the book in order. The paths below are shorter, and each one leads to a group of later books. @fig:f6-chapter-graph shows which parts each part uses. Each path below contains the chapters of the earlier parts that its later chapters use.
 
 - The core, for every reader: Chapters 1, 2, 4, 5 and 6.
-- The path to homological algebra (A10): the core, then Chapters 3 and 9.
+- The path to homological algebra (A10): the core, then Chapters 3, 9, 11 and 12.
 - The path to schemes (G13): the core, then Chapters 10 and 12.
 - The path to topos theory and logic (F10): the core, then Chapters 7, 8, 10 and 12.
 - The path to monoidal categories (F14): the core, then Chapters 8, 10 and 11.

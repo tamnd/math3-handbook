@@ -8,6 +8,9 @@ A motion of the sphere keeps all distances. In this section we prove that the mo
 An **isometry of the sphere** is a map $f : S^2 \to S^2$ such that $d(f(x), f(y)) = d(x, y)$ for all $x$ and $y$ in $S^2$.
 :::
 
+::: lean def:sph-isometry
+:::
+
 Since $d(x, y) = \arccos \langle x, y \rangle$ and arccos is injective, a map $f$ of the sphere is an isometry exactly when it keeps inner products: $\langle f(x), f(y) \rangle = \langle x, y \rangle$ for all $x$ and $y$.
 
 ## Reflections
@@ -20,6 +23,9 @@ $$\sigma_C(x) = x - 2 \langle x, n \rangle n$$
 from $S^2$ to $S^2$.
 :::
 
+::: lean def:sph-reflection
+:::
+
 The map $\sigma_C$ fixes each point of $C$, and $\sigma_C \circ \sigma_C$ is the identity. It is an orthogonal matrix with the determinant $-1$, so it keeps inner products and is an isometry. For the equator, $\sigma_C(x_1, x_2, x_3) = (x_1, x_2, -x_3)$.
 
 ::: lemma lem:sph-swap (The reflection that swaps two points)
@@ -30,11 +36,14 @@ Let $x \ne y$ be points of $S^2$, and let $C$ be the great circle with the pole 
 We have $\langle x, x - y \rangle = 1 - \langle x, y \rangle$ and $|x - y|^2 = 2 - 2 \langle x, y \rangle$. So $2 \langle x, n \rangle n = 2 (1 - \langle x, y \rangle)(x - y)/|x - y|^2 = x - y$, and $\sigma_C(x) = x - (x - y) = y$. Since $\sigma_C$ is its own inverse, $\sigma_C(y) = x$. For the second claim, $d(z, x) = d(z, y)$ holds exactly when $\langle z, x \rangle = \langle z, y \rangle$, that is, when $\langle z, x - y \rangle = 0$.
 :::
 
+::: lean lem:sph-swap
+:::
+
 ## All isometries
 
 Each orthogonal matrix $A \in \mathrm{O}(3)$ keeps inner products, so it maps the sphere to itself and is an isometry. The converse is the main theorem of this section.
 
-::: theorem thm:sph-isometries (The isometries of the sphere)
+::: theorem thm:sph-isometries (The isometries of the sphere) {lean="none: the proof is long and is left to a later pass"}
 Each isometry of $S^2$ is the restriction of a unique orthogonal matrix. So the isometries of the sphere form a group, which is $\mathrm{O}(3)$.
 :::
 
@@ -52,7 +61,7 @@ The proof shows more: an isometry that fixes three points not on one great circl
 
 Chapter 2 proves that each isometry of the plane is a product of at most three reflections in lines. The same holds on the sphere, with great circles in place of lines. @fig:sph-reflections follows the proof.
 
-::: theorem thm:sph-three-reflections (Three reflections)
+::: theorem thm:sph-three-reflections (Three reflections) {lean="none: the proof needs the isometries of the sphere as orthogonal matrices, which this library has not stated yet"}
 Each isometry of $S^2$ is a product of at most three reflections in great circles.
 :::
 

@@ -1,0 +1,12 @@
+key: auslanderbuchsbaum1959
+type: article
+authors: [Maurice Auslander, David A. Buchsbaum]
+title: Unique factorization in regular local rings
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 45
+number: 5
+year: 1959
+pages: 733-734
+doi: 10.1073/pnas.45.5.733
+open: true
+note: Proves that every regular local ring is a unique factorization domain.

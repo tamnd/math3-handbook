@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/11-central-limit-theorem/exercises.md
-source_hash: "f5d03ce4"
+source_hash: "3bed82bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ example {Ω Ω' : Type*} [MeasurableSpace Ω] [MeasurableSpace Ω']
 ```
 
 Sau đó giải thích vì sao phát biểu chia cho $\sqrt n$ chứ không chia cho $\sigma\sqrt n$, và @prop:clt-affine nối nó với @thm:clt như thế nào.
+:::
+
+::: lean exr:clt-lean
 :::
 
 ::: exercise exr:clt-berry-esseen-n {level=2}

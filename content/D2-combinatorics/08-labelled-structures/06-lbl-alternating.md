@@ -25,7 +25,7 @@ The 16 alternating permutations of $[5]$, each drawn as a zigzag through the poi
 
 ## Splitting at the largest label
 
-::: lemma lem:lbl-zigzag-recurrence (The zigzag recurrence)
+::: lemma lem:lbl-zigzag-recurrence (The zigzag recurrence) {lean="none: needs a bijection on alternating permutations, long"}
 For $n \ge 1$,
 $$ 2 E_{n+1} = \sum_{k=0}^{n} \binom{n}{k} E_k \, E_{n-k} . $$ {#eq:lbl-zigzag-recurrence}
 :::
@@ -46,7 +46,7 @@ We use the formal series of the cosine and the sine,
 $$ \cos x = \sum_{m \ge 0} (-1)^m \frac{x^{2m}}{(2m)!} , \qquad \sin x = \sum_{m \ge 0} (-1)^m \frac{x^{2m+1}}{(2m+1)!} , $$
 and the series $\sec x = 1/\cos x$ and $\tan x = \sin x/\cos x$, which exist because $\cos x$ has the constant term 1. Term by term, $(\sin x)' = \cos x$ and $(\cos x)' = -\sin x$. So $(\cos^2 x + \sin^2 x)' = 0$, and $\cos^2 x + \sin^2 x = 1$, since a series with the derivative 0 is its constant term. In N1 these series are the functions of the same names.
 
-::: theorem thm:lbl-andre (André's theorem)
+::: theorem thm:lbl-andre (André's theorem) {lean="none: rests on the zigzag recurrence and the series of `sec` and `tan`"}
 The Euler zigzag numbers have the exponential generating function
 $$ \sum_{n \ge 0} E_n \frac{x^n}{n!} = \sec x + \tan x . $$ {#eq:lbl-andre}
 So $E_{2m}$ is $(2m)!$ times the coefficient of $x^{2m}$ in $\sec x$, and $E_{2m+1}$ is $(2m+1)!$ times the coefficient of $x^{2m+1}$ in $\tan x$.
@@ -68,7 +68,7 @@ The numbers $E_{2m}$ are the [secant numbers]{.idx} $1, 1, 5, 61, 1385$, and the
 
 The series needs a division. A triangle of additions gives the same numbers, and it splits $E_n$ by the first entry.
 
-::: proposition prop:lbl-boustrophedon (The boustrophedon)
+::: proposition prop:lbl-boustrophedon (The boustrophedon) {lean="none: a long bijection"}
 For $0 \le k \le n$, let $T(n, k)$ be the number of down-up permutations of $[n + 1]$ with the first entry $k + 1$. Then $T(0, 0) = 1$, $T(n, 0) = 0$ for $n \ge 1$, and
 $$ T(n, k) = T(n, k - 1) + T(n - 1, n - k) \qquad (1 \le k \le n) . $$ {#eq:lbl-boustrophedon}
 Moreover $T(n, n) = E_n$ and $\sum_{k} T(n, k) = E_{n+1}$.

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D2-combinatorics/10-polya/solutions.md
-source_hash: "4f60b4bd"
+source_hash: "cc08a8ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Phần 1 cho 57 và 240. Ở phần 2, một phép quay một phần tư vòng v
 :::
 
 ::: hint exr:pol-alcohols
-Ba liên kết tự do của gốc cây tạo thành một đa tập gồm 3 đối tượng của $\mathcal{R}$, và nguyên tử hiđro là đối tượng cỡ 0. Các giá trị là $1, 1, 2, 4, 8, 17$. 8 gốc pentyl: 3 gốc từ mạch 5 nguyên tử, 4 gốc từ 2-metylbutan và 1 gốc từ neopentan. Ở phần 4, các nguyên tử cacbon tạo thành một mạch với liên kết tự do tại một trong các nguyên tử của nó, nên có $\lceil n/2 \rceil$ gốc như vậy.
+Ba liên kết tự do của gốc cây tạo thành một đa tập gồm 3 đối tượng của $\mathcal{R}$, và nguyên tử hiđrô là đối tượng cỡ 0. Các giá trị là $1, 1, 2, 4, 8, 17$. 8 gốc pentyl: 3 gốc từ mạch 5 nguyên tử, 4 gốc từ 2-metylbutan và 1 gốc từ neopentan. Ở phần 4, các nguyên tử cacbon tạo thành một mạch với liên kết tự do tại một trong các nguyên tử của nó, nên có $\lceil n/2 \rceil$ gốc như vậy.
 :::
 
 ::: hint exr:pol-frobenius
@@ -128,5 +128,5 @@ Một cây phẳng có $n$ đỉnh, khi quên thứ tự, cho một cây có g�
 :::
 
 ::: hint exr:pol-cayley-isomers
-Bỏ đi mọi lá của một cây có ít nhất 3 đỉnh làm giảm mỗi khoảng cách lớn nhất đi 1 và giữ nguyên tâm. Một cây có một đỉnh trung tâm là một đa tập các gốc có cùng chiều cao lớn nhất, có ít nhất hai gốc như vậy; một cây có một cạnh trung tâm là một cặp gốc có chiều cao bằng nhau. Có 18 đồng phân của $\mathrm{C}_8 \mathrm{H}_{18}$, và 11 cây có 8 đỉnh với bậc nhiều nhất 3, nên 7 đồng phân có một nguyên tử cacbon với 4 láng giềng cacbon.
+Bỏ đi mọi lá của một cây có ít nhất 3 đỉnh làm giảm mỗi khoảng cách lớn nhất đi 1 và giữ nguyên tâm. Một cây có một đỉnh trung tâm là một đa tập các gốc trong đó ít nhất hai gốc đạt chiều cao lớn nhất; một cây có một cạnh trung tâm là một cặp gốc có chiều cao bằng nhau. Có 18 đồng phân của $\mathrm{C}_8 \mathrm{H}_{18}$, và 11 cây có 8 đỉnh với bậc nhiều nhất 3, nên 7 đồng phân có một nguyên tử cacbon với 4 láng giềng cacbon.
 :::

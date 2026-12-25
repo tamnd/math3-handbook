@@ -30,6 +30,9 @@ for all large $n$, so $(Y_n - c)X_n \xrightarrow{\mathbb{P}} 0$. For $c > 0$, $c
 Part 3. Since $y \mapsto \frac1y$ is continuous at $c \ne 0$, $\frac{1}{Y_n} \xrightarrow{\mathbb{P}} \frac1c$ (@exr:sdist-slutsky-quotient). Apply part 2 to $\frac{1}{Y_n}$ and $X_n$.
 :::
 
+::: lean thm:sdist-slutsky
+:::
+
 The theorem needs a constant limit for $Y_n$. With a random limit it fails: for $Z$ standard normal, $X_n = Z$ and $Y_n = -Z$ both tend in law to $Z$, but $X_n + Y_n = 0$ does not tend in law to $2Z$. Evgeny Slutsky published the result in 1925, in a paper on the limits of random sequences [@slutsky1925].
 
 ## The studentized mean of any law
@@ -43,6 +46,9 @@ $$ \frac{\sqrt n(\overline{X}_n - \mu)}{S_n} \xrightarrow{d} \mathcal{N}(0, 1) .
 By the central limit theorem (@thm:clt), $Z_n = \frac{\sqrt n(\overline{X}_n - \mu)}{\sigma} \xrightarrow{d} Z$ with $Z$ standard normal. Next, expand the square in $S_n^2$:
 $$ S_n^2 = \frac{n}{n - 1} \Big(\frac1n \sum_{i=1}^n X_i^2 - \overline{X}_n^2\Big) . $$
 The variables $X_i^2$ are i.i.d. with the finite mean $\sigma^2 + \mu^2$. By the strong law (@thm:strong-law), $\frac1n\sum_i X_i^2 \to \sigma^2 + \mu^2$ and $\overline{X}_n \to \mu$ almost surely. So $S_n^2 \to \sigma^2$ almost surely, and then in probability (@prop:as-implies-probability). Since $|\sqrt u - 1| \le |u - 1|$ for $u \ge 0$, also $\frac{S_n}{\sigma} \xrightarrow{\mathbb{P}} 1$. Part 3 of @thm:sdist-slutsky gives $\frac{Z_n}{S_n/\sigma} \xrightarrow{d} Z$, and this ratio is the studentized mean.
+:::
+
+::: lean cor:sdist-studentized-mean
 :::
 
 The corollary is the reason why $t$ intervals and $t$ tests work for many laws other than the normal law. For a large $n$, the points of $t(n - 1)$ and of $\mathcal{N}(0, 1)$ are close (@cor:sdist-t-limit), and both describe the studentized mean well. The corollary says nothing about the speed. @fig:sdist-slutsky shows that for skewed data the speed can be slow.
@@ -71,6 +77,9 @@ $$ \sqrt n\big(g(Y_n) - g(\theta)\big) = \big(g'(\theta) + r(Y_n)\big) \cdot \sq
 and part 2 of @thm:sdist-slutsky, with the factor $g'(\theta) + r(Y_n) \xrightarrow{\mathbb{P}} g'(\theta)$, gives the limit $g'(\theta)W$ with $W \sim \mathcal{N}(0, \tau^2)$. By @thm:normal-affine, $g'(\theta)W \sim \mathcal{N}(0, g'(\theta)^2\tau^2)$.
 :::
 
+::: lean prop:sdist-delta-method
+:::
+
 Near $\theta$, the graph of $g$ is close to its tangent, and a narrow law around $\theta$ only sees this part of the graph. The tangent is a linear map, which takes a normal law to a normal law with the standard deviation multiplied by $|g'(\theta)|$.
 
 ::: example ex:sdist-rate (Estimating a rate)
@@ -83,7 +92,7 @@ With $n = 50$ waiting times and the mean 4 minutes, the estimate is 0.25 buses p
 
 The same idea gives the law of a sample quantile for a large sample. Let $F$ be the distribution function of the law, and let $\xi_p = F^{-1}(p)$ be its quantile of the order $p$ (@def:quantile-function). The sample quantile $\hat\xi_p$ is the order statistic $X_{(\lceil np \rceil)}$ (@def:desc-order-statistics).
 
-::: proposition prop:sdist-quantile-asymptotic (The sample quantile is approximately normal)
+::: proposition prop:sdist-quantile-asymptotic (The sample quantile is approximately normal) {lean="none: Mathlib has no limit law of the sample quantile; needs the central limit theorem for binomial laws whose parameter changes with n"}
 Let $X_1, X_2, \ldots$ be i.i.d. with the distribution function $F$, let $0 < p < 1$, and let $F$ have a density $f$ that is continuous and positive at $\xi_p$. Then
 $$ \sqrt n(\hat\xi_p - \xi_p) \xrightarrow{d} \mathcal{N}\Big(0, \frac{p(1 - p)}{f(\xi_p)^2}\Big) . $$
 :::

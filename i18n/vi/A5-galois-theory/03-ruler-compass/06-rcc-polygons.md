@@ -1,7 +1,7 @@
 ---
 title: Đa giác đều
 source: content/A5-galois-theory/03-ruler-compass/06-rcc-polygons.md
-source_hash: "1093ed97"
+source_hash: "1605df0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Vậy ngũ giác đều là dựng được.
 Cho $\zeta = e^{2\pi i/5}$. Vì $\zeta^5 = 1$ và $\zeta \neq 1$, chia $\zeta^5 - 1$ cho $\zeta - 1$ ta được $1 + \zeta + \zeta^2 + \zeta^3 + \zeta^4 = 0$. Đặt $\eta = \zeta + \zeta^4 = 2\cos 72^\circ$ và $\eta' = \zeta^2 + \zeta^3 = 2\cos 144^\circ$. Khi đó $\eta + \eta' = -1$, và
 $$ \eta\eta' = \zeta^3 + \zeta^4 + \zeta^6 + \zeta^7 = \zeta^3 + \zeta^4 + \zeta + \zeta^2 = -1 . $$
 Vậy $\eta$ và $\eta'$ là các nghiệm của $x^2 + x - 1$, tức là $\frac{-1 \pm \sqrt 5}{2}$. Vì $\cos 72^\circ > 0$, $\eta = \frac{\sqrt 5 - 1}{2}$, và $\cos 72^\circ = \eta/2$.
+:::
+
+::: lean prop:rcc-pentagon
 :::
 
 Chứng minh đã ghép các nghiệm $\zeta^k$ thành từng cặp và tìm một phương trình bậc hai cho các tổng. Gauss biến cách ghép này thành một phương pháp, và Chương 7 dùng nó cho đa giác đều 17 cạnh. @fig:rcc-pentagon biến công thức thành một phép dựng.
@@ -39,6 +42,9 @@ $$ \eta_1\eta_2 = \eta_1 + \eta_3, \qquad \eta_2\eta_3 = \eta_1 + \eta_2, \qquad
 Chẳng hạn $\eta_1\eta_2 = \zeta^3 + \zeta^6 + \zeta^8 + \zeta^{11} = \zeta^3 + \zeta^6 + \zeta + \zeta^4$. Tổng của ba tích là $2(\eta_1 + \eta_2 + \eta_3) = -2$. Cuối cùng $\eta_1\eta_2\eta_3 = (\eta_1 + \eta_3)\eta_3 = \eta_2 + \eta_3 + \eta_3^2$, và $\eta_3^2 = \zeta^6 + 2 + \zeta^8 = \eta_1 + 2$. Vậy tích bằng $\eta_1 + \eta_2 + \eta_3 + 2 = 1$. Theo hệ thức Vi-ét (@eq:splf-vieta), các $\eta_k$ là các nghiệm của
 $$ x^3 + x^2 - 2x - 1 . $$
 Một nghiệm hữu tỉ phải là $\pm 1$, và chúng cho $-1$ và $1$. Vậy đa thức bậc ba này bất khả quy theo @thm:irrt-degree-three, và $\eta_1$ có bậc 3. Theo @thm:rcc-wantzel, $\cos(2\pi/7) = \eta_1/2$ không dựng được.
+:::
+
+::: lean prop:rcc-heptagon
 :::
 
 @fig:rcc-heptagon cho thấy ba số $\eta_k/2$ là chân của các dây cung thẳng đứng.
@@ -63,15 +69,21 @@ $$ \Phi(x) \equiv \frac{(x - 1)^{p^a}}{(x - 1)^{p^{a-1}}} = (x - 1)^{p^{a-1}(p-1
 Vậy mọi hệ số của $\Phi(x + 1)$ trừ hệ số đầu đều chia hết cho $p$. Hệ số tự do là $\Phi(1) = p$, vì $y = 1$ tại $x = 1$, và $p^2$ không chia hết nó. Theo @thm:irrt-eisenstein, $\Phi(x + 1)$ bất khả quy, và $\Phi$ cũng vậy. Vậy $\Phi$ là đa thức tối tiểu của $\zeta$.
 :::
 
+::: lean lem:rcc-prime-power
+:::
+
 Với $a = 1$, đây là tính bất khả quy của $1 + x + \dots + x^{p-1}$ từ A4 (@prop:irrt-cyclotomic-prime). Các số nguyên tố mà đa giác đều cho phép có một dạng đặc biệt.
 
 ::: definition def:rcc-fermat-prime (Số nguyên tố Fermat)
 Một **số nguyên tố Fermat** là một số nguyên tố có dạng $2^{2^k} + 1$ với $k \geq 0$.
 :::
 
+::: lean def:rcc-fermat-prime
+:::
+
 Với $k = 0, 1, 2, 3, 4$, các số $2^{2^k} + 1$ là 3, 5, 17, 257 và 65537, tất cả đều nguyên tố. Fermat đoán rằng mọi số như vậy đều nguyên tố. Euler tìm ra rằng $2^{32} + 1 = 641 \cdot 6700417$. Không có số nguyên tố Fermat nào khác được biết.
 
-::: theorem thm:rcc-polygon-necessary (Những đa giác đều nào dựng được: điều kiện cần)
+::: theorem thm:rcc-polygon-necessary (Những đa giác đều nào dựng được: điều kiện cần) {lean="none: chứng minh dựa vào mối liên hệ giữa các bước dựng bằng thước và compa và các mở rộng bậc hai, phần này dài và được để lại cho một lượt sau"}
 Nếu $n$-giác đều là dựng được, thì
 $$ n = 2^k p_1 p_2 \cdots p_r $$
 với $k \geq 0$ và $p_1, \dots, p_r$ là các số nguyên tố Fermat phân biệt.

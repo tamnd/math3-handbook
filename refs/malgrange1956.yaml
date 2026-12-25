@@ -1,0 +1,11 @@
+key: malgrange1956
+type: article
+authors: [Bernard Malgrange]
+title: "Existence et approximation des solutions des équations aux dérivées partielles et des équations de convolution"
+journal: Annales de l'Institut Fourier
+volume: 6
+year: 1956
+pages: 271-355
+doi: 10.5802/aif.65
+open: true
+note: In French. Malgrange's thesis. It proves that each differential operator with constant coefficients has a fundamental solution, and studies the existence and approximation of solutions of convolution equations.

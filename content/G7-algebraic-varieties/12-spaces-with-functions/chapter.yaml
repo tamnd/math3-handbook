@@ -1,0 +1,5 @@
+title: Varieties as spaces with functions, a bridge to schemes
+budget: 30
+concepts: [space-with-functions, prevariety, gluing-varieties, separated-prevariety, abstract-variety, normal-variety, normalization-of-variety, quotient-variety, algebraic-line-bundle, picard-group-variety]
+figures: [g7-vspc-opening, g7-vspc-restriction, g7-vspc-atlas, g7-vspc-diagonal, g7-vspc-normalize, g7-vspc-umbrella, g7-vspc-quotient, g7-vspc-bundles, g7-vspc-scheme]
+sources: [weil1946, serre1955, nagata1962b, noether1926, hironaka1962, serre1959, mumford1999, shafarevich2013, hartshorne1977, mathlib2026]

@@ -1,14 +1,14 @@
 ---
 title: Nhóm tự do không cần từ
 source: content/F6-category-theory/07-adjoint-functor-theorems/04-aft-free-groups.md
-source_hash: "7c596724"
+source_hash: "5439b6dd"
 translator: agent
 reviewed_by: ""
 ---
 
-Hàm tử quên $U \colon \mathsf{Grp} \to \mathsf{Set}$ có một liên hợp trái, nhóm tự do. A3 đã dựng nó từ các từ rút gọn (A3, Chương 11). Mục này dựng nó bằng @thm:aft-general, hoàn toàn không dùng từ. Đầu vào duy nhất là một chặn về cỡ của một nhóm sinh bởi một tập.
+Hàm tử quên $U \colon \mathsf{Grp} \to \mathsf{Set}$ có một liên hợp trái, nhóm tự do. A3 đã dựng nó từ các từ rút gọn (A3, Chương 11). Mục này dựng nó bằng @thm:aft-general, hoàn toàn không dùng từ. Đầu vào duy nhất là một cận về cỡ của một nhóm sinh bởi một tập.
 
-## Một chặn về cỡ
+## Một cận về cỡ
 
 ::: proposition prop:aft-size-bound (Cỡ của một nhóm con sinh bởi một tập)
 Cho $H$ là một nhóm, cho $T \subseteq H$, và đặt $\kappa = \max(|T|, \aleph_0)$. Khi đó nhóm con $\langle T \rangle$ có nhiều nhất $\kappa$ phần tử.
@@ -18,7 +18,10 @@ Cho $H$ là một nhóm, cho $T \subseteq H$, và đặt $\kappa = \max(|T|, \al
 Theo @prop:cos-words, mỗi phần tử của $\langle T \rangle$ là một tích $t_1^{\epsilon_1} \cdots t_n^{\epsilon_n}$ với $n \ge 0$, $t_i \in T$ và $\epsilon_i = \pm 1$. Cho $A_n$ là tập các tích như vậy có độ dài $n$. Nó là ảnh của $(T \times \{1, -1\})^n$. Theo @thm:crd-hessenberg, $|T \times \{1, -1\}| \le \kappa \cdot \kappa = \kappa$, và theo quy nạp theo $n$, $|A_n| \le \kappa^n = \kappa$ với $n \ge 1$. Ngoài ra $|A_0| = 1$. Theo @thm:crd-union-bound, $|\langle T \rangle| = |\bigcup_n A_n| \le \aleph_0 \cdot \kappa = \kappa$.
 :::
 
-Chặn này là tốt nhất theo cả hai nghĩa. Nhóm tự do trên một tập hữu hạn khác rỗng là vô hạn đếm được, nên cần có $\aleph_0$. Một tập $T$ gồm $\kappa$ phần tử phân biệt cho ít nhất $\kappa$ phần tử, nên cần có $|T|$.
+::: lean prop:aft-size-bound
+:::
+
+Cận này là tốt nhất theo cả hai nghĩa. Nhóm tự do trên một tập hữu hạn khác rỗng là vô hạn đếm được, nên cần có $\aleph_0$. Một tập $T$ gồm $\kappa$ phần tử phân biệt cho ít nhất $\kappa$ phần tử, nên cần có $|T|$.
 
 ## Nhóm tự do theo định lý tổng quát
 
@@ -32,6 +35,9 @@ Hàm tử quên $U \colon \mathsf{Grp} \to \mathsf{Set}$ có một liên hợp t
 Phạm trù $\mathsf{Grp}$ đầy đủ và $U$ bảo toàn giới hạn, theo @prop:lim-grp-creates. Cho $S$ là một tập, đặt $\kappa = \max(|S|, \aleph_0)$, và cho $M$ là một tập với $|M| = \kappa$. Cho $\Sigma$ là tập các cặp $(H, f)$ gồm một nhóm $H$ có tập nền là một tập con của $M$ và một ánh xạ $f \colon S \to H$. Một cấu trúc nhóm trên $A \subseteq M$ là một ánh xạ $A \times A \to A$, nên $\Sigma$ là một tập.
 
 Cho $g \colon S \to K$ là một ánh xạ vào một nhóm $K$, và đặt $K' = \langle g(S) \rangle$. Theo @prop:aft-size-bound, $|K'| \le \kappa$, nên có một song ánh $\beta$ từ $K'$ lên một tập con $A$ của $M$. Chuyển cấu trúc nhóm của $K'$ sang $A$, gọi $H$ là kết quả và đặt $f = \beta \circ g$. Khi đó $(H, f) \in \Sigma$, và $g = \varphi \circ f$ với $\varphi$ là hợp thành của $\beta^{-1}$ và phép bao hàm $K' \to K$. Vậy $\Sigma$ là một tập nghiệm tại $S$, và @thm:aft-general cho một liên hợp trái.
+:::
+
+::: lean prop:aft-free-group
 :::
 
 Ở đây chứng minh của @thm:aft-general có thể được làm tường minh. Đặt $P = \prod_{(H, f) \in \Sigma} H$, và cho $p \colon S \to P$ là ánh xạ có các thành phần $f$. Đặt $F = \langle p(S) \rangle \subseteq P$. Với một ánh xạ $g \colon S \to K$, chọn $(H, f)$ và $\varphi$ như trong chứng minh. Khi đó thu hẹp của $\varphi \circ \pi_{(H, f)}$ lên $F$ là một đồng cấu gửi $p(s)$ tới $g(s)$. Hai đồng cấu trùng nhau trên $p(S)$ thì trùng nhau trên $F$. Vậy $(F, p)$ là một mũi tên phổ dụng từ $S$ tới $U$.
@@ -60,9 +66,12 @@ Một tích các nhóm abel là abel, và một nhóm con của một nhóm abel
 Cho $G$ là một nhóm. Một đồng cấu $f \colon G \to A$ vào một nhóm abel phân tích qua ảnh $f(G)$ của nó, một nhóm abel có nhiều nhất $|G|$ phần tử. Vậy các cặp $(B, f)$ gồm một nhóm abel $B$ có tập nền là một tập con của $G$ và một đồng cấu $f \colon G \to B$ lập thành một tập nghiệm tại $G$. Theo @thm:aft-general, $I$ có một liên hợp trái.
 :::
 
+::: lean prop:aft-abelianization
+:::
+
 Theo @thm:adj-unique, liên hợp trái này là $G \mapsto G^{\mathrm{ab}}$ của @prop:adj-abelianization. Cùng lập luận đó cho [[free-abelian-group|nhóm abel tự do]], và [[free-module|môđun tự do]] trên một vành $R$: một môđun con sinh bởi một tập $T$ có nhiều nhất $\max(|T|, |R|, \aleph_0)$ phần tử. Nó cũng cho vành tự do và vị nhóm tự do, mà không cần mô tả các phần tử của chúng. Trong mỗi trường hợp, @thm:aft-general chứng minh sự tồn tại, và một lập luận riêng tìm ra dạng chuẩn.
 
-Các đại số của @sec:aft-question là ngoại lệ. Các đại số Boole đầy đủ có các phép toán vô hạn ngôi, và đại số con đầy đủ sinh bởi một tập đếm được không có chặn nào về cỡ, theo @thm:aft-gaifman-hales. Vậy không tồn tại tập nghiệm nào, và không tồn tại đại số Boole đầy đủ tự do trên $\mathbb{N}$.
+Các đại số của @sec:aft-question là ngoại lệ. Các đại số Boole đầy đủ có các phép toán vô hạn ngôi, và đại số con đầy đủ sinh bởi một tập đếm được không có cận nào về cỡ, theo @thm:aft-gaifman-hales. Vậy không tồn tại tập nghiệm nào, và không tồn tại đại số Boole đầy đủ tự do trên $\mathbb{N}$.
 
 ## Tập nghiệm trong các nhóm hữu hạn
 
@@ -72,6 +81,9 @@ Với một nhóm hữu hạn $G$ và một tập $\{1, \dots, k\}$, gói `aft` 
 1. với mỗi ánh xạ $f \colon \{1, \dots, k\} \to G$, theo thứ tự của một đồng hồ đo đường
 2. | tính $H = \langle f(1), \dots, f(k) \rangle$, là bao đóng của $\{e\}$ dưới phép nhân trái với mỗi $f(i)$
 3. | nếu $H$ có trong danh sách thì cộng $1$ vào số đếm của nó; nếu không thì thêm $H$ vào danh sách với số đếm $1$
+:::
+
+::: lean alg:aft-solution-set
 :::
 
 Trong một nhóm hữu hạn, một tập con khác rỗng đóng với phép nhân là một nhóm con, vì $g^{-1}$ là một lũy thừa của $g$. Vậy bước 2 tính được $\langle f(1), \dots, f(k) \rangle$. Có $|G|^k$ ánh xạ, và bước 2 tốn $O(k \, |G|)$ phép nhân cho mỗi ánh xạ, nên thuật toán tốn $O(k \, |G|^{k+1})$ phép nhân. Đây là vòng lặp.

@@ -12,6 +12,9 @@ In this section $X$ and $Y$ are Riemann surfaces and $f \colon X \to Y$ is a non
 Let $p \in X$, and let $z$ and $w$ be charts at $p$ and $f(p)$ that vanish there. The order $k \ge 1$ of the zero of $w \circ f$ at $p$, written in the chart $z$, is the multiplicity of $f$ at $p$. It is written $e_p$, or $e_p(f)$, and it is also called the **ramification index** of $f$ at $p$.
 :::
 
+::: lean def:brc-multiplicity
+:::
+
 The order does not depend on the charts. Another chart at $p$ is $\varphi(z)$ with $\varphi(0) = 0$ and $\varphi'(0) \ne 0$, and another chart at $f(p)$ is $\psi(w)$ with $\psi(0) = 0$ and $\psi'(0) \ne 0$. Neither change alters the order of a zero. Let $f$ be a meromorphic function on $X$, seen as a map to $\mathbb{P}^1$ as in @prop:rsurf-meromorphic-maps. Then $e_p$ is the order of the zero of $f - f(p)$ at $p$ when $f(p) \ne \infty$, and the order of the pole when $f(p) = \infty$. If $g \colon Y \to Z$ is another nonconstant holomorphic map, the orders of zeros multiply under composition, so
 $$ e_p(g \circ f) = e_{f(p)}(g) \, e_p(f) . $$ {#eq:brc-multiplicity-chain}
 
@@ -19,11 +22,14 @@ $$ e_p(g \circ f) = e_{f(p)}(g) \, e_p(f) . $$ {#eq:brc-multiplicity-chain}
 A point $p \in X$ with $e_p \ge 2$ is a **ramification point** of $f$, and its image $f(p)$ is a **branch point** of $f$.
 :::
 
+::: lean def:brc-branch-point
+:::
+
 In the normal form $w = z^k$, the derivative $k z^{k-1}$ is not $0$ for $z \ne 0$, so each point near $p$ other than $p$ has multiplicity $1$. Thus the ramification points form a closed discrete set, and a compact $X$ has finitely many of them.
 
 ## The degree
 
-::: theorem thm:brc-degree (The degree)
+::: theorem thm:brc-degree (The degree) {lean="none: Mathlib has no local normal form of a holomorphic map between Riemann surfaces and no degree of such a map"}
 Let $X$ and $Y$ be compact Riemann surfaces and let $f \colon X \to Y$ be a nonconstant holomorphic map.
 
 1. For each $q \in Y$ the fibre $f^{-1}(q)$ is finite, and the number
@@ -47,6 +53,9 @@ $$ \sum_{q \in g^{-1}(s)} \sum_{p \in f^{-1}(q)} e_q(g) \, e_p(f) = \sum_{q \in 
 The number $d_q$ of @thm:brc-degree is the **degree of a holomorphic map** $f$, written $\deg f$.
 :::
 
+::: lean def:brc-degree
+:::
+
 So $f$ takes each value of $Y$ exactly $\deg f$ times, counted with multiplicity, and it takes the values that are not branch points exactly $\deg f$ times (@fig:brc-fibre-count). For a meromorphic function $f$ on a compact $X$, the fibre over $\infty$ gives $\deg f$ as the number of poles, counted with their orders. The fibre over $0$ gives the number of zeros, so a nonconstant meromorphic function on a compact surface has as many zeros as poles.
 
 ::: figure fig:brc-fibre-count {fig=g6-brc-fibre-count width=0.7}
@@ -55,7 +64,7 @@ A map of degree $3$, drawn with $X$ above $Y$. Over most points of $Y$ the fibre
 
 The maps of Section 2.1 have the degrees $n$, $2$, $2$ and $d$, and the ramification points found there.
 
-::: corollary cor:brc-simple-pole (One simple pole)
+::: corollary cor:brc-simple-pole (One simple pole) {lean="none: the statement is about a map to the Riemann sphere, which Mathlib does not make a complex manifold"}
 Let $X$ be a compact Riemann surface with a meromorphic function $f$ that has exactly one pole, of order $1$. Then $f \colon X \to \mathbb{P}^1$ is a biholomorphic map.
 :::
 
@@ -69,7 +78,7 @@ So a compact surface of genus $g \ge 1$ has no meromorphic function with one sim
 
 By @prop:rsurf-sphere-functions, the meromorphic functions on $\mathbb{P}^1$ are the rational functions. We write $f = p/q$ with polynomials $p$ and $q$ without a common root, $q \ne 0$.
 
-::: proposition prop:brc-rational-degree (Degree of a rational function)
+::: proposition prop:brc-rational-degree (Degree of a rational function) {lean="none: a rational function is a map of the Riemann sphere to itself, and Mathlib does not make the sphere a complex manifold"}
 Let $f = p/q$ be a nonconstant rational function in lowest terms. Then $f \colon \mathbb{P}^1 \to \mathbb{P}^1$ has degree $\max(\deg p, \deg q)$.
 :::
 

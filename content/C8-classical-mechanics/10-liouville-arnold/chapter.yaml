@@ -1,0 +1,5 @@
+title: The Liouville-Arnold theorem
+budget: 34
+concepts: [liouville-integrable-system, integrals-in-involution, liouville-arnold-theorem, invariant-torus, quasi-periodic-motion, action-angle-variables, resonant-torus, frequency-map]
+figures: [c8-larn-opening, c8-larn-level-set, c8-larn-lattice, c8-larn-kronecker, c8-larn-cycles, c8-larn-action-angle, c8-larn-pendulum-action, c8-larn-period, c8-larn-central, c8-larn-resonance]
+sources: [arnold1989, josesaletan1998, goldsteinpoolesafko2002, liouville1855, arnold1963b, jacobi1866, cox1984, dullin1994, weyl1916, mineur1936, pelayovungoc2011]

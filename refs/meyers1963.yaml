@@ -1,0 +1,11 @@
+key: meyers1963
+type: article
+authors: [Norman G. Meyers]
+title: An L^p-estimate for the gradient of solutions of second order elliptic divergence equations
+journal: Annali della Scuola Normale Superiore di Pisa
+volume: 17
+year: 1963
+pages: 189-206
+url: https://www.numdam.org/item/ASNSP_1963_3_17_3_189_0/
+open: true
+note: The gradient of a weak solution is in L^p for some p above 2, with an example that shows the limit.

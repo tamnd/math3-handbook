@@ -1,7 +1,7 @@
 ---
 title: "Định lý Lie"
 source: content/A9-lie-algebras/03-nilpotent-solvable/05-nsol-lie.md
-source_hash: "9036e299"
+source_hash: "aee1a823"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mỗi $x \in \mathfrak{b}_n$ có $x e_1 = x_{11} e_1$, nên $e_1$ là một vect
 
 Bước chính của chứng minh là bổ đề sau, và đặc số $0$ được dùng ở dòng cuối cùng của nó.
 
-::: lemma lem:nsol-invariance (Bổ đề bất biến)
+::: lemma lem:nsol-invariance (Bổ đề bất biến) {lean="none: Mathlib uses the invariance lemma only inside its proof of Lie's theorem, in a private form"}
 Cho $k$ là một trường đặc số $0$, cho $L$ là một đại số con của $\mathfrak{gl}(V)$, cho $I$ là một iđêan của $L$, và cho $\lambda \colon I \to k$ tuyến tính. Khi đó không gian
 
 $$
@@ -48,6 +48,9 @@ Cho $V \ne 0$ là một không gian vectơ hữu hạn chiều trên $\mathbb{C}
 
 ::: proof
 Quy nạp theo $\dim L$. Nếu $L = 0$, mọi $v \ne 0$ đều được với $\lambda = 0$. Cho $\dim L \ge 1$ và giả sử định lý đúng với các số chiều nhỏ hơn. Vì $L$ giải được, $[L, L] \ne L$; nếu không thì $L^{(i)} = L \ne 0$ với mọi $i$. Chọn một không gian con $K$ có đối chiều $1$ trong $L$ chứa $[L, L]$. Khi đó $K$ là một iđêan, vì $[L, K] \subseteq [L, L] \subseteq K$. Nó giải được theo @prop:nsol-solvable-closed. Bằng quy nạp $K$ có một vectơ riêng chung $w$, với $aw = \lambda(a) w$ cho $a \in K$. Theo @lem:nsol-invariance, không gian $W$ gồm các vectơ mà trên đó mỗi $a \in K$ tác động như $\lambda(a)$ là bất biến dưới $L$, và $w \in W$. Chọn $z \in L$ ngoài $K$, để $L = K + \mathbb{C}z$. Vì $W \ne 0$ và $\mathbb{C}$ đóng đại số, $z|_W$ có một vectơ riêng $v \in W$, với $zv = cv$. Khi đó $(a + sz)v = (\lambda(a) + sc)v$ với $a \in K$ và $s \in \mathbb{C}$.
+:::
+
+::: lean thm:nsol-lie
 :::
 
 Chứng minh đã dùng hai điều về $\mathbb{C}$: đặc số của nó là $0$, trong bổ đề, và nó đóng đại số, cho vectơ riêng của $z$. Vậy chứng minh đúng trên mọi trường đóng đại số có đặc số $0$. @fig:nsol-lie-eigenvector vẽ bước cuối cùng.
@@ -105,7 +108,7 @@ for _, x := range ws { // the invariance lemma
 return eigenvectorIn(z, ws)
 ```
 
-::: corollary cor:nsol-triangular (Đại số giải được là tam giác)
+::: corollary cor:nsol-triangular (Đại số giải được là tam giác) {lean="none: the flag form of Lie's theorem; Mathlib gives a common eigenvector, not a full flag"}
 Cho $V$ có số chiều $n \ge 1$ trên $\mathbb{C}$.
 
 1. Nếu $L \subseteq \mathfrak{gl}(V)$ giải được, thì có một cờ $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ với $x V_i \subseteq V_i$ cho mọi $x \in L$ và mọi $i$. Trong một cơ sở thích ứng với cờ, mọi phần tử của $L$ là tam giác trên.
@@ -119,17 +122,17 @@ Cho $V$ có số chiều $n \ge 1$ trên $\mathbb{C}$.
 
 Hai toán tử giao hoán $S$ và $T$ sinh ra một đại số Lie abel, do đó giải được. Với nó @thm:nsol-lie và @cor:nsol-triangular cho A2, @prop:inv-common-eigenvector và @prop:inv-simultaneous-triangular trên $\mathbb{C}$. Ở đây bổ đề là sự kiện $T$ chuyển mỗi không gian riêng của $S$ vào chính nó.
 
-::: corollary cor:nsol-derived-nilpotent (Đại số dẫn xuất lũy linh)
+::: corollary cor:nsol-derived-nilpotent (Đại số dẫn xuất lũy linh) {lean="none: needs the flag form of Lie's theorem, which Mathlib does not state"}
 Cho $L$ là một đại số Lie giải được hữu hạn chiều trên $\mathbb{C}$. Khi đó $[L, L]$ lũy linh.
 :::
 
 ::: proof
-Theo @cor:nsol-triangular, phần 1, áp dụng cho đại số giải được $\operatorname{ad} L \subseteq \mathfrak{gl}(L)$, có một cơ sở của $L$ mà trong đó mọi $\operatorname{ad} x$ là tam giác trên. Móc của hai ma trận tam giác trên là tam giác trên chặt, như trong @sec:nsol-opening, và $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$. Vậy $\operatorname{ad}_L u$ là tam giác trên chặt, do đó lũy linh, với mọi $u \in [L, L]$. Khi đó hạn chế của $\operatorname{ad}_L u$ lên $[L, L]$ cũng lũy linh. Theo @thm:nsol-engel, $[L, L]$ lũy linh.
+Theo @cor:nsol-triangular, phần 1, áp dụng cho đại số giải được $\operatorname{ad} L \subseteq \mathfrak{gl}(L)$, có một cơ sở của $L$ mà trong đó mọi $\operatorname{ad} x$ là tam giác trên. Móc của hai ma trận tam giác trên là tam giác trên ngặt, như trong @sec:nsol-opening, và $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$. Vậy $\operatorname{ad}_L u$ là tam giác trên ngặt, do đó lũy linh, với mọi $u \in [L, L]$. Khi đó hạn chế của $\operatorname{ad}_L u$ lên $[L, L]$ cũng lũy linh. Theo @thm:nsol-engel, $[L, L]$ lũy linh.
 :::
 
 Chẳng hạn $[\mathfrak{b}_n, \mathfrak{b}_n] = \mathfrak{n}_n$ lũy linh. Chiều ngược lại đúng trên mọi trường. Nếu $[L, L]$ lũy linh, nó giải được theo @prop:nsol-nilpotent-solvable. Ngoài ra $L/[L, L]$ là abel, nên $L$ giải được theo @prop:nsol-solvable-closed.
 
-::: corollary cor:nsol-irreducible-one (Môđun bất khả quy của đại số giải được)
+::: corollary cor:nsol-irreducible-one (Môđun bất khả quy của đại số giải được) {lean="none: needs Lie's theorem over an algebraically closed field in the form of irreducible modules; Mathlib does not state it"}
 Cho $L$ là một đại số Lie giải được trên $\mathbb{C}$, và cho $V$ là một $L$-môđun bất khả quy hữu hạn chiều. Khi đó $\dim V = 1$.
 :::
 

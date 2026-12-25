@@ -10,9 +10,12 @@ The proof counts the points that the rotations fix on the unit sphere $S^2$.
 Let $G$ be a finite subgroup of $SO(3)$. A **pole** of $G$ is a unit vector $p$ with $gp = p$ for some $g \ne I$ in $G$.
 :::
 
+::: lean def:isp-pole
+:::
+
 By @thm:isp-euler, each $g \ne I$ in $G$ has exactly two poles, the two unit vectors on its axis. For a pole $p$, the stabilizer $G_p$ consists of the rotations in $G$ about the axis through $p$, with $I$. It acts faithfully on the plane $p^\perp$ by rotations, so it is cyclic by @thm:ipl-leonardo. Let $n_p = |G_p| \ge 2$. A rotation $g$ in $G$ maps poles to poles: if $hp = p$ then $(ghg^{-1})(gp) = gp$. So $G$ acts on the set of poles, and $n_p$ is the same for the poles in one orbit.
 
-::: proposition prop:isp-pole-counting (The pole equation)
+::: proposition prop:isp-pole-counting (The pole equation) {lean="none: the proof is long and is left to a later pass"}
 Let $G \ne \{I\}$ be a finite subgroup of $SO(3)$ of order $N$, and let its poles form $k$ orbits, with the stabilizer orders $n_1, \ldots, n_k$. Then
 $$2 \Bigl( 1 - \frac{1}{N} \Bigr) = \sum_{i = 1}^{k} \Bigl( 1 - \frac{1}{n_i} \Bigr).$$
 :::
@@ -48,7 +51,7 @@ The $62$ poles of the icosahedral group on the unit sphere, with the icosahedron
 
 ## The classification
 
-::: theorem thm:isp-finite-so3 (Finite subgroups of SO(3))
+::: theorem thm:isp-finite-so3 (Finite subgroups of SO(3)) {lean="none: the proof needs the pole equation, which this library has not stated yet"}
 A finite subgroup $G$ of $SO(3)$ is a cyclic group $C_n$ of rotations about one axis or a dihedral group $D_n$ of order $2n$. Otherwise it is the rotation group of a regular tetrahedron, octahedron or icosahedron with centre $0$.
 :::
 

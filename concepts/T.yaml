@@ -792,7 +792,7 @@
     en: Markov triple
     vi: bộ ba Markov
   forms:
-    en: [Markov triples, Markov number, Markov numbers]
+    en: [Markov triples]
   home: T1/12-olympiad-methods/03-oly-vieta
   prerequisites: [vieta-jumping]
 - id: primitive-prime-divisor
@@ -1174,7 +1174,7 @@
 - id: hasse-bound
   term:
     en: Hasse's bound
-    vi: chặn Hasse
+    vi: cận Hasse
   forms:
     en: [Hasse bound, Hasse's theorem]
   home: T4/06-curves-finite-fields/03-ecff-hasse
@@ -1207,10 +1207,10 @@
 - id: elliptic-discrete-logarithm
   term:
     en: elliptic curve discrete logarithm problem
-    vi: bài toán logarit rời rạc trên đường cong eliptic
+    vi: bài toán lôgarit rời rạc trên đường cong eliptic
   forms:
     en: [elliptic curve discrete logarithm, ECDLP]
-    vi: [logarit rời rạc trên đường cong eliptic]
+    vi: [lôgarit rời rạc trên đường cong eliptic]
   home: T4/07-cryptography/01-eccr-dlp
   prerequisites: [discrete-logarithm, group-law-elliptic]
 - id: elliptic-diffie-hellman
@@ -1543,3 +1543,2261 @@
     vi: [các đường cong Frey]
   home: T4/12-bsd-modularity/05-bsdm-fermat
   prerequisites: [fermat-last-theorem, elliptic-curve-field, curve-conductor]
+# T2 Algebraic Number Theory, Chapter 1
+- id: number-field
+  term:
+    en: number field
+    vi: trường số
+  forms:
+    en: [number fields, algebraic number field, algebraic number fields]
+    vi: [các trường số, trường số đại số]
+  home: T2/01-number-fields/02-nfld-fields
+  prerequisites: [extension-degree, primitive-element-theorem]
+  mathlib: NumberField
+- id: ring-of-integers
+  term:
+    en: ring of integers
+    vi: vành các số nguyên
+  forms:
+    en: [rings of integers, integer of a number field, integers of a number field]
+    vi: [các vành số nguyên, số nguyên của một trường số]
+  home: T2/01-number-fields/03-nfld-integers
+  prerequisites: [number-field, integral-closure, element-minimal-polynomial]
+  mathlib: NumberField.RingOfIntegers
+- id: signature-number-field
+  term:
+    en: signature of a number field
+    vi: ký số của trường số
+  forms:
+    en: [signatures of number fields, real embedding, real embeddings]
+    vi: [ký số của các trường số, phép nhúng thực]
+  home: T2/01-number-fields/04-nfld-embeddings
+  prerequisites: [number-field, separable-extension, complex-conjugation]
+- id: totally-real-field
+  term:
+    en: totally real field
+    vi: trường hoàn toàn thực
+  forms:
+    en: [totally real fields, totally real]
+    vi: [các trường hoàn toàn thực, hoàn toàn thực]
+  home: T2/01-number-fields/04-nfld-embeddings
+  prerequisites: [signature-number-field]
+  mathlib: NumberField.IsTotallyReal
+- id: integral-basis
+  term:
+    en: integral basis
+    vi: cơ sở nguyên
+  forms:
+    en: [integral bases]
+    vi: [các cơ sở nguyên]
+  home: T2/01-number-fields/05-nfld-basis
+  prerequisites: [ring-of-integers, field-trace, free-module]
+  mathlib: NumberField.integralBasis
+- id: power-integral-basis
+  term:
+    en: power integral basis
+    vi: cơ sở nguyên lũy thừa
+  forms:
+    en: [power integral bases, monogenic field, monogenic fields]
+    vi: [các cơ sở nguyên lũy thừa, trường đơn sinh]
+  home: T2/01-number-fields/05-nfld-basis
+  prerequisites: [integral-basis]
+- id: house-of-integer
+  term:
+    en: house of an algebraic integer
+    vi: nhà của số nguyên đại số
+  forms:
+    en: [houses of algebraic integers]
+    vi: [nhà của các số nguyên đại số]
+  home: T2/01-number-fields/06-nfld-house
+  prerequisites: [ring-of-integers, signature-number-field]
+  mathlib: NumberField.house
+- id: kronecker-theorem-unit-disc
+  term:
+    en: Kronecker's theorem on conjugates
+    vi: định lý Kronecker về các liên hợp
+  forms:
+    en: [Kronecker's theorem on roots of unity]
+    vi: [định lý Kronecker về căn của đơn vị]
+  home: T2/01-number-fields/06-nfld-house
+  prerequisites: [house-of-integer, root-of-unity]
+  mathlib: NumberField.Embeddings.pow_eq_one_of_norm_le_one
+# T2 Algebraic Number Theory, Chapter 2
+- id: discriminant-of-basis
+  term:
+    en: discriminant of a basis
+    vi: biệt thức của một cơ sở
+  forms:
+    en: [discriminants of bases]
+    vi: [biệt thức của các cơ sở]
+  home: T2/02-norm-trace-discriminant/03-nrmd-basis
+  prerequisites: [number-field, field-trace, determinant]
+  mathlib: Algebra.discr
+- id: field-discriminant
+  term:
+    en: discriminant of a number field
+    vi: biệt thức của trường số
+  forms:
+    en: [discriminants of number fields, discriminant of the field]
+    vi: [biệt thức của các trường số]
+  home: T2/02-norm-trace-discriminant/03-nrmd-basis
+  prerequisites: [discriminant-of-basis, integral-basis]
+  mathlib: NumberField.discr
+- id: order-in-number-field
+  term:
+    en: order in a number field
+    vi: thứ tự trong trường số
+  forms:
+    en: [orders in number fields, maximal order, maximal orders]
+    vi: [các thứ tự trong trường số, thứ tự tối đại]
+  home: T2/02-norm-trace-discriminant/05-nrmd-index
+  prerequisites: [ring-of-integers, integral-basis]
+- id: index-of-algebraic-integer
+  term:
+    en: index of an integer of K
+    vi: chỉ số của một số nguyên của K
+  forms:
+    en: [index of an algebraic integer]
+    vi: [chỉ số của một số nguyên đại số]
+  home: T2/02-norm-trace-discriminant/05-nrmd-index
+  prerequisites: [order-in-number-field, field-discriminant]
+- id: pure-cubic-field
+  term:
+    en: pure cubic field
+    vi: trường bậc ba thuần túy
+  forms:
+    en: [pure cubic fields]
+    vi: [các trường bậc ba thuần túy]
+  home: T2/02-norm-trace-discriminant/06-nrmd-finding
+  prerequisites: [number-field, field-discriminant]
+- id: stickelberger-discriminant-theorem
+  term:
+    en: Stickelberger's discriminant theorem
+    vi: định lý Stickelberger về biệt thức
+  forms:
+    en: [Stickelberger's theorem on discriminants]
+    vi: [định lý biệt thức của Stickelberger]
+  home: T2/02-norm-trace-discriminant/07-nrmd-stickelberger
+  prerequisites: [field-discriminant, permutation-sign]
+- id: biquadratic-field
+  term:
+    en: biquadratic field
+    vi: trường song bậc hai
+  forms:
+    en: [biquadratic fields, biquadratic number field]
+    vi: [các trường song bậc hai]
+  home: T2/02-norm-trace-discriminant/08-nrmd-composite
+  prerequisites: [number-field, compositum]
+- id: prime-of-number-field
+  term:
+    en: prime of a number field
+    vi: nguyên tố của trường số
+  forms:
+    en: [primes of a number field, primes of number fields]
+    vi: [các nguyên tố của trường số]
+  home: T2/03-ideal-factorization/02-idfn-dedekind
+  prerequisites: [ring-of-integers, prime-ideal, dedekind-domain]
+- id: norm-of-ideal
+  term:
+    en: norm of an ideal
+    vi: chuẩn của iđêan
+  forms:
+    en: [norms of ideals, ideal norm]
+    vi: [chuẩn của các iđêan]
+  home: T2/03-ideal-factorization/03-idfn-norm
+  prerequisites: [ring-of-integers, quotient-ring, integral-basis]
+  mathlib: Ideal.absNorm
+- id: hermite-normal-form-ideal
+  term:
+    en: Hermite normal form of an ideal
+    vi: dạng chuẩn Hermite của iđêan
+  forms:
+    en: [Hermite normal forms of ideals]
+    vi: [dạng chuẩn Hermite của các iđêan]
+  home: T2/03-ideal-factorization/04-idfn-computing
+  prerequisites: [hermite-normal-form, integral-basis, norm-of-ideal]
+- id: half-factorial-domain
+  term:
+    en: half-factorial domain
+    vi: miền nửa giai thừa
+  forms:
+    en: [half-factorial domains, half-factorial]
+    vi: [các miền nửa giai thừa, nửa giai thừa]
+  home: T2/03-ideal-factorization/06-idfn-elements
+  prerequisites: [irreducible-element, unique-factorization-domain]
+- id: ideal-number
+  term:
+    en: ideal number
+    vi: số lý tưởng
+  forms:
+    en: [ideal numbers]
+    vi: [các số lý tưởng]
+  home: T2/03-ideal-factorization/07-idfn-ideal-numbers
+  prerequisites: [norm-of-ideal, ideal-class-group, extended-ideal]
+# T2 Algebraic Number Theory, Chapter 4
+- id: ramification-index-prime
+  term:
+    en: ramification index of a prime ideal
+    vi: chỉ số phân nhánh của một iđêan nguyên tố
+  forms:
+    en: [ramification index of a prime, ramification indices of primes]
+    vi: [chỉ số phân nhánh của iđêan nguyên tố]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [prime-of-number-field, dedekind-domain]
+- id: residue-degree
+  term:
+    en: residue degree
+    vi: bậc thặng dư
+  forms:
+    en: [residue degrees, residue class degree]
+    vi: [bậc của trường thặng dư]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [prime-of-number-field, norm-of-ideal]
+- id: split-prime
+  term:
+    en: prime that splits completely
+    vi: số nguyên tố phân rã hoàn toàn
+  forms:
+    en: [primes that split completely, splits completely]
+    vi: [các số nguyên tố phân rã hoàn toàn]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [ramification-index-prime, residue-degree]
+- id: inert-prime
+  term:
+    en: inert prime
+    vi: số nguyên tố trơ
+  forms:
+    en: [inert primes]
+    vi: [các số nguyên tố trơ]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [ramification-index-prime, residue-degree]
+- id: ramified-prime
+  term:
+    en: ramified prime
+    vi: số nguyên tố phân nhánh
+  forms:
+    en: [ramified primes, totally ramified prime]
+    vi: [các số nguyên tố phân nhánh]
+  home: T2/04-ramification/02-ramk-efg
+  prerequisites: [ramification-index-prime]
+- id: conductor-of-order
+  term:
+    en: conductor of an order
+    vi: dẫn tử của một thứ tự
+  forms:
+    en: [conductors of orders]
+    vi: [dẫn tử của thứ tự]
+  home: T2/04-ramification/03-ramk-kummer-dedekind
+  prerequisites: [order-in-number-field]
+- id: kummer-dedekind-theorem
+  term:
+    en: Kummer-Dedekind theorem
+    vi: định lý Kummer-Dedekind
+  forms:
+    en: [theorem of Kummer and Dedekind]
+    vi: [định lý của Kummer và Dedekind]
+  home: T2/04-ramification/03-ramk-kummer-dedekind
+  prerequisites: [ramification-index-prime, residue-degree, index-of-algebraic-integer]
+- id: dedekind-criterion
+  term:
+    en: Dedekind's criterion
+    vi: tiêu chuẩn Dedekind
+  forms:
+    en: [Dedekind criterion]
+    vi: [tiêu chuẩn của Dedekind]
+  home: T2/04-ramification/04-ramk-dedekind-criterion
+  prerequisites: [kummer-dedekind-theorem]
+- id: different-ideal
+  term:
+    en: different of a number field
+    vi: iđêan sai phân của một trường số
+  forms:
+    en: [differents of number fields, relative different]
+    vi: [iđêan sai phân tương đối]
+  home: T2/04-ramification/06-ramk-different
+  prerequisites: [fractional-ideal, field-trace, field-discriminant]
+- id: decomposition-group
+  term:
+    en: decomposition group
+    vi: nhóm phân rã
+  forms:
+    en: [decomposition groups, decomposition group of a prime]
+    vi: [các nhóm phân rã]
+  home: T2/04-ramification/07-ramk-galois
+  prerequisites: [galois-group, prime-of-number-field]
+- id: inertia-group-prime
+  term:
+    en: inertia group of a prime
+    vi: nhóm quán tính của một số nguyên tố
+  forms:
+    en: [inertia groups of primes]
+    vi: [nhóm quán tính của số nguyên tố]
+  home: T2/04-ramification/07-ramk-galois
+  prerequisites: [decomposition-group]
+- id: frobenius-element
+  term:
+    en: Frobenius element
+    vi: phần tử Frobenius
+  forms:
+    en: [Frobenius elements]
+    vi: [các phần tử Frobenius]
+  home: T2/04-ramification/08-ramk-frobenius
+  prerequisites: [decomposition-group, inertia-group-prime, frobenius-automorphism]
+- id: quadratic-field
+  term:
+    en: quadratic field
+    vi: trường bậc hai
+  forms:
+    en: [quadratic fields, real quadratic field, real quadratic fields, imaginary quadratic field, imaginary quadratic fields]
+    vi: [các trường bậc hai, trường bậc hai thực, trường bậc hai ảo]
+  home: T2/08-quadratic-fields/02-qfld-character
+  prerequisites: [number-field, ring-of-integers]
+- id: fundamental-discriminant
+  term:
+    en: fundamental discriminant
+    vi: biệt thức cơ bản
+  forms:
+    en: [fundamental discriminants]
+    vi: [các biệt thức cơ bản]
+  home: T2/08-quadratic-fields/02-qfld-character
+  prerequisites: [quadratic-field, field-discriminant]
+  mathlib: Int.IsFundamentalDiscr
+- id: quadratic-field-character
+  term:
+    en: character of a quadratic field
+    vi: đặc trưng của trường bậc hai
+  forms:
+    en: [characters of quadratic fields, Kronecker symbol, Kronecker symbols]
+    vi: [các đặc trưng của trường bậc hai, ký hiệu Kronecker]
+  home: T2/08-quadratic-fields/02-qfld-character
+  prerequisites: [fundamental-discriminant, jacobi-symbol, quadratic-reciprocity]
+- id: norm-euclidean-field
+  term:
+    en: norm-Euclidean field
+    vi: trường Euclid theo chuẩn
+  forms:
+    en: [norm-Euclidean fields, norm-Euclidean]
+    vi: [các trường Euclid theo chuẩn, Euclid theo chuẩn]
+  home: T2/08-quadratic-fields/03-qfld-norm-euclidean
+  prerequisites: [quadratic-field, field-norm, euclidean-domain]
+- id: narrow-class-group
+  term:
+    en: narrow class group
+    vi: nhóm lớp hẹp
+  forms:
+    en: [narrow class groups, narrow class, narrow classes]
+    vi: [các nhóm lớp hẹp, lớp hẹp]
+  home: T2/08-quadratic-fields/04-qfld-forms
+  prerequisites: [ideal-class-group, quadratic-field, field-norm]
+- id: composition-of-forms
+  term:
+    en: composition of forms
+    vi: phép hợp thành các dạng
+  forms:
+    en: [composition of binary quadratic forms]
+    vi: [phép hợp thành các dạng toàn phương hai biến]
+  home: T2/08-quadratic-fields/05-qfld-composition
+  prerequisites: [narrow-class-group, norm-of-ideal]
+- id: form-class-group
+  term:
+    en: form class group
+    vi: nhóm lớp các dạng
+  forms:
+    en: [form class groups]
+    vi: [các nhóm lớp các dạng]
+  home: T2/08-quadratic-fields/05-qfld-composition
+  prerequisites: [composition-of-forms, narrow-class-group]
+- id: cycle-of-reduced-forms
+  term:
+    en: cycle of reduced forms
+    vi: chu trình các dạng rút gọn
+  forms:
+    en: [cycles of reduced forms]
+    vi: [các chu trình dạng rút gọn, chu trình các dạng thu gọn, các chu trình dạng thu gọn]
+  home: T2/08-quadratic-fields/06-qfld-real
+  prerequisites: [narrow-class-group, quadratic-field]
+- id: genus-of-forms
+  term:
+    en: genus of a form
+    vi: giống của một dạng
+  forms:
+    en: [genera of forms]
+    vi: [các giống của dạng]
+  home: T2/08-quadratic-fields/07-qfld-genus
+  prerequisites: [quadratic-field-character, narrow-class-group]
+- id: principal-genus
+  term:
+    en: principal genus
+    vi: giống chính
+  home: T2/08-quadratic-fields/07-qfld-genus
+  prerequisites: [genus-of-forms]
+- id: ambiguous-class
+  term:
+    en: ambiguous class
+    vi: lớp lưỡng nghĩa
+  forms:
+    en: [ambiguous classes]
+    vi: [các lớp lưỡng nghĩa]
+  home: T2/08-quadratic-fields/07-qfld-genus
+  prerequisites: [narrow-class-group]
+# T2 Algebraic Number Theory, Chapter 9
+- id: cyclotomic-integer
+  term:
+    en: cyclotomic integer
+    vi: số nguyên chia đường tròn
+  forms:
+    en: [cyclotomic integers]
+    vi: [các số nguyên chia đường tròn]
+  home: T2/09-cyclotomic-fields/01-cyfd-opening
+  prerequisites: [cyclotomic-field, ring-of-integers]
+- id: cyclotomic-unit
+  term:
+    en: cyclotomic unit
+    vi: đơn vị chia đường tròn
+  forms:
+    en: [cyclotomic units]
+    vi: [các đơn vị chia đường tròn]
+  home: T2/09-cyclotomic-fields/04-cyfd-units
+  prerequisites: [cyclotomic-integer, cyclotomic-field]
+- id: kummer-unit-lemma
+  term:
+    en: Kummer's lemma on units
+    vi: bổ đề Kummer về đơn vị
+  home: T2/09-cyclotomic-fields/04-cyfd-units
+  prerequisites: [cyclotomic-integer, cyclotomic-field]
+- id: regular-prime
+  term:
+    en: regular prime
+    vi: số nguyên tố chính quy
+  forms:
+    en: [regular primes, irregular prime, irregular primes]
+    vi: [các số nguyên tố chính quy, số nguyên tố không chính quy]
+  home: T2/09-cyclotomic-fields/05-cyfd-regular
+  prerequisites: [ideal-class-group, cyclotomic-field]
+- id: first-case-flt
+  term:
+    en: first case of Fermat's last theorem
+    vi: trường hợp thứ nhất của định lý lớn Fermat
+  forms:
+    en: [second case of Fermat's last theorem]
+    vi: [trường hợp thứ hai của định lý lớn Fermat]
+  home: T2/09-cyclotomic-fields/06-cyfd-first-case
+  prerequisites: [fermat-last-theorem, regular-prime, kummer-unit-lemma]
+- id: kummer-criterion
+  term:
+    en: Kummer's criterion
+    vi: tiêu chuẩn Kummer
+  home: T2/09-cyclotomic-fields/08-cyfd-criterion
+  prerequisites: [regular-prime]
+- id: jacobi-sum
+  term:
+    en: Jacobi sum
+    vi: tổng Jacobi
+  forms:
+    en: [Jacobi sums]
+    vi: [các tổng Jacobi]
+  home: T2/09-cyclotomic-fields/09-cyfd-jacobi
+  prerequisites: [gauss-sum, cyclotomic-integer]
+- id: stickelberger-theorem
+  term:
+    en: Stickelberger's theorem
+    vi: định lý Stickelberger
+  home: T2/09-cyclotomic-fields/10-cyfd-after
+  prerequisites: [jacobi-sum, ideal-class-group]
+- id: absolute-value-on-field
+  term:
+    en: absolute value on a field
+    vi: giá trị tuyệt đối trên một trường
+  forms:
+    en: [absolute values on a field, nonarchimedean absolute value, nonarchimedean absolute values]
+    vi: [các giá trị tuyệt đối trên một trường, giá trị tuyệt đối phi Archimedes]
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [field, p-adic-absolute-value, ultrametric]
+- id: place-of-number-field
+  term:
+    en: place of a number field
+    vi: chỗ của một trường số
+  forms:
+    en: [places of a number field]
+    vi: [các chỗ của một trường số]
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [absolute-value-on-field, number-field]
+- id: ostrowski-theorem
+  term:
+    en: Ostrowski's theorem
+    vi: định lý Ostrowski
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [absolute-value-on-field, place-of-number-field]
+  mathlib: Rat.AbsoluteValue.equiv_real_or_padic
+- id: product-formula
+  term:
+    en: product formula
+    vi: công thức tích
+  home: T2/11-p-adic-numbers/02-padl-absolute-values
+  prerequisites: [place-of-number-field]
+  mathlib: NumberField.prod_abs_eq_one
+- id: p-adic-integers
+  term:
+    en: ring of p-adic integers
+    vi: vành các số nguyên p-adic
+  home: T2/11-p-adic-numbers/03-padl-field
+  prerequisites: [p-adic-number, discrete-valuation-ring]
+  mathlib: PadicInt
+- id: p-adic-expansion
+  term:
+    en: p-adic expansion
+    vi: khai triển p-adic
+  forms:
+    en: [p-adic expansions]
+    vi: [các khai triển p-adic]
+  home: T2/11-p-adic-numbers/03-padl-field
+  prerequisites: [p-adic-integers]
+- id: hensel-lemma-p-adic
+  term:
+    en: Hensel's lemma for p-adic integers
+    vi: bổ đề Hensel cho số nguyên p-adic
+  home: T2/11-p-adic-numbers/04-padl-hensel
+  prerequisites: [p-adic-integers, hensel-lifting]
+  mathlib: hensels_lemma
+- id: strassmann-theorem
+  term:
+    en: Strassmann's theorem
+    vi: định lý Strassmann
+  home: T2/11-p-adic-numbers/05-padl-series
+  prerequisites: [p-adic-integers, power-series]
+- id: hasse-minkowski-theorem
+  term:
+    en: Hasse-Minkowski theorem
+    vi: định lý Hasse-Minkowski
+  home: T2/11-p-adic-numbers/06-padl-local-global
+  prerequisites: [p-adic-number, quadratic-form]
+- id: euclidean-lattice
+  term:
+    en: Euclidean lattice
+    vi: dàn Euclid
+  forms:
+    en: [Euclidean lattices]
+    vi: [các dàn Euclid]
+  home: T2/05-geometry-of-numbers/02-geon-lattices
+  prerequisites: [basis, linear-independence]
+- id: lattice-covolume
+  term:
+    en: covolume of a lattice
+    vi: đối thể tích của dàn
+  forms:
+    en: [covolume, covolumes]
+    vi: [đối thể tích]
+  home: T2/05-geometry-of-numbers/02-geon-lattices
+  prerequisites: [euclidean-lattice, determinant]
+- id: blichfeldt-lemma
+  term:
+    en: Blichfeldt's lemma
+    vi: bổ đề Blichfeldt
+  forms:
+    en: [Blichfeldt's principle]
+    vi: [nguyên lý Blichfeldt]
+  home: T2/05-geometry-of-numbers/03-geon-minkowski
+  prerequisites: [lattice-covolume]
+- id: minkowski-convex-body-theorem
+  term:
+    en: Minkowski's convex body theorem
+    vi: định lý Minkowski về vật lồi
+  forms:
+    en: [Minkowski's lattice point theorem]
+    vi: [định lý điểm dàn của Minkowski]
+  home: T2/05-geometry-of-numbers/03-geon-minkowski
+  prerequisites: [blichfeldt-lemma, convex-set]
+- id: linear-forms-theorem
+  term:
+    en: Minkowski's theorem on linear forms
+    vi: định lý Minkowski về các dạng tuyến tính
+  forms:
+    en: [Minkowski's linear forms theorem]
+    vi: [định lý dạng tuyến tính của Minkowski]
+  home: T2/05-geometry-of-numbers/04-geon-first-uses
+  prerequisites: [minkowski-convex-body-theorem]
+- id: canonical-embedding-number-field
+  term:
+    en: canonical embedding of a number field
+    vi: phép nhúng chính tắc của một trường số
+  forms:
+    en: [canonical embeddings of number fields]
+    vi: [các phép nhúng chính tắc của trường số]
+  home: T2/05-geometry-of-numbers/05-geon-embedding
+  prerequisites: [euclidean-lattice, number-field, field-discriminant]
+- id: minkowski-bound
+  term:
+    en: Minkowski bound
+    vi: cận Minkowski
+  forms:
+    en: [Minkowski bounds, Minkowski's bound]
+    vi: [các cận Minkowski]
+  home: T2/05-geometry-of-numbers/07-geon-bound
+  prerequisites: [minkowski-convex-body-theorem, canonical-embedding-number-field, norm-of-ideal]
+- id: hermite-theorem-discriminant
+  term:
+    en: Hermite's theorem on discriminants
+    vi: định lý Hermite về biệt thức
+  forms:
+    en: [Hermite finiteness theorem]
+    vi: [định lý hữu hạn của Hermite]
+  home: T2/05-geometry-of-numbers/08-geon-hermite
+  prerequisites: [minkowski-convex-body-theorem, canonical-embedding-number-field]
+
+# T2 Algebraic Number Theory, Chapter 6
+- id: class-number-field
+  term:
+    en: class number of a number field
+    vi: số lớp của một trường số
+  forms:
+    en: [class number, class numbers, class numbers of number fields]
+    vi: [số lớp, các số lớp của trường số]
+  home: T2/06-class-group/02-fcls-finite
+  prerequisites: [ideal-class-group, ring-of-integers]
+  mathlib: NumberField.classNumber
+- id: finiteness-of-class-group
+  term:
+    en: finiteness of the class group
+    vi: tính hữu hạn của nhóm lớp
+  forms:
+    en: [finiteness of class groups]
+    vi: [tính hữu hạn của các nhóm lớp]
+  home: T2/06-class-group/02-fcls-finite
+  prerequisites: [ideal-class-group, minkowski-bound, norm-of-ideal]
+- id: class-group-relation-matrix
+  term:
+    en: relation matrix of a class group
+    vi: ma trận quan hệ của nhóm lớp
+  forms:
+    en: [relation matrices of class groups]
+    vi: [các ma trận quan hệ của nhóm lớp]
+  home: T2/06-class-group/04-fcls-machine
+  prerequisites: [ideal-class-group, finiteness-of-class-group, integer-smith-form]
+- id: s-integers
+  term:
+    en: S-integer
+    vi: số S-nguyên
+  forms:
+    en: [S-integers, ring of S-integers]
+    vi: [các số S-nguyên, vành các số S-nguyên]
+  home: T2/06-class-group/06-fcls-s-integers
+  prerequisites: [ring-of-integers, dedekind-domain, ring-localization, prime-of-number-field]
+- id: hurwitz-division-lemma
+  term:
+    en: Hurwitz's division lemma
+    vi: bổ đề chia của Hurwitz
+  forms:
+    en: [Hurwitz's lemma]
+    vi: [bổ đề Hurwitz]
+  home: T2/06-class-group/07-fcls-second-proof
+  prerequisites: [number-field, integral-basis, ring-of-integers]
+- id: logarithmic-embedding
+  term:
+    en: logarithmic embedding
+    vi: phép nhúng lôgarit
+  forms:
+    en: [logarithmic embeddings]
+    vi: [các phép nhúng lôgarit]
+  home: T2/07-unit-theorem/02-unth-log
+  prerequisites: [signature-number-field]
+  mathlib: NumberField.Units.logEmbedding
+- id: unit-lattice
+  term:
+    en: unit lattice
+    vi: dàn các phần tử khả nghịch
+  forms:
+    en: [unit lattices]
+    vi: [các dàn phần tử khả nghịch]
+  home: T2/07-unit-theorem/02-unth-log
+  prerequisites: [logarithmic-embedding, euclidean-lattice]
+  mathlib: NumberField.Units.unitLattice
+- id: dirichlet-unit-theorem
+  term:
+    en: Dirichlet's unit theorem
+    vi: định lý Dirichlet về các phần tử khả nghịch
+  forms:
+    en: [Dirichlet unit theorem]
+    vi: [định lý Dirichlet về phần tử khả nghịch]
+  home: T2/07-unit-theorem/03-unth-dirichlet
+  prerequisites: [unit-lattice, minkowski-convex-body-theorem]
+- id: fundamental-units
+  term:
+    en: system of fundamental units
+    vi: hệ phần tử khả nghịch cơ bản
+  forms:
+    en: [systems of fundamental units, fundamental unit, fundamental units]
+    vi: [các hệ phần tử khả nghịch cơ bản, phần tử khả nghịch cơ bản]
+  home: T2/07-unit-theorem/04-unth-regulator
+  prerequisites: [dirichlet-unit-theorem]
+  mathlib: NumberField.Units.fundSystem
+- id: regulator-number-field
+  term:
+    en: regulator of a number field
+    vi: số điều chỉnh của một trường số
+  forms:
+    en: [regulators of number fields, regulator]
+    vi: [các số điều chỉnh của trường số, số điều chỉnh]
+  home: T2/07-unit-theorem/04-unth-regulator
+  prerequisites: [fundamental-units, lattice-covolume]
+  mathlib: NumberField.Units.regulator
+- id: cm-field
+  term:
+    en: CM field
+    vi: trường CM
+  forms:
+    en: [CM fields]
+    vi: [các trường CM]
+  home: T2/07-unit-theorem/06-unth-cm
+  prerequisites: [totally-real-field]
+  mathlib: NumberField.IsCMField
+- id: s-unit
+  term:
+    en: S-unit
+    vi: phần tử S-khả nghịch
+  forms:
+    en: [S-units]
+    vi: [các phần tử S-khả nghịch]
+  home: T2/07-unit-theorem/07-unth-s-units
+  prerequisites: [dedekind-domain, dirichlet-unit-theorem]
+- id: s-unit-equation
+  term:
+    en: S-unit equation
+    vi: phương trình phần tử S-khả nghịch
+  forms:
+    en: [S-unit equations]
+    vi: [các phương trình phần tử S-khả nghịch]
+  home: T2/07-unit-theorem/07-unth-s-units
+  prerequisites: [s-unit]
+# T2 Algebraic Number Theory, Chapter 10
+- id: dirichlet-series
+  term:
+    en: Dirichlet series
+    vi: chuỗi Dirichlet
+  forms:
+    vi: [các chuỗi Dirichlet]
+  home: T2/10-dedekind-zeta/02-dzet-series
+  prerequisites: [series, absolute-convergence]
+  mathlib: LSeries
+- id: lipschitz-boundary-cover
+  term:
+    en: Lipschitz boundary
+    vi: biên Lipschitz
+  forms:
+    en: [Lipschitz boundaries]
+    vi: [các biên Lipschitz]
+  home: T2/10-dedekind-zeta/03-dzet-counting
+  prerequisites: [lipschitz-map]
+- id: ideal-counting-function
+  term:
+    en: ideal counting function
+    vi: hàm đếm iđêan
+  forms:
+    en: [ideal counting functions]
+    vi: [các hàm đếm iđêan]
+  home: T2/10-dedekind-zeta/04-dzet-ideals
+  prerequisites: [norm-of-ideal, ideal-class-group]
+- id: dedekind-zeta-function
+  term:
+    en: Dedekind zeta function
+    vi: hàm zeta Dedekind
+  forms:
+    en: [Dedekind zeta functions]
+    vi: [các hàm zeta Dedekind]
+  home: T2/10-dedekind-zeta/05-dzet-formula
+  prerequisites: [dirichlet-series, norm-of-ideal, number-field]
+  mathlib: NumberField.dedekindZeta
+- id: analytic-class-number-formula
+  term:
+    en: analytic class number formula
+    vi: công thức giải tích cho số lớp
+  forms:
+    en: [class number formula]
+    vi: [công thức số lớp]
+  home: T2/10-dedekind-zeta/05-dzet-formula
+  prerequisites: [dedekind-zeta-function, ideal-class-group, field-discriminant]
+  mathlib: NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT
+- id: dirichlet-l-function
+  term:
+    en: Dirichlet L-function
+    vi: hàm L Dirichlet
+  forms:
+    en: [Dirichlet L-functions]
+    vi: [các hàm L Dirichlet]
+  home: T2/10-dedekind-zeta/06-dzet-l-functions
+  prerequisites: [dirichlet-series, dirichlet-character]
+  mathlib: DirichletCharacter.LFunction
+- id: dirichlet-density
+  term:
+    en: Dirichlet density
+    vi: mật độ Dirichlet
+  forms:
+    en: [Dirichlet densities]
+    vi: [các mật độ Dirichlet]
+  home: T2/10-dedekind-zeta/08-dzet-density
+  prerequisites: [dirichlet-series, prime-number]
+  mathlib: NumberField.Set.HasDirichletDensity
+# T3 Analytic Number Theory, Chapter 1
+- id: partial-summation
+  term:
+    en: partial summation
+    vi: phép lấy tổng từng phần
+  forms:
+    en: [summation by parts]
+    vi: [lấy tổng từng phần]
+  home: T3/01-dirichlet-series/02-ands-partial-summation
+  prerequisites: [series, riemann-integral]
+  mathlib: sum_mul_eq_sub_integral_mul
+- id: abscissa-of-convergence
+  term:
+    en: abscissa of convergence
+    vi: hoành độ hội tụ
+  forms:
+    en: [abscissas of convergence]
+    vi: [các hoành độ hội tụ]
+  home: T3/01-dirichlet-series/03-ands-convergence
+  prerequisites: [arithmetic-function, series]
+- id: abscissa-of-absolute-convergence
+  term:
+    en: abscissa of absolute convergence
+    vi: hoành độ hội tụ tuyệt đối
+  forms:
+    en: [abscissas of absolute convergence]
+    vi: [các hoành độ hội tụ tuyệt đối]
+  home: T3/01-dirichlet-series/03-ands-convergence
+  prerequisites: [abscissa-of-convergence, absolute-convergence]
+  mathlib: LSeries.abscissaOfAbsConv
+- id: landau-lemma-dirichlet
+  term:
+    en: Landau's lemma
+    vi: bổ đề Landau
+  forms:
+    en: [lemma of Landau]
+    vi: [bổ đề Landau về chuỗi Dirichlet]
+  home: T3/01-dirichlet-series/06-ands-landau
+  prerequisites: [abscissa-of-convergence, analytic-continuation]
+  mathlib: LSeries.positive_of_differentiable_of_eqOn
+- id: mean-value-arithmetic-function
+  term:
+    en: mean value of an arithmetic function
+    vi: giá trị trung bình của hàm số học
+  forms:
+    en: [mean values of arithmetic functions]
+    vi: [các giá trị trung bình của hàm số học]
+  home: T3/01-dirichlet-series/07-ands-mean-values
+  prerequisites: [arithmetic-function]
+- id: dirichlet-divisor-problem
+  term:
+    en: Dirichlet divisor problem
+    vi: bài toán ước số Dirichlet
+  forms:
+    en: [divisor problem of Dirichlet]
+    vi: [bài toán ước số của Dirichlet]
+  home: T3/01-dirichlet-series/07-ands-mean-values
+  prerequisites: [mean-value-arithmetic-function, partial-summation]
+- id: gauss-circle-problem
+  term:
+    en: Gauss circle problem
+    vi: bài toán đường tròn Gauss
+  forms:
+    en: [circle problem of Gauss]
+    vi: [bài toán đường tròn của Gauss]
+  home: T3/01-dirichlet-series/07-ands-mean-values
+  prerequisites: [mean-value-arithmetic-function, sum-of-two-squares]
+- id: mertens-theorems
+  term:
+    en: Mertens' theorems
+    vi: các định lý Mertens
+  forms:
+    en: [theorem of Mertens, theorems of Mertens]
+    vi: [định lý Mertens, các định lý của Mertens]
+  home: T3/01-dirichlet-series/08-ands-mertens
+  prerequisites: [partial-summation, prime-number, euler-constant, chebyshev-function]
+# T3 Analytic Number Theory, Chapter 2
+- id: critical-strip
+  term:
+    en: critical strip
+    vi: dải tới hạn
+  forms:
+    en: [critical strips]
+    vi: [các dải tới hạn]
+  home: T3/02-zeta-critical-strip/01-anzf-opening
+  prerequisites: [riemann-zeta-function, analytic-continuation]
+- id: critical-line-zeta
+  term:
+    en: critical line
+    vi: đường tới hạn
+  forms:
+    en: [critical line of the zeta function]
+    vi: [đường tới hạn của hàm zeta]
+  home: T3/02-zeta-critical-strip/01-anzf-opening
+  prerequisites: [critical-strip]
+- id: trivial-zero
+  term:
+    en: trivial zero
+    vi: không điểm tầm thường
+  forms:
+    en: [trivial zeros]
+    vi: [các không điểm tầm thường]
+  home: T3/02-zeta-critical-strip/01-anzf-opening
+  prerequisites: [riemann-zeta-function]
+  mathlib: riemannZeta_neg_two_mul_nat_add_one
+- id: nontrivial-zero
+  term:
+    en: nontrivial zero
+    vi: không điểm không tầm thường
+  forms:
+    en: [nontrivial zeros]
+    vi: [các không điểm không tầm thường]
+  home: T3/02-zeta-critical-strip/01-anzf-opening
+  prerequisites: [critical-strip]
+- id: periodic-bernoulli-function
+  term:
+    en: periodic Bernoulli function
+    vi: hàm Bernoulli tuần hoàn
+  forms:
+    en: [periodic Bernoulli functions]
+    vi: [các hàm Bernoulli tuần hoàn]
+  home: T3/02-zeta-critical-strip/03-anzf-euler-maclaurin
+  prerequisites: []
+  mathlib: periodizedBernoulli
+- id: complex-stirling-formula
+  term:
+    en: Stirling's formula in the plane
+    vi: công thức Stirling trong mặt phẳng phức
+  forms:
+    en: [complex Stirling formula]
+    vi: [công thức Stirling phức]
+  home: T3/02-zeta-critical-strip/04-anzf-stirling
+  prerequisites: [gamma-function, periodic-bernoulli-function]
+- id: phragmen-lindelof-strip
+  term:
+    en: Phragmén-Lindelöf theorem for a strip
+    vi: định lý Phragmén-Lindelöf cho một dải
+  forms:
+    en: [Phragmén-Lindelöf theorem]
+    vi: [định lý Phragmén-Lindelöf]
+  home: T3/02-zeta-critical-strip/05-anzf-growth
+  prerequisites: [maximum-modulus-principle]
+  mathlib: PhragmenLindelof.vertical_strip
+- id: convexity-bound
+  term:
+    en: convexity bound
+    vi: cận theo tính lồi
+  forms:
+    en: [convexity bounds]
+    vi: [các cận theo tính lồi]
+  home: T3/02-zeta-critical-strip/05-anzf-growth
+  prerequisites: [phragmen-lindelof-strip, riemann-zeta-function]
+- id: riemann-xi-function
+  term:
+    en: Riemann's xi function
+    vi: hàm xi Riemann
+  forms:
+    en: [xi function]
+    vi: [hàm xi]
+  home: T3/02-zeta-critical-strip/06-anzf-product
+  prerequisites: [riemann-zeta-function, entire-function]
+# T3 Analytic Number Theory, Chapter 3
+- id: logarithmic-integral
+  term:
+    en: logarithmic integral
+    vi: tích phân lôgarit
+  forms:
+    en: [logarithmic integrals]
+    vi: [hàm tích phân lôgarit]
+  home: T3/03-prime-number-theorem/01-anpt-opening
+  prerequisites: [riemann-integral, prime-number-theorem]
+- id: newman-tauberian-theorem
+  term:
+    en: Newman's Tauberian theorem
+    vi: định lý Tauber của Newman
+  forms:
+    en: [Newman's analytic theorem, theorem of Newman]
+    vi: [định lý giải tích của Newman]
+  home: T3/03-prime-number-theorem/04-anpt-tauberian
+  prerequisites: [residue-theorem, holomorphic-function, improper-integral]
+- id: wiener-ikehara-theorem
+  term:
+    en: Wiener-Ikehara theorem
+    vi: định lý Wiener-Ikehara
+  forms:
+    en: [theorem of Wiener and Ikehara]
+    vi: [định lý của Wiener và Ikehara]
+  home: T3/03-prime-number-theorem/05-anpt-wiener-ikehara
+  prerequisites: [dirichlet-series, partial-summation]
+  mathlib: WienerIkehara.tendsto_sum_div
+- id: mertens-function
+  term:
+    en: Mertens function
+    vi: hàm Mertens
+  forms:
+    en: [Mertens functions, function of Mertens]
+    vi: [hàm số Mertens]
+  home: T3/03-prime-number-theorem/06-anpt-mobius
+  prerequisites: [mobius-function]
+- id: selberg-symmetry-formula
+  term:
+    en: Selberg's symmetry formula
+    vi: công thức đối xứng Selberg
+  forms:
+    en: [symmetry formula of Selberg, Selberg's formula]
+    vi: [công thức đối xứng của Selberg]
+  home: T3/03-prime-number-theorem/07-anpt-selberg
+  prerequisites: [von-mangoldt-function, chebyshev-function, partial-summation]
+- id: hensel-factorization
+  term:
+    en: Hensel's lemma for factorizations
+    vi: bổ đề Hensel cho phân tích nhân tử
+  forms:
+    en: [factorization form of Hensel's lemma]
+    vi: [dạng phân tích nhân tử của bổ đề Hensel]
+  home: T5/03-hensels-lemma/02-lhen-factorization
+  prerequisites: [valuation-ring, hensel-lemma-p-adic, resultant]
+- id: primitive-zero
+  term:
+    en: primitive zero of a form
+    vi: nghiệm nguyên thủy của một dạng
+  forms:
+    en: [primitive zeros of a form, primitive zero, primitive zeros]
+    vi: [nghiệm nguyên thủy]
+  home: T5/03-hensels-lemma/06-lhen-congruences
+  prerequisites: [valuation-ring, multivariate-polynomial-ring]
+- id: henselian-ring
+  term:
+    en: henselian ring
+    vi: vành Hensel
+  forms:
+    en: [henselian rings, henselian local ring, henselian]
+    vi: [các vành Hensel]
+  home: T5/03-hensels-lemma/07-lhen-henselian
+  prerequisites: [local-ring, hensel-factorization]
+  mathlib: HenselianLocalRing
+# T3 Analytic Number Theory, Chapter 4
+- id: principal-character
+  term:
+    en: principal character
+    vi: đặc trưng chính
+  forms:
+    en: [principal characters]
+    vi: [các đặc trưng chính]
+  home: T3/04-characters-l-functions/02-anch-characters
+  prerequisites: [dirichlet-character]
+- id: induced-dirichlet-character
+  term:
+    en: induced character modulo q
+    vi: đặc trưng cảm sinh modulo q
+  forms:
+    en: [induced characters modulo q]
+    vi: [các đặc trưng cảm sinh modulo q]
+  home: T3/04-characters-l-functions/03-anch-primitive-characters
+  prerequisites: [dirichlet-character]
+  mathlib: DirichletCharacter.FactorsThrough
+- id: primitive-dirichlet-character
+  term:
+    en: primitive character
+    vi: đặc trưng nguyên thủy
+  forms:
+    en: [primitive characters]
+    vi: [các đặc trưng nguyên thủy]
+  home: T3/04-characters-l-functions/03-anch-primitive-characters
+  prerequisites: [induced-dirichlet-character]
+  mathlib: DirichletCharacter.IsPrimitive
+- id: conductor-dirichlet-character
+  term:
+    en: conductor of a character
+    vi: dẫn tử của đặc trưng
+  forms:
+    en: [conductors of characters]
+    vi: [các dẫn tử của đặc trưng]
+  home: T3/04-characters-l-functions/03-anch-primitive-characters
+  prerequisites: [primitive-dirichlet-character]
+  mathlib: DirichletCharacter.conductor
+- id: real-dirichlet-character
+  term:
+    en: real character
+    vi: đặc trưng thực
+  forms:
+    en: [real characters]
+    vi: [các đặc trưng thực]
+  home: T3/04-characters-l-functions/04-anch-real
+  prerequisites: [dirichlet-character]
+- id: gauss-sum-character
+  term:
+    en: Gauss sum of a character
+    vi: tổng Gauss của đặc trưng
+  forms:
+    en: [Gauss sums of characters]
+    vi: [các tổng Gauss của đặc trưng]
+  home: T3/04-characters-l-functions/05-anch-gauss-sums
+  prerequisites: [dirichlet-character, gauss-sum]
+  mathlib: gaussSum
+- id: polya-vinogradov-inequality
+  term:
+    en: Pólya-Vinogradov inequality
+    vi: bất đẳng thức Pólya-Vinogradov
+  forms:
+    en: [inequality of Pólya and Vinogradov]
+    vi: [bất đẳng thức của Pólya và Vinogradov]
+  home: T3/04-characters-l-functions/05-anch-gauss-sums
+  prerequisites: [primitive-dirichlet-character, gauss-sum-character]
+- id: hurwitz-zeta-function
+  term:
+    en: Hurwitz zeta function
+    vi: hàm zeta Hurwitz
+  forms:
+    en: [Hurwitz zeta functions]
+    vi: [các hàm zeta Hurwitz]
+  home: T3/04-characters-l-functions/06-anch-l-functions
+  prerequisites: [riemann-zeta-function]
+  mathlib: HurwitzZeta.hurwitzZeta
+- id: root-number-character
+  term:
+    en: root number of a character
+    vi: số gốc của đặc trưng
+  forms:
+    en: [root numbers of characters]
+    vi: [các số gốc của đặc trưng]
+  home: T3/04-characters-l-functions/07-anch-functional
+  prerequisites: [gauss-sum-character, primitive-dirichlet-character]
+  mathlib: DirichletCharacter.rootNumber
+- id: unramified-extension
+  term:
+    en: unramified extension
+    vi: mở rộng không phân nhánh
+  forms:
+    en: [unramified extensions]
+    vi: [các mở rộng không phân nhánh]
+  home: T5/06-unramified-ramified/02-lunr-unramified
+  prerequisites: [ramification-index-fields, residue-degree-fields, separable-extension]
+- id: maximal-unramified-extension
+  term:
+    en: maximal unramified extension
+    vi: mở rộng không phân nhánh cực đại
+  home: T5/06-unramified-ramified/04-lunr-maximal
+  prerequisites: [unramified-extension, algebraic-closure]
+- id: totally-ramified-extension
+  term:
+    en: totally ramified extension
+    vi: mở rộng phân nhánh hoàn toàn
+  forms:
+    en: [totally ramified extensions]
+    vi: [các mở rộng phân nhánh hoàn toàn]
+  home: T5/06-unramified-ramified/05-lunr-eisenstein
+  prerequisites: [ramification-index-fields]
+- id: eisenstein-polynomial
+  term:
+    en: Eisenstein polynomial
+    vi: đa thức Eisenstein
+  forms:
+    en: [Eisenstein polynomials]
+    vi: [các đa thức Eisenstein]
+  home: T5/06-unramified-ramified/05-lunr-eisenstein
+  prerequisites: [discrete-valuation, eisenstein-criterion]
+- id: tamely-ramified-extension
+  term:
+    en: tamely ramified extension
+    vi: mở rộng phân nhánh hiền
+  forms:
+    en: [tamely ramified extensions, tame extension, tame extensions]
+    vi: [các mở rộng phân nhánh hiền]
+  home: T5/06-unramified-ramified/06-lunr-tame
+  prerequisites: [ramification-index-fields, unramified-extension]
+- id: serre-mass-formula
+  term:
+    en: Serre's mass formula
+    vi: công thức khối lượng Serre
+  home: T5/06-unramified-ramified/07-lunr-finite
+  prerequisites: [totally-ramified-extension, eisenstein-polynomial]
+
+# T3 Analytic Number Theory, Chapter 5
+- id: prime-number-theorem-progressions
+  term:
+    en: prime number theorem for arithmetic progressions
+    vi: định lý số nguyên tố cho cấp số cộng
+  forms:
+    en: [prime number theorem in arithmetic progressions]
+    vi: [định lý số nguyên tố trong cấp số cộng]
+  home: T3/05-primes-in-progressions/06-anpr-asymptotic
+  prerequisites: [prime-number-theorem, dirichlet-theorem-primes, dirichlet-l-function]
+  mathlib: Nat.isEquivalent_card_prime_modEq
+- id: prime-number-race
+  term:
+    en: prime number race
+    vi: cuộc đua số nguyên tố
+  forms:
+    en: [prime number races]
+    vi: [các cuộc đua số nguyên tố]
+  home: T3/05-primes-in-progressions/07-anpr-races
+  prerequisites: [prime-number-theorem-progressions]
+# T3 Chapter 6 Zero-free regions
+- id: borel-caratheodory-lemma
+  term:
+    en: Borel-Carathéodory lemma
+    vi: bổ đề Borel-Carathéodory
+  forms:
+    en: [lemma of Borel and Carathéodory, inequality of Borel and Carathéodory]
+    vi: [bổ đề của Borel và Carathéodory, bất đẳng thức của Borel và Carathéodory]
+  home: T3/06-zero-free-regions/02-anzr-lemmas
+  prerequisites: [holomorphic-function, maximum-modulus-principle]
+  mathlib: Complex.borelCaratheodory
+- id: zero-free-region
+  term:
+    en: zero-free region
+    vi: miền không chứa không điểm
+  forms:
+    en: [zero-free regions, region without zeros, regions without zeros]
+    vi: [các miền không chứa không điểm]
+  home: T3/06-zero-free-regions/03-anzr-classical
+  prerequisites: [riemann-zeta-function, nontrivial-zero]
+- id: exceptional-zero
+  term:
+    en: exceptional zero
+    vi: không điểm ngoại lệ
+  forms:
+    en: [exceptional zeros, Siegel zero, Siegel zeros]
+    vi: [các không điểm ngoại lệ, không điểm Siegel]
+  home: T3/06-zero-free-regions/05-anzr-characters
+  prerequisites: [zero-free-region, real-dirichlet-character, dirichlet-l-function]
+- id: generalized-riemann-hypothesis
+  term:
+    en: generalized Riemann hypothesis
+    vi: giả thuyết Riemann tổng quát
+  home: T3/06-zero-free-regions/05-anzr-characters
+  prerequisites: [riemann-hypothesis, dirichlet-l-function]
+# T3 Chapter 7 The explicit formula
+- id: perron-formula
+  term:
+    en: Perron's formula
+    vi: công thức Perron
+  forms:
+    en: [Perron formula, formula of Perron]
+    vi: [công thức của Perron]
+  home: T3/07-explicit-formula/02-anxf-perron
+  prerequisites: [dirichlet-series, contour-integral]
+- id: mellin-inversion-holomorphic
+  term:
+    en: Mellin inversion
+    vi: phép nghịch đảo Mellin
+  forms:
+    en: [Mellin inversion formula]
+    vi: [công thức nghịch đảo Mellin]
+  home: T3/07-explicit-formula/02-anxf-perron
+  prerequisites: [perron-formula]
+- id: riemann-von-mangoldt-formula
+  term:
+    en: Riemann-von Mangoldt formula
+    vi: công thức Riemann-von Mangoldt
+  forms:
+    en: [formula of Riemann and von Mangoldt]
+    vi: [công thức của Riemann và von Mangoldt]
+  home: T3/07-explicit-formula/03-anxf-counting
+  prerequisites: [zeta-argument-function, riemann-xi-function]
+- id: zeta-argument-function
+  term:
+    en: argument function
+    vi: hàm acgumen
+  forms:
+    en: [argument function S(T)]
+    vi: [hàm acgumen S(T)]
+  home: T3/07-explicit-formula/03-anxf-counting
+  prerequisites: [riemann-zeta-function, critical-strip]
+- id: riemann-explicit-formula
+  term:
+    en: Riemann's explicit formula
+    vi: công thức tường minh Riemann
+  forms:
+    en: [explicit formula for ψ, explicit formula of Riemann]
+    vi: [công thức tường minh của Riemann]
+  home: T3/07-explicit-formula/05-anxf-explicit
+  prerequisites: [perron-formula, chebyshev-function, riemann-zeta-function]
+# T3 Chapter 8 Siegel's theorem and the Siegel-Walfisz theorem
+- id: siegel-theorem-l-functions
+  term:
+    en: Siegel's theorem on L-functions
+    vi: định lý Siegel về hàm L
+  forms:
+    en: [Siegel's theorem on L(1, χ), Siegel's lower bound for L(1, χ)]
+    vi: [định lý Siegel về L(1, χ), cận dưới của Siegel cho L(1, χ)]
+  home: T3/08-siegel-walfisz/03-ansg-siegel
+  prerequisites: [exceptional-zero, dirichlet-l-function]
+- id: ineffective-constant
+  term:
+    en: ineffective constant
+    vi: hằng số không hữu hiệu
+  forms:
+    en: [ineffective constants]
+    vi: [các hằng số không hữu hiệu]
+  home: T3/08-siegel-walfisz/04-ansg-ineffective
+  prerequisites: [siegel-theorem-l-functions]
+- id: siegel-walfisz-theorem
+  term:
+    en: Siegel-Walfisz theorem
+    vi: định lý Siegel-Walfisz
+  forms:
+    en: [theorem of Siegel and Walfisz]
+    vi: [định lý Siegel và Walfisz]
+  home: T3/08-siegel-walfisz/06-ansg-siegel-walfisz
+  prerequisites: [siegel-theorem-l-functions, exceptional-zero, riemann-explicit-formula]
+# T3 Chapter 9 Exponential sums
+- id: exponential-sum
+  term:
+    en: exponential sum
+    vi: tổng mũ
+  forms:
+    en: [exponential sums]
+    vi: [các tổng mũ]
+  home: T3/09-exponential-sums/01-anex-opening
+  prerequisites: [complex-exponential]
+- id: kusmin-landau-inequality
+  term:
+    en: Kusmin-Landau inequality
+    vi: bất đẳng thức Kusmin-Landau
+  forms:
+    en: [inequality of Kusmin and Landau]
+    vi: [bất đẳng thức của Kusmin và Landau]
+  home: T3/09-exponential-sums/02-anex-slow
+  prerequisites: [exponential-sum, derivative]
+- id: weyl-differencing
+  term:
+    en: Weyl differencing
+    vi: phép lấy hiệu Weyl
+  forms:
+    en: [method of Weyl]
+    vi: [phương pháp Weyl]
+  home: T3/09-exponential-sums/03-anex-weyl
+  prerequisites: [exponential-sum]
+- id: weyl-inequality-sums
+  term:
+    en: Weyl's inequality for exponential sums
+    vi: bất đẳng thức Weyl cho tổng mũ
+  forms:
+    en: [Weyl inequality for exponential sums]
+    vi: [bất đẳng thức của Weyl cho tổng mũ]
+  home: T3/09-exponential-sums/03-anex-weyl
+  prerequisites: [weyl-differencing]
+- id: van-der-corput-inequality
+  term:
+    en: van der Corput's inequality
+    vi: bất đẳng thức van der Corput
+  forms:
+    en: [van der Corput inequality]
+    vi: [bất đẳng thức của van der Corput]
+  home: T3/09-exponential-sums/04-anex-van-der-corput
+  prerequisites: [weyl-differencing]
+- id: vaughan-identity
+  term:
+    en: Vaughan's identity
+    vi: đồng nhất thức Vaughan
+  forms:
+    en: [Vaughan identity, identity of Vaughan]
+    vi: [đồng nhất thức của Vaughan]
+  home: T3/09-exponential-sums/06-anex-vaughan
+  prerequisites: [von-mangoldt-function, dirichlet-convolution]
+- id: type-i-sum
+  term:
+    en: type I sum
+    vi: tổng loại I
+  forms:
+    en: [type I sums, sum of type I, sums of type I]
+    vi: [các tổng loại I]
+  home: T3/09-exponential-sums/06-anex-vaughan
+  prerequisites: [exponential-sum, vaughan-identity]
+- id: type-ii-sum
+  term:
+    en: type II sum
+    vi: tổng loại II
+  forms:
+    en: [type II sums, sum of type II, sums of type II]
+    vi: [các tổng loại II]
+  home: T3/09-exponential-sums/06-anex-vaughan
+  prerequisites: [exponential-sum, vaughan-identity]
+- id: kloosterman-sum
+  term:
+    en: Kloosterman sum
+    vi: tổng Kloosterman
+  forms:
+    en: [Kloosterman sums]
+    vi: [các tổng Kloosterman]
+  home: T3/09-exponential-sums/08-anex-complete
+  prerequisites: [exponential-sum, modular-inverse]
+# T3 Chapter 10 The large sieve
+- id: large-sieve-inequality
+  term:
+    en: large sieve inequality
+    vi: bất đẳng thức sàng lớn
+  forms:
+    en: [large sieve inequalities, large sieve]
+    vi: [các bất đẳng thức sàng lớn, sàng lớn]
+  home: T3/10-large-sieve/01-anls-opening
+  prerequisites: [exponential-sum]
+- id: well-spaced-points
+  term:
+    en: well-spaced points
+    vi: các điểm tách nhau
+  forms:
+    en: [well-spaced]
+    vi: [tách nhau]
+  home: T3/10-large-sieve/02-anls-points
+  prerequisites: [large-sieve-inequality]
+- id: hilbert-inequality-generalized
+  term:
+    en: generalized Hilbert inequality
+    vi: bất đẳng thức Hilbert tổng quát
+  forms:
+    en: [Hilbert's inequality]
+    vi: [bất đẳng thức Hilbert]
+  home: T3/10-large-sieve/03-anls-sharp
+  prerequisites: [well-spaced-points]
+- id: brun-titchmarsh-inequality
+  term:
+    en: Brun-Titchmarsh inequality
+    vi: bất đẳng thức Brun-Titchmarsh
+  forms:
+    en: [inequality of Brun and Titchmarsh]
+    vi: [bất đẳng thức của Brun và Titchmarsh]
+  home: T3/10-large-sieve/04-anls-sieve
+  prerequisites: [large-sieve-inequality]
+- id: multiplicative-large-sieve
+  term:
+    en: large sieve for characters
+    vi: sàng lớn cho đặc trưng
+  forms:
+    en: [large sieve inequality for characters]
+    vi: [bất đẳng thức sàng lớn cho đặc trưng]
+  home: T3/10-large-sieve/05-anls-characters
+  prerequisites: [large-sieve-inequality, primitive-dirichlet-character]
+- id: dirichlet-polynomial
+  term:
+    en: Dirichlet polynomial
+    vi: đa thức Dirichlet
+  forms:
+    en: [Dirichlet polynomials]
+    vi: [các đa thức Dirichlet]
+  home: T3/10-large-sieve/06-anls-dirichlet-polynomials
+  prerequisites: [dirichlet-series]
+
+# T3 Chapter 11 The Bombieri-Vinogradov theorem
+- id: bombieri-vinogradov-theorem
+  term:
+    en: Bombieri-Vinogradov theorem
+    vi: định lý Bombieri-Vinogradov
+  forms:
+    en: [theorem of Bombieri and Vinogradov]
+    vi: [định lý của Bombieri và Vinogradov]
+  home: T3/11-bombieri-vinogradov/04-anbv-theorem
+  prerequisites: [large-sieve-inequality]
+- id: barban-davenport-halberstam-theorem
+  term:
+    en: Barban-Davenport-Halberstam theorem
+    vi: định lý Barban-Davenport-Halberstam
+  forms:
+    en: ["theorem of Barban, Davenport and Halberstam"]
+    vi: ["định lý của Barban, Davenport và Halberstam"]
+  home: T3/11-bombieri-vinogradov/06-anbv-mean-square
+  prerequisites: [multiplicative-large-sieve]
+- id: titchmarsh-divisor-problem
+  term:
+    en: Titchmarsh divisor problem
+    vi: bài toán ước số Titchmarsh
+  forms:
+    en: [divisor problem of Titchmarsh]
+    vi: [bài toán ước số của Titchmarsh]
+  home: T3/11-bombieri-vinogradov/07-anbv-titchmarsh
+  prerequisites: [bombieri-vinogradov-theorem, brun-titchmarsh-inequality]
+- id: level-of-distribution
+  term:
+    en: level of distribution
+    vi: mức phân bố
+  forms:
+    en: [levels of distribution]
+    vi: [các mức phân bố]
+  home: T3/11-bombieri-vinogradov/08-anbv-level
+  prerequisites: [bombieri-vinogradov-theorem]
+- id: elliott-halberstam-conjecture
+  term:
+    en: Elliott-Halberstam conjecture
+    vi: giả thuyết Elliott-Halberstam
+  forms:
+    en: [conjecture of Elliott and Halberstam]
+    vi: [giả thuyết của Elliott và Halberstam]
+  home: T3/11-bombieri-vinogradov/08-anbv-level
+  prerequisites: [level-of-distribution]
+
+# T3 Chapter 12 The Riemann hypothesis: what is known
+- id: zero-density-estimate
+  term:
+    en: zero density estimate
+    vi: ước lượng mật độ không điểm
+  forms:
+    en: [zero density estimates, density estimate, density estimates]
+    vi: [các ước lượng mật độ không điểm, ước lượng mật độ]
+  home: T3/12-riemann-hypothesis/04-anrh-density
+  prerequisites: [riemann-hypothesis, dirichlet-polynomial]
+- id: density-hypothesis
+  term:
+    en: density hypothesis
+    vi: giả thuyết mật độ
+  home: T3/12-riemann-hypothesis/04-anrh-density
+  prerequisites: [zero-density-estimate]
+- id: lindelof-hypothesis
+  term:
+    en: Lindelöf hypothesis
+    vi: giả thuyết Lindelöf
+  forms:
+    en: [hypothesis of Lindelöf]
+    vi: [giả thuyết của Lindelöf]
+  home: T3/12-riemann-hypothesis/06-anrh-lindelof
+  prerequisites: [riemann-hypothesis, convexity-bound]
+- id: gram-point
+  term:
+    en: Gram point
+    vi: điểm Gram
+  forms:
+    en: [Gram points]
+    vi: [các điểm Gram]
+  home: T3/12-riemann-hypothesis/07-anrh-turing
+  prerequisites: [critical-line-zeta]
+
+# T5 Local Fields, Chapter 1
+- id: valued-field
+  term:
+    en: valued field
+    vi: trường có giá trị tuyệt đối
+  forms:
+    en: [valued fields]
+    vi: [các trường có giá trị tuyệt đối]
+  home: T5/01-absolute-values/02-labs-definition
+  prerequisites: [absolute-value-on-field]
+- id: place-of-field
+  term:
+    en: place of a field
+    vi: chỗ của một trường
+  forms:
+    en: [places of a field]
+    vi: [các chỗ của một trường]
+  home: T5/01-absolute-values/02-labs-definition
+  prerequisites: [absolute-value-on-field, valued-field]
+- id: residue-field-valued
+  term:
+    en: residue field of a valued field
+    vi: trường thặng dư của một trường có giá trị tuyệt đối
+  forms:
+    en: [residue fields of valued fields]
+    vi: [các trường thặng dư của trường có giá trị tuyệt đối]
+  home: T5/01-absolute-values/04-labs-valuation
+  prerequisites: [valued-field, valuation-ring]
+- id: weak-approximation-theorem
+  term:
+    en: weak approximation theorem
+    vi: định lý xấp xỉ yếu
+  forms:
+    en: [weak approximation]
+    vi: [xấp xỉ yếu]
+  home: T5/01-absolute-values/05-labs-approximation
+  prerequisites: [place-of-field]
+  mathlib: AbsoluteValue.denseRange_algebraMap_pi
+- id: gauss-norm
+  term:
+    en: Gauss norm
+    vi: chuẩn Gauss
+  forms:
+    en: [Gauss norms]
+    vi: [các chuẩn Gauss]
+  home: T5/01-absolute-values/07-labs-gauss-norm
+  prerequisites: [valued-field, polynomial-content]
+  mathlib: Polynomial.gaussNorm
+- id: ostrowski-complete-fields
+  term:
+    en: Ostrowski's theorem on complete fields
+    vi: định lý Ostrowski về các trường đầy đủ
+  forms:
+    en: [theorem of Ostrowski on complete fields]
+    vi: [định lý Ostrowski cho trường đầy đủ]
+  home: T5/01-absolute-values/08-labs-archimedean
+  prerequisites: [valued-field, completion, ostrowski-theorem]
+# T5 Local Fields, Chapter 2
+- id: uniformizer-expansion
+  term:
+    en: expansion in a uniformizer
+    vi: khai triển theo phần tử đơn trị hóa
+  forms:
+    en: [expansions in a uniformizer, expansion in the uniformizer]
+    vi: [các khai triển theo phần tử đơn trị hóa]
+  home: T5/02-completions/04-lcmp-expansion
+  prerequisites: [uniformizer, completion, p-adic-expansion]
+- id: formal-laurent-series
+  term:
+    en: formal Laurent series
+    vi: chuỗi Laurent hình thức
+  forms:
+    en: [field of formal Laurent series]
+    vi: [trường các chuỗi Laurent hình thức]
+  home: T5/02-completions/05-lcmp-laurent
+  prerequisites: [adic-completion, discrete-valuation]
+  mathlib: LaurentSeries
+- id: local-field
+  term:
+    en: local field
+    vi: trường địa phương
+  forms:
+    en: [local fields]
+    vi: [các trường địa phương]
+  home: T5/02-completions/06-lcmp-local-fields
+  prerequisites: [locally-compact, discrete-valuation, finite-field, completion]
+  mathlib: IsNonarchimedeanLocalField
+- id: normalized-absolute-value
+  term:
+    en: normalized absolute value
+    vi: giá trị tuyệt đối chuẩn hóa
+  forms:
+    en: [normalized absolute values]
+    vi: [các giá trị tuyệt đối chuẩn hóa]
+  home: T5/02-completions/06-lcmp-local-fields
+  prerequisites: [local-field, absolute-value-on-field]
+- id: global-field
+  term:
+    en: global field
+    vi: trường toàn cục
+  forms:
+    en: [global fields]
+    vi: [các trường toàn cục]
+  home: T5/02-completions/08-lcmp-global
+  prerequisites: [number-field, finite-field]
+- id: teichmuller-representative
+  term:
+    en: Teichmüller representative
+    vi: đại diện Teichmüller
+  forms:
+    en: [Teichmüller representatives]
+    vi: [các đại diện Teichmüller]
+  home: T5/04-complete-dvrs/03-lcdv-teichmuller
+  prerequisites: [valuation-ring, uniformizer, perfect-field]
+- id: equal-characteristic
+  term:
+    en: equal characteristic
+    vi: đặc số bằng nhau
+  home: T5/04-complete-dvrs/04-lcdv-equal
+  prerequisites: [valuation-ring]
+- id: mixed-characteristic
+  term:
+    en: mixed characteristic
+    vi: đặc số hỗn hợp
+  home: T5/04-complete-dvrs/04-lcdv-equal
+  prerequisites: [valuation-ring, equal-characteristic]
+- id: higher-unit-group
+  term:
+    en: higher unit group
+    vi: nhóm khả nghịch bậc cao
+  forms:
+    en: [higher unit groups]
+    vi: [các nhóm khả nghịch bậc cao]
+  home: T5/04-complete-dvrs/05-lcdv-filtration
+  prerequisites: [valuation-ring, uniformizer]
+- id: p-adic-logarithm
+  term:
+    en: p-adic logarithm
+    vi: lôgarit p-adic
+  forms:
+    en: [p-adic logarithms]
+    vi: [các lôgarit p-adic]
+  home: T5/04-complete-dvrs/06-lcdv-logarithm
+  prerequisites: [higher-unit-group, mixed-characteristic]
+- id: p-adic-exponential
+  term:
+    en: p-adic exponential
+    vi: hàm mũ p-adic
+  forms:
+    en: [p-adic exponentials]
+    vi: [các hàm mũ p-adic]
+  home: T5/04-complete-dvrs/06-lcdv-logarithm
+  prerequisites: [p-adic-logarithm]
+- id: ramification-index-fields
+  term:
+    en: ramification index of an extension
+    vi: chỉ số phân nhánh của một mở rộng
+  forms:
+    en: [ramification indices of extensions]
+    vi: [chỉ số phân nhánh của các mở rộng]
+  home: T5/05-extensions/04-lext-ef
+  prerequisites: [value-group, absolute-value-on-field]
+- id: residue-degree-fields
+  term:
+    en: residue degree of an extension
+    vi: bậc thặng dư của một mở rộng
+  forms:
+    en: [residue degrees of extensions]
+    vi: [bậc thặng dư của các mở rộng]
+  home: T5/05-extensions/04-lext-ef
+  prerequisites: [valuation-ring, absolute-value-on-field]
+- id: defect-of-extension
+  term:
+    en: defect of an extension
+    vi: độ khuyết của một mở rộng
+  forms:
+    en: [defects of extensions]
+    vi: [độ khuyết của các mở rộng]
+  home: T5/05-extensions/04-lext-ef
+  prerequisites: [ramification-index-fields, residue-degree-fields]
+- id: newton-polygon
+  term:
+    en: Newton polygon
+    vi: đa giác Newton
+  forms:
+    en: [Newton polygons]
+    vi: [các đa giác Newton]
+  home: T5/05-extensions/05-lext-newton-polygon
+  prerequisites: [discrete-valuation, convex-hull]
+- id: krasner-lemma
+  term:
+    en: Krasner's lemma
+    vi: bổ đề Krasner
+  home: T5/05-extensions/06-lext-krasner
+  prerequisites: [absolute-value-on-field, algebraic-closure]
+- id: p-adic-complex-numbers
+  term:
+    en: p-adic complex numbers
+    vi: số phức p-adic
+  forms:
+    en: [p-adic complex number, field of p-adic complex numbers]
+    vi: [các số phức p-adic, trường các số phức p-adic]
+  home: T5/05-extensions/09-lext-complex
+  prerequisites: [p-adic-number, completion, algebraic-closure]
+- id: ramification-group
+  term:
+    en: ramification group
+    vi: nhóm phân nhánh
+  forms:
+    en: [ramification groups]
+    vi: [các nhóm phân nhánh]
+  home: T5/07-ramification-groups/03-lrmg-lower
+  prerequisites: [galois-group, residue-field-valued, uniformizer]
+- id: wild-inertia-group
+  term:
+    en: wild inertia group
+    vi: nhóm quán tính hoang dã
+  forms:
+    en: [wild inertia groups, wild inertia]
+    vi: [các nhóm quán tính hoang dã]
+  home: T5/07-ramification-groups/03-lrmg-lower
+  prerequisites: [ramification-group, inertia-group-prime]
+- id: ramification-break
+  term:
+    en: ramification break
+    vi: điểm nhảy phân nhánh
+  forms:
+    en: [ramification breaks]
+    vi: [các điểm nhảy phân nhánh]
+  home: T5/07-ramification-groups/03-lrmg-lower
+  prerequisites: [ramification-group]
+- id: herbrand-function
+  term:
+    en: Herbrand function
+    vi: hàm Herbrand
+  forms:
+    en: [Herbrand functions]
+    vi: [các hàm Herbrand]
+  home: T5/07-ramification-groups/05-lrmg-herbrand
+  prerequisites: [ramification-group, ramification-break]
+- id: upper-numbering
+  term:
+    en: upper numbering
+    vi: cách đánh số trên
+  home: T5/07-ramification-groups/06-lrmg-upper
+  prerequisites: [herbrand-function]
+- id: hasse-arf-theorem
+  term:
+    en: Hasse-Arf theorem
+    vi: định lý Hasse-Arf
+  home: T5/07-ramification-groups/06-lrmg-upper
+  prerequisites: [upper-numbering, abelian-group]
+- id: different-extension
+  term:
+    en: different of an extension
+    vi: iđêan sai phân của một mở rộng
+  forms:
+    en: [differents of extensions]
+    vi: [các iđêan sai phân của các mở rộng]
+  home: T5/08-different-discriminant/02-ldif-different
+  prerequisites: [different-ideal, discrete-valuation-ring, field-trace]
+- id: discriminant-extension
+  term:
+    en: discriminant of an extension
+    vi: biệt thức của một mở rộng
+  forms:
+    en: [discriminants of extensions]
+    vi: [các biệt thức của các mở rộng]
+  home: T5/08-different-discriminant/02-ldif-different
+  prerequisites: [field-discriminant, discrete-valuation-ring, field-trace]
+- id: hilbert-different-formula
+  term:
+    en: Hilbert's formula for the different
+    vi: công thức Hilbert cho iđêan sai phân
+  home: T5/08-different-discriminant/04-ldif-hilbert
+  prerequisites: [different-extension, ramification-group]
+- id: witt-polynomial
+  term:
+    en: Witt polynomial
+    vi: đa thức Witt
+  forms:
+    en: [Witt polynomials]
+    vi: [các đa thức Witt]
+  home: T5/09-witt-vectors/02-lwit-polynomials
+  prerequisites: [polynomial-ring]
+  mathlib: wittPolynomial
+- id: witt-vector
+  term:
+    en: Witt vector
+    vi: vectơ Witt
+  forms:
+    en: [Witt vectors]
+    vi: [các vectơ Witt]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-polynomial, ring-homomorphism]
+  mathlib: WittVector
+- id: ghost-component
+  term:
+    en: ghost component
+    vi: thành phần ma
+  forms:
+    en: [ghost components]
+    vi: [các thành phần ma]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-vector]
+  mathlib: WittVector.ghostComponent
+- id: truncated-witt-vector
+  term:
+    en: truncated Witt vector
+    vi: vectơ Witt cắt cụt
+  forms:
+    en: [truncated Witt vectors]
+    vi: [các vectơ Witt cắt cụt]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-vector]
+  mathlib: TruncatedWittVector
+- id: verschiebung
+  term:
+    en: Verschiebung
+    vi: toán tử Verschiebung
+  home: T5/09-witt-vectors/04-lwit-frobenius
+  prerequisites: [witt-vector, ghost-component]
+  mathlib: WittVector.verschiebung
+- id: strict-p-ring
+  term:
+    en: strict p-ring
+    vi: p-vành ngặt
+  forms:
+    en: [strict p-rings]
+    vi: [các p-vành ngặt]
+  home: T5/09-witt-vectors/05-lwit-perfect
+  prerequisites: [frobenius-map, inverse-limit]
+- id: reciprocity-polynomials
+  term:
+    en: reciprocity law for polynomials
+    vi: luật thuận nghịch cho đa thức
+  home: T5/10-positive-characteristic/04-lpos-reciprocity
+  prerequisites: [quadratic-reciprocity, finite-field, resultant]
+- id: carlitz-module
+  term:
+    en: Carlitz module
+    vi: môđun Carlitz
+  forms:
+    en: [Carlitz modules]
+  home: T5/10-positive-characteristic/06-lpos-carlitz
+  prerequisites: [finite-field, polynomial-ring, algebraic-closure]
+- id: cr-field
+  term:
+    en: C_r field
+    vi: trường C_r
+  forms:
+    en: [$C_r$ field, $C_r$ fields, $C_1$ field, $C_2$ field]
+    vi: [trường $C_r$, trường $C_1$, trường $C_2$]
+  home: T5/10-positive-characteristic/07-lpos-c2
+  prerequisites: [homogeneous-polynomial]
+- id: chevalley-warning-theorem
+  term:
+    en: Chevalley-Warning theorem
+    vi: định lý Chevalley-Warning
+  home: T5/10-positive-characteristic/07-lpos-c2
+  prerequisites: [finite-field, multivariate-polynomial-ring]
+  mathlib: char_dvd_card_solutions_of_sum_lt
+- id: isotropic-form
+  term:
+    en: isotropic form
+    vi: dạng đẳng hướng
+  forms:
+    en: [isotropic forms]
+    vi: [các dạng đẳng hướng]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field]
+- id: universal-form
+  term:
+    en: universal form
+    vi: dạng phổ dụng
+  forms:
+    en: [universal forms]
+    vi: [các dạng phổ dụng]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field]
+- id: hyperbolic-form
+  term:
+    en: hyperbolic form
+    vi: dạng hyperbolic
+  forms:
+    en: [hyperbolic forms]
+    vi: [các dạng hyperbolic]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [isotropic-form]
+- id: witt-cancellation-theorem
+  term:
+    en: Witt's cancellation theorem
+    vi: định lý giản ước Witt
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field, bilinear-form]
+- id: witt-index
+  term:
+    en: Witt index
+    vi: chỉ số Witt
+  forms:
+    en: [Witt indices]
+    vi: [các chỉ số Witt]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [hyperbolic-form, witt-cancellation-theorem]
+- id: hilbert-symbol
+  term:
+    en: Hilbert symbol
+    vi: ký hiệu Hilbert
+  forms:
+    en: [Hilbert symbols]
+    vi: [các ký hiệu Hilbert]
+  home: T5/11-hilbert-symbol/04-lqfm-symbol
+  prerequisites: [local-field, isotropic-form]
+- id: hasse-invariant
+  term:
+    en: Hasse invariant
+    vi: bất biến Hasse
+  forms:
+    en: [Hasse invariants]
+    vi: [các bất biến Hasse]
+  home: T5/11-hilbert-symbol/06-lqfm-hasse
+  prerequisites: [hilbert-symbol, quadratic-form-field]
+- id: hilbert-product-formula
+  term:
+    en: product formula for the Hilbert symbol
+    vi: công thức tích cho ký hiệu Hilbert
+  home: T5/12-hasse-minkowski/02-lhmk-product-formula
+  prerequisites: [hilbert-symbol, quadratic-reciprocity]
+- id: meyer-theorem
+  term:
+    en: Meyer's theorem
+    vi: định lý Meyer
+  home: T5/12-hasse-minkowski/05-lhmk-consequences
+  prerequisites: [hasse-minkowski-theorem, isotropic-form]
+- id: davenport-cassels-lemma
+  term:
+    en: Davenport-Cassels lemma
+    vi: bổ đề Davenport-Cassels
+  home: T5/12-hasse-minkowski/06-lhmk-three-squares
+  prerequisites: [quadratic-form-field]
+- id: lind-reichardt-equation
+  term:
+    en: equation of Lind and Reichardt
+    vi: phương trình Lind-Reichardt
+  home: T5/12-hasse-minkowski/07-lhmk-failure
+  prerequisites: [hasse-minkowski-theorem, quadratic-reciprocity]
+- id: badly-approximable-vector
+  term:
+    en: badly approximable vector
+    vi: vectơ xấp xỉ kém
+  forms:
+    en: [badly approximable vectors]
+    vi: [các vectơ xấp xỉ kém]
+  home: T8/01-dirichlet/03-dgeo-bad
+  prerequisites: [linear-forms-theorem, best-approximation]
+- id: successive-minima
+  term:
+    en: successive minima
+    vi: các cực tiểu liên tiếp
+  forms:
+    en: [successive minimum]
+    vi: [cực tiểu liên tiếp]
+  home: T8/01-dirichlet/04-dgeo-minima
+  prerequisites: [euclidean-lattice, minkowski-convex-body-theorem]
+- id: minkowski-second-theorem
+  term:
+    en: Minkowski's second theorem
+    vi: định lý Minkowski thứ hai
+  home: T8/01-dirichlet/05-dgeo-second
+  prerequisites: [successive-minima, lattice-covolume]
+- id: polar-convex-body
+  term:
+    en: polar body
+    vi: vật đối cực
+  forms:
+    en: [polar bodies]
+    vi: [các vật đối cực]
+  home: T8/01-dirichlet/06-dgeo-transference
+  prerequisites: [euclidean-lattice]
+- id: khinchin-transference-principle
+  term:
+    en: Khinchin's transference principle
+    vi: nguyên lý chuyển của Khinchin
+  home: T8/01-dirichlet/06-dgeo-transference
+  prerequisites: [minkowski-second-theorem, polar-convex-body]
+- id: kronecker-approximation-theorem
+  term:
+    en: Kronecker's approximation theorem
+    vi: định lý xấp xỉ Kronecker
+  home: T8/01-dirichlet/07-dgeo-kronecker
+  prerequisites: [minkowski-second-theorem, polar-convex-body]
+- id: lll-reduced-basis
+  term:
+    en: LLL-reduced basis
+    vi: cơ sở rút gọn LLL
+  forms:
+    en: [LLL-reduced bases]
+    vi: [các cơ sở rút gọn LLL]
+  home: T8/01-dirichlet/08-dgeo-lll
+  prerequisites: [successive-minima]
+# T8 Diophantine Approximation, Chapter 2
+- id: lagrange-spectrum
+  term:
+    en: Lagrange spectrum
+    vi: phổ Lagrange
+  home: T8/02-continued-fractions-revisited/03-dcfr-spectrum
+  prerequisites: [continued-fraction, irrational-number]
+- id: markov-spectrum
+  term:
+    en: Markov spectrum
+    vi: phổ Markov
+  home: T8/02-continued-fractions-revisited/03-dcfr-spectrum
+  prerequisites: [lagrange-spectrum]
+- id: markov-number
+  term:
+    en: Markov number
+    vi: số Markov
+  forms:
+    en: [Markov numbers]
+  home: T8/02-continued-fractions-revisited/04-dcfr-markov
+  prerequisites: [markov-triple]
+- id: markov-theorem
+  term:
+    en: Markov's theorem on the spectrum
+    vi: định lý Markov về phổ
+  home: T8/02-continued-fractions-revisited/04-dcfr-markov
+  prerequisites: [markov-number, lagrange-spectrum]
+- id: euler-continued-fraction-e
+  term:
+    en: continued fraction of $e$
+    vi: liên phân số của $e$
+  home: T8/02-continued-fractions-revisited/05-dcfr-e
+  prerequisites: [continued-fraction]
+- id: pade-approximant
+  term:
+    en: Padé approximant
+    vi: xấp xỉ Padé
+  forms:
+    en: [Padé approximants]
+  home: T8/02-continued-fractions-revisited/05-dcfr-e
+  prerequisites: [continued-fraction]
+- id: irrationality-exponent
+  term:
+    en: irrationality exponent
+    vi: số mũ vô tỉ
+  forms:
+    en: [irrationality exponents]
+  home: T8/02-continued-fractions-revisited/06-dcfr-exponent
+  prerequisites: [cf-convergent, irrational-number]
+- id: three-distance-theorem
+  term:
+    en: three-distance theorem
+    vi: định lý ba khoảng cách
+  forms:
+    en: [three-gap theorem]
+  home: T8/02-continued-fractions-revisited/07-dcfr-three-distances
+  prerequisites: [cf-convergent]
+- id: zaremba-conjecture
+  term:
+    en: Zaremba's conjecture
+    vi: giả thuyết Zaremba
+  home: T8/02-continued-fractions-revisited/08-dcfr-small
+  prerequisites: [partial-quotient]
+# T8 Diophantine Approximation, Chapter 3
+- id: irrationality-measure
+  term:
+    en: measure of irrationality
+    vi: độ đo tính vô tỉ
+  forms:
+    en: [measures of irrationality]
+  home: T8/03-liouville-e-pi/03-dliu-measure
+  prerequisites: [irrationality-exponent]
+- id: auxiliary-function
+  term:
+    en: auxiliary function
+    vi: hàm phụ trợ
+  forms:
+    en: [auxiliary functions]
+  home: T8/03-liouville-e-pi/04-dliu-hermite
+  prerequisites: [transcendental-number]
+- id: hermite-theorem-e
+  term:
+    en: Hermite's theorem
+    vi: định lý Hermite
+  home: T8/03-liouville-e-pi/05-dliu-e
+  prerequisites: [transcendental-number, auxiliary-function]
+- id: lindemann-theorem-pi
+  term:
+    en: Lindemann's theorem
+    vi: định lý Lindemann
+  home: T8/03-liouville-e-pi/06-dliu-pi
+  prerequisites: [transcendental-number, hermite-theorem-e]
+- id: transcendence-measure
+  term:
+    en: measure of transcendence
+    vi: độ đo tính siêu việt
+  forms:
+    en: [measures of transcendence]
+  home: T8/03-liouville-e-pi/08-dliu-classes
+  prerequisites: [transcendental-number, irrationality-measure]
+# T8 Diophantine Approximation, Chapter 4
+- id: lindemann-weierstrass-theorem
+  term:
+    en: Lindemann-Weierstrass theorem
+    vi: định lý Lindemann-Weierstrass
+  home: T8/04-lindemann-weierstrass/01-dlwt-opening
+  prerequisites: [algebraically-independent, transcendental-number, algebraic-number]
+- id: exponential-sum-algebraic
+  term:
+    en: exponential sum with algebraic coefficients
+    vi: tổng các hàm mũ với hệ số đại số
+  forms:
+    en: [exponential sums with algebraic coefficients]
+  home: T8/04-lindemann-weierstrass/02-dlwt-ring
+  prerequisites: [algebraic-number, complex-exponential]
+- id: siegel-e-function
+  term:
+    en: E-function
+    vi: hàm E
+  forms:
+    en: [E-functions]
+  home: T8/04-lindemann-weierstrass/07-dlwt-e-functions
+  prerequisites: [number-field]
+- id: siegel-shidlovskii-theorem
+  term:
+    en: Siegel-Shidlovskii theorem
+    vi: định lý Siegel-Shidlovskii
+  home: T8/04-lindemann-weierstrass/07-dlwt-e-functions
+  prerequisites: [siegel-e-function, algebraically-independent]
+- id: schanuel-conjecture
+  term:
+    en: Schanuel's conjecture
+    vi: giả thuyết Schanuel
+  home: T8/04-lindemann-weierstrass/08-dlwt-schanuel
+  prerequisites: [algebraically-independent, transcendence-degree, complex-exponential]
+# T8 Diophantine Approximation, Chapter 5
+- id: hilbert-seventh-problem
+  term:
+    en: Hilbert's seventh problem
+    vi: bài toán thứ bảy của Hilbert
+  home: T8/05-gelfond-schneider/01-dgsc-opening
+  prerequisites: [transcendental-number, algebraic-number]
+- id: gelfond-schneider-theorem
+  term:
+    en: Gelfond-Schneider theorem
+    vi: định lý Gelfond-Schneider
+  home: T8/05-gelfond-schneider/01-dgsc-opening
+  prerequisites: [transcendental-number, algebraic-number, complex-exponential]
+- id: liouville-inequality
+  term:
+    en: Liouville's inequality
+    vi: bất đẳng thức Liouville
+  forms:
+    en: [Liouville inequality]
+  home: T8/05-gelfond-schneider/02-dgsc-sizes
+  prerequisites: [number-field, house-of-integer]
+- id: siegel-lemma
+  term:
+    en: Siegel's lemma
+    vi: bổ đề Siegel
+  forms:
+    en: [Siegel lemma]
+  home: T8/05-gelfond-schneider/03-dgsc-siegel
+  prerequisites: [pigeonhole-principle, number-field]
+- id: interpolation-determinant
+  term:
+    en: interpolation determinant
+    vi: định thức nội suy
+  forms:
+    en: [interpolation determinants]
+  home: T8/05-gelfond-schneider/04-dgsc-real
+  prerequisites: [determinant, entire-function]
+- id: six-exponentials-theorem
+  term:
+    en: six exponentials theorem
+    vi: định lý sáu hàm mũ
+  home: T8/05-gelfond-schneider/08-dgsc-six
+  prerequisites: [gelfond-schneider-theorem, transcendental-number]
+# T8 Diophantine Approximation, Chapter 6
+- id: linear-form-in-logarithms
+  term:
+    en: linear form in logarithms
+    vi: dạng tuyến tính của các lôgarit
+  forms:
+    en: [linear forms in logarithms]
+  home: T8/06-linear-forms-in-logarithms/01-dbak-opening
+  prerequisites: [algebraic-number, logarithm, linear-independence]
+- id: baker-theorem-logarithms
+  term:
+    en: Baker's theorem
+    vi: định lý Baker
+  home: T8/06-linear-forms-in-logarithms/01-dbak-opening
+  prerequisites: [linear-form-in-logarithms, transcendental-number, linear-independence]
+- id: absolute-weil-height
+  term:
+    en: absolute Weil height
+    vi: độ cao Weil tuyệt đối
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [logarithmic-weil-height]
+- id: logarithmic-weil-height
+  term:
+    en: logarithmic Weil height
+    vi: độ cao Weil lôgarit
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [algebraic-number, place-of-number-field, product-formula]
+- id: mahler-measure
+  term:
+    en: Mahler measure
+    vi: độ đo Mahler
+  forms:
+    en: [Mahler measures]
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [polynomial, jensen-formula]
+- id: northcott-theorem
+  term:
+    en: Northcott's theorem
+    vi: định lý Northcott
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [logarithmic-weil-height, mahler-measure]
+- id: lehmer-problem
+  term:
+    en: Lehmer's problem
+    vi: bài toán Lehmer
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [mahler-measure, root-of-unity]
+- id: baker-wustholz-theorem
+  term:
+    en: Baker-Wüstholz theorem
+    vi: định lý Baker-Wüstholz
+  home: T8/06-linear-forms-in-logarithms/06-dbak-explicit
+  prerequisites: [linear-form-in-logarithms, logarithmic-weil-height]
+- id: matveev-theorem
+  term:
+    en: Matveev's theorem
+    vi: định lý Matveev
+  home: T8/06-linear-forms-in-logarithms/06-dbak-explicit
+  prerequisites: [linear-form-in-logarithms, logarithmic-weil-height]
+- id: baker-davenport-reduction
+  term:
+    en: Baker-Davenport reduction
+    vi: phép rút gọn Baker-Davenport
+  home: T8/06-linear-forms-in-logarithms/07-dbak-reduction
+  prerequisites: [linear-form-in-logarithms, continued-fraction]

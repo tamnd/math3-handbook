@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-computability/02-turing-machines/summary.md
-source_hash: "31e42992"
+source_hash: "2dd24ff4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,5 +16,5 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\sqcup$ | ký hiệu trống của một băng | @sec:turm-machine |
-| $\Sigma(n)$ | số chữ số một nhiều nhất mà một máy với n trạng thái để lại khi dừng | @sec:turm-busy-beaver |
-| $S(n)$ | số bước nhiều nhất mà một máy với n trạng thái thực hiện trước khi dừng | @sec:turm-busy-beaver |
+| $\Sigma(n)$ | số chữ số một nhiều nhất mà một máy với $n$ trạng thái để lại khi dừng | @sec:turm-busy-beaver |
+| $S(n)$ | số bước nhiều nhất mà một máy với $n$ trạng thái thực hiện trước khi dừng | @sec:turm-busy-beaver |

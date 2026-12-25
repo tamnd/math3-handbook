@@ -1,14 +1,14 @@
 ---
 title: "Định lý Beck và Fiala"
 source: content/D4-probabilistic-method/10-discrepancy/05-dsc-beck-fiala.md
-source_hash: "cac37cbb"
+source_hash: "c2ef6aa6"
 translator: agent
 reviewed_by: ""
 ---
 
 Các cận cho đến giờ phụ thuộc vào số điểm. Một số hệ là thưa: mỗi điểm chỉ nằm trong vài tập, tuy các tập có thể lớn. Bậc của một điểm là số tập chứa nó. Beck và Fiala tìm ra một cận chỉ phụ thuộc vào bậc lớn nhất $t$. Chứng minh di chuyển một vectơ có các phần tử thực trong $[-1, 1]^n$ đến một đỉnh của hình lập phương, và nó dùng đại số tuyến tính thay cho xác suất.
 
-::: theorem thm:dsc-beck-fiala (Beck và Fiala)
+::: theorem thm:dsc-beck-fiala (Beck và Fiala) {lean="none: iterative rounding with linear algebra; the proof is long"}
 Cho $t \ge 1$, và cho $\mathcal{S} = (S_1, \dots, S_m)$ là một hệ tập trên $[n]$ trong đó mỗi điểm nằm trong không quá $t$ tập. Khi đó $\operatorname{disc}(\mathcal{S}) \le 2t - 1$.
 :::
 

@@ -8,6 +8,9 @@ A random coloring has some large sums because it gives every point a color at on
 A **partial coloring** of a finite set $X$ is a map $y \colon X \to \{-1, 0, 1\}$. The points $j$ with $y(j) \ne 0$ are colored, and the points with $y(j) = 0$ are not. For $S \subseteq X$ let $y(S) = \sum_{j \in S} y(j)$.
 :::
 
+::: lean def:dsc-partial-coloring
+:::
+
 A coloring is a partial coloring with no zeros. Two colorings $\chi_1$ and $\chi_2$ give the partial coloring
 $$ y = \frac{\chi_1 - \chi_2}{2} , \qquad y(S) = \frac{\chi_1(S) - \chi_2(S)}{2} . $$ {#eq:dsc-half-difference}
 The value $y(j)$ is 0 where $\chi_1$ and $\chi_2$ agree, and it is $\chi_1(j)$ where they differ. So $y$ colors exactly $d_H(\chi_1, \chi_2)$ points, where $d_H$ is the [[hamming-distance|Hamming distance]] (@def:ms-hamming-distance) of the two sign vectors. If $\chi_1(S)$ and $\chi_2(S)$ are close for each set, then every $y(S)$ is small. If also $\chi_1$ and $\chi_2$ are far apart, then $y$ colors many points.
@@ -32,7 +35,7 @@ Two colorings $\chi_1$ and $\chi_2$ in the central box of @fig:dsc-boxes, both w
 
 The next bound finds a box with many colorings from weights on the values of its coordinates.
 
-::: proposition prop:dsc-box-count (A box with many colorings)
+::: proposition prop:dsc-box-count (A box with many colorings) {lean="none: an entropy argument with pigeonhole over boxes; the proof is long"}
 Let $n \ge 1$, $m \ge 1$ and $c > 0$. Let $\chi$ be a uniform random coloring of $[n]$, and let $B_1, \dots, B_m$ be integers that depend on $\chi$. For each $i$ let $w_i \colon \mathbb{Z} \to [0, 1]$ be a function with $\sum_{k \in \mathbb{Z}} w_i(k) \le 1$ and $w_i(B_i) > 0$ for every $\chi$. If
 $$ \sum_{i=1}^{m} \mathbb{E} \left[ \log_2 \frac{1}{w_i(B_i)} \right] \le \frac{c n}{2} , $$ {#eq:dsc-box-condition}
 then some $b \in \mathbb{Z}^m$ has $B = b$ for at least $2^{(1 - c) n - 1}$ colorings.
@@ -61,6 +64,9 @@ $$ \sum_{0 \le i \le \alpha n} \binom{n}{i} \le \sum_{i=0}^{n} \binom{n}{i} x^{i
 Here $1 + x = 1/(1 - \alpha)$ and $x^{-\alpha n} = \alpha^{-\alpha n} (1 - \alpha)^{\alpha n}$. So the right side is $\alpha^{-\alpha n} (1 - \alpha)^{-(1 - \alpha) n} = 2^{h(\alpha) n}$.
 :::
 
+::: lean prop:dsc-binomial-sum
+:::
+
 The number $\sum_{i \le \alpha n} \binom{n}{i}$ counts the points of the Hamming cube $\{-1, 1\}^n$ at distance at most $\alpha n$ from a given point. For $\alpha = 1/10$ we get $h(0.1) = 0.469$, to three places. So fewer than $2^{0.469 n}$ colorings lie within distance $n/10$ of a given coloring. @fig:dsc-binomial compares $h$ with the exact sums.
 
 ::: figure fig:dsc-binomial {fig=d4-dsc-binomial width=1}
@@ -71,7 +77,7 @@ The function $f_n(\alpha) = \frac{1}{n} \log_2 \sum_{i \le \alpha n} \binom{n}{i
 
 The sum $\chi(S_i)$ has standard deviation $\sqrt{\lvert S_i \rvert} \le \sqrt{n}$. So we take boxes of width $2 \Delta$ with $\Delta = \lambda \sqrt{n}$. Hoeffding's inequality makes $B_i \ne 0$ rare when $\lambda$ is large.
 
-::: lemma lem:dsc-partial-general (The partial coloring lemma)
+::: lemma lem:dsc-partial-general (The partial coloring lemma) {lean="none: rests on prop:dsc-box-count"}
 Let $n \ge 1$ and $m \ge 1$, let $\mathcal{S}$ be a system of $m$ sets on a set $X$ of $n$ points, and let $\lambda \ge 2$ with
 $$ m \, e^{-\lambda^2/2} \left( \frac{\lambda^2}{\ln 2} + 6 \right) \le \frac{n}{5} . $$ {#eq:dsc-partial-condition}
 Then $X$ has a partial coloring $y$ with at least $n/10$ colored points and $\lvert y(S_i) \rvert < \lambda \sqrt{n}$ for each $i$.
@@ -97,7 +103,7 @@ Let $\chi_1$ be a coloring in this box. For $n \ge 8$ we have $0.6 n - 1 > 0.469
 
 The condition @eq:dsc-partial-condition asks that $m e^{-\lambda^2/2}$ be a small multiple of $n$. So when $m$ is much larger than $n$, the number $\lambda$ must be of order $\sqrt{\ln(m/n)}$. For $m \ge n$ a convenient choice gives the next theorem.
 
-::: theorem thm:dsc-partial-coloring (Partial colorings)
+::: theorem thm:dsc-partial-coloring (Partial colorings) {lean="none: rests on lem:dsc-partial-general"}
 Let $m \ge n \ge 1$, and let $\mathcal{S}$ be a system of $m$ sets on a set $X$ of $n$ points. Then $X$ has a partial coloring $y$ with at least $n/10$ colored points and
 $$ \lvert y(S_i) \rvert < 4 \sqrt{n \ln(2m/n)} \quad \text{for each } i . $$ {#eq:dsc-partial-bound}
 :::

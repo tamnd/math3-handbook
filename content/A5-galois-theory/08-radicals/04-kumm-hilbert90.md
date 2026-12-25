@@ -21,6 +21,9 @@ Let $\gamma_1, \dots, \gamma_s$ be a basis of $L$ over $E$ and $\epsilon_1, \dot
 On the other side, each $\tau(\beta)$ is a root $\beta_j$ of $m$. By @thm:ftgt-galois-equiv, $L$ is a splitting field of a separable polynomial $f$. Since $m$ splits in $L$, $L$ is also a splitting field of the product of the distinct irreducible factors of $fm$. So by @prop:ftgt-transitive the roots of $m$ form one orbit of $G$. For each $j$, the $\tau$ with $\tau(\beta) = \beta_j$ then form a coset of $\operatorname{Gal}(L/E)$, which has $s$ elements by @prop:ftgt-galois-over-intermediate. So each $\beta_j$ appears $s$ times among the $\tau(\beta)$, and the product and the sum over $G$ are $(\beta_1 \cdots \beta_e)^s$ and $s(\beta_1 + \dots + \beta_e)$.
 :::
 
+::: lean prop:kumm-norm-product
+:::
+
 In particular $N_{L/K}(\sigma(\gamma)) = N_{L/K}(\gamma)$ for $\sigma \in G$, since $\tau \mapsto \tau\sigma$ permutes $G$. So every quotient $\gamma/\sigma(\gamma)$ has norm 1.
 
 ## The theorem
@@ -43,6 +46,9 @@ $$ \sigma(D) = \sum_{k=0}^{n-1} (S_{k+1} - \beta)\sigma^{k+1}(\theta) = D - \bet
 using $S_0 = S_n = 0$ and $\sum_{k=1}^{n} \sigma^k(\theta) = t$. So $\gamma = D/t$ has $\gamma - \sigma(\gamma) = \beta$.
 :::
 
+::: lean thm:kumm-hilbert90
+:::
+
 Hilbert proved the first part as Satz 90 of his report on number fields [@hilbert1897], and the number stuck. The second part is the additive form of **Hilbert's Theorem 90**. In characteristic 0 the second part is easier, since $\operatorname{Tr}(1) = n \neq 0$ and $\theta = 1$ will do.
 
 The theorem gives @thm:kumm-cyclic again. If $\zeta \in K$ is a primitive $n$-th root of unity, then $N_{L/K}(\zeta) = \zeta^n = 1$, since every $\tau$ fixes $\zeta$. So $\zeta = \gamma/\sigma(\gamma)$ for some $\gamma$, and then $\sigma(\gamma) = \zeta^{-1}\gamma$. This $\gamma$ plays the part of the resolvent $\beta$ in the proof of @thm:kumm-cyclic.
@@ -63,6 +69,9 @@ $$ \beta = \frac{m + ni}{m - ni} = \frac{(m + ni)^2}{m^2 + n^2} = \frac{m^2 - n^
 For the triple, apply this to the point $(a/c, b/c)$.
 :::
 
+::: lean prop:kumm-pythagorean
+:::
+
 For $(m, n) = (2, 1)$ the point is $(3/5, 4/5)$, the triple $(3, 4, 5)$. For $(3, 2)$ it is $(5, 12, 13)$. The point $(-1, 0)$ comes from $(m, n) = (0, 1)$.
 
 ::: figure fig:kumm-hilbert90 {fig=a5-kumm-hilbert90 width=0.75}
@@ -73,7 +82,7 @@ The rational points $\gamma/\bar\gamma$ of the unit circle for the Gaussian inte
 
 In characteristic $p$ the method of Kummer fails for degree $p$. There is no primitive $p$-th root of unity, since $x^p - 1 = (x - 1)^p$. For example $\mathbb{F}_4$ is cyclic of degree 2 over $\mathbb{F}_2$, but it is not $\mathbb{F}_2(\sqrt a)$, since $0$ and $1$ are their own square roots. The additive form of the theorem takes over.
 
-::: proposition prop:kumm-artin-schreier (Artin-Schreier extensions)
+::: proposition prop:kumm-artin-schreier (Artin-Schreier extensions) {lean="none: Mathlib has no Artin-Schreier theory"}
 Let $K$ be a field of characteristic $p > 0$.
 
 1. If $L/K$ is Galois and cyclic of degree $p$, then $L = K(\beta)$ with $\beta^p - \beta \in K$.

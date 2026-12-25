@@ -1,7 +1,7 @@
 ---
 title: Toán tử tự liên hợp và toán tử chuẩn tắc
 source: content/N7-functional-analysis/08-spectrum/06-sptr-self-adjoint.md
-source_hash: "3778b82b"
+source_hash: "8080392d"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Các giá trị của $\langle x, T x \rangle$ trên các vectơ đơn vị khoa
 ::: definition def:sptr-numerical-range (Miền giá trị số)
 **Miền giá trị số của toán tử** $T$ là tập
 $$ W(T) = \{ \langle x, T x \rangle : x \in H, \ \lVert x \rVert = 1 \} . $$
+:::
+
+::: lean def:sptr-numerical-range
 :::
 
 Theo bất đẳng thức Cauchy-Schwarz, $W(T)$ nằm trong đĩa đóng bán kính $\lVert T \rVert$. Mỗi trị riêng $z$ nằm trong $W(T)$: với một vectơ riêng đơn vị $x$, $\langle x, T x \rangle = z$. Nếu $T$ tự liên hợp, thì $\langle x, T x \rangle = \langle T x, x \rangle$, là số liên hợp của $\langle x, T x \rangle$. Vậy $W(T)$ gồm các số thực.
@@ -56,7 +59,10 @@ $$ a = \inf \{ \langle x, T x \rangle : \lVert x \rVert = 1 \} , \qquad b = \sup
 Khi đó $\sigma(T) \subseteq [a, b]$, và cả $a$ lẫn $b$ đều thuộc $\sigma(T)$. Đặc biệt, $\sigma(T)$ gồm các số thực.
 :::
 
-@exr:sptr-self-adjoint đưa ra chứng minh, với chặn dưới $\lVert (z - T) x \rVert \ge \operatorname{dist}(z, [a, b]) \, \lVert x \rVert$.
+::: lean thm:sptr-self-adjoint
+:::
+
+@exr:sptr-self-adjoint đưa ra chứng minh, với cận dưới $\lVert (z - T) x \rVert \ge \operatorname{dist}(z, [a, b]) \, \lVert x \rVert$.
 
 Với một ma trận đối xứng $2 \times 2$, các số $a$ và $b$ là hai trị riêng. @fig:sptr-self-adjoint minh họa ma trận có các hàng $(2, 1)$ và $(1, 0)$. Trên vectơ đơn vị $x = (\cos\theta, \sin\theta)$,
 $$ \langle x, T x \rangle = 2 \cos^2\theta + 2 \sin\theta \cos\theta = 1 + \cos 2\theta + \sin 2\theta = 1 + \sqrt2 \, \sin \Big( 2\theta + \frac{\pi}{4} \Big) . $$
@@ -78,6 +84,9 @@ $$ \langle x + y, T (x + y) \rangle - \langle x - y, T (x - y) \rangle = 2 \lang
 Theo đẳng thức hình bình hành, vế trái có môđun không quá $c (\lVert x + y \rVert^2 + \lVert x - y \rVert^2) = 4 c$. Nếu $T x \ne 0$, lấy $y = T x/\lVert T x \rVert$. Khi đó $\operatorname{Re} \langle y, T x \rangle = \lVert T x \rVert \le c$. Vậy $\lVert T \rVert \le c$.
 :::
 
+::: lean prop:sptr-numerical-norm
+:::
+
 ## Toán tử chuẩn tắc
 
 Một toán tử tự liên hợp là chuẩn tắc, và một toán tử unita, với $U^* U = U U^* = I$, cũng vậy. Toán tử chuẩn tắc có chung hai tính chất với ma trận chuẩn tắc.
@@ -96,6 +105,9 @@ Với phần 1, $\lVert T x \rVert^2 = \langle T x, T x \rangle = \langle x, T^*
 Với phần 2, cho $z - T$ là đơn ánh. Theo phần 1, $\overline{z} - T^*$ là đơn ánh, nên ảnh của $z - T$ trù mật theo @prop:sptr-kernel-range. Vậy $z \notin \sigma_r(T)$.
 
 Với phần 3, áp dụng phần 1 cho vectơ $T x$: $\lVert T^2 x \rVert = \lVert T^* T x \rVert$. Vậy $\lVert T^2 \rVert = \lVert T^* T \rVert = \lVert T \rVert^2$ theo @thm:sptr-adjoint. Mỗi lũy thừa của $T$ đều chuẩn tắc, nên bằng quy nạp $\lVert T^{2^k} \rVert = \lVert T \rVert^{2^k}$. Dọc theo các lũy thừa $n = 2^k$, công thức Gelfand (@thm:sptr-gelfand) cho $r(T) = \lVert T \rVert$.
+:::
+
+::: lean thm:sptr-normal-radius
 :::
 
 Với toán tử tự liên hợp $M$, điều này cho $r(M) = \lVert M \rVert = 1$. Với $V$ nó cho một phép thử: $r(V) = 0 < 2/\pi = \lVert V \rVert$, nên $V$ không chuẩn tắc. Phép dịch phải cũng không chuẩn tắc, vì $S^* S = I$ và $S S^* \ne I$, và quả thật nó có phổ dư.

@@ -1,7 +1,7 @@
 ---
 title: "Lớp kép"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/01-mck-opening.md
-source_hash: "c8fefe2c"
+source_hash: "06e57239"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,14 @@ $$ HgK = \{hgk : h \in H, \ k \in K\}. $$
 Tập tất cả các lớp kép được viết là $H \backslash G / K$.
 :::
 
+::: lean def:mck-double-coset
+:::
+
 Nhóm $H \times K$ tác động lên $G$ bởi $(h, k) \cdot g = hgk^{-1}$, và quỹ đạo của $g$ là $HgK$. Vậy hai lớp kép hoặc bằng nhau hoặc rời nhau, và $G$ là hợp rời của chúng. Một tập $S \subseteq G$ gặp mỗi lớp kép đúng một lần là một hệ đại diện, và $G = \bigsqcup_{s \in S} HsK$. Nếu $H = 1$, các lớp kép là các lớp kề trái $gK$. Nếu $K = 1$, chúng là các lớp kề phải $Hg$.
 
 Một lớp kép là hợp của các lớp kề trái của $K$: $HgK = \bigcup_{h \in H} hgK$. Các lớp kề trái này tạo thành quỹ đạo của $gK$ khi $H$ tác động lên $G/K$ từ bên trái. Vậy các lớp kép $H \backslash G/K$ tương ứng với các quỹ đạo của $H$ trên $G/K$, và theo cách tương tự, với các quỹ đạo của $K$ trên $H \backslash G$ theo tác động từ bên phải.
 
-::: proposition prop:mck-double-coset-size (Cỡ của một lớp kép)
+::: proposition prop:mck-double-coset-size (Cỡ của một lớp kép) {lean="none: Mathlib chưa có công thức cho số phần tử của một lớp kép, và chứng minh được để lại cho một lượt sau"}
 Với $g \in G$,
 $$ |HgK| = \frac{|H|\,|K|}{|H \cap gKg^{-1}|}. $$
 :::

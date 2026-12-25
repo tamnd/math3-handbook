@@ -1,7 +1,7 @@
 ---
 title: Căn của một vành Artin
 source: content/A6-modules/12-jacobson-radical/04-jrad-artinian.md
-source_hash: "88a7be83"
+source_hash: "635fef82"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $R$ là một vành Artin trái và $J = J(R)$. Khi đó $J^k = 0$ với m�
 Dây chuyền iđêan trái $J \supseteq J^2 \supseteq J^3 \supseteq \cdots$ dừng, nên có một $k$ với $J^k = J^{k+1} = \cdots$. Đặt $I = J^k$, sao cho $I^2 = I$, và giả sử $I \neq 0$. Tập các iđêan trái $L$ với $IL \neq 0$ chứa $R$, nên nó có một phần tử tối tiểu $L$ (@def:flen-artinian-module). Vì $IL \neq 0$, có $a \in L$ với $Ia \neq 0$. Khi đó $Ia$ là một iđêan trái nằm trong $L$, và $I(Ia) = I^2 a = Ia \neq 0$. Do tính tối tiểu, $Ia = L$, nên $a = xa$ với một $x \in I \subseteq J$ nào đó. Khi đó $(1 - x)a = 0$, và $1 - x$ là một phần tử khả nghịch theo @thm:jrad-characterizations, nên $a = 0$. Điều này mâu thuẫn với $Ia \neq 0$. Vậy $J^k = 0$.
 
 Một iđêan trái lũy linh là nil, và một iđêan trái nil nằm trong $J$ theo @prop:jrad-nil-in-radical. Vì $J$ lũy linh, nó là iđêan trái lớn nhất thuộc cả hai loại.
+:::
+
+::: lean thm:jrad-artinian-nilpotent
 :::
 
 Mỗi môđun đơn bị $J$ linh hóa, nên các $R$-môđun đơn chính là các $R/J$-môđun đơn. Định lý tiếp theo cho thấy $R/J$ là nửa đơn, nên Chương 11 liệt kê chúng.
@@ -35,6 +38,9 @@ Cho $R$ là một vành Artin trái và $J = J(R)$.
 2. Nếu $J = 0$, thì $R \cong R/J$ là nửa đơn theo 1. Nếu $R$ là nửa đơn, thì $J$ là một iđêan trái lũy linh theo @thm:jrad-artinian-nilpotent, nên $J = 0$ theo @thm:artw-no-nilpotent.
 :::
 
+::: lean thm:jrad-semisimple-quotient
+:::
+
 Vậy một vành là nửa đơn đúng khi nó là Artin trái với $J(R) = 0$, vì một vành nửa đơn có độ dài hữu hạn (@cor:ssm-ring-finite). Cả hai điều kiện đều cần: $\mathbb{Z}$ có $J = 0$ nhưng không Artin, còn $T_2(k)$ là Artin với $J \neq 0$.
 
 Theo @thm:artw-artin-wedderburn, $R/J \cong M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r)$, và $R$ có đúng $r$ môđun đơn sai khác một đẳng cấu. Ba ví dụ:
@@ -47,7 +53,7 @@ Theo @thm:artw-artin-wedderburn, $R/J \cong M_{n_1}(D_1) \times \dots \times M_{
 
 Cho $A$ là một đại số hữu hạn chiều trên một trường $k$. Khi đó $A$ là Artin trái, vì một iđêan trái là một không gian con.
 
-::: proposition prop:jrad-finite-dimensional (Căn của một đại số)
+::: proposition prop:jrad-finite-dimensional (Căn của một đại số) {lean="none: phép thử vết trong đặc số 0 cần vết của các lũy thừa của các phép nhân trái lũy linh, một lập luận dài mà Lean chưa có"}
 Cho $A$ là một đại số hữu hạn chiều trên một trường $k$.
 
 1. $x \in J(A)$ đúng khi $ax$ lũy linh với mỗi $a \in A$.
@@ -62,7 +68,7 @@ Cho $A$ là một đại số hữu hạn chiều trên một trường $k$.
 
 Phần 2 không còn đúng trong đặc số $p$. Trong $\mathbb{F}_2[C_2]$, ánh xạ $L_1$ là ánh xạ đồng nhất của một mặt phẳng, với vết $2 = 0$, và $L_g$ hoán đổi cơ sở $1, g$, với vết $0$. Vậy mọi vết đều bằng không, trong khi $J = \mathbb{F}_2(1 + g)$ là một đường thẳng.
 
-::: algorithm alg:jrad-radical (Căn của một đại số nhỏ)
+::: algorithm alg:jrad-radical (Căn của một đại số nhỏ) {lean="none: chứng minh rằng phương pháp đúng dựa vào phép thử vết cho căn, mà Lean chưa có"}
 Đầu vào: một đại số $A$ trên $\mathbb{Q}$ hoặc trên một trường nhỏ $\mathbb{F}_p$, cho bởi các hằng số cấu trúc $e_i e_j = \sum_l c_{ijl} e_l$. Đầu ra: một cơ sở của $J(A)$.
 
 1. trên $\mathbb{Q}$: lập ma trận $T_{ij} = \operatorname{tr}(L_{e_i e_j})$, và trả về một cơ sở của hạt nhân $\{ x : Tx = 0 \}$

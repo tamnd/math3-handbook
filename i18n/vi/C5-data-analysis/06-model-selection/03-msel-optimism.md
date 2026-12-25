@@ -1,7 +1,7 @@
 ---
 title: "Độ lạc quan của sai số huấn luyện"
 source: content/C5-data-analysis/06-model-selection/03-msel-optimism.md
-source_hash: "c0544c0f"
+source_hash: "3db2b01e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Giữ thiết kế $x_1, \dots, x_n$ cố định, và cho $y_i = f(x_i) + \vare
 Sai số trong mẫu của mô hình khớp là
 $$ \operatorname{Err}_{\text{in}} = \frac{1}{n} \sum_{i=1}^n E\big[(y^0_i - \hat y_i)^2 \mid y\big] . $$
 Ta gọi $\operatorname{op} = \operatorname{Err}_{\text{in}} - \overline{\operatorname{err}}$ là **độ lạc quan của sai số huấn luyện**, và trung bình $\omega = E\,\operatorname{op}$ của nó theo $y$ là độ lạc quan kỳ vọng.
+:::
+
+::: lean def:msel-optimism
 :::
 
 Sai số trong mẫu đòi hỏi các biến đáp ứng mới tại các điểm cũ, chứ không phải các điểm mới. Nó là mục tiêu đúng cho một thiết kế cố định, và là một chỉ dẫn tốt cho việc chọn mô hình nói chung.
@@ -33,6 +36,9 @@ $$ E(y_i - \hat y_i)^2 = \sigma^2 + E(f_i - \hat y_i)^2 - 2 E(\varepsilon_i \hat
 Vì $E\varepsilon_i = 0$, ta có $E(\varepsilon_i \hat y_i) = \operatorname{Cov}(\varepsilon_i, \hat y_i) = \operatorname{Cov}(y_i, \hat y_i)$. Trừ đẳng thức thứ hai khỏi đẳng thức thứ nhất, cộng theo $i$ và chia cho $n$.
 :::
 
+::: lean thm:msel-optimism
+:::
+
 Một mô hình khớp càng bám sát $y_i$ thì hiệp phương sai của $\hat y_i$ với $y_i$ càng lớn, và độ lạc quan càng lớn. Một mô hình khớp bỏ qua $y$ có $\omega = 0$.
 
 ## Bộ làm trơn tuyến tính và số bậc tự do
@@ -47,6 +53,9 @@ Nếu $\hat y = S y$ với một ma trận cố định $S$, thì $\omega = 2\si
 Ma trận hiệp phương sai của $y$ là $\sigma^2 I$, nên $\operatorname{Cov}(\hat y_i, y_i) = \sum_j S_{ij} \operatorname{Cov}(y_j, y_i) = \sigma^2 S_{ii}$. Cộng theo $i$ và dùng @thm:msel-optimism.
 :::
 
+::: lean prop:msel-smoother-optimism
+:::
+
 Vậy vết của $S$ đếm số tham số mà một phép khớp tuyến tính tiêu tốn. Với bình phương tối thiểu có $p$ cột, nó bằng $p$. Với hồi quy ridge, nó là số bậc tự do hiệu dụng của @def:rgl-effective-df. @eq:msel-optimism mở rộng cách đếm này cho mọi phép khớp, dưới dạng $\operatorname{df} = \sum_i \operatorname{Cov}(\hat y_i, y_i)/\sigma^2$.
 
 ## Tiêu chuẩn Cp của Mallows
@@ -54,6 +63,9 @@ Vậy vết của $S$ đếm số tham số mà một phép khớp tuyến tính
 ::: definition def:msel-cp (Tiêu chuẩn Cp của Mallows)
 Cho $\hat y = Sy$ là một bộ làm trơn tuyến tính, và cho $\hat\sigma^2$ là một ước lượng của $\sigma^2$. Khi đó **tiêu chuẩn Cp của Mallows** là
 $$ C_p = \overline{\operatorname{err}} + \frac{2\hat\sigma^2}{n} \operatorname{tr} S . $$ {#eq:msel-cp}
+:::
+
+::: lean def:msel-cp
 :::
 
 Mallows viết tiêu chuẩn này dưới dạng $\operatorname{RSS}/\hat\sigma^2 - n + 2p$ với $p = \operatorname{tr} S$. Đại lượng này bằng $n/\hat\sigma^2$ nhân với Cp ở trên, trừ đi $n$, nên cả hai dạng chọn cùng một mô hình.
@@ -64,6 +76,9 @@ Nếu $\hat y = Sy$ với một ma trận cố định $S$ và $E\hat\sigma^2 = 
 
 ::: proof
 Theo định nghĩa của độ lạc quan, $E\,\operatorname{Err}_{\text{in}} = E\,\overline{\operatorname{err}} + \omega$. Theo @prop:msel-smoother-optimism, $\omega = 2\sigma^2 \operatorname{tr}(S)/n = E\big[2\hat\sigma^2 \operatorname{tr}(S)/n\big]$, vì $\operatorname{tr} S$ là một số cố định.
+:::
+
+::: lean thm:msel-cp-unbiased
 :::
 
 Định lý chỉ đòi hỏi về trung bình của $\hat\sigma^2$. Nếu mô hình tuyến tính đúng với mô hình lớn nhất đang xét, thì $\hat\sigma^2 = \operatorname{RSS}/(n - p)$ của mô hình đó có trung bình $\sigma^2$, và ta dùng nó cho mọi mô hình nhỏ hơn.

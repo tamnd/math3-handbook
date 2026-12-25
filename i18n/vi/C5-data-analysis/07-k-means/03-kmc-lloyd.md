@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Lloyd"
 source: content/C5-data-analysis/07-k-means/03-kmc-lloyd.md
-source_hash: "d0742c59"
+source_hash: "c442ee81"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:kmc-lloyd (Thuật toán Lloyd)
 **Thuật toán Lloyd** bắt đầu từ các tâm $M = (m_1, \dots, m_k)$ và lặp lại hai bước. Bước gán đặt mỗi điểm vào cụm của một tâm gần nhất. Một điểm giữ nhãn cũ khi tâm cũ của nó nằm trong số các tâm gần nhất, và nếu không thì nó nhận chỉ số nhỏ nhất của một tâm gần nhất. Bước cập nhật dời mỗi tâm về trung bình của cụm của nó, và tâm của một cụm rỗng đứng yên. Thuật toán dừng khi một bước gán không đổi nhãn nào.
+:::
+
+::: lean def:kmc-lloyd
 :::
 
 Quy tắc khi hòa quan trọng cho chứng minh dưới đây: một điểm chỉ đổi cụm khi một tâm khác gần hơn thực sự.
@@ -64,13 +67,16 @@ Chạy @alg:kmc-lloyd từ các tâm bất kỳ, và gọi $W^t = W(\mathcal{C}^
 ::: proof
 Gọi $\ell^t$ là các nhãn được dùng ở bước cập nhật $t$, và $\mathcal{C}^t$ là phân hoạch của chúng. Bước cập nhật đặt trung bình của mỗi cụm khác rỗng của $\mathcal{C}^t$ vào $M^t$, nên $W^t = W(\mathcal{C}^t)$. Các tâm của các cụm rỗng không đóng góp gì vào $W(\mathcal{C}^t, M^t)$.
 
-Bước gán tiếp theo so sánh các số hạng của từng điểm. Một điểm giữ nhãn thì giữ số hạng của nó. Một điểm đổi nhãn thì chuyển sang một tâm gần hơn thực sự, theo quy tắc khi hòa. Vậy $W(\mathcal{C}^{t+1}, M^t) \le W^t$, với bất đẳng thức chặt nếu một nhãn thay đổi. Bước cập nhật tiếp theo thay các tâm bằng các trung bình, và @prop:kmc-mean, áp dụng cho từng cụm, cho $W^{t+1} = W(\mathcal{C}^{t+1}) \le W(\mathcal{C}^{t+1}, M^t)$. Gộp lại, ta chứng minh được phần 1.
+Bước gán tiếp theo so sánh các số hạng của từng điểm. Một điểm giữ nhãn thì giữ số hạng của nó. Một điểm đổi nhãn thì chuyển sang một tâm gần hơn thực sự, theo quy tắc khi hòa. Vậy $W(\mathcal{C}^{t+1}, M^t) \le W^t$, với bất đẳng thức ngặt nếu một nhãn thay đổi. Bước cập nhật tiếp theo thay các tâm bằng các trung bình, và @prop:kmc-mean, áp dụng cho từng cụm, cho $W^{t+1} = W(\mathcal{C}^{t+1}) \le W(\mathcal{C}^{t+1}, M^t)$. Gộp lại, ta chứng minh được phần 1.
 
 Với phần 2, giả sử các nhãn thay đổi ở mỗi bước $1, \dots, t$. Theo phần 1, các giá trị $W(\mathcal{C}^1) > W(\mathcal{C}^2) > \dots$ giảm thực sự, nên không cách gán nhãn nào xuất hiện hai lần. Có $k^n$ cách gán nhãn, nên $t \le k^n$, và thuật toán dừng. Khi dừng, bước gán trả lại đúng các nhãn cũ, và một bước cập nhật với các nhãn này cho cùng các trung bình. Vậy không bước nào làm thay đổi phân hoạch.
 
 Với phần 3, gọi $\mathcal{C}$ là phân hoạch cuối cùng. Mỗi điểm nằm trong cụm của một tâm gần nhất, và theo giả thiết tâm này là tâm gần nhất duy nhất. Gọi $\delta > 0$ là khoảng chênh nhỏ nhất, trên mọi điểm, giữa khoảng cách đến tâm gần thứ hai và khoảng cách đến tâm gần nhất. Cho $M'$ có $\lVert m'_j - m_j \rVert < \delta / 2$ với mỗi $j$. Theo bất đẳng thức tam giác, mỗi khoảng cách thay đổi ít hơn $\delta / 2$, nên mỗi điểm vẫn có $m'_{\ell_i}$ là tâm gần nhất duy nhất trong $M'$. Vậy $\varphi(M') = W(\mathcal{C}, M')$. Mỗi cụm khác rỗng có trung bình của nó trong $M$, và @prop:kmc-mean cho
 $$ \varphi(M') = W(\mathcal{C}) + \sum_{j : C_j \ne \emptyset} |C_j| \, \lVert m'_j - m_j \rVert^2 \ge W(\mathcal{C}) = \varphi(M) . $$
 Nếu không cụm nào rỗng, tổng này dương khi $M' \ne M$.
+:::
+
+::: lean thm:kmc-lloyd-terminates
 :::
 
 Cận $k^n$ lớn hơn rất nhiều so với thực tế. Trên @fig:kmc-lloyd, thuật toán dừng sau bốn bước.
@@ -92,5 +98,5 @@ Khởi động lại có hiệu quả khi một lần chạy tốt là phổ bi�
 ::: check chk:kmc-lloyd
 1. Chạy bằng tay một bước gán và một bước cập nhật cho các điểm 0, 1, 4 và 6 trên đường thẳng, từ các tâm 0 và 1.
 2. Vì sao chứng minh của @thm:kmc-lloyd-terminates cần quy tắc rằng một điểm giữ nhãn của nó khi hòa?
-3. Một lần chạy thuật toán Lloyd dừng với một cụm rỗng. Các tâm cuối cùng của nó có thể là một cực tiểu địa phương chặt của $\varphi$ không?
+3. Một lần chạy thuật toán Lloyd dừng với một cụm rỗng. Các tâm cuối cùng của nó có thể là một cực tiểu địa phương ngặt của $\varphi$ không?
 :::

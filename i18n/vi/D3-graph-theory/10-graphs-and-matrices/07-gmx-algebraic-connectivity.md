@@ -1,7 +1,7 @@
 ---
 title: Độ liên thông đại số
 source: content/D3-graph-theory/10-graphs-and-matrices/07-gmx-algebraic-connectivity.md
-source_hash: "e363d5c9"
+source_hash: "fe1584f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Một số giá trị của $\mu_2$ suy ra từ @prop:gmx-spectra-examples, vì 
 
 ## Độ liên thông đại số và độ liên thông
 
-::: theorem thm:gmx-fiedler (Cận Fiedler)
+::: theorem thm:gmx-fiedler (Cận Fiedler) {lean="none: needs the algebraic connectivity and the vertex connectivity; the proof is long"}
 Nếu $G$ không phải là một đồ thị đầy đủ, thì $\mu_2 \le \kappa(G)$.
 :::
 
@@ -49,7 +49,7 @@ Với một tập đỉnh $X$, đặt $e(X, \bar X)$ là số cạnh từ $X$ t�
 $$ h(G) = \min \left\{ \frac{e(X, \bar X)}{|X|} : 0 < |X| \le n/2 \right\} . $$
 Một $h(G)$ nhỏ nghĩa là có một lát cắt nhỏ tách ra một phần lớn, tức một chỗ thắt cổ chai. [Bất đẳng thức Cheeger rời rạc]{.idx} so sánh $h(G)$ với $\mu_2$.
 
-::: theorem thm:gmx-cheeger (Bất đẳng thức Cheeger rời rạc)
+::: theorem thm:gmx-cheeger (Bất đẳng thức Cheeger rời rạc) {lean="none: the discrete Cheeger inequality is not in Mathlib; the proof is long"}
 Với mọi đồ thị $G$, $\mu_2 \le 2h(G)$. Nếu $G$ là $k$-chính quy, thì $h(G) \le \sqrt{2k\mu_2}$.
 :::
 

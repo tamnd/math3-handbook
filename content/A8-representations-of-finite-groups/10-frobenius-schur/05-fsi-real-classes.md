@@ -10,6 +10,9 @@ By @prop:chor-basic, $\chi(g^{-1}) = \overline{\chi(g)}$, so a character is real
 An element $g \in G$ is a **real element** if $g$ is conjugate to $g^{-1}$. A conjugacy class is a **real class** if it contains the inverses of its elements.
 :::
 
+::: lean def:fsi-real-class
+:::
+
 By @sec:ctab-columns the column of $g^{-1}$ is the conjugate of the column of $g$, so a class is real exactly when its column is real. In $S_n$ every class is real, since $\sigma$ and $\sigma^{-1}$ have the same cycle type. In $A_4$ the classes of $1$ and $(1\ 2)(3\ 4)$ are real, and those of $(1\ 2\ 3)$ and $(1\ 3\ 2)$ are inverse to each other. In $C_7$ only the class of $1$ is real (@fig:fsi-real-classes).
 
 ::: figure fig:fsi-real-classes {fig=a8-fsi-real-classes width=0.95}
@@ -18,7 +21,7 @@ The map $C \mapsto C^{-1}$ on the classes. Left: $A_4$, where it fixes the class
 
 In $A_4$ there are two real classes and two real valued characters, $1$ and $\psi$. In $C_7$ there is one real class and one real valued character. This is no accident.
 
-::: proposition prop:fsi-real-count (Real characters and real classes)
+::: proposition prop:fsi-real-count (Real characters and real classes) {lean="none: the proof needs Brauer's permutation lemma on the character table, which is left to a later pass"}
 The number of real valued irreducible characters of $G$ is the number of real classes of $G$.
 :::
 
@@ -36,7 +39,7 @@ Complex conjugation on the table of $A_4$ swaps the rows $\chi_2$, $\chi_3$ and 
 
 ## Groups of odd order
 
-::: corollary cor:fsi-odd-order (Groups of odd order)
+::: corollary cor:fsi-odd-order (Groups of odd order) {lean="none: the proof rests on the count of the real valued irreducible characters by the real classes, which is left to a later pass"}
 Let $|G|$ be odd. Then the trivial character is the only real valued irreducible character of $G$. Every other irreducible character has complex type.
 :::
 

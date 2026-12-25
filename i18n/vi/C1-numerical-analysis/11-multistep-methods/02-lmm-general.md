@@ -1,7 +1,7 @@
 ---
 title: Phương pháp đa bước tuyến tính
 source: content/C1-numerical-analysis/11-multistep-methods/02-lmm-general.md
-source_hash: "d2d4803e"
+source_hash: "b4e801c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \sum_{j = 0}^{k} \alpha_j y_{n + j} = h \sum_{j = 0}^{k} \beta_j f_{n + j} , 
 Nó là phương pháp hiện nếu $\beta_k = 0$ và là phương pháp ẩn trong trường hợp ngược lại. Nó cần $k$ giá trị khởi đầu $y_0, \dots, y_{k - 1}$. Với một hàm $y \in C^{1}$, đặt
 $$ L[y, h](t) = \sum_{j = 0}^{k} \big( \alpha_j y(t + jh) - h \beta_j y'(t + jh) \big) . $$ {#eq:lmm-operator}
 [[local-truncation-error|Sai số chặt cụt địa phương]] tại bước $n + k$ là $\tau_{n + k} = L[y, h](t_n)$, trong đó $y$ là nghiệm của @eq:osm-ivp.
+:::
+
+::: lean def:lmm-method
 :::
 
 Chữ tuyến tính chỉ các giá trị $f_{n + j}$, vốn xuất hiện một cách tuyến tính; bản thân $f$ có thể phi tuyến. Điều kiện trên $\alpha_0$ và $\beta_0$ nói rằng phương pháp có đúng $k$ bước. Như trong Chương 10, $\tau_{n + k}$ là lượng mà nghiệm không thỏa mãn phương pháp. Nếu các giá trị trước đó là đúng và phương pháp là hiện, nó là sai số $y(t_{n + k}) - y_{n + k}$ của giá trị mới, vì $\alpha_k = 1$. Ta nói phương pháp có bậc $p$ nếu $\lvert \tau_{n + k} \rvert \le C h^{p + 1}$ với mọi $f$ có đủ đạo hàm liên tục, như trong @def:osm-order.
@@ -47,6 +50,9 @@ if b[k] != 0 {
 $$ \rho(\zeta) = \sum_{j = 0}^{k} \alpha_j \zeta^{j} , \qquad \sigma(\zeta) = \sum_{j = 0}^{k} \beta_j \zeta^{j} . $$ {#eq:lmm-rho-sigma}
 :::
 
+::: lean def:lmm-characteristic
+:::
+
 Cặp $\rho, \sigma$ xác định phương pháp, nên ta có thể nói về phương pháp $(\rho, \sigma)$. Các phương pháp Adams $k$ bước có $\rho(\zeta) = \zeta^{k} - \zeta^{k - 1}$. Công thức trung điểm hiện và phương pháp Milne-Simpson có $\rho(\zeta) = \zeta^{2} - 1$, và phương pháp của @fig:lmm-opening có $\rho(\zeta) = \zeta^{2} + 4 \zeta - 5 = (\zeta - 1)(\zeta + 5)$. Nghiệm thứ hai, $-5$, sẽ giải thích sự bùng nổ.
 
 ## Bậc từ các hệ số
@@ -54,7 +60,7 @@ Cặp $\rho, \sigma$ xác định phương pháp, nên ta có thể nói về ph
 Bậc của một phương pháp là một tính chất của các hệ số của nó. Khai triển $L[y, h](t)$ theo định lý Taylor thành các lũy thừa của $h$. Với $0^{0} = 1$, đặt
 $$ C_0 = \sum_{j = 0}^{k} \alpha_j , \qquad C_q = \sum_{j = 0}^{k} \Big( \frac{j^{q}}{q!} \alpha_j - \frac{j^{q - 1}}{(q - 1)!} \beta_j \Big) \quad (q \ge 1) . $$ {#eq:lmm-constants}
 
-::: theorem thm:lmm-order-conditions (Các điều kiện bậc)
+::: theorem thm:lmm-order-conditions (Các điều kiện bậc) {lean="none: chứng minh cần các khai triển Taylor với phần dư của y và y' tại k + 1 điểm, và nó dài"}
 Cho $y \in C^{p + 2}$. Khi đó
 $$ L[y, h](t) = C_0 y(t) + C_1 h y'(t) + \dots + C_{p + 1} h^{p + 1} y^{(p + 1)}(t) + O(h^{p + 2}) . $$ {#eq:lmm-expansion}
 Phương pháp @eq:lmm-method có bậc $p$ khi và chỉ khi $C_0 = C_1 = \dots = C_p = 0$. Khi đó $\tau_{n + k} = C_{p + 1} h^{p + 1} y^{(p + 1)}(t_n) + O(h^{p + 2})$.
@@ -91,7 +97,7 @@ return C
 ```
 
 Với phương pháp Milne-Simpson, $\alpha = (-1, 0, 1)$ và $\beta = (\frac{1}{3}, \frac{4}{3}, \frac{1}{3})$:
-$$ C_0 = 0 , \quad C_1 = 2 - 2 = 0 , \quad C_2 = 2 - 2 = 0 , \quad C_3 = \tfrac{8}{6} - \tfrac{4}{3} = 0 , \quad C_4 = \tfrac{16}{24} - \tfrac{2}{3} = 0 , \quad C_5 = \tfrac{32}{120} - \tfrac{5}{18} = -\tfrac{1}{90} . $$
+$$ \begin{gathered} C_0 = 0 , \quad C_1 = 2 - 2 = 0 , \quad C_2 = 2 - 2 = 0 , \\ C_3 = \tfrac{8}{6} - \tfrac{4}{3} = 0 , \quad C_4 = \tfrac{16}{24} - \tfrac{2}{3} = 0 , \quad C_5 = \tfrac{32}{120} - \tfrac{5}{18} = -\tfrac{1}{90} . \end{gathered} $$
 Vậy nó có bậc 4 chỉ với hai bước. Với phương pháp của @fig:lmm-opening, $C_0 = C_1 = C_2 = C_3 = 0$ và $C_4 = \frac{1}{6}$, nên nó có bậc 3.
 
 ## Hằng số sai số
@@ -100,6 +106,9 @@ Hằng số $C_{p + 1}$ phụ thuộc vào tỉ lệ của các hệ số: phư�
 
 ::: definition def:lmm-error-constant (Hằng số sai số)
 Cho phương pháp @eq:lmm-method có bậc $p \ge 1$. **Hằng số sai số** của nó là $C_{p + 1}/\sigma(1)$.
+:::
+
+::: lean def:lmm-error-constant
 :::
 
 Ta sẽ thấy trong @sec:lmm-consistency rằng $\sigma(1) \ne 0$ với mọi phương pháp bậc ít nhất 1 mà đa thức đặc trưng thứ nhất có nghiệm đơn tại 1. Với các phương pháp Adams, $\sigma(1) = 1$, và hằng số sai số là hằng số $\gamma_p$ hoặc $\gamma_p^{*}$ của @prop:lmm-adams-coefficients. Trong các phương pháp cùng bậc, phương pháp có hằng số sai số nhỏ hơn thường có sai số toàn cục nhỏ hơn [@hairer1993, Section III.2]. Bảng cho các hằng số sai số của các phương pháp đã gặp, như chương trình tính chúng.

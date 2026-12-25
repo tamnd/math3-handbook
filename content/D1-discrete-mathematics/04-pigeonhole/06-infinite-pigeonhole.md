@@ -29,6 +29,9 @@ Let $(a_n)_{n \ge 1}$ be a sequence that takes only finitely many values. Then $
 Apply @thm:pigeonhole-infinite to the map $n \mapsto a_n$ from the positive integers to the finite set of values. Some value $v$ has an infinite fiber $\{n_1 < n_2 < n_3 < \cdots\}$, and $a_{n_1}, a_{n_2}, \dots$ is a subsequence with all terms equal to $v$.
 :::
 
+::: lean cor:pig-constant-subsequence
+:::
+
 ## Infinite monotone subsequences
 
 The Erdős-Szekeres theorem has an infinite form. Its proof uses @thm:pigeonhole-infinite again and again, and this repeated use is the pattern of the infinite Ramsey theorem in Chapter 14.
@@ -43,6 +46,9 @@ For indices $i < j$ call the pair $(i, j)$ *up* if $a_i < a_j$, and *down* if $a
 Start with $S_0 = \{1, 2, 3, \dots\}$. At step $k \ge 1$ let $i_k$ be the least element of $S_{k-1}$. Each $j$ in $S_{k-1}$ with $j > i_k$ makes the pair $(i_k, j)$ up or down; this is a map from an infinite set to a set of two colours. By @thm:pigeonhole-infinite one colour, call it $c_k$, has an infinite fiber, and we let $S_k$ be that fiber. Then $S_k \subseteq S_{k-1}$, all elements of $S_k$ are larger than $i_k$, and the pair $(i_k, j)$ has the colour $c_k$ for each $j \in S_k$.
 
 Since $i_l \in S_{l-1} \subseteq S_k$ for $l > k$, each pair $(i_k, i_l)$ with $k < l$ has the colour $c_k$: the colour depends only on the first index. Now apply @thm:pigeonhole-infinite once more, to the map $k \mapsto c_k$. Some colour $c$ is the colour $c_k$ for infinitely many $k$, say $k_1 < k_2 < \cdots$. If $c$ is up, then $a_{i_{k_1}} < a_{i_{k_2}} < \cdots$; if $c$ is down, then $a_{i_{k_1}} \ge a_{i_{k_2}} \ge \cdots$.
+:::
+
+::: lean prop:pig-infinite-monotone
 :::
 
 N1 Chapter 3 proves the same fact with peaks, terms that are at least as large as every later term, and uses it for the Bolzano-Weierstrass theorem. The proof here uses no order on the real numbers beyond the comparison of two terms, so it works for any rule that gives each pair one of two colours. That is the infinite Ramsey theorem for pairs, and Chapter 14 proves it with the same steps.

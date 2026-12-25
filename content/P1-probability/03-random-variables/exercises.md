@@ -105,6 +105,9 @@ example (μ : Measure ℝ) [IsProbabilityMeasure μ] :
 Which theorem of this chapter says that the point $x$ of the second statement gives an upper bound for the median $F^{-1}(\frac12)$?
 :::
 
+::: lean exr:rv-lean-cdf-limits
+:::
+
 ::: exercise exr:rv-ecdf-compute {level=2 compute=true}
 Write a program that draws $n$ waiting times with the distribution function $F(x) = 1 - e^{-x}$ by the quantile transform, and computes the distance $D_n = \sup_x \lvert F_n(x) - F(x) \rvert$ of their empirical distribution function to $F$.
 

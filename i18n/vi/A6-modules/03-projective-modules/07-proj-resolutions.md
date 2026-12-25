@@ -1,19 +1,22 @@
 ---
 title: Giải thức
 source: content/A6-modules/03-projective-modules/07-proj-resolutions.md
-source_hash: "353a0145"
+source_hash: "66bf385c"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Giải thức của một môđun
 
-Một biểu diễn @eq:proj-presentation mô tả một môđun bằng các phần tử sinh và các quan hệ. Bản thân các quan hệ lại có các quan hệ của chúng, và cứ thế tiếp tục. Tiếp tục như vậy ta được một giải thức.
+Một trình bày @eq:proj-presentation mô tả một môđun bằng các phần tử sinh và các quan hệ. Bản thân các quan hệ lại có các quan hệ của chúng, và cứ thế tiếp tục. Tiếp tục như vậy ta được một giải thức.
 
 ::: definition def:proj-resolution (Giải thức xạ ảnh)
 Một **giải thức xạ ảnh** của một $R$-môđun trái $M$ là một dãy khớp
 $$ \cdots \to P_2 \xrightarrow{d_2} P_1 \xrightarrow{d_1} P_0 \xrightarrow{\varepsilon} M \to 0 $$
 trong đó mọi $P_i$ đều xạ ảnh. Nó là một giải thức tự do khi mọi $P_i$ đều tự do. Nó có độ dài $t$ khi $P_t \neq 0$ và $P_i = 0$ với $i > t$.
+:::
+
+::: lean def:proj-resolution
 :::
 
 Bỏ $M$ đi. Khi đó $P$ là một phức xích theo nghĩa của @def:exsq-chain-complex, và tính khớp nói rằng $H_k(P) = 0$ với $k \geq 1$ và $H_0(P) = P_0 / \operatorname{im} d_1 \cong M$. Vậy một giải thức thay $M$ bằng một phức gồm các môđun xạ ảnh có cùng đồng điều. A10 tính toán với những phức như vậy.
@@ -28,7 +31,7 @@ là một giải thức tự do có độ dài nhiều nhất là $1$. Vậy tr�
 
 Dạng chuẩn Smith tìm ra $d_1$. Nếu $D = PAQ$ với $P$ và $Q$ khả nghịch và $D$ là ma trận đường chéo hạng $r$, thì $AQ = P^{-1}D$. Các cột của nó sau $r$ cột đầu tiên đều bằng $0$, và $r$ cột đầu tiên của nó là $P^{-1}$ áp dụng vào $d_je_j$ với $d_j \neq 0$, nên chúng độc lập tuyến tính. Vì $Q$ khả nghịch, $AQ$ và $A$ có cùng ảnh.
 
-::: algorithm alg:proj-resolution (Một giải thức tự do trên một miền Euclid)
+::: algorithm alg:proj-resolution (Một giải thức tự do trên một miền Euclid) {lean="none: thư viện này chưa phát biểu các bước của thuật toán"}
 Đầu vào: một ma trận $A$ cỡ $n \times m$ trên $\mathbb{Z}$ hoặc $\mathbb{Q}[x]$. Đầu ra: một ma trận $d_1$ cỡ $n \times r$ có các cột độc lập tuyến tính và có cùng ảnh với $A$, sao cho $0 \to R^r \xrightarrow{d_1} R^n \to R^n/AR^m \to 0$ là một giải thức tự do.
 
 1. Tính dạng chuẩn Smith $D = PAQ$ và hạng $r$ của nó.
@@ -52,20 +55,20 @@ for i := range a {
 }
 ```
 
-Các phép thử giải $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/4$ với ma trận $A$ của @ex:proj-presentations, trong đó $d_1$ là ma trận vuông với $|\det d_1| = 8$, bằng cấp của môđun. Chúng cũng giải $\mathbb{Z}/2$, được biểu diễn bởi hàng $(2\ 4)$, và môđun không, được biểu diễn bởi $(2\ 3)$, trong đó $d_1 = (\pm 1)$. Trên $\mathbb{Q}[x]$, hàng $(x^2\ x^3)$ biểu diễn $\mathbb{Q}[x]/(x^2)$, và phép thử tìm được $d_1 = (x^2)$ sai khác một phần tử khả nghịch.
+Các phép thử giải $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/4$ với ma trận $A$ của @ex:proj-presentations, trong đó $d_1$ là ma trận vuông với $|\det d_1| = 8$, bằng cấp của môđun. Chúng cũng giải $\mathbb{Z}/2$, được trình bày bởi hàng $(2\ 4)$, và môđun không, được trình bày bởi $(2\ 3)$, trong đó $d_1 = (\pm 1)$. Trên $\mathbb{Q}[x]$, hàng $(x^2\ x^3)$ trình bày $\mathbb{Q}[x]/(x^2)$, và phép thử tìm được $d_1 = (x^2)$ sai khác một phần tử khả nghịch.
 
 ## Hai biến
 
 Trên $R = k[x, y]$, môđun $k = R/(x, y)$, trên đó $x$ và $y$ tác động bằng $0$, cần một giải thức dài hơn.
 
-::: theorem thm:proj-koszul (Giải thức Koszul)
-Cho $R = k[x, y]$ với $k$ là một trường, và cho $\varepsilon: R \to k$ biến mỗi đa thức thành số hạng tự do của nó. Dãy
+::: theorem thm:proj-koszul (Giải thức Koszul) {lean="none: tính khớp của phức Koszul cần phức đó và một lập luận đồng luân dài, mà Lean chưa có"}
+Cho $R = k[x, y]$ với $k$ là một trường, và cho $\varepsilon: R \to k$ biến mỗi đa thức thành hạng tử tự do của nó. Dãy
 $$ 0 \to R \xrightarrow{d_2} R^2 \xrightarrow{d_1} R \xrightarrow{\varepsilon} k \to 0, \qquad d_2(r) = \begin{pmatrix} -yr \\ xr \end{pmatrix}, \quad d_1\begin{pmatrix} a \\ b \end{pmatrix} = xa + yb , $$ {#eq:proj-koszul}
 là khớp. Vậy nó là một giải thức tự do của $k$ có độ dài $2$.
 :::
 
 ::: proof
-Ánh xạ $\varepsilon$ là toàn ánh, và hạt nhân của nó là tập các đa thức có số hạng tự do bằng $0$, tức là iđêan $(x, y) = \operatorname{im} d_1$. Ánh xạ $d_2$ là đơn ánh, vì $xr = 0$ kéo theo $r = 0$ trong miền nguyên $R$. Ngoài ra $d_1d_2(r) = -xyr + yxr = 0$, nên $\operatorname{im} d_2 \subseteq \ker d_1$. Ngược lại, giả sử $xa + yb = 0$. Vành $R$ là một miền phân tích duy nhất (@thm:pring-ufd), và $y$ là một phần tử nguyên tố không chia hết $x$. Vì $y$ chia hết $xa = -yb$, nó chia hết $a$: $a = yc$. Khi đó $xyc = -yb$ cho $b = -xc$, và $(a, b) = (yc, -xc) = d_2(-c)$.
+Ánh xạ $\varepsilon$ là toàn ánh, và hạt nhân của nó là tập các đa thức có hạng tử tự do bằng $0$, tức là iđêan $(x, y) = \operatorname{im} d_1$. Ánh xạ $d_2$ là đơn ánh, vì $xr = 0$ kéo theo $r = 0$ trong miền nguyên $R$. Ngoài ra $d_1d_2(r) = -xyr + yxr = 0$, nên $\operatorname{im} d_2 \subseteq \ker d_1$. Ngược lại, giả sử $xa + yb = 0$. Vành $R$ là một miền phân tích duy nhất (@thm:pring-ufd), và $y$ là một phần tử nguyên tố không chia hết $x$. Vì $y$ chia hết $xa = -yb$, nó chia hết $a$: $a = yc$. Khi đó $xyc = -yb$ cho $b = -xc$, và $(a, b) = (yc, -xc) = d_2(-c)$.
 :::
 
 @fig:proj-koszul minh họa giải thức trên các đơn thức. Iđêan $\ker \varepsilon = (x, y)$ không phải iđêan chính, vì một phần tử sinh sẽ chia hết cả $x$ lẫn $y$ và do đó là một hằng số khác không. Vậy $P_1$ cần có hạng $2$; phần chung của $xR$ và $yR$ chính là cái mà $d_2$ ghi lại.
@@ -78,7 +81,7 @@ Giải thức @eq:proj-koszul là trường hợp $n = 2$ của một phép dự
 $$ d(e_{i_1} \wedge \cdots \wedge e_{i_p}) = \sum_{j = 1}^{p} (-1)^{j + 1} x_{i_j} \, e_{i_1} \wedge \cdots \wedge \widehat{e_{i_j}} \wedge \cdots \wedge e_{i_p} , $$
 trong đó dấu mũ đánh dấu nhân tử bị bỏ đi. Với $n = 2$, nó biến $e_1 \wedge e_2$ thành $x_1e_2 - x_2e_1$ và $e_i$ thành $x_i$, đó chính là @eq:proj-koszul. Với $R = k[x_1, \dots, x_n]$, phức Koszul của $x_1, \dots, x_n$ là một giải thức tự do của $k$ có độ dài $n$. Hilbert đã chứng minh rằng không môđun nào cần nhiều hơn thế [@hilbert1890].
 
-::: theorem thm:proj-syzygy (Định lý syzygy của Hilbert)
+::: theorem thm:proj-syzygy (Định lý syzygy của Hilbert) {lean="none: định lý syzygy của Hilbert không có trong Mathlib"}
 Cho $k$ là một trường. Mọi môđun hữu hạn sinh trên $k[x_1, \dots, x_n]$ đều có một giải thức tự do có độ dài nhiều nhất là $n$ gồm các môđun tự do hữu hạn sinh.
 :::
 
@@ -86,7 +89,7 @@ Ta phát biểu định lý mà không chứng minh; A10 chứng minh nó.
 
 ## Một giải thức không bao giờ dừng
 
-::: proposition prop:proj-periodic (Một giải thức tuần hoàn)
+::: proposition prop:proj-periodic (Một giải thức tuần hoàn) {lean="none: giải thức tuần hoàn cần một phức vô hạn và một chứng minh rằng nó khớp, mà Lean chưa có"}
 Cho $k$ là một trường, $R = k[x]/(x^2)$, và $\varepsilon: R \to k$, $a + bx \mapsto a$.
 
 1. Dãy $\cdots \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$, trong đó mọi ánh xạ sau $\varepsilon$ đều là phép nhân với $x$, là một giải thức tự do của $k$.
@@ -99,11 +102,11 @@ Cho $k$ là một trường, $R = k[x]/(x^2)$, và $\varepsilon: R \to k$, $a + 
 2. Giả sử $0 \to R^{n_t} \to \cdots \to R^{n_0} \to k \to 0$ là khớp. Mỗi số hạng là một không gian vectơ hữu hạn chiều trên $k$, và $\dim_k R^{n_i} = 2n_i$. Tổng đan dấu của các số chiều trong một dãy khớp bằng $0$ (@exr:exsq-alternating), nên $1 = \dim_k k = 2n_0 - 2n_1 + 2n_2 - \cdots \pm 2n_t$. Vế phải là số chẵn, điều này không thể xảy ra.
 :::
 
+@fig:proj-periodic minh họa giải thức này. Vành $k[x]/(x^2)$ không phải là một vành đa thức, và định lý của Hilbert không đúng cho nó. Vành $R$ là vành địa phương (@exr:proj-kaplansky, phần 4), nên mọi $R$-môđun xạ ảnh hữu hạn sinh đều tự do theo @exr:proj-kaplansky, do đó phần 2 cũng loại trừ các giải thức xạ ảnh hữu hạn gồm các môđun hữu hạn sinh. A10 đo hiện tượng này bằng chiều xạ ảnh: $k$ có chiều xạ ảnh $1$ trên $k[x]$, $2$ trên $k[x, y]$, và chiều xạ ảnh vô hạn trên $k[x]/(x^2)$.
+
 ::: figure fig:proj-periodic {fig=a6-proj-periodic width=0.95}
 Trên $R = k[x]/(x^2)$, phép nhân với $x$ biến $1 \mapsto x$ và $x \mapsto 0$. Hạt nhân và ảnh của nó đều là đường thẳng $kx$, cũng là hạt nhân của ánh xạ bổ sung $\varepsilon: R \to k$. Vậy $\cdots \to R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$ là một giải thức tự do của $k$ không bao giờ dừng.
 :::
-
-@fig:proj-periodic minh họa giải thức này. Vành $k[x]/(x^2)$ không phải là một vành đa thức, và định lý của Hilbert không đúng cho nó. Vành $R$ là vành địa phương (@exr:proj-kaplansky, phần 4), nên mọi $R$-môđun xạ ảnh hữu hạn sinh đều tự do theo @exr:proj-kaplansky, do đó phần 2 cũng loại trừ các giải thức xạ ảnh hữu hạn gồm các môđun hữu hạn sinh. A10 đo hiện tượng này bằng chiều xạ ảnh: $k$ có chiều xạ ảnh $1$ trên $k[x]$, $2$ trên $k[x, y]$, và chiều xạ ảnh vô hạn trên $k[x]/(x^2)$.
 
 ::: check chk:proj-resolutions
 1. Viết một giải thức tự do của $\mathbb{Z}/4 \oplus \mathbb{Z}/6$ trên $\mathbb{Z}$.

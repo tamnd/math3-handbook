@@ -37,7 +37,7 @@ The proof gives no fast way to find the matching. @sec:gmat-blossom gives one. A
 
 D1 derived Petersen's theorem from Tutte's theorem: a cubic graph without bridges has a perfect matching (@thm:match-petersen). The same count allows two bridges.
 
-::: corollary cor:gmat-petersen-again (Cubic graphs with few bridges)
+::: corollary cor:gmat-petersen-again (Cubic graphs with few bridges) {lean="none: Mathlib has Tutte's theorem, but the count of the edges from odd components in a cubic graph is a long proof"}
 Every cubic graph with at most two bridges has a perfect matching.
 :::
 

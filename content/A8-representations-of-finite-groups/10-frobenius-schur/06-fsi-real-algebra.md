@@ -10,7 +10,7 @@ For a real representation $W$ put $W_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{
 $$ \operatorname{Hom}_{\mathbb{C}G}(U_{\mathbb{C}}, W_{\mathbb{C}}) \cong \mathbb{C} \otimes_{\mathbb{R}} \operatorname{Hom}_{\mathbb{R}G}(U, W) , $$ {#eq:fsi-hom-complex}
 and for $U = W$ this is an isomorphism of algebras.
 
-::: theorem thm:fsi-real-wedderburn (The real group algebra)
+::: theorem thm:fsi-real-wedderburn (The real group algebra) {lean="none: Mathlib has the Wedderburn-Artin theorem but not the decomposition of the real group algebra of a finite group, and the proof is left to a later pass"}
 Let $\chi_1, \dots, \chi_a$ be the irreducible characters of $G$ of real type and $\psi_1, \dots, \psi_b$ those of quaternionic type, and let $\{\theta_1, \overline{\theta_1}\}, \dots, \{\theta_c, \overline{\theta_c}\}$ be the pairs of complex type. Then
 $$ \mathbb{R}[G] \cong \prod_{s = 1}^{a} M_{\chi_s(1)}(\mathbb{R}) \times \prod_{t = 1}^{b} M_{\psi_t(1)/2}(\mathbb{H}) \times \prod_{u = 1}^{c} M_{\theta_u(1)}(\mathbb{C}) . $$
 :::
@@ -43,6 +43,9 @@ Over a subfield $F$ of $\mathbb{C}$, a representation can fail to be written by 
 
 ::: definition def:fsi-schur-index (Schur index)
 Let $\chi$ be an irreducible character of $G$, and let $F \subseteq \mathbb{C}$ be a field that contains all the values of $\chi$. The **Schur index** $m_F(\chi)$ is the least $m \ge 1$ such that $m\chi$ is the character of a representation over $F$.
+:::
+
+::: lean def:fsi-schur-index
 :::
 
 Such an $m$ exists, and $m_F(\chi) \le \chi(1)$. Indeed $\chi(g^{-1}) = \overline{\chi(g)} \in F$, so $e_\chi \in F[G]$. The left ideal $F[G]e_\chi$ is a representation over $F$. Over $\mathbb{C}$ it becomes $\mathbb{C}[G]e_\chi$, which holds $\chi(1)$ copies of $V$ by @thm:chor-central-idempotents and @thm:msk-regular. Schur proved that $m_F(\chi)$ divides $\chi(1)$ [@schur1906].

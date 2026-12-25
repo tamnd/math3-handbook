@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C5-data-analysis/12-matrix-completion/exercises.md
-source_hash: "efabd2cc"
+source_hash: "d0a6cd54"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,4 +86,7 @@ theorem mcp_rank_gram {m n : Type*} [Fintype m] [Fintype n] (X : Matrix m n ℝ)
     (Xᵀ * X).rank = X.rank := by
   sorry
 ```
+:::
+
+::: lean exr:mcp-lean-rank
 :::

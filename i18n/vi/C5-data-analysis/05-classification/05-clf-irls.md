@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Newton và IRLS"
 source: content/C5-data-analysis/05-classification/05-clf-irls.md
-source_hash: "d587b495"
+source_hash: "a1869f38"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,10 @@ $$ \sum_{i=1}^n w_i \big( z_i - x_i^T b \big)^2 , \qquad \text{that is} \qquad \
 :::
 
 ::: proof
-Theo @eq:clf-gradient, bước Newton là $\beta^+ = \beta + (X^T W X)^{-1} X^T (y - p)$. Vì $W z = W X \beta + (y - p)$, ta có $X^T W z = X^T W X \beta + X^T (y - p)$, và do đó $(X^T W X)^{-1} X^T W z = \beta^+$. Tổng bình phương có trọng số là một hàm bậc hai lồi chặt theo $b$, vì $X^T W X$ xác định dương. Điểm cực tiểu của nó là nghiệm của hệ phương trình chuẩn $X^T W X \, b = X^T W z$, tức là $\beta^+$.
+Theo @eq:clf-gradient, bước Newton là $\beta^+ = \beta + (X^T W X)^{-1} X^T (y - p)$. Vì $W z = W X \beta + (y - p)$, ta có $X^T W z = X^T W X \beta + X^T (y - p)$, và do đó $(X^T W X)^{-1} X^T W z = \beta^+$. Tổng bình phương có trọng số là một hàm bậc hai lồi ngặt theo $b$, vì $X^T W X$ xác định dương. Điểm cực tiểu của nó là nghiệm của hệ phương trình chuẩn $X^T W X \, b = X^T W z$, tức là $\beta^+$.
+:::
+
+::: lean thm:clf-irls-newton
 :::
 
 Vậy phương pháp Newton khớp lại một bài toán bình phương tối thiểu có trọng số ở mỗi bước, với các trọng số và các biến đáp ứng làm việc lấy từ phép khớp trước đó. Đây là [[iteratively-reweighted-least-squares|bình phương tối thiểu có trọng số lặp]] (IRLS). Chương 2 đã dùng cùng tên này trong @def:linm-irls, ở đó các trọng số đến từ các phần dư. Ở đây chúng đến từ phương sai $p_i (1 - p_i)$ của $Y_i$.
@@ -72,7 +75,7 @@ Trên 10 số đo trung bình của 400 khối u huấn luyện, IRLS bắt đ�
 Phương pháp tăng theo gradient không cần ma trận Hesse. Vì $X^T W X \preceq \frac14 X^T X$, bước $4 / \lambda_{\max}(X^T X)$ là an toàn. Sai số $\ell(\hat\beta) - \ell$ của nó vẫn là 23.0 sau 10 bước, 5.81 sau 100 bước và 0.090 sau 100000 bước. Bán kính, chu vi và diện tích gần như cộng tuyến làm ma trận Hesse có điều kiện xấu, và các bước gradient bò chậm chạp theo hướng phẳng của nó. @fig:clf-newton so sánh hai phương pháp.
 
 ::: figure fig:clf-newton {fig=c5-clf-newton width=0.95}
-Sai số $\ell(\hat\beta) - \ell$ sau $s$ bước theo $s + 1$, cả hai trên thang logarit, cho 10 số đo trung bình của các khối u huấn luyện. IRLS (các chấm đặc) giảm từ 223 xuống dưới $10^{-9}$ trong 8 bước. Phương pháp tăng theo gradient (đường liền) vẫn ở mức 0.090 sau 100000 bước.
+Sai số $\ell(\hat\beta) - \ell$ sau $s$ bước theo $s + 1$, cả hai trên thang lôgarit, cho 10 số đo trung bình của các khối u huấn luyện. IRLS (các chấm đặc) giảm từ 223 xuống dưới $10^{-9}$ trong 8 bước. Phương pháp tăng theo gradient (đường liền) vẫn ở mức 0.090 sau 100000 bước.
 :::
 
 ## Bước đầu tiên
@@ -91,13 +94,16 @@ $$ S v = S_W v + m \, d \, (d^T v) = (1 + m \, d^T S_W^{-1} d) \, d , $$
 nên $\gamma = 4 m \, v / (1 + m \, d^T S_W^{-1} d)$. Vì $d^T S_W^{-1} d > 0$, hệ số $c$ dương.
 :::
 
+::: lean prop:clf-first-step
+:::
+
 Vậy bước đầu tiên là hướng Fisher của @sec:clf-lda kèm một hệ số chặn bình phương tối thiểu. Trên các khối u huấn luyện, nó nâng $\ell$ từ $-277.26$ lên $-117.40$. Hệ số chặn của nó khác ngưỡng của LDA, nhưng quy tắc của nó xếp mỗi khối u trong 569 khối u giống hệt LDA, với 29 lỗi huấn luyện và 9 lỗi kiểm tra. Các bước sau xoay hướng đó, và quy tắc hợp lý cực đại mắc 24 lỗi huấn luyện và 12 lỗi kiểm tra (@sec:clf-logistic). Khớp tốt hơn trên tập huấn luyện không hứa hẹn một sai số kiểm tra tốt hơn.
 
 ## Các lớp tách được và số hạng phạt ridge
 
 Với cả 30 số đo, các lớp tách được (@sec:clf-logistic), và IRLS không thể hội tụ. Các bước lặp của nó đi ra xa theo một hướng tách. Hàm log hợp lý bằng $-0.64$ sau 10 bước, $-3.0 \times 10^{-5}$ sau 20 bước và $-1.3 \times 10^{-9}$ sau 30 bước, và mỗi bước nhân nó với khoảng $0.37 \approx e^{-1}$. Ở rất xa, $\ell$ hành xử như $-c \, e^{-a t}$ dọc theo hướng đó, và một bước Newton trên hàm này dịch $t$ một lượng $1/a$. Khi đó phép kiểm tra gradient dừng chương trình ở bước 32 với $|\beta| = 7378$. Ở đó gradient nhỏ không có nghĩa là đạt cực đại.
 
-Một số hạng phạt ridge $\lambda > 0$, như trong hồi quy ridge của Chương 4 (@eq:rgl-ridge), chữa được điều này. Hàm có phạt $\ell_\lambda$ của @eq:clf-ridge lõm chặt. Nó tiến tới $-\infty$ khi $|\beta| \to \infty$: số hạng phạt lo cho các hệ số góc, còn hai lớp lo cho hệ số chặn. Vậy $\ell_\lambda$ có một điểm cực đại duy nhất. Với $\lambda = 1$, IRLS trên 30 số đo dừng sau 9 bước với $|\beta| = 3.63$, và quy tắc đã khớp mắc 2 lỗi trên 169 khối u kiểm tra. Với $\lambda = 0.1$ và $\lambda = 10$ nó cũng mắc 2 lỗi. Đây là kết quả kiểm tra tốt nhất trong chương. Chương 4 đã chọn trọng số phạt của nó trên một tập kiểm tra (@sec:rgl-choose), còn chương sau chọn các trọng số như vậy bằng kiểm định chéo.
+Một số hạng phạt ridge $\lambda > 0$, như trong hồi quy ridge của Chương 4 (@eq:rgl-ridge), chữa được điều này. Hàm có phạt $\ell_\lambda$ của @eq:clf-ridge lõm ngặt. Nó tiến tới $-\infty$ khi $|\beta| \to \infty$: số hạng phạt lo cho các hệ số góc, còn hai lớp lo cho hệ số chặn. Vậy $\ell_\lambda$ có một điểm cực đại duy nhất. Với $\lambda = 1$, IRLS trên 30 số đo dừng sau 9 bước với $|\beta| = 3.63$, và quy tắc đã khớp mắc 2 lỗi trên 169 khối u kiểm tra. Với $\lambda = 0.1$ và $\lambda = 10$ nó cũng mắc 2 lỗi. Đây là kết quả kiểm tra tốt nhất trong chương. Chương 4 đã chọn trọng số phạt của nó trên một tập kiểm tra (@sec:rgl-choose), còn chương sau chọn các trọng số như vậy bằng kiểm định chéo.
 
 ## Nhiều lớp
 
@@ -105,6 +111,9 @@ Một số hạng phạt ridge $\lambda > 0$, như trong hồi quy ridge của C
 Ta gọi **hàm softmax** là ánh xạ đưa $\eta \in \mathbb{R}^K$ tới vectơ xác suất có các thành phần
 $$ \operatorname{softmax}(\eta)_k = \frac{e^{\eta_k}}{\sum_{l=1}^K e^{\eta_l}} . $$
 Với các lớp $y_i \in \{1, \dots, K\}$, **mô hình logistic đa thức** có các vectơ hệ số $\beta_1, \dots, \beta_K \in \mathbb{R}^q$, và khẳng định rằng các $Y_i$ độc lập với $P(Y_i = k) = p_{ik} = \operatorname{softmax}(\eta_i)_k$, trong đó $\eta_{ik} = x_i^T \beta_k$.
+:::
+
+::: lean def:clf-softmax
 :::
 
 Cộng cùng một vectơ vào mọi $\beta_k$ không làm thay đổi các xác suất, nên mô hình cần một ràng buộc hoặc một số hạng phạt. Ta dùng số hạng phạt $\frac{\lambda}{2} \sum_k |\beta_k|^2$ trên mọi hệ số, thứ chọn ra một nghiệm. Với $K = 2$ và $\beta_1 = 0$, lớp 2 đóng vai trò của $y = 1$ trong mô hình logistic. Hàm log hợp lý
@@ -115,6 +124,9 @@ chứa hàm [[log-sum-exp|log-sum-exp]] của C4. Với số hạng phạt, ta c
 Gradient của $\ell$ theo $\beta_k$ là $\sum_i (\mathbf{1}\{y_i = k\} - p_{ik}) \, x_i$. Khối $(k, l)$ của ma trận Hesse là
 $$ \frac{\partial^2 \ell}{\partial \beta_k \, \partial \beta_l^T} = -\sum_{i=1}^n p_{ik} (\delta_{kl} - p_{il}) \, x_i x_i^T . $$
 Ma trận Hesse nửa xác định âm, nên $\ell$ lõm.
+:::
+
+::: lean prop:clf-softmax-hessian
 :::
 
 Chứng minh là @exr:clf-softmax-hessian. Với số hạng phạt, bước Newton giải một hệ tuyến tính với ma trận $H + \lambda I$, trong đó $-H$ là ma trận Hesse này.

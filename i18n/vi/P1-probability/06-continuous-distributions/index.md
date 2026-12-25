@@ -21,7 +21,7 @@ Phân phối chuẩn được dành nhiều chỗ nhất. Hàm phân phối $\Ph
 Học xong chương này, bạn có thể:
 
 - nhận ra các phân phối đều, mũ, chuẩn, gamma, beta, khi bình phương và Cauchy, và tính kỳ vọng và phương sai của chúng;
-- chứng minh rằng phân phối mũ không có trí nhớ, và rằng một hàm affine của một biến có phân phối chuẩn cũng có phân phối chuẩn;
+- chứng minh rằng phân phối mũ không có trí nhớ, và rằng một hàm afin của một biến có phân phối chuẩn cũng có phân phối chuẩn;
 - tính $\Phi$ bằng tích phân số, và dùng bảng của nó;
 - lấy mẫu từ mỗi phân phối bằng các số ngẫu nhiên có phân phối đều.
 

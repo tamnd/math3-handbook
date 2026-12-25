@@ -14,6 +14,9 @@ Let $X$ be a normed space, let $f_1, \dots, f_n \in X^*$, let $c_1, \dots, c_n$ 
 $$ \Big| \sum_{i=1}^n a_i c_i \Big| \le M \, \Big\lVert \sum_{i=1}^n a_i f_i \Big\rVert . $$
 :::
 
+::: lean lem:refl-helly
+:::
+
 @exr:refl-helly proves the lemma.
 
 Let $\Phi \in X^{**}$, let $f_1, \dots, f_n \in X^*$, and let $c_i = \Phi(f_i)$. Then condition 2 holds with $M = \lVert \Phi \rVert$, since $\big| \sum_i a_i \Phi(f_i) \big| = \big| \Phi \big( \sum_i a_i f_i \big) \big| \le \lVert \Phi \rVert \, \big\lVert \sum_i a_i f_i \big\rVert$. So for each $\eta > 0$ some $x \in X$ has
@@ -27,6 +30,9 @@ Uniform convexity (@def:bsp-uniformly-convex) asks for a number $\delta > 0$ for
 ::: definition def:refl-modulus (Modulus of convexity)
 Let $X$ be a normed space with $X \ne \{ 0 \}$. The **modulus of convexity** of $X$ is the function
 $$ \delta_X(\varepsilon) = \inf \Big\{ 1 - \Big\lVert \frac{x + y}{2} \Big\rVert : \lVert x \rVert \le 1, \ \lVert y \rVert \le 1, \ \lVert x - y \rVert \ge \varepsilon \Big\} \qquad (0 < \varepsilon \le 2) . $$
+:::
+
+::: lean def:refl-modulus
 :::
 
 So $X$ is uniformly convex exactly when $\delta_X(\varepsilon) > 0$ for each $\varepsilon \in (0, 2]$. For a Hilbert space, @ex:bsp-l2-uniformly-convex gives $\delta_X(\varepsilon) \ge 1 - \sqrt{1 - \varepsilon^2/4}$. If the dimension is at least $2$, each pair of unit vectors with $\lVert x - y \rVert = \varepsilon$ shows equality, by the parallelogram law. For $\mathbb{R}^2$ with $\lVert \cdot \rVert_\infty$ the points $(1, 1)$ and $(1, -1)$ have the midpoint $(1, 0)$ on the unit sphere, so $\delta_X(\varepsilon) = 0$ for each $\varepsilon \le 2$. @fig:refl-uniform-convex shows the two cases for $\varepsilon = 1$.
@@ -76,6 +82,9 @@ In a uniformly convex space, two vectors of the unit ball on which a functional 
 
 ::: theorem thm:refl-milman-pettis (Uniformly convex spaces are reflexive)
 Each uniformly convex Banach space is reflexive.
+:::
+
+::: lean thm:refl-milman-pettis
 :::
 
 This is the **Milman-Pettis theorem** [@milman1938; @pettis1939]. The proof below follows [@brezis2011, Section 3.7].

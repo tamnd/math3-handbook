@@ -1,0 +1,9 @@
+title: "Vành địa phương chính quy"
+budget: 26
+concepts: [zariski-cotangent-space, embedding-dimension, regular-local-ring, regular-system-of-parameters, jacobian-criterion, regular-ring]
+figures: [a7-rlr-opening, a7-rlr-cotangent, a7-rlr-edim, a7-rlr-graded, a7-rlr-parameters, a7-rlr-cone, a7-rlr-jacobian, a7-rlr-singular-locus, a7-rlr-map]
+sources: [krull1938, zariski1947, auslanderbuchsbaum1959, nagata1962, hironaka1964, atiyahmacdonald1969, eisenbud1995, matsumura1986, mathlib2026]
+source: content/A7-commutative-algebra/11-regular-local-rings/chapter.yaml
+source_hash: "d9fcda10"
+translator: agent
+reviewed_by: ""

@@ -4939,6 +4939,7 @@
     vi: mẫu phân tầng
   forms:
     en: [stratified samples, stratum, strata, proportional allocation]
+    vi: [tầng, phân bổ theo tỉ lệ]
   home: S22/01-studies-experiments/02-sty-random
   prerequisites: [simple-random-sample]
 - id: selection-bias
@@ -4953,6 +4954,7 @@
     vi: sai lệch do không trả lời
   forms:
     en: [response rate]
+    vi: [tỉ lệ trả lời]
   home: S22/01-studies-experiments/03-sty-bias
   prerequisites: [biased-sample]
 - id: observational-study
@@ -4961,6 +4963,7 @@
     vi: nghiên cứu quan sát
   forms:
     en: [observational studies, treatment group, control group]
+    vi: [nhóm can thiệp, nhóm đối chứng]
   home: S22/01-studies-experiments/04-sty-observational
   prerequisites: [population]
 - id: confounding-variable
@@ -4977,6 +4980,7 @@
     vi: thí nghiệm có đối chứng ngẫu nhiên hóa
   forms:
     en: [randomized controlled experiments, experiment, randomized experiment]
+    vi: [thí nghiệm]
   home: S22/01-studies-experiments/05-sty-experiments
   prerequisites: [observational-study, simple-random-sample]
 - id: placebo
@@ -7780,7 +7784,7 @@
 - id: derangement-school
   term:
     en: derangement
-    vi: hoán vị không điểm cố định
+    vi: hoán vị không điểm bất động
   forms:
     en: [derangements]
   home: S21/06-complements-inclusion-exclusion/04-inx-derange
@@ -7897,7 +7901,7 @@
 - id: likelihood-ratio-school
   term:
     en: likelihood ratio
-    vi: tỉ số khả năng
+    vi: tỉ số hợp lý
   forms:
     en: [likelihood ratios]
   home: S21/10-bayes-rule/04-bay-update

@@ -1,7 +1,7 @@
 ---
 title: "Hồi quy phân vị"
 source: content/C5-data-analysis/02-linear-models/07-linm-quantile.md
-source_hash: "521342d4"
+source_hash: "68ed5c07"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \rho_\tau(u) = u \bigl( \tau - \mathbf{1}[u < 0] \bigr) = \begin{cases} \tau 
 Nó còn được gọi là hàm tổn thất pinball.
 :::
 
+::: lean def:linm-check-loss
+:::
+
 Với $\tau = 1/2$ nó bằng $\lvert u \rvert / 2$. Với $u^+ = \max(u, 0)$ và $u^- = \max(-u, 0)$, $\rho_\tau(u) = \tau u^+ + (1 - \tau) u^-$: một điểm nằm trên đường khớp tốn $\tau$ cho mỗi đơn vị và một điểm nằm dưới tốn $1 - \tau$.
 
 ::: theorem thm:linm-quantile-minimizer (Các phân vị cực tiểu hóa hàm tổn thất check)
@@ -31,6 +34,9 @@ Cho $y_1, \ldots, y_n$ là các số thực, với các thống kê thứ tự $
 $$ f'_+(q) = (1 - \tau)\, \#\{y_i \le q\} - \tau\, \#\{y_i > q\} = \#\{y_i \le q\} - n\tau , $$
 và tương tự $f'_-(q) = \#\{y_i < q\} - n\tau$. Một hàm lồi một biến đạt cực tiểu tại $q$ khi và chỉ khi $f'_-(q) \le 0 \le f'_+(q)$, đó chính là điều kiện của mục 1. Theo ngôn ngữ của C4 Chương 2, $0$ là một [[subgradient|dưới gradient]] của $f$ tại $q$.
 2. Cho $k = \lceil n\tau \rceil$ và $q = y_{(k)}$. Có nhiều nhất $k - 1 < n\tau$ giá trị nhỏ hơn $q$, và có ít nhất $k \ge n\tau$ giá trị không vượt quá $q$, nên mục 1 đúng. Nếu hai điểm $q < q'$ đều là điểm cực tiểu, thì $f$ là hằng trên $[q, q']$, nên $f'_+(r) = 0$ với một $r$ nào đó nằm giữa chúng, và $n\tau = \#\{y_i \le r\}$ là một số nguyên. Nếu $n\tau = k$, mục 1 đúng chính xác với các $q$ có nhiều nhất $k$ giá trị nhỏ hơn và ít nhất $k$ giá trị không vượt quá $q$, tức là $[y_{(k)}, y_{(k+1)}]$.
+:::
+
+::: lean thm:linm-quantile-minimizer
 :::
 
 Với 392 xe, các phân vị mẫu của mức tiết kiệm nhiên liệu tại các mức 0.1, 0.5 và 0.9 là 14.0, 22.5 và 34.2 dặm trên một galông. Với $\tau = 1/2$, $n\tau = 196$, nên mọi $q$ từ $y_{(196)} = 22.5$ đến $y_{(197)} = 23.0$ đều là điểm cực tiểu.
@@ -53,7 +59,10 @@ với $\beta$ tự do. Một vectơ $\beta$ cực tiểu hóa $F_\tau$ khi và c
 1. Cho $(\beta, u, v)$ chấp nhận được và $r = y - X\beta$. Khi đó $u = r + v \ge r$ và $u \ge 0$, nên $u \ge r^+$. Tương tự $v \ge r^-$. Do đó hàm mục tiêu ít nhất bằng $\tau \mathbf{1}^{\mathsf T} r^+ + (1 - \tau) \mathbf{1}^{\mathsf T} r^- = F_\tau(\beta)$, với dấu bằng khi $u = r^+$ và $v = r^-$, là chấp nhận được. Do đó quy hoạch có giá trị tối ưu $\min_\beta F_\tau(\beta)$, và các nghiệm của nó là các bộ ba $(\beta, r^+, r^-)$ với $\beta$ là một điểm cực tiểu của $F_\tau$.
 2. Tồn tại một điểm cực tiểu: với $m = \min(\tau, 1 - \tau)$, $F_\tau(\beta) \ge m (\lVert X\beta \rVert_1 - \lVert y \rVert_1)$, đại lượng này tiến tới $\infty$ cùng với $\lVert \beta \rVert$ vì $X$ có hạng $p$.
 
-Cho $\beta$ là một điểm cực tiểu, $r = y - X\beta$ và $Z = \{i : r_i = 0\}$. Giả sử các hàng $x_i$ với $i \in Z$ không sinh ra $\mathbb{R}^p$. Lấy $\delta \ne 0$ trực giao với tất cả các hàng đó. Vì $X\delta \ne 0$, có một $i \notin Z$ với $x_i^{\mathsf T} \delta \ne 0$. Dọc theo $\beta + t\delta$ các phần dư là $r_i - t\, x_i^{\mathsf T} \delta$. Các phần dư trong $Z$ vẫn bằng 0, và các phần dư khác giữ nguyên dấu cho tới khi một phần dư đạt 0, tại $t^*$ có độ lớn nhỏ nhất. Giữa một bội âm nhỏ của $t^*$ và $t^*$, $F_\tau(\beta + t\delta)$ là affine theo $t$ với cực tiểu tại điểm trong 0, nên nó là hằng. Do đó $\beta + t^*\delta$ là một điểm cực tiểu có thêm một phần dư bằng 0, tại một hàng nằm ngoài không gian sinh bởi các hàng cũ. Sau nhiều nhất $p$ bước như vậy, các hàng trong $Z$ sinh ra $\mathbb{R}^p$.
+Cho $\beta$ là một điểm cực tiểu, $r = y - X\beta$ và $Z = \{i : r_i = 0\}$. Giả sử các hàng $x_i$ với $i \in Z$ không sinh ra $\mathbb{R}^p$. Lấy $\delta \ne 0$ trực giao với tất cả các hàng đó. Vì $X\delta \ne 0$, có một $i \notin Z$ với $x_i^{\mathsf T} \delta \ne 0$. Dọc theo $\beta + t\delta$ các phần dư là $r_i - t\, x_i^{\mathsf T} \delta$. Các phần dư trong $Z$ vẫn bằng 0, và các phần dư khác giữ nguyên dấu cho tới khi một phần dư đạt 0, tại $t^*$ có độ lớn nhỏ nhất. Giữa một bội âm nhỏ của $t^*$ và $t^*$, $F_\tau(\beta + t\delta)$ là afin theo $t$ với cực tiểu tại điểm trong 0, nên nó là hằng. Do đó $\beta + t^*\delta$ là một điểm cực tiểu có thêm một phần dư bằng 0, tại một hàng nằm ngoài không gian sinh bởi các hàng cũ. Sau nhiều nhất $p$ bước như vậy, các hàng trong $Z$ sinh ra $\mathbb{R}^p$.
+:::
+
+::: lean thm:linm-quantile-lp
 :::
 
 Với một đường thẳng, một trong $\binom{n}{2}$ đường thẳng qua hai điểm là tối ưu, một phép kiểm tra chậm nhưng chính xác. Trong dạng chuẩn của @def:lpsx-standard-form, các nghiệm cơ sở chấp nhận được, sai khác hiện tượng suy biến, chính là các mô hình khớp này, và @thm:lpsx-fundamental nói rằng một trong số chúng là tối ưu.

@@ -24,6 +24,9 @@ $$ f_{Y \mid X}(y \mid x) = \frac{f_{X,Y}(x, y)}{f_X(x)} . $$
 For a set $B$ of the line we write $\mathbb{P}(Y \in B \mid X = x) = \int_B f_{Y \mid X}(y \mid x) \, dy$.
 :::
 
+::: lean def:conditional-density
+:::
+
 The last line is a definition, not a theorem: the left side has no meaning from Chapter 2. The computation with the short intervals is the reason for the definition, and the same computation works whenever $f_{X,Y}$ is continuous near the line $X = x$ (@exr:ce-slice-limit). Section 6 shows why the words "given $X = x$" need this care.
 
 ::: proposition prop:ce-conditional-density (A conditional density is a density)
@@ -62,6 +65,9 @@ After ten heads in a row, a coin about which we knew nothing gives a head with t
 ::: definition def:ce-value-density (Conditional expectation given a value, with a density)
 Let $(X, Y)$ have a joint density, and let $0 < f_X(x) < \infty$. If $\int |y| \, f_{Y \mid X}(y \mid x) \, dy < \infty$, the conditional expectation of $Y$ given $X = x$ is
 $$ \mathbb{E}[Y \mid X = x] = \int_{-\infty}^{\infty} y \, f_{Y \mid X}(y \mid x) \, dy . $$
+:::
+
+::: lean def:ce-value-density
 :::
 
 As in Section 1, the result is a function $g(x) = \mathbb{E}[Y \mid X = x]$ of $x$, the regression function of $Y$ on $X$. For the two buses, $\mathbb{E}[Y \mid X = x] = \int_x^\infty y e^{-(y - x)} \, dy = x + 1$: the second bus comes on average one unit after the first, whenever the first one comes. And $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$, the midpoint of $(0, y)$.

@@ -1,7 +1,7 @@
 ---
 title: Định lý Stokes cho các hình lập phương
 source: content/N2-multivariable-calculus/16-differential-forms/06-df-stokes-cubes.md
-source_hash: "0feab0e4"
+source_hash: "23ca99ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \int_c \omega = \int_{[0, 1]^k} c^{*} \omega , $$ {#eq:df-integral-cube}
 với vế phải như trong @eq:df-integral-top. Với một 0-lập phương kỳ dị, tức một điểm $\mathbf{p}$, và một hàm $f$, tích phân là $f(\mathbf{p})$. Trên một xích, $\int_{m_1 c_1 + \dots + m_r c_r} \omega = m_1 \int_{c_1} \omega + \dots + m_r \int_{c_r} \omega$.
 :::
 
+::: lean def:integral-form-cube
+:::
+
 Với $k = 1$, đây là tích phân đường của @eq:df-line-integral dọc theo đường cong $c$. Với $k = 2$ trong $\mathbb{R}^3$, cho $\omega$ là dạng thông lượng của $\mathbf{F}$. Theo @eq:df-pullback-value và @eq:df-two-form-flux, $c^{*} \omega = \mathbf{F}(c) \cdot (c_u \times c_v) \, du \wedge dv$. Vậy $\int_c \omega$ là thông lượng của $\mathbf{F}$ qua mảnh $c$ với pháp tuyến $c_u \times c_v$, như trong @def:flux-integral.
 
 ## Biên
@@ -41,7 +44,7 @@ Hình vuông đơn vị $I^2$ và bốn mặt của nó. Mặt $(i, \alpha)$ c�
 
 ## Định lý
 
-::: theorem thm:stokes-cube (Định lý Stokes cho các hình lập phương)
+::: theorem thm:stokes-cube (Định lý Stokes cho các hình lập phương) {lean="none: phát biểu dùng biên của một lập phương kỳ dị, mà thư viện này chưa định nghĩa"}
 Cho $k \ge 1$, cho $\omega$ là một $(k - 1)$-dạng thuộc lớp $C^1$ trên $U$, và cho $c$ là một $k$-lập phương kỳ dị trong $U$. Khi đó
 $$ \int_c d\omega = \int_{\partial c} \omega . $$ {#eq:df-stokes-cube}
 :::

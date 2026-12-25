@@ -1,7 +1,7 @@
 ---
 title: "Kênh nhị phân đối xứng"
 source: content/D5-coding-theory/01-codes-channel/04-chan-channel.md
-source_hash: "f8c5103d"
+source_hash: "cfde24f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Cho đến nay, một đối thủ lật nhiều nhất $t$ bit. Nhiễu thật 
 
 ::: definition def:chan-bsc (Kênh nhị phân đối xứng và kênh xóa nhị phân)
 Cho $0 \le p \le 1$. **Kênh nhị phân đối xứng** với xác suất lật $p$ nhận một từ $x \in \{0, 1\}^n$ và trả về $y = x + z$. Nhiễu $z \in \mathbb{F}_2^n$ được rút từ tích (@def:dp-product-space) của $n$ bản sao của không gian $\{0, 1\}$ trong đó 1 có trọng số $p$ và 0 có trọng số $1 - p$. **Kênh xóa nhị phân** với xác suất xóa $p$ thay mỗi bit của $x$ bằng $?$ với xác suất $p$, một cách độc lập.
+:::
+
+::: lean def:chan-bsc
 :::
 
 Vậy nhiễu sống trên một [[finite-probability-space|không gian xác suất hữu hạn]], và một vị trí có $z_i = 1$ là một lỗi. Với một từ cố định $x$, kênh trả về $y$ với xác suất
@@ -50,6 +53,9 @@ Trên kênh nhị phân đối xứng với $0 < p < 1/2$, một từ mã làm $
 Theo @eq:chan-bsc-law, $\mathbb{P}(y \mid c) = (1 - p)^n \lambda^{d(y, c)}$ với $\lambda = p/(1 - p)$. Vì $0 < p < 1/2$, ta có $0 < \lambda < 1$, nên xác suất này giảm thực sự khi $d(y, c)$ tăng.
 :::
 
+::: lean prop:chan-ml-nearest
+:::
+
 Với $p = 0$, kênh trả về từ mã đã gửi, là từ mã duy nhất ở khoảng cách 0 tính từ $y$. Với $p > 1/2$, bên nhận nên lật mọi bit trước, và với $p = 1/2$ đầu ra không nói lên điều gì. Vì vậy ta giả sử $p < 1/2$.
 
 ## Một mã thất bại thường xuyên đến mức nào
@@ -64,7 +70,7 @@ Hàm `Simulate` gửi $10^5$ từ dữ liệu ngẫu nhiên gồm 4 bit qua kên
 
 Các mã lặp dài hơn thất bại ít thường xuyên hơn (@fig:chan-repetition).
 
-::: proposition prop:chan-repetition (Phép lặp đưa xác suất thất bại về 0)
+::: proposition prop:chan-repetition (Phép lặp đưa xác suất thất bại về 0) {lean="none: môđun chưa có cận cho đuôi nhị thức và giới hạn của nó; chứng minh dài"}
 Cho $0 < p < 1/2$ và $n = 2m + 1$. Mã lặp độ dài $n$ với phép bỏ phiếu theo đa số thất bại với xác suất
 $$ P_n = \sum_{i=m+1}^{n} \binom{n}{i} p^i (1 - p)^{n - i} \le p \, \bigl(4p(1 - p)\bigr)^m , $$
 và $P_n \to 0$ khi $m \to \infty$.

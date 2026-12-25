@@ -6,7 +6,7 @@ Chapter 9 solved $f - \lambda T f = g$ for compact $T$ by the Fredholm alternati
 
 ## The Hilbert-Schmidt theorem
 
-::: theorem thm:cst-hilbert-schmidt-solution (The Hilbert-Schmidt theorem)
+::: theorem thm:cst-hilbert-schmidt-solution (The Hilbert-Schmidt theorem) {lean="none: Mathlib has no integral operators with a kernel on L2 and no uniform expansion of their values in eigenfunctions"}
 Let $k$ be continuous on $[a, b]^2$ with $k(y, x) = \overline{k(x, y)}$, let $T = T_k$ on $L^2[a, b]$, and let $\mu_n$ and $e_n$ be as in @thm:cst-spectral, with $e_n$ continuous.
 
 1. For each $f \in L^2[a, b]$ the series $T f = \sum_n \mu_n \langle e_n, f \rangle e_n$ converges absolutely and uniformly on $[a, b]$.
@@ -41,6 +41,9 @@ For $t \ge 0$, $N(t) = \lfloor \sqrt{t} / \pi \rfloor$. In particular $N(t) / \s
 
 ::: proof
 The eigenvalues are $n^2 \pi^2$ for $n \ge 1$, and $n^2 \pi^2 \le t$ exactly when $n \le \sqrt{t}/\pi$. Then $\sqrt t/\pi - 1 < N(t) \le \sqrt t/\pi$.
+:::
+
+::: lean prop:cst-weyl-string
 :::
 
 @fig:cst-weyl shows the counting function as a staircase under the line $\sqrt t/\pi$.

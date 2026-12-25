@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="81.62pt" viewBox="0 0 376.97 81.62">
 <!-- figure s2-len-cubes from figs/S2/s2-len-cubes.py, function cubes; fig:len-cubes -->
-<metadata id="m3-figure">{"name": "s2-len-cubes", "source": "figs/S2/s2-len-cubes.py", "function": "cubes", "labels": ["fig:len-cubes"], "sha256": "c0afae0b18267f0a218652065fb644c1539348038360b00aa37891418f5a43a0"}</metadata>
+<metadata id="m3-figure">{"name": "s2-len-cubes", "source": "figs/S2/s2-len-cubes.py", "function": "cubes", "labels": ["fig:len-cubes"], "sha256": "d3db8732eb378b261faa93242eadb420054f7b6eb0bf8d487dfa5a233e69b4af", "alt": "(a) Một cái bút chì nằm trên một hàng 9 khối nhỏ và dài đúng bằng hàng đó; dòng chữ ghi 9 khối nhỏ: 9 cm. (b) Một thanh gồm 10 ô nằm ngang, bên dưới có dấu ngoặc ghi 10 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

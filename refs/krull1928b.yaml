@@ -6,6 +6,6 @@ journal: Sitzungsberichte der Heidelberger Akademie der Wissenschaften, Mathemat
 volume: 1928
 number: 7
 year: 1928
-url: https://zbmath.org/?q=an:54.0156.01
-open: false
-note: In German. Studies chains of prime ideals in Noetherian rings and proves the principal ideal theorem, that a minimal prime over a principal ideal has height at most 1.
+doi: 10.11588/diglit.43549
+open: true
+note: In German. Studies chains of prime ideals and proves the principal ideal theorem.

@@ -60,6 +60,9 @@ Write a Lean file with three theorems: one proved by `rfl`, one with `funext` an
 Write the proof of @thm:lkern-diaconescu in Lean with `Classical.choose` and `Classical.choose_spec`, not with `Classical.em`, and check with `#print axioms` that it depends on `propext`, `Classical.choice` and `Quot.sound`.
 :::
 
+::: lean exr:lkern-diaconescu-lean
+:::
+
 ::: exercise exr:lkern-diaconescu-bool {level=3}
 Prove @thm:lkern-diaconescu with the predicates $U\,b := (b = \mathrm{true}) \vee p$ and $V\,b := (b = \mathrm{false}) \vee p$ on `Bool` in place of `Prop`. Which steps change? Is `propext` still needed?
 :::

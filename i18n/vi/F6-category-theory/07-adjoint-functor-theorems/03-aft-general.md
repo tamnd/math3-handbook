@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm tử liên hợp tổng quát
 source: content/F6-category-theory/07-adjoint-functor-theorems/03-aft-general.md
-source_hash: "91c5a27a"
+source_hash: "b6030b96"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này ghép hai mục trước lại với nhau. Một liên hợp trái t�
 
 ::: definition def:aft-comma (Phạm trù dấu phẩy)
 Cho $G \colon \mathcal{D} \to \mathcal{C}$ là một hàm tử, và cho $X$ là một vật của $\mathcal{C}$. **Phạm trù dấu phẩy** $(X \downarrow G)$ có các vật là các cặp $(A, a)$ gồm một vật $A$ của $\mathcal{D}$ và một cấu xạ $a \colon X \to G(A)$. Một cấu xạ $(A, a) \to (B, b)$ là một cấu xạ $h \colon A \to B$ của $\mathcal{D}$ sao cho $G(h) \circ a = b$. Hợp thành và cấu xạ đồng nhất là của $\mathcal{D}$.
+:::
+
+::: lean def:aft-comma
 :::
 
 Hàm tử $(A, a) \mapsto A$ là hàm tử quên từ $(X \downarrow G)$ đến $\mathcal{D}$. Tập hom từ $(A, a)$ đến $(B, b)$ là một tập con của $\mathcal{D}(A, B)$, nên $(X \downarrow G)$ nhỏ địa phương. Khi $\mathcal{C} = \mathsf{Set}$ và $X = \{\ast\}$, một cấu xạ $\{\ast\} \to G(A)$ là một phần tử của $G(A)$. Khi đó $(\{\ast\} \downarrow G)$ là phạm trù các phần tử $\operatorname{el}(G)$ của @def:yon-elements. Tổng quát, $(X \downarrow G) = \operatorname{el}(\mathcal{C}(X, G(-)))$. Sau đây là ba ví dụ.
@@ -28,6 +31,9 @@ Một cặp $(A, \eta)$ là một mũi tên phổ dụng từ $X$ đến $G$ khi
 Theo @def:adj-universal-arrow, $(A, \eta)$ là phổ dụng khi mỗi vật $(Y, f)$ của $(X \downarrow G)$ có đúng một $h \colon A \to Y$ sao cho $G(h) \circ \eta = f$. Các $h$ này là các cấu xạ $(A, \eta) \to (Y, f)$, nên điều này nói rằng $(A, \eta)$ là vật đầu. Khẳng định thứ hai suy ra từ @thm:adj-universal-arrows.
 :::
 
+::: lean lem:aft-comma-initial
+:::
+
 ::: lemma lem:aft-comma-complete (Phạm trù dấu phẩy là đầy đủ)
 Cho $\mathcal{D}$ đầy đủ, và cho $G \colon \mathcal{D} \to \mathcal{C}$ bảo toàn giới hạn. Khi đó $(X \downarrow G)$ đầy đủ với mỗi vật $X$ của $\mathcal{C}$, và hàm tử quên của nó đến $\mathcal{D}$ bảo toàn giới hạn.
 :::
@@ -38,12 +44,18 @@ Cho $K \colon J \to (X \downarrow G)$ là một biểu đồ với $J$ nhỏ, v�
 Cho $(B, b)$ là một vật cùng một nón gồm các cấu xạ $q_j \colon (B, b) \to (A_j, a_j)$. Các $q_j$ tạo thành một nón trên $j \mapsto A_j$ trong $\mathcal{D}$, nên có đúng một $m \colon B \to L$ sao cho $p_j \circ m = q_j$ với mọi $j$. Khi đó $G(p_j) \circ G(m) \circ b = G(q_j) \circ b = a_j$ với mọi $j$, nên $G(m) \circ b = \ell$ theo tính duy nhất của $\ell$. Vậy $m$ là một cấu xạ $(B, b) \to (L, \ell)$, và nó là cấu xạ duy nhất sao cho $p_j \circ m = q_j$. Do đó $(L, \ell)$ là một giới hạn của $K$, với các cạnh $p_j$.
 :::
 
+::: lean lem:aft-comma-complete
+:::
+
 ## Điều kiện tập nghiệm
 
 Khi $\mathcal{D}$ đầy đủ và $G$ bảo toàn giới hạn, @lem:aft-comma-complete, @thm:aft-initial và @lem:aft-comma-initial cho một liên hợp trái ngay khi mỗi phạm trù dấu phẩy có một tập đầu yếu. Đây là điều kiện của Freyd.
 
 ::: definition def:aft-solution-set (Điều kiện tập nghiệm)
 Một hàm tử $G \colon \mathcal{D} \to \mathcal{C}$ thỏa mãn **điều kiện tập nghiệm** khi mỗi vật $X$ của $\mathcal{C}$ có một tập các cấu xạ $f_i \colon X \to G(A_i)$, $i \in I$, với tính chất sau. Mỗi cấu xạ $f \colon X \to G(Y)$ có dạng $f = G(h) \circ f_i$ với một $i \in I$ nào đó và một $h \colon A_i \to Y$ nào đó. Tập các cặp $(A_i, f_i)$ là một tập nghiệm tại $X$.
+:::
+
+::: lean def:aft-solution-set
 :::
 
 Vậy một tập nghiệm tại $X$ là một tập đầu yếu của $(X \downarrow G)$. Cấu xạ $h$ không nhất thiết duy nhất. @fig:aft-solution-set minh họa điều kiện này, cùng một trường hợp hữu hạn của nó. Sau đây là bốn ví dụ.
@@ -76,6 +88,9 @@ Ngược lại, cho $G$ bảo toàn giới hạn và thỏa mãn điều kiện 
 Theo @lem:aft-comma-initial, $(E, x)$ là một mũi tên phổ dụng từ $X$ đến $G$. Vì $X$ tùy ý, $G$ có một liên hợp trái, theo @thm:adj-universal-arrows.
 :::
 
+::: lean thm:aft-general
+:::
+
 Định lý này là **định lý hàm tử liên hợp tổng quát**. Chứng minh dựng $F(X)$ như một bộ cân bằng trong một tích các vật của một tập nghiệm. @fig:aft-general minh họa các bước, và chạy chúng trong một trường hợp mà ở đó có thể thấy được từng bước.
 
 ::: figure fig:aft-general {fig=f6-aft-general width=0.95}
@@ -97,6 +112,9 @@ là tích của phạm trù dấu phẩy $(x \downarrow G)$, vì bước cân b�
 4. | nếu $x \not\le G(m)$, dừng: không có liên hợp trái
 5. | đặt $F(x) = m$
 6. kiểm tra rằng $x \le G(y)$ khi và chỉ khi $F(x) \le y$, với mọi $x$ và $y$
+:::
+
+::: lean alg:aft-poset
 :::
 
 Khi $G$ bảo toàn các cận dưới lớn nhất, $G(m)$ là cận dưới lớn nhất của $G(T_x)$, nên $x \le G(m)$ và bước 4 không dừng. Khi đó $m$ là phần tử nhỏ nhất của $T_x$, nên @alg:aft-poset trả về cùng một ánh xạ như @alg:adj-galois. Bước 2 tốn $O(|Q|)$ phép so sánh cho mỗi $x$. Ở bước 3, `Meet` so sánh mỗi phần tử của $Q$ với toàn bộ $T_x$, tốn $O(|Q|^2)$ phép so sánh. Bước 6 tốn $O(|P| \, |Q|)$, nên cả thuật toán tốn thời gian $O(|P| \, |Q|^2)$. Đây là vòng lặp.

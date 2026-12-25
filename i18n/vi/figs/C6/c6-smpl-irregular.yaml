@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-smpl-irregular.py in Vietnamese.
+# Alt: Hai đồ thị. Bên trái, trên một chu kỳ: một đường cong trơn đi qua chín mẫu ở các thời điểm không đều, xấp xỉ thứ nhất, có cùng hình dạng nhưng thấp quá ở các đỉnh, và xấp xỉ thứ hai, nằm gần đường cong. Bên phải: sai số của các xấp xỉ từ 0 đến 8 trên thang lôgarit. Chúng giảm theo một đường dốc, nằm xa dưới đường của cận.
+"(a)~the samples and two guesses": "(a)~các mẫu và hai xấp xỉ"
+"(b)~the relative errors and the bound": "(b)~sai số tương đối và cận"

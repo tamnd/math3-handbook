@@ -1,7 +1,7 @@
 ---
 title: Nguyên hàm
 source: content/N5-complex-analysis/03-cauchy-theorem/03-cint-primitives.md
-source_hash: "561f49f8"
+source_hash: "5f8a5d57"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,10 @@ $$ \Big| \frac{F(z + h) - F(z)}{h} - f(z) \Big| = \frac{1}{|h|} \Big| \int_{[z, 
 theo ước lượng theo độ dài trên đoạn thẳng có độ dài $|h|$. Vế phải dần tới $0$ khi $h \to 0$, vì $f$ liên tục tại $z$.
 :::
 
-::: theorem thm:cint-primitive-exists (Sự tồn tại của nguyên hàm)
+::: lean lem:cint-derivative-integral
+:::
+
+::: theorem thm:cint-primitive-exists (Sự tồn tại của nguyên hàm) {lean="none: needs a primitive defined by integrals along polygons in a region; Mathlib has primitives only on discs"}
 Cho $U$ là một miền, và cho $f \colon U \to \mathbb{C}$ liên tục. Các điều sau tương đương.
 
 1. Hàm $f$ có một nguyên hàm trên $U$.
@@ -82,6 +85,9 @@ Cho $U$ mở và có hình sao đối với $c$, và cho $f$ liên tục trên $
 Cho $z \in U$ và $D(z, \delta) \subseteq U$, và cho $|h| < \delta$. Tam giác $T$ với các đỉnh $c$, $z$ và $z + h$ nằm trong $U$. Mỗi điểm của nó nằm trên một đoạn thẳng từ $c$ tới một điểm của $[z, z + h]$, và $U$ chứa các đoạn thẳng này. Biên $[c, z, z + h, c]$ có tích phân bằng $0$, nên
 $$ F(z + h) = \int_{[c, z + h]} f = \int_{[c, z]} f + \int_{[z, z + h]} f = F(z) + \int_{[z, z + h]} f . $$
 Theo @lem:cint-derivative-integral, $F'(z) = f(z)$.
+:::
+
+::: lean cor:cint-primitive-star
 :::
 
 ::: check chk:cint-primitives

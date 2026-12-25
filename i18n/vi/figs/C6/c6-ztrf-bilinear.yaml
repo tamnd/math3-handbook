@@ -1,0 +1,5 @@
+# The labels of figs/C6/c6-ztrf-bilinear.py in Vietnamese.
+# Alt: Bên trái, nửa mặt phẳng trái tô xám với ba đường thẳng đứng nét đứt, bốn nửa đường thẳng ngang nét liền và các dấu chéo tại các góc 135 và -135 độ. Ở giữa, hình tròn đơn vị tô xám. Các đường thẳng đứng đã trở thành những đường tròn nét đứt tiếp xúc nhau tại -1, các nửa đường thẳng là những cung nét liền kết thúc tại -1, và các dấu chéo nằm trên trục ảo. Bên phải, đường cong tan(w/2) đi từ 0 đến các giá trị lớn ở gần pi, với tiếp tuyến nét đứt tại 0.
+'(a)~the plane of $s$': '(a)~mặt phẳng của $s$'
+'(b)~the plane of $z$': '(b)~mặt phẳng của $z$'
+"(c)~the frequencies": "(c)~các tần số"

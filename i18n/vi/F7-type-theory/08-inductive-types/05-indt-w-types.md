@@ -1,7 +1,7 @@
 ---
 title: "Các kiểu W"
 source: content/F7-type-theory/08-inductive-types/05-indt-w-types.md
-source_hash: "581c88f4"
+source_hash: "f5878339"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,11 @@ $$ \mathrm{sup} : (a : A) \to (B\,a \to \mathrm{W}_{a : A}\,B\,a) \to \mathrm{W}
 Một giá trị $\mathrm{sup}\,a\,f$ là một nút có nhãn $a$ và một cây con $f\,b$ cho mỗi $b : B\,a$. Một nhãn $a$ với $B\,a$ rỗng tạo thành một lá.
 :::
 
+::: lean def:indt-w-type
+:::
+
 Ở đây $(a : A) \to \dots$ là kiểu Π $\Pi a{:}A.\dots$ của @def:dept-pi, viết theo ký hiệu của Lean. Đối số của $\mathrm{sup}$ có kiểu $B\,a \to \mathrm{W}$ là dương ngặt, với kết quả là $\mathrm{W}$, nên công thức của @def:indt-recursor áp dụng được. Viết $\mathrm{W}$ thay cho $\mathrm{W}_{a : A}\,B\,a$, hàm đệ quy nguyên thủy và quy tắc ι của nó là
-$$ \mathrm{W.rec} : \{\mathrm{motive} : \mathrm{W} \to \mathrm{Sort}\,u\} \to \big((a : A) \to (f : B\,a \to \mathrm{W}) \to ((b : B\,a) \to \mathrm{motive}\,(f\,b)) \to \mathrm{motive}\,(\mathrm{sup}\,a\,f)\big) \to (t : \mathrm{W}) \to \mathrm{motive}\,t, $$
+$$ \begin{aligned} \mathrm{W.rec} : {} & \{\mathrm{motive} : \mathrm{W} \to \mathrm{Sort}\,u\} \\ &\to \big((a : A) \to (f : B\,a \to \mathrm{W}) \to ((b : B\,a) \to \mathrm{motive}\,(f\,b)) \to \mathrm{motive}\,(\mathrm{sup}\,a\,f)\big) \\ &\to (t : \mathrm{W}) \to \mathrm{motive}\,t, \end{aligned} $$
 $$ \mathrm{W.rec}\,s\,(\mathrm{sup}\,a\,f) \to s\,a\,f\,(\lambda b.\,\mathrm{W.rec}\,s\,(f\,b)). $$
 Đây là quy tắc khử của Martin-Löf. Trong Lean kiểu này là `WType β` với `β : α → Type`, với hàm tạo `WType.mk` thay cho $\mathrm{sup}$.
 
@@ -29,7 +32,7 @@ Hai cây W. Bên trái là số 2 dưới dạng $\mathrm{sup}\,\mathrm{succ}\,(
 
 ::: proposition prop:indt-nat-w (ℕ như một kiểu W)
 Cho $N = \mathrm{W}_{a : \mathrm{Nat}\alpha}\,\mathrm{Nat}\beta\,a$, và định nghĩa $\mathit{to} : \mathbb{N} \to N$ và $\mathit{from} : N \to \mathbb{N}$ bởi
-$$ \mathit{to}\,0 = \mathrm{sup}\,\mathrm{zero}\,e, \quad \mathit{to}\,(n + 1) = \mathrm{sup}\,\mathrm{succ}\,(\lambda \_.\,\mathit{to}\,n), \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{zero}\,f) = 0, \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{succ}\,f) = \mathit{from}\,(f\,()) + 1, $$
+$$ \begin{gathered} \mathit{to}\,0 = \mathrm{sup}\,\mathrm{zero}\,e, \quad \mathit{to}\,(n + 1) = \mathrm{sup}\,\mathrm{succ}\,(\lambda \_.\,\mathit{to}\,n), \\ \mathit{from}\,(\mathrm{sup}\,\mathrm{zero}\,f) = 0, \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{succ}\,f) = \mathit{from}\,(f\,()) + 1, \end{gathered} $$
 với $e : \mathrm{Empty} \to N$ là hàm đi ra từ kiểu rỗng. Khi đó $\mathit{from}\,(\mathit{to}\,n) = n$ với mọi $n$, và với tính ngoại diên của hàm, $\mathit{to}\,(\mathit{from}\,w) = w$ với mọi $w$.
 :::
 
@@ -37,6 +40,9 @@ với $e : \mathrm{Empty} \to N$ là hàm đi ra từ kiểu rỗng. Khi đó $\
 Ánh xạ $\mathit{to}$ là `Nat.rec`, còn $\mathit{from}$ là `W.rec` cùng một phép phân tích trường hợp theo nhãn, nên các phương trình là các bước ι. Bằng quy nạp theo $n$, $\mathit{from}\,(\mathit{to}\,(n+1)) = \mathit{from}\,(\mathit{to}\,n) + 1 = n + 1$.
 
 Với chiều kia, ta dùng hàm đệ quy nguyên thủy của $N$ vào các mệnh đề. Tại $\mathrm{sup}\,\mathrm{zero}\,f$, ta có $\mathit{to}\,0 = \mathrm{sup}\,\mathrm{zero}\,e$, và $e = f$ theo tính ngoại diên của hàm, vì hai hàm đi ra từ `Empty` trùng nhau tại mọi điểm. Tại $\mathrm{sup}\,\mathrm{succ}\,f$, giả thiết là $\mathit{to}\,(\mathit{from}\,(f\,b)) = f\,b$ với mỗi $b : \mathrm{Unit}$. Khi đó $\mathit{to}\,(\mathit{from}\,(\mathrm{sup}\,\mathrm{succ}\,f)) = \mathrm{sup}\,\mathrm{succ}\,(\lambda \_.\,\mathit{to}\,(\mathit{from}\,(f\,())))$, và hàm của nó trùng với $f$ tại điểm duy nhất $()$, nên nó bằng $f$ theo tính ngoại diên của hàm.
+:::
+
+::: lean prop:indt-nat-w
 :::
 
 Mathlib có các ánh xạ này dưới tên `WType.ofNat` và `WType.toNat`, và phép tương đương dưới tên `WType.equivNat`. Một danh sách là một cây với các nhãn `Option α`, trong đó `none` không có nhánh nào và `some a` có một nhánh cho phần đuôi. Một cây nhị phân có cùng các nhãn đó, với hai nhánh tại `some a`, được đánh chỉ số bởi `Bool`:
@@ -74,6 +80,9 @@ với mọi $a$ và $f$, như một đẳng thức định nghĩa. Với tính n
 ::: proof
 Theo quy tắc ι, $h\,(\mathrm{sup}\,a\,f) \to c\,\langle a, \lambda b.\,h\,(f\,b) \rangle$, và $\lambda b.\,h\,(f\,b)$ chính là $h \circ f$. Với tính duy nhất, ta chứng minh $k\,t = h\,t$ bằng quy nạp theo $t$. Tại $\mathrm{sup}\,a\,f$, giả thiết cho $k\,(f\,b) = h\,(f\,b)$ với mỗi $b : B\,a$, nên $k \circ f = h \circ f$ theo tính ngoại diên của hàm, và
 $$ k\,(\mathrm{sup}\,a\,f) = c\,\langle a, k \circ f \rangle = c\,\langle a, h \circ f \rangle = h\,(\mathrm{sup}\,a\,f). $$
+:::
+
+::: lean thm:indt-w-initial
 :::
 
 Vậy $\mathrm{sup}$ làm cho $\mathrm{W}$ trở thành đại số khởi đầu của hàm tử $X \mapsto \Sigma_{a : A}\,(B\,a \to X)$. Lean có $h$ dưới tên `WType.elim C c`, và `WType.equivSigma` cho $\mathrm{W} \simeq \Sigma_{a : A}\,(B\,a \to \mathrm{W})$, với $\mathrm{sup}$ là nghịch đảo của nó.

@@ -62,6 +62,9 @@ Let $f = u + iv$ be holomorphic on $U$, and let $a \in U$ with $f'(a) \neq 0$. T
 By @eq:hol-cauchy-riemann the gradients are $\nabla u = (u_x, u_y)$ and $\nabla v = (v_x, v_y) = (-u_y, u_x)$. Their dot product is $0$, and both have the length $\sqrt{u_x^2 + u_y^2} = |f'(a)|$, which is not $0$. The level curve of a function through a point is orthogonal to its gradient there, by N2 (@cor:inv-level-set-graph and @prop:tangent-space-kernel), so the two level curves meet at a right angle.
 :::
 
+::: lean cor:hol-orthogonal-levels
+:::
+
 The two pictures show one fact. A holomorphic map with $f'(a) \neq 0$ turns all directions at $a$ by the same angle, so it keeps the angles between curves. Chapter 9 calls such maps conformal.
 
 ::: check chk:hol-pictures

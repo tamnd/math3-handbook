@@ -1,7 +1,7 @@
 ---
 title: Sai số chuẩn và độ chệch
 source: content/P2-statistics/09-bootstrap/03-boot-standard-error.md
-source_hash: "2d27067f"
+source_hash: "980731d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 **Sai số chuẩn bootstrap** lý tưởng của $\hat\theta$ là $\operatorname{se}_{\mathrm{boot}} = \big(\operatorname{Var}^* \hat\theta^*\big)^{1/2}$, độ lệch chuẩn của phân phối bootstrap. Ước lượng Monte Carlo của nó từ $B$ bản lặp là
 $$ \widehat{\operatorname{se}}_{\mathrm{boot}} = \Big( \frac{1}{B - 1} \sum_{b=1}^B \big(\hat\theta_b^* - \bar\theta^*\big)^2 \Big)^{1/2} , \qquad \bar\theta^* = \frac1B \sum_{b=1}^B \hat\theta_b^* . $$
 Ước lượng bootstrap của độ chệch của $\hat\theta$ là $E^* \hat\theta^* - \hat\theta$, được ước lượng bởi $\bar\theta^* - \hat\theta$.
+:::
+
+::: lean def:boot-standard-error
 :::
 
 Ước lượng độ chệch lại là nguyên lý thế vào. Độ chệch $E_F\, s(X) - T(F)$ là một phiếm hàm của $F$, và giá trị thế vào của nó là $E^* s(X^*) - T(F_n)$, với $T(F_n) = \hat\theta$ khi $\hat\theta$ là ước lượng thế vào. Với trung bình, @ex:boot-three-points cho $\operatorname{se}_{\mathrm{boot}} = \frac{\hat\sigma}{\sqrt n}$ và ước lượng độ chệch bằng 0. Với dữ liệu giấc ngủ, giá trị này là $\frac{1.167}{\sqrt{10}} = 0.369$, nhỏ hơn một chút so với giá trị thông thường $\frac{s}{\sqrt n} = 0.389$, vì $\hat\sigma^2 = \frac{n-1}{n} s^2$.

@@ -1,0 +1,9 @@
+title: "Đối đồng điều của nhóm và đối đồng điều Galois"
+budget: 40
+concepts: [group-cohomology, invariants-coinvariants, bar-resolution, crossed-homomorphism, factor-set, group-extension-abelian-kernel, coinduced-module, shapiro-lemma, restriction-group-cohomology, corestriction, cup-product-group-cohomology, discrete-module, galois-cohomology, crossed-product-algebra]
+figures: [a10-grco-opening, a10-grco-bar, a10-grco-cyclic, a10-grco-tree, a10-grco-complements, a10-grco-cocycle, a10-grco-shapiro, a10-grco-transfer, a10-grco-profinite, a10-grco-brauer]
+sources: [hilbert1897, schur1904, schreier1926, brauer1929, baer1934, brauerhassenoether1932, hopf1942a, eilenbergmaclane1947, gaschutz1952, weibel1999, brown1982, serre1979, neukirchschmidtwingberg2008, stallings1968, swan1969, quillen1971, mathlib2026]
+source: content/A10-homological-algebra/06-group-cohomology/chapter.yaml
+source_hash: "cc651e3c"
+translator: agent
+reviewed_by: ""

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.5pt" height="155.4pt" viewBox="0 0 356.5 155.4">
-<!-- figure c9-secd-pad-table from figs/C9/c9-secd-pad-table.py, function pad_table; no label -->
-<metadata id="m3-figure">{"name": "c9-secd-pad-table", "source": "figs/C9/c9-secd-pad-table.py", "function": "pad_table", "labels": [], "sha256": "a2262b0f4ee7330d324647e5f6e684e61b54c364f9f3e2a6e54034a13a46059e", "alt": "Two tables with the messages 0 to 3 as rows and the ciphertexts 0 to 3 as columns. In the first each row holds one number four times: 0.1, 0.075, 0.05 and 0.025. In the second the entries on the diagonal are larger than the rest of their row. Darker cells hold larger numbers."}</metadata>
+<!-- figure c9-secd-pad-table from figs/C9/c9-secd-pad-table.py, function pad_table; fig:secd-pad-table -->
+<metadata id="m3-figure">{"name": "c9-secd-pad-table", "source": "figs/C9/c9-secd-pad-table.py", "function": "pad_table", "labels": ["fig:secd-pad-table"], "sha256": "a2262b0f4ee7330d324647e5f6e684e61b54c364f9f3e2a6e54034a13a46059e", "alt": "Two tables with the messages 0 to 3 as rows and the ciphertexts 0 to 3 as columns. In the first each row holds one number four times: 0.1, 0.075, 0.05 and 0.025. In the second the entries on the diagonal are larger than the rest of their row. Darker cells hold larger numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

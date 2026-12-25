@@ -93,7 +93,7 @@ If $P$ is equidecomposable with $Q$, and $Q$ with $R$, then $P$ is equidecomposa
 :::
 
 ::: proof
-We sketch the idea. The region $Q$ carries two cuts into triangles: one from $P$ and one from $R$. Draw both cuts at once. Each triangle of the first cut meets each triangle of the second in a convex polygon or not at all, and these small convex polygons cut $Q$ into pieces that refine both cuts. Cut each small polygon into triangles. Each small triangle lies in one triangle of the first cut, which is a moved copy of a triangle of $P$, so it has a copy in $P$, and in the same way a copy in $R$. These copies cut $P$ and $R$ into matching congruent triangles.
+We sketch the idea. The region $Q$ carries two cuts into triangles: one from $P$ and one from $R$. Draw both cuts at once. Each triangle of the first cut meets each triangle of the second in a convex polygon or not at all, and these small convex polygons cut $Q$ into pieces that refine both cuts. Cut each small polygon into triangles. Each small triangle lies in one triangle of the first cut, which is a moved copy of a triangle of $P$. So it has a copy in $P$, and in the same way a copy in $R$. These copies cut $P$ and $R$ into matching congruent triangles.
 :::
 
 ::: proof

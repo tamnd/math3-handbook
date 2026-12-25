@@ -1,7 +1,7 @@
 ---
 title: Thuật toán tham lam và cận Δ + 1
 source: content/D1-discrete-mathematics/13-colorings-planar/02-greedy-coloring.md
-source_hash: "a0423f02"
+source_hash: "82c5c29c"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Ta viết $\Delta(G)$ cho bậc lớn nhất của một đỉnh của $G$. Các
 2. $\quad$ cho $U$ là tập các màu của các đỉnh kề của $v_i$ trong số $v_1, \dots, v_{i-1}$
 3. $\quad$ $c(v_i) \gets$ số nguyên dương nhỏ nhất không nằm trong $U$
 4. trả về $c$
+:::
+
+::: lean alg:greedy-coloring
 :::
 
 Bản Go dưới đây đánh số các đỉnh và các màu từ 0. Một đỉnh bậc $d$ có nhiều nhất $d$ đỉnh kề đã được tô, nên một trong các màu $0, \dots, d$ còn trống, và slice `used` có $d + 1$ vị trí.
@@ -77,6 +80,9 @@ Mỗi đồ thị $G$ có một thứ tự các đỉnh mà với nó @alg:greed
 Cho $k = \chi(G)$ và cố định một cách tô màu $c$ bằng $k$ màu. Sắp xếp các đỉnh sao cho mọi đỉnh có màu 1 theo $c$ đứng đầu, rồi tới mọi đỉnh có màu 2, và cứ thế. Ta chứng minh rằng thuật toán tham lam cho mỗi đỉnh $v$ một màu không vượt quá $c(v)$. Giả sử điều này đúng với mọi đỉnh đứng trước $v$, và cho $c(v) = j$. Các đỉnh kề của $v$ được tô trước $v$ có màu theo $c$ nhỏ hơn $j$, vì lớp của $v$ là một tập độc lập. Theo giả thiết, thuật toán tham lam đã cho chúng các màu trong $\{1, \dots, j - 1\}$. Vậy nhiều nhất $j - 1$ màu bị chặn đối với $v$, và màu trống nhỏ nhất không vượt quá $j$. Do đó thuật toán tham lam dùng nhiều nhất $k$ màu, và nó không thể dùng ít hơn, vì $k = \chi(G)$.
 :::
 
+::: lean prop:col-good-order
+:::
+
 Chứng minh này không giúp được gì trong thực tế, vì nó bắt đầu từ một cách tô màu tốt nhất, và chưa biết phương pháp nhanh nào tìm được sắc số của mọi đồ thị. Ta chỉ có thể thử các thứ tự thường cho kết quả tốt.
 
 ## Thứ tự Welsh-Powell
@@ -102,6 +108,9 @@ màu. Vậy $\chi(G)$ không vượt quá số này.
 
 ::: proof
 Khi $v_i$ được tô, tập $U$ ở bước 2 có nhiều nhất $\deg(v_i)$ phần tử, và cũng có nhiều nhất $i - 1$ phần tử, vì chỉ có $i - 1$ đỉnh đứng trước $v_i$. Vậy $c(v_i) \le \min(\deg(v_i), i - 1) + 1$, và đó là số hạng ứng với $i$ trong @eq:col-welsh-powell.
+:::
+
+::: lean prop:col-welsh-powell
 :::
 
 Cận này không bao giờ tệ hơn $\Delta(G) + 1$, và nó tốt hơn khi ít đỉnh có bậc lớn. Với bánh xe $W_5$ các bậc là $5, 3, 3, 3, 3, 3$, các số hạng là $1, 2, 3, 4, 4, 4$, và cận là 4, bằng $\chi(W_5)$. @exr:col-random-orders thử nhiều thứ tự ngẫu nhiên.

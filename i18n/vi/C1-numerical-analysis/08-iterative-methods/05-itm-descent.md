@@ -1,7 +1,7 @@
 ---
 title: Cực tiểu hóa và phương pháp đường dốc nhất
 source: content/C1-numerical-analysis/08-iterative-methods/05-itm-descent.md
-source_hash: "35439f59"
+source_hash: "93b0a058"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ f(x^{*} + e) = \tfrac{1}{2} x^{*\mathsf T} A x^{*} + e^{\mathsf T} A x^{*} + 
 Gradient của $\frac{1}{2} x^{\mathsf T} A x$ là $Ax$ với $A$ đối xứng, và gradient của $b^{\mathsf T} x$ là $b$.
 :::
 
+::: lean prop:itm-quadratic
+:::
+
 Các tập mức của $f$ là các ellipsoid quanh $x^{*}$, với các trục dọc theo các vectơ riêng của $A$. Trục ứng với trị riêng $\lambda$ có độ dài tỉ lệ với $\lambda^{-1/2}$. Vậy tỉ số giữa trục dài nhất và trục ngắn nhất là $\sqrt{\kappa}$, trong đó $\kappa = \lambda_n/\lambda_1$ là số điều kiện.
 
 Giả sử ta ở tại $x$ với phần dư $r$ và đi theo một hướng $p$. Hàm $\alpha \mapsto f(x + \alpha p)$ là một parabol, $f(x) - \alpha p^{\mathsf T} r + \frac{1}{2} \alpha^{2} p^{\mathsf T} A p$. Điểm cực tiểu của nó, [phép tìm kiếm theo đường chính xác]{.idx}, nằm tại
@@ -39,6 +42,9 @@ Hàm giảm nhanh nhất theo hướng ngược gradient, tức là theo phần 
 ::: definition def:itm-steepest-descent (Phương pháp đường dốc nhất cho một hệ tuyến tính)
 Cho $A$ đối xứng xác định dương. Phương pháp [đường dốc nhất]{.idx} cho $Ax = b$ bắt đầu từ $x_0$ và tính, với $k = 0, 1, 2, \dots$,
 $$ r_k = b - A x_k , \qquad \alpha_k = \frac{r_k^{\mathsf T} r_k}{r_k^{\mathsf T} A r_k} , \qquad x_{k + 1} = x_k + \alpha_k r_k . $$ {#eq:itm-steepest}
+:::
+
+::: lean def:itm-steepest-descent
 :::
 
 Một phép nhân với $A$ mỗi bước là đủ, vì $r_{k + 1} = r_k - \alpha_k A r_k$ dùng lại tích đó:
@@ -61,7 +67,7 @@ Phản ví dụ: phép lặp $x_{k + 1} = x_k + \tau r_k$ với $\tau$ cố đ�
 
 ## Tốc độ
 
-::: theorem thm:itm-descent-rate (Tốc độ của phương pháp đường dốc nhất)
+::: theorem thm:itm-descent-rate (Tốc độ của phương pháp đường dốc nhất) {lean="none: chứng minh cần bất đẳng thức Kantorovich, mà Mathlib không có"}
 Cho $A$ đối xứng xác định dương với số điều kiện $\kappa$, và $e_k = x^{*} - x_k$. Phương pháp đường dốc nhất thỏa mãn
 $$ \lVert e_{k + 1} \rVert_A \le \frac{\kappa - 1}{\kappa + 1} \lVert e_k \rVert_A . $$
 :::
@@ -81,7 +87,7 @@ $$ 1 - \frac{4 \lambda_1 \lambda_n}{(\lambda_1 + \lambda_n)^{2}} = \frac{(\lambd
 
 Tốc độ này bằng tốc độ của phép lặp Richardson với bước cố định tốt nhất (@ex:itm-richardson). Phương pháp đường dốc nhất không cần $\lambda_1$ và $\lambda_n$, nhưng nó không nhanh hơn: khoảng cách $1 - \rho$ vẫn khoảng $2/\kappa$. Trên bài toán mẫu với $m = 16$, mã Go cần 1,044 bước đường dốc nhất, gần bằng số bước của Jacobi.
 
-Vì sao chậm như vậy? Phép tìm kiếm theo đường chính xác làm cho phần dư mới trực giao với phần dư cũ, nên đường đi rẽ một góc vuông ở mỗi bước. Trong một thung lũng dài và hẹp, nó băng qua thung lũng hết lần này đến lần khác và tiến rất ít dọc theo thung lũng. @fig:itm-zigzag cho thấy điều này với $\kappa = 8$, từ một điểm xuất phát mà tại đó chặn của @thm:itm-descent-rate xảy ra dấu bằng ở mọi bước.
+Vì sao chậm như vậy? Phép tìm kiếm theo đường chính xác làm cho phần dư mới trực giao với phần dư cũ, nên đường đi rẽ một góc vuông ở mỗi bước. Trong một thung lũng dài và hẹp, nó băng qua thung lũng hết lần này đến lần khác và tiến rất ít dọc theo thung lũng. @fig:itm-zigzag cho thấy điều này với $\kappa = 8$, từ một điểm xuất phát mà tại đó cận của @thm:itm-descent-rate xảy ra dấu bằng ở mọi bước.
 
 ::: figure fig:itm-zigzag {fig=c1-itm-zigzag width=0.8}
 Các tập mức của $f$ với một ma trận $2 \times 2$ có các trị riêng 1 và 8, được quay $30^\circ$. Phương pháp đường dốc nhất (màu đen) bắt đầu ở góc dưới bên trái và rẽ một góc vuông ở mỗi bước; chuẩn A của sai số giảm đúng $7/9$ lần mỗi bước. Phương pháp gradient liên hợp (màu nhấn) bắt đầu tại cùng điểm đó và đến tâm $x^{*}$ sau hai bước.

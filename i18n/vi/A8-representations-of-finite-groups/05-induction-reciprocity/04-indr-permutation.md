@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng hoán vị"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/04-indr-permutation.md
-source_hash: "a58e28fd"
+source_hash: "51cd793c"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $G$ tác động lên một tập hữu hạn $X$. Biểu diễn hoán vị 
 ::: definition def:indr-permutation-character (Đặc trưng hoán vị)
 Cho $G$ tác động lên một tập hữu hạn $X$. **Đặc trưng hoán vị** của tác động là đặc trưng $\pi$ của $\mathbb{C}X$, với
 $$ \pi(g) = |\{x \in X : gx = x\}|. $$
+:::
+
+::: lean def:indr-permutation-character
 :::
 
 Giả sử tác động là bắc cầu, lấy $x_0 \in X$, và gọi $H$ là nhóm con ổn định của $x_0$. Ánh xạ $gH \mapsto gx_0$ là một song ánh $G/H \to X$, và nó giao hoán với tác động của $G$. Theo @prop:indr-induced-perm,
@@ -27,8 +30,14 @@ Nhóm $G$ tác động lên $X \times X$ bởi $g(x, y) = (gx, gy)$. Đường c
 Cho $G$ tác động bắc cầu lên một tập hữu hạn $X$. **Hạng của tác động bắc cầu** là số quỹ đạo của $G$ trên $X \times X$.
 :::
 
+::: lean def:indr-rank
+:::
+
 ::: definition def:indr-doubly-transitive (Tác động bắc cầu kép)
 Cho $G$ tác động lên một tập hữu hạn $X$ với $|X| \ge 2$. Tác động là một **tác động bắc cầu kép**, hay $2$-bắc cầu, nếu với hai cặp bất kỳ $(x, y)$ và $(x', y')$ gồm các điểm phân biệt, có một $g \in G$ với $gx = x'$ và $gy = y'$.
+:::
+
+::: lean def:indr-doubly-transitive
 :::
 
 Một tác động bắc cầu kép thì bắc cầu. Nó có hạng $2$: các quỹ đạo trên $X \times X$ là đường chéo và tập các cặp điểm phân biệt. Ngược lại, một tác động bắc cầu có hạng $2$ thì bắc cầu kép.
@@ -45,7 +54,10 @@ $$ \langle \pi, \pi \rangle_G = \langle 1, \operatorname{Res}\pi \rangle_H = \fr
 Đây là số quỹ đạo của $H$ trên $X$, theo bổ đề Burnside cho $H$.
 :::
 
-::: theorem thm:indr-doubly-transitive (Các tác động bắc cầu kép)
+::: lean prop:indr-rank
+:::
+
+::: theorem thm:indr-doubly-transitive (Các tác động bắc cầu kép) {lean="none: chứng minh cần việc một đặc trưng hoán vị hạng 2 bằng 1 cộng một đặc trưng bất khả quy, điều này dựa vào phân tích thành các đặc trưng bất khả quy và được để lại cho một lượt sau"}
 Cho $G$ tác động bắc cầu lên một tập hữu hạn $X$ với $|X| \ge 2$, với đặc trưng hoán vị $\pi$. Khi đó $\pi - 1$ là một đặc trưng, và nó bất khả quy đúng khi tác động là bắc cầu kép.
 :::
 

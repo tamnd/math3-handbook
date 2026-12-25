@@ -1,0 +1,5 @@
+title: Affine varieties and the Nullstellensatz in geometry
+budget: 28
+concepts: [affine-space-over-field, zariski-topology-variety, irreducible-variety, affine-hypersurface, polynomial-map-varieties, pullback-of-functions, product-of-varieties, principal-open-set]
+figures: [g7-avar-opening, g7-avar-closed-sets, g7-avar-dictionary, g7-avar-components, g7-avar-pullback, g7-avar-cusp, g7-avar-product, g7-avar-hyperbola, g7-avar-real]
+sources: [hilbert1893, lasker1905, noether1921, rabinowitsch1930, zariski1944, motzkintaussky1955, ax1969, shafarevich2013, reid1988, harris1992, mumford1999, mathlib2026]

@@ -1,5 +1,5 @@
 title: Prime ideals and the spectrum
-budget: 28
+budget: 29
 concepts: [prime-spectrum, nilradical, radical-of-ideal, radical-ideal, reduced-ring, zariski-topology, irreducible-space, irreducible-component, generic-point, minimal-prime-ideal, noetherian-space, prime-chain, krull-dimension, prime-height]
 figures: [a7-prsp-opening, a7-prsp-spec-z, a7-prsp-spec-cx, a7-prsp-z12, a7-prsp-closed-sets, a7-prsp-basic-open, a7-prsp-correspondence, a7-prsp-axes, a7-prsp-chain, a7-prsp-spec-plane]
 sources: [noether1921, krull1928b, krull1929, mumford1999, hochster1969, atiyahmacdonald1969, eisenbud1995, matsumura1986, mathlib2026]

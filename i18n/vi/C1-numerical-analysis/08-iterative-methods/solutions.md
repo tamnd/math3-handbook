@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C1-numerical-analysis/08-iterative-methods/solutions.md
-source_hash: "198914bc"
+source_hash: "f1219e10"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:itm-cg
 1. Có ba trị riêng phân biệt, 1, 2 và 5, nên nhiều nhất ba bước.
 2. $\frac{10}{2} \ln(2 \cdot 10^{6}) \approx 5 \cdot 14.5 \approx 73$ bước.
-3. Chặn cần khoảng $\frac{1}{2} 10^{6} \ln(2/\varepsilon)$ bước, nhưng @cor:itm-cg-distinct cho đáp án sau ba bước. Chặn chỉ thấy hai đầu của phổ.
+3. Cận cần khoảng $\frac{1}{2} 10^{6} \ln(2/\varepsilon)$ bước, nhưng @cor:itm-cg-distinct cho đáp án sau ba bước. Cận chỉ thấy hai đầu của phổ.
 :::
 
 ::: answer chk:itm-preconditioning
@@ -83,13 +83,13 @@ $A = (1 - a) I + a J$, trong đó $J$ là ma trận gồm toàn số một, có 
 ::: solution exr:itm-gs-1d
 1. $(D - L)^{-1} = \begin{pmatrix} \frac{1}{2} & 0 & 0 \\ \frac{1}{4} & \frac{1}{2} & 0 \\ \frac{1}{8} & \frac{1}{4} & \frac{1}{2} \end{pmatrix}$ và $G_{GS} = \begin{pmatrix} 0 & \frac{1}{2} & 0 \\ 0 & \frac{1}{4} & \frac{1}{2} \\ 0 & \frac{1}{8} & \frac{1}{4} \end{pmatrix}$.
 2. Khai triển theo cột thứ nhất, các trị riêng là 0 và các trị riêng của $\begin{pmatrix} \frac{1}{4} & \frac{1}{2} \\ \frac{1}{8} & \frac{1}{4} \end{pmatrix}$, ma trận có vết $\frac{1}{2}$ và định thức 0. Vậy chúng là 0, 0 và $\frac{1}{2}$. Các trị riêng của $G_J$ là $\frac{\sqrt{2}}{2}$, 0 và $-\frac{\sqrt{2}}{2}$, và $(\pm\frac{\sqrt{2}}{2})^{2} = \frac{1}{2}$.
-3. Hệ thức chỉ nói về các $\lambda$ khác không, và $\mu = 0$ sẽ cho $\lambda = 0$. Trị riêng 0 của $G_{GS}$ có bội 2: cột thứ nhất bằng không, vì giá trị cũ của $x_1$ không bao giờ được dùng, và hạng của $G_{GS}$ là 2.
+3. Hệ thức chỉ nói về các $\lambda$ khác không, và $\mu = 0$ sẽ cho $\lambda = 0$. Trị riêng 0 của $G_{GS}$ có bội đại số 2, theo phần 2. Một số 0 đến từ cột thứ nhất, cột này bằng không vì giá trị cũ của $x_1$ không bao giờ được dùng, và số 0 kia đến từ khối $2 \times 2$ có định thức bằng 0. Hạng của $G_{GS}$ là 2, nên không gian riêng của 0 chỉ có chiều 1.
 :::
 
 ::: solution exr:itm-sor-two
 1. $(D - 2L)^{-1} = \begin{pmatrix} \frac{1}{2} & 0 \\ \frac{1}{2} & \frac{1}{2} \end{pmatrix}$, và tích với $\begin{pmatrix} -2 & 2 \\ 0 & -2 \end{pmatrix}$ là $\begin{pmatrix} -1 & 1 \\ -1 & 0 \end{pmatrix}$.
 2. Đa thức đặc trưng là $\lambda^{2} + \lambda + 1$, với các nghiệm $e^{\pm 2\pi\mathrm{i}/3}$. Chúng phân biệt và thỏa mãn $\lambda^{3} = 1$, nên $G_2$ chéo hóa được với $G_2^{3} = I$.
-3. Sai số lặp lại với chu kỳ 3: $e_3 = e_0$. SOR không hội tụ cũng không phân kỳ. Ở đây $\rho(G_2) = 1 = \lvert \omega - 1 \rvert$, nên chặn của Kahan xảy ra dấu bằng.
+3. Sai số lặp lại với chu kỳ 3: $e_3 = e_0$. SOR không hội tụ cũng không phân kỳ. Ở đây $\rho(G_2) = 1 = \lvert \omega - 1 \rvert$, nên cận của Kahan xảy ra dấu bằng.
 :::
 
 ::: solution exr:itm-descent-identity
@@ -101,7 +101,7 @@ $A = (1 - a) I + a J$, trong đó $J$ là ma trận gồm toàn số một, có 
 ::: solution exr:itm-jacobi-digits
 1. Jacobi: $13.8 / (1 - \cos(\pi/100)) \approx 28{,}000$ bước. Gauss-Seidel: khoảng $14{,}000$. SOR tối ưu: khoảng $220$.
 2. $\kappa \approx 4{,}052$, nên $\frac{1}{2} \sqrt{4{,}052} \ln(2 \cdot 10^{6}) \approx 462$ bước. Số bước quan sát được nhỏ hơn khoảng ba lần.
-3. Với $n = 9{,}801$: Jacobi khoảng $1.6 \cdot 10^{9}$ flop, Gauss-Seidel $8 \cdot 10^{8}$, SOR $1.7 \cdot 10^{7}$, và phương pháp gradient liên hợp $7 \cdot 10^{7}$ theo chặn, hoặc khoảng $2.5 \cdot 10^{7}$ với số bước quan sát được. SOR và phương pháp gradient liên hợp rẻ hơn Gauss-Seidel khoảng 50 lần.
+3. Với $n = 9{,}801$: Jacobi khoảng $1.6 \cdot 10^{9}$ flop, Gauss-Seidel $8 \cdot 10^{8}$, SOR $1.7 \cdot 10^{7}$, và phương pháp gradient liên hợp $7 \cdot 10^{7}$ theo cận, hoặc khoảng $2.5 \cdot 10^{7}$ với số bước quan sát được. SOR rẻ hơn Gauss-Seidel khoảng 50 lần, và phương pháp gradient liên hợp rẻ hơn khoảng 30 lần với số bước quan sát được.
 :::
 
 ::: solution exr:itm-cg-monotone
@@ -136,7 +136,7 @@ Dùng đa thức trong bài, và chặn mỗi thừa số trong hai thừa số 
 
 ::: solution exr:itm-cg-cluster
 1. Đa thức $p$ trong bài thuộc $\mathcal{P}_k$ và triệt tiêu tại mọi $\mu_j$. Trên $[a, b]$, tích có độ lớn không quá 1, và theo chứng minh của @thm:itm-cg-chebyshev với $b/a$ thay cho $\kappa$, thừa số Chebyshev có độ lớn không quá $2 q^{k - r}$, $q = (\sqrt{b/a} - 1)/(\sqrt{b/a} + 1)$. Sau đó dùng @eq:itm-cg-minmax.
-2. $b/a = 1.2$ và $r = 10$ cho $q \approx 0.0455$. Chặn đạt $10^{-8}$ khi $k - 10 \ge \ln(2 \cdot 10^{8}) / \ln(1/q) \approx 6.2$, tức là tại $k = 17$. Sai số được tính trong @fig:itm-clusters đạt $10^{-8}$ ở khoảng cùng bước đó.
+2. $b/a = 1.2$ và $r = 10$ cho $q \approx 0.0455$. Cận đạt $10^{-8}$ khi $k - 10 \ge \ln(2 \cdot 10^{8}) / \ln(1/q) \approx 6.2$, tức là tại $k = 17$. Sai số được tính trong @fig:itm-clusters đạt $10^{-8}$ ở khoảng cùng bước đó.
 3. Với $\mu < a$, thừa số $\lvert 1 - t/\mu \rvert$ lớn đến $b/\mu - 1$ trên $[a, b]$, một số rất lớn khi $\mu$ gần 0. Các giá trị ngoại lai nhỏ tốn kém hơn nhiều so với các giá trị ngoại lai lớn.
 :::
 
@@ -151,7 +151,7 @@ Theo thứ tự từng hàng, $I \otimes A_1$ tác động bên trong mỗi hàn
 :::
 
 ::: solution exr:itm-counts
-1. Một lần chạy cho các số bước sau với $m = 16, 32, 64$, với dự đoán trong ngoặc. Jacobi: 1,064, 4,020 và 15,599 (1,073, 4,059 và 15,765). Gauss-Seidel: 533, 2,011 và 7,801 (536, 2,029 và 7,882). SOR: 64, 124 và 248 (50, 97 và 190). Phương pháp gradient liên hợp: 28, 59 và 119 (chặn 103, 200 và 395). SOR chậm hơn dự đoán vì khối Jordan của nó (@pit:itm-sor-count), và phương pháp gradient liên hợp tốt hơn chặn ba hoặc bốn lần.
+1. Một lần chạy cho các số bước sau với $m = 16, 32, 64$, với dự đoán trong ngoặc. Jacobi: 1,064, 4,020 và 15,599 (1,073, 4,059 và 15,765). Gauss-Seidel: 533, 2,011 và 7,801 (536, 2,029 và 7,882). SOR: 64, 124 và 248 (50, 97 và 190). Phương pháp gradient liên hợp: 28, 59 và 119 (cận 103, 200 và 395). SOR chậm hơn dự đoán vì khối Jordan của nó (@pit:itm-sor-count), và phương pháp gradient liên hợp tốt hơn cận ba hoặc bốn lần.
 2. Với $m = 32$: 219 bước với $\omega_{\mathrm{opt}} - 0.05$ và 160 bước với $\omega_{\mathrm{opt}} + 0.05$, so với 124. Với $m = 64$: 545 và 500 so với 248. Một giá trị quá nhỏ tốn kém hơn, vì đường cong của @fig:itm-sor-omega dốc hơn ở bên trái.
 3. Giữa $m = 32$ và $m = 64$: Jacobi và Gauss-Seidel có $\alpha \approx 1.96$, SOR có $\alpha \approx 1.0$, và phương pháp gradient liên hợp có $\alpha \approx 1.01$.
 :::

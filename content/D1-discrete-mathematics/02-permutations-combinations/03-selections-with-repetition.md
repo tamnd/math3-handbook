@@ -10,6 +10,9 @@ A shop sells donuts of 4 kinds, with plenty of each kind, and we buy 6 donuts. T
 Let $A$ be a finite set and $k \ge 0$. A $k$-**multiset** on $A$, or a selection of $k$ elements of $A$ with repetition, is a function $m \colon A \to \{0, 1, 2, \dots\}$ with $\sum_{a \in A} m(a) = k$. The number $m(a)$ is the multiplicity of $a$.
 :::
 
+::: lean def:multiset-selection
+:::
+
 A box of donuts is a 6-multiset on the set of 4 kinds: $m(a)$ is the number of donuts of kind $a$. We write a multiset with its elements in increasing order and repeated, as in $\{1, 1, 3, 4, 4, 4\}$, which means $m(1) = 2$, $m(2) = 0$, $m(3) = 1$ and $m(4) = 3$. If $A = [n]$, the $k$-multisets on $A$ are the same thing as the solutions of
 $$ x_1 + x_2 + \cdots + x_n = k $$ {#eq:sel-solutions}
 in integers $x_i \ge 0$, with $x_i = m(i)$. So one count answers both questions.
@@ -52,6 +55,9 @@ Let $1 \le n \le k$. The number of solutions of @eq:sel-solutions in integers $x
 
 ::: proof
 Put $y_i = x_i - 1$. Then $x_i \ge 1$ exactly when $y_i \ge 0$, and the equation becomes $y_1 + \cdots + y_n = k - n$. The map $(x_i) \mapsto (y_i)$ is a bijection between the two sets of solutions, with the inverse $y_i \mapsto y_i + 1$. By @thm:stars-and-bars there are $\binom{n + (k - n) - 1}{n - 1} = \binom{k - 1}{n - 1}$ solutions.
+:::
+
+::: lean cor:sel-positive
 :::
 
 The same substitution handles any lower bounds. There is a second proof of the corollary: in a row of $k$ stars there are $k - 1$ gaps, and a positive solution puts $n - 1$ bars into different gaps. Upper bounds are harder. @exr:sel-nonneg-solutions removes the solutions that break an upper bound by the complement, and Chapter 5 treats many upper bounds at once.

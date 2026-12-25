@@ -1,7 +1,7 @@
 ---
-title: "Phương trình tích phân và định luật Weyl"
+title: "Phương trình tích phân và luật Weyl"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/07-cst-integral-equations.md
-source_hash: "7622ad06"
+source_hash: "d1f61e34"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Chương 9 đã giải $f - \lambda T f = g$ với $T$ compact bằng định l�
 
 ## Định lý Hilbert-Schmidt
 
-::: theorem thm:cst-hilbert-schmidt-solution (Định lý Hilbert-Schmidt)
+::: theorem thm:cst-hilbert-schmidt-solution (Định lý Hilbert-Schmidt) {lean="none: Mathlib has no integral operators with a kernel on L2 and no uniform expansion of their values in eigenfunctions"}
 Cho $k$ liên tục trên $[a, b]^2$ với $k(y, x) = \overline{k(x, y)}$, cho $T = T_k$ trên $L^2[a, b]$, và cho $\mu_n$ và $e_n$ như trong @thm:cst-spectral, với $e_n$ liên tục.
 
 1. Với mỗi $f \in L^2[a, b]$, chuỗi $T f = \sum_n \mu_n \langle e_n, f \rangle e_n$ hội tụ tuyệt đối và đều trên $[a, b]$.
@@ -35,16 +35,19 @@ Với $K$ và $g(x) = x$, nghiệm có dạng hiển. Nếu $f - \lambda K f = x
 $$ \frac{\sin(\sqrt\lambda \, x)}{\sin\sqrt\lambda} = x + \sum_{n=1}^{\infty} \frac{2 \lambda (-1)^{n+1} \sin(n \pi x)}{n \pi (n^2 \pi^2 - \lambda)} . $$
 Tại $\lambda = n^2 \pi^2$, hệ số $\langle e_n, x \rangle$ khác $0$, nên không có nghiệm, và quả thật $\sin\sqrt\lambda = 0$ tại đó.
 
-## Định luật Weyl cho sợi dây
+## Luật Weyl cho sợi dây
 
 Cho $N(t)$ là số các $\lambda \le t$ sao cho $-u'' = \lambda u$, $u(0) = u(1) = 0$ có một nghiệm $u \ne 0$. Theo @prop:cst-string, $N(t)$ là số các trị riêng $\mu_n$ của $K$ với $\mu_n \ge 1/t$.
 
-::: proposition prop:cst-weyl-string (Định luật Weyl cho sợi dây)
+::: proposition prop:cst-weyl-string (Luật Weyl cho sợi dây)
 Với $t \ge 0$, $N(t) = \lfloor \sqrt{t} / \pi \rfloor$. Nói riêng, $N(t) / \sqrt{t} \to 1/\pi$ khi $t \to \infty$.
 :::
 
 ::: proof
 Các trị riêng là $n^2 \pi^2$ với $n \ge 1$, và $n^2 \pi^2 \le t$ khi và chỉ khi $n \le \sqrt{t}/\pi$. Khi đó $\sqrt t/\pi - 1 < N(t) \le \sqrt t/\pi$.
+:::
+
+::: lean prop:cst-weyl-string
 :::
 
 @fig:cst-weyl vẽ hàm đếm như một bậc thang nằm dưới đường $\sqrt t/\pi$.

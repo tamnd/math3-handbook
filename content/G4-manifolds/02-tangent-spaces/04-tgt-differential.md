@@ -11,6 +11,9 @@ Let $F \colon M \to N$ be a smooth map and $p \in M$. The **differential** of $F
 $$ dF_p(v)(f) = v(f \circ F) \qquad \text{for } v \in T_pM , \ f \in C^\infty(N) . $$ {#eq:tgt-differential}
 :::
 
+::: lean def:tgt-differential
+:::
+
 The function $f \circ F$ is smooth on $M$ by @prop:tgt-composition, so the right side makes sense. The map $dF_p(v)$ is linear in $f$, and it is a derivation at $F(p)$:
 $$ dF_p(v)(fg) = v\big( (f \circ F)(g \circ F) \big) = f(F(p)) \, dF_p(v)(g) + g(F(p)) \, dF_p(v)(f) . $$
 The map $dF_p$ is linear in $v$, since the sum and multiples of derivations are taken value by value. So $dF_p$ is a linear map between the tangent spaces. Many books write $F_*$ for it and call it the pushforward. @fig:tgt-differential shows the picture behind the definition, which @prop:tgt-velocity-derivation below makes precise: $dF_p$ sends the velocity of a curve through $p$ to the velocity of its image.
@@ -31,11 +34,14 @@ $$ d(G \circ F)_p(v)(f) = v(f \circ G \circ F) = dF_p(v)(f \circ G) = dG_{F(p)}\
 The identity gives $d(\mathrm{id})_p(v)(f) = v(f)$. If $F$ has the smooth inverse $F^{-1}$, apply @eq:tgt-chain-rule to $F^{-1} \circ F = \mathrm{id}_M$ and to $F \circ F^{-1} = \mathrm{id}_N$.
 :::
 
+::: lean thm:tgt-chain-rule
+:::
+
 Compare this with the chain rule of N2, where the proof needed estimates of remainders. Here all the analysis sits in @thm:tgt-basis, and the chain rule is a formal consequence of the definition. The analysis comes back when we compute $dF_p$ in coordinates.
 
 The differential also respects open subsets. If $U \subseteq M$ is open, then $F|_U = F \circ \iota$, and $d(F|_U)_p = dF_p \circ d\iota_p$. Under the identification of @prop:tgt-open-subset, $d\iota_p$ is the identity, so $d(F|_U)_p = dF_p$. We may compute a differential in any open set about $p$.
 
-::: corollary cor:tgt-dimension (The dimension of the tangent space)
+::: corollary cor:tgt-dimension (The dimension of the tangent space) {lean="none: the proof needs the theorem on the tangent space of Euclidean space, which this library has not stated yet"}
 Let $M$ be a smooth $n$-manifold and $p \in M$. Then $\dim T_pM = n$.
 :::
 
@@ -47,7 +53,7 @@ Let $(U, \varphi)$ be a smooth chart at $p$. By @prop:tgt-composition, $\varphi 
 
 For an open set $U \subseteq \mathbb{R}^n$ we identify $T_{\mathbf{a}}U$ with $\mathbb{R}^n$ by @thm:tgt-basis: the vector $\mathbf{v}$ stands for the derivation $D_{\mathbf{v}}|_{\mathbf{a}}$. What is $dF_{\mathbf{a}}$ under this identification?
 
-::: proposition prop:tgt-jacobian (The differential is the Jacobian)
+::: proposition prop:tgt-jacobian (The differential is the Jacobian) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
 Let $U \subseteq \mathbb{R}^n$ and $V \subseteq \mathbb{R}^m$ be open, and let $F \colon U \to V$ be smooth. Then
 $$ dF_{\mathbf{a}}\Big( \frac{\partial}{\partial x^j}\Big|_{\mathbf{a}} \Big) = \sum_{i=1}^m \frac{\partial F^i}{\partial x^j}(\mathbf{a}) \, \frac{\partial}{\partial y^i}\Big|_{F(\mathbf{a})} . $$ {#eq:tgt-jacobian}
 So in the bases of coordinate derivations, $dF_{\mathbf{a}}$ has the [[jacobian-matrix|Jacobian matrix]] $\big( \partial F^i/\partial x^j(\mathbf{a}) \big)$, and $dF_{\mathbf{a}}(D_{\mathbf{v}}) = D_{\mathbf{w}}$ with $\mathbf{w} = DF(\mathbf{a})\mathbf{v}$, the [[total-derivative|total derivative]] of N2.
@@ -68,6 +74,9 @@ The **coordinate tangent vectors** of the chart $(U, \varphi)$ at $p$ are
 $$ \frac{\partial}{\partial x^i}\Big|_p = (d\varphi_p)^{-1}\Big( \frac{\partial}{\partial x^i}\Big|_{\varphi(p)} \Big) , \qquad i = 1, \dots, n . $$
 They act on a function $f$ defined near $p$ by the partial derivatives of its local representative:
 $$ \frac{\partial}{\partial x^i}\Big|_p f = \frac{\partial \hat{f}}{\partial x^i}\big( \varphi(p) \big) , \qquad \hat{f} = f \circ \varphi^{-1} . $$ {#eq:tgt-coordinate-vector}
+:::
+
+::: lean def:tgt-coordinate-vectors
 :::
 
 The formula follows from @eq:tgt-differential with $F = \varphi^{-1}$, since $(d\varphi_p)^{-1} = d(\varphi^{-1})_{\varphi(p)}$. By @cor:tgt-dimension and its proof, the coordinate tangent vectors at $p$ form a basis of $T_pM$. Each $v \in T_pM$ is
@@ -102,7 +111,7 @@ So the matrix of $dF_I$ is $\begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \end{pmatrix
 
 Two charts at $p$ give two bases of $T_pM$. How are they related? Apply @eq:tgt-differential-coordinates to the identity map, with the chart $\varphi = (x^i)$ on the source and $\tilde{\varphi} = (\tilde{x}^j)$ on the target. The local representative is the transition map $\tilde{\varphi} \circ \varphi^{-1}$.
 
-::: proposition prop:tgt-change-of-coordinates (The change of coordinates rule)
+::: proposition prop:tgt-change-of-coordinates (The change of coordinates rule) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
 Let $(x^i)$ and $(\tilde{x}^j)$ be the coordinates of two smooth charts at $p$. Then
 $$ \frac{\partial}{\partial x^i}\Big|_p = \sum_{j=1}^n \frac{\partial \tilde{x}^j}{\partial x^i}(p) \, \frac{\partial}{\partial \tilde{x}^j}\Big|_p , $$ {#eq:tgt-change-basis}
 where $\partial \tilde{x}^j/\partial x^i(p)$ is the partial derivative of the transition map $\tilde{\varphi} \circ \varphi^{-1}$ at $\varphi(p)$. The components of $v \in T_pM$ change by
@@ -137,9 +146,12 @@ $$ \gamma'(t_0) = d\gamma_{t_0}\Big( \frac{d}{dt}\Big|_{t_0} \Big) \in T_{\gamma
 It acts on functions by $\gamma'(t_0) f = (f \circ \gamma)'(t_0)$.
 :::
 
+::: lean def:tgt-velocity
+:::
+
 In a chart $(x^i)$, the curve has the components $\hat{\gamma}^i = x^i \circ \gamma$, and @eq:tgt-differential-coordinates gives $\gamma'(t_0) = \sum_i (\hat{\gamma}^i)'(t_0) \, \partial/\partial x^i|_{\gamma(t_0)}$. If $M$ is an open set of $\mathbb{R}^n$, this is the usual velocity vector of N1 and N2.
 
-::: proposition prop:tgt-velocity-derivation (Each tangent vector is a velocity)
+::: proposition prop:tgt-velocity-derivation (Each tangent vector is a velocity) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
 Let $v \in T_pM$. There is a smooth curve $\gamma \colon (-\delta, \delta) \to M$ with $\gamma(0) = p$ and $\gamma'(0) = v$. If $F \colon M \to N$ is smooth, then $(F \circ \gamma)'(0) = dF_p(v)$.
 :::
 
@@ -153,7 +165,7 @@ So the first way of @sec:tgt-velocities also gives $T_pM$. Two curves through $p
 
 We now compare $T_pM$ with the tangent space of N2 when $M$ is a set in $\mathbb{R}^N$. The inclusion $\iota \colon M \to \mathbb{R}^N$ has a differential $d\iota_p \colon T_pM \to T_p\mathbb{R}^N = \mathbb{R}^N$.
 
-::: proposition prop:tgt-level-set (Derivations and velocities agree)
+::: proposition prop:tgt-level-set (Derivations and velocities agree) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
 Let $M \subseteq \mathbb{R}^N$ be a smooth $n$-manifold whose charts satisfy the conditions of @lem:smf-ambient-charts. That is, each inverse chart is smooth into $\mathbb{R}^N$, and each chart is the restriction of a smooth map on an open set of $\mathbb{R}^N$. Then $d\iota_p$ is one to one, and its image is the tangent space $T_pM$ of the set $M$ in the sense of N2 (@def:tangent-space-level-set). If $M$ is the level set $\mathbf{G} = \mathbf{c}$ of a smooth map $\mathbf{G}$, and $p$ is a regular point of $\mathbf{G}$, then this image is $\ker D\mathbf{G}(p)$.
 :::
 

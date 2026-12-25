@@ -10,6 +10,9 @@ The Fibonacci rule $F_n = F_{n-1} + F_{n-2}$ has the characteristic polynomial $
 The **golden ratio** is the number $\phi = \frac{1 + \sqrt{5}}{2} \approx 1.618$. We write $\psi = \frac{1 - \sqrt{5}}{2} \approx -0.618$ for the other root of $x^2 - x - 1$.
 :::
 
+::: lean def:golden-ratio
+:::
+
 The two roots of $x^2 - x - 1$ have the sum 1 and the product $-1$, so
 $$ \phi^2 = \phi + 1 , \qquad \psi^2 = \psi + 1 , \qquad \phi + \psi = 1 , \qquad \phi \psi = -1 , \qquad \phi - \psi = \sqrt{5} . $$ {#eq:rec-phi-facts}
 In particular $\psi = -1/\phi$, so $\lvert \psi \rvert < 1$. The name comes from geometry. A rectangle with the sides $\phi$ and 1 has a special shape. Cut off a square of side 1. The rest is a rectangle with the sides 1 and $\phi - 1 = 1/\phi$, which has the same shape as the first one. @fig:rec-spiral shows rectangles made from squares with the Fibonacci numbers as sides, whose shapes come close to this one.
@@ -42,6 +45,9 @@ For each $n \ge 0$, $F_n$ is the integer nearest to $\phi^n / \sqrt{5}$.
 By @eq:rec-binet, $F_n - \phi^n/\sqrt{5} = -\psi^n/\sqrt{5}$. Since $\lvert \psi \rvert < 1$ and $\sqrt{5} > 2$, this difference has absolute value less than $\frac12$.
 :::
 
+::: lean prop:rec-fib-nearest
+:::
+
 So $F_n$ grows like a power of $\phi$, by a factor of about 1.618 at each step, as @fig:rec-growth showed. In decimal digits, $F_n$ has about $n \log_{10} \phi \approx 0.209 n$ digits: $F_{100} = 354224848179261915075$ has 21 digits. The quotient of two neighbours comes close to $\phi$, as in @fig:rec-ratio.
 
 ::: proposition prop:rec-fib-ratio (Quotients of neighbours)
@@ -52,6 +58,9 @@ which is negative for odd $n$, positive for even $n$, and less than $0.62^n$ in 
 
 ::: proof
 By @eq:rec-binet, $\sqrt{5} (F_{n+1} - \phi F_n) = \phi^{n+1} - \psi^{n+1} - \phi^{n+1} + \phi \psi^n = \psi^n (\phi - \psi) = \sqrt{5} \, \psi^n$. Divide by $F_n \ge 1$. The sign is the sign of $\psi^n$, and $\lvert \psi \rvert < 0.62$.
+:::
+
+::: lean prop:rec-fib-ratio
 :::
 
 ::: figure fig:rec-ratio {fig=d1-fibonacci-ratio width=0.85}
@@ -75,6 +84,9 @@ Fix $m \ge 1$ and use strong induction on $n$. For $n = 0$ the right side is $F_
 For $m = n = k \ge 1$, the formula gives $F_{2k} = F_k F_{k+1} + F_{k-1} F_k = F_k (F_{k+1} + F_{k-1})$, and $F_{k-1} = F_{k+1} - F_k$. For $m = k + 1$ and $n = k$, it gives $F_{2k+1} = F_{k+1}^2 + F_k^2$. Both also hold for $k = 0$, since $F_0 = 0$ and $F_1 = 1$.
 :::
 
+::: lean prop:rec-doubling
+:::
+
 The doubling formulas carry the pair $(F_k, F_{k+1})$ to $(F_{2k}, F_{2k+1})$, and then one addition gives $(F_{2k+1}, F_{2k+2})$. Write $n$ in base 2 and read its bits from the left. If $k$ is the number that the bits read so far make, the next bit $\beta$ turns $k$ into $2k + \beta$.
 
 ::: algorithm alg:fast-doubling (Fast doubling)
@@ -84,6 +96,9 @@ The doubling formulas carry the pair $(F_k, F_{k+1})$ to $(F_{2k}, F_{2k+1})$, a
 4. | set $(c, d) = \bigl( a(2b - a), \; a^2 + b^2 \bigr)$
 5. | if $\beta_i = 1$ then set $(a, b) = (d, c + d)$, else set $(a, b) = (c, d)$
 6. return $a$
+:::
+
+::: lean alg:fast-doubling
 :::
 
 Before each round, $(a, b) = (F_k, F_{k+1})$, where $k$ is the number that the bits read so far make; at the start $k = 0$. By @prop:rec-doubling the round sets $(a, b) = (F_{2k+\beta_i}, F_{2k+\beta_i+1})$, and this is the invariant for the next $k$. After the last round $k = n$. The loop runs $\ell \approx \log_2 n$ times, with a few multiplications each. In Go, with the big integers of the package `math/big`:

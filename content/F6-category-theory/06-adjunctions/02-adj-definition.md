@@ -16,6 +16,9 @@ $$ \varphi_{X', Y'}(k \circ h \circ F(u)) = G(k) \circ \varphi_{X, Y}(h) \circ u
 Then $F$ is a **left adjoint** of $G$, and $G$ is a **right adjoint** of $F$. We write $F \dashv G$.
 :::
 
+::: lean def:adj-adjunction
+:::
+
 The morphism $\varphi(h) \colon X \to G(Y)$ is the transpose of $h \colon F(X) \to Y$, and $\varphi^{-1}(f)$ is the transpose of $f$. We often drop the indices of $\varphi$. The left adjoint $F$ is the one that appears on the left of a hom-set, in the first place, and the right adjoint $G$ appears in the second place.
 
 Equation @eq:adj-natural holds with $u = 1_X$ or with $k = 1_Y$, and these two cases imply the general case. So $\varphi$ is natural in $X$ and in $Y$ separately in the sense of Chapter 2: the two functors $\mathcal{D}(F(-), -)$ and $\mathcal{C}(-, G(-))$ from $\mathcal{C}^{\mathrm{op}} \times \mathcal{D}$ to $\mathsf{Set}$ are naturally isomorphic. The inverse bijection is natural too: applying $\varphi^{-1}$ to both sides of @eq:adj-natural gives
@@ -48,6 +51,9 @@ $$ \varepsilon_{F(X)} \circ F(\eta_X) = 1_{F(X)} , \qquad G(\varepsilon_Y) \circ
 for all objects $X$ of $\mathcal{C}$ and $Y$ of $\mathcal{D}$.
 :::
 
+::: lean def:adj-unit-counit
+:::
+
 For the free group, $\eta_S \colon S \to U(F(S))$ is the inclusion of the letters, as in @sec:adj-free. The counit $\varepsilon_G \colon F(U(G)) \to G$ is the homomorphism whose restriction to the letters is the identity of $U(G)$. The letters of $F(U(G))$ are the elements of $G$, so $\varepsilon_G$ sends a word $g_1^{\pm 1} \cdots g_n^{\pm 1}$ to the product $g_1^{\pm 1} \cdots g_n^{\pm 1}$ computed in $G$. It evaluates words. For the free module, $\varepsilon_N \colon R^{(N)} \to N$ sends a formal combination $\sum r_n e_n$ to the element $\sum r_n n$ of $N$. For the free monoid, $\varepsilon_M$ multiplies out a word of elements of $M$.
 
 The next theorem is the main tool of the chapter. It shows that the unit and the counit determine the adjunction, and that any two natural transformations with the triangle identities come from an adjunction.
@@ -78,6 +84,9 @@ $$ \varphi(k \circ h \circ F(u)) = G(k) \circ G(h) \circ G(F(u)) \circ \eta_{X'}
 Finally $\varphi(1_{F(X)}) = \eta_X$ and $\psi(1_{G(Y)}) = \varepsilon_Y$, so the unit and the counit of $\varphi$ are $\eta$ and $\varepsilon$.
 :::
 
+::: lean thm:adj-unit-counit
+:::
+
 So an adjunction is a quadruple $(F, G, \eta, \varepsilon)$ with the triangle identities, and we can check an adjunction without writing down any bijection. @fig:adj-triangles draws the two identities. For the free monoid on a set $X$, the morphism $F(\eta_X)$ turns a word $x_1 \cdots x_n$ into the word $(x_1) \cdots (x_n)$ of one-letter words, and $\varepsilon_{F(X)}$ concatenates them back into $x_1 \cdots x_n$. For a monoid $M$, the map $\eta_{U(M)}$ turns $m$ into the one-letter word $(m)$, and $U(\varepsilon_M)$ multiplies it out to $m$.
 
 ::: figure fig:adj-triangles {fig=f6-adj-triangles width=0.9}
@@ -96,6 +105,9 @@ For finite categories, @thm:adj-unit-counit turns the question "is this an adjun
 5. | check that $\varepsilon_{F(x)} \circ F(\eta_x) = 1_{F(x)}$
 6. for each object $y$ of $\mathcal{D}$
 7. | check that $G(\varepsilon_y) \circ \eta_{G(y)} = 1_{G(y)}$
+:::
+
+::: lean alg:adj-triangles
 :::
 
 The last two loops are these lines of the package.
@@ -123,6 +135,9 @@ The free group $F(S)$ with the map $\eta_S$ is a universal arrow: every map from
 Let $G \colon \mathcal{D} \to \mathcal{C}$ be a functor, and let $X$ be an object of $\mathcal{C}$. A **universal arrow** from $X$ to $G$ is a pair $(A, \eta)$ of an object $A$ of $\mathcal{D}$ and a morphism $\eta \colon X \to G(A)$ with the following property. For each object $Y$ of $\mathcal{D}$ and each $f \colon X \to G(Y)$ there is exactly one $h \colon A \to Y$ with $G(h) \circ \eta = f$. Dually, a universal arrow from a functor $F \colon \mathcal{C} \to \mathcal{D}$ to an object $Y$ of $\mathcal{D}$ is a pair $(B, \varepsilon)$ with $\varepsilon \colon F(B) \to Y$, such that each $f \colon F(X) \to Y$ is $\varepsilon \circ F(h)$ for exactly one $h \colon X \to B$.
 :::
 
+::: lean def:adj-universal-arrow
+:::
+
 A universal arrow from $X$ to $G$ is a universal element of the functor $\mathcal{C}(X, G(-)) \colon \mathcal{D} \to \mathsf{Set}$, as in @def:yon-universal-element: the element is $\eta \in \mathcal{C}(X, G(A))$, and the functor sends $h$ to $f \mapsto G(h) \circ f$. So by @thm:yon-unique, two universal arrows $(A, \eta)$ and $(A', \eta')$ from $X$ to $G$ are related by exactly one $h \colon A \to A'$ with $G(h) \circ \eta = \eta'$, and $h$ is an isomorphism. Three examples:
 
 1. $(F(S), \eta_S)$ is a universal arrow from the set $S$ to $U \colon \mathsf{Grp} \to \mathsf{Set}$, by @thm:pres-universal.
@@ -141,6 +156,9 @@ Conversely, choose a universal arrow $(A_X, \eta_X)$ for each $X$, and put $F(X)
 Let $\varphi(h) = G(h) \circ \eta_X$ for $h \colon F(X) \to Y$. It is a bijection by the universal property. It is natural in $Y$, since $\varphi(k \circ h) = G(k) \circ \varphi(h)$. It is natural in $X$: for $u \colon X' \to X$,
 $$ \varphi(h \circ F(u)) = G(h) \circ G(F(u)) \circ \eta_{X'} = G(h) \circ \eta_X \circ u = \varphi(h) \circ u . $$
 So $\varphi$ is an adjunction, and $\varphi(1_{F(X)}) = \eta_X$ is its unit.
+:::
+
+::: lean thm:adj-universal-arrows
 :::
 
 The proof chooses one universal arrow for each object. When the objects form a proper class, as in $\mathsf{Set}$, this uses a form of the axiom of choice for classes, and books on foundations treat this point. In the examples of this chapter there is a natural choice, such as the group of reduced words. By duality, $F \colon \mathcal{C} \to \mathcal{D}$ has a right adjoint exactly when each $Y$ has a universal arrow $(B_Y, \varepsilon_Y)$ from $F$.

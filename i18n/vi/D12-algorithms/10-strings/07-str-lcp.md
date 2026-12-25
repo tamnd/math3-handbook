@@ -1,7 +1,7 @@
 ---
 title: "Mảng lcp"
 source: content/D12-algorithms/10-strings/07-str-lcp.md
-source_hash: "19b2eb7e"
+source_hash: "d1b84d04"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\mathrm{sa}$ là mảng hậu tố của một từ $s$ có độ dài $n$.
 $$ \mathrm{lcp}[i] = \operatorname{lcp}\bigl(s[\mathrm{sa}[i-1]:], \, s[\mathrm{sa}[i]:]\bigr) \quad \text{với } 1 \le i < n . $$
 :::
 
+::: lean def:str-lcp
+:::
+
 Với banana, mảng là $(0, 1, 3, 0, 0, 2)$, như trong @fig:str-suffix-array. Phần tử lớn nhất, 3, thuộc về ana và anana, và ana là từ con dài nhất của banana xuất hiện hai lần. Điều này đúng trong trường hợp tổng quát. Một từ con xuất hiện tại hai vị trí $i$ và $j$ là một tiền tố chung của $s[i:]$ và $s[j:]$. Mọi hậu tố nằm giữa hai hậu tố này theo thứ tự đã sắp xếp đều có chung tiền tố đó, nên hai hậu tố đứng cạnh nhau cũng có chung nó. Vậy từ con lặp lại dài nhất của $s$ có độ dài $\max_i \mathrm{lcp}[i]$, và nó bắt đầu tại $\mathrm{sa}[i]$ với một $i$ mà tại đó giá trị lớn nhất đạt được.
 
 So sánh các hậu tố đứng cạnh nhau từng chữ cái một mất $O(n^2)$ bước trong trường hợp xấu nhất, như với $s = a^n$. Phương pháp tiếp theo mất $O(n)$ bước. Nó thăm các hậu tố theo thứ tự của văn bản, $s[0:], s[1:], \dots$, chứ không theo thứ tự của mảng.
@@ -23,7 +26,7 @@ So sánh các hậu tố đứng cạnh nhau từng chữ cái một mất $O(n^
 
 Với mỗi vị trí $i$ có $\mathrm{rank}[i] > 0$, cho $h(i) = \mathrm{lcp}[\mathrm{rank}[i]]$. Đây là lcp của hậu tố $s[i:]$ với hậu tố đứng ngay trước nó theo thứ tự đã sắp xếp. Đặt $h(i) = 0$ khi $\mathrm{rank}[i] = 0$.
 
-::: theorem thm:str-kasai (lcp giảm nhiều nhất một)
+::: theorem thm:str-kasai (lcp giảm nhiều nhất một) {lean="none: thư viện này có mảng lcp, nhưng không có cận rằng lcp giảm nhiều nhất một dọc theo văn bản"}
 Với $0 \le i < n - 1$, $h(i + 1) \ge h(i) - 1$. Vậy @alg:str-kasai dưới đây tính mảng lcp với nhiều nhất $3n$ phép so sánh chữ cái, trong $O(n)$ bước.
 :::
 
@@ -67,7 +70,7 @@ Phép kiểm thử Go so sánh kết quả với một phép tính trực tiếp
 
 Mảng lcp đếm các từ con phân biệt của một từ. Phép đếm vét cạn đặt cả $n(n + 1)/2$ từ con vào một tập hợp.
 
-::: proposition prop:str-distinct-substrings (Các xâu con phân biệt)
+::: proposition prop:str-distinct-substrings (Các xâu con phân biệt) {lean="none: chứng minh cần một song ánh giữa các xâu con phân biệt và các tiền tố của các hậu tố dài hơn lcp, và chứng minh này dài"}
 Một từ $s$ có độ dài $n$ có đúng $n(n + 1)/2 - \sum_{i} \mathrm{lcp}[i]$ từ con khác rỗng phân biệt.
 :::
 

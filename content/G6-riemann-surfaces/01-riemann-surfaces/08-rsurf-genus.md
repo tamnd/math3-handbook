@@ -4,11 +4,11 @@ title: The genus
 
 A compact Riemann surface is, first of all, a compact surface. G5 classified the compact surfaces up to homeomorphism. This section finds which of them carry a complex structure, and names the one number that tells them apart.
 
-Let $X$ be a compact Riemann surface. It is connected and Hausdorff, and its charts make it a topological manifold of dimension $2$. So it is a closed surface in the sense of G5. By Radó's theorem (@thm:cw-rado) it is homeomorphic to the surface $X_W$ of a family $W$ of triangles, and by @lem:cw-one-polygon to the surface $X_w$ of one word $w$. A second route to a triangulation avoids Radó's theorem. The smooth structure of $X$ from Section 1.2 has a smooth triangulation by @thm:pou-triangulation, and @exr:rsurf-triangulable carries this out. By @thm:cw-classification, $X$ is then homeomorphic to exactly one of $S^2$, the surfaces $M_g$ with $g \ge 1$, and the surfaces $N_h$ with $h \ge 1$.
+Let $X$ be a compact Riemann surface. It is connected and Hausdorff, and its charts make it a topological manifold of dimension $2$. So it is a closed surface in the sense of G5. By Radó's theorem on triangulations (@thm:cw-rado) it is homeomorphic to the surface $X_W$ of a family $W$ of triangles, and by @lem:cw-one-polygon to the surface $X_w$ of one word $w$. A second route to a triangulation avoids this theorem. The smooth structure of $X$ from Section 1.2 has a smooth triangulation by @thm:pou-triangulation, and @exr:rsurf-triangulable carries this out. By @thm:cw-classification, $X$ is then homeomorphic to exactly one of $S^2$, the surfaces $M_g$ with $g \ge 1$, and the surfaces $N_h$ with $h \ge 1$.
 
 The surfaces $N_h$ do not occur. By @prop:rsurf-orientable, $X$ has an oriented atlas. On a smooth manifold an oriented atlas gives a homological orientation, as G5, Section 11.7 shows, so $X$ is orientable in the sense of G5, Chapter 11. By @thm:pdual-top-homology, $H_2(X) \cong \mathbb{Z}$. The same theorem gives $H_2(N_h) = 0$, since $N_h$ is not orientable. Homology is a topological invariant, so $X$ is not homeomorphic to any $N_h$. This proves the first half of the next definition.
 
-::: definition def:rsurf-genus (Genus)
+::: definition def:rsurf-genus (Genus) {lean="none: the definition needs the classification of compact surfaces, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface. Then $X$ is homeomorphic to $S^2$ or to exactly one surface $M_g$ with $g \ge 1$. The **genus of a compact Riemann surface** $X$ is $g(X) = 0$ in the first case and $g(X) = g$ in the second.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: Định lý cơ bản
 source: content/G2-classical-geometry/05-affine-geometry/04-afg-fundamental.md
-source_hash: "aae188ca"
+source_hash: "e8ac314d"
 translator: agent
 reviewed_by: ""
 ---
 
 Một song ánh afin biến các đường thẳng thành các đường thẳng. Trên $\mathbb{R}$, với số chiều ít nhất là $2$, điều ngược lại cũng đúng.
 
-::: theorem thm:afg-fundamental (Định lý cơ bản của hình học afin)
+::: theorem thm:afg-fundamental (Định lý cơ bản của hình học afin) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $n \ge 2$, và cho $f \colon \mathbb{R}^n \to \mathbb{R}^n$ là một song ánh biến mỗi đường thẳng thành một đường thẳng. Khi đó $f$ là afin.
 :::
 
@@ -16,7 +16,7 @@ Cho $n \ge 2$, và cho $f \colon \mathbb{R}^n \to \mathbb{R}^n$ là một song �
 
 ## Bước 1: không gian con và đường song song
 
-Nghịch đảo $f^{-1}$ cũng biến các đường thẳng thành các đường thẳng: nếu $P'$, $Q'$ nằm trên một đường thẳng $m$ và $P$, $Q$ là các tạo ảnh của chúng, thì $f(PQ) = m$.
+Nghịch đảo $f^{-1}$ cũng biến các đường thẳng thành các đường thẳng: nếu $P'$, $Q'$ nằm trên một đường thẳng $m$ và $P$, $Q$ là các nghịch ảnh của chúng, thì $f(PQ) = m$.
 
 Tiếp theo, cho $S \subseteq \mathbb{R}^n$ là một tập khác rỗng chứa đường thẳng đi qua mỗi hai điểm của nó. Khi đó $S$ là một không gian con afin. Cố định $P \in S$ và cho $W = \{ Q - P : Q \in S \}$. Nếu $w \in W$, điểm $P + tw$ nằm trên đường thẳng qua $P$ và $P + w$, nên $tw \in W$. Nếu $u, w \in W$, các điểm $P + 2u$ và $P + 2w$ thuộc $S$, và trung điểm $P + u + w$ của chúng cũng vậy. Vậy $W$ là một không gian con và $S = P + W$.
 
@@ -52,6 +52,9 @@ Tự đẳng cấu duy nhất của trường $\mathbb{R}$ là ánh xạ đồng
 
 ::: proof
 Cho $\varphi$ là một tự đẳng cấu. Khi đó $\varphi(1) = 1$, và tính cộng cho $\varphi(k) = k$ với mỗi số nguyên $k$ và $\varphi(p/q) = p/q$ với mỗi số hữu tỉ. Nếu $s \ge 0$, thì $s = r^2$ với một số thực $r$, và $\varphi(s) = \varphi(r)^2 \ge 0$. Vậy $s \le t$ kéo theo $\varphi(s) \le \varphi(t)$. Với một số thực $x$ và các số hữu tỉ $a < x < b$, điều này cho $a \le \varphi(x) \le b$. Vì $a$ và $b$ có thể gần $x$ tùy ý, $\varphi(x) = x$.
+:::
+
+::: lean lem:afg-real-automorphism
 :::
 
 ## Bước 5: kết thúc chứng minh

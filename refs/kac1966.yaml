@@ -1,0 +1,12 @@
+key: kac1966
+type: article
+authors: [Mark Kac]
+title: Can one hear the shape of a drum?
+journal: The American Mathematical Monthly
+volume: 73
+number: 4, part 2
+year: 1966
+pages: 1-23
+doi: 10.2307/2313748
+open: false
+note: Asks whether the eigenvalues of a plane region with zero boundary values determine the region, and derives the area and the length of the boundary from them.

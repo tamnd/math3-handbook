@@ -1,0 +1,9 @@
+title: "Cơ sở Gröbner và thuật toán Buchberger"
+budget: 34
+concepts: [monomial-order, leading-term, initial-ideal, multivariate-division, groebner-basis, s-polynomial, buchberger-criterion, buchberger-algorithm, reduced-groebner-basis, elimination-ideal, standard-monomial]
+figures: [a7-grob-opening, a7-grob-orders, a7-grob-division, a7-grob-staircase, a7-grob-s-polynomial, a7-grob-flow, a7-grob-buchberger, a7-grob-elimination, a7-grob-twisted-cubic, a7-grob-map]
+sources: [buchberger1965, buchberger1970, macaulay1927, hironaka1964, mayrmeyer1982, swanson2003, hermann1926, coxlittleoshea2015, eisenbud1995, dummitfoote2004, mathlib2026]
+source: content/A7-commutative-algebra/13-groebner-bases/chapter.yaml
+source_hash: "850ccddc"
+translator: agent
+reviewed_by: ""

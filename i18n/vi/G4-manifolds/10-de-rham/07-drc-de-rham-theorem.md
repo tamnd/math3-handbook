@@ -1,7 +1,7 @@
 ---
 title: Định lý de Rham
 source: content/G4-manifolds/10-de-rham/07-drc-de-rham-theorem.md
-source_hash: "adbff1bd"
+source_hash: "ae23203d"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,9 +30,12 @@ Trên $S^1$, đồng điều $H_1$ được sinh bởi đường tròn, và $I$ 
 Một **phủ tốt** của một đa tạp $M$ có số chiều $n$ là một phủ mở $\{U_\alpha\}$ của $M$ trong đó mỗi giao hữu hạn khác rỗng $U_{\alpha_1} \cap \dots \cap U_{\alpha_r}$ vi phôi với $\mathbb{R}^n$.
 :::
 
+::: lean def:drc-good-cover
+:::
+
 Mỗi đa tạp đều có một phủ tốt. Hãy chọn một mêtric Riemann, và phủ $M$ bằng các quả cầu nhỏ lồi trắc địa. Một giao của các quả cầu như vậy lại lồi trắc địa, và một tập mở lồi trắc địa vi phôi với $\mathbb{R}^n$ [@bott1982, Theorem 5.1]. Một đa tạp compact có một phủ tốt hữu hạn. Đường tròn có phủ tốt gồm ba cung, nhưng không có phủ tốt gồm hai cung, vì hai cung gặp nhau theo hai mảnh.
 
-::: theorem thm:drc-de-rham (Định lý de Rham)
+::: theorem thm:drc-de-rham (Định lý de Rham) {lean="none: Mathlib không có đối đồng điều de Rham"}
 Với mỗi đa tạp $M$ và mỗi $k$, ánh xạ de Rham @eq:drc-de-rham-map là một đẳng cấu. Nó biến tích ngoài @eq:drc-wedge thành tích cup của đối đồng điều kỳ dị.
 :::
 
@@ -44,7 +47,7 @@ Cũng phép quy nạp đó với Mayer-Vietoris chứng minh một phần của 
 
 Các số Betti trong @fig:drc-betti-table đối xứng đối với các đa tạp định hướng được: $1, 0, 1$ với $S^2$, $1, 2, 1$ với $T^2$, và $1, 0, 0, 1$ với $SO(3)$. Tích ngoài giải thích điều này.
 
-::: proposition prop:drc-poincare-duality (Đối ngẫu Poincaré)
+::: proposition prop:drc-poincare-duality (Đối ngẫu Poincaré) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 Cho $M$ là một đa tạp định hướng liên thông compact có số chiều $n$ và không có biên. Khi đó phép ghép cặp
 $$ H^k(M) \times H^{n-k}(M) \to \mathbb{R}, \qquad \big( [\omega], [\eta] \big) \mapsto \int_M \omega \wedge \eta $$ {#eq:drc-poincare-pairing}
 xác định tốt và không suy biến. Vậy $b_k(M) = b_{n-k}(M)$ với mỗi $k$.

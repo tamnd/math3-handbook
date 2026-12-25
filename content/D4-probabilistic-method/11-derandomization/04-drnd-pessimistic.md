@@ -8,7 +8,7 @@ The method needs the conditional probability of a bad event at each step, and of
 
 Let $a_1, \dots, a_n$ be independent random choices with finitely many values, and let $B$ be a bad event. As in @sec:drnd-conditional, $A(a_1, \dots, a_j)$ is the event that the first $j$ choices have the given values. A prefix $(a_1, \dots, a_j)$ is possible if this event has positive probability.
 
-::: definition def:drnd-pessimistic (Pessimistic estimator)
+::: definition def:drnd-pessimistic (Pessimistic estimator) {lean="none: conditional probabilities of prefixes in the method of conditional expectations, which is not modeled"}
 A **pessimistic estimator** for $B$ is a family of functions $U_j(a_1, \dots, a_j)$, for $0 \le j \le n$, defined on the possible prefixes, with two properties.
 
 1. Upper bound: $\mathbb{P}(B \mid A(a_1, \dots, a_j)) \le U_j(a_1, \dots, a_j)$ for every possible prefix.
@@ -17,7 +17,7 @@ A **pessimistic estimator** for $B$ is a family of functions $U_j(a_1, \dots, a_
 
 The conditional probability $\mathbb{P}(B \mid A(a_1, \dots, a_j))$ is a pessimistic estimator, since it is a weighted average of its next values, as in @eq:drnd-average. An estimator is useful if its values are easy to compute.
 
-::: proposition prop:drnd-estimator (Using an estimator)
+::: proposition prop:drnd-estimator (Using an estimator) {lean="none: rests on def:drnd-pessimistic"}
 Let $U$ be a pessimistic estimator for $B$ with $U_0 < 1$. Choose $a_1, \dots, a_n$ in turn, each time a value that gives a possible prefix and does not increase $U$. Then the outcome $(a_1, \dots, a_n)$ is not in $B$.
 :::
 
@@ -31,7 +31,7 @@ The estimators of this chapter are conditional means $\mathbb{E}[Z \mid A(a_1, \
 
 Chapter 10 colors a set system at random and gets a small discrepancy (@thm:dsc-random), by Hoeffding's inequality and the union bound. These two steps give a pessimistic estimator.
 
-::: theorem thm:drnd-set-balancing (Deterministic set balancing)
+::: theorem thm:drnd-set-balancing (Deterministic set balancing) {lean="none: the statement is about an algorithm and its operation count, which are not modeled"}
 Let $S_1, \dots, S_m$ be subsets of $[n]$, with $n, m \ge 1$, and let $t = \sqrt{2 n \ln(2m)}$. There is a deterministic algorithm that finds a coloring $\chi \colon [n] \to \{-1, 1\}$ with $\lvert \chi(S_i) \rvert < t$ for every $i$. It uses $O(nm)$ operations on real numbers.
 :::
 

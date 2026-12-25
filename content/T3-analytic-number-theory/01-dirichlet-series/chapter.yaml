@@ -1,0 +1,5 @@
+title: Arithmetic functions and Dirichlet series
+budget: 32
+concepts: [partial-summation, abscissa-of-convergence, abscissa-of-absolute-convergence, landau-lemma-dirichlet, mean-value-arithmetic-function, dirichlet-divisor-problem, gauss-circle-problem, mertens-theorems]
+figures: [t3-ands-opening, t3-ands-partial-summation, t3-ands-half-planes, t3-ands-sector, t3-ands-table, t3-ands-landau, t3-ands-hyperbola, t3-ands-circle, t3-ands-mertens]
+sources: [montgomeryvaughan2007, davenport2000, titchmarsh1986, hardyriesz1915]

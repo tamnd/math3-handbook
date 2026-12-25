@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/02-splitting-fields/exercises.md
-source_hash: "bb3650d7"
+source_hash: "bd574225"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ example (K L : Type*) [Field K] [Field L] [Algebra K L] [FiniteDimensional K L] 
 ```
 
 Nó cho kết quả nào của chương này đối với một trường phân rã?
+:::
+
+::: lean exr:splf-lean-algebraic
 :::
 
 ::: exercise exr:splf-extension-count {level=3}

@@ -4,7 +4,7 @@ title: Measures and positive definite sequences
 
 A Fourier coefficient is an integral of $e^{-in\theta}$, and the integral can be taken against a measure instead of $f(\theta) \, d\theta / 2\pi$. The circle $\mathbb{T}$ is a compact metric space, so every finite Borel measure on it is a Radon measure (@thm:rmk-regular). A complex measure on $\mathbb{T}$ is $\mu = \nu_1 + i \nu_2$ with $\nu_1, \nu_2$ signed measures (@def:radn-signed) on the Borel sets, and $\int f \, d\mu = \int f \, d\nu_1 + i \int f \, d\nu_2$.
 
-::: definition def:ltwo-fourier-stieltjes (Fourier-Stieltjes coefficient)
+::: definition def:ltwo-fourier-stieltjes (Fourier-Stieltjes coefficient) {lean="none: Mathlib has no Fourier-Stieltjes coefficients of complex measures on the circle"}
 Let $\mu$ be a complex measure on $\mathbb{T}$. Its **Fourier-Stieltjes coefficients** are
 $$ \hat\mu(n) = \int_{\mathbb{T}} e^{-in\theta} \, d\mu(\theta) , \qquad n \in \mathbb{Z} . $$
 :::
@@ -17,7 +17,7 @@ There is no factor $\frac{1}{2\pi}$. If $d\mu = f(\theta) \, d\theta / 2\pi$ wit
 
 The coefficients determine the measure, as they determine an integrable function (@thm:fser-uniqueness).
 
-::: proposition prop:ltwo-measure-unique (Uniqueness for measures)
+::: proposition prop:ltwo-measure-unique (Uniqueness for measures) {lean="none: Mathlib has no Fourier-Stieltjes coefficients of complex measures"}
 If $\mu$ is a complex measure on $\mathbb{T}$ with $\hat\mu(n) = 0$ for every $n$, then $\mu = 0$.
 :::
 
@@ -34,9 +34,12 @@ A sequence $(c_n)_{n \in \mathbb{Z}}$ of complex numbers is a **positive definit
 $$ \sum_{j, k = 0}^{N} c_{j-k} \, z_j \, \overline{z_k} \ge 0 \qquad \text{for every } N \ge 0 \text{ and all } z_0, \dots, z_N \in \mathbb{C} . $$
 :::
 
+::: lean def:ltwo-positive-definite
+:::
+
 So each Toeplitz matrix $(c_{j-k})_{j,k=0}^{N}$ is positive semidefinite. With $N = 0$ we get $c_0 \ge 0$. Since the form is real, the matrices are Hermitian, so $c_{-m} = \overline{c_m}$. The $2 \times 2$ matrix of the indices $0$ and $m$ has determinant $c_0^2 - |c_m|^2 \ge 0$, so $|c_m| \le c_0$.
 
-::: theorem thm:ltwo-herglotz (Herglotz's theorem)
+::: theorem thm:ltwo-herglotz (Herglotz's theorem) {lean="none: Mathlib has no positive definite sequences and no Herglotz theorem"}
 A sequence $(c_n)_{n \in \mathbb{Z}}$ is positive definite if and only if there is a finite positive Borel measure $\mu$ on $\mathbb{T}$ with $\hat\mu(n) = c_n$ for every $n$. This measure is unique, and $\mu(\mathbb{T}) = c_0$.
 :::
 

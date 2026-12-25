@@ -77,6 +77,9 @@ example {n p : ℕ} (X : Matrix (Fin n) (Fin p) ℝ) {t : ℝ} (ht : 0 < t) :
 ```
 :::
 
+::: lean exr:rgl-lean
+:::
+
 ::: exercise exr:rgl-kkt-direct {level=3}
 Prove @thm:rgl-lasso-kkt without subdifferentials. For the direction "only if", compare $F(\hat b + t e_j)$ with $F(\hat b)$ for small $t$ of both signs. For the direction "if", show from @eq:rgl-kkt that $F(b) - F(\hat b) \ge \frac{1}{2n} \lVert X(b - \hat b) \rVert^2$ for every $b$.
 :::

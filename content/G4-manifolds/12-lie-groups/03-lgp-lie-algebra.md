@@ -12,6 +12,9 @@ The bracket of the two translated fields is again a translated field. This secti
 A vector field $X$ on a Lie group $G$ is a **left-invariant vector field** if $d(L_g)_h X(h) = X(gh)$ for all $g, h \in G$. In words, $X$ is $L_g$-related to itself for each $g$.
 :::
 
+::: lean def:lgp-left-invariant
+:::
+
 On $S^1$ the left-invariant fields are the constant multiples of $\partial_\theta$, since a rotation carries $\partial_\theta$ at one point to $\partial_\theta$ at another. On the affine group the Jacobian of $L_{(c, d)}$ is $cI$, so a left-invariant field satisfies $X(ca, cb + d) = c X(a, b)$. With $(a, b) = (1, 0)$ this says $X(c, d) = c X(1, 0)$, so the left-invariant fields are the combinations $u E_1 + v E_2$ with constant $u$ and $v$. @fig:lgp-left-invariant draws one field on each group.
 
 ::: figure fig:lgp-left-invariant {fig=g4-lgp-left-invariant width=1.0}
@@ -23,6 +26,9 @@ For $v \in T_eG$ we write $v^L$ for the field $v^L(g) = d(L_g)_e v$. These are t
 ::: definition def:lgp-lie-algebra (Lie algebra)
 A **Lie algebra** is a real vector space $\mathfrak{g}$ with a bilinear map $[\cdot, \cdot] \colon \mathfrak{g} \times \mathfrak{g} \to \mathfrak{g}$, the bracket, that is antisymmetric, $[y, x] = -[x, y]$, and satisfies the Jacobi identity
 $$ [x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0 . $$
+:::
+
+::: lean def:lgp-lie-algebra
 :::
 
 The smooth vector fields $\mathfrak{X}(M)$ on a manifold form a Lie algebra of infinite dimension by @thm:vff-bracket-jacobi. The space $\mathbb{R}^3$ with the cross product is a Lie algebra, by the Jacobi identity of the cross product in the proof of @prop:vff-rotation-brackets. Each vector space with the bracket $0$ is an abelian Lie algebra. The space $M(n, \mathbb{R})$ with the commutator $[A, B] = AB - BA$ is a Lie algebra: expand the twelve products of the Jacobi identity and they cancel in six pairs.
@@ -43,13 +49,16 @@ so $v^L$ is left-invariant. If $X$ is left-invariant, then $X(g) = X(g e) = d(L_
 3. By 1 and 2, $[v^L, w^L] = u^L$ for $u = [v^L, w^L](e) = [v, w]$. So the isomorphism of 1 carries the bracket of $T_eG$ to the bracket of fields. The bracket of fields is bilinear, antisymmetric and satisfies the Jacobi identity (@thm:vff-bracket-jacobi), so the bracket of $T_eG$ does too.
 :::
 
+::: lean thm:lgp-lie-algebra
+:::
+
 The space $T_eG$ with this bracket is the **Lie algebra of a Lie group** $G$, written $\mathfrak{g}$ or $\operatorname{Lie}(G)$. Its dimension is the dimension of $G$. For the affine group, the computation at the start of the section says $[v_1, v_2] = v_2$ for $v_1 = \partial/\partial a$ and $v_2 = \partial/\partial b$ at $(1, 0)$. For an abelian group such as $T^n$ the left-invariant fields are the constant combinations of the angle fields, whose brackets vanish, so the bracket of $\mathfrak{t}^n = \mathbb{R}^n$ is $0$.
 
 ## Matrix groups and the commutator
 
 For matrix groups the bracket has a formula.
 
-::: proposition prop:lgp-commutator (The bracket of a matrix group is the commutator)
+::: proposition prop:lgp-commutator (The bracket of a matrix group is the commutator) {lean="none: this library has not stated it yet"}
 The Lie algebra of $\mathrm{GL}_n(\mathbb{R})$ is $\mathfrak{gl}(n, \mathbb{R}) = M(n, \mathbb{R})$ with the bracket $[A, B] = AB - BA$. Let $H$ be a matrix Lie group. Then $\mathfrak{h} = T_I H$ is closed under the commutator, and the bracket of $\mathfrak{h}$ is the commutator.
 :::
 
@@ -74,6 +83,9 @@ The map $\mathbf{w} \mapsto \hat{\mathbf{w}}$ is a linear isomorphism from $\mat
 ::: proof
 A skew $3 \times 3$ matrix has three free entries above the diagonal, which are the entries of $\mathbf{w}$ up to sign, so the map is an isomorphism. For $\mathbf{x} \in \mathbb{R}^3$, the Jacobi identity of the cross product gives
 $$ [\hat{\mathbf{a}}, \hat{\mathbf{b}}] \mathbf{x} = \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) - \mathbf{b} \times (\mathbf{a} \times \mathbf{x}) = (\mathbf{a} \times \mathbf{b}) \times \mathbf{x} . $$
+:::
+
+::: lean prop:lgp-so3-cross
 :::
 
 With $A_1 = \hat{\mathbf{e}}_1$, $A_2 = \hat{\mathbf{e}}_2$, $A_3 = \hat{\mathbf{e}}_3$ this reads

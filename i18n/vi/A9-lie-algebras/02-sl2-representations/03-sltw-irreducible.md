@@ -1,14 +1,14 @@
 ---
 title: "Các môđun bất khả quy"
 source: content/A9-lie-algebras/02-sl2-representations/03-sltw-irreducible.md
-source_hash: "f0e7674a"
+source_hash: "43c820fa"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Các môđun V(m)
 
-::: definition def:sltw-irreducible-module (Môđun $V(m)$)
+::: definition def:sltw-irreducible-module (Môđun $V(m)$) {lean="none: Mathlib has no explicit module V(m) of sl2 with its standard basis"}
 Với một số nguyên $m \ge 0$, $V(m)$ là môđun các đa thức thuần nhất bậc $m$ theo $x$ và $y$ trên $\mathbb{C}$, với các toán tử @eq:sltw-operators. Cơ sở chuẩn của nó là
 $$ v_i = \frac{1}{i!} f^i x^m = \binom{m}{i} x^{m-i} y^i, \qquad i = 0, 1, \dots, m . $$ {#eq:sltw-standard-basis}
 :::
@@ -38,6 +38,9 @@ $$ e^Nw = a_N\, m(m - 1) \cdots (m - N + 1)\, v_0 . $$ {#eq:sltw-climb}
 Hệ số này khác $0$, vì $N \le m$. Vậy $v_0 \in W$. Khi đó $v_i = f^iv_0/i! \in W$ với mọi $i$, và $W = U$. Vậy $U$ là bất khả quy.
 
 Với phần 3, $x^m$ là một vectơ nguyên thủy có trọng $m$ trong $V(m)$, và các vectơ mà phần 1 dựng từ nó là cơ sở chuẩn @eq:sltw-standard-basis. Chúng sinh ra $V(m)$, nên $V(m)$ là bất khả quy theo phần 2. Cho $V$ là một môđun bất khả quy bất kỳ có số chiều $m + 1$. Theo @prop:sltw-primitive-exists nó có một vectơ nguyên thủy $v_0$, và theo phần 2 trọng của vectơ này là một số nguyên $n \ge 0$ và $v_0, \dots, v_n$ sinh ra một môđun con bất khả quy. Vì $V$ là bất khả quy, môđun con này là $V$. Vậy $n = m$. Ánh xạ tuyến tính $V \to V(m)$ đưa $v_i$ đến vectơ cơ sở chuẩn thứ $i$ là một song ánh, và nó giao hoán với $e$, $h$ và $f$, vì cả hai bên tuân theo @eq:sltw-action với $\lambda = m$. Vậy nó là một đẳng cấu.
+:::
+
+::: lean thm:sltw-classification
 :::
 
 Vậy mọi vectơ nguyên thủy có trọng $m$ trong một môđun hữu hạn chiều bất kỳ sinh ra một bản sao của $V(m)$. Các trọng của bản sao đó là $m, m - 2, \dots, -m$, mỗi trọng có không gian trọng số chiều $1$. Môđun con mà $v_0$ sinh ra được gọi là [dây]{.idx} của $v_0$.

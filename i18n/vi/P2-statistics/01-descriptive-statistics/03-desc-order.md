@@ -1,7 +1,7 @@
 ---
 title: Thống kê thứ tự và phân vị
 source: content/P2-statistics/01-descriptive-statistics/03-desc-order.md
-source_hash: "afe2d0c5"
+source_hash: "bcbcd2ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trung vị, trung bình cắt tỉa, các tứ phân vị và MAD đều bắt �
 Cho $X_1, \ldots, X_n$ là một mẫu. Với mỗi kết cục $\omega$, sắp xếp các số $X_1(\omega), \ldots, X_n(\omega)$ theo thứ tự tăng dần, giữ lại các giá trị lặp, và gọi $X_{(k)}(\omega)$ là số thứ $k$ trong chúng. Các biến ngẫu nhiên $X_{(1)} \le X_{(2)} \le \cdots \le X_{(n)}$ là các **thống kê thứ tự** của mẫu.
 :::
 
+::: lean def:desc-order-statistics
+:::
+
 Thống kê đầu tiên là giá trị nhỏ nhất và thống kê cuối cùng là giá trị lớn nhất: $X_{(1)} = \min_i X_i$ và $X_{(n)} = \max_i X_i$. Mỗi $X_{(k)}$ là một biến ngẫu nhiên, vì biến cố $\{X_{(k)} \le x\}$ là “ít nhất $k$ trong các $X_i$ không quá $x$”, một hợp hữu hạn của các giao của các biến cố $\{X_i \le x\}$ và phần bù của chúng. Cùng mô tả đó cho ta phân phối của $X_{(k)}$.
 
 ::: proposition prop:desc-order-statistic-cdf (Phân phối của một thống kê thứ tự)
@@ -24,6 +27,9 @@ $$ \mathbb{P}(X_{(k)} \le x) = \sum_{j = k}^{n} \binom{n}{j} F(x)^j \bigl(1 - F(
 
 ::: proof
 Cố định $x$ và đặt $N(x) = \sum_{i=1}^n \mathbf{1}\{X_i \le x\}$ là số giá trị của mẫu không quá $x$. Các biến chỉ thị độc lập, theo @def:independent-random-variables, và mỗi biến bằng 1 với xác suất $F(x)$. Vậy $N(x)$ có [[binomial-distribution|phân phối nhị thức]] với các tham số $n$ và $F(x)$. Giá trị nhỏ thứ $k$ không quá $x$ khi và chỉ khi có ít nhất $k$ giá trị không quá $x$. Vậy $\mathbb{P}(X_{(k)} \le x) = \mathbb{P}(N(x) \ge k)$, chính là tổng trên. Với $k = n$, tổng có một số hạng, $F(x)^n$. Với $k = 1$, nó là $1 - \mathbb{P}(N(x) = 0) = 1 - (1 - F(x))^n$.
+:::
+
+::: lean prop:desc-order-statistic-cdf
 :::
 
 Nếu $F$ có một hàm mật độ $f$, ta có thể lấy đạo hàm của tổng theo $x$. Các số hạng triệt tiêu dần, như trong một bài tập của P1 Chương 6, và hàm mật độ của $X_{(k)}$ là
@@ -46,6 +52,9 @@ Một phân vị bậc $p$ của $F$ là một điểm mà phân phối có ph�
 
 ::: definition def:desc-sample-quantile (Phân vị mẫu)
 Cho $0 < p \le 1$. **Phân vị mẫu** bậc $p$ là $X_{(k)}$ với $k = \lceil np \rceil$: giá trị nhỏ nhất của mẫu mà ít nhất phần $p$ của mẫu nằm tại hoặc dưới nó.
+:::
+
+::: lean def:desc-sample-quantile
 :::
 
 Các chương trình thống kê dùng những quy ước khác, nội suy giữa các thống kê thứ tự. Rob Hyndman và Yanan Fan đếm được chín quy ước đang được dùng [@hyndman1996]. Một quy ước phổ biến đặt $x_{(k)}$ ở bậc $\frac{k - 1}{n - 1}$ và nối các điểm này bằng các đoạn thẳng:

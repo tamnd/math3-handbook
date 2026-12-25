@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi xạ ảnh
 source: content/G2-classical-geometry/09-projective-maps/01-pmap-transformations.md
-source_hash: "68ef4d56"
+source_hash: "178f5d85"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Cho $F$ là một [[field|trường]] và $V$ là một [[vector-space|không gi
 
 ::: definition def:pmap-projective-transformation (Phép biến đổi xạ ảnh)
 Cho $A \colon V \to V$ là một ánh xạ tuyến tính khả nghịch. Ánh xạ $f_A \colon \mathbf{P}(V) \to \mathbf{P}(V)$, $[v] \mapsto [Av]$, là **phép biến đổi xạ ảnh** của $A$. Trên $\mathbf{P}^n(F)$, ánh xạ $A$ là một ma trận khả nghịch cỡ $(n + 1) \times (n + 1)$.
+:::
+
+::: lean def:pmap-projective-transformation
 :::
 
 Ánh xạ này được định nghĩa tốt. Nếu $[v] = [w]$, thì $w = \lambda v$ với $\lambda \ne 0$, nên $Aw = \lambda Av$ và $[Aw] = [Av]$. Ngoài ra $Av \ne 0$ với $v \ne 0$, nên $[Av]$ là một điểm.
@@ -24,7 +27,7 @@ biến $[x : y : 1]$ thành $[x : y : x + 1]$. Trong bản đồ $z \ne 0$, đâ
 
 Các ánh xạ afin của Chương 5 (@def:afg-affine-map) là các phép biến đổi xạ ảnh giữ nguyên đường thẳng ở vô cực.
 
-::: proposition prop:pmap-affine-maps (Ánh xạ afin như ánh xạ xạ ảnh)
+::: proposition prop:pmap-affine-maps (Ánh xạ afin như ánh xạ xạ ảnh) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Một phép biến đổi xạ ảnh $f_A$ của $\mathbf{P}^2(F)$ biến đường thẳng $z = 0$ thành chính nó khi và chỉ khi $A$ là một bội khác không của một ma trận
 $$\begin{pmatrix} M & t \\ 0 & 1 \end{pmatrix}$$
 với $M \in \mathrm{GL}_2(F)$ và $t \in F^2$. Trong bản đồ $z \ne 0$, ánh xạ này là ánh xạ afin $x \mapsto Mx + t$.
@@ -38,7 +41,7 @@ với $M \in \mathrm{GL}_2(F)$ và $t \in F^2$. Trong bản đồ $z \ne 0$, án
 
 Các ma trận khác nhau có thể cho cùng một ánh xạ. Ma trận $\lambda I$ với $\lambda \ne 0$ biến $v$ thành $\lambda v$, nên $f_{\lambda I}$ là ánh xạ đồng nhất.
 
-::: proposition prop:pmap-pgl-kernel (Các ma trận cho cùng một ánh xạ)
+::: proposition prop:pmap-pgl-kernel (Các ma trận cho cùng một ánh xạ) {lean="none: thư viện này có tâm của nhóm tuyến tính tổng quát, nhưng không có phát biểu này"}
 Cho $\dim V \ge 2$. Khi đó $f_A = f_B$ khi và chỉ khi $B = \lambda A$ với một $\lambda \ne 0$ nào đó trong $F$.
 :::
 
@@ -50,6 +53,9 @@ và tính độc lập cho $c_u = c_{u + w} = c_w$. Vậy mọi $c_v$ đều b�
 
 ::: definition def:pmap-pgl (Nhóm tuyến tính xạ ảnh)
 **Nhóm tuyến tính xạ ảnh** $\mathrm{PGL}(V)$ là thương của $\mathrm{GL}(V)$ theo nhóm con chuẩn tắc $\{\lambda I : \lambda \ne 0\}$. Ta viết $\mathrm{PGL}_{n+1}(F)$ thay cho $\mathrm{PGL}(F^{n+1})$.
+:::
+
+::: lean def:pmap-pgl
 :::
 
 Ánh xạ $A \mapsto f_A$ là một đồng cấu từ $\mathrm{GL}(V)$ lên nhóm các phép biến đổi xạ ảnh của $\mathbf{P}(V)$. Theo @prop:pmap-pgl-kernel, hạt nhân của nó là nhóm các ma trận vô hướng. Theo định lý đẳng cấu thứ nhất (@thm:hom-first-isomorphism), nhóm các phép biến đổi xạ ảnh đẳng cấu với $\mathrm{PGL}(V)$. Vậy ta xem một phần tử của $\mathrm{PGL}_3(F)$ như một ma trận được xác định sai khác một thừa số khác không, giống như tọa độ của một điểm.
@@ -64,6 +70,9 @@ Một phép biến đổi xạ ảnh giữ nguyên đường thẳng. Ta đặt 
 
 ::: definition def:pmap-collineation (Phép cộng tuyến)
 Một **phép cộng tuyến** của một mặt phẳng xạ ảnh là một song ánh của tập điểm của nó biến mỗi đường thẳng thành một đường thẳng.
+:::
+
+::: lean def:pmap-collineation
 :::
 
 Mọi phép biến đổi xạ ảnh của $\mathbf{P}^2(F)$ đều là một phép cộng tuyến. Điều ngược lại không đúng với một số trường. Trên $\mathbf{P}^2(\mathbb{C})$, ánh xạ $[x : y : z] \mapsto [\bar{x} : \bar{y} : \bar{z}]$ là một phép cộng tuyến, vì liên hợp của một đường thẳng $ax + by + cz = 0$ là đường thẳng $\bar{a}x + \bar{b}y + \bar{c}z = 0$. Nó không phải là ánh xạ xạ ảnh (@exr:pmap-conjugation). @sec:pmap-frames chỉ ra rằng trên $\mathbb{R}$ điều ngược lại đúng.

@@ -8,6 +8,9 @@ A lock on a bicycle has three wheels, each with the digits 0 to 9. A setting of 
 Let $A$ be a finite set, the [alphabet]{.idx}, and let $k \ge 0$ be an integer. A **word** of length $k$ over $A$ is a list $(a_1, a_2, \dots, a_k)$ of elements of $A$, written $a_1a_2 \cdots a_k$. The set of these words is $A^k$. For $k = 0$ there is one word, the [empty word]{.idx}.
 :::
 
+::: lean def:word
+:::
+
 The settings of the lock are the words of length 3 over $\{0, 1, \dots, 9\}$. The [binary words]{.idx} of length 3 are the words over $\{0, 1\}$: 000, 001, 010, 011, 100, 101, 110, 111. A strand of DNA is a word over $\{\mathrm{A}, \mathrm{C}, \mathrm{G}, \mathrm{T}\}$. A non-example: the set $\{0, 4, 7\}$ is not a word, since it has no order, and $\{0, 4, 7\} = \{7, 4, 0\}$.
 
 A word $a_1 \cdots a_k$ is the same thing as a function from $[k]$ to $A$, namely $i \mapsto a_i$, as F1 Chapter 5 reads a sequence. So counting words is a case of counting functions.
@@ -53,6 +56,9 @@ Let $A$ be a finite set with $n$ elements. Its [[power-set|power set]] $\mathcal
 The map $S \mapsto \chi_S$ sends each subset of $A$ to a function from $A$ to $\{0, 1\}$. It is a bijection. Its inverse sends a function $g \colon A \to \{0, 1\}$ to the subset $\{x \in A : g(x) = 1\}$, and the two maps undo each other: the subset of $\chi_S$ is $S$, and the indicator of $\{x : g(x) = 1\}$ is $g$. By @thm:count-functions there are $2^n$ functions from $A$ to $\{0, 1\}$, so $\lvert \mathcal{P}(A) \rvert = 2^n$ by @prop:cnt-same-size.
 :::
 
+::: lean thm:count-subsets
+:::
+
 Conditions on the subsets often turn into fixed places of the word. The subsets of $[10]$ that contain 1 and do not contain 2 have the words that start with 10. The other 8 places are free, so there are $2^8 = 256$ such subsets.
 
 ## Listing them with a program
@@ -64,6 +70,9 @@ The proof of @thm:count-subsets is also a method to list the subsets. Run throug
 2. $\quad S \gets \varnothing$
 3. $\quad$ for $i$ from 0 to $n - 1$: if bit $i$ of $\mathit{mask}$ is 1, add $i + 1$ to $S$
 4. $\quad$ output $S$
+:::
+
+::: lean alg:enumerate-subsets
 :::
 
 ```go file=examples/D1/enumerate/enumerate.go region=subsets
@@ -86,6 +95,9 @@ For the words over an alphabet with $m$ letters, think of an odometer with $k$ w
 3. $\quad$ output the word on the wheels
 4. $\quad$ from the right, turn each wheel that shows the last letter back to the first letter
 5. $\quad$ if no wheel is left, stop; otherwise move the next wheel on by one letter
+:::
+
+::: lean alg:cnt-enumerate-words
 :::
 
 ```go file=examples/D1/enumerate/enumerate.go region=words

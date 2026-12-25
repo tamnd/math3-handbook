@@ -13,6 +13,9 @@ the maximum over all nonempty sets $J \subseteq [n]$. The **linear discrepancy**
 $$ \operatorname{lindisc}(\mathcal{S}) = \max_{w \in [-1, 1]^n} \; \min_{x \in \{-1, 1\}^n} \; \max_i \Bigl\lvert \sum_{j \in S_i} (x_j - w_j) \Bigr\rvert . $$ {#eq:dsc-lindisc}
 :::
 
+::: lean def:dsc-hereditary
+:::
+
 The maximum over $w$ exists: the minimum over the finitely many $x$ is a continuous function of $w$ on the closed cube $[-1, 1]^n$.
 
 The linear discrepancy asks how well we can round a vector $w$ with entries in $[-1, 1]$ to a vector of signs, with a small error on every set. The choice $w = 0$ gives $\operatorname{disc}(\mathcal{S}) \le \operatorname{lindisc}(\mathcal{S})$, and $J = [n]$ gives $\operatorname{disc}(\mathcal{S}) \le \operatorname{herdisc}(\mathcal{S})$. In the example above, $\operatorname{disc} = 0$ but $\operatorname{herdisc}$ is at least the discrepancy of the old system.
@@ -25,7 +28,7 @@ Let $\mathcal{S}$ be the intervals of $[n]$ of @ex:dsc-intervals, and let $J = \
 
 Lovász, Spencer and Vesztergombi proved that a small hereditary discrepancy gives a good rounding of every vector [@lovaszspencervesztergombi1986]. The proof rounds one binary digit at a time.
 
-::: theorem thm:dsc-lindisc (Lovász, Spencer and Vesztergombi)
+::: theorem thm:dsc-lindisc (Lovász, Spencer and Vesztergombi) {lean="none: a rounding argument over binary digits; the proof is long"}
 Every set system $\mathcal{S}$ on $[n]$, with $n, m \ge 1$, has $\operatorname{lindisc}(\mathcal{S}) \le 2 \operatorname{herdisc}(\mathcal{S})$.
 :::
 
@@ -47,7 +50,7 @@ For the intervals of @ex:dsc-herdisc-intervals the theorem gives $\operatorname{
 
 An arithmetic progression in $[n]$ is a set $\{a, a + d, \dots, a + (k - 1) d\} \subseteq [n]$ with $k \ge 1$ and $d \ge 1$. Let $\mathcal{P}_n$ be the system of all arithmetic progressions in $[n]$, each set listed once.
 
-::: proposition prop:dsc-progressions (Progressions and a random coloring)
+::: proposition prop:dsc-progressions (Progressions and a random coloring) {lean="none: rests on thm:dsc-random"}
 For each $n \ge 1$ the system $\mathcal{P}_n$ has at most $n^3$ sets, and $\operatorname{disc}(\mathcal{P}_n) \le \sqrt{6 n \ln(2n)}$.
 :::
 
@@ -63,7 +66,7 @@ A uniform random coloring of $[64]$ (seed 3), with dark cells for $+1$ and light
 
 A random coloring is far from the truth here. Roth proved a lower bound of a smaller order.
 
-::: proposition prop:dsc-roth (Roth)
+::: proposition prop:dsc-roth (Roth) {lean="none: Roth's lower bound uses Fourier analysis; the proof is long"}
 There is a constant $c > 0$ such that $\operatorname{disc}(\mathcal{P}_n) \ge c \, n^{1/4}$ for every $n \ge 1$.
 :::
 

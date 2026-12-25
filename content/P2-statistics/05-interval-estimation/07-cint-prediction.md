@@ -9,6 +9,9 @@ Let $X_1, \ldots, X_n, X_{n+1}$ be i.i.d. with the law $P_\theta$, where $X_{n+1
 $$ P_\theta(L \le X_{n+1} \le U) \ge 1 - \alpha \quad \text{for every } \theta . $$
 :::
 
+::: lean def:cint-prediction-interval
+:::
+
 Both $[L, U]$ and $X_{n+1}$ are random. The probability counts two sources of error: the error in the estimates of the law, and the scatter of the new value about its mean.
 
 ::: proposition prop:cint-prediction (The normal prediction interval)
@@ -21,6 +24,9 @@ is a prediction interval for $X_{n+1}$ with the exact level $1 - \alpha$.
 The new value $X_{n+1}$ is independent of $(\bar X_n, S_n^2)$, and $\bar X_n$ is independent of $S_n^2$ (@thm:sdist-normal-sample). So $X_{n+1} - \bar X_n$ is normal with the mean 0 and the variance $\sigma^2 (1 + \frac1n)$, and it is independent of $\frac{(n-1)S_n^2}{\sigma^2} \sim \chi^2(n - 1)$. By @def:sdist-t,
 $$ \frac{X_{n+1} - \bar X_n}{S_n \sqrt{1 + 1/n}} \sim t(n - 1) , $$
 for every $\mu$ and $\sigma$. The event $|\,\cdot\,| \le t_{n-1,\alpha/2}$ is the event in the statement, and its probability is $1 - \alpha$.
+:::
+
+::: lean prop:cint-prediction
 :::
 
 ::: example ex:cint-sleep-prediction (A new patient)
@@ -50,6 +56,9 @@ Before a study, we can choose $n$ so that the interval has a chosen half width $
 
 ::: proof
 Part 1 is the inequality $z_{\alpha/2} \frac{\sigma}{\sqrt n} \le E$, solved for $n$. For part 2, $\hat p(1 - \hat p) \le \frac14$ for every $\hat p \in [0, 1]$, with equality at $\frac12$, so the half width is at most $\frac{z_{\alpha/2}}{2\sqrt n}$, and part 1 with $\sigma = \frac12$ applies.
+:::
+
+::: lean prop:cint-sample-size
 :::
 
 ::: example ex:cint-poll (A poll and a battery test)

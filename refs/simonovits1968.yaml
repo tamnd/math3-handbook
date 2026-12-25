@@ -1,0 +1,9 @@
+key: simonovits1968
+type: incollection
+authors: [M. Simonovits]
+title: A method for solving extremal problems in graph theory, stability problems
+booktitle: Theory of Graphs, Proceedings of the Colloquium held at Tihany, Hungary, 1966
+year: 1968
+pages: 279-319
+open: false
+note: Proves the stability theorem and uses it to find exact extremal graphs.

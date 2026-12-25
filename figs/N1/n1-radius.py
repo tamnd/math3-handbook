@@ -29,9 +29,10 @@ for name, c, left, right in ROWS:
         v = [partial(c, x, n) for n in (2000, 2001, 4000)]
         assert (max(v) - min(v) < 1e-3) == ok, (name, x)
 
-ALT = ("Four horizontal number lines from -2 to 2, one for each series, labelled on the left. On each line the part "
-       "between -1 and 1 is thick. At -1 and 1 there are small circles: on the first line both are open, on the "
-       "second the circle at -1 is filled, on the third the circle at 1 is filled, and on the fourth both are filled.")
+ALT = ("Four horizontal number lines from -2 to 2, one for each of the series with the terms x^n, x^n/n, (-1)^(n+1) "
+       "x^n/n and x^n/n^2, from top to bottom. On each line the part between -1 and 1 is thick. At -1 and 1 there "
+       "are small circles: on the first line both are open, on the second the circle at -1 is filled, on the third "
+       "the circle at 1 is filled, and on the fourth both are filled.")
 
 
 @figure("n1-radius", size=(FULL, 1.5), alt=ALT)

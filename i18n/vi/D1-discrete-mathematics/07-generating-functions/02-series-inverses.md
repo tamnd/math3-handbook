@@ -1,7 +1,7 @@
 ---
 title: Chuỗi hình học và các họ hàng của nó
 source: content/D1-discrete-mathematics/07-generating-functions/02-series-inverses.md
-source_hash: "6d93895d"
+source_hash: "94a32487"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $$ b_n = -\frac{1}{a_0} \sum_{k=1}^{n} a_k b_{n-k} . $$ {#eq:gf-inverse}
 Hệ số tự do của $A(x) B(x)$ là $a_0 b_0$, nên một nghịch đảo cần $a_0 b_0 = 1$, và $a_0 \ne 0$. Cho $a_0 \ne 0$. Phương trình $A(x) B(x) = 1$ nói rằng $a_0 b_0 = 1$ và $\sum_{k=0}^{n} a_k b_{n-k} = 0$ với $n \ge 1$. Phương trình thứ hai là $a_0 b_n = -\sum_{k=1}^n a_k b_{n-k}$. Vậy các phương trình xác định $b_0, b_1, b_2, \dots$ lần lượt từng số, như trong @eq:gf-inverse, và chuỗi tạo từ các số này là một nghịch đảo. Nếu $B$ và $B^*$ là hai nghịch đảo thì $B = B (A B^*) = (B A) B^* = B^*$ theo @prop:convolution-product.
 :::
 
+::: lean prop:gf-inverse
+:::
+
 Ta viết nghịch đảo là $\frac{1}{A(x)}$, và viết $\frac{B(x)}{A(x)}$ cho $B(x) \cdot \frac{1}{A(x)}$. Với ký hiệu này, các phân thức của chuỗi lũy thừa hình thức tuân theo các quy tắc của phân số, miễn là mỗi mẫu số có hệ số tự do khác 0. Chẳng hạn $\frac{1}{A(x) B(x)} = \frac{1}{A(x)} \cdot \frac{1}{B(x)}$, vì tích của vế phải với $A(x) B(x)$ bằng 1. Chuỗi hình học bây giờ có dạng
 $$ \frac{1}{1 - cx} = \sum_{n \ge 0} c^n x^n . $$ {#eq:gf-geometric}
 
@@ -61,6 +64,9 @@ $$ \frac{1}{(1 - cx)^k} = \sum_{n \ge 0} \binom{n + k - 1}{k - 1} c^n x^n . $$ {
 
 ::: proof
 Trước hết lấy $c = 1$. Theo @prop:convolution-product, hệ số của $x^n$ trong tích của $k$ bản sao của $\sum_{e \ge 0} x^e$ là số các bộ $(e_1, \dots, e_k)$ số nguyên $e_i \ge 0$ với $e_1 + \dots + e_k = n$. Theo sao và vạch (@thm:stars-and-bars), số này là $\binom{n + k - 1}{k - 1}$. Với $c$ tổng quát, thay $cx$ vào chỗ $x$.
+:::
+
+::: lean prop:gf-negative-powers
 :::
 
 Với $k = 2$, công thức có dạng $\frac{1}{(1 - x)^2} = \sum (n + 1) x^n$. Đạo hàm cho cùng kết quả: theo @prop:gf-derivative, đạo hàm của $(1 - x) \cdot \frac{1}{1 - x} = 1$ là $-\frac{1}{1 - x} + (1 - x) \bigl( \frac{1}{1 - x} \bigr)' = 0$, nên $\bigl( \frac{1}{1 - x} \bigr)' = \frac{1}{(1 - x)^2}$, và đạo hàm của $\sum x^n$ là $\sum (n + 1) x^n$.

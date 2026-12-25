@@ -1,7 +1,7 @@
 ---
 title: Tính toán trong K(α)
 source: content/A5-galois-theory/01-field-extensions/05-fext-compute.md
-source_hash: "e176bd08"
+source_hash: "367c476c"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ Cho $L/K$ là một mở rộng hữu hạn và $\alpha \in L$. Khi đó $\alpha
 Với $f \in K[x]$, toán tử $f(\mu_\alpha)$ là $\mu_{f(\alpha)}$, vì $\mu_\alpha^k = \mu_{\alpha^k}$ và ánh xạ $\beta \mapsto \mu_\beta$ là $K$-tuyến tính. Mà $\mu_{f(\alpha)}$ gửi $1$ tới $f(\alpha)$, nên nó bằng không khi và chỉ khi $f(\alpha) = 0$. Vậy các đa thức triệt tiêu toán tử là các đa thức có nghiệm $\alpha$. Toán tử có một đa thức tối tiểu khác không vì $L$ hữu hạn chiều, nên $\alpha$ đại số và hai phần tử sinh monic trùng nhau. Trên $K(\alpha)$, vectơ $1$ có các ảnh $\alpha, \alpha^2, \dots$ qua $\mu_\alpha$, nên $1$ sinh ra $K(\alpha)$ như một không gian con cyclic, và ma trận trong cơ sở $1, \alpha, \dots, \alpha^{n-1}$ là $C(m_\alpha)$ theo A2, @thm:rcf-cyclic-companion.
 :::
 
+::: lean prop:fext-operator-minpoly
+:::
+
 Với $\theta = \sqrt[3]{2}$, ảnh của $1, \theta, \theta^2$ là $\theta, \theta^2, 2$ (@fig:fext-companion), nên
 $$ \mu_\theta = \begin{pmatrix} 0 & 0 & 2 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \qquad \det(xI - \mu_\theta) = x^3 - 2 . $$
 
@@ -101,6 +104,9 @@ Phép nhân với $\theta = \sqrt[3]{2}$ trên cơ sở $1, \theta, \theta^2$ c�
 
 ::: definition def:fext-norm-trace (Chuẩn của mở rộng và vết của mở rộng)
 Cho $L/K$ là một mở rộng hữu hạn và $\beta \in L$. **Chuẩn của mở rộng** tại $\beta$ là $N_{L/K}(\beta) = \det \mu_\beta$, và **vết của mở rộng** tại $\beta$ là $\operatorname{Tr}_{L/K}(\beta) = \operatorname{tr} \mu_\beta$. Ta cũng gọi $N_{L/K}$ là chuẩn từ $L$ xuống $K$.
+:::
+
+::: lean def:fext-norm-trace
 :::
 
 Định thức và vết không phụ thuộc vào cơ sở, nên chuẩn và vết được định nghĩa tốt, và chúng nằm trong $K$. Khi các trường đã rõ, ta viết $N$ và $\operatorname{Tr}$.
@@ -118,7 +124,10 @@ Cho $L/K$ là một mở rộng hữu hạn bậc $n$, cho $\beta, \gamma \in L$
 1. $\mu_{\beta\gamma} = \mu_\beta \circ \mu_\gamma$ và $\mu_{\beta + \gamma} = \mu_\beta + \mu_\gamma$. Định thức có tính nhân và vết có tính cộng.
 2. $\mu_c$ là $c$ lần ánh xạ đồng nhất của một không gian có số chiều $n$.
 3. Nếu $\beta \neq 0$, thì $\mu_{\beta^{-1}}$ là một nghịch đảo của $\mu_\beta$, nên $\det \mu_\beta \neq 0$. Và $\mu_0 = 0$.
-4. Theo @prop:fext-operator-minpoly, đa thức đặc trưng $\det(xI - \mu_\alpha)$ là $m_\alpha$. Số hạng tự do của nó là $\det(-\mu_\alpha) = (-1)^n N(\alpha)$, và hệ số của $x^{n-1}$ của nó là $-\operatorname{tr} \mu_\alpha$.
+4. Theo @prop:fext-operator-minpoly, đa thức đặc trưng $\det(xI - \mu_\alpha)$ là $m_\alpha$. Hạng tử tự do của nó là $\det(-\mu_\alpha) = (-1)^n N(\alpha)$, và hệ số của $x^{n-1}$ của nó là $-\operatorname{tr} \mu_\alpha$.
+:::
+
+::: lean prop:fext-norm-multiplicative
 :::
 
 ::: example ex:fext-norms (Chuẩn và vết)

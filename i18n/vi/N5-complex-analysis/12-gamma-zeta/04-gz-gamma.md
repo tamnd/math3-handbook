@@ -1,7 +1,7 @@
 ---
 title: Hàm gamma
 source: content/N5-complex-analysis/12-gamma-zeta/04-gz-gamma.md
-source_hash: "1542ad5a"
+source_hash: "d682aea7"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Vậy $\Gamma$ là một [[meromorphic-function|hàm phân hình]] trên $\mathb
 
 ::: proof
 Theo @eq:gz-gamma-shift, $(z + n) \Gamma(z) = \frac{\Gamma(z + n + 1)}{z (z + 1) \cdots (z + n - 1)}$ gần $-n$. Vế phải chỉnh hình tại $-n$, với giá trị $\frac{\Gamma(1)}{(-n)(-n + 1) \cdots (-1)} = \frac{(-1)^n}{n!}$. Giá trị này khác $0$, nên cực điểm là đơn, và thặng dư suy ra từ @prop:res-simple-pole.
+:::
+
+::: lean prop:gz-gamma-residues
 :::
 
 ## Hình ảnh của hàm gamma

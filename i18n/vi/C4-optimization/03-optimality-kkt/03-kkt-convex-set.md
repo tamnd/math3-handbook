@@ -1,26 +1,26 @@
 ---
 title: "Cực tiểu hóa trên một tập lồi"
 source: content/C4-optimization/03-optimality-kkt/03-kkt-convex-set.md
-source_hash: "a72e0fdd"
+source_hash: "6a78f33c"
 translator: agent
 reviewed_by: ""
 ---
 
 Trước khi các ràng buộc được viết thành các hàm, hãy xét một tập chấp nhận được $C$ như một tổng thể. Tại một điểm cực tiểu trên biên, gradient không nhất thiết bằng không. Điều đúng là $f$ không giảm theo hướng nào ở lại trong $C$. Mục này làm chính xác khái niệm hướng đó.
 
-## Nón tiếp tuyến và nón pháp tuyến
+## Nón tiếp xúc và nón pháp tuyến
 
-::: definition def:kkt-tangent-cone (Nón tiếp tuyến)
-Cho $C \subseteq \mathbb{R}^n$ và $x \in C$. Một vectơ $d$ là một **hướng tiếp tuyến** của $C$ tại $x$ nếu có các điểm $x_k \in C$ và các số $t_k > 0$ với $x_k \to x$, $t_k \to 0$ và $(x_k - x)/t_k \to d$. Tập $T_C(x)$ của các vectơ này là **nón tiếp tuyến** của $C$ tại $x$.
+::: definition def:kkt-tangent-cone (Nón tiếp xúc)
+Cho $C \subseteq \mathbb{R}^n$ và $x \in C$. Một vectơ $d$ là một **hướng tiếp tuyến** của $C$ tại $x$ nếu có các điểm $x_k \in C$ và các số $t_k > 0$ với $x_k \to x$, $t_k \to 0$ và $(x_k - x)/t_k \to d$. Tập $T_C(x)$ của các vectơ này là **nón tiếp xúc** của $C$ tại $x$.
 :::
 
 Vectơ $0$ luôn là tiếp tuyến, với $x_k = x$. Nếu $d$ là tiếp tuyến, thì $s d$ cũng vậy với $s > 0$: thay $t_k$ bằng $t_k / s$. Vậy $T_C(x)$ là một nón. Nó cũng đóng. Cho $d^{(l)} \in T_C(x)$ dần tới $d$. Với mỗi $l$, chọn $k_l$ sao cho $t_{k_l} < \frac1l$ và $\lVert d^{(l)}_{k_l} - d^{(l)} \rVert < \frac1l$, trong đó $t_k$ và $d_k$ thuộc về $d^{(l)}$. Các bước và các hướng này cho thấy $d$ là tiếp tuyến. Tại một điểm trong của $C$, nón là toàn bộ $\mathbb{R}^n$. Tại một điểm của một đường cong trơn, nón là đường tiếp tuyến, và tại một điểm trên biên của một miền trơn, nón là một nửa không gian. @fig:kkt-tangent-cone cho thấy trường hợp thứ nhất và thứ ba với miền mở đầu, cùng một trường hợp mới tại góc.
 
 ::: figure fig:kkt-tangent-cone {fig=c4-kkt-tangent-cone width=0.75}
-Các nón tiếp tuyến của miền @eq:kkt-running tại ba điểm, mỗi nón được tô màu tại điểm của nó. Tại điểm trong $(-1, -\frac12)$, nón là cả mặt phẳng. Tại $(-1, -2)$ trên đường tròn, nón là nửa mặt phẳng phía trên đường tiếp tuyến, và tại góc $(2, 1)$, nón là phần nằm giữa tiếp tuyến của đường tròn và đường thẳng $y = 1$.
+Các nón tiếp xúc của miền @eq:kkt-running tại ba điểm, mỗi nón được tô màu tại điểm của nó. Tại điểm trong $(-1, -\frac12)$, nón là cả mặt phẳng. Tại $(-1, -2)$ trên đường tròn, nón là nửa mặt phẳng phía trên đường tiếp tuyến, và tại góc $(2, 1)$, nón là phần nằm giữa tiếp tuyến của đường tròn và đường thẳng $y = 1$.
 :::
 
-Với một tập lồi, nón tiếp tuyến có một mô tả đơn giản. Cho $C$ lồi và $x \in C$. Với $y \in C$, các điểm $x_k = x + \frac1k (y - x)$ nằm trong $C$, nên $y - x$ là tiếp tuyến với $t_k = \frac1k$. Vì $T_C(x)$ là một nón đóng, nó chứa bao đóng của nón gồm các vectơ $s(y - x)$ với $y \in C$ và $s \ge 0$. Ngược lại, mỗi thương $(x_k - x)/t_k$ nằm trong nón đó, nên giới hạn của nó nằm trong bao đóng. Vậy
+Với một tập lồi, nón tiếp xúc có một mô tả đơn giản. Cho $C$ lồi và $x \in C$. Với $y \in C$, các điểm $x_k = x + \frac1k (y - x)$ nằm trong $C$, nên $y - x$ là tiếp tuyến với $t_k = \frac1k$. Vì $T_C(x)$ là một nón đóng, nó chứa bao đóng của nón gồm các vectơ $s(y - x)$ với $y \in C$ và $s \ge 0$. Ngược lại, mỗi thương $(x_k - x)/t_k$ nằm trong nón đó, nên giới hạn của nó nằm trong bao đóng. Vậy
 $$ T_C(x) = \overline{ \{ s (y - x) : y \in C , \ s \ge 0 \} } \qquad \text{với tập lồi } C . $$ {#eq:kkt-tangent-convex}
 
 ::: definition def:kkt-normal-cone (Nón pháp tuyến)
@@ -31,10 +31,10 @@ $$ N_C(x) = \{ g \in \mathbb{R}^n : \langle g, y - x \rangle \le 0 \text{ với 
 Đây là tập @eq:cvxf-normal-cone của Chương 2, ở đó nó xuất hiện như dưới vi phân của hàm chỉ. Một vectơ $g$ là pháp tuyến tại $x$ khi $x$ cực đại hóa hàm tuyến tính $\langle g, \cdot \rangle$ trên $C$. Theo @eq:kkt-tangent-convex, $g \in N_C(x)$ khi và chỉ khi $\langle g, d \rangle \le 0$ với mọi $d \in T_C(x)$. Theo ngôn ngữ của Chương 1, $N_C(x) = -T_C(x)^*$, là đối của nón đối ngẫu (@def:cvxs-dual-cone). Nón pháp tuyến là một nón lồi đóng. Nó là $\{ 0 \}$ tại một điểm trong, và nó lớn dần khi biên càng nhọn, như trong @fig:kkt-normal-cone.
 
 ::: figure fig:kkt-normal-cone {fig=c4-kkt-normal-cone width=0.7}
-Các nón pháp tuyến của một ngũ giác, được vẽ tại các điểm của chúng. Tại một điểm nằm trong một cạnh, nón là tia theo pháp tuyến ngoài của cạnh. Tại một đỉnh, nón là hình quạt được tô màu nằm giữa các pháp tuyến của hai cạnh gặp nhau ở đó. Các hình quạt và các dải do các tia của các cạnh quét ra phủ kín mặt phẳng bên ngoài ngũ giác, vì mỗi điểm $z$ bên ngoài nằm trong $x + N_C(x)$ với hình chiếu $x = P_C(z)$ của nó.
+Các nón pháp tuyến của một ngũ giác, được vẽ tại các điểm của chúng. Tại một điểm nằm trong một cạnh, nón là tia theo pháp tuyến hướng ra ngoài của cạnh. Tại một đỉnh, nón là hình quạt được tô màu nằm giữa các pháp tuyến của hai cạnh gặp nhau ở đó. Các hình quạt và các dải do các tia của các cạnh quét ra phủ kín mặt phẳng bên ngoài ngũ giác, vì mỗi điểm $z$ bên ngoài nằm trong $x + N_C(x)$ với hình chiếu $x = P_C(z)$ của nó.
 :::
 
-::: proposition prop:kkt-normal-cone-examples (Ba nón pháp tuyến)
+::: proposition prop:kkt-normal-cone-examples (Ba nón pháp tuyến) {lean="none: ba phép tính nón pháp tuyến không có trong Mathlib và cần các lập luận tọa độ dài"}
 1. Với hộp $C = \{ x : l \le x \le u \}$ với $l_i < u_i$, một vectơ $g$ thuộc $N_C(x)$ khi và chỉ khi $g_i \le 0$ ở những chỗ $x_i = l_i$, $g_i \ge 0$ ở những chỗ $x_i = u_i$, và $g_i = 0$ ở những chỗ $l_i < x_i < u_i$.
 2. Với quả cầu $C = \{ x : \lVert x \rVert \le r \}$ và $\lVert x \rVert = r$, $N_C(x) = \{ s x : s \ge 0 \}$.
 3. Với đơn hình chuẩn $\Delta_n$, một vectơ $g$ thuộc $N_{\Delta_n}(x)$ khi và chỉ khi có một số $s$ sao cho $g_i = s$ ở những chỗ $x_i > 0$ và $g_i \le s$ ở những chỗ $x_i = 0$.

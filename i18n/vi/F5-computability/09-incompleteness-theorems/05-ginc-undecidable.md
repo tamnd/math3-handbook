@@ -1,18 +1,18 @@
 ---
 title: Các lý thuyết không quyết định được
 source: content/F5-computability/09-incompleteness-theorems/05-ginc-undecidable.md
-source_hash: "5ca0c11e"
+source_hash: "60ac0627"
 translator: agent
 reviewed_by: ""
 ---
 
 @thm:ginc-undecidable nói về các lý thuyết chứa $\mathsf{Q}$. Mục này mang tính không quyết định được đi xa hơn: tới các lý thuyết chỉ cần phi mâu thuẫn với $\mathsf{Q}$, và qua các phép diễn giải tới các số nguyên và các số hữu tỉ.
 
-::: definition def:ginc-essentially-undecidable (Lý thuyết không quyết định được)
+::: definition def:ginc-essentially-undecidable (Lý thuyết không quyết định được) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 Một lý thuyết $T$ là **không quyết định được** khi tập các định lý của nó không quyết định được. Một lý thuyết phi mâu thuẫn $T$ là **không quyết định được một cách cốt yếu** khi mọi lý thuyết phi mâu thuẫn $T' \supseteq T$ trong cùng ngôn ngữ đều không quyết định được.
 :::
 
-::: proposition prop:ginc-q-essentially ($\mathsf{Q}$ không quyết định được một cách cốt yếu)
+::: proposition prop:ginc-q-essentially ($\mathsf{Q}$ không quyết định được một cách cốt yếu) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 $\mathsf{Q}$ không quyết định được một cách cốt yếu. Hơn nữa, mọi lý thuyết $T$ trong $\mathcal{L}_A$ sao cho $T \cup \mathsf{Q}$ phi mâu thuẫn đều không quyết định được. Đặc biệt, tập các câu hằng đúng của $\mathcal{L}_A$ không quyết định được.
 :::
 
@@ -26,7 +26,7 @@ Khẳng định cuối là định lý Church (@thm:rice-church) cho ngôn ngữ
 
 Một phép diễn giải $\mathfrak{N}$ trong một cấu trúc $\mathfrak{A}$ (@def:dfn-interpretation) dịch mỗi câu $\sigma$ của $\mathcal{L}_A$ thành một câu $\sigma^*$ về $\mathfrak{A}$, và phép dịch này tính được. @prop:dfn-interpretation-transfer nói rằng $\mathfrak{N} \models \sigma$ khi và chỉ khi $\mathfrak{A} \models \sigma^*$.
 
-::: proposition prop:ginc-interpretation (Các phép diễn giải mang theo tính không quyết định được)
+::: proposition prop:ginc-interpretation (Các phép diễn giải mang theo tính không quyết định được) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất, cũng không có phép diễn giải một lý thuyết trong một lý thuyết khác"}
 Cho $\mathfrak{N}$ diễn giải được trong $\mathfrak{A}$. Khi đó mọi lý thuyết $T$ với $\mathfrak{A} \models T$ đều không quyết định được. Đặc biệt, $\operatorname{Th}(\mathfrak{A})$ không quyết định được.
 :::
 
@@ -39,7 +39,7 @@ Theo định lý bốn bình phương của Lagrange, các số tự nhiên chí
 - $\operatorname{Th}(\mathbb{Z}, +, \cdot)$ không quyết định được.
 - Lý thuyết các vành giao hoán không quyết định được, vì $\mathbb{Z}$ là một mô hình của nó.
 
-::: proposition prop:ginc-robinson-q (J. Robinson, phát biểu)
+::: proposition prop:ginc-robinson-q (J. Robinson, phát biểu) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Tập $\mathbb{Z}$ định nghĩa được trong trường $(\mathbb{Q}, +, \cdot)$. Do đó $\operatorname{Th}(\mathbb{Q}, +, \cdot)$ và lý thuyết các trường không quyết định được [@robinson1949].
 :::
 

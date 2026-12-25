@@ -1,7 +1,7 @@
 ---
 title: Vành không giao hoán
 source: content/A6-modules/09-length-krull-schmidt/02-flen-rings.md
-source_hash: "c0bd1b24"
+source_hash: "296580f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một vành $R$ là một môđun trái trên chính nó, và các môđun con c
 Một vành $R$ là *Noether trái* (*Artin trái*) khi $R$, xem như một môđun trái trên chính nó, là Noether (Artin). Nó là *Noether phải* (*Artin phải*) khi $R$, xem như một môđun phải trên chính nó, là Noether (Artin).
 :::
 
+::: lean def:flen-left-artinian
+:::
+
 Một $R$-môđun phải là một môđun trái trên vành đối $R^{\mathrm{op}}$ (@prop:lmod-right-is-left). Vậy @sec:flen-chains cũng áp dụng cho các môđun phải, và $R$ là Artin phải đúng khi $R^{\mathrm{op}}$ là Artin trái. Với một vành giao hoán, các iđêan trái và các iđêan phải chính là các iđêan, và cả hai điều kiện đều là các điều kiện của A4. Tổng quát, hai phía có thể khác nhau.
 
 ## Một vành chỉ Noether ở một phía
@@ -22,7 +25,7 @@ Cho $R$ là vành các ma trận
 $$ \begin{bmatrix} a & b \\ 0 & c \end{bmatrix} \qquad (a \in \mathbb{Z},\ b, c \in \mathbb{Q}) , $$
 với phép cộng và phép nhân thông thường. Tích của hai ma trận như vậy có các phần tử $aa'$, $ab' + bc'$ và $cc'$, nên nó lại thuộc $R$.
 
-::: proposition prop:flen-left-not-right (Chỉ Noether ở bên phải)
+::: proposition prop:flen-left-not-right (Chỉ Noether ở bên phải) {lean="none: chứng minh cần một mô tả các iđêan một phía của vành tam giác, một lập luận dài mà Lean chưa có"}
 Vành $R$ ở trên là Noether phải và không là Noether trái. Nó không là Artin trái cũng không là Artin phải.
 :::
 

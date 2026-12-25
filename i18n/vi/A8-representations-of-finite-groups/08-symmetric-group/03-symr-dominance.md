@@ -1,7 +1,7 @@
 ---
 title: "Thứ tự trội"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/03-symr-dominance.md
-source_hash: "93344fff"
+source_hash: "71c2d4da"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \mu_1 + \dots + \mu_i \ge \lambda_1 + \dots + \lambda_i \qquad \text{for all 
 Quan hệ này là **thứ tự trội**. Ta viết $\mu \triangleright \lambda$ khi $\mu \trianglerighteq \lambda$ và $\mu \ne \lambda$.
 :::
 
+::: lean def:symr-dominance
+:::
+
 Quan hệ này có tính phản xạ và bắc cầu. Nó phản đối xứng, vì các tổng riêng xác định các phần. Vậy nó là một thứ tự bộ phận. Phân hoạch $(n)$ trội hơn mọi phân hoạch khác, và mọi phân hoạch khác trội hơn $(1^n)$. Với $n \le 5$ hai phân hoạch bất kỳ đều so sánh được, nhưng với $n = 6$ các tổng riêng của $(4, 1, 1)$ là $4, 5, 6$ và các tổng riêng của $(3, 3)$ là $3, 6, 6$. Không phân hoạch nào trội hơn phân hoạch kia. Điều tương tự đúng với $(4, 1^{n - 4})$ và $(3, 3, 1^{n - 6})$, nên thứ tự này không toàn phần với $n \ge 6$. @fig:symr-dominance vẽ thứ tự này trên $11$ phân hoạch của $6$.
 
 ::: figure fig:symr-dominance {fig=a8-symr-dominance width=0.95}
@@ -22,7 +25,7 @@ Biểu đồ Hasse của thứ tự trội trên các phân hoạch của $6$, v
 
 Thứ tự từ điển mở rộng thứ tự trội. Thật vậy, cho $\mu \triangleright \lambda$, và cho $i$ là chỉ số đầu tiên với $\mu_i \ne \lambda_i$. Các tổng riêng trùng nhau trước $i$, và $\mu_1 + \dots + \mu_i \ge \lambda_1 + \dots + \lambda_i$, nên $\mu_i > \lambda_i$. Tính đối xứng của @fig:symr-dominance là kết quả tiếp theo.
 
-::: proposition prop:symr-dominance-transpose (Thứ tự trội và phép liên hợp)
+::: proposition prop:symr-dominance-transpose (Thứ tự trội và phép liên hợp) {lean="none: phát biểu là một sự kiện tổ hợp về các phân hoạch và các cách điền số, chứng minh của nó dài và được để lại cho một lượt sau"}
 Cho $\lambda$ và $\mu$ là các phân hoạch của $n$. Khi đó $\mu \trianglerighteq \lambda$ đúng khi $\lambda' \trianglerighteq \mu'$.
 :::
 
@@ -36,7 +39,7 @@ và điều tương tự đúng với $\mu$. Nếu $\mu \trianglerighteq \lambda
 
 Bổ đề dẫn dắt cả chương so sánh hai cách điền. @fig:symr-row-column vẽ trường hợp mà nó áp dụng được.
 
-::: lemma lem:symr-row-column (Hàng đối với cột)
+::: lemma lem:symr-row-column (Hàng đối với cột) {lean="none: phát biểu là một sự kiện tổ hợp về các phân hoạch và các cách điền số, chứng minh của nó dài và được để lại cho một lượt sau"}
 Cho $t$ là một cách điền của $\lambda$ và $s$ là một cách điền của $\mu$, cả hai bằng các số $1, \dots, n$. Giả sử rằng hai số cùng một hàng của $t$ không bao giờ nằm cùng một cột của $s$.
 
 1. Khi đó $\mu \trianglerighteq \lambda$.

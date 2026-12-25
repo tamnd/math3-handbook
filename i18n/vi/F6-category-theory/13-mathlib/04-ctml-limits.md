@@ -1,7 +1,7 @@
 ---
 title: Giới hạn trong Mathlib
 source: content/F6-category-theory/13-mathlib/04-ctml-limits.md
-source_hash: "b7844a95"
+source_hash: "fb0882ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Sự tồn tại của một giới hạn là một mệnh đề.
 Với một hàm tử `F : J ⥤ C`, mệnh đề `HasLimit F` nói rằng có một nón giới hạn của `F`. Trường của nó là `exists_limit : Nonempty (LimitCone F)`, trong đó một `LimitCone F` là một nón cùng với một hạng thức của `IsLimit`.
 :::
 
+::: lean def:ctml-has-limit
+:::
+
 Một chứng minh của một mệnh đề không mang dữ liệu, nên một chứng minh của `HasLimit F` không cho biết đó là giới hạn nào. Khi đó Mathlib chọn một giới hạn bằng tiên đề chọn: `getLimitCone F` là `Classical.choice HasLimit.exists_limit`. Đỉnh của nón được chọn là `limit F`, và các cạnh của nó là `limit.π F j`. Cấu xạ từ một nón `c` tới nó là `limit.lift F c : c.pt ⟶ limit F`. Bổ đề `limit.hom_ext` nói rằng hai cấu xạ `f f' : X ⟶ limit F` bằng nhau khi `f ≫ limit.π F j = f' ≫ limit.π F j` với mỗi `j`. Đó là phần tính duy nhất của tính chất phổ dụng trong @def:lim-limit, ở dạng mà một chứng minh sử dụng. @fig:ctml-limits đặt hai dạng này cạnh nhau.
 
 ::: figure fig:ctml-limits {fig=f6-ctml-limits width=0.95}
@@ -58,6 +61,9 @@ Cho `J : Type v` là một phạm trù, và cho `F : J ⥤ Type (max v u)` là m
 Với một nón `s` và một phần tử `v` của đỉnh của nó, cấu xạ nâng gửi `v` tới họ `j ↦ s.π.app j v`. Họ này tương thích nhờ tính tự nhiên của `s.π`, và cấu xạ nâng giao hoán với các cạnh theo định nghĩa của nó. Một cấu xạ `m` giao hoán với các cạnh thỏa `(m v) j = s.π.app j v` với mỗi `j`, nên `m` là cấu xạ nâng. Đây là chứng minh của @prop:lim-set, và định nghĩa của `Types.limitConeIsLimit` đi theo chứng minh đó.
 :::
 
+::: lean prop:ctml-types-limits
+:::
+
 Vũ trụ `max v u` cho phép hình dạng `J` nằm trong một vũ trụ thấp hơn vũ trụ của các kiểu trong biểu đồ. Với một thể hiện trong cùng tệp, phạm trù `Type u` có mọi giới hạn, và dòng `example : HasLimits (Type u) := inferInstance` kiểm tra điều đó. Sau đây là ba giới hạn của các kiểu.
 
 1. *Tích.* Với `X Y : Type u`, hàm tử `pair X Y` có phạm trù rời rạc trên hai vật làm hình dạng. Một lát cắt là một phần tử của `X` và một phần tử của `Y`, nên `(Types.limitCone (pair X Y)).pt` là một tích của `X` và `Y`.
@@ -74,7 +80,7 @@ structure IsPullback {P X Y Z : C} (fst : P ⟶ X) (snd : P ⟶ Y) (f : X ⟶ Z)
   isLimit' : Nonempty (IsLimit (PullbackCone.mk _ _ w))
 ```
 
-Phát biểu `IsPullback fst snd f g` nói rằng hình vuông giao hoán, qua `CommSq`, và nón của nó là một giới hạn. Trường `isLimit'` bọc dữ liệu `IsLimit` trong `Nonempty`, để `IsPullback` là một mệnh đề. Một phát biểu như vậy có thể được truyền đi và kết hợp, như trong bổ đề dán @prop:lim-pasting, mà không cần các lựa chọn mà dữ liệu mang theo.
+Phát biểu `IsPullback fst snd f g` nói rằng hình vuông giao hoán, qua `CommSq`, và nón của nó là một giới hạn. Trường `isLimit'` bọc dữ liệu `IsLimit` trong `Nonempty`, để `IsPullback` là một mệnh đề. Một phát biểu như vậy có thể được truyền đi và kết hợp, như trong bổ đề dán (@prop:lim-pasting), mà không cần các lựa chọn mà dữ liệu mang theo.
 
 ::: check chk:ctml-limits
 1. Trong `IsLimit t`, `HasLimit F` và `IsPullback fst snd f g`, những cái nào là mệnh đề?

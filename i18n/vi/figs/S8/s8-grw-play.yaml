@@ -4,3 +4,6 @@
 'step 3': 'bước 3'
 'Step 10:': 'Bước 10:'
 'how many tiles?': 'bao nhiêu viên gạch?'
+alt:
+  s8-grw-game: 'Bên trái: ba hình chữ L bằng gạch vuông, ghi bước 1, bước 2 và bước 3. Mỗi hình có một viên gạch góc màu sẫm, một nhánh màu nhạt đi lên và một nhánh màu nhạt sang phải, dài 1, 2 và 3 viên. Bên phải: một tấm thẻ ghi Bước 10: bao nhiêu viên gạch?'
+  s8-grw-practice: '(a) Bước 1 đến bước 3: các khung vuông bằng gạch bao quanh một lỗ trống. Lỗ trống là 1 ô, rồi 2 nhân 2 ô, rồi 3 nhân 3 ô, và khung rộng một viên gạch. (b) Bước 1 đến bước 3: các hàng 1, 2 và 3 ngôi nhà bằng que diêm, mỗi nhà là một hình vuông có mái hình tam giác; hai nhà cạnh nhau dùng chung một bức tường.'

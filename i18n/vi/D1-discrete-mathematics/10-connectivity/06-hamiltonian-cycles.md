@@ -1,7 +1,7 @@
 ---
 title: Chu trình Hamilton
 source: content/D1-discrete-mathematics/10-connectivity/06-hamiltonian-cycles.md
-source_hash: "fb8acf59"
+source_hash: "62841015"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Câu hỏi của Euler tìm một chuyến đi vòng dùng mỗi cạnh một l�
 
 ::: definition def:hamiltonian-cycle (Chu trình Hamilton)
 Một **chu trình Hamilton** của một đồ thị $G$ là một chu trình chứa mọi đỉnh của $G$. Một [đường đi Hamilton]{.idx} là một đường đi chứa mọi đỉnh. Một đồ thị có một chu trình Hamilton là một [đồ thị Hamilton]{.idx}.
+:::
+
+::: lean def:hamiltonian-cycle
 :::
 
 Năm 1857, Hamilton phát minh ra một trò chơi, trò chơi Icosian, trên các đỉnh của một khối mười hai mặt đều. Người chơi phải tìm một chuyến đi vòng theo các cạnh ghé qua cả 20 đỉnh. @fig:hamilton-dodecahedron cho thấy đồ thị này vẽ trên mặt phẳng và một lời giải. Các đồ thị $K_n$ và $C_n$ với $n \ge 3$ là đồ thị Hamilton. Siêu lập phương $Q_d$ với $d \ge 2$ cũng là đồ thị Hamilton, nhờ một danh sách các từ nhị phân trong đó hai từ liền nhau khác nhau ở một vị trí (@exr:conn-gray-code).
@@ -28,6 +31,9 @@ Cho $G$ là một đồ thị Hamilton và $S$ là một tập khác rỗng gồ
 
 ::: proof
 Cho $C$ là một chu trình Hamilton. Bỏ $k$ đỉnh của $S$ khỏi $C$. Chu trình vỡ thành nhiều nhất $k$ mảnh, mỗi mảnh là một đường đi hoặc rỗng, và các đường đi này chứa mọi đỉnh của $G - S$. Mỗi đường đi nằm trong một thành phần của $G - S$, nên có nhiều nhất $k$ thành phần.
+:::
+
+::: lean prop:conn-hamilton-components
 :::
 
 Vì vậy $K_{p,q}$ với $p < q$ không phải là đồ thị Hamilton: bỏ đi $p$ đỉnh của phía nhỏ hơn còn lại $q$ đỉnh cô lập. Một đồ thị hai phía có số đỉnh lẻ cũng không phải là đồ thị Hamilton, vì một chu trình đi xen kẽ giữa hai phía và có độ dài chẵn. Đồ thị Petersen không phải là đồ thị Hamilton, nhưng không phép kiểm tra nào ở trên chỉ ra được điều đó. @exr:conn-petersen-hamilton đưa ra một chứng minh bằng cách xét các trường hợp.

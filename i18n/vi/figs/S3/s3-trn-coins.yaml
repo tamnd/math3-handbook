@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-trn-coins.py in Vietnamese.
 '(a)~Kim': '(a)~Kim'
 '(b)~Ben': '(b)~Ben'
+alt:
+  s3-trn-coins: '(a) Kim: 5 đồng xu 10 xếp thành một hàng. (b) Ben: 10 đồng xu 5 xếp 2 hàng, mỗi hàng 5. Các đồng xu 10 to hơn một chút.'

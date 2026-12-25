@@ -1,7 +1,7 @@
 ---
 title: Căn bậc hai và giới hạn của các ánh xạ đơn ánh
 source: content/N5-complex-analysis/10-riemann-mapping/03-rmt-roots.md
-source_hash: "cda14824"
+source_hash: "c396e8e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $U$ là một miền đơn liên, và cho $f$ chỉnh hình trên $U$ và kh
 Căn $h$ tồn tại theo @cor:cint-log-simply-connected với $m = 2$. Cho $f$ đơn ánh. Nếu $h(z_1) = h(z_2)$ hoặc $h(z_1) = -h(z_2)$ thì $f(z_1) = h(z_1)^2 = h(z_2)^2 = f(z_2)$, nên $z_1 = z_2$. Trong trường hợp thứ hai điều này cho $h(z_1) = -h(z_1)$, nên $h(z_1) = 0$ và $f(z_1) = 0$, điều này bị loại trừ. Vậy $h$ đơn ánh, và không có giá trị nào của $h$ bằng đối của một giá trị khác.
 :::
 
+::: lean prop:rmt-square-root
+:::
+
 Khẳng định thứ hai là khẳng định hữu ích. Tập $h(U)$ mở theo định lý ánh xạ mở (@thm:argp-open-mapping), nên nó chứa một đĩa $D(h(a), \rho)$ với mỗi $a \in U$. Khi đó $-h(U)$ chứa $D(-h(a), \rho)$, và $h(U)$ tránh đĩa này. @fig:rmt-square-root cho thấy bức tranh với một miền có hình chữ C.
 
 ::: figure fig:rmt-square-root {fig=n5-rmt-square-root width=1}
@@ -30,7 +33,7 @@ Với một miền $U$ và một điểm $a \in U$, đặt
 $$ \mathcal{S}_a = \{ g \in H(U) : g \text{ đơn ánh}, \ g(U) \subseteq \mathbb{D}, \ g(a) = 0 \} . $$ {#eq:rmt-family}
 Đây là họ mà trong đó chứng minh định lý ánh xạ tìm ánh xạ của nó. Các phần tử của họ bị chặn bởi $1$, nên họ chuẩn tắc theo định lý Montel. Định lý tiếp theo tìm các giới hạn của họ.
 
-::: theorem thm:rmt-injective-limit (Các giới hạn trong họ)
+::: theorem thm:rmt-injective-limit (Các giới hạn trong họ) {lean="none: rests on cor:argp-univalent-limits"}
 Cho $U$ là một miền, $a \in U$, và cho $g_n \in \mathcal{S}_a$ hội tụ đều địa phương tới $g$. Khi đó hoặc $g \in \mathcal{S}_a$ hoặc $g$ là hằng số $0$. Vậy bao đóng của $\mathcal{S}_a$ trong $H(U)$ là $\mathcal{S}_a \cup \{ 0 \}$.
 :::
 

@@ -18,12 +18,18 @@ On a manifold we choose an orientation of each tangent space, and we want the ch
 Let $M$ be a smooth manifold of dimension $n \ge 1$, with or without boundary. A pointwise orientation of $M$ chooses an orientation of $T_pM$ for each $p \in M$. A chart $(U, x)$ is positive if its coordinate basis is positive at each point of $U$, and negative if it is negative at each point. The pointwise orientation is continuous if each point of $M$ lies in the domain of a chart that is positive or negative. An **orientation of a manifold** is a continuous pointwise orientation. A manifold is **orientable** if it has an orientation. An oriented manifold is a manifold with a chosen orientation.
 :::
 
+::: lean def:stk-orientation
+:::
+
 A $0$-manifold is a set of points, and an orientation of it is a choice of a sign at each point. If $M$ is connected and orientable, it has exactly two orientations. Indeed, two orientations agree on an open set and disagree on an open set, by the continuity, and one of these sets is empty. The opposite orientation of an oriented $M$ is written $-M$.
 
 Charts give a second description. Two positive charts $(U, x)$ and $(V, y)$ change the positive basis $(\partial / \partial x^i)$ into the positive basis $(\partial / \partial y^j)$ by the Jacobian matrix of the transition $y \circ x^{-1}$. So the [[jacobian-determinant|Jacobian determinant]] of the transition is positive on $x(U \cap V)$.
 
 ::: definition def:stk-oriented-atlas (Oriented atlas)
 An **oriented atlas** of $M$ is an atlas whose transition maps all have a positive Jacobian determinant at each point.
+:::
+
+::: lean def:stk-oriented-atlas
 :::
 
 If $n \ge 2$ or $\partial M$ is empty, the positive charts of an orientation form an oriented atlas, by the next paragraph. Conversely, an oriented atlas defines an orientation: at $p$ take the class of the coordinate basis of any chart of the atlas at $p$. The transitions have positive determinants, so the class does not depend on the chart, and each chart of the atlas is positive. So a manifold of dimension $n \ge 2$, or without boundary, is orientable if and only if it has an oriented atlas.
@@ -46,7 +52,7 @@ Every open subset of an orientable manifold is orientable, with the restricted c
 
 The open Möbius band $E_1$ of @ex:vbd-mobius-band is the quotient of the plane by $(t, v) \sim (t + 2\pi, -v)$. Let $q \colon \mathbb{R}^2 \to E_1$ be the quotient map, a local diffeomorphism, and let $\tau(t, v) = (t + 2\pi, -v)$. Then $q \circ \tau = q$, and $\det d\tau = -1$.
 
-::: proposition prop:stk-mobius (The Möbius band)
+::: proposition prop:stk-mobius (The Möbius band) {lean="none: this library has orientations of manifolds, but not this result"}
 The open Möbius band $E_1$ is not orientable.
 :::
 
@@ -60,7 +66,7 @@ The same argument works for each quotient by a group of diffeomorphisms that rev
 The antipodal map of $S^2$ reverses the orientation. (a) A small triangle $p_1 p_2 p_3$ near the north pole, run counterclockwise seen from outside, and its image $-p_1, -p_2, -p_3$ near the south pole, which runs clockwise seen from outside. (b) The same two triangles seen from above the north pole and from below the south pole, with their senses of turning.
 :::
 
-::: proposition prop:stk-projective (Orientability of $\mathbb{R}P^n$)
+::: proposition prop:stk-projective (Orientability of $\mathbb{R}P^n$) {lean="none: the statement uses the smooth structure of the projective space, which this library has not defined yet"}
 For $n \ge 1$, $\mathbb{R}P^n$ is orientable if and only if $n$ is odd.
 :::
 

@@ -8,6 +8,9 @@ In the running example of @sec:gra-dfs, the vertices $a, b, c$ reach each other,
 Two vertices $u$ and $v$ of a directed graph are mutually reachable, written $u \leftrightarrow v$, if $u$ reaches $v$ and $v$ reaches $u$. The strong components of the graph are the classes of the relation $\leftrightarrow$. The graph is strongly connected if it has only one strong component.
 :::
 
+::: lean def:gra-strong-component
+:::
+
 The relation $\leftrightarrow$ is an [[equivalence-relation|equivalence relation]] (@def:equivalence-relation), so its classes split the vertices. It is reflexive, since the walk of length 0 goes from $u$ to $u$. It is symmetric by its definition. It is transitive, since a walk from $u$ to $v$ followed by a walk from $v$ to $w$ is a walk from $u$ to $w$, and the same holds for the way back. @sec:gra-lean checks this proof in Lean. Each vertex on a walk from $u$ to $v$, where $u \leftrightarrow v$, lies in the class of $u$: it reaches $v$ and hence $u$, and $u$ reaches it.
 
 ::: proposition prop:gra-component-graph (The component graph)
@@ -18,6 +21,9 @@ Let $G$ be a directed graph. The component graph has one vertex for each strong 
 A cycle $C_1, \dots, C_k, C_1$ of the component graph would give walks from every vertex of $C_1$ to every vertex of $C_2$ and back. Then $C_1$ and $C_2$ would be one class, which is false. So the component graph is acyclic.
 
 Let $(x, y)$ be an arc of $G$ with $x \in C$ and $y \in C'$. Let $z$ be the vertex of $C \cup C'$ that the search discovers first. If $z \in C$, then at the time $d(z)$ all vertices of $C$ and $C'$ are white. Each of them is reached from $z$ by a path inside $C$, perhaps followed by the arc $(x, y)$ and a path inside $C'$. By @thm:gra-white-path they are all descendants of $z$, so $f(z) = f(C)$ is larger than every finish time in $C'$. If $z \in C'$, then by the same argument all of $C'$ are descendants of $z$, and $f(z) = f(C')$. No vertex of $C$ is reachable from $z$, since otherwise $C'$ would reach $C$ and the two would be one class. So the vertices of $C$ are not descendants of $z$, and they are white at the time $d(z)$. By @lem:gra-parenthesis their intervals start after $f(z)$, so $f(C) > f(z) = f(C')$.
+:::
+
+::: lean prop:gra-component-graph
 :::
 
 ## The algorithm of Kosaraju and Sharir
@@ -61,7 +67,7 @@ func (g *Digraph) Kosaraju() (comp []int, k int) {
 }
 ```
 
-::: theorem thm:gra-kosaraju-sharir (Kosaraju and Sharir)
+::: theorem thm:gra-kosaraju-sharir (Kosaraju and Sharir) {lean="none: the proof needs the finish times of a depth-first search, which this library has not stated yet"}
 The searches of line 4 find exactly the strong components of $G$. The numbers $0, 1, \dots, k - 1$ that line 5 gives are a topological order of the component graph: each arc of $G$ between two components goes to a larger number. The algorithm takes $O(n + m)$ steps.
 :::
 

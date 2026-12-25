@@ -1,7 +1,7 @@
 ---
 title: Tính phản xạ và tính compact yếu
 source: content/N7-functional-analysis/07-weak-topologies/06-wtop-reflexive.md
-source_hash: "02394d03"
+source_hash: "0a724193"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $X$ là một không gian định chuẩn. Tập $J(\overline{B}_X)$ trù m�
 Gọi $D$ là bao đóng yếu-sao của $J(\overline{B}_X)$ trong $X^{**}$. Nó lồi, vì $J(\overline{B}_X)$ lồi, và phép cộng và phép nhân với vô hướng liên tục yếu-sao. Vì $\overline{B}_{X^{**}}$ đóng yếu-sao, $D \subseteq \overline{B}_{X^{**}}$. Giả sử có một $\xi \in \overline{B}_{X^{**}}$ không thuộc $D$. Áp dụng @eq:wtop-separation cho không gian đối ngẫu $X^{**}$ của không gian định chuẩn $X^*$, tập $D$ và điểm $\xi$. Ta được một $f \in X^*$ với
 $$ \xi(f) > \sup_{\eta \in D} \eta(f) \ge \sup_{x \in \overline{B}_X} f(x) = \lVert f \rVert . $$
 Nhưng $\xi(f) \le \lVert \xi \rVert \lVert f \rVert \le \lVert f \rVert$. Vậy $D = \overline{B}_{X^{**}}$.
+:::
+
+::: lean thm:wtop-goldstine
 :::
 
 Bổ đề Helly của Chương 6 (@lem:refl-helly) là một dạng hữu hạn của định lý này. Nó xấp xỉ $\xi$ bằng một điểm của $X$ trên hữu hạn phiếm hàm mỗi lần, với một mất mát nhỏ về chuẩn, và các tập hữu hạn phiếm hàm này cho các lân cận cơ sở @eq:wtop-basic-star của $X^{**}$.
@@ -47,6 +50,9 @@ Ngược lại, cho $\overline{B}_X$ compact yếu. Khi đó $J(\overline{B}_X)$
 Với phần 2, cho $(x_n)$ bị chặn, và gọi $Y$ là bao đóng của bao tuyến tính của các $x_n$. Các tổ hợp với hệ số hữu tỉ của các $x_n$ trù mật trong $Y$, nên $Y$ khả li. Nó phản xạ theo @thm:refl-subspace. Vậy $Y^{**} = J_Y(Y)$ khả li, và $Y^*$ khả li theo @prop:hahn-dual-separable. Theo @prop:wtop-sequential, áp dụng cho không gian khả li $Y^*$, dãy bị chặn $(J_Y x_n)$ trong $Y^{**} = (Y^*)^*$ có một dãy con dần yếu-sao tới một $J_Y y$ nào đó với $y \in Y$. Vậy $g(x_{n_k}) \to g(y)$ với mỗi $g \in Y^*$. Mỗi $f \in X^*$ thu hẹp thành một $g \in Y^*$ nào đó, nên $x_{n_k} \rightharpoonup y$ trong $X$.
 :::
 
+::: lean thm:wtop-reflexive-ball
+:::
+
 Vậy trong $\ell^p$ và $L^p[0, 1]$ với $1 < p < \infty$, và trong mỗi không gian Hilbert, một dãy bị chặn có một dãy con hội tụ yếu. Trong $c_0$, $\ell^1$ và $C[0, 1]$, hình cầu không compact yếu, vì các không gian này không phản xạ (@thm:refl-not-reflexive). Trong $c_0$, dãy $(s_n)$ không có dãy con nào hội tụ yếu: một giới hạn yếu $s$ sẽ thỏa $s_k = \lim_n e_k(s_n) = 1$ với mỗi $k$.
 
 Điều ngược lại của phần 2 cũng đúng. **Định lý Eberlein-Šmulian** nói rằng một tập con $A$ của một không gian Banach là compact yếu đúng khi mỗi dãy trong $A$ có một dãy con hội tụ yếu tới một điểm của $A$ [@brezis2011, Chapter 3]. Chứng minh của nó khó hơn, vì tôpô yếu trên một tập bị chặn không nhất thiết khả mêtric.
@@ -61,6 +67,9 @@ Cho $X$ là một không gian Banach phản xạ, cho $A \subseteq X$ khác rỗ
 
 ::: proof
 Đặt $m = \inf_A \varphi$, cho phép $m = -\infty$, và lấy $x_n \in A$ với $\varphi(x_n) \to m$. Dãy $(x_n)$ bị chặn: nếu $A$ không bị chặn, một dãy con với $\lVert x_n \rVert \to \infty$ sẽ có $\varphi(x_n) \to \infty$. Theo @thm:wtop-reflexive-ball, một dãy con dần yếu tới một $x$ nào đó. Theo @cor:wtop-lower-semicontinuous, $x \in A$ và $\varphi(x) \le \liminf_k \varphi(x_{n_k}) = m$. Vậy $m$ hữu hạn, và $\varphi(x) = m$.
+:::
+
+::: lean prop:wtop-direct-method
 :::
 
 Điều kiện tăng trưởng này là điều kiện [[coercive-function|bức]] của N2. Với $a \in X$, hàm $\varphi(x) = \lVert x - a \rVert$ lồi và liên tục, và nó tăng ra vô cùng. Vậy trong một không gian phản xạ, mỗi tập lồi đóng khác rỗng $A$ có một điểm gần $a$ nhất. Trong $C[0, 1]$, một không gian không phản xạ, @prop:refl-no-nearest cho một không gian con đóng không có điểm nào gần nhất tới một hàm nào đó.

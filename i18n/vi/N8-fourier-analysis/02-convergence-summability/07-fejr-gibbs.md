@@ -1,7 +1,7 @@
 ---
 title: "Hiện tượng Gibbs"
 source: content/N8-fourier-analysis/02-convergence-summability/07-fejr-gibbs.md
-source_hash: "c71cacc7"
+source_hash: "97afc350"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Gần bước nhảy tại $0$, các tổng riêng của sóng vuông $w$ vượ
 $$ \operatorname{Si}(x) = \int_0^x \frac{\sin u}{u} \, du . $$
 Vì $\operatorname{Si}' (x) = \frac{\sin x}{x}$, hàm $\operatorname{Si}$ tăng trên $[0, \pi]$, giảm trên $[\pi, 2\pi]$, và cứ thế; giá trị lớn nhất của nó trên $[0, \infty)$ là $\operatorname{Si}(\pi) = 1.85194$, và $\operatorname{Si}(x) \to \frac{\pi}{2}$ khi $x \to \infty$. Vì $\hat w(n) = 0$ với $n$ chẵn, $S_{2m} w = S_{2m-1} w$, nên ta lấy $N = 2m - 1$.
 
-::: theorem thm:fejr-gibbs (Hiện tượng Gibbs cho sóng vuông)
+::: theorem thm:fejr-gibbs (Hiện tượng Gibbs cho sóng vuông) {lean="none: an analysis of the partial sums of the square wave; Mathlib has no Gibbs phenomenon"}
 Cho $m \ge 1$ và $N = 2m - 1$.
 
 1. $S_N w(\theta) = \dfrac{2}{\pi} \displaystyle\int_0^\theta \frac{\sin 2mt}{\sin t} \, dt$ với $0 \le \theta \le \pi$.
@@ -73,7 +73,7 @@ for step := 0; step < 50; step++ {
 return x, Square(n, x)
 ```
 
-Các phép kiểm thử tìm được các đỉnh $1.18233$, $1.17901$ và $1.17898$ với $N = 9$, $99$ và $999$, tại các vị trí lệch không quá $10^{-12}$ so với $\frac{\pi}{N + 1}$, và $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$ theo quy tắc Simpson.
+Các phép kiểm thử tìm được các đỉnh $1.18233$, $1.17901$ và $1.17898$ với $N = 9$, $99$ và $999$, tại các vị trí lệch không quá $10^{-12}$ so với $\frac{\pi}{N + 1}$, và $\frac{2}{\pi} \operatorname{Si}(\pi) = 1.17898$ theo công thức Simpson.
 
 ## Các bước nhảy khác, và các trung bình Fejér
 

@@ -1,7 +1,7 @@
 ---
 title: "Công thức Bayes cho một tham số"
 source: content/P2-statistics/07-bayesian-inference/01-conj-posterior.md
-source_hash: 80561220
+source_hash: "d9a632be"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong các chương trước, tham số $\theta$ là một số cố định ch�
 Cho $\{f(x \mid \theta) : \theta \in \Theta\}$ là một mô hình với các hàm khối xác suất hoặc hàm mật độ. Một **phân phối tiên nghiệm** là một phân phối trên $\Theta$ với hàm khối xác suất hoặc hàm mật độ $\pi(\theta)$. Cặp gồm tiên nghiệm và mô hình xác định một phân phối đồng thời của $(\theta, X)$ với mật độ $\pi(\theta) f(x \mid \theta)$.
 :::
 
+::: lean def:conj-prior
+:::
+
 Ta viết $f(x \mid \theta)$ thay cho $f(x; \theta)$, vì giờ đây mô hình là [[conditional-density|mật độ có điều kiện]] của $X$ khi biết $\theta$. Với một mẫu $x = (x_1, \dots, x_n)$, $f(x \mid \theta) = \prod_i f(x_i \mid \theta)$ là hàm hợp lý $L_n(\theta)$ của @def:mle-likelihood. Phân phối biên của $X$ có mật độ
 $$ m(x) = \int_\Theta \pi(\theta) f(x \mid \theta) \, d\theta , $$ {#eq:conj-marginal}
 với một tổng thay cho tích phân khi $\Theta$ đếm được.
@@ -19,6 +22,9 @@ với một tổng thay cho tích phân khi $\Theta$ đếm được.
 ::: definition def:conj-posterior (Phân phối hậu nghiệm)
 **Phân phối hậu nghiệm** là phân phối có điều kiện của $\theta$ khi biết $X = x$. Khi $m(x) > 0$, mật độ của nó là
 $$ \pi(\theta \mid x) = \frac{\pi(\theta) f(x \mid \theta)}{m(x)} . $$ {#eq:conj-posterior}
+:::
+
+::: lean def:conj-posterior
 :::
 
 Khi $\Theta$ hữu hạn, @eq:conj-posterior là công thức Bayes (@thm:bayes) với các biến cố $\{\theta = \theta_j\}$ là các nguyên nhân và $\{X = x\}$ là kết quả. Với các mật độ, nó là định nghĩa của mật độ có điều kiện trong @def:conditional-density. Mẫu số $m(x)$ không phụ thuộc vào $\theta$. Vì vậy ta thường viết

@@ -1,12 +1,12 @@
 ---
 title: Định lý đổi biến
 source: content/N2-multivariable-calculus/11-change-of-variables/02-cov-theorem.md
-source_hash: "aa1d306a"
+source_hash: "98ebccc2"
 translator: agent
 reviewed_by: ""
 ---
 
-Một ánh xạ không tuyến tính kéo giãn các phần khác nhau của không gian theo những mức khác nhau. Nhưng gần một điểm $\mathbf{c}$, một ánh xạ $\boldsymbol{\Phi}$ thuộc lớp $C^1$ gần với xấp xỉ affine của nó $\mathbf{u} \mapsto \boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(\mathbf{u} - \mathbf{c})$, và theo @thm:linear-change-volume ánh xạ affine này nhân thể tích với $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$. Vậy một hình lập phương nhỏ gần $\mathbf{c}$ biến thành một tập cong nhỏ có thể tích xấp xỉ $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$ lần thể tích của hình lập phương. Cắt một miền thành các hình lập phương nhỏ, cộng lại, và thừa số $|\det J_{\boldsymbol{\Phi}}|$ đi vào tích phân. Mục này làm cho lập luận đó chính xác.
+Một ánh xạ không tuyến tính kéo giãn các phần khác nhau của không gian theo những mức khác nhau. Nhưng gần một điểm $\mathbf{c}$, một ánh xạ $\boldsymbol{\Phi}$ thuộc lớp $C^1$ gần với xấp xỉ afin của nó $\mathbf{u} \mapsto \boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(\mathbf{u} - \mathbf{c})$, và theo @thm:linear-change-volume ánh xạ afin này nhân thể tích với $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$. Vậy một hình lập phương nhỏ gần $\mathbf{c}$ biến thành một tập cong nhỏ có thể tích xấp xỉ $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$ lần thể tích của hình lập phương. Cắt một miền thành các hình lập phương nhỏ, cộng lại, và thừa số $|\det J_{\boldsymbol{\Phi}}|$ đi vào tích phân. Mục này làm cho lập luận đó chính xác.
 
 ## Vi phôi
 
@@ -14,10 +14,16 @@ Một ánh xạ không tuyến tính kéo giãn các phần khác nhau của kh�
 Cho $U$ và $V$ là các tập mở trong $\mathbb{R}^n$. Một **vi phôi** từ $U$ lên $V$ là một song ánh $\boldsymbol{\Phi} \colon U \to V$ sao cho $\boldsymbol{\Phi}$ thuộc lớp $C^1$ trên $U$ và ánh xạ ngược $\boldsymbol{\Phi}^{-1}$ thuộc lớp $C^1$ trên $V$.
 :::
 
+::: lean def:diffeomorphism
+:::
+
 ::: definition def:jacobian-determinant (Định thức Jacobi)
 Cho $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ khả vi tại $\mathbf{u}$. **Định thức Jacobi** của $\boldsymbol{\Phi}$ tại $\mathbf{u}$ là $\det J_{\boldsymbol{\Phi}}(\mathbf{u})$, định thức của ma trận Jacobi của nó (@def:jacobian-matrix). Khi $\boldsymbol{\Phi}$ biến $(u, v)$ thành $(x, y)$, ta cũng viết
 $$ \frac{\partial(x, y)}{\partial(u, v)} = \det \begin{bmatrix} \partial x / \partial u & \partial x / \partial v \\ \partial y / \partial u & \partial y / \partial v \end{bmatrix} , $$
 và tương tự với ba biến.
+:::
+
+::: lean def:jacobian-determinant
 :::
 
 Định thức Jacobi của một vi phôi không bao giờ bằng 0. Thật vậy $\boldsymbol{\Phi}^{-1}(\boldsymbol{\Phi}(\mathbf{u})) = \mathbf{u}$, nên quy tắc dây chuyền (@thm:chain-rule-rn) cho $J_{\boldsymbol{\Phi}^{-1}}(\boldsymbol{\Phi}(\mathbf{u})) \, J_{\boldsymbol{\Phi}}(\mathbf{u}) = I$, và định thức của hai thừa số có tích bằng 1. Ngược lại, định lý hàm ngược của Chương 8 (@thm:inverse-function) chỉ ra cách tìm các vi phôi. Cho $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ thuộc lớp $C^1$ và đơn ánh, với định thức Jacobi không bao giờ bằng 0. Khi đó $V = \boldsymbol{\Phi}(U)$ là tập mở, và $\boldsymbol{\Phi}$ là một vi phôi từ $U$ lên $V$.
@@ -45,10 +51,10 @@ Với $n = 1$ và một hàm $\varphi$ tăng trên $[a, b]$, @eq:cov-formula là
 Chứng minh dựa trên một ước lượng: một hình lập phương nhỏ biến thành một tập nằm trong một bản phóng to một chút của hình bình hành của đạo hàm. @fig:cov-small-box-image cho thấy một hình lập phương và ảnh của nó.
 
 ::: figure fig:cov-small-box-image {fig=n2-small-box-image width=0.9}
-Ánh xạ $\boldsymbol{\Phi}(u, v) = (u^2 - v^2, \, 2uv)$. (a) Hình vuông $C = [1, 1.4] \times [0.4, 0.8]$ với tâm $\mathbf{c} = (1.2, 0.6)$, được cắt thành 16 hình vuông nhỏ. (b) Ảnh $\boldsymbol{\Phi}(C)$ được giới hạn bởi bốn cung parabol, và các hình vuông nhỏ biến thành các tập cong nhỏ. Hình bình hành nét đứt là $\boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(C - \mathbf{c})$, ảnh qua xấp xỉ affine tại $\mathbf{c}$. Diện tích của nó là $\det J_{\boldsymbol{\Phi}}(\mathbf{c}) \cdot 0.16 = 7.2 \cdot 0.16 = 1.152$, và diện tích của $\boldsymbol{\Phi}(C)$ là $1.169$. Với các hình vuông nhỏ hơn, hai tập khớp nhau tốt hơn.
+Ánh xạ $\boldsymbol{\Phi}(u, v) = (u^2 - v^2, \, 2uv)$. (a) Hình vuông $C = [1, 1.4] \times [0.4, 0.8]$ với tâm $\mathbf{c} = (1.2, 0.6)$, được cắt thành 16 hình vuông nhỏ. (b) Ảnh $\boldsymbol{\Phi}(C)$ được giới hạn bởi bốn cung parabol, và các hình vuông nhỏ biến thành các tập cong nhỏ. Hình bình hành nét đứt là $\boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(C - \mathbf{c})$, ảnh qua xấp xỉ afin tại $\mathbf{c}$. Diện tích của nó là $\det J_{\boldsymbol{\Phi}}(\mathbf{c}) \cdot 0.16 = 7.2 \cdot 0.16 = 1.152$, và diện tích của $\boldsymbol{\Phi}(C)$ là $1.169$. Với các hình vuông nhỏ hơn, hai tập khớp nhau tốt hơn.
 :::
 
-::: lemma lem:cov-near-parallelogram (Hình lập phương nhỏ biến thành gần hình bình hành)
+::: lemma lem:cov-near-parallelogram (Hình lập phương nhỏ biến thành gần hình bình hành) {lean="none: chứng minh cần các cận đều của đạo hàm của một vi phôi trên một tập compact, và chứng minh này dài"}
 Cho $\boldsymbol{\Phi} \colon U \to V$ là một vi phôi, cho $K \subseteq U$ compact, và cho $\varepsilon > 0$. Khi đó có một số $\delta > 0$ với tính chất sau. Nếu $C \subseteq K$ là một hình lập phương có tâm $\mathbf{c}$ và cạnh nhỏ hơn $\delta$, thì
 $$ \boldsymbol{\Phi}(C) \subseteq \boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c}) \big( (1 + \varepsilon)(C - \mathbf{c}) \big) , \qquad v\big( \boldsymbol{\Phi}(C) \big) \le (1 + \varepsilon)^n \, |\det J_{\boldsymbol{\Phi}}(\mathbf{c})| \, v(C) . $$
 :::
@@ -98,6 +104,9 @@ Gọi $W$ là phần trong của $D$. Theo định lý hàm ngược, $\boldsymb
 Với mỗi $k$, gọi $D_k$ là hợp của các hình lập phương của lưới cạnh $2^{-k}$ nằm trong $W$. Nó compact và đo được Jordan, và theo định lý, áp dụng cho vi phôi trên $W$,
 $$ \int_{\boldsymbol{\Phi}(D_k)} f = \int_{D_k} (f \circ \boldsymbol{\Phi}) \, |\det J_{\boldsymbol{\Phi}}| . $$
 Một hình lập phương của lưới gặp $D$ nhưng không nằm trong $W$ thì gặp $\partial D$. Vậy $D \setminus D_k$ nằm trong các hình lập phương gặp $\partial D$, mà tổng thể tích của chúng dần tới 0 khi $k \to \infty$. Ảnh của chúng có tổng thể tích cũng dần tới 0, theo ước lượng trong chứng minh của @lem:cov-lipschitz-content-zero. Cả hai hàm dưới dấu tích phân đều bị chặn, nên hai vế dần tới hai vế của @eq:cov-formula.
+:::
+
+::: lean cor:cov-boundary
 :::
 
 ## Một ví dụ

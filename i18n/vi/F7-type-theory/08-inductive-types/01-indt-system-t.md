@@ -1,7 +1,7 @@
 ---
 title: "Hệ T của Gödel"
 source: content/F7-type-theory/08-inductive-types/01-indt-system-t.md
-source_hash: "fa3a2c6a"
+source_hash: "525e5434"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \frac{}{\Gamma \vdash 0 : \mathbb{N}} \qquad \frac{\Gamma \vdash n : \mathbb{
 Các hằng $S$ và $R_A$ luôn được viết với đủ mọi đối số của chúng. Bên cạnh bước β có hai bước cho hàm đệ quy nguyên thủy:
 $$ R_A\,a\,g\,0 \to a, \qquad R_A\,a\,g\,(S\,n) \to g\,n\,(R_A\,a\,g\,n). $$
 Chữ số $\underline{k}$ là $S(S(\cdots(S\,0)))$ với $k$ ký hiệu $S$.
+:::
+
+::: lean def:indt-system-t
 :::
 
 Hàm đệ quy nguyên thủy là phép đệ quy nguyên thủy tại mọi kiểu. Trên một chữ số nó mở ra một lần cho mỗi $S$, và kết quả là $g$ được áp dụng ngần ấy lần (@fig:indt-system-t). Hàm số liền trước là $\mathit{pred} = \lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,0\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.k)\,n$, còn phép cộng và phép nhân là @exr:indt-add-mul. Một hàm đệ quy nguyên thủy tại kiểu $\mathbb{N} \to \mathbb{N}$ định nghĩa hàm Ackermann, hàm không đệ quy nguyên thủy, vì hàng $m + 1$ là phép lặp của hàng $m$:
@@ -65,7 +68,7 @@ example : ackT 2 2 = 7 := rfl
 
 Tait đưa ra phương pháp của Chương 2 cho chính phép tính này [@tait1967]. Chứng minh cần một sự kiện mới, về hàm đệ quy nguyên thủy, và phần còn lại của chứng minh @thm:stlc-tait giữ nguyên.
 
-::: theorem thm:indt-system-t-sn (Tính chuẩn hóa mạnh của Hệ T)
+::: theorem thm:indt-system-t-sn (Tính chuẩn hóa mạnh của Hệ T) {lean="none: chứng minh bằng tính khả quy cho hàm đệ quy của System T là dài"}
 Mọi hạng thức có kiểu của Hệ T đều chuẩn hóa mạnh.
 :::
 
@@ -81,7 +84,7 @@ Khi đó chứng minh của @thm:stlc-tait cho $M[\vec{x} := \vec{N}] \in \mathr
 
 Cùng lập luận này xuất hiện ở @exr:stlc-tait1967. Chứng minh dùng quy nạp theo công thức về các tập $\mathrm{Red}_A$, mỗi kiểu một tập, và không một phép quy nạp nào của số học bậc nhất bao được mọi kiểu. Các hàm mà Hệ T định nghĩa được khớp với cái giá này.
 
-::: theorem thm:indt-system-t-pa (Gödel)
+::: theorem thm:indt-system-t-pa (Gödel) {lean="none: phát biểu cần số học Peano và tính toàn phần chứng minh được, mà Lean không định nghĩa"}
 Một hàm $f : \mathbb{N}^k \to \mathbb{N}$ được định nghĩa bởi một hạng thức đóng của Hệ T có kiểu $\mathbb{N} \to \cdots \to \mathbb{N} \to \mathbb{N}$ khi và chỉ khi nó toàn phần chứng minh được trong số học Peano. Tức là có một công thức $\Sigma_1$ $\varphi(\vec{x}, y)$ định nghĩa đồ thị của nó, sao cho số học Peano chứng minh được $\forall \vec{x}\,\exists y\,\varphi(\vec{x}, y)$.
 :::
 

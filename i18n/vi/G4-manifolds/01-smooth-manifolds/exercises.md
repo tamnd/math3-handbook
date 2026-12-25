@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/01-smooth-manifolds/exercises.md
-source_hash: "e9b36805"
+source_hash: "9145773a"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Cho $D(S) = S^\perp$ với $S$ là một mặt phẳng qua $0$ trong $\mathbb{R}
 Chứng minh rằng không thể bỏ các điều kiện 4 và 5 của @thm:smf-chart-lemma.
 
 1. Dán hai bản sao của $\mathbb{R}$ dọc theo $\mathbb{R} \setminus \{ 0 \}$ bằng ánh xạ đồng nhất, như với đường thẳng có hai gốc. Kiểm tra các điều kiện 1 đến 4, và chứng minh rằng điều kiện 5 không thỏa.
-2. Thay vào đó, dán hai bản sao dọc theo $\mathbb{R} \setminus \{ 0 \}$ bằng ánh xạ $t \mapsto 1/t$. Chứng minh rằng điều kiện 5 vẫn không thỏa với họ gồm hai bản đồ, và nó thỏa sau khi bạn thêm thu hẹp của hai bản đồ trên các tạo ảnh của $(-1, 1)$. Chứng minh rằng kết quả là $S^1$ với các bản đồ chiếu nổi của nó.
+2. Thay vào đó, dán hai bản sao dọc theo $\mathbb{R} \setminus \{ 0 \}$ bằng ánh xạ $t \mapsto 1/t$. Chứng minh rằng điều kiện 5 vẫn không thỏa với họ gồm hai bản đồ, và nó thỏa sau khi bạn thêm thu hẹp của hai bản đồ trên các nghịch ảnh của $(-1, 1)$. Chứng minh rằng kết quả là $S^1$ với các bản đồ chiếu nổi của nó.
 3. Tìm một tập hợp với các bản đồ thỏa các điều kiện 1, 2, 3 và 5 nhưng không thỏa điều kiện 4.
 :::
 
@@ -109,4 +109,7 @@ example (p : Metric.sphere (0 : EuclideanSpace ℝ (Fin 3)) 1) :
     p ∈ (chartAt (EuclideanSpace ℝ (Fin 2)) p).source := by
   sorry
 ```
+:::
+
+::: lean exr:smf-lean
 :::

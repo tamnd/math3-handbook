@@ -8,7 +8,7 @@ sqrt 2. The program checks the matrix against complex multiplication.
 
 import numpy as np
 
-from mhb.figlib import FULL, figure, style, tint
+from mhb.figlib import FILL, FULL, figure, style, tint
 
 Z = 3 + 2j
 W = 1 + 1j
@@ -34,7 +34,8 @@ def c_over_r(a, b):
     a.caption = "coordinates $(3, 2)$"
     b.axes(-1.6, 1.6, -0.5, 2.3, xlabel=r"\mathrm{Re}", ylabel=r"\mathrm{Im}", xticks=(-1, 1), yticks=())
     img = [MAT @ np.array(p) for p in [(0, 0), (1, 0), (1, 1), (0, 1)]]
-    b.path(img, closed=True, color="accent", width=style.CURVE, fill=tint("accent", 0.85))
+    b.path(img, closed=True, color=None, fill=tint("accent", 0.85), layer=FILL)
+    b.path(img, closed=True, color="accent", width=style.CURVE)
     b.path([(0, 0), (1, 0), (1, 1), (0, 1)], closed=True, color="ink", width=0.6, dash="dashed")
     b.label((1, 0.5), "1", pos="right", size="footnotesize")
     b.label(img[1], "1 + i", pos="right", size="footnotesize")

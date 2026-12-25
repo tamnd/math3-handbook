@@ -1,7 +1,7 @@
 ---
 title: Sai số chuẩn và hàm hợp lý profile
 source: content/P2-statistics/04-maximum-likelihood/08-mle-standard-errors.md
-source_hash: "d513208d"
+source_hash: "0dff1e4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một giá trị ước lượng cần một số đo độ chính xác của n�
 
 ::: definition def:mle-observed-information (Thông tin quan sát)
 **Thông tin quan sát** của một mẫu là $J_n(\theta) = -\ell_n''(\theta)$, độ cong của hàm log hợp lý. Tại MLE ta viết $J_n(\hat\theta)$. Với một tham số vectơ, $J_n(\theta) = -\nabla^2 \ell_n(\theta)$ là ma trận Hesse đổi dấu.
+:::
+
+::: lean def:mle-observed-information
 :::
 
 Thông tin kỳ vọng $I_n(\theta) = E_\theta J_n(\theta)$ là trung bình của thông tin quan sát, theo @thm:mle-information-identity. Cả hai đều dẫn tới một [[standard-error|sai số chuẩn]] của MLE:
@@ -41,6 +44,9 @@ Với mẫu mô phỏng có $n = 500$ và $\hat a = 2.623$, điều này cho $\o
 ::: definition def:mle-profile (Hàm hợp lý profile)
 Cho tham số là $(\psi, \lambda)$, trong đó $\psi$ là tham số ta quan tâm và $\lambda$ là một tham số phiền nhiễu. **Hàm hợp lý profile** của $\psi$ là
 $$ \ell_p(\psi) = \sup_{\lambda} \ell_n(\psi, \lambda) . $$
+:::
+
+::: lean def:mle-profile
 :::
 
 Cực đại của $\ell_p$ nằm tại MLE $\hat\psi$, vì cực đại hóa theo $\lambda$ rồi theo $\psi$ là cực đại hóa theo cả hai. Trong mô hình gamma, $n\,p(a)$ của @ex:mle-gamma-shape là hàm log hợp lý profile của tham số hình dạng. Độ cong $n(\psi'(\hat a) - \frac{1}{\hat a})$ của nó là nghịch đảo của $(I_n^{-1})_{11}$ ở trên. Điều này đúng tổng quát: độ cong của hàm profile tại cực đại của nó cho sai số chuẩn có tính đến các tham số phiền nhiễu.

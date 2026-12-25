@@ -1,7 +1,7 @@
 ---
 title: Định lý Frobenius
 source: content/G4-manifolds/11-frobenius/03-frb-frobenius.md
-source_hash: "17443364"
+source_hash: "2fde2346"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,9 +18,12 @@ Một bản đồ phẳng. (a) Các mặt tích phân $u = c \, e^{xy}$ của c�
 Cho $\mathcal{D}$ là một phân bố hạng $k$ trên $M$. Một bản đồ $(U, (x^i))$ là phẳng đối với $\mathcal{D}$ khi $\mathcal{D}_q$ được sinh bởi $\partial/\partial x^1, \dots, \partial/\partial x^k$ tại $q$, với mỗi $q \in U$.
 :::
 
+::: lean def:frb-flat-chart
+:::
+
 Trong một bản đồ phẳng, các lát $x^{k+1} = c^{k+1}, \dots, x^n = c^n$ là các đa tạp tích phân. Vậy một phân bố có một bản đồ phẳng tại mỗi điểm là khả tích. Trên $\mathbb{R}^3 \setminus \{0\}$, các góc cầu và bán kính, theo thứ tự này, cho các bản đồ phẳng đối với các mặt phẳng $p^\perp$ ở xa trục $z$, và sau một phép quay thì cả ở gần trục đó.
 
-::: theorem thm:frb-frobenius (Định lý Frobenius)
+::: theorem thm:frb-frobenius (Định lý Frobenius) {lean="none: Mathlib không có định lý Frobenius"}
 Với một phân bố $\mathcal{D}$ hạng $k$ trên $M$, các điều sau là tương đương.
 
 1. $\mathcal{D}$ là đối hợp.
@@ -48,7 +51,7 @@ Bước 3: bản đồ. Theo giả thiết quy nạp với hạng $k - 1$, có m
 
 Các trường tọa độ giao hoán và độc lập. Mục 5.7 đã hứa điều ngược lại.
 
-::: theorem thm:frb-commuting-frame (Các khung giao hoán)
+::: theorem thm:frb-commuting-frame (Các khung giao hoán) {lean="none: chứng minh cần định lý về các dòng giao hoán, mà thư viện này chưa phát biểu"}
 Cho $X_1, \dots, X_k$ là các trường trơn gần $p \in M$ với $[X_i, X_j] = 0$ với mọi $i, j$, độc lập tại $p$. Khi đó có một bản đồ $(x^i)$ tại $p$ với $X_i = \partial/\partial x^i$ với $i \le k$.
 :::
 

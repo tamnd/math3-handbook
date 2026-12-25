@@ -1,7 +1,7 @@
 ---
 title: Miền nguyên
 source: content/A4-rings/03-domains-fractions/01-idom-domains.md
-source_hash: "4a2ab58c"
+source_hash: "9f4d87e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Cho $R$ là một miền nguyên, và cho $ac = bc$ với $c \neq 0$. Khi đó $
 Nói cách khác, $R$ là một miền nguyên khi và chỉ khi ánh xạ $x \mapsto cx$ từ $R$ vào $R$ là đơn ánh với mỗi $c \neq 0$. @fig:idom-cancellation cho thấy ánh xạ này với $c = 3$ trong $\mathbb{Z}/6$ và trong $\mathbb{Z}/7$.
 
 ::: figure fig:idom-cancellation {fig=a4-idom-cancellation width=0.85}
-Ánh xạ $x \mapsto 3x$, từ hàng trên xuống hàng dưới. Bên trái: trong $\mathbb{Z}/6$ ánh xạ là hai đối một. Các mũi tên từ $1$, $3$ và $5$ đều kết thúc tại $3$, nên không thể giản ước nhân tử $3$, và bốn phần tử ở dưới không nhận mũi tên nào. Bên phải: trong $\mathbb{Z}/7$ ánh xạ là một hoán vị.
+Ánh xạ $x \mapsto 3x$, từ hàng trên xuống hàng dưới. Bên trái: trong $\mathbb{Z}/6$ ánh xạ là ba đối một. Các mũi tên từ $1$, $3$ và $5$ đều kết thúc tại $3$, nên không thể giản ước nhân tử $3$, và bốn phần tử ở dưới không nhận mũi tên nào. Bên phải: trong $\mathbb{Z}/7$ ánh xạ là một hoán vị.
 :::
 
 ::: proposition prop:idom-zn-domain (Khi nào Z/n là một miền nguyên)

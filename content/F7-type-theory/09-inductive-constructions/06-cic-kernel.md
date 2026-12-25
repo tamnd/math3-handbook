@@ -20,6 +20,9 @@ Input: a well-formed environment $\mathcal{E}$, a context $\Gamma$ and a term $t
 To check $t : A$, find that $A$ has a sort, infer a type of $t$, and test that it is convertible with $A$. To add a declaration, test the five conditions of @def:cic-inductive in order. To add a definition $c : A := d$, check $d : A$ and give $c$ the height one more than the greatest height of a definition in $d$.
 :::
 
+::: lean alg:cic-kernel
+:::
+
 Step 5 is the only place where the kernel compares types, in the region `cic-infer-app` of `kernel.go`.
 
 ::: algorithm alg:cic-whnf (Weak head normal form)
@@ -32,7 +35,10 @@ Input: a term $t$. Output: a term $t'$ with $t \twoheadrightarrow t'$ whose head
 5. Otherwise return $t$.
 :::
 
-::: algorithm alg:cic-defeq (Conversion with the steps printed)
+::: lean alg:cic-whnf
+:::
+
+::: algorithm alg:cic-defeq (Conversion with the steps printed) {lean="none: only the answer yes is proved correct; that the answer no means the terms are not convertible needs confluence, which is not yet in Lean"}
 Input: two terms $a$ and $b$. Output: whether $a \equiv b$, and the list of steps used.
 
 1. If $a$ and $b$ are equal up to the names of bound variables, return yes.
@@ -74,6 +80,9 @@ The kernel prints, from the innermost judgement out,
 Each line is a rule of @def:cic-judgement: const twice, app twice, λ, and the conversion rule at the end, with the steps that justify $\mathrm{Nat.add}\,n\,0 \equiv n$. For the second judgement, the type inferred is the same, and the conversion test reaches $\mathrm{Nat.rec}\,(\lambda \_.\,\mathrm{Nat})\,0\,(\lambda (k\,\mathit{ih} : \mathrm{Nat}).\,\mathrm{Nat.succ}\,\mathit{ih})\,n$ against $n$. The first is a recursor whose major premise is the variable $n$, so both are weak head normal forms, with different heads, and the test answers no.
 :::
 
+::: lean prop:cic-nat-add
+:::
+
 @fig:cic-trace draws the trace as a tree. Without η, the two terms are distinct normal forms, so by part 1 of @thm:cic-confluence they are not convertible, and the second judgement does not hold. The kernel stops with the message `Π(n : Nat). Eq Nat n n ≢ Π(n : Nat). Eq Nat (Nat.add 0 n) n`. The proposition still holds, by induction: a term with $\mathrm{Nat.rec}.\{0\}$ and `Eq.rec` proves it, and the kernel accepts it in 65 lines of trace. In Lean, `example (n : Nat) : n + 0 = n := rfl` is accepted, and the same with `0 + n` fails with a type mismatch.
 
 ::: figure fig:cic-trace {fig=f7-cic-trace width=1.0}
@@ -86,6 +95,9 @@ If the kernel accepts the declarations of an environment $\mathcal{E}$ and then 
 
 ::: proof
 First, each step that @alg:cic-whnf takes is a step of $\to$. Each answer yes of @alg:cic-defeq comes from equality up to bound names, from steps of $\to$, from congruence on the parts, or from η. So $a \equiv b$ whenever the test says yes. Next, by induction on the calls of @alg:cic-kernel, a type $B$ returned for $t$ in $\Gamma$ gives $\mathcal{E}; \Gamma \vdash t : B$. The contexts that arise are well formed, since a binding $x : A$ is added only after $A$ has a sort. Steps 1 to 3 are the rules for sorts, variables, constants and Π. In step 4 the type $B$ of the body is a sort or has a sort, by the typing of types, so $\Pi x{:}A.B$ has a sort and the rule for λ applies. In step 5 the type of $f$ converts to $\Pi x{:}A.B$, and the type of $a$ converts to $A$. The Π-type has a sort by subject reduction, and two uses of the conversion rule and the rule for application give $f\,a : B[x := a]$. A check of $t : A$ adds one more use of the conversion rule, with the sort of $A$ found first. For the environment, each definition is checked before it enters. Each declaration is accepted only when its former and constructors have sorts, when strict positivity holds with uniform parameters, as `indt.Positive` tests, and when the levels satisfy condition 5, so it is admissible.
+:::
+
+::: lean prop:cic-kernel-sound
 :::
 
 The converse is completeness: the kernel accepts every judgement that holds. It needs normalization, so that each call ends, and it fails for Lean, as @sec:cic-limits shows.

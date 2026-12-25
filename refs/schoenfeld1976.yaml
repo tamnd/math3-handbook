@@ -1,0 +1,12 @@
+key: schoenfeld1976
+type: article
+authors: [Lowell Schoenfeld]
+title: "Sharper bounds for the Chebyshev functions θ(x) and ψ(x). II"
+journal: Mathematics of Computation
+volume: 30
+number: 134
+year: 1976
+pages: 337-360
+doi: 10.1090/S0025-5718-1976-0457374-X
+open: true
+note: Explicit error terms under the Riemann hypothesis. A list of corrections is on page 900 of the same volume.

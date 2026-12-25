@@ -35,10 +35,10 @@ for x, y in ((1.0, 0.3), (2.5, -1.2), (4.0, 2.0)):
     assert abs(qx - py - 1 / L) < 1e-8
 S = np.linspace(0, 2 * math.pi, 145)
 ELLIPSE = [(CX + AX * math.cos(s), CY + BY * math.sin(s)) for s in S]
-ALT = ("A horizontal rail at the bottom. A point E slides on the rail, and a straight arm of length L goes from E up "
-       "and to the right to a point T on the boundary of a shaded ellipse. At T a short thick bar shows the wheel, "
-       "and an arrow n at a right angle to the arm shows the direction in which the wheel rolls. An arrow on the "
-       "ellipse shows that T goes around it counterclockwise.")
+ALT = ("A horizontal rail runs across the lower part of a shaded ellipse. A point E slides on the rail, and a "
+       "straight arm of length L goes from E up and to the right to a point T on the boundary of the ellipse. At T a "
+       "short thick bar shows the wheel, and an arrow n at a right angle to the arm shows the direction in which the "
+       "wheel rolls. An arrow on the ellipse shows that T goes around it counterclockwise.")
 
 
 @figure("n2-planimeter", size=(3.6, 2.0), alt=ALT)

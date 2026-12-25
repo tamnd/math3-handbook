@@ -4,7 +4,7 @@ title: Composition and conjugation
 
 The freedom in @prop:ipl-two-reflections turns products of isometries into a game with lines. The first example is the product of two rotations about different points.
 
-::: proposition prop:ipl-rotation-product (Product of two rotations)
+::: proposition prop:ipl-rotation-product (Product of two rotations) {lean="none: the proof is long and is left to a later pass"}
 Let $P \ne Q$, and let $\alpha$ and $\beta$ be angles strictly between $0$ and $2\pi$.
 
 1. If $\alpha + \beta$ is not $2\pi$, then $\rho_{Q, \beta} \rho_{P, \alpha}$ is the rotation by $\alpha + \beta$ about a point $R$. If $\alpha + \beta < 2\pi$, then $R$ is the third vertex of a triangle $PQR$ whose angles at $P$ and at $Q$ are $\alpha/2$ and $\beta/2$.
@@ -23,7 +23,7 @@ The product of two rotations. The line $m$ through $P$ makes the angle $\alpha/2
 
 Next we conjugate. In a group, the conjugate of $h$ by $g$ is $g h g^{-1}$. For isometries it is the map $h$ seen through $g$: it does at $g(P)$ what $h$ does at $P$.
 
-::: proposition prop:ipl-conjugation (Conjugates of isometries)
+::: proposition prop:ipl-conjugation (Conjugates of isometries) {lean="none: this library has not stated it yet"}
 Let $g(x) = Ax + b$ be an isometry.
 
 1. $g \tau_{\mathbf{v}} g^{-1} = \tau_{A\mathbf{v}}$.
@@ -47,7 +47,7 @@ The proposition gives the [[conjugacy-class|conjugacy classes]] of $E(2)$. Each 
 Now we find the finite subgroups of $E(2)$. A bounded figure, such as a flower or the plan of a building, has a group of symmetries that contains no translation, and often the group is finite. Each point is the centroid of finitely many points, and isometries keep centroids, because they are affine: for weights $\lambda_i$ with sum $1$,
 $$g\Big(\sum_i \lambda_i x_i\Big) = A \sum_i \lambda_i x_i + b = \sum_i \lambda_i (A x_i + b) = \sum_i \lambda_i\, g(x_i).$$
 
-::: theorem thm:ipl-leonardo (Finite groups of isometries)
+::: theorem thm:ipl-leonardo (Finite groups of isometries) {lean="none: the proof is long and is left to a later pass"}
 Let $G$ be a finite subgroup of $E(2)$ with $n$ elements. Then all elements of $G$ fix one point $c$, and one of these holds:
 
 1. $G$ is the cyclic group of the rotations about $c$ by the multiples of $2\pi/n$;

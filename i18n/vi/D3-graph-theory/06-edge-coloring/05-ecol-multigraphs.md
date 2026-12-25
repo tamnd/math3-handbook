@@ -1,7 +1,7 @@
 ---
 title: Đa đồ thị
 source: content/D3-graph-theory/06-edge-coloring/05-ecol-multigraphs.md
-source_hash: "c6366bd4"
+source_hash: "1f6a5607"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Tam giác Shannon với $\Delta = 4$. Hai cạnh bất kỳ trong sáu cạnh đ
 
 Tổng quát, tam giác Shannon với bậc lớn nhất $\Delta$ có $\lfloor \Delta/2 \rfloor$, $\lfloor \Delta/2 \rfloor$ và $\lceil \Delta/2 \rceil$ cạnh giữa ba cặp đỉnh. Các bậc của nó nhiều nhất là $\Delta$, và nó có $\lfloor 3\Delta/2 \rfloor$ cạnh, đôi một có chung một đầu. Năm 1949, C. E. Shannon chứng minh rằng không đa đồ thị nào cần nhiều màu hơn [@shannon1949]. Câu hỏi của ông đến từ việc tô màu các dây dẫn của một mạng điện.
 
-::: theorem thm:ecol-shannon (Định lý Shannon)
+::: theorem thm:ecol-shannon (Định lý Shannon) {lean="none: Mathlib has no edge colorings of multigraphs; the proof is long"}
 Mọi đa đồ thị $G$ không có khuyên đều có $\chi'(G) \le \lfloor 3\Delta(G)/2 \rfloor$.
 :::
 
@@ -40,7 +40,7 @@ $$ 3k - 3\Delta + 2 \le |F(u)| + |F(v)| + |F(w)| \le k . $$
 
 [Bội]{.idx} $\mu(G)$ của một đa đồ thị là số cạnh lớn nhất nối hai đỉnh. Vizing chứng minh một cận thứ hai trong cùng bài báo năm 1964 [@vizing1964]. Chứng minh của nó dùng quạt như trong @sec:ecol-vizing, có chú ý tới các cạnh song song.
 
-::: theorem thm:ecol-vizing-multigraph (Định lý Vizing cho đa đồ thị)
+::: theorem thm:ecol-vizing-multigraph (Định lý Vizing cho đa đồ thị) {lean="none: Mathlib has no edge colorings of multigraphs; the proof is long"}
 Mọi đa đồ thị $G$ không có khuyên đều có $\chi'(G) \le \Delta(G) + \mu(G)$.
 :::
 

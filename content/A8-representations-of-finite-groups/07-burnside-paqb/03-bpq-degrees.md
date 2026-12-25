@@ -9,7 +9,7 @@ The degrees of $S_4$ are $1, 1, 2, 3, 3$, and each divides $24$. The degrees of 
 Let $\chi \in \operatorname{Irr}(G)$, and let $C$ be a class with the class sum $z_C$ (@prop:chor-class-sums). By @def:chor-central-character, $z_C$ acts on the representation of $\chi$ as the scalar $\omega_\chi(z_C)$. We write $\omega_\chi(C)$ for this scalar. For $g \in C$,
 $$ \omega_\chi(C) = \frac{|C|\,\chi(g)}{\chi(1)} . $$
 
-::: proposition prop:bpq-central-integral (Central characters are integral)
+::: proposition prop:bpq-central-integral (Central characters are integral) {lean="none: the proof needs the central character of an irreducible representation on the class sums of the group algebra, which is long and left to a later pass"}
 Let $\chi \in \operatorname{Irr}(G)$. For each class $C$ of $G$, $\omega_\chi(C)$ is an algebraic integer.
 :::
 
@@ -27,7 +27,7 @@ Left: the table of $S_4$, with the class sizes $1, 6, 3, 8, 6$ above the columns
 
 ## The theorem
 
-::: theorem thm:bpq-degree-divides (Degrees divide the order)
+::: theorem thm:bpq-degree-divides (Degrees divide the order) {lean="none: the proof needs the central character of an irreducible representation on the class sums of the group algebra, which is long and left to a later pass"}
 For each $\chi \in \operatorname{Irr}(G)$, the degree $\chi(1)$ divides $|G|$.
 :::
 
@@ -41,7 +41,7 @@ Each $\omega_\chi(C_k)$ is an algebraic integer by @prop:bpq-central-integral. E
 
 The check @alg:ctab-check of Chapter 4 tests this divisibility for each table it builds. A sharper bound replaces $|G|$ by the index of the center.
 
-::: corollary cor:bpq-center-degree (Degrees divide the index of the center)
+::: corollary cor:bpq-center-degree (Degrees divide the index of the center) {lean="none: the proof needs the central character of an irreducible representation on the class sums of the group algebra, which is long and left to a later pass"}
 For each $\chi \in \operatorname{Irr}(G)$, the degree $\chi(1)$ divides $[G : Z(G)]$.
 :::
 
@@ -61,6 +61,9 @@ Let $|G| = p^n$ with $n \le 3$. Each degree divides $p^n$ by @thm:bpq-degree-div
 
 1. For $n = 2$ each degree is $1$ or $p$. A character of degree $p$ and the trivial character would give $1 + p^2 > |G|$ in @cor:chor-sum-squares. So all degrees are $1$, $\ell = |G|$, and $G' = 1$.
 2. For $n = 3$ each degree is $1$ or $p$, since $p^4 > p^3$. Let $k$ characters have the degree $p$, so that $p^3 = \ell + kp^2$. Since $G$ is not abelian, $G' \ne 1$ and $\ell < p^3$. So $k \ge 1$, and $\ell = p^3 - kp^2$ is a multiple of $p^2$ below $p^3$. So $\ell = p^2$ and $k = p - 1$.
+:::
+
+::: lean cor:bpq-order-p2
 :::
 
 A3 proved part 1 with the center (A3, @cor:act-order-p-squared). For $p = 2$, part 2 gives the degrees $1, 1, 1, 1, 2$ of $D_4$ and of $Q_8$.

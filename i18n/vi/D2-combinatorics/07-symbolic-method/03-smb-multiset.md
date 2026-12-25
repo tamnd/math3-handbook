@@ -1,7 +1,7 @@
 ---
 title: Đa tập, tập và vòng
 source: content/D2-combinatorics/07-symbolic-method/03-smb-multiset.md
-source_hash: "5e5327cc"
+source_hash: "cc7a1d90"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $A(x)$ là một chuỗi lũy thừa hình thức có số hạng tự do 0.
 $$ \exp A = \sum_{k \ge 0} \frac{A^k}{k!} , \qquad \log \frac{1}{1 - A} = \sum_{k \ge 1} \frac{A^k}{k} $$ {#eq:smb-exp-log}
 là các chuỗi lũy thừa hình thức, và hệ số của $x^n$ trong mỗi tổng là một tổng hữu hạn trên $k \le n$. Với $A = x$, tổng thứ nhất là chuỗi $E(x)$ của @prop:gf-exp-add.
 
-::: lemma lem:smb-exp-log (Quy tắc cho exp và log)
+::: lemma lem:smb-exp-log (Quy tắc cho exp và log) {lean="none: needs `exp` and `log` of power series under `subst`; `log` is not in Mathlib"}
 Cho $A$ và $B$ là các chuỗi lũy thừa hình thức có số hạng tự do 0.
 
 1. $\exp(A + B) = \exp A \cdot \exp B$.
@@ -43,7 +43,7 @@ Một đa tập là một [[multiset-selection|đa tập]] theo nghĩa của D1,
 Một đa tập cỡ 10 từ một lớp các cây có gốc, với kích thước là số đỉnh. Các cây được nhóm theo loại, mỗi loại một màu, với bội $m_\beta$ của nó dưới nhóm. Mỗi loại $\beta$ cho thừa số $1/(1 - x^{\lvert \beta \rvert})$ của @eq:smb-multiset, và đa tập lấy số hạng $x^{m_\beta \lvert \beta \rvert}$ từ thừa số đó.
 :::
 
-::: theorem thm:smb-multiset (Phép dựng đa tập)
+::: theorem thm:smb-multiset (Phép dựng đa tập) {lean="none: needs Euler products over an infinite class, and `exp`/`log`"}
 Cho $\mathcal{B}$ là một lớp với $b_0 = 0$. Khi đó $\operatorname{MSET}(\mathcal{B})$ là một lớp, và hàm sinh của nó là
 $$ \operatorname{MSET}(\mathcal{B})(x) = \prod_{n \ge 1} \frac{1}{(1 - x^n)^{b_n}} = \exp \Bigl( \sum_{k \ge 1} \frac{B(x^k)}{k} \Bigr) . $$ {#eq:smb-multiset}
 :::
@@ -60,7 +60,7 @@ và tổng này trùng với $\sum_k B(x^k)/k$ đến $x^N$.
 
 Chuỗi ở vế phải của @eq:smb-multiset là [hàm mũ Pólya]{.idx} của $B$. Nó không phải là $\exp B(x)$. Các số hạng với $k \ge 2$ hiệu chỉnh cho các đối tượng lặp lại, và Chương 8 cho thấy chuỗi $\exp B(x)$ đơn thuần đếm các tập gồm các đối tượng có nhãn. Các phân hoạch số nguyên là ví dụ đầu tiên.
 
-::: corollary cor:smb-partitions-again (Phân hoạch là đa tập)
+::: corollary cor:smb-partitions-again (Phân hoạch là đa tập) {lean="none: rests on the log derivative of the Euler product"}
 Cho $\mathcal{I}$ là lớp các số nguyên dương. Khi đó $\operatorname{MSET}(\mathcal{I})$ là lớp các phân hoạch số nguyên, và chuỗi của nó là tích Euler @eq:gf-euler-product. Hơn nữa
 $$ n \, p(n) = \sum_{k=1}^{n} \sigma(k) \, p(n - k) \qquad (n \ge 1) , $$ {#eq:smb-sigma-recurrence}
 trong đó $\sigma(k)$ là tổng các ước của $k$.
@@ -124,13 +124,16 @@ Với $\mathcal{B} = \mathcal{I}$, đây là chuỗi $\prod_n (1 + x^n)$ của c
 Cho $\mathcal{B}$ là một lớp với $b_0 = 0$. Một vòng của $\mathcal{B}$ là một dãy $(\beta_1, \dots, \beta_k)$ với $k \ge 1$, sai khác một phép quay: các dãy $(\beta_1, \dots, \beta_k)$ và $(\beta_{j+1}, \dots, \beta_k, \beta_1, \dots, \beta_j)$ cho cùng một vòng. **Phép dựng vòng** $\operatorname{CYC}(\mathcal{B})$ là lớp các vòng này, với kích thước của dãy.
 :::
 
-::: theorem thm:smb-cycle (Phép dựng vòng)
+::: lean def:smb-cycle
+:::
+
+::: theorem thm:smb-cycle (Phép dựng vòng) {lean="none: needs `log` of power series and the Möbius computation"}
 Cho $\mathcal{B}$ là một lớp với $b_0 = 0$, và gọi $\varphi$ là hàm phi Euler. Khi đó
 $$ \operatorname{CYC}(\mathcal{B})(x) = \sum_{k \ge 1} \frac{\varphi(k)}{k} \log \frac{1}{1 - B(x^k)} . $$ {#eq:smb-cycle}
 :::
 
 ::: proof
-Cố định $k \ge 1$, và cho phép quay $\rho$ gửi $(\beta_1, \dots, \beta_k)$ thành $(\beta_2, \dots, \beta_k, \beta_1)$. Các vòng có $k$ số hạng là các lớp dãy dưới các lũy thừa của $\rho$. Với một dãy $s$, tập các $j \in \{0, \dots, k-1\}$ với $\rho^j s = s$ đóng với phép cộng modulo $k$. Vậy nó là tập các bội của phần tử dương nhỏ nhất $d$ của nó, một ước của $k$. Khi đó $s, \rho s, \dots, \rho^{d-1} s$ khác nhau, và vòng của $s$ có $d$ dãy, mỗi dãy được giữ cố định bởi $k/d$ phép quay. Vậy mỗi vòng cho đúng $k$ cặp $(s, j)$ với $\rho^j s = s$, và số vòng có $k$ số hạng bằng $1/k$ lần số cặp này.
+Cố định $k \ge 1$, và cho phép quay $\rho$ gửi $(\beta_1, \dots, \beta_k)$ thành $(\beta_2, \dots, \beta_k, \beta_1)$. Các vòng có $k$ số hạng là các lớp dãy dưới các lũy thừa của $\rho$. Với một dãy $s$, tập các $j \in \{0, \dots, k-1\}$ với $\rho^j s = s$ đóng với phép cộng modulo $k$. Gọi $d$ là phần tử dương nhỏ nhất của tập này, hoặc $d = k$ nếu tập này là $\{0\}$. Khi đó $d$ là một ước của $k$, và tập này gồm các bội của $d$. Vậy $s, \rho s, \dots, \rho^{d-1} s$ khác nhau, và vòng của $s$ có $d$ dãy, mỗi dãy được giữ cố định bởi $k/d$ phép quay. Vậy mỗi vòng cho đúng $k$ cặp $(s, j)$ với $\rho^j s = s$, và số vòng có $k$ số hạng bằng $1/k$ lần số cặp này.
 
 Đếm các cặp theo $j$. Đặt $g = \gcd(j, k)$. Một dãy được giữ cố định bởi $\rho^j$ đúng khi $\beta_i = \beta_{i+g}$ với mọi $i$, với chỉ số lấy modulo $k$, vì các bội của $j$ modulo $k$ là các bội của $g$. Một dãy như vậy là một khối $g$ số hạng lặp lại $k/g$ lần, với chuỗi $B(x^{k/g})^g$. Các $j$ với $\gcd(j, k) = g$ là $g j'$ với $\gcd(j', k/g) = 1$, và có $\varphi(k/g)$ số như vậy. Với $d = k/g$, các vòng có $k$ số hạng có chuỗi
 $$ \frac{1}{k} \sum_{d \mid k} \varphi(d) \, B(x^d)^{k/d} . $$

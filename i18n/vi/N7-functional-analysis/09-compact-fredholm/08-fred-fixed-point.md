@@ -1,14 +1,14 @@
 ---
 title: Định lý điểm bất động Schauder
 source: content/N7-functional-analysis/09-compact-fredholm/08-fred-fixed-point.md
-source_hash: "cfac8d8a"
+source_hash: "8d51ed3a"
 translator: agent
 reviewed_by: ""
 ---
 
 Tính compact cũng giúp giải các phương trình không tuyến tính. N3 đã phát biểu định lý Brouwer: mỗi ánh xạ liên tục từ hình cầu đơn vị đóng của $\mathbb{R}^n$ vào chính nó có một điểm bất động (@thm:cmap-brouwer). Năm 1930, Schauder chứng minh điều tương tự cho các tập lồi compact của không gian Banach [@schauder1930]. Chứng minh xấp xỉ ánh xạ bằng các ánh xạ trên các tập hữu hạn chiều. Trong mục này các vô hướng là số thực. Một không gian định chuẩn phức cũng là một không gian định chuẩn thực, nên điều này không làm mất tính tổng quát.
 
-::: lemma lem:fred-brouwer-convex (Định lý Brouwer cho tập lồi compact)
+::: lemma lem:fred-brouwer-convex (Định lý Brouwer cho tập lồi compact) {lean="none: Mathlib has no fixed point theorem of Brouwer"}
 Cho $E$ là một không gian định chuẩn thực hữu hạn chiều, và cho $C \subseteq E$ khác rỗng, compact và lồi. Khi đó mỗi ánh xạ liên tục $f \colon C \to C$ có một điểm bất động.
 :::
 
@@ -24,7 +24,7 @@ Vậy $r$ liên tục, và $f \circ r$ ánh xạ liên tục $\bar B$ vào $C \s
 Trái: một ánh xạ liên tục $f$ từ một hình tròn đóng vào chính nó, vẽ bằng các mũi tên từ các điểm $p$ tới $f(p)$, cùng điểm bất động của nó. Phải: phép xấp xỉ trong chứng minh của @thm:fred-schauder-fixed-point. Các điểm $x_i$ tạo thành một $\varepsilon$-lưới của tập, và $P_\varepsilon(x)$ là một trung bình của các $x_i$ nằm trong khoảng cách $\varepsilon$ tới $x$, nên nó nằm trong bao lồi của chúng.
 :::
 
-::: theorem thm:fred-schauder-fixed-point (Định lý điểm bất động Schauder)
+::: theorem thm:fred-schauder-fixed-point (Định lý điểm bất động Schauder) {lean="none: the proof needs the fixed point theorem of Brouwer, which Mathlib does not have"}
 1. Cho $C$ là một tập con lồi compact khác rỗng của một không gian định chuẩn $X$. Mỗi ánh xạ liên tục $f \colon C \to C$ có một điểm bất động.
 2. Cho $D$ là một tập con lồi đóng bị chặn khác rỗng của một không gian Banach $X$, và cho $f \colon D \to D$ liên tục với $f(D)$ compact tương đối. Khi đó $f$ có một điểm bất động.
 :::
@@ -42,7 +42,7 @@ $$ P_\varepsilon(x) = \frac{\sum_i \mu_i(x) \, x_i}{\sum_i \mu_i(x)} . $$
 
 N3 đã chứng minh định lý Peano bằng các đa giác Euler (@thm:asc-peano, và @exr:asc-peano-rn cho các hệ). Định lý Schauder cho một chứng minh thứ hai, không cần nghiệm xấp xỉ.
 
-::: corollary cor:fred-peano (Định lý Peano cho hệ phương trình)
+::: corollary cor:fred-peano (Định lý Peano cho hệ phương trình) {lean="none: the proof needs the fixed point theorem of Schauder; Mathlib has only the theorem of Picard and Lindelöf, which needs a Lipschitz condition"}
 Cho $t_0 \in \mathbb{R}$, $u_0 \in \mathbb{R}^n$ và $a, r, b > 0$. Cho $G$ liên tục trên $R = [t_0, t_0 + a] \times \{ u : |u - u_0| \le r \}$, với $|G| \le b$ trên $R$. Đặt $h = \min(a, r/b)$. Khi đó bài toán $u' = G(t, u)$, $u(t_0) = u_0$ có một nghiệm trên $J = [t_0, t_0 + h]$.
 :::
 
@@ -54,7 +54,7 @@ Khi đó $|(\Phi u)(t) - u_0| \le b h \le r$, nên $\Phi(D) \subseteq D$. Ngoài
 
 Định lý chỉ cho sự tồn tại. Bài toán $u' = 2 \sqrt{|u|}$, $u(0) = 0$ có các nghiệm $u = 0$ và $u = t^2$, nên nguyên lý ánh xạ co, vốn cho đúng một nghiệm, không áp dụng được cho nó.
 
-::: corollary cor:fred-nonlinear (Một phương trình tích phân phi tuyến)
+::: corollary cor:fred-nonlinear (Một phương trình tích phân phi tuyến) {lean="none: an application of the fixed point theorem of Schauder, which Mathlib does not have"}
 Cho $k$ liên tục trên $[0, 1]^2$, và cho $g \in C[0, 1]$, với giá trị thực. Khi đó phương trình
 $$ u(x) = g(x) + \int_0^1 k(x, y) \sin u(y) \, dy $$
 có một nghiệm $u \in C[0, 1]$.

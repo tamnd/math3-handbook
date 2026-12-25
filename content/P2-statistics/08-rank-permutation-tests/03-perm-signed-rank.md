@@ -14,6 +14,9 @@ $$ W^+ = \sum_{i : X_i > 0} R_i^+ . $$
 The **Wilcoxon signed-rank test** of $H_0 : \theta = 0$ rejects when $W^+$ is far from $\frac{n(n+1)}{4}$.
 :::
 
+::: lean def:perm-signed-rank
+:::
+
 ::: theorem thm:perm-signed-rank-null (The null law of the signed-rank statistic)
 Under $H_0$, $W^+$ has the law of $\sum_{k=1}^n k B_k$, where $B_1, \dots, B_n$ are independent Bernoulli variables with the parameter $\frac12$. Its probability generating function is
 $$ E z^{W^+} = 2^{-n} \prod_{k=1}^n (1 + z^k) , $$
@@ -26,6 +29,9 @@ Let $X$ have a continuous law that is symmetric about 0, and $t \ge 0$. Symmetry
 Let $D_k$ be the index of the value whose size has rank $k$, and $B_k = 1$ when $X_{D_k} > 0$. The indices $D_k$ depend only on the sizes, so given the sizes, $B_1, \dots, B_n$ are independent fair coins. Their law does not depend on the sizes, so they are independent fair coins without the condition too. Now $W^+ = \sum_k k B_k$. The generating function of $k B_k$ is $\frac{1 + z^k}{2}$, and the generating function of a sum of independent terms is the product (@thm:pgf-sum-independent). Replacing each $B_k$ with $1 - B_k$ keeps the law and maps $W^+$ to $\frac{n(n+1)}{2} - W^+$, which gives the symmetry.
 :::
 
+::: lean thm:perm-signed-rank-null
+:::
+
 The law is free of the symmetric law of the data. Expanding the product gives it: the coefficient of $z^w$ counts the subsets of $\{1, \dots, n\}$ with sum $w$. For $n = 3$, $(1 + z)(1 + z^2)(1 + z^3) = 1 + z + z^2 + 2z^3 + z^4 + z^5 + z^6$, so $P(W^+ = 3) = \frac{2}{8}$.
 
 ::: proposition prop:perm-signed-rank-moments (Mean and variance)
@@ -34,6 +40,9 @@ Under $H_0$, $E W^+ = \frac{n(n+1)}{4}$ and $\operatorname{Var} W^+ = \frac{n(n+
 
 ::: proof
 By @thm:perm-signed-rank-null, $E W^+ = \sum_k \frac k2 = \frac{n(n+1)}{4}$, and by independence $\operatorname{Var} W^+ = \sum_k \frac{k^2}{4} = \frac{n(n+1)(2n+1)}{24}$.
+:::
+
+::: lean prop:perm-signed-rank-moments
 :::
 
 For larger $n$, $W^+$ is close to normal with these moments. The product form gives an exact algorithm, which multiplies in one factor $1 + z^k$ at a time.
@@ -85,13 +94,19 @@ With no ties among the sizes, $W^+$ is the number of positive Walsh averages.
 A Walsh average $\frac{X_i + X_j}{2}$ is positive when the value with the larger size is positive. A positive $X_j$ whose size has the rank $r$ is the larger in size in exactly $r$ pairs $\{i, j\}$, counting the pair with $i = j$. Summing over the positive values gives $W^+$.
 :::
 
+::: lean lem:perm-walsh
+:::
+
 So the test of $H_0 : \theta = \theta_0$ uses the number of Walsh averages above $\theta_0$. Under the hypothesis this number has its centre at half the averages. The value of $\theta_0$ that puts half the Walsh averages on each side is their median.
 
 ::: definition def:perm-hodges-lehmann (Hodges-Lehmann estimator)
 The **Hodges-Lehmann estimator** of the centre $\theta$ of a symmetric law is the median of the Walsh averages $\frac{X_i + X_j}{2}$, $1 \le i \le j \le n$.
 :::
 
-For Darwin's data the 120 Walsh averages have the median 25 eighths of an inch, which is 3.1 inches (@fig:perm-walsh). The mean is 20.9 and the median 24. The estimator lies between the two: like the median, it resists a few wild values, and like the mean, it uses all the data. Hodges and Lehmann proposed it in 1963 [@hodges1963].
+::: lean def:perm-hodges-lehmann
+:::
+
+For Darwin's data the 120 Walsh averages have the median 25 eighths of an inch, which is 3.1 inches (@fig:perm-walsh). The mean is 20.9 and the median 24. The estimate 25 is a little above both. Like the median, the estimator resists a few wild values, and like the mean, it uses all the data. Hodges and Lehmann proposed it in 1963 [@hodges1963].
 
 ::: figure fig:perm-walsh {fig=p2-perm-walsh width=0.82}
 Darwin's 15 differences (top row) and their 120 Walsh averages (dots below, stacked in bins of width 4). The dashed line is the median of the Walsh averages, 25, the Hodges-Lehmann estimate.

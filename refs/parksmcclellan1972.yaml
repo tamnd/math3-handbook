@@ -1,0 +1,12 @@
+key: parksmcclellan1972
+type: article
+authors: [Thomas W. Parks, James H. McClellan]
+title: Chebyshev approximation for nonrecursive digital filters with linear phase
+journal: IEEE Transactions on Circuit Theory
+volume: 19
+number: 2
+year: 1972
+pages: 189-194
+doi: 10.1109/TCT.1972.1083419
+open: false
+note: The design of filters with linear phase as a weighted uniform approximation, solved by an exchange method.

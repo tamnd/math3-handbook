@@ -1,7 +1,7 @@
 ---
 title: "Trường hợp xấu nhất, trường hợp trung bình và các công cụ phân tích"
 source: content/D12-algorithms/01-ram-amortized/03-amz-analysis.md
-source_hash: "1234b373"
+source_hash: "7cff8178"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,11 +15,17 @@ Gọi $c(I)$ là số bước của một thuật toán trên đầu vào $I$. *
 $$ T(n) = \max \{\, c(I) : I \text{ là một đầu vào có kích thước } n \,\} . $$
 :::
 
+::: lean def:amz-worst-case
+:::
+
 Đây là thời gian chạy của D1. Nó là một sự bảo đảm: không đầu vào nào có kích thước $n$ tốn nhiều hơn $T(n)$. Khi cuốn sách này nói “chi phí” mà không thêm chữ nào nữa, nó muốn nói chi phí trong trường hợp xấu nhất.
 
 ::: definition def:amz-average-case (Chi phí trung bình)
 Với mỗi $n$, cố định một phân phối xác suất trên các đầu vào có kích thước $n$, và gọi $I_n$ là một đầu vào ngẫu nhiên có phân phối đó. **Chi phí trung bình** của thuật toán là kỳ vọng
 $$ A(n) = \mathbb{E}[c(I_n)] = \sum_{I} \Pr[I_n = I] \, c(I) . $$
+:::
+
+::: lean def:amz-average-case
 :::
 
 Chi phí trung bình nhiều nhất là bằng chi phí trong trường hợp xấu nhất, vì một giá trị trung bình nhiều nhất là bằng giá trị lớn nhất. Nó phụ thuộc vào phân phối, và phân phối phải phù hợp với cách dùng thuật toán.
@@ -46,6 +52,9 @@ Nếu $f$ không tăng trên $[a, b]$ thì hai bất đẳng thức đổi chi�
 Với $k \le x \le k + 1$ ta có $f(k) \le f(x) \le f(k+1)$. Lấy tích phân trên $[k, k+1]$: $f(k) \le \int_k^{k+1} f(x)\,dx \le f(k+1)$. Cộng các bất đẳng thức này với $k = a, \dots, b - 1$. Với $f$ không tăng, mọi bất đẳng thức đều đổi chiều.
 :::
 
+::: lean prop:amz-sum-integral
+:::
+
 Với $f(x) = 1/x$ trên $[1, n+1]$ và trên $[1, n]$, mệnh đề này cho $\ln(n+1) \le H_n \le 1 + \ln n$ với số điều hòa $H_n = 1 + 1/2 + \dots + 1/n$, như ở @prop:harmonic-log. @fig:amz-sum-integral cho thấy trường hợp $f(x) = \log_2 x$. Vì $\ln x$ có nguyên hàm $x \ln x - x$, hàm $\log_2 x$ có nguyên hàm $x \log_2 x - x \log_2 e$.
 
 ::: figure fig:amz-sum-integral {fig=d12-amz-sum-integral width=0.8}
@@ -66,6 +75,9 @@ Vậy $\log_2 n! = n \log_2 n - n \log_2 e + O(\log n)$.
 Ta có $\log_2 n! = \sum_{k=2}^{n} \log_2 k$, và $\log_2 x$ tăng. @prop:amz-sum-integral trên $[1, n]$ cho cận dưới
 $$ \log_2 n! \geq \int_1^n \log_2 x\,dx = n \log_2 n - n \log_2 e + \log_2 e . $$
 Trên $[1, n+1]$ nó cho $\log_2 n! \le (n+1) \log_2 (n+1) - n \log_2 e$. Mà $\log_2(n+1) = \log_2 n + \log_2(1 + 1/n) \le \log_2 n + (\log_2 e)/n$, vì $\ln(1 + y) \le y$. Vậy $(n+1) \log_2(n+1) \le n \log_2 n + \log_2 n + 2 \log_2 e$, ở đây ta đã dùng $(n+1)/n \le 2$. Điều này cho cận trên.
+:::
+
+::: lean prop:amz-log-factorial
 :::
 
 Với $n = 8$ các cận là $13.90 \le 15.30 \le 18.34$, và riêng tích phân trên $[1, 9]$ cho 16.99.

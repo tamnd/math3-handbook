@@ -1,0 +1,12 @@
+key: conlonfoxsudakov2010
+type: article
+authors: [David Conlon, Jacob Fox, Benny Sudakov]
+title: An approximate version of Sidorenko's conjecture
+journal: Geometric and Functional Analysis
+volume: 20
+number: 6
+year: 2010
+pages: 1354-1366
+doi: 10.1007/s00039-010-0097-0
+open: false
+note: Proves the conjecture for each bipartite graph with a vertex that is joined to the whole other part, and deduces an approximate form for all bipartite graphs.

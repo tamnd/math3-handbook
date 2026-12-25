@@ -26,8 +26,14 @@ $$ \sigma(\alpha^d) = \zeta^{dk_\sigma}\alpha^d = \alpha^d . $$
 So $\alpha^d$ is fixed by the whole group, and $\alpha^d \in K$ by @thm:ftgt-galois-equiv. Finally, $x^n - a$ is irreducible exactly when $\alpha$ has degree $n$ over $K$, that is, when $d = n$.
 :::
 
+::: lean thm:kumm-pure
+:::
+
 ::: definition def:kumm-kummer (Kummer extension)
 Let $K$ be a field of characteristic 0 that contains a primitive $n$-th root of unity. An extension $K(\alpha)/K$ with $\alpha^n \in K$ is a **Kummer extension** of exponent $n$.
+:::
+
+::: lean def:kumm-kummer
 :::
 
 ::: example ex:kumm-pure-examples (Three pure equations)
@@ -44,7 +50,7 @@ Over $\mathbb{Q}$ the roots of unity are missing, and the group grows. Let $\alp
 The five roots $\alpha_k = \zeta^k\alpha$ of $x^5 - 2$ form a regular pentagon on the circle of radius $\alpha = \sqrt[5]{2} \approx 1.1487$. The real root $\alpha_0$ lies on the positive axis. Complex conjugation swaps $\alpha_1$ with $\alpha_4$ and $\alpha_2$ with $\alpha_3$.
 :::
 
-::: proposition prop:kumm-x5-minus-2 (The Galois group of x⁵ − 2)
+::: proposition prop:kumm-x5-minus-2 (The Galois group of x⁵ − 2) {lean="none: the statement is a computation in the splitting field of x^5 - 2 over Q, which Mathlib does not carry out"}
 The splitting field $L = \mathbb{Q}(\alpha, \zeta)$ of $x^5 - 2$ has degree 20 over $\mathbb{Q}$. Each $\sigma \in \operatorname{Gal}(L/\mathbb{Q})$ has $\sigma(\zeta) = \zeta^a$ and $\sigma(\alpha) = \zeta^b\alpha$ for some $a \in (\mathbb{Z}/5)^\times$ and $b \in \mathbb{Z}/5$, and then $\sigma(\alpha_k) = \alpha_{ak + b}$. The map that sends $\sigma$ to $k \mapsto ak + b$ is an isomorphism from $\operatorname{Gal}(L/\mathbb{Q})$ onto the group $F_{20}$ of the maps $k \mapsto ak + b$ of $\mathbb{Z}/5$ with $a \neq 0$.
 :::
 

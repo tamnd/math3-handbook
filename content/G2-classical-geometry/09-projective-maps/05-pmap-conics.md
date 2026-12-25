@@ -8,11 +8,14 @@ In the affine plane, the ellipse, the parabola and the hyperbola are three kinds
 Let $S$ be an invertible symmetric $3 \times 3$ matrix over $F$. The set $C_S = \{[x] \in \mathbf{P}^2(F) : x^{\mathsf T} S x = 0\}$ is a **projective conic** if it is not empty. We call $S$ a matrix of the conic.
 :::
 
+::: lean def:pmap-projective-conic
+:::
+
 The condition $x^{\mathsf T} S x = 0$ does not depend on the choice of $x$ in its class, because $(\lambda x)^{\mathsf T} S (\lambda x) = \lambda^2 x^{\mathsf T} S x$. The matrices $S$ and $\lambda S$ give the same conic. The real matrix $\operatorname{diag}(1, 1, -1)$ gives the circle $x^2 + y^2 = z^2$, which in the chart $z = 1$ is the unit circle.
 
 A projective transformation $[A]$ maps $C_S$ to a conic. Indeed $y = Ax$ gives $x^{\mathsf T} S x = y^{\mathsf T} S' y$ with $S' = A^{-\mathsf T} S A^{-1}$, so $[A](C_S) = C_{S'}$. The matrix $S'$ is again symmetric and invertible.
 
-::: theorem thm:pmap-conic-normal-form (One conic up to projective maps)
+::: theorem thm:pmap-conic-normal-form (One conic up to projective maps) {lean="none: the proof is long and is left to a later pass"}
 Every projective conic over $F$ is the image of the conic $xz = y^2$ under a projective transformation.
 :::
 
@@ -28,7 +31,7 @@ Over $\mathbb{R}$ the circle $x^2 + y^2 = z^2$ is a conic, so it is projectively
 
 In the chart $z = 1$, the circle is an ellipse. Other charts show other curves. The conic $xz = y^2$ in the chart $z = 1$ is the parabola $x = y^2$, and in the chart $y = 1$ it is the hyperbola $xz = 1$. In general, a conic is an ellipse, a parabola or a hyperbola in a chart when it meets the line at infinity of the chart in $0$, $1$ or $2$ points. You find the parabola and the hyperbola as images of a circle in @exr:pmap-affine-types.
 
-::: proposition prop:pmap-conic-parametrization (Rational parametrization)
+::: proposition prop:pmap-conic-parametrization (Rational parametrization) {lean="none: this library has not stated it yet"}
 The map $[s:t] \mapsto [s^2 : st : t^2]$ is a bijection from $\mathbf{P}^1(F)$ to the conic $xz = y^2$. So a conic over $\mathbb{F}_q$ has exactly $q + 1$ points.
 :::
 
@@ -38,7 +41,7 @@ The image lies on the conic, since $s^2 t^2 = (st)^2$. Let $[x:y:z]$ be on the c
 
 The pencil of lines through a point $P$ is a line of the dual plane. So a projective map from the pencil at $P$ to the pencil at $Q$ makes sense.
 
-::: theorem thm:pmap-steiner (Steiner's construction)
+::: theorem thm:pmap-steiner (Steiner's construction) {lean="none: the proof is long and is left to a later pass"}
 Let $P \ne Q$ be points of $\mathbf{P}^2(F)$, and $\varphi$ a projective map from the pencil at $P$ to the pencil at $Q$ with $\varphi(PQ) \ne PQ$. Then the points $\ell \cap \varphi(\ell)$ form a projective conic through $P$ and $Q$. Every conic through $P$ and $Q$ arises in this way.
 :::
 

@@ -17,6 +17,9 @@ The **matrix of the conic** $q(x) = x^{\mathsf T} A x + 2 b^{\mathsf T} x + c$ i
 $$ \hat A = \begin{pmatrix} A & b \\ b^{\mathsf T} & c \end{pmatrix} = \begin{pmatrix} a_{11} & a_{12} & b_1 \\ a_{12} & a_{22} & b_2 \\ b_1 & b_2 & c \end{pmatrix} . $$
 :::
 
+::: lean def:cnq-conic-matrix
+:::
+
 Multiply out to check that $q(x) = \hat x^{\mathsf T} \hat A \hat x$. So $q$ is the restriction of the quadratic form of $\hat A$ on $\mathbb{R}^3$ to the plane $x_3 = 1$. Chapter 9 uses the whole form, and gets the projective conics of @def:pmap-projective-conic.
 
 ::: example ex:cnq-matrix (A matrix)
@@ -41,9 +44,12 @@ A translation $x = x' + t$ changes the linear part to $A t + b$ and the constant
 A conic $q$ is a **degenerate conic** if $q = \ell_1 \ell_2$ for two polynomials $\ell_1$, $\ell_2$ of degree $1$ with complex coefficients. Otherwise $q$ is nondegenerate.
 :::
 
+::: lean def:cnq-degenerate
+:::
+
 The degenerate conics include two crossing lines $x^2 - y^2 = (x - y)(x + y)$, two parallel lines $x^2 - 1$ and the double line $x^2$. They also include $x^2 + y^2 = (x + iy)(x - iy)$, with the single real point $0$, and $x^2 + 1 = (x + i)(x - i)$, with no real point.
 
-::: proposition prop:cnq-degenerate-det (Degenerate conics and the determinant)
+::: proposition prop:cnq-degenerate-det (Degenerate conics and the determinant) {lean="none: this library has not stated it yet"}
 A conic $q$ is degenerate if and only if $\det \hat A = 0$.
 :::
 

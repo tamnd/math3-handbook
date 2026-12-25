@@ -1,0 +1,10 @@
+key: rudin1991
+type: book
+authors: [Walter Rudin]
+title: Functional Analysis
+edition: 2
+publisher: McGraw-Hill, New York
+year: 1991
+isbn: 0-07-054236-8
+open: false
+note: A graduate text. Part I treats topological vector spaces, locally convex spaces, Fréchet spaces and the Hahn-Banach and Baire theorems in them. Chapters 6 and 7 build the topology of the space of test functions, the distributions, their derivatives and supports, and the Fourier transform with the tempered distributions.

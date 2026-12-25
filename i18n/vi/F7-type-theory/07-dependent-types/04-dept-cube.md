@@ -1,7 +1,7 @@
 ---
 title: "Khối lập phương λ"
 source: content/F7-type-theory/07-dependent-types/04-dept-cube.md
-source_hash: "762454e6"
+source_hash: "b79cc738"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,9 +13,12 @@ Một **hệ kiểu thuần** được cho bởi một tập $\mathcal{S}$ các 
 $$ t ::= x \mid s \mid \Pi x{:}t.t \mid \lambda x{:}t.t \mid t\,t $$
 với quy tắc β $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$ và đẳng thức β $=_\beta$ của @def:ulc-beta-eta. Các quy tắc định kiểu của nó là
 $$ \dfrac{}{\vdash s_1 : s_2}\ \mathrm{axiom}\ (s_1 : s_2 \in \mathcal{A}) \qquad \dfrac{\Gamma \vdash A : s}{\Gamma, x : A \vdash x : A}\ \mathrm{start} \qquad \dfrac{\Gamma \vdash t : C \quad \Gamma \vdash A : s}{\Gamma, x : A \vdash t : C}\ \mathrm{weakening} $$
-$$ \dfrac{\Gamma \vdash A : s_1 \quad \Gamma, x : A \vdash B : s_2}{\Gamma \vdash \Pi x{:}A.B : s_3}\ \mathrm{product}\ ((s_1, s_2, s_3) \in \mathcal{R}) \qquad \dfrac{\Gamma, x : A \vdash b : B \quad \Gamma \vdash \Pi x{:}A.B : s}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \mathrm{abstraction} $$
+$$ \begin{gathered} \dfrac{\Gamma \vdash A : s_1 \quad \Gamma, x : A \vdash B : s_2}{\Gamma \vdash \Pi x{:}A.B : s_3}\ \mathrm{product}\ ((s_1, s_2, s_3) \in \mathcal{R}) \\[8pt] \dfrac{\Gamma, x : A \vdash b : B \quad \Gamma \vdash \Pi x{:}A.B : s}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \mathrm{abstraction} \end{gathered} $$
 $$ \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \mathrm{application} \qquad \dfrac{\Gamma \vdash t : A \quad \Gamma \vdash B : s \quad A =_\beta B}{\Gamma \vdash t : B}\ \mathrm{conversion} $$
 trong đó $s, s_1, s_2, s_3 \in \mathcal{S}$, và trong các quy tắc khởi đầu và làm yếu biến $x$ chưa được khai báo trong $\Gamma$. Một quy tắc $(s_1, s_2)$ là cách viết tắt của $(s_1, s_2, s_2)$.
+:::
+
+::: lean def:dept-pts
 :::
 
 Quy tắc chuyển đổi chính là quy tắc mà @sec:dept-pi đã ngầm thừa nhận. **Khối lập phương λ** là họ gồm tám hệ kiểu thuần với $\mathcal{S} = \{*, \square\}$, tiên đề $* : \square$, quy tắc $(*, *)$, và một tập con bất kỳ của $(\square, *)$, $(*, \square)$ và $(\square, \square)$. Quy tắc $(*, *)$ tạo ra các kiểu $A \to B$ của phép tính định kiểu đơn giản, và $(\square, *)$ tạo ra các kiểu $\Pi X{:}*.A$ của Hệ F. Quy tắc $(*, \square)$ tạo ra kind (kiểu của một kiểu) $\mathrm{Nat} \to *$ của một họ như $\mathrm{Vec}$, và $(\square, \square)$ tạo ra kind $* \to *$ của các toán tử kiểu. @fig:dept-cube vẽ tám đỉnh.
@@ -49,7 +52,10 @@ Với phần 3, quy nạp theo phép suy dẫn. Trong trường hợp áp dụng
 Với phần 4, định lý Church-Rosser (@thm:ulc-church-rosser) đúng với cùng chứng minh, vì $\Pi$ chỉ là thêm một phép buộc biến. Một phép rút gọn của $\Pi x{:}A.B$ nằm bên trong $A$ và $B$, nên kết quả rút gọn chung là $\Pi x{:}A_2.B_2$ với $A \twoheadrightarrow_\beta A_2$, $A' \twoheadrightarrow_\beta A_2$, $B \twoheadrightarrow_\beta B_2$ và $B' \twoheadrightarrow_\beta B_2$.
 :::
 
-::: theorem thm:dept-subject-reduction (Tính bảo toàn kiểu qua rút gọn)
+::: lean lem:dept-pts-basic
+:::
+
+::: theorem thm:dept-subject-reduction (Tính bảo toàn kiểu qua rút gọn) {lean="none: chứng minh cần tính đơn ánh của kiểu Pi, điều này cần tính hợp lưu của phép rút gọn beta, và chứng minh dài"}
 Trong mọi hệ kiểu thuần, nếu $\Gamma \vdash t : C$ và $t \to_\beta t'$, thì $\Gamma \vdash t' : C$.
 :::
 
@@ -70,6 +76,9 @@ Phần 1 đúng vì một phép suy dẫn với $\mathcal{R}$ chỉ dùng các q
 Ngược lại, giả sử $A : * \vdash \lambda B{:}*.\,\lambda x{:}B.x : C$. Bổ đề sinh cho một kiểu $D$ của $\lambda x{:}B.x$ trong $\Gamma = A : *, B : *$ với $A : * \vdash \Pi B{:}*.D : s$, rồi $A : * \vdash * : s_1$, $\Gamma \vdash D : s_2$ và một quy tắc $(s_1, s_2, s_3)$. Bổ đề sinh cho $*$ cho $s_1 =_\beta \square$, nên $s_1 = \square$, vì các hạng thức chuẩn tắc khác nhau thì không bằng β. Bổ đề sinh cho λ bên trong cho $D =_\beta B \to B$, và theo Church-Rosser và tính bảo toàn kiểu qua rút gọn, $\Gamma \vdash B \to B : s_2$. Cả hai phần của $B \to B$ đều có loại $*$, và quy tắc duy nhất của khối lập phương bắt đầu bằng $(*, *)$ là $(*, *, *)$, nên $s_2 = *$. Vậy quy tắc $(\square, *)$ thuộc hệ.
 :::
 
+::: lean thm:dept-cube
+:::
+
 ::: algorithm alg:dept-pts (Suy luận kiểu cho một hệ kiểu thuần)
 Đầu vào: các loại, tiên đề và quy tắc của một hệ, một ngữ cảnh, và một hạng thức $t$. Đầu ra: một kiểu của $t$, hoặc quy tắc đầu tiên thất bại.
 
@@ -78,6 +87,9 @@ Ngược lại, giả sử $A : * \vdash \lambda B{:}*.\,\lambda x{:}B.x : C$. B
 3. Nếu $t = \Pi x{:}A.B$, suy ra loại $s_1$ của $A$ và, sau khi thêm $x : A$, loại $s_2$ của $B$, mỗi loại sai khác phép chuẩn hóa. Trả về $s_3$ nếu $(s_1, s_2, s_3) \in \mathcal{R}$, hoặc thất bại với “no rule”.
 4. Nếu $t = \lambda x{:}A.b$, thêm $x : A$, suy ra kiểu $B$ của $b$, kiểm tra bằng bước 3 rằng $\Pi x{:}A.B$ có một loại, và trả về $\Pi x{:}A.B$.
 5. Nếu $t = f\,a$, chuẩn hóa kiểu của $f$ thành $\Pi x{:}A.B$, suy ra kiểu $A'$ của $a$, so sánh các dạng chuẩn tắc của $A$ và $A'$, và trả về $B[x := a]$.
+:::
+
+::: lean alg:dept-pts
 :::
 
 Các bước đi theo bổ đề sinh, và phép chuẩn hóa dùng phương pháp của @sec:dept-checking. Bước 3 trong `pts.go` như sau:
@@ -116,7 +128,7 @@ rule  (*,*) (□,*) (*,□) (□,□)
 
 Trong $\lambda{\to}$ hàm đồng nhất đa hình thất bại ở bước 3 với `no rule (□, *)`.
 
-::: proposition prop:dept-system-f (Hệ F là λ2)
+::: proposition prop:dept-system-f (Hệ F là λ2) {lean="none: phép dịch cần một dãy chỉ số chung cho các biến kiểu và biến hạng thức của System F, và chứng minh dài"}
 Dịch các kiểu và hạng thức của Hệ F (@def:sysf-typing) bằng $\forall X.A \mapsto \Pi X{:}*.A$, $A \to B \mapsto \Pi y{:}A.B$ với $y$ mới, $\Lambda X.M \mapsto \lambda X{:}*.M$ và $M\,[A] \mapsto M\,A$, và viết $M'$ cho bản dịch của $M$. Nếu $\Gamma \vdash M : A$ trong Hệ F, thì $\Theta \vdash M' : A'$ trong $\lambda 2$ với mỗi ngữ cảnh $\Theta$ liệt kê $\Gamma'$ và một khai báo $X : *$ cho mỗi biến kiểu tự do trong $\Gamma$, $M$ hoặc $A$, mỗi khai báo đứng trước lần dùng đầu tiên của nó.
 :::
 

@@ -14,6 +14,9 @@ $$ E \colon V \to V^{**}, \qquad E(v) = \operatorname{ev}_v $$
 is the evaluation map of $V$.
 :::
 
+::: lean def:dual-evaluation-map
+:::
+
 Each $\operatorname{ev}_v$ is linear in $\varphi$, since the operations of $V^{*}$ are defined by $(\varphi + \psi)(v) = \varphi(v) + \psi(v)$ and $(c\varphi)(v) = c\,\varphi(v)$. So $\operatorname{ev}_v$ lies in $V^{**}$. The map $E$ is linear in $v$, since each $\varphi$ is linear: $\operatorname{ev}_{u + v}(\varphi) = \varphi(u) + \varphi(v)$, and similarly for multiples.
 
 ::: proposition prop:dual-evaluation-injective (The evaluation map is one to one)
@@ -22,6 +25,9 @@ For every vector space $V$, of any dimension, the evaluation map $E \colon V \to
 
 ::: proof
 The two statements say the same thing, since $E(v) = 0$ means $\varphi(v) = 0$ for all $\varphi$. Let $v \neq 0$. The set $\{v\}$ is independent, so it is part of a basis of $V$ by @thm:fld-basis-exists. By @thm:fld-free-on-basis there is a functional with the value 1 on $v$ and 0 on the other vectors of the basis.
+:::
+
+::: lean prop:dual-evaluation-injective
 :::
 
 In infinite dimension the proof uses Zorn's lemma, through the existence of a basis. For $V = F[x]$ no choice is needed: a nonzero polynomial has a nonzero coefficient, and the functional that reads it does the job.
@@ -63,6 +69,9 @@ If $V$ is infinite-dimensional, the evaluation map $E \colon V \to V^{**}$ is no
 Let $(b_i)_{i \in I}$ be a basis of $V$, with $I$ infinite, and let $\varphi_i$ be the coordinate functionals. Let $\sigma$ be the sum of all coordinates, $\sigma(v) = \sum_i \varphi_i(v)$. Each $v$ has only finitely many nonzero coordinates, so the sum is finite, and $\sigma$ is a functional. It is not in the span $U$ of the $\varphi_i$. A finite combination of the $\varphi_i$ is 0 on each $b_j$ with $j$ outside a finite set, while $\sigma(b_j) = 1$.
 
 So the family $(\varphi_i)_{i \in I}$ together with $\sigma$ is independent in $V^{*}$. Extend it to a basis of $V^{*}$ (@thm:fld-basis-exists). By @thm:fld-free-on-basis there is a $\theta$ in $V^{**}$ with $\theta(\varphi_i) = 0$ for all $i$ and $\theta(\sigma) = 1$. Suppose $\theta = \operatorname{ev}_v$. Then $\varphi_i(v) = 0$ for all $i$, so all coordinates of $v$ are 0 and $v = 0$. But $\operatorname{ev}_0(\sigma) = 0 \neq 1$. So $\theta$ is not in the image of $E$.
+:::
+
+::: lean prop:dual-double-dual-infinite
 :::
 
 For $V = F[x]$ the functional $\sigma$ is $\operatorname{ev}_1$ of @ex:dual-polys-not-basis. The element $\theta$ of $V^{**}$ in the proof cannot be written down: it comes from Zorn's lemma. This is typical of the duals of infinite-dimensional spaces in pure algebra. Analysis uses a smaller dual, the continuous functionals on a normed space. For many spaces of analysis that dual has a double dual equal to the space again, but that is a different theorem, about a different dual.

@@ -1,0 +1,5 @@
+title: Perturbation theory and KAM
+budget: 32
+concepts: [averaging-principle, adiabatic-invariant, small-divisors, diophantine-condition, lindstedt-series, kolmogorov-nondegeneracy, kam-theorem, kicked-rotor]
+figures: [c8-kam-opening, c8-kam-averaging, c8-kam-kapitza, c8-kam-adiabatic, c8-kam-divisors, c8-kam-diophantine, c8-kam-duffing, c8-kam-rotor-small, c8-kam-rotor-large, c8-kam-islands]
+sources: [arnold1989, kolmogorov1954, arnold1963, arnold1963b, arnold1964, moser1962, moser1973, poincare1892, lindstedt1882, chirikov1979, greene1979, mather1984, mackay1985, henon1964, kapitza1951, landau1976, josesaletan1998, goldsteinpoolesafko2002]

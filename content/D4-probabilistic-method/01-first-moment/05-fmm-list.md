@@ -2,13 +2,13 @@
 title: Random splits of colors
 ---
 
-In a [[list-coloring|list coloring]] each vertex $v$ has its own list $L(v)$ of allowed colors, and adjacent vertices get different colors. The [[choice-number|choice number]] $\operatorname{ch}(G)$ is the least $k$ such that $G$ has such a coloring for every assignment of lists of size $k$. A bipartite graph has chromatic number 2, but D3 showed that its choice number can be large (@thm:lcol-bipartite-not-choosable). This section finds $\operatorname{ch}(K_{n,n})$ up to a factor $1 + o(1)$.
+In a [[list-coloring|list coloring]] each vertex $v$ has its own list $L(v)$ of allowed colors, and adjacent vertices get different colors. The [[choice-number|choice number]] $\operatorname{ch}(G)$ is the least $k$ such that $G$ has such a coloring for every assignment of lists of size $k$. A bipartite graph has chromatic number at most 2, but D3 showed that its choice number can be large (@thm:lcol-bipartite-not-choosable). This section finds $\operatorname{ch}(K_{n,n})$ up to a factor $1 + o(1)$.
 
 ## The upper bound
 
 In $K_{n,n}$ every left vertex is adjacent to every right vertex. So a coloring is proper exactly when no color is used on both sides. This suggests deciding first which colors may go left and which may go right.
 
-::: theorem thm:fmm-list-knn (Erdős, Rubin and Taylor)
+::: theorem thm:fmm-list-knn (Erdős, Rubin and Taylor) {lean="none: list colorings are not in Mathlib, and the proof needs a random split of the colors"}
 Let $k \ge 1$ and $n < 2^{k-1}$. Then $K_{n,n}$ is [[k-choosable-graph|k-choosable]]. Hence $\operatorname{ch}(K_{n,n}) \le \log_2 n + 2$ for every $n \ge 1$.
 :::
 
@@ -34,7 +34,7 @@ A random split of the colors for $K_{4,4}$, with lists of 3 colors from $\{0, \d
 
 A hypergraph without property B gives lists that defeat every split.
 
-::: proposition prop:fmm-list-lower (Lists from a hypergraph)
+::: proposition prop:fmm-list-lower (Lists from a hypergraph) {lean="none: needs list colorings, which are not in Mathlib"}
 Let $H$ be a $k$-uniform hypergraph with $m$ edges and without property B. Then $K_{m,m}$ is not $k$-choosable. Hence $\operatorname{ch}(K_{n,n}) > k$ for every $n \ge m(k)$.
 :::
 

@@ -8,7 +8,7 @@ D1 drew graphs with polygonal arcs as edges (@def:plane-graph), and a drawing di
 
 The proofs of this chapter use the Jordan curve theorem (@thm:col-jordan) and three more facts on drawings. We state them without proofs, which are long; see [@diestel2017, Chapter 4].
 
-::: theorem thm:kur-plane-facts (Facts on drawings)
+::: theorem thm:kur-plane-facts (Facts on drawings) {lean="none: needs the topology of plane drawings, such as the Jordan curve theorem, which Mathlib does not have"}
 Let $G$ be a plane graph.
 
 1. An edge of $G$ that lies on a cycle has two different faces on its two sides. A bridge has the same face on both sides.
@@ -18,7 +18,7 @@ Let $G$ be a plane graph.
 
 Fact 1 is in D1. Fact 2 follows from the Jordan curve theorem. For fact 3, put the plane onto a sphere so that every point of the plane goes to a point of the sphere other than the north pole. Turn the sphere until a point of $F$ is at the north pole, and put the sphere back onto the plane. The face $F$ now contains all points far from the origin, so it is the outer face. Lines become circles under this map, so the edges are now made of arcs of circles, and we replace each such arc by a polygonal arc close to it.
 
-::: proposition prop:kur-face-cycles (Faces of 2-connected graphs)
+::: proposition prop:kur-face-cycles (Faces of 2-connected graphs) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 In a 2-connected plane graph the boundary of each face is a cycle.
 :::
 
@@ -30,7 +30,7 @@ By @thm:kcon-whitney-two-connected the graph $G$ has an ear decomposition $G_0 \
 
 Color the countries of a map, with different colors for countries that share a border. This is a coloring of the faces of a plane graph, and it becomes a coloring of vertices when we pass to the dual. Duals may have loops and multiple edges, so they are [[multigraph|multigraphs]].
 
-::: definition def:kur-dual (Dual graph)
+::: definition def:kur-dual (Dual graph) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 Let $G$ be a connected plane graph. Its **dual graph** $G^{*}$ is the plane multigraph with one vertex $f^{*}$ in each face $f$ of $G$. For each edge $e$ of $G$ it has an edge $e^{*}$ that joins the vertices of the two faces on the two sides of $e$. The arc of $e^{*}$ crosses the arc of $e$ once and meets no other part of the drawing of $G$.
 :::
 
@@ -40,7 +40,7 @@ If $e$ is a bridge, both sides of $e$ lie in one face by fact 1, and $e^{*}$ is 
 A plane graph $G$ (dots, solid edges) with 5 vertices, 6 edges and 3 faces, and its dual $G^{*}$ (rings, dashed edges). The bridge of $G$ at the vertex of degree 1 gives a loop of $G^{*}$. The outer face shares two edges with each of the two triangles, so $G^{*}$ has two edges from the outer vertex to each other vertex.
 :::
 
-::: proposition prop:kur-dual-faces (Counts for the dual)
+::: proposition prop:kur-dual-faces (Counts for the dual) {lean="none: needs the faces of plane drawings and Euler's formula"}
 Let $G$ be a connected plane graph with $n$ vertices, $m$ edges and $f$ faces. Then $G^{*}$ is connected and has $f$ vertices, $m$ edges and $n$ faces. The degree of $f^{*}$ in $G^{*}$ is the length of the face $f$.
 :::
 
@@ -54,13 +54,13 @@ In fact each face of $G^{*}$ contains exactly one vertex of $G$, and $(G^{*})^{*
 
 A plane graph with many edges has short faces. The extreme case has only triangles.
 
-::: definition def:kur-triangulation (Plane triangulation)
+::: definition def:kur-triangulation (Plane triangulation) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 A **plane triangulation** is a plane graph with at least three vertices in which the boundary of every face is a triangle. A planar graph is a **maximal planar graph** if the addition of any new edge gives a graph that is not planar.
 :::
 
 The graph $K_4$ drawn as a triangle with a vertex inside is a plane triangulation, and so are the octahedron and the icosahedron of @fig:platonic-graphs. Chapter 7 used the near-triangulations (@def:lcol-near-triangulation), in which the outer face may be longer.
 
-::: proposition prop:kur-triangulation-edges (Triangulations)
+::: proposition prop:kur-triangulation-edges (Triangulations) {lean="none: needs the faces of plane drawings and Euler's formula"}
 Let $n \ge 3$.
 
 1. A plane triangulation with $n$ vertices has $3n - 6$ edges and $2n - 4$ faces.

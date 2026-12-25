@@ -1,0 +1,11 @@
+key: serre1965
+type: book
+authors: [Jean-Pierre Serre]
+title: Algèbre locale. Multiplicités
+edition: 2
+publisher: Springer
+series: Lecture Notes in Mathematics
+volume: 11
+year: 1965
+open: false
+note: Lectures at the Collège de France in 1957 and 1958, written up by Pierre Gabriel. The book writes the Samuel multiplicity as an Euler characteristic of a Koszul complex and defines intersection multiplicities by Tor.

@@ -1,7 +1,7 @@
 ---
 title: Ba tiên đề
 source: content/F7-type-theory/12-lean-kernel/05-lkern-axioms.md
-source_hash: "c9a6b38f"
+source_hash: "588176be"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Cả hai đều có một phần tử: $U\,\mathrm{True}$ đúng nhờ vế trá
 Trước hết, $p$ kéo theo $u = v$. Giả sử $p$. Khi đó với mỗi $x$, cả $U\,x$ và $V\,x$ đều đúng nhờ vế phải của chúng, nên $U\,x \leftrightarrow V\,x$, và `propext` cho $U\,x = V\,x$. Tính ngoại diên của hàm cho $U = V$. Bây giờ viết lại $U$ thành $V$ trong hạng thức $\mathrm{choose}\,h_U$: nó trở thành $\mathrm{choose}\,h'$, với $h'$ là một chứng minh của $\exists x,\ V\,x$. Theo tính không phân biệt chứng minh, $h' \equiv h_V$, nên $u = \mathrm{choose}\,h' = \mathrm{choose}\,h_V = v$.
 
 Tiếp theo, xét hai sự kiện $U\,u$ và $V\,v$. Nếu vế phải của một trong hai đúng thì $p$ đúng, và suy ra $p \vee \neg p$. Trong trường hợp ngược lại, $u = \mathrm{True}$ và $v = \mathrm{False}$. Khi đó $u \neq v$, vì $\mathrm{True} = \mathrm{False}$ sẽ biến chứng minh của `True` thành một chứng minh của `False`. Theo phần thứ nhất, $p$ sẽ cho $u = v$, nên $\neg p$ đúng, và lại suy ra $p \vee \neg p$.
+:::
+
+::: lean thm:lkern-diaconescu
 :::
 
 Chứng minh dùng cả ba tiên đề: `Classical.choice` trong $u$ và $v$, `propext` trong $U\,x = V\,x$, và `Quot.sound` trong tính ngoại diên của hàm, thông qua @thm:lkern-funext. Nó cũng dùng tính không phân biệt chứng minh, một quy tắc của nhân kiểm tra chứ không phải một tiên đề. @fig:lkern-diaconescu vẽ hai trường hợp. Hàm chọn không thể biết nó đang ở trường hợp nào, nhưng hai câu trả lời của nó cho ta biết. Đây là định lý mà **định lý Diaconescu** gọi tên; Diaconescu đã chứng minh nó cho các topos [@diaconescu1975], ở đó tiên đề chọn làm cho logic của topos trở thành logic Boole.
@@ -92,7 +95,7 @@ theorem em (p : Prop) : p ∨ ¬p :=
   | Or.inr h   => Or.inl h
 ```
 
-::: proposition prop:lkern-em-classical (Classical.em)
+::: proposition prop:lkern-em-classical (Classical.em) {lean="none: phát biểu nói về một hạng thức chứng minh và kết quả của lệnh print axioms, điều mà một phát biểu trong Lean không diễn đạt được"}
 Hạng thức `Classical.em` của Lean 4.36.0 là chứng minh của @thm:lkern-diaconescu, và `#print axioms Classical.em` in ra `[propext, Classical.choice, Quot.sound]`.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Định lý Montel
 source: content/N5-complex-analysis/10-riemann-mapping/02-rmt-montel.md
-source_hash: "a4069a95"
+source_hash: "85cbc456"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Cho $\mathcal{F} \subseteq H(U)$ bị chặn địa phương, và cho $K \subset
 Khoảng cách $d$ từ $K$ tới tập đóng $\mathbb{C} \setminus U$ dương, vì $K$ compact. Chọn $r > 0$ với $3 r < d$, và đặt $K' = \{ z : \operatorname{dist}(z, K) \le 2 r \}$. Khi đó $K'$ là một tập con compact của $U$, và $|f| \le M$ trên $K'$ với mọi $f \in \mathcal{F}$. Mỗi điểm $\zeta$ với $\operatorname{dist}(\zeta, K) \le r$ có $\bar D(\zeta, r) \subseteq K'$, nên theo các đánh giá Cauchy (@thm:cif-estimates) $|f'(\zeta)| \le M/r$. Cho $z, w \in K$ với $|z - w| < r$. Đoạn $[z, w]$ nằm trong $D(z, r)$, nơi $|f'| \le M/r$, nên
 $$ |f(z) - f(w)| = \Big| \int_{[w, z]} f'(\zeta) \, d\zeta \Big| \le \frac{M}{r} |z - w| . $$
 Vậy $L = M/r$ thỏa mãn. Cho $\varepsilon > 0$, số $\delta = \min(r, \varepsilon / L)$ dùng được cho mọi $f$ tại mọi điểm của $K$.
+:::
+
+::: lean prop:rmt-equicontinuous
 :::
 
 ## Định lý Montel

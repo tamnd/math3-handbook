@@ -1,7 +1,7 @@
 ---
 title: Biểu diễn của quiver
 source: content/A6-modules/01-modules-over-rings/06-lmod-quivers.md
-source_hash: "2137e512"
+source_hash: "c154087d"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một **quiver** $Q$ là một đồ thị có hướng: một tập hữu hạn
 Cho $Q$ là một quiver và $k$ là một trường. Một **biểu diễn của quiver** $Q$ trên $k$ là một cách chọn một không gian vectơ $V_i$ cho mỗi đỉnh $i$ và một ánh xạ tuyến tính $V_a : V_{s(a)} \to V_{t(a)}$ cho mỗi mũi tên $a$. Một cấu xạ $f : V \to W$ giữa các biểu diễn là một cách chọn các ánh xạ tuyến tính $f_i : V_i \to W_i$ với $f_{t(a)} V_a = W_a f_{s(a)}$ cho mỗi mũi tên $a$. Vectơ số chiều của $V$ liệt kê các số $\dim V_i$.
 :::
 
+::: lean def:lmod-quiver-representation
+:::
+
 Khi mọi $V_i$ có số chiều hữu hạn, một biểu diễn là một danh sách ma trận, mỗi mũi tên một ma trận, có cỡ phù hợp. Một biểu diễn của quiver khuyên là một không gian $V$ cùng một ma trận $A : V \to V$, tức là một $k[x]$-môđun. Một cấu xạ là một ma trận $f$ với $fA = Bf$, tức là một đồng cấu của các $k[x]$-môđun. Một biểu diễn của quiver Kronecker là một cặp ma trận $A, B : V_1 \to V_2$, không chịu điều kiện nào cả.
 
 Tổng trực tiếp được lấy theo từng đỉnh: $(V \oplus W)_i = V_i \oplus W_i$, với các ma trận chéo khối trên các mũi tên. Một biểu diễn là không phân tích được nếu nó khác không và không là tổng trực tiếp của hai biểu diễn khác không.
@@ -28,7 +31,7 @@ Tổng trực tiếp được lấy theo từng đỉnh: $(V \oplus W)_i = V_i \
 
 Các biểu diễn của $A_2$ là các ma trận $A : V_1 \to V_2$. Ở đây ta có thể liệt kê hết chúng (@fig:lmod-quiver).
 
-::: proposition prop:lmod-two-vertex (Biểu diễn của một mũi tên)
+::: proposition prop:lmod-two-vertex (Biểu diễn của một mũi tên) {lean="none: thư viện này chưa phát biểu tổng trực tiếp"}
 Mọi biểu diễn $A : V_1 \to V_2$ của $A_2$ có số chiều hữu hạn là tổng trực tiếp của các bản sao của ba biểu diễn không phân tích được:
 $$
 S_1 = (k \to 0), \qquad S_2 = (0 \to k), \qquad P_1 = (k \xrightarrow{1} k).
@@ -52,7 +55,7 @@ Với quiver khuyên có vô hạn biểu diễn không phân tích được: tr
 
 Một đường đi trong $Q$ là một dãy mũi tên $a_1, \dots, a_m$ với $t(a_j) = s(a_{j+1})$, viết là $a_m \cdots a_2 a_1$ giống như hợp thành của các ánh xạ. Với mỗi đỉnh $i$ còn có một đường đi $e_i$ có độ dài $0$.
 
-::: definition def:lmod-path-algebra (Đại số đường đi)
+::: definition def:lmod-path-algebra (Đại số đường đi) {lean="none: Mathlib có các đường đi trong một quiver nhưng không có đại số đường đi, vành có các đường đi làm cơ sở và phép nối làm phép nhân"}
 **Đại số đường đi** $kQ$ là không gian vectơ có cơ sở là các đường đi của $Q$. Tích của hai đường đi $q$ và $p$ là đường đi $qp$ (đi $p$ trước, rồi đến $q$) nếu $p$ kết thúc tại nơi $q$ bắt đầu, và bằng $0$ trong trường hợp ngược lại. Tổng $e_1 + \dots + e_n$ của các đường đi có độ dài $0$ là phần tử đơn vị.
 :::
 
@@ -62,7 +65,7 @@ Một đường đi trong $Q$ là một dãy mũi tên $a_1, \dots, a_m$ với $
 3. Với quiver có một đỉnh và hai khuyên $x$ và $y$, các đường đi là các từ theo $x$ và $y$, và $kQ$ là đại số tự do $k\langle x, y\rangle$. Các môđun trên nó là các không gian vectơ cùng hai ma trận không nhất thiết giao hoán. Các $k[x, y]$-môđun của @sec:lmod-concrete là các môđun trên thương của nó theo iđêan hai phía sinh bởi $xy - yx$.
 :::
 
-::: proposition prop:lmod-quiver-modules (Biểu diễn là môđun)
+::: proposition prop:lmod-quiver-modules (Biểu diễn là môđun) {lean="none: chứng minh dựa vào đại số đường đi, mà Lean chưa có"}
 Biểu diễn của $Q$ và $kQ$-môđun trái là cùng một dữ liệu. Với một biểu diễn $V$, ta gắn $M = \bigoplus_i V_i$, trong đó $e_i$ tác động như phép chiếu lên $V_i$ và một mũi tên $a$ tác động như $V_a$ trên $V_{s(a)}$ và như $0$ trên các $V_j$ khác. Với một môđun $M$, ta gắn các không gian $V_i = e_iM$, và cho $V_a$ là tác động của $a$ trên $e_{s(a)}M$. Các cấu xạ giữa các biểu diễn là các đồng cấu của $kQ$-môđun.
 :::
 

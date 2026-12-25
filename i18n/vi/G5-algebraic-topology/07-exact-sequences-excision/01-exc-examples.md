@@ -32,7 +32,7 @@ Trong một dãy khớp dài, một nhóm nằm giữa hai nhóm không là nhó
 
 Một dãy khớp ngắn các nhóm abel không nhất thiết chẻ ra, khác với các dãy không gian vectơ trong A2 (@pit:quo-groups-do-not-split). Dãy
 $$ 0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0 $$ {#eq:exc-times-two}
-là khớp, nhưng $\mathbb{Z}$ không phải là $\mathbb{Z} \oplus \mathbb{Z}/2$, vì $\mathbb{Z}$ không có phần tử cấp $2$. Các nhóm abel là các $\mathbb{Z}$-môđun, và bổ đề chẻ ra của A4 (@thm:modh-split) cho phép kiểm tra. Dãy $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ là một [[split-exact-sequence|dãy khớp chẻ ra]] nếu $g$ có một nghịch đảo phải $g'$, và khi đó $B \cong A \oplus C$. Nếu $C$ là nhóm abel tự do thì một $g'$ như vậy tồn tại. Với mỗi phần tử của một cơ sở của $C$, hãy chọn một tạo ảnh qua $g$, rồi mở rộng tuyến tính.
+là khớp, nhưng $\mathbb{Z}$ không phải là $\mathbb{Z} \oplus \mathbb{Z}/2$, vì $\mathbb{Z}$ không có phần tử cấp $2$. Các nhóm abel là các $\mathbb{Z}$-môđun, và bổ đề chẻ ra của A4 (@thm:modh-split) cho phép kiểm tra. Dãy $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ là một [[split-exact-sequence|dãy khớp chẻ ra]] nếu $g$ có một nghịch đảo phải $g'$, và khi đó $B \cong A \oplus C$. Nếu $C$ là nhóm abel tự do thì một $g'$ như vậy tồn tại. Với mỗi phần tử của một cơ sở của $C$, hãy chọn một nghịch ảnh qua $g$, rồi mở rộng tuyến tính.
 
 Vậy một dãy khớp ngắn kết thúc ở một nhóm abel tự do thì chẻ ra. Chẳng hạn, một dãy khớp $0 \to \mathbb{Z} \to B \to \mathbb{Z} \to 0$ buộc $B \cong \mathbb{Z}^2$.
 

@@ -1,14 +1,14 @@
 ---
 title: Khoảng cho mẫu lớn từ hàm hợp lý
 source: content/P2-statistics/05-interval-estimation/05-cint-wald.md
-source_hash: "c4b3dd8a"
+source_hash: "47872993"
 translator: agent
 reviewed_by: ""
 ---
 
 Các đại lượng trục có phân phối chính xác rất hiếm. Chương 4 cho một đại lượng trục xấp xỉ trong mọi mô hình chính quy: [[maximum-likelihood-estimator|ước lượng hợp lý cực đại]] $\hat\theta_n$ xấp xỉ chuẩn với phương sai $\frac{1}{n I(\theta)}$ (@thm:mle-asymptotic-normal). Mục này biến sự kiện đó thành các khoảng, và cho thấy một phép đổi tham số có thể cải thiện chúng như thế nào.
 
-::: theorem thm:cint-wald-asymptotic (Khoảng Wald)
+::: theorem thm:cint-wald-asymptotic (Khoảng Wald) {lean="none: dựa trên thm:mle-asymptotic-normal"}
 Giả sử các điều kiện của @thm:mle-asymptotic-normal được thỏa mãn, và [[fisher-information|thông tin Fisher]] $I$ liên tục và dương trên $\Theta$. Khi đó với mọi $\theta \in \Theta$,
 $$ P_\theta\Bigl( \hat\theta_n - \frac{z_{\alpha/2}}{\sqrt{n I(\hat\theta_n)}} \le \theta \le \hat\theta_n + \frac{z_{\alpha/2}}{\sqrt{n I(\hat\theta_n)}} \Bigr) \to 1 - \alpha \quad (n \to \infty) . $$
 Kết quả vẫn đúng khi thay $n I(\hat\theta_n)$ bằng thông tin quan sát $J_n(\hat\theta_n)$, với điều kiện $\frac{J_n(\hat\theta_n)}{n} \to I(\theta)$ theo xác suất.
@@ -46,6 +46,9 @@ là một tập tin cậy có mức tiệm cận $1 - \alpha$.
 
 ::: proof
 Theo phương pháp delta, phân phối giới hạn là $\mathcal N(0, g'(\theta)^2 v(\theta)) = \mathcal N(0, 1)$. Khi đó biến $\sqrt n\bigl(g(\hat\theta_n) - g(\theta)\bigr)$ là một đại lượng trục xấp xỉ, và xác suất của biến cố dần tới $1 - \alpha$ như trong @thm:cint-wald-asymptotic. Vì $g$ tăng ngặt, tập này là khoảng có các đầu mút $g^{-1}\bigl(g(\hat\theta_n) \pm \frac{z_{\alpha/2}}{\sqrt n}\bigr)$, cắt theo miền giá trị của $g$.
+:::
+
+::: lean prop:cint-variance-stabilizing
 :::
 
 Một ánh xạ $g$ có tính chất này là một **phép biến đổi ổn định phương sai**. Có hai trường hợp kinh điển.

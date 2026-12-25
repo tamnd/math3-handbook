@@ -1,0 +1,3 @@
+# The labels of figs/N12/n12-scat-cook.py in Vietnamese.
+alt:
+  n12-scat-cook: "Theo log10 t từ -2 đến 3, hai đường cong của log10 của chuẩn của V exp(-itH_0) phi chia cho giá trị của nó tại t = 0, cả hai nằm ngang ở mức 0 khi t nhỏ. Đường nét liền ứng với thế Gauss uốn xuống thành một đường thẳng có hệ số góc -3/2, có nhãn -3/2, và kết thúc gần -4.8. Đường nét đứt ứng với 1/(1 + |x|) uốn xuống muộn hơn thành một đường thẳng có hệ số góc -1, có nhãn -1, và kết thúc gần -2.9."

@@ -15,10 +15,16 @@ Fix a set of base types $o, o', o'', \dots$ and a set of type variables $\alpha,
 $A \to B$ is the type of the functions from $A$ to $B$. The arrow groups to the right: $A \to B \to C$ is $A \to (B \to C)$, the type of the functions that take an argument of type $A$ and give a function of type $B \to C$.
 :::
 
+::: lean def:stlc-type
+:::
+
 The simple types are built as the formulas of propositional logic are, with the atoms as the propositional variables and the arrow as the one connective. So a statement about all types is proved by [[induction-on-formulas|induction on formulas]]. A type is a tree, and two types are equal when they are the same tree. The base types stand for given sets, as the type `Nat` of Lean, and the type variables stand for any type; they are needed in @sec:stlc-inference, where the type of a term is computed.
 
 ::: definition def:stlc-context (Typing context)
 A **typing context** is a finite list $\Gamma = x_1 : A_1, \dots, x_n : A_n$ of variables with types, in which the variables $x_1, \dots, x_n$ are different. The set $\{ x_1, \dots, x_n \}$ is the domain $\operatorname{dom}(\Gamma)$ of $\Gamma$. For a variable $x \notin \operatorname{dom}(\Gamma)$, the context $\Gamma, x : A$ is $\Gamma$ with $x : A$ added at the end. The empty context is written as nothing: $\vdash M : A$ means $\emptyset \vdash M : A$.
+:::
+
+::: lean def:stlc-context
 :::
 
 A context lists the types of the free variables of a term, as the hypotheses of a natural deduction proof list the formulas that the proof assumes. The order of the list does not matter for the rules below, since each variable occurs once.
@@ -31,8 +37,11 @@ The free variables, α-equivalence, substitution and β-reduction are as in Chap
 
 ::: definition def:stlc-typing (Typing judgement)
 A **typing judgement** is a statement $\Gamma \vdash M : A$, read "$M$ has the type $A$ in the context $\Gamma$". A judgement is derivable in the **simply typed λ-calculus** in the style of Church if it is the conclusion of a finite tree built with the three rules
-$$ \dfrac{}{\Gamma \vdash x : A}\ \mathrm{var}\ (x : A \text{ in } \Gamma) \qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} $$
+$$ \begin{gathered} \dfrac{}{\Gamma \vdash x : A}\ \mathrm{var}\ (x : A \text{ in } \Gamma) \qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \\[1ex] \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} \end{gathered} $$
 where in ${\to}\mathrm{I}$ the variable $x$ is not in $\operatorname{dom}(\Gamma)$. Such a tree is a typing derivation. In the style of Curry, $M$ and $N$ are pure λ-terms, and the rule ${\to}\mathrm{I}$ concludes $\Gamma \vdash \lambda x.M : A \to B$ from $\Gamma, x : A \vdash M : B$. A term $M$ is typable if $\Gamma \vdash M : A$ is derivable for some $\Gamma$ and $A$.
+:::
+
+::: lean def:stlc-typing
 :::
 
 The judgement $\Gamma \vdash M : A$ uses the sign $\vdash$ of F2, where $\Gamma \vdash \varphi$ says that $\varphi$ is derivable from $\Gamma$. The match is not a pun. If the terms are erased from a typing derivation, the rules become the rules of F2 for implication: var is an assumption, ${\to}\mathrm{I}$ is the introduction of $\to$ and ${\to}\mathrm{E}$ is modus ponens. The names of the rules come from there, and Chapter 3 is about this match.
@@ -55,6 +64,9 @@ Input: a context $\Gamma$ and a term $M$ in the style of Church. Output: a deriv
 1. If $M$ is a variable $x$, look up $x$ in $\Gamma$. If $x : A$ is in $\Gamma$, the derivation is the rule var with the conclusion $\Gamma \vdash x : A$; otherwise fail at var.
 2. If $M = \lambda x{:}A.P$, find a derivation of $\Gamma, x : A \vdash P : B$ by this algorithm, renaming $x$ first if it is in $\operatorname{dom}(\Gamma)$. Add the rule ${\to}\mathrm{I}$ below it, with the conclusion $\Gamma \vdash M : A \to B$.
 3. If $M = P Q$, find derivations of $\Gamma \vdash P : C$ and $\Gamma \vdash Q : A$. If $C$ is not an arrow type, or $C = A' \to B$ with $A' \ne A$, fail at ${\to}\mathrm{E}$. Otherwise put the two derivations above the rule ${\to}\mathrm{E}$, with the conclusion $\Gamma \vdash P Q : B$.
+:::
+
+::: lean alg:stlc-check
 :::
 
 The function `Check` of the package is this algorithm. It keeps the context as a list in which a later entry hides an earlier one with the same name, which has the effect of the renaming in step 2. So a printed context can repeat a name, and the later entry is the one that counts. Each error names the rule that fails and the types that do not fit.
@@ -129,9 +141,9 @@ Two more forms of type, $A \times B$ and $A + B$, add pairs and the choice betwe
 $$ M ::= \dots \mid \langle M, N \rangle \mid \operatorname{fst} M \mid \operatorname{snd} M \mid \operatorname{inl}_B M \mid \operatorname{inr}_A M \mid \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2, $$
 where in the last form $x$ is bound in $N_1$ and $y$ in $N_2$. The rules are
 $$ \dfrac{\Gamma \vdash M : A \quad \Gamma \vdash N : B}{\Gamma \vdash \langle M, N \rangle : A \times B}\ {\times}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \times B}{\Gamma \vdash \operatorname{fst} M : A}\ {\times}\mathrm{E}_1 \qquad \dfrac{\Gamma \vdash M : A \times B}{\Gamma \vdash \operatorname{snd} M : B}\ {\times}\mathrm{E}_2 $$
-$$ \dfrac{\Gamma \vdash M : A}{\Gamma \vdash \operatorname{inl}_B M : A + B}\ {+}\mathrm{I}_1 \qquad \dfrac{\Gamma \vdash M : B}{\Gamma \vdash \operatorname{inr}_A M : A + B}\ {+}\mathrm{I}_2 \qquad \dfrac{\Gamma \vdash M : A + B \quad \Gamma, x : A \vdash N_1 : C \quad \Gamma, y : B \vdash N_2 : C}{\Gamma \vdash \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 : C}\ {+}\mathrm{E} $$
+$$ \begin{gathered} \dfrac{\Gamma \vdash M : A}{\Gamma \vdash \operatorname{inl}_B M : A + B}\ {+}\mathrm{I}_1 \qquad \dfrac{\Gamma \vdash M : B}{\Gamma \vdash \operatorname{inr}_A M : A + B}\ {+}\mathrm{I}_2 \\[8pt] \dfrac{\Gamma \vdash M : A + B \quad \Gamma, x : A \vdash N_1 : C \quad \Gamma, y : B \vdash N_2 : C}{\Gamma \vdash \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 : C}\ {+}\mathrm{E} \end{gathered} $$
 and there are four more steps of reduction, one for each way to take apart what the introduction built:
-$$ \operatorname{fst} \langle M, N \rangle \to M, \qquad \operatorname{snd} \langle M, N \rangle \to N, \qquad \operatorname{case} (\operatorname{inl}_B M) \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \to N_1[x := M], $$
+$$ \begin{gathered} \operatorname{fst} \langle M, N \rangle \to M, \qquad \operatorname{snd} \langle M, N \rangle \to N, \\ \operatorname{case} (\operatorname{inl}_B M) \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \to N_1[x := M], \end{gathered} $$
 and the same with $\operatorname{inr}_A M$ and $N_2[y := M]$. The type $B$ on $\operatorname{inl}_B M$ is the other half of the sum, which the term $M$ does not show; with it, each Church-style term has at most one type again. The product binds more tightly than the sum, and both bind more tightly than the arrow, so $o \times o \to o + o$ is $(o \times o) \to (o + o)$.
 
 The parser of the package reads these forms, with `inl[B] M` for $\operatorname{inl}_B M$, and `Check` has a case for each rule. `ExampleParse` checks the function that swaps the two halves of a pair and the function that swaps the two sides of a sum:

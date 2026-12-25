@@ -1,7 +1,7 @@
 ---
 title: Phân hoạch đơn vị trơn
 source: content/G4-manifolds/04-partitions-whitney/02-pou-partitions.md
-source_hash: "e7125298"
+source_hash: "c8c538c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $(U_\alpha)_{\alpha \in A}$ là một phủ mở của một đa tạp trơn
 3. $\sum_{\alpha \in A} \psi_\alpha(p) = 1$ với mỗi $p \in M$.
 :::
 
+::: lean def:pou-partition
+:::
+
 Theo điều kiện 2, mỗi điểm $p$ có một lân cận $W$ trên đó mọi $\psi_\alpha$ triệt tiêu, trừ hữu hạn hàm. Vậy tổng trong điều kiện 3 là một tổng hữu hạn trên $W$, và không đặt ra câu hỏi nào về sự hội tụ. Tổng quát hơn, với các hàm trơn bất kỳ $f_\alpha$ trên $U_\alpha$, tổng $\sum_\alpha \psi_\alpha f_\alpha$, trong đó mỗi số hạng được đặt bằng $0$ bên ngoài $U_\alpha$, là một tổng hữu hạn các hàm trơn trên $W$. Vậy nó trơn trên $M$. Đây là cách các phân hoạch đơn vị dán.
 
 Điều kiện 1 đòi hỏi giá, vốn là tập đóng, nằm bên trong $U_\alpha$. Điều kiện yếu hơn $\psi_\alpha = 0$ bên ngoài $U_\alpha$ sẽ không đủ. Hàm $\psi_\alpha f_\alpha$ phải trơn gần mép của $U_\alpha$, và ở đó $f_\alpha$ có thể tiến ra vô cùng.
@@ -36,6 +39,9 @@ Mỗi đa tạp tôpô $M$ có các tập compact $K_1, K_2, \dots$ với $K_j \
 Mỗi điểm $p$ có một bản đồ $(U, \varphi)$, và một quả cầu $B$ quanh $\varphi(p)$ với $\bar{B} \subseteq \varphi(U)$. Tập $\varphi^{-1}(\bar{B})$ compact, và nó đóng vì $M$ là không gian Hausdorff. Vậy các tập mở có bao đóng compact tạo thành một cơ sở của tôpô. Mỗi tập mở của một cơ sở đếm được là hợp của các tập như vậy. Vậy, nhờ tiên đề đếm được thứ hai, ta có thể chọn đếm được tập mở $V_1, V_2, \dots$ có bao đóng compact phủ $M$ (mỗi phần tử của cơ sở đếm được nằm trong một tập như vậy là một trong các $V_i$).
 
 Đặt $K_1 = \bar{V}_1$. Giả sử $K_j$ đã được dựng. Nó compact và được phủ bởi các $V_i$, nên $K_j \subseteq V_1 \cup \dots \cup V_m$ với một $m$ nào đó, và ta có thể lấy $m \ge j + 1$. Đặt $K_{j+1} = \bar{V}_1 \cup \dots \cup \bar{V}_m$. Nó compact, phần trong của nó chứa $V_1 \cup \dots \cup V_m \supseteq K_j$, và nó chứa $V_{j+1}$. Vậy hợp của các $K_j$ chứa mọi $V_i$, và hợp đó là $M$.
+:::
+
+::: lean lem:pou-compact-exhaustion
 :::
 
 Trên $\mathbb{R}^n$, các quả cầu đóng $K_j = \bar{B}_j$ là một dãy vét cạn compact. Trên một đa tạp compact, ta có thể lấy $K_j = M$ với mọi $j$. Đường thẳng dài của G1 (@prop:metz-long-line) không có dãy vét cạn compact nào, vì mỗi tập compact của nó nằm trong một đoạn đầu đếm được.
@@ -58,6 +64,9 @@ Các giá của các $\beta_k$ hữu hạn địa phương. Một điểm $p$ n�
 Vậy $\beta = \sum_k \beta_k$ là một hàm trơn trên $M$. Nó dương ở mọi nơi: mỗi $p$ nằm trong một vành $A_j$ nào đó, nên nằm trong một $V_q$ nào đó, nơi $\beta_q = 1$. Đặt
 $$ \psi_\alpha = \frac{1}{\beta} \sum_{k \, : \, \alpha(k) = \alpha} \beta_k , $$
 hàm này bằng $0$ khi không có $k$ nào với $\alpha(k) = \alpha$. Mỗi $\psi_\alpha$ trơn, nhận giá trị trong $[0, 1]$, và $\sum_\alpha \psi_\alpha = \beta/\beta = 1$. Hợp của một họ hữu hạn địa phương các tập đóng là tập đóng, nên giá của $\psi_\alpha$ nằm trong hợp các giá của các $\beta_k$ với $\alpha(k) = \alpha$, và hợp này nằm trong $U_\alpha$. Cuối cùng, một lân cận của $p$ chỉ giao hữu hạn giá của các $\beta_k$ thì chỉ giao hữu hạn giá của các $\psi_\alpha$.
+:::
+
+::: lean thm:pou-partition-exists
 :::
 
 Bước cuối gom lại một họ đếm được đánh chỉ số theo $k$ thành một họ đánh chỉ số theo phủ. Các giá của các $\beta_k$ compact, nhưng các giá của các $\psi_\alpha$ không nhất thiết compact. Với một phủ hữu hạn của một đa tạp compact, chứng minh cho hữu hạn hàm.

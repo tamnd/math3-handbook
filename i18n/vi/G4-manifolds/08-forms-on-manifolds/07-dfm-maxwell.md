@@ -1,7 +1,7 @@
 ---
 title: Các phương trình Maxwell
 source: content/G4-manifolds/08-forms-on-manifolds/07-dfm-maxwell.md
-source_hash: "593c28fc"
+source_hash: "e48f88f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Trong @sec:dfm-exterior-derivative, một trường vectơ $B$ trên $\mathbb{R}
 $$ F = B_x \, dy \wedge dz + B_y \, dz \wedge dx + B_z \, dx \wedge dy + (E \cdot dx) \wedge dt . $$ {#eq:dfm-maxwell-form}
 Sáu thành phần của nó là ba thành phần của $B$ và ba thành phần của $E$, như trong hình (a) của @fig:dfm-maxwell. Không gian $\Lambda^2((\mathbb{R}^4)^*)$ có số chiều $\binom{4}{2} = 6$ theo @prop:dfm-wedge-basis, nên mỗi $2$-dạng trên $\mathbb{R}^4$ là dạng trường của đúng một cặp $(E, B)$.
 
-::: proposition prop:dfm-maxwell (Các phương trình Maxwell thuần nhất)
+::: proposition prop:dfm-maxwell (Các phương trình Maxwell thuần nhất) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $E$ và $B$ là các trường trơn trên một tập mở của $\mathbb{R}^4$, và cho $F$ là dạng trường của chúng. Khi đó
 $$ dF = (\operatorname{div} B) \, dx \wedge dy \wedge dz + \sum_{\mathrm{cyc}} (\operatorname{curl} E + \partial_t B)_x \, dy \wedge dz \wedge dt , $$ {#eq:dfm-maxwell-df}
 trong đó tổng chạy qua các hoán vị vòng $(x, y, z)$, $(y, z, x)$ và $(z, x, y)$. Vậy $dF = 0$ khi và chỉ khi

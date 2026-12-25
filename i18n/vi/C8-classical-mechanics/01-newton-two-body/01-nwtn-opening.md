@@ -1,7 +1,7 @@
 ---
 title: "Chuyển động như một đường cong"
 source: content/C8-classical-mechanics/01-newton-two-body/01-nwtn-opening.md
-source_hash: "3fabeaf1"
+source_hash: "91b5af6b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một sự kiện là một điểm $(t, \mathbf{x})$ của $\mathbb{R} \times \
 
 ::: definition def:nwtn-galilean-group (Nhóm Galileo)
 Một phép biến đổi Galileo là một song ánh afin của $\mathbb{R} \times \mathbb{R}^3$ giữ nguyên khoảng thời gian giữa mỗi hai sự kiện và khoảng cách giữa mỗi hai sự kiện đồng thời. Các ánh xạ này lập thành một nhóm với phép hợp thành, gọi là **nhóm Galileo**.
+:::
+
+::: lean def:nwtn-galilean-group
 :::
 
 Có ba loại dễ thấy. Cho $\mathbf{u}, \mathbf{b} \in \mathbb{R}^3$, $s \in \mathbb{R}$ và $R \in O(3)$. Chuyển động đều là $g_1(t, \mathbf{x}) = (t, \mathbf{x} + \mathbf{u} t)$, phép tịnh tiến là $g_2(t, \mathbf{x}) = (t + s, \mathbf{x} + \mathbf{b})$, và phép quay là $g_3(t, \mathbf{x}) = (t, R\mathbf{x})$, phép này cũng có thể có phản xạ.
@@ -32,13 +35,16 @@ Ngược lại, một ánh xạ afin có dạng $g(t, \mathbf{x}) = (\alpha t + 
 Các tham số là duy nhất: $g(0, \mathbf{0}) = (s, \mathbf{b})$, $g(t, \mathbf{0})$ có vị trí $\mathbf{u} t + \mathbf{b}$, và $g(0, \mathbf{x})$ có vị trí $R\mathbf{x} + \mathbf{b}$. Cuối cùng, $g_1 \circ g_2 \circ g_3 (t, \mathbf{x}) = (t + s, R\mathbf{x} + \mathbf{b} + \mathbf{u}(t + s))$. Đây là $g$ đúng khi phép tịnh tiến dùng $\mathbf{b} - \mathbf{u} s$ thay cho $\mathbf{b}$.
 :::
 
+::: lean prop:nwtn-galilean-structure
+:::
+
 Vậy nhóm có $1 + 3 + 3 + 3 = 10$ tham số, và @exr:nwtn-galilean-dimension cho thấy nó là một đa tạp có số chiều 10.
 
 ## Các hệ quy chiếu quán tính
 
 Một hệ quy chiếu là một cách chọn các tọa độ $(t, \mathbf{x})$. Galileo đã mô tả khoang của một con tàu trên mặt nước lặng: ở bên trong, không thí nghiệm nào cho thấy con tàu có chuyển động hay không.
 
-::: definition def:nwtn-inertial-frame (Hệ quy chiếu quán tính)
+::: definition def:nwtn-inertial-frame (Hệ quy chiếu quán tính) {lean="none: đây là một nguyên lý về tự nhiên, không phải một định nghĩa trong toán học"}
 Nguyên lý tương đối của Galileo nói rằng có những hệ quy chiếu, gọi là các **hệ quy chiếu quán tính**, sao cho mọi phép biến đổi Galileo của một hệ quy chiếu quán tính đều là quán tính. Các định luật chuyển động của một hệ kín có cùng một dạng trong mọi hệ quy chiếu quán tính. Một hệ kín là một hệ điểm mà không gì ở ngoài tác động lên nó.
 :::
 
@@ -72,6 +78,9 @@ Cho mọi phép biến đổi Galileo biến các nghiệm của @eq:nwtn-newton
 Cho $g$ có các tham số của @eq:nwtn-galilean. Ảnh của một nghiệm là $\mathbf{y}_i(t + s) = R\mathbf{x}_i(t) + \mathbf{u} t + \mathbf{b}$. Khi đó $\mathbf{y}_i' = R\mathbf{x}_i' + \mathbf{u}$ và $\mathbf{y}_i'' = R\mathbf{x}_i''$. Vì $\mathbf{y}$ là một nghiệm,
 $$ R \, \mathbf{F}_i(\mathbf{x}, \mathbf{x}', t) = \mathbf{F}_i(R\mathbf{x} + \mathbf{u} t + \mathbf{b}, \ R\mathbf{x}' + \mathbf{u}, \ t + s) . $$
 Theo @thm:exu-picard-lindelof, một nghiệm đi qua mỗi $(\mathbf{x}, \mathbf{v})$ tại mỗi thời điểm $t$, nên đẳng thức này đúng trên toàn bộ tập. Với $R = I$ và $\mathbf{u} = \mathbf{b} = \mathbf{0}$ ta được phần 1. Với $R = I$, $s = 0$, $\mathbf{u} = \mathbf{0}$ và $\mathbf{b} = -\mathbf{x}_1$, các lực bằng giá trị của chúng tại các điểm $\mathbf{x}_j - \mathbf{x}_1$. Với $t = 0$, $\mathbf{b} = \mathbf{0}$ và $\mathbf{u} = -\mathbf{v}_1$, điều tương tự đúng cho các vận tốc. Đây là phần 2. Phần 3 là trường hợp $s = 0$, $\mathbf{u} = \mathbf{b} = \mathbf{0}$.
+:::
+
+::: lean prop:nwtn-galilean-invariance
 :::
 
 ::: example ex:nwtn-inertia (Một điểm trong không gian trống)

@@ -31,6 +31,9 @@ Let an assignment satisfy $\varphi$. Choose in each clause one literal that it m
 Conversely, let $I$ be an independent set of $m$ vertices. A triangle holds at most one vertex of $I$, so each triangle holds exactly one. The literals of $I$ contain no opposite pair. So the assignment that makes each literal of $I$ true is well defined. Give the other variables any values. It makes a literal of each clause true, so it satisfies $\varphi$. The graph has $3m$ vertices and $O(m^2)$ edges and is built in polynomial time. INDEPENDENT-SET is in NP by Chapter 11, so it is NP-complete by @thm:npc-complete-in-p.
 :::
 
+::: lean prop:ckl-independent-set
+:::
+
 ```go file=examples/D12/sat/reduce.go region=three-sat-to-independent-set
 m := len(f.Clauses)
 g := np.NewGraph(3*m, nil) // the vertex 3j+t is the literal t of the clause j
@@ -52,7 +55,7 @@ return g, m
 
 The gadget does two jobs at once. The triangle allows one vertex from each clause, and the edges between opposite literals force the choices to agree. The construction is from R. M. Karp's paper of 1972 [@karp1972], where satisfiability reduces to CLIQUE with the complement of this graph.
 
-::: corollary cor:ckl-clique-cover (Clique and vertex cover)
+::: corollary cor:ckl-clique-cover (Clique and vertex cover) {lean="none: the proof needs the NP-completeness of 3-SAT, which this library has not stated yet"}
 CLIQUE and VERTEX-COVER are NP-complete.
 :::
 

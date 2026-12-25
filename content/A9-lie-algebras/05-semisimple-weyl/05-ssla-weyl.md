@@ -8,7 +8,7 @@ We want a complement for every submodule. The Casimir element gives one when the
 
 A semisimple algebra acts as $0$ on every module of dimension $1$. For $L = [L, L]$ (@cor:kill-ideals), and brackets act as $0$, since $\mathfrak{gl}_1$ is abelian. So for a submodule $W$ of codimension $1$ the quotient $V/W$ is always trivial, that is, $LV \subseteq W$.
 
-::: lemma lem:ssla-codim-one (Submodules of codimension one)
+::: lemma lem:ssla-codim-one (Submodules of codimension one) {lean="none: a step in the proof of Weyl's theorem that uses the Casimir element; Mathlib has neither"}
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$. Let $V$ be an $L$-module of finite dimension, and let $W$ be a submodule with $\dim V/W = 1$. Then there is a trivial submodule $X$ of dimension $1$ with $V = W \oplus X$.
 :::
 
@@ -44,7 +44,7 @@ The two middle terms together do not change when we exchange $x$ and $y$. So $x(
 
 By @eq:ssla-hom-action, $x\varphi = 0$ for all $x \in L$ exactly when $\varphi$ is a homomorphism of $L$-modules. The proof finds such a $\varphi$ with the lemma, in the space on the left of @fig:ssla-hom-trick.
 
-::: theorem thm:ssla-weyl (Weyl's theorem)
+::: theorem thm:ssla-weyl (Weyl's theorem) {lean="none: Mathlib has no Weyl theorem on complete reducibility in v4.36.0"}
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$, and let $V$ be an $L$-module of finite dimension. Then every submodule $W$ of $V$ has a complement. So $V$ is a direct sum of irreducible submodules.
 :::
 

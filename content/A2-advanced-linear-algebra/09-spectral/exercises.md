@@ -84,6 +84,9 @@ Let $T$ be a normal operator on a finite-dimensional complex inner product space
 3. Conclude that each operator that commutes with $T$ also commutes with $T^*$.
 :::
 
+::: lean exr:spec-normal-poly
+:::
+
 ::: exercise exr:spec-schur-inequality {level=3 lean=true}
 Let $A$ be a complex $n \times n$ matrix with eigenvalues $\lambda_1, \dots, \lambda_n$, counted with multiplicity. Prove Schur's inequality
 $$ |\lambda_1|^2 + \dots + |\lambda_n|^2 \le \lVert A \rVert_F^2 , $$

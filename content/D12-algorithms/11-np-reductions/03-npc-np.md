@@ -14,10 +14,16 @@ $$
 A string $y$ with $V(x, y) = 1$ is a certificate for $x$.
 :::
 
+::: lean def:npc-verifier
+:::
+
 Both directions matter. A yes instance has at least one certificate. A no instance has none, so no string can fool the verifier. The definition says nothing about how to find a certificate.
 
 ::: definition def:npc-class-np (The class NP)
 The **class NP** is the set of the decision problems that have a verifier.
+:::
+
+::: lean def:npc-class-np
 :::
 
 The name stands for nondeterministic polynomial time. A nondeterministic Turing machine may have several moves in a configuration, and it accepts $x$ if some run accepts. A problem is in NP exactly when a nondeterministic machine decides it in polynomial time. The certificate is the record of the choices of an accepting run. This chapter uses verifiers, which need no new kind of machine.
@@ -115,7 +121,7 @@ The tests in `np_test.go` check that each verifier accepts a true certificate an
 
 ## P, NP and EXP
 
-::: theorem thm:npc-p-in-np (P is in NP)
+::: theorem thm:npc-p-in-np (P is in NP) {lean="none: the proof turns a decider into a verifier that ignores the certificate, and Mathlib has no composition of machines with several stacks"}
 $\mathrm{P} \subseteq \mathrm{NP}$.
 :::
 
@@ -125,7 +131,7 @@ Let a machine $M$ decide $L$ in polynomial time. Let $V(x, y)$ run $M$ on $x$ an
 
 Let EXP be the set of the problems that a machine decides in time $O(2^{n^k})$ for a constant $k$. The certificates give a bound for NP.
 
-::: theorem thm:npc-np-in-exp (NP is in EXP)
+::: theorem thm:npc-np-in-exp (NP is in EXP) {lean="none: the proof runs the verifier on every certificate, and Mathlib has no composition of machines with several stacks"}
 $\mathrm{NP} \subseteq \mathrm{EXP}$.
 :::
 

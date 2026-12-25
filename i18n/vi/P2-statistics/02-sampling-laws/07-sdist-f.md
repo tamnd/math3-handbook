@@ -1,7 +1,7 @@
 ---
 title: Phân phối F của Snedecor
 source: content/P2-statistics/02-sampling-laws/07-sdist-f.md
-source_hash: "8368cc75"
+source_hash: "d41d6fb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ $$ F = \frac{U / m}{V / n} $$
 là **phân phối F** với $m$ và $n$ bậc tự do. Ta viết $F \sim F(m, n)$, và $F_{m,n,\alpha}$ cho điểm trên của nó, với $\mathbb{P}(F > F_{m,n,\alpha}) = \alpha$.
 :::
 
+::: lean def:sdist-f
+:::
+
 Thứ tự của $m$ và $n$ là quan trọng: $m$ thuộc về tử số và $n$ thuộc về mẫu số. Mỗi đại lượng $\frac Um$ và $\frac Vn$ có kỳ vọng 1, nên $F$ gần 1 khi $m$ và $n$ lớn.
 
-::: proposition prop:sdist-f-density (Mật độ của phân phối $F$ và liên hệ của nó với phân phối beta)
+::: proposition prop:sdist-f-density (Mật độ của phân phối $F$ và liên hệ của nó với phân phối beta) {lean="none: Mathlib has no F law and no density of a quotient of independent variables; the proof is long"}
 Cho $F \sim F(m, n)$. Khi đó $F$ có mật độ
 $$ f_{m,n}(x) = \frac{(m/n)^{m/2}}{\mathrm{B}(\frac m2, \frac n2)} \, x^{m/2 - 1} \Big(1 + \frac{m}{n}x\Big)^{-(m+n)/2} , \qquad x > 0 , $$ {#eq:sdist-f-density}
 và biến $Y = \frac{mF}{mF + n}$ có phân phối $\operatorname{Beta}(\frac m2, \frac n2)$.
@@ -30,7 +33,7 @@ $$ f_{m,n}(x) = \frac{(m/n)^{m/2} x^{m/2 - 1}}{2^{(m+n)/2} \Gamma(\frac m2)\Gamm
 Tích phân gamma cho $\Gamma(\frac{m+n}{2}) \, 2^{(m+n)/2} (1 + \frac mn x)^{-(m+n)/2}$, và $\mathrm{B}(a, b) = \frac{\Gamma(a)\Gamma(b)}{\Gamma(a + b)}$ (@eq:cl-beta-gamma) cho @eq:sdist-f-density.
 
 Với phân phối beta, để ý rằng $Y = \frac{mF}{mF + n} = \frac{U}{U + V}$. Ánh xạ $x \mapsto y = \frac{mx}{mx + n}$ tăng từ $(0, \infty)$ lên $(0, 1)$, với ánh xạ ngược $x = \frac nm \frac{y}{1 - y}$ và $\frac{dx}{dy} = \frac nm \frac{1}{(1 - y)^2}$. Ngoài ra $1 + \frac mn x = \frac{1}{1 - y}$. Vậy $Y$ có mật độ
-$$ f_{m,n}\Big(\frac nm \frac{y}{1 - y}\Big) \frac nm \frac{1}{(1 - y)^2} = \frac{1}{\mathrm{B}(\frac m2, \frac n2)} \Big(\frac{y}{1 - y}\Big)^{m/2 - 1} (1 - y)^{(m+n)/2} \frac{1}{(1 - y)^2} = \frac{y^{m/2 - 1}(1 - y)^{n/2 - 1}}{\mathrm{B}(\frac m2, \frac n2)} , $$
+$$ \begin{aligned} f_{m,n}\Big(\frac nm \frac{y}{1 - y}\Big) \frac nm \frac{1}{(1 - y)^2} &= \frac{1}{\mathrm{B}(\frac m2, \frac n2)} \Big(\frac{y}{1 - y}\Big)^{m/2 - 1} (1 - y)^{(m+n)/2} \frac{1}{(1 - y)^2} \\ &= \frac{y^{m/2 - 1}(1 - y)^{n/2 - 1}}{\mathrm{B}(\frac m2, \frac n2)} , \end{aligned} $$
 và đây là mật độ của $\operatorname{Beta}(\frac m2, \frac n2)$ (@def:beta-law).
 :::
 
@@ -53,6 +56,9 @@ Vậy $F_{1,k,\alpha} = t_{k,\alpha/2}^2$ và $F_{m,n,1-\alpha} = \frac{1}{F_{n,
 Với phần 1, viết $T = \frac{Z}{\sqrt{V/k}}$. Khi đó $T^2 = \frac{Z^2/1}{V/k}$, trong đó $Z^2 \sim \chi^2(1)$ (@prop:sdist-chi-squared-additive) độc lập với $V \sim \chi^2(k)$. Đây chính là định nghĩa của $F(1, k)$. Với phần 2, $\frac1F = \frac{V/n}{U/m}$ là một tỉ số cùng dạng, với vai trò của $U$ và $V$ đổi chỗ cho nhau.
 
 Về các điểm: $\mathbb{P}(T^2 > t_{k,\alpha/2}^2) = \mathbb{P}(|T| > t_{k,\alpha/2}) = \alpha$, theo tính đối xứng của $t(k)$. Và $\mathbb{P}(F < \frac{1}{F_{n,m,\alpha}}) = \mathbb{P}(\frac1F > F_{n,m,\alpha}) = \alpha$, nên $\frac{1}{F_{n,m,\alpha}}$ là điểm có xác suất $1 - \alpha$ ở phía trên nó.
+:::
+
+::: lean prop:sdist-t-squared-f
 :::
 
 Chẳng hạn $t_{10,0.025}^2 = 2.2281^2 = 4.965 = F_{1,10,0.05}$. Các bảng $F$ chỉ cho các điểm trên với $\alpha$ nhỏ; phần 2 cho các điểm dưới.

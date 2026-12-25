@@ -1,7 +1,7 @@
 ---
 title: "Bảng đặc trưng bằng phép cảm sinh"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/05-indr-tables.md
-source_hash: "75ce7518"
+source_hash: "9a8b26d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Chuẩn của nó là $\frac{1}{24}(4 + 3 \cdot 4 + 8) = 1$, nên nó bất kh�
 
 ## Các nhóm con abel
 
-::: proposition prop:indr-abelian-subgroup (Bậc và các nhóm con abel)
+::: proposition prop:indr-abelian-subgroup (Bậc và các nhóm con abel) {lean="none: chứng minh cần tính thuận nghịch Frobenius cho biểu diễn và một thành phần tuyến tính của phép hạn chế xuống A, phần này được để lại cho một lượt sau"}
 Cho $A$ là một nhóm con abel của $G$. Khi đó $\chi(1) \le [G : A]$ với mọi $\chi \in \operatorname{Irr}(G)$.
 :::
 
@@ -49,7 +49,7 @@ Cho $A$ là một nhóm con abel của $G$. Khi đó $\chi(1) \le [G : A]$ với
 Theo @cor:indr-constituent, $\chi$ là một thành phần của $\operatorname{Ind}_A^G\lambda$ với một $\lambda \in \operatorname{Irr}(A)$ nào đó. Theo @thm:rgal-abelian-degree-one, $\lambda(1) = 1$. Vậy $\chi(1) \le [G : A]$.
 :::
 
-Vậy một nhóm có một nhóm con abel chỉ số $2$ chỉ có các đặc trưng bất khả quy bậc $1$ và $2$. Điều này bao gồm các nhóm nhị diện và $Q_8$. Chặn này thường còn xa mới chặt: trong $A_5$, các nhóm con abel lớn nhất có cấp $5$, và chặn $12$ lớn hơn nhiều so với bậc lớn nhất là $5$.
+Vậy một nhóm có một nhóm con abel chỉ số $2$ chỉ có các đặc trưng bất khả quy bậc $1$ và $2$. Điều này bao gồm các nhóm nhị diện và $Q_8$. Cận này thường còn xa mới chặt: trong $A_5$, các nhóm con abel lớn nhất có cấp $5$, và cận $12$ lớn hơn nhiều so với bậc lớn nhất là $5$.
 
 ## Các nhóm nhị diện
 

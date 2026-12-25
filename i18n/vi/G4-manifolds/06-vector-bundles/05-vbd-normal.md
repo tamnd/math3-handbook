@@ -1,7 +1,7 @@
 ---
 title: Phân thớ pháp và các ống
 source: content/G4-manifolds/06-vector-bundles/05-vbd-normal.md
-source_hash: "45228a7f"
+source_hash: "c59a6b1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,10 @@ Cho $M \subseteq \mathbb{R}^n$ là một đa tạp con nhúng có số chiều $
 $$ NM = \{ (p, v) \in M \times \mathbb{R}^n : v \perp T_pM \} , \qquad (p, v) \mapsto p . $$ {#eq:vbd-normal-bundle}
 :::
 
-::: proposition prop:vbd-normal-subbundle (Phân thớ pháp là một phân thớ)
+::: lean def:vbd-normal-bundle
+:::
+
+::: proposition prop:vbd-normal-subbundle (Phân thớ pháp là một phân thớ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Phân thớ pháp $NM$ là một phân thớ con của $M \times \mathbb{R}^n$ có hạng $n - m$, và $TM \oplus NM \cong M \times \mathbb{R}^n$.
 :::
 
@@ -46,7 +49,7 @@ trực giao với nhau và sinh ra $T_pM$. Vậy $\mathbf{n}(t)$ sinh ra đườ
 Với $\varepsilon > 0$, đặt $NM_\varepsilon = \{ (p, v) \in NM : \lvert v \rvert < \varepsilon \}$, và gọi $U_\varepsilon$ là tập các điểm của $\mathbb{R}^n$ có khoảng cách tới $M$ nhỏ hơn $\varepsilon$. Ánh xạ điểm cuối là
 $$ E \colon NM \to \mathbb{R}^n , \qquad E(p, v) = p + v . $$ {#eq:vbd-endpoint}
 
-::: theorem thm:vbd-tubular (Định lý lân cận ống)
+::: theorem thm:vbd-tubular (Định lý lân cận ống) {lean="none: Mathlib không có định lý lân cận ống"}
 Cho $M \subseteq \mathbb{R}^n$ là một đa tạp con nhúng compact. Khi đó có một $\varepsilon > 0$ sao cho $E$ biến $NM_\varepsilon$ một cách vi phôi lên $U_\varepsilon$.
 :::
 

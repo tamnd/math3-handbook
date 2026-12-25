@@ -6,8 +6,11 @@ With dependent types a type can contain variables, so besides $\Gamma \vdash t :
 
 ::: definition def:dept-pi (Π-type)
 Let $\Gamma \vdash A : \mathrm{Type}$, and let $B$ be a type in the context $\Gamma, x : A$. The **Π-type** $\Pi x{:}A.B$ is the type of the functions that send each $a : A$ to a term of $B[x := a]$. Its rules of formation, introduction and elimination are
-$$ \dfrac{\Gamma \vdash A : \mathrm{Type} \quad \Gamma, x : A \vdash B : \mathrm{Type}}{\Gamma \vdash \Pi x{:}A.B : \mathrm{Type}}\ \Pi\mathrm{F} \qquad \dfrac{\Gamma, x : A \vdash b : B}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \Pi\mathrm{I} \qquad \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \Pi\mathrm{E} $$
+$$ \begin{gathered} \dfrac{\Gamma \vdash A : \mathrm{Type} \quad \Gamma, x : A \vdash B : \mathrm{Type}}{\Gamma \vdash \Pi x{:}A.B : \mathrm{Type}}\ \Pi\mathrm{F} \qquad \dfrac{\Gamma, x : A \vdash b : B}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \Pi\mathrm{I} \\[8pt] \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \Pi\mathrm{E} \end{gathered} $$
 and its rule of computation is the β-rule $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$. The variable $x$ is bound in $B$ and in $b$.
+:::
+
+::: lean def:dept-pi
 :::
 
 @fig:dept-pi puts the four rules side by side. In $\Pi\mathrm{E}$ the type of $f\,a$ depends on the argument $a$, not only on its type. For $\mathrm{cons}$ and the argument $\mathrm{succ}\,\mathrm{zero}$, it gives
@@ -27,6 +30,9 @@ Let $x$ be a variable that is not free in $B$, and write $A \to B$ for $\Pi x{:}
 Since $x$ is not free in $B$, the substitution $B[x := a]$ is $B$. So $\Pi\mathrm{E}$ infers $f\,a : B$ from $f : A \to B$ and $a : A$, which is $\to\mathrm{E}$. The rule $\Pi\mathrm{I}$ infers $\lambda x{:}A.b : A \to B$ from $\Gamma, x : A \vdash b : B$, which is $\to\mathrm{I}$. In $\Pi\mathrm{F}$ the type $B$ does not use $x$, so the premise $\Gamma, x : A \vdash B : \mathrm{Type}$ holds exactly when $\Gamma \vdash B : \mathrm{Type}$ does. This uses weakening and strengthening, the deletion of an unused declaration, which hold in all the systems of this chapter [@barendregt1992].
 :::
 
+::: lean prop:dept-arrow
+:::
+
 In Lean, `(x : A) → B x` is $\Pi x{:}A.B$, and `∀ n : Nat, P n` is the same term as `(n : Nat) → P n` (@sec:typ-dependent):
 
 ```lean
@@ -44,6 +50,9 @@ Let $A$ be a type, and let $P$ be a family of propositions over $A$, so that $\G
 For $f : \Pi x{:}A.\,P\,x$ and $a : A$, the rule $\Pi\mathrm{E}$ gives $f\,a : P\,a$, which is ${\forall}\mathrm{E}$. Substitution avoids capture (@sec:ulc-substitution), so the term is always substitutable.
 
 For ${\forall}\mathrm{I}$, let $b$ be a proof of $P\,x$ in the context $\Gamma, x : A$. Its open assumptions are proof variables $h : C$ in $\Gamma$, and $x$ comes after all of $\Gamma$, so $x$ is not free in any $C$: this is the eigenvariable condition. Then $\Pi\mathrm{I}$ gives $\lambda x{:}A.b : \Pi x{:}A.\,P\,x$. Conversely, if $x$ is free in an open assumption $h : C$, then $x$ is declared before $h$, and $\Pi\mathrm{I}$ binds only the last variable of the context. So the rule cannot bind $x$, as the eigenvariable condition demands.
+:::
+
+::: lean prop:dept-forall-rules
 :::
 
 ::: check chk:dept-pi

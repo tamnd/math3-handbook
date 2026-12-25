@@ -1,7 +1,7 @@
 ---
 title: Một tỉ lệ
 source: content/P2-statistics/05-interval-estimation/04-cint-proportion.md
-source_hash: "4dcba510"
+source_hash: "55fd265f"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Khuyết điểm nằm ở sai số chuẩn được ước lượng. Ta giữ s
 $$ \Bigl\{ p \in [0, 1] : \lvert \hat p - p \rvert \le z_{\alpha/2} \sqrt{\frac{p(1-p)}{n}} \Bigr\} . $$
 :::
 
+::: lean def:cint-wilson
+:::
+
 Tập này xấp xỉ là một khoảng $1 - \alpha$: với mỗi $p$ cố định, $\frac{\hat p - p}{\sqrt{p(1-p)/n}}$ hội tụ theo phân phối tới $\mathcal N(0, 1)$. Khác với đại lượng trục Wald, đại lượng trục này không cần giá trị ước lượng nào.
 
 ::: proposition prop:cint-wilson-solves (Các giới hạn Wilson)
@@ -41,6 +44,9 @@ Nó nằm trong $[0, 1]$, và nó không bao giờ chỉ là một điểm.
 Cả hai vế của bất đẳng thức đều không âm, nên nó tương đương với bình phương của nó, $(\hat p - p)^2 \le \frac{z^2}{n} p (1 - p)$. Khai triển ra, điều này là
 $$ q(p) = \Bigl(1 + \frac{z^2}{n}\Bigr) p^2 - \Bigl(2\hat p + \frac{z^2}{n}\Bigr) p + \hat p^2 \le 0 . $$
 Tam thức bậc hai $q$ có bề lõm hướng lên, nên tập là khoảng nằm giữa hai nghiệm của nó, và theo công thức nghiệm, hai nghiệm này là $c \pm h$. Một phép tính ngắn cho biệt thức $\frac{4z^2}{n}\bigl(\hat p(1 - \hat p) + \frac{z^2}{4n}\bigr) > 0$, nên hai nghiệm khác nhau. Cuối cùng, $q(0) = \hat p^2 \ge 0$ và $q(1) = (1 - \hat p)^2 \ge 0$, và đỉnh nằm tại $c \in (0, 1)$, nên cả hai nghiệm nằm trong $[0, 1]$.
+:::
+
+::: lean prop:cint-wilson-solves
 :::
 
 Tâm $c$ là $\hat p$ bị kéo về phía $\frac12$. Với hạt giống của Minh, $z^2 = 3.841$, nên $c = \frac{0.35 + 0.096}{1.192} = 0.374$, và khoảng là $[0.181, 0.567]$ (@fig:cint-wilson). Với $X = 0$ trong $n = 10$ phép thử, khoảng là $[0, 0.278]$, trong khi khoảng Wald là $\{0\}$.
@@ -59,6 +65,9 @@ Khoảng thứ ba chính xác theo nghĩa độ phủ của nó ít nhất là $
 Cho $x$ là số đếm quan sát được. Giới hạn dưới $p_L(x)$ bằng 0 nếu $x = 0$, và trong trường hợp còn lại là nghiệm $p$ của $P_p(X \ge x) = \frac\alpha2$. Giới hạn trên $p_U(x)$ bằng 1 nếu $x = n$, và trong trường hợp còn lại là nghiệm của $P_p(X \le x) = \frac\alpha2$. **Khoảng Clopper-Pearson** là $[p_L(x), p_U(x)]$.
 :::
 
+::: lean def:cint-clopper-pearson
+:::
+
 Như vậy $p_L$ là $p$ nhỏ nhất mà dưới nó một số đếm lớn bằng $x$ vẫn chưa quá hiếm, và $p_U$ cũng vậy ở phía bên kia (@fig:cint-clopper). Các nghiệm tồn tại và duy nhất, theo phần 1 của chứng minh dưới đây. Để tính toán, @prop:desc-order-statistic-cdf với các biến đều cho $P_p(X \ge k) = P(U_{(k)} \le p)$, trong đó $U_{(k)}$ có phân phối beta với các tham số $k$ và $n - k + 1$. Vậy $p_L(x)$ là phân vị $\frac\alpha2$ của phân phối beta đó, và hàm beta không đầy đủ của Chương 2 tính được nó.
 
 ::: theorem thm:cint-clopper-pearson-coverage (Độ phủ Clopper-Pearson)
@@ -71,6 +80,9 @@ Với mọi $p \in [0, 1]$, $P_p\bigl(p_L(X) \le p \le p_U(X)\bigr) \ge 1 - \alp
 3. Cố định $p$. Theo phần 2, tập các $k$ với $p_L(k) > p$ hoặc rỗng hoặc là $\{k^*, \ldots, n\}$ với một $k^* \ge 1$ nào đó. Trong trường hợp thứ hai, $g_{k^*}(p) < g_{k^*}(p_L(k^*)) = \frac\alpha2$, nên
 $$ P_p\bigl(p_L(X) > p\bigr) = P_p(X \ge k^*) = g_{k^*}(p) < \frac\alpha2 . $$
 Trong trường hợp thứ nhất, xác suất này bằng 0. Cùng lập luận đó với $P_p(X \le k)$, hàm giảm theo $p$, cho $P_p(p_U(X) < p) \le \frac\alpha2$. Theo cận hợp (@thm:union-bound), khoảng bỏ lỡ $p$ với xác suất nhiều nhất là $\alpha$.
+:::
+
+::: lean thm:cint-clopper-pearson-coverage
 :::
 
 Với hạt giống của Minh, khoảng là $[0.154, 0.592]$, rộng hơn hai khoảng kia. Với 0 trên 10, khoảng là $[0, 0.3085]$, vì $(1 - p)^{10} = 0.025$ tại $p = 0.3085$.

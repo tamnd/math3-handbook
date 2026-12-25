@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/N7-functional-analysis/99-back/02-n7-where-next.md
-source_hash: "2c49490d"
+source_hash: "4b0705c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Giờ bạn tính được chuẩn của các hàm và các toán tử, và quy�
 
 ## N8 Giải tích Fourier
 
-Chương 2 khai triển một hàm theo một cơ sở trực chuẩn, và Chương 12 xây dựng các phân bố. N8 đưa cả hai đi xa hơn. Nó chứng minh định lý Plancherel, nói rằng biến đổi Fourier là một ánh xạ unita của $L^2(\mathbb{R}^n)$. Nó mở rộng phép biến đổi lên các phân bố tăng chậm, một lớp nhỏ hơn các phân bố của Chương 12. Nó cũng xây dựng đối ngẫu Pontryagin của các nhóm abel compact địa phương, mà biến đổi Gelfand của $\ell^1(\mathbb{Z})$ trong Chương 11 mở đầu. Nó cần N5 Giải tích phức cùng với cuốn sách này.
+Chương 2 khai triển một hàm theo một cơ sở trực chuẩn, và Chương 12 xây dựng các phân bố. N8 đưa cả hai đi xa hơn. Nó chứng minh định lý Plancherel, nói rằng biến đổi Fourier là một ánh xạ unita của $L^2(\mathbb{R}^n)$. Nó mở rộng phép biến đổi lên các phân bố ôn hòa, một lớp nhỏ hơn các phân bố của Chương 12. Nó cũng xây dựng đối ngẫu Pontryagin của các nhóm abel compact địa phương, mà biến đổi Gelfand của $\ell^1(\mathbb{Z})$ trong Chương 11 mở đầu. Nó cần N5 Giải tích phức cùng với cuốn sách này.
 
 ## N12 Lý thuyết phổ
 
@@ -30,7 +30,7 @@ Mục 7.5 tìm một độ đo xác suất bất biến cho mỗi ánh xạ liê
 
 ## N20 Lý thuyết độ đo hình học
 
-Chương 7 chứng minh rằng hình cầu đơn vị của một không gian đối ngẫu là compact yếu-sao, và không gian đối ngẫu của $C(K)$ là một không gian các độ đo. N20 áp dụng tính compact này cho các độ đo và cho các dòng, là các đối tượng đối ngẫu với các dạng vi phân. Nó chứng minh định lý compact của Federer và Fleming và tính chính quy của các mặt có diện tích nhỏ nhất. Nó cần G4 cùng với cuốn sách này.
+Chương 7 chứng minh rằng hình cầu đơn vị của một không gian đối ngẫu là compact yếu-sao, và không gian đối ngẫu của $C(K)$ là một không gian các độ đo. N20 áp dụng tính compact này cho các độ đo và cho các dòng, là các đối tượng đối ngẫu với các dạng vi phân. Nó chứng minh định lý compact của Federer và Fleming và tính chính quy của các mặt có diện tích nhỏ nhất. Nó còn cần N11 Phương trình eliptic và G4.
 
 ## Xác suất: P6 và P8
 

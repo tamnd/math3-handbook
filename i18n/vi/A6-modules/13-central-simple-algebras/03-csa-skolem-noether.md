@@ -1,7 +1,7 @@
 ---
 title: Định lý Skolem-Noether
 source: content/A6-modules/13-central-simple-algebras/03-csa-skolem-noether.md
-source_hash: "16812b4a"
+source_hash: "8c092e10"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Với một phần tử khả nghịch $u$ của một đại số $A$, ánh x�
 
 ## Định lý
 
-::: theorem thm:csa-skolem-noether (Định lý Skolem-Noether)
+::: theorem thm:csa-skolem-noether (Định lý Skolem-Noether) {lean="none: định lý Skolem-Noether không có trong Mathlib"}
 Cho $A$ là đơn tâm trên $k$, cho $B$ là một đại số đơn trên $k$ có số chiều hữu hạn, và cho $f, g : B \to A$ là các đồng cấu đại số. Tồn tại một phần tử khả nghịch $u \in A$ thỏa $g(b) = u f(b) u^{-1}$ với mọi $b \in B$. Đặc biệt, mọi tự đẳng cấu của $A$ trên $k$ đều là tự đẳng cấu trong.
 :::
 
@@ -46,7 +46,7 @@ Khi $B$ là một trường, định lý nói rằng các phần tử $x, y \in 
 $$ vv' = -\langle v, v' \rangle + v \times v' , $$ {#eq:csa-pure-product}
 trong đó $\langle\,,\rangle$ là tích vô hướng và $\times$ là tích có hướng của $\mathbb{R}^3$. Đặt $S^3 = \{ u \in \mathbb{H} : N(u) = 1 \}$, một nhóm với phép nhân, trong đó $u^{-1} = \bar u$.
 
-::: proposition prop:csa-rotations (Các tự đẳng cấu của các quaternion là các phép quay)
+::: proposition prop:csa-rotations (Các tự đẳng cấu của các quaternion là các phép quay) {lean="none: chứng minh cần tác động của các quaternion đơn vị lên các quaternion thuần ảo và công thức góc quay, mà Lean chưa có"}
 Với $u \in S^3$, ánh xạ $c_u(v) = uv\bar u$ đưa $P$ vào $P$ và là một phép quay. Cho $w \in P$ với $N(w) = 1$, và đặt $u = \cos(\theta/2) + \sin(\theta/2)\, w$. Khi đó $c_u$ là phép quay một góc $\theta$ quanh trục $w$. Ánh xạ $u \mapsto c_u$ là một đồng cấu toàn ánh $S^3 \to \mathrm{SO}(3)$ với hạt nhân $\{\pm 1\}$, và
 $$ \operatorname{Aut}_{\mathbb{R}} \mathbb{H} \cong S^3/\{\pm 1\} \cong \mathrm{SO}(3) . $$
 :::

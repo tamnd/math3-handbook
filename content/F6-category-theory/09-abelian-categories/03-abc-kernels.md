@@ -12,6 +12,9 @@ The kernel of a homomorphism $f \colon A \to B$ of abelian groups is a subgroup 
 Let $\mathcal{C}$ be a category with a zero object, and let $f \colon X \to Y$ be a morphism. A **kernel of a morphism** $f$ is a morphism $k \colon K \to X$ with $f k = 0$, such that for each morphism $g \colon W \to X$ with $f g = 0$ there is exactly one $u \colon W \to K$ with $g = k u$. A **cokernel** of $f$ is a morphism $c \colon Y \to C$ with $c f = 0$, such that for each $h \colon Y \to V$ with $h f = 0$ there is exactly one $v \colon C \to V$ with $h = v c$.
 :::
 
+::: lean def:abc-kernel
+:::
+
 We write $\ker f \to X$ for a kernel and $Y \to \operatorname{coker} f$ for a cokernel, and we also write $\ker f$ and $\operatorname{coker} f$ for their objects. A kernel of $f$ is an [[equalizer]] of $f$ and $0 \colon X \to Y$ (@def:lim-equalizer), since $f g = 0 g$ says $f g = 0$. In $\mathsf{Ab}$ this is @prop:lim-kernel-equalizer. A cokernel is a [[coequalizer]] of $f$ and $0$. So a kernel is unique up to a unique isomorphism, like each [[categorical-limit|limit]]. A kernel is a monomorphism: if $k u = k u'$, then $g = k u$ satisfies $f g = 0$, and the uniqueness of $u$ gives $u = u'$. Dually, a cokernel is an epimorphism. Four instances follow.
 
 1. *Modules.* In $\mathsf{Ab}$ and in $\mathsf{Mod}_R$, the kernel of $f$ is the inclusion of the submodule $\{x : f(x) = 0\}$, and the cokernel is the quotient map $B \to B / \operatorname{im} f$ (@def:modh-quotient). A homomorphism $h \colon B \to V$ with $h f = 0$ vanishes on $\operatorname{im} f$, so it factors through the quotient in exactly one way.
@@ -36,13 +39,16 @@ For part 1, let $g \colon W \to X$ with $f g = 0$. Then $f g = f 0$, so $g = 0$ 
 For part 2, the first statement gives the second, as in part 1. Suppose the second, and let $f g = f g'$. Then $f (g - g') = f g - f g' = 0$ by bilinearity, so $g - g' = 0$ and $g = g'$. So $f$ is mono. The second and the third statements are equivalent, since a morphism $g \colon W \to X$ factors through $0 \to X$ exactly when $g = 0$.
 :::
 
+::: lean prop:abc-mono-kernel
+:::
+
 Part 2 fails without the preadditive structure. In $\mathsf{Set}_\ast$ let $f \colon \{\ast, a, b\} \to \{\ast, c\}$ send $\ast$ to $\ast$ and both $a$ and $b$ to $c$. The preimage of the base point is $\{\ast\}$, so the kernel of $f$ is $0$. But $f$ is not injective, so it is not a monomorphism. The dual of @prop:abc-mono-kernel says that in a preadditive category $f$ is an [[epimorphism]] exactly when $Y \to 0$ is a cokernel of $f$. In $\mathsf{Ab}$ this says that an epimorphism is surjective, since $B / \operatorname{im} f = 0$.
 
 ## Computing kernels of integer matrices
 
 An $n \times k$ integer matrix $A$ is a homomorphism $\mathbb{Z}^k \to \mathbb{Z}^n$. Its kernel in $\mathsf{Ab}$ is a subgroup of $\mathbb{Z}^k$, which is free (@thm:snf-submodule-free). Its cokernel is the group $\mathbb{Z}^n / A \mathbb{Z}^k$. The [[smith-normal-form|Smith normal form]] $P A Q = D$ (@thm:snf-smith) finds both. Here $P$ and $Q$ are invertible integer matrices, and $D$ has the diagonal entries $d_1 \mid d_2 \mid \dots \mid d_r$, all nonzero, and zeros elsewhere.
 
-::: algorithm alg:abc-kernel (Kernel and cokernel of an integer matrix)
+::: algorithm alg:abc-kernel (Kernel and cokernel of an integer matrix) {lean="none: Mathlib proves only that a Smith normal form exists and does not compute the two invertible matrices and the diagonal, and the other steps read off this form"}
 1. compute $P$, $Q$ and $D = P A Q$ in Smith normal form, with rank $r$
 2. let $K$ be the $k \times (k - r)$ matrix of the columns $r + 1, \dots, k$ of $Q$
 3. let $T$ be the list of the $d_i$ with $d_i > 1$

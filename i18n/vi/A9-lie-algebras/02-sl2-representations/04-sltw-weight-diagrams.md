@@ -1,7 +1,7 @@
 ---
 title: "Biểu đồ trọng"
 source: content/A9-lie-algebras/02-sl2-representations/04-sltw-weight-diagrams.md
-source_hash: "8ef6723c"
+source_hash: "deea7f0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $V$ là một môđun hữu hạn chiều trên $\mathfrak{sl}_2$. Với $\lambda \in \mathbb{C}$ gọi $n_\lambda$ là bội của $\lambda$ như một nghiệm của đa thức đặc trưng của $h$ trên $V$, với $n_\lambda = 0$ nếu $\lambda$ không phải là một nghiệm. Khi $h$ [[diagonalizable|chéo hóa được]] trên $V$, $n_\lambda = \dim V_\lambda$. Đây là trường hợp $V$ là một tổng trực tiếp của các môđun bất khả quy, nhờ các cơ sở của @thm:sltw-classification. Mục 2.7 chỉ ra rằng mọi $V$ là một tổng như vậy, nên cuối cùng hai số này luôn bằng nhau.
 
-::: proposition prop:sltw-symmetric (Các trọng nguyên, đối xứng và đơn đỉnh)
+::: proposition prop:sltw-symmetric (Các trọng nguyên, đối xứng và đơn đỉnh) {lean="none: needs the classification of the modules of sl2 of finite dimension, which Mathlib does not have"}
 Cho $V$ là một môđun hữu hạn chiều trên $\mathfrak{sl}_2(\mathbb{C})$. Khi đó $n_\lambda = 0$ trừ khi $\lambda$ là một số nguyên. Với mọi số nguyên $\lambda$, $n_{-\lambda} = n_\lambda$, và $n_\lambda \ge n_{\lambda + 2}$ nếu $\lambda \ge -1$.
 :::
 
@@ -30,6 +30,9 @@ Vậy dọc theo các trọng chẵn các bội tăng cho đến trọng $0$ r�
 [Biểu đồ trọng]{.idx} của một môđun $V$ hữu hạn chiều trên $\mathfrak{sl}_2$ là hàng các số nguyên với $n_\lambda$ chấm xếp chồng trên mỗi số nguyên $\lambda$.
 :::
 
+::: lean def:sltw-weight-diagram
+:::
+
 @fig:sltw-weight-diagram cho thấy một ví dụ. Giả sử $V$ là một tổng trực tiếp của các môđun bất khả quy, và gọi $a_m$ là số các hạng tử đẳng cấu với $V(m)$. Khi đó @eq:sltw-count-strings với một $j$ cho mỗi hạng tử cho $n_m = a_m + a_{m+2} + a_{m+4} + \dots$ với $m \ge 0$, nên
 $$ a_m = n_m - n_{m+2} \qquad (m \ge 0) . $$ {#eq:sltw-multiplicity}
 Nói riêng, các số $a_m$ chỉ phụ thuộc vào $V$, không phụ thuộc vào cách viết nó thành một tổng.
@@ -38,7 +41,7 @@ Nói riêng, các số $a_m$ chỉ phụ thuộc vào $V$, không phụ thuộc 
 Biểu đồ trọng của một môđun có số chiều $14$. Các bội ứng với các trọng từ $-4$ đến $4$ là $1, 0, 3, 1, 4, 1, 3, 0, 1$. Các chấm đặc trên $0$ và $1$ là các chấm mà @cor:sltw-count đếm.
 :::
 
-::: corollary cor:sltw-count (Số các hạng tử)
+::: corollary cor:sltw-count (Số các hạng tử) {lean="none: needs the decomposition of a module of sl2 into irreducible parts, which Mathlib does not have"}
 Cho môđun $V$ hữu hạn chiều trên $\mathfrak{sl}_2(\mathbb{C})$ là một tổng trực tiếp của các môđun bất khả quy. Số các hạng tử là $\dim V_0 + \dim V_1$.
 :::
 

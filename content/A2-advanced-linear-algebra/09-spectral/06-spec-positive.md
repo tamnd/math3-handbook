@@ -10,10 +10,16 @@ A complex number $z$ is real and at least 0 exactly when $z = \overline{w}w$ for
 An operator $T$ on a finite-dimensional inner product space is **positive** when $T$ is self-adjoint and $\langle v, Tv \rangle \ge 0$ for every vector $v$. It is [positive definite]{.idx} when also $\langle v, Tv \rangle > 0$ for every $v \neq 0$.
 :::
 
+::: lean def:spec-positive-operator
+:::
+
 On a complex space the condition $T = T^*$ is automatic: if every $\langle v, Tv \rangle$ is real, then $T$ is self-adjoint by @thm:cip-self-adjoint-real. On a real space it is needed, since the quarter turn has $\langle v, Rv \rangle = 0$ for every $v$. A positive operator is what A1 calls positive semidefinite. Many books say "positive semidefinite" here too, and they keep "positive" for positive definite.
 
 ::: definition def:spec-square-root (Square root)
 A **square root** of an operator $T$ is an operator $R$ with $R^2 = T$.
+:::
+
+::: lean def:spec-square-root
 :::
 
 ::: theorem thm:spec-square-root (Positive operators and square roots)

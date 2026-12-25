@@ -11,7 +11,8 @@ permissions:
 
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  # A run of main always ends: with many merges an hour each run was cancelled by the next one. Only the newest waits.
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 env:
   PANDOC_VERSION: "3.14"
@@ -19,11 +20,11 @@ env:
 
 jobs:
   check:
-    # mhb check on every pull request and push; a draft build of every volume on main and by hand.
+    # mhb check on every pull request and push. The hourly release builds the books; a run by hand builds them here too.
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: ${{ github.event_name == 'workflow_dispatch' && 180 || 45 }}
     env:
-      BUILD: ${{ github.event_name != 'pull_request' && '1' || '0' }}
+      BUILD: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

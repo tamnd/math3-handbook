@@ -1,7 +1,7 @@
 ---
 title: "Bài toán"
 source: content/F5-computability/13-hilberts-tenth-problem/01-mrdp-problem.md
-source_hash: "e1a2a560"
+source_hash: "7b5795e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Trong chương này, mọi đa thức đều có hệ số nguyên, và các ẩ
 Một tập $S \subseteq \mathbb{N}^n$ là một **tập Diophantus** nếu có một đa thức $p(a_1, \dots, a_n, x_1, \dots, x_k)$ với hệ số nguyên sao cho với mọi $a \in \mathbb{N}^n$
 $$ a \in S \iff p(a, x) = 0 \text{ for some } x \in \mathbb{N}^k . $$
 Với $n \ge 2$ ta cũng nói quan hệ Diophantus. Các $a_i$ là các tham số và các $x_j$ là các ẩn.
+:::
+
+::: lean def:mrdp-diophantine
 :::
 
 Bốn ví dụ, với các ẩn trong $\mathbb{N}$:
@@ -43,6 +46,9 @@ Các hợp số là các giá trị của $(x_1 + 2)(x_2 + 2)$. Bên trái: giá
 
 ::: proof
 Cho $R$ được định nghĩa bởi $p(a, x) = 0$ và $S$ bởi $q(a, z) = 0$, với các ẩn rời nhau. Khi đó $p^2 + q^2 = 0$ định nghĩa $R \cap S$, vì một tổng các bình phương bằng $0$ chỉ khi mỗi bình phương đều như vậy, và $pq = 0$ định nghĩa $R \cup S$. Với phần 2, hãy biến $y$ thành một ẩn. Với phần 3, đặt $q_i(a)$ vào chỗ tham số thứ $i$ của $p$.
+:::
+
+::: lean prop:mrdp-closure
 :::
 
 Vậy một danh sách các phương trình và điều kiện như $a < b$ và $a \mid b$, nối với nhau bằng “và” và “hoặc”, với “tồn tại” đứng trước, định nghĩa một quan hệ Diophantus.

@@ -12,6 +12,9 @@ There is a term $\mathrm{sym} : \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to \mathrm{I
 By path induction with the motive $C\,x\,y\,p = \mathrm{Id}_A(y, x)$. The case $C\,x\,x\,\mathrm{refl}_x = \mathrm{Id}_A(x, x)$ has the term $\mathrm{refl}_x$. So $\mathrm{sym}(p) = \mathrm{J}_C(\lambda x.\,\mathrm{refl}_x, x, y, p)$, and the computation rule of J gives $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$. ∎
 :::
 
+::: lean prop:idty-symm
+:::
+
 Here and below we leave out the end points when they can be read from the path, and write $\mathrm{sym}(p)$ for $\mathrm{sym}\,x\,y\,p$.
 
 ::: proposition prop:idty-trans (Transitivity)
@@ -20,6 +23,9 @@ There is a term $\mathrm{trans} : \Pi x\,y\,z{:}A.\,\mathrm{Id}_A(x, y) \to \mat
 
 ::: proof
 Fix $x$ and $p : \mathrm{Id}_A(x, y)$, and use based path induction on the second path $q$, with the base point $y$ and the motive $C\,w\,q = \mathrm{Id}_A(x, w)$. The case $C\,y\,\mathrm{refl}_y = \mathrm{Id}_A(x, y)$ has the term $p$. So $\mathrm{trans}(p, q)$ is $\mathrm{Id.rec}$ applied to $p$ and $q$, and the computation rule gives $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$. ∎
+:::
+
+::: lean prop:idty-trans
 :::
 
 The definition chooses an induction on $q$. An induction on $p$ gives a second term with $\mathrm{trans}(\mathrm{refl}_x, q) \equiv q$ instead, and an induction on both gives a third one that computes only when both paths are $\mathrm{refl}$. The three are equal up to a path, by path induction, but not up to $\equiv$. With our choice, $\mathrm{trans}(\mathrm{refl}_x, q)$ is stuck when $q$ is a variable, and the kernel refuses to accept $\mathrm{refl}$ as a proof of $\mathrm{Id}(\mathrm{trans}(\mathrm{refl}_x, q), q)$. That equation needs its own proof.
@@ -45,6 +51,9 @@ For the laws of 2, use induction on $p$ with the motive that states the law for 
 For law 4, fix $p$ and $q$ and use based induction on $r$ with the base point $y$. In the base case, the left side is $\mathrm{trans}(p, \mathrm{trans}(q, \mathrm{refl}_y)) \equiv \mathrm{trans}(p, q)$, and the right side is $\mathrm{trans}(\mathrm{trans}(p, q), \mathrm{refl}_y) \equiv \mathrm{trans}(p, q)$. So $\mathrm{refl}_{\mathrm{trans}(p, q)}$ proves it. ∎
 :::
 
+::: lean thm:idty-groupoid
+:::
+
 The laws are those of a groupoid, a category in which each arrow has an inverse. The points of $A$ are the objects, the paths are the arrows, $\mathrm{trans}$ is the composition, $\mathrm{refl}$ is the identity and $\mathrm{sym}$ is the inverse. @fig:idty-groupoid draws them. But the laws hold up to paths, not as equations of terms, and these paths in turn satisfy laws up to paths of the next level. Paths between paths and the paths between those form a tower with no top. The structure is a higher groupoid, an ∞-groupoid. Lumsdaine, and independently van den Berg and Garner, proved that each type of Martin-Löf type theory carries such a structure [@lumsdaine2010; @vandenberg2011].
 
 ::: figure fig:idty-groupoid {fig=f7-idty-groupoid width=1.0}
@@ -61,6 +70,9 @@ For $f : A \to B$ there is a term $\mathrm{ap}_f : \Pi x\,y{:}A.\,\mathrm{Id}_A(
 The term is $\mathrm{J}$ with the motive $\mathrm{Id}_B(f\,x, f\,y)$ and the base case $\mathrm{refl}_{f\,x}$. For the first path, fix $p$ and use based induction on $q$: in the base case both sides reduce to $\mathrm{ap}_f(p)$, since $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ and $\mathrm{ap}_f(\mathrm{refl}_y) \equiv \mathrm{refl}_{f\,y}$. For the second, use induction on $p$: both sides reduce to $\mathrm{refl}_{f\,x}$. ∎
 :::
 
+::: lean prop:idty-ap
+:::
+
 So $f$ is a functor of the groupoids, and Lean's name for $\mathrm{ap}_f$ is `congrArg f`. The last operation moves a term along a path, from the fiber over one point of a family to the fiber over the other.
 
 ::: definition def:idty-transport (Transport)
@@ -69,16 +81,24 @@ $$ \mathrm{transport}^P : \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to P\,x \to P\,y, 
 defined for a fixed $u : P\,x$ by based path induction with the motive $\lambda y\,p.\,P\,y$ and the base case $u$. We write $\mathrm{transport}^P(p, u)$.
 :::
 
+::: lean def:idty-transport
+:::
+
 ::: proposition prop:idty-transport (Laws of transport)
 For $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ and $q : \mathrm{Id}_A(y, z)$:
 
 1. $\mathrm{transport}^P(\mathrm{refl}_x, u) \equiv u$;
 2. there is a path $\mathrm{transport}^P(\mathrm{trans}(p, q), u) = \mathrm{transport}^P(q, \mathrm{transport}^P(p, u))$;
-3. there are paths $\mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) = u$ and $\mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) = v$ for $v : P\,y$, so $\mathrm{transport}^P(p, {-})$ has an inverse up to paths.
+3. there are paths
+   $$ \begin{aligned} \mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) &= u, \\ \mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) &= v \end{aligned} $$
+   for $v : P\,y$, so $\mathrm{transport}^P(p, {-})$ has an inverse up to paths.
 :::
 
 ::: proof
 Part 1 is the computation rule. For part 2, fix $p$ and use based induction on $q$; in the base case both sides reduce to $\mathrm{transport}^P(p, u)$. For each path of part 3, use induction on $p$ with $u$ or $v$ in the motive; in the base case both sides reduce to $u$ or to $v$. ∎
+:::
+
+::: lean prop:idty-transport
 :::
 
 @fig:idty-transport draws a family over $A$ as a column of fibers. The point $u$ in the fiber over $x$ moves along $p$ to the fiber over $y$. Transport is the rule of Leibniz, that equals may be put for equals, as a function: a proof that $x$ has the property $P$ becomes a proof that $y$ has it.
@@ -91,7 +111,7 @@ Transport in a family. Below, the base type $A$ with a path $p$ from $x$ to $y$.
 
 The operations and the laws are terms, so the kernel of Chapter 9 checks them. The package `examples/F7/idty` holds them in the notation of the kernel.
 
-::: algorithm alg:idty-paths (The groupoid operations as checked terms)
+::: algorithm alg:idty-paths (The groupoid operations as checked terms) {lean="none: the kernel of Chapter 9 has no inductive declarations, so the terms cannot be checked by it"}
 Input: the environment of @alg:idty-j. Output: the definitions `sym`, `trans`, `ap` and `transport`, and a checked proof of each law of @thm:idty-groupoid and of the first path of @prop:idty-ap.
 
 1. Define each operation by one use of `Id.rec.{1}`, with the motive and the base case of its proof above, and check the body against its type.

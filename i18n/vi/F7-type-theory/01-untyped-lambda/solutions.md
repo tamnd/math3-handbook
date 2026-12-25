@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-type-theory/01-untyped-lambda/solutions.md
-source_hash: "0d4969b8"
+source_hash: "393eaa3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,7 +120,7 @@ $$ (\lambda y.\lambda z.K z(y z))K \to_\beta (\lambda y.\lambda z.(\lambda y.z)(
 Cả hai đều mất $4$ bước. Hàng 13, thứ tự chuẩn tắc:
 $$ (\lambda x.x x)(\lambda y.(\lambda z.z)y) \to_\beta (\lambda y.(\lambda z.z)y)(\lambda y.(\lambda z.z)y) \to_\beta (\lambda z.z)(\lambda y.(\lambda z.z)y) \to_\beta \lambda y.(\lambda z.z)y \to_\beta \lambda y.y, $$
 trong $4$ bước. Thứ tự áp dụng rút gọn đối số trước: $(\lambda x.x x)(\lambda y.y) \to_\beta (\lambda y.y)(\lambda y.y) \to_\beta \lambda y.y$, trong $3$ bước. Hàng 19 có một redex ở mỗi bước, nên hai chiến lược trùng nhau:
-$$ (\lambda n.\lambda f.\lambda x.f(n f x))(\lambda f.\lambda x.f x) \to_\beta \lambda f.\lambda x.f((\lambda f.\lambda x.f x)f x) \to_\beta \lambda f.\lambda x.f((\lambda x.f x)x) \to_\beta \lambda f.\lambda x.f(f x), $$
+$$ \begin{aligned} (\lambda n.\lambda f.\lambda x.f(n f x))(\lambda f.\lambda x.f x) &\to_\beta \lambda f.\lambda x.f((\lambda f.\lambda x.f x)f x) \\ &\to_\beta \lambda f.\lambda x.f((\lambda x.f x)x) \to_\beta \lambda f.\lambda x.f(f x), \end{aligned} $$
 trong $3$ bước. Các lệnh `go run ./F7/ulc/cmd/ulc 'S K K'` và `go run ./F7/ulc/cmd/ulc -a 'S K K'`, chạy trong `examples`, in ra các vết này, và các lệnh cho hai hàng kia cũng vậy.
 :::
 
@@ -189,7 +189,7 @@ Giờ cố định $N \Rightarrow N'$ và quy nạp theo các quy tắc của $M
 1. $M = M'$ là một biến. Nếu nó là $x$, thì $M[x := N] = N \Rightarrow N' = M'[x := N']$. Ngược lại cả hai vế là biến đó, và quy tắc 1 được áp dụng.
 2. $M = \lambda y.P \Rightarrow \lambda y.P'$. Khi đó $M[x := N] = \lambda y.P[x := N]$, và giả thiết quy nạp cùng quy tắc 2 cho $\lambda y.P[x := N] \Rightarrow \lambda y.P'[x := N'] = M'[x := N']$.
 3. $M = P Q \Rightarrow P' Q'$. Giả thiết quy nạp cho cả hai phần và quy tắc 3.
-4. $M = (\lambda y.P) Q \Rightarrow P'[y := Q']$, với $P \Rightarrow P'$ và $Q \Rightarrow Q'$. Khi đó $M[x := N] = (\lambda y.P[x := N])\, Q[x := N]$, và quy tắc 4 cùng các giả thiết quy nạp cho $M[x := N] \Rightarrow P'[x := N'][y := Q'[x := N']]$. Bổ đề thế @thm:ulc-substitution-lemma, với các biến $y \neq x$ và điều kiện $y \notin \operatorname{FV}(N')$, nói rằng hạng thức này là $P'[y := Q'][x := N'] = M'[x := N']$.
+4. $M = (\lambda y.P) Q \Rightarrow P'[y := Q']$, với $P \Rightarrow P'$ và $Q \Rightarrow Q'$. Khi đó $M[x := N] = (\lambda y.P[x := N])\, Q[x := N]$, và quy tắc 4 cùng các giả thiết quy nạp cho $M[x := N] \Rightarrow P'[x := N'][y := Q'[x := N']]$. Bổ đề thế (@thm:ulc-substitution-lemma), với các biến $y \neq x$ và điều kiện $y \notin \operatorname{FV}(N')$, nói rằng hạng thức này là $P'[y := Q'][x := N'] = M'[x := N']$.
 :::
 
 ::: solution exr:ulc-church-rosser-proof

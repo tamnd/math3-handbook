@@ -26,7 +26,7 @@ Section 7.5 found an invariant probability measure for each continuous map of a 
 
 ## N20 Geometric Measure Theory
 
-Chapter 7 proved that the unit ball of a dual space is weak-star compact, and the dual of $C(K)$ is a space of measures. N20 applies this compactness to measures and to currents, which are dual to differential forms. It proves the compactness theorem of Federer and Fleming and the regularity of surfaces of least area. It needs G4 as well.
+Chapter 7 proved that the unit ball of a dual space is weak-star compact, and the dual of $C(K)$ is a space of measures. N20 applies this compactness to measures and to currents, which are dual to differential forms. It proves the compactness theorem of Federer and Fleming and the regularity of surfaces of least area. It also needs N11 Elliptic Equations and G4.
 
 ## Probability: P6 and P8
 

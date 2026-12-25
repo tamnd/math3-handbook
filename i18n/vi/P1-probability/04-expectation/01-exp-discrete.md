@@ -1,7 +1,7 @@
 ---
 title: Kỳ vọng của một biến ngẫu nhiên rời rạc
 source: content/P1-probability/04-expectation/01-exp-discrete.md
-source_hash: "9d033469"
+source_hash: "2b7b6854"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \sum_{x \in S} |x| \, p_X(x) < \infty , $$
 thì $X$ có **kỳ vọng**, còn gọi là giá trị trung bình, và đó là số
 $$ \mathbb{E}[X] = \sum_{x \in S} x \, p_X(x) . $$
 Nếu tổng của $|x| \, p_X(x)$ bằng vô hạn thì $X$ không có kỳ vọng.
+:::
+
+::: lean def:expectation-discrete
 :::
 
 Khi $S$ hữu hạn, điều kiện luôn thỏa mãn, và $\mathbb{E}[X]$ là một trung bình có trọng số hữu hạn, như với con xúc xắc. Khi $S$ vô hạn, ta liệt kê nó thành $x_1, x_2, \ldots$ Điều kiện nói rằng chuỗi $\sum_k x_k \, p_X(x_k)$ hội tụ tuyệt đối. Khi đó, theo @prop:ser-rearrange-absolute, mọi cách liệt kê đều cho cùng một tổng, và $\mathbb{E}[X]$ được xác định tốt.

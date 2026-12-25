@@ -1,7 +1,7 @@
 ---
 title: Tính đếm được của các số đại số và định lý Liouville
 source: content/A5-galois-theory/11-algebraic-closure/03-aclo-countable.md
-source_hash: "be141ad4"
+source_hash: "cea74f68"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mọi số phức có phải đều là số đại số không? Năm 1874, Cant
 
 ::: definition def:aclo-transcendental (Số siêu việt)
 Một số phức là một **số siêu việt** khi nó không đại số trên $\mathbb{Q}$, tức là khi nó không là nghiệm của đa thức khác không nào với hệ số hữu tỉ.
+:::
+
+::: lean def:aclo-transcendental
 :::
 
 Đây là trường hợp $K = \mathbb{Q}$, $L = \mathbb{C}$ của một [[transcendental-element|phần tử siêu việt]] (@def:fext-algebraic).
@@ -26,6 +29,9 @@ Bằng cách khử mẫu, mọi số đại số là một nghiệm của một 
 Tập $\mathbb{R}$ không đếm được (@ex:card-reals-uncountable), và nó là hợp của $\mathbb{R} \cap \overline{\mathbb{Q}}$ và các số siêu việt thực. Nếu cả hai tập đều đếm được thì $\mathbb{R}$ sẽ đếm được. Vậy các số siêu việt thực tạo thành một tập không đếm được.
 :::
 
+::: lean prop:aclo-countable
+:::
+
 Chứng minh này không gọi tên một số siêu việt nào, nhưng có thể biến nó thành một phép dựng. Độ cao của một đa thức hệ số nguyên là giá trị tuyệt đối lớn nhất của một hệ số. Liệt kê các số đại số thực theo độ cao của các đa thức của chúng rồi dựng một số thực khác số thứ $k$ ở chữ số thập phân thứ $k$, như trong lập luận đường chéo của Cantor (@thm:cantor-diagonal). Thuật toán sau lập danh sách này.
 
 ::: algorithm alg:aclo-enumerate (Liệt kê các số đại số thực)
@@ -35,7 +41,7 @@ Chứng minh này không gọi tên một số siêu việt nào, nhưng có th�
 4. | xuất các nghiệm thực tìm được ở giai đoạn $h$ mà chưa được xuất trước đó, theo thứ tự tăng dần
 :::
 
-Mỗi số đại số thực là một nghiệm của một đa thức nguyên nào đó, đa thức này xuất hiện ở một giai đoạn $h$ không nhỏ hơn bậc của nó và hệ số lớn nhất của nó. Mỗi giai đoạn là hữu hạn. Giai đoạn 1 xuất $-1, 0, 1$. Giai đoạn 2 thêm 28 số, chẳng hạn $\pm 1/2$, $\pm \sqrt 2$ và tỉ lệ vàng $(1 + \sqrt 5)/2$. Gói `transcend` chạy các giai đoạn bằng `AlgebraicPoints`.
+Mỗi số đại số thực là một nghiệm của một đa thức nguyên nào đó, đa thức này xuất hiện ở một giai đoạn $h$ không nhỏ hơn bậc của nó và hệ số lớn nhất của nó. Mỗi giai đoạn là hữu hạn. Giai đoạn 1 xuất $-1, 0, 1$. Giai đoạn 2 thêm 28 số, chẳng hạn $\pm 1/2$, $\pm \sqrt 2$ và tỉ số vàng $(1 + \sqrt 5)/2$. Gói `transcend` chạy các giai đoạn bằng `AlgebraicPoints`.
 
 ```go file=examples/A5/transcend/transcend.go region=enumerate
 // Polys returns the integer polynomials of degree 1 to d and height at most
@@ -124,6 +130,9 @@ $$ \frac{1}{q^d} \leq |f(p/q)| = |f(p/q) - f(\alpha)| = |f'(\xi)|\,\Big|\frac pq
 Vậy $|\alpha - p/q| \geq 1/(Mq^d) \geq c/q^d$.
 :::
 
+::: lean thm:aclo-liouville
+:::
+
 Với $\alpha = \sqrt 2$, chứng minh cho $c = 1/(2\sqrt 2 + 2) \approx 0.207$, còn @ex:aclo-sqrt2 cho $0.261$. Điều quan trọng là số mũ $d$, không phải hằng số.
 
 ## Các số Liouville
@@ -131,6 +140,9 @@ Với $\alpha = \sqrt 2$, chứng minh cho $c = 1/(2\sqrt 2 + 2) \approx 0.207$,
 ::: definition def:aclo-liouville (Số Liouville)
 Một số thực $x$ là một **số Liouville** khi với mọi $n \geq 1$ có các số nguyên $p$ và $q \geq 2$ với
 $$ 0 < \Big|x - \frac pq\Big| < \frac{1}{q^n} . $$
+:::
+
+::: lean def:aclo-liouville
 :::
 
 ::: corollary cor:aclo-liouville-transcendental (Các số Liouville là siêu việt)
@@ -141,6 +153,9 @@ Mọi số Liouville đều siêu việt.
 Giả sử $x$ là một số Liouville và là số đại số bậc $d$. Cho $c$ là hằng số của @thm:aclo-liouville, và chọn $n > d$ với $2^{n-d} > 1/c$. Lấy $p$ và $q \geq 2$ với $0 < |x - p/q| < 1/q^n$. Khi đó $p/q \neq x$, và
 $$ \frac{c}{q^d} \leq \Big|x - \frac pq\Big| < \frac{1}{q^n} = \frac{1}{q^d\,q^{n-d}} \leq \frac{1}{q^d\,2^{n-d}} < \frac{c}{q^d} . $$
 Đây là một mâu thuẫn.
+:::
+
+::: lean cor:aclo-liouville-transcendental
 :::
 
 ::: example ex:aclo-liouville-constant (Số của Liouville)
@@ -155,7 +170,7 @@ Số $q_n^d\,|L - p_n/q_n|$ vào khoảng $10^{d \cdot n! - (n+1)!}$. Với $n =
 
 ::: algorithm alg:aclo-liouville (Các tổng riêng của số của Liouville và sai số của chúng)
 1. $q \gets 10^{n!}$, và $p \gets \sum_{k=1}^{n} 10^{n! - k!}$, để $p/q = \sum_{k=1}^{n} 10^{-k!}$
-2. trả về $p$, $q$ và số mũ $d \cdot n! - (n+1)!$, là logarit cơ số 10 của $q^d|L - p/q|$ sai khác một thừa số nhỏ hơn 2
+2. trả về $p$, $q$ và số mũ $d \cdot n! - (n+1)!$, là lôgarit cơ số 10 của $q^d|L - p/q|$ sai khác một thừa số nhỏ hơn 2
 :::
 
 ```go file=examples/A5/transcend/transcend.go region=liouville

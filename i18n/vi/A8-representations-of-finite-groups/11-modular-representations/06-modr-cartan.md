@@ -1,7 +1,7 @@
 ---
 title: "Môđun xạ ảnh và ma trận Cartan"
 source: content/A8-representations-of-finite-groups/11-modular-representations/06-modr-cartan.md
-source_hash: "9c8ceaf2"
+source_hash: "085ab59d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,17 +14,17 @@ Theo @prop:jrad-pim-simple, mỗi $S_j$ là đỉnh $P_j/JP_j$ của một môđ
 $$ k[G] \cong P_1^{n_1} \oplus \dots \oplus P_l^{n_l} . $$
 Mỗi $P_j$ là một hạng tử trực tiếp của $k[G]$, nên nó xạ ảnh. Lấy số chiều hai vế, $|G| = \sum_j n_j\dim P_j$.
 
-::: definition def:modr-cartan (Ma trận Cartan)
+::: definition def:modr-cartan (Ma trận Cartan) {lean="none: định nghĩa đếm các nhân tử hợp thành của các module xạ ảnh không phân tích được, mà Mathlib chưa có các số đếm như vậy cho biểu diễn, nên định nghĩa được để lại cho một lượt sau"}
 Cho $c_{ij}$ là số lần $S_i$ xuất hiện như một nhân tử hợp thành của $P_j$. Ta gọi **ma trận Cartan của một đại số nhóm** $k[G]$ là ma trận $l \times l$ $C = (c_{ij})$. Các phần tử của nó là các bất biến Cartan.
 :::
 
 Vậy $\dim P_j = \sum_i c_{ij}n_i$, và $c_{jj} \ge 1$.
 
-::: theorem thm:modr-cdc (Luật thuận nghịch Brauer)
+::: theorem thm:modr-cdc (Luật thuận nghịch Brauer) {lean="none: Mathlib chưa có lý thuyết đặc trưng Brauer và biểu diễn modular của nhóm hữu hạn, và chứng minh được để lại cho một lượt sau"}
 $C = D^{\mathsf T}D$. Nói riêng, $C$ đối xứng.
 :::
 
-Ta chỉ chứng minh điều này khi $p \nmid |G|$. Khi đó $k[G]$ nửa đơn, nên $J = 0$ và $P_j = S_j$. Vậy $C = I$, và $D^{\mathsf T}D = I$ theo @cor:modr-coprime. Trường hợp tổng quát nâng mỗi $P_j$ thành một lưới trên $R$ và đếm theo hai cách [@serre1977, Part III]. @exr:modr-reciprocity phác thảo chứng minh này.
+Ta chỉ chứng minh điều này khi $p \nmid |G|$. Khi đó $k[G]$ nửa đơn, nên $J = 0$ và $P_j = S_j$. Vậy $C = I$, và $D^{\mathsf T}D = I$ theo @cor:modr-coprime. Trường hợp tổng quát nâng mỗi $P_j$ thành một dàn trên $R$ và đếm theo hai cách [@serre1977, Part III]. @exr:modr-reciprocity phác thảo chứng minh này.
 
 ## Các ví dụ
 

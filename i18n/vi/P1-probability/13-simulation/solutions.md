@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:sim-monte-carlo
 1. Sai số chuẩn là $2 / \sqrt{10^4} = 0.02$, và khoảng là $3.2 \pm 1.96 \cdot 0.02 = [3.161, 3.239]$. Một nửa độ rộng $0.01$ cần $n = (1.96 \cdot 2 / 0.01)^2 = 392^2 = 153664$ mẫu.
 2. Trung bình của cặp là $A = \frac12 (\sqrt U + \sqrt{1 - U})$. Hàm $\sqrt u$ tăng, nên $\rho \le 0$ theo @prop:sim-antithetic, và $\operatorname{Var}(A) \le \frac{\sigma^2}{2}$, phương sai với hai mẫu độc lập. Về số liệu, $\sigma^2 = \frac12 - \frac49 = \frac1{18}$ và $\operatorname{Cov}(\sqrt U, \sqrt{1 - U}) = \frac\pi8 - \frac49 \approx -0.0517$, nên $\rho \approx -0.93$. Cặp đối nghịch tốt hơn khoảng 14 lần so với hai mẫu độc lập.
-3. Cũng là 98 phần trăm. Biến điều khiển $1 - u$ là một hàm affine của $u$, nên tương quan của nó với $e^U$ có cùng độ lớn và ngược dấu, và $v(b^*) = \sigma^2 (1 - \rho^2)$ trong @eq:sim-control chỉ phụ thuộc vào $\rho^2$. Giá trị $b^*$ tốt nhất đổi dấu.
+3. Cũng là 98 phần trăm. Biến điều khiển $1 - u$ là một hàm afin của $u$, nên tương quan của nó với $e^U$ có cùng độ lớn và ngược dấu, và $v(b^*) = \sigma^2 (1 - \rho^2)$ trong @eq:sim-control chỉ phụ thuộc vào $\rho^2$. Giá trị $b^*$ tốt nhất đổi dấu.
 :::
 
 ::: answer chk:sim-metropolis

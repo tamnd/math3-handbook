@@ -10,6 +10,9 @@ An initial object is a limit of the whole category. This section replaces the wh
 Let $\mathcal{C}$ be a category. A set $W$ of objects of $\mathcal{C}$ is a **weakly initial set** when each object $X$ of $\mathcal{C}$ has at least one morphism $w \to X$ from some $w \in W$.
 :::
 
+::: lean def:aft-weakly-initial
+:::
+
 An initial object $I$ gives the weakly initial set $\{I\}$. The difference is that the morphisms from $W$ need not be unique. Three instances follow.
 
 1. In the category of nonempty sets, $\{\{0\}\}$ is weakly initial, since each nonempty set receives a map from $\{0\}$. This category has no initial object. An initial object $I$ would be nonempty, and then it has two different maps to $\{0, 1\}$. The category has all products, with the empty product $\{0\}$. But no nonempty set has a map to $\{0\}$ that equalizes the two constant maps $\{0\} \to \{0, 1\}$, so this equalizer does not exist.
@@ -42,6 +45,9 @@ $$ h = h \circ m \circ r \circ e = k \circ m \circ r \circ e = k , $$
 since $h \circ m = k \circ m$. So each object receives exactly one morphism from $E$, and $E$ is initial.
 :::
 
+::: lean thm:aft-initial
+:::
+
 In the third instance, the product of the weakly initial set is $(P, p)$ with $P = \mathbb{Z}/1 \times \mathbb{Z}/2 \times \mathbb{Z}/3 \times \mathbb{Z}/6$ and $p = (0, 1, 1, 1)$, which is the pair $(\mathbb{Z}/2 \times \mathbb{Z}/3 \times \mathbb{Z}/6, (1, 1, 1))$ of the figure up to isomorphism. An endomorphism of $(P, p)$ fixes $p$, and so it fixes each multiple of $p$. The program behind @fig:aft-weakly-initial finds that these $6$ multiples are the only common fixed points. So $E = \langle p \rangle$, and $(E, p) \cong (\mathbb{Z}/6, 1)$, which is the initial object: a homomorphism $\mathbb{Z}/6 \to G$ with $1 \mapsto g$ exists and is unique, since $g^6 = 1$. The category $\mathcal{E}$ is not complete. A product $(Q, q)$ of countably many copies of $(\mathbb{Z}/2, 0)$ would give a bijection from the finite set $\mathcal{E}((\mathbb{Z}/2, 0), (Q, q))$ onto $\prod_n \mathcal{E}((\mathbb{Z}/2, 0), (\mathbb{Z}/2, 0))$. This product of sets has $2^{\aleph_0}$ elements, since each factor has the $2$ elements $0$ and the identity. So no such product exists in $\mathcal{E}$. The proof uses only the product of the four pairs and an equalizer of a finite set of morphisms, and these exist in $\mathcal{E}$.
 
 ## A small complete category is a preorder
@@ -56,6 +62,9 @@ Let $\mathcal{C}$ be a small complete category. Then between any two objects of 
 Suppose that $f \ne g$ are two morphisms $X \to Y$. Let $I$ be the set of all the morphisms of $\mathcal{C}$, and let $Y^I = \prod_{i \in I} Y$. For each subset $T \subseteq I$, let $u_T \colon X \to Y^I$ be the morphism whose component at $i$ is $f$ when $i \in T$ and $g$ when $i \notin T$. Different subsets give different components, so $T \mapsto u_T$ is one to one, by the uniqueness in @def:lim-product. Each $u_T$ is a morphism of $\mathcal{C}$, so this gives a one to one map $j \colon \mathcal{P}(I) \to I$. The map $I \to \mathcal{P}(I)$ that sends $j(T)$ to $T$ and each other element to $\varnothing$ is surjective, which contradicts @thm:cantor-power-set.
 :::
 
+::: lean thm:aft-freyd-preorder
+:::
+
 So the weakly initial set in @thm:aft-initial cannot be all the objects, except in a preorder. A complete category that is not a preorder has a proper class of objects, and the theorem needs a set among them that receives morphisms to everything. In $\mathsf{Ord}^{\mathrm{op}}$ there is no such set: a set $W$ of ordinals has the upper bound $\gamma = \bigcup W$, and the ordinal $\gamma + 1$ receives no morphism from $W$ in $\mathsf{Ord}^{\mathrm{op}}$.
 
 ## The finite preorder case
@@ -68,6 +77,9 @@ In a preorder each endomorphism is an identity, so the equalizer step of @thm:af
 3. let $m$ be the greatest lower bound of $W$; if it does not exist, stop
 4. if some $x \in P$ has $m \not\le x$, stop
 5. return $m$
+:::
+
+::: lean alg:aft-initial
 :::
 
 When $W$ is weakly initial and $m$ exists, each $x$ lies above some $w \in W$, and so above $m$. So step 4 never stops, but the program checks it. Step 2 takes $O(|P| \, |W|)$ comparisons, and the function `Meet` takes $O(|P| \, |W|)$ more. Here is the loop.

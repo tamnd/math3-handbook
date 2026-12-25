@@ -1,0 +1,9 @@
+title: "Ước và định lý Riemann-Roch trên đường cong"
+budget: 44
+concepts: [smooth-projective-curve, order-at-point-curve, divisor-on-curve, degree-of-morphism-curves, picard-group-curve, riemann-roch-space-curve, genus-of-algebraic-curve, repartition, index-of-speciality, canonical-class-curve, riemann-roch-theorem-curves, rational-differential, residue-rational-differential]
+figures: [g7-cdiv-opening, g7-cdiv-gaps, g7-cdiv-extend, g7-cdiv-fibres, g7-cdiv-divisor-line, g7-cdiv-ell, g7-cdiv-repartition, g7-cdiv-duality, g7-cdiv-genus-table, g7-cdiv-canonical, g7-cdiv-hurwitz]
+sources: [riemann1857, roch1865, dedekindweber1882, weil1938, hurwitz1891a, brillnoether1874, clifford1878b, tate1968, fulton1969, shafarevich2013, serre1959, stichtenoth2009, hartshorne1977, mathlib2026]
+source: content/G7-algebraic-varieties/08-divisors-riemann-roch/chapter.yaml
+source_hash: "b007b369"
+translator: agent
+reviewed_by: ""

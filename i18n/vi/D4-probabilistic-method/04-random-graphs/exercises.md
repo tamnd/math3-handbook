@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D4-probabilistic-method/04-random-graphs/exercises.md
-source_hash: "daca88b3"
+source_hash: "4932234f"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Cho $p = \ln n / n$. Chứng minh rằng trung bình của số đỉnh cô lậ
 :::
 
 ::: exercise exr:gnp-pendant-triangle {level=1}
-Cho $H$ là một tam giác cùng với một cạnh nữa nối một đỉnh của tam giác với một đỉnh mới. Hãy tính $d(H)$ và $m(H)$. Đồ thị $H$ có cân bằng không? Nó có cân bằng chặt không? Ngưỡng xuất hiện của $H$ là gì?
+Cho $H$ là một tam giác cùng với một cạnh nữa nối một đỉnh của tam giác với một đỉnh mới. Hãy tính $d(H)$ và $m(H)$. Đồ thị $H$ có cân bằng không? Nó có cân bằng ngặt không? Ngưỡng xuất hiện của $H$ là gì?
 :::
 
 ::: exercise exr:gnp-beta-two {level=1}
@@ -19,7 +19,7 @@ Tìm $\beta(2)$ chính xác tới ba chữ số từ $1 - \beta = e^{-2\beta}$, 
 :::
 
 ::: exercise exr:gnp-union-coupling {level=2}
-Cho $0 \le p \le p' \le 1$ và cho $r$ thỏa $1 - p' = (1 - p)(1 - r)$. Chứng minh rằng hợp của $G(n, p)$ và một $G(n, r)$ độc lập trên cùng tập đỉnh có phân phối của $G(n, p')$. Từ phép ghép cặp này, hãy suy ra phần 1 của @prop:gnp-monotone-coupling.
+Cho $0 \le p \le p' \le 1$ và cho $r$ thỏa $1 - p' = (1 - p)(1 - r)$. Chứng minh rằng hợp của $G(n, p)$ và một $G(n, r)$ độc lập trên cùng tập đỉnh có phân phối của $G(n, p')$. Từ phép ghép cặp này, hãy suy ra phần 2 của @prop:gnp-monotone-coupling.
 :::
 
 ::: exercise exr:gnp-bt-decreasing {level=2}

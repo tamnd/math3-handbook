@@ -1,7 +1,7 @@
 ---
 title: "Các mô tả ngắn"
 source: content/F5-computability/12-kolmogorov-complexity/01-kolm-descriptions.md
-source_hash: "d1d72cef"
+source_hash: "0163c297"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,18 +20,21 @@ $$ C_M(x) = \min \{ |p| : M(p) = x \}, $$
 hoặc $\infty$ khi $x$ không có $M$-mô tả nào. Đặt $M_e(p) = \mathrm{str}(\varphi_e(\mathrm{num}(p)))$, và đặt $U(\hat{e} \, p) = M_e(p)$, với $U$ không xác định trên các xâu không có dạng này. Ta gọi **độ phức tạp Kolmogorov** của $x$ là $C(x) = C_U(x)$.
 :::
 
+::: lean def:kolm-complexity
+:::
+
 Mỗi máy đều là $M_e$ với một $e$ nào đó, nên $U$ chạy được mọi máy. $U$ là một máy, vì hàm phổ dụng tính được (@thm:halt-universal): với đầu vào $q$, đọc $\hat{e}$ từ đầu $q$, rồi chạy chương trình $e$ trên phần còn lại. Mỗi xâu đều có một $U$-mô tả, nên $C(x)$ là một số.
 
 ## Một ngôn ngữ mô tả nhỏ
 
 Máy $D$ có hai loại chương trình. Chương trình $1u$ in ra $u$. Chương trình $0 \, \hat{s} \, u$ in ra $u$ lặp lại $\mathrm{num}(s)$ lần. Các chương trình khác không có đầu ra. Trong Go, `RunD` là máy này, và `DescribeD` tìm một $D$-mô tả ngắn nhất: xâu nguyên văn $1x$, hoặc $u$ lặp lại, với mỗi khối $u$ mà $x = u^k$.
 
-::: algorithm alg:kolm-upper (Các chặn trên của $C$)
+::: algorithm alg:kolm-upper (Các cận trên của $C$)
 Đầu vào: một xâu $x$ độ dài $n$.
 
 1. Đặt $p = 1x$.
 2. Với mỗi ước $d$ của $n$ mà $x = u^{n/d}$ với $d$ bit đầu tiên $u$ của $x$: nếu $q = 0 \, \widehat{n/d} \, u$ ngắn hơn $p$ thì đặt $p \leftarrow q$.
-3. Trả về $p$, một $D$-mô tả ngắn nhất của $x$. Một chặn thứ hai là $8$ lần số byte mà `compress/flate` tạo ra từ $x$ (@sec:kolm-uses).
+3. Trả về $p$, một $D$-mô tả ngắn nhất của $x$. Một cận thứ hai là $8$ lần số byte mà `compress/flate` tạo ra từ $x$ (@sec:kolm-uses).
 :::
 
 Với mẫu lặp $(01)^{32}$ của @fig:kolm-opening, số lần lặp là $k = 32$, $\mathrm{str}(32) = 00001$ và $\widehat{32} = 11111000001$, nên chương trình $0 \, \widehat{32} \, 01$ có $1 + 11 + 2 = 14$ bit. Các chữ số của $\pi$ và các lần tung đồng xu không có dạng $u^k$ với $k \ge 2$, nên các $D$-mô tả ngắn nhất của chúng là các xâu nguyên văn, dài $65$ bit. $C_D$ tính được nhờ @alg:kolm-upper, nhưng nó chỉ nhìn thấy một loại mẫu lặp.
@@ -48,13 +51,16 @@ Với mỗi máy $M$ có một hằng số $c_M$ sao cho $C(x) \le C_M(x) + c_M$
 Đặt $M = M_e$. Nếu $M(p) = x$ thì $U(\hat{e} \, p) = M_e(p) = x$, và $|\hat{e} \, p| = |\hat{e}| + |p|$. Hãy lấy $p$ có độ dài $C_M(x)$.
 :::
 
+::: lean thm:kolm-invariance
+:::
+
 Đây là **định lý bất biến**. Hằng số phụ thuộc vào $M$ và vào $U$, không phụ thuộc vào $x$. Một máy $U'$ được dựng theo cùng cách từ một phép đánh số khác cũng thỏa mãn nó, nên $|C_U(x) - C_{U'}(x)| \le c$ với một hằng số $c$ và mọi $x$. Các phát biểu về $C$ “sai khác một hằng số cộng” không phụ thuộc vào lựa chọn này. @fig:kolm-invariance minh họa chứng minh.
 
 ::: figure fig:kolm-invariance {fig=f5-kolm-invariance width=0.9}
 Chứng minh của định lý bất biến. Một mô tả $p$ của $x$ cho máy $M_e$ trở thành mô tả $\hat{e} \, p$ của $x$ cho $U$. Cái giá là $|\hat{e}|$ bit, như nhau với mọi $x$.
 :::
 
-::: proposition prop:kolm-upper (Các chặn trên)
+::: proposition prop:kolm-upper (Các cận trên)
 1. Có một hằng số $c$ với $C(x) \le |x| + c$ với mọi $x$.
 2. Với mỗi hàm tính được $f$ từ các xâu vào các xâu, có một hằng số $c_f$ với $C(f(x)) \le C(x) + c_f$ với mọi $x$.
 :::
@@ -62,6 +68,9 @@ Chứng minh của định lý bất biến. Một mô tả $p$ của $x$ cho m�
 ::: proof
 1. Áp dụng @thm:kolm-invariance cho máy $M(p) = p$, mà với nó $C_M(x) = |x|$.
 2. Đặt $M(p) = f(U(p))$. Khi đó $M$ là một máy, và một $U$-mô tả $p$ của $x$ là một $M$-mô tả của $f(x)$. Vậy $C_M(f(x)) \le C(x)$, và @thm:kolm-invariance cho khẳng định.
+:::
+
+::: lean prop:kolm-upper
 :::
 
 Theo ý 1 và @thm:kolm-invariance áp dụng cho $D$, $C(x) \le \min(|x|, C_D(x)) + c$. Với $x = (01)^k$, điều này cho $C(x) \le 2 \log_2(k + 1) + c'$, nhỏ hơn rất nhiều so với $|x| = 2k$.

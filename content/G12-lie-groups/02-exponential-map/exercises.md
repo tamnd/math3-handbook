@@ -1,0 +1,93 @@
+---
+title: Exercises
+---
+
+::: exercise exr:gexp-axb {level=1}
+Let $G$ be the group of the maps $x \mapsto ax + b$ with $a > 0$. Compute $\exp(x, y)$ from the power series of the matrix $\begin{pmatrix} x & y \\ 0 & 0 \end{pmatrix}$. Show that $\exp$ is a diffeomorphism from $\mathfrak{g}$ onto $G$, and find a closed formula for $(x, y) * (x', y')$.
+:::
+
+::: exercise exr:gexp-right-angles {level=1}
+Find the rotation vector of $\exp\hat{\mathbf{b}} \exp\hat{\mathbf{a}}$ for $\mathbf{a} = (\frac{\pi}{2}, 0, 0)$ and $\mathbf{b} = (0, \frac{\pi}{2}, 0)$. What is the angle between this rotation and $\exp\hat{\mathbf{a}} \exp\hat{\mathbf{b}}$?
+:::
+
+::: exercise exr:gexp-degree-two {level=1}
+Let $X$ and $Y$ be matrices. Multiply the power series of $e^X$ and $e^Y$ and insert the product in the series of the logarithm. Show that the terms of degree $2$ of $\log(e^X e^Y)$ are $\frac{1}{2}(XY - YX)$.
+:::
+
+::: exercise exr:gexp-heisenberg {level=1}
+Let $X$ and $Y$ be strictly upper triangular $3 \times 3$ matrices. Compute $e^X e^Y$ and $e^{X + Y + \frac{1}{2}[X, Y]}$, and compare them. Show that $\exp$ is a bijection from this Lie algebra onto the group $\mathrm{Heis}$ of the upper triangular matrices with ones on the diagonal.
+:::
+
+::: exercise exr:gexp-unitary {level=2}
+Show that $\exp$ maps $\mathfrak{u}(n)$ onto $U(n)$, and $\mathfrak{su}(n)$ onto $SU(n)$.
+:::
+
+::: exercise exr:gexp-sl2 {level=2}
+Show that the image of $\exp \colon \mathfrak{sl}(2, \mathbb{R}) \to SL(2, \mathbb{R})$ is $\{ g : \operatorname{tr} g > -2 \} \cup \{-I\}$.
+:::
+
+::: exercise exr:gexp-so3-dexp {level=2}
+Let $\mathbf{a} \in \mathbb{R}^3$ with $\theta = |\mathbf{a}| > 0$. Show that
+$$ \beta(\operatorname{ad} \hat{\mathbf{a}}) = I - \frac{1 - \cos\theta}{\theta^2} \, \hat{\mathbf{a}} + \frac{\theta - \sin\theta}{\theta^3} \, \hat{\mathbf{a}}^2 , $$
+if $\mathfrak{so}(3)$ is written as $\mathbb{R}^3$. Find the inverse in the same form, and say for which $\theta$ it exists.
+:::
+
+::: exercise exr:gexp-su2-singular {level=2}
+Show that $\det \beta(\operatorname{ad} X) = \big( \frac{2}{\theta} \sin\frac{\theta}{2} \big)^2$ for $X \in \mathfrak{su}(2)$ with $\theta = |\mathbf{a}| > 0$ as in @ex:gexp-su2. Find all points where $\exp \colon \mathfrak{su}(2) \to SU(2)$ is not a local diffeomorphism, and the kernel and the image of $d\exp_X$ there. Is $\exp$ injective near such a point?
+:::
+
+::: exercise exr:gexp-closed-rn {level=2}
+Let $H$ be a closed subgroup of $\mathbb{R}^n$. Find linearly independent vectors $v_1, \dots, v_{p + q}$ with $H = \mathbb{R} v_1 + \dots + \mathbb{R} v_p + \mathbb{Z} v_{p + 1} + \dots + \mathbb{Z} v_{p + q}$.
+:::
+
+::: exercise exr:gexp-degree-four {level=2}
+Find $Z_3 = \frac{1}{12} \big( [X, [X, Y]] + [Y, [Y, X]] \big)$ and $Z_4 = -\frac{1}{24} [Y, [X, [X, Y]]]$ from @prop:gexp-recursion.
+:::
+
+::: exercise exr:gexp-symmetric {level=3}
+Show that $\log\big( \exp(\frac{1}{2} X) \exp(Y) \exp(\frac{1}{2} X) \big)$ has no terms of even degree. Compute the term of degree $3$.
+:::
+
+::: exercise exr:gexp-unipotent {level=3}
+Let $N$ be the group of the real upper triangular $n \times n$ matrices with ones on the diagonal, and $\mathfrak{n}$ its Lie algebra. Show that $\exp \colon \mathfrak{n} \to N$ is a diffeomorphism, and that $\exp$ and $\log$ are polynomial maps. Deduce that $\exp \mathfrak{h}$ is a closed subgroup for each subalgebra $\mathfrak{h} \subseteq \mathfrak{n}$.
+:::
+
+::: exercise exr:gexp-borel {level=3}
+Let $F \colon G \to H$ be a homomorphism of Lie groups that is Borel measurable and not assumed continuous. Show that $F$ is continuous, and so smooth. Take first $G = \mathbb{R}$, and use that for a [[borel-set|Borel set]] $E \subset \mathbb{R}$ of positive Lebesgue measure the set of the differences $s - t$ with $s, t \in E$ contains an interval around $0$ (@exr:omeas-steinhaus).
+:::
+
+::: exercise exr:gexp-sl2c {level=3}
+Show that $\exp \colon \mathfrak{sl}(2, \mathbb{C}) \to SL(2, \mathbb{C})$ is not onto, and that $\exp \colon \mathfrak{sl}(2, \mathbb{C}) \to SL(2, \mathbb{C})/\{I, -I\}$ is onto.
+:::
+
+::: exercise exr:gexp-goldberg {level=4 source=goldberg1956}
+Write $\log(e^x e^y) = \sum_w c_w w$ as a sum over the words in two letters that do not commute. Let $\gamma_1 = 1$ and $s \gamma_s(t) = \frac{d}{dt} \big( t(1 - t) \gamma_{s - 1}(t) \big)$ for $s \ge 2$. Let $w$ consist of $m$ blocks of equal letters with the lengths $s_1, \dots, s_m$, and let $w$ begin with $x$. Show that
+$$ c_w = \int_0^1 a_m(t) \, \gamma_{s_1}(t) \cdots \gamma_{s_m}(t) \, dt , \qquad a_{2k + 1} = t^k (t - 1)^k , \quad a_{2k} = -t^{k - 1} (t - 1)^k . $$
+What changes if $w$ begins with $y$? Find $c_w$ for $xy$, $xxy$, $xyx$ and $xyxy$. Hint: $\log(1 + u) = \int_0^1 \frac{u}{1 + tu} \, dt$.
+:::
+
+::: exercise exr:gexp-zassenhaus {level=4 source=zassenhaus1938}
+Show that each Lie group $G$ has a neighborhood $U$ of $e$ with this property: if a discrete subgroup $\Gamma$ of $G$ is generated by elements of $U$, then $\Gamma$ is nilpotent. Hint: near $e$ the commutator of two elements is much shorter than each of them.
+:::
+
+::: exercise exr:gexp-radius {level=2 compute=true}
+Let $X = \theta\hat{\mathbf{e}}_1$ and $Y = \theta\hat{\mathbf{e}}_2$ in $\mathfrak{so}(3)$, so that $e^X$ and $e^Y$ are the turns about the $x$ axis and the $y$ axis by the same angle $\theta$. Let $Z_n(\theta) = \theta^n Z_n(1)$ be the parts of $X * Y$. Estimate the largest $\theta$ for which $\sum Z_n(\theta)$ converges from the numbers $|Z_n(1)|^{-1/n}$ up to $n = 60$. Then use @eq:gexp-quaternion for complex $\theta$ to find this radius exactly.
+:::
+
+::: exercise exr:gexp-lean {level=2 lean=true}
+Show that $e^{A + B} = e^A e^B$ for two complex $n \times n$ matrices that commute. Prove it in Lean with Mathlib.
+
+```lean
+import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+
+open Matrix NormedSpace
+
+theorem exp_add_of_commuting {n : Type*} [Fintype n] [DecidableEq n]
+    (A B : Matrix n n ℂ) (h : A * B = B * A) :
+    exp (A + B) = exp A * exp B := by
+  sorry
+```
+:::
+
+::: lean exr:gexp-lean
+:::

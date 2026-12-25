@@ -8,9 +8,12 @@ A Möbius map that sends the unit circle to a line sends the disc to a half-plan
 Let $\mathbb{U} = \{ z \in \mathbb{C} : \operatorname{Im} z > 0 \}$ and let $\psi(z) = i (1 + z)/(1 - z)$. The **half-plane model** is $\mathbb{U}$ with the distance $d(\psi z, \psi w) = d(z, w)$ of $\mathbb{D}$ and with the images of the lines of $\mathbb{D}$ as its lines.
 :::
 
+::: lean def:pdh-half-plane
+:::
+
 We call $\psi$ the Cayley map. The ideal points of $\mathbb{U}$ are the real numbers and the point $\infty$.
 
-::: proposition prop:pdh-cayley-map (The Cayley map)
+::: proposition prop:pdh-cayley-map (The Cayley map) {lean="none: this library has not stated it yet"}
 The map $\psi$ is a Möbius map, and for $z$ and $w$ in $\mathbb{C} \setminus \{ 1 \}$
 $$\operatorname{Im} \psi(z) = \frac{1 - |z|^2}{|1 - z|^2}, \qquad \psi(z) - \psi(w) = \frac{2 i (z - w)}{(1 - z)(1 - w)}.$$
 So $\psi$ maps $\mathbb{D}$ onto $\mathbb{U}$ and the unit circle onto the real line with $\infty$. It sends $0$, $1$, $-1$ to $i$, $\infty$, $0$.
@@ -33,6 +36,9 @@ $$\frac{|z - w|^2}{2 \operatorname{Im} z \operatorname{Im} w} = \frac{4 |\zeta -
 which is $\cosh d(\zeta, \omega) - 1$ by @prop:pdh-distance-disc.
 :::
 
+::: lean thm:pdh-distance-half-plane
+:::
+
 For two points $i a$ and $i b$ on the imaginary axis, with $0 < a < b$, the formula gives $\cosh d = (a^2 + b^2)/(2ab) = \cosh \ln(b/a)$, so
 $$d(i a, i b) = \ln \frac{b}{a}.$$
 In particular $d(i, 2i) = \ln 2$, and the real axis is infinitely far from each point. The map $\psi$ is a Möbius map, so it keeps angles and sends generalized circles to generalized circles. The lines of $\mathbb{D}$ meet the unit circle at right angles, so the lines of $\mathbb{U}$ are the parts in $\mathbb{U}$ of the generalized circles that meet the real line at right angles. These are the vertical half-lines and the half-circles with their centres on the real line, as in @fig:pdh-half-plane.
@@ -43,7 +49,7 @@ Left: lines of $\mathbb{D}$, with the diameter from $-1$ to $1$ (accent). Right:
 
 ## The isometries
 
-::: theorem thm:pdh-half-plane-isometries (The isometries of the half-plane)
+::: theorem thm:pdh-half-plane-isometries (The isometries of the half-plane) {lean="none: the proof is long and is left to a later pass"}
 The isometries of $\mathbb{U}$ are the maps
 $$z \mapsto \frac{a z + b}{c z + d} \quad (ad - bc > 0) \qquad \text{and} \qquad z \mapsto \frac{a \overline{z} + b}{c \overline{z} + d} \quad (ad - bc < 0),$$
 with $a$, $b$, $c$, $d$ real. The first kind keep the orientation, and they form a group isomorphic to $\mathrm{PSL}_2(\mathbb{R}) = \mathrm{SL}_2(\mathbb{R}) / \{ \pm I \}$.
@@ -65,7 +71,7 @@ The three types of @thm:hyb-classification are easy to see in $\mathbb{U}$. The 
 
 ## Distance from the cross ratio
 
-::: proposition prop:pdh-distance-cross-ratio (Distance and the cross ratio)
+::: proposition prop:pdh-distance-cross-ratio (Distance and the cross ratio) {lean="none: this library has not stated it yet"}
 Let $z \ne w$ lie in $\mathbb{U}$, and let $p$ and $q$ be the ends of the line through them. Then
 $$d(z, w) = \big| \ln (z, w; p, q) \big|,$$
 with the cross ratio of @def:pmap-cross-ratio for complex numbers.

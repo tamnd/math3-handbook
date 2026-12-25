@@ -29,6 +29,9 @@ Let $N$ and $P$ be submodules of $M$, and $I$ an ideal of $A$. Then, inside $S^{
 By exactness, $S^{-1}N \to S^{-1}M$ is injective, so $S^{-1}N$ is a submodule of $S^{-1}M$. Part 1 holds since $(n + p)/s = n/s + p/s$, and a sum $n/s + p/t$ equals $(tn + sp)/st$. For part 3, localize the exact sequence $0 \to N \to M \to M/N \to 0$. For part 2, the sequence $0 \to N \cap P \to M \to M/N \oplus M/P$ is exact. Localization keeps it exact and commutes with finite direct sums, by fact 1. With part 3 this says that $S^{-1}(N \cap P)$ is the kernel of $S^{-1}M \to S^{-1}M/S^{-1}N \oplus S^{-1}M/S^{-1}P$, which is $S^{-1}N \cap S^{-1}P$. Part 4 is @exr:lclz-radical.
 :::
 
+::: lean prop:lclz-operations
+:::
+
 For example, $\operatorname{nil}(S^{-1}A) = S^{-1}\operatorname{nil}(A)$, by part 4 with $I = 0$. Localization does not commute with infinite intersections. In $\mathbb{Z}$ the ideals $(p)$ for all primes $p$ meet in $0$, but in $\mathbb{Q} = S^{-1}\mathbb{Z}$, with $S = \mathbb{Z} \setminus \{0\}$, each $S^{-1}(p)$ is $\mathbb{Q}$.
 
 ::: example ex:lclz-axes (The local rings of the two axes)
@@ -45,6 +48,9 @@ If $A$ is Noetherian, then so is $S^{-1}A$.
 
 ::: proof
 Let $J$ be an ideal of $S^{-1}A$. The ideal $\iota^{-1}(J)$ of $A$ has generators $a_1, \dots, a_n$. By @lem:lclz-ideals, $J = S^{-1}(\iota^{-1}(J))$, so $a_1/1, \dots, a_n/1$ generate $J$.
+:::
+
+::: lean prop:lclz-noetherian
 :::
 
 So $k[x, y]_{(x, y)}$, $\mathbb{Z}_{(p)}$ and every $A_f$ for Noetherian $A$ are Noetherian. The converse fails: @exr:lclz-product-fields gives a ring that is not Noetherian, although each of its localizations at a prime is a field.

@@ -74,7 +74,7 @@ Let $P$ be the cube $[0, 1]^3$ cut by the inequality $x + y + z \le 2$.
 
 1. Use `Vertices` of the package `examples/C4/convex` to list the vertices of $P$, and print the active constraints at each.
 2. Count the triples of rows that give a vertex: the rows are linearly independent and the solution is feasible. Why is this number larger than the number of vertices?
-3. Check the list against the hull: for each of the 7 inequalities count the vertices on which it is active, and check that each is a facet, with at least 3 vertices not on one line. Compute the number $E$ of edges from these counts, and check Euler's formula $V - E + F = 2$.
+3. Check the list against the hull. For each of the 7 inequalities, count the vertices on which it is active, and check that each is a facet, with at least 3 vertices not on one line. Compute the number $E$ of edges from these counts, and check Euler's formula $V - E + F = 2$.
 :::
 
 ::: exercise exr:cvxs-farkas-compute {level=2 compute=true}

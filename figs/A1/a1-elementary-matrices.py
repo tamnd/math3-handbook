@@ -20,7 +20,11 @@ CASES = [(P12, "swap $P_{12}$"), (D12, "scaling $D_1(2)$"), (E12, "shear $E_{12}
 WINDOW = (-0.8, 2.4, -0.6, 2.1)
 
 
-@figure("a1-elementary-matrices", size=(FULL, 2.0), panels=3)
+ALT = ("Each panel shows the house dashed and its shaded image on a grid. (a) The house lies on its side, roof to "
+       "the right. (b) It is twice as wide. (c) It slants to the right, on a grid of slanted lines.")
+
+
+@figure("a1-elementary-matrices", size=(FULL, 2.0), panels=3, alt=ALT)
 def elementary(*panels):
     for c, (M, words) in zip(panels, CASES, strict=True):
         plane(c, M, window=WINDOW)

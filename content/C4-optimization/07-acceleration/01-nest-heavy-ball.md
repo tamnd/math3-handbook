@@ -22,7 +22,7 @@ The heavy ball on $f(x) = \frac12 x^2$ with $\alpha = 0.1$ and $\beta = 0.7$, fr
 
 In @fig:nest-heavy-ball the recurrence is $x_{k+1} = 1.6 x_k - 0.7 x_{k-1}$. Its characteristic polynomial $z^2 - 1.6 z + 0.7$ has two complex roots of modulus $\sqrt{0.7} \approx 0.837$, so $x_k$ is a damped oscillation.
 
-::: algorithm alg:nest-heavy-ball (Heavy ball method)
+::: algorithm alg:nest-heavy-ball (Heavy ball method) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, a start $x_0$, a step $\alpha > 0$, a momentum $\beta \in [0, 1)$ and a count of steps $n$.
 1. set $x = x_0$ and $x_{\text{prev}} = x_0$; record $f(x)$ and $\lVert \nabla f(x) \rVert$
 2. for $k = 0, 1, \dots, n - 1$:
@@ -53,7 +53,7 @@ So the eigenvalues of $T$ are the roots of the characteristic polynomials
 $$ z^2 - (1 + \beta - \alpha \lambda) z + \beta , \qquad \lambda = \lambda_1, \dots, \lambda_n . $$ {#eq:nest-char}
 The two roots have the product $\beta$. When $(1 + \beta - \alpha \lambda)^2 \le 4\beta$ they are complex conjugate or equal, and both have the modulus $\sqrt{\beta}$.
 
-::: theorem thm:nest-heavy-ball-quadratic (Rate of the heavy ball on a quadratic)
+::: theorem thm:nest-heavy-ball-quadratic (Rate of the heavy ball on a quadratic) {lean="none: the proof needs the spectral analysis of the iteration matrix, which Mathlib does not have for this method"}
 Let $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ with $A$ symmetric and all its eigenvalues in $[\mu, L]$, where $0 < \mu \le L$, and let $\kappa = L / \mu$. Run the heavy ball method with
 $$ \alpha = \frac{4}{(\sqrt{L} + \sqrt{\mu})^2} , \qquad \beta = \Big( \frac{\sqrt{L} - \sqrt{\mu}}{\sqrt{L} + \sqrt{\mu}} \Big)^2 . $$ {#eq:nest-heavy-ball-parameters}
 Then every eigenvalue of the matrix $T$ of @eq:nest-pair has the modulus $\sqrt{\beta}$, so
@@ -79,7 +79,7 @@ A decimal digit of the error costs $\log 10 / \log \frac{11}{9} \approx 11.5$ st
 
 On a quadratic the matrix $T$ is the same at each step. For other functions it changes, and the eigenvalues of each matrix do not control the product. Lessard, Recht and Packard found an example in one variable [@lessard2016].
 
-::: proposition prop:nest-heavy-ball-fails (The heavy ball can cycle)
+::: proposition prop:nest-heavy-ball-fails (The heavy ball can cycle) {lean="none: the claim needs a long analysis of the iterates on a piecewise quadratic function"}
 Let $f : \mathbb{R} \to \mathbb{R}$ be
 $$ f(x) = \begin{cases} \frac{25}{2} x^2 , & x < 1 , \\ \frac12 x^2 + 24 x - 12 , & 1 \le x < 2 , \\ \frac{25}{2} x^2 - 24 x + 36 , & x \ge 2 . \end{cases} $$ {#eq:nest-lrp}
 Then $f$ is strongly convex with $\mu = 1$, L-smooth with $L = 25$, and $x^* = 0$. The parameters @eq:nest-heavy-ball-parameters are $\alpha = \frac19$ and $\beta = \frac49$. With them the heavy ball method has the cycle of period $3$

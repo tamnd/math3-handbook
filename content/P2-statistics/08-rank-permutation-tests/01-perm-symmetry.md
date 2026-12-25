@@ -10,6 +10,9 @@ The tests of Chapters 5 and 6 compute their [[p-value|p-values]] from a model: a
 Random variables $Z_1, \dots, Z_N$ are **exchangeable** when, for every permutation $\pi$ of $\{1, \dots, N\}$, the vector $(Z_{\pi(1)}, \dots, Z_{\pi(N)})$ has the same joint law as $(Z_1, \dots, Z_N)$.
 :::
 
+::: lean def:perm-exchangeable
+:::
+
 An [[iid-sample|i.i.d. sample]] is exchangeable, since its joint law is a product of equal factors, and a product does not change when we reorder its factors. The converse fails. Draw $N$ balls without replacement from an urn with $r$ red balls and $N - r$ white ones, and let $Z_i = 1$ when draw $i$ is red. Every order of the colours has the same probability, so the $Z_i$ are exchangeable, but $P(Z_2 = 1 \mid Z_1 = 1) = \frac{r - 1}{N - 1}$ differs from $P(Z_2 = 1) = \frac{r}{N}$. The count of red balls in the first $m$ draws has the [[hypergeometric-distribution|hypergeometric law]] (@def:hypergeometric).
 
 For a vector $z = (z_1, \dots, z_N)$ and a permutation $\pi$, write $z \circ \pi = (z_{\pi(1)}, \dots, z_{\pi(N)})$. Then $Z$ is exchangeable when $Z \circ \pi$ has the law of $Z$ for every $\pi$.
@@ -18,6 +21,9 @@ For a vector $z = (z_1, \dots, z_N)$ and a permutation $\pi$, write $z \circ \pi
 
 ::: definition def:perm-rank (Ranks)
 The rank of $z_i$ among $z_1, \dots, z_N$ is $r_i = \#\{j : z_j \le z_i\}$. When the $z_i$ are distinct, $r = (r_1, \dots, r_N)$ is a permutation of $\{1, \dots, N\}$, and $z_i$ is the $r_i$-th smallest value. A **rank statistic** is a [[test-statistic]] that depends on the data only through their ranks.
+:::
+
+::: lean def:perm-rank
 :::
 
 The ranks of 4.1, 0.5, 2.7 are 3, 1, 2. When values tie, we give each of them the mean of the ranks they occupy, its midrank: the ranks of 3, 1, 4, 1, 5 are 3, 1.5, 4, 1.5, 5. A rank statistic does not change when we apply an increasing map to every value, such as a logarithm or a change of units.
@@ -34,6 +40,9 @@ As $\sigma$ runs over all permutations, $r \circ \sigma^{-1}$ runs over all perm
 For an i.i.d. sample from a continuous law $F$, the sample is exchangeable, and for $i \ne j$ independence gives $P(Z_i = Z_j) = \int P(Z_j = x) \, dF(x) = 0$, since $F$ has no atoms.
 :::
 
+::: lean thm:perm-ranks-uniform
+:::
+
 So each rank $R_i$ is uniform on $\{1, \dots, N\}$, with mean $\frac{N+1}{2}$ and variance $\frac{N^2 - 1}{12}$. The law of a rank statistic under the hypothesis is the same for every continuous law: it is a count over permutations. Tests built on ranks are called distribution-free for this reason.
 
 ## The permutation distribution
@@ -42,6 +51,9 @@ Exchangeability says more than ranks can say. Given the values in the data, ever
 
 ::: definition def:perm-permutation-distribution (Permutation distribution)
 Let $T$ be a statistic of a vector of $N$ values, and $z$ the data. The **permutation distribution** of $T$ is the law of $T(z \circ \Pi)$ for a permutation $\Pi$ drawn uniformly from the $N!$ permutations, with $z$ held fixed.
+:::
+
+::: lean def:perm-permutation-distribution
 :::
 
 The permutation distribution is a law that we can compute from the data, by a count. When the data are exchangeable under a hypothesis, it is the law of $T$ given the values of the data (Section 5 proves what a test needs from this). Fisher made the idea the base of the design of experiments: the experimenter assigns the treatments at random, and the random assignment creates the symmetry.

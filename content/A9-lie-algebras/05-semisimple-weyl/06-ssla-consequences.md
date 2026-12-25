@@ -6,7 +6,7 @@ We apply Weyl's theorem to $\mathfrak{gl}(V)$ and to a module built from a deriv
 
 ## The parts of a matrix lie in $L$
 
-::: proposition prop:ssla-parts-in-l (The parts of a matrix lie in $L$)
+::: proposition prop:ssla-parts-in-l (The parts of a matrix lie in $L$) {lean="none: needs the abstract Jordan decomposition, which Mathlib does not have"}
 Let $V$ be a space of finite dimension over $\mathbb{C}$, and let $L \subseteq \mathfrak{gl}(V)$ be a semisimple subalgebra. Let $x \in L$ have the Jordan-Chevalley decomposition $x = s + n$ as an operator on $V$. Then $s, n \in L$. So $x_s = s$ and $x_n = n$.
 :::
 
@@ -29,7 +29,7 @@ The proposition can fail for other algebras. In @ex:ssla-line-types, the line sp
 
 ## Representations keep the decomposition
 
-::: theorem thm:ssla-preserve-jordan (Representations keep the parts)
+::: theorem thm:ssla-preserve-jordan (Representations keep the parts) {lean="none: needs the abstract Jordan decomposition and Weyl's theorem, which Mathlib does not have"}
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$, and let $\varphi : L \to \mathfrak{gl}(V)$ be a representation of finite dimension. For each $x \in L$, the diagonalizable part of the operator $\varphi(x)$ is $\varphi(x_s)$, and its nilpotent part is $\varphi(x_n)$.
 :::
 
@@ -43,7 +43,7 @@ By @prop:ssla-parts-in-l for $L' \subseteq \mathfrak{gl}(V)$, the abstract parts
 
 So the answer to the first question of the chapter is yes. A [[semisimple-element-lie|semisimple element]] acts by a diagonalizable operator on every module of finite dimension, and an ad-nilpotent element acts by a nilpotent one. We can test the type of $x$ on any faithful module, such as $\mathbb{C}^n$ for $\mathfrak{sl}_n$.
 
-::: corollary cor:ssla-integer-eigenvalues (Integer eigenvalues)
+::: corollary cor:ssla-integer-eigenvalues (Integer eigenvalues) {lean="none: needs Weyl's theorem and the modules of sl2, which Mathlib does not have"}
 Let $L$ be a Lie algebra over $\mathbb{C}$ with elements $e, h, f$ such that $[h, e] = 2e$, $[h, f] = -2f$ and $[e, f] = h$. On every $L$-module $V$ of finite dimension, $h$ is diagonalizable with integer eigenvalues. The eigenvalues $a$ and $-a$ have eigenspaces of the same dimension.
 :::
 
@@ -55,7 +55,7 @@ The three elements define a homomorphism $\mathfrak{sl}_2(\mathbb{C}) \to L$, so
 
 A derivation of $L$ is a linear map $\delta : L \to L$ with $\delta([x, y]) = [x, \delta(y)] - [y, \delta(x)]$. In this form we can replace the second $L$ by any module.
 
-::: proposition prop:ssla-whitehead (Whitehead's first lemma)
+::: proposition prop:ssla-whitehead (Whitehead's first lemma) {lean="none: Mathlib has no Lie algebra cohomology in degree one with the Casimir element"}
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$, and let $V$ be an $L$-module of finite dimension. Let $\delta : L \to V$ be a linear map with
 $$ \delta([x, y]) = x\delta(y) - y\delta(x) \quad \text{for all } x, y \in L . $$ {#eq:ssla-cocycle}
 Then there is a vector $v \in V$ with $\delta(x) = xv$ for all $x \in L$.

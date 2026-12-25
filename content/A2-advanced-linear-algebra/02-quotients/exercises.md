@@ -107,3 +107,6 @@ In Lean with Mathlib, `f.quotKerEquivRange` is the isomorphism of @thm:quo-first
 2. The isomorphism sends the class of `v` to `f v`.
 3. If `V` is finite-dimensional and `U` is a subspace, then `finrank K (V ⧸ U) + finrank K U = finrank K V`.
 :::
+
+::: lean exr:quo-lean-first-iso
+:::

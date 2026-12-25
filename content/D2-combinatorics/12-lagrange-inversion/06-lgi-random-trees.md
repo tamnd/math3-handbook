@@ -18,7 +18,7 @@ The total progeny $N = Z_0 + Z_1 + Z_2 + \dots$ is the number of nodes of the tr
 $$ \mathbb{E}\bigl[x^N ; N < \infty\bigr] = \sum_t \Bigl( \prod_v p_{c(v)} \Bigr) x^{\lvert t \rvert} . $$
 This is the series $S$ of the proof by trees in @sec:lgi-plane-trees with the weights $\phi_k = p_k$, so it is the solution $T$ of $T = x \, \phi(T)$.
 
-::: theorem thm:lgi-dwass (Dwass's formula)
+::: theorem thm:lgi-dwass (Dwass's formula) {lean="none: needs random walks; rests on Lagrange inversion"}
 Let $\xi_1, \xi_2, \dots$ be independent with the offspring law, and let $S_n = \xi_1 + \dots + \xi_n$. If the family starts with $k \ge 1$ members, then for $n \ge 1$
 $$ \mathbb{P}(N = n) = \frac{k}{n} \, \mathbb{P}(S_n = n - k) . $$ {#eq:lgi-dwass}
 :::
@@ -37,7 +37,7 @@ This is the [Borel distribution]{.idx}. For $\lambda = 1$ it is $n^{n-1} e^{-n}/
 
 ## The critical case
 
-P1 proved that the family dies out with the probability 1 when the mean $\mu$ is at most 1. In the critical case $\mu = 1$ the tree is finite, but its size has a heavy tail. For the Poisson law with $\lambda = 1$, Stirling's formula of Chapter 11 gives
+Let $p_1 < 1$. P1 proved that the family then dies out with the probability 1 when the mean $\mu$ is at most 1. In the critical case $\mu = 1$ the tree is finite, but its size has a heavy tail. For the Poisson law with $\lambda = 1$, Stirling's formula of Chapter 11 gives
 $$ \mathbb{P}(N = n) = \frac{n^{n-1} e^{-n}}{n!} \sim \frac{n^{n-1} e^{-n}}{\sqrt{2\pi n} \, (n/e)^n} = \frac{1}{\sqrt{2\pi}} \, n^{-3/2} . $$
 @fig:lgi-progeny shows the exact values and this form. The same $n^{-3/2}$ appears for every critical law with a finite variance $\sigma^2 > 0$ that is not concentrated on a lattice $d\mathbb{Z}$ with $d > 1$. By a local limit theorem, $\mathbb{P}(S_n = n - 1)$ is close to the normal density at its mean, $1/(\sigma \sqrt{2\pi n})$, and @eq:lgi-dwass divides it by $n$:
 $$ \mathbb{P}(N = n) \sim \frac{1}{\sigma \sqrt{2\pi}} \, n^{-3/2} . $$ {#eq:lgi-critical}

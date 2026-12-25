@@ -6,7 +6,7 @@ Countable nonstandard models of $\mathsf{PA}$ exist (@thm:pa-nonstandard-exists)
 
 Let $p_x$ be the $x$-th prime, with $p_0 = 2$. Its graph is definable, and $\mathsf{PA}$ proves the facts about primes used below: division with remainder (@prop:pa-division), and the lemma of Euclid that a prime dividing a product divides a factor. Let $\varphi(x)$ be a formula, possibly with parameters. By induction on $N$, $\mathsf{PA}$ proves that some $a$ has $p_x \mid a \leftrightarrow (x < N \wedge \varphi(x))$ for all $x$. For $N = 0$ take $a = 1$. For the step keep $a$ when $\varphi(N)$ fails, and take $a \cdot p_N$ when it holds: by Euclid's lemma, $p_x \mid a \cdot p_N$ exactly when $p_x \mid a$ or $x = N$.
 
-::: theorem thm:ginc-tennenbaum (Tennenbaum's theorem)
+::: theorem thm:ginc-tennenbaum (Tennenbaum's theorem) {lean="none: the proof needs the coding of finite sets inside a nonstandard model, and it is long"}
 Let $\mathfrak{M}$ be a nonstandard model of $\mathsf{PA}$ whose universe is $\mathbb{N}$. Then the addition $+^{\mathfrak{M}}$ is not computable.
 :::
 

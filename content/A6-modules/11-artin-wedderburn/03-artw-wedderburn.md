@@ -10,6 +10,9 @@ The matrix rings $M_n(D)$ are simple and left Artinian. Wedderburn proved in 190
 Let $R$ be a simple ring that is left Artinian. Then $R \cong M_n(D)$ for a division ring $D$ and an integer $n \geq 1$. The integer $n$ is unique, and $D$ is unique up to isomorphism.
 :::
 
+::: lean thm:artw-wedderburn
+:::
+
 The proof has four steps (@fig:artw-wedderburn-plan). The ring $R$ has a minimal left ideal $L$. Then ${}_R R$ is a sum of copies of $L$. The endomorphisms of ${}_R R$ are the ring $R^{\mathrm{op}}$, and the endomorphisms of $L^n$ are matrices.
 
 ::: figure fig:artw-wedderburn-plan {fig=a6-artw-wedderburn-plan width=1.0}
@@ -52,7 +55,7 @@ So $\mathbb{H}_3 \cong M_2(\mathbb{F}_3)$. The same holds for each odd prime $p$
 
 Rieffel gave in 1965 a proof on one page that does not use semisimple modules [@rieffel1965]. Let $L$ be a nonzero left ideal of a ring $R$, and let $E = \operatorname{End}_R(L)$. Then $L$ is a left $E$-module by $f \cdot x = f(x)$. Each $r \in R$ gives the map $\lambda(r) : L \to L$, $x \mapsto rx$. It commutes with each $f \in E$, so $\lambda(r) \in \operatorname{End}_E(L)$, and $\lambda : R \to \operatorname{End}_E(L)$ is a ring homomorphism.
 
-::: proposition prop:artw-rieffel (Rieffel's theorem)
+::: proposition prop:artw-rieffel (Rieffel's theorem) {lean="none: Rieffel's proof needs a chain of steps with a two-sided ideal, a long argument that is not in Lean yet"}
 Let $R$ be a simple ring, $L$ a nonzero left ideal, and $E = \operatorname{End}_R(L)$. Then $\lambda : R \to \operatorname{End}_E(L)$ is an isomorphism of rings.
 :::
 

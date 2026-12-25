@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh xác suất
 source: content/P1-probability/09-generating-functions-and-transforms/01-gf-pgf.md
-source_hash: "680ba1ff"
+source_hash: "ac135854"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Theo @thm:lotus, $G(s)$ là kỳ vọng của biến ngẫu nhiên $s^X$. Dạng
 Cho $X$ là một biến ngẫu nhiên nhận giá trị trong $\{0, 1, 2, \ldots\}$, và đặt $p_k = \mathbb{P}(X = k)$. **Hàm sinh xác suất** của $X$ là
 $$ G_X(s) = \mathbb{E}[s^X] = \sum_{k=0}^{\infty} p_k s^k , $$
 với mọi số thực $s$ mà chuỗi hội tụ tuyệt đối. Ở đây $s^0 = 1$, kể cả khi $s = 0$.
+:::
+
+::: lean def:pgf
 :::
 
 Trong tiếng Anh, hàm này thường được viết tắt là pgf. Với $|s| \le 1$ ta có $\sum_k p_k |s|^k \le \sum_k p_k = 1$. Vậy chuỗi hội tụ tuyệt đối trên $[-1, 1]$, và [[radius-of-convergence|bán kính hội tụ]] $R$ của nó ít nhất bằng 1 (@prop:ps-radius). Hàm sinh xác suất chỉ phụ thuộc vào phân phối của $X$, nên ta cũng nói về hàm sinh xác suất của một phân phối.
@@ -71,6 +74,9 @@ Phần 1. Các giá trị tại 0 và 1 suy ra từ định nghĩa. Trên $[0, 1
 Phần 3. Các hàm $G_X$ và $G_Y$ bằng nhau trên khoảng mở $(0, \varepsilon)$, nên các đạo hàm mọi cấp của chúng bằng nhau ở đó. Các đạo hàm của một chuỗi lũy thừa liên tục bên trong bán kính hội tụ. Cho $s \to 0$ từ bên phải: $G_X^{(k)}(0) = G_Y^{(k)}(0)$ với mọi $k$. Theo phần 2, $\mathbb{P}(X = k) = \mathbb{P}(Y = k)$ với mọi $k$.
 :::
 
+::: lean prop:gf-pgf-properties
+:::
+
 Với con xúc xắc, $G'(1)$ là kỳ vọng. Điều tương tự đúng với mọi hàm sinh xác suất, với một giới hạn thay cho giá trị khi bán kính bằng 1.
 
 ::: proposition prop:gf-pgf-moments (Mômen từ một hàm sinh xác suất)
@@ -82,6 +88,9 @@ $$ \operatorname{Var}(X) = G''(1) + G'(1) - G'(1)^2 . $$
 
 ::: proof
 Với $0 \le s < 1$, $G'(s) = \sum_{k \ge 1} k p_k s^{k-1}$, một chuỗi với các hệ số không âm. Theo @lem:gf-limit-at-one, giới hạn của nó là $\sum_k k p_k = \mathbb{E}[X]$. Tương tự, $G''(s) = \sum_{k \ge 2} k (k-1) p_k s^{k-2}$ dần tới $\sum_k k(k-1) p_k = \mathbb{E}[X(X-1)]$ (@thm:lotus). Nếu $\mathbb{E}[X^2] < \infty$ thì $\mathbb{E}[X^2] = \mathbb{E}[X(X-1)] + \mathbb{E}[X]$ theo tính tuyến tính, và @prop:variance-formula cho $\operatorname{Var}(X) = \mathbb{E}[X^2] - \mathbb{E}[X]^2$.
+:::
+
+::: lean prop:gf-pgf-moments
 :::
 
 Nếu $R > 1$ thì $G$ khả vi tại 1, và các giới hạn chính là các giá trị $G'(1)$ và $G''(1)$. Tương tự, đạo hàm cấp $k$ tại 1 cho mômen giai thừa $\mathbb{E}[X (X-1) \cdots (X - k + 1)]$.

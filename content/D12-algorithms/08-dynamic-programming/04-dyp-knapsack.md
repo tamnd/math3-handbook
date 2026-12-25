@@ -10,6 +10,9 @@ Chapter 7 showed that greedy by value per weight fails for the 0-1 knapsack, and
 In the **knapsack problem** the input is $n$ items, item $i$ with an integer weight $w_i \ge 1$ and a value $v_i \ge 0$, and an integer capacity $W \ge 0$. A set $S$ of items is *feasible* if $\sum_{i \in S} w_i \le W$. The goal is a feasible set with the largest value $\sum_{i \in S} v_i$.
 :::
 
+::: lean def:dyp-knapsack
+:::
+
 The subproblems use the first $i$ items and a smaller capacity. Let $K(i, w)$ be the largest value of a set of items among $1, \dots, i$ with total weight at most $w$, for $0 \le i \le n$ and $0 \le w \le W$.
 
 ::: theorem thm:dyp-knapsack (The knapsack table)
@@ -22,6 +25,9 @@ So @alg:dyp-knapsack finds the best value $K(n, W)$ and a best set in $O(nW)$ st
 
 ::: proof
 With no items, only the empty set is left, of value 0. Let $i \ge 1$ and let $S$ be a best set among $1, \dots, i$ for the capacity $w$. If $i \notin S$, then $S$ is a set among $1, \dots, i - 1$ for the capacity $w$, so its value is at most $K(i-1, w)$. If $i \in S$, then $w_i \le w$, and $S \setminus \{i\}$ is a set among $1, \dots, i - 1$ of weight at most $w - w_i$. So the value of $S$ is at most $v_i + K(i - 1, w - w_i)$. Conversely, a best set for $(i - 1, w)$ is feasible for $(i, w)$, and when $w_i \le w$ a best set for $(i - 1, w - w_i)$ together with item $i$ is feasible too. So $K(i, w)$ is the maximum of the allowed terms. The table has $(n + 1)(W + 1)$ entries, each found in $O(1)$ steps from two entries of the row above.
+:::
+
+::: lean thm:dyp-knapsack
 :::
 
 ::: algorithm alg:dyp-knapsack (0-1 knapsack)
@@ -80,6 +86,9 @@ The bound $O(nW)$ looks like a polynomial, but it is not a polynomial in the siz
 
 ::: definition def:dyp-pseudo-polynomial (Pseudo-polynomial time)
 Let the input of an algorithm contain integers, and let $U$ be the largest absolute value of these integers. The algorithm runs in **pseudo-polynomial time** if its number of steps is at most a polynomial in $U$ and the length of the input.
+:::
+
+::: lean def:dyp-pseudo-polynomial
 :::
 
 The knapsack table and the subset sum table run in pseudo-polynomial time. They run in polynomial time when the numbers are small, for example when $W \le n^2$, or when the numbers are written in unary. Chapter 12 proves that subset sum is NP-complete. So a polynomial algorithm for subset sum in the binary length of the input would give one for every problem in NP. The table does not contradict this, since its time grows with the value $t$, not with the number of its bits (@exr:dyp-subset-sum-pseudo).

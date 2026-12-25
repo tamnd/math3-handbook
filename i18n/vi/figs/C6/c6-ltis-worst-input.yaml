@@ -1,0 +1,4 @@
+# The labels of figs/C6/c6-ltis-worst-input.py in Vietnamese.
+# Alt: Ba đồ thị với các mẫu vẽ thành chấm trên các thanh đứng. Đáp ứng bắt đầu từ 1 và dao động quanh 0 với chu kỳ sáu mẫu và độ lớn giảm dần. Đầu vào đến thời điểm 0 chỉ có các giá trị 1 và -1, cứ ba giá trị này rồi đến ba giá trị kia. Đầu ra dao động giữa -3.525 và 3.525, chạm đường chấm ở mức 3.525 tại thời điểm 0, rồi tắt dần sau đó.
+'(b)~the input $x[k]$': '(b)~đầu vào $x[k]$'
+"(c)~the output": "(c)~đầu ra"

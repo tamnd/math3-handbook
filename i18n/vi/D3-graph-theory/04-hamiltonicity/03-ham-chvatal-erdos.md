@@ -1,14 +1,14 @@
 ---
 title: Định lý Chvátal-Erdős
 source: content/D3-graph-theory/04-hamiltonicity/03-ham-chvatal-erdos.md
-source_hash: "58859cac"
+source_hash: "cc0527ef"
 translator: agent
 reviewed_by: ""
 ---
 
 Các điều kiện cho tới giờ đều đếm bậc. Một đồ thị có thể có bậc nhỏ mà vẫn là đồ thị Hamilton vì một lý do cấu trúc: nó khó bị cắt, và nó không có một tập lớn các đỉnh tránh nhau. Chvátal và Erdős so sánh hai con số [@chvatal1972]. Độ liên thông $\kappa(G)$ của Chương 1 là kích thước nhỏ nhất của một tập tách. Số độc lập $\alpha(G)$ của D1 là kích thước lớn nhất của một [[independent-set|tập độc lập]].
 
-::: theorem thm:ham-chvatal-erdos (Chvátal và Erdős)
+::: theorem thm:ham-chvatal-erdos (Chvátal và Erdős) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 Cho $G$ có $n \ge 3$ đỉnh. Nếu $\kappa(G) \ge \alpha(G)$, thì $G$ là đồ thị Hamilton.
 :::
 
@@ -34,7 +34,7 @@ Chứng minh của @thm:ham-chvatal-erdos với $k = 3$. Chu trình $C$ là đư
 
 Phép nối với $K_1$ cho phiên bản cho đường đi.
 
-::: corollary cor:ham-path-chvatal-erdos (Đường đi)
+::: corollary cor:ham-path-chvatal-erdos (Đường đi) {lean="none: rests on thm:ham-chvatal-erdos"}
 Nếu $\kappa(G) \ge \alpha(G) - 1$, thì $G$ có đường đi Hamilton.
 :::
 

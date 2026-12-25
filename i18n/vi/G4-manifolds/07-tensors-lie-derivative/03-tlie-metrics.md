@@ -1,7 +1,7 @@
 ---
 title: Mêtric Riemann
 source: content/G4-manifolds/07-tensors-lie-derivative/03-tlie-metrics.md
-source_hash: "edfcf1e3"
+source_hash: "1c7a3911"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Một [[inner-product|tích trong]] trên một không gian vectơ đo độ dà
 Một **mêtric Riemann** trên một đa tạp trơn $M$ là một trường $2$-tensor hiệp biến đối xứng trơn $g$ trên $M$ xác định dương tại mỗi điểm: $g_p(v, v) > 0$ với mỗi $p \in M$ và mỗi $v \ne 0$ trong $T_pM$.
 :::
 
+::: lean def:tlie-riemannian-metric
+:::
+
 ::: definition def:tlie-riemannian-manifold (Đa tạp Riemann)
 Một **đa tạp Riemann** là một cặp $(M, g)$ gồm một đa tạp trơn $M$ và một mêtric Riemann $g$ trên $M$.
+:::
+
+::: lean def:tlie-riemannian-manifold
 :::
 
 Ta viết $\langle v, w \rangle_g = g_p(v, w)$ và $\lvert v \rvert_g = \sqrt{g_p(v, v)}$ với $v, w \in T_pM$. Trong một bản đồ,
@@ -24,7 +30,7 @@ với các tích đối xứng của @eq:tlie-symmetric-product. Tại mỗi đi
 
 Phần lớn các mêtric trong chương này đến từ $\mathbb{R}^N$. Một vectơ tiếp xúc của một đa tạp con của $\mathbb{R}^N$ là một vectơ của $\mathbb{R}^N$, nên tích vô hướng đo được nó. Tổng quát hơn, một mêtric kéo lùi được dọc theo mỗi phép dìm (@def:sie-immersion).
 
-::: proposition prop:tlie-induced-metric (Mêtric cảm sinh)
+::: proposition prop:tlie-induced-metric (Mêtric cảm sinh) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $F \colon M \to N$ là một phép dìm và $h$ là một mêtric Riemann trên $N$. Khi đó $F^*h$ là một mêtric Riemann trên $M$. Đặc biệt, một đa tạp con nhúng $M \subseteq \mathbb{R}^N$ có mêtric $\iota^*\bar{g}$, trong đó $\iota^*\bar{g}(v, w) = v \cdot w$ với mọi $v, w \in T_pM \subseteq \mathbb{R}^N$. Nếu $\psi$ là nghịch đảo của một bản đồ của $M$, các thành phần của mêtric này là
 $$ g_{ij} = \frac{\partial \psi}{\partial u^i} \cdot \frac{\partial \psi}{\partial u^j} . $$ {#eq:tlie-induced-components}
 :::
@@ -35,7 +41,7 @@ Trường tensor $F^*h$ trơn và đối xứng, theo @eq:tlie-pullback-tensor. 
 
 Mêtric $\iota^*\bar{g}$ là **mêtric cảm sinh** của đa tạp con. **Mêtric tròn** của mặt cầu $S^n$ là mêtric cảm sinh từ $\mathbb{R}^{n + 1}$. Trong kinh độ và vĩ độ $(\theta, \varphi)$ nó là $\cos^2\varphi \, d\theta^2 + d\varphi^2$, theo @eq:tlie-induced-components, và đây chính là @eq:ffm-sphere của G3. Trong bản đồ chiếu nổi nó có một dạng đơn giản.
 
-::: proposition prop:tlie-round-metric (Mêtric tròn trong bản đồ chiếu nổi)
+::: proposition prop:tlie-round-metric (Mêtric tròn trong bản đồ chiếu nổi) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Trong bản đồ chiếu nổi $\varphi_N$ của @eq:smf-stereographic, với các tọa độ $(u, v)$, mêtric tròn của $S^2$ là
 $$ g = \frac{4 \, (du^2 + dv^2)}{(1 + u^2 + v^2)^2} . $$ {#eq:tlie-round-metric}
 :::
@@ -66,7 +72,7 @@ Cả hai đều là mêtric trên cùng một đa tạp, mặt xuyến $T^2$, v�
 
 Các tích trong trên một không gian vectơ tạo thành một nón lồi. Nếu $g_1$ và $g_2$ là các tích trong và $s, t \ge 0$ không đồng thời bằng $0$, thì $s g_1 + t g_2$ là một tích trong, vì $s g_1(v, v) + t g_2(v, v) > 0$ với $v \ne 0$. Một phân hoạch đơn vị tạo ra những tổng như vậy của các mêtric địa phương.
 
-::: theorem thm:tlie-metric-exists (Sự tồn tại của mêtric Riemann)
+::: theorem thm:tlie-metric-exists (Sự tồn tại của mêtric Riemann) {lean="none: thư viện này có mêtric Riemann và các phân hoạch đơn vị trơn, nhưng không có kết quả này"}
 Mọi đa tạp trơn $M$ đều có một mêtric Riemann.
 :::
 
@@ -88,6 +94,9 @@ Một mêtric trên $S^1$ được dán từ hai bản đồ, theo góc $\theta$
 Cho $(M, g)$ là một đa tạp Riemann, và cho $\gamma \colon [a, b] \to M$ trơn từng khúc. Độ dài của nó là
 $$ L_g(\gamma) = \int_a^b \lvert \gamma'(t) \rvert_g \, dt , $$ {#eq:tlie-length}
 tức tổng các tích phân trên các khoảng của một phân hoạch mà trên đó $\gamma$ trơn.
+:::
+
+::: lean def:tlie-length
 :::
 
 Trong một bản đồ, $\lvert \gamma'(t) \rvert_g = \big( \sum_{i, j} g_{ij}(\gamma(t)) \, (\gamma^i)'(t) \, (\gamma^j)'(t) \big)^{1/2}$. Một phép đổi tham số không làm thay đổi độ dài, theo quy tắc đổi biến, vì tốc độ được nhân với $\lvert \phi'(s) \rvert$. Với mêtric cảm sinh của một đa tạp con của $\mathbb{R}^N$, đại lượng $\lvert \gamma'(t) \rvert_g$ là độ dài Euclid của $\gamma'(t)$. Vậy $L_g(\gamma)$ là [[arc-length|độ dài cung]] của $\gamma$ như một đường cong trong $\mathbb{R}^N$, và trên một mặt của G3 nó là độ dài của @def:ffm-length. Trong bản đồ chiếu nổi, đường tròn bán kính $\rho$ quanh $0$ có tốc độ $2\rho/(1 + \rho^2)$ đối với mêtric @eq:tlie-round-metric khi nó được chạy theo $t \mapsto (\rho\cos t, \rho\sin t)$, với tốc độ $\rho$ trong mặt phẳng. Vậy độ dài của nó trên $S^2$ là $4\pi\rho/(1 + \rho^2)$. Đây là một vĩ tuyến, và đường tròn đơn vị là xích đạo, có độ dài $2\pi$.
@@ -174,13 +183,16 @@ Cho $(M, g)$ là một đa tạp Riemann liên thông. **Khoảng cách Riemann*
 $$ d_g(p, q) = \inf \{ L_g(\gamma) : \gamma \text{ là một đường cong trơn từng khúc từ } p \text{ tới } q \} . $$ {#eq:tlie-distance}
 :::
 
+::: lean def:tlie-riemannian-distance
+:::
+
 Trên $\mathbb{R}^n$ với $\bar{g}$, ta có $d_g(p, q) = \lVert p - q \rVert$, vì đoạn thẳng là đường cong ngắn nhất. Trên $S^2$ với mêtric tròn, khoảng cách là góc $\arccos(p \cdot q)$ giữa hai điểm, tức độ dài của cung ngắn hơn của một đường tròn lớn (@exr:tlie-sphere-distance). @fig:tlie-distance so sánh cung này với một đường cong khác giữa cùng hai điểm đó.
 
 ::: figure fig:tlie-distance {fig=g4-tlie-distance width=1.0}
 Hai đường cong trên $S^2$ với mêtric tròn, nối các điểm $p$ và $q$ ở vĩ độ $45°$ có kinh độ chênh nhau $90°$. (a) Cung của vĩ tuyến, có độ dài $\pi/(2\sqrt{2}) \approx 1.1107$, và cung của đường tròn lớn qua $p$ và $q$, có độ dài $\pi/3 \approx 1.0472$. (b) Cùng các đường cong đó trong bản đồ chiếu nổi, nơi đường tròn lớn là một cung của một đường tròn và vĩ tuyến là một cung quanh gốc tọa độ. Đường tròn lớn trông dài hơn trong bản đồ, nhưng mêtric @eq:tlie-round-metric cho nó trọng số nhỏ hơn.
 :::
 
-::: theorem thm:tlie-distance-metrizes (Khoảng cách Riemann cho tôpô)
+::: theorem thm:tlie-distance-metrizes (Khoảng cách Riemann cho tôpô) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $(M, g)$ là một đa tạp Riemann liên thông. Khi đó $d_g$ là một [[metric-space|mêtric]] trên $M$, và các tập mở của không gian mêtric $(M, d_g)$ chính là các tập mở của $M$.
 :::
 
@@ -203,6 +215,9 @@ Mỗi đa tạp có một mêtric theo @thm:tlie-metric-exists, và mỗi thành
 
 ::: definition def:tlie-isometry (Phép đẳng cự)
 Cho $(M, g)$ và $(N, h)$ là các đa tạp Riemann. Một **phép đẳng cự giữa các đa tạp Riemann** là một vi phôi $F \colon M \to N$ với $F^*h = g$, tức là $\langle dF_p v, dF_p w \rangle_h = \langle v, w \rangle_g$ với mọi $p$ và mọi $v, w \in T_pM$. Một vi phôi địa phương với $F^*h = g$ là một phép đẳng cự địa phương.
+:::
+
+::: lean def:tlie-isometry
 :::
 
 Một phép đẳng cự bảo toàn độ dài của các đường cong, vì $\lvert (F \circ \gamma)'(t) \rvert_h = \lvert dF(\gamma'(t)) \rvert_h = \lvert \gamma'(t) \rvert_g$. Nó ánh xạ các đường cong từ $p$ tới $q$ lên các đường cong từ $F(p)$ tới $F(q)$, nên nó bảo toàn khoảng cách: $d_h(F(p), F(q)) = d_g(p, q)$. Các phép đẳng cự từ $(M, g)$ lên chính nó tạo thành một nhóm với phép hợp thành.

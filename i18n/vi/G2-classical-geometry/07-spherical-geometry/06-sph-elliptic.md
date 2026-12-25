@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng eliptic
 source: content/G2-classical-geometry/07-spherical-geometry/06-sph-elliptic.md
-source_hash: "367600e9"
+source_hash: "8a6021a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,12 @@ Trên mặt cầu, hai điểm xuyên tâm đối nằm trên vô hạn đườn
 **Mặt phẳng eliptic** có các điểm là các cặp $\{ x, -x \}$ gồm hai điểm xuyên tâm đối của $S^2$. Các đường thẳng của nó là các đường tròn lớn, mỗi đường được xem như tập các cặp mà nó chứa. Khoảng cách của các điểm $\{ x, -x \}$ và $\{ y, -y \}$ là $\arccos |\langle x, y \rangle|$.
 :::
 
+::: lean def:sph-elliptic-plane
+:::
+
 Khoảng cách là số nhỏ hơn trong hai số $d(x, y)$ và $d(x, -y)$, nên nó nằm trong $[0, \pi/2]$, và nó không phụ thuộc vào việc chọn $x$ và $y$ trong các cặp của chúng. Mỗi cặp sinh ra một đường thẳng đi qua $0$, nên mặt phẳng eliptic là tập các đường thẳng đi qua $0$ trong $\mathbb{R}^3$, và các đường thẳng của nó là các mặt phẳng đi qua $0$. @fig:sph-elliptic vẽ hai mô hình. Chương 8 nghiên cứu tập này như mặt phẳng xạ ảnh thực, không có khoảng cách.
 
-::: proposition prop:sph-elliptic-lines (Các đường thẳng của mặt phẳng eliptic)
+::: proposition prop:sph-elliptic-lines (Các đường thẳng của mặt phẳng eliptic) {lean="none: thư viện này chưa phát biểu kết quả này"}
 1. Hai điểm phân biệt của mặt phẳng eliptic nằm trên đúng một đường thẳng.
 2. Hai đường thẳng phân biệt của mặt phẳng eliptic gặp nhau tại đúng một điểm.
 3. Mặt phẳng eliptic là một hình học liên thuộc không có đường thẳng song song.

@@ -26,6 +26,9 @@ Let $x$ be a variable and $N$ a term. For each term $M$ the term $M[x := N]$ is 
 This operation is **capture-avoiding substitution**.
 :::
 
+::: lean def:ulc-substitution
+:::
+
 The definition follows Curry and Feys [@curry1958]. Clause 3 stops at a $\lambda$ that binds $x$, so only the free occurrences of $x$ are replaced, as in clause 3 of @def:fol-term-substitution. Clause 5 is the renaming. In clause 5 the term $P[y := z]$ has the same size as $P$, since a variable replaces a variable, so the recursion is on terms of smaller size and it ends. The new name $z$ is not free in $N$, so no free variable of $N$ is captured, and it is not free in $P$, so no free variable of $P$ is captured either. A different choice of $z$ gives an α-equivalent result, and, with the convention of @sec:ulc-terms, the bound variables of $M$ can be chosen outside $\operatorname{FV}(N) \cup \{ x \}$, so that only clauses 1 to 4 are needed.
 
 The function `SubstNamed` of the package is this definition, clause by clause, and it logs each renaming of clause 5.
@@ -99,6 +102,9 @@ Now induct on the size of $M$.
 If $M = x$, both sides are $N[y := L]$. If $M = y$, the left side is $y[y := L] = L$, since $y \neq x$, and the right side is $L[x := N[y := L]] = L$, by the first fact, since $x \notin \operatorname{FV}(L)$. If $M$ is another variable $z$, both sides are $z$. If $M = P Q$, both sides split by clause 2, and the induction hypothesis for $P$ and for $Q$ gives the result. If $M = \lambda z.P$, then $z$ is not free in $N$, $L$ or $N[y := L]$, so @eq:ulc-under-lambda takes both substitutions on each side inside the $\lambda$:
 $$ (\lambda z.P)[x := N][y := L] = \lambda z.P[x := N][y := L] = \lambda z.P[y := L][x := N[y := L]], $$
 by the induction hypothesis for $P$ and clause 3 of @def:ulc-alpha, and the right side is $(\lambda z.P)[y := L][x := N[y := L]]$.
+:::
+
+::: lean thm:ulc-substitution-lemma
 :::
 
 The condition $x \notin \operatorname{FV}(L)$ cannot be dropped (@exr:ulc-substitution-lemma-fails). The test `TestSubstitutionLemma` of the package checks @eq:ulc-substitution-lemma on all terms $M$ up to size $5$ with free variables among $x$, $y$ and $z$, for three choices of $N$ and two of $L$.

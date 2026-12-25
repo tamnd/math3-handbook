@@ -12,6 +12,9 @@ $$ \kappa_f(x) = \lim_{\varepsilon \to 0} \ \sup_{0 < \lvert \Delta x \rvert \le
 For a problem with data $x \in \mathbb{R}^n$ and result $f(x) \in \mathbb{R}^m$ the same formula with norms in place of absolute values defines $\kappa_f(x)$.
 :::
 
+::: lean def:flp-condition-number
+:::
+
 It is the largest factor by which a small relative change of the data can grow in the result. A problem is well conditioned at $x$ if $\kappa_f(x)$ is small and ill conditioned if it is large, relative to the precision: with $\kappa = 10^{8}$ double precision leaves about 8 correct digits, and single precision none.
 
 ::: proposition prop:flp-kappa-derivative (The condition number of a differentiable function)
@@ -23,6 +26,9 @@ $$ \kappa_f(x) = \Bigl\lvert \frac{x f'(x)}{f(x)} \Bigr\rvert . $$ {#eq:flp-kapp
 Write $f(x + \Delta x) - f(x) = f'(x) \Delta x + r(\Delta x) \Delta x$ with $r(\Delta x) \to 0$ as $\Delta x \to 0$. Then the quotient in @eq:flp-kappa is
 $$ \frac{\lvert f'(x) + r(\Delta x) \rvert \, \lvert \Delta x \rvert / \lvert f(x) \rvert}{\lvert \Delta x \rvert / \lvert x \rvert} = \Bigl\lvert \frac{x}{f(x)} \Bigr\rvert \, \lvert f'(x) + r(\Delta x) \rvert . $$
 As $\varepsilon \to 0$ the supremum over $0 < \lvert \Delta x \rvert \le \varepsilon \lvert x \rvert$ tends to $\lvert x f'(x)/f(x) \rvert$.
+:::
+
+::: lean prop:flp-kappa-derivative
 :::
 
 ::: example ex:flp-kappa-examples (Condition numbers of simple functions)

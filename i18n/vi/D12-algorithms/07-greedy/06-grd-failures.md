@@ -1,7 +1,7 @@
 ---
 title: "Khi tham lam thất bại"
 source: content/D12-algorithms/07-greedy/06-grd-failures.md
-source_hash: "5669da07"
+source_hash: "ccfb3bd1"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một tên trộm mang được trọng lượng $W$. Đồ vật $i$ có giá t
 
 Trong bài toán cái túi phân số, tên trộm có thể lấy một phần bất kỳ $x_i \in [0, 1]$ của đồ vật $i$, với trọng lượng $x_i w_i$ và giá trị $x_i v_i$. Bây giờ cùng quy tắc tham lam đó là tối ưu. Nó lấy các đồ vật theo thứ tự giảm dần của $v_i / w_i$, lấy nguyên mỗi đồ vật chừng nào nó còn vừa, và rồi lấy phần của đồ vật tiếp theo vừa lấp đầy cái túi.
 
-::: proposition prop:grd-fractional-knapsack (Bài toán cái túi phân số)
+::: proposition prop:grd-fractional-knapsack (Bài toán cái túi phân số) {lean="none: chứng minh là một lập luận đổi chỗ trên các phần của đồ vật, và chứng minh này dài"}
 Quy tắc tham lam theo $v_i / w_i$ giảm dần cho một giá trị lớn nhất $\sum_i x_i v_i$ dưới các ràng buộc $0 \le x_i \le 1$ và $\sum_i x_i w_i \le W$. Nó chạy trong $O(n \log n)$ bước.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Cách đo chi phí
 source: content/D1-discrete-mathematics/16-asymptotics/01-measuring-cost.md
-source_hash: "1a2f8530"
+source_hash: "e0f0edcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Chi phí phụ thuộc vào đầu vào. Các đầu vào lớn hơn tốn kém 
 ::: definition def:running-time (Thời gian chạy)
 Cho $A$ là một thuật toán, và cho mỗi đầu vào của $A$ có một kích thước, là một số tự nhiên. **Thời gian chạy** của $A$ là hàm $T_A$ với
 $$ T_A(n) = \max \{ \text{số bước của } A \text{ trên } x : x \text{ là một đầu vào kích thước } n \} . $$
+:::
+
+::: lean def:running-time
 :::
 
 Đây là thời gian chạy trong trường hợp xấu nhất. Trường hợp xấu nhất là một sự bảo đảm: không đầu vào nào có kích thước $n$ tốn kém hơn. Chi phí trong trường hợp tốt nhất dùng giá trị nhỏ nhất thay vào đó, và nó hiếm khi hữu ích. Chi phí trung bình cần một xác suất trên các đầu vào kích thước $n$, và nó là kỳ vọng của số bước, như trong Chương 15. Mục 4 tính một giá trị trung bình như vậy cho sắp xếp chèn.
@@ -47,6 +50,9 @@ Nếu danh sách đã được sắp xếp, ta có thể làm tốt hơn nhiều
 6. trả về “không tìm thấy”
 :::
 
+::: lean alg:binary-search
+:::
+
 Các vị trí $i$ với $\mathit{lo} \le i < \mathit{hi}$ tạo thành khoảng còn phải tìm. @fig:binary-search cho thấy một lần tìm kiếm trong một danh sách 16 số. Hàm `Search` của `examples/D1/binsearch` thực hiện cùng các bước đó và đếm số vòng:
 
 ```go file=examples/D1/binsearch/binsearch.go region=search
@@ -73,6 +79,9 @@ Vì sao tìm kiếm nhị phân đúng? Các chú thích trong mã phát biểu 
 
 ::: definition def:loop-invariant (Bất biến vòng lặp)
 Một **bất biến vòng lặp** của một vòng lặp là một mệnh đề về các biến của thuật toán có hai tính chất. Nó đúng khi vòng lặp bắt đầu. Nếu nó đúng trước một lần đi qua vòng lặp, thì nó đúng sau lần đi qua đó.
+:::
+
+::: lean def:loop-invariant
 :::
 
 Bằng quy nạp theo số lần đi qua, một bất biến vòng lặp đúng sau mọi lần đi qua, và do đó nó đúng khi vòng lặp dừng. Để chứng minh một vòng lặp đúng, ta chọn một bất biến mà, cùng với điều kiện làm vòng lặp dừng, cho kết quả ta muốn.

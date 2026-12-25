@@ -1,7 +1,7 @@
 ---
 title: Kiểu như không gian
 source: content/F7-type-theory/11-identity-types/06-idty-homotopy.md
-source_hash: "27d337b3"
+source_hash: "ad1ffdf3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các luật grupoit của Mục 11.3 đúng sai khác các đường, và các �
 Một kiểu $A$ là một **kiểu co rút được** nếu nó có một hạng thức của
 $$ \mathrm{isContr}(A) = \Sigma c{:}A.\,\Pi x{:}A.\,\mathrm{Id}_A(c, x). $$
 Nó là một mệnh đề nếu nó có một hạng thức của $\mathrm{isProp}(A) = \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y)$, và là một tập nếu nó có một hạng thức của $\mathrm{isSet}(A) = \Pi x\,y{:}A.\,\mathrm{isProp}(\mathrm{Id}_A(x, y))$.
+:::
+
+::: lean def:idty-contractible
 :::
 
 Một kiểu co rút được có đúng một điểm sai khác một đường, với tâm $c$ và một đường tới mọi điểm. Một mệnh đề có nhiều nhất một điểm sai khác một đường, nên một mệnh đề có một điểm thì co rút được. Một tập là một kiểu mà các kiểu đồng nhất của nó là các mệnh đề. Vậy $\mathrm{isSet}(A)$ là UIP cho $A$, theo dạng của @def:idty-uip. Đây là ba mức h đầu tiên: $A$ có mức $n + 1$ khi mỗi kiểu đồng nhất $\mathrm{Id}_A(x, y)$ có mức $n$, và các kiểu co rút được có mức 0. @fig:idty-hlevels vẽ ba mức này. Theo định lý Hedberg, `Nat` và `Bool` là các tập, còn vũ trụ của mô hình grupoit thì không.
@@ -28,6 +31,9 @@ $$ \mathrm{biinv}(f) = (\Sigma g{:}B \to A.\,\Pi x{:}A.\,\mathrm{Id}(g\,(f\,x), 
 Kiểu các tương đương là $A \simeq B = \Sigma f{:}A \to B.\,\mathrm{biinv}(f)$.
 :::
 
+::: lean def:idty-equivalence
+:::
+
 Định nghĩa đòi hỏi một nghịch đảo trái $g$ và một nghịch đảo phải $h$, và hai nghịch đảo này có thể khác nhau. Khi đó $g\,y = g\,(f\,(h\,y)) = h\,y$ qua các đường với mỗi $y$, nên mỗi nghịch đảo là một nghịch đảo hai phía sai khác các đường. Một nghịch đảo duy nhất cùng cả hai đường cho cùng các tương đương, nhưng kiểu của nó nói chung không phải là một mệnh đề. Với tính ngoại diên của hàm, kiểu $\mathrm{biinv}(f)$ là một mệnh đề, nên một tương đương là $f$ cùng một tính chất, không có cấu trúc thêm [@hottbook2013, Chapter 4]. Hàm đồng nhất của $A$ là một tương đương, với $g = h = \mathrm{id}$ và các đường $\mathrm{refl}$.
 
 Lean có khái niệm này dưới dạng cấu trúc `Equiv` của Mathlib, viết là `α ≃ β`, với các trường `toFun`, `invFun`, `left_inv` và `right_inv`: một nghịch đảo cùng cả hai đẳng thức. Vì các đẳng thức là các chứng minh trong `Prop`, việc chọn dạng nào không tạo ra khác biệt ở đó.
@@ -42,6 +48,9 @@ bằng quy nạp đường: tại $\mathrm{refl}_A$ nó cho tương đương đ�
 **Tiên đề đơn trị** cho một vũ trụ $\mathrm{Type}$ phát biểu rằng $\mathrm{idtoeqv}$ là một tương đương với mọi $A, B : \mathrm{Type}$. Nghịch đảo của nó được viết là $\mathrm{ua} : A \simeq B \to \mathrm{Id}_{\mathrm{Type}}(A, B)$.
 :::
 
+::: lean def:idty-univalence
+:::
+
 Vậy tính đơn trị phát biểu $\mathrm{Id}_{\mathrm{Type}}(A, B) \simeq (A \simeq B)$: các đường giữa các kiểu cũng chính là các tương đương. @fig:idty-univalence vẽ hai ánh xạ này. Voevodsky đã đề xuất tiên đề này, và cùng với nó là một lý thuyết kiểu trong đó các cấu trúc tương đương thì bằng nhau và mọi phép dựng đều tôn trọng tương đương.
 
 ::: figure fig:idty-univalence {fig=f7-idty-univalence width=1.0}
@@ -50,7 +59,7 @@ Tiên đề đơn trị. Bên trái là kiểu các đường từ $A$ tới $B$
 
 Tính đơn trị giải quyết câu hỏi về tính ngoại diên của hàm từ Mục 11.5.
 
-::: theorem thm:idty-ua-funext (Tính đơn trị kéo theo tính ngoại diên của hàm)
+::: theorem thm:idty-ua-funext (Tính đơn trị kéo theo tính ngoại diên của hàm) {lean="none: tiên đề đơn trị là sai trong Lean, nên phát biểu trong Lean là rỗng"}
 Trong lý thuyết kiểu Martin-Löf với các kiểu Π, các kiểu Σ, các kiểu đồng nhất và một vũ trụ $\mathrm{Type}$ thỏa mãn tiên đề đơn trị, tính ngoại diên của hàm đúng với mọi hàm $f, g : \Pi x{:}A.\,B\,x$ với $A : \mathrm{Type}$ và $B : A \to \mathrm{Type}$. Chứng minh là của Voevodsky [@hottbook2013, Section 4.9].
 :::
 
@@ -66,6 +75,9 @@ Với các kiểu hữu hạn, ta có thể liệt kê các tương đương. G�
 1. Liệt kê $m^n$ ánh xạ $\mathrm{Fin}\,n \to \mathrm{Fin}\,m$ dưới dạng các danh sách giá trị.
 2. Với mỗi ánh xạ $f$, tìm trong $n^m$ ánh xạ $g : \mathrm{Fin}\,m \to \mathrm{Fin}\,n$ một nghịch đảo trái, với $g\,(f\,i) = i$ với mỗi $i$, và một nghịch đảo phải, với $f\,(g\,j) = j$ với mỗi $j$.
 3. Giữ $f$ khi nó có cả hai.
+:::
+
+::: lean alg:idty-equivs
 :::
 
 Ví dụ `Example_equivs` in ra bốn ánh xạ $\mathrm{Bool} \to \mathrm{Bool}$, với `false` là 0 và `true` là 1, rồi in các số đếm $k/M$ với $n, m \le 3$:

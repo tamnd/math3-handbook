@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Chebyshev
 source: content/C1-numerical-analysis/04-best-approximation/05-bap-series.md
-source_hash: "f4640ca7"
+source_hash: "8a126d02"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Qua phép đổi biến $x = \cos \theta$, một hàm $f \in C[-1, 1]$ trở th�
 Các hệ số Chebyshev của $f \in C[-1, 1]$ là
 $$ a_k = \frac{2}{\pi} \int_{-1}^{1} \frac{f(x) T_k(x)}{\sqrt{1 - x^2}} \, dx = \frac{2}{\pi} \int_0^{\pi} f(\cos \theta) \cos k\theta \, d\theta \qquad (k \ge 1) , $$ {#eq:bap-cheb-coeff}
 và $a_0$ bằng một nửa biểu thức này với $k = 0$. **Chuỗi Chebyshev** của $f$ là $\sum_{k \ge 0} a_k T_k(x)$, và $f_n = \sum_{k = 0}^{n} a_k T_k$ là chuỗi cắt cụt bậc $n$ của nó.
+:::
+
+::: lean def:bap-chebyshev-series
 :::
 
 Các $a_k$ là các [[fourier-coefficient|hệ số Fourier]] của $F$, dạng liên tục của các hệ số rời rạc trong A1 (@def:fourier-coefficient). Theo @eq:bap-chebyshev-orth, chúng cũng là các hệ số @eq:bap-ls-orth của cơ sở trực giao $T_k$, nên $f_n$ là xấp xỉ tốt nhất bậc $n$ theo chuẩn 2 với hàm trọng $(1 - x^2)^{-1/2}$. Ví dụ, $a_k = 2 I_k(1)$ với $e^{x}$, trong đó $I_k$ là hàm Bessel:
@@ -56,7 +59,7 @@ return c
 
 Tốc độ thứ nhất liên quan đến các hàm chỉ có hữu hạn đạo hàm. Với một hàm $g$ khả vi liên tục trên $[-1, 1]$ trừ tại hữu hạn điểm, nơi nó có thể có bước nhảy, ta đặt $V(g)$ bằng $\int_{-1}^{1} \lvert g' \rvert \, dx$ cộng với tổng độ lớn của các bước nhảy. Đây là biến phân toàn phần của $g$.
 
-::: proposition prop:bap-bv-decay (Tốc độ giảm khi độ trơn có hạn)
+::: proposition prop:bap-bv-decay (Tốc độ giảm khi độ trơn có hạn) {lean="none: Mathlib không có chuỗi Chebyshev, và chứng minh cần tích phân từng phần theo một hàm có biến phân bị chặn"}
 Cho $\nu \ge 0$, cho $f, f', \dots, f^{(\nu - 1)}$ liên tục trên $[-1, 1]$, và cho $f^{(\nu)}$ thuộc loại nói trên với biến phân toàn phần $V$. Khi đó với $k > \nu$
 $$ \lvert a_k \rvert \le \frac{2V}{\pi \, k (k - 1) \cdots (k - \nu)} . $$
 :::
@@ -79,13 +82,16 @@ Hàm Runge trơn trên $[-1, 1]$, nhưng các hệ số của nó chỉ giảm v
 Với $\rho > 1$, **elip Bernstein** $E_\rho$ là ảnh của đường tròn $\lvert z \rvert = \rho$ qua ánh xạ $x = \frac{1}{2}(z + z^{-1})$. Nó là một elip với các tiêu điểm $\pm 1$ và các bán trục $\frac{1}{2}(\rho + \rho^{-1})$ và $\frac{1}{2}(\rho - \rho^{-1})$.
 :::
 
+::: lean def:bap-bernstein-ellipse
+:::
+
 Ánh xạ này biến đường tròn đơn vị thành $[-1, 1]$, hai lần, và biến hình vành khăn $1 < \lvert z \rvert < \rho$ thành miền bên trong $E_\rho$ bỏ đi khoảng đó. Một điểm $x_0$ nằm trên $E_\rho$ với $\rho = \lvert x_0 + \sqrt{x_0^2 - 1} \rvert$, trong đó căn được chọn để giá trị này ít nhất bằng $1$. Với $x_0 = i/5$, điều này cho $\rho = \frac{1}{5} + \sqrt{1.04} = 1.2198$, như @fig:bap-bernstein-ellipses cho thấy.
 
 ::: figure fig:bap-bernstein-ellipses {fig=c1-bap-bernstein-ellipses width=0.7}
 Các elip Bernstein $E_\rho$ với $\rho = 1.22$, $1.5$ và $2$ quanh khoảng $[-1, 1]$ (nét đậm). Các cực $\pm i/5$ của hàm Runge (các chấm) nằm trên elip với $\rho = 1.2198$ (màu nhấn).
 :::
 
-::: theorem thm:bap-analytic-decay (Tốc độ giảm với hàm giải tích)
+::: theorem thm:bap-analytic-decay (Tốc độ giảm với hàm giải tích) {lean="none: chứng minh cần chuỗi Chebyshev và một tích phân đường trên elip Bernstein, mà Mathlib không có"}
 Cho $f$ giải tích trong miền mở giới hạn bởi $E_\rho$, với $\lvert f \rvert \le M$ ở đó. Khi đó
 1. $\lvert a_k \rvert \le 2M \rho^{-k}$ với $k \ge 1$;
 2. $\lVert f - f_n \rVert_\infty \le \dfrac{2M \rho^{-n}}{\rho - 1}$ với chuỗi cắt cụt $f_n$;

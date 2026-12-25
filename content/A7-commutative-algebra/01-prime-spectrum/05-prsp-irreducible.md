@@ -8,6 +8,9 @@ Let $A = k[x, y]/(xy)$, the ring of the two axes. Its spectrum is the union of t
 A topological space $X$ is an **irreducible topological space** if $X$ is not empty and $X$ is not the union of two closed subsets that both differ from $X$. A subset of $X$ is irreducible when it is irreducible with the topology of a subset. An **irreducible component** of $X$ is an irreducible subset that is contained in no larger irreducible subset.
 :::
 
+::: lean def:prsp-irreducible
+:::
+
 Taking complements, $X$ is irreducible exactly when $X \ne \emptyset$ and any two nonempty open sets of $X$ meet. Then every nonempty open set is dense. A single point is irreducible. The plane $\mathbb{R}^2$ with its usual topology is not irreducible, since two small disks miss each other.
 
 Two facts serve the whole section.
@@ -19,6 +22,9 @@ By fact 2 and Zorn's lemma, each irreducible subset lies in an irreducible compo
 
 ::: definition def:prsp-generic-point (Generic point)
 Let $Z$ be a closed subset of a topological space. A point $z \in Z$ is a **generic point** of $Z$ if the closure of $\{z\}$ is $Z$.
+:::
+
+::: lean def:prsp-generic-point
 :::
 
 A set with a generic point is irreducible, by fact 1. In $\mathbb{R}^2$ only the single points have generic points. In a spectrum every irreducible closed set has one, and only one.
@@ -35,6 +41,9 @@ Conversely, let $Z$ be an irreducible closed set, and put $P = I(Z)$. Then $P \n
 If $\mathfrak{q}$ is a generic point of $Z = V(\mathfrak{p})$, then $V(\mathfrak{q}) = V(\mathfrak{p})$. Both are radical ideals, so $\mathfrak{q} = \mathfrak{p}$ by @thm:prsp-correspondence. This proves the uniqueness and $\mathfrak{p} = I(Z)$, and the bijection follows.
 :::
 
+::: lean thm:prsp-irreducible
+:::
+
 So a point of $\operatorname{Spec} A$ is the same as an irreducible closed set. The point $(p)$ of $\operatorname{Spec}\mathbb{Z}[x]$ stands for the fibre over $p$, the point $(x^2 + 1)$ for the curve, and $(0)$ for the whole surface.
 
 ## Minimal primes
@@ -49,12 +58,18 @@ Let $I$ be an ideal of $A$ and $\mathfrak{p}$ a prime that contains $I$. Then $\
 Let $\Sigma$ be the set of the primes $\mathfrak{q}$ with $I \subseteq \mathfrak{q} \subseteq \mathfrak{p}$, ordered by reverse inclusion. It contains $\mathfrak{p}$. Let $(\mathfrak{q}_j)$ be a nonempty chain in $\Sigma$, and let $\mathfrak{q} = \bigcap_j \mathfrak{q}_j$. It contains $I$ and not $1$. Let $ab \in \mathfrak{q}$ with $a \notin \mathfrak{q}$, say $a \notin \mathfrak{q}_k$. Then $b \in \mathfrak{q}_k$, so $b$ lies in each $\mathfrak{q}_j \supseteq \mathfrak{q}_k$. Each $\mathfrak{q}_j \subseteq \mathfrak{q}_k$ does not contain $a$, so it contains $b$. Thus $b \in \mathfrak{q}$, and $\mathfrak{q}$ is prime. It is a bound for the chain in $\Sigma$. By Zorn's lemma, $\Sigma$ has a maximal element for the reverse order, a prime minimal over $I$ inside $\mathfrak{p}$.
 :::
 
+::: lean prop:prsp-minimal-exist
+:::
+
 ::: corollary cor:prsp-minimal-components (Minimal primes and irreducible components)
 The irreducible components of $\operatorname{Spec} A$ are the sets $V(\mathfrak{p})$ for the minimal primes $\mathfrak{p}$ of $A$, and their generic points are the minimal primes. In the same way, the irreducible components of $V(I)$ are the sets $V(\mathfrak{p})$ for the primes $\mathfrak{p}$ minimal over $I$.
 :::
 
 ::: proof
 The components are closed and irreducible, so each is $V(\mathfrak{p})$ for a prime $\mathfrak{p}$ by @thm:prsp-irreducible. Since $V(\mathfrak{p}) \subseteq V(\mathfrak{q})$ exactly when $\mathfrak{q} \subseteq \mathfrak{p}$, the set $V(\mathfrak{p})$ is maximal among the irreducible closed sets exactly when $\mathfrak{p}$ is minimal. Each irreducible set lies in its closure, which is irreducible. So the maximal irreducible sets are the maximal irreducible closed sets. For $V(I)$, apply this to $A/I$ with @prop:prsp-functorial.
+:::
+
+::: lean cor:prsp-minimal-components
 :::
 
 Since every prime contains a minimal one, @cor:prsp-radical-primes gives $\operatorname{nil}(A) = \bigcap \mathfrak{p}$ over the minimal primes $\mathfrak{p}$.

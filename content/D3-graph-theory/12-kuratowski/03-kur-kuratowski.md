@@ -4,7 +4,7 @@ title: Kuratowski's theorem
 
 We now prove the theorem that D1 stated as @thm:col-kuratowski. The proof is due to C. Thomassen [@thomassen1981]. It reduces the theorem to 3-connected graphs, contracts an edge with Thomassen's lemma (@thm:kcon-contractible-edge), draws the smaller graph by induction, and then pulls the edge apart again.
 
-::: theorem thm:kur-kuratowski (Kuratowski's theorem)
+::: theorem thm:kur-kuratowski (Kuratowski's theorem) {lean="none: Kuratowski's theorem is not in Mathlib, and it needs plane drawings"}
 A graph is planar if and only if it has no Kuratowski subgraph.
 :::
 
@@ -12,7 +12,7 @@ A planar graph has no Kuratowski subgraph, by @cor:col-k5-k33 and the remark aft
 
 ## The reduction to 3-connected graphs
 
-::: lemma lem:kur-three-connected-reduction (The smallest counterexample is 3-connected)
+::: lemma lem:kur-three-connected-reduction (The smallest counterexample is 3-connected) {lean="none: a step in the proof of Kuratowski's theorem, which needs plane drawings"}
 The graph $G$ is 3-connected.
 :::
 
@@ -30,7 +30,7 @@ If $H_1$ had a Kuratowski subgraph $K$, then $K$ uses the edge $xy$, since $G_1$
 
 By @lem:kur-three-connected-reduction, $G$ is 3-connected, and $G \ne K_4$ since $K_4$ is planar. By @thm:kcon-contractible-edge, $G$ has an edge $e = xy$ such that $G/e$ is 3-connected. The graph $G/e$ has fewer edges than $G$, and it has no Kuratowski subgraph by @lem:kur-contraction. So $G/e$ is planar. The next lemma then shows that $G$ is planar, the contradiction that proves @thm:kur-kuratowski.
 
-::: lemma lem:kur-extend-embedding (Pulling an edge apart)
+::: lemma lem:kur-extend-embedding (Pulling an edge apart) {lean="none: needs plane drawings and their faces"}
 Let $G$ be a 3-connected graph without a Kuratowski subgraph, and let $e = xy$ be an edge such that $G/e$ is 3-connected and planar. Then $G$ is planar.
 :::
 
@@ -62,7 +62,7 @@ This completes the proof of @thm:kur-kuratowski. The proof is an algorithm in di
 
 K. Wagner stated the theorem with minors in 1937 [@wagner1937].
 
-::: theorem thm:kur-wagner (Wagner's theorem)
+::: theorem thm:kur-wagner (Wagner's theorem) {lean="none: rests on Kuratowski's theorem and graph minors"}
 A graph is planar if and only if it has neither $K_5$ nor $K_{3,3}$ as a minor.
 :::
 

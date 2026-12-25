@@ -46,6 +46,9 @@ $$ \log^{*} x = \min \{ i \geq 0 : \log_2^{(i)} x \le 1 \} . $$
 The tower function is $t(0) = 1$ and $t(j) = 2^{t(j-1)}$ for $j \geq 1$.
 :::
 
+::: lean def:dsu-log-star
+:::
+
 The iterated logarithm counts how often $\log_2$ must be applied to bring $x$ down to at most 1. The tower starts $1, 2, 4, 16, 65536, 2^{65536}$, and $t(5)$ has 19,729 decimal digits. The two functions are inverse to each other in this sense: $\log^{*} x \le j$ exactly when $x \le t(j)$. To see this, use induction on $j$. The case $j = 0$ is the definition. For $x > 1$, $\log^{*} x = 1 + \log^{*}(\log_2 x)$, and $\log_2 x \le t(j - 1)$ exactly when $x \le t(j)$.
 
 So $\log^{*} x = 4$ for $17 \le x \le 65536$, and $\log^{*} x = 5$ for $65536 < x \le 2^{65536}$. The number of atoms in the observable universe is about $10^{80} < 2^{266}$, so $\log^{*}$ of each number that a computer can hold is at most 5.
@@ -61,7 +64,7 @@ The ranks from 0 to 65536 cut into the blocks of $\log^{*}$. The block $j \geq 1
 By @prop:dsu-rank-properties, each rank is at most $\log_2 n$. For $n \geq 2$, the largest block is then at most $\log^{*}(\log_2 n) = \log^{*} n - 1$, so the ranks use at most $\log^{*} n$ blocks. The block $j \ge 1$ holds few nodes, by @lem:dsu-rank-count:
 $$ \sum_{r = t(j-1)+1}^{t(j)} \frac{n}{2^r} < \frac{n}{2^{t(j-1)}} = \frac{n}{t(j)} . $$
 
-::: theorem thm:dsu-log-star (Hopcroft and Ullman)
+::: theorem thm:dsu-log-star (Hopcroft and Ullman) {lean="none: the proof needs the cost of path compression over a sequence of operations, which this library has not stated yet"}
 Use union by rank and path compression on $n \geq 2$ elements. Then $m$ operations visit at most $2m(\log^{*} n + 1) + n \log^{*} n$ nodes on their find paths, so they cost $O(m \log^{*} n)$ steps.
 :::
 

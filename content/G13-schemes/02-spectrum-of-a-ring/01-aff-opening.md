@@ -1,0 +1,33 @@
+---
+title: A number as a function
+---
+
+## Values and zeros
+
+Let $f \in \mathbb{C}[t]$ be a polynomial and $a \in \mathbb{C}$. Division by $t - a$ gives $f = (t - a)q + f(a)$. So the value $f(a)$ is the remainder of $f$, or in other words the class of $f$ in the field $\mathbb{C}[t]/(t - a) \cong \mathbb{C}$. We copy this for the ring $\mathbb{Z}$. The prime numbers take the place of the polynomials $t - a$, and the *value* of a number $n$ at the prime $p$ is the class of $n$ in the field $\mathbb{F}_p = \mathbb{Z}/p$. For $n = 90$ we get
+
+| prime $p$ | 2 | 3 | 5 | 7 | 11 | 13 | 17 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| value of $90$ in $\mathbb{F}_p$ | 0 | 0 | 0 | 6 | 2 | 12 | 5 |
+
+Sums and products of numbers give sums and products of values, because $\mathbb{Z} \to \mathbb{F}_p$ is a ring homomorphism. A number $n \ne 0$ has only finitely many zeros, its prime factors, as a polynomial has only finitely many roots. The values at different points lie in different fields, so we cannot ask whether $90$ has the same value at $7$ and at $11$. But we can ask at each point whether the value is $0$.
+
+A polynomial $f$ has a zero of order $m$ at $a$ when $(t - a)^m$ divides $f$ and $(t - a)^{m + 1}$ does not. In the same way $90$ has a zero of order $2$ at the prime $3$. The value of $90$ at $3$ cannot show this. The class of $90$ in $\mathbb{Z}/9$ is also $0$, and its class in $\mathbb{Z}/27$ is $9 \ne 0$. So the finer rings $\mathbb{Z}/3^m$ hold what the value forgets, as the ring $k[x]/(x^2)$ did in @sec:lrs-opening.
+
+## Poles
+
+A rational function such as $\frac{t - 7}{(t - 2)^2(t - 3)}$ is a function outside its poles $2$ and $3$. The rational number
+$$ \frac{7}{12} = \frac{7}{2^2 \cdot 3} $$
+has a zero of order $1$ at $7$, a pole of order $2$ at $2$ and a pole of order $1$ at $3$. At each prime $p \ne 2, 3$ the number $12$ is a unit of $\mathbb{F}_p$, so $7/12$ has a value there. At $5$ we have $7 = 2$ and $12 = 2$, so the value is $1$. At $11$ the value is $7/1 = 7$.
+
+Which rational numbers have no pole outside $2$ and $3$? They are the numbers $a/(2^i 3^j)$ with $a \in \mathbb{Z}$, and we can write each of them with a power of $6$ as its denominator. They form the ring $\mathbb{Z}[1/6]$. This is the localization of $\mathbb{Z}$ at the powers of $6$, and also the localization at the powers of $12$, or of $18$. All three numbers have the same zeros, $2$ and $3$. So the ring of functions depends on the open set, and not on the number that we choose to describe it.
+
+## What we have to build
+
+There is one more point. The field $\mathbb{Q}$ is a field of values too: the homomorphism $\mathbb{Z} \to \mathbb{Q}$ gives the number $90$ the value $90$. Its kernel is the prime ideal $(0)$. So we take all prime ideals as points, and the space is $\operatorname{Spec}\mathbb{Z}$, which you know from A7. What is missing is the functions on its open sets, for $\mathbb{Z}$ and for every other ring.
+
+::: check chk:aff-opening
+1. Find the zeros of $100$ with their orders, and the values of $100$ at $3$ and at $7$.
+2. Find the zeros and the poles of $45/14$, with their orders, and the value at $11$.
+3. Two numbers have the same values at $2$, $3$ and $5$. What can you say about them? What can you say if they have the same values at all primes?
+:::

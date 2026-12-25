@@ -14,9 +14,12 @@ $$ L(v_1 \wedge \dots \wedge v_k) = f(v_1, \dots, v_k) \quad \text{for all } v_1
 We set $\Lambda^0 V = F$ and $\Lambda^1 V = V$. The elements of $\Lambda^k V$ are called $k$-vectors, and the elements $v_1 \wedge \dots \wedge v_k$ are the wedges of $k$ vectors.
 :::
 
+::: lean def:wedge-exterior-power
+:::
+
 As in @thm:tp-universal, two exterior powers are isomorphic by exactly one isomorphism that maps wedges to wedges, so we may speak of the exterior power.
 
-::: proposition prop:wedge-construction (Construction of $\Lambda^k V$)
+::: proposition prop:wedge-construction (Construction of $\Lambda^k V$) {lean="none: Mathlib builds the exterior power inside the exterior algebra, not as this quotient of the tensor power"}
 Let $A_k$ be the subspace of $V^{\otimes k} = V \otimes \dots \otimes V$ spanned by the tensors $v_1 \otimes \dots \otimes v_k$ with $v_i = v_j$ for some $i \ne j$. The quotient space $V^{\otimes k} / A_k$, with $v_1 \wedge \dots \wedge v_k$ defined as the class of $v_1 \otimes \dots \otimes v_k$, is an exterior power of $V$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/03-binomial/exercises.md
-source_hash: "683e0d82"
+source_hash: "18f8a860"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,11 +57,11 @@ Tính mỗi tổng sau mà không cộng lần lượt từng số hạng.
 :::
 
 ::: exercise exr:bin-chains {level=2}
-Một xích cực đại các tập con của $[n]$ là một dãy $\varnothing = S_0 \subset S_1 \subset \dots \subset S_n = [n]$ với $\lvert S_i \rvert = i$. Trong @fig:subset-layers, nó là một đường đi dọc theo các cạnh từ góc dưới cùng tới góc trên cùng.
+Một xích tối đại các tập con của $[n]$ là một dãy $\varnothing = S_0 \subset S_1 \subset \dots \subset S_n = [n]$ với $\lvert S_i \rvert = i$. Trong @fig:subset-layers, nó là một đường đi dọc theo các cạnh từ góc dưới cùng tới góc trên cùng.
 
-1. Chứng minh rằng $[n]$ có $n!$ xích cực đại.
-2. Cho $S$ là một tập con $k$ phần tử của $[n]$. Chứng minh rằng có đúng $k!\,(n-k)!$ xích cực đại đi qua $S$.
-3. Suy ra @eq:bin-factorial-formula thêm một lần nữa, bằng cách đếm theo hai cách các cặp (xích cực đại, tập con $k$ phần tử nằm trên xích đó).
+1. Chứng minh rằng $[n]$ có $n!$ xích tối đại.
+2. Cho $S$ là một tập con $k$ phần tử của $[n]$. Chứng minh rằng có đúng $k!\,(n-k)!$ xích tối đại đi qua $S$.
+3. Suy ra @eq:bin-factorial-formula thêm một lần nữa, bằng cách đếm theo hai cách các cặp (xích tối đại, tập con $k$ phần tử nằm trên xích đó).
 :::
 
 ::: exercise exr:bin-catalan-paths {level=2}
@@ -89,7 +89,10 @@ Trong Lean với Mathlib, `Nat.choose n k` là $\binom{n}{k}$ và `Nat.centralBi
 
 1. Phát biểu @thm:vandermonde trong Lean bằng tổng trên phản đường chéo, rồi chứng minh nó.
 2. Phát biểu bất đẳng thức $4^n \le 2n \binom{2n}{n}$ với $n > 0$ bằng `(2 * n).choose n`, rồi chứng minh nó. (Bổ đề `Nat.centralBinom_eq_two_mul_choose` nói rằng `n.centralBinom = (2 * n).choose n`.)
-3. Chặn của phần 2 mạnh hơn hay yếu hơn cận dưới của @prop:central-binomial-bounds?
+3. Cận của phần 2 mạnh hơn hay yếu hơn cận dưới của @prop:central-binomial-bounds?
+:::
+
+::: lean exr:bin-lean
 :::
 
 ::: exercise exr:bin-ballot {level=3 source=feller1968}
@@ -133,7 +136,7 @@ $$ (1 + x)^n \equiv \prod_{i=0}^{r} \bigl(1 + x^{p^i}\bigr)^{n_i} \pmod{p} . $$
 ## Cùng trao đổi
 
 - Chọn một đẳng thức của chương này mà bạn đã chứng minh cả bằng phép đếm lẫn bằng đại số. Bạn sẽ đưa chứng minh nào cho một người bạn còn nghi ngờ đẳng thức đó, và vì sao?
-- Chặn $\binom{2n}{n} \le 4^n$ bỏ đi mọi số của hàng $2n$ trừ một số, vậy mà vẫn cho đúng cơ số 4. Hãy thảo luận vì sao một chặn thô như thế lại có thể hữu ích đến vậy.
+- Cận $\binom{2n}{n} \le 4^n$ bỏ đi mọi số của hàng $2n$ trừ một số, vậy mà vẫn cho đúng cơ số 4. Hãy thảo luận vì sao một cận thô như thế lại có thể hữu ích đến vậy.
 - Một tờ báo đưa tin rằng người thắng cử đã dẫn trước trong suốt quá trình kiểm phiếu. Dựa vào định lý lá phiếu, hãy thảo luận khi nào điều này đáng ngạc nhiên và khi nào thì không.
 - Hãy nhìn @fig:sierpinski-pascal và tam giác theo môđun 3 của @exr:bin-pascal-image. Bạn đoán gì về trường hợp $p = 5$? Giải thích dự đoán của bạn bằng định lý Lucas, rồi kiểm tra nó.
 - Tam giác Pascal có trước Pascal. Hãy tìm hiểu lịch sử của nó ở Trung Quốc, Ấn Độ, Ba Tư và châu Âu, rồi so sánh với phần ghi chú.

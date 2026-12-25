@@ -20,7 +20,7 @@ So $\lVert Ax - b \rVert$, $\lVert Ax - b \rVert^2 + \lambda \lVert x \rVert^2$ 
 
 ## Maxima and suprema
 
-::: proposition prop:cvxf-supremum (The supremum of convex functions is convex)
+::: proposition prop:cvxf-supremum (The supremum of convex functions is convex) {lean="none: Lean has only real valued functions whose supremum is finite at each point of a convex set, not the case with the value +infinity"}
 Let $f_i$ be convex for each $i$ in a set $I$, which may be infinite. Then $f(x) = \sup_{i \in I} f_i(x)$ is convex.
 :::
 
@@ -49,7 +49,7 @@ Let $f(x, y)$ be convex on $\mathbb{R}^n \times \mathbb{R}^m$, and let $g(x) = \
 
 ::: proof
 Let $x_1, x_2 \in \operatorname{dom} g$, let $0 \le t \le 1$ and let $\varepsilon > 0$. Choose $y_1, y_2$ with $f(x_i, y_i) \le g(x_i) + \varepsilon$. Then
-$$ g((1 - t) x_1 + t x_2) \le f((1 - t)(x_1, y_1) + t (x_2, y_2)) \le (1 - t) f(x_1, y_1) + t f(x_2, y_2) \le (1 - t) g(x_1) + t g(x_2) + \varepsilon . $$
+$$ \begin{aligned} g((1 - t) x_1 + t x_2) &\le f((1 - t)(x_1, y_1) + t (x_2, y_2)) \\ &\le (1 - t) f(x_1, y_1) + t f(x_2, y_2) \\ &\le (1 - t) g(x_1) + t g(x_2) + \varepsilon . \end{aligned} $$
 Since $\varepsilon > 0$ is arbitrary, $g$ satisfies @eq:cvxf-convex. If $x_1$ or $x_2$ is not in $\operatorname{dom} g$, the inequality is clear.
 :::
 
@@ -57,7 +57,7 @@ The distance to a nonempty convex set $C$ is an example. The function $f(x, y) =
 
 ## The perspective
 
-::: proposition prop:cvxf-perspective (The perspective of a convex function)
+::: proposition prop:cvxf-perspective (The perspective of a convex function) {lean="none: Lean has only a real valued convex function on the whole space, not a function with the value +infinity"}
 Let $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ be convex. Then its perspective $g(x, s) = s f(x / s)$, for $s > 0$, is convex on $\mathbb{R}^n \times (0, \infty)$.
 :::
 

@@ -8,6 +8,9 @@ To find the median of $n$ keys, we can sort them and take the middle one, in $O(
 Let $a_1, \dots, a_n$ be keys and let $b_1 \le b_2 \le \dots \le b_n$ be the same keys in sorted order. For $1 \le k \le n$, the key $b_k$ is the **order statistic** of rank $k$, or the $k$-th smallest key. The minimum has rank 1, the maximum has rank $n$, and the lower median has rank $\lceil n/2 \rceil$. The selection problem asks for $b_k$, given the keys and $k$.
 :::
 
+::: lean def:srt-order-statistic
+:::
+
 ## Minimum and maximum
 
 A scan that keeps the smallest key so far finds the minimum with $n - 1$ comparisons. No comparison method can do better. Each key except the minimum must lose a comparison, since otherwise the method cannot tell it from the minimum, and each comparison has only one loser. To find both the minimum and the maximum, two scans make $2n - 3$ comparisons. Taking the keys in pairs does better: compare the two keys of a pair, then the smaller one with the minimum so far and the larger one with the maximum so far.
@@ -33,7 +36,7 @@ func MinMax(a []int) (lo, hi, c int) {
 }
 ```
 
-::: proposition prop:srt-min-max (Minimum and maximum)
+::: proposition prop:srt-min-max (Minimum and maximum) {lean="none: the lower bound is an adversary argument on the comparisons of an algorithm, and this library has no model of such algorithms yet"}
 The minimum and the maximum of $n \ge 2$ keys can be found together with $\lceil 3n/2 \rceil - 2$ comparisons, and no comparison method does it with fewer in the worst case.
 :::
 
@@ -87,7 +90,7 @@ func RandomizedSelect(a []int, k int, rnd *rand.Rand) (int, int) {
 }
 ```
 
-::: theorem thm:srt-randomized-select (Randomized selection is linear on average)
+::: theorem thm:srt-randomized-select (Randomized selection is linear on average) {lean="none: the proof needs a bound on the expected cost of a recursion with a random pivot, and it is long"}
 For every input of $n$ keys and every rank $k$, @alg:srt-randomized-select makes fewer than $8n$ comparisons in expectation.
 :::
 
@@ -166,7 +169,7 @@ In @fig:srt-median-of-medians the groups stand as columns, each column sorted wi
 Forty-five keys in nine groups of five. Each column is a sorted group, and the columns are in the order of their medians, which form the middle row. The median of medians $x$ is in the middle. The keys of the lower left block are at most $x$, and the keys of the upper right block are at least $x$.
 :::
 
-::: theorem thm:srt-linear-select (Selection in linear time)
+::: theorem thm:srt-linear-select (Selection in linear time) {lean="none: this library has not stated the median of medians algorithm as a program with a count of its comparisons"}
 @alg:srt-select returns the key of rank $k$, and it makes $O(n)$ comparisons in the worst case.
 :::
 

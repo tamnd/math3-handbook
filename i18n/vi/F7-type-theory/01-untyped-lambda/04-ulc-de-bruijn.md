@@ -1,7 +1,7 @@
 ---
 title: Chỉ số de Bruijn
 source: content/F7-type-theory/01-untyped-lambda/04-ulc-de-bruijn.md
-source_hash: "2ee00990"
+source_hash: "0f19c458"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Các hạng thức có chỉ số được định nghĩa bởi các quy tắc s
 3. $\ulcorner \lambda x.M \urcorner_\Gamma = \lambda.\ulcorner M \urcorner_{\Gamma, x}$.
 
 Phép dịch của $M$ là $\ulcorner M \urcorner = \ulcorner M \urcorner_{\varnothing}$, với danh sách rỗng. Số thay cho một lần xuất hiện ràng buộc là **chỉ số de Bruijn** của nó: số nút $\lambda$ nằm ngặt giữa lần xuất hiện đó và toán tử ràng buộc của nó.
+:::
+
+::: lean def:ulc-de-bruijn
 :::
 
 Danh sách $\Gamma$ chứa tên của các nút $\lambda$ phía trên vị trí hiện tại, nút gần nhất ở cuối. Một biến tự do giữ tên của nó. Các chỉ số bắt đầu từ $0$, như các chỉ số của Lean. Chính de Bruijn bắt đầu từ $1$ [@debruijn1972]. Ví dụ,
@@ -53,6 +56,9 @@ Bước β trên chỉ số là
 $$ (\lambda.M)\, N \;\to\; \mathrm{shift}^{-1}_0\big(M[0 := \mathrm{shift}^1_0(N)]\big). $$ {#eq:ulc-beta-indices}
 :::
 
+::: lean def:ulc-shift
+:::
+
 Dưới $\lambda$ ngưỡng tăng thêm $1$, vì các chỉ số nhỏ hơn nó giờ trỏ tới các toán tử ràng buộc bên trong hạng thức. Trong phép thế, chỉ số của biến bị thay tăng thêm $1$ dưới mỗi $\lambda$, và $N$ được dịch chuyển $1$ để các chỉ số tự do của nó vẫn trỏ ra ngoài. Trong @eq:ulc-beta-indices, $\lambda$ biến mất, nên các chỉ số của thân trỏ vượt qua nó giảm đi $1$; đối số được dịch chuyển lên trước để việc giảm này giữ nó như cũ. Thuật toán sau đây là ba định nghĩa này; @alg:ulc-parse đưa ra phép dịch.
 
 ::: algorithm alg:ulc-subst (Dịch chuyển và thế trên chỉ số)
@@ -60,6 +66,9 @@ Dưới $\lambda$ ngưỡng tăng thêm $1$, vì các chỉ số nhỏ hơn nó 
 2. dịch chuyển: duyệt cây của $M$; tại một chỉ số $i \ge c$ viết $i + d$; dưới một $\lambda$ đi tiếp với $c + 1$
 3. thế: duyệt cây của $M$; tại chỉ số $j$ viết $N$; dưới một $\lambda$ đi tiếp với $j + 1$ và $\mathrm{shift}^1_0(N)$
 4. β: với $(\lambda.M) N$, trả về $\mathrm{shift}^{-1}_0(M[0 := \mathrm{shift}^1_0(N)])$
+:::
+
+::: lean alg:ulc-subst
 :::
 
 ```go file=examples/F7/ulc/subst.go region=shift
@@ -124,11 +133,14 @@ Với mỗi hạng thức $M$ có chỉ số và mỗi $c \ge 0$:
 Bằng quy nạp theo $M$, cho mọi $c$ cùng lúc, vì ngưỡng thay đổi dưới $\lambda$. Với một chỉ số $i$: ở phần 1, $i + 0 = i$. Ở phần 2, nếu $i \ge c$ thì $i + e \ge c$, nên cả hai vế là $i + e + d$; nếu $i < c$, cả hai vế là $i$. Ở phần 3, nếu $i \ge c$ thì $i + 1 \ge c$, và kết quả là $i + 1 - 1 = i$; nếu $i < c$, không phép dịch chuyển nào thay đổi $i$. Một biến không bị phép dịch chuyển nào thay đổi. Với $\lambda.M$ và $M N$, giả thiết quy nạp, với ngưỡng $c + 1$ dưới $\lambda$, cho kết quả.
 :::
 
+::: lean prop:ulc-shift
+:::
+
 ## Trở lại với tên
 
 Để in ra một hạng thức có chỉ số, mỗi $\lambda$ lại cần một tên. Gói giữ tên mà mỗi $\lambda$ từng có, như một gợi ý. Phép dịch đi và dịch về là một thuật toán.
 
-::: algorithm alg:ulc-parse (Phân tích, dịch và in ra)
+::: algorithm alg:ulc-parse (Phân tích, dịch và in ra) {lean="none: thuật toán đọc và in các chuỗi, và Lean chưa có bộ phân tích cú pháp hay bộ in cho các hạng thức"}
 1. đầu vào: một hạng thức có tên $M$ dưới dạng một xâu
 2. phân tích $M$ thành cây của nó, với các quy ước về dấu ngoặc của @sec:ulc-terms
 3. dịch cây sang chỉ số theo @def:ulc-de-bruijn, giữ danh sách $\Gamma$ các tên của các nút $\lambda$ phía trên vị trí hiện tại
@@ -218,7 +230,7 @@ func outside(m *Term, d int, env []string) map[string]bool {
 
 Phép thử `TestRoundTrip` kiểm tra, trên hai mươi hạng thức của @sec:ulc-strategies, rằng một hạng thức đã in ra được đọc lại thành chính nó và rằng phép dịch sang tên rồi dịch về cho cùng hạng thức có chỉ số.
 
-::: theorem thm:ulc-de-bruijn (Tên và chỉ số)
+::: theorem thm:ulc-de-bruijn (Tên và chỉ số) {lean="none: chỉ phần 1 là trong tầm tay; phần 2, rằng phép thế giao hoán với phép dịch de Bruijn, cần một chứng minh dài trên hai cú pháp"}
 1. Với các hạng thức có tên $M$ và $N$, $M =_\alpha N$ khi và chỉ khi $\ulcorner M \urcorner = \ulcorner N \urcorner$.
 2. Phép thế giao hoán với phép dịch: với các hạng thức có tên $M$, $N$ và một biến $x$,
 $$ \ulcorner M[x := N] \urcorner = \mathrm{shift}^{-1}_0\big(\ulcorner M \urcorner_{x}[0 := \mathrm{shift}^1_0(\ulcorner N \urcorner)]\big). $$

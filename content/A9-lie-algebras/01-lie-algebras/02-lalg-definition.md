@@ -13,6 +13,9 @@ A **Lie algebra over a field** $k$ is a vector space $L$ over $k$ with a bilinea
 2. $[x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0$.
 :::
 
+::: lean def:lalg-lie-algebra
+:::
+
 Rule 2 is the Jacobi identity. We say Lie algebra for short, and its dimension is finite unless we say otherwise. Rule 1 gives anticommutativity: expand $[x + y, x + y] = 0$ to get $[y, x] = -[x, y]$. If the characteristic of $k$ is not $2$, the converse holds, since $[x, x] = -[x, x]$ gives $[x, x] = 0$. With anticommutativity, the Jacobi identity takes the form
 $$ [x, [y, z]] = [[x, y], z] + [y, [x, z]] . $$ {#eq:lalg-jacobi-leibniz}
 So the map $z \mapsto [x, z]$ obeys a product rule. Section 1.6 calls such maps [[lie-derivation>|derivations]].
@@ -27,6 +30,9 @@ $\mathbb{R}^3$ with the cross product is a real Lie algebra, by @prop:cross-rule
 A Lie algebra $L$ is an **abelian Lie algebra** if $[x, y] = 0$ for all $x, y \in L$.
 :::
 
+::: lean def:lalg-abelian
+:::
+
 Every Lie algebra of dimension $1$ is abelian, since $[ax, bx] = ab[x, x] = 0$.
 
 ## Structure constants
@@ -35,9 +41,12 @@ Every Lie algebra of dimension $1$ is abelian, since $[ax, bx] = ab[x, x] = 0$.
 Let $x_1, \dots, x_n$ be a basis of a Lie algebra $L$. The **structure constants** of $L$ in this basis are the scalars $c_{ij}^{k}$ with $[x_i, x_j] = \sum_{k=1}^{n} c_{ij}^{k} x_k$ for $1 \le i, j \le n$.
 :::
 
+::: lean def:lalg-structure-constants
+:::
+
 By bilinearity the constants fix the bracket. Rule 1 gives $c_{ii}^{k} = 0$ and $c_{ji}^{k} = -c_{ij}^{k}$, and rule 2 is a system of equations of degree $2$ in them. The cross product has $c_{12}^{3} = c_{23}^{1} = c_{31}^{2} = 1$, the negatives for the swapped pairs, and $0$ for the rest.
 
-::: proposition prop:lalg-jacobi-basis (The Jacobi identity on a basis)
+::: proposition prop:lalg-jacobi-basis (The Jacobi identity on a basis) {lean="none: a check on structure constants in a chosen basis; Mathlib has no structure constants for Lie algebras"}
 Let $L$ be a vector space with basis $x_1, \dots, x_n$, and with a bilinear map $[\,\cdot\,, \cdot\,]$ such that $[x, x] = 0$ for all $x \in L$. If the Jacobi identity holds for $x_i$, $x_j$, $x_k$ whenever $i < j < k$, then it holds for all $x, y, z \in L$, and $L$ is a Lie algebra. In particular, if $n \le 2$, then $L$ is a Lie algebra.
 :::
 
@@ -102,11 +111,14 @@ Let $A$ be an associative algebra over $k$. Then $A$ with the bracket $[a, b] = 
 The bracket is bilinear, and $[a, a] = 0$. The Jacobi identity is the expansion of Section 1.1, which uses only bilinearity and associativity. Last, $[a, b] = 0$ means $ab = ba$.
 :::
 
+::: lean prop:lalg-associative
+:::
+
 The Weyl algebra $A_1(k)$ of @def:lmod-weyl-algebra gives one of infinite dimension, with $[\partial, X] = 1$ by @eq:lmod-weyl. A subspace closed under $ab - ba$ is a Lie algebra too, even when it is not closed under $ab$, as the matrices of trace $0$ show.
 
 ## Dimension two
 
-::: proposition prop:lalg-dim-two (The Lie algebras of dimension 2)
+::: proposition prop:lalg-dim-two (The Lie algebras of dimension 2) {lean="none: a classification up to isomorphism; Mathlib has no classification of Lie algebras of small dimension"}
 Let $L$ be a Lie algebra of dimension $2$ over $k$. Either $L$ is abelian, or $L$ has a basis $x, y$ with $[x, y] = y$. Two Lie algebras of the second kind are [[lie-algebra-homomorphism>|isomorphic]], and neither is isomorphic to the abelian one.
 :::
 

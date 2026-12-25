@@ -55,8 +55,14 @@ Run `univ -hurkens 20000 -every 1000`. Report the size of the term at the start 
 Check `example : (∀ p : Prop, p → p) = (∀ p : Prop, p → p) := rfl` and `#check (∀ α : Type, α → α)` in Lean. Explain why the first statement is an equation between terms of `Prop`, and why the type in the second is not in `Type`.
 :::
 
+::: lean exr:univ-lean-prop
+:::
+
 ::: exercise exr:univ-lean-lift {level=2 lean=true}
 In Lean, `example (α : Type) : Type 1 := α` fails. Repair it with `ULift`, and prove `∀ (p : Prop) (h₁ h₂ : p), h₁ = h₂` once with `proof_irrel` and once with `rfl`.
+:::
+
+::: lean exr:univ-lean-lift
 :::
 
 ::: exercise exr:univ-imax-prop-proof {level=3}

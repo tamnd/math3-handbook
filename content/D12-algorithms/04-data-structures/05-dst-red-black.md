@@ -18,6 +18,9 @@ A **red-black tree** is a binary search tree in which each inner node is red or 
 This number, with $x$ not counted and the nil leaf counted, is the [black height]{.idx} $\mathrm{bh}(x)$.
 :::
 
+::: lean def:dst-red-black
+:::
+
 @fig:dst-red-black shows a red-black tree with 10 inner nodes. Each path from the root down to a nil leaf meets 3 black nodes, counting the root and the nil leaf, so $\mathrm{bh}(\text{root}) = 2$. Rule 2 lets red nodes stretch some paths, but by rule 3 a longest path is at most twice as long as a shortest one.
 
 ::: theorem thm:dst-red-black-height (Height of a red-black tree)
@@ -26,6 +29,9 @@ A red-black tree with $n$ inner nodes has a height of at most $2 \log_2(n + 1)$.
 
 ::: proof
 The subtree under each node $x$ has at least $2^{\mathrm{bh}(x)} - 1$ inner nodes, by induction on the height of $x$ (@exr:dst-red-black-height). Let the height be $H$, and take a path from the root down through $H$ edges to an inner node and on to one of its nil leaves. Below the root it has $H + 1$ nodes, the last of them black. By rule 2 no two red nodes are next to each other, so at least half of these $H + 1$ nodes are black. So $\mathrm{bh}(\text{root}) \ge H/2$, and $n \ge 2^{H/2} - 1$. Then $H \le 2 \log_2(n + 1)$.
+:::
+
+::: lean thm:dst-red-black-height
 :::
 
 An insertion adds a red node, which keeps rule 3. If its parent is red, rule 2 fails. The repair recolours nodes on the path up to the root and makes at most two rotations. A deletion makes at most three rotations [@cormen2022, Chapter 13]. Both cost $O(\log n)$ steps by @thm:dst-red-black-height. So a red-black tree changes fewer links per update than an AVL tree, which can rotate at each level on a deletion. Its height bound $2 \log_2(n + 1)$ is weaker than the bound $1.45 \log_2(n + 2)$ of @thm:dst-avl-height, so its searches can be a little longer.

@@ -12,10 +12,16 @@ $$ \mathbf{Y} = X\boldsymbol{\beta} + \boldsymbol{\varepsilon} , \qquad E\boldsy
 where $\boldsymbol{\beta} \in \mathbb{R}^p$ and $\sigma^2 > 0$ are unknown parameters. The model has normal errors when in addition $\boldsymbol{\varepsilon} \sim \mathcal{N}_n(\mathbf{0}, \sigma^2 I_n)$.
 :::
 
+::: lean def:ols-linear-model
+:::
+
 The condition $\operatorname{Cov}\boldsymbol{\varepsilon} = \sigma^2 I_n$ is the matrix form of "equal variances and no correlation" (see [[covariance-matrix|covariance matrix]]). Row $i$ of the model reads $Y_i = \mathbf{x}_i^{\mathsf T}\boldsymbol{\beta} + \varepsilon_i$, where $\mathbf{x}_i^{\mathsf T}$ is row $i$ of $X$. So the mean of $Y_i$ is a linear combination of the numbers in row $i$, with the same weights $\beta_1, \dots, \beta_p$ for every row.
 
 ::: definition def:ols-design-matrix (Design matrix)
 The matrix $X$ of @def:ols-linear-model is the **design matrix**. Its columns are the regressors, and its rows $\mathbf{x}_1^{\mathsf T}, \dots, \mathbf{x}_n^{\mathsf T}$ describe the $n$ observations. A column of ones is the intercept column, and its coefficient is the intercept.
+:::
+
+::: lean def:ols-design-matrix
 :::
 
 For the simple model of @sec:ols-line, $p = 2$, and the design matrix has the rows $(1, x_i)$. The condition $\operatorname{rank} X = p$ then says that the $x_i$ are not all equal. In general it says that no column is a combination of the others. Without it, two different vectors $\boldsymbol{\beta}$ give the same mean $X\boldsymbol{\beta}$, and the data cannot tell them apart.

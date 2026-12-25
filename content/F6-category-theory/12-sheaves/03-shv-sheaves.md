@@ -17,6 +17,9 @@ A presheaf $F$ on a space $X$ is a **sheaf** when for each open set $U$ and each
 The second condition is the **gluing axiom**. The sheaves on $X$ form the full subcategory $\mathsf{Sh}(X)$ of $\mathsf{PSh}(X)$. A sheaf of abelian groups is a presheaf of abelian groups that is a sheaf of sets.
 :::
 
+::: lean def:shv-sheaf
+:::
+
 Locality makes the section $s$ of the gluing axiom unique. The empty set has the empty cover, with $I = \varnothing$. It has exactly one family, the empty one, which is compatible. So locality says that $F(\varnothing)$ has at most one element, and gluing says that it has at least one. A sheaf has a one-point set $F(\varnothing)$.
 
 A cover that contains $U$ itself imposes no condition. If $U_k = U$, then $s|_{U_k} = s$, so locality holds. A compatible family glues to $s = s_k$, since $s_k|_{U_i} = s_k|_{U_k \cap U_i} = s_i|_{U_k \cap U_i} = s_i$.
@@ -32,6 +35,9 @@ A presheaf $F$ on $X$ is a sheaf exactly when, for each cover of each open set, 
 
 ::: proof
 By @eq:shv-restriction, $p(e(s))_{ij} = (s|_{U_i})|_{U_i \cap U_j} = s|_{U_i \cap U_j} = q(e(s))_{ij}$, so $p \circ e = q \circ e$. By @prop:lim-set, an equalizer of $p$ and $q$ in $\mathsf{Set}$ is the inclusion of the set of the families $t$ with $p(t) = q(t)$, the compatible families. So $e$ is an equalizer exactly when it is a bijection onto this set. It is injective exactly when locality holds for the cover, and its image is the set of the compatible families exactly when gluing holds.
+:::
+
+::: lean thm:shv-equalizer
 :::
 
 @fig:shv-equalizer draws the equalizer, and tests it for one cover on the span space.
@@ -52,6 +58,9 @@ Let $X$ and $Y$ be spaces. The presheaf $C(-, Y)$ of continuous maps on $X$ is a
 Two maps on $U$ that agree on each $U_i$ agree at each point of $U$, so locality holds. For a compatible family of continuous maps $s_i \colon U_i \to Y$, let $s(x) = s_i(x)$ for any $i$ with $x \in U_i$. Compatibility makes this independent of $i$. For an open set $W \subseteq Y$, the preimage $s^{-1}(W)$ is the union of the open sets $s_i^{-1}(W)$, so $s$ is continuous (@def:mcont-continuous). If each $s_i$ is a section of $p$, then $p(s(x)) = p(s_i(x)) = x$, so $s$ is a section. If each $s_i$ is differentiable, then $s$ agrees with $s_i$ on the open set $U_i$ around $x$, so $s$ is differentiable at $x$ with $s'(x) = s_i'(x)$.
 :::
 
+::: lean prop:shv-continuous
+:::
+
 The presheaf $O$ of open subsets is isomorphic to $C(-, S)$, so it is a sheaf. The same proof works for each class of functions that is cut out by a local condition: smooth functions, holomorphic functions on open sets of $\mathbb{C}$, and solutions of a differential equation.
 
 ::: example ex:shv-non-sheaves (Presheaves that are not sheaves)
@@ -62,7 +71,7 @@ The presheaf $O$ of open subsets is isomorphic to $C(-, S)$, so it is a sheaf. T
 
 If $P_A(\varnothing)$ were $A$ with $|A| \ne 1$, the empty cover by itself would make $P_A$ fail to be a sheaf. Whether $P_A$ is a sheaf with a point at $\varnothing$ depends on the connected open sets.
 
-::: proposition prop:shv-constant-connected (When the constant presheaf is a sheaf)
+::: proposition prop:shv-constant-connected (When the constant presheaf is a sheaf) {lean="none: the gluing of compatible constant families over a connected open set by a clopen argument and the converse with two disjoint open sets, with the constant presheaf as a functor on open sets, take over 150 lines"}
 Let $|A| \ge 2$. The constant presheaf $P_A$ on $X$ is a sheaf exactly when each nonempty open set of $X$ is [[top-connected-space|connected]].
 :::
 
@@ -74,7 +83,7 @@ Suppose that each nonempty open set is connected, and let $(a_i)$ be a compatibl
 
 On a discrete space the sheaf condition reduces everything to the points.
 
-::: proposition prop:shv-discrete (Sheaves on a discrete space)
+::: proposition prop:shv-discrete (Sheaves on a discrete space) {lean="none: the equivalence between sheaves on a discrete space and families of sets, with the product formula from unique gluing, is long"}
 Let $X$ be a discrete space. Restriction to the one-point sets gives an equivalence from $\mathsf{Sh}(X)$ to the category $\mathsf{Set}^X$ of the families of sets $(A_x)_{x \in X}$, and a sheaf has $F(U) \cong \prod_{x \in U} F(\{x\})$.
 :::
 
@@ -84,7 +93,7 @@ Cover $U$ by its points. Distinct points have empty intersections, and $F(\varno
 
 On the Sierpiński space, the point $0$ lies only in the open set $S$, so each cover of $S$ contains $S$. Each cover of $\{1\}$ contains $\{1\}$. A cover that contains the whole set imposes no condition, so only the empty cover of $\varnothing$ counts.
 
-::: proposition prop:shv-sierpinski (Sheaves on the Sierpiński space)
+::: proposition prop:shv-sierpinski (Sheaves on the Sierpiński space) {lean="none: the sheaf condition on the Sierpiński space and the equivalence with the category of arrows between sets are long"}
 A presheaf $F$ on the Sierpiński space $S$ is a sheaf exactly when $F(\varnothing)$ is a point. So a sheaf on $S$ is a map of sets $F(S) \to F(\{1\})$, and $\mathsf{Sh}(S)$ is equivalent to the category of the maps of sets, with commutative squares as morphisms.
 :::
 
@@ -92,7 +101,7 @@ The program confirms this. It lists the $36$ presheaves on $S$ whose sets have $
 
 On a finite space, each point $x$ has the smallest open set $U_x$, and each open set $U$ is covered by the sets $U_x$ with $x \in U$. The sheaf condition for this cover already fixes $F(U)$.
 
-::: proposition prop:shv-finite (Sheaves on a finite space)
+::: proposition prop:shv-finite (Sheaves on a finite space) {lean="none: sheaves on a finite space are functors on the least open sets of the points, and both directions and the extension are long"}
 Let $X$ be a finite space and $F$ a sheaf on $X$. For each open set $U$, the map $s \mapsto (s|_{U_x})_{x \in U}$ is a bijection from $F(U)$ onto the set of the families $(s_x)_{x \in U}$ with $s_x \in F(U_x)$ and $s_x|_{U_y} = s_y$ for all $y \in U_x$. Each functor on the sets $U_x$ with their inclusions extends in this way to a sheaf.
 :::
 
@@ -117,6 +126,9 @@ On a finite space a program can test every cover. The function `Covers` lists th
 4. | list the compatible families, choosing $s_i \in F(U_i)$ to agree with $s_1, \dots, s_{i-1}$ on the overlaps
 5. | if there are more compatible families than sections, report that gluing fails
 6. report that $F$ is a sheaf
+:::
+
+::: lean alg:shv-check
 :::
 
 ```go file=examples/F6/sheaf/sheaf.go region=check

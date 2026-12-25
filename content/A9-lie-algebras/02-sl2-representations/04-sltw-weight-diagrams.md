@@ -6,7 +6,7 @@ title: Weight diagrams
 
 Let $V$ be a module of finite dimension over $\mathfrak{sl}_2$. For $\lambda \in \mathbb{C}$ let $n_\lambda$ be the multiplicity of $\lambda$ as a root of the characteristic polynomial of $h$ on $V$, with $n_\lambda = 0$ if $\lambda$ is not a root. When $h$ is [[diagonalizable|diagonalizable]] on $V$, $n_\lambda = \dim V_\lambda$. This is the case when $V$ is a direct sum of irreducible modules, by the bases of @thm:sltw-classification. Section 2.7 shows that every $V$ is such a sum, so in the end the two numbers always agree.
 
-::: proposition prop:sltw-symmetric (Weights are integers, symmetric and unimodal)
+::: proposition prop:sltw-symmetric (Weights are integers, symmetric and unimodal) {lean="none: needs the classification of the modules of sl2 of finite dimension, which Mathlib does not have"}
 Let $V$ be a module of finite dimension over $\mathfrak{sl}_2(\mathbb{C})$. Then $n_\lambda = 0$ unless $\lambda$ is an integer. For all integers $\lambda$, $n_{-\lambda} = n_\lambda$, and $n_\lambda \ge n_{\lambda + 2}$ if $\lambda \ge -1$.
 :::
 
@@ -26,6 +26,9 @@ So along the even weights the multiplicities rise up to the weight $0$ and then 
 The [weight diagram]{.idx} of a module $V$ of finite dimension over $\mathfrak{sl}_2$ is the row of integers with $n_\lambda$ dots stacked over each integer $\lambda$.
 :::
 
+::: lean def:sltw-weight-diagram
+:::
+
 @fig:sltw-weight-diagram shows an example. Suppose that $V$ is a direct sum of irreducible modules, and let $a_m$ be the number of summands isomorphic to $V(m)$. Then @eq:sltw-count-strings with one $j$ for each summand gives $n_m = a_m + a_{m+2} + a_{m+4} + \dots$ for $m \ge 0$, so
 $$ a_m = n_m - n_{m+2} \qquad (m \ge 0) . $$ {#eq:sltw-multiplicity}
 In particular the numbers $a_m$ depend only on $V$, not on the way in which it was written as a sum.
@@ -34,7 +37,7 @@ In particular the numbers $a_m$ depend only on $V$, not on the way in which it w
 The weight diagram of a module of dimension $14$. The multiplicities for the weights from $-4$ to $4$ are $1, 0, 3, 1, 4, 1, 3, 0, 1$. The filled dots over $0$ and $1$ are the ones that @cor:sltw-count counts.
 :::
 
-::: corollary cor:sltw-count (The number of summands)
+::: corollary cor:sltw-count (The number of summands) {lean="none: needs the decomposition of a module of sl2 into irreducible parts, which Mathlib does not have"}
 Let the module $V$ of finite dimension over $\mathfrak{sl}_2(\mathbb{C})$ be a direct sum of irreducible modules. The number of summands is $\dim V_0 + \dim V_1$.
 :::
 

@@ -10,6 +10,9 @@ $$ A_0(j) = j + 1, \qquad A_k(j) = A_{k-1}^{(j+1)}(j) \quad (k \geq 1) , $$
 where $f^{(i)}$ is $f$ applied $i$ times, and $f^{(0)}$ is the identity.
 :::
 
+::: lean def:dsu-ackermann
+:::
+
 So $A_k$ applies $A_{k-1}$ to $j$ exactly $j + 1$ times. The level $k$ tells how often the iteration is nested. This form is the one of [@cormen2022, Section 19.4]. Other books use other forms with the same growth, and @sec:dsu-lean shows the form of Mathlib.
 
 ::: proposition prop:dsu-ackermann-values (Values of Ackermann's function)
@@ -31,6 +34,9 @@ For property 3, $A_0^{(i)}(j) = j + i$, so $A_1(j) = j + (j + 1) = 2j + 1$. By i
 For property 4, $A_3(1) = A_2(A_2(1)) = A_2(7) = 2^8 \cdot 8 - 1 = 2047$. Then $A_4(1) = A_3(A_3(1)) = A_3(2047)$. By property 2, this is at least $A_2(2047) = 2^{2048} \cdot 2048 - 1 > 2^{2048}$.
 :::
 
+::: lean prop:dsu-ackermann-values
+:::
+
 The bound for $A_4(1)$ is weak. $A_3(2047)$ applies $A_2$ to 2047 exactly 2048 times, and each application roughly takes 2 to the power of the number. So $A_4(1)$ is a tower of about 2048 twos. @fig:dsu-ackermann measures the values on the scale of the iterated logarithm, which counts the height of a tower. The values of $A_0$, $A_1$ and $A_2$ stay near the bottom. $A_3(j)$ climbs about one step for each step of $j$, and $A_4(1)$ is far above the figure.
 
 ::: figure fig:dsu-ackermann {fig=d12-dsu-ackermann width=0.9}
@@ -44,6 +50,9 @@ For an integer $n \geq 1$, the **inverse Ackermann function** is
 $$ \alpha(n) = \min \{ k \geq 0 : A_k(1) \geq n \} . $$
 :::
 
+::: lean def:dsu-inverse-ackermann
+:::
+
 The values $A_k(1)$ are 2, 3, 7, 2047 for $k = 0, 1, 2, 3$, and $A_4(1)$ is more than $2^{2048}$. So $\alpha(n) = 0$ for $n \le 2$, $\alpha(3) = 1$, $\alpha(n) = 2$ for $4 \le n \le 7$, and $\alpha(n) = 3$ for $8 \le n \le 2047$. The function $\alpha$ does not decrease, and it is not bounded: for each $k$, $\alpha(A_k(1) + 1) > k$.
 
 ::: proposition prop:dsu-alpha-small (The inverse is small)
@@ -52,6 +61,9 @@ $\alpha(n) \le 4$ for all $n \le 2^{2048}$. In particular, $\alpha(n) \le 4$ for
 
 ::: proof
 $A_4(1) > 2^{2048}$ by @prop:dsu-ackermann-values, so $k = 4$ lies in the set of @def:dsu-inverse-ackermann for each $n \le 2^{2048}$. And $10^{616} < 2^{2048}$, since $2^{2048}$ has 617 decimal digits.
+:::
+
+::: lean prop:dsu-alpha-small
 :::
 
 A computer with $10^{80}$ bits could not hold more than $10^{80}$ elements, so in each real use $\alpha(n) \le 4$. The function grows slower than $\log^{*}$. For $n \geq 2$, $\alpha(n) \le \log^{*} n + 1$, since $A_k(1) \geq t(k - 1)$ for $k \geq 2$ (@exr:dsu-alpha-small).

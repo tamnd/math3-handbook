@@ -22,6 +22,9 @@ The classes of $[0, 1)$ modulo the rationals. The first three rows show some poi
 A **Vitali set** is a set $V \subseteq [0, 1)$ that contains exactly one point of each class: for each $x \in [0, 1)$ there is exactly one $v \in V$ with $x - v \in \mathbb{Q}$.
 :::
 
+::: lean def:ps-vitali-set
+:::
+
 To get a Vitali set, we choose one point from each of the uncountably many classes at once. The axiom of choice says that such a choice exists. Nobody can write down a Vitali set point by point, and this is a sign of its strange nature.
 
 ## The theorem

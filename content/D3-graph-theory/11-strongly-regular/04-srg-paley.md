@@ -18,6 +18,9 @@ Let $p$ be an odd prime. Then:
 3. Pair each $x$ in $1, \dots, p - 1$ with $-x$. Then $(p - 1)! \equiv (-1)^{(p - 1)/2}\, m^2$ with $m = ((p - 1)/2)!$. The exponent $(p - 1)/2$ is even. Wilson's theorem (@exr:pc-wilson) gives $(p - 1)! \equiv -1$, so $-1 \equiv m^2$.
 :::
 
+::: lean prop:srg-squares-mod-p
+:::
+
 For $p = 13$ the squares are $1, 4, 9, 3, 12, 10$, the squares of $1, \dots, 6$. For $p \equiv 3 \pmod 4$, $-1$ is not a square (@exr:srg-minus-one).
 
 ::: definition def:srg-paley-graph (Paley graph)
@@ -41,7 +44,10 @@ Let $t$ be a non-square modulo $p$. The map $x \mapsto tx$ is an isomorphism fro
 The map is one to one, since $t$ has an inverse. For $x \ne y$, $tx - ty = t(x - y)$ is a non-square exactly when $x - y$ is a square, by @prop:srg-squares-mod-p. So adjacent vertices go to nonadjacent ones, and nonadjacent ones to adjacent ones.
 :::
 
-::: theorem thm:srg-paley (Paley graphs are strongly regular)
+::: lean prop:srg-paley-self-complementary
+:::
+
+::: theorem thm:srg-paley (Paley graphs are strongly regular) {lean="none: needs quadratic character sums over ZMod p; the proof is long"}
 Let $p$ be a prime with $p \equiv 1 \pmod 4$. The Paley graph $P(p)$ is a conference graph, with the parameters
 $$ \Big(p, \ \frac{p - 1}{2}, \ \frac{p - 5}{4}, \ \frac{p - 1}{4}\Big) . $$
 :::

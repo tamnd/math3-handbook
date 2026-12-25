@@ -20,7 +20,7 @@ A [Motzkin path]{.idx} of length $n$ uses the steps $U = (1, 1)$, $D = (1, -1)$ 
 The 9 Motzkin paths of length 4. The steps $U$ and $D$ are coloured in one colour and the level steps $H$ in another. Deleting the level steps leaves a Dyck path. It is the empty path in one case and the path of semilength 1 in six cases, and the last two give the two paths of semilength 2.
 :::
 
-::: proposition prop:smb-motzkin (Motzkin numbers)
+::: proposition prop:smb-motzkin (Motzkin numbers) {lean="none: needs the class of Motzkin trees and the square root series"}
 The series $M(x) = \sum_n M_n x^n$ satisfies $M = 1 + x M + x^2 M^2$, so
 $$ M(x) = \frac{1 - x - \sqrt{1 - 2x - 3x^2}}{2x^2} , \qquad M_n = \sum_{k \ge 0} \binom{n}{2k} C_k . $$ {#eq:smb-motzkin}
 The first values are $1, 1, 2, 4, 9, 21, 51, 127, 323, 835$.

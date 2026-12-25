@@ -18,6 +18,9 @@ $$ \sum_{i=1}^n w_i \big( z_i - x_i^T b \big)^2 , \qquad \text{that is} \qquad \
 By @eq:clf-gradient, the Newton step is $\beta^+ = \beta + (X^T W X)^{-1} X^T (y - p)$. Since $W z = W X \beta + (y - p)$, we have $X^T W z = X^T W X \beta + X^T (y - p)$, and so $(X^T W X)^{-1} X^T W z = \beta^+$. The weighted sum of squares is a strictly convex quadratic in $b$, because $X^T W X$ is positive definite. Its minimizer solves the normal equations $X^T W X \, b = X^T W z$, which is $\beta^+$.
 :::
 
+::: lean thm:clf-irls-newton
+:::
+
 So Newton's method refits a weighted least squares problem at each step, with weights and working responses taken from the last fit. This is [[iteratively-reweighted-least-squares|iteratively reweighted least squares]] (IRLS). Chapter 2 used the same name in @def:linm-irls, where the weights come from the residuals. Here they come from the variance $p_i (1 - p_i)$ of $Y_i$.
 
 The Hessian $-X^T W X$ does not depend on $y$, so it equals its own expected value, the negative Fisher information. Newton's method is then the same as [[fisher-scoring|Fisher scoring]] (@prop:mle-fisher-scoring). The same holds for every exponential family in its natural parameter.
@@ -87,6 +90,9 @@ $$ S v = S_W v + m \, d \, (d^T v) = (1 + m \, d^T S_W^{-1} d) \, d , $$
 so $\gamma = 4 m \, v / (1 + m \, d^T S_W^{-1} d)$. Since $d^T S_W^{-1} d > 0$, the factor $c$ is positive.
 :::
 
+::: lean prop:clf-first-step
+:::
+
 So the first step is Fisher's direction of @sec:clf-lda with a least squares intercept. On the training tumours it raises $\ell$ from $-277.26$ to $-117.40$. Its intercept differs from the LDA threshold, but its rule calls each of the 569 tumours the same as LDA does, with 29 training errors and 9 test errors. The later steps turn the direction, and the maximum likelihood rule makes 24 training errors and 12 test errors (@sec:clf-logistic). A better fit to the training set does not promise a better test error.
 
 ## Separated classes and the ridge
@@ -103,6 +109,9 @@ $$ \operatorname{softmax}(\eta)_k = \frac{e^{\eta_k}}{\sum_{l=1}^K e^{\eta_l}} .
 The **multinomial logistic model** for classes $y_i \in \{1, \dots, K\}$ has coefficient vectors $\beta_1, \dots, \beta_K \in \mathbb{R}^q$, and says that the $Y_i$ are independent with $P(Y_i = k) = p_{ik} = \operatorname{softmax}(\eta_i)_k$, where $\eta_{ik} = x_i^T \beta_k$.
 :::
 
+::: lean def:clf-softmax
+:::
+
 Adding the same vector to every $\beta_k$ does not change the probabilities, so the model needs a constraint or a penalty. We use the penalty $\frac{\lambda}{2} \sum_k |\beta_k|^2$ on all coefficients, which picks one solution. For $K = 2$ with $\beta_1 = 0$, class 2 plays the role of $y = 1$ in the logistic model. The log-likelihood
 $$ \ell(\beta_1, \dots, \beta_K) = \sum_{i=1}^n \Big( \eta_{i y_i} - \log \sum_{l=1}^K e^{\eta_{il}} \Big) $$
 contains the [[log-sum-exp|log-sum-exp]] function of C4. With the penalty we maximize $\ell_\lambda = \ell - \frac{\lambda}{2} \sum_k |\beta_k|^2$, as in @eq:clf-ridge but with the intercepts penalized too.
@@ -111,6 +120,9 @@ contains the [[log-sum-exp|log-sum-exp]] function of C4. With the penalty we max
 The gradient of $\ell$ in $\beta_k$ is $\sum_i (\mathbf{1}\{y_i = k\} - p_{ik}) \, x_i$. The block $(k, l)$ of the Hessian is
 $$ \frac{\partial^2 \ell}{\partial \beta_k \, \partial \beta_l^T} = -\sum_{i=1}^n p_{ik} (\delta_{kl} - p_{il}) \, x_i x_i^T . $$
 The Hessian is negative semidefinite, so $\ell$ is concave.
+:::
+
+::: lean prop:clf-softmax-hessian
 :::
 
 The proof is @exr:clf-softmax-hessian. With the penalty, the Newton step solves a linear system with the matrix $H + \lambda I$, where $-H$ is this Hessian.

@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt hậu nghiệm"
 source: content/P2-statistics/07-bayesian-inference/04-conj-summaries.md
-source_hash: "acd1770a"
+source_hash: "3f479088"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Với hậu nghiệm $\operatorname{Beta}(16, 8)$ của Minh, kỳ vọng là $0
 Cho $0 < \alpha < 1$. Một tập $C(x) \subseteq \Theta$ là một **khoảng tin cậy Bayes** $1 - \alpha$ (hay tập tin cậy Bayes) nếu $P(\theta \in C(x) \mid x) = \int_{C(x)} \pi(\theta \mid x) \, d\theta \ge 1 - \alpha$. Với một tham số thực có hàm phân vị hậu nghiệm $Q(\cdot \mid x)$, khoảng đuôi bằng nhau là $[Q(\frac\alpha2 \mid x), Q(1 - \frac\alpha2 \mid x)]$.
 :::
 
+::: lean def:conj-credible
+:::
+
 Khoảng đuôi bằng nhau đặt xác suất $\frac\alpha2$ vào mỗi đuôi. Với các hậu nghiệm beta và gamma, các phân vị đến từ các hàm beta và gamma không đầy đủ, như trong gói `dist` của Chương 2.
 
 ::: example ex:conj-equal-tailed (Các khoảng đuôi bằng nhau)
@@ -28,6 +31,9 @@ Khoảng đuôi bằng nhau không phải là khoảng ngắn nhất khi hậu n
 
 ::: definition def:conj-hpd (Tập mật độ hậu nghiệm cao nhất)
 Một **khoảng mật độ hậu nghiệm cao nhất** $1 - \alpha$ (tập HPD) là một tập $C = \{\theta : \pi(\theta \mid x) \ge c\}$, trong đó $c$ là số lớn nhất sao cho $P(\theta \in C \mid x) \ge 1 - \alpha$.
+:::
+
+::: lean def:conj-hpd
 :::
 
 Mọi điểm bên trong một tập HPD có mật độ hậu nghiệm cao hơn mọi điểm bên ngoài nó. Với một hậu nghiệm liên tục, tập HPD có độ dài nhỏ nhất trong các tập có xác suất $1 - \alpha$ (@exr:conj-compute-hpd). Nếu mật độ chỉ có một đỉnh, tập HPD là một khoảng $[l, u]$ với $\pi(l \mid x) = \pi(u \mid x)$. Để tìm nó, hãy tìm khoảng ngắn nhất trong các khoảng có xác suất $1 - \alpha$.

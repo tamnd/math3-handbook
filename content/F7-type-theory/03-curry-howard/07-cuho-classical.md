@@ -10,8 +10,11 @@ Classically $\neg\neg A$ and $A$ are equivalent, but intuitionistically $\neg\ne
 
 ::: definition def:cuho-negative (Negative translation)
 The **negative translation** $A^{\mathrm{N}}$ of a formula $A$ is defined by induction on $A$:
-$$ p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedge B)^{\mathrm{N}} = A^{\mathrm{N}} \wedge B^{\mathrm{N}}, \qquad (A \to B)^{\mathrm{N}} = A^{\mathrm{N}} \to B^{\mathrm{N}}, \qquad (A \vee B)^{\mathrm{N}} = \neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}). $$
+$$ \begin{gathered} p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedge B)^{\mathrm{N}} = A^{\mathrm{N}} \wedge B^{\mathrm{N}}, \\ (A \to B)^{\mathrm{N}} = A^{\mathrm{N}} \to B^{\mathrm{N}}, \qquad (A \vee B)^{\mathrm{N}} = \neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}). \end{gathered} $$
 For a set $\Gamma$ of formulas, $\Gamma^{\mathrm{N}}$ is the set of the translations of its formulas.
+:::
+
+::: lean def:cuho-negative
 :::
 
 The translation keeps $\wedge$ and $\to$ and has no $\vee$ in its result. A disjunction becomes the statement that the two sides cannot both be refuted, which is the classical meaning of $\vee$ with no claim about which side holds. Since $\neg A$ is $A \to \bot$, $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Gödel and Gentzen found the translation independently in 1933 [@sorensen2006]. The package computes it:
@@ -35,7 +38,7 @@ func Negative(a *Prop) *Prop {
 ```
 
 The translation of the excluded middle $p \vee \neg p$ is $\neg(\neg\neg\neg p \wedge \neg\neg\neg\neg p)$, and the search of @sec:cuho-inhabitation finds the term
-$$ \lambda x_1{:}\neg\neg\neg p \wedge \neg\neg\neg\neg p.\operatorname{fst} x_1 (\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(\operatorname{snd} x_1 (\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))). $$
+$$ \begin{aligned} &\lambda x_1{:}\neg\neg\neg p \wedge \neg\neg\neg\neg p.\operatorname{fst} x_1 \\ &\quad (\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(\operatorname{snd} x_1 (\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))). \end{aligned} $$
 The translation of $\neg\neg p \to p$ is $\neg\neg\neg\neg p \to \neg\neg p$, with the term $\lambda x_1{:}\neg\neg\neg\neg p.\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(x_1(\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))$.
 
 The step that makes the translation work is a lemma about double negation. A formula $B$ is *stable* if $\vdash_{\mathrm{i}} \neg\neg B \to B$.
@@ -48,6 +51,9 @@ For every formula $A$, the translation $A^{\mathrm{N}}$ is stable.
 By induction on $A$. We use three facts with short terms: $\vdash_{\mathrm{i}} \neg\neg\neg C \to \neg C$, by $\lambda k.\lambda c.k(\lambda j.j\,c)$; $\vdash_{\mathrm{i}} \neg\neg(C \wedge D) \to \neg\neg C$, and the same for $D$; and $\vdash_{\mathrm{i}} \neg\neg(C \to D) \to C \to \neg\neg D$.
 
 For a variable, $p^{\mathrm{N}} = \neg\neg p$ is a negation, and every negation $\neg C$ is stable by the first fact, with $\neg\neg\neg\neg p \to \neg\neg p$ as the case $C = \neg p$. The translation of a disjunction is a negation too, so it is stable. For $\bot$, the term $\lambda k{:}\neg\neg\bot.k(\lambda x{:}\bot.x)$ has the type $\neg\neg\bot \to \bot$. For $A \wedge B$, from $\neg\neg(A^{\mathrm{N}} \wedge B^{\mathrm{N}})$ the second fact gives $\neg\neg A^{\mathrm{N}}$ and $\neg\neg B^{\mathrm{N}}$, and the induction hypothesis gives $A^{\mathrm{N}}$ and $B^{\mathrm{N}}$. For $A \to B$, from $\neg\neg(A^{\mathrm{N}} \to B^{\mathrm{N}})$ and $A^{\mathrm{N}}$ the third fact gives $\neg\neg B^{\mathrm{N}}$, and the induction hypothesis gives $B^{\mathrm{N}}$; then ${\to}\mathrm{I}$ gives the implication.
+:::
+
+::: lean lem:cuho-stable
 :::
 
 ::: proposition prop:cuho-double-negation (Double negation translation)
@@ -64,6 +70,9 @@ ${\vee}\mathrm{I}$: from $A^{\mathrm{N}}$, the term $\lambda k.\operatorname{fst
 ${\vee}\mathrm{E}$: we have $\neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}})$, and $C^{\mathrm{N}}$ from $\Gamma^{\mathrm{N}}$ with $A^{\mathrm{N}}$ and with $B^{\mathrm{N}}$. By @lem:cuho-stable it is enough to derive $\neg\neg C^{\mathrm{N}}$. Assume $\neg C^{\mathrm{N}}$. Then $\neg A^{\mathrm{N}}$, since from $A^{\mathrm{N}}$ we get $C^{\mathrm{N}}$ and so $\bot$; in the same way $\neg B^{\mathrm{N}}$; and the pair of the two contradicts the first premise. So ${\to}\mathrm{I}$ gives $\neg\neg C^{\mathrm{N}}$.
 
 RAA: we have $\bot$ from $\Gamma$ with $\neg A$, so by the induction hypothesis $\bot$ from $\Gamma^{\mathrm{N}}$ with $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Then ${\to}\mathrm{I}$ gives $\neg\neg A^{\mathrm{N}}$, and @lem:cuho-stable gives $A^{\mathrm{N}}$.
+:::
+
+::: lean prop:cuho-double-negation
 :::
 
 The proposition embeds classical logic into intuitionistic logic: a classical theorem $A$ becomes the intuitionistic theorem $A^{\mathrm{N}}$, and nothing is lost. One consequence: if classical logic proved $\bot$, then intuitionistic logic would prove $\bot^{\mathrm{N}} = \bot$, which @prop:cuho-consistency rules out. So the normalization theorem proves classical logic consistent too.

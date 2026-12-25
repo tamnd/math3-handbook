@@ -12,6 +12,9 @@ and the log-likelihood is $\ell(\theta) = \log f(x; \theta)$. The [[conditional-
 The **complete-data likelihood** is $f(x, z; \theta)$, the likelihood that we could use if $z$ were observed, and its logarithm $\ell_c(\theta; z) = \log f(x, z; \theta)$ is the complete-data log-likelihood.
 :::
 
+::: lean def:gmm-complete-likelihood
+:::
+
 For a sample $x_1, \dots, x_n$ from a Gaussian mixture, $z = (z_1, \dots, z_n)$ holds the labels, so $\mathcal{Z}$ has $k^n$ elements. The pairs $(x_i, z_i)$ are independent, so
 $$ \ell_c(\theta; z) = \sum_{i=1}^{n} \sum_{j=1}^{k} [z_i = j] \big( \log \pi_j + \log f(x_i; \mu_j, \Sigma_j) \big) , $$ {#eq:gmm-complete}
 where $[z_i = j]$ is 1 when $z_i = j$ and 0 otherwise. It splits into one problem for the weights and one for each component, the first easy problem of @sec:gmm-opening. The conditional law of $z$ given $x$ is a product over the points, with the factors $P(z_i = j \mid x_i) = \gamma_{ij}$ of @def:gmm-responsibility.
@@ -24,6 +27,9 @@ We do not see $z$, so we replace $\ell_c$ by its [[conditional-expectation|condi
 For two parameters $\theta$ and $\theta'$, let
 $$ Q(\theta \mid \theta') = \sum_{z \in \mathcal{Z}} f(z \mid x; \theta') \, \log f(x, z; \theta) . $$ {#eq:gmm-q}
 The **EM algorithm** starts from $\theta_0$ and repeats two steps for $t = 0, 1, 2, \dots$. The E step computes the function $Q(\cdot \mid \theta_t)$. The M step sets $\theta_{t+1}$ to a maximizer of $Q(\theta \mid \theta_t)$ over $\theta$. A generalized EM algorithm only asks for $Q(\theta_{t+1} \mid \theta_t) \ge Q(\theta_t \mid \theta_t)$.
+:::
+
+::: lean def:gmm-em
 :::
 
 For a Gaussian mixture, $[z_i = j]$ has the conditional expectation $\gamma_{ij}$, so @eq:gmm-complete gives
@@ -46,6 +52,9 @@ $$ \ell(\theta_{t+1}) - \ell(\theta_t) = \big( Q(\theta_{t+1} \mid \theta_t) - Q
 The last bracket is $\sum_z f(z \mid x; \theta_t) \log \frac{f(z \mid x; \theta_t)}{f(z \mid x; \theta_{t+1})}$, the [[kullback-leibler-divergence|Kullback-Leibler divergence]] $D\big( f(\cdot \mid x; \theta_t) \,\|\, f(\cdot \mid x; \theta_{t+1}) \big)$ of @def:mle-kl. Gibbs' inequality (@thm:mle-gibbs) says that it is at least 0, with equality only when the two conditional laws are equal.
 :::
 
+::: lean thm:gmm-em-ascent
+:::
+
 So $\ell(\theta_t)$ never decreases, and it converges when $\ell$ is bounded above, as under the floor of @thm:gmm-unbounded.
 
 ## The evidence lower bound
@@ -55,6 +64,9 @@ Let $q$ be any mass function on $\mathcal{Z}$ with $q(z) > 0$ for all $z$.
 ::: definition def:gmm-elbo (Evidence lower bound)
 The **evidence lower bound**, or **ELBO**, of $q$ and $\theta$ is
 $$ F(q, \theta) = \sum_{z \in \mathcal{Z}} q(z) \log \frac{f(x, z; \theta)}{q(z)} . $$ {#eq:gmm-elbo}
+:::
+
+::: lean def:gmm-elbo
 :::
 
 In Bayesian statistics $f(x; \theta)$ is the evidence for the model.
@@ -69,6 +81,9 @@ $$ \log \frac{f(x, z; \theta)}{q(z)} = \ell(\theta) - \log \frac{q(z)}{f(z \mid 
 Multiply by $q(z)$ and add over $z$. The $q(z)$ add to 1, so $\ell(\theta) - F(q, \theta) = D\big( q \,\|\, f(\cdot \mid x; \theta) \big)$, the divergence of @def:mle-kl. Gibbs' inequality (@thm:mle-gibbs) says that it is at least 0, with equality if and only if $q = f(\cdot \mid x; \theta)$, since $q(z) > 0$ for all $z$.
 :::
 
+::: lean prop:gmm-elbo
+:::
+
 @exr:gmm-elbo-kl gives a second proof of the inequality, by Jensen's inequality.
 
 ::: proposition prop:gmm-coordinate-ascent (EM is coordinate ascent on the ELBO)
@@ -81,6 +96,9 @@ Multiply by $q(z)$ and add over $z$. The $q(z)$ add to 1, so $\ell(\theta) - F(q
 Part 1 is @prop:gmm-elbo. For part 2, split the logarithm in @eq:gmm-elbo:
 $$ F(q_t, \theta) = \sum_z q_t(z) \log f(x, z; \theta) - \sum_z q_t(z) \log q_t(z) , $$
 and the first sum is $Q(\theta \mid \theta_t)$ by @eq:gmm-q. In part 3, the first inequality is @prop:gmm-elbo, the second holds because $\theta_{t+1}$ maximizes $Q(\cdot \mid \theta_t)$ and so $F(q_t, \cdot)$ by part 2, and the equality is part 1.
+:::
+
+::: lean prop:gmm-coordinate-ascent
 :::
 
 This is [[coordinate-descent|coordinate ascent]] on $F$ (@fig:gmm-elbo), with the two blocks $q$ and $\theta$, and it is the view of Neal and Hinton [@neal1998]. Part 3 is a second proof of @thm:gmm-em-ascent.

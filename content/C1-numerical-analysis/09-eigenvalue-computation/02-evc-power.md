@@ -19,7 +19,7 @@ for i := range x {
 
 The work per step is one product with $A$, so the method suits large sparse matrices. For an angle between lines we write $\angle(x, v) \in [0, \pi/2]$, with $\cos \angle(x, v) = \lvert x^{*} v \rvert / (\lVert x \rVert \lVert v \rVert)$.
 
-::: theorem thm:evc-power-rate (Rate of the power method)
+::: theorem thm:evc-power-rate (Rate of the power method) {lean="none: the proof needs the expansion of the iterates in a basis of eigenvectors and bounds of the angles, and it is long"}
 Let $A$ be diagonalizable with a dominant eigenvalue $\lambda_1$ and eigenvector $v_1$, and let $x_0$ have a nonzero component $c_1$ along $v_1$ in the eigenvector basis. Then the iterates $x_k$ of the power method satisfy $\sin \angle(x_k, v_1) \le C \lvert \lambda_2 / \lambda_1 \rvert^{k}$ for a constant $C$ that depends on $A$ and $x_0$. If $A$ is real symmetric, then
 $$ \tan \angle(x_k, v_1) \le \Bigl\lvert \frac{\lambda_2}{\lambda_1} \Bigr\rvert^{k} \tan \angle(x_0, v_1) . $$ {#eq:evc-power-tan}
 :::
@@ -50,6 +50,9 @@ So in the power method $\lvert R(x_k) - \lambda_1 \rvert \le (\lambda_{\max} - \
 Write $x = \sum_i c_i v_i$ with $\lVert x \rVert = 1$, so $\lvert c_j \rvert = \cos\theta$ and $\sum_{i \ne j} c_i^{2} = \sin^{2}\theta$. Then
 $$ R(x) - \lambda_j = \sum_i c_i^{2} \lambda_i - \lambda_j \sum_i c_i^{2} = \sum_{i \ne j} c_i^{2} (\lambda_i - \lambda_j) , $$
 and each $\lvert \lambda_i - \lambda_j \rvert \le \lambda_{\max} - \lambda_{\min}$. For the power method use $\sin \le \tan$ and @eq:evc-power-tan.
+:::
+
+::: lean thm:evc-rayleigh-symmetric
 :::
 
 @fig:evc-power runs the method on a symmetric $6 \times 6$ matrix with eigenvalues $10, 8, 5, 3, 2, 1$. The angle falls by $0.8$ per step and the quotient error by $0.64$, as the two theorems predict. Ten steps give one digit of the vector and two of the eigenvalue.

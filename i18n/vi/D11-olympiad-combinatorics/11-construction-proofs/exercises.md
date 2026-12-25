@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D11-olympiad-combinatorics/11-construction-proofs/exercises.md
-source_hash: "5e48baba"
+source_hash: "3971ebac"
 translator: agent
 reviewed_by: ""
 ---

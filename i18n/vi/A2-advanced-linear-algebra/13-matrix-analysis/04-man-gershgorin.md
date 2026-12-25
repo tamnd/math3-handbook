@@ -1,7 +1,7 @@
 ---
 title: Các trị riêng nằm ở đâu
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/04-man-gershgorin.md
-source_hash: "fd4f7abe"
+source_hash: "7b243e14"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các trị riêng của một ma trận lớn tốn kém để tìm, nhưng mộ
 
 ::: definition def:man-gershgorin-disc (Đĩa Gershgorin)
 Cho $A$ là một ma trận phức $n \times n$ và $R_i = \sum_{j \ne i} |a_{ij}|$. **Đĩa Gershgorin** thứ $i$ của $A$ là đĩa đóng $D_i = \{ z \in \mathbb{C} : |z - a_{ii}| \le R_i \}$.
+:::
+
+::: lean def:man-gershgorin-disc
 :::
 
 ::: theorem thm:man-gershgorin (Gershgorin)
@@ -43,6 +46,9 @@ Nếu $|a_{ii}| > R_i$ với mọi $i$, thì $A$ khả nghịch.
 Không đĩa nào chứa $0$, nên $0$ không phải là một trị riêng.
 :::
 
+::: lean cor:man-diagonally-dominant
+:::
+
 Một ma trận với $|a_{ii}| > R_i$ với mọi $i$ được gọi là trội đường chéo ngặt. Các ma trận như vậy xuất hiện từ nhiều mô hình rời rạc, và phép lặp Jacobi của @exr:man-iteration hội tụ với chúng. Các đĩa của `examples/A2/gershgorin` đến từ một lượt duyệt qua các hàng:
 
 ```go file=examples/A2/gershgorin/gershgorin.go region=discs
@@ -64,7 +70,7 @@ Sau đó hàm `Groups` gộp các đĩa chồng lên nhau, trực tiếp hoặc 
 
 Các đĩa cho biết các trị riêng của $A$ ở đâu. Câu hỏi thứ hai là chúng di chuyển bao xa khi $A$ trở thành $A + E$. Nếu $A$ là ma trận chéo, các đĩa của $A + E$ cho câu trả lời ngay. Với một $A$ chéo hóa được, ta đổi cơ sở trước.
 
-::: proposition prop:man-bauer-fike (Bauer và Fike)
+::: proposition prop:man-bauer-fike (Bauer và Fike) {lean="none: phát biểu dùng số điều kiện trong các chuẩn p với p bằng 1, 2 và vô cùng, mà thư viện này không có"}
 Cho $A = V \Lambda V^{-1}$ với $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$, và cho $p$ là $1$, $2$ hoặc $\infty$. Mọi trị riêng $\mu$ của $A + E$ thỏa
 $$ \min_i |\mu - \lambda_i| \le \kappa_p(V) \, \lVert E \rVert_p . $$
 :::

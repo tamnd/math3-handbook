@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-fpos-filter.py in Vietnamese.
+alt:
+  f9-fpos-filter: "Một sơ đồ gồm chín điều kiện. Phần tử lớn nhất 1 ở trên cùng, p và q nằm dưới nó, và r nằm dưới cả p và q. Một miền được tô màu chứa 1, p, q và r. Bên ngoài miền này: s nằm dưới q, một điều kiện nằm dưới p, thêm một điều kiện nằm dưới mỗi điều kiện trong hai điều kiện này, và t nằm dưới r."

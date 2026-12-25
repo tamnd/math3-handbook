@@ -9,7 +9,7 @@ The results of this section rest on the Riemann-Lebesgue lemma of Chapter 1: $\h
 The addition formula for the sine splits the closed form of $D_N$:
 $$ D_N(t) = \frac{\sin Nt \cos \frac{t}{2} + \cos Nt \sin \frac{t}{2}}{\sin \frac{t}{2}} = \sin Nt \cot \frac{t}{2} + \cos Nt , \qquad 0 < |t| \le \pi . $$ {#eq:fejr-dirichlet-split}
 
-::: proposition prop:fejr-localization (Localization)
+::: proposition prop:fejr-localization (Localization) {lean="none: Mathlib has no Dirichlet kernel and no localization principle"}
 1. Let $g$ be integrable on $[-\pi, \pi]$ and $0 < \delta \le \pi$. Then $\int_{\delta \le |t| \le \pi} g(t) D_N(t) \, dt \to 0$ as $N \to \infty$.
 2. Let $f$ and $g$ be integrable on the circle and equal on an open interval that contains $\theta$. Then $S_N f(\theta) - S_N g(\theta) \to 0$ as $N \to \infty$.
 :::
@@ -35,7 +35,7 @@ Part 2 is the **Riemann localization principle** [@riemann1867]. @fig:fejr-local
 Since $D_N$ is even, the substitution $t \mapsto -t$ on $[-\pi, 0]$ folds the integral of @prop:fejr-dirichlet-formula onto $[0, \pi]$. With $\frac{1}{2\pi} \int_0^\pi D_N = \frac12$ this gives, for every number $c$,
 $$ S_N f(\theta) - c = \frac{1}{2\pi} \int_0^\pi \varphi(t) D_N(t) \, dt , \qquad \varphi(t) = f(\theta + t) + f(\theta - t) - 2c . $$ {#eq:fejr-symmetric}
 
-::: theorem thm:fejr-dini (Dini's test)
+::: theorem thm:fejr-dini (Dini's test) {lean="none: Mathlib has no Dini test for pointwise convergence of Fourier series"}
 Let $f$ be integrable on the circle, let $\theta$ be a point and $c$ a number, and let $\varphi$ be as in @eq:fejr-symmetric. If
 $$ \int_0^\pi \frac{|\varphi(t)|}{t} \, dt < \infty , $$
 then $S_N f(\theta) \to c$ as $N \to \infty$.
@@ -59,7 +59,7 @@ The sawtooth $v(\theta) = \theta$ on $(-\pi, \pi)$ is Lipschitz with $K = 1$ at 
 
 The second test asks for bounded variation near $\theta$ instead. Its proof needs a bound on the integrals of $D_N$ over intervals.
 
-::: lemma lem:fejr-dirichlet-integrals (Integrals of the Dirichlet kernel are bounded)
+::: lemma lem:fejr-dirichlet-integrals (Integrals of the Dirichlet kernel are bounded) {lean="none: Mathlib has no Dirichlet kernel"}
 The number $M = \sup \big\{ \big| \int_a^b D_N(t) \, dt \big| : N \ge 0, \ 0 \le a \le b \le \pi \big\}$ is finite.
 :::
 
@@ -72,7 +72,7 @@ Next, let $h(t) = \frac{1}{\sin(t/2)} - \frac{2}{t}$ on $(0, \pi]$. It is contin
 $$ \Big| \int_a^b D_N(t) \, dt \Big| \le 2 \Big| \int_{(N + \frac12) a}^{(N + \frac12) b} \frac{\sin u}{u} \, du \Big| + \pi H \le 6 + \pi H . $$
 :::
 
-::: theorem thm:fejr-jordan (The test of Dirichlet and Jordan)
+::: theorem thm:fejr-jordan (The test of Dirichlet and Jordan) {lean="none: Mathlib has no Dirichlet-Jordan test for functions of bounded variation"}
 Let $f$ be real valued and integrable on the circle, and let $f$ have bounded variation on $[\theta - \eta, \theta + \eta]$ for some $\eta \in (0, \pi]$. Then the one-sided limits $f(\theta+)$ and $f(\theta-)$ exist, and
 $$ S_N f(\theta) \to \tfrac12 \big( f(\theta+) + f(\theta-) \big) \qquad (N \to \infty) . $$
 :::

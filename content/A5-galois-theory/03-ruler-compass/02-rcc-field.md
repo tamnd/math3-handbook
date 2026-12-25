@@ -6,7 +6,7 @@ S16 showed that the four operations and the square root turn constructible lengt
 
 ## Sums, products and square roots
 
-::: proposition prop:rcc-field (The constructible numbers form a field)
+::: proposition prop:rcc-field (The constructible numbers form a field) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 The constructible numbers form a subfield of $\mathbb{C}$. If $z$ is constructible, then so are both square roots of $z$ and the complex conjugate $\bar z$.
 :::
 
@@ -32,7 +32,7 @@ Every rational number is constructible, since $\mathbb{Q}$ is the smallest subfi
 
 The converse needs a field that records the coordinates. For a subfield $F$ of $\mathbb{R}$, say that a point lies over $F$ when both of its coordinates lie in $F$.
 
-::: proposition prop:rcc-new-point-degree (A new point has degree 1 or 2)
+::: proposition prop:rcc-new-point-degree (A new point has degree 1 or 2) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 Let $F$ be a subfield of $\mathbb{R}$, and let every point we have lie over $F$. Then a point made in one more step lies over $F(\sqrt d)$ for some $d \in F$ with $d \geq 0$. In particular $[F(\sqrt d) : F]$ is 1 or 2.
 :::
 
@@ -62,9 +62,12 @@ $$ \mathbb{Q} = K_0 \subset K_1 \subset \dots \subset K_n $$
 with $[K_i : K_{i-1}] = 2$ for $i = 1, \dots, n$. By the tower law, $[K_n : \mathbb{Q}] = 2^n$.
 :::
 
+::: lean def:rcc-quadratic-tower
+:::
+
 An extension of degree 2 is always made by a square root, as long as $2 \neq 0$ in the field. Let $[L : K] = 2$ and take $\alpha \in L \setminus K$. Then $L = K(\alpha)$, and $\alpha$ has a minimal polynomial $x^2 + bx + c$ over $K$. Completing the square, $(\alpha + b/2)^2 = b^2/4 - c$. So $L = K(\sqrt d)$ with $d = b^2/4 - c \in K$, where $\sqrt d$ stands for $\alpha + b/2$.
 
-::: theorem thm:rcc-tower (Constructible means a tower of square roots)
+::: theorem thm:rcc-tower (Constructible means a tower of square roots) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 A complex number $z$ is constructible exactly when there is a tower of quadratic extensions $\mathbb{Q} = K_0 \subset \dots \subset K_n$ with $z \in K_n$.
 :::
 

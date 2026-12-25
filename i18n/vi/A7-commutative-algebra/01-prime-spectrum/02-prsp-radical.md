@@ -1,7 +1,7 @@
 ---
 title: "Căn lũy linh và căn"
 source: content/A7-commutative-algebra/01-prime-spectrum/02-prsp-radical.md
-source_hash: "2353f704"
+source_hash: "0653b151"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Vậy các giá trị không xác định phần tử: $a$ và $a + 6$ có cùng
 
 ::: definition def:prsp-nilradical (Căn lũy linh)
 Ta gọi **căn lũy linh** của một vành $A$ là tập $\operatorname{nil}(A)$ gồm các phần tử lũy linh của $A$.
+:::
+
+::: lean def:prsp-nilradical
 :::
 
 Căn lũy linh là một iđêan. Nếu $f^m = 0$ và $g^n = 0$, thì mỗi số hạng $\binom{m + n - 1}{i} f^i g^{m + n - 1 - i}$ của $(f + g)^{m + n - 1}$ có $i \ge m$ hoặc $m + n - 1 - i \ge n$, nên nó bằng $0$. Và $(af)^m = a^m f^m = 0$ với mọi $a \in A$. Vành thương $A/\operatorname{nil}(A)$ không có phần tử lũy linh khác không: nếu $f^n \in \operatorname{nil}(A)$, thì $f^{nm} = 0$ với một $m$ nào đó, nên $f \in \operatorname{nil}(A)$.
@@ -36,11 +39,17 @@ $$ f^{m + n} = xy + xsb + ray + rs\,ab \in \mathfrak{p} + (ab) . $$
 Nếu $ab \in \mathfrak{p}$, điều này đặt $f^{m + n}$ vào $\mathfrak{p}$, trái với $\mathfrak{p} \cap S = \emptyset$. Vậy $ab \notin \mathfrak{p}$, và $\mathfrak{p}$ là nguyên tố. Nó không chứa $f$.
 :::
 
+::: lean thm:prsp-nilradical
+:::
+
 Với vành không, cả hai vế của @eq:prsp-nilradical đều là toàn bộ vành, vì một giao rỗng các iđêan của $A$ là $A$. Chứng minh này đi theo chứng minh sự tồn tại của iđêan tối đại (A4, @prop:rquo-maximal-exists), với tập $S$ thay cho phần tử $1$.
 
 ::: definition def:prsp-radical (Căn của một iđêan)
 Cho $I$ là một iđêan của $A$. Ta gọi **căn của iđêan** $I$ là
 $$ \operatorname{rad}(I) = \{ f \in A : f^n \in I \text{ với một } n \ge 1 \} . $$
+:::
+
+::: lean def:prsp-radical
 :::
 
 Vậy $\operatorname{nil}(A) = \operatorname{rad}(0)$. Cho $\pi : A \to A/I$ là ánh xạ thương. Khi đó $f \in \operatorname{rad}(I)$ đúng khi $\pi(f)$ lũy linh, nên $\operatorname{rad}(I) = \pi^{-1}(\operatorname{nil}(A/I))$. Điều này cho thấy $\operatorname{rad}(I)$ là một iđêan chứa $I$. A4 viết $\sqrt{I}$ cho cùng iđêan này.
@@ -53,8 +62,14 @@ Cho $I$ là một iđêan của $A$. Khi đó $\operatorname{rad}(I)$ là giao c
 Theo định lý tương ứng, $\mathfrak{p} \mapsto \pi(\mathfrak{p})$ là một song ánh từ các iđêan chứa $I$ đến các iđêan của $A/I$. Vì $(A/I)/\pi(\mathfrak{p}) \cong A/\mathfrak{p}$, nó cho tương ứng các iđêan nguyên tố chứa $I$ với các iđêan nguyên tố của $A/I$ (A4, @thm:rquo-prime-maximal). Bây giờ $f \in \operatorname{rad}(I)$ đúng khi $\pi(f)$ lũy linh. Theo @thm:prsp-nilradical, điều này xảy ra đúng khi $\pi(f) \in \pi(\mathfrak{p})$ với mọi iđêan nguyên tố $\mathfrak{p} \supseteq I$. Vì $\mathfrak{p} \supseteq I = \ker\pi$, điều đó nói rằng $f \in \mathfrak{p}$.
 :::
 
+::: lean cor:prsp-radical-primes
+:::
+
 ::: definition def:prsp-reduced (Vành rút gọn và iđêan căn)
 Vành $A$ được gọi là một **vành rút gọn** nếu $\operatorname{nil}(A) = 0$. Một iđêan $I$ của $A$ được gọi là một **iđêan căn** nếu $\operatorname{rad}(I) = I$.
+:::
+
+::: lean def:prsp-reduced
 :::
 
 Một iđêan $I$ là iđêan căn đúng khi $A/I$ rút gọn. Mọi iđêan nguyên tố đều là iđêan căn, và mọi giao của các iđêan căn cũng vậy, vì $f^n \in \bigcap I_j$ cho $f \in I_j$ với mỗi $j$. Theo @cor:prsp-radical-primes, các iđêan căn chính là các giao của các iđêan nguyên tố. Một miền nguyên là rút gọn, và một tích của các miền nguyên cũng vậy. Với mọi vành $A$, vành thương $A/\operatorname{nil}(A)$ là rút gọn.

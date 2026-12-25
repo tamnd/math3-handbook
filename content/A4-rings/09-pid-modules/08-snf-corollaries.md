@@ -40,7 +40,7 @@ Let $M \cong R^s \oplus R/(d_1) \oplus \dots \oplus R/(d_t)$ as in @thm:snf-stru
 ::: proof
 The images of the standard basis of $R^s$ and of $1$ in each $R/(d_i)$ generate $M$, so $s + t$ elements are enough.
 
-Suppose $t \geq 1$. Then $d_1$ is not a unit, so it has an irreducible factor $p$, and $p$ divides every $d_i$. We have $pR^s = (p)^s$, so $R^s / pR^s \cong (R/(p))^s$. For one summand, $p(R/(d_i)) = (p)/(d_i)$ since $(d_i) \subseteq (p)$, and so $(R/(d_i)) / p(R/(d_i)) \cong R/(p)$ by the third isomorphism theorem. So $M / pM \cong (R/(p))^{s+t}$, a vector space of dimension $s + t$ over the field $R/(p)$. If $m_1, \dots, m_k$ generate $M$, their classes span $M/pM$, so $k \geq s + t$. If $t = 0$, take any irreducible $p$; the same count gives $k \geq s$.
+Suppose $t \geq 1$. Then $d_1$ is not a unit, so it has an irreducible factor $p$, and $p$ divides every $d_i$. We have $pR^s = (p)^s$, so $R^s / pR^s \cong (R/(p))^s$. For one summand, $p(R/(d_i)) = (p)/(d_i)$ since $(d_i) \subseteq (p)$, and so $(R/(d_i)) / p(R/(d_i)) \cong R/(p)$ by the third isomorphism theorem. So $M / pM \cong (R/(p))^{s+t}$, a vector space of dimension $s + t$ over the field $R/(p)$. If $m_1, \dots, m_k$ generate $M$, their classes span $M/pM$, so $k \geq s + t$. If $t = 0$ and $R$ is not a field, take any irreducible $p$; the same count gives $k \geq s$. If $t = 0$ and $R$ is a field, then $M \cong R^s$ is a vector space of dimension $s$, so again $k \geq s$.
 :::
 
 ::: corollary cor:snf-cyclic-test (When a module is cyclic)

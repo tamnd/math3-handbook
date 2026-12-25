@@ -28,7 +28,7 @@ Let $M$ be a smooth $n$-manifold. Apply the construction to each tangent space. 
 $$ T^k T^*M = \bigsqcup_{p \in M} T^k(T_p^*M) , $$
 with the projection that sends a tensor on $T_pM$ to $p$. A chart $(U, (x^i))$ gives the basis $\partial/\partial x^i|_p$ of $T_pM$, and so the components of each tensor at $p$. Its natural chart sends a tensor $A$ at $p$ to $(x^1(p), \dots, x^n(p))$ and the $n^k$ components $A_{i_1 \dots i_k}$. The next proposition is @eq:tlie-tensor-change for the bases of two charts.
 
-::: proposition prop:tlie-change-of-components (Change of components)
+::: proposition prop:tlie-change-of-components (Change of components) {lean="none: this library has not stated it yet"}
 Let $(U, (x^i))$ and $(\tilde{U}, (\tilde{x}^j))$ be charts of $M$, and let $A$ be a covariant $k$-tensor at $p \in U \cap \tilde{U}$. Its components in the two charts are related by
 $$ \tilde{A}_{j_1 \dots j_k} = \sum_{i_1, \dots, i_k} A_{i_1 \dots i_k} \, \frac{\partial x^{i_1}}{\partial \tilde{x}^{j_1}}(p) \cdots \frac{\partial x^{i_k}}{\partial \tilde{x}^{j_k}}(p) . $$ {#eq:tlie-change-of-components}
 For $k = 2$ this reads $\tilde{A} = J^{\mathsf T} A J$, where $J$ is the matrix with the entries $J^i_j = \partial x^i/\partial \tilde{x}^j(p)$.
@@ -38,10 +38,13 @@ For $k = 2$ this reads $\tilde{A} = J^{\mathsf T} A J$, where $J$ is the matrix 
 By @prop:tgt-change-of-coordinates with the roles of the charts exchanged, $\partial/\partial \tilde{x}^j|_p = \sum_i (\partial x^i/\partial \tilde{x}^j)(p) \, \partial/\partial x^i|_p$. So the matrix $P$ of @eq:tlie-tensor-change has the entries $P^i_j = \partial x^i/\partial \tilde{x}^j(p)$, which is $J$.
 :::
 
-For $k = 1$ this is the rule @eq:tgt-covector-change for covectors, read from the other side. The entries of $J$ are smooth functions of $p$, and $J$ is invertible, with the inverse $(\partial \tilde{x}^j/\partial x^i)$. So the change of components is a smooth family of invertible linear maps of $\mathbb{R}^{n^k}$: it is the tensor power $(J^{\mathsf T}) \otimes \dots \otimes (J^{\mathsf T})$ of the transition function of $T^*M$. These maps satisfy the cocycle condition, so by @thm:vbd-cocycle and @sec:vbd-constructions, $T^kT^*M$ is a vector bundle of rank $n^k$, the tensor power $T^*M \otimes \dots \otimes T^*M$. The symmetric tensors form a subbundle of rank $n(n + 1)/2$, since the change of components keeps symmetry.
+For $k = 1$ this is the rule @eq:tgt-covector-change for covectors, read from the other side. The entries of $J$ are smooth functions of $p$, and $J$ is invertible, with the inverse $(\partial \tilde{x}^j/\partial x^i)$. So the change of components is a smooth family of invertible linear maps of $\mathbb{R}^{n^k}$: it is the tensor power $(J^{\mathsf T}) \otimes \dots \otimes (J^{\mathsf T})$ of the transition function of $T^*M$. These maps satisfy the cocycle condition, so by @thm:vbd-cocycle and @sec:vbd-constructions, $T^kT^*M$ is a vector bundle of rank $n^k$, the tensor power $T^*M \otimes \dots \otimes T^*M$. The symmetric tensors form a subbundle, since the change of components keeps symmetry. Its rank is $\binom{n + k - 1}{k}$, which is $n(n + 1)/2$ for $k = 2$.
 
 ::: definition def:tlie-tensor-field (Tensor field)
 A covariant **tensor field** of order $k$ on $M$ is a section $A$ of $T^kT^*M$: it assigns to each point $p$ a $k$-tensor $A_p$ on $T_pM$. It is smooth when it is smooth as a map $M \to T^kT^*M$, and symmetric when each $A_p$ is symmetric.
+:::
+
+::: lean def:tlie-tensor-field
 :::
 
 In a chart a tensor field is

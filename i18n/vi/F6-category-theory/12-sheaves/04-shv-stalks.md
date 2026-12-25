@@ -1,7 +1,7 @@
 ---
 title: Thớ và mầm
 source: content/F6-category-theory/12-sheaves/04-shv-stalks.md
-source_hash: "9a87466f"
+source_hash: "c46c6578"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $x$ là một điểm của $X$. Các tập mở chứa $x$, với các bao 
 
 ::: definition def:shv-stalk (Thớ và mầm)
 Cho $F$ là một tiền bó trên $X$ và $x \in X$. **Thớ** của $F$ tại $x$ là đối giới hạn lọc $F_x = \operatorname{colim}_{U \ni x} F(U)$ trên các tập mở $U$ chứa $x$. Ảnh của một lát cắt $s \in F(U)$ trong $F_x$ là **mầm** $[s]_x$ của $s$ tại $x$.
+:::
+
+::: lean def:shv-stalk
 :::
 
 Theo @prop:lim-filtered-set, thớ là tập các lát cắt trên các tập mở quanh $x$, sai khác sự trùng nhau gần $x$:
@@ -38,6 +41,9 @@ Trên một không gian hữu hạn, chương trình tính thớ và mầm theo 
 3. với một lát cắt $s \in F(U)$ có $x \in U$, trả về mầm $[s]_x = s|_{U_x}$
 :::
 
+::: lean alg:shv-stalks
+:::
+
 ## Lát cắt được xác định bởi mầm
 
 Trong một bó, một lát cắt được xác định bởi các mầm của nó. Trong một tiền bó thì không nhất thiết như vậy.
@@ -50,6 +56,9 @@ Cho $F$ là một bó trên $X$, và cho $s, t \in F(U)$ với $[s]_x = [t]_x$ v
 Với mỗi $x \in U$, @eq:shv-germ cho một tập mở $W_x$ với $x \in W_x \subseteq U$ và $s|_{W_x} = t|_{W_x}$. Các tập $W_x$ phủ $U$, nên tính địa phương cho $s = t$.
 :::
 
+::: lean prop:shv-germs-equal
+:::
+
 Với tiền bó $F$ trên không gian rời rạc $\{p, q\}$ trong @ex:shv-non-sheaves, với $F(\{p, q\}) = \{0, 1\}$, các thớ đều là điểm. Vậy hai lát cắt toàn cục có cùng mầm ở mọi nơi nhưng vẫn khác nhau.
 
 ::: theorem thm:shv-stalks-iso (Thớ phát hiện đẳng cấu)
@@ -60,6 +69,9 @@ Cho $\varphi \colon F \to G$ là một cấu xạ giữa các bó trên $X$. M�
 Giả sử mỗi $\varphi_U$ là đơn ánh. Nếu $\varphi_x([s]_x) = \varphi_x([t]_x)$ thì $\varphi_W(s|_W) = \varphi_W(t|_W)$ với một tập mở $W$ quanh $x$, nên $s|_W = t|_W$ và $[s]_x = [t]_x$. Ngược lại, giả sử mỗi $\varphi_x$ là đơn ánh, và $\varphi_U(s) = \varphi_U(t)$. Khi đó $\varphi_x([s]_x) = \varphi_x([t]_x)$, nên $[s]_x = [t]_x$ với mỗi $x \in U$, và $s = t$ theo @prop:shv-germs-equal.
 
 Một đẳng cấu cho các song ánh trên các thớ, vì thớ là một hàm tử. Ngược lại, giả sử mỗi $\varphi_x$ là một song ánh. Khi đó mỗi $\varphi_U$ là đơn ánh, và ta chứng minh rằng nó là toàn ánh. Cho $t \in G(U)$. Với mỗi $x \in U$, $[t]_x = \varphi_x([s]_x)$ với một lát cắt $s$ nào đó gần $x$. Theo @eq:shv-germ, có một tập mở $W_x$ quanh $x$ và $s^x \in F(W_x)$ với $\varphi_{W_x}(s^x) = t|_{W_x}$. Trên $W_x \cap W_y$, cả $s^x$ và $s^y$ đều đi đến thu hẹp của $t$, nên chúng trùng nhau ở đó nhờ tính đơn ánh. Phép dán trong $F$ cho $s \in F(U)$ với $s|_{W_x} = s^x$. Khi đó $\varphi_U(s)$ và $t$ trùng nhau trên mỗi $W_x$, nên chúng bằng nhau theo tính địa phương trong $G$. Các ánh xạ ngược tạo thành một phép biến đổi tự nhiên theo @thm:fnt-componentwise-iso.
+:::
+
+::: lean thm:shv-stalks-iso
 :::
 
 ::: example ex:shv-stalks-iso (Kiểm tra cấu xạ trên các thớ)

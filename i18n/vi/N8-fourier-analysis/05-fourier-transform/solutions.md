@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N8-fourier-analysis/05-fourier-transform/solutions.md
-source_hash: "bfed0363"
+source_hash: "36293315"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Vế trái của @eq:ftr-multiplication là $\int_{-1/2}^{1/2} \frac{2}{1 + 4\pi
 
 ::: solution exr:ftr-heat
 1. Lấy biến đổi theo $x$ với $t$ cố định. Theo @eq:ftr-decay, $\widehat{\partial_x^2 u} = -4\pi^2 \xi^2 \hat u$, nên $\partial_t \hat u(t, \xi) = -4\pi^2 \xi^2 \hat u(t, \xi)$ với mỗi $\xi$. Vì $\hat u(t, \xi) \to \hat f(\xi)$ khi $t \to 0$, nghiệm là $\hat u(t, \xi) = e^{-4\pi^2 t\xi^2} \hat f(\xi)$.
-2. $H_t = G_\delta$ với $\delta = 4\pi t$, nên $\hat H_t(\xi) = e^{-4\pi^2 t \xi^2}$ theo @eq:ftr-gauss-kernel. Theo @thm:ftr-convolution, $H_t * f$ có biến đổi $\hat u(t, \cdot)$, và @cor:ftr-injective cho $u(t, \cdot) = H_t * f$. Dòng nhiệt trong thời gian $t$ là trung bình Gauss của @eq:ftr-gauss-means với $\delta = 4\pi t$.
+2. $K_t = G_\delta$ với $\delta = 4\pi t$, nên $\hat K_t(\xi) = e^{-4\pi^2 t \xi^2}$ theo @eq:ftr-gauss-kernel. Theo @thm:ftr-convolution, $K_t * f$ có biến đổi $\hat u(t, \cdot)$, và @cor:ftr-injective cho $u(t, \cdot) = K_t * f$. Dòng nhiệt trong thời gian $t$ là trung bình Gauss của @eq:ftr-gauss-means với $\delta = 4\pi t$.
 :::
 
 ::: solution exr:ftr-lean

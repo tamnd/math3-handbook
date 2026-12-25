@@ -12,10 +12,16 @@ $$ P(i, j) \ge 0 \quad \text{and} \quad \sum_{j \in S} P(i, j) = 1 \quad \text{f
 The row of $i$ is the list of the numbers $P(i, j)$ for $j \in S$. Each row is a law on $S$.
 :::
 
+::: lean def:transition-matrix
+:::
+
 ::: definition def:markov-chain (Markov chain)
 Let $P$ be a transition matrix on $S$ and $\mu$ a law on $S$. A sequence $X_0, X_1, \dots$ with values in $S$ is a [Markov chain]{.idx} with the initial law $\mu$ and the transition matrix $P$ if $\mathbb{P}(X_0 = i) = \mu(i)$ for each $i$, and
 $$ \mathbb{P}(X_{n+1} = j \mid X_0 = i_0, \dots, X_{n-1} = i_{n-1}, X_n = i) = P(i, j) $$ {#eq:markov-property}
 for each $n \ge 0$ and all states $i_0, \dots, i_{n-1}, i, j$ with $\mathbb{P}(X_0 = i_0, \dots, X_n = i) > 0$.
+:::
+
+::: lean def:markov-chain
 :::
 
 Equation @eq:markov-property is the **Markov property**. It says two things. The law of the next state given the whole past depends only on the present state $i$. And this law is the same at each time $n$: the row $P(i, \cdot)$ does not depend on $n$. Chains with this second property are called time homogeneous. In this book each chain is time homogeneous.
@@ -55,6 +61,9 @@ Input: a transition matrix $P$ on the states $0, 1, \dots, m - 1$, a start state
 2. | Let $i = x_{t-1}$. Draw $U$ uniform on $[0, 1)$, independent of all earlier draws.
 3. | Let $x_t$ be the first state $j$ with $U < P(i, 0) + P(i, 1) + \dots + P(i, j)$.
 4. Return $x_0, x_1, \dots, x_n$.
+:::
+
+::: lean alg:markov-simulate
 :::
 
 Step 3 is the inverse transform method of Chapter 3 (@thm:quantile-transform) for the law on row $i$: the state $j$ comes out with probability $P(i, j)$, whatever the earlier states were. So the path satisfies @eq:markov-path with $\mu$ the point mass at $x_0$, and it is a Markov chain by @prop:markov-path. A random start $x_0$ drawn from $\mu$ gives the initial law $\mu$. The Go package `examples/P1/markov` holds a chain as its matrix `P`. The method `Step` does step 3, and the loop of `Simulate` is the algorithm.
@@ -115,6 +124,9 @@ In words: given $A$, the sequence $X_m, X_{m+1}, \dots$ is a Markov chain with t
 
 ::: proof
 We leave the proof to @exr:markov-restart.
+:::
+
+::: lean prop:markov-restart
 :::
 
 The proposition is the reason why a Markov chain "forgets" its past. Two gamblers with 5 units each have the same future, whatever games they played to get there.

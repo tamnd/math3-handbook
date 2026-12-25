@@ -16,6 +16,9 @@ $$ p = \min\bigl(1, \, 2 \min\{P(K \le s), P(K \ge s)\}\bigr) . $$
 Values equal to $m_0$ are dropped, and $n$ is the number of values left.
 :::
 
+::: lean def:perm-sign-test
+:::
+
 A continuous law gives values equal to $m_0$ with probability 0, but rounded data have them, and dropping them is the usual convention.
 
 ::: example ex:perm-sleep-sign (The sleep data)
@@ -49,6 +52,9 @@ $$ P\bigl(X_{(k)} \le m \le X_{(n+1-k)}\bigr) = 1 - 2 \, P(K \le k - 1) . $$
 
 ::: proof
 The interval misses $m$ on the left when $X_{(k)} > m$, which happens when fewer than $k$ values are at most $m$. The number of values at most $m$ is $\operatorname{Bin}(n, F(m)) = \operatorname{Bin}(n, \frac12)$, so this has the probability $P(K \le k - 1)$. The interval misses $m$ on the right when $X_{(n+1-k)} < m$, which happens when fewer than $k$ values are at least $m$. Since $P(X_i \ge m) = \frac12$ for a continuous law, this has the same probability. The two events are disjoint, because $X_{(k)} \le X_{(n+1-k)}$. So the interval misses $m$ with the probability $2 \, P(K \le k - 1)$.
+:::
+
+::: lean prop:perm-sign-interval
 :::
 
 The [[coverage-probability|coverage probability]] (@def:cint-coverage) is the same for every continuous law, and we can compute it exactly for every $n$.

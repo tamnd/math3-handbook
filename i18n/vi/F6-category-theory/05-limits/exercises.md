@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/05-limits/exercises.md
-source_hash: "c892133d"
+source_hash: "c0526e68"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,6 +107,9 @@ example {C : Type*} [Category C] {T T' : C} (hT : IsTerminal T) (hT' : IsTermina
 ```
 
 Sau đó tìm chứng minh một dòng bằng `IsTerminal.uniqueUpToIso`.
+:::
+
+::: lean exr:lim-lean-terminal
 :::
 
 ## Cùng trao đổi

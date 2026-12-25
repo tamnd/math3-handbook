@@ -1,0 +1,25 @@
+code: N12
+title: "Lý thuyết phổ"
+slug: spectral-theory
+level: graduate
+year: 5
+budget: 413
+prerequisites: [N8]
+lean_lib: N12
+chapters:
+  - 01-unbounded-operators
+  - 02-self-adjointness
+  - 03-bounded-spectral-theorem
+  - 04-unbounded-spectral-theorem
+  - 05-stone-theorem
+  - 06-quadratic-forms
+  - 07-perturbation-theory
+  - 08-essential-spectrum
+  - 09-min-max
+  - 10-schrodinger-operators
+  - 11-trace-ideals-weyl-law
+  - 12-scattering
+source: content/N12-spectral-theory/volume.yaml
+source_hash: "1405d426"
+translator: agent
+reviewed_by: ""

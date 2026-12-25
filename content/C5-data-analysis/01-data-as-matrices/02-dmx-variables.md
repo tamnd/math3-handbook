@@ -12,6 +12,9 @@ A matrix holds numbers, so a categorical column must become numbers before it en
 Let a categorical variable take values in a set of $k$ levels $\{1, \ldots, k\}$, and let $c_i$ be its value for item $i$. The **one-hot encoding** of the variable is the matrix $E \in \{0, 1\}^{n \times k}$ with $e_{ij} = 1$ if $c_i = j$ and $e_{ij} = 0$ otherwise.
 :::
 
+::: lean def:dmx-one-hot
+:::
+
 Each row of $E$ has exactly one entry 1, so $E \mathbf{1} = \mathbf{1}$. The column sums count the items at each level. For the 342 penguins and the island, the column sums are 167 for Biscoe, 124 for Dream and 51 for Torgersen. All three distances between two rows of $E$ in different levels are $\sqrt 2$, so the encoding puts no level nearer to another.
 
 The columns of $E$ are the [[indicator-variable|indicator variables]] of the levels. P2 used them as regressors and warned against a full set of them next to an intercept (@pit:ols-dummy-trap).
@@ -24,6 +27,9 @@ Let $E \in \{0, 1\}^{n \times k}$ be a one-hot encoding in which each of the $k$
 For each level $j$ choose an item $i_j$ with $c_{i_j} = j$. Rows $i_1, \ldots, i_k$ of $E$ form the $k \times k$ identity matrix, so $E$ has $k$ independent rows and [[rank-of-matrix|rank]] $k$. The column $\mathbf{1}$ equals $E \mathbf{1}$, a sum of columns of $E$. So $[\mathbf{1} \ E]$ has the same column space as $E$, and its rank is $k$. Its $k + 1$ columns are dependent, with the nonzero vector $(1, -1, \ldots, -1)$ in its null space.
 
 Delete column $j$ of $E$ and call the rest $E'$. The column $e_j$ equals $\mathbf{1} - E' \mathbf{1}$, so the column space of $[\mathbf{1} \ E']$ contains all columns of $E$. It is contained in the column space of $E$, so the two are equal and the rank is $k$. The matrix has $k$ columns, so they are independent.
+:::
+
+::: lean prop:dmx-one-hot-rank
 :::
 
 A [[design-matrix|design matrix]] for a linear model with an intercept and a categorical variable uses $k - 1$ indicators. The level whose column we drop is the reference level, and the coefficient of another level is the difference between its mean response and that of the reference. The fitted values do not depend on which level we drop, because the column space is the same. @exr:dmx-one-hot-rank asks for the rank when there are two categorical variables.

@@ -1,7 +1,7 @@
 ---
 title: Ma trận thưa và phần tử lấp đầy
 source: content/C1-numerical-analysis/07-direct-methods/06-dls-sparse.md
-source_hash: "99fb7ecb"
+source_hash: "9eb43050"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Phép nhân $Ax$ tốn $2 \operatorname{nnz}(A)$ flop, trong đó $\operatorname
 Cho $A = LU$ được tính bằng phép khử. Một phần tử $(i, j)$ với $a_{ij} = 0$ và $l_{ij} \ne 0$ hoặc $u_{ij} \ne 0$ là một **phần tử lấp đầy**. Phần lấp đầy của phép phân tích là tập các phần tử này.
 :::
 
+::: lean def:dls-fill-in
+:::
+
 Phần lấp đầy phụ thuộc mạnh vào thứ tự của các ẩn. @fig:dls-arrow cho thấy trường hợp cực đoan.
 
 ::: figure fig:dls-arrow {fig=c1-dls-arrow width=0.8}
@@ -48,7 +51,7 @@ Phản ví dụ: một ma trận băng không chọn trụ chỉ có phần tử
 
 Với một ma trận có mẫu phần tử khác không đối xứng, chẳng hạn một ma trận xác định dương, phần lấp đầy được thấy rõ nhất trên một đồ thị. Đồ thị $G(A)$ có các đỉnh $1, \dots, n$ và một cạnh $\{i, j\}$ mỗi khi $i \ne j$ và $a_{ij} \ne 0$.
 
-::: proposition prop:dls-graph-elimination (Phép khử trên đồ thị)
+::: proposition prop:dls-graph-elimination (Phép khử trên đồ thị) {lean="none: phát biểu dùng giả thiết không có số nào triệt tiêu chính xác, vốn không phải là một tính chất của riêng ma trận"}
 Cho $A$ có mẫu đối xứng, và khử ẩn $k$ trước. Trừ khi các số triệt tiêu chính xác, đồ thị của khối còn lại thu được từ $G(A)$ bằng cách xóa đỉnh $k$ và nối mọi cặp đỉnh kề của $k$ bằng một cạnh. Các cạnh mới là phần lấp đầy của bước đó.
 :::
 

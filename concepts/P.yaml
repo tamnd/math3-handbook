@@ -894,7 +894,7 @@
 - id: kernel-density-estimate
   term:
     en: kernel density estimate
-    vi: ước lượng mật độ hạt nhân
+    vi: ước lượng mật độ hạch
   forms:
     en: [kernel density estimates]
   home: P2/01-descriptive-statistics/06-desc-density
@@ -971,6 +971,7 @@
     vi: ước lượng vững
   forms:
     en: [consistent estimators, strongly consistent, consistency of an estimator]
+    vi: [vững mạnh]
   home: P2/03-point-estimation/03-pest-consistency
   prerequisites: [estimator, convergence-in-probability, almost-sure-convergence]
 - id: method-of-moments
@@ -995,6 +996,7 @@
     vi: họ mũ
   forms:
     en: [exponential families, natural parameter, log-normalizer]
+    vi: [tham số tự nhiên, lôgarit hằng số chuẩn hóa]
   home: P2/03-point-estimation/06-pest-exponential-families
   prerequisites: [statistical-model, density, sufficient-statistic]
 - id: rao-blackwell-theorem
@@ -2226,7 +2228,7 @@
 - id: exchangeable-sigma-algebra
   term:
     en: exchangeable σ-algebra
-    vi: σ-đại số khả hoán
+    vi: σ-đại số hoán đổi được
   forms:
     en: [exchangeable event, exchangeable events]
   home: P3/03-independence-zero-one/06-indep-hewitt-savage
@@ -2282,7 +2284,7 @@
 - id: law-of-iterated-logarithm
   term:
     en: law of the iterated logarithm
-    vi: luật logarit lặp
+    vi: luật lôgarit lặp
   forms:
     en: [laws of the iterated logarithm]
   home: P3/04-strong-law/07-slaw-uses
@@ -2508,6 +2510,7 @@
     vi: phép nghiêng mũ
   forms:
     en: [tilted law, tilted laws, tilted measure]
+    vi: [phân phối nghiêng]
   home: P3/08-large-deviations/04-ldev-tilting
   prerequisites: [change-of-probability, cumulant-generating-function]
   mathlib: MeasureTheory.Measure.tilted
@@ -3082,3 +3085,1382 @@
     vi: [tiêu chuẩn Foster, tiêu chuẩn độ trôi]
   home: P4/03-harmonic-drift/06-drift-foster
   prerequisites: [drift-of-function, positive-recurrent-state]
+- id: mixing-time
+  term:
+    en: mixing time
+    vi: thời gian trộn
+  forms:
+    en: [mixing times]
+    vi: [các thời gian trộn]
+  home: P4/04-mixing-first-look/02-mixt-distance
+  prerequisites: [total-variation-distance, stationary-distribution]
+- id: lazy-chain
+  term:
+    en: lazy chain
+    vi: xích lười
+  forms:
+    en: [lazy chains, lazy walk, lazy version]
+    vi: [các xích lười, bước đi lười]
+  home: P4/04-mixing-first-look/02-mixt-distance
+  prerequisites: [stationary-distribution]
+- id: strong-stationary-time
+  term:
+    en: strong stationary time
+    vi: thời điểm đạt phân phối dừng mạnh
+  forms:
+    en: [strong stationary times]
+    vi: [các thời điểm đạt phân phối dừng mạnh]
+  home: P4/04-mixing-first-look/04-mixt-sst
+  prerequisites: [stopping-time, filtration, stationary-distribution]
+- id: separation-distance
+  term:
+    en: separation distance
+    vi: khoảng cách tách
+  forms:
+    en: [separation distances]
+    vi: [các khoảng cách tách]
+  home: P4/04-mixing-first-look/04-mixt-sst
+  prerequisites: [stationary-distribution]
+- id: riffle-shuffle
+  term:
+    en: riffle shuffle
+    vi: xáo bài kiểu riffle
+  forms:
+    en: [riffle shuffles]
+    vi: [xáo kiểu riffle]
+  home: P4/04-mixing-first-look/05-mixt-riffle
+  prerequisites: [stationary-distribution]
+- id: spectral-gap-chain
+  term:
+    en: spectral gap
+    vi: khe phổ
+  forms:
+    en: [spectral gap of a chain, spectral gaps]
+    vi: [khe phổ của xích]
+  home: P4/04-mixing-first-look/06-mixt-spectral
+  prerequisites: [reversible-chain, spectral-decomposition]
+- id: relaxation-time
+  term:
+    en: relaxation time
+    vi: thời gian hồi phục
+  forms:
+    en: [relaxation times]
+    vi: [các thời gian hồi phục]
+  home: P4/04-mixing-first-look/06-mixt-spectral
+  prerequisites: [spectral-gap-chain]
+- id: chain-conductance
+  term:
+    en: conductance of a chain
+    vi: độ dẫn của xích
+  forms:
+    en: [bottleneck ratio]
+    vi: [tỉ số thắt cổ chai]
+  home: P4/04-mixing-first-look/07-mixt-conductance
+  prerequisites: [stationary-distribution]
+- id: cheeger-inequality-chain
+  term:
+    en: Cheeger inequality for chains
+    vi: bất đẳng thức Cheeger cho xích
+  forms:
+    en: [Cheeger's inequality for chains]
+    vi: [bất đẳng thức Cheeger đối với xích]
+  home: P4/04-mixing-first-look/07-mixt-conductance
+  prerequisites: [chain-conductance, spectral-gap-chain, rayleigh-quotient]
+
+# P4 Stochastic Processes, Chapter 5
+- id: point-process
+  term:
+    en: point process
+    vi: quá trình điểm
+  forms:
+    en: [point processes]
+    vi: [các quá trình điểm]
+  home: P4/05-poisson-processes/02-ppp-point-processes
+  prerequisites: [random-element, polish-space]
+- id: intensity-measure
+  term:
+    en: intensity measure
+    vi: độ đo cường độ
+  forms:
+    en: [intensity measures, mean measure]
+    vi: [các độ đo cường độ, độ đo trung bình]
+  home: P4/05-poisson-processes/02-ppp-point-processes
+  prerequisites: [point-process, expectation]
+- id: poisson-point-process
+  term:
+    en: Poisson point process
+    vi: quá trình điểm Poisson
+  forms:
+    en: [Poisson point processes, Poisson random measure]
+    vi: [các quá trình điểm Poisson, độ đo ngẫu nhiên Poisson]
+  home: P4/05-poisson-processes/03-ppp-poisson
+  prerequisites: [point-process, intensity-measure, poisson-distribution]
+- id: poisson-mapping-theorem
+  term:
+    en: mapping theorem for Poisson processes
+    vi: định lý ánh xạ cho quá trình Poisson
+  home: P4/05-poisson-processes/04-ppp-mapping
+  prerequisites: [poisson-point-process, image-measure]
+- id: marking-theorem
+  term:
+    en: marking theorem
+    vi: định lý đánh dấu
+  forms:
+    en: [marked Poisson process, marked Poisson processes]
+    vi: [quá trình Poisson có đánh dấu]
+  home: P4/05-poisson-processes/05-ppp-campbell
+  prerequisites: [poisson-point-process, probability-kernel]
+- id: campbell-theorem
+  term:
+    en: "Campbell's theorem"
+    vi: định lý Campbell
+  forms:
+    en: [Campbell formula]
+    vi: [công thức Campbell]
+  home: P4/05-poisson-processes/05-ppp-campbell
+  prerequisites: [poisson-point-process, characteristic-function]
+- id: nonhomogeneous-poisson-process
+  term:
+    en: nonhomogeneous Poisson process
+    vi: quá trình Poisson không thuần nhất
+  forms:
+    en: [nonhomogeneous Poisson processes, inhomogeneous Poisson process]
+    vi: [các quá trình Poisson không thuần nhất]
+  home: P4/05-poisson-processes/06-ppp-nonhomogeneous
+  prerequisites: [poisson-point-process, poisson-process]
+- id: compound-poisson-process
+  term:
+    en: compound Poisson process
+    vi: quá trình Poisson phức hợp
+  forms:
+    en: [compound Poisson processes]
+    vi: [các quá trình Poisson phức hợp]
+  home: P4/05-poisson-processes/07-ppp-levy
+  prerequisites: [poisson-process, marking-theorem]
+- id: levy-process
+  term:
+    en: Lévy process
+    vi: quá trình Lévy
+  forms:
+    en: [Lévy processes]
+    vi: [các quá trình Lévy]
+  home: P4/05-poisson-processes/07-ppp-levy
+  prerequisites: [compound-poisson-process, brownian-motion]
+
+# P4 Stochastic Processes, Chapter 6
+- id: explosion-time
+  term:
+    en: "explosion time"
+    vi: "thời điểm bùng nổ"
+  forms:
+    en: [explosion times]
+    vi: [các thời điểm bùng nổ]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [holding-time, jump-chain]
+- id: minimal-chain
+  term:
+    en: "minimal chain"
+    vi: "xích tối tiểu"
+  forms:
+    en: [minimal chains]
+    vi: [các xích tối tiểu]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [q-matrix, explosion-time]
+- id: yule-process
+  term:
+    en: "Yule process"
+    vi: "quá trình Yule"
+  forms:
+    en: [Yule processes]
+    vi: [các quá trình Yule]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [minimal-chain]
+- id: kolmogorov-backward-equation
+  term:
+    en: "Kolmogorov backward equation"
+    vi: "phương trình lùi Kolmogorov"
+  forms:
+    en: [backward equation, backward equations]
+    vi: [phương trình lùi]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain]
+- id: kolmogorov-forward-equation
+  term:
+    en: "Kolmogorov forward equation"
+    vi: "phương trình tiến Kolmogorov"
+  forms:
+    en: [forward equation, forward equations]
+    vi: [phương trình tiến]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain]
+- id: uniformized-chain
+  term:
+    en: "uniformized chain"
+    vi: "xích đều hóa"
+  forms:
+    en: [uniformized chains]
+    vi: [các xích đều hóa]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain, poisson-process]
+- id: mmc-queue
+  term:
+    en: "M/M/c queue"
+    vi: "hàng đợi M/M/c"
+  forms:
+    en: [M/M/c queues]
+    vi: [các hàng đợi M/M/c]
+  home: P4/06-chains-queues/07-ctq-mmc
+  prerequisites: [mm1-queue, birth-death-chain]
+- id: time-reversed-chain
+  term:
+    en: "time reversal of a chain"
+    vi: "đảo thời gian của xích"
+  forms:
+    en: [time reversal of the chain, time reversals of a chain, reversed chain]
+    vi: [xích đảo thời gian]
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [minimal-chain, detailed-balance]
+- id: burke-theorem
+  term:
+    en: "Burke's theorem"
+    vi: "định lý Burke"
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [mmc-queue, time-reversed-chain, poisson-process]
+- id: jackson-network
+  term:
+    en: "Jackson network"
+    vi: "mạng Jackson"
+  forms:
+    en: [Jackson networks]
+    vi: [các mạng Jackson]
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [mmc-queue]
+
+- id: renewal-process
+  term:
+    en: renewal process
+    vi: quá trình đổi mới
+  forms:
+    en: [renewal processes]
+    vi: [các quá trình đổi mới]
+  home: P4/07-renewal-theory/02-renw-process
+  prerequisites: [poisson-process, kolmogorov-strong-law]
+- id: renewal-function
+  term:
+    en: renewal function
+    vi: hàm đổi mới
+  forms:
+    en: [renewal functions]
+    vi: [các hàm đổi mới]
+  home: P4/07-renewal-theory/02-renw-process
+  prerequisites: [renewal-process]
+- id: elementary-renewal-theorem
+  term:
+    en: elementary renewal theorem
+    vi: định lý đổi mới sơ cấp
+  home: P4/07-renewal-theory/03-renw-elementary
+  prerequisites: [renewal-function, stopping-time]
+- id: renewal-equation
+  term:
+    en: renewal equation
+    vi: phương trình đổi mới
+  forms:
+    en: [renewal equations]
+    vi: [các phương trình đổi mới]
+  home: P4/07-renewal-theory/03-renw-elementary
+  prerequisites: [renewal-function]
+- id: blackwell-renewal-theorem
+  term:
+    en: Blackwell's renewal theorem
+    vi: định lý đổi mới Blackwell
+  forms:
+    en: [Blackwell renewal theorem]
+    vi: [định lý Blackwell về đổi mới]
+  home: P4/07-renewal-theory/04-renw-key
+  prerequisites: [renewal-function, positive-recurrent-state]
+- id: directly-riemann-integrable
+  term:
+    en: directly Riemann integrable
+    vi: khả tích Riemann trực tiếp
+  forms:
+    en: [direct Riemann integrability]
+    vi: [tính khả tích Riemann trực tiếp]
+  home: P4/07-renewal-theory/04-renw-key
+  prerequisites: [riemann-integral]
+- id: key-renewal-theorem
+  term:
+    en: key renewal theorem
+    vi: định lý đổi mới then chốt
+  home: P4/07-renewal-theory/04-renw-key
+  prerequisites: [renewal-equation, blackwell-renewal-theorem, directly-riemann-integrable]
+- id: renewal-reward-theorem
+  term:
+    en: renewal reward theorem
+    vi: định lý đổi mới có thưởng
+  home: P4/07-renewal-theory/06-renw-reward
+  prerequisites: [elementary-renewal-theorem]
+- id: regenerative-process
+  term:
+    en: regenerative process
+    vi: quá trình tái sinh
+  forms:
+    en: [regenerative processes]
+    vi: [các quá trình tái sinh]
+  home: P4/07-renewal-theory/06-renw-reward
+  prerequisites: [renewal-process]
+- id: littles-law
+  term:
+    en: Little's law
+    vi: định luật Little
+  forms:
+    en: [Little's formula]
+    vi: [công thức Little]
+  home: P4/07-renewal-theory/07-renw-queues
+  prerequisites: [renewal-reward-theorem]
+- id: mg1-queue
+  term:
+    en: M/G/1 queue
+    vi: hàng đợi M/G/1
+  forms:
+    en: [M/G/1 queues]
+    vi: [các hàng đợi M/G/1]
+  home: P4/07-renewal-theory/07-renw-queues
+  prerequisites: [poisson-process, stationary-distribution]
+- id: markov-chain-clt
+  term:
+    en: central limit theorem for Markov chains
+    vi: định lý giới hạn trung tâm cho xích Markov
+  home: P4/07-renewal-theory/08-renw-chain-clt
+  prerequisites: [positive-recurrent-state, standardized-sum]
+
+- id: offspring-distribution
+  term:
+    en: offspring distribution
+    vi: phân phối số con
+  forms:
+    en: [offspring distributions, offspring law, offspring laws]
+    vi: [phân phối của số con]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [branching-process, probability-generating-function]
+- id: subcritical-branching-process
+  term:
+    en: subcritical branching process
+    vi: quá trình phân nhánh dưới tới hạn
+  forms:
+    en: [subcritical branching processes, subcritical process]
+    vi: [quá trình dưới tới hạn]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [offspring-distribution, extinction-probability]
+- id: critical-branching-process
+  term:
+    en: critical branching process
+    vi: quá trình phân nhánh tới hạn
+  forms:
+    en: [critical branching processes]
+    vi: [các quá trình phân nhánh tới hạn]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [offspring-distribution, extinction-probability]
+- id: supercritical-branching-process
+  term:
+    en: supercritical branching process
+    vi: quá trình phân nhánh trên tới hạn
+  forms:
+    en: [supercritical branching processes, supercritical process]
+    vi: [quá trình trên tới hạn]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [offspring-distribution, extinction-probability]
+- id: size-biased-law
+  term:
+    en: size-biased law
+    vi: phân phối thiên lệch theo kích thước
+  forms:
+    en: [size-biased laws, size-biased distribution]
+    vi: [các phân phối thiên lệch theo kích thước]
+  home: P4/08-branching-processes/04-brp-martingale
+  prerequisites: [offspring-distribution]
+- id: kesten-stigum-theorem
+  term:
+    en: Kesten-Stigum theorem
+    vi: định lý Kesten-Stigum
+  forms:
+    en: [theorem of Kesten and Stigum]
+    vi: [định lý của Kesten và Stigum]
+  home: P4/08-branching-processes/04-brp-martingale
+  prerequisites: [supercritical-branching-process, size-biased-law, supermartingale]
+- id: total-progeny
+  term:
+    en: total progeny
+    vi: tổng số con cháu
+  forms:
+    en: [total progenies]
+    vi: [tổng số thành viên của dòng]
+  home: P4/08-branching-processes/05-brp-progeny
+  prerequisites: [offspring-distribution]
+- id: multitype-branching-process
+  term:
+    en: multitype branching process
+    vi: quá trình phân nhánh nhiều loại
+  forms:
+    en: [multitype branching processes, multitype Galton-Watson process]
+    vi: [quá trình Galton-Watson nhiều loại]
+  home: P4/08-branching-processes/06-brp-multitype
+  prerequisites: [offspring-distribution]
+- id: reed-frost-model
+  term:
+    en: Reed-Frost model
+    vi: mô hình Reed-Frost
+  forms:
+    en: [Reed-Frost epidemic, Reed-Frost epidemics]
+    vi: [dịch Reed-Frost]
+  home: P4/08-branching-processes/07-brp-epidemics
+  prerequisites: [branching-process, coupling]
+- id: basic-reproduction-number
+  term:
+    en: basic reproduction number
+    vi: số sinh sản cơ bản
+  forms:
+    en: [basic reproduction numbers]
+    vi: [hệ số lây nhiễm cơ bản]
+  home: P4/08-branching-processes/07-brp-epidemics
+  prerequisites: [reed-frost-model]
+- id: modification-of-process
+  term:
+    en: modification of a process
+    vi: bản sửa đổi của một quá trình
+  forms:
+    en: [modifications of a process, version of a process]
+    vi: [phiên bản của một quá trình]
+  home: P4/10-brownian-construction/02-bmc-modifications
+  prerequisites: [stochastic-process, finite-dimensional-distributions]
+- id: indistinguishable-processes
+  term:
+    en: indistinguishable processes
+    vi: các quá trình không phân biệt được
+  forms:
+    en: [indistinguishable]
+    vi: [không phân biệt được]
+  home: P4/10-brownian-construction/02-bmc-modifications
+  prerequisites: [modification-of-process]
+- id: kolmogorov-chentsov-theorem
+  term:
+    en: Kolmogorov-Chentsov theorem
+    vi: định lý Kolmogorov-Chentsov
+  forms:
+    en: [Kolmogorov continuity theorem]
+    vi: [định lý liên tục Kolmogorov]
+  home: P4/10-brownian-construction/03-bmc-chentsov
+  prerequisites: [modification-of-process, holder-continuous]
+- id: wiener-series
+  term:
+    en: Wiener series
+    vi: chuỗi Wiener
+  forms:
+    en: [Paley-Wiener series]
+    vi: [chuỗi Paley-Wiener]
+  home: P4/10-brownian-construction/06-bmc-wiener-series
+  prerequisites: [brownian-motion, uniform-convergence]
+- id: multidimensional-brownian-motion
+  term:
+    en: d-dimensional Brownian motion
+    vi: chuyển động Brown d chiều
+  forms:
+    en: [Brownian motion in several dimensions]
+    vi: [chuyển động Brown nhiều chiều]
+  home: P4/10-brownian-construction/07-bmc-dimensions
+  prerequisites: [brownian-motion, random-vector]
+
+- id: covariance-function
+  term:
+    en: covariance function
+    vi: hàm hiệp phương sai
+  forms:
+    en: [covariance functions]
+    vi: [hàm tự hiệp phương sai]
+  home: P4/09-gaussian-processes/02-gpr-covariance
+  prerequisites: [gaussian-process, gaussian-random-vector]
+- id: stationary-process
+  term:
+    en: stationary process
+    vi: quá trình dừng
+  forms:
+    en: [stationary processes, strictly stationary process, strictly stationary processes]
+    vi: [quá trình dừng mạnh]
+  home: P4/09-gaussian-processes/03-gpr-stationary
+  prerequisites: [gaussian-process]
+- id: weakly-stationary-process
+  term:
+    en: weakly stationary process
+    vi: quá trình dừng yếu
+  forms:
+    en: [weakly stationary processes, second-order stationary process]
+    vi: [quá trình dừng bậc hai]
+  home: P4/09-gaussian-processes/03-gpr-stationary
+  prerequisites: [stationary-process, covariance-function]
+- id: spectral-measure-process
+  term:
+    en: spectral measure of a stationary process
+    vi: độ đo phổ của quá trình dừng
+  forms:
+    en: [spectral density of a stationary process]
+    vi: [mật độ phổ của quá trình dừng]
+  home: P4/09-gaussian-processes/03-gpr-stationary
+  prerequisites: [weakly-stationary-process, bochner-theorem]
+- id: ornstein-uhlenbeck-process
+  term:
+    en: Ornstein-Uhlenbeck process
+    vi: quá trình Ornstein-Uhlenbeck
+  forms:
+    en: [Ornstein-Uhlenbeck processes]
+    vi: [quá trình Ornstein-Uhlenbeck dừng]
+  home: P4/09-gaussian-processes/04-gpr-ou
+  prerequisites: [stationary-process, brownian-motion, markov-property]
+- id: brownian-bridge
+  term:
+    en: Brownian bridge
+    vi: cầu Brown
+  forms:
+    en: [Brownian bridges]
+    vi: [cầu chuyển động Brown]
+  home: P4/09-gaussian-processes/05-gpr-bridge
+  prerequisites: [brownian-motion, covariance-function]
+- id: fractional-brownian-motion
+  term:
+    en: fractional Brownian motion
+    vi: chuyển động Brown phân thứ
+  forms:
+    en: [fractional Brownian motions]
+    vi: [chuyển động Brown phân số]
+  home: P4/09-gaussian-processes/05-gpr-bridge
+  prerequisites: [brownian-motion, covariance-function]
+- id: karhunen-loeve-expansion
+  term:
+    en: Karhunen-Loève expansion
+    vi: khai triển Karhunen-Loève
+  forms:
+    en: [Karhunen-Loève theorem, Karhunen-Loève expansions]
+    vi: [định lý Karhunen-Loève]
+  home: P4/09-gaussian-processes/06-gpr-karhunen
+  prerequisites: [covariance-function]
+- id: gaussian-process-regression
+  term:
+    en: Gaussian process regression
+    vi: hồi quy quá trình Gauss
+  forms:
+    en: [regression with a Gaussian process]
+    vi: [hồi quy bằng quá trình Gauss]
+  home: P4/09-gaussian-processes/07-gpr-regression
+  prerequisites: [covariance-function, gaussian-random-vector]
+
+- id: blumenthal-zero-one-law
+  term:
+    en: Blumenthal's 0-1 law
+    vi: luật 0-1 Blumenthal
+  forms:
+    en: [Blumenthal 0-1 law]
+    vi: [luật 0-1 của Blumenthal]
+  home: P4/11-brownian-paths/02-bpth-blumenthal
+  prerequisites: [brownian-motion, filtration, kolmogorov-zero-one-law]
+- id: levy-modulus-theorem
+  term:
+    en: Lévy's modulus of continuity theorem
+    vi: định lý môđun liên tục Lévy
+  forms:
+    en: [Lévy modulus of continuity]
+    vi: [môđun liên tục Lévy]
+  home: P4/11-brownian-paths/03-bpth-modulus
+  prerequisites: [brownian-motion, modulus-of-continuity]
+- id: point-of-increase
+  term:
+    en: point of increase
+    vi: điểm tăng
+  forms:
+    en: [points of increase]
+    vi: [các điểm tăng]
+  home: P4/11-brownian-paths/06-bpth-increase
+  prerequisites: [brownian-motion]
+- id: brownian-zero-set
+  term:
+    en: zero set of Brownian motion
+    vi: tập không điểm của chuyển động Brown
+  forms:
+    en: [Brownian zero set]
+    vi: [tập không điểm Brown]
+  home: P4/11-brownian-paths/07-bpth-zeros
+  prerequisites: [brownian-motion, measure-zero]
+
+- id: continuous-time-martingale
+  term:
+    en: martingale in continuous time
+    vi: martingale thời gian liên tục
+  forms:
+    en: [continuous-time martingale, continuous-time martingales, martingales in continuous time]
+    vi: [martingale với thời gian liên tục]
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [martingale, right-continuous-filtration]
+- id: right-continuous-filtration
+  term:
+    en: right-continuous filtration
+    vi: bộ lọc liên tục phải
+  forms:
+    en: [right-continuous filtrations]
+    vi: []
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [filtration]
+- id: usual-conditions
+  term:
+    en: usual conditions
+    vi: các điều kiện thông thường
+  forms:
+    en: []
+    vi: []
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [right-continuous-filtration]
+- id: cadlag-path
+  term:
+    en: càdlàg path
+    vi: quỹ đạo càdlàg
+  forms:
+    en: [càdlàg paths, càdlàg, cadlag]
+    vi: [càdlàg]
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [stochastic-process]
+- id: brownian-reflection-principle
+  term:
+    en: reflection principle for Brownian motion
+    vi: nguyên lý phản xạ cho chuyển động Brown
+  forms:
+    en: []
+    vi: []
+  home: P4/12-continuous-martingales/06-ctm-reflection
+  prerequisites: [brownian-motion, strong-markov-property]
+- id: arcsine-law
+  term:
+    en: arcsine law
+    vi: luật arcsin
+  forms:
+    en: [arcsine laws, Lévy's arcsine law]
+    vi: [luật arcsin của Lévy]
+  home: P4/12-continuous-martingales/06-ctm-reflection
+  prerequisites: [brownian-motion]
+- id: dynkin-formula
+  term:
+    en: Dynkin's formula
+    vi: công thức Dynkin
+  forms:
+    en: [Dynkin formula]
+    vi: []
+  home: P4/12-continuous-martingales/07-ctm-dynkin
+  prerequisites: [brownian-motion, continuous-time-martingale]
+
+- id: donsker-invariance-principle
+  term:
+    en: Donsker's invariance principle
+    vi: nguyên lý bất biến Donsker
+  forms:
+    en: [Donsker's theorem, functional central limit theorem]
+    vi: [định lý Donsker, định lý giới hạn trung tâm phiếm hàm]
+  home: P4/13-donsker/04-dnsk-donsker
+  prerequisites: [brownian-motion, tight-family]
+- id: skorokhod-embedding
+  term:
+    en: Skorokhod embedding
+    vi: phép nhúng Skorokhod
+  forms:
+    en: [Skorokhod embedding theorem, Skorokhod embeddings]
+    vi: [định lý nhúng Skorokhod]
+  home: P4/13-donsker/06-dnsk-skorokhod
+  prerequisites: [brownian-motion, stopping-time]
+
+- id: sub-gaussian-norm
+  term:
+    en: sub-Gaussian norm
+    vi: chuẩn dưới Gauss
+  forms:
+    en: [sub-Gaussian norms]
+    vi: []
+  home: P8/01-sub-gaussian/02-sgv-psi2
+  prerequisites: [random-variable, moment-generating-function, normal-distribution]
+- id: sub-exponential-norm
+  term:
+    en: sub-exponential norm
+    vi: chuẩn dưới mũ
+  forms:
+    en: [sub-exponential norms]
+    vi: []
+  home: P8/01-sub-gaussian/05-sgv-psi1
+  prerequisites: [sub-gaussian-norm]
+- id: orlicz-norm
+  term:
+    en: Orlicz norm
+    vi: chuẩn Orlicz
+  forms:
+    en: [Orlicz norms]
+    vi: []
+  home: P8/01-sub-gaussian/08-sgv-maxima
+  prerequisites: [sub-gaussian-norm]
+- id: khinchin-inequality-sub-gaussian
+  term:
+    en: Khinchin's inequality for sub-Gaussian sums
+    vi: bất đẳng thức Khinchin cho tổng dưới Gauss
+  forms:
+    en: []
+    vi: []
+  home: P8/01-sub-gaussian/04-sgv-sums
+  prerequisites: [sub-gaussian-norm]
+- id: bernstein-inequality-sums
+  term:
+    en: Bernstein's inequality for sums
+    vi: bất đẳng thức Bernstein cho tổng
+  forms:
+    en: []
+    vi: []
+  home: P8/01-sub-gaussian/06-sgv-bernstein
+  prerequisites: [sub-exponential-norm]
+- id: bennett-inequality
+  term:
+    en: Bennett's inequality
+    vi: bất đẳng thức Bennett
+  forms:
+    en: []
+    vi: []
+  home: P8/01-sub-gaussian/07-sgv-bennett
+  prerequisites: [bernstein-inequality-sums, poisson-distribution]
+- id: isotropic-random-vector
+  term:
+    en: isotropic random vector
+    vi: vectơ ngẫu nhiên đẳng hướng
+  forms:
+    en: [isotropic random vectors, isotropic vector, isotropic vectors]
+    vi: [vectơ đẳng hướng]
+  home: P8/02-random-vectors/03-rvd-isotropic
+  prerequisites: [random-vector, covariance, positive-semidefinite]
+- id: sub-gaussian-vector
+  term:
+    en: sub-Gaussian vector
+    vi: vectơ dưới Gauss
+  forms:
+    en: [sub-Gaussian vectors, sub-Gaussian random vector, sub-Gaussian random vectors]
+    vi: [vectơ ngẫu nhiên dưới Gauss]
+  home: P8/02-random-vectors/05-rvd-sub-gaussian
+  prerequisites: [sub-gaussian-norm, random-vector]
+- id: poincare-maxwell-borel-theorem
+  term:
+    en: Poincaré-Maxwell-Borel theorem
+    vi: định lý Poincaré-Maxwell-Borel
+  forms:
+    en: [Poincaré-Borel theorem, Maxwell-Poincaré-Borel theorem]
+    vi: []
+  home: P8/02-random-vectors/06-rvd-maxwell
+  prerequisites: [gaussian-random-vector, surface-measure]
+- id: grothendieck-inequality
+  term:
+    en: Grothendieck's inequality
+    vi: bất đẳng thức Grothendieck
+  forms:
+    en: [Grothendieck inequality]
+    vi: []
+  home: P8/02-random-vectors/08-rvd-grothendieck
+  prerequisites: [gaussian-random-vector, tensor-product, hilbert-space]
+- id: convex-distance-product-space
+  term:
+    en: convex distance on a product space
+    vi: khoảng cách lồi trên không gian tích
+  forms:
+    en: [convex distances on product spaces]
+    vi: []
+  home: P8/04-convex-distance/02-tcd-distance
+  prerequisites: [hamming-distance, convex-set]
+- id: convex-distance-inequality
+  term:
+    en: convex distance inequality
+    vi: bất đẳng thức khoảng cách lồi
+  forms:
+    en: []
+    vi: []
+  home: P8/04-convex-distance/03-tcd-inequality
+  prerequisites: [convex-distance-product-space, product-measure, holder-inequality]
+- id: spherical-cap
+  term:
+    en: spherical cap
+    vi: chỏm cầu
+  forms:
+    en: [spherical caps, cap of the sphere]
+    vi: []
+  home: P8/03-concentration/01-cms-opening
+  prerequisites: [surface-measure]
+- id: concentration-function
+  term:
+    en: concentration function
+    vi: hàm tập trung
+  forms:
+    en: [concentration functions]
+    vi: []
+  home: P8/03-concentration/02-cms-function
+  prerequisites: [metric-space, probability-measure, borel-set]
+- id: concentration-of-measure
+  term:
+    en: concentration of measure
+    vi: sự tập trung độ đo
+  forms:
+    en: [measure concentration]
+    vi: [tập trung độ đo]
+  home: P8/03-concentration/02-cms-function
+  prerequisites: [concentration-function, lipschitz-map, median]
+- id: gaussian-concentration
+  term:
+    en: Gaussian concentration inequality
+    vi: bất đẳng thức tập trung Gauss
+  forms:
+    en: [Gaussian concentration]
+    vi: [tập trung Gauss]
+  home: P8/03-concentration/03-cms-gauss
+  prerequisites: [gaussian-random-vector, lipschitz-map]
+- id: gaussian-isoperimetric-inequality
+  term:
+    en: Gaussian isoperimetric inequality
+    vi: bất đẳng thức đẳng chu Gauss
+  forms:
+    en: [Gaussian isoperimetry]
+    vi: []
+  home: P8/03-concentration/05-cms-isoperimetry
+  prerequisites: [gaussian-random-vector, borel-set]
+- id: efron-stein-inequality
+  term:
+    en: Efron-Stein inequality
+    vi: bất đẳng thức Efron-Stein
+  forms:
+    en: []
+    vi: []
+  home: P8/05-entropy-method/01-lsi-opening
+  prerequisites: [variance]
+- id: gaussian-poincare-inequality
+  term:
+    en: Gaussian Poincaré inequality
+    vi: bất đẳng thức Poincaré Gauss
+  forms:
+    en: []
+    vi: []
+  home: P8/05-entropy-method/02-lsi-poincare
+  prerequisites: [variance, gradient, gaussian-random-vector]
+- id: entropy-functional
+  term:
+    en: entropy functional
+    vi: phiếm hàm entropy
+  forms:
+    en: []
+    vi: []
+  home: P8/05-entropy-method/03-lsi-entropy
+  prerequisites: [expectation, convex-function]
+- id: pinsker-inequality
+  term:
+    en: Pinsker's inequality
+    vi: bất đẳng thức Pinsker
+  forms:
+    en: [Pinsker inequality]
+    vi: []
+  home: P8/05-entropy-method/04-lsi-relative
+  prerequisites: [relative-entropy, total-variation-distance]
+- id: log-sobolev-inequality
+  term:
+    en: logarithmic Sobolev inequality
+    vi: bất đẳng thức Sobolev lôgarit
+  forms:
+    en: [logarithmic Sobolev inequalities, log-Sobolev inequality, log-Sobolev inequalities]
+    vi: [bất đẳng thức log-Sobolev]
+  home: P8/05-entropy-method/05-lsi-gross
+  prerequisites: [entropy-functional, gradient, gaussian-random-vector]
+- id: herbst-argument
+  term:
+    en: Herbst argument
+    vi: lập luận Herbst
+  forms:
+    en: [Herbst's argument]
+    vi: []
+  home: P8/05-entropy-method/06-lsi-herbst
+  prerequisites: [entropy-functional, moment-generating-function]
+- id: entropy-method
+  term:
+    en: entropy method
+    vi: phương pháp entropy
+  forms:
+    en: []
+    vi: []
+  home: P8/05-entropy-method/06-lsi-herbst
+  prerequisites: [entropy-functional, herbst-argument]
+- id: self-bounding-function
+  term:
+    en: self-bounding function
+    vi: hàm tự chặn
+  forms:
+    en: [self-bounding functions]
+    vi: []
+  home: P8/05-entropy-method/07-lsi-self-bounding
+  prerequisites: [expectation]
+- id: transportation-cost-inequality
+  term:
+    en: transportation cost inequality
+    vi: bất đẳng thức chi phí vận tải
+  forms:
+    en: [transportation cost inequalities]
+    vi: []
+  home: P8/05-entropy-method/08-lsi-transport
+  prerequisites: [coupling, relative-entropy]
+- id: loewner-order
+  term:
+    en: Loewner order
+    vi: thứ tự Loewner
+  forms:
+    en: []
+    vi: []
+  home: P8/07-matrix-concentration/02-mci-order
+  prerequisites: [positive-semidefinite, partial-order]
+- id: operator-monotone-function
+  term:
+    en: operator monotone function
+    vi: hàm đơn điệu toán tử
+  forms:
+    en: [operator monotone functions, operator monotone]
+    vi: []
+  home: P8/07-matrix-concentration/02-mci-order
+  prerequisites: [loewner-order]
+- id: golden-thompson-inequality
+  term:
+    en: Golden-Thompson inequality
+    vi: bất đẳng thức Golden-Thompson
+  forms:
+    en: []
+    vi: []
+  home: P8/07-matrix-concentration/03-mci-golden-thompson
+  prerequisites: [matrix-exponential, trace]
+- id: lieb-concavity-theorem
+  term:
+    en: Lieb's concavity theorem
+    vi: định lý Lieb về tính lõm
+  forms:
+    en: [Lieb's theorem]
+    vi: [định lý Lieb]
+  home: P8/07-matrix-concentration/05-mci-lieb
+  prerequisites: [concave-function, matrix-exponential, positive-definite, trace]
+- id: matrix-bernstein-inequality
+  term:
+    en: matrix Bernstein inequality
+    vi: bất đẳng thức Bernstein cho ma trận
+  forms:
+    en: []
+    vi: [bất đẳng thức Bernstein ma trận]
+  home: P8/07-matrix-concentration/06-mci-bernstein
+  prerequisites: [lieb-concavity-theorem, loewner-order, spectral-norm]
+- id: matrix-khinchin-inequality
+  term:
+    en: matrix Khinchin inequality
+    vi: bất đẳng thức Khinchin cho ma trận
+  forms:
+    en: [matrix Khintchine inequality]
+    vi: [bất đẳng thức Khinchin ma trận]
+  home: P8/07-matrix-concentration/06-mci-bernstein
+  prerequisites: [lieb-concavity-theorem, loewner-order, spectral-norm]
+- id: matrix-chernoff-inequality
+  term:
+    en: matrix Chernoff inequality
+    vi: bất đẳng thức Chernoff cho ma trận
+  forms:
+    en: []
+    vi: [bất đẳng thức Chernoff ma trận]
+  home: P8/07-matrix-concentration/06-mci-bernstein
+  prerequisites: [lieb-concavity-theorem, loewner-order, positive-semidefinite]
+- id: effective-rank
+  term:
+    en: effective rank
+    vi: hạng hữu hiệu
+  forms:
+    en: [effective ranks, intrinsic dimension of a matrix]
+    vi: []
+  home: P8/07-matrix-concentration/07-mci-logarithm
+  prerequisites: [positive-semidefinite, trace, spectral-norm]
+- id: covering-number
+  term:
+    en: covering number
+    vi: số phủ
+  forms:
+    en: [covering numbers]
+    vi: []
+  home: P8/06-random-matrices/02-rmn-covering
+  prerequisites: [epsilon-net, metric-space]
+- id: packing-number
+  term:
+    en: packing number
+    vi: số xếp
+  forms:
+    en: [packing numbers]
+    vi: []
+  home: P8/06-random-matrices/02-rmn-covering
+  prerequisites: [metric-space]
+- id: decoupling
+  term:
+    en: decoupling
+    vi: phép tách rời
+  forms:
+    en: []
+    vi: []
+  home: P8/06-random-matrices/05-rmn-chaos
+  prerequisites: [conditional-expectation, convex-function]
+- id: hanson-wright-inequality
+  term:
+    en: Hanson-Wright inequality
+    vi: bất đẳng thức Hanson-Wright
+  forms:
+    en: []
+    vi: []
+  home: P8/06-random-matrices/05-rmn-chaos
+  prerequisites: [decoupling, sub-gaussian-norm, frobenius-norm, operator-norm]
+- id: davis-kahan-theorem
+  term:
+    en: Davis-Kahan theorem
+    vi: định lý Davis-Kahan
+  forms:
+    en: []
+    vi: []
+  home: P8/06-random-matrices/06-rmn-communities
+  prerequisites: [eigenvector, operator-norm]
+- id: stochastic-block-model
+  term:
+    en: stochastic block model
+    vi: mô hình khối ngẫu nhiên
+  forms:
+    en: [block model]
+    vi: [mô hình khối]
+  home: P8/06-random-matrices/06-rmn-communities
+  prerequisites: [independent-random-variables]
+- id: canonical-metric-process
+  term:
+    en: canonical metric of a process
+    vi: mêtric chính tắc của quá trình
+  forms:
+    en: [canonical metric]
+    vi: [mêtric chính tắc]
+  home: P8/08-gaussian-comparison/01-gcp-opening
+  prerequisites: [gaussian-process, metric-space]
+- id: gaussian-integration-by-parts
+  term:
+    en: Gaussian integration by parts
+    vi: tích phân từng phần Gauss
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/02-gcp-interpolation
+  prerequisites: [gaussian-random-vector]
+- id: gaussian-interpolation
+  term:
+    en: Gaussian interpolation
+    vi: phép nội suy Gauss
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/02-gcp-interpolation
+  prerequisites: [gaussian-integration-by-parts]
+- id: slepian-inequality
+  term:
+    en: Slepian's inequality
+    vi: bất đẳng thức Slepian
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/03-gcp-slepian
+  prerequisites: [gaussian-interpolation, canonical-metric-process]
+- id: sudakov-fernique-inequality
+  term:
+    en: Sudakov-Fernique inequality
+    vi: bất đẳng thức Sudakov-Fernique
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/04-gcp-sudakov-fernique
+  prerequisites: [gaussian-interpolation, canonical-metric-process]
+- id: gordon-inequality
+  term:
+    en: Gordon's inequality
+    vi: bất đẳng thức Gordon
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/05-gcp-gordon
+  prerequisites: [slepian-inequality]
+- id: chevet-inequality
+  term:
+    en: Chevet's inequality
+    vi: bất đẳng thức Chevet
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/06-gcp-matrices
+  prerequisites: [slepian-inequality]
+- id: sudakov-minoration
+  term:
+    en: Sudakov minoration
+    vi: cận dưới Sudakov
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/07-gcp-sudakov
+  prerequisites: [sudakov-fernique-inequality, covering-number]
+- id: gaussian-width
+  term:
+    en: Gaussian width
+    vi: độ rộng Gauss
+  forms:
+    en: [Gaussian widths]
+    vi: []
+  home: P8/08-gaussian-comparison/08-gcp-width
+  prerequisites: [gaussian-random-vector]
+- id: escape-theorem
+  term:
+    en: Gordon's escape theorem
+    vi: định lý thoát Gordon
+  forms:
+    en: [escape theorem]
+    vi: []
+  home: P8/08-gaussian-comparison/08-gcp-width
+  prerequisites: [gordon-inequality, gaussian-width]
+- id: empirical-measure
+  term:
+    en: empirical measure
+    vi: độ đo thực nghiệm
+  forms:
+    en: [empirical measures]
+    vi: []
+  home: P8/09-vc-dimension/01-vcu-opening
+  prerequisites: [probability-measure]
+- id: empirical-process
+  term:
+    en: empirical process
+    vi: quá trình thực nghiệm
+  forms:
+    en: [empirical processes]
+    vi: []
+  home: P8/09-vc-dimension/01-vcu-opening
+  prerequisites: [empirical-measure]
+- id: symmetrization-inequality
+  term:
+    en: symmetrization inequality
+    vi: bất đẳng thức đối xứng hóa
+  forms:
+    en: [symmetrization inequalities]
+    vi: []
+  home: P8/09-vc-dimension/02-vcu-symmetrization
+  prerequisites: [empirical-measure, independent-random-variables]
+- id: rademacher-complexity
+  term:
+    en: Rademacher complexity
+    vi: độ phức tạp Rademacher
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/02-vcu-symmetrization
+  prerequisites: [independent-random-variables]
+- id: shattered-set
+  term:
+    en: shattered set
+    vi: tập bị tách hoàn toàn
+  forms:
+    en: [shattered sets]
+    vi: []
+  home: P8/09-vc-dimension/03-vcu-dimension
+  prerequisites: [power-set]
+- id: growth-function-class
+  term:
+    en: growth function of a class
+    vi: hàm tăng trưởng của một lớp
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/03-vcu-dimension
+  prerequisites: [shattered-set]
+- id: vc-dimension
+  term:
+    en: VC dimension
+    vi: số chiều VC
+  forms:
+    en: [VC dimensions]
+    vi: []
+  home: P8/09-vc-dimension/03-vcu-dimension
+  prerequisites: [shattered-set]
+- id: sauer-shelah-lemma
+  term:
+    en: Sauer-Shelah lemma
+    vi: bổ đề Sauer-Shelah
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/04-vcu-sauer
+  prerequisites: [vc-dimension, growth-function-class]
+- id: uniform-law-of-large-numbers
+  term:
+    en: uniform law of large numbers
+    vi: luật số lớn đều
+  forms:
+    en: [uniform laws of large numbers]
+    vi: []
+  home: P8/09-vc-dimension/05-vcu-uniform
+  prerequisites: [empirical-measure]
+- id: rademacher-contraction
+  term:
+    en: contraction principle for Rademacher averages
+    vi: nguyên lý co cho trung bình Rademacher
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/07-vcu-functions
+  prerequisites: [rademacher-complexity]
+- id: sub-gaussian-process
+  term:
+    en: process with sub-Gaussian increments
+    vi: quá trình có gia số dưới Gauss
+  forms:
+    en: [processes with sub-Gaussian increments]
+    vi: []
+  home: P8/10-chaining/02-chn-increments
+  prerequisites: [gaussian-process, sub-gaussian-norm]
+- id: separable-process
+  term:
+    en: separable process
+    vi: quá trình khả li
+  forms:
+    en: [separable processes]
+    vi: []
+  home: P8/10-chaining/02-chn-increments
+  prerequisites: [gaussian-process]
+- id: chaining
+  term:
+    en: chaining
+    vi: phương pháp xâu chuỗi
+  forms:
+    en: []
+    vi: []
+  home: P8/10-chaining/03-chn-dudley
+  prerequisites: [sub-gaussian-process, covering-number]
+- id: dudley-inequality
+  term:
+    en: Dudley's inequality
+    vi: bất đẳng thức Dudley
+  forms:
+    en: []
+    vi: []
+  home: P8/10-chaining/03-chn-dudley
+  prerequisites: [chaining, entropy-integral]
+- id: entropy-integral
+  term:
+    en: entropy integral
+    vi: tích phân entropy
+  forms:
+    en: [entropy integrals]
+    vi: []
+  home: P8/10-chaining/03-chn-dudley
+  prerequisites: [covering-number]
+- id: exact-recovery
+  term:
+    en: exact recovery
+    vi: khôi phục chính xác
+  forms:
+    en: []
+    vi: []
+  home: P8/11-applications/01-aps-opening
+  prerequisites: [linear-system]
+- id: descent-cone
+  term:
+    en: descent cone
+    vi: nón giảm
+  forms:
+    en: [descent cones]
+    vi: []
+  home: P8/11-applications/05-aps-recovery
+  prerequisites: [convex-function, norm]
+- id: statistical-dimension
+  term:
+    en: statistical dimension
+    vi: số chiều thống kê
+  forms:
+    en: [statistical dimensions]
+    vi: []
+  home: P8/11-applications/08-aps-low-rank
+  prerequisites: [descent-cone, orthogonal-projection, gaussian-random-vector]
+- id: generic-chaining
+  term:
+    en: generic chaining
+    vi: phương pháp xâu chuỗi tổng quát
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/01-gnc-opening
+  prerequisites: [chaining, dudley-inequality]
+- id: admissible-sequence
+  term:
+    en: admissible sequence
+    vi: dãy chấp nhận được
+  forms:
+    en: [admissible sequences]
+    vi: []
+  home: P8/12-generic-chaining/02-gnc-gamma
+  prerequisites: [generic-chaining]
+- id: gamma-2-functional
+  term:
+    en: $\gamma_2$ functional
+    vi: phiếm hàm $\gamma_2$
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/02-gnc-gamma
+  prerequisites: [admissible-sequence, sub-gaussian-process]
+- id: growth-condition
+  term:
+    en: growth condition
+    vi: điều kiện tăng trưởng
+  forms:
+    en: [growth conditions]
+    vi: []
+  home: P8/12-generic-chaining/03-gnc-growth
+  prerequisites: [sudakov-minoration, gaussian-concentration]
+- id: majorizing-measure-theorem
+  term:
+    en: majorizing measure theorem
+    vi: định lý độ đo trội
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/05-gnc-majorizing
+  prerequisites: [gamma-2-functional, growth-condition, gaussian-process]
+- id: matrix-deviation-inequality
+  term:
+    en: matrix deviation inequality
+    vi: bất đẳng thức độ lệch của ma trận
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/07-gnc-deviation
+  prerequisites: [majorizing-measure-theorem, gaussian-width, isotropic-random-vector]
+- id: majorizing-measure
+  term:
+    en: majorizing measure
+    vi: độ đo trội
+  forms:
+    en: [majorizing measures]
+    vi: []
+  home: P8/12-generic-chaining/08-gnc-measures
+  prerequisites: [gamma-2-functional]
+- id: bernoulli-process
+  term:
+    en: Bernoulli process
+    vi: quá trình Bernoulli
+  forms:
+    en: [Bernoulli processes]
+    vi: []
+  home: P8/12-generic-chaining/08-gnc-measures
+  prerequisites: [sub-gaussian-process, gamma-2-functional]
+- id: selector-process
+  term:
+    en: selector process
+    vi: quá trình chọn
+  forms:
+    en: [selector processes]
+    vi: []
+  home: P8/12-generic-chaining/08-gnc-measures
+  prerequisites: [bernoulli-process]

@@ -1,7 +1,7 @@
 ---
 title: Định lý phần tử nguyên thủy
 source: content/A5-galois-theory/04-separability-normality/06-sepn-primitive.md
-source_hash: "0499f6d5"
+source_hash: "cccff2b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $L/K$ là một mở rộng. Một phần tử $\gamma \in L$ với $L = K(\
 
 ::: theorem thm:sepn-primitive-element (Định lý phần tử nguyên thủy)
 Mọi mở rộng hữu hạn tách được $L/K$ đều có một phần tử nguyên thủy. Chính xác hơn, cho $L = K(\alpha, \beta)$ hữu hạn với $\beta$ tách được trên $K$, và cho $K$ vô hạn. Khi đó $L = K(\alpha + c\beta)$ với mọi $c \in K$ trừ hữu hạn giá trị.
+:::
+
+::: lean thm:sepn-primitive-element
 :::
 
 Đây là **định lý phần tử nguyên thủy**. Trong phần thứ hai, chỉ $\beta$ cần tách được; $\alpha$ có thể là một phần tử đại số bất kỳ.
@@ -85,7 +88,7 @@ Thuật toán giả sử rằng $[L : \mathbb{Q}] = \deg f \cdot \deg g$, điề
 
 Định lý không còn đúng với các mở rộng không tách được. Ví dụ nhỏ nhất cần hai biến.
 
-::: proposition prop:sepn-no-primitive (Một mở rộng không có phần tử nguyên thủy)
+::: proposition prop:sepn-no-primitive (Một mở rộng không có phần tử nguyên thủy) {lean="none: phát biểu nói về trường hàm hữu tỉ hai biến trên F_p, và phép tính bậc trong Lean dài nên được để lại cho một lượt sau"}
 Cho $L = \mathbb{F}_p(s, t)$ là trường các hàm phân thức hai biến trên $\mathbb{F}_p$, và $K = \mathbb{F}_p(s^p, t^p)$. Khi đó $[L : K] = p^2$, và $L \neq K(\gamma)$ với mọi $\gamma \in L$.
 :::
 

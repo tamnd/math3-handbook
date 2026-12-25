@@ -1,7 +1,7 @@
 ---
 title: Mặt cầu Riemann
 source: content/N5-complex-analysis/01-holomorphic/04-hol-riemann-sphere.md
-source_hash: "516bc50f"
+source_hash: "43a8b6d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Hàm $1/z$ không xác định tại $0$, và $|1/z|$ tăng không bị chặn k
 ::: lean def:hol-extended-plane
 :::
 
-Ta dùng các quy tắc $z + \infty = \infty$ với $z \in \mathbb{C}$, $z \cdot \infty = \infty$ và $z / 0 = \infty$ với $z \neq 0$, và $z / \infty = 0$ với $z \in \mathbb{C}$. Các biểu thức $\infty + \infty$, $0 \cdot \infty$, $0/0$ và $\infty/\infty$ vẫn không xác định. Chỉ có một điểm $\infty$, không có một điểm $+\infty$ và một điểm $-\infty$: trong mặt phẳng, mọi hướng đều dẫn tới cùng một điểm ở vô cùng.
+Ta dùng các quy tắc $z + \infty = \infty$ với $z \in \mathbb{C}$, $z \cdot \infty = \infty$ và $z / 0 = \infty$ với $z \neq 0$, và $z / \infty = 0$ với $z \in \mathbb{C}$. Các biểu thức $\infty + \infty$, $0 \cdot \infty$, $0/0$ và $\infty/\infty$ vẫn không xác định. Chỉ có một điểm $\infty$, không có một điểm $+\infty$ và một điểm $-\infty$: trong mặt phẳng, mọi hướng đều dẫn tới cùng một điểm ở vô cực.
 
 ## Phép chiếu nổi
 
@@ -81,6 +81,9 @@ $$ (a_3 - a_0)(x^2 + y^2) + 2a_1 x + 2a_2 y - (a_3 + a_0) = 0 . $$ {#eq:hol-circ
 Nếu $a_3 \neq a_0$, tức là $N \notin \Pi$, đây là phương trình của một đường tròn, một điểm hoặc tập rỗng. Nếu $a_3 = a_0$, tức là $N \in \Pi$, đây là phương trình của một đường thẳng, vì khi đó $(a_1, a_2) \neq 0$ (nếu không thì $\Pi$ sẽ là $X_3 = 1$, mặt phẳng này chỉ cắt $S$ tại $N$). Vậy ảnh qua $P^{-1}$ của đường tròn $\Pi \cap S$ là một đường tròn hoặc một đường thẳng của $\mathbb{C}$; nó không phải một điểm hay tập rỗng, vì $P^{-1}$ là một song ánh và $\Pi \cap S$ là vô hạn.
 
 Ngược lại, một đường tròn $|z - c|^2 = \rho^2$ với $c = c_1 + ic_2$ và $\rho > 0$ có phương trình $x^2 + y^2 - 2c_1 x - 2c_2 y + |c|^2 - \rho^2 = 0$. Đó là @eq:hol-circle-equation với $a_1 = -c_1$, $a_2 = -c_2$, và $a_3, a_0$ thỏa $a_3 - a_0 = 1$ và $a_3 + a_0 = \rho^2 - |c|^2$. Một đường thẳng $2a_1 x + 2a_2 y = 2a_0$ là @eq:hol-circle-equation với $a_3 = a_0$. Trong cả hai trường hợp, $P$ biến đường cong vào $\Pi \cap S$, và theo phần thứ nhất, $P^{-1}(\Pi \cap S)$ là một đường tròn hoặc đường thẳng có cùng phương trình, nên ảnh là toàn bộ $\Pi \cap S$.
+:::
+
+::: lean thm:hol-stereographic-circles
 :::
 
 Chương 9 dùng @thm:hol-stereographic-circles để xem đường tròn và đường thẳng như một họ duy nhất. Trên mặt cầu, phép nghịch đảo $z \mapsto 1/z$ là phép quay một góc $\pi$ quanh trục thực (@exr:hol-inversion-sphere).

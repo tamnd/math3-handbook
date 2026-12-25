@@ -1,0 +1,11 @@
+key: wiener1927
+type: article
+authors: [Norbert Wiener]
+title: "The Spectrum of an Array and its Application to the Study of the Translation Properties of a Simple Class of Arithmetical Functions: Part One The Spectrum of an Array"
+journal: Journal of Mathematics and Physics
+volume: 6
+year: 1927
+pages: 145-157
+doi: 10.1002/sapm192761145
+open: false
+note: Defines the spectrum of a sequence of numbers through its correlations.

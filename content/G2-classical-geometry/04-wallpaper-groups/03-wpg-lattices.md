@@ -8,6 +8,9 @@ The vectors of the translations of the chessboard in @ex:wpg-chessboard are the 
 A **plane lattice** is a set $\Lambda = \mathbb{Z}\mathbf{u} + \mathbb{Z}\mathbf{v}$ of vectors, where $\mathbf{u}$ and $\mathbf{v}$ are linearly independent. The pair $\mathbf{u}, \mathbf{v}$ is a basis of $\Lambda$, and the parallelogram with the corners $0$, $\mathbf{u}$, $\mathbf{u} + \mathbf{v}$ and $\mathbf{v}$ is a [cell]{.idx} of $\Lambda$.
 :::
 
+::: lean def:wpg-lattice
+:::
+
 So $\mathbb{Z}^2$ is a plane lattice, and by @lem:wpg-discrete-translations so is the set $\Lambda$ of each discrete group with two independent translations. The set $\mathbb{Z}(1, 0) + \mathbb{Z}(\sqrt{2}, 0)$ is not a plane lattice: its vectors lie on one line and come arbitrarily close to $0$. As an abstract group a plane lattice is free abelian of rank $2$ (@def:fab-free-abelian).
 
 If $\mathbf{u}', \mathbf{v}'$ is another basis, then $\mathbf{u}' = a\mathbf{u} + b\mathbf{v}$ and $\mathbf{v}' = c\mathbf{u} + d\mathbf{v}$ with integers $a, b, c, d$, and in the same way back. The two matrices of integers are inverse to each other, so their determinants are integers with product $1$, that is $ad - bc = \pm 1$. Hence the area $|\det(\mathbf{u}, \mathbf{v})|$ of a cell does not depend on the basis. It is the [area of the lattice]{.idx}.
@@ -18,9 +21,12 @@ The group of a lattice is $H(\Lambda) = \{A \in O(2) : A\Lambda = \Lambda\}$. It
 A **reduced basis** of a plane lattice is a basis $\mathbf{u}, \mathbf{v}$ with $\lVert \mathbf{u} \rVert \le \lVert \mathbf{v} \rVert$ and $2|\mathbf{u} \cdot \mathbf{v}| \le \lVert \mathbf{u} \rVert^2$.
 :::
 
+::: lean def:wpg-reduced-basis
+:::
+
 The basis $(1, 1)$, $(1, -1)$ of the chessboard lattice is reduced. The basis $(1, 0)$, $(1, 1)$ of $\mathbb{Z}^2$ is not, since $2 (1, 0) \cdot (1, 1) = 2 > 1$.
 
-::: proposition prop:wpg-reduced-basis (Reduced bases)
+::: proposition prop:wpg-reduced-basis (Reduced bases) {lean="none: the proof is long and is left to a later pass"}
 1. Each plane lattice has a reduced basis.
 2. Let $\mathbf{u}, \mathbf{v}$ be a reduced basis. Then $\mathbf{u}$ is a shortest nonzero vector of $\Lambda$, and $\mathbf{v}$ is a shortest vector of $\Lambda$ that is not on the line $\mathbb{R}\mathbf{u}$. The vectors of $\Lambda$ off this line with the length $\lVert \mathbf{v} \rVert$ are $\pm\mathbf{v}$, together with $\pm(\mathbf{v} - \varepsilon\mathbf{u})$ if $2\mathbf{u} \cdot \mathbf{v} = \varepsilon \lVert \mathbf{u} \rVert^2$ with $\varepsilon = \pm 1$.
 :::
@@ -39,7 +45,7 @@ Take $\mathbf{u} = (5, 3)$ and $\mathbf{v} = (8, 5)$. Then $\mathbf{u} \cdot \ma
 
 A reduced basis tells us the group of the lattice. @fig:wpg-lattices shows the five cases.
 
-::: theorem thm:wpg-five-lattices (The five types of plane lattices)
+::: theorem thm:wpg-five-lattices (The five types of plane lattices) {lean="none: the proof is long and is left to a later pass"}
 Let $\mathbf{u}, \mathbf{v}$ be a reduced basis of a plane lattice $\Lambda$. Then $H(\Lambda)$ is given by the table.
 
 | Type | Reduced basis | $H(\Lambda)$ |
@@ -67,7 +73,7 @@ Let $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$. If $2\mathbf{u} \cdot
 The five types of plane lattices. In each panel two arrows show a reduced basis, and the shaded parallelogram is the cell it spans.
 :::
 
-::: definition def:wpg-lattice-type (Lattice type)
+::: definition def:wpg-lattice-type (Lattice type) {lean="none: the definition uses the group of the symmetries of a lattice, which this library has not defined yet"}
 A plane lattice $\Lambda$ is oblique if $H(\Lambda) = C_2$, square if $H(\Lambda) = D_4$ and hexagonal if $H(\Lambda) = D_6$. If $H(\Lambda) = D_2$, it is rectangular when it has a basis of vectors on the two mirrors of $H(\Lambda)$, and centred rectangular when it has none. These are the five **lattice types**.
 :::
 
@@ -75,7 +81,7 @@ The definition uses only $\Lambda$, and @thm:wpg-five-lattices reads the type fr
 
 Now the main restriction, the **crystallographic restriction**. A regular pentagon has a rotation of order $5$, but no lattice does.
 
-::: theorem thm:wpg-crystallographic (Crystallographic restriction)
+::: theorem thm:wpg-crystallographic (Crystallographic restriction) {lean="none: the proof is long and is left to a later pass"}
 If a rotation matrix $R_\theta$ maps a plane lattice $\Lambda$ onto itself, then the order of $R_\theta$ is $1$, $2$, $3$, $4$ or $6$.
 :::
 

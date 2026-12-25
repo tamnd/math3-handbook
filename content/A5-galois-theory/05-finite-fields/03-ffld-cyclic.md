@@ -10,6 +10,9 @@ In each example of @sec:ffld-order one element had all the nonzero elements as i
 Let $\mathbb{F}_q$ be a finite field. A **generator of the multiplicative group** is an element $g$ whose powers $g^0, g^1, \dots, g^{q-2}$ are all the elements of $\mathbb{F}_q^\times$. For such $g$ and $a \in \mathbb{F}_q^\times$, the **discrete logarithm in a finite field** of $a$ to the base $g$ is the unique $k$ with $0 \leq k < q - 1$ and $g^k = a$. We write it $\operatorname{ind}_g(a)$, as T1 does modulo a prime.
 :::
 
+::: lean def:ffld-generator
+:::
+
 ::: proposition prop:ffld-generators (Generators of the multiplicative group)
 Let $q$ be a prime power.
 
@@ -22,6 +25,9 @@ Let $q$ be a prime power.
 1. $\mathbb{F}_q^\times$ is a finite subgroup of itself, so it is cyclic by @prop:fab-field-cyclic. It has $q - 1$ elements.
 2. In a cyclic group of order $m$ with generator $g$, the element $g^k$ has order $m/\gcd(k, m)$. So $g^k$ has order $m$ exactly when $\gcd(k, m) = 1$, and there are $\varphi(m)$ such $k$ with $0 \leq k < m$.
 3. Let $m = q - 1$ and let $d$ be the order of $a$, which divides $m$. If $d < m$, then $m/d > 1$ has a prime factor $\ell$, and $d$ divides $m/\ell$. Then $a^{m/\ell} = 1$. Conversely, if $a^{m/\ell} = 1$ for some $\ell$, then $d \leq m/\ell < m$.
+:::
+
+::: lean prop:ffld-generators
 :::
 
 The test in part 3 needs only the primes that divide $q - 1$, and one power for each. A random element is a generator with probability $\varphi(q - 1)/(q - 1)$, which is at least $1/3$ for every field of this chapter. So a search over the elements ends after a few tries.

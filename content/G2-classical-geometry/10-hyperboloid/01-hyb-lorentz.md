@@ -9,6 +9,9 @@ The **Lorentz form** on $\mathbb{R}^3$ is
 $$\langle x, y \rangle = x_1 y_1 + x_2 y_2 - x_3 y_3 = x^{\mathsf{T}} J y, \qquad J = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & -1 \end{pmatrix}.$$
 :::
 
+::: lean def:hyb-lorentz-form
+:::
+
 In Chapters 10 to 12 the brackets $\langle x, y \rangle$ mean the Lorentz form, and $x \cdot y$ is the dot product. The form is symmetric and bilinear (@def:form-bilinear). Its matrix $J$ is invertible, so it is nondegenerate (@def:form-nondegenerate), and its signature is $(2, 1)$ (@def:form-signature). By Sylvester's law (@thm:form-sylvester), each form of signature $(2, 1)$ on $\mathbb{R}^3$ has the matrix $J$ in a suitable basis. So this one form covers all cases. Note that $J^2 = I$ and $\langle J a, x \rangle = a \cdot x$.
 
 ## Three kinds of vectors
@@ -17,8 +20,14 @@ In Chapters 10 to 12 the brackets $\langle x, y \rangle$ mean the Lorentz form, 
 Let $x \ne 0$ be a vector of $\mathbb{R}^3$. It is a **timelike vector** when $\langle x, x \rangle < 0$, a **spacelike vector** when $\langle x, x \rangle > 0$, and a **lightlike vector** when $\langle x, x \rangle = 0$.
 :::
 
+::: lean def:hyb-timelike
+:::
+
 ::: definition def:hyb-light-cone (Light cone)
 The **light cone** is the set of the vectors $x$ with $\langle x, x \rangle = 0$, that is, $x_1^2 + x_2^2 = x_3^2$.
+:::
+
+::: lean def:hyb-light-cone
 :::
 
 Write $x' = (x_1, x_2)$. A vector is timelike when $|x'| < |x_3|$, inside the double cone of @fig:hyb-light-cone, and spacelike when $|x'| > |x_3|$, outside it. The names come from physics. Hermann Minkowski in 1908 joined space and time into one space with such a form, with $x_3$ as time [@minkowski1909]. Light from $0$ spreads along the cone, and a slower body moves inside it.
@@ -39,11 +48,14 @@ $$|x_3| \, |y_3| = |x' \cdot y'| \le |x'| \, |y'| < |x_3| \, |y'|.$$
 So $|y_3| < |y'|$ and $\langle y, y \rangle > 0$. For the second claim, $a = \langle v, x \rangle / \langle x, x \rangle$ and $z = v - a x$ is the only choice.
 :::
 
+::: lean lem:hyb-complement
+:::
+
 So on the plane $x^{\perp}$ the Lorentz form is an inner product, with lengths and angles. This is why angles make sense in the hyperbolic plane.
 
 ## The reversed inequality
 
-::: theorem thm:hyb-reverse-cauchy-schwarz (Reversed Cauchy-Schwarz inequality)
+::: theorem thm:hyb-reverse-cauchy-schwarz (Reversed Cauchy-Schwarz inequality) {lean="none: this library has not stated it yet"}
 Let $x$ be timelike and $y$ any vector.
 
 1. $\langle x, y \rangle^2 \ge \langle x, x \rangle \langle y, y \rangle$, with equality exactly when $y$ is a multiple of $x$.

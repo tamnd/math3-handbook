@@ -14,6 +14,9 @@ Eight data points at $x = 0, \dots, 7$. Black: the interpolating polynomial of d
 Let $a = x_0 < x_1 < \dots < x_n = b$ be knots. A **cubic spline** on them is a function $s \in C^2[a, b]$ that is a polynomial of degree at most 3 on each $[x_i, x_{i + 1}]$. A **natural cubic spline** also has $s''(a) = s''(b) = 0$.
 :::
 
+::: lean def:itp-spline
+:::
+
 The name comes from the thin wooden ruler, the spline, that draftsmen bent through pegs; Schoenberg gave the mathematical definition [@schoenberg1946]. Count the conditions for an interpolating spline: $n$ cubics have $4n$ coefficients, and the values at the knots and the continuity of $s'$ and $s''$ at the $n - 1$ interior knots give $2n + 2(n - 1) = 4n - 2$ conditions. Two conditions remain, one at each end. The natural spline takes $s'' = 0$ there.
 
 Let $h_i = x_{i + 1} - x_i$, let $d_i = (y_{i + 1} - y_i)/h_i$ be the slope of the chord, and let $M_i = s''(x_i)$ be the unknown second derivatives. On $[x_i, x_{i + 1}]$ the function $s''$ is linear, from $M_i$ to $M_{i + 1}$. Integrating twice and fitting the values $y_i, y_{i + 1}$ gives
@@ -21,7 +24,7 @@ $$ s(x) = M_i \frac{(x_{i + 1} - x)^3}{6 h_i} + M_{i + 1} \frac{(x - x_i)^3}{6 h
 This $s$ is continuous with a continuous $s''$ for any $M_i$. The slope at $x_i$ from the right is $d_i - h_i (2 M_i + M_{i + 1})/6$ and from the left is $d_{i - 1} + h_{i - 1} (M_{i - 1} + 2 M_i)/6$. They agree when
 $$ h_{i - 1} M_{i - 1} + 2 (h_{i - 1} + h_i) M_i + h_i M_{i + 1} = 6 (d_i - d_{i - 1}), \qquad i = 1, \dots, n - 1 . $$ {#eq:itp-spline-system}
 
-::: proposition prop:itp-spline-system (The spline system)
+::: proposition prop:itp-spline-system (The spline system) {lean="none: Mathlib has no splines, the piecewise cubic polynomials with two continuous derivatives"}
 For any knots and values there is exactly one natural cubic spline $s$ with $s(x_i) = y_i$. Its second derivatives $M_1, \dots, M_{n - 1}$ solve @eq:itp-spline-system with $M_0 = M_n = 0$.
 :::
 
@@ -58,7 +61,7 @@ and the system stays diagonally dominant. The `Spline` function takes a flag for
 
 The natural spline has a property that explains its name.
 
-::: theorem thm:itp-holladay (Holladay's theorem)
+::: theorem thm:itp-holladay (Holladay's theorem) {lean="none: Mathlib has no splines, the piecewise cubic polynomials with two continuous derivatives"}
 Let $s$ be the natural cubic spline with $s(x_i) = y_i$, $i = 0, \dots, n$, $n \ge 1$. For every $g \in C^2[a, b]$ with $g(x_i) = y_i$,
 $$ \int_a^b s''(x)^2 \, dx \le \int_a^b g''(x)^2 \, dx , $$
 with equality only for $g = s$ [@holladay1957].

@@ -12,6 +12,9 @@ $$ (S + T)v = Sv + Tv , \qquad (cT)v = c(Tv) , $$
 is the **space of linear maps** from $V$ to $W$. We write $\operatorname{End}(V)$ for $\operatorname{Hom}(V, V)$, the space of the operators on $V$.
 :::
 
+::: lean def:fld-hom-space
+:::
+
 Sums and multiples of linear maps are linear, and the zero map $v \mapsto 0$ is linear, so $\operatorname{Hom}(V, W)$ is a subspace of the space $W^V$ of all functions from $V$ to $W$. The name comes from "homomorphism", a map that keeps the operations. In $\operatorname{End}(V)$ there is also a product, the composition $ST$, and Part II of this volume is about it.
 
 ## A map is free on a basis
@@ -45,6 +48,9 @@ If $V$ and $W$ are finite-dimensional, then $\dim \operatorname{Hom}(V, W) = \di
 
 ::: proof
 The isomorphism to $F^{m \times n}$ sends $E_{ij}$ to the matrix with 1 at the place $(i, j)$ and 0 elsewhere. These $mn$ matrices form a basis of $F^{m \times n}$: the matrix $A$ is the combination $\sum_{i, j} a_{ij}E_{ij}$, and this combination is zero only when all $a_{ij}$ are zero. An isomorphism takes a basis to a basis.
+:::
+
+::: lean prop:fld-dim-hom
 :::
 
 @fig:fld-hom-grid shows the six maps for $V = F^3$ and $W = F^2$. Over a finite field $\mathbb{F}_q$ the proposition counts linear maps: there are $q^{mn}$ linear maps from $\mathbb{F}_q^n$ to $\mathbb{F}_q^m$, one for each matrix. For instance $\mathbb{F}_2^2$ has $2^4 = 16$ operators, and @exr:fld-dim-hom finds how many of them are invertible.

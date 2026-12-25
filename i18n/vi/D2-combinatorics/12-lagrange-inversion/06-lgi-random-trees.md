@@ -1,7 +1,7 @@
 ---
 title: Cây ngẫu nhiên
 source: content/D2-combinatorics/12-lagrange-inversion/06-lgi-random-trees.md
-source_hash: "1402af21"
+source_hash: "53cc4b6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Tổng số con cháu $N = Z_0 + Z_1 + Z_2 + \dots$ là số nút của cây, c�
 $$ \mathbb{E}\bigl[x^N ; N < \infty\bigr] = \sum_t \Bigl( \prod_v p_{c(v)} \Bigr) x^{\lvert t \rvert} . $$
 Đây là chuỗi $S$ trong chứng minh bằng cây ở @sec:lgi-plane-trees với các trọng số $\phi_k = p_k$, nên nó là nghiệm $T$ của $T = x \, \phi(T)$.
 
-::: theorem thm:lgi-dwass (Công thức Dwass)
+::: theorem thm:lgi-dwass (Công thức Dwass) {lean="none: needs random walks; rests on Lagrange inversion"}
 Cho $\xi_1, \xi_2, \dots$ là các biến độc lập có phân phối số con, và cho $S_n = \xi_1 + \dots + \xi_n$. Nếu gia đình bắt đầu với $k \ge 1$ thành viên thì với $n \ge 1$
 $$ \mathbb{P}(N = n) = \frac{k}{n} \, \mathbb{P}(S_n = n - k) . $$ {#eq:lgi-dwass}
 :::
@@ -41,14 +41,14 @@ $$ \mathbb{P}(N = n) = \frac{1}{n} \, e^{-n\lambda} \frac{(n\lambda)^{n-1}}{(n -
 
 ## Trường hợp tới hạn
 
-P1 đã chứng minh rằng gia đình tuyệt chủng với xác suất 1 khi kỳ vọng $\mu$ nhiều nhất là 1. Trong trường hợp tới hạn $\mu = 1$, cây là hữu hạn, nhưng kích thước của nó có đuôi nặng. Với phân phối Poisson có $\lambda = 1$, công thức Stirling của Chương 11 cho
+Cho $p_1 < 1$. P1 đã chứng minh rằng khi đó gia đình tuyệt chủng với xác suất 1 nếu kỳ vọng $\mu$ nhiều nhất là 1. Trong trường hợp tới hạn $\mu = 1$, cây là hữu hạn, nhưng kích thước của nó có đuôi nặng. Với phân phối Poisson có $\lambda = 1$, công thức Stirling của Chương 11 cho
 $$ \mathbb{P}(N = n) = \frac{n^{n-1} e^{-n}}{n!} \sim \frac{n^{n-1} e^{-n}}{\sqrt{2\pi n} \, (n/e)^n} = \frac{1}{\sqrt{2\pi}} \, n^{-3/2} . $$
 @fig:lgi-progeny cho thấy các giá trị chính xác và dạng này. Cùng thừa số $n^{-3/2}$ xuất hiện với mọi phân phối tới hạn có phương sai hữu hạn $\sigma^2 > 0$ mà không tập trung trên một lưới $d\mathbb{Z}$ với $d > 1$. Theo một định lý giới hạn địa phương, $\mathbb{P}(S_n = n - 1)$ gần với mật độ chuẩn tại kỳ vọng của nó, $1/(\sigma \sqrt{2\pi n})$, và @eq:lgi-dwass chia nó cho $n$:
 $$ \mathbb{P}(N = n) \sim \frac{1}{\sigma \sqrt{2\pi}} \, n^{-3/2} . $$ {#eq:lgi-critical}
 Vì $\sum_n n \cdot n^{-3/2}$ phân kỳ, kỳ vọng $\mathbb{E}[N]$ là vô hạn, dù $N$ hữu hạn với xác suất 1. Điều này khớp với $\mathbb{E}[Z_n] = 1$ cho mỗi thế hệ của P1.
 
 ::: figure fig:lgi-progeny {fig=d2-lgi-progeny width=0.9}
-Phân phối của tổng số con cháu với phân phối số con Poisson có kỳ vọng 1, các giá trị $\mathbb{P}(N = n) = n^{n-1} e^{-n}/n!$ trên thang logarit, với $n = 1, \dots, 10$ và với khoảng 30 giá trị $n$ lớn hơn đến 200. Đường nét đứt là $n^{-3/2}/\sqrt{2\pi}$. Các điểm tiến dần đến đường thẳng, và tỉ số là $0.92$ với $n = 1$ và trên $0.999$ với $n = 200$.
+Phân phối của tổng số con cháu với phân phối số con Poisson có kỳ vọng 1, các giá trị $\mathbb{P}(N = n) = n^{n-1} e^{-n}/n!$ trên thang lôgarit, với $n = 1, \dots, 10$ và với khoảng 30 giá trị $n$ lớn hơn đến 200. Đường nét đứt là $n^{-3/2}/\sqrt{2\pi}$. Các điểm tiến dần đến đường thẳng, và tỉ số là $0.92$ với $n = 1$ và trên $0.999$ với $n = 200$.
 :::
 
 ## Cây ngẫu nhiên đều

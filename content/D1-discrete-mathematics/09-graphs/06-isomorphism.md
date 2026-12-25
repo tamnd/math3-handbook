@@ -20,6 +20,9 @@ $$ uv \in E(G) \iff f(u) f(v) \in E(H) . $$
 When there is an isomorphism from $G$ to $H$, the graphs are **isomorphic**, and we write $G \cong H$.
 :::
 
+::: lean def:graph-isomorphism
+:::
+
 The condition has two directions. An edge goes to an edge, and a non-edge goes to a non-edge. Since $f$ is a bijection, $f$ gives a bijection from $E(G)$ to $E(H)$, so isomorphic graphs have the same number of edges.
 
 ::: proposition prop:graph-isomorphism-equivalence (Isomorphism is an equivalence relation)
@@ -47,12 +50,18 @@ To show that two graphs are isomorphic, we give an isomorphism and check the edg
 A graph **invariant** is a property or a number that is the same for any two isomorphic graphs.
 :::
 
+::: lean def:graph-invariant
+:::
+
 ::: proposition prop:isomorphism-invariants (Some invariants)
 If $G \cong H$, then $G$ and $H$ have the same number of vertices, the same number of edges, the same degree sequence and the same number of triangles, and $\overline{G} \cong \overline{H}$.
 :::
 
 ::: proof
 Let $f$ be an isomorphism from $G$ to $H$. It is a bijection on the vertices, and we saw that it gives a bijection on the edges. For a vertex $v$, the map $f$ sends the neighbours of $v$ to neighbours of $f(v)$, and each neighbour of $f(v)$ has the form $f(u)$ with $u$ a neighbour of $v$. So $f$ maps $N(v)$ onto $N(f(v))$ and $\deg_H f(v) = \deg_G v$. Thus the list of degrees of $H$ is the list of degrees of $G$ in another order, and the sorted lists agree. A triangle $\{u, v, w\}$ of $G$ has its three pairs in $E(G)$, so $\{f(u), f(v), f(w)\}$ is a triangle of $H$. The same argument with $f^{-1}$ maps the triangles of $H$ back, so the counts agree. Last, $f$ sends non-edges to non-edges in both directions, which is the condition for an isomorphism from $\overline{G}$ to $\overline{H}$.
+:::
+
+::: lean prop:isomorphism-invariants
 :::
 
 Each invariant can only separate graphs. Two graphs can agree on all the invariants of @prop:isomorphism-invariants and still not be isomorphic, but when they differ on one, they are not isomorphic. @fig:non-isomorphic shows two graphs with 6 vertices, 9 edges and the degree sequence $(3, 3, 3, 3, 3, 3)$. The prism has two triangles. The graph $K_{3,3}$ has none, since it is bipartite and a triangle would need two of its vertices on the same side. So they are not isomorphic.
@@ -75,6 +84,9 @@ The number of graphs on a fixed set of $n$ vertices is $2^{\binom{n}{2}}$.
 
 ::: proof
 A graph on $V$ is a choice of the edge set, which is any subset of the $\binom{n}{2}$ pairs of $V$. A set with $\binom{n}{2}$ elements has $2^{\binom{n}{2}}$ subsets.
+:::
+
+::: lean prop:graph-count-labelled
 :::
 
 For $n = 3$ this gives 8 labelled graphs, but only 4 up to isomorphism, one for each number of edges. An isomorphism class contains at most $n!$ labelled graphs on $V$, one for each bijection of $V$ onto itself, and often fewer. So the number of unlabelled graphs on $n$ vertices is at least

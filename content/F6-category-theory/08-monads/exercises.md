@@ -88,6 +88,9 @@ example {C D : Type*} [Category C] [Category D] {F : C ⥤ D} {G : D ⥤ C}
 ```
 :::
 
+::: lean exr:mnd-lean
+:::
+
 ## Talk about it
 
 - A monad looks like a monoid, with $\mu$ as the product and $\eta$ as the unit. Explain to a friend in what sense a monad is a monoid, and in what category.

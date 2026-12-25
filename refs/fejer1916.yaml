@@ -1,0 +1,11 @@
+key: fejer1916
+type: article
+authors: ["Leopold Fejér"]
+title: Über trigonometrische Polynome
+journal: Journal für die reine und angewandte Mathematik
+volume: 146
+year: 1916
+pages: 53-82
+doi: 10.1515/crll.1916.146.53
+open: false
+note: "Nonnegative trigonometric polynomials as squares of moduli, the number of factors, and sharp bounds for coefficients; the general proof is credited to F. Riesz."

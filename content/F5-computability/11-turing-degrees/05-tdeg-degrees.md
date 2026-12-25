@@ -8,13 +8,16 @@ Turing reducibility is a preorder (@prop:ahier-preorder), so it groups sets into
 The **Turing degree** of a set $A$ is $\deg(A) = \{ B : B \equiv_T A \}$. We write $\deg(A) \le \deg(B)$ if $A \le_T B$, and $\deg(A) < \deg(B)$ if $A <_T B$. Let $\mathbf{0} = \deg(\emptyset)$ and $\mathbf{0}' = \deg(\emptyset')$. A degree is *c.e.* if it holds a c.e. set.
 :::
 
+::: lean def:tdeg-turing-degree
+:::
+
 Bold letters $\mathbf{a}, \mathbf{b}, \dots$ stand for degrees. The order is well defined and is a partial order, as for m-degrees. $\mathbf{0}$ is the set of decidable sets, and it is the least degree, since a decidable set is $\le_T$ every set. $\mathbf{0}' = \deg(K)$ by @prop:ahier-empty-jump. The join $\deg(A) \vee \deg(B) = \deg(A \oplus B)$ is the least upper bound (@exr:tdeg-join-lub). The jump $\deg(A)' = \deg(A')$ is well defined by @prop:ahier-jump-monotone, and $\mathbf{a} < \mathbf{a}'$ by @thm:ahier-jump. Every c.e. set is $\le_1 \emptyset'$ by the same theorem, so every c.e. degree lies in the interval from $\mathbf{0}$ to $\mathbf{0}'$. @fig:tdeg-degrees draws these facts.
 
 ::: figure fig:tdeg-degrees {fig=f5-tdeg-degrees width=0.9}
 The Turing degrees, with $\mathbf{0}$ at the bottom. The jump moves each degree up: $\mathbf{0} < \mathbf{0}' < \mathbf{0}''$. The shaded diamond holds the degrees at or below $\mathbf{0}'$, among them every c.e. degree, and the dashed diamond holds the degrees between $\mathbf{0}'$ and $\mathbf{0}''$. The degrees $\mathbf{a}$ and $\mathbf{b}$ of @thm:tdeg-kleene-post are incomparable, below $\mathbf{0}'$, and their join $\mathbf{a} \vee \mathbf{b}$ lies above both.
 :::
 
-::: proposition prop:tdeg-uncountable (Countable degrees, uncountably many)
+::: proposition prop:tdeg-uncountable (Countable degrees, uncountably many) {lean="none: this library has no numbering of the functions computable in an oracle yet"}
 Each degree is a countable set, and only countably many degrees lie below a given degree. There are uncountably many degrees.
 :::
 
@@ -26,7 +29,7 @@ Fix $A$. Each $B \le_T A$ has $\chi_B = \varphi^A_e$ for some $e$, and each $e$ 
 
 Are any two degrees comparable? Kleene and Post showed that they are not, even below $\mathbf{0}'$ [@kleenepost1954]. We build $A$ and $B$ by finite strings of $0$s and $1$s, as in @prop:ahier-use. A string $\tau'$ *extends* $\tau$ if $\tau$ is an initial part of $\tau'$. We write $\varphi^\tau_e(x) = y$ if the run of oracle program $e$ on $x$ halts with output $y$ and asks only about numbers $z$ below the length $|\tau|$ of $\tau$, with the answer yes exactly when $\tau(z) = 1$.
 
-::: theorem thm:tdeg-kleene-post (Kleene and Post)
+::: theorem thm:tdeg-kleene-post (Kleene and Post) {lean="none: the proof is a finite extension construction, and it is long"}
 There are sets $A, B \le_T \emptyset'$ with $A \not\le_T B$ and $B \not\le_T A$. So $\deg(A)$ and $\deg(B)$ are incomparable degrees below $\mathbf{0}'$.
 :::
 

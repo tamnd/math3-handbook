@@ -1,7 +1,7 @@
 ---
 title: Định lý Glivenko-Cantelli
 source: content/P2-statistics/01-descriptive-statistics/05-desc-glivenko.md
-source_hash: "2f874052"
+source_hash: "dcc9b785"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cận trên đúng chạy trên không đếm được các điểm, nên trư�
 ::: theorem thm:desc-glivenko-cantelli (Glivenko-Cantelli)
 Cho $X_1, X_2, \ldots$ độc lập cùng phân phối với hàm phân phối $F$, và cho $F_n$ là hàm phân phối thực nghiệm của $X_1, \ldots, X_n$. Khi đó
 $$ \sup_{x \in \mathbb{R}} \lvert F_n(x) - F(x) \rvert \to 0 \quad \text{hầu chắc chắn.} $$
+:::
+
+::: lean thm:desc-glivenko-cantelli
 :::
 
 Phát biểu này là **định lý Glivenko-Cantelli**. Chứng minh cần một ý tưởng: một hàm phân phối không thể thay đổi nhiều giữa hai điểm của một lưới mịn trên trục tung của nó. Vậy chỉ cần kiểm soát $F_n$ tại hữu hạn điểm, và @thm:desc-ecdf-pointwise làm việc đó. @fig:desc-glivenko-grid biểu diễn lưới này.
@@ -46,7 +49,7 @@ Chứng minh không dùng tính chất nào của $F$ ngoài những tính chấ
 
 Chứng minh không cho tốc độ. @prop:desc-ecdf-moments nói rằng tại một điểm, sai số có cỡ $\frac{1}{\sqrt n}$. Một cận cho cận trên đúng ra đời năm 1956 từ Aryeh Dvoretzky, Jack Kiefer và Jacob Wolfowitz, với một hằng số chưa biết [@dvoretzky1956]. Pascal Massart tìm ra hằng số tốt nhất năm 1990 [@massart1990].
 
-::: theorem thm:desc-dkw (Bất đẳng thức của Dvoretzky, Kiefer và Wolfowitz)
+::: theorem thm:desc-dkw (Bất đẳng thức của Dvoretzky, Kiefer và Wolfowitz) {lean="none: Mathlib không có bất đẳng thức Dvoretzky, Kiefer và Wolfowitz, cũng không có quá trình thực nghiệm; chứng minh dài"}
 Cho $X_1, \ldots, X_n$ là một mẫu độc lập cùng phân phối từ một hàm phân phối $F$ bất kỳ. Với mọi $\varepsilon > 0$,
 $$ \mathbb{P}\Bigl( \sup_{x \in \mathbb{R}} \lvert F_n(x) - F(x) \rvert > \varepsilon \Bigr) \le 2 e^{-2 n \varepsilon^2} . $$
 :::

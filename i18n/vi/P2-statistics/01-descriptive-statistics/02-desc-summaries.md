@@ -1,7 +1,7 @@
 ---
 title: Tâm và độ phân tán
 source: content/P2-statistics/01-descriptive-statistics/02-desc-summaries.md
-source_hash: "c030a497"
+source_hash: "285a70fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,18 @@ Vậy tổng bình phương các độ lệch so với $c$ nhỏ nhất tại $c
 Viết $x_i - c = (x_i - \bar{x}) + (\bar{x} - c)$ và khai triển bình phương. Tổng các số hạng chéo là $2 (\bar{x} - c) \sum_i (x_i - \bar{x})$, và $\sum_i (x_i - \bar{x}) = n\bar{x} - n\bar{x} = 0$. Số hạng cuối $n (\bar{x} - c)^2$ dương trừ khi $c = \bar{x}$.
 :::
 
+::: lean prop:desc-mean-minimizes
+:::
+
 ::: proposition prop:desc-median-minimizes (Một trung vị cực tiểu hóa tổng các độ lệch tuyệt đối)
 Đặt $g(c) = \sum_{i=1}^n \lvert x_i - c \rvert$. Nếu $n$ lẻ, $g$ đạt giá trị nhỏ nhất chỉ tại trung vị $x_{((n+1)/2)}$. Nếu $n$ chẵn, $g$ đạt giá trị nhỏ nhất tại mọi điểm của khoảng $[x_{(n/2)}, x_{(n/2+1)}]$, và do đó tại trung vị.
 :::
 
 ::: proof
 Mỗi số hạng $\lvert x_i - c \rvert$ là một hàm liên tục của $c$ với hệ số góc $-1$ khi $c < x_i$ và $+1$ khi $c > x_i$. Vậy $g$ liên tục và tuyến tính từng khúc. Tại một điểm $c$ không phải là một giá trị dữ liệu, hệ số góc của nó là $L(c) - R(c)$, trong đó $L(c)$ là số giá trị nằm dưới $c$ và $R(c) = n - L(c)$ là số giá trị nằm trên $c$. Hệ số góc âm khi có ít hơn $\frac{n}{2}$ giá trị nằm dưới $c$, và dương khi có nhiều hơn $\frac{n}{2}$ giá trị như vậy. Với $n$ lẻ, hệ số góc đổi dấu tại $x_{((n+1)/2)}$, nên $g$ giảm cho đến điểm này và tăng sau nó. Với $n$ chẵn, hệ số góc bằng 0 giữa $x_{(n/2)}$ và $x_{(n/2+1)}$, nên $g$ không đổi ở đó. Nó giảm trước khoảng này và tăng sau khoảng này.
+:::
+
+::: lean prop:desc-median-minimizes
 :::
 
 @fig:desc-mean-median biểu diễn hai hàm này cho dữ liệu giấc ngủ. Tổng bình phương là một parabol có đỉnh tại $\bar{x} = 1.58$. Tổng các giá trị tuyệt đối là một đường gấp khúc có giá trị nhỏ nhất trên $[1.3, 1.3]$, tức là điểm duy nhất 1.3, vì hai giá trị ở giữa bằng nhau.
@@ -44,6 +50,9 @@ Trung bình dùng mọi giá trị với trọng số bằng nhau, còn trung v�
 Cho $0 \le \alpha < \frac12$ và $g = \lfloor \alpha n \rfloor$. **Trung bình cắt tỉa** của dữ liệu ở mức $\alpha$ là
 $$ \bar{x}_\alpha = \frac{1}{n - 2g} \sum_{i = g + 1}^{n - g} x_{(i)} , $$
 trung bình của các giá trị còn lại sau khi bỏ $g$ giá trị nhỏ nhất và $g$ giá trị lớn nhất.
+:::
+
+::: lean def:desc-trimmed-mean
 :::
 
 Với $\alpha = 0$, trung bình cắt tỉa là trung bình. Khi $\alpha$ gần $\frac12$, nó chỉ giữ một hoặc hai giá trị ở giữa, nên nó là trung vị. Các mức $\alpha = 0.1$ và $\alpha = 0.2$ thường được dùng. Giám khảo môn nhảy cầu và trượt băng nghệ thuật dùng cùng ý tưởng này khi họ bỏ điểm cao nhất và điểm thấp nhất. Mã lệnh sắp xếp dữ liệu và cộng phần ở giữa:
@@ -73,6 +82,9 @@ $$ S_n^2 = \frac{1}{n - 1} \sum_{i=1}^n (X_i - \overline{X}_n)^2 , $$
 và căn bậc hai $S_n$ của nó là độ lệch chuẩn mẫu. Cùng tổng đó chia cho $n$ được viết là $\hat{\sigma}_n^2$, nên $\hat{\sigma}_n^2 = \frac{n - 1}{n} S_n^2$.
 :::
 
+::: lean def:desc-sample-variance
+:::
+
 Trên dữ liệu, $s^2$ và $s$ là các giá trị của $S_n^2$ và $S_n$; $s$ là độ lệch chuẩn mẫu của S22. Số chia $n - 1$ có lý do của nó, và mệnh đề tiếp theo nêu lý do đó.
 
 ::: proposition prop:desc-variance-identity (Đồng nhất thức phương sai)
@@ -85,6 +97,9 @@ Nếu $X_1, \ldots, X_n$ là một mẫu độc lập cùng phân phối từ m�
 Khẳng định thứ nhất là @prop:desc-mean-minimizes với $c = 0$. Với khẳng định thứ hai, gọi $\mu$ là kỳ vọng của phân phối và dùng @prop:desc-mean-minimizes với $c = \mu$:
 $$ \sum_{i=1}^n (X_i - \mu)^2 = \sum_{i=1}^n (X_i - \overline{X}_n)^2 + n (\overline{X}_n - \mu)^2 . $$
 Lấy kỳ vọng. Vế trái có kỳ vọng $n \sigma^2$. Theo @thm:variance-of-sum, trung bình $\overline{X}_n$ có phương sai $\frac{\sigma^2}{n}$, nên số hạng cuối có kỳ vọng $\sigma^2$. Vậy tổng ở giữa có kỳ vọng $(n - 1) \sigma^2$, và chia cho $n - 1$ ta được $\mathbb{E}[S_n^2] = \sigma^2$.
+:::
+
+::: lean prop:desc-variance-identity
 :::
 
 ## Tính phương sai
@@ -129,6 +144,9 @@ Phương pháp này không bao giờ tạo ra một bình phương lớn. Nó l�
 
 ::: definition def:desc-mad (Độ lệch tuyệt đối trung vị)
 Cho $m$ là trung vị của dữ liệu $x_1, \ldots, x_n$. **Độ lệch tuyệt đối trung vị** là trung vị của các khoảng cách $\lvert x_1 - m \rvert, \ldots, \lvert x_n - m \rvert$. Ta viết nó là $\operatorname{MAD}$.
+:::
+
+::: lean def:desc-mad
 :::
 
 Với dữ liệu chuẩn, MAD nhỏ hơn độ lệch chuẩn. Nếu $X$ có phân phối chuẩn với kỳ vọng $\mu$ và độ lệch chuẩn $\sigma$, thì trung vị của $\lvert X - \mu \rvert$ là $\sigma \, \Phi^{-1}(\frac34) \approx 0.6745 \, \sigma$. Vậy $1.4826 \cdot \operatorname{MAD}$ ước lượng $\sigma$ với dữ liệu chuẩn, và gói có thừa số này dưới dạng hằng số `MADNormal`.

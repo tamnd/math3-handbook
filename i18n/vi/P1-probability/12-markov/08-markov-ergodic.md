@@ -1,7 +1,7 @@
 ---
 title: Chạy dài, tính khả nghịch và PageRank
 source: content/P1-probability/12-markov/08-markov-ergodic.md
-source_hash: "49426bdf"
+source_hash: "d9f832c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $$ \pi(i) \, P(i, j) = \pi(j) \, P(j, i) \quad \text{với mọi trạng thái }
 Một xích là **khả nghịch** nếu nó có một phân phối $\pi$ thỏa mãn @eq:markov-detailed-balance.
 :::
 
+::: lean def:reversible-chain
+:::
+
 ::: proposition prop:detailed-balance-stationary (Cân bằng chi tiết cho một phân phối dừng)
 Nếu $\pi$ thỏa mãn cân bằng chi tiết đối với $P$ thì $\pi$ là dừng. Hơn nữa, xích bắt đầu từ $\pi$ trông như nhau khi đi xuôi và đi ngược thời gian: với mọi $n$, đường đi $(X_n, X_{n-1}, \dots, X_0)$ có cùng phân phối với $(X_0, X_1, \dots, X_n)$.
 :::
@@ -51,6 +54,9 @@ Nếu $\pi$ thỏa mãn cân bằng chi tiết đối với $P$ thì $\pi$ là d
 Cộng @eq:markov-detailed-balance theo $i$: $\sum_i \pi(i) P(i, j) = \pi(j) \sum_i P(j, i) = \pi(j)$, vì hàng của $j$ có tổng bằng 1. Với khẳng định thứ hai, theo @eq:markov-path và cân bằng chi tiết áp dụng cho từng thừa số một,
 $$ \pi(i_0) P(i_0, i_1) \cdots P(i_{n-1}, i_n) = P(i_1, i_0) \, \pi(i_1) P(i_1, i_2) \cdots P(i_{n-1}, i_n) = \cdots = \pi(i_n) P(i_n, i_{n-1}) \cdots P(i_1, i_0) . $$
 Vế trái là xác suất để $X_0, \dots, X_n$ là đường đi $i_0, \dots, i_n$, và vế phải là xác suất để nó là đường đi ngược $i_n, \dots, i_0$.
+:::
+
+::: lean prop:detailed-balance-stationary
 :::
 
 Nói bằng lời, @eq:markov-detailed-balance nói rằng ở trạng thái dừng, dòng từ $i$ đến $j$ bằng dòng từ $j$ đến $i$, với mọi cặp. Xích Ehrenfest là khả nghịch: $\binom{M}{k} 2^{-M} \frac{M - k}{M} = \binom{M}{k+1} 2^{-M} \frac{k + 1}{M}$, đây là đẳng thức thứ hai của @ex:markov-ehrenfest-stationary. Mọi xích chỉ di chuyển giữa các số nguyên kề nhau, như bài toán phá sản của con bạc, đều có dạng này.

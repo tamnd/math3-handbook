@@ -10,6 +10,9 @@ This section turns each presheaf into a sheaf in the best possible way, by the c
 A **sheafification** of a presheaf $F$ on $X$ is a sheaf $F^{\#}$ with a morphism $\eta \colon F \to F^{\#}$ such that each morphism $\varphi \colon F \to G$ to a sheaf $G$ is $\psi \circ \eta$ for exactly one morphism $\psi \colon F^{\#} \to G$.
 :::
 
+::: lean def:shv-sheafification
+:::
+
 Two sheafifications of $F$ are isomorphic by exactly one isomorphism that respects $\eta$, as for every universal property. The étalé space gives one.
 
 ::: theorem thm:shv-sheafification (Sheafification)
@@ -22,6 +25,9 @@ $F^{\#}$ is a sheaf by @prop:shv-continuous. A continuous section $\sigma$ agree
 Let $\varphi \colon F \to G$ with $G$ a sheaf. The maps $\varphi_x$ form a map $\operatorname{Et}(F) \to \operatorname{Et}(G)$ over $X$, which is continuous, since it sends the basic set of $s$ into the basic set of $\varphi_U(s)$. Composing sections with it gives $F^{\#} \to G^{\#}$, and $G^{\#} \cong G$ by @thm:shv-etale-equivalence. This is a morphism $\psi$ with $\psi \circ \eta = \varphi$. If $\psi'$ is another one, then $\psi_x \circ \eta_x = \psi'_x \circ \eta_x$, so $\psi_x = \psi'_x$ for each $x$. So $\psi_U(\sigma)$ and $\psi'_U(\sigma)$ have the same germs, and they are equal by @prop:shv-germs-equal. By @thm:adj-universal-arrows, $F \mapsto F^{\#}$ is a left adjoint of the inclusion.
 :::
 
+::: lean thm:shv-sheafification
+:::
+
 In particular, $\eta$ is an isomorphism exactly when $F$ is a sheaf, and a presheaf and its sheafification have the same stalks.
 
 ## Sheafification on finite spaces
@@ -30,7 +36,7 @@ On a finite space, $F_x = F(U_x)$. A continuous section $\sigma$ over $U$ equals
 $$ F^{\#}(U) = \{ (g_x)_{x \in U} : g_x \in F(U_x), \ g_x|_{U_y} = g_y \text{ for all } x \in U, \ y \in U_x \} , \qquad \eta_U(s) = (s|_{U_x})_{x \in U} . $$ {#eq:shv-finite-sheafify}
 This is the sheaf of @prop:shv-finite with the values $F(U_x)$. The function `Sheafify` lists these families one point at a time, and also returns the map $\eta$.
 
-::: algorithm alg:shv-sheafify (Sheafification on a finite space)
+::: algorithm alg:shv-sheafify (Sheafification on a finite space) {lean="none: its spec is the description of sheaves on a finite space by families on the least open sets, which has no Lean form yet"}
 1. for each open set $U$
 2. | for the points $x$ of $X$ in order, set $g_x = -1$ outside $U$, and try each $g_x \in F(U_x)$ inside $U$
 3. | keep $g_x$ when $g_x|_{U_y} = g_y$ or $g_y|_{U_x} = g_x$ holds for each earlier point $y \in U$ that it applies to
@@ -76,7 +82,7 @@ The constant presheaf on the span space and its sheafification. Left: the consta
 
 The first two instances are cases of a fact that holds on every space.
 
-::: proposition prop:shv-constant (The sheaf of the constant presheaf)
+::: proposition prop:shv-constant (The sheaf of the constant presheaf) {lean="none: identifying the sheafification of the constant presheaf with the sheaf of locally constant maps needs the universal property of sheafification for this pair, which is long"}
 For each set $A$, the sheafification of the constant presheaf $P_A$ is the constant sheaf $\underline{A}$. If $U$ has $n$ components and each is open, then $\underline{A}(U) \cong A^n$.
 :::
 
@@ -90,6 +96,9 @@ On all $29$ topologies on $3$ points, the program finds $|\underline{\{0, 1\}}(U
 
 ::: definition def:shv-skyscraper (Skyscraper sheaf)
 Let $x \in X$ and let $A$ be a set. The **skyscraper sheaf** $x_\ast A$ has $x_\ast A(U) = A$ when $x \in U$ and a one-point set when $x \notin U$. Its restriction maps are the identity of $A$ and the maps to a point.
+:::
+
+::: lean def:shv-skyscraper
 :::
 
 It is a sheaf: a cover of an open set $U$ with $x \in U$ has a member $U_i$ that contains $x$. Restriction to $U_i$ is the identity of $A$, so locality holds, and a compatible family glues to its entry there. Its stalk at $y$ is $A$ when every open set around $y$ contains $x$, that is, when $y$ lies in the closure of $\{x\}$, and a point otherwise. @fig:shv-skyscraper shows two instances, and on the Sierpiński space, where $\{1\}$ is open, $1_\ast A$ has the stalk $A$ at both points.
@@ -112,6 +121,9 @@ Sums of morphisms are taken sectionwise, and $U \mapsto F(U) \times G(U)$ is a s
 Let $\varphi$ be a monomorphism, so that its kernel is $0$. The canonical morphism from $F$ to the kernel of $G \to \operatorname{coker} \varphi$ is a bijection on each stalk, since this holds for abelian groups. So it is an isomorphism by @thm:shv-stalks-iso. Dually, an epimorphism is the cokernel of its kernel. Exactness compares an image with a kernel, and both commute with stalks, so @thm:shv-stalks-iso decides it on stalks.
 :::
 
+::: lean thm:shv-abelian
+:::
+
 ::: example ex:shv-abelian (Kernels and cokernels of sheaves)
 1. *A kernel.* Let $S$ be the sheaf of smooth functions on the open sets of $\mathbb{R}$, and $\partial \colon S \to S$ the derivative, a morphism of sheaves of abelian groups. A smooth function with derivative $0$ is constant on each component, so $\ker \partial = \underline{\mathbb{R}}$.
 2. *A cokernel without sheafification.* An open set of $\mathbb{R}$ is a disjoint union of open intervals, and on each interval a smooth function has a smooth antiderivative. So each $\partial_U$ is onto, the presheaf cokernel is $0$, and $0 \to \underline{\mathbb{R}} \to S \to S \to 0$ is exact on every open set.
@@ -120,7 +132,7 @@ Let $\varphi$ be a monomorphism, so that its kernel is $0$. The canonical morphi
 
 The cokernel needs the sheafification: the presheaf quotient need not be a sheaf, even when every stalk map is onto.
 
-::: proposition prop:shv-exponential (The exponential is onto only locally)
+::: proposition prop:shv-exponential (The exponential is onto only locally) {lean="none: local logarithms give exactness on stalks, but the proof that the identity of the punctured complex plane has no continuous logarithm needs a winding argument, which is long"}
 On $X = \mathbb{C} \setminus \{0\}$, the sequence of sheaves of abelian groups $0 \to \underline{2 \pi i \mathbb{Z}} \to C(-, \mathbb{C}) \to C(-, \mathbb{C}^\times) \to 0$, with the inclusion and $f \mapsto \exp \circ f$, is exact. The map $C(X, \mathbb{C}) \to C(X, \mathbb{C}^\times)$ is not onto.
 :::
 

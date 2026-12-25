@@ -18,7 +18,7 @@ The **electromagnetic field form** of the fields $E$ and $B$ is the $2$-form on 
 $$ F = B_x \, dy \wedge dz + B_y \, dz \wedge dx + B_z \, dx \wedge dy + (E \cdot dx) \wedge dt . $$ {#eq:dfm-maxwell-form}
 Its six components are the three of $B$ and the three of $E$, as in panel (a) of @fig:dfm-maxwell. The space $\Lambda^2((\mathbb{R}^4)^*)$ has the dimension $\binom{4}{2} = 6$ by @prop:dfm-wedge-basis, so each $2$-form on $\mathbb{R}^4$ is the field form of exactly one pair $(E, B)$.
 
-::: proposition prop:dfm-maxwell (The homogeneous Maxwell equations)
+::: proposition prop:dfm-maxwell (The homogeneous Maxwell equations) {lean="none: this library has not stated it yet"}
 Let $E$ and $B$ be smooth fields on an open set of $\mathbb{R}^4$, and let $F$ be their field form. Then
 $$ dF = (\operatorname{div} B) \, dx \wedge dy \wedge dz + \sum_{\mathrm{cyc}} (\operatorname{curl} E + \partial_t B)_x \, dy \wedge dz \wedge dt , $$ {#eq:dfm-maxwell-df}
 where the sum runs over the cyclic orders $(x, y, z)$, $(y, z, x)$ and $(z, x, y)$. So $dF = 0$ if and only if

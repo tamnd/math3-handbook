@@ -1,7 +1,7 @@
 ---
 title: "Đơn ánh, toàn ánh và tương đương"
 source: content/F4-formal-mathematics/08-sets-functions-quotients/03-sfq-functions.md
-source_hash: "2b4f2a48"
+source_hash: "03177d63"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ def Function.Bijective.{u₁, u₂} : {α : Sort u₁} → {β : Sort u₂} → 
 fun {α} {β} f => Function.Injective f ∧ Function.Surjective f
 ```
 
-Chúng là @def:injective, @def:surjective và @def:bijective của F1. Cặp ngoặc `⦃a₁ a₂⦄` biến hai đối số thành đối số ẩn chặt: Lean chỉ điền chúng khi chứng minh của phương trình `f a₁ = f a₂` theo sau. Vậy với `hf : Function.Injective f` và `h : f x = f y`, hạng thức `hf h` chứng minh `x = y`.
+Chúng là @def:injective, @def:surjective và @def:bijective của F1. Cặp ngoặc `⦃a₁ a₂⦄` biến hai đối số thành đối số ẩn ngặt: Lean chỉ điền chúng khi chứng minh của phương trình `f a₁ = f a₂` theo sau. Vậy với `hf : Function.Injective f` và `h : f x = f y`, hạng thức `hf h` chứng minh `x = y`.
 
 Đây là @prop:comp-injective của F1, rằng hợp của các đơn ánh là đơn ánh:
 
@@ -167,7 +167,7 @@ Từ `noncomputable` là cần thiết. Không có nó, Lean từ chối định
 error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Classical.choose', which is 'noncomputable'
 ```
 
-Một chứng minh của `∃ a, f a = b` là một mệnh đề, và theo tính không phân biệt chứng minh (Mục 3.7) mọi chứng minh của nó đều bằng nhau. Vậy không chương trình nào đọc được nhân chứng ra khỏi nó, và `Classical.choose` không có mã nào mà `#eval` có thể chạy. Mathlib có phép dựng này dưới tên `Equiv.ofBijective`. Khi bạn viết được ánh xạ ngược thành một công thức, như với `F4.shift`, hãy tự tay viết `Equiv`: khi đó nó tính toán được, và `#eval` chạy được.
+Phát biểu `∃ a, f a = b` là một mệnh đề, và theo tính không phân biệt chứng minh (Mục 3.7) mọi chứng minh của nó đều bằng nhau. Vậy không chương trình nào đọc được nhân chứng ra khỏi nó, và `Classical.choose` không có mã nào mà `#eval` có thể chạy. Mathlib có phép dựng này dưới tên `Equiv.ofBijective`. Khi bạn viết được ánh xạ ngược thành một công thức, như với `F4.shift`, hãy tự tay viết `Equiv`: khi đó nó tính toán được, và `#eval` chạy được.
 
 Mathlib cũng có ánh xạ ngược của một ánh xạ đơn ánh trên tập giá trị của nó, `Function.invFun`, cũng nhờ tiên đề chọn. Với một `α` khác rỗng và một `f` đơn ánh, bổ đề `Function.leftInverse_invFun` nói rằng `Function.invFun f (f a) = a`.
 
@@ -195,7 +195,7 @@ def F4.e : Fin 2 × Fin 3 ≃ Fin 6 where
 (1, 1)
 ```
 
-Mỗi `by omega` chứng minh một chặn, chẳng hạn `3 * a + b < 6` từ `a < 2` và `b < 3`. Mathlib có cùng tương đương đó cho mọi kích thước dưới tên `finProdFinEquiv`.
+Mỗi `by omega` chứng minh một cận, chẳng hạn `3 * a + b < 6` từ `a < 2` và `b < 3`. Mathlib có cùng tương đương đó cho mọi kích thước dưới tên `finProdFinEquiv`.
 
 ::: check chk:sfq-functions
 1. Với `hf : Function.Injective f` và `h : f 2 = f 5`, `hf h` chứng minh điều gì?

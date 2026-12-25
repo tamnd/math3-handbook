@@ -1,0 +1,27 @@
+---
+title: "Đáp án bài kiểm tra"
+source: content/T2-algebraic-number-theory/99-back/01-t2-answers.md
+source_hash: "5fdd75df"
+translator: agent
+reviewed_by: ""
+---
+
+## Bạn đã sẵn sàng chưa?
+
+Đây là đáp án của @sec:t2-are-you-ready ở đầu cuốn sách. Sau mỗi đáp án, phần trong ngoặc nêu tên mục của một cuốn sách trước dạy kỹ năng đó. Nếu bạn làm sai một câu, hãy đọc mục đó rồi làm lại câu hỏi.
+
+1. Chuẩn $N(a + b\sqrt{-5}) = a^2 + 5b^2$ có tính nhân, và $N(3) = 9$. Nếu $3 = uv$ và không nhân tử nào khả nghịch, thì $N(u) = N(v) = 3$, nhưng $a^2 + 5b^2 = 3$ không có nghiệm. Vậy 3 bất khả quy. Nó chia hết tích $(1 + \sqrt{-5})(1 - \sqrt{-5}) = 6$ và không chia hết nhân tử nào, nên nó không phải là phần tử nguyên tố. (A4, các Mục 3.2 và 4.2.)
+2. Một phần tử khả nghịch có chuẩn $\pm 1$. Trong $\mathbb{Z}[i]$ điều này là $a^2 + b^2 = 1$, nên các phần tử khả nghịch là $1$, $-1$, $i$ và $-i$. Trong $\mathbb{Z}[\sqrt{2}]$ ta có $(1 + \sqrt{2})(-1 + \sqrt{2}) = 1$, nên $1 + \sqrt{2}$ khả nghịch. Nó lớn hơn 1, nên các lũy thừa của nó là vô hạn phần tử khả nghịch khác nhau. (A4, các Mục 1.3 và 3.2.)
+3. $\mathbb{Z}[i] = \mathbb{Z}[x]/(x^2 + 1)$, nên $\mathbb{Z}[i]/(p) = \mathbb{F}_p[x]/(x^2 + 1)$. Modulo 3, đa thức $x^2 + 1$ không có nghiệm, nên vành thương là một trường có 9 phần tử, và $(3)$ nguyên tố. Modulo 5, nó là $(x - 2)(x + 2)$, nên theo định lý phần dư Trung Hoa, vành thương là $\mathbb{F}_5 \times \mathbb{F}_5$. Vành này có ước của không, nên $(5)$ không nguyên tố. (A4, các Mục 2.6, 4.6 và 7.2.)
+4. Ma trận với các hàng $(4, 2)$ và $(2, 6)$ có định thức 20, và ước chung lớn nhất của các phần tử của nó là 2. Vậy dạng chuẩn Smith của nó có các phần tử trên đường chéo là 2 và 10. Nhóm thương là $\mathbb{Z}/2 \times \mathbb{Z}/10$, và chỉ số là 20. (A4, các Mục 9.3 đến 9.5.)
+5. Đặt $a = \sqrt{3} + \sqrt{5}$. Khi đó $a^2 = 8 + 2\sqrt{15}$, nên $(a^2 - 8)^2 = 60$ và $a$ là một nghiệm của $x^4 - 16x^2 + 4$. Vì $1/a = (\sqrt{5} - \sqrt{3})/2$, trường $\mathbb{Q}(a)$ chứa $\sqrt{5} - \sqrt{3}$, và do đó chứa $\sqrt{3}$ và $\sqrt{5}$. Trường $\mathbb{Q}(\sqrt{3}, \sqrt{5})$ có bậc 4, nên đa thức này là đa thức tối tiểu. (A5, các Mục 1.6 và 4.6.)
+6. Trong cơ sở $1, \theta, \theta^2$, phép nhân với $1 - \theta$ biến $1$ thành $1 - \theta$, $\theta$ thành $\theta - \theta^2$ và $\theta^2$ thành $\theta^2 - 2$. Ma trận có các phần tử trên đường chéo là 1, 1, 1 và định thức $1 - 2 = -1$. Vậy vết là 3 và chuẩn là $-1$. (A5, Mục 1.5.)
+7. Các tự đẳng cấu biến $\zeta$ thành $\zeta^a$ với $a = 1, 2, 3, 4$, nên nhóm là $(\mathbb{Z}/5\mathbb{Z})^\times$, một nhóm cyclic cấp 4. Nhóm này có một nhóm con cấp 2, nên có một trường con bậc hai. Phần tử $b = \zeta + \zeta^{-1}$ thỏa mãn $b^2 + b - 1 = 0$, nên $b = (-1 \pm \sqrt{5})/2$, và trường con đó là $\mathbb{Q}(\sqrt{5})$. (A5, các Mục 7.4 và 7.6.)
+8. Modulo 5 ta có $3^3 = 27 \equiv 2$, và $x^3 - 2 \equiv (x - 3)(x^2 + 3x + 4)$. Nhân tử bậc hai có biệt thức $-7 \equiv 3$, không phải là một bình phương modulo 5, nên nó bất khả quy. Modulo 7, các lập phương là 0, 1 và 6, nên $x^3 - 2$ không có nghiệm và bất khả quy. Theo định lý Dedekind, nhóm Galois chứa một chuyển vị và một chu trình độ dài 3 của các nghiệm, nên nó là $S_3$. (A5, Mục 10.4.)
+9. Các đa thức tối tiểu trên $\mathbb{Q}$ là $x^2 - x + 2$, $x^2 - x + \frac{3}{2}$ và $x^2 - \frac{2}{9}$. Một số nguyên trên $\mathbb{Z}$ đúng khi đa thức tối tiểu monic của nó có hệ số nguyên. Vậy số thứ nhất nguyên trên $\mathbb{Z}$ và hai số kia thì không. (A7, các Mục 5.2 và 5.3.)
+10. $\mathbb{Z}$ là một miền phân tích duy nhất, và mọi miền như vậy đều đóng nguyên. Số $\omega = (1 + \sqrt{-3})/2$ nằm trong trường các thương của $\mathbb{Z}[\sqrt{-3}]$ và là một nghiệm của $x^2 - x + 1$, nhưng nó không nằm trong vành. Vậy vành này không đóng nguyên. Bao đóng nguyên của nó là $\mathbb{Z}[\omega]$, vành các số nguyên của $\mathbb{Q}(\sqrt{-3})$. (A7, các Mục 5.1 và 5.3.)
+11. $A$ là vành các phân số $a/b$ với $b$ không chia hết cho 5, và các phần tử khả nghịch của nó là những phân số mà 5 cũng không chia hết $a$. Các iđêan nguyên tố của nó là $(0)$ và $5A$. Trong $A$, số 2 khả nghịch, nên 10 sinh ra $5A$. Vành thương $A/5A$ là $\mathbb{F}_5$. (A7, các Mục 2.2 và 2.3.)
+12. Theo luật thuận nghịch bậc hai, $\left(\frac{5}{p}\right) = \left(\frac{p}{5}\right)$, vì $5 \equiv 1$ modulo 4. Các bình phương khác không modulo 5 là 1 và 4, nên 5 là một bình phương modulo $p$ đúng khi $p \equiv 1$ hoặc $4$ modulo 5. Vì $103 \equiv 3$ modulo 5, nó không phải là một bình phương modulo 103. (T1, Mục 4.1.)
+13. Với $y = 1$ và $y = 2$, các số $1 + 7y^2$ là 8 và 29, không phải là bình phương, và $1 + 7 \cdot 9 = 64 = 8^2$. Vậy nghiệm nhỏ nhất là $(8, 3)$. Mọi nghiệm đến từ các lũy thừa của $8 + 3\sqrt{7}$, và $(8 + 3\sqrt{7})^2 = 127 + 48\sqrt{7}$, nên nghiệm tiếp theo là $(127, 48)$. (T1, các Mục 8.3 và 8.4.)
+14. Modulo 5, các nghiệm là 2 và 3. Hãy nâng nghiệm 2: $(2 + 5t)^2 + 1 \equiv 5 + 20t$ modulo 25, bằng 0 khi $t \equiv 1$ modulo 5, nên $x \equiv 7$. Tiếp theo, $(7 + 25t)^2 + 1 \equiv 50 + 350t$ modulo 125, bằng 0 khi $2 + 14t \equiv 0$ modulo 5, nên $t \equiv 2$ và $x \equiv 57$. Các nghiệm khác là các số đối. Vậy các nghiệm là 7 và 18 modulo 25, và 57 và 68 modulo 125. (T1, Mục 1.6.)
+15. $\zeta(s) = \prod_p (1 - p^{-s})^{-1}$ với $\operatorname{Re} s > 1$. Thặng dư tại $s = 1$ là 1. Nếu chỉ có hữu hạn số nguyên tố, thì tích có hữu hạn nhân tử, và nó tiến đến một số hữu hạn khi $s$ tiến đến 1 từ bên phải. Nhưng $\zeta(s)$ tiến ra vô cực ở đó. (N5, Mục 12.6.)

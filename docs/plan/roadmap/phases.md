@@ -27,7 +27,7 @@ The page totals are budgets, and books tend to grow past their plans as they are
 1. **The graph comes first.** A university volume is released after its university prerequisites. The pilot is the one exception: A2 comes before F1 and N1, with open promises (C009) that phase 2 closes (graph.md, section 5).
 2. **Then the dependents.** Inside a wave, the volume with more dependents comes first, so that the volumes above can start their plans early. The dependents of each volume are in graph.md, section 5.
 3. **A wave starts when its prerequisites are in review.** A volume of wave k needs volumes of the waves before it; it starts its plan when those are in review, not when they are released.
-4. **The applied volumes give way.** Shelf C gives only to shelf X (graph.md, section 4). When a C volume and a volume with many dependents compete for a writer, the other volume goes first, except where a path of paths.md needs the C volume early.
+4. **The applied volumes give way.** Outside itself, shelf C gives almost only to shelf X (graph.md, section 4). When a C volume and a volume with many dependents compete for a writer, the other volume goes first, except where a path of paths.md needs the C volume early.
 5. **Research is written last and dated.** Each research volume carries `state: YYYY-MM` in its front matter, the month its survey of the literature was closed. `mhb check` warns when a released research volume is more than three years past that date, and the yearly review renews its "Recent research" part.
 
 ## Phase 4: year two
@@ -59,7 +59,7 @@ The first track has 9 volumes and 3,400 pages; the second has 9 volumes and 3,75
 
 ## Phase 5: year three
 
-1. **Wave 1, the spine (11 volumes, 4,750 pages):** N6 Measure, A6 Modules, G4 Manifolds, A5 Galois Theory, F6 Category Theory, G5 Algebraic Topology, N10 Dynamical Systems, C4 Optimization, F5 Computability, C3 Numerical Linear Algebra, F7 Type Theory. N6 by itself is in the closure of 149 later volumes.
+1. **Wave 1, the spine (11 volumes, 4,750 pages):** N6 Measure, A6 Modules, G4 Manifolds, A5 Galois Theory, F6 Category Theory, G5 Algebraic Topology, N10 Dynamical Systems, C4 Optimization, F5 Computability, C3 Numerical Linear Algebra, F7 Type Theory. N6 by itself is in the closure of 159 later volumes.
 2. **Wave 2 (5 volumes, 2,050 pages):** N7 Functional Analysis, P3 Probability Theory, T4 Elliptic Curves, A8 Representations of Finite Groups, C5 Data Analysis.
 3. **Wave 3 (1 volume, 400 pages):** D4 Probabilistic Method, which needs P3.
 
@@ -71,7 +71,7 @@ The first track has 9 volumes and 3,400 pages; the second has 9 volumes and 3,75
 ## Phase 7: graduate
 
 1. **Wave 1a, the graduate spine (14 volumes, 6,000 pages):** A10 Homological Algebra, N11 Elliptic Equations, G8 Riemannian Geometry, G13 Schemes, N13 Harmonic Analysis, N12 Spectral Theory, T3 Analytic Number Theory, N16 Ergodic Theory, G12 Lie Groups, T5 Local Fields, P8 High-Dimensional Probability, G9 Differential Topology, G17 Geometric Group Theory, D7 Extremal Combinatorics. Each has at least 10 dependents; A10 has 55.
-2. **Wave 1b (35 volumes, 14,550 pages):** the other graduate volumes whose prerequisites are all undergraduate: D14, P6, N20, T8, P5, P7, F9, F14, N23, N24, G16, C7, F8, F13, A15, N15, G26, D9, D13, D15, C17, F10, F11, F12, A14, A18, A20, G27, C13, C21, C23, C24, A17, G25, D6.
+2. **Wave 1b (35 volumes, 14,550 pages):** the other graduate volumes whose prerequisites are all undergraduate, and N20, which also needs N11 of wave 1a: D14, P6, N20, T8, P5, P7, F9, F14, N23, N24, G16, C7, F8, F13, A15, N15, G26, D9, D13, D15, C17, F10, F11, F12, A14, A18, A20, G27, C13, C21, C23, C24, A17, G25, D6.
 3. **Wave 2 (25 volumes, 10,800 pages):** G14, G11, A11, G10, T6, T7, N17, C14, N14, N19, G18, N22, C18, C12, N27, N29, C10, D16, D8, A16, A19, N25, C15, C22, G29.
 4. **Wave 3 (11 volumes, 4,700 pages):** G19, G15, A21, C19, A13, T10, T16, C20, N28, N26, G28.
 5. **Wave 4 (1 volume, 500 pages):** T11 Automorphic Forms, which needs A21 and T7.

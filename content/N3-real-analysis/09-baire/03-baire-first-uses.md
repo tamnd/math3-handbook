@@ -34,7 +34,7 @@ This contradicts @thm:baire-category, since $\mathbb{R}$ is complete. The second
 ::: lean prop:baire-rationals
 :::
 
-The same proof shows that a countable dense subset of a complete space without isolated points is never a $G_\delta$ set. The rationals are a meagre $F_\sigma$ set, and the irrationals are a residual $G_\delta$ set. The two classes of sets in @sec:baire-meagre behave differently on the two sides.
+The same proof shows that a countable dense subset of a nonempty complete space without isolated points is never a $G_\delta$ set. The rationals are a meagre $F_\sigma$ set, and the irrationals are a residual $G_\delta$ set. The two classes of sets in @sec:baire-meagre behave differently on the two sides.
 
 ## The points of continuity
 

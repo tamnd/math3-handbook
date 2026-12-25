@@ -1,7 +1,7 @@
 ---
 title: Săn biểu đồ
 source: content/F6-category-theory/09-abelian-categories/06-abc-chase.md
-source_hash: "97555792"
+source_hash: "6c2ba419"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mục này chứng minh bổ đề năm, bổ đề con rắn và bổ đề ch�
 
 ## Săn các phần tử
 
-Một phép **săn biểu đồ** chứng minh một khẳng định về một biểu đồ giao hoán các môđun có các hàng khớp bằng cách lần theo các phần tử. Mỗi bước dùng một trong ba thao tác: áp dụng một ánh xạ và dùng một hình vuông giao hoán, dùng tính khớp để tìm một tạo ảnh, hoặc dùng việc một ánh xạ là đơn cấu hay toàn cấu. Bổ đề năm là ví dụ đầu tiên.
+Một phép **săn biểu đồ** chứng minh một khẳng định về một biểu đồ giao hoán các môđun có các hàng khớp bằng cách lần theo các phần tử. Mỗi bước dùng một trong ba thao tác: áp dụng một ánh xạ và dùng một hình vuông giao hoán, dùng tính khớp để tìm một nghịch ảnh, hoặc dùng việc một ánh xạ là đơn cấu hay toàn cấu. Bổ đề năm là ví dụ đầu tiên.
 
 ::: theorem thm:abc-five (Bổ đề năm)
 Cho $R$ là một vành, và xét một biểu đồ giao hoán các $R$-môđun
@@ -26,6 +26,9 @@ với các hàng khớp.
 Với phần 1, cho $x \in A_3$ với $a_3(x) = 0$. Khi đó $a_4(f_3(x)) = g_3(a_3(x)) = 0$, nên $f_3(x) = 0$ vì $a_4$ là đơn cấu. Theo tính khớp tại $A_3$, $x = f_2(y)$ với một $y \in A_2$ nào đó. Khi đó $g_2(a_2(y)) = a_3(f_2(y)) = 0$, nên theo tính khớp tại $B_2$, $a_2(y) = g_1(z')$ với một $z' \in B_1$ nào đó. Vì $a_1$ là toàn cấu, $z' = a_1(z)$ với một $z \in A_1$ nào đó. Khi đó $a_2(f_1(z)) = g_1(a_1(z)) = a_2(y)$, nên $f_1(z) = y$ vì $a_2$ là đơn cấu. Vậy $x = f_2(f_1(z)) = 0$, và $a_3$ là đơn cấu.
 
 Phần 2 là phép săn đối ngẫu, và @exr:abc-prove-five thực hiện nó. Phần 3 suy ra từ các phần 1 và 2, vì một đồng cấu môđun song ánh là một đẳng cấu.
+:::
+
+::: lean thm:abc-five
 :::
 
 @fig:abc-five cho thấy sáu bước của phép săn trong phần 1.
@@ -64,10 +67,13 @@ Tính khớp tại $\ker c$: với $y \in \ker b$, ta có thể nâng $p(y)$ b�
 Tính khớp tại $\operatorname{coker} a$: lớp của $\delta(z)$ được gửi đến lớp của $i'(x) = b(y)$ trong $\operatorname{coker} b$, và lớp này bằng $0$. Ngược lại, cho $x \in A'$ với $i'(x) = b(y)$ với một $y \in B$ nào đó. Khi đó $c(p(y)) = p'(b(y)) = p'(i'(x)) = 0$, nên $z = p(y) \in \ker c$, và $\delta(z) = x + \operatorname{im} a$ theo định nghĩa. Tính khớp tại $\ker b$ và tại $\operatorname{coker} b$, cùng hai khẳng định cuối, là các phép săn cùng loại, và @exr:abc-prove-snake thực hiện chúng.
 :::
 
+::: lean thm:abc-snake
+:::
+
 @fig:abc-snake cho thấy cách dựng $\delta$, và một ví dụ trong đó $\delta$ là một đẳng cấu.
 
 ::: figure fig:abc-snake {fig=f6-abc-snake width=0.95}
-Bổ đề con rắn: một ánh xạ giữa các hàng khớp cho một dãy khớp sáu số hạng đi qua các hạt nhân và các đối hạt nhân của các ánh xạ dọc. Bên trái: các hàng $A \to B \to C \to 0$ và $0 \to A' \to B' \to C'$ với các ánh xạ dọc $a$, $b$, $c$. Ánh xạ nối $\delta \colon \ker c \to \operatorname{coker} a$ nâng $z$ lên $y$ trong $B$, gửi $y$ qua $b$ vào ảnh của $A'$, và lấy lớp của tạo ảnh trong $\operatorname{coker} a$. Bên phải: cả hai hàng đều là $0 \to \mathbb{Z}/2 \to \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$, và các ánh xạ dọc là $0$, $2$ và $0$. Mỗi nhóm trong sáu nhóm có $2$ phần tử, và $\delta$ là một đẳng cấu. Chương trình kiểm tra rằng các hình vuông giao hoán và các hàng khớp, kiểm tra rằng $\delta$ không phụ thuộc vào phần tử nâng, và kiểm tra tính khớp tại bốn vị trí bên trong của dãy.
+Bổ đề con rắn: một ánh xạ giữa các hàng khớp cho một dãy khớp sáu số hạng đi qua các hạt nhân và các đối hạt nhân của các ánh xạ dọc. Bên trái: các hàng $A \to B \to C \to 0$ và $0 \to A' \to B' \to C'$ với các ánh xạ dọc $a$, $b$, $c$. Ánh xạ nối $\delta \colon \ker c \to \operatorname{coker} a$ nâng $z$ lên $y$ trong $B$, gửi $y$ qua $b$ vào ảnh của $A'$, và lấy lớp của nghịch ảnh trong $\operatorname{coker} a$. Bên phải: cả hai hàng đều là $0 \to \mathbb{Z}/2 \to \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$, và các ánh xạ dọc là $0$, $2$ và $0$. Mỗi nhóm trong sáu nhóm có $2$ phần tử, và $\delta$ là một đẳng cấu. Chương trình kiểm tra rằng các hình vuông giao hoán và các hàng khớp, kiểm tra rằng $\delta$ không phụ thuộc vào phần tử nâng, và kiểm tra tính khớp tại bốn vị trí bên trong của dãy.
 :::
 
 Sau đây là ba ví dụ.
@@ -85,6 +91,9 @@ Gói tính $\delta$ trên các nhóm hữu hạn bằng cách thử mọi phần
 4. | đặt $e$ là lớp của $x$ trong $A' / \operatorname{im} a$
 5. | nếu $d$ khác rỗng và $d \ne e$, báo thất bại; nếu không, đặt $d = e$
 6. trả về $d$
+:::
+
+::: lean alg:abc-snake
 :::
 
 Bước 3 tìm kiếm trong $A'$, nên chi phí là $O(|B| \, |A'|)$ lần tính giá trị, cộng thêm $O(|\operatorname{im} a|)$ phép cộng cho mỗi lớp ở bước 4. Một lần chạy không thất bại kiểm tra rằng $\delta(z)$ không phụ thuộc vào phần tử nâng. Đây là thân của vòng lặp.
@@ -109,7 +118,7 @@ cls := coset(s.A.Dst, imA, s.A.Dst.Element(x)) // δ(z) = x + im a
 
 ## Bổ đề chín
 
-::: lemma lem:abc-three-by-three (Bổ đề chín)
+::: lemma lem:abc-three-by-three (Bổ đề chín) {lean="none: chứng minh gồm ba phép săn biểu đồ trên môđun với chín vật và mười hai ánh xạ, hoặc bổ đề con rắn chuyển sang từ môđun, tổng cộng hơn 150 dòng"}
 Xét một biểu đồ giao hoán các $R$-môđun có ba hàng $0 \to A_1 \to A_2 \to A_3 \to 0$, $0 \to B_1 \to B_2 \to B_3 \to 0$ và $0 \to C_1 \to C_2 \to C_3 \to 0$, và có các cột khớp $0 \to A_j \to B_j \to C_j \to 0$ với $j = 1, 2, 3$. Nếu hai hàng đầu khớp, thì hàng thứ ba khớp.
 :::
 

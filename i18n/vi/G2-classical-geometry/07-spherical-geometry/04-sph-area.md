@@ -1,7 +1,7 @@
 ---
 title: Diện tích
 source: content/G2-classical-geometry/07-spherical-geometry/04-sph-area.md
-source_hash: "abc0645f"
+source_hash: "d7071fd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,11 +22,14 @@ Hai đường tròn lớn đi qua một điểm $x$ cũng gặp nhau tại $-x$,
 Một **múi cầu** là miền nằm giữa hai nửa đường tròn lớn đi từ một điểm $x$ đến điểm xuyên tâm đối $-x$ của nó. Góc của nó là góc $\theta$ giữa hai nửa đường tròn tại $x$, với $0 < \theta < 2\pi$.
 :::
 
+::: lean def:sph-lune
+:::
+
 ::: figure fig:sph-lune {fig=g2-sph-lune width=0.38}
 Một múi cầu có góc $\theta$ nằm giữa cực bắc $N$ và cực nam $-N$. Diện tích của nó là $2\theta$.
 :::
 
-::: proposition prop:sph-lune-area (Diện tích của một múi cầu)
+::: proposition prop:sph-lune-area (Diện tích của một múi cầu) {lean="none: chứng minh cần độ đo diện tích trên mặt cầu, và chứng minh này dài"}
 Một múi cầu có góc $\theta$ có diện tích $2\theta$.
 :::
 
@@ -48,7 +51,10 @@ Diện tích của tam giác là diện tích của $T$.
 **Số dư cầu** của một tam giác có các góc $A$, $B$, $C$ là $A + B + C - \pi$.
 :::
 
-::: theorem thm:sph-girard (Định lý Girard)
+::: lean def:sph-excess
+:::
+
+::: theorem thm:sph-girard (Định lý Girard) {lean="none: chứng minh cần diện tích của một múi cầu, mà thư viện này chưa phát biểu"}
 Diện tích của một tam giác cầu bằng số dư cầu của nó:
 $$\operatorname{area}(T) = A + B + C - \pi.$$
 :::
@@ -73,7 +79,7 @@ Mỗi tam giác cầu có tổng các góc lớn hơn $\pi$, vì diện tích c�
 
 ## Không có tam giác đồng dạng
 
-::: corollary cor:sph-no-similar (Các góc bằng nhau cho các tam giác bằng nhau)
+::: corollary cor:sph-no-similar (Các góc bằng nhau cho các tam giác bằng nhau) {lean="none: chứng minh cần định lý côsin đối ngẫu, mà thư viện này chưa phát biểu"}
 Nếu hai tam giác cầu $ABC$ và $A_1 B_1 C_1$ có các góc bằng nhau tại các đỉnh tương ứng, thì có một phép đẳng cự của mặt cầu biến $A$, $B$, $C$ thành $A_1$, $B_1$, $C_1$.
 :::
 
@@ -89,7 +95,7 @@ So sánh với @thm:hax-parallel-equivalents: mặt cầu không có đường s
 
 Năm 1794, Adrien-Marie Legendre dùng định lý Girard để chứng minh công thức Euler cho các khối đa diện [@legendre1794]. Một đa giác lồi $n$ cạnh trên mặt cầu nằm trong một nửa mặt cầu được các cung đi từ một đỉnh cắt thành $n - 2$ tam giác. Tổng các góc của chúng bằng tổng các góc của đa giác. Vậy theo @thm:sph-girard, diện tích của nó là tổng các góc của nó trừ đi $(n - 2)\pi$.
 
-::: theorem thm:sph-legendre-euler (Công thức Euler)
+::: theorem thm:sph-legendre-euler (Công thức Euler) {lean="none: phát biểu dùng các đỉnh, cạnh và mặt của một đa diện lồi, mà thư viện này chưa định nghĩa"}
 Một khối đa diện lồi có $V$ đỉnh, $E$ cạnh và $F$ mặt thỏa $V - E + F = 2$.
 :::
 

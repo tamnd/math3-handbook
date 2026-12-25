@@ -10,6 +10,9 @@ The construction of @prop:wedge-construction works over each commutative ring. A
 The [[exterior-algebra|exterior algebra]] of a module $M$ is $\Lambda(M) = T(M)/J$. We write $x_1 \wedge \dots \wedge x_k$ for the class of $x_1 \otimes \dots \otimes x_k$. The degree $k$ part is the [[exterior-power|exterior power]] $\Lambda^k(M) = T^k(M)/J_k$.
 :::
 
+::: lean def:talg-exterior-algebra
+:::
+
 In $\Lambda(M)$ we have $x \wedge x = 0$. Expand $(x + y) \wedge (x + y) = 0$ to get
 $$ x \wedge y = -\, y \wedge x \qquad (x, y \in M) . $$ {#eq:talg-anticommute}
 So a swap of neighbours changes the sign, and a repeated factor gives $0$.
@@ -32,6 +35,9 @@ Let $M$ be free with the basis $e_1, \dots, e_n$. For a subset $S = \{s_1 < \dot
 By @lem:talg-words, the products $e_{i_1} \wedge \dots \wedge e_{i_k}$ span. Those with a repeated index are $0$, and the others are $\pm e_S$ by @eq:talg-anticommute. For independence, let $L_S(x_1, \dots, x_k)$ be the determinant of the rows $s_1, \dots, s_k$ of the matrix with the columns $x_1, \dots, x_k$. It is alternating, so it is a linear form on $\Lambda^k(M)$, with $L_S(e_T) = 1$ if $T = S$ and $0$ if $T \neq S$. Apply $L_S$ to a relation $\sum_T c_T e_T = 0$ to get $c_S = 0$.
 :::
 
+::: lean thm:talg-exterior-basis
+:::
+
 The same spanning argument shows: if $M$ has $n$ generators, then $\Lambda^k(M) = 0$ for $k > n$.
 
 ## Three letters
@@ -52,7 +58,7 @@ So the coefficients of $x \wedge y$ in $\Lambda^2(R^3)$ are the $2 \times 2$ min
 
 ## Direct sums and the three series
 
-::: proposition prop:talg-exterior-sum (The exterior algebra of a direct sum)
+::: proposition prop:talg-exterior-sum (The exterior algebra of a direct sum) {lean="none: Mathlib has no splitting of the exterior algebra of a direct sum into tensor products of exterior powers"}
 Let $M$ and $N$ be free of finite rank. Then for each $k$,
 $$ \Lambda^k(M \oplus N) \cong \bigoplus_{i + j = k} \Lambda^i(M) \otimes \Lambda^j(N) , $$
 with $(x_1 \wedge \dots \wedge x_i) \otimes (y_1 \wedge \dots \wedge y_j) \mapsto x_1 \wedge \dots \wedge x_i \wedge y_1 \wedge \dots \wedge y_j$.
@@ -64,7 +70,7 @@ Take a basis $e_1, \dots, e_m$ of $M$ and $e_{m+1}, \dots, e_{m+n}$ of $N$. Spli
 
 It holds for all modules $M$ and $N$ [@bourbaki1989]. One power series records the ranks of the three algebras (@fig:talg-hilbert).
 
-::: proposition prop:talg-hilbert-series (Hilbert series)
+::: proposition prop:talg-hilbert-series (Hilbert series) {lean="none: the proof needs the ranks of the graded parts and identities of power series, a long computation that is not in Lean yet"}
 Let $M$ be free of rank $n$. The power series $\sum_k (\operatorname{rank} A^k)\, t^k$ for $A^k = T^k(M)$, $S^k(M)$ and $\Lambda^k(M)$ are
 $$ \frac{1}{1 - nt} , \qquad \frac{1}{(1 - t)^n} , \qquad (1 + t)^n . $$ {#eq:talg-hilbert}
 :::

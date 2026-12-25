@@ -1,0 +1,5 @@
+title: Quasilinear equations and the Leray-Schauder method
+budget: 34
+concepts: [quasilinear-elliptic-equation, leray-schauder-theorem, bounded-slope-condition, boundary-gradient-estimate, uniformly-convex-domain]
+figures: [n11-eql-opening, n11-eql-catenary, n11-eql-comparison, n11-eql-homotopy, n11-eql-slope, n11-eql-translate, n11-eql-scherk, n11-eql-iteration]
+sources: [lagrange1760, scherk1835, plateau1873, bernstein1912b, bernstein1915, haar1927, douglas1931, lerayschauder1934, finn1954, schaefer1955, hartmanstampacchia1966, jenkinsserrin1968, serrin1969, bombieri1969, bombieridegiorgimiranda1969, korevaar1986, gilbargtrudinger2001, hanlin2011, evans2010, mathlib2026]

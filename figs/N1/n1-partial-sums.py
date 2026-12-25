@@ -42,7 +42,7 @@ def staircase(c, s, top, ticks, limit=None):
             c.segment((k + 1, float(v)), (k + 1, float(s[k])), color="accent", width=style.CURVE)
 
 
-@figure("n1-partial-sums", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt="Two staircases of partial sums: one levels off below 1, the other keeps climbing.")
+@figure("n1-partial-sums", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt="Two staircases of partial sums: the one of the sum of 1/2^k levels off at the dashed line 1, and the one of the sum of 1/k keeps climbing.")
 def partial_sums(a, b):
     staircase(a, GEO, 1.15, [0, 0.5, 1], limit=1.0)
     a.caption = r"$\sum 1/2^k$"

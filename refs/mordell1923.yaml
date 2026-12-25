@@ -1,0 +1,12 @@
+key: mordell1923
+type: article
+authors: [L. J. Mordell]
+title: "On the integer solutions of the equation ey² = ax³ + bx² + cx + d"
+journal: Proceedings of the London Mathematical Society
+series: "2"
+volume: 21
+year: 1923
+pages: 415-419
+doi: 10.1112/plms/s2-21.1.415
+open: false
+note: A new proof that the equation has only finitely many integer solutions.

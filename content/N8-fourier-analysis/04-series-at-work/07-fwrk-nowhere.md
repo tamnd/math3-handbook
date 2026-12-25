@@ -12,6 +12,9 @@ The Fejér means damp every coefficient except $\hat f(0)$. A delayed mean keeps
 For $N \ge 0$ the **de la Vallée Poussin kernel** is $T_N = 2 F_{2N+1} - F_N$, where $F_N$ is the Fejér kernel.
 :::
 
+::: lean def:fwrk-vallee-poussin
+:::
+
 By part 2 of @prop:fejr-fejer-formula, the coefficients of $T_N$ are
 $$ \hat T_N(n) = \begin{cases} 1 & |n| \le N + 1 , \\ 2 - \frac{|n|}{N + 1} & N + 1 \le |n| \le 2N + 2 , \\ 0 & |n| \ge 2N + 2 . \end{cases} $$ {#eq:fwrk-vallee-poussin}
 So $T_N * f = 2 \sigma_{2N+1} f - \sigma_N f$, which is the average of the partial sums $S_k f$ for $N + 1 \le k \le 2N + 1$. This average starts late, hence the name delayed mean. @exr:fejr-vallee-poussin showed that $(T_N)$ is a sequence of good kernels with the bound $A = 3$, although $T_N$ takes negative values. @fig:fwrk-vallee-poussin compares $T_5$ with $F_5$ and with the Dirichlet kernel $D_5$.
@@ -22,7 +25,7 @@ So $T_N * f = 2 \sigma_{2N+1} f - \sigma_N f$, which is the average of the parti
 
 The next estimate says that the delayed means see the derivative of $f$ at a point, up to a factor $\log N$.
 
-::: proposition prop:fwrk-vallee-poussin (Delayed means at a point of differentiability)
+::: proposition prop:fwrk-vallee-poussin (Delayed means at a point of differentiability) {lean="none: Mathlib has no de la Vallée Poussin kernel"}
 Let $f$ be continuous on $\mathbb{T}$ and differentiable at $\theta_0$. There is a constant $C$ such that for every $N \ge 0$
 $$ |(T_N * f)(\theta_0) - f(\theta_0)| \le C \, \frac{\log(N + 2)}{N + 1} , \qquad |(T_N * f)'(\theta_0)| \le C \log(N + 2) . $$
 :::
@@ -49,7 +52,7 @@ With $M = N$ and $M = 2N + 1$ this gives the second bound.
 
 Put $g(\theta) = W(\theta/\pi) = \sum_{k \ge 0} a^k \cos(b^k \theta)$. When $b$ is an integer, $g$ has period $2\pi$, and $W$ has a derivative at $x$ exactly when $g$ has one at $\pi x$.
 
-::: theorem thm:fwrk-nowhere (Nowhere differentiable functions)
+::: theorem thm:fwrk-nowhere (Nowhere differentiable functions) {lean="none: Mathlib has no Weierstrass function and no proof that it is nowhere differentiable"}
 Let $0 < a < 1$, let $b \ge 2$ be an integer, and let $ab > 1$. Then the Weierstrass function $W$ has a finite derivative at no point.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Cặp ghép bằng luồng"
 source: content/D12-algorithms/09-network-flows/06-flw-matching.md
-source_hash: "34fa0edf"
+source_hash: "ef628789"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $G$ là một đồ thị hai phía với các phần $U$ và $W$ và tập 
 Mạng của một đồ thị hai phía với các phần $\{u_1, \dots, u_5\}$ và $\{v_1, \dots, v_5\}$ và chín cạnh, mọi cung có khả năng thông qua 1. Bốn cạnh $u_1 v_2$, $u_2 v_1$, $u_3 v_3$, $u_5 v_4$ có màu nhấn tạo thành một cặp ghép lớn nhất, và các cung có luồng 1 có cùng màu. Các đỉnh $u_2$ và $u_4$ có láng giềng duy nhất $v_1$, nên không cặp ghép nào phủ cả hai.
 :::
 
-::: theorem thm:flw-bipartite-matching (Cặp ghép là luồng nguyên)
+::: theorem thm:flw-bipartite-matching (Cặp ghép là luồng nguyên) {lean="none: chứng minh cần các luồng cực đại nguyên, mà thư viện này chưa phát biểu"}
 Kích thước lớn nhất của một [[matching|cặp ghép]] của $G$ bằng giá trị của một luồng cực đại trong $N_G$. Nếu $f$ là một luồng cực đại nguyên, thì các cạnh $uw$ có $f(u, w) = 1$ tạo thành một cặp ghép lớn nhất. Phương pháp Ford-Fulkerson tìm được một cặp ghép như vậy trong $O(n(n + m))$ bước, với $n$ đỉnh và $m$ cạnh của $G$.
 :::
 
@@ -75,7 +75,7 @@ Một đường tăng trong $N_f$ là một đường tăng của cặp ghép th
 
 Một lát cắt cực tiểu của $N_G$ cho một [[vertex-cover|phủ đỉnh]] nhỏ nhất (@def:vertex-cover). Chứng minh gọn hơn nếu các cung $(u, w)$ có khả năng thông qua lớn hơn $|U|$, chẳng hạn $n + 1$. Điều này không thay đổi luồng nào trong chứng minh của @thm:flw-bipartite-matching, vì một đỉnh $u$ vẫn nhận nhiều nhất 1 và các luồng vẫn như cũ.
 
-::: proposition prop:flw-konig (Định lý Kőnig)
+::: proposition prop:flw-konig (Định lý Kőnig) {lean="none: chứng minh cần các luồng cực đại nguyên, mà thư viện này chưa phát biểu"}
 Trong một đồ thị hai phía, kích thước lớn nhất của một cặp ghép bằng kích thước nhỏ nhất của một phủ đỉnh.
 :::
 
@@ -95,6 +95,9 @@ Một đồ thị hai phía với các phần $U$ và $W$ có một cặp ghép 
 Nếu một cặp ghép phủ $U$, nó ánh xạ $X$ tới $|X|$ đỉnh khác nhau của $N(X)$. Ngược lại, giả sử không cặp ghép nào phủ $U$. Khi đó luồng cực đại của $N_G$, với khả năng thông qua $n + 1$ trên các cung $(u, w)$, có giá trị nhỏ hơn $|U|$. Cho $(S, T)$ là một lát cắt cực tiểu, nên $c(S, T) < |U|$, và cho $X = U \cap S$. Lát cắt không có cung thuận $(u, w)$ nào, nên $N(X) \subseteq W \cap S$. Do đó
 $$|U| > c(S, T) = |U \setminus X| + |W \cap S| \ge |U| - |X| + |N(X)|,$$
 và $|N(X)| < |X|$.
+:::
+
+::: lean prop:flw-hall
 :::
 
 Trong @fig:flw-matching, tập $X = \{u_2, u_4\}$ có $N(X) = \{v_1\}$, nên không cặp ghép nào phủ cả năm đỉnh bên trái, và cặp ghép lớn nhất có kích thước 4. @sec:flw-lean phát biểu định lý Hall theo dạng của Mathlib.

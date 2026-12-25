@@ -1,7 +1,7 @@
 ---
 title: Đa thức trên một trường
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/01-minp-polynomials.md
-source_hash: "a72a4a58"
+source_hash: "cfe4d2d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ Với $b = x - c$, số dư là một hằng số, và thay $x = c$ cho thấy n
 Cho $a$ và $b$ là các đa thức trên $F$, không đồng thời bằng không. Một [ước chung lớn nhất]{.idx} của $a$ và $b$ là một đa thức chuẩn hóa $g$ chia hết $a$ và $b$ và chia hết cho mọi ước chung của $a$ và $b$. Ta viết $g = \gcd(a, b)$. Khi $\gcd(a, b) = 1$, các đa thức $a$ và $b$ nguyên tố cùng nhau.
 :::
 
+::: lean def:minp-gcd
+:::
+
 Hai đa thức chuẩn hóa chia hết lẫn nhau thì bằng nhau. Vậy có nhiều nhất một ước chung lớn nhất. Mệnh đề tiếp theo chỉ ra rằng có một ước chung lớn nhất, và nó là một tổ hợp của $a$ và $b$.
 
 ::: proposition prop:minp-bezout (Bézout)
@@ -80,6 +83,9 @@ Nó là đa thức chuẩn hóa có bậc nhỏ nhất có dạng $sa + tb$.
 
 ::: proof
 Tập $I = \{sa + tb : s, t \in F[x]\}$ chứa một đa thức khác không. Gọi $g$ là một đa thức có bậc nhỏ nhất trong $I \setminus \{0\}$, và chia nó cho hệ số cao nhất của nó, để $g$ là chuẩn hóa và vẫn thuộc $I$. Chia $a$ cho $g$: $a = qg + r$ với $\deg r < \deg g$. Khi đó $r = a - qg$ thuộc $I$, và bậc của nó nhỏ hơn bậc của $g$, nên $r = 0$. Do đó $g \mid a$, và tương tự $g \mid b$. Nếu $d$ chia hết $a$ và $b$ thì $d$ chia hết $sa + tb = g$. Vậy $g$ là ước chung lớn nhất.
+:::
+
+::: lean prop:minp-bezout
 :::
 
 Chứng minh không cho cách tìm $s$ và $t$. [[euclidean-algorithm|Thuật toán Euclid]] thì cho. Chia $a$ cho $b$, rồi chia $b$ cho số dư, và tiếp tục cho đến khi số dư bằng $0$:
@@ -126,6 +132,9 @@ Cho $a = x^3 - 1$ và $b = x^2 - 1$ trên $\mathbb{Q}$. Phép chia thứ nhất 
 Một đa thức $p$ trên $F$ có bậc ít nhất $1$ là một **đa thức bất khả quy** trên $F$ khi nó không phải là tích của hai đa thức trên $F$ có bậc nhỏ hơn.
 :::
 
+::: lean def:minp-irreducible
+:::
+
 Tính bất khả quy phụ thuộc vào trường. Mọi đa thức bậc $1$ đều bất khả quy. Một đa thức bậc $2$ hoặc $3$ không bất khả quy thì có một nhân tử bậc $1$, nên nó bất khả quy trên $F$ đúng khi nó không có nghiệm trong $F$.
 
 ::: example ex:minp-irreducible (Cùng một đa thức trên bốn trường)
@@ -145,6 +154,9 @@ Cho $p$ bất khả quy. Nếu $p$ chia hết $ab$ thì $p$ chia hết $a$ hoặ
 Các ước chuẩn hóa của $p$ là $1$ và $p$ chia cho hệ số cao nhất của nó. Nếu $p$ không chia hết $a$ thì $\gcd(p, a) = 1$, nên $sp + ta = 1$ với $s$ và $t$ nào đó. Nhân với $b$: $b = spb + tab$. Đa thức $p$ chia hết cả hai số hạng, nên nó chia hết $b$.
 :::
 
+::: lean lem:minp-euclid
+:::
+
 ::: proposition prop:minp-unique-factorization (Sự phân tích duy nhất)
 Mỗi đa thức chuẩn hóa $a$ trên $F$ có bậc ít nhất $1$ là một tích $a = p_1 p_2 \cdots p_k$ của các đa thức bất khả quy chuẩn hóa. Các nhân tử là duy nhất nếu không kể thứ tự.
 :::
@@ -153,6 +165,9 @@ Mỗi đa thức chuẩn hóa $a$ trên $F$ có bậc ít nhất $1$ là một t
 Sự tồn tại, bằng quy nạp theo bậc. Nếu $a$ bất khả quy, lấy $k = 1$. Nếu không, $a = bc$ với $b$ và $c$ có bậc nhỏ hơn, và ta có thể lấy chúng chuẩn hóa. Phân tích $b$ và $c$, rồi ghép hai danh sách.
 
 Sự duy nhất, bằng quy nạp theo $k$. Cho $p_1 \cdots p_k = p'_1 \cdots p'_l$. Theo @lem:minp-euclid, áp dụng nhiều lần, $p_1$ chia hết một $p'_j$ nào đó. Cả hai đều chuẩn hóa và bất khả quy, nên $p_1 = p'_j$. Giản ước nó, và áp dụng giả thiết quy nạp cho hai tích ngắn hơn.
+:::
+
+::: lean prop:minp-unique-factorization
 :::
 
 Ta gộp các nhân tử bằng nhau và viết $a = p_1^{e_1} \cdots p_k^{e_k}$ với các $p_i$ bất khả quy chuẩn hóa phân biệt. Khi đó các ước chuẩn hóa của $a$ là các tích $p_1^{d_1} \cdots p_k^{d_k}$ với $0 \leq d_i \leq e_i$, và $\gcd(a, b)$ lấy số mũ nhỏ hơn cho mỗi $p_i$. Khi một đa thức là tích của các nhân tử bậc $1$, ta nói nó [tách thành các nhân tử bậc nhất]{.idx} trên $F$. Mọi đa thức đều tách thành các nhân tử bậc nhất trên $\mathbb{C}$.

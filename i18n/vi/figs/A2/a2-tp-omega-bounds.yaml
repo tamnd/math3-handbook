@@ -1,7 +1,9 @@
 # The labels of figs/A2/a2-tp-omega-bounds.py in Vietnamese.
 '$\text{year}$': '$\text{năm}$'
-'bound on the exponent': 'chặn của số mũ'
+'bound on the exponent': 'cận của số mũ'
 'school method, $n^3$': 'cách nhân phổ thông, $n^3$'
-'lower bound $\omega \geq 2$': 'chặn dưới $\omega \geq 2$'
+'lower bound $\omega \geq 2$': 'cận dưới $\omega \geq 2$'
 'Strassen, 2.8074': 'Strassen, 2.8074'
 'Coppersmith, Winograd, 2.3755': 'Coppersmith, Winograd, 2.3755'
+alt:
+  a2-tp-omega-bounds: 'Đồ thị với trục ngang là năm từ 1965 tới 2026 và trục đứng là cận của omega từ 2 tới 3. Một chấm ở năm 1969 nằm tại 2.807, cận của Strassen. Các chấm giảm nhanh tới khoảng 2.5 vào năm 1981 và tới 2.376 vào năm 1990, sau đó ở quanh 2.37 và giảm từng bước nhỏ tới 2.3713 vào năm 2025. Cạnh dưới ở mức 2 là cận dưới, và một đường nét đứt ở mức 3 đánh dấu cách nhân phổ thông.'

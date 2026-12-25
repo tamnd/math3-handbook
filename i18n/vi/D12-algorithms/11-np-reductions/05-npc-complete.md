@@ -1,7 +1,7 @@
 ---
 title: "Bài toán NP-khó và NP-đầy đủ"
 source: content/D12-algorithms/11-np-reductions/05-npc-complete.md
-source_hash: "c271017f"
+source_hash: "6ffa1cd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một bài toán mà mọi bài toán trong NP đều quy dẫn được về n�
 
 ::: definition def:npc-complete (NP-khó và NP-đầy đủ)
 Một bài toán quyết định $B$ là **NP-khó** nếu $A \le_p B$ với mọi $A \in \mathrm{NP}$. Nó là **NP-đầy đủ** nếu nó là NP-khó và $B \in \mathrm{NP}$.
+:::
+
+::: lean def:npc-complete
 :::
 
 Một bài toán NP-khó không nhất thiết thuộc NP. Bài toán dừng, tập các máy cùng các đầu vào mà trên đó chúng dừng, là NP-khó và hoàn toàn không quyết định được (@exr:npc-halting). Từ này cũng được dùng cho các bài toán không phải bài toán quyết định: một bài toán tối ưu là NP-khó nếu lời giải của nó quyết định được một bài toán NP-khó với lượng công việc thêm đa thức. Theo nghĩa này, bài toán người du lịch của Chương 8 là NP-khó.
@@ -28,6 +31,9 @@ Cho $B$ là NP-đầy đủ.
 1. Cho $A \in \mathrm{NP}$. Khi đó $A \le_p B$, và $B \in \mathrm{P}$, nên $A \in \mathrm{P}$ theo @prop:npc-p-closed. Do đó $\mathrm{NP} \subseteq \mathrm{P}$, và @thm:npc-p-in-np cho bao hàm kia.
 2. Với $A \in \mathrm{NP}$, $A \le_p B$ và $B \le_p C$ cho $A \le_p C$ theo @thm:npc-reduction-transitive. Vậy $C$ là NP-khó, và nó thuộc NP.
 3. Mỗi bài toán trong hai bài toán thuộc NP, và bài toán kia là NP-khó.
+:::
+
+::: lean thm:npc-complete-in-p
 :::
 
 Vậy các bài toán NP-đầy đủ cùng đứng vững hoặc cùng sụp đổ. Nếu một trong số chúng có một thuật toán thời gian đa thức, thì mọi bài toán trong NP đều có. Nếu một trong số chúng không có, thì không bài toán nào trong số chúng có. Sau nhiều thập kỷ nỗ lực, không thuật toán nào như vậy được biết, và đây là ý nghĩa thực tế của một chứng minh NP-đầy đủ: nó là bằng chứng mạnh rằng sẽ không tìm được thuật toán chính xác nhanh nào.
@@ -92,7 +98,7 @@ for v := range h {
 return c
 ```
 
-::: theorem thm:npc-search-decision (Tìm kiếm quy về quyết định với clique)
+::: theorem thm:npc-search-decision (Tìm kiếm quy về quyết định với clique) {lean="none: phát biểu đếm số lời gọi tới một thủ tục quyết định, mà thư viện này chưa có mô hình cho các lời gọi như vậy"}
 @alg:npc-search-clique gọi $D$ nhiều nhất $n + 1$ lần. Nếu $G$ có một clique gồm $k$ đỉnh, nó trả về một clique như vậy. Vậy nếu CLIQUE thuộc P, một clique gồm $k$ đỉnh có thể được tìm trong thời gian đa thức.
 :::
 

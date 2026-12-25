@@ -49,7 +49,9 @@ def boxes(c):
     c.label((0, 1), LAB[0], pos="above right", size="small")
     c.label((SQUARES[1][0] + 0.5, SQUARES[1][1] + 0.5), LAB[1], pos="below left", size="small")
     x2, y2, s2 = SQUARES[2]
-    c.label((x2, y2 + s2), LAB[2], pos="above right", size="small")
+    c.label((x2 + 0.75 * s2, y2 + 0.25 * s2), LAB[2], pos="center", size="small")
+    x3, y3, s3 = SQUARES[3]
+    c.label((x3, y3 + s3), LAB[3], pos="above right", size="small")
     for p in PTS:
         c.point(p, r=0.7, color="muted")
     c.point(A, color="accent")

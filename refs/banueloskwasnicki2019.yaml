@@ -1,0 +1,12 @@
+key: banueloskwasnicki2019
+type: article
+authors: [Rodrigo Bañuelos, Mateusz Kwaśnicki]
+title: On the l^p-norm of the discrete Hilbert transform
+journal: Duke Mathematical Journal
+volume: 168
+number: 3
+year: 2019
+pages: 471-504
+doi: 10.1215/00127094-2018-0047
+open: false
+note: Proves that the discrete Hilbert transform and the Hilbert transform on the line have the same norm on l^p and L^p.

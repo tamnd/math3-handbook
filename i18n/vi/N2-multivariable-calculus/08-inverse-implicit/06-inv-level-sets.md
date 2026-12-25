@@ -1,7 +1,7 @@
 ---
 title: Tập mức và không gian tiếp xúc
 source: content/N2-multivariable-calculus/08-inverse-implicit/06-inv-level-sets.md
-source_hash: "512147a4"
+source_hash: "fb8bab07"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Hạng $m$ là hạng lớn nhất có thể của một ma trận cỡ $m \time
 
 Cách nói "giá trị chính quy gần $\mathbf{a}$" được biện minh bởi tính liên tục. Nếu $D\mathbf{F}(\mathbf{a})$ có hạng $m$, thì có $m$ cột của nó tạo thành một ma trận có định thức khác không. Định thức này là một đa thức theo các phần tử của $D\mathbf{F}(\mathbf{x})$ (@thm:det-formula), nên nó là một hàm liên tục của $\mathbf{x}$, và nó vẫn khác không trên một quả cầu quanh $\mathbf{a}$. Vậy mọi điểm gần $\mathbf{a}$ cũng là điểm chính quy.
 
-::: corollary cor:inv-level-set-graph (Tập mức gần các điểm chính quy)
+::: corollary cor:inv-level-set-graph (Tập mức gần các điểm chính quy) {lean="none: phát biểu chọn m trong số n tọa độ và đặt chúng ở cuối, còn thư viện này chỉ phát biểu định lý hàm ẩn với một cách tách tọa độ cho trước"}
 Cho $U \subseteq \mathbb{R}^n$ mở, cho $\mathbf{F} \colon U \to \mathbb{R}^m$ thuộc lớp $C^1$ với $m < n$, và cho $\mathbf{a}$ là một điểm chính quy của $\mathbf{F}$ với $\mathbf{F}(\mathbf{a}) = \mathbf{c}$. Đặt $S = \{\mathbf{x} \in U : \mathbf{F}(\mathbf{x}) = \mathbf{c}\}$. Khi đó có $m$ tọa độ và một tập mở $W$ với $\mathbf{a} \in W$ sao cho các điểm của $S$ trong $W$ tạo thành đồ thị của một ánh xạ thuộc lớp $C^1$. Ánh xạ này cho $m$ tọa độ đó như các hàm của $n - m$ tọa độ còn lại.
 :::
 
@@ -37,6 +37,9 @@ Có những hướng nào để rời một điểm $\mathbf{a}$ của một t�
 
 ::: definition def:tangent-space-level-set (Không gian tiếp xúc của một tập mức)
 Cho $S$ là một tập của $\mathbb{R}^n$, và cho $\mathbf{a} \in S$. Một vectơ $\mathbf{v}$ của $\mathbb{R}^n$ là một vectơ tiếp xúc của $S$ tại $\mathbf{a}$ khi có một số $\delta > 0$ và một đường cong $\boldsymbol{\gamma} \colon (-\delta, \delta) \to \mathbb{R}^n$ thuộc lớp $C^1$ với các giá trị trong $S$, $\boldsymbol{\gamma}(0) = \mathbf{a}$ và $\boldsymbol{\gamma}'(0) = \mathbf{v}$. Tập các vectơ tiếp xúc của $S$ tại $\mathbf{a}$ là **không gian tiếp xúc** của $S$ tại $\mathbf{a}$, ký hiệu $T_{\mathbf{a}}S$.
+:::
+
+::: lean def:tangent-space-level-set
 :::
 
 Vectơ không luôn là một vectơ tiếp xúc: lấy đường cong hằng. Với một tập mức tại một điểm chính quy, không gian tiếp xúc là một không gian con, và ma trận Jacobi mô tả nó.
@@ -57,6 +60,9 @@ $$ \boldsymbol{\gamma}'(0) = \big(\mathbf{p}, \ D\boldsymbol{\varphi}(\mathbf{b}
 Vậy $\mathbf{v}$ là một vectơ tiếp xúc. Việc đánh số lại các tọa độ không làm thay đổi lập luận, vì nó hoán vị các tọa độ của $\mathbf{v}$ và các cột của $D\mathbf{F}(\mathbf{a})$ theo cùng một cách.
 
 Hạt nhân của một ma trận cỡ $m \times n$ có hạng $m$ có số chiều $n - m$, theo định lý hạng và số khuyết (@thm:rank-nullity-maps).
+:::
+
+::: lean prop:tangent-space-kernel
 :::
 
 Hạt nhân gồm các vectơ trực giao với mọi hàng của $D\mathbf{F}(\mathbf{a})$, tức là với các gradient $\nabla F_1(\mathbf{a}), \dots, \nabla F_m(\mathbf{a})$. Với một phương trình, $T_{\mathbf{a}}S$ là mặt phẳng trực giao với $\nabla F(\mathbf{a})$, như trong Chương 5 (@prop:chain-gradient-level-set). Tập $\mathbf{a} + T_{\mathbf{a}}S$ là mặt phẳng tiếp xúc, hoặc đường tiếp tuyến khi $n - m = 1$. Khi $S$ là đồ thị của một hàm hai biến, đây là mặt phẳng tiếp xúc của Chương 4 (@def:tangent-plane).

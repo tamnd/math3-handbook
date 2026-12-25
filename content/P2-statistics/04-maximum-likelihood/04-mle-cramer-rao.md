@@ -19,6 +19,9 @@ $$ g'(\theta)^2 = \big( E_\theta[(T - g(\theta)) S_n] \big)^2 \le E_\theta (T - 
 by @prop:mle-information-additive. Divide by $n I(\theta) > 0$.
 :::
 
+::: lean thm:mle-cramer-rao
+:::
+
 The number $\frac{g'(\theta)^2}{n I(\theta)}$ is the **Cramér-Rao bound** for $g(\theta)$. For $g(\theta) = \theta$ it is $\frac{1}{n I(\theta)}$, the inverse of the information of the sample. The bound uses unbiasedness only through the derivative $g'(\theta)$ of the mean. For an estimator with the bias $b(\theta)$, the same proof gives $\operatorname{Var}_\theta T \ge \frac{(g'(\theta) + b'(\theta))^2}{n I(\theta)}$ (@exr:mle-biased-bound).
 
 ::: example ex:mle-poisson-bound
@@ -35,6 +38,9 @@ The variances of three unbiased estimators of a Poisson mean from $n = 10$ count
 An unbiased estimator $T$ of $g(\theta)$ is an **efficient estimator** when its variance equals the Cramér-Rao bound $\frac{g'(\theta)^2}{n I(\theta)}$ for every $\theta \in \Theta$.
 :::
 
+::: lean def:mle-efficient
+:::
+
 An efficient estimator is the minimum variance unbiased estimator of Chapter 3, but the converse fails: the best unbiased estimator need not reach the bound. The proof of @thm:mle-cramer-rao tells when the bound is reached. Equality in the Cauchy-Schwarz inequality holds only when the two random variables are proportional.
 
 ::: corollary cor:mle-efficiency (When the bound is reached)
@@ -47,6 +53,9 @@ If this holds, the model is an exponential family with the sufficient statistic 
 Equality in the Cauchy-Schwarz inequality holds exactly when $S_n$ and $T - g(\theta)$ are linearly dependent with probability 1. Neither is 0 with probability 1: $\operatorname{Var} S_n = nI(\theta) > 0$, and $\operatorname{Var} T > 0$ by the bound. So equality holds exactly when $S_n = a(\theta)(T - g(\theta))$ for a number $a(\theta) \neq 0$. If this holds for every $\theta$, take a point $\theta_0$ and integrate in $\theta$:
 $$ \ln f_n(x; \theta) - \ln f_n(x; \theta_0) = T(x) \int_{\theta_0}^\theta a(u) \, du - \int_{\theta_0}^\theta a(u) g(u) \, du . $$
 So $f_n(x; \theta) = f_n(x; \theta_0) \exp(\eta(\theta) T(x) - B(\theta))$, which is the form of @def:pest-exponential-family.
+:::
+
+::: lean cor:mle-efficiency
 :::
 
 The corollary explains @ex:mle-information-examples. In the Bernoulli, Poisson and normal models with $T = \bar X$, the score is $a(\theta)(\bar X - \theta)$, with $a = \frac{n}{p(1-p)}$, $\frac{n}{\lambda}$ and $\frac{n}{\sigma^2}$. So $\bar X$ is efficient, its variance is $\frac{1}{nI}$, and $I$ is the inverse of the variance of one observation.

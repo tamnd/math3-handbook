@@ -25,7 +25,7 @@ When you finish the book, you can:
 
 ## Who this book is for
 
-The book is for students in the second year of university who have finished N1 Calculus. It is also for adults who learn on their own and want the analysis that the rest of mathematics uses. It is the first book of the second year. N4 Ordinary Differential Equations, N5 Complex Analysis and G1 Topology start from it, and N6 Measure and Integration and N7 Functional Analysis use it all the time.
+The book is for students in the second year of university who have finished N1 Calculus. It is also for adults who learn on their own and want the analysis that the rest of mathematics uses. It is the first book of the second year. N4 Ordinary Differential Equations, N5 Complex Analysis and G1 Topology start from it, and N6 Measure and N7 Functional Analysis use it all the time.
 
 You need all of N1, and the proofs of F1 Proofs: quantifiers, sets and functions, equivalence relations, and countable sets. Most readers also know N2 Multivariable Calculus and A1 Linear Algebra. They help, but the book does not need them. A section with the name of N2 or A1 in its title connects the two books, and you can skip it. Outside those sections the text says in plain words what it uses. For example, a vector space is a set with an addition and a scaling by real numbers that obey the usual rules. Take the test @sec:n3-are-you-ready first. It takes about 40 minutes. Each answer names the section of N1 or F1 that teaches the skill, so a wrong answer tells you what to read before you start.
 
@@ -69,5 +69,5 @@ You can read the book in order. Chapters 1 to 7 are the core, and every path sta
 - To N4 Ordinary Differential Equations: the core, then Chapters 8, 10 and 11.
 - To N5 Complex Analysis: the core, then Chapters 10 and 14.
 - To G1 Topology: the core, then Chapters 9, 10 and 14.
-- To N6 Measure and Integration and N7 Functional Analysis: the core, then Chapters 8, 9, 12 and 13.
+- To N6 Measure and N7 Functional Analysis: the core, then Chapters 8, 9, 12 and 13.
 - A course of one semester: Chapters 1 to 8, 10 and 14.

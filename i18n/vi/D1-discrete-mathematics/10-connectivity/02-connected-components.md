@@ -1,7 +1,7 @@
 ---
 title: Đồ thị liên thông và thành phần liên thông
 source: content/D1-discrete-mathematics/10-connectivity/02-connected-components.md
-source_hash: "d3edc71a"
+source_hash: "eae66c47"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một bản đồ đường sá có thể có những hòn đảo: những thị
 
 ::: definition def:connected (Liên thông)
 Cho $G$ là một đồ thị. Một đỉnh $v$ là [đi tới được]{.idx} từ một đỉnh $u$ khi $G$ có một hành trình từ $u$ tới $v$. Đồ thị $G$ là **liên thông** khi nó có ít nhất một đỉnh và mỗi đỉnh đều đi tới được từ mọi đỉnh khác.
+:::
+
+::: lean def:connected
 :::
 
 Theo @prop:walk-contains-path, $v$ đi tới được từ $u$ khi và chỉ khi có một đường đi từ $u$ tới $v$. Các đồ thị $K_n$, $P_n$, $C_n$ và $K_{p,q}$ với $p, q \ge 1$ là liên thông. Đồ thị rỗng trên hai đỉnh trở lên thì không.
@@ -35,13 +38,16 @@ Chứng minh tính bắc cầu là lý do để làm việc với hành trình. 
 Các [[equivalence-class|lớp tương đương]] của quan hệ đi tới được là các tập đỉnh của các thành phần của $G$. Một **thành phần liên thông**, hay **thành phần**, của $G$ là đồ thị con cảm sinh $G[S]$ ứng với một lớp $S$ như vậy.
 :::
 
+::: lean def:connected-component
+:::
+
 Mỗi thành phần đều liên thông, và mỗi cạnh của $G$ nằm trong đúng một thành phần, vì hai đầu mút của nó đi tới được nhau. Vì vậy $G$ là hợp của các thành phần của nó, và không có cạnh nào nối hai thành phần với nhau. Một đồ thị là liên thông khi và chỉ khi nó có đúng một thành phần. @fig:components cho thấy một đồ thị có ba thành phần. Một đỉnh bậc 0 là một [đỉnh cô lập]{.idx}, và riêng nó tạo thành một thành phần.
 
 ::: figure fig:components {fig=d1-components width=0.8}
 Một đồ thị có mười đỉnh và ba thành phần, mỗi thành phần nằm trong một khung nét đứt. Không có cạnh nào đi từ khung này sang khung khác. Đỉnh ở bên phải là đỉnh cô lập.
 :::
 
-Một thành phần là một đồ thị con liên thông lớn nhất. Nếu một đồ thị con liên thông $H$ của $G$ chứa một đỉnh của thành phần $G[S]$, thì mọi đỉnh của $H$ đều thuộc $S$, và $H$ là một đồ thị con của $G[S]$. Số thành phần là một bất biến: các đồ thị đẳng cấu có cùng số thành phần, vì một phép đẳng cấu biến hành trình thành hành trình.
+Một thành phần là một đồ thị con liên thông cực đại. Nếu một đồ thị con liên thông $H$ của $G$ chứa một đỉnh của thành phần $G[S]$, thì mọi đỉnh của $H$ đều thuộc $S$, và $H$ là một đồ thị con của $G[S]$. Số thành phần là một bất biến: các đồ thị đẳng cấu có cùng số thành phần, vì một phép đẳng cấu biến hành trình thành hành trình.
 
 ## Cạnh và thành phần
 
@@ -53,6 +59,9 @@ Cho $G$ là một đồ thị có $n$ đỉnh, $m$ cạnh và $c$ thành phần.
 
 ::: proof
 Bắt đầu từ đồ thị trên $V$ không có cạnh nào, đồ thị này có $n$ thành phần, rồi thêm lần lượt từng cạnh của $G$. Giả sử một cạnh $uv$ được thêm vào một đồ thị $H$. Nếu $u$ và $v$ nằm trong cùng một thành phần của $H$, các thành phần giữ nguyên. Nếu không, các thành phần của $u$ và của $v$ trở thành một thành phần của $H + uv$, và các thành phần khác giữ nguyên. Thật vậy, một hành trình trong $H + uv$ dùng cạnh mới thì đi từ thành phần của $u$ sang thành phần của $v$. Các hành trình không dùng cạnh đó là các hành trình của $H$. Vì vậy mỗi cạnh làm giảm số thành phần nhiều nhất 1, và sau $m$ cạnh còn lại ít nhất $n - m$ thành phần. Với một đồ thị liên thông, $1 \ge n - m$.
+:::
+
+::: lean prop:conn-edges-components
 :::
 
 Một đồ thị có $n - 1$ cạnh có thể liên thông, như $P_n$. Các đồ thị như vậy là các cây của Chương 11. Một đồ thị có nhiều cạnh thì liên thông vì một lý do khác: hai đỉnh có bậc lớn phải có một đỉnh kề chung.

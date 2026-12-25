@@ -1,7 +1,7 @@
 ---
 title: Vượt qua các ngưỡng đầu tiên
 source: content/D4-probabilistic-method/04-random-graphs/07-gnp-beyond.md
-source_hash: "8969dd27"
+source_hash: "c6c2ba2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ Cho $0 < p < 1$. Liệt kê các cặp của $\mathbb{N} = \{0, 1, 2, \dots\}$ t
 Một đồ thị đếm được $R$ có *tính chất mở rộng* khi điều sau đúng. Với mọi hai tập đỉnh hữu hạn rời nhau $U$ và $W$, tồn tại một đỉnh $z \notin U \cup W$ kề với mọi đỉnh của $U$ và không kề với đỉnh nào của $W$. Một **đồ thị Rado** là một đồ thị đếm được có tính chất mở rộng.
 :::
 
+::: lean def:gnp-rado
+:::
+
 Định nghĩa này không rỗng: @ex:gnp-bit cho một đồ thị Rado, và @prop:gnp-rado chỉ ra rằng một đồ thị ngẫu nhiên đếm được là đồ thị Rado với xác suất 1.
 
-::: proposition prop:gnp-rado (Đồ thị ngẫu nhiên đếm được)
+::: proposition prop:gnp-rado (Đồ thị ngẫu nhiên đếm được) {lean="none: needs `G(ℕ, p)` as a measure and a back-and-forth isomorphism; the proof is long"}
 Cho $0 < p < 1$.
 
 1. Với xác suất 1, $G(\mathbb{N}, p)$ có tính chất mở rộng.
@@ -49,7 +52,7 @@ Tính chất mở rộng. (a) Với hai tập hữu hạn rời nhau $U$ và $W$
 
 Một [[perfect-matching|cặp ghép hoàn hảo]] đòi hỏi không có đỉnh cô lập, và một [[hamiltonian-cycle|chu trình Hamilton]] đòi hỏi mọi bậc đều ít nhất là 2. Với cả hai tính chất, vật cản địa phương này là vật cản cuối cùng.
 
-::: proposition prop:gnp-hamilton (Cặp ghép và chu trình Hamilton, phát biểu không chứng minh)
+::: proposition prop:gnp-hamilton (Cặp ghép và chu trình Hamilton, phát biểu không chứng minh) {lean="none: a cited result, stated without proof in the book"}
 Cho $c$ là một hằng số thực.
 
 1. Cho $n$ chẵn và $p = (\ln n + c)/n$. Khi đó $\mathbb{P}(G(n, p) \text{ có một cặp ghép hoàn hảo}) \to e^{-e^{-c}}$.

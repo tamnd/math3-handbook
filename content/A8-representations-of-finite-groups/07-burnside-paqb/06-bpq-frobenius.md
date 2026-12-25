@@ -12,6 +12,9 @@ $$ N = \Bigl(G \setminus \bigcup_{g \in G} gHg^{-1}\Bigr) \cup \{1\} $$
 is the **Frobenius kernel**.
 :::
 
+::: lean def:bpq-frobenius-group
+:::
+
 Frobenius groups come from actions. Let $G$ act transitively on a set $X$ with $|X| > 1$, so that no element other than $1$ fixes two points, and some element other than $1$ fixes a point. Let $H$ be the stabilizer of $x \in X$. For $g \notin H$, the group $gHg^{-1}$ is the stabilizer of $gx \ne x$. So $H \cap gHg^{-1}$ fixes two points and is $1$. Then $G$ is a Frobenius group, and $N$ consists of $1$ and the elements that fix no point.
 
 1. $S_3$ on three points, with $H = \langle (1\ 2) \rangle$. The kernel is $A_3$.
@@ -34,7 +37,7 @@ Let $G$ be a Frobenius group with the complement $H$ and the kernel $N$, and let
 $$ |N| = |G| - n(|H| - 1) = n . $$
 So $|N||H| = |G|$, and $N \cap H = 1$. But it is not clear that $N$ is closed under products.
 
-::: theorem thm:bpq-frobenius-kernel (Frobenius's theorem)
+::: theorem thm:bpq-frobenius-kernel (Frobenius's theorem) {lean="none: Frobenius's theorem on the kernel is not in Mathlib, and its proof by characters is long and left to a later pass"}
 The kernel $N$ of a Frobenius group $G$ with complement $H$ is a normal subgroup, with $G = NH$ and $N \cap H = 1$.
 :::
 

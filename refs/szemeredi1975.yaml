@@ -1,0 +1,11 @@
+key: szemeredi1975
+type: article
+authors: [Endre Szemerédi]
+title: "On sets of integers containing k elements in arithmetic progression"
+journal: "Acta Arithmetica"
+volume: 27
+year: 1975
+pages: 199-245
+doi: 10.4064/aa-27-1-199-245
+open: false
+note: "The theorem for progressions of each length."

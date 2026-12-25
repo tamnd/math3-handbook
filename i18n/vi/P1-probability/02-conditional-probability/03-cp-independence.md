@@ -1,7 +1,7 @@
 ---
 title: Tính độc lập
 source: content/P1-probability/02-conditional-probability/03-cp-independence.md
-source_hash: "0f32cac1"
+source_hash: "6e8f47ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Tổng bằng 8 thì khác. Biến cố $S_8$ có năm kết cục, $(2, 6), (3,
 ::: definition def:independent-events-general (Các biến cố độc lập)
 Hai biến cố $A$ và $B$ của một không gian xác suất là **độc lập** khi
 $$\mathbb{P}(A \cap B) = \mathbb{P}(A) \, \mathbb{P}(B).$$
+:::
+
+::: lean def:independent-events-general
 :::
 
 Khi $\mathbb{P}(B) > 0$, chia hai vế cho $\mathbb{P}(B)$: các biến cố $A$ và $B$ độc lập khi và chỉ khi $\mathbb{P}(A \mid B) = \mathbb{P}(A)$. Vậy trong ví dụ hai con xúc xắc, $A$ và $S_7$ độc lập, còn $A$ và $S_8$ không độc lập.
@@ -37,6 +40,9 @@ Với ba biến cố $A$, $B$, $C$, ta có thể đòi hỏi mỗi cặp độc 
 Một họ biến cố $(A_i)_{i \in I}$ là **độc lập toàn phần** khi với mọi tập chỉ số hữu hạn khác rỗng $J \subseteq I$,
 $$\mathbb{P}\Big(\bigcap_{j \in J} A_j\Big) = \prod_{j \in J} \mathbb{P}(A_j).$$
 Họ đó là **độc lập từng đôi** khi $A_i$ và $A_j$ độc lập với mọi $i \ne j$ thuộc $I$.
+:::
+
+::: lean def:mutually-independent
 :::
 
 Với ba biến cố, tính độc lập toàn phần đòi hỏi bốn đẳng thức: một đẳng thức cho mỗi cặp trong ba cặp, và $\mathbb{P}(A \cap B \cap C) = \mathbb{P}(A) \, \mathbb{P}(B) \, \mathbb{P}(C)$. Họ biến cố có thể vô hạn, như các lần tung đồng xu ở mục sau; định nghĩa vẫn chỉ kiểm tra các họ con hữu hạn. Khi ta nói các biến cố độc lập mà không thêm từ nào khác, ta hiểu là độc lập toàn phần.
@@ -72,6 +78,9 @@ Chỉ cần thay từng biến cố một. Nếu họ vẫn độc lập khi ta 
 Vậy cho $k \in I$, và cho $J \subseteq I$ là một tập hữu hạn. Nếu $k \notin J$ thì đẳng thức ứng với $J$ không thay đổi gì. Nếu $k \in J$, đặt $C = \bigcap_{j \in J, j \ne k} A_j$, giao của các biến cố còn lại của $J$ (với $C = \Omega$ khi $J = \{k\}$). Tập $C$ là hợp rời của $C \cap A_k$ và $C \cap A_k^c$, nên
 $$\mathbb{P}(C \cap A_k^c) = \mathbb{P}(C) - \mathbb{P}(C \cap A_k) = \prod_{j \ne k} \mathbb{P}(A_j) - \mathbb{P}(A_k) \prod_{j \ne k} \mathbb{P}(A_j) = \mathbb{P}(A_k^c) \prod_{j \ne k} \mathbb{P}(A_j),$$
 trong đó các tích lấy theo $j \in J$, và ta đã dùng tính độc lập của họ cũ hai lần. Đây chính là quy tắc tích cho $J$ với $A_k^c$ thay cho $A_k$.
+:::
+
+::: lean prop:cp-independent-complements
 :::
 
 ::: example ex:cp-reliability (Mắc nối tiếp và mắc song song)

@@ -28,7 +28,7 @@ $\mathbb{Z}/12$ là vành đầu tiên có phần tử lũy linh và phần tử
 
 ## Vành đa thức $\mathbb{Z}[x]$
 
-$\mathbb{Z}[x]$ có số chiều 2, với xích $(0) \subset (p) \subset (p, x)$. Các iđêan nguyên tố của nó có ba loại. Loại thứ nhất là $(0)$. Loại thứ hai là một iđêan chính $(p)$ với $p$ nguyên tố, hoặc $(f)$ với $f$ bất khả quy có bậc dương. Loại thứ ba là một iđêan tối đại $(p, f)$, trong đó $f$ là đa thức đơn khởi và bất khả quy modulo $p$. Các iđêan nguyên tố chứa $p$ tạo thành thớ trên $p$, một bản sao của $\operatorname{Spec} \mathbb{F}_p[x]$. Các iđêan nguyên tố giao với $\mathbb{Z}$ chỉ tại 0 tạo thành thớ tổng quát, một bản sao của $\operatorname{Spec} \mathbb{Q}[x]$. Các phần tử khả nghịch là $\pm 1$. Các Chương 1, 6 và 7 dùng $\mathbb{Z}[x]$.
+$\mathbb{Z}[x]$ có số chiều 2, với xích $(0) \subset (p) \subset (p, x)$. Các iđêan nguyên tố của nó có ba loại. Loại thứ nhất là $(0)$. Loại thứ hai là một iđêan chính $(p)$ với $p$ nguyên tố, hoặc $(f)$ với $f$ bất khả quy có bậc dương. Loại thứ ba là một iđêan tối đại $(p, f)$, trong đó $f$ là đa thức monic và bất khả quy modulo $p$. Các iđêan nguyên tố chứa $p$ tạo thành thớ trên $p$, một bản sao của $\operatorname{Spec} \mathbb{F}_p[x]$. Các iđêan nguyên tố giao với $\mathbb{Z}$ chỉ tại 0 tạo thành thớ tổng quát, một bản sao của $\operatorname{Spec} \mathbb{Q}[x]$. Các phần tử khả nghịch là $\pm 1$. Các Chương 1, 6 và 7 dùng $\mathbb{Z}[x]$.
 
 ## Mặt phẳng $k[x, y]$, đường cong nút, đường cong lùi và hai trục
 
@@ -68,6 +68,6 @@ Cho $\omega = (1 + \sqrt{-3})/2$, một nghiệm của $x^2 - x + 1$. Vành $\ma
 
 $\mathbb{Z}_{(p)}$ là vành các phân số $a/b$ với $p \nmid b$. Nó là một vành định giá rời rạc có số chiều 1, với hai iđêan nguyên tố, $(0)$ và $(p)$. Các phần tử khả nghịch của nó là các phân số $a/b$ với $p \nmid a$ và $p \nmid b$. Các Chương 2, 10 và 11 dùng nó.
 
-Vành $\mathbb{Z}_p$ các số nguyên $p$-adic là phép bổ sung đầy đủ của $\mathbb{Z}_{(p)}$. Nó cũng là một vành định giá rời rạc với hai iđêan nguyên tố $(0)$ và $(p)$, và các phần tử khả nghịch của nó là các số nguyên $p$-adic không chia hết cho $p$. Modulo $5$, $5^2$, $5^3$, $5^4$, $5^5$ và $5^6$, phương trình $x^2 = -1$ có các nghiệm 2, 7, 57, 182, 2057 và 14557, và mỗi nghiệm nâng nghiệm trước nó. Phương pháp Hensel của Mục 8.8 tiếp tục xích này, nên $-1$ là một bình phương trong $\mathbb{Z}_5$. Chương 8 dùng $\mathbb{Z}_p$.
+Vành $\mathbb{Z}_p$ các số nguyên $p$-adic là đầy đủ hóa của $\mathbb{Z}_{(p)}$. Nó cũng là một vành định giá rời rạc với hai iđêan nguyên tố $(0)$ và $(p)$, và các phần tử khả nghịch của nó là các số nguyên $p$-adic không chia hết cho $p$. Modulo $5$, $5^2$, $5^3$, $5^4$, $5^5$ và $5^6$, phương trình $x^2 = -1$ có các nghiệm 2, 7, 57, 182, 2057 và 14557, và mỗi nghiệm nâng nghiệm trước nó. Phương pháp Hensel của Mục 8.8 tiếp tục xích này, nên $-1$ là một bình phương trong $\mathbb{Z}_5$. Chương 8 dùng $\mathbb{Z}_p$.
 
-Vành $k[[x]]$ các chuỗi lũy thừa trên một trường là một vành định giá rời rạc với hai iđêan nguyên tố $(0)$ và $(x)$. Một chuỗi là khả nghịch đúng khi hạng tử hằng của nó khác 0. Chẳng hạn, $1/(1 - x - x^2) = 1 + x + 2x^2 + 3x^3 + 5x^4 + 8x^5 + \cdots$ có các số Fibonacci làm hệ số. Các Chương 8, 10 và 11 dùng $k[[x]]$.
+Vành $k[[x]]$ các chuỗi lũy thừa trên một trường là một vành định giá rời rạc với hai iđêan nguyên tố $(0)$ và $(x)$. Một chuỗi là khả nghịch đúng khi số hạng tự do của nó khác 0. Chẳng hạn, $1/(1 - x - x^2) = 1 + x + 2x^2 + 3x^3 + 5x^4 + 8x^5 + \cdots$ có các số Fibonacci làm hệ số. Các Chương 8, 10 và 11 dùng $k[[x]]$.

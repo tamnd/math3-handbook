@@ -1,7 +1,7 @@
 ---
 title: Cônic trong mặt phẳng xạ ảnh
 source: content/G2-classical-geometry/09-projective-maps/05-pmap-conics.md
-source_hash: "af96ed93"
+source_hash: "65d0e063"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,11 +12,14 @@ Trong mặt phẳng afin, đường elip, parabol và đường hypebol là ba l
 Cho $S$ là một ma trận đối xứng khả nghịch cỡ $3 \times 3$ trên $F$. Tập $C_S = \{[x] \in \mathbf{P}^2(F) : x^{\mathsf T} S x = 0\}$ là một **cônic xạ ảnh** nếu nó khác rỗng. Ta gọi $S$ là một ma trận của cônic.
 :::
 
+::: lean def:pmap-projective-conic
+:::
+
 Điều kiện $x^{\mathsf T} S x = 0$ không phụ thuộc vào việc chọn $x$ trong lớp của nó, vì $(\lambda x)^{\mathsf T} S (\lambda x) = \lambda^2 x^{\mathsf T} S x$. Các ma trận $S$ và $\lambda S$ cho cùng một cônic. Ma trận thực $\operatorname{diag}(1, 1, -1)$ cho đường tròn $x^2 + y^2 = z^2$, mà trong bản đồ $z = 1$ là đường tròn đơn vị.
 
 Một phép biến đổi xạ ảnh $[A]$ biến $C_S$ thành một cônic. Thật vậy, $y = Ax$ cho $x^{\mathsf T} S x = y^{\mathsf T} S' y$ với $S' = A^{-\mathsf T} S A^{-1}$, nên $[A](C_S) = C_{S'}$. Ma trận $S'$ vẫn đối xứng và khả nghịch.
 
-::: theorem thm:pmap-conic-normal-form (Sai khác ánh xạ xạ ảnh chỉ có một cônic)
+::: theorem thm:pmap-conic-normal-form (Sai khác ánh xạ xạ ảnh chỉ có một cônic) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mọi cônic xạ ảnh trên $F$ đều là ảnh của cônic $xz = y^2$ qua một phép biến đổi xạ ảnh.
 :::
 
@@ -32,7 +35,7 @@ Trên $\mathbb{R}$, đường tròn $x^2 + y^2 = z^2$ là một cônic, nên v�
 
 Trong bản đồ $z = 1$, đường tròn là một đường elip. Các bản đồ khác cho thấy các đường cong khác. Cônic $xz = y^2$ trong bản đồ $z = 1$ là parabol $x = y^2$, và trong bản đồ $y = 1$ nó là đường hypebol $xz = 1$. Tổng quát, trong một bản đồ, một cônic là một đường elip, một parabol hay một đường hypebol khi nó cắt đường thẳng ở vô cực của bản đồ tại $0$, $1$ hay $2$ điểm. Bạn tìm parabol và đường hypebol như các ảnh của một đường tròn trong @exr:pmap-affine-types.
 
-::: proposition prop:pmap-conic-parametrization (Tham số hóa hữu tỉ)
+::: proposition prop:pmap-conic-parametrization (Tham số hóa hữu tỉ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Ánh xạ $[s:t] \mapsto [s^2 : st : t^2]$ là một song ánh từ $\mathbf{P}^1(F)$ lên cônic $xz = y^2$. Vậy một cônic trên $\mathbb{F}_q$ có đúng $q + 1$ điểm.
 :::
 
@@ -42,7 +45,7 @@ Trong bản đồ $z = 1$, đường tròn là một đường elip. Các bản 
 
 Chùm đường thẳng qua một điểm $P$ là một đường thẳng của mặt phẳng đối ngẫu. Vậy một ánh xạ xạ ảnh từ chùm tại $P$ đến chùm tại $Q$ là có nghĩa.
 
-::: theorem thm:pmap-steiner (Phép dựng Steiner)
+::: theorem thm:pmap-steiner (Phép dựng Steiner) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $P \ne Q$ là hai điểm của $\mathbf{P}^2(F)$, và $\varphi$ là một ánh xạ xạ ảnh từ chùm tại $P$ đến chùm tại $Q$ với $\varphi(PQ) \ne PQ$. Khi đó các điểm $\ell \cap \varphi(\ell)$ tạo thành một cônic xạ ảnh qua $P$ và $Q$. Mọi cônic qua $P$ và $Q$ đều được tạo ra theo cách này.
 :::
 
@@ -56,7 +59,7 @@ Ma trận $S$ của dạng này có $\det S = \tfrac14 m_{11} \det M$, và $\var
 Ngược lại, trong các tọa độ này, một cônic qua $P$ và $Q$ có một phương trình không có số hạng $x^2$ và không có số hạng $z^2$. Nó có dạng như trên với một $M$ nào đó. Vì $\det S \ne 0$, cả $m_{11}$ và $\det M$ đều khác không, nên $M$ cho một ánh xạ xạ ảnh $\varphi$ với $\varphi(PQ) \ne PQ$.
 :::
 
-Trong @fig:pmap-steiner, đường thẳng $PX$ được ghép cặp với đường thẳng $QX$. Hãy đọc hệ số góc của các đường thẳng như các điểm của đường thẳng xạ ảnh: ánh xạ giữa các hệ số góc là một ánh xạ phân tuyến tính. Steiner lấy cách dựng này làm định nghĩa của một cônic [@steiner1832]. Nó không cần metric, và nó cho cônic từ hai chùm đường thẳng và một ánh xạ xạ ảnh giữa chúng.
+Trong @fig:pmap-steiner, đường thẳng $PX$ được ghép cặp với đường thẳng $QX$. Hãy đọc hệ số góc của các đường thẳng như các điểm của đường thẳng xạ ảnh: ánh xạ giữa các hệ số góc là một ánh xạ phân tuyến tính. Steiner lấy cách dựng này làm định nghĩa của một cônic [@steiner1832]. Nó không cần mêtric, và nó cho cônic từ hai chùm đường thẳng và một ánh xạ xạ ảnh giữa chúng.
 
 ::: figure fig:pmap-steiner {fig=g2-pmap-steiner width=0.6}
 Phép dựng Steiner. Mỗi đường thẳng qua $P$ được ghép cặp với một đường thẳng qua $Q$ bởi một ánh xạ xạ ảnh, và mỗi cặp cắt nhau tại một điểm của đường elip.

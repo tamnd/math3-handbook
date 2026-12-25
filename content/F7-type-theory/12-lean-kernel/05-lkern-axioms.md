@@ -41,6 +41,9 @@ First, $p$ implies $u = v$. Assume $p$. Then for each $x$, both $U\,x$ and $V\,x
 Next, look at the two facts $U\,u$ and $V\,v$. If the right side of either holds, then $p$ holds, and $p \vee \neg p$ follows. Otherwise $u = \mathrm{True}$ and $v = \mathrm{False}$. Then $u \neq v$, since $\mathrm{True} = \mathrm{False}$ would turn the proof of `True` into a proof of `False`. By the first part, $p$ would give $u = v$, so $\neg p$ holds, and $p \vee \neg p$ follows again.
 :::
 
+::: lean thm:lkern-diaconescu
+:::
+
 The proof uses each of the three axioms: `Classical.choice` in $u$ and $v$, `propext` in $U\,x = V\,x$, and `Quot.sound` in function extensionality, through @thm:lkern-funext. It uses proof irrelevance too, a rule of the kernel and not an axiom. @fig:lkern-diaconescu draws the two cases. The choice function cannot tell which case it is in, but its two answers tell us. This is the theorem that **Diaconescu's theorem** names; Diaconescu proved it for toposes [@diaconescu1975], where choice makes the logic of the topos Boolean.
 
 ::: figure fig:lkern-diaconescu {fig=f7-lkern-diaconescu width=1.0}
@@ -88,7 +91,7 @@ theorem em (p : Prop) : p ∨ ¬p :=
   | Or.inr h   => Or.inl h
 ```
 
-::: proposition prop:lkern-em-classical (Classical.em)
+::: proposition prop:lkern-em-classical (Classical.em) {lean="none: the statement is about a proof term and the output of print axioms, which a statement in Lean cannot express"}
 The term `Classical.em` of Lean 4.36.0 is the proof of @thm:lkern-diaconescu, and `#print axioms Classical.em` prints `[propext, Classical.choice, Quot.sound]`.
 :::
 

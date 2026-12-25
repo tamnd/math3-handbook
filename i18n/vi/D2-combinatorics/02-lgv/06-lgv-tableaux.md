@@ -1,7 +1,7 @@
 ---
 title: Bảng Young nửa chuẩn
 source: content/D2-combinatorics/02-lgv/06-lgv-tableaux.md
-source_hash: "db3644d4"
+source_hash: "870a8d5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Các đường đi đến từ các hàng. Hàng $i$ của $T$ cho đường đi
 Bảng có các hàng $1\,1\,3$, $2\,3$ và $4$, hình dạng $(3, 2, 1)$ với các phần tử nhiều nhất là 4, và ba đường đi của nó, tô màu theo hàng. Các bước E của đường đi của hàng $i$ nằm ở độ cao của các phần tử của hàng $i$.
 :::
 
-::: theorem thm:lgv-tableau-count (Bảng Young dưới dạng một định thức)
+::: theorem thm:lgv-tableau-count (Bảng Young dưới dạng một định thức) {lean="none: rests on LGV"}
 Cho $\lambda$ là một phân hoạch có $k$ phần và cho $n \ge 1$. Số bảng Young nửa chuẩn có hình dạng $\lambda$ với các phần tử nhiều nhất là $n$ là
 $$ \det \left( \binom{\lambda_j - j + i + n - 1}{n - 1} \right)_{i,j=1}^{k} , $$ {#eq:lgv-tableau-det}
 trong đó $\binom{m}{n - 1} = 0$ với mọi số nguyên $m < n - 1$.

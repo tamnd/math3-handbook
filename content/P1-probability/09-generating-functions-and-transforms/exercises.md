@@ -62,6 +62,9 @@ This exercise uses the package `examples/P1/branching` of @alg:branching.
 In Mathlib, `ProbabilityTheory.mgf X P t` is the mgf $\mathbb{E}[e^{tX}]$ under the measure `P`, and `HasLaw X (gaussianReal μ v) P` says that $X$ has the law $\mathcal{N}(\mu, v)$. State @prop:mgf-normal in Lean, and prove it with the theorem `ProbabilityTheory.mgf_gaussianReal`. In what type is the variance $v$?
 :::
 
+::: lean exr:gf-lean-mgf-normal
+:::
+
 ::: exercise exr:gf-binary-branching {level=2}
 In a branching process, each member has two children with the probability $p$ and no children with the probability $q = 1 - p$.
 
@@ -99,7 +102,7 @@ Let the offspring law have the mean $\mu$ and the variance $\sigma^2$, and let $
 
 1. Differentiate $G_{n+1} = G_n \circ G$ twice, and show that $v_{n+1} = \mu^2 v_n + \mu^n \sigma^2$.
 2. Deduce that $v_n = \sigma^2 \mu^{n-1} (\mu^n - 1)/(\mu - 1)$ for $\mu \ne 1$, and $v_n = n \sigma^2$ for $\mu = 1$.
-3. For $\mu = 1$ the mean stays 1 and the variance grows. Explain how this fits with $q = 1$.
+3. Let $p_1 < 1$. For $\mu = 1$ the mean stays 1 and the variance grows. Explain how this fits with $q = 1$.
 :::
 
 ::: exercise exr:gf-loaded-dice-impossible {level=3}
@@ -125,6 +128,6 @@ In 1873 Francis Galton asked for the probability that a family name dies out [@w
 ## Talk about it
 
 - Explain to a friend how a polynomial can hold a probability law, and why multiplying two polynomials adds two independent counts.
-- Discuss with a partner: a population with a mean of exactly 1 child per member keeps its mean size 1 in each generation, but it dies out with probability 1. How can both be true?
+- Discuss with a partner: a population with a mean of exactly 1 child per member keeps its mean size 1 in each generation, but if $p_1 < 1$, it dies out with probability 1. How can both be true?
 - Discuss in a group which family names in your country are common and which are rare. Does @thm:extinction-probability explain why a few names become common?
 - Small project: run the branching simulation for an offspring law that you choose, draw the curve $G$ and the cobweb of @fig:gf-extinction-fixed-point by hand, and show both to others.

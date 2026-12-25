@@ -1,0 +1,12 @@
+key: chanstrang1989
+type: article
+authors: [Raymond H. Chan, Gilbert Strang]
+title: Toeplitz equations by conjugate gradients with circulant preconditioner
+journal: SIAM Journal on Scientific and Statistical Computing
+volume: 10
+number: 1
+year: 1989
+pages: 104-119
+doi: 10.1137/0910009
+open: false
+note: Proves that the eigenvalues of the preconditioned Toeplitz matrix cluster at 1, so that the steps of conjugate gradients do not grow with the order.

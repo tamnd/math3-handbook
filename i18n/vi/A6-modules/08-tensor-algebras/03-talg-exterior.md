@@ -1,7 +1,7 @@
 ---
 title: Đại số ngoài trên một vành
 source: content/A6-modules/08-tensor-algebras/03-talg-exterior.md
-source_hash: "39c118fe"
+source_hash: "78371e9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cách dựng của @prop:wedge-construction áp dụng được trên mọi vàn
 
 ::: definition def:talg-exterior-algebra (Đại số ngoài trên một vành)
 [[exterior-algebra|Đại số ngoài]] của một môđun $M$ là $\Lambda(M) = T(M)/J$. Ta viết $x_1 \wedge \dots \wedge x_k$ cho lớp của $x_1 \otimes \dots \otimes x_k$. Phần bậc $k$ là [[exterior-power|lũy thừa ngoài]] $\Lambda^k(M) = T^k(M)/J_k$.
+:::
+
+::: lean def:talg-exterior-algebra
 :::
 
 Trong $\Lambda(M)$ ta có $x \wedge x = 0$. Khai triển $(x + y) \wedge (x + y) = 0$, ta được
@@ -36,6 +39,9 @@ Cho $M$ tự do với cơ sở $e_1, \dots, e_n$. Với một tập con $S = \{s
 Theo @lem:talg-words, các tích $e_{i_1} \wedge \dots \wedge e_{i_k}$ sinh ra môđun. Các tích có chỉ số lặp lại bằng $0$, và các tích còn lại bằng $\pm e_S$ theo @eq:talg-anticommute. Để chứng minh tính độc lập, cho $L_S(x_1, \dots, x_k)$ là định thức của các hàng $s_1, \dots, s_k$ của ma trận có các cột $x_1, \dots, x_k$. Nó thay phiên, nên nó là một dạng tuyến tính trên $\Lambda^k(M)$, với $L_S(e_T) = 1$ nếu $T = S$ và bằng $0$ nếu $T \neq S$. Áp dụng $L_S$ cho một quan hệ $\sum_T c_T e_T = 0$, ta được $c_S = 0$.
 :::
 
+::: lean thm:talg-exterior-basis
+:::
+
 Cùng lập luận về hệ sinh đó cho thấy: nếu $M$ có $n$ phần tử sinh, thì $\Lambda^k(M) = 0$ khi $k > n$.
 
 ## Ba chữ cái
@@ -56,7 +62,7 @@ Vậy các hệ số của $x \wedge y$ trong $\Lambda^2(R^3)$ là các định 
 
 ## Tổng trực tiếp và ba chuỗi
 
-::: proposition prop:talg-exterior-sum (Đại số ngoài của một tổng trực tiếp)
+::: proposition prop:talg-exterior-sum (Đại số ngoài của một tổng trực tiếp) {lean="none: Mathlib không có phép tách đại số ngoài của một tổng trực tiếp thành các tích tensor của các lũy thừa ngoài"}
 Cho $M$ và $N$ tự do có hạng hữu hạn. Khi đó với mỗi $k$,
 $$ \Lambda^k(M \oplus N) \cong \bigoplus_{i + j = k} \Lambda^i(M) \otimes \Lambda^j(N) , $$
 với $(x_1 \wedge \dots \wedge x_i) \otimes (y_1 \wedge \dots \wedge y_j) \mapsto x_1 \wedge \dots \wedge x_i \wedge y_1 \wedge \dots \wedge y_j$.
@@ -68,7 +74,7 @@ Lấy một cơ sở $e_1, \dots, e_m$ của $M$ và một cơ sở $e_{m+1}, \d
 
 Kết quả này đúng với mọi môđun $M$ và $N$ [@bourbaki1989]. Một chuỗi lũy thừa ghi lại hạng của cả ba đại số (@fig:talg-hilbert).
 
-::: proposition prop:talg-hilbert-series (Chuỗi Hilbert)
+::: proposition prop:talg-hilbert-series (Chuỗi Hilbert) {lean="none: chứng minh cần hạng của các thành phần phân bậc và các đẳng thức chuỗi lũy thừa, một phép tính dài mà Lean chưa có"}
 Cho $M$ tự do có hạng $n$. Các chuỗi lũy thừa $\sum_k (\operatorname{rank} A^k)\, t^k$ với $A^k = T^k(M)$, $S^k(M)$ và $\Lambda^k(M)$ lần lượt là
 $$ \frac{1}{1 - nt} , \qquad \frac{1}{(1 - t)^n} , \qquad (1 + t)^n . $$ {#eq:talg-hilbert}
 :::

@@ -1,7 +1,7 @@
 ---
 title: 2-nhân tử
 source: content/D3-graph-theory/03-factors/03-fctr-two-factors.md
-source_hash: "53f30396"
+source_hash: "9a05bb05"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một đồ thị chính quy bậc chẵn có thể có số đỉnh lẻ, và k
 
 ## Định lý 2-nhân tử của Petersen
 
-::: theorem thm:fctr-petersen-two-factor (Định lý 2-nhân tử của Petersen)
+::: theorem thm:fctr-petersen-two-factor (Định lý 2-nhân tử của Petersen) {lean="none: needs Euler tours and Kőnig's theorem on regular bipartite graphs; the proof is long"}
 Cho $k \ge 1$. Mọi đồ thị $2k$-chính quy đều có một 2-nhân tử.
 :::
 
@@ -32,7 +32,7 @@ Trái: khối bát diện, một đồ thị 4-chính quy, với chu trình Eule
 Cặp ghép hoàn hảo của @fig:fctr-euler-split gửi $0 \to 2 \to 4 \to 0$ và $1 \to 3 \to 5 \to 1$, nên 2-nhân tử là hai tam giác (nét liền). Các cạnh còn lại tạo thành lục giác $0\,1\,2\,3\,4\,5$ (nét đứt), một 2-nhân tử thứ hai.
 :::
 
-::: corollary cor:fctr-two-factorable (Đồ thị chính quy bậc chẵn)
+::: corollary cor:fctr-two-factorable (Đồ thị chính quy bậc chẵn) {lean="none: rests on Petersen's 2-factor theorem"}
 Mọi đồ thị $2k$-chính quy với $k \ge 1$ đều phân tích được thành 2-nhân tử.
 :::
 
@@ -100,7 +100,7 @@ Một **phân tích Hamilton** của một đồ thị là một phân tích 2-n
 Phân tích của Walecki cho $K_7$ thành ba chu trình Hamilton, với 6 đóng vai $\infty$. Chu trình $i$ đi từ 6 tới $i$, chạy zíc zắc qua lục giác dọc các dây cung song song tới $i + 3$, rồi quay về 6. Đỉnh 6 được đặt lệch khỏi tâm, để không đường kính nào đi qua nó.
 :::
 
-::: theorem thm:fctr-walecki (Walecki)
+::: theorem thm:fctr-walecki (Walecki) {lean="none: Mathlib has no Hamiltonian decompositions; the explicit construction is long"}
 Với mọi $k \ge 1$, đồ thị đầy đủ $K_{2k+1}$ có một phân tích Hamilton.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A7-commutative-algebra/00-front/01-a7-how-to-use.md
-source_hash: "1ab8caf5"
+source_hash: "c92c1416"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,9 @@ Mười ba chương của cuốn sách này trong sáu phần, với tên gọi 
 
 ## Vì sao nên đọc
 
-Một vành giao hoán là một không gian các điểm, phổ của nó. Các điểm là các iđêan nguyên tố, và các tập đóng là các tập những iđêan nguyên tố chứa một iđêan cho trước. Phổ của $\mathbb{Z}$ có một điểm cho mỗi số nguyên tố và thêm một điểm cho iđêan $(0)$. Phổ của vành đa thức $k[x, y]$ trên một trường đóng đại số có một điểm cho mỗi điểm của mặt phẳng, một điểm cho mỗi đường cong bất khả quy, và điểm $(0)$. Phần lớn các định lý của cuốn sách này là các mệnh đề về số chiều và hình dạng của không gian này. Một iđêan nguyên tố có độ cao 1 là một đường cong trên một mặt. Một mở rộng hữu hạn của các vành là một ánh xạ giữa các không gian có các thớ hữu hạn. Vành địa phương tại một iđêan nguyên tố nhìn không gian gần một điểm, và phép bổ sung đầy đủ của nó nhìn không gian đó qua một kính lúp. Một vành địa phương chính quy là một điểm tại đó không gian trơn.
+Một vành giao hoán là một không gian các điểm, phổ của nó. Các điểm là các iđêan nguyên tố, và các tập đóng là các tập những iđêan nguyên tố chứa một iđêan cho trước. Phổ của $\mathbb{Z}$ có một điểm cho mỗi số nguyên tố và thêm một điểm cho iđêan $(0)$. Phổ của vành đa thức $k[x, y]$ trên một trường đóng đại số có một điểm cho mỗi điểm của mặt phẳng, một điểm cho mỗi đường cong bất khả quy, và điểm $(0)$. Phần lớn các định lý của cuốn sách này là các mệnh đề về số chiều và hình dạng của không gian này. Một iđêan nguyên tố có độ cao 1 là một đường cong trên một mặt. Một mở rộng hữu hạn của các vành là một ánh xạ giữa các không gian có các thớ hữu hạn. Vành địa phương tại một iđêan nguyên tố nhìn không gian gần một điểm, và đầy đủ hóa của nó nhìn không gian đó qua một kính lúp. Một vành địa phương chính quy là một điểm tại đó không gian trơn.
 
-Cùng các công cụ phục vụ lý thuyết số và hình học. Vành các số nguyên của một trường số và vành của một đường cong affine trơn đều là miền Dedekind, và các iđêan của chúng phân tích thành tích các iđêan nguyên tố theo cùng một cách. Nhóm lớp iđêan đo một vành như vậy cách sự phân tích duy nhất bao xa, và nó là $\mathbb{Z}/2$ với $\mathbb{Z}[\sqrt{-5}]$. Cuốn sách kết thúc với cơ sở Gröbner, công cụ biến nhiều câu hỏi của sách thành các phép tính mà một chương trình làm được.
+Cùng các công cụ phục vụ lý thuyết số và hình học. Vành các số nguyên của một trường số và vành của một đường cong afin trơn đều là miền Dedekind, và các iđêan của chúng phân tích thành tích các iđêan nguyên tố theo cùng một cách. Nhóm lớp iđêan đo một vành như vậy cách sự phân tích duy nhất bao xa, và nó là $\mathbb{Z}/2$ với $\mathbb{Z}[\sqrt{-5}]$. Cuốn sách kết thúc với cơ sở Gröbner, công cụ biến nhiều câu hỏi của sách thành các phép tính mà một chương trình làm được.
 
 Khi học xong cuốn sách, bạn có thể:
 
@@ -25,12 +25,12 @@ Khi học xong cuốn sách, bạn có thể:
 - chứng minh rằng một vành là vành Artin đúng khi nó là vành Noether có số chiều 0, và tách một vành Artin thành các nhân tử địa phương;
 - tìm một phân tích nguyên sơ tối tiểu, các iđêan nguyên tố liên kết và các iđêan nguyên tố nhúng của một iđêan, và chứng minh rằng các căn không phụ thuộc vào phân tích;
 - quyết định một phần tử có nguyên hay không, tính bao đóng nguyên của các miền nguyên nhỏ, và dùng các định lý nằm trên, đi lên và đi xuống;
-- chứng minh Nullstellensatz ở dạng yếu và dạng mạnh, và dùng chuẩn hóa Noether để chứng minh rằng $k[x_1, \dots, x_n]$ có số chiều $n$;
+- chứng minh định lý không điểm Hilbert ở dạng yếu và dạng mạnh, và dùng chuẩn hóa Noether để chứng minh rằng $k[x_1, \dots, x_n]$ có số chiều $n$;
 - chứng minh định lý iđêan chính của Krull và định lý độ cao, và tính độ cao của một iđêan;
-- dựng phép bổ sung đầy đủ $I$-adic, chứng minh bổ đề Artin-Rees và định lý giao của Krull, và tính toán trong $\mathbb{Z}_p$ và $k[[x]]$;
+- dựng đầy đủ hóa $I$-adic, chứng minh bổ đề Artin-Rees và định lý giao Krull, và tính toán trong $\mathbb{Z}_p$ và $k[[x]]$;
 - tính hàm Hilbert của một vành phân bậc và hàm Hilbert-Samuel của một vành địa phương, và chứng minh định lý số chiều;
 - chứng minh rằng một miền nguyên Noether địa phương có số chiều 1 là một vành định giá rời rạc đúng khi nó đóng nguyên, phân tích các iđêan trong một miền Dedekind, và tính nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$;
-- quyết định một vành địa phương có chính quy hay không bằng số chiều nhúng của nó và bằng tiêu chuẩn Jacobi;
+- quyết định một vành địa phương có chính quy hay không bằng chiều nhúng của nó và bằng tiêu chuẩn Jacobi;
 - kiểm tra tính phẳng bằng các iđêan và bằng các quan hệ, và dùng tính phẳng trung thành và định lý đi xuống cho các ánh xạ phẳng;
 - chia cho nhiều đa thức, chạy thuật toán Buchberger, và dùng cơ sở Gröbner để kiểm tra một phần tử có thuộc một iđêan không, khử biến và tính hàm Hilbert.
 
@@ -38,9 +38,9 @@ Khi học xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho sinh viên năm thứ tư đại học đã học xong A5 Lý thuyết Galois và A6 Môđun. Sách cũng dành cho người lớn tự học. Bạn có thể học cùng bạn bè hoặc một lớp, cùng nhau tính các iđêan bằng tay và so chúng với các chương trình. G7 Đa tạp đại số, T2 Lý thuyết số đại số, A16 Vành Cohen-Macaulay, G25 Hình học liên thuộc và tòa nhà và A13 K-lý thuyết đại số bắt đầu từ cuốn sách này. G13 Lược đồ đến với nó qua G7.
 
-Từ A4 Vành, bạn cần các Chương 1 đến 5, 7, 8 và 11. Các chương này cho các iđêan nguyên tố và iđêan tối đại, vành các thương của một miền nguyên, sự phân tích và sự thất bại của nó trong $\mathbb{Z}[\sqrt{-5}]$, và các vành đa thức với bổ đề Gauss. Chúng cũng cho định lý phần dư Trung Hoa, các môđun, định lý cơ sở Hilbert, bổ đề Dickson, các đa tạp và định lý Lasker-Noether. A4, Mục 3.7 đã phát biểu rằng vành $R_P$ là địa phương và để chứng minh đầy đủ lại cho cuốn sách này, và Chương 2 đưa ra chứng minh đó. A4, Mục 11.5 đã nêu tên Nullstellensatz, và Chương 6 chứng minh nó.
+Từ A4 Vành, bạn cần các Chương 1 đến 5, 7, 8 và 11. Các chương này cho các iđêan nguyên tố và iđêan tối đại, vành các thương của một miền nguyên, sự phân tích và sự thất bại của nó trong $\mathbb{Z}[\sqrt{-5}]$, và các vành đa thức với bổ đề Gauss. Chúng cũng cho định lý phần dư Trung Hoa, các môđun, định lý cơ sở Hilbert, bổ đề Dickson, các đa tạp và định lý Lasker-Noether. A4, Mục 3.7 đã phát biểu rằng vành $R_P$ là địa phương và để chứng minh đầy đủ lại cho cuốn sách này, và Chương 2 đưa ra chứng minh đó. A4, Mục 11.5 đã nêu tên định lý không điểm Hilbert, và Chương 6 chứng minh nó.
 
-Từ A5, bạn cần phần cốt lõi của nó, các Chương 1, 2, 4 và 6, cùng các Chương 5 và 11 và các Mục 12.1 và 12.2. Các phần này cho các mở rộng hữu hạn và mở rộng đại số với bậc của chúng, tính tách được, các trường hữu hạn, các cơ sở siêu việt và bậc siêu việt. Chương 6 của cuốn sách này chứng minh rằng số chiều của một miền affine là bậc siêu việt của nó. Mục 12.1 của A5 đặt mọi trường hữu hạn đặc số $p$ vào một bao đóng đại số, và Chương 8 của cuốn sách này dùng các giới hạn ngược của Mục 12.2.
+Từ A5, bạn cần phần cốt lõi của nó, các Chương 1, 2, 4 và 6, cùng các Chương 5 và 11 và các Mục 12.1 và 12.2. Các phần này cho các mở rộng hữu hạn và mở rộng đại số với bậc của chúng, tính tách được, các trường hữu hạn, các cơ sở siêu việt và bậc siêu việt. Chương 6 của cuốn sách này chứng minh rằng số chiều của một miền afin là bậc siêu việt của nó. Mục 12.1 của A5 đặt mọi trường hữu hạn đặc số $p$ vào một bao đóng đại số, và Chương 8 của cuốn sách này dùng các giới hạn ngược của Mục 12.2.
 
 Từ A6, bạn cần các Chương 1 đến 9 và các Mục 12.1 đến 12.5. Các phần này cho các môđun, các dãy khớp, các môđun xạ ảnh, nội xạ và phẳng, tích tensor và môđun địa phương hóa, độ dài, các vành địa phương và bổ đề Nakayama. Lộ trình đọc từ A6 đến cuốn sách này gồm các Chương 1 đến 7 và 9 và các Mục 12.1 đến 12.3. Hãy đọc thêm các Mục 8.3 đến 8.5 và các Mục 12.4 và 12.5 của A6, những mục mà lộ trình đó bỏ qua. Chương 2 của cuốn sách này dùng các iđêan Fitting của A6, Mục 8.5, và Chương 5 dùng định lý Cayley-Hamilton cho môđun của A6, Mục 8.4. Chương 9 dùng chuỗi Hilbert của A6, Mục 8.3, và Chương 3 dùng căn lũy linh và định lý Hopkins-Levitzki của A6, các Mục 12.4 và 12.5. A6, Mục 3.4 đã phát biểu định lý Steinitz về các môđun $I \oplus J$ trên một miền Dedekind, và Mục 10.7 chứng minh nó.
 
@@ -62,7 +62,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu không chứng minh, vì chứng minh của chúng cần nhiều hơn những gì cuốn sách này chứa được. Định lý Hochster về những không gian là phổ trong Chương 1 và định lý cấu trúc của Cohen cho các vành địa phương đầy đủ trong Chương 8 nằm trong số đó. Định lý Serre rằng một địa phương hóa của một vành địa phương chính quy là chính quy trong Chương 11, và định lý rằng một họ phẳng các đa tạp xạ ảnh giữ nguyên đa thức Hilbert của nó trong Chương 12 cũng vậy. Văn bản đánh dấu mỗi định lý đó, nói nơi tìm chứng minh, và kiểm tra nó trên các vành của cuốn sách.
 
-Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện của bộ sách có một môđun cho mỗi chương của cuốn sách này. Thư viện Lean Mathlib có phổ nguyên tố với tôpô của nó, địa phương hóa, các vành Noether và vành Artin, và định lý Lasker-Noether. Nó có bao đóng nguyên với các định lý đi lên và đi xuống, Nullstellensatz, chuẩn hóa Noether, và các định lý iđêan chính và độ cao của Krull. Nó có bổ đề Artin-Rees, định lý giao Krull, phép bổ sung đầy đủ adic, các vành định giá, các miền Dedekind với nhóm lớp, các vành địa phương chính quy, tính phẳng và thuật toán chia cho các thứ tự đơn thức. Nó không có định lý số chiều cho một vành Noether địa phương, không có hàm Hilbert-Samuel, không có tiêu chuẩn Jacobi và không có thuật toán Buchberger, nên các kết quả này chưa có chứng minh Lean.
+Lean là một chương trình máy tính kiểm tra mọi bước của một chứng minh, và F1, Chương 12 dạy cách đọc nó. Thư viện Lean Mathlib có phổ nguyên tố với tôpô của nó, địa phương hóa, các vành Noether và vành Artin, và định lý Lasker-Noether. Nó có bao đóng nguyên với các định lý đi lên và đi xuống, định lý không điểm, chuẩn hóa Noether, và các định lý iđêan chính và độ cao của Krull. Nó có bổ đề Artin-Rees, định lý giao Krull, đầy đủ hóa adic, các vành định giá, các miền Dedekind với nhóm lớp, các vành địa phương chính quy, tính phẳng và thuật toán chia cho các thứ tự đơn thức. Nó không có định lý số chiều cho một vành Noether địa phương, không có hàm Hilbert-Samuel, không có tiêu chuẩn Jacobi và không có thuật toán Buchberger, nên các kết quả này chưa có chứng minh Lean.
 
 ## Cách đọc
 
@@ -85,7 +85,7 @@ Mọi vành đều giao hoán và có đơn vị 1, và $A$, $B$ và $R$ là cá
 
 $S^{-1}A$ là địa phương hóa tại một tập nhân $S$, $A_\mathfrak{p}$ là địa phương hóa tại $\mathfrak{p}$, và $A_f$ là địa phương hóa tại các lũy thừa của $f$. $k(\mathfrak{p}) = A_\mathfrak{p}/\mathfrak{p}A_\mathfrak{p}$ là trường thặng dư của $\mathfrak{p}$. Với một môđun $M$, $\operatorname{Supp} M$ là giá của nó, $\operatorname{Ann} M$ là linh hóa tử của nó và $\operatorname{Ass} M$ là tập các iđêan nguyên tố liên kết của nó. $\dim A$ là chiều Krull, và $\operatorname{ht} \mathfrak{p}$ là độ cao của $\mathfrak{p}$. $(A, \mathfrak{m}, k)$ là một vành địa phương với iđêan tối đại $\mathfrak{m}$ và trường thặng dư $k$.
 
-$\hat{A}$ là phép bổ sung đầy đủ $I$-adic, và $\operatorname{gr}_I(A)$ là vành phân bậc liên kết. $H_M(n)$ là hàm Hilbert của một môđun phân bậc. Hàm Hilbert-Samuel của một iđêan $\mathfrak{m}$-nguyên sơ $\mathfrak{q}$ là $n \mapsto \operatorname{length}(A/\mathfrak{q}^n)$. $d(A)$ là bậc của đa thức Hilbert-Samuel, và $\delta(A)$ là số phần tử sinh ít nhất của một iđêan định nghĩa. $v$ là một định giá, và $\operatorname{Cl}(A)$ là nhóm lớp iđêan. $\operatorname{edim} A = \dim_k \mathfrak{m}/\mathfrak{m}^2$ là số chiều nhúng. Trong Chương 13, $<$ là một thứ tự đơn thức, $\operatorname{LT}(f)$ là hạng tử dẫn đầu và $\operatorname{LM}(f)$ là đơn thức dẫn đầu của $f$, $\operatorname{in}(I)$ là iđêan khởi đầu, và $S(f, g)$ là S-đa thức.
+$\hat{A}$ là đầy đủ hóa $I$-adic, và $\operatorname{gr}_I(A)$ là vành phân bậc liên kết. $H_M(n)$ là hàm Hilbert của một môđun phân bậc. Hàm Hilbert-Samuel của một iđêan $\mathfrak{m}$-nguyên sơ $\mathfrak{q}$ là $n \mapsto \operatorname{length}(A/\mathfrak{q}^n)$. $d(A)$ là bậc của đa thức Hilbert-Samuel, và $\delta(A)$ là số phần tử sinh ít nhất của một iđêan định nghĩa. $v$ là một định giá, và $\operatorname{Cl}(A)$ là nhóm lớp iđêan. $\operatorname{edim} A = \dim_k \mathfrak{m}/\mathfrak{m}^2$ là chiều nhúng. Trong Chương 13, $<$ là một thứ tự đơn thức, $\operatorname{LT}(f)$ là hạng tử cao nhất và $\operatorname{LM}(f)$ là đơn thức cao nhất của $f$, $\operatorname{in}(I)$ là iđêan khởi đầu, và $S(f, g)$ là S-đa thức.
 
 Chữ $V$ chỉ một tập các iđêan nguyên tố, hoặc trong Chương 6 một tập các điểm, chứ không phải một không gian vectơ. Chữ $v$ là một định giá, chứ không phải một vectơ. Một tham chiếu như “A4, Định lý 11.4” trỏ tới một kết quả của A4.
 
@@ -95,22 +95,22 @@ Phần I, các Chương 1 và 2, là phổ và địa phương hóa. Chương 1 
 
 Phần II, các Chương 3 và 4, nói về các điều kiện hữu hạn. Chương 3 chứng minh định lý Cohen, và rằng một vành là vành Artin đúng khi nó là vành Noether có số chiều 0. Nó tách một vành Artin thành một tích các vành địa phương. Chương 4 chứng minh rằng các căn của một phân tích nguyên sơ tối tiểu không phụ thuộc vào phân tích, dựng các iđêan nguyên tố liên kết của một môđun, và tính phân tích $(x^2, xy) = (x) \cap (x^2, y)$.
 
-Phần III, các Chương 5 và 6, là tính nguyên và Nullstellensatz. Chương 5 dựng các mở rộng nguyên và các bao đóng nguyên, và chứng minh các định lý nằm trên, đi lên và đi xuống. Nó đọc các thớ của $\mathbb{Z} \subset \mathbb{Z}[i]$ trên 2, 3 và 5 như một mô hình của định lý nằm trên. Chương 6 chứng minh bổ đề Zariski, Nullstellensatz yếu và mạnh và chuẩn hóa Noether. Nó chứng minh rằng số chiều của một miền affine là bậc siêu việt của nó.
+Phần III, các Chương 5 và 6, là tính nguyên và định lý không điểm. Chương 5 dựng các mở rộng nguyên và các bao đóng nguyên, và chứng minh các định lý nằm trên, đi lên và đi xuống. Nó đọc các thớ của $\mathbb{Z} \subset \mathbb{Z}[i]$ trên 2, 3 và 5 như một mô hình của định lý nằm trên. Chương 6 chứng minh bổ đề Zariski, định lý không điểm yếu và mạnh và chuẩn hóa Noether. Nó chứng minh rằng số chiều của một miền afin là bậc siêu việt của nó.
 
-Phần IV, các Chương 7 đến 9, là lý thuyết số chiều. Chương 7 chứng minh định lý iđêan chính của Krull và định lý độ cao, và chứng minh rằng iđêan của đường bậc ba xoắn có độ cao 2 nhưng cần ba phần tử sinh. Chương 8 dựng phép bổ sung đầy đủ $I$-adic, chứng minh bổ đề Artin-Rees và định lý giao của Krull, và nâng các nghiệm bằng phương pháp Hensel. Chương 9 dựng các hàm Hilbert và các hàm Hilbert-Samuel. Nó chứng minh định lý số chiều, cột mốc của cuốn sách. Với một vành Noether địa phương, số chiều, bậc của đa thức Hilbert-Samuel và số phần tử sinh ít nhất của một iđêan định nghĩa là bằng nhau.
+Phần IV, các Chương 7 đến 9, là lý thuyết số chiều. Chương 7 chứng minh định lý iđêan chính của Krull và định lý độ cao, và chứng minh rằng iđêan của đường bậc ba xoắn có độ cao 2 nhưng cần ba phần tử sinh. Chương 8 dựng đầy đủ hóa $I$-adic, chứng minh bổ đề Artin-Rees và định lý giao Krull, và nâng các nghiệm bằng phương pháp Hensel. Chương 9 dựng các hàm Hilbert và các hàm Hilbert-Samuel. Nó chứng minh định lý số chiều, cột mốc của cuốn sách. Với một vành Noether địa phương, số chiều, bậc của đa thức Hilbert-Samuel và số phần tử sinh ít nhất của một iđêan định nghĩa là bằng nhau.
 
 Phần V, các Chương 10 và 11, nói về số chiều một và tính chính quy. Chương 10 dựng các vành định giá, các vành định giá rời rạc và các miền Dedekind. Nó phân tích các iđêan thành tích các iđêan nguyên tố, tính nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$, và chứng minh định lý Steinitz về các môđun trên một miền Dedekind. Chương 11 dựng các vành địa phương chính quy, chứng minh rằng chúng là miền nguyên, và quyết định những điểm nào của một đa tạp là trơn bằng tiêu chuẩn Jacobi.
 
-Phần VI, các Chương 12 và 13, là tính phẳng và tính toán. Chương 12 kiểm tra tính phẳng bằng các iđêan và bằng các quan hệ, dựng các ánh xạ phẳng trung thành, và chứng minh định lý đi xuống cho các ánh xạ phẳng. Nó chứng minh rằng một phép bổ sung đầy đủ là phẳng. Chương 13 dựng các thứ tự đơn thức, thuật toán chia trong nhiều biến, cơ sở Gröbner và thuật toán Buchberger. Nó dùng chúng để kiểm tra một phần tử có thuộc một iđêan không, để khử biến và để tính các hàm Hilbert.
+Phần VI, các Chương 12 và 13, là tính phẳng và tính toán. Chương 12 kiểm tra tính phẳng bằng các iđêan và bằng các quan hệ, dựng các ánh xạ phẳng trung thành, và chứng minh định lý đi xuống cho các ánh xạ phẳng. Nó chứng minh rằng một đầy đủ hóa là phẳng. Chương 13 dựng các thứ tự đơn thức, thuật toán chia trong nhiều biến, cơ sở Gröbner và thuật toán Buchberger. Nó dùng chúng để kiểm tra một phần tử có thuộc một iđêan không, để khử biến và để tính các hàm Hilbert.
 
 ## Các lộ trình đọc
 
-Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn đến một nhóm các cuốn sách sau. Chương trình của @fig:a7-chapter-graph kiểm tra rằng mỗi lộ trình chứa mọi chương mà các chương của nó dùng.
+Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn đến một nhóm các cuốn sách sau. Chương trình của @fig:a7-chapter-graph kiểm tra rằng mỗi lộ trình chứa mọi chương mà các định lý chính trong các chương của nó dùng. Một vài ví dụ dùng nhiều hơn, và các lộ trình dưới đây nêu rõ chúng.
 
 - Phần cốt lõi, cho mọi bạn đọc: các Chương 1 đến 4.
-- Lộ trình đến cột mốc: phần cốt lõi, rồi các Chương 7, 8 và 9.
+- Lộ trình đến cột mốc: phần cốt lõi, rồi các Chương 7, 8 và 9. Một số ví dụ trong Chương 7 dùng số chiều của một đại số afin ở Mục 6.6 và định lý không điểm mạnh ở Mục 6.4. Bạn có thể công nhận hai kết quả này.
 - Lộ trình đến G7 Đa tạp đại số: phần cốt lõi, rồi các Chương 5 đến 9, các Mục 10.1 đến 10.3, và Chương 11.
 - Lộ trình đến T2 Lý thuyết số đại số: phần cốt lõi, rồi các Chương 5 và 10.
-- Lộ trình đến G13 Lược đồ: phần cốt lõi, rồi các Chương 5, 7 và 8, các Mục 10.1 đến 10.4, và Chương 12.
+- Lộ trình đến G13 Lược đồ: phần cốt lõi, rồi các Chương 5, 7 và 8, các Mục 10.1 đến 10.4, và Chương 12. Với các ví dụ trong Chương 7, xem lộ trình đến cột mốc. Cuối Mục 12.8 dùng đa thức Hilbert, nên hãy đọc các Mục 9.2 và 9.3 trước đó.
 - Lộ trình đến A16 Vành Cohen-Macaulay: các Chương 1 đến 9, các Mục 10.1 đến 10.3, và các Chương 11 và 12. Một mệnh đề của Mục 12.2 dùng các miền Dedekind của Mục 10.4, và bạn có thể bỏ qua nó.
 - Một khóa học một học kỳ: các Chương 1 đến 7.

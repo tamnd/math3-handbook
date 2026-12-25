@@ -22,7 +22,7 @@ Two proofs stop here. In the proof of @prop:sltw-primitive-exists the numbers $\
 
 Over $\mathbb{C}$ again, the formulas @eq:sltw-action make sense for every $\lambda \in \mathbb{C}$, and the vectors need not stop.
 
-::: proposition prop:sltw-infinite (Irreducible modules of infinite dimension)
+::: proposition prop:sltw-infinite (Irreducible modules of infinite dimension) {lean="none: a construction of modules of infinite dimension in an explicit basis; Mathlib has no such modules"}
 Let $\lambda \in \mathbb{C}$, and let $M$ be the complex vector space with the basis $v_0, v_1, v_2, \dots$ Put $v_{-1} = 0$ and let $e$, $h$, $f$ act by @eq:sltw-action. Then $M$ is a module over $\mathfrak{sl}_2$. If $\lambda$ is not an integer $\ge 0$, then $M$ is irreducible.
 :::
 

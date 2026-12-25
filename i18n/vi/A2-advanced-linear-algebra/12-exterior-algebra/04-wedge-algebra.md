@@ -1,14 +1,14 @@
 ---
 title: Đại số ngoài
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/04-wedge-algebra.md
-source_hash: "2a95915b"
+source_hash: "fef3246c"
 translator: agent
 reviewed_by: ""
 ---
 
 Cho đến giờ ta đã lấy tích ngoài của các vectơ. Một $k$-vectơ và một $l$-vectơ cũng có thể nhân ngoài với nhau, và kết quả là một $(k + l)$-vectơ. Với tích này, các lũy thừa ngoài ở mọi bậc lập thành một đại số.
 
-::: proposition prop:wedge-product-exists (Tích ngoài của một $k$-vectơ và một $l$-vectơ)
+::: proposition prop:wedge-product-exists (Tích ngoài của một $k$-vectơ và một $l$-vectơ) {lean="none: Mathlib có ánh xạ tích ngoài của các lũy thừa ngoài, nhưng thư viện này chưa phát biểu tính duy nhất của nó cho lũy thừa ngoài của sách"}
 Cho $k, l \ge 0$. Có đúng một ánh xạ song tuyến tính $\Lambda^k V \times \Lambda^l V \to \Lambda^{k+l} V$, viết là $(\alpha, \beta) \mapsto \alpha \wedge \beta$, với
 $$ (v_1 \wedge \dots \wedge v_k) \wedge (w_1 \wedge \dots \wedge w_l) = v_1 \wedge \dots \wedge v_k \wedge w_1 \wedge \dots \wedge w_l $$
 với mọi $v_1, \dots, v_k, w_1, \dots, w_l \in V$. Khi $k = 0$ hoặc $l = 0$, nó là phép nhân với một vô hướng.
@@ -18,11 +18,11 @@ với mọi $v_1, \dots, v_k, w_1, \dots, w_l \in V$. Khi $k = 0$ hoặc $l = 0$
 Với $w_1, \dots, w_l$ cố định, ánh xạ $(v_1, \dots, v_k) \mapsto v_1 \wedge \dots \wedge v_k \wedge w_1 \wedge \dots \wedge w_l$ là $k$-tuyến tính và thay phiên, nên @def:wedge-exterior-power cho một ánh xạ tuyến tính $L_w$ trên $\Lambda^k V$. Với $\alpha$ cố định, ánh xạ $(w_1, \dots, w_l) \mapsto L_w(\alpha)$ là $l$-tuyến tính và thay phiên, và tính chất phổ dụng cho một ánh xạ tuyến tính $M_\alpha$ trên $\Lambda^l V$. Đặt $\alpha \wedge \beta = M_\alpha(\beta)$. Ánh xạ này là duy nhất vì các tích ngoài sinh ra $\Lambda^k V$ và $\Lambda^l V$.
 :::
 
-::: definition def:wedge-exterior-product (Tích ngoài)
+::: definition def:wedge-exterior-product (Tích ngoài) {lean="none: định nghĩa là ánh xạ của mệnh đề về tích ngoài của một k-vectơ và một l-vectơ, mà thư viện này chưa phát biểu"}
 Ánh xạ của @prop:wedge-product-exists là **tích ngoài**, hay tích nêm, của một $k$-vectơ và một $l$-vectơ.
 :::
 
-::: proposition prop:wedge-product-rules (Các quy tắc của tích ngoài)
+::: proposition prop:wedge-product-rules (Các quy tắc của tích ngoài) {lean="none: phát biểu dùng tích ngoài của một k-vectơ và một l-vectơ, mà thư viện này chưa phát biểu"}
 Cho $\alpha \in \Lambda^k V$, $\beta \in \Lambda^l V$ và $\gamma \in \Lambda^m V$.
 
 1. Tích có tính kết hợp: $(\alpha \wedge \beta) \wedge \gamma = \alpha \wedge (\beta \wedge \gamma)$.
@@ -78,6 +78,9 @@ $$ \Lambda V = \Lambda^0 V \oplus \Lambda^1 V \oplus \dots \oplus \Lambda^n V $$
 với tích mở rộng tích ngoài của @def:wedge-exterior-product theo tính song tuyến tính: $(\sum_k \alpha_k) \wedge (\sum_l \beta_l) = \sum_{k, l} \alpha_k \wedge \beta_l$, trong đó $\alpha_k \wedge \beta_l = 0$ khi $k + l > n$. Một phần tử của $\Lambda^k V$ là thuần nhất bậc $k$.
 :::
 
+::: lean def:wedge-exterior-algebra
+:::
+
 Theo @prop:wedge-product-rules, tích trên $\Lambda V$ có tính kết hợp và song tuyến tính, và $1 \in \Lambda^0 V$ là phần tử đơn vị. Vậy $\Lambda V$ là một đại số kết hợp có đơn vị. Số chiều của nó là $2^n$, với cơ sở $e_S$, mỗi phần tử ứng với một tập con của $\{1, \dots, n\}$ (@fig:wedge-subsets). Các phần tử bậc chẵn giao hoán với mọi phần tử, theo phần 2.
 
 ## Tính độc lập bằng một phép thử
@@ -97,7 +100,7 @@ Nếu các vectơ phụ thuộc thì tích ngoài của chúng bằng 0 theo ph�
 
 Theo tọa độ, $[v_1 \; \cdots \; v_k]$ có hạng $k$ khi và chỉ khi một trong các định thức con $k \times k$ của nó khác 0.
 
-::: corollary cor:wedge-span (Thuộc vào một bao tuyến tính)
+::: corollary cor:wedge-span (Thuộc vào một bao tuyến tính) {lean="none: phát biểu dùng tích ngoài của một vectơ và một k-vectơ, mà thư viện này chưa phát biểu"}
 Cho $v_1, \dots, v_k$ độc lập tuyến tính và $\omega = v_1 \wedge \dots \wedge v_k$. Một vectơ $v$ nằm trong bao tuyến tính của $v_1, \dots, v_k$ khi và chỉ khi $v \wedge \omega = 0$.
 :::
 

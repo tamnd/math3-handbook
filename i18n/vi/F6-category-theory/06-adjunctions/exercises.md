@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-category-theory/06-adjunctions/exercises.md
-source_hash: "8750287d"
+source_hash: "7649b019"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,6 +118,9 @@ example {C D : Type*} [Category C] [Category D] {F : C ⥤ D} {G : D ⥤ C}
 ```
 
 Lưu ý rằng Mathlib viết phép hợp thành theo thứ tự của các mũi tên: `f ≫ g` là $g \circ f$.
+:::
+
+::: lean exr:adj-lean-triangle
 :::
 
 ## Cùng trao đổi

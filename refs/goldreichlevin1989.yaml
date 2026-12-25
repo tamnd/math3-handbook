@@ -2,10 +2,10 @@ key: goldreichlevin1989
 type: inproceedings
 authors: [Oded Goldreich, Leonid A. Levin]
 title: A hard-core predicate for all one-way functions
-booktitle: Proceedings of the 21st Annual ACM Symposium on Theory of Computing (STOC)
+booktitle: "Proceedings of the 21st Annual ACM Symposium on Theory of Computing (STOC 1989)"
 publisher: ACM
 year: 1989
 pages: 25-32
 doi: 10.1145/73007.73010
 open: false
-note: Proves that the inner product with a random public word is a hard-core bit of every one-way function.
+note: Contains an algorithm that lists all linear functions near a given Boolean function, a list decoder for the Hadamard code.

@@ -17,6 +17,9 @@ $$ P(|p - p_0| > \varepsilon \mid K_n) \le \frac{E((p - p_0)^2 \mid K_n)}{\varep
 A beta law $\operatorname{Beta}(c, d)$ has the variance $\frac{c}{c+d}\frac{d}{c+d}\frac{1}{c+d+1} \le \frac{1}{4(c + d + 1)}$, so $v_n \le \frac{1}{4(a + b + n + 1)} \to 0$. By @prop:conj-posterior-mean-weights, $m_n = w_n \frac{K_n}{n} + (1 - w_n)\frac{a}{a+b}$ with $w_n \to 1$. By the strong law of large numbers (@thm:strong-law), $\frac{K_n}{n} \to p_0$ with the probability 1, so $m_n \to p_0$. So the bound tends to 0.
 :::
 
+::: lean prop:conj-concentration
+:::
+
 The same holds for a wide class of models and priors, as long as the prior gives positive mass to every neighbourhood of the true value. @pit:conj-zero-prior shows why that condition is needed.
 
 ## The normal shape
@@ -35,6 +38,9 @@ To compare two models $M_0$ and $M_1$ for the same data, each with its own prior
 
 ::: definition def:conj-bayes-factor (Bayes factor)
 Let $m_0(x)$ and $m_1(x)$ be the marginal densities of the data under the models $M_0$ and $M_1$. The **Bayes factor** of $M_0$ against $M_1$ is $B_{01}(x) = \frac{m_0(x)}{m_1(x)}$.
+:::
+
+::: lean def:conj-bayes-factor
 :::
 
 If the models have the prior probabilities $P(M_0)$ and $P(M_1)$, Bayes's rule gives

@@ -12,6 +12,9 @@ $$ [\![\Pi x{:}A.B]\!]\gamma = \prod_{a \in [\![A]\!]\gamma} [\![B]\!](\gamma, a
 where the product is the set of all functions $g$ on $[\![A]\!]\gamma$ with $g(a) \in [\![B]\!](\gamma, a)$ for each $a$.
 :::
 
+::: lean def:tstr-set-model
+:::
+
 In the set model of Lean, `Nat` is the set $\mathbb{N}$ and $\bot$ is $\emptyset$. A proposition is a set with at most one member, so `Prop` is the set $\{\emptyset, \{\emptyset\}\}$ of the two truth values, and each proof has the value $\emptyset$. All proofs of one proposition have the same value, which validates proof irrelevance (@prop:univ-irrelevance). A Π-type whose codomain is a proposition is also a proposition, but the product of @eq:tstr-pi is a set of functions, not a truth value. So Carneiro reads it as $\{\emptyset\}$ if each $[\![B]\!](\gamma, a)$ is not empty and as $\emptyset$ otherwise, and gives each λ into a proposition and each application of a proof the value $\emptyset$ [@carneiro2019]. `Type u` is the stage $V_{\kappa_u}$ of the cumulative hierarchy at an inaccessible cardinal, as in @sec:univ-sizes. @fig:tstr-set-model shows the reading of a Π-type.
 
 ::: figure fig:tstr-set-model {fig=f7-tstr-set-model width=1.0}
@@ -38,11 +41,14 @@ For part 2, we first prove the substitution lemma $[\![M[x := N]]\!]\rho = [\![M
 A β-step at the root is then $[\![(\lambda x{:}A.M)\,N]\!]\rho = [\![M]\!]\rho[x \mapsto [\![N]\!]\rho] = [\![M[x := N]]\!]\rho$. An η-step at the root is $[\![\lambda x{:}A.\,M\,x]\!]\rho = (a \mapsto [\![M]\!]\rho\,(a)) = [\![M]\!]\rho$, since $x$ is not free in $M$. A step inside a term changes one part, and that part keeps its value by induction on the position of the step, with the root cases as the base. The value of the whole term is computed from the values of its parts, and a step under a λ changes the function at each argument by the same equation. So each step keeps the value, and so does $=_{\beta\eta}$, which is a chain of steps in both directions.
 :::
 
+::: lean thm:tstr-set-model
+:::
+
 So with $X = \emptyset$, the → fragment with a base type $o$ has no closed term of type $o$, since its value would be a member of $\emptyset$. With a nonempty $X$, terms with different values are not βη-equal. @exr:tstr-set-model-sums adds products and sums.
 
 ## The axioms in the set model
 
-::: proposition prop:tstr-axioms-sound (The axioms of Lean hold in the set model)
+::: proposition prop:tstr-axioms-sound (The axioms of Lean hold in the set model) {lean="none: the set model of Lean is not defined in Lean"}
 In the set model of Lean, the types of `propext`, `Classical.choice` and `Quot.sound` have members. So Lean with the three axioms is consistent if the set model exists.
 :::
 
@@ -62,7 +68,7 @@ With a finite set $X$, the model of the simply typed calculus is finite, and a p
 The model over $X = \{0, 1\}$. Left, the four members of $o \to o$: the two constants, the identity and the swap, each drawn as arrows from $X$ to $X$. Right, the values of the numerals $0$ to $5$ at each of the four functions. The rows of $1$, $3$ and $5$ are equal and have one shade, and the rows of $2$ and $4$ are equal and have another.
 :::
 
-::: algorithm alg:tstr-finite-model (The finite set model)
+::: algorithm alg:tstr-finite-model (The finite set model) {lean="none: the algorithm needs a normalizer for the terms of the arrow fragment and a test of equal values, which are not yet in Lean"}
 Input: a number $k \ge 1$, a context $\Gamma$ and a term $\Gamma \vdash M : A$ of the → fragment. Output: the normal form of $M$, and a check that $M$ and its normal form have the same value.
 
 1. List the members of each type: $X = \{0, \ldots, k - 1\}$ for $o$, and for $A \to B$ every table of values from the list of $A$ to the list of $B$.
@@ -126,6 +132,9 @@ Let $|X| = k$ and $m < n$. The numerals $\overline{m}$ and $\overline{n}$ have t
 Let $f : X \to X$ and $x \in X$. The sequence $x, f(x), f^2(x), \ldots$ enters a cycle of some length $d \le k$ after at most $k - d \le k - 1$ steps. If $m \ge k - 1$ and $d$ divides $n - m$, then $f^m(x)$ is on the cycle, and $f^n(x) = f^{n-m}(f^m(x)) = f^m(x)$. So $f^m = f^n$ for each $f$.
 
 Conversely, let $X = \{0, \ldots, k - 1\}$. If $m < k - 1$, take $f(x) = \min(x + 1, k - 1)$. Then $f^m(0) = m$ and $f^n(0) = \min(n, k - 1) \ne m$. If some $d \le k$ does not divide $n - m$, take $f$ that moves $0, 1, \ldots, d - 1$ around a cycle and fixes the other points. Then $f^m(0) \ne f^n(0)$.
+:::
+
+::: lean prop:tstr-finite-model
 :::
 
 At $k = 3$ the rule separates $\overline{2}$ and $\overline{4}$, by the cycle $0 \mapsto 1 \mapsto 2 \mapsto 0$. Over an infinite set the model separates all numerals (@exr:tstr-infinite-faithful).

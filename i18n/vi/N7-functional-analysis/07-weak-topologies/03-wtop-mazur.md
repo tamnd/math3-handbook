@@ -1,7 +1,7 @@
 ---
 title: Các tập lồi và bổ đề Mazur
 source: content/N7-functional-analysis/07-weak-topologies/03-wtop-mazur.md
-source_hash: "66ab82ad"
+source_hash: "fd83688b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một tập đóng yếu thì đóng theo chuẩn, vì tôpô yếu thô hơn. C
 
 ::: definition def:wtop-closed-convex-hull (Bao lồi đóng)
 Cho $A$ là một tập con của một không gian định chuẩn $X$. Bao lồi $\operatorname{conv} A$ là tập các tổ hợp lồi $\sum_{i=1}^n t_i a_i$ với $a_i \in A$, $t_i \ge 0$ và $\sum_i t_i = 1$. **Bao lồi đóng** $\overline{\operatorname{conv}}\, A$ là bao đóng của $\operatorname{conv} A$ theo chuẩn.
+:::
+
+::: lean def:wtop-closed-convex-hull
 :::
 
 Bao đóng của một tập lồi là lồi: nếu $y_k \to y$ và $z_k \to z$ với $y_k, z_k$ thuộc tập đó, thì $(1 - t) y_k + t z_k \to (1 - t) y + t z$. Vậy $\overline{\operatorname{conv}}\, A$ là một tập lồi đóng chứa $A$. Mỗi tập lồi đóng chứa $A$ đều chứa $\operatorname{conv} A$ và bao đóng của nó. Vậy $\overline{\operatorname{conv}}\, A$ là tập lồi đóng nhỏ nhất chứa $A$.
@@ -23,6 +26,9 @@ Cho $X$ là một không gian định chuẩn.
 
 ::: proof
 Với phần 1, cho $A$ lồi và đóng theo chuẩn, và cho $x_0 \notin A$. Theo @cor:hahn-closed-convex, có một $f \in X^*$ với $c = \sup_A f < f(x_0)$. Tập $\{ x : f(x) > c \}$ mở yếu, chứa $x_0$ và không giao với $A$. Vậy phần bù của $A$ mở yếu. Chiều ngược lại đúng với mọi tập. @exr:wtop-mazur yêu cầu bạn suy ra phần 2 từ phần 1.
+:::
+
+::: lean thm:wtop-mazur
 :::
 
 Phần 2 là **bổ đề Mazur**. Một giới hạn yếu là một giới hạn theo chuẩn của các trung bình của dãy. Với $e_n \rightharpoonup 0$ trong $\ell^2$, các trung bình $y_n = \frac1n (e_1 + \dots + e_n)$ có $\lVert y_n \rVert = 1/\sqrt{n} \to 0$. @fig:wtop-mazur minh họa chúng. Trong $c_0$, các trung bình của $e_1, \dots, e_n$ có chuẩn $1/n$.
@@ -69,7 +75,10 @@ Nói riêng, nếu $x_n \rightharpoonup x$ thì $\lVert x \rVert \le \liminf_n \
 Tập trong phần 1 lồi, vì $\varphi$ lồi, và nó đóng theo chuẩn, vì $\varphi$ liên tục và $A$ đóng. Vậy nó đóng yếu theo @thm:wtop-mazur. Với phần 2, $A$ đóng yếu, nên $x \in A$. Đặt $L = \liminf_n \varphi(x_n)$ và giả sử $\varphi(x) > L$. Chọn $c$ với $L < c < \varphi(x)$. Có vô hạn $x_n$ nằm trong tập đóng yếu $\{ \varphi \le c \}$, và các $x_n$ này tạo thành một dãy con dần yếu tới $x$. Vậy $\varphi(x) \le c$, vô lý. Chuẩn là lồi và liên tục trên $A = X$.
 :::
 
-Bất đẳng thức có thể chặt: $e_n \rightharpoonup 0$ trong $\ell^2$, và $\lVert 0 \rVert = 0 < 1$. Một giới hạn yếu có thể mất chuẩn, nhưng không thể được thêm chuẩn. Trong một không gian Hilbert, sự mất mát này quyết định sự hội tụ theo chuẩn: nếu $x_n \rightharpoonup x$ và $\lVert x_n \rVert \to \lVert x \rVert$ thì $\lVert x_n - x \rVert \to 0$. @exr:wtop-norms chứng minh điều này, và chỉ ra rằng nó sai trong $c_0$.
+::: lean cor:wtop-lower-semicontinuous
+:::
+
+Bất đẳng thức có thể ngặt: $e_n \rightharpoonup 0$ trong $\ell^2$, và $\lVert 0 \rVert = 0 < 1$. Một giới hạn yếu có thể mất chuẩn, nhưng không thể được thêm chuẩn. Trong một không gian Hilbert, sự mất mát này quyết định sự hội tụ theo chuẩn: nếu $x_n \rightharpoonup x$ và $\lVert x_n \rVert \to \lVert x \rVert$ thì $\lVert x_n - x \rVert \to 0$. @exr:wtop-norms chứng minh điều này, và chỉ ra rằng nó sai trong $c_0$.
 
 ::: check chk:wtop-mazur
 1. Nửa không gian đóng $\{ x \in \ell^2 : x_1 + x_2 \le 1 \}$ có đóng yếu không? Mặt cầu đơn vị của $\ell^2$ có đóng yếu không?

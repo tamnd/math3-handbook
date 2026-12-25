@@ -1,0 +1,5 @@
+title: Morphisms and rational maps
+budget: 33
+concepts: [quasi-projective-variety, regular-function-variety, morphism-of-varieties, segre-embedding, complete-variety, veronese-embedding, rational-normal-curve, rational-map, function-field-variety, domain-of-definition-rational-map, dominant-rational-map, birational-equivalence, rational-variety, cremona-transformation]
+figures: [g7-mrat-opening, g7-mrat-local, g7-mrat-punctured, g7-mrat-segre, g7-mrat-elimination, g7-mrat-veronese, g7-mrat-square, g7-mrat-triangle, g7-mrat-projection, g7-mrat-cremona]
+sources: [segre1891, veronese1882, cremona1863, luroth1876, clemensgriffiths1972, reid1988, shafarevich2013, harris1992, mumford1999, mathlib2026]

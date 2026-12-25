@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.55pt" height="157.97pt" viewBox="0 0 297.55 157.97">
 <!-- figure n2-linear-approximation-rn from figs/N2/n2-linear-approximation-rn.py, function errors; fig:tot-linear-approximation-rn -->
-<metadata id="m3-figure">{"name": "n2-linear-approximation-rn", "source": "figs/N2/n2-linear-approximation-rn.py", "function": "errors", "labels": ["fig:tot-linear-approximation-rn"], "sha256": "ef9b1511021d1b168de56b9fdd889595830329dc2548962d201d4ac8b214fbac", "alt": "A graph with r from 0 to 0.5 on the horizontal axis and the relative error on the vertical axis. Twelve thin curves start at 0 at the origin and grow with r, some faster than others. A thick curve above all of them is the largest error over all directions; it also starts at 0 and grows about like r/2, up to about 0.3 at r = 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "n2-linear-approximation-rn", "source": "figs/N2/n2-linear-approximation-rn.py", "function": "errors", "labels": ["fig:tot-linear-approximation-rn"], "sha256": "a89ee2cbb946aa2fe8586f9e8d6e375f7b88242022af382b12ec9b6022233bcb", "alt": "A graph with r from 0 to 0.5 on the horizontal axis and the relative error on the vertical axis. Several thin curves, one for each direction, start at 0 at the origin and grow with r, some faster than others. A thick curve above all of them is the largest error over all directions; it also starts at 0 and grows about like r/2, up to about 0.3 at r = 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

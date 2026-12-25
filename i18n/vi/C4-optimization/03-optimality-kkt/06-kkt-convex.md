@@ -1,7 +1,7 @@
 ---
 title: "Quy hoạch lồi và điều kiện Slater"
 source: content/C4-optimization/03-optimality-kkt/06-kkt-convex.md
-source_hash: "2caa9719"
+source_hash: "89fa5079"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Chứng minh cho thấy nhiều hơn: $x^*$ cực tiểu hóa $\mathcal{L}(\cdot
 
 ## Điều kiện Slater
 
-Chiều ngược lại cần một điều kiện chính quy. Cực tiểu hóa $f(x) = x$ với ràng buộc $g(x) = x^2 \le 0$. Đây là một quy hoạch lồi có tập chấp nhận được là $\{ 0 \}$, nên $x^* = 0$. Nhưng $\nabla g(0) = 0$, và $1 + \lambda \cdot 0 = 0$ vô nghiệm. Tập chấp nhận được quá mỏng: không điểm nào thỏa mãn ràng buộc một cách chặt.
+Chiều ngược lại cần một điều kiện chính quy. Cực tiểu hóa $f(x) = x$ với ràng buộc $g(x) = x^2 \le 0$. Đây là một quy hoạch lồi có tập chấp nhận được là $\{ 0 \}$, nên $x^* = 0$. Nhưng $\nabla g(0) = 0$, và $1 + \lambda \cdot 0 = 0$ vô nghiệm. Tập chấp nhận được quá mỏng: không điểm nào thỏa mãn ràng buộc một cách ngặt.
 
 ::: definition def:kkt-slater (Điều kiện Slater)
 Một quy hoạch lồi thỏa mãn **điều kiện Slater** nếu nó có một **điểm Slater**: một điểm $\bar x$ với $g_i(\bar x) < 0$ với mọi $i$ và $h_j(\bar x) = 0$ với mọi $j$.
@@ -32,7 +32,7 @@ Một quy hoạch lồi thỏa mãn **điều kiện Slater** nếu nó có mộ
 
 Điều kiện Slater là một tính chất của bài toán như một tổng thể, và nó dễ kiểm tra: một điểm là đủ. Với bài toán mở đầu, $(0, 0)$ là một điểm Slater. Với bài toán danh mục đầu tư @eq:kkt-markowitz với các bất đẳng thức $-w_i \le 0$, một điểm Slater là một danh mục với mọi $w_i > 0$ và lợi suất kỳ vọng $r$. Có một điểm như vậy khi $r$ nằm thực sự giữa giá trị nhỏ nhất và giá trị lớn nhất của các $\mu_i$.
 
-::: theorem thm:kkt-convex-slater (Định lý KKT cho quy hoạch lồi)
+::: theorem thm:kkt-convex-slater (Định lý KKT cho quy hoạch lồi) {lean="none: Mathlib không có định lý đối ngẫu mạnh cho bài toán quy hoạch lồi"}
 Cho $f, g_1, \dots, g_m \colon \mathbb{R}^n \to \mathbb{R}$ lồi, không có ràng buộc đẳng thức, cho điều kiện Slater đúng, và cho $p^*$ hữu hạn. Khi đó có $\lambda^* \ge 0$ với
 $$ \inf_{x \in \mathbb{R}^n} \Big( f(x) + \sum_{i=1}^m \lambda^*_i g_i(x) \Big) = p^* . $$ {#eq:kkt-slater-value}
 Nếu $x^*$ là một điểm cực tiểu, thì $\lambda^*_i g_i(x^*) = 0$ với mọi $i$ và $x^*$ cực tiểu hóa $\mathcal{L}(\cdot, \lambda^*)$. Nếu thêm nữa $f$ và các $g_i$ khả vi, thì $x^*$ là một điểm KKT với các nhân tử $\lambda^*$.

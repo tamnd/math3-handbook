@@ -1,7 +1,7 @@
 ---
 title: Phương trình thuần túy
 source: content/A5-galois-theory/08-radicals/02-kumm-pure.md
-source_hash: "b5adc446"
+source_hash: "46fb98ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,8 +30,14 @@ $$ \sigma(\alpha^d) = \zeta^{dk_\sigma}\alpha^d = \alpha^d . $$
 Vậy $\alpha^d$ được cả nhóm giữ cố định, và $\alpha^d \in K$ theo @thm:ftgt-galois-equiv. Cuối cùng, $x^n - a$ bất khả quy đúng khi $\alpha$ có bậc $n$ trên $K$, tức là khi $d = n$.
 :::
 
+::: lean thm:kumm-pure
+:::
+
 ::: definition def:kumm-kummer (Mở rộng Kummer)
 Cho $K$ là một trường có đặc số 0 chứa một căn nguyên thủy bậc $n$ của đơn vị. Một mở rộng $K(\alpha)/K$ với $\alpha^n \in K$ là một **mở rộng Kummer** có số mũ $n$.
+:::
+
+::: lean def:kumm-kummer
 :::
 
 ::: example ex:kumm-pure-examples (Ba phương trình thuần túy)
@@ -48,7 +54,7 @@ Trên $\mathbb{Q}$ thiếu các căn của đơn vị, và nhóm lớn lên. Cho
 Năm nghiệm $\alpha_k = \zeta^k\alpha$ của $x^5 - 2$ tạo thành một ngũ giác đều trên đường tròn bán kính $\alpha = \sqrt[5]{2} \approx 1.1487$. Nghiệm thực $\alpha_0$ nằm trên nửa trục dương. Phép liên hợp phức đổi chỗ $\alpha_1$ với $\alpha_4$ và $\alpha_2$ với $\alpha_3$.
 :::
 
-::: proposition prop:kumm-x5-minus-2 (Nhóm Galois của x⁵ − 2)
+::: proposition prop:kumm-x5-minus-2 (Nhóm Galois của x⁵ − 2) {lean="none: phát biểu là một phép tính trong trường phân rã của x^5 - 2 trên Q, mà Mathlib không thực hiện"}
 Trường phân rã $L = \mathbb{Q}(\alpha, \zeta)$ của $x^5 - 2$ có bậc 20 trên $\mathbb{Q}$. Mỗi $\sigma \in \operatorname{Gal}(L/\mathbb{Q})$ có $\sigma(\zeta) = \zeta^a$ và $\sigma(\alpha) = \zeta^b\alpha$ với $a \in (\mathbb{Z}/5)^\times$ và $b \in \mathbb{Z}/5$ nào đó, và khi đó $\sigma(\alpha_k) = \alpha_{ak + b}$. Ánh xạ gửi $\sigma$ tới $k \mapsto ak + b$ là một đẳng cấu từ $\operatorname{Gal}(L/\mathbb{Q})$ lên nhóm $F_{20}$ gồm các ánh xạ $k \mapsto ak + b$ của $\mathbb{Z}/5$ với $a \neq 0$.
 :::
 

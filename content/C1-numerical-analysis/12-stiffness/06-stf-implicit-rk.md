@@ -12,6 +12,9 @@ $$ u(t_0) = y_0 , \qquad u'(t_0 + c_i h) = f\big( t_0 + c_i h, \, u(t_0 + c_i h)
 and sets $y_1 = u(t_0 + h)$.
 :::
 
+::: lean def:stf-collocation
+:::
+
 The polynomial satisfies the differential equation at the $s$ nodes of the step. A collocation method is a Runge-Kutta method. Let $\ell_1, \dots, \ell_s$ be the Lagrange basis of the nodes, of degree $s - 1$. Since $u'$ has degree at most $s - 1$, it is its own interpolant: $u'(t_0 + \tau h) = \sum_j k_j \ell_j(\tau)$ with $k_j = u'(t_0 + c_j h)$. Integrate from 0 to $c_i$ and from 0 to 1:
 $$ u(t_0 + c_i h) = y_0 + h \sum_{j = 1}^{s} a_{ij} k_j , \qquad y_1 = y_0 + h \sum_{j = 1}^{s} b_j k_j , \qquad a_{ij} = \int_0^{c_i} \ell_j(\tau) \, d\tau , \quad b_j = \int_0^{1} \ell_j(\tau) \, d\tau . $$ {#eq:stf-collocation-tableau}
 Then the conditions @eq:stf-collocation are the stage equations of @eq:osm-runge-kutta with this tableau. The $b_j$ are the weights of the interpolatory quadrature rule with the nodes $c_j$ on $[0, 1]$. With $s = 1$ and $c_1 = 1$ we get implicit Euler. With $c_1 = \frac{1}{2}$ we get the implicit midpoint rule $y_1 = y_0 + h f(t_0 + \frac{1}{2} h, \frac{1}{2} (y_0 + y_1))$. With $s = 2$ and the nodes 0 and 1 we get the trapezoidal method.
@@ -19,7 +22,7 @@ Then the conditions @eq:stf-collocation are the stage equations of @eq:osm-runge
 On the test equation the stability function of a collocation method has a closed form. Let
 $$ M(\tau) = \prod_{i = 1}^{s} (\tau - c_i) , \qquad D(z) = \sum_{j = 0}^{s} M^{(j)}(0) \, z^{s - j} , \qquad N(z) = \sum_{j = 0}^{s} M^{(j)}(1) \, z^{s - j} . $$ {#eq:stf-mnd}
 
-::: theorem thm:stf-collocation-order (Stability function and order of a collocation method)
+::: theorem thm:stf-collocation-order (Stability function and order of a collocation method) {lean="none: the proof needs the stability function of a collocation method as a quotient of two polynomials, and it is long"}
 The collocation method with the nodes $c_1, \dots, c_s$ has the stability function $R = N/D$, and
 $$ R(z) - e^{z} = -\frac{z^{s + 1}}{D(z)} \int_0^{1} e^{z (1 - \tau)} M(\tau) \, d\tau . $$ {#eq:stf-collocation-error}
 If $\int_0^{1} M(\tau) \tau^{m} \, d\tau = 0$ for $m = 0, \dots, r - 1$, then $R(z) = e^{z} + O(z^{s + r + 1})$, so the method has the order $s + r$ on the test equation.
@@ -39,7 +42,7 @@ The **Gauss method** with $s$ stages is the collocation method whose nodes are t
 $$ \begin{array}{c|cc} \frac{1}{2} - \frac{\sqrt{3}}{6} & \frac{1}{4} & \frac{1}{4} - \frac{\sqrt{3}}{6} \\ \frac{1}{2} + \frac{\sqrt{3}}{6} & \frac{1}{4} + \frac{\sqrt{3}}{6} & \frac{1}{4} \\ \hline & \frac{1}{2} & \frac{1}{2} \end{array} \qquad\qquad R(z) = \frac{1 + \frac{1}{2} z + \frac{1}{12} z^{2}}{1 - \frac{1}{2} z + \frac{1}{12} z^{2}} . $$ {#eq:stf-gauss2}
 J. C. Butcher studied these methods in 1964 [@butcher1964a].
 
-::: theorem thm:stf-gauss-a-stable (Gauss methods are A-stable)
+::: theorem thm:stf-gauss-a-stable (Gauss methods are A-stable) {lean="none: the proof needs the stability function of the Gauss methods and the zeros of the Legendre polynomials, and it is long"}
 For every $s \ge 1$ the Gauss method with $s$ stages is A-stable. Its stability function is $R(z) = D(-z)/D(z)$, and $\lvert R(i y) \rvert = 1$ for all real $y$.
 :::
 
@@ -63,7 +66,7 @@ Integrating by parts $s - 1$ times shows that $M$ is orthogonal to the polynomia
 $$ \begin{array}{c|cc} \frac{1}{3} & \frac{5}{12} & -\frac{1}{12} \\ 1 & \frac{3}{4} & \frac{1}{4} \\ \hline & \frac{3}{4} & \frac{1}{4} \end{array} \qquad\qquad R(z) = \frac{1 + \frac{1}{3} z}{1 - \frac{2}{3} z + \frac{1}{6} z^{2}} . $$ {#eq:stf-radau2}
 The method with three stages has order 5. It is the method of the Go programs and of the code Radau5 of Hairer and Wanner [@hairer1996, Section IV.8].
 
-::: proposition prop:stf-radau-l-stable (Radau IIA methods)
+::: proposition prop:stf-radau-l-stable (Radau IIA methods) {lean="none: the proof needs the nodes of the Radau IIA methods for every s, from the zeros of a Jacobi polynomial, and it is long"}
 For every $s$ the Radau IIA method has $a_{sj} = b_j$ for all $j$, so $y_1$ equals the last stage value, and $R(\infty) = 0$. The methods with $s = 1$ and $s = 2$ are A-stable and so L-stable.
 :::
 

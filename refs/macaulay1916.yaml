@@ -1,0 +1,10 @@
+key: macaulay1916
+type: book
+authors: [F. S. Macaulay]
+title: The Algebraic Theory of Modular Systems
+publisher: Cambridge University Press
+series: Cambridge Tracts in Mathematics and Mathematical Physics 19
+year: 1916
+doi: 10.3792/chmm/1263317740
+open: false
+note: A book on the ideals of a polynomial ring, which Macaulay calls modular systems. It studies the primary decomposition of these ideals, introduces inverse systems, and proves that an ideal of rank r with r generators is unmixed, with no embedded primes.

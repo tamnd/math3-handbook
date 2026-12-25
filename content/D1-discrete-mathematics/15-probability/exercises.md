@@ -83,6 +83,9 @@ def expect {Ω : Type} [Fintype Ω] (p : Ω → ℚ) (X : Ω → ℚ) : ℚ := �
 4. Which of the three proofs uses the conditions $p \ge 0$ and $\sum p = 1$?
 :::
 
+::: lean exr:dp-lean-linearity
+:::
+
 ::: exercise exr:dp-coupon-tail {level=3}
 In the coupon collector with $n$ kinds, let $t = \lceil n \ln n + c n \rceil$ for a number $c > 0$.
 

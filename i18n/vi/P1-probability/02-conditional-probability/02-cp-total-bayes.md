@@ -1,7 +1,7 @@
 ---
 title: Công thức xác suất toàn phần và công thức Bayes
 source: content/P1-probability/02-conditional-probability/02-cp-total-bayes.md
-source_hash: "25ad7c00"
+source_hash: "9c5f501b"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $$\mathbb{P}(A) = \sum_{i} \mathbb{P}(A \mid B_i) \, \mathbb{P}(B_i).$$
 Các tập $A \cap B_i$ đôi một rời nhau, vì các $B_i$ đôi một rời nhau. Hợp của chúng là $A \cap \bigcup_i B_i = A \cap \Omega = A$. Tính cộng tính đếm được (hoặc tính cộng tính hữu hạn, với một phân hoạch hữu hạn) cho $\mathbb{P}(A) = \sum_i \mathbb{P}(A \cap B_i)$, và $\mathbb{P}(A \cap B_i) = \mathbb{P}(A \mid B_i) \, \mathbb{P}(B_i)$ theo quy tắc nhân.
 :::
 
+::: lean thm:total-probability
+:::
+
 Chuỗi trong định lý có các số hạng không âm, nên tổng của nó không phụ thuộc vào thứ tự các số hạng (N1, Chương 4). Một phân hoạch cũng có thể chứa các biến cố có xác suất $0$; ta bỏ chúng ra khỏi tổng, vì với chúng $\mathbb{P}(A \cap B_i) \le \mathbb{P}(B_i) = 0$.
 
 ::: example ex:cp-random-number-of-rolls (Một số lần gieo ngẫu nhiên)
@@ -65,6 +68,9 @@ $$\mathbb{P}(B_j \mid A) = \frac{\mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j)}{\sum
 
 ::: proof
 Theo định nghĩa và quy tắc nhân, $\mathbb{P}(B_j \mid A) = \mathbb{P}(A \cap B_j)/\mathbb{P}(A) = \mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j)/\mathbb{P}(A)$. Công thức xác suất toàn phần viết mẫu số $\mathbb{P}(A)$ thành tổng đó.
+:::
+
+::: lean thm:bayes
 :::
 
 Với hai trường hợp $B$ và $B^c$, công thức có dạng

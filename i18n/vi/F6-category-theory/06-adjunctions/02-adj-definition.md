@@ -1,7 +1,7 @@
 ---
 title: Phép liên hợp
 source: content/F6-category-theory/06-adjunctions/02-adj-definition.md
-source_hash: "d1e99e92"
+source_hash: "07df01ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \varphi_{X, Y} \colon \mathcal{D}(F(X), Y) \to \mathcal{C}(X, G(Y)) , $$
 mỗi song ánh ứng với một vật $X$ của $\mathcal{C}$ và một vật $Y$ của $\mathcal{D}$, tự nhiên theo $X$ và $Y$: với mọi cấu xạ $u \colon X' \to X$ trong $\mathcal{C}$, $h \colon F(X) \to Y$ và $k \colon Y \to Y'$ trong $\mathcal{D}$,
 $$ \varphi_{X', Y'}(k \circ h \circ F(u)) = G(k) \circ \varphi_{X, Y}(h) \circ u . $$ {#eq:adj-natural}
 Khi đó $F$ là một **liên hợp trái** của $G$, và $G$ là một **liên hợp phải** của $F$. Ta viết $F \dashv G$.
+:::
+
+::: lean def:adj-adjunction
 :::
 
 Cấu xạ $\varphi(h) \colon X \to G(Y)$ là chuyển vị của $h \colon F(X) \to Y$, và $\varphi^{-1}(f)$ là chuyển vị của $f$. Ta thường bỏ các chỉ số của $\varphi$. Liên hợp trái $F$ là hàm tử xuất hiện ở bên trái của một tập hom, ở vị trí thứ nhất, và liên hợp phải $G$ xuất hiện ở vị trí thứ hai.
@@ -52,6 +55,9 @@ $$ \varepsilon_{F(X)} \circ F(\eta_X) = 1_{F(X)} , \qquad G(\varepsilon_Y) \circ
 với mọi vật $X$ của $\mathcal{C}$ và $Y$ của $\mathcal{D}$.
 :::
 
+::: lean def:adj-unit-counit
+:::
+
 Với nhóm tự do, $\eta_S \colon S \to U(F(S))$ là phép nhúng các chữ cái, như trong @sec:adj-free. Đối đơn vị $\varepsilon_G \colon F(U(G)) \to G$ là đồng cấu có thu hẹp lên các chữ cái là ánh xạ đồng nhất của $U(G)$. Các chữ cái của $F(U(G))$ là các phần tử của $G$, nên $\varepsilon_G$ gửi một từ $g_1^{\pm 1} \cdots g_n^{\pm 1}$ đến tích $g_1^{\pm 1} \cdots g_n^{\pm 1}$ tính trong $G$. Nó tính giá trị các từ. Với môđun tự do, $\varepsilon_N \colon R^{(N)} \to N$ gửi một tổ hợp hình thức $\sum r_n e_n$ đến phần tử $\sum r_n n$ của $N$. Với vị nhóm tự do, $\varepsilon_M$ nhân ra một từ gồm các phần tử của $M$.
 
 Định lý tiếp theo là công cụ chính của chương. Nó chỉ ra rằng đơn vị và đối đơn vị xác định phép liên hợp, và rằng hai phép biến đổi tự nhiên bất kỳ thỏa các đẳng thức tam giác đều đến từ một phép liên hợp.
@@ -82,6 +88,9 @@ $$ \varphi(k \circ h \circ F(u)) = G(k) \circ G(h) \circ G(F(u)) \circ \eta_{X'}
 Cuối cùng $\varphi(1_{F(X)}) = \eta_X$ và $\psi(1_{G(Y)}) = \varepsilon_Y$, nên đơn vị và đối đơn vị của $\varphi$ là $\eta$ và $\varepsilon$.
 :::
 
+::: lean thm:adj-unit-counit
+:::
+
 Vậy một phép liên hợp là một bộ bốn $(F, G, \eta, \varepsilon)$ với các đẳng thức tam giác, và ta có thể kiểm tra một phép liên hợp mà không cần viết ra song ánh nào. @fig:adj-triangles vẽ hai đẳng thức này. Với vị nhóm tự do trên một tập $X$, cấu xạ $F(\eta_X)$ biến một từ $x_1 \cdots x_n$ thành từ $(x_1) \cdots (x_n)$ gồm các từ một chữ cái, và $\varepsilon_{F(X)}$ ghép nối chúng trở lại thành $x_1 \cdots x_n$. Với một vị nhóm $M$, ánh xạ $\eta_{U(M)}$ biến $m$ thành từ một chữ cái $(m)$, và $U(\varepsilon_M)$ nhân nó ra thành $m$.
 
 ::: figure fig:adj-triangles {fig=f6-adj-triangles width=0.9}
@@ -100,6 +109,9 @@ Với các phạm trù hữu hạn, @thm:adj-unit-counit biến câu hỏi “đ
 5. | kiểm tra rằng $\varepsilon_{F(x)} \circ F(\eta_x) = 1_{F(x)}$
 6. với mỗi vật $y$ của $\mathcal{D}$
 7. | kiểm tra rằng $G(\varepsilon_y) \circ \eta_{G(y)} = 1_{G(y)}$
+:::
+
+::: lean alg:adj-triangles
 :::
 
 Hai vòng lặp cuối là các dòng sau của gói.
@@ -127,6 +139,9 @@ Nhóm tự do $F(S)$ cùng ánh xạ $\eta_S$ là một mũi tên phổ dụng: 
 Cho $G \colon \mathcal{D} \to \mathcal{C}$ là một hàm tử, và cho $X$ là một vật của $\mathcal{C}$. Một **mũi tên phổ dụng** từ $X$ đến $G$ là một cặp $(A, \eta)$ gồm một vật $A$ của $\mathcal{D}$ và một cấu xạ $\eta \colon X \to G(A)$ có tính chất sau. Với mỗi vật $Y$ của $\mathcal{D}$ và mỗi $f \colon X \to G(Y)$, có đúng một $h \colon A \to Y$ với $G(h) \circ \eta = f$. Đối ngẫu, một mũi tên phổ dụng từ một hàm tử $F \colon \mathcal{C} \to \mathcal{D}$ đến một vật $Y$ của $\mathcal{D}$ là một cặp $(B, \varepsilon)$ với $\varepsilon \colon F(B) \to Y$, sao cho mỗi $f \colon F(X) \to Y$ bằng $\varepsilon \circ F(h)$ với đúng một $h \colon X \to B$.
 :::
 
+::: lean def:adj-universal-arrow
+:::
+
 Một mũi tên phổ dụng từ $X$ đến $G$ là một phần tử phổ dụng của hàm tử $\mathcal{C}(X, G(-)) \colon \mathcal{D} \to \mathsf{Set}$, như trong @def:yon-universal-element: phần tử đó là $\eta \in \mathcal{C}(X, G(A))$, và hàm tử gửi $h$ đến $f \mapsto G(h) \circ f$. Vậy theo @thm:yon-unique, hai mũi tên phổ dụng $(A, \eta)$ và $(A', \eta')$ từ $X$ đến $G$ liên hệ với nhau bởi đúng một $h \colon A \to A'$ với $G(h) \circ \eta = \eta'$, và $h$ là một đẳng cấu. Ba ví dụ:
 
 1. $(F(S), \eta_S)$ là một mũi tên phổ dụng từ tập $S$ đến $U \colon \mathsf{Grp} \to \mathsf{Set}$, theo @thm:pres-universal.
@@ -145,6 +160,9 @@ Ngược lại, chọn một mũi tên phổ dụng $(A_X, \eta_X)$ cho mỗi $X
 Đặt $\varphi(h) = G(h) \circ \eta_X$ với $h \colon F(X) \to Y$. Nó là một song ánh theo tính chất phổ dụng. Nó tự nhiên theo $Y$, vì $\varphi(k \circ h) = G(k) \circ \varphi(h)$. Nó tự nhiên theo $X$: với $u \colon X' \to X$,
 $$ \varphi(h \circ F(u)) = G(h) \circ G(F(u)) \circ \eta_{X'} = G(h) \circ \eta_X \circ u = \varphi(h) \circ u . $$
 Vậy $\varphi$ là một phép liên hợp, và $\varphi(1_{F(X)}) = \eta_X$ là đơn vị của nó.
+:::
+
+::: lean thm:adj-universal-arrows
 :::
 
 Chứng minh chọn một mũi tên phổ dụng cho mỗi vật. Khi các vật tạo thành một lớp thực sự, như trong $\mathsf{Set}$, điều này dùng một dạng của tiên đề chọn cho các lớp, và các sách về nền tảng toán học bàn về điểm này. Trong các ví dụ của chương này có một lựa chọn tự nhiên, chẳng hạn nhóm các từ rút gọn. Theo đối ngẫu, $F \colon \mathcal{C} \to \mathcal{D}$ có một liên hợp phải đúng khi mỗi $Y$ có một mũi tên phổ dụng $(B_Y, \varepsilon_Y)$ từ $F$.

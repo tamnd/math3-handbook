@@ -1,0 +1,12 @@
+key: barker1953
+type: chapter
+authors: [R. H. Barker]
+title: Group synchronizing of binary digital systems
+booktitle: Communication Theory
+editors: [Willis Jackson]
+publisher: Academic Press
+year: 1953
+pages: 273-287
+url: https://openlibrary.org/books/OL14104994M
+open: false
+note: Paper of a symposium on communication theory held in London in September 1952. The source of the Barker codes, sequences of signs with small autocorrelation.

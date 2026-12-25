@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng của GL2 trên một trường hữu hạn"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/06-mck-gl2.md
-source_hash: "c3babb30"
+source_hash: "86249b7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Gọi $B$ là nhóm con gồm các ma trận tam giác trên trong $G$, có cấ
 
 Nhóm $G$ tác động lên $q + 1$ đường thẳng đi qua $0$ trong $F^2$, và tác động này bắc cầu. Nhóm con ổn định của đường thẳng $L_0 = \langle e_1 \rangle$ là $B$. Vậy các lớp kề trái $xB$ tương ứng với các đường thẳng $xL_0$, và $\operatorname{Ind}_B^G 1$ là đặc trưng hoán vị $\pi$ trên các đường thẳng (@prop:indr-induced-perm). Đặt $w = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$.
 
-::: proposition prop:mck-bruhat (Hai lớp kép)
+::: proposition prop:mck-bruhat (Hai lớp kép) {lean="none: phát biểu là một phép tính trong GL2 trên một trường hữu hạn, phần này dài và được để lại cho một lượt sau"}
 $G = B \sqcup BwB$, và $B \cap wBw^{-1} = T$.
 :::
 
@@ -55,7 +55,10 @@ Tác động lên các đường thẳng là bắc cầu kép, vì $G$ biến m�
 **Biểu diễn Steinberg** của $G$ là biểu diễn bất khả quy có đặc trưng $\mathrm{St} = \pi - 1$, trong đó $\pi = \operatorname{Ind}_B^G 1$ là đặc trưng hoán vị trên $q + 1$ đường thẳng.
 :::
 
-::: proposition prop:mck-steinberg (Các giá trị của đặc trưng Steinberg)
+::: lean def:mck-steinberg
+:::
+
+::: proposition prop:mck-steinberg (Các giá trị của đặc trưng Steinberg) {lean="none: phát biểu là một phép tính trong GL2 trên một trường hữu hạn, phần này dài và được để lại cho một lượt sau"}
 Đặc trưng $\mathrm{St}$ bất khả quy, có bậc $q$. Các giá trị của nó tại các lớp vô hướng, một khối, tách và eliptic là $q$, $0$, $1$ và $-1$.
 :::
 
@@ -73,7 +76,10 @@ là một đặc trưng tuyến tính của $B$, vì đường chéo của một
 **Biểu diễn chuỗi chính** $W(\alpha, \beta)$ là $\operatorname{Ind}_B^G(\alpha \otimes \beta)$, có bậc $[G : B] = q + 1$. Ta cũng viết $W(\alpha, \beta)$ cho đặc trưng của nó.
 :::
 
-::: theorem thm:mck-principal-series (Chuỗi chính)
+::: lean def:mck-principal-series
+:::
+
+::: theorem thm:mck-principal-series (Chuỗi chính) {lean="none: phát biểu là một phép tính trong GL2 trên một trường hữu hạn, phần này dài và được để lại cho một lượt sau"}
 Cho $\alpha, \beta, \alpha', \beta'$ là các đặc trưng tuyến tính của $F^{\times}$.
 
 1. $\langle W(\alpha, \beta), W(\alpha', \beta') \rangle = [\alpha = \alpha', \beta = \beta'] + [\alpha = \beta', \beta = \alpha']$, trong đó $[\,\cdot\,]$ bằng $1$ khi điều kiện đúng và bằng $0$ trong trường hợp ngược lại.
@@ -100,7 +106,10 @@ Danh sách đến lúc này có $q - 1$ đặc trưng $\alpha(\det)$ bậc $1$, 
 Một biểu diễn bất khả quy $V$ của $G$ là một **biểu diễn cusp** khi không có vectơ khác không nào của $V$ được $U$ giữ cố định.
 :::
 
-::: theorem thm:mck-gl2-degrees (Các đặc trưng bất khả quy của GL2)
+::: lean def:mck-cuspidal
+:::
+
+::: theorem thm:mck-gl2-degrees (Các đặc trưng bất khả quy của GL2) {lean="none: phát biểu là một phép tính trong GL2 trên một trường hữu hạn, phần này dài và được để lại cho một lượt sau"}
 Nhóm $G$ có $q^2 - 1$ đặc trưng bất khả quy sau:
 
 1. $q - 1$ đặc trưng $\alpha(\det)$, có bậc $1$;
@@ -112,7 +121,7 @@ Nhóm $G$ có $q^2 - 1$ đặc trưng bất khả quy sau:
 ::: proof
 Trước hết, một $V$ bất khả quy là cusp đúng khi đặc trưng của nó không nằm trong danh sách 1 đến 3. Không gian $V^U$ gồm các vectơ được $U$ giữ cố định được $B$ biến thành chính nó, vì $U$ chuẩn tắc trong $B$. Nếu $V^U \ne 0$, thì $B$ tác động lên nó thông qua nhóm abel $B/U \cong T$, nên có một đường thẳng trong $V^U$ bất biến dưới $B$. Nhóm $B$ tác động lên đường thẳng đó bởi một đặc trưng $\alpha \otimes \beta$, nên theo luật thuận nghịch $V$ là một thành phần của $W(\alpha, \beta)$, và nó nằm trong danh sách. Ngược lại, nếu $V$ là một thành phần của $W(\alpha, \beta)$, thì $\operatorname{Res}_B V$ chứa $\alpha \otimes \beta$ theo luật thuận nghịch, và đặc trưng này bằng $1$ trên $U$. Vậy $V^U \ne 0$.
 
-Vậy $q(q - 1)/2$ đặc trưng còn thiếu chính là các đặc trưng cusp. Gọi $P$ là nhóm các ma trận $\begin{pmatrix} a & b \\ 0 & 1 \end{pmatrix}$. Nó biến tập các vectơ $(x, 1)$ thành chính nó bởi $x \mapsto ax + b$, nên $P \cong \operatorname{Aff}(F)$, với $U$ là các phép tịnh tiến. Gọi $\chi$ là một đặc trưng cusp. Theo @prop:mck-affine-group, các đặc trưng bất khả quy của $P$ là $q - 1$ đặc trưng tuyến tính bằng $1$ trên $U$ và $\psi_{q-1}$. Một thành phần tuyến tính của $\operatorname{Res}_P\chi$ sẽ cho một vectơ được $U$ giữ cố định. Vậy $\operatorname{Res}_P\chi = m\,\psi_{q-1}$ với $m \ge 1$, và $\chi(1) \ge q - 1$.
+Vậy $q(q - 1)/2$ đặc trưng còn thiếu chính là các đặc trưng cusp. Gọi $P$ là nhóm các ma trận $\begin{pmatrix} a & b \\ 0 & 1 \end{pmatrix}$. Nó biến tập các vectơ $(x, 1)$ thành chính nó bởi $x \mapsto ax + b$, nên $P \cong \operatorname{Aff}(F)$, với $U$ là các phép tịnh tiến. Gọi $\chi$ là một đặc trưng cusp. Theo @prop:mck-affine-group, các đặc trưng bất khả quy của $P$ là $q - 1$ đặc trưng tuyến tính bằng $1$ trên $U$ và $\psi_{q-1}$. Nếu một trong $q - 1$ đặc trưng tuyến tính này là một thành phần của $\operatorname{Res}_P\chi$, nó sẽ cho một vectơ khác không được $U$ giữ cố định. Vậy $\operatorname{Res}_P\chi = m\,\psi_{q-1}$ với $m \ge 1$, và $\chi(1) \ge q - 1$.
 
 Bây giờ ta đếm. Theo @cor:chor-sum-squares, các bậc cusp thỏa mãn
 $$ \sum_{\chi \text{ cuspidal}}\chi(1)^2 = |G| - (q - 1)(1 + q^2) - \frac{(q - 1)(q - 2)}{2}(q + 1)^2 = \frac{q(q - 1)}{2}(q - 1)^2. $$

@@ -1,0 +1,11 @@
+key: eisenbudharris2000
+type: book
+authors: [David Eisenbud, Joe Harris]
+title: The Geometry of Schemes
+publisher: Springer
+series: Graduate Texts in Mathematics 197
+year: 2000
+isbn: 978-0-387-98638-8
+doi: 10.1007/b97680
+open: false
+note: Explains schemes by many examples and pictures. Chapter I has the definitions, and Chapter II has reduced and nonreduced schemes, arithmetic schemes and the spectrum of Z[x].

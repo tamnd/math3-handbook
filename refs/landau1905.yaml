@@ -1,0 +1,12 @@
+key: landau1905
+type: article
+authors: [Edmund Landau]
+title: Über einen Satz von Tschebyschef
+journal: Mathematische Annalen
+volume: 61
+number: 4
+year: 1905
+pages: 527-550
+doi: 10.1007/BF01449495
+open: false
+note: In German. Proves a statement of Chebyshev on the primes 4n + 1 and 4n + 3 by the theorem that a Dirichlet series with coefficients of one sign has a singularity at the real point of its line of convergence.

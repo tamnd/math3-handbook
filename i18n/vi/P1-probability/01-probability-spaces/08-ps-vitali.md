@@ -1,7 +1,7 @@
 ---
 title: 'Vì sao không lấy mọi tập con: tập Vitali'
 source: content/P1-probability/01-probability-spaces/08-ps-vitali.md
-source_hash: "df8472c7"
+source_hash: "ab286c42"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Các lớp của $[0, 1)$ theo modulo số hữu tỉ. Ba hàng đầu vẽ mộ
 
 ::: definition def:ps-vitali-set (Tập Vitali)
 Một **tập Vitali** là một tập $V \subseteq [0, 1)$ chứa đúng một điểm của mỗi lớp: với mỗi $x \in [0, 1)$, có đúng một $v \in V$ với $x - v \in \mathbb{Q}$.
+:::
+
+::: lean def:ps-vitali-set
 :::
 
 Để có một tập Vitali, ta chọn cùng lúc một điểm từ mỗi lớp trong số không đếm được lớp. Tiên đề chọn nói rằng một cách chọn như vậy tồn tại. Không ai có thể viết ra một tập Vitali theo từng điểm, và đó là một dấu hiệu cho bản chất kỳ lạ của nó.

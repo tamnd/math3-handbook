@@ -1,0 +1,12 @@
+key: hadamard1906b
+type: article
+authors: [Jacques Hadamard]
+title: Sur le principe de Dirichlet
+journal: Bulletin de la Société Mathématique de France
+volume: 34
+year: 1906
+pages: 135-138
+doi: 10.24033/bsmf.774
+url: http://www.numdam.org/item?id=BSMF_1906__34__135_1
+open: true
+note: In French. A continuous function on the circle for which every function in the disc with these boundary values has an infinite Dirichlet integral.

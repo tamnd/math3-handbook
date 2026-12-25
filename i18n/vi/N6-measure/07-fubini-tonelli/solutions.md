@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:fub-strong-law
 1. Các $X_i$ đều có cùng một phân phối, nên $\mathbb{P}(X_i > i) = \mathbb{P}(X_1 > i)$.
 2. $1.5^n$ là $1.5$, $2.25$, $3.375$, $5.06$, $7.59$, nên $k_1, \dots, k_5 = 1, 2, 3, 5, 7$. Các $k_n$ tăng như $\alpha^n$, nên chỉ khoảng $\log_\alpha N$ số trong chúng là $\le N$. Điều này làm cho $\sum_n 1/k_n^2$ theo các $k_n \ge i$ nhỏ cỡ $c / i^2$.
-3. Ở Bước 1, @prop:fub-tail-formula cần $X_1 \ge 0$. Ở Bước 2, $X_1 \mathbf{1}_{\{X_1 \le i\}}$ tăng theo $i$ chỉ khi $X_1 \ge 0$. Ở Bước 3, chặn $X_1^2 \cdot \frac{2}{\max(X_1, 1)} \le 2 X_1$ dùng $X_1 \ge 0$. Ở Bước 4, $T_m$ tăng theo $m$ vì $Y_i \ge 0$.
+3. Ở Bước 1, @prop:fub-tail-formula cần $X_1 \ge 0$. Ở Bước 2, $X_1 \mathbf{1}_{\{X_1 \le i\}}$ tăng theo $i$ chỉ khi $X_1 \ge 0$. Ở Bước 3, cận $X_1^2 \cdot \frac{2}{\max(X_1, 1)} \le 2 X_1$ dùng $X_1 \ge 0$. Ở Bước 4, $T_m$ tăng theo $m$ vì $Y_i \ge 0$.
 :::
 
 ## Bài tập

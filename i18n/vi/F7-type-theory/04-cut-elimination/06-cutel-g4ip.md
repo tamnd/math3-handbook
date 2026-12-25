@@ -1,7 +1,7 @@
 ---
 title: Một phép tính không có vòng lặp
 source: content/F7-type-theory/04-cut-elimination/06-cutel-g4ip.md
-source_hash: "be9ffcad"
+source_hash: "75444560"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \dfrac{\Gamma, p, E \Rightarrow C}{\Gamma, p, p \to E \Rightarrow C}\ \mathrm
 $$ \dfrac{\Gamma, A \to E, B \to E \Rightarrow C}{\Gamma, (A \vee B) \to E \Rightarrow C}\ \mathrm{L}{\vee}{\to} \qquad \dfrac{\Gamma, B \to E \Rightarrow A \to B \qquad \Gamma, E \Rightarrow C}{\Gamma, (A \to B) \to E \Rightarrow C}\ \mathrm{L}{\to}{\to} $$
 :::
 
+::: lean def:cutel-g4ip
+:::
+
 Phép tính G4ip là một **phép tính dãy suy diễn không co**: không tiền đề nào của một quy tắc lại chứa công thức chính của nó, nên không quy tắc nào có một phép co ẩn. Một công thức $\bot \to E$ không có quy tắc nào; nó tương đương với $\top$, và nó nằm lại bên trái mà không được dùng. Mỗi quy tắc trong bốn quy tắc đều đúng đắn: các công thức trái mới của mỗi tiền đề suy ra được từ vế trái của kết luận trong LJ, nên kết luận suy ra được từ các tiền đề. Trong $\mathrm{L}0{\to}$, nguyên tử $p$ và $p \to E$ cho $E$; trong $\mathrm{L}{\wedge}{\to}$ và $\mathrm{L}{\vee}{\to}$, các công thức mới suy ra từ công thức cũ. Trong $\mathrm{L}{\to}{\to}$, công thức $B \to E$ suy ra từ $(A \to B) \to E$, và nếu $A \to B$ suy ra từ nó thì $E$ cũng vậy.
 
 Quy tắc $\mathrm{L}{\to}{\to}$ là quy tắc loại bỏ vòng lặp. Nó nói: để dùng $(A \to B) \to E$, hãy chứng minh $A \to B$, nhưng với công thức yếu hơn $B \to E$ thay cho $(A \to B) \to E$. Như vậy là đủ, vì giả thiết $(A \to B) \to E$ chỉ có ích trong một chứng minh của $A \to B$ khi đã có $A$ trong tay, và khi đó $A \to B$ cũng như $B$, nên $B \to E$ làm được cùng việc đó.
@@ -33,7 +36,7 @@ Quy tắc $\mathrm{L}{\to}{\to}$ là quy tắc loại bỏ vòng lặp. Nó nói
 ## Phép tìm kiếm dừng
 
 Ta gán cho mỗi công thức một trọng số:
-$$ w(p) = w(\bot) = 1, \quad w(A \wedge B) = w(A) + w(B) + 2, \quad w(A \vee B) = w(A) + w(B) + 1, \quad w(A \to B) = w(A) + w(B) + 1. $$
+$$ \begin{gathered} w(p) = w(\bot) = 1, \quad w(A \wedge B) = w(A) + w(B) + 2, \\ w(A \vee B) = w(A) + w(B) + 1, \quad w(A \to B) = w(A) + w(B) + 1. \end{gathered} $$
 Cho $M$ và $N$ là hai đa tập hữu hạn gồm các số. Ta viết $N \prec M$ nếu $N$ nhận được từ $M$ bằng cách bỏ đi ít nhất một phần tử, và thêm vào, với mỗi phần tử bị bỏ, hữu hạn phần tử nhỏ hơn nó. *Trọng số* của một dãy suy diễn $\Gamma \Rightarrow C$ là đa tập các trọng số của các công thức của $\Gamma$ và của $C$.
 
 ::: theorem thm:cutel-g4ip-terminates (G4ip dừng)
@@ -50,7 +53,10 @@ Quan hệ $\prec$ bị chặn dưới tốt trên các trọng số của các d
 Cây tìm kiếm của một dãy suy diễn phân nhánh hữu hạn: tại mỗi nút chỉ có hữu hạn quy tắc và công thức chính để thử. Mỗi nhánh đều hữu hạn, nên theo bổ đề König (@thm:psc-konig), cây là hữu hạn, và phép tìm kiếm dừng.
 :::
 
-::: proposition prop:cutel-g4ip-equivalent (G4ip và LJ)
+::: lean thm:cutel-g4ip-terminates
+:::
+
+::: proposition prop:cutel-g4ip-equivalent (G4ip và LJ) {lean="none: chứng minh sự tương đương của G4ip và LJ theo phương pháp của Dyckhoff là dài"}
 Một dãy suy diễn suy dẫn được trong G4ip khi và chỉ khi nó suy dẫn được trong LJ.
 :::
 
@@ -66,7 +72,7 @@ Hàm `ToLJ` là nửa đầu của chứng minh, và `Eliminate` sau đó tạo 
 
 Bộ chứng minh thử các quy tắc theo một thứ tự tiết kiệm công sức: một quy tắc khả nghịch (@sec:cutel-structural) có thể được áp dụng mà không bao giờ phải quay lại. Trong G4ip, mọi quy tắc đều khả nghịch trừ $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ và $\mathrm{L}{\to}{\to}$, và tiền đề phải của $\mathrm{L}{\to}{\to}$ suy dẫn được mỗi khi kết luận của nó suy dẫn được [@dyckhoff1992]. Vì vậy chỉ ba quy tắc này cần thử lại lần thứ hai.
 
-::: algorithm alg:cutel-g4ip (Tìm kiếm trong G4ip)
+::: algorithm alg:cutel-g4ip (Tìm kiếm trong G4ip) {lean="none: phép tìm kiếm cần danh sách mọi tiền đề của mỗi quy tắc trên một đa tập, một việc dài khi viết bằng Lean"}
 Đầu vào: một dãy suy diễn $\Gamma \Rightarrow C$. Đầu ra: một phép suy dẫn trong G4ip, hoặc một nhánh mà trên đó phép tìm kiếm thất bại.
 
 1. Nếu $C$ là một nguyên tử trong $\Gamma$, hoặc $\bot$ nằm trong $\Gamma$, thì trả về tiên đề hoặc $\mathrm{L}{\bot}$.

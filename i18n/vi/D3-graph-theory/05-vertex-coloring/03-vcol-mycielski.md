@@ -1,7 +1,7 @@
 ---
 title: Đồ thị không có tam giác với sắc số lớn
 source: content/D3-graph-theory/05-vertex-coloring/03-vcol-mycielski.md
-source_hash: "b9740d6a"
+source_hash: "f85bee98"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Cho $G$ là một đồ thị với các đỉnh $v_1, \dots, v_n$. **Đồ th�
 Đồ thị Mycielski $M(C_5)$. Hàng dưới là chu trình $C_5$, hàng giữa chứa các bản sao $u_i$, mỗi bản sao được nối với hai đỉnh kề của $v_i$, và đỉnh trên cùng $w$ được nối với mọi bản sao. Các màu là các màu của phần đầu chứng minh @thm:vcol-mycielski: mỗi $u_i$ có màu của $v_i$, và $w$ có một màu mới.
 :::
 
-::: theorem thm:vcol-mycielski (Định lý Mycielski)
+::: theorem thm:vcol-mycielski (Định lý Mycielski) {lean="none: Mathlib has no Mycielski graph; the proof for the chromatic number is long"}
 Cho $G$ là một đồ thị có ít nhất một cạnh. Khi đó $\chi(M(G)) = \chi(G) + 1$ và $\omega(M(G)) = \omega(G)$. Đặc biệt, nếu $G$ không có tam giác, thì $M(G)$ không có tam giác.
 :::
 
@@ -46,7 +46,7 @@ Giả sử $M(G)$ có một cách tô màu đúng $c'$ bằng $k$ màu. Đặt l
 Về các clique, đồ thị $M(G)$ chứa $G$, nên $\omega(M(G)) \ge \omega(G)$. Cho $K$ là một clique của $M(G)$. Nếu $w \in K$, thì các đỉnh khác của $K$ là các bản sao, mà các bản sao đôi một không kề nhau, nên $\lvert K \rvert \le 2 \le \omega(G)$. Nếu $w \notin K$, thì $K$ chứa nhiều nhất một bản sao $u_i$. Nếu nó chứa một bản sao, thì $v_i \notin K$, vì $u_i v_i$ không phải là một cạnh, và các đỉnh khác của $K$ là các đỉnh kề của $v_i$. Thay $u_i$ bằng $v_i$. Kết quả là một clique của $G$ có cùng cỡ. Trong mọi trường hợp $\lvert K \rvert \le \omega(G)$.
 :::
 
-::: corollary cor:vcol-triangle-free (Đồ thị không có tam giác với nhiều màu)
+::: corollary cor:vcol-triangle-free (Đồ thị không có tam giác với nhiều màu) {lean="none: rests on Mycielski's theorem"}
 Với mọi $k \ge 2$, có một đồ thị không có tam giác với sắc số $k$.
 :::
 
@@ -58,7 +58,7 @@ Bước đầu tiên cho $M(K_2) = C_5$. Bước thứ hai cho $M(C_5)$, **đồ
 
 Các đồ thị Mycielski từ $M(C_5)$ trở đi có chu vi vòng 4. Trong $M(C_5)$ các đỉnh $v_1, v_2, v_3, u_2$ tạo thành một chu trình độ dài 4, vì $u_2$ kề với $v_1$ và $v_3$, và mỗi đồ thị sau chứa đồ thị trước nó. Phép dựng ngăn được các tam giác, nhưng không ngăn được các chu trình độ dài 4. A. A. Zykov đã tìm ra một phép dựng khác sáu năm trước đó [@zykov1949].
 
-::: theorem thm:vcol-zykov (Phép dựng Zykov)
+::: theorem thm:vcol-zykov (Phép dựng Zykov) {lean="none: the proof for the chromatic number of the construction is long"}
 Cho $H_1, \dots, H_k$ là các đồ thị rời nhau không có tam giác với $\chi(H_i) = i$. Với mỗi cách chọn các đỉnh $x_1 \in H_1, \dots, x_k \in H_k$, thêm một đỉnh mới kề với $x_1, \dots, x_k$. Kết quả là một đồ thị không có tam giác với sắc số $k + 1$.
 :::
 

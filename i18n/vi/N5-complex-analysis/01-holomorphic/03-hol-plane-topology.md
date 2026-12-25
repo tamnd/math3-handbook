@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng như một không gian mêtric
 source: content/N5-complex-analysis/01-holomorphic/03-hol-plane-topology.md
-source_hash: "92ce2786"
+source_hash: "f2c2ac63"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Hai điểm bất kỳ của một miền $U$ được nối bởi một đườ
 
 ::: proof
 Khẳng định thứ nhất là @thm:mcon-open-path-connected cho $\mathbb{R}^2$. Chứng minh của định lý đó cho thấy tập $W$ các điểm được nối với một điểm cố định $p \in U$ bởi một đường gấp khúc trong $U$ là vừa mở vừa đóng trong $U$. Lý do là mỗi đĩa $D(q, r) \subseteq U$ nằm trong $W$ ngay khi một điểm của nó nằm trong $W$. Cùng chứng minh đó vẫn đúng với các đường có các đoạn song song với các trục. Hai điểm $z, z'$ của một đĩa được nối bên trong đĩa bởi đoạn từ $z$ tới $\operatorname{Re} z' + i \operatorname{Im} z$ và đoạn từ đó tới $z'$.
+:::
+
+::: lean prop:hol-region-polygonal
 :::
 
 ::: example ex:hol-not-region (Các tập mở không phải là miền)

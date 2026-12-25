@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:ftc-integral-function
 1. Theo tính tuyến tính, $F(x) = 2 \int_0^x t \, dt + \int_0^x 1 \, dt = x^2 + x$.
-2. Với $x \le 1$, $F(x) = x$. Với $x > 1$, $F(x) = 1 + 3(x - 1) = 3x - 2$. Chặn là $|f| \le 3$, và $B = 3$ là nhỏ nhất, vì $F$ có hệ số góc 3 trên $[1, 2]$.
+2. Với $x \le 1$, $F(x) = x$. Với $x > 1$, $F(x) = 1 + 3(x - 1) = 3x - 2$. Cận là $|f| \le 3$, và $B = 3$ là nhỏ nhất, vì $F$ có hệ số góc 3 trên $[1, 2]$.
 3. Không. Hàm Dirichlet không khả tích trên $[0, x]$ với $x > 0$ (@prop:ri-dirichlet), nên $\int_0^x D$ không có nghĩa. Một hàm bị chặn không nhất thiết có hàm tích phân.
 :::
 
@@ -114,7 +114,7 @@ Giá trị của hàm dưới dấu tích phân tại $t = c$ không làm thay �
 
 ::: solution exr:ftc-log-rules
 1. Đặt $r = p/q$ với $q \ge 1$. Theo @prop:ftc-log-properties, $q \, \ell(x^{p/q}) = \ell\big( (x^{p/q})^q \big) = \ell(x^p) = p \, \ell(x)$.
-2. Với $x > 1$, $\frac1x \le \frac1t \le 1$ trên $[1, x]$, nên $\frac{x - 1}{x} \le \ell(x) \le x - 1$. Với $0 < x < 1$, $1 \le \frac1t \le \frac1x$ trên $[x, 1]$, nên $1 - x \le -\ell(x) \le \frac{1 - x}{x}$, đó cũng chính là cặp chặn trên. Các hàm $1 - 1/t$ và $1/t - 1/x$ liên tục, không đồng nhất bằng 0 và không đổi dấu trên khoảng, nên các bất đẳng thức là ngặt khi $x \ne 1$ (@prop:ri-positive-integral).
+2. Với $x > 1$, $\frac1x \le \frac1t \le 1$ trên $[1, x]$, nên $\frac{x - 1}{x} \le \ell(x) \le x - 1$. Với $0 < x < 1$, $1 \le \frac1t \le \frac1x$ trên $[x, 1]$, nên $1 - x \le -\ell(x) \le \frac{1 - x}{x}$, đó cũng chính là cặp cận ở trên. Các hàm $1 - 1/t$ và $1/t - 1/x$ liên tục, không đồng nhất bằng 0 và không đổi dấu trên khoảng, nên các bất đẳng thức là ngặt khi $x \ne 1$ (@prop:ri-positive-integral).
 3. Với $x > 1$, $0 < \ell(x) = 2 \ell(\sqrt x) \le 2 (\sqrt x - 1) < 2 \sqrt x$, nên $0 < \ell(x)/x < 2/\sqrt x \to 0$.
 4. Áp dụng phần 2 cho $x^{1/n}$ và dùng $\ell(x^{1/n}) = \ell(x)/n$. Với $x = 2$ và $n = 10$, hai cận là $0.669670$ và $0.717735$.
 :::
@@ -155,7 +155,7 @@ $$ \int_0^{f(a)} f^{-1}(y) \, dy = \int_0^a f^{-1}\big( f(x) \big) f'(x) \, dx =
 
 ::: solution exr:ftc-taylor-integral
 1. Với $n = 0$, công thức là $f(x) = f(a) + \int_a^x f'$, chính là @thm:ftc-second. Ở bước từ $n - 1$ đến $n$, lấy tích phân từng phần phần dư $\frac{1}{(n-1)!} \int_a^x (x - t)^{n-1} f^{(n)}(t) \, dt$, với nguyên hàm $-\frac{(x - t)^n}{n!}$ của $\frac{(x - t)^{n-1}}{(n-1)!}$ theo $t$. Số hạng biên là $\frac{f^{(n)}(a)}{n!} (x - a)^n$, và tích phân mới là phần dư ứng với $n$.
-2. Với $x > a$, $\big| \frac{1}{n!} \int_a^x (x - t)^n f^{(n+1)}(t) \, dt \big| \le \frac{M}{n!} \int_a^x (x - t)^n \, dt = \frac{M (x - a)^{n+1}}{(n + 1)!}$. Trường hợp $x < a$ tương tự, với quy ước về hướng. Đây là chặn mà phần dư dạng Lagrange của Chương 9 cho.
+2. Với $x > a$, $\big| \frac{1}{n!} \int_a^x (x - t)^n f^{(n+1)}(t) \, dt \big| \le \frac{M}{n!} \int_a^x (x - t)^n \, dt = \frac{M (x - a)^{n+1}}{(n + 1)!}$. Trường hợp $x < a$ tương tự, với quy ước về hướng. Đây là cận mà phần dư dạng Lagrange của Chương 9 cho.
 :::
 
 ::: solution exr:ftc-integral-inequality

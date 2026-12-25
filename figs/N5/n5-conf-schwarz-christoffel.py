@@ -75,9 +75,10 @@ assert all(abs(w.imag - KP / 2) < 1e-6 for w in mid)
 assert abs(mid[0] - complex(-K, KP / 2)) < 1e-6 and abs(mid[-1] - complex(K, KP / 2)) < 1e-6
 assert all(abs(img[-1] - 1j * KP) < 0.02 for img in RAY_IMG)
 
-ALT = ("Left: the upper half plane with marked points -2, -1, 1, 2 on the real axis, three half circles around 0 "
-       "and five rays from 0. Right: a rectangle with corners at -K, K, K + iK' and -K + iK', with the image curves "
-       "inside it: arcs around 0, a horizontal segment at half height and curves from 0 to the top midpoint.")
+ALT = ("Left: the upper half plane with marked points -2, -1, 1, 2 on the real axis, three half circles around 0 and "
+       "five rays from 0. Right: a rectangle with corners at -K, K, K + iK' and -K + iK', with the image curves "
+       "inside it: an arc around 0, an arc around the top midpoint, a horizontal segment at half height and curves "
+       "from 0 to the top midpoint.")
 
 
 @figure("n5-conf-schwarz-christoffel", size=(FULL, 1.85), panels=2, share=False, aspect="equal", alt=ALT)

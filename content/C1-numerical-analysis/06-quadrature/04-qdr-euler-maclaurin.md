@@ -12,6 +12,9 @@ $$ B_k'(x) = k \, B_{k - 1}(x) , \qquad \int_0^1 B_k(x) \, dx = 0 . $$
 The **Bernoulli numbers** are $B_k = B_k(0)$.
 :::
 
+::: lean def:qdr-bernoulli
+:::
+
 The first condition fixes $B_k$ up to a constant, and the second fixes the constant. Starting from $B_0 = 1$:
 $$ B_1(x) = x - \tfrac{1}{2} , \quad B_2(x) = x^{2} - x + \tfrac{1}{6} , \quad B_3(x) = x^{3} - \tfrac{3}{2} x^{2} + \tfrac{1}{2} x , \quad B_4(x) = x^{4} - 2x^{3} + x^{2} - \tfrac{1}{30} . $$
 @fig:qdr-bernoulli draws them. Three properties are used below.
@@ -44,7 +47,7 @@ The Bernoulli polynomials $B_1$ to $B_4$ on $[0, 1]$. $B_1$ and $B_3$ (dashed) a
 
 ## The formula
 
-::: theorem thm:qdr-euler-maclaurin (Euler-Maclaurin formula)
+::: theorem thm:qdr-euler-maclaurin (Euler-Maclaurin formula) {lean="none: Mathlib has the Bernoulli polynomials, but not the Euler-Maclaurin formula"}
 Let $f \in C^{2m}[a, b]$ with $m \ge 1$, let $h = (b - a)/n$, and let $\tilde{B}_{2m}$ be the function of period 1 that equals $B_{2m}$ on $[0, 1)$. Then
 $$ T_n(f) - \int_a^b f = \sum_{k = 1}^{m} \frac{B_{2k}}{(2k)!} \, h^{2k} \bigl( f^{(2k - 1)}(b) - f^{(2k - 1)}(a) \bigr) + R_m , $$ {#eq:qdr-euler-maclaurin}
 with

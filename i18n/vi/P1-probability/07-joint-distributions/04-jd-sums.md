@@ -1,7 +1,7 @@
 ---
 title: Tổng của các biến độc lập
 source: content/P1-probability/07-joint-distributions/04-jd-sums.md
-source_hash: "6a89f410"
+source_hash: "a6443816"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ (p * q)(k) = \sum_{j \in \mathbb{Z}} p(j) \, q(k - j) , \qquad k \in \mathbb{
 2. Cho $f$ và $g$ là các hàm liên tục từng khúc trên $\mathbb{R}$ với $\int |f| < \infty$ và $\int |g| < \infty$. Tích chập của chúng là hàm
 $$ (f * g)(s) = \int_{-\infty}^{\infty} f(x) \, g(s - x) \, dx , \qquad s \in \mathbb{R} , $$
 tại mỗi $s$ mà tích phân hội tụ.
+:::
+
+::: lean def:jd-convolution
 :::
 
 Phép thế $j \mapsto k - j$ cho thấy $p * q = q * p$, và điều tương tự đúng cho các mật độ với $x \mapsto s - x$.
@@ -48,6 +51,9 @@ $$ \mathbb{P}(X + Y = k) = \sum_{j=0}^{k} e^{-\lambda} \frac{\lambda^j}{j!} \, e
 theo định lý nhị thức. Với $n$ biến, dùng quy nạp theo $n$. Tổng $S = X_1 + \cdots + X_{n-1}$ là một hàm của $(X_1, \ldots, X_{n-1})$, nên nó độc lập với $X_n$ theo @prop:jd-functions-independent. Theo giả thiết quy nạp $S \sim \operatorname{Poisson}(\lambda_1 + \cdots + \lambda_{n-1})$, và trường hợp hai biến hoàn tất chứng minh.
 :::
 
+::: lean thm:jd-poisson-sum
+:::
+
 Tương tự, các biến $\operatorname{Bin}(m, p)$ và $\operatorname{Bin}(n, p)$ độc lập có tổng là một biến $\operatorname{Bin}(m + n, p)$ (@exr:jd-binomial-sum).
 
 ## Mật độ của một tổng
@@ -65,6 +71,9 @@ $$ \mathbb{P}(X + Y \le t) = \int_{-\infty}^{\infty} f_X(x) \Big( \int_{-\infty}
 trong đó ta đặt $y = s - x$ trong tích phân bên trong, với $x$ cố định. Hàm dưới dấu tích phân $f_X(x) f_Y(s - x)$ không âm, nên ta có thể đổi thứ tự hai tích phân:
 $$ \mathbb{P}(X + Y \le t) = \int_{-\infty}^{t} \Big( \int_{-\infty}^{\infty} f_X(x) f_Y(s - x) \, dx \Big) ds = \int_{-\infty}^{t} (f_X * f_Y)(s) \, ds . $$
 Điều này đúng với mọi $t$, nên $f_X * f_Y$ là một mật độ của $X + Y$ (@def:density).
+:::
+
+::: lean thm:convolution-density
 :::
 
 ::: example ex:jd-uniform-sum (Ví dụ mẫu: tổng của hai số có phân phối đều)

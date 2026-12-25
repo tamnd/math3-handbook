@@ -1,7 +1,7 @@
 ---
 title: Diện tích mặt
 source: content/N2-multivariable-calculus/14-surfaces/03-surf-area.md
-source_hash: "3a5955c4"
+source_hash: "c21484a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Vậy ảnh của hình chữ nhật nhỏ có diện tích gần với $\lVert 
 Cho $\mathbf{r}$ là một mảnh mặt chính quy với miền tham số $D$, và cho $S = \mathbf{r}(D)$. **Diện tích mặt** của $S$ là
 $$ \operatorname{area}(S) = \iint_D \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \, dA . $$ {#eq:surf-area}
 Ta viết $dS = \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \, du \, dv$ cho [phần tử diện tích]{.idx}. Diện tích của một mặt gồm hữu hạn mảnh có các ảnh chỉ gặp nhau dọc theo các cạnh của chúng là tổng diện tích của các mảnh.
+:::
+
+::: lean def:surface-area
 :::
 
 Hàm dưới dấu tích phân liên tục trên miền đóng và bị chặn $D$, nên tích phân tồn tại theo Chương 10. Trong @sec:surf-reparametrization, ta chứng minh rằng diện tích không phụ thuộc vào mảnh chính quy mà ta dùng cho $S$. Với một mảnh phẳng $\mathbf{r}(u, v) = (u, v, 0)$, ta được $\mathbf{N} = (0, 0, 1)$ và diện tích của $D$, đúng như phải thế.
@@ -43,6 +46,9 @@ $$ \iint_D \sqrt{1 + f_x^2 + f_y^2} \, dA . $$
 
 ::: proof
 Theo @eq:surf-graph-normal, đồ thị có $\mathbf{N} = (-f_x, -f_y, 1)$, với độ dài $\sqrt{f_x^2 + f_y^2 + 1}$.
+:::
+
+::: lean prop:graph-surface-area
 :::
 
 Thừa số $\sqrt{1 + f_x^2 + f_y^2}$ ít nhất bằng 1, và nó bằng 1 tại nơi mặt phẳng tiếp xúc nằm ngang. Nó bằng $1 / \cos\alpha$, trong đó $\alpha$ là góc giữa pháp tuyến $\mathbf{N}$ và trục $z$, vì $\mathbf{N} \cdot \mathbf{e}_3 = 1$. Một mảnh nhỏ của một mặt phẳng nghiêng lớn hơn bóng của nó trên mặt phẳng $xy$ theo thừa số này.
@@ -113,6 +119,9 @@ $$ A(m, n) = 2m \sin\frac{\pi}{m} \sqrt{1 + n^2 \Big( 1 - \cos\frac{\pi}{m} \Big
 Mọi tam giác đều bằng nhau, nên ta tính một tam giác. Lấy cạnh đáy từ $(1, 0, 0)$ đến $(\cos(2\pi/m), \sin(2\pi/m), 0)$ trên đường tròn dưới cùng. Nó có độ dài $2\sin(\pi/m)$, và trung điểm $\mathbf{q}$ của nó nằm ở khoảng cách $\cos(\pi/m)$ đến trục theo hướng của góc $\pi/m$. Đỉnh thứ ba $\mathbf{c}$ nằm trên đường tròn kế tiếp tại góc $\pi/m$, ở khoảng cách 1 đến trục và độ cao $1/n$. Vectơ $\mathbf{c} - \mathbf{q}$ có phần nằm ngang $1 - \cos(\pi/m)$ theo hướng của góc $\pi/m$ và phần thẳng đứng $1/n$, nên nó trực giao với cạnh đáy. Do đó chiều cao của tam giác là
 $$ \lVert \mathbf{c} - \mathbf{q} \rVert = \sqrt{\frac{1}{n^2} + \Big( 1 - \cos\frac{\pi}{m} \Big)^2} . $$
 Diện tích của $2mn$ tam giác là $2mn \cdot \tfrac{1}{2} \cdot 2\sin(\pi/m)$ nhân với chiều cao này, và đó là công thức.
+:::
+
+::: lean prop:schwarz-lantern
 :::
 
 Thừa số $2m \sin(\pi/m)$ tiến đến $2\pi$ khi $m \to \infty$. Thừa số dưới dấu căn phụ thuộc vào tốc độ tăng của $n$ theo $m$. Theo chuỗi Taylor của hàm côsin, $1 - \cos(\pi/m)$ gần với $\pi^2 / (2m^2)$. Vậy nếu cả $m$ và $n$ tiến đến $\infty$ và mọi tam giác trở nên nhỏ:

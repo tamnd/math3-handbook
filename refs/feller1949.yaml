@@ -1,0 +1,11 @@
+key: feller1949
+type: article
+authors: [William Feller]
+title: Fluctuation theory of recurrent events
+journal: "Transactions of the American Mathematical Society"
+volume: 67
+pages: 98-119
+year: 1949
+doi: 10.1090/s0002-9947-1949-0032114-7
+open: true
+note: "Recurrent events with whole waiting times, with applications to Markov chains."

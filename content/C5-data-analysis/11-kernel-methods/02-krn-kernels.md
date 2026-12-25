@@ -13,6 +13,9 @@ A function $k \colon \mathcal{X} \times \mathcal{X} \to \mathbb{R}$ is a **posit
 $$ c^{\mathsf T} K c = \sum_{i = 1}^n \sum_{j = 1}^n c_i c_j \, k(x_i, x_j) \ge 0 . $$ {#eq:krn-psd}
 :::
 
+::: lean def:krn-kernel
+:::
+
 The name is a tradition. The Gram matrices need only be positive semidefinite, and some authors say positive semidefinite kernel for the same notion. With $n = 1$ the definition gives $k(x, x) \ge 0$. With $n = 2$ the matrix has a nonnegative determinant, so $k(x, y)^2 \le k(x, x) \, k(y, y)$, the Cauchy-Schwarz inequality of the kernel.
 
 Not every symmetric function is a kernel. The squared distance $k(x, y) = \lVert x - y \rVert^2$ has the Gram matrix $\begin{pmatrix} 0 & d \\ d & 0 \end{pmatrix}$ at two points with $d = \lVert x - y \rVert^2 > 0$. Its determinant is $-d^2 < 0$, so it has a negative eigenvalue.
@@ -29,6 +32,9 @@ If $A, B \in \mathbb{R}^{n \times n}$ are positive semidefinite, then so is $A \
 By the spectral theorem (@thm:spectral-real), $B = \sum_{l = 1}^n \mu_l v_l v_l^{\mathsf T}$ with eigenvalues $\mu_l \ge 0$ and orthonormal eigenvectors $v_l$. Then $B_{ij} = \sum_l \mu_l v_{li} v_{lj}$, and for $c \in \mathbb{R}^n$
 $$ c^{\mathsf T} (A \circ B) c = \sum_{l = 1}^n \mu_l \sum_{i, j} (c_i v_{li}) A_{ij} (c_j v_{lj}) = \sum_{l = 1}^n \mu_l \, (c \circ v_l)^{\mathsf T} A \, (c \circ v_l) \ge 0 , $$
 since each $\mu_l \ge 0$ and each quadratic form of $A$ is nonnegative.
+:::
+
+::: lean thm:krn-schur
 :::
 
 ::: proposition prop:krn-closure (Rules for kernels)
@@ -53,6 +59,9 @@ Symmetry is clear in each part. Fix points $x_1, \dots, x_n$, a vector $c \in \m
 6. Let $F$ be the diagonal matrix with the entries $f(x_i)$. The Gram matrix is $F K_1 F$, and $c^{\mathsf T} F K_1 F c = (F c)^{\mathsf T} K_1 (F c) \ge 0$.
 :::
 
+::: lean prop:krn-closure
+:::
+
 Part 1 with $\varphi(x) = x$ shows that the linear kernel $\langle x, y \rangle$ on $\mathbb{R}^p$ is positive definite. Its Gram matrix is the Gram matrix $X X^{\mathsf T}$ of Chapter 1 (@def:dmx-gram). With parts 2 and 5, the polynomial kernel $(\langle x, y \rangle + r)^d$ is positive definite for $r \ge 0$ and each degree $d$. For $r = 0$ and $d = 2$ in the plane it is the inner product of the features $(x_1^2, \sqrt2 \, x_1 x_2, x_2^2)$, as @exr:krn-square-features shows.
 
 ## The Gaussian kernel
@@ -69,6 +78,9 @@ For each $\sigma > 0$, the Gaussian kernel @eq:krn-gaussian is a positive defini
 Expand the square, $\lVert x - y \rVert^2 = \lVert x \rVert^2 - 2 \langle x, y \rangle + \lVert y \rVert^2$. Then
 $$ k(x, y) = f(x) \, \exp\Big( \frac{\langle x, y \rangle}{\sigma^2} \Big) \, f(y) , \qquad f(x) = \exp\Big( -\frac{\lVert x \rVert^2}{2 \sigma^2} \Big) . $$
 The function $\langle x, y \rangle / \sigma^2$ is a positive multiple of the linear kernel, so it is a kernel by parts 1 and 2 of @prop:krn-closure. Its exponential is a kernel by part 5, and the factors $f(x)$ and $f(y)$ keep this by part 6.
+:::
+
+::: lean prop:krn-gaussian
 :::
 
 The proof gives a feature map of infinite dimension. The series of the exponential has the term $\langle x, y \rangle^m / (\sigma^{2m} m!)$ for each degree $m$, an inner product of the monomials of degree $m$, with weights that fall fast with the degree.

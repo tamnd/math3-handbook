@@ -14,7 +14,7 @@ Chương 9 đã chứng minh bổ đề năm và bổ đề con rắn trong mộ
 
 ## G13 Lược đồ
 
-Chương 12 đã định nghĩa các bó trên một không gian tôpô, các thớ của chúng và phép bó hóa một tiền bó. G13 bắt đầu từ các bó vành. Nó dựng phổ của một vành như một không gian vành địa phương và dán các phổ thành lược đồ. Tính đối ngẫu giữa các vành giao hoán và các lược đồ affine là một tương đương phạm trù theo nghĩa của Chương 3. Tích thớ của các lược đồ là các giới hạn của Chương 5, và hàm tử điểm của một lược đồ là một ứng dụng của bổ đề Yoneda của Chương 4. Nó cần G7 cùng với cuốn sách này.
+Chương 12 đã định nghĩa các bó trên một không gian tôpô, các thớ của chúng và phép bó hóa một tiền bó. G13 bắt đầu từ các bó vành. Nó dựng phổ của một vành như một không gian vành địa phương và dán các phổ thành lược đồ. Tính đối ngẫu giữa các vành giao hoán và các lược đồ afin là một tương đương phạm trù theo nghĩa của Chương 3. Tích thớ của các lược đồ là các giới hạn của Chương 5, và hàm tử điểm của một lược đồ là một ứng dụng của bổ đề Yoneda của Chương 4. Nó cần G7 cùng với cuốn sách này.
 
 ## F10 Lý thuyết topos
 

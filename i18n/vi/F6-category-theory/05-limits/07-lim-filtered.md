@@ -1,7 +1,7 @@
 ---
 title: Đối giới hạn lọc
 source: content/F6-category-theory/05-limits/07-lim-filtered.md
-source_hash: "d84d3507"
+source_hash: "e99950cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một phạm trù $J$ là một **phạm trù lọc** khi ba điều kiện sau 
 3. Với các cấu xạ song song $u, v \colon i \to j$, có một cấu xạ $w \colon j \to k$ với $w \circ u = w \circ v$.
 
 Một **đối giới hạn lọc** là một đối giới hạn của một biểu đồ $D \colon J \to \mathcal{C}$ với $J$ nhỏ và lọc.
+:::
+
+::: lean def:lim-filtered
 :::
 
 Ba loại phạm trù sau là lọc.
@@ -43,6 +46,9 @@ Lại theo điều kiện 2, mọi $j_e$ có các cấu xạ $b_e \colon j_e \to
 $$ w \circ a_{k'} \circ F(e) = c \circ b_e \circ w_e \circ a_{k'} \circ F(e) = c \circ b_e \circ w_e \circ a_k = w \circ a_k . $$
 :::
 
+::: lean lem:lim-finite-cocone
+:::
+
 ## Đối giới hạn lọc của tập
 
 Trong đối giới hạn của @prop:lim-set, quan hệ $\sim$ là quan hệ được sinh ra, và hai phần tử có thể bằng nhau qua một chuỗi dài các bước. Với một hình dạng lọc, một bước là đủ.
@@ -59,6 +65,9 @@ nên $(i, x) \approx (l, z)$.
 Quan hệ $\approx$ chứa các cặp sinh của $\sim$: với $u \colon i \to j$, lấy $u$ và $1_j$. Nếu $(i, x) \approx (j, y)$ qua $u$ và $v$ thì $(i, x) \sim (k, D(u)(x)) = (k, D(v)(y)) \sim (j, y)$. Vậy $\approx$ là quan hệ tương đương nhỏ nhất chứa các cặp sinh, tức là $\sim$.
 
 Với khẳng định cuối, cho $s_i(x) = s_i(x')$, qua $u, v \colon i \to k$ với $D(u)(x) = D(v)(x')$. Điều kiện 3 cho $c$ với $c \circ u = c \circ v$, và $w = c \circ u$ thỏa mãn. Chiều ngược lại suy ra ngay từ định nghĩa của $\approx$.
+:::
+
+::: lean prop:lim-filtered-set
 :::
 
 @fig:lim-filtered vẽ các hàng đầu tiên của một xích các nhóm có hợp là $\mathbb{Q}$.
@@ -90,6 +99,9 @@ $$ D(j^\ast, e)(z_k) = D(b, k')(D(j, e)(y_k)) = D(b, k')(y_{k'}) = z_{k'} , $$
 và $z = (z_k)$ là một họ tương thích của $D(j^\ast, -)$. Ảnh của nó là $\varphi([j^\ast, z]) = ([j^\ast, z_k])_k = (c_k)$.
 
 *Đơn ánh.* Cho $[j, x]$ và $[j', x']$ có cùng ảnh. Theo điều kiện 2, ta có thể chuyển cả hai đến cùng một vật, nên giả sử $j = j'$. Với mỗi vật $k$, $[j, x_k] = [j, x'_k]$ trong $C(k)$, nên có $w_k \colon j \to m_k$ với $D(w_k, k)(x_k) = D(w_k, k)(x'_k)$. Theo @lem:lim-finite-cocone, biểu đồ hữu hạn gồm các $w_k$ có một đối nón, với một cấu xạ $b \colon j \to m$ phân tích qua mỗi $w_k$. Khi đó $D(b, k)(x_k) = D(b, k)(x'_k)$ với mọi $k$. Vậy ảnh của $x$ và ảnh của $x'$ trong $\lim_k D(m, k)$ bằng nhau, và $[j, x] = [j, x']$.
+:::
+
+::: lean thm:lim-filtered-commute
 :::
 
 Cả hai giả thiết đều cần thiết. Hai ví dụ cho thấy điều này, và ví dụ thứ ba cho thấy định lý hoạt động.

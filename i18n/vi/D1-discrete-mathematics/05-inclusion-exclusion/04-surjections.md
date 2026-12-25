@@ -1,7 +1,7 @@
 ---
 title: Toàn ánh
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/04-surjections.md
-source_hash: "a19d3b06"
+source_hash: "365a9584"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Số toàn ánh từ một tập $X$ lên một tập $Y$ chỉ phụ thuộc v�
 
 ::: definition def:surjection-count (Số toàn ánh)
 Với các số nguyên $n, k \ge 0$, **số toàn ánh** $\operatorname{Sur}(n, k)$ là số các hàm toàn ánh từ $[n]$ lên $[k]$.
+:::
+
+::: lean def:surjection-count
 :::
 
 Một hàm từ $[3]$ tới $[2]$ là toàn ánh trừ khi nó là hàm hằng, nên $\operatorname{Sur}(3, 2) = 2^3 - 2 = 6$. Nếu $n < k$, một hàm xác định trên $[n]$ nhận nhiều nhất $n$ giá trị, nên $\operatorname{Sur}(n, k) = 0$. Một toàn ánh từ $[n]$ lên $[n]$ là một song ánh, nên $\operatorname{Sur}(n, n) = n!$. Ngoài ra $\operatorname{Sur}(0, 0) = 1$, ứng với hàm rỗng, còn $\operatorname{Sur}(n, 0) = 0$ với $n \ge 1$.
@@ -47,6 +50,9 @@ Với các số nguyên $k \ge 1$ và $0 \le n < k$,
 $$ \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^n = 0 , \qquad \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^k = k! . $$
 :::
 
+::: lean cor:ie-surjection-identities
+:::
+
 Với $k = 3$, đẳng thức thứ hai là $27 - 3 \cdot 8 + 3 \cdot 1 - 0 = 6$.
 
 ## Số Stirling loại hai
@@ -60,6 +66,9 @@ $$ S(n, k) = \frac{1}{k!} \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^n . $$
 
 ::: proof
 Cho ứng mỗi toàn ánh $f$ với phân hoạch $\{ f^{-1}(1), \dots, f^{-1}(k) \}$ của $[n]$. Mỗi phân hoạch thành $k$ khối khác rỗng đến từ đúng $k!$ toàn ánh, mỗi toàn ánh ứng với một cách đặt $k$ tên $1, \dots, k$ cho $k$ khối (một song ánh từ tập các khối tới $[k]$, @thm:count-permutations). Quy tắc chia, @prop:sel-division-rule, cho $\operatorname{Sur}(n, k) = k! \, S(n, k)$. Sau đó dùng @eq:ie-surjections.
+:::
+
+::: lean prop:ie-stirling-formula
 :::
 
 @fig:ie-surjections minh họa trường hợp $n = 4$, $k = 3$: sáu phân hoạch, mỗi phân hoạch có $3! = 6$ cách đặt tên, cho 36 toàn ánh.

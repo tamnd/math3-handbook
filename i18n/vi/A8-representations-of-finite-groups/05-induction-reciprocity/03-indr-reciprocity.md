@@ -1,7 +1,7 @@
 ---
 title: "Luật thuận nghịch Frobenius"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/03-indr-reciprocity.md
-source_hash: "387bedd0"
+source_hash: "07cee6e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: theorem thm:indr-frobenius-reciprocity (Luật thuận nghịch Frobenius)
 Cho $\psi$ là một hàm lớp trên $H$ và $\varphi$ là một hàm lớp trên $G$. Khi đó
 $$ \langle \operatorname{Ind}_H^G\psi, \varphi \rangle_G = \langle \psi, \operatorname{Res}^G_H\varphi \rangle_H. $$
+:::
+
+::: lean thm:indr-frobenius-reciprocity
 :::
 
 Ta gọi đồng nhất thức này là **luật thuận nghịch Frobenius**. Nó nói rằng $\operatorname{Ind}$ và $\operatorname{Res}$ là liên hợp với nhau đối với tích trong của các hàm lớp.
@@ -42,7 +45,7 @@ Các bậc khớp nhau: $\operatorname{Ind}\psi(1) = 2\psi(1)$ bằng $2$ trong 
 Các đặc trưng bất khả quy của $S_3$ (phía trên) và của $C_3$ (phía dưới). Một cạnh nối $\chi$ với $\psi$ khi $m(\chi, \psi) = \langle \operatorname{Res}\chi, \psi \rangle = \langle \chi, \operatorname{Ind}\psi \rangle$ khác $0$, và ở đây mỗi số như vậy đều bằng $1$. Các cạnh bên dưới một đặc trưng của $S_3$ cho thu hẹp của nó. Các cạnh bên trên một đặc trưng của $C_3$ cho đặc trưng cảm sinh của nó.
 :::
 
-::: corollary cor:indr-constituent (Các thành phần của đặc trưng cảm sinh)
+::: corollary cor:indr-constituent (Các thành phần của đặc trưng cảm sinh) {lean="none: Mathlib có biểu diễn cảm sinh nhưng chưa có công thức cho đặc trưng của chúng, và chứng minh được để lại cho một lượt sau"}
 Cho $\chi \in \operatorname{Irr}(G)$.
 
 1. Có một $\psi \in \operatorname{Irr}(H)$ với $m(\chi, \psi) \ne 0$. Mỗi $\psi$ như vậy là một thành phần của $\operatorname{Res}\chi$, và khi đó $\chi$ là một thành phần của $\operatorname{Ind}\psi$.
@@ -66,6 +69,9 @@ $$ \operatorname{Ind}_H^G(\psi \cdot \operatorname{Res}^G_H\varphi) = (\operator
 
 ::: proof
 Với $x, g \in G$, nếu $x^{-1}gx \in H$, thì $\varphi(x^{-1}gx) = \varphi(g)$. Vậy $(\psi \cdot \operatorname{Res}\varphi)^{\circ}(x^{-1}gx) = \psi^{\circ}(x^{-1}gx)\varphi(g)$ với mọi $x$, và điều này cũng đúng khi $x^{-1}gx \notin H$, vì khi đó cả hai vế đều bằng $0$. Lấy tổng theo $x$ rồi chia cho $|H|$. Khẳng định thứ hai là trường hợp $\psi = 1$.
+:::
+
+::: lean prop:indr-push-pull
 :::
 
 Dạng môđun là $\operatorname{Ind}(W \otimes \operatorname{Res}V) \cong \operatorname{Ind}W \otimes V$ (@exr:indr-push-pull-modules). Chẳng hạn, cho $H = C_2 = \{1, (1\ 2)\}$ trong $S_3$, khi đó $\operatorname{Ind}1 = 3, 1, 0$. Ta có

@@ -1,7 +1,7 @@
 ---
 title: "Dãy con và phép gióng hàng"
 source: content/D12-algorithms/08-dynamic-programming/03-dyp-sequences.md
-source_hash: "5bdba410"
+source_hash: "286f3aec"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ for j := range a {
 
 Mảng $T$ chứa các lá trên cùng của các chồng bài của @alg:patience-sorting. Mệnh đề dưới đây đọc chúng như một bảng của một quy hoạch động.
 
-::: proposition prop:dyp-lis-patience (Các lá trên cùng là các điểm cuối nhỏ nhất)
+::: proposition prop:dyp-lis-patience (Các lá trên cùng là các điểm cuối nhỏ nhất) {lean="none: thư viện này chưa phát biểu sắp xếp patience"}
 Sau bước $j$ của @alg:dyp-lis, với mỗi $k \le L$, mục $T[k]$ là số hạng cuối nhỏ nhất của một dãy con tăng có độ dài $k$ trong $a_1, \dots, a_j$, và không tồn tại dãy con tăng nào có độ dài $L + 1$. Vậy $T[1] < T[2] < \dots < T[L]$, và đầu ra $L$ là độ dài của một dãy con tăng dài nhất.
 :::
 
@@ -61,6 +61,9 @@ Một dãy $z$ là một *dãy con* của $x$ nếu $z$ thu được từ $x$ b�
 Cho $x = x_1 \cdots x_m$ và $y = y_1 \cdots y_n$ là các từ trên một bảng chữ cái. Một **dãy con chung dài nhất** của $x$ và $y$ là một từ có độ dài lớn nhất là dãy con của cả $x$ và $y$. Viết $\operatorname{lcs}(x, y)$ cho độ dài của nó.
 :::
 
+::: lean def:dyp-lcs
+:::
+
 Các bài toán con là các cặp tiền tố. Cho $x_{\le i} = x_1 \cdots x_i$ và $c(i, j) = \operatorname{lcs}(x_{\le i}, y_{\le j})$.
 
 ::: theorem thm:dyp-lcs (Hệ thức truy hồi cho dãy con chung)
@@ -76,6 +79,9 @@ Một từ rỗng chỉ có dãy con rỗng, nên dòng thứ nhất đúng. Cho
 Cho $x_i = y_j$. Nếu $z_k \ne x_i$, hoặc $z$ rỗng, thì $z x_i$ là một dãy con chung dài hơn, điều này sai. Vậy $z_k = x_i = y_j$. Ta có thể lấy số hạng $z_k$ từ vị trí $i$ của $x$ và từ vị trí $j$ của $y$, vì cả hai đều là các chữ cái cuối. Khi đó $z_1 \cdots z_{k-1}$ là một dãy con chung của $x_{\le i-1}$ và $y_{\le j-1}$, nên $k - 1 \le c(i-1, j-1)$. Ngược lại, một dãy con chung của các tiền tố ngắn hơn, theo sau bởi $x_i$, là một dãy con chung của $x_{\le i}$ và $y_{\le j}$. Vậy $c(i, j) = c(i-1, j-1) + 1$.
 
 Cho $x_i \ne y_j$. Số hạng cuối của $z$ không thể dùng cả $x_i$ và $y_j$. Nếu nó không dùng $x_i$, thì $z$ là một dãy con chung của $x_{\le i-1}$ và $y_{\le j}$. Nếu nó không dùng $y_j$, thì $z$ là một dãy con chung của $x_{\le i}$ và $y_{\le j-1}$. Vậy $k$ nhiều nhất bằng giá trị lớn nhất, và giá trị lớn nhất nhiều nhất bằng $k$, vì một dãy con chung của các tiền tố ngắn hơn là một dãy con chung của $x_{\le i}$ và $y_{\le j}$.
+:::
+
+::: lean thm:dyp-lcs
 :::
 
 ::: algorithm alg:dyp-lcs (Dãy con chung dài nhất)
@@ -123,6 +129,9 @@ Các thay đổi dễ đếm hơn trong một hình. Viết $x$ phía trên $y$,
 *Khoảng cách chỉnh sửa* $d(x, y)$ của hai từ $x$ và $y$ là chi phí nhỏ nhất của một phép gióng hàng $x$ và $y$.
 :::
 
+::: lean def:dyp-edit-distance
+:::
+
 Mỗi phép gióng hàng có chi phí $k$ cho một danh sách $k$ thay đổi biến $x$ thành $y$. Wagner và Fischer chứng minh điều ngược lại: số thay đổi ít nhất biến $x$ thành $y$ là chi phí nhỏ nhất của một phép gióng hàng [@wagner1974]. Vậy $d(x, y)$ là số ít nhất các phép chèn, phép xóa và phép thay thế biến $x$ thành $y$. Đây là khoảng cách mà Levenshtein dùng cho các mã sửa các lỗi như vậy [@levenshtein1966]. Chẳng hạn $d(\text{kitten}, \text{sitting}) = 3$: thay k bằng s và e bằng i, và chèn g.
 
 ::: theorem thm:dyp-edit-distance (Hệ thức truy hồi cho khoảng cách chỉnh sửa)
@@ -135,6 +144,9 @@ trong đó $[x_i \ne y_j]$ là 1 nếu các chữ cái khác nhau và 0 nếu ch
 
 ::: proof
 Một phép gióng hàng $x_{\le i}$ với từ rỗng có $i$ cột $(a, -)$, nên $d(i, 0) = i$, và theo cùng cách $d(0, j) = j$. Cho $i, j \ge 1$. Cột cuối của một phép gióng hàng $x_{\le i}$ và $y_{\le j}$ là $(x_i, -)$, $(-, y_j)$ hoặc $(x_i, y_j)$. Khi bỏ nó đi, phần còn lại là một phép gióng hàng $x_{\le i-1}$ và $y_{\le j}$, $x_{\le i}$ và $y_{\le j-1}$, hoặc $x_{\le i-1}$ và $y_{\le j-1}$. Chi phí của cột cuối là 1, 1 hoặc $[x_i \ne y_j]$. Vậy chi phí của một phép gióng hàng tối ưu ít nhất bằng giá trị nhỏ nhất. Ngược lại, mỗi trường hợp trong ba trường hợp, với một phép gióng hàng tối ưu của các tiền tố nhỏ hơn, cho một phép gióng hàng $x_{\le i}$ và $y_{\le j}$ với chi phí đó. Vậy $d(i, j)$ nhiều nhất bằng giá trị nhỏ nhất.
+:::
+
+::: lean thm:dyp-edit-distance
 :::
 
 ::: algorithm alg:dyp-edit-distance (Khoảng cách chỉnh sửa)

@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn Baer
 source: content/A6-modules/07-injective-flat/02-injf-baer.md
-source_hash: "3af680c5"
+source_hash: "1073466f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathbb{Z}/4$-môđun $\mathbb{Z}/2$ không qua được phép thử này. Ánh
 
 ::: theorem thm:injf-baer (Tiêu chuẩn Baer)
 Cho $R$ là một vành và $E$ là một $R$-môđun trái. Khi đó $E$ là nội xạ đúng khi, với mỗi iđêan trái $I$ của $R$, mỗi ánh xạ $R$-tuyến tính $f: I \to E$ mở rộng được thành một ánh xạ $R$-tuyến tính $R \to E$. Một cách tương đương, với mỗi $f$ như vậy có $e \in E$ với $f(a) = ae$ với mọi $a \in I$.
+:::
+
+::: lean thm:injf-baer
 :::
 
 Hai dạng của điều kiện là trùng nhau, vì một ánh xạ $R$-tuyến tính $g: R \to E$ có dạng $r \mapsto r\,g(1)$. Vậy $g$ mở rộng $f$ đúng khi $e = g(1)$ thỏa $f(a) = ae$ trên $I$.
@@ -40,6 +43,9 @@ Trên $\mathbb{Z}$, điều kiện của Baer rất dễ đọc. Một iđêan k
 Cho $R$ là một miền nguyên. Một $R$-môđun $D$ là một **môđun chia được** nếu với mỗi $d \in D$ và mỗi $r \in R$ khác không, có $x \in D$ với $rx = d$, tức là nếu $rD = D$ với mỗi $r \neq 0$. Một $\mathbb{Z}$-môđun chia được là một nhóm chia được.
 :::
 
+::: lean def:injf-divisible
+:::
+
 ::: theorem thm:injf-pid-divisible (Nội xạ nghĩa là chia được)
 Cho $R$ là một miền nguyên và $E$ là một $R$-môđun.
 
@@ -51,6 +57,9 @@ Cho $R$ là một miền nguyên và $E$ là một $R$-môđun.
 1. Cho $d \in E$ và $r \neq 0$. Vì $R$ là một miền nguyên, $sr = 0$ chỉ khi $s = 0$, nên $f: Rr \to E$, $f(sr) = sd$, là một ánh xạ tuyến tính xác định tốt. Theo @thm:injf-baer, có $e$ với $f(a) = ae$ trên $Rr$. Tại $a = r$, điều này cho $re = d$.
 
 2. Cho $I$ là một iđêan và $f: I \to E$ tuyến tính. Khi đó $I = (a)$ với một $a$ nào đó. Nếu $a = 0$, ánh xạ $0$ mở rộng $f$. Nếu $a \neq 0$, chọn $e$ với $ae = f(a)$. Khi đó $f(sa) = s f(a) = (sa)e$ với mỗi $sa \in I$. Theo @thm:injf-baer, $E$ là nội xạ.
+:::
+
+::: lean thm:injf-pid-divisible
 :::
 
 ::: example ex:injf-divisible-groups (Các nhóm chia được)

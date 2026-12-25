@@ -1,7 +1,7 @@
 ---
 title: "So sánh nhiều trung bình"
 source: content/P2-statistics/11-analysis-of-variance/01-anova-one-way.md
-source_hash: "e98f8084"
+source_hash: "6bf40da8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Viết $Y_{ij}$ cho đáp ứng của đơn vị $j$ trong nhóm $i$, với $i =
 Mô hình **phân tích phương sai một nhân tố** là
 $$ Y_{ij} = \mu + \alpha_i + \varepsilon_{ij} , \qquad i = 1, \ldots, k , \quad j = 1, \ldots, n_i , $$ {#eq:anova-one-way}
 trong đó các sai số $\varepsilon_{ij}$ độc lập và có phân phối $\mathcal{N}(0, \sigma^2)$, và các tham số thỏa điều kiện phụ $\sum_i n_i\alpha_i = 0$. Số $\alpha_i$ là **hiệu ứng xử lý** của nhóm $i$, và $\mu_i = \mu + \alpha_i$ là trung bình của nhóm $i$.
+:::
+
+::: lean def:anova-one-way-model
 :::
 
 Các trung bình nhóm $\mu_1, \ldots, \mu_k$ là $k$ số tự do. Mô hình viết chúng bằng $k + 1$ tham số, nên cần một điều kiện để cố định $\mu$ và các $\alpha_i$. Với điều kiện phụ, $\mu = \frac1N\sum_i n_i\mu_i$ là trung bình có trọng số của các trung bình nhóm, và $\alpha_i = \mu_i - \mu$. Mô hình giả định rằng các nhóm chỉ khác nhau ở trung bình: phương sai $\sigma^2$ như nhau trong mọi nhóm. @sec:anova-assumptions kiểm tra điều này.

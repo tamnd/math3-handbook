@@ -1,7 +1,7 @@
 ---
 title: Đồ thị phẳng đã vẽ và công thức Euler
 source: content/D1-discrete-mathematics/13-colorings-planar/05-plane-graphs.md
-source_hash: "01c74d83"
+source_hash: "4630e1e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ reviewed_by: ""
 Một hình vẽ của một đồ thị $G$ trong mặt phẳng đặt mỗi đỉnh tại một điểm, với các điểm khác nhau cho các đỉnh khác nhau. Nó vẽ mỗi cạnh $uv$ như một cung gấp khúc từ điểm của $u$ tới điểm của $v$. Hai cung chỉ có thể gặp nhau tại một đầu mút chung, và một cung không đi qua đỉnh nào khác ngoài hai đầu mút của nó. Một **đồ thị phẳng đã vẽ** là một đồ thị cùng với một hình vẽ như vậy. Một đồ thị là một **đồ thị phẳng** nếu nó có một hình vẽ trong mặt phẳng.
 :::
 
+::: lean def:plane-graph
+:::
+
 Một đồ thị phẳng có nhiều hình vẽ, và một đồ thị phẳng đã vẽ là một trong số đó. Đồ thị của @fig:map-coloring là phẳng, như hình (b) cho thấy. Đồ thị đầy đủ $K_4$ là phẳng: vẽ một tam giác và đặt đỉnh thứ tư ở bên trong, nối với ba đỉnh của tam giác.
 
 ## Mặt
@@ -24,6 +27,9 @@ Bỏ các điểm và các cung của một hình vẽ khỏi mặt phẳng. Ph�
 
 ::: definition def:face (Mặt)
 Các **mặt** của một đồ thị phẳng đã vẽ là các miền mà hình vẽ của nó chia phần còn lại của mặt phẳng thành. Có đúng một mặt không bị chặn; đó là mặt ngoài. Độ dài của một mặt là số cạnh trên biên của nó, trong đó một cạnh được đếm hai lần nếu mặt nằm ở cả hai phía của cạnh đó.
+:::
+
+::: lean def:face
 :::
 
 @fig:plane-graph-faces cho thấy một đồ thị phẳng đã vẽ cùng bốn mặt của nó.
@@ -36,7 +42,7 @@ Mỗi cạnh có hai phía, và mỗi phía nằm trong đúng một mặt, nên
 
 Ta cần một sự kiện từ hình học của mặt phẳng. Một đa giác khép kín là một đường cong khép kín gồm hữu hạn đoạn thẳng và không tự cắt.
 
-::: theorem thm:col-jordan (Định lý đường cong Jordan cho đa giác)
+::: theorem thm:col-jordan (Định lý đường cong Jordan cho đa giác) {lean="none: Mathlib has no Jordan curve theorem, not even for polygons; the elementary proof is long"}
 Một đa giác khép kín chia phần còn lại của mặt phẳng thành đúng hai miền, một miền trong bị chặn và một miền ngoài không bị chặn. Mọi cung gấp khúc từ một điểm bên trong tới một điểm bên ngoài đều gặp đa giác.
 :::
 
@@ -46,7 +52,7 @@ Chứng minh cho đa giác là sơ cấp nhưng dài; xem [@diestel2017, Section
 
 Số đỉnh, số cạnh và số mặt của một khối đa diện lồi thỏa mãn $v - e + f = 2$; một hình lập phương có $8 - 12 + 6 = 2$. Điều tương tự đúng với mọi đồ thị phẳng đã vẽ liên thông. Trong hình ở trên, $7 - 9 + 4 = 2$.
 
-::: theorem thm:euler-formula (Công thức Euler)
+::: theorem thm:euler-formula (Công thức Euler) {lean="none: rests on thm:col-jordan for the faces of a drawing"}
 Cho $G$ là một đồ thị phẳng đã vẽ liên thông có $v$ đỉnh, $e$ cạnh và $f$ mặt. Khi đó
 $$ v - e + f = 2 . $$ {#eq:col-euler}
 :::

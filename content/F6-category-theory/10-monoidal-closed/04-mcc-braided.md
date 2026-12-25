@@ -13,6 +13,9 @@ $$ \alpha^{-1}_{C, A, B} \circ \sigma_{A \otimes B, C} \circ \alpha^{-1}_{A, B, 
 It is a **symmetric monoidal category** when moreover $\sigma_{B, A} \circ \sigma_{A, B} = 1_{A \otimes B}$ for all $A$ and $B$.
 :::
 
+::: lean def:mcc-braided
+:::
+
 The first hexagon compares two ways to move $A$ to the right, past $B \otimes C$ in one step or past $B$ and then past $C$ (@fig:mcc-hexagon). The second does the same for $C$ moving to the left. In a symmetric monoidal category the second hexagon follows from the first, since $\sigma_{A, B}$ is the inverse of $\sigma_{B, A}$. If we suppress the associators, as the coherence theorem allows, the hexagons read
 $$ \sigma_{A, B \otimes C} = (1_B \otimes \sigma_{A, C}) \circ (\sigma_{A, B} \otimes 1_C) , \qquad \sigma_{A \otimes B, C} = (\sigma_{A, C} \otimes 1_B) \circ (1_A \otimes \sigma_{B, C}) . $$
 
@@ -35,7 +38,7 @@ A graded vector space is a vector space $V$ with a decomposition $V = V_0 \oplus
 $$ (V \otimes W)_0 = (V_0 \otimes W_0) \oplus (V_1 \otimes W_1) , \qquad (V \otimes W)_1 = (V_0 \otimes W_1) \oplus (V_1 \otimes W_0) , $$
 so that $|v \otimes w| = |v| + |w|$ modulo $2$. The field $K$ is graded with $K_1 = 0$. The associator and the unitors of $\mathsf{Vect}_K$ keep the degrees, so graded vector spaces form a monoidal category.
 
-::: proposition prop:mcc-graded-symmetric (The sign rule)
+::: proposition prop:mcc-graded-symmetric (The sign rule) {lean="none: this library has not stated the hexagon identities yet"}
 Let $K$ be a field. On graded vector spaces over $K$, the linear maps with
 $$ \sigma_{V, W}(v \otimes w) = (-1)^{|v| |w|} \, w \otimes v $$
 for homogeneous $v$ and $w$ form a symmetry. If the characteristic of $K$ is not $2$, this symmetry is not the swap.

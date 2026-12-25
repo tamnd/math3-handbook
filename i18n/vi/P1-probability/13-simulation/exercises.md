@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/13-simulation/exercises.md
-source_hash: "2727e3ff"
+source_hash: "5269f35c"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ example (F G : ℝ → ℝ) (hF : ∀ x, F x ≤ 1)
     volume {u : ℝ | u ∈ Ioc 0 1 ∧ G u ≤ x} = ENNReal.ofReal (F x) := by
   sorry
 ```
+:::
+
+::: lean exr:sim-lean
 :::
 
 ::: exercise exr:sim-envelope-compute {level=2 compute=true}

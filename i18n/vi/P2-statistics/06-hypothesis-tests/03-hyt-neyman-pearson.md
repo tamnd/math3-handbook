@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Neyman-Pearson
 source: content/P2-statistics/06-hypothesis-tests/03-hyt-neyman-pearson.md
-source_hash: ba519693
+source_hash: "fafef49d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với dữ liệu rời rạc, các kiểm định của @def:hyt-test không th
 
 ::: definition def:hyt-randomized (Kiểm định ngẫu nhiên hóa)
 Một **kiểm định ngẫu nhiên hóa** là một hàm $\phi$ từ không gian mẫu vào $[0, 1]$. Với dữ liệu $x$, nó bác bỏ $H_0$ với xác suất $\phi(x)$, bằng một lần rút độc lập. Hàm lực của nó là $\beta(\theta) = E_\theta \phi(X)$, và kích thước của nó là cận trên đúng của $\beta$ trên $\Theta_0$.
+:::
+
+::: lean def:hyt-randomized
 :::
 
 Một kiểm định của @def:hyt-test là trường hợp $\phi = \mathbf 1_R$.
@@ -34,6 +37,9 @@ Phần 2 trước. Với mỗi $x$, tích $(\phi^*(x) - \phi(x))(f_1(x) - k f_0(
 $$ E_1 \phi^* - E_1 \phi \ge k\,(E_0 \phi^* - E_0 \phi) = k\,(\alpha - E_0 \phi) \ge 0 . $$
 
 Phần 1. Dưới $f_0$, biến cố $\{L = \infty\}$ có xác suất 0, nên $L(X)$ là một biến ngẫu nhiên hầu chắc chắn nhận giá trị trong $[0, \infty)$. Đặt $G(c) = P_0(L(X) > c)$. Hàm này không tăng và liên tục phải, với $G(c) \to 0$ khi $c \to \infty$. Đặt $k = \inf\{c \ge 0 : G(c) \le \alpha\}$. Theo tính liên tục phải, $G(k) \le \alpha$. Nếu $k > 0$, thì $G(c) > \alpha$ với $c < k$, nên $P_0(L(X) \ge k) = \lim_{c \uparrow k} G(c) \ge \alpha$. Nếu $k = 0$, thì $P_0(L(X) \ge 0) = 1 \ge \alpha$. Trong cả hai trường hợp, $G(k) \le \alpha \le G(k) + P_0(L(X) = k)$. Đặt $\gamma = \frac{\alpha - G(k)}{P_0(L(X) = k)}$ nếu mẫu số dương, và $\gamma = 0$ trong trường hợp còn lại. Khi đó $E_0 \phi^* = G(k) + \gamma P_0(L(X) = k) = \alpha$.
+:::
+
+::: lean thm:hyt-neyman-pearson
 :::
 
 Neyman và Pearson chứng minh kết quả này trong bài báo năm 1933 của họ, như cách tìm miền tốt nhất cho một kiểm định của một giả thuyết đơn [@neyman1933]. Bài báo không đặt tên cho nó. Neyman bắt đầu gọi nó là một bổ đề năm 1938, và tên **bổ đề Neyman-Pearson** đã xuất hiện trên ấn phẩm vào năm 1945 [@miller2026n].

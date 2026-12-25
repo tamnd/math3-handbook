@@ -1,7 +1,7 @@
 ---
 title: Khoảng hợp lý
 source: content/P2-statistics/05-interval-estimation/06-cint-likelihood.md
-source_hash: "064114c6"
+source_hash: "502745d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,12 @@ $$ \bigl\{ \theta \in \Theta : 2\bigl(\ell_n(\hat\theta_n) - \ell_n(\theta)\bigr
 Với $\alpha = 0.05$, $\chi^2_{1, 0.05} = 3.841 = 1.96^2$, nên tập này giữ các $\theta$ với $\ell_n(\theta) \ge \ell_n(\hat\theta_n) - 1.92$.
 :::
 
+::: lean def:cint-likelihood-interval
+:::
+
 Nếu $\ell_n$ lõm, như trong một họ mũ (Chương 3), thì tập này là một khoảng. Tổng quát, nó có thể là một hợp của nhiều khoảng, và cái tên chỉ là thói quen.
 
-::: proposition prop:cint-likelihood-asymptotic (Khoảng hợp lý có mức tiệm cận)
+::: proposition prop:cint-likelihood-asymptotic (Khoảng hợp lý có mức tiệm cận) {lean="none: rests on thm:mle-asymptotic-normal"}
 Dưới các điều kiện của @thm:mle-asymptotic-normal, với $\theta_0$ là giá trị thật,
 $$ P_{\theta_0}\Bigl( 2\bigl(\ell_n(\hat\theta_n) - \ell_n(\theta_0)\bigr) \le \chi^2_{1,\alpha} \Bigr) \to 1 - \alpha . $$
 :::

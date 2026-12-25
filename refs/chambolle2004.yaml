@@ -1,0 +1,12 @@
+key: chambolle2004
+type: article
+authors: [Antonin Chambolle]
+title: An algorithm for total variation minimization and applications
+journal: Journal of Mathematical Imaging and Vision
+volume: 20
+number: 1-2
+year: 2004
+pages: 89-97
+doi: 10.1023/B:JMIV.0000011325.36760.1e
+open: false
+note: "Solves total variation denoising by a projection onto a convex set, computed from the dual problem."

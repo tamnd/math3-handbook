@@ -1,7 +1,7 @@
 ---
 title: Chứng minh rằng không có chu trình
 source: content/D3-graph-theory/04-hamiltonicity/05-ham-obstructions.md
-source_hash: "4116483d"
+source_hash: "afb2dad3"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,13 +16,16 @@ Một chu trình trong một đồ thị hai phía luân phiên giữa hai phía
 Cho $G$ là đồ thị hai phía với các phía có kích thước $a$ và $b$. Nếu $G$ là đồ thị Hamilton, thì $a = b$. Nếu $G$ có đường đi Hamilton, thì $\lvert a - b \rvert \le 1$.
 :::
 
+::: lean prop:ham-bipartite-count
+:::
+
 Mệnh đề này là một trường hợp đặc biệt của @thm:ham-tough-necessary. Nếu $a < b$, bỏ phía có $a$ đỉnh để lại $b$ đỉnh cô lập, nên $t(G) \le a/b < 1$. Đồ thị Herschel của @fig:ham-opening là ví dụ tiêu chuẩn. Nó có 11 đỉnh, 18 cạnh và các phía có 5 và 6 đỉnh, nên nó không có chu trình Hamilton. Nó phẳng và 3-liên thông, nên nó là đồ thị của một khối đa diện. Nó có một đường đi Hamilton, phù hợp với mệnh đề.
 
 ## Đồ thị Petersen
 
 Đồ thị Petersen không hai phía, và nó $4/3$-bền. Các phép thử cho tới giờ không áp dụng được, và ta dùng một phân tích trường hợp. Đánh số các đỉnh của nó như trong @fig:ham-petersen: chu trình ngoài là $u_0 u_1 u_2 u_3 u_4$, các đỉnh trong có $v_i$ kề với $v_{i+2}$, và các nan hoa là các cạnh $u_i v_i$. Mọi chỉ số đều lấy modulo 5.
 
-::: theorem thm:ham-petersen
+::: theorem thm:ham-petersen {lean="none: D1 has the Petersen graph, but a check with decide is too slow and a proof by hand is long"}
 Đồ thị Petersen không là đồ thị Hamilton.
 :::
 
@@ -44,7 +47,7 @@ Trường hợp bốn nan hoa, với $u_0 v_0$ không nằm trên chu trình. C�
 
 Cho $G$ là một đồ thị phẳng đã vẽ có một chu trình Hamilton $C$. Chu trình là một đường cong đóng, và nó chia các mặt của $G$ thành các mặt bên trong $C$ và các mặt bên ngoài $C$. Gọi $f'_k$ và $f''_k$ là số mặt có độ dài $k$ ở bên trong và bên ngoài.
 
-::: theorem thm:ham-grinberg (Grinberg)
+::: theorem thm:ham-grinberg (Grinberg) {lean="none: needs the faces of plane graphs, which Mathlib does not have"}
 Nếu $C$ là một chu trình Hamilton của một đồ thị phẳng đã vẽ $G$, thì
 $$ \sum_{k \ge 3} (k - 2) (f'_k - f''_k) = 0 . $$
 :::

@@ -1,0 +1,12 @@
+key: benedek1962
+type: article
+authors: [A. Benedek, A. P. Calderón, R. Panzone]
+title: Convolution operators on Banach space valued functions
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 48
+number: 3
+year: 1962
+pages: 356-365
+doi: 10.1073/pnas.48.3.356
+open: true
+note: Extends the bounds for singular integrals to functions with values in Banach spaces, with a kernel whose values are operators, and applies them to square functions.

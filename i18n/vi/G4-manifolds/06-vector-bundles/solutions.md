@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:vbd-sections
-1. Tại $p = (\cos\theta, \sin\theta)$, $fs = (2 + \cos\theta)\,\partial_\theta$, nên $c(p) = 2 + \cos\theta$. Hàm này không bao giờ bằng $0$, nên chỉ riêng lát cắt $fs$ đã là một khung toàn cục của phân thớ đường thẳng $TS^1$.
+1. Tại $p = (\cos\theta, \sin\theta)$, $fs = (2 + \cos\theta)\,\partial_\theta$, nên $c(p) = 2 + \cos\theta$. Hàm này không bao giờ bằng $0$, nên chỉ riêng lát cắt $fs$ đã là một khung toàn cục của phân thớ đường $TS^1$.
 2. Tại $x = 0$, vectơ $x\,\partial/\partial y$ bằng $0$, nên cặp thứ nhất không phải là một cơ sở tại đó. Với cặp thứ hai, ma trận các thành phần là $\begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}$, có định thức $1$ tại mọi điểm.
 3. Tại $q = 1$, $X_1 = i$, $X_2 = j$, $X_3 = k$, tức là $(0, 1, 0, 0)$, $(0, 0, 1, 0)$ và $(0, 0, 0, 1)$. Chúng là một cơ sở của $T_1S^3 = \{ x_1 = 0 \}$.
 :::
@@ -107,7 +107,7 @@ một vectơ có độ dài $2$. Phép đổi $t \mapsto t + 2\pi$ đổi dấu 
 :::
 
 ::: solution exr:vbd-tsn-sum
-Chứng minh của @prop:vbd-ts2-sum vẫn đúng nguyên văn: nếu $v + cp = 0$ với $v \perp p$ và $\lvert p \rvert = 1$ thì $c = 0$ và $v = 0$, và cả hai thớ đều có số chiều $n + 1$. Vì $NS^n$ là phân thớ đường thẳng tầm thường với khung $p \mapsto (p, p)$, nên $TS^n \oplus NS^n \cong TS^n \oplus \varepsilon^1$ tầm thường. Vậy $TS^n$ tầm thường ổn định. Nó tầm thường khi $n = 1$ và $n = 3$ theo @sec:vbd-sections, khi $n = 7$ nhờ các octonion, và không tầm thường với mọi $n \ge 1$ khác, theo định lý của Bott, Milnor và Kervaire được nhắc đến ở đó. Chương này chứng minh rằng $TS^2$ không tầm thường.
+Chứng minh của @prop:vbd-ts2-sum vẫn đúng nguyên văn: nếu $v + cp = 0$ với $v \perp p$ và $\lvert p \rvert = 1$ thì $c = 0$ và $v = 0$, và cả hai thớ đều có số chiều $n + 1$. Vì $NS^n$ là phân thớ đường tầm thường với khung $p \mapsto (p, p)$, nên $TS^n \oplus NS^n \cong TS^n \oplus \varepsilon^1$ tầm thường. Vậy $TS^n$ tầm thường ổn định. Nó tầm thường khi $n = 1$ và $n = 3$ theo @sec:vbd-sections, khi $n = 7$ nhờ các octonion, và không tầm thường với mọi $n \ge 1$ khác, theo định lý của Bott, Milnor và Kervaire được nhắc đến ở đó. Chương này chứng minh rằng $TS^2$ không tầm thường.
 :::
 
 ::: solution exr:vbd-ts3-quaternion
@@ -149,7 +149,7 @@ Trong Phần I, Steenrod định nghĩa một phân thớ tọa độ bởi mộ
 :::
 
 ::: solution exr:vbd-milnorstasheff
-Mục 2 định nghĩa một phân thớ vectơ thực bởi một không gian toàn phần, một không gian đáy, một phép chiếu và một cấu trúc không gian vectơ trên mỗi thớ, với tính tầm thường địa phương. Các ví dụ đầu tiên là phân thớ tầm thường, phân thớ tiếp xúc và phân thớ pháp của một đa tạp trơn trong một không gian Euclid, và phân thớ đường thẳng chính tắc $\gamma^1_n$ trên $\mathbb{R}P^n$, tức là phân thớ của @def:vbd-tautological. Chứng minh rằng $\gamma^1_n$ không tầm thường với $n \ge 1$ là chứng minh của @prop:vbd-tautological-nontrivial: một lát cắt cho một hàm liên tục trên $S^n$ với $t(-x) = -t(x)$, hàm này có một không điểm vì $S^n$ liên thông. Hai tác giả cũng chứng minh rằng một phân thớ hạng $n$ tầm thường khi và chỉ khi nó có $n$ lát cắt độc lập tuyến tính tại mỗi điểm, tức là @thm:vbd-frame-trivial. Mục 3 dựng các phân thớ mới: thu hẹp lên một tập con, phân thớ cảm sinh $f^*\xi$, tích Descartes $\xi_1 \times \xi_2$ trên $B_1 \times B_2$, và tổng Whitney. Tổng Whitney của hai phân thớ trên $B$ là kéo lùi của $\xi_1 \times \xi_2$ theo ánh xạ đường chéo $d(b) = (b, b)$. Thớ của nó trên $b$ là thớ của tích trên $(b, b)$, tức là $F_b(\xi_1) \times F_b(\xi_2)$, tổng của @def:vbd-whitney-sum. Trong các tầm thường hóa địa phương, các hàm chuyển là các ma trận khối @eq:vbd-sum-transition, nên hai định nghĩa cho các phân thớ đẳng cấu.
+Mục 2 định nghĩa một phân thớ vectơ thực bởi một không gian toàn phần, một không gian đáy, một phép chiếu và một cấu trúc không gian vectơ trên mỗi thớ, với tính tầm thường địa phương. Các ví dụ đầu tiên là phân thớ tầm thường, phân thớ tiếp xúc và phân thớ pháp của một đa tạp trơn trong một không gian Euclid, và phân thớ đường tự nhiên $\gamma^1_n$ trên $\mathbb{R}P^n$, tức là phân thớ của @def:vbd-tautological. Chứng minh rằng $\gamma^1_n$ không tầm thường với $n \ge 1$ là chứng minh của @prop:vbd-tautological-nontrivial: một lát cắt cho một hàm liên tục trên $S^n$ với $t(-x) = -t(x)$, hàm này có một không điểm vì $S^n$ liên thông. Hai tác giả cũng chứng minh rằng một phân thớ hạng $n$ tầm thường khi và chỉ khi nó có $n$ lát cắt độc lập tuyến tính tại mỗi điểm, tức là @thm:vbd-frame-trivial. Mục 3 dựng các phân thớ mới: thu hẹp lên một tập con, phân thớ cảm sinh $f^*\xi$, tích Descartes $\xi_1 \times \xi_2$ trên $B_1 \times B_2$, và tổng Whitney. Tổng Whitney của hai phân thớ trên $B$ là kéo lùi của $\xi_1 \times \xi_2$ theo ánh xạ đường chéo $d(b) = (b, b)$. Thớ của nó trên $b$ là thớ của tích trên $(b, b)$, tức là $F_b(\xi_1) \times F_b(\xi_2)$, tổng của @def:vbd-whitney-sum. Trong các tầm thường hóa địa phương, các hàm chuyển là các ma trận khối @eq:vbd-sum-transition, nên hai định nghĩa cho các phân thớ đẳng cấu.
 :::
 
 ::: solution exr:vbd-compute

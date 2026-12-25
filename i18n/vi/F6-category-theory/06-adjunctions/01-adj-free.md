@@ -1,7 +1,7 @@
 ---
 title: Tự do và quên
 source: content/F6-category-theory/06-adjunctions/01-adj-free.md
-source_hash: "95080d27"
+source_hash: "b9dfa4c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \varphi_{S', G'}(k \circ h \circ F(u)) = U(k) \circ \varphi_{S, G}(h) \circ u
 Về tính tự nhiên, cho $s' \in S'$. Đồng cấu $F(u)$ gửi chữ cái $s'$ đến chữ cái $u(s')$. Vậy
 $$ (k \circ h \circ F(u))(s') = k(h(u(s'))) = \big(U(k) \circ \varphi_{S, G}(h) \circ u\big)(s') , $$
 và hai ánh xạ $S' \to U(G')$ trùng nhau.
+:::
+
+::: lean prop:adj-free-group
 :::
 
 @fig:adj-free cho thấy song ánh này với $S = \{a, b\}$ và $G = S_3$. Cho $\varphi(a) = (1\,2)$ và $\varphi(b) = (1\,2\,3)$, và cho $\bar\varphi$ là đồng cấu mà các giá trị này xác định. Ta hợp thành các hoán vị từ phải sang trái, như trong A3. Vậy $\bar\varphi(ab) = (1\,2)(1\,2\,3) = (2\,3)$, vì $1 \mapsto 2 \mapsto 1$, $2 \mapsto 3 \mapsto 3$ và $3 \mapsto 1 \mapsto 2$. Tương tự, $\bar\varphi(ba) = (1\,3)$ và $\bar\varphi(b^2) = (1\,3\,2)$. Mọi phần tử của $S_3$ đều là một giá trị, nên $\bar\varphi$ là toàn ánh.

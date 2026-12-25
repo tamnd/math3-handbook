@@ -46,7 +46,7 @@ $$
 $$ {#eq:fmm-ramsey-mean}
 and $\mathbb{E} X < 1$ gives a coloring with no monochromatic $K_k$, so $R(k,k) > n$. D1 bounded $\binom{n}{k}$ by $n^k/k!$ and then dropped the factor $k!$. A better bound on $k!$ gives more.
 
-::: proposition prop:fmm-ramsey-sharper (A sharper Ramsey bound)
+::: proposition prop:fmm-ramsey-sharper (A sharper Ramsey bound) {lean="none: an asymptotic bound from Stirling-type estimates of `C(n, k)`; the proof is long, and Ramsey numbers are not in Mathlib"}
 Let $k \ge 2$. Then $R(k,k) > n$ for every integer $n$ with
 $$
 n \le 2^{-1/k} \frac{k \, 2^{k/2}}{e \sqrt{2}}.

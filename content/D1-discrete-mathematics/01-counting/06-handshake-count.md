@@ -28,6 +28,9 @@ In any meeting, the number of people who shook an odd number of hands is even.
 Split the sum in @eq:cnt-handshake into the people with even $\deg(p)$ and the people with odd $\deg(p)$. The total is even, and the first part is a sum of even numbers, so it is even. Thus the second part is even. A sum of odd numbers is even only if it has an even number of terms.
 :::
 
+::: lean cor:cnt-odd-handshakes
+:::
+
 ::: example ex:cnt-nine-three (An impossible meeting)
 Can 9 people each shake exactly 3 hands? Then the sum of the counts is $9 \cdot 3 = 27$, which is odd. This contradicts @prop:handshake-count, so no such meeting exists. With 10 people the parity test passes, and @exr:cnt-handshake-parity builds such a meeting.
 :::

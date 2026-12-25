@@ -1,0 +1,11 @@
+key: zaremba1911
+type: article
+authors: [Stanisław Zaremba]
+title: Sur le principe de Dirichlet
+journal: Acta Mathematica
+volume: 34
+year: 1911
+pages: 293-316
+doi: 10.1007/BF02393130
+open: true
+note: In French. Shows that the Dirichlet problem can fail to have a solution when the boundary has an isolated point.

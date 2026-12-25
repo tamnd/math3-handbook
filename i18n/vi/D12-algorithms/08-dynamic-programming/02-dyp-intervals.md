@@ -1,7 +1,7 @@
 ---
 title: "Lập lịch khoảng có trọng số"
 source: content/D12-algorithms/08-dynamic-programming/02-dyp-intervals.md
-source_hash: "aef18960"
+source_hash: "fb7ff7c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$
 Cả hai số hạng là giá trị của các tập trong số $1, \dots, j$. Một tập cho $\mathrm{OPT}(j - 1)$ là một tập như vậy. Một tập tốt nhất trong số $1, \dots, p(j)$, cùng với $j$, là một tập khác, vì mọi yêu cầu của nó kết thúc không muộn hơn $s_j$. Vậy $\mathrm{OPT}(j)$ ít nhất bằng giá trị lớn nhất này.
 
 Với chiều kia, cho $O$ là một tập tốt nhất trong số $1, \dots, j$. Nếu $j \notin O$, thì $O$ nằm trong $1, \dots, j - 1$, và giá trị của nó nhiều nhất là $\mathrm{OPT}(j - 1)$. Nếu $j \in O$, lấy một yêu cầu khác bất kỳ $i \in O$. Khi đó $i < j$, nên $f_i \le f_j$. Hai yêu cầu rời nhau, nên $f_i \le s_j$ hoặc $f_j \le s_i$. Trường hợp thứ hai sẽ cho $f_j \le s_i < f_i \le f_j$, điều này sai. Vậy $f_i \le s_j$ và $i \le p(j)$. Do đó $O \setminus \{j\}$ là một tập trong số $1, \dots, p(j)$, giá trị của nó nhiều nhất là $\mathrm{OPT}(p(j))$, và giá trị của $O$ nhiều nhất là $v_j + \mathrm{OPT}(p(j))$.
+:::
+
+::: lean prop:dyp-weighted-intervals
 :::
 
 Chứng minh có dạng của mọi chứng minh trong chương này. Yêu cầu cuối cùng hoặc nằm trong một nghiệm tối ưu hoặc không. Trong mỗi trường hợp, phần còn lại của nghiệm là một nghiệm của một bài toán con, và nó phải là một nghiệm tối ưu, nếu không một nghiệm tốt hơn có thể thay thế nó.

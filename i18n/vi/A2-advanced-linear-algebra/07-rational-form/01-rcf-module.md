@@ -1,7 +1,7 @@
 ---
 title: Môđun của một toán tử
 source: content/A2-advanced-linear-algebra/07-rational-form/01-rcf-module.md
-source_hash: "cac68965"
+source_hash: "9cb8f4e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,16 +49,19 @@ Cho $T$ tác động trên $V$ và $T'$ tác động trên $V'$, cả hai trên 
 5. Mọi môđun con chứa $v$ đều chứa mọi $p(T)v$. Tập các vectơ này là một môđun con, vì $q \cdot p(T)v = (qp)(T)v$.
 :::
 
+::: lean prop:rcf-dictionary
+:::
+
 @fig:rcf-dictionary đặt hai ngôn ngữ cạnh nhau. Phần còn lại của chương làm việc trong cả hai. Các phát biểu nói về ma trận và sự đồng dạng. Các chứng minh thường dễ đọc hơn khi nói về môđun.
 
 ::: figure fig:rcf-dictionary {fig=a2-rcf-dictionary width=0.85}
 Từ điển giữa một toán tử và môđun của nó. Mỗi hàng ghép một khái niệm cho $T$ trên $V$ (bên trái) với khái niệm cho $V_T$ trên $F[x]$ (bên phải).
 :::
 
-Môđun của phần 5 là không gian con xyclic của mục sau. Các tổng trực tiếp của Chương 4 cũng chuyển sang được. Nếu $V = W_1 \oplus W_2$ với cả hai $W_i$ bất biến thì $V_T$ là tổng trực tiếp của các môđun con $W_1$ và $W_2$. Trong một cơ sở gồm các cơ sở của $W_1$ và $W_2$, ma trận của $T$ là chéo khối (@thm:inv-block-triangular). Vậy một cách tách $V_T$ thành các môđun con là một cách tách ma trận thành các khối. Mục tiêu của chương là tách $V_T$ thành các mảnh đơn giản nhất có thể.
+Môđun của phần 5 là không gian con cyclic của mục sau. Các tổng trực tiếp của Chương 4 cũng chuyển sang được. Nếu $V = W_1 \oplus W_2$ với cả hai $W_i$ bất biến thì $V_T$ là tổng trực tiếp của các môđun con $W_1$ và $W_2$. Trong một cơ sở gồm các cơ sở của $W_1$ và $W_2$, ma trận của $T$ là chéo khối (@thm:inv-block-triangular). Vậy một cách tách $V_T$ thành các môđun con là một cách tách ma trận thành các khối. Mục tiêu của chương là tách $V_T$ thành các mảnh đơn giản nhất có thể.
 
 ::: pitfall pit:rcf-not-vector-space (Một môđun trên F[x] không phải là một không gian vectơ trên F[x])
-Vành $F[x]$ không phải là một trường: $x$ không có nghịch đảo. Vậy các sự kiện về cơ sở không chuyển sang được. Chẳng hạn, $V_T$ không có cơ sở trên $F[x]$ trừ khi $V = 0$, vì $m_T \cdot v = 0$ với mọi $v$, nên không một vectơ nào độc lập trên $F[x]$. Một $V_T$ hữu hạn chiều có một cơ sở trên $F$, nhưng cấu trúc của nó trên $F[x]$ là một tổng trực tiếp của các mảnh xyclic, như chương này chỉ ra.
+Vành $F[x]$ không phải là một trường: $x$ không có nghịch đảo. Vậy các sự kiện về cơ sở không chuyển sang được. Chẳng hạn, $V_T$ không có cơ sở trên $F[x]$ trừ khi $V = 0$, vì $m_T \cdot v = 0$ với mọi $v$, nên không một vectơ nào độc lập trên $F[x]$. Một $V_T$ hữu hạn chiều có một cơ sở trên $F$, nhưng cấu trúc của nó trên $F[x]$ là một tổng trực tiếp của các mảnh cyclic, như chương này chỉ ra.
 :::
 
 ::: check chk:rcf-module

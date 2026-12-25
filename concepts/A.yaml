@@ -2351,6 +2351,7 @@
     vi: hoán vị chẵn
   forms:
     en: [even permutations, odd permutation, odd permutations]
+    vi: [hoán vị lẻ]
   home: A3/06-symmetric-alternating/03-alt-sign
   prerequisites: [permutation-sign, transposition]
 - id: alternating-group
@@ -2689,7 +2690,7 @@
 - id: cyclic-subspace
   term:
     en: cyclic subspace
-    vi: không gian con xyclic
+    vi: không gian con cyclic
   forms:
     en: [cyclic subspaces]
   home: A2/07-rational-form/02-rcf-cyclic
@@ -2903,6 +2904,7 @@
     vi: đẳng cấu vành
   forms:
     en: [ring isomorphisms, isomorphic rings]
+    vi: [các vành đẳng cấu]
   home: A4/01-rings-ideals/05-rng-homomorphisms
   prerequisites: [ring-homomorphism]
   mathlib: RingEquiv
@@ -2919,7 +2921,7 @@
     vi: iđêan
   forms:
     en: [ideals, two-sided ideal, left ideal, right ideal]
-    vi: [iđêan hai phía]
+    vi: [iđêan hai phía, iđêan trái, iđêan phải]
   home: A4/01-rings-ideals/06-rng-ideals
   prerequisites: [ring, subgroup]
   mathlib: Ideal
@@ -3309,7 +3311,7 @@
 - id: module-presentation
   term:
     en: presentation matrix
-    vi: ma trận biểu diễn
+    vi: ma trận trình bày
   forms:
     en: [presentation matrices]
   home: A4/08-modules/08-modh-presentations
@@ -3360,7 +3362,7 @@
 - id: operator-presentation
   term:
     en: presentation of an operator
-    vi: biểu diễn của một toán tử
+    vi: trình bày của một toán tử
   forms:
     en: [presentations of an operator]
   home: A4/10-canonical-forms/02-canf-presentation
@@ -3421,9 +3423,10 @@
 - id: affine-variety
   term:
     en: affine variety
-    vi: đa tạp affine
+    vi: đa tạp afin
   forms:
     en: [affine varieties]
+    vi: [đa tạp affine]
   home: A4/11-noetherian-rings/05-noeth-varieties
   prerequisites: [multivariate-polynomial-ring, ideal]
 - id: primary-ideal
@@ -5341,7 +5344,7 @@
     vi: lớp kép
   forms:
     en: [double cosets, double coset decomposition]
-    vi: [các lớp kép, lớp ghép kép]
+    vi: [các lớp kép, lớp kề kép]
   home: A8/06-mackey-theory/01-mck-opening
   prerequisites: [coset, subgroup, orbit]
   mathlib: DoubleCoset.doubleCoset
@@ -5876,7 +5879,7 @@
     vi: [độ cao của một iđêan nguyên tố]
   home: A7/01-prime-spectrum/07-prsp-dimension
   prerequisites: [prime-chain]
-  mathlib: Ideal.primeHeight
+  mathlib: Ideal.height
 - id: ring-localization
   term:
     en: localization of a ring
@@ -6071,6 +6074,700 @@
     vi: [các vành địa phương Artin]
   home: A7/03-noetherian-artinian/07-nart-local
   prerequisites: [artinian-ring, local-ring]
+- id: minimal-primary-decomposition
+  term:
+    en: minimal primary decomposition
+    vi: phân tích nguyên sơ tối tiểu
+  forms:
+    en: [irredundant primary decomposition, minimal primary decompositions]
+    vi: [phân tích nguyên sơ không thừa, các phân tích nguyên sơ tối tiểu]
+  home: A7/04-primary-decomposition/03-pdec-first-uniqueness
+  prerequisites: [primary-ideal, radical-ideal]
+  mathlib: Submodule.IsMinimalPrimaryDecomposition
+- id: associated-prime
+  term:
+    en: associated prime
+    vi: iđêan nguyên tố liên kết
+  forms:
+    en: [associated prime ideal, associated primes]
+    vi: [nguyên tố liên kết, các iđêan nguyên tố liên kết]
+  home: A7/04-primary-decomposition/04-pdec-associated
+  prerequisites: [prime-ideal, module-annihilator]
+  mathlib: IsAssociatedPrime
+- id: embedded-prime
+  term:
+    en: embedded prime
+    vi: iđêan nguyên tố nhúng
+  forms:
+    en: [embedded component, embedded primes]
+    vi: [thành phần nhúng, các iđêan nguyên tố nhúng]
+  home: A7/04-primary-decomposition/05-pdec-embedded
+  prerequisites: [minimal-primary-decomposition, minimal-prime-ideal]
+- id: isolated-component
+  term:
+    en: isolated primary component
+    vi: thành phần nguyên sơ cô lập
+  forms:
+    en: [isolated component, isolated primary components]
+    vi: [thành phần cô lập, các thành phần nguyên sơ cô lập]
+  home: A7/04-primary-decomposition/05-pdec-embedded
+  prerequisites: [minimal-primary-decomposition, ring-localization]
+- id: symbolic-power
+  term:
+    en: symbolic power
+    vi: lũy thừa ký hiệu
+  forms:
+    en: [symbolic powers]
+    vi: [các lũy thừa ký hiệu]
+  home: A7/04-primary-decomposition/02-pdec-primary
+  prerequisites: [primary-ideal, ring-localization]
+- id: primary-submodule
+  term:
+    en: primary submodule
+    vi: môđun con nguyên sơ
+  forms:
+    en: [primary submodules]
+    vi: [các môđun con nguyên sơ]
+  home: A7/04-primary-decomposition/06-pdec-modules
+  prerequisites: [primary-ideal, module-annihilator]
+  mathlib: Submodule.IsPrimary
+- id: irreducible-ideal
+  term:
+    en: irreducible ideal
+    vi: iđêan bất khả quy
+  forms:
+    en: [irreducible submodule, irreducible ideals, irreducible submodules]
+    vi: [môđun con bất khả quy, các iđêan bất khả quy, các môđun con bất khả quy]
+  home: A7/04-primary-decomposition/06-pdec-modules
+  prerequisites: [ideal, noetherian-module]
+  mathlib: InfIrred
+- id: integral-element
+  term:
+    en: integral element
+    vi: phần tử nguyên
+  forms:
+    en: [integral over, integral elements]
+    vi: [nguyên trên, các phần tử nguyên]
+  home: A7/05-integral-extensions/02-intx-integral
+  prerequisites: [subring, monic-polynomial]
+  mathlib: IsIntegral
+- id: integral-extension
+  term:
+    en: integral extension
+    vi: mở rộng nguyên
+  forms:
+    en: [integral extensions]
+    vi: [các mở rộng nguyên]
+  home: A7/05-integral-extensions/02-intx-integral
+  prerequisites: [integral-element]
+  mathlib: Algebra.IsIntegral
+- id: finite-algebra
+  term:
+    en: finite algebra
+    vi: đại số hữu hạn
+  forms:
+    en: [module-finite algebra, finite algebras]
+    vi: [đại số hữu hạn như môđun, các đại số hữu hạn]
+  home: A7/05-integral-extensions/02-intx-integral
+  prerequisites: [algebra-over-ring, module]
+  mathlib: Module.Finite
+- id: integral-closure
+  term:
+    en: integral closure
+    vi: bao đóng nguyên
+  forms:
+    en: [integral closures]
+    vi: [các bao đóng nguyên]
+  home: A7/05-integral-extensions/03-intx-closure
+  prerequisites: [integral-element, subring]
+  mathlib: integralClosure
+- id: integrally-closed-domain
+  term:
+    en: integrally closed domain
+    vi: miền đóng nguyên
+  forms:
+    en: [normal domain, integrally closed domains]
+    vi: [miền chuẩn tắc, các miền đóng nguyên]
+  home: A7/05-integral-extensions/03-intx-closure
+  prerequisites: [integral-closure, field-of-fractions]
+  mathlib: IsIntegrallyClosed
+- id: lying-over
+  term:
+    en: lying over
+    vi: tính nằm trên
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [integral-extension, prime-ideal]
+  mathlib: Ideal.LiesOver
+- id: going-up
+  term:
+    en: going up
+    vi: tính đi lên
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [lying-over]
+  mathlib: Algebra.HasGoingUp
+- id: going-down
+  term:
+    en: going down
+    vi: tính đi xuống
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [lying-over]
+  mathlib: Algebra.HasGoingDown
+- id: incomparability
+  term:
+    en: incomparability
+    vi: tính không so sánh được
+  home: A7/05-integral-extensions/04-intx-going-up
+  prerequisites: [lying-over]
+- id: valuation-ring
+  term:
+    en: valuation ring
+    vi: vành định giá
+  forms:
+    en: [valuation rings]
+    vi: [các vành định giá]
+  home: A7/10-valuations-dedekind/02-dede-valuation
+  prerequisites: [field-of-fractions, local-ring]
+  mathlib: ValuationRing
+- id: value-group
+  term:
+    en: value group
+    vi: nhóm giá trị
+  forms:
+    en: [value groups]
+    vi: [các nhóm giá trị]
+  home: A7/10-valuations-dedekind/02-dede-valuation
+  prerequisites: [valuation-ring]
+- id: discrete-valuation
+  term:
+    en: discrete valuation
+    vi: định giá rời rạc
+  forms:
+    en: [discrete valuations]
+    vi: [các định giá rời rạc]
+  home: A7/10-valuations-dedekind/02-dede-valuation
+  prerequisites: [value-group]
+- id: discrete-valuation-ring
+  term:
+    en: discrete valuation ring
+    vi: vành định giá rời rạc
+  forms:
+    en: [DVR, DVRs, discrete valuation rings]
+    vi: [DVR, các vành định giá rời rạc]
+  home: A7/10-valuations-dedekind/03-dede-dvr
+  prerequisites: [discrete-valuation, valuation-ring]
+  mathlib: IsDiscreteValuationRing
+- id: uniformizer
+  term:
+    en: uniformizer
+    vi: phần tử đơn trị hóa
+  forms:
+    en: [uniformizing parameter, uniformizers]
+    vi: [tham số đơn trị hóa, các phần tử đơn trị hóa]
+  home: A7/10-valuations-dedekind/03-dede-dvr
+  prerequisites: [discrete-valuation-ring]
+- id: dedekind-domain
+  term:
+    en: Dedekind domain
+    vi: miền Dedekind
+  forms:
+    en: [Dedekind domains]
+    vi: [các miền Dedekind]
+  home: A7/10-valuations-dedekind/04-dede-dedekind
+  prerequisites: [noetherian-ring, integrally-closed-domain, krull-dimension]
+  mathlib: IsDedekindDomain
+- id: fractional-ideal
+  term:
+    en: fractional ideal
+    vi: iđêan phân
+  forms:
+    en: [fractional ideals]
+    vi: [các iđêan phân]
+  home: A7/10-valuations-dedekind/05-dede-fractional
+  prerequisites: [field-of-fractions, ideal]
+  mathlib: FractionalIdeal
+- id: invertible-ideal
+  term:
+    en: invertible ideal
+    vi: iđêan khả nghịch
+  forms:
+    en: [invertible ideals, invertible fractional ideal]
+    vi: [các iđêan khả nghịch, iđêan phân khả nghịch]
+  home: A7/10-valuations-dedekind/05-dede-fractional
+  prerequisites: [fractional-ideal, projective-module]
+- id: ideal-class-group
+  term:
+    en: ideal class group
+    vi: nhóm lớp iđêan
+  forms:
+    en: [class group of a Dedekind domain, ideal class groups]
+    vi: [nhóm lớp của một miền Dedekind, các nhóm lớp iđêan]
+  home: A7/10-valuations-dedekind/06-dede-class-group
+  prerequisites: [dedekind-domain, fractional-ideal, quotient-group]
+  mathlib: ClassGroup
+
+# A7 Commutative Algebra, Chapter 6: Hilbert's Nullstellensatz.
+- id: affine-algebra
+  term:
+    en: affine algebra
+    vi: đại số afin
+  forms:
+    en: [affine algebras, affine domain, affine domains]
+    vi: [miền afin, đại số affine, miền affine]
+  home: A7/06-nullstellensatz/02-nlst-zariski
+  prerequisites: [multivariate-polynomial-ring, finite-algebra]
+  mathlib: Algebra.FiniteType
+- id: zariski-lemma
+  term:
+    en: Zariski's lemma
+    vi: bổ đề Zariski
+  home: A7/06-nullstellensatz/02-nlst-zariski
+  prerequisites: [affine-algebra, integral-extension]
+  mathlib: finite_of_finite_type_of_isJacobsonRing
+- id: hilbert-nullstellensatz
+  term:
+    en: Hilbert's Nullstellensatz
+    vi: định lý không điểm Hilbert
+  forms:
+    en: [Nullstellensatz, weak Nullstellensatz, strong Nullstellensatz]
+    vi: [định lý không điểm, định lý không điểm yếu, định lý không điểm mạnh]
+  home: A7/06-nullstellensatz/03-nlst-weak
+  prerequisites: [zariski-lemma, affine-variety, algebraically-closed-field]
+  mathlib: MvPolynomial.vanishingIdeal_zeroLocus_eq_radical
+- id: rabinowitsch-trick
+  term:
+    en: Rabinowitsch trick
+    vi: thủ thuật Rabinowitsch
+  home: A7/06-nullstellensatz/04-nlst-strong
+  prerequisites: [hilbert-nullstellensatz]
+- id: coordinate-ring
+  term:
+    en: coordinate ring
+    vi: vành tọa độ
+  forms:
+    en: [coordinate rings]
+    vi: [các vành tọa độ]
+  home: A7/06-nullstellensatz/04-nlst-strong
+  prerequisites: [affine-variety, quotient-ring]
+- id: noether-normalization
+  term:
+    en: Noether normalization
+    vi: chuẩn hóa Noether
+  home: A7/06-nullstellensatz/05-nlst-normalization
+  prerequisites: [affine-algebra, finite-algebra, algebraically-independent]
+  mathlib: exists_finite_inj_algHom_of_fg
+- id: jacobson-ring
+  term:
+    en: Jacobson ring
+    vi: vành Jacobson
+  forms:
+    en: [Jacobson rings, Hilbert ring, Hilbert rings]
+    vi: [các vành Jacobson]
+  home: A7/06-nullstellensatz/07-nlst-jacobson
+  prerequisites: [prime-ideal, maximal-ideal]
+  mathlib: IsJacobsonRing
+
+# A7 Commutative Algebra, Chapter 7: Krull's principal ideal theorem.
+- id: prime-avoidance
+  term:
+    en: prime avoidance lemma
+    vi: bổ đề tránh nguyên tố
+  forms:
+    en: [prime avoidance]
+    vi: [tránh nguyên tố]
+  home: A7/07-principal-ideal-theorem/02-kpit-avoidance
+  prerequisites: [prime-ideal]
+  mathlib: Ideal.subset_union_prime
+- id: ideal-height
+  term:
+    en: height of an ideal
+    vi: độ cao của một iđêan
+  forms:
+    en: [heights of ideals]
+    vi: [độ cao của iđêan]
+  home: A7/07-principal-ideal-theorem/02-kpit-avoidance
+  prerequisites: [prime-height, minimal-prime-ideal]
+  mathlib: Ideal.height
+- id: krull-principal-ideal-theorem
+  term:
+    en: Krull's principal ideal theorem
+    vi: định lý iđêan chính Krull
+  forms:
+    en: [principal ideal theorem, Hauptidealsatz]
+    vi: [định lý iđêan chính]
+  home: A7/07-principal-ideal-theorem/03-kpit-principal
+  prerequisites: [ideal-height, principal-ideal, noetherian-ring]
+  mathlib: Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes
+- id: krull-height-theorem
+  term:
+    en: Krull's height theorem
+    vi: định lý độ cao Krull
+  home: A7/07-principal-ideal-theorem/04-kpit-height
+  prerequisites: [krull-principal-ideal-theorem]
+  mathlib: Ideal.height_le_spanFinrank
+
+# A7 Commutative Algebra, Chapter 8: completion and the Artin-Rees lemma.
+- id: adic-topology
+  term:
+    en: $I$-adic topology
+    vi: tôpô $I$-adic
+  forms:
+    en: [I-adic topology, adic topology]
+  home: A7/08-completion-artin-rees/02-acmp-topology
+  prerequisites: [ideal]
+  mathlib: Ideal.adicTopology
+- id: stable-filtration
+  term:
+    en: stable $I$-filtration
+    vi: bộ lọc $I$-ổn định
+  forms:
+    en: [stable $I$-filtrations, stable I-filtration, stable I-filtrations, stable filtration, stable filtrations]
+  home: A7/08-completion-artin-rees/02-acmp-topology
+  prerequisites: [adic-topology]
+  mathlib: Ideal.Filtration.Stable
+- id: adic-completion
+  term:
+    en: $I$-adic completion
+    vi: đầy đủ hóa $I$-adic
+  forms:
+    en: [$I$-adic completions, I-adic completion, I-adic completions, adic completion, adic completions]
+  home: A7/08-completion-artin-rees/03-acmp-completion
+  prerequisites: [adic-topology, inverse-limit]
+  mathlib: AdicCompletion
+- id: complete-local-ring
+  term:
+    en: complete local ring
+    vi: vành địa phương đầy đủ
+  forms:
+    en: [complete local rings]
+  home: A7/08-completion-artin-rees/03-acmp-completion
+  prerequisites: [adic-completion, local-ring]
+  mathlib: IsAdicComplete
+- id: rees-algebra
+  term:
+    en: Rees algebra
+    vi: đại số Rees
+  forms:
+    en: [Rees algebras]
+  home: A7/08-completion-artin-rees/04-acmp-artin-rees
+  prerequisites: [noetherian-ring, stable-filtration]
+  mathlib: reesAlgebra
+- id: artin-rees-lemma
+  term:
+    en: Artin-Rees lemma
+    vi: bổ đề Artin-Rees
+  home: A7/08-completion-artin-rees/04-acmp-artin-rees
+  prerequisites: [rees-algebra, noetherian-module]
+  mathlib: Ideal.exists_pow_inf_eq_pow_smul
+- id: krull-intersection-theorem
+  term:
+    en: Krull intersection theorem
+    vi: định lý giao Krull
+  home: A7/08-completion-artin-rees/07-acmp-krull-intersection
+  prerequisites: [artin-rees-lemma, nakayama-lemma]
+  mathlib: Ideal.iInf_pow_smul_eq_bot_of_le_jacobson
+
+# A7 Commutative Algebra, Chapter 9: Hilbert-Samuel functions and the dimension theorem.
+- id: graded-ring
+  term:
+    en: graded ring
+    vi: vành phân bậc
+  forms:
+    en: [graded rings]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [polynomial-ring]
+  mathlib: GradedRing
+- id: graded-module
+  term:
+    en: graded module
+    vi: môđun phân bậc
+  forms:
+    en: [graded modules]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [graded-ring]
+- id: homogeneous-ideal
+  term:
+    en: homogeneous ideal
+    vi: iđêan thuần nhất
+  forms:
+    en: [homogeneous ideals]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [graded-ring]
+  mathlib: Ideal.IsHomogeneous
+- id: associated-graded-ring
+  term:
+    en: associated graded ring
+    vi: vành phân bậc liên kết
+  forms:
+    en: [associated graded rings]
+  home: A7/09-hilbert-samuel/02-hsam-graded
+  prerequisites: [graded-ring]
+- id: hilbert-function
+  term:
+    en: Hilbert function
+    vi: hàm Hilbert
+  forms:
+    en: [Hilbert functions]
+  home: A7/09-hilbert-samuel/03-hsam-hilbert
+  prerequisites: [graded-module, module-length]
+- id: hilbert-series
+  term:
+    en: Hilbert series
+    vi: chuỗi Hilbert
+  forms:
+    en: [Hilbert-Poincaré series]
+  home: A7/09-hilbert-samuel/03-hsam-hilbert
+  prerequisites: [hilbert-function]
+- id: hilbert-polynomial
+  term:
+    en: Hilbert polynomial
+    vi: đa thức Hilbert
+  forms:
+    en: [Hilbert polynomials]
+  home: A7/09-hilbert-samuel/03-hsam-hilbert
+  prerequisites: [hilbert-function]
+  mathlib: Polynomial.hilbertPoly
+- id: ideal-of-definition
+  term:
+    en: ideal of definition
+    vi: iđêan định nghĩa
+  forms:
+    en: [ideals of definition]
+  home: A7/09-hilbert-samuel/04-hsam-samuel
+  prerequisites: [local-ring]
+- id: hilbert-samuel-function
+  term:
+    en: Hilbert-Samuel function
+    vi: hàm Hilbert-Samuel
+  forms:
+    en: [Hilbert-Samuel functions]
+  home: A7/09-hilbert-samuel/04-hsam-samuel
+  prerequisites: [ideal-of-definition, associated-graded-ring]
+- id: hilbert-samuel-polynomial
+  term:
+    en: Hilbert-Samuel polynomial
+    vi: đa thức Hilbert-Samuel
+  forms:
+    en: [Hilbert-Samuel polynomials]
+  home: A7/09-hilbert-samuel/04-hsam-samuel
+  prerequisites: [hilbert-samuel-function]
+- id: dimension-theorem-local
+  term:
+    en: dimension theorem for local rings
+    vi: định lý chiều cho vành địa phương
+  home: A7/09-hilbert-samuel/06-hsam-dimension
+  prerequisites: [hilbert-samuel-polynomial, krull-dimension]
+- id: system-of-parameters
+  term:
+    en: system of parameters
+    vi: hệ tham số
+  forms:
+    en: [systems of parameters]
+  home: A7/09-hilbert-samuel/07-hsam-parameters
+  prerequisites: [ideal-of-definition, dimension-theorem-local]
+- id: local-multiplicity
+  term:
+    en: multiplicity of a local ring
+    vi: bội của vành địa phương
+  forms:
+    en: [Hilbert-Samuel multiplicity]
+  home: A7/09-hilbert-samuel/08-hsam-multiplicity
+  prerequisites: [hilbert-samuel-polynomial, dimension-theorem-local]
+
+# A7 Commutative Algebra, Chapter 11: Regular local rings.
+- id: zariski-cotangent-space
+  term:
+    en: Zariski cotangent space
+    vi: không gian đối tiếp xúc Zariski
+  forms:
+    en: [Zariski cotangent spaces]
+    vi: [các không gian đối tiếp xúc Zariski]
+  home: A7/11-regular-local-rings/02-rlr-cotangent
+  prerequisites: [local-ring, maximal-ideal]
+  mathlib: IsLocalRing.CotangentSpace
+- id: embedding-dimension
+  term:
+    en: embedding dimension
+    vi: chiều nhúng
+  forms:
+    en: [embedding dimensions]
+  home: A7/11-regular-local-rings/02-rlr-cotangent
+  prerequisites: [zariski-cotangent-space, noetherian-ring]
+- id: regular-local-ring
+  term:
+    en: regular local ring
+    vi: vành địa phương chính quy
+  forms:
+    en: [regular local rings]
+    vi: [các vành địa phương chính quy]
+  home: A7/11-regular-local-rings/03-rlr-regular
+  prerequisites: [embedding-dimension, krull-dimension]
+  mathlib: IsRegularLocalRing
+- id: regular-system-of-parameters
+  term:
+    en: regular system of parameters
+    vi: hệ tham số chính quy
+  forms:
+    en: [regular systems of parameters]
+    vi: [các hệ tham số chính quy]
+  home: A7/11-regular-local-rings/06-rlr-parameters
+  prerequisites: [regular-local-ring]
+- id: jacobian-criterion
+  term:
+    en: Jacobian criterion
+    vi: tiêu chuẩn Jacobi
+  home: A7/11-regular-local-rings/07-rlr-jacobian
+  prerequisites: [regular-local-ring, rank-of-matrix, formal-derivative]
+- id: regular-ring
+  term:
+    en: regular ring
+    vi: vành chính quy
+  forms:
+    en: [regular rings]
+    vi: [các vành chính quy]
+  home: A7/11-regular-local-rings/08-rlr-regular-rings
+  prerequisites: [regular-local-ring, ring-localization]
+  mathlib: IsRegularRing
+
+# A7 Commutative Algebra, Chapter 12: Flatness.
+- id: flat-ring-homomorphism
+  term:
+    en: flat ring homomorphism
+    vi: đồng cấu vành phẳng
+  forms:
+    en: [flat ring homomorphisms, flat algebra, flat ring map, flat ring maps]
+    vi: [đại số phẳng]
+  home: A7/12-flatness/01-flt-opening
+  prerequisites: [flat-module, ring-homomorphism]
+  mathlib: RingHom.Flat
+- id: trivial-relation
+  term:
+    en: trivial relation
+    vi: hệ thức tầm thường
+  forms:
+    en: [trivial relations]
+  home: A7/12-flatness/03-flt-equational
+  prerequisites: [module]
+- id: equational-criterion
+  term:
+    en: equational criterion for flatness
+    vi: tiêu chuẩn phương trình cho tính phẳng
+  home: A7/12-flatness/03-flt-equational
+  prerequisites: [flat-module, trivial-relation]
+  mathlib: Module.Flat.iff_forall_isTrivialRelation
+- id: locally-free-module
+  term:
+    en: locally free module
+    vi: môđun tự do địa phương
+  forms:
+    en: [locally free modules]
+    vi: [các môđun tự do địa phương]
+  home: A7/12-flatness/04-flt-local
+  prerequisites: [free-module, localized-module]
+- id: faithfully-flat-module
+  term:
+    en: faithfully flat module
+    vi: môđun phẳng trung thành
+  forms:
+    en: [faithfully flat, faithfully flat modules]
+    vi: [phẳng trung thành]
+  home: A7/12-flatness/05-flt-faithful
+  prerequisites: [flat-module, maximal-ideal]
+  mathlib: Module.FaithfullyFlat
+
+# A7 Commutative Algebra, Chapter 13: Gröbner bases and Buchberger's algorithm.
+- id: monomial-order
+  term:
+    en: monomial order
+    vi: thứ tự đơn thức
+  forms:
+    en: [monomial orders, term order]
+    vi: [các thứ tự đơn thức]
+  home: A7/13-groebner-bases/02-grob-orders
+  prerequisites: [monomial-ideal]
+- id: leading-term
+  term:
+    en: leading term of a polynomial
+    vi: hạng tử cao nhất của đa thức
+  forms:
+    en: [leading terms of a polynomial]
+    vi: [các hạng tử cao nhất của đa thức]
+  home: A7/13-groebner-bases/02-grob-orders
+  prerequisites: [monomial-order]
+- id: initial-ideal
+  term:
+    en: initial ideal
+    vi: iđêan khởi đầu
+  forms:
+    en: [initial ideals]
+    vi: [các iđêan khởi đầu]
+  home: A7/13-groebner-bases/02-grob-orders
+  prerequisites: [leading-term, monomial-ideal]
+- id: multivariate-division
+  term:
+    en: division algorithm in several variables
+    vi: thuật toán chia nhiều biến
+  forms:
+    en: [division in several variables]
+    vi: [phép chia nhiều biến]
+  home: A7/13-groebner-bases/03-grob-division
+  prerequisites: [leading-term]
+- id: groebner-basis
+  term:
+    en: Gröbner basis
+    vi: cơ sở Gröbner
+  forms:
+    en: [Gröbner bases]
+    vi: [các cơ sở Gröbner]
+  home: A7/13-groebner-bases/04-grob-bases
+  prerequisites: [initial-ideal, noetherian-ring]
+- id: s-polynomial
+  term:
+    en: S-polynomial
+    vi: S-đa thức
+  forms:
+    en: [S-polynomials]
+    vi: [các S-đa thức]
+  home: A7/13-groebner-bases/05-grob-buchberger
+  prerequisites: [leading-term]
+- id: buchberger-criterion
+  term:
+    en: Buchberger's criterion
+    vi: tiêu chuẩn Buchberger
+  home: A7/13-groebner-bases/05-grob-buchberger
+  prerequisites: [groebner-basis, s-polynomial, multivariate-division]
+- id: buchberger-algorithm
+  term:
+    en: Buchberger's algorithm
+    vi: thuật toán Buchberger
+  home: A7/13-groebner-bases/05-grob-buchberger
+  prerequisites: [buchberger-criterion]
+- id: reduced-groebner-basis
+  term:
+    en: reduced Gröbner basis
+    vi: cơ sở Gröbner rút gọn
+  forms:
+    en: [reduced Gröbner bases]
+    vi: [các cơ sở Gröbner rút gọn]
+  home: A7/13-groebner-bases/05-grob-buchberger
+  prerequisites: [groebner-basis]
+- id: elimination-ideal
+  term:
+    en: elimination ideal
+    vi: iđêan khử
+  forms:
+    en: [elimination ideals]
+    vi: [các iđêan khử]
+  home: A7/13-groebner-bases/06-grob-elimination
+  prerequisites: [groebner-basis]
+- id: standard-monomial
+  term:
+    en: standard monomial
+    vi: đơn thức chuẩn
+  forms:
+    en: [standard monomials]
+    vi: [các đơn thức chuẩn]
+  home: A7/13-groebner-bases/07-grob-hilbert
+  prerequisites: [initial-ideal]
 
 # A9 Lie Algebras, Chapter 1: Lie algebras and examples.
 - id: lie-algebra-over-field
@@ -6339,28 +7036,1667 @@
 - id: abstract-jordan-decomposition
   term:
     en: abstract Jordan decomposition
+    vi: phân tích Jordan trừu tượng
   forms:
     en: [abstract Jordan decompositions]
+    vi: [các phân tích Jordan trừu tượng]
   home: A9/05-semisimple-weyl/02-ssla-jordan
   prerequisites: [semisimple-lie-algebra, jordan-chevalley-decomposition, lie-derivation]
 - id: semisimple-element-lie
   term:
     en: semisimple element of a Lie algebra
+    vi: phần tử nửa đơn của đại số Lie
   forms:
     en: [semisimple elements of a Lie algebra, ad-semisimple element, ad-semisimple elements]
+    vi: [phần tử nửa đơn, các phần tử nửa đơn, phần tử ad-nửa đơn]
   home: A9/05-semisimple-weyl/02-ssla-jordan
   prerequisites: [semisimple-lie-algebra, diagonalizable]
 - id: casimir-element
   term:
     en: Casimir element
+    vi: phần tử Casimir
   forms:
     en: [Casimir elements, Casimir operator, Casimir operators]
+    vi: [các phần tử Casimir, toán tử Casimir]
   home: A9/05-semisimple-weyl/04-ssla-casimir
   prerequisites: [invariant-bilinear-form, dual-basis, lie-module]
 - id: weyl-complete-reducibility
   term:
     en: Weyl's theorem on complete reducibility
+    vi: định lý Weyl về tính hoàn toàn khả quy
   forms:
     en: [Weyl's complete reducibility theorem]
+    vi: [định lý hoàn toàn khả quy của Weyl]
   home: A9/05-semisimple-weyl/05-ssla-weyl
   prerequisites: [semisimple-lie-algebra, semisimple-module, casimir-element]
+- id: toral-subalgebra
+  term:
+    en: toral subalgebra
+    vi: đại số con xuyến
+  forms:
+    en: [toral subalgebras, maximal toral subalgebra, maximal toral subalgebras]
+    vi: [các đại số con xuyến, đại số con xuyến tối đại, các đại số con xuyến tối đại]
+  home: A9/06-root-space-decomposition/02-rtsp-toral
+  prerequisites: [semisimple-element-lie]
+- id: weight-of-module
+  term:
+    en: weight of a module
+    vi: trọng của môđun
+  forms:
+    en: [weight of the module, weights of a module, weights of the module]
+    vi: [trọng của một môđun, các trọng của một môđun, các trọng của môđun]
+  home: A9/06-root-space-decomposition/03-rtsp-weights
+  prerequisites: [toral-subalgebra, lie-module, eigenvector]
+  mathlib: LieModule.Weight
+- id: weight-space
+  term:
+    en: weight space
+    vi: không gian trọng
+  forms:
+    en: [weight spaces]
+    vi: [các không gian trọng]
+  home: A9/06-root-space-decomposition/03-rtsp-weights
+  prerequisites: [weight-of-module]
+  mathlib: LieModule.weightSpace
+- id: cartan-subalgebra
+  term:
+    en: Cartan subalgebra
+    vi: đại số con Cartan
+  forms:
+    en: [Cartan subalgebras]
+    vi: [các đại số con Cartan]
+  home: A9/06-root-space-decomposition/04-rtsp-cartan
+  prerequisites: [nilpotent-lie-algebra, toral-subalgebra]
+  mathlib: LieSubalgebra.IsCartanSubalgebra
+- id: lie-algebra-root
+  term:
+    en: root of a Lie algebra
+    vi: nghiệm của đại số Lie
+  forms:
+    en: [root of the Lie algebra, roots of a Lie algebra, roots of the Lie algebra]
+    vi: [nghiệm của một đại số Lie, các nghiệm của một đại số Lie, các nghiệm của đại số Lie]
+  home: A9/06-root-space-decomposition/05-rtsp-decomposition
+  prerequisites: [weight-of-module, toral-subalgebra, semisimple-lie-algebra]
+- id: root-space
+  term:
+    en: root space
+    vi: không gian nghiệm
+  forms:
+    en: [root spaces]
+    vi: [các không gian nghiệm]
+  home: A9/06-root-space-decomposition/05-rtsp-decomposition
+  prerequisites: [lie-algebra-root, weight-space]
+  mathlib: LieAlgebra.rootSpace
+- id: root-space-decomposition
+  term:
+    en: root space decomposition
+    vi: phân tích không gian nghiệm
+  forms:
+    en: [root space decompositions]
+    vi: [các phân tích không gian nghiệm]
+  home: A9/06-root-space-decomposition/05-rtsp-decomposition
+  prerequisites: [root-space, killing-form]
+- id: coroot
+  term:
+    en: coroot
+    vi: đối nghiệm
+  forms:
+    en: [coroots]
+    vi: [các đối nghiệm]
+  home: A9/06-root-space-decomposition/06-rtsp-sl2
+  prerequisites: [lie-algebra-root, sl2-triple, killing-form]
+  mathlib: LieAlgebra.IsKilling.coroot
+- id: root-string
+  term:
+    en: root string
+    vi: dây nghiệm
+  forms:
+    en: [root strings]
+    vi: [các dây nghiệm]
+  home: A9/06-root-space-decomposition/07-rtsp-strings
+  prerequisites: [lie-algebra-root, coroot]
+- id: root-system
+  term:
+    en: root system
+    vi: hệ nghiệm
+  forms:
+    en: [root systems]
+    vi: [các hệ nghiệm]
+  home: A9/07-root-systems/02-rsys-axioms
+  prerequisites: [inner-product, householder-reflection]
+  mathlib: RootPairing.IsRootSystem
+- id: root-system-rank
+  term:
+    en: rank of a root system
+    vi: hạng của hệ nghiệm
+  forms:
+    en: [rank of the root system, ranks of root systems]
+    vi: [hạng của các hệ nghiệm, hạng của một hệ nghiệm]
+  home: A9/07-root-systems/02-rsys-axioms
+  prerequisites: [root-system, dimension]
+- id: dual-root-system
+  term:
+    en: dual root system
+    vi: hệ nghiệm đối ngẫu
+  forms:
+    en: [dual root systems, dual of a root system]
+    vi: [các hệ nghiệm đối ngẫu, đối ngẫu của một hệ nghiệm]
+  home: A9/07-root-systems/02-rsys-axioms
+  prerequisites: [root-system, coroot]
+  mathlib: RootPairing.flip
+- id: root-system-base
+  term:
+    en: base of a root system
+    vi: cơ sở của hệ nghiệm
+  forms:
+    en: [base of the root system, bases of a root system]
+    vi: [cơ sở nghiệm, các cơ sở nghiệm]
+  home: A9/07-root-systems/05-rsys-bases
+  prerequisites: [root-system, basis]
+  mathlib: RootPairing.Base
+- id: simple-root
+  term:
+    en: simple root
+    vi: nghiệm đơn
+  forms:
+    en: [simple roots]
+    vi: [các nghiệm đơn]
+  home: A9/07-root-systems/05-rsys-bases
+  prerequisites: [root-system-base]
+- id: positive-root
+  term:
+    en: positive root
+    vi: nghiệm dương
+  forms:
+    en: [positive roots, negative root, negative roots]
+    vi: [các nghiệm dương, nghiệm âm, các nghiệm âm]
+  home: A9/07-root-systems/05-rsys-bases
+  prerequisites: [root-system-base]
+  mathlib: RootPairing.Base.IsPos
+- id: weyl-chamber
+  term:
+    en: Weyl chamber
+    vi: buồng Weyl
+  forms:
+    en: [Weyl chambers, fundamental chamber]
+    vi: [các buồng Weyl, buồng cơ bản]
+  home: A9/07-root-systems/06-rsys-chambers
+  prerequisites: [root-system, root-system-base, equivalence-relation]
+- id: root-height
+  term:
+    en: height of a root
+    vi: chiều cao của nghiệm
+  forms:
+    en: [height of the root, heights of the roots]
+    vi: [chiều cao của các nghiệm, chiều cao của một nghiệm]
+  home: A9/07-root-systems/07-rsys-heights
+  prerequisites: [root-system-base, positive-root]
+  mathlib: RootPairing.Base.height
+- id: root-lattice
+  term:
+    en: root lattice
+    vi: dàn nghiệm
+  forms:
+    en: [root lattices]
+    vi: [các dàn nghiệm]
+  home: A9/07-root-systems/07-rsys-heights
+  prerequisites: [root-system-base]
+- id: irreducible-root-system
+  term:
+    en: irreducible root system
+    vi: hệ nghiệm bất khả quy
+  forms:
+    en: [irreducible root systems]
+    vi: [các hệ nghiệm bất khả quy]
+  home: A9/07-root-systems/08-rsys-irreducible
+  prerequisites: [root-system]
+  mathlib: RootPairing.IsIrreducible
+- id: weyl-group
+  term:
+    en: Weyl group
+    vi: nhóm Weyl
+  forms:
+    en: [Weyl groups]
+    vi: [các nhóm Weyl]
+  home: A9/08-weyl-group/02-wgrp-definition
+  prerequisites: [root-system]
+  mathlib: RootPairing.weylGroup
+- id: simple-reflection
+  term:
+    en: simple reflection
+    vi: phép phản xạ đơn
+  forms:
+    en: [simple reflections]
+    vi: [các phép phản xạ đơn]
+  home: A9/08-weyl-group/03-wgrp-simple
+  prerequisites: [weyl-group, root-system-base]
+- id: weyl-group-length
+  term:
+    en: length in the Weyl group
+    vi: độ dài trong nhóm Weyl
+  forms:
+    vi: [độ dài, các độ dài]
+  home: A9/08-weyl-group/04-wgrp-length
+  prerequisites: [simple-reflection]
+- id: longest-element
+  term:
+    en: longest element of the Weyl group
+    vi: phần tử dài nhất của nhóm Weyl
+  forms:
+    vi: [phần tử dài nhất, các phần tử dài nhất]
+  home: A9/08-weyl-group/06-wgrp-longest
+  prerequisites: [weyl-group-length]
+- id: root-system-coxeter-number
+  term:
+    en: Coxeter number of a root system
+    vi: số Coxeter của hệ nghiệm
+  forms:
+    vi: [số Coxeter, các số Coxeter, số Coxeter của một hệ nghiệm]
+  home: A9/08-weyl-group/08-wgrp-orders
+  prerequisites: [simple-reflection, irreducible-root-system]
+# A9 Lie Algebras, Chapter 9: Dynkin diagrams and the classification.
+- id: cartan-matrix
+  term:
+    en: Cartan matrix
+    vi: ma trận Cartan
+  forms:
+    en: [Cartan matrices, Cartan matrix of a root system]
+    vi: [các ma trận Cartan, ma trận Cartan của một hệ nghiệm]
+  home: A9/09-dynkin-classification/02-dynk-cartan-matrix
+  prerequisites: [root-system-base, simple-root]
+  mathlib: RootPairing.Base.cartanMatrix
+- id: coxeter-graph
+  term:
+    en: Coxeter graph
+    vi: đồ thị Coxeter
+  forms:
+    en: [Coxeter graphs]
+    vi: [các đồ thị Coxeter]
+  home: A9/09-dynkin-classification/03-dynk-diagrams
+  prerequisites: [cartan-matrix]
+- id: dynkin-diagram
+  term:
+    en: Dynkin diagram
+    vi: sơ đồ Dynkin
+  forms:
+    en: [Dynkin diagrams]
+    vi: [các sơ đồ Dynkin]
+  home: A9/09-dynkin-classification/03-dynk-diagrams
+  prerequisites: [cartan-matrix, coxeter-graph]
+- id: admissible-set
+  term:
+    en: admissible set
+    vi: tập chấp nhận được
+  forms:
+    en: [admissible sets, admissible sets of vectors]
+    vi: [các tập chấp nhận được, tập vectơ chấp nhận được]
+  home: A9/09-dynkin-classification/04-dynk-admissible
+  prerequisites: [coxeter-graph, inner-product]
+- id: highest-root
+  term:
+    en: highest root
+    vi: nghiệm cao nhất
+  forms:
+    en: [highest roots]
+    vi: [các nghiệm cao nhất]
+  home: A9/09-dynkin-classification/06-dynk-construction
+  prerequisites: [irreducible-root-system, root-height]
+- id: serre-relations
+  term:
+    en: Serre relations
+    vi: hệ thức Serre
+  forms:
+    en: [Serre relation]
+    vi: [các hệ thức Serre]
+  home: A9/09-dynkin-classification/07-dynk-isomorphism
+  prerequisites: [cartan-matrix, lie-algebra-over-field]
+- id: serre-theorem-lie
+  term:
+    en: Serre's theorem on generators and relations
+    vi: định lý Serre về phần tử sinh và hệ thức
+  forms:
+    en: [Serre's theorem on semisimple Lie algebras]
+    vi: [định lý Serre về các đại số Lie nửa đơn]
+  home: A9/09-dynkin-classification/07-dynk-isomorphism
+  prerequisites: [serre-relations, semisimple-lie-algebra]
+- id: exceptional-lie-algebra
+  term:
+    en: exceptional Lie algebra
+    vi: đại số Lie ngoại lệ
+  forms:
+    en: [exceptional Lie algebras]
+    vi: [các đại số Lie ngoại lệ]
+  home: A9/09-dynkin-classification/08-dynk-classification
+  prerequisites: [simple-lie-algebra, dynkin-diagram]
+- id: classification-simple-lie
+  term:
+    en: classification of simple Lie algebras
+    vi: phân loại các đại số Lie đơn
+  forms:
+    en: [classification of the simple Lie algebras]
+    vi: [phép phân loại các đại số Lie đơn]
+  home: A9/09-dynkin-classification/08-dynk-classification
+  prerequisites: [simple-lie-algebra, dynkin-diagram, serre-theorem-lie]
+# A9 Lie Algebras, Chapter 10: the universal enveloping algebra and the PBW theorem.
+- id: universal-enveloping-algebra
+  term:
+    en: universal enveloping algebra
+    vi: đại số bao phổ dụng
+  forms:
+    en: [universal enveloping algebras, enveloping algebra, enveloping algebras]
+    vi: [các đại số bao phổ dụng, đại số bao]
+  home: A9/10-enveloping-pbw/02-pbw-universal
+  prerequisites: [lie-algebra-over-field, tensor-algebra]
+  mathlib: UniversalEnvelopingAlgebra
+- id: filtered-algebra
+  term:
+    en: filtered algebra
+    vi: đại số lọc
+  forms:
+    en: [filtered algebras, filtration of an algebra]
+    vi: [các đại số lọc, lọc của một đại số]
+  home: A9/10-enveloping-pbw/03-pbw-filtrations
+  prerequisites: [algebra-over-ring]
+- id: associated-graded-algebra
+  term:
+    en: associated graded algebra
+    vi: đại số phân bậc liên kết
+  forms:
+    en: [associated graded algebras]
+    vi: [các đại số phân bậc liên kết]
+  home: A9/10-enveloping-pbw/03-pbw-filtrations
+  prerequisites: [filtered-algebra]
+- id: pbw-theorem
+  term:
+    en: Poincaré-Birkhoff-Witt theorem
+    vi: định lý Poincaré-Birkhoff-Witt
+  forms:
+    en: [PBW theorem]
+    vi: [định lý PBW]
+  home: A9/10-enveloping-pbw/04-pbw-theorem
+  prerequisites: [universal-enveloping-algebra, associated-graded-algebra, symmetric-algebra]
+- id: pbw-basis
+  term:
+    en: PBW basis
+    vi: cơ sở PBW
+  forms:
+    en: [PBW bases]
+    vi: [các cơ sở PBW]
+  home: A9/10-enveloping-pbw/04-pbw-theorem
+  prerequisites: [pbw-theorem]
+- id: free-lie-algebra
+  term:
+    en: free Lie algebra
+    vi: đại số Lie tự do
+  forms:
+    en: [free Lie algebras]
+    vi: [các đại số Lie tự do]
+  home: A9/10-enveloping-pbw/06-pbw-free
+  prerequisites: [lie-algebra-over-field, free-algebra]
+  mathlib: FreeLieAlgebra
+# A9 Lie Algebras, Chapter 11: highest weight modules.
+- id: weight-lattice
+  term:
+    en: weight lattice
+    vi: dàn trọng
+  forms:
+    en: [weight lattices]
+    vi: [các dàn trọng]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-of-module, coroot, root-lattice]
+- id: fundamental-weight
+  term:
+    en: fundamental weight
+    vi: trọng cơ bản
+  forms:
+    en: [fundamental weights]
+    vi: [các trọng cơ bản]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-lattice, root-system-base]
+- id: dominant-weight
+  term:
+    en: dominant weight
+    vi: trọng trội
+  forms:
+    en: [dominant weights, dominant integral weight, dominant integral weights]
+    vi: [các trọng trội]
+  home: A9/11-highest-weight-modules/02-hwm-weights
+  prerequisites: [weight-lattice, fundamental-weight, weyl-chamber]
+- id: highest-weight-vector
+  term:
+    en: highest weight vector
+    vi: vectơ trọng cao nhất
+  forms:
+    en: [highest weight vectors, maximal vector, maximal vectors]
+    vi: [các vectơ trọng cao nhất]
+  home: A9/11-highest-weight-modules/03-hwm-highest
+  prerequisites: [weight-space, root-space]
+- id: highest-weight-module
+  term:
+    en: highest weight module
+    vi: môđun trọng cao nhất
+  forms:
+    en: [highest weight modules]
+    vi: [các môđun trọng cao nhất]
+  home: A9/11-highest-weight-modules/03-hwm-highest
+  prerequisites: [highest-weight-vector, universal-enveloping-algebra]
+- id: verma-module
+  term:
+    en: Verma module
+    vi: môđun Verma
+  forms:
+    en: [Verma modules]
+    vi: [các môđun Verma]
+  home: A9/11-highest-weight-modules/04-hwm-verma
+  prerequisites: [highest-weight-module, extension-of-scalars, pbw-theorem]
+- id: kostant-partition-function
+  term:
+    en: Kostant partition function
+    vi: hàm phân hoạch Kostant
+  forms:
+    en: [Kostant partition functions]
+    vi: [các hàm phân hoạch Kostant]
+  home: A9/11-highest-weight-modules/04-hwm-verma
+  prerequisites: [lie-algebra-root, verma-module]
+- id: formal-character
+  term:
+    en: formal character
+    vi: đặc trưng hình thức
+  forms:
+    en: [formal characters]
+    vi: [các đặc trưng hình thức]
+  home: A9/12-weyl-character-formula/02-wchf-characters
+  prerequisites: [highest-weight-module]
+- id: weyl-vector
+  term:
+    en: Weyl vector
+    vi: vectơ Weyl
+  forms:
+    en: [Weyl vectors]
+    vi: [các vectơ Weyl]
+  home: A9/12-weyl-character-formula/03-wchf-denominator
+  prerequisites: [weight-lattice, weyl-group]
+- id: weyl-denominator
+  term:
+    en: Weyl denominator
+    vi: mẫu thức Weyl
+  forms:
+    en: [denominator identity]
+    vi: [đồng nhất thức mẫu thức]
+  home: A9/12-weyl-character-formula/03-wchf-denominator
+  prerequisites: [weyl-vector, formal-character]
+- id: infinitesimal-character
+  term:
+    en: infinitesimal character
+    vi: đặc trưng vô cùng bé
+  forms:
+    en: [infinitesimal characters]
+    vi: [các đặc trưng vô cùng bé]
+  home: A9/12-weyl-character-formula/04-wchf-infinitesimal
+  prerequisites: [verma-module]
+- id: harish-chandra-theorem
+  term:
+    en: "Harish-Chandra's theorem"
+    vi: định lý Harish-Chandra
+  home: A9/12-weyl-character-formula/04-wchf-infinitesimal
+  prerequisites: [infinitesimal-character, weyl-vector]
+- id: freudenthal-formula
+  term:
+    en: "Freudenthal's formula"
+    vi: công thức Freudenthal
+  forms:
+    en: [Freudenthal multiplicity formula]
+    vi: [công thức bội Freudenthal]
+  home: A9/12-weyl-character-formula/05-wchf-freudenthal
+  prerequisites: [weyl-vector, casimir-element]
+- id: weyl-character-formula
+  term:
+    en: Weyl character formula
+    vi: công thức đặc trưng Weyl
+  home: A9/12-weyl-character-formula/06-wchf-character-formula
+  prerequisites: [weyl-denominator, formal-character, verma-module]
+- id: weyl-dimension-formula
+  term:
+    en: Weyl dimension formula
+    vi: công thức số chiều Weyl
+  home: A9/12-weyl-character-formula/07-wchf-dimension
+  prerequisites: [weyl-character-formula]
+- id: cochain-complex
+  term:
+    en: cochain complex
+    vi: phức đối xích
+  forms:
+    en: [cochain complexes]
+    vi: [các phức đối xích]
+  home: A10/01-chain-complexes/02-chcx-complexes
+  prerequisites: [additive-category, chain-complex]
+  mathlib: CochainComplex
+- id: morphism-of-complexes
+  term:
+    en: morphism of complexes
+    vi: cấu xạ phức
+  forms:
+    en: [morphisms of complexes]
+    vi: [các cấu xạ phức]
+  home: A10/01-chain-complexes/02-chcx-complexes
+  prerequisites: [cochain-complex]
+- id: acyclic-complex
+  term:
+    en: acyclic complex
+    vi: phức acyclic
+  forms:
+    en: [acyclic complexes]
+  home: A10/01-chain-complexes/02-chcx-complexes
+  prerequisites: [cochain-complex, exact-sequence]
+  mathlib: HomologicalComplex.Acyclic
+- id: homotopy-of-complexes
+  term:
+    en: homotopy between morphisms of complexes
+    vi: đồng luân giữa các cấu xạ phức
+  forms:
+    en: [homotopies between morphisms of complexes]
+  home: A10/01-chain-complexes/04-chcx-homotopy
+  prerequisites: [morphism-of-complexes]
+  mathlib: Homotopy
+- id: homotopy-category-complexes
+  term:
+    en: homotopy category of complexes
+    vi: phạm trù đồng luân các phức
+  home: A10/01-chain-complexes/04-chcx-homotopy
+  prerequisites: [homotopy-of-complexes]
+  mathlib: HomotopyCategory
+- id: contractible-complex
+  term:
+    en: contractible complex
+    vi: phức co rút được
+  forms:
+    en: [contractible complexes]
+  home: A10/01-chain-complexes/04-chcx-homotopy
+  prerequisites: [homotopy-of-complexes]
+- id: quasi-isomorphism
+  term:
+    en: quasi-isomorphism
+    vi: tựa đẳng cấu
+  forms:
+    en: [quasi-isomorphisms, quasi-isomorphic]
+    vi: [các tựa đẳng cấu]
+  home: A10/01-chain-complexes/05-chcx-quasi-isomorphisms
+  prerequisites: [morphism-of-complexes, homology-of-complex]
+  mathlib: QuasiIso
+- id: shift-of-complex
+  term:
+    en: shift of a complex
+    vi: phép dịch chuyển phức
+  forms:
+    en: [shifts of complexes]
+  home: A10/01-chain-complexes/06-chcx-shift
+  prerequisites: [cochain-complex]
+  mathlib: CochainComplex.shiftFunctor
+- id: truncation-of-complex
+  term:
+    en: truncation of a complex
+    vi: phép cắt cụt phức
+  forms:
+    en: [truncations of complexes]
+  home: A10/01-chain-complexes/06-chcx-shift
+  prerequisites: [cochain-complex]
+- id: hom-complex
+  term:
+    en: Hom complex
+    vi: phức Hom
+  forms:
+    en: [Hom complexes]
+    vi: [các phức Hom]
+  home: A10/01-chain-complexes/07-chcx-hom-tensor
+  prerequisites: [homotopy-of-complexes, shift-of-complex]
+  mathlib: CochainComplex.HomComplex
+- id: tensor-product-of-complexes
+  term:
+    en: tensor product of complexes
+    vi: tích tensor của các phức
+  forms:
+    en: [tensor products of complexes]
+  home: A10/01-chain-complexes/07-chcx-hom-tensor
+  prerequisites: [cochain-complex, tensor-product-modules]
+- id: double-complex-commuting
+  term:
+    en: double complex
+    vi: phức kép
+  forms:
+    en: [double complexes]
+    vi: [các phức kép]
+  home: A10/01-chain-complexes/08-chcx-double
+  prerequisites: [cochain-complex]
+  mathlib: HomologicalComplex₂
+- id: total-complex
+  term:
+    en: total complex
+    vi: phức toàn phần
+  forms:
+    en: [total complexes]
+    vi: [các phức toàn phần]
+  home: A10/01-chain-complexes/08-chcx-double
+  prerequisites: [double-complex-commuting]
+  mathlib: HomologicalComplex₂.total
+- id: long-exact-cohomology-sequence
+  term:
+    en: long exact cohomology sequence
+    vi: dãy khớp dài đối đồng điều
+  forms:
+    en: [long exact cohomology sequences]
+    vi: [các dãy khớp dài đối đồng điều]
+  home: A10/02-long-exact-sequences/02-lexh-sequence
+  prerequisites: [cochain-complex, snake-lemma, exact-sequence]
+  mathlib: CategoryTheory.ShortComplex.ShortExact.δ
+- id: bockstein-homomorphism
+  term:
+    en: Bockstein homomorphism
+    vi: đồng cấu Bockstein
+  forms:
+    en: [Bockstein homomorphisms]
+    vi: [các đồng cấu Bockstein]
+  home: A10/02-long-exact-sequences/03-lexh-bockstein
+  prerequisites: [long-exact-cohomology-sequence]
+- id: cone-of-morphism
+  term:
+    en: cone of a morphism of complexes
+    vi: nón của một cấu xạ phức
+  forms:
+    en: [cone of a morphism, cones of morphisms of complexes]
+    vi: [nón của một cấu xạ]
+  home: A10/02-long-exact-sequences/04-lexh-cone
+  prerequisites: [morphism-of-complexes, shift-of-complex]
+  mathlib: CochainComplex.mappingCone
+- id: degreewise-split-sequence
+  term:
+    en: degreewise split sequence
+    vi: dãy chẻ ra theo từng bậc
+  forms:
+    en: [degreewise split sequences]
+    vi: [các dãy chẻ ra theo từng bậc]
+  home: A10/02-long-exact-sequences/05-lexh-ses-cone
+  prerequisites: [morphism-of-complexes, cone-of-morphism]
+- id: cylinder-of-morphism
+  term:
+    en: cylinder of a morphism of complexes
+    vi: trụ của một cấu xạ phức
+  forms:
+    en: [cylinder of a morphism, cylinders of morphisms of complexes]
+    vi: [trụ của một cấu xạ]
+  home: A10/02-long-exact-sequences/05-lexh-ses-cone
+  prerequisites: [cone-of-morphism, homotopy-of-complexes]
+- id: projective-object
+  term:
+    en: projective object
+    vi: vật xạ ảnh
+  forms:
+    en: [projective objects]
+    vi: [các vật xạ ảnh]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [abelian-category, projective-module]
+  mathlib: CategoryTheory.Projective
+- id: injective-object
+  term:
+    en: injective object
+    vi: vật nội xạ
+  forms:
+    en: [injective objects]
+    vi: [các vật nội xạ]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [abelian-category, injective-module]
+  mathlib: CategoryTheory.Injective
+- id: enough-injectives
+  term:
+    en: enough injectives
+    vi: đủ vật nội xạ
+  forms:
+    en: [enough projectives, enough injective objects]
+    vi: [đủ vật xạ ảnh]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [injective-object, projective-object]
+  mathlib: CategoryTheory.EnoughInjectives
+- id: injective-resolution
+  term:
+    en: injective resolution
+    vi: giải thức nội xạ
+  forms:
+    en: [injective resolutions]
+    vi: [các giải thức nội xạ]
+  home: A10/03-resolutions/02-resl-objects
+  prerequisites: [injective-object, quasi-isomorphism]
+  mathlib: CategoryTheory.InjectiveResolution
+- id: comparison-theorem-resolutions
+  term:
+    en: comparison theorem for resolutions
+    vi: định lý so sánh các giải thức
+  forms:
+    en: [comparison theorem]
+  home: A10/03-resolutions/03-resl-comparison
+  prerequisites: [injective-resolution, projective-resolution, homotopy-of-complexes]
+- id: horseshoe-lemma
+  term:
+    en: horseshoe lemma
+    vi: bổ đề móng ngựa
+  home: A10/03-resolutions/04-resl-horseshoe
+  prerequisites: [projective-resolution, injective-resolution]
+- id: grothendieck-category
+  term:
+    en: Grothendieck category
+    vi: phạm trù Grothendieck
+  forms:
+    en: [Grothendieck categories]
+    vi: [các phạm trù Grothendieck]
+  home: A10/03-resolutions/05-resl-enough-injectives
+  prerequisites: [abelian-category, enough-injectives]
+  mathlib: CategoryTheory.IsGrothendieckAbelian
+- id: schanuel-lemma
+  term:
+    en: "Schanuel's lemma"
+    vi: bổ đề Schanuel
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [projective-object]
+- id: syzygy-module
+  term:
+    en: syzygy module
+    vi: môđun syzygy
+  forms:
+    en: [syzygy modules, syzygy, syzygies]
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [projective-resolution]
+- id: projective-dimension
+  term:
+    en: projective dimension
+    vi: chiều xạ ảnh
+  forms:
+    en: [projective dimensions]
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [projective-object, projective-resolution]
+  mathlib: CategoryTheory.projectiveDimension
+- id: injective-dimension
+  term:
+    en: injective dimension
+    vi: chiều nội xạ
+  forms:
+    en: [injective dimensions]
+  home: A10/03-resolutions/07-resl-length
+  prerequisites: [injective-resolution]
+  mathlib: CategoryTheory.injectiveDimension
+- id: essential-extension
+  term:
+    en: essential extension
+    vi: mở rộng cốt yếu
+  forms:
+    en: [essential extensions]
+    vi: [các mở rộng cốt yếu]
+  home: A10/03-resolutions/08-resl-hulls
+  prerequisites: [submodule]
+- id: injective-hull
+  term:
+    en: injective hull
+    vi: bao nội xạ
+  forms:
+    en: [injective hulls]
+    vi: [các bao nội xạ]
+  home: A10/03-resolutions/08-resl-hulls
+  prerequisites: [essential-extension, injective-module]
+- id: tor-functor
+  term:
+    en: Tor functor
+    vi: hàm tử Tor
+  forms:
+    en: [Tor functors]
+    vi: [các hàm tử Tor]
+  home: A10/05-ext-tor/02-exto-tor
+  prerequisites: [derived-functor, tensor-product-modules, projective-resolution]
+  mathlib: CategoryTheory.Tor
+- id: balanced-functor
+  term:
+    en: balanced bifunctor
+    vi: song hàm tử cân bằng
+  forms:
+    en: [balanced bifunctors]
+    vi: [các song hàm tử cân bằng]
+  home: A10/05-ext-tor/02-exto-tor
+  prerequisites: [derived-functor, double-complex-commuting]
+- id: ext-functor
+  term:
+    en: Ext functor
+    vi: hàm tử Ext
+  forms:
+    en: [Ext functors]
+    vi: [các hàm tử Ext]
+  home: A10/05-ext-tor/03-exto-ext
+  prerequisites: [derived-functor, injective-resolution, hom-complex]
+  mathlib: CategoryTheory.Abelian.Ext
+- id: equivalence-of-extensions
+  term:
+    en: equivalence of module extensions
+    vi: tương đương của các mở rộng môđun
+  forms:
+    en: [equivalences of module extensions]
+    vi: [tương đương giữa các mở rộng môđun]
+  home: A10/05-ext-tor/04-exto-extensions
+  prerequisites: [module-extension]
+- id: baer-sum
+  term:
+    en: Baer sum
+    vi: tổng Baer
+  forms:
+    en: [Baer sums]
+    vi: [các tổng Baer]
+  home: A10/05-ext-tor/04-exto-extensions
+  prerequisites: [equivalence-of-extensions, ext-functor]
+- id: yoneda-extension
+  term:
+    en: Yoneda extension
+    vi: mở rộng Yoneda
+  forms:
+    en: [Yoneda extensions]
+    vi: [các mở rộng Yoneda]
+  home: A10/05-ext-tor/05-exto-yoneda
+  prerequisites: [equivalence-of-extensions, ext-functor]
+- id: yoneda-product
+  term:
+    en: Yoneda product
+    vi: tích Yoneda
+  forms:
+    en: [Yoneda products]
+    vi: [các tích Yoneda]
+  home: A10/05-ext-tor/05-exto-yoneda
+  prerequisites: [yoneda-extension, comparison-theorem-resolutions]
+- id: global-dimension
+  term:
+    en: global dimension
+    vi: chiều toàn cục
+  forms:
+    en: [global dimensions]
+    vi: [các chiều toàn cục]
+  home: A10/05-ext-tor/07-exto-global
+  prerequisites: [projective-dimension, injective-dimension, ext-functor]
+- id: graded-free-resolution
+  term:
+    en: graded free resolution
+    vi: giải thức tự do phân bậc
+  forms:
+    en: [graded free resolutions]
+    vi: [các giải thức tự do phân bậc]
+  home: A10/05-ext-tor/08-exto-hilbert
+  prerequisites: [projective-resolution, polynomial-ring]
+- id: hilbert-syzygy-theorem
+  term:
+    en: Hilbert's syzygy theorem
+    vi: định lý syzygy của Hilbert
+  forms:
+    en: [Hilbert's theorem on syzygies]
+    vi: [định lý syzygy Hilbert]
+  home: A10/05-ext-tor/08-exto-hilbert
+  prerequisites: [graded-free-resolution, tor-functor, koszul-complex]
+- id: kunneth-complexes
+  term:
+    en: Künneth theorem for complexes
+    vi: định lý Künneth cho phức
+  forms:
+    en: [Künneth theorems for complexes]
+    vi: [các định lý Künneth cho phức]
+  home: A10/05-ext-tor/09-exto-kunneth
+  prerequisites: [tor-functor, tensor-product-of-complexes, principal-ideal-domain]
+- id: universal-coefficients-complexes
+  term:
+    en: universal coefficient theorem for complexes
+    vi: định lý hệ số phổ dụng cho phức
+  forms:
+    en: [universal coefficient theorems for complexes]
+    vi: [các định lý hệ số phổ dụng cho phức]
+  home: A10/05-ext-tor/09-exto-kunneth
+  prerequisites: [kunneth-complexes, ext-functor]
+- id: derived-functor
+  term:
+    en: derived functor
+    vi: hàm tử dẫn xuất
+  forms:
+    en: [derived functors, right derived functor, right derived functors, left derived functor, left derived functors]
+    vi: [hàm tử dẫn xuất phải, hàm tử dẫn xuất trái]
+  home: A10/04-derived-functors/02-drvf-derived
+  prerequisites: [injective-resolution, projective-resolution, homotopy-of-complexes]
+  mathlib: CategoryTheory.Functor.rightDerived
+- id: delta-functor
+  term:
+    en: delta functor
+    vi: $\delta$-hàm tử
+  forms:
+    en: [delta functors, universal delta functor, universal delta functors]
+  home: A10/04-derived-functors/03-drvf-universal
+  prerequisites: [long-exact-cohomology-sequence, exact-sequence]
+- id: effaceable-functor
+  term:
+    en: effaceable functor
+    vi: hàm tử xóa được
+  forms:
+    en: [effaceable functors, effaceable]
+    vi: [các hàm tử xóa được]
+  home: A10/04-derived-functors/03-drvf-universal
+  prerequisites: [delta-functor]
+- id: acyclic-object
+  term:
+    en: acyclic object for a functor
+    vi: vật acyclic đối với một hàm tử
+  forms:
+    en: [acyclic objects for a functor]
+  home: A10/04-derived-functors/04-drvf-acyclic
+  prerequisites: [derived-functor]
+- id: dimension-shifting
+  term:
+    en: dimension shifting
+    vi: dịch chuyển số chiều
+  home: A10/04-derived-functors/04-drvf-acyclic
+  prerequisites: [acyclic-object]
+- id: derived-limit
+  term:
+    en: first derived functor of the limit
+    vi: hàm tử dẫn xuất thứ nhất của giới hạn
+  forms:
+    en: [derived limit]
+    vi: [giới hạn dẫn xuất]
+  home: A10/04-derived-functors/05-drvf-lim
+  prerequisites: [derived-functor, delta-functor]
+- id: mittag-leffler-condition
+  term:
+    en: Mittag-Leffler condition
+    vi: điều kiện Mittag-Leffler
+  home: A10/04-derived-functors/05-drvf-lim
+  prerequisites: [derived-limit]
+- id: milnor-exact-sequence
+  term:
+    en: Milnor exact sequence
+    vi: dãy khớp Milnor
+  home: A10/04-derived-functors/05-drvf-lim
+  prerequisites: [derived-limit, long-exact-cohomology-sequence]
+- id: sheaf-cohomology
+  term:
+    en: sheaf cohomology
+    vi: đối đồng điều của bó
+  forms:
+    vi: [đối đồng điều bó]
+  home: A10/04-derived-functors/06-drvf-sheaf
+  prerequisites: [derived-functor, sheaf]
+  mathlib: CategoryTheory.Sheaf.H
+- id: flasque-sheaf
+  term:
+    en: flasque sheaf
+    vi: bó nhão
+  forms:
+    en: [flasque sheaves, flasque]
+    vi: [các bó nhão, nhão]
+  home: A10/04-derived-functors/07-drvf-flasque
+  prerequisites: [sheaf-cohomology, acyclic-object]
+  mathlib: TopCat.Sheaf.IsFlasque
+- id: mayer-vietoris-sheaves
+  term:
+    en: Mayer-Vietoris sequence for sheaves
+    vi: dãy Mayer-Vietoris cho bó
+  home: A10/04-derived-functors/07-drvf-flasque
+  prerequisites: [flasque-sheaf, long-exact-cohomology-sequence]
+- id: invariants-coinvariants
+  term:
+    en: invariants and coinvariants
+    vi: nhóm bất biến và nhóm đối bất biến
+  forms:
+    en: [coinvariants]
+    vi: [nhóm đối bất biến]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [group-action, quotient-module]
+- id: group-cohomology
+  term:
+    en: group cohomology
+    vi: đối đồng điều của nhóm
+  forms:
+    en: [cohomology of a group, group homology, homology of a group]
+    vi: [đối đồng điều nhóm, đồng điều của nhóm, đồng điều nhóm]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [derived-functor, invariants-coinvariants]
+  mathlib: groupCohomology
+- id: bar-resolution
+  term:
+    en: bar resolution
+    vi: giải thức bar
+  forms:
+    en: [bar resolutions]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [group-cohomology, projective-resolution]
+  mathlib: Rep.barComplex
+- id: crossed-homomorphism
+  term:
+    en: crossed homomorphism
+    vi: đồng cấu chéo
+  forms:
+    en: [crossed homomorphisms, principal crossed homomorphism]
+    vi: [đồng cấu chéo chính]
+  home: A10/06-group-cohomology/02-grco-definition
+  prerequisites: [group-cohomology]
+- id: group-extension-abelian-kernel
+  term:
+    en: extension with abelian kernel
+    vi: mở rộng với hạt nhân abel
+  forms:
+    en: [extensions with abelian kernel]
+    vi: [các mở rộng với hạt nhân abel]
+  home: A10/06-group-cohomology/05-grco-h2
+  prerequisites: [group-extension, group-cohomology]
+- id: factor-set
+  term:
+    en: factor set
+    vi: hệ nhân tử
+  forms:
+    en: [factor sets]
+    vi: [các hệ nhân tử]
+  home: A10/06-group-cohomology/05-grco-h2
+  prerequisites: [group-extension-abelian-kernel]
+- id: restriction-group-cohomology
+  term:
+    en: restriction in group cohomology
+    vi: ánh xạ hạn chế trong đối đồng điều của nhóm
+  forms:
+    en: [restriction]
+    vi: [ánh xạ hạn chế, hạn chế]
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [group-cohomology]
+- id: coinduced-module
+  term:
+    en: coinduced module
+    vi: môđun đối cảm sinh
+  forms:
+    en: [coinduced modules]
+    vi: [các môđun đối cảm sinh]
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [group-cohomology]
+- id: shapiro-lemma
+  term:
+    en: Shapiro's lemma
+    vi: bổ đề Shapiro
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [coinduced-module, restriction-group-cohomology]
+  mathlib: groupCohomology.coindIso
+- id: corestriction
+  term:
+    en: corestriction
+    vi: ánh xạ đối hạn chế
+  forms:
+    vi: [đối hạn chế]
+  home: A10/06-group-cohomology/06-grco-subgroups
+  prerequisites: [restriction-group-cohomology]
+- id: cup-product-group-cohomology
+  term:
+    en: cup product in group cohomology
+    vi: tích cup trong đối đồng điều của nhóm
+  home: A10/06-group-cohomology/07-grco-cup
+  prerequisites: [group-cohomology, bar-resolution]
+- id: discrete-module
+  term:
+    en: discrete module over a profinite group
+    vi: môđun rời rạc trên một nhóm profinite
+  forms:
+    en: [discrete $G$-module, discrete module, discrete modules]
+    vi: [$G$-môđun rời rạc, môđun rời rạc]
+  home: A10/06-group-cohomology/07-grco-cup
+  prerequisites: [group-cohomology]
+- id: galois-cohomology
+  term:
+    en: Galois cohomology
+    vi: đối đồng điều Galois
+  home: A10/06-group-cohomology/08-grco-galois
+  prerequisites: [discrete-module]
+- id: crossed-product-algebra
+  term:
+    en: crossed product algebra
+    vi: đại số tích chéo
+  forms:
+    en: [crossed product algebras, crossed product, crossed products]
+    vi: [các đại số tích chéo, tích chéo]
+  home: A10/06-group-cohomology/09-grco-brauer
+  prerequisites: [factor-set, central-simple-algebra]
+- id: lie-algebra-cohomology
+  term:
+    en: Lie algebra cohomology
+    vi: đối đồng điều của đại số Lie
+  forms:
+    en: [cohomology of a Lie algebra, cohomology of Lie algebras]
+    vi: [đối đồng điều đại số Lie]
+  home: A10/07-lie-hochschild/03-lieh-complex
+  prerequisites: [ext-functor, exterior-power]
+- id: chevalley-eilenberg-complex
+  term:
+    en: Chevalley-Eilenberg complex
+    vi: phức Chevalley-Eilenberg
+  forms:
+    en: [Chevalley-Eilenberg complexes]
+    vi: [các phức Chevalley-Eilenberg]
+  home: A10/07-lie-hochschild/03-lieh-complex
+  prerequisites: [lie-algebra-cohomology, exterior-power, koszul-complex]
+- id: whitehead-lemmas
+  term:
+    en: "Whitehead's lemmas"
+    vi: các bổ đề Whitehead
+  forms:
+    en: [lemmas of Whitehead]
+    vi: [các bổ đề của Whitehead]
+  home: A10/07-lie-hochschild/05-lieh-whitehead
+  prerequisites: [lie-algebra-cohomology]
+- id: enveloping-algebra-associative
+  term:
+    en: enveloping algebra of an associative algebra
+    vi: đại số bao của một đại số kết hợp
+  forms:
+    en: [enveloping algebras of associative algebras]
+    vi: [đại số bao của đại số kết hợp]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [bimodule]
+- id: hochschild-cohomology
+  term:
+    en: Hochschild cohomology
+    vi: đối đồng điều Hochschild
+  forms:
+    en: [Hochschild complex]
+    vi: [phức Hochschild]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [enveloping-algebra-associative, ext-functor]
+- id: derivation-into-module
+  term:
+    en: derivation into a bimodule
+    vi: phép suy dẫn vào một song môđun
+  forms:
+    en: [derivations into a bimodule]
+    vi: [các phép suy dẫn vào một song môđun]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [bimodule, hochschild-cohomology]
+- id: separable-algebra
+  term:
+    en: separable algebra
+    vi: đại số tách được
+  forms:
+    en: [separable algebras]
+    vi: [các đại số tách được]
+  home: A10/07-lie-hochschild/06-lieh-hochschild
+  prerequisites: [enveloping-algebra-associative, hochschild-cohomology, semisimple-ring]
+- id: square-zero-extension
+  term:
+    en: square zero extension
+    vi: "mở rộng có bình phương bằng $0$"
+  forms:
+    en: [square zero extensions]
+    vi: ["các mở rộng có bình phương bằng $0$"]
+  home: A10/07-lie-hochschild/07-lieh-deformation
+  prerequisites: [hochschild-cohomology]
+- id: first-order-deformation
+  term:
+    en: first order deformation
+    vi: biến dạng cấp một
+  forms:
+    en: [first order deformations]
+    vi: [các biến dạng cấp một]
+  home: A10/07-lie-hochschild/07-lieh-deformation
+  prerequisites: [hochschild-cohomology]
+- id: obstruction-class
+  term:
+    en: obstruction class
+    vi: lớp cản trở
+  forms:
+    en: [obstruction classes]
+    vi: [các lớp cản trở]
+  home: A10/07-lie-hochschild/07-lieh-deformation
+  prerequisites: [first-order-deformation]
+- id: hochschild-homology
+  term:
+    en: Hochschild homology
+    vi: đồng điều Hochschild
+  forms:
+    en: [Hochschild homology groups]
+    vi: [các nhóm đồng điều Hochschild]
+  home: A10/07-lie-hochschild/08-lieh-forms
+  prerequisites: [tor-functor, enveloping-algebra-associative]
+- id: spectral-sequence
+  term:
+    en: spectral sequence
+    vi: dãy phổ
+  forms:
+    en: [spectral sequences]
+    vi: [các dãy phổ]
+  home: A10/08-spectral-sequences/02-spsq-pages
+  prerequisites: [cochain-complex, abelian-category]
+  mathlib: CategoryTheory.SpectralSequence
+- id: page-spectral-sequence
+  term:
+    en: page of a spectral sequence
+    vi: trang của một dãy phổ
+  forms:
+    en: [page, pages]
+    vi: [trang, các trang]
+  home: A10/08-spectral-sequences/02-spsq-pages
+  prerequisites: [spectral-sequence]
+- id: exact-couple
+  term:
+    en: exact couple
+    vi: cặp khớp
+  forms:
+    en: [exact couples]
+    vi: [các cặp khớp]
+  home: A10/08-spectral-sequences/03-spsq-couples
+  prerequisites: [spectral-sequence, exact-sequence]
+- id: convergence-spectral-sequence
+  term:
+    en: convergence of a spectral sequence
+    vi: sự hội tụ của một dãy phổ
+  forms:
+    en: [converges, convergence]
+    vi: [hội tụ, sự hội tụ]
+  home: A10/08-spectral-sequences/04-spsq-convergence
+  prerequisites: [page-spectral-sequence]
+- id: edge-morphism
+  term:
+    en: edge morphism
+    vi: cấu xạ cạnh
+  forms:
+    en: [edge morphisms]
+    vi: [các cấu xạ cạnh]
+  home: A10/08-spectral-sequences/04-spsq-convergence
+  prerequisites: [convergence-spectral-sequence]
+- id: five-term-exact-sequence
+  term:
+    en: five-term exact sequence
+    vi: dãy khớp năm số hạng
+  forms:
+    en: [five-term sequence]
+    vi: [dãy năm số hạng]
+  home: A10/08-spectral-sequences/05-spsq-five-term
+  prerequisites: [edge-morphism]
+- id: extension-problem
+  term:
+    en: extension problem
+    vi: bài toán mở rộng
+  home: A10/08-spectral-sequences/06-spsq-extension
+  prerequisites: [convergence-spectral-sequence, short-exact-sequence]
+- id: multiplicative-spectral-sequence
+  term:
+    en: multiplicative spectral sequence
+    vi: dãy phổ nhân tính
+  forms:
+    en: [multiplicative spectral sequences]
+    vi: [các dãy phổ nhân tính]
+  home: A10/08-spectral-sequences/06-spsq-extension
+  prerequisites: [spectral-sequence, graded-ring]
+- id: cartan-eilenberg-resolution
+  term:
+    en: Cartan-Eilenberg resolution
+    vi: giải thức Cartan-Eilenberg
+  forms:
+    en: [Cartan-Eilenberg resolutions]
+    vi: [các giải thức Cartan-Eilenberg]
+  home: A10/10-grothendieck-spectral-sequence/02-grss-cartan-eilenberg
+  prerequisites: [cochain-complex, injective-object]
+- id: hyperderived-functor
+  term:
+    en: hyperderived functor
+    vi: hàm tử siêu dẫn xuất
+  forms:
+    en: [hyperderived functors]
+    vi: [các hàm tử siêu dẫn xuất]
+  home: A10/10-grothendieck-spectral-sequence/02-grss-cartan-eilenberg
+  prerequisites: [derived-functor, quasi-isomorphism]
+- id: grothendieck-spectral-sequence
+  term:
+    en: Grothendieck spectral sequence
+    vi: dãy phổ Grothendieck
+  forms:
+    en: [Grothendieck spectral sequences]
+    vi: [các dãy phổ Grothendieck]
+  home: A10/10-grothendieck-spectral-sequence/03-grss-theorem
+  prerequisites: [hyperderived-functor, cartan-eilenberg-resolution, convergence-spectral-sequence]
+- id: lyndon-hochschild-serre-sequence
+  term:
+    en: Lyndon-Hochschild-Serre spectral sequence
+    vi: dãy phổ Lyndon-Hochschild-Serre
+  forms:
+    en: [Hochschild-Serre spectral sequence]
+    vi: [dãy phổ Hochschild-Serre]
+  home: A10/10-grothendieck-spectral-sequence/04-grss-normal-subgroup
+  prerequisites: [grothendieck-spectral-sequence, group-cohomology, normal-subgroup]
+- id: inflation-restriction-sequence
+  term:
+    en: inflation-restriction sequence
+    vi: dãy nâng và hạn chế
+  forms:
+    en: [inflation-restriction sequences]
+    vi: [các dãy nâng và hạn chế]
+  home: A10/10-grothendieck-spectral-sequence/04-grss-normal-subgroup
+  prerequisites: [lyndon-hochschild-serre-sequence, five-term-exact-sequence]
+  mathlib: groupCohomology.H1InfRes
+- id: transgression-map
+  term:
+    en: transgression
+    vi: ánh xạ vượt
+  forms:
+    en: [transgressions]
+    vi: [các ánh xạ vượt]
+  home: A10/10-grothendieck-spectral-sequence/04-grss-normal-subgroup
+  prerequisites: [page-spectral-sequence, edge-morphism]
+- id: hopf-formula
+  term:
+    en: "Hopf's formula"
+    vi: công thức Hopf
+  forms:
+    en: [Hopf formula]
+    vi: [công thức của Hopf]
+  home: A10/10-grothendieck-spectral-sequence/06-grss-hopf
+  prerequisites: [lyndon-hochschild-serre-sequence]
+- id: leray-spectral-sequence
+  term:
+    en: Leray spectral sequence
+    vi: dãy phổ Leray
+  forms:
+    en: [Leray spectral sequences]
+    vi: [các dãy phổ Leray]
+  home: A10/10-grothendieck-spectral-sequence/07-grss-leray
+  prerequisites: [grothendieck-spectral-sequence, sheaf-cohomology, direct-image-sheaf]
+- id: cech-complex-cover
+  term:
+    en: Čech complex of an open cover
+    vi: phức Čech của một phủ mở
+  forms:
+    en: [Čech complex, Čech complexes]
+    vi: [phức Čech, các phức Čech]
+  home: A10/10-grothendieck-spectral-sequence/07-grss-leray
+  prerequisites: [cochain-complex, open-cover, sheaf]
+  mathlib: CategoryTheory.cechComplexFunctor
+- id: cech-to-derived-spectral-sequence
+  term:
+    en: Čech-to-derived spectral sequence
+    vi: dãy phổ từ Čech đến hàm tử dẫn xuất
+  home: A10/10-grothendieck-spectral-sequence/07-grss-leray
+  prerequisites: [cech-complex-cover, sheaf-cohomology]
+- id: filtered-complex
+  term:
+    en: filtered complex
+    vi: phức có lọc
+  forms:
+    en: [filtered complexes]
+    vi: [các phức có lọc]
+  home: A10/09-double-filtered/02-dbcx-filtered
+  prerequisites: [spectral-sequence, exact-couple]
+- id: bounded-filtration
+  term:
+    en: bounded filtration
+    vi: bộ lọc bị chặn
+  forms:
+    en: [bounded filtrations]
+    vi: [các bộ lọc bị chặn]
+  home: A10/09-double-filtered/02-dbcx-filtered
+  prerequisites: [filtered-complex, convergence-spectral-sequence]
+- id: spectral-sequence-double-complex
+  term:
+    en: spectral sequences of a double complex
+    vi: các dãy phổ của một phức kép
+  forms:
+    en: [spectral sequence of a double complex]
+    vi: [dãy phổ của một phức kép]
+  home: A10/09-double-filtered/03-dbcx-double
+  prerequisites: [filtered-complex, double-complex-commuting, total-complex]
+- id: change-of-rings-spectral-sequence
+  term:
+    en: change of rings spectral sequence
+    vi: dãy phổ đổi vành
+  forms:
+    en: [change of rings spectral sequences]
+    vi: [các dãy phổ đổi vành]
+  home: A10/09-double-filtered/05-dbcx-change-rings
+  prerequisites: [spectral-sequence-double-complex, tor-functor, ext-functor]
+- id: kunneth-spectral-sequence
+  term:
+    en: Künneth spectral sequence
+    vi: dãy phổ Künneth
+  forms:
+    en: [spectral sequence of Künneth]
+    vi: [các dãy phổ Künneth]
+  home: A10/09-double-filtered/06-dbcx-kunneth
+  prerequisites: [spectral-sequence-double-complex, tor-functor, kunneth-complexes, flat-module]
+- id: derived-category
+  term:
+    en: derived category
+    vi: phạm trù dẫn xuất
+  forms:
+    en: [derived categories]
+    vi: [các phạm trù dẫn xuất]
+  home: A10/12-derived-categories/02-dcat-definition
+  prerequisites: [verdier-quotient, homotopy-category-complexes, quasi-isomorphism]
+  mathlib: DerivedCategory
+- id: roof-morphism
+  term:
+    en: roof
+    vi: mái
+  forms:
+    en: [roofs]
+    vi: [các mái]
+  home: A10/12-derived-categories/02-dcat-definition
+  prerequisites: [derived-category]
+- id: k-injective-complex
+  term:
+    en: K-injective complex
+    vi: phức K-nội xạ
+  forms:
+    en: [K-injective complexes, K-injective, K-projective complex, K-projective complexes, K-projective]
+    vi: [các phức K-nội xạ, phức K-xạ ảnh, các phức K-xạ ảnh]
+  home: A10/12-derived-categories/05-dcat-unbounded
+  prerequisites: [acyclic-complex, hom-complex]
+  mathlib: CochainComplex.IsKInjective
+- id: hereditary-ring
+  term:
+    en: hereditary ring
+    vi: vành di truyền
+  forms:
+    en: [hereditary rings, hereditary]
+    vi: [các vành di truyền]
+  home: A10/12-derived-categories/06-dcat-hereditary
+  prerequisites: [projective-module]
+- id: t-structure
+  term:
+    en: t-structure
+    vi: t-cấu trúc
+  forms:
+    en: [t-structures]
+    vi: [các t-cấu trúc]
+  home: A10/12-derived-categories/07-dcat-t-structures
+  prerequisites: [triangulated-category, truncation-of-complex]
+  mathlib: CategoryTheory.Triangulated.TStructure
+- id: heart-of-t-structure
+  term:
+    en: heart of a t-structure
+    vi: tim của t-cấu trúc
+  forms:
+    en: [hearts of t-structures]
+    vi: [tim của các t-cấu trúc]
+  home: A10/12-derived-categories/07-dcat-t-structures
+  prerequisites: [t-structure]
+- id: perfect-complex
+  term:
+    en: perfect complex
+    vi: phức hoàn hảo
+  forms:
+    en: [perfect complexes]
+    vi: [các phức hoàn hảo]
+  home: A10/12-derived-categories/08-dcat-perfect
+  prerequisites: [derived-category, projective-module, compact-object-triangulated]
+- id: triangulated-category
+  term:
+    en: triangulated category
+    vi: phạm trù tam giác
+  forms:
+    en: [triangulated categories]
+    vi: [các phạm trù tam giác]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [additive-category, shift-of-complex, homotopy-category-complexes]
+- id: distinguished-triangle
+  term:
+    en: distinguished triangle
+    vi: tam giác phân biệt
+  forms:
+    en: [distinguished triangles]
+    vi: [các tam giác phân biệt]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [triangulated-category, cone-of-morphism]
+- id: octahedral-axiom
+  term:
+    en: octahedral axiom
+    vi: tiên đề bát diện
+  forms:
+    en: [axiom of the octahedron]
+    vi: [tiên đề về bát diện]
+  home: A10/11-triangulated-categories/02-tria-axioms
+  prerequisites: [distinguished-triangle]
+- id: homological-functor
+  term:
+    en: homological functor
+    vi: hàm tử đồng điều
+  forms:
+    en: [homological functors]
+    vi: [các hàm tử đồng điều]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [distinguished-triangle, abelian-category]
+- id: triangulated-functor
+  term:
+    en: triangulated functor
+    vi: hàm tử tam giác
+  forms:
+    en: [triangulated functors]
+    vi: [các hàm tử tam giác]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [distinguished-triangle, additive-functor]
+- id: compact-object-triangulated
+  term:
+    en: compact object
+    vi: vật compact
+  forms:
+    en: [compact objects]
+    vi: [các vật compact]
+  home: A10/11-triangulated-categories/04-tria-homological
+  prerequisites: [triangulated-category, coproduct]
+- id: localization-of-category
+  term:
+    en: localization of a category
+    vi: địa phương hóa của một phạm trù
+  forms:
+    en: [localizations of categories]
+    vi: [địa phương hóa của các phạm trù]
+  home: A10/11-triangulated-categories/05-tria-fractions
+  prerequisites: [category, functor]
+- id: calculus-of-fractions
+  term:
+    en: calculus of fractions
+    vi: phép tính phân thức
+  forms:
+    en: [calculus of right fractions]
+    vi: [các phép tính phân thức]
+  home: A10/11-triangulated-categories/05-tria-fractions
+  prerequisites: [localization-of-category]
+- id: thick-subcategory
+  term:
+    en: thick subcategory
+    vi: phạm trù con dày
+  forms:
+    en: [thick subcategories]
+    vi: [các phạm trù con dày]
+  home: A10/11-triangulated-categories/06-tria-verdier
+  prerequisites: [triangulated-category, full-subcategory]
+- id: verdier-quotient
+  term:
+    en: Verdier quotient
+    vi: thương Verdier
+  forms:
+    en: [Verdier quotients, quotient of Verdier]
+    vi: [các thương Verdier]
+  home: A10/11-triangulated-categories/06-tria-verdier
+  prerequisites: [thick-subcategory, calculus-of-fractions]
+- id: homotopy-colimit-sequence
+  term:
+    en: homotopy colimit of a sequence
+    vi: đối giới hạn đồng luân của một dãy
+  forms:
+    en: [homotopy colimits of sequences, telescope of a sequence]
+    vi: [đối giới hạn đồng luân của các dãy]
+  home: A10/11-triangulated-categories/07-tria-limits
+  prerequisites: [distinguished-triangle, filtered-colimit]
+- id: total-derived-functor
+  term:
+    en: total derived functor
+    vi: hàm tử dẫn xuất toàn phần
+  forms:
+    en: [total derived functors]
+    vi: [các hàm tử dẫn xuất toàn phần]
+  home: A10/13-total-derived-functors/02-tdrf-universal
+  prerequisites: [derived-category, derived-functor, triangulated-functor, left-kan-extension]
+- id: adapted-class
+  term:
+    en: adapted class for a functor
+    vi: lớp tương thích với một hàm tử
+  forms:
+    en: [adapted class, adapted classes]
+    vi: [lớp tương thích, các lớp tương thích]
+  home: A10/13-total-derived-functors/02-tdrf-universal
+  prerequisites: [total-derived-functor, quasi-isomorphism]
+- id: derived-hom
+  term:
+    en: derived Hom
+    vi: Hom dẫn xuất
+  forms:
+    en: [derived Hom complex]
+    vi: [phức Hom dẫn xuất]
+  home: A10/13-total-derived-functors/04-tdrf-hom-tensor
+  prerequisites: [total-derived-functor, hom-complex, k-injective-complex]
+- id: derived-tensor-product
+  term:
+    en: derived tensor product
+    vi: tích tensor dẫn xuất
+  forms:
+    en: [derived tensor products]
+    vi: [các tích tensor dẫn xuất]
+  home: A10/13-total-derived-functors/04-tdrf-hom-tensor
+  prerequisites: [total-derived-functor, tensor-product-of-complexes]
+- id: projection-formula-derived
+  term:
+    en: projection formula in the derived category
+    vi: công thức chiếu trong phạm trù dẫn xuất
+  home: A10/13-total-derived-functors/05-tdrf-duality
+  prerequisites: [derived-tensor-product]
+- id: tilting-module
+  term:
+    en: tilting module
+    vi: môđun nghiêng
+  forms:
+    en: [tilting modules]
+    vi: [các môđun nghiêng]
+  home: A10/13-total-derived-functors/07-tdrf-tilting
+  prerequisites: [derived-hom, derived-tensor-product, endomorphism-ring]
+- id: derived-equivalence
+  term:
+    en: derived equivalence
+    vi: tương đương dẫn xuất
+  forms:
+    en: [derived equivalences, derived equivalent]
+    vi: [các tương đương dẫn xuất]
+  home: A10/13-total-derived-functors/07-tdrf-tilting
+  prerequisites: [derived-category, triangulated-functor, morita-equivalence]
+- id: tilting-complex
+  term:
+    en: tilting complex
+    vi: phức nghiêng
+  forms:
+    en: [tilting complexes]
+    vi: [các phức nghiêng]
+  home: A10/13-total-derived-functors/07-tdrf-tilting
+  prerequisites: [tilting-module, perfect-complex]
+- id: dg-enhancement
+  term:
+    en: dg enhancement
+    vi: nâng cấp dg
+  forms:
+    en: [dg enhancements]
+    vi: [các nâng cấp dg]
+  home: A10/13-total-derived-functors/08-tdrf-beyond
+  prerequisites: [triangulated-category, hom-complex]

@@ -1,7 +1,7 @@
 ---
 title: Các liên hợp như mở rộng Kan
 source: content/F6-category-theory/11-kan-extensions/04-kan-adjoints.md
-source_hash: "9579f697"
+source_hash: "a8225472"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ với đơn vị $\eta$ và đối đơn vị $\varepsilon$.
 
 ::: proof
 Cho $S \colon \mathcal{D} \to \mathcal{E}$ là một hàm tử, và cho $\alpha \colon A \Rightarrow S F$. Phép biến đổi $\beta$ với $\beta F \circ A \eta = \alpha$ là $\beta_Y = S(\varepsilon_Y) \circ \alpha_{G(Y)}$. Hai đẳng thức tam giác của @thm:adj-unit-counit chỉ ra rằng nó thỏa mãn @eq:kan-left và rằng nó là phép biến đổi duy nhất như vậy, và @exr:kan-prove-adjoints viết chi tiết điều này. Với $A = 1_{\mathcal{C}}$ đây là nửa thứ nhất của @eq:kan-adjoints. Nửa thứ hai là phát biểu đối ngẫu cho phép liên hợp $G^{\mathrm{op}} \dashv F^{\mathrm{op}}$.
+:::
+
+::: lean thm:kan-adjoints
 :::
 
 Một mở rộng Kan được mọi hàm tử $A$ bảo toàn, như trong định lý, được gọi là tuyệt đối. Một chiều đảo đúng cho nửa thứ hai của @eq:kan-adjoints. Một hàm tử $G \colon \mathcal{D} \to \mathcal{C}$ có liên hợp trái khi và chỉ khi $\operatorname{Ran}_G 1_{\mathcal{D}}$ tồn tại và $G$ bảo toàn nó, và khi đó liên hợp trái là $\operatorname{Ran}_G 1_{\mathcal{D}}$ [@maclane1998, Section X.7].
@@ -43,6 +46,9 @@ Cho $(L, \eta)$ là một mở rộng Kan trái của $F \colon \mathcal{C} \to 
 Cho $B$ là liên hợp phải của $A$, với đơn vị $\nu$ và đối đơn vị $\mu$. Với một hàm tử $S \colon \mathcal{D} \to \mathcal{E}'$, ta hợp thành ba song ánh: $\beta \mapsto B \beta \circ \nu L$ từ $A L \Rightarrow S$ tới $L \Rightarrow B S$, rồi @eq:kan-left cho $(L, \eta)$ tới $F \Rightarrow B S K$, rồi $\gamma \mapsto \mu S K \circ A \gamma$ tới $A F \Rightarrow S K$. Hợp thành này gửi $\beta$ tới
 $$ \mu S K \circ A B \beta K \circ A \nu L K \circ A \eta = \beta K \circ \mu A L K \circ A \nu L K \circ A \eta = \beta K \circ A \eta , $$
 theo tính tự nhiên của $\mu$ và đẳng thức tam giác $\mu A \circ A \nu = 1$. Vậy $\beta \mapsto \beta K \circ A \eta$ là một song ánh, đó chính là @eq:kan-left cho $(A L, A \eta)$.
+:::
+
+::: lean prop:kan-preserve
 :::
 
 Sau đây là ba ví dụ.

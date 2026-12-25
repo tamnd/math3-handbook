@@ -1,0 +1,5 @@
+title: Weak solutions and the Lax-Milgram theorem
+budget: 30
+concepts: [divergence-form-operator, uniformly-elliptic-operator, weak-solution-elliptic, transmission-condition, negative-sobolev-space, natural-boundary-condition, biharmonic-equation, finite-element-method]
+figures: [n11-ewk-opening, n11-ewk-ellipse, n11-ewk-interface, n11-ewk-dual, n11-ewk-fredholm, n11-ewk-neumann, n11-ewk-homogenization, n11-ewk-plate, n11-ewk-fem]
+sources: [evans2010, brezis2011, gilbargtrudinger2001, courant1943, laxmilgram1954, garding1953, cea1964, mathlib2026]

@@ -1,0 +1,12 @@
+key: totaro1996
+type: article
+authors: [Burt Totaro]
+title: Cohomology of semidirect product groups
+journal: Journal of Algebra
+volume: 182
+number: 2
+year: 1996
+pages: 469-475
+doi: 10.1006/jabr.1996.0181
+open: true
+note: Gives semidirect products with an abelian normal subgroup for which the spectral sequence of the normal subgroup has differentials that are not zero, and relates them to Steenrod operations.

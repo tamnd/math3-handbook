@@ -17,6 +17,9 @@ $$ q_n = a_n , \qquad q_i = x \, q_{i + 1} + a_i \quad (i = n - 1, \dots, 0) , $
 and returns $q_0 = p(x)$.
 :::
 
+::: lean def:flp-horner
+:::
+
 It needs $n$ multiplications and $n$ additions, against $2n$ multiplications for the sum of the terms with a running power $x^{i}$. A. Ostrowski proved in 1954 for $n \le 4$, and V. Pan in 1966 for every $n$, that no method with additions and multiplications needs fewer than $n$ multiplications for every polynomial [@knuth1997, Section 4.6.4].
 
 ::: example ex:flp-horner-hand (Horner's method by hand)
@@ -38,6 +41,9 @@ $$ \lvert \hat{q}_0 - p(x) \rvert \le \gamma_{2n} \sum_{i = 0}^{n} \lvert a_i \r
 Each step makes two roundings: $\hat{q}_i = \bigl( x \hat{q}_{i + 1} (1 + \epsilon_i) + a_i \bigr)(1 + \delta_i)$ with $\lvert \epsilon_i \rvert, \lvert \delta_i \rvert \le u$, and $\hat{q}_n = a_n$. Unroll the recurrence from $i = n - 1$ down to $0$:
 $$ \hat{q}_0 = \sum_{i = 0}^{n - 1} a_i x^{i} (1 + \delta_i) \prod_{j = 0}^{i - 1} (1 + \epsilon_j)(1 + \delta_j) + a_n x^{n} \prod_{j = 0}^{n - 1} (1 + \epsilon_j)(1 + \delta_j) . $$
 The coefficient $a_i$ with $i < n$ carries $2i + 1 \le 2n - 1$ factors, and $a_n$ carries $2n$ factors. By @lem:nla-gamma each product is $1 + \theta_i$ with $\lvert \theta_i \rvert \le \gamma_{2n}$. The forward bound follows by the triangle inequality.
+:::
+
+::: lean thm:flp-horner-backward
 :::
 
 So the computed value is exact for coefficients changed by at most $\gamma_{2n}$, or $\gamma_n$ with a fused multiply-add. The condition number of $p(x)$ under relative changes of the coefficients is

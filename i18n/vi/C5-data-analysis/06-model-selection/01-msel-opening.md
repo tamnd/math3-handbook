@@ -1,7 +1,7 @@
 ---
 title: "Mô hình khớp tốt nhất không phải là mô hình tốt nhất"
 source: content/C5-data-analysis/06-model-selection/01-msel-opening.md
-source_hash: "55944288"
+source_hash: "b98ddb5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,16 @@ Cho $(x_1, y_1), \dots, (x_n, y_n)$ là dữ liệu huấn luyện, và cho $\ha
 $$ \overline{\operatorname{err}} = \frac{1}{n} \sum_{i=1}^n \big(y_i - \hat f(x_i)\big)^2 . $$
 :::
 
+::: lean def:msel-training-error
+:::
+
 ::: definition def:msel-test-error (Sai số kiểm tra)
 Cho các cặp $(x_i, y_i)$ là các lần rút độc lập của một cặp ngẫu nhiên $(X, Y)$, và cho $(X^0, Y^0)$ là một lần rút mới, độc lập với chúng. Hàm đã khớp có **sai số kiểm tra** là
 $$ \operatorname{Err}_{\mathcal T} = E\big[(Y^0 - \hat f(X^0))^2 \mid \mathcal T\big] , $$ {#eq:msel-test-error}
 trong đó $\mathcal T$ là dữ liệu huấn luyện. Trung bình của nó theo các tập huấn luyện là sai số kiểm tra kỳ vọng $\operatorname{Err} = E\,\operatorname{Err}_{\mathcal T}$. Sai số kiểm tra còn được gọi là sai số tổng quát hóa.
+:::
+
+::: lean def:msel-test-error
 :::
 
 Một tập kiểm tra gồm $m$ cặp mới ước lượng $\operatorname{Err}_{\mathcal T}$ bằng sai số bình phương trung bình $\frac{1}{m}\sum_k (y^0_k - \hat f(x^0_k))^2$. Với một bộ phân loại, mất mát bằng $0$ cho một nhãn đúng và bằng $1$ cho một nhãn sai. Khi đó sai số kiểm tra là tỉ lệ phân loại sai trên dữ liệu mới, và số lỗi trên một tập kiểm tra gồm $m$ cặp ước lượng $m$ lần tỉ lệ đó. Chương 5 gọi số đếm này là số lỗi kiểm tra (@sec:clf-opening).

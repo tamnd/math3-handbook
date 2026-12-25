@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Polyak-Łojasiewicz"
 source: content/C4-optimization/12-nonconvex/02-ncvx-pl.md
-source_hash: "d71378d0"
+source_hash: "fa2b1113"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một hàm khả vi lồi mạnh với hằng số $\mu$ (@def:cvxf-strongly-con
 
 ## Một hàm không lồi
 
-::: proposition prop:ncvx-pl-example (Một hàm không lồi thỏa bất đẳng thức PL)
+::: proposition prop:ncvx-pl-example (Một hàm không lồi thỏa bất đẳng thức PL) {lean="none: cận PL cho hàm này cần một ước lượng cẩn thận các số hạng lượng giác, điều dài trong Lean"}
 Hàm $f(x) = x^2 + 3 \sin^2 x$ trên $\mathbb{R}$ là L-trơn với $L = 8$ và không lồi. Nó thỏa bất đẳng thức PL với hằng số $\mu = \frac{1}{32}$.
 :::
 
@@ -41,7 +41,7 @@ Gộp lại, $\frac12 f'(x)^2 \ge x^2/8 \ge f(x)/32$.
 Hằng số $\frac{1}{32}$ an toàn nhưng nhỏ. @fig:ncvx-pl vẽ tỉ số $f'(x)^2/(2f(x))$, mà giá trị nhỏ nhất của nó là hằng số tốt nhất. Giá trị đó xấp xỉ $0.1755$, tại $x = \pm 2.2017$, chính là giá trị mà @exr:gdes-pl-nonconvex đã tìm bằng tính toán số.
 
 ::: figure fig:ncvx-pl {fig=c4-ncvx-pl width=1}
-Một hàm không lồi thỏa bất đẳng thức PL. (a) Đồ thị của $f(x) = x^2 + 3 \sin^2 x$ trên $[-4, 4]$. Hàm $f''(x) = 2 + 6 \cos 2x$ âm gần $\pm \pi/2$, nơi đồ thị cong xuống, nhưng $0$ là điểm tới hạn duy nhất. (b) Tỉ số $f'(x)^2/(2f(x))$ trên trục logarit. Nó dần tới $8$ tại $0$ và có giá trị nhỏ nhất $0.1755$ tại $x = \pm 2.2017$. Bất đẳng thức PL với hằng số $\mu$ đúng khi và chỉ khi tỉ số này luôn ở trên $\mu$. Đường nét đứt là hằng số $\frac{1}{32}$ của @prop:ncvx-pl-example.
+Một hàm không lồi thỏa bất đẳng thức PL. (a) Đồ thị của $f(x) = x^2 + 3 \sin^2 x$ trên $[-4, 4]$. Hàm $f''(x) = 2 + 6 \cos 2x$ âm gần $\pm \pi/2$, nơi đồ thị cong xuống, nhưng $0$ là điểm tới hạn duy nhất. (b) Tỉ số $f'(x)^2/(2f(x))$ trên trục lôgarit. Nó dần tới $8$ tại $0$ và có giá trị nhỏ nhất $0.1755$ tại $x = \pm 2.2017$. Bất đẳng thức PL với hằng số $\mu$ đúng khi và chỉ khi tỉ số này luôn ở trên $\mu$. Đường nét đứt là hằng số $\frac{1}{32}$ của @prop:ncvx-pl-example.
 :::
 
 ## Tốc độ tuyến tính
@@ -56,7 +56,7 @@ Kế hoạch chứng minh như sau. @exr:ncvx-pl-linear-proof yêu cầu các ch
 
 1. Theo @eq:cvxf-sufficient-decrease, $f(x_{k+1}) \le f(x_k) - \frac{1}{2L} \lVert \nabla f(x_k) \rVert^2$. Bất đẳng thức PL chặn số hạng cuối bởi $-\frac{\mu}{L} (f(x_k) - f_{\inf})$. Trừ $f_{\inf}$ để được thừa số $1 - \mu/L$ cho một bước.
 2. Độ dài của một bước là $\lVert x_{k+1} - x_k \rVert = \lVert \nabla f(x_k) \rVert / L$. Theo cùng cận giảm đó, nó không vượt quá $\sqrt{2(f(x_k) - f_{\inf})/L}$, và theo phần 1 lượng này không vượt quá một hằng số nhân với $q^k$.
-3. Các độ dài lập thành một chuỗi hình học hội tụ, nên $(x_k)$ là một dãy Cauchy. Giới hạn $\bar x$ của nó có $f(\bar x) = f_{\inf}$ theo tính liên tục, và phần đuôi của chuỗi chặn $\lVert x_k - \bar x \rVert$.
+3. Các độ dài bị chặn bởi các số hạng của một chuỗi hình học hội tụ, nên $(x_k)$ là một dãy Cauchy. Giới hạn $\bar x$ của nó có $f(\bar x) = f_{\inf}$ theo tính liên tục, và phần đuôi của chuỗi chặn $\lVert x_k - \bar x \rVert$.
 
 Bước 1 là chứng minh của @thm:gdes-strong-rate với @eq:cvxf-pl thay cho tính lồi mạnh, như Polyak đã nhận xét năm 1963 [@polyak1963]. Bước 3 là mới, vì các điểm cực tiểu có thể lập thành một tập, và giới hạn phụ thuộc vào điểm xuất phát.
 
@@ -64,7 +64,7 @@ Bước 1 là chứng minh của @thm:gdes-strong-rate với @eq:cvxf-pl thay ch
 
 Bất đẳng thức PL đúng cho bài toán bình phương tối thiểu với ma trận có hạng bất kỳ, trong khi tính lồi mạnh cần hạng cột đầy đủ (@prop:gdes-least-squares-constants).
 
-::: proposition prop:ncvx-least-squares-pl (Bình phương tối thiểu thỏa bất đẳng thức PL)
+::: proposition prop:ncvx-least-squares-pl (Bình phương tối thiểu thỏa bất đẳng thức PL) {lean="none: các hằng số cần giá trị kỳ dị của ma trận, mà Mathlib không liên hệ với tính trơn hay bất đẳng thức PL"}
 Cho $A$ là một ma trận khác không cỡ $m \times n$ có hạng $r$ với các giá trị kỳ dị $\sigma_1 \ge \dots \ge \sigma_r > 0$, cho $b \in \mathbb{R}^m$, và cho $f(x) = \frac12 \lVert Ax - b \rVert^2$. Khi đó $f$ là L-trơn với $L = \sigma_1^2$, và nó thỏa bất đẳng thức PL với hằng số $\mu = \sigma_r^2$. Phương pháp hạ gradient với bước $1/\sigma_1^2$ có tốc độ @eq:ncvx-pl-linear với $\mu/L = (\sigma_r/\sigma_1)^2$.
 :::
 

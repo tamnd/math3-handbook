@@ -1,7 +1,7 @@
 ---
 title: Tính điều kiện
 source: content/C1-numerical-analysis/01-floating-point/05-flp-conditioning.md
-source_hash: "db187aa5"
+source_hash: "013a71ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \kappa_f(x) = \lim_{\varepsilon \to 0} \ \sup_{0 < \lvert \Delta x \rvert \le
 Với một bài toán có dữ liệu $x \in \mathbb{R}^n$ và kết quả $f(x) \in \mathbb{R}^m$, cùng công thức đó với chuẩn thay cho giá trị tuyệt đối định nghĩa $\kappa_f(x)$.
 :::
 
+::: lean def:flp-condition-number
+:::
+
 Đó là thừa số lớn nhất mà một thay đổi tương đối nhỏ của dữ liệu có thể tăng lên trong kết quả. Một bài toán có điều kiện tốt tại $x$ nếu $\kappa_f(x)$ nhỏ và có điều kiện xấu nếu nó lớn, so với độ chính xác: với $\kappa = 10^{8}$, độ chính xác kép để lại khoảng 8 chữ số đúng, còn độ chính xác đơn không để lại chữ số nào.
 
 ::: proposition prop:flp-kappa-derivative (Số điều kiện của một hàm khả vi)
@@ -27,6 +30,9 @@ $$ \kappa_f(x) = \Bigl\lvert \frac{x f'(x)}{f(x)} \Bigr\rvert . $$ {#eq:flp-kapp
 Viết $f(x + \Delta x) - f(x) = f'(x) \Delta x + r(\Delta x) \Delta x$ với $r(\Delta x) \to 0$ khi $\Delta x \to 0$. Khi đó thương trong @eq:flp-kappa là
 $$ \frac{\lvert f'(x) + r(\Delta x) \rvert \, \lvert \Delta x \rvert / \lvert f(x) \rvert}{\lvert \Delta x \rvert / \lvert x \rvert} = \Bigl\lvert \frac{x}{f(x)} \Bigr\rvert \, \lvert f'(x) + r(\Delta x) \rvert . $$
 Khi $\varepsilon \to 0$, cận trên đúng theo $0 < \lvert \Delta x \rvert \le \varepsilon \lvert x \rvert$ tiến tới $\lvert x f'(x)/f(x) \rvert$.
+:::
+
+::: lean prop:flp-kappa-derivative
 :::
 
 ::: example ex:flp-kappa-examples (Số điều kiện của các hàm đơn giản)

@@ -27,7 +27,7 @@ Let $W$ be a representation of $H$ and $V$ one of $G$. Show that $g \otimes (w \
 :::
 
 ::: exercise exr:indr-rank-reciprocity {level=2}
-Let $G$ act transitively on $X$ and on $Y$, with the permutation characters $\pi_X$ and $\pi_Y$, and let $H$ fix a point of $X$. Show that $\langle \pi_X, \pi_Y \rangle$ is the number of orbits of $G$ on $X \times Y$, and also the number of orbits of $H$ on $Y$. Compute it for $S_4$ on the points and on the edges.
+Let $G$ act transitively on $X$ and on $Y$, with the permutation characters $\pi_X$ and $\pi_Y$, and let $H$ be the stabilizer of a point of $X$. Show that $\langle \pi_X, \pi_Y \rangle$ is the number of orbits of $G$ on $X \times Y$, and also the number of orbits of $H$ on $Y$. Compute it for $S_4$ on the points and on the edges.
 :::
 
 ::: exercise exr:indr-dihedral {level=2}
@@ -58,6 +58,9 @@ example {k G V W : Type*} [Field k] [Group G] [AddCommGroup V] [Module k V]
     (ρ.tprod σ).character g = ρ.character g * σ.character g := by
   sorry
 ```
+:::
+
+::: lean exr:indr-lean-char-tensor
 :::
 
 ::: exercise exr:indr-doubly-transitive-commutant {level=3}

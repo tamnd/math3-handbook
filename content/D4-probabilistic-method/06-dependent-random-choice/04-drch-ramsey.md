@@ -8,11 +8,14 @@ D1 Chapter 14 defined the [[ramsey-number|Ramsey number]] $R(s, t)$ for complete
 Let $H$ be a graph. The **Ramsey number of a graph** $H$, written $r(H)$, is the least positive integer $N$ such that every coloring of the edges of $K_N$ in red and blue has a [[monochromatic|monochromatic]] copy of $H$. A monochromatic copy is a [[subgraph|subgraph]] of $K_N$, isomorphic to $H$, whose edges all have the same color.
 :::
 
+::: lean def:drch-graph-ramsey
+:::
+
 Let $H$ have $k$ vertices. Then $H$ is a subgraph of $K_k$, so $r(H) \le R(k, k)$, and $r(H)$ exists by @thm:ramsey-finite. Also $r(H) \ge k$, since $K_{k-1}$ has too few vertices. For the complete graph, $r(K_k) = R(k, k)$, and $R(k, k) > 2^{k/2}$ by @thm:erdos-lower-bound. So $r(H)$ can be exponential in the number of vertices of $H$.
 
 For sparse graphs the situation is different. Burr and Erdős [@burrerdos1975] conjectured that $r(H) \le c(\Delta) \, n$ for every graph $H$ with $n$ vertices and maximum degree $\Delta$, where $c(\Delta)$ depends only on $\Delta$. Chvátal, Rödl, Szemerédi and Trotter proved it, and some bipartite graphs need $c(\Delta) \ge 2^{c \Delta}$ for a constant $c > 0$ [@foxsudakov2011, Section 6]. For bipartite graphs, dependent random choice gives a bound of the form $2^{c \Delta} n$.
 
-::: theorem thm:drch-ramsey-bipartite (Bipartite graphs with bounded degree)
+::: theorem thm:drch-ramsey-bipartite (Bipartite graphs with bounded degree) {lean="none: rests on dependent random choice for colorings and an embedding; the proof is long"}
 Let $H$ be a bipartite graph with $n$ vertices and maximum degree $\Delta \ge 1$. Then
 $$ r(H) \le \Delta \, 2^{\Delta + 3} \, n \le 2^{2 \Delta + 3} \, n . $$
 :::
@@ -72,7 +75,7 @@ The [[hypercube-graph|hypercube]] $Q_d$ has the $2^d$ binary words of length $d$
 The cubes $Q_3$ and $Q_4$, with the words of even weight in the accent color and the words of odd weight in ink. (a) $Q_3$ has 8 vertices in parts of 4, and 12 edges. (b) $Q_4$ has 16 vertices in parts of 8, and 32 edges.
 :::
 
-::: corollary cor:drch-cube (Ramsey numbers of cubes)
+::: corollary cor:drch-cube (Ramsey numbers of cubes) {lean="none: rests on thm:drch-ramsey-bipartite"}
 For each $d \ge 1$,
 $$ r(Q_d) \le d \, 2^{2d + 3} . $$
 :::
@@ -83,7 +86,7 @@ The cube $Q_d$ is bipartite with $n = 2^d$ vertices and maximum degree $d$. By @
 
 For $Q_3$ the bound is $3 \cdot 2^9 = 1536$, and for $Q_4$ it is $4 \cdot 2^{11} = 8192$. The basic lemma gives $r(Q_d) \le 2^{3d}$ with $t = 3d/2$ random vertices [@foxsudakov2011, Theorem 3.4], and this is @exr:drch-cube-basic.
 
-The number of vertices of $Q_d$ is $2^d$, so $r(Q_d) \ge 2^d$. Burr and Erdős conjectured that $r(Q_d) \le c \, 2^d$ for a constant $c$, and this is open. The corollary gives $r(Q_d) \le 2^{2d + 3 + \log_2 d}$, so the exponent is about twice the conjectured one.
+The number of vertices of $Q_d$ is $2^d$, so $r(Q_d) \ge 2^d$. Burr and Erdős conjectured that $r(Q_d) \le c \, 2^d$ for a constant $c$. A preprint of OpenAI, dated September 23, 2026, claims a proof [@openai2026z]. It is not refereed at the time of writing, and this chapter does not use it. The corollary gives $r(Q_d) \le 2^{2d + 3 + \log_2 d}$, so the exponent is about twice the conjectured one.
 
 ::: check chk:drch-ramsey
 1. Why does $r(H) \ge \lvert V(H) \rvert$ hold for every graph $H$?

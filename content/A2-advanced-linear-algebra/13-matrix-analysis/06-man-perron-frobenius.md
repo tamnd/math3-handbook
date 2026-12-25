@@ -17,9 +17,12 @@ We call a square matrix $A \ge 0$ an **irreducible matrix** if for all $i$ and $
 We call a square matrix $A \ge 0$ a **primitive matrix** if $A^m > 0$ for some $m \ge 1$.
 :::
 
+::: lean def:man-primitive
+:::
+
 A primitive matrix is irreducible, since $A^m > 0$ gives a path of length $m$ between any two vertices. The converse fails. The cyclic shift $C = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ is irreducible, but its powers are $C$ and $I$, and they always have zeros. Its eigenvalues $1$ and $-1$ have the same size. For a stochastic matrix, primitive means regular in the sense of @def:regular-chain.
 
-::: lemma lem:man-irreducible-positive (A positive power)
+::: lemma lem:man-irreducible-positive (A positive power) {lean="none: the proof needs the paths of the graph of an irreducible matrix and a count of their lengths, and it is long"}
 If an $n \times n$ matrix $A \ge 0$ is irreducible, then $(I + A)^{n - 1} > 0$.
 :::
 
@@ -52,6 +55,9 @@ Let $B = (I + A)^{n - 1}$. Then $B > 0$ by @lem:man-irreducible-positive, and $B
 *Step 5: the primitive case.* Let $A^m > 0$, $Aw = \lambda w$, $w \ne 0$ and $|\lambda| = r$. Step 3 gives $A|w| \ge r|w|$, so $A|w| = r|w|$ by step 2, and $|w| = c x > 0$. Then $|A^m w| = r^m |w| = A^m |w|$. In row $i$ this says $|\sum_j (A^m)_{ij} w_j| = \sum_j (A^m)_{ij} |w_j|$, with every $(A^m)_{ij} > 0$. Equality in the triangle inequality forces all $w_j$ to have the same argument, so $w = e^{i\theta} |w|$. Then $\lambda w = e^{i\theta} A|w| = r w$, and $\lambda = r$.
 :::
 
+::: lean thm:man-perron-frobenius
+:::
+
 We call $r = \rho(A)$ the **Perron root** of $A$. The positive eigenvector $x$ with entries of sum $1$ is the Perron vector. Step 1 found $r$ as the maximum of $r(x)$, and the left vector $u$ of step 4 gives a matching upper bound.
 
 ::: corollary cor:man-collatz-wielandt (Collatz and Wielandt)
@@ -62,6 +68,9 @@ In particular $r$ lies between the least and the largest row sum of $A$.
 
 ::: proof
 Let $m$ and $M$ be the two bounds, so $mx \le Ax \le Mx$. Multiply by $u^{\mathsf T}$ with $u > 0$ as in step 4: $m \, u^{\mathsf T} x \le r \, u^{\mathsf T} x \le M \, u^{\mathsf T} x$. Divide by $u^{\mathsf T} x > 0$. For the row sums take $x = (1, \dots, 1)$.
+:::
+
+::: lean cor:man-collatz-wielandt
 :::
 
 @fig:man-perron-cone shows the geometry. A positive matrix maps the cone $Q$ of the vectors $x \ge 0$ into itself, and its powers pull the cone together onto the line of the Perron vector. Along the way the two bounds of @cor:man-collatz-wielandt close in on $r$.

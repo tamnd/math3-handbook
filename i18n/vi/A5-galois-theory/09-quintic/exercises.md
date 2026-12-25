@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/09-quintic/exercises.md
-source_hash: "21ba7f04"
+source_hash: "bc12955a"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ Mathlib chứng minh rằng $S_n$ không giải được với $n \ge 5$ trong b
 example (n : ℕ) (hn : 5 ≤ n) : ¬ Group.IsSolvable (Equiv.Perm (Fin n)) := by
   sorry
 ```
+:::
+
+::: lean exr:quin-lean-s5
 :::
 
 ::: exercise exr:quin-transitive-transposition {level=3}

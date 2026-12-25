@@ -1,7 +1,7 @@
 ---
 title: Rao-Blackwell và Lehmann-Scheffé
 source: content/P2-statistics/03-point-estimation/07-pest-rao-blackwell.md
-source_hash: "0f37936e"
+source_hash: "facbcd51"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ \operatorname{Var}_\theta \delta = E_\theta \operatorname{Var}_\theta(\delta 
 Vì $\delta$ và $\delta^*$ có cùng độ chệch, @thm:pest-bias-variance biến đẳng thức này của các phương sai thành đẳng thức của các sai số bình phương trung bình trong 2. Số hạng $\operatorname{Var}_\theta(\delta \mid T) = E_\theta\big( (\delta - \delta^*)^2 \mid T \big)$ không âm (@def:conditional-variance), nên bất đẳng thức đúng. Dấu bằng nghĩa là $E_\theta(\delta - \delta^*)^2 = 0$, nên $\delta = \delta^*$ với xác suất 1.
 :::
 
+::: lean thm:pest-rao-blackwell
+:::
+
 Đây là **định lý Rao-Blackwell**, theo tên C. R. Rao (1945) và David Blackwell (1947).
 
 ::: example ex:pest-poisson-rao-blackwell
@@ -53,6 +56,9 @@ Một thống kê $T$ là đầy đủ cho mô hình, hay là một **thống k�
 $$ E_\theta \phi(T) = 0 \ \text{ với mọi } \theta \in \Theta \quad \text{kéo theo} \quad P_\theta\big( \phi(T) = 0 \big) = 1 \ \text{ với mọi } \theta \in \Theta . $$
 :::
 
+::: lean def:pest-complete
+:::
+
 Vậy không hàm nào của $T$ khác 0 là một ước lượng không chệch của 0. Một cách tương đương, hai hàm của $T$ cùng không chệch cho một $g(\theta)$ trùng nhau với xác suất 1, vì hiệu của chúng không chệch cho 0.
 
 ::: example ex:pest-complete-cases
@@ -71,6 +77,9 @@ Cho $T$ là một thống kê đủ đầy đủ, và cho $\psi(T)$ là một ư
 
 ::: proof
 Cho $\delta$ là một ước lượng không chệch bất kỳ của $g(\theta)$ với phương sai hữu hạn, và cho $\delta^* = E(\delta \mid T)$, một hàm của $T$. Theo @thm:pest-rao-blackwell, $\delta^*$ không chệch và $\operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$. Cả $\delta^*$ và $\psi(T)$ đều là những hàm không chệch của $T$, nên $E_\theta\big( \delta^* - \psi(T) \big) = 0$ với mọi $\theta$. Tính đầy đủ cho $\delta^* = \psi(T)$ với xác suất 1. Do đó $\operatorname{Var}_\theta \psi(T) = \operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$ với mọi $\theta$. Nếu dấu bằng xảy ra với mọi $\theta$ thì phần 3 của @thm:pest-rao-blackwell cho $\delta = \delta^* = \psi(T)$ với xác suất 1.
+:::
+
+::: lean thm:pest-lehmann-scheffe
 :::
 
 Định lý [@lehmann1950] cho một công thức: tìm một thống kê đủ đầy đủ $T$, rồi giải $E_\theta \psi(T) = g(\theta)$, hoặc lấy điều kiện của một ước lượng không chệch bất kỳ theo $T$.

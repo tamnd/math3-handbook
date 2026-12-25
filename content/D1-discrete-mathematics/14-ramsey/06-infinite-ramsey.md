@@ -20,6 +20,9 @@ At step $i \ge 1$, the set $X_{i-1}$ is infinite. Let $v_i$ be its smallest elem
 Now take $i < j$. Then $v_j \in X_{j-1} \subseteq X_i$, so the edge $\{v_i, v_j\}$ has the color $c_i$. The color of an edge depends only on its earlier end. The sequence $c_1, c_2, \dots$ takes two values, so one value, say red, occurs for infinitely many $i$, again by @thm:pigeonhole-infinite. Let $H$ be the set of the $v_i$ with $c_i$ red. The $v_i$ are distinct, so $H$ is infinite. Each edge in $H$ has an earlier end $v_i$ with $c_i$ red, so the edge is red.
 :::
 
+::: lean prop:ramsey-infinite-pairs
+:::
+
 @fig:infinite-ramsey shows the first steps of the proof. Each chosen vertex keeps the side of the split that stays infinite, and it takes the color of that side.
 
 ::: figure fig:infinite-ramsey {fig=d1-infinite-ramsey width=0.95}

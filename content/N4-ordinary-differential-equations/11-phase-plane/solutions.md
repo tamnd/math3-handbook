@@ -164,7 +164,7 @@ which is $-d e (x - x^*)^2$.
 1. Let $\Gamma \subset D$ be a closed orbit. The closed disc $\lVert \mathbf{x} - \mathbf{c} \rVert \le r_1$ is connected and does not meet $\Gamma$, so it lies inside $\Gamma$ or outside it. The set $\lVert \mathbf{x} - \mathbf{c} \rVert \ge r_2$ is connected, unbounded and does not meet $\Gamma$, so it lies outside. If the disc also lay outside, the inside of $\Gamma$ would lie in $D$, and the proof of @thm:phpl-dulac on the inside of $\Gamma$ would give a contradiction. So the disc lies inside $\Gamma$.
 2. Let $\Gamma_1 \ne \Gamma_2$ be closed orbits in $D$. They are disjoint, and by part 1 both surround the hole, so they bound a ring $A \subset D$. Green's theorem on $A$ gives
 $$ \iint_A \operatorname{div}(B\mathbf{f}) \, dx \, dy = \pm \oint_{\Gamma_1} B (f \, dy - g \, dx) \pm \oint_{\Gamma_2} B (f \, dy - g \, dx) . $$
-Along an orbit $dx = f \, dt$ and $dy = g \, dt$, so $f \, dy - g \, dx = 0$ and the right side is $0$. The integrand on the left has one sign and does not vanish on the open set $A$, so the left side is not $0$, a contradiction.
+Along an orbit $dx = f \, dt$ and $dy = g \, dt$, so $f \, dy - g \, dx = 0$ and the right side is $0$. The integrand on the left is continuous, has one sign and is not identically $0$ on the open set $A$, so the left side is not $0$, a contradiction.
 3. A closed orbit in $r > 1/\sqrt2$ is compact, so it lies in a ring $1/\sqrt2 < r < r_2$. There $\operatorname{div} \mathbf{f} = 2 - 4r^2 < 0$, so $B = 1$ is a Dulac function, and by part 2 the ring has at most one closed orbit. The unit circle is one.
 :::
 

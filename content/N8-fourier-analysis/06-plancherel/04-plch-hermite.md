@@ -23,6 +23,9 @@ For $n \ge 0$, the $n$th **Hermite function** is
 $$ h_n(x) = H_n(\sqrt{2\pi} \, x) \, e^{-\pi x^2} . $$
 :::
 
+::: lean def:plch-hermite
+:::
+
 Each $h_n$ is a polynomial times a Gaussian, so it lies in $\mathcal{S}(\mathbb{R})$. With $y = \sqrt{2\pi} \, x$ we have $\pi x^2 = \frac{y^2}{2}$, so $h_n(x) = H_n(y) e^{-y^2/2}$, and $h_0(x) = e^{-\pi x^2}$.
 
 ## Orthogonality and the transform
@@ -36,7 +39,7 @@ $$ \lVert h_n \rVert_2^2 = 2^{n - 1/2} \, n! , \qquad e_n = \frac{h_n}{\lVert h_
 The eigenvector property comes from an operator that raises the index. For $g \in \mathcal{S}(\mathbb{R})$ let $C g(x) = x g(x) - \frac{1}{2\pi} g'(x)$. By the rules for derivatives and moments in @prop:ftr-derivative, the transform of $g'$ is $2\pi i \xi \hat g$, and the transform of $x g$ is $\frac{i}{2\pi} \hat g'$. Hence
 $$ \widehat{C g}(\xi) = \frac{i}{2\pi} \hat g'(\xi) - i \xi \hat g(\xi) = -i \, C \hat g(\xi) . $$ {#eq:plch-ladder}
 
-::: proposition prop:plch-hermite-transform (Transforms of Hermite functions)
+::: proposition prop:plch-hermite-transform (Transforms of Hermite functions) {lean="none: Mathlib has no Hermite functions"}
 For every $n \ge 0$, $\hat h_n = (-i)^n h_n$.
 :::
 
@@ -51,7 +54,7 @@ $$ \hat h_{n+1} = \sqrt{2\pi} \, \widehat{C h_n} = -i \sqrt{2\pi} \, C \hat h_n 
 The normalized Hermite functions $e_0, \dots, e_4$ on $[-3, 3]$. The function $e_n$ has $n$ zeros and the parity of $n$. At $0$ the even ones take the values $1.1892$, $-0.8409$ and $0.7282$.
 :::
 
-::: theorem thm:plch-hermite-basis (The Hermite basis)
+::: theorem thm:plch-hermite-basis (The Hermite basis) {lean="none: Mathlib has no Hermite functions and no Hermite basis of L2 of the line"}
 The functions $e_0, e_1, e_2, \dots$ form a [[complete-orthonormal-system|complete orthonormal system]] of $L^2(\mathbb{R})$.
 :::
 
@@ -63,7 +66,7 @@ $$ \int |f(x)| e^{-\pi x^2 + 2\pi |x \xi|} \, dx \le \lVert f \rVert_2 \Big( \in
 So dominated convergence allows us to integrate the series term by term, and $\hat \varphi(\xi) = \sum_k \frac{(-2\pi i \xi)^k}{k!} \int x^k \varphi(x) \, dx = 0$. The function $\varphi$ is integrable, so $\varphi = 0$ almost everywhere by @cor:ftr-injective. Hence $f = 0$ almost everywhere, and the system is complete by @def:hilb-complete-system.
 :::
 
-::: corollary cor:plch-eigenvalues (The transform is diagonal)
+::: corollary cor:plch-eigenvalues (The transform is diagonal) {lean="none: Mathlib has no Hermite basis and no spectral decomposition of the transform"}
 For $f \in L^2(\mathbb{R})$,
 $$ \mathcal{F} f = \sum_{n=0}^{\infty} (-i)^n \langle e_n, f \rangle \, e_n . $$
 The eigenvalues of $\mathcal{F}$ are $1, -i, -1, i$ (@fig:plch-eigenvalues). The eigenspace of $(-i)^k$ is the closed span of the $e_n$ with $n \equiv k \pmod 4$, and $L^2(\mathbb{R})$ is the orthogonal sum of the four eigenspaces. Moreover $\mathcal{F}^4 = I$, and $\mathcal{F}^2 f(x) = f(-x)$.

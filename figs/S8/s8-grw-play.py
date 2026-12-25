@@ -24,7 +24,12 @@ def ell(c, n, at, s=S):
     return count
 
 
-@figure("s8-grw-game", size=(FULL, 1.8))
+ALT_GRW_GAME = ("Left: three L shapes of square tiles, labelled step 1, step 2 and step 3. Each has a dark corner "
+                "tile with a light arm going up and a light arm going right, 1, 2 and 3 tiles long. Right: a card "
+                "that says Step 10: how many tiles?")
+
+
+@figure("s8-grw-game", size=(FULL, 1.8), alt=ALT_GRW_GAME)
 def game(c):
     kid(c)
     x = 0.0
@@ -39,7 +44,12 @@ def game(c):
     c.text((x + 1.3, 0.35), "how many tiles?", size="normalsize")
 
 
-@figure("s8-grw-practice", size=(FULL, 3.2))
+ALT_GRW_PRACTICE = ("(a) Steps 1 to 3: square frames of tiles round an empty hole. The hole is 1, then 2 by 2, then "
+                    "3 by 3 tiles, and the frame is one tile wide. (b) Steps 1 to 3: rows of 1, 2 and 3 houses of "
+                    "matchsticks, each a square with a triangle roof; neighbouring houses share a wall.")
+
+
+@figure("s8-grw-practice", size=(FULL, 3.2), alt=ALT_GRW_PRACTICE)
 def practice(c):
     kid(c)
     x, y = 0.4, 1.6

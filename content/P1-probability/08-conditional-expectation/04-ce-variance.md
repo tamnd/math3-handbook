@@ -20,6 +20,9 @@ $$ \operatorname{Var}(Y \mid X = x) = \mathbb{E}\big[(Y - g(x))^2 \mid X = x\big
 The conditional variance of $Y$ given $X$ is the random variable $\operatorname{Var}(Y \mid X) = v(X)$, where $v(x) = \operatorname{Var}(Y \mid X = x)$.
 :::
 
+::: lean def:conditional-variance
+:::
+
 The second form of $\operatorname{Var}(Y \mid X = x)$ is @prop:variance-formula for the probability $\mathbb{P}(\cdot \mid X = x)$. With @prop:ce-take-out, the random variable reads $\operatorname{Var}(Y \mid X) = \mathbb{E}\big[(Y - \mathbb{E}[Y \mid X])^2 \mid X\big] = \mathbb{E}[Y^2 \mid X] - \mathbb{E}[Y \mid X]^2$.
 
 ::: example ex:ce-variance-examples (Conditional variances)

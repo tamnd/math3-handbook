@@ -22,7 +22,7 @@ A thin ring of the same mass and radius has $I = mR^2$, since all of its mass is
 
 ## Spherical coordinates
 
-::: theorem thm:spherical-integral (Integrals in spherical coordinates)
+::: theorem thm:spherical-integral (Integrals in spherical coordinates) {lean="none: Mathlib has no spherical coordinates"}
 Let $0 \le a < b$, $0 \le \varphi_1 < \varphi_2 \le \pi$ and $\theta_1 < \theta_2 \le \theta_1 + 2\pi$, and let $E$ be the image of the box $D = [a, b] \times [\varphi_1, \varphi_2] \times [\theta_1, \theta_2]$ under the spherical map $\mathbf{S}$ (@def:spherical-map). Then for each function $f$ that is continuous on $E$,
 $$ \iiint_E f \, dV = \int_{\theta_1}^{\theta_2} \int_{\varphi_1}^{\varphi_2} \int_a^b f\big( \mathbf{S}(\rho, \varphi, \theta) \big) \, \rho^2 \sin\varphi \, d\rho \, d\varphi \, d\theta . $$ {#eq:cov-spherical}
 :::

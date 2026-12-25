@@ -1,7 +1,7 @@
 ---
 title: Phép dán
 source: content/G4-manifolds/06-vector-bundles/07-vbd-clutching.md
-source_hash: "58065c68"
+source_hash: "43ab70b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mặt cầu $S^2$ là hai đĩa dán với nhau dọc theo xích đạo. Một p
 
 Dùng các bản đồ chiếu nổi $\varphi_N$ trên $S^2 \setminus \{ N \}$ và $\varphi_S$ trên $S^2 \setminus \{ S \}$ của @eq:smf-stereographic. Phần giao $S^2 \setminus \{ N, S \}$ của chúng là một bản sao của $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ trong tọa độ $\mathbf{u} = \varphi_N(p)$, và xích đạo là đường tròn $\lVert \mathbf{u} \rVert = 1$, trên đó $\varphi_S = \varphi_N$ theo @eq:smf-inversion. Ta viết các điểm của $S^1$ dưới dạng $\mathbf{u} = (\cos\theta, \sin\theta)$.
 
-::: definition def:vbd-clutching (Hàm dán)
+::: definition def:vbd-clutching (Hàm dán) {lean="none: thư viện này chưa có các hàm dán"}
 Một **hàm dán** là một ánh xạ trơn $c \colon S^1 \to \mathrm{GL}(k, \mathbb{R})$. Phân thớ $E_c$ trên $S^2$ là phân thớ của @thm:vbd-cocycle ứng với phủ $S^2 \setminus \{ N \}$, $S^2 \setminus \{ S \}$ và hàm chuyển
 $$ g_{SN}(p) = c\Big( \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert} \Big) , \qquad \mathbf{u} = \varphi_N(p) \ne \mathbf{0} . $$ {#eq:vbd-clutching}
 Ngược lại, nếu $E$ là một phân thớ hạng $k$ trên $S^2$ với các tầm thường hóa địa phương trên $S^2 \setminus \{ N \}$ và $S^2 \setminus \{ S \}$, thì hàm dán của $E$ là hàm chuyển $g_{SN}$ của nó trên xích đạo.
@@ -32,7 +32,7 @@ Với một vòng $A \colon [0, 2\pi] \to \mathrm{GL}(2, \mathbb{R})$ có $A(0) 
 3. Một vòng hằng có số vòng quấn $0$.
 :::
 
-::: lemma lem:vbd-winding-homotopy (Biến dạng giữ nguyên số vòng quấn)
+::: lemma lem:vbd-winding-homotopy (Biến dạng giữ nguyên số vòng quấn) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $A_s(\theta)$, với $0 \le s \le 1$ và $0 \le \theta \le 2\pi$, là các ma trận $2 \times 2$ khả nghịch với $A_s(0) = A_s(2\pi)$, sao cho $A_s(\theta)$ và $\partial_\theta A_s(\theta)$ liên tục theo $(s, \theta)$. Khi đó $w(A_s)$ không phụ thuộc vào $s$.
 :::
 
@@ -42,7 +42,7 @@ $$ w(A_s) = \frac{1}{2\pi} \int_0^{2\pi} \frac{x \, \partial_\theta y - y \, \pa
 Hàm dưới dấu tích phân liên tục trên hình chữ nhật compact $[0, 1] \times [0, 2\pi]$, vì mẫu số không bao giờ bằng $0$. Do đó nó liên tục đều, và tích phân là một hàm liên tục theo $s$. Theo @thm:winding-integer, hàm này nhận giá trị nguyên. Một hàm liên tục từ $[0, 1]$ vào $\mathbb{Z}$ là hằng, theo định lý giá trị trung gian.
 :::
 
-::: proposition prop:vbd-clutching-degree (Hàm dán của TS^2 quay hai vòng)
+::: proposition prop:vbd-clutching-degree (Hàm dán của TS^2 quay hai vòng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Hàm dán @eq:vbd-ts2-clutching của $TS^2$ có số vòng quấn $2$ và định thức $-1$. Trên mỗi đường tròn $\lVert \mathbf{u} \rVert = r$, hàm chuyển $g_{SN}$ cũng có số vòng quấn $2$.
 :::
 
@@ -132,16 +132,16 @@ $$ A_s(\theta) = b\big( \varphi_S^{-1}((1 - s)\mathbf{u}) \big) \, a\big( \varph
 
 Lập luận này còn cho thấy nhiều hơn. Nếu một phân thớ trên $S^2$ với các tầm thường hóa trên hai chỏm là tầm thường, thì hàm dán của nó có thể biến dạng về một vòng hằng, và số vòng quấn của nó bằng $0$. Do đó $E_{R_m}$ không tầm thường khi $m \ne 0$. Người ta có thể chứng minh rằng các lớp đẳng cấu của các phân thớ có định hướng hạng $2$ trên $S^2$ tương ứng với các số nguyên, thông qua số vòng quấn của một hàm dán có định thức dương [@steenrod1951]. Nếu ta thay bản đồ $\varphi_S$ bằng cách hợp với phép phản xạ $(u^1, u^2) \mapsto (u^1, -u^2)$, thì hàm dán của $TS^2$ trở thành một vòng các phép quay với số vòng quấn $-2$ (@exr:vbd-clutching-ts2).
 
-## Phân thớ đường thẳng trên đường tròn
+## Phân thớ đường trên đường tròn
 
-Đường tròn là hai cung dán với nhau tại hai chỗ, và một phân thớ đường thẳng trên nó được xác định bởi hai dấu.
+Đường tròn là hai cung dán với nhau tại hai chỗ, và một phân thớ đường trên nó được xác định bởi hai dấu.
 
-::: theorem thm:vbd-line-bundles-circle (Phân thớ đường thẳng trên đường tròn)
-Mỗi phân thớ đường thẳng trơn trên $S^1$ đẳng cấu với mặt trụ $E_0$ hoặc với dải Möbius $E_1$, và không đẳng cấu với cả hai.
+::: theorem thm:vbd-line-bundles-circle (Phân thớ đường trên đường tròn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
+Mỗi phân thớ đường trơn trên $S^1$ đẳng cấu với mặt trụ $E_0$ hoặc với dải Möbius $E_1$, và không đẳng cấu với cả hai.
 :::
 
 ::: proof
-Cho $L$ là một phân thớ đường thẳng trên $S^1$. Mỗi điểm có một lân cận mà trên đó $L$ tầm thường. Cố định $\eta = 0.1$. Do tính compact, với $m \ge 3$ đủ lớn, $L$ tầm thường trên mỗi cung mở $I_j$ gồm các góc nằm giữa $(2\pi(j - 1) - \eta)/m$ và $(2\pi j + \eta)/m$, với $j = 1, \dots, m$. Khi đó $I_j$ chỉ giao với $I_{j-1}$ và $I_{j+1}$, với các chỉ số lấy theo modulo $m$, và mỗi phần giao $I_j \cap I_{j+1}$ là một cung ngắn, nên liên thông. Cố định các tầm thường hóa địa phương $\Phi_j$ trên $I_j$.
+Cho $L$ là một phân thớ đường trên $S^1$. Mỗi điểm có một lân cận mà trên đó $L$ tầm thường. Cố định $\eta = 0.1$. Do tính compact, với $m \ge 3$ đủ lớn, $L$ tầm thường trên mỗi cung mở $I_j$ gồm các góc nằm giữa $(2\pi(j - 1) - \eta)/m$ và $(2\pi j + \eta)/m$, với $j = 1, \dots, m$. Khi đó $I_j$ chỉ giao với $I_{j-1}$ và $I_{j+1}$, với các chỉ số lấy theo modulo $m$, và mỗi phần giao $I_j \cap I_{j+1}$ là một cung ngắn, nên liên thông. Cố định các tầm thường hóa địa phương $\Phi_j$ trên $I_j$.
 
 Hàm chuyển $g_{j, j+1}$ là một hàm liên tục trên cung liên thông $I_j \cap I_{j+1}$ và không triệt tiêu tại điểm nào, nên nó có một dấu không đổi $\epsilon_j$. Đặt $\epsilon(L) = \epsilon_1 \cdots \epsilon_m$. Mỗi tầm thường hóa khác trên $I_j$ có dạng $\lambda_j \Phi_j$, trong đó $\lambda_j$ không triệt tiêu tại điểm nào trên cung $I_j$, nên có dấu không đổi. Các hàm chuyển mới là $\lambda_j g_{j, j+1} / \lambda_{j+1}$. Mỗi $\lambda_j$ xuất hiện hai lần trong tích, nên $\epsilon(L)$ không phụ thuộc vào các tầm thường hóa. Một đẳng cấu $L \to L'$ chuyển các tầm thường hóa của $L'$ thành các tầm thường hóa của $L$ với cùng các hàm chuyển, nên $\epsilon(L) = \epsilon(L')$.
 
@@ -152,10 +152,10 @@ Với dải Möbius, lấy $\Phi_j$ từ @eq:vbd-mobius-chart với các góc c�
 Giả sử $\epsilon(L) = -1$. Phân thớ $\mathrm{Hom}(E_1, L)$ có các hàm chuyển $g^L_{j, j+1} / g^{E_1}_{j, j+1}$, theo @sec:vbd-constructions, với các dấu $\epsilon_j(L) \, \epsilon_j(E_1)$. Tích của chúng là $(-1)(-1) = 1$, nên $\mathrm{Hom}(E_1, L)$ tầm thường, và nó có một lát cắt $F$ không triệt tiêu tại điểm nào. Khi đó $F$ là một đồng cấu phân thớ $E_1 \to L$ là đẳng cấu trên mỗi thớ, nên là một đẳng cấu theo @lem:vbd-fibrewise-iso.
 :::
 
-Vậy tích dấu $\epsilon(L)$ là một bất biến đầy đủ của các phân thớ đường thẳng trên đường tròn. Tích tensor của các phân thớ đường thẳng nhân các tích dấu với nhau, vì các hàm chuyển nhân với nhau. Do đó ta lại có $E_1 \otimes E_1 \cong E_0$, và các phân thớ đường thẳng trên $S^1$ tạo thành một nhóm hai phần tử với phép toán $\otimes$.
+Vậy tích dấu $\epsilon(L)$ là một bất biến đầy đủ của các phân thớ đường trên đường tròn. Tích tensor của các phân thớ đường nhân các tích dấu với nhau, vì các hàm chuyển nhân với nhau. Do đó ta lại có $E_1 \otimes E_1 \cong E_0$, và các phân thớ đường trên $S^1$ tạo thành một nhóm hai phần tử với phép toán $\otimes$.
 
 ::: check chk:vbd-clutching
 1. Số vòng quấn của vòng $\theta \mapsto \operatorname{diag}(e^{\cos\theta}, 1) \, R_3(\theta)$ là bao nhiêu?
-2. Tìm $\epsilon(L)$ của phân thớ đường thẳng trên $S^1$ với phủ gồm ba cung và các dấu chuyển $\epsilon_1 = -1$, $\epsilon_2 = -1$, $\epsilon_3 = 1$. Đó là phân thớ nào?
+2. Tìm $\epsilon(L)$ của phân thớ đường trên $S^1$ với phủ gồm ba cung và các dấu chuyển $\epsilon_1 = -1$, $\epsilon_2 = -1$, $\epsilon_3 = 1$. Đó là phân thớ nào?
 3. Chứng minh rằng $w(R_m R_l) = m + l$ với các vòng phép quay.
 :::

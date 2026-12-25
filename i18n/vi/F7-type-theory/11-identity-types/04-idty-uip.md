@@ -1,7 +1,7 @@
 ---
 title: UIP và tiên đề K
 source: content/F7-type-theory/11-identity-types/04-idty-uip.md
-source_hash: "7d727c64"
+source_hash: "74a1dd12"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Mục 11.1 đã hỏi liệu hai chứng minh của cùng một đẳng thức c
 $$ \Pi x\,y{:}A.\,\Pi p\,q{:}\mathrm{Id}_A(x, y).\,\mathrm{Id}_{\mathrm{Id}_A(x, y)}(p, q). $$
 **Tiên đề K** cho $A$ là phát biểu rằng với mỗi $x : A$ và mỗi họ $C : \mathrm{Id}_A(x, x) \to \mathrm{Type}$,
 $$ C\,\mathrm{refl}_x \to \Pi p{:}\mathrm{Id}_A(x, x).\,C\,p. $$
+:::
+
+::: lean def:idty-uip
 :::
 
 Tiên đề K, do Streicher đưa ra, là một nguyên lý quy nạp cho các vòng: để chứng minh một tính chất của mọi vòng tại $x$, chỉ cần chứng minh nó cho $\mathrm{refl}_x$. Đó là quy tắc mà @fig:idty-j nói rằng J không cho, vì động cơ của K cố định cả hai đầu mút. UIP nói rằng kiểu đồng nhất của $A$ có nhiều nhất một phần tử sai khác một đường.
@@ -27,6 +30,9 @@ Giả sử K đúng. Cố định $x$, ta chứng minh $\Pi p{:}\mathrm{Id}_A(x,
 Giả sử UIP đúng, và cho $C$, $c : C\,\mathrm{refl}_x$ và $p : \mathrm{Id}_A(x, x)$. UIP cho một đường $u : \mathrm{Id}(\mathrm{refl}_x, p)$, và $\mathrm{transport}^C(u, c)$ là một hạng thức của $C\,p$. ∎
 :::
 
+::: lean thm:idty-k-uip
+:::
+
 Chứng minh của nửa thứ nhất dùng quy nạp đường theo $q$ và giữ cố định vòng $p$, và K làm phần việc mà J không làm được. Hedberg đã chứng minh rằng một kiểu có đẳng thức quyết định được thì thỏa mãn UIP, chỉ bằng các quy tắc của kiểu đồng nhất mà không thêm tiên đề nào [@hedberg1998]. Vậy `Nat` và `Bool` thỏa mãn UIP mà không cần tiên đề nào. Câu hỏi là về các kiểu khác, và đặc biệt là về một vũ trụ các kiểu.
 
 Nhân kiểm tra cho thấy chỗ vướng. Hãy thử chứng minh UIP cho các vòng bằng quy nạp đường có gốc, với động cơ $\lambda z\,q.\,\mathrm{Id}(q, \mathrm{refl}_x)$. Trong động cơ này, $q : \mathrm{Id}_A(x, z)$ và $\mathrm{refl}_x : \mathrm{Id}_A(x, x)$ có các kiểu khác nhau khi $z$ là một biến, nên động cơ không đúng kiểu. Lệnh `idty -laws` kết thúc bằng câu trả lời của nhân kiểm tra:
@@ -37,7 +43,7 @@ UIP by based path induction refused: in Id.rec.{1} α x (λ(z : α). λ(q : Id �
 
 Một chứng minh thất bại không phải là một chứng minh cho sự thất bại. Hofmann và Streicher đã đưa ra một chứng minh như vậy bằng một mô hình [@hofmann1998]. Một mô hình của một lý thuyết kiểu diễn giải mỗi kiểu như một đối tượng toán học và mỗi hạng thức như một phần tử của đối tượng đó, sao cho mọi quy tắc đều đúng. Một khẳng định sai trong một mô hình thì không có chứng minh nào bằng các quy tắc. **Mô hình grupoit** của họ diễn giải một kiểu như một grupoit, một hạng thức như một vật của grupoit đó, và $\mathrm{Id}_A(a, b)$ như tập các mũi tên từ $a$ tới $b$.
 
-::: theorem thm:idty-hofmann-streicher (Mô hình grupoit, theo Hofmann và Streicher)
+::: theorem thm:idty-hofmann-streicher (Mô hình grupoit, theo Hofmann và Streicher) {lean="none: Lean không định nghĩa mô hình groupoid của lý thuyết kiểu"}
 Lý thuyết kiểu Martin-Löf nội hàm, với các kiểu Π, các kiểu Σ, các kiểu đồng nhất và một vũ trụ, có một mô hình trong đó mỗi kiểu đóng là một grupoit và mỗi hạng thức đóng $a : A$ là một vật của grupoit đó. Các phần tử của $\mathrm{Id}_A(a, b)$ là các mũi tên từ $a$ tới $b$, với $\mathrm{refl}_a$ là mũi tên đồng nhất và J được định nghĩa bởi cấu trúc grupoit. Trong mô hình này có thể lấy vũ trụ là grupoit của các tập hợp và các song ánh, khi đó $\mathrm{Id}(\mathrm{Bool}, \mathrm{Bool})$ có hai phần tử khác nhau. Vậy UIP và tiên đề K không chứng minh được từ các quy tắc [@hofmann1998].
 :::
 
@@ -57,6 +63,9 @@ Trong Lean, hai chứng minh bất kỳ `p q : a = b` đều bằng nhau, nhờ 
 
 ::: proof
 `Eq` nằm trong `Prop`, và `proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂` là một định lý của Lean suy ra từ quy tắc tính không phân biệt chứng minh theo định nghĩa: hai hạng thức của cùng một mệnh đề thì bằng nhau theo định nghĩa. Vậy `p ≡ q`, và `rfl : p = p` có kiểu `p = q`. Với K, `p ≡ rfl`, nên `C p ≡ C rfl`, và `c : C rfl` có kiểu `C p` theo quy tắc chuyển đổi. ∎
+:::
+
+::: lean prop:idty-lean-uip
 :::
 
 Lean 4.36.0 chấp nhận cả hai hạng thức. Nó cũng chấp nhận `@Eq.rec α a (fun x _ => P x) c a h = c` bằng `rfl` với mỗi `c : P a` và `h : a = a`, một phép rút gọn của nhân kiểm tra coi mỗi `h` như vậy là `Eq.refl a`. @fig:idty-lean trong Mục 11.7 cho thấy điều này đặt `Eq` ở đâu.

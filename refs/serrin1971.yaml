@@ -1,0 +1,11 @@
+key: serrin1971
+type: article
+authors: [James Serrin]
+title: A symmetry problem in potential theory
+journal: Archive for Rational Mechanics and Analysis
+volume: 43
+year: 1971
+pages: 304-318
+doi: 10.1007/BF00250468
+open: false
+note: If the Poisson equation with right side -1 has a solution with zero values and constant normal derivative on the boundary, the domain is a ball. The first use of moving planes for differential equations.

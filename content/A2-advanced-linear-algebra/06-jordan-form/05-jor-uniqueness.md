@@ -16,6 +16,9 @@ and the number with size exactly $k$ is $r_{k-1}(\lambda) - 2 r_k(\lambda) + r_{
 The matrix $(J - \lambda I)^k$ is block diagonal, with the blocks $J_{k_j}(\mu_j - \lambda)^k$. Its rank is the sum of their ranks. If $\mu_j \neq \lambda$, the block is invertible, and its rank is $k_j$ for each $k$. If $\mu_j = \lambda$, the block is $N_{k_j}^k$, which sends $e_i$ to $e_{i-k}$ for $i > k$ and to $0$ for $i \leq k$. So its rank is $\max(k_j - k, 0)$. In the difference $r_{k-1}(\lambda) - r_k(\lambda)$, the invertible blocks cancel. A block with $\mu_j = \lambda$ adds $\max(k_j - k + 1, 0) - \max(k_j - k, 0)$, which is $1$ if $k_j \geq k$ and $0$ if not. This proves the first formula. The second is the first for $k$ minus the first for $k + 1$.
 :::
 
+::: lean thm:jor-uniqueness
+:::
+
 For a nilpotent $N$ the theorem says again what @prop:jor-dot-rows says: row $k$ of the dot diagram has $r_{k-1} - r_k$ dots. The rank sequence $r_0(\lambda), r_1(\lambda), \dots$ decreases, and it stops at $n - a_\lambda$, where $a_\lambda$ is the algebraic multiplicity of $\lambda$. Its differences decrease too, since the number of blocks of size at least $k$ decreases with $k$.
 
 ::: example ex:jor-uniqueness (The opening matrices)
@@ -24,7 +27,7 @@ For $N_1$ and $N_2$ of the chapter opening, the ranks of the powers are $4, 2, 0
 
 Since similar matrices have the same ranks, they have the same Jordan forms. The converse holds as well, because a matrix is similar to each of its Jordan forms. This answers the similarity question of the opening.
 
-::: theorem thm:jor-similarity (The similarity test)
+::: theorem thm:jor-similarity (The similarity test) {lean="none: the proof needs the Jordan form of both matrices and a bridge from ranks of matrices to ranks of operators, and it is long"}
 Let $A$ and $B$ be $n \times n$ matrices over $F$ whose characteristic polynomials split over $F$. The following are equivalent.
 
 1. $A$ and $B$ are similar.
@@ -70,7 +73,7 @@ $$ A \sim J_3(1) \oplus J_1(1) \oplus J_1(1) \oplus J_2(-3), \qquad m_A = (x - 1
 
 For nilpotent matrices, the theorem counts the similarity classes. A nilpotent $n \times n$ matrix has the one eigenvalue $0$, and its blocks have sizes $k_1 \geq k_2 \geq \dots$ with sum $n$: a [partition]{.idx} of $n$. Each partition occurs, as the sizes of a Jordan matrix, and different partitions give matrices that are not similar.
 
-::: corollary cor:jor-nilpotent-classes (Nilpotent classes and partitions)
+::: corollary cor:jor-nilpotent-classes (Nilpotent classes and partitions) {lean="none: Mathlib has the partitions of n, but not their link with the similarity classes of nilpotent matrices"}
 The similarity classes of nilpotent $n \times n$ matrices over a field $F$ correspond one to one to the partitions of $n$. Their number is $p(n)$, the number of partitions of $n$, and it does not depend on $F$.
 :::
 

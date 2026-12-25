@@ -1,7 +1,7 @@
 ---
 title: Tổng và tích
 source: content/C1-numerical-analysis/01-floating-point/03-flp-sums.md
-source_hash: "9d4dc29a"
+source_hash: "70906d1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \hat{s} = x_1 \prod_{k = 2}^{n} (1 + \delta_k) + \sum_{i = 2}^{n} x_i \prod_{
 Theo @lem:nla-gamma, một tích của $m$ thừa số như vậy là $1 + \theta$ với $\lvert \theta \rvert \le \gamma_m$, và điều này cho @eq:flp-sum-backward. Khi đó $\hat{s} - s = \sum_i x_i \theta_i$, và mỗi $\lvert \theta_i \rvert \le \gamma_{n - 1}$ vì $\gamma_m$ tăng theo $m$. Bất đẳng thức tam giác cho @eq:flp-sum-forward.
 :::
 
+::: lean thm:flp-recursive-sum
+:::
+
 Vậy tổng tính được là tổng chính xác của các số hạng đã bị thay đổi một lượng tương đối không quá $\gamma_{n - 1} \approx (n - 1) u$, một sai số ngược nhỏ theo cách nói của @sec:flp-stability. Cận @eq:flp-sum-forward là tương đối so với $\sum \lvert x_i \rvert$, không phải so với $\lvert s \rvert$. Với các số hạng cùng dấu, hai đại lượng này bằng nhau; nếu các số hạng triệt tiêu nhau, sai số tương đối có thể lớn.
 
 Dạng thứ hai của mô hình, $\hat{s}_k (1 + \eta_k) = \hat{s}_{k - 1} + x_k$, cho thấy ảnh hưởng của thứ tự. Lấy tổng $\hat{s}_k = \hat{s}_{k - 1} + x_k - \eta_k \hat{s}_k$ theo $k = 2, \dots, n$:
@@ -46,7 +49,7 @@ Các tổng riêng nhỏ cho một sai số nhỏ, nên các số hạng cùng d
 
 Trong phép cộng đệ quy, các số hạng đầu tiên đi qua gần $n$ lần làm tròn. Phép cộng theo cặp cộng các số hạng theo từng cặp, rồi cộng các tổng của các cặp theo từng cặp, như các vòng đấu của một giải đấu.
 
-::: proposition prop:flp-pairwise (Sai số của phép cộng theo cặp)
+::: proposition prop:flp-pairwise (Sai số của phép cộng theo cặp) {lean="none: chứng minh dài: quy nạp trên hai nửa của tổng trong mô hình chuẩn của thư viện này"}
 Cho $n \le 2^{r}$, và cho $\hat{s}$ là tổng của $x_1, \dots, x_n$ được tính bằng cách chia các số hạng thành hai nửa, cộng mỗi nửa theo cùng cách đó, và cộng hai kết quả. Nếu $ru < 1$ thì
 $$ \hat{s} = \sum_{i = 1}^{n} x_i (1 + \theta_i) , \quad \lvert \theta_i \rvert \le \gamma_r , \qquad \lvert \hat{s} - s \rvert \le \gamma_{r} \sum_{i = 1}^{n} \lvert x_i \rvert . $$ {#eq:flp-pairwise}
 :::
@@ -73,7 +76,7 @@ return SumPairwise(x[:m]) + SumPairwise(x[m:])
 
 Sai số làm tròn của một phép cộng có thể được tính chính xác. Một thuật toán của W. Kahan dùng điều này [@kahan1965].
 
-::: lemma lem:flp-two-sum (Sai số của một tổng thuộc hệ)
+::: lemma lem:flp-two-sum (Sai số của một tổng thuộc hệ) {lean="none: thư viện này chưa có phép làm tròn đến số gần nhất trong một hệ cơ số 2, và riêng mô hình chuẩn không suy ra được phát biểu này"}
 Cho $a$ và $b$ là các số của một hệ $F$ với $\beta = 2$, và giả sử $\operatorname{fl}(a + b)$ không bị tràn. Khi đó sai số $e = a + b - \operatorname{fl}(a + b)$ thuộc $F$, và $\lvert e \rvert \le \min(\lvert a \rvert, \lvert b \rvert)$.
 :::
 
@@ -108,7 +111,7 @@ return s
 
 Theo một kết quả của T. Dekker [@knuth1997, Section 4.2.2; @muller2018, Chapter 4], nếu $\lvert s \rvert \ge \lvert y \rvert$ thì dòng 4 và dòng 5 cho chính xác $c = t - (s + y)$: sai số của dòng 4, số này thuộc $F$ theo @lem:flp-two-sum.
 
-::: theorem thm:flp-kahan (Sai số của phép cộng có bù)
+::: theorem thm:flp-kahan (Sai số của phép cộng có bù) {lean="none: thư viện này chưa có phép làm tròn đến số gần nhất trong một hệ cơ số 2, và chứng minh của cận này dài"}
 Cho $\hat{s}$ là tổng của $x_1, \dots, x_n$ được tính bằng @alg:flp-kahan trong số học nhị phân với phép làm tròn đến số gần nhất. Khi đó
 $$ \lvert \hat{s} - s \rvert \le \bigl( 2u + O(nu^2) \bigr) \sum_{i = 1}^{n} \lvert x_i \rvert . $$ {#eq:flp-kahan}
 :::

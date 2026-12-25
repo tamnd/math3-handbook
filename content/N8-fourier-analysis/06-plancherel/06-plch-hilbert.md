@@ -9,7 +9,10 @@ For $f \in L^2(\mathbb{R})$, the **Hilbert transform** of $f$ is
 $$ H f = \mathcal{F}^{-1} \big( m \, \mathcal{F} f \big) , \qquad m(\xi) = -i \operatorname{sgn}(\xi) . $$
 :::
 
-::: theorem thm:plch-hilbert-unitary (The Hilbert transform on $L^2$)
+::: lean def:plch-hilbert
+:::
+
+::: theorem thm:plch-hilbert-unitary (The Hilbert transform on $L^2$) {lean="none: Mathlib has no Hilbert transform"}
 The Hilbert transform is a unitary operator of $L^2(\mathbb{R})$, with $H^2 = -I$ and $\langle H f, g \rangle = -\langle f, H g \rangle$. If $f$ is real, then $H f$ is real.
 :::
 
@@ -27,7 +30,7 @@ Here $P + i H P = \frac{i}{\pi (x + i)}$, which is holomorphic in the upper half
 
 Truncations of the kernel $\frac{1}{\pi y}$ give a formula for $H f$ in the variable $x$.
 
-::: proposition prop:plch-principal-value (The Hilbert transform as a principal value)
+::: proposition prop:plch-principal-value (The Hilbert transform as a principal value) {lean="none: Mathlib has no Hilbert transform and no principal value integrals"}
 For $f \in L^1(\mathbb{R}) \cap L^2(\mathbb{R})$ and $0 < \varepsilon < 1$, let
 $$ H_\varepsilon f(x) = \frac{1}{\pi} \int_{\varepsilon < |y| < 1/\varepsilon} \frac{f(x - y)}{y} \, dy . $$
 Then $\lVert H_\varepsilon f - H f \rVert_2 \to 0$ as $\varepsilon \to 0$. If $f$ is moreover continuously differentiable with compact support, then the limit $\lim_{\varepsilon \to 0} H_\varepsilon f(x)$ exists for every $x$, and it equals $H f(x)$ for almost every $x$.

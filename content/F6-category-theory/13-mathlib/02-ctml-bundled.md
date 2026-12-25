@@ -23,6 +23,9 @@ The square brackets around `str` make the group structure an instance, so Lean f
 Let a class of structures on types be given, such as groups, rings or topological spaces, with its homomorphisms. A **bundled category** for the class has as objects the structures that pack a type with an instance of the class, and as morphisms the structures that wrap one homomorphism of the class.
 :::
 
+::: lean def:ctml-bundled
+:::
+
 The type `GrpCat.{u}` lives in `Type (u + 1)` and its morphisms in `Type u`, so `GrpCat` is a large category, like `Type u`. Mathlib also has a general structure `Bundled c`, with a type `α` and an instance `str : c α`, for any class `c`. The categories of this section repeat that pattern, each with a structure of its own. @fig:ctml-bundled draws an object and a morphism of `GrpCat`.
 
 ::: figure fig:ctml-bundled {fig=f6-ctml-bundled width=0.95}

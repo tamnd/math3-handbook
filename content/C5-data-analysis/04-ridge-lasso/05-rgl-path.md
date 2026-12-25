@@ -8,6 +8,9 @@ As $\lambda$ falls from a large value to 0, the lasso moves from $b = 0$ to leas
 Suppose that @eq:rgl-lasso has a unique minimizer $\hat\beta_\lambda$ for every $\lambda > 0$. The **regularization path** of the lasso, or the lasso path, is the map $\lambda \mapsto \hat\beta_\lambda$ on $(0, \infty)$.
 :::
 
+::: lean def:rgl-path
+:::
+
 ## The start and the fit
 
 ::: proposition prop:rgl-lambda-max (The largest useful weight)
@@ -17,6 +20,9 @@ $$ \lambda \ge \lambda_{\max} = \frac{1}{n} \lVert X^{\mathsf T} y \rVert_\infty
 
 ::: proof
 At $\hat b = 0$ the residual is $y$, and every coefficient is 0. So @eq:rgl-kkt asks for $\lvert x_j^{\mathsf T} y \rvert / n \le \lambda$ for each $j$, which is @eq:rgl-lambda-max. This is @prop:prox-lasso-zero after the scaling of @eq:rgl-lasso.
+:::
+
+::: lean prop:rgl-lambda-max
 :::
 
 For standardized columns, $x_j^{\mathsf T} y / n$ is the covariance of the measurement $j$ with the quality. On the wines $\lambda_{\max} = 0.394$, the covariance of alcohol. Volatile acidity follows with $-0.318$.
@@ -31,6 +37,9 @@ Let $\lambda > 0$. All minimizers of @eq:rgl-lasso have the same fitted values $
 Let $\hat b$ and $\tilde b$ be minimizers with the least value $m$, and suppose that $X\hat b \ne X\tilde b$. The function $u \mapsto \lVert y - u \rVert^2$ is strictly convex, and $\lVert \cdot \rVert_1$ is convex. So at the midpoint $c = (\hat b + \tilde b)/2$,
 $$ F(c) < \frac12 F(\hat b) + \frac12 F(\tilde b) = m , $$
 which is impossible. So $X\hat b = X\tilde b$, the two quadratic parts are equal, and the equality $F(\hat b) = F(\tilde b)$ gives $\lVert \hat b \rVert_1 = \lVert \tilde b \rVert_1$. The residual is the same, and so are the covariances and $E$.
+:::
+
+::: lean prop:rgl-fit-unique
 :::
 
 By @eq:rgl-kkt, every nonzero coefficient of every minimizer has its index in $E$. The coefficients themselves can differ: with two equal columns, any split of a coefficient between them with the same signs gives the same $F$. R. J. Tibshirani showed that the minimizer is unique when the columns are in general position, which holds with probability 1 when the entries of $X$ have a continuous law [@tibshirani2013]. If $X$ has rank $p$, as for the wines, uniqueness is clear from the strict convexity of $F$.
@@ -51,11 +60,14 @@ Every $\lambda > 0$ lies in some $\Lambda(A, s)$. Take for $A$ the support of $\
 There are at most $3^p$ pairs $(A, s)$, and their intervals cover $(0, \infty)$. Let the knots be their finitely many endpoints. An interval between consecutive knots has no endpoint inside, so any $\Lambda(A, s)$ that meets it contains it, and the path is affine there. At a knot $\kappa$, the interval to its right lies in some closed $\Lambda(A, s)$, which then contains $\kappa$, so the path is continuous from the right. The same holds from the left. The last statement is @prop:rgl-lambda-max.
 :::
 
+::: lean thm:rgl-path-linear
+:::
+
 On a piece with the active set $A$ and the signs $s$, @eq:rgl-piece shows that the coefficients move with the slope $-n (X_A^{\mathsf T} X_A)^{-1} s$ as $\lambda$ grows. A knot comes when a coefficient reaches 0 or when a covariance outside $A$ reaches $\pm\lambda$.
 
 ## Least angle regression
 
-The proof says how to follow the path. Start at $\lambda_{\max}$ with $b = 0$ and the active set of the column with the largest covariance. Move along the current piece until the next event, update $A$ and $s$, and repeat. This is **least angle regression** (LARS) with the lasso modification of B. Efron, T. Hastie, I. Johnstone and R. Tibshirani [@efron2004]. Along each piece all the active covariances stay equal to $\pm\lambda$, so the fit moves at equal angles to the active columns.
+The proof says how to follow the path. Start at $\lambda_{\max}$ with $b = 0$ and the active set of the column with the largest covariance in absolute value. Move along the current piece until the next event, update $A$ and $s$, and repeat. This is **least angle regression** (LARS) with the lasso modification of B. Efron, T. Hastie, I. Johnstone and R. Tibshirani [@efron2004]. Along each piece all the active covariances stay equal to $\pm\lambda$, so the fit moves at equal angles to the active columns.
 
 ::: algorithm alg:rgl-lars (Least angle regression for the lasso)
 Input: $X$ with $n \ge p$ and rank $p$, the response $y$.

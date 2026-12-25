@@ -1,7 +1,7 @@
 ---
 title: "Giá trị bị thiếu"
 source: content/C5-data-analysis/01-data-as-matrices/05-dmx-missing.md
-source_hash: "e014f6f9"
+source_hash: "67ddf9af"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các bảng thực tế đều có lỗ hổng. Trong 398 chiếc xe của Auto 
 
 Cho $R \in \{0, 1\}^{n \times p}$ ghi lại các lỗ hổng, với $r_{ij} = 1$ khi $x_{ij}$ được quan sát. Hãy coi các hàng của $X$ và của $R$ là ngẫu nhiên. Tách $X$ thành phần quan sát được $X_{\mathrm{obs}}$ và phần bị thiếu $X_{\mathrm{mis}}$.
 
-::: definition def:dmx-missing-mechanisms (Các cơ chế của dữ liệu bị thiếu)
+::: definition def:dmx-missing-mechanisms (Các cơ chế của dữ liệu bị thiếu) {lean="none: MAR đòi hỏi phân phối của R khi biết phần X_obs của dữ liệu mà chính R chọn ra, và Mathlib không có phân phối có điều kiện khi biết một phần ngẫu nhiên như vậy của một vectơ"}
 Một bảng có **dữ liệu bị thiếu** có những phần tử không được quan sát, được ghi lại bởi $R$. Các giá trị
 
 1. thiếu hoàn toàn ngẫu nhiên (MCAR) nếu phân phối của $R$ không phụ thuộc vào $X$;
@@ -34,11 +34,15 @@ Lựa chọn thứ hai điền mỗi lỗ hổng của một cột bằng trung 
 
 ::: proposition prop:dmx-mean-imputation (Điền khuyết bằng trung bình làm co phương sai)
 Cho $x_1, \ldots, x_m$ là các giá trị quan sát được của một cột, với trung bình $\bar{x}_m$ và phương sai mẫu $s_m^2$, và cho $n - m$ phần tử còn lại bị thiếu, với $2 \le m < n$. Điền mỗi phần tử bị thiếu bằng $\bar{x}_m$. Cột đã điền có trung bình $\bar{x}_m$ và phương sai mẫu
-$$ s_n^2 = \frac{m - 1}{n - 1} \, s_m^2 < s_m^2 . $$
+$$ s_n^2 = \frac{m - 1}{n - 1} \, s_m^2 . $$
+Nếu $s_m^2 > 0$ thì $s_n^2 < s_m^2$.
 :::
 
 ::: proof
 Cột đã điền có $m$ giá trị với tổng $m \bar{x}_m$ và $n - m$ giá trị bằng $\bar{x}_m$, nên tổng của nó là $n \bar{x}_m$ và trung bình của nó là $\bar{x}_m$. Các phần tử được điền có độ lệch 0 so với trung bình này, nên tổng bình phương các độ lệch là $\sum_{i \le m} (x_i - \bar{x}_m)^2 = (m - 1) s_m^2$. Chia cho $n - 1$ ta được công thức, và $m - 1 < n - 1$ cho bất đẳng thức khi $s_m^2 > 0$.
+:::
+
+::: lean prop:dmx-mean-imputation
 :::
 
 Với mã lực của Auto MPG, $m = 392$ và $n = 398$. Phương sai quan sát được là 1481.57, và sau khi sáu lỗ hổng được điền bằng trung bình 104.47, nó là $1481.57 \cdot 391/397 = 1459.18$. @fig:dmx-missing cho thấy những chiếc xe được điền rơi vào đâu.

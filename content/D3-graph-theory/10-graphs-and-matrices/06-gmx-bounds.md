@@ -8,7 +8,7 @@ The chromatic number and the independence number are hard to compute, but the ei
 
 The greedy algorithm colors every graph with $\Delta + 1$ colors. H. S. Wilf replaced $\Delta$ by $\lambda_1$, which is never larger [@wilf1967].
 
-::: theorem thm:gmx-wilf (Wilf's bound)
+::: theorem thm:gmx-wilf (Wilf's bound) {lean="none: needs the Rayleigh quotient for the largest eigenvalue and critical subgraphs; the proof is long"}
 Every graph $G$ satisfies $\chi(G) \le 1 + \lambda_1(G)$.
 :::
 
@@ -22,7 +22,7 @@ For $K_n$ and for odd cycles the bound is exact: $\lambda_1 = n - 1$ and $\lambd
 
 A coloring with $k$ colors splits $V$ into $k$ independent sets. A. J. Hoffman showed that the eigenvalues limit how well this can work [@hoffman1970].
 
-::: theorem thm:gmx-hoffman (Hoffman's bound)
+::: theorem thm:gmx-hoffman (Hoffman's bound) {lean="none: rests on the interlacing of eigenvalues, which is not in Mathlib"}
 Every graph $G$ with at least one edge satisfies
 $$ \chi(G) \ge 1 - \frac{\lambda_1}{\lambda_n} . $$
 :::
@@ -39,7 +39,7 @@ For a bipartite graph $\lambda_n = -\lambda_1$, and the bound is 2. For the Pete
 
 For a regular graph, a short argument bounds the independence number. This is the **ratio bound**, also due to Hoffman.
 
-::: theorem thm:gmx-ratio-bound (The ratio bound)
+::: theorem thm:gmx-ratio-bound (The ratio bound) {lean="none: needs the Rayleigh quotient on the sorted eigenvalues of a graph; the proof is long"}
 Let $G$ be $k$-regular on $n$ vertices, with at least one edge. Then
 $$ \alpha(G) \le \frac{n\,(-\lambda_n)}{k - \lambda_n} . $$ {#eq:gmx-ratio-bound}
 :::

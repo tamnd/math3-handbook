@@ -1,0 +1,5 @@
+title: "Examples and classification"
+budget: 30
+concepts: [order-of-pde, quasilinear-pde, elliptic-pde, parabolic-pde, hyperbolic-pde, principal-symbol, characteristic-surface, cauchy-problem, well-posed-problem, cauchy-kovalevskaya-theorem]
+figures: [n9-pcl-opening, n9-pcl-balance, n9-pcl-map, n9-pcl-conics, n9-pcl-tricomi, n9-pcl-characteristics, n9-pcl-hadamard, n9-pcl-data, n9-pcl-radius]
+sources: [evans2010, john1982, strauss2008, isakov2017, dalembert1747, fourier1822, kovalevskaya1875, cooke1984, holmgren1901, hadamard1902, hadamard1923, chern1955, lewy1957, hormander1983, mathlib2026]

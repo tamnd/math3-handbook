@@ -10,6 +10,9 @@ The $F$ test says that the fertilizers differ, not which ones. Lan's four fertil
 A **contrast** of the group means is $\psi = \sum_i c_i\mu_i$ with $\sum_i c_i = 0$. Its estimate is $\hat\psi = \sum_i c_i\overline{Y}_{i\cdot}$.
 :::
 
+::: lean def:anova-contrast
+:::
+
 Since $\sum_i c_i = 0$, a contrast does not depend on $\mu$: $\psi = \sum_i c_i\alpha_i$. The difference $\mu_2 - \mu_1$ is a contrast with $c = (-1, 1, 0, 0)$, and so is the effect of nitrogen, $\frac12(\mu_B + \mu_D) - \frac12(\mu_A + \mu_C)$. The group means are independent with the variances $\frac{\sigma^2}{n_i}$, so $\hat\psi$ is unbiased with the variance $\sigma^2\sum_i \frac{c_i^2}{n_i}$.
 
 ::: proposition prop:anova-contrast-interval (An interval for a contrast)
@@ -20,6 +23,9 @@ and $\hat\psi \pm t_{N-k,\alpha/2}\, s\sqrt{\sum_i c_i^2/n_i}$ is a confidence i
 
 ::: proof
 $\hat\psi$ is a linear function of the normal group means, so $U = \frac{\hat\psi - \psi}{\sigma\sqrt{\sum_i c_i^2/n_i}} \sim \mathcal{N}(0, 1)$. By @thm:anova-f-null, $V = \frac{(N - k)s^2}{\sigma^2} \sim \chi^2(N - k)$ and $V$ is independent of the group means, so of $U$. Then $T = \frac{U}{\sqrt{V/(N - k)}}$ has the law $t(N - k)$ of @def:sdist-t.
+:::
+
+::: lean prop:anova-contrast-interval
 :::
 
 ## Orthogonal contrasts
@@ -40,6 +46,9 @@ For a contrast $c$, let $\mathbf{v}_c$ be the vector of $\mathbb{R}^N$ with the 
 2. $\operatorname{SS}_l = \frac{(\mathbf{v}_l^{\mathsf T}\mathbf{Y})^2}{\lVert\mathbf{v}_l\rVert^2}$ is the squared length of the projection of $\mathbf{Y}$ onto the line of $\mathbf{v}_l$. The $k - 1$ orthogonal vectors $\mathbf{v}_l$ span $L$, of dimension $k - 1$. So the sum of the $\operatorname{SS}_l$ is the squared length of the projection onto $L$, which is $\operatorname{SSB}$.
 :::
 
+::: lean prop:anova-orthogonal-contrasts
+:::
+
 ::: example ex:anova-factorial-contrasts (Nitrogen and potash)
 With $n_i = 5$ and $s^2 = 3$, take the three orthogonal contrasts
 $$ \text{nitrogen: } \tfrac12(-1, 1, -1, 1), \qquad \text{potash: } \tfrac12(-1, -1, 1, 1), \qquad \text{both: } \tfrac12(1, -1, -1, 1) . $$
@@ -54,7 +63,7 @@ Each interval of @prop:anova-contrast-interval has the level $1 - \alpha$, but a
 
 *Tukey.* For all $\binom{k}{2}$ differences of means with equal group sizes $n$, use the law of the studentized range. Let $Z_1, \ldots, Z_k$ be independent $\mathcal{N}(0, 1)$ and $V \sim \chi^2(\nu)$ independent of them. The law of $Q = \frac{\max_i Z_i - \min_i Z_i}{\sqrt{V/\nu}}$ is the studentized range law with the parameters $k$ and $\nu$, and $q_{k,\nu,\alpha}$ is its upper $\alpha$ point.
 
-::: proposition prop:anova-tukey (Tukey's intervals)
+::: proposition prop:anova-tukey (Tukey's intervals) {lean="none: the quantile of the studentized range is defined by this law; the module has no law of the studentized range"}
 For $k$ groups of $n$ units under the normal model, with $s^2 = \operatorname{MSW}$ and $\nu = k(n - 1)$,
 $$ \mathbb{P}\Big(|(\overline{Y}_{i\cdot} - \overline{Y}_{j\cdot}) - (\mu_i - \mu_j)| \le q_{k,\nu,\alpha}\frac{s}{\sqrt n} \text{ for all } i < j\Big) = 1 - \alpha . $$
 :::
@@ -78,6 +87,9 @@ $$ (\hat\psi_c - \psi_c)^2 \le \Big(\sum_i \frac{c_i^2}{n_i}\Big) \sum_i n_i(D_i
 with equality for $c_i = n_i(D_i - \overline{D})$, which is a contrast. So
 $$ \max_c \frac{(\hat\psi_c - \psi_c)^2}{s^2\sum_i c_i^2/n_i} = \frac{\sum_i n_i(D_i - \overline{D})^2}{s^2} = (k - 1)F^* , $$
 where $F^*$ is the $F$ statistic of the data $Y_{ij} - \mu_i$. These data follow the model with all effects 0 and have the same $\operatorname{SSW}$. By @thm:anova-f-null, $F^* \sim F(k - 1, N - k)$. Every interval holds exactly when $F^* \le F_{k-1,N-k,\alpha}$.
+:::
+
+::: lean thm:anova-scheffe
 :::
 
 @fig:anova-scheffe draws the proof for three groups. The proof also shows that the $F$ test rejects $H_0$ exactly when some contrast has a Scheffé interval without 0.

@@ -67,6 +67,9 @@ $$ F_n(x') \le F_n(y_n) \le F_n(x'') . $$
 The left side tends to $F(x') > F(x) - \varepsilon$, and the right side tends to $F(x'') < F(x) + \varepsilon$. So $|F_n(y_n) - F(x)| < 2\varepsilon$ for all large $n$.
 :::
 
+::: lean prop:clt-affine
+:::
+
 With $a_n = \frac{\sigma}{\sqrt n}$ the factor tends to 0, and the proposition does not apply. This is correct: $\overline{X}_n = \mu + \frac{\sigma}{\sqrt n} Z_n$ converges to the constant $\mu$, which is the weak law (@thm:weak-law). The central limit theorem looks at the same error with a magnifying glass of the power $\sqrt n$.
 
 ::: pitfall pit:clt-no-density (Convergence of distribution functions is not convergence of densities)

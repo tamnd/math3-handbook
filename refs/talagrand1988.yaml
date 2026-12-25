@@ -1,0 +1,12 @@
+key: talagrand1988
+type: article
+authors: [Michel Talagrand]
+title: An isoperimetric theorem on the cube and the Kintchine-Kahane inequalities
+journal: Proceedings of the American Mathematical Society
+volume: 104
+number: 3
+year: 1988
+pages: 905-909
+doi: 10.1090/s0002-9939-1988-0964871-7
+open: true
+note: Bounds the deviation of the norm of a sum of vectors with random signs from its median. The paper of 1995 calls it a predecessor of the convex distance inequality.

@@ -2,8 +2,6 @@
 title: Ciphers that failed
 ---
 
-## Ciphers that failed {#sec:secd-opening}
-
 A message reads TLLA TL HA AOL NHAL. You know that it is English and that each letter was moved forward in the alphabet by the same number of places. Try the 26 possible moves by hand, and one of them gives MEET ME AT THE GATE. This is the shift cipher. Its key is the number of places, here 7, and an adversary who tries all keys wins.
 
 ::: definition def:secd-cipher (Symmetric cipher)

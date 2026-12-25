@@ -1,7 +1,7 @@
 ---
 title: Ước lượng
 source: content/P2-statistics/03-point-estimation/02-pest-estimators.md
-source_hash: "2bebf8a1"
+source_hash: "e93cb1d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Một nhà máy đánh số các máy của mình $1, 2, \dots, N$ theo thứ t�
 Cho $\{P_\theta : \theta \in \Theta\}$ là một mô hình cho dữ liệu $X$, và cho $g(\theta)$ là số mà ta muốn biết. Một **ước lượng** của $g(\theta)$ là một thống kê $T = t(X)$ được dùng để đoán $g(\theta)$. Ở đây $t$ là một hàm đã biết trên không gian mẫu, và nó không phụ thuộc vào $\theta$. Giá trị $t(x)$ tại dữ liệu quan sát được là giá trị ước lượng.
 :::
 
+::: lean def:pest-estimator
+:::
+
 Định nghĩa đòi hỏi rất ít: hằng số $T = 7$ là một ước lượng. Chất lượng của một ước lượng không nằm trong định nghĩa. Nó đến từ phân phối của $T$ dưới mỗi $P_\theta$, mà Chương 2 gọi là [[sampling-distribution|phân phối mẫu]] của $T$ (@def:sdist-sampling-distribution). Một ước lượng của $\theta$ thường được viết là $\hat\theta$, và $\hat\theta_n$ khi ta muốn chỉ ra cỡ $n$ của mẫu.
 
 ::: definition def:pest-bias (Độ chệch và ước lượng không chệch)
 Cho $T$ là một ước lượng của $g(\theta)$ với $E_\theta |T| < \infty$ với mỗi $\theta$. **Độ chệch của ước lượng** $T$ là hàm
 $$ b_T(\theta) = E_\theta T - g(\theta) , \qquad \theta \in \Theta . $$
 Ước lượng là một **ước lượng không chệch** khi $b_T(\theta) = 0$ với mọi $\theta \in \Theta$.
+:::
+
+::: lean def:pest-bias
 :::
 
 ::: example ex:pest-mean-variance-bias
@@ -49,6 +55,9 @@ Nếu $T$ không chệch cho $\theta$ thì nói chung $h(T)$ không không chệ
 $$ \operatorname{MSE}_T(\theta) = E_\theta \big( T - g(\theta) \big)^2 , \qquad \theta \in \Theta . $$
 :::
 
+::: lean def:pest-mse
+:::
+
 Căn bậc hai của phương sai của $T$ là [[standard-error|sai số chuẩn]] của $T$. Định lý tiếp theo tách sai số bình phương trung bình thành một phần từ độ chệch và một phần từ phương sai.
 
 ::: theorem thm:pest-bias-variance (Độ chệch và phương sai)
@@ -60,6 +69,9 @@ $$ \operatorname{MSE}_T(\theta) = \operatorname{Var}_\theta T + b_T(\theta)^2 . 
 Cố định $\theta$ và đặt $m = E_\theta T$. Khi đó $T - g(\theta) = (T - m) + b_T(\theta)$, trong đó $b_T(\theta) = m - g(\theta)$ là một số. Bình phương và lấy kỳ vọng:
 $$ E_\theta (T - g(\theta))^2 = E_\theta (T - m)^2 + 2 b_T(\theta) \, E_\theta (T - m) + b_T(\theta)^2 . $$
 Số hạng ở giữa bằng 0, vì $E_\theta(T - m) = 0$. Số hạng đầu tiên là $\operatorname{Var}_\theta T$ (@def:variance).
+:::
+
+::: lean thm:pest-bias-variance
 :::
 
 Vậy một ước lượng có thể thất bại theo hai cách. Các giá trị của nó có thể có tâm nằm lệch khỏi mục tiêu, hoặc chúng có thể phân tán rộng quanh tâm của chúng. @fig:pest-bias-variance biểu diễn bốn trường hợp. Với một ước lượng không chệch, sai số bình phương trung bình chính là phương sai.
@@ -84,6 +96,9 @@ $$ 2(n - 1)u^2 + \big( (n - 1)u - 1 \big)^2 = (n^2 - 1) u^2 - 2(n - 1) u + 1 , $
 một tam thức bậc hai theo $u$ với giá trị nhỏ nhất tại $u = \frac{n-1}{n^2 - 1} = \frac{1}{n+1}$. Giá trị của nó tại đó là $1 - \frac{n-1}{n+1} = \frac{2}{n+1}$. Cuối cùng $\frac{2n-1}{n^2} < \frac{2}{n-1}$, vì $(2n - 1)(n - 1) = 2n^2 - 3n + 1 < 2n^2$.
 :::
 
+::: lean prop:pest-s2-mse
+:::
+
 Với $n = 5$ và $\sigma^2 = 4$, phương sai mẫu có sai số bình phương trung bình $\frac{2 \cdot 16}{4} = 8$, và $\hat\sigma_5^2$ có $\frac{9 \cdot 16}{25} = 5.76$. Ước lượng bị chệch tốt hơn khoảng 28 phần trăm. Nó chịu nhận một chút độ chệch, và đổi lại phương sai của nó giảm theo hệ số $\big(\frac{n-1}{n}\big)^2$. @fig:pest-s2-mse biểu diễn ba sai số với $n$ từ 2 đến 20.
 
 ::: figure fig:pest-s2-mse {fig=p2-pest-s2-mse width=0.75}
@@ -94,7 +109,7 @@ Sai số bình phương trung bình của $W/(n-1)$, $W/n$ và $W/(n+1)$ như c�
 
 Ta quay lại với các máy của Sara. Trong mô hình số sê-ri, $n$ số được rút không hoàn lại từ $1, \dots, N$. Cho $M$ là số lớn nhất nhìn thấy và $\bar X$ là trung bình của các số.
 
-::: proposition prop:pest-uniform-max (Các ước lượng từ giá trị lớn nhất)
+::: proposition prop:pest-uniform-max (Các ước lượng từ giá trị lớn nhất) {lean="none: chứng minh cần phân phối của giá trị lớn nhất của một mẫu và của một mẫu lấy không hoàn lại; chứng minh dài"}
 1. Trong mô hình đều trên $(0, \theta)$, ước lượng $\frac{n+1}{n} M_n$ không chệch với sai số bình phương trung bình $\frac{\theta^2}{n(n+2)}$, và $2 \bar X_n$ không chệch với sai số bình phương trung bình $\frac{\theta^2}{3n}$.
 2. Trong mô hình số sê-ri, $(1 + \frac1n) M - 1$ và $2 \bar X - 1$ là các ước lượng không chệch của $N$, với các phương sai
 $$ \frac{(N - n)(N + 1)}{n(n + 2)} \qquad \text{và} \qquad \frac{(N - n)(N + 1)}{3n} . $$

@@ -1,7 +1,7 @@
 ---
 title: Đồ thị sai khác đẳng cấu
 source: content/D2-combinatorics/10-polya/05-pol-graphs.md
-source_hash: "ab92b8e8"
+source_hash: "f31a122a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $X_n$ là tập gồm $\binom{n}{2}$ cặp $\{u, v\}$ các đỉnh trong $[n
 
 Với $n \ge 3$, hai hoán vị khác nhau của $[n]$ di chuyển các cặp theo hai cách khác nhau, nên nhóm cặp có $n!$ phần tử và chỉ số chu trình của nó là một trung bình trên $S_n$. Các chu trình của $\sigma$ trên các cặp chỉ phụ thuộc vào các chu trình của $\sigma$ trên các đỉnh.
 
-::: proposition prop:pol-pairs-cycle-index (Chỉ số chu trình của nhóm cặp)
+::: proposition prop:pol-pairs-cycle-index (Chỉ số chu trình của nhóm cặp) {lean="none: the cycles on pairs, long"}
 Cho $\sigma \in S_n$ có kiểu chu trình $m$. Khi đó $\sigma$ di chuyển các cặp như sau.
 
 1. Một chu trình của $\sigma$ có độ dài lẻ $j$ cho $(j - 1)/2$ chu trình độ dài $j$ trên các cặp nằm trong nó.
@@ -37,7 +37,7 @@ $$ Z(S_4^{(2)}) = \tfrac{1}{24} \bigl( p_1^6 + 9 p_1^2 p_2^2 + 8 p_3^2 + 6 p_2 p
 
 ## Phép đếm
 
-::: theorem thm:pol-graph-count (Đồ thị sai khác đẳng cấu)
+::: theorem thm:pol-graph-count (Đồ thị sai khác đẳng cấu) {lean="none: rests on Pólya and the pair group"}
 Số các đồ thị trên $n$ đỉnh sai khác đẳng cấu là
 $$ g_n = \sum_m \frac{2^{c(m)}}{z_m} , $$ {#eq:pol-graph-count}
 lấy tổng trên các kiểu chu trình $m$ của $S_n$, với $c(m)$ từ @eq:pol-pair-cycles và $z_m$ từ @lem:pol-cycle-type-count. Các đồ thị có $j$ cạnh sai khác đẳng cấu được đếm bởi hệ số của $y^j$ trong chỉ số chu trình của $S_n^{(2)}$ với $p_k = 1 + y^k$.

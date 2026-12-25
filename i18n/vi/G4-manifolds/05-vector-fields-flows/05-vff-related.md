@@ -1,7 +1,7 @@
 ---
 title: Trường liên hệ và đẩy tiến
 source: content/G4-manifolds/05-vector-fields-flows/05-vff-related.md
-source_hash: "8e3f1982"
+source_hash: "62b8baca"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,13 +13,16 @@ Cho $F \colon M \to N$ là ánh xạ trơn, và cho $X$ và $Y$ là các trườ
 $$ dF_p(X_p) = Y_{F(p)} \qquad \text{với mọi } p \in M . $$ {#eq:vff-related}
 :::
 
+::: lean def:vff-related
+:::
+
 ::: example ex:vff-related-circle (Đường thẳng và đường tròn)
 Cho $F \colon \mathbb{R} \to S^1$, $F(t) = (\cos t, \sin t)$. Vi phân biến $d/dt$ tại $t$ thành vận tốc của $F$ tại $t$, tức là $\partial_\theta$ tại $F(t)$. Vậy $d/dt$ và trường quay $\partial_\theta$ của @ex:vff-circle liên hệ $F$. Trường $t \, d/dt$ không liên hệ với trường nào của $S^1$, vì các điểm $0$ và $2\pi$ có cùng ảnh nhưng $d F(t\, d/dt)$ bằng $0$ tại điểm thứ nhất và bằng $2\pi \, \partial_\theta$ tại điểm thứ hai.
 :::
 
 Phép bao hàm $\iota \colon S^2 \to \mathbb{R}^3$ cho một ví dụ thứ hai. Theo @prop:vff-restriction, trường $Z = (-y, x, 0)$ của $\mathbb{R}^3$ thu hẹp thành một trường trên $S^2$, và với $d\iota$ là phép đồng nhất của @prop:sie-tangent-subspace, hai trường này liên hệ $\iota$.
 
-::: lemma lem:vff-related-functions (Các trường liên hệ tác động lên hàm)
+::: lemma lem:vff-related-functions (Các trường liên hệ tác động lên hàm) {lean="none: thư viện này chưa phát biểu kết quả này"}
 $X$ và $Y$ liên hệ $F$ khi và chỉ khi $X(f \circ F) = (Yf) \circ F$ với mỗi $f \in C^\infty(N)$.
 :::
 
@@ -36,11 +39,14 @@ Cho $F \colon M \to N$ là một vi phôi và $X$ là một trường vectơ tr�
 $$ (F_*X)_q = dF_{F^{-1}(q)}\big( X_{F^{-1}(q)} \big) . $$ {#eq:vff-pushforward}
 :::
 
+::: lean def:vff-pushforward
+:::
+
 Xem như một ánh xạ $N \to TN$, $F_*X = dF \circ X \circ F^{-1}$ là hợp của các ánh xạ trơn theo @prop:tgt-global-differential. Vậy $F_*X$ trơn. Nó là trường duy nhất trên $N$ liên hệ $F$ với $X$. Trên các hàm, @lem:vff-related-functions cho $(F_*X)f = \big( X(f \circ F) \big) \circ F^{-1}$. Trong bản đồ, các thành phần của $F_*X$ tại $F(p)$ là ma trận Jacobi của biểu diễn địa phương của $F$ áp dụng vào các thành phần của $X$ tại $p$.
 
 ## Các trường liên hệ có các dòng liên hệ
 
-::: proposition prop:vff-related-flows (Các dòng liên hệ)
+::: proposition prop:vff-related-flows (Các dòng liên hệ) {lean="none: phát biểu dùng dòng cực đại của một trường vectơ, mà thư viện này chưa định nghĩa"}
 Cho $F \colon M \to N$ là ánh xạ trơn, và cho $X$ trên $M$ và $Y$ trên $N$ liên hệ $F$, với các dòng $\theta$ và $\psi$.
 
 1. Nếu $\gamma$ là một đường cong tích phân của $X$ thì $F \circ \gamma$ là một đường cong tích phân của $Y$.

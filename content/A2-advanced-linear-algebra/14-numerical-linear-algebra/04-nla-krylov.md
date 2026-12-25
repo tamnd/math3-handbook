@@ -9,6 +9,9 @@ Let $A$ be an $n \times n$ matrix and $b \neq 0$. The **Krylov subspace** of ord
 $$ \mathcal{K}_k(A, b) = \operatorname{span} \{ b, Ab, A^2 b, \dots, A^{k - 1} b \} . $$
 :::
 
+::: lean def:nla-krylov-subspace
+:::
+
 The vectors $A^j b$ turn toward the dominant eigenvector, as in the power method, so they are a poor basis. The Arnoldi method [@arnoldi1951] builds an orthonormal basis instead, by Gram-Schmidt: $q_1 = b / \lVert b \rVert_2$, and for $j = 1, 2, \dots$ it sets $w = A q_j$, $h_{ij} = q_i^{\mathsf T} w$ for $i \le j$, $w \leftarrow w - \sum_{i \le j} h_{ij} q_i$, $h_{j + 1, j} = \lVert w \rVert_2$ and $q_{j + 1} = w / h_{j + 1, j}$.
 
 ::: proposition prop:nla-arnoldi (The Arnoldi relation)
@@ -101,7 +104,7 @@ for k := 1; k <= maxSteps && math.Sqrt(rr) > stop; k++ {
 }
 ```
 
-::: theorem thm:nla-cg-optimal (Conjugate gradients minimize the error)
+::: theorem thm:nla-cg-optimal (Conjugate gradients minimize the error) {lean="none: the proof needs the orthogonality of the residuals of conjugate gradients by an induction on the steps, and it is long"}
 If $r_0, \dots, r_{k - 1} \neq 0$, then $x_k$ is the unique vector of $\mathcal{K}_k(A, b)$ that minimizes $\lVert x - y \rVert_A$ over $y \in \mathcal{K}_k(A, b)$. The residuals $r_0, \dots, r_k$ are orthogonal, so $r_k = 0$ for some $k \le n$ and then $x_k = x$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý thế vào
 source: content/P2-statistics/09-bootstrap/01-boot-plug-in.md
-source_hash: "3e342476"
+source_hash: "b7a7af4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\mathcal{F}$ là một tập các hàm phân phối trên $\mathbb{R}$ ch�
 
 ::: definition def:boot-functional (Phiếm hàm thống kê)
 Một **phiếm hàm thống kê** là một ánh xạ $T : \mathcal{F} \to \mathbb{R}$. Khi dữ liệu là một [[iid-sample|mẫu độc lập cùng phân phối]] từ $F \in \mathcal{F}$, số $\theta = T(F)$ là tham số mà $T$ mô tả.
+:::
+
+::: lean def:boot-functional
 :::
 
 ::: example ex:boot-functionals (Bốn phiếm hàm)
@@ -29,6 +32,9 @@ Một tham số không phải là hàm của $F$ thì không thể ước lượ
 
 ::: definition def:boot-plug-in (Ước lượng thế vào)
 **Nguyên lý thế vào** ước lượng $\theta = T(F)$ bằng $\hat\theta = T(F_n)$, tức là cùng phiếm hàm áp dụng cho hàm phân phối thực nghiệm. Số $T(F_n)$ là ước lượng thế vào của $\theta$.
+:::
+
+::: lean def:boot-plug-in
 :::
 
 Với trung bình, $T(F_n) = \sum_i x_i \cdot \frac1n = \bar x$. Với phương sai, trung bình của $F_n$ là $\bar x$, nên
@@ -53,6 +59,9 @@ $$ E\, \hat\sigma_n^2 = \frac{n-1}{n} \sigma^2 , \qquad b(\sigma^2) = -\frac{\si
 
 ::: proof
 Theo @def:desc-sample-variance, $\hat\sigma_n^2 = \frac{n-1}{n} S_n^2$, và $E\, S_n^2 = \sigma^2$ (Chương 3). Vậy $E\, \hat\sigma_n^2 = \frac{n-1}{n} \sigma^2$, và độ chệch theo @def:pest-bias là $\frac{n-1}{n}\sigma^2 - \sigma^2 = -\frac{\sigma^2}{n}$. Phương sai của $\bar X_n$ là phiếm hàm $F \mapsto \frac1n \operatorname{Var}_F(X)$, và giá trị thế vào của nó là $\frac1n \hat\sigma_n^2$.
+:::
+
+::: lean prop:boot-plug-in-variance
 :::
 
 Độ chệch có bậc $\frac1n$, còn sai số chuẩn của $\hat\sigma_n^2$ có bậc $\frac{1}{\sqrt n}$. Vậy khi $n$ lớn, độ chệch nhỏ so với sai số ngẫu nhiên. Khuôn mẫu này thường gặp ở các phiếm hàm trơn, và Mục 7 dùng nó để khử độ chệch.

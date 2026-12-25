@@ -10,6 +10,9 @@ A second way to remove randomness is to search all outcomes. A uniform choice of
 Let $k \ge 1$ be an integer. Random variables $X_1, \dots, X_n$ on one probability space are **k-wise independent** if each subfamily of at most $k$ of them is a family of independent random variables, as in @def:independent-random-variables.
 :::
 
+::: lean def:drnd-k-wise
+:::
+
 For $k = 2$ this is pairwise independence, and for $k \ge n$ it is independence of the whole family. Pairwise independence does not give independence (@prop:pairwise-not-mutual).
 
 A proof needs only $k$-wise independence if each mean it uses involves at most $k$ of the variables. For example, with pairwise independent uniform sides each edge is still cut with probability $1/2$, and @eq:drnd-cut-mean-zero holds.
@@ -22,7 +25,7 @@ Let $B_1, \dots, B_b$ be independent uniform bits. For a nonempty set $S \subset
 $$ Y_S = \sum_{i \in S} B_i \bmod 2 , $$ {#eq:drnd-parity}
 the parity of the bits in $S$. @fig:drnd-pairwise lists these bits for $b = 3$.
 
-::: proposition prop:drnd-pairwise-bits (Pairwise independent bits)
+::: proposition prop:drnd-pairwise-bits (Pairwise independent bits) {lean="none: a finite but long computation of the joint laws"}
 Let $b \ge 1$. The $2^b - 1$ bits $Y_S$, for the nonempty sets $S \subseteq [b]$, are pairwise independent, and each is uniform on $\{0, 1\}$. Their sample space has $2^b$ points. For $b \ge 2$ they are not 3-wise independent.
 :::
 
@@ -44,7 +47,7 @@ For larger $k$, polynomials give a sample space. Let $p$ be a prime. The remaind
 $$ f(x) = a_0 + a_1 x + \dots + a_{k-1} x^{k-1} , \qquad X_c = f(c) \quad \text{for } c \in \mathbb{F}_p . $$ {#eq:drnd-poly-space}
 The sample space is the set of $p^k$ coefficient vectors, with the uniform distribution.
 
-::: theorem thm:drnd-polynomial-space (Polynomial sample space)
+::: theorem thm:drnd-polynomial-space (Polynomial sample space) {lean="none: needs interpolation over `𝔽_p` turned into independence; the proof is long"}
 Let $p$ be a prime and $1 \le k \le p$. The $p$ random variables $X_0, \dots, X_{p-1}$ of @eq:drnd-poly-space are $k$-wise independent, and each is uniform on $\mathbb{F}_p$. Their sample space has $p^k$ points.
 :::
 
@@ -93,7 +96,7 @@ The space of @thm:drnd-polynomial-space for $p = 5$ and $k = 2$: the 25 lines $f
 
 Chapter 2 finds an independent set of at least $n/(2d)$ vertices in a graph with average degree $d \ge 1$ (@thm:altr-independent). Its proof picks a random set of vertices and deletes one end of each edge inside it. Only pairs of vertices matter, so pairwise independence is enough.
 
-::: proposition prop:drnd-independent-set (Independent sets by pairwise independence)
+::: proposition prop:drnd-independent-set (Independent sets by pairwise independence) {lean="none: rests on thm:drnd-polynomial-space and a search algorithm"}
 Let $G$ be a graph with $n \ge 1$ vertices, $m$ edges and average degree $d = 2m/n \ge 1$. Let $p \ge n$ be a prime. A search over $p^2$ points finds an independent set of $G$ with more than $n/(2d) - 1/8$ vertices, in time $O(p^2 (n + m))$.
 :::
 

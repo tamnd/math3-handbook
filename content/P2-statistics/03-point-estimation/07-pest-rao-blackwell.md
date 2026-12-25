@@ -26,6 +26,9 @@ $$ \operatorname{Var}_\theta \delta = E_\theta \operatorname{Var}_\theta(\delta 
 Since $\delta$ and $\delta^*$ have the same bias, @thm:pest-bias-variance turns this identity of variances into the identity of mean squared errors in 2. The term $\operatorname{Var}_\theta(\delta \mid T) = E_\theta\big( (\delta - \delta^*)^2 \mid T \big)$ is not negative (@def:conditional-variance), so the inequality holds. Equality means $E_\theta(\delta - \delta^*)^2 = 0$, so $\delta = \delta^*$ with probability 1.
 :::
 
+::: lean thm:pest-rao-blackwell
+:::
+
 This is the **Rao-Blackwell theorem**, after C. R. Rao (1945) and David Blackwell (1947).
 
 ::: example ex:pest-poisson-rao-blackwell
@@ -49,6 +52,9 @@ A statistic $T$ is complete for the model, or a **complete statistic**, when, fo
 $$ E_\theta \phi(T) = 0 \ \text{ for all } \theta \in \Theta \quad \text{implies} \quad P_\theta\big( \phi(T) = 0 \big) = 1 \ \text{ for all } \theta \in \Theta . $$
 :::
 
+::: lean def:pest-complete
+:::
+
 So no function of $T$ other than 0 is an unbiased estimator of 0. Equivalently, two functions of $T$ that are unbiased for the same $g(\theta)$ agree with probability 1, because their difference is unbiased for 0.
 
 ::: example ex:pest-complete-cases
@@ -67,6 +73,9 @@ Let $T$ be a complete sufficient statistic, and let $\psi(T)$ be an unbiased est
 
 ::: proof
 Let $\delta$ be any unbiased estimator of $g(\theta)$ with a finite variance, and let $\delta^* = E(\delta \mid T)$, a function of $T$. By @thm:pest-rao-blackwell, $\delta^*$ is unbiased and $\operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$. Both $\delta^*$ and $\psi(T)$ are unbiased functions of $T$, so $E_\theta\big( \delta^* - \psi(T) \big) = 0$ for all $\theta$. Completeness gives $\delta^* = \psi(T)$ with probability 1. Hence $\operatorname{Var}_\theta \psi(T) = \operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$ for every $\theta$. If equality holds for every $\theta$, then part 3 of @thm:pest-rao-blackwell gives $\delta = \delta^* = \psi(T)$ with probability 1.
+:::
+
+::: lean thm:pest-lehmann-scheffe
 :::
 
 The theorem [@lehmann1950] gives a recipe: find a complete sufficient statistic $T$, then solve $E_\theta \psi(T) = g(\theta)$, or condition any unbiased estimator on $T$.

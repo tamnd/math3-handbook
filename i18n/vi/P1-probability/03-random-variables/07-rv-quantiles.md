@@ -1,7 +1,7 @@
 ---
 title: Phân vị và mô phỏng
 source: content/P1-probability/03-random-variables/07-rv-quantiles.md
-source_hash: "1d1873d2"
+source_hash: "88492196"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Máy tính cho ta các số hoạt động như một điểm đều trong $(0, 
 Cho $F$ là một hàm phân phối. **Hàm phân vị** của nó là hàm $F^{-1} : (0, 1) \to \mathbb{R}$ cho bởi
 $$ F^{-1}(u) = \inf \{ x \in \mathbb{R} : F(x) \ge u \} . $$
 Với một biến ngẫu nhiên $X$, ta viết $F_X^{-1}$. Một số $m$ với $\mathbb{P}(X \le m) \ge \frac12$ và $\mathbb{P}(X \ge m) \ge \frac12$ là một **trung vị** của $X$, và $F_X^{-1}(\frac12)$ là trung vị nhỏ nhất.
+:::
+
+::: lean def:quantile-function
 :::
 
 Ở đây [[infimum]] là một số thực. Tập $\{x : F(x) \ge u\}$ khác rỗng, vì $F(x) \to 1 > u$ khi $x \to \infty$. Nó bị chặn dưới, vì $F(x) \to 0 < u$ khi $x \to -\infty$. Ta đã dùng $0 < u < 1$, và đó là lý do $u = 0$ và $u = 1$ bị loại ra.
@@ -54,6 +57,9 @@ Cho $F$ là một hàm có các tính chất ở phần 1 đến phần 3 của 
 Lấy không gian xác suất $(0, 1)$ với các tập Borel và xác suất đều của @def:uniform-interval, và $U(\omega) = \omega$. Chứng minh của @prop:rv-quantile-switch chỉ dùng các tính chất của $F$ có trong giả thiết, nên nó áp dụng được ở đây. Nó cho, với mọi $x$,
 $$ \{X \le x\} = \{ \omega \in (0, 1) : F^{-1}(\omega) \le x \} = \{ \omega \in (0, 1) : \omega \le F(x) \} = (0, F(x)] \cap (0, 1) . $$
 Đây là một khoảng, nên là một biến cố, và theo @prop:rv-halflines, $X$ là một biến ngẫu nhiên. Xác suất của nó là độ dài $F(x)$ của khoảng, nên $F_X(x) = \mathbb{P}(X \le x) = F(x)$.
+:::
+
+::: lean thm:quantile-transform
 :::
 
 Cùng với @thm:cdf-properties, định lý này trả lời câu hỏi của @sec:rv-distribution-functions. Một hàm $F : \mathbb{R} \to \mathbb{R}$ là hàm phân phối của một biến ngẫu nhiên nào đó khi và chỉ khi nó không giảm, liên tục bên phải, và đi từ 0 đến 1. Vậy ta có thể cho một phân phối bằng bất kỳ hàm nào như thế, và không phải mỗi lần lại xây dựng một không gian xác suất. Chứng minh trên đã xây dựng một không gian như vậy từ phân phối đều của @thm:uniform-interval-exists.

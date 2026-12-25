@@ -10,7 +10,10 @@ one fewer than the strings of length $n$. Each program prints at most one string
 Let $c \ge 0$. A string $x$ is *$c$-incompressible* if $C(x) \ge |x| - c$. It is an **incompressible string** if $C(x) \ge |x|$.
 :::
 
-::: theorem thm:kolm-incompressible (Incompressible strings exist)
+::: lean def:kolm-incompressible
+:::
+
+::: theorem thm:kolm-incompressible (Incompressible strings exist) {lean="none: the proof is long and is left to a later pass"}
 Let $0 \le c \le n$. At least $2^n - 2^{n - c} + 1$ strings of length $n$ are $c$-incompressible. In particular, for each $n$ some string of length $n$ is incompressible.
 :::
 

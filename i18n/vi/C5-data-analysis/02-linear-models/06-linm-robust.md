@@ -1,7 +1,7 @@
 ---
 title: "Hồi quy vững"
 source: content/C5-data-analysis/02-linear-models/06-linm-robust.md
-source_hash: "b45d4043"
+source_hash: "68ea7a2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \varepsilon^*(T, Z) = \min \Bigl\{ \frac{m}{n} : \sup_{Z_m} \lVert T(Z_m) - T
 Nếu $T(Z_m)$ không xác định với một $Z_m$ nào đó, cận trên đúng được lấy là $\infty$.
 :::
 
+::: lean def:linm-breakdown-point
+:::
+
 Với một hồi quy, một điểm là một cặp $(x_i, y_i)$.
 
 ::: theorem thm:linm-breakdown (Điểm sụp đổ của bình phương tối thiểu và của trung vị)
@@ -26,6 +29,9 @@ Với một hồi quy, một điểm là một cặp $(x_i, y_i)$.
 ::: proof
 1. Ước lượng $\hat\beta = (X^{\mathsf T} X)^{-1} X^{\mathsf T} y$ tuyến tính theo $y$, và $y + t e_i$ cộng thêm $t x_i$ vào $X^{\mathsf T} y$. Hàng $x_i$ có phần tử 1 của hệ số chặn, nên thay đổi $t (X^{\mathsf T} X)^{-1} x_i$ là $t$ nhân một vectơ khác không cố định. Một điểm bị thay là đủ.
 2. @exr:linm-breakdown-median yêu cầu chứng minh, một phép đếm các điểm ở mỗi phía của trung vị.
+:::
+
+::: lean thm:linm-breakdown
 :::
 
 Với các xe, một lỗi đánh máy 162 trong mức tiết kiệm nhiên liệu của xe đầu tiên, một chiếc Chevrolet Chevelle Malibu, làm hệ số góc của @eq:linm-line thay đổi 0.30. Ta muốn một mô hình khớp gần với trung vị hơn mà vẫn giữ được phần lớn hiệu quả của trung bình.
@@ -40,6 +46,9 @@ $$ \rho_c(r) = \begin{cases} \frac12 r^2 , & \lvert r \rvert \le c , \\ c \lvert
 Đạo hàm của nó là $\psi_c(r) = \max(-c, \min(c, r))$.
 :::
 
+::: lean def:linm-huber
+:::
+
 @fig:linm-huber so sánh nó với hàm tổn thất bình phương và hàm tổn thất tuyệt đối.
 
 ::: figure fig:linm-huber {fig=c5-linm-huber width=0.85}
@@ -51,10 +60,16 @@ Hàm $\rho_c$ là [[convex-function|lồi]] và khả vi liên tục, với đ�
 $$ \sum_{i=1}^{n} \psi_c(y_i - x_i^{\mathsf T} \beta)\, x_i = 0 . $$ {#eq:linm-huber-equations}
 :::
 
+::: lean prop:linm-huber-convex
+:::
+
 @exr:linm-huber-convex yêu cầu chứng minh.
 
 ::: definition def:linm-m-estimator (Ước lượng M)
 Cho $\rho : \mathbb{R} \to [0, \infty)$ là hàm chẵn, với $\rho(0) = 0$, và không giảm trên $[0, \infty)$, và cho $s > 0$ là một thang đo. Một **ước lượng M** của $\beta$ là một điểm cực tiểu của $\sum_i \rho\bigl( (y_i - x_i^{\mathsf T} \beta)/s \bigr)$.
+:::
+
+::: lean def:linm-m-estimator
 :::
 
 Hàm tổn thất $r^2/2$ cho bình phương tối thiểu, $\lvert r \rvert$ cho độ lệch tuyệt đối nhỏ nhất, và $\rho_k$ cho ước lượng Huber. Chữ M là viết tắt của kiểu hợp lý cực đại (maximum likelihood type), vì $\rho = -\log f$ cho ước lượng hợp lý cực đại với một mật độ sai số $f$.
@@ -71,6 +86,9 @@ Viết $w(r) = \psi_c(r)/r = \min(1, c/\lvert r \rvert)$, với $w(0) = 1$. Khi 
 Cho $\rho$ là một hàm tổn thất với đạo hàm $\psi$, và cho $w(r) = \psi(r)/r$, thác triển tới $r = 0$ theo tính liên tục, là dương. Bắt đầu từ $\beta^0$, chẳng hạn mô hình khớp bình phương tối thiểu. **Bình phương tối thiểu có trọng số lặp**, hay IRLS, lặp lại với $t = 0, 1, \ldots$: tính các phần dư $r_i^t = y_i - x_i^{\mathsf T} \beta^t$ và các trọng số $w_i = w(r_i^t)$, và cho $\beta^{t+1}$ cực tiểu hóa $\sum_i w_i (y_i - x_i^{\mathsf T} \beta)^2$.
 :::
 
+::: lean def:linm-irls
+:::
+
 Một điểm bất động thỏa mãn $\sum_i \psi(r_i)\, x_i = 0$, nên với hàm tổn thất Huber nó cực tiểu hóa $F$ theo @prop:linm-huber-convex.
 
 ::: theorem thm:linm-irls-descent (IRLS làm giảm hàm mục tiêu Huber)
@@ -84,7 +102,10 @@ với dấu bằng tại $r = r_0$.
 
 Đặt $r_0 = r_i^t$ và $r = y_i - x_i^{\mathsf T} \beta$, và cộng theo $i$. Tổng các vế phải là một hàm $G(\beta)$ với $F \le G$ ở mọi nơi và $F(\beta^t) = G(\beta^t)$. Sai khác một hằng số, $G(\beta)$ là $\frac12 \sum_i w_i (y_i - x_i^{\mathsf T} \beta)^2$, nên $\beta^{t+1}$ cực tiểu hóa $G$. Khi đó
 $$ F(\beta^{t+1}) \le G(\beta^{t+1}) \le G(\beta^t) = F(\beta^t) . $$
-Mọi $w_i > 0$ và $X$ có hạng $p$, nên $G$ lồi chặt và $\beta^{t+1}$ là điểm cực tiểu duy nhất của nó. Nếu $F(\beta^{t+1}) = F(\beta^t)$, thì $G(\beta^t) = G(\beta^{t+1})$, nên $\beta^t$ cũng cực tiểu hóa $G$, và $\beta^t = \beta^{t+1}$.
+Mọi $w_i > 0$ và $X$ có hạng $p$, nên $G$ lồi ngặt và $\beta^{t+1}$ là điểm cực tiểu duy nhất của nó. Nếu $F(\beta^{t+1}) = F(\beta^t)$, thì $G(\beta^t) = G(\beta^{t+1})$, nên $\beta^t$ cũng cực tiểu hóa $G$, và $\beta^t = \beta^{t+1}$.
+:::
+
+::: lean thm:linm-irls-descent
 :::
 
 Hàm $G$ là một hàm trội bậc hai của $F$, và @exr:linm-irls-general mở rộng chứng minh cho mọi hàm tổn thất có $g$ lõm.

@@ -1,7 +1,7 @@
 ---
 title: Hệ xác định dương, hệ băng và hệ ba đường chéo
 source: content/C1-numerical-analysis/07-direct-methods/05-dls-band.md
-source_hash: "9ecad917"
+source_hash: "87add348"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,14 @@ Spline bậc ba tự nhiên của Chương 3 với 1,000 nút cần nghiệm c�
 Một ma trận $n \times n$ $A$ là một **ma trận băng** với độ rộng băng dưới $p$ và độ rộng băng trên $q$ nếu $a_{ij} = 0$ mỗi khi $i > j + p$ hoặc $j > i + q$. Một ma trận băng với $p = q = 1$ là một **ma trận ba đường chéo**.
 :::
 
+::: lean def:dls-band
+:::
+
 Ví dụ: ma trận của @eq:itp-spline-system là ma trận ba đường chéo. Ma trận của sai phân cấp hai $-u_{i - 1} + 2u_i - u_{i + 1}$ trên một đường thẳng là ma trận ba đường chéo; trên một lưới vuông gồm $m \times m$ điểm, được đánh số theo từng hàng, nó là một ma trận băng với $p = q = m$.
 
 Phản ví dụ: một ma trận có hàng cuối và cột cuối đầy đủ và là ma trận đường chéo ở những chỗ khác (một mũi tên chỉ xuống dưới và sang phải) có độ rộng băng $n - 1$, mặc dù nó chỉ có $3n - 2$ phần tử khác không. Độ rộng băng phụ thuộc vào thứ tự của các ẩn.
 
-::: proposition prop:dls-band-lu (LU của một ma trận băng)
+::: proposition prop:dls-band-lu (LU của một ma trận băng) {lean="none: chứng minh dài: quy nạp trên các bước khử, theo dõi các phần tử bằng 0"}
 Cho $A$ có độ rộng băng dưới $p$ và độ rộng băng trên $q$.
 1. Nếu phép khử không chọn trụ chạy đến cùng, thì $L$ có độ rộng băng dưới $p$, $U$ có độ rộng băng trên $q$, và phép phân tích tốn không quá $n(2pq + p)$ flop.
 2. Với chọn trụ một phần, $U$ có độ rộng băng trên không quá $p + q$, và mỗi cột của $L$ có không quá $p$ phần tử khác không dưới đường chéo.
@@ -62,7 +65,7 @@ for j := 0; j < n; j++ {
 
 Không cần chọn trụ vì các phần tử không thể tăng lên. Hàng $i$ của $L L^{\mathsf T} = A$ cho $\sum_{k \le i} l_{ik}^{2} = a_{ii}$, nên $\lvert l_{ik} \rvert \le \sqrt{a_{ii}}$ với mọi $k$. Các sai số làm tròn bị chặn theo cùng cách.
 
-::: theorem thm:dls-cholesky-stable (Sai số ngược của Cholesky)
+::: theorem thm:dls-cholesky-stable (Sai số ngược của Cholesky) {lean="none: chứng minh dài: quy nạp trên các cột trong mô hình chuẩn của thư viện này"}
 Cho $A$ là ma trận đối xứng xác định dương cấp $n$ với $(n + 1) u < 1$, và giả sử phép phân tích Cholesky trong dấu phẩy động chạy đến cùng với nhân tử được tính $\hat{L}$. Khi đó $\hat{L} \hat{L}^{\mathsf T} = A + \Delta A$ với
 $$ \lvert \Delta a_{ij} \rvert \le \frac{\gamma_{n + 1}}{1 - \gamma_{n + 1}} \sqrt{a_{ii} a_{jj}} \quad \text{với mọi } i, j . $$
 :::
@@ -79,6 +82,9 @@ Cận này không có hệ số tăng trưởng, nên Cholesky ổn định ngư
 Một ma trận vuông $A$ là **chéo trội ngặt** theo hàng nếu $\lvert a_{ii} \rvert > \sum_{j \ne i} \lvert a_{ij} \rvert$ với mọi $i$, và theo cột nếu $A^{\mathsf T}$ chéo trội ngặt theo hàng.
 :::
 
+::: lean def:dls-diagonally-dominant
+:::
+
 Ví dụ: ma trận spline có phần tử đường chéo $2(h_{i - 1} + h_i)$ và tổng ngoài đường chéo $h_{i - 1} + h_i$, nên nó chéo trội ngặt theo hàng. Ma trận của sai phân cấp hai, với các hàng $(-1, 2, -1)$, thì không: đẳng thức xảy ra ở các hàng bên trong. Thay vào đó, nó xác định dương.
 
 ::: theorem thm:dls-diagonal-dominance (Phép khử trên các ma trận chéo trội)
@@ -91,6 +97,9 @@ $$ \sum_{j \ge 2, \, j \ne i} \lvert a'_{ij} \rvert \le \sum_{j \ge 2, \, j \ne 
 Trừ vế với vế: $\lvert a'_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a'_{ij} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a_{ij} \rvert - \frac{\lvert a_{i1} \rvert}{\lvert a_{11} \rvert} \sum_{j \ge 2} \lvert a_{1j} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ne i} \lvert a_{ij} \rvert > 0$, trong đó ta dùng $\sum_{j \ge 2} \lvert a_{1j} \rvert \le \lvert a_{11} \rvert$. Vậy khối còn lại chéo trội ngặt theo hàng, và bằng quy nạp mọi phần tử trụ đều khác không.
 
 Về sự tăng trưởng, cùng ước lượng đó mà không bỏ số hạng $j = i$ cho $\sum_{j \ge 2} \lvert a'_{ij} \rvert \le \sum_{j \ge 2} \lvert a_{ij} \rvert + \lvert a_{i1} \rvert = \sum_{j} \lvert a_{ij} \rvert$. Vậy tổng các giá trị tuyệt đối trong một hàng không bao giờ tăng trong quá trình khử, và mọi phần tử của mọi ma trận trung gian ở hàng $i$ đều không quá $\sum_j \lvert a_{ij} \rvert < 2 \lvert a_{ii} \rvert \le 2 \max \lvert a_{ij} \rvert$. Do đó $\rho_n \le 2$.
+:::
+
+::: lean thm:dls-diagonal-dominance
 :::
 
 Khi đó, theo @thm:dls-wilkinson và @cor:dls-normwise, phép khử không chọn trụ là ổn định ngược. Với một ma trận chéo trội ngặt theo cột, chọn trụ một phần hoàn toàn không đổi chỗ hàng nào (@exr:dls-dominance-columns), và một lần nữa $\rho_n \le 2$.
@@ -108,6 +117,9 @@ và tốn $8n - 7$ flop.
 
 ::: proof
 Các hệ thức truy hồi cho $m_i$ và $u_i$ là bước $i - 1$ của phép khử: chỉ một nhân tử khác không, và chỉ phần tử đường chéo của hàng kế tiếp thay đổi. Hệ thức truy hồi cho $y_i$ là phép thế xuôi với ma trận hai đường chéo đơn vị $L$, và dòng cuối là phép thế ngược với ma trận hai đường chéo $U$. Lượt xuôi tốn một phép chia, hai phép nhân và hai phép trừ cho mỗi $i \ge 2$, tức $5(n - 1)$ flop. Lượt ngược tốn $1 + 3(n - 1)$. Tổng cộng là $8(n - 1) + 1 = 8n - 7$.
+:::
+
+::: lean prop:dls-thomas
 :::
 
 Phép giải một hệ ba đường chéo bằng các hệ thức truy hồi này được gọi là **thuật toán Thomas**. Hàm Go `Thomas` ghi đè một bản sao của $d$ bởi $y$ rồi bởi $x$:

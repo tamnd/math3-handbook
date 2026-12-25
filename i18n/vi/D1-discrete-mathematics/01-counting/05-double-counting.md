@@ -1,7 +1,7 @@
 ---
 title: Song ánh và đếm bằng hai cách
 source: content/D1-discrete-mathematics/01-counting/05-double-counting.md
-source_hash: "30e90441"
+source_hash: "bc127c33"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $$ \sum_{a \in A} r(a) = \lvert R \rvert = \sum_{b \in B} c(b) . $$ {#eq:cnt-dou
 
 ::: proof
 Với $a \in A$, đặt $R_a = \{(a, b) \in R : b \in B\}$, tức là các cặp của $R$ bắt đầu bằng $a$. Mỗi cặp của $R$ thuộc đúng một tập $R_a$, nên các tập $R_a$ rời nhau và có hợp là $R$. Ánh xạ $(a, b) \mapsto b$ là một song ánh từ $R_a$ tới tập các $b$ có $(a, b) \in R$, nên $\lvert R_a \rvert = r(a)$. Quy tắc cộng (@thm:sum-rule) cho $\lvert R \rvert = \sum_a r(a)$. Cùng lập luận đó với các cặp kết thúc bằng $b$ cho $\lvert R \rvert = \sum_b c(b)$.
+:::
+
+::: lean thm:double-counting
 :::
 
 Để chứng minh một đẳng thức bằng phương pháp **đếm bằng hai cách**, hãy tìm một tập mà cả hai vế cùng đếm, rồi đếm tập đó theo hai cách. Tập $R$ là toàn bộ ý tưởng, nên hãy gọi tên nó trong chứng minh.

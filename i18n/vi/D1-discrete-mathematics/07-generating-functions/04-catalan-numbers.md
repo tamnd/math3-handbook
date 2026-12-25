@@ -1,7 +1,7 @@
 ---
 title: Các số Catalan
 source: content/D1-discrete-mathematics/07-generating-functions/04-catalan-numbers.md
-source_hash: "fb3d816a"
+source_hash: "251ac5cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Ta quay lại câu hỏi ở phần mở đầu. Một cây nhị phân hoặc l
 
 ::: definition def:catalan-number (Số Catalan)
 Với $n \ge 0$, **số Catalan** $C_n$ là số các cây nhị phân có $n$ nút.
+:::
+
+::: lean def:catalan-number
 :::
 
 Cây rỗng cho $C_0 = 1$. Một cây có $n + 1$ nút là một gốc, một cây con trái có một số $k$ nút, và một cây con phải có $n - k$ nút. Theo quy tắc cộng trên $k$ và quy tắc nhân,
@@ -51,6 +54,9 @@ $$ C_n = \frac{2(2n - 1)}{n + 1} \cdot \frac{(2n - 2)!}{(n - 1)! \, n!} = \frac{
 trong đó ta đã nhân tử số và mẫu số với $n$.
 :::
 
+::: lean thm:catalan-formula
+:::
+
 Quy tắc @eq:gf-catalan-ratio là một cách tính nhanh: $C_7 = \frac{26}{8} \cdot 132 = 429$ và $C_8 = \frac{30}{9} \cdot 429 = 1430$. Nó cũng cho thấy tốc độ tăng. Nhân tử $\frac{4n - 2}{n + 1}$ nhỏ hơn 4 và tiến tới 4, nên $C_n$ tăng gần 4 lần ở mỗi bước, chậm hơn $4^n$ một chút. Một ước lượng cẩn thận cho $C_n \approx 4^n / (n^{3/2} \sqrt{\pi})$.
 
 ## Đường Dyck
@@ -67,6 +73,9 @@ Với mỗi $n \ge 0$, số các đường Dyck độ dài $2n$ là $C_n$.
 
 ::: proof
 Gọi $c_n$ là số các đường Dyck độ dài $2n$; khi đó $c_0 = 1$ ứng với đường rỗng. Một đường $P$ độ dài $2n + 2$ bắt đầu bằng $U$. Gọi $(2k + 2, 0)$ là điểm đầu tiên sau điểm xuất phát mà tại đó $P$ quay về trục. Khi đó $P = U P_1 D P_2$, trong đó $P_1$ là phần giữa bước đầu tiên và lần quay về này, được nâng lên một đơn vị, và $P_2$ là phần còn lại. Ở đây $P_1$ là một đường Dyck độ dài $2k$, vì nó không chạm trục trước điểm cuối, và $P_2$ là một đường Dyck độ dài $2(n - k)$. Ngược lại, mỗi lựa chọn $k$ cùng $P_1$ và $P_2$ cho một đường $U P_1 D P_2$ độ dài $2n + 2$ có lần quay về đầu tiên tại $(2k + 2, 0)$. Vậy $c_{n+1} = \sum_{k=0}^{n} c_k c_{n-k}$. Đây là quy tắc @eq:gf-catalan-rule với cùng giá trị đầu $c_0 = C_0$, nên $c_n = C_n$ với mỗi $n$ theo quy nạp mạnh.
+:::
+
+::: lean prop:gf-dyck-count
 :::
 
 Đường đi trên lưới cho một chứng minh thứ hai của công thức Catalan, hoàn toàn không dùng hàm sinh.
@@ -93,6 +102,9 @@ Với mỗi $n \ge 1$, có đúng $C_n$ cách cắt một đa giác lồi có $n
 
 ::: proof
 Gọi $t_n$ là số các phép tam giác phân như vậy của một đa giác lồi có các đỉnh $0, 1, \dots, n + 1$ theo thứ tự, và đặt $t_0 = 1$ cho một đa giác có hai đỉnh, tức một đoạn thẳng. Trong một phép tam giác phân, cạnh từ $0$ tới $n + 1$ nằm trong đúng một tam giác. Đỉnh thứ ba $k$ của nó là một trong các đỉnh $1, \dots, n$. Tam giác cắt đa giác thành đa giác có các đỉnh $0, \dots, k$ và đa giác có các đỉnh $k, \dots, n + 1$. Hai đa giác này có $k + 1$ và $n - k + 2$ đỉnh, và phần còn lại của phép tam giác phân là một phép tam giác phân của mỗi đa giác. Vậy $t_n = \sum_{k=1}^{n} t_{k-1} t_{n-k}$, chính là @eq:gf-catalan-rule với chỉ số dịch đi một. Vì $t_0 = 1$, ta có $t_n = C_n$ theo quy nạp mạnh. @fig:gf-triangulations cho thấy trường hợp $n = 4$.
+:::
+
+::: lean prop:gf-triangulations
 :::
 
 ::: figure fig:gf-triangulations {fig=d1-triangulations width=0.95}

@@ -85,7 +85,7 @@ By the theorem, $K$ is totally bounded. For each $n \ge 1$ choose a finite $(1/n
 
 So a space that is not separable, such as $\ell^\infty$ by @thm:mtop-linf-not-separable, is not compact. A second consequence is a form of Cantor's intersection theorem without the diameters, proved in @sec:cpt-products.
 
-The third consequence is about distances. A compact set $K$ has two points at distance $\operatorname{diam} K$. Choose $x_n, y_n \in K$ with $d(x_n, y_n) \to \operatorname{diam} K$, which is finite since $K$ is bounded. Pass to a subsequence along which $x_n \to x$, and then to a further subsequence along which $y_n \to y$. By the triangle inequality, $|d(x_n, y_n) - d(x, y)| \le d(x_n, x) + d(y_n, y)$, so $d(x, y) = \operatorname{diam} K$. In the same way, for a compact set $K$ and a point $p$ there is a point of $K$ nearest to $p$. Chapter 5 derives both facts from a theorem on continuous functions on compact sets.
+The third consequence is about distances. A nonempty compact set $K$ has two points at distance $\operatorname{diam} K$. Choose $x_n, y_n \in K$ with $d(x_n, y_n) \to \operatorname{diam} K$, which is finite since $K$ is bounded. Pass to a subsequence along which $x_n \to x$, and then to a further subsequence along which $y_n \to y$. By the triangle inequality, $|d(x_n, y_n) - d(x, y)| \le d(x_n, x) + d(y_n, y)$, so $d(x, y) = \operatorname{diam} K$. In the same way, for a nonempty compact set $K$ and a point $p$ there is a point of $K$ nearest to $p$. Chapter 5 derives both facts from a theorem on continuous functions on compact sets.
 
 ::: check chk:cpt-equivalence
 1. Which step of the proof of (1) implies (2) fails for the sequence $x_n = n$ in $\mathbb{R}$? Find the open cover that the proof builds.

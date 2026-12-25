@@ -1,7 +1,7 @@
 ---
 title: Mật độ
 source: content/P1-probability/03-random-variables/05-rv-densities.md
-source_hash: "02828162"
+source_hash: "9a3ca5ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Vậy gần $r$, xác suất vào khoảng $2r$ trên một đơn vị độ dà
 Một **mật độ** của một biến ngẫu nhiên $X$ là một hàm $f : \mathbb{R} \to [0, \infty)$ khả tích Riemann trên mỗi khoảng bị chặn, sao cho
 $$ F_X(x) = \int_{-\infty}^{x} f(t) \, dt \qquad \text{với mọi } x \in \mathbb{R} . $$
 Ta viết $f_X$ cho một mật độ của $X$, và nói rằng $X$ có mật độ, hay $X$ liên tục. Mật độ còn được gọi là mật độ xác suất.
+:::
+
+::: lean def:density
 :::
 
 Tích phân ở đây là một [[riemann-integral]] suy rộng trên một nửa đường thẳng (N1, Chương 12). Hàm $f$ cũng có thể không bị chặn gần hữu hạn điểm, miễn là các tích phân suy rộng hội tụ. Cho $x \to \infty$ và dùng phần 3 của @thm:cdf-properties, ta được $\int_{-\infty}^{\infty} f(t) \, dt = 1$.

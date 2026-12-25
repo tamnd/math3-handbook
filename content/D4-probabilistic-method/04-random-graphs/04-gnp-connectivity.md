@@ -8,7 +8,7 @@ A connected graph on $n \ge 2$ vertices has no isolated vertex, that is, no vert
 
 A count $X$ of rare events often tends to a Poisson law. One proof compares the factorial moments $\mathbb{E}[X^{\underline{r}}]$ with $\lambda^r$, the factorial moments of the Poisson law with mean $\lambda$. Here $X^{\underline{r}}$ counts the ordered $r$-tuples of distinct objects.
 
-::: proposition prop:gnp-factorial-moments (The method of factorial moments)
+::: proposition prop:gnp-factorial-moments (The method of factorial moments) {lean="none: the method of moments for the Poisson law; the proof is long"}
 Let $\lambda > 0$, and let $X_n$ be random variables with values in $\{0, 1, 2, \dots\}$ and finite moments. If $\mathbb{E}[X_n^{\underline{r}}] \to \lambda^r$ for every integer $r \ge 1$, then $\mathbb{P}(X_n = k) \to e^{-\lambda} \lambda^k / k!$ for every $k \ge 0$.
 :::
 
@@ -24,7 +24,7 @@ and for odd $t$ the same holds with $\ge$. Let $t \to \infty$ through even and o
 
 ## Isolated vertices
 
-::: theorem thm:gnp-isolated-poisson (Isolated vertices)
+::: theorem thm:gnp-isolated-poisson (Isolated vertices) {lean="none: rests on prop:gnp-factorial-moments"}
 Let $c$ be a real constant, let $p = (\ln n + c)/n$, and let $X$ be the number of isolated vertices of $G(n, p)$. Then $\mathbb{E}[X^{\underline{r}}] \to e^{-cr}$ for each $r \ge 1$, and $X$ tends in law to the Poisson law with mean $e^{-c}$. In particular $\mathbb{P}(X = 0) \to e^{-e^{-c}}$.
 :::
 
@@ -44,7 +44,7 @@ Isolated vertices of $G(1000, (\ln n + c)/n)$ in 1000 samples (seed 2026), again
 
 ## Connectivity
 
-::: theorem thm:gnp-connectivity (Connectivity of G(n, p))
+::: theorem thm:gnp-connectivity (Connectivity of G(n, p)) {lean="none: rests on thm:gnp-isolated-poisson and a count of small components; the proof is long"}
 Let $c$ be a real constant and $p = (\ln n + c)/n$. Then
 $$ \mathbb{P}(G(n, p) \text{ is connected}) \to e^{-e^{-c}} . $$ {#eq:gnp-connectivity}
 If $c = c(n) \to \infty$, the probability tends to 1, and if $c = c(n) \to -\infty$, it tends to 0.
@@ -81,7 +81,10 @@ Let $Q = (Q_n)$ be a nontrivial increasing property. A function $p^* = p^*(n)$ w
 A threshold function that is not, up to a constant factor, a sharp threshold is called a [coarse threshold]{.idx}.
 :::
 
-::: corollary cor:gnp-connectivity-sharp (Connectivity has a sharp threshold)
+::: lean def:gnp-sharp-threshold
+:::
+
+::: corollary cor:gnp-connectivity-sharp (Connectivity has a sharp threshold) {lean="none: rests on thm:gnp-connectivity"}
 The function $\ln n / n$ is a sharp threshold for connectivity, and also for the property of having no isolated vertex.
 :::
 

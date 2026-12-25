@@ -1,0 +1,13 @@
+key: petersen2016
+type: book
+authors: [Peter Petersen]
+title: Riemannian Geometry
+edition: 3
+series: Graduate Texts in Mathematics 171
+publisher: Springer
+address: Cham
+year: 2016
+isbn: 978-3-319-26652-7
+doi: 10.1007/978-3-319-26654-1
+open: false
+note: A graduate text on Riemannian geometry that starts from many examples, such as warped products and Riemannian submersions, and goes on to curvature, comparison theorems and convergence.

@@ -46,6 +46,9 @@ Run the finite set model on every typed term of Chapter 2 in `tstr.Terms`, with 
 In Lean with Mathlib, run `#check ZFSet` and `#check @Cardinal.IsInaccessible.univ`. Read the universe levels in the output: in which universe does `ZFSet.{u}` live, and which cardinal does the theorem say is inaccessible? Prove with Mathlib that `Cardinal.univ.{0, 1}` is inaccessible and is the cardinal of `Cardinal.{0}`, and relate it to $\kappa_0$ of @fig:tstr-universes.
 :::
 
+::: lean exr:tstr-lean-zfset
+:::
+
 ::: exercise exr:tstr-system-t {level=3}
 In Gödel's System T of @exr:stlc-tait1967, prove that each closed normal term of type $\mathbb{N}$ is a numeral $S(\cdots(S\,0))$. With the normalization of System T, deduce canonicity for System T. Then explain why Peano arithmetic proves, for each closed term of type $\mathbb{N}$, that it reduces to a numeral, but does not prove this for all closed terms at once (@thm:indt-system-t-pa).
 :::

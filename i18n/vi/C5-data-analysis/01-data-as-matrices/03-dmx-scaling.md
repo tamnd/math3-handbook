@@ -1,7 +1,7 @@
 ---
 title: "Quy tâm, co giãn và tương quan"
 source: content/C5-data-analysis/01-data-as-matrices/03-dmx-scaling.md
-source_hash: "7dff5175"
+source_hash: "6ba8d22f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,17 @@ $$ Z = X_c D_s^{-1} , \qquad z_{ij} = \frac{x_{ij} - \bar{x}_j}{s_j} . $$
 Phần tử $z_{ij}$ là điểm z của đối tượng $i$ theo biến $j$.
 :::
 
+::: lean def:dmx-standardized
+:::
+
 Mỗi cột của $Z$ có trung bình 0 và phương sai 1, và không có đơn vị. Con chim cánh cụt đầu tiên của tệp có vây dài 181 mm và khối lượng 3750 g, nên các điểm z của nó là $(181 - 200.92)/14.06 = -1.42$ và $(3750 - 4201.75)/801.95 = -0.56$.
 
 ::: definition def:dmx-correlation-matrix (Ma trận tương quan mẫu)
 Cho $S$ là ma trận hiệp phương sai mẫu của $X$, với đường chéo dương. **Ma trận tương quan mẫu** của $X$ là
 $$ R = D_s^{-1} S D_s^{-1} , \qquad r_{jk} = \frac{s_{jk}}{s_j s_k} . $$
+:::
+
+::: lean def:dmx-correlation-matrix
 :::
 
 Phần tử $r_{jk}$ của nó là phiên bản mẫu của [[correlation|hệ số tương quan]] trong P1, và nó nằm trong $[-1, 1]$ theo bất đẳng thức Cauchy-Schwarz áp dụng cho các cột của $X_c$. Đường chéo của $R$ toàn là số 1. Với dữ liệu chim cánh cụt, các cột theo thứ tự chiều dài mỏ, độ sâu mỏ, chiều dài vây và khối lượng cơ thể,
@@ -41,6 +47,9 @@ Các cột của $Z$ có trung bình 0, nên $Z$ chính là ma trận đã quy t
 $$ \frac{1}{n - 1} Z^{\mathsf T} Z = D_s^{-1} \Big( \frac{1}{n - 1} X_c^{\mathsf T} X_c \Big) D_s^{-1} = D_s^{-1} S D_s^{-1} = R . $$
 Với phần thứ hai, trung bình của $Y$ là $A \bar{x} + c$, nên $Y_c = Y - \mathbf{1}(A\bar{x} + c)^{\mathsf T} = X_c A$, vì $A$ đối xứng. Khi đó $S_Y = \frac{1}{n - 1} A X_c^{\mathsf T} X_c A = A S_X A$. Đường chéo của $S_Y$ là $a_j^2 s_{jj}$, nên các độ lệch chuẩn của $Y$ là $a_j s_j$ và $D_{s,Y} = A D_s$. Các ma trận đường chéo giao hoán với nhau, nên
 $$ R_Y = (A D_s)^{-1} A S_X A (A D_s)^{-1} = D_s^{-1} A^{-1} A S_X A A^{-1} D_s^{-1} = R_X . $$
+:::
+
+::: lean prop:dmx-correlation-scaling
 :::
 
 Mệnh đề cần $A$ dương. Một $a_j$ âm đổi dấu hàng và cột $j$ của $R$, còn một ma trận $A$ không phải đường chéo thì trộn các biến với nhau. @exr:dmx-rescaled-copy xem xét chuyện dấu.

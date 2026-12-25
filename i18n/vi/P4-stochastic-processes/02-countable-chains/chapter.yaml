@@ -1,0 +1,9 @@
+title: "Xích Markov trên không gian đếm được"
+budget: 32
+concepts: [hitting-time, return-time, chain-excursion, invariant-measure-chain, null-recurrent-state, kac-formula, markov-chain-ergodic-theorem]
+figures: [p4-cmc-opening, p4-cmc-reflected-walk, p4-cmc-excursions, p4-cmc-invariant, p4-cmc-return-tail, p4-cmc-birth-death, p4-cmc-ergodic, p4-cmc-coupling, p4-cmc-cyclic, p4-cmc-map]
+sources: [markov1906, gabrielneumann1962, noaaghcnd2026, menne2012, polya1921, ehrenfest1907, doeblin1938, kac1947, norris1997, durrett2016, durrett2019, mathlib2026]
+source: content/P4-stochastic-processes/02-countable-chains/chapter.yaml
+source_hash: "2f2f9573"
+translator: agent
+reviewed_by: ""

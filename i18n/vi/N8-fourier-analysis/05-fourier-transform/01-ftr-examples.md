@@ -1,7 +1,7 @@
 ---
 title: "Từ chuỗi đến tích phân"
 source: content/N8-fourier-analysis/05-fourier-transform/01-ftr-examples.md
-source_hash: "53f2f92f"
+source_hash: "28151866"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ tức là đường cong của @fig:ftr-opening sai khác thừa số $1 - (-1)^
 Cho $f \in L^1(\mathbb{R}^n)$. Ta gọi **biến đổi Fourier** của $f$ là hàm trên $\mathbb{R}^n$
 $$ \hat f(\xi) = \int_{\mathbb{R}^n} f(x) \, e^{-2\pi i x \cdot \xi} \, dx , \qquad \xi \in \mathbb{R}^n , $$ {#eq:ftr-transform}
 trong đó $x \cdot \xi = x_1 \xi_1 + \dots + x_n \xi_n$.
+:::
+
+::: lean def:ftr-fourier-transform
 :::
 
 Tích phân hội tụ tuyệt đối với mọi $\xi$, vì $|e^{-2\pi i x \cdot \xi}| = 1$. Biến $\xi$ là tần số, và $\hat f(\xi)$ đo lượng sóng $e^{2\pi i x \cdot \xi}$ mà hàm $f$ chứa. Các hàm bằng nhau hầu khắp nơi có cùng biến đổi. Ta viết $\mathbf{1}_A$ cho hàm chỉ thị của một tập $A$.

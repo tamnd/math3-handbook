@@ -38,6 +38,9 @@ Every basis of $\mathbb{R}$ over $\mathbb{Q}$ is uncountable.
 Suppose that $\mathbb{R}$ had a finite or countable basis over $\mathbb{Q}$. Then the proof of @prop:fld-sequences-no-countable-basis would show that $\mathbb{R}$ is countable. The combinations of the first $n$ vectors form a countable set for each $n$, and $\mathbb{R}$ would be the countable union of these sets. But $\mathbb{R}$ is uncountable by Cantor's diagonal argument (@thm:cantor-diagonal).
 :::
 
+::: lean prop:fld-r-over-q
+:::
+
 Finitely many real numbers span only a small part of $\mathbb{R}$, but that part can be dense. @fig:fld-q-span shows this for the span of $1$ and $\sqrt{2}$.
 
 ::: figure fig:fld-q-span {fig=a2-fld-q-span width=0.95}
@@ -48,7 +51,7 @@ The numbers $a + b\sqrt{2}$ in $[0, 1]$ with whole numbers $a$ and $b$ and $|b| 
 
 Over a field $\mathbb{F}_q$ with $q$ elements, the space $\mathbb{F}_q^n$ is finite, with $q^n$ vectors, and we can count its subspaces. The lines of the plane over $\mathbb{F}_3$ were a first case: $\mathbb{F}_3^2$ has 4 subspaces of dimension 1.
 
-::: proposition prop:fld-count-subspaces (The number of subspaces)
+::: proposition prop:fld-count-subspaces (The number of subspaces) {lean="none: Mathlib has no count of the subspaces of a given dimension of a finite vector space, the Gaussian binomial coefficient"}
 Let $q$ be the number of elements of a finite field $F$. The number of subspaces of dimension $k$ in $F^n$ is
 $$ \binom{n}{k}_{q} = \frac{(q^n - 1)(q^n - q) \cdots (q^n - q^{k - 1})}{(q^k - 1)(q^k - q) \cdots (q^k - q^{k - 1})} . $$ {#eq:fld-gaussian-binomial}
 :::

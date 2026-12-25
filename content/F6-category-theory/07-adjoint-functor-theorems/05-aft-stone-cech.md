@@ -20,6 +20,9 @@ Let $f, g \colon K \to L$ be continuous maps of compact Hausdorff spaces. Their 
 By @thm:lim-products-equalizers, $\mathsf{CHaus}$ is complete, with each limit built from products and equalizers that are the same as in $\mathsf{Top}$. So $I$ preserves limits.
 :::
 
+::: lean prop:aft-compact-complete
+:::
+
 The Hausdorff condition is used twice: for the closed diagonal, and later for the bound on size. Compact spaces that are not Hausdorff have the same products, by Tychonoff's theorem, but an equalizer of two maps into a space that is not Hausdorff need not be closed.
 
 ## A bound on size
@@ -40,6 +43,9 @@ For $y \in Y$, let $\tau(y) = \{ U \cap D : U \text{ open}, \ y \in U \}$, a set
 Let $y \ne z$, and let $U \ni y$ and $V \ni z$ be disjoint open sets. Then $U \cap D \in \tau(y)$. Suppose that $U \cap D \in \tau(z)$, so $U \cap D = W \cap D$ for an open set $W \ni z$. The open set $W \cap V$ contains $z$, so it meets the dense set $D$ at some point $d$. Then $d \in W \cap D = U \cap D$, so $d \in U \cap V$, which is empty. So $U \cap D \notin \tau(z)$, and $\tau(y) \ne \tau(z)$.
 :::
 
+::: lean lem:aft-dense-bound
+:::
+
 The Hausdorff condition is needed. An indiscrete space $Y$ of any size has the dense subset $\{y\}$ for each $y \in Y$, and $\tau$ is constant. The program behind @fig:aft-stone-cech finds the smallest such failures: the indiscrete space with $2$ points, and the Sierpiński space $\{0, 1\}$ with the open sets $\varnothing$, $\{1\}$, $\{0, 1\}$ and $D = \{1\}$.
 
 ## The compactification
@@ -52,6 +58,9 @@ The inclusion $I \colon \mathsf{CHaus} \to \mathsf{Top}$ has a left adjoint $\be
 By @prop:aft-compact-complete, $\mathsf{CHaus}$ is complete and $I$ preserves limits. Let $X$ be a space, let $\kappa = 2^{2^{|X|}}$, and let $M$ be a set with $|M| = \kappa$. Let $\Sigma$ be the set of the pairs $(K, f)$ of a compact Hausdorff space $K$ whose underlying set is a subset of $M$ and a continuous map $f \colon X \to K$. A topology on $A \subseteq M$ is a subset of $\mathcal{P}(A)$, so $\Sigma$ is a set.
 
 Let $g \colon X \to L$ be a continuous map into a compact Hausdorff space. Let $L'$ be the closure of $g(X)$ in $L$. It is compact by @thm:tcpt-closed-subset and Hausdorff as a subspace, and $g(X)$ is dense in $L'$. By @lem:aft-dense-bound, $|L'| \le 2^{2^{|g(X)|}} \le \kappa$. Move the topology of $L'$ to a subset of $M$ by a bijection $\beta'$, and let $K$ be the result and $f = \beta' \circ g$. Then $(K, f) \in \Sigma$, and $g$ is $f$ followed by the homeomorphism $K \to L'$ and the inclusion $L' \to L$. So $\Sigma$ is a solution set at $X$, and @thm:aft-general gives a left adjoint.
+:::
+
+::: lean prop:aft-stone-cech
 :::
 
 By @thm:adj-unique, this $\beta X$ is the space of @prop:adj-stone-cech, up to a unique homeomorphism that respects the maps from $X$. The two proofs use different tools. The proof of Chapter 6 needs the interval $[0, 1]$ and the maps into it, and it gives a concrete model. The proof here needs only Tychonoff's theorem and @lem:aft-dense-bound, and the interval does not appear. @sec:aft-special gives a third proof, by the special adjoint functor theorem, in which the interval returns as a coseparator.

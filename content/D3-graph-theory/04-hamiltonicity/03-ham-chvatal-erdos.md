@@ -4,7 +4,7 @@ title: The Chvátal-Erdős theorem
 
 The conditions so far count degrees. A graph can have small degrees and still be Hamiltonian for a structural reason: it is hard to cut, and it has no large set of vertices that avoid each other. Chvátal and Erdős compared two numbers [@chvatal1972]. The connectivity $\kappa(G)$ of Chapter 1 is the least size of a separating set. The independence number $\alpha(G)$ of D1 is the largest size of an [[independent-set|independent set]].
 
-::: theorem thm:ham-chvatal-erdos (Chvátal and Erdős)
+::: theorem thm:ham-chvatal-erdos (Chvátal and Erdős) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 Let $G$ have $n \ge 3$ vertices. If $\kappa(G) \ge \alpha(G)$, then $G$ is Hamiltonian.
 :::
 
@@ -30,7 +30,7 @@ The theorem is sharp. The graph $K_{k,k+1}$ has $\kappa = k$ and $\alpha = k + 1
 
 The join with $K_1$ gives the version for paths.
 
-::: corollary cor:ham-path-chvatal-erdos (Paths)
+::: corollary cor:ham-path-chvatal-erdos (Paths) {lean="none: rests on thm:ham-chvatal-erdos"}
 If $\kappa(G) \ge \alpha(G) - 1$, then $G$ is traceable.
 :::
 

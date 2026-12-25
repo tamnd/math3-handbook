@@ -13,7 +13,7 @@ The problem @eq:lpsx-standard is then called the primal problem. Its value is $p
 :::
 
 The dual has one variable for each equation of the primal and one constraint for each variable of the primal. For a problem with inequalities the same pairing holds. The primal and the dual
-$$ \text{minimize } \langle c, x \rangle \ \text{ s.t. } \ Ax \ge b , \ x \ge 0 \qquad \text{and} \qquad \text{maximize } \langle b, y \rangle \ \text{ s.t. } \ A^{\mathsf T} y \le c , \ y \ge 0 $$ {#eq:lpsx-dual-inequality}
+$$ \begin{gathered} \text{minimize } \langle c, x \rangle \ \text{ s.t. } \ Ax \ge b , \ x \ge 0 \\ \text{and} \qquad \text{maximize } \langle b, y \rangle \ \text{ s.t. } \ A^{\mathsf T} y \le c , \ y \ge 0 \end{gathered} $$ {#eq:lpsx-dual-inequality}
 are a pair, since the surplus variables of $Ax - s = b$ add the columns $-e_i$ to the matrix, and their constraints $-y_i \le 0$ make $y \ge 0$. In general the rules are these, for a primal problem that minimizes.
 
 | Primal | Dual |
@@ -41,7 +41,7 @@ This is a special case of @thm:ldual-weak, with a one-line proof. The number @eq
 
 ## The duality theorem
 
-::: theorem thm:lpsx-duality (Duality theorem of linear programming)
+::: theorem thm:lpsx-duality (Duality theorem of linear programming) {lean="none: Mathlib has no duality theorem for linear programs and no proof that a finitely generated cone is closed"}
 If the primal problem @eq:lpsx-standard has a finite optimal value $p^*$, then the dual @eq:lpsx-dual has an optimal solution, and $d^* = p^*$. Both optimal values are attained.
 :::
 
@@ -59,7 +59,7 @@ The second proof says more: the optimal dual solution can be read from the last 
 
 ## Complementary slackness and the four cases
 
-::: proposition prop:lpsx-complementary-slackness (Complementary slackness)
+::: proposition prop:lpsx-complementary-slackness (Complementary slackness) {lean="none: the direction from optimality needs the duality theorem, which Mathlib does not have"}
 Let $x$ be feasible for @eq:lpsx-standard and $y$ feasible for @eq:lpsx-dual. Then $x$ and $y$ are both optimal if and only if
 $$ x_j \, (c - A^{\mathsf T} y)_j = 0 \quad \text{for all } j . $$ {#eq:lpsx-complementary}
 For the pair @eq:lpsx-dual-inequality the condition is $x_j (c - A^{\mathsf T} y)_j = 0$ for all $j$ and $y_i (Ax - b)_i = 0$ for all $i$.
@@ -75,7 +75,7 @@ This is the condition of [[complementary-slackness|complementary slackness]] of 
 A pair of dual problems. (a) The primal problem: minimize $2x_1 + 3x_2$ subject to $x_1 + x_2 \ge 2$, $x_1 + 3x_2 \ge 3$ and $x \ge 0$. Its feasible set is unbounded, and the dashed line of the cost $\frac92$ touches it at $(\frac32, \frac12)$. (b) The dual problem: maximize $2y_1 + 3y_2$ subject to $y_1 + y_2 \le 2$, $y_1 + 3y_2 \le 3$ and $y \ge 0$. The dashed line of the value $\frac92$ touches its feasible set at $(\frac32, \frac12)$. Both values are $\frac92$, and the four conditions of complementary slackness hold.
 :::
 
-::: proposition prop:lpsx-four-cases (The four cases)
+::: proposition prop:lpsx-four-cases (The four cases) {lean="none: the proof needs the duality theorem, which Mathlib does not have"}
 For a primal problem @eq:lpsx-standard and its dual @eq:lpsx-dual, exactly one of the following holds.
 
 1. Both have optimal solutions, and $p^* = d^*$.
@@ -94,7 +94,7 @@ All four cases occur. The diet problem is case 1. For case 2, take "minimize $-x
 
 The dual solution measures how the optimal cost depends on $b$. Let $p^*(b)$ be the optimal value of @eq:lpsx-standard as a function of the right side.
 
-::: proposition prop:lpsx-shadow-prices (Shadow prices)
+::: proposition prop:lpsx-shadow-prices (Shadow prices) {lean="none: the proof needs the duality theorem and the stability of an optimal basis, which Mathlib does not have"}
 1. Let $B$ be an optimal basis for the right side $b$, with $x_B = A_B^{-1} b > 0$, and let $y = A_B^{-\mathsf T} c_B$. Then $B$ stays optimal for all $b'$ near $b$, and $p^*(b') = \langle b', y \rangle$. In particular $\partial p^* / \partial b_i = y_i$.
 2. If the dual feasible set is not empty, there are finitely many points $y^1, \dots, y^k$ of it such that $p^*(b) = \max_l \langle b, y^l \rangle$ for every $b$ with a finite $p^*(b)$. So $p^*$ is convex and piecewise linear there.
 :::

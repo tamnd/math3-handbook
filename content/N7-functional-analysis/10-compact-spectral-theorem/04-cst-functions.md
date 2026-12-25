@@ -28,6 +28,9 @@ $R$ is @eq:cst-function for $f(\mu) = \sqrt{\mu}$, with $f(0) = 0$ and $\sqrt{\m
 Let $S \in B(H)$ be positive with $S^2 = T$. Then $S T = S^3 = T S$. So $S$ maps each eigenspace $\ker(\mu - T)$ into itself: if $T x = \mu x$, then $T S x = S T x = \mu S x$. For $\mu \ne 0$ this eigenspace is finite-dimensional, and the restriction of $S$ to it is a positive operator with square $\mu I$. By @thm:spec-square-root it equals $\sqrt{\mu} \, I$. For $x \in \ker T$, $\lVert S x \rVert^2 = \langle x, S^2 x \rangle = \langle x, T x \rangle = 0$. So $S$ and $R$ agree on each $e_n$ and on $\ker T$. Both are continuous, so $S = R$ by part 3 of @thm:cst-spectral.
 :::
 
+::: lean prop:cst-square-root
+:::
+
 The operator $R$ is the [[operator-square-root|square root]] $\sqrt{T}$, as in A2. @exr:cst-sqrt-k finds $\sqrt{K}$.
 
 ## Singular values
@@ -36,6 +39,9 @@ Now let $H_1$ and $H_2$ be Hilbert spaces, and let $T \colon H_1 \to H_2$ be com
 
 ::: definition def:cst-singular-values (Singular values of a compact operator)
 Let $T \colon H_1 \to H_2$ be a compact operator between Hilbert spaces. The [[singular-value|singular values]] of $T$ are the numbers $s_1(T) \ge s_2(T) \ge \cdots > 0$ whose squares are the nonzero eigenvalues of $T^* T$, each listed as often as the dimension of its eigenspace.
+:::
+
+::: lean def:cst-singular-values
 :::
 
 So for $T \ne 0$, $s_1(T)^2 = \lVert T^* T \rVert = \lVert T \rVert^2$ by @prop:cst-norm-eigenvalue and @thm:sptr-adjoint, and $s_1(T) = \lVert T \rVert$. For a matrix these are the singular values of A1. If $T$ is self-adjoint, then $T^* T = T^2$ has the eigenvalues $\mu_n^2$, and $s_n(T) = |\mu_n|$ after the $\mu_n$ are sorted by modulus.
@@ -50,13 +56,16 @@ If there are infinitely many $s_n$, then the sum of the first $N$ terms differs 
 First, $\langle \tilde e_m, \tilde e_n \rangle = \langle T e_m, T e_n \rangle / (s_m s_n) = \langle e_m, T^* T e_n \rangle / (s_m s_n) = (s_n / s_m) \langle e_m, e_n \rangle$, which is $1$ for $m = n$ and $0$ otherwise. By part 3 of @thm:cst-spectral for $T^* T$, each $x \in H_1$ is $x = \sum_n \langle e_n, x \rangle e_n + x_0$ with $x_0 \in \ker T^* T = \ker T$. Apply the continuous $T$. Since $T e_n = s_n \tilde e_n$, this gives @eq:cst-schmidt. The rest of the series is $\sum_{n > N} s_n \langle e_n, x \rangle \tilde e_n$. Its norm is at most $s_{N+1} \lVert x \rVert$ by Bessel's inequality, with equality for $x = e_{N+1}$.
 :::
 
+::: lean thm:cst-schmidt
+:::
+
 So the Schmidt expansion gives a second proof of @prop:fred-finite-rank-limit. @exr:cst-schmidt-best shows that no operator of rank $N$ comes closer to $T$ than $s_{N+1}$.
 
 ## The singular values of $V$
 
 The Volterra operator $V f(x) = \int_0^x f$ has no eigenvalues (@ex:sptr-volterra-no-eigenvalue), but its singular values are explicit. By @ex:sptr-volterra-adjoint, $V^* g(x) = \int_x^1 g$.
 
-::: proposition prop:cst-volterra-norm (The singular values of $V$)
+::: proposition prop:cst-volterra-norm (The singular values of $V$) {lean="none: Mathlib does not have the complete system of cosines with half-integer frequencies on an interval"}
 The operator $V^* V$ is the integral operator on $L^2[0, 1]$ with the kernel $1 - \max(x, y)$. Its eigenvalues are $1/((n - \frac12)^2 \pi^2)$, $n \ge 1$, with the eigenfunctions $\sqrt2 \cos((n - \frac12) \pi x)$, and these form a complete orthonormal system of $L^2[0, 1]$. So
 $$ s_n(V) = \frac{1}{(n - \frac12) \pi} , \qquad \lVert V \rVert = s_1(V) = \frac{2}{\pi} . $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: Hàm, tập con và từ
 source: content/D1-discrete-mathematics/01-counting/04-functions-subsets-words.md
-source_hash: "031d1f0e"
+source_hash: "7589f558"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một ổ khóa xe đạp có ba bánh số, mỗi bánh mang các chữ số t�
 
 ::: definition def:word (Từ)
 Cho $A$ là một tập hữu hạn, gọi là [bảng chữ cái]{.idx}, và cho $k \ge 0$ là một số nguyên. Một **từ** độ dài $k$ trên $A$ là một danh sách $(a_1, a_2, \dots, a_k)$ các phần tử của $A$, viết là $a_1a_2 \cdots a_k$. Tập các từ này là $A^k$. Với $k = 0$ có đúng một từ, đó là [từ rỗng]{.idx}.
+:::
+
+::: lean def:word
 :::
 
 Các cách đặt khóa là các từ độ dài 3 trên $\{0, 1, \dots, 9\}$. Các [từ nhị phân]{.idx} độ dài 3 là các từ trên $\{0, 1\}$: 000, 001, 010, 011, 100, 101, 110, 111. Một chuỗi DNA là một từ trên $\{\mathrm{A}, \mathrm{C}, \mathrm{G}, \mathrm{T}\}$. Một phản ví dụ: tập $\{0, 4, 7\}$ không phải là một từ, vì nó không có thứ tự, và $\{0, 4, 7\} = \{7, 4, 0\}$.
@@ -57,6 +60,9 @@ Cho $A$ là một tập hữu hạn có $n$ phần tử. [[power-set|Tập lũy 
 Ánh xạ $S \mapsto \chi_S$ gửi mỗi tập con của $A$ tới một hàm từ $A$ tới $\{0, 1\}$. Nó là một song ánh. Ánh xạ ngược của nó gửi một hàm $g \colon A \to \{0, 1\}$ tới tập con $\{x \in A : g(x) = 1\}$, và hai ánh xạ triệt tiêu lẫn nhau: tập con ứng với $\chi_S$ là $S$, và hàm chỉ thị của $\{x : g(x) = 1\}$ là $g$. Theo @thm:count-functions, có $2^n$ hàm từ $A$ tới $\{0, 1\}$, nên $\lvert \mathcal{P}(A) \rvert = 2^n$ theo @prop:cnt-same-size.
 :::
 
+::: lean thm:count-subsets
+:::
+
 Các điều kiện trên tập con thường trở thành các vị trí cố định của từ. Các tập con của $[10]$ chứa 1 và không chứa 2 có các từ bắt đầu bằng 10. Tám vị trí còn lại tự do, nên có $2^8 = 256$ tập con như thế.
 
 ## Liệt kê bằng một chương trình
@@ -68,6 +74,9 @@ Chứng minh của @thm:count-subsets cũng là một phương pháp liệt kê 
 2. $\quad S \gets \varnothing$
 3. $\quad$ với $i$ từ 0 đến $n - 1$: nếu bit $i$ của $\mathit{mask}$ bằng 1, thêm $i + 1$ vào $S$
 4. $\quad$ xuất $S$
+:::
+
+::: lean alg:enumerate-subsets
 :::
 
 ```go file=examples/D1/enumerate/enumerate.go region=subsets
@@ -90,6 +99,9 @@ Với các từ trên một bảng chữ cái có $m$ chữ cái, hãy hình dun
 3. $\quad$ xuất từ trên các bánh
 4. $\quad$ từ phải sang, đưa mỗi bánh đang chỉ chữ cái cuối về chữ cái đầu
 5. $\quad$ nếu không còn bánh nào, dừng; nếu còn, cho bánh kế tiếp tiến thêm một chữ cái
+:::
+
+::: lean alg:cnt-enumerate-words
 :::
 
 ```go file=examples/D1/enumerate/enumerate.go region=words

@@ -1,7 +1,7 @@
 ---
 title: "Vectơ Runge-Lenz"
 source: content/C8-classical-mechanics/01-newton-two-body/07-nwtn-runge-lenz.md
-source_hash: "eff39c1a"
+source_hash: "710d6def"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \mathbf{A} = \mathbf{x}' \times \mathbf{M} - k \frac{\mathbf{x}}{\lvert \math
 Nó cũng được gọi là vectơ Laplace-Runge-Lenz, và, khi chia cho $k$, là vectơ tâm sai.
 :::
 
+::: lean def:nwtn-runge-lenz
+:::
+
 ::: theorem thm:nwtn-runge-lenz (Vectơ Runge-Lenz không đổi)
 Dọc theo mọi chuyển động của bài toán Kepler:
 
@@ -25,6 +28,9 @@ Dọc theo mọi chuyển động của bài toán Kepler:
 
 ::: proof
 Phần 1 là @exr:nwtn-runge-lenz. Với phần 2, $(\mathbf{x}' \times \mathbf{M}) \cdot \mathbf{M} = 0$ theo @prop:cross-orthogonal, và $\mathbf{x} \cdot \mathbf{M} = m\,\mathbf{x} \cdot (\mathbf{x} \times \mathbf{x}') = 0$ vì cùng lý do.
+:::
+
+::: lean thm:nwtn-runge-lenz
 :::
 
 ::: corollary cor:nwtn-orbit-from-a (Quỹ đạo từ vectơ Runge-Lenz)
@@ -41,6 +47,9 @@ Cho $M > 0$, và cho $p$ và $e$ như trong @eq:nwtn-p-e. Khi đó:
 2 và 3. Nếu $\mathbf{A} = \mathbf{0}$, phần 1 cho đường tròn $r = p$, và $e = 0$ theo @thm:nwtn-kepler-orbit. Nếu $\mathbf{A} \ne \mathbf{0}$, gọi $\theta$ là góc từ $\mathbf{A}$ đến $\mathbf{x}$ trong mặt phẳng của quỹ đạo. Phần 1 trở thành $\lvert\mathbf{A}\rvert r\cos\theta = M^2/m - kr$, nên
 $$ r = \frac{p}{1 + (\lvert\mathbf{A}\rvert/k)\cos\theta} . $$
 Theo @thm:nwtn-kepler-orbit, ta cũng có $r = p/(1 + e\cos(\theta - \theta_0))$. Vậy $e\cos(\theta - \theta_0) = (\lvert\mathbf{A}\rvert/k)\cos\theta$ trên một khoảng các góc. Hai đa thức lượng giác bậc 1 trùng nhau trên một khoảng thì trùng nhau ở mọi nơi, nên $e = \lvert\mathbf{A}\rvert/k$, và $\theta_0 = 0$ vì $e > 0$. Khi đó $r$ nhỏ nhất tại $\theta = 0$, theo hướng của $\mathbf{A}$.
+:::
+
+::: lean cor:nwtn-orbit-from-a
 :::
 
 Vậy $\lvert\mathbf{A}\rvert^2 = k^2 + 2EM^2/m$ theo @eq:nwtn-p-e, và bảy hằng số $E$, $\mathbf{M}$, $\mathbf{A}$ không độc lập.
@@ -99,7 +108,7 @@ Trong một trường xuyên tâm tổng quát, cho một quỹ đạo bị ch�
 
 Có hai trường làm đóng mọi quỹ đạo bị chặn với $\mathbf{M} \ne \mathbf{0}$: trường Kepler và trường của một lò xo, $U = ar^2$, có các quỹ đạo là các đường elip với tâm tại gốc tọa độ. Bertrand đã chứng minh rằng không có trường nào khác [@bertrand1873].
 
-::: theorem thm:nwtn-bertrand (Định lý Bertrand)
+::: theorem thm:nwtn-bertrand (Định lý Bertrand) {lean="none: sách phát biểu định lý mà không chứng minh, và Mathlib không có nó"}
 Cho $U$ là một hàm trơn trên $r > 0$, và giả sử trường xuyên tâm có thế năng $U$ có các quỹ đạo bị chặn với $\mathbf{M} \ne \mathbf{0}$. Nếu tất cả các quỹ đạo này đều đóng, thì, sai khác một hằng số cộng, $U = ar^2$ với $a > 0$ hoặc $U = -k/r$ với $k > 0$.
 :::
 

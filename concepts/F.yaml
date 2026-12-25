@@ -2336,7 +2336,7 @@
 - id: axiom-of-extensionality
   term:
     en: axiom of extensionality
-    vi: tiên đề mở rộng
+    vi: tiên đề ngoại diên
   home: F3/01-paradoxes-axioms/03-zfc-separation
   prerequisites: [set, element]
   mathlib: ZFSet.ext
@@ -2977,6 +2977,7 @@
     vi: đánh số Gödel
   forms:
     en: [Gödel number, Gödel numbers]
+    vi: [số Gödel]
   home: F2/11-incompleteness/01-inc-numbering
   prerequisites: [first-order-formula, first-order-derivation, fundamental-theorem-of-arithmetic]
 - id: godel-beta-function
@@ -2993,6 +2994,7 @@
     vi: hàm biểu diễn được
   forms:
     en: [representable functions, represents]
+    vi: [biểu diễn]
   home: F2/11-incompleteness/03-inc-representable
   prerequisites: [robinson-arithmetic, godel-beta-function]
 - id: diagonal-lemma
@@ -5384,7 +5386,7 @@
 - id: normalization-by-evaluation
   term:
     en: normalization by evaluation
-    vi: chuẩn hóa bằng định giá
+    vi: chuẩn hóa bằng tính giá trị
   home: F7/07-dependent-types/06-dept-checking
   prerequisites: [conversion-rule]
 - id: calculus-of-inductive-constructions
@@ -6003,3 +6005,508 @@
     vi: [dừng bị chặn]
   home: F5/14-time/03-pnp-feasible
   prerequisites: [halting-problem, time-complexity]
+# F9 Chapter 1: models of ZFC and absoluteness
+- id: relativization
+  term:
+    en: relativization
+    vi: sự tương đối hóa
+  forms:
+    en: [relativizations, relativized, relativize]
+    vi: [tương đối hóa]
+  home: F9/01-models-absoluteness/02-absm-relativization
+  prerequisites: [zfc]
+- id: inner-model
+  term:
+    en: inner model
+    vi: mô hình trong
+  forms:
+    en: [inner models]
+    vi: [các mô hình trong]
+  home: F9/01-models-absoluteness/02-absm-relativization
+  prerequisites: [relativization, transitive-set]
+- id: hereditary-cardinality
+  term:
+    en: hereditary cardinality
+    vi: bản số di truyền
+  forms:
+    en: [hereditarily countable]
+    vi: [đếm được di truyền]
+  home: F9/01-models-absoluteness/03-absm-axioms
+  prerequisites: [transitive-closure]
+- id: absolute-formula
+  term:
+    en: absolute formula
+    vi: công thức tuyệt đối
+  forms:
+    en: [absolute formulas, absoluteness, upward absolute, downward absolute]
+    vi: [tính tuyệt đối, tuyệt đối đi lên, tuyệt đối đi xuống]
+  home: F9/01-models-absoluteness/04-absm-delta-zero
+  prerequisites: [relativization]
+- id: set-theory-delta-zero-formula
+  term:
+    en: Δ₀ formula of set theory
+    vi: công thức Δ₀ của lý thuyết tập hợp
+  forms:
+    en: [$\Delta_0$ formulas of set theory, $\Delta_0$ formula of set theory, Δ₀ formulas of set theory]
+    vi: [công thức $\Delta_0$ của lý thuyết tập hợp]
+  home: F9/01-models-absoluteness/04-absm-delta-zero
+  prerequisites: [zfc, transitive-set]
+- id: countable-transitive-model
+  term:
+    en: countable transitive model
+    vi: mô hình bắc cầu đếm được
+  forms:
+    en: [countable transitive models]
+    vi: [các mô hình bắc cầu đếm được]
+  home: F9/01-models-absoluteness/07-absm-ctm
+  prerequisites: [relativization, transitive-set, elementary-substructure, mostowski-collapse, zf-reflection-principle]
+# F9 Chapter 2: the constructible universe
+- id: definable-power-set
+  term:
+    en: definable power set
+    vi: tập lũy thừa định nghĩa được
+  forms:
+    en: [definable power sets]
+    vi: [các tập lũy thừa định nghĩa được]
+  home: F9/02-constructible-universe/02-cstr-definable
+  prerequisites: [definable-set, zfc]
+- id: constructible-universe
+  term:
+    en: constructible universe
+    vi: vũ trụ xây dựng được
+  forms:
+    en: [constructible hierarchy, constructible in the sense of Gödel]
+    vi: [phân cấp xây dựng được, xây dựng được theo nghĩa Gödel]
+  home: F9/02-constructible-universe/03-cstr-levels
+  prerequisites: [definable-power-set, transfinite-recursion]
+- id: axiom-of-constructibility
+  term:
+    en: axiom of constructibility
+    vi: tiên đề về tính xây dựng được
+  forms:
+    en: ['$\mathbf{V} = \mathbf{L}$']
+    vi: ['$\mathbf{V} = \mathbf{L}$']
+  home: F9/02-constructible-universe/05-cstr-minimal
+  prerequisites: [constructible-universe, inner-model]
+- id: relative-constructibility
+  term:
+    en: relative constructibility
+    vi: tính xây dựng được tương đối
+  forms:
+    en: [constructible relative to a set]
+    vi: [xây dựng được tương đối với một tập]
+  home: F9/02-constructible-universe/07-cstr-relative
+  prerequisites: [constructible-universe]
+- id: ordinal-definable-set
+  term:
+    en: ordinal definable set
+    vi: tập định nghĩa được từ số thứ tự
+  forms:
+    en: [ordinal definable, ordinal definable sets, definable from ordinals]
+    vi: [định nghĩa được từ số thứ tự, các tập định nghĩa được từ số thứ tự]
+  home: F9/02-constructible-universe/08-cstr-hod
+  prerequisites: [definable-set, zf-reflection-principle]
+- id: hereditarily-ordinal-definable-set
+  term:
+    en: hereditarily ordinal definable set
+    vi: tập định nghĩa được di truyền từ số thứ tự
+  forms:
+    en: [hereditarily ordinal definable, hereditarily ordinal definable sets]
+    vi: [định nghĩa được di truyền từ số thứ tự]
+  home: F9/02-constructible-universe/08-cstr-hod
+  prerequisites: [ordinal-definable-set, inner-model]
+# F9 Chapter 3: AC and GCH in L
+- id: canonical-well-order-of-l
+  term:
+    en: canonical well-order of L
+    vi: thứ tự tốt chính tắc của L
+  forms:
+    en: ['canonical well-order of $\mathbf{L}$']
+    vi: ['thứ tự tốt chính tắc của $\mathbf{L}$']
+  home: F9/03-choice-gch-in-l/02-gchl-order
+  prerequisites: [constructible-universe, well-order]
+- id: condensation-lemma
+  term:
+    en: condensation lemma
+    vi: bổ đề cô đặc
+  forms:
+    en: [condensation]
+    vi: [sự cô đặc]
+  home: F9/03-choice-gch-in-l/03-gchl-condensation
+  prerequisites: [constructible-universe, elementary-substructure, mostowski-collapse]
+- id: diamond-principle
+  term:
+    en: diamond principle
+    vi: nguyên lý kim cương
+  forms:
+    en: [diamond sequence, diamond sequences, Jensen's principle]
+    vi: [dãy kim cương]
+  home: F9/03-choice-gch-in-l/06-gchl-diamond
+  prerequisites: [club-set, stationary-set]
+- id: suslin-line
+  term:
+    en: Suslin line
+    vi: đường thẳng Suslin
+  forms:
+    en: [Suslin lines]
+    vi: [các đường thẳng Suslin]
+  home: F9/03-choice-gch-in-l/07-gchl-suslin
+  prerequisites: [total-order]
+- id: suslin-hypothesis
+  term:
+    en: Suslin's hypothesis
+    vi: giả thuyết Suslin
+  forms:
+    en: [SH]
+    vi: [SH]
+  home: F9/03-choice-gch-in-l/07-gchl-suslin
+  prerequisites: [suslin-line]
+- id: set-theoretic-tree
+  term:
+    en: tree in set theory
+    vi: cây trong lý thuyết tập hợp
+  forms:
+    en: [trees in set theory]
+    vi: [các cây trong lý thuyết tập hợp]
+  home: F9/03-choice-gch-in-l/07-gchl-suslin
+  prerequisites: [well-order]
+- id: aronszajn-tree
+  term:
+    en: Aronszajn tree
+    vi: cây Aronszajn
+  forms:
+    en: [Aronszajn trees]
+    vi: [các cây Aronszajn]
+  home: F9/03-choice-gch-in-l/07-gchl-suslin
+  prerequisites: [set-theoretic-tree]
+- id: suslin-tree
+  term:
+    en: Suslin tree
+    vi: cây Suslin
+  forms:
+    en: [Suslin trees]
+    vi: [các cây Suslin]
+  home: F9/03-choice-gch-in-l/07-gchl-suslin
+  prerequisites: [set-theoretic-tree]
+# F9 Chapter 4: forcing posets, dense sets and generic filters
+- id: forcing-poset
+  term:
+    en: forcing poset
+    vi: poset forcing
+  forms:
+    en: [forcing posets]
+    vi: [các poset forcing]
+  home: F9/04-forcing-posets/02-fpos-posets
+  prerequisites: [partial-order]
+- id: compatible-conditions
+  term:
+    en: compatible conditions
+    vi: các điều kiện tương thích
+  forms:
+    en: [incompatible conditions]
+    vi: [các điều kiện không tương thích]
+  home: F9/04-forcing-posets/02-fpos-posets
+  prerequisites: [forcing-poset]
+- id: dense-subset-of-poset
+  term:
+    en: dense subset of a poset
+    vi: tập con trù mật của poset
+  forms:
+    en: [dense subset of the poset, dense subsets of a poset, open dense set of conditions, predense set]
+    vi: [tập con trù mật của một poset, tập điều kiện mở trù mật, tập tiền trù mật]
+  home: F9/04-forcing-posets/02-fpos-posets
+  prerequisites: [forcing-poset, compatible-conditions]
+- id: generic-filter
+  term:
+    en: generic filter
+    vi: bộ lọc generic
+  forms:
+    en: [generic filters]
+    vi: [các bộ lọc generic]
+  home: F9/04-forcing-posets/03-fpos-generic
+  prerequisites: [dense-subset-of-poset, countable-transitive-model, set-filter]
+- id: rasiowa-sikorski-lemma
+  term:
+    en: Rasiowa-Sikorski lemma
+    vi: bổ đề Rasiowa-Sikorski
+  forms:
+    en: [lemma of Rasiowa and Sikorski]
+    vi: [bổ đề của Rasiowa và Sikorski]
+  home: F9/04-forcing-posets/03-fpos-generic
+  prerequisites: [dense-subset-of-poset, dependent-choice]
+- id: complete-boolean-algebra
+  term:
+    en: complete Boolean algebra
+    vi: đại số Boole đầy đủ
+  forms:
+    en: [complete Boolean algebras]
+    vi: [các đại số Boole đầy đủ]
+  home: F9/04-forcing-posets/06-fpos-completion
+  prerequisites: [boolean-algebra]
+- id: separative-poset
+  term:
+    en: separative poset
+    vi: poset phân tách
+  forms:
+    en: [separative posets]
+    vi: [các poset phân tách]
+  home: F9/04-forcing-posets/06-fpos-completion
+  prerequisites: [forcing-poset, compatible-conditions]
+- id: regular-open-set
+  term:
+    en: regular open set
+    vi: tập mở chính quy
+  forms:
+    en: [regular open sets, regular open]
+    vi: [các tập mở chính quy]
+  home: F9/04-forcing-posets/06-fpos-completion
+  prerequisites: [top-interior]
+- id: boolean-completion
+  term:
+    en: Boolean completion
+    vi: bổ sung đầy đủ Boole
+  forms:
+    en: [completion of a poset, Boolean completions]
+    vi: [bổ sung đầy đủ của một poset]
+  home: F9/04-forcing-posets/06-fpos-completion
+  prerequisites: [complete-boolean-algebra, regular-open-set, dense-subset-of-poset]
+- id: dense-embedding
+  term:
+    en: dense embedding
+    vi: phép nhúng trù mật
+  forms:
+    en: [dense embeddings]
+    vi: [các phép nhúng trù mật]
+  home: F9/04-forcing-posets/07-fpos-embeddings
+  prerequisites: [dense-subset-of-poset]
+- id: weakly-homogeneous-poset
+  term:
+    en: weakly homogeneous poset
+    vi: poset thuần nhất yếu
+  forms:
+    en: [weakly homogeneous posets, weakly homogeneous]
+    vi: [các poset thuần nhất yếu, thuần nhất yếu]
+  home: F9/04-forcing-posets/08-fpos-homogeneous
+  prerequisites: [forcing-poset, compatible-conditions]
+# F9 Chapter 5: names and the forcing theorem
+- id: forcing-name
+  term:
+    en: name in forcing
+    vi: tên trong forcing
+  forms:
+    en: [names in forcing]
+    vi: [các tên trong forcing]
+  home: F9/05-forcing-theorem/02-fnam-names
+  prerequisites: [forcing-poset, countable-transitive-model]
+- id: check-name
+  term:
+    en: canonical name
+    vi: tên chính tắc
+  forms:
+    en: [canonical names]
+    vi: [các tên chính tắc]
+  home: F9/05-forcing-theorem/02-fnam-names
+  prerequisites: [forcing-name]
+- id: generic-extension
+  term:
+    en: generic extension
+    vi: mở rộng generic
+  forms:
+    en: [generic extensions]
+    vi: [các mở rộng generic]
+  home: F9/05-forcing-theorem/02-fnam-names
+  prerequisites: [forcing-name, generic-filter]
+- id: forcing-relation
+  term:
+    en: forcing relation
+    vi: quan hệ cưỡng bức
+  forms:
+    en: [forcing relations]
+    vi: [các quan hệ cưỡng bức]
+  home: F9/05-forcing-theorem/03-fnam-forcing
+  prerequisites: [generic-extension]
+- id: forcing-theorem
+  term:
+    en: forcing theorem
+    vi: định lý forcing
+  home: F9/05-forcing-theorem/05-fnam-theorem
+  prerequisites: [forcing-relation]
+- id: maximum-principle-forcing
+  term:
+    en: maximum principle of forcing
+    vi: nguyên lý cực đại của forcing
+  home: F9/05-forcing-theorem/07-fnam-working
+  prerequisites: [forcing-theorem]
+- id: nice-name
+  term:
+    en: nice name
+    vi: tên đẹp
+  forms:
+    en: [nice names]
+    vi: [các tên đẹp]
+  home: F9/05-forcing-theorem/07-fnam-working
+  prerequisites: [forcing-theorem]
+- id: boolean-value
+  term:
+    en: Boolean value
+    vi: giá trị Boole
+  forms:
+    en: [Boolean values]
+    vi: [các giá trị Boole]
+  home: F9/05-forcing-theorem/08-fnam-metatheory
+  prerequisites: [forcing-theorem, boolean-completion]
+# F9 Chapter 6: the independence of the continuum hypothesis
+- id: delta-system
+  term:
+    en: Δ-system
+    vi: hệ Δ
+  forms:
+    en: [Δ-systems]
+    vi: [các hệ Δ]
+  home: F9/06-independence-of-ch/02-cnch-delta-system
+  prerequisites: [finite-set]
+- id: delta-system-lemma
+  term:
+    en: Δ-system lemma
+    vi: bổ đề hệ Δ
+  home: F9/06-independence-of-ch/02-cnch-delta-system
+  prerequisites: [delta-system, uncountable-set]
+- id: countable-chain-condition
+  term:
+    en: countable chain condition
+    vi: điều kiện xích đếm được
+  forms:
+    en: [ccc]
+    vi: [ccc]
+  home: F9/06-independence-of-ch/02-cnch-delta-system
+  prerequisites: [forcing-poset, compatible-conditions]
+- id: independence-of-ch
+  term:
+    en: independence of the continuum hypothesis
+    vi: tính độc lập của giả thuyết continuum
+  home: F9/06-independence-of-ch/04-cnch-theorem
+  prerequisites: [continuum-hypothesis, forcing-theorem, countable-chain-condition]
+- id: cohen-real
+  term:
+    en: Cohen real
+    vi: số thực Cohen
+  forms:
+    en: [Cohen reals]
+    vi: [các số thực Cohen]
+  home: F9/06-independence-of-ch/07-cnch-cohen-reals
+  prerequisites: [cohen-forcing]
+- id: cohen-forcing
+  term:
+    en: Cohen forcing
+    vi: forcing Cohen
+  home: F9/06-independence-of-ch/07-cnch-cohen-reals
+  prerequisites: [forcing-poset, generic-filter]
+- id: hereditarily-symmetric-name
+  term:
+    en: hereditarily symmetric name
+    vi: tên đối xứng di truyền
+  forms:
+    en: [hereditarily symmetric names]
+    vi: [các tên đối xứng di truyền]
+  home: F9/06-independence-of-ch/08-cnch-symmetric
+  prerequisites: [forcing-name]
+- id: symmetric-submodel
+  term:
+    en: symmetric submodel
+    vi: mô hình con đối xứng
+  forms:
+    en: [symmetric submodels]
+    vi: [các mô hình con đối xứng]
+  home: F9/06-independence-of-ch/08-cnch-symmetric
+  prerequisites: [hereditarily-symmetric-name, generic-extension]
+- id: dedekind-finite-set
+  term:
+    en: Dedekind-finite set
+    vi: tập hữu hạn Dedekind
+  forms:
+    en: [Dedekind-finite sets, Dedekind-finite]
+    vi: [các tập hữu hạn Dedekind]
+  home: F9/06-independence-of-ch/08-cnch-symmetric
+  prerequisites: [countable-choice]
+# F9 Chapter 7: chain conditions and the preservation of cardinals
+- id: chain-condition
+  term:
+    en: κ-chain condition
+    vi: điều kiện κ-xích
+  forms:
+    en: [θ-chain condition, chain condition, chain conditions]
+    vi: [điều kiện θ-xích, điều kiện xích, các điều kiện xích]
+  home: F9/07-chain-conditions/02-pcar-chain-condition
+  prerequisites: [forcing-poset, compatible-conditions]
+- id: closed-poset
+  term:
+    en: κ-closed poset
+    vi: poset κ-đóng
+  forms:
+    en: [κ-closed, κ-closed posets, σ-closed poset]
+    vi: [κ-đóng, các poset κ-đóng, poset σ-đóng, σ-đóng]
+  home: F9/07-chain-conditions/04-pcar-closed
+  prerequisites: [forcing-poset]
+- id: distributive-poset
+  term:
+    en: κ-distributive poset
+    vi: poset κ-phân phối
+  forms:
+    en: [κ-distributive, κ-distributive posets]
+    vi: [κ-phân phối, các poset κ-phân phối]
+  home: F9/07-chain-conditions/04-pcar-closed
+  prerequisites: [forcing-poset, dense-subset-of-poset]
+- id: product-forcing
+  term:
+    en: product forcing
+    vi: forcing tích
+  forms:
+    en: [product of posets, products of posets]
+    vi: [tích của các poset, tích của hai poset]
+  home: F9/07-chain-conditions/05-pcar-product
+  prerequisites: [forcing-poset, generic-filter]
+- id: knaster-property
+  term:
+    en: Knaster property
+    vi: tính chất Knaster
+  forms:
+    en: [property of Knaster]
+    vi: [tính chất của Knaster]
+  home: F9/07-chain-conditions/06-pcar-knaster
+  prerequisites: [chain-condition]
+- id: collapsing-poset
+  term:
+    en: collapsing poset
+    vi: poset làm sụp bản số
+  forms:
+    en: [collapsing posets]
+    vi: [các poset làm sụp bản số]
+  home: F9/07-chain-conditions/07-pcar-collapse
+  prerequisites: [forcing-poset, closed-poset]
+- id: levy-collapse
+  term:
+    en: Lévy collapse
+    vi: phép sụp Lévy
+  forms:
+    en: [collapse of Lévy]
+    vi: [phép sụp của Lévy]
+  home: F9/07-chain-conditions/07-pcar-collapse
+  prerequisites: [collapsing-poset, inaccessible-cardinal]
+- id: kurepa-tree
+  term:
+    en: Kurepa tree
+    vi: cây Kurepa
+  forms:
+    en: [Kurepa trees]
+    vi: [các cây Kurepa]
+  home: F9/07-chain-conditions/07-pcar-collapse
+  prerequisites: [set-theoretic-tree]
+- id: proper-forcing
+  term:
+    en: proper forcing
+    vi: forcing thích đáng
+  forms:
+    en: [proper poset, proper posets]
+    vi: [poset thích đáng, các poset thích đáng]
+  home: F9/07-chain-conditions/08-pcar-proper
+  prerequisites: [forcing-poset, dense-subset-of-poset, elementary-substructure, stationary-set]

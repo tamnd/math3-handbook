@@ -8,7 +8,7 @@ The random object need not be a coloring. A uniformly random order of a finite s
 
 Suppose that we have pairs $(A_1, B_1), \dots, (A_h, B_h)$ of finite sets with $A_i \cap B_i = \emptyset$ for each $i$, and $A_i \cap B_j \ne \emptyset$ for all $i \ne j$. How many pairs can there be when $|A_i| = a$ and $|B_i| = b$ for all $i$? Take any $a$-subset $A$ of $\{1, \dots, a + b\}$ and its complement $B$. These $\binom{a+b}{a}$ pairs qualify, since $A_i \cap B_j = \emptyset$ means $A_i \subseteq A_j$, which for sets of one size means $i = j$. Bollobás proved that no family does better [@bollobas1965].
 
-::: theorem thm:fmm-set-pairs (Bollobás)
+::: theorem thm:fmm-set-pairs (Bollobás) {lean="none: the random-permutation proof is long, and Mathlib does not have the theorem"}
 Let $(A_1, B_1), \dots, (A_h, B_h)$ be pairs of finite sets with $|A_i| = a$ and $|B_i| = b$ for all $i$. If $A_i \cap B_j = \emptyset$ exactly when $i = j$, then
 $$
 h \le \binom{a + b}{a}.

@@ -1,7 +1,7 @@
 ---
 title: Chia cắt lồng nhau
 source: content/C3-numerical-linear-algebra/08-sparse-direct/07-spm-nested-dissection.md
-source_hash: "29bbf62a"
+source_hash: "6c5b12b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ A. George đưa ra phương pháp này năm 1973 [@george1973]. Quy tắc của 
 @fig:spm-nd-grid cho thấy ba tầng đầu tiên trên lưới $15 \times 15$.
 
 ::: figure fig:spm-nd-grid {fig=c3-spm-nd-grid width=0.8}
-Các tập tách của chia cắt lồng nhau trên lưới $15 \times 15$ ở ba tầng đầu tiên. Tầng 1 (chuỗi 1) là cột giữa gồm 15 điểm, được đánh số sau cùng. Tầng 2 là các hàng giữa của hai nửa, mỗi hàng 7 điểm. Tầng 3 là các cột giữa của bốn hình vuông cạnh 7, lại mỗi cột 7 điểm. $15 + 14 + 28 = 57$ điểm này để lại 8 hình chữ nhật gồm 7 hàng và 3 cột, không có cạnh nào giữa hai hình trong số đó; các tầng tiếp theo cắt chúng tiếp.
+Các tập tách của chia cắt lồng nhau trên lưới $15 \times 15$ ở ba tầng đầu tiên. Tầng 1 là cột giữa gồm 15 điểm, được đánh số sau cùng. Tầng 2 là các hàng giữa của hai nửa, mỗi hàng 7 điểm. Tầng 3 là các cột giữa của bốn hình vuông cạnh 7, lại mỗi cột 7 điểm. $15 + 14 + 28 = 57$ điểm này để lại 8 hình chữ nhật gồm 7 hàng và 3 cột, không có cạnh nào giữa hai hình trong số đó; các tầng tiếp theo cắt chúng tiếp.
 :::
 
 Cho $k = 2^{p} - 1$. Quy tắc cắt một hình vuông cạnh $m$ thành hai hình chữ nhật gồm $m$ hàng và $w = (m - 1)/2$ cột, và cắt các hình này thành các hình vuông cạnh $w$. Vậy ở tầng $\ell = 0, \dots, p - 1$ có $4^{\ell}$ hình vuông cạnh $2^{p-\ell} - 1$.
@@ -96,7 +96,7 @@ Vậy chia cắt lồng nhau cho $O(n \log n)$ phần tử khác không và $O(n
 Với $k = 255$, số đếm là $4.4 (k + 1)^{2} \log_2 (k + 1)$ và khối lượng công việc là $17.4 (k + 1)^{3}$. Thứ tự tự nhiên có số phần tử khác không gấp 7.2 lần và khối lượng công việc gấp hơn 14 lần. @fig:spm-fill-growth vẽ hai số đếm này.
 
 ::: figure fig:spm-fill-growth {fig=c3-spm-fill-growth width=0.85}
-Số phần tử khác không của $L$ cho lưới $k \times k$, $k = 3, 7, \dots, 255$, trên các thang logarit. Thứ tự tự nhiên cho đúng $k^{3} + k - 1$, một đường thẳng có hệ số góc 3. Chia cắt lồng nhau nằm dưới cận nét đứt $8 (k + 1)^{2} \log_2 (k + 1)$, với hệ số góc gần 2. Tỉ số của hai số đếm tăng từ 1.1 tại $k = 3$ tới 7.2 tại $k = 255$.
+Số phần tử khác không của $L$ cho lưới $k \times k$, $k = 3, 7, \dots, 255$, trên các thang lôgarit. Thứ tự tự nhiên cho đúng $k^{3} + k - 1$, một đường thẳng có hệ số góc 3. Chia cắt lồng nhau nằm dưới cận nét đứt $8 (k + 1)^{2} \log_2 (k + 1)$, với hệ số góc gần 2. Tỉ số của hai số đếm tăng từ 1.1 tại $k = 3$ tới 7.2 tại $k = 255$.
 :::
 
 Về khối lượng công việc, không thứ tự nào khác làm tốt hơn.

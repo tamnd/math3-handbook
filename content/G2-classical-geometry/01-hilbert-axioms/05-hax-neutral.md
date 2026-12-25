@@ -12,6 +12,9 @@ To add the angles of a triangle we need numbers. Here is the property of a Hilbe
 The **axiom of Archimedes** states: for each two segments $AB$ and $CD$, there is a natural number $n$ with this property. Lay off $n$ segments congruent to $CD$ one after another on the ray from $A$ through $B$; then the last end point lies beyond $B$.
 :::
 
+::: lean def:hax-archimedes
+:::
+
 For angles we fix a measure in degrees. A degree measure on a Hilbert plane gives each angle a real number in $(0, 180)$ in such a way that:
 
 - congruent angles have the same measure;
@@ -23,7 +26,7 @@ We write the measure of an angle with the same name as the angle. The plane $\ma
 
 ## The Saccheri-Legendre theorem
 
-::: lemma lem:hax-legendre-halving (Halving an angle of a triangle)
+::: lemma lem:hax-legendre-halving (Halving an angle of a triangle) {lean="none: the proof is long and is left to a later pass"}
 For each triangle $ABC$ there is a triangle with the same angle sum, and with an angle of at most half the angle at $A$.
 :::
 
@@ -33,7 +36,7 @@ Let $M$ be the midpoint of $BC$, and let $E$ be the point with $M$ between $A$ a
 Now compare the angles of the triangle $AEC$ with those of $ABC$. Its angle at $A$ is $\angle CAM$, and its angle at $E$ is congruent to $\angle BAM$; these two add up to the angle $A$ of $ABC$. Its angle at $C$ is $\angle ACM + \angle MCE$, since $M$ is in the interior of $\angle ACE$, and this is $C + B$. So $AEC$ has the same angle sum as $ABC$. Of the two parts $\angle CAM$ and $\angle BAM$ of the angle $A$, one is at most half of it.
 :::
 
-::: theorem thm:hax-saccheri-legendre (Saccheri-Legendre theorem)
+::: theorem thm:hax-saccheri-legendre (Saccheri-Legendre theorem) {lean="none: the statement uses a degree measure, which this library has not defined yet"}
 In a Hilbert plane with a degree measure, the angle sum of each triangle is at most $180$.
 :::
 
@@ -49,6 +52,9 @@ The theorem says nothing about triangles with an angle sum less than $180$. In t
 A **Saccheri quadrilateral** $ABCD$ is formed by four points such that $\angle DAB$ and $\angle ABC$ are right angles, $AD \cong BC$, and $C$ and $D$ are on the same side of the line $AB$. The segment $AB$ is its base, $CD$ is its summit, and the angles at $C$ and $D$ are its summit angles.
 :::
 
+::: lean def:hax-saccheri
+:::
+
 Girolamo Saccheri studied these figures in 1733 [@saccheri1733]. The summit angles are congruent (@exr:hax-summit-angles). Saccheri named three hypotheses: the summit angles are right, obtuse or acute. @fig:hax-saccheri shows the three cases. In neutral geometry the obtuse case is impossible (@exr:hax-summit-obtuse), and the other two lead to Euclid's plane and to the hyperbolic plane.
 
 ::: figure fig:hax-saccheri {fig=g2-hax-saccheri width=1}
@@ -59,7 +65,7 @@ Saccheri quadrilaterals. (a) In the plane, a rectangle: the summit angles are ri
 
 Two triangles are similar when their three pairs of angles are congruent. A rectangle is a quadrilateral with four right angles. The next theorem uses one fact from neutral geometry that we do not prove: if one triangle has the angle sum $180$, then every triangle has the angle sum $180$ [@hartshorne2000, Chapter 7].
 
-::: theorem thm:hax-parallel-equivalents (Equivalents of Playfair's axiom)
+::: theorem thm:hax-parallel-equivalents (Equivalents of Playfair's axiom) {lean="none: the statement uses a degree measure, which this library has not defined yet"}
 In a Hilbert plane with a degree measure, these statements are equivalent.
 
 1. Playfair's axiom holds.

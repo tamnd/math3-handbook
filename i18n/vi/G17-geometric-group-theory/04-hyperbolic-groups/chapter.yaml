@@ -1,0 +1,9 @@
+title: "Nhóm hyperbolic"
+budget: 35
+concepts: [slim-triangle, gromov-hyperbolic-space, gromov-product, morse-lemma-quasi-geodesics, hyperbolic-group, dehn-presentation, linear-isoperimetric-inequality, ping-pong-lemma, gromov-boundary, rips-complex]
+figures: [g17-hypg-opening, g17-hypg-ideal, g17-hypg-product, g17-hypg-morse, g17-hypg-dehn, g17-hypg-pingpong, g17-hypg-axes, g17-hypg-boundary, g17-hypg-density]
+sources: [dehn1911, dehn1912, morse1924, cannon1984, gromov1987, ghysdelaharpe1990, papasoglu1995, zuk2003, ollivier2005, kotowski2013, openai2026e, sandhuthom2026, leemiasnikov2026, bridsonhaefliger1999, loh2017, drutukapovich2018, mathlib2026]
+source: content/G17-geometric-group-theory/04-hyperbolic-groups/chapter.yaml
+source_hash: "5b2ed9f8"
+translator: agent
+reviewed_by: ""

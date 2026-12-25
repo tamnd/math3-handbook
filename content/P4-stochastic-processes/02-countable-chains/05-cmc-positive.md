@@ -2,15 +2,18 @@
 title: Positive and null recurrence
 ---
 
-A recurrent state comes back with the probability $1$, but the mean time to come back can be infinite. P1 called a recurrent state positive recurrent when its mean return time $m_x$ is finite (P1, @def:positive-recurrent). The other case gets its own name here, since on a countable set it happens to chains as simple as the walk on $\mathbb{Z}$.
+A recurrent state comes back with the probability $1$, but the mean time to come back can be infinite. P1 called a recurrent state positive recurrent when its mean return time $m_x$ is finite (@def:positive-recurrent). The other case gets its own name here, since on a countable set it happens to chains as simple as the walk on $\mathbb{Z}$.
 
 ::: definition def:cmc-null-recurrent (Null recurrent state)
 A recurrent state $x$ is a **null recurrent state** if $m_x = \mathbb{E}_x[\tau_x^+] = \infty$.
 :::
 
+::: lean def:cmc-null-recurrent
+:::
+
 By @eq:cmc-visit-fraction a null recurrent state is visited infinitely often, but at a rate that tends to $0$. The theorem of this section ties positive recurrence to stationary laws.
 
-::: theorem thm:cmc-positive-recurrence (Stationary laws and positive recurrence)
+::: theorem thm:cmc-positive-recurrence (Stationary laws and positive recurrence) {lean="none: the proof needs recurrence theory and the strong Markov property for chains, which Mathlib does not have"}
 Let $P$ be irreducible. The following are equivalent.
 
 1. Some state is positive recurrent.
@@ -22,27 +25,27 @@ $$ \pi(x) = \frac{1}{m_x} \quad \text{for each } x \in S . $$ {#eq:cmc-kac}
 :::
 
 ::: proof
-Let $x$ be positive recurrent. By P1, @prop:markov-recurrence-class all states are recurrent. By @thm:cmc-invariant-measure $\mu_x$ is invariant, and by @eq:cmc-excursion-mass its total mass is $m_x < \infty$. So $\mu_x / m_x$ is a stationary law, and 1 implies 3.
+Let $x$ be positive recurrent. By @prop:markov-recurrence-class all states are recurrent. By @thm:cmc-invariant-measure $\mu_x$ is invariant, and by @eq:cmc-excursion-mass its total mass is $m_x < \infty$. So $\mu_x / m_x$ is a stationary law, and 1 implies 3.
 
-Let $\pi$ be a stationary law. Suppose first that the chain is transient. For all $x$ and $y$, the first passage decomposition (P3, @eq:mkv-first-passage) gives $\sum_n P^n(x, y) \le 1 + \sum_n P^n(y, y)$, which is finite by P1, @thm:recurrence-criterion. So $P^n(x, y) \to 0$ as $n \to \infty$. In $\pi(y) = \sum_x \pi(x) P^n(x, y)$ each term is at most $\pi(x)$, and $\sum_x \pi(x) = 1$. By dominated convergence for sums, $\pi(y) = 0$ for each $y$, which is impossible. So the chain is recurrent. Fix $x$. By @thm:cmc-invariant-measure, $\pi = \pi(x) \mu_x$ with $\pi(x) > 0$. Sum over $S$ with @eq:cmc-excursion-mass: $1 = \pi(x) m_x$. So $m_x = 1/\pi(x) < \infty$ for each $x$, and 3 implies 2. The same identity gives @eq:cmc-kac and the uniqueness. Statement 2 implies statement 1 at once.
+Let $\pi$ be a stationary law. Suppose first that the chain is transient. For all $x$ and $y$, the first passage decomposition (@eq:mkv-first-passage) gives $\sum_n P^n(x, y) \le 1 + \sum_n P^n(y, y)$, which is finite by @thm:recurrence-criterion. So $P^n(x, y) \to 0$ as $n \to \infty$. In $\pi(y) = \sum_x \pi(x) P^n(x, y)$ each term is at most $\pi(x)$, and $\sum_x \pi(x) = 1$. By dominated convergence for sums, $\pi(y) = 0$ for each $y$, which is impossible. So the chain is recurrent. Fix $x$. By @thm:cmc-invariant-measure, $\pi = \pi(x) \mu_x$ with $\pi(x) > 0$. Sum over $S$ with @eq:cmc-excursion-mass: $1 = \pi(x) m_x$. So $m_x = 1/\pi(x) < \infty$ for each $x$, and 3 implies 2. The same identity gives @eq:cmc-kac and the uniqueness. Statement 2 implies statement 1 at once.
 :::
 
-The formula @eq:cmc-kac is **Kac's formula**: the mean return time to a state is the inverse of its stationary probability. P1 proved it for finite chains (P1, @thm:stationary-exists-unique). For the rain chain it gives $m_{\text{wet}} = 1343/269 \approx 4.993$, as @ex:cmc-rain-excursions computed from the excursions, and $m_{\text{dry}} = 1343/1074 \approx 1.2505$.
+The formula @eq:cmc-kac is **Kac's formula**: the mean return time to a state is the inverse of its stationary probability. P1 proved it for finite chains (@thm:stationary-exists-unique). For the rain chain it gives $m_{\text{wet}} = 1343/269 \approx 4.993$, as @ex:cmc-rain-excursions computed from the excursions, and $m_{\text{dry}} = 1343/1074 \approx 1.2505$.
 
 By @thm:cmc-positive-recurrence, positive recurrence is a class property, and so is null recurrence. So an irreducible chain is of exactly one of three kinds: transient, null recurrent or positive recurrent. The theorem also gives a test. An irreducible recurrent chain is positive recurrent exactly when an invariant measure has a finite total mass, since all its invariant measures are multiples of one (@thm:cmc-invariant-measure).
 
 ## The simple random walk
 
-For the simple random walk on $\mathbb{Z}$ the invariant measure $\lambda(x) = 1$ has an infinite total mass, so the walk is null recurrent, as in P1, @ex:markov-walk-null. The tail of the return time shows how slowly it comes back.
+For the simple random walk on $\mathbb{Z}$ the invariant measure $\lambda(x) = 1$ has an infinite total mass, so the walk is null recurrent, as in @ex:markov-walk-null. The tail of the return time shows how slowly it comes back.
 
-::: proposition prop:cmc-srw-null (The return time of the walk on Z)
+::: proposition prop:cmc-srw-null (The return time of the walk on Z) {lean="none: this library has not stated the null recurrence and the law of the return time yet"}
 For the simple random walk on $\mathbb{Z}$ and each $n \ge 1$,
 $$ \mathbb{P}_0(\tau_0^+ > 2n) = \binom{2n}{n} 4^{-n} , \qquad \frac{1}{2 \sqrt{n}} \le \binom{2n}{n} 4^{-n} \le \frac{1}{\sqrt{2n + 1}} . $$ {#eq:cmc-srw-tail}
 In particular $m_0 = \infty$, and $0$ is null recurrent.
 :::
 
 ::: proof
-Let $u_n = P^{2n}(0, 0) = \binom{2n}{n} 4^{-n}$ and $g_n = \mathbb{P}_0(\tau_0^+ = 2n)$. The return time is even, and the first passage decomposition (P3, @eq:mkv-first-passage) reads $u_n = \sum_{m=1}^{n} g_m u_{n-m}$ for $n \ge 1$. With $U(s) = \sum_{n \ge 0} u_n s^n$ and $G(s) = \sum_{n \ge 1} g_n s^n$ for $0 \le s < 1$, this says $U = 1 + G U$. Newton's binomial series gives $\binom{2n}{n} 4^{-n} = (-1)^n \binom{-1/2}{n}$, so $U(s) = (1 - s)^{-1/2}$ and $G(s) = 1 - (1 - s)^{1/2}$. Let $t_n = \mathbb{P}_0(\tau_0^+ > 2n) = 1 - g_1 - \cdots - g_n$. Then
+Let $u_n = P^{2n}(0, 0) = \binom{2n}{n} 4^{-n}$ and $g_n = \mathbb{P}_0(\tau_0^+ = 2n)$. The return time is even, and the first passage decomposition (@eq:mkv-first-passage) reads $u_n = \sum_{m=1}^{n} g_m u_{n-m}$ for $n \ge 1$. With $U(s) = \sum_{n \ge 0} u_n s^n$ and $G(s) = \sum_{n \ge 1} g_n s^n$ for $0 \le s < 1$, this says $U = 1 + G U$. Newton's binomial series gives $\binom{2n}{n} 4^{-n} = (-1)^n \binom{-1/2}{n}$, so $U(s) = (1 - s)^{-1/2}$ and $G(s) = 1 - (1 - s)^{1/2}$. Let $t_n = \mathbb{P}_0(\tau_0^+ > 2n) = 1 - g_1 - \cdots - g_n$. Then
 $$ \sum_{n \ge 0} t_n s^n = \frac{1 - G(s)}{1 - s} = (1 - s)^{-1/2} = U(s) , $$
 and the coefficients agree: $t_n = u_n$.
 
@@ -52,20 +55,20 @@ For the bounds write $u_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$. Since $(2k - 1)(
 Stirling's formula gives $\binom{2n}{n} 4^{-n} \sim 1/\sqrt{\pi n}$ (@fig:cmc-return-tail). So the walk is still away from $0$ after $2n$ steps with the probability about $1/\sqrt{\pi n}$. Half of the excursions are back by the time $2$, but about one in $56$ is still away after $2000$ steps.
 
 ::: figure fig:cmc-return-tail {fig=p4-cmc-return-tail width=1.0}
-The tail $\mathbb{P}_0(\tau_0^+ > 2n)$ of the return time of the simple random walk, on log scales. The line is the exact value $\binom{2n}{n} 4^{-n}$, which runs parallel to $1/\sqrt{\pi n}$ with the slope $-\frac12$. The dots are the fractions of $10^5$ excursions from numpy seed $6$ that last longer than $2n$.
+The tail $\mathbb{P}_0(\tau_0^+ > 2n)$ of the return time of the simple random walk, on log scales. The line is the exact value $\binom{2n}{n} 4^{-n}$, which for large $n$ approaches $1/\sqrt{\pi n}$, a line with the slope $-\frac12$. The dots are the fractions of $10^5$ excursions from numpy seed $6$ that last longer than $2n$.
 :::
 
 ## Birth and death chains
 
 A birth and death chain on $\mathbb{N}$ moves at each step by at most $1$. It has
 $$ P(k, k + 1) = p_k , \qquad P(k, k - 1) = q_k , \qquad P(k, k) = 1 - p_k - q_k , $$ {#eq:cmc-birth-death}
-with $q_0 = 0$, $p_k > 0$ for $k \ge 0$, $q_k > 0$ for $k \ge 1$ and $p_k + q_k \le 1$ for all $k$ (@fig:cmc-birth-death). It is irreducible. The reflected walk @eq:cmc-reflected-walk is the case $p_k = p$, $q_k = 1 - p$. P3 found the stationary laws of the same chains in continuous time (P3, @prop:mkv-birth-death-stationary).
+with $q_0 = 0$, $p_k > 0$ for $k \ge 0$, $q_k > 0$ for $k \ge 1$ and $p_k + q_k \le 1$ for all $k$ (@fig:cmc-birth-death). It is irreducible. The reflected walk @eq:cmc-reflected-walk is the case $p_k = p$, $q_k = 1 - p$. P3 found the stationary laws of the same chains in continuous time (@prop:mkv-birth-death-stationary).
 
 ::: figure fig:cmc-birth-death {fig=p4-cmc-birth-death width=1.0}
 A birth and death chain on $\mathbb{N}$. From $k$ it steps up with the probability $p_k$, down with the probability $q_k$, and stays with the probability $r_k = 1 - p_k - q_k$.
 :::
 
-::: proposition prop:cmc-birth-death (Positive recurrence of birth and death chains)
+::: proposition prop:cmc-birth-death (Positive recurrence of birth and death chains) {lean="none: this library has not stated the part on positive recurrence yet"}
 Let $w_0 = 1$ and $w_k = \prod_{j=1}^{k} p_{j-1} / q_j$ for $k \ge 1$. Then $w$ is an invariant measure of @eq:cmc-birth-death. The chain is positive recurrent if and only if $\sum_k w_k < \infty$, and then $\pi(k) = w_k / \sum_j w_j$.
 :::
 
@@ -101,6 +104,9 @@ func StationaryTruncated(p, q func(k int) float64, K int, r float64) (pi []float
     return w, T / (W + T)
 }
 ```
+:::
+
+::: lean alg:cmc-stationary-truncated
 :::
 
 ::: example ex:cmc-birth-death-truncated (A chain that is pulled back)

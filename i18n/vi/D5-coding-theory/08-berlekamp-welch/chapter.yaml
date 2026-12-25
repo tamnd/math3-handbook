@@ -1,0 +1,9 @@
+title: "Giải mã mã Reed-Solomon: thuật toán Berlekamp-Welch"
+budget: 20
+concepts: [bounded-distance-decoding, berlekamp-welch-algorithm, error-locator-polynomial, error-evaluator-polynomial, key-equation, linear-complexity, berlekamp-massey-algorithm]
+figures: [d5-bwd-opening, d5-bwd-welch, d5-bwd-hankel, d5-bwd-euclid, d5-bwd-massey, d5-bwd-lfsr, d5-bwd-erasures, d5-bwd-counts]
+sources: [peterson1960, gorensteinzierler1961, forney1965, berlekamp1968, massey1969, sugiyama1975, gemmellsudan1992, macwilliams1977, roth2006]
+source: content/D5-coding-theory/08-berlekamp-welch/chapter.yaml
+source_hash: "5295e180"
+translator: agent
+reviewed_by: ""

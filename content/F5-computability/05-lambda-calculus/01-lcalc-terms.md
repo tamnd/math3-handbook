@@ -14,6 +14,9 @@ Fix an infinite set of variables $x, y, z, x', \dots$. The **λ-terms** are give
 There are no other λ-terms. In this chapter "term" means λ-term.
 :::
 
+::: lean def:lcalc-term
+:::
+
 The application $M N$ is $M$ applied to $N$, and $\lambda x.\, M$ is the function that sends $x$ to $M$. Application groups to the left, so $M N P$ is $((M N) P)$, the body of a $\lambda$ goes as far right as it can, and $\lambda x y.\, M$ is $\lambda x.\, \lambda y.\, M$.
 
 A term is a tree, as @fig:lcalc-tree draws, and we define functions on terms by recursion on this tree.
@@ -50,7 +53,7 @@ The substitution $M[N/x]$ of $N$ for the free occurrences of $x$ in $M$ is defin
 $$ x[N/x] = N, \quad y[N/x] = y, \quad (P Q)[N/x] = P[N/x]\, Q[N/x], \quad (\lambda y.\, P)[N/x] = \lambda y.\, P[N/x], $$ {#eq:lcalc-subst}
 where $y \ne x$, and in the last case $y$ is chosen, by renaming, outside $\operatorname{FV}(N) \cup \{ x \}$. So $(\lambda y.\, x)[y/x] = \lambda y'.\, y$. With de Bruijn indices no renaming is needed.
 
-::: proposition prop:lcalc-substitution (Substitution lemma)
+::: proposition prop:lcalc-substitution (Substitution lemma) {lean="none: the proof is long and is left to a later pass"}
 Let $x \ne y$ and $x \notin \operatorname{FV}(P)$. Then
 $$ M[N/x][P/y] = M[P/y]\, [\, N[P/y]/x \,]. $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Newton cải biên và vùng tin cậy"
 source: content/C4-optimization/08-newton-quasi-newton/03-qnwt-modified.md
-source_hash: "7acaf820"
+source_hash: "185891dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Hình cầu $\lVert p \rVert \le \Delta_k$ là vùng tin cậy. Nó compact, nê
 
 Bước hữu ích rẻ nhất cực tiểu hóa mô hình dọc theo $-g$ trong hình cầu. Từ đây trở đi $g = \nabla f(x_k) \ne 0$, $B = B_k$, $\Delta = \Delta_k$ và $m(p) = g^{\mathsf T} p + \frac12 p^{\mathsf T} B p$, bỏ đi hằng số $f(x_k)$.
 
-::: proposition prop:qnwt-cauchy-point (Điểm Cauchy)
+::: proposition prop:qnwt-cauchy-point (Điểm Cauchy) {lean="none: Mathlib không có kết quả về vùng tin cậy, và việc xét các trường hợp của mô hình một chiều là dài"}
 Cho $B$ đối xứng, $g \ne 0$ và $\Delta > 0$. Đặt $\tau = 1$ nếu $g^{\mathsf T} B g \le 0$, và $\tau = \min \big( \lVert g \rVert^3 / (\Delta \, g^{\mathsf T} B g), 1 \big)$ trong trường hợp ngược lại. Khi đó điểm Cauchy $p^C = -\tau (\Delta / \lVert g \rVert) \, g$ cực tiểu hóa $m$ trên đoạn $\{ -s g / \lVert g \rVert : 0 \le s \le \Delta \}$, và
 $$ m(0) - m(p^C) \ge \frac12 \lVert g \rVert \min \Big( \Delta, \frac{\lVert g \rVert}{\lVert B \rVert} \Big) , $$ {#eq:qnwt-cauchy-decrease}
 trong đó giá trị nhỏ nhất là $\Delta$ nếu $B = 0$.
@@ -116,7 +116,7 @@ return axpy(pU, s, dd)
 
 ## Thuật toán
 
-::: algorithm alg:qnwt-trust-region (Phương pháp vùng tin cậy với bước dogleg)
+::: algorithm alg:qnwt-trust-region (Phương pháp vùng tin cậy với bước dogleg) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ cùng gradient và ma trận Hesse của nó, một điểm xuất phát $x_0$, các bán kính $0 < \Delta_0 \le \Delta_{\max}$, $\eta \in [0, \frac14)$ và một dung sai $\varepsilon$.
 1. đặt $x = x_0$ và $\Delta = \Delta_0$
 2. trong khi $\lVert \nabla f(x) \rVert \ge \varepsilon$:

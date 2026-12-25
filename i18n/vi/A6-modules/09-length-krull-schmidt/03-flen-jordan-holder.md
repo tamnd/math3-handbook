@@ -1,7 +1,7 @@
 ---
 title: Dãy hợp thành của môđun
 source: content/A6-modules/09-length-krull-schmidt/03-flen-jordan-holder.md
-source_hash: "8bc1d29a"
+source_hash: "fba4b725"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một môđun $S$ là *đơn* khi $S \neq 0$ và các môđun con duy nhất c�
 Một [[composition-series|dãy hợp thành]] của một môđun $M$ là một dây chuyền các môđun con
 $$ M = M_0 \supset M_1 \supset \dots \supset M_n = 0 $$
 trong đó mỗi thương $M_{i-1}/M_i$ là đơn. Số $n$ là độ dài của nó, và các thương là các [[composition-factor|nhân tử hợp thành]]. Hai dãy hợp thành là [[equivalent-series|tương đương]] khi chúng có cùng độ dài và có một song ánh giữa các thương của chúng ghép mỗi thương với một thương đẳng cấu với nó.
+:::
+
+::: lean def:flen-composition-series
 :::
 
 Đây là @def:jh-composition-series với môđun con thay cho nhóm con. Với các $\mathbb{Z}$-môđun, hai định nghĩa trùng nhau, vì mỗi nhóm con của một nhóm abel đều chuẩn tắc. Một dãy hợp thành không thể làm dài thêm, vì không có môđun con nào nằm giữa $M_i$ và $M_{i-1}$. Môđun không có dãy $0$ với độ dài $0$.
@@ -32,7 +35,7 @@ Hai dãy hợp thành của $\mathbb{Z}/60$, cùng với cấp của mỗi nhóm
 
 A3 đã chứng minh định lý Jordan-Hölder cho các nhóm hữu hạn từ bổ đề Zassenhaus (@lem:jh-zassenhaus). Với môđun, cùng chứng minh đó vẫn đúng, với tổng các môđun con thay cho tích các nhóm con. Ta trình bày chứng minh đầy đủ, vì các môđun có thể vô hạn.
 
-::: lemma lem:flen-zassenhaus (Bổ đề Zassenhaus cho môđun)
+::: lemma lem:flen-zassenhaus (Bổ đề Zassenhaus cho môđun) {lean="none: Mathlib không có bổ đề con bướm Zassenhaus cho môđun"}
 Cho $A' \subseteq A$ và $B' \subseteq B$ là các môđun con của $M$. Khi đó
 $$ \frac{A' + (A \cap B)}{A' + (A \cap B')} \cong \frac{A \cap B}{(A' \cap B) + (A \cap B')} \cong \frac{B' + (A \cap B)}{B' + (A' \cap B)} . $$
 :::
@@ -58,10 +61,16 @@ Vậy dây chuyền các $M_{i,j}$, làm mịn dây chuyền các $M_i$, và dâ
 Vì $M_i/M_{i+1}$ là đơn, dây chuyền $M_i = M_{i,0} \supseteq \dots \supseteq M_{i,r} = M_{i+1}$ có đúng một bước với thương khác không, và thương đó là $M_i/M_{i+1}$. Vậy dây chuyền làm mịn thứ nhất có đúng $n$ thương khác không, chính là các nhân tử hợp thành. Theo @eq:flen-match, dây chuyền làm mịn thứ hai cũng có đúng $n$ thương khác không, và chúng chính là các thương trên, sai khác một đẳng cấu. Mỗi bước $L_j \supset L_{j+1}$ cho ít nhất một thương như vậy, nên $r \leq n$. Bỏ các số hạng lặp lại khỏi dây chuyền các $L_{j,i}$. Ta được một dây chuyền đi qua mọi $L_j$ với $n$ bước, có các thương đẳng cấu với các $M_i/M_{i+1}$, nên chúng là đơn. Đây là phần 2. Nếu các $L_j$ đã tạo thành một dãy hợp thành thì không có gì được thêm vào, nên $r = n$ và các thương khớp nhau. Đây là phần 1.
 :::
 
+::: lean thm:flen-jordan-holder
+:::
+
 ## Độ dài
 
 ::: definition def:flen-length (Độ dài của một môđun)
 Môđun $M$ được gọi là một **môđun có độ dài hữu hạn** khi nó có một dãy hợp thành. Khi đó **độ dài của môđun** $M$, ký hiệu $\ell(M)$, là độ dài của một dãy hợp thành. Nếu $M$ không có dãy hợp thành nào, đặt $\ell(M) = \infty$.
+:::
+
+::: lean def:flen-length
 :::
 
 Độ dài xác định tốt theo @thm:flen-jordan-holder, và các nhân tử hợp thành cùng với bội của chúng cũng vậy. Ví dụ $\ell(\mathbb{Z}/60) = 4$. Một môđun là đơn đúng khi độ dài của nó bằng $1$.
@@ -74,6 +83,9 @@ Một môđun có độ dài hữu hạn đúng khi nó vừa Noether vừa Arti
 Nếu $\ell(M) = n$, mỗi dây chuyền ngặt có nhiều nhất $n$ bước theo phần 2 của @thm:flen-jordan-holder. Vậy mỗi dây chuyền đều dừng, theo cả hai chiều.
 
 Bây giờ cho $M$ vừa Noether vừa Artin, và $M \neq 0$. Tập các môđun con khác $M$ chứa $0$, nên nó có một phần tử tối đại $M_1$, và $M/M_1$ là đơn. Nếu $M_1 \neq 0$ thì $M_1$ là Noether theo @prop:flen-extension, và theo cùng cách đó nó có một môđun con tối đại $M_2$. Ta được một dây chuyền $M \supset M_1 \supset M_2 \supset \cdots$ với các thương đơn. Vì $M$ là Artin, dây chuyền này dừng, và nó chỉ có thể dừng tại $M_n = 0$. Đây là một dãy hợp thành.
+:::
+
+::: lean thm:flen-finite-length
 :::
 
 Vậy $\mathbb{Z}$, vốn không Artin, có độ dài vô hạn, và điều này lại cho ta @prop:jh-z-no-series. Nhóm $\mathbb{Z}(p^\infty)$, vốn không Noether, cũng có độ dài vô hạn.

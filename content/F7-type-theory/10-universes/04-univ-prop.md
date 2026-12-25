@@ -20,6 +20,9 @@ with `PAnd a b ↔ a ∧ b` for all propositions `a` and `b`.
 By @def:univ-imax the Π-type lives in `Sort (imax u 0)`, and $\mathrm{imax}\,u\,0 = 0$, so it lives in `Prop`. The body of `PAnd` is a Π-type over `c : Prop` into a proposition, so it is a proposition, though `Prop : Type`. For the equivalence, a proof `h` of `PAnd a b` gives `h (a ∧ b) And.intro : a ∧ b`. Conversely, from `x : a` and `y : b` the term `fun c k => k x y` proves `PAnd a b`.
 :::
 
+::: lean prop:univ-prop-impredicative
+:::
+
 @fig:univ-prop sets the two kinds of quantifier side by side.
 
 ::: figure fig:univ-prop {fig=f7-univ-prop width=1.0}
@@ -44,6 +47,9 @@ Add to Lean a recursor for `Or` with a motive into every sort, and with its two 
 
 ::: proof
 Let `f : True ∨ True → Bool` be the recursor with the motive `fun _ => Bool` and the cases `fun _ => true` and `fun _ => false`. By the ι-rules, `f (Or.inl trivial) ≡ true` and `f (Or.inr trivial) ≡ false`. The two proofs `Or.inl trivial` and `Or.inr trivial` have the same type, a proposition, so they are definitionally equal by proof irrelevance (@sec:univ-irrelevance). So `true ≡ f (Or.inl trivial) ≡ f (Or.inr trivial) ≡ false`. Then `rfl : true = false`, and the function `Bool.rec False True : Bool → Prop`, with the motive `fun _ => Prop`, sends `true` to `True` and `false` to `False`, so it turns a proof of `True` into a proof of `False`. From `False`, `False.rec` gives a term of every type.
+:::
+
+::: lean thm:univ-no-large-or
 :::
 
 The proof uses only proof irrelevance and two distinct closed proofs. With only propositional proof irrelevance (@prop:typ-proof-irrelevance), it gives `true = false` by `congrArg f`, and the conclusion is the same. Chapter 8 met the same argument for `Or` into `Type` (@exr:indt-paulinmohring1993). So Lean has to choose: either proofs are irrelevant, or the propositions with two constructors may eliminate into `Type`. It keeps irrelevance.

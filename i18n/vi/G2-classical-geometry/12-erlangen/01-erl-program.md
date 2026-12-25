@@ -1,7 +1,7 @@
 ---
 title: Hình học như một nhóm
 source: content/G2-classical-geometry/12-erlangen/01-erl-program.md
-source_hash: "af6693eb"
+source_hash: "1dbbec01"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Mỗi chương của tập này cố định một tập điểm và một nhóm
 Một **hình học Klein** là một cặp $(X, G)$ gồm một tập $X$ và một nhóm $G$ tác động (@def:act-action) bắc cầu (@def:act-fixed-points) lên $X$. Các phần tử của $X$ là các điểm của nó, và một hình là một tập con của $X$. Hai hình $F$ và $F'$ bằng nhau khi $F' = g \cdot F$ với một $g$ nào đó thuộc $G$.
 :::
 
+::: lean def:erl-klein-geometry
+:::
+
 Vì $G$ là một nhóm, quan hệ bằng nhau là một quan hệ tương đương: phần tử đơn vị cho $F = 1 \cdot F$, phần tử nghịch đảo đảo chiều $F' = g \cdot F$, và tích nối hai quan hệ bằng nhau. Các lớp là các quỹ đạo của $G$ trên tập các hình. Ta đòi hỏi $G$ đưa mỗi điểm tới mỗi điểm, để không điểm nào đặc biệt.
 
 ::: definition def:erl-invariant (Bất biến)
 Cho $(X, G)$ là một hình học Klein, và cho $\mathcal{F}$ là một tập các hình, hoặc các danh sách điểm, sao cho $g \cdot F$ thuộc $\mathcal{F}$ với mỗi $F$ thuộc $\mathcal{F}$ và $g$ thuộc $G$. Một **bất biến** trên $\mathcal{F}$ là một ánh xạ $f$ từ $\mathcal{F}$ tới một tập nào đó với $f(g \cdot F) = f(F)$ với mọi $g$ và $F$. Nó là một **bất biến đầy đủ** khi $f(F) = f(F')$ kéo theo $F$ và $F'$ bằng nhau. Một tính chất của các hình là bất biến khi ánh xạ tới $\{\text{đúng}, \text{sai}\}$ mà nó xác định là một bất biến.
+:::
+
+::: lean def:erl-invariant
 :::
 
 Một bất biến đầy đủ phân loại các hình: nó không đổi trên mỗi quỹ đạo và nhận các giá trị khác nhau trên các quỹ đạo khác nhau.
@@ -41,7 +47,7 @@ Nhóm càng lớn thì càng ít bất biến. Bảng dưới đây tập hợp 
 | eliptic | $\mathbb{RP}^2$ | $\mathrm{O}(3) / \{\pm I\}$ | khoảng cách eliptic, góc |
 | hyperbolic | $\mathbf{H}^2$ | $\mathrm{O}^+(2,1)$ | khoảng cách hyperbolic, góc, diện tích |
 
-Ở đây $\mathrm{Sim}(2)$ là nhóm các phép đồng dạng của mặt phẳng. Một bất biến cũng có thể phân biệt các hình học. Trong mỗi mặt phẳng trong ba mặt phẳng metric, tổng các góc của một tam giác là một bất biến, vì các phép đẳng cự giữ góc. Trong $\mathrm{E}^2$ nó bằng $\pi$ với mọi tam giác, trên $S^2$ nó lớn hơn $\pi$ (@thm:sph-girard), và trong $\mathbf{H}^2$ nó nhỏ hơn $\pi$ (@thm:hyb-angle-sum). @fig:erl-three-geometries vẽ ba trường hợp.
+Ở đây $\mathrm{Sim}(2)$ là nhóm các phép đồng dạng của mặt phẳng. Một bất biến cũng có thể phân biệt các hình học. Trong mỗi mặt phẳng trong ba mặt phẳng mêtric, tổng các góc của một tam giác là một bất biến, vì các phép đẳng cự giữ góc. Trong $\mathrm{E}^2$ nó bằng $\pi$ với mọi tam giác, trên $S^2$ nó lớn hơn $\pi$ (@thm:sph-girard), và trong $\mathbf{H}^2$ nó nhỏ hơn $\pi$ (@thm:hyb-angle-sum). @fig:erl-three-geometries vẽ ba trường hợp.
 
 ::: figure fig:erl-three-geometries {fig=g2-erl-three-geometries width=1.0}
 Ba tam giác có độ dài các cạnh $1$, $1$ và $1.2$. Trái: trên mặt cầu đơn vị tổng các góc là $3.70 > \pi$. Giữa: trong mặt phẳng nó là $\pi$. Phải: trong $\mathbf{H}^2$, vẽ trong mô hình Klein của @sec:erl-cayley-klein, nó là $2.72 < \pi$.

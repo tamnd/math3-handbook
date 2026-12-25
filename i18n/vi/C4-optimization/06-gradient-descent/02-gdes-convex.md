@@ -1,7 +1,7 @@
 ---
 title: "Tốc độ hội tụ cho hàm lồi L-trơn"
 source: content/C4-optimization/06-gradient-descent/02-gdes-convex.md
-source_hash: "de10805c"
+source_hash: "0fdb0106"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong mục này $f$ lồi và L-trơn, và có một điểm cực tiểu $x^*$
 
 ## Các điểm lặp không đi ra xa
 
-::: proposition prop:gdes-monotone-distance (Các điểm lặp không đi ra xa một điểm cực tiểu)
+::: proposition prop:gdes-monotone-distance (Các điểm lặp không đi ra xa một điểm cực tiểu) {lean="none: chứng minh cần tính đồng bức của gradient, mà Mathlib không có"}
 Cho $f$ lồi và L-trơn, cho $x^*$ là một điểm cực tiểu của $f$, và cho $0 < t \le 2/L$. Khi đó các điểm lặp của @eq:gdes-iteration với $t_k = t$ thỏa mãn
 $$ \lVert x_{k+1} - x^* \rVert^2 \le \lVert x_k - x^* \rVert^2 - t \Big( \frac{2}{L} - t \Big) \lVert \nabla f(x_k) \rVert^2 . $$ {#eq:gdes-monotone-distance}
 Nói riêng, $\lVert x_{k+1} - x^* \rVert \le \lVert x_k - x^* \rVert$.
@@ -28,7 +28,7 @@ Vậy mọi điểm lặp nằm trong quả cầu tâm $x^*$ bán kính $\lVert 
 
 ## Tốc độ hội tụ
 
-::: theorem thm:gdes-convex-rate (Tốc độ hội tụ của phương pháp hạ gradient cho hàm lồi)
+::: theorem thm:gdes-convex-rate (Tốc độ hội tụ của phương pháp hạ gradient cho hàm lồi) {lean="none: Mathlib không có tốc độ hội tụ cho hạ gradient, và chứng minh cần một lập luận tổng lồng dài"}
 Cho $f$ lồi và L-trơn với một điểm cực tiểu $x^*$. Phương pháp hạ gradient với bước cố định $t = 1/L$ thỏa mãn, với mỗi $k \ge 1$,
 $$ f(x_k) - f^* \le \frac{L \lVert x_0 - x^* \rVert^2}{2k} . $$ {#eq:gdes-convex-rate}
 :::
@@ -67,7 +67,7 @@ $$ f(x_k) = \frac12 \sum_{i=0}^{29} 2^{-i} \big( 1 - 2^{-i} \big)^{2k} . $$
 Cận @eq:gdes-convex-rate là $15/k$. Tích $k f(x_k)$ bằng $0.238$ tại $k = 1$, $0.3589$ tại $k = 100$ và $0.3606$ tại $k = 10^5$ (`TestConvexRate`).
 
 ::: figure fig:gdes-sublinear {fig=c4-gdes-sublinear width=0.8}
-Phương pháp hạ gradient với $t = 1/L$ trên @eq:gdes-octaves từ $(1, \dots, 1)$, trên các trục logarit. Cận $15/k$ của @thm:gdes-convex-rate là một đường thẳng có hệ số góc $-1$. Khoảng cách giá trị $f(x_k)$ lúc đầu cong, và từ khoảng $k = 100$ trở đi nó chạy song song với cận, ở mức khoảng $0.36/k$.
+Phương pháp hạ gradient với $t = 1/L$ trên @eq:gdes-octaves từ $(1, \dots, 1)$, trên các trục lôgarit. Cận $15/k$ của @thm:gdes-convex-rate là một đường thẳng có hệ số góc $-1$. Khoảng cách giá trị $f(x_k)$ lúc đầu cong, và từ khoảng $k = 100$ trở đi nó chạy song song với cận, ở mức khoảng $0.36/k$.
 :::
 
 Số hạng của tọa độ $i$ nhiều nhất là $\frac12 \lambda e^{-2k\lambda}$ với $\lambda = 2^{-i}$. Sau $k$ bước, các số hạng có $\lambda$ lớn hơn nhiều so với $1/k$ đã mất. Các số hạng có $\lambda < 1/k$ cộng lại nhỏ hơn $1/k$, và vài số hạng có $\lambda$ gần $1/k$ thêm một lượng cỡ $1/k$. Mỗi quãng tám của độ cong lần lượt được xóa. Tốc độ $1/k$ không phải là tốt nhất cho một phương pháp bậc nhất: Chương 7 đạt cấp $1/k^2$.

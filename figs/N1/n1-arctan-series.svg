@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.39pt" height="154.16pt" viewBox="0 0 377.39 154.16">
 <!-- figure n1-arctan-series from figs/N1/n1-arctan-series.py, function arctan; fig:ps-arctan -->
-<metadata id="m3-figure">{"name": "n1-arctan-series", "source": "figs/N1/n1-arctan-series.py", "function": "arctan", "labels": ["fig:ps-arctan"], "sha256": "ffe452001ce71d4211f5ef00aafec0383c14bc3ebdce8d5dec388faedc8c8cb2", "alt": "One panel. The black graph of arctan x rises gently through the origin. Four polynomial curves agree with it near 0, where a point marks x = 1/5; between the dashed vertical lines at -1 and 1 they stay close to it, and outside these lines they turn sharply up or down."}</metadata>
+<metadata id="m3-figure">{"name": "n1-arctan-series", "source": "figs/N1/n1-arctan-series.py", "function": "arctan", "labels": ["fig:ps-arctan"], "sha256": "b263de4c2a0b15e32a1d19cd360074ae2799c0119fa2db62b45f3287f8817e7c", "alt": "One panel. The black graph of arctan x rises gently through the origin. Four polynomial curves agree with it near 0, where a point marks x = 1/5; between the dashed vertical lines at -1 and 1 they stay close to it, and outside these lines the curves of degree 9 and 21 turn away sharply, up on the right and down on the left. The line of degree 1 and the curve of degree 3 leave it more slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

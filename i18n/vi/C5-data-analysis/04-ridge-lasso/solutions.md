@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C5-data-analysis/04-ridge-lasso/solutions.md
-source_hash: "035b8622"
+source_hash: "71629b06"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,13 +85,13 @@ Cho $X^{\mathsf T} X = W M W^{\mathsf T}$ với $W$ trực giao và $M = \operat
 :::
 
 ::: solution exr:rgl-prior-lasso
-Logarit của mật độ hậu nghiệm, sai khác một hằng số, là
+Lôgarit của mật độ hậu nghiệm, sai khác một hằng số, là
 $$ -\frac{1}{2\sigma^2} \lVert y - Xb \rVert^2 - \frac{1}{\tau} \lVert b \rVert_1 = -\frac{n}{\sigma^2} \Big( \frac{1}{2n} \lVert y - Xb \rVert^2 + \frac{\sigma^2}{n\tau} \lVert b \rVert_1 \Big) . $$
 Mốt cực đại hóa biểu thức này, nên nó cực tiểu hóa @eq:rgl-lasso với $\lambda = \sigma^2/(n\tau)$. Trong mô hình có một hệ số, mốt là $S_\lambda(y)$ với $\lambda = \sigma^2/\tau$, và nó bằng 0 khi $\lvert y \rvert \le \sigma^2/\tau$. Mật độ hậu nghiệm $\pi(b)$ dương khắp nơi. Với $y > 0$ và $b > 0$, $\pi(b)/\pi(-b) = e^{2yb/\sigma^2} > 1$. Vậy khối lượng xác suất ở phía dương lấn át khối lượng ở phía âm, và trung bình là dương. Trường hợp $y < 0$ là ảnh đối xứng. Trung bình lấy trung bình trên toàn bộ phân phối hậu nghiệm và không có lý do gì để bằng đúng 0.
 :::
 
 ::: solution exr:rgl-orthonormal-net
-Với $X^{\mathsf T} X = nI$, số hạng thứ nhất là $\frac{1}{2n}\lVert y \rVert^2 - z^{\mathsf T} b + \frac12 \lVert b \rVert^2$. Vậy lưới đàn hồi là một tổng theo $j$ của
+Với $X^{\mathsf T} X = nI$, số hạng thứ nhất là $\frac{1}{2n}\lVert y \rVert^2 - z^{\mathsf T} b + \frac12 \lVert b \rVert^2$. Vậy lưới đàn hồi là một hằng số cộng với một tổng theo $j$ của
 $$ \frac{1 + \lambda(1 - \alpha)}{2} b_j^2 - z_j b_j + \lambda\alpha \lvert b_j \rvert . $$
 Chia cho $1 + \lambda(1 - \alpha)$. Khi đó mỗi số hạng là @eq:prox-soft với ngưỡng $\lambda\alpha / (1 + \lambda(1 - \alpha))$ tại điểm $z_j / (1 + \lambda(1 - \alpha))$. Kết quả là công thức cần tìm. Một hệ số bằng 0 đúng khi $\lvert z_j \rvert \le \lambda\alpha$, như với lasso có trọng số $\lambda\alpha$. Các hệ số còn lại được lấy ngưỡng mềm rồi chia cho $1 + \lambda(1 - \alpha)$, như trong hồi quy ridge.
 :::
@@ -99,7 +99,7 @@ Chia cho $1 + \lambda(1 - \alpha)$. Khi đó mỗi số hạng là @eq:prox-soft
 ::: solution exr:rgl-elastic-update
 Cố định mọi hệ số trừ $b_j$. Như trong chứng minh của @prop:rgl-coordinate-update, hàm mục tiêu theo $b_j$, sai khác một hằng số, là
 $$ \frac{1}{2} \Big( \frac{\lVert x_j \rVert^2}{n} + \lambda(1 - \alpha) \Big) b_j^2 - \frac{x_j^{\mathsf T} r_j}{n} b_j + \lambda\alpha \lvert b_j \rvert . $$
-Lời giải của @exr:rgl-orthonormal-net với một tọa độ cho công thức cần tìm. Với hai cột bằng nhau $x_j = x_k$, hoán đổi $b_j$ và $b_k$ trong một điểm cực tiểu $\hat b$. Phép khớp và cả hai số hạng phạt không đổi, nên kết quả cũng là một điểm cực tiểu. Với $\alpha < 1$, hàm mục tiêu lồi chặt, vì số hạng $\lambda(1 - \alpha) \lVert b \rVert^2/2$ lồi chặt. Vậy điểm cực tiểu là duy nhất, và $\hat b_j = \hat b_k$.
+Lời giải của @exr:rgl-orthonormal-net với một tọa độ cho công thức cần tìm. Với hai cột bằng nhau $x_j = x_k$, hoán đổi $b_j$ và $b_k$ trong một điểm cực tiểu $\hat b$. Phép khớp và cả hai số hạng phạt không đổi, nên kết quả cũng là một điểm cực tiểu. Với $\alpha < 1$, hàm mục tiêu lồi ngặt, vì số hạng $\lambda(1 - \alpha) \lVert b \rVert^2/2$ lồi ngặt. Vậy điểm cực tiểu là duy nhất, và $\hat b_j = \hat b_k$.
 :::
 
 ::: solution exr:rgl-wine-raw

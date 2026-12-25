@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán"
 source: content/C5-data-analysis/09-spectral-clustering/05-spc-algorithm.md
-source_hash: "548b7357"
+source_hash: "c3df5600"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:spc-embedding (Nhúng phổ)
 Cho $W$ là một đồ thị tương tự có mọi bậc đều dương, và giả sử $\lambda_k < \lambda_{k + 1}$ với $L_{\mathrm{sym}}$. Cho $U$ là một ma trận $n \times k$ có các cột trực chuẩn là các vectơ riêng của $L_{\mathrm{sym}}$ ứng với $\lambda_1, \dots, \lambda_k$, và cho $u_i^{\mathsf T}$ là hàng $i$ của $U$. **Nhúng phổ** ánh xạ đỉnh $i$ tới $t_i = u_i / \lVert u_i \rVert$, hoặc tới $t_i = 0$ khi $u_i = 0$.
+:::
+
+::: lean def:spc-embedding
 :::
 
 Ma trận $U$ không duy nhất. Các cột của nó sinh ra tổng của các không gian riêng ứng với $\lambda_1, \dots, \lambda_k$, và tổng này duy nhất vì $\lambda_k < \lambda_{k + 1}$. Mỗi lựa chọn khác có dạng $U Q$ với $Q$ trực giao, và nó ánh xạ đỉnh $i$ tới $Q^{\mathsf T} t_i$. Một ánh xạ trực giao giữ nguyên mọi khoảng cách, nên k-means cho cùng các cụm với cả hai. Phương pháp không phụ thuộc vào các vectơ riêng mà một bộ giải tình cờ trả về.
@@ -56,6 +59,9 @@ Hàng $i$ của $Z$ có phần tử khác không duy nhất là $\sqrt{d_i / \op
 Với phần 3, dữ liệu đã nhúng gồm $k$ điểm phân biệt $q_1, \dots, q_k$, cách nhau $\sqrt 2$. k-means++ chọn tâm đầu tiên trong dữ liệu. Mỗi tâm sau được chọn với xác suất tỉ lệ với bình phương khoảng cách tới tâm gần nhất đã có (@alg:kmc-plusplus). Một điểm trùng với một tâm có xác suất 0, nên mỗi lần chọn là một $q_j$ mới, và $k$ tâm là $q_1, \dots, q_k$. Bước gán đầu tiên đặt mỗi $t_i = q_j$ vào tâm ở khoảng cách 0, nên các cụm là các thành phần. Các trung bình chính là các tâm đó, và bước tiếp theo không đổi nhãn nào. Hàm mục tiêu bằng 0, giá trị nhỏ nhất của nó, nên lần tốt nhất trong nhiều lần chạy lại cho các thành phần.
 :::
 
+::: lean thm:spc-ideal
+:::
+
 Việc co giãn về độ dài 1 là quan trọng. Nếu không có nó, các hàng của một thành phần nằm trên tia đi qua $q_j$, ở các khoảng cách $\sqrt{d_i / \operatorname{vol} A_j}$ tới gốc tọa độ. Khi đó một đỉnh có bậc nhỏ nằm gần gốc tọa độ, gần các tia của mọi thành phần. Khi có vài cạnh nối các thành phần, một đỉnh như vậy dễ bị xếp sai.
 
 @fig:spc-rings trở lại các vành của Chương 7. Với $k = 2$, k-means (20 lần chạy, hạt giống 2) cắt mặt phẳng thành hai nửa, với chỉ số Rand hiệu chỉnh $-0.0012$ (@def:kmc-ari). Đồ thị 10 láng giềng gần nhất của @sec:spc-graphs có các vành là các thành phần của nó, và @thm:spc-ideal áp dụng được: phân cụm phổ tìm ra các vành.
@@ -85,7 +91,7 @@ Trên câu lạc bộ karate, từ một vectơ khởi đầu ngẫu nhiên có 
 Đồ thị chữ số viết tay của @sec:spc-graphs có 1797 đỉnh. Hai trăm bước Lanczos cho mười trị riêng nhỏ nhất của $L_{\mathrm{sym}}$ với phần dư dưới $10^{-12}$. Chúng là 0, $0.0028$, $0.0061$, $0.0080$, $0.0092$, $0.0121$, $0.0127$, $0.0184$, $0.0208$ và $0.0337$, và trị riêng thứ mười một là $0.0373$ (@fig:spc-digits, trái). Bước nhảy sau trị riêng thứ mười là $0.0035$, nhỏ hơn bước nhảy $0.0130$ trước nó. Vậy quy tắc khe trị riêng không gợi ý 10 nhóm, và ta lấy $k = 10$ từ mười chữ số.
 
 ::: figure fig:spc-digits {fig=c5-spc-digits width=0.95}
-Trái: mười hai trị riêng nhỏ nhất của $L_{\mathrm{sym}}$ với đồ thị 10 láng giềng gần nhất của 1797 chữ số viết tay [@alpaydin1998], không có bước nhảy rõ ràng sau trị riêng thứ mười. Bước nhảy lớn nhất trong số đó là sau trị riêng thứ mười một, lên $0.0548$. Phải: số lượng của mỗi chữ số (cột) trong mỗi cụm của mười cụm của @alg:spc-njw (hàng). Chỉ số Rand hiệu chỉnh là 0.8192 và 202 ảnh bị xếp sai. Các chữ số một rơi vào ba cụm, gồm 98, 57 và 27 ảnh, chung với các chữ số tám, chín và ba.
+Trái: mười hai trị riêng nhỏ nhất của $L_{\mathrm{sym}}$ với đồ thị 10 láng giềng gần nhất của 1797 chữ số viết tay [@alpaydin1998], không có bước nhảy rõ ràng sau trị riêng thứ mười. Bước nhảy lớn nhất trong số đó là sau trị riêng thứ mười một, lên $0.0548$. Phải: số lượng của mỗi chữ số (cột) trong mỗi cụm của mười cụm của @alg:spc-njw (hàng). Chỉ số Rand hiệu chỉnh là 0.8192 và 202 ảnh bị xếp sai. Các chữ số một rơi vào ba cụm, lần lượt 98, 57 và 27 chữ số, chung với các chữ số tám, chín và ba.
 :::
 
 Phân cụm phổ với 20 lần chạy k-means (hạt giống 1) xếp sai 202 trong 1797 ảnh, với chỉ số Rand hiệu chỉnh 0.8192. k-means thông thường trên các mức xám thô, với cùng hạt giống và số lần chạy, xếp sai 367 ảnh với chỉ số 0.6717. Bảy cụm gần như chỉ gồm một chữ số. Các chữ số một là khó nhất: ảnh của chúng khác nhau về độ nghiêng và độ dày nét, và đồ thị nối nhiều ảnh trong số đó với các chữ số tám, chín và ba.

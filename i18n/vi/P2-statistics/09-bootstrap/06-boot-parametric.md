@@ -1,7 +1,7 @@
 ---
 title: Bootstrap tham số
 source: content/P2-statistics/09-bootstrap/06-boot-parametric.md
-source_hash: "6f950b34"
+source_hash: "4acf8eb5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bootstrap ở các mục trước không giả thiết gì về $F$. Khi ta tin 
 
 ::: definition def:boot-parametric (Bootstrap tham số)
 Cho $\hat\theta$ là một ước lượng của $\theta$ trong mô hình $\{P_\theta\}$, chẳng hạn [[maximum-likelihood-estimator|ước lượng hợp lý cực đại]] (@def:mle-mle). **Bootstrap tham số** rút các mẫu $X_1^*, \dots, X_n^*$ i.i.d. từ $P_{\hat\theta}$ và tính thống kê trên mỗi mẫu. Sau đó sai số chuẩn, độ chệch và các khoảng tin cậy được tính từ các bản lặp như ở Mục 3 và 4.
+:::
+
+::: lean def:boot-parametric
 :::
 
 Thay đổi duy nhất là phân phối mà ta rút mẫu từ đó. Trong gói Go, `Resample` rút từ $F_n$. Một phiên bản tham số thay nó bằng một hàm rút từ $P_{\hat\theta}$, chẳng hạn bằng phép biến đổi phân vị của P1 (@thm:quantile-transform), và giữ nguyên phần còn lại của mã.

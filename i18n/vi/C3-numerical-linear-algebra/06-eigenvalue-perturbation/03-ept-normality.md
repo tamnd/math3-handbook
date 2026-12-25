@@ -12,7 +12,7 @@ Một ma trận là [[normal-operator|chuẩn tắc]] khi $A^{*} A = A A^{*}$, h
 
 A2 đã chứng minh định lý Bauer-Fike (@prop:man-bauer-fike). Nếu $A = V \Lambda V^{-1}$, mọi trị riêng $\mu$ của $A + E$ thỏa mãn
 $$ \min_i \lvert \mu - \lambda_i \rvert \le \kappa(V) \lVert E \rVert . $$ {#eq:ept-bauer-fike}
-Với một ma trận chuẩn tắc, $V$ có thể chọn là unita, và mọi trị riêng của $A + E$ nằm trong khoảng cách $\lVert E \rVert$ tới một trị riêng của $A$. Không chặn nào có thể tốt hơn, vì $E = \varepsilon I$ dời mọi trị riêng đi $\varepsilon$.
+Với một ma trận chuẩn tắc, $V$ có thể chọn là unita, và mọi trị riêng của $A + E$ nằm trong khoảng cách $\lVert E \rVert$ tới một trị riêng của $A$. Không cận nào có thể tốt hơn, vì $E = \varepsilon I$ dời mọi trị riêng đi $\varepsilon$.
 
 Trong @fig:ept-bauer-fike, với các cột đơn vị trong $V$, các trị riêng của $A + E$ nằm trong khoảng cách $0.165$ tới 1, 2 và 3, nằm sâu bên trong các đĩa.
 
@@ -50,7 +50,7 @@ $$ 1 \le \lVert E \rVert \sum_{k = 0}^{n - 1} \frac{\nu^{k}}{\delta^{k + 1}} . $
 Nếu $\delta \ge 1$ thì mỗi $\delta^{k + 1} \ge \delta$, nên $1 \le \theta / \delta$ và $\delta \le \theta$. Nếu $\delta < 1$ thì mỗi $\delta^{k + 1} \ge \delta^{n}$, nên $\delta^{n} \le \theta$. Nếu $A$ chuẩn tắc thì $N = 0$ và tổng trong @eq:ept-henrici-series chỉ có một số hạng $D_\mu^{-1}$. Khi đó $1 \le \lVert E \rVert / \delta$.
 :::
 
-Vậy với một ma trận chuẩn tắc, các trị riêng dịch chuyển nhiều nhất $\lVert E \rVert$, nhưng với một độ lệch khỏi tính chuẩn tắc lớn, chúng dịch chuyển như $\lVert E \rVert^{1/n}$. Với $J_{16}$, cách chọn $\nu = \operatorname{dep}(J_{16}) = \sqrt{15}$ cho $\theta = 8.9 \cdot 10^{-8}$ với nhiễu của @fig:ept-opening, và chặn $\theta^{1/16} = 0.36$. Cách chọn $\nu = \lVert N \rVert = 1$ cho $\theta = 1.6 \cdot 10^{-15}$ và chặn $0.119$ của @sec:ept-opening, gần với giá trị đúng $0.1$.
+Vậy với một ma trận chuẩn tắc, các trị riêng dịch chuyển nhiều nhất $\lVert E \rVert$, nhưng với một độ lệch khỏi tính chuẩn tắc lớn, chúng dịch chuyển như $\lVert E \rVert^{1/n}$. Với $J_{16}$, cách chọn $\nu = \operatorname{dep}(J_{16}) = \sqrt{15}$ cho $\theta = 8.9 \cdot 10^{-8}$ với nhiễu của @fig:ept-opening, và cận $\theta^{1/16} = 0.36$. Cách chọn $\nu = \lVert N \rVert = 1$ cho $\theta = 1.6 \cdot 10^{-15}$ và cận $0.119$ của @sec:ept-opening, gần với giá trị đúng $0.1$.
 
 Ma trận có các hàng $(0, \eta)$ và $(0, 0)$ là khiếm khuyết, nên định lý Bauer-Fike không nói gì. Độ lệch khỏi tính chuẩn tắc của nó là $\eta$, và chứng minh cho $\delta \le \lVert E \rVert + (\eta \lVert E \rVert)^{1/2}$ (@exr:ept-henrici-2x2). Vậy khi $\eta$ nhiều nhất cùng cỡ với $\lVert E \rVert$, một ma trận gần chuẩn tắc ổn định gần như một ma trận chuẩn tắc.
 

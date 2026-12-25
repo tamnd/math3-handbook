@@ -10,6 +10,9 @@ This section glues the stalks of a presheaf into one space over $X$. Its continu
 Let $F$ be a presheaf on $X$. Its **étalé space** $\operatorname{Et}(F)$ is the disjoint union of the stalks $F_x$ over $x \in X$, with the map $\pi \colon \operatorname{Et}(F) \to X$ that sends $F_x$ to $x$. Its topology has the basis of the sets $\{ [s]_x : x \in U \}$ for the open sets $U$ and the sections $s \in F(U)$.
 :::
 
+::: lean def:shv-etale
+:::
+
 These sets form a basis. If a germ $g$ lies in the sets of $s \in F(U)$ and $t \in F(V)$, then $g = [s]_x = [t]_x$, so $s$ and $t$ agree on an open set $W$ around $x$. The set of $s|_W$ contains $g$ and lies in both. Each section $s \in F(U)$ gives the map $\hat{s} \colon U \to \operatorname{Et}(F)$, $x \mapsto [s]_x$, with $\pi \circ \hat{s} = 1_U$. It is continuous, since the preimage of the set of $t \in F(V)$ is the set of the points where $s$ and $t$ have the same germ, which is open by @eq:shv-germ.
 
 The map $\pi$ is continuous, and it is a *local homeomorphism*: each germ has an open neighbourhood, the set of some $s \in F(U)$, that $\pi$ maps bijectively onto the open set $U$. Since $\pi$ also maps basic open sets to open sets, this bijection is a [[homeomorphism|homeomorphism]], with the inverse $\hat{s}$.
@@ -18,7 +21,7 @@ The map $\pi$ is continuous, and it is a *local homeomorphism*: each germ has an
 
 For a local homeomorphism $p \colon E \to X$, the sections $\Gamma(-, p)$ form a sheaf by @prop:shv-continuous. The étalé space goes the other way, and the two constructions are inverse to each other on sheaves.
 
-::: theorem thm:shv-etale-equivalence (Sheaves are local homeomorphisms)
+::: theorem thm:shv-etale-equivalence (Sheaves are local homeomorphisms) {lean="none: Mathlib has the étalé space as a type but no topology on it, no proof that the projection is a local homeomorphism and no equivalence between sheaves and local homeomorphisms"}
 Let $X$ be a space.
 
 1. For a presheaf $F$ on $X$, the maps $s \mapsto \hat{s}$ form a morphism $F \to \Gamma(-, \pi)$, and it is an isomorphism exactly when $F$ is a sheaf.
@@ -41,6 +44,9 @@ For a set $A$, the stalks of the constant presheaf $P_A$ are all $A$, and the ge
 
 ::: definition def:shv-constant (Constant and locally constant sheaves)
 Let $A$ be a set. The **constant sheaf** $\underline{A}$ on $X$ has as its sections over $U$ the locally constant functions $U \to A$, the continuous maps for the discrete topology on $A$. A sheaf $F$ is a **locally constant sheaf** when each point has an open neighbourhood $U$ such that the restriction of $F$ to the open subsets of $U$ is isomorphic to a constant sheaf.
+:::
+
+::: lean def:shv-constant
 :::
 
 With $A$ discrete, $\underline{A} = C(-, A)$, so it is a sheaf by @prop:shv-continuous. When $U$ has the [[top-component|components]] $U_1, \dots, U_n$, each open, a locally constant function is a choice of one value on each component, and $\underline{A}(U) \cong A^n$. @fig:shv-etale draws the étalé space of $\underline{\{0, 1\}}$ on $\mathbb{R}$.

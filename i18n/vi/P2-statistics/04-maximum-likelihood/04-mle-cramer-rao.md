@@ -1,7 +1,7 @@
 ---
 title: Cận Cramér-Rao
 source: content/P2-statistics/04-maximum-likelihood/04-mle-cramer-rao.md
-source_hash: "4418f9df"
+source_hash: "38903bc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ g'(\theta)^2 = \big( E_\theta[(T - g(\theta)) S_n] \big)^2 \le E_\theta (T - 
 theo @prop:mle-information-additive. Chia cho $n I(\theta) > 0$.
 :::
 
+::: lean thm:mle-cramer-rao
+:::
+
 Số $\frac{g'(\theta)^2}{n I(\theta)}$ là **cận Cramér-Rao** cho $g(\theta)$. Với $g(\theta) = \theta$ nó bằng $\frac{1}{n I(\theta)}$, nghịch đảo của thông tin của mẫu. Cận chỉ dùng tính không chệch qua đạo hàm $g'(\theta)$ của trung bình. Với một ước lượng có độ chệch $b(\theta)$, cùng chứng minh đó cho $\operatorname{Var}_\theta T \ge \frac{(g'(\theta) + b'(\theta))^2}{n I(\theta)}$ (@exr:mle-biased-bound).
 
 ::: example ex:mle-poisson-bound
@@ -39,6 +42,9 @@ Phương sai của ba ước lượng không chệch của một trung bình Poi
 Một ước lượng không chệch $T$ của $g(\theta)$ là một **ước lượng hiệu quả** khi phương sai của nó bằng cận Cramér-Rao $\frac{g'(\theta)^2}{n I(\theta)}$ với mọi $\theta \in \Theta$.
 :::
 
+::: lean def:mle-efficient
+:::
+
 Một ước lượng hiệu quả là ước lượng không chệch phương sai nhỏ nhất của Chương 3, nhưng điều ngược lại không đúng: ước lượng không chệch tốt nhất không nhất thiết đạt cận. Chứng minh của @thm:mle-cramer-rao cho biết khi nào cận được đạt. Dấu bằng trong bất đẳng thức Cauchy-Schwarz chỉ xảy ra khi hai biến ngẫu nhiên tỉ lệ với nhau.
 
 ::: corollary cor:mle-efficiency (Khi nào cận được đạt)
@@ -53,9 +59,12 @@ $$ \ln f_n(x; \theta) - \ln f_n(x; \theta_0) = T(x) \int_{\theta_0}^\theta a(u) 
 Vậy $f_n(x; \theta) = f_n(x; \theta_0) \exp(\eta(\theta) T(x) - B(\theta))$, đúng là dạng của @def:pest-exponential-family.
 :::
 
+::: lean cor:mle-efficiency
+:::
+
 Hệ quả này giải thích @ex:mle-information-examples. Trong các mô hình Bernoulli, Poisson và chuẩn với $T = \bar X$, hàm điểm là $a(\theta)(\bar X - \theta)$, với $a = \frac{n}{p(1-p)}$, $\frac{n}{\lambda}$ và $\frac{n}{\sigma^2}$. Vậy $\bar X$ hiệu quả, phương sai của nó là $\frac{1}{nI}$, và $I$ là nghịch đảo của phương sai của một quan sát.
 
-Tính hiệu quả hiếm gặp bên ngoài các họ mũ, và ngay cả bên trong chúng, nó chỉ đúng với một hàm $g$, sai khác một phép biến đổi affine. Với mô hình Poisson và $g(\lambda) = e^{-\lambda}$, cận là $\frac{\lambda e^{-2\lambda}}{n}$. Hàm điểm $\frac{n}{\lambda}(\bar X - \lambda)$ không có dạng $a(\lambda)(T - e^{-\lambda})$ với bất kỳ thống kê $T$ nào, nên không ước lượng không chệch nào của $e^{-\lambda}$ đạt cận, dù theo Chương 3 vẫn có một ước lượng tốt nhất.
+Tính hiệu quả hiếm gặp bên ngoài các họ mũ, và ngay cả bên trong chúng, nó chỉ đúng với một hàm $g$, sai khác một phép biến đổi afin. Với mô hình Poisson và $g(\lambda) = e^{-\lambda}$, cận là $\frac{\lambda e^{-2\lambda}}{n}$. Hàm điểm $\frac{n}{\lambda}(\bar X - \lambda)$ không có dạng $a(\lambda)(T - e^{-\lambda})$ với bất kỳ thống kê $T$ nào, nên không ước lượng không chệch nào của $e^{-\lambda}$ đạt cận, dù theo Chương 3 vẫn có một ước lượng tốt nhất.
 
 ::: pitfall pit:mle-cr-regularity (Cận cần các điều kiện chính quy)
 Trong mô hình đều trên $(0, \theta)$, ước lượng $T = \frac{n+1}{n} \max_i X_i$ không chệch với phương sai $\frac{\theta^2}{n(n+2)}$. Phương sai này giảm như $\frac{1}{n^2}$, nhanh hơn mọi cận có dạng $\frac{c(\theta)}{n}$. Không có mâu thuẫn nào: giá $(0, \theta)$ di chuyển theo $\theta$, và phép đổi chỗ đạo hàm và tích phân không còn đúng. “Thông tin” hình thức $E S^2 = \frac{1}{\theta^2}$, tính từ $\ln f = -\ln\theta$ trên giá, cho một cận $\frac{\theta^2}{n}$ mà $T$ vượt qua với mọi $n$. Hãy kiểm tra các điều kiện trước khi trích dẫn cận.

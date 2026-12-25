@@ -23,7 +23,7 @@ By @prop:tree-two-leaves and @prop:tree-remove-leaf, a leaf exists at each step 
 The Prüfer code of a tree with 8 vertices. In each frame the smallest leaf is hollow and its edge is coloured. The step removes the leaf and writes its neighbour. Under each frame is the code so far. The edge $78$ is left at the end.
 :::
 
-::: proposition prop:tree-code-degree (Degrees in the code)
+::: proposition prop:tree-code-degree (Degrees in the code) {lean="none: needs an invariant of the Prüfer encoder `treePrueferCode` through each removal of a leaf; the proof is long"}
 Each vertex $v$ of $T$ occurs exactly $\deg v - 1$ times in the Prüfer code of $T$. In particular, the leaves of $T$ are exactly the vertices that do not occur in the code.
 :::
 
@@ -41,6 +41,9 @@ The proposition tells us how to go back. The first leaf removed is the smallest 
 3. $\quad$ let $\ell$ be the smallest element of $V$ that does not occur in $(c_i, \dots, c_{n-2})$
 4. $\quad$ add the edge $\ell c_i$, and remove $\ell$ from $V$
 5. add the edge between the two elements left in $V$
+:::
+
+::: lean alg:pruefer
 :::
 
 In @fig:pruefer the vertices that do not occur in $(6, 4, 6, 8, 4, 8)$ are 1, 2, 3, 5 and 7, so the first edge is $16$. Then 1 is gone, and the smallest vertex that does not occur in $(4, 6, 8, 4, 8)$ is 2, which gives the edge $24$. The function `Decode` of `examples/D1/pruefer` numbers the vertices from 0. It keeps for each vertex one more than the number of its places in the rest of the code. A vertex with the value 1 is then a leaf of the tree that is left:
@@ -77,7 +80,7 @@ for w := range deg { // two vertices are left, and they form the last edge
 
 ## The count
 
-::: theorem thm:cayley-formula (Cayley's formula)
+::: theorem thm:cayley-formula (Cayley's formula) {lean="none: Mathlib has no Cayley formula; the proof that the Prüfer code is a bijection onto the words of length n - 2 is long"}
 For $n \ge 2$ there are exactly $n^{n-2}$ trees with the vertex set $\{1, 2, \dots, n\}$.
 :::
 

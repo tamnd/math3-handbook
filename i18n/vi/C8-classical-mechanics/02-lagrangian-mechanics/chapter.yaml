@@ -1,0 +1,9 @@
+title: "Cơ học Lagrange trên TQ"
+budget: 30
+concepts: [configuration-space, holonomic-constraint, generalized-coordinates, virtual-displacement, constraint-force, dalembert-principle, lagrange-equations, lagrangian-function, lagrangian-system, natural-mechanical-system, coriolis-force]
+figures: [c8-lagm-opening, c8-lagm-pendulums, c8-lagm-dalembert, c8-lagm-constraint, c8-lagm-hoop, c8-lagm-foucault, c8-lagm-magnetic, c8-lagm-energy-error, c8-lagm-chaos]
+sources: [huygens1673, lagrange1788, coriolis1835, foucault1851, arnold1989, marsdenratiu1999, josesaletan1998, landau1976]
+source: content/C8-classical-mechanics/02-lagrangian-mechanics/chapter.yaml
+source_hash: "02fd0ca2"
+translator: agent
+reviewed_by: ""

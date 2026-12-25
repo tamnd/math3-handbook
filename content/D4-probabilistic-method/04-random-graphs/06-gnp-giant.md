@@ -6,7 +6,7 @@ At $p = c/n$ with $c > 1$ one component holds a fixed fraction of the vertices, 
 
 ## The fraction beta(c)
 
-::: lemma lem:gnp-beta (The equation of the giant)
+::: lemma lem:gnp-beta (The equation of the giant) {lean="none: branching processes are not in Mathlib"}
 Let $c > 1$. The equation $1 - \beta = e^{-c\beta}$ has exactly one root $\beta = \beta(c)$ in $(0, 1)$. The number $q = 1 - \beta$ is the extinction probability of the branching process with Poisson offspring of mean $c$, and $c q < 1$.
 :::
 
@@ -56,7 +56,7 @@ So $A_t$ is a random walk with steps $\xi_t - 1$, whose number of trials slowly 
 
 We need the two tails of a binomial count. Both follow from Chernoff's bound.
 
-::: lemma lem:gnp-lower-tail (The tails of a binomial law)
+::: lemma lem:gnp-lower-tail (The tails of a binomial law) {lean="none: Chernoff bounds for the binomial law are not in Mathlib in this form"}
 Let $X$ have the binomial law with $N$ trials and the probability $r$, let $\mu = N r$ and $0 < \delta < 1$. Then
 $$ \mathbb{P}\big( X \le (1 - \delta) \mu \big) \le e^{-\delta^2 \mu / 2} , \qquad \mathbb{P}(X \ge 2\mu) \le (e/4)^{\mu} . $$
 :::
@@ -67,7 +67,7 @@ $$ \mathbb{P}\big( X \le (1 - \delta)\mu \big) \le e^{s(1 - \delta)\mu} \, \math
 by $1 + x \le e^x$. Choose $e^{-s} = 1 - \delta$. The exponent becomes $-\mu \big( \delta + (1 - \delta) \ln(1 - \delta) \big)$. The function $g(\delta) = \delta + (1 - \delta)\ln(1 - \delta)$ has $g(0) = 0$ and $g'(\delta) = -\ln(1 - \delta) \ge \delta$, so $g(\delta) \ge \delta^2 / 2$. For the upper tail, @thm:chernoff-bound with $s = \ln 2$ and the same bound on $\mathbb{E}[e^{sX}]$ gives $\mathbb{P}(X \ge 2\mu) \le e^{-2\mu \ln 2} e^{\mu(2 - 1)} = (e/4)^\mu$.
 :::
 
-::: theorem thm:gnp-giant (The giant component)
+::: theorem thm:gnp-giant (The giant component) {lean="none: the giant component theorem is a long proof"}
 Let $c > 1$, $p = c/n$, and let $\beta = \beta(c)$ be the root of $1 - \beta = e^{-c\beta}$ in $(0, 1)$. There is a constant $K = K(c)$ such that for every $\varepsilon > 0$, whp $G(n, p)$ has one component with between $(\beta - \varepsilon) n$ and $(\beta + \varepsilon) n$ vertices, and every other component has at most $K \ln n$ vertices.
 :::
 
@@ -75,7 +75,7 @@ That one component is the **giant component**. The proof has three steps. Put $\
 
 Step 1 says that an exploration that survives for $k_-$ steps keeps growing up to $k_+$. We state it for an exploration that must also avoid a set $D$ of at most $3c k_+$ vertices. Such a run treats the vertices of $D$ as neither neutral nor active, and it stops when an edge to $D$ appears.
 
-::: lemma lem:gnp-exploration (Explorations that survive keep growing)
+::: lemma lem:gnp-exploration (Explorations that survive keep growing) {lean="none: the exploration process is not modeled"}
 Let $D$ be a random set of at most $3c k_+$ vertices such that, given $D$, the pairs with no end in $D$ are still independent edges with probability $p$, and let $v \notin D$. Run the exploration from $v$ in $G(n, p)$, avoiding $D$. For $n$ large and each $t$ with $k_- \le t \le k_+$, the probability that the run lasts $t$ steps and has fewer than $(c - 1)t/2$ active vertices after them is at most $n^{-4}$.
 :::
 

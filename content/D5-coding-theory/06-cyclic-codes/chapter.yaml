@@ -1,0 +1,5 @@
+title: Cyclic codes
+budget: 22
+concepts: [cyclic-code, generator-polynomial, check-polynomial, burst-error, defining-set, generating-idempotent, quadratic-residue-code]
+figures: [d5-cycc-opening, d5-cycc-ideals, d5-cycc-encoder, d5-cycc-burst, d5-cycc-zeros, d5-cycc-crt, d5-cycc-qr, d5-cycc-sqrt]
+sources: [prange1957, petersonbrown1961, peterson1960, macwilliams1977, huffmanpless2003, roth2006, vanlint1999, pless1968, martinezperez2006]

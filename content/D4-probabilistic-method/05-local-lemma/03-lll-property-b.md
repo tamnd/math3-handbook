@@ -6,7 +6,7 @@ Chapter 1 showed that a $k$-uniform hypergraph with fewer than $2^{k - 1}$ edges
 
 ## Property B
 
-::: theorem thm:lll-property-b (Property B from few intersections)
+::: theorem thm:lll-property-b (Property B from few intersections) {lean="none: rests on cor:lll-symmetric"}
 Let $k \ge 2$, and let $H$ be a finite $k$-uniform hypergraph in which each edge meets at most $d$ other edges. If
 $$ e (d + 1) \le 2^{k - 1} , $$ {#eq:lll-property-b}
 then $H$ has property B.
@@ -42,14 +42,14 @@ return Resample(n, 2, events, maxSteps, rng)
 
 A formula of $k$-SAT has Boolean variables $x_1, \dots, x_n$ and a list of clauses. Each clause is an "or" of $k$ literals on $k$ different variables, where a literal is a variable $x_j$ or its negation $\neg x_j$. An assignment of the values 0 and 1 to the variables satisfies the formula when each clause has a true literal. A clause is violated by exactly one of the $2^k$ assignments of its variables.
 
-::: theorem thm:lll-ksat (Satisfiable formulas)
+::: theorem thm:lll-ksat (Satisfiable formulas) {lean="none: rests on cor:lll-symmetric"}
 Let $k \ge 2$. If each clause of a formula of $k$-SAT shares a variable with at most $d$ other clauses and
 $$ e (d + 1) \le 2^{k} , $$ {#eq:lll-ksat}
 then the formula is satisfiable.
 :::
 
 ::: proof
-Give each variable the value 0 or 1, independently and uniformly. For a clause $C$ let $A_C$ be the event that $C$ is violated. Only one assignment of the $k$ variables of $C$ violates it, so $\mathbb{P}(A_C) = 2^{-k}$. By @lem:lll-variables the events of clauses that share no variable form a dependency graph of events of degree at most $d$, and @eq:lll-ksat is @eq:lll-symmetric with $p = 2^{-k}$. By @cor:lll-symmetric some assignment violates no clause.
+Give each variable the value 0 or 1, independently and uniformly. For a clause $C$ let $A_C$ be the event that $C$ is violated. Only one assignment of the $k$ variables of $C$ violates it, so $\mathbb{P}(A_C) = 2^{-k}$. The event $A_C$ is determined by the variables of $C$. By @lem:lll-variables the graph that joins two events when their clauses share a variable is a dependency graph of events. Its degrees are at most $d$, and @eq:lll-ksat is @eq:lll-symmetric with $p = 2^{-k}$. By @cor:lll-symmetric some assignment violates no clause.
 :::
 
 A formula with $m < 2^k$ clauses is satisfiable by the union bound, since the mean number of violated clauses is $m 2^{-k} < 1$. @thm:lll-ksat allows any number of clauses. Its condition holds when each variable lies in at most $2^k/(ek)$ clauses (@exr:lll-ksat-variable-degree).

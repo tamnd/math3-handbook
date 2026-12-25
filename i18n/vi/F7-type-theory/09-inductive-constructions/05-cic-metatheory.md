@@ -1,14 +1,14 @@
 ---
 title: "Siêu lý thuyết"
 source: content/F7-type-theory/09-inductive-constructions/05-cic-metatheory.md
-source_hash: "7febc1c1"
+source_hash: "34d6d95b"
 translator: agent
 reviewed_by: ""
 ---
 
 Siêu lý thuyết của Chương 7 chuyển sang phép tính này, với hai trường hợp cần thêm cho các hằng và các hàm đệ quy nguyên thủy, và một định lý khó, tính chuẩn hóa, được phát biểu ở đây.
 
-::: theorem thm:cic-confluence (Tính hợp lưu)
+::: theorem thm:cic-confluence (Tính hợp lưu) {lean="none: chứng minh tính hợp lưu cho beta, delta và iota cùng eta trên các hạng thức có kiểu là dài"}
 1. Quan hệ $\to$ gồm các bước β, bước δ và bước ι là hợp lưu trên mọi hạng thức. Vậy $A \equiv B$ đúng, trong phép chuyển đổi không có η, khi và chỉ khi $A$ và $B$ rút gọn về một hạng thức chung.
 2. Với đẳng thức η, tính hợp lưu đúng trên các hạng thức có kiểu của hệ trong @thm:cic-sn, và sai trên các hạng thức không có kiểu [@werner1994].
 :::
@@ -31,6 +31,9 @@ Một bước δ $c \to_\delta d$ cho một định nghĩa $c : A := d$ của $\
 Một bước ι $T.\mathrm{rec}\,\vec{p}\,M\,\vec{f}\,\vec{\imath}\,(c_j\,\vec{q}\,\vec{a}) \to_\iota f_j\,\vec{a}\,\vec{h}$. Bổ đề sinh trên các phép áp dụng cho kiểu của các phần và $C \equiv M\,\vec{\imath}\,(c_j\,\vec{q}\,\vec{a})$. Đây là trường hợp của @thm:indt-recursor-type, định lý cho thấy vế phải có kiểu $M\,\vec{e}\,(c_j\,\vec{p}\,\vec{a})$, với $\vec{e}$ là các chỉ số mà $c_j$ cho. Kiểu của tiền đề chính cho $T\,\vec{q}\,\vec{e} \equiv T\,\vec{p}\,\vec{\imath}$, và theo phần 1 của @thm:cic-confluence các đối số chuyển đổi được, nên $\vec{q} \equiv \vec{p}$ và $\vec{e} \equiv \vec{\imath}$, và hai kiểu chuyển đổi được với nhau.
 :::
 
+::: lean thm:cic-subject-reduction
+:::
+
 ::: proposition prop:cic-unique-type (Tính duy nhất của kiểu)
 Nếu $\mathcal{E}; \Gamma \vdash t : A$ và $\mathcal{E}; \Gamma \vdash t : B$, thì $A \equiv B$.
 :::
@@ -39,9 +42,12 @@ Nếu $\mathcal{E}; \Gamma \vdash t : A$ và $\mathcal{E}; \Gamma \vdash t : B$,
 Bằng quy nạp trên $t$, với bổ đề sinh. Một loại $\mathrm{Sort}\,u$ có các kiểu chuyển đổi được với $\mathrm{Sort}\,(u+1)$, một biến có các kiểu chuyển đổi được với kiểu của nó trong $\Gamma$, và một hằng với kiểu của nó trong $\mathcal{E}$. Với $\Pi x{:}A_0.B_0$, cả hai kiểu đều chuyển đổi được với các loại $\mathrm{Sort}\,(\mathrm{imax}(u, v))$, trong đó $u$ và $v$ là các mức của loại của $A_0$ và $B_0$. Theo giả thiết quy nạp các loại này chuyển đổi được, nên các mức của chúng bằng nhau theo phần 1 của @thm:cic-confluence. Với $\lambda x{:}A_0.b$, cả hai kiểu đều chuyển đổi được với $\Pi x{:}A_0.B$ cho các kiểu $B$ của $b$, và các kiểu này chuyển đổi được với nhau theo giả thiết quy nạp. Với $f\,a$, cả hai kiểu của $f$ đều chuyển đổi được với các kiểu Π, và các kiểu Π này chuyển đổi được với nhau theo giả thiết quy nạp. Tính đơn ánh của Π cho các đối miền chuyển đổi được $B$ và $B'$, và khi đó $B[x := a] \equiv B'[x := a]$.
 :::
 
+::: lean prop:cic-unique-type
+:::
+
 Định lý tiếp theo là định lý khó. Tính chuẩn hóa mạnh của phép tính các cấu trúc (@thm:dept-coc-sn) dùng các ứng viên khả quy, như ở Chương 6. Các hàm đệ quy nguyên thủy vào $\square$ định nghĩa các kiểu bằng đệ quy, nên các ứng viên cũng phải được định nghĩa bằng đệ quy. Werner đã làm điều này trong luận án của ông, cho hệ sau đây.
 
-::: theorem thm:cic-sn (Chuẩn hóa mạnh, theo Werner)
+::: theorem thm:cic-sn (Chuẩn hóa mạnh, theo Werner) {lean="none: chứng minh tính chuẩn hóa mạnh cho phép tính có kiểu quy nạp là dài"}
 Lấy phép tính các cấu trúc của @def:dept-coc, với các kiểu quy nạp trong $*$ thỏa mãn @def:cic-inductive cùng các hàm đệ quy nguyên thủy của chúng vào $*$. Thêm các hàm đệ quy nguyên thủy vào $\square$ cho mỗi kiểu quy nạp mà các hàm tạo không nhận đối số nào có kiểu trong $\square$. Với phép chuyển đổi bằng β, ι và η, mọi hạng thức có kiểu đều chuẩn hóa mạnh đối với $\to$ [@werner1994].
 :::
 
@@ -55,6 +61,9 @@ Cho $\mathcal{E}$ là một môi trường hợp lệ của một hệ trong đ�
 Chứng minh của phần 3 trong @thm:dept-decidable chuyển sang được. Suy ra một kiểu của $t$ bằng các quy tắc đọc từ dưới lên. Một loại, một biến hoặc một hằng có kiểu của nó. Với Π, suy ra loại của hai phần và lấy $\mathrm{imax}$. Với λ, suy ra kiểu của thân. Với $f\,a$, rút gọn kiểu của $f$ về một kiểu Π $\Pi x{:}A'.B$, suy ra kiểu của $a$, kiểm tra rằng nó chuyển đổi được với $A'$, và trả về $B[x := a]$. Mỗi bước là một trường hợp của bổ đề sinh, nên kiểu tìm được tồn tại khi $t$ có kiểu, và theo @prop:cic-unique-type nó là kiểu duy nhất sai khác chuyển đổi. Thuật toán chỉ rút gọn kiểu của các hạng thức có kiểu, vốn bản thân có kiểu, nên mỗi lần rút gọn đều dừng. Phép thử chuyển đổi trên hai hạng thức có kiểu rút gọn cả hai về dạng chuẩn tắc và so sánh chúng sai khác η và tên các biến bị buộc; nhờ tính hợp lưu, điều này quyết định $\equiv$. Khi đó $\mathcal{E}; \Gamma \vdash t : A$ đúng khi và chỉ khi $A$ có một loại và kiểu tìm được chuyển đổi được với $A$.
 
 Với một khai báo, các điều kiện 1, 2 và 5 của @def:cic-inductive là các phép kiểm tra kiểu và so sánh mức. Các điều kiện 3 và 4 là các phép thử trên cú pháp của các hàm tạo, mà chương trình của Chương 8 thực hiện.
+:::
+
+::: lean thm:cic-decidable
 :::
 
 Nhân của mục tiếp theo không rút gọn về dạng chuẩn tắc đầy đủ. Nó dùng dạng chuẩn tắc đầu yếu và so sánh các phần, cách này nhanh hơn và cho cùng câu trả lời trên các hạng thức có kiểu. Phân cấp loại của nó nằm ngoài @thm:cic-sn, nên như trong @rem:dept-sn-hypothesis, tính dừng của nó dựa trên một giả thuyết về tính chuẩn hóa mạnh.

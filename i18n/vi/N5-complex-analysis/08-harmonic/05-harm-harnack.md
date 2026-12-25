@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Harnack
 source: content/N5-complex-analysis/08-harmonic/05-harm-harnack.md
-source_hash: "d974c17e"
+source_hash: "0b1df593"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ u(z) = \frac{1}{2\pi} \int_0^{2\pi} P_{r/\rho}(\theta - t) \, u(a + \rho e^{i
 Theo phần 1 của @prop:harm-kernel-properties, $\frac{\rho - r}{\rho + r} \le P_{r/\rho} \le \frac{\rho + r}{\rho - r}$. Các giá trị của $u$ không âm, nên ta có thể đưa các cận này vào tích phân. Trung bình của $u$ trên đường tròn là $u(a)$ theo @thm:harm-mean-value. Vậy $\frac{\rho - r}{\rho + r} u(a) \le u(z) \le \frac{\rho + r}{\rho - r} u(a)$. Cho $\rho \to R$.
 :::
 
+::: lean thm:harm-harnack
+:::
+
 Đây là **bất đẳng thức Harnack**. Các cận là tốt nhất. Hàm $u(z) = P_r(\theta)$ với $z = re^{i\theta}$, tức là $\operatorname{Re} \frac{1 + z}{1 - z}$, dương và điều hòa trên $\mathbb{D}$ với $u(0) = 1$. Nó đạt cận trên trên nửa trục thực dương và đạt cận dưới trên nửa trục thực âm. @fig:harm-harnack cho thấy các cận.
 
 ::: figure fig:harm-harnack {fig=n5-harm-harnack width=0.6}
@@ -37,13 +40,16 @@ Một hàm điều hòa trên $\mathbb{C}$ bị chặn dưới là hằng. Một
 Cho $u \ge -c$. Khi đó $u + c \ge 0$ điều hòa trên mỗi đĩa $D(0, R)$. Với $z$ cố định, $|z| = r$, @eq:harm-harnack cho $\frac{R - r}{R + r}(u(0) + c) \le u(z) + c \le \frac{R + r}{R - r}(u(0) + c)$ với mọi $R > r$. Khi $R \to \infty$ cả hai cận đều tiến tới $u(0) + c$, nên $u(z) = u(0)$. Với một hàm bị chặn trên, áp dụng điều này cho $-u$.
 :::
 
+::: lean cor:harm-liouville
+:::
+
 Có một chứng minh thứ hai. Trên $\mathbb{C}$, $u = \operatorname{Re} f$ với một hàm nguyên $f$ (@thm:harm-conjugate-exists). Nếu $u \ge -c$ thì $|e^{-f}| = e^{-u} \le e^{c}$, nên $e^{-f}$ là một hàm nguyên bị chặn. Theo [[liouville-theorem|định lý Liouville]] nó là hằng, và khi đó $u$ là hằng.
 
 ## Nguyên lý Harnack
 
 Bất đẳng thức Harnack kiểm soát các dãy tăng của hàm điều hòa.
 
-::: theorem thm:harm-harnack-principle (Nguyên lý Harnack)
+::: theorem thm:harm-harnack-principle (Nguyên lý Harnack) {lean="none: Mathlib has no theorem on locally uniform limits of harmonic functions; the proof is long"}
 Cho $U$ là một miền và $u_1 \le u_2 \le \cdots$ là các hàm điều hòa trên $U$. Khi đó hoặc $u_n \to \infty$ đều địa phương trên $U$, hoặc $u_n$ hội tụ đều địa phương trên $U$ tới một hàm điều hòa.
 :::
 

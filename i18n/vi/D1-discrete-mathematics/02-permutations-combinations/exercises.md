@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D1-discrete-mathematics/02-permutations-combinations/exercises.md
-source_hash: "8da8f29e"
+source_hash: "e28abe5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,6 +107,9 @@ Trong Lean với Mathlib, `α ↪ β` là kiểu các hàm đơn ánh từ `α` 
 
 1. Chứng minh rằng số đơn ánh từ `Fin 3` tới `Fin 8` là 336.
 2. Phát biểu @thm:count-injections cho `Fin k ↪ Fin n` và chứng minh nó.
+:::
+
+::: lean exr:sel-injections-lean
 :::
 
 ::: exercise exr:sel-burnside {level=4 source=burnside1897}

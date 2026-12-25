@@ -1,7 +1,7 @@
 ---
 title: Bó hóa
 source: content/F6-category-theory/12-sheaves/06-shv-sheafification.md
-source_hash: "5744af5b"
+source_hash: "b7f81d77"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này biến mỗi tiền bó thành một bó theo cách tốt nhất có 
 
 ::: definition def:shv-sheafification (Bó hóa)
 Một **bó hóa** của một tiền bó $F$ trên $X$ là một bó $F^{\#}$ cùng với một cấu xạ $\eta \colon F \to F^{\#}$ sao cho mỗi cấu xạ $\varphi \colon F \to G$ đến một bó $G$ bằng $\psi \circ \eta$ với đúng một cấu xạ $\psi \colon F^{\#} \to G$.
+:::
+
+::: lean def:shv-sheafification
 :::
 
 Hai bó hóa của $F$ đẳng cấu với nhau qua đúng một đẳng cấu tương thích với $\eta$, như với mọi tính chất phổ dụng. Không gian étalé cho ta một bó hóa.
@@ -26,6 +29,9 @@ $F^{\#}$ là một bó theo @prop:shv-continuous. Một lát cắt liên tục $
 Cho $\varphi \colon F \to G$ với $G$ là một bó. Các ánh xạ $\varphi_x$ tạo thành một ánh xạ $\operatorname{Et}(F) \to \operatorname{Et}(G)$ trên $X$, và ánh xạ này liên tục, vì nó gửi tập cơ sở của $s$ vào tập cơ sở của $\varphi_U(s)$. Hợp các lát cắt với nó cho $F^{\#} \to G^{\#}$, và $G^{\#} \cong G$ theo @thm:shv-etale-equivalence. Đây là một cấu xạ $\psi$ với $\psi \circ \eta = \varphi$. Nếu $\psi'$ là một cấu xạ khác như vậy, thì $\psi_x \circ \eta_x = \psi'_x \circ \eta_x$, nên $\psi_x = \psi'_x$ với mỗi $x$. Vậy $\psi_U(\sigma)$ và $\psi'_U(\sigma)$ có cùng các mầm, và chúng bằng nhau theo @prop:shv-germs-equal. Theo @thm:adj-universal-arrows, $F \mapsto F^{\#}$ là một liên hợp trái của phép nhúng.
 :::
 
+::: lean thm:shv-sheafification
+:::
+
 Đặc biệt, $\eta$ là một đẳng cấu khi và chỉ khi $F$ là một bó, và một tiền bó cùng với bó hóa của nó có cùng các thớ.
 
 ## Bó hóa trên các không gian hữu hạn
@@ -34,7 +40,7 @@ Trên một không gian hữu hạn, $F_x = F(U_x)$. Một lát cắt liên tụ
 $$ F^{\#}(U) = \{ (g_x)_{x \in U} : g_x \in F(U_x), \ g_x|_{U_y} = g_y \text{ với mọi } x \in U, \ y \in U_x \} , \qquad \eta_U(s) = (s|_{U_x})_{x \in U} . $$ {#eq:shv-finite-sheafify}
 Đây là bó của @prop:shv-finite với các giá trị $F(U_x)$. Hàm `Sheafify` liệt kê các họ này lần lượt từng điểm một, và cũng trả về ánh xạ $\eta$.
 
-::: algorithm alg:shv-sheafify (Bó hóa trên một không gian hữu hạn)
+::: algorithm alg:shv-sheafify (Bó hóa trên một không gian hữu hạn) {lean="none: đặc tả của nó là mô tả các bó trên một không gian hữu hạn bằng các họ trên các tập mở nhỏ nhất, mà chưa có dạng Lean"}
 1. với mỗi tập mở $U$
 2. | duyệt các điểm $x$ của $X$ theo thứ tự, đặt $g_x = -1$ ngoài $U$, và thử từng $g_x \in F(U_x)$ trong $U$
 3. | giữ $g_x$ khi $g_x|_{U_y} = g_y$ hoặc $g_y|_{U_x} = g_x$ đúng với mỗi điểm $y \in U$ đứng trước mà điều kiện áp dụng được
@@ -80,7 +86,7 @@ Tiền bó hằng trên không gian span và bó hóa của nó. Bên trái: ti�
 
 Hai thể hiện đầu là các trường hợp của một sự kiện đúng trên mọi không gian.
 
-::: proposition prop:shv-constant (Bó của tiền bó hằng)
+::: proposition prop:shv-constant (Bó của tiền bó hằng) {lean="none: việc đồng nhất bó hóa của tiền bó hằng với bó các ánh xạ hằng địa phương cần tính chất phổ dụng của bó hóa cho cặp này, một việc dài"}
 Với mỗi tập $A$, bó hóa của tiền bó hằng $P_A$ là bó hằng $\underline{A}$. Nếu $U$ có $n$ thành phần liên thông và mỗi thành phần đều mở, thì $\underline{A}(U) \cong A^n$.
 :::
 
@@ -94,6 +100,9 @@ Trên cả $29$ tôpô trên $3$ điểm, chương trình tìm được $|\under
 
 ::: definition def:shv-skyscraper (Bó chọc trời)
 Cho $x \in X$ và cho $A$ là một tập. **Bó chọc trời** $x_\ast A$ có $x_\ast A(U) = A$ khi $x \in U$ và là một tập một điểm khi $x \notin U$. Các ánh xạ thu hẹp của nó là ánh xạ đồng nhất của $A$ và các ánh xạ đến một điểm.
+:::
+
+::: lean def:shv-skyscraper
 :::
 
 Đây là một bó: một phủ của một tập mở $U$ với $x \in U$ có một thành viên $U_i$ chứa $x$. Thu hẹp về $U_i$ là ánh xạ đồng nhất của $A$, nên tính địa phương đúng, và một họ tương thích dán được thành phần tử của nó tại đó. Thớ của nó tại $y$ là $A$ khi mọi tập mở quanh $y$ đều chứa $x$, tức là khi $y$ nằm trong bao đóng của $\{x\}$, và là một điểm trong trường hợp ngược lại. @fig:shv-skyscraper cho thấy hai thể hiện, và trên không gian Sierpiński, nơi $\{1\}$ là tập mở, $1_\ast A$ có thớ $A$ tại cả hai điểm.
@@ -116,6 +125,9 @@ Tổng của các cấu xạ được lấy theo từng lát cắt, và $U \maps
 Cho $\varphi$ là một đơn cấu, sao cho hạt nhân của nó bằng $0$. Cấu xạ chính tắc từ $F$ đến hạt nhân của $G \to \operatorname{coker} \varphi$ là một song ánh trên mỗi thớ, vì điều này đúng với nhóm abel. Vậy nó là một đẳng cấu theo @thm:shv-stalks-iso. Một cách đối ngẫu, một toàn cấu là đối hạt nhân của hạt nhân của nó. Tính khớp so sánh một ảnh với một hạt nhân, và cả hai đều giao hoán với việc lấy thớ, nên @thm:shv-stalks-iso quyết định tính khớp trên các thớ.
 :::
 
+::: lean thm:shv-abelian
+:::
+
 ::: example ex:shv-abelian (Hạt nhân và đối hạt nhân của bó)
 1. *Một hạt nhân.* Cho $S$ là bó các hàm trơn trên các tập mở của $\mathbb{R}$, và $\partial \colon S \to S$ là phép lấy đạo hàm, một cấu xạ của các bó nhóm abel. Một hàm trơn có đạo hàm $0$ là hằng trên mỗi thành phần liên thông, nên $\ker \partial = \underline{\mathbb{R}}$.
 2. *Một đối hạt nhân không cần bó hóa.* Một tập mở của $\mathbb{R}$ là một hợp rời của các khoảng mở, và trên mỗi khoảng, một hàm trơn có một nguyên hàm trơn. Vậy mỗi $\partial_U$ là toàn ánh, đối hạt nhân tiền bó bằng $0$, và $0 \to \underline{\mathbb{R}} \to S \to S \to 0$ khớp trên mọi tập mở.
@@ -124,7 +136,7 @@ Cho $\varphi$ là một đơn cấu, sao cho hạt nhân của nó bằng $0$. C
 
 Đối hạt nhân cần đến bó hóa: tiền bó thương không nhất thiết là một bó, ngay cả khi mọi ánh xạ trên thớ đều là toàn ánh.
 
-::: proposition prop:shv-exponential (Hàm mũ chỉ là toàn ánh một cách địa phương)
+::: proposition prop:shv-exponential (Hàm mũ chỉ là toàn ánh một cách địa phương) {lean="none: các lôgarit địa phương cho tính khớp trên các thớ, nhưng chứng minh rằng ánh xạ đồng nhất của mặt phẳng phức bỏ gốc không có lôgarit liên tục cần một lập luận về số vòng quấn, một việc dài"}
 Trên $X = \mathbb{C} \setminus \{0\}$, dãy các bó nhóm abel $0 \to \underline{2 \pi i \mathbb{Z}} \to C(-, \mathbb{C}) \to C(-, \mathbb{C}^\times) \to 0$, với phép nhúng và $f \mapsto \exp \circ f$, là khớp. Ánh xạ $C(X, \mathbb{C}) \to C(X, \mathbb{C}^\times)$ không phải là toàn ánh.
 :::
 

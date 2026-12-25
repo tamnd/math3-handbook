@@ -11,6 +11,9 @@ For $v$ in $V$, the **coset** of $W$ through $v$ is the set
 $$ v + W = \{v + w : w \in W\} . $$
 :::
 
+::: lean def:quo-coset
+:::
+
 For a line $W$ in $\mathbb{R}^2$ the cosets are the lines parallel to $W$, as in @fig:quo-opening. For a plane $W$ in $\mathbb{R}^3$ they are the planes parallel to $W$ (@fig:quo-cosets-planes). The coset $0 + W$ is $W$ itself.
 
 ::: figure fig:quo-cosets-planes {fig=a2-quo-cosets-planes width=0.75}

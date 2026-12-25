@@ -20,13 +20,16 @@ Let $V$ and $W$ be representations of $G$ with the characters $\chi_V$ and $\chi
 4. $\operatorname{Hom}(V, W)$ is equivalent to $V^{*} \otimes W$ by @prop:rgal-dual-tensor-hom, and equivalent representations have the same character. Now apply parts 2 and 3.
 :::
 
+::: lean prop:chor-constructions
+:::
+
 So the characters of the representations of $G$ are closed under sums and products. For example, the sign representation of $S_3$ tensored with the plane has the character $\operatorname{sgn} \cdot \chi$, which is $2, 0, -1$ again. The plane of $S_3$ tensored with itself has the character $\chi^2 = 4, 0, 1$.
 
 ## Symmetric and exterior squares
 
 The tensor square $V \otimes V$ has the swap $\tau(u \otimes v) = v \otimes u$. By A2, @prop:wedge-tensor-square, $V \otimes V = \mathrm{Sym} \oplus \mathrm{Alt}$, where $\mathrm{Sym}$ and $\mathrm{Alt}$ are the tensors with $\tau t = t$ and $\tau t = -t$. Also $\mathrm{Sym} \cong S^2 V$ and $\mathrm{Alt} \cong \Lambda^2 V$. The swap commutes with each $\rho(g) \otimes \rho(g)$, so both parts are subrepresentations. We call them the symmetric square $S^2 V$ and the exterior square $\Lambda^2 V$ of the representation.
 
-::: proposition prop:chor-sym-alt (Symmetric and exterior squares)
+::: proposition prop:chor-sym-alt (Symmetric and exterior squares) {lean="none: Mathlib has no symmetric or exterior square of a representation"}
 Let $\chi$ be the character of $V$. Then for all $g \in G$,
 $$ \chi_{S^2 V}(g) = \frac{\chi(g)^2 + \chi(g^2)}{2}, \qquad \chi_{\Lambda^2 V}(g) = \frac{\chi(g)^2 - \chi(g^2)}{2}. $$
 :::
@@ -53,6 +56,9 @@ Characters are constant on the conjugacy classes, so they lie in a space of func
 
 ::: definition def:chor-class-function (Class function)
 A **class function** on $G$ is a function $\varphi: G \to \mathbb{C}$ with $\varphi(hgh^{-1}) = \varphi(g)$ for all $g, h \in G$. The class functions form a complex vector space $\mathcal{C}(G)$.
+:::
+
+::: lean def:chor-class-function
 :::
 
 A class function is fixed by its values on the classes $C_1, \dots, C_r$ of $G$, and these values are free. So the indicator functions of the classes are a basis of $\mathcal{C}(G)$, and $\dim \mathcal{C}(G) = r$, the number of classes. For $S_3$ this is $3$, and for $S_4$ it is $5$. Every character is a class function by @prop:chor-basic, and so is every sum and difference of characters. Section 3.5 shows that the irreducible characters are a basis of $\mathcal{C}(G)$.

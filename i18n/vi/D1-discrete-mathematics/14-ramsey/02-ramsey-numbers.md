@@ -1,7 +1,7 @@
 ---
 title: Số Ramsey
 source: content/D1-discrete-mathematics/14-ramsey/02-ramsey-numbers.md
-source_hash: "bef22c70"
+source_hash: "d9a8d66b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $s, t \ge 2$. Giả sử $K_a$ có tính chất $(s - 1, t)$ và $K_b$ có t
 Lấy một cách tô màu các cạnh của $K_{a + b}$ và một đỉnh $v$. Gọi $A$ là tập các đỉnh nối với $v$ bằng một cạnh đỏ, và $B$ là tập các đỉnh nối với $v$ bằng một cạnh xanh. Mỗi đỉnh trong $a + b - 1$ đỉnh còn lại nằm trong đúng một trong hai tập $A$ và $B$, nên $|A| + |B| = a + b - 1$. Khi đó $|A| \ge a$ hoặc $|B| \ge b$, vì nếu không thì $|A| + |B| \le a + b - 2$.
 
 Giả sử $|A| \ge a$. Các cạnh bên trong $A$ chứa một $K_{s-1}$ đỏ hoặc một $K_t$ xanh. Một $K_t$ xanh là điều ta muốn. Một $K_{s-1}$ đỏ bên trong $A$, cùng với $v$, là một $K_s$ đỏ, vì mọi cạnh từ $v$ tới $A$ đều đỏ. Trường hợp $|B| \ge b$ giống hệt khi đổi chỗ hai màu: một $K_{t-1}$ xanh bên trong $B$ và $v$ tạo thành một $K_t$ xanh.
+:::
+
+::: lean lem:ram-split
 :::
 
 @fig:ramsey-recursion minh họa phép tách. Chứng minh của @thm:r33 chính là bổ đề này với $s = t = 3$ và $a = b = 3$: $K_3$ có tính chất $(2, 3)$, vì một cách tô màu của một tam giác có một cạnh đỏ hoặc là một tam giác xanh.
@@ -45,6 +48,9 @@ Ta dùng quy nạp theo $s + t$. Nếu $s = 1$, thì $n = 1$ thỏa mãn: một 
 Cho $s, t \ge 1$. **Số Ramsey** $R(s, t)$ là số $n$ nhỏ nhất sao cho mọi cách tô màu các cạnh của $K_n$ bằng đỏ và xanh đều có một $K_s$ đỏ hoặc một $K_t$ xanh.
 :::
 
+::: lean def:ramsey-number
+:::
+
 Theo @thm:ramsey-finite, một số $n$ như vậy tồn tại, nên số nhỏ nhất cũng tồn tại. Để chứng minh $R(s, t) \le n$, bạn chỉ ra rằng mọi cách tô màu của $K_n$ đều có một $K_s$ đỏ hoặc một $K_t$ xanh. Để chứng minh $R(s, t) > n$, bạn đưa ra một cách tô màu của $K_n$ không có cả hai thứ đó. Theo @thm:r33 và @ex:ram-k5, $R(3, 3) = 6$.
 
 Theo ngôn ngữ đồ thị, $R(s, t)$ là số $n$ nhỏ nhất sao cho mọi đồ thị trên $n$ đỉnh đều có một clique cỡ $s$ hoặc một tập độc lập cỡ $t$.
@@ -61,6 +67,9 @@ Cho $s, t \ge 1$.
 2. Một đỉnh đơn lẻ là một $K_1$ đỏ, nên $R(1, t) = 1$. Với $R(2, t)$, tô màu các cạnh của $K_t$. Nếu có cạnh nào đỏ, nó là một $K_2$ đỏ. Nếu không có cạnh nào đỏ, toàn bộ $K_t$ là một $K_t$ xanh. Vậy $R(2, t) \le t$. Với $t \ge 2$, cách tô màu $K_{t-1}$ với mọi cạnh xanh không có $K_2$ đỏ và không có $K_t$ xanh, nên $R(2, t) > t - 1$. Với $t = 1$, $R(2, 1) = 1$ theo phần 1.
 :::
 
+::: lean prop:ram-small
+:::
+
 ## Một cận trên
 
 ::: theorem thm:ramsey-upper-bound (Các cận trên cho số Ramsey)
@@ -75,6 +84,9 @@ Với @eq:ram-recursion, đặt $a = R(s - 1, t)$ và $b = R(s, t - 1)$. Khi đ�
 
 Với @eq:ram-binomial ta dùng quy nạp theo $s + t$. Nếu $s = 1$, vế phải là $\binom{t - 1}{0} = 1 = R(1, t)$. Nếu $t = 1$, nó là $\binom{s - 1}{s - 1} = 1 = R(s, 1)$. Với $s, t \ge 2$, @eq:ram-recursion, giả thiết quy nạp và quy tắc Pascal cho
 $$ R(s, t) \le \binom{s + t - 3}{s - 2} + \binom{s + t - 3}{s - 1} = \binom{s + t - 2}{s - 1} . $$
+:::
+
+::: lean thm:ramsey-upper-bound
 :::
 
 Hệ thức truy hồi cho $R(3, 4) \le R(2, 4) + R(3, 3) = 4 + 6 = 10$ và $R(4, 4) \le 10 + 10 = 20$. Các giá trị thật là $R(3, 4) = 9$ và $R(4, 4) = 18$. Một lập luận về tính chẵn lẻ làm hệ thức truy hồi tốt hơn một đơn vị khi cả hai số hạng ở vế phải đều chẵn (@exr:ram-r34).
@@ -99,6 +111,9 @@ Máy tính có thể tìm các cách tô màu tốt bằng quay lui. Nó tô mà
 2. Đi qua danh sách. Cho cạnh hiện tại màu đỏ, và kiểm tra các tập đỉnh chứa cạnh này và chỉ chứa các cạnh đã được tô màu. Nếu một trong số chúng là một $K_s$ đỏ, đổi màu thành xanh và kiểm tra xem có $K_t$ xanh không.
 3. Nếu cả hai màu đều thất bại, quay lại cạnh trước đó. Nếu nó đỏ, đổi nó thành xanh và kiểm tra lại. Nếu nó xanh, lùi thêm một cạnh nữa. Nếu bạn lùi qua khỏi cạnh đầu tiên, báo rằng không có cách tô màu nào.
 4. Nếu mọi cạnh đều đã được tô màu, báo cách tô màu đó.
+:::
+
+::: lean alg:ramsey-search
 :::
 
 Hàm Go `Search` trong `examples/D1/ramsey` cài đặt @alg:ramsey-search. Khi nó tô màu cạnh $\{i, j\}$, các cạnh đã tô màu tại $j$ là các cạnh từ các đỉnh $0, \dots, i - 1$. Vậy một clique mới màu $c$ đi qua $\{i, j\}$ gồm $i$, $j$ và một clique màu $c$ trong số các đỉnh kề chung $w < i$ của $i$ và $j$ theo màu đó:

@@ -6,7 +6,7 @@ title: A central operator
 
 The operators $e$, $h$ and $f$ on a module do not commute with each other. A combination of degree $2$ commutes with all three.
 
-::: proposition prop:sltw-c-central (The operator $c$ is central)
+::: proposition prop:sltw-c-central (The operator $c$ is central) {lean="none: Mathlib has no Casimir element of sl2 in the enveloping algebra"}
 On every module over $\mathfrak{sl}_2$ the operator
 $$ c = ef + fe + \tfrac12 h^2 $$ {#eq:sltw-c}
 commutes with $e$, $h$ and $f$.
@@ -23,7 +23,7 @@ $$ c = 2fe + h + \tfrac12 h^2 = 2ef - h + \tfrac12 h^2 . $$ {#eq:sltw-c-two-form
 
 For example, on $V(2)$, @ex:sltw-v2-v4 gives $ef = \operatorname{diag}(2, 2, 0)$, $fe = \operatorname{diag}(0, 2, 2)$ and $\tfrac12 h^2 = \operatorname{diag}(2, 0, 2)$. The sum is $\operatorname{diag}(4, 4, 4)$, a scalar.
 
-::: proposition prop:sltw-c-scalar (The scalar of $c$)
+::: proposition prop:sltw-c-scalar (The scalar of $c$) {lean="none: Mathlib has no Casimir element of sl2, and the scalar needs the module V(m)"}
 On $V(m)$ the operator $c$ is the scalar $m(m + 2)/2$.
 :::
 
@@ -59,7 +59,7 @@ On $V(1) \otimes V(1)$ look at the weight space of $0$, with the basis $x \otime
 
 ## Every module is a direct sum of irreducible modules
 
-::: proposition prop:sltw-complete-reducibility (Modules of finite dimension are semisimple)
+::: proposition prop:sltw-complete-reducibility (Modules of finite dimension are semisimple) {lean="none: Mathlib has no complete reducibility for modules of sl2; the proof uses the Casimir element"}
 Every module of finite dimension over $\mathfrak{sl}_2(\mathbb{C})$ is a direct sum of irreducible modules. So it is a [[semisimple-module|semisimple module]], and each submodule has a complement that is a submodule.
 :::
 

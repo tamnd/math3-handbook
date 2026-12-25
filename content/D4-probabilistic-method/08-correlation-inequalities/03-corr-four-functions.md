@@ -24,6 +24,9 @@ $$ \gamma_0 \delta_0 + \gamma_1 \delta_1 + \gamma_1 \delta_0 + \gamma_0 \delta_1
 Since $c \le x$ and $d \le x$, we have $x + cd/x - c - d = (x - c)(x - d)/x \ge 0$. So the right side is at least $a + b + c + d$.
 :::
 
+::: lean lem:corr-four-one
+:::
+
 The **four functions theorem** of Ahlswede and Daykin, also called the Ahlswede-Daykin inequality, turns an inequality at each pair of sets into an inequality for each pair of families.
 
 ::: theorem thm:corr-four-functions (The four functions theorem)
@@ -43,6 +46,9 @@ So we prove $\alpha(\mathcal{P}([n])) \, \beta(\mathcal{P}([n])) \le \gamma(\mat
 Fix $S, T \subseteq [n - 1]$, and write $S + n$ for $S \cup \{n\}$. Apply @lem:corr-four-one with $\alpha_0, \alpha_1$ the values of $\alpha$ at $S$ and $S + n$, and with $\beta_0, \beta_1$ those of $\beta$ at $T$ and $T + n$. Take $\gamma_0, \gamma_1$ the values of $\gamma$ at $S \cup T$ and $S \cup T + n$, and $\delta_0, \delta_1$ those of $\delta$ at $S \cap T$ and $S \cap T + n$. Its four hypotheses are @eq:corr-four-hyp for the pairs $(S, T)$, $(S, T + n)$, $(S + n, T)$ and $(S + n, T + n)$. For example $S \cup (T + n) = S \cup T + n$ and $S \cap (T + n) = S \cap T$, since $n \notin S$. The lemma gives $\alpha^*(S) \, \beta^*(T) \le \gamma^*(S \cup T) \, \delta^*(S \cap T)$.
 :::
 
+::: lean thm:corr-four-functions
+:::
+
 @fig:corr-four-functions checks the hypothesis by hand. Here $\alpha(S) \beta(T) = f(S) g(T) \le f(S \cup T) \, g(S \cup T)$, since $f$ and $g$ are increasing. Divided by $16$, the conclusion reads $\mathbb{E}[f] \, \mathbb{E}[g] = 4 \le 4.5 = \mathbb{E}[fg]$ under the uniform measure. @sec:corr-fkg turns this example into a proof.
 
 ::: figure fig:corr-four-functions {fig=d4-corr-four-functions width=1}
@@ -59,6 +65,9 @@ $$ \varphi(S) \, \varphi(T) \le \varphi(S \cup T) \, \varphi(S \cap T) \qquad \t
 A measure on $\mathcal{P}([n])$ is log-supermodular when it is a log-supermodular function.
 :::
 
+::: lean def:corr-log-supermodular
+:::
+
 When $\varphi > 0$, the condition says that $\log \varphi(S \cup T) + \log \varphi(S \cap T) \ge \log \varphi(S) + \log \varphi(T)$, so $\log \varphi$ is *supermodular*. If $S \subseteq T$, then @eq:corr-lsm is an equality, so the condition says something only for sets that are not comparable.
 
 Each product measure is log-supermodular, with equality in @eq:corr-lsm. A point $i$ gives the same factor to both sides of @eq:corr-lsm for $\varphi = \mu_p$. It gives $p_i^2$ if $i \in S \cap T$, $p_i (1 - p_i)$ if $i$ lies in exactly one of $S, T$, and $(1 - p_i)^2$ if $i$ lies in neither. For positive measures the converse holds (@exr:corr-product-lsm). A function with $\varphi(\{1\}) \, \varphi(\{2\}) > \varphi([2]) \, \varphi(\emptyset)$ is not log-supermodular, such as the indicator of the family of the sets of size $1$.
@@ -72,6 +81,9 @@ $$ |\mathcal{A}| \, |\mathcal{B}| \le |\mathcal{A} \vee \mathcal{B}| \, |\mathca
 
 ::: proof
 The function $\varphi = 1$ satisfies @eq:corr-four-hyp with $\alpha = \beta = \gamma = \delta = \varphi$, and $\varphi(\mathcal{A}) = |\mathcal{A}|$. Apply @thm:corr-four-functions.
+:::
+
+::: lean cor:corr-daykin
 :::
 
 @fig:corr-daykin shows an example. For two down-sets @cor:corr-daykin gives Kleitman's form @eq:corr-kleitman again, as @exr:corr-daykin-downsets shows.

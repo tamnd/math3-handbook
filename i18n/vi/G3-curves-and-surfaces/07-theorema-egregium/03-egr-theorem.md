@@ -1,7 +1,7 @@
 ---
 title: Theorema Egregium
 source: content/G3-curves-and-surfaces/07-theorema-egregium/03-egr-theorem.md
-source_hash: "dee701ca"
+source_hash: "d6c82e37"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,13 +38,13 @@ $$ K = \frac{1}{D^2} \left( \begin{vmatrix} -\frac12 E_{vv} + F_{uv} - \frac12 G
 Viết $[\mathbf{a}, \mathbf{b}, \mathbf{c}]$ cho định thức với các hàng $\mathbf{a}$, $\mathbf{b}$, $\mathbf{c}$, tức là $\langle \mathbf{a}, \mathbf{b} \times \mathbf{c} \rangle$. Pháp tuyến bản đồ là $\mathbf{N} = \mathbf{x}_u \times \mathbf{x}_v / \sqrt{D}$, vì $\lvert \mathbf{x}_u \times \mathbf{x}_v \rvert^2 = EG - F^2$. Vậy @eq:gmap-efg cho $e = [\mathbf{x}_{uu}, \mathbf{x}_u, \mathbf{x}_v]/\sqrt{D}$, và tương tự cho $f$ và $g$. Theo @eq:gcv-formulas,
 $$ K = \frac{eg - f^2}{D} = \frac{[\mathbf{x}_{uu}, \mathbf{x}_u, \mathbf{x}_v]\,[\mathbf{x}_{vv}, \mathbf{x}_u, \mathbf{x}_v] - [\mathbf{x}_{uv}, \mathbf{x}_u, \mathbf{x}_v]^2}{D^2} . $$
 Với hai ma trận $P$ và $Q$, $\det P \det Q = \det(PQ^{\mathsf T})$, và $PQ^{\mathsf T}$ là ma trận các tích vô hướng của các hàng của $P$ với các hàng của $Q$. Cùng với @eq:egr-second-products và bốn tích đứng trước nó, điều này cho
-$$ [\mathbf{x}_{uu}, \mathbf{x}_u, \mathbf{x}_v]\,[\mathbf{x}_{vv}, \mathbf{x}_u, \mathbf{x}_v] = \begin{vmatrix} \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle & \frac12 E_u & F_u - \frac12 E_v \\ F_v - \frac12 G_u & E & F \\ \frac12 G_v & F & G \end{vmatrix} , \quad [\mathbf{x}_{uv}, \mathbf{x}_u, \mathbf{x}_v]^2 = \begin{vmatrix} \lvert \mathbf{x}_{uv} \rvert^2 & \frac12 E_v & \frac12 G_u \\ \frac12 E_v & E & F \\ \frac12 G_u & F & G \end{vmatrix} . $$
+$$ \begin{gathered} [\mathbf{x}_{uu}, \mathbf{x}_u, \mathbf{x}_v]\,[\mathbf{x}_{vv}, \mathbf{x}_u, \mathbf{x}_v] = \begin{vmatrix} \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle & \frac12 E_u & F_u - \frac12 E_v \\ F_v - \frac12 G_u & E & F \\ \frac12 G_v & F & G \end{vmatrix} , \\[6pt] [\mathbf{x}_{uv}, \mathbf{x}_u, \mathbf{x}_v]^2 = \begin{vmatrix} \lvert \mathbf{x}_{uv} \rvert^2 & \frac12 E_v & \frac12 G_u \\ \frac12 E_v & E & F \\ \frac12 G_u & F & G \end{vmatrix} . \end{gathered} $$
 Hai định thức tuyến tính theo phần tử ở góc trên bên trái, và trong cả hai, phần bù đại số của phần tử này là $EG - F^2$. Vậy hiệu của chúng không đổi khi ta trừ $\lvert \mathbf{x}_{uv} \rvert^2$ khỏi cả hai phần tử góc trên bên trái. Phần tử thứ nhất trở thành $\langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle - \lvert \mathbf{x}_{uv} \rvert^2$, và phần tử thứ hai trở thành $0$. Còn phải chứng minh rằng
 $$ \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle - \lvert \mathbf{x}_{uv} \rvert^2 = -\tfrac12 E_{vv} + F_{uv} - \tfrac12 G_{uu} . $$
 Đạo hàm theo $v$ của $\langle \mathbf{x}_{uu}, \mathbf{x}_v \rangle = F_u - \frac12 E_v$ là $\langle \mathbf{x}_{uuv}, \mathbf{x}_v \rangle + \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle = F_{uv} - \frac12 E_{vv}$. Đạo hàm theo $u$ của $\langle \mathbf{x}_{uv}, \mathbf{x}_v \rangle = \frac12 G_u$ là $\langle \mathbf{x}_{uvu}, \mathbf{x}_v \rangle + \lvert \mathbf{x}_{uv} \rvert^2 = \frac12 G_{uu}$. Vì $\mathbf{x}_{uuv} = \mathbf{x}_{uvu}$ theo @thm:schwarz, hiệu của hai phương trình chính là điều cần chứng minh.
 :::
 
-Kết quả là **công thức Brioschi**. Nó dài, nhưng nó không cần gì ngoài sáu hàm và các quy tắc cho một [[determinant|định thức]] $3 \times 3$. Trong tọa độ trực giao nó trở nên ngắn hơn nhiều.
+Kết quả là **công thức Brioschi**. Nó dài, nhưng nó không cần gì ngoài $E$, $F$, $G$, các đạo hàm cấp một và cấp hai của chúng và các quy tắc cho một [[determinant|định thức]] $3 \times 3$. Trong tọa độ trực giao nó trở nên ngắn hơn nhiều.
 
 ::: theorem thm:egr-orthogonal (K trong tọa độ trực giao)
 Nếu $F = 0$, thì

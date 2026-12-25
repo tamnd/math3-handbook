@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Runge-Kutta
 source: content/C1-numerical-analysis/10-one-step-methods/04-osm-runge-kutta.md
-source_hash: "dbd8be02"
+source_hash: "771bfa38"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Phương pháp Heun đạt bậc 2 với hai giá trị của $f$ mỗi bước 
 Cho $s \ge 1$, cho $A = (a_{ij})$ là một ma trận cỡ $s \times s$ và $b, c \in \mathbb{R}^{s}$. **Phương pháp Runge-Kutta** với $s$ nấc và các hệ số này thực hiện bước
 $$ k_i = f\Big( t_n + c_i h, \; y_n + h \sum_{j = 1}^{s} a_{ij} k_j \Big) \quad (i = 1, \dots, s) , \qquad y_{n + 1} = y_n + h \sum_{i = 1}^{s} b_i k_i . $$ {#eq:osm-runge-kutta}
 Phương pháp là [hiện]{.idx} nếu $a_{ij} = 0$ khi $j \ge i$, và là [ẩn]{.idx} trong trường hợp ngược lại. Điểm $Y_i = y_n + h \sum_j a_{ij} k_j$ là [giá trị nấc]{.idx} thứ $i$, và $k_i$ là hệ số góc tại điểm đó.
+:::
+
+::: lean def:osm-runge-kutta
 :::
 
 Trong một phương pháp hiện, $k_1 = f(t_n, y_n)$, và mỗi $k_i$ chỉ dùng $k_1, \dots, k_{i - 1}$, nên các hệ số góc được tính lần lượt từng cái một. Một phương pháp ẩn cần giải một hệ để tìm $k_1, \dots, k_s$; @sec:osm-implicit xét các trường hợp đơn giản nhất. Ta luôn giả sử $c_i = \sum_j a_{ij}$: thời điểm $t_n + c_i h$ của một nấc khớp với bước đi từ $y_n$ đến $Y_i$.
@@ -70,7 +73,7 @@ Nếu $f$ Lipschitz với hằng số $L$, thì các hệ số góc của một 
 
 ## Các điều kiện bậc
 
-::: theorem thm:osm-order-conditions (Các điều kiện bậc)
+::: theorem thm:osm-order-conditions (Các điều kiện bậc) {lean="none: chứng minh so sánh các khai triển Taylor theo h của phương pháp và của nghiệm đến bậc 4, và nó dài"}
 Cho một phương pháp Runge-Kutta hiện thỏa $c_i = \sum_j a_{ij}$ với mọi $i$. Nó có bậc ít nhất 1, 2 hoặc 3 với mọi $f$ có đủ nhiều đạo hàm liên tục khi và chỉ khi các điều kiện trong một, hai hoặc bốn hàng đầu được thỏa:
 $$ \begin{aligned} &\textstyle \sum_i b_i = 1 , \\ &\textstyle \sum_i b_i c_i = \frac{1}{2} , \\ &\textstyle \sum_i b_i c_i^{2} = \frac{1}{3} , \qquad \sum_{i, j} b_i a_{ij} c_j = \frac{1}{6} , \\ &\textstyle \sum_i b_i c_i^{3} = \frac{1}{4} , \quad \sum_{i, j} b_i c_i a_{ij} c_j = \frac{1}{8} , \quad \sum_{i, j} b_i a_{ij} c_j^{2} = \frac{1}{12} , \quad \sum_{i, j, k} b_i a_{ij} a_{jk} c_k = \frac{1}{24} . \end{aligned} $$ {#eq:osm-order-conditions}
 Nó có bậc ít nhất 4 khi và chỉ khi cả tám điều kiện được thỏa.
@@ -98,19 +101,19 @@ Bốn điều kiện của bậc 4 đến từ bốn số hạng mới của $y'
 
 Ví dụ: phương pháp Heun bậc 3 có $c = (0, \frac{1}{3}, \frac{2}{3})$, $a_{21} = \frac{1}{3}$, $a_{32} = \frac{2}{3}$ và $b = (\frac{1}{4}, 0, \frac{3}{4})$. Các điều kiện được thỏa: $\frac{1}{4} + \frac{3}{4} = 1$, $\frac{3}{4} \cdot \frac{2}{3} = \frac{1}{2}$, $\frac{3}{4} \cdot \frac{4}{9} = \frac{1}{3}$ và $b_3 a_{32} c_2 = \frac{3}{4} \cdot \frac{2}{3} \cdot \frac{1}{3} = \frac{1}{6}$.
 
-::: theorem thm:osm-rk4-order (Phương pháp cổ điển có bậc 4)
+::: theorem thm:osm-rk4-order (Phương pháp cổ điển có bậc 4) {lean="none: chứng minh so sánh các khai triển Taylor theo h của phương pháp và của nghiệm đến bậc 4, và nó dài"}
 Phương pháp Runge-Kutta cổ điển @eq:osm-rk4 có bậc 4.
 :::
 
 ::: proof
 Ở đây $c = (0, \frac{1}{2}, \frac{1}{2}, 1)$ và $b = (\frac{1}{6}, \frac{1}{3}, \frac{1}{3}, \frac{1}{6})$. Vectơ $A c$ có các phần tử $(A c)_i = \sum_j a_{ij} c_j$, tức là $(0, 0, \frac{1}{4}, \frac{1}{2})$. Tương tự, $A c^{2} = (0, 0, \frac{1}{8}, \frac{1}{4})$ và $A A c = (0, 0, 0, \frac{1}{4})$. Bây giờ kiểm tra @eq:osm-order-conditions:
-$$ \begin{gathered} \textstyle \sum b_i = 1, \quad \sum b_i c_i = \frac{1}{6} + \frac{1}{6} + \frac{1}{6} = \frac{1}{2}, \quad \sum b_i c_i^{2} = \frac{1}{12} + \frac{1}{12} + \frac{1}{6} = \frac{1}{3}, \quad b^{\mathsf T} A c = \frac{1}{12} + \frac{1}{12} = \frac{1}{6}, \\ \textstyle \sum b_i c_i^{3} = \frac{1}{24} + \frac{1}{24} + \frac{1}{6} = \frac{1}{4}, \quad \sum b_i c_i (A c)_i = \frac{1}{24} + \frac{1}{12} = \frac{1}{8}, \quad b^{\mathsf T} A c^{2} = \frac{1}{24} + \frac{1}{24} = \frac{1}{12}, \quad b^{\mathsf T} A A c = \frac{1}{24} . \end{gathered} $$
+$$ \begin{gathered} \textstyle \sum b_i = 1, \quad \sum b_i c_i = \frac{1}{6} + \frac{1}{6} + \frac{1}{6} = \frac{1}{2}, \quad \sum b_i c_i^{2} = \frac{1}{12} + \frac{1}{12} + \frac{1}{6} = \frac{1}{3}, \\ \textstyle b^{\mathsf T} A c = \frac{1}{12} + \frac{1}{12} = \frac{1}{6}, \quad \sum b_i c_i^{3} = \frac{1}{24} + \frac{1}{24} + \frac{1}{6} = \frac{1}{4}, \quad \sum b_i c_i (A c)_i = \frac{1}{24} + \frac{1}{12} = \frac{1}{8}, \\ \textstyle b^{\mathsf T} A c^{2} = \frac{1}{24} + \frac{1}{24} = \frac{1}{12}, \quad b^{\mathsf T} A A c = \frac{1}{24} . \end{gathered} $$
 Cả tám điều kiện được thỏa, nên theo @thm:osm-order-conditions bậc ít nhất là 4. Trên $y' = y$, bước đi nhân với $1 + h + \frac{1}{2} h^{2} + \frac{1}{6} h^{3} + \frac{1}{24} h^{4}$, biểu thức này khác $e^{h}$ ở số hạng $h^{5}$, nên bậc đúng bằng 4.
 :::
 
 ## Cần bao nhiêu nấc
 
-::: proposition prop:osm-butcher-barrier (Các rào cản Butcher)
+::: proposition prop:osm-butcher-barrier (Các rào cản Butcher) {lean="none: chứng minh cần lý thuyết cây có gốc của Butcher cho các điều kiện bậc, mà Mathlib không có"}
 Một phương pháp Runge-Kutta hiện với $s$ nấc có bậc không quá $s$. Với $p \ge 5$, một phương pháp hiện bậc $p$ cần ít nhất $p + 1$ nấc [@butcher1964].
 :::
 

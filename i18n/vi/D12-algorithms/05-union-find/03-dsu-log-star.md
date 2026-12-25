@@ -1,7 +1,7 @@
 ---
 title: "Nén đường đi và cận log* n"
 source: content/D12-algorithms/05-union-find/03-dsu-log-star.md
-source_hash: "75027202"
+source_hash: "bc2967ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $$ \log^{*} x = \min \{ i \geq 0 : \log_2^{(i)} x \le 1 \} . $$
 Hàm tháp là $t(0) = 1$ và $t(j) = 2^{t(j-1)}$ với $j \geq 1$.
 :::
 
+::: lean def:dsu-log-star
+:::
+
 Lôgarit lặp đếm số lần phải áp dụng $\log_2$ để đưa $x$ xuống nhiều nhất bằng 1. Hàm tháp bắt đầu bằng $1, 2, 4, 16, 65536, 2^{65536}$, và $t(5)$ có 19,729 chữ số thập phân. Hai hàm này ngược nhau theo nghĩa sau: $\log^{*} x \le j$ đúng khi $x \le t(j)$. Để thấy điều này, dùng quy nạp theo $j$. Trường hợp $j = 0$ là định nghĩa. Với $x > 1$, $\log^{*} x = 1 + \log^{*}(\log_2 x)$, và $\log_2 x \le t(j - 1)$ đúng khi $x \le t(j)$.
 
 Vậy $\log^{*} x = 4$ với $17 \le x \le 65536$, và $\log^{*} x = 5$ với $65536 < x \le 2^{65536}$. Số nguyên tử trong vũ trụ quan sát được khoảng $10^{80} < 2^{266}$, nên $\log^{*}$ của mỗi số mà một máy tính có thể chứa nhiều nhất là 5.
@@ -65,7 +68,7 @@ Các hạng từ 0 tới 65536 được cắt thành các khối của $\log^{*}
 Theo @prop:dsu-rank-properties, mỗi hạng nhiều nhất bằng $\log_2 n$. Với $n \geq 2$, khối lớn nhất khi đó nhiều nhất là $\log^{*}(\log_2 n) = \log^{*} n - 1$, nên các hạng dùng nhiều nhất $\log^{*} n$ khối. Khối $j \ge 1$ chứa ít nút, theo @lem:dsu-rank-count:
 $$ \sum_{r = t(j-1)+1}^{t(j)} \frac{n}{2^r} < \frac{n}{2^{t(j-1)}} = \frac{n}{t(j)} . $$
 
-::: theorem thm:dsu-log-star (Hopcroft và Ullman)
+::: theorem thm:dsu-log-star (Hopcroft và Ullman) {lean="none: chứng minh cần chi phí của phép nén đường đi trên một dãy thao tác, mà thư viện này chưa phát biểu"}
 Dùng hợp theo hạng và nén đường đi trên $n \geq 2$ phần tử. Khi đó $m$ thao tác thăm nhiều nhất $2m(\log^{*} n + 1) + n \log^{*} n$ nút trên các đường đi tìm của chúng, nên chúng tốn $O(m \log^{*} n)$ bước.
 :::
 

@@ -1,0 +1,9 @@
+title: "Tính hữu hạn của nhóm lớp"
+budget: 33
+concepts: [class-number-field, finiteness-of-class-group, class-group-relation-matrix, s-integers, hurwitz-division-lemma]
+figures: [t2-fcls-opening, t2-fcls-bound, t2-fcls-minus-23, t2-fcls-minus-14, t2-fcls-relations, t2-fcls-cubic, t2-fcls-cubes, t2-fcls-hurwitz, t2-fcls-growth]
+sources: [kummer1847, dedekind1871, minkowski1891, hurwitz1895a, hurwitz1919, hilbert1898, mordell1914, mordell1923, nagell1922, cohenlenstra1984, stewarttall2015, marcus2018, irelandrosen1990, cohen1993, bach1990, silverman2009, mathlib2026]
+source: content/T2-algebraic-number-theory/06-class-group/chapter.yaml
+source_hash: "490133c2"
+translator: agent
+reviewed_by: ""

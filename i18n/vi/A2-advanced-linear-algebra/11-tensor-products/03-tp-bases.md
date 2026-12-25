@@ -1,7 +1,7 @@
 ---
 title: Cơ sở và hạng
 source: content/A2-advanced-linear-algebra/11-tensor-products/03-tp-bases.md
-source_hash: "9a67ad30"
+source_hash: "3c4e5bcb"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Vậy mọi tensor thuần là một tổ hợp của các $e_i \otimes f_j$, v�
 *Tính độc lập.* Gọi $\varepsilon_1, \dots, \varepsilon_m$ là cơ sở đối ngẫu của $V^{*}$ và $\varphi_1, \dots, \varphi_n$ là cơ sở đối ngẫu của $W^{*}$ (@thm:dual-basis): $\varepsilon_k(v) = v_k$ và $\varphi_l(w) = w_l$. Với mỗi cặp $(k, l)$, ánh xạ $(v, w) \mapsto \varepsilon_k(v)\varphi_l(w)$ là song tuyến tính, nên có một ánh xạ tuyến tính $c_{kl} : V \otimes W \to F$ với $c_{kl}(v \otimes w) = v_k w_l$. Đặc biệt $c_{kl}(e_i \otimes f_j)$ bằng 1 khi $(i, j) = (k, l)$ và bằng 0 trong các trường hợp còn lại. Nếu $\sum_{i, j} t_{ij}\, e_i \otimes f_j = 0$, áp dụng $c_{kl}$ ta được $t_{kl} = 0$. Điều này đúng với mọi $(k, l)$.
 :::
 
+::: lean thm:tp-basis
+:::
+
 Chứng minh đó cũng đúng cho các không gian vô hạn chiều với các cơ sở $(e_i)_{i \in I}$ và $(f_j)_{j \in J}$: các $e_i \otimes f_j$ lập thành một cơ sở của $V \otimes W$. Đặc biệt $F[x] \otimes F[y]$ có cơ sở $x^a \otimes y^b$, và nó đẳng cấu với không gian $F[x, y]$ các đa thức hai biến qua $p \otimes q \mapsto p(x)q(y)$.
 
 ## Tensor như ma trận
@@ -38,9 +41,12 @@ Tensor chỉ phụ thuộc vào $v$ và $w$; ma trận còn phụ thuộc vào c
 **Hạng tensor** của $t \in V \otimes W$ là số $r$ nhỏ nhất sao cho $t$ là tổng của $r$ tensor thuần. Tensor không có hạng 0.
 :::
 
+::: lean def:tp-tensor-rank
+:::
+
 Các tensor thuần khác không chính là các tensor hạng 1. Với một tensor có hai thừa số, hạng là một số quen thuộc.
 
-::: proposition prop:tp-rank-matrix (Hạng tensor là hạng ma trận)
+::: proposition prop:tp-rank-matrix (Hạng tensor là hạng ma trận) {lean="none: thư viện này có hạng tensor, nhưng không có liên hệ của nó với hạng của ma trận hệ số; chứng minh dài"}
 Hạng tensor của $t \in V \otimes W$ bằng hạng của ma trận hệ số của nó trong một cặp cơ sở bất kỳ.
 :::
 
@@ -64,6 +70,9 @@ $$ (V_1 \oplus V_2) \otimes W \to (V_1 \otimes W) \oplus (V_2 \otimes W), \qquad
 
 ::: proof
 Mỗi ánh xạ đến từ một ánh xạ song tuyến tính qua tính chất phổ dụng, điều này cũng làm nó duy nhất, và theo @thm:tp-basis nó gửi một cơ sở tới một cơ sở. Với ánh xạ thứ nhất, $(v, w) \mapsto w \otimes v$ là song tuyến tính, và ánh xạ gửi $e_i \otimes f_j$ tới $f_j \otimes e_i$. @ex:tp-f-tensor-v đã làm ánh xạ thứ ba. Ánh xạ thứ hai cần thêm một bước, vì $(U \otimes V) \otimes W$ được dựng từ không gian $U \otimes V$; @exr:tp-associative làm việc này, và @exr:tp-distributive làm ánh xạ thứ tư.
+:::
+
+::: lean thm:tp-isomorphisms
 :::
 
 Các đẳng cấu này đúng cho các không gian có số chiều bất kỳ, với cùng các chứng minh và dùng ánh xạ ngược thay cho cơ sở [@roman2008, Chapter 14]. Nhờ đẳng cấu thứ hai, ta viết $U \otimes V \otimes W$ và $u \otimes v \otimes w$ mà không cần dấu ngoặc.

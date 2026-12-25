@@ -1,7 +1,7 @@
 ---
 title: Toán tử nửa đơn
 source: content/A6-modules/10-semisimple-modules/04-ssm-operators.md
-source_hash: "e3954af0"
+source_hash: "0ffff617"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $A$ là một toán tử trên một không gian $V \neq 0$ hữu hạn chi�
 Theo @thm:snf-elementary, $V_A \cong \bigoplus_{j} k[x]/(p_j^{e_j})$, với mỗi $p_j$ monic bất khả quy và $e_j \geq 1$. Đa thức $m_A$ sinh ra linh hóa tử của $V_A$ (@prop:canf-annihilator-minpoly), nên nó là nhân tử bất biến cuối cùng. Theo phần 2 của @thm:snf-elementary, số mũ của $p$ trong nó là $e_j$ lớn nhất với $p_j = p$. Vậy $m_A$ là tích của các đa thức bất khả quy phân biệt đúng khi mọi $e_j = 1$.
 
 Nếu mọi $e_j = 1$ thì $V_A$ là tổng trực tiếp của các môđun đơn $k[x]/(p_j)$, nên nó nửa đơn. Giả sử có một $e = e_j \geq 2$, với $p = p_j$. Hạng tử $U = k[x]/(p^e)$ là một môđun con của $V_A$. Các môđun con của nó là các $(p^i)/(p^e)$ với $0 \leq i \leq e$, lập thành một dây chuyền, theo phép tương ứng của @thm:modh-isomorphism-theorems. Môđun con đơn duy nhất là $(p^{e-1})/(p^e)$, không phải toàn bộ $U$. Vậy $U$ không nửa đơn, và $V_A$ cũng không, theo @prop:ssm-sub-quotient.
+:::
+
+::: lean thm:ssm-operator
 :::
 
 Trên $\mathbb{C}$, mỗi đa thức bất khả quy có bậc $1$. Vậy $V_A$ là nửa đơn đúng khi $A$ chéo hóa được (@prop:canf-diagonalizable). Trên $\mathbb{R}$, phép quay một góc vuông có $m_A = x^2 + 1$, nên nó nửa đơn, dù nó không có vectơ riêng nào.
@@ -45,7 +48,10 @@ $$ m' = \sum_{i=1}^r e_i p_i' \, p_i^{e_i - 1} \prod_{j \neq i} p_j^{e_j} . $$ {
 4. trả về $m$, $r$, và $g = 1$ hay không
 :::
 
-Các nhân tử bất biến đến từ dạng Smith của $xI - A$ trên $\mathbb{Q}[x]$, ma trận biểu diễn $V_A$ (@thm:canf-presentation). Hàm `Test` trong `examples/A6/semisimple` làm theo thuật toán này, với các nhân tử bất biến của gói `canonical` của A4:
+::: lean alg:ssm-test
+:::
+
+Các nhân tử bất biến đến từ dạng Smith của $xI - A$ trên $\mathbb{Q}[x]$, ma trận trình bày $V_A$ (@thm:canf-presentation). Hàm `Test` trong `examples/A6/semisimple` làm theo thuật toán này, với các nhân tử bất biến của gói `canonical` của A4:
 
 ```go file=examples/A6/semisimple/semisimple.go region=test
 m = Monic(ds[len(ds)-1]) // the minimal polynomial is the last invariant factor

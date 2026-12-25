@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Bonferroni
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/06-bonferroni.md
-source_hash: "133b1a80"
+source_hash: "067e3a72"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$ \sum_{j=0}^{t} (-1)^j S_j - N_0 = (-1)^t \sum_{x \,:\, m(x) \ge 1} \binom{m(x
 trong đó $m(x)$ là số tính chất của $x$. Tổng ở vế phải lớn hơn hoặc bằng 0, nên hiệu có cùng dấu với $(-1)^t$ hoặc bằng 0.
 :::
 
+::: lean thm:bonferroni
+:::
+
 Chứng minh cho ta nhiều hơn các bất đẳng thức: nó cho cả sai số. Sai số nhỏ khi có ít phần tử có nhiều hơn $t$ tính chất, vì $\binom{m-1}{t} = 0$ với $m \le t$.
 
 ## Các ví dụ
@@ -60,7 +63,7 @@ Các tổng riêng phần là $1000$, $-175$, $303$, $224$ và $228$, và tổng
 Các tổng riêng phần $\sum_{j \le t} (-1)^j S_j$ cho các số trong $[1000]$ không chia hết cho số nào trong 2, 3, 5, 7. Các tổng với $t$ chẵn (chấm đặc) là cận trên, còn các tổng với $t$ lẻ (chấm rỗng) là cận dưới của số đếm đúng 228, ứng với đường nét đứt.
 :::
 
-Các cận đầu tiên của ví dụ rất kém: $-175$ đúng là một cận dưới nhưng không cho biết gì. Các tổng riêng phần hữu ích khi các số hạng $S_j$ trở nên nhỏ, như với các hoán vị không điểm cố định. Ở đó $S_j = \binom{n}{j} (n - j)! = n!/j!$, nên các cận nói rằng $D_n / n!$ nằm giữa hai tổng riêng phần liên tiếp bất kỳ của $\sum_k (-1)^k / k!$. Dừng ở $t = 2$ cho thấy nhiều nhất một nửa số hoán vị của $[n]$ là hoán vị không điểm cố định, và dừng ở $t = 3$ cho thấy ít nhất một phần ba là như vậy, với mọi $n \ge 3$.
+Các cận đầu tiên của ví dụ rất kém: $-175$ đúng là một cận dưới nhưng không cho biết gì. Các tổng riêng phần hữu ích khi các số hạng $S_j$ trở nên nhỏ, như với các hoán vị không điểm bất động. Ở đó $S_j = \binom{n}{j} (n - j)! = n!/j!$, nên các cận nói rằng $D_n / n!$ nằm giữa hai tổng riêng phần liên tiếp bất kỳ của $\sum_k (-1)^k / k!$. Dừng ở $t = 2$ cho thấy nhiều nhất một nửa số hoán vị của $[n]$ là hoán vị không điểm bất động, và dừng ở $t = 3$ cho thấy ít nhất một phần ba là như vậy, với mọi $n \ge 3$.
 
 ::: example ex:ie-birthdays (Trùng ngày sinh, một cận thô)
 Mỗi người trong 23 người viết ra một trong 365 ngày. Trong $365^{23}$ danh sách, có bao nhiêu danh sách có ít nhất một cặp người viết cùng một ngày? Gọi $B_{ab}$ là tập các danh sách trong đó hai người $a$ và $b$ viết cùng một ngày, với mỗi cặp trong $\binom{23}{2} = 253$ cặp. Mỗi $B_{ab}$ có $365^{22}$ danh sách, nên cận hợp cho nhiều nhất $253 \cdot 365^{22}$ danh sách, tức là $253/365 \approx 0.69$ tổng số danh sách. Tỉ lệ chính xác, mà P1 sẽ tính, vào khoảng $0.51$.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/02-conditional-probability/exercises.md
-source_hash: "897c0b1d"
+source_hash: "2eedf42c"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ example {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
 So sánh phát biểu này với @thm:bayes cho phân hoạch $A, A^c$. Phát biểu Lean không chứa phần nào của @thm:bayes?
 :::
 
+::: lean exr:cp-bayes-lean
+:::
+
 ::: exercise exr:cp-secretary-sim {level=2 compute=true}
 Một người quản lý phỏng vấn $n$ ứng viên cho một vị trí việc làm, theo một thứ tự ngẫu nhiên, trong đó cả $n!$ thứ tự đồng khả năng. Sau mỗi cuộc phỏng vấn, cô phải nhận hoặc loại ứng viên ngay lập tức, và cô chỉ thấy ứng viên đó xếp hạng thế nào so với những người đã phỏng vấn. Cô dùng quy tắc sau: loại $r$ ứng viên đầu tiên, rồi nhận ứng viên đầu tiên giỏi hơn mọi ứng viên trước đó.
 
@@ -135,7 +138,7 @@ $$\liminf_{n \to \infty} A_n = \bigcup_{n=1}^{\infty} \bigcap_{k=n}^{\infty} A_k
 1. Chứng minh rằng $\liminf A_n$ là biến cố “mọi biến cố $A_n$ đều xảy ra, trừ hữu hạn biến cố”, và phần bù của nó là $\limsup A_n^c$.
 2. Chứng minh rằng
 $$\mathbb{P}\Big(\liminf_{n \to \infty} A_n\Big) \le \liminf_{n \to \infty} \mathbb{P}(A_n) \le \limsup_{n \to \infty} \mathbb{P}(A_n) \le \mathbb{P}\Big(\limsup_{n \to \infty} A_n\Big).$$
-3. Cho một ví dụ trong đó cả ba bất đẳng thức đều là bất đẳng thức chặt.
+3. Cho một ví dụ trong đó cả ba bất đẳng thức đều là bất đẳng thức ngặt.
 :::
 
 ::: exercise exr:cp-secretary {level=4 source=ferguson1989}

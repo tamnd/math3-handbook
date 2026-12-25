@@ -22,6 +22,9 @@ $$ d_M(x, y) = \sqrt{(x - y)^{\mathsf T} S^{-1} (x - y)} . $$
 When $S$ is the sample covariance matrix of $X$, we call $d_M$ the Mahalanobis distance of the data.
 :::
 
+::: lean def:dmx-mahalanobis
+:::
+
 If $S$ is the sample covariance and we keep only its diagonal $D_s^2$, then $d_M$ is the Euclidean distance of the standardized data. If $S = I$, it is the Euclidean distance. The set of points $x$ with $d_M(x, \bar{x}) = r$ is an ellipsoid around the mean, with axes along the eigenvectors of $S$ and half axes $r \sqrt{\lambda_k}$. For data from a [[multivariate-normal-distribution|multivariate normal distribution]] with covariance $S$, these ellipsoids are the contours of the density (@prop:sdist-mvn-density).
 
 The 221 eruptions of Old Faithful with a measured duration give a $221 \times 2$ matrix of the wait before an eruption and the duration of the eruption, both in minutes. The mean is $\bar{x} = (72.16, 3.49)$, and
@@ -49,6 +52,9 @@ $$ (A u)^{\mathsf T} S_Y^{-1} (A u) = u^{\mathsf T} A^{\mathsf T} A^{-\mathsf T}
 Take square roots.
 :::
 
+::: lean thm:dmx-mahalanobis-invariance
+:::
+
 The theorem covers the change of units, where $A$ is diagonal, and also rotations and mixtures of the variables. The Euclidean distance is invariant only under orthogonal $A$, and the distance of the standardized data only under diagonal $A$ and permutations.
 
 ## Whitening
@@ -59,6 +65,9 @@ A [[cholesky-factorization|Cholesky factorization]] $S = L L^{\mathsf T}$ turns 
 Let $X$ have mean $\bar{x}$ and a positive definite sample covariance matrix $S = L L^{\mathsf T}$, with $L$ lower triangular. Let $w_i = L^{-1}(x_i - \bar{x})$, and let $W$ have rows $w_i^{\mathsf T}$. Then $W$ has mean 0 and sample covariance $I$, and
 $$ d_M(x_i, x_j) = \lVert w_i - w_j \rVert_2 \quad \text{for all } i, j . $$
 For each orthogonal $Q$, the rows $Q w_i$ have the same two properties.
+:::
+
+::: lean prop:dmx-whitening
 :::
 
 The map from $X$ to $W$ is called **whitening**, because the result has the covariance of white noise. The proof is a case of @thm:dmx-mahalanobis-invariance with $A = L^{-1}$, and @exr:dmx-whitening asks for it. For Old Faithful,
@@ -104,6 +113,9 @@ Some methods use only the inner products or the distances between items, and nev
 Let $X \in \mathbb{R}^{n \times p}$ have rows $x_1^{\mathsf T}, \ldots, x_n^{\mathsf T}$. The Gram matrix of the rows is $G = X X^{\mathsf T} \in \mathbb{R}^{n \times n}$, with $g_{ij} = x_i^{\mathsf T} x_j$. The matrix of squared distances is $D \in \mathbb{R}^{n \times n}$ with $d_{ij} = \lVert x_i - x_j \rVert_2^2$. More generally, a symmetric matrix with nonnegative entries and zero diagonal is a **dissimilarity matrix**.
 :::
 
+::: lean def:dmx-gram
+:::
+
 The Gram matrix is positive semidefinite, since $v^{\mathsf T} G v = \lVert X^{\mathsf T} v \rVert_2^2 \ge 0$. A dissimilarity matrix can come from anywhere: the travel times between cities, or the number of steps between members of a club in a graph of friendships. Chapter 3 asks when such a matrix holds the squared distances of points.
 
 ::: theorem thm:dmx-gram-distance (Distances from the Gram matrix)
@@ -113,6 +125,9 @@ $$ D = g \mathbf{1}^{\mathsf T} + \mathbf{1} g^{\mathsf T} - 2 G . $$ {#eq:dmx-g
 
 ::: proof
 Expand the square: $d_{ij} = (x_i - x_j)^{\mathsf T}(x_i - x_j) = x_i^{\mathsf T} x_i + x_j^{\mathsf T} x_j - 2 x_i^{\mathsf T} x_j = g_i + g_j - 2 g_{ij}$. The matrix $g \mathbf{1}^{\mathsf T}$ has entry $g_i$ in row $i$ and column $j$, and $\mathbf{1} g^{\mathsf T}$ has entry $g_j$.
+:::
+
+::: lean thm:dmx-gram-distance
 :::
 
 The equation can be read the other way. Let $J = I - \frac1n \mathbf{1} \mathbf{1}^{\mathsf T}$, the matrix that centres a vector. Then $-\frac12 J D J = X_c X_c^{\mathsf T}$, the Gram matrix of the centred rows (@exr:dmx-gram-distance). So the distances fix the inner products of the centred points, and hence the points up to an orthogonal map (a rotation or a reflection) and a shift.

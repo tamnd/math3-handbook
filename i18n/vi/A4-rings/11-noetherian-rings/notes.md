@@ -20,4 +20,4 @@ A6 Môđun dùng các điều kiện dây chuyền cho môđun, và A7 Đại s�
 
 ## Sách khác
 
-[@dummitfoote2004, Section 9.6] chứng minh định lý cơ sở và giới thiệu iđêan đơn thức và cơ sở Gröbner, với nhiều ví dụ được tính cụ thể. Chương 15 của sách trình bày vành Noether, tập đại số affine và căn của một iđêan, bằng ngôn ngữ hình học đại số.
+[@dummitfoote2004, Section 9.6] chứng minh định lý cơ sở và giới thiệu iđêan đơn thức và cơ sở Gröbner, với nhiều ví dụ được tính cụ thể. Chương 15 của sách trình bày vành Noether, tập đại số afin và căn của một iđêan, bằng ngôn ngữ hình học đại số.

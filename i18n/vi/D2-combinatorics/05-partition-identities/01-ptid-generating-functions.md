@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh của các phân hoạch
 source: content/D2-combinatorics/05-partition-identities/01-ptid-generating-functions.md
-source_hash: "04fd8d0e"
+source_hash: "79fc9b18"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Hình vuông cạnh $i$ nằm vừa trong biểu đồ đúng khi $i$ hàng đ�
 Phân hoạch $8 + 7 + 6 + 5 + 3 + 2 + 2 + 1$ của 34 và hình vuông Durfee cạnh 4 của nó, được tô màu. Các ô bên phải hình vuông tạo thành $4 + 3 + 2 + 1$, có nhiều nhất 4 phần. Các ô bên dưới tạo thành $3 + 2 + 2 + 1$, có các phần nhiều nhất bằng 4. Các kích thước là $16 + 10 + 8 = 34$.
 :::
 
-::: theorem thm:ptid-durfee (Đẳng thức hình vuông Durfee)
+::: theorem thm:ptid-durfee (Đẳng thức hình vuông Durfee) {lean="none: needs the Durfee decomposition with partitions in a box"}
 Dưới dạng chuỗi lũy thừa hình thức theo $q$,
 $$ \sum_{d \ge 0} \frac{q^{d^2}}{(q)_d^2} = \frac{1}{(q; q)_\infty} . $$ {#eq:ptid-durfee}
 :::

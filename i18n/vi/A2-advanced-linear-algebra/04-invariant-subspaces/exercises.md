@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/exercises.md
-source_hash: "a5c40e27"
+source_hash: "6b8783ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Cho $U = \operatorname{span}((1, 0, 1, 0), (0, 1, 0, 1))$ và $W = \operatorname
 
 ::: exercise exr:inv-lean-kernel {level=2 lean=true}
 Cho $S$ và $T$ là các toán tử trên $V$ với $ST = TS$. Chứng minh rằng $\ker T$ và $\operatorname{im} T$ bất biến dưới $S$. Hãy cho một ví dụ về các toán tử $S$ và $T$ trên $\mathbb{R}^2$ không giao hoán và $\ker T$ không bất biến dưới $S$.
+:::
+
+::: lean exr:inv-lean-kernel
 :::
 
 ::: exercise exr:inv-projection-family {level=3}

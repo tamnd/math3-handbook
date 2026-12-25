@@ -20,7 +20,7 @@ where the sum is over the primes $p \le x$ and $M \approx 0.2615$ is a constant 
 
 ## Turán's proof
 
-::: theorem thm:smm-hardy-ramanujan (Hardy and Ramanujan)
+::: theorem thm:smm-hardy-ramanujan (Hardy and Ramanujan) {lean="none: needs Mertens' estimate that the sum of 1/p over the primes p ≤ N is ln ln N + O(1), which is not in Mathlib"}
 Let $g(N) \to \infty$ as $N \to \infty$, and let $n$ be uniform in $[N]$. Then
 $$ \mathbb{P}\Bigl( \lvert \omega(n) - \ln \ln N \rvert > g(N) \sqrt{\ln \ln N} \Bigr) \to 0 , $$
 and the same holds for $\Omega(n)$ in place of $\omega(n)$.
@@ -50,7 +50,7 @@ G. H. Hardy and S. Ramanujan proved this theorem in 1917 [@hardyramanujan1917], 
 
 The law of $\omega(n)$ has the shape of the [[normal-distribution|normal law]], with the mean and the variance $\ln \ln N$.
 
-::: proposition prop:smm-erdos-kac (Erdős and Kac)
+::: proposition prop:smm-erdos-kac (Erdős and Kac) {lean="none: a central limit theorem for `ω(n)`, far beyond Mathlib"}
 Let $n$ be uniform in $[N]$. For each real $x$,
 $$ \mathbb{P}\Bigl( \frac{\omega(n) - \ln \ln N}{\sqrt{\ln \ln N}} \le x \Bigr) \to \Phi(x) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{x} e^{-t^2/2} \, dt \quad \text{as } N \to \infty . $$
 The same holds for $\Omega(n)$.

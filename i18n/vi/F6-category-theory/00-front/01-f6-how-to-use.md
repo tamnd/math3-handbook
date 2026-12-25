@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F6-category-theory/00-front/01-f6-how-to-use.md
-source_hash: "0bf6996c"
+source_hash: "1ea60ca6"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Phần I, các Chương 1 đến 4, đưa ra ngôn ngữ. Nó bắt đầu với
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn, và mỗi lộ trình dẫn đến một nhóm sách về sau. @fig:f6-chapter-graph cho thấy mỗi phần dùng những phần nào. Mỗi lộ trình dưới đây chứa các chương của các phần trước mà các chương sau của nó dùng đến.
 
 - Phần cốt lõi, cho mọi người đọc: các Chương 1, 2, 4, 5 và 6.
-- Lộ trình hướng tới đại số đồng điều (A10): phần cốt lõi, rồi các Chương 3 và 9.
+- Lộ trình hướng tới đại số đồng điều (A10): phần cốt lõi, rồi các Chương 3, 9, 11 và 12.
 - Lộ trình hướng tới lược đồ (G13): phần cốt lõi, rồi các Chương 10 và 12.
 - Lộ trình hướng tới lý thuyết topos và logic (F10): phần cốt lõi, rồi các Chương 7, 8, 10 và 12.
 - Lộ trình hướng tới phạm trù monoidal (F14): phần cốt lõi, rồi các Chương 8, 10 và 11.

@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ như tensor
 source: content/A2-advanced-linear-algebra/11-tensor-products/05-tp-hom.md
-source_hash: "8afa78f9"
+source_hash: "9b52c847"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Nếu $V$ và $W$ hữu hạn chiều thì ánh xạ $\Phi$ của @eq:tp-hom-map
 Cho $e_1, \dots, e_n$ là một cơ sở của $V$ với cơ sở đối ngẫu $\varepsilon_1, \dots, \varepsilon_n$ (@thm:dual-basis), và $f_1, \dots, f_m$ là một cơ sở của $W$. Theo @thm:tp-basis các tensor $\varepsilon_j \otimes f_i$ lập thành một cơ sở của $V^{*} \otimes W$. Ánh xạ $\Phi(\varepsilon_j \otimes f_i)$ gửi $e_j$ tới $f_i$ và các $e_k$ khác tới 0, nên ma trận của nó là ma trận $E_{ij}$ có một số 1 duy nhất ở vị trí $(i, j)$. $mn$ ma trận này lập thành một cơ sở của các ma trận cỡ $m \times n$, nên các ánh xạ $\Phi(\varepsilon_j \otimes f_i)$ lập thành một cơ sở của $\operatorname{Hom}(V, W)$. Một ánh xạ tuyến tính gửi một cơ sở tới một cơ sở là một đẳng cấu.
 :::
 
+::: lean thm:tp-hom
+:::
+
 Chứng minh cũng cho biết cách đi ngược lại. Một ánh xạ $T$ có ma trận $[a_{ij}]$ trong hai cơ sở là
 $$ T = \Phi\Bigl(\sum_{i, j} a_{ij}\, \varepsilon_j \otimes f_i\Bigr). $$ {#eq:tp-hom-coordinates}
 
@@ -38,6 +41,9 @@ Một tensor trong $V^{*} \otimes V$ có một vị trí cho một phiếm hàm 
 **Phép co tensor** của $V^{*} \otimes V$ là ánh xạ tuyến tính $c : V^{*} \otimes V \to F$ với $c(\alpha \otimes v) = \alpha(v)$. Tổng quát hơn, trong một tích tensor của nhiều thừa số có chứa $V^{*}$ và $V$, phép co hai thừa số này áp dụng $c$ cho chúng và không thay đổi các thừa số khác.
 :::
 
+::: lean def:tp-contraction
+:::
+
 Trên một toán tử $T$ của $V$, được đọc như một tensor theo @thm:tp-hom, phép co cho một số quen thuộc.
 
 ::: proposition prop:tp-trace-contraction (Vết là một phép co)
@@ -47,6 +53,9 @@ Cho $V$ hữu hạn chiều và $T \in \operatorname{End}(V)$. Khi đó $\operat
 ::: proof
 Chọn một cơ sở $e_1, \dots, e_n$ của $V$ và gọi $[a_{ij}]$ là ma trận của $T$. Theo @eq:tp-hom-coordinates với $f_i = e_i$, $\Phi^{-1}(T) = \sum_{i, j} a_{ij}\, \varepsilon_j \otimes e_i$, và
 $$ c\Bigl(\sum_{i, j} a_{ij}\, \varepsilon_j \otimes e_i\Bigr) = \sum_{i, j} a_{ij}\, \varepsilon_j(e_i) = \sum_i a_{ii} = \operatorname{tr} T. $$
+:::
+
+::: lean prop:tp-trace-contraction
 :::
 
 Phép co $c$ và ánh xạ $\Phi$ được định nghĩa không cần cơ sở, nên điều này cho vết của một toán tử mà không phải chọn cơ sở. Trong A1, tính độc lập đó cần đến quy tắc $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ (@prop:similar-trace).

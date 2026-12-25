@@ -14,6 +14,9 @@ $$ A = I_0 \supseteq I_1 \supseteq \dots \supseteq I_n = 0 . $$ {#eq:nart-chain}
 The factor $V_j = I_{j - 1}/I_j$ is an $A$-module killed by $\mathfrak{m}_j$, so it is a vector space over the field $A/\mathfrak{m}_j$. Its $A$-submodules are its subspaces, so $V_j$ is a Noetherian $A$-module exactly when it is an Artinian one, exactly when its dimension is finite. By A6, @prop:flen-extension, applied to $I_j \subseteq I_{j - 1}$ for $j = n, n - 1, \dots, 1$, the ring $A$ is Noetherian exactly when every $V_j$ is. In the same way $A$ is Artinian exactly when every $V_j$ is. So the two conditions agree. A module that is Noetherian and Artinian has finite length (A6, @thm:flen-finite-length).
 :::
 
+::: lean lem:nart-chain-length
+:::
+
 For $\mathbb{Z}/12$ the chain @eq:nart-chain with $\mathfrak{m}_1 = \mathfrak{m}_2 = (2)$ and $\mathfrak{m}_3 = (3)$ is @eq:nart-chain-z12 read from the top. Its factors are $\mathbb{Z}/2$, $\mathbb{Z}/2$, $\mathbb{Z}/3$, each of dimension $1$ over its field. For $k[x]/(x^3)$ the chain is $A \supseteq (x) \supseteq (x^2) \supseteq 0$, a composition series with three factors equal to $k$ (@fig:nart-length).
 
 ::: figure fig:nart-length {fig=a7-nart-length width=0.65}
@@ -28,6 +31,9 @@ A ring $A$ is Artinian exactly when it is Noetherian and every prime ideal of $A
 Let $A$ be Artinian. Every prime is maximal by @prop:nart-primes-maximal. By @cor:nart-artinian-radical there are finitely many maximal ideals with $(\mathfrak{m}_1 \cdots \mathfrak{m}_r)^N = 0$. This is a product of $rN$ maximal ideals equal to $0$, so $A$ is Noetherian by @lem:nart-chain-length.
 
 Conversely, let $A \neq 0$ be Noetherian with every prime maximal. By @sec:prsp-noetherian, $A$ has finitely many minimal primes $\mathfrak{m}_1, \dots, \mathfrak{m}_r$, and they are maximal. Every maximal ideal contains a minimal prime by @prop:prsp-minimal-exist, so it is one of the $\mathfrak{m}_i$. With $I = 0$, @eq:prsp-radical-minimal gives $\operatorname{nil}(A) = \mathfrak{m}_1 \cap \dots \cap \mathfrak{m}_r$. It is nilpotent by @prop:nart-radical-power, say $\operatorname{nil}(A)^N = 0$. Then $(\mathfrak{m}_1 \cdots \mathfrak{m}_r)^N = 0$, and @lem:nart-chain-length shows that $A$ is Artinian.
+:::
+
+::: lean thm:nart-akizuki
 :::
 
 This keeps the promise of A4, @sec:noeth-artinian: an Artinian ring is Noetherian. For the first half of the proof one can also quote the Hopkins-Levitzki theorem of A6, which holds for rings that are not commutative (A6, @thm:jrad-hopkins-levitzki). It gives more: an Artinian ring has finite length as a module over itself, and so has every finitely generated module over it.

@@ -23,7 +23,7 @@ Left: the claw $K_{1,3}$. Right: the 8-cycle with the chords $02$, $24$, $46$ an
 
 ## Sumner's theorem
 
-::: theorem thm:fctr-sumner (Sumner, Las Vergnas)
+::: theorem thm:fctr-sumner (Sumner, Las Vergnas) {lean="none: Mathlib has no claw-free graphs; the proof is long"}
 Every connected claw-free graph with an even number of vertices has a perfect matching.
 :::
 

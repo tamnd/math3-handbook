@@ -1,0 +1,5 @@
+title: "Green's functions and Poisson's formula"
+budget: 36
+concepts: [newtonian-potential, poisson-equation, greens-function-laplacian, method-of-images, poisson-kernel-ball, kelvin-transform, perron-method, regular-boundary-point]
+figures: [n9-pgn-hemisphere, n9-pgn-opening, n9-pgn-excised, n9-pgn-images, n9-pgn-ball-image, n9-pgn-kernel, n9-pgn-perron, n9-pgn-exterior-ball, n9-pgn-spine]
+sources: [evans2010, john1982, gilbargtrudinger2001, green1828, poisson1823, thomson1847, schwarz1870, zaremba1911, lebesgue1912, perron1923, wiener1924, kakutani1944, fairweather1998, morters2010, mathlib2026]

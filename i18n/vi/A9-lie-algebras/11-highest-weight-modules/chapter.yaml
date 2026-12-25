@@ -1,0 +1,9 @@
+title: "Môđun trọng cao nhất"
+budget: 32
+concepts: [weight-lattice, fundamental-weight, dominant-weight, highest-weight-vector, highest-weight-module, verma-module, kostant-partition-function]
+figures: [a9-hwm-opening, a9-hwm-adjoint-sl3, a9-hwm-sym2, a9-hwm-lattice-a2, a9-hwm-fundamental-b2, a9-hwm-verma-sl3, a9-hwm-verma-sl2, a9-hwm-dominant-region, a9-hwm-27, a9-hwm-g2-seven]
+sources: [harishchandra1951, verma1968, bernstein1971, humphreys1972, carter2005, humphreys2008, etingof2024, kac1990, mathlib2026]
+source: content/A9-lie-algebras/11-highest-weight-modules/chapter.yaml
+source_hash: "5727bb1c"
+translator: agent
+reviewed_by: ""

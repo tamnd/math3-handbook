@@ -1,7 +1,7 @@
 ---
 title: "Bộ nhớ hạn chế"
 source: content/C4-optimization/08-newton-quasi-newton/05-qnwt-lbfgs.md
-source_hash: "3f4d0b31"
+source_hash: "a7cec1e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Phương pháp này là của Nocedal [@nocedal1980]. Số $\gamma_k$ ước lư
 
 ## Phép đệ quy hai vòng
 
-::: proposition prop:qnwt-two-loop (Phép đệ quy hai vòng)
+::: proposition prop:qnwt-two-loop (Phép đệ quy hai vòng) {lean="none: chứng minh rằng hai vòng lặp cho tích cần một phép quy nạp dài trên các cặp được lưu"}
 Cho $(s_i, y_i)$, $i = 1, \dots, m$, là các cặp với $s_i^{\mathsf T} y_i > 0$, cặp cũ nhất trước, cho $\sigma_i = 1/(y_i^{\mathsf T} s_i)$, và cho $H$ là kết quả của các cập nhật @eq:qnwt-bfgs-h của $\gamma I$ bằng các cặp theo thứ tự này. Với $g \in \mathbb{R}^n$ đặt $q_m = g$ và, với $i = m, \dots, 1$,
 $$ a_i = \sigma_i s_i^{\mathsf T} q_i , \qquad q_{i-1} = q_i - a_i y_i . $$
 Sau đó đặt $r_0 = \gamma q_0$ và, với $i = 1, \dots, m$, $r_i = r_{i-1} + (a_i - \sigma_i y_i^{\mathsf T} r_{i-1}) s_i$. Khi đó $r_m = H g$. Khi các số $\sigma_i$ được lưu, phép đệ quy cần $4mn + n + 2m$ phép nhân.
@@ -28,7 +28,7 @@ Sau đây là kế hoạch chứng minh. Viết $V_i = I - \sigma_i y_i s_i^{\ma
 $$ H = V_m^{\mathsf T} \cdots V_1^{\mathsf T} (\gamma I) V_1 \cdots V_m + \sum_{i=1}^m \sigma_i V_m^{\mathsf T} \cdots V_{i+1}^{\mathsf T} s_i s_i^{\mathsf T} V_{i+1} \cdots V_m . $$
 Vì $V_i q = q - (\sigma_i s_i^{\mathsf T} q) y_i$, vòng thứ nhất tính $q_{i-1} = V_i \cdots V_m g$, và $a_i$ là thừa số $\sigma_i s_i^{\mathsf T} V_{i+1} \cdots V_m g$ của số hạng $i$. Vì $V_i^{\mathsf T} r = r - (\sigma_i y_i^{\mathsf T} r) s_i$, vòng thứ hai lập $r_i = V_i^{\mathsf T} r_{i-1} + a_i s_i$. Nó áp dụng các thừa số từ trong ra ngoài và cộng mỗi số hạng khi tới nó. Mỗi bước vòng lặp cần $2n + 1$ phép nhân và phép co giãn cần $n$. @exr:qnwt-two-loop-proof yêu cầu viết chi tiết. `TestTwoLoop` so sánh phép đệ quy với ba cập nhật tường minh của $\gamma I$ trong $\mathbb{R}^3$ và thấy chúng khớp tới $10^{-12}$.
 
-::: algorithm alg:qnwt-lbfgs (L-BFGS)
+::: algorithm alg:qnwt-lbfgs (L-BFGS) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, một điểm xuất phát $x_0$, bộ nhớ $m$ và một dung sai $\varepsilon$.
 1. đặt $x = x_0$ và $g = \nabla f(x)$, chưa lưu cặp nào
 2. trong khi $\lVert g \rVert \ge \varepsilon$:
@@ -75,7 +75,7 @@ L-BFGS với $m = 30$ lưu $2mn = 600\,000$ số, so với $10^8$ cho ma trận 
 L-BFGS là phương pháp mặc định cho các bài toán trơn cỡ vừa và lớn. Nó chỉ cần $f$ và $\nabla f$, tốn $O(mn)$ mỗi bước, và điều chỉnh bước của nó bằng tìm kiếm theo đường. Phương pháp Nesterov (@alg:nest-agd) cần hằng số $L$ và không có tìm kiếm theo đường. Với L-BFGS chỉ có hội tụ tuyến tính được chứng minh [@liu1989], nhưng trong thực hành nó thường nhanh hơn nhiều (@fig:qnwt-rates). Nó có thể thất bại với $f$ không trơn và với các bài toán có điều kiện xấu.
 
 ::: figure fig:qnwt-rates {fig=c4-qnwt-rates width=0.8}
-Chuẩn $\lVert \nabla f(x_k) \rVert$ theo $k$ trên hàm Rosenbrock từ $(-1.2, 1)$, trên thang logarit. Phương pháp Newton tắt dần đạt $10^{-8}$ sau $21$ bước, BFGS sau $33$ và L-BFGS với $m = 5$ sau $36$. Phương pháp hạ gradient vẫn ở trên $10^{-2}$ cho đến bước $2435$.
+Chuẩn $\lVert \nabla f(x_k) \rVert$ theo $k$ trên hàm Rosenbrock từ $(-1.2, 1)$, trên thang lôgarit. Phương pháp Newton tắt dần đạt $10^{-8}$ sau $21$ bước, BFGS sau $33$ và L-BFGS với $m = 5$ sau $36$. Phương pháp hạ gradient vẫn ở trên $10^{-2}$ cho đến bước $2435$.
 :::
 
 ::: check chk:qnwt-lbfgs

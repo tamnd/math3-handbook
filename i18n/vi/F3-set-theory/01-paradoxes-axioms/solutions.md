@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:zfc-separation
-1. Với mỗi $z$: $z \in \{a, a\}$ khi và chỉ khi $z = a$ hoặc $z = a$, khi và chỉ khi $z = a$, khi và chỉ khi $z \in \{a\}$. Theo tiên đề mở rộng hai tập bằng nhau.
+1. Với mỗi $z$: $z \in \{a, a\}$ khi và chỉ khi $z = a$ hoặc $z = a$, khi và chỉ khi $z = a$, khi và chỉ khi $z \in \{a\}$. Theo tiên đề ngoại diên hai tập bằng nhau.
 2. $A \setminus (A \setminus B) = \{x \in A : x \notin A \setminus B\}$. Với $x \in A$, điều kiện $x \notin A \setminus B$ nói rằng $x \notin A$ hoặc $x \in B$, ở đây có nghĩa là $x \in B$. Vậy tập đó là $\{x \in A : x \in B\} = A \cap B$.
 3. $\bigcap \mathcal{F} = \{3\}$.
 :::
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:zfc-pairing-union
 1. $\bigcup \{\{\emptyset\}, \{\emptyset, \{\emptyset\}\}\} = \{\emptyset, \{\emptyset\}\}$, và $\bigcup \bigcup \{\{\{\emptyset\}\}\} = \bigcup \{\{\emptyset\}\} = \{\emptyset\}$.
 2. Nếu $x \in \bigcup \mathcal{P}(A)$, thì $x \in B$ với một $B \subseteq A$ nào đó, nên $x \in A$. Nếu $x \in A$, thì $x \in A$ và $A \in \mathcal{P}(A)$, nên $x \in \bigcup \mathcal{P}(A)$.
-3. Tiên đề cặp cho $\{a, b\}$ và $\{c\} = \{c, c\}$, tiên đề cặp lần nữa cho $\{\{a, b\}, \{c\}\}$, và tiên đề hợp cho $\{a, b\} \cup \{c\} = \{a, b, c\}$. Tiên đề mở rộng làm cho kết quả là duy nhất.
+3. Tiên đề cặp cho $\{a, b\}$ và $\{c\} = \{c, c\}$, tiên đề cặp lần nữa cho $\{\{a, b\}, \{c\}\}$, và tiên đề hợp cho $\{a, b\} \cup \{c\} = \{a, b, c\}$. Tiên đề ngoại diên làm cho kết quả là duy nhất.
 :::
 
 ::: answer chk:zfc-infinity-replacement
@@ -98,7 +98,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:zfc-pairing-replacement
-1. Tập con duy nhất của $\emptyset$ là $\emptyset$. Các tập con của $\{\emptyset\}$ là $\emptyset$ và $\{\emptyset\}$. Tiên đề mở rộng chỉ ra rằng các tập được liệt kê có đúng các phần tử này.
+1. Tập con duy nhất của $\emptyset$ là $\emptyset$. Các tập con của $\{\emptyset\}$ là $\emptyset$ và $\{\emptyset\}$. Tiên đề ngoại diên chỉ ra rằng các tập được liệt kê có đúng các phần tử này.
 2. Đặt $\psi(x, y) = (y = a)$. Trên $\{\emptyset\}$ nó có một giá trị duy nhất $a$, nên ảnh $\{a\}$ là một tập.
 3. Ảnh là $\{a\}$: cả hai phần tử của $\{\emptyset, \{\emptyset\}\}$ đều đi tới $a$.
 4. Chứng minh cần một tập để bắt đầu. Khi đó tiên đề tách từ một tập $A$ bất kỳ cho $\emptyset = \{x \in A : x \ne x\}$, và tiên đề vô hạn cho một tập $A$ như vậy.

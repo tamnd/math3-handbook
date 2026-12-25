@@ -8,6 +8,9 @@ The top corner of the cube has all three forms of dependence. Coquand and Huet i
 The **calculus of constructions** $\lambda C$ is the pure type system with the sorts $*$ and $\square$, the axiom $* : \square$, and the four rules $(*, *)$, $(\square, *)$, $(*, \square)$ and $(\square, \square)$.
 :::
 
+::: lean def:dept-coc
+:::
+
 In $\lambda C$ the sort $*$ plays the part of `Prop`, and data types such as $\mathrm{Nat}$ live in $*$ too. The rule $(\square, *)$ makes $*$ impredicative (@sec:sysf-impredicative): $\Pi P{:}*.\,P \to P$ quantifies over all propositions, itself included, and is again a proposition. Lean's `Prop` is impredicative by the rule $(s, \mathrm{Prop}, \mathrm{Prop})$ of @fig:dept-pts, and its universes `Type u` are predicative. The sorts `LeanSorts` of `examples/F7/dept` show the difference:
 
 ```text
@@ -17,7 +20,7 @@ In $\lambda C$ the sort $*$ plays the part of `Prop`, and data types such as $\m
 ```
 
 System F lives inside $\lambda C$ (@prop:dept-system-f), and so does higher-order logic. A predicate on $A$ is a term $P : A \to *$, by $(*, \square)$, a predicate on predicates has the kind $(A \to *) \to *$, by $(\square, \square)$, and a quantifier over predicates uses $(\square, *)$. The connectives have the encodings of System F (@sec:sysf-logic):
-$$ \bot := \Pi C{:}*.\,C, \qquad A \wedge B := \Pi C{:}*.\,(A \to B \to C) \to C, \qquad \exists x{:}A.\,P\,x := \Pi C{:}*.\,(\Pi x{:}A.\,P\,x \to C) \to C. $$ {#eq:dept-hol}
+$$ \begin{gathered} \bot := \Pi C{:}*.\,C, \qquad A \wedge B := \Pi C{:}*.\,(A \to B \to C) \to C, \\ \exists x{:}A.\,P\,x := \Pi C{:}*.\,(\Pi x{:}A.\,P\,x \to C) \to C. \end{gathered} $$ {#eq:dept-hol}
 
 Leibniz called two things equal when every property of one is a property of the other. In $\lambda C$ this is a definition:
 $$ \mathrm{Eq} := \lambda A{:}*.\,\lambda x{:}A.\,\lambda y{:}A.\,\Pi P{:}A \to *.\,P\,x \to P\,y, \qquad \mathrm{refl} := \lambda A{:}*.\,\lambda x{:}A.\,\lambda P{:}A \to *.\,\lambda h{:}P\,x.\,h. $$ {#eq:dept-leibniz}
@@ -46,7 +49,7 @@ end Dept
 
 Symmetry needs a property chosen for the purpose (@exr:dept-leibniz).
 
-::: theorem thm:dept-coc-sn (Strong normalization of the calculus of constructions)
+::: theorem thm:dept-coc-sn (Strong normalization of the calculus of constructions) {lean="none: the proof of strong normalization for the calculus of constructions is long"}
 Every term that has a type in $\lambda C$ is strongly normalizing.
 :::
 

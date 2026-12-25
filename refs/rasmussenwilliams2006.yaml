@@ -1,0 +1,11 @@
+key: rasmussenwilliams2006
+type: book
+authors: [Carl Edward Rasmussen, Christopher K. I. Williams]
+title: Gaussian Processes for Machine Learning
+publisher: MIT Press
+year: 2006
+isbn: 978-0-262-18253-9
+doi: 10.7551/mitpress/3206.001.0001
+url: http://gaussianprocess.org/gpml/
+open: true
+note: Regression and classification with Gaussian processes, covariance functions and the choice of their parameters by the marginal likelihood. Section 5.4.3 fits a covariance function with eleven parameters to the carbon dioxide record of Mauna Loa up to 2003.

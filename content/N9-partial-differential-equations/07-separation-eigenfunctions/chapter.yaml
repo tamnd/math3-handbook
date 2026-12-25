@@ -1,0 +1,5 @@
+title: "Separation of variables and eigenfunction expansions"
+budget: 39
+concepts: [separation-of-variables-pde, nodal-set, spherical-harmonic, energy-space, poincare-inequality-zero, dirichlet-eigenvalue, domain-monotonicity, weyl-law]
+figures: [n9-psv-opening, n9-psv-square-modes, n9-psv-bessel, n9-psv-drum, n9-psv-harmonics, n9-psv-laplace-series, n9-psv-general, n9-psv-monotone, n9-psv-bracketing, n9-psv-weyl, n9-psv-lshape]
+sources: [strauss2008, evans2010, bernoulli1753, chladni1787, fourier1822, laplace1785, weyl1912, courant1920, kac1966, gordonwebbwolpert1992, buserconwaydoylesemmler1994, foxhenricimoler1967, mathlib2026]

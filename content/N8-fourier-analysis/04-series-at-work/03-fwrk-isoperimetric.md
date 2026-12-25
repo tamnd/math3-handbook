@@ -10,7 +10,7 @@ Let $z = x + iy$ be of class $C^1$ on $\mathbb{R}$ with period $2\pi$, and let $
 $$ \mathcal{A}(z) = \frac12 \int_{-\pi}^{\pi} \big( x(\theta) y'(\theta) - y(\theta) x'(\theta) \big) \, d\theta $$ {#eq:fwrk-signed-area}
 its signed area. For a simple closed curve run counterclockwise, Green's theorem in the form @prop:area-line-integral says that $\mathcal{A}(z)$ is the area of the region inside the curve.
 
-::: proposition prop:fwrk-area (Length and area by coefficients)
+::: proposition prop:fwrk-area (Length and area by coefficients) {lean="none: Mathlib has no area of a closed curve"}
 Let $z$ be of class $C^1$ on $\mathbb{R}$ with period $2\pi$, and let $c_n = \hat z(n)$. Then
 $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} |z'(\theta)|^2 \, d\theta = \sum_{n \in \mathbb{Z}} n^2 |c_n|^2 , \qquad \mathcal{A}(z) = \pi \sum_{n \in \mathbb{Z}} n |c_n|^2 . $$ {#eq:fwrk-area}
 :::
@@ -31,7 +31,7 @@ The terms with $n$ and $-n$ have a picture. The pair $c_n e^{in\theta} + c_{-n} 
 
 The length of a curve of class $C^1$ is $L = \int |z'|$. When the speed $|z'|$ is constant, the first formula of @eq:fwrk-area gives $L$ itself, and this is where arc length enters.
 
-::: theorem thm:fwrk-isoperimetric (The isoperimetric inequality)
+::: theorem thm:fwrk-isoperimetric (The isoperimetric inequality) {lean="none: Mathlib has no area enclosed by a simple closed curve and no isoperimetric inequality"}
 Let $C$ be a simple closed curve, parametrized by a periodic map of class $C^1$ on $\mathbb{R}$ with nonzero velocity. Let $L$ be its length and $A$ the area of the region inside it. Then
 $$ 4\pi A \le L^2 , $$
 with equality exactly when $C$ is a circle.

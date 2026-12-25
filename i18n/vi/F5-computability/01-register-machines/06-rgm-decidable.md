@@ -1,7 +1,7 @@
 ---
 title: Tập quyết định được
 source: content/F5-computability/01-register-machines/06-rgm-decidable.md
-source_hash: "6b5ee9e3"
+source_hash: "4b1994c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,13 +16,16 @@ Nhắc lại từ F1 rằng hàm chỉ thị $\chi_A$ của một tập con $A$ 
 Một tập con $A$ của $\mathbb{N}^k$ là một **tập quyết định được** khi hàm chỉ thị $\chi_A \colon \mathbb{N}^k \to \mathbb{N}$ của nó là tính được. Một tính chất của $k$ số là một vị từ quyết định được khi tập các bộ có tính chất đó là quyết định được.
 :::
 
+::: lean def:rgm-decidable
+:::
+
 Vậy $A$ là quyết định được khi có một chương trình dừng trên mọi đầu vào $x$, với $1$ trong $R_0$ khi $x \in A$ và $0$ khi $x \notin A$. Một chương trình như vậy quyết định $A$. Các tập quyết định được cũng được gọi là các tập tính được hay các tập đệ quy.
 
 Mọi tập hữu hạn đều quyết định được: một chương trình có thể so sánh đầu vào lần lượt với từng phần tử, dùng $\mathrm{dec}$ làm phép thử bằng $0$. Tập các số chẵn là quyết định được, nhờ chương trình IsEven của gói, chương trình này đảo $R_0$ giữa $1$ và $0$ một lần cho mỗi đơn vị của $x$. Tập các số nguyên tố là quyết định được: chương trình macro IsPrime thử các ước $d = 2, \dots, x - 1$, với một lời gọi Rem cho mỗi ước, và trả về $0$ ngay khi có một ước chia hết $x$. Phần khai triển của nó có $73$ lệnh. Tập các cặp $(x, y)$ với $x < y$ cũng quyết định được, vì $x < y$ đúng khi $(x + 1) \mathbin{\dot -} y = 0$.
 
 ## Tính đóng với các phép toán Boole
 
-::: theorem thm:rgm-decidable-closure (Tính đóng của các tập quyết định được)
+::: theorem thm:rgm-decidable-closure (Tính đóng của các tập quyết định được) {lean="none: chứng minh cần các macro, mà thư viện này chưa phát biểu"}
 Cho $A$ và $B$ là các tập con quyết định được của $\mathbb{N}^k$. Khi đó phần bù $\mathbb{N}^k \setminus A$, hợp $A \cup B$ và giao $A \cap B$ là quyết định được.
 :::
 

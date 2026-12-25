@@ -2,4 +2,4 @@ title: "Hilbert's tenth problem"
 budget: 27
 concepts: [diophantine-set, mrdp-theorem, universal-diophantine-equation, pell-sequence, exponential-diophantine]
 figures: [f5-mrdp-opening, f5-mrdp-examples, f5-mrdp-primes, f5-mrdp-growth, f5-mrdp-pell, f5-mrdp-congruence, f5-mrdp-step-down, f5-mrdp-bounded, f5-mrdp-history, f5-mrdp-register]
-sources: [hilbert1902b, davis1953, robinson1952, putnam1960, davisputnamrobinson1961, matiyasevich1970, davis1973, jones1976, jones1982, jonesmatiyasevich1984, matiyasevich1993, lucas1878, robinson1949, koymanspagano2024, mathlib2026]
+sources: [hilbert1902b, davis1953, robinson1952, putnam1960, davisputnamrobinson1961, matiyasevich1970, davis1973, jones1976, jones1982, jonesmatiyasevich1984, matiyasevich1993, lucas1878, robinson1949, koymanspagano2024, mathlib2026, openai2026aa]

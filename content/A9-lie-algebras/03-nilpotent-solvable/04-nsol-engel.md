@@ -8,6 +8,9 @@ A single nilpotent operator $x$ on $V \ne 0$ kills a nonzero vector. If $x^m = 0
 Let $V \ne 0$ be a vector space of finite dimension over a field $k$, and let $L$ be a subalgebra of $\mathfrak{gl}(V)$ whose elements are all nilpotent operators. Then there is a vector $v \ne 0$ in $V$ with $xv = 0$ for every $x \in L$.
 :::
 
+::: lean thm:nsol-engel-common
+:::
+
 The proof goes by induction on $\dim L$. Its main step finds an ideal of codimension $1$ in $L$, as a maximal subalgebra (@fig:nsol-engel-induction).
 
 ::: proof
@@ -34,7 +37,7 @@ The three steps of the proof. Left: inside $L$, a maximal subalgebra $K$ and an 
 Take $L = \mathfrak{n}_3$ acting on $V = k^3$. The span $K$ of $E_{23}$ and $E_{13}$ is a subalgebra of dimension $2$, so it is maximal. It is an ideal, since $[E_{12}, E_{23}] = E_{13}$ and $[E_{12}, E_{13}] = 0$. A vector $w = (w_1, w_2, w_3)$ has $E_{23} w = w_3 e_2$ and $E_{13} w = w_3 e_1$. So $W$ is the plane $w_3 = 0$, spanned by $e_1$ and $e_2$. The element $y = E_{12}$ maps $W$ into $W$, by $e_1 \mapsto 0$ and $e_2 \mapsto e_1$. Its kernel in $W$ is $k e_1$. So $v = e_1$ is killed by all of $\mathfrak{n}_3$.
 :::
 
-::: corollary cor:nsol-strict-triangular (A flag moved down by nilpotent operators)
+::: corollary cor:nsol-strict-triangular (A flag moved down by nilpotent operators) {lean="none: the flag form of Engel's theorem; Mathlib states nilpotency, not a flag of subspaces"}
 Let $V$ have dimension $n \ge 1$ and let $L \subseteq \mathfrak{gl}(V)$ be as in @thm:nsol-engel-common. Then there is a flag $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ (A2, @def:inv-flag) with $x V_i \subseteq V_{i-1}$ for every $x \in L$ and every $i \ge 1$. In a basis $v_1, \dots, v_n$ with $V_i = \operatorname{span}(v_1, \dots, v_i)$, every element of $L$ has a strictly upper triangular matrix. In particular $L$ is a nilpotent Lie algebra.
 :::
 
@@ -56,6 +59,9 @@ Let $L$ be a Lie algebra of finite dimension over a field $k$. Then $L$ is nilpo
 
 ::: proof
 If $L^n = 0$, then $(\operatorname{ad} x)^n y \in L^n = 0$ for all $x$ and $y$, as in @sec:nsol-nilpotent. For the converse we use induction on $\dim L$. If $L = 0$ there is nothing to prove. Let $L \ne 0$ and let every $\operatorname{ad} x$ be nilpotent. The maps $\operatorname{ad} x$ form a subalgebra $\operatorname{ad} L$ of $\mathfrak{gl}(L)$, the image of the homomorphism $\operatorname{ad}$ of Chapter 1, and its elements are nilpotent. By @thm:nsol-engel-common with $V = L$, there is $z \ne 0$ in $L$ with $[x, z] = 0$ for all $x$. So $Z(L) \ne 0$, and $L/Z(L)$ has smaller dimension. For $x \in L$, the map $\operatorname{ad}(x + Z(L))$ on $L/Z(L)$ is induced by $\operatorname{ad} x$, so it is nilpotent. By induction $L/Z(L)$ is nilpotent, and by @prop:nsol-center, part 2, so is $L$.
+:::
+
+::: lean thm:nsol-engel
 :::
 
 ::: pitfall

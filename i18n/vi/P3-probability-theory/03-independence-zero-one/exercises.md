@@ -34,7 +34,7 @@ Dãy nào trong ba dãy này độc lập? Phần 3 cho thấy điều gì về 
 :::
 
 ::: exercise exr:indep-pairwise-variance {level=2}
-Lấy $k = 10$ và tổng $Z$ của $n = 1023$ bit của họ độc lập đôi một.
+Lấy $k = 10$ và tổng $Z$ của $n = 1023$ bit của họ độc lập từng đôi.
 
 1. Tính $\mathbb{E}[Z]$ và $\operatorname{Var}(Z)$ bằng @prop:indep-variance-pairwise.
 2. Chặn $\mathbb{P}(|Z/n - \frac12| \ge 0.1)$ bằng bất đẳng thức Chebyshev.
@@ -44,7 +44,7 @@ Lấy $k = 10$ và tổng $Z$ của $n = 1023$ bit của họ độc lập đôi
 ::: exercise exr:indep-positive-io {level=2}
 Cho $S_n = X_1 + \cdots + X_n$ với các bước $X_n = \pm 1$.
 
-1. Chứng minh rằng $\{S_n > 0 \text{ với vô hạn } n\}$ là một biến cố khả hoán.
+1. Chứng minh rằng $\{S_n > 0 \text{ với vô hạn } n\}$ là một biến cố hoán đổi được.
 2. Chứng minh rằng nó không phải là một biến cố đuôi. Gợi ý: tìm hai dãy bước chỉ khác nhau ở bước đầu tiên, sao cho một dãy nằm trong biến cố còn dãy kia thì không.
 3. Với các bước độc lập và cân đối, dùng @prop:indep-walk-return-01 để tìm xác suất của nó.
 :::
@@ -54,12 +54,12 @@ Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên thực, với $S_n = X_1 + 
 
 1. Chứng minh rằng $\limsup_n X_n$ và $\limsup_n S_n / n$ là các biến đuôi.
 2. Chứng minh rằng $\limsup_n S_n / \sqrt{n}$ là một biến đuôi. Gợi ý: với $k$ cố định, $S_k / \sqrt{n} \to 0$.
-3. Chứng minh rằng $\limsup_n S_n$ không phải lúc nào cũng là một biến đuôi, và rằng nó đo được đối với σ-đại số khả hoán.
+3. Chứng minh rằng $\limsup_n S_n$ không phải lúc nào cũng là một biến đuôi, và rằng nó đo được đối với σ-đại số hoán đổi được.
 4. Với các $X_n$ độc lập cùng phân phối, biến nào trong các biến này là hằng số hầu chắc chắn?
 :::
 
 ::: exercise exr:indep-max-cut {level=2}
-1. Cho $G$ là một đồ thị có $m$ cạnh và $v$ đỉnh, với $v < 2^k$. Tô màu đỉnh $j$ bằng bit $Y_S$ của mặt nạ $s = j + 1$ trong họ độc lập đôi một gồm $k$ bit. Chứng minh rằng trung bình của lát cắt trên $2^k$ hạt giống đúng bằng $m / 2$.
+1. Cho $G$ là một đồ thị có $m$ cạnh và $v$ đỉnh, với $v < 2^k$. Tô màu đỉnh $j$ bằng bit $Y_S$ của mặt nạ $s = j + 1$ trong họ độc lập từng đôi gồm $k$ bit. Chứng minh rằng trung bình của lát cắt trên $2^k$ hạt giống đúng bằng $m / 2$.
 2. Làm điều này cho chu trình có $5$ đỉnh và $k = 3$. Tìm các lát cắt của $8$ hạt giống, trung bình của chúng và lát cắt tốt nhất. Lát cắt tốt nhất có phải là một lát cắt lớn nhất của chu trình không?
 :::
 
@@ -82,7 +82,7 @@ Cho $X_1, X_2, \ldots$ độc lập cùng phân phối, với $\mathbb{E}|X_1| =
 ::: exercise exr:indep-grouping-proof {level=3}
 1. Viết đầy đủ chứng minh của @thm:indep-grouping. Chứng minh chi tiết rằng lớp $\mathcal{P}_k$ là một π-hệ sinh ra $\mathcal{G}_k$, và rằng quy tắc tích đúng trên lớp này.
 2. Cho $X_1, X_2, \ldots$ độc lập. Chứng minh rằng $f(X_1, X_2)$, $g(X_3, X_4, X_5)$ và $h(X_6, X_7, \ldots)$ độc lập, với các hàm Borel $f$, $g$ và một hàm $h$ đo được đối với σ-đại số tích.
-3. Chỉ ra bằng một ví dụ rằng định lý sai khi các σ-đại số $\mathcal{F}_i$ chỉ độc lập đôi một, ngay cả với các khối rời nhau.
+3. Chỉ ra bằng một ví dụ rằng định lý sai khi các σ-đại số $\mathcal{F}_i$ chỉ độc lập từng đôi, ngay cả với các khối rời nhau.
 :::
 
 ::: exercise exr:indep-kochen-stone {level=3}
@@ -94,7 +94,7 @@ Cho $A_1, A_2, \ldots$ là các biến cố, $N_n = \sum_{k \le n} \mathbf{1}_{A
 :::
 
 ::: exercise exr:indep-hewitt-savage-iid {level=3}
-1. Cho $X_1$ là một bit cân đối và $X_n = 0$ với $n \ge 2$. Chứng minh rằng các $X_n$ độc lập, rằng $\{X_n = 1 \text{ với ít nhất một } n\}$ khả hoán, và rằng xác suất của nó bằng $\frac12$. Giả thiết nào của @thm:indep-hewitt-savage không thỏa mãn?
+1. Cho $X_1$ là một bit cân đối và $X_n = 0$ với $n \ge 2$. Chứng minh rằng các $X_n$ độc lập, rằng $\{X_n = 1 \text{ với ít nhất một } n\}$ hoán đổi được, và rằng xác suất của nó bằng $\frac12$. Giả thiết nào của @thm:indep-hewitt-savage không thỏa mãn?
 2. Tìm bước trong chứng minh của @thm:indep-hewitt-savage dùng giả thiết này.
 3. Với các bước thực độc lập cùng phân phối, chứng minh rằng $\{|S_n| \le 1 \text{ với vô hạn } n\}$ có xác suất $0$ hoặc $1$.
 :::
@@ -108,7 +108,7 @@ Kolmogorov chứng minh luật 0-1 của ông trong một phụ lục của cu�
 :::
 
 ::: exercise exr:indep-hewitt-savage-1955 {level=4 source=hewittsavage1955}
-Edwin Hewitt và Leonard Savage công bố bài báo “Symmetric measures on Cartesian products” năm 1955. Hãy đọc phần của bài báo về luật 0-1, và so sánh chứng minh ở đó với chứng minh của @thm:indep-hewitt-savage bằng xấp xỉ. Định lý chính của bài báo mở rộng định lý de Finetti: một dãy hoán đổi được là một hỗn hợp của các dãy độc lập cùng phân phối. Hãy phát biểu nó cho các dãy bit, và chỉ ra bằng bình Pólya, hoặc bằng $X_n = B$ với một bit cân đối $B$, rằng một dãy hoán đổi được không nhất thiết có σ-đại số khả hoán tầm thường.
+Edwin Hewitt và Leonard Savage công bố bài báo “Symmetric measures on Cartesian products” năm 1955. Hãy đọc phần của bài báo về luật 0-1, và so sánh chứng minh ở đó với chứng minh của @thm:indep-hewitt-savage bằng xấp xỉ. Định lý chính của bài báo mở rộng định lý de Finetti: một dãy hoán đổi được là một hỗn hợp của các dãy độc lập cùng phân phối. Hãy phát biểu nó cho các dãy bit, và chỉ ra bằng bình Pólya, hoặc bằng $X_n = B$ với một bit cân đối $B$, rằng một dãy hoán đổi được không nhất thiết có σ-đại số hoán đổi được tầm thường.
 :::
 
 ::: exercise exr:indep-longest-run-compute {level=2 compute=true}

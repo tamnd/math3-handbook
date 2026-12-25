@@ -11,9 +11,12 @@ A partial function $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ is **λ-de
 2. if $f(n)$ is undefined, then $F c_n$ has no β-normal form.
 :::
 
+::: lean def:lcalc-definable
+:::
+
 The *head redex* of $\lambda x_1 \cdots x_j.\, (\lambda u.\, M) N R_1 \cdots R_l$ is $(\lambda u.\, M) N$. It is the leftmost outermost redex, and a step on another redex leaves it a head redex.
 
-::: lemma lem:lcalc-head (Head steps)
+::: lemma lem:lcalc-head (Head steps) {lean="none: the proof is long and is left to a later pass"}
 If $P \twoheadrightarrow_\beta \lambda x y.\, y$, then normal order takes $P A B$ to $B$.
 :::
 
@@ -23,7 +26,7 @@ Take a standard reduction from $P$ to $\lambda x y.\, y$. Each step contracts th
 We show that if head steps take $P$ to $\lambda x_1 \cdots x_j.\, x_j$, then head steps take $P A_1 \cdots A_j$ to $A_j$, by induction on the number of steps and $j$. With no steps, $j$ head steps give $A_j$. If $P$ is not an abstraction, its head redex is that of $P A_1 \cdots A_j$. If $P = \lambda x_1.\, P_1$, then $P A_1 \cdots A_j$ steps to $P_1[A_1/x_1]\, A_2 \cdots A_j$. Each head step of $P_1$ gives a head step of $P_1[A_1/x_1]$ by @prop:lcalc-substitution, so induction applies. Normal order takes head steps, which proves the lemma.
 :::
 
-::: proposition prop:lcalc-recursive-definable (Recursive functions are λ-definable)
+::: proposition prop:lcalc-recursive-definable (Recursive functions are λ-definable) {lean="none: the proof needs the arithmetic on numerals and the predecessor, which this library has not stated yet"}
 Every partial recursive function is λ-definable.
 :::
 
@@ -39,7 +42,7 @@ with $\Theta$ of @prop:lcalc-y-combinator. By @prop:lcalc-y-combinator, $\Theta 
 If there is no such $s$, follow normal order from $\Theta Q_x S$, with $S =_\beta c_s$. Its head steps unfold $\Theta$, $Q_x$, $\mathsf{if}$ and $\mathsf{iszero}$, and reach $P\, (U S)\, (\Theta Q_x (\mathsf{succ}\, S))$ with $P = G x S\, (\lambda z.\, \mathsf{false})\, \mathsf{true}$. As $g(x, s) \ne 0$, $P \twoheadrightarrow_\beta \mathsf{false}$ by part 3 of @thm:lcalc-unique-normal-form, so normal order goes on to $\Theta Q_x (\mathsf{succ}\, S)$ by @lem:lcalc-head. It never ends, so $F c_x$ has no normal form by @thm:lcalc-standardization.
 :::
 
-::: theorem thm:lcalc-equivalence (λ-definable equals partial recursive)
+::: theorem thm:lcalc-equivalence (λ-definable equals partial recursive) {lean="none: the proof needs that recursive functions are lambda definable and a coding of terms, which this library has not stated yet"}
 A partial function $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ is λ-definable if and only if it is partial recursive. So the λ-definable functions are the computable functions of Chapter 1.
 :::
 

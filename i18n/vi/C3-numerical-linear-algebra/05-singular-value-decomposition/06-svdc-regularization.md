@@ -1,7 +1,7 @@
 ---
 title: Bài toán đặt không chỉnh và chỉnh hóa
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/06-svdc-regularization.md
-source_hash: "ad7dcf43"
+source_hash: "2110a07f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ A^{-1} b = \sum_{i = 1}^{n} \frac{u_i^{\mathsf T} b}{\sigma_i} v_i = x + \sum
 Nhiễu không có hướng ưu tiên, nên các hệ số $u_i^{\mathsf T} e$ của nó đều có độ lớn khoảng $\lVert e \rVert / \sqrt{64} = 5.0 \cdot 10^{-4}$. Khi chia cho $\sigma_i$, vốn giảm xuống dưới $10^{-16}$, chúng nhấn chìm $x$. Một đồ thị của $\lvert u_i^{\mathsf T} b \rvert$ theo $\sigma_i$ cho thấy dữ liệu có thể hỗ trợ được tới đâu (@fig:svdc-picard).
 
 ::: figure fig:svdc-picard {fig=c3-svdc-picard width=0.9}
-Đồ thị Picard của bài toán làm mờ: $\sigma_i$ (đường đen), $\lvert u_i^{\mathsf T} b \rvert$ (các chấm màu nhấn) và tỉ số của chúng (các vòng tròn), trên thang logarit. Đường nét đứt là mức nhiễu $\lVert e \rVert / 8 = 5.0 \cdot 10^{-4}$. Các hệ số đi theo $\sigma_i$ xuống tới mức này rồi ở gần nó, và các tỉ số tăng vượt quá $10^{12}$.
+Đồ thị Picard của bài toán làm mờ: $\sigma_i$ (đường đen), $\lvert u_i^{\mathsf T} b \rvert$ (các chấm màu nhấn) và tỉ số của chúng (các vòng tròn), trên thang lôgarit. Đường nét đứt là mức nhiễu $\lVert e \rVert / 8 = 5.0 \cdot 10^{-4}$. Các hệ số đi theo $\sigma_i$ xuống tới mức này rồi ở gần nó, và các tỉ số tăng vượt quá $10^{12}$.
 :::
 
 Với $i$ nhỏ, các hệ số $u_i^{\mathsf T} b$ giảm nhanh hơn $\sigma_i$, và các tỉ số giảm, nhỏ nhất tại $i = 17$. Các giá trị $\sigma_i$ cắt mức nhiễu tại $i = 29$. Từ đó trở đi, $u_i^{\mathsf T} b$ phần lớn là nhiễu, với trung vị $4.0 \cdot 10^{-4}$ trên $i > 30$, và các tỉ số tăng như $1/\sigma_i$. Hansen đặt tên cho tính chất của dữ liệu chính xác làm cho phần đầu hoạt động được [@hansen1990].
@@ -65,15 +65,15 @@ $$ \sum_{i = 1}^{n} \bigl( (\sigma_i y_i - c_i)^{2} + \lambda^{2} y_i^{2} \bigr)
 Mỗi số hạng phụ thuộc vào một $y_i$, và đạo hàm $2 \sigma_i (\sigma_i y_i - c_i) + 2 \lambda^{2} y_i$ của nó triệt tiêu tại $y_i = \sigma_i c_i / (\sigma_i^{2} + \lambda^{2}) = \varphi_i c_i / \sigma_i$. Số hạng này là một hàm bậc hai lồi ngặt, nên đây là cực tiểu của nó. Khi đó $\sigma_i y_i - c_i = -(1 - \varphi_i) c_i$, và điều này cho @eq:svdc-lnorms.
 :::
 
+@fig:svdc-filter so sánh hai bộ lọc. Tikhonov giữ các thành phần có $\sigma_i \gg \lambda$ và nhân các thành phần có $\sigma_i \ll \lambda$ với khoảng $\sigma_i^{2} / \lambda^{2}$. Khi đó số hạng nhiễu $\varphi_i (u_i^{\mathsf T} e) / \sigma_i$ vào khoảng $\sigma_i (u_i^{\mathsf T} e) / \lambda^{2}$, một lượng nhỏ.
+
 ::: figure fig:svdc-filter {fig=c3-svdc-filter width=0.8}
 Các hệ số lọc như các hàm của $\sigma$ với $\lambda = 10^{-3}$. SVD cắt cụt giữ các giá trị $\sigma_i > \lambda$ có dạng bậc thang (đen). Chỉnh hóa Tikhonov có đường cong trơn (màu nhấn), bằng $\tfrac12$ tại $\sigma = \lambda$, trên 0.99 khi $\sigma \ge 10 \lambda$ và dưới 0.01 khi $\sigma \le \lambda / 10$.
 :::
 
-@fig:svdc-filter so sánh hai bộ lọc. Tikhonov giữ các thành phần có $\sigma_i \gg \lambda$ và nhân các thành phần có $\sigma_i \ll \lambda$ với khoảng $\sigma_i^{2} / \lambda^{2}$. Khi đó số hạng nhiễu $\varphi_i (u_i^{\mathsf T} e) / \sigma_i$ vào khoảng $\sigma_i (u_i^{\mathsf T} e) / \lambda^{2}$, một lượng nhỏ.
-
 ## Đường cong L
 
-Nếu $\lambda$ quá nhỏ, nhiễu áp đảo, và tại $\lambda = 10^{-6}$ sai số $\lVert x_\lambda - x \rVert / \lVert x \rVert$ lớn hơn 98. Nếu $\lambda$ quá lớn, tín hiệu bị làm trơn mất. Khi $\lambda$ tăng, chuẩn phần dư tăng và chuẩn nghiệm giảm (@exr:svdc-lcurve). Khi vẽ hai chuẩn này theo nhau trên các thang logarit, chúng vạch ra **đường cong L**, được đặt tên theo hình dạng của nó. Hansen đề xuất lấy góc, tức điểm có độ cong lớn nhất, làm tham số [@hansen1992].
+Nếu $\lambda$ quá nhỏ, nhiễu áp đảo, và tại $\lambda = 10^{-6}$ sai số $\lVert x_\lambda - x \rVert / \lVert x \rVert$ lớn hơn 98. Nếu $\lambda$ quá lớn, tín hiệu bị làm trơn mất. Khi $\lambda$ tăng, chuẩn phần dư tăng và chuẩn nghiệm giảm (@exr:svdc-lcurve). Khi vẽ hai chuẩn này theo nhau trên các thang lôgarit, chúng vạch ra **đường cong L**, được đặt tên theo hình dạng của nó. Hansen đề xuất lấy góc, tức điểm có độ cong lớn nhất, làm tham số [@hansen1992].
 
 ::: algorithm alg:svdc-tikhonov (Chỉnh hóa Tikhonov với đường cong L)
 1. tính SVD $A = U \Sigma V^{\mathsf T}$ và $c = U^{\mathsf T} b$
@@ -86,11 +86,11 @@ Nếu $\lambda$ quá nhỏ, nhiễu áp đảo, và tại $\lambda = 10^{-6}$ sa
 
 Sau SVD, mỗi $\lambda$ tốn $O(n)$ flop, nên một lưới mịn là rẻ. Các hàm `LCurve` và `Corner` thực hiện các dòng 2 tới 5.
 
-::: figure fig:svdc-lcurve {fig=c3-svdc-lcurve width=0.85}
-Đường cong L của bài toán làm mờ với 601 giá trị $\lambda = 10^{-6 + j/100}$: $\lVert x_\lambda \rVert$ theo $\lVert A x_\lambda - b \rVert$, trên các thang logarit. Góc (màu nhấn) nằm tại $\lambda = 9.77 \cdot 10^{-4}$, với phần dư $3.05 \cdot 10^{-3}$, $\lVert x_\lambda \rVert = 4.46$ và sai số tương đối 0.205. Vòng tròn rỗng đánh dấu $\lambda$ có sai số nhỏ nhất.
-:::
-
 Trong @fig:svdc-lcurve, góc cho sai số tương đối 0.205. Giá trị $\lambda$ tốt nhất trên lưới, $5.37 \cdot 10^{-3}$, cho 0.162, và SVD cắt cụt tốt nhất cho 0.157. Hai giá trị này cần $x$ chính xác, thứ mà một bài toán thực tế không có. Góc là một phương pháp kinh nghiệm, và nó thất bại khi đường cong không có góc rõ ràng.
+
+::: figure fig:svdc-lcurve {fig=c3-svdc-lcurve width=0.85}
+Đường cong L của bài toán làm mờ với 601 giá trị $\lambda = 10^{-6 + j/100}$: $\lVert x_\lambda \rVert$ theo $\lVert A x_\lambda - b \rVert$, trên các thang lôgarit. Góc (màu nhấn) nằm tại $\lambda = 9.77 \cdot 10^{-4}$, với phần dư $3.05 \cdot 10^{-3}$, $\lVert x_\lambda \rVert = 4.46$ và sai số tương đối 0.205. Vòng tròn rỗng đánh dấu $\lambda$ có sai số nhỏ nhất.
+:::
 
 ::: check chk:svdc-regularization
 1. Vì sao các hệ số $\lvert u_i^{\mathsf T} b \rvert$ trong @fig:svdc-picard ngừng giảm ở gần $5 \cdot 10^{-4}$?

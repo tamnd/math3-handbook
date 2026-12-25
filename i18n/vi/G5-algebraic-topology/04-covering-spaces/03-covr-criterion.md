@@ -44,8 +44,8 @@ Chẳng hạn, cho $n \ge 2$. Khi đó $S^n$ đơn liên (@prop:fgrp-sphere), n�
 Cho $f \colon S^1 \to S^1$ là một ánh xạ với $f(1) = 1$ và bậc $d$, và cho $n \ge 1$. Ta hỏi khi nào $f$ có một căn bậc $n$: một ánh xạ $g \colon S^1 \to S^1$ với $g(1) = 1$ và $g(z)^n = f(z)$ với mọi $z$. Một $g$ như vậy là một phép nâng của $f$ qua phủ $p_n(z) = z^n$. Theo @ex:covr-sheets-examples, $(p_n)_* \pi_1(S^1)$ là $n \mathbb{Z}$, và $f_* \pi_1(S^1)$ là $d \mathbb{Z}$. Theo @thm:covr-lifting-criterion, $g$ tồn tại đúng khi $d \mathbb{Z} \subseteq n \mathbb{Z}$, tức là khi $n$ chia hết $d$. Khi đó $g$ là duy nhất và có bậc $d / n$.
 :::
 
-::: example ex:covr-logarithm (Một hàm logarit liên tục)
-Ánh xạ $\exp \colon \mathbb{C} \to \mathbb{C} \setminus \{ 0 \}$ là một ánh xạ phủ. Qua $\mathbb{C} \setminus \{ 0 \} \cong (0, \infty) \times S^1$, nó là tích của phép đồng phôi $x \mapsto e^x$ và phủ $y \mapsto e^{i y}$. Cho $\Omega \subseteq \mathbb{C} \setminus \{ 0 \}$ là một tập mở đơn liên và cho $z_0 \in \Omega$. Theo @cor:covr-simply-connected-lift, phép nhúng của $\Omega$ có một phép nâng $L \colon \Omega \to \mathbb{C}$ với $L(z_0)$ là một logarit bất kỳ đã chọn của $z_0$. Khi đó $e^{L(z)} = z$ trên $\Omega$, nên $L$ là một hàm logarit liên tục trên $\Omega$.
+::: example ex:covr-logarithm (Một hàm lôgarit liên tục)
+Ánh xạ $\exp \colon \mathbb{C} \to \mathbb{C} \setminus \{ 0 \}$ là một ánh xạ phủ. Qua $\mathbb{C} \setminus \{ 0 \} \cong (0, \infty) \times S^1$, nó là tích của phép đồng phôi $x \mapsto e^x$ và phủ $y \mapsto e^{i y}$. Cho $\Omega \subseteq \mathbb{C} \setminus \{ 0 \}$ là một tập mở đơn liên và cho $z_0 \in \Omega$. Theo @cor:covr-simply-connected-lift, phép nhúng của $\Omega$ có một phép nâng $L \colon \Omega \to \mathbb{C}$ với $L(z_0)$ là một lôgarit bất kỳ đã chọn của $z_0$. Khi đó $e^{L(z)} = z$ trên $\Omega$, nên $L$ là một hàm lôgarit liên tục trên $\Omega$.
 :::
 
 Ứng dụng thứ ba dùng sự kiện $\pi_1(\mathbb{R}P^2)$ có cấp $2$, theo @prop:svk-surfaces.

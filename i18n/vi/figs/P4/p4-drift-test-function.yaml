@@ -1,0 +1,3 @@
+# The labels of figs/P4/p4-drift-test-function.py in Vietnamese.
+"(a)~$f(x) = |x|^{-1/2}$ on the slice $x_3 = 0$": "(a)~$f(x) = |x|^{-1/2}$ trên lát cắt $x_3 = 0$"
+"(b)~sign of the drift of $|x|^{-1}$": "(b)~dấu của độ trôi của $|x|^{-1}$"

@@ -1,0 +1,12 @@
+key: sankar2006
+type: article
+authors: [Arvind Sankar, Daniel A. Spielman, Shang-Hua Teng]
+title: Smoothed analysis of the condition numbers and growth factors of matrices
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 28
+number: 2
+year: 2006
+pages: 446-476
+doi: 10.1137/S0895479803436202
+open: false
+note: Bounds the norm of the inverse of a fixed matrix plus a Gaussian matrix by the distance of a row to the span of the others and a random direction.

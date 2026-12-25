@@ -20,13 +20,16 @@ $$ a_{i+1}^2 - a_{i+1} = n_i^2(4n_i - 3) = n^{2^{i+1}} u_i^2 (4n_i - 3) . $$
 So $e = a_k$ has $e - a \in N$ and $e^2 - e = n^{2^k} u_k = 0$.
 :::
 
+::: lean thm:jrad-lifting-idempotents
+:::
+
 In $\mathbb{Z}/72$ with $a = 3$ the steps are $3 \mapsto 45 \mapsto 9$ (@fig:jrad-lifting). The errors $a_i^2 - a_i$ are $6$, $36$ and $0$, and indeed $6^2 = 36$ and $36^2 = 0$. The idempotent $9$ and its complement $1 - 9 = 64$ split $\mathbb{Z}/72 \cong \mathbb{Z}/8 \times \mathbb{Z}/9$, since $9 \equiv 1 \pmod 8$ and $9 \equiv 0 \pmod 9$. They lift the idempotents $3$ and $4$ of $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$.
 
 ::: figure fig:jrad-lifting {fig=a6-jrad-lifting width=0.8}
 The $72$ elements of $\mathbb{Z}/72$ on a circle, with the class $3 + (6)$ marked: the twelve elements $3, 9, 15, \dots, 69$. The step $a \mapsto 3a^2 - 2a^3$ sends $3$ to $45$ and $45$ to $9$, inside the class. The errors $a^2 - a$ are $6$, $36$ and $0$, so $9$ is idempotent.
 :::
 
-::: algorithm alg:jrad-lift (Lifting an idempotent)
+::: algorithm alg:jrad-lift (Lifting an idempotent) {lean="none: the proof needs the explicit iteration and its bound on the number of steps, which are not in Lean yet"}
 Input: a ring $R$, a test for membership in a nil ideal $N$, an element $a$ with $a^2 - a \in N$, and a bound $s$ on the steps. Output: an idempotent $e$ with $e - a \in N$.
 
 1. check that $a^2 - a \in N$
@@ -59,6 +62,9 @@ Let $N$ be a nil two-sided ideal of $R$, and $\bar e_1, \dots, \bar e_r$ complet
 Induction on $r$. For $r = 1$, $\bar e_1 = 1$, and $e_1 = 1$. For $r \geq 2$, lift $\bar e_1$ to an idempotent $e_1$ by @thm:jrad-lifting-idempotents, and let $f = 1 - e_1$. The ring $S = fRf$ has the identity $f$, and its elements $y$ have $e_1 y = y e_1 = 0$. The map $S \to \bar f \bar R \bar f$ is onto, with kernel $S \cap N = fNf$, a nil ideal of $S$. The elements $\bar e_2, \dots, \bar e_r$ lie in $\bar f \bar R \bar f$, since $\bar f = 1 - \bar e_1$ and $\bar e_1\bar e_i = \bar e_i\bar e_1 = 0$. There they are complete orthogonal idempotents with sum $\bar f$. By induction they lift to complete orthogonal idempotents $e_2, \dots, e_r$ of $S$, with sum $f$. Then $e_1, \dots, e_r$ are orthogonal, with sum $e_1 + f = 1$.
 :::
 
+::: lean prop:jrad-lift-orthogonal
+:::
+
 ## Principal indecomposable modules
 
 If $e$ is an idempotent of $R$ and $e = f + f'$ with orthogonal idempotents $f, f' \neq 0$, then $Re = Rf \oplus Rf'$. Here $Rf \subseteq Re$, since $f = fe$, and in the same way $Rf' \subseteq Re$. Also $x = xe = xf + xf'$ for $x \in Re$, and $y = rf = sf'$ gives $y = yf = sf'f = 0$. Conversely, let $Re = A \oplus B$ with $A, B \neq 0$, and write $e = f + f'$ with $f \in A$ and $f' \in B$. For $x \in A$ we get $x = xe = xf + xf'$ with $xf \in A$ and $xf' \in B$, so $xf = x$ and $xf' = 0$. With $x = f$ this gives $f^2 = f$ and $ff' = 0$. Since $xf = x$ for each $x \in A$ and $A \neq 0$, also $f \neq 0$. The same holds for $B$, so $f$ and $f'$ are nonzero orthogonal idempotents.
@@ -67,9 +73,12 @@ If $e$ is an idempotent of $R$ and $e = f + f'$ with orthogonal idempotents $f, 
 An idempotent $e \neq 0$ is a **primitive idempotent** when it is not the sum of two nonzero orthogonal idempotents, that is, when $Re$ is indecomposable. For a left Artinian ring $R$, a **principal indecomposable module** is a left module $Re$ with $e$ a primitive idempotent.
 :::
 
+::: lean def:jrad-principal-indecomposable
+:::
+
 Let $R$ be left Artinian with $J = J(R)$. Write the semisimple ring $\bar R = R/J$ as a direct sum of simple left ideals, $\bar R = \bar R \bar e_1 \oplus \dots \oplus \bar R \bar e_r$, with complete orthogonal idempotents $\bar e_i$. By @prop:jrad-lift-orthogonal they lift to $e_1, \dots, e_r$, and $R = Re_1 \oplus \dots \oplus Re_r$. For an idempotent $e$, the map $Re \to \bar R \bar e$ is onto with kernel $Re \cap J = Je$, since $x = xe$ for $x \in Re$. So $Re/Je \cong \bar R \bar e$. This quotient is the top of $Re$.
 
-::: proposition prop:jrad-pim-simple (Principal indecomposable and simple modules)
+::: proposition prop:jrad-pim-simple (Principal indecomposable and simple modules) {lean="none: the proof needs the lifting of idempotents and projective covers in several steps, a long argument that is not in Lean yet"}
 Let $R$ be a left Artinian ring and $J = J(R)$.
 
 1. If $e$ is a primitive idempotent, then $Re/Je$ is simple.

@@ -10,6 +10,9 @@ A program turns an input into an output when its run halts, and into nothing whe
 Let $A$ and $B$ be sets. A **partial function** $f$ from $A$ to $B$, written $f \colon A \rightharpoonup B$, is a function from a subset $\operatorname{dom} f$ of $A$ to $B$. The set $\operatorname{dom} f$ is the *domain* of $f$. For $a \in A$ we write $f(a) \downarrow$, and say that $f(a)$ is *defined*, when $a \in \operatorname{dom} f$, and $f(a) \uparrow$, and say that $f(a)$ is *undefined*, otherwise. The partial function is *total* when $\operatorname{dom} f = A$.
 :::
 
+::: lean def:rgm-partial-function
+:::
+
 A total function is a function in the sense of F1, and every function is a partial function. The empty function, with the empty domain, is a partial function too. For two expressions built from partial functions, we write $e_1 \simeq e_2$ when either both are undefined, or both are defined and equal. So $f \simeq g$ means that $f$ and $g$ have the same domain and agree on it. A composite such as $f(g(a))$ is defined when $g(a)$ is defined and $f$ is defined at $g(a)$. It is undefined otherwise.
 
 ## Computable functions
@@ -20,6 +23,9 @@ Each program, with $k$ chosen as the number of inputs, gives a partial function.
 Let $P$ be a program and $k \ge 0$. The partial function $\varphi^{(k)}_P \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ *computed by* $P$ is defined at $(x_1, \dots, x_k)$ when the run of $P$ on the input $x_1, \dots, x_k$ halts. Its value there is the number in $R_0$ at the end of the run.
 
 A partial function $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ is a **computable function** when $f = \varphi^{(k)}_P$ for some program $P$. We say then that $P$ *computes* $f$.
+:::
+
+::: lean def:rgm-computable
 :::
 
 So $P$ computes $f$ when two things hold for every input $x$: the run on $x$ halts exactly when $f(x)$ is defined, and when it halts, $R_0$ holds $f(x)$. A total function is computable when some program halts on every input with the right value. Computable functions are also called partial computable functions, and some books call them partial recursive functions, for a reason that Chapter 4 explains. We write $\varphi_P$ for $\varphi^{(k)}_P$ when $k$ is clear.
@@ -38,7 +44,7 @@ A list of instructions with jumps is hard to read, and a flowchart draws the sam
 The flowchart of Mult. A test box asks whether a register holds $0$; its arrow "no" subtracts $1$ from the register. The inner loop on the left moves $R_2$ into $R_0$ and $R_3$, the inner loop on the right moves $R_3$ back into $R_2$, and the outer loop runs once for each unit of $R_1$. The small numbers are the instructions that each box stands for.
 :::
 
-::: proposition prop:rgm-mult (Multiplication)
+::: proposition prop:rgm-mult (Multiplication) {lean="none: the proof follows a run of the program step by step, and it is long"}
 On every input $x, y$, the program Mult of @eq:rgm-mult halts after $x(7y + 3) + 1$ steps, with $xy$ in $R_0$.
 :::
 
@@ -58,7 +64,7 @@ For $x \in \mathbb{N}$ and $y \ge 1$, division with remainder gives the unique $
 
 $$ \begin{array}{llcll} 1 & \mathrm{dec}(2, 5) & \quad & 6 & \mathrm{dec}(3, 1) \\ 2 & \mathrm{dec}(1, 9) & & 7 & \mathrm{inc}(2) \\ 3 & \mathrm{inc}(3) & & 8 & \mathrm{dec}(4, 6) \\ 4 & \mathrm{dec}(4, 1) & & 9 & \mathrm{halt} \\ 5 & \mathrm{inc}(0) & & & \end{array} $$ {#eq:rgm-div}
 
-::: proposition prop:rgm-div (Division)
+::: proposition prop:rgm-div (Division) {lean="none: the proof follows a run of the program step by step, and it is long"}
 Let $x, y \in \mathbb{N}$. If $y \ge 1$, the run of Div of @eq:rgm-div on $x, y$ halts with the quotient $q$ of $x$ by $y$ in $R_0$ and the remainder $s$ in $R_3$. If $y = 0$, the run never halts. So Div computes the partial function $(x, y) \mapsto \lfloor x / y \rfloor$, undefined when $y = 0$.
 :::
 

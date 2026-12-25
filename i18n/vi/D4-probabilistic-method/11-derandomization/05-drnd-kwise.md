@@ -1,7 +1,7 @@
 ---
 title: "Không gian mẫu nhỏ"
 source: content/D4-probabilistic-method/11-derandomization/05-drnd-kwise.md
-source_hash: "f48978cf"
+source_hash: "0ab618e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cách thứ hai để loại bỏ tính ngẫu nhiên là duyệt mọi kết qu
 
 ::: definition def:drnd-k-wise (Tính độc lập k-bộ)
 Cho $k \ge 1$ là một số nguyên. Các biến ngẫu nhiên $X_1, \dots, X_n$ trên cùng một không gian xác suất là **độc lập k-bộ** nếu mỗi họ con gồm nhiều nhất $k$ biến trong số đó là một họ các biến ngẫu nhiên độc lập, như trong @def:independent-random-variables.
+:::
+
+::: lean def:drnd-k-wise
 :::
 
 Với $k = 2$, đây là tính độc lập từng đôi, và với $k \ge n$, đây là tính độc lập của cả họ. Tính độc lập từng đôi không kéo theo tính độc lập (@prop:pairwise-not-mutual).
@@ -26,7 +29,7 @@ Cho $B_1, \dots, B_b$ là các bit đều độc lập. Với một tập khác 
 $$ Y_S = \sum_{i \in S} B_i \bmod 2 , $$ {#eq:drnd-parity}
 là tính chẵn lẻ của các bit trong $S$. @fig:drnd-pairwise liệt kê các bit này với $b = 3$.
 
-::: proposition prop:drnd-pairwise-bits (Các bit độc lập từng đôi)
+::: proposition prop:drnd-pairwise-bits (Các bit độc lập từng đôi) {lean="none: a finite but long computation of the joint laws"}
 Cho $b \ge 1$. Các $2^b - 1$ bit $Y_S$, với các tập khác rỗng $S \subseteq [b]$, độc lập từng đôi, và mỗi bit có phân phối đều trên $\{0, 1\}$. Không gian mẫu của chúng có $2^b$ điểm. Với $b \ge 2$, chúng không độc lập 3-bộ.
 :::
 
@@ -48,7 +51,7 @@ Với $k$ lớn hơn, các đa thức cho một không gian mẫu. Cho $p$ là m
 $$ f(x) = a_0 + a_1 x + \dots + a_{k-1} x^{k-1} , \qquad X_c = f(c) \quad \text{với } c \in \mathbb{F}_p . $$ {#eq:drnd-poly-space}
 Không gian mẫu là tập $p^k$ vectơ hệ số, với phân phối đều.
 
-::: theorem thm:drnd-polynomial-space (Không gian mẫu đa thức)
+::: theorem thm:drnd-polynomial-space (Không gian mẫu đa thức) {lean="none: needs interpolation over `𝔽_p` turned into independence; the proof is long"}
 Cho $p$ là một số nguyên tố và $1 \le k \le p$. Khi đó $p$ biến ngẫu nhiên $X_0, \dots, X_{p-1}$ của @eq:drnd-poly-space độc lập $k$-bộ, và mỗi biến có phân phối đều trên $\mathbb{F}_p$. Không gian mẫu của chúng có $p^k$ điểm.
 :::
 
@@ -97,7 +100,7 @@ Không gian của @thm:drnd-polynomial-space với $p = 5$ và $k = 2$: 25 đư�
 
 Chương 2 tìm một tập độc lập có ít nhất $n/(2d)$ đỉnh trong một đồ thị có bậc trung bình $d \ge 1$ (@thm:altr-independent). Chứng minh của nó chọn một tập đỉnh ngẫu nhiên và xóa một đầu mút của mỗi cạnh nằm trong tập đó. Chỉ các cặp đỉnh là quan trọng, nên tính độc lập từng đôi là đủ.
 
-::: proposition prop:drnd-independent-set (Tập độc lập nhờ tính độc lập từng đôi)
+::: proposition prop:drnd-independent-set (Tập độc lập nhờ tính độc lập từng đôi) {lean="none: rests on thm:drnd-polynomial-space and a search algorithm"}
 Cho $G$ là một đồ thị với $n \ge 1$ đỉnh, $m$ cạnh và bậc trung bình $d = 2m/n \ge 1$. Cho $p \ge n$ là một số nguyên tố. Một phép tìm kiếm trên $p^2$ điểm tìm được một tập độc lập của $G$ với hơn $n/(2d) - 1/8$ đỉnh, trong thời gian $O(p^2 (n + m))$.
 :::
 

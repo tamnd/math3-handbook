@@ -3,3 +3,5 @@
 'banana': 'chuối'
 'mango': 'xoài'
 'orange': 'cam'
+alt:
+  s3-bgr-opening: 'Một biểu đồ tranh có 4 hàng, bên trái mỗi hàng là tên một loại quả, tiếp theo là một hàng quả tròn vẽ giống nhau: táo 6, chuối 9, xoài 4 và cam 7. Các quả xoài được vẽ to hơn hẳn và cách xa nhau hơn các quả khác.'

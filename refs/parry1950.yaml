@@ -1,0 +1,11 @@
+key: parry1950
+type: article
+authors: [C. J. Parry]
+title: The p-adic generalisation of the Thue-Siegel theorem
+journal: Acta Mathematica
+volume: 83
+year: 1950
+pages: 1-100
+doi: 10.1007/BF02392633
+open: true
+note: Extends the theorem of Thue and Siegel to several absolute values of a number field. The finiteness of the solutions of the S-unit equation in a number field follows from it.

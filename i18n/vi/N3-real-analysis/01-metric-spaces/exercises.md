@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N3-real-analysis/01-metric-spaces/exercises.md
-source_hash: "3421a882"
+source_hash: "a3253f67"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Cho $1 < p < \infty$, và cho $q$ xác định bởi $\tfrac1p + \tfrac1q = 1$. 
 Gọi $\Omega$ là tập các dãy $x = (x_1, x_2, \dots)$ với mỗi $x_k$ bằng 0 hoặc 1. Với $x \ne y$, đặt $d(x, y) = 2^{-m}$, trong đó $m$ là chỉ số $k$ nhỏ nhất với $x_k \ne y_k$, và đặt $d(x, x) = 0$.
 
 1. Chứng minh rằng $d$ là một siêu mêtric trên $\Omega$, với $d(x, y) \le \tfrac12$.
-2. Chứng minh rằng hình cầu đóng $\overline{B}(x, 2^{-m})$ là tập các dãy trùng với $x$ ở $m$ số hạng đầu tiên. Chứng minh rằng nó là hợp của hai hình cầu đóng rời nhau bán kính $2^{-m-1}$, và vẽ các hình cầu dưới dạng một cây nhị phân, như trong @fig:ms-p-adic-tree.
+2. Cho $m \ge 1$. Chứng minh rằng hình cầu đóng $\overline{B}(x, 2^{-m})$ là tập các dãy trùng với $x$ ở $m - 1$ số hạng đầu tiên. Chứng minh rằng nó là hợp của hai hình cầu đóng rời nhau bán kính $2^{-m-1}$, và vẽ các hình cầu dưới dạng một cây nhị phân, như trong @fig:ms-p-adic-tree.
 3. Cho $f(x) = \sum_k 2x_k / 3^k$. Chứng minh rằng $3^{-m} \le |f(x) - f(y)| \le 3^{1-m}$ khi $d(x, y) = 2^{-m}$. Suy ra $f$ là đơn ánh.
 4. Chứng minh rằng mêtric cảm sinh của $\ell^\infty$ trên $\Omega$ là mêtric rời rạc.
 :::

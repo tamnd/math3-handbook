@@ -1,7 +1,7 @@
 ---
 title: Định lý Gauss cho một hình hộp và cho các khối sơ cấp
 source: content/N2-multivariable-calculus/15-stokes-gauss/04-sg-gauss-box.md
-source_hash: "03f05097"
+source_hash: "79945134"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,13 +51,16 @@ $$ E = \{ (x, y, z) : (x, y) \in D, \ \varphi(x, y) \le z \le \psi(x, y) \} , $$
 trong đó $D$ là một miền sơ cấp của mặt phẳng $xy$, và $\varphi \le \psi$ là các hàm liên tục trên $D$, thuộc lớp $C^1$ trên phần trong của $D$. Đối với các tọa độ $x$ và $y$, điều tương tự đúng với vai trò của các chữ cái được đổi chỗ. Ngoài ra, biên của $E$ gồm hữu hạn mảnh mặt chính quy.
 :::
 
+::: lean def:elementary-solid
+:::
+
 Các hình hộp, tứ diện, hình cầu và khối trụ là các khối sơ cấp. Với hình cầu bán kính $a$, miền $D$ là hình tròn bán kính $a$, và $\psi = -\varphi = \sqrt{a^2 - x^2 - y^2}$. Hàm này không có đạo hàm trên đường tròn $x^2 + y^2 = a^2$, và đó là lý do định nghĩa chỉ đòi hỏi đạo hàm bên trong $D$. Một khối nón không phải là khối sơ cấp, vì đỉnh của nó là một điểm bên trong $D$ mà tại đó $\varphi$ không có đạo hàm. Biên của một khối sơ cấp có ba phần, được vẽ trong @fig:sg-gauss-elementary. Đó là mặt trên, đồ thị của $\psi$; mặt dưới, đồ thị của $\varphi$; và thành bên, tập các điểm $(x, y, z)$ với $(x, y)$ trên $\partial D$ và $\varphi \le z \le \psi$. Thành bên thẳng đứng, và nó có thể rỗng.
 
 ::: figure fig:sg-gauss-elementary {fig=n2-gauss-elementary width=0.75}
 Một khối nằm giữa đồ thị của $\varphi$ ở dưới và đồ thị của $\psi$ ở trên, trên một hình tròn $D$ của mặt phẳng $xy$. Pháp tuyến hướng ra ngoài hướng lên ở mặt trên, hướng xuống ở mặt dưới, và hướng ngang ở thành bên thẳng đứng. Một đoạn thẳng đứng đi vào khối qua mặt dưới và đi ra qua mặt trên.
 :::
 
-::: theorem thm:gauss-elementary (Định lý Gauss cho một khối sơ cấp)
+::: theorem thm:gauss-elementary (Định lý Gauss cho một khối sơ cấp) {lean="none: chứng minh cần tích phân thông lượng trên các mặt cong của một khối sơ cấp, và chứng minh này dài"}
 Cho $E$ là một khối sơ cấp, và cho $\mathbf{F}$ là một trường vectơ thuộc lớp $C^1$ trên một tập mở chứa $E$. Khi đó
 $$ \iint_{\partial E} \mathbf{F} \cdot d\mathbf{S} = \iiint_E \operatorname{div} \mathbf{F} \, dV , $$ {#eq:sg-gauss}
 trong đó $\partial E$ có pháp tuyến hướng ra ngoài.

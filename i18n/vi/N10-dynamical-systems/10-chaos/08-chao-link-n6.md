@@ -14,8 +14,8 @@ lấy trên các phép phủ đếm được, và đặt $\mathcal{H}^s(X) = \li
 
 Một phép phủ bằng $N(\varepsilon)$ hình lập phương cạnh $\varepsilon$ là một trong các phép phủ trong cận dưới đúng, với các đường kính $\sqrt d \, \varepsilon$. Vậy $\mathcal{H}^s_\eta(X) \le N(\varepsilon) (\sqrt d\, \varepsilon)^s$, đại lượng này tiến tới $0$ khi $s > \dim_B X$, và
 $$ \dim_H X \le \dim_B X $$
-mỗi khi số chiều đếm hộp tồn tại. Bất đẳng thức có thể chặt. Một tập đếm được có $\mathcal{H}^s = 0$ với mọi $s > 0$, nên tập $\{ 0, 1, \frac12, \frac13, \ldots \}$ có số chiều Hausdorff $0$ và số chiều đếm hộp $\frac12$. Với tập hút của các phép đồng dạng có các ảnh rời nhau, như tập Cantor, hai số chiều trùng nhau: $\dim_H C = \log 2 / \log 3$. Chứng minh cận dưới cần một phân phối khối lượng trên $C$, mà N6 cung cấp.
+mỗi khi số chiều đếm hộp tồn tại. Bất đẳng thức có thể ngặt. Một tập đếm được có $\mathcal{H}^s = 0$ với mọi $s > 0$, nên tập $\{ 0, 1, \frac12, \frac13, \ldots \}$ có số chiều Hausdorff $0$ và số chiều đếm hộp $\frac12$. Với tập hút của các phép đồng dạng có các ảnh rời nhau, như tập Cantor, hai số chiều trùng nhau: $\dim_H C = \log 2 / \log 3$. Chứng minh cận dưới cần một phân phối khối lượng trên $C$, mà N6 cung cấp.
 
-Móng ngựa của Chương 9 là tích của hai tập Cantor, một tập theo hướng ổn định và một tập theo hướng không ổn định. Khi ánh xạ móng ngựa là affine trên hai dải của nó, mỗi tập được dựng từ hai mảnh với một tỉ số cố định, $r$ theo một hướng và $q$ theo hướng kia. Khi đó cả hai số chiều của tập bất biến đều bằng
+Móng ngựa của Chương 9 là tích của hai tập Cantor, một tập theo hướng ổn định và một tập theo hướng không ổn định. Khi ánh xạ móng ngựa là afin trên hai dải của nó, mỗi tập được dựng từ hai mảnh với một tỉ số cố định, $r$ theo một hướng và $q$ theo hướng kia. Khi đó cả hai số chiều của tập bất biến đều bằng
 $$ \frac{\log 2}{\log(1/r)} + \frac{\log 2}{\log(1/q)} , $$
-số này nhỏ hơn $2$ khi $r, q < \frac12$. Với một móng ngựa không affine, các tốc độ thay đổi từ điểm này sang điểm khác, và số chiều là nghiệm của một phương trình lấy trung bình của chúng, điều này cần các độ đo của N6.
+số này nhỏ hơn $2$ khi $r, q < \frac12$. Với một móng ngựa không afin, các tốc độ thay đổi từ điểm này sang điểm khác, và số chiều là nghiệm của một phương trình lấy trung bình của chúng, điều này cần các độ đo của N6.

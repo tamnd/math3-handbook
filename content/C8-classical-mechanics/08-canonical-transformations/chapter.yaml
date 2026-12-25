@@ -1,0 +1,5 @@
+title: Canonical transformations and Poisson brackets
+budget: 30
+concepts: [canonical-transformation, canonical-coordinates, poisson-bracket, poisson-theorem-integrals, cotangent-lift, symplectic-integrator, symplectic-euler-method, stormer-verlet-method]
+figures: [c8-cano-opening, c8-cano-linear, c8-cano-commutator, c8-cano-angular, c8-cano-cotangent-lift, c8-cano-darboux-planar, c8-cano-energy-error, c8-cano-verlet-phase, c8-cano-kepler-verlet, c8-cano-backward-error]
+sources: [poisson1809, jacobi1862, darboux1882, moser1965, verlet1967, arnold1989, marsdenratiu1999, josesaletan1998, landau1976, lee2013, hairer2006]

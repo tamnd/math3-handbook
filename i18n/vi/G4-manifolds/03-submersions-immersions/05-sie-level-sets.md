@@ -1,7 +1,7 @@
 ---
 title: Giá trị chính quy và tập mức
 source: content/G4-manifolds/03-submersions-immersions/05-sie-level-sets.md
-source_hash: "3552050c"
+source_hash: "ae03eb25"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,15 +14,21 @@ N2 đã chứng minh rằng một tập mức $\mathbf{G} = \mathbf{c}$ của m�
 Cho $F \colon M \to N$ là một ánh xạ trơn. Một điểm $p \in M$ là một **điểm tới hạn của ánh xạ trơn** $F$ khi $dF_p \colon T_pM \to T_{F(p)}N$ không là toàn ánh, và là một điểm chính quy của $F$ khi $dF_p$ là toàn ánh. Một điểm $c \in N$ là một **giá trị tới hạn của ánh xạ trơn** $F$ khi tập mức $F^{-1}(c)$ chứa một điểm tới hạn.
 :::
 
+::: lean def:sie-critical-point
+:::
+
 ::: definition def:sie-regular-value (Giá trị chính quy)
 Một điểm $c \in N$ là một **giá trị chính quy của ánh xạ trơn** $F \colon M \to N$ khi mỗi điểm của $F^{-1}(c)$ là một điểm chính quy của $F$. Tập mức $F^{-1}(c)$ của một giá trị chính quy là một **tập mức chính quy**.
+:::
+
+::: lean def:sie-regular-value
 :::
 
 Vậy $F$ là một phép ngập khi và chỉ khi mỗi điểm của $M$ là một điểm chính quy. Một điểm $c$ nằm ngoài ảnh $F(M)$ là một giá trị chính quy, vì điều kiện đặt lên $F^{-1}(c) = \varnothing$ không đòi hỏi gì. Nếu $\dim M < \dim N$ thì không có $dF_p$ nào là toàn ánh, nên mỗi điểm của $M$ là điểm tới hạn, và các giá trị chính quy là các điểm nằm ngoài $F(M)$. Với một hàm $f \colon M \to \mathbb{R}$, điểm $p$ là điểm tới hạn khi và chỉ khi $df_p = 0$, vì một ánh xạ tuyến tính vào $\mathbb{R}$ là toàn ánh trừ khi nó bằng không. Trên mặt xuyến của @ex:sie-torus-height, hàm độ cao có bốn điểm tới hạn, và các giá trị tới hạn của nó là $3, 1, -1, -3$.
 
 ## Định lý tập mức chính quy
 
-::: theorem thm:sie-regular-level-set (Tập mức chính quy)
+::: theorem thm:sie-regular-level-set (Tập mức chính quy) {lean="none: chứng minh cần định lý hàm ngược cho đa tạp, mà Mathlib không có"}
 Cho $F \colon M \to N$ là một ánh xạ trơn, với $m = \dim M$ và $n = \dim N$, và cho $c \in N$ là một giá trị chính quy của $F$ với $F^{-1}(c) \ne \varnothing$. Khi đó $S = F^{-1}(c)$ là một đa tạp con nhúng đóng của $M$ có số chiều $m - n$, và với mỗi $p \in S$
 $$ T_pS = \ker dF_p . $$ {#eq:sie-kernel}
 :::
@@ -57,8 +63,8 @@ Với $c \ne 0$, tập mức $g^{-1}(c)$ là một mặt nhúng, theo @thm:sie-r
 
 Cho $M(n, \mathbb{R})$ là không gian các ma trận thực cỡ $n \times n$, một không gian vectơ có số chiều $n^2$, và $\mathrm{Sym}(n)$ là không gian con các ma trận đối xứng, có số chiều $n(n+1)/2$. Nhóm trực giao $O(n)$ là tập các ma trận $A$ với $A^{\mathsf{T}} A = I$.
 
-::: proposition prop:sie-orthogonal-group (Nhóm trực giao)
-Nhóm trực giao $O(n)$ là một đa tạp con nhúng compact của $M(n, \mathbb{R})$ có số chiều $n(n-1)/2$. Không gian tiếp xúc của nó tại $I$ là không gian các ma trận phản xứng, $T_I O(n) = \{ B : B^{\mathsf{T}} = -B \}$.
+::: proposition prop:sie-orthogonal-group (Nhóm trực giao) {lean="none: chứng minh cần định lý tập mức chính quy, mà thư viện này chưa phát biểu"}
+Nhóm trực giao $O(n)$ là một đa tạp con nhúng compact của $M(n, \mathbb{R})$ có số chiều $n(n-1)/2$. Không gian tiếp xúc của nó tại $I$ là không gian các ma trận phản đối xứng, $T_I O(n) = \{ B : B^{\mathsf{T}} = -B \}$.
 :::
 
 ::: proof
@@ -67,27 +73,27 @@ $$ dF_A(B) = \frac{d}{dt}\Big|_{t=0} (A + tB)^{\mathsf{T}} (A + tB) = B^{\mathsf
 Cho $A \in O(n)$ và $C \in \mathrm{Sym}(n)$, và đặt $B = AC/2$. Khi đó $B^{\mathsf{T}} A + A^{\mathsf{T}} B = C^{\mathsf{T}} A^{\mathsf{T}} A/2 + A^{\mathsf{T}} A C/2 = C$. Vậy $dF_A$ là toàn ánh, và $I$ là một giá trị chính quy của $F$. Theo @thm:sie-regular-level-set, $O(n)$ là một đa tạp con nhúng đóng có số chiều $n^2 - n(n+1)/2 = n(n-1)/2$, và $T_I O(n) = \ker dF_I = \{ B : B^{\mathsf{T}} + B = 0 \}$. Các cột của $A \in O(n)$ là vectơ đơn vị, nên các phần tử của $A$ nằm trong $[-1, 1]$, và $O(n)$ bị chặn. Là tập đóng và bị chặn trong $\mathbb{R}^{n^2}$, nó compact.
 :::
 
-Với $n = 2$, số chiều bằng $1$. Các ma trận của $O(2)$ là các phép quay $\begin{pmatrix} \cos t & -\sin t \\ \sin t & \cos t \end{pmatrix}$ và các phép phản xạ $\begin{pmatrix} \cos t & \sin t \\ \sin t & -\cos t \end{pmatrix}$, tạo thành hai đường tròn. Vectơ tiếp xúc tại $I$ của đường cong các phép quay là $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, một ma trận phản xứng. @fig:sie-orthogonal vẽ chúng.
+Với $n = 2$, số chiều bằng $1$. Các ma trận của $O(2)$ là các phép quay $\begin{pmatrix} \cos t & -\sin t \\ \sin t & \cos t \end{pmatrix}$ và các phép phản xạ $\begin{pmatrix} \cos t & \sin t \\ \sin t & -\cos t \end{pmatrix}$, tạo thành hai đường tròn. Vectơ tiếp xúc tại $I$ của đường cong các phép quay là $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, một ma trận phản đối xứng. @fig:sie-orthogonal vẽ chúng.
 
 ::: figure fig:sie-orthogonal {fig=g4-sie-orthogonal width=1.0}
-Nhóm trực giao $O(2)$. (a) Ảnh của nó qua $A \mapsto (a_{11}, a_{21}, \det A)$: các phép quay tạo thành đường tròn ở độ cao $1$ và các phép phản xạ tạo thành đường tròn ở độ cao $-1$, cùng với ma trận đơn vị $I$ và vectơ tiếp xúc phản xứng của nó. (b) Một ma trận của $O(2)$ gồm một cột thứ nhất đơn vị $\mathbf{a}_1$ và, làm cột thứ hai, một trong hai vectơ đơn vị trực giao với cột đó.
+Nhóm trực giao $O(2)$. (a) Ảnh của nó qua $A \mapsto (a_{11}, a_{21}, \det A)$: các phép quay tạo thành đường tròn ở độ cao $1$ và các phép phản xạ tạo thành đường tròn ở độ cao $-1$, cùng với ma trận đơn vị $I$ và vectơ tiếp xúc phản đối xứng của nó. (b) Một ma trận của $O(2)$ gồm một cột thứ nhất đơn vị $\mathbf{a}_1$ và, làm cột thứ hai, một trong hai vectơ đơn vị trực giao với cột đó.
 :::
 
 Định thức của một ma trận trong $O(n)$ bằng $\pm 1$. Vậy nhóm trực giao đặc biệt $SO(n) = \{ A \in O(n) : \det A = 1 \}$ vừa mở vừa đóng trong $O(n)$, và nó là một đa tạp con nhúng của $M(n, \mathbb{R})$ có cùng số chiều, với cùng không gian tiếp xúc tại $I$.
 
-::: proposition prop:sie-so3 (Hai cấu trúc trên nhóm các phép quay trùng nhau)
+::: proposition prop:sie-so3 (Hai cấu trúc trên nhóm các phép quay trùng nhau) {lean="none: phát biểu dùng tập bản đồ Cayley của nhóm các phép quay, mà thư viện này chưa định nghĩa"}
 Cấu trúc trơn của $SO(3)$ cho bởi các bản đồ Cayley của @thm:smf-so3 là cấu trúc của một đa tạp con nhúng của $M(3, \mathbb{R}) = \mathbb{R}^9$. Vậy nó trùng với cấu trúc từ @prop:sie-orthogonal-group, có số chiều $3$.
 :::
 
 ::: proof
-Ánh xạ ngược của bản đồ Cayley, $\mathbf{w} \mapsto (I - \hat{\mathbf{w}})(I + \hat{\mathbf{w}})^{-1}$, trơn khi xem là ánh xạ vào $\mathbb{R}^9$. Bản thân bản đồ, $A \mapsto (I - A)(I + A)^{-1}$ hợp với ánh xạ từ các ma trận phản xứng vào $\mathbb{R}^3$, là thu hẹp của một ánh xạ trơn trên tập mở $\{ \det(I + A) \ne 0 \}$ của $M(3, \mathbb{R})$. Điều tương tự đúng cho các bản đồ $c_B(A) = c(B^{-1}A)$. Vậy các bản đồ Cayley thỏa mãn các điều kiện của @prop:tgt-level-set, và $d\iota_A$ là đơn ánh tại mỗi $A$. Tôpô của Chương 1 là tôpô không gian con, nên phép bao hàm là một phép nhúng trơn. Theo tính duy nhất trong @thm:sie-slice-chart, hai cấu trúc bằng nhau.
+Ánh xạ ngược của bản đồ Cayley, $\mathbf{w} \mapsto (I - \hat{\mathbf{w}})(I + \hat{\mathbf{w}})^{-1}$, trơn khi xem là ánh xạ vào $\mathbb{R}^9$. Bản thân bản đồ, $A \mapsto (I - A)(I + A)^{-1}$ hợp với ánh xạ từ các ma trận phản đối xứng vào $\mathbb{R}^3$, là thu hẹp của một ánh xạ trơn trên tập mở $\{ \det(I + A) \ne 0 \}$ của $M(3, \mathbb{R})$. Điều tương tự đúng cho các bản đồ $c_B(A) = c(B^{-1}A)$. Vậy các bản đồ Cayley thỏa mãn các điều kiện của @prop:tgt-level-set, và $d\iota_A$ là đơn ánh tại mỗi $A$. Tôpô của Chương 1 là tôpô con, nên phép bao hàm là một phép nhúng trơn. Theo tính duy nhất trong @thm:sie-slice-chart, hai cấu trúc bằng nhau.
 :::
 
 Nhóm tuyến tính đặc biệt $SL(n, \mathbb{R}) = \{ A : \det A = 1 \}$ là một tập mức chính quy khác. Hàm $\det$ thuần nhất bậc $n$, nên $\det\big( (1 + t)A \big) = (1 + t)^n \det A$, và $d\det_A(A) = n \det A$. Khi $\det A = 1$ giá trị này bằng $n \ne 0$, nên $d\det_A$ là toàn ánh lên $\mathbb{R}$. Vậy $SL(n, \mathbb{R})$ là một đa tạp con nhúng đóng có số chiều $n^2 - 1$. Khai triển $\det(I + tB) = 1 + t \operatorname{tr} B + O(t^2)$ cho $d\det_I(B) = \operatorname{tr} B$, nên $T_I SL(n, \mathbb{R})$ là không gian các ma trận có vết bằng $0$.
 
 Cách làm này cũng dùng được cho nhóm bảo toàn dạng $x^2 + y^2 - z^2$ của mặt nón ở trên. Cho $J = \operatorname{diag}(1, 1, -1)$ và $O(2, 1) = \{ A \in M(3, \mathbb{R}) : A^{\mathsf{T}} J A = J \}$.
 
-::: proposition prop:sie-lorentz (Một nhóm của mặt nón)
+::: proposition prop:sie-lorentz (Một nhóm của mặt nón) {lean="none: chứng minh cần định lý tập mức chính quy, mà thư viện này chưa phát biểu"}
 Nhóm $O(2, 1)$ là một đa tạp con nhúng đóng của $M(3, \mathbb{R})$ có số chiều $3$, và nó không compact. Tập $O^+(2, 1)$ gồm các ma trận của nó có $a_{33} \ge 1$ vừa mở vừa đóng trong $O(2, 1)$.
 :::
 

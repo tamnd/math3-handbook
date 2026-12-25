@@ -1,7 +1,7 @@
 ---
 title: Thuật toán bông hoa của Edmonds
 source: content/D3-graph-theory/02-general-matchings/06-gmat-blossom.md
-source_hash: "90c4e9b2"
+source_hash: "8563f8aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Phép tìm kiếm phát triển các cây từ mọi đỉnh tự do cùng một
 
 ::: definition def:gmat-alternating-tree (Rừng xen kẽ)
 Cho $M$ là một cặp ghép của $G$. Một **rừng xen kẽ** đối với $M$ là một rừng $F$ trong $G$ có các tính chất sau. Mỗi cây của $F$ chứa đúng một đỉnh tự do, là gốc của nó. Một đỉnh ở khoảng cách chẵn tới gốc của nó là chẵn, và một đỉnh ở khoảng cách lẻ là lẻ. Mỗi đỉnh lẻ có đúng hai đỉnh kề trong $F$: đỉnh cha của nó, và bạn cặp của nó trong $M$ là con duy nhất của nó. Một cây của $F$ là một **cây xen kẽ**.
+:::
+
+::: lean def:gmat-alternating-tree
 :::
 
 Trong một cây xen kẽ, đường đi từ gốc tới một đỉnh bất kỳ là xen kẽ. Nó bắt đầu bằng một cạnh nằm ngoài $M$, và nó tới mỗi đỉnh chẵn khác gốc bằng một cạnh của $M$. @fig:gmat-alternating-tree cho thấy một rừng có hai cây.
@@ -46,7 +49,7 @@ Trong trường hợp cuối ở trên, chu trình lẻ là một bông hoa có 
 Phép tìm kiếm từ các đỉnh tự do $r$ và $f$ với $M = \{ub, c_1 c_2, c_3 c_4, hg\}$. Cây của $r$ có các đỉnh lẻ $u$, $c_1$ và $c_4$ và các đỉnh chẵn $b$, $c_2$ và $c_3$. Cạnh $c_2 c_3$ khép lại bông hoa được tô bóng, có đế $b$ và cuống $r\,u\,b$.
 :::
 
-::: theorem thm:gmat-shrinking (Bổ đề co)
+::: theorem thm:gmat-shrinking (Bổ đề co) {lean="none: needs the contraction of a blossom and alternating paths; the proof is long"}
 Cho $B$ là một bông hoa đối với $M$ có đế $b$ tự do, hoặc được nối với một đỉnh tự do bằng một đường đi xen kẽ có độ dài chẵn chỉ gặp $B$ tại $b$. Khi đó $M$ là một cặp ghép cực đại của $G$ khi và chỉ khi $M/B$ là một cặp ghép cực đại của $G/B$.
 :::
 
@@ -103,7 +106,7 @@ for len(s.queue) > 0 {
 
 Hàm `shrink` tìm đế như là đế chung đầu tiên trên các đường đi từ $u$ và $v$ tới gốc. Nó ghi lại các con trỏ cha quanh chu trình, để về sau `flip` có thể nâng một đường tăng qua bông hoa. Trong @fig:gmat-blossom, lúc đầu hàng đợi chứa $r$ và $f$. Đỉnh $b$ làm $c_1$ và $c_4$ thành lẻ, rồi $c_2$ tìm thấy đỉnh chẵn $c_3$ trong chính cây của nó. Sau phép co, $c_1$ là chẵn, và cạnh của nó tới đỉnh chẵn $h$ của cây của $f$ cho đường đi của @fig:gmat-shrink.
 
-::: theorem thm:gmat-blossom-correct (Thuật toán bông hoa là đúng)
+::: theorem thm:gmat-blossom-correct (Thuật toán bông hoa là đúng) {lean="none: a statement about the blossom algorithm, and Mathlib has no model of it"}
 @alg:gmat-blossom trả về một cặp ghép cực đại $M$. Tập $A$ các đỉnh lẻ của rừng cuối cùng của nó là một rào chắn.
 :::
 

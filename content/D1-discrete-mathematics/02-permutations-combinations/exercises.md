@@ -105,6 +105,9 @@ In Lean with Mathlib, `α ↪ β` is the type of injective functions from `α` t
 2. State @thm:count-injections for `Fin k ↪ Fin n` and prove it.
 :::
 
+::: lean exr:sel-injections-lean
+:::
+
 ::: exercise exr:sel-burnside {level=4 source=burnside1897}
 Fix $n \ge 1$ and $k \ge 1$, and let $X$ be the set of words of length $n$ over $k$ colours, with places numbered $0, \dots, n - 1$. For $0 \le r < n$, the turn $t_r$ sends the word $w$ to the word whose letter at place $i + r$ (mod $n$) is $w_i$. A necklace is a class of words under turns, as in Section 5. Let $\operatorname{fix}(r)$ be the number of words with $t_r(w) = w$, and $\operatorname{st}(w)$ the number of $r$ with $t_r(w) = w$.
 

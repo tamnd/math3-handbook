@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N3-real-analysis/04-compactness/summary.md
-source_hash: "3ba6016f"
+source_hash: "67756810"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $N(A, \varepsilon)$ | số phủ, cỡ nhỏ nhất của một ε-lưới của A với các điểm thuộc A | @sec:cpt-totally-bounded |
-| $H$ | khối lập phương Hilbert, các dãy x với 0 ≤ x_n ≤ 1/n, với mêtric của ℓ^2 | @sec:cpt-heine-borel |
+| $N(A, \varepsilon)$ | số phủ, cỡ nhỏ nhất của một $\varepsilon$-lưới của $A$ với các điểm thuộc $A$ | @sec:cpt-totally-bounded |
+| $H$ | khối lập phương Hilbert, các dãy $x$ với $0 \le x_n \le 1/n$, với mêtric của $\ell^2$ | @sec:cpt-heine-borel |
 | $C$ | tập Cantor, các điểm của [0, 1] có chữ số tam phân 0 và 2 | @sec:cpt-cantor-set |

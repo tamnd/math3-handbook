@@ -1,7 +1,7 @@
 ---
 title: Chứng minh là phép dựng
 source: content/F7-type-theory/03-curry-howard/01-cuho-bhk.md
-source_hash: "139ad47c"
+source_hash: "bd76a65f"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,10 @@ Trong logic cổ điển một công thức là đúng hoặc sai, và một ch�
 Một chứng minh của một công thức nguyên tử được để ngỏ; nó phụ thuộc vào điều mà nguyên tử nói. Vì $\neg A$ là $A \to \bot$, một chứng minh của $\neg A$ là một phương pháp biến mỗi chứng minh của $A$ thành một chứng minh của $\bot$, và vì thế chỉ ra rằng $A$ không có chứng minh.
 :::
 
-Từ “phương pháp” trong mệnh đề 3 không được làm cho chính xác, nên định nghĩa là một chỉ dẫn chứ không phải một định nghĩa toán học thuộc loại mà F2 cho đối với chân lý. Phần còn lại của chương làm cho nó chính xác theo một cách. Một phương pháp là một hạng thức λ có kiểu, và một chứng minh của $A \wedge B$ là một cặp $\langle M, N \rangle$. Một chứng minh của $A \vee B$ là một hạng thức $\operatorname{inl}_B M$ hoặc $\operatorname{inr}_A N$ mang thông tin cho biết vế nào đúng. Các hạng thức này được định nghĩa trong @sec:cuho-correspondence.
+::: lean def:cuho-bhk
+:::
+
+Từ “phương pháp” trong mục 3 không được làm cho chính xác, nên định nghĩa là một chỉ dẫn chứ không phải một định nghĩa toán học thuộc loại mà F2 cho đối với chân lý. Phần còn lại của chương làm cho nó chính xác theo một cách. Một phương pháp là một hạng thức λ có kiểu, và một chứng minh của $A \wedge B$ là một cặp $\langle M, N \rangle$. Một chứng minh của $A \vee B$ là một hạng thức $\operatorname{inl}_B M$ hoặc $\operatorname{inr}_A N$ mang thông tin cho biết vế nào đúng. Các hạng thức này được định nghĩa trong @sec:cuho-correspondence.
 
 ## Một vài công thức theo cách đọc này
 

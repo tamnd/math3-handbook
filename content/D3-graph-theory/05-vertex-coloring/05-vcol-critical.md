@@ -31,9 +31,12 @@ Every $k$-critical graph $G$ has $\delta(G) \ge k - 1$.
 Suppose that a vertex $v$ has degree at most $k - 2$. The graph $G - v$ is a proper subgraph, so it has a proper coloring with $k - 1$ colors. The neighbours of $v$ use at most $k - 2$ of these colors, so one color is free for $v$. This colors $G$ with $k - 1$ colors, which is impossible.
 :::
 
+::: lean thm:vcol-critical-degree
+:::
+
 A set $S$ of vertices [separates]{.idx} a connected graph $G$ if $G - S$ is not connected. A [separating clique]{.idx} is a separating set that is a clique. A cut vertex is a separating clique of size 1.
 
-::: proposition prop:vcol-critical-no-cut (No separating clique)
+::: proposition prop:vcol-critical-no-cut (No separating clique) {lean="none: Mathlib has no critical graphs; to glue colorings over a clique is long"}
 A $k$-critical graph has no separating clique. In particular, a $k$-critical graph with $k \ge 3$ is 2-connected.
 :::
 
@@ -47,7 +50,7 @@ For the second claim, a cut vertex is a separating clique of size 1.
 
 A $k$-critical graph is also hard to cut by edges [@dirac1952b]. The proof joins two colorings across a cut, and Kőnig's theorem matches their colors.
 
-::: theorem thm:vcol-dirac-edge-connected (Dirac's theorem on edge connectivity)
+::: theorem thm:vcol-dirac-edge-connected (Dirac's theorem on edge connectivity) {lean="none: needs critical graphs and edge cuts; the proof is long"}
 Every $k$-critical graph with $k \ge 2$ is $(k - 1)$-edge-connected.
 :::
 
@@ -67,7 +70,7 @@ The bound is exact for $K_k$, which is $(k - 1)$-edge-connected and not $k$-edge
 
 We state two more theorems without proof. The first is about the vertices of the least degree $k - 1$. A [Gallai tree]{.idx} is a connected graph in which every block is a complete graph or an odd cycle.
 
-::: theorem thm:vcol-gallai-low (Gallai's theorem on the low vertices)
+::: theorem thm:vcol-gallai-low (Gallai's theorem on the low vertices) {lean="none: needs Gallai trees and list coloring; the proof is long"}
 Let $G$ be $k$-critical with $k \ge 4$, and let $L$ be the set of the vertices of degree $k - 1$. Then every component of $G[L]$ is a Gallai tree.
 :::
 
@@ -79,7 +82,7 @@ The second theorem builds all graphs with $\chi \ge k$. Let $G_1$ and $G_2$ be d
 The Hajós join of two copies of $K_4$. (a) The copies share the vertex $x$, and the dashed edges $x y_1$ and $x y_2$ are removed. (b) The new edge $y_1 y_2$ completes the join. The result is the Moser spindle, with 7 vertices and 11 edges. It is 4-critical.
 :::
 
-::: proposition prop:vcol-hajos-join (The join keeps $k$ colors)
+::: proposition prop:vcol-hajos-join (The join keeps $k$ colors) {lean="none: Mathlib has no Hajós join; the proof is long"}
 If $\chi(G_1) \ge k$ and $\chi(G_2) \ge k$, then their Hajós join $G$ has $\chi(G) \ge k$.
 :::
 
@@ -87,7 +90,7 @@ If $\chi(G_1) \ge k$ and $\chi(G_2) \ge k$, then their Hajós join $G$ has $\chi
 Suppose that $G$ has a proper coloring $c$ with $k - 1$ colors, and let $x$ be the merged vertex. The restriction of $c$ to the part that comes from $G_1$ is a proper coloring of $G_1 - x_1 y_1$. If $c(x) \ne c(y_1)$, it would be a proper coloring of $G_1$ with $k - 1$ colors. So $c(x) = c(y_1)$. In the same way, $c(x) = c(y_2)$. Then $c(y_1) = c(y_2)$, but $y_1 y_2$ is an edge.
 :::
 
-::: theorem thm:vcol-hajos (Hajós's theorem)
+::: theorem thm:vcol-hajos (Hajós's theorem) {lean="none: Hajós's theorem is not in Mathlib; the proof is long"}
 A graph has chromatic number at least $k$ if and only if it contains a subgraph that can be built from copies of $K_k$ by Hajós joins and by merging two nonadjacent vertices into one.
 :::
 

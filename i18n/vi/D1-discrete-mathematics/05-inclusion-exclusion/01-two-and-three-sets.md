@@ -1,7 +1,7 @@
 ---
 title: Hai tập và ba tập
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/01-two-and-three-sets.md
-source_hash: "dd2a7917"
+source_hash: "59042c1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ \lvert A \cup B \cup C \rvert = \lvert A \rvert + \lvert B \rvert + \lvert C 
 Áp dụng @eq:ie-two cho hai tập $A \cup B$ và $C$:
 $$ \lvert A \cup B \cup C \rvert = \lvert A \cup B \rvert + \lvert C \rvert - \lvert (A \cup B) \cap C \rvert . $$
 Theo @eq:ie-two, số hạng thứ nhất bằng $\lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert$. Giao $(A \cup B) \cap C$ là hợp của $A \cap C$ và $B \cap C$, và giao của hai tập này là $A \cap B \cap C$. Vậy @eq:ie-two cho $\lvert (A \cup B) \cap C \rvert = \lvert A \cap C \rvert + \lvert B \cap C \rvert - \lvert A \cap B \cap C \rvert$. Ghép hai kết quả lại.
+:::
+
+::: lean prop:ie-three-sets
 :::
 
 Chứng minh thứ hai xét các miền của hình vẽ, như ở @fig:ie-venn-three. Mỗi phần tử của $A \cup B \cup C$ nằm trong đúng một trong bảy miền, và vế phải của @eq:ie-three đếm các phần tử của mỗi miền đúng một lần.

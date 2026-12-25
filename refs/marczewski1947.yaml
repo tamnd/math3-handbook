@@ -1,0 +1,11 @@
+key: marczewski1947
+type: article
+authors: [Edward Marczewski]
+title: Séparabilité et multiplication cartésienne des espaces topologiques
+journal: Fundamenta Mathematicae
+volume: 34
+year: 1947
+pages: 127-143
+doi: 10.4064/fm-34-1-127-143
+open: true
+note: In French. Proves that Knaster's property (K) is preserved by products of topological spaces, and asks the same question for the countable chain condition.

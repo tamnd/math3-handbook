@@ -1,7 +1,7 @@
 ---
 title: "Bài toán hoàn thiện"
 source: content/C5-data-analysis/12-matrix-completion/04-mcp-problem.md
-source_hash: "22ae6c04"
+source_hash: "68c7bb5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này phát biểu bài toán, chỉ ra rằng hạng thấp là chưa đ�
 
 ::: definition def:mcp-sampling (Toán tử lấy mẫu)
 Cho $\Omega \subseteq \{1, \dots, m\} \times \{1, \dots, n\}$ là một tập các vị trí. **Toán tử lấy mẫu** $P_\Omega$ giữ các phần tử trong $\Omega$ và đặt các phần tử còn lại bằng không: $P_\Omega(A)_{ij} = A_{ij}$ với $(i, j) \in \Omega$ và bằng $0$ trong trường hợp còn lại. Phần bù của nó là $P_{\Omega^\perp} = I - P_\Omega$. Trong mô hình Bernoulli mỗi vị trí nằm trong $\Omega$ một cách độc lập với xác suất $q$.
+:::
+
+::: lean def:mcp-sampling
 :::
 
 $P_\Omega$ là phép chiếu trực giao của $\mathbb{R}^{m \times n}$ lên các ma trận triệt tiêu bên ngoài $\Omega$: $P_\Omega^2 = P_\Omega$ và $\langle P_\Omega(A), B \rangle = \langle A, P_\Omega(B) \rangle$. Các mặt nạ của @sec:mcp-opening tuân theo mô hình Bernoulli với $q = f$.
@@ -26,6 +29,9 @@ Cho $\Omega$ tuân theo mô hình Bernoulli với $q < 1$ trong $\mathbb{R}^{m \
 
 1. Với $M = e_1 e_1^{\mathsf T}$, với xác suất $1 - q$ ta có $P_\Omega(M) = P_\Omega(0)$. Trên biến cố này không có quy tắc nào ánh xạ các mẫu thành một ma trận mà trả về cả $M$ cho $M$ lẫn $0$ cho $0$.
 2. Nếu $\Omega$ không có vị trí nào trong hàng $i$ và hàng $i$ của $M$ khác không, thì ma trận $M'$ nhân đôi hàng $i$ của $M$ thỏa mãn $M' \ne M$, $\operatorname{rank} M' = \operatorname{rank} M$ và $P_\Omega(M') = P_\Omega(M)$. Hàng $i$ rỗng với xác suất $(1 - q)^n$.
+:::
+
+::: lean prop:mcp-unrecoverable
 :::
 
 Chứng minh là @exr:mcp-unrecoverable. Phần 1 nói rằng một ma trận có khối lượng tập trung ở một vài phần tử cần gần như mọi phần tử. Phần 2 nói rằng mỗi hàng và mỗi cột phải chứa một mẫu. Theo cận hợp, mọi $m$ hàng đều chứa một mẫu với xác suất ít nhất $1 - m (1 - q)^n \ge 1 - m e^{-q n}$, và điều này đòi hỏi $q n$ cỡ $\log m$. Vậy cần khoảng $n \log n$ mẫu ngay cả với hạng một, như trong bài toán người sưu tầm phiếu.
@@ -46,13 +52,16 @@ $$ \mu(\mathcal{U}) = \frac{n}{r} \max_{1 \le i \le n} \lVert P_{\mathcal U} e_i
 Nó thỏa mãn $1 \le \mu(\mathcal{U}) \le n / r$. Một không gian con có độ kết hợp nhỏ được gọi là **phi kết hợp**, và độ kết hợp nhỏ của không gian hàng và không gian cột của một ma trận được gọi là **tính phi kết hợp**.
 :::
 
+::: lean def:mcp-incoherence
+:::
+
 Các cận này đúng vì $\sum_i \lVert P_{\mathcal U} e_i \rVert^2 = \operatorname{tr} P_{\mathcal U} = r$, nên số hạng lớn nhất ít nhất bằng $r / n$, và $\lVert P_{\mathcal U} e_i \rVert \le 1$. Bao tuyến tính của $e_1$ có độ kết hợp lớn nhất $n$. Bao tuyến tính của $(1, \dots, 1)$, chứa các cột của $x y^{\mathsf T}$, có độ kết hợp nhỏ nhất 1.
 
 ## Định lý khôi phục
 
 Định lý tiếp theo là dạng do Recht đưa ra cho kết quả của Candès và Recht. Ta phát biểu nó mà không chứng minh. Trong định lý, $M$ có SVD rút gọn $U \Sigma V^{\mathsf T}$, và $\lVert A \rVert_\infty$ là $|A_{ij}|$ lớn nhất.
 
-::: theorem thm:mcp-recovery (Khôi phục chính xác)
+::: theorem thm:mcp-recovery (Khôi phục chính xác) {lean="none: chứng minh dùng bất đẳng thức Bernstein phi giao hoán và lược đồ golfing, và Mathlib không có các bất đẳng thức tập trung cho ma trận ngẫu nhiên"}
 Cho $M \in \mathbb{R}^{n_1 \times n_2}$ có hạng $r$, với $n_1 \le n_2$. Giả sử không gian cột và không gian hàng của nó có độ kết hợp không quá $\mu_0$, và $\lVert U V^{\mathsf T} \rVert_\infty \le \mu_1 \sqrt{r / (n_1 n_2)}$. Cho $\Omega$ chứa $m$ vị trí được chọn ngẫu nhiên đều. Nếu, với một $\beta > 1$ nào đó,
 $$ m \ge 32 \max(\mu_1^2, \mu_0) \, r (n_1 + n_2) \, \beta \log^2 (2 n_2) , $$
 thì $M$ là nghiệm duy nhất của @eq:mcp-nuclear-min với xác suất ít nhất $1 - 6 \log(n_2) (n_1 + n_2)^{2 - 2\beta} - n_2^{2 - 2\sqrt\beta}$ [@recht2011].

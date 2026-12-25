@@ -1,7 +1,7 @@
 ---
 title: "Một bảng các biến đổi"
 source: content/N8-fourier-analysis/05-fourier-transform/07-ftr-table.md
-source_hash: "0f4d5f63"
+source_hash: "9096e914"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ e^{-|x|} = \int_{-\infty}^{\infty} \frac{2}{1 + 4\pi^2 \xi^2} \, e^{2\pi i x 
 
 Hàm hộp $\chi = \mathbf{1}_{[-1/2, 1/2]}$ thì khác. Biến đổi $\frac{\sin \pi \xi}{\pi \xi}$ của nó không khả tích, và cũng không thể khả tích: nếu không, theo phần 2 của @thm:ftr-inversion, $\chi$ sẽ bằng một hàm liên tục hầu khắp nơi. Tích phân nghịch đảo vẫn hội tụ dưới dạng một tích phân suy rộng. Ta cho $\chi$ giá trị $\frac12$ tại $\pm \frac12$.
 
-::: proposition prop:ftr-dirichlet-integral (Nghịch đảo cho hàm hộp)
+::: proposition prop:ftr-dirichlet-integral (Nghịch đảo cho hàm hộp) {lean="none: an improper integral of the sinc function against a wave; Mathlib has no such limit"}
 Với mọi $x$ thực,
 $$ \lim_{R \to \infty} \int_{-R}^{R} \frac{\sin \pi \xi}{\pi \xi} \, e^{2\pi i x \xi} \, d\xi = \begin{cases} 1 , & |x| < \frac12 , \\ \frac12 , & |x| = \frac12 , \\ 0 , & |x| > \frac12 . \end{cases} $$
 :::

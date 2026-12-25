@@ -14,6 +14,9 @@ $$
 If one exists, write $A \le_p B$.
 :::
 
+::: lean def:npc-reduction
+:::
+
 @fig:npc-reduction draws the definition. To prove that $f$ is a reduction, three things must be shown: $f$ takes polynomial time; a yes instance goes to a yes instance; and a no instance goes to a no instance. The last is often shown in the contrapositive form: if $f(x) \in B$, then $x \in A$. The reduction does not need to know whether $x \in A$. It only builds $f(x)$.
 
 ::: figure fig:npc-reduction {fig=d12-npc-reduction width=0.85}
@@ -22,7 +25,7 @@ A reduction $f$ from $A$ to $B$. It sends each yes instance of $A$ to a yes inst
 
 $A \le_p B$ says that $A$ is not harder than $B$, up to a polynomial. The two rules below make this exact.
 
-::: theorem thm:npc-reduction-transitive (Reductions compose)
+::: theorem thm:npc-reduction-transitive (Reductions compose) {lean="none: the proof composes two machines, and Mathlib has no composition of machines with several stacks"}
 If $A \le_p B$ and $B \le_p C$, then $A \le_p C$.
 :::
 
@@ -30,7 +33,7 @@ If $A \le_p B$ and $B \le_p C$, then $A \le_p C$.
 Let $f$ and $g$ be the reductions, computed in at most $p(n)$ and $q(n)$ steps on inputs of length $n$, with polynomials $p$ and $q$ with nonnegative coefficients. A machine writes at most one symbol in each step, so $|f(x)| \le |x| + p(|x|)$. Compute $g(f(x))$ by running the first machine and then the second. This takes at most $p(n) + q(n + p(n))$ steps, a polynomial in $n = |x|$. And $x \in A \iff f(x) \in B \iff g(f(x)) \in C$.
 :::
 
-::: proposition prop:npc-p-closed (P and NP are closed under reductions)
+::: proposition prop:npc-p-closed (P and NP are closed under reductions) {lean="none: the proof composes two machines, and Mathlib has no composition of machines with several stacks"}
 Let $A \le_p B$. If $B \in \mathrm{P}$, then $A \in \mathrm{P}$. If $B \in \mathrm{NP}$, then $A \in \mathrm{NP}$.
 :::
 
@@ -50,6 +53,9 @@ The map $(G, k) \mapsto (\overline G, k)$ is a polynomial-time reduction from IN
 
 ::: proof
 $G$ has an independent set of $k$ vertices if and only if $\overline G$ has a clique of $k$ vertices, by the remark above. The complement of the complement is $G$, so the same holds with the roles exchanged. Flipping the entries of the adjacency matrix off the diagonal takes $O(n^2)$ steps.
+:::
+
+::: lean prop:npc-independent-clique
 :::
 
 @fig:npc-complement shows an example. The Go function is one line.
@@ -72,13 +78,16 @@ A set $S$ of vertices of $G$ is independent if and only if $V \setminus S$ is a 
 $S$ is independent if and only if no edge has both ends in $S$, that is, every edge has an end in $V \setminus S$. So $G$ has an independent set of $k$ vertices if and only if it has a vertex cover of $n - k$ vertices. A cover of fewer vertices can be made larger by adding vertices, so "at most $n - k$" gives the same answer. The map computes $n - k$ and copies $G$.
 :::
 
+::: lean prop:npc-cover-independent
+:::
+
 The tests check both propositions on all graphs with at most 6 vertices, by a search through all subsets.
 
 ## Hamiltonian paths and cycles
 
 A Hamiltonian path of $G$ is a path that passes through every vertex once. Let HAM-PATH be the set of the graphs that have one. A path is a cycle without its closing edge, so a new vertex can close it.
 
-::: proposition prop:npc-path-cycle (Hamiltonian path and cycle)
+::: proposition prop:npc-path-cycle (Hamiltonian path and cycle) {lean="none: the proof turns a Hamiltonian path into a cycle through the new vertex and back, and it is long"}
 For a graph $G$ with $n \ge 2$ vertices, let $G^+$ be $G$ with a new vertex $z$ joined to all vertices of $G$. Then $G$ has a Hamiltonian path if and only if $G^+$ has a Hamiltonian cycle. So HAM-PATH $\le_p$ HAM-CYCLE.
 :::
 

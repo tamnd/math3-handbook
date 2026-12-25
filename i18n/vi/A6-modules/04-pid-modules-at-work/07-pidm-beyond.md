@@ -1,7 +1,7 @@
 ---
 title: Vượt ra ngoài miền iđêan chính
 source: content/A6-modules/04-pid-modules-at-work/07-pidm-beyond.md
-source_hash: "fe76153a"
+source_hash: "b9f948aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 Cho $k$ là một trường, $R = k[x, y]$ và $\mathfrak{m} = (x, y)$, iđêan gồm các đa thức có hệ số tự do bằng $0$. Nó là một môđun con hữu hạn sinh của môđun tự do $R$, và nó không có xoắn. Trên một miền iđêan chính, một môđun như vậy là tự do (@thm:snf-submodule-free). Trên $R$ thì không.
 
-::: proposition prop:pidm-xy-not-free (Iđêan $(x, y)$)
+::: proposition prop:pidm-xy-not-free (Iđêan $(x, y)$) {lean="none: thư viện này chưa phát biểu rằng iđêan không phân tích được và không tự do"}
 Cho $R = k[x, y]$ và $\mathfrak{m} = (x, y)$.
 
 1. Hai phần tử bất kỳ của $\mathfrak{m}$ đều phụ thuộc tuyến tính trên $R$, và $\mathfrak{m}$ không tự do.
@@ -30,7 +30,7 @@ Cho $R = k[x, y]$ và $\mathfrak{m} = (x, y)$.
 3. Theo phần 2, một tổng trực tiếp các môđun cyclic bằng $\mathfrak{m}$ chỉ có một hạng tử khác không, nên $\mathfrak{m}$ sẽ là cyclic, $\mathfrak{m} = Rc$. Phần 1 đã chỉ ra rằng điều này không xảy ra.
 :::
 
-Chứng minh chỉ dùng việc $R$ là một miền nguyên và iđêan không phải là iđêan chính. Vậy mọi iđêan không chính của một miền nguyên đều không phân tích được và không tự do. Iđêan $I = (2, 1 + \sqrt{-5})$ của $\mathbb{Z}[\sqrt{-5}]$ là một ví dụ, và @thm:proj-ideal-not-free đã chỉ ra rằng nó xạ ảnh. Iđêan $\mathfrak{m}$ thậm chí không xạ ảnh (@exr:proj-not-projective-m).
+Chứng minh chỉ dùng việc $R$ là một miền nguyên và iđêan không phải là iđêan chính. Vậy mọi iđêan không chính của một miền nguyên đều không phân tích được và không tự do. Iđêan $I = (2, 1 + \sqrt{-5})$ của $\mathbb{Z}[\sqrt{-5}]$ là một ví dụ, và @thm:proj-ideal-not-free đã chỉ ra rằng nó xạ ảnh. Iđêan $\mathfrak{m}$ thậm chí không xạ ảnh (@exr:proj-not-projective-m). @fig:pidm-xy cho thấy vì sao hai phần tử sinh $x$ và $y$ của $\mathfrak{m}$ không lập thành một cơ sở.
 
 ::: figure fig:pidm-xy {fig=a6-pidm-xy width=0.8}
 Các đơn thức $x^iy^j$ với $i, j \leq 4$, vẽ thành các điểm. Iđêan $(x, y)$ chứa tất cả chúng trừ $1$. Các bội của $x$ lấp đầy các cột $i \geq 1$, các bội của $y$ lấp đầy các hàng $j \geq 1$, và hai vùng chồng lên nhau ở các bội của $xy$. Phần chồng lên nhau này chính là quan hệ $y \cdot x - x \cdot y = 0$, và nó là lý do hai phần tử sinh không lập thành một cơ sở.
@@ -42,7 +42,7 @@ Trên $\mathbb{Z}$, giả thiết thứ hai có vai trò. Nhóm các số hữu 
 
 Tích $\mathbb{Z}^{\mathbb{N}}$ của một họ đếm được các bản sao của $\mathbb{Z}$ là nhóm mọi dãy số nguyên, với phép cộng theo từng số hạng. Nó không có xoắn, và nó chứa tổng trực tiếp $\mathbb{Z}^{(\mathbb{N})}$ gồm các dãy chỉ có hữu hạn số hạng khác không, một nhóm tự do với cơ sở $e_0, e_1, e_2, \dots$ Bản thân tích thì không tự do. Ta phát biểu điều này mà không chứng minh.
 
-::: theorem thm:pidm-baer-specker (Baer và Specker)
+::: theorem thm:pidm-baer-specker (Baer và Specker) {lean="none: định lý Baer-Specker không có trong Mathlib"}
 1. Nhóm $\mathbb{Z}^{\mathbb{N}}$ không phải là một nhóm abel tự do [@baer1937].
 2. Mọi nhóm con đếm được của $\mathbb{Z}^{\mathbb{N}}$ đều tự do [@specker1950].
 3. Mọi đồng cấu $\mathbb{Z}^{\mathbb{N}} \to \mathbb{Z}$ đều bằng không trên các dãy bắt đầu bằng $N$ số không, với một $N$ nào đó. Vậy $\operatorname{Hom}(\mathbb{Z}^{\mathbb{N}}, \mathbb{Z}) \cong \mathbb{Z}^{(\mathbb{N})}$, qua phép thu hẹp về các $e_n$ [@specker1950].

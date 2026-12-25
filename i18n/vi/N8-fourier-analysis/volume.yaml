@@ -18,8 +18,8 @@ chapters:
   - 09-finite-abelian-groups
   - 10-pontryagin-duality
   - 11-uncertainty
-  - 12-differential-equations
+  - 12-applications-to-differential-equations
 source: content/N8-fourier-analysis/volume.yaml
-source_hash: "92e03965"
+source_hash: "496f1d68"
 translator: agent
 reviewed_by: ""

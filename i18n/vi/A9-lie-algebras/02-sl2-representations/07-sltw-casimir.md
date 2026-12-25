@@ -1,7 +1,7 @@
 ---
 title: "Một toán tử trung tâm"
 source: content/A9-lie-algebras/02-sl2-representations/07-sltw-casimir.md
-source_hash: "99b81a8f"
+source_hash: "0e66060b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các toán tử $e$, $h$ và $f$ trên một môđun không giao hoán với nhau. Một tổ hợp bậc $2$ thì giao hoán với cả ba.
 
-::: proposition prop:sltw-c-central (Toán tử $c$ là trung tâm)
+::: proposition prop:sltw-c-central (Toán tử $c$ là trung tâm) {lean="none: Mathlib has no Casimir element of sl2 in the enveloping algebra"}
 Trên mọi môđun trên $\mathfrak{sl}_2$ toán tử
 $$ c = ef + fe + \tfrac12 h^2 $$ {#eq:sltw-c}
 giao hoán với $e$, $h$ và $f$.
@@ -27,7 +27,7 @@ $$ c = 2fe + h + \tfrac12 h^2 = 2ef - h + \tfrac12 h^2 . $$ {#eq:sltw-c-two-form
 
 Chẳng hạn, trên $V(2)$, @ex:sltw-v2-v4 cho $ef = \operatorname{diag}(2, 2, 0)$, $fe = \operatorname{diag}(0, 2, 2)$ và $\tfrac12 h^2 = \operatorname{diag}(2, 0, 2)$. Tổng là $\operatorname{diag}(4, 4, 4)$, một vô hướng.
 
-::: proposition prop:sltw-c-scalar (Vô hướng của $c$)
+::: proposition prop:sltw-c-scalar (Vô hướng của $c$) {lean="none: Mathlib has no Casimir element of sl2, and the scalar needs the module V(m)"}
 Trên $V(m)$ toán tử $c$ là vô hướng $m(m + 2)/2$.
 :::
 
@@ -63,7 +63,7 @@ Trên $V(1) \otimes V(1)$ hãy xét không gian trọng của $0$, với cơ s�
 
 ## Mọi môđun là một tổng trực tiếp của các môđun bất khả quy
 
-::: proposition prop:sltw-complete-reducibility (Các môđun hữu hạn chiều là nửa đơn)
+::: proposition prop:sltw-complete-reducibility (Các môđun hữu hạn chiều là nửa đơn) {lean="none: Mathlib has no complete reducibility for modules of sl2; the proof uses the Casimir element"}
 Mọi môđun hữu hạn chiều trên $\mathfrak{sl}_2(\mathbb{C})$ là một tổng trực tiếp của các môđun bất khả quy. Vậy nó là một [[semisimple-module|môđun nửa đơn]], và mỗi môđun con có một phần bù là môđun con.
 :::
 

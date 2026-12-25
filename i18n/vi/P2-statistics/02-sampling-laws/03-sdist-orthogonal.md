@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ trực giao của vectơ chuẩn
 source: content/P2-statistics/02-sampling-laws/03-sdist-orthogonal.md
-source_hash: "cdbd6ac6"
+source_hash: "2c4ed915"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $\mathbf{Z}$ là một vectơ chuẩn tắc trong $\mathbb{R}^n$ và cho $Q$
 
 ::: proof
 Theo @thm:sdist-mvn-affine, $Q\mathbf{X}$ có phân phối chuẩn với kỳ vọng $Q\boldsymbol{\mu}$ và ma trận hiệp phương sai $Q(\sigma^2 I)Q^{\mathsf T} = \sigma^2 QQ^{\mathsf T} = \sigma^2 I$, vì $Q$ trực giao (@def:orthogonal-matrix). Khẳng định thứ nhất là trường hợp $\boldsymbol{\mu} = \mathbf{0}$, $\sigma = 1$.
+:::
+
+::: lean prop:sdist-orthogonal-invariance
 :::
 
 Mệnh đề cần một ma trận hiệp phương sai có dạng $\sigma^2 I$. Với một $\Sigma$ khác, ma trận hiệp phương sai $Q\Sigma Q^{\mathsf T}$ của $Q\mathbf{X}$ nói chung không bằng $\Sigma$, và một phép quay làm xoay các trục của các ellipse ở @fig:sdist-mvn-contours.
@@ -44,6 +47,9 @@ Cho $\mathbf{Z}$ là một vectơ chuẩn tắc trong $\mathbb{R}^n$ và cho $P_
 Xếp chồng các vectơ thành một vectơ $B\mathbf{Z}$ có độ dài $mn$, trong đó $B$ là ma trận cỡ $mn \times n$ gồm các khối $P_1, \ldots, P_m$ đặt chồng lên nhau. Theo @thm:sdist-mvn-affine, $B\mathbf{Z}$ có phân phối chuẩn với ma trận hiệp phương sai $BB^{\mathsf T}$, có khối $(i, j)$ là $P_iP_j^{\mathsf T} = P_iP_j$. Với $i \ne j$, khối này bằng 0, nên các khối $P_j\mathbf{Z}$ độc lập theo @thm:sdist-mvn-independence. Khối $(j, j)$ là $P_j^2 = P_j$.
 :::
 
+::: lean cor:sdist-independent-projections
+:::
+
 Với dữ liệu chuẩn, các phần không tương quan của dữ liệu mang thông tin độc lập. Với một mẫu có kỳ vọng $\mu\mathbf{1}$, hình chiếu lên đường thẳng của $\mathbf{1} = (1, \ldots, 1)^{\mathsf T}$ chứa $\overline{X}$, và hình chiếu lên phần bù trực giao của nó chứa các độ lệch $X_i - \overline{X}$. @sec:sdist-normal-sample dùng đúng cách tách này.
 
 ## Ma trận Helmert
@@ -53,6 +59,9 @@ Một cơ sở trực chuẩn bắt đầu bằng hướng của $\mathbf{1}$ l�
 ::: definition def:sdist-helmert-matrix (Ma trận Helmert)
 **Ma trận Helmert** cấp $n \ge 2$ là ma trận $H$ cỡ $n \times n$ có hàng thứ nhất là $\frac{1}{\sqrt n}(1, 1, \ldots, 1)$ và, với $k = 1, \ldots, n - 1$, hàng thứ $k + 1$ là
 $$ \mathbf{h}_{k+1}^{\mathsf T} = \frac{1}{\sqrt{k(k + 1)}} (\underbrace{1, \ldots, 1}_{k}, -k, 0, \ldots, 0) . $$
+:::
+
+::: lean def:sdist-helmert-matrix
 :::
 
 Ma trận này trực giao. Hàng thứ $k + 1$ có bình phương độ dài $\frac{k + k^2}{k(k + 1)} = 1$, và các phần tử của nó có tổng 0, nên nó trực giao với hàng thứ nhất. Với $k < l$, hàng thứ $l + 1$ không đổi trên $k + 1$ vị trí đầu, là nơi chứa các phần tử khác không của hàng thứ $k + 1$, nên hai hàng trực giao. Với $n = 4$:

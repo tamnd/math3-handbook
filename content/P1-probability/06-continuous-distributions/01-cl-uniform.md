@@ -14,6 +14,9 @@ $$ f(x) = \begin{cases} \dfrac{1}{b - a} , & a \le x \le b , \\[1ex] 0 , & \text
 We write $X \sim \operatorname{Unif}(a, b)$.
 :::
 
+::: lean def:uniform-law
+:::
+
 The density is constant on $[a, b]$, and its integral is $(b - a) \cdot \frac{1}{b - a} = 1$. The values of a density at single points do not change any probability (@prop:rv-density-facts). So the open interval $(a, b)$ gives the same law, and we do not separate the two cases. Integration of the density gives the distribution function
 $$ F(x) = \begin{cases} 0 , & x < a , \\ \dfrac{x - a}{b - a} , & a \le x \le b , \\ 1 , & x > b . \end{cases} $$ {#eq:cl-uniform-cdf}
 @fig:cl-uniform shows the two functions for $\operatorname{Unif}(1, 4)$. The probability of a piece of the interval is its length divided by $b - a$, wherever the piece is.

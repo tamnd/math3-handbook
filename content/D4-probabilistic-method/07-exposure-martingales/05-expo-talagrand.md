@@ -13,6 +13,9 @@ Let $A \subseteq \Omega$ be nonempty and $x \in \Omega$. Let $U_A(x) = \{u(x, y)
 $$ d_T(x, A) = \min\{ |v| : v \in V_A(x) \} . $$
 :::
 
+::: lean def:expo-convex-distance
+:::
+
 The set $V_A(x)$ is compact, so the minimum exists. It is also called **Talagrand's convex distance**. If $x \in A$, then $0 \in U_A(x)$ and $d_T(x, A) = 0$. Each vector of $V_A(x)$ lies in $[0, 1]^N$, so $d_T(x, A) \le \sqrt{N}$.
 
 ::: example ex:expo-convex-two (A point and three points in a grid)
@@ -23,9 +26,9 @@ Let $\Omega = \{1, \dots, 5\}^2$, $A = \{(1, 3), (3, 1), (5, 5)\}$ and $x = (3, 
 (a) The product of two spaces with 5 points each, the set $A = \{(1, 3), (3, 1), (5, 5)\}$ and the point $x = (3, 3)$. (b) The vectors $(1, 0)$, $(0, 1)$, $(1, 1)$ of the coordinates in which the points of $A$ differ from $x$, their convex hull, and the shortest segment from 0 to it, of length $1/\sqrt{2} \approx 0.7071$. The Hamming distance from $x$ to $A$ is 1.
 :::
 
-The convex distance is large when every choice of weights on the coordinates leaves $x$ far from $A$. The next lemma proves one direction of this.
+The convex distance is large exactly when some choice of weights on the coordinates, a vector of length 1, leaves $x$ far from $A$. The next lemma proves one direction of this.
 
-::: lemma lem:expo-weights (Weights give lower bounds)
+::: lemma lem:expo-weights (Weights give lower bounds) {lean="none: Cauchy-Schwarz on the convex hull; the proof is long with the API of Mathlib"}
 Let $A \subseteq \Omega$ be nonempty, $x \in \Omega$, and let $a \in \mathbb{R}^N$ have $a_i \ge 0$ for each $i$ and $|a| = 1$. Then
 $$ d_T(x, A) \ge \min_{y \in A} \sum_{i : x_i \ne y_i} a_i . $$
 :::
@@ -38,7 +41,7 @@ Let $v = \sum_{y \in A} \mu_y u(x, y)$ with $\mu_y \ge 0$ and $\sum_y \mu_y = 1$
 
 Let $\xi = (\xi_1, \dots, \xi_N)$ be a random point of $\Omega$ with independent coordinates. For $A \subseteq \Omega$ we write $\mathbb{P}(A)$ for $\mathbb{P}(\xi \in A)$. The next theorem is **Talagrand's inequality**.
 
-::: theorem thm:expo-talagrand (Talagrand's inequality)
+::: theorem thm:expo-talagrand (Talagrand's inequality) {lean="none: Talagrand's inequality is not in Mathlib; the induction is long"}
 Let $A \subseteq \Omega$ with $\mathbb{P}(A) > 0$. Then
 $$ \mathbb{E}\big[ e^{d_T(\xi, A)^2/4} \big] \le \frac{1}{\mathbb{P}(A)} , $$ {#eq:expo-talagrand-moment}
 and for each $t \ge 0$,
@@ -47,7 +50,7 @@ $$ \mathbb{P}(A) \, \mathbb{P}\big( d_T(\xi, A) \ge t \big) \le e^{-t^2/4} . $$ 
 
 The proof needs one fact from calculus.
 
-::: lemma lem:expo-exponent (A bound for the induction)
+::: lemma lem:expo-exponent (A bound for the induction) {lean="none: a real inequality whose proof is a case study of a function; the proof is long"}
 For $0 \le r \le 1$ there is a $\lambda \in [0, 1]$ with $r^{-\lambda} e^{(1 - \lambda)^2/4} \le 2 - r$, where $r^{-0} = 1$ also for $r = 0$.
 :::
 
@@ -91,9 +94,12 @@ The convex distance pays off for functions whose large values have small witness
 A function $f \colon \Omega \to \{0, 1, 2, \dots\}$ is a **certifiable function** if for every $y \in \Omega$ and every integer $s \ge 1$ with $f(y) \ge s$ there is a set $I \subseteq [N]$ with $|I| \le s$ such that $f(z) \ge s$ for every $z \in \Omega$ with $z_i = y_i$ for all $i \in I$.
 :::
 
+::: lean def:expo-certifiable
+:::
+
 The coordinates of $y$ in $I$ certify that $f \ge s$, whatever the other coordinates are. The length of a longest increasing subsequence is certifiable: the $s$ terms of an increasing subsequence certify that the length is at least $s$. The number of edges of $G(n, p)$ is certifiable, with the $s$ pairs of $s$ edges as the certificate.
 
-::: theorem thm:expo-certifiable (Concentration of certifiable functions)
+::: theorem thm:expo-certifiable (Concentration of certifiable functions) {lean="none: rests on thm:expo-talagrand"}
 Let $f$ be certifiable, with $|f(x) - f(x')| \le 1$ whenever $x$ and $x'$ differ in one coordinate, and let $X = f(\xi)$. For each integer $b \ge 1$ and each $t > 0$,
 $$ \mathbb{P}\big( X \le b - t\sqrt{b} \big) \, \mathbb{P}(X \ge b) \le e^{-t^2/4} . $$ {#eq:expo-certifiable}
 :::
@@ -108,7 +114,7 @@ since $|I| \le b$. This holds for each $z \in A$, so @lem:expo-weights gives $d_
 
 Recall that a [[median|median]] of $X$ is a number $m$ with $\mathbb{P}(X \le m) \ge 1/2$ and $\mathbb{P}(X \ge m) \ge 1/2$. An integer valued $X$ has an integer median: the least integer $m$ with $\mathbb{P}(X \le m) \ge 1/2$, for which $\mathbb{P}(X \ge m) = 1 - \mathbb{P}(X \le m - 1) > 1/2$.
 
-::: corollary cor:expo-median (Concentration around the median)
+::: corollary cor:expo-median (Concentration around the median) {lean="none: rests on thm:expo-certifiable"}
 Let $f$ and $X$ be as in @thm:expo-certifiable, let $m$ be an integer median of $X$, and let $t > 0$.
 
 1. If $m \ge 1$, then $\mathbb{P}(X \le m - t\sqrt{m}) \le 2 e^{-t^2/4}$.

@@ -1,0 +1,8 @@
+key: brakensiek2026
+type: preprint
+authors: [Joshua Brakensiek, Yeyuan Chen, Aaron Putterman, Zihan Zhang, Kai Zhe Zheng]
+title: Algorithmic List Decoding of Reed-Solomon Codes up to Capacity
+year: 2026
+arxiv: "2609.08005"
+open: true
+note: A preprint of September 2026 with a deterministic polynomial-time list decoder for Reed-Solomon codes of constant rate over prime fields, near the fraction 1 - R of errors.

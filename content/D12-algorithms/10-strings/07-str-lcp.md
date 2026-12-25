@@ -11,6 +11,9 @@ Let $\mathrm{sa}$ be the suffix array of a word $s$ of length $n$. The **lcp arr
 $$ \mathrm{lcp}[i] = \operatorname{lcp}\bigl(s[\mathrm{sa}[i-1]:], \, s[\mathrm{sa}[i]:]\bigr) \quad \text{for } 1 \le i < n . $$
 :::
 
+::: lean def:str-lcp
+:::
+
 For banana the array is $(0, 1, 3, 0, 0, 2)$, as in @fig:str-suffix-array. The largest entry, 3, belongs to ana and anana, and ana is the longest factor of banana that occurs twice. This holds in general. A factor that occurs at two positions $i$ and $j$ is a common prefix of $s[i:]$ and $s[j:]$. Every suffix between these two in the sorted order shares that prefix, so two neighbours share it too. So the longest repeated factor of $s$ has length $\max_i \mathrm{lcp}[i]$, and it starts at $\mathrm{sa}[i]$ for an $i$ where the maximum is reached.
 
 Comparing the neighbours letter by letter takes $O(n^2)$ steps in the worst case, as for $s = a^n$. The next method takes $O(n)$ steps. It visits the suffixes in the order of the text, $s[0:], s[1:], \dots$, and not in the order of the array.
@@ -19,7 +22,7 @@ Comparing the neighbours letter by letter takes $O(n^2)$ steps in the worst case
 
 For each position $i$ with $\mathrm{rank}[i] > 0$, let $h(i) = \mathrm{lcp}[\mathrm{rank}[i]]$. This is the lcp of the suffix $s[i:]$ with the suffix directly before it in the sorted order. Put $h(i) = 0$ when $\mathrm{rank}[i] = 0$.
 
-::: theorem thm:str-kasai (The lcp drops by at most one)
+::: theorem thm:str-kasai (The lcp drops by at most one) {lean="none: this library has the lcp array, but not the bound that the lcp drops by at most one along the text"}
 For $0 \le i < n - 1$, $h(i + 1) \ge h(i) - 1$. So @alg:str-kasai below computes the lcp array with at most $3n$ comparisons of letters, in $O(n)$ steps.
 :::
 
@@ -63,7 +66,7 @@ The Go test compares the result with a direct computation on random words.
 
 The lcp array counts the distinct factors of a word. The count by brute force puts all $n(n + 1)/2$ factors into a set.
 
-::: proposition prop:str-distinct-substrings (Distinct substrings)
+::: proposition prop:str-distinct-substrings (Distinct substrings) {lean="none: the proof needs a bijection between the distinct substrings and the prefixes of the suffixes longer than the lcp, and it is long"}
 A word $s$ of length $n$ has exactly $n(n + 1)/2 - \sum_{i} \mathrm{lcp}[i]$ distinct nonempty factors.
 :::
 

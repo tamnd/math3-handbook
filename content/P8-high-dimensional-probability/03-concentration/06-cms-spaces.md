@@ -1,0 +1,54 @@
+---
+title: Other spaces
+---
+
+Two other methods give concentration for more spaces: independence, and Lipschitz maps from Gauss space.
+
+## The cube of signs
+
+On $\{-1, 1\}^n$ the Hamming distance $d_H(x, y)$ is the number of coordinates in which $x$ and $y$ differ. Let $X = (\varepsilon_1, \ldots, \varepsilon_n)$ be a vector of independent random signs, a uniform random point of the cube.
+
+::: proposition prop:cms-cube (The cube with the Hamming distance) {lean="none: Mathlib has the Hamming distance, but not this bound"}
+Let $f : \{-1, 1\}^n \to \mathbb{R}$ be $1$-Lipschitz for $d_H$. Then for all $s \ge 0$
+$$ \mathbb{P}\big( f(X) - \mathbb{E} f(X) \ge s \big) \le e^{-s^2/(2n)} . $$ {#eq:cms-cube}
+If $A \subseteq \{-1, 1\}^n$ has at least half of the points, then
+$$ \mathbb{P}\big( d_H(X, A) \ge s \big) \le \exp\Big( -\frac{(s - \sqrt{2n\log2})^2}{2n} \Big) \qquad (s \ge \sqrt{2n\log2}) . $$ {#eq:cms-cube-sets}
+:::
+
+::: proof
+If $x$ and $y$ differ only in the coordinate $k$, then $\lvert f(x) - f(y) \rvert \le 1$. So @eq:cms-cube is part 2 of @prop:mart-azuma with $c_k = 1$ for $s > 0$, and it is trivial for $s = 0$. For the sets take $f(x) = d_H(x, A)$ and $\kappa = \mathbb{E} f(X)$, as in @sec:cms-isoperimetry. The lower tail gives $\frac12 \le \mathbb{P}(f(X) - \kappa \le -\kappa) \le e^{-\kappa^2/(2n)}$, so $\kappa \le \sqrt{2n\log2}$. The upper tail gives @eq:cms-cube-sets.
+:::
+
+The distance of two typical points is near $\frac n2$. But almost all points are within a distance of the order $\sqrt n$ from any set with half of the points. The function $f(x) = \frac12 \sum x_i$ has the standard deviation $\frac12 \sqrt n$, so the order is right. @exr:mart-mcdiarmid improves the exponent to $2s^2/n$.
+
+The Euclidean distance on the cube is $\lvert x - y \rvert = 2 \sqrt{d_H(x, y)}$. A function that is $1$-Lipschitz for it is $2$-Lipschitz for $d_H$, so @eq:cms-cube allows fluctuations of the order $\sqrt n$. In Gauss space they are bounded. Chapter 4 finds when they are bounded on the cube.
+
+## Images of Gauss space
+
+A Lipschitz map cannot destroy concentration, because it sends close points to close points.
+
+::: proposition prop:cms-lipschitz-image (Lipschitz images) {lean="none: it uses the concentration function"}
+1. Let $(T, d, \mu)$ and $(T', d', \mu')$ be metric spaces with probability measures, let $F : T \to T'$ be $L$-Lipschitz with $L > 0$, and let $\mu'$ be the image of $\mu$ under $F$. Then the concentration functions satisfy $\alpha'(t) \le \alpha(t/L)$.
+2. The uniform law on $[0, 1]^n$ is the image of $\gamma^n$ under a $\frac1{\sqrt{2\pi}}$-Lipschitz map. If $U$ has this law and $f : [0, 1]^n \to \mathbb{R}$ is $1$-Lipschitz, then $\mathbb{P}(f(U) - \mathbb{E} f(U) \ge t) \le e^{-4t^2/\pi}$ for $t \ge 0$.
+3. The uniform law on the unit ball of $\mathbb{R}^n$ is the image of $\gamma^n$ under a $\sqrt{e/n}$-Lipschitz map. If $U$ has this law and $f$ is $1$-Lipschitz on the ball, then $\mathbb{P}(f(U) - \mathbb{E} f(U) \ge t) \le \exp\big( -\frac{2nt^2}{e\pi^2} \big)$ for $t \ge 0$.
+:::
+
+::: proof
+1. Let $\mu'(A) \ge \frac12$ and $D = F^{-1}(A)$, so $\mu(D) \ge \frac12$. If $x \in D_{t/L}$, there is a $y \in D$ with $d(x, y) < t/L$. Then $d'(F(x), F(y)) < t$, so $F(x) \in A_t$. So $\mu'(A_t) \ge \mu(D_{t/L}) \ge 1 - \alpha(t/L)$.
+
+2. If $g_i$ has the law $N(0, 1)$, then $\Phi(g_i)$ is uniform on $[0, 1]$, because $\Phi$ is continuous and increasing. The map $F(x) = (\Phi(x_1), \ldots, \Phi(x_n))$ sends $\gamma^n$ to the uniform law. Since $\Phi' \le \frac1{\sqrt{2\pi}}$, we have $\lvert F(x) - F(y) \rvert^2 = \sum (\Phi(x_i) - \Phi(y_i))^2 \le \frac1{2\pi} \lvert x - y \rvert^2$. Now apply @thm:cms-gauss to $f \circ F$ with $L^2 = \frac1{2\pi}$.
+
+3. We stretch each ray so that the length gets the right law. Let $w(r) = \mathbb{P}(\lvert g \rvert \le r)^{1/n}$ and $F(x) = w(\lvert x \rvert) \frac{x}{\lvert x \rvert}$ for $x \ne 0$, with $F(0) = 0$. Then $\mathbb{P}(w(\lvert g \rvert) \le \rho) = \rho^n$ for $0 \le \rho < 1$, and the direction of $F(g)$ is uniform and independent of the length. So $F(g)$ is uniform in the ball, as in @alg:rvd-sphere. Part 4 of @exr:cms-extension-constant proves that $F$ is $\sqrt{e/n}$-Lipschitz. Apply @thm:cms-gauss with $L^2 = \frac en$.
+:::
+
+The cube $[0, 1]^n$ has the diameter $\sqrt n$, and its Lipschitz functions have bounded fluctuations. The ball has the diameter $2$, and there the fluctuations have the order $1/\sqrt n$, as on the sphere.
+
+::: remark rem:cms-orthogonal (The orthogonal group)
+Let $SO(n)$ be the group of the orthogonal $n \times n$ matrices with the determinant $1$, with the distance $\lvert U - V \rvert = \big( \sum_{i,j} (u_{ij} - v_{ij})^2 \big)^{1/2}$. This group is compact, so it has a unique Haar measure with total mass $1$ (@thm:rmk-haar). If $U$ has this law and $f : SO(n) \to \mathbb{R}$ is $1$-Lipschitz, then $\mathbb{P}(\lvert f(U) - \mathbb{E} f(U) \rvert \ge t) \le 2e^{-cnt^2}$ for all $t \ge 0$. The proof uses the curvature of the group and is in [@ledoux2001, Chapter 2]; see also [@vershynin2018, Section 5.2]. The statement fails for the full group $O(n)$: the determinant is $1$-Lipschitz there, and it takes the values $1$ and $-1$ with the probability $\frac12$ each.
+:::
+
+::: check chk:cms-spaces
+1. Which bound does @prop:cms-lipschitz-image give for the uniform law on $[0, a]^n$?
+2. Find a function that shows that the bound for the cube $[0, 1]^n$ cannot tend to $0$ as $n \to \infty$ for a fixed small $t$.
+3. Let $U, V \in O(n)$ have the determinants $1$ and $-1$. Prove $\lvert U - V \rvert \ge 2$. Why is the determinant $1$-Lipschitz on $O(n)$?
+:::

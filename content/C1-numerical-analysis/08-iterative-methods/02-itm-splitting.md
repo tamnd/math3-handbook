@@ -12,6 +12,9 @@ $$ M x_{k + 1} = N x_k + b , \qquad \text{that is,} \qquad x_{k + 1} = x_k + M^{
 and $G = M^{-1} N = I - M^{-1} A$ is its [iteration matrix]{.idx}.
 :::
 
+::: lean def:itm-splitting
+:::
+
 The two forms in @eq:itm-splitting agree because $N = M - A$. If $Ax^{*} = b$, then $M x^{*} = N x^{*} + b$, so the solution is a fixed point. Subtract the two equations to get the error $e_k = x^{*} - x_k$:
 $$ e_{k + 1} = G e_k , \qquad e_k = G^{k} e_0 . $$ {#eq:itm-error}
 Every step multiplies the error by the same matrix. Two demands pull in opposite directions. A system with the matrix $M$ must be cheap to solve, so $M$ should be diagonal or triangular. And $G = I - M^{-1}A$ must be small, so $M$ should be close to $A$.
@@ -22,7 +25,7 @@ Non-example: $A = M - N$ with $M = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$
 
 ## When the iteration converges
 
-::: theorem thm:itm-splitting-converges (Convergence of a splitting)
+::: theorem thm:itm-splitting-converges (Convergence of a splitting) {lean="none: Mathlib has Gelfand's formula in a Banach algebra, but not its form for the eigenvalues of a matrix and the bound with rho plus epsilon"}
 Let $A = M - N$ be a splitting of an invertible matrix and $G = M^{-1} N$. The iteration @eq:itm-splitting converges to $x^{*} = A^{-1} b$ for every $b$ and every start $x_0$ if and only if $\rho(G) < 1$. In this case, for every $\varepsilon > 0$ there is a constant $C$ with
 $$ \lVert e_k \rVert \le C (\rho(G) + \varepsilon)^{k} \lVert e_0 \rVert \qquad \text{for all } k . $$
 :::

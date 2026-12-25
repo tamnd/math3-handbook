@@ -1,0 +1,9 @@
+title: Định lý Sard
+budget: 29
+concepts: [flat-decomposition-lemma, morse-sard-theorem, closed-whitney-embedding]
+figures: [g9-msrd-opening, g9-msrd-cubes, g9-msrd-flat, g9-msrd-cusp, g9-msrd-cantor, g9-msrd-sum, g9-msrd-whitney-arc, g9-msrd-projection]
+sources: [milnor1965, hirsch1976, guillemin1974, bates1993, whitney1935b, whitney1936, whitney1944, sard1942, morse1939, moreira2001, norton1986, smale1965b, mathlib2026]
+source: content/G9-differential-topology/01-sard-theorem/chapter.yaml
+source_hash: "a578c24a"
+translator: agent
+reviewed_by: ""

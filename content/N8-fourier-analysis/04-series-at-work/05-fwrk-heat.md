@@ -10,7 +10,7 @@ Fourier looked for solutions of the form $u = a(t) b(\theta)$. Then $a' b = a b'
 
 The next theorem proves that the guess is a solution, and the only one.
 
-::: theorem thm:fwrk-heat (The heat equation on the circle)
+::: theorem thm:fwrk-heat (The heat equation on the circle) {lean="none: Mathlib has no heat equation on the circle"}
 Let $f$ be continuous on $\mathbb{T}$ with $\sum_n |\hat f(n)| < \infty$. Define $u$ by @eq:fwrk-heat-series for $t > 0$, and put $u(\theta, 0) = f(\theta)$.
 
 1. The function $u$ has partial derivatives of all orders on $\mathbb{T} \times (0, \infty)$, obtained term by term, and $u_t = u_{\theta\theta}$ there.
@@ -37,7 +37,7 @@ Part 3 is the maximum principle: the temperature never rises above the hottest i
 
 ## The square wave
 
-The square wave $w$ of Chapter 2 has the coefficients $\frac{2}{\pi i n}$ for odd $n$ and $0$ for even $n$. Their sum is infinite, so @thm:fwrk-heat does not apply as stated. Part 1 does apply, since its proof used only a bound on the coefficients. So the temperature that starts as $w$ is smooth for every $t > 0$:
+The square wave $w$ of Chapter 2 has the coefficients $\frac{2}{\pi i n}$ for odd $n$ and $0$ for even $n$. The sum of their absolute values is infinite, so @thm:fwrk-heat does not apply as stated. Part 1 does apply, since its proof used only a bound on the coefficients. So the temperature that starts as $w$ is smooth for every $t > 0$:
 $$ u(\theta, t) = \frac{4}{\pi} \sum_{k \text{ odd}, \, k > 0} \frac{e^{-k^2 t}}{k} \sin k\theta . $$ {#eq:fwrk-heat-square}
 @fig:fwrk-heat draws it. The jumps are gone at once, the profile flattens, and for large $t$ only the first wave $\frac{4}{\pi} e^{-t} \sin\theta$ is left.
 

@@ -1,0 +1,12 @@
+key: chan1988
+type: article
+authors: [Tony F. Chan]
+title: An optimal circulant preconditioner for Toeplitz systems
+journal: SIAM Journal on Scientific and Statistical Computing
+volume: 9
+number: 4
+year: 1988
+pages: 766-771
+doi: 10.1137/0909051
+open: false
+note: Proposes the circulant matrix that is nearest to a Toeplitz matrix in the Frobenius norm as a preconditioner.

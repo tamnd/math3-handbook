@@ -8,6 +8,9 @@ The fuel economy falls fast with the horsepower for small engines and slowly for
 Let $h_1, \ldots, h_M$ be fixed functions of the predictors. A **basis expansion** models the response as $f(x) = \sum_{j=1}^{M} \beta_j h_j(x)$. Its design matrix has the entry $h_j(x_i)$ in row $i$ and column $j$, and the model is a linear regression model in $\beta$.
 :::
 
+::: lean def:linm-basis-expansion
+:::
+
 ## Polynomials
 
 The simplest basis is $1, x, x^2, \ldots, x^d$. Its design is the [[vandermonde-matrix|Vandermonde matrix]] of C1 (@def:itp-vandermonde), with $n$ rows and $d + 1$ columns. @fig:linm-polynomial fits the fuel economy against the horsepower by polynomials of degree 1, 2, 5 and 10.
@@ -37,7 +40,7 @@ The step to degree 2 removes a fifth of the residual sum of squares, and later s
 The condition number of the polynomial design against the degree $d$, on a scale of powers of ten. The raw powers of the horsepower rise on a straight line, from 322 at $d = 1$ to $7.0 \cdot 10^{26}$ at $d = 10$, and pass $1/u = 2^{53} \approx 9.0 \cdot 10^{15}$ (dashed) between $d = 6$ and $d = 7$. With the horsepower mapped onto $[-1, 1]$, the condition number rises slowly, from 2.77 to about 4100.
 :::
 
-::: proposition prop:linm-vandermonde (The condition of a Vandermonde design)
+::: proposition prop:linm-vandermonde (The condition of a Vandermonde design) {lean="none: Mathlib has the Vandermonde determinant, but not the singular values or the condition number kappa_2 of a rectangular matrix"}
 Let $V \in \mathbb{R}^{n \times (d + 1)}$ have the entries $v_{ij} = x_i^{\,j}$ for $j = 0, \ldots, d$, at $n \ge d + 1$ distinct points $x_i$.
 
 1. If $\lvert x_i \rvert \ge m \ge 1$ for all $i$, then $\kappa_2(V) \ge m^d$.
@@ -63,9 +66,12 @@ A better basis is local. A piecewise linear fit with a bend at each knot $\xi_j$
 Let $a < \xi_1 < \cdots < \xi_K < b$ be knots, put $\xi_0 = a$ and $\xi_{K+1} = b$, and let $k \ge 1$. A spline of degree $k$ with these knots is a function on $[a, b]$ that is a polynomial of degree at most $k$ on each interval $[\xi_j, \xi_{j+1}]$ and has $k - 1$ continuous derivatives at each knot. A **regression spline** is a spline fitted to data by least squares, with the knots fixed in advance.
 :::
 
+::: lean def:linm-regression-spline
+:::
+
 For $k = 3$ these are the [[cubic-spline|cubic splines]] of C1 (@def:itp-spline), which put a knot at each data point. A regression spline has few knots.
 
-::: proposition prop:linm-spline-dimension (The dimension of a spline space)
+::: proposition prop:linm-spline-dimension (The dimension of a spline space) {lean="none: Mathlib has no splines, the piecewise polynomials with k - 1 continuous derivatives at the knots, and no truncated power basis"}
 The splines of degree $k$ with the knots $\xi_1 < \cdots < \xi_K$ in $(a, b)$ form a vector space of dimension $k + 1 + K$. The functions
 $$ 1, \ x, \ \ldots, \ x^k, \ (x - \xi_1)_+^k, \ \ldots, \ (x - \xi_K)_+^k $$ {#eq:linm-truncated-power}
 are a basis, the truncated power basis.

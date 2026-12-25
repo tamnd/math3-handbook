@@ -1,7 +1,7 @@
 ---
 title: Công thức tổng quát
 source: content/N5-complex-analysis/04-integral-formula/07-cif-general.md
-source_hash: "2b82590c"
+source_hash: "b9649e38"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Nhắc lại từ @eq:cint-cycle rằng một chu trình $\Gamma$ là một tổ
 Miền $U$ là đĩa $|z| < 2.5$ (nét đứt) bỏ đi hai đĩa đóng bán kính $0.3$, được vẽ màu xám. Chu trình $\Gamma = C(0, 2) - C(-1, 0.6) - C(1, 0.6)$ chạy ngược chiều kim đồng hồ dọc theo đường tròn lớn và cùng chiều kim đồng hồ dọc theo hai đường tròn nhỏ. Chỉ số của nó bằng $1$ trên tập được tô và bằng $0$ bên trong các đường tròn nhỏ và bên ngoài đường tròn lớn, nên nó bằng $0$ tại mỗi điểm ngoài $U$.
 :::
 
-::: theorem thm:cif-general-formula (Định lý Cauchy và công thức Cauchy cho chu trình)
+::: theorem thm:cif-general-formula (Định lý Cauchy và công thức Cauchy cho chu trình) {lean="none: Mathlib has no cycles and no winding numbers in the plane, and no homology form of the formula of Cauchy"}
 Cho $U$ mở, và cho $\Gamma$ là một chu trình trong $U$ với $n(\Gamma, a) = 0$ với mỗi $a \notin U$. Khi đó với mỗi $f$ chỉnh hình trên $U$,
 $$ n(\Gamma, z) f(z) = \frac{1}{2\pi i} \oint_\Gamma \frac{f(\zeta)}{\zeta - z} \, d\zeta \quad (z \in U \setminus \Gamma^*), \qquad \oint_\Gamma f(\zeta) \, d\zeta = 0 . $$ {#eq:cif-general}
 :::
@@ -33,9 +33,12 @@ Hàm $g$ liên tục trên $U \times U$. Với mỗi $\zeta \in U$ cố định,
 :::
 
 ::: proof
-Ngoài đường chéo $\zeta = z$, hàm $g$ là thương của các hàm liên tục. Cho $z_0 \in U$ và $D(z_0, \delta) \subseteq U$. Với $\zeta, z$ trong đĩa này, đoạn thẳng $[z, \zeta]$ nằm trong đĩa, và $f'$ có nguyên hàm ở đó. Vậy với $\zeta \neq z$,
+Ngoài đường chéo $\zeta = z$, hàm $g$ là thương của các hàm liên tục. Cho $z_0 \in U$ và $D(z_0, \delta) \subseteq U$. Với $\zeta, z$ trong đĩa này, đoạn thẳng $[z, \zeta]$ nằm trong đĩa, và $f$ là một nguyên hàm của $f'$ ở đó. Vậy với $\zeta \neq z$,
 $$ g(\zeta, z) = \frac{1}{\zeta - z} \int_{[z, \zeta]} f'(w) \, dw = \int_0^1 f'\big(z + t(\zeta - z)\big) \, dt , $$
 và vế phải cũng bằng $f'(z)$ khi $\zeta = z$. Hàm $f'$ liên tục theo @cor:cif-smooth, và nó liên tục đều trên một đĩa đóng nhỏ hơn tâm $z_0$. Vậy tích phân dần tới $f'(z_0)$ khi $(\zeta, z) \to (z_0, z_0)$. Với $\zeta$ cố định, hàm $z \mapsto g(\zeta, z)$ chỉnh hình trên $U \setminus \{\zeta\}$ và liên tục tại $\zeta$, nên nó chỉnh hình trên $U$ theo định lý Goursat với một điểm ngoại lệ (@thm:cint-goursat) và @thm:cif-morera.
+:::
+
+::: lean lem:cif-difference-quotient
 :::
 
 ::: proof

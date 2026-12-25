@@ -1,0 +1,9 @@
+title: "Đa tạp Grassmann"
+budget: 27
+concepts: [grassmannian-variety, plucker-embedding, klein-quadric, incidence-variety, flag-variety, fano-variety-of-lines, schubert-cell, schubert-variety, schubert-calculus]
+figures: [g7-grsm-opening, g7-grsm-chart, g7-grsm-klein, g7-grsm-planes, g7-grsm-incidence, g7-grsm-three-lines, g7-grsm-cells, g7-grsm-ruling, g7-grsm-count]
+sources: [harris1992, shafarevich2013, kleimanlaksov1972, eisenbudharris2016]
+source: content/G7-algebraic-varieties/10-grassmannians/chapter.yaml
+source_hash: "7dcc9cf6"
+translator: agent
+reviewed_by: ""

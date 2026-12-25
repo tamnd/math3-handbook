@@ -1,0 +1,11 @@
+key: grothendieck1965
+type: article
+authors: [Alexander Grothendieck]
+title: "Éléments de géométrie algébrique IV : Étude locale des schémas et des morphismes de schémas, seconde partie"
+journal: Publications Mathématiques de l'IHÉS
+volume: 24
+year: 1965
+pages: 5-231
+doi: 10.1007/bf02684322
+open: true
+note: In French, written with the collaboration of Jean Dieudonné. Section 2.3 shows that generizations lift along flat morphisms, and Section 6.1 has the dimension formula for flat local homomorphisms.

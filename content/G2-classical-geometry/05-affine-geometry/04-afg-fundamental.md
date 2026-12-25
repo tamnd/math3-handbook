@@ -4,7 +4,7 @@ title: The fundamental theorem
 
 An affine bijection maps lines onto lines. Over $\mathbb{R}$, in dimension at least $2$, the converse holds.
 
-::: theorem thm:afg-fundamental (Fundamental theorem of affine geometry)
+::: theorem thm:afg-fundamental (Fundamental theorem of affine geometry) {lean="none: the proof is long and is left to a later pass"}
 Let $n \ge 2$, and let $f \colon \mathbb{R}^n \to \mathbb{R}^n$ be a bijection that maps each line onto a line. Then $f$ is affine.
 :::
 
@@ -48,6 +48,9 @@ The only automorphism of the field $\mathbb{R}$ is the identity.
 
 ::: proof
 Let $\varphi$ be an automorphism. Then $\varphi(1) = 1$, and additivity gives $\varphi(k) = k$ for each integer $k$ and $\varphi(p/q) = p/q$ for each rational number. If $s \ge 0$, then $s = r^2$ for a real $r$, and $\varphi(s) = \varphi(r)^2 \ge 0$. So $s \le t$ implies $\varphi(s) \le \varphi(t)$. For a real $x$ and rationals $a < x < b$ this gives $a \le \varphi(x) \le b$. As $a$ and $b$ can be close to $x$, $\varphi(x) = x$.
+:::
+
+::: lean lem:afg-real-automorphism
 :::
 
 ## Step 5: the end of the proof

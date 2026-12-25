@@ -1,7 +1,7 @@
 ---
 title: Vành Artin không có iđêan lũy linh
 source: content/A6-modules/11-artin-wedderburn/05-artw-nilpotent.md
-source_hash: "20e704b3"
+source_hash: "625cdffd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một iđêan trái $I$ là *lũy linh* khi $I^m = 0$ với một $m$ nào đó,
 
 Điều ngược lại cần một lũy đẳng nằm trong mỗi iđêan trái tối tiểu.
 
-::: lemma lem:artw-brauer (Bổ đề Brauer)
+::: lemma lem:artw-brauer (Bổ đề Brauer) {lean="none: bổ đề Brauer cần một linh hóa tử và một lập luận cực tiểu qua nhiều bước, một lập luận dài mà Lean chưa có"}
 Cho $L$ là một iđêan trái tối tiểu của một vành $R$ với $L^2 \neq 0$. Khi đó $L = Re$ với một lũy đẳng $e \in L$.
 :::
 
@@ -44,6 +44,9 @@ với một số iđêan trái tối tiểu $L_1, \dots, L_m$, với $m \geq 0$.
 Giả sử $J \neq 0$. Khi đó $J$ chứa một iđêan trái tối tiểu $L$, một phần tử tối tiểu của tập các iđêan trái khác không nằm trong $J$. Theo @lem:artw-brauer, $L = Re$ với $e^2 = e$. Đặt $J' = J \cap R(1 - e)$. Mỗi $x \in J$ viết được thành $x = xe + x(1 - e)$. Ở đây $xe \in L \subseteq J$, nên $x(1 - e) \in J'$. Nếu $y = re = s(1 - e)$ nằm trong $L \cap J'$, thì $y = ye = s(1 - e)e = 0$. Vậy $J = L \oplus J'$ và
 $$ R = L_1 \oplus \dots \oplus L_m \oplus L \oplus J' . $$
 Do đó $J' \in \mathcal{J}$, và $J' \subsetneq J$ vì $L \neq 0$. Điều này mâu thuẫn với cách chọn $J$. Vậy $J = 0$, và $R$ là tổng trực tiếp của các iđêan trái tối tiểu, chúng là các môđun trái đơn. Vậy $R$ là nửa đơn. Khẳng định thứ hai bổ sung điều ngược lại đã chứng minh ở trên.
+:::
+
+::: lean thm:artw-no-nilpotent
 :::
 
 Trong mọi vành, phiên bản trái và phiên bản hai phía trùng nhau. Nếu $L$ là một iđêan trái lũy linh với $L^m = 0$, thì $LR$ là một iđêan hai phía, và $(LR)^m \subseteq L^m R = 0$, vì $RL \subseteq L$. Vậy đối với một đại số hữu hạn chiều, @thm:artw-no-nilpotent chính là điều kiện của Wedderburn. Không có điều kiện Artin thì định lý sai: $\mathbb{Z}$ không có iđêan lũy linh nào khác $0$, nhưng nó không nửa đơn. Chương 12 nghiên cứu iđêan lũy linh lớn nhất của một vành Artin, tức căn Jacobson.

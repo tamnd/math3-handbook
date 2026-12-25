@@ -1,0 +1,11 @@
+# The labels of figs/G17/g17-grow-steps.py in Vietnamese.
+"$G$ acts on $V$": "$G$ tác động lên $V$"
+"$G' \\to \\mathbb{Z}$ onto": "$G' \\to \\mathbb{Z}$ toàn ánh"
+"for the kernel $K$": "cho hạt nhân $K$"
+"$G$ is virtually": "$G$ là nhóm"
+"nilpotent": "lũy linh ảo"
+"harmonic functions": "hàm điều hòa"
+"unitary groups": "nhóm unita"
+"growth of a kernel": "tăng trưởng của $K$"
+"solvable groups": "nhóm giải được"
+"induction: the claim for $d - 1$": "quy nạp: khẳng định cho $d - 1$"

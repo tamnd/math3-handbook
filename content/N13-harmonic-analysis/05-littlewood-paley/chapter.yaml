@@ -1,0 +1,5 @@
+title: "Littlewood-Paley theory"
+budget: 32
+concepts: [rademacher-functions, khinchin-inequality, littlewood-paley-decomposition, square-function, littlewood-paley-theorem, fefferman-stein-vector-inequality, bernstein-inequality-band, lacunary-sequence]
+figures: [n13-hlp-opening, n13-hlp-rademacher, n13-hlp-khinchin, n13-hlp-partition, n13-hlp-pieces, n13-hlp-square, n13-hlp-g-function, n13-hlp-slopes, n13-hlp-lacunary]
+sources: [stein1970, duoandikoetxea2001, grafakos2014, khinchin1923, rademacher1922, littlewoodpaley1931, littlewoodpaley1937, littlewoodpaley1938, paley1932, marcinkiewiczzygmund1939, stein1958, stein1961, feffermanstein1971, rubiodefrancia1985, szarek1976, haagerup1981, latalaoleszkiewicz1994, mathlib2026]

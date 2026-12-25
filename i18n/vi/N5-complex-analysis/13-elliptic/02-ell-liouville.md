@@ -1,7 +1,7 @@
 ---
 title: Các định lý Liouville
 source: content/N5-complex-analysis/13-elliptic/02-ell-liouville.md
-source_hash: "2d3f1250"
+source_hash: "3bb9ffe1"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Nếu hai hàm eliptic đối với $\Lambda$ có cùng các cực điểm với
 Hiệu của chúng là hàm eliptic, và tại mỗi cực điểm các phần chính triệt tiêu nhau, nên hiệu chỉ có các kỳ dị khử được (@thm:laur-riemann-removable). Theo @thm:ell-liouville-constant, nó là hằng.
 :::
 
+::: lean cor:ell-same-poles
+:::
+
 ## Tổng các thặng dư bằng không
 
 Cho $f$ là hàm eliptic. Các cực điểm của nó cô lập (@def:laur-meromorphic), nên hình bình hành đóng $\bar P_a$ chỉ chứa hữu hạn cực điểm. Ta có thể chọn $a$ sao cho không có cực điểm nào nằm trên biên của $P_a$. Thật vậy, các cực điểm trong $\bar P_0$ nằm trên hữu hạn đường thẳng song song với $\omega_1$ và hữu hạn đường thẳng song song với $\omega_2$, và một dịch chuyển nhỏ của $a$ đưa biên ra xa tất cả các đường thẳng đó. Khi đó $\partial P_a$ là đường gấp khúc đóng qua $a$, $a + \omega_1$, $a + \omega_1 + \omega_2$, $a + \omega_2$, đi ngược chiều kim đồng hồ khi $\operatorname{Im}(\omega_2 / \omega_1) > 0$. Từ giờ ta giả sử hướng này; nếu không thì đổi chỗ $\omega_1$ và $\omega_2$. @fig:ell-parallelogram-contour cho thấy chu tuyến.
@@ -45,7 +48,10 @@ Cho $g$ liên tục trên $\partial P_a$ và tuần hoàn đối với $\Lambda$
 Như @fig:ell-parallelogram-contour cho thấy, cạnh dưới là $z = a + t \omega_1$, $0 \le t \le 1$, và cạnh trên là cùng đường đó dịch đi $\omega_2$ và đi theo chiều ngược lại. Vậy hai tích phân là $\int_0^1 g(a + t\omega_1) \omega_1 \, dt$ và $-\int_0^1 g(a + \omega_2 + t\omega_1) \omega_1 \, dt$. Chúng triệt tiêu nhau, vì $g(z + \omega_2) = g(z)$. Cạnh trái và cạnh phải triệt tiêu nhau theo cùng cách, với $\omega_1$ thay cho $\omega_2$.
 :::
 
-::: theorem thm:ell-residue-sum (Định lý Liouville thứ hai)
+::: lean lem:ell-opposite-sides
+:::
+
+::: theorem thm:ell-residue-sum (Định lý Liouville thứ hai) {lean="none: rests on thm:res-residue-theorem"}
 Cho $f$ là hàm eliptic, và không có cực điểm nào của $f$ nằm trên $\partial P_a$. Khi đó tổng các thặng dư của $f$ tại các cực điểm của nó trong $P_a$ bằng $0$.
 :::
 
@@ -53,7 +59,7 @@ Cho $f$ là hàm eliptic, và không có cực điểm nào của $f$ nằm trê
 Theo định lý thặng dư (@thm:res-residue-theorem), $2\pi i$ nhân với tổng các thặng dư bên trong bằng $\int_{\partial P_a} f(z) \, dz$, và tích phân này bằng $0$ theo @lem:ell-opposite-sides.
 :::
 
-::: corollary cor:ell-no-order-one (Không có một cực điểm đơn duy nhất)
+::: corollary cor:ell-no-order-one (Không có một cực điểm đơn duy nhất) {lean="none: rests on thm:ell-residue-sum"}
 Không có hàm eliptic nào có đúng một cực điểm trong $P_a$ mà là cực điểm đơn.
 :::
 
@@ -69,9 +75,12 @@ Tổng trong @thm:ell-residue-sum không phụ thuộc vào $a$. Mỗi cực đi
 **Cấp của hàm eliptic** $f$ là số cực điểm của nó trong một hình bình hành cơ bản $P_a$, mỗi cực điểm được đếm theo cấp của nó (@def:laur-order).
 :::
 
+::: lean def:ell-order
+:::
+
 Cấp không phụ thuộc vào $a$, theo cùng lập luận như với các thặng dư. Một hằng số có cấp $0$, và theo @thm:ell-liouville-constant đó là loại hàm eliptic duy nhất có cấp $0$. Theo @cor:ell-no-order-one, không có hàm eliptic nào cấp $1$. Vậy một hàm eliptic khác hằng có cấp ít nhất $2$.
 
-::: theorem thm:ell-zeros-poles (Định lý Liouville thứ ba)
+::: theorem thm:ell-zeros-poles (Định lý Liouville thứ ba) {lean="none: rests on thm:argp-argument-principle"}
 Cho $f$ là một hàm eliptic khác hằng cấp $n$, và $c \in \mathbb{C}$. Khi đó phương trình $f(z) = c$ có đúng $n$ nghiệm trong $P_a$, mỗi nghiệm được đếm theo bội của nó.
 :::
 
@@ -83,7 +92,7 @@ trong đó $Z$ là số không điểm và $N = n$ là số cực điểm trong 
 
 ## Hệ thức Abel
 
-::: theorem thm:ell-abel (Hệ thức Abel)
+::: theorem thm:ell-abel (Hệ thức Abel) {lean="none: rests on thm:argp-argument-principle"}
 Cho $f$ là một hàm eliptic khác hằng. Cho $a_1, \dots, a_n$ là các không điểm và $b_1, \dots, b_n$ là các cực điểm của nó trong $P_a$, mỗi điểm được liệt kê số lần bằng bội của nó, và không điểm nào nằm trên $\partial P_a$. Khi đó
 $$ a_1 + \dots + a_n - (b_1 + \dots + b_n) \in \Lambda . $$ {#eq:ell-abel}
 :::

@@ -33,7 +33,7 @@ A new numbering of the vertices replaces $A$ by $P^{\mathsf T}AP$ for a permutat
 $$ \sum_i \lambda_i = 0 , \qquad \sum_i \lambda_i^2 = 2m , \qquad \sum_i \lambda_i^3 = 6 \cdot (\text{the number of triangles}) . $$
 For $L$, the vector $\mathbf{1}$ of ones satisfies $L\mathbf{1} = \mathbf{0}$, so $\mu_1 = 0$. By @eq:gmx-laplacian-form, $\mathbf{x}^{\mathsf T}L\mathbf{x} \ge 0$ for all $\mathbf{x}$, so every $\mu_i \ge 0$. If $G$ is $k$-regular, then $L = kI - A$ and $\mu_i = k - \lambda_i$.
 
-::: proposition prop:gmx-spectra-examples (Some spectra)
+::: proposition prop:gmx-spectra-examples (Some spectra) {lean="none: needs the spectra of six families of graphs, and each one is a long computation"}
 1. $K_n$ has the eigenvalue $n - 1$ once and $-1$ with multiplicity $n - 1$.
 2. $K_{p,q}$ has the eigenvalues $\sqrt{pq}$ and $-\sqrt{pq}$ once each, and $0$ with multiplicity $p + q - 2$.
 3. The cycle $C_n$ has the eigenvalues $2\cos(2\pi j/n)$ for $j = 0, 1, \dots, n - 1$.

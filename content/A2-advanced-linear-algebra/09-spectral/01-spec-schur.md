@@ -23,6 +23,9 @@ Let $T$ be an operator on a finite-dimensional complex inner product space $V$. 
 By @thm:inv-triangularization, $V$ has a basis $v_1, \dots, v_n$ in which the matrix of $T$ is upper triangular. This means that each subspace $V_j = \operatorname{span}(v_1, \dots, v_j)$ is invariant under $T$. Apply the Gram-Schmidt process (@alg:cip-gram-schmidt) to $v_1, \dots, v_n$. It gives an orthonormal basis $e_1, \dots, e_n$ with $\operatorname{span}(e_1, \dots, e_j) = V_j$ for each $j$. Then $Te_j$ lies in $TV_j \subseteq V_j$, so $Te_j$ is a combination of $e_1, \dots, e_j$. Thus the matrix of $T$ in the basis $e$ is upper triangular. For a matrix $A$, take $T$ to be the map $x \mapsto Ax$ of $\mathbb{C}^n$, and let $Q$ have the columns $e_1, \dots, e_n$. Then $Q$ is unitary and $Q^*AQ$ is upper triangular.
 :::
 
+::: lean thm:spec-schur
+:::
+
 The proof uses only the flag $V_1 \subset \dots \subset V_n$ of @def:inv-flag. Gram-Schmidt keeps each subspace of the flag, and an invariant flag gives a triangular matrix in any basis that fits it.
 
 ::: example ex:spec-schur-2 (A Schur form of order 2)

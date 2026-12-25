@@ -1,7 +1,7 @@
 ---
 title: Đếm các phép nhúng
 source: content/A5-galois-theory/04-separability-normality/05-sepn-embeddings.md
-source_hash: "7abe9b6c"
+source_hash: "00ad8ad0"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,8 +35,14 @@ Bằng quy nạp theo $i$, số các phép K-nhúng của $E_i$ vào $M$ là $r_
 Nếu $L/K$ tách được, mỗi $\alpha_i$ tách được trên $K$, nên tách được trên $E_{i-1}$ theo @prop:sepn-tower. Khi đó $r_i = d_i$ với mọi $i$, và số đếm là $[L : K]$. Ngược lại, giả sử số đếm là $[L : K]$, và cho $\alpha \in L$. Số đếm không phụ thuộc vào các phần tử sinh, nên ta có thể lấy $\alpha_1 = \alpha$. Vì $r_i \leq d_i$ với mỗi $i$ và hai tích bằng nhau, $r_1 = d_1$. Vậy $m_\alpha$ có các nghiệm phân biệt, và $\alpha$ tách được.
 :::
 
+::: lean thm:sepn-embeddings
+:::
+
 ::: definition def:sepn-separable-degree (Bậc tách được)
 Cho $L/K$ hữu hạn. **Bậc tách được** $[L : K]_s$ là số các phép K-nhúng của $L$ vào một trường $M$ như trên.
+:::
+
+::: lean def:sepn-separable-degree
 :::
 
 Vậy $[L : K]_s \leq [L : K]$, với dấu bằng xảy ra đúng khi $L/K$ tách được. Với $\mathbb{Q}(\sqrt[3]{2})/\mathbb{Q}$, cả hai đều bằng 3. Với mở rộng $K(\beta)/K$ của @ex:sepn-xp-t, trong đó $K = \mathbb{F}_p(t)$ và $\beta^p = t$, nghiệm duy nhất của $x^p - t$ là $\beta$. Vậy $[K(\beta) : K]_s = 1$ trong khi $[K(\beta) : K] = p$. Mathlib đếm các phép nhúng dưới tên `Field.finSepDegree`.
@@ -61,13 +67,16 @@ Cho $K \subseteq E \subseteq L$ với $L/K$ hữu hạn.
 3. Trong chứng minh của @thm:sepn-embeddings với các phần tử sinh này, mỗi $\alpha_i$ tách được trên $E_{i-1}$ theo @prop:sepn-tower, nên $r_i = d_i$. Số đếm là $[L : K]$, và $L/K$ tách được.
 :::
 
+::: lean cor:sepn-separable-tower
+:::
+
 Phần 3 có nghĩa là ta chỉ cần kiểm tra các phần tử sinh. $\mathbb{Q}(\sqrt[3]{2}, \omega)$ tách được trên $\mathbb{Q}$ vì $\sqrt[3]{2}$ và $\omega$ tách được, và trong đặc số 0 điều này vốn đã rõ. Trường phân rã của một đa thức tách được là một mở rộng tách được, vì nó được sinh bởi các nghiệm của đa thức đó.
 
 ## Tự đẳng cấu
 
 Một tự đẳng cấu của $L$ trên $K$ là một phép K-nhúng của $L$ vào $M$ có ảnh là $L$. Vậy số các phép nhúng chặn trên cấp của nhóm.
 
-::: proposition prop:sepn-aut-equality (Khi nào chặn trên của số tự đẳng cấu đạt được)
+::: proposition prop:sepn-aut-equality (Khi nào cận trên của số tự đẳng cấu đạt được)
 Cho $L/K$ hữu hạn. Khi đó
 $$ \lvert\operatorname{Aut}(L/K)\rvert \leq [L : K]_s \leq [L : K] , $$
 và $\lvert\operatorname{Aut}(L/K)\rvert = [L : K]$ đúng khi $L/K$ chuẩn tắc và tách được.
@@ -79,6 +88,9 @@ Lấy $M$ như trên với $L \subseteq M$, chẳng hạn một bao đóng chu�
 Giả sử $L/K$ chuẩn tắc và tách được, và cho $\sigma \colon L \to M$ là một phép K-nhúng. Với $\alpha \in L$, $\sigma(\alpha)$ là một nghiệm của $m_\alpha$, và mọi nghiệm này đều nằm trong $L$ vì $L/K$ chuẩn tắc. Vậy $\sigma(L) \subseteq L$. Cả hai đều có bậc $[L : K]$ trên $K$, nên $\sigma(L) = L$, và $\sigma$ là một tự đẳng cấu. Do đó $\lvert\operatorname{Aut}(L/K)\rvert = [L : K]_s = [L : K]$.
 
 Giả sử $\lvert\operatorname{Aut}(L/K)\rvert = [L : K]$. Khi đó $[L : K]_s = [L : K]$, nên $L/K$ tách được. Hơn nữa, mọi phép K-nhúng vào $M$ đều đến từ một tự đẳng cấu, nên nó biến $L$ lên $L$. Cho $\alpha \in L$ và cho $\beta \in M$ là một nghiệm của $m_\alpha$. Theo @thm:splf-extension, có một phép K-nhúng $K(\alpha) \to M$ với $\alpha \mapsto \beta$. Nó mở rộng được lên $L$, vì trong chứng minh của @thm:sepn-embeddings mỗi bước có $r_i \geq 1$ cách mở rộng. Ảnh của nó là $L$, nên $\beta \in L$. Do đó $m_\alpha$ phân rã trên $L$, và $L/K$ chuẩn tắc.
+:::
+
+::: lean prop:sepn-aut-equality
 :::
 
 Với một trường phân rã, mệnh đề này làm sắc nét @thm:splf-aut-bound: đẳng thức đúng với trường phân rã của mọi đa thức tách được, và không đúng với mở rộng nào không chuẩn tắc. Hai trường hợp này là hai trường hợp thất bại ở phần mở đầu. $\mathbb{Q}(\sqrt[3]{2})$ có ba phép nhúng và một tự đẳng cấu, vì nó tách được nhưng không chuẩn tắc. $K(\beta)$ trên $\mathbb{F}_p(t)$ là chuẩn tắc, vì nó là trường phân rã của $x^p - t$. Nó có một phép nhúng và một tự đẳng cấu, vì nó không tách được. Chương 6 gọi một mở rộng chuẩn tắc và tách được là một mở rộng Galois.

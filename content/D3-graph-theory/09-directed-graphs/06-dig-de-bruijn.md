@@ -17,7 +17,7 @@ An [Euler circuit]{.idx} of a directed graph $D$ is a closed directed walk that 
 
 The [underlying graph]{.idx} of $D$ forgets the directions of the arcs and drops the loops.
 
-::: theorem thm:dig-euler-directed (Euler's theorem for directed graphs)
+::: theorem thm:dig-euler-directed (Euler's theorem for directed graphs) {lean="none: the Digraph library of Mathlib has no walks and no Euler circuits"}
 Let $D$ be a directed graph with at least one arc, whose underlying graph is connected. Then $D$ has an Euler circuit if and only if $\deg^{+}(v) = \deg^{-}(v)$ for every vertex $v$.
 :::
 
@@ -59,7 +59,7 @@ A **de Bruijn sequence** for $k$ and $n$ is a cyclic sequence of $k^n$ letters i
 
 So an arc drops the first letter of its tail and adds a letter at the end. Each vertex has out-degree $k$, one arc for each added letter, and in-degree $k$, one arc for each dropped letter. The graph has $k^n$ arcs, one for each word of length $n$. The words $0 \dots 0$ and $(k-1) \dots (k-1)$ carry loops. @fig:dig-de-bruijn shows $B(2, 3)$.
 
-::: theorem thm:dig-de-bruijn (De Bruijn sequences exist)
+::: theorem thm:dig-de-bruijn (De Bruijn sequences exist) {lean="none: rests on Euler's theorem for directed graphs"}
 For all $k \ge 2$ and $n \ge 2$ there is a de Bruijn sequence for $k$ and $n$.
 :::
 

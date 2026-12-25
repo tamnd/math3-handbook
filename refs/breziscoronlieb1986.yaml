@@ -1,0 +1,11 @@
+key: breziscoronlieb1986
+type: article
+authors: [Haïm Brezis, Jean-Michel Coron, Elliott H. Lieb]
+title: Harmonic maps with defects
+journal: Communications in Mathematical Physics
+volume: 107
+year: 1986
+pages: 649-705
+doi: 10.1007/BF01205490
+open: false
+note: Finds the least energy of maps into the sphere with given point defects, and shows that x/|x| has the least energy for its boundary values.

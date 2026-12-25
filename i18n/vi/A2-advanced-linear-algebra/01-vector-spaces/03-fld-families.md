@@ -1,7 +1,7 @@
 ---
 title: Họ, tính độc lập tuyến tính và cơ sở
 source: content/A2-advanced-linear-algebra/01-vector-spaces/03-fld-families.md
-source_hash: "fbefa307"
+source_hash: "698c4d2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ có nghĩa là tổng hữu hạn lấy trên các $i$ có $c_i \neq 0$, và nó
 Một họ $(v_i)_{i \in I}$ trong $V$ là một **họ độc lập tuyến tính** khi họ $(c_i)_{i \in I}$ có giá hữu hạn duy nhất với $\sum_{i \in I} c_i v_i = 0$ là họ không, $c_i = 0$ với mọi $i$. Trong trường hợp ngược lại, họ là phụ thuộc tuyến tính.
 :::
 
+::: lean def:fld-family-independent
+:::
+
 Vậy một họ độc lập tuyến tính khi và chỉ khi mỗi phần hữu hạn của nó độc lập tuyến tính theo nghĩa của @def:linearly-independent. Một họ với $v_1 = v_2$ là phụ thuộc tuyến tính, vì $1 \cdot v_1 + (-1) v_2 = 0$, trong khi tập $\{v_1, v_2\}$ chỉ có một phần tử. Đó là lý do ta làm việc với họ: một danh sách vectơ đếm các vectơ của nó kể cả các lần lặp lại, và một họ cũng vậy. Một tập vectơ là độc lập tuyến tính khi họ được đánh chỉ số bởi chính tập đó, $(v)_{v \in S}$, là độc lập tuyến tính.
 
 ::: definition def:fld-basis-family (Cơ sở)
 Một cơ sở của $V$ là một họ độc lập tuyến tính $(v_i)_{i \in I}$ có bao tuyến tính là $V$.
+:::
+
+::: lean def:fld-basis-family
 :::
 
 Với $I$ hữu hạn, đây là @def:basis của A1. Cũng như ở đó, mỗi vectơ $v$ là tổ hợp của một cơ sở theo đúng một cách: nếu $\sum c_i v_i = \sum d_i v_i$ thì tổ hợp hữu hạn $\sum (c_i - d_i) v_i$ bằng không, nên $c_i = d_i$ với mọi $i$. Họ $(c_i)$ là họ các tọa độ của $v$, và nó có giá hữu hạn.

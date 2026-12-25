@@ -14,6 +14,9 @@ $$ \hat{F} = \psi \circ F \circ \varphi^{-1} \colon \varphi(U) \to \psi(V) $$ {#
 is smooth as a map between open sets of $\mathbb{R}^m$ and $\mathbb{R}^n$. A smooth map $f \colon M \to \mathbb{R}$, where $\mathbb{R}$ has the chart $\mathrm{id}$, is a **smooth function on a manifold**. The smooth functions on $M$ form the set $C^\infty(M)$.
 :::
 
+::: lean def:tgt-smooth-map
+:::
+
 @fig:tgt-smooth-in-charts draws the square of maps in @eq:tgt-local-rep. The map $F$ goes across the top, the charts go down, and $\hat{F}$ goes across the bottom. For a function $f$ the chart of $\mathbb{R}$ is the identity, and the local representative is $\hat{f} = f \circ \varphi^{-1}$.
 
 ::: figure fig:tgt-smooth-in-charts {fig=g4-tgt-smooth-in-charts width=1.0}
@@ -34,6 +37,9 @@ Let $F \colon M \to N$ and $G \colon N \to P$ be smooth maps. Then $G \circ F$ i
 Let $p \in M$. Take a chart $(W, \chi)$ at $G(F(p))$, a chart $(V, \psi)$ at $F(p)$ with $G(V) \subseteq W$, and a chart $(U, \varphi)$ at $p$ with $F(U) \subseteq V$. These exist by continuity, as above. Then
 $$ \chi \circ (G \circ F) \circ \varphi^{-1} = (\chi \circ G \circ \psi^{-1}) \circ (\psi \circ F \circ \varphi^{-1}) $$
 is a composite of smooth maps between open sets of Euclidean spaces, so it is smooth. For the identity, the local representative in the charts $\varphi$ and $\varphi$ is the identity of $\varphi(U)$. For a chart $\varphi$, give $U$ the chart $\varphi$ and $\varphi(U)$ the chart $\mathrm{id}$. Both local representatives of $\varphi$ and $\varphi^{-1}$ are then the identity of $\varphi(U)$.
+:::
+
+::: lean prop:tgt-composition
 :::
 
 The last statement says that, in the new language, a smooth chart is a smooth map with a smooth inverse. We now test the definition on the spaces of Chapter 1.
@@ -68,13 +74,16 @@ Let $F \colon SO(3) \to S^2$, $F(A) = A\mathbf{e}_3$, the image of the north pol
 A **diffeomorphism of manifolds** is a smooth map $F \colon M \to N$ that is a bijection and whose inverse $F^{-1} \colon N \to M$ is smooth. Two manifolds are **diffeomorphic** when there is a diffeomorphism between them.
 :::
 
+::: lean def:tgt-diffeomorphism
+:::
+
 For open sets of $\mathbb{R}^n$ with their identity charts, this is the [[diffeomorphism|diffeomorphism]] of N2. Diffeomorphic manifolds are the same for calculus. A diffeomorphism is a homeomorphism, and @prop:tgt-composition shows that the composite of two diffeomorphisms and the inverse of a diffeomorphism are diffeomorphisms. Each smooth chart $\varphi \colon U \to \varphi(U)$ is a diffeomorphism, by @prop:tgt-composition.
 
 Here are some first examples. The rotations of $S^2$ are diffeomorphisms of $S^2$, since a rotation $A$ and its inverse $A^{\mathsf T}$ are linear maps of $\mathbb{R}^3$. The antipodal map $\mathbf{x} \mapsto -\mathbf{x}$ is a diffeomorphism of $S^2$ for the same reason. In stereographic charts it reads $\varphi_S \circ (-\mathrm{id}) \circ \varphi_N^{-1}(\mathbf{u}) = -\mathbf{u}$. The torus $S^1 \times S^1 \subseteq \mathbb{R}^4$ and the torus of revolution in $\mathbb{R}^3$ are diffeomorphic, by the map that sends the two angles of one to the two angles of the other.
 
 Chapter 1 left a question about the line. The charts $\varphi(t) = t$ and $\psi(t) = t^3$ give two different maximal atlases on the set $\mathbb{R}$ (@prop:smf-cube-root). Let $\mathbb{R}_\psi$ be the line with the atlas of $\psi$, and $\mathbb{R}$ the line with the usual atlas.
 
-::: proposition prop:tgt-cube-root (The two lines are diffeomorphic)
+::: proposition prop:tgt-cube-root (The two lines are diffeomorphic) {lean="none: this library has not stated it yet"}
 The map $F \colon \mathbb{R}_\psi \to \mathbb{R}$, $F(t) = t^3$, is a diffeomorphism. So two different smooth structures on one set can give diffeomorphic manifolds.
 :::
 

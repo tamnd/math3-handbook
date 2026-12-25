@@ -35,6 +35,9 @@ $$ |Q_M - Q_N| = |Q_N| \, \Big| \prod_{n = N + 1}^{M} (1 + a_n) - 1 \Big| \le 2 
 The right side tends to $0$ as $N \to \infty$, so the $Q_N$ form a Cauchy sequence and have a limit $Q$. Since $|Q_N| \ge 0.35$, also $|Q| \ge 0.35$, and $Q \ne 0$.
 :::
 
+::: lean thm:ent-product-convergence
+:::
+
 For $a_n \ge 0$ the converse also holds. Expand the product: $\prod_{n \le N} (1 + a_n) \ge 1 + \sum_{n \le N} a_n$. So the product of $1 + a_n$ converges exactly when $\sum a_n$ converges. For complex $a_n$ the series $\sum a_n$ can converge while the product diverges (@exr:ent-products-converge).
 
 Logarithms give a second view. If $|a_n| < 1$, the principal logarithm (@def:cps-principal-log) gives $1 + a_n = e^{\operatorname{Log}(1 + a_n)}$, and $P_N = \exp \sum_{n \le N} \operatorname{Log}(1 + a_n)$. By @prop:cps-log-series, $|\operatorname{Log}(1 + a) - a| \le |a|^2$ for $|a| \le \frac{1}{2}$. So for absolutely convergent $\sum a_n$ the series of logarithms converges absolutely too.
@@ -61,6 +64,9 @@ So $(F_N)$ is uniformly Cauchy on $K$. The limit $F$ is holomorphic by @thm:cif-
 3. On the interior of $K$, minus the zeros of $f_1, \dots, f_{n_0 - 1}$,
 $$ \frac{F'}{F} = \sum_{n < n_0} \frac{f_n'}{f_n} + \frac{Q'}{Q} , \qquad \frac{Q_N'}{Q_N} = \sum_{n = n_0}^{N} \frac{f_n'}{f_n} . $$
 By @thm:cif-weierstrass, $Q_N' \to Q'$ locally uniformly. Since $|Q_N| \ge 0.35$, the quotients $Q_N'/Q_N$ converge locally uniformly to $Q'/Q$.
+:::
+
+::: lean thm:ent-product-holomorphic
 :::
 
 The formula @eq:ent-log-derivative is the reason why products and sums are close: the logarithmic derivative (@def:argp-log-derivative) turns a product into a sum. @sec:ent-sine uses it for the sine.

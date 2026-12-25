@@ -1,7 +1,7 @@
 ---
 title: "Hàm đệ quy nguyên thủy"
 source: content/F7-type-theory/08-inductive-types/03-indt-recursor.md
-source_hash: "bf17b7e9"
+source_hash: "ba29a6e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ trong đó $l_1 < \cdots < l_q$ là các đối số đệ quy, và $H_l = (\vec
 $$ T.\mathrm{rec} : \{\vec{p}\} \to \{\mathrm{motive}\} \to M_{c_1} \to \cdots \to M_{c_n} \to (t : T\,\vec{p}) \to \mathrm{motive}\,t. $$
 Bước của nó cho $c_j$, với $\vec{f}$ thay cho các trường hợp $f_1, \dots, f_n$, là
 $$ T.\mathrm{rec}\,\vec{f}\,(c_j\,\vec{a}) \to f_j\,\vec{a}\,h_{l_1} \cdots h_{l_q}, \qquad h_l = \lambda \vec{y}.\,T.\mathrm{rec}\,\vec{f}\,(a_l\,\vec{y}). $$
+:::
+
+::: lean def:indt-recursor
 :::
 
 Các bước này là các quy tắc ι của $T$, và gộp lại chúng tạo thành **phép ι-rút gọn**, phép tính toán của hàm khử. Với $r = 0$ hạng thức $h_l$ là $T.\mathrm{rec}\,\vec{f}\,a_l$. Trong Hệ T, $R_A\,a\,g\,n$ là `Nat.rec (motive := fun _ => A) a g n`, và hai bước của nó trong @def:indt-system-t là các quy tắc ι của `Nat`. Với `Nat` và một động cơ bất kỳ, định nghĩa cho @def:typ-recursor của F4, và các quy tắc ι cho hai phương trình của @thm:typ-nat-rec. @fig:indt-recursor vẽ công thức này.
@@ -68,6 +71,9 @@ Giả sử vế trái $T.\mathrm{rec}\,\vec{f}\,(c_j\,\vec{a})$ có kiểu, vớ
 Ở vế phải, $f_j : M_{c_j}$ áp dụng cho $a_1, \dots, a_m$ có kiểu $H_{l_1} \to \cdots \to H_{l_q} \to \mathrm{motive}\,(c_j\,\vec{a})$, với $\vec{a}$ đã cho được thế vào mỗi $H_l$; điều này được phép vì các giả thiết đứng sau mọi đối số trong $M_{c_j}$. Còn phải chứng minh $h_l : H_l$. Cho $A_l = (\vec{y} : \vec{B}) \to T\,\vec{p}$. Dưới các biến buộc $\vec{y} : \vec{B}$, hạng thức $a_l\,\vec{y}$ có kiểu $T\,\vec{p}$, nên $T.\mathrm{rec}\,\vec{f}\,(a_l\,\vec{y}) : \mathrm{motive}\,(a_l\,\vec{y})$, và phép trừu tượng theo $\vec{y}$ cho $h_l : H_l$. Vậy vế phải có kiểu $\mathrm{motive}\,(c_j\,\vec{a})$.
 :::
 
+::: lean thm:indt-recursor-type
+:::
+
 Giả thiết $H_l$ là kiểu của lời gọi đệ quy $h_l$, và bước này không cần gì hơn, nên động cơ có thể là một họ bất kỳ, và một hàm đệ quy nguyên thủy dùng được cho cả hàm lẫn chứng minh.
 
 ## Các bước trên giá trị
@@ -78,7 +84,7 @@ Giả thiết $H_l$ là kiểu của lời gọi đệ quy $h_l$, và bước n�
 Một bước ι trên một danh sách. Hàm đệ quy nguyên thủy tại `List.cons 1 [2]` trở thành trường hợp `f` áp dụng cho đầu, đuôi và hàm đệ quy nguyên thủy trên đuôi. Hàm tạo `cons` ở gốc, màu cam, bị tiêu thụ, còn đuôi, màu xanh lam, xuất hiện hai lần: một lần là đối số của `f` và một lần dưới hàm đệ quy nguyên thủy.
 :::
 
-::: proposition prop:indt-iota (Mỗi hàm tạo một bước ι)
+::: proposition prop:indt-iota (Mỗi hàm tạo một bước ι) {lean="none: các bước iota trên cú pháp của hạng thức không được định nghĩa trong Lean, nơi hàm đệ quy là một hàm"}
 Giả sử các đối số đệ quy của các hàm tạo của $T$ có dạng $T\,\vec{p}$, với $r = 0$. Cho $v$ là một hạng thức đóng dựng từ các hàm tạo, và cho $|v|$ là số lần xuất hiện của các hàm tạo của $T$ trong $v$. Cho $\vec{f}$ là các biến. Khi đó mọi dãy bước ι từ $T.\mathrm{rec}\,\vec{f}\,v$ đều hữu hạn, và mỗi dãy cực đại có $|v|$ bước và kết thúc ở một hạng thức không có hàm đệ quy nguyên thủy.
 :::
 
@@ -103,6 +109,9 @@ Phần 1 là @def:indt-recursor đọc với $\mathrm{motive}\,t$ là một mệ
 Với phần 2, ta chứng minh $g\,t = T.\mathrm{rec}\,\vec{f}\,t$ bằng phần 1, với động cơ `fun t => g t = T.rec f⃗ t`. Tại $c_j\,\vec{a}$ các giả thiết cho $g\,(a_l\,\vec{y}) = T.\mathrm{rec}\,\vec{f}\,(a_l\,\vec{y})$ với mọi $\vec{y}$, nên $\lambda \vec{y}.\,g\,(a_l\,\vec{y}) = h_l$ theo tính ngoại diên của hàm, điều không cần đến khi $r = 0$. Khi đó
 $$ g\,(c_j\,\vec{a}) = f_j\,\vec{a}\,(\lambda \vec{y}.\,g\,(a_l\,\vec{y}))_l = f_j\,\vec{a}\,(h_l)_l = T.\mathrm{rec}\,\vec{f}\,(c_j\,\vec{a}), $$
 theo phương trình cho $g$ và theo quy tắc ι.
+:::
+
+::: lean prop:indt-induction
 :::
 
 Với `Nat`, phần 2 là tính duy nhất trong @thm:typ-nat-rec. Trong Lean, một chứng minh bằng quy nạp trên danh sách là `List.rec` với một động cơ trong `Prop`, và một bước ι là một đẳng thức định nghĩa mà `rfl` chứng minh được:

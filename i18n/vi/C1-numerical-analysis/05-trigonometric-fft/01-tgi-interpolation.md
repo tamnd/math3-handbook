@@ -1,7 +1,7 @@
 ---
 title: Nội suy dữ liệu tuần hoàn
 source: content/C1-numerical-analysis/05-trigonometric-fft/01-tgi-interpolation.md
-source_hash: "9c0b0f03"
+source_hash: "17b20b8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Biến đổi ngược cũng là một biến đổi thuận: $f = \frac{1}{N} \
 Theo @prop:cip-dft-unitary, ma trận $U$ với các phần tử $\omega^{jk}/\sqrt{N}$ là unita, và $F = \sqrt{N} \, U^{*} f$. Vậy $f = U U^{*} f = \frac{1}{\sqrt{N}} U F$, đó là @eq:tgi-inverse. Với khẳng định thứ hai, $G_j = \sum_k \overline{F_k} \, \omega^{-jk}$, nên $\overline{G_j} = \sum_k F_k \, \omega^{jk} = N f_j$.
 :::
 
+::: lean prop:tgi-inverse
+:::
+
 Vậy một chương trình cho biến đổi thuận cũng tính được biến đổi ngược, với hai phép lấy liên hợp và một phép chia cho $N$.
 
 ## Đa thức nội suy
@@ -38,6 +41,9 @@ $$ p(x) = \sum_{k = -n}^{n} \tilde{c}_k \, e^{ikx} . $$
 Với $N = 2n$ chẵn, nó là
 $$ p(x) = \sum_{k = -n + 1}^{n - 1} \tilde{c}_k \, e^{ikx} + \tilde{c}_n \cos nx . $$ {#eq:tgi-interpolant}
 Trong cả hai trường hợp, $\tilde{c}_k$ cho bởi @eq:tgi-coefficients.
+:::
+
+::: lean def:tgi-interpolant
 :::
 
 Ta viết $\mathcal{T}_N$ cho không gian sinh bởi các sóng của định nghĩa: $e^{ikx}$ với $\lvert k \rvert \le n$ khi $N$ lẻ, và $e^{ikx}$ với $\lvert k \rvert < n$ cùng với $\cos nx$ khi $N$ chẵn. Trong cả hai trường hợp, nó có số chiều $N$.
@@ -52,6 +58,9 @@ Tại $x_j$ ta có $e^{ikx_j} = \omega^{jk}$, và với $N$ chẵn còn có $\co
 Ánh xạ gửi một hàm của $\mathcal{T}_N$ đến $N$ giá trị của nó tại các điểm là tuyến tính, từ một không gian có số chiều $N$ vào $\mathbb{C}^{N}$. Ta đã chỉ ra rằng nó là toàn ánh, nên nó cũng là đơn ánh, và đa thức nội suy trong $\mathcal{T}_N$ là duy nhất.
 
 Với $f_j$ thực, $\overline{\tilde{c}_k} = \frac{1}{N} \sum_j f_j \, \omega^{jk} = \tilde{c}_{-k}$. Vậy các số hạng ứng với $k$ và $-k$ là liên hợp của nhau và tổng của chúng là thực, số hạng $k = 0$ là thực, và với $N$ chẵn, hệ số $\tilde{c}_n = \frac{1}{N} \sum_j (-1)^{j} f_j$ là thực.
+:::
+
+::: lean thm:tgi-interpolant
 :::
 
 Với dữ liệu thực, cặp số hạng $k$ và $-k$ là $2 \operatorname{Re}(\tilde{c}_k e^{ikx}) = a_k \cos kx + b_k \sin kx$ với $a_k = 2 \operatorname{Re} \tilde{c}_k$ và $b_k = -2 \operatorname{Im} \tilde{c}_k$. Vậy $p$ là một tổng các côsin và sin, trong đó côsin cao nhất bị chia đôi, theo nghĩa hệ số của nó là $\tilde{c}_n$ chứ không phải $2\tilde{c}_n$.

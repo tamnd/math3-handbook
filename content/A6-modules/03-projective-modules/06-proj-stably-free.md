@@ -8,6 +8,9 @@ title: Stably free modules
 A left $R$-module $P$ is a **stably free module** when $P \oplus R^m \cong R^n$ for some $m$ and $n$.
 :::
 
+::: lean def:proj-stably-free
+:::
+
 A free module of finite rank is stably free, with $m = 0$, and a stably free module is projective, as a direct summand of $R^n$. The ideal $I$ of @sec:proj-ideal is projective and not stably free. By part 3 of @thm:proj-steinitz, applied to $I \oplus R^m = R^{(m + 1) - 1} \oplus I$ and $R^n = R^{n - 1} \oplus R$, an isomorphism $I \oplus R^m \cong R^n$ would need $n = m + 1$ and $I = \lambda R$, and $I$ is not principal. So the three classes are different:
 $$ \text{free of finite rank} \subsetneq \text{stably free} \subsetneq \text{finitely generated projective} , $$
 and this section shows that the first inclusion is strict.
@@ -20,7 +23,7 @@ So the kernel of a unimodular row is stably free. For $n = 2$ it is free, with t
 
 Let $R = \mathbb{R}[x, y, z]/(x^2 + y^2 + z^2 - 1)$. Each element of $R$ is a polynomial function on the sphere $S^2 = \{p \in \mathbb{R}^3 : |p| = 1\}$, since the polynomial $x^2 + y^2 + z^2 - 1$ is $0$ on $S^2$. The row $w = (x, y, z)$ is unimodular, with $b = w$, since $x^2 + y^2 + z^2 = 1$ in $R$. Let $K$ be the kernel of $w: R^3 \to R$. An element $u = (u_1, u_2, u_3)$ of $K$ satisfies $xu_1 + yu_2 + zu_3 = 0$, so at each point $p$ of the sphere the vector $u(p)$ is orthogonal to $p$. So $K$ is a module of tangent vector fields on the sphere, with polynomial coordinates.
 
-::: proposition prop:proj-sphere (The tangent module of the sphere)
+::: proposition prop:proj-sphere (The tangent module of the sphere) {lean="none: the proof needs the hairy ball theorem, which Mathlib does not have"}
 Let $R$, $w$ and $K$ be as above. Then $R^3 = K \oplus Rw$, so $K \oplus R \cong R^3$ and $K$ is stably free. The module $K$ is not free.
 :::
 
@@ -42,7 +45,7 @@ The same module gives the idempotents promised in @sec:proj-idempotents. Let $w$
 
 Over the polynomial ring $\mathbb{R}[x, y, z]$ itself no such example exists. Serre asked in 1955 whether every finitely generated projective module over a polynomial ring $k[x_1, \dots, x_n]$ over a field is free [@serre1955]. Quillen and Suslin answered the question in 1976, independently and by different methods [@quillen1976; @suslin1976].
 
-::: theorem thm:proj-quillen-suslin (Quillen-Suslin)
+::: theorem thm:proj-quillen-suslin (Quillen-Suslin) {lean="none: the Quillen-Suslin theorem is not in Mathlib"}
 Let $k$ be a field. Every finitely generated projective module over $k[x_1, \dots, x_n]$ is free.
 :::
 

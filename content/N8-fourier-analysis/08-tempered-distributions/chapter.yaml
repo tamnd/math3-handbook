@@ -1,0 +1,5 @@
+title: "Tempered distributions and their Fourier transforms"
+budget: 30
+concepts: [tempered-distribution, temperate-growth, fourier-transform-distribution, dirac-comb, periodic-distribution, sobolev-space]
+figures: [n8-tdis-opening, n8-tdis-classes, n8-tdis-not-tempered, n8-tdis-sign, n8-tdis-milestone, n8-tdis-comb, n8-tdis-delta, n8-tdis-sobolev, n8-tdis-helmholtz]
+sources: [sobolev1938, schwartz1950, bochner1932, hormander1983, folland1999, mathlib2026]

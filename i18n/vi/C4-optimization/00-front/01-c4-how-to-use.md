@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/C4-optimization/00-front/01-c4-how-to-use.md
-source_hash: "5f7686e2"
+source_hash: "234505c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,13 +32,13 @@ Khi học xong cuốn sách, bạn có thể:
 - đi theo đường trung tâm của một bài toán quy hoạch tuyến tính bằng một phương pháp hàm chắn, và giải thích vì sao số bước Newton tăng như $\sqrt{m} \log(1/\varepsilon)$;
 - tính các toán tử gần kề, chạy ISTA và FISTA trên lasso, và chạy ADMM trên một bài toán tách được;
 - chạy phương pháp hạ gradient ngẫu nhiên trên một tổng hữu hạn, chọn các độ dài bước của nó, và chứng minh tốc độ của nó theo kỳ vọng, có và không có giảm phương sai;
-- nói điều gì có thể và không thể bảo đảm khi không có tính lồi: hội tụ đến các điểm dừng, điều kiện Polyak-Łojasiewicz, thoát khỏi các điểm yên ngựa chặt, và độ khó của việc quyết định một điểm có là cực tiểu địa phương hay không.
+- nói điều gì có thể và không thể bảo đảm khi không có tính lồi: hội tụ đến các điểm dừng, điều kiện Polyak-Łojasiewicz, thoát khỏi các điểm yên ngựa ngặt, và độ khó của việc quyết định một điểm có là cực tiểu địa phương hay không.
 
 ## Cuốn sách này dành cho ai
 
 Cuốn sách dành cho sinh viên năm thứ ba đại học đã học xong N2 Giải tích nhiều biến, N3 Giải tích thực và A2 Đại số tuyến tính nâng cao, và do đó N1 Giải tích, A1 Đại số tuyến tính và F1 Chứng minh. Nó cũng dành cho các kỹ sư, nhà kinh tế, nhà khoa học và lập trình viên gọi một bộ giải cho quy hoạch tuyến tính hay huấn luyện một mô hình bằng một thư viện. Họ có thể học được bộ giải tính gì, câu trả lời của nó bảo đảm điều gì, và vì sao một phương pháp nhanh trên bài toán này và chậm trên bài toán khác. C5 Phân tích dữ liệu bắt đầu từ cuốn sách này. C7 Tối ưu tổ hợp, C17 Giải tích lồi, C21 Lý thuyết trò chơi, C22 Toán tài chính và C24 Lý thuyết điều khiển, những cuốn chưa được viết, cũng sẽ bắt đầu từ nó.
 
-Bạn cần N2, N3 và A2, và qua chúng là N1, A1 và F1. Cuốn sách dùng một số chương của chúng nhiều nhất. Từ N2 nó dùng Chương 1 về chuẩn và siêu phẳng, Chương 2 về tập compact và giá trị cực trị, và các Chương 4 đến 6 về đạo hàm, ma trận Hesse và công thức Taylor. Nó cũng dùng Chương 7 của N2 về cực trị và hàm lồi, Mục 8.7 về phương pháp Newton, và Chương 9 về nhân tử Lagrange. Từ N3 nó dùng các Chương 3 và 4 về tính đầy đủ và tính compact, Chương 5 về ánh xạ Lipschitz, và Chương 8 về ánh xạ co. Từ A1 nó dùng Chương 2 về phép khử, các Chương 10 và 11 về phép chiếu và bình phương tối thiểu, và các Chương 12 và 13 về ma trận xác định dương và phân tích giá trị kỳ dị. Từ A2 nó dùng Chương 3 về đối ngẫu, Chương 9 về định lý phổ, Chương 10 về luật quán tính Sylvester, Chương 13 về chuẩn của ma trận, và Chương 14 về không gian con Krylov. Nhiều bạn đọc cũng đã đọc C1 Giải tích số, cuốn trình bày phương pháp Newton cho hệ và phương pháp gradient liên hợp, hoặc đọc C3 Đại số tuyến tính số cùng lúc. Ngoài các mục Liên hệ, chỉ Mục 6.5 và 6.7 và một bài tập của Chương 8 trích kết quả của C1: tốc độ của phương pháp đường dốc nhất, sự hội tụ của phép lặp Gauss-Seidel và cấp của phương pháp cát tuyến. Phần còn lại của cuốn sách không cần C1 hay C3, nhưng nó nói chỗ chúng gặp nhau. Hãy làm bài kiểm tra @sec:c4-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
+Bạn cần N2, N3 và A2, và qua chúng là N1, A1 và F1. Cuốn sách dùng một số chương của chúng nhiều nhất. Từ N2 nó dùng Chương 1 về chuẩn và siêu phẳng, Chương 2 về tập compact và giá trị cực trị, và các Chương 4 đến 6 về đạo hàm, ma trận Hesse và công thức Taylor. Nó cũng dùng Chương 7 của N2 về cực trị và hàm lồi, Mục 8.7 về phương pháp Newton, và Chương 9 về nhân tử Lagrange. Từ N3 nó dùng các Chương 3 và 4 về tính đầy đủ và tính compact, Chương 5 về ánh xạ Lipschitz, và Chương 8 về ánh xạ co. Từ A1 nó dùng Chương 2 về phép khử, các Chương 10 và 11 về phép chiếu và bình phương tối thiểu, và các Chương 12 và 13 về ma trận xác định dương và phân tích giá trị kỳ dị. Từ A2 nó dùng Chương 3 về đối ngẫu, Chương 9 về định lý phổ, Chương 10 về luật quán tính Sylvester, Chương 13 về chuẩn của ma trận, và Chương 14 về không gian con Krylov. Nhiều bạn đọc cũng đã đọc C1 Giải tích số, cuốn trình bày phương pháp Newton cho hệ và phương pháp gradient liên hợp, hoặc đọc C3 Đại số tuyến tính số cùng lúc. Ngoài các mục Liên hệ, chỉ Mục 6.5 và 6.7 và một bài tập của Chương 8 trích kết quả của C1. Đó là tốc độ của phương pháp đường dốc nhất, sự hội tụ của phép lặp Gauss-Seidel và cấp của phương pháp cát tuyến. Phần còn lại của cuốn sách không cần C1 hay C3, nhưng nó nói chỗ chúng gặp nhau. Hãy làm bài kiểm tra @sec:c4-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
 ## Một chương diễn ra thế nào
 

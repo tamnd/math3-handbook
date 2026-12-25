@@ -10,7 +10,7 @@ Vành $\mathbb{Z}[i]$ các số nguyên Gauss là một miền Euclid (@prop:ufd
 
 ## Số nguyên tố nằm dưới một số nguyên tố Gauss
 
-Cho $\pi$ là một số nguyên tố Gauss. Tập $(\pi) \cap \mathbb{Z}$ là một iđêan nguyên tố của $\mathbb{Z}$: nó là tạo ảnh của iđêan nguyên tố $(\pi)$ qua phép nhúng $\mathbb{Z}$ vào $\mathbb{Z}[i]$ (@prop:rquo-image-preimage). Nó chứa $N(\pi) = \pi \bar\pi \neq 0$, nên nó bằng $p\mathbb{Z}$ với một số nguyên tố $p$. Khi đó $\pi \mid p$, nên $N(\pi) \mid N(p) = p^2$, và $N(\pi)$ bằng $p$ hoặc $p^2$. Vậy mỗi số nguyên tố Gauss chia hết đúng một số nguyên tố $p$ của $\mathbb{Z}$, và để tìm các số nguyên tố Gauss, ta phân tích mỗi $p$ trong $\mathbb{Z}[i]$.
+Cho $\pi$ là một số nguyên tố Gauss. Tập $(\pi) \cap \mathbb{Z}$ là một iđêan nguyên tố của $\mathbb{Z}$: nó là nghịch ảnh của iđêan nguyên tố $(\pi)$ qua phép nhúng $\mathbb{Z}$ vào $\mathbb{Z}[i]$ (@prop:rquo-image-preimage). Nó chứa $N(\pi) = \pi \bar\pi \neq 0$, nên nó bằng $p\mathbb{Z}$ với một số nguyên tố $p$. Khi đó $\pi \mid p$, nên $N(\pi) \mid N(p) = p^2$, và $N(\pi)$ bằng $p$ hoặc $p^2$. Vậy mỗi số nguyên tố Gauss chia hết đúng một số nguyên tố $p$ của $\mathbb{Z}$, và để tìm các số nguyên tố Gauss, ta phân tích mỗi $p$ trong $\mathbb{Z}[i]$.
 
 ::: proposition prop:ufd-gaussian-mod-p (Các số nguyên Gauss modulo p)
 Với một số nguyên tố $p$ của $\mathbb{Z}$,

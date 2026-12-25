@@ -1,0 +1,9 @@
+title: "Mặt hyperbolic và nhóm Fuchs"
+budget: 34
+concepts: [fuchsian-group, elliptic-point-fuchsian, dirichlet-domain, side-pairing, poincare-polygon-theorem, triangle-group, cusp-fuchsian-group, signature-fuchsian-group, modular-curve, moduli-space-surfaces, teichmuller-space]
+figures: [g6-fuch-opening, g6-fuch-octagon, g6-fuch-klein, g6-fuch-types, g6-fuch-dirichlet, g6-fuch-modular, g6-fuch-reduction, g6-fuch-triangle, g6-fuch-x011, g6-fuch-pants]
+sources: [klein1879, poincare1882, frickeklein1897, teichmuller1940, siegel1945, beardon1983, katok1992, levy1999, elkies1999, cremona1997, diamond2005, fenchelnielsen2003, acampo2016, mathlib2026]
+source: content/G6-riemann-surfaces/10-fuchsian-groups/chapter.yaml
+source_hash: "60beaf94"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,12 @@
+key: sweldens1996
+type: article
+authors: [Wim Sweldens]
+title: "The lifting scheme: a custom-design construction of biorthogonal wavelets"
+journal: Applied and Computational Harmonic Analysis
+volume: 3
+number: 2
+year: 1996
+pages: 186-200
+doi: 10.1006/acha.1996.0015
+open: true
+note: Builds biorthogonal wavelets from simple steps that are easy to undo.

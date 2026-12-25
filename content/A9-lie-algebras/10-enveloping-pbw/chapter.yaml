@@ -1,0 +1,5 @@
+title: The universal enveloping algebra and the PBW theorem
+budget: 30
+concepts: [universal-enveloping-algebra, filtered-algebra, associated-graded-algebra, pbw-theorem, pbw-basis, free-lie-algebra]
+figures: [a9-pbw-opening, a9-pbw-universal, a9-pbw-filtration, a9-pbw-staircase, a9-pbw-reordering, a9-pbw-weights, a9-pbw-weyl-compare, a9-pbw-brackets, a9-pbw-free-dims]
+sources: [poincare1900a, birkhoff1937, witt1937a, grivel2004, tonthattran1999, hall1950, jacobson1962, humphreys1972, mathlib2026]

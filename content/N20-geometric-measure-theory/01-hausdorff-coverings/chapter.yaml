@@ -1,0 +1,5 @@
+title: "Hausdorff measure and covering theorems"
+budget: 34
+concepts: [spherical-measure, steiner-symmetrization, isodiametric-inequality, derivative-of-measure, measure-density, radon-vector-measure, weak-star-convergence-measures]
+figures: [n20-hcov-opening, n20-hcov-constant, n20-hcov-steiner, n20-hcov-isodiametric, n20-hcov-fill, n20-hcov-besicovitch, n20-hcov-colors, n20-hcov-density, n20-hcov-oscillation]
+sources: [federer1969, evansgariepy2015, mattila1995, simon1983a, caratheodory1914, hausdorff1918, steiner1838, bieberbach1915, vitali1908, besicovitch1945, besicovitch1946, furediloeb1994, mathlib2026]

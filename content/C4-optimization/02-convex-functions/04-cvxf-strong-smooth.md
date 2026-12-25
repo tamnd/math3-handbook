@@ -40,7 +40,7 @@ $$ f(y) - f(x) - \langle \nabla f(x), y - x \rangle = \int_0^1 \langle \nabla f(
 By the Cauchy-Schwarz inequality and the Lipschitz condition, the integrand is at most $L t \lVert y - x \rVert^2$, and $\int_0^1 L t \, dt = \frac{L}{2}$.
 :::
 
-The **descent lemma** needs no convexity. @fig:cvxf-strong-smooth shows the two bounds together: at each point $x$ the graph of a function that is $\mu$-strongly convex and L-smooth lies between two parabolas that touch it at $x$, with the curvatures $\mu$ and $L$.
+The **descent lemma** needs no convexity. @fig:cvxf-strong-smooth shows the two bounds together. At each point $x$, the graph of a function that is $\mu$-strongly convex and L-smooth lies between two parabolas that touch it at $x$, with the curvatures $\mu$ and $L$.
 
 ::: figure fig:cvxf-strong-smooth {fig=c4-cvxf-strong-smooth width=0.8}
 The function $f(x) = \log(1 + e^x) + \frac{1}{10} x^2$ is strongly convex with $\mu = 0.2$ and L-smooth with $L = 0.45$. At $x = 1$ its graph lies between the lower parabola of @eq:cvxf-strong-lower and the upper parabola of @eq:cvxf-descent. Both touch the graph at $x = 1$, and both have the tangent line there, drawn thin, as their common tangent.
@@ -58,7 +58,7 @@ A strongly convex function has exactly one minimizer. By @eq:cvxf-strong-lower i
 
 For a matrix inequality, $A \preceq B$ means that $B - A$ is positive semidefinite.
 
-::: proposition prop:cvxf-hessian-bounds (Strong convexity and smoothness by the Hessian)
+::: proposition prop:cvxf-hessian-bounds (Strong convexity and smoothness by the Hessian) {lean="none: Mathlib has no Hessian test for convexity in several variables"}
 Let $f$ be of class $C^2$, and let $0 < \mu \le L$.
 
 1. The function $f$ is strongly convex with the modulus $\mu$ if and only if $\mu I \preceq \nabla^2 f(x)$ for all $x$.
@@ -82,7 +82,7 @@ Least squares is the running example of the later chapters. For $f(x) = \frac12 
 
 For a convex and L-smooth function the gradient has a property stronger than monotonicity. Chapter 6 uses it to prove the rate of gradient descent without strong convexity.
 
-::: proposition prop:cvxf-cocoercive (Co-coercivity of the gradient)
+::: proposition prop:cvxf-cocoercive (Co-coercivity of the gradient) {lean="none: the proof needs a chain of bounds on smooth convex functions that Mathlib does not have"}
 Let $f$ be convex and L-smooth. Then for all $x, y$
 $$ \langle \nabla f(x) - \nabla f(y), x - y \rangle \ge \frac1L \lVert \nabla f(x) - \nabla f(y) \rVert^2 . $$ {#eq:cvxf-cocoercive}
 :::

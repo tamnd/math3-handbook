@@ -12,6 +12,9 @@ $$ Y_{ij} = \mu + \tau_i + \beta_j + \varepsilon_{ij} , \qquad \textstyle\sum_i 
 with independent $\varepsilon_{ij} \sim \mathcal{N}(0, \sigma^2)$, for the treatment $i$ in the block $j$.
 :::
 
+::: lean def:anova-block-design
+:::
+
 This is the two-way model with $n = 1$ and no interaction. The sums of squares of treatments and blocks are $\operatorname{SS}_{\text{tr}} = b\sum_i (\overline{Y}_{i\cdot} - \overline{Y})^2$ and $\operatorname{SS}_{\text{bl}} = k\sum_j (\overline{Y}_{\cdot j} - \overline{Y})^2$. The error is the part that was the interaction:
 $$ \operatorname{SSE} = \sum_{i,j} (Y_{ij} - \overline{Y}_{i\cdot} - \overline{Y}_{\cdot j} + \overline{Y})^2 , $$
 with $(k - 1)(b - 1)$ degrees of freedom. The proof of @thm:anova-two-way-decomposition, with $n = 1$, gives $\operatorname{SST} = \operatorname{SS}_{\text{tr}} + \operatorname{SS}_{\text{bl}} + \operatorname{SSE}$. In this model the mean vector has no part in the interaction space, so $\frac{\operatorname{SSE}}{\sigma^2} \sim \chi^2((k - 1)(b - 1))$. If all $\tau_i = 0$, then $F = \frac{\operatorname{SS}_{\text{tr}}/(k - 1)}{\operatorname{SSE}/((k - 1)(b - 1))} \sim F(k - 1, (k - 1)(b - 1))$.
@@ -57,6 +60,9 @@ $$ F = \Big(\frac{\overline{d}}{s_d/\sqrt b}\Big)^2 . $$
 For $k = 2$, $\overline{Y}_{1\cdot} - \overline{Y} = \frac{\overline{d}}{2}$ and $\overline{Y}_{2\cdot} - \overline{Y} = -\frac{\overline{d}}{2}$, so $\operatorname{SS}_{\text{tr}} = 2b\frac{\overline{d}^2}{4} = \frac{b\overline{d}^2}{2}$. The residual of the unit $(1, j)$ is
 $$ Y_{1j} - \tfrac12(Y_{1j} + Y_{2j}) - \overline{Y}_{1\cdot} + \overline{Y} = \tfrac12 d_j - \tfrac12\overline{d} , $$
 and the residual of $(2, j)$ is its negative. So $\operatorname{SSE} = \frac12\sum_j (d_j - \overline{d})^2 = \frac{(b - 1)s_d^2}{2}$ with $b - 1$ degrees of freedom. Then $F = \frac{b\overline{d}^2/2}{s_d^2/2} = \frac{b\overline{d}^2}{s_d^2}$.
+:::
+
+::: lean prop:anova-paired-as-block
 :::
 
 ::: example ex:anova-sleep-blocks (Student's sleep data)

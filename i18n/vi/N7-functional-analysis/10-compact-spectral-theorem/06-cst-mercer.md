@@ -1,7 +1,7 @@
 ---
 title: "Định lý Mercer"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/06-cst-mercer.md
-source_hash: "574f22f1"
+source_hash: "350c240a"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Một hàm liên tục $k$ trên $[a, b]^2$ được gọi là một **hạch Me
 $$ \sum_{i, j = 1}^{m} \overline{c_i} \, k(x_i, x_j) \, c_j \ge 0 . $$
 :::
 
+::: lean def:cst-positive-kernel
+:::
+
 Vậy mỗi ma trận $(k(x_i, x_j))$ là nửa xác định dương, và $k(x, x) \ge 0$. Theo @thm:cst-hilbert-schmidt-kernel trên $[a, b]$, $T_k$ compact, và tính đối xứng của $k$ làm cho nó tự liên hợp.
 
 Điều kiện này làm cho $T_k$ dương. Với $f$ liên tục, $\langle f, T_k f \rangle$ là giới hạn của các tổng Riemann $h^2 \sum_{i, j} \overline{f(x_i)} k(x_i, x_j) f(x_j) \ge 0$ lấy trên các trung điểm $x_i$ của $m$ đoạn con có độ dài $h$. Các hàm liên tục trù mật trong $L^2[a, b]$, nên $\langle f, T_k f \rangle \ge 0$ với mỗi $f$. @exr:cst-mercer-positive chứng minh chiều ngược lại.
@@ -34,7 +37,7 @@ $$ \min(x, y) = \int_0^1 \mathbb{1}_{[0, x]} \mathbb{1}_{[0, y]} \, dt , \qquad 
 
 ## Định lý Mercer
 
-::: theorem thm:cst-mercer (Định lý Mercer)
+::: theorem thm:cst-mercer (Định lý Mercer) {lean="none: Mathlib has no theorem of Mercer and no expansion of a continuous kernel in eigenfunctions"}
 Cho $k$ là một hạch Mercer trên $[a, b]^2$, và cho $\mu_n$ và $e_n$ là các trị riêng và các hàm riêng liên tục của $T_k$, như trong @thm:cst-spectral. Khi đó
 $$ k(x, y) = \sum_n \mu_n \, e_n(x) \, \overline{e_n(y)} , $$ {#eq:cst-mercer}
 và chuỗi hội tụ tuyệt đối và đều trên $[a, b]^2$. Nói riêng,
@@ -53,6 +56,9 @@ $$ \sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6} . $$
 Nhân $\min(x, y) - x y$ của $K$ là một hạch Mercer theo @eq:cst-gram-kernels. Các trị riêng của nó là $1/(n^2 \pi^2)$, và $k(x, x) = x (1 - x)$. Theo @eq:cst-trace, $\sum_n 1/(n^2 \pi^2) = \int_0^1 x (1 - x) \, dx = \frac16$.
 :::
 
+::: lean prop:cst-basel
+:::
+
 ## Nhân $\min(x, y)$
 
 Nhân $\min(x, y)$ là hiệp phương sai của chuyển động Brown. @fig:cst-min-kernel vẽ nó như một hàm của $x$, cùng với các hàm riêng đầu tiên của nó.
@@ -61,7 +67,7 @@ Nhân $\min(x, y)$ là hiệp phương sai của chuyển động Brown. @fig:cs
 Trái: nhân $\min(x, y)$ như một hàm của $x \in [0, 1]$ với $y = 0.25, 0.5, 0.75, 1$. Phải: các hàm riêng $\sqrt2 \sin((n - \frac12) \pi x)$ với $n = 1, 2, 3$.
 :::
 
-::: proposition prop:cst-min-kernel (Nhân $\min(x, y)$)
+::: proposition prop:cst-min-kernel (Nhân $\min(x, y)$) {lean="none: Mathlib does not have the complete system of sines with half-integer frequencies on an interval"}
 Toán tử tích phân trên $L^2[0, 1]$ với nhân $\min(x, y)$ là $V V^*$. Các trị riêng của nó là $1/((n - \frac12)^2 \pi^2)$, $n \ge 1$, với các hàm riêng $\sqrt2 \sin((n - \frac12) \pi x)$, và
 $$ \min(x, y) = \sum_{n=1}^{\infty} \frac{2 \sin((n - \frac12) \pi x) \sin((n - \frac12) \pi y)}{(n - \frac12)^2 \pi^2} $$
 đều trên $[0, 1]^2$. Vết của nó bằng $\frac12$.
@@ -79,6 +85,9 @@ Các trị riêng của $V^* V$ và $V V^*$ trùng nhau, nhưng các hàm riêng
 
 ::: definition def:cst-trace-class (Toán tử lớp vết)
 Một toán tử compact $T \colon H_1 \to H_2$ giữa các không gian Hilbert được gọi là một **toán tử lớp vết** nếu $\sum_n s_n(T) < \infty$. Nếu $T \in B(H)$ dương và thuộc lớp vết thì vết của nó là $\operatorname{tr} T = \sum_n \mu_n$.
+:::
+
+::: lean def:cst-trace-class
 :::
 
 Giữa các không gian khả li, một toán tử lớp vết là một toán tử Hilbert-Schmidt, vì $\sum_n s_n^2 \le s_1 \sum_n s_n$. Theo @thm:cst-mercer, mỗi hạch Mercer cho một toán tử lớp vết có vết bằng tích phân trên đường chéo, chẳng hạn $\operatorname{tr} K = \frac16$.

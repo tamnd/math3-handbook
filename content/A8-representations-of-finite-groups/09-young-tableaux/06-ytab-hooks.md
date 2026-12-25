@@ -13,6 +13,9 @@ Let $\lambda$ be a partition and $(i, j)$ a box of $\lambda$. The hook of $(i, j
 $$ h(i, j) = (\lambda_i - j) + (\lambda'_j - i) + 1 . $$
 :::
 
+::: lean def:ytab-hook
+:::
+
 The two terms count the boxes to the right of $(i, j)$ and the boxes below it. A box has $h(i, j) = 1$ exactly when it is a corner. Reflection in the diagonal sends the hook of $(i, j)$ in $\lambda$ to the hook of $(j, i)$ in $\lambda'$. @fig:ytab-hooks shows the hook lengths of $(4, 3, 2, 1)$.
 
 ::: figure fig:ytab-hooks {fig=a8-ytab-hooks width=0.95}
@@ -31,7 +34,7 @@ The hook walk on $\lambda$ chooses a box of $\lambda$, each with the probability
 A hook walk on $(4, 3, 2, 1)$. It starts at $(1, 1)$, moves along the hook of $(1, 1)$ to $(1, 3)$, and then along the hook of $(1, 3)$ to the corner $(2, 3)$. Its probability is $\frac{1}{10} \cdot \frac{1}{6} \cdot \frac{1}{2}$.
 :::
 
-::: theorem thm:ytab-hook-length (The hook length formula)
+::: theorem thm:ytab-hook-length (The hook length formula) {lean="none: Mathlib does not have the hook length formula, and its proof is long and left to a later pass"}
 For every partition $\lambda$ of $n$,
 $$ f^\lambda = \frac{n!}{\prod_{(i, j) \in \lambda} h(i, j)} . $$ {#eq:ytab-hook-length}
 :::

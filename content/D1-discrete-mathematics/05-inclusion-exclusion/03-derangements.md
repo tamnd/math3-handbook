@@ -12,6 +12,9 @@ Number the guests and their hats $1, \dots, n$. A return of the hats is a permut
 Let $\sigma$ be a permutation of a finite set $A$. A fixed point of $\sigma$ is an element $a \in A$ with $\sigma(a) = a$. A **derangement** of $A$ is a permutation of $A$ with no fixed point. We write $D_n$ for the number of derangements of $[n]$.
 :::
 
+::: lean def:derangement
+:::
+
 The identity permutation of $[n]$ is not a derangement when $n \ge 1$, since each element is a fixed point. The permutation $\sigma$ of $[4]$ with $\sigma(1), \sigma(2), \sigma(3), \sigma(4) = 2, 1, 4, 3$, which we write as the word 2143 as in Chapter 2, is a derangement. The word 2134 is not, since $\sigma(3) = 3$. The only permutation of $\varnothing$ is the empty function, and it has no fixed point, so $D_0 = 1$. Also $D_1 = 0$, $D_2 = 1$ (the word 21) and $D_3 = 2$ (the words 231 and 312). @fig:ie-hats lists the derangements of $[4]$.
 
 ::: figure fig:ie-hats {fig=d1-derangements-hats width=0.85}
@@ -49,6 +52,9 @@ For $n \ge 1$, $D_n = n D_{n-1} + (-1)^n$.
 By @eq:ie-derangements, $D_n$ is the sum of $(-1)^k n!/k!$ for $k = 0, \dots, n$. The terms with $k \le n - 1$ are $n$ times the terms of $D_{n-1}$, since $n!/k! = n \cdot (n-1)!/k!$. The last term is $(-1)^n n!/n! = (-1)^n$.
 :::
 
+::: lean prop:ie-derangement-step
+:::
+
 So $D_5 = 5 \cdot 9 - 1 = 44$ and $D_6 = 6 \cdot 44 + 1 = 265$. @exr:ie-derangement-recurrence proves a second recurrence by counting, without the formula, and Chapter 7 finds the formula again with a generating function.
 
 ::: example ex:ie-fixed-points (Exactly $k$ fixed points)
@@ -83,6 +89,9 @@ and $D_n$ is the integer nearest to $n!/e$.
 
 ::: proof
 The series $\sum_k (-1)^k / k!$ is an [[alternating-series|alternating series]] whose terms $1/k!$ decrease to 0. By the alternating series test (N1, @thm:alternating-series-test) the distance from its sum $1/e$ to the partial sum up to $k = n$ is at most the next term, $1/(n+1)!$. Multiply by $n!$: $\lvert D_n - n!/e \rvert \le 1/(n+1)$, which is less than $1/2$ for $n \ge 2$. For $n = 1$, $D_1 = 0$ and $1/e < 1/2$. So no integer other than $D_n$ is as close to $n!/e$.
+:::
+
+::: lean prop:ie-derangement-limit
 :::
 
 @fig:ie-ratio shows how fast the proportion settles. Already for 6 guests the chance that nobody gets their own hat is $265/720 = 0.3681$, and with a hundred guests it is the same to more than one hundred decimal places. The answer hardly depends on the number of guests, which surprises most people the first time they meet it.

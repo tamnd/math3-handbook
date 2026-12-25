@@ -1,7 +1,7 @@
 ---
 title: "Mảng hậu tố"
 source: content/D12-algorithms/10-strings/06-str-suffix-array.md
-source_hash: "f1ac2923"
+source_hash: "754a4de2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,10 @@ $$ s[\mathrm{sa}[0]:] < s[\mathrm{sa}[1]:] < \dots < s[\mathrm{sa}[n-1]:] . $$
 Nghịch đảo của nó là hạng: $\mathrm{rank}[i] = r$ khi $\mathrm{sa}[r] = i$.
 :::
 
-Các hậu tố là phân biệt, vì chúng có độ dài khác nhau, nên thứ tự là chặt và mảng là duy nhất. Với $s = \text{banana}$, các hậu tố đã sắp xếp là a, ana, anana, banana, na, nana, và $\mathrm{sa} = (5, 3, 1, 0, 4, 2)$. @fig:str-suffix-array liệt kê chúng cùng với mảng lcp của mục sau. Mảng chiếm $n$ từ bộ nhớ. Nó không lưu chữ cái nào, vì mỗi hậu tố được cho bởi vị trí bắt đầu của nó.
+::: lean def:str-suffix-array
+:::
+
+Các hậu tố là phân biệt, vì chúng có độ dài khác nhau, nên thứ tự là ngặt và mảng là duy nhất. Với $s = \text{banana}$, các hậu tố đã sắp xếp là a, ana, anana, banana, na, nana, và $\mathrm{sa} = (5, 3, 1, 0, 4, 2)$. @fig:str-suffix-array liệt kê chúng cùng với mảng lcp của mục sau. Mảng chiếm $n$ từ bộ nhớ. Nó không lưu chữ cái nào, vì mỗi hậu tố được cho bởi vị trí bắt đầu của nó.
 
 ::: figure fig:str-suffix-array {fig=d12-str-suffix-array width=0.8}
 Các hậu tố của banana theo thứ tự đã sắp xếp, với $\mathrm{sa}[i]$ và $\mathrm{lcp}[i]$. Các chữ cái được tô bóng của mỗi hậu tố là tiền tố chung của nó với hậu tố ở trên nó. Tổng các giá trị lcp là 6, và banana có $21 - 6 = 15$ xâu con khác rỗng phân biệt.
@@ -30,7 +33,7 @@ Một thuật toán sắp xếp dựa trên so sánh sắp xếp các hậu tố
 
 Phương pháp nhân đôi tiền tố sắp xếp các hậu tố theo $k$ chữ cái đầu của chúng, với $k = 1, 2, 4, \dots$, cho tới khi mọi hậu tố được phân biệt. Cho $r_k(i)$ là hạng của từ $s[i:i+k]$ trong số các từ $s[j:j+k]$, trong đó hạng của từ nhỏ nhất là 1 và các từ bằng nhau nhận hạng bằng nhau. Ở đây $s[i:i+k]$ có nghĩa là $s[i:]$ khi $i + k > n$, một từ ngắn hơn $k$. Đặt $r_k(i) = 0$ với $i \ge n$, điều này xếp từ rỗng dưới mọi từ khác.
 
-::: theorem thm:str-prefix-doubling (Nhân đôi độ dài)
+::: theorem thm:str-prefix-doubling (Nhân đôi độ dài) {lean="none: thư viện này có mảng hậu tố, nhưng không có hạng của các từ con có độ dài là một lũy thừa của hai"}
 Với các vị trí $i$ và $j$ của $s$ và với $k \ge 1$, $s[i:i+2k] < s[j:j+2k]$ khi và chỉ khi cặp $(r_k(i), r_k(i+k))$ nhỏ hơn $(r_k(j), r_k(j+k))$ theo thứ tự từ điển. Các từ bằng nhau khi và chỉ khi các cặp bằng nhau.
 :::
 
@@ -127,7 +130,7 @@ for lo < hi { // the first suffix that does not start with p
 }
 ```
 
-::: proposition prop:str-sa-search (Chi phí của một lần tìm kiếm)
+::: proposition prop:str-sa-search (Chi phí của một lần tìm kiếm) {lean="none: phát biểu đếm số phép so sánh của một phép tìm kiếm nhị phân trong mảng hậu tố, mà thư viện này chưa phát biểu phép tìm kiếm này"}
 @alg:str-sa-search tìm $k$ lần xuất hiện của $p$ trong $s$ với $O(m \log n)$ phép so sánh chữ cái, và liệt kê chúng trong $O(m \log n + k)$ bước.
 :::
 

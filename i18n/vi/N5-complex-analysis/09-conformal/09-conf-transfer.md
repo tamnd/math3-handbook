@@ -1,7 +1,7 @@
 ---
 title: Chuyển bài toán
 source: content/N5-complex-analysis/09-conformal/09-conf-transfer.md
-source_hash: "556ffa79"
+source_hash: "e7e4811b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \frac{\partial}{\partial z} (u \circ f) = \Big( \frac{\partial u}{\partial w}
 Bây giờ áp dụng $\frac{\partial}{\partial \bar z}$. Thừa số $f'$ chỉnh hình, nên $\frac{\partial f'}{\partial \bar z} = 0$, và quy tắc dây chuyền cho $\frac{\partial}{\partial \bar z} \big( \frac{\partial u}{\partial w} \circ f \big) = \big( \frac{\partial^2 u}{\partial w \, \partial \bar w} \circ f \big) \overline{f'}$. Nhân với $4$.
 :::
 
+::: lean prop:conf-harmonic-composition
+:::
+
 [[laplacian|Toán tử Laplace]] nhận thêm thừa số $|f'|^2$, đó là [[determinant|định thức]] của ma trận Jacobi của $f$. Các hàm điều hòa không cần đến thừa số này: toán tử Laplace của chúng bằng $0$ cả trước và sau.
 
 ## Bài toán Dirichlet
@@ -34,6 +37,9 @@ Cho $f$ là một ánh xạ bảo giác từ $U$ lên $V$ thác triển được
 
 ::: proof
 Hàm $u \circ f$ điều hòa trên $U$ theo @prop:conf-harmonic-composition, liên tục trên $\overline U$, và bằng $\varphi \circ f$ trên $\partial U$, vì $f$ ánh xạ $\partial U$ lên $\partial V$.
+:::
+
+::: lean cor:conf-dirichlet-transfer
 :::
 
 Điều tương tự đúng cho các miền không bị chặn và cho các giá trị biên có bước nhảy, khi ta yêu cầu $u$ bị chặn và liên tục tới tận biên trừ tại các bước nhảy. Ba lời giải đơn giản trên $\mathbb{H}$ mở đầu các ví dụ. Hàm $\operatorname{Im} w$ điều hòa, và $\arg w = \operatorname{Im} \operatorname{Log} w$ trên $\mathbb{H}$ cũng vậy, với giá trị trong $(0, \pi)$. Hàm $\frac{1}{\pi} \arg w$ bằng $0$ trên nửa trục thực dương và bằng $1$ trên nửa trục thực âm.

@@ -23,6 +23,7 @@ entries:
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.
     use: say what the method can do
+    allow: [most powerful test, most powerful tests]
   - phrase: remarkable
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.
@@ -186,7 +187,7 @@ entries:
     reason: Praise tells the reader how to feel; show the property instead.
     use: stable, reliable
     context: outside its technical sense, as in robust statistics
-    allow: [relatively robust]
+    allow: [relatively robust, robust statistics, robust scaling, robust z-score, robust principal component analysis, robust PCA, robust estimate, robust estimates]
   - phrase: seamless
     group: hype
     reason: Praise tells the reader how to feel; show the property instead.
@@ -257,6 +258,7 @@ entries:
     group: ai-style
     reason: Words of machine-written text; plain English has a simpler word.
     use: use
+    allow: [the leverage of, high leverage, leverage point, leverage points]
   - phrase: harness
     group: ai-style
     reason: Words of machine-written text; plain English has a simpler word.
@@ -350,7 +352,7 @@ entries:
     group: filler
     reason: A word that adds no meaning.
     use: delete, or say what is left out
-    allow: [essentially undecidable]
+    allow: [essentially undecidable, essentially surjective, essentially self-adjoint]
   - phrase: actually
     group: filler
     reason: A word that adds no meaning.
@@ -363,6 +365,7 @@ entries:
     group: filler
     reason: A word that adds no meaning.
     use: delete, or give a number
+    allow: [very ample]
   - phrase: quite
     group: filler
     reason: A word that adds no meaning.

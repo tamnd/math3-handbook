@@ -1,7 +1,7 @@
 ---
 title: Dàn
 source: content/D2-combinatorics/09-mobius-inversion/02-mob-lattices.md
-source_hash: "0a5924b3"
+source_hash: "1870c4f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Quan hệ mịn hơn là một thứ tự bộ phận. Phần tử nhỏ nhất 
 
 Các đoạn của $\Pi_n$ là tích của các dàn phân hoạch nhỏ hơn, và sự kiện này dẫn dắt các phép tính của @sec:mob-computing.
 
-::: proposition prop:mob-partition-intervals (Các đoạn của dàn phân hoạch)
+::: proposition prop:mob-partition-intervals (Các đoạn của dàn phân hoạch) {lean="none: lattice isomorphisms of `Finpartition`, long"}
 Cho $\sigma \le \tau$ trong $\Pi_n$, và giả sử các khối $T_1, \dots, T_m$ của $\tau$ chứa $c_1, \dots, c_m$ khối của $\sigma$. Khi đó $[\sigma, \tau]$ đẳng cấu với $\Pi_{c_1} \times \dots \times \Pi_{c_m}$. Đặc biệt $[\sigma, \hat{1}]$ đẳng cấu với $\Pi_k$, trong đó $k$ là số khối của $\sigma$.
 :::
 

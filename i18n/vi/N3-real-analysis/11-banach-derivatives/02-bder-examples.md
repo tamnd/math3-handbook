@@ -36,7 +36,7 @@ Cả $\xi$ và $f(x)$ đều nằm trong $[-R, R]$, và $|\xi - f(x)| \le \delta
 Chứng minh cần chuẩn max. Nó chặn phần dư tại mỗi điểm bởi $\varepsilon \lvert h(x) \rvert$ chỉ khi $\lvert h(x) \rvert \le \delta$ tại mỗi điểm, và một chuẩn $L^1$ nhỏ không cho điều này.
 
 ::: pitfall
-Với chuẩn $L^1$ $\lVert h \rVert_1 = \int_0^1 |h|$ trên $C[0, 1]$, ánh xạ $f \mapsto \sin \circ f$ không khả vi tại $f = 0$. Một hàm lều $h$ cao và hẹp, với chiều cao $\pi$, có chuẩn $L^1$ nhỏ, nhưng $\sin \circ h - h$ không nhỏ so với $h$. Chi tiết nằm trong @exr:bder-superposition-l1. Một toán tử chồng chất trên $L^1$ chỉ khả vi khi $g$ là hàm affine.
+Với chuẩn $L^1$ $\lVert h \rVert_1 = \int_0^1 |h|$ trên $C[0, 1]$, ánh xạ $f \mapsto \sin \circ f$ không khả vi tại $f = 0$. Một hàm lều $h$ cao và hẹp, với chiều cao $\pi$, có chuẩn $L^1$ nhỏ, nhưng $\sin \circ h - h$ không nhỏ so với $h$. Chi tiết nằm trong @exr:bder-superposition-l1. Một toán tử chồng chất trên $L^1$ chỉ khả vi khi $g$ là hàm afin.
 :::
 
 ## Năng lượng của một đường cong

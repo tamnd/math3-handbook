@@ -12,9 +12,12 @@ Let $0 < p < 1$. List the pairs of $\mathbb{N} = \{0, 1, 2, \dots\}$ as $e_1, e_
 A countable graph $R$ has the *extension property* when the following holds. For every two disjoint finite sets $U$ and $W$ of vertices there is a vertex $z \notin U \cup W$ that is adjacent to every vertex of $U$ and to no vertex of $W$. A **Rado graph** is a countable graph with the extension property.
 :::
 
+::: lean def:gnp-rado
+:::
+
 The definition is not empty: @ex:gnp-bit gives a Rado graph, and @prop:gnp-rado shows that a random countable graph is one with probability 1.
 
-::: proposition prop:gnp-rado (The countable random graph)
+::: proposition prop:gnp-rado (The countable random graph) {lean="none: needs `G(ℕ, p)` as a measure and a back-and-forth isomorphism; the proof is long"}
 Let $0 < p < 1$.
 
 1. With probability 1, $G(\mathbb{N}, p)$ has the extension property.
@@ -45,7 +48,7 @@ The extension property. (a) For disjoint finite sets $U$ and $W$ a vertex $z$ ou
 
 A [[perfect-matching|perfect matching]] needs no isolated vertex, and a [[hamiltonian-cycle|Hamilton cycle]] needs every degree to be at least 2. For both properties this local obstacle is the last one.
 
-::: proposition prop:gnp-hamilton (Matchings and Hamilton cycles, stated)
+::: proposition prop:gnp-hamilton (Matchings and Hamilton cycles, stated) {lean="none: a cited result, stated without proof in the book"}
 Let $c$ be a real constant.
 
 1. Let $n$ be even and $p = (\ln n + c)/n$. Then $\mathbb{P}(G(n, p) \text{ has a perfect matching}) \to e^{-e^{-c}}$.

@@ -12,6 +12,9 @@ $$ \varphi(S) = \frac{w(S, \bar S)}{\min(\operatorname{vol} S, \operatorname{vol
 and the conductance of the graph is $\varphi(G) = \min_S \varphi(S)$.
 :::
 
+::: lean def:spc-conductance
+:::
+
 The conductance is a normalized cut that counts the smaller side only. Since $1 / \min(a, b) \le 1/a + 1/b \le 2 / \min(a, b)$ for $a, b > 0$, we have $\varphi(S) \le \operatorname{Ncut}(S, \bar S) \le 2 \varphi(S)$. For the random walk of @sec:spc-laplacians, $\varphi(S)$ is the probability that one step from the stationary distribution, conditioned to start in the smaller side, leaves it. A small conductance is a bottleneck for the walk [@sinclair1989].
 
 ::: lemma lem:spc-cheeger-easy (The easy half)
@@ -22,11 +25,14 @@ $\lambda_2(L_{\mathrm{sym}}) \le 2 \varphi(G)$.
 For each $S$, @thm:spc-ncut-relaxation gives $\lambda_2(L_{\mathrm{sym}}) \le \operatorname{Ncut}(S, \bar S) \le 2 \varphi(S)$. Take $S$ with $\varphi(S) = \varphi(G)$.
 :::
 
+::: lean lem:spc-cheeger-easy
+:::
+
 ## Sweep cuts
 
 The hard half rounds a vector to a set by a threshold. A vector $y$ and a number $t$ give the level set $\{ i : y_i > t \}$. As $t$ falls, the level sets grow one vertex at a time in the order of the entries.
 
-::: proposition prop:spc-sweep (A good level set)
+::: proposition prop:spc-sweep (A good level set) {lean="none: Mathlib has no volume or conductance of a vertex set of a weighted graph, and no sweep over the level sets of a vector"}
 Let $y \in \mathbb{R}^n$ with $y \ge 0$, $y \ne 0$ and $\operatorname{vol} \{ i : y_i > 0 \} \le \operatorname{vol} V / 2$. Then some level set $S_t = \{ i : y_i^2 > t \}$ with $0 \le t < \max_i y_i^2$ has $\varphi(S_t) \le \sqrt{2 R(y)}$, where $R$ is the Rayleigh quotient of @eq:spc-lambda2.
 :::
 
@@ -60,6 +66,9 @@ $$ (z_i - z_j)^2 \ge (z^+_i - z^+_j)^2 + (z^-_i - z^-_j)^2 . $$
 When $z_i$ and $z_j$ have the same sign, one term on the right is 0 and the other is the left side. When $z_i > 0 > z_j$, the left side is $(z_i + \lvert z_j \rvert)^2 \ge z_i^2 + z_j^2$, which is the right side. Summing over the edges gives $z^{\mathsf T} L z \ge (z^+)^{\mathsf T} L z^+ + (z^-)^{\mathsf T} L z^-$. The supports of $z^+$ and $z^-$ are disjoint, so $z^{\mathsf T} D z = (z^+)^{\mathsf T} D z^+ + (z^-)^{\mathsf T} D z^-$. For $a_1, a_2 \ge 0$ and $b_1, b_2 > 0$, $(a_1 + a_2) / (b_1 + b_2) \ge \min(a_1 / b_1, a_2 / b_2)$. So one of $z^+$ and $z^-$ is not zero and has Rayleigh quotient at most $R(z) \le \lambda_2$. If one of them is zero, the other equals $\pm z$.
 
 Call this vector $y$. Its support has volume at most $\operatorname{vol} V / 2$, so @prop:spc-sweep applies and gives a level set $S$ with $\varphi(S) \le \sqrt{2 \lambda_2}$. For $y = z^+$ the level sets are $\{ i : g_i > m + \sqrt t \}$, the last vertices in the order. For $y = z^-$ they are $\{ i : g_i < m - \sqrt t \}$, the first vertices. Since $\varphi(S) = \varphi(\bar S)$, in both cases a set $\{v_1, \dots, v_j\}$ has conductance at most $\sqrt{2 \lambda_2}$.
+:::
+
+::: lean thm:spc-cheeger
 :::
 
 Both sides of the inequality are tight up to constants. For the hypercube $Q_d$ the left side is attained: $\lambda_2 = 2/d$ and $\varphi = 1/d$. For the cycle $C_n$ with $n$ even, $\lambda_2 = 1 - \cos(2\pi/n)$ is about $2 \pi^2 / n^2$, while $\varphi = 2/n$ is about $\sqrt{2 \lambda_2} / \pi$. So the square root cannot be removed (@exr:spc-cheeger-tight).

@@ -1,7 +1,7 @@
 ---
 title: Ý tưởng bootstrap
 source: content/P2-statistics/09-bootstrap/02-boot-idea.md
-source_hash: "17a0e2c6"
+source_hash: "26320510"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Từ đây trở đi, dữ liệu $x_1, \dots, x_n$ được cố định. Ta vi
 Một **mẫu bootstrap** là một mẫu $X_1^*, \dots, X_n^*$ i.i.d. từ $F_n$: mỗi $X_j^* = x_{J_j}$, trong đó $J_1, \dots, J_n$ độc lập và có phân phối đều trên $\{1, \dots, n\}$. Giá trị $\hat\theta^* = s(X_1^*, \dots, X_n^*)$ là một bản lặp bootstrap của $\hat\theta$. Phân phối của nó dưới $P^*$ là **phân phối bootstrap** của $\hat\theta$. Phương pháp **bootstrap** ước lượng một tính chất của phân phối mẫu của $\hat\theta$ bằng cùng tính chất đó của phân phối bootstrap.
 :::
 
+::: lean def:boot-bootstrap-law
+:::
+
 Một mẫu bootstrap còn được gọi là một mẫu lấy lại. Nó được xác định bởi các số đếm $M_i = \#\{j : J_j = i\}$, số bản sao của $x_i$. Vectơ $(M_1, \dots, M_n)$ có phân phối đa thức với $n$ phép thử và các xác suất $\frac1n$, nên một mẫu lấy lại với các số đếm $m_1, \dots, m_n$ có xác suất
 $$ \frac{n!}{m_1! \cdots m_n!} \cdot \frac{1}{n^n} . $$ {#eq:boot-multinomial}
 
@@ -29,6 +32,9 @@ Coi hai mẫu lấy lại là như nhau khi chúng có cùng các số đếm $(
 
 ::: proof
 Một mẫu lấy lại là một vectơ các số nguyên $m_i \ge 0$ với $m_1 + \dots + m_n = n$. Viết nó thành một hàng gồm $n$ ngôi sao và $n - 1$ vạch: $m_1$ ngôi sao, một vạch, $m_2$ ngôi sao, một vạch, và cứ thế. Mỗi vectơ cho một hàng $2n - 1$ ký hiệu, và mỗi hàng có $n$ ngôi sao cho một vectơ. Một hàng được xác định bởi vị trí của $n$ ngôi sao trong $2n - 1$ vị trí, nên có $\binom{2n-1}{n}$ hàng.
+:::
+
+::: lean thm:boot-distinct-resamples
 :::
 
 Với $n = 3$ có 10 mẫu lấy lại phân biệt, với $n = 10$ có 92378, và với $n = 20$ có khoảng $6.9 \cdot 10^{10}$. Mẫu lấy lại có khả năng nhất là chính dữ liệu, với mọi số đếm bằng 1, nhưng ngay cả nó cũng có xác suất nhỏ: $\frac{n!}{n^n}$, bằng $0.00036$ khi $n = 10$.
@@ -70,6 +76,9 @@ Trên dữ liệu ngẫu nhiên, $\operatorname{Var} \hat G_B(x) = \operatorname
 Khi biết dữ liệu, các hàm chỉ thị $\mathbf{1}\{\hat\theta_b^* - \hat\theta \le x\}$ là các biến Bernoulli độc lập với tham số $G_n(x)$. Vậy $B \hat G_B(x)$ có phân phối nhị thức với $B$ phép thử, điều này cho kỳ vọng và phương sai có điều kiện, và $p(1 - p) \le \frac14$. Công thức phương sai toàn phần (@thm:total-variance) cho
 $$ \operatorname{Var} \hat G_B(x) = E\big[\operatorname{Var}(\hat G_B(x) \mid \text{dữ liệu})\big] + \operatorname{Var}\big(E(\hat G_B(x) \mid \text{dữ liệu})\big) , $$
 đó chính là công thức cuối.
+:::
+
+::: lean prop:boot-mc-error
 :::
 
 Số hạng thứ nhất không phụ thuộc vào $B$, và số hạng thứ hai giảm như $\frac1B$. Vậy một khi $B$ lớn so với $n$, lấy thêm mẫu lấy lại không giúp gì: sai số thống kê chiếm ưu thế.

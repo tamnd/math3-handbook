@@ -1,0 +1,9 @@
+title: "Lấy mẫu nén"
+budget: 33
+concepts: [compressed-sensing, measurement-matrix, null-space-property, restricted-isometry-constant, restricted-isometry-property, prony-method, iterative-hard-thresholding, phase-transition-recovery]
+figures: [c6-cpsr-scan, c6-cpsr-vector, c6-cpsr-null-space, c6-cpsr-isometry, c6-cpsr-blocks, c6-cpsr-constants, c6-cpsr-concentration, c6-cpsr-net, c6-cpsr-experiment, c6-cpsr-transition]
+sources: [foucartrauhut2013, donohostark1989, havivregev2016, cohendahmendevore2009, candes2008, baraniuk2008, prony1795, candesrombergtao2006, donoho2006, candestao2005, lustig2007, blumensathdavies2009, rudelsonvershynin2008, donohotanner2009, caizhang2014, achlioptas2003, mathlib2026]
+source: content/C6-signal-processing/10-compressed-sensing/chapter.yaml
+source_hash: "8d3b04bf"
+translator: agent
+reviewed_by: ""

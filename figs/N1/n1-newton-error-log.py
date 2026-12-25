@@ -55,7 +55,7 @@ assert abs((BIS[24] - BIS[0]) / 24 - math.log10(2)) < 0.06
 assert abs((FIX[16] - FIX[4]) / 12 + math.log10(1 / (3 * P * P))) < 0.01
 assert NEW[4] > 13 and NEW[5] == CAP and all(b > 1.9 * a for a, b in zip(NEW[1:4], NEW[2:5]))
 
-ALT = ("A plot of correct digits against the step n. The bisection points rise slowly and unevenly, about 7 digits "
+ALT = ("A plot of correct digits against the step n. The bisection points rise slowly and unevenly, about 8 digits "
        "after 24 steps. The fixed point iteration rises along a straight line to 16 digits after about 20 steps. "
        "Newton's method reaches 16 digits after 5 steps, along a curve that bends upward.")
 

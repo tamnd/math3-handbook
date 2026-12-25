@@ -75,7 +75,7 @@ You can read the book in order. The paths below are shorter, and each one leads 
 - The core, for every reader: Chapters 1 to 3, 5 and 6.
 - The path to representations of finite groups (A8): Chapters 1 to 3, 5, 6 and 9 to 13.
 - The path to commutative algebra (A7): Chapters 1 to 7 and 9, and Sections 12.1 to 12.3 on the radical and Nakayama's lemma.
-- The path to homological algebra (A10): Chapters 1 to 3 and 5 to 7.
+- The path to homological algebra (A10): Chapters 1 to 3 and 5 to 8, with Chapters 13 and 14 for two of its sections.
 - The path to Lie algebras and noncommutative rings (A9 and A18): Chapters 1, 2, 5, 8, 9 and 10.
 - The path for computation and applications: Chapters 1 to 5.
 - A course of one semester: Chapters 1 to 3, 5, 6 and 9 to 11.

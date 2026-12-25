@@ -91,6 +91,7 @@ Show that the number of de Bruijn sequences of order $k$ that start with $k$ zer
 ::: exercise exr:cons-cape-town {level=4 source=imo2014}
 This is Problem 5 of the olympiad held in Cape Town [@imo2014]:
 
+<!-- mhb:allow W003 the problem statement is quoted from the IMO -->
 For each positive integer $n$, the Bank of Cape Town issues coins of denomination $\frac{1}{n}$. Given a finite collection of such coins (of not necessarily different denominations) with total value at most $99 + \frac{1}{2}$, prove that it is possible to split this collection into 100 or fewer groups, such that each group has total value at most 1.
 :::
 

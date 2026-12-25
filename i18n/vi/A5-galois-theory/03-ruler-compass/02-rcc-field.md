@@ -1,7 +1,7 @@
 ---
 title: Các số dựng được tạo thành một trường
 source: content/A5-galois-theory/03-ruler-compass/02-rcc-field.md
-source_hash: "f45ccd80"
+source_hash: "bfc76b9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ S16 đã chỉ ra rằng bốn phép tính và phép khai căn bậc hai biến 
 
 ## Tổng, tích và căn bậc hai
 
-::: proposition prop:rcc-field (Các số dựng được tạo thành một trường)
+::: proposition prop:rcc-field (Các số dựng được tạo thành một trường) {lean="none: chứng minh dựa vào mối liên hệ giữa các bước dựng bằng thước và compa và các mở rộng bậc hai, phần này dài và được để lại cho một lượt sau"}
 Các số dựng được tạo thành một trường con của $\mathbb{C}$. Nếu $z$ là dựng được, thì cả hai căn bậc hai của $z$ và số phức liên hợp $\bar z$ cũng dựng được.
 :::
 
@@ -36,7 +36,7 @@ Mọi số hữu tỉ đều dựng được, vì $\mathbb{Q}$ là trường con
 
 Chiều ngược lại cần một trường ghi lại các tọa độ. Với một trường con $F$ của $\mathbb{R}$, ta nói một điểm nằm trên $F$ khi cả hai tọa độ của nó thuộc $F$.
 
-::: proposition prop:rcc-new-point-degree (Một điểm mới có bậc 1 hoặc 2)
+::: proposition prop:rcc-new-point-degree (Một điểm mới có bậc 1 hoặc 2) {lean="none: chứng minh dựa vào mối liên hệ giữa các bước dựng bằng thước và compa và các mở rộng bậc hai, phần này dài và được để lại cho một lượt sau"}
 Cho $F$ là một trường con của $\mathbb{R}$, và giả sử mọi điểm ta đã có đều nằm trên $F$. Khi đó một điểm tạo ra sau thêm một bước nằm trên $F(\sqrt d)$ với một $d \in F$ nào đó, $d \geq 0$. Đặc biệt $[F(\sqrt d) : F]$ bằng 1 hoặc 2.
 :::
 
@@ -66,9 +66,12 @@ $$ \mathbb{Q} = K_0 \subset K_1 \subset \dots \subset K_n $$
 với $[K_i : K_{i-1}] = 2$ với $i = 1, \dots, n$. Theo công thức tháp, $[K_n : \mathbb{Q}] = 2^n$.
 :::
 
+::: lean def:rcc-quadratic-tower
+:::
+
 Một mở rộng bậc 2 luôn được tạo ra bởi một căn bậc hai, miễn là $2 \neq 0$ trong trường. Cho $[L : K] = 2$ và lấy $\alpha \in L \setminus K$. Khi đó $L = K(\alpha)$, và $\alpha$ có một đa thức tối tiểu $x^2 + bx + c$ trên $K$. Hoàn thành bình phương, $(\alpha + b/2)^2 = b^2/4 - c$. Vậy $L = K(\sqrt d)$ với $d = b^2/4 - c \in K$, trong đó $\sqrt d$ ký hiệu $\alpha + b/2$.
 
-::: theorem thm:rcc-tower (Dựng được nghĩa là một tháp căn bậc hai)
+::: theorem thm:rcc-tower (Dựng được nghĩa là một tháp căn bậc hai) {lean="none: chứng minh dựa vào mối liên hệ giữa các bước dựng bằng thước và compa và các mở rộng bậc hai, phần này dài và được để lại cho một lượt sau"}
 Một số phức $z$ là dựng được đúng khi có một tháp mở rộng bậc hai $\mathbb{Q} = K_0 \subset \dots \subset K_n$ với $z \in K_n$.
 :::
 
@@ -96,7 +99,7 @@ Một công thức gồm các căn bậc hai lồng nhau cho một tháp: liệt
 1. duyệt biểu thức từ trong ra ngoài
 2. | tại mỗi căn bậc hai $\sqrt r$, bỏ qua nó nếu $r$ là bình phương của một số hữu tỉ hoặc đã gặp trước đó
 3. | ngược lại thêm $r$ vào danh sách
-4. trả về danh sách $r_1, \dots, r_k$ và chặn $2^k$
+4. trả về danh sách $r_1, \dots, r_k$ và cận $2^k$
 :::
 
 ```go file=examples/A5/construct/construct.go region=tower
@@ -139,7 +142,7 @@ Trường $\mathbb{Q}(\sqrt{r_1}, \dots, \sqrt{r_k})$ xây theo thứ tự này 
 ::: example ex:rcc-gauss-17 (Công thức của Gauss cho đa giác đều 17 cạnh)
 Năm 1796, Gauss tìm ra rằng
 $$ 16\cos\frac{2\pi}{17} = -1 + \sqrt{17} + \sqrt{34 - 2\sqrt{17}} + 2\sqrt{17 + 3\sqrt{17} - \sqrt{34 - 2\sqrt{17}} - 2\sqrt{34 + 2\sqrt{17}}} . $$
-@alg:rcc-tower-check liệt kê bốn biểu thức dưới dấu căn: $17$, $34 - 2\sqrt{17}$, $34 + 2\sqrt{17}$ và biểu thức dài. Vậy chặn là $2^4 = 16$, và phép thử `TestTowerHeptadecagon` kiểm tra giá trị tới chín chữ số. Bậc thực sự là 8. Tích của căn bậc hai thứ hai và thứ ba là $\sqrt{34^2 - 4 \cdot 17} = 8\sqrt{17}$, nên căn thứ ba thuộc trường của hai căn đầu. Chương 7 giải thích công thức này đến từ đâu.
+@alg:rcc-tower-check liệt kê bốn biểu thức dưới dấu căn: $17$, $34 - 2\sqrt{17}$, $34 + 2\sqrt{17}$ và biểu thức dài. Vậy cận là $2^4 = 16$, và phép thử `TestTowerHeptadecagon` kiểm tra giá trị tới chín chữ số. Bậc thực sự là 8. Tích của căn bậc hai thứ hai và thứ ba là $\sqrt{34^2 - 4 \cdot 17} = 8\sqrt{17}$, nên căn thứ ba thuộc trường của hai căn đầu. Chương 7 giải thích công thức này đến từ đâu.
 :::
 
 ::: check chk:rcc-field

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.52pt" height="133.78pt" viewBox="0 0 361.52 133.78">
 <!-- figure s3-arr-count from figs/S3/s3-arr-count.py, function count; fig:arr-count -->
-<metadata id="m3-figure">{"name": "s3-arr-count", "source": "figs/S3/s3-arr-count.py", "function": "count", "labels": ["fig:arr-count"], "sha256": "1267677d556c5938c75afb31956c35435d8218557e8a1a98b9b92d150b0fa207"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-count", "source": "figs/S3/s3-arr-count.py", "function": "count", "labels": ["fig:arr-count"], "sha256": "4d5e235f1d8cfa1aa4f7b05b409aeedd9674a4898c6ce02368910dbc1706b891", "alt": "Cùng một mảng 3 hàng, mỗi hàng 5 vật để đếm, vẽ hai lần. (a) theo hàng: mỗi hàng có một vòng bao quanh, bên phải các hàng ghi 5, 10 và 15. (b) theo cột: mỗi cột trong 5 cột có một vòng bao quanh, bên dưới ghi 3, 6, 9, 12 và 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

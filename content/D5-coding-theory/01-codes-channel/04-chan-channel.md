@@ -8,6 +8,9 @@ So far an adversary flipped at most $t$ bits. Real noise is random: each bit fli
 Let $0 \le p \le 1$. The **binary symmetric channel** with crossover probability $p$ takes a word $x \in \{0, 1\}^n$ and returns $y = x + z$. The noise $z \in \mathbb{F}_2^n$ is drawn from the product (@def:dp-product-space) of $n$ copies of the space $\{0, 1\}$ in which 1 has the weight $p$ and 0 has the weight $1 - p$. The **binary erasure channel** with erasure probability $p$ replaces each bit of $x$ by $?$ with probability $p$, independently.
 :::
 
+::: lean def:chan-bsc
+:::
+
 So the noise lives on a [[finite-probability-space|finite probability space]], and a position with $z_i = 1$ is an error. For a fixed word $x$ the channel returns $y$ with probability
 $$ \mathbb{P}(y \mid x) = p^{d(x, y)} (1 - p)^{n - d(x, y)} , $$ {#eq:chan-bsc-law}
 since $y = x + z$ exactly when $z = x + y$, a vector of weight $d(x, y)$. @fig:chan-channels draws both channels for one bit.
@@ -46,6 +49,9 @@ On the binary symmetric channel with $0 < p < 1/2$, a codeword maximizes $\mathb
 By @eq:chan-bsc-law, $\mathbb{P}(y \mid c) = (1 - p)^n \lambda^{d(y, c)}$ with $\lambda = p/(1 - p)$. Since $0 < p < 1/2$, we have $0 < \lambda < 1$, so the probability strictly decreases as $d(y, c)$ grows.
 :::
 
+::: lean prop:chan-ml-nearest
+:::
+
 For $p = 0$ the channel returns the codeword sent, which is the only codeword at distance 0 from $y$. For $p > 1/2$ the receiver should first flip every bit, and for $p = 1/2$ the output says nothing. So we assume $p < 1/2$.
 
 ## How often a code fails
@@ -60,7 +66,7 @@ The function `Simulate` sends $10^5$ random data words of 4 bits through the cha
 
 Longer repetition codes fail less often (@fig:chan-repetition).
 
-::: proposition prop:chan-repetition (Repetition drives the failure to 0)
+::: proposition prop:chan-repetition (Repetition drives the failure to 0) {lean="none: the bound for the binomial tail and its limit are not in the module; the proof is long"}
 Let $0 < p < 1/2$ and $n = 2m + 1$. The repetition code of length $n$ with majority vote fails with probability
 $$ P_n = \sum_{i=m+1}^{n} \binom{n}{i} p^i (1 - p)^{n - i} \le p \, \bigl(4p(1 - p)\bigr)^m , $$
 and $P_n \to 0$ as $m \to \infty$.

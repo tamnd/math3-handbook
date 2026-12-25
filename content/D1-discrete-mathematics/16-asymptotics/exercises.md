@@ -139,6 +139,9 @@ example (l : List ℕ) :
 Use `List.sortedLE_mergeSort` and `List.mergeSort_perm`. Then evaluate `#eval [5, 2, 4, 6, 1, 3].mergeSort (fun x y => decide (x ≤ y))`. Which part of @thm:merge-sort-correct does each of the two library facts state?
 :::
 
+::: lean exr:asy-lean
+:::
+
 ::: exercise exr:asy-master-general {level=3}
 Let $a \ge 1$ and $b \ge 2$ be integers and $d \ge 0$ a real number. Let $T(1) \ge 0$ and $T(n) = a \, T(n/b) + f(n)$ for the powers $n$ of $b$, where $c_1 n^d \le f(n) \le c_2 n^d$ for all $n \ge 1$, with constants $0 < c_1 \le c_2$. Prove that the three conclusions of @thm:master-theorem still hold. (Compare $T$ with the solutions $T_1$ and $T_2$ of the recurrences with $f$ replaced by $c_1 n^d$ and by $c_2 n^d$.)
 :::

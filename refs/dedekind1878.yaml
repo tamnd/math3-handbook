@@ -1,0 +1,10 @@
+key: dedekind1878
+type: article
+authors: [Richard Dedekind]
+title: Über den Zusammenhang zwischen der Theorie der Ideale und der Theorie der höheren Kongruenzen
+journal: Abhandlungen der Königlichen Gesellschaft der Wissenschaften zu Göttingen
+volume: 23
+year: 1878
+pages: 1-23
+open: true
+note: In German. It decides from a polynomial whether a prime divides the index of its root, and it gives the cubic field of x^3 - x^2 - 2x - 8, of discriminant -503, in which every index is even. An English translation with notes by F. Q. Gouvêa and J. Webster is arXiv:2107.08905.

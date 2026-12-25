@@ -12,6 +12,9 @@ $$ \widehat{\operatorname{se}}_{\mathrm{boot}} = \Big( \frac{1}{B - 1} \sum_{b=1
 The bootstrap estimate of the bias of $\hat\theta$ is $E^* \hat\theta^* - \hat\theta$, estimated by $\bar\theta^* - \hat\theta$.
 :::
 
+::: lean def:boot-standard-error
+:::
+
 The bias estimate is the plug-in principle once more. The bias $E_F\, s(X) - T(F)$ is a functional of $F$, and its plug-in value is $E^* s(X^*) - T(F_n)$, with $T(F_n) = \hat\theta$ when $\hat\theta$ is the plug-in estimate. For the mean, @ex:boot-three-points gives $\operatorname{se}_{\mathrm{boot}} = \frac{\hat\sigma}{\sqrt n}$ and the bias estimate 0. For the sleep data this is $\frac{1.167}{\sqrt{10}} = 0.369$, a little below the usual $\frac{s}{\sqrt n} = 0.389$, since $\hat\sigma^2 = \frac{n-1}{n} s^2$.
 
 ## The median of the sleep data

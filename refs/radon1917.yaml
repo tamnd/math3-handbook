@@ -1,0 +1,12 @@
+key: radon1917
+type: article
+authors: [Johann Radon]
+title: On the determination of functions from their integral values along certain manifolds
+journal: IEEE Transactions on Medical Imaging
+volume: 5
+number: 4
+year: 1986
+pages: 170-176
+doi: 10.1109/TMI.1986.4307775
+open: false
+note: "English translation of the paper of 1917, with the inversion formula for the integrals of a function over the lines of the plane."

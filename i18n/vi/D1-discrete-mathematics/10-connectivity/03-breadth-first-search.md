@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách và tìm kiếm theo chiều rộng
 source: content/D1-discrete-mathematics/10-connectivity/03-breadth-first-search.md
-source_hash: "9726e7dc"
+source_hash: "8f796caf"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chuyến đi ngắn nhất từ một thị trấn tới một thị trấn khá
 
 ::: definition def:graph-distance (Khoảng cách)
 Cho $u$ và $v$ là các đỉnh của một đồ thị $G$. **Khoảng cách** $d(u, v)$ là độ dài nhỏ nhất của một hành trình từ $u$ tới $v$. Khi $v$ không đi tới được từ $u$, ta đặt $d(u, v) = \infty$.
+:::
+
+::: lean def:graph-distance
 :::
 
 Theo @prop:walk-contains-path, một hành trình ngắn nhất là một đường đi, nên $d(u, v)$ cũng là độ dài nhỏ nhất của một đường đi từ $u$ tới $v$. Khoảng cách có các tính chất của khoảng cách trong hình học: $d(u, v) = 0$ khi và chỉ khi $u = v$, $d(u, v) = d(v, u)$, và
@@ -28,6 +31,9 @@ Cố định một đỉnh xuất phát $s$. Các đỉnh ở khoảng cách 1 l
 3. $\quad$ lấy đỉnh $u$ ở đầu hàng đợi
 4. $\quad$ với mỗi đỉnh kề $v$ của $u$ có $\mathrm{dist}(v) = -1$:
 5. $\quad\quad$ đặt $\mathrm{dist}(v) = \mathrm{dist}(u) + 1$ và $\mathrm{parent}(v) = u$, và cho $v$ vào cuối hàng đợi
+:::
+
+::: lean alg:bfs
 :::
 
 Giá trị $-1$ đánh dấu một đỉnh mà phép tìm kiếm chưa tìm thấy. Hàm `Search` của `examples/D1/bfs` thực hiện các bước này trên kiểu đồ thị của Chương 9:

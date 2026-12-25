@@ -11,9 +11,12 @@ A sequence $x_1, x_2, \dots$ of real numbers is uniformly distributed modulo $1$
 $$ \lim_{N \to \infty} \frac{1}{N} \, \# \{ 1 \le n \le N : x_n - \lfloor x_n \rfloor \in [a, b) \} = b - a . $$
 :::
 
+::: lean def:fwrk-uniform-distribution
+:::
+
 Each interval gets the share of the terms that its length predicts.
 
-::: theorem thm:fwrk-weyl-criterion (Weyl's criterion)
+::: theorem thm:fwrk-weyl-criterion (Weyl's criterion) {lean="none: Mathlib has no uniform distribution modulo 1 and no Weyl criterion"}
 For a sequence $x_1, x_2, \dots$ of real numbers the following are equivalent.
 
 1. The sequence is uniformly distributed modulo $1$.
@@ -41,7 +44,7 @@ The equivalence of (1) and (3) is **Weyl's criterion** [@weyl1916]. It replaces 
 
 ## Multiples of a number
 
-::: theorem thm:fwrk-equidistribution (Equidistribution of multiples)
+::: theorem thm:fwrk-equidistribution (Equidistribution of multiples) {lean="none: Mathlib has no uniform distribution modulo 1 of sequences"}
 The sequence $x_n = n\alpha$ is uniformly distributed modulo $1$ exactly when $\alpha$ is irrational.
 :::
 
@@ -55,7 +58,7 @@ For $\alpha = \sqrt2$, $N = 1000$ and $k = 1$, the average in (3) has the absolu
 
 Weyl proved much more in 1916. The following result is stated without proof.
 
-::: proposition prop:fwrk-polynomial-sequences (Polynomial sequences)
+::: proposition prop:fwrk-polynomial-sequences (Polynomial sequences) {lean="none: Mathlib has no uniform distribution modulo 1 and no Weyl differencing"}
 Let $p(x) = a_d x^d + \dots + a_1 x + a_0$ have real coefficients, and let at least one of $a_1, \dots, a_d$ be irrational. Then $p(1), p(2), \dots$ is uniformly distributed modulo $1$ [@weyl1916].
 :::
 
@@ -87,7 +90,7 @@ for n := 1; n <= length; n++ {
 
 The powers $2, 4, 8, 16, 32, 64, 128, 256, 512, 1024$ begin with $1$ three times out of ten. Among the first $1000$ powers, $301$ begin with $1$.
 
-::: corollary cor:fwrk-benford (First digits of powers of two)
+::: corollary cor:fwrk-benford (First digits of powers of two) {lean="none: Mathlib has no uniform distribution modulo 1"}
 For each digit $d \in \{1, \dots, 9\}$, the proportion of $n \le N$ for which $2^n$ begins with $d$ tends to $\log_{10}(1 + \frac1d)$ as $N \to \infty$.
 :::
 

@@ -8,10 +8,16 @@ To compare two representations, we need the linear maps that respect the action 
 Let $(V, \rho)$ and $(W, \sigma)$ be representations of $G$ over $k$. An **intertwining map** is a linear map $f: V \to W$ with $f\rho(g) = \sigma(g)f$ for all $g \in G$. They form a subspace $\operatorname{Hom}_G(V, W)$ of $\operatorname{Hom}(V, W)$. If an intertwining map is bijective, then $V$ and $W$ are **equivalent representations**, and we write $V \cong W$.
 :::
 
+::: lean def:rgal-intertwining
+:::
+
 In bases, two matrix representations $\rho$ and $\sigma$ of degree $n$ are equivalent when there is one invertible matrix $P$ with $\sigma(g) = P\rho(g)P^{-1}$ for all $g$. So the two matrix forms of the triangle in @sec:rgal-opening are equivalent. Two representations of degree $1$ are equivalent only when they are equal, since $1 \times 1$ matrices commute. For example, the representations $g \mapsto \omega$ and $g \mapsto \omega^2$ of $C_3$, with $\omega = e^{2\pi i/3}$, are not equivalent.
 
 ::: definition def:rgal-subrepresentation (Subrepresentation)
 A **subrepresentation** of $(V, \rho)$ is a subspace $U$ with $\rho(g)U \subseteq U$ for all $g \in G$.
+:::
+
+::: lean def:rgal-subrepresentation
 :::
 
 The maps $\rho(g)$ restrict to $U$ and give a representation of $G$ on $U$. In $k^n$ with the permutation action of $S_n$, the line spanned by $(1, \dots, 1)$ and the subspace $V_0$ of @sec:rgal-examples are subrepresentations.
@@ -24,15 +30,21 @@ Let $f: V \to W$ be an intertwining map. Then $\ker f$ is a subrepresentation of
 If $f(v) = 0$, then $f(\rho(g)v) = \sigma(g)f(v) = 0$, so $\rho(g)v \in \ker f$. If $w = f(v)$, then $\sigma(g)w = f(\rho(g)v)$ lies in $\operatorname{im} f$. If $f$ is bijective, then $f^{-1}\sigma(g) = f^{-1}\sigma(g)ff^{-1} = f^{-1}f\rho(g)f^{-1} = \rho(g)f^{-1}$.
 :::
 
+::: lean prop:rgal-kernel-image
+:::
+
 ## Irreducible representations
 
 ::: definition def:rgal-irreducible (Irreducible representation)
 A representation $V$ is an **irreducible representation** if $V \ne 0$ and its only subrepresentations are $0$ and $V$.
 :::
 
+::: lean def:rgal-irreducible
+:::
+
 Every representation of degree $1$ is irreducible. The permutation representation $k^n$ for $n \ge 2$ is not, since it holds the line of $(1, \dots, 1)$. The plane of the triangle is the first case that needs an argument.
 
-::: proposition prop:rgal-s3-irreducible (The triangle is irreducible)
+::: proposition prop:rgal-s3-irreducible (The triangle is irreducible) {lean="none: the statement is a computation with the representation of S3 on the plane of the triangle, which is left to a later pass"}
 The representation of $S_3$ on the plane of the triangle is irreducible, over $\mathbb{R}$ and over $\mathbb{C}$.
 :::
 

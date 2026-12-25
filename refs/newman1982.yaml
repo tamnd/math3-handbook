@@ -1,0 +1,9 @@
+key: newman1982
+type: book
+authors: [Donald J. Newman]
+title: A Problem Seminar
+publisher: Springer
+year: 1982
+doi: 10.1007/978-1-4613-8214-0
+open: false
+note: A book of problems with hints and solutions. Problem 57 is on a closed tour through points of the unit square for which the sum of the squares of the steps is at most 4.

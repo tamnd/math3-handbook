@@ -1,7 +1,7 @@
 ---
 title: Toán tử dương và căn bậc hai
 source: content/A2-advanced-linear-algebra/09-spectral/06-spec-positive.md
-source_hash: "5e3c7f67"
+source_hash: "337a931e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Một số phức $z$ là số thực không âm khi và chỉ khi $z = \overlin
 Một toán tử $T$ trên một không gian tích trong hữu hạn chiều là một **toán tử dương** khi $T$ tự liên hợp và $\langle v, Tv \rangle \ge 0$ với mọi vectơ $v$. Nó là [xác định dương]{.idx} khi thêm vào đó $\langle v, Tv \rangle > 0$ với mọi $v \neq 0$.
 :::
 
+::: lean def:spec-positive-operator
+:::
+
 Trên một không gian phức điều kiện $T = T^*$ tự động đúng: nếu mọi $\langle v, Tv \rangle$ đều thực thì $T$ tự liên hợp theo @thm:cip-self-adjoint-real. Trên một không gian thực điều kiện này là cần thiết, vì phép quay một phần tư vòng có $\langle v, Rv \rangle = 0$ với mọi $v$. Một toán tử dương chính là cái mà A1 gọi là nửa xác định dương. Nhiều sách cũng nói "nửa xác định dương" ở đây, và dành chữ "dương" cho xác định dương.
 
 ::: definition def:spec-square-root (Căn bậc hai)
 Một **căn bậc hai của toán tử** $T$ là một toán tử $R$ với $R^2 = T$.
+:::
+
+::: lean def:spec-square-root
 :::
 
 ::: theorem thm:spec-square-root (Toán tử dương và căn bậc hai)

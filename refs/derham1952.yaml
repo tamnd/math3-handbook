@@ -1,0 +1,11 @@
+key: derham1952
+type: article
+authors: [Georges de Rham]
+title: Sur la réductibilité d'un espace de Riemann
+journal: Commentarii Mathematici Helvetici
+volume: 26
+pages: 328-344
+year: 1952
+doi: 10.1007/BF02564308
+open: false
+note: Splits a complete simply connected Riemannian manifold into a product. R. L. Bishop's lecture notes trace the short proof of the theorem of Hopf and Rinow from one point to this paper.

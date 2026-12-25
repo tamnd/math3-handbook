@@ -1,0 +1,11 @@
+key: little1961
+type: article
+authors: [John D. C. Little]
+title: "A Proof for the Queuing Formula: L = λW"
+journal: "Operations Research"
+volume: 9
+pages: 383-387
+year: 1961
+doi: 10.1287/opre.9.3.383
+open: false
+note: "The paper with the proof of the relation between the mean number, the arrival rate and the mean time in a system."

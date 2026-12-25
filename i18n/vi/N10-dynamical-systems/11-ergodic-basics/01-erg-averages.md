@@ -20,7 +20,7 @@ Vậy một trung bình theo thời gian không thay đổi dọc theo một qu�
 
 Trên đường tròn $\mathbb{S} = \mathbb{R}/\mathbb{Z}$, các hàm $e_k(x) = e^{2\pi i k x}$, $k \in \mathbb{Z}$, cho các trung bình của phép quay $R_\alpha(x) = x + \alpha$ một dạng tường minh. Ở đây ta cho phép $\varphi$ phức, với cùng định nghĩa. Với $k \ne 0$ và $\alpha$ vô tỉ, $e_k(x + j\alpha) = e_k(x) \, \omega^j$ với $\omega = e^{2\pi i k \alpha} \ne 1$, và tổng cấp số nhân cho
 $$ A_n e_k(x) = \frac{e_k(x)}{n} \, \frac{\omega^n - 1}{\omega - 1} , \qquad \bigl| A_n e_k(x) \bigr| \le \frac{2}{n \, |\omega - 1|} = \frac{1}{n \, |\sin \pi k \alpha|} . $$ {#eq:erg-rotation-sum}
-Với $\varphi(x) = \cos 2\pi x$, phần thực của $e_1$, và số vàng $\alpha = \frac{\sqrt5 - 1}{2}$, chặn này là $1.0729/n$. Các trung bình tính được từ $x = 0$ là $0.0112$ tại $n = 10$, $-2.98 \times 10^{-5}$ tại $n = 10^3$ và $1.50 \times 10^{-8}$ tại $n = 10^6$. Mọi điểm đầu đều cho giới hạn $0 = \int_0^1 \cos 2\pi x \, dx$, trung bình theo không gian.
+Với $\varphi(x) = \cos 2\pi x$, phần thực của $e_1$, và số vàng $\alpha = \frac{\sqrt5 - 1}{2}$, cận này là $1.0729/n$. Các trung bình tính được từ $x = 0$ là $0.0112$ tại $n = 10$, $-2.98 \times 10^{-5}$ tại $n = 10^3$ và $1.50 \times 10^{-8}$ tại $n = 10^6$. Mọi điểm đầu đều cho giới hạn $0 = \int_0^1 \cos 2\pi x \, dx$, trung bình theo không gian.
 
 Ánh xạ nhân đôi $D(x) = 2x \bmod 1$ có dáng điệu khác. Tại điểm bất động $0$, mọi trung bình của $\cos 2\pi x$ đều bằng $1$. Trên chu trình chu kỳ $2$ $\{\frac13, \frac23\}$ nó bằng $-\frac12$ với mọi $n$. Một điểm có các chữ số nhị phân là những khối số không dài, xen kẽ với những khối $01$ dài hơn, có các trung bình dao động mãi giữa các giá trị gần $1$ và gần $-\frac12$ (@exr:erg-doubling-many). Quỹ đạo của $\sqrt2 - 1$, tính chính xác, cho $0.0103$ tại $n = 10^4$, và trung bình của nó dường như trôi dần về $0$.
 
@@ -79,5 +79,5 @@ Phép thử dùng hằng số $0.1$, số không có dạng nhị phân chính x
 ::: check chk:erg-averages
 1. Tìm $A_n \varphi(0)$ với phép quay $R_{1/4}$ và $\varphi(x) = \cos 2\pi x$, với mọi $n$.
 2. Vì sao $A_n \varphi(x)$ dọc theo quỹ đạo của $0.45$ dưới $S$ giảm như $c/n$ thay vì dần tới một số dương?
-3. Suy ra chặn của @eq:erg-rotation-sum từ $|\omega - 1| = 2 |\sin \pi k \alpha|$.
+3. Suy ra cận của @eq:erg-rotation-sum từ $|\omega - 1| = 2 |\sin \pi k \alpha|$.
 :::

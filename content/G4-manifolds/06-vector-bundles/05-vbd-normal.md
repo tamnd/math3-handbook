@@ -11,7 +11,10 @@ Let $M \subseteq \mathbb{R}^n$ be an embedded submanifold of dimension $m$. The 
 $$ NM = \{ (p, v) \in M \times \mathbb{R}^n : v \perp T_pM \} , \qquad (p, v) \mapsto p . $$ {#eq:vbd-normal-bundle}
 :::
 
-::: proposition prop:vbd-normal-subbundle (The normal bundle is a bundle)
+::: lean def:vbd-normal-bundle
+:::
+
+::: proposition prop:vbd-normal-subbundle (The normal bundle is a bundle) {lean="none: this library has not stated it yet"}
 The normal bundle $NM$ is a subbundle of $M \times \mathbb{R}^n$ of rank $n - m$, and $TM \oplus NM \cong M \times \mathbb{R}^n$.
 :::
 
@@ -42,7 +45,7 @@ are orthogonal and span $T_pM$. So $\mathbf{n}(t)$ spans the normal line of $C$ 
 For $\varepsilon > 0$, let $NM_\varepsilon = \{ (p, v) \in NM : \lvert v \rvert < \varepsilon \}$, and let $U_\varepsilon$ be the set of points of $\mathbb{R}^n$ at distance less than $\varepsilon$ from $M$. The end point map is
 $$ E \colon NM \to \mathbb{R}^n , \qquad E(p, v) = p + v . $$ {#eq:vbd-endpoint}
 
-::: theorem thm:vbd-tubular (Tubular neighbourhood theorem)
+::: theorem thm:vbd-tubular (Tubular neighbourhood theorem) {lean="none: Mathlib has no tubular neighbourhood theorem"}
 Let $M \subseteq \mathbb{R}^n$ be a compact embedded submanifold. There is an $\varepsilon > 0$ such that $E$ maps $NM_\varepsilon$ diffeomorphically onto $U_\varepsilon$.
 :::
 

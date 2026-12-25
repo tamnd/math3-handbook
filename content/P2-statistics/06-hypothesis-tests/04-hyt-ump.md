@@ -5,9 +5,10 @@ title: UMP tests
 The Neyman-Pearson lemma compares two single laws. Real alternatives are composite: the second drug adds some sleep, but how much is unknown. In @ex:hyt-np-normal the best test against $\mu = \mu_1$ did not depend on $\mu_1$, so one test was best against every $\mu_1 > 0$ at once. This section names that property and finds when it holds.
 
 ::: definition def:hyt-ump (UMP test)
-Let $\phi$ be a test of the level $\alpha$ for $H_0 : \theta \in \Theta_0$.
-<!-- mhb:allow W002 the standard name of the test of Neyman and Pearson, not praise -->
-The test $\phi$ is a **uniformly most powerful test** of the level $\alpha$ when $E_\theta \phi(X) \ge E_\theta \psi(X)$ for every $\theta \in \Theta_1$ and every test $\psi$ of the level $\alpha$.
+Let $\phi$ be a test of the level $\alpha$ for $H_0 : \theta \in \Theta_0$. The test $\phi$ is a **uniformly most powerful test** of the level $\alpha$ when $E_\theta \phi(X) \ge E_\theta \psi(X)$ for every $\theta \in \Theta_1$ and every test $\psi$ of the level $\alpha$.
+:::
+
+::: lean def:hyt-ump
 :::
 
 We write UMP test for short. A UMP test has the largest power among tests of the level $\alpha$ at each point of the alternative. Such a test need not exist; when it does, the choice of a test is settled.
@@ -18,6 +19,9 @@ We write UMP test for short. A UMP test has the largest power among tests of the
 Let $\Theta \subseteq \mathbb R$. The family $\{f_\theta : \theta \in \Theta\}$ has a **monotone likelihood ratio** in the statistic $T$ when, for all $\theta < \theta'$, there is a nondecreasing function $g$ with values in $[0, \infty]$ such that
 $$ \frac{f_{\theta'}(x)}{f_\theta(x)} = g\bigl(T(x)\bigr) $$
 for every $x$ at which $f_\theta(x)$ and $f_{\theta'}(x)$ are not both 0.
+:::
+
+::: lean def:hyt-mlr
 :::
 
 The ratio says how much better $\theta'$ explains the data than $\theta$. In a family with a monotone likelihood ratio, a larger $T$ always favours the larger parameter.
@@ -48,6 +52,9 @@ First, the power function. The constant test $\phi \equiv \alpha'$ has the size 
 Next, the UMP property. Let $\psi$ be a test of the level $\alpha$ for $H_0$, and let $\theta_1 > \theta_0$. Then $E_{\theta_0} \psi \le \alpha$, and part 2 of the lemma for the pair $\theta_0$, $\theta_1$ gives $E_{\theta_1} \phi^* \ge E_{\theta_1} \psi$.
 :::
 
+::: lean thm:hyt-karlin-rubin
+:::
+
 Samuel Karlin and Herman Rubin studied families with a monotone likelihood ratio in 1956, and the theorem carries their names [@karlin1956]. The assumption that $g$ is finite at $c$ excludes only edge cases, such as the uniform family, which @exr:hyt-uniform-ump treats directly.
 
 In an exponential family, the theorem gives the UMP test of a one-sided hypothesis: reject when the sufficient statistic is large. For the normal mean with known $\sigma$, it is the z test of @prop:hyt-power-normal, now known to be best.
@@ -74,6 +81,9 @@ $$ E_1 \phi^+ - E_1 \phi - k\,(\alpha - E_0 \phi) \le 0 , $$
 since $E_1 \phi \ge E_1 \phi^+$ and $E_0 \phi \le \alpha$. So $D = 0$ almost everywhere. The set $\{f_1 = k f_0\}$ is a hyperplane $\{\bar x = c\}$, of measure 0, so $\phi = \phi^+$ almost everywhere.
 
 Now compare at $\mu = -1$. The power of $\phi^+$ there is $\Phi(-\sqrt n - z_\alpha) < \alpha$. The test $\phi^-$ that rejects when $\sqrt n \bar X_n < -z_\alpha$ has the size $\alpha$ and the power $\Phi(\sqrt n - z_\alpha) > \alpha$ at $\mu = -1$. So $\phi = \phi^+$ is not best at $\mu = -1$, and $\phi$ is not a UMP test.
+:::
+
+::: lean prop:hyt-no-two-sided-ump
 :::
 
 The usual two-sided z test rejects when $\sqrt n |\bar X_n| > z_{\alpha/2}$. @fig:hyt-two-sided compares it with the two one-sided tests. At $\delta = \sqrt n \mu = 2.5$ the upper test has the power $\Phi(2.5 - 1.645) = 0.804$, and the two-sided test has $\Phi(2.5 - 1.960) + \Phi(-2.5 - 1.960) = 0.705$. The two-sided test pays at each alternative for the protection on the other side.

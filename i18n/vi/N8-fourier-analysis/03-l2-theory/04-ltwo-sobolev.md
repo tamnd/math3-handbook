@@ -1,7 +1,7 @@
 ---
 title: "Không gian Sobolev trên đường tròn"
 source: content/N8-fourier-analysis/03-l2-theory/04-ltwo-sobolev.md
-source_hash: "bc8889b0"
+source_hash: "c36d6562"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,9 +13,12 @@ Cho $s \ge 0$. Ta gọi không gian $H^s(\mathbb{T})$ gồm các $f \in L^2(\mat
 $$ \lVert f \rVert_{H^s}^2 = \sum_{n \in \mathbb{Z}} (1 + n^2)^s \, |\hat f(n)|^2 < \infty . $$
 :::
 
+::: lean def:ltwo-sobolev
+:::
+
 Vậy $H^0(\mathbb{T}) = L^2(\mathbb{T})$, và $H^s(\mathbb{T}) \subseteq H^t(\mathbb{T})$ với $t < s$. Theo @thm:ltwo-riesz-fischer, $H^s(\mathbb{T})$ là tập các $f$ sao cho $((1 + n^2)^{s/2} \hat f(n))$ thuộc $\ell^2(\mathbb{Z})$, và nó là một không gian Hilbert. Với $s$ nguyên, nó là không gian các hàm có $s$ đạo hàm trong $L^2$.
 
-::: proposition prop:ltwo-sobolev-derivatives (Không gian Sobolev cấp nguyên)
+::: proposition prop:ltwo-sobolev-derivatives (Không gian Sobolev cấp nguyên) {lean="none: Mathlib has no Sobolev spaces on the circle and no characterization by absolutely continuous derivatives"}
 Cho $k \ge 1$ là một số nguyên và $f \in L^2(\mathbb{T})$. Khi đó $f \in H^k(\mathbb{T})$ khi và chỉ khi $f$ bằng hầu khắp nơi một hàm $g \in C^{k-1}(\mathbb{T})$ sao cho $g^{(k-1)}$ liên tục tuyệt đối trên $[-\pi, \pi]$ và $g^{(k)} \in L^2(\mathbb{T})$. Khi đó
 $$ \lVert f \rVert_{H^k}^2 = \sum_{j=0}^{k} \binom{k}{j} \lVert g^{(j)} \rVert_2^2 . $$ {#eq:ltwo-sobolev-norm}
 :::
@@ -32,14 +35,14 @@ Ngược lại, cho $f \in H^1(\mathbb{T})$. Khi đó $\sum n^2 |\hat f(n)|^2 < 
 
 Với cấp lớn hơn $\frac12$, các hàm của $H^s(\mathbb{T})$ là liên tục.
 
-::: theorem thm:ltwo-sobolev-embedding (Phép nhúng Sobolev trên đường tròn)
+::: theorem thm:ltwo-sobolev-embedding (Phép nhúng Sobolev trên đường tròn) {lean="none: Mathlib has no Sobolev spaces on the circle"}
 Cho $s > \frac12$ và $f \in H^s(\mathbb{T})$. Khi đó
 $$ \sum_{n \in \mathbb{Z}} |\hat f(n)| \le C_s \lVert f \rVert_{H^s} , \qquad C_s^2 = \sum_{n \in \mathbb{Z}} \frac{1}{(1 + n^2)^s} < \infty . $$
 Vậy $S_N f$ hội tụ tuyệt đối và đều tới một hàm liên tục $g$, với $g = f$ hầu khắp nơi và $|g(\theta)| \le C_s \lVert f \rVert_{H^s}$ với mọi $\theta$.
 :::
 
 ::: proof
-Viết $|\hat f(n)| = (1 + n^2)^{s/2} |\hat f(n)| \cdot (1 + n^2)^{-s/2}$ và áp dụng bất đẳng thức Cauchy-Schwarz cho dãy. Hằng số hữu hạn vì $(1 + n^2)^{-s} \le |n|^{-2s}$ và $2s > 1$. Phần còn lại là @thm:fser-absolute-convergence, và $|g(\theta)| \le \sum |\hat f(n)|$.
+Viết $|\hat f(n)| = (1 + n^2)^{s/2} |\hat f(n)| \cdot (1 + n^2)^{-s/2}$ và áp dụng bất đẳng thức Cauchy-Schwarz cho dãy. Hằng số hữu hạn vì $(1 + n^2)^{-s} \le |n|^{-2s}$ với $n \ne 0$ và $2s > 1$. Phần còn lại là @thm:fser-absolute-convergence, và $|g(\theta)| \le \sum |\hat f(n)|$.
 :::
 
 Với $s = 1$, hằng số là $C_1^2 = \sum_n \frac{1}{1 + n^2}$. Chương 7 tính tổng này.
@@ -49,7 +52,7 @@ Mỗi ngưỡng có thể đọc được từ tốc độ giảm của các h�
 Sóng tam giác có $|\hat f(n)| = \frac{2}{\pi n^2}$ với $n$ lẻ, với các số hạng có cỡ $n^{2s - 4}$. Nó thuộc $H^s(\mathbb{T})$ đúng khi $s < \frac32$. Nó thuộc $H^1(\mathbb{T})$ vì đạo hàm của nó, sóng vuông, nằm trong $L^2$, và nó không thuộc $H^2(\mathbb{T})$ vì đạo hàm đó có bước nhảy. Nhân Poisson $P_{1/2}$ có $\hat P_{1/2}(n) = 2^{-|n|}$ (phần 1 của @prop:fejr-poisson-good), nên nó thuộc mọi $H^s(\mathbb{T})$. @fig:ltwo-sobolev cho thấy ba hàm này.
 
 ::: figure fig:ltwo-sobolev {fig=n8-ltwo-sobolev width=0.95}
-(a) Sóng vuông, sóng tam giác và nhân Poisson $P_{1/2}$ trên $[-\pi, \pi]$. (b) Các hệ số $|\hat f(n)|$ của chúng với $n = 1, \dots, 41$, trên thang logarit. Các hệ số góc $-1$ và $-2$ cho các ngưỡng $s < \frac12$ và $s < \frac32$. Các hệ số $2^{-n}$ của $P_{1/2}$ giảm nhanh hơn mọi lũy thừa, và $P_{1/2}$ thuộc mọi $H^s(\mathbb{T})$.
+(a) Sóng vuông, sóng tam giác và nhân Poisson $P_{1/2}$ trên $[-\pi, \pi]$. (b) Các hệ số $|\hat f(n)|$ của chúng với $n = 1, \dots, 41$, trên thang lôgarit. Các hệ số góc $-1$ và $-2$ cho các ngưỡng $s < \frac12$ và $s < \frac32$. Các hệ số $2^{-n}$ của $P_{1/2}$ giảm nhanh hơn mọi lũy thừa, và $P_{1/2}$ thuộc mọi $H^s(\mathbb{T})$.
 :::
 
 Chuẩn có thể tính từ các hệ số, cắt tại $|n| \le N$.

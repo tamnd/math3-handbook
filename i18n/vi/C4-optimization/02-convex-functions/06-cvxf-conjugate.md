@@ -1,7 +1,7 @@
 ---
 title: "Liên hợp lồi"
 source: content/C4-optimization/02-convex-functions/06-cvxf-conjugate.md
-source_hash: "608e213a"
+source_hash: "2da6d3dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,9 +44,9 @@ Cho $f$ lồi và chính thường, và cho $x \in \operatorname{dom} f$. Khi đ
 
 ## Song liên hợp
 
-Liên hợp của $f^*$ là *song liên hợp* $f^{**}$. Theo @eq:cvxf-fenchel-young, $\langle x, y \rangle - f^*(y) \le f(x)$ với mọi $y$, nên $f^{**} \le f$. Khi có một hàm afin nào đó nằm dưới $f$, hàm $f^{**}$ là cận trên đúng của mọi hàm afin như vậy. Với hàm giếng đôi của @fig:cvxf-conjugate (b), nó là bao lồi của hàm, tức hàm lồi lớn nhất nằm dưới $f$: trên $[-1, 1]$ hàm giếng đôi nằm phía trên $0$, và đường nằm ngang $0$ là hàm afin tốt nhất nằm dưới $f$ ở đó. Một hàm là *đóng* khi trên đồ thị của nó là một tập đóng. Định lý Fenchel và Moreau nói rằng tính lồi và tính đóng chính là những gì $f^{**} = f$ cần.
+Liên hợp của $f^*$ là *song liên hợp* $f^{**}$. Theo @eq:cvxf-fenchel-young, $\langle x, y \rangle - f^*(y) \le f(x)$ với mọi $y$, nên $f^{**} \le f$. Khi có một hàm afin nào đó nằm dưới $f$, hàm $f^{**}$ là cận trên đúng của mọi hàm afin như vậy. Với hàm giếng đôi của @fig:cvxf-conjugate (b), nó là bao lồi của hàm, tức hàm lồi lớn nhất nằm dưới $f$. Trên $[-1, 1]$ hàm giếng đôi nằm phía trên $0$, và đường nằm ngang $0$ là hàm afin tốt nhất nằm dưới $f$ ở đó. Một hàm là *đóng* khi trên đồ thị của nó là một tập đóng. Định lý Fenchel và Moreau nói rằng tính lồi và tính đóng chính là những gì $f^{**} = f$ cần.
 
-::: theorem thm:cvxf-biconjugate (Fenchel-Moreau)
+::: theorem thm:cvxf-biconjugate (Fenchel-Moreau) {lean="none: Mathlib chỉ viết một hàm lồi đóng thành cận trên đúng của các ánh xạ afin khi miền của nó là đóng, nên dạng tổng quát cần thêm công sức"}
 Cho $f$ chính thường, lồi và đóng. Khi đó $f^{**} = f$.
 :::
 
@@ -66,7 +66,7 @@ Ta đã dùng việc $f^*$ chính thường. Vì $f$ chính thường nên $f^* 
 
 Theo @prop:cvxf-fenchel-young-equality và định lý, với $f$ chính thường, lồi và đóng,
 $$ y \in \partial f(x) \iff x \in \partial f^*(y) . $$ {#eq:cvxf-inverse-subgradient}
-Dưới vi phân của $f^*$ là ngược của dưới vi phân của $f$. Với $f = \frac12 x^{\mathsf T} A x$ và $A$ xác định dương, $\nabla f(x) = Ax$ và $\nabla f^*(y) = A^{-1} y$. Sự hoán đổi này cũng đổi chỗ hai hằng số của @sec:cvxf-strong-smooth: một hàm lồi chính thường đóng $f$ là $\mu$-lồi mạnh, theo nghĩa $f - \frac{\mu}{2} \lVert x \rVert^2$ lồi, khi và chỉ khi $f^*$ khả vi và $\frac{1}{\mu}$-trơn [@rockafellar1998, Proposition 12.60]. Chương 4 dùng sự hoán đổi này để làm cho bài toán đối ngẫu của một bài toán lồi mạnh trở nên trơn.
+Dưới vi phân của $f^*$ là ngược của dưới vi phân của $f$. Với $f = \frac12 x^{\mathsf T} A x$ và $A$ xác định dương, $\nabla f(x) = Ax$ và $\nabla f^*(y) = A^{-1} y$. Sự hoán đổi này cũng đổi chỗ hai hằng số của @sec:cvxf-strong-smooth. Một hàm lồi chính thường đóng $f$ là $\mu$-lồi mạnh, theo nghĩa $f - \frac{\mu}{2} \lVert x \rVert^2$ lồi, khi và chỉ khi $f^*$ khả vi và $\frac{1}{\mu}$-trơn [@rockafellar1998, Proposition 12.60]. Chương 4 dùng sự hoán đổi này để làm cho bài toán đối ngẫu của một bài toán lồi mạnh trở nên trơn.
 
 ## Phép biến đổi Legendre rời rạc
 

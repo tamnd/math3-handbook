@@ -1,0 +1,12 @@
+key: donohotanner2009
+type: article
+authors: [David Donoho, Jared Tanner]
+title: "Observed universality of phase transitions in high-dimensional geometry, with implications for modern data analysis and signal processing"
+journal: "Philosophical Transactions of the Royal Society A"
+volume: 367
+number: 1906
+year: 2009
+pages: 4273-4293
+doi: 10.1098/rsta.2009.0152
+open: false
+note: "Compares the border between success and failure for many random matrices with the one that the geometry of polytopes gives."

@@ -9,9 +9,12 @@ A Turing machine *decides* $A \subseteq \{ 0, 1 \}^*$ if it halts on every word 
 $$ \mathrm{P} = \bigcup_{k \ge 1} \mathrm{TIME}(n^k) . $$
 :::
 
+::: lean def:pnp-time-class
+:::
+
 ## Several tapes
 
-::: theorem thm:pnp-multitape (Several tapes cost a square)
+::: theorem thm:pnp-multitape (Several tapes cost a square) {lean="none: the proof builds a simulation of several tapes on one and counts its steps, and it is long"}
 Let $M$ have $k$ tapes and decide $A$, with $t = t_M(n) \ge n \ge 1$. Then a one-tape machine decides $A$ in at most $(t + 1)(4t + 2k + 5) + 2t + 3 + c\,t$ steps on words of length $n$, for a constant $c$. So $A \in \mathrm{TIME}(t^2)$, and P does not change if machines may have several tapes.
 :::
 
@@ -23,7 +26,7 @@ The square cannot be removed in general: Pal2 takes $3n + 4$ steps, and by @thm:
 
 ## Register programs
 
-::: theorem thm:pnp-register-cost (Register programs and machines)
+::: theorem thm:pnp-register-cost (Register programs and machines) {lean="none: this library has no cost model for register programs with arithmetic yet"}
 Inputs and outputs are numbers in binary, with no leading zeros and $0$ as the empty word, and $n$ is the length of the input.
 
 1. For every register program $P$ with arithmetic there are a machine $M$ with several tapes and a constant $c$ such that $M$ halts exactly when $P$ halts, with the same output. If the run of $P$ has logarithmic cost $C$, then $M$ takes at most $c(n + C)^2$ steps.
@@ -43,7 +46,7 @@ With unit cost, $\mathrm{mul}$ breaks this, since squaring doubles the length of
 $$ \mathrm{inc}(2), \ \mathrm{inc}(2), \ \mathrm{dec}(1, 6), \ \mathrm{mul}(2, 2, 2), \ \mathrm{dec}(3, 3), \ \mathrm{add}(0, 2, 3), \ \mathrm{halt} , $$
 where $R_3 = 0$ makes $\mathrm{dec}(3, 3)$ a jump to line $3$.
 
-::: proposition prop:pnp-unit-cost (Unit cost is not polynomial)
+::: proposition prop:pnp-unit-cost (Unit cost is not polynomial) {lean="none: this library has no cost model for register programs with arithmetic yet"}
 On the input $n$, Square has unit cost $3n + 4$ and outputs $2^{2^n}$, with $2^n + 1$ binary digits. Every Turing machine that computes $n \mapsto 2^{2^n}$ in binary takes at least $2^n + 1 - \ell(n)$ steps on $n$.
 :::
 

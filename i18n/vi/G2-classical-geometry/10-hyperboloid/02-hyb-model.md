@@ -1,7 +1,7 @@
 ---
 title: Mô hình hyperboloid
 source: content/G2-classical-geometry/10-hyperboloid/02-hyb-model.md
-source_hash: "0375eea9"
+source_hash: "22b556b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$\mathbf{H}^2 = \{ x \in \mathbb{R}^3 : \langle x, x \rangle = -1, \ x_3 > 0 \}
 với khoảng cách của @def:hyb-distance và các đường thẳng của @def:hyb-line.
 :::
 
+::: lean def:hyb-hyperboloid
+:::
+
 Phía trên mỗi điểm $(x_1, x_2)$ của mặt phẳng có đúng một điểm $(x_1, x_2, \sqrt{1 + x_1^2 + x_2^2})$ của $\mathbf{H}^2$. Điểm thấp nhất $e_3 = (0, 0, 1)$ đóng vai trò gốc tọa độ.
 
 ## Khoảng cách
@@ -23,6 +26,9 @@ Cho $x$ và $y$ nằm trong $\mathbf{H}^2$. Theo @thm:hyb-reverse-cauchy-schwarz
 ::: definition def:hyb-distance (Khoảng cách)
 Khoảng cách của hai điểm $x$ và $y$ của $\mathbf{H}^2$ là số $d(x, y) \ge 0$ với
 $$\cosh d(x, y) = -\langle x, y \rangle.$$
+:::
+
+::: lean def:hyb-distance
 :::
 
 Khoảng cách bằng $0$ khi và chỉ khi dấu bằng xảy ra trong @thm:hyb-reverse-cauchy-schwarz. Khi đó $y = a x$, và $\langle y, y \rangle = -1$ cùng $y_3 > 0$ buộc $a = 1$. Bất đẳng thức tam giác là @thm:hyb-triangle-inequality dưới đây.
@@ -41,9 +47,12 @@ Trên mặt cầu, một đường tròn lớn được cắt ra bởi một m�
 Một **đường thẳng hyperbolic** là một tập khác rỗng $\mathbf{H}^2 \cap W$, trong đó $W$ là một mặt phẳng qua $0$.
 :::
 
+::: lean def:hyb-line
+:::
+
 Một mặt phẳng qua $0$ là $\{ x : a \cdot x = 0 \}$ với một $a \ne 0$ nào đó. Với $n = J a$, nó là $n^{\perp}$, và ta gọi $n$ là một pháp vectơ của đường thẳng $\mathbf{H}^2 \cap n^{\perp}$.
 
-::: proposition prop:hyb-line-normal (Pháp vectơ của đường thẳng)
+::: proposition prop:hyb-line-normal (Pháp vectơ của đường thẳng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $n \ne 0$. Mặt phẳng $n^{\perp}$ gặp $\mathbf{H}^2$ khi và chỉ khi $n$ có kiểu không gian.
 :::
 
@@ -61,7 +70,7 @@ Cho $p$ nằm trên $L_n$. Đường thẳng $n^{\perp} \cap p^{\perp}$ chứa m
 $$L_n = \{ \gamma(t) = \cosh t \, p + \sinh t \, u : t \in \mathbb{R} \},$$
 và như trong @ex:hyb-distance, $d(\gamma(s), \gamma(t)) = |t - s|$. Mỗi đường thẳng là một bản sao của $\mathbb{R}$.
 
-::: proposition prop:hyb-unique-line (Đường thẳng qua hai điểm)
+::: proposition prop:hyb-unique-line (Đường thẳng qua hai điểm) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Qua hai điểm phân biệt $x$ và $y$ của $\mathbf{H}^2$ có đúng một đường thẳng hyperbolic. Một pháp vectơ của nó là $J(x \times y)$, chuẩn hóa để $\langle n, n \rangle = 1$.
 :::
 
@@ -79,7 +88,10 @@ với một vectơ đơn vị $u$ của $y^{\perp}$, là hướng từ $y$ tới
 Cho $x$ và $z$ là các điểm khác $y$, với các hướng $u$ và $v$ từ $y$. Góc tại $y$ giữa các đoạn thẳng tới $x$ và tới $z$ là số $\theta$ trong $[0, \pi]$ với $\cos \theta = \langle u, v \rangle$.
 :::
 
-::: theorem thm:hyb-triangle-inequality (Bất đẳng thức tam giác)
+::: lean def:hyb-angle
+:::
+
+::: theorem thm:hyb-triangle-inequality (Bất đẳng thức tam giác) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với các điểm $x$, $y$, $z$ của $\mathbf{H}^2$, với $a = d(y, x)$, $b = d(y, z)$ và góc $\theta$ tại $y$,
 $$\cosh d(x, z) = \cosh a \cosh b - \sinh a \sinh b \cos \theta.$$
 Vậy $d(x, z) \le d(x, y) + d(y, z)$, với dấu bằng khi và chỉ khi $y$ nằm trên đường thẳng qua $x$ và $z$, ở giữa chúng.

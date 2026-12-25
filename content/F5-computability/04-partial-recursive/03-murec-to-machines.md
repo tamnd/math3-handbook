@@ -93,7 +93,7 @@ func Compile(t *Term) regm.Program {
 
 The fresh registers of step 2 must come after $R_k$ even when $M$ names fewer registers. The program $\mathrm{copy}(2, 0)$, $\mathrm{halt}$ for $\operatorname{proj}^3_2$ names only $R_0$ and $R_2$. If its expansion took $z = R_3$ as the register that is never increased, the third argument would land in $z$, and "go to" would fail. The function `ExpandK` of the package `regm` takes the number of arguments into account.
 
-::: theorem thm:murec-recursive-computable (Partial recursive functions are computable)
+::: theorem thm:murec-recursive-computable (Partial recursive functions are computable) {lean="none: the proof needs register programs for minimization and composition, which this library has not stated yet"}
 Every partial recursive function is computable in the sense of @def:rgm-computable. The program of @alg:murec-compile computes it.
 :::
 

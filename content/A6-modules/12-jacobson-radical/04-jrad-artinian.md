@@ -14,6 +14,9 @@ The chain $J \supseteq J^2 \supseteq J^3 \supseteq \cdots$ of left ideals stops,
 A nilpotent left ideal is nil, and a nil left ideal lies in $J$ by @prop:jrad-nil-in-radical. Since $J$ is nilpotent, it is the largest left ideal of both kinds.
 :::
 
+::: lean thm:jrad-artinian-nilpotent
+:::
+
 Each simple module is killed by $J$, so the simple $R$-modules are the simple $R/J$-modules. The next theorem shows that $R/J$ is semisimple, so Chapter 11 lists them.
 
 ## The quotient is semisimple
@@ -31,6 +34,9 @@ Let $R$ be a left Artinian ring and $J = J(R)$.
 2. If $J = 0$, then $R \cong R/J$ is semisimple by 1. If $R$ is semisimple, then $J$ is a nilpotent left ideal by @thm:jrad-artinian-nilpotent, so $J = 0$ by @thm:artw-no-nilpotent.
 :::
 
+::: lean thm:jrad-semisimple-quotient
+:::
+
 So a ring is semisimple exactly when it is left Artinian with $J(R) = 0$, since a semisimple ring has finite length (@cor:ssm-ring-finite). Both conditions are needed: $\mathbb{Z}$ has $J = 0$ and is not Artinian, and $T_2(k)$ is Artinian with $J \neq 0$.
 
 By @thm:artw-artin-wedderburn, $R/J \cong M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r)$, and $R$ has exactly $r$ simple modules up to isomorphism. Three examples:
@@ -43,7 +49,7 @@ By @thm:artw-artin-wedderburn, $R/J \cong M_{n_1}(D_1) \times \dots \times M_{n_
 
 Let $A$ be an algebra of finite dimension over a field $k$. Then $A$ is left Artinian, since a left ideal is a subspace.
 
-::: proposition prop:jrad-finite-dimensional (The radical of an algebra)
+::: proposition prop:jrad-finite-dimensional (The radical of an algebra) {lean="none: the trace test in characteristic 0 needs the traces of powers of nilpotent left multiplications, a long argument that is not in Lean yet"}
 Let $A$ be an algebra of finite dimension over a field $k$.
 
 1. $x \in J(A)$ exactly when $ax$ is nilpotent for each $a \in A$.
@@ -58,7 +64,7 @@ Let $A$ be an algebra of finite dimension over a field $k$.
 
 Part 2 fails in characteristic $p$. In $\mathbb{F}_2[C_2]$ the map $L_1$ is the identity of a plane, with trace $2 = 0$, and $L_g$ swaps the basis $1, g$, with trace $0$. So all traces vanish, while $J = \mathbb{F}_2(1 + g)$ is a line.
 
-::: algorithm alg:jrad-radical (The radical of a small algebra)
+::: algorithm alg:jrad-radical (The radical of a small algebra) {lean="none: the proof that the method is correct rests on the trace test for the radical, which is not in Lean yet"}
 Input: an algebra $A$ over $\mathbb{Q}$ or a small field $\mathbb{F}_p$, by its structure constants $e_i e_j = \sum_l c_{ijl} e_l$. Output: a basis of $J(A)$.
 
 1. over $\mathbb{Q}$: form the matrix $T_{ij} = \operatorname{tr}(L_{e_i e_j})$, and return a basis of the kernel $\{ x : Tx = 0 \}$

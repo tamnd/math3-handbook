@@ -10,6 +10,9 @@ A point of the projective plane of @sec:smf-four-examples is a line. This sectio
 The **real projective space** $\mathbb{R}P^n$ is the set of the lines through $0$ in $\mathbb{R}^{n+1}$. We write $[\mathbf{x}] = [x^1 : \dots : x^{n+1}]$ for the line through $\mathbf{x} \ne \mathbf{0}$, so that $[\mathbf{x}] = [\lambda\mathbf{x}]$ for each $\lambda \ne 0$. Its topology is that of the orbit space $S^n/\{ \pm 1 \}$ of G1, through the bijection $\{ \pm \mathbf{x} \} \mapsto [\mathbf{x}]$ for $\mathbf{x} \in S^n$.
 :::
 
+::: lean def:smf-real-projective-space
+:::
+
 The numbers $x^1, \dots, x^{n+1}$ are the homogeneous coordinates of the point $[\mathbf{x}]$. They are not coordinates in the sense of a chart, since all their nonzero multiples name the same point. Charts come from dividing by one of them. For $i = 1, \dots, n + 1$ let
 $$ U_i = \{ [\mathbf{x}] : x^i \ne 0 \} , \qquad \varphi_i[\mathbf{x}] = \Big( \frac{x^1}{x^i}, \dots, \frac{x^{i-1}}{x^i}, \frac{x^{i+1}}{x^i}, \dots, \frac{x^{n+1}}{x^i} \Big) . $$ {#eq:smf-affine-chart}
 The value does not depend on the choice of $\mathbf{x}$ on the line, since the factor $\lambda$ cancels. The point $\varphi_i[\mathbf{x}]$ records where the line meets the affine plane $x^i = 1$, as @fig:smf-projective shows for $n = 2$. These are the affine charts of $\mathbb{R}P^n$.
@@ -18,7 +21,7 @@ The value does not depend on the choice of $\mathbf{x}$ on the line, since the f
 The affine charts of $\mathbb{R}P^2$. A line $\ell$ through $0$ meets the planes $x = 1$, $y = 1$ and $z = 1$ in one point each, which give its coordinates in the three charts. The dashed line $\ell'$ lies in the plane $x = 0$. It misses the plane $x = 1$, so it is not in the domain $U_1$.
 :::
 
-::: theorem thm:smf-projective (The projective space is a manifold)
+::: theorem thm:smf-projective (The projective space is a manifold) {lean="none: Mathlib has the projective space of a vector space, but not its structure as a manifold"}
 $\mathbb{R}P^n$ is a compact topological $n$-manifold, and the $n + 1$ affine charts form a smooth atlas of it. Their transition maps are
 $$ \varphi_j \circ \varphi_i^{-1}(\mathbf{u}) = \varphi_j[\mathbf{v}] , \qquad \mathbf{v} = (u^1, \dots, u^{i-1}, 1, u^i, \dots, u^n) , $$
 on the open set of the $\mathbf{u}$ with $v^j \ne 0$.
@@ -50,13 +53,16 @@ A line through $0$ is a subspace of dimension $1$. The same ideas work for subsp
 Let $0 < k < n$. The **Grassmannian** $\mathrm{Gr}(k, \mathbb{R}^n)$ is the set of the $k$-dimensional linear subspaces of $\mathbb{R}^n$.
 :::
 
+::: lean def:smf-grassmannian
+:::
+
 So $\mathrm{Gr}(1, \mathbb{R}^{n+1})$ is the set $\mathbb{R}P^n$. To find charts, fix a splitting $\mathbb{R}^n = P \oplus Q$ with $\dim P = k$ and $\dim Q = n - k$. Let $U_Q$ be the set of the $k$-dimensional subspaces $S$ with $S \cap Q = \{ \mathbf{0} \}$. Each such $S$ is the graph of exactly one linear map $A \colon P \to Q$:
 $$ S = \{ \mathbf{p} + A\mathbf{p} : \mathbf{p} \in P \} . $$ {#eq:smf-grassmann-graph}
 Indeed, the projection of $S$ onto $P$ along $Q$ is one to one, since its kernel is $S \cap Q = \{ \mathbf{0} \}$, so it is onto $P$ by the dimensions. The map $A$ sends $\mathbf{p}$ to the $Q$-part of the point of $S$ over $\mathbf{p}$. Conversely, the graph of each linear map $A \colon P \to Q$ lies in $U_Q$. Let $\varphi_{P,Q}(S) = A$, and identify the space of linear maps from $P$ to $Q$ with $\mathbb{R}^{k(n-k)}$ by bases of $P$ and $Q$.
 
 In coordinates, choose $k$ of the $n$ indices, a set $I$, and let $P$ be spanned by the coordinate vectors $\mathbf{e}_i$ with $i \in I$ and $Q$ by the others. A subspace $S$ is the column space of an $n \times k$ matrix $X$ of rank $k$. Then $S \in U_Q$ exactly when the $k \times k$ matrix $X_I$ of the rows with indices in $I$ is invertible. The matrix $X X_I^{-1}$ spans $S$ too, and its rows with indices in $I$ form the identity matrix. Its other $n - k$ rows form the $(n - k) \times k$ matrix of $A$.
 
-::: proposition prop:smf-grassmannian-dimension (The Grassmannian is a manifold of dimension $k(n - k)$)
+::: proposition prop:smf-grassmannian-dimension (The Grassmannian is a manifold of dimension $k(n - k)$) {lean="none: Mathlib has no smooth structure on the Grassmannian"}
 The charts $(U_Q, \varphi_{P,Q})$, for all the splittings $\mathbb{R}^n = P \oplus Q$ with $\dim P = k$, satisfy the conditions of @thm:smf-chart-lemma. So $\mathrm{Gr}(k, \mathbb{R}^n)$ is a smooth manifold of dimension $k(n - k)$. For $k = 1$ it is $\mathbb{R}P^{n-1}$, with the same topology and the same smooth structure.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Máy RAM theo từ"
 source: content/D12-algorithms/01-ram-amortized/01-amz-ram.md
-source_hash: "0d60c554"
+source_hash: "a0f52f34"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $w \geq 1$ là một số nguyên, gọi là kích thước từ. **Máy RAM
 3. nhảy tới một chỉ dẫn khác của chương trình, nếu một phép so sánh đúng hoặc trong mọi trường hợp.
 
 Một đầu vào có kích thước $n$ chiếm $n$ từ, và ta giả sử $w \geq \log_2 n$. Chi phí của một lần chạy là số bước của nó.
+:::
+
+::: lean def:amz-word-ram
 :::
 
 @fig:amz-ram cho thấy cái máy này. Một mảng $a[1..n]$ chiếm các từ có địa chỉ liên tiếp từ một địa chỉ đầu $b$ trở đi, nên $a[i]$ nằm ở địa chỉ $b + i - 1$. Một phép cộng cho địa chỉ, và một lần đọc cho $a[i]$. Đây là sự truy cập ngẫu nhiên đã đặt tên cho mô hình: đọc mỗi từ đều tốn như nhau, dù nó nằm ở đâu.

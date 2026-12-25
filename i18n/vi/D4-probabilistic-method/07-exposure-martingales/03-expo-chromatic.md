@@ -1,7 +1,7 @@
 ---
 title: Sắc số chỉ nhận ít giá trị
 source: content/D4-probabilistic-method/07-exposure-martingales/03-expo-chromatic.md
-source_hash: "abe97f9b"
+source_hash: "fba61188"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Phép thử `TestChromaticEdgeLipschitz` đổi một cặp ngẫu nhiên trong 
 
 Trong một đồ thị ngẫu nhiên thưa, các tập đỉnh nhỏ chỉ chứa ít cạnh. Một đồ thị cần bốn màu có một phần với nhiều cạnh, nên các tập nhỏ cần không quá ba màu.
 
-::: lemma lem:expo-three-colorable (Các tập nhỏ tô được bằng 3 màu)
+::: lemma lem:expo-three-colorable (Các tập nhỏ tô được bằng 3 màu) {lean="none: a first moment bound on dense small subgraphs of `G(n, p)`; the proof is long"}
 Cố định $\alpha > 5/6$ và $c > 0$, và đặt $p = n^{-\alpha}$. Khi đó whp mọi tập có không quá $c \sqrt{n}$ đỉnh của $G(n, p)$ cảm sinh một đồ thị tô được bằng 3 màu.
 :::
 
@@ -101,7 +101,7 @@ Vì $\alpha > 5/6$ nên số mũ $5/4 - 3\alpha/2$ âm, và $q \to 0$. Tổng kh
 
 ## Định lý Shamir và Spencer
 
-::: theorem thm:expo-shamir-spencer (Bốn giá trị cho đồ thị thưa)
+::: theorem thm:expo-shamir-spencer (Bốn giá trị cho đồ thị thưa) {lean="none: rests on lem:expo-three-colorable and martingale concentration"}
 Cố định $\alpha > 5/6$, và đặt $p = n^{-\alpha}$. Khi đó có các số nguyên $u = u(n)$ sao cho
 $$ \mathbb{P}\big( u \le \chi(G(n, p)) \le u + 3 \big) \to 1 \qquad \text{khi } n \to \infty . $$
 :::

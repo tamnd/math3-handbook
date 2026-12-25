@@ -1,0 +1,13 @@
+key: baez2002
+type: article
+authors: [John C. Baez]
+title: The octonions
+journal: Bulletin of the American Mathematical Society
+volume: 39
+number: 2
+year: 2002
+pages: 145-205
+doi: 10.1090/S0273-0979-01-00934-X
+url: https://arxiv.org/abs/math/0105155
+open: true
+note: A survey of the octonions, with the derivations of the octonions as the compact form of the exceptional algebra of type G_2 and the constructions of the other four exceptional algebras.

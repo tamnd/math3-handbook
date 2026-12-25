@@ -12,7 +12,7 @@ Let $H$ be $K_4$ on the vertices 1, 2, 3, 4, with one more vertex 5 joined to th
 (a) The graph $H$: a $K_4$ on the vertices 1 to 4, drawn thick, and a pendant edge to the vertex 5. It has $7/5$ edges per vertex, and its $K_4$ has $3/2$. (b) For $p = n^{-a}$, the exponent $5 - 7a$ of $n$ in $\mathbb{E} X_H$ and the exponent $4 - 6a$ in $\mathbb{E} X_{K_4}$, for $0.6 \le a \le 0.8$. In the band $2/3 < a < 5/7$ the first is positive and the second is negative.
 :::
 
-::: proposition prop:smm-unbalanced (A large mean and no copy)
+::: proposition prop:smm-unbalanced (A large mean and no copy) {lean="none: copies of a fixed graph in `G(n, p)` and asymptotics; the proof is long"}
 Let $H$ be the graph above, and let $p = n^{-a}$ with $2/3 < a < 5/7$. Let $X_H$ be the number of copies of $H$ in $G(n, p)$. Then
 $$ \mathbb{E} X_H \to \infty , \qquad \mathbb{P}(X_H > 0) \to 0 , \qquad \frac{\operatorname{Var} X_H}{(\mathbb{E} X_H)^2} \to \infty . $$
 :::

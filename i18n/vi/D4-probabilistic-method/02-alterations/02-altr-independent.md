@@ -1,14 +1,14 @@
 ---
 title: Tập độc lập
 source: content/D4-probabilistic-method/02-alterations/02-altr-independent.md
-source_hash: "876d23c2"
+source_hash: "6b6ae730"
 translator: agent
 reviewed_by: ""
 ---
 
 Một đồ thị có ít cạnh thì có một [[independent-set|tập độc lập]] lớn: một tập đỉnh ngẫu nhiên nhỏ chứa ít cạnh, và ta bỏ một đầu mút của mỗi cạnh đó.
 
-::: theorem thm:altr-independent (Tập độc lập bằng phép xóa)
+::: theorem thm:altr-independent (Tập độc lập bằng phép xóa) {lean="none: the deletion proof uses a random subset with a real probability; the proof is long"}
 Cho $G$ là một đồ thị có $n$ đỉnh và bậc trung bình $d \ge 1$. Khi đó
 $$ \alpha(G) \ge \frac{n}{2d} . $$
 :::
@@ -32,13 +32,13 @@ và bước thứ hai là @cor:tur-independence. Với $d$ lớn, cận này g�
 Vậy tại sao lại dùng chứng minh yếu hơn? Nó chỉ cần trung bình của hai số đếm, và nó áp dụng được ở những nơi chưa biết lập luận thứ tự nào. @exr:altr-hypergraph-independent cho phiên bản với các tập ba đỉnh, và chứng minh về chu vi vòng ở @sec:altr-girth loại bỏ các chu trình theo cùng cách.
 
 ::: example ex:altr-independent-small (Hai đồ thị nhỏ)
-Đồ thị Petersen có $n = 10$ và $d = 3$. @thm:altr-independent cho $\alpha \ge 10/6$, nên $\alpha \ge 2$, và chặn của Caro và Wei cho $\alpha \ge 10/4$, nên $\alpha \ge 3$. Giá trị thực là $\alpha = 4$. Chu trình $C_{12}$ có $d = 2$. Hai cận cho 3 và 4, còn giá trị thực là 6. Các cận yếu với những đồ thị này vì chúng đúng cho mọi đồ thị, và hợp các bản sao của $K_{d+1}$ là trường hợp xấu nhất.
+Đồ thị Petersen có $n = 10$ và $d = 3$. @thm:altr-independent cho $\alpha \ge 10/6$, nên $\alpha \ge 2$, và cận của Caro và Wei cho $\alpha \ge 10/4$, nên $\alpha \ge 3$. Giá trị thực là $\alpha = 4$. Chu trình $C_{12}$ có $d = 2$. Hai cận cho 3 và 4, còn giá trị thực là 6. Các cận yếu với những đồ thị này vì chúng đúng cho mọi đồ thị, và hợp các bản sao của $K_{d+1}$ là trường hợp xấu nhất.
 :::
 
 Một tập độc lập của $G$ là một [[clique|clique]] của đồ thị bù $\overline{G}$, vì hai đỉnh kề nhau trong $\overline{G}$ khi và chỉ khi chúng không kề nhau trong $G$. Vậy @thm:altr-independent cũng cho một clique của $\overline{G}$ có ít nhất $n/(2d)$ đỉnh. @exr:altr-lean-complement phát biểu điều này trong Lean.
 
 ::: check chk:altr-independent
 1. Chứng minh dùng $d \ge 1$ ở đâu?
-2. Một đồ thị có 1000 đỉnh và 3000 cạnh. @thm:altr-independent và chặn của Caro và Wei cho gì về $\alpha(G)$?
+2. Một đồ thị có 1000 đỉnh và 3000 cạnh. @thm:altr-independent và cận của Caro và Wei cho gì về $\alpha(G)$?
 3. Trong chứng minh, vì sao hai cạnh nằm trong $S$ có chung một đỉnh có thể chỉ tốn một lần bỏ?
 :::

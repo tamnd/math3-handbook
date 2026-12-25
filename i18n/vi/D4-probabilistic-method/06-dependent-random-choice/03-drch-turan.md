@@ -1,7 +1,7 @@
 ---
 title: Số Turán của đồ thị hai phía
 source: content/D4-probabilistic-method/06-dependent-random-choice/03-drch-turan.md
-source_hash: "21f0ea2e"
+source_hash: "4f09642b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 $$ \operatorname{ex}(n, K_{s,t}) \le \frac{1}{2} (t - 1)^{1/s} \, n^{2 - 1/s} + \frac{(s - 1) \, n}{2} , $$
 và với chu trình độ dài 4, $\operatorname{ex}(n, C_4) = (\frac{1}{2} + o(1)) \, n^{3/2}$ (@thm:tur-c4). Lựa chọn ngẫu nhiên phụ thuộc cho số mũ $2 - 1/r$ với mọi đồ thị hai phía trong đó các đỉnh ở một phần có bậc không quá $r$.
 
-::: theorem thm:drch-turan-bipartite (Đồ thị hai phía có bậc bị chặn ở một phía)
+::: theorem thm:drch-turan-bipartite (Đồ thị hai phía có bậc bị chặn ở một phía) {lean="none: rests on lem:drch-embedding and subgraph containment; the proof is long"}
 Cho $H$ là một đồ thị hai phía với hai phần $A$ và $B$, trong đó $a = \lvert A \rvert \ge 1$ và $b = \lvert B \rvert$, và đặt $h = a + b$. Cho $r \ge 1$, và giả sử mỗi đỉnh của $B$ có không quá $r$ đỉnh kề. Khi đó mỗi đồ thị có $n$ đỉnh và ít nhất $h \, n^{2 - 1/r}$ cạnh đều chứa $H$. Vậy
 $$ \operatorname{ex}(n, H) < h \, n^{2 - 1/r} . $$
 :::
@@ -41,7 +41,7 @@ Tỉ số giữa cận của @thm:drch-turan-bipartite và cận của @thm:tur-
 
 Với $K_{s,t}$, bổ đề cho cận một cách trực tiếp, không cần bước nhúng, và với một hằng số gần với hằng số của @thm:tur-kst.
 
-::: proposition prop:drch-kst-again (Đồ thị hai phía đầy đủ bằng lựa chọn ngẫu nhiên phụ thuộc)
+::: proposition prop:drch-kst-again (Đồ thị hai phía đầy đủ bằng lựa chọn ngẫu nhiên phụ thuộc) {lean="none: rests on thm:drch-lemma with real estimates; the proof is long"}
 Cho $1 \le s \le t$. Mỗi đồ thị có $n$ đỉnh và ít nhất
 $$ \frac{1}{2} \left( \frac{t^s}{s!} + s \right)^{1/s} n^{2 - 1/s} $$
 cạnh đều chứa $K_{s,t}$.

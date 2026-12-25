@@ -6,7 +6,7 @@ The polynomial space has $p^k$ points, about $n^k$ for $n$ variables. Can a $k$-
 
 ## The bound
 
-::: theorem thm:drnd-sample-lower (Size of a k-wise independent space)
+::: theorem thm:drnd-sample-lower (Size of a k-wise independent space) {lean="none: a linear algebra rank argument; the proof is long"}
 Let $k, n \ge 1$, and let $X_1, \dots, X_n$ be $k$-wise independent random variables on a finite probability space. Suppose that no $X_j$ is constant on the set $\Omega'$ of points of positive probability. Then
 $$ \lvert \Omega' \rvert \ge \sum_{i=0}^{\lfloor k/2 \rfloor} \binom{n}{i} . $$ {#eq:drnd-sample-lower}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Tập bản đồ trơn
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "b7f6b87d"
+source_hash: "2d06fb54"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,15 +15,21 @@ Cho $(U, \varphi)$ và $(V, \psi)$ là các bản đồ của một $n$-đa tạ
 $$ \psi \circ \varphi^{-1} \colon \varphi(U \cap V) \to \psi(U \cap V) . $$
 :::
 
+::: lean def:smf-transition
+:::
+
 Các tập $\varphi(U \cap V)$ và $\psi(U \cap V)$ mở trong $\mathbb{R}^n$, vì $U \cap V$ mở trong $U$ và trong $V$, và $\varphi$ và $\psi$ là các phép đồng phôi. Ánh xạ chuyển là một phép đồng phôi giữa hai tập đó, với nghịch đảo $\varphi \circ \psi^{-1}$. Nó là một ánh xạ giữa các tập mở của $\mathbb{R}^n$, nên N2 cho ta biết thế nào là nó trơn.
 
 ::: definition def:smf-compatible (Các bản đồ tương thích trơn)
 Hai bản đồ $(U, \varphi)$ và $(V, \psi)$ của một đa tạp tôpô là **tương thích trơn** khi $U \cap V = \emptyset$, hoặc cả hai ánh xạ chuyển $\psi \circ \varphi^{-1}$ và $\varphi \circ \psi^{-1}$ đều trơn. Khi đó mỗi ánh xạ chuyển là một [[diffeomorphism|vi phôi]] giữa các tập mở của $\mathbb{R}^n$.
 :::
 
+::: lean def:smf-compatible
+:::
+
 Cần cả hai chiều. Ánh xạ $t \mapsto t^3$ từ $\mathbb{R}$ lên $\mathbb{R}$ trơn và là một phép đồng phôi, nhưng nghịch đảo của nó không trơn tại $0$.
 
-::: proposition prop:smf-stereographic-transition (Ánh xạ chuyển của các bản đồ chiếu nổi)
+::: proposition prop:smf-stereographic-transition (Ánh xạ chuyển của các bản đồ chiếu nổi) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Các bản đồ chiếu nổi $\varphi_N$ và $\varphi_S$ của $S^2$ chồng lên nhau trên $S^2 \setminus \{ N, S \}$, có ảnh là $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$. Ánh xạ chuyển là
 $$ \varphi_S \circ \varphi_N^{-1}(\mathbf{u}) = \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert^2} , \qquad \mathbf{u} \ne \mathbf{0} , $$ {#eq:smf-inversion}
 và nó là nghịch đảo của chính nó. Định thức Jacobi của nó là $-1/\lVert \mathbf{u} \rVert^4$. Vậy hai bản đồ tương thích trơn.
@@ -49,6 +55,9 @@ với định thức $\big( (r^2 - 2(u^1)^2)(r^2 - 2(u^2)^2) - 4(u^1u^2)^2 \big)
 Một **tập bản đồ trơn** của một $n$-đa tạp tôpô $M$ là một họ $\mathcal{A} = \{ (U_\alpha, \varphi_\alpha) \}$ gồm các bản đồ có miền phủ $M$ và tương thích trơn từng đôi một.
 :::
 
+::: lean def:smf-atlas
+:::
+
 Hai bản đồ chiếu nổi tạo thành một tập bản đồ trơn của $S^2$, theo @prop:smf-stereographic-transition. Một không gian có nhiều tập bản đồ. Sáu bản đồ đồ thị của @sec:smf-four-examples tạo thành một tập bản đồ trơn thứ hai của $S^2$, và @sec:smf-examples chứng minh rằng nó cho cùng một phép tính vi tích phân như tập thứ nhất. Để nói “cùng” nghĩa là gì, ta gom mọi bản đồ tương thích với một tập bản đồ.
 
 ::: lemma lem:smf-compatible-pair (Hai bản đồ tương thích với một tập bản đồ)
@@ -61,51 +70,66 @@ $$ \psi \circ \varphi^{-1} = (\psi \circ \theta^{-1}) \circ (\theta \circ \varph
 Cả hai nhân tử đều trơn, theo giả thiết. Vậy $\psi \circ \varphi^{-1}$ trơn gần mỗi điểm của miền của nó, và tính trơn là một tính chất địa phương. Cùng lập luận đó với $\varphi$ và $\psi$ đổi chỗ cho thấy $\varphi \circ \psi^{-1}$ trơn.
 :::
 
-Nói chung, tính tương thích không có tính bắc cầu: các bản đồ $t \mapsto t^3$ và $t \mapsto t$ của $\mathbb{R}$ đều tương thích với bản đồ $t \mapsto t^3$ của tập mở $(1, 2)$, nhưng chúng không tương thích với nhau. Bổ đề cần miền của các bản đồ ở giữa phủ $M$.
-
-::: definition def:smf-maximal-atlas (Tập bản đồ cực đại)
-Một tập bản đồ trơn $\mathcal{A}$ của $M$ là một **tập bản đồ cực đại** khi nó không nằm trong một tập bản đồ trơn lớn hơn. Khi đó mỗi bản đồ tương thích trơn với mọi bản đồ của $\mathcal{A}$ đều đã nằm trong $\mathcal{A}$.
+::: lean lem:smf-compatible-pair
 :::
 
-::: theorem thm:smf-maximal-atlas (Mỗi tập bản đồ nằm trong đúng một tập bản đồ cực đại)
+Nói chung, tính tương thích không có tính bắc cầu: các bản đồ $t \mapsto t^3$ và $t \mapsto t$ của $\mathbb{R}$ đều tương thích với bản đồ $t \mapsto t^3$ của tập mở $(1, 2)$, nhưng chúng không tương thích với nhau. Bổ đề cần miền của các bản đồ ở giữa phủ $M$.
+
+::: definition def:smf-maximal-atlas (Tập bản đồ tối đại)
+Một tập bản đồ trơn $\mathcal{A}$ của $M$ là một **tập bản đồ tối đại** khi nó không nằm trong một tập bản đồ trơn lớn hơn. Khi đó mỗi bản đồ tương thích trơn với mọi bản đồ của $\mathcal{A}$ đều đã nằm trong $\mathcal{A}$.
+:::
+
+::: lean def:smf-maximal-atlas
+:::
+
+::: theorem thm:smf-maximal-atlas (Mỗi tập bản đồ nằm trong đúng một tập bản đồ tối đại) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\mathcal{A}$ là một tập bản đồ trơn của một đa tạp tôpô $M$.
 
 1. Họ $\overline{\mathcal{A}}$ gồm mọi bản đồ của $M$ tương thích trơn với mỗi bản đồ của $\mathcal{A}$ là một tập bản đồ trơn cực đại. Nó là tập bản đồ trơn cực đại duy nhất chứa $\mathcal{A}$.
-2. Hai tập bản đồ trơn $\mathcal{A}$ và $\mathcal{B}$ cho cùng một tập bản đồ cực đại khi và chỉ khi $\mathcal{A} \cup \mathcal{B}$ là một tập bản đồ trơn.
+2. Hai tập bản đồ trơn $\mathcal{A}$ và $\mathcal{B}$ cho cùng một tập bản đồ tối đại khi và chỉ khi $\mathcal{A} \cup \mathcal{B}$ là một tập bản đồ trơn.
 :::
 
 ::: proof
 1. Mỗi bản đồ của $\mathcal{A}$ tương thích với các bản đồ khác của $\mathcal{A}$, theo định nghĩa của tập bản đồ, và với chính nó, vì ánh xạ chuyển từ nó sang chính nó là ánh xạ đồng nhất. Vậy $\mathcal{A} \subseteq \overline{\mathcal{A}}$, và các miền của $\overline{\mathcal{A}}$ phủ $M$. Hai bản đồ của $\overline{\mathcal{A}}$ tương thích với nhau theo @lem:smf-compatible-pair. Vậy $\overline{\mathcal{A}}$ là một tập bản đồ trơn.
 
-Nó là cực đại. Cho $(U, \varphi)$ là một bản đồ tương thích với mỗi bản đồ của $\overline{\mathcal{A}}$. Khi đó nó tương thích với mỗi bản đồ của $\mathcal{A} \subseteq \overline{\mathcal{A}}$, nên nó nằm trong $\overline{\mathcal{A}}$. Nó là duy nhất. Cho $\mathcal{M}$ là một tập bản đồ cực đại với $\mathcal{A} \subseteq \mathcal{M}$. Mỗi bản đồ của $\mathcal{M}$ tương thích với mỗi bản đồ của $\mathcal{A}$, nên $\mathcal{M} \subseteq \overline{\mathcal{A}}$. Vì $\mathcal{M}$ cực đại và $\overline{\mathcal{A}}$ là một tập bản đồ, $\mathcal{M} = \overline{\mathcal{A}}$.
+Nó là cực đại. Cho $(U, \varphi)$ là một bản đồ tương thích với mỗi bản đồ của $\overline{\mathcal{A}}$. Khi đó nó tương thích với mỗi bản đồ của $\mathcal{A} \subseteq \overline{\mathcal{A}}$, nên nó nằm trong $\overline{\mathcal{A}}$. Nó là duy nhất. Cho $\mathcal{M}$ là một tập bản đồ tối đại với $\mathcal{A} \subseteq \mathcal{M}$. Mỗi bản đồ của $\mathcal{M}$ tương thích với mỗi bản đồ của $\mathcal{A}$, nên $\mathcal{M} \subseteq \overline{\mathcal{A}}$. Vì $\mathcal{M}$ cực đại và $\overline{\mathcal{A}}$ là một tập bản đồ, $\mathcal{M} = \overline{\mathcal{A}}$.
 
-2. Giả sử $\mathcal{A} \cup \mathcal{B}$ là một tập bản đồ trơn. Tập bản đồ cực đại của nó chứa $\mathcal{A}$ và $\mathcal{B}$, nên theo phần 1 nó bằng $\overline{\mathcal{A}}$ và bằng $\overline{\mathcal{B}}$. Ngược lại, giả sử $\overline{\mathcal{A}} = \overline{\mathcal{B}}$. Khi đó $\mathcal{A} \cup \mathcal{B}$ nằm trong tập bản đồ này, nên các bản đồ của nó tương thích từng đôi một, và các miền của chúng phủ $M$.
+2. Giả sử $\mathcal{A} \cup \mathcal{B}$ là một tập bản đồ trơn. Tập bản đồ tối đại của nó chứa $\mathcal{A}$ và $\mathcal{B}$, nên theo phần 1 nó bằng $\overline{\mathcal{A}}$ và bằng $\overline{\mathcal{B}}$. Ngược lại, giả sử $\overline{\mathcal{A}} = \overline{\mathcal{B}}$. Khi đó $\mathcal{A} \cup \mathcal{B}$ nằm trong tập bản đồ này, nên các bản đồ của nó tương thích từng đôi một, và các miền của chúng phủ $M$.
 :::
 
 ::: definition def:smf-smooth-structure (Cấu trúc trơn)
 Một **cấu trúc trơn** trên một đa tạp tôpô $M$ là một tập bản đồ trơn cực đại của $M$.
 :::
 
+::: lean def:smf-smooth-structure
+:::
+
 ::: definition def:smf-smooth-manifold (Đa tạp trơn)
 Một **đa tạp trơn** có số chiều $n$ là một $n$-đa tạp tôpô $M$ cùng với một cấu trúc trơn trên $M$.
+:::
+
+::: lean def:smf-smooth-manifold
 :::
 
 ::: definition def:smf-chart (Bản đồ trơn)
 Cho $M$ là một đa tạp trơn. Một **bản đồ trơn** của $M$ là một bản đồ nằm trong cấu trúc trơn của nó. Một **quả cầu tọa độ trơn** là miền $U$ của một bản đồ trơn $(U, \varphi)$ với $\varphi(U)$ là một quả cầu mở của $\mathbb{R}^n$.
 :::
 
-Trong thực hành, ta không bao giờ viết ra một tập bản đồ cực đại. Nó quá lớn: chẳng hạn, nó chứa thu hẹp của mỗi bản đồ trơn trên mỗi tập con mở của miền của nó. Ta cho một tập bản đồ trơn, và @thm:smf-maximal-atlas biến nó thành một cấu trúc trơn. Vậy $S^2$ với hai bản đồ chiếu nổi là một đa tạp trơn. Khi nói “một bản đồ trơn của $S^2$”, ta muốn nói một bản đồ bất kỳ tương thích với hai bản đồ này. Mỗi điểm của một đa tạp trơn nằm trong một quả cầu tọa độ trơn, vì ta có thể thu hẹp một bản đồ trơn trên một quả cầu quanh $\varphi(p)$ trong $\varphi(U)$.
+::: lean def:smf-chart
+:::
+
+Trong thực hành, ta không bao giờ viết ra một tập bản đồ tối đại. Nó quá lớn: chẳng hạn, nó chứa thu hẹp của mỗi bản đồ trơn trên mỗi tập con mở của miền của nó. Ta cho một tập bản đồ trơn, và @thm:smf-maximal-atlas biến nó thành một cấu trúc trơn. Vậy $S^2$ với hai bản đồ chiếu nổi là một đa tạp trơn. Khi nói “một bản đồ trơn của $S^2$”, ta muốn nói một bản đồ bất kỳ tương thích với hai bản đồ này. Mỗi điểm của một đa tạp trơn nằm trong một quả cầu tọa độ trơn, vì ta có thể thu hẹp một bản đồ trơn trên một quả cầu quanh $\varphi(p)$ trong $\varphi(U)$.
 
 Từ nay trở đi, một đa tạp có nghĩa là một đa tạp trơn, và một bản đồ của một đa tạp có nghĩa là một bản đồ trơn, trừ khi ta nói khác đi.
 
 ## Hai cấu trúc trên đường thẳng
 
-::: proposition prop:smf-cube-root (Bản đồ $t^3$)
+::: proposition prop:smf-cube-root (Bản đồ $t^3$) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Các ánh xạ $\varphi(t) = t$ và $\psi(t) = t^3$ là các bản đồ của $\mathbb{R}$ với miền $\mathbb{R}$. Mỗi bản đồ tự nó là một tập bản đồ trơn, và hai bản đồ không tương thích trơn. Vậy chúng cho hai cấu trúc trơn khác nhau trên $\mathbb{R}$.
 :::
 
 ::: proof
-Ánh xạ $\psi$ là một song ánh liên tục của $\mathbb{R}$ với nghịch đảo liên tục $t \mapsto t^{1/3}$, nên nó là một phép đồng phôi, và $(\mathbb{R}, \psi)$ là một bản đồ. Một tập bản đồ chỉ có một bản đồ là một tập bản đồ trơn, vì ánh xạ chuyển từ một bản đồ sang chính nó là ánh xạ đồng nhất. Ánh xạ chuyển $\varphi \circ \psi^{-1}(t) = t^{1/3}$ có tỉ sai phân $h^{1/3}/h = h^{-2/3}$ tại $0$, không bị chặn khi $h \to 0$. Vậy nó không khả vi tại $0$, và hai bản đồ không tương thích. Theo @thm:smf-maximal-atlas, hai tập bản đồ cực đại là khác nhau.
+Ánh xạ $\psi$ là một song ánh liên tục của $\mathbb{R}$ với nghịch đảo liên tục $t \mapsto t^{1/3}$, nên nó là một phép đồng phôi, và $(\mathbb{R}, \psi)$ là một bản đồ. Một tập bản đồ chỉ có một bản đồ là một tập bản đồ trơn, vì ánh xạ chuyển từ một bản đồ sang chính nó là ánh xạ đồng nhất. Ánh xạ chuyển $\varphi \circ \psi^{-1}(t) = t^{1/3}$ có tỉ sai phân $h^{1/3}/h = h^{-2/3}$ tại $0$, không bị chặn khi $h \to 0$. Vậy nó không khả vi tại $0$, và hai bản đồ không tương thích. Theo @thm:smf-maximal-atlas, hai tập bản đồ tối đại là khác nhau.
 :::
 
 @fig:smf-cube-root cho thấy hai ánh xạ chuyển. Hàm căn bậc ba có tiếp tuyến thẳng đứng tại $0$. Hai cấu trúc là hai tập bản đồ khác nhau. Chương 2 chứng minh rằng ánh xạ $t \mapsto t^{1/3}$ là một vi phôi từ $\mathbb{R}$ với bản đồ $\psi$ sang $\mathbb{R}$ với bản đồ $\varphi$, nên hai đa tạp là như nhau sai khác một vi phôi.
@@ -116,7 +140,7 @@ Các ánh xạ chuyển của các bản đồ $\varphi(t) = t$ và $\psi(t) = t
 
 Đường thẳng có hai gốc cho cùng bài học dưới một dạng khác.
 
-::: proposition prop:smf-two-origins (Đường thẳng có hai gốc có một tập bản đồ trơn)
+::: proposition prop:smf-two-origins (Đường thẳng có hai gốc có một tập bản đồ trơn) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $L$ là đường thẳng có hai gốc, với các bản đồ $\varphi_i \colon U_i \to \mathbb{R}$ đưa $0_i$ tới $0$ và mỗi điểm $x$ khác tới $x$. Hai bản đồ này tạo thành một tập bản đồ trơn, và $L$ đếm được thứ hai và không Hausdorff.
 :::
 
@@ -130,7 +154,7 @@ Vậy các ánh xạ chuyển trơn không làm một không gian trở thành H
 
 Thường ta có một tập hợp với các ánh xạ tọa độ tự nhiên mà chưa có tôpô. Định lý tiếp theo dựng tôpô và cấu trúc trơn trong một bước. @sec:smf-projective dùng nó cho các đa tạp Grassmann.
 
-::: theorem thm:smf-chart-lemma (Bổ đề bản đồ cho đa tạp trơn)
+::: theorem thm:smf-chart-lemma (Bổ đề bản đồ cho đa tạp trơn) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $M$ là một tập hợp, và cho $\{ U_\alpha \}$ là một họ các tập con của $M$ với các ánh xạ $\varphi_\alpha \colon U_\alpha \to \mathbb{R}^n$. Giả sử:
 
 1. mỗi $\varphi_\alpha$ là đơn ánh, và $\varphi_\alpha(U_\alpha)$ mở trong $\mathbb{R}^n$;
@@ -145,7 +169,7 @@ Khi đó $M$ có đúng một tôpô trong đó mỗi $U_\alpha$ là mở và m�
 ::: proof
 Cho $\mathcal{B}$ là họ các tập $\varphi_\alpha^{-1}(V)$ với $V$ mở trong $\mathbb{R}^n$. Ta chứng minh rằng $\mathcal{B}$ là một cơ sở của một tôpô. Các tập của nó phủ $M$, vì các tập $U_\alpha = \varphi_\alpha^{-1}(\varphi_\alpha(U_\alpha))$ cũng phủ. Với hai tập của nó,
 $$ \varphi_\alpha^{-1}(V) \cap \varphi_\beta^{-1}(W) = \varphi_\alpha^{-1}\Big( V \cap (\varphi_\beta \circ \varphi_\alpha^{-1})^{-1}(W) \Big) , $$
-trong đó $\varphi_\beta \circ \varphi_\alpha^{-1}$ là ánh xạ trên $\varphi_\alpha(U_\alpha \cap U_\beta)$ của điều kiện 3. Ánh xạ này liên tục trên một tập mở, theo các điều kiện 2 và 3, nên tạo ảnh của $W$ mở trong $\mathbb{R}^n$. Vậy giao nằm trong $\mathcal{B}$, và $\mathcal{B}$ là một cơ sở.
+trong đó $\varphi_\beta \circ \varphi_\alpha^{-1}$ là ánh xạ trên $\varphi_\alpha(U_\alpha \cap U_\beta)$ của điều kiện 3. Ánh xạ này liên tục trên một tập mở, theo các điều kiện 2 và 3, nên nghịch ảnh của $W$ mở trong $\mathbb{R}^n$. Vậy giao nằm trong $\mathcal{B}$, và $\mathcal{B}$ là một cơ sở.
 
 Trong tôpô này, mỗi $U_\alpha$ là mở. Ánh xạ $\varphi_\alpha$ liên tục trên $U_\alpha$, vì $\varphi_\alpha^{-1}(V)$ là một tập cơ sở. Nó là ánh xạ mở, vì công thức trên với $V = \varphi_\alpha(U_\alpha)$ cho thấy $\varphi_\alpha$ đưa $U_\alpha \cap \varphi_\beta^{-1}(W)$ lên một tập mở. Vậy $\varphi_\alpha$ là một phép đồng phôi lên ảnh mở của nó. Trong một tôpô bất kỳ có hai tính chất này, mỗi tập của $\mathcal{B}$ là mở, và mỗi tập mở $O$ là hợp của các tập $O \cap U_\alpha = \varphi_\alpha^{-1}(\varphi_\alpha(O \cap U_\alpha))$, vốn nằm trong $\mathcal{B}$. Vậy tôpô là duy nhất.
 
@@ -256,5 +280,5 @@ Một định thức nhỏ báo trước một điểm mà tại đó một ánh
 ::: check chk:smf-atlases
 1. Tìm ánh xạ chuyển $\varphi_S \circ \varphi_N^{-1}$ tại $\mathbf{u} = (3, 4)$, và định thức Jacobi tại đó.
 2. $\psi(t) = t^3 + t$ có tương thích trơn với bản đồ đồng nhất của $\mathbb{R}$ không?
-3. Cho $\mathcal{A}$ là tập bản đồ $\{ (\mathbb{R}, t \mapsto t) \}$ của $\mathbb{R}$. Bản đồ $(0, \infty) \to \mathbb{R}$, $t \mapsto \log t$, có nằm trong tập bản đồ cực đại của $\mathcal{A}$ không?
+3. Cho $\mathcal{A}$ là tập bản đồ $\{ (\mathbb{R}, t \mapsto t) \}$ của $\mathbb{R}$. Bản đồ $(0, \infty) \to \mathbb{R}$, $t \mapsto \log t$, có nằm trong tập bản đồ tối đại của $\mathcal{A}$ không?
 :::

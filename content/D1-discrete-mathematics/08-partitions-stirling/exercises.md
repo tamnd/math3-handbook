@@ -72,6 +72,9 @@ In Mathlib a permutation of a finite type `α` is `σ : Equiv.Perm α`, and `σ.
 4. The theorem `Equiv.Perm.isConj_iff_cycleType_eq` says that $\sigma$ and $\tau$ have the same cycle type exactly when $\tau = \pi \sigma \pi^{-1}$ for some permutation $\pi$. Prove one direction on paper: if $\tau = \pi \sigma \pi^{-1}$ and $(a_1 \; \cdots \; a_\ell)$ is a cycle of $\sigma$, then $(\pi(a_1) \; \cdots \; \pi(a_\ell))$ is a cycle of $\tau$.
 :::
 
+::: lean exr:ptn-lean
+:::
+
 ::: exercise exr:ptn-stirling-binomial {level=3}
 1. Prove $S(n + 1, k + 1) = \sum_{j=0}^{n} \binom{n}{j} S(j, k)$ by counting. Look at the block of $n + 1$.
 2. Prove $c(n + 1, k + 1) = \sum_{j=0}^{n} \binom{n}{j} (n - j)! \, c(j, k)$ in the same way.

@@ -59,7 +59,7 @@ Other cuts give other branches. For a real $\alpha$, let $\arg_\alpha z$ be the 
 @fig:cps-log-branch follows the argument of $e^{it}$ continuously as $t$ runs from $0$ to $2\pi$. It starts at $0$ and ends at $2\pi$, although the point has come back to $1$. A continuous logarithm would have to come back to its first value. The proof turns this picture into an argument.
 
 ::: figure fig:cps-log-branch {fig=n5-cps-log-branch width=0.65}
-The argument of the point $e^{it}$ of the unit circle, for $0 \le t \le 2\pi$. Followed continuously, it is $t$, and it gains $2\pi = 6.283$ after one turn (ink). The principal argument $\operatorname{Arg} e^{it}$ (series1) agrees with it up to $t = \pi$, and then jumps down by $2\pi$.
+The argument of the point $e^{it}$ of the unit circle, for $0 \le t \le 2\pi$. Followed continuously, it is $t$, and it gains $2\pi = 6.283$ after one turn (solid). The principal argument $\operatorname{Arg} e^{it}$ (dashed) agrees with it up to $t = \pi$, and then jumps down by $2\pi$.
 :::
 
 ::: proposition prop:cps-no-global-log (No logarithm on the punctured plane)
@@ -70,6 +70,9 @@ There is no continuous function $L$ on the unit circle $|z| = 1$ with $e^{L(z)} 
 Suppose that $L$ is such a function. For real $t$, the numbers $L(e^{it})$ and $it$ are both logarithms of $e^{it}$. By @thm:cps-exp-periodic,
 $$ L(e^{it}) = it + 2\pi i \, k(t) $$
 for an integer $k(t)$. The function $k(t) = (L(e^{it}) - it)/(2\pi i)$ is continuous on the interval $[0, 2\pi]$ and has integer values, so it is constant by @prop:mcon-constant. But $e^{i \cdot 0} = e^{2\pi i}$, so $L(e^{i \cdot 0}) = L(e^{2\pi i})$, that is $2\pi i \, k(0) = 2\pi i + 2\pi i \, k(2\pi)$. This gives $k(0) = 1 + k(2\pi)$, a contradiction.
+:::
+
+::: lean prop:cps-no-global-log
 :::
 
 Chapter 3 shows that a branch exists on each region without holes that does not contain $0$.

@@ -11,6 +11,9 @@ Let $B$ be a subalgebra of an algebra $A$. The **centralizer of a subalgebra** $
 $$ C_A(B) = \{ x \in A : xb = bx \text{ for all } b \in B \} . $$
 :::
 
+::: lean def:csa-centralizer
+:::
+
 The set $C_A(B)$ is a subalgebra of $A$. Also $C_A(A)$ is the center of $A$, $C_A(k) = A$, and $B \subseteq B'$ gives $C_A(B') \subseteq C_A(B)$. Each subalgebra lies in the centralizer of its centralizer: $B \subseteq C_A(C_A(B))$. If $B$ is commutative, then $B \subseteq C_A(B)$.
 
 **The complex numbers in the quaternions.** Let $\mathbb{C} = \mathbb{R} + \mathbb{R}i$ in $\mathbb{H}$. The proof of @prop:csa-quaternion-simple gives $ix - xi = 2x_2\, ij - 2x_3\, j$ for $a = -1$. So $x$ commutes with $i$ exactly when $x_2 = x_3 = 0$, and $C_{\mathbb{H}}(\mathbb{C}) = \mathbb{C}$. Here $\dim \mathbb{C} \cdot \dim C_{\mathbb{H}}(\mathbb{C}) = 2 \cdot 2 = \dim \mathbb{H}$.
@@ -19,7 +22,7 @@ The set $C_A(B)$ is a subalgebra of $A$. Also $C_A(A)$ is the center of $A$, $C_
 
 ## The theorem
 
-::: lemma lem:csa-centralizer-tensor (Centralizers in a tensor product)
+::: lemma lem:csa-centralizer-tensor (Centralizers in a tensor product) {lean="none: the proof needs a basis of the field factor and a coordinate argument in the tensor product, a long argument that is not in Lean yet"}
 Let $B$ be a subalgebra of $A$, and let $E$ be an algebra. In $A \otimes E$,
 $$ C_{A \otimes E}(B \otimes 1) = C_A(B) \otimes E . $$
 :::
@@ -28,7 +31,7 @@ $$ C_{A \otimes E}(B \otimes 1) = C_A(B) \otimes E . $$
 The right side lies in the left side. Let $z = \sum_t a_t \otimes e_t$ commute with $B \otimes 1$, with the $e_t$ linearly independent. For $b \in B$, $0 = \sum_t (ba_t - a_tb) \otimes e_t$, so each $ba_t = a_tb$ by @thm:tnsm-free. So each $a_t \in C_A(B)$.
 :::
 
-::: theorem thm:csa-double-centralizer (The double centralizer theorem)
+::: theorem thm:csa-double-centralizer (The double centralizer theorem) {lean="none: the double centralizer theorem is not in Mathlib"}
 Let $A$ be central simple over $k$, let $B$ be a simple subalgebra of $A$, and let $C = C_A(B)$.
 
 1. $C$ is simple, and $\dim_k B \cdot \dim_k C = \dim_k A$.
@@ -54,7 +57,7 @@ For part 3, the center of $C$ is now $k$. By @lem:csa-commuting, $b \otimes c \m
 
 A subfield of $A$ is a subalgebra that is a field. It contains $k$, since it is a subalgebra.
 
-::: proposition prop:csa-maximal-subfield (Maximal subfields)
+::: proposition prop:csa-maximal-subfield (Maximal subfields) {lean="none: the proof rests on the double centralizer theorem, which is not in Lean yet"}
 Let $A$ be central simple over $k$ of degree $n$, and let $K$ be a subfield of $A$. Then $[K : k] \leq n$, with equality exactly when $C_A(K) = K$. If $A = D$ is a division algebra, then $K$ is a maximal subfield of $D$ (a subfield contained in no larger subfield) exactly when $[K : k] = n$.
 :::
 

@@ -10,6 +10,9 @@ The quaternion algebras share two properties with the matrix rings $M_n(k)$: the
 An algebra $A$ over $k$ is a **central simple algebra** over $k$ when $A$ has finite dimension over $k$, $A$ is a simple ring (@def:artw-simple-ring), and the center of $A$ is $k = k \cdot 1$. A **division algebra** over $k$ is an algebra of finite dimension over $k$ that is a division ring. It is central when its center is $k$.
 :::
 
+::: lean def:csa-central-simple
+:::
+
 So $M_n(k)$ is central simple over $k$, by @thm:artw-matrix-simple and @exr:artw-center-mnd. Each quaternion algebra $(a, b)_k$ is central simple by @prop:csa-quaternion-simple. The field $\mathbb{C}$ is simple, but its center is $\mathbb{C}$, so it is not central simple over $\mathbb{R}$. The algebra $k \times k$ has center $k \times k$, and it is not simple.
 
 Let $A$ be central simple over $k$. It is left Artinian, since its left ideals are subspaces, so $A \cong M_n(D)$ for a division ring $D$ by @thm:artw-wedderburn. The center of $M_n(D)$ is the center of $D$, by @exr:artw-center-mnd. The isomorphism is $k$-linear, so $k \subseteq Z(D)$ and $Z(D) \cong Z(A) = k$. So $D$ is a central division algebra over $k$, and
@@ -30,9 +33,12 @@ $$ h(a \otimes b)\, h(a' \otimes b') = f(a)g(b)f(a')g(b') = f(a)f(a')g(b)g(b') =
 Both sides of $h(xy) = h(x)h(y)$ are bilinear in $x$ and $y$, and the pure tensors span $A \otimes B$. So $h$ is a homomorphism. It is unique, since its values on the pure tensors are fixed.
 :::
 
+::: lean lem:csa-commuting
+:::
+
 In the next theorem $B$ can have infinite dimension, for example a field $K \supseteq k$.
 
-::: theorem thm:csa-tensor (Tensor products with a central simple algebra)
+::: theorem thm:csa-tensor (Tensor products with a central simple algebra) {lean="none: the ideals and the center of the tensor product need a shortest sum argument on tensors, a long argument that is not in Lean yet"}
 Let $A$ be central simple over $k$, and let $B$ be an algebra over $k$.
 
 1. Each two-sided ideal $J$ of $A \otimes B$ is $A \otimes I$, where $I = \{ b \in B : 1 \otimes b \in J \}$ is a two-sided ideal of $B$.
@@ -63,7 +69,7 @@ Let $K \supseteq k$ be a field, and let $A_K = A \otimes K$. The field $K$ acts 
 
 The opposite ring $A^{\mathrm{op}}$ (@def:lmod-opposite-ring) is an algebra over $k$ with the same scalars. Its two-sided ideals and its center are those of $A$, so $A^{\mathrm{op}}$ is central simple when $A$ is.
 
-::: proposition prop:csa-opposite (A central simple algebra and its opposite)
+::: proposition prop:csa-opposite (A central simple algebra and its opposite) {lean="none: the proof rests on the simplicity of a tensor product with a central simple algebra, which is not in Lean yet"}
 Let $A$ be central simple over $k$ with $\dim_k A = N$. The map $A \otimes A^{\mathrm{op}} \to \operatorname{End}_k(A)$ with $a \otimes b \mapsto (x \mapsto axb)$ is an isomorphism of algebras. So $A \otimes A^{\mathrm{op}} \cong M_N(k)$.
 :::
 
@@ -73,7 +79,7 @@ Let $f(a)$ be the map $x \mapsto ax$, and $g(b)$ the map $x \mapsto xb$. Then $f
 
 ## The dimension is a square
 
-::: proposition prop:csa-dimension-square (The dimension is a square)
+::: proposition prop:csa-dimension-square (The dimension is a square) {lean="none: the proof needs the base change of a central simple algebra to an algebraic closure, a long argument that is not in Lean yet"}
 Let $A$ be central simple over $k$. Then $\dim_k A = n^2$ for an integer $n \geq 1$. If $\bar k$ is an algebraic closure of $k$, then $A \otimes \bar k \cong M_n(\bar k)$.
 :::
 

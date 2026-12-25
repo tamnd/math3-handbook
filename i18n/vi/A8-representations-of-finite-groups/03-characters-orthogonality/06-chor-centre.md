@@ -1,14 +1,14 @@
 ---
 title: "Tâm của đại số nhóm"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/06-chor-centre.md
-source_hash: "8f059126"
+source_hash: "77711d2f"
 translator: agent
 reviewed_by: ""
 ---
 
 Các hàm lớp trên $G$ có một bản sao song sinh bên trong đại số nhóm: các phần tử $\sum_g a_g g$ có hệ số không đổi trên các lớp. Mục này chỉ ra rằng chúng tạo thành tâm của $\mathbb{C}[G]$, và rằng các đặc trưng bất khả quy cho một cơ sở của tâm gồm các phần tử lũy đẳng.
 
-::: proposition prop:chor-class-sums (Các tổng lớp)
+::: proposition prop:chor-class-sums (Các tổng lớp) {lean="none: chứng minh cần tâm của đại số nhóm và cơ sở các tổng lớp của nó, điều mà Mathlib chưa mô tả, và được để lại cho một lượt sau"}
 Với một lớp $C$ của $G$, **tổng lớp** là $z_C = \sum_{g \in C}g \in \mathbb{C}[G]$. Các tổng lớp tạo thành một cơ sở của tâm $Z(\mathbb{C}[G])$. Một tích $z_Cz_D$ là một tổng $\sum_E a_{CDE}z_E$ với các số nguyên $a_{CDE} \ge 0$.
 :::
 
@@ -20,7 +20,7 @@ Vậy $Z(\mathbb{C}[G])$ có số chiều $r$, số lớp, giống như $\mathca
 
 ## Các phần tử lũy đẳng tâm
 
-::: theorem thm:chor-central-idempotents (Các phần tử lũy đẳng tâm)
+::: theorem thm:chor-central-idempotents (Các phần tử lũy đẳng tâm) {lean="none: chứng minh cần tâm của đại số nhóm và cơ sở các tổng lớp của nó, điều mà Mathlib chưa mô tả, và được để lại cho một lượt sau"}
 Với $\chi \in \operatorname{Irr}(G)$, đặt
 $$ e_\chi = \frac{\chi(1)}{|G|}\sum_{g \in G}\overline{\chi(g)}\,g. $$
 1. $e_\chi$ nằm trong tâm của $\mathbb{C}[G]$.
@@ -50,6 +50,9 @@ Cho $\chi \in \operatorname{Irr}(G)$ có biểu diễn $\rho$ trên $V$. Theo l�
 
 ::: definition def:chor-central-character (Đặc trưng trung tâm)
 **Đặc trưng trung tâm** của $\chi \in \operatorname{Irr}(G)$ là ánh xạ $\omega_\chi: Z(\mathbb{C}[G]) \to \mathbb{C}$ với $\rho(z) = \omega_\chi(z)I$.
+:::
+
+::: lean def:chor-central-character
 :::
 
 Nó là một đồng cấu đại số, vì $\rho$ là một đồng cấu đại số. Lấy vết trong $\rho(z_C) = \omega_\chi(z_C)I$ cho $|C|\chi(g) = \chi(1)\omega_\chi(z_C)$ với $g \in C$, nên

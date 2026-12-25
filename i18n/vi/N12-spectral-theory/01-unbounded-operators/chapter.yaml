@@ -1,0 +1,9 @@
+title: "Toán tử không bị chặn, toán tử đóng và toán tử đóng hóa được"
+budget: 26
+concepts: [unbounded-operator, densely-defined-operator, graph-norm, closable-operator, operator-closure, operator-core, spectrum-closed-operator, essential-range]
+figures: [n12-ubd-opening, n12-ubd-domains, n12-ubd-graph, n12-ubd-not-closable, n12-ubd-core, n12-ubd-resolvent, n12-ubd-essential-range, n12-ubd-multiplication, n12-ubd-truncation]
+sources: [vonneumann1930, vonneumann1929b, stone1932, wintner1947, wielandt1949, hellingertoeplitz1910, reedsimon1972, schmudgen2012, kato1966, teschl2014, mathlib2026]
+source: content/N12-spectral-theory/01-unbounded-operators/chapter.yaml
+source_hash: "9f83273b"
+translator: agent
+reviewed_by: ""

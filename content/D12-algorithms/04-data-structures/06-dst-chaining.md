@@ -38,6 +38,9 @@ $$
 **Universal hashing** draws the hash function at random from a universal family.
 :::
 
+::: lean def:dst-universal-family
+:::
+
 If $h(x)$ is uniform on the slots and independent for different keys, the collision probability is exactly $1/m$. This assumption is called [simple uniform hashing]{.idx}. It is a model of hash functions and not a method: a table of independent random values for all of $U$ would be too large. A universal family gives the same bound on collisions with a small description of $h$.
 
 ::: theorem thm:dst-chaining (Expected cost with chaining)
@@ -46,6 +49,9 @@ Let a table with chaining hold $n$ keys in $m$ slots, with $\alpha = n/m$, and l
 
 ::: proof
 Let $k_1, \dots, k_n$ be the keys in the table, and let $I_j$ be the [[indicator-variable|indicator]] of the event $h(k_j) = h(k)$. If $k$ is not in the table, then $k_j \ne k$ for each $j$, so $\mathbb{E}[I_j] \le 1/m$. The length of the chain is $\sum_j I_j$, and by the linearity of expectation its mean is at most $n/m = \alpha$. If $k = k_i$, then $I_i = 1$, and the other $n - 1$ terms have means of at most $1/m$, so the mean is at most $1 + (n - 1)/m < 1 + \alpha$. Each operation computes $h(k)$ and scans one chain.
+:::
+
+::: lean thm:dst-chaining
 :::
 
 The expectation is over the choice of $h$, and the keys are fixed before $h$ is drawn. No input is bad, but each table can be unlucky. Under simple uniform hashing the bounds of @thm:dst-chaining hold with the same proof. Carter and Wegman [@carter1979] gave the following family.
@@ -62,6 +68,9 @@ The family of the $p(p - 1)$ functions $h_{a,b}$ is universal.
 Fix $x \ne y$ in $U$, and let $r = (ax + b) \bmod p$ and $s = (ay + b) \bmod p$. Then $r - s \equiv a(x - y) \pmod p$, and $p$ divides neither $a$ nor $x - y$. Since $p$ is a prime, it does not divide their product, so $r \ne s$. The map $(a, b) \mapsto (r, s)$ is a bijection from the $p(p - 1)$ pairs $(a, b)$ to the $p(p - 1)$ pairs $(r, s)$ with $r \ne s$. Its inverse is $a = (r - s)(x - y)^{-1} \bmod p$ and $b = (r - ax) \bmod p$, which uses the inverse of $x - y$ modulo the prime $p$. So for random $(a, b)$, the pair $(r, s)$ is uniform over the pairs with $r \ne s$.
 
 The keys collide exactly when $r \equiv s \pmod m$. For a fixed $r$, the values $s \ne r$ in $\{0, \dots, p - 1\}$ with $s \equiv r \pmod m$ number at most $\lceil p/m \rceil - 1 \le (p + m - 1)/m - 1 = (p - 1)/m$. Each $r$ comes with $p - 1$ values of $s$, all equally likely, so the probability of a collision is at most $((p - 1)/m)/(p - 1) = 1/m$.
+:::
+
+::: lean thm:dst-universal
 :::
 
 The Go type `Universal` uses the prime $P = 2^{61} - 1$, so the keys are the integers below $2^{61}$. It computes the 128-bit product $ax$ with `math/bits` and reduces it modulo $P$ by shifts and a few subtractions, since $2^{61} \equiv 1 \pmod P$. The table draws a new pair $(a, b)$ each time it doubles. Its test runs 300000 random operations against a Go map, and a second test checks the bound of @thm:dst-universal by counting all $p(p - 1)$ functions for $p = 13$ and $m = 4$.

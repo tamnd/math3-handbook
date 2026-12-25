@@ -1,7 +1,7 @@
 ---
 title: Trường bảo toàn
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "b756833e"
+source_hash: "eed569bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này hỏi những trường nào là gradient. Mọi gradient đều vư�
 
 ::: definition def:conservative-field (Trường bảo toàn)
 Cho $U \subseteq \mathbb{R}^n$ mở và cho $\mathbf{F} \colon U \to \mathbb{R}^n$ liên tục. Trường $\mathbf{F}$ là một **trường bảo toàn** nếu có một hàm $f \colon U \to \mathbb{R}$ thuộc lớp $C^1$ với $\nabla f = \mathbf{F}$ trên $U$. Một hàm $f$ như vậy là một **hàm thế** của $\mathbf{F}$, gọi tắt là một thế. Ta cũng nói $\mathbf{F}$ là một trường gradient.
+:::
+
+::: lean def:conservative-field
 :::
 
 Nếu $f$ là một hàm thế thì $f + c$ cũng vậy, với mỗi hằng số $c$. Trên một tập mở liên thông đường, không có hàm thế nào khác. Nếu $f$ và $g$ là các hàm thế, thì $\nabla(f - g) = \mathbf{0}$, và theo @thm:gradient-theorem, $f - g$ có cùng giá trị tại hai đầu của mỗi đường cong trơn từng khúc trong $U$. Bổ đề tiếp theo cho một đường cong như vậy giữa hai điểm bất kỳ.
@@ -26,6 +29,9 @@ Cho $\mathbf{p}, \mathbf{q} \in U$ và cho $\boldsymbol{\gamma} \colon [0, 1] \t
 Điểm $\boldsymbol{\gamma}(s^*)$ nằm trong tập mở $U$, nên một quả cầu $B = B(\boldsymbol{\gamma}(s^*), r)$ nằm trong $U$. Vì $\boldsymbol{\gamma}$ liên tục, có $\delta > 0$ với $\boldsymbol{\gamma}(s) \in B$ với mọi $s \in [0, 1]$ thỏa $|s - s^*| < \delta$. Theo định nghĩa của cận trên đúng, có $s_1 \in S$ với $s_1 > s^* - \delta$, nên $\boldsymbol{\gamma}(s_1) \in B$. Bây giờ cho $s \in [0, 1]$ với $|s - s^*| < \delta$. Đi dọc theo một đường gấp khúc từ $\mathbf{p}$ đến $\boldsymbol{\gamma}(s_1)$, rồi dọc theo đoạn thẳng từ $\boldsymbol{\gamma}(s_1)$ đến $\boldsymbol{\gamma}(s)$. Đoạn thẳng nằm trong quả cầu $B$, vì một quả cầu là lồi, và do đó nằm trong $U$. Vậy $s \in S$.
 
 Nếu $s^* < 1$, điều này cho các điểm của $S$ lớn hơn $s^*$, vô lý. Vậy $s^* = 1$, và lập luận với $s = 1$ cho thấy $1 \in S$. Vậy $\mathbf{q} = \boldsymbol{\gamma}(1)$ được nối với $\mathbf{p}$ bởi một đường gấp khúc trong $U$.
+:::
+
+::: lean lem:li-polygonal
 :::
 
 Một trường $\mathbf{F}$ trên $U$ có tích phân đường độc lập với đường đi nếu $\int_{\boldsymbol{\gamma}_1} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}_2} \mathbf{F} \cdot d\mathbf{r}$ với mọi hai đường cong trơn từng khúc $\boldsymbol{\gamma}_1$ và $\boldsymbol{\gamma}_2$ trong $U$ có cùng điểm đầu và cùng điểm cuối.
@@ -77,12 +83,18 @@ $$ \frac{\partial F_i}{\partial x_j} = \frac{\partial F_j}{\partial x_i} \quad \
 Trong mặt phẳng, với $\mathbf{F} = (P, Q)$, điều kiện là $\partial P / \partial y = \partial Q / \partial x$.
 :::
 
+::: lean def:closed-field
+:::
+
 ::: proposition prop:li-conservative-closed (Trường bảo toàn là trường đóng)
 Một trường bảo toàn thuộc lớp $C^1$ là trường đóng.
 :::
 
 ::: proof
 Đây là phép tính trước @def:closed-field.
+:::
+
+::: lean prop:li-conservative-closed
 :::
 
 Tên gọi “đóng” đến từ ngôn ngữ của các dạng vi phân, mà N3 sẽ giới thiệu, và không liên quan gì đến tập đóng. Trong $\mathbb{R}^3$, với $\mathbf{F} = (P, Q, R)$, có ba điều kiện: $\partial P / \partial y = \partial Q / \partial x$, $\partial P / \partial z = \partial R / \partial x$ và $\partial Q / \partial z = \partial R / \partial y$.
@@ -101,6 +113,9 @@ Chiều ngược lại của @prop:li-conservative-closed đúng trên các tậ
 Một tập $U \subseteq \mathbb{R}^n$ là **hình sao** đối với một điểm $\mathbf{c} \in U$ nếu đoạn thẳng từ $\mathbf{c}$ đến $\mathbf{x}$ nằm trong $U$ với mỗi $\mathbf{x} \in U$.
 :::
 
+::: lean def:star-shaped
+:::
+
 Một [[convex-set|tập lồi]] là hình sao đối với mỗi điểm của nó. Vậy các quả cầu, các hộp và $\mathbb{R}^n$ là hình sao. Mặt phẳng bỏ đi một nửa đường thẳng, chẳng hạn $\mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$, là hình sao đối với $(1, 0)$ nhưng không lồi. Một hình vành khăn không phải là hình sao (@fig:li-star-shaped).
 
 ::: figure fig:li-star-shaped {fig=n2-star-shaped width=0.85}
@@ -109,7 +124,7 @@ Một [[convex-set|tập lồi]] là hình sao đối với mỗi điểm của 
 
 Chứng minh của chiều ngược lại lấy đạo hàm một tích phân dọc theo các đoạn thẳng xuất phát từ $\mathbf{c}$ theo điểm cuối, một biến không phải là biến lấy tích phân.
 
-::: lemma lem:li-differentiate-under (Lấy đạo hàm dưới dấu tích phân)
+::: lemma lem:li-differentiate-under (Lấy đạo hàm dưới dấu tích phân) {lean="none: chứng minh cần một cận của đạo hàm riêng gần mỗi điểm, suy ra từ tính liên tục của nó, và chứng minh này dài"}
 Cho $V \subseteq \mathbb{R}^n$ mở và cho $\varphi \colon [0, 1] \times V \to \mathbb{R}$ liên tục. Giả sử đạo hàm riêng $\partial \varphi / \partial x_i$ theo tọa độ thứ $i$ của $\mathbf{x} \in V$ tồn tại và liên tục trên $[0, 1] \times V$. Khi đó $h(\mathbf{x}) = \int_0^1 \varphi(t, \mathbf{x}) \, dt$ có đạo hàm riêng
 $$ \frac{\partial h}{\partial x_i}(\mathbf{x}) = \int_0^1 \frac{\partial \varphi}{\partial x_i}(t, \mathbf{x}) \, dt , $$ {#eq:li-differentiate-under}
 và đây là một hàm liên tục của $\mathbf{x}$ trên $V$.
@@ -125,7 +140,7 @@ $$ \Big| \frac{h(\mathbf{x} + s\mathbf{e}_i) - h(\mathbf{x})}{s} - \int_0^1 \psi
 Điều này chứng minh @eq:li-differentiate-under. Về tính liên tục, $\big| \int_0^1 \psi(t, \mathbf{y}) \, dt - \int_0^1 \psi(t, \mathbf{x}) \, dt \big| \le \varepsilon$ khi $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$, với cùng cách chọn $\delta$.
 :::
 
-::: theorem thm:poincare-lemma (Trường đóng trên tập hình sao)
+::: theorem thm:poincare-lemma (Trường đóng trên tập hình sao) {lean="none: chứng minh cần phép lấy đạo hàm dưới dấu tích phân, mà thư viện này chưa phát biểu"}
 Cho $U \subseteq \mathbb{R}^n$ mở và hình sao đối với $\mathbf{c}$, và cho $\mathbf{F} \colon U \to \mathbb{R}^n$ là một trường đóng. Khi đó $\mathbf{F}$ bảo toàn, và
 $$ f(\mathbf{x}) = \int_0^1 \mathbf{F}\big( \mathbf{c} + t(\mathbf{x} - \mathbf{c}) \big) \cdot (\mathbf{x} - \mathbf{c}) \, dt $$ {#eq:li-poincare}
 là một hàm thế. Nó là tích phân đường của $\mathbf{F}$ dọc theo đoạn thẳng từ $\mathbf{c}$ đến $\mathbf{x}$.

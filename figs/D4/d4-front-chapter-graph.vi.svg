@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="188.21pt" viewBox="0 0 377.57 188.21">
 <!-- figure d4-front-chapter-graph from figs/D4/d4-front-chapter-graph.py, function chapter_graph; fig:d4-chapter-graph -->
-<metadata id="m3-figure">{"name": "d4-front-chapter-graph", "source": "figs/D4/d4-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:d4-chapter-graph"], "sha256": "9be49e99cfe69a84d9cb6ecce3b6e5af14d3f4292805300983bfb0a6eeb0d81f", "alt": "Twelve boxes, one for each chapter, arranged as a tree that grows downwards from Chapter 1 at the top. Chapter 1 has arrows to Chapters 2, 3, 5, 6 and 10 in the second row. Chapter 3 has an arrow to Chapter 4, and Chapter 10 an arrow to Chapter 11, in the third row. Chapter 4 has arrows to Chapters 7 and 8 in the fourth row, and Chapter 8 has arrows to Chapters 9 and 12 in the bottom row; the arrow to Chapter 12 is dashed. Each box names its part on a second line, and the boxes of each part share a color."}</metadata>
+<metadata id="m3-figure">{"name": "d4-front-chapter-graph", "source": "figs/D4/d4-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:d4-chapter-graph"], "sha256": "00355ba0b3fcbea7dab20d653b6e4926cb9fcd20b31d480e8680582468dae6e6", "alt": "Twelve boxes, one for each chapter, arranged as a tree that grows downwards from Chapter 1 at the top. Chapter 1 has arrows to Chapters 2, 3, 5, 6 and 10 in the second row. Chapter 3 has an arrow to Chapter 4, and Chapter 10 an arrow to Chapter 11, in the third row. Chapter 4 has arrows to Chapters 7 and 8 in the fourth row, and Chapter 8 has arrows to Chapters 9 and 12 in the bottom row; the arrow to Chapter 12 is dashed. Each box names its part on a second line, and the boxes of each part share a color."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -527,25 +527,18 @@
 <use xlink:href="#glyph-0-14" x="121.069" y="181.28"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="310.833" y="50.576"/>
-<use xlink:href="#glyph-0-52" x="314.524" y="50.576"/>
+<use xlink:href="#glyph-0-0" x="321.719" y="50.576"/>
+<use xlink:href="#glyph-0-52" x="325.409" y="50.576"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-26" x="320.199" y="50.576"/>
-<use xlink:href="#glyph-0-42" x="325.762" y="50.576"/>
+<use xlink:href="#glyph-0-26" x="331.084" y="50.576"/>
+<use xlink:href="#glyph-0-42" x="336.648" y="50.576"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="331.747" y="50.576"/>
-<use xlink:href="#glyph-0-9" x="335.144" y="50.576"/>
-<use xlink:href="#glyph-0-32" x="339.414" y="50.576"/>
-<use xlink:href="#glyph-0-5" x="342.961" y="50.576"/>
-<use xlink:href="#glyph-0-9" x="347.263" y="50.576"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-45" x="353.517" y="50.576"/>
-<use xlink:href="#glyph-0-53" x="355.613" y="50.576"/>
-<use xlink:href="#glyph-0-8" x="359.16" y="50.576"/>
-<use xlink:href="#glyph-0-9" x="362.557" y="50.576"/>
+<use xlink:href="#glyph-0-45" x="342.632" y="50.576"/>
+<use xlink:href="#glyph-0-53" x="344.727" y="50.576"/>
+<use xlink:href="#glyph-0-8" x="348.275" y="50.576"/>
+<use xlink:href="#glyph-0-9" x="351.672" y="50.576"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-12" x="325.683" y="62.205"/>

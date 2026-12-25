@@ -1,7 +1,7 @@
 ---
 title: Các biến cố tăng có hỗ trợ lẫn nhau không?
 source: content/D4-probabilistic-method/08-correlation-inequalities/01-corr-opening.md
-source_hash: "6cadfb17"
+source_hash: "e175b9eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ \mu_p(S) = \prod_{i \in S} p_i \prod_{i \notin S} (1 - p_i) . $$ {#eq:corr-pr
 
 ::: definition def:corr-up-set (Tập trên và tập dưới)
 Cho $n \ge 0$, và cho $\mathcal{A}$ là một họ các tập con của $[n]$. Khi đó $\mathcal{A}$ là một **tập trên** khi $S \in \mathcal{A}$ và $S \subseteq T \subseteq [n]$ kéo theo $T \in \mathcal{A}$. Nó là một **tập dưới** khi $S \in \mathcal{A}$ và $T \subseteq S$ kéo theo $T \in \mathcal{A}$. Một hàm $f \colon \mathcal{P}([n]) \to \mathbb{R}$ là *tăng* khi $S \subseteq T$ kéo theo $f(S) \le f(T)$, và là *giảm* khi $S \subseteq T$ kéo theo $f(S) \ge f(T)$.
+:::
+
+::: lean def:corr-up-set
 :::
 
 Trong ngôn ngữ xác suất, một tập trên là một *biến cố tăng* và một tập dưới là một *biến cố giảm*. Một họ là tập trên khi và chỉ khi hàm chỉ thị $\mathbf{1}_{\mathcal{A}}$ của nó là một hàm tăng. Phần bù $\mathcal{P}([n]) \setminus \mathcal{A}$ của một tập trên là một tập dưới, vì một tập nằm dưới một tập ở ngoài $\mathcal{A}$ cũng ở ngoài $\mathcal{A}$. Hợp và giao của các tập trên là tập trên. Một hàm $f$ giảm khi và chỉ khi $-f$ tăng.

@@ -1,7 +1,7 @@
 ---
 title: "Từ một nghìn điểm ảnh xuống ít hơn"
 source: content/C5-data-analysis/10-random-projections/01-jll-opening.md
-source_hash: "cfabdf09"
+source_hash: "d1c20913"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ k-means ở Chương 7, các đồ thị tương tự của Chương 9 và phân
 
 ::: definition def:jll-random-projection (Phép chiếu ngẫu nhiên)
 Cho $k$ và $d$ là các số nguyên dương, và cho $G$ là một ma trận $k \times d$ có $kd$ phần tử là các biến ngẫu nhiên chuẩn tắc độc lập. Ánh xạ tuyến tính $f : \mathbb{R}^d \to \mathbb{R}^k$, $f(x) = Gx/\sqrt{k}$, là một **phép chiếu ngẫu nhiên** Gauss. Khi các phần tử của $G$ là các dấu độc lập, $+1$ hoặc $-1$ với xác suất $\frac12$ mỗi giá trị, $f$ là một phép chiếu dấu.
+:::
+
+::: lean def:jll-random-projection
 :::
 
 Tên gọi này đã cũ và không chính xác: $f$ không phải là một phép chiếu theo nghĩa của A1.
@@ -66,7 +69,7 @@ $$ (1 - \varepsilon) \lVert x_i - x_j \rVert^2 \le \lVert f(x_i) - f(x_j) \rVert
 Trong @fig:jll-opening, với $k = 10$, 2000 tỉ số trải từ 0.071 đến 3.201. @fig:jll-distortion dùng tất cả 1613706 cặp và bốn mươi giá trị của $k$.
 
 ::: figure fig:jll-distortion {fig=c5-jll-distortion width=1}
-Độ méo của các ảnh bitmap trên tất cả 1613706 cặp theo $k$, trên thang logarit. Các đường dùng $k$ hàng đầu tiên của một ma trận Gauss (nét liền, hạt giống 10) và của một ma trận dấu (nét gạch chấm, hạt giống 11). Đường cong nét đứt là $\varepsilon$ của @thm:jll-lemma cho $k$ hàng. Đường chấm đánh dấu độ méo 0.5, và đường thẳng đứng đánh dấu $k = 360$.
+Độ méo của các ảnh bitmap trên tất cả 1613706 cặp theo $k$, trên thang lôgarit. Các đường dùng $k$ hàng đầu tiên của một ma trận Gauss (nét liền, hạt giống 10) và của một ma trận dấu (nét gạch chấm, hạt giống 11). Đường cong nét đứt là $\varepsilon$ của @thm:jll-lemma cho $k$ hàng. Đường chấm đánh dấu độ méo 0.5, và đường thẳng đứng đánh dấu $k = 360$.
 :::
 
 Tại $k = 10$, độ méo Gauss là 2.729. Tại $k = 360$, mọi tỉ số nằm giữa 0.677 và 1.388, nên độ méo là 0.388, và ma trận dấu cho 0.360. @sec:jll-lemma cho thấy 360 hàng cho độ méo 0.5 với một xác suất dương. Cả hai lần rút đều nằm dưới đường cong nét đứt của bổ đề.

@@ -8,6 +8,9 @@ The dimension of $V/W$ measures how much of $V$ lies outside $W$. It has a name 
 The **codimension** of a subspace $W$ of $V$ is $\operatorname{codim} W = \dim V/W$.
 :::
 
+::: lean def:quo-codimension
+:::
+
 When $V$ is finite-dimensional, @thm:quo-dimension gives $\operatorname{codim} W = \dim V - \dim W$. A line in $\mathbb{R}^3$ has codimension 2, a plane has codimension 1, and $\{0\}$ has codimension 3. The codimension counts the independent linear conditions that cut $W$ out of $V$, while the dimension counts the free parameters inside $W$.
 
 ## Finite codimension in infinite dimension

@@ -7,9 +7,12 @@ For $N \ge 0$ the **Dirichlet kernel** is the trigonometric polynomial
 $$ D_N(t) = \sum_{n=-N}^{N} e^{int} = 1 + 2 \sum_{k=1}^{N} \cos kt . $$
 :::
 
+::: lean def:fejr-dirichlet-kernel
+:::
+
 It is the kernel of @eq:baire-dirichlet-kernel in N3, and Chapter 1 wrote $S_N f = D_N * f$.
 
-::: proposition prop:fejr-dirichlet-formula (The partial sums as a convolution)
+::: proposition prop:fejr-dirichlet-formula (The partial sums as a convolution) {lean="none: Mathlib has no Dirichlet kernel and no partial sums as a convolution"}
 Let $f$ be integrable on the circle and $N \ge 0$.
 
 1. $S_N f = D_N * f$, that is $S_N f(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta - t) D_N(t) \, dt$ for every $\theta$.

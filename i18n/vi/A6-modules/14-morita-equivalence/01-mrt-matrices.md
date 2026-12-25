@@ -1,7 +1,7 @@
 ---
 title: Môđun trên một vành ma trận
 source: content/A6-modules/14-morita-equivalence/01-mrt-matrices.md
-source_hash: "4a7dcd50"
+source_hash: "9b0b6fa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ trong đó $Ax$ là tích trong $S$-môđun $(E_{11}N)^n$. Vậy $\varphi_N$ là
 Ánh xạ $f^n$ giao hoán với các ma trận vì $f$ là $R$-tuyến tính, và $g$ giao hoán với mỗi ma trận, nên nó ánh xạ $E_{11}N$ vào $E_{11}N'$ và $g\varphi_N = \varphi_{N'}g^n$.
 :::
 
+::: lean thm:mrt-matrix
+:::
+
 Theo phần 3, $M$ là đơn đúng khi $M^n$ là đơn, và phần 4 của @thm:mrt-keeps chỉ ra điều tương tự cho các môđun xạ ảnh. Hàm `Glue` của `examples/A6/morita` tính $\varphi_N$ cho các môđun cho bởi ma trận (@alg:mrt-columns).
 
 ::: example ex:mrt-lattices (Hai dàn môđun con)
@@ -56,7 +59,7 @@ Với $R = k$ và $M = k$, môđun cột $M^n = k^n$ trên $M_n(k)$ có hai mô�
 Các dàn tương ứng với nhau trên $\mathbb{F}_2$. Bên trái: các môđun con của $\mathbb{F}_2^2$ trên $M_2(\mathbb{F}_2)$ và của $\mathbb{F}_2$ trên $\mathbb{F}_2$, mỗi môđun có hai. Bên phải: năm iđêan trái của $M_2(\mathbb{F}_2)$ và năm không gian con của $\mathbb{F}_2^2$.
 :::
 
-::: algorithm alg:mrt-columns (Hai phép chuyển cho các môđun cho bởi ma trận)
+::: algorithm alg:mrt-columns (Hai phép chuyển cho các môđun cho bởi ma trận) {lean="none: chứng minh cần các môđun trên một đại số tự do cho bởi ma trận và một phép tính dài, mà Lean chưa có"}
 Đầu vào: một số nguyên tố $p$, $n \geq 1$, và một môđun $N = \mathbb{F}_p^D$ trên $M_n(R)$, $R = \mathbb{F}_p\langle t_1, \dots, t_s \rangle$, cho bởi các ma trận của các $E_{ij}$ và các $t_kI$. Đầu ra: môđun $E_{11}N$ và ma trận của $\varphi_N$.
 
 1. kiểm tra rằng $E_{ij}E_{kl}$ bằng $E_{il}$ khi $j = k$ và bằng $0$ trong trường hợp còn lại, rằng $\sum_i E_{ii} = 1$, và rằng mỗi $t_kI$ giao hoán với mỗi $E_{ij}$

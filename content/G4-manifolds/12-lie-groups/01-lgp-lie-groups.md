@@ -8,6 +8,9 @@ The unit circle $S^1 = \{ z \in \mathbb{C} : |z| = 1 \}$ is a manifold and a gro
 A **Lie group** is a group $G$ with the structure of a smooth manifold such that the multiplication $m \colon G \times G \to G$, $m(g, h) = gh$, and the inversion $i \colon G \to G$, $i(g) = g^{-1}$, are smooth maps.
 :::
 
+::: lean def:lgp-lie-group
+:::
+
 A Lie group is a topological group in the sense of @def:spq-topological-group, since smooth maps are continuous. We write $e$ for the identity. The two conditions can be checked at once. If $(g, h) \mapsto gh^{-1}$ is smooth, then $g \mapsto g^{-1}$ is smooth as its restriction to $\{ e \} \times G$, and $gh = g (h^{-1})^{-1}$ is a composite of smooth maps.
 
 ## Examples
@@ -42,13 +45,16 @@ In a Lie group, each element moves the whole group around by multiplication.
 For $g \in G$, the left translation by $g$ is the map $L_g \colon G \to G$, $L_g(h) = gh$, and the right translation is $R_g(h) = hg$.
 :::
 
+::: lean def:lgp-left-translation
+:::
+
 The map $L_g$ is smooth, as the composite of $h \mapsto (g, h)$ and $m$. It has the smooth inverse $L_{g^{-1}}$, so it is a diffeomorphism, and $L_g \circ L_h = L_{gh}$. It sends $e$ to $g$, so its differential $d(L_g)_e \colon T_eG \to T_gG$ is a linear isomorphism. Translations make a Lie group look the same near each of its points.
 
 On $S^1$, the map $L_{e^{is}}$ is the rotation by the angle $s$. On $\mathrm{GL}_n(\mathbb{R})$, the map $L_A(B) = AB$ is the restriction of a linear map of $M(n, \mathbb{R})$, so its differential is the same linear map: $d(L_A)_B(X) = AX$. On the affine group @eq:lgp-affine gives $L_{(c, d)}(a, b) = (ca, cb + d)$, with the Jacobian matrix $c I$.
 
 The translations give a frame of the tangent bundle. Choose a basis $v_1, \dots, v_n$ of $T_eG$ and put $E_k(g) = d(L_g)_e v_k$. On the affine group, with $v_1 = \partial/\partial a$ and $v_2 = \partial/\partial b$ at $(1, 0)$, this gives $E_1 = a \, \partial/\partial a$ and $E_2 = a \, \partial/\partial b$.
 
-::: proposition prop:lgp-orientable (Lie groups are parallelizable)
+::: proposition prop:lgp-orientable (Lie groups are parallelizable) {lean="none: this library has not stated it yet"}
 Let $G$ be a Lie group with a basis $v_1, \dots, v_n$ of $T_eG$. The fields $E_k(g) = d(L_g)_e v_k$ are smooth, and they are a basis of $T_gG$ at each point $g$. So $G$ is parallelizable, and in particular orientable.
 :::
 

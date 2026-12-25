@@ -10,7 +10,7 @@ Mục này chứng minh rằng một ánh xạ có $L(f) \neq 0$ thì có một 
 
 ## Định lý
 
-Các phức đơn hình hữu hạn là các phức CW. Các ô của $|\mathcal{L}|$ là các đơn hình mở của nó, và ánh xạ đặc trưng của một đơn hình $s$ là ánh xạ affine từ một đơn hình chuẩn lên $|s|$, một hình đĩa có cùng số chiều. Định lý đúng cho các co rút của những không gian này: một không gian $X$ là một co rút như vậy nếu có các ánh xạ $i \colon X \to |\mathcal{K}|$ và $r \colon |\mathcal{K}| \to X$ với $r i = \mathrm{id}_X$ cho một phức đơn hình hữu hạn $\mathcal{K}$ (@def:htpy-retraction).
+Các phức đơn hình hữu hạn là các phức CW. Các ô của $|\mathcal{L}|$ là các đơn hình mở của nó, và ánh xạ đặc trưng của một đơn hình $s$ là ánh xạ afin từ một đơn hình chuẩn lên $|s|$, một hình đĩa có cùng số chiều. Định lý đúng cho các co rút của những không gian này: một không gian $X$ là một co rút như vậy nếu có các ánh xạ $i \colon X \to |\mathcal{K}|$ và $r \colon |\mathcal{K}| \to X$ với $r i = \mathrm{id}_X$ cho một phức đơn hình hữu hạn $\mathcal{K}$ (@def:htpy-retraction).
 
 ::: theorem thm:lef-lefschetz (Định lý điểm bất động Lefschetz)
 Cho $X$ là một co rút của một phức đơn hình hữu hạn, và cho $f \colon X \to X$ là một ánh xạ có $L(f) \neq 0$. Khi đó $f$ có một điểm bất động.

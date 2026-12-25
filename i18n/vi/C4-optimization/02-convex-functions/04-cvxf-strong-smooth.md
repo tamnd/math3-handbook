@@ -1,7 +1,7 @@
 ---
 title: "Tính lồi mạnh và tính L-trơn"
 source: content/C4-optimization/02-convex-functions/04-cvxf-strong-smooth.md
-source_hash: "b4c4abd4"
+source_hash: "ce1e6679"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$ f(y) - f(x) - \langle \nabla f(x), y - x \rangle = \int_0^1 \langle \nabla f(
 Theo bất đẳng thức Cauchy-Schwarz và điều kiện Lipschitz, hàm dưới dấu tích phân không vượt quá $L t \lVert y - x \rVert^2$, và $\int_0^1 L t \, dt = \frac{L}{2}$.
 :::
 
-**Bổ đề giảm** không cần tính lồi. @fig:cvxf-strong-smooth vẽ hai cận cùng nhau: tại mỗi điểm $x$, đồ thị của một hàm $\mu$-lồi mạnh và L-trơn nằm giữa hai parabol tiếp xúc với nó tại $x$, với các độ cong $\mu$ và $L$.
+**Bổ đề giảm** không cần tính lồi. @fig:cvxf-strong-smooth vẽ hai cận cùng nhau. Tại mỗi điểm $x$, đồ thị của một hàm $\mu$-lồi mạnh và L-trơn nằm giữa hai parabol tiếp xúc với nó tại $x$, với các độ cong $\mu$ và $L$.
 
 ::: figure fig:cvxf-strong-smooth {fig=c4-cvxf-strong-smooth width=0.8}
 Hàm $f(x) = \log(1 + e^x) + \frac{1}{10} x^2$ lồi mạnh với $\mu = 0.2$ và L-trơn với $L = 0.45$. Tại $x = 1$, đồ thị của nó nằm giữa parabol dưới của @eq:cvxf-strong-lower và parabol trên của @eq:cvxf-descent. Cả hai chạm đồ thị tại $x = 1$, và cả hai có tiếp tuyến tại đó, vẽ nét mảnh, làm tiếp tuyến chung.
@@ -62,7 +62,7 @@ Một hàm lồi mạnh có đúng một điểm cực tiểu. Theo @eq:cvxf-str
 
 Với bất đẳng thức ma trận, $A \preceq B$ nghĩa là $B - A$ nửa xác định dương.
 
-::: proposition prop:cvxf-hessian-bounds (Tính lồi mạnh và tính trơn qua ma trận Hesse)
+::: proposition prop:cvxf-hessian-bounds (Tính lồi mạnh và tính trơn qua ma trận Hesse) {lean="none: Mathlib không có phép thử ma trận Hesse cho tính lồi với nhiều biến"}
 Cho $f$ thuộc lớp $C^2$, và cho $0 < \mu \le L$.
 
 1. Hàm $f$ lồi mạnh với môđun $\mu$ khi và chỉ khi $\mu I \preceq \nabla^2 f(x)$ với mọi $x$.
@@ -86,7 +86,7 @@ Bình phương tối thiểu là ví dụ xuyên suốt của các chương sau.
 
 Với một hàm lồi và L-trơn, gradient có một tính chất mạnh hơn tính đơn điệu. Chương 6 dùng nó để chứng minh tốc độ của phương pháp hạ gradient mà không cần tính lồi mạnh.
 
-::: proposition prop:cvxf-cocoercive (Tính đồng bức của gradient)
+::: proposition prop:cvxf-cocoercive (Tính đồng bức của gradient) {lean="none: chứng minh cần một chuỗi cận cho các hàm lồi trơn mà Mathlib không có"}
 Cho $f$ lồi và L-trơn. Khi đó với mọi $x, y$
 $$ \langle \nabla f(x) - \nabla f(y), x - y \rangle \ge \frac1L \lVert \nabla f(x) - \nabla f(y) \rVert^2 . $$ {#eq:cvxf-cocoercive}
 :::

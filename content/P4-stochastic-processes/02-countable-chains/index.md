@@ -10,8 +10,6 @@ P1, Chapter 12 answered such questions for chains on a finite set. There each ir
 The chapter in one diagram. An irreducible chain on a countable set is transient or recurrent, and a recurrent chain is null recurrent or positive recurrent. A positive recurrent chain has a stationary law and obeys the ergodic theorem. If it is also aperiodic, the law of $X_n$ converges to the stationary law. The note at each box names the condition or the tool that leads to it.
 :::
 
-The Go examples name a seed $s$ for the generator `rand.New(rand.NewPCG(s, 2026))` of Go. The figure programs use the generator of numpy, so their samples differ from those of the Go examples.
-
 ## Goals
 
 After this chapter you can:

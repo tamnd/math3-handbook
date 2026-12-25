@@ -1,0 +1,12 @@
+key: hormander1958
+type: article
+authors: [Lars Hörmander]
+title: On the division of distributions by polynomials
+journal: Arkiv för Matematik
+volume: 3
+number: 6
+pages: 555-568
+year: 1958
+doi: 10.1007/bf02589517
+open: false
+note: Proves that a tempered distribution can be divided by any polynomial that is not zero, so each operator with constant coefficients has a tempered fundamental solution.

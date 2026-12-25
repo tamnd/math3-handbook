@@ -1,7 +1,7 @@
 ---
 title: Độ dài, diện tích và đường tròn
 source: content/G2-classical-geometry/11-disc-half-plane/05-pdh-metric.md
-source_hash: "95d7a5a5"
+source_hash: "ff3eab8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,11 +16,14 @@ $$L(\gamma) = \int_a^b \frac{|\gamma'(t)|}{\operatorname{Im} \gamma(t)} \, dt.$$
 Trong $\mathbb{D}$ phần tử độ dài là $2 |dz| / (1 - |z|^2)$.
 :::
 
+::: lean def:pdh-length
+:::
+
 Hai phần tử này khớp nhau qua ánh xạ Cayley. Theo @prop:pdh-cayley-map, $\psi'(z) = 2i/(1 - z)^2$, nên
 $$\frac{|\psi'(z)|}{\operatorname{Im} \psi(z)} = \frac{2}{|1 - z|^2} \cdot \frac{|1 - z|^2}{1 - |z|^2} = \frac{2}{1 - |z|^2}.$$
 Một phép đẳng cự $T$ loại thứ nhất có $|T'(z)| = (ad - bc)/|cz + d|^2 = \operatorname{Im} T(z) / \operatorname{Im} z$ theo chứng minh của @thm:pdh-half-plane-isometries, và phép phản xạ $z \mapsto -\overline{z}$ giữ nguyên $|dz|$ và $\operatorname{Im} z$. Vậy các phép đẳng cự giữ nguyên độ dài của mỗi đường cong.
 
-::: theorem thm:pdh-geodesics-shortest (Đoạn thẳng là ngắn nhất)
+::: theorem thm:pdh-geodesics-shortest (Đoạn thẳng là ngắn nhất) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi đường cong từ $z$ đến $w$ có độ dài ít nhất là $d(z, w)$. Đoạn của đường thẳng từ $z$ đến $w$ có độ dài $d(z, w)$, và nó là đường cong duy nhất có độ dài này, sai khác một phép đổi tham số.
 :::
 
@@ -40,9 +43,12 @@ $$\operatorname{area}(R) = \iint_R \frac{dx \, dy}{y^2}.$$
 Trong $\mathbb{D}$ nó là $\iint 4 \, dx \, dy / (1 - |z|^2)^2$.
 :::
 
+::: lean def:pdh-area
+:::
+
 Một ánh xạ Möbius $T$ nhân các diện tích nhỏ với $|T'(z)|^2$, vì đạo hàm của nó là một phép quay kèm một phép co giãn hệ số $|T'(z)|$. Với $|T'(z)| = \operatorname{Im} T(z) / \operatorname{Im} z$, các phép đẳng cự giữ nguyên diện tích. Ánh xạ Cayley biến trọng số của $\mathbb{D}$ thành trọng số của $\mathbb{U}$ bằng cùng phép tính như với độ dài.
 
-::: theorem thm:pdh-area-defect (Diện tích và độ hụt)
+::: theorem thm:pdh-area-defect (Diện tích và độ hụt) {lean="none: chứng minh cần diện tích hyperbolic dưới dạng tích phân, và chứng minh này dài"}
 Diện tích của một tam giác hyperbolic có các góc $\alpha$, $\beta$, $\gamma$ bằng độ hụt $\pi - \alpha - \beta - \gamma$ của nó (@def:hyb-defect). Điều này vẫn đúng khi một số đỉnh là điểm lý tưởng, với góc $0$ tại đó.
 :::
 
@@ -60,7 +66,7 @@ Trong trường hợp thứ nhất, góc tại $e^{i\beta}$ là $\beta$. Bán k�
 
 ## Đường tròn
 
-::: theorem thm:pdh-circles (Đường tròn hyperbolic)
+::: theorem thm:pdh-circles (Đường tròn hyperbolic) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Trong $\mathbb{D}$ và trong $\mathbb{U}$, mỗi đường tròn hyperbolic là một đường tròn Euclid, và mỗi đường tròn Euclid nằm trong mô hình là một đường tròn hyperbolic. Đường tròn tâm $0$ bán kính $r$ trong $\mathbb{D}$ là $|z| = \tanh(r/2)$. Đường tròn tâm $x_0 + i y_0$ bán kính $r$ trong $\mathbb{U}$ có tâm Euclid $x_0 + i y_0 \cosh r$ và bán kính Euclid $y_0 \sinh r$.
 :::
 
@@ -74,7 +80,7 @@ Vậy tâm hyperbolic không phải là tâm Euclid: trong $\mathbb{U}$ nó nằ
 Các đường tròn hyperbolic bán kính $1$ trong $\mathbb{U}$ với các tâm $i/2$, $i$ và $2i$ (các chấm). Chúng là các đường tròn Euclid, và mỗi tâm nằm bên dưới tâm Euclid. Ba đường tròn bằng nhau, vì $z \mapsto 2z$ là một phép đẳng cự.
 :::
 
-::: proposition prop:pdh-circumference (Chu vi và diện tích của một đường tròn)
+::: proposition prop:pdh-circumference (Chu vi và diện tích của một đường tròn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Một đường tròn hyperbolic bán kính $r$ có chu vi $2 \pi \sinh r$, và hình tròn mà nó bao có diện tích $4 \pi \sinh^2(r/2) = 2\pi (\cosh r - 1)$.
 :::
 

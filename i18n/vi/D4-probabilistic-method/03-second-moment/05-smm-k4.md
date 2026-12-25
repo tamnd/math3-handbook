@@ -1,7 +1,7 @@
 ---
 title: Ngưỡng của K_4
 source: content/D4-probabilistic-method/03-second-moment/05-smm-k4.md
-source_hash: "1a938fe5"
+source_hash: "eb799cdb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trung bình có bậc $n^4 p^6 = (p \, n^{2/3})^6$. Vậy nó dần tới 0 khi 
 
 ## Định lý
 
-::: theorem thm:smm-k4-threshold (Ngưỡng của $K_4$)
+::: theorem thm:smm-k4-threshold (Ngưỡng của $K_4$) {lean="none: needs copies of `K_4` in `G(n, p)` and their variance; the proof is long"}
 Cho $X$ là số bản sao của $K_4$ trong $G(n, p)$, với $p = p(n)$.
 
 1. Nếu $p \, n^{2/3} \to 0$ thì $X = 0$ whp.
@@ -47,19 +47,19 @@ Tại $p = c \, n^{-2/3}$ với $c$ cố định, số đếm dần tới một 
 
 Cùng lập luận đó áp dụng được cho mọi đồ thị cố định $H$ với $v$ đỉnh và $e \ge 1$ cạnh. Một bản sao của $H$ trong $K_n$ là một đồ thị con đẳng cấu với $H$. Có $n (n - 1) \cdots (n - v + 1) / a_H$ bản sao, trong đó $a_H$ là số tự đẳng cấu của $H$. Vậy số $X_H$ các bản sao của $H$ trong $G(n, p)$ có trung bình
 $$ \mathbb{E} X_H = \frac{n (n - 1) \cdots (n - v + 1)}{a_H} \, p^e , $$ {#eq:smm-xh-mean}
-có bậc $n^v p^e$. Nó dần tới 0 khi $p \ll n^{-v/e}$, nên khi đó $X_H = 0$ whp. Với $K_4$, $v/e = 4/6 = 2/3$. Với một tam giác, $v/e = 1$, và @exr:smm-triangle-threshold chứng minh rằng $n^{-1}$ là ngưỡng. Khi một phần của $H$ đặc hơn chính $H$, ngưỡng lớn hơn $n^{-v/e}$, và @sec:smm-limits đưa ra một ví dụ.
+có bậc $n^v p^e$. Nó dần tới 0 khi $p \ll n^{-v/e}$, nên khi đó $X_H = 0$ whp. Với $K_4$, $v/e = 4/6 = 2/3$. Với một tam giác, $v/e = 1$, và @exr:smm-triangle-threshold chứng minh rằng $n^{-1}$ là ngưỡng. Khi một phần của $H$ dày hơn chính $H$, ngưỡng lớn hơn $n^{-v/e}$, và @sec:smm-limits đưa ra một ví dụ.
 
 ## Đếm các bản sao
 
 Phép đếm trên mọi tập 4 đỉnh tốn $\binom{n}{4}$ bước, và một phép đếm nhanh hơn đi theo các láng giềng.
 
 ::: algorithm alg:smm-count-k4 (Đếm các bản sao của $K_4$)
-1. với mỗi đỉnh $u$, và mỗi láng giềng $v > u$ của $u$: gọi $C$ là tập các láng giềng chung $w > v$ của $u$ và $v$
+1. với mỗi đỉnh $u$, và mỗi láng giềng $v > u$ của $u$: gọi $C$ là tập các đỉnh kề chung $w > v$ của $u$ và $v$
 2. với mỗi $w \in C$: cộng vào tổng số các đỉnh $x > w$ trong $C$ kề với $w$
 3. trả về tổng
 :::
 
-Mỗi bản sao $\{u, v, w, x\}$ với $u < v < w < x$ được đếm đúng một lần, tại đỉnh nhỏ nhất $u$ của nó, rồi $v$, rồi $w$. Chương trình `CountK4` lưu các láng giềng của mỗi đỉnh dưới dạng một tập bit, nên các láng giềng chung của hai đỉnh là một phép AND theo bit.
+Mỗi bản sao $\{u, v, w, x\}$ với $u < v < w < x$ được đếm đúng một lần, tại đỉnh nhỏ nhất $u$ của nó, rồi $v$, rồi $w$. Chương trình `CountK4` lưu các láng giềng của mỗi đỉnh dưới dạng một tập bit, nên các đỉnh kề chung của hai đỉnh là một phép AND theo bit.
 
 ```go file=examples/D4/secondmoment/secondmoment.go region=count-k4
 total := 0

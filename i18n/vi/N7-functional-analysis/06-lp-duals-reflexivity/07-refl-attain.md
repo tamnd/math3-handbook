@@ -1,7 +1,7 @@
 ---
 title: Phiếm hàm đạt chuẩn của nó
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/07-refl-attain.md
-source_hash: "9642cae0"
+source_hash: "803b8810"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $X$ là một không gian phản xạ, và cho $\varphi \in X^*$. Khi đó c
 
 ::: proof
 Nếu $\varphi = 0$, lấy $x = 0$. Ngược lại, áp dụng phần 2 của @thm:hahn-norming trong không gian định chuẩn $X^*$ cho vectơ $\varphi$. Ta được một $\Phi \in X^{**}$ với $\lVert \Phi \rVert = 1$ và $\Phi(\varphi) = \lVert \varphi \rVert$. Vì $X$ phản xạ, $\Phi = J x$ với một $x \in X$ nào đó, và $\lVert x \rVert = \lVert \Phi \rVert = 1$ theo @prop:hahn-bidual-isometry. Vậy $\varphi(x) = (J x)(\varphi) = \Phi(\varphi) = \lVert \varphi \rVert$.
+:::
+
+::: lean prop:refl-attain
 :::
 
 Năm 1964, James chứng minh chiều ngược lại cho các không gian Banach [@james1964]. Nếu mọi phiếm hàm bị chặn trên một không gian Banach đều đạt chuẩn của nó trên hình cầu đơn vị, thì không gian đó phản xạ. Chứng minh này dài, và cuốn sách này không trình bày nó. Chiều đã chứng minh ở trên đủ để chỉ ra rằng một số không gian không phản xạ.
@@ -46,6 +49,9 @@ và có một $z \in \ker \varphi$ với $\lVert x_0 - z \rVert = \operatorname{
 Với $z \in \ker \varphi$, ta có $|\varphi(x_0)| = |\varphi(x_0 - z)| \le \lVert \varphi \rVert \, \lVert x_0 - z \rVert$. Vậy khoảng cách ít nhất là $|\varphi(x_0)| / \lVert \varphi \rVert$. Cho $u \in X$ với $\lVert u \rVert \le 1$ và $\varphi(u) \ne 0$, và đặt $z = x_0 - \frac{\varphi(x_0)}{\varphi(u)} u$. Khi đó $\varphi(z) = 0$ và $\lVert x_0 - z \rVert \le |\varphi(x_0)| / |\varphi(u)|$. Vì $|\varphi(u)|$ có thể gần $\lVert \varphi \rVert$ tùy ý, @eq:refl-kernel-distance đúng. Nếu $\varphi(u) = \lVert \varphi \rVert$, thì $z$ này là một điểm gần nhất.
 
 Ngược lại, cho $z \in \ker \varphi$ là một điểm gần nhất, và đặt $d = \lVert x_0 - z \rVert > 0$. Khi đó $u = (x_0 - z)/d$ thỏa $\lVert u \rVert = 1$ và $|\varphi(u)| = |\varphi(x_0)| / d = \lVert \varphi \rVert$. Một trong hai vectơ $u$ và $-u$ đạt chuẩn.
+:::
+
+::: lean prop:refl-no-nearest
 :::
 
 Trong một không gian phản xạ, mỗi điểm có một điểm gần nhất trong mỗi hạt nhân. Với $C[0, 1]$ và $\varphi$ ở trên, đặt $x_0(t) = 2 - 4t$. Khi đó $\varphi(x_0) = 1$, nên khoảng cách từ $x_0$ đến $\ker \varphi$ là $1$, và không có điểm nào của $\ker \varphi$ nằm ở khoảng cách $1$. Chứng minh trên cho ta các điểm $n_k = x_0 - c_k h_k$ của $\ker \varphi$, với $c_k = 1 / \varphi(h_k)$ và $\lVert x_0 - n_k \rVert = c_k \to 1$. @fig:refl-no-nearest minh họa các điểm này.

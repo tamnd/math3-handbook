@@ -16,7 +16,7 @@ This is gradient descent with exact line search. The function `Exact` of the pac
 t := gg / convex.Dot(g, mulVec(q.A, g)) // the minimum of the parabola t ↦ f(x − t g)
 ```
 
-::: proposition prop:gdes-exact-line-search (Rate of exact line search)
+::: proposition prop:gdes-exact-line-search (Rate of exact line search) {lean="none: the proof needs the Kantorovich inequality, which Mathlib does not have"}
 Let $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ with $A$ symmetric positive definite, $\mu$ and $L$ the least and the largest eigenvalue of $A$, and $\kappa = L/\mu$. Gradient descent with the steps @eq:gdes-exact-step satisfies
 $$ f(x_{k+1}) - f^* \le \Big( \frac{\kappa - 1}{\kappa + 1} \Big)^2 \big( f(x_k) - f^* \big) . $$
 :::
@@ -41,7 +41,7 @@ The condition is also called the sufficient decrease condition. With $\varphi(t)
 
 A **line search** is a rule that chooses the step $t_k$ from values of $f$, and sometimes of $\nabla f$, along the ray. The simplest rule tries a step and makes it shorter until the Armijo condition holds.
 
-::: algorithm alg:gdes-backtracking (Backtracking line search)
+::: algorithm alg:gdes-backtracking (Backtracking line search) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, a point $x$ with $g = \nabla f(x) \ne 0$, a trial step $t_0 > 0$, a factor $\beta \in (0, 1)$ and a constant $c \in (0, 1)$.
 1. set $t = t_0$
 2. while $f(x - t g) > f(x) - c \, t \lVert g \rVert^2$:
@@ -88,7 +88,7 @@ For $c = \frac12$ the bound is $t \ge \min(t_0, \beta/L)$.
 
 The accepted step can be longer than $2/L$, since the curvature along the actual ray can be much less than $L$. On the valley with $\kappa = 10$ from $(10, 1)$, with $t_0 = 1$ and $\beta = c = \frac12$, the steps repeat the pattern $0.125, 0.5, 0.0625$, all at least $\beta/L = 0.05$ (`TestBacktracking`). The value falls below $10^{-3}$ at $k = 18$, against $52$ steps for the fixed step $1/L$.
 
-::: theorem thm:gdes-backtracking (Rates with backtracking)
+::: theorem thm:gdes-backtracking (Rates with backtracking) {lean="none: Mathlib has no convergence rates for gradient methods with line search"}
 Let $f$ be L-smooth, and run gradient descent with @alg:gdes-backtracking at each iterate, with $c = \frac12$, a trial step $t_0$ and a factor $\beta$. Let $t_{\min} = \min(t_0, \beta/L)$ and $g_k = \nabla f(x_k)$.
 
 1. Every step satisfies $t_k \ge t_{\min}$ and $f(x_{k+1}) \le f(x_k) - \frac{t_{\min}}{2} \lVert g_k \rVert^2$.

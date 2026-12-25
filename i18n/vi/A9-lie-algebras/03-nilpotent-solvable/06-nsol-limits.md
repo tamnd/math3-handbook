@@ -1,7 +1,7 @@
 ---
 title: "Chỗ các định lý dừng lại"
 source: content/A9-lie-algebras/03-nilpotent-solvable/06-nsol-limits.md
-source_hash: "aaf1c6a5"
+source_hash: "8b67ea29"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Trên $\mathbb{Q}$ phần tử ở góc là $-2$. Theo mod $3$ nó là $1$, và 
 Các ánh xạ $x$ và $y$ với $p = 3$ trên cơ sở $e_0, e_1, e_2$, đặt trên một đường tròn. Các mũi tên của $x$ đi một vòng quanh đường tròn, và $y$ nhân $e_i$ với $i$. Móc $[y, x]$ chuyển $e_i$ thành $(i + 1 - i)e_{i+1}$ với $i = 0, 1$, và $e_2$ thành $(0 - 2)e_0 = e_0$, vì $-2 = 1$ theo mod $3$. Vậy $[y, x] = x$.
 :::
 
-::: proposition prop:nsol-char-p (Một đại số giải được không có vectơ riêng chung)
+::: proposition prop:nsol-char-p (Một đại số giải được không có vectơ riêng chung) {lean="none: an explicit example in characteristic p; Mathlib has no such example"}
 Cho $k$ là một trường đặc số $p > 0$, và cho $x$ và $y$ là các ánh xạ ở trên của $V = k^p$. Khi đó $[y, x] = x$, nên không gian $L$ sinh bởi $x$ và $y$ là một đại số con giải được của $\mathfrak{gl}(V)$ có số chiều $2$. Nhưng $x$ và $y$ không có vectơ riêng chung.
 :::
 
@@ -40,7 +40,7 @@ Chứng minh của @thm:nsol-lie hỏng ở bổ đề. Ở đây $K = [L, L] = 
 
 Hàm Go `CommonEigenvectorsMod` thử mọi đường thẳng của $\mathbb{F}_p^p$ với $p = 2, 3, 5, 7$. Nó tìm được $p$ đường thẳng riêng của $y$, một đường thẳng riêng của $x$, và không có đường thẳng chung nào.
 
-Trên $\mathbb{R}$ các trị riêng có thể không tồn tại. Các phép quay
+Trên $\mathbb{R}$ các trị riêng có thể không tồn tại. Các bội thực của phép quay một phần tư vòng $J$
 
 $$
 L = \mathbb{R} J, \qquad J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix},

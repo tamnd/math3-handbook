@@ -1,0 +1,11 @@
+key: gidas1979
+type: article
+authors: [Basilis Gidas, Wei-Ming Ni, Louis Nirenberg]
+title: Symmetry and related properties via the maximum principle
+journal: Communications in Mathematical Physics
+volume: 68
+year: 1979
+pages: 209-243
+doi: 10.1007/BF01221125
+open: true
+note: Positive solutions of semilinear equations in a ball that are zero on the sphere are radial. The proof moves planes and uses the maximum principle and Hopf's lemma.

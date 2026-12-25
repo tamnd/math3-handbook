@@ -1,7 +1,7 @@
 ---
 title: Chứng minh
 source: content/N5-complex-analysis/10-riemann-mapping/05-rmt-proof.md
-source_hash: "07f3a21e"
+source_hash: "cc44ebee"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,12 @@ $$ g_0(z) = \frac{\rho}{h(z) + h(a)} $$
 chỉnh hình và đơn ánh trên $U$ với $|g_0| \le 1$. Nó không là hằng, nên $|g_0| < 1$ theo nguyên lý môđun cực đại. Ánh xạ $\varphi_{g_0(a)} \circ g_0$ thuộc $\mathcal{S}_a$, vì $\varphi_{g_0(a)}$ là một tự đẳng cấu của đĩa đưa $g_0(a)$ về $0$ (@prop:conf-phi).
 :::
 
+::: lean prop:rmt-nonempty
+:::
+
 ## Một đạo hàm lớn nhất
 
-::: proposition prop:rmt-extremal (Ánh xạ cực trị)
+::: proposition prop:rmt-extremal (Ánh xạ cực trị) {lean="none: rests on thm:rmt-injective-limit"}
 Cho $M = \sup \{ |g'(a)| : g \in \mathcal{S}_a \}$. Khi đó $0 < M < \infty$, và có $f \in \mathcal{S}_a$ với $|f'(a)| = M$.
 :::
 
@@ -34,7 +37,7 @@ Chọn $g_n \in \mathcal{S}_a$ với $|g_n'(a)| \to M$. Họ $\mathcal{S}_a$ b�
 
 ## Ánh xạ cực trị là toàn ánh
 
-::: proposition prop:rmt-onto (Ánh xạ cực trị là toàn ánh)
+::: proposition prop:rmt-onto (Ánh xạ cực trị là toàn ánh) {lean="none: needs the square root trick of Koebe with a computation of the derivative; the proof is long"}
 Cho $f \in \mathcal{S}_a$ với $|f'(a)| = M$. Khi đó $f(U) = \mathbb{D}$.
 :::
 

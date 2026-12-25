@@ -1,7 +1,7 @@
 ---
 title: Lồi đều kéo theo phản xạ
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/05-refl-milman-pettis.md
-source_hash: "b163e2fc"
+source_hash: "6941c816"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $X$ là một không gian định chuẩn, cho $f_1, \dots, f_n \in X^*$, ch
 $$ \Big| \sum_{i=1}^n a_i c_i \Big| \le M \, \Big\lVert \sum_{i=1}^n a_i f_i \Big\rVert . $$
 :::
 
+::: lean lem:refl-helly
+:::
+
 @exr:refl-helly chứng minh bổ đề này.
 
 Cho $\Phi \in X^{**}$, cho $f_1, \dots, f_n \in X^*$, và đặt $c_i = \Phi(f_i)$. Khi đó điều kiện 2 đúng với $M = \lVert \Phi \rVert$, vì $\big| \sum_i a_i \Phi(f_i) \big| = \big| \Phi \big( \sum_i a_i f_i \big) \big| \le \lVert \Phi \rVert \, \big\lVert \sum_i a_i f_i \big\rVert$. Vậy với mỗi $\eta > 0$, có một $x \in X$ thỏa
@@ -31,6 +34,9 @@ Tính lồi đều (@def:bsp-uniformly-convex) đòi hỏi một số $\delta > 
 ::: definition def:refl-modulus (Môđun lồi)
 Cho $X$ là một không gian định chuẩn với $X \ne \{ 0 \}$. **Môđun lồi** của $X$ là hàm
 $$ \delta_X(\varepsilon) = \inf \Big\{ 1 - \Big\lVert \frac{x + y}{2} \Big\rVert : \lVert x \rVert \le 1, \ \lVert y \rVert \le 1, \ \lVert x - y \rVert \ge \varepsilon \Big\} \qquad (0 < \varepsilon \le 2) . $$
+:::
+
+::: lean def:refl-modulus
 :::
 
 Vậy $X$ lồi đều khi và chỉ khi $\delta_X(\varepsilon) > 0$ với mỗi $\varepsilon \in (0, 2]$. Với một không gian Hilbert, @ex:bsp-l2-uniformly-convex cho $\delta_X(\varepsilon) \ge 1 - \sqrt{1 - \varepsilon^2/4}$. Nếu số chiều ít nhất là $2$, mỗi cặp vectơ đơn vị với $\lVert x - y \rVert = \varepsilon$ cho dấu bằng, theo đẳng thức hình bình hành. Với $\mathbb{R}^2$ và $\lVert \cdot \rVert_\infty$, các điểm $(1, 1)$ và $(1, -1)$ có trung điểm $(1, 0)$ nằm trên mặt cầu đơn vị, nên $\delta_X(\varepsilon) = 0$ với mỗi $\varepsilon \le 2$. @fig:refl-uniform-convex cho thấy hai trường hợp này với $\varepsilon = 1$.
@@ -80,6 +86,9 @@ Trong một không gian lồi đều, hai vectơ của hình cầu đơn vị m�
 
 ::: theorem thm:refl-milman-pettis (Không gian lồi đều thì phản xạ)
 Không gian Banach lồi đều nào cũng phản xạ.
+:::
+
+::: lean thm:refl-milman-pettis
 :::
 
 Đây là **định lý Milman-Pettis** [@milman1938; @pettis1939]. Chứng minh dưới đây theo [@brezis2011, Section 3.7].

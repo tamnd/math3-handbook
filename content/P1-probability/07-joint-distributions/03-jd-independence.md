@@ -12,6 +12,9 @@ $$ \mathbb{P}(X_1 \in B_1, \ldots, X_n \in B_n) = \mathbb{P}(X_1 \in B_1) \cdots
 for all Borel sets $B_1, \ldots, B_n \subseteq \mathbb{R}$. An infinite family of random variables is independent if each finite subfamily is independent.
 :::
 
+::: lean def:independent-random-variables
+:::
+
 Take $B_i = \mathbb{R}$ for the indices outside a set $I$: the product formula then holds for the variables with indices in $I$. So the events $\{X_1 \in B_1\}, \ldots, \{X_n \in B_n\}$ are mutually independent in the sense of @def:mutually-independent, for each choice of the Borel sets.
 
 Chapter 3 used a weaker looking condition, with the half-lines $B_i = (-\infty, x_i]$ only. The next theorem shows that it is equivalent.
@@ -44,10 +47,13 @@ The coordinates $U$ and $V$ of @ex:jd-min-max-cdf are independent and uniform, s
 $$ \mathbb{P}(X \in B_1, Y \in B_2) = \sum_{x \in B_1 \cap S_1} \sum_{y \in B_2 \cap S_2} p_X(x) \, p_Y(y) = \mathbb{P}(X \in B_1) \, \mathbb{P}(Y \in B_2) . $$
 
 2. Assume independence. For a rectangle, the iterated integral of a product splits into a product of two integrals:
-$$ \int_a^b \!\! \int_c^d f_X(x) f_Y(y) \, dy \, dx = \int_a^b f_X \cdot \int_c^d f_Y = \mathbb{P}(a < X \le b) \, \mathbb{P}(c < Y \le d) = \mathbb{P}(a < X \le b, c < Y \le d) . $$
+$$ \begin{aligned} \int_a^b \!\! \int_c^d f_X(x) f_Y(y) \, dy \, dx &= \int_a^b f_X \cdot \int_c^d f_Y = \mathbb{P}(a < X \le b) \, \mathbb{P}(c < Y \le d) \\ &= \mathbb{P}(a < X \le b, c < Y \le d) . \end{aligned} $$
 So $f_X(x) f_Y(y)$ satisfies @def:joint-density. Conversely, let $f = g(x) h(y)$ be a joint density, and put $c = \int h$. The total volume is $\int g \cdot \int h = 1$, so $\int g = 1/c$. By @prop:jd-marginal-density, $f_X(x) = g(x) \int h = c\,g(x)$ and $f_Y(y) = h(y) / c$. Then
 $$ F_{X,Y}(x, y) = \int_{-\infty}^x g \cdot \int_{-\infty}^y h = \int_{-\infty}^x f_X \cdot \int_{-\infty}^y f_Y = F_X(x) F_Y(y) , $$
 and @thm:jd-independence-criterion gives independence.
+:::
+
+::: lean thm:independence-product-density
 :::
 
 ::: example ex:jd-independence-tests (Three densities)
@@ -70,6 +76,9 @@ Let $X_1, \ldots, X_n$ be independent, and let $g_1, \ldots, g_n : \mathbb{R} \t
 
 ::: proof
 For Borel sets $B_i$, $\{g_i(X_i) \in B_i\} = \{X_i \in g_i^{-1}(B_i)\}$, and the sets $g_i^{-1}(B_i)$ are Borel. So the product formula for the $g_i(X_i)$ is the product formula for the $X_i$ with other sets. For the second claim let $V = (X_1, \ldots, X_k)$ and $W = (X_{k+1}, \ldots, X_n)$. The product formula with one-point sets gives $\mathbb{P}(V = v, W = w) = \mathbb{P}(V = v) \, \mathbb{P}(W = w)$ for all values $v$ and $w$. So $V$ and $W$ are independent discrete random vectors. The proof of part 1 of @thm:independence-product-density, with the points $v$ and $w$ in place of $x$ and $y$, then gives $\mathbb{P}(G(V) \in B, H(W) \in C) = \mathbb{P}(G(V) \in B) \, \mathbb{P}(H(W) \in C)$ for any functions $G$ and $H$.
+:::
+
+::: lean prop:jd-functions-independent
 :::
 
 The grouping claim holds without the word "discrete" too, by the uniqueness theorem of N6. We use it only for discrete variables and for variables with a joint density, where it follows from the factored density.

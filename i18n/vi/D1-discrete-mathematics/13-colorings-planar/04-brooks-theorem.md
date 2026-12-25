@@ -1,7 +1,7 @@
 ---
 title: Định lý Brooks
 source: content/D1-discrete-mathematics/13-colorings-planar/04-brooks-theorem.md
-source_hash: "d0178026"
+source_hash: "6307f792"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các đồ thị đầy đủ và các chu trình lẻ đạt cận tham lam $\c
 
 ## Phát biểu
 
-::: theorem thm:brooks (Định lý Brooks)
+::: theorem thm:brooks (Định lý Brooks) {lean="none: Brooks's theorem is not in Mathlib; the regular case is a long proof"}
 Cho $G$ là một đồ thị liên thông. Nếu $G$ không phải là một đồ thị đầy đủ và cũng không phải là một chu trình có độ dài lẻ, thì
 $$ \chi(G) \le \Delta(G) . $$ {#eq:col-brooks}
 :::
@@ -19,7 +19,7 @@ $$ \chi(G) \le \Delta(G) . $$ {#eq:col-brooks}
 
 Khi có một đỉnh có bậc nhỏ hơn $\Delta(G)$, ta dễ tìm một thứ tự tốt cho thuật toán tham lam: tô đỉnh đó sau cùng, và tô mọi đỉnh khác khi một trong các đỉnh kề của nó vẫn chưa được tô.
 
-::: proposition prop:col-brooks-nonregular (Định lý Brooks cho các đồ thị không chính quy)
+::: proposition prop:col-brooks-nonregular (Định lý Brooks cho các đồ thị không chính quy) {lean="none: needs greedy coloring in the order of decreasing distance to r; the proof is long"}
 Cho $G$ là một đồ thị liên thông có một đỉnh $r$ với bậc nhỏ hơn $\Delta(G)$. Khi đó $\chi(G) \le \Delta(G)$.
 :::
 

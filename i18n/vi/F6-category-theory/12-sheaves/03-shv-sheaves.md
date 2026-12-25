@@ -1,7 +1,7 @@
 ---
 title: Bó
 source: content/F6-category-theory/12-sheaves/03-shv-sheaves.md
-source_hash: "e5f626e6"
+source_hash: "bef30663"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Một tiền bó $F$ trên một không gian $X$ là một **bó** khi với m�
 Điều kiện thứ hai là **tiên đề dán**. Các bó trên $X$ tạo thành phạm trù con đầy $\mathsf{Sh}(X)$ của $\mathsf{PSh}(X)$. Một bó nhóm abel là một tiền bó nhóm abel đồng thời là một bó tập hợp.
 :::
 
+::: lean def:shv-sheaf
+:::
+
 Tính địa phương làm cho lát cắt $s$ của tiên đề dán là duy nhất. Tập rỗng có phủ rỗng, với $I = \varnothing$. Phủ này có đúng một họ, là họ rỗng, và họ đó tương thích. Vậy tính địa phương nói rằng $F(\varnothing)$ có nhiều nhất một phần tử, và phép dán nói rằng nó có ít nhất một phần tử. Một bó có $F(\varnothing)$ là một tập một điểm.
 
 Một phủ chứa chính $U$ không áp đặt điều kiện nào. Nếu $U_k = U$ thì $s|_{U_k} = s$, nên tính địa phương đúng. Một họ tương thích dán được thành $s = s_k$, vì $s_k|_{U_i} = s_k|_{U_k \cap U_i} = s_i|_{U_k \cap U_i} = s_i$.
@@ -36,6 +39,9 @@ Một tiền bó $F$ trên $X$ là một bó đúng khi, với mỗi phủ của
 
 ::: proof
 Theo @eq:shv-restriction, $p(e(s))_{ij} = (s|_{U_i})|_{U_i \cap U_j} = s|_{U_i \cap U_j} = q(e(s))_{ij}$, nên $p \circ e = q \circ e$. Theo @prop:lim-set, một bộ cân bằng của $p$ và $q$ trong $\mathsf{Set}$ là phép bao hàm của tập các họ $t$ với $p(t) = q(t)$, tức các họ tương thích. Vậy $e$ là một bộ cân bằng đúng khi nó là một song ánh lên tập này. Nó là đơn ánh đúng khi tính địa phương đúng với phủ đó, và ảnh của nó là tập các họ tương thích đúng khi phép dán đúng.
+:::
+
+::: lean thm:shv-equalizer
 :::
 
 @fig:shv-equalizer vẽ bộ cân bằng này, và kiểm tra nó cho một phủ trên không gian span.
@@ -56,6 +62,9 @@ Cho $X$ và $Y$ là các không gian. Tiền bó $C(-, Y)$ các ánh xạ liên 
 Hai ánh xạ trên $U$ trùng nhau trên mỗi $U_i$ thì trùng nhau tại mỗi điểm của $U$, nên tính địa phương đúng. Với một họ tương thích các ánh xạ liên tục $s_i \colon U_i \to Y$, đặt $s(x) = s_i(x)$ với một $i$ bất kỳ có $x \in U_i$. Tính tương thích làm cho giá trị này không phụ thuộc vào $i$. Với một tập mở $W \subseteq Y$, nghịch ảnh $s^{-1}(W)$ là hợp của các tập mở $s_i^{-1}(W)$, nên $s$ liên tục (@def:mcont-continuous). Nếu mỗi $s_i$ là một lát cắt của $p$ thì $p(s(x)) = p(s_i(x)) = x$, nên $s$ là một lát cắt. Nếu mỗi $s_i$ khả vi thì $s$ trùng với $s_i$ trên tập mở $U_i$ quanh $x$, nên $s$ khả vi tại $x$ với $s'(x) = s_i'(x)$.
 :::
 
+::: lean prop:shv-continuous
+:::
+
 Tiền bó $O$ các tập con mở đẳng cấu với $C(-, S)$, nên nó là một bó. Cùng chứng minh đó đúng cho mỗi lớp hàm được xác định bởi một điều kiện địa phương: hàm trơn, hàm chỉnh hình trên các tập mở của $\mathbb{C}$, và nghiệm của một phương trình vi phân.
 
 ::: example ex:shv-non-sheaves (Các tiền bó không phải là bó)
@@ -66,7 +75,7 @@ Tiền bó $O$ các tập con mở đẳng cấu với $C(-, S)$, nên nó là m
 
 Nếu $P_A(\varnothing)$ là $A$ với $|A| \ne 1$ thì riêng phủ rỗng đã đủ làm cho $P_A$ không là bó. Việc $P_A$ với một điểm tại $\varnothing$ có là bó hay không phụ thuộc vào các tập mở liên thông.
 
-::: proposition prop:shv-constant-connected (Khi nào tiền bó hằng là một bó)
+::: proposition prop:shv-constant-connected (Khi nào tiền bó hằng là một bó) {lean="none: việc dán các họ hằng tương thích trên một tập mở liên thông bằng lập luận vừa đóng vừa mở và chiều ngược lại với hai tập mở rời nhau, với tiền bó hằng như một hàm tử trên các tập mở, cần hơn 150 dòng"}
 Cho $|A| \ge 2$. Tiền bó hằng $P_A$ trên $X$ là một bó đúng khi mỗi tập mở khác rỗng của $X$ là [[top-connected-space|liên thông]].
 :::
 
@@ -78,7 +87,7 @@ Giả sử mỗi tập mở khác rỗng đều liên thông, và cho $(a_i)$ l�
 
 Trên một không gian rời rạc, điều kiện bó quy mọi thứ về các điểm.
 
-::: proposition prop:shv-discrete (Bó trên một không gian rời rạc)
+::: proposition prop:shv-discrete (Bó trên một không gian rời rạc) {lean="none: phép tương đương giữa các bó trên một không gian rời rạc và các họ tập hợp, cùng công thức tích từ việc dán duy nhất, thì dài"}
 Cho $X$ là một không gian rời rạc. Thu hẹp về các tập một điểm cho một tương đương từ $\mathsf{Sh}(X)$ đến phạm trù $\mathsf{Set}^X$ các họ tập hợp $(A_x)_{x \in X}$, và một bó có $F(U) \cong \prod_{x \in U} F(\{x\})$.
 :::
 
@@ -88,7 +97,7 @@ Phủ $U$ bằng các điểm của nó. Các điểm phân biệt có giao rỗ
 
 Trên không gian Sierpiński, điểm $0$ chỉ nằm trong tập mở $S$, nên mỗi phủ của $S$ đều chứa $S$. Mỗi phủ của $\{1\}$ đều chứa $\{1\}$. Một phủ chứa toàn bộ tập không áp đặt điều kiện nào, nên chỉ có phủ rỗng của $\varnothing$ là đáng kể.
 
-::: proposition prop:shv-sierpinski (Bó trên không gian Sierpiński)
+::: proposition prop:shv-sierpinski (Bó trên không gian Sierpiński) {lean="none: điều kiện bó trên không gian Sierpiński và phép tương đương với phạm trù các mũi tên giữa các tập hợp thì dài"}
 Một tiền bó $F$ trên không gian Sierpiński $S$ là một bó đúng khi $F(\varnothing)$ là một điểm. Vậy một bó trên $S$ là một ánh xạ giữa các tập $F(S) \to F(\{1\})$, và $\mathsf{Sh}(S)$ tương đương với phạm trù các ánh xạ giữa các tập, với các hình vuông giao hoán làm cấu xạ.
 :::
 
@@ -96,7 +105,7 @@ Chương trình xác nhận điều này. Nó liệt kê $36$ tiền bó trên $
 
 Trên một không gian hữu hạn, mỗi điểm $x$ có tập mở nhỏ nhất $U_x$, và mỗi tập mở $U$ được phủ bởi các tập $U_x$ với $x \in U$. Điều kiện bó cho phủ này đã xác định $F(U)$.
 
-::: proposition prop:shv-finite (Bó trên một không gian hữu hạn)
+::: proposition prop:shv-finite (Bó trên một không gian hữu hạn) {lean="none: bó trên một không gian hữu hạn là các hàm tử trên các tập mở nhỏ nhất chứa các điểm, và cả hai chiều cùng phép mở rộng thì dài"}
 Cho $X$ là một không gian hữu hạn và $F$ là một bó trên $X$. Với mỗi tập mở $U$, ánh xạ $s \mapsto (s|_{U_x})_{x \in U}$ là một song ánh từ $F(U)$ lên tập các họ $(s_x)_{x \in U}$ với $s_x \in F(U_x)$ và $s_x|_{U_y} = s_y$ với mọi $y \in U_x$. Mỗi hàm tử trên các tập $U_x$ cùng với các phép bao hàm giữa chúng mở rộng theo cách này thành một bó.
 :::
 
@@ -121,6 +130,9 @@ Trên một không gian hữu hạn, một chương trình có thể kiểm tra 
 4. | liệt kê các họ tương thích, chọn $s_i \in F(U_i)$ sao cho nó trùng với $s_1, \dots, s_{i-1}$ trên các phần giao
 5. | nếu có nhiều họ tương thích hơn số lát cắt, báo rằng phép dán thất bại
 6. báo rằng $F$ là một bó
+:::
+
+::: lean alg:shv-check
 :::
 
 ```go file=examples/F6/sheaf/sheaf.go region=check

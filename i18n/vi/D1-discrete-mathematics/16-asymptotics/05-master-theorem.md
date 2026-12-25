@@ -1,7 +1,7 @@
 ---
 title: Chia để trị
 source: content/D1-discrete-mathematics/16-asymptotics/05-master-theorem.md
-source_hash: "b5f91c78"
+source_hash: "72fed018"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ Cho $T(n)$ được định nghĩa với mọi $n \ge 1$ và không giảm, và 
 
 ::: proof
 Chứng minh được để lại cho @exr:asy-master-all-n.
+:::
+
+::: lean cor:asy-master-all-n
 :::
 
 Trong thực tế, bạn thường kiểm tra trực tiếp từ thuật toán rằng $T$ không giảm. Chẳng hạn, với tìm kiếm nhị phân, một đầu vào lớn hơn không bao giờ cần ít bước hơn trong trường hợp xấu nhất, vì khoảng của một danh sách dài hơn không bao giờ ngắn hơn.

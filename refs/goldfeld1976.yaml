@@ -1,0 +1,12 @@
+key: goldfeld1976
+type: article
+authors: [Dorian M. Goldfeld]
+title: The class number of quadratic fields and the conjectures of Birch and Swinnerton-Dyer
+journal: Annali della Scuola Normale Superiore di Pisa, Classe di Scienze
+volume: "3"
+number: 4
+year: 1976
+pages: 623-663
+url: https://www.numdam.org/item/ASNSP_1976_4_3_4_623_0/
+open: true
+note: Shows that an elliptic curve whose L-function has a zero of high enough order (3 or 4, depending on the discriminant) at the point 1 gives an effective lower bound for class numbers. The volume is number 3 of the fourth series.

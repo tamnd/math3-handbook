@@ -17,7 +17,7 @@ The Go program computes $\lvert R_n(x) \rvert$ for $n = 1$ and $2$ and compares 
 | $\lvert R_2(x) \rvert$ | $0.00017$ | $0.02074$ | $0.16357$ | $1.23714$ | $7.93117$ | $31.64094$ |
 | bound for $n = 2$ | $0.00017$ | $0.02083$ | $0.16667$ | $1.33333$ | $10.66667$ | $64$ |
 
-Near $0$ the first bound is almost exact. For large $x$ the second bound is smaller: it grows like $x^n$ and not like $x^{n+1}$, since $e^{ix}$ stays on the unit circle while the polynomial grows.
+Near $0$ the first bound is almost exact. For large $x$ the second bound is smaller: it grows like $x^n$ and not like $x^{n+1}$, since $e^{ix}$ stays on the unit circle while the polynomial grows. @fig:chf-taylor draws the error and the two bounds.
 
 ::: figure fig:chf-taylor {fig=p3-chf-taylor width=1.0 panels=2}
 The error $\lvert R_n(x) \rvert$ of the Taylor polynomial of $e^{ix}$ (solid) for (a) $n = 1$ and (b) $n = 2$, against the bounds $x^{n+1}/(n + 1)!$ (dashed) and $2x^n/n!$ (dotted). The error stays below the smaller of the two.

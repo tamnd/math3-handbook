@@ -1,7 +1,7 @@
 ---
 title: Đĩa và nửa mặt phẳng
 source: content/N5-complex-analysis/09-conformal/04-conf-disc.md
-source_hash: "2ae2a63a"
+source_hash: "6f227fad"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ Cho $a, b, c, d$ thực với $ad - bc = 1$. Khi đó $T(z) = \frac{az + b}{cz +
 
 ::: proof
 Theo @eq:conf-im, $T$ ánh xạ $\mathbb{H}$ vào $\mathbb{H}$, và ánh xạ ngược của nó cũng vậy, vì nó có ma trận thực $\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$ với định thức $1$. Ngược lại, cho $F$ là một tự đẳng cấu của $\mathbb{H}$. Khi đó $C \circ F \circ C^{-1}$ là một tự đẳng cấu của $\mathbb{D}$, nên nó là một ánh xạ Möbius theo @thm:conf-disc-automorphisms, và $F$ là một ánh xạ Möbius. Nó ánh xạ $\mathbb{H}$ lên $\mathbb{H}$, nên do tính liên tục nó ánh xạ biên $\mathbb{R} \cup \{\infty\}$ lên chính nó. Khi đó $F$ gửi $0, 1, \infty$ tới ba điểm của $\mathbb{R} \cup \{\infty\}$, và ma trận của @alg:conf-three-points là thực. Theo @eq:conf-im định thức $\delta$ của nó dương, vì $F(i) \in \mathbb{H}$, và ma trận chia cho $\sqrt\delta$ có định thức $1$. Khẳng định cuối cùng là phần 3 của @thm:conf-mobius-group.
+:::
+
+::: lean prop:conf-half-plane-automorphisms
 :::
 
 Vậy các tự đẳng cấu của $\mathbb{H}$ tương ứng với các ma trận thực $2 \times 2$ có định thức $1$, với $M$ và $-M$ được đồng nhất. Ánh xạ $S(z) = -\frac{1}{z}$, với ma trận $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, và phép tịnh tiến $z \mapsto z + 1$ có ma trận nguyên. Các ánh xạ có ma trận nguyên với định thức $1$ là các phép biến đổi modula của lý thuyết số.

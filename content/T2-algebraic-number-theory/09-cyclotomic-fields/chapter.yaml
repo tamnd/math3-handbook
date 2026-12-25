@@ -1,0 +1,5 @@
+title: Cyclotomic fields and Fermat's last theorem for regular primes
+budget: 38
+concepts: [cyclotomic-integer, cyclotomic-unit, kummer-unit-lemma, regular-prime, first-case-flt, kummer-criterion, jacobi-sum, stickelberger-theorem]
+figures: [t2-cyfd-opening, t2-cyfd-hexagonal, t2-cyfd-subfields, t2-cyfd-splitting, t2-cyfd-units, t2-cyfd-descent, t2-cyfd-proof, t2-cyfd-irregular, t2-cyfd-jacobi, t2-cyfd-counts]
+sources: [marcus2018, stewarttall2015, washington1997, edwards1977, irelandrosen1990, lame1847, kummer1847, kummer1850, catalan1844, stickelberger1890, jensen1915, herbrand1932, carlitz1954, ribet1976, masleymontgomery1976, taylorwiles1995, wiles1995, mihailescu2004, lemmermeyer2009, oconnor1996fl, oconnor1997ku, mathlib2026]

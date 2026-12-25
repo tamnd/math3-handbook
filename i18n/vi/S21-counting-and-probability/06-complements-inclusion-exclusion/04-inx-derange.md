@@ -8,21 +8,21 @@ reviewed_by: ""
 
 Bây giờ ta quay lại trò Ông già Noel bí mật. Đánh số năm người bạn từ 1 đến 5, và đánh số tên của họ trên các tấm thẻ theo cùng cách đó. Một lần rút là một hoán vị của 5 tấm thẻ: người 1 nhận một tấm thẻ, người 2 nhận một tấm thẻ khác, và cứ thế. Lần rút thất bại khi có một người $i$ nào đó nhận tấm thẻ $i$.
 
-::: definition def:inx-derangement (Hoán vị không điểm cố định)
-Một **hoán vị không điểm cố định** của các đối tượng $1, 2, \dots, n$ là một cách sắp xếp chúng vào các vị trí $1, 2, \dots, n$ sao cho không đối tượng nào ở đúng vị trí của nó. Ta viết $D_n$ cho số hoán vị không điểm cố định của $n$ đối tượng.
+::: definition def:inx-derangement (Hoán vị không điểm bất động)
+Một **hoán vị không điểm bất động** của các đối tượng $1, 2, \dots, n$ là một cách sắp xếp chúng vào các vị trí $1, 2, \dots, n$ sao cho không đối tượng nào ở đúng vị trí của nó. Ta viết $D_n$ cho số hoán vị không điểm bất động của $n$ đối tượng.
 :::
 
-Các lần rút thẻ Ông già Noel bí mật không thất bại là các hoán vị không điểm cố định của 5 đối tượng. Các trường hợp nhỏ có thể liệt kê được. Một đối tượng không có hoán vị không điểm cố định nào, vì nó phải đi đến vị trí của chính nó, nên $D_1 = 0$. Hai đối tượng có một hoán vị không điểm cố định, 2 1, nên $D_2 = 1$. Với ba đối tượng, hãy viết hoán vị là danh sách các đối tượng ở các vị trí 1, 2 và 3. Trong $3! = 6$ hoán vị, chỉ có 2 3 1 và 3 1 2 di chuyển mọi đối tượng, nên $D_3 = 2$. Với $n$ lớn hơn, danh sách rất dài, và nguyên lý bao hàm và loại trừ làm thay công việc này.
+Các lần rút thẻ Ông già Noel bí mật không thất bại là các hoán vị không điểm bất động của 5 đối tượng. Các trường hợp nhỏ có thể liệt kê được. Một đối tượng không có hoán vị không điểm bất động nào, vì nó phải đi đến vị trí của chính nó, nên $D_1 = 0$. Hai đối tượng có một hoán vị không điểm bất động, 2 1, nên $D_2 = 1$. Với ba đối tượng, hãy viết hoán vị là danh sách các đối tượng ở các vị trí 1, 2 và 3. Trong $3! = 6$ hoán vị, chỉ có 2 3 1 và 3 1 2 di chuyển mọi đối tượng, nên $D_3 = 2$. Với $n$ lớn hơn, danh sách rất dài, và nguyên lý bao hàm và loại trừ làm thay công việc này.
 
-## Số các hoán vị không điểm cố định
+## Số các hoán vị không điểm bất động
 
-::: theorem thm:inx-derange (Số các hoán vị không điểm cố định)
+::: theorem thm:inx-derange (Số các hoán vị không điểm bất động)
 Với mỗi $n \ge 1$,
 $$ D_n = n!\left(1 - \frac{1}{1!} + \frac{1}{2!} - \frac{1}{3!} + \dots + (-1)^n \frac{1}{n!}\right). $$
 :::
 
 ::: proof
-Gọi $U$ là tập tất cả $n!$ hoán vị, và gọi $A_i$ là tập các hoán vị có đối tượng $i$ ở đúng vị trí của nó. Một hoán vị là hoán vị không điểm cố định khi và chỉ khi nó không thuộc tập nào trong các tập $A_1, \dots, A_n$. Vậy theo @prop:inx-complement, $D_n = n! - |A_1 \cup \dots \cup A_n|$.
+Gọi $U$ là tập tất cả $n!$ hoán vị, và gọi $A_i$ là tập các hoán vị có đối tượng $i$ ở đúng vị trí của nó. Một hoán vị là hoán vị không điểm bất động khi và chỉ khi nó không thuộc tập nào trong các tập $A_1, \dots, A_n$. Vậy theo @prop:inx-complement, $D_n = n! - |A_1 \cup \dots \cup A_n|$.
 
 Lấy $k$ tập trong số đó, chẳng hạn cho các đối tượng $i_1, \dots, i_k$. Một hoán vị thuộc cả $k$ tập có $k$ đối tượng này ở đúng vị trí của chúng, và $n - k$ đối tượng còn lại theo thứ tự bất kỳ ở $n - k$ vị trí còn lại. Vậy giao có $(n - k)!$ phần tử, như nhau với mỗi cách chọn $k$ tập. Có $\binom{n}{k}$ cách chọn, nên
 $$ S_k = \binom{n}{k}(n - k)! = \frac{n!}{k!\,(n - k)!}\,(n - k)! = \frac{n!}{k!}. $$
@@ -36,12 +36,12 @@ Vậy 44 trong 120 lần rút không thất bại, như ta đã nói ở đầu 
 ::: example ex:inx-d4 (Bốn lá thư trong bốn phong bì)
 Một thư ký cho 4 lá thư vào 4 phong bì đã ghi địa chỉ một cách ngẫu nhiên. Có bao nhiêu cách để không lá thư nào vào đúng phong bì của nó?
 
-Theo @thm:inx-derange, $D_4 = 24 - 24 + 12 - 4 + 1 = 9$. Một danh sách xác nhận điều này. Các hoán vị không điểm cố định của 1 2 3 4 bắt đầu bằng 2 là 2 1 4 3, 2 3 4 1 và 2 4 1 3. Các hoán vị bắt đầu bằng 3 là 3 1 4 2, 3 4 1 2 và 3 4 2 1. Các hoán vị bắt đầu bằng 4 là 4 1 2 3, 4 3 1 2 và 4 3 2 1.
+Theo @thm:inx-derange, $D_4 = 24 - 24 + 12 - 4 + 1 = 9$. Một danh sách xác nhận điều này. Các hoán vị không điểm bất động của 1 2 3 4 bắt đầu bằng 2 là 2 1 4 3, 2 3 4 1 và 2 4 1 3. Các hoán vị bắt đầu bằng 3 là 3 1 4 2, 3 4 1 2 và 3 4 2 1. Các hoán vị bắt đầu bằng 4 là 4 1 2 3, 4 3 1 2 và 4 3 2 1.
 :::
 
 ## Một số ổn định dần
 
-Bảng cho $D_n$ và tỉ lệ $\frac{D_n}{n!}$ của các hoán vị là hoán vị không điểm cố định.
+Bảng cho $D_n$ và tỉ lệ $\frac{D_n}{n!}$ của các hoán vị là hoán vị không điểm bất động.
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ Tỉ lệ $\frac{D_n}{n!}$ của các hoán vị của $n$ đối tượng di ch
 
 ## Một số đối tượng ở đúng vị trí của chúng
 
-Có bao nhiêu lần rút thẻ Ông già Noel bí mật cho đúng một người tên của chính mình? Chọn người đó, có 5 cách. Khi đó 4 người còn lại đều phải không nhận tên của chính mình, đây là một hoán vị không điểm cố định của 4 đối tượng, có $D_4 = 9$ cách. Vậy có $5 \cdot 9 = 45$ lần rút như vậy. Cùng lập luận này chứng minh quy tắc tiếp theo.
+Có bao nhiêu lần rút thẻ Ông già Noel bí mật cho đúng một người tên của chính mình? Chọn người đó, có 5 cách. Khi đó 4 người còn lại đều phải không nhận tên của chính mình, đây là một hoán vị không điểm bất động của 4 đối tượng, có $D_4 = 9$ cách. Vậy có $5 \cdot 9 = 45$ lần rút như vậy. Cùng lập luận này chứng minh quy tắc tiếp theo.
 
 ::: proposition prop:inx-fixed (Đúng $k$ đối tượng ở đúng vị trí)
 Cho $0 \le k \le n$. Số hoán vị của $n$ đối tượng có đúng $k$ đối tượng ở đúng vị trí của chúng là $\binom{n}{k} D_{n-k}$, trong đó $D_0 = 1$.
@@ -74,7 +74,7 @@ Ben nói: “Mỗi người trong 5 người phải tránh một tấm thẻ, n�
 
 ::: check chk:inx-derange
 1. Dùng @thm:inx-derange để tìm $D_6$.
-2. Viết tất cả 6 hoán vị của 1 2 3, và đánh dấu các hoán vị không điểm cố định. Kiểm tra rằng $D_3 = 2$.
+2. Viết tất cả 6 hoán vị của 1 2 3, và đánh dấu các hoán vị không điểm bất động. Kiểm tra rằng $D_3 = 2$.
 3. Sáu học sinh đổi bài kiểm tra cho nhau một cách ngẫu nhiên để chấm. Có bao nhiêu cách để đúng một học sinh nhận được bài của chính mình?
 4. Tại sao $D_n$ gần với $\frac{n!}{e}$ khi $n$ lớn? Tính $\frac{6!}{e}$ và so sánh với $D_6$.
 :::

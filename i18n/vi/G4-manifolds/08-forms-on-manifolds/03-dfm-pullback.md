@@ -1,7 +1,7 @@
 ---
 title: Kéo lùi
 source: content/G4-manifolds/08-forms-on-manifolds/03-dfm-pullback.md
-source_hash: "0f63f94c"
+source_hash: "fbb3c5b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ (F^*\omega)_p(v_1, \dots, v_k) = \omega_{F(p)}\big( dF_p(v_1), \dots, dF_p(v_
 Với một hàm, $F^* f = f \circ F$.
 :::
 
+::: lean def:dfm-pullback
+:::
+
 Đây là phép kéo lùi các trường tensor @eq:tlie-pullback-tensor, áp dụng cho một trường tensor thay phiên. Đổi chỗ $v_i$ và $v_j$ thì đổi chỗ $dF_p(v_i)$ và $dF_p(v_j)$, nên $F^*\omega$ thay phiên. Chương 7 đã chỉ ra rằng nó trơn. Ánh xạ $F$ không cần là một vi phôi, cũng không cần đi giữa hai đa tạp cùng số chiều: các dạng kéo lùi được qua mọi ánh xạ trơn. Các trường vectơ thì không.
 
 Phép kéo lùi tuân theo các quy tắc sau, với $\alpha$, $\beta$ là các dạng và $f$ là một hàm trên $N$, và $G \colon N \to P$ trơn.
@@ -47,7 +50,7 @@ Thu hẹp của một dạng lên một đa tạp con là một phép kéo lùi.
 
 Trong ví dụ tọa độ cực, thừa số $r$ là định thức Jacobi của $F$. Điều này đúng với mọi dạng bậc cao nhất.
 
-::: proposition prop:dfm-top-pullback (Kéo lùi của một dạng bậc cao nhất)
+::: proposition prop:dfm-top-pullback (Kéo lùi của một dạng bậc cao nhất) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $F \colon M \to N$ là một ánh xạ trơn giữa các đa tạp $n$ chiều, với các bản đồ $(x^j)$ trên $M$ và $(y^i)$ trên $N$. Khi đó
 $$ F^*\big( g \, dy^1 \wedge \dots \wedge dy^n \big) = (g \circ F) \, \det\Big( \frac{\partial F^i}{\partial x^j} \Big) \, dx^1 \wedge \dots \wedge dx^n . $$ {#eq:dfm-top-pullback}
 :::

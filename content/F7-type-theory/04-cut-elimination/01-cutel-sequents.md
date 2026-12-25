@@ -12,6 +12,9 @@ The formulas are those of Chapter 3: the atoms $p$, $q$, $r$, ..., the formula $
 A **sequent** is a pair $\Gamma \Rightarrow C$ of a finite multiset $\Gamma$ of formulas, its *left side*, and a formula $C$, its *right side*. We read it as "the formulas of $\Gamma$ give $C$". We write $\Gamma, A$ for $\Gamma$ with one more copy of $A$, $\Gamma, \Delta$ for the union of two multisets with the copies added, and $\Rightarrow C$ for a sequent whose left side is empty.
 :::
 
+::: lean def:cutel-sequent
+:::
+
 A multiset is a set in which an element can occur more than once: the order of $p, q, p$ does not count, but the two copies of $p$ do. So $p, q, p \Rightarrow r$ and $q, p, p \Rightarrow r$ are the same sequent, and $p, q \Rightarrow r$ is another one.
 
 ::: definition def:cutel-lj (The calculus LJ)
@@ -21,6 +24,9 @@ $$ \dfrac{\Gamma \Rightarrow A \quad \Gamma \Rightarrow B}{\Gamma \Rightarrow A 
 $$ \dfrac{\Gamma \Rightarrow A}{\Gamma \Rightarrow A \vee B}\ \mathrm{R}{\vee}_1 \qquad \dfrac{\Gamma \Rightarrow B}{\Gamma \Rightarrow A \vee B}\ \mathrm{R}{\vee}_2 \qquad \dfrac{\Gamma, A \Rightarrow C \quad \Gamma, B \Rightarrow C}{\Gamma, A \vee B \Rightarrow C}\ \mathrm{L}{\vee} $$
 $$ \dfrac{\Gamma, A \Rightarrow B}{\Gamma \Rightarrow A \to B}\ \mathrm{R}{\to} \qquad \dfrac{\Gamma, A \to B \Rightarrow A \quad \Gamma, B \Rightarrow C}{\Gamma, A \to B \Rightarrow C}\ \mathrm{L}{\to} $$
 The sequents above the line are the *premises* and the one below is the *conclusion*. In a left rule, the formula $A \wedge B$, $A \vee B$ or $A \to B$ of the conclusion is the *principal formula*, and the rule *acts on* it; in a right rule, the right side of the conclusion is principal. The multiset $\Gamma$ is the *context*. A *derivation* is a finite tree of sequents in which each sequent and the sequents directly above it are an instance of a rule. It is a derivation of the sequent at its root, the *end sequent*. A sequent is *derivable in LJ* if it has a derivation.
+:::
+
+::: lean def:cutel-lj
 :::
 
 The right rules are the introductions of natural deduction, with the assumptions written on the left. The left rules do the work of the eliminations. The rule $\mathrm{L}{\wedge}$ says that whatever follows from $A$ and $B$ follows from $A \wedge B$, and $\mathrm{L}{\to}$ says that if $\Gamma$ gives $A$, then $A \to B$ may be replaced by $B$. The left premise of $\mathrm{L}{\to}$ keeps $A \to B$, and no other premise keeps its principal formula; @sec:cutel-g4ip shows why this matters for a search.
@@ -35,6 +41,9 @@ Read from the bottom up, it is a search. The sequent $p \wedge q \Rightarrow q \
 The *height* of a derivation is the number of rules on its longest branch, and its *size* is the number of its rules. An axiom $\mathrm{Ax}$ or $\mathrm{L}{\bot}$ by itself has height $1$ and size $1$.
 :::
 
+::: lean def:cutel-height
+:::
+
 The derivation above has height $3$ and size $4$. The proofs of this chapter go by induction on the height. Since a premise of a rule has a derivation of smaller height than its conclusion, this is the induction on derivations of F2 (@lem:pnd-induction-derivations) in another form.
 
 The axiom needs an atom, but $\Gamma, A \Rightarrow A$ with a compound $A$ is still derivable: the derivation takes $A$ apart on both sides.
@@ -47,13 +56,16 @@ For every multiset $\Gamma$ and formula $A$, the sequent $\Gamma, A \Rightarrow 
 Induction on $A$. If $A$ is an atom, use $\mathrm{Ax}$, and if $A = \bot$, use $\mathrm{L}{\bot}$. If $A = B \wedge C$, the induction hypothesis gives $\Gamma, C, B \Rightarrow B$ and $\Gamma, B, C \Rightarrow C$; $\mathrm{R}{\wedge}$ gives $\Gamma, B, C \Rightarrow B \wedge C$ and $\mathrm{L}{\wedge}$ gives $\Gamma, B \wedge C \Rightarrow B \wedge C$. If $A = B \vee C$, the hypothesis gives $\Gamma, B \Rightarrow B$ and $\Gamma, C \Rightarrow C$, and $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ and then $\mathrm{L}{\vee}$ give $\Gamma, B \vee C \Rightarrow B \vee C$. If $A = B \to C$, the hypothesis gives $\Gamma, B \to C, B \Rightarrow B$ and $\Gamma, B, C \Rightarrow C$, which are the premises of $\mathrm{L}{\to}$ with the conclusion $\Gamma, B \to C, B \Rightarrow C$, and $\mathrm{R}{\to}$ gives $\Gamma, B \to C \Rightarrow B \to C$.
 :::
 
+::: lean lem:cutel-identity
+:::
+
 The function `Id` of the package builds this derivation.
 
 ## A checker for derivations
 
 The package `examples/F7/seq` uses the formulas of `examples/F7/cuho`. A `Sequent` has a slice `Gamma` that it treats as a multiset and a formula `C`. A `Deriv` has its end sequent, the name of its last rule, the principal formula (the cut formula for the cut of @sec:cutel-structural) and the derivations of its premises.
 
-::: algorithm alg:cutel-lj (Check a derivation in LJ)
+::: algorithm alg:cutel-lj (Check a derivation in LJ) {lean="none: Lean checks derivations by their types, so a checker for raw derivation trees is not written"}
 Input: a derivation $d$. Output: nothing if every step of $d$ is an instance of a rule of LJ, and otherwise a step that is not, with the reason. The premises of a rule are checked before the rule, so the step that is reported has correct steps above it.
 
 1. Check the derivations of the premises of $d$; if one of them fails, return its failure.

@@ -1,7 +1,7 @@
 ---
 title: Giải đấu không có tập thống trị nhỏ
 source: content/D4-probabilistic-method/01-first-moment/01-fmm-opening.md
-source_hash: "1b16ed46"
+source_hash: "6a6dafee"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một [[tournament]] trên $n$ đấu thủ ghi lại kết quả của một cu
 
 ::: definition def:fmm-property-sk (Tính chất $S_k$)
 Cho $1 \le k < n$. Một giải đấu $T$ trên $n$ đấu thủ có tính chất $S_k$ nếu với mọi tập $K$ gồm $k$ đấu thủ, có một đấu thủ ngoài $K$ thắng mọi đấu thủ của $K$. Một giải đấu có tính chất $S_k$ là một **giải đấu k-nghịch lý**.
+:::
+
+::: lean def:fmm-property-sk
 :::
 
 Giải đấu xoay vòng trên ba đấu thủ, trong đó $0$ thắng $1$, $1$ thắng $2$ và $2$ thắng $0$, có tính chất $S_1$: mọi đấu thủ đều thua một trận. Tính chất $S_k$ kéo theo $S_j$ với mỗi $j < k$, vì ta có thể thêm đấu thủ vào một tập $j$ đấu thủ cho tới khi nó có $k$ người.
@@ -136,6 +139,9 @@ $$
 Ta có $\ln k \le k/e$, $\ln 2 < 0.694$, $2 - \ln 2 > 1.306$, và $k 2^{-k} \le 1/2$. Do đó $g(n_0) \le -0.570 k^2 + 0.694 k + 0.5 - \ln k!$. Phần bậc hai giảm với $k \ge 1$ và bằng $-0.392$ tại $k = 2$, nên $g(n_0) < 0$ với mọi $k \ge 2$. Khi đó $g(n) < 0$ với mọi $n \ge n_0$, và ta được @eq:fmm-tournament-bound.
 :::
 
+::: lean thm:fmm-erdos-tournament
+:::
+
 Vậy $n = O(k^2 2^k)$ đấu thủ là đủ cho tính chất $S_k$. @fig:fmm-union cho thấy cận này với $k = 2, 3, 4$.
 
 ::: figure fig:fmm-union {fig=d4-fmm-union width=0.95}
@@ -149,7 +155,7 @@ Với $k = 2$, cận này cần 21 đấu thủ, trong khi 7 đấu thủ là đ
 Với một số nguyên tố $p$ thỏa $p \equiv 3 \pmod 4$, số $-1$ không phải là số chính phương modulo $p$ (@exr:srg-minus-one). Vậy với $i \ne j$, đúng một trong hai số $j - i$ và $i - j$ là một số chính phương khác không. Giải đấu thặng dư bậc hai $Q_p$ trên các thặng dư modulo $p$ cho $i$ thắng $j$ khi $j - i$ là một số chính phương khác không. Giải đấu của @fig:fmm-opening là $Q_7$. Phép kiểm tra của @alg:fmm-property-sk cho thấy $Q_{11}$ không có $S_3$ còn $Q_{19}$ thì có.
 
 ::: remark rem:fmm-paley
-Graham và Spencer đã chứng minh rằng $Q_p$ có tính chất $S_k$ với mọi số nguyên tố $p \equiv 3 \pmod 4$ thỏa $p > k^2 4^{k-1}$ [@grahamspencer1971]. Chứng minh của họ dùng chặn Weil cho tổng đặc trưng, điều mà cuốn sách này không chứng minh. Cận tường minh $k^2 4^{k-1}$ này gấp $2^{k-3}$ lần cận $2k^2 2^k$ của @thm:fmm-erdos-tournament. Hai cận bằng nhau tại $k = 3$, và cận ngẫu nhiên nhỏ hơn với mọi $k \ge 4$.
+Graham và Spencer đã chứng minh rằng $Q_p$ có tính chất $S_k$ với mọi số nguyên tố $p \equiv 3 \pmod 4$ thỏa $p > k^2 4^{k-1}$ [@grahamspencer1971]. Chứng minh của họ dùng cận Weil cho tổng đặc trưng, điều mà cuốn sách này không chứng minh. Cận tường minh $k^2 4^{k-1}$ này gấp $2^{k-3}$ lần cận $2k^2 2^k$ của @thm:fmm-erdos-tournament. Hai cận bằng nhau tại $k = 3$, và cận ngẫu nhiên nhỏ hơn với mọi $k \ge 4$.
 :::
 
 ::: check chk:fmm-opening

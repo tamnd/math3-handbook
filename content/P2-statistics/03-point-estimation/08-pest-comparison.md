@@ -30,7 +30,7 @@ It has a direct meaning. $T_1$ with $n$ observations has about the same variance
 
 The classic case is the mean against the median for a law symmetric about $\theta$. Both estimate the centre $\theta$. The mean has the variance $\frac{\sigma^2}{n}$. The [[median|median]] needs a limit theorem. We use the convergence in distribution of P1 (@def:convergence-in-distribution).
 
-::: proposition prop:pest-median-efficiency (The median against the mean)
+::: proposition prop:pest-median-efficiency (The median against the mean) {lean="none: rests on prop:sdist-quantile-asymptotic"}
 Let $X_1, X_2, \dots$ be independent with the distribution function $F(x - \theta)$, where $F$ has a density $f$ that is continuous and positive at 0, and $F(0) = \frac12$. Let $\operatorname{Med}_n$ be the sample median for odd $n$. Then
 $$ \sqrt n (\operatorname{Med}_n - \theta) \to \mathcal{N}\Big( 0, \frac{1}{4 f(0)^2} \Big) \quad \text{in distribution.} $$
 If the law also has the variance $\sigma^2$, the relative efficiency of the median to the mean is $4 f(0)^2 \sigma^2$. It is $\frac2\pi \approx 0.64$ for the normal law and 2 for the Laplace law with the density $\frac{1}{2b} e^{-|x|/b}$.
@@ -58,7 +58,7 @@ The relative efficiency $4 f(0)^2 \sigma^2$ of the median to the mean for Studen
 
 ## Efficient or resistant
 
-The mean is the best unbiased estimator of a normal centre (@ex:pest-umvu-cases). It loses about a third of the information at the normal law, but it is resistant. One wild value can move the mean as far as it likes, but it moves the median at most to a neighbouring observation. When the tails are heavy, or a few values may be wrong, the median wins. The [[trimmed-mean|trimmed mean]] of Chapter 1 (@def:desc-trimmed-mean) lies between the two.
+The mean is the best unbiased estimator of a normal centre (@ex:pest-umvu-cases). The median loses about a third of the information at the normal law, but it is resistant. One wild value can move the mean as far as it likes, but it moves the median at most to a neighbouring observation. When the tails are heavy, or a few values may be wrong, the median wins. The [[trimmed-mean|trimmed mean]] of Chapter 1 (@def:desc-trimmed-mean) lies between the two.
 
 The choice depends on what we believe about the data, which is again the question of the model (@pit:pest-model-assumption). P7 studies estimators that stay efficient over a whole range of models.
 

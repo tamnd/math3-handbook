@@ -10,9 +10,12 @@ The geometric form of the Hahn-Banach theorem separates convex sets by hyperplan
 Let $C$ be a subset of a real vector space $X$. The set $C$ is **absorbing** if for each $x \in X$ there is a $t > 0$ with $x \in t C$. The set $C$ is **balanced** if $\lambda C \subseteq C$ for each real $\lambda$ with $|\lambda| \le 1$.
 :::
 
+::: lean def:hahn-absorbing
+:::
+
 An absorbing set contains $0$, by the case $x = 0$. Let $C$ be convex and absorbing. If $x \in t C$ and $s \ge t$, then $x/s = (t/s)(x/t) + (1 - t/s) \, 0$ is a convex combination of two points of $C$, so $x \in s C$. Hence the set of the $t > 0$ with $x \in t C$ is an interval that runs to $\infty$. A convex set with $0 \in C$ is balanced exactly when $C = -C$.
 
-In a normed space, each set $C$ that contains a ball $B(0, r)$ is absorbing, since $x \in t C$ for $t > \lVert x \rVert/r$. The unit ball of a norm is convex, absorbing and balanced. A triangle in $\mathbb{R}^2$ with $0$ inside is convex and absorbing, but not balanced. A segment through $0$ in $\mathbb{R}^2$ is convex and balanced, but not absorbing.
+In a normed space, each set $C$ that contains a ball $B(0, r)$ is absorbing, since $x \in t C$ for $t > \lVert x \rVert/r$. The unit ball of a norm is convex, absorbing and balanced. A triangle in $\mathbb{R}^2$ with $0$ inside is convex and absorbing, but not balanced. A segment with the midpoint $0$ in $\mathbb{R}^2$ is convex and balanced, but not absorbing.
 
 ## The Minkowski functional
 
@@ -20,6 +23,9 @@ In a normed space, each set $C$ that contains a ball $B(0, r)$ is absorbing, sin
 Let $C$ be a convex absorbing subset of a real vector space $X$. The **Minkowski functional** of $C$ is
 $$ p_C(x) = \inf \{ t > 0 : x \in t C \} . $$
 It is also called the gauge of $C$.
+:::
+
+::: lean def:hahn-gauge
 :::
 
 ::: proposition prop:hahn-gauge (Properties of the Minkowski functional)
@@ -40,6 +46,9 @@ since $C$ is convex. So $p_C(x + y) \le p_C(x) + p_C(y) + 2 \varepsilon$ for eac
 3. For $s > \lVert x \rVert/r$ the vector $x/s$ lies in $B(0, r) \subseteq C$, so $p_C(x) \le s$. Hence $p_C(x) \le \lVert x \rVert/r$. By part 1, $p_C(x) \le p_C(y) + p_C(x - y) \le p_C(y) + \lVert x - y \rVert/r$, and the same with $x$ and $y$ exchanged. Let $x \in C$. Since $C$ is open, $(1 + \varepsilon) x \in C$ for some $\varepsilon > 0$. Then $p_C(x) \le 1/(1 + \varepsilon) < 1$. With part 2, $C = \{ p_C < 1 \}$.
 4. If $C$ is balanced, then $-C = C$, so $p_C(-x) = p_C(x)$. With part 1, $p_C(t x) = |t| \, p_C(x)$ for all real $t$, and $p_C$ is a seminorm.
 5. For the open ball, $x \in t C$ exactly when $\lVert x \rVert < t$. For the closed ball, $x \in t C$ exactly when $\lVert x \rVert \le t$. In both cases the infimum of these $t > 0$ is $\lVert x \rVert$.
+:::
+
+::: lean prop:hahn-gauge
 :::
 
 Part 3 says that the boundary of an open convex $C$ is the level set $p_C = 1$. For a vector $x$ with $p_C(x) > 0$, the ray from $0$ through $x$ leaves $C$ at the point $x/p_C(x)$. So $p_C(x)$ is the length of $x$ in the unit of the ray from $0$ to the boundary.

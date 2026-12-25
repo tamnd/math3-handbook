@@ -1,0 +1,24 @@
+---
+title: A curve without an ambient space
+---
+
+What is left of an irreducible projective curve when we forget the space around it? The points are left. The closed sets are left: they are the finite sets and the whole curve. And on each open set the regular functions are left. The claim of this chapter is that this is enough.
+
+## The line, from two pages
+
+Let $U_0$ and $U_1$ be the affine pieces $x_0 \ne 0$ and $x_1 \ne 0$ of $\mathbb{P}^1$, with the coordinates $t = x_1/x_0$ and $s = x_0/x_1$. Every point of $\mathbb{P}^1$ is on a page, and a point with $t \ne 0$ is on both pages, with $s = 1/t$. A regular function on $\mathbb{P}^1$ is a pair of polynomials $f(t)$ and $g(s)$ that agree on the overlap, so $f(t) = g(1/t)$. The left side has no negative powers of $t$, and the right side has no positive ones. So both are the same constant. We proved this in Chapter 3 with the forms of $\mathbb{P}^1$ (@cor:mrat-constant). This time the two pages and the rule $s = 1/t$ were enough.
+
+::: example ex:vspc-origins (Two gluings of the line)
+Take two copies $X_1$ and $X_2$ of $\mathbb{A}^1$ with the coordinates $t$ and $s$. In both copies let the open set be the line without its origin.
+
+1. Glue by $s = 1/t$. A point $t \to 0$ on the first page is a point $s \to \infty$ on the second one. The two origins are far from each other, and the result is $\mathbb{P}^1$.
+2. Glue by $s = t$. Each point $t \ne 0$ is on both pages at the same place, and only the two origins $o_1$ and $o_2$ are different. This is the *line with two origins*.
+
+In the second space the regular functions do not separate $o_1$ from $o_2$. A function near $o_1$ is a quotient $a/b$ of polynomials with $b(0) \ne 0$. The same quotient is a function near $o_2$ with the same value.
+:::
+
+::: check chk:vspc-opening
+1. Glue two copies of $\mathbb{A}^1$ outside their origins by $s = 2/t$, for $\operatorname{char} k \ne 2$. Is the result isomorphic to $\mathbb{P}^1$?
+2. Which pairs of polynomials $f(t)$, $g(s)$ agree on the overlap for the line with two origins?
+3. Find a function that is regular at the points $t = 0$ and $s = 0$ of $\mathbb{P}^1$ and has different values there.
+:::

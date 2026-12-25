@@ -15,6 +15,9 @@ The **Vandermonde matrix** of the nodes $x_0, \dots, x_n$ is the $(n + 1) \times
 $$ V = \begin{pmatrix} 1 & x_0 & x_0^2 & \cdots & x_0^n \\ \vdots & \vdots & \vdots & & \vdots \\ 1 & x_n & x_n^2 & \cdots & x_n^n \end{pmatrix} , \qquad V \mathbf{a} = \mathbf{f} . $$ {#eq:itp-vandermonde}
 :::
 
+::: lean def:itp-vandermonde
+:::
+
 ::: proposition prop:itp-vandermonde-det (The Vandermonde determinant)
 $$ \det V = \prod_{0 \le i < j \le n} (x_j - x_i) . $$
 So $V$ is invertible exactly when the nodes are distinct, and then @eq:itp-problem has exactly one solution in $\mathcal{P}_n$.
@@ -22,6 +25,9 @@ So $V$ is invertible exactly when the nodes are distinct, and then @eq:itp-probl
 
 ::: proof
 By induction on $n$; for $n = 0$ both sides are $1$. Replace $x_n$ by a variable $t$ in the last row. Expansion along this row shows that $D(t) = \det V$ is a polynomial in $t$ of degree at most $n$, and its coefficient of $t^n$ is the Vandermonde determinant of $x_0, \dots, x_{n - 1}$. For $t = x_i$, $i < n$, two rows are equal, so $D(x_i) = 0$. Hence $D(t) = c \prod_{i < n} (t - x_i)$ with $c$ the coefficient of $t^n$, and the induction hypothesis gives $c = \prod_{0 \le i < j \le n - 1} (x_j - x_i)$. Put $t = x_n$.
+:::
+
+::: lean prop:itp-vandermonde-det
 :::
 
 ::: example ex:itp-four-points (A cubic from the Vandermonde system)

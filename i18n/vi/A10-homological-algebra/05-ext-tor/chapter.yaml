@@ -1,0 +1,9 @@
+title: "Ext, Tor và mở rộng"
+budget: 36
+concepts: [tor-functor, balanced-functor, ext-functor, equivalence-of-extensions, baer-sum, yoneda-extension, yoneda-product, global-dimension, graded-free-resolution, hilbert-syzygy-theorem, kunneth-complexes, universal-coefficients-complexes]
+figures: [a10-exto-opening, a10-exto-balance, a10-exto-classes, a10-exto-extension, a10-exto-baer, a10-exto-splice, a10-exto-koszul, a10-exto-homogenize, a10-exto-cubic, a10-exto-kunneth]
+sources: [weibel1994, weibel1999, baer1934, eilenbergmaclane1942, cartaneilenberg1956, yoneda1954, koszul1950, auslander1955, hilbert1890, eisenbud1995, kunneth1923, kunneth1924, maclane1963, shelah1974, andre2018, mathlib2026]
+source: content/A10-homological-algebra/05-ext-tor/chapter.yaml
+source_hash: "d2c93f9a"
+translator: agent
+reviewed_by: ""

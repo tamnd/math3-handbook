@@ -1,7 +1,7 @@
 ---
 title: Cây và phân tử
 source: content/D2-combinatorics/10-polya/06-pol-trees.md
-source_hash: "603f1553"
+source_hash: "ba4b0c03"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Pólya viết định lý của ông để đếm các hợp chất hóa học, 
 
 Đặt $Z(S_0) = 1$.
 
-::: theorem thm:pol-symmetric-cycle-index (Các nhóm đối xứng gộp lại)
+::: theorem thm:pol-symmetric-cycle-index (Các nhóm đối xứng gộp lại) {lean="none: needs `exp` of power series over polynomials and the cycle type count"}
 Trong các chuỗi lũy thừa theo $t$ với hệ số là các đa thức theo $p_1, p_2, \dots$,
 $$ \sum_{n \ge 0} Z(S_n) \, t^n = \exp \Bigl( \sum_{k \ge 1} \frac{p_k \, t^k}{k} \Bigr) . $$ {#eq:pol-symmetric-gf}
 :::
@@ -39,9 +39,9 @@ lại chính là @eq:smb-rooted-trees.
 
 ## Ankan và ancol
 
-Một ankan $\mathrm{C}_n \mathrm{H}_{2n+2}$ là một cây gồm $n$ nguyên tử cacbon, mỗi nguyên tử có nhiều nhất 4 láng giềng, như ở Chương 7. Bỏ đi một nguyên tử hiđro khỏi một ankan. Kết quả là một [gốc ankyl]{.idx} $\mathrm{C}_n \mathrm{H}_{2n+1}$, với một liên kết tự do tại một nguyên tử cacbon. Gắn một nhóm $\mathrm{OH}$ vào liên kết tự do, và kết quả là một [ancol]{.idx} $\mathrm{C}_n \mathrm{H}_{2n+1} \mathrm{OH}$. Vậy các ancol có $n$ nguyên tử cacbon chính là các gốc có $n$ nguyên tử cacbon.
+Một ankan $\mathrm{C}_n \mathrm{H}_{2n+2}$ là một cây gồm $n$ nguyên tử cacbon, mỗi nguyên tử có nhiều nhất 4 láng giềng, như ở Chương 7. Bỏ đi một nguyên tử hiđrô khỏi một ankan. Kết quả là một [gốc ankyl]{.idx} $\mathrm{C}_n \mathrm{H}_{2n+1}$, với một liên kết tự do tại một nguyên tử cacbon. Gắn một nhóm $\mathrm{OH}$ vào liên kết tự do, và kết quả là một [ancol]{.idx} $\mathrm{C}_n \mathrm{H}_{2n+1} \mathrm{OH}$. Vậy các ancol có $n$ nguyên tử cacbon chính là các gốc có $n$ nguyên tử cacbon.
 
-Một gốc là một cây có gốc: gốc của cây là nguyên tử cacbon có liên kết tự do. Gốc của cây có ba liên kết khác, và mỗi liên kết giữ một nguyên tử hiđro hoặc một gốc nhỏ hơn. Cho $\mathcal{R}$ là lớp các gốc cùng với một đối tượng cỡ 0, nguyên tử hiđro. Khi đó một gốc cỡ $n \ge 1$ là một gốc cây cùng một đa tập gồm đúng 3 đối tượng của $\mathcal{R}$ có tổng cỡ $n - 1$. Theo @eq:pol-mset-j với $j = 3$ và @eq:pol-s3-s4,
+Một gốc là một cây có gốc: gốc của cây là nguyên tử cacbon có liên kết tự do. Gốc của cây có ba liên kết khác, và mỗi liên kết giữ một nguyên tử hiđrô hoặc một gốc nhỏ hơn. Cho $\mathcal{R}$ là lớp các gốc cùng với một đối tượng cỡ 0, nguyên tử hiđrô. Khi đó một gốc cỡ $n \ge 1$ là một gốc cây cùng một đa tập gồm đúng 3 đối tượng của $\mathcal{R}$ có tổng cỡ $n - 1$. Theo @eq:pol-mset-j với $j = 3$ và @eq:pol-s3-s4,
 $$ R(x) = 1 + \frac{x}{6} \bigl( R(x)^3 + 3 R(x) R(x^2) + 2 R(x^3) \bigr) . $$ {#eq:pol-radicals}
 Hệ số của $x^n$ ở vế phải chỉ phụ thuộc vào $r_0, \dots, r_{n-1}$, nên phương trình tìm lần lượt từng $r_n$:
 $$ r_n = 1, 1, 1, 2, 4, 8, 17, 39, 89, 211, 507 \qquad (n = 0, \dots, 10) . $$
@@ -54,7 +54,7 @@ $$ a_n = 1, 1, 1, 2, 3, 5, 9, 18, 35, 75, 159, 355, 802 \qquad (n = 1, \dots, 13
 @fig:pol-alkanes vẽ các ankan có đến 6 nguyên tử cacbon.
 
 ::: figure fig:pol-alkanes {fig=d2-pol-alkanes width=1.0}
-Các cây cacbon của các ankan có từ 1 đến 6 nguyên tử cacbon, bỏ qua các nguyên tử hiđro. Các hàng chứa 1, 1, 1, 2, 3 và 5 cây. Mỗi nguyên tử cacbon có 4 láng giềng cacbon được tô màu: nguyên tử thứ nhất nằm trong neopentan, $\mathrm{C}_5 \mathrm{H}_{12}$, và nguyên tử thứ hai trong 2,2-đimetylbutan, $\mathrm{C}_6 \mathrm{H}_{14}$.
+Các cây cacbon của các ankan có từ 1 đến 6 nguyên tử cacbon, bỏ qua các nguyên tử hiđrô. Các hàng chứa 1, 1, 1, 2, 3 và 5 cây. Mỗi nguyên tử cacbon có 4 láng giềng cacbon được tô màu: nguyên tử thứ nhất nằm trong neopentan, $\mathrm{C}_5 \mathrm{H}_{12}$, và nguyên tử thứ hai trong 2,2-đimetylbutan, $\mathrm{C}_6 \mathrm{H}_{14}$.
 :::
 
 `Alkyl` và `Alkanes` trong `examples/D2/polya` tính các chuỗi này bằng @eq:pol-radicals và @eq:pol-alkanes, và các phép kiểm thử so sánh chúng với các dãy A000598 và A000602 của OEIS. A. Cayley đã đếm các ankan đến $n = 13$ năm 1875 bằng một phương pháp khác, dùng tâm của các cây [@cayley1875]. Các tổng của ông với $n = 12$ và $n = 13$ là 357 và 799, và các giá trị đúng 355 và 802 được tìm ra về sau [@rains1999]. G. Pólya đã rút ra các phương trình như @eq:pol-radicals và @eq:pol-alkanes năm 1937, như ứng dụng chính của định lý của ông [@polya1937].

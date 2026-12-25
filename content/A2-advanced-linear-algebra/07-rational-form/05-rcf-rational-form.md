@@ -4,7 +4,7 @@ title: The rational canonical form
 
 We now prove that the invariant factors decide similarity. The proof reads the module $V_A$ from the matrix $xI - A$. The space $F[x]^n$ of columns of $n$ polynomials is a module over $F[x]$, with a polynomial times a column computed entry by entry. It is a vector space over $F$ of infinite dimension, with the basis $x^k e_i$.
 
-::: lemma lem:rcf-presentation (A presentation of $V_A$)
+::: lemma lem:rcf-presentation (A presentation of $V_A$) {lean="none: Mathlib has the module over F[x] given by an operator, but not this presentation by the matrix x I minus A"}
 Let $A$ be $n \times n$ over $F$, and define $\varphi: F[x]^n \to F^n$ by
 $$ \varphi(f_1, \dots, f_n) = f_1(A) e_1 + \dots + f_n(A) e_n . $$
 Then $\varphi$ is linear and onto, $\varphi(x f) = A \varphi(f)$, and the kernel of $\varphi$ is $(xI - A) F[x]^n$, the set of the columns $(xI - A) g$ with $g$ in $F[x]^n$. So $V_A$ is isomorphic, as a module, to the quotient $F[x]^n / (xI - A) F[x]^n$.
@@ -25,7 +25,7 @@ A matrix is in **rational canonical form** if it is $C(d_1) \oplus C(d_2) \oplus
 ::: lean def:rcf-rational-form
 :::
 
-::: theorem thm:rcf-rational-form (The rational canonical form)
+::: theorem thm:rcf-rational-form (The rational canonical form) {lean="none: Mathlib has the structure theorem for finitely generated torsion modules over a principal ideal domain, but not the invariant factors of a matrix or the rational canonical form"}
 Let $A$ be $n \times n$ over $F$, with invariant factors $d_1 \mid \dots \mid d_s$. Then $A$ is similar to $C(d_1) \oplus \dots \oplus C(d_s)$, and to no other matrix in rational canonical form. Moreover $m_A = d_s$ and $\chi_A = d_1 \cdots d_s$.
 :::
 
@@ -43,7 +43,7 @@ The product formula is @eq:rcf-product. The minimal polynomial of a block diagon
 
 So the invariant factors are a complete list of invariants for similarity, and the rational canonical form is one chosen matrix in each similarity class.
 
-::: theorem thm:rcf-similarity (The similarity test)
+::: theorem thm:rcf-similarity (The similarity test) {lean="none: Mathlib has no invariant factors of a matrix and no rational canonical form"}
 For $n \times n$ matrices $A$ and $B$ over $F$, these are equivalent:
 
 1. $A$ and $B$ are similar;
@@ -56,7 +56,7 @@ For $n \times n$ matrices $A$ and $B$ over $F$, these are equivalent:
 1 gives 2 by @prop:rcf-similar-same. 2 gives 3 by the uniqueness of the Smith form, and 3 gives 4 by the definition. If 4 holds, $A$ and $B$ are similar to the same matrix, so to each other (A1, @prop:similar-equivalence).
 :::
 
-::: corollary cor:rcf-cyclic-test (Cyclic operators)
+::: corollary cor:rcf-cyclic-test (Cyclic operators) {lean="none: Mathlib has no invariant factors of an operator, and the proof needs the rational canonical form"}
 An operator $T$ is cyclic exactly when $m_T = \chi_T$, that is, when $T$ has one invariant factor.
 :::
 

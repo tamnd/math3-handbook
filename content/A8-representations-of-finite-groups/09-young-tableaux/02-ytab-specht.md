@@ -16,6 +16,9 @@ $$ e_t = \kappa_t\{t\} = \sum_{q \in C_t} \varepsilon(q)\, \{qt\} $$
 of $M^\lambda$.
 :::
 
+::: lean def:ytab-polytabloid
+:::
+
 The tabloids $\{qt\}$ in this sum are distinct. Indeed, $\{qt\} = \{q't\}$ means $q^{-1}q' \in R_t$, and $q^{-1}q' \in C_t$, so $q = q'$ since $R_t \cap C_t = 1$. So $e_t \ne 0$, and the coefficient of $\{t\}$ in $e_t$ is $1$. @fig:ytab-polytabloid shows the case $t = 12|3$. Its columns are $\{1, 3\}$ and $\{2\}$, so $C_t = \{1, (1\ 3)\}$ and
 $$ e_{12|3} = \{12|3\} - \{23|1\} , $$
 where $\{ab|c\}$ is the tabloid with the rows $\{a, b\}$ and $\{c\}$.
@@ -24,7 +27,7 @@ where $\{ab|c\}$ is the tabloid with the rows $\{a, b\}$ and $\{c\}$.
 The tableau $t = 12|3$ of shape $(2, 1)$, its column group $C_t = \{1, (1\ 3)\}$, and its polytabloid $e_t$ as a signed sum of two tabloids. The transposition $(1\ 3)$ swaps the numbers of the first column and gives the tabloid with the sign $-1$.
 :::
 
-::: lemma lem:ytab-polytabloid-action (The action on polytabloids)
+::: lemma lem:ytab-polytabloid-action (The action on polytabloids) {lean="none: the proof is long and is left to a later pass"}
 Let $t$ be a Young tableau and $\sigma \in S_n$.
 
 1. $\sigma e_t = e_{\sigma t}$.
@@ -40,6 +43,9 @@ Let $t$ be a Young tableau and $\sigma \in S_n$.
 
 ::: definition def:ytab-specht (Specht module)
 The **Specht module** $S^\lambda$ is the subspace of $M^\lambda$ spanned by the polytabloids $e_t$ of all Young tableaux $t$ of shape $\lambda$.
+:::
+
+::: lean def:ytab-specht
 :::
 
 By part 1 of @lem:ytab-polytabloid-action, $S^\lambda$ is a submodule of $M^\lambda$. Since $S_n$ is transitive on the tableaux of shape $\lambda$, any one polytabloid generates it: $S^\lambda$ is spanned by the $\sigma e_t = e_{\sigma t}$ for a fixed $t$. So $S^\lambda$ is a cyclic module. Each $e_t$ has integer coordinates in the basis of tabloids.

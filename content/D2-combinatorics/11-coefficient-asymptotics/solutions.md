@@ -81,7 +81,7 @@ title: Solutions
 
 ::: solution exr:acf-no-short-cycles
 1. By the exponential formula of Chapter 8, a permutation is a set of cycles, and the cycles of length $k \ge 3$ have the series $\sum_{k \ge 3} z^k/k = -\log(1 - z) - z - z^2/2$. Its exponential is $e^{-z - z^2/2}/(1 - z)$.
-2. The function is analytic except at $z = 1$, where $(1 - z)A(z) \to e^{-3/2}$. So $a_n/n! = e^{-3/2} + O(r^{-n})$ for every $r$, and $a_n = n! e^{-3/2} + O(n!/r^n)$, which is less than $\tfrac12$ away for large $n$. The counts are $1, 0, 0, 2, 6, 24, 160, 1140, \dots$, and $a_{10}/10! \approx 0.223175$, against $e^{-3/2} \approx 0.223130$.
+2. The function is analytic except at $z = 1$, where $(1 - z)A(z) \to e^{-3/2}$. So @thm:acf-meromorphic gives $a_n/n! = e^{-3/2} + O(r^{-n})$ for every $r > 1$, and $a_n \sim n! \, e^{-3/2}$. The answer to the question is no. The error of $a_n$ is only $O(n!/r^n)$, and this bound does not tend to $0$, since $n!$ grows faster than $r^n$. The counts are $1, 0, 0, 2, 6, 24, 160, 1140, \dots$. For $n = 5$ we have $a_5 = 24$, but $5! \, e^{-3/2} \approx 26.8$. For $n = 10$ we have $a_{10} = 809856$, but $10! \, e^{-3/2} \approx 809694.7$. Only the ratio is close: $a_{10}/10! \approx 0.223175$, against $e^{-3/2} \approx 0.223130$. For the derangements the coefficients of $e^{-z}$ are $\pm 1/k!$, and this makes the error small. The coefficients of $e^{-z - z^2/2}$ do not fall as fast.
 3. The series is $e^{-H_m(z)}/(1 - z)$ with $H_m(z) = \sum_{k \le m} z^k/k$, and $a_n/n! \to e^{-H_m}$ with $H_m = 1 + \frac12 + \dots + \frac1m$.
 :::
 

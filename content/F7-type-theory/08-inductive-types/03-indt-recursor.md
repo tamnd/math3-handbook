@@ -13,6 +13,9 @@ Its step for $c_j$, with $\vec{f}$ for the cases $f_1, \dots, f_n$, is
 $$ T.\mathrm{rec}\,\vec{f}\,(c_j\,\vec{a}) \to f_j\,\vec{a}\,h_{l_1} \cdots h_{l_q}, \qquad h_l = \lambda \vec{y}.\,T.\mathrm{rec}\,\vec{f}\,(a_l\,\vec{y}). $$
 :::
 
+::: lean def:indt-recursor
+:::
+
 These steps are the ι-rules of $T$, and together they make up **ι-reduction**, the computation of the eliminator. For $r = 0$ the term $h_l$ is $T.\mathrm{rec}\,\vec{f}\,a_l$. In System T, $R_A\,a\,g\,n$ is `Nat.rec (motive := fun _ => A) a g n`, and its two steps of @def:indt-system-t are the ι-rules of `Nat`. For `Nat` with any motive, the definition gives @def:typ-recursor of F4, and the ι-rules give the two equations of @thm:typ-nat-rec. @fig:indt-recursor draws the recipe.
 
 ::: figure fig:indt-recursor {fig=f7-indt-recursor width=1.0}
@@ -64,6 +67,9 @@ Let the left side $T.\mathrm{rec}\,\vec{f}\,(c_j\,\vec{a})$ have a type, with th
 On the right, $f_j : M_{c_j}$ applied to $a_1, \dots, a_m$ has the type $H_{l_1} \to \cdots \to H_{l_q} \to \mathrm{motive}\,(c_j\,\vec{a})$, with the given $\vec{a}$ substituted in each $H_l$; this is allowed since the hypotheses come after all the arguments in $M_{c_j}$. It is left to show $h_l : H_l$. Let $A_l = (\vec{y} : \vec{B}) \to T\,\vec{p}$. Under the binders $\vec{y} : \vec{B}$, the term $a_l\,\vec{y}$ has the type $T\,\vec{p}$, so $T.\mathrm{rec}\,\vec{f}\,(a_l\,\vec{y}) : \mathrm{motive}\,(a_l\,\vec{y})$, and abstraction over $\vec{y}$ gives $h_l : H_l$. So the right side has the type $\mathrm{motive}\,(c_j\,\vec{a})$.
 :::
 
+::: lean thm:indt-recursor-type
+:::
+
 The hypothesis $H_l$ is the type of the recursive call $h_l$, and the step needs no more, so the motive may be any family, and one recursor serves for functions and for proofs.
 
 ## Steps on values
@@ -74,7 +80,7 @@ The hypothesis $H_l$ is the type of the recursive call $h_l$, and the step needs
 An ι-step on a list. The recursor at `List.cons 1 [2]` becomes the case `f` applied to the head, the tail and the recursor on the tail. The `cons` at the root, in orange, is consumed, and the tail, in blue, appears twice: once as an argument of `f` and once under the recursor.
 :::
 
-::: proposition prop:indt-iota (One ι-step for each constructor)
+::: proposition prop:indt-iota (One ι-step for each constructor) {lean="none: the iota steps on the syntax of terms are not defined in Lean, where the recursor is a function"}
 Let the recursive arguments of the constructors of $T$ have the form $T\,\vec{p}$, with $r = 0$. Let $v$ be a closed term built from constructors, and let $|v|$ be the number of occurrences of constructors of $T$ in $v$. Let $\vec{f}$ be variables. Then each sequence of ι-steps from $T.\mathrm{rec}\,\vec{f}\,v$ is finite, and each maximal one has $|v|$ steps and ends in a term with no recursor.
 :::
 
@@ -99,6 +105,9 @@ Part 1 is @def:indt-recursor read with $\mathrm{motive}\,t$ a proposition: $M_c$
 For part 2, prove $g\,t = T.\mathrm{rec}\,\vec{f}\,t$ by part 1, with the motive `fun t => g t = T.rec f⃗ t`. At $c_j\,\vec{a}$ the hypotheses give $g\,(a_l\,\vec{y}) = T.\mathrm{rec}\,\vec{f}\,(a_l\,\vec{y})$ for all $\vec{y}$, so $\lambda \vec{y}.\,g\,(a_l\,\vec{y}) = h_l$ by function extensionality, which is not needed when $r = 0$. Then
 $$ g\,(c_j\,\vec{a}) = f_j\,\vec{a}\,(\lambda \vec{y}.\,g\,(a_l\,\vec{y}))_l = f_j\,\vec{a}\,(h_l)_l = T.\mathrm{rec}\,\vec{f}\,(c_j\,\vec{a}), $$
 by the equation for $g$ and by the ι-rule.
+:::
+
+::: lean prop:indt-induction
 :::
 
 For `Nat`, part 2 is the uniqueness in @thm:typ-nat-rec. In Lean, a proof by induction on lists is `List.rec` with a motive in `Prop`, and an ι-step is a definitional equality that `rfl` proves:

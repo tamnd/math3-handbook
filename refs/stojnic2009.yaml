@@ -1,0 +1,9 @@
+key: stojnic2009
+type: article
+authors: [Mihailo Stojnic]
+title: "Various thresholds for ℓ1-optimization in compressed sensing"
+journal: "arXiv preprint 0907.3666"
+year: 2009
+url: https://arxiv.org/abs/0907.3666
+open: true
+note: "Bounds the number of Gaussian measurements for sparse vectors with Gordon's escape theorem and a dual vector."

@@ -1,7 +1,7 @@
 ---
 title: So sánh các ước lượng
 source: content/P2-statistics/03-point-estimation/08-pest-comparison.md
-source_hash: "aded3b27"
+source_hash: "490440b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Có ba lối thoát, và mỗi lối dẫn tới một phần của thống kê.
 2. So sánh các trường hợp xấu nhất. Một ước lượng là minimax khi sai số bình phương trung bình lớn nhất của nó trên $\Theta$ nhỏ nhất có thể. Ước lượng thứ ba của phần mở đầu, $\frac{X + \sqrt n / 2}{n + \sqrt n}$, có sai số hằng $\frac{1}{4(\sqrt n + 1)^2} \approx 0.0144$ với $n = 10$, dưới sai số lớn nhất $\frac{1}{4n} = 0.025$ của $\frac Xn$. Thực ra nó là minimax, và P7 cho các công cụ để chứng minh.
 3. So sánh các giá trị trung bình. Gán cho mỗi $\theta$ một trọng số và cực tiểu hóa trung bình có trọng số của $\operatorname{MSE}(\theta)$. Điều này dẫn tới các ước lượng Bayes, mà Chương 7 gặp với các phân phối tiên nghiệm liên hợp, và P7 xét tổng quát.
 
-Cũng có một phép so sánh yếu hơn không cần lựa chọn nào. Một ước lượng $T$ là không chấp nhận được khi một ước lượng khác $T'$ có $\operatorname{MSE}_{T'}(\theta) \le \operatorname{MSE}_T(\theta)$ với mọi $\theta$, với bất đẳng thức chặt tại một $\theta$ nào đó. Không có lý do gì để dùng một ước lượng không chấp nhận được. Theo @prop:pest-s2-mse, $S_n^2$ không chấp nhận được cho một phương sai chuẩn dưới sai số bình phương trung bình, vì $\hat\sigma_n^2$ tốt hơn tại mọi $\sigma^2$.
+Cũng có một phép so sánh yếu hơn không cần lựa chọn nào. Một ước lượng $T$ là không chấp nhận được khi một ước lượng khác $T'$ có $\operatorname{MSE}_{T'}(\theta) \le \operatorname{MSE}_T(\theta)$ với mọi $\theta$, với bất đẳng thức ngặt tại một $\theta$ nào đó. Không có lý do gì để dùng một ước lượng không chấp nhận được. Theo @prop:pest-s2-mse, $S_n^2$ không chấp nhận được cho một phương sai chuẩn dưới sai số bình phương trung bình, vì $\hat\sigma_n^2$ tốt hơn tại mọi $\sigma^2$.
 
 ## Hiệu quả tương đối
 
@@ -34,7 +34,7 @@ Nó có một ý nghĩa trực tiếp. $T_1$ với $n$ quan sát có phương sa
 
 Trường hợp kinh điển là trung bình so với trung vị cho một phân phối đối xứng quanh $\theta$. Cả hai đều ước lượng tâm $\theta$. Trung bình có phương sai $\frac{\sigma^2}{n}$. [[median|Trung vị]] cần một định lý giới hạn. Ta dùng sự hội tụ theo phân phối của P1 (@def:convergence-in-distribution).
 
-::: proposition prop:pest-median-efficiency (Trung vị so với trung bình)
+::: proposition prop:pest-median-efficiency (Trung vị so với trung bình) {lean="none: rests on prop:sdist-quantile-asymptotic"}
 Cho $X_1, X_2, \dots$ độc lập với hàm phân phối $F(x - \theta)$, trong đó $F$ có một hàm mật độ $f$ liên tục và dương tại 0, và $F(0) = \frac12$. Cho $\operatorname{Med}_n$ là trung vị mẫu với $n$ lẻ. Khi đó
 $$ \sqrt n (\operatorname{Med}_n - \theta) \to \mathcal{N}\Big( 0, \frac{1}{4 f(0)^2} \Big) \quad \text{theo phân phối.} $$
 Nếu phân phối còn có phương sai $\sigma^2$ thì hiệu quả tương đối của trung vị so với trung bình là $4 f(0)^2 \sigma^2$. Nó bằng $\frac2\pi \approx 0.64$ với phân phối chuẩn và 2 với phân phối Laplace có hàm mật độ $\frac{1}{2b} e^{-|x|/b}$.
@@ -62,7 +62,7 @@ Hiệu quả tương đối $4 f(0)^2 \sigma^2$ của trung vị so với trung 
 
 ## Hiệu quả hay bền vững
 
-Trung bình là ước lượng không chệch tốt nhất của tâm một phân phối chuẩn (@ex:pest-umvu-cases). Nó mất khoảng một phần ba thông tin với phân phối chuẩn, nhưng nó bền vững. Một giá trị bất thường có thể đẩy trung bình đi xa tùy ý, nhưng nó chỉ đẩy trung vị tới nhiều nhất một quan sát kế bên. Khi đuôi nặng, hoặc một vài giá trị có thể sai, trung vị thắng. [[trimmed-mean|Trung bình cắt tỉa]] của Chương 1 (@def:desc-trimmed-mean) nằm giữa hai ước lượng này.
+Trung bình là ước lượng không chệch tốt nhất của tâm một phân phối chuẩn (@ex:pest-umvu-cases). Trung vị mất khoảng một phần ba thông tin với phân phối chuẩn, nhưng nó bền vững. Một giá trị bất thường có thể đẩy trung bình đi xa tùy ý, nhưng nó chỉ đẩy trung vị tới nhiều nhất một quan sát kế bên. Khi đuôi nặng, hoặc một vài giá trị có thể sai, trung vị thắng. [[trimmed-mean|Trung bình cắt tỉa]] của Chương 1 (@def:desc-trimmed-mean) nằm giữa hai ước lượng này.
 
 Lựa chọn phụ thuộc vào điều ta tin về dữ liệu, và đó lại là câu hỏi về mô hình (@pit:pest-model-assumption). P7 nghiên cứu những ước lượng giữ hiệu quả trên cả một dải mô hình.
 

@@ -1,0 +1,11 @@
+key: auslander1955
+type: article
+authors: [Maurice Auslander]
+title: "On the dimension of modules and algebras (III): Global dimension"
+journal: Nagoya Mathematical Journal
+volume: 9
+year: 1955
+pages: 67-77
+doi: 10.1017/S0027763000023291
+open: false
+note: Proves that the global dimension of a ring is the supremum of the projective dimensions of its cyclic modules.

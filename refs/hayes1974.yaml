@@ -1,0 +1,11 @@
+key: hayes1974
+type: article
+authors: [David R. Hayes]
+title: Explicit class field theory for rational function fields
+journal: Transactions of the American Mathematical Society
+volume: 189
+year: 1974
+pages: 77-91
+doi: 10.1090/S0002-9947-1974-0330106-6
+open: false
+note: Describes all abelian extensions of F_q(t) with the action of Carlitz.

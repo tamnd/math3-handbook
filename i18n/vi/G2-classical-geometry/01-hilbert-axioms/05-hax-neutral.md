@@ -1,7 +1,7 @@
 ---
 title: Hình học trung tính
 source: content/G2-classical-geometry/01-hilbert-axioms/05-hax-neutral.md
-source_hash: "64ac4591"
+source_hash: "3be26b26"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ reviewed_by: ""
 **Tiên đề Archimedes** phát biểu: với mỗi hai đoạn thẳng $AB$ và $CD$, có một số tự nhiên $n$ có tính chất sau. Đặt liên tiếp $n$ đoạn thẳng bằng $CD$ nối tiếp nhau trên tia từ $A$ qua $B$; khi đó đầu mút cuối cùng nằm xa hơn $B$.
 :::
 
+::: lean def:hax-archimedes
+:::
+
 Với các góc, ta cố định một số đo bằng độ. Một số đo độ trên một mặt phẳng Hilbert cho mỗi góc một số thực trong $(0, 180)$ sao cho:
 
 - các góc bằng nhau có cùng số đo;
@@ -27,7 +30,7 @@ Ta viết số đo của một góc bằng cùng tên với góc. Mặt phẳng 
 
 ## Định lý Saccheri-Legendre
 
-::: lemma lem:hax-legendre-halving (Chia đôi một góc của tam giác)
+::: lemma lem:hax-legendre-halving (Chia đôi một góc của tam giác) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mỗi tam giác $ABC$, có một tam giác có cùng tổng các góc, và có một góc nhiều nhất bằng một nửa góc tại $A$.
 :::
 
@@ -37,7 +40,7 @@ Cho $M$ là trung điểm của $BC$, và cho $E$ là điểm với $M$ nằm gi
 Bây giờ so sánh các góc của tam giác $AEC$ với các góc của $ABC$. Góc tại $A$ của nó là $\angle CAM$, và góc tại $E$ của nó bằng $\angle BAM$; hai góc này có tổng bằng góc $A$ của $ABC$. Góc tại $C$ của nó là $\angle ACM + \angle MCE$, vì $M$ nằm trong miền trong của $\angle ACE$, và góc này bằng $C + B$. Vậy $AEC$ có cùng tổng các góc với $ABC$. Trong hai phần $\angle CAM$ và $\angle BAM$ của góc $A$, có một phần nhiều nhất bằng một nửa góc đó.
 :::
 
-::: theorem thm:hax-saccheri-legendre (Định lý Saccheri-Legendre)
+::: theorem thm:hax-saccheri-legendre (Định lý Saccheri-Legendre) {lean="none: phát biểu dùng một số đo độ, mà thư viện này chưa định nghĩa"}
 Trong một mặt phẳng Hilbert có một số đo độ, tổng các góc của mỗi tam giác nhiều nhất là $180$.
 :::
 
@@ -53,6 +56,9 @@ Giả sử một tam giác có tổng các góc $180 + \varepsilon$ với $\vare
 Một **tứ giác Saccheri** $ABCD$ được tạo bởi bốn điểm sao cho $\angle DAB$ và $\angle ABC$ là các góc vuông, $AD \cong BC$, và $C$ và $D$ ở cùng phía đối với đường thẳng $AB$. Đoạn thẳng $AB$ là đáy của nó, $CD$ là cạnh trên của nó, và các góc tại $C$ và $D$ là các góc trên của nó.
 :::
 
+::: lean def:hax-saccheri
+:::
+
 Girolamo Saccheri nghiên cứu các hình này năm 1733 [@saccheri1733]. Các góc trên bằng nhau (@exr:hax-summit-angles). Saccheri đặt tên cho ba giả thuyết: các góc trên là vuông, tù hoặc nhọn. @fig:hax-saccheri cho thấy ba trường hợp. Trong hình học trung tính, trường hợp tù không thể xảy ra (@exr:hax-summit-obtuse), và hai trường hợp còn lại dẫn đến mặt phẳng của Euclid và mặt phẳng hyperbolic.
 
 ::: figure fig:hax-saccheri {fig=g2-hax-saccheri width=1}
@@ -63,7 +69,7 @@ Các tứ giác Saccheri. (a) Trong mặt phẳng, một hình chữ nhật: cá
 
 Hai tam giác đồng dạng khi ba cặp góc của chúng bằng nhau. Một hình chữ nhật là một tứ giác có bốn góc vuông. Định lý tiếp theo dùng một sự kiện của hình học trung tính mà ta không chứng minh: nếu một tam giác có tổng các góc $180$, thì mọi tam giác đều có tổng các góc $180$ [@hartshorne2000, Chapter 7].
 
-::: theorem thm:hax-parallel-equivalents (Các phát biểu tương đương với tiên đề Playfair)
+::: theorem thm:hax-parallel-equivalents (Các phát biểu tương đương với tiên đề Playfair) {lean="none: phát biểu dùng một số đo độ, mà thư viện này chưa định nghĩa"}
 Trong một mặt phẳng Hilbert có một số đo độ, các phát biểu sau là tương đương.
 
 1. Tiên đề Playfair đúng.

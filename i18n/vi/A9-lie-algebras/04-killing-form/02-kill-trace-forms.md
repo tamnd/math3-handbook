@@ -1,7 +1,7 @@
 ---
 title: "Dạng vết và tính bất biến"
 source: content/A9-lie-algebras/04-killing-form/02-kill-trace-forms.md
-source_hash: "a0d9b139"
+source_hash: "5886404f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $V$ là một môđun trên một đại số Lie $L$. Khi đó **dạng v�
 $$ \beta_V(x, y) = \operatorname{tr}(x_V y_V) . $$
 :::
 
+::: lean def:kill-trace-form
+:::
+
 Nó đối xứng, vì $\operatorname{tr}(ab) = \operatorname{tr}(ba)$. Với một đại số các ma trận $L \subseteq \mathfrak{gl}_n$ và môđun tự nhiên $k^n$, nó là $\operatorname{tr}(xy)$.
 
 ::: definition def:kill-killing-form (Dạng Killing)
@@ -23,11 +26,17 @@ $$ \kappa(x, y) = \operatorname{tr}(\operatorname{ad} x \operatorname{ad} y) \qq
 Ta viết $\kappa_L$ khi có nhiều hơn một đại số Lie.
 :::
 
+::: lean def:kill-killing-form
+:::
+
 ## Tính bất biến
 
 ::: definition def:kill-invariant (Dạng song tuyến bất biến)
 Một dạng song tuyến tính $(\ ,\ )$ trên một đại số Lie $L$ là một **dạng song tuyến bất biến** khi
 $$ ([x, y], z) = (x, [y, z]) \qquad \text{với mọi } x, y, z \in L . $$
+:::
+
+::: lean def:kill-invariant
 :::
 
 Viết $[x, y] = -[y, x]$ ở vế trái. Khi đó quy tắc trở thành
@@ -42,6 +51,9 @@ Với mọi môđun $V$ trên $L$, dạng vết $\beta_V$ là một dạng song 
 Viết $a = x_V$, $b = y_V$ và $c = z_V$. Vì $\rho$ là một đồng cấu, $[x, y]_V = ab - ba$ và $[y, z]_V = bc - cb$. Vậy
 $$ \beta_V([x, y], z) = \operatorname{tr}(abc) - \operatorname{tr}(bac), \qquad \beta_V(x, [y, z]) = \operatorname{tr}(abc) - \operatorname{tr}(acb) . $$
 Chuyển thừa số $b$ từ đầu của $bac$ xuống cuối: $\operatorname{tr}(bac) = \operatorname{tr}(acb)$. Vậy hai vế bằng nhau. Tính đối xứng đã được chỉ ra ở trên.
+:::
+
+::: lean prop:kill-invariant
 :::
 
 Tính bất biến tìm ra các giá trị của $\kappa$ mà không cần vết. Trên $\mathfrak{sl}_2$ trong đặc số $0$, @eq:kill-skew với $y = h$ cho $4\kappa(e, e) = 0$. Ngoài ra $\kappa(h, h) = \kappa([e, f], h) = \kappa(e, [f, h]) = 2\kappa(e, f)$. @exr:kill-invariant tìm mọi dạng bất biến trên $\mathfrak{sl}_2$ theo cách này.
@@ -60,6 +72,9 @@ Cho $(\ ,\ )$ là một dạng song tuyến bất biến và đối xứng trên
 Cho $x \in I^{\perp}$, $y \in L$ và $u \in I$. Khi đó $([x, y], u) = (x, [y, u]) = 0$, vì $[y, u] \in I$. Vậy $[x, y] \in I^{\perp}$. Với $I = L$ đây là khẳng định về căn.
 :::
 
+::: lean prop:kill-perp-ideal
+:::
+
 Một iđêan có thể cắt không gian trực giao của nó: với $\kappa$ trên $\mathfrak{b}_2$, iđêan $I = \operatorname{rad} \kappa$ có $I^{\perp} = \mathfrak{b}_2$. @fig:kill-perp cho thấy một iđêan của $\mathfrak{gl}_2$ không cắt không gian trực giao của nó.
 
 ::: figure fig:kill-perp {fig=a9-kill-perp width=0.5}
@@ -74,6 +89,9 @@ Cho $I$ là một iđêan của $L$. Khi đó $\kappa_I(x, y) = \kappa_L(x, y)$ 
 
 ::: proof
 Lấy một cơ sở của $I$ và mở rộng nó thành một cơ sở của $L$. Với $x, y \in I$, ánh xạ $\varphi = \operatorname{ad}_L x \operatorname{ad}_L y$ đưa $L$ vào $I$, vì $[x, L] \subseteq I$. Vậy ma trận của $\varphi$ có các hàng bằng không bên dưới các hàng của $I$, và vết của nó là vết của thu hẹp $\varphi|_I$. Thu hẹp ấy là $\operatorname{ad}_I x \operatorname{ad}_I y$, có vết là $\kappa_I(x, y)$.
+:::
+
+::: lean prop:kill-ideal-restriction
 :::
 
 ::: pitfall

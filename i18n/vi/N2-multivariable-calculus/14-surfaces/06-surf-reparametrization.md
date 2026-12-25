@@ -1,7 +1,7 @@
 ---
 title: Tính độc lập với phép tham số hóa
 source: content/N2-multivariable-calculus/14-surfaces/06-surf-reparametrization.md
-source_hash: "7f4d20d1"
+source_hash: "42f9c663"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \tilde{\mathbf{r}}_s = u_s \, \mathbf{r}_u + v_s \, \mathbf{r}_v , \qquad \ti
 Tích có hướng tuyến tính theo mỗi thừa số (@prop:cross-rules), nên
 $$ \tilde{\mathbf{r}}_s \times \tilde{\mathbf{r}}_t = u_s u_t \, \mathbf{r}_u \times \mathbf{r}_u + u_s v_t \, \mathbf{r}_u \times \mathbf{r}_v + v_s u_t \, \mathbf{r}_v \times \mathbf{r}_u + v_s v_t \, \mathbf{r}_v \times \mathbf{r}_v . $$
 Số hạng đầu và số hạng cuối bằng $\mathbf{0}$, và $\mathbf{r}_v \times \mathbf{r}_u = -\mathbf{r}_u \times \mathbf{r}_v$. Phần còn lại là $(u_s v_t - v_s u_t) \, \mathbf{r}_u \times \mathbf{r}_v$, và $u_s v_t - v_s u_t$ là định thức của ma trận Jacobi của $\boldsymbol{\phi}$.
+:::
+
+::: lean lem:surf-normal-reparametrization
 :::
 
 Một vi phôi có $\det D\boldsymbol{\phi} \ne 0$ tại mỗi điểm, vì theo quy tắc dây chuyền, $D\boldsymbol{\phi}$ có nghịch đảo $D(\boldsymbol{\phi}^{-1})$. Vậy bổ đề cho thấy $\tilde{\mathbf{r}}$ cũng là một mảnh mặt chính quy, và các pháp tuyến của hai mảnh nằm trên cùng một đường thẳng. Chúng cùng hướng tại nơi $\det D\boldsymbol{\phi} > 0$ và ngược hướng tại nơi $\det D\boldsymbol{\phi} < 0$.
@@ -62,6 +65,9 @@ với dấu $+$ nếu $\det D\boldsymbol{\phi} > 0$ và dấu $-$ nếu $\det D\
 Hàm $\det D\boldsymbol{\phi}$ liên tục và không bao giờ bằng 0 trên tập liên thông đường $\tilde{D}$, nên theo định lý giá trị trung gian (@prop:path-connected-ivt), nó có một dấu duy nhất. Cho $\varepsilon = \pm 1$ là dấu này, sao cho $\det D\boldsymbol{\phi} = \varepsilon \, |\det D\boldsymbol{\phi}|$. Đặt $g(u, v) = \mathbf{F}(\mathbf{r}(u, v)) \cdot (\mathbf{r}_u \times \mathbf{r}_v)$. Theo bổ đề, hàm dưới dấu tích phân ở vế trái là
 $$ \det D\boldsymbol{\phi}(s, t) \; g\big( \boldsymbol{\phi}(s, t) \big) = \varepsilon \, g\big( \boldsymbol{\phi}(s, t) \big) \, \big| \det D\boldsymbol{\phi}(s, t) \big| , $$
 và định lý đổi biến biến tích phân của nó thành $\varepsilon \iint_D g \, dA$.
+:::
+
+::: lean thm:flux-reparametrization
 :::
 
 Vậy thông lượng chỉ phụ thuộc vào mặt và định hướng của nó. Hai mảnh cảm sinh cùng một định hướng, với $\det D\boldsymbol{\phi} > 0$, cho cùng một thông lượng. Hai mảnh có định hướng ngược nhau cho các thông lượng trái dấu.

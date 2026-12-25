@@ -1,7 +1,7 @@
 ---
 title: Toán tử unita
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/05-cip-unitary.md
-source_hash: "d98149fc"
+source_hash: "effac30d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các [[orthogonal-matrix|ma trận trực giao]] của A1 giữ nguyên độ d�
 
 ::: definition def:cip-unitary (Toán tử unita)
 Cho $V$ là một không gian tích trong phức hữu hạn chiều. Một toán tử $U$ trên $V$ là một **toán tử unita** khi $\langle Uu, Uv \rangle = \langle u, v \rangle$ với mọi $u$ và $v$ trong $V$. Một ma trận phức vuông $U$ là một **ma trận unita** khi $U^*U = I$.
+:::
+
+::: lean def:cip-unitary
 :::
 
 Theo định lý sau, một toán tử là unita khi và chỉ khi ma trận của nó trong một cơ sở trực chuẩn là unita.
@@ -41,6 +44,9 @@ theo @eq:cip-adjoint với $w = Uu$. Vậy $\langle (U^*U - I)u, v \rangle = 0$ 
 (5) suy ra (6): cố định một cơ sở trực chuẩn $e_1, \dots, e_n$. Cột $k$ của ma trận của $U$ chứa các tọa độ của $Ue_k$. Theo @eq:cip-parseval tích trong của hai cột bằng tích trong của hai vectơ $Ue_j$ và $Ue_k$, bằng 1 hoặc 0.
 
 (6) suy ra (3): cho $M$ là ma trận của $U$ trong một cơ sở trực chuẩn, có các cột trực chuẩn. Phần tử $(j, k)$ của $M^*M$ là tích trong của các cột $j$ và $k$, nên $M^*M = I$. Theo @sec:cip-adjoint ma trận của $U^*$ trong cùng cơ sở đó là $M^*$, nên ma trận của $U^*U$ là $M^*M = I$, và $U^*U = I$.
+:::
+
+::: lean thm:cip-unitary-equivalent
 :::
 
 Phép kiểm tra 6 là phép nên dùng cho một ma trận. Phép kiểm tra 2 nói rằng $U$ giữ nguyên khoảng cách, và phép kiểm tra 4 làm cho việc tìm nghịch đảo không tốn gì.

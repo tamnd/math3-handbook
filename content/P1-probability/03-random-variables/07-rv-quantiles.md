@@ -12,6 +12,9 @@ $$ F^{-1}(u) = \inf \{ x \in \mathbb{R} : F(x) \ge u \} . $$
 For a random variable $X$ we write $F_X^{-1}$. A number $m$ with $\mathbb{P}(X \le m) \ge \frac12$ and $\mathbb{P}(X \ge m) \ge \frac12$ is a **median** of $X$, and $F_X^{-1}(\frac12)$ is the smallest median.
 :::
 
+::: lean def:quantile-function
+:::
+
 The [[infimum]] is a real number. The set $\{x : F(x) \ge u\}$ is not empty, because $F(x) \to 1 > u$ as $x \to \infty$. It is bounded below, because $F(x) \to 0 < u$ as $x \to -\infty$. Here we use $0 < u < 1$, and this is why $u = 0$ and $u = 1$ are left out.
 
 If $F$ is continuous and strictly increasing, then $F^{-1}(u)$ is the one point $x$ with $F(x) = u$, so the quantile function is the inverse function, and the notation agrees. For the waiting time with $F(t) = 1 - e^{-t}$ it is $F^{-1}(u) = -\ln(1 - u)$. @fig:rv-quantile shows the two other cases. A jump of $F$ becomes a flat part of $F^{-1}$, and a flat part of $F$ becomes a jump of $F^{-1}$.
@@ -50,6 +53,9 @@ Let $F$ be a function with the properties in parts 1 to 3 of @thm:cdf-properties
 Take the probability space $(0, 1)$ with the Borel sets and the uniform probability of @def:uniform-interval, and $U(\omega) = \omega$. The proof of @prop:rv-quantile-switch uses only the properties of $F$ in the hypothesis, so it applies here. It gives, for each $x$,
 $$ \{X \le x\} = \{ \omega \in (0, 1) : F^{-1}(\omega) \le x \} = \{ \omega \in (0, 1) : \omega \le F(x) \} = (0, F(x)] \cap (0, 1) . $$
 This is an interval, so an event, and by @prop:rv-halflines $X$ is a random variable. Its probability is the length $F(x)$ of the interval, so $F_X(x) = \mathbb{P}(X \le x) = F(x)$.
+:::
+
+::: lean thm:quantile-transform
 :::
 
 Together with @thm:cdf-properties, this answers the question of @sec:rv-distribution-functions. A function $F : \mathbb{R} \to \mathbb{R}$ is the distribution function of some random variable if and only if it is nondecreasing, continuous from the right, and goes from 0 to 1. So a distribution can be given by any such function, and we do not have to build a probability space each time. The proof built one from the uniform distribution of @thm:uniform-interval-exists.

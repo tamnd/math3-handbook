@@ -16,6 +16,9 @@ with the unit $\eta$ and the counit $\varepsilon$.
 Let $S \colon \mathcal{D} \to \mathcal{E}$ be a functor, and let $\alpha \colon A \Rightarrow S F$. The transformation $\beta$ with $\beta F \circ A \eta = \alpha$ is $\beta_Y = S(\varepsilon_Y) \circ \alpha_{G(Y)}$. The two triangle identities of @thm:adj-unit-counit show that it satisfies @eq:kan-left and that it is the only one, and @exr:kan-prove-adjoints writes this out. For $A = 1_{\mathcal{C}}$ this is the first half of @eq:kan-adjoints. The second half is the dual statement for the adjunction $G^{\mathrm{op}} \dashv F^{\mathrm{op}}$.
 :::
 
+::: lean thm:kan-adjoints
+:::
+
 A Kan extension that every functor $A$ preserves, as in the theorem, is called absolute. A converse holds for the second half of @eq:kan-adjoints. A functor $G \colon \mathcal{D} \to \mathcal{C}$ has a left adjoint exactly when $\operatorname{Ran}_G 1_{\mathcal{D}}$ exists and $G$ preserves it, and then the left adjoint is $\operatorname{Ran}_G 1_{\mathcal{D}}$ [@maclane1998, Section X.7].
 
 In a poset as a category, a colimit is a least upper bound. So @eq:kan-pointwise and @eq:kan-adjoints give the formula $G(y) = \max \{ x : F(x) \le y \}$ for the upper adjoint of a Galois connection (@def:adj-galois). @fig:kan-adjoints computes it for one $F$.
@@ -39,6 +42,9 @@ Let $(L, \eta)$ be a left Kan extension of $F \colon \mathcal{C} \to \mathcal{E}
 Let $B$ be the right adjoint of $A$, with the unit $\nu$ and the counit $\mu$. For a functor $S \colon \mathcal{D} \to \mathcal{E}'$, compose three bijections: $\beta \mapsto B \beta \circ \nu L$ from $A L \Rightarrow S$ to $L \Rightarrow B S$, then @eq:kan-left for $(L, \eta)$ to $F \Rightarrow B S K$, then $\gamma \mapsto \mu S K \circ A \gamma$ to $A F \Rightarrow S K$. The composite sends $\beta$ to
 $$ \mu S K \circ A B \beta K \circ A \nu L K \circ A \eta = \beta K \circ \mu A L K \circ A \nu L K \circ A \eta = \beta K \circ A \eta , $$
 by the naturality of $\mu$ and the triangle identity $\mu A \circ A \nu = 1$. So $\beta \mapsto \beta K \circ A \eta$ is a bijection, which is @eq:kan-left for $(A L, A \eta)$.
+:::
+
+::: lean prop:kan-preserve
 :::
 
 Three instances follow.

@@ -11,6 +11,9 @@ For $t > 0$ the **heat kernel on the circle** is
 $$ H_t(\theta) = \sum_{n \in \mathbb{Z}} e^{-n^2 t} e^{in\theta} = 1 + 2 \sum_{n=1}^{\infty} e^{-n^2 t} \cos n\theta . $$ {#eq:fwrk-heat-kernel}
 :::
 
+::: lean def:fwrk-heat-kernel
+:::
+
 The series converges uniformly, with the bounds $e^{-n^2 t}$, so $H_t$ is continuous, real and even. Integrating term by term gives $\hat H_t(n) = e^{-n^2 t}$. For $f \in L^1(\mathbb{T})$, the uniform convergence also lets us integrate term by term in
 $$ (H_t * f)(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} H_t(\theta - \varphi) f(\varphi) \, d\varphi = \sum_{n} e^{-n^2 t} e^{in\theta} \, \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\varphi) e^{-in\varphi} \, d\varphi . $$
 So $H_t * f$ is the series @eq:fwrk-heat-series. Informally, $H_t(\theta)$ is the temperature that starts as a unit of heat concentrated at $\theta = 0$. @fig:fwrk-heat-kernel draws it.
@@ -23,7 +26,7 @@ The peak $H_1(0) = \sum_n e^{-n^2} = 1.7726372$ is close to $\sqrt\pi = 1.772453
 
 ## A good kernel
 
-::: proposition prop:fwrk-heat-kernel-good (The heat kernel on the circle is a good kernel)
+::: proposition prop:fwrk-heat-kernel-good (The heat kernel on the circle is a good kernel) {lean="none: Mathlib has no heat kernel on the circle and no good kernels"}
 The family $(H_t)_{t > 0}$ is a family of good kernels as $t \to 0$, in the sense of @def:fejr-good-kernel with $t \to 0$ in place of $n \to \infty$. More precisely, for every $t > 0$:
 
 1. $\frac{1}{2\pi} \int_{-\pi}^{\pi} H_t = 1$;

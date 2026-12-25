@@ -43,6 +43,9 @@ $$ \lambda(u) = \mathbf{n}\big( \mathbf{c}(u) \big) \cdot \frac{\mathbf{N}(u, 0)
 Then $\lambda(u)$ is $1$ or $-1$ for each $u$, and $\lambda$ is continuous, since $\mathbf{n}$, $\mathbf{c}$ and $\mathbf{N}$ are. By the intermediate value theorem a continuous function on an interval with the values $\pm 1$ only is constant. But $\mathbf{n}(\mathbf{c}(2\pi)) = \mathbf{n}(\mathbf{c}(0))$ and $\mathbf{N}(2\pi, 0) = -\mathbf{N}(0, 0)$, so $\lambda(2\pi) = -\lambda(0)$. This is a contradiction.
 :::
 
+::: lean prop:mobius-not-orientable
+:::
+
 @fig:surf-mobius shows the proof: carry a normal vector once around the centre circle, keeping it continuous, and it comes back pointing to the other side. The band has only one side. An ant that walks along the centre circle returns to its starting point upside down: it stands on the paper at the same place, but on the face that was under it at the start.
 
 ::: figure fig:surf-mobius {fig=n2-mobius width=0.75}
@@ -55,6 +58,9 @@ The Möbius band @eq:surf-mobius. The arrows show the normal $\mathbf{N}(u, 0)/2
 Let $\mathbf{r}$ be a regular surface patch with the parameter domain $D$, let $S = \mathbf{r}(D)$, and let $\mathbf{F}$ be a continuous vector field on an open set that contains $S$. The **flux integral** of $\mathbf{F}$ through $S$ is
 $$ \iint_S \mathbf{F} \cdot d\mathbf{S} = \iint_D \mathbf{F}\big( \mathbf{r}(u, v) \big) \cdot \big( \mathbf{r}_u \times \mathbf{r}_v \big) \, dA . $$ {#eq:surf-flux}
 Take an oriented surface made of finitely many patches whose images meet only along their edges, and give each patch the orientation of the surface. Then the flux integral is the sum of the integrals over the patches.
+:::
+
+::: lean def:flux-integral
 :::
 
 The symbol $d\mathbf{S} = (\mathbf{r}_u \times \mathbf{r}_v) \, du \, dv$ is the [vector area element]{.idx}. Since $\mathbf{r}_u \times \mathbf{r}_v = \mathbf{n} \, \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert$ inside $D$, where $\mathbf{n}$ is the orientation of the patch, we get $d\mathbf{S} = \mathbf{n} \, dS$ and

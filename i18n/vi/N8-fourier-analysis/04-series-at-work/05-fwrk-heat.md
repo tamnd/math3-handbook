@@ -1,7 +1,7 @@
 ---
 title: "Phương trình truyền nhiệt trên đường tròn"
 source: content/N8-fourier-analysis/04-series-at-work/05-fwrk-heat.md
-source_hash: "c7ec7aec"
+source_hash: "d04b7c3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Fourier tìm các nghiệm có dạng $u = a(t) b(\theta)$. Khi đó $a' b = a b
 
 Định lý tiếp theo chứng minh rằng phỏng đoán này là một nghiệm, và là nghiệm duy nhất.
 
-::: theorem thm:fwrk-heat (Phương trình truyền nhiệt trên đường tròn)
+::: theorem thm:fwrk-heat (Phương trình truyền nhiệt trên đường tròn) {lean="none: Mathlib has no heat equation on the circle"}
 Cho $f$ liên tục trên $\mathbb{T}$ với $\sum_n |\hat f(n)| < \infty$. Định nghĩa $u$ bởi @eq:fwrk-heat-series với $t > 0$, và đặt $u(\theta, 0) = f(\theta)$.
 
 1. Hàm $u$ có đạo hàm riêng mọi cấp trên $\mathbb{T} \times (0, \infty)$, nhận được bằng cách lấy đạo hàm từng số hạng, và $u_t = u_{\theta\theta}$ ở đó.
@@ -41,7 +41,7 @@ Phần 3 là nguyên lý cực đại: nhiệt độ không bao giờ vượt qu
 
 ## Sóng vuông
 
-Sóng vuông $w$ của Chương 2 có các hệ số $\frac{2}{\pi i n}$ với $n$ lẻ và $0$ với $n$ chẵn. Tổng của chúng là vô hạn, nên @thm:fwrk-heat không áp dụng được như đã phát biểu. Tuy vậy phần 1 vẫn áp dụng được, vì chứng minh của nó chỉ dùng một cận cho các hệ số. Vậy nhiệt độ xuất phát từ $w$ là trơn với mọi $t > 0$:
+Sóng vuông $w$ của Chương 2 có các hệ số $\frac{2}{\pi i n}$ với $n$ lẻ và $0$ với $n$ chẵn. Tổng các giá trị tuyệt đối của chúng là vô hạn, nên @thm:fwrk-heat không áp dụng được như đã phát biểu. Tuy vậy phần 1 vẫn áp dụng được, vì chứng minh của nó chỉ dùng một cận cho các hệ số. Vậy nhiệt độ xuất phát từ $w$ là trơn với mọi $t > 0$:
 $$ u(\theta, t) = \frac{4}{\pi} \sum_{k \text{ lẻ}, \, k > 0} \frac{e^{-k^2 t}}{k} \sin k\theta . $$ {#eq:fwrk-heat-square}
 @fig:fwrk-heat vẽ nó. Các bước nhảy biến mất ngay lập tức, đồ thị dẹt dần, và khi $t$ lớn chỉ còn lại sóng đầu tiên $\frac{4}{\pi} e^{-t} \sin\theta$.
 

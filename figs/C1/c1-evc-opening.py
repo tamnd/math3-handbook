@@ -42,6 +42,18 @@ ALT = ("Two panels of the complex plane, one above the other, from 0.5 to 6.5 on
        "6 are small.")
 
 
+def thin(pts, cell):
+    """The points with only the first of those in each cell by cell square (about a quarter of a point wide on the
+    page), to keep the file small; the dots have radius 0.6 points, so the picture does not change."""
+    seen, out = set(), []
+    for x, y in pts:
+        k = (round(x / cell), round(y / cell))
+        if k not in seen:
+            seen.add(k)
+            out.append((x, y))
+    return out
+
+
 def halo_axes(c, *args, **kw):
     """Draw the axes and put a halo under each tick label, because the curves cross them."""
     n0 = len(c.items)
@@ -60,7 +72,7 @@ def opening(a, b):
         if name == "non-normal":
             for k in range(1, N + 1):
                 c.circle((k, 0), COND[k - 1] * EPS, color="muted", width=0.5, dash="dashed")
-        for p in PTS[name]:
+        for p in thin(PTS[name], 0.004):
             c.point(p, r=0.6, color="accent")
         for k in range(1, N + 1):
             c.point((k, 0), r=1.4, color="ink", hollow=True)

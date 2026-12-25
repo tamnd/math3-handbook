@@ -1,0 +1,12 @@
+key: wintner1947
+type: article
+authors: [Aurel Wintner]
+title: The Unboundedness of Quantum-Mechanical Matrices
+journal: Physical Review
+volume: 71
+number: 10
+year: 1947
+pages: 738-739
+doi: 10.1103/PhysRev.71.738.2
+open: false
+note: A letter. Proves that the relation PQ - QP = -iI of quantum mechanics has no solution in bounded operators P and Q on a Hilbert space.

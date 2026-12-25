@@ -1,0 +1,12 @@
+key: eladbruckstein2002
+type: article
+authors: [Michael Elad, Alfred M. Bruckstein]
+title: A generalized uncertainty principle and sparse representation in pairs of bases
+journal: IEEE Transactions on Information Theory
+volume: 48
+number: 9
+year: 2002
+pages: 2558-2567
+doi: 10.1109/TIT.2002.801410
+open: false
+note: Proves the uncertainty principle for the numbers of nonzero coefficients of a vector in two orthonormal bases, and unique sparse representations in their union.

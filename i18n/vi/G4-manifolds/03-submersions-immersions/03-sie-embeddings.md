@@ -1,7 +1,7 @@
 ---
 title: Phép nhúng
 source: content/G4-manifolds/03-submersions-immersions/03-sie-embeddings.md
-source_hash: "70c98eb0"
+source_hash: "44d1b5a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,14 @@ Một phép dìm đơn ánh đặt một bản sao của $M$ vào $N$, không c�
 Một **phép nhúng trơn** là một ánh xạ trơn $F \colon M \to N$ vừa là một phép dìm vừa là một [[top-embedding|phép nhúng tôpô]], tức là một phép đồng phôi từ $M$ lên không gian con $F(M)$ của $N$ (@def:tmap-embedding).
 :::
 
+::: lean def:sie-smooth-embedding
+:::
+
 Hai điều kiện này độc lập với nhau. Điểm lùi $t \mapsto (t^2, t^3)$ của @sec:sie-rank là một phép nhúng tôpô từ $\mathbb{R}$ vào $\mathbb{R}^2$, với ánh xạ ngược liên tục $(x, y) \mapsto y^{1/3}$ trên ảnh của nó, nhưng nó không phải là phép dìm tại $0$. Hai ví dụ dưới đây là các phép dìm đơn ánh nhưng không phải là phép nhúng tôpô.
 
 Hình số tám $\beta(t) = (\sin 2t, \sin t)$ của @ex:sie-figure-eight, trên khoảng $(-\pi, \pi)$, là một phép dìm đơn ánh. Ảnh $E$ của nó là cả đường cong, với gốc tọa độ $\beta(0) = (0, 0)$ là điểm tự cắt. Khi $t \to \pm\pi$, điểm $\beta(t)$ quay lại gốc tọa độ theo nhánh kia.
 
-::: proposition prop:sie-figure-eight (Hình số tám không phải là phép nhúng)
+::: proposition prop:sie-figure-eight (Hình số tám không phải là phép nhúng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Phép dìm đơn ánh $\beta \colon (-\pi, \pi) \to \mathbb{R}^2$, $\beta(t) = (\sin 2t, \sin t)$, không phải là một phép nhúng trơn.
 :::
 
@@ -38,7 +41,7 @@ Trong hình, nghịch ảnh của mỗi đĩa quanh gốc tọa độ gồm ba m
 
 Mặt xuyến $T^2 = S^1 \times S^1 \subseteq \mathbb{C}^2$ là một đa tạp có số chiều $2$. Một đường thẳng có hệ số góc vô tỉ quấn quanh nó và không bao giờ khép lại, như @fig:sie-dense-line cho thấy.
 
-::: proposition prop:sie-dense-line (Đường thẳng trù mật)
+::: proposition prop:sie-dense-line (Đường thẳng trù mật) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\alpha$ là một số vô tỉ và cho $\gamma \colon \mathbb{R} \to T^2$, $\gamma(t) = \big( e^{2\pi i t}, e^{2\pi i \alpha t} \big)$. Khi đó $\gamma$ là một phép dìm đơn ánh, ảnh của nó trù mật trong $T^2$, và $\gamma$ không phải là một phép nhúng trơn.
 :::
 
@@ -70,9 +73,12 @@ Cho $F \colon M \to N$ là một phép dìm đơn ánh. Nếu $F$ riêng thì $F
 Một đa tạp là Hausdorff và compact địa phương. Một ánh xạ riêng vào một không gian Hausdorff compact địa phương là ánh xạ đóng, theo @prop:tcpt-proper-closed. Vậy $F$ biến tập đóng thành tập đóng, và $F(M)$ đóng. Ánh xạ $F \colon M \to F(M)$ là một song ánh liên tục, và nó biến các tập đóng của $M$ thành các tập đóng trong $N$, do đó đóng trong $F(M)$. Vậy ánh xạ ngược của nó liên tục, và $F$ là một phép đồng phôi lên $F(M)$. Nếu $M$ compact thì nghịch ảnh của một tập compact $K$ là một tập con đóng của $M$, vì $K$ đóng trong không gian Hausdorff $N$, nên nó compact và $F$ riêng.
 :::
 
+::: lean thm:sie-proper-embedding
+:::
+
 Tính đơn ánh là cần thiết. Ánh xạ $S^1 \to \mathbb{R}^2$, $e^{it} \mapsto (\sin 2t, \sin t)$, là một phép dìm của một đa tạp compact, nhưng nó không đơn ánh, vì $e^{i0}$ và $e^{i\pi}$ đều đi tới gốc tọa độ. Ánh xạ $(e^{iu}, e^{iv}) \mapsto X(u, v)$ từ $S^1 \times S^1$ vào $\mathbb{R}^3$, với $X$ là mặt xuyến của @eq:sie-upright-torus, là đơn ánh, và nó là một phép dìm vì $\partial X/\partial u$ và $\partial X/\partial v$ độc lập tuyến tính. Theo @thm:sie-proper-embedding, nó là một phép nhúng trơn.
 
-Tính riêng là điều kiện đủ, không phải điều kiện cần. Phép bao hàm khoảng mở $(0, 1)$ vào $\mathbb{R}$ là một phép nhúng trơn, vì $(0, 1)$ có tôpô không gian con. Nó không riêng: nghịch ảnh của $[0, 1]$ là $(0, 1)$, không compact.
+Tính riêng là điều kiện đủ, không phải điều kiện cần. Phép bao hàm khoảng mở $(0, 1)$ vào $\mathbb{R}$ là một phép nhúng trơn, vì $(0, 1)$ có tôpô con. Nó không riêng: nghịch ảnh của $[0, 1]$ là $(0, 1)$, không compact.
 
 ::: check chk:sie-embeddings
 1. $t \mapsto (t, |t|)$ có phải là một phép nhúng trơn từ $\mathbb{R}$ vào $\mathbb{R}^2$ không?

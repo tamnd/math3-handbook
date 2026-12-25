@@ -1,7 +1,7 @@
 ---
 title: Định lý Cayley-Hamilton
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/04-minp-cayley-hamilton.md
-source_hash: "87f0b350"
+source_hash: "cf65264a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Phép đếm số chiều của mục trước cho một đa thức triệt tiê
 
 ::: theorem thm:minp-cayley-hamilton (Cayley-Hamilton)
 Với mọi ma trận $A$ cỡ $n \times n$ trên một trường $F$, $\chi_A(A) = 0$. Vậy $m_A$ chia hết $\chi_A$, và $\deg m_A \leq n$. Điều tương tự đúng với một toán tử $T$ trên một không gian số chiều $n$.
+:::
+
+::: lean thm:minp-cayley-hamilton
 :::
 
 Với $n = 2$, định lý nói rằng $A^2 - (\operatorname{tr} A) A + (\det A) I = 0$, điều bạn có thể kiểm tra từ các phần tử. Với ma trận của phần mở đầu, $\operatorname{tr} A = 5$ và $\det A = -2$, và đây chính là $A^2 = 5A + 2I$.

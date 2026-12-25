@@ -18,6 +18,9 @@ $$ P = (p_1, \dots, p_n) + a \, (P : a) , $$ {#eq:nart-cohen}
 and the right side has finitely many generators, a contradiction.
 :::
 
+::: lean thm:nart-cohen
+:::
+
 @fig:nart-cohen shows the first step in $k[x_1, x_2, \dots]$. The ideal $J_1$ of the even variables is not finitely generated, and adding the odd variables one at a time gives a rising chain of such ideals. Its union is $\mathfrak{m} = (x_1, x_2, \dots)$, which has no finite set of generators either. Here $\mathfrak{m}$ is maximal among all proper ideals, and it is a prime that is not finitely generated, as the theorem predicts.
 
 ::: figure fig:nart-cohen {fig=a7-nart-cohen width=0.95}
@@ -32,6 +35,9 @@ If every prime ideal of $A$ is principal, then every ideal of $A$ is principal.
 
 ::: proof
 Suppose not, and let $P$ be maximal among the ideals that are not principal, by Zorn's lemma as above. Then $P \neq A$. We show that $P$ is prime, which contradicts the hypothesis. Suppose $a, b \notin P$ and $ab \in P$. The ideal $P + (a)$ is larger than $P$, so $P + (a) = (c)$. Let $J = (P : c)$. Write $c = p + ra$ with $p \in P$; then $bc = bp + rab \in P$, so $J$ contains $P$ and $b$. So $J$ is larger than $P$ and $J = (d)$. We claim $P = cJ$. Here $cJ \subseteq P$ by the definition of $J$. If $x \in P \subseteq (c)$, then $x = yc$ with $yc \in P$, so $y \in J$ and $x \in cJ$. So $P = (cd)$ is principal, a contradiction. Hence $P$ is prime.
+:::
+
+::: lean prop:nart-principal-primes
 :::
 
 So a domain in which every prime is principal is a principal ideal domain. In $k[x, y]$ the test fails at the prime $(x, y)$. If $(x, y) = (f)$, then $f$ divides $x$ and $y$, so $f$ is a unit, while $(x, y)$ is proper.

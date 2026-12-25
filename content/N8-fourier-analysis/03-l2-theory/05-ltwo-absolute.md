@@ -8,7 +8,7 @@ by part 2 of @exr:ltwo-polarized, since $f$ and $g$ lie in $L^2(\mathbb{T})$ (@e
 
 @thm:ltwo-sobolev-embedding puts $H^s(\mathbb{T})$ inside the Wiener algebra for $s > \frac12$. Continuity is not enough: there are continuous functions whose Fourier series diverge at a point (@thm:fejr-divergent), and those cannot have $\sum |\hat f(n)| < \infty$. A smoothness condition stated without derivatives is Hölder continuity (@def:mcont-holder). We say that a function $f$ on the circle is Hölder of order $\alpha$ if $|f(x) - f(y)| \le C |x - y|^{\alpha}$ for all real $x, y$, with $f$ read as a $2\pi$-periodic function.
 
-::: theorem thm:ltwo-bernstein (Bernstein's theorem on absolute convergence)
+::: theorem thm:ltwo-bernstein (Bernstein's theorem on absolute convergence) {lean="none: Mathlib has no Bernstein theorem on absolute convergence for Hölder functions"}
 Let $\frac12 < \alpha \le 1$, and let $f$ be Hölder of order $\alpha$ on the circle with constant $C$. Then $\sum_{n \in \mathbb{Z}} |\hat f(n)| < \infty$, and the Fourier series of $f$ converges absolutely and uniformly to $f$.
 :::
 

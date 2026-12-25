@@ -1,0 +1,12 @@
+key: donohoelad2003
+type: article
+authors: [David L. Donoho, Michael Elad]
+title: Optimally sparse representation in general (nonorthogonal) dictionaries via l1 minimization
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 100
+number: 5
+year: 2003
+pages: 2197-2202
+doi: 10.1073/pnas.0437847100
+open: false
+note: Defines the spark of a matrix and proves that minimization of the 1-norm finds sufficiently sparse representations in general dictionaries.

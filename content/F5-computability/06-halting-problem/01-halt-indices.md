@@ -10,6 +10,9 @@ $$ W_e = \{ x \in \mathbb{N} : \varphi_e(x) \downarrow \}, $$
 the set of inputs on which $P_e$ halts.
 :::
 
+::: lean def:halt-index
+:::
+
 @fig:halt-numbering lists the first twenty programs. Most of them halt at once. $P_2$ is $\mathrm{inc}(0)$ and computes the constant $1$, so $W_2 = \mathbb{N}$. Further on, $P_{22} = \mathrm{dec}(0, 1)$ loops on every input, so $W_{22} = \emptyset$. $P_{56} = \mathrm{dec}(1, 1)$ loops exactly when $x = 0$, so $W_{56} = \{ x : x \ge 1 \}$, and $P_{3566} = \mathrm{dec}(1, 0), \mathrm{dec}(0, 2)$ halts only on $0$, so $W_{3566} = \{ 0 \}$. Numbers grow fast with the length of a program: the program Add of Chapter 1 has seven instructions and a number with $99$ digits.
 
 ::: figure fig:halt-numbering {fig=f5-halt-numbering width=1.0}
@@ -26,6 +29,9 @@ There is a primitive recursive function $\operatorname{pad}$ with $\varphi^{(k)}
 Let $\operatorname{pad}(e)$ be the number of $P_e$ followed by one $\mathrm{halt}$. If $P_e$ has $n$ instructions, the new program has $\mathrm{halt}$ as instruction $n + 1$. A run of $P_e$ stops at a $\mathrm{halt}$ or at an instruction number outside $1, \dots, n$, and the new program stops at each of these too, since instruction $n + 1$ is $\mathrm{halt}$. So the runs agree step for step.
 
 On codes, $\operatorname{pad}$ replaces the innermost $0$ of $e = 1 + \pi(a_1, 1 + \pi(a_2, \dots 1 + \pi(a_n, 0)))$ by $\operatorname{code}(0) = 1$. Since $\pi(m, n)$ increases with $n$, each level of the nesting increases, and $\operatorname{pad}(e) > e$. The function is primitive recursive by @prop:prec-coding: it decodes $e$, appends $0$ and codes again, with loops bounded by the length of $e$.
+:::
+
+::: lean prop:halt-padding
 :::
 
 Chapter 1 asked for infinitely many indices in @exr:rgm-padding; the **padding lemma** adds that a primitive recursive function produces them, and that it increases. Chapter 8 uses this form in the recursion theorem.

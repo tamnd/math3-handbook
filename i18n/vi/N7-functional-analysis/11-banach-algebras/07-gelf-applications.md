@@ -1,7 +1,7 @@
 ---
 title: "Ứng dụng"
 source: content/N7-functional-analysis/11-banach-algebras/07-gelf-applications.md
-source_hash: "5233e00a"
+source_hash: "340e2515"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $g \in C[0, 1]$, và cho $M_g f = g f$ trên $L^2[0, 1]$. Khi đó $M_g = g(
 
 ::: proof
 Ánh xạ $h \mapsto M_h$ từ $C[0, 1]$ vào $B(L^2[0, 1])$ tuyến tính và nhân tính, với $M_1 = I$ và $M_u = M$ cho $u(x) = x$. Vì $\langle M_h f, k \rangle = \int_0^1 \overline{h f} \, k \, dx = \langle f, M_{\overline{h}} k \rangle$, nó thỏa mãn $M_h^* = M_{\overline{h}}$. Theo @prop:bop-mult-norm, $\lVert M_h \rVert$ là cận trên cốt yếu của $|h|$. Với $h$ liên tục, cận này bằng $\max |h|$, vì $|h| > \max |h| - \varepsilon$ trên một khoảng có độ dài dương. Theo tính duy nhất trong @thm:gelf-functional-calculus, $M_h = h(M)$ với mỗi $h \in C[0, 1]$. Khi đó @prop:gelf-spectral-mapping cho $\sigma(M_g) = g(\sigma(M)) = g([0, 1])$.
+:::
+
+::: lean cor:gelf-multiplication
 :::
 
 Đây là phần 1 của @exr:sptr-multiplication-continuous, giờ là một hệ quả của lý thuyết tổng quát. Phép tính hàm của $M$ là phép nhân: $\sqrt{M} = M_{\sqrt{x}}$, và $e^{i t M} = M_{e^{i t x}}$ là unita với $t$ thực, vì $|e^{i t x}| = 1$.

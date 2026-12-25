@@ -1,0 +1,11 @@
+key: harnack1876
+type: article
+authors: [Axel Harnack]
+title: Ueber die Vieltheiligkeit der ebenen algebraischen Curven
+journal: Mathematische Annalen
+volume: 10
+year: 1876
+pages: 189-198
+doi: 10.1007/BF01442458
+open: false
+note: In German. Proves that a real plane curve of degree d without singular points has at most (d - 1)(d - 2)/2 + 1 connected parts, and that this number is reached.

@@ -9,6 +9,9 @@ Let $V : S \to [0, \infty)$ and $x \in S$ with $PV(x) < \infty$. The **drift of 
 $$ PV(x) - V(x) = \mathbb{E}_x\big[ V(X_1) - V(X_0) \big] . $$ {#eq:drift-def}
 :::
 
+::: lean def:drift-drift
+:::
+
 A function $V \ge 0$ is superharmonic on $D$ exactly when its drift is at most $0$ on $D$. The next algorithm computes a drift from the row of $P$ at one state, for a chain on any set $S$.
 
 ::: algorithm alg:drift-check (The drift of a test function)
@@ -31,16 +34,19 @@ func Drift[S any](row func(x S) []Move[S], V func(x S) float64, x S) float64 {
 ```
 :::
 
+::: lean alg:drift-check
+:::
+
 We say that $V$ tends to infinity on $S$ if the set $\{x : V(x) \le M\}$ is finite for each number $M$.
 
-::: proposition prop:drift-recurrence-criterion (Recurrence by drift)
+::: proposition prop:drift-recurrence-criterion (Recurrence by drift) {lean="none: the proof rests on the link between recurrence and superharmonic functions, which is not in Lean yet"}
 Let $P$ be irreducible. Let $V : S \to [0, \infty)$ tend to infinity on $S$, and let the drift of $V$ be at most $0$ at each state outside a finite set $F$. Then $P$ is recurrent.
 :::
 
 ::: proof
 Plan: a transient chain can avoid $F$, and then $V(X_n)$ tends to infinity and to a finite limit.
 
-We may add states to $F$, so let $F \ne \emptyset$. Suppose that $P$ is transient. Then the chain visits each state only finitely often, almost surely, from each start (P1, @prop:markov-returns-geometric with the strong Markov property). Suppose first that $\mathbb{P}_y(\tau_F < \infty) = 1$ for every $y \in S$. By the Markov property at the times $1, 2, \ldots$ the chain would visit $F$ infinitely often. As $F$ is finite, it would visit some state infinitely often with a positive probability, a contradiction. So there is a $y$ with $\mathbb{P}_y(\tau_F = \infty) > 0$.
+We may add states to $F$, so let $F \ne \emptyset$. Suppose that $P$ is transient. Then the chain visits each state only finitely often, almost surely, from each start (@prop:markov-returns-geometric with the strong Markov property). Suppose first that $\mathbb{P}_y(\tau_F < \infty) = 1$ for every $y \in S$. By the Markov property at the times $1, 2, \ldots$ the chain would visit $F$ infinitely often. As $F$ is finite, it would visit some state infinitely often with a positive probability, a contradiction. So there is a $y$ with $\mathbb{P}_y(\tau_F = \infty) > 0$.
 
 By @lem:drift-supermartingale the sequence $V(X_n)$ converges to a finite limit almost surely on $\{\tau_F = \infty\}$. So it is bounded by some $M$, which depends on the path, and the path stays in the finite set $\{V \le M\}$. Then it visits some state infinitely often. This event has the probability $0$, a contradiction.
 :::
@@ -62,7 +68,7 @@ The reflected walk is recurrent for $p = \frac12$ and transient for $p > \frac12
 $$ p_x = \frac12 + \frac{c}{x} $$ {#eq:drift-near-half}
 and down with $1 - p_x$. The rule makes no sense at $x = 0$, and for small $x$ it can fail in another way. For $c = \frac12$ it gives $p_1 = 1$, so the walk could never return from $1$ to $0$ and would not be irreducible. So we ask for @eq:drift-near-half only from some state $x_0$ on. In the figures and in Go we use $p_x = \min(\frac12 + \frac{c}{x}, \frac34)$ for $x \ge 1$. The next result does not depend on the choice.
 
-::: proposition prop:drift-birth-death (A walk with a push of order 1/x)
+::: proposition prop:drift-birth-death (A walk with a push of order 1/x) {lean="none: the proof rests on the drift criteria for recurrence and transience in this chapter, which are not in Lean yet"}
 Let $c \in \mathbb{R}$ and $x_0 > 2|c|$. A chain on $\mathbb{N}$ steps from $0$ to $1$, and from $x \ge 1$ up with the probability $p_x \in (0, 1)$ and down with $1 - p_x$, where $p_x = \frac12 + \frac{c}{x}$ for all $x \ge x_0$. The chain is recurrent if $c \le \frac14$ and transient if $c > \frac14$.
 :::
 
@@ -86,7 +92,7 @@ The fraction of $20\,000$ walks that are back at $0$ by the time $n$, with $p_x 
 :::
 
 ::: example ex:drift-half-exact (The return probability for c = 1/2)
-Let $c = \frac12$ with the rule of @fig:drift-birth-death. Then $p_1 = \frac34$ and $p_x = \frac{x + 1}{2x}$ for $x \ge 2$. The function $w(x) = \frac{2}{5x}$ for $x \ge 1$, with $w(0) = 1$, satisfies the system for $h(x) = \mathbb{P}_x(\tau_0 < \infty)$. At $x \ge 2$ we have $\frac{x + 1}{2x} \cdot \frac{1}{x + 1} + \frac{x - 1}{2x} \cdot \frac{1}{x - 1} = \frac1x$, and at $1$ we have $\frac34 \cdot \frac15 + \frac14 = \frac25$. So $h \le w$, and $h$ tends to $0$. The difference $w - h$ is bounded, harmonic off $0$ and $0$ at $0$. By P3, @prop:mkv-harmonic-hitting, stopped at $\tau_0 \wedge \tau_n$, it is at most $\max(w(n), h(n))$ for each $n$. So $h = w$, and the walk returns to $0$ with the probability $h(1) = \frac25$.
+Let $c = \frac12$ with the rule of @fig:drift-birth-death. Then $p_1 = \frac34$ and $p_x = \frac{x + 1}{2x}$ for $x \ge 2$. The function $w(x) = \frac{2}{5x}$ for $x \ge 1$, with $w(0) = 1$, satisfies the system for $h(x) = \mathbb{P}_x(\tau_0 < \infty)$. At $x \ge 2$ we have $\frac{x + 1}{2x} \cdot \frac{1}{x + 1} + \frac{x - 1}{2x} \cdot \frac{1}{x - 1} = \frac1x$, and at $1$ we have $\frac34 \cdot \frac15 + \frac14 = \frac25$. So $h \le w$, and $h$ tends to $0$. The difference $w - h$ is bounded, harmonic off $0$ and $0$ at $0$. By @prop:mkv-harmonic-hitting, stopped at $\tau_0 \wedge \tau_n$, it is at most $\max(w(n), h(n))$ for each $n$. So $h = w$, and the walk returns to $0$ with the probability $h(1) = \frac25$.
 :::
 
 ::: check chk:drift-recurrence

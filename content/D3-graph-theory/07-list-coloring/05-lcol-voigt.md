@@ -6,7 +6,7 @@ Thomassen's theorem gives lists of size 5 for planar graphs, and the four color 
 
 ## A planar graph that is not 4-choosable
 
-::: theorem thm:lcol-voigt (Voigt's theorem)
+::: theorem thm:lcol-voigt (Voigt's theorem) {lean="none: needs an explicit planar graph with many vertices and a proof that it is planar"}
 There is a planar graph that is not 4-choosable.
 :::
 
@@ -41,7 +41,7 @@ A search in `examples/D3/listcolor` confirms that the gadget has no coloring wit
 
 The graph $H$ has many triangles, and the argument needs them: each gadget ends in a triangle with two colors. Planar graphs without triangles have fewer edges, and they need shorter lists. Kratochvíl and Tuza noted the following bound [@kratochvil1994].
 
-::: proposition prop:lcol-triangle-free (Planar graphs without triangles)
+::: proposition prop:lcol-triangle-free (Planar graphs without triangles) {lean="none: needs Euler's formula for plane graphs, which Mathlib does not have"}
 Every planar graph without triangles is 4-choosable.
 :::
 
@@ -66,7 +66,7 @@ The bound $\operatorname{ch}(G) \le \operatorname{col}(G)$ of @prop:lcol-choice-
 
 An [Eulerian subgraph]{.idx} of $D$ is a set $F$ of arcs in which each vertex is the tail of as many arcs as it is the head of. The empty set is one. Call $F$ even or odd as $|F|$ is even or odd.
 
-::: theorem thm:lcol-alon-tarsi (Alon-Tarsi theorem)
+::: theorem thm:lcol-alon-tarsi (Alon-Tarsi theorem) {lean="none: Mathlib has the Combinatorial Nullstellensatz, but the graph polynomial and the count of Eulerian subgraphs are a long proof"}
 Let $D$ be an orientation of $G$, and let the number of even Eulerian subgraphs of $D$ differ from the number of odd ones. Let $L$ be a list assignment with $|L(v)| > \deg^{+}_D(v)$ for every vertex $v$. Then $G$ has an $L$-coloring.
 :::
 
@@ -74,12 +74,12 @@ The proof studies the polynomial $\prod (x_u - x_v)$ over the arcs $uv$ of $D$. 
 
 If $D$ has no directed cycle, then the empty set is its only Eulerian subgraph. There is one even one and no odd one, and the theorem gives the greedy bound again. For a bipartite graph, every Eulerian subgraph is a union of directed cycles with no common arcs, and each of them has even length. So every Eulerian subgraph is even, there are no odd ones, and the theorem applies to every orientation.
 
-::: corollary cor:lcol-planar-bipartite (Planar bipartite graphs)
+::: corollary cor:lcol-planar-bipartite (Planar bipartite graphs) {lean="none: needs Euler's formula for plane graphs and the Alon-Tarsi theorem"}
 Every planar bipartite graph is 3-choosable.
 :::
 
 ::: proof
-Let $G$ be planar and bipartite. By the last paragraph it is enough to find an orientation with $\deg^{+}_D(v) \le 2$ for every vertex. A subgraph with $n'$ vertices has fewer than $2n'$ edges. To see this, apply @prop:planar-edge-bound to each component with at least three vertices, which has no triangle, and note that a smaller component has at most one edge. Thus every set $S$ of edges meets more than $|S|/2$ vertices. Now give each vertex two places. By @thm:hall there is a matching that sends each edge to a place at one of its ends, and we orient each edge away from that end. @exr:lcol-planar-bipartite asks for the details.
+Let $G$ be planar and bipartite. By the last paragraph it is enough to find an orientation with $\deg^{+}_D(v) \le 2$ for every vertex. A subgraph with $n'$ vertices has fewer than $2n'$ edges. To see this, apply @prop:planar-edge-bound to each component with at least three vertices, which has no triangle, and note that a smaller component has at most one edge. Thus every nonempty set $S$ of edges meets more than $|S|/2$ vertices. Now give each vertex two places. By @thm:hall there is a matching that sends each edge to a place at one of its ends, and we orient each edge away from that end. @exr:lcol-planar-bipartite asks for the details.
 :::
 
 ::: check chk:lcol-voigt

@@ -1,0 +1,11 @@
+key: rellich1930
+type: article
+authors: [Franz Rellich]
+title: Ein Satz über mittlere Konvergenz
+journal: "Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse"
+volume: "1930"
+pages: 30-35
+year: 1930
+url: https://eudml.org/doc/59297
+open: true
+note: In German. Proves that a set of functions with bounded Dirichlet integrals and bounded square integrals contains a sequence that converges in the mean. zbMATH 56.0224.02.

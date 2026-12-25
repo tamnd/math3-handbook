@@ -12,11 +12,14 @@ $$L(\gamma) = \int_a^b \frac{|\gamma'(t)|}{\operatorname{Im} \gamma(t)} \, dt.$$
 In $\mathbb{D}$ the length element is $2 |dz| / (1 - |z|^2)$.
 :::
 
+::: lean def:pdh-length
+:::
+
 The two elements agree under the Cayley map. From @prop:pdh-cayley-map, $\psi'(z) = 2i/(1 - z)^2$, so
 $$\frac{|\psi'(z)|}{\operatorname{Im} \psi(z)} = \frac{2}{|1 - z|^2} \cdot \frac{|1 - z|^2}{1 - |z|^2} = \frac{2}{1 - |z|^2}.$$
 An isometry $T$ of the first kind has $|T'(z)| = (ad - bc)/|cz + d|^2 = \operatorname{Im} T(z) / \operatorname{Im} z$ by the proof of @thm:pdh-half-plane-isometries, and the reflection $z \mapsto -\overline{z}$ keeps $|dz|$ and $\operatorname{Im} z$. So the isometries keep the length of each curve.
 
-::: theorem thm:pdh-geodesics-shortest (Segments are shortest)
+::: theorem thm:pdh-geodesics-shortest (Segments are shortest) {lean="none: the proof is long and is left to a later pass"}
 Each curve from $z$ to $w$ has the length at least $d(z, w)$. The segment of the line from $z$ to $w$ has the length $d(z, w)$, and it is the only curve with this length, up to a change of the parameter.
 :::
 
@@ -36,9 +39,12 @@ $$\operatorname{area}(R) = \iint_R \frac{dx \, dy}{y^2}.$$
 In $\mathbb{D}$ it is $\iint 4 \, dx \, dy / (1 - |z|^2)^2$.
 :::
 
+::: lean def:pdh-area
+:::
+
 A Möbius map $T$ multiplies small areas by $|T'(z)|^2$, since its derivative is a rotation and a dilation by $|T'(z)|$. With $|T'(z)| = \operatorname{Im} T(z) / \operatorname{Im} z$, the isometries keep the area. The Cayley map changes the weight of $\mathbb{D}$ into the weight of $\mathbb{U}$ by the same computation as for the length.
 
-::: theorem thm:pdh-area-defect (Area and defect)
+::: theorem thm:pdh-area-defect (Area and defect) {lean="none: the proof needs the hyperbolic area as an integral, and it is long"}
 The area of a hyperbolic triangle with the angles $\alpha$, $\beta$, $\gamma$ is its defect $\pi - \alpha - \beta - \gamma$ (@def:hyb-defect). This holds also when some vertices are ideal points, with the angle $0$ there.
 :::
 
@@ -56,7 +62,7 @@ In the first case the angle at $e^{i\beta}$ is $\beta$. The radius to $e^{i\beta
 
 ## Circles
 
-::: theorem thm:pdh-circles (Hyperbolic circles)
+::: theorem thm:pdh-circles (Hyperbolic circles) {lean="none: this library has not stated it yet"}
 In $\mathbb{D}$ and in $\mathbb{U}$, each hyperbolic circle is a Euclidean circle, and each Euclidean circle inside the model is a hyperbolic circle. The circle with the centre $0$ and the radius $r$ in $\mathbb{D}$ is $|z| = \tanh(r/2)$. The circle with the centre $x_0 + i y_0$ and the radius $r$ in $\mathbb{U}$ has the Euclidean centre $x_0 + i y_0 \cosh r$ and the Euclidean radius $y_0 \sinh r$.
 :::
 
@@ -70,7 +76,7 @@ So the hyperbolic centre is not the Euclidean centre: in $\mathbb{U}$ it lies be
 Hyperbolic circles of radius $1$ in $\mathbb{U}$ with the centres $i/2$, $i$ and $2i$ (dots). They are Euclidean circles, and each centre lies below the Euclidean centre. The three circles are congruent, since $z \mapsto 2z$ is an isometry.
 :::
 
-::: proposition prop:pdh-circumference (Circumference and area of a circle)
+::: proposition prop:pdh-circumference (Circumference and area of a circle) {lean="none: the proof is long and is left to a later pass"}
 A hyperbolic circle of radius $r$ has the circumference $2 \pi \sinh r$, and the disc it bounds has the area $4 \pi \sinh^2(r/2) = 2\pi (\cosh r - 1)$.
 :::
 

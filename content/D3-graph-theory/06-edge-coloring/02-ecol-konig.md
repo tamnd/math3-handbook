@@ -12,7 +12,7 @@ Let $\alpha$ and $\beta$ be two colors. The edges with these colors form a subgr
 
 ## The theorem
 
-::: theorem thm:ecol-konig (Kőnig's line coloring theorem)
+::: theorem thm:ecol-konig (Kőnig's line coloring theorem) {lean="none: Mathlib has no chromatic index; the swap along alternating paths is long"}
 Every bipartite graph $G$ has $\chi'(G) = \Delta(G)$.
 :::
 
@@ -58,7 +58,7 @@ Suppose that some vertex of $X$ has degree less than $\Delta$. Then the sum over
 
 The second proof uses Hall's theorem, through @thm:fctr-regular-bipartite. The first proof gives an algorithm and needs no theorem on matchings. Each proof gives a fact about matchings as a by-product.
 
-::: corollary cor:ecol-regular-bipartite (A matching through the vertices of largest degree)
+::: corollary cor:ecol-regular-bipartite (A matching through the vertices of largest degree) {lean="none: rests on Kőnig's line coloring theorem"}
 Every bipartite graph $G$ with at least one edge has a matching that covers all vertices of degree $\Delta(G)$. Its edges split into $\Delta(G)$ such matchings.
 :::
 

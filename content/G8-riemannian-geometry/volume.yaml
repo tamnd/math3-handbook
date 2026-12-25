@@ -1,0 +1,21 @@
+code: G8
+title: Riemannian Geometry
+slug: riemannian-geometry
+level: graduate
+year: 5
+budget: 450
+prerequisites: [G3, G4, G5]
+lean_lib: G8
+chapters:
+  - 01-riemannian-metrics
+  - 02-levi-civita-connection
+  - 03-geodesics-exponential-map
+  - 04-curvature
+  - 05-jacobi-fields
+  - 06-hopf-rinow-theorem
+  - 07-second-variation
+  - 08-cartan-hadamard-theorem
+  - 09-comparison-theorems
+  - 10-space-forms
+  - 11-symmetric-spaces
+  - 12-bochner-method

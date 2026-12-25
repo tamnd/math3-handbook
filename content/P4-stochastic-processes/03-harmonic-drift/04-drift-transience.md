@@ -4,7 +4,7 @@ title: Transience by test functions
 
 To prove transience with @thm:drift-recurrence-superharmonic we need a function that is superharmonic at every state. It is easier to check an inequality far out and to ignore a finite set of states near the origin. This section shows that a finite set does no harm.
 
-::: proposition prop:drift-transience-criterion (Transience by a test function)
+::: proposition prop:drift-transience-criterion (Transience by a test function) {lean="none: the proof rests on superharmonic functions along a path, which is not in Lean yet"}
 Let $P$ be irreducible. It is transient if and only if there are a finite nonempty set $F \subseteq S$ and a bounded function $f : S \to \mathbb{R}$ that is superharmonic on $S \setminus F$, with $f(x_0) < \min_F f$ for some $x_0 \notin F$.
 :::
 
@@ -21,7 +21,7 @@ $$ \mathbb{P}_x(\tau_F < \infty) \le \frac{f(x)}{\min_F f} . $$ {#eq:drift-escap
 
 ## The random walk in space
 
-P1 proved that the simple random walk on $\mathbb{Z}^3$ is transient, with bounds for the number of paths of each length (P1, @thm:polya-recurrence). In @fig:drift-zd the fraction of simulated walks that are back at $0$ levels off for $d = 3$. A test function proves this without counting, and in every dimension $d \ge 3$ at once.
+P1 proved that the simple random walk on $\mathbb{Z}^3$ is transient, with bounds for the number of paths of each length (@thm:polya-recurrence). In @fig:drift-zd the fraction of simulated walks that are back at $0$ levels off for $d = 3$. A test function proves this without counting, and in every dimension $d \ge 3$ at once.
 
 ::: figure fig:drift-zd {fig=p4-drift-zd width=1.0}
 The fraction of $20\,000$ simple random walks on $\mathbb{Z}^d$ from $0$ that are back at $0$ by the time $n$, for $d = 1$, $2$ and $3$, from numpy seed $11$. At $n = 10^4$ the fractions are $0.99$, $0.74$ and $0.34$. The dashed line is the return probability $0.3405$ in space (P1, Section 12.5).
@@ -33,7 +33,7 @@ where $e_1, \ldots, e_d$ are the unit vectors. Each term is a second difference,
 $$ \partial_i^2 g(z) = -\alpha |z|^{-\alpha - 2} + \alpha (\alpha + 2) z_i^2 |z|^{-\alpha - 4} , \qquad \sum_{i=1}^{d} \partial_i^2 g(z) = \alpha (\alpha + 2 - d) |z|^{-\alpha - 2} . $$ {#eq:drift-power-laplacian}
 For $0 < \alpha < d - 2$ the sum is negative, and there is room for the error of the approximation.
 
-::: proposition prop:drift-zd (The simple random walk on the lattice)
+::: proposition prop:drift-zd (The simple random walk on the lattice) {lean="none: the proof needs a Taylor estimate of a power of the norm along the simple walk on the lattice, a long estimate that is not in Lean yet"}
 Let $d \ge 3$ and $0 < \alpha < d - 2$, for example $\alpha = (d - 2)/2$. Let $f(x) = |x|^{-\alpha}$ for $x \in \mathbb{Z}^d$ with $x \ne 0$, and $f(0) = 1$. There is a number $R$ such that $f$ is superharmonic on $\{x : |x| \ge R\}$ for the simple random walk. In particular, the walk is transient.
 :::
 

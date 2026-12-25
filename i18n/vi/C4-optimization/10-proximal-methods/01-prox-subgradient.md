@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp dưới gradient"
 source: content/C4-optimization/10-proximal-methods/01-prox-subgradient.md
-source_hash: "c3ee8827"
+source_hash: "21ff13ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ lồi, hữu hạn khắp nơi, và c
 $$ x_k = x_{k-1} - \alpha_k g_{k-1} . $$ {#eq:prox-subgradient-step}
 N. Shor đề xuất nó vào những năm 1960 cho các bài toán lập kế hoạch lớn [@shor1985].
 
-::: algorithm alg:prox-subgradient (Phương pháp dưới gradient)
+::: algorithm alg:prox-subgradient (Phương pháp dưới gradient) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và một quy tắc trả về một dưới gradient tại mỗi điểm, một điểm xuất phát $x_0$, các hằng số $R$ và $G$, và một số bước $n$.
 1. đặt $x = x_0$ và $f_{\mathrm{best}} = f(x_0)$
 2. với $k = 1, 2, \dots, n$:
@@ -34,7 +34,7 @@ Khi $\alpha_k$ đủ nhỏ, số hạng ở giữa thắng, và bước này ti�
 
 ## Tốc độ
 
-::: theorem thm:prox-subgradient-rate (Tốc độ của phương pháp dưới gradient)
+::: theorem thm:prox-subgradient-rate (Tốc độ của phương pháp dưới gradient) {lean="none: Mathlib không có tốc độ hội tụ cho phương pháp dưới gradient"}
 Cho $f$ lồi trên $\mathbb{R}^n$ với một điểm cực tiểu $x^*$, cho $\lVert x_0 - x^* \rVert \le R$, và cho $\lVert g_{k-1} \rVert \le G$ với mỗi dưới gradient mà phương pháp dùng. Khi đó với mỗi $k \ge 1$
 $$ \min_{0 \le j \le k} f(x_j) - f^* \le \frac{R^2 + G^2 \sum_{j=1}^k \alpha_j^2}{2 \sum_{j=1}^k \alpha_j} . $$ {#eq:prox-subgradient-rate}
 Với bước cố định $\alpha_j = R/(G \sqrt{k})$ cho $j = 1, \dots, k$, cận là $RG/\sqrt{k}$. Với $\alpha_j = R/(G \sqrt{j})$, nó không quá $RG (2 + \ln k)/(2 \sqrt{k})$.
@@ -66,7 +66,7 @@ for i := range x {
 Vòng lặp của nó đếm từ $k = 0$, nên $k + 1$ là số thứ tự bước của @alg:prox-subgradient.
 
 ::: figure fig:prox-subgradient {fig=c4-prox-subgradient width=1}
-Phương pháp dưới gradient trên $f(x, y) = \lvert x \rvert + 2 \lvert y \rvert$ từ $(2, 1)$ với các bước $\alpha_k = 1/\sqrt{k}$. (a) Các tập mức $f = 1, 2, 3, 4$ và các điểm lặp $x_0, \dots, x_{24}$. Các điểm lặp nhảy qua lại trục $y = 0$, nơi $f$ có nếp gấp, và tiến tới điểm cực tiểu $0$. (b) Các giá trị $f(x_k)$ (chấm), giá trị tốt nhất đến lúc đó (nét liền) và cận @eq:prox-subgradient-rate (nét đứt), theo $k$ trên thang logarit. Các giá trị đi lên ở $499$ trong $1000$ bước đầu tiên. Giá trị tốt nhất là $0.332$ tại $k = 10$, $0.0313$ tại $k = 100$ và $1.6 \cdot 10^{-5}$ tại $k = 1000$, nơi cận là $0.343$.
+Phương pháp dưới gradient trên $f(x, y) = \lvert x \rvert + 2 \lvert y \rvert$ từ $(2, 1)$ với các bước $\alpha_k = 1/\sqrt{k}$. (a) Các tập mức $f = 1, 2, 3, 4$ và các điểm lặp $x_0, \dots, x_{24}$. Các điểm lặp nhảy qua lại trục $y = 0$, nơi $f$ có nếp gấp, và tiến tới điểm cực tiểu $0$. (b) Các giá trị $f(x_k)$ (chấm), giá trị tốt nhất đến lúc đó (nét liền) và cận @eq:prox-subgradient-rate (nét đứt), theo $k$ trên thang lôgarit. Các giá trị đi lên ở $499$ trong $1000$ bước đầu tiên. Giá trị tốt nhất là $0.332$ tại $k = 10$, $0.0313$ tại $k = 100$ và $1.6 \cdot 10^{-5}$ tại $k = 1000$, nơi cận là $0.343$.
 :::
 
 Bước đầu tiên dùng $g_0 = (1, 2)$ và $\alpha_1 = 1$ và rơi vào $x_1 = (1, -1)$, với $f(x_1) = 3$. Ở đây cận còn xa mới chặt, vì nó phải đúng cho hàm xấu nhất của lớp.

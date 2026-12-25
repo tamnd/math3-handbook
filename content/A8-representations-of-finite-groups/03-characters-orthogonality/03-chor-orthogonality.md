@@ -11,6 +11,9 @@ The **inner product of characters**, and more generally of class functions $\var
 $$ \langle \varphi, \psi \rangle = \frac{1}{|G|}\sum_{g \in G}\varphi(g)\overline{\psi(g)}. $$
 :::
 
+::: lean def:chor-inner-product
+:::
+
 It is a Hermitian inner product on $\mathcal{C}(G)$, since $\langle \varphi, \varphi \rangle = \frac{1}{|G|}\sum_g |\varphi(g)|^2 > 0$ for $\varphi \ne 0$. It is linear in the first slot and conjugate linear in the second. A2, @def:cip-hermitian-inner-product, puts the linear slot second, so $\langle \varphi, \psi \rangle$ here is $\langle \psi, \varphi \rangle$ there. With the classes $C_1, \dots, C_r$ and $\varphi(C)$ for the value on $C$,
 $$ \langle \varphi, \psi \rangle = \frac{1}{|G|}\sum_{k=1}^{r}|C_k|\,\varphi(C_k)\overline{\psi(C_k)}. $$
 For a character $\psi$ we have $\overline{\psi(g)} = \psi(g^{-1})$ by @prop:chor-basic, so $\langle \varphi, \psi \rangle = \frac{1}{|G|}\sum_g \varphi(g)\psi(g^{-1})$, a formula with no conjugates.
@@ -35,6 +38,9 @@ $$ \frac{1}{|G|}\sum_{g}\rho(g)_{ik}\,\rho(g^{-1})_{jl} = \frac{\delta_{kj}\delt
 Put $k = i$ and $l = j$, and add over $i$ and $j$. The left side becomes $\langle \chi, \chi \rangle$, and the right side becomes $\sum_{i, j}\delta_{ij}/n = n/n = 1$.
 :::
 
+::: lean thm:chor-orthogonality
+:::
+
 The proof gives more than the theorem: the matrix entries themselves are orthogonal. @fig:chor-orthogonality checks the theorem for $S_3$. The norm of the plane character is $\frac{1}{6}(1 \cdot 4 + 3 \cdot 0 + 2 \cdot 1) = 1$.
 
 ::: figure fig:chor-orthogonality {fig=a8-chor-orthogonality width=0.95}
@@ -53,9 +59,12 @@ For representations $V$ and $W$ of $G$, $\dim \operatorname{Hom}_G(V, W) = \lang
 For a representation $U$ with the matrices $\tau(g)$, let $p = \frac{1}{|G|}\sum_g \tau(g)$. Then $\tau(h)p = p$ for each $h$, so $p$ maps $U$ into $U^G$, and $p$ fixes each vector of $U^G$. So $p$ is a projection onto $U^G$, and $\dim U^G = \operatorname{tr}p = \frac{1}{|G|}\sum_g \chi_U(g)$, the formula of Chapter 2. By @thm:rgal-hom-invariants, $\operatorname{Hom}_G(V, W) = \operatorname{Hom}(V, W)^G$. By @prop:chor-constructions the character of $\operatorname{Hom}(V, W)$ is $\overline{\chi_V}\chi_W$. So $\dim \operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_g \chi_W(g)\overline{\chi_V(g)} = \langle \chi_W, \chi_V \rangle$. This is a real number, so it equals its conjugate $\langle \chi_V, \chi_W \rangle$.
 :::
 
+::: lean prop:chor-hom-dim
+:::
+
 By Maschke's theorem (Chapter 2), each representation $V$ is a direct sum of irreducible representations. Let $W_1, \dots, W_k$ be irreducible and pairwise not equivalent, with the characters $\chi_1, \dots, \chi_k$, and suppose that $V \cong W_1^{a_1} \oplus \dots \oplus W_k^{a_k}$. Then $\chi_V = a_1\chi_1 + \dots + a_k\chi_k$ by @prop:chor-constructions.
 
-::: corollary cor:chor-multiplicity (Multiplicities from characters)
+::: corollary cor:chor-multiplicity (Multiplicities from characters) {lean="none: the proof needs the decomposition of a representation into irreducible ones and the fact that the character determines the representation, which is left to a later pass"}
 In this decomposition, $a_i = \langle \chi_V, \chi_i \rangle$. So the number of summands equivalent to an irreducible $W$ is $\langle \chi_V, \chi_W \rangle$, in every decomposition of $V$.
 :::
 
@@ -65,7 +74,7 @@ By @thm:chor-orthogonality, $\langle \chi_V, \chi_i \rangle = \sum_j a_j\langle 
 
 This number is the multiplicity of $W$ in $V$, as in A6, @prop:ssm-isotypic. Here it comes from one sum over $G$.
 
-::: corollary cor:chor-determines (The character determines the representation)
+::: corollary cor:chor-determines (The character determines the representation) {lean="none: the proof needs the decomposition of a representation into irreducible ones and the fact that the character determines the representation, which is left to a later pass"}
 Two representations of $G$ with the same character are equivalent.
 :::
 
@@ -81,6 +90,9 @@ A representation $V \ne 0$ is irreducible exactly when $\langle \chi_V, \chi_V \
 
 ::: proof
 With the decomposition above, $\langle \chi_V, \chi_V \rangle = \sum_{i, j}a_ia_j\langle \chi_i, \chi_j \rangle = a_1^2 + \dots + a_k^2$. The $a_i$ are nonnegative integers, not all $0$. The sum is $1$ exactly when one $a_i$ is $1$ and the others are $0$, that is, when $V$ is irreducible.
+:::
+
+::: lean thm:chor-irreducibility
 :::
 
 The plane of the square has the character $2, -2, 0, 0, 0$ on the classes of $1$, $r^2$, $\{r, r^3\}$, $\{s, sr^2\}$ and $\{sr, sr^3\}$ of $D_4$, of sizes $1, 1, 2, 2, 2$. Its norm is $\frac{1}{8}(4 + 4) = 1$, so it is irreducible. The standard character of $S_4$ has the norm $\frac{1}{24}(9 + 6 \cdot 1 + 3 \cdot 1 + 0 + 6 \cdot 1) = 1$, so it is irreducible too. In general a norm of $2$ means two summands that are not equivalent, and a norm of $4$ means four irreducible summands that are pairwise not equivalent, or one irreducible summand that appears twice.

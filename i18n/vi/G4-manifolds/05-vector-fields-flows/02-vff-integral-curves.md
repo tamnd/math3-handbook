@@ -1,7 +1,7 @@
 ---
 title: Đường cong tích phân
 source: content/G4-manifolds/05-vector-fields-flows/02-vff-integral-curves.md
-source_hash: "a15965d6"
+source_hash: "d26d2b23"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một đường dòng của một trường trong $\mathbb{R}^n$ là một đư�
 Cho $X$ là một trường vectơ trơn trên $M$. Một **đường cong tích phân** của $X$ là một đường cong trơn $\gamma \colon J \to M$ trên một khoảng mở $J \subseteq \mathbb{R}$ sao cho
 $$ \gamma'(t) = X_{\gamma(t)} \qquad \text{với mọi } t \in J . $$ {#eq:vff-integral-curve}
 Nếu $0 \in J$, điểm $\gamma(0)$ là điểm xuất phát của nó.
+:::
+
+::: lean def:vff-integral-curve
 :::
 
 Trong một bản đồ $(U, (x^i))$, viết $\hat{\gamma}^i = x^i \circ \gamma$ cho các tọa độ của đường cong và $\hat{X}^i = X^i \circ \varphi^{-1}$ cho các thành phần của trường như các hàm trên $\varphi(U)$. Theo @def:tgt-velocity, $\gamma'(t) = \sum_i (\hat{\gamma}^i)'(t) \, \partial/\partial x^i$. Vậy chừng nào đường cong còn nằm trong $U$, @eq:vff-integral-curve là hệ phương trình vi phân
@@ -32,7 +35,7 @@ nằm trên $S^2$ và có vận tốc $(-r\sin(\alpha + t), r\cos(\alpha + t), 0
 
 Các định lý của N3 cho các nghiệm của @eq:vff-ode. Chúng cần một điều kiện Lipschitz trên toàn $\mathbb{R}^n$, nên trước hết ta cắt trường.
 
-::: lemma lem:vff-cutoff (Cắt một trường)
+::: lemma lem:vff-cutoff (Cắt một trường) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $F \colon W \to \mathbb{R}^n$ trơn trên một tập mở $W \subseteq \mathbb{R}^n$, và cho $\bar{B}$ là một quả cầu đóng trong $W$. Có một ánh xạ trơn $\tilde{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ bằng $F$ trên $\bar{B}$, triệt tiêu bên ngoài một tập con compact của $W$, và là [[lipschitz-map|ánh xạ Lipschitz]] trên $\mathbb{R}^n$.
 :::
 
@@ -54,13 +57,16 @@ Cho $X$ là một trường vectơ trơn trên $M$ và $p \in M$.
 3. Cho $J_p$ là hợp của các miền xác định của mọi đường cong tích phân xuất phát tại $p$. Nó là một khoảng mở, vì là hợp của các khoảng mở chứa $0$. Với $t \in J_p$, đặt $\gamma_p(t) = \gamma(t)$ với một đường cong $\gamma$ bất kỳ như vậy có miền xác định chứa $t$. Theo mục 2, giá trị này không phụ thuộc vào cách chọn $\gamma$. Gần mỗi $t$, $\gamma_p$ trùng với một đường cong tích phân, nên nó là một đường cong tích phân.
 :::
 
+::: lean thm:vff-integral-curves
+:::
+
 Đường cong $\gamma_p$ là **đường cong tích phân cực đại** của $X$ xuất phát tại $p$. Cực đại nghĩa là nó không thể được kéo dài thành một đường cong tích phân trên một khoảng lớn hơn. Trong N2, một đường dòng chỉ cần thuộc lớp $C^1$, nhưng theo lập luận của mục 1, các đường dòng của một trường trơn là trơn.
 
 ## Dòng tuyến tính trên xuyến
 
 Trên mặt xuyến, các đường cong tích phân của một trường hằng là các đường thẳng trong các bản đồ góc. Dáng điệu của chúng phụ thuộc vào hệ số góc, như trong @fig:vff-kronecker.
 
-::: proposition prop:vff-kronecker (Dòng Kronecker)
+::: proposition prop:vff-kronecker (Dòng Kronecker) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\alpha \in \mathbb{R}$, và cho $X = \partial/\partial u + \alpha \, \partial/\partial v$ trên mặt xuyến $T^2$ của @eq:smf-torus. Đường cong tích phân cực đại đi qua $\mathbf{x}(u_0, v_0)$ là
 $$ \gamma(t) = \mathbf{x}(u_0 + t, \ v_0 + \alpha t) , \qquad t \in \mathbb{R} . $$ {#eq:vff-kronecker}
 

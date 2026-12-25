@@ -12,11 +12,17 @@ $$ l ::= 0 \mid u \mid l + 1 \mid \max\,l\,l \mid \mathrm{imax}\,l\,l, $$
 where $u$ ranges over level variables. A numeral $n$ stands for $0 + 1 + \cdots + 1$. A valuation $\rho$ sends each variable to a natural number, and $[\![l]\!]_\rho$ is the value of $l$, with $\max$ and $\mathrm{imax}$ read as in @def:univ-imax. We write $l \le m$ when $[\![l]\!]_\rho \le [\![m]\!]_\rho$ for every valuation $\rho$, and $l \equiv m$ when $l \le m$ and $m \le l$.
 :::
 
+::: lean def:univ-level
+:::
+
 Lean writes the universe of level $l$ as `Sort l`, so `Prop` is `Sort 0` and `Type u` is `Sort (u + 1)`. In the type theory of Lean, two sorts `Sort l` and `Sort m` are definitionally equal exactly when $l \equiv m$ [@carneiro2019], and the kernel tests this, by a normal form of levels, whenever it compares two types. The new operation is `imax`.
 
 ::: definition def:univ-imax (imax)
 For natural numbers $a$ and $b$, let $\mathrm{imax}\,a\,b = 0$ if $b = 0$, and $\mathrm{imax}\,a\,b = \max\,a\,b$ if $b \ge 1$. Lean types a Π-type by the rule
 $$ \dfrac{\Gamma \vdash A : \mathrm{Sort}\,u \qquad \Gamma, x : A \vdash B : \mathrm{Sort}\,v}{\Gamma \vdash \Pi x{:}A.\,B : \mathrm{Sort}\,(\mathrm{imax}\,u\,v)}. $$
+:::
+
+::: lean def:univ-imax
 :::
 
 On closed levels, this rule is a pure type system with the sorts $\mathrm{Sort}\,n$, the axioms $\mathrm{Sort}\,n : \mathrm{Sort}\,(n + 1)$ and the rules $(\mathrm{Sort}\,m, \mathrm{Sort}\,n, \mathrm{Sort}\,(\mathrm{imax}\,m\,n))$, in the sense of @def:dept-pts. @fig:univ-imax gives the table of the operation.
@@ -38,6 +44,9 @@ So a Π-type is a proposition exactly when its codomain is a proposition. When t
 If $b = 0$, then $\mathrm{imax}\,a\,b = 0 \le \max\,a\,b$. If $b \ge 1$, then $\mathrm{imax}\,a\,b = \max\,a\,b \ge b \ge 1$. This gives both parts. For a Π-type with $A : \mathrm{Sort}\,u$ and $B : \mathrm{Sort}\,v$, part 1 says that $\mathrm{imax}\,u\,v = 0$ exactly when $v = 0$, and part 2 gives the level $\max\,u\,v$ when $v \ge 1$.
 :::
 
+::: lean prop:univ-imax-prop
+:::
+
 ## Deciding constraints
 
 When Lean checks a declaration, it meets constraints between levels. A definition asks that the universe of its body be the declared one, and a constructor of an inductive type in `Sort l` with $l \ge 1$ asks that the universe of each argument be at most $l$. Such constraints must hold for every value of the variables. The variables range over infinitely many values, but the next result reduces the check to finitely many cases.
@@ -51,6 +60,9 @@ Input: level expressions $l$ and $m$ in the variables $u_1, \dots, u_n$. Output:
 4. Return yes if step 3 succeeds in each case.
 :::
 
+::: lean alg:univ-levels
+:::
+
 ::: theorem thm:univ-level-decidable (Level constraints are decidable)
 @alg:univ-levels decides $l \le m$. So the relations $l \le m$ and $l \equiv m$ between level expressions are decidable.
 :::
@@ -59,6 +71,9 @@ Input: level expressions $l$ and $m$ in the variables $u_1, \dots, u_n$. Output:
 In a case $Z$, each valuation $\rho$ of the case gives a form of step 2 the same value as the expression, by induction on the expression. For $\mathrm{imax}\,l\,m$, the form of $m$ is $0$ or it has a part $u + k$ or a constant $c \ge 1$. In the first case the value of $m$ is 0, and in the other cases it is at least 1, since $u \ge 1$ in the case. So the rule of step 2 agrees with @def:univ-imax. Dropping $c$ keeps the value, since $u + k \ge k + 1 \ge c$.
 
 If step 3 succeeds, each part of the first form is at most a part of the second for each $\rho$ of the case, so $l \le m$ there. Suppose step 3 fails. If a part $u + k$ has no part $u + k'$ with $k' \ge k$, set $u = N$ and the other variables outside $Z$ to 1. The first form is at least $N + k$, and the second is at most the larger of a constant and $N + k - 1$, or a constant if $u$ is missing. For large $N$ this gives $[\![l]\!]_\rho > [\![m]\!]_\rho$. If $c$ fails, set all variables outside $Z$ to 1: the first form is at least $c$, and the second is $\max(d, 1 + k'_1, \dots) < c$. So $l \le m$ holds exactly when step 3 succeeds in each of the $2^n$ cases.
+:::
+
+::: lean thm:univ-level-decidable
 :::
 
 The check of step 3 is `leq` in `examples/F7/univ`:
@@ -102,7 +117,7 @@ A graph of level constraints and the verdicts of @alg:univ-levels. Each arrow fr
 
 A declaration with level variables is a family of declarations, one for each choice of the levels. This is **universe polymorphism**. Lean lists the variables of a declaration after its name: `List.{u}`, `ULift.{r, s}`. A use of the constant chooses the levels, and Lean finds them by unification where the user writes none.
 
-::: proposition prop:univ-polymorphism (Instances of a polymorphic declaration)
+::: proposition prop:univ-polymorphism (Instances of a polymorphic declaration) {lean="none: no kernel with level parameters is defined in Lean"}
 Let the kernel accept a declaration `c : A := t` with the level variables $u_1, \dots, u_n$. For any level expressions $l_1, \dots, l_n$, the instance with $u_i := l_i$ in $A$ and in $t$ is accepted as well.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-advanced-linear-algebra/11-tensor-products/exercises.md
-source_hash: "730c527d"
+source_hash: "56575def"
 translator: agent
 reviewed_by: ""
 ---
@@ -115,11 +115,17 @@ Trong Mathlib, tích tensor của hai module là `TensorProduct R M N`, viết l
 2. Giải thích phần nào của @thm:tp-basis được kiểm tra bởi điều này, và phần nào thì không.
 :::
 
+::: lean exr:tp-lean-finrank
+:::
+
 ::: exercise exr:tp-lean-trace {level=3 lean=true}
 Trong Mathlib, `A ⊗ₖ B` là tích Kronecker của các ma trận (sau `open scoped Kronecker`), được đánh chỉ số bởi các cặp, và `Matrix.trace_kronecker` là quy tắc 4 của @prop:tp-kronecker-rules.
 
 1. Tìm `Matrix.trace_kronecker` và `Matrix.det_kronecker` trong Mathlib và so sánh các phát biểu của chúng với @prop:tp-kronecker-rules và @prop:tp-kronecker-det. Vì sao `det_kronecker` cần một vành giao hoán còn `trace_kronecker` thì không?
 2. Chứng minh `Matrix.trace (A ⊗ₖ B) = Matrix.trace A * Matrix.trace B` cho các ma trận vuông trên một vành giao hoán mà không dùng `trace_kronecker`. (Các bổ đề `Matrix.kronecker_apply`, `Fintype.sum_prod_type` và `Finset.sum_mul_sum` sẽ giúp ích.)
+:::
+
+::: lean exr:tp-lean-trace
 :::
 
 ::: exercise exr:tp-rank-r-vs-c {level=3}
@@ -141,7 +147,7 @@ Biến $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ thành một không gian vec
 :::
 
 ::: exercise exr:tp-winograd {level=4 source=winograd1971}
-Chứng minh rằng tensor $\langle 2, 2, 2 \rangle$ của @eq:tp-matmul-tensor có hạng đúng bằng 7: không có thuật toán song tuyến tính nào nhân hai ma trận cỡ $2 \times 2$ bằng sáu phép nhân. Hãy theo bài báo của Winograd. Một cách là bắt đầu từ một phân tích có sáu số hạng, chọn một phép nhân có dạng tuyến tính theo $A$ khác không, và thu hẹp $A$ vào hạt nhân của dạng đó, để còn lại một ánh xạ song tuyến tính với ít phép nhân hơn. Việc đếm các đầu ra mà ánh xạ này vẫn phải tạo ra sẽ dẫn tới mâu thuẫn.
+Chứng minh rằng tensor $\langle 2, 2, 2 \rangle$ của @eq:tp-matmul-tensor có hạng đúng bằng 7: không có thuật toán song tuyến tính nào nhân hai ma trận cỡ $2 \times 2$ bằng sáu phép nhân. Hãy theo bài báo của Winograd. Một cách là bắt đầu từ một phân tích có sáu số hạng và chọn một phép nhân có dạng tuyến tính theo $A$ khác không. Sau đó thu hẹp $A$ vào hạt nhân của dạng đó, để còn lại một ánh xạ song tuyến tính với ít phép nhân hơn. Việc đếm các đầu ra mà ánh xạ này vẫn phải tạo ra sẽ dẫn tới mâu thuẫn.
 :::
 
 ::: exercise exr:tp-alphatensor {level=4 source=fawzi2022 compute=true}

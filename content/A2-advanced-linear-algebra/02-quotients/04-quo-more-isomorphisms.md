@@ -18,7 +18,7 @@ Let $T \colon U \to (U + W)/W$ send $u$ to $u + W$. It is linear, since it is th
 ::: lean thm:quo-second-isomorphism
 :::
 
-The theorem says that adding $W$ to $U$ adds as much as $U$ has outside $W$. In finite dimension, @thm:quo-dimension turns @eq:quo-second-iso into
+The theorem says that adding $U$ to $W$ adds as much as $U$ has outside $W$. In finite dimension, @thm:quo-dimension turns @eq:quo-second-iso into
 $$ \dim U - \dim (U \cap W) = \dim (U + W) - \dim W , $$
 which is the dimension formula for sums of A1 (@thm:dimension-of-sum). @fig:quo-diamond draws the four spaces with the two quotients that the theorem matches.
 
@@ -41,6 +41,9 @@ $$ (V/U) / (W/U) \cong V/W . $$ {#eq:quo-third-iso}
 The set $W/U$ of the cosets $w + U$ with $w$ in $W$ is closed under the operations of $V/U$, so it is a subspace. Let $T \colon V/U \to V/W$ send $v + U$ to $v + W$. It is well defined by @thm:quo-universal, applied to the quotient map $V \to V/W$, which is zero on $U$ since $U \subseteq W$. It is onto. Its kernel is the set of $v + U$ with $v$ in $W$, which is $W/U$. Now apply @thm:quo-first-isomorphism.
 :::
 
+::: lean thm:quo-third-isomorphism
+:::
+
 In words: taking the quotient by $U$ and then by the image of $W$ is the same as taking the quotient by $W$ at once. @fig:quo-third-isomorphism shows the three maps.
 
 ::: figure fig:quo-third-isomorphism {fig=a2-quo-third-isomorphism width=0.8}
@@ -57,6 +60,9 @@ Let $U$ be a subspace of $V$, with the quotient map $q \colon V \to V/U$. The ma
 
 ::: proof
 The preimage $q^{-1}(S)$ is a subspace, since $q$ is linear. It contains $U = q^{-1}(0)$. Since $q$ is onto, $q(q^{-1}(S)) = S$. If $W$ contains $U$, then $q^{-1}(q(W))$ is the set of $v$ with $v + U = w + U$ for some $w$ in $W$, that is, $v \in w + U \subseteq W$. So $q^{-1}(q(W)) = W$. Both maps keep inclusion, as images and preimages do.
+:::
+
+::: lean thm:quo-correspondence
 :::
 
 So the subspaces of $V/U$ are a copy of the part of the subspaces of $V$ that lies above $U$. For example, the lines of $\mathbb{R}^3/L$, for a line $L$, match the planes of $\mathbb{R}^3$ that contain $L$.

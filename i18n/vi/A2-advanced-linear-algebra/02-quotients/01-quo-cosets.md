@@ -1,7 +1,7 @@
 ---
 title: Lớp kề
 source: content/A2-advanced-linear-algebra/02-quotients/01-quo-cosets.md
-source_hash: "0558e956"
+source_hash: "5a5173e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Trong chương này $V$ là một không gian vectơ trên một trường $F$ v
 ::: definition def:quo-coset (Lớp kề)
 Với $v$ thuộc $V$, **lớp kề** của $W$ qua $v$ là tập
 $$ v + W = \{v + w : w \in W\} . $$
+:::
+
+::: lean def:quo-coset
 :::
 
 Với một đường thẳng $W$ trong $\mathbb{R}^2$, các lớp kề là các đường thẳng song song với $W$, như trong @fig:quo-opening. Với một mặt phẳng $W$ trong $\mathbb{R}^3$, chúng là các mặt phẳng song song với $W$ (@fig:quo-cosets-planes). Lớp kề $0 + W$ chính là $W$.
@@ -40,7 +43,7 @@ Vậy một lớp kề có nhiều tên gọi. Mỗi vectơ của lớp kề là
 Cho $A$ là một ma trận $m \times n$ trên $F$, với không gian null $N(A)$, và cho $x_p$ là một nghiệm của $Ax = b$. Theo @thm:solution-structure, tập nghiệm là lớp kề $x_p + N(A)$. Ví dụ, trên $\mathbb{R}$ các nghiệm của $x + y + z = 3$ tạo thành mặt phẳng $(1, 1, 1) + W$, trong đó $W$ là mặt phẳng $x + y + z = 0$. Đại diện $(3, 0, 0)$ gọi tên cùng lớp kề đó, vì $(3, 0, 0) - (1, 1, 1) = (2, -1, -1)$ thuộc $W$.
 :::
 
-Một lớp kề của một không gian con còn được gọi là một [không gian con affine]{.idx}. A1 đã vẽ tập nghiệm của các hệ dưới dạng những đường thẳng và mặt phẳng không đi qua gốc tọa độ; đó là các không gian con affine.
+Một lớp kề của một không gian con còn được gọi là một [không gian con afin]{.idx}. A1 đã vẽ tập nghiệm của các hệ dưới dạng những đường thẳng và mặt phẳng không đi qua gốc tọa độ; đó là các không gian con afin.
 
 ::: pitfall pit:quo-coset-not-subspace (Một lớp kề hiếm khi là không gian con)
 Lớp kề $v + W$ là một không gian con chỉ khi nó là $W$. Một không gian con chứa 0, và 0 thuộc $v + W$ khi và chỉ khi $-v$, và do đó $v$, thuộc $W$. Khi đó $v + W = W$ theo @prop:quo-coset-equal. Mặt phẳng $x + y + z = 3$ không phải là một không gian con của $\mathbb{R}^3$, nhưng nó là một phần tử của không gian thương ở mục sau.

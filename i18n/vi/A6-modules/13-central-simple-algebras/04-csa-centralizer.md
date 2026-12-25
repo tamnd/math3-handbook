@@ -1,7 +1,7 @@
 ---
 title: Định lý tâm hóa tử kép
 source: content/A6-modules/13-central-simple-algebras/04-csa-centralizer.md
-source_hash: "76bc665f"
+source_hash: "839c8022"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $B$ là một đại số con của một đại số $A$. **Tâm hóa tử 
 $$ C_A(B) = \{ x \in A : xb = bx \text{ với mọi } b \in B \} . $$
 :::
 
+::: lean def:csa-centralizer
+:::
+
 Tập $C_A(B)$ là một đại số con của $A$. Ngoài ra $C_A(A)$ là tâm của $A$, $C_A(k) = A$, và $B \subseteq B'$ cho $C_A(B') \subseteq C_A(B)$. Mỗi đại số con nằm trong tâm hóa tử của tâm hóa tử của nó: $B \subseteq C_A(C_A(B))$. Nếu $B$ giao hoán thì $B \subseteq C_A(B)$.
 
 **Số phức trong các quaternion.** Đặt $\mathbb{C} = \mathbb{R} + \mathbb{R}i$ trong $\mathbb{H}$. Chứng minh của @prop:csa-quaternion-simple cho $ix - xi = 2x_2\, ij - 2x_3\, j$ với $a = -1$. Vậy $x$ giao hoán với $i$ đúng khi $x_2 = x_3 = 0$, và $C_{\mathbb{H}}(\mathbb{C}) = \mathbb{C}$. Ở đây $\dim \mathbb{C} \cdot \dim C_{\mathbb{H}}(\mathbb{C}) = 2 \cdot 2 = \dim \mathbb{H}$.
@@ -23,7 +26,7 @@ Tập $C_A(B)$ là một đại số con của $A$. Ngoài ra $C_A(A)$ là tâm 
 
 ## Định lý
 
-::: lemma lem:csa-centralizer-tensor (Tâm hóa tử trong một tích tensor)
+::: lemma lem:csa-centralizer-tensor (Tâm hóa tử trong một tích tensor) {lean="none: chứng minh cần một cơ sở của nhân tử trường và một lập luận theo tọa độ trong tích tensor, một lập luận dài mà Lean chưa có"}
 Cho $B$ là một đại số con của $A$, và cho $E$ là một đại số. Trong $A \otimes E$,
 $$ C_{A \otimes E}(B \otimes 1) = C_A(B) \otimes E . $$
 :::
@@ -32,7 +35,7 @@ $$ C_{A \otimes E}(B \otimes 1) = C_A(B) \otimes E . $$
 Vế phải nằm trong vế trái. Cho $z = \sum_t a_t \otimes e_t$ giao hoán với $B \otimes 1$, trong đó các $e_t$ độc lập tuyến tính. Với $b \in B$, $0 = \sum_t (ba_t - a_tb) \otimes e_t$, nên mỗi $ba_t = a_tb$ theo @thm:tnsm-free. Vậy mỗi $a_t \in C_A(B)$.
 :::
 
-::: theorem thm:csa-double-centralizer (Định lý tâm hóa tử kép)
+::: theorem thm:csa-double-centralizer (Định lý tâm hóa tử kép) {lean="none: định lý tâm hóa tử kép không có trong Mathlib"}
 Cho $A$ là đại số đơn tâm trên $k$, cho $B$ là một đại số con đơn của $A$, và đặt $C = C_A(B)$.
 
 1. $C$ đơn, và $\dim_k B \cdot \dim_k C = \dim_k A$.
@@ -58,7 +61,7 @@ Với phần 3, tâm của $C$ bây giờ là $k$. Theo @lem:csa-commuting, $b \
 
 Một trường con của $A$ là một đại số con đồng thời là một trường. Nó chứa $k$, vì nó là một đại số con.
 
-::: proposition prop:csa-maximal-subfield (Trường con tối đại)
+::: proposition prop:csa-maximal-subfield (Trường con tối đại) {lean="none: chứng minh dựa vào định lý tâm hóa tử kép, mà Lean chưa có"}
 Cho $A$ là đại số đơn tâm trên $k$ có bậc $n$, và cho $K$ là một trường con của $A$. Khi đó $[K : k] \leq n$, với dấu bằng đúng khi $C_A(K) = K$. Nếu $A = D$ là một đại số chia thì $K$ là một trường con tối đại của $D$ (một trường con không nằm trong trường con nào lớn hơn) đúng khi $[K : k] = n$.
 :::
 

@@ -1,0 +1,10 @@
+key: levy1965
+type: article
+authors: [Azriel Lévy]
+title: A hierarchy of formulas in set theory
+journal: Memoirs of the American Mathematical Society
+number: 57
+year: 1965
+doi: 10.1090/memo/0057
+open: false
+note: Classifies the formulas of set theory by their blocks of unbounded quantifiers. The Delta_0, Sigma_n and Pi_n formulas of set theory come from this work.

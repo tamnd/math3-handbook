@@ -1,7 +1,7 @@
 ---
 title: Nhân Peano
 source: content/C1-numerical-analysis/06-quadrature/03-qdr-peano.md
-source_hash: "a0f14a4c"
+source_hash: "a168befa"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,10 @@ $$ K(t) = \frac{1}{m!} \, E\bigl( x \mapsto (x - t)_+^{m} \bigr) , \qquad a \le 
 trong đó $E$ tác động lên $(x - t)_+^{m}$ như một hàm của $x$.
 :::
 
-::: theorem thm:qdr-peano (Định lý nhân Peano)
+::: lean def:qdr-peano-kernel
+:::
+
+::: theorem thm:qdr-peano (Định lý nhân Peano) {lean="none: chứng minh cần nhân Peano của một công thức và định lý Taylor với phần dư dạng tích phân, và nó dài"}
 Cho $E$ là sai số của một công thức trên $[a, b]$ với các nút trong $[a, b]$ và bậc chính xác ít nhất $m$, và cho $f \in C^{m + 1}[a, b]$. Khi đó
 $$ E(f) = \int_a^b K(t) \, f^{(m + 1)}(t) \, dt . $$ {#eq:qdr-peano}
 Nếu $K$ không đổi dấu trên $[a, b]$ thì có một $\xi \in [a, b]$ với

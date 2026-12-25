@@ -20,8 +20,14 @@ $$ \langle T^*(w_1 + cw_2), v \rangle = \langle w_1 + cw_2, Tv \rangle = \langle
 The two conjugates from the first slot cancel. So $T^*(w_1 + cw_2) = T^*w_1 + cT^*w_2$.
 :::
 
+::: lean thm:cip-adjoint-exists
+:::
+
 ::: definition def:cip-adjoint (Adjoint)
 The map $T^*$ of @thm:cip-adjoint-exists is the **adjoint** of $T$.
+:::
+
+::: lean def:cip-adjoint
 :::
 
 The conjugate of @eq:cip-adjoint gives the same rule with the slots swapped: $\langle v, T^*w \rangle = \langle Tv, w \rangle$.

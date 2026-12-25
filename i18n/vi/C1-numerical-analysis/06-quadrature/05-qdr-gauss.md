@@ -1,7 +1,7 @@
 ---
 title: Cầu phương Gauss
 source: content/C1-numerical-analysis/06-quadrature/05-qdr-gauss.md
-source_hash: "912b3a31"
+source_hash: "09194210"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Cho $\omega \ge 0$ là một hàm trọng trên $[a, b]$ với $\int_a^b \omega 
 Công thức Gauss với $n$ nút cho hàm trọng $\omega$ là công thức nội suy (@prop:qdr-interpolatory) có các nút $x_1, \dots, x_n$ là các không điểm của $p_n$. Phép lấy tích phân bằng các công thức Gauss được gọi là **cầu phương Gauss**. Với $\omega = 1$ trên $[-1, 1]$, khi $p_n$ là một bội của đa thức Legendre $P_n$, nó được gọi là cầu phương Gauss-Legendre.
 :::
 
+::: lean def:qdr-gauss
+:::
+
 ::: theorem thm:qdr-gauss-exact (Tính chính xác của các công thức Gauss)
 Công thức Gauss với $n$ nút chính xác với mọi đa thức bậc không quá $2n - 1$.
 :::
 
 ::: proof
 Cho $\deg q \le 2n - 1$. Chia cho $p_n$: $q = s \, p_n + r$ với $\deg s \le n - 1$ và $\deg r \le n - 1$. Khi đó $\int \omega s p_n = \langle s, p_n \rangle = 0$, vì $p_n$ trực giao với mọi đa thức bậc thấp hơn, và do đó $I(q) = I(r)$. Tại các nút, $p_n(x_j) = 0$, nên $Q_n(q) = Q_n(r)$. Công thức là nội suy với $n$ nút, nên nó chính xác với $r$, và $Q_n(q) = Q_n(r) = I(r) = I(q)$.
+:::
+
+::: lean thm:qdr-gauss-exact
 :::
 
 Không công thức nào với $n$ nút chính xác với mọi đa thức bậc $2n$: hãy áp dụng nó cho $\prod_j (x - x_j)^{2}$, điều mà @exr:qdr-no-degree-2n làm. Vậy các công thức Gauss có bậc cao nhất có thể.
@@ -34,13 +40,16 @@ Các trọng số của một công thức Gauss là dương, và $\sum_j w_j = 
 Đa thức $\ell_j^{2}$ có bậc $2n - 2$, nên công thức chính xác với nó: $\int \omega \ell_j^{2} = \sum_i w_i \ell_j(x_i)^{2} = w_j$. Vế trái dương, vì $\ell_j^{2} \ge 0$ và nó không bằng không trên bất kỳ khoảng nào. Tổng là công thức áp dụng cho $f = 1$.
 :::
 
+::: lean prop:qdr-gauss-weights-positive
+:::
+
 Vậy $\sum_j \lvert w_j \rvert = \int \omega$, và công thức không bao giờ khuếch đại các sai số trong các giá trị của $f$, khác với các công thức Newton-Cotes của @sec:qdr-interpolatory. Với Gauss-Legendre và $n = 3$, các nút là $0, \pm \sqrt{3/5}$ với các trọng số $\frac{8}{9}, \frac{5}{9}, \frac{5}{9}$. Với $\int_{-1}^{1} e^{x}$, các công thức với $n = 2$ và $3$ có các sai số $7.7 \cdot 10^{-3}$ và $6.5 \cdot 10^{-5}$, so với $1.2 \cdot 10^{-2}$ của công thức Simpson với ba giá trị.
 
 Một ví dụ thứ hai: với $\omega(x) = (1 - x^{2})^{-1/2}$ trên $[-1, 1]$, các đa thức trực giao là các đa thức Chebyshev $T_n$ của @def:bap-chebyshev-t. Các nút là $\cos((2j - 1)\pi/(2n))$, và mọi trọng số đều bằng $\pi/n$. Công thức Gauss-Chebyshev này là công thức trung điểm cho $\int_0^\pi F(\theta) \, d\theta$ sau phép đổi biến $x = \cos \theta$.
 
 ## Sai số và sự hội tụ
 
-::: theorem thm:qdr-gauss-error (Sai số của các công thức Gauss)
+::: theorem thm:qdr-gauss-error (Sai số của các công thức Gauss) {lean="none: chứng minh cần nội suy Hermite và sai số của nó, mà Mathlib không có"}
 Cho $f \in C^{2n}[a, b]$ và cho $\ell(x) = \prod_{j = 1}^{n} (x - x_j)$. Có một $\xi \in [a, b]$ với
 $$ I(f) - Q_n(f) = \frac{f^{(2n)}(\xi)}{(2n)!} \int_a^b \omega(x) \, \ell(x)^{2} \, dx . $$ {#eq:qdr-gauss-error}
 :::
@@ -53,7 +62,7 @@ Với Gauss-Legendre, $\int_{-1}^{1} \ell^{2} = \frac{2^{2n + 1} (n!)^{4}}{(2n +
 
 Công thức sai số cần $2n$ đạo hàm. Tính dương cho sự hội tụ mà không cần đạo hàm nào.
 
-::: theorem thm:qdr-gauss-convergence (Sự hội tụ của các công thức Gauss)
+::: theorem thm:qdr-gauss-convergence (Sự hội tụ của các công thức Gauss) {lean="none: chứng minh cần xấp xỉ đều tốt nhất bằng đa thức, mà Mathlib không có"}
 Cho $[a, b]$ bị chặn và $f$ liên tục trên đó. Khi đó
 $$ \lvert I(f) - Q_n(f) \rvert \le 2 \Bigl( \int_a^b \omega \Bigr) E_{2n - 1}(f) , $$ {#eq:qdr-gauss-convergence}
 trong đó $E_{2n - 1}(f)$ là sai số của xấp xỉ đều tốt nhất bởi các đa thức bậc không quá $2n - 1$. Vậy $Q_n(f) \to I(f)$ khi $n \to \infty$.
@@ -106,7 +115,7 @@ return x, w
 
 Phép thử Go kiểm tra các nút với $n = 5$ so với các bảng đến $10^{-15}$. Với các hàm trọng tổng quát, hệ thức truy hồi ba số hạng cho một phương pháp gọn hơn.
 
-::: proposition prop:qdr-golub-welsch (Golub-Welsch)
+::: proposition prop:qdr-golub-welsch (Golub-Welsch) {lean="none: Mathlib không có đa thức trực giao cho một hàm trọng tổng quát, cũng không có các công thức Gauss"}
 Cho các đa thức trực giao monic thỏa mãn @eq:bap-three-term với các số $\alpha_k$ và $\beta_k > 0$, và cho $J_n$ là ma trận ba đường chéo đối xứng với đường chéo $\alpha_0, \dots, \alpha_{n - 1}$ và các phần tử ngoài đường chéo $\sqrt{\beta_1}, \dots, \sqrt{\beta_{n - 1}}$. Khi đó các nút của công thức Gauss với $n$ nút là các trị riêng của $J_n$. Nếu $v^{(j)}$ là một vectơ riêng đơn vị ứng với $x_j$ thì trọng số là $w_j = \bigl( \int \omega \bigr) (v^{(j)}_1)^{2}$.
 :::
 

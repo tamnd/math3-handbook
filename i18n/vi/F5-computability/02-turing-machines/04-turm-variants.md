@@ -1,7 +1,7 @@
 ---
 title: Các biến thể
 source: content/F5-computability/02-turing-machines/04-turm-variants.md
-source_hash: "d2e16b66"
+source_hash: "8dee05c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Máy của D12 (@def:npc-turing-machine) có một băng với các ô $0, 1, 2, \dots$, và một bước sang trái tại ô $0$ giữ đầu đọc ở ô $0$. Gọi một máy của @def:turm-machine với một băng như vậy là một *máy một chiều*. Các lần chạy của nó được định nghĩa như trong @def:turm-configuration, với $i - 1$ được thay bằng $\max(i - 1, 0)$ cho một bước sang trái.
 
-::: theorem thm:turm-one-way (Băng một chiều và băng hai chiều)
+::: theorem thm:turm-one-way (Băng một chiều và băng hai chiều) {lean="none: chứng minh dựng một phép mô phỏng máy này bằng máy khác, và chứng minh này dài"}
 1. Với mọi máy một chiều $M$, có một máy $M'$ với một băng hai chiều sao cho, trên mọi đầu vào, $M'$ dừng đúng khi $M$ dừng. Khi đó nó có cùng băng trên các ô $0, 1, 2, \dots$, một dấu $\triangleright$ trên ô $-1$, và các ký hiệu trống trên các ô $-2, -3, \dots$. Nếu $M$ dừng sau $t$ bước, thì $M'$ dừng sau nhiều nhất $2t + 2$ bước.
 2. Với mọi máy $M$ với một băng hai chiều, có một máy một chiều $M'$ sao cho, trên mọi đầu vào, $M'$ dừng đúng khi $M$ dừng, và sau cùng số bước. Băng của $M'$ chứa băng của $M$ được gấp lại tại ô $0$.
 :::
@@ -27,7 +27,7 @@ Máy của D12 (@def:npc-turing-machine) có một băng với các ô $0, 1, 2,
 
 Một máy có thể dùng một bảng chữ cái hữu hạn bất kỳ, và một bảng chữ cái lớn tiết kiệm bước và trạng thái. Nhưng hai ký hiệu là đủ. Cố định $\ell \ge 1$ với $2^\ell \ge |\Gamma|$ và một mã $c \colon \Gamma \to \{ \sqcup, 1 \}^\ell$ là đơn ánh và có $c(\sqcup) = \sqcup^\ell$. Mã của một băng thay mỗi ô bằng khối $\ell$ ô chứa mã của ký hiệu của nó.
 
-::: proposition prop:turm-two-symbols (Hai ký hiệu là đủ)
+::: proposition prop:turm-two-symbols (Hai ký hiệu là đủ) {lean="none: chứng minh dựng một phép mô phỏng máy này bằng máy khác, và chứng minh này dài"}
 Với mọi máy Turing $M$ với bảng chữ cái băng $\Gamma$, có một máy $M_2$ với bảng chữ cái băng $\{ \sqcup, 1 \}$ có tính chất sau. Trên mã của mọi từ $w$, $M_2$ dừng đúng khi $M$ dừng trên $w$, và khi đó dừng với mã của băng cuối cùng của $M$. Nếu $M$ dừng sau $t$ bước, $M_2$ dừng sau nhiều nhất $(3\ell + 2)t + \ell$ bước.
 :::
 
@@ -43,6 +43,9 @@ Các đầu vào và đầu ra đơn phân chỉ dùng $1$ và $\sqcup$, nên v�
 Một **máy Turing nhiều băng** với $k \ge 1$ băng có $k$ băng, mỗi băng có đầu đọc riêng, và một hàm chuyển
 $$ \delta \colon Q \times \Gamma^k \rightharpoonup \Gamma^k \times \{ \mathrm{L}, \mathrm{R}, \mathrm{S} \}^k \times Q . $$
 Trong một bước, nó đọc $k$ ký hiệu dưới các đầu đọc, viết một ký hiệu dưới mỗi đầu đọc, dịch mỗi đầu đọc sang trái, sang phải hoặc không dịch ($\mathrm{S}$, đứng yên), và đổi trạng thái. Đầu vào nằm trên băng $1$ với các băng khác trống, đầu ra được đọc trên băng $1$ như trong @def:turm-computable, và các băng khác có thể chứa bất cứ gì khi dừng.
+:::
+
+::: lean def:turm-multitape
 :::
 
 Máy Pal2 với hai băng quyết định các xâu đối xứng trong một số tuyến tính các bước. Nó sao chép đầu vào sang băng $2$, đưa đầu đọc của băng $1$ về đầu, rồi đọc băng $1$ theo chiều xuôi trong khi đọc băng $2$ theo chiều ngược, xóa băng $1$ trong lúc đi. Trên một xâu đối xứng độ dài $n$, nó mất $3n + 4$ bước. Với một băng, Pal mất $\frac{(n + 1)(n + 2)}{2} + 1$ bước, và nửa bên trái của @fig:turm-slowdown so sánh hai máy.
@@ -62,7 +65,7 @@ Ba băng thành một băng. Ở trên, một máy với ba băng, các đầu �
 6. đặt $q \leftarrow p$ và đi tới bước 3
 :::
 
-::: theorem thm:turm-multitape (Một băng mô phỏng nhiều băng)
+::: theorem thm:turm-multitape (Một băng mô phỏng nhiều băng) {lean="none: chứng minh dựng một phép mô phỏng máy này bằng máy khác, và chứng minh này dài"}
 Với mọi máy Turing nhiều băng $M$ với $k$ băng, có một máy Turing $M'$ với một băng tính cùng hàm bộ phận. Nếu $M$ dừng sau $t$ bước trên một đầu vào độ dài $n$, thì $M'$ mô phỏng $t$ bước đó và dừng trong nhiều nhất
 $$ (t + 1)(2n + 2t + 2k + 5) + 2n + 3 $$ {#eq:turm-square-bound}
 bước, với $n$ được đọc là $1$ khi đầu vào rỗng. Sau đó nó cần thêm $O(n + t)$ bước để viết đầu ra. Vậy $M'$ mất $O((n + t)^2)$ bước, tức là $O(t^2)$ khi $t \ge n$.

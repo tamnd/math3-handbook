@@ -1,0 +1,12 @@
+key: bayerdiaconis1992
+type: article
+authors: [Dave Bayer, Persi Diaconis]
+title: Trailing the Dovetail Shuffle to its Lair
+journal: The Annals of Applied Probability
+volume: 2
+number: 2
+pages: 294-313
+year: 1992
+doi: 10.1214/aoap/1177005705
+open: true
+note: The chance of each order of a deck after any number of riffle shuffles, and sharp bounds on the distance to the uniform law.

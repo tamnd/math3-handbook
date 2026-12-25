@@ -101,7 +101,7 @@ Let $2^k$ be the heaviest weight on the balance. The other weights on the balanc
 
 So the rule of the problem is: at every moment, the heaviest weight placed so far is on the left.
 
-**Which weight to add?** The heaviest weight is a poor choice: once it is down, it is the heaviest weight on the balance for the rest of the process, so it changes the rule for every weight after it. The lightest weight, 1, is the opposite. It is never the heaviest weight on the balance, except when it is placed first, so it changes nothing for the other weights. This is the weight to add.
+**Which weight to add?** The heaviest weight is a poor choice. Once it is down, it is the heaviest weight on the balance for the rest of the process, so it changes the rule for every weight after it. The lightest weight, 1, is the opposite. It is never the heaviest weight on the balance, except when it is placed first, so it changes nothing for the other weights. This is the weight to add.
 
 ::: proposition prop:atk-balance (The balance problem)
 The number of ways to place the weights $1, 2, 4, \dots, 2^{n-1}$ is
@@ -111,7 +111,7 @@ $$ f(n) = 1 \cdot 3 \cdot 5 \cdots (2n - 1) . $$
 ::: proof
 First we compare two problems. Placing the weights $2, 4, \dots, 2^{n-1}$ is the same as placing $1, 2, \dots, 2^{n-2}$: halve every weight, and the comparisons do not change. So there are $f(n - 1)$ ways to place the $n - 1$ heavier weights.
 
-Take a valid placement of all $n$ weights and delete the step that places the weight 1. What remains is a placement of the weights $2, 4, \dots, 2^{n-1}$, and it is valid: at each moment the heaviest weight on the balance, other than the weight 1, is the same as before, and by @lem:atk-heaviest it was on the left. (At the moment when the weight 1 was the only weight on the balance, the shorter placement has nothing on the balance, and there is nothing to check.)
+Take a valid placement of all $n$ weights and delete the step that places the weight 1. What remains is a placement of the weights $2, 4, \dots, 2^{n-1}$. It is valid: at each moment the heaviest weight on the balance, other than the weight 1, is the same as before, and by @lem:atk-heaviest it was on the left. (At the moment when the weight 1 was the only weight on the balance, the shorter placement has nothing on the balance, and there is nothing to check.)
 
 Conversely, take a valid placement of the $n - 1$ heavier weights. Its steps are a list of $n - 1$ placements, and we can insert the weight 1 in $n$ positions: before the first step, between two steps, or after the last. If we insert it first, it is the heaviest weight on the balance, so by @lem:atk-heaviest it must go on the left: 1 way. If we insert it at one of the other $n - 1$ positions, a heavier weight is already on the balance. The heaviest weight is then the same as without the weight 1, and the weight 1 may go on either pan: 2 ways. The other steps stay valid, since the weight 1 is never the heaviest weight after a heavier one is down.
 

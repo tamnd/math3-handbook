@@ -1,17 +1,20 @@
 ---
 title: Định lý hàm tử liên hợp đặc biệt
 source: content/F6-category-theory/07-adjoint-functor-theorems/06-aft-special.md
-source_hash: "6946171e"
+source_hash: "ef04ba03"
 translator: agent
 reviewed_by: ""
 ---
 
-Điều kiện tập nghiệm phụ thuộc vào hàm tử $G$, và mỗi hàm tử mới cần một chặn mới về cỡ. Định lý hàm tử liên hợp đặc biệt thay điều kiện đó bằng hai điều kiện chỉ trên phạm trù $\mathcal{D}$. Điều kiện thứ nhất chặn các vật con của mỗi vật, và điều kiện thứ hai đòi một tập các vật phân biệt được các cấu xạ.
+Điều kiện tập nghiệm phụ thuộc vào hàm tử $G$, và mỗi hàm tử mới cần một cận mới về cỡ. Định lý hàm tử liên hợp đặc biệt thay điều kiện đó bằng hai điều kiện chỉ trên phạm trù $\mathcal{D}$. Điều kiện thứ nhất chặn các vật con của mỗi vật, và điều kiện thứ hai đòi một tập các vật phân biệt được các cấu xạ.
 
 ## Vật con
 
 ::: definition def:aft-subobject (Vật con)
 Cho $X$ là một vật của một phạm trù $\mathcal{C}$. Hai [[monomorphism|đơn cấu]] $m \colon A \to X$ và $m' \colon A' \to X$ là tương đương khi $m = m' \circ u$ với một đẳng cấu $u \colon A \to A'$. Một **vật con** của $X$ là một lớp tương đương của các đơn cấu vào $X$. Ta viết $\operatorname{Sub}(X)$ cho các vật con của $X$, và $[m] \le [m']$ khi $m = m' \circ u$ với một cấu xạ $u$ nào đó.
+:::
+
+::: lean def:aft-subobject
 :::
 
 Cấu xạ $u$ trong $m = m' \circ u$ là duy nhất, vì $m'$ là một đơn cấu, và nó là một đơn cấu, vì $m$ là đơn cấu. Nếu $[m] \le [m']$ và $[m'] \le [m]$, thì $m = m' \circ u$ và $m' = m \circ u'$, nên $m \circ u' \circ u = m$ và $u' \circ u = 1$, và tương tự $u \circ u' = 1$. Vậy $\le$ là một thứ tự bộ phận trên $\operatorname{Sub}(X)$. Sau đây là bốn ví dụ.
@@ -31,12 +34,18 @@ Một lớp tương đương có thể là một lớp thực sự, vì $A$ có 
 Một phạm trù $\mathcal{C}$ là **lũy thừa tốt** khi, với mỗi vật $X$, có một tập các đơn cấu vào $X$ chứa một phần tử của mỗi vật con của $X$.
 :::
 
+::: lean def:aft-well-powered
+:::
+
 Bốn phạm trù trên là lũy thừa tốt: các tập con của $X$, các nhóm con của $G$, các tập con của $X$ kèm một tôpô, và các tập con đóng của $K$, mỗi loại đều tạo thành một tập. Các phạm trù các vành, các môđun và các không gian vectơ cũng vậy. Phạm trù $\mathsf{Ord}^{\mathrm{op}}$ thì không. Mỗi cấu xạ của một tiền thứ tự là một đơn cấu, và các số thứ tự đẳng cấu thì bằng nhau, nên các vật con của $\alpha$ trong $\mathsf{Ord}^{\mathrm{op}}$ là các số thứ tự $\beta \ge \alpha$. Chúng tạo thành một lớp thực sự.
 
 ## Tập đối tách
 
 ::: definition def:aft-coseparating (Tập đối tách)
 Một tập $Q$ các vật của một phạm trù $\mathcal{C}$ là một **tập đối tách** khi, với mỗi cặp cấu xạ khác nhau $f, g \colon X \to Y$, có $q \in Q$ và $h \colon Y \to q$ với $h \circ f \ne h \circ g$. Một vật $q$ là một **vật đối tách** khi $\{q\}$ là một tập đối tách.
+:::
+
+::: lean def:aft-coseparating
 :::
 
 Sau đây là ba ví dụ.
@@ -51,7 +60,7 @@ Một ánh xạ vào $[0, 1]$ tách hai ánh xạ giữa các không gian Hausdo
 
 Không phải mọi phạm trù đầy đủ đều có một tập đối tách.
 
-::: proposition prop:aft-grp-no-coseparator (Các nhóm không có tập đối tách)
+::: proposition prop:aft-grp-no-coseparator (Các nhóm không có tập đối tách) {lean="none: chứng minh cần các nhóm đơn có lực lượng lớn tùy ý, và Mathlib chỉ chứng minh nhóm thay phiên là nhóm đơn trên các tập hữu hạn"}
 Phạm trù $\mathsf{Grp}$ không có tập đối tách.
 :::
 
@@ -81,6 +90,9 @@ Cho $m \colon (A, a) \to (B, b)$ và $m' \colon (A', a') \to (B, b)$ là các đ
 Cho $h \ne k \colon (A, a) \to (B, b)$. Khi đó $h \ne k$ trong $\mathcal{D}$, nên có $q \in Q$ và $t \colon B \to q$ với $t \circ h \ne t \circ k$. Khi đó $t$ là một cấu xạ $(B, b) \to (q, G(t) \circ b)$, và $(q, G(t) \circ b) \in Q'$.
 :::
 
+::: lean lem:aft-comma-special
+:::
+
 ::: lemma lem:aft-special-initial (Vật đầu từ một tập đối tách)
 Cho $\mathcal{A}$ là một phạm trù đầy đủ, lũy thừa tốt với một tập đối tách $Q$. Khi đó $\mathcal{A}$ có một vật đầu.
 :::
@@ -95,12 +107,18 @@ nên $e \circ v^{-1} \circ n_i = 1_M$, vì $m$ là một đơn cấu. Vậy $f =
 Về sự tồn tại, cho $Y$ là một vật. Cho $J$ là tập các cặp $(q, h)$ với $q \in Q$ và $h \colon Y \to q$. Cho $j \colon Y \to \prod_{(q, h) \in J} q$ có các thành phần $h$, và cho $k \colon P \to \prod_{(q, h) \in J} q$ có các thành phần $\pi_q$. Nếu $j \circ a = j \circ b$, thì $h \circ a = h \circ b$ với mọi $(q, h) \in J$, nên $a = b$, vì $Q$ đối tách. Vậy $j$ là một đơn cấu. Cho $(V, v_1, v_2)$ là một tích thớ của $k$ và $j$, với $v_1 \colon V \to P$ và $v_2 \colon V \to Y$. Theo @prop:lim-mono-pullback, $v_1$ là một đơn cấu, nên $[m] \le [v_1]$, và $m = v_1 \circ w$ với một $w$ nào đó. Khi đó $v_2 \circ w$ là một cấu xạ từ $M$ đến $Y$, nên $Y$ nhận một cấu xạ từ $M$.
 :::
 
+::: lean lem:aft-special-initial
+:::
+
 ::: theorem thm:aft-special (Định lý hàm tử liên hợp đặc biệt)
 Cho $\mathcal{D}$ là một phạm trù đầy đủ, lũy thừa tốt với một tập đối tách, và cho $G \colon \mathcal{D} \to \mathcal{C}$ là một hàm tử. Khi đó $G$ có một liên hợp trái khi và chỉ khi $G$ bảo toàn giới hạn.
 :::
 
 ::: proof
 Một liên hợp phải bảo toàn giới hạn (@thm:adj-preserves-limits). Ngược lại, cho $G$ bảo toàn giới hạn. Với mỗi vật $X$ của $\mathcal{C}$, phạm trù $(X \downarrow G)$ thỏa mãn các điều kiện của @lem:aft-special-initial, theo @lem:aft-comma-special. Vậy nó có một vật đầu, và $G$ có một liên hợp trái theo @lem:aft-comma-initial.
+:::
+
+::: lean thm:aft-special
 :::
 
 Định lý này là **định lý hàm tử liên hợp đặc biệt**. Chứng minh của nó dựng $F(X)$ như vật con nhỏ nhất của $(P, p)$, trong đó $P = \prod_{(q, f) \in Q'} q$ và $p \colon X \to G(P)$ có các thành phần $f$. Ba ví dụ sau cho thấy điều này cho ta gì.

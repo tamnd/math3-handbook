@@ -1,7 +1,7 @@
 ---
 title: Bổ đề
 source: content/D4-probabilistic-method/06-dependent-random-choice/02-drch-lemma.md
-source_hash: "8081fc55"
+source_hash: "c770af3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Một biến ngẫu nhiên nhận một giá trị không nhỏ hơn trung bình
 Bỏ một đỉnh khỏi mỗi tập xấu nằm trong $A$, và gọi $U$ là tập còn lại. Có không quá $Z$ đỉnh bị bỏ, nên $\lvert U \rvert \ge \lvert A \rvert - Z \ge a$. Mỗi tập xấu nằm trong $A$ đã mất một đỉnh, nên không có $r$ đỉnh nào của $U$ tạo thành một tập xấu. Vậy mỗi $r$ đỉnh của $U$ có ít nhất $m$ đỉnh kề chung.
 :::
 
+::: lean thm:drch-lemma
+:::
+
 Số $\lvert A \rvert - Z$ là một số nguyên. Vậy chứng minh cho một tập $U$ có cỡ ít nhất bằng vế trái của @eq:drch-condition làm tròn lên, và cỡ này có thể là $a + 1$.
 
 ::: pitfall pit:drch-small-u (Một tập có ít hơn $r$ đỉnh)
@@ -41,7 +44,7 @@ Hai cặp $S = \{u, v\}$ phía trên một tập 12 đỉnh, các đỉnh kề c
 Số hạng thứ nhất của @eq:drch-condition là $n (d/n)^t$, và nó giảm chậm theo $t$ khi $d$ là một phần cố định của $n$. Số hạng thứ hai giảm như $(m/n)^t$, nhanh hơn nhiều khi $m$ nhỏ. Vậy $t$ nhỏ thì còn quá nhiều tập xấu, và $t$ lớn thì còn quá ít đỉnh. @fig:drch-lemma vẽ hai số hạng cho một đồ thị.
 
 ::: figure fig:drch-lemma {fig=d4-drch-lemma width=1}
-Hai số hạng của @eq:drch-condition với $n = 1000$, $d = 300$, $r = 2$ và $m = 20$, theo $t$, trên thang logarit. Hiệu âm khi $t = 1$ và $t = 2$. Hiệu lớn nhất tại $t = 3$, khi nó bằng $27 - 3.996 = 23.004$.
+Hai số hạng của @eq:drch-condition với $n = 1000$, $d = 300$, $r = 2$ và $m = 20$, theo $t$, trên thang lôgarit. Hiệu âm khi $t = 1$ và $t = 2$. Hiệu lớn nhất tại $t = 3$, khi nó bằng $27 - 3.996 = 23.004$.
 :::
 
 ::: example ex:drch-million (Một đồ thị có một triệu đỉnh)

@@ -8,6 +8,9 @@ title: Tensor products of algebras
 Let $R$ be a commutative ring. An **algebra over a ring** $R$, or an **$R$-algebra**, is a ring $A$ with a ring homomorphism $\iota : R \to A$ whose image lies in the centre of $A$: $\iota(r)a = a\iota(r)$ for all $r \in R$ and $a \in A$. A homomorphism of $R$-algebras $A \to B$ is a ring homomorphism $f$ with $f(\iota_A(r)) = \iota_B(r)$ for all $r$.
 :::
 
+::: lean def:tnsm-algebra
+:::
+
 An $R$-algebra $A$ is an $R$-module by $ra = \iota(r)a$, with an $R$-bilinear product, since $\iota(r)$ is central. Conversely, an $R$-module with an associative bilinear product and an identity $1$ is an $R$-algebra, with $\iota(r) = r1$.
 
 Examples are $\mathbb{C}$ over $\mathbb{R}$, $R[x]$, $M_n(R)$ with $\iota(r) = rI$, and the group algebra $k[G]$ of @def:lmod-group-algebra. A homomorphism $\varphi : R \to S$ of commutative rings makes $S$ an $R$-algebra.
@@ -36,6 +39,9 @@ $$ h\bigl((a \otimes b)(a' \otimes b')\bigr) = f(aa')g(bb') = f(a)g(b) \cdot f(a
 By bilinearity, $h(ww') = h(w)h(w')$ everywhere, and $h(1 \otimes 1) = 1$. Any such $h$ satisfies $h(a \otimes b) = h(a \otimes 1)h(1 \otimes b) = f(a)g(b)$, so $h$ is unique.
 :::
 
+::: lean thm:tnsm-algebra
+:::
+
 The base change $S \otimes_R A$ of an $R$-algebra $A$ is an $S$-algebra, as with $\mathbb{Z}[i]/(p)$ in @ex:tnsm-gaussian-mod-p.
 
 ::: example ex:tnsm-polynomials (Two polynomial rings)
@@ -58,6 +64,9 @@ $$ \kappa\bigl((A \otimes B)(C \otimes D)\bigr) = \kappa(AC \otimes BD) = AC \ot
 so $\kappa$ is multiplicative by bilinearity, and $\kappa(I_m \otimes I_n) = I_{mn}$. By @def:tp-kronecker, $\kappa(E_{ij} \otimes E_{kl})$ is the matrix unit in row $(i - 1)n + k$ and column $(j - 1)n + l$. This gives each matrix unit of $M_{mn}(k)$ once, so $\kappa$ sends the basis $E_{ij} \otimes E_{kl}$ of the source (@thm:tnsm-free) to a basis.
 :::
 
+::: lean prop:tnsm-matrix-algebras
+:::
+
 For example, $(E_{12} \otimes E_{21})(E_{21} \otimes E_{11}) = E_{11} \otimes E_{21}$. In @fig:tnsm-kronecker this reads $E_{23}E_{31} = E_{21}$ in $M_4(k)$.
 
 ::: figure fig:tnsm-kronecker {fig=a6-tnsm-kronecker width=0.8}
@@ -78,6 +87,9 @@ are idempotents with $e_1 + e_2 = 1 \otimes 1$ and $e_1e_2 = 0$, and $\psi(e_1) 
 The maps $f(z) = (z, z)$ and $g(w) = (w, \bar w)$ are homomorphisms of $\mathbb{R}$-algebras, so part 3 of @thm:tnsm-algebra makes $\psi(z \otimes w) = f(z)g(w)$ a homomorphism. On the real basis it gives
 $$ \psi(1 \otimes 1) = (1, 1), \quad \psi(1 \otimes i) = (i, -i), \quad \psi(i \otimes 1) = (i, i), \quad \psi(i \otimes i) = (-1, 1) . $$
 Half the difference and half the sum of the first and last give $\psi(e_1) = (1, 0)$ and $\psi(e_2) = (0, 1)$. The middle two give $(i, 0)$ and $(0, i)$ in the same way. So $\psi$ is onto, hence an isomorphism, as both sides have dimension $4$ over $\mathbb{R}$. Then $e_1$ and $e_2$ have the stated properties, since their images do.
+:::
+
+::: lean prop:tnsm-cc
 :::
 
 @fig:tnsm-cc shows the two coordinates of $\psi$. Since $\psi$ is a ring isomorphism onto $\mathbb{C} \times \mathbb{C}$, $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ has zero divisors: $(i \otimes 1 - 1 \otimes i)(i \otimes 1 + 1 \otimes i) = -1 \otimes 1 + 1 \otimes 1 = 0$.

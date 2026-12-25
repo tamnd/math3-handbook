@@ -14,6 +14,9 @@ $$ \mathbb{P}(X = k) = \frac{\binom{K}{k} \binom{N - K}{n - k}}{\binom{N}{n}} , 
 with the convention $\binom{a}{b} = 0$ for $b > a$. We write $X \sim \operatorname{Hyp}(N, K, n)$.
 :::
 
+::: lean def:hypergeometric
+:::
+
 The convention makes the probability 0 when $k > K$ or $n - k > N - K$, that is, when the urn has too few balls of one colour. The probabilities add up to 1, because the sets of $n$ balls split by their number of red balls. @fig:dl-hypergeometric-urn shows an urn and the law of the number of red balls.
 
 ::: figure fig:dl-hypergeometric-urn {fig=p1-hypergeometric-urn width=1}
@@ -63,6 +66,9 @@ $$ \mathbb{P}(X_N = k) = \frac{(K_N)_k}{k!} \cdot \frac{(N - K_N)_{n-k}}{(n-k)!}
 Split $(N)_n$ into its first $k$ factors and its last $n - k$ factors. Then the fraction is a product of $n$ ratios:
 $$ \prod_{i=0}^{k-1} \frac{K_N - i}{N - i} \cdot \prod_{j=0}^{n-k-1} \frac{N - K_N - j}{N - k - j} . $$
 For fixed $i$ and $j$, divide the numerator and the denominator by $N$: the first ratios tend to $p$ and the second ratios tend to $1 - p$. The product of finitely many convergent factors converges to the product of the limits, which is $p^k (1-p)^{n-k}$.
+:::
+
+::: lean prop:hypergeometric-binomial-limit
 :::
 
 The box of bulbs shows the size of the error for a moderate urn: 0.584 against 0.599. A rule used in practice is that the binomial approximation is good when the sample is less than about a tenth of the urn.

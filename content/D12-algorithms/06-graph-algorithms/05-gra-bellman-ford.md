@@ -8,6 +8,9 @@ Now each arc $(u, v)$ has a weight $w(u, v)$, a real number that may be negative
 In a directed graph with weights, the **shortest-path weight** $\delta(u, v)$ is the infimum of the weights of the walks from $u$ to $v$. It is $\infty$ if $v$ is not reachable from $u$, and $-\infty$ if there are walks of arbitrarily small weight. A **negative cycle** is a cycle whose weight is negative. A walk from $u$ to $v$ of weight $\delta(u, v)$ is a shortest path.
 :::
 
+::: lean def:gra-shortest-weight
+:::
+
 A walk that passes through a vertex of a negative cycle can go round the cycle $k$ times, and its weight tends to $-\infty$ as $k$ grows. So $\delta(u, v) = -\infty$ when a walk from $u$ to $v$ meets a negative cycle. Otherwise $\delta(u, v)$ is the weight of a path. A walk that repeats a vertex contains a closed walk, which splits into cycles. These cycles meet the walk, so their weights are at least 0, and cutting out the closed walk does not raise the weight. There are finitely many paths, so the least weight is attained. In particular, a path that is shortest has at most $n - 1$ arcs.
 
 A part of a shortest path is a shortest path. If $\delta(s, v)$ is finite and the path $s = v_0, \dots, v_k = v$ has the weight $\delta(s, v)$, then the part up to $v_i$ has the weight $\delta(s, v_i)$. A lighter walk to $v_i$, followed by the rest of the path, would be a lighter walk to $v$.
@@ -18,6 +21,9 @@ The algorithms for one source $s$ keep an estimate $D(v)$ of $\delta(s, v)$ and 
 
 ::: definition def:gra-relax (Relaxation)
 The **relaxation** of the arc $(u, v)$ is the step: if $D(u) + w(u, v) < D(v)$, set $D(v) = D(u) + w(u, v)$ and $P(v) = u$.
+:::
+
+::: lean def:gra-relax
 :::
 
 D1 relaxes edges in the same way in Dijkstra's algorithm (@alg:dijkstra, line 5). The algorithms differ only in the order of the relaxations.
@@ -33,6 +39,9 @@ Start with the estimates above and relax arcs in any order. Then:
 For the first claim, use induction on the number of relaxations. At the start $D(s) = 0$ is the weight of the walk of length 0. A relaxation sets $D(v) = D(u) + w(u, v)$, the weight of a walk to $u$ followed by the arc $(u, v)$. An estimate only goes down, and it never goes below $\delta(s, v)$, so it stays at $\delta(s, v)$ once it gets there.
 
 For the second claim, no negative cycle is reachable, so $\delta(s, s) = 0 = D(s)$, and $D(s)$ stays 0. After the relaxation of $(v_{i-1}, v_i)$, we have $D(v_i) \le D(v_{i-1}) + w(v_{i-1}, v_i)$. By induction on $i$, $D(v_{i-1}) = \delta(s, v_{i-1})$ at that time, and the part of the path up to $v_i$ is a shortest path. So $D(v_i) \le \delta(s, v_i)$, and the first claim gives equality, which then stays.
+:::
+
+::: lean prop:gra-relaxation
 :::
 
 Dijkstra's algorithm works on directed graphs with $w \ge 0$. The proof of @thm:dijkstra-correct holds word for word with arcs in place of edges. With a negative arc it fails.
@@ -85,7 +94,7 @@ func (g *Digraph) BellmanFord(s int) (dist, parent []int, ok bool) {
 }
 ```
 
-::: theorem thm:gra-bellman-ford (Bellman-Ford algorithm is correct)
+::: theorem thm:gra-bellman-ford (Bellman-Ford algorithm is correct) {lean="none: this library has relaxation, but not the passes of the Bellman-Ford algorithm"}
 Let $G$ have $n$ vertices, $m$ arcs and weights, and let $s$ be a vertex. If no negative cycle is reachable from $s$, then @alg:gra-bellman-ford returns $D(v) = \delta(s, v)$ for every vertex $v$, and the parents give shortest paths. If a negative cycle is reachable from $s$, the algorithm reports it. It takes $O(n(n + m))$ steps.
 :::
 

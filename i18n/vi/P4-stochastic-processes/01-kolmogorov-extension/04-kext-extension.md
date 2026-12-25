@@ -1,7 +1,7 @@
 ---
 title: Định lý mở rộng
 source: content/P4-stochastic-processes/01-kolmogorov-extension/04-kext-extension.md
-source_hash: "86d0a826"
+source_hash: "6e3f115e"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,10 @@ Cho $S$ là một không gian Ba Lan, $T$ là một tập khác rỗng, và $(\m
 $$ \mu \circ \pi_J^{-1} = \mu_J \qquad \text{với mỗi tập hữu hạn khác rỗng } J \subseteq T . $$ {#eq:kext-extension}
 :::
 
-Đây là **định lý mở rộng Kolmogorov**. Với $S = \mathbb{R}$ và $T = \mathbb{N}$, nó là P3, @thm:indep-kolmogorov-extension, vì một dãy tương thích $\nu_n$ trên $\mathbb{R}^n$ cho một họ xạ ảnh theo @eq:kext-permute và @eq:kext-remove.
+::: lean thm:kext-extension
+:::
+
+Đây là **định lý mở rộng Kolmogorov**. Với $S = \mathbb{R}$ và $T = \mathbb{N}$, nó là @thm:indep-kolmogorov-extension, vì một dãy tương thích $\nu_n$ trên $\mathbb{R}^n$ cho một họ xạ ảnh theo @eq:kext-permute và @eq:kext-remove.
 
 Kế hoạch chứng minh là kế hoạch của N6 cho độ đo Lebesgue. Các trụ đo được tạo thành một đại số $\mathcal{A}$, theo @prop:kext-cylinder-product. Trên $\mathcal{A}$, công thức
 $$ \mu_0\big(\pi_J^{-1}(B)\big) = \mu_J(B) $$ {#eq:kext-mu0}
@@ -33,6 +36,9 @@ Gọi $K_0$ là giao theo $n$ của các hợp hữu hạn này. Tập này đó
 Tiếp theo, gọi $\mathcal{G}$ là họ các tập Borel $B$ sao cho với mỗi $\varepsilon > 0$ có một tập đóng $F$ và một tập mở $G$ với $F \subseteq B \subseteq G$ và $\mu(G \setminus F) < \varepsilon$. Mỗi tập đóng $F$ thuộc $\mathcal{G}$, vì các tập mở $G_n = \{x : d(x, F) < 1/n\}$ giảm về $F$. Nếu $F \subseteq B \subseteq G$ thì $S \setminus G \subseteq S \setminus B \subseteq S \setminus F$, nên $\mathcal{G}$ đóng với phép lấy phần bù. Cho $B_k \in \mathcal{G}$, với $F_k \subseteq B_k \subseteq G_k$ và $\mu(G_k \setminus F_k) < \varepsilon 2^{-k-1}$, và đặt $G = \bigcup_k G_k$. Với $N$ đủ lớn, tập đóng $F = F_1 \cup \cdots \cup F_N$ thỏa mãn $\mu(G \setminus F) < \varepsilon$. Vậy $\mathcal{G}$ là một σ-đại số chứa các tập đóng, nên nó là σ-đại số Borel. Khi đó với một tập Borel $B$, ta lấy một tập $F$ như vậy. Tập $K = F \cap K_0$ là compact, $K \subseteq B$, và $\mu(B \setminus K) \le \mu(B \setminus F) + \mu(S \setminus K_0) < 2 \varepsilon$.
 :::
 
+::: lean lem:kext-ulam
+:::
+
 Với $J$ hữu hạn, tích $S^J$ lại là không gian Ba Lan, với mêtric $\max_{t \in J} d(x_t, y_t)$. Vậy bổ đề Ulam áp dụng được cho mỗi $\mu_J$. Bổ đề thứ hai nói rằng các tập trụ có đáy compact không thể co về tập rỗng khi mỗi phần hữu hạn đều khác rỗng.
 
 ::: lemma lem:kext-compact-class (Các tập trụ có đáy compact)
@@ -41,6 +47,9 @@ Cho $J_1 \subseteq J_2 \subseteq \cdots$ là các tập con hữu hạn của $T
 
 ::: proof
 Chọn $x^n \in C_1 \cap \cdots \cap C_n$. Với $k \le n$, thu hẹp $x^n|_{J_k}$ nằm trong không gian mêtric compact $K_k$. Vậy với $k = 1$, một dãy con của $(x^n|_{J_1})$ hội tụ, một dãy con tiếp theo hội tụ trên $J_2$, và cứ thế. Dãy đường chéo $(x^{n_i})$ hội tụ trên mỗi $J_k$ đến một điểm $y_k \in K_k$, vì $K_k$ đóng. Các giới hạn khớp nhau: $y_{k+1}|_{J_k} = y_k$. Cố định một điểm $s_0 \in S$, và đặt $y(t) = y_k(t)$ với $t \in J_k$ và $y(t) = s_0$ với $t$ nằm ngoài $\bigcup_k J_k$. Khi đó $y|_{J_k} = y_k \in K_k$, nên $y \in C_k$ với mỗi $k$.
+:::
+
+::: lean lem:kext-compact-class
 :::
 
 @fig:kext-compact cho thấy cả hai bổ đề hoạt động.

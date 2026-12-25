@@ -1,7 +1,7 @@
 ---
 title: Định lý phổ phức
 source: content/A2-advanced-linear-algebra/09-spectral/03-spec-complex.md
-source_hash: "9c48a2fb"
+source_hash: "7db0b48e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ |t_{11}|^2 = \lVert Te_1 \rVert^2 = \lVert T^*e_1 \rVert^2 = |t_{11}|^2 + |t_
 Vậy $t_{12} = \dots = t_{1n} = 0$. Bây giờ cột 2 của $T$ là $t_{22}e_2$, và cùng phép so sánh cho $e_2$ cho $t_{23} = \dots = t_{2n} = 0$. Tiếp tục từng hàng một.
 :::
 
+::: lean lem:spec-triangular-normal
+:::
+
 ## Định lý
 
 ::: theorem thm:spec-complex (Định lý phổ phức)
@@ -34,6 +37,9 @@ Với ma trận: $A$ chuẩn tắc khi và chỉ khi $A = UDU^*$ với $U$ unita
 
 ::: proof
 Các mệnh đề 2 và 3 nói cùng một điều. Mệnh đề 3 cho mệnh đề 1, như ở đầu @sec:spec-normal: trong một cơ sở trực chuẩn ma trận của $T^*$ là chuyển vị liên hợp $\overline{D}$, và $\overline{D}D = D\overline{D}$. Bây giờ cho $T$ chuẩn tắc. Theo định lý Schur (@thm:spec-schur), ma trận $A$ của $T$ trong một cơ sở trực chuẩn nào đó là tam giác trên. Trong một cơ sở trực chuẩn ma trận của $T^*$ là $A^*$, nên $A^*A = AA^*$. Theo @lem:spec-triangular-normal, $A$ là ma trận chéo.
+:::
+
+::: lean thm:spec-complex
 :::
 
 A1 đã chứng minh dạng thực của định lý này (@thm:spectral-real): một ma trận thực có một cơ sở trực chuẩn thực gồm các vectơ riêng khi và chỉ khi nó đối xứng. Một ma trận đối xứng thực là tự liên hợp, nên các trị riêng của nó là số thực. Khi đó các không gian riêng thực có số chiều đầy đủ, và định lý phức cho định lý thực.

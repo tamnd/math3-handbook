@@ -1,7 +1,7 @@
 ---
 title: Một bộ sưu tập các phép liên hợp
 source: content/F6-category-theory/06-adjunctions/03-adj-gallery.md
-source_hash: "2ec5845a"
+source_hash: "48e78ce4"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \mathsf{Ab}(G^{\mathrm{ab}}, A) \to \mathsf{Grp}(G, I(A)), \qquad h \mapsto h
 
 ::: proof
 Theo phần 3 của A3, @prop:hom-abelianization, ánh xạ thương $\pi_G$ là một mũi tên phổ dụng từ $G$ tới $I$. Vậy @thm:adj-universal-arrows cho một liên hợp trái, với đơn vị $\pi$. Hàm tử mà định lý dựng lên gửi $f$ tới đồng cấu duy nhất $h$ với $h \circ \pi_G = \pi_H \circ f$, và đó chính là $f^{\mathrm{ab}}$. Với một nhóm abel $A$, nhóm con hoán tử là tầm thường. Theo @thm:adj-unit-counit, đối đơn vị $\varepsilon_A$ là chuyển vị của $1_A$: đồng cấu $A^{\mathrm{ab}} \to A$ với $\varepsilon_A \circ \pi_A = 1_A$. Vì $\pi_A$ là đẳng cấu $A \to A/\{0\}$, nên $\varepsilon_A$ là nghịch đảo của nó.
+:::
+
+::: lean prop:adj-abelianization
 :::
 
 Chẳng hạn, $S_3^{\mathrm{ab}} = S_3/A_3 \cong \mathbb{Z}/2$, chính là dấu. Vậy các đồng cấu từ $S_3$ tới một nhóm abel $A$ là các đồng cấu $\mathbb{Z}/2 \to A$, mỗi đồng cấu ứng với một phần tử $a$ của $A$ với $2a = 0$. Nhóm tự do trên $S$ có abel hóa là $\mathbb{Z}^{(S)}$, như @sec:adj-preserves chỉ ra bằng cách hợp thành các phép liên hợp.
@@ -44,6 +47,9 @@ trong đó cả hai song ánh đều gửi một ánh xạ tới chính nó.
 
 ::: proof
 Mọi ánh xạ $f \colon D(S) \to X$ đều liên tục, vì $f^{-1}(V)$ mở trong $D(S)$ với mọi $V$. Mọi ánh xạ $g \colon X \to I(S)$ đều liên tục, vì $g^{-1}(\varnothing) = \varnothing$ và $g^{-1}(S) = X$ là mở. Vậy trong cả hai đẳng thức, hai vế chứa cùng các ánh xạ. Các song ánh là ánh xạ đồng nhất, nên tính tự nhiên nói rằng hợp thành với một ánh xạ liên tục $u$ rồi quên tôpô cũng giống như quên tôpô trước rồi hợp thành với $U(u)$. Điều này đúng vì $U$ không thay đổi các ánh xạ.
+:::
+
+::: lean prop:adj-discrete-indiscrete
 :::
 
 Đơn vị của $D \dashv U$ là ánh xạ đồng nhất $S \to U(D(S))$, và đối đơn vị $D(U(X)) \to X$ là ánh xạ đồng nhất trên các điểm, ánh xạ này liên tục từ tôpô rời rạc sang tôpô của $X$. Với $U \dashv I$, đơn vị là ánh xạ đồng nhất $X \to I(U(X))$, liên tục khi đi vào tôpô thô. @fig:adj-gallery vẽ ba hàm tử, với ký hiệu $\bot$ giữa hai hàm tử khi hàm tử phía trên là liên hợp trái của hàm tử phía dưới.
@@ -82,10 +88,13 @@ Trong $\mathsf{Set}$, một ánh xạ hai biến là một ánh xạ một biế
 2. Theo phần 1 của G1, @thm:fsp-exponential-law, nếu $f$ liên tục thì mỗi $\hat f(x)$ liên tục và $\hat f \colon X \to C(Y, Z)$ liên tục. Theo phần 2 của định lý đó, với $Y$ Hausdorff compact địa phương, một ánh xạ liên tục $g \colon X \to C(Y, Z)$ là $\hat f$ với ánh xạ liên tục $f(x, y) = g(x)(y)$. Vậy $f \mapsto \hat f$ là một song ánh giữa các ánh xạ liên tục. Tính tự nhiên là phép tính của phần 1, vì $C(Y, k)$ là phép hợp thành với $k$ và $u \times 1_Y$ liên tục.
 :::
 
-Đối đơn vị tại $Z$ là ánh xạ thế giá trị $\mathrm{ev} \colon Z^Y \times Y \to Z$, $(g, y) \mapsto g(y)$, tức là chuyển vị của $1_{Z^Y}$. Đơn vị tại $X$ là $X \to (X \times Y)^Y$, $x \mapsto (y \mapsto (x, y))$. Theo @eq:adj-transpose, mỗi $f \colon X \times Y \to Z$ bằng $\mathrm{ev} \circ (\hat f \times 1_Y)$, và @fig:adj-exponential minh họa điều này cho ba tập nhỏ. Mệnh đề cho công thức đếm $|Z|^{|X| |Y|} = (|Z|^{|Y|})^{|X|}$ với các tập hữu hạn.
+::: lean prop:adj-exponential
+:::
+
+Đối đơn vị tại $Z$ là ánh xạ lấy giá trị $\mathrm{ev} \colon Z^Y \times Y \to Z$, $(g, y) \mapsto g(y)$, tức là chuyển vị của $1_{Z^Y}$. Đơn vị tại $X$ là $X \to (X \times Y)^Y$, $x \mapsto (y \mapsto (x, y))$. Theo @eq:adj-transpose, mỗi $f \colon X \times Y \to Z$ bằng $\mathrm{ev} \circ (\hat f \times 1_Y)$, và @fig:adj-exponential minh họa điều này cho ba tập nhỏ. Mệnh đề cho công thức đếm $|Z|^{|X| |Y|} = (|Z|^{|Y|})^{|X|}$ với các tập hữu hạn.
 
 ::: figure fig:adj-exponential {fig=f6-adj-exponential width=0.85}
-Một ánh xạ $X \times Y \to Z$ và dạng curry của nó, trên các tập hữu hạn. Bên trái: một ánh xạ $f \colon X \times Y \to Z$ phân tích thành $\mathrm{ev} \circ (\hat f \times 1_Y)$, trong đó $\mathrm{ev} \colon Z^Y \times Y \to Z$ là phép thế giá trị và $\hat f \colon X \to Z^Y$ là dạng curry. Mũi tên $\hat f \times 1_Y$ được vẽ nét đứt. Bên phải: $X = \{0, 1, 2\}$, $Y = \{0, 1\}$ và $Z = \{0, 1\}$, với $f(x, y) = 1$ khi $x + y$ lẻ. Lưới cho các giá trị của $f$, một chấm đặc ứng với $1$, và mỗi cột là ánh xạ $\hat f(x) \colon Y \to Z$. Chương trình kiểm tra rằng phép currying là một song ánh từ $2^6 = 64$ ánh xạ $X \times Y \to Z$ tới $(2^2)^3 = 64$ ánh xạ $X \to Z^Y$, rằng $\mathrm{ev} \circ (\hat f \times 1_Y) = f$ với mỗi $f$, và kiểm tra tính tự nhiên theo $X$: với $u \colon X' \to X$, dạng curry của $f \circ (u \times 1_Y)$ là $\hat f \circ u$.
+Một ánh xạ $X \times Y \to Z$ và dạng curry của nó, trên các tập hữu hạn. Bên trái: một ánh xạ $f \colon X \times Y \to Z$ phân tích thành $\mathrm{ev} \circ (\hat f \times 1_Y)$, trong đó $\mathrm{ev} \colon Z^Y \times Y \to Z$ là phép lấy giá trị và $\hat f \colon X \to Z^Y$ là dạng curry. Mũi tên $\hat f \times 1_Y$ được vẽ nét đứt. Bên phải: $X = \{0, 1, 2\}$, $Y = \{0, 1\}$ và $Z = \{0, 1\}$, với $f(x, y) = 1$ khi $x + y$ lẻ. Lưới cho các giá trị của $f$, một chấm đặc ứng với $1$, và mỗi cột là ánh xạ $\hat f(x) \colon Y \to Z$. Chương trình kiểm tra rằng phép currying là một song ánh từ $2^6 = 64$ ánh xạ $X \times Y \to Z$ tới $(2^2)^3 = 64$ ánh xạ $X \to Z^Y$, và rằng $\mathrm{ev} \circ (\hat f \times 1_Y) = f$ với mỗi $f$. Chương trình cũng kiểm tra tính tự nhiên theo $X$: với $u \colon X' \to X$, dạng curry của $f \circ (u \times 1_Y)$ là $\hat f \circ u$.
 :::
 
 Phần thứ hai của @prop:adj-exponential là luật mũ của G1 viết bằng ngôn ngữ của phép liên hợp. Với một số không gian $Y$, chẳng hạn $\mathbb{Q}$, hàm tử $- \times Y$ không có liên hợp phải trên $\mathsf{Top}$. Tích với $\mathbb{Q}$ không bảo toàn một số ánh xạ thương, và @sec:adj-preserves chỉ ra rằng một liên hợp trái bảo toàn đối giới hạn, chẳng hạn các thương.

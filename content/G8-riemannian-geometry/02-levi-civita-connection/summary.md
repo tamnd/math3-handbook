@@ -1,0 +1,27 @@
+---
+title: Summary
+---
+
+- A connection takes $X$ and a section $s$ to $\nabla_X s$. It is linear over functions in $X$ and obeys the product rule in $s$ (@def:lcc-connection). The difference of two connections is a tensor, and each bundle has a connection (@prop:lcc-affine).
+- In a frame $\nabla_X s_j = \omega^i_j(X) s_i$ and $\nabla s = dy + \omega y$. Under a change of frame $\omega' = a^{-1} da + a^{-1} \omega a$ (@prop:lcc-connection-matrix).
+- Along a curve there is one derivative $D_t$ (@thm:lcc-along-curve). The equation $D_t s = 0$ gives linear isomorphisms $P_c$ between the fibres (@thm:lcc-parallel-transport), and they determine $\nabla$ (@prop:lcc-from-transport).
+- Connections pass to sums, duals, tensor products, homomorphisms and pullbacks (@prop:lcc-induced). A connection is metric exactly if transport keeps inner products (@prop:lcc-metric).
+- The curvature forms are $\Omega = d\omega + \omega \wedge \omega$ (@thm:lcc-structure). The curvature vanishes exactly if there are parallel frames near each point (@thm:lcc-flat).
+- The curvature is the vertical part of brackets of horizontal lifts, up to the sign (@prop:lcc-horizontal). Flat bundles correspond to homomorphisms $\pi_1(M, p) \to \mathrm{GL}(r)$ up to conjugation (@thm:lcc-flat-bundles). The form $\operatorname{tr} \Omega$ is closed, and its class depends only on the bundle (@prop:lcc-bianchi).
+- A Riemannian manifold has exactly one metric connection with no torsion (@thm:lcc-levi-civita). The formulas @eq:lcc-koszul and @eq:lcc-christoffel compute it. On a submanifold it is the tangential part (@prop:lcc-submanifold).
+- In an orthonormal frame $d\theta^i = -\omega^i_j \wedge \theta^j$ with skew $\omega$ determines it (@thm:lcc-cartan-first). For a bi-invariant metric and left-invariant fields, $\nabla_X Y = \frac{1}{2} [X, Y]$ (@prop:lcc-biinvariant).
+- $\operatorname{Hess} f$ is the derivative of the gradient (@def:lcc-hessian), and $\operatorname{div} X$ is the trace of $\nabla X$ (@prop:lcc-divergence). $X$ is a Killing field exactly if $\nabla X$ is skew (@prop:lcc-killing).
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $\nabla_X s$ | the covariant derivative of the section $s$ along $X$ | @sec:lcc-connections |
+| $\omega^i_j$ | the connection forms in a frame | @sec:lcc-connections |
+| $\Gamma^k_{ij}$ | the Christoffel symbols in a chart | @sec:lcc-connections |
+| $P_c$ | the parallel transport along the curve $c$ | @sec:lcc-curves |
+| $R(X, Y)$ | the curvature of $\nabla$ | @sec:lcc-curvature |
+| $\Omega^i_j$ | the curvature forms in a frame | @sec:lcc-curvature |
+| $\operatorname{Hol}_p(\nabla)$ | the holonomy group at $p$ | @sec:lcc-holonomy |
+| $T(X, Y)$ | the torsion of $\nabla$ | @sec:lcc-levi-civita |
+| $\operatorname{Hess} f$ | the Hessian of $f$ | @sec:lcc-frames |

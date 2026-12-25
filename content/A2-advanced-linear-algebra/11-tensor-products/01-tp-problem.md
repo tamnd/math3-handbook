@@ -13,6 +13,9 @@ $$ \beta(v, w + w') = \beta(v, w) + \beta(v, w'), \qquad \beta(v, cw) = c\,\beta
 for all $v, v' \in V$, $w, w' \in W$ and $c \in F$.
 :::
 
+::: lean def:tp-bilinear
+:::
+
 When $U = F$ and $W = V$, this is a bilinear form, the subject of Chapter 10. Here the two spaces can differ and the values can lie in any space $U$.
 
 ::: example ex:tp-bilinear-maps (Products are bilinear)
@@ -34,6 +37,9 @@ $$ \beta(v, w) = \sum_{i=1}^{m} \sum_{j=1}^{n} v_i w_j\, u_{ij}, \qquad v = \sum
 
 ::: proof
 If $\beta$ is bilinear, expand $v$ in the first slot and then $w$ in the second slot: $\beta(v, w) = \sum_i v_i \beta(e_i, w) = \sum_i \sum_j v_i w_j \beta(e_i, f_j)$. So the values $\beta(e_i, f_j)$ fix $\beta$. Conversely, the right side of @eq:tp-bilinear-coordinates is bilinear, since the coordinates $v_i$ are linear in $v$ and the $w_j$ are linear in $w$, and it takes the value $u_{ij}$ at $(e_i, f_j)$.
+:::
+
+::: lean prop:tp-bilinear-basis
 :::
 
 So the bilinear maps $V \times W \to U$ form a vector space of dimension $mn \dim U$, with the same dimension as the linear maps from a space of dimension $mn$ to $U$. The bilinear maps $V \times W \to F$ are the tables of $mn$ numbers: for the map $\beta$ above, $u_{ij}$ is the entry $M_{ij}$. This suggests the problem of the chapter.

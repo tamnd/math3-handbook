@@ -1,14 +1,14 @@
 ---
 title: "Một chứng minh hình thức của định lý bốn màu"
 source: content/D3-graph-theory/12-kuratowski/08-kur-formal-proof.md
-source_hash: "6717b73f"
+source_hash: "f55e3d0a"
 translator: agent
 reviewed_by: ""
 ---
 
 Các chứng minh của Mục 6 để lại một câu hỏi: làm sao ta biết các chương trình là đúng? Năm 2005 G. Gonthier, cùng B. Werner, trả lời câu hỏi đó bằng một chứng minh mà một trợ lý chứng minh kiểm tra từ đầu tới cuối [@gonthier2008]. Mục này mô tả các phần của chứng minh đó có liên hệ với chương này.
 
-::: theorem thm:kur-gonthier (Định lý bốn màu, được Coq kiểm tra)
+::: theorem thm:kur-gonthier (Định lý bốn màu, được Coq kiểm tra) {lean="none: a statement about a proof in Coq, so it has no mathematical content to state in Lean"}
 Định lý bốn màu cho các bản đồ trong mặt phẳng với hữu hạn miền có một chứng minh trong logic của trợ lý chứng minh Coq, và Coq kiểm tra chứng minh này.
 :::
 

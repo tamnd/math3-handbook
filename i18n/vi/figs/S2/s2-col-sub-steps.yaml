@@ -2,3 +2,5 @@
 '(a)~ones': '(a)~đơn vị'
 '(b)~tens': '(b)~chục'
 '(c)~hundreds': '(c)~trăm'
+alt:
+  s2-col-sub-steps: '724 trừ 358 theo cột, viết ba lần cạnh nhau, mỗi lần một cột được tô màu. (a) Tô cột đơn vị: số 2 bị gạch thành 1, số 4 bị gạch thành 14, kết quả mới có 6. (b) Tô cột chục: số 7 bị gạch thành 6, hàng chục bây giờ ghi 11, kết quả có 66. (c) Tô cột trăm: kết quả đầy đủ là 366.'

@@ -1,0 +1,76 @@
+---
+title: The functional equation
+---
+
+For $\zeta(s)$ the rule $\theta(\frac1t) = \sqrt t \, \theta(t)$ gives $\xi(s) = \xi(1 - s)$. We define a completed function $\xi(s, \chi)$ below. For the character modulo $5$ with $\chi(2) = i$ and $s = 0.3 + 2i$ the quotient of $\xi(s, \chi)$ and $\xi(1 - s, \bar\chi)$ is $0.85065 + 0.52573 i$. Its absolute value is $1$, and it is the Gauss sum of Section 4.5 divided by $i\sqrt5$. We now see how it gets there.
+
+## A theta function for a character
+
+For an odd character the sum $\sum \chi(n) e^{-\pi n^2 t}$ over all integers is $0$, since the terms for $n$ and $-n$ cancel. A factor $n$ repairs this. In Sections 4.7 to 4.9 the letter $a$ is the *parity* of $\chi$: $a = 0$ if $\chi(-1) = 1$, and $a = 1$ if $\chi(-1) = -1$. For a primitive character $\chi$ modulo $q > 1$ and $t > 0$ let
+$$ \theta(t, \chi) = \sum_{n \in \mathbb{Z}} n^a \chi(n) \, e^{-\pi n^2 t/q} , \qquad W(\chi) = \frac{g(\chi)}{i^a \sqrt q} . $$ {#eq:anch-theta}
+The number $W(\chi)$ is the **root number of a character** $\chi$.
+
+::: lemma lem:anch-theta (Theta function of a character)
+Let $\chi$ be a primitive character modulo $q > 1$ with the parity $a$. Then for all $t > 0$
+$$ \theta(t, \chi) = W(\chi) \, t^{-\frac12 - a} \, \theta\Big( \frac1t, \bar\chi \Big) , $$ {#eq:anch-theta-rule}
+and $|W(\chi)| = 1$, $W(\chi) W(\bar\chi) = 1$.
+:::
+
+::: proof
+The statements about $W$ are @eq:anch-gauss-size: $W(\chi) W(\bar\chi) = \frac{\chi(-1) q}{i^{2a} q} = 1$.
+
+For the rule, write $n = q(m + \frac rq)$ with $1 \le r \le q$. Then
+$$ \theta(t, \chi) = q^a \sum_{r = 1}^q \chi(r) \sum_{m \in \mathbb{Z}} \Big( m + \frac rq \Big)^a e^{-\pi (m + r/q)^2 \, qt} . $$
+By @cor:anzf-theta-shift with $qt$ in place of $t$ and the shift $\frac rq$ the inner sum is
+$$ (-i)^a (qt)^{-\frac12 - a} \sum_{m \in \mathbb{Z}} m^a e^{-\pi m^2/(qt)} \, e\Big( \frac{mr}{q} \Big) . $$
+Now add over $r$. By @eq:anch-gauss-shift, $\sum_r \chi(r) e(\frac{mr}{q}) = \bar\chi(m) g(\chi)$ for *every* integer $m$. This needs a primitive $\chi$. The powers of $q$ and $i$ give the factor $W(\chi) \, t^{-\frac12 - a}$.
+:::
+
+## The equation
+
+::: theorem thm:anch-functional-equation (Functional equation)
+Let $\chi$ be a primitive character modulo $q > 1$ with the parity $a$. The function
+$$ \xi(s, \chi) = \Big( \frac q\pi \Big)^{\frac{s + a}{2}} \Gamma\Big( \frac{s + a}{2} \Big) L(s, \chi) $$ {#eq:anch-xi}
+extends to an entire function, and for all $s$
+$$ \xi(s, \chi) = W(\chi) \, \xi(1 - s, \bar\chi) . $$ {#eq:anch-functional-equation}
+:::
+
+::: proof
+*Step 1: an integral for $\sigma > 1$.* The substitution $v = \frac{\pi n^2 t}{q}$ gives, for $n \ge 1$,
+$$ \int_0^\infty e^{-\pi n^2 t/q} \, t^{\frac{s + a}{2} - 1} \, dt = \Big( \frac q\pi \Big)^{\frac{s + a}{2}} \Gamma\Big( \frac{s + a}{2} \Big) \, n^{-s - a} . $$
+Multiply by $n^a \chi(n)$ and add over $n \ge 1$. The same computation with absolute values gives a finite result, so the sum and the integral can be exchanged. In $\theta(t, \chi)$ the terms for $n$ and $-n$ are equal, and the term for $n = 0$ is $0$. So $\xi(s, \chi) = \frac12 \int_0^\infty \theta(t, \chi) \, t^{\frac{s + a}{2} - 1} \, dt$.
+
+*Step 2: the part near 0.* In the integral over $[0, 1]$ put $t = \frac1u$ and use @eq:anch-theta-rule at $\frac1u$, that is $\theta(\frac1u, \chi) = W(\chi) u^{\frac12 + a} \theta(u, \bar\chi)$. The exponent of $u$ becomes $\frac12 + a - \frac{s + a}{2} - 1 = \frac{1 - s + a}{2} - 1$. Hence
+$$ 2 \xi(s, \chi) = \int_1^\infty \Big( \theta(u, \chi) \, u^{\frac{s + a}{2} - 1} + W(\chi) \, \theta(u, \bar\chi) \, u^{\frac{1 - s + a}{2} - 1} \Big) du . $$ {#eq:anch-xi-integral}
+
+*Step 3: all $s$.* For $u \ge 1$ we have $|\theta(u, \chi)| \le C e^{-\pi u/q}$, with a constant $C$ that depends on $q$. So the integral converges for every $s$, locally uniformly. By @prop:cif-integral-holomorphic and @thm:cif-weierstrass it is an entire function, and it extends $\xi(s, \chi)$.
+
+*Step 4: the symmetry.* Replace $s$ by $1 - s$ and $\chi$ by $\bar\chi$ in @eq:anch-xi-integral. The parity stays the same. The two terms under the integral become $\theta(u, \bar\chi) u^{\frac{1 - s + a}{2} - 1}$ and $W(\bar\chi) \theta(u, \chi) u^{\frac{s + a}{2} - 1}$. Multiply by $W(\chi)$ and use $W(\chi) W(\bar\chi) = 1$.
+:::
+
+There is no pole, because $\chi(0) = 0$ removes the term $n = 0$ that makes the poles of $\zeta$.
+
+::: corollary cor:anch-real-root-number (Real characters)
+For every fundamental discriminant $D$ we have $W(\chi_D) = 1$, so $\xi(s, \chi_D) = \xi(1 - s, \chi_D)$.
+:::
+
+::: proof
+By @thm:anch-real-characters the parity is $0$ for $D > 0$ and $1$ for $D < 0$. By @cor:anch-real-gauss, $g(\chi_D) = i^a \sqrt{|D|}$.
+:::
+
+In terms of $L$, the functional equation is
+$$ L(s, \chi) = W(\chi) \Big( \frac q\pi \Big)^{\frac12 - s} \frac{\Gamma\big( \frac{1 - s + a}{2} \big)}{\Gamma\big( \frac{s + a}{2} \big)} \, L(1 - s, \bar\chi) . $$ {#eq:anch-l-asymmetric}
+Let $a_0 < b_0$. By @cor:anzf-gamma-size the factor before $L(1 - s, \bar\chi)$ has the absolute value
+$$ \Big( \frac{q |t|}{2\pi} \Big)^{\frac12 - \sigma} \Big( 1 + O\Big( \frac{1}{|t|} \Big) \Big) \qquad (a_0 \le \sigma \le b_0 , \ |t| \ge 2) , $$ {#eq:anch-factor-size}
+with a constant that depends only on $a_0$ and $b_0$. So the modulus acts like a larger height.
+
+::: pitfall pit:anch-conjugate (Two different functions)
+For a complex character $L(s, \chi)$ and $L(s, \bar\chi)$ are two functions. So the equation gives no symmetry of one of them under $s \mapsto 1 - s$. But $\overline{L(\bar s, \chi)} = L(s, \bar\chi)$, and so
+$$ \xi(s, \chi) = W(\chi) \, \overline{\xi(1 - \bar s, \chi)} . $$ {#eq:anch-xi-reflection}
+The map $s \mapsto 1 - \bar s$ is the reflection in the line $\sigma = \frac12$.
+:::
+
+::: check chk:anch-functional
+1. Suppose that a real primitive character had $W(\chi) = -1$. What would follow for $\theta(1, \chi)$ and for $L(\frac12, \chi)$?
+2. Find $L(0, \chi_{-3})$ from $L(1, \chi_{-3}) = \frac{\pi}{3\sqrt3}$ and the functional equation.
+:::
