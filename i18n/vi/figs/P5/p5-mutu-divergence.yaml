@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-mutu-divergence.py in Vietnamese.
+'(a)~a wrong belief $b$': '(a)~niềm tin sai $b$'
+'(b)~the belief in a fair coin': '(b)~niềm tin vào đồng xu cân đối'
+alt:
+  p5-mutu-divergence: "Hai đường cong có dạng thung lũng, với điểm thấp nhất có độ cao 0 tại 0.5. Hình bên trái: đường cong tăng ra vô hạn ở gần 0 và ở gần 1, và một chấm tại b = 0.9 có độ cao 0.737. Hình bên phải: đường cong kết thúc ở độ cao 1 tại cả hai đầu, và một chấm tại a = 0.9 có độ cao 0.531."

@@ -7,7 +7,7 @@ title: Summary
 - The one-time pad on a finite group is perfectly secret (@thm:secd-one-time-pad). Every perfectly secret cipher has at least as many keys as messages (@thm:secd-shannon).
 - A security game fixes what the adversary may do, what it sees and when it wins (@def:secd-game). The advantage of a guess is half the difference of the two worlds (@prop:secd-two-forms).
 - The best distinguisher of two laws has the total variation distance as advantage (@prop:secd-tv-optimal), and no map raises it (@prop:secd-tv-map).
-- With $k$ hybrids some step has at least $1/k$ of the advantage, and a random step has exactly this mean (@thm:secd-hybrid).
+- In a hybrid argument with $k$ steps some step has at least $1/k$ of the advantage, and a random step has exactly this mean (@thm:secd-hybrid).
 - Efficient means polynomial time in $\lambda$, and negligible means below each $\lambda^{-c}$ in the end (@def:secd-efficient, @def:secd-negligible). Sums need one common bound (@prop:secd-negligible-rules).
 - A reduction turns an adversary into a solver of another problem, with a cost and a loss (@def:secd-reduction). Security for one message gives semantic security with loss 2 (@thm:secd-semantic).
 - Two games that agree outside $F$ differ by at most $\Pr[F]$ (@lem:secd-difference).

@@ -1,7 +1,7 @@
 ---
 title: "Đếm trạng thái liên kết"
 source: content/N12-spectral-theory/09-min-max/06-mmax-bound-states.md
-source_hash: "30fe416d"
+source_hash: "8cd706d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \langle u, H u \rangle = \sum_{k < N} |c_k|^2 \langle \varphi_{R_k}, H \varph
 Không gian sinh bởi $\varphi_{R_0}, \ldots, \varphi_{R_{N-1}}$ nằm trong $D(H) \subset Q(H)$ và có số chiều $N$, nên @lem:mmax-glazman cho $N(0, H) \ge N$ với mọi $N$. Theo @ex:essp-hydrogen và @thm:essp-schrodinger, $\sigma_{ess}(H) = [0, \infty)$ và phổ ở dưới $0$ gồm các trị riêng có bội hữu hạn, chỉ có thể tụ lại tại $0$. Vì $\operatorname{ran} E((-\infty, 0))$ có số chiều vô hạn nên có vô hạn trị riêng như thế, và chúng tụ lại tại $0$.
 :::
 
-Chứng minh trên còn cho một kết quả mạnh hơn: $N(-b/(4R_{N-1}), H) \ge N$, nên $N(-E, H)$ tăng ít nhất như $\log(1/E)$ khi $E \to 0$. Các trị riêng đúng $-1/(4n^2)$ của @ex:essp-hydrogen, được tìm ra ở Chương 10, với bội $n^2$, cho một số đếm tăng nhanh hơn nhiều. Lập luận này dùng được vì ở các thang lớn thế năng $b/R$ thắng động năng $a/R^2$ (@fig:mmax-coulomb); một thế giảm nhanh hơn $1/|x|^2$ thì thua ở đó.
+Chứng minh trên còn cho một kết quả mạnh hơn: $N(-b/(4R_{N-1}), H) \ge N$, nên $N(-E, H)$ tăng ít nhất như $\log(1/E)$ khi $E \to 0$. Các trị riêng đúng $-1/(4n^2)$ của @ex:essp-hydrogen, được tìm ra ở Chương 10, có bội $n^2$, nên số trị riêng tăng nhanh hơn nhiều, cỡ $E^{-3/2}$. Lập luận này dùng được vì ở các thang lớn thế năng $b/R$ thắng động năng $a/R^2$ (@fig:mmax-coulomb); một thế giảm nhanh hơn $1/|x|^2$ thì thua ở đó.
 
 ::: figure fig:mmax-coulomb {fig=n12-mmax-coulomb width=0.95}
 (a) Các biên dạng theo bán kính của các hàm thử $\varphi_R$ ở các thang $R = 1, 2, 4, 8$, mỗi hàm có giá trong $R < |x| < 2R$, nên các giá rời nhau. (b) $R/b$ nhân với năng lượng $a/R^2 - b/R$, tức là $R_0/(2R) - 1$, theo $R$ trên thang lôgarit. Giá trị này âm ngay khi $R > a/b$, và không quá $-\frac12$ ở các thang $R_k = 2^k R_0$ của chứng minh (các chấm).

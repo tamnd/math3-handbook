@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-east-opening.py in Vietnamese.
+alt:
+  f9-east-opening: "Một sơ đồ với n từ 0 đến 5 trên trục hoành. Trên trục tung là các bản số từ aleph_1 đến aleph_6 và, phía trên một khoảng trống, aleph_(omega+1). Các chấm tròn trên một đường nét liền có các độ cao 1, 2, 3, 4, 5, 6. Các hình vuông trên một đường nét đứt có các độ cao 3, 5, 5, 5, 5, 6, nên chúng gặp các chấm tròn tại n = 4 và n = 5. Các hình tam giác trên một đường nét chấm đều nằm ở hàng trên cùng, tại aleph_(omega+1)."

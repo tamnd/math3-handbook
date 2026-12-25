@@ -28,9 +28,9 @@ for s, ends in ((20.0, (33.2, 12.5, 206, 15.9)), (100.0, (35.3, 12.9, 187, 14.4)
     assert (round(f[0], 1), round(f.min(), 1), int(GRID[f.argmin()]), round(f[-1], 1)) == ends
 
 ALT = ("A scatter plot of 392 cars, horsepower from 46 to 230 across and miles per gallon up. Three fitted curves. "
-       "The curve of width 2 wiggles up and down from car to car. The dashed curve of width 20 falls from 33.2 at 46 "
-       "horsepower to 12.5 near 206 and rises to 15.9 at 230. The curve of width 100 falls from 35.3 to 12.9 near 187 "
-       "and ends at 14.4, a gentle bend.")
+       "The curve of width 2 wiggles up and down from car to car. The dashed curve of width 20 starts at 33.2 at 46 "
+       "horsepower, rises a little, falls to 12.5 near 206 and rises to 15.9 at 230. The curve of width 100 falls "
+       "from 35.3 to 12.9 near 187 and ends at 14.4, a gentle bend.")
 
 
 @figure("c5-krn-ridge", size=(FULL, 2.6), aspect="auto", alt=ALT)

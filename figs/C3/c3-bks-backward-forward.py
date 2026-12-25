@@ -18,8 +18,8 @@ for (cx, cy), a, b in OVALS:
             assert ((p[0] - cx) / a) ** 2 + ((p[1] - cy) / b) ** 2 < 1, p
 
 ALT = ("Two ovals, data on the left and results on the right. In the left oval are the points x and x plus Delta x; "
-       "in the right oval the points y = f(x) and y hat. A solid arrow f goes from x to y, a solid arrow f from "
-       "x plus Delta x to y hat, and a dashed accent arrow, the algorithm, from x to y hat. A brace marks the "
+       "in the right oval the points y = f(x) and y hat. A solid arrow f goes from x to y, a solid arrow f from x "
+       "plus Delta x to y hat, and a dashed accent arrow, the algorithm, from x to y hat. A dotted line marks the "
        "backward error between x and x plus Delta x, and another the forward error between y and y hat.")
 
 

@@ -84,7 +84,7 @@ Let $A$ be self-adjoint. Then $\sigma(A) \subset \mathbb{R}$, and for $z = a + i
 The operator $A' = b^{-1}(A - a)$ is self-adjoint by @prop:sadj-sum-product. By @thm:sadj-basic-criterion, $\operatorname{ran}(A' \mp i) = \mathcal{H}$, so $A - z = b (A' - i)$ maps $D(A)$ onto $\mathcal{H}$. It is injective by @eq:sadj-norm-identity, and its inverse has norm at most $\frac{1}{|b|}$ by the same identity. So $z \in \rho(A)$ (@def:ubd-spectrum), and $R(z) = -(A - z)^{-1}$ has the stated bound.
 :::
 
-The bound is sharp: for $M_x$ on $L^2(\mathbb{R})$, $R(z)$ is multiplication by $\frac{1}{z - x}$, whose supremum is $\frac{1}{|b|}$, taken at $x = a$.
+The bound is sharp: for $M_x$ on $L^2(\mathbb{R})$, $R(z)$ is multiplication by $\frac{1}{z - x}$, whose absolute value has the supremum $\frac{1}{|b|}$, taken at $x = a$.
 
 ::: check chk:sadj-symmetric
 1. Show that $\lVert (A + i) x \rVert = \lVert (A - i) x \rVert$ for a symmetric $A$ and $x \in D(A)$.

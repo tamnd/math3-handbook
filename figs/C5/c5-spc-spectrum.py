@@ -17,9 +17,9 @@ for s in SIGMAS:
     assert np.argmax(np.diff(EV[s])) == 2, s      # the largest jump is from lambda_3 to lambda_4
 assert max(v.max() for v in EV.values()) < 1.0
 
-ALT = ("Four broken lines over the positions 1 to 6, one for each width sigma. Each line stays near zero for the "
-       "first three positions and then jumps up at the fourth. The jump is large for sigma = 0.5 and 0.7 and "
-       "smaller for sigma = 2, whose second and third values already lie near 0.4.")
+ALT = ("Four broken lines over the positions 1 to 6, one for each width sigma. For sigma = 0.5, 0.7 and 1 the line "
+       "stays near zero for the first three positions and then jumps at the fourth, to about 0.28, 0.46 and 0.65. "
+       "For sigma = 2 the second and third values already lie near 0.4, and the fourth is near 0.9.")
 
 
 @figure("c5-spc-spectrum", size=(FULL, 2.2), aspect="auto", alt=ALT)

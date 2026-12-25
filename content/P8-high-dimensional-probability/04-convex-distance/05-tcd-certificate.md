@@ -62,7 +62,7 @@ If a median were above $3 \sqrt n$, then $L_n \ge k$ would have at least the pro
 So $L_n$ has the order $\sqrt n$ at most, and its fluctuations have at most the order $n^{1/4}$.
 
 ::: example ex:tcd-lis (Ten thousand points)
-In $2{,}000$ samples with $n = 10^4$ the median of $L_n$ was $192$, and the standard deviation was $4.0$. With $M = 192$, @eq:tcd-increasing gives an interval of the length $125.6$ that contains $L_n$ with a probability of at least $0.95$.
+In $2{,}000$ samples with $n = 10^4$ the median of $L_n$ was $192$, and the standard deviation was $4.0$. With $M = 192$, @eq:tcd-increasing gives an interval of the length $125.4$ that contains $L_n$ with a probability of at least $0.95$.
 :::
 
 ::: check chk:tcd-certificate

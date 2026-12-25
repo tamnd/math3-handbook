@@ -86,7 +86,7 @@ func Least[E comparable](sets []map[E]bool, gens []E, mul func(g, s E) E) (int, 
 }
 ```
 
-For the sets $F_1, \dots, F_{10}$ of @ex:amen-lamplighter the program returns the last one and the ratio $\frac15$. In the Heisenberg group take the box of the elements $(p, q, r) = z^ry^qx^p$ with $0 \leq p, q < n$ and $0 \leq r < n^2$. The generators $x^{\pm 1}$ change $p$, and $2n^3$ edges leave the box in these directions. The generator $y$ changes $q$ to $q + 1$ and $r$ to $r + p$. It leaves the box from the $n^3$ elements with $q = n - 1$, and from $(n - 1) \sum_p p = \frac12n(n - 1)^2$ others. With $y^{-1}$ we count the same edges from the other side of the box. Together
+For the sets $F_1, \dots, F_{10}$ of @ex:amen-lamplighter the program returns the last one and the ratio $\frac15$. In the Heisenberg group take the box of the elements $(p, q, r) = z^ry^qx^p$ with $0 \leq p, q < n$ and $0 \leq r < n^2$. The generators $x^{\pm 1}$ change $p$, and $2n^3$ edges leave the box in these directions. The generator $y$ changes $q$ to $q + 1$ and $r$ to $r + p$. It leaves the box from the $n^3$ elements with $q = n - 1$, and from $(n - 1) \sum_p p = \frac12n(n - 1)^2$ others. With $y^{-1}$ we count the same number of edges, from the other side of the box. Together
 $$ \frac{|\partial F|}{|F|} = \frac{4n^3 + n(n - 1)^2}{n^4} < \frac5n . $$ {#eq:amen-heisenberg}
 For $n = 10$ these are $4810$ edges for $10000$ elements. The next table has the roots from @alg:amen-returns and the bounds $\lambda_R$ from an iteration $f \mapsto \frac12(f + Af)$ on the ball.
 

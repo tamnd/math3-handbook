@@ -59,9 +59,9 @@ KS = sorted({round(10 ** (j / 40)) for j in range(0, 121)})
 Y0, Y1 = -7.0, 1.0
 
 ALT = ("A plot on logarithmic axes with k from 1 to 1000 across and values from 10^-7 to 10 up. Two dashed lines are "
-       "the upper bounds, one of slope -1 and one of slope -2, and a dotted line of slope -2 lies lowest, the lower "
-       "bound. The values of gradient descent run below the first dashed line with slope -1. The values of Nesterov's "
-       "method run below the second dashed line with slope near -2 and reach about 10^-6 at k = 1000.")
+       "the upper bounds, one of slope -1 and one of slope -2, and a dotted line of slope -2 below them is the lower "
+       "bound. The values of gradient descent run below the first dashed line with slope -1. The values of "
+       "Nesterov's method run below the second dashed line with slope near -2 and reach about 10^-6 at k = 1000.")
 
 
 @figure("c4-nest-rates", size=(WIDE, 2.6), aspect="auto", alt=ALT)

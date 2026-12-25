@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.57pt" height="176.17pt" viewBox="0 0 324.57 176.17">
 <!-- figure c8-varp-discrete from figs/C8/c8-varp-discrete.py, function discrete; fig:varp-discrete -->
-<metadata id="m3-figure">{"name": "c8-varp-discrete", "source": "figs/C8/c8-varp-discrete.py", "function": "discrete", "labels": ["fig:varp-discrete"], "sha256": "f27d30198572d18c5ec543e92c76df93c2fcf178fe043b06b156e2270607b0c8", "alt": "A curve rises from the origin, flattens near its top at the height 1 and ends at the point (2, 1). Eleven dots at equal steps of time lie on it. A dashed straight segment joins the two ends below the curve."}</metadata>
+<metadata id="m3-figure">{"name": "c8-varp-discrete", "source": "figs/C8/c8-varp-discrete.py", "function": "discrete", "labels": ["fig:varp-discrete"], "sha256": "8f92b3ac8ff129f40853e245eff5b2420d753f9792847f402961bc096d3d13fa", "alt": "A curve rises from the origin, reaches its top a little above the height 1 and ends a little lower at the point (2, 1). Eleven dots at equal steps of time lie on it. A dashed straight segment joins the two ends below the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.94pt" height="169.23pt" viewBox="0 0 374.94 169.23">
 <!-- figure c8-kam-divisors from figs/C8/c8-kam-divisors.py, function divisors; fig:kam-divisors -->
-<metadata id="m3-figure">{"name": "c8-kam-divisors", "source": "figs/C8/c8-kam-divisors.py", "function": "divisors", "labels": ["fig:kam-divisors"], "sha256": "f70fafae17d3a24398817cf9dd5607efa925cf04c3585e64ca6cbb9ba361e688", "alt": "Two panels with logarithmic scales, the least divisor over m. Left: an accent staircase falls to the right and stays just above a dashed straight line. Right: a staircase falls in three steps and at m = 5 drops vertically to the bottom of the picture."}</metadata>
+<metadata id="m3-figure">{"name": "c8-kam-divisors", "source": "figs/C8/c8-kam-divisors.py", "function": "divisors", "labels": ["fig:kam-divisors"], "sha256": "310f963de125facefa930e25ab1003d91d33b3ec8632d281b48c9072505d9fb4", "alt": "Two panels with logarithmic scales, the least divisor over m. Left: an accent staircase falls to the right and stays just above a dashed straight line. Right: a staircase has one step down at m = 2 and at m = 5 drops vertically to the bottom of the picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -26,9 +26,9 @@ FEAS = [(x, f(x)) for x in np.linspace(-X, 0, 161)]
 OUT = [(x, f(x)) for x in np.linspace(0, X, 161)]
 
 ALT = ("Axes u and t. A curve comes down from the upper left, at (-1.6, 5.6), through (-1, 2) and (0, 1), to a low "
-       "point near (1.1, -2.1), and rises a little to (1.6, -0.8). The part left of the t-axis is in the accent "
-       "colour and ends at (0, 1), marked p*. A dashed line through the origin of slope -2 touches the curve at "
-       "(-1, 2) and (1, -2), and the origin is marked d*.")
+       "point near (1.2, -2.2), and rises a little to (1.6, -0.8). The part left of the t-axis is in the accent "
+       "colour and ends at (0, 1), marked p*. A dashed line through the origin of slope -2 touches the curve at (-1, "
+       "2) and (1, -2), and the origin is marked d*.")
 
 
 @figure("c4-ldual-gap", size=(WIDE, 2.8), aspect="auto", alt=ALT)

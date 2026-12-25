@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G9-differential-topology/06-morse-theory/solutions.md
-source_hash: "437af689"
+source_hash: "6deba823"
 translator: agent
 reviewed_by: ""
 ---
