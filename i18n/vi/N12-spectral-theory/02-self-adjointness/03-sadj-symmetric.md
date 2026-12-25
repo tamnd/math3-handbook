@@ -1,7 +1,7 @@
 ---
 title: "Toán tử đối xứng và toán tử tự liên hợp"
 source: content/N12-spectral-theory/02-self-adjointness/03-sadj-symmetric.md
-source_hash: "8fb470af"
+source_hash: "09013629"
 translator: agent
 reviewed_by: ""
 ---

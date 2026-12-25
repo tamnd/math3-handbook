@@ -19,7 +19,7 @@ $$ \frac{\kappa^2}{2} \leq 1 - \sqrt{1 - \kappa^2} \leq 1 - \|A\| \leq \kappa . 
 The upper bound says that a set with a small boundary gives a function that $A$ hardly changes. For the lower bound we must find a set from a function. As in Section 7.3 we take level sets.
 
 ::: proof
-*Upper bound.* By @eq:amen-indicator $\|A\| \geq 1 - |\partial F| / (|S| \, |F|)$ for each finite nonempty $F$. Take the infimum over $F$ on the right.
+*Upper bound.* By @eq:amen-indicator $\|A\| \geq 1 - |\partial F| / (|S| \, |F|)$ for each finite nonempty $F$. Take the infimum of the quotient over $F$.
 
 *Lower bound.* Let $f$ have finite support and $\|f\| = 1$. Since $|\langle Af, f \rangle| \leq \langle A|f|, |f| \rangle$, we may assume that $f \geq 0$. Put $\theta = \langle Af, f \rangle \geq 0$, and consider the sum
 $$ I = \sum_{x \in G} \sum_{s \in S} |f(xs)^2 - f(x)^2| . $$

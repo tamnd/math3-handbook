@@ -55,7 +55,7 @@ Show that the number $\delta_n$ of @eq:ston-euler satisfies $\delta_n \le 1/n$, 
 :::
 
 ::: exercise exr:ston-strang-order {level=3}
-Let $A$ and $B$ be bounded and self-adjoint, $S(\tau) = e^{i\tau A/2} e^{i\tau B} e^{i\tau A/2}$ and $V(\tau) = e^{i\tau(A + B)}$. Show that $S(\tau) - V(\tau) = O(\tau^3)$, by expanding up to the terms of order $\tau^2$ and bounding the rest by the tails of the power series. Deduce that $\lVert S(t/n)^n - V(t) \rVert \le C t^3 / n^2$ for $|t| \le 1$, with $C$ depending on $\lVert A \rVert + \lVert B \rVert$. Explain why $S(\tau) S(-\tau) = I$ makes $\log S(\tau)$ an odd function of $\tau$ for small $\tau$, so that no term of order $\tau^4$ appears in it.
+Let $A$ and $B$ be bounded and self-adjoint, $S(\tau) = e^{i\tau A/2} e^{i\tau B} e^{i\tau A/2}$ and $V(\tau) = e^{i\tau(A + B)}$. Show that $S(\tau) - V(\tau) = O(\tau^3)$, by expanding up to the terms of order $\tau^2$ and bounding the rest by the tails of the power series. Deduce that $\lVert S(t/n)^n - V(t) \rVert \le C |t|^3 / n^2$ for $|t| \le 1$, with $C$ depending on $\lVert A \rVert + \lVert B \rVert$. Explain why $S(\tau) S(-\tau) = I$ makes $\log S(\tau)$ an odd function of $\tau$ for small $\tau$, so that no term of order $\tau^4$ appears in it.
 :::
 
 ::: exercise exr:ston-stone-announcement {level=4 source=stone1932b}

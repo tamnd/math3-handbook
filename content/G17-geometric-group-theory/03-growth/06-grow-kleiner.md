@@ -17,7 +17,7 @@ $$ |f(xg) - f(x)|^2 \leq k \sum_{i=1}^{k} |f(xg_{i-1}s_i) - f(xg_{i-1})|^2 \leq 
 Let $x$ and $xg$ both lie in $B(R)$. The point $xg_{i-1}$ has the distance $i - 1$ from $x$ and at most $k - i + 1$ from $xg$. The smaller of these numbers is at most $\frac{k}{2} \leq R$, so $xg_{i-1} \in B(2R)$. For fixed $g$ and $i$ the map $x \mapsto xg_{i-1}$ is injective. So the sum over all these $x$ is at most $k^2 \sum_{B(2R)} |\nabla f|^2 \leq 4R^2 \sum_{B(2R)} |\nabla f|^2$. There are $b(2R)$ elements $g$. Multiply by $\frac{1}{2b(R)}$.
 :::
 
-The factor $b(2R)/b(R)$ is bounded if the growth is polynomial and the radius is good. In a free group it is about $3^R$, and the inequality says little.
+The factor $b(2R)/b(R)$ is bounded if the growth is polynomial and the radius is good. In a free group of rank $2$ it is about $3^R$, and the inequality says little.
 
 ::: lemma lem:grow-reverse-poincare (Reverse inequality for harmonic functions)
 Let $R \geq 1$ be an integer and let $f \colon G \to \mathbb{R}$ be harmonic. Then
