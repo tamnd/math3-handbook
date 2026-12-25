@@ -134,4 +134,4 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Equations on the half-line: Sections 1.2, 1.3, 1.7, 1.8, 8.2 and 9.2 to 9.8.
 - Toeplitz determinants: Sections 2.2, 2.4, 2.5, 2.8, 2.9 and 10.2 to 10.9.
 - The index: Sections 1.2, 1.3, 1.7, 1.8, 2.2, 2.4, 2.5, 2.8, 2.9, 6.2 to 6.6, 8.2 to 8.4 and 8.8. Then read Sections 9.2, 10.2 to 10.4 and 11.2 to 11.9.
-- A course of one semester: Sections 1.2 to 1.4, 2.2 to 2.5, 3.2 to 3.5, 3.7, 5.2 to 5.6 and 6.2 to 6.6. Then read Sections 7.2 to 7.4, 8.2 to 8.5, 10.2 to 10.5, 11.2 to 11.5 and 11.7, and end with 12.2, 12.3 and 12.5.
+- A course of one semester: Sections 1.2 to 1.4, 2.2 to 2.5, 3.2 to 3.5, 3.7, 5.2 to 5.6 and 6.2 to 6.6. Then read Sections 7.2 to 7.4, 8.2 to 8.5, 10.2 to 10.5, 11.2 to 11.5 and 11.7. The course ends with Sections 12.2, 12.3 and 12.5.
