@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsie-gaps.py in Vietnamese.
+alt:
+  t8-dsie-gaps: "Ba đường nằm ngang cho các căn bậc ba của 2, 3 và 5, với thang log log q từ q = 2 đến 10^12. Trên mỗi đường, mẫu số của các phân số tốt là các điểm. Từ mỗi điểm với q lớn hơn 32 có một thanh ngắn đi sang phải, và điểm tiếp theo luôn nằm ngoài thanh đó. Các thanh đầu tiên bị che dưới các điểm của chúng."

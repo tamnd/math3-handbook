@@ -1,0 +1,11 @@
+key: lang1960
+type: article
+authors: [Serge Lang]
+title: Integral points on curves
+journal: Publications Mathématiques de l'IHÉS
+volume: 6
+year: 1960
+pages: 27-43
+doi: 10.1007/BF02698777
+open: false
+note: Proves Roth's theorem over a number field with a finite set of places, and uses it for integral points on curves.
