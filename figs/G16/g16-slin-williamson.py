@@ -46,8 +46,8 @@ ALT = ("Four panels. The first has a tilted ellipse in the plane of q1 and q2, t
 @figure("g16-slin-williamson", size=(5.3, 1.75), panels=4, alt=ALT)
 def williamson(*cs):
     for c, ((pts, area), x, y, col) in zip(cs, PANELS):
-        c.view(-1.3, 1.6, -1.25, 1.65)
+        c.view(-1.3, 1.95, -1.25, 1.65)
         c.region(pts, color=col, k=0.8, edge=col, width=1.2)
-        c.axes(-1.2, 1.2, -1.2, 1.2, xlabel=x, ylabel=y, xticks=(-1, 1), yticks=(-1, 1), over=0.15, zero="",
+        c.axes(-1.2, 1.55, -1.2, 1.2, xlabel=x, ylabel=y, xticks=(-1, 1), yticks=(-1, 1), over=0.15, zero="",
                xticklabels=("", ""), yticklabels=("", ""))
         c.caption = f"area {area:.3f}"
