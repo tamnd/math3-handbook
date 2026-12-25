@@ -1313,6 +1313,8 @@ symbols:
         meaning: the second constant of Lamé, half the factor of the strain in the stress
       - scope: N16/06-continued-fraction-digits
         meaning: 'the Gauss measure, with the density 1/((1 + x) log 2) on [0, 1)'
+      - scope: F9/11-descriptive-determinacy
+        meaning: 'the coin measure on the Cantor space 2^\omega, which gives the set [s] the value 2^{-len(s)}'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -4105,6 +4107,9 @@ symbols:
     meaning: the probability generating function of a count X, the expectation of s to the power X
     concept: probability-generating-function
     volume: P1
+    local:
+      - scope: F9/11-descriptive-determinacy
+        meaning: 'the infinite game with moves in the set X that player I wins if the play is in A, as G_X(A)'
   - latex: 'M_X(.)'
     meaning: the moment generating function of X, the expectation of e to the power tX
     concept: moment-generating-function
@@ -7900,6 +7905,8 @@ symbols:
         meaning: the σ-algebra of the coordinates on C[0, \infty)
       - scope: N13/03-hilbert-transform
         meaning: the Carleson operator, the maximal partial sum of a Fourier series
+      - scope: F9/11-descriptive-determinacy
+        meaning: 'the Cantor space 2^\omega of the sequences of bits'
   - latex: '\mathrm{N}_0'
     meaning: the least reducibility candidate, the strongly normalizing terms with no reduction that ends in an abstraction
     concept: reducibility-candidate
@@ -8176,6 +8183,8 @@ symbols:
         meaning: the generating function of the stationary law of the embedded chain; in exercises the distribution function of the stationary residual life
       - scope: N9/04-green-poisson
         meaning: the Green's function of the Laplacian for a region, as G(x, y) with the pole x
+      - scope: F9/11-descriptive-determinacy
+        meaning: 'the infinite game with moves in \omega that player I wins if the play is in A, as G(A)'
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -16080,6 +16089,55 @@ symbols:
   - latex: '0^\#'
     meaning: 'zero sharp, the set of the numbers of the formulas that are true in L for \omega_1, ..., \omega_n'
     concept: zero-sharp
+    volume: F9
+  # F9 Forcing, Chapter 11
+  - latex: '[s]'
+    meaning: 'the basic open set of the infinite sequences that begin with the finite sequence s'
+    volume: F9
+  - latex: '\boldsymbol{\Sigma}^0_\alpha'
+    meaning: 'the level $\alpha$ of the Borel hierarchy on the side of the unions; for $\alpha = 1$ the open sets'
+    concept: borel-hierarchy
+    volume: F9
+  - latex: '\boldsymbol{\Pi}^0_\alpha'
+    meaning: 'the complements of the sets in the class $\boldsymbol{\Sigma}^0_\alpha$'
+    concept: borel-hierarchy
+    volume: F9
+  - latex: '\boldsymbol{\Delta}^0_\alpha'
+    meaning: 'the sets that are both $\boldsymbol{\Sigma}^0_\alpha$ and $\boldsymbol{\Pi}^0_\alpha$'
+    concept: borel-hierarchy
+    volume: F9
+  - latex: '\boldsymbol{\Sigma}^1_n'
+    meaning: 'the level $n$ of the projective hierarchy on the side of the projections; for $n = 1$ the analytic sets'
+    concept: projective-set
+    volume: F9
+  - latex: '\boldsymbol{\Pi}^1_n'
+    meaning: 'the complements of the sets in the class $\boldsymbol{\Sigma}^1_n$'
+    concept: projective-set
+    volume: F9
+  - latex: '\boldsymbol{\Delta}^1_n'
+    meaning: 'the sets that are both $\boldsymbol{\Sigma}^1_n$ and $\boldsymbol{\Pi}^1_n$'
+    concept: projective-set
+    volume: F9
+  - latex: '\Sigma^1_n(.)'
+    meaning: 'the lightface class of the sets that n alternating quantifiers over reals define with the parameter a'
+    concept: lightface-class
+    volume: F9
+  - latex: '\Pi^1_n(.)'
+    meaning: 'the complements of the sets in the lightface class $\Sigma^1_n(a)$'
+    concept: lightface-class
+    volume: F9
+  - latex: '<_{\mathrm{KB}}'
+    meaning: 'the Kleene-Brouwer order of the finite sequences of numbers, in which a longer sequence comes before its initial segments'
+    volume: F9
+  - latex: '\mathrm{WO}'
+    meaning: 'the set of the reals that code a well-order of $\omega$'
+    volume: F9
+  - latex: '\mathsf{AD}'
+    meaning: 'the axiom of determinacy: for each set A of reals the game G(A) is determined'
+    concept: axiom-of-determinacy
+    volume: F9
+  - latex: '(.)_{.}'
+    meaning: 'the real number i in the sequence of reals that one real a codes, as (a)_i'
     volume: F9
   # F9 Forcing, Chapter 12
   - latex: '\mathcal{U}'
