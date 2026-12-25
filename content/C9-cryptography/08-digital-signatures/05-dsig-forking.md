@@ -91,7 +91,7 @@ The bound is the square of $\mathrm{acc}$, divided by $Q$. The square is the pri
 ::: theorem thm:dsig-schnorr (Security of Schnorr signatures)
 Model $H$ as a random oracle with values uniform in $\mathbb{Z}/q\mathbb{Z}$. Let $\mathcal{A}$ be a forger against Schnorr signatures that makes at most $q_H$ queries to $H$ and $q_S$ signing queries and wins with probability $\varepsilon$. Put $Q = q_H + 1$ and
 $$ \varepsilon' = \varepsilon - \frac{q_S (q_S + Q)}{q} . $$
-Then there is an algorithm $\mathcal{B}$ that runs $\mathcal{A}$ two times and finds $x$ from $y = g^x$, for a uniform $x$, with probability at least $\varepsilon' (\varepsilon'/Q - 1/q)$.
+If $\varepsilon' \ge 0$, then there is an algorithm $\mathcal{B}$ that runs $\mathcal{A}$ two times and finds $x$ from $y = g^x$, for a uniform $x$, with probability at least $\varepsilon' (\varepsilon'/Q - 1/q)$.
 :::
 
 ::: proof
@@ -99,7 +99,7 @@ First we answer the signing queries without $x$, by the simulation of Section 8.
 
 Now we build the algorithm $\mathcal{A}'$ of the lemma. Its input is $\mathit{in} = y$. It runs $\mathcal{A}$ with the simulated signer, and it uses its coins $\rho$ for the coins of $\mathcal{A}$ and for the values of the simulation. The $i$-th query to $H$ at a point that is not yet in the table gets the answer $h_i$. When $\mathcal{A}$ outputs $(m, (R, s))$, the algorithm $\mathcal{A}'$ asks $H(R, m)$ itself if $\mathcal{A}$ did not; this is why $Q = q_H + 1$. It outputs $J = 0$ if the simulation failed, if $m$ was a signing query, or if the forgery is not valid. Otherwise $H(R, m)$ was not set by the simulation, since $m$ was never signed, so it is some $h_J$. Then $\mathcal{A}'$ outputs $J$ and $\mathit{out} = (R, s, h_J)$. In the simulated game $\mathcal{A}$ wins with probability at least $\varepsilon'$, so $\mathrm{acc} \ge \varepsilon'$.
 
-The algorithm $\mathcal{B}$ runs the forking algorithm $F_{\mathcal{A}'}$ on $y$. Suppose that it succeeds, with the outputs $(R, s, h_J)$ and $(R', s', h'_J)$. Up to query $J$ the two runs see the same values, so they ask the same query $J$, and $(R', m') = (R, m)$. Both forgeries are valid: $g^s = R \, y^{h_J}$ and $g^{s'} = R \, y^{h'_J}$, with $h_J \ne h'_J$. By @eq:dsig-extract, $\mathcal{B}$ finds $x$. If $\varepsilon' < Q/q$, the bound is negative and there is nothing to prove. Otherwise the lemma with $h = q$ gives the bound, since $t (t/Q - 1/q)$ grows with $t$ for $t \ge Q/(2q)$.
+The algorithm $\mathcal{B}$ runs the forking algorithm $F_{\mathcal{A}'}$ on $y$. Suppose that it succeeds, with the outputs $(R, s, h_J)$ and $(R', s', h'_J)$. Up to query $J$ the two runs see the same values, so they ask the same query $J$, and $(R', m') = (R, m)$. Both forgeries are valid: $g^s = R \, y^{h_J}$ and $g^{s'} = R \, y^{h'_J}$, with $h_J \ne h'_J$. By @eq:dsig-extract, $\mathcal{B}$ finds $x$. If $0 \le \varepsilon' < Q/q$, the bound is at most 0 and there is nothing to prove. Otherwise the lemma with $h = q$ gives the bound, since $t (t/Q - 1/q)$ grows with $t$ for $t \ge Q/(2q)$.
 :::
 
 The loss is large. A forger with $q_H = 2^{60}$ queries and $\varepsilon = 2^{-20}$ gives only a probability of about $\varepsilon^2/q_H = 2^{-100}$ of finding the logarithm. So the theorem is a statement about the shape of the scheme more than a guide to its parameters. On a good elliptic curve with a group of order about $2^{256}$, the best known attacks are the generic ones of Chapter 6. They need about $2^{128}$ steps, and the parameters are chosen for them.
