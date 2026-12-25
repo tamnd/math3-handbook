@@ -28,8 +28,8 @@ def table(c):
         x1, cut, mid = x + PY[y], LAW[0][y], x + PY[y] / 2
         for y0, y1, k in ((0, cut, 0.6), (cut, 1, 0.9)):
             c.polygon([(x, y0), (x1, y0), (x1, y1), (x, y1)], fill=tint("accent", k), color="ink", width=0.7)
-        c.label((mid, cut / 2), "a: " + FRAC[y][0], pos="center")
-        c.label((mid, (1 + cut) / 2), "b: " + FRAC[y][1], pos="center", size="footnotesize" if cut > 0.8 else "")
+        c.label((mid, cut / 2), r"a{:}\; " + FRAC[y][0], pos="center")
+        c.label((mid, (1 + cut) / 2), r"b{:}\; " + FRAC[y][1], pos="center", size="footnotesize" if cut > 0.8 else "")
         c.label((mid, 1), f"{ENT[y]:.3f}", pos="above", gap=4)
         c.label((mid, 0), f"Y = {y + 1}", pos="below", gap=4)
         c.label((mid, -0.13), f"{PY[y]:g}", pos="below", size="footnotesize", gap=4)

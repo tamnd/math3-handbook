@@ -52,13 +52,14 @@ def simplex(c):
         run = []
         for angle in [*turn, None]:
             p = None if angle is None else crossing(angle, level)
-            if p is not None:
-                run.append(tuple(p @ CORNERS))
+            x, y = (0, 0) if p is None else p @ CORNERS
+            if p is not None and (y < 0 or abs(x) > 0.05):   # a gap for the number of the level
+                run.append((x, y))
             elif run:
                 c.curve(run, width=1.4 if level == 1 else 0.8)
                 run = []
         x, y = crossing(np.pi / 2, level) @ CORNERS
-        c.label((x, y), f"{level:g}", pos="center", size="footnotesize", halo=True)
+        c.label((x, y), f"{level:g}", pos="center", size="footnotesize")
     c.point((0, 0))
     for i, (letter, pos) in enumerate((("a", "above"), ("b", "below left"), ("c", "below right"))):
         c.label(tuple(CORNERS[i]), letter, pos=pos)
