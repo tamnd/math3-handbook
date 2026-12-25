@@ -1,7 +1,7 @@
 ---
 title: Căn Jacobson
 source: content/A6-modules/12-jacobson-radical/01-jrad-radical.md
-source_hash: "79cba4ea"
+source_hash: "ddc6787e"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,13 +18,16 @@ $72$ phần tử của $\mathbb{Z}/72$ xếp thành sáu hàng, mỗi hàng $12$
 **Căn Jacobson** $J(R)$ của một vành $R$ là giao của mọi iđêan trái tối đại của $R$.
 :::
 
+::: lean def:jrad-jacobson-radical
+:::
+
 Nếu $R \neq 0$, thì $R$ là một môđun cyclic có một thương đơn $R/\mathfrak{m}$ (@cor:ssm-simple-quotient), nên $R$ có một iđêan trái tối đại $\mathfrak{m}$, và $J(R) \neq R$. Định nghĩa dùng các iđêan trái. Dưới đây ta chỉ ra rằng các iđêan phải tối đại cho cùng một tập, và $J(R)$ là một iđêan hai phía.
 
 ## Các mô tả của căn
 
 Với một môđun trái $S$, linh hóa tử $\operatorname{Ann}(S) = \{ r \in R : rS = 0 \}$ là một iđêan hai phía: nếu $rS = 0$, thì $(ar)S = 0$ và $(ra)S \subseteq rS = 0$.
 
-::: theorem thm:jrad-characterizations (Các đặc trưng của căn)
+::: theorem thm:jrad-characterizations (Các đặc trưng của căn) {lean="none: thư viện này chỉ có sự tương đương của các điều kiện 1 và 3"}
 Với $x$ trong một vành $R$, các điều sau là tương đương.
 
 1. $x \in J(R)$.
@@ -56,7 +59,7 @@ Trong $\mathbb{Z}/72$, các môđun đơn là $\mathbb{Z}/2$ và $\mathbb{Z}/3$,
 
 ## Phần tử khả nghịch và phần tử lũy linh
 
-::: proposition prop:jrad-unit-criterion (Phần tử khả nghịch modulo căn)
+::: proposition prop:jrad-unit-criterion (Phần tử khả nghịch modulo căn) {lean="none: thư viện này chưa phát biểu tiêu chuẩn trong thương theo căn"}
 Cho $R$ là một vành.
 
 1. Nếu $x \in R$ lũy linh, thì $1 - x$ khả nghịch.
@@ -77,6 +80,9 @@ Cho $f : R \to R'$ là một đồng cấu vành toàn ánh. Khi đó $f(J(R)) \
 
 ::: proof
 Nếu $\mathfrak{m}'$ là một iđêan trái tối đại của $R'$, thì $R/f^{-1}(\mathfrak{m}') \cong R'/\mathfrak{m}'$ là đơn, nên $f^{-1}(\mathfrak{m}')$ là một iđêan trái tối đại. Nó chứa $J(R)$, nên $f(J(R)) \subseteq \mathfrak{m}'$. Với khẳng định thứ hai, các iđêan trái tối đại của $R/I$ là các $\mathfrak{m}/I$ với $\mathfrak{m}$ tối đại trong $R$ (@thm:modh-isomorphism-theorems). Mỗi $\mathfrak{m}$ chứa $I$, nên giao của các $\mathfrak{m}/I$ là $J(R)/I$.
+:::
+
+::: lean prop:jrad-quotient
 :::
 
 ::: check chk:jrad-radical

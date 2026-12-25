@@ -1,7 +1,7 @@
 ---
 title: "Các số lý tưởng"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/07-idfn-ideal-numbers.md
-source_hash: "91eebd30"
+source_hash: "1f0ab81b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,6 @@ Cho $K \subseteq L$ là các trường số. Một iđêan $\mathfrak{a}$ của 
 
 ::: lemma lem:idfn-extension (Phép mở rộng không làm mất gì)
 Cho $K \subseteq L$ là các trường số và $\mathfrak{a}$ là một iđêan phân khác không của $\mathcal{O}_K$. Khi đó $\mathfrak{a}\mathcal{O}_L \cap K = \mathfrak{a}$. Vậy các iđêan khác nhau của $\mathcal{O}_K$ sinh ra các iđêan khác nhau của $\mathcal{O}_L$.
-:::
-
-::: lean lem:idfn-extension
 :::
 
 Chứng minh là @exr:idfn-extension. Với một mở rộng vành bất kỳ bổ đề này sai: mọi iđêan khác không của $\mathbb{Z}$ sinh ra toàn bộ vành $\mathbb{Q}$.

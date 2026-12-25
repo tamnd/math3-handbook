@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.04pt" height="163.64pt" viewBox="0 0 376.04 163.64">
 <!-- figure n1-newton-error-log from figs/N1/n1-newton-error-log.py, function digits_plot; fig:num-digits -->
-<metadata id="m3-figure">{"name": "n1-newton-error-log", "source": "figs/N1/n1-newton-error-log.py", "function": "digits_plot", "labels": ["fig:num-digits"], "sha256": "fe9fb18bd0fbd38ea0ddb10d400e26b3585c7ea2a45e8b694f349deaafad8824", "alt": "A plot of correct digits against the step n. The bisection points rise slowly and unevenly, about 7 digits after 24 steps. The fixed point iteration rises along a straight line to 16 digits after about 20 steps. Newton's method reaches 16 digits after 5 steps, along a curve that bends upward."}</metadata>
+<metadata id="m3-figure">{"name": "n1-newton-error-log", "source": "figs/N1/n1-newton-error-log.py", "function": "digits_plot", "labels": ["fig:num-digits"], "sha256": "dcb1637a85f067b1f7bfb1d946a32848f2e4a3c5e9ccf064783a6891eb316f64", "alt": "A plot of correct digits against the step n. The bisection points rise slowly and unevenly, about 8 digits after 24 steps. The fixed point iteration rises along a straight line to 16 digits after about 20 steps. Newton's method reaches 16 digits after 5 steps, along a curve that bends upward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

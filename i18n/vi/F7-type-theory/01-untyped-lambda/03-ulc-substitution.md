@@ -1,7 +1,7 @@
 ---
 title: Phép thế
 source: content/F7-type-theory/01-untyped-lambda/03-ulc-substitution.md
-source_hash: "0e875282"
+source_hash: "96ead81d"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Cho $x$ là một biến và $N$ là một hạng thức. Với mỗi hạng th�
 5. $(\lambda y.P)[x := N] = \lambda z.(P[y := z][x := N])$ nếu $y \neq x$, $x \in \operatorname{FV}(P)$ và $y \in \operatorname{FV}(N)$, trong đó $z$ là biến đầu tiên trong $y', y'', y''', \dots$ khác $x$ và không thuộc $\operatorname{FV}(P) \cup \operatorname{FV}(N)$.
 
 Phép toán này là **phép thế tránh bắt biến**.
+:::
+
+::: lean def:ulc-substitution
 :::
 
 Định nghĩa này theo Curry và Feys [@curry1958]. Điều kiện 3 dừng lại ở một $\lambda$ ràng buộc $x$, nên chỉ các lần xuất hiện tự do của $x$ được thay, như trong điều kiện 3 của @def:fol-term-substitution. Điều kiện 5 là phép đổi tên. Trong điều kiện 5, hạng thức $P[y := z]$ có cùng kích thước với $P$, vì một biến thay một biến, nên phép đệ quy đi trên các hạng thức có kích thước nhỏ hơn và nó kết thúc. Tên mới $z$ không tự do trong $N$, nên không biến tự do nào của $N$ bị bắt, và nó không tự do trong $P$, nên cũng không biến tự do nào của $P$ bị bắt. Một cách chọn $z$ khác cho một kết quả tương đương α, và, với quy ước của @sec:ulc-terms, các biến ràng buộc của $M$ có thể được chọn ngoài $\operatorname{FV}(N) \cup \{ x \}$, để chỉ cần các điều kiện 1 tới 4.

@@ -1,14 +1,14 @@
 ---
 title: Quỹ đạo trên các lưới mịn dần
 source: content/P4-stochastic-processes/10-brownian-construction/01-bmc-opening.md
-source_hash: "139aabd7"
+source_hash: "d0a761e2"
 translator: agent
 reviewed_by: ""
 ---
 
 Các phân phối hữu hạn chiều của chuyển động Brown rất đơn giản: $B_0 = 0$, và các số gia trên các khoảng rời nhau độc lập với các phân phối $N(0, t - s)$ (@prop:brown-increments). Vậy một quỹ đạo trên lưới cần một biến chuẩn cho mỗi bước.
 
-::: algorithm alg:bmc-random-walk (Một quỹ đạo Brown trên lưới)
+::: algorithm alg:bmc-random-walk (Một quỹ đạo Brown trên lưới) {lean="none: thư viện này chỉ có các hiệp phương sai, chưa có phân phối đồng thời"}
 Giá trị tại $k/n$ là tổng của $k$ bước độc lập có phân phối $N(0, 1/n)$. Kết quả có đúng phân phối đồng thời của $(B_0, B_{1/n}, \ldots, B_1)$.
 
 ```go file=examples/P4/brownian/brownian.go region=walk
@@ -22,9 +22,6 @@ func WalkPath(rng *rand.Rand, n int) []float64 {
     return b
 }
 ```
-:::
-
-::: lean alg:bmc-random-walk
 :::
 
 Chương trình này không mắc sai số nào tại các thời điểm lưới, nhưng nó không nói gì về các thời điểm ở giữa. Vậy ta hỏi: một quá trình có các phân phối hữu hạn chiều của chuyển động Brown thì có quỹ đạo liên tục không?

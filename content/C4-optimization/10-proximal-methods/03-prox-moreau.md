@@ -43,7 +43,7 @@ $$ M_{\lambda f}(v) = \min_{x \in \mathbb{R}^n} \Big( f(x) + \frac{1}{2\lambda} 
 
 The choice $x = v$ gives $M_{\lambda f}(v) \le f(v)$. The envelope is finite everywhere, even where $f = +\infty$. For the indicator of a closed convex set $C$ it is $\frac{1}{2\lambda} d(v, C)^2$, where $d(v, C)$ is the distance from $v$ to $C$.
 
-::: theorem thm:prox-moreau-smooth (The Moreau envelope is smooth)
+::: theorem thm:prox-moreau-smooth (The Moreau envelope is smooth) {lean="none: the proof of differentiability needs a long two sided estimate that Mathlib does not have"}
 Let $f$ be proper, convex and closed, and let $\lambda > 0$. Then $M_{\lambda f}$ is convex and differentiable on $\mathbb{R}^n$, with
 $$ \nabla M_{\lambda f}(v) = \frac{1}{\lambda} \big( v - \operatorname{prox}_{\lambda f}(v) \big) , $$ {#eq:prox-envelope-gradient}
 and this gradient is $\frac{1}{\lambda}$-Lipschitz, so $M_{\lambda f}$ is $\frac{1}{\lambda}$-smooth. The functions $M_{\lambda f}$ and $f$ have the same minimum value and the same minimizers.
@@ -77,7 +77,7 @@ The absolute value $\lvert v \rvert$ (solid) and its Moreau envelopes for $\lamb
 
 The proximal operators of $f$ and of its conjugate $f^*$ (@def:cvxf-conjugate) split each vector into two parts.
 
-::: proposition prop:prox-moreau-decomposition (Moreau's decomposition)
+::: proposition prop:prox-moreau-decomposition (Moreau's decomposition) {lean="none: the proof needs subdifferentials of the conjugate function, which Mathlib does not have"}
 Let $f$ be proper, convex and closed. Then for every $v \in \mathbb{R}^n$
 $$ v = \operatorname{prox}_f(v) + \operatorname{prox}_{f^*}(v) . $$ {#eq:prox-moreau-decomposition}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Luật chơi
 source: content/A5-galois-theory/03-ruler-compass/01-rcc-rules.md
-source_hash: "7f1ece69"
+source_hash: "42e00eee"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ S16 đã đặt ra các quy tắc dựng hình bằng thước và compa (@sec:c
 
 ::: definition def:rcc-constructible-number (Số dựng được)
 Một số phức $z$ là một **số dựng được** khi có thể đi tới điểm $z$ từ các điểm 0 và 1 bằng hữu hạn bước dùng thước và compa. Một số thực là dựng được khi nó dựng được như một số phức.
+:::
+
+::: lean def:rcc-constructible-number
 :::
 
 Mặt phẳng cần một trục thứ hai, và ta vẽ được nó. Đường thẳng qua 0 và 1 là trục thực, và đường vuông góc với nó tại 0 là trục ảo (@prop:cns-perpendiculars). Đường tròn tâm 0 đi qua 1 cắt trục ảo tại $i$ và $-i$, nên $i$ là một số dựng được. Từ một điểm $z = x + iy$, ta hạ các đường vuông góc xuống hai trục. Chúng cho các điểm $x$ và $iy$, và đường tròn tâm 0 đi qua $iy$ cho $y$ trên trục thực. Để đi ngược từ $x$ và $y$ về $z$, ta vẽ các đường vuông góc tại $x$ và tại $iy$ và lấy giao điểm của chúng. Vậy:

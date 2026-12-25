@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.09pt" height="140.47pt" viewBox="0 0 300.09 140.47">
 <!-- figure n2-work-along-curve from figs/N2/n2-work-along-curve.py, function work; fig:li-work-along-curve -->
-<metadata id="m3-figure">{"name": "n2-work-along-curve", "source": "figs/N2/n2-work-along-curve.py", "function": "work", "labels": ["fig:li-work-along-curve"], "sha256": "cfee21e0cc15bb3d27e0608f1060e853e007977499ce844be0824caf3cf251ea", "alt": "A sine curve from x = 0 to x = 2 pi over a grid of grey arrows that point right and up, longer at the top. The curve is solid where it moves with the field and dashed on the part after its highest point where it moves against it. At five points the velocity of the curve and the field are drawn as two arrows."}</metadata>
+<metadata id="m3-figure">{"name": "n2-work-along-curve", "source": "figs/N2/n2-work-along-curve.py", "function": "work", "labels": ["fig:li-work-along-curve"], "sha256": "143d8cf01071aeab5c8c1dbe1e3694f63bcbef4dbacbfec1f056521a3ca57e16", "alt": "A sine curve from x = 0 to x = 2 pi over a grid of grey arrows. They point right and up in the upper rows and left and up in the two lowest rows. The curve is solid where it moves with the field and dashed on the part after its highest point where it moves against it. At five points the velocity of the curve and the field are drawn as two arrows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

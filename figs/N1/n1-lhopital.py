@@ -31,7 +31,7 @@ assert abs(q(1e-8) - 0.5) < 1e-8 and abs(dq(1e-8) - 0.5) < 1e-8
 assert all(f(x) <= x / 2 for x in (X0, -0.4, 0.3, X1))
 
 
-@figure("n1-lhopital", size=(FULL, 2.3), panels=2, cols=2, share=False, aspect="auto", alt="Left, a straight line through the origin and a slowly bending curve that also passes through the origin, both close to a dashed line of half the slope near the origin. Right, two falling curves that meet at height one half above x = 0; one of them has a hollow point there.")
+@figure("n1-lhopital", size=(FULL, 2.3), panels=2, cols=2, share=False, aspect="auto", alt="Left, a straight line g of slope 1 through the origin and a slowly bending curve f that also passes through the origin. Near the origin the curve f is close to a dashed line of slope one half. Right, two falling curves that meet at height one half above x = 0; one of them has a hollow point there.")
 def lhopital(a, b):
     a.axes(-0.9, 1.6, -0.9, 1.6, xticks=[1], yticks=[1], zero="")
     a.label((0, 0), "0", pos="below right", size="footnotesize", gap=2.6)

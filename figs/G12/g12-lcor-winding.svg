@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.89pt" height="177.63pt" viewBox="0 0 366.89 177.63">
 <!-- figure g12-lcor-winding from figs/G12/g12-lcor-winding.py, function winding; fig:lcor-winding -->
-<metadata id="m3-figure">{"name": "g12-lcor-winding", "source": "figs/G12/g12-lcor-winding.py", "function": "winding", "labels": ["fig:lcor-winding"], "sha256": "b9b6a249bc1f9fc4c54583d415b50fd08ceecf989dfeee1dceb0baf8ab08bb01", "alt": "On the left the unit disc and a closed curve that runs around it once. The curve has a small loop on the right and one on the left, and it touches the disc there. On the right the angle as a function of t from 0 to 1. It first falls a little below 0 and then rises to 2 pi. Dots mark 25 times."}</metadata>
+<metadata id="m3-figure">{"name": "g12-lcor-winding", "source": "figs/G12/g12-lcor-winding.py", "function": "winding", "labels": ["fig:lcor-winding"], "sha256": "d19ee69c4c75b72ea32f42950ab04c67e8a81be7ab0c1d28c25c8b72edb42eb2", "alt": "On the left the unit disc and a closed curve that runs around it once. The curve has a small loop on the right and one on the left, and it touches the disc there. On the right the angle as a function of t from 0 to 1. It first falls a little below 0, then rises with a small dip at pi, goes a little above 2 pi and ends at 2 pi. Dots mark 25 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

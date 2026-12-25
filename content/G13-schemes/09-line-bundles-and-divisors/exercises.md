@@ -53,6 +53,9 @@ Let $k = \mathbb{F}_p$, and let $f, g \in k[t]$ be nonzero polynomials of degree
 State and prove in Lean that $v(ab) = v(a) + v(b)$ for the order $v$ of a discrete valuation ring, with the value $\infty$ at $0$.
 :::
 
+::: lean exr:lbd-lean
+:::
+
 ::: exercise exr:lbd-cone-n {level=3}
 Let $k$ be a field, $n \geq 1$ and $A = k[u, v, w]/(uv - w^n)$.
 

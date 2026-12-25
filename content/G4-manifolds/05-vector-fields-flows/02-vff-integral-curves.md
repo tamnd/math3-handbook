@@ -10,6 +10,9 @@ $$ \gamma'(t) = X_{\gamma(t)} \qquad \text{for all } t \in J . $$ {#eq:vff-integ
 If $0 \in J$, the point $\gamma(0)$ is its starting point.
 :::
 
+::: lean def:vff-integral-curve
+:::
+
 In a chart $(U, (x^i))$ write $\hat{\gamma}^i = x^i \circ \gamma$ for the coordinates of the curve and $\hat{X}^i = X^i \circ \varphi^{-1}$ for the components of the field as functions on $\varphi(U)$. By @def:tgt-velocity, $\gamma'(t) = \sum_i (\hat{\gamma}^i)'(t) \, \partial/\partial x^i$. So while the curve stays in $U$, @eq:vff-integral-curve is the system of differential equations
 $$ (\hat{\gamma}^i)'(t) = \hat{X}^i\big( \hat{\gamma}^1(t), \dots, \hat{\gamma}^n(t) \big) , \qquad i = 1, \dots, n . $$ {#eq:vff-ode}
 An integral curve with the starting point $p$ is a solution of the initial value problem of @eq:vff-ode with $\hat{\gamma}(0) = \varphi(p)$, in the sense of N1 (@def:solution-ivp).
@@ -48,6 +51,9 @@ Let $X$ be a smooth vector field on $M$ and $p \in M$.
 1. Take a chart $(U, \varphi)$ at $p$ and a closed ball $\bar{B}$ about $\varphi(p)$ in $\varphi(U)$. Cut the field $\hat{X} = (\hat{X}^1, \dots, \hat{X}^n)$ off by @lem:vff-cutoff, with a Lipschitz map $\tilde{X}$ that equals $\hat{X}$ on $\bar{B}$. By @thm:cmap-picard-lindelof on $[0, 1]$, and on $[-1, 0]$ after the substitution $t \mapsto -t$, the problem $\mathbf{y}' = \tilde{X}(\mathbf{y})$, $\mathbf{y}(0) = \varphi(p)$, has a solution on $[-1, 1]$. It is continuous, so it stays in the open ball $B$ for $|t| < \varepsilon$, for some $\varepsilon > 0$. There it solves @eq:vff-ode. The solution is $C^1$, so $\hat{X}(\mathbf{y}(t))$ is $C^1$, so $\mathbf{y}$ is $C^2$, and so on: $\mathbf{y}$ is smooth. The curve $\gamma = \varphi^{-1} \circ \mathbf{y}$ is the integral curve we want.
 2. Let $\gamma_1$ and $\gamma_2$ be integral curves on $J_1$ and $J_2$ that agree at the time $t_0$. Let $S$ be the set of the $t \in J_1 \cap J_2$ with $\gamma_1(t) = \gamma_2(t)$. It contains $t_0$. It is closed in $J_1 \cap J_2$, since $M$ is Hausdorff. It is open: if $\gamma_1(t_1) = \gamma_2(t_1) = q$, take a chart at $q$ and a cut off field $\tilde{X}$ as in item 1. Near $t_1$ both curves stay in the ball where $\tilde{X} = \hat{X}$, so both solve $\mathbf{y}' = \tilde{X}(\mathbf{y})$ with the same value at $t_1$. The uniqueness in @thm:cmap-picard-lindelof gives $\gamma_1 = \gamma_2$ near $t_1$. The interval $J_1 \cap J_2$ is connected, so $S = J_1 \cap J_2$.
 3. Let $J_p$ be the union of the domains of all integral curves that start at $p$. It is an open interval, as a union of open intervals that contain $0$. For $t \in J_p$, put $\gamma_p(t) = \gamma(t)$ for any such curve $\gamma$ whose domain contains $t$. By item 2 the value does not depend on the choice of $\gamma$. Near each $t$, $\gamma_p$ agrees with one integral curve, so it is an integral curve.
+:::
+
+::: lean thm:vff-integral-curves
 :::
 
 The curve $\gamma_p$ is the **maximal integral curve** of $X$ that starts at $p$. Maximal means that it cannot be extended to an integral curve on a larger interval. In N2 a flow line is only required to be of class $C^1$, but by the argument of item 1 the flow lines of a smooth field are smooth.

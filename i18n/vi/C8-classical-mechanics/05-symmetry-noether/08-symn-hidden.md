@@ -1,7 +1,7 @@
 ---
 title: "Một đối xứng ẩn"
 source: content/C8-classical-mechanics/05-symmetry-noether/08-symn-hidden.md
-source_hash: "42af3d95"
+source_hash: "0c3d9d24"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \mathbf{A} \cdot \mathbf{w} = m\bigl( \lvert\mathbf{v}\rvert^2(\mathbf{x} \cd
 Đặt $\mathbf{x} = \mathbf{w}$ và lấy $\mathbf{v} = s\mathbf{n}$ với một vectơ đơn vị $\mathbf{n}$ trực giao với $\mathbf{w}$. Vế phải là $ms^2\lvert\mathbf{w}\rvert^2 - k\lvert\mathbf{w}\rvert$, có bậc $2$ theo $s$. Vậy hai hàm khác nhau.
 :::
 
+::: lean prop:symn-not-from-space
+:::
+
 Hàm $f$ trong phát biểu cũng bao gồm các trường giữ nguyên $L$ sai khác một đạo hàm theo thời gian, như trong @prop:symn-up-to-derivative. Ở đó $X$ và $f$ cũng có thể phụ thuộc vào $t$, và cùng chứng minh này đúng tại mỗi thời điểm cố định. Mệnh đề chỉ nói về các trường trên $Q$. Đối xứng của $\mathbf{A}$ trộn các vị trí và các vận tốc, và Chương 7 dựng các công cụ cho nó. Chương 8 chỉ ra rằng $\mathbf{M}$ và $\mathbf{A}$ đóng kín dưới móc Poisson, như các phần tử sinh của một nhóm lớn hơn.
 
 ## Các quỹ đạo có cùng năng lượng
@@ -33,6 +36,9 @@ $$ \mathbf{M} \cdot \mathbf{D} = 0 , \qquad \lvert\mathbf{M}\rvert^2 + \lvert\ma
 
 ::: proof
 Bán trục được cho trong @thm:nwtn-kepler-orbit, và chu kỳ $2\pi\sqrt{ma^3/k}$ trong @prop:nwtn-third-law chỉ phụ thuộc vào $a$. Với $0 \le e < 1$, có thể xuất phát ở khoảng cách $r = a(1 - e)$ với một vận tốc trực giao với $\mathbf{x}$ và $\frac12mv^2 = E + k/r$, vì $E + k/r = \frac{k(1 + e)}{2a(1 - e)} > 0$. Khi đó $M^2 = m^2r^2v^2 = mka(1 - e^2)$, và @eq:nwtn-p-e cho tâm sai $e$. Các vectơ $\mathbf{A}$ và $\mathbf{M}$ trực giao theo @thm:nwtn-runge-lenz. Theo @cor:nwtn-orbit-from-a và @eq:nwtn-p-e, $\lvert\mathbf{A}\rvert^2 = k^2e^2 = k^2 + 2E\lvert\mathbf{M}\rvert^2/m$. Nhân điều này với $m/(-2E)$.
+:::
+
+::: lean prop:symn-same-axis
 :::
 
 Một họ các quỹ đạo như vậy có trong @fig:symn-same-axis.

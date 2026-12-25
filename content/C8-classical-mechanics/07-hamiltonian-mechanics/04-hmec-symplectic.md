@@ -54,6 +54,9 @@ $$ \det(u, \nabla F \times u, b) = b \cdot \bigl( u \times (\nabla F \times u) \
 So $i_{X_F}\omega = dF$. For $F(u) = n \cdot u$ the gradient is $n$. The equation $u' = n \times u$ keeps $n \cdot u$, and it turns the part of $u$ normal to $n$ with angular speed $1$ in the positive sense about $n$. If $\omega = d\alpha$, then $\int_{S^2}\omega = 0$ by @thm:stk-stokes, since $S^2$ has no boundary. But the integral is the area $4\pi$.
 :::
 
+::: lean prop:hmec-sphere
+:::
+
 On $T^*Q$ the canonical form is $-d\lambda$. So the sphere with its area form is not a cotangent bundle with its canonical form. It is still a phase space: every function on it gives a flow, and the theorems of the next two sections hold for it. For $n = e_3$ the proposition agrees with @eq:dfm-rotation-interior, and @fig:hmec-sphere shows the flow.
 
 ::: figure fig:hmec-sphere {fig=c8-hmec-sphere width=0.55}

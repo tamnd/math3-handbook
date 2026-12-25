@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/exercises.md
-source_hash: "2b8227f4"
+source_hash: "ce4b0f23"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ example {k G V W : Type*} [Field k] [Group G] [AddCommGroup V] [Module k V]
     (ρ.tprod σ).character g = ρ.character g * σ.character g := by
   sorry
 ```
+:::
+
+::: lean exr:indr-lean-char-tensor
 :::
 
 ::: exercise exr:indr-doubly-transitive-commutant {level=3}

@@ -12,6 +12,9 @@ $$ \mathcal{O}_U^{(J)} \longrightarrow \mathcal{O}_U^{(I)} \longrightarrow \math
 for some sets $I$ and $J$, finite or infinite.
 :::
 
+::: lean def:qcoh-quasi-coherent
+:::
+
 A locally free sheaf is quasi-coherent, with $J = \varnothing$. On $\operatorname{Spec} A$ the sheaf $\widetilde{M}$ is quasi-coherent: apply @prop:qcoh-tilde-rules to generators and relations of $M$.
 
 Is there anything else on an affine scheme? First a case where the presentation is given on the whole space.
@@ -50,6 +53,9 @@ Each point has a neighbourhood $D(g)$ inside a set $U$ as in @eq:qcoh-presentati
 1. The canonical morphism belongs to the identity of $M$ in @eq:qcoh-tilde-hom. Over $D(f)$ it is the map $M_f \to \Gamma(D(f), \mathcal{F})$, $m/f^n \mapsto f^{-n}m|_{D(f)}$. By @lem:qcoh-affine-extension it is injective and onto. The sets $D(f)$ are a basis, so the morphism is an isomorphism.
 2. The functor is fully faithful by @prop:qcoh-tilde-functor. By part 1 each quasi-coherent sheaf is isomorphic to a sheaf $\widetilde{M}$ with $M = \Gamma(X, \mathcal{F})$.
 3. If $\mathcal{F}$ is quasi-coherent, then so is $\mathcal{F}|_U$, and part 1 gives the condition. Conversely, the condition says that $\widetilde{M} \to \mathcal{F}|_U$ with $M = \Gamma(U, \mathcal{F})$ is bijective over all $D(f)$. So $\mathcal{F}|_U \cong \widetilde{M}$ is quasi-coherent for each affine $U$.
+:::
+
+::: lean thm:qcoh-affine
 :::
 
 So a property that we know for modules is a property of quasi-coherent sheaves on affine schemes. The first use is that global sections are exact there.

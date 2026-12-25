@@ -44,6 +44,9 @@ Let $X$ be a scheme and $Z \subseteq X$ an irreducible closed subset. There is e
 Let $U$ be an affine open set that meets $Z$. The set $Z \cap U$ is a nonempty open subset of $Z$, so it is dense in $Z$, and it is irreducible. By @thm:prsp-irreducible it has exactly one generic point $\eta$ in $U$. The closure of $\{\eta\}$ in $X$ contains $Z \cap U$, so it is $Z$. Now let $\eta'$ be any point with $\overline{\{\eta'\}} = Z$. If $\eta' \notin U$, then $\{\eta'\}$ lies in the closed set $Z \setminus U$, which is smaller than $Z$. This is impossible. So $\eta' \in U$, it is a generic point of $Z \cap U$, and $\eta' = \eta$.
 :::
 
+::: lean prop:schm-generic
+:::
+
 So $x \mapsto \overline{\{x\}}$ is a bijection from the points of a scheme to its irreducible closed subsets. In particular, two different points have different closures. On the surface $\operatorname{Spec}\mathbb{Z}[t]$ the irreducible closed subsets are the whole surface, the irreducible curves and the closed points.
 
 ## Points with values in a ring
@@ -52,6 +55,9 @@ An equation such as $x^2 + y^2 = 1$ has solutions in every ring. The next defini
 
 ::: definition def:schm-valued-point (Points with values in a ring)
 Let $X$ be a scheme and $A$ a ring. An **A-valued point** of $X$ is a morphism $\operatorname{Spec} A \to X$. We write $X(A)$ for the set of all of them. More generally, $X(T)$ is the set of the morphisms $T \to X$ for a scheme $T$.
+:::
+
+::: lean def:schm-valued-point
 :::
 
 Let $k$ be a field. A *$k$-scheme* is a scheme $Y$ with a morphism $Y \to \operatorname{Spec} k$, and a *$k$-morphism* is a morphism that respects these morphisms to $\operatorname{Spec} k$. For a $k$-scheme $Y$ we write $Y(k)$ for the $k$-morphisms $\operatorname{Spec} k \to Y$ only.

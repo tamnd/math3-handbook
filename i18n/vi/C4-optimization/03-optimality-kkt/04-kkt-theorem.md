@@ -1,7 +1,7 @@
 ---
 title: "Định lý KKT"
 source: content/C4-optimization/03-optimality-kkt/04-kkt-theorem.md
-source_hash: "485db961"
+source_hash: "4cfef9b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \mathcal{F}(x) = \{ d : \langle \nabla g_i(x), d \rangle \le 0 \text{ với }
 
 Một ràng buộc không tích cực có $g_i(x) < 0$, và theo tính liên tục nó vẫn đúng gần $x$, nên nó không ảnh hưởng đến hình dạng địa phương của $S$. Nón tuyến tính hóa thay mỗi ràng buộc tích cực bằng nửa không gian tiếp xúc của nó. Đây là một nón đa diện, và khác với $T_S(x)$, nó được tính chỉ từ các gradient. Tại góc $(2, 1)$ của bài toán mở đầu, cả hai ràng buộc đều tích cực, và $\mathcal{F}(2, 1) = \{ d : 4d_1 + 2d_2 \le 0 , \ d_2 \le 0 \}$, là nón của @fig:kkt-tangent-cone.
 
-::: proposition prop:kkt-tangent-linearized (Hướng tiếp tuyến là hướng tuyến tính hóa)
+::: proposition prop:kkt-tangent-linearized (Hướng tiếp tuyến là hướng tuyến tính hóa) {lean="none: đẳng thức dưới LICQ cần định lý hàm ẩn ở một dạng mà Mathlib không cho trực tiếp"}
 Cho $x \in S$. Khi đó $T_S(x) \subseteq \mathcal{F}(x)$. Nếu các gradient $\nabla g_i(x)$ với $i \in \mathcal{A}(x)$ và $\nabla h_j(x)$ với mọi $j$ độc lập tuyến tính, thì $T_S(x) = \mathcal{F}(x)$.
 :::
 
@@ -50,7 +50,7 @@ Hướng $d$ của MFCQ hướng thực sự vào bên trong mỗi bất đẳng
 
 ## Định lý
 
-::: theorem thm:kkt-licq (Định lý Karush, Kuhn và Tucker)
+::: theorem thm:kkt-licq (Định lý Karush, Kuhn và Tucker) {lean="none: Mathlib chỉ có nhân tử Lagrange cho ràng buộc đẳng thức, không có kết quả về dấu cho ràng buộc bất đẳng thức"}
 Cho $x^*$ là một điểm cực tiểu địa phương của @eq:kkt-problem tại đó LICQ đúng. Khi đó có duy nhất $\lambda \in \mathbb{R}^m$ và $\nu \in \mathbb{R}^p$ với
 $$ \begin{aligned} & \nabla f(x^*) + \textstyle\sum_{i=1}^m \lambda_i \nabla g_i(x^*) + \sum_{j=1}^p \nu_j \nabla h_j(x^*) = 0 , \\ & g_i(x^*) \le 0 , \quad h_j(x^*) = 0 , \quad \lambda_i \ge 0 , \quad \lambda_i \, g_i(x^*) = 0 \quad \text{với mọi } i, j . \end{aligned} $$ {#eq:kkt-conditions}
 :::
@@ -85,7 +85,7 @@ Các nhân tử cũng đo giá cả. Nới ràng buộc $g_i(x) \le 0$ thành $g
 
 Tại điểm lùi, cực tiểu hóa $f(x, y) = x$. Điểm cực tiểu là $(0, 0)$, và @eq:kkt-conditions sẽ cần $(1, 0) + \lambda_1 (0, -1) + \lambda_2 (0, 1) = 0$, điều này không thể. Vẫn còn một điều đúng, với một nhân tử cho $f$ có thể bằng không.
 
-::: theorem thm:kkt-fritz-john (Điều kiện Fritz John)
+::: theorem thm:kkt-fritz-john (Điều kiện Fritz John) {lean="none: Mathlib chỉ có nhân tử Lagrange cho ràng buộc đẳng thức, không có kết quả về dấu cho ràng buộc bất đẳng thức"}
 Cho $x^*$ là một điểm cực tiểu địa phương của @eq:kkt-problem. Khi đó có $\lambda_0 \ge 0$, $\lambda \in \mathbb{R}^m$ và $\nu \in \mathbb{R}^p$, không đồng thời bằng không, với $\lambda \ge 0$, $\lambda_i g_i(x^*) = 0$ với mọi $i$, và
 $$ \lambda_0 \nabla f(x^*) + \textstyle\sum_{i=1}^m \lambda_i \nabla g_i(x^*) + \sum_{j=1}^p \nu_j \nabla h_j(x^*) = 0 . $$
 :::
@@ -100,7 +100,7 @@ Cho $V = \{ d : \langle \nabla h_j(x^*), d \rangle = 0 \text{ với mọi } j \}
 
 Các điều kiện của @thm:kkt-fritz-john là các **điều kiện Fritz John**. Nếu $\lambda_0 > 0$, chia cho nó để được các điều kiện KKT. Nếu $\lambda_0 = 0$, các điều kiện không nói gì về $f$. Tại điểm lùi, $\lambda_0 = 0$ và $\lambda_1 = \lambda_2 = 1$ là cách chọn duy nhất, sai khác một thừa số. Một điều kiện chính quy chính là cái loại trừ $\lambda_0 = 0$.
 
-::: proposition prop:kkt-mfcq (MFCQ cho các nhân tử)
+::: proposition prop:kkt-mfcq (MFCQ cho các nhân tử) {lean="none: phần chính cần định lý KKT dưới một điều kiện chính quy ràng buộc, mà Mathlib không có"}
 1. LICQ tại $x \in S$ kéo theo MFCQ tại $x$.
 2. Nếu MFCQ đúng tại một điểm cực tiểu địa phương $x^*$, thì $x^*$ là một điểm KKT.
 :::

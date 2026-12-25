@@ -55,9 +55,9 @@ DEV = ELL * np.sqrt(LAM) / math.pi - NS
 assert abs(RATIO[-1] - 1) < 0.1 and np.all(np.diff(RATIO) > 0)
 assert np.all(np.abs(DEV[3:] + 0.5) < 0.05) and abs(DEV[-1] + 0.5) < 0.015
 
-ALT = ("Two panels. Left: dots for the eigenvalues lambda k for k from 1 to 12, rising to about 2000, on a dashed "
-       "parabola for k pi over ell squared. Right: the deviation ell times the square root of lambda k over pi "
-       "minus k, which starts near minus 0.32 for k = 1 and settles on the dashed line at minus one half.")
+ALT = ("Two panels. Left: dots for the eigenvalues lambda k for k from 1 to 12, rising to about 1900, a little below "
+       "a dashed parabola, the square of k pi over ell. Right: the deviation ell times the square root of lambda k "
+       "over pi minus k, which starts near minus 0.32 for k = 1 and settles on the dashed line at minus one half.")
 H_IN = 2.1
 
 

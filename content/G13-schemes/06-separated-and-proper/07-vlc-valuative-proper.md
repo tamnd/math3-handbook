@@ -22,6 +22,9 @@ $$ R \subseteq O \subseteq K , \qquad \mathfrak{m}_R \subseteq \mathfrak{m}_O . 
 We claim that $O = R$. Let $e \in O$ with $e \notin R$. Since $R$ is a valuation ring, $e^{-1} \in \mathfrak{m}_R \subseteq \mathfrak{m}_O$. Then $1 = e \cdot e^{-1} \in \mathfrak{m}_O$, a contradiction. So the canonical morphism of the point $z$ is a morphism $\operatorname{Spec} R = \operatorname{Spec} O \to Z \to X_R$ over $\operatorname{Spec} R$. At the generic point it is $a'$. So it is a lift of the diagram of $a'$ and the identity of $\operatorname{Spec} R$. By @lem:vlc-lifts its composite with $X_R \to X$ is a lift of $(a, b)$.
 :::
 
+::: lean thm:vlc-proper
+:::
+
 This is the **valuative criterion of properness**. The proof shows what each hypothesis does.
 
 - "Proper gives exactly one lift" uses only that $f$ is separated and universally closed.

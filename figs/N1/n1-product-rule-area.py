@@ -12,7 +12,7 @@ assert abs((F0 + DF) * (G0 + DG) - (F0 * G0 + DF * G0 + F0 * DG + DF * DG)) < 1e
 X1, Y1 = F0 + DF, G0 + DG
 
 
-@figure("n1-product-rule-area", size=(HALF * 1.5, 2.3), aspect="equal", alt="A large rectangle with the area f(a) g(a), and next to it a thin strip on the right, a thin strip on top, and a small square in the top right corner, each with its area written in it.")
+@figure("n1-product-rule-area", size=(HALF * 1.5, 2.3), aspect="equal", alt="A large rectangle with the area f(a) g(a), and next to it a thin strip on the right, a thin strip on top, and a small square in the top right corner, with the area of each strip written in it and the area of the small square written beside it.")
 def product_rule_area(c):
     c.region([(0, 0), (F0, 0), (F0, G0), (0, G0)], color="light", k=0.5)
     c.region([(F0, 0), (X1, 0), (X1, G0), (F0, G0)], color="accent", k=0.82)

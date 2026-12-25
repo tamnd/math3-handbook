@@ -1,0 +1,12 @@
+key: bakerdavenport1969
+type: article
+authors: [Alan Baker, Harold Davenport]
+title: The equations 3x^2 - 2 = y^2 and 8x^2 - 7 = z^2
+journal: The Quarterly Journal of Mathematics
+volume: 20
+number: 1
+year: 1969
+pages: 129-137
+doi: 10.1093/qmath/20.1.129
+open: false
+note: Proves that x = 1 and x = 11 are the only positive solutions. A bound from linear forms in logarithms is made small by a lemma on Diophantine approximation.

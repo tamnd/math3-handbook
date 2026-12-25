@@ -12,6 +12,9 @@ is defined. The sum is finite by @lem:lbd-finite, because finitely many of the $
 A **locally factorial scheme** is a scheme whose local rings $\mathcal{O}_{X, x}$ are all unique factorization domains.
 :::
 
+::: lean def:lbd-factorial
+:::
+
 ::: theorem thm:lbd-factorial (Weil divisors and Cartier divisors) {lean="none: the statement uses Cartier divisors, which Mathlib does not have"}
 Let $X$ be a Noetherian integral normal scheme.
 

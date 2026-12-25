@@ -20,6 +20,9 @@ The condition on the centers is necessary. Let $\mu$ be the measure on the plane
 Let $N_n = 50^n$. Let $A \subseteq \mathbb{R}^n$ be bounded, and for each $x \in A$ let $\bar{B}(x)$ be a closed ball with center $x$ and radius $r(x) > 0$. Then there are $N_n$ countable subfamilies $\mathcal{G}_1, \dots, \mathcal{G}_{N_n}$ of these balls such that the balls of each $\mathcal{G}_i$ are disjoint, and the balls of all $\mathcal{G}_i$ together cover $A$.
 :::
 
+::: lean thm:hmx-besicovitch
+:::
+
 This is the **Besicovitch covering theorem**. We choose balls one after the other, each time a nearly largest one whose center is not yet covered. The chosen balls cover $A$. Each of them meets fewer than $N_n$ of the balls chosen before it, so we can color the balls with $N_n$ colors such that balls of one color are disjoint. For this count, a ball of about the same size as the later ball is treated by volume, and a much larger one by angles.
 
 ::: proof
@@ -91,6 +94,9 @@ The points $x$ with $\mu(B_r(x)) = 0$ for some $r > 0$ lie in a ball with ration
 *Part 2.* The function $f$ is in $L^1_{\mathrm{loc}}(\mu)$, because $\nu$ is finite on bounded sets. By part 1 it is enough to show that $\nu_s(B_r(x)) / \mu(B_r(x)) \to 0$ for $\mu$-almost every $x$. Let $Z$ be a Borel set with $\mu(Z) = 0$ and $\nu_s(\mathbb{R}^n \setminus Z) = 0$. Fix $\alpha, \rho > 0$, and let $D$ be the set of the $x \in B_\rho(0) \setminus Z$ for which all balls around $x$ have positive measure and the upper limit of the quotient is above $\alpha$.
 
 Let $\varepsilon > 0$. The measure $\nu_s$ is finite on compact sets, so it is a Radon measure (@thm:rmk-regular). As $\nu_s(B_\rho(0) \setminus Z) = 0$, there is an open set $U \supseteq B_\rho(0) \setminus Z$ with $\nu_s(U) < \varepsilon$. For each $x \in D$ there is a ball $B_r(x) \subseteq U$ with $\nu_s(B_r(x)) > \alpha \, \mu(B_r(x))$. As in the proof of @thm:hmx-radon, there is then a closed ball in $U$ with center $x$ and the same property. @thm:hmx-besicovitch covers $D$ by $N_n$ families of disjoint balls of this kind. So $D$ lies in a Borel set of $\mu$-measure at most $\frac{N_n}{\alpha} \nu_s(U) < \frac{N_n \varepsilon}{\alpha}$. This holds for each $\varepsilon$, so $D$ is a subset of a null set. Finally take countably many $\alpha \to 0$ and $\rho \to \infty$.
+:::
+
+::: lean cor:hmx-differentiation
 :::
 
 ::: check chk:hmx-besicovitch

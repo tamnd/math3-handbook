@@ -1,7 +1,7 @@
 ---
 title: Đại số cơ bản và nhóm Brauer
 source: content/A6-modules/14-morita-equivalence/06-mrt-basic.md
-source_hash: "35d3fe19"
+source_hash: "b4eac9c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $R$ là Artin trái. Khi đó $R$ có độ dài hữu hạn như một mô�
 
 ::: definition def:mrt-basic-algebra (Vành cơ bản)
 Một vành Artin trái $R$ là một **vành cơ bản** khi, trong một phân tích $R = Re_1 \oplus \dots \oplus Re_m$ thành các môđun không phân tích được chính, không có hai $Re_i$ nào đẳng cấu với nhau. Một đại số cơ bản trên một trường là một vành cơ bản đồng thời là một đại số hữu hạn chiều.
+:::
+
+::: lean def:mrt-basic-algebra
 :::
 
 Một vành chia là cơ bản, với $m = 1$. Một tích $D_1 \times \dots \times D_m$ các vành chia cũng vậy: đơn vị $e_i$ của $D_i$ tác động như $1$ trên $Re_i = D_i$ và như $0$ trên $Re_j$ với $j \neq i$. Vành $M_2(k)$ không cơ bản: $M_2(k)E_{11} \cong M_2(k)E_{22}$, vì cả hai đều là môđun cột $k^2$.

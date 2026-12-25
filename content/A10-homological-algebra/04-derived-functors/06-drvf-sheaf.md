@@ -14,6 +14,9 @@ $$ H^i(X, \mathcal{F}) = R^i\Gamma(X, -)(\mathcal{F}) . $$
 For an abelian group $A$ we write $H^i(X, A)$ for $H^i(X, \underline{A})$, where $\underline{A}$ is the [[constant-sheaf|constant sheaf]].
 :::
 
+::: lean def:drvf-sheaf-cohomology
+:::
+
 So $H^0(X, \mathcal{F}) = \mathcal{F}(X)$, and by @thm:drvf-long-exact a short exact sequence of sheaves gives the long exact sequence
 $$ 0 \to \mathcal{F}(X) \to \mathcal{G}(X) \to \mathcal{H}(X) \xrightarrow{\ \delta\ } H^1(X, \mathcal{F}) \to H^1(X, \mathcal{G}) \to H^1(X, \mathcal{H}) \xrightarrow{\ \delta\ } H^2(X, \mathcal{F}) \to \cdots . $$ {#eq:drvf-sheaf-long}
 

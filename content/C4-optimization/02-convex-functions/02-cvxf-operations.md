@@ -20,7 +20,7 @@ So $\lVert Ax - b \rVert$, $\lVert Ax - b \rVert^2 + \lambda \lVert x \rVert^2$ 
 
 ## Maxima and suprema
 
-::: proposition prop:cvxf-supremum (The supremum of convex functions is convex)
+::: proposition prop:cvxf-supremum (The supremum of convex functions is convex) {lean="none: Lean has only real valued functions whose supremum is finite at each point of a convex set, not the case with the value +infinity"}
 Let $f_i$ be convex for each $i$ in a set $I$, which may be infinite. Then $f(x) = \sup_{i \in I} f_i(x)$ is convex.
 :::
 
@@ -57,7 +57,7 @@ The distance to a nonempty convex set $C$ is an example. The function $f(x, y) =
 
 ## The perspective
 
-::: proposition prop:cvxf-perspective (The perspective of a convex function)
+::: proposition prop:cvxf-perspective (The perspective of a convex function) {lean="none: Lean has only a real valued convex function on the whole space, not a function with the value +infinity"}
 Let $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ be convex. Then its perspective $g(x, s) = s f(x / s)$, for $s > 0$, is convex on $\mathbb{R}^n \times (0, \infty)$.
 :::
 

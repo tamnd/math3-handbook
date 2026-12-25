@@ -1,7 +1,7 @@
 ---
 title: "Phức trong một phạm trù abel"
 source: content/A10-homological-algebra/01-chain-complexes/02-chcx-complexes.md
-source_hash: "32920b73"
+source_hash: "69257e85"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong cuốn sách này $\mathcal{A}$ là một phạm trù abel, chẳng hạn 
 
 ::: definition def:chcx-complex (Phức và cấu xạ phức)
 Cho $\mathcal{A}$ là một [[additive-category|phạm trù cộng tính]]. Một **phức đối xích** $C$ trong $\mathcal{A}$ là một họ các vật $C^i$ và các cấu xạ $d^i\colon C^i \to C^{i+1}$, với mọi $i \in \mathbb{Z}$, sao cho $d^{i+1} d^i = 0$ với mọi $i$. Các $d^i$ là các *vi phân*. Một **cấu xạ phức** $f\colon A \to B$ là một họ các cấu xạ $f^i\colon A^i \to B^i$ với $f^{i+1} d_A^i = d_B^i f^i$ với mọi $i$. Các phức trong $\mathcal{A}$ và các cấu xạ của chúng lập thành một phạm trù $\mathsf{Ch}(\mathcal{A})$.
+:::
+
+::: lean def:chcx-complex
 :::
 
 Ta viết $d$ cho mọi vi phân, và khi đó hai điều kiện trở thành $d^2 = 0$ và $fd = df$. Ta viết $C^\bullet$ thay cho $C$ khi cần chú ý đến các bậc. Vi phân tăng bậc lên $1$. Một phức xích, như trong A6, có $d_i\colon C_i \to C_{i-1}$ và giảm bậc. Ta đọc nó như một phức đối xích theo quy tắc
@@ -26,6 +29,9 @@ Một phức *bị chặn dưới* khi $C^i = 0$ với mọi $i$ đủ nhỏ, *b
 Cho $C$ là một phức trong một phạm trù abel. Các *đối chu trình* và các *đối bờ* bậc $i$ là các vật con
 $$ Z^i(C) = \ker d^i, \qquad B^i(C) = \operatorname{im} d^{i-1} $$
 của $C^i$. Vì $d^i d^{i-1} = 0$, ta có $B^i(C) \subseteq Z^i(C)$. *Đối đồng điều* của $C$ ở bậc $i$ là $H^i(C) = Z^i(C)/B^i(C)$. Phức $C$ là một **phức acyclic** khi nó khớp ở mọi bậc, tức là khi mọi nhóm đồng điều (hay đối đồng điều) đều bằng không: $H^i(C) = 0$ với mọi $i$.
+:::
+
+::: lean def:chcx-cohomology
 :::
 
 Vậy $C$ là acyclic đúng khi nó là một dãy khớp. Với một phức xích, $H_i(C) = H^{-i}(C)$. Một cấu xạ $f\colon A \to B$ gửi $Z^i(A)$ vào $Z^i(B)$ và $B^i(A)$ vào $B^i(B)$, nên nó cảm sinh $H^i(f)\colon H^i(A) \to H^i(B)$, và $H^i$ là một hàm tử cộng tính $\mathsf{Ch}(\mathcal{A}) \to \mathcal{A}$. @fig:chcx-anatomy cho thấy các phần nằm trong nhau như thế nào. Chúng được nối với nhau bởi các dãy khớp ngắn
@@ -53,6 +59,9 @@ Cho $\mathcal{A}$ là abel. Khi đó $\mathsf{Ch}(\mathcal{A})$ là abel. Hạt 
 Các cấu xạ được cộng ở từng bậc, và song tích có các số hạng $A^i \oplus B^i$. Cho $f\colon A \to B$ là một cấu xạ, và cho $k^i\colon K^i \to A^i$ là một hạt nhân của $f^i$. Khi đó $f^{i+1} d k^i = d f^i k^i = 0$, nên có duy nhất một $d_K\colon K^i \to K^{i+1}$ với $k^{i+1} d_K = d k^i$. Vì $k\, d_K d_K = d^2 k = 0$ và $k$ là đơn cấu ở từng bậc, $K$ là một phức. Một cấu xạ $h\colon X \to A$ với $fh = 0$ phân tích ở từng bậc qua một $u^i\colon X^i \to K^i$ duy nhất. Các $u^i$ giao hoán với các vi phân, vì $k$ là đơn cấu. Vậy $K$ là một hạt nhân của $f$. Lập luận đối ngẫu cho các đối hạt nhân.
 
 Nếu $f$ là đơn cấu trong $\mathsf{Ch}(\mathcal{A})$ thì hạt nhân của nó là $0$, nên mỗi $f^i$ là đơn cấu, và $f^i$ là hạt nhân của đối hạt nhân của nó. Vì cả hai được lấy ở từng bậc, $f$ là hạt nhân của đối hạt nhân của nó. Khẳng định đối ngẫu đúng cho một toàn cấu. Vậy $\mathsf{Ch}(\mathcal{A})$ là abel. Ảnh là hạt nhân của đối hạt nhân, nên ảnh cũng được lấy ở từng bậc, và tính khớp so sánh một ảnh với một hạt nhân.
+:::
+
+::: lean prop:chcx-abelian
 :::
 
 ## Đặc trưng Euler và cách tính

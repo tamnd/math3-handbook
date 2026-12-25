@@ -64,6 +64,9 @@ If $uw \equiv 1 \pmod{\pi^n}$, then $w' = w(2 - uw)$ satisfies $uw' \equiv 1 \pm
 Let $uw = 1 + h$ with $\lvert h \rvert \leq \lvert \pi \rvert^n$. Then $uw' = (1 + h)(1 - h) = 1 - h^2$, and $\lvert h^2 \rvert \leq \lvert \pi \rvert^{2n}$. The reduction modulo $\pi^n$ in step 3 changes $uw$ by a multiple of $\pi^n$ only. After $r$ rounds $n = \min(2^r, N)$.
 :::
 
+::: lean prop:lcmp-inverse
+:::
+
 ```go file=examples/T5/completion/completion.go region=inverse
 // Inverse returns 1/u to the precision of u. Each round doubles the number of correct digits.
 func (r Ring) Inverse(u Elem) (Elem, error) {

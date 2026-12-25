@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from D4 The Probabilistic Method and from the books before it. It has 15 questions. Do them with a pencil and no computer. Most people need about 60 minutes. The answers are at the back of the book, in @sec:d7-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2 and 6 are needed for Chapter 1, Question 3 for Chapter 2, and Questions 4 and 9 for Chapter 3. Question 5 is needed for Chapter 4, Question 13 for Chapter 6, and Questions 11 and 15 for Chapter 7. Questions 7, 12 and 14 are needed for Chapter 8, Question 10 for Chapter 11, and Question 8 for Chapter 12.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 2 and 6 are needed for Chapter 1, Question 3 for Chapter 2, and Questions 4 and 9 for Chapter 3. Question 5 is needed for Chapter 4, Question 10 for Chapter 5, Question 13 for Chapter 6, and Questions 11 and 15 for Chapter 7. Questions 7, 12 and 14 are needed for Chapter 8, and Question 8 for Chapter 12.
 
 ## Graphs
 

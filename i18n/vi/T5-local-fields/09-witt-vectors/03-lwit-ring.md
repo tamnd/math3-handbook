@@ -1,7 +1,7 @@
 ---
 title: "Vành W(A)"
 source: content/T5-local-fields/09-witt-vectors/03-lwit-ring.md
-source_hash: "5f0dfc14"
+source_hash: "da9b6f7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ x + y = (S_n(x, y))_{n \geq 0} , \qquad xy = (P_n(x, y))_{n \geq 0} , \qquad 
 trong đó $S_n(x, y)$ là giá trị của $S_n$ khi $X_i = x_i$ và $Y_i = y_i$, và tương tự với $P_n$ và $I_n$. Ta đặt $0 = (0, 0, 0, \ldots)$ và $1 = (1, 0, 0, \ldots)$.
 
 Phần tử $w_n(x) = w_n(x_0, \dots, x_n) \in A$ là **thành phần ma** (ghost component) thứ $n$ của $x$. Ánh xạ $w: W(A) \to A^{\mathbb{N}}$ với $w(x) = (w_0(x), w_1(x), \ldots)$ là *ánh xạ ma* (ghost map).
+:::
+
+::: lean def:lwit-witt-vector
 :::
 
 Các đa thức trên được chọn sao cho
@@ -44,6 +47,9 @@ Kế hoạch: trước hết ta chứng minh các luật của vành trong trư�
 *Phần 2.* Trước định lý, ta đã thấy rằng $W(h)$ bảo toàn các phép toán. Hai quy tắc còn lại suy ra từ định nghĩa của $W(h)$.
 :::
 
+::: lean thm:lwit-ring
+:::
+
 Phần 2 nói rằng $W$ là một *hàm tử*: một quy tắc cho ứng mỗi vành với một vành, mỗi đồng cấu với một đồng cấu, và bảo toàn phép hợp thành. Đây không chỉ là một nhận xét hình thức. Đó là công cụ của chứng minh, và ta dùng lại nó trong cả ba mục tiếp theo. Xét một đồng nhất thức giữa các vectơ Witt có các thành phần cho bởi các đa thức phổ dụng. Nếu nó đúng với các vành đa thức trên $\mathbb{Z}$ thì nó đúng với mọi vành. Trong các vành đa thức này, ta có thể tính bằng các thành phần ma.
 
 ::: remark rem:lwit-one-structure (Không có lựa chọn nào khác)
@@ -60,6 +66,9 @@ Các thành phần có chỉ số nhỏ hơn $n$ của $x + y$ và của $xy$ ch
 
 ::: definition def:lwit-truncated (Vectơ Witt cắt cụt)
 Một **vectơ Witt cắt cụt** có độ dài $n \geq 1$ trên $A$ là một phần tử $(x_0, \dots, x_{n - 1})$ của $A^n$. Với các phép toán cho bởi $S_i, P_i, I_i$ với $i < n$, các vectơ này lập thành vành $W_n(A)$.
+:::
+
+::: lean def:lwit-truncated
 :::
 
 Ánh xạ $W(A) \to W_n(A)$ bỏ đi các thành phần $x_n, x_{n + 1}, \ldots$ là một đồng cấu vành toàn ánh, và điều này cũng chứng minh các luật của vành trong $W_n(A)$. Ta có $W_1(A) = A$. Một vectơ Witt cũng là một dãy các vectơ cắt cụt tương thích với nhau, nên $W(A)$ là [[inverse-limit|giới hạn ngược]] của các vành $W_n(A)$.

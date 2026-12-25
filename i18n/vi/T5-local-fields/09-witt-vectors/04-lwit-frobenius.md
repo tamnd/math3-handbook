@@ -1,7 +1,7 @@
 ---
 title: "Frobenius và Verschiebung"
 source: content/T5-local-fields/09-witt-vectors/04-lwit-frobenius.md
-source_hash: "e7eeaf6a"
+source_hash: "4340a598"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Các thành phần ma của $x$ lập thành một dãy. Điều gì xảy ra n�
 ::: definition def:lwit-verschiebung (Verschiebung)
 **Toán tử Verschiebung** là ánh xạ
 $$ V: W(A) \to W(A) , \qquad V(x_0, x_1, x_2, \ldots) = (0, x_0, x_1, \ldots) . $$ {#eq:lwit-verschiebung}
+:::
+
+::: lean def:lwit-verschiebung
 :::
 
 Từ này là tiếng Đức và có nghĩa là "phép dịch". Ta có
@@ -33,7 +36,7 @@ Theo @eq:lwit-recursion, $w_n(f_0, \dots, f_n) = w_{n + 1}(X_0, \dots, X_{n + 1}
 $$ [a] = (a, 0, 0, \ldots) \in W(A) , \qquad w_n([a]) = a^{p^n} . $$ {#eq:lwit-teichmuller}
 Sau này ta sẽ thấy rằng trong $W(\mathbb{F}_p) = \mathbb{Z}_p$, đây là đại diện Teichmüller.
 
-::: proposition prop:lwit-frobenius (Các quy tắc cho F, V và [a])
+::: proposition prop:lwit-frobenius (Các quy tắc cho F, V và [a]) {lean="none: thư viện này mới chỉ phát biểu hai quy tắc trong phần 2"}
 Cho $A$ là một vành, $x, y \in W(A)$ và $a, b \in A$.
 
 1. Ánh xạ $F$ là một đồng cấu vành, và $V$ là một đồng cấu giữa các nhóm cộng. Với mỗi đồng cấu vành $h$, cả hai đều giao hoán với $W(h)$.

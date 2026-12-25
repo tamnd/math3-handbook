@@ -12,6 +12,9 @@ $$ \operatorname{Ext}_{\mathcal{A}}^i(M, N) = R^i\operatorname{Hom}(M, -)(N) = H
 where $N \to I$ is an injective resolution. For $R$-modules we write $\operatorname{Ext}_R^i(M, N)$.
 :::
 
+::: lean def:exto-ext
+:::
+
 So $\operatorname{Ext}^0(M, N) = \operatorname{Hom}(M, N)$. By @thm:drvf-long-exact a short exact sequence $0 \to N' \to N \to N'' \to 0$ gives
 $$ 0 \to \operatorname{Hom}(M, N') \to \operatorname{Hom}(M, N) \to \operatorname{Hom}(M, N'') \xrightarrow{\ \delta\ } \operatorname{Ext}^1(M, N') \to \operatorname{Ext}^1(M, N) \to \cdots . $$ {#eq:exto-ext-long}
 A morphism $M' \to M$ gives $\operatorname{Hom}(M, I) \to \operatorname{Hom}(M', I)$, so $\operatorname{Ext}^i$ is a contravariant functor of $M$. Let $0 \to M' \to M \to M'' \to 0$ be exact. Each $\operatorname{Hom}(-, I^n)$ is exact, so $0 \to \operatorname{Hom}(M'', I) \to \operatorname{Hom}(M, I) \to \operatorname{Hom}(M', I) \to 0$ is an exact sequence of complexes. It gives the second long exact sequence
@@ -80,7 +83,7 @@ All four functors are additive in both variables, so the cyclic groups prove the
 
 ## Ext and the projective dimension
 
-::: proposition prop:exto-dimension (Dimension and the vanishing of Ext)
+::: proposition prop:exto-dimension (Dimension and the vanishing of Ext) {lean="none: this library has not stated the test with one degree yet"}
 Let $M$ and $N$ be modules, and $n \geq 0$.
 
 1. $\operatorname{pd} M \leq n$ exactly when $\operatorname{Ext}_R^{n+1}(M, X) = 0$ for all modules $X$. Then $\operatorname{Ext}_R^i(M, X) = 0$ for all $i > n$.

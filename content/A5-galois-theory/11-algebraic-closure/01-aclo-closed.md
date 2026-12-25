@@ -10,6 +10,9 @@ Over $\mathbb{C}$ every polynomial has a root, by the fundamental theorem of alg
 A field $F$ is an **algebraically closed field** when every polynomial in $F[x]$ of degree at least 1 has a root in $F$.
 :::
 
+::: lean def:aclo-closed
+:::
+
 ::: theorem thm:aclo-closed-equiv (Four forms of algebraic closedness)
 For a field $F$ the following are equivalent.
 
@@ -27,6 +30,9 @@ For a field $F$ the following are equivalent.
 (3) implies (4). Let $\alpha \in E$ and let $m$ be its minimal polynomial over $F$. Then $m$ is irreducible, so $m$ has degree 1 by (3). So $m = x - \alpha$ and $\alpha \in F$.
 
 (4) implies (1). Let $f$ have degree at least 1, and let $p$ be an irreducible factor of $f$. Then $E = F[x]/(p)$ is a field and a finite extension of $F$ of degree $\deg p$, by @thm:rquo-adjoin-root. A finite extension is algebraic (@thm:fext-finite-algebraic), so $E = F$ by (4), and $\deg p = 1$. The root of $p$ is a root of $f$ in $F$.
+:::
+
+::: lean thm:aclo-closed-equiv
 :::
 
 Condition (2) says that every polynomial splits over $F$ (@def:splf-splits). Condition (4) says that every finite extension of $F$ has degree 1.
@@ -50,6 +56,9 @@ Let $L/K$ be an extension with $L$ algebraically closed, and let $K'$ be the set
 
 ::: proof
 $K'$ is an intermediate field of $L/K$ by @thm:fext-algebraic-subfield. Let $f \in K'[x]$ have degree at least 1. Since $L$ is algebraically closed, $f$ has a root $\alpha \in L$. The element $\alpha$ is algebraic over $K'$, since $f(\alpha) = 0$, and every element of $K'$ is algebraic over $K$. So $\alpha$ is algebraic over $K$ by @thm:fext-algebraic-tower, and $\alpha \in K'$. For the last sentence take $K = \mathbb{Q}$ and $L = \mathbb{C}$.
+:::
+
+::: lean prop:aclo-qbar-closed
 :::
 
 The proof does not say how to find a polynomial with integer coefficients for the root. For the root $\sqrt[4]{2}$ of $x^2 - \sqrt 2$ it is $x^4 - 2$, and in general one multiplies $f$ by its conjugates over $\mathbb{Q}$, as in Chapter 1.

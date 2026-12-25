@@ -1,7 +1,7 @@
 ---
 title: "Ext"
 source: content/A10-homological-algebra/05-ext-tor/03-exto-ext.md
-source_hash: "064995d9"
+source_hash: "0b9dc5cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\mathcal{A}$ là một phạm trù abel có đủ vật nội xạ, ví d�
 **Hàm tử Ext** bậc $i$ là hàm tử dẫn xuất phải của $\operatorname{Hom}(M, -)$:
 $$ \operatorname{Ext}_{\mathcal{A}}^i(M, N) = R^i\operatorname{Hom}(M, -)(N) = H^i(\operatorname{Hom}(M, I)) , $$ {#eq:exto-ext}
 trong đó $N \to I$ là một giải thức nội xạ. Với các $R$-môđun ta viết $\operatorname{Ext}_R^i(M, N)$.
+:::
+
+::: lean def:exto-ext
 :::
 
 Vậy $\operatorname{Ext}^0(M, N) = \operatorname{Hom}(M, N)$. Theo @thm:drvf-long-exact một dãy khớp ngắn $0 \to N' \to N \to N'' \to 0$ cho
@@ -84,7 +87,7 @@ Cả bốn hàm tử cộng tính theo cả hai biến, nên trường hợp cá
 
 ## Ext và chiều xạ ảnh
 
-::: proposition prop:exto-dimension (Chiều và việc Ext triệt tiêu)
+::: proposition prop:exto-dimension (Chiều và việc Ext triệt tiêu) {lean="none: thư viện này chưa phát biểu tiêu chuẩn chỉ dùng một bậc"}
 Cho $M$ và $N$ là các môđun, và $n \geq 0$.
 
 1. $\operatorname{pd} M \leq n$ đúng khi $\operatorname{Ext}_R^{n+1}(M, X) = 0$ với mọi môđun $X$. Khi đó $\operatorname{Ext}_R^i(M, X) = 0$ với mọi $i > n$.

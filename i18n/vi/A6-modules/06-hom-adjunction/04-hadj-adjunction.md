@@ -1,7 +1,7 @@
 ---
 title: Phép liên hợp tensor-Hom
 source: content/A6-modules/06-hom-adjunction/04-hadj-adjunction.md
-source_hash: "b558673f"
+source_hash: "ed99ae86"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ \beta(mr, n) = g(n)(mr) = (rg(n))(m) = g(rn)(m) = \beta(m, rn) . $$
 Vậy $\beta$ là cân bằng (@def:tnsm-balanced-map), và @thm:tnsm-universal cho một ánh xạ cộng tính $\Psi(g)$ với $\Psi(g)(m \otimes n) = g(n)(m)$. Nó là $S$-tuyến tính, vì $\Psi(g)(sm \otimes n) = g(n)(sm) = s\, g(n)(m)$ và các tensor thuần sinh ra $M \otimes_R N$. Bây giờ $\Phi(\Psi(g)) = g$ theo các định nghĩa, và $\Psi(\Phi(f))$ trùng với $f$ trên các tensor thuần, nên nó bằng $f$. Cuối cùng, $\Phi$ là cộng tính.
 
 3. Cả hai vế đều gửi $n' \in N'$ tới ánh xạ $m \mapsto v\bigl(f(m \otimes u(n'))\bigr)$.
+:::
+
+::: lean thm:hadj-adjunction
 :::
 
 Đẳng cấu $\Phi$ là **phép liên hợp tensor-Hom**. Phần 3 nói rằng $\Phi$ tương thích với các ánh xạ theo $N$ và theo $P$. @sec:hadj-functors dùng điều này để so sánh các dãy khớp. Khi $R$ giao hoán và $S = R$, mỗi $R$-môđun $M$ là một $(R, R)$-song môđun với $mr = rm$. Khi đó định lý trở thành

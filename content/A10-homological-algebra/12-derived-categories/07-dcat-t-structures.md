@@ -16,6 +16,9 @@ A **t-structure** on a triangulated category $\mathcal{T}$ is a pair of full sub
 We write $\mathcal{T}^{\ge 0} = \mathcal{T}^{\ge 1}[1]$. The **heart of a t-structure** is $\mathcal{T}^{\le 0} \cap \mathcal{T}^{\ge 0}$.
 :::
 
+::: lean def:dcat-t-structure
+:::
+
 In $\mathsf{D}(\mathcal{A})$ take the complexes with $H^i = 0$ for $i > 0$, and those with $H^i = 0$ for $i < 1$. This is the *standard t-structure* (@exr:dcat-standard). The triangle in property 3 is the truncation triangle @eq:dcat-truncation, and the heart is $\mathcal{A}$ by @thm:dcat-embedding.
 
 ::: theorem thm:dcat-heart (The heart is abelian) {lean="none: Mathlib has no the heart of a t-structure as an abelian category"}

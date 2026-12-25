@@ -1,0 +1,12 @@
+key: lehmer1933
+type: article
+authors: [D. H. Lehmer]
+title: Factorization of certain cyclotomic functions
+journal: Annals of Mathematics
+volume: 34
+number: 3
+year: 1933
+pages: 461-479
+doi: 10.2307/1968172
+open: false
+note: Asks for integer polynomials with a small product of the zeros outside the unit circle, and gives the example of degree 10.

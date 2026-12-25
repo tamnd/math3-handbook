@@ -35,6 +35,9 @@ Input: a term $t$. Output: a term $t'$ with $t \twoheadrightarrow t'$ whose head
 5. Otherwise return $t$.
 :::
 
+::: lean alg:cic-whnf
+:::
+
 ::: algorithm alg:cic-defeq (Conversion with the steps printed) {lean="none: only the answer yes is proved correct; that the answer no means the terms are not convertible needs confluence, which is not yet in Lean"}
 Input: two terms $a$ and $b$. Output: whether $a \equiv b$, and the list of steps used.
 

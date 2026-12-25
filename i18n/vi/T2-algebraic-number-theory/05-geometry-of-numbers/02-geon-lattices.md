@@ -1,7 +1,7 @@
 ---
 title: "Dàn"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/02-geon-lattices.md
-source_hash: "bc769158"
+source_hash: "16c1df8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Dàn có cơ sở $(2, 1)$, $(-1, 2)$, và ô của nó có diện tích $5$. C�
 
 Nhiều khi một nhóm các vectơ được cho mà không có cơ sở, chẳng hạn ảnh của một iđêan. Định lý tiếp theo nhận ra một dàn từ khoảng cách giữa các điểm của nó. Ta gọi một nhóm con $\Gamma$ của $\mathbb{R}^n$ là *rời rạc* khi mỗi hình cầu chỉ chứa hữu hạn điểm của $\Gamma$. Chỉ cần một hình cầu quanh $0$ không chứa điểm nào của $\Gamma$ ngoài $0$. Vì khi đó hai điểm của $\Gamma$ có khoảng cách ít nhất là $\varepsilon$, bán kính của hình cầu này, và một tập bị chặn chỉ chứa hữu hạn điểm như vậy.
 
-::: theorem thm:geon-discrete (Các nhóm con rời rạc)
+::: theorem thm:geon-discrete (Các nhóm con rời rạc) {lean="none: thư viện này chỉ có một chiều, cho các dàn có hạng đầy đủ"}
 Một nhóm con $\Gamma$ của $\mathbb{R}^n$ là rời rạc khi và chỉ khi $\Gamma = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_r$ với các vectơ độc lập tuyến tính $v_1, \dots, v_r$ và $0 \leq r \leq n$. Vậy các dàn trong $\mathbb{R}^n$ là các nhóm con rời rạc sinh ra không gian $\mathbb{R}^n$.
 :::
 
@@ -60,9 +60,6 @@ với các số thực $t_i$ và $s$. Xét các $\gamma \in \Gamma$ với $0 \le
 Các vectơ $v_1, \dots, v_r$ độc lập, vì $s_0 \neq 0$. Ta chứng tỏ chúng sinh ra $\Gamma$. Cho $\gamma \in \Gamma$ như trong @eq:geon-discrete-coordinates, và trừ đi $\lfloor s/s_0 \rfloor v_r$. Tọa độ cuối mới nằm trong $[0, s_0)$. Sau đó trừ đi các bội nguyên của $v_1, \dots, v_{r-1}$ để các tọa độ khác rơi vào $[0, 1)$. Kết quả $\gamma'$ nằm trong $\Gamma$. Tọa độ cuối của nó là $0$, vì một tọa độ cuối dương sẽ mâu thuẫn với cách chọn $s_0$. Vậy $\gamma' \in \Gamma \cap V$ nằm trong $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_{r-1}$, và $\gamma$ nằm trong $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_r$.
 
 Với câu cuối, $r = n$ xảy ra khi và chỉ khi $\Gamma$ sinh ra $\mathbb{R}^n$.
-:::
-
-::: lean thm:geon-discrete
 :::
 
 ::: example ex:geon-not-discrete (Một nhóm trù mật)

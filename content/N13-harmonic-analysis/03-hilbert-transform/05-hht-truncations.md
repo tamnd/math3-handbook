@@ -10,6 +10,9 @@ $$ T_\varepsilon f(x) = \int_{|x - y| > \varepsilon} K(x - y) f(y) \, dy \qquad 
 For $K(x) = \frac{1}{\pi x}$ on the line we write $H_\varepsilon f$. The **maximal Hilbert transform** of $f$ is $H^* f(x) = \sup_{\varepsilon > 0} |H_\varepsilon f(x)|$.
 :::
 
+::: lean def:hht-truncation
+:::
+
 The function $|x|^{-n} 1_{\{|x| > \varepsilon\}}$ is in $L^{p'}$ for each $p' > 1$, also for $p' = \infty$. So by Hölder's inequality the integral converges absolutely for every $x$. It is a continuous function of $x$, because translation is continuous in $L^p$ (@prop:lsp-translation). So $H^* f$ is a supremum of continuous functions, and the sets $\{ H^* f > \alpha \}$ are open. The truncation of @prop:plch-principal-value also leaves out $|x - y| \ge \frac1\varepsilon$.
 
 ::: figure fig:hht-truncation {fig=n13-hht-truncation width=0.8}

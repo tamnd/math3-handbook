@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm cổ điển và tập kỳ dị"
 source: content/G12-lie-groups/08-maximal-tori/08-mtor-classical.md
-source_hash: "4edc44d0"
+source_hash: "3cd7c2cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Các nhóm $SO(2n+1)$ và $Sp(n)$ có cùng số chiều, cùng hạng và các 
 
 ::: definition def:mtor-regular (Phần tử chính quy)
 Cho $G$ là một nhóm Lie compact liên thông. Một **phần tử chính quy của nhóm compact** $G$ là một phần tử nằm trong đúng một xuyến tối đại của $G$. Các phần tử khác là [kỳ dị]{.idx}.
+:::
+
+::: lean def:mtor-regular
 :::
 
 ::: lemma lem:mtor-regular (Các phần tử chính quy của một xuyến) {lean="none: phát biểu dùng các nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}

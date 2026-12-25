@@ -6,7 +6,7 @@ title: Maps and base change
 
 Three forms $F_0, F_1, F_2$ of the same degree in two variables define a map $(s : t) \mapsto (F_0 : F_1 : F_2)$ from the line to the plane, where they are not all $0$. In terms of rings this is a homomorphism $x_i \mapsto F_i$ which multiplies degrees by a constant.
 
-::: proposition prop:prj-maps (Morphisms from homomorphisms)
+::: proposition prop:prj-maps (Morphisms from homomorphisms) {lean="none: Mathlib has the morphism only for elements of degree one, and not the uniqueness"}
 Let $\varphi : S_\bullet \to T_\bullet$ be a homomorphism of rings and $d \ge 1$ with $\varphi(S_n) \subseteq T_{dn}$ for all $n$. Let $U$ be the set of the $\mathfrak{q} \in \operatorname{Proj} T_\bullet$ with $\varphi(S_+) \not\subseteq \mathfrak{q}$.
 
 1. $U$ is open, and there is exactly one morphism $\psi : U \to \operatorname{Proj} S_\bullet$ with the following property. For all homogeneous $f \in S_\bullet$ of positive degree, $\psi^{-1}(D_+(f)) = D_+(\varphi(f))$, and on this set $\psi$ is given by $S_{(f)} \to T_{(\varphi(f))}$, $a/f^m \mapsto \varphi(a)/\varphi(f)^m$.

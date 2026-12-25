@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="144.21pt" viewBox="0 0 373.66 144.21">
 <!-- figure n1-partial-sums from figs/N1/n1-partial-sums.py, function partial_sums; fig:ser-partial-sums -->
-<metadata id="m3-figure">{"name": "n1-partial-sums", "source": "figs/N1/n1-partial-sums.py", "function": "partial_sums", "labels": ["fig:ser-partial-sums"], "sha256": "56cfb6a73f2809e146161863a35e7ddcf43b879e7fc74c1df1e88d713826865b", "alt": "Two staircases of partial sums: one levels off below 1, the other keeps climbing."}</metadata>
+<metadata id="m3-figure">{"name": "n1-partial-sums", "source": "figs/N1/n1-partial-sums.py", "function": "partial_sums", "labels": ["fig:ser-partial-sums"], "sha256": "f44ec465bbe844d2ac3768e1f5de9aa7d1cba4260280cbe3ba715bf8867f2be5", "alt": "Two staircases of partial sums: the one of the sum of 1/2^k levels off at the dashed line 1, and the one of the sum of 1/k keeps climbing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

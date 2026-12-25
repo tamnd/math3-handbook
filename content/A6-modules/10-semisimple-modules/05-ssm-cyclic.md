@@ -6,7 +6,7 @@ title: Group algebras of cyclic groups
 
 Let $C_n = \langle g \rangle$ be the cyclic group of order $n$, and $k$ a field. By Chapter 1, $k[C_n] \cong k[x]/(x^n - 1)$, with $g \mapsto x$ (@def:lmod-group-algebra). A $k[C_n]$-module is a vector space $V$ with an operator $A$, the action of $g$, such that $A^n = I$ (@prop:lmod-group-action). Its submodules are the $A$-invariant subspaces. So the results on operators apply.
 
-::: theorem thm:ssm-cyclic-group (The group algebra of a cyclic group)
+::: theorem thm:ssm-cyclic-group (The group algebra of a cyclic group) {lean="none: this library has only one direction of part 1, and not the splitting over the rational numbers"}
 Let $k$ be a field and $n \geq 1$.
 
 1. $k[C_n]$ is a semisimple module over itself exactly when $\operatorname{char} k$ does not divide $n$.

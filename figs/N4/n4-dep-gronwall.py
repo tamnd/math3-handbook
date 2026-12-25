@@ -23,7 +23,7 @@ assert np.all(U_ <= BIG + 1e-9) and np.all(BIG <= np.exp(T) + 1e-9)
 assert BIG[-1] - U_[-1] > 0.3
 
 ALT = ("Three increasing curves from the point (0, 1) to the time 2. The lowest, solid, rises in waves to about 3. "
-       "Above it a dashed curve rises smoothly to about 4.4. The top curve is the exponential, which reaches about "
+       "Above it a dashed curve rises smoothly to about 4.5. The top curve is the exponential, which reaches about "
        "7.4 at the time 2.")
 H_IN = 2.4
 

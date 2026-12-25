@@ -20,6 +20,9 @@ Let $M$ be a module over a ring $A$, and $X = \operatorname{Spec} A$.
 *Extension.* By @thm:lrs-basis it extends to a sheaf on $X$, unique up to a unique isomorphism, with the stalk $\varinjlim_{f \notin \mathfrak{p}} M_f = M_{\mathfrak{p}}$. For an open set $U$ a section over $U$ is a family of elements $m_f \in M_f$ for the $D(f) \subseteq U$ that is compatible with restriction. A function $a \in \mathcal{O}_X(U)$ multiplies it by $a|_{D(f)} \in A_f$. This makes $\widetilde{M}$ an $\mathcal{O}_X$-module. The isomorphism of part 2 is linear, because it is linear over the sets $D(f)$. With $f = 1$ we get $\Gamma(X, \widetilde{M}) = M$.
 :::
 
+::: lean thm:qcoh-tilde
+:::
+
 We call $\widetilde{M}$ the **sheaf associated with a module** $M$. For $M = A$ it is $\mathcal{O}_X$.
 
 @fig:qcoh-tilde shows an example.
@@ -52,6 +55,9 @@ is bijective. In particular $\operatorname{Hom}_{\mathcal{O}_X}(\widetilde{M}, \
 
 ::: proof
 Let $u : M \to \Gamma(X, \mathcal{F})$ be linear. On $\mathcal{F}(D(f))$ the function $f$ acts as a bijection. So $u$ gives exactly one $A_f$-linear map $M_f \to \mathcal{F}(D(f))$ with $m/f^n \mapsto f^{-n}\, u(m)|_{D(f)}$. These maps commute with restriction. By part 3 of @thm:lrs-basis they come from exactly one morphism $\widetilde{M} \to \mathcal{F}$, and it is linear because it is linear over the sets $D(f)$.
+:::
+
+::: lean prop:qcoh-tilde-functor
 :::
 
 ::: proposition prop:qcoh-tilde-rules (Rules for the sheaf of a module) {lean="none: the proof is long and is left to a later pass"}

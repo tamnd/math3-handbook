@@ -27,9 +27,9 @@ for x in (-0.7, 0.1, 0.6):
 assert abs(ds(40, 0.5) - 4) < 1e-6 and abs(ds(8, 0.8) - 25) > 5
 
 ALT = ("Two panels. On the left, the black graph of 1/(1 - x) on the interval from -1 to 0.8 and two polynomial "
-       "curves that follow it closely near 0 and fall below it toward 0.8. On the right, the black graph of "
-       "1/(1 - x)^2, which rises faster, and the two derivative polynomials, which fall further below it near 0.8 "
-       "and swing around it near -1.")
+       "curves that follow it closely near 0 and fall below it toward 0.8. On the right, the black graph of 1/(1 - "
+       "x)^2, which rises faster, and the two derivative polynomials, which fall further below it near 0.8 and also "
+       "fall below it near -1.")
 
 
 @figure("n1-termwise-derivative", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

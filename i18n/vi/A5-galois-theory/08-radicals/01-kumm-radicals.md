@@ -1,7 +1,7 @@
 ---
 title: Giải bằng căn thức
 source: content/A5-galois-theory/08-radicals/01-kumm-radicals.md
-source_hash: "cc594710"
+source_hash: "40c60d0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Vì $(-q/2 + d)(-q/2 - d) = q^2/4 - d^2 = -p^3/27$, ta được $v^3 = -p^3/(27u
 $$ a^3 + b^3 + c^3 - 3abc = (a + b + c)(a + \omega b + \omega^2 c)(a + \omega^2 b + \omega c) . $$
 Đặt $a = -x$, $b = u$ và $c = v$. Vế trái trở thành $-x^3 + u^3 + v^3 + 3uvx = -(x^3 + px + q)$. Vế phải là $(-x + u + v)(-x + \omega u + \omega^2 v)(-x + \omega^2 u + \omega v)$. Nhân cả hai vế với $-1$ cho
 $$ x^3 + px + q = (x - (u + v))(x - (\omega u + \omega^2 v))(x - (\omega^2 u + \omega v)) . $$
+:::
+
+::: lean prop:kumm-cardano
 :::
 
 Ba biểu thức của @prop:kumm-cardano là **công thức Cardano**. Viết ra đầy đủ, nghiệm thứ nhất là
@@ -77,12 +80,18 @@ $$ K = K_0 \subseteq K_1 \subseteq \dots \subseteq K_r $$
 với $K_i = K_{i-1}(\alpha_i)$ và $\alpha_i^{n_i} \in K_{i-1}$ với một số nguyên $n_i \geq 1$ nào đó, với mỗi $i$. Một mở rộng $L/K$ là một **mở rộng căn** khi $L = K_r$ với một tháp căn nào đó trên $K$.
 :::
 
+::: lean def:kumm-radical-extension
+:::
+
 Chẳng hạn, $\mathbb{Q}(\sqrt[3]{2}, \omega)$ là mở rộng căn trên $\mathbb{Q}$, với $\alpha_1 = \omega$, $n_1 = 3$, $\alpha_2 = \sqrt[3]{2}$ và $n_2 = 3$. Trường $\mathbb{Q}(\sqrt{1 + \sqrt 2})$ là mở rộng căn, với $\alpha_1 = \sqrt 2$ và $\alpha_2 = \sqrt{1 + \sqrt 2}$. Một mở rộng căn không nhất thiết chuẩn tắc: $\mathbb{Q}(\sqrt[3]{2})$ là mở rộng căn nhưng không chuẩn tắc trên $\mathbb{Q}$.
 
 Ta có thể lấy mỗi $n_i$ là số nguyên tố. Nếu $\alpha^{ab} \in K$ thì $\beta = \alpha^b$ có $\beta^a \in K$, và $\alpha^b = \beta \in K(\beta)$. Vậy bước $K \subseteq K(\alpha)$ tách thành $K \subseteq K(\beta) \subseteq K(\beta, \alpha)$ với các số mũ $a$ và $b$. Lặp lại việc này tách mọi số mũ thành các thừa số nguyên tố của nó.
 
 ::: definition def:kumm-solvable-radicals (Giải được bằng căn thức)
 Cho $K$ là một trường có đặc số 0. Một đa thức $f \in K[x]$ **giải được bằng căn thức** trên $K$ khi có một mở rộng căn $R/K$ và một trường phân rã $L$ của $f$ trên $K$ với $L \subseteq R$.
+:::
+
+::: lean def:kumm-solvable-radicals
 :::
 
 Tháp ở trên cho thấy mọi đa thức bậc ba trên một trường con của $\mathbb{C}$ đều giải được bằng căn thức. Định nghĩa chỉ đòi hỏi các nghiệm nằm trong một mở rộng căn. Bản thân trường phân rã không nhất thiết là mở rộng căn, như cạm bẫy tiếp theo cho thấy.

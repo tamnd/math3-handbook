@@ -1,7 +1,7 @@
 ---
 title: Phần tử đại số và phần tử siêu việt
 source: content/A5-galois-theory/01-field-extensions/04-fext-algebraic.md
-source_hash: "078a2c6a"
+source_hash: "86b854c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,8 +22,14 @@ là một đồng cấu vành, và ảnh của nó là vành $K[\alpha]$ của @
 Cho $L/K$ là một mở rộng và $\alpha \in L$. Khi đó $\alpha$ là **đại số** trên $K$ khi $f(\alpha) = 0$ với một $f \in K[x]$ khác không nào đó, và là **siêu việt** trên $K$ trong trường hợp ngược lại.
 :::
 
+::: lean def:fext-algebraic
+:::
+
 ::: definition def:fext-minimal-polynomial (Đa thức tối tiểu của một phần tử)
 Cho $\alpha$ là đại số trên $K$. **Đa thức tối tiểu của một phần tử** $\alpha$ trên $K$ là đa thức monic $m_\alpha$ sinh ra hạt nhân của $\operatorname{ev}_\alpha$. Khi trường là quan trọng, ta viết $m_{\alpha, K}$. **Bậc của một phần tử đại số** $\alpha$ trên $K$ là $\deg m_\alpha$.
+:::
+
+::: lean def:fext-minimal-polynomial
 :::
 
 Vậy $m_\alpha(\alpha) = 0$, và mọi $f \in K[x]$ với $f(\alpha) = 0$ đều là một bội của $m_\alpha$. Các chữ “đại số” và “siêu việt” luôn nói về một trường. Các số phức đại số trên $\mathbb{Q}$ là các [[algebraic-number|số đại số]] của các tập sách phổ thông. Mọi $\alpha \in K$ đều đại số trên $K$, với $m_\alpha = x - \alpha$, và $\pi$ đại số trên $\mathbb{R}$, dù nó siêu việt trên $\mathbb{Q}$.
@@ -40,6 +46,9 @@ Cho $\alpha$ là đại số trên $K$.
 1. Giả sử $m_\alpha = gh$ với $g$ và $h$ có bậc nhỏ hơn. Khi đó $g(\alpha)h(\alpha) = 0$ trong trường $L$, nên $g(\alpha) = 0$ hoặc $h(\alpha) = 0$. Khi đó $m_\alpha$ chia hết $g$ hoặc $h$, là các đa thức có bậc nhỏ hơn và khác không. Điều này không thể xảy ra.
 2. $f$ nằm trong hạt nhân, nên $m_\alpha$ chia hết $f$. Vì $f$ bất khả quy và $m_\alpha$ không phải là một hằng số, $f = c\,m_\alpha$ với $c \in K$, và $c = 1$ vì cả hai đều monic.
 3. Mọi đa thức khác không có nghiệm $\alpha$ đều là một bội của $m_\alpha$, nên nó có bậc ít nhất là $\deg m_\alpha$.
+:::
+
+::: lean prop:fext-minpoly-unique
 :::
 
 Phần 2 là cách thông thường để tìm một đa thức tối tiểu: hãy đoán một đa thức monic có nghiệm $\alpha$, và chứng minh rằng nó bất khả quy.
@@ -69,6 +78,9 @@ Cho $L/K$ là một mở rộng, và cho $\alpha \in L$ là đại số trên $K
 Ánh xạ $\operatorname{ev}_\alpha$ có hạt nhân $(m)$ và ảnh $K[\alpha]$. Theo định lý đẳng cấu thứ nhất cho vành (A4, @thm:rquo-first-isomorphism), nó cho một đẳng cấu $K[x]/(m) \to K[\alpha]$. Đa thức $m$ bất khả quy theo @prop:fext-minpoly-unique, nên $K[x]/(m)$ là một trường (A4, @prop:rquo-irreducible-maximal). Vậy $K[\alpha]$ là một trường. Nó chứa $K$ và $\alpha$, và nó nằm trong mọi trường con chứa $K$ và $\alpha$, nên $K[\alpha] = K(\alpha)$. Điều này chứng minh phần 1 và 2. Phần 3 suy ra từ cơ sở $1, x, \dots, x^{n-1}$ của $K[x]/(m)$ (A4, @thm:rquo-adjoin-root), cơ sở mà đẳng cấu gửi tới $1, \alpha, \dots, \alpha^{n-1}$.
 :::
 
+::: lean thm:fext-simple-structure
+:::
+
 ::: theorem thm:fext-degree-minpoly (Bậc của K(α))
 Cho $L/K$ là một mở rộng và $\alpha \in L$.
 
@@ -81,6 +93,9 @@ Cho $L/K$ là một mở rộng và $\alpha \in L$.
 2. Nếu $\alpha$ đại số, thì bậc hữu hạn theo phần 1. Nếu $[K(\alpha) : K] = n$ hữu hạn, thì $n + 1$ phần tử $1, \alpha, \dots, \alpha^n$ phụ thuộc tuyến tính trên $K$. Một quan hệ phụ thuộc $c_0 + c_1\alpha + \dots + c_n\alpha^n = 0$ với một $c_i \neq 0$ nào đó là một đa thức khác không có nghiệm $\alpha$.
 :::
 
+::: lean thm:fext-degree-minpoly
+:::
+
 Vậy bậc của phần tử $\alpha$ và bậc của mở rộng $K(\alpha)/K$ là cùng một số. Định lý cũng nói rằng hai nghiệm của cùng một đa thức bất khả quy sinh ra các trường đẳng cấu. Ví dụ $\mathbb{Q}(\sqrt[3]{2})$ và $\mathbb{Q}(\omega\sqrt[3]{2})$ đều đẳng cấu với $\mathbb{Q}[x]/(x^3 - 2)$, dù trường thứ nhất nằm trong $\mathbb{R}$ còn trường thứ hai thì không. Chương 2 nghiên cứu các đẳng cấu này.
 
 ## Phần tử siêu việt
@@ -91,6 +106,9 @@ Cho $t \in L$ là siêu việt trên $K$. Khi đó $K[t] \cong K[x]$, và $K(t)$
 
 ::: proof
 Hạt nhân của $\operatorname{ev}_t$ là $(0)$, nên $\operatorname{ev}_t$ là một đẳng cấu từ $K[x]$ lên $K[t]$. Với $g \neq 0$ ta có $g(t) \neq 0$, nên $f/g \mapsto f(t)/g(t)$ được định nghĩa trên $K(x)$. Nó được định nghĩa tốt: nếu $f/g = f'/g'$, thì $fg' = f'g$, nên $f(t)g'(t) = f'(t)g(t)$. Nó là một đồng cấu trường, nên nó là đơn ánh theo @prop:fext-hom-injective. Ảnh của nó là $K(t)$ theo @prop:fext-adjoin-quotients.
+:::
+
+::: lean prop:fext-transcendental
 :::
 
 Hermite đã chứng minh năm 1873 rằng $e$ siêu việt trên $\mathbb{Q}$ [@hermite1873], và Lindemann đã chứng minh điều tương tự cho $\pi$ năm 1882 [@lindemann1882]. Các chứng minh của họ dùng giải tích và vượt ra ngoài chương này. Chương 11 chứng minh rằng số $\sum_{k \geq 1} 10^{-k!}$ là siêu việt, và hầu hết các số thực đều siêu việt, theo nghĩa các số đại số tạo thành một tập đếm được.

@@ -89,3 +89,6 @@ Draw $100000$ random lattices with @alg:mahl-sample. Compare the share with $\el
 ::: exercise exr:mahl-lean {level=1 lean=true}
 Prove in Lean that integers with $x^2 + y^2 = 3z^2$ are all $0$.
 :::
+
+::: lean exr:mahl-lean
+:::

@@ -1,7 +1,7 @@
 ---
 title: Nâng lũy đẳng
 source: content/A6-modules/12-jacobson-radical/06-jrad-idempotents.md
-source_hash: "032a20a2"
+source_hash: "7ec9427c"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $N$ là một iđêan hai phía nil của $R$, và $a \in R$ với $n = a^2 
 Ta chứng minh bằng quy nạp rằng $a_i - a \in N$ và $a_i^2 - a_i = n^{2^i} u_i$ với một đa thức $u_i$ theo $a$ có hệ số nguyên. Với $i = 0$ lấy $u_0 = 1$. Nếu khẳng định đúng với $i$, đặt $n_i = a_i^2 - a_i \in N$. Phép tính ở trên cho $a_{i+1} - a_i = n_i(1 - 2a_i) \in N$ và
 $$ a_{i+1}^2 - a_{i+1} = n_i^2(4n_i - 3) = n^{2^{i+1}} u_i^2 (4n_i - 3) . $$
 Vậy $e = a_k$ có $e - a \in N$ và $e^2 - e = n^{2^k} u_k = 0$.
+:::
+
+::: lean thm:jrad-lifting-idempotents
 :::
 
 Trong $\mathbb{Z}/72$ với $a = 3$, các bước là $3 \mapsto 45 \mapsto 9$ (@fig:jrad-lifting). Các sai số $a_i^2 - a_i$ là $6$, $36$ và $0$, và quả thật $6^2 = 36$ và $36^2 = 0$. Lũy đẳng $9$ và phần bù $1 - 9 = 64$ của nó tách $\mathbb{Z}/72 \cong \mathbb{Z}/8 \times \mathbb{Z}/9$, vì $9 \equiv 1 \pmod 8$ và $9 \equiv 0 \pmod 9$. Chúng nâng các lũy đẳng $3$ và $4$ của $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$.
@@ -63,12 +66,18 @@ Cho $N$ là một iđêan hai phía nil của $R$, và $\bar e_1, \dots, \bar e_
 Quy nạp theo $r$. Với $r = 1$, $\bar e_1 = 1$, và $e_1 = 1$. Với $r \geq 2$, nâng $\bar e_1$ thành một lũy đẳng $e_1$ theo @thm:jrad-lifting-idempotents, và đặt $f = 1 - e_1$. Vành $S = fRf$ có phần tử đơn vị $f$, và các phần tử $y$ của nó có $e_1 y = y e_1 = 0$. Ánh xạ $S \to \bar f \bar R \bar f$ là toàn ánh, với hạt nhân $S \cap N = fNf$, một iđêan nil của $S$. Các phần tử $\bar e_2, \dots, \bar e_r$ nằm trong $\bar f \bar R \bar f$, vì $\bar f = 1 - \bar e_1$ và $\bar e_1\bar e_i = \bar e_i\bar e_1 = 0$. Ở đó chúng là các lũy đẳng trực giao đầy đủ có tổng $\bar f$. Theo giả thiết quy nạp, chúng nâng thành các lũy đẳng trực giao đầy đủ $e_2, \dots, e_r$ của $S$, có tổng $f$. Khi đó $e_1, \dots, e_r$ trực giao, có tổng $e_1 + f = 1$.
 :::
 
+::: lean prop:jrad-lift-orthogonal
+:::
+
 ## Môđun không phân tích được chính
 
 Nếu $e$ là một lũy đẳng của $R$ và $e = f + f'$ với các lũy đẳng trực giao $f, f' \neq 0$, thì $Re = Rf \oplus Rf'$. Ở đây $Rf \subseteq Re$, vì $f = fe$, và tương tự $Rf' \subseteq Re$. Ngoài ra $x = xe = xf + xf'$ với $x \in Re$, và $y = rf = sf'$ cho $y = yf = sf'f = 0$. Ngược lại, cho $Re = A \oplus B$ với $A, B \neq 0$, và viết $e = f + f'$ với $f \in A$ và $f' \in B$. Với $x \in A$ ta có $x = xe = xf + xf'$ với $xf \in A$ và $xf' \in B$, nên $xf = x$ và $xf' = 0$. Với $x = f$ điều này cho $f^2 = f$ và $ff' = 0$. Vì $xf = x$ với mọi $x \in A$ và $A \neq 0$, nên cũng có $f \neq 0$. Điều tương tự đúng cho $B$, nên $f$ và $f'$ là các lũy đẳng trực giao khác không.
 
 ::: definition def:jrad-principal-indecomposable (Môđun không phân tích được chính)
 Một lũy đẳng $e \neq 0$ là một **lũy đẳng nguyên thủy** khi nó không là tổng của hai lũy đẳng trực giao khác không, tức là khi $Re$ không phân tích được. Với một vành Artin trái $R$, một **môđun không phân tích được chính** là một môđun trái $Re$ với $e$ là một lũy đẳng nguyên thủy.
+:::
+
+::: lean def:jrad-principal-indecomposable
 :::
 
 Cho $R$ là vành Artin trái với $J = J(R)$. Viết vành nửa đơn $\bar R = R/J$ thành tổng trực tiếp của các iđêan trái đơn, $\bar R = \bar R \bar e_1 \oplus \dots \oplus \bar R \bar e_r$, với các lũy đẳng trực giao đầy đủ $\bar e_i$. Theo @prop:jrad-lift-orthogonal chúng nâng thành $e_1, \dots, e_r$, và $R = Re_1 \oplus \dots \oplus Re_r$. Với một lũy đẳng $e$, ánh xạ $Re \to \bar R \bar e$ là toàn ánh với hạt nhân $Re \cap J = Je$, vì $x = xe$ với $x \in Re$. Vậy $Re/Je \cong \bar R \bar e$. Thương này là đỉnh của $Re$.

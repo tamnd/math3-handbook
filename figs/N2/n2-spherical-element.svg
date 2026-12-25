@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.88pt" height="174.96pt" viewBox="0 0 199.88 174.96">
 <!-- figure n2-spherical-element from figs/N2/n2-spherical-element.py, function sph_element; fig:cov-spherical-element -->
-<metadata id="m3-figure">{"name": "n2-spherical-element", "source": "figs/N2/n2-spherical-element.py", "function": "sph_element", "labels": ["fig:cov-spherical-element"], "sha256": "ac3cb20ad1020bff5a35c55fa32e103c82be99417a51b9669f48aadc304e30b8", "alt": "Three axes x, y, z. A small solid lies between two spheres about the origin, between two cones about the z-axis, and between two half planes through the z-axis. Faint lines join its corners to the origin. Its three edges at one corner are labelled delta rho along the ray, rho delta phi along a meridian, and rho sin phi delta theta along a circle of latitude."}</metadata>
+<metadata id="m3-figure">{"name": "n2-spherical-element", "source": "figs/N2/n2-spherical-element.py", "function": "sph_element", "labels": ["fig:cov-spherical-element"], "sha256": "9c029078f0eeb0479bde2f9debce741b6da2b35765bf1ba71489059bac181542", "alt": "Three axes x, y, z. A small solid lies between two spheres about the origin, between two cones about the z-axis, and between two half planes through the z-axis. Faint lines join its corners to the origin. Three of its edges are labelled delta rho along the ray, rho delta phi along a meridian, and rho sin phi delta theta along a circle of latitude."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

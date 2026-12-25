@@ -22,6 +22,9 @@ Let $Q$ be a nondegenerate quadratic form on $V$.
 3. Let $H$ be the form $xy$ on $K^2$. A **hyperbolic form** is a form that is equivalent to an orthogonal sum $H^m = H \perp \dots \perp H$ of $m \geq 0$ copies of $H$.
 :::
 
+::: lean def:lqfm-isotropic
+:::
+
 The form $H$ has the matrix with $0$ on the diagonal and $\frac12$ in the other two places. So $d(H) = -\frac14 = -1$. From $xy = \bigl(\frac{x + y}2\bigr)^2 - \bigl(\frac{x - y}2\bigr)^2$ we see that $H \cong \langle 1, -1 \rangle$.
 
 ::: proposition prop:lqfm-isotropic (One zero gives a hyperbolic part) {lean="none: Mathlib has isotropic and anisotropic forms, but not the splitting of a hyperbolic plane"}

@@ -125,3 +125,6 @@ example {K L : Type*} [Field K] [Field L] [Algebra K L]
   sorry
 ```
 :::
+
+::: lean exr:grco-lean-hilbert
+:::

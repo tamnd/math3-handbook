@@ -38,6 +38,9 @@ Let $f : X \to S$ be a quasi-separated morphism. Then $f$ is separated if and on
 Let $x \in X$, and let $z \in X \times_S X$ be a specialization of $z_0 = \Delta_X(x)$. By @prop:vlc-valuation with $K = \kappa(z_0)$ there are a valuation ring $R$ of $K$ and a morphism $h : \operatorname{Spec} R \to X \times_S X$. It maps the closed point to $z$, and $h \circ j$ is the canonical morphism $i_{z_0}$ of $z_0$. Let $c = p \circ h$ and $c' = q \circ h$, and let $b$ be the composite of $h$ with $X \times_S X \to S$. The point $z_0$ is the image of $x$, and $p \circ \Delta_X = \mathrm{id}_X$. So $\kappa(z_0) \to \kappa(x)$ is an isomorphism, and $i_{z_0}$ factors through $\Delta_X$. Therefore $c \circ j = c' \circ j$. Call this morphism $a$. Then $c$ and $c'$ are two lifts of the diagram $(a, b)$. By assumption $c = c'$, so $h = \Delta_X \circ c$. In particular $z = \Delta_X(x')$, where $x'$ is the image of the closed point under $c$.
 :::
 
+::: lean thm:vlc-separated
+:::
+
 We call this theorem the **valuative criterion of separatedness**. The first half of the proof does not use that $f$ is quasi-separated. In the second half the condition is needed only to make $\Delta_X$ quasi-compact. Every morphism from a locally Noetherian scheme is quasi-separated, so there you can forget the condition.
 
 ::: example ex:vlc-two-origins-again (The two origins again)

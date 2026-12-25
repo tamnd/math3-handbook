@@ -59,7 +59,7 @@ Let $c$ be a regular closed curve with an angle $u$.
 :::
 
 ::: example ex:hpri-turning (Turning numbers)
-For $k \neq 0$ the curve $e^{2\pi i k s}$ runs $k$ times around the circle, in the negative direction if $k < 0$. Its derivative is $2\pi i k \, e^{2\pi i k s}$, so its turning number is $k$. In particular, the circle and the circle with the opposite direction have the turning numbers $1$ and $-1$. By @prop:hpri-turning no regular homotopy in the plane turns the circle inside out.
+For $k \neq 0$ the curve $e^{2\pi i k s}$ runs $|k|$ times around the circle, in the negative direction if $k < 0$. Its derivative is $2\pi i k \, e^{2\pi i k s}$, so its turning number is $k$. In particular, the circle and the circle with the opposite direction have the turning numbers $1$ and $-1$. By @prop:hpri-turning no regular homotopy in the plane turns the circle inside out.
 
 The figure eight $c(s) = \bigl( \sin 2\pi s, \sin 4\pi s \bigr)$ has $c'(s) = 2\pi (\cos 2\pi s, 2\cos 4\pi s)$. If $\cos 2\pi s = 0$, then $\cos 4\pi s = -1$, so $c$ is regular. Further $c'(-s) = c'(s)$. So $u(-s) - u(s)$ is constant, and it is $0$ at $s = 0$. This gives $u(1/2) = u(-1/2)$, and the turning number is $0$. @fig:hpri-turning shows curves with four different turning numbers.
 :::

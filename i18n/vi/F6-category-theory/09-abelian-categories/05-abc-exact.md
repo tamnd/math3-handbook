@@ -1,7 +1,7 @@
 ---
 title: Dãy khớp và hàm tử khớp
 source: content/F6-category-theory/09-abelian-categories/05-abc-exact.md
-source_hash: "5eb916e2"
+source_hash: "2696d943"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Gói kiểm tra tính khớp của một dãy các ánh xạ giữa các nhóm a
 2. | đặt $I = \{f_k(x) : x \in A_k\}$ và $N = \{y \in A_{k + 1} : f_{k + 1}(y) = 0\}$
 3. | nếu $I \ne N$, trả về sai
 4. trả về đúng
+:::
+
+::: lean alg:abc-exact
 :::
 
 Bước 2 áp dụng $f_k$ cho $|A_k|$ phần tử của $A_k$ và $f_{k + 1}$ cho $|A_{k + 1}|$ phần tử của $A_{k + 1}$. Vậy chi phí là $O(|A_1| + \dots + |A_m|)$ lần tính giá trị của các ma trận. Một dãy khớp ngắn còn cần $f_1$ là đơn cấu và $f_m$ là toàn cấu, và các phương thức `IsMono` và `IsEpi` kiểm tra điều này. Đây là vòng lặp.

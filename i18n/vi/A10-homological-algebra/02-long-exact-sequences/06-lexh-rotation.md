@@ -1,7 +1,7 @@
 ---
 title: "Xoay tam giác"
 source: content/A10-homological-algebra/02-long-exact-sequences/06-lexh-rotation.md
-source_hash: "01671bdc"
+source_hash: "a7a5aacb"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ d(b', a, b) = (-db',\ -da,\ b' + fa + db) . $$
 Vậy $\rho d = -d\rho$, và $\rho$ là một cấu xạ đến $A[1]$. Với $\sigma$, ta tính $d\sigma(a) = (dfa,\ -da,\ -fa + fa) = (fda,\ -da,\ 0) = \sigma(-da)$, nên $\sigma$ là một cấu xạ từ $A[1]$. Ta có $\rho\sigma = 1$. Đặt $h(b', a, b) = (b, 0, 0)$. Khi đó
 $$ \begin{aligned} (dh + hd)(b', a, b) &= (-db,\ 0,\ b) + (b' + fa + db,\ 0,\ 0) \\ &= (b' + fa,\ 0,\ b) = (1 - \sigma\rho)(b', a, b) . \end{aligned} $$
 Cấu xạ $\operatorname{cone}(f) \to \operatorname{cone}(\iota)$ là $(a, b) \mapsto (0, a, b)$, và $\rho$ gửi phần tử này đến $a$. Cấu xạ $\operatorname{cone}(\iota) \to B[1]$ là $(b', a, b) \mapsto b'$, và nó gửi $\sigma(a)$ đến $-fa$.
+:::
+
+::: lean thm:lexh-rotation
 :::
 
 Dấu trừ là cần thiết: số hạng $b'$ trong vi phân phải triệt tiêu $fa$. @fig:lexh-rotation cho thấy ba lần xoay.
@@ -56,6 +59,9 @@ vì $d(u) = d_A u - (-1)^{n+1} u d_X$. Đây là @eq:lexh-cone. Bây giờ @prop
 Với dãy thứ hai, hợp thành với $\pi$ và $\iota$. Dãy các phức
 $$ 0 \to \operatorname{Hom}^\bullet(A[1], X) \to \operatorname{Hom}^\bullet(\operatorname{cone}(f), X) \to \operatorname{Hom}^\bullet(B, X) \to 0 $$
 khớp ở từng bậc, vì $\operatorname{cone}(f)^i = A^{i+1} \oplus B^i$. Dãy khớp dài của nó chứa cấu xạ nối $[B, X[n]] \to [A[1], X[n+1]] = [A, X[n]]$. Một đối chu trình $v\colon B \to X$ bậc $n$ nâng lên $(0, v)$, có vi phân với thành phần $-(-1)^n vf$ trên $A[1]$. Vậy cấu xạ này là $v \mapsto (-1)^{n+1} vf$.
+:::
+
+::: lean cor:lexh-hom-sequence
 :::
 
 Trường hợp $n = 0$ của @eq:lexh-hom-into có một ý nghĩa trực tiếp: một cấu xạ $v\colon B \to X$ mở rộng được lên $\operatorname{cone}(f)$ đúng khi $vf$ đồng luân với $0$. Các mở rộng là các cặp $(s, v)$ với $vf = ds + sd$.

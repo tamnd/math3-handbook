@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/02-interpolation-of-operators/exercises.md
-source_hash: "bc87c723"
+source_hash: "37c94628"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ $$ \int_Y |Tf| \, d\nu \le 2 \nu(Y) + 2 M_0 \int_X |f| \log^+ |f| \, d\mu + \fra
 
 ::: exercise exr:hip-lean {level=2 lean=true}
 Phát biểu và chứng minh trong Lean rằng $a^{1-\theta} b^\theta \le (1 - \theta) a + \theta b$ với các số thực $a, b \ge 0$ và $0 \le \theta \le 1$. Chương này dùng bất đẳng thức đó ở đâu?
+:::
+
+::: lean exr:hip-lean
 :::
 
 ## Cùng trao đổi

@@ -10,6 +10,9 @@ $$ \mu_G(Ag) = \Delta_G(g) \, \mu_G(A) $$ {#eq:lhaa-modular}
 for all Borel sets $A$. The group $G$ is a **unimodular group** if $\Delta_G = 1$, that is, if $\mu_G$ is also a right Haar measure.
 :::
 
+::: lean def:lhaa-modular
+:::
+
 For the indicator function of $A$ we have $1_A(xg^{-1}) = 1_{Ag}(x)$. So for each Borel function $f \ge 0$
 $$ \int_G f(xg) \, d\mu_G(x) = \Delta_G(g)^{-1} \int_G f(x) \, d\mu_G(x) . $$ {#eq:lhaa-right-translate}
 
@@ -66,6 +69,9 @@ A Lie group $G$ is unimodular in each of these cases:
 3\. Each $\operatorname{ad} X$ is a nilpotent map, so its trace is $0$. By @eq:gliea-ad-exp $\det\operatorname{Ad}(\exp X) = \det e^{\operatorname{ad} X} = e^{\operatorname{tr}\operatorname{ad} X} = 1$. The elements $\exp X$ generate the connected group $G$ (@lem:lgp-generated), and $\Delta_G$ is a homomorphism.
 
 4\. The number of elements of a set is invariant from both sides.
+:::
+
+::: lean prop:lhaa-unimodular
 :::
 
 In part 2 the determinant of $\operatorname{Ad}(g)$ can be $-1$, as for a reflection $g$ in $O(4)$. Case 3 is false without the word "connected". Let $G$ be the group of the maps $x \mapsto 2^kx + b$ with $k \in \mathbb{Z}$ and $b \in \mathbb{R}$. Its Lie algebra is $\mathbb{R}$, which is commutative. The map $\operatorname{Ad}(2^k, b)$ is the multiplication by $2^k$, so $\Delta_G(2^k, b) = 2^{-k}$.

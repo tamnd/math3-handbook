@@ -66,6 +66,9 @@ Input: a context $\Gamma$ and a term $M$ in the style of Church. Output: a deriv
 3. If $M = P Q$, find derivations of $\Gamma \vdash P : C$ and $\Gamma \vdash Q : A$. If $C$ is not an arrow type, or $C = A' \to B$ with $A' \ne A$, fail at ${\to}\mathrm{E}$. Otherwise put the two derivations above the rule ${\to}\mathrm{E}$, with the conclusion $\Gamma \vdash P Q : B$.
 :::
 
+::: lean alg:stlc-check
+:::
+
 The function `Check` of the package is this algorithm. It keeps the context as a list in which a later entry hides an earlier one with the same name, which has the effect of the renaming in step 2. So a printed context can repeat a name, and the later entry is the one that counts. Each error names the rule that fails and the types that do not fit.
 
 ```go file=examples/F7/stlc/check.go region=stlc-check

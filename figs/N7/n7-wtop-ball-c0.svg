@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="139.84pt" viewBox="0 0 377.99 139.84">
 <!-- figure n7-wtop-ball-c0 from figs/N7/n7-wtop-ball-c0.py, function ball_c0; fig:wtop-ball-c0 -->
-<metadata id="m3-figure">{"name": "n7-wtop-ball-c0", "source": "figs/N7/n7-wtop-ball-c0.py", "function": "ball_c0", "labels": ["fig:wtop-ball-c0"], "sha256": "c2d2c67901d8543d76eb9fae169d41e21cfadd578c39a437b86355c12d036f15", "alt": "Twelve dots for the coordinates of a point x of the unit ball of c_0, alternating in sign and shrinking towards 0, between dashed lines at heights 1 and -1. At the place 4 a vertical segment goes from 0.3 - 1/2 to 0.3 + 1/2 with hollow dots at its ends, the coordinates of x - e_4/2 and x + e_4/2."}</metadata>
+<metadata id="m3-figure">{"name": "n7-wtop-ball-c0", "source": "figs/N7/n7-wtop-ball-c0.py", "function": "ball_c0", "labels": ["fig:wtop-ball-c0"], "sha256": "aceba350a790537d73ba6912789f0cd71f154ba93ddb7867a21b31af3c2ad3b5", "alt": "Twelve dots for the coordinates of a point x of the unit ball of c_0, some positive and some negative, that come close to 0, between dashed lines at heights 1 and -1. At the place 4 a vertical segment goes from 0.3 - 1/2 to 0.3 + 1/2 with hollow dots at its ends, the coordinates of x - e_4/2 and x + e_4/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

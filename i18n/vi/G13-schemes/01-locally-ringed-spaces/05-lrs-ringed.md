@@ -1,7 +1,7 @@
 ---
 title: "Không gian vành"
 source: content/G13-schemes/01-locally-ringed-spaces/05-lrs-ringed.md
-source_hash: "ffc1ca91"
+source_hash: "69ffb2ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một **không gian vành** là một cặp $(X, \mathcal{O}_X)$ gồm một kh�
 
 Một *cấu xạ giữa các không gian vành* $(X, \mathcal{O}_X) \to (Y, \mathcal{O}_Y)$ là một cặp $(f, f^\flat)$ gồm một ánh xạ liên tục $f : X \to Y$ và một cấu xạ giữa các bó vành trên $Y$
 $$ f^\flat : \mathcal{O}_Y \to f_\ast\mathcal{O}_X . $$
+:::
+
+::: lean def:lrs-ringed
 :::
 
 Vậy với mỗi tập mở $V \subseteq Y$ có một đồng cấu vành $f^\flat_V : \mathcal{O}_Y(V) \to \mathcal{O}_X(f^{-1}(V))$, và các đồng cấu này giao hoán với các phép thu hẹp. Ta nghĩ về $f^\flat(h)$ như kéo lùi của $h$ dọc theo $f$. Khi các hàm là các ánh xạ, nó thường là $h \circ f$. Nói chung $f$ không xác định $f^\flat$.

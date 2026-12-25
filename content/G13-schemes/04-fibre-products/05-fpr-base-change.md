@@ -10,6 +10,9 @@ In the product $X \times_S Y$ the two factors have equal rights. Often we give t
 Let $X$ be an $S$-scheme and $S' \to S$ a morphism. The **base change of a scheme** $X$ to $S'$ is the $S'$-scheme $X_{S'} = X \times_S S'$, with the second projection as structure morphism. For $S' = \operatorname{Spec} A$ we write $X_A$. An $S$-morphism $u : X \to Y$ gives the $S'$-morphism $u_{S'} = u \times \mathrm{id}_{S'} : X_{S'} \to Y_{S'}$.
 :::
 
+::: lean def:fpr-base-change
+:::
+
 Let $T$ be an $S'$-scheme. An $S'$-morphism $T \to X_{S'}$ is a pair of an $S$-morphism $T \to X$ and the structure morphism $T \to S'$. So
 $$ \operatorname{Hom}_{S'}(T, X_{S'}) = \operatorname{Hom}_S(T, X) . $$ {#eq:fpr-base-change}
 The base change has the same points as $X$ with values in $S'$-schemes. For an $S$-scheme given by equations, $X_{S'}$ is given by the same equations. Indeed, for $X = \operatorname{Spec} R[x_1, \dots, x_n]/(F_1, \dots, F_r)$ and $R \to R'$ we have $X_{R'} = \operatorname{Spec} R'[x_1, \dots, x_n]/(F_1, \dots, F_r)$ by @thm:tnsm-right-exact.

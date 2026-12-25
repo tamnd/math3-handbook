@@ -79,6 +79,9 @@ In a preorder each endomorphism is an identity, so the equalizer step of @thm:af
 5. return $m$
 :::
 
+::: lean alg:aft-initial
+:::
+
 When $W$ is weakly initial and $m$ exists, each $x$ lies above some $w \in W$, and so above $m$. So step 4 never stops, but the program checks it. Step 2 takes $O(|P| \, |W|)$ comparisons, and the function `Meet` takes $O(|P| \, |W|)$ more. Here is the loop.
 
 ```go file=examples/F6/aft/aft.go region=initial

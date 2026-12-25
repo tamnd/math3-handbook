@@ -97,6 +97,9 @@ Compute $S_0, \dots, S_4$ for $p = 2$. Count the terms and find the largest abso
 In Lean with Mathlib, state that `WittVector p (ZMod p)` and `ℤ_[p]` are isomorphic rings, and prove it with `WittVector.equiv`. Then prove that this isomorphism takes `verschiebung x` to `p` times the image of `x`.
 :::
 
+::: lean exr:lwit-lean
+:::
+
 ## Talk about it
 
 - *Teach it.* Explain to a friend who knows the ordinary carry why the carry of $[a] + [b]$ is a polynomial. Use $\mathbb{Z}_5$ and @fig:lwit-carry.

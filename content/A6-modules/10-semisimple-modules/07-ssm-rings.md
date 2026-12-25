@@ -10,6 +10,9 @@ For some rings every module is semisimple. Over a field this is the statement th
 A ring $R$ is a **semisimple ring** when the left $R$-module ${}_R R$ is semisimple.
 :::
 
+::: lean def:ssm-semisimple-ring
+:::
+
 ::: theorem thm:ssm-ring-modules (Modules over a semisimple ring)
 For a ring $R$ the following are equivalent.
 
@@ -26,7 +29,10 @@ For a ring $R$ the following are equivalent.
 3 implies 1. Let $L$ be a left ideal. The module $R/L$ is projective, so the exact sequence $0 \to L \to R \to R/L \to 0$ splits (@thm:proj-equivalent). So $L$ has a complement in $R$, and $R$ is semisimple by @thm:ssm-equivalent.
 :::
 
-::: corollary cor:ssm-ring-finite (A semisimple ring is a finite sum)
+::: lean thm:ssm-ring-modules
+:::
+
+::: corollary cor:ssm-ring-finite (A semisimple ring is a finite sum) {lean="none: this library has not stated the finite direct sum and the finite number of simple modules yet"}
 Let $R$ be a semisimple ring. Then $R = L_1 \oplus \dots \oplus L_N$ for finitely many simple left ideals $L_a$. Each simple left $R$-module is isomorphic to some $L_a$, so $R$ has only finitely many simple modules up to isomorphism.
 :::
 
@@ -49,6 +55,9 @@ with $D_i = \operatorname{End}_R(S_i)$. Chapter 11 turns this into the Artin-Wed
 1. In the proof of @prop:ssm-matrix-simple, $M_n(D) = C_1 \oplus \dots \oplus C_n$ with each $C_j \cong D^n$ simple.
 
 2. Let $R = R_1 \times \dots \times R_r$, and let $e_i$ be the element with $1$ in place $i$ and $0$ elsewhere. Then $R = Re_1 \oplus \dots \oplus Re_r$ as a left module, and $Re_i = 0 \times \dots \times R_i \times \dots \times 0$. The ring $R$ acts on $Re_i$ through its factor $R_i$, so the $R$-submodules of $Re_i$ are the left ideals of $R_i$. So $Re_i$ is a sum of simple $R$-modules, since $R_i$ is semisimple, and so is $R$.
+:::
+
+::: lean prop:ssm-matrix-ring
 :::
 
 So each finite product $\prod M_{n_i}(D_i)$ is semisimple. Fields are semisimple, and so is $\mathbb{Q}[C_n]$ for every $n$, and $\mathbb{Z}/n$ for $n$ without square factor, as products of fields. By @thm:ssm-ring-modules each module over them is semisimple. The ring $\mathbb{Z}/4$ is not semisimple (@fig:ssm-simple), and neither is $\mathbb{F}_2[C_2]$ (@prop:ssm-f2-c2).

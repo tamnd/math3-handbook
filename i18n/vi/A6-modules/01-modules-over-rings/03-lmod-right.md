@@ -1,7 +1,7 @@
 ---
 title: Môđun phải và song môđun
 source: content/A6-modules/01-modules-over-rings/03-lmod-right.md
-source_hash: "ca546327"
+source_hash: "4f0630f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ Một ma trận $A$, hai tác động. Bên trái: $A$ tác động lên một c
 Cho $R$ là một vành. Một **môđun phải** trên $R$ là một nhóm abel $M$ với một phép nhân $M \times R \to M$, viết là $(m, r) \mapsto mr$, sao cho $(m + n)r = mr + nr$, $m(r + s) = mr + ms$, $m(rs) = (mr)s$ và $m1 = m$ với mọi $r, s \in R$ và $m, n \in M$. Ta viết $M_R$ cho một $R$-môđun phải.
 :::
 
+::: lean def:lmod-right-module
+:::
+
 Các hàng $k^n$ tạo thành một $M_n(k)$-môđun phải, và vành $R$ là một môđun phải trên chính nó với phép nhân bên phải; các môđun con của nó là các iđêan phải của nó. Trong vành ma trận, các iđêan phải được tạo từ các hàng theo cách mà các iđêan trái của @sec:lmod-left được tạo từ các cột. Tập các ma trận bằng không ngoài hàng $i$ là một iđêan phải của $M_n(k)$, và là một bản sao của các hàng $k^n$.
 
 Một môđun phải là một môđun trái trên một vành khác. Vấn đề duy nhất là thứ tự của phép nhân, và ta khắc phục nó bằng cách đảo ngược phép nhân của $R$.
 
 ::: definition def:lmod-opposite-ring (Vành đối)
 **Vành đối** $R^{\mathrm{op}}$ của một vành $R$ là nhóm abel $R$ với phép nhân $r * s = sr$.
+:::
+
+::: lean def:lmod-opposite-ring
 :::
 
 Phép nhân $*$ có tính kết hợp, phân phối đối với phép cộng, và nhận $1$ làm phần tử đơn vị, nên $R^{\mathrm{op}}$ là một vành. Nếu $R$ giao hoán, thì $R^{\mathrm{op}} = R$.
@@ -34,6 +40,9 @@ Cho $M$ là một $R$-môđun phải. Khi đó $M$ là một $R^{\mathrm{op}}$-m
 
 ::: proof
 Chỉ có tiên đề 3 cần kiểm tra: $(r * s) \cdot m = m(sr) = (ms)r = r \cdot (s \cdot m)$. Các tiên đề còn lại giống nhau ở cả hai dạng. Chiều ngược lại đi theo các bước trên theo thứ tự ngược lại.
+:::
+
+::: lean prop:lmod-right-is-left
 :::
 
 Vậy mỗi định lý về môđun trái có một định lý song sinh cho môđun phải, và ta chỉ chứng minh một trong hai. Với một số vành, vành đối không có gì mới.
@@ -56,6 +65,9 @@ Một nhóm thường mang một tác động trái của một vành và một 
 
 ::: definition def:lmod-bimodule (Song môđun)
 Cho $R$ và $S$ là các vành. Một **song môđun** trên $R$ và $S$, hay một $(R, S)$-song môđun, là một nhóm abel $M$ vừa là một $R$-môđun trái vừa là một $S$-môđun phải, với $(rm)s = r(ms)$ với mọi $r \in R$, $m \in M$ và $s \in S$. Ta viết ${}_R M_S$.
+:::
+
+::: lean def:lmod-bimodule
 :::
 
 ::: example ex:lmod-bimodules (Song môđun)

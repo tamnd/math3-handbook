@@ -1,7 +1,7 @@
 ---
 title: "Giảm phương sai"
 source: content/C4-optimization/11-stochastic-gradient/05-sgd-variance-reduction.md
-source_hash: "4c67cb82"
+source_hash: "83681436"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ v = \nabla f_i(x) - \nabla f_i(\tilde x) + \nabla f(\tilde x) . $$ {#eq:sgd-s
 Phương pháp SVRG chạy theo các epoch. Mỗi epoch tính $\nabla f(\tilde x)$, bắt đầu tại $x_0 = \tilde x$, thực hiện $m$ bước $x_{t+1} = x_t - \eta v_t$ với gradient @eq:sgd-svrg-gradient tại $x_t$ và một chỉ số đều mới $i_t$ ở mỗi bước, rồi đặt một điểm chụp mới.
 :::
 
-::: algorithm alg:sgd-svrg (SVRG)
+::: algorithm alg:sgd-svrg (SVRG) {lean="none: thủ tục rút các chỉ số ngẫu nhiên, nên kết quả của nó là ngẫu nhiên và không có giá trị chính xác để chứng minh"}
 Đầu vào: các số hạng $f_1, \dots, f_n$ cùng một quy tắc tính $\nabla f_i$, một điểm xuất phát $\tilde x_0$, một bước $\eta$, một số $m$ bước trong, và một số $S$ epoch.
 1. đặt $\tilde x = \tilde x_0$
 2. với $s = 1, \dots, S$:
@@ -44,7 +44,7 @@ for j := range x { // v = ∇f_i(x) − ∇f_i(x̃) + ∇f(x̃)
 
 Dòng 8 lấy điểm lặp trong cuối cùng làm điểm chụp mới, như thường làm trong thực hành. Chứng minh dưới đây dùng một biến thể: điểm chụp mới là $x_t$ với một chỉ số $t$ rút ngẫu nhiên đều từ $\{0, \dots, m - 1\}$.
 
-::: proposition prop:sgd-svrg-variance (Gradient SVRG)
+::: proposition prop:sgd-svrg-variance (Gradient SVRG) {lean="none: cận phương sai cần tính đồng bức của các hàm lồi trơn, mà Mathlib không có"}
 Cho mỗi $f_i$ lồi và L-trơn, và cho $x^*$ là một điểm cực tiểu của $f$. Gradient SVRG @eq:sgd-svrg-gradient với một chỉ số đều thỏa mãn $\mathbb{E}\, v = \nabla f(x)$ và
 $$ \mathbb{E} \lVert v \rVert^2 \le 4L \big( f(x) - f^* + f(\tilde x) - f^* \big) . $$ {#eq:sgd-svrg-variance}
 :::
@@ -61,7 +61,7 @@ Vậy trung bình bình phương của gradient SVRG triệt tiêu khi $x$ và $
 
 ## Tốc độ tuyến tính
 
-::: theorem thm:sgd-svrg-rate (Tốc độ tuyến tính của SVRG)
+::: theorem thm:sgd-svrg-rate (Tốc độ tuyến tính của SVRG) {lean="none: Mathlib không có tốc độ hội tụ cho các phương pháp giảm phương sai"}
 Cho mỗi $f_i$ lồi và L-trơn, và cho $f$ lồi mạnh với môđun $\mu$. Chạy SVRG với một bước $\eta < 1/(2L)$, $m$ bước trong, và điểm chụp mới được rút ngẫu nhiên đều từ các điểm lặp trong $x_0, \dots, x_{m-1}$. Nếu
 $$ \rho = \frac{1}{\mu \eta (1 - 2L\eta) m} + \frac{2L\eta}{1 - 2L\eta} < 1 , $$ {#eq:sgd-svrg-rho}
 thì các điểm chụp thỏa mãn $\mathbb{E} f(\tilde x_s) - f^* \le \rho^s \big( f(\tilde x_0) - f^* \big)$.
@@ -74,7 +74,7 @@ Kế hoạch chứng minh (chi tiết trong @exr:sgd-svrg-rate-proof):
 
 Lựa chọn $\eta = 1/(10L)$ và $m = 50L/\mu$ cho $\rho = \frac14 + \frac14 = \frac12$. Tỉ số $\kappa = L/\mu$ đóng vai trò của một số điều kiện, với hằng số $L$ của các số hạng.
 
-::: corollary cor:sgd-total-cost (Chi phí của SVRG)
+::: corollary cor:sgd-total-cost (Chi phí của SVRG) {lean="none: chứng minh cần tốc độ hội tụ của SVRG, mà Mathlib không có"}
 Dưới các điều kiện của @thm:sgd-svrg-rate, đặt $\kappa = L/\mu$, $\eta = 1/(10L)$ và $m \ge 50\kappa$. Khi đó $\mathbb{E} f(\tilde x_s) - f^* \le \varepsilon \big( f(\tilde x_0) - f^* \big)$ sau $s = \lceil \log_2(1/\varepsilon) \rceil$ epoch, với chi phí $(n + 2m) s$ gradient của các số hạng. Với $m = \lceil 50 \kappa \rceil$, chi phí này là $O\big( (n + \kappa) \log(1/\varepsilon) \big)$.
 :::
 

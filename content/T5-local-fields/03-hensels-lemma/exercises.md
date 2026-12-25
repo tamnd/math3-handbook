@@ -96,6 +96,9 @@ Use a prime for which the reduction has no multiple factor. How many factors do 
 In Lean with Mathlib, let `f : Polynomial ℤ_[p]` and `a : ℤ_[p]` with `‖f.eval a‖ < 1` and `‖f.derivative.eval a‖ = 1`. Prove that there is a `z : ℤ_[p]` with `f.eval z = 0` and `‖z - a‖ < 1`. Use `hensels_lemma`.
 :::
 
+::: lean exr:lhen-lean-simple-root
+:::
+
 ## Talk about it
 
 - Explain with one example why a solution modulo $8$ can be worth nothing, and what you check before you trust it.

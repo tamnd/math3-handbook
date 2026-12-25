@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/04-complete-dvrs/exercises.md
-source_hash: "27ce55ea"
+source_hash: "34674f24"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,6 +102,9 @@ Bạn cần những dữ liệu nào của $K$? Hãy kiểm tra các hàng của
 
 ::: exercise exr:lcdv-lean-dvr {level=2 lean=true}
 Trong Lean với Mathlib, hãy chứng minh rằng mỗi `x : ℤ_[p]` khác không có dạng `u * p ^ n` với một phần tử khả nghịch `u`, và suy ra rằng `ℤ_[p]` là một vành định giá rời rạc. Hãy dùng `PadicInt.unitCoeff_spec` và `IsDiscreteValuationRing.ofHasUnitMulPowIrreducibleFactorization`.
+:::
+
+::: lean exr:lcdv-lean-dvr
 :::
 
 ## Thảo luận

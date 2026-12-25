@@ -1,7 +1,7 @@
 ---
 title: Trường hợp giao hoán
 source: content/A6-modules/11-artin-wedderburn/07-artw-commutative.md
-source_hash: "d6621ac2"
+source_hash: "7cca6850"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Với một vành giao hoán, định lý Artin-Wedderburn nói ít hơn, và n�
 2. Một iđêan $I$ với $I^m = 0$ gồm các phần tử lũy linh, nên $I = 0$. Theo @thm:artw-no-nilpotent vành là nửa đơn, và phần 1 áp dụng được.
 
 3. Cho $f = c \, p_1 \cdots p_m$ với các $p_i$ phân biệt. Các iđêan $(p_i)$ đôi một nguyên tố cùng nhau, vì một nhân tử chung của $p_i$ và $p_j$ sẽ là một phần tử khả nghịch. Theo @thm:rcrt-crt, $k[x]/(f) \cong \prod k[x]/(p_i)$, một tích của các trường, và nó nửa đơn theo @prop:ssm-matrix-ring. Nếu $p^2$ chia hết $f$ với một $p$ nào đó có bậc ít nhất $1$, đặt $g = f/p$. Khi đó $g \notin (f)$ và $g^2 = f \cdot (f/p^2) \in (f)$. Vậy lớp của $g$ là một phần tử lũy linh khác không, và iđêan mà nó sinh ra là lũy linh. Theo điều ngược lại trong @thm:artw-no-nilpotent, $k[x]/(f)$ không nửa đơn.
+:::
+
+::: lean thm:artw-commutative
 :::
 
 Phần 3 cho các ví dụ nhanh. Trên $\mathbb{Q}$, $x^3 - x = x(x - 1)(x + 1)$, nên $\mathbb{Q}[x]/(x^3 - x) \cong \mathbb{Q}^3$. Trên $\mathbb{R}$, $x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$, nên $\mathbb{R}[x]/(x^4 - 1) \cong \mathbb{R} \times \mathbb{R} \times \mathbb{C}$, chính là $\mathbb{R}[C_4]$. Trên $\mathbb{F}_2$, $x^3 + 1 = (x + 1)(x^2 + x + 1)$, nên $\mathbb{F}_2[x]/(x^3 + 1) \cong \mathbb{F}_2 \times \mathbb{F}_4$. Vành $\mathbb{Z}/12$ là vành Artin, và nó không là tích của các trường, vì $6^2 = 36 \equiv 0$. Chứng minh như trong phần 3 cũng dùng được trên $\mathbb{Z}$: vì $2^2$ chia hết $12$, lớp của $12/2 = 6$ là một phần tử lũy linh khác không.

@@ -1,7 +1,7 @@
 ---
 title: "Một hàm lớn đến đâu?"
 source: content/N13-harmonic-analysis/01-maximal-function/03-hmx-weak-spaces.md
-source_hash: "ace0fb83"
+source_hash: "0e939a34"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bây giờ ta xem độ đo của tập mà trên đó $Mf$ lớn hơn một đ�
 ::: definition def:hmx-distribution (Hàm phân phối)
 Cho $\mu$ là một độ đo trên $X$, và cho $f$ là một hàm đo được trên $X$ với giá trị thực, vô hạn hoặc phức. **Hàm phân phối của một hàm đo được** $f$ là
 $$ d_f(\alpha) = \mu\{x \in X : |f(x)| > \alpha\} , \qquad \alpha > 0 . $$ {#eq:hmx-distribution}
+:::
+
+::: lean def:hmx-distribution
 :::
 
 Hàm $d_f$ có giá trị trong $[0, \infty]$. Nó giảm, và nó liên tục phải, vì các tập $\{|f| > \alpha + \frac1i\}$ tăng tới $\{|f| > \alpha\}$. Viết theo $d_f$, công thức @eq:hmx-layer-cake cho một độ đo σ-hữu hạn là
@@ -29,6 +32,9 @@ Theo [[markov-inequality-measure|bất đẳng thức Markov]], $d_f(\alpha) \le
 Cho $0 < p < \infty$. **Không gian $L^p$ yếu** $L^{p,\infty}(\mu)$ là tập các hàm đo được $f$, đồng nhất các hàm bằng nhau hầu khắp nơi, với
 $$ \lVert f \rVert_{p,\infty} = \sup_{\alpha > 0} \alpha \, d_f(\alpha)^{1/p} < \infty . $$ {#eq:hmx-weak-norm}
 Ta đặt $L^{\infty,\infty} = L^\infty$.
+:::
+
+::: lean def:hmx-weak-lp
 :::
 
 Vậy $\lVert f \rVert_{p,\infty} \le \lVert f \rVert_p$, và $L^p$ là một không gian con của $L^p$ yếu. Bất đẳng thức của Hardy và Littlewood nói rằng $\lVert Mf \rVert_{1,\infty} \le 3^n \lVert f \rVert_1$.

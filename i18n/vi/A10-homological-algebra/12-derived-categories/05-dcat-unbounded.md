@@ -1,7 +1,7 @@
 ---
 title: "Các phức không bị chặn"
 source: content/A10-homological-algebra/12-derived-categories/05-dcat-unbounded.md
-source_hash: "de5cf251"
+source_hash: "cb6186d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với các phức không bị chặn, các số hạng xạ ảnh là chưa đ�
 
 ::: definition def:dcat-k-injective (K-nội xạ và K-xạ ảnh)
 Một phức $I$ là một **phức K-nội xạ** nếu $\operatorname{Hom}^\bullet(N, I)$ là acyclic với mọi phức acyclic $N$. Một phức $P$ là một **phức K-xạ ảnh** nếu $\operatorname{Hom}^\bullet(P, N)$ là acyclic với mọi phức acyclic $N$.
+:::
+
+::: lean def:dcat-k-injective
 :::
 
 Theo @thm:chcx-hom-cohomology điều này nói rằng mọi cấu xạ $N \to I$, hoặc $P \to N$, đều đồng luân với $0$. Ta có hai họ ví dụ. Các phức vật nội xạ bị chặn dưới là K-nội xạ (@lem:resl-acyclic-maps), và các phức vật xạ ảnh bị chặn trên là K-xạ ảnh (@cor:resl-complex-projective).

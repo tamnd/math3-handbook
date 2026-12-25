@@ -88,3 +88,6 @@ example (m : ℕ) (t : ℝ) (ht : sin t ≠ 0) :
   sorry
 ```
 :::
+
+::: lean exr:sutw-lean
+:::

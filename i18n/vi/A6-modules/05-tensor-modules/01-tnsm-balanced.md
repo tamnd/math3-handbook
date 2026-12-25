@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ cân bằng
 source: content/A6-modules/05-tensor-modules/01-tnsm-balanced.md
-source_hash: "557f8db0"
+source_hash: "90f1a924"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Cho $R$ là một vành, $M$ là một $R$-môđun phải, $N$ là một $R$-mô
 1. $\beta(m + m', n) = \beta(m, n) + \beta(m', n)$;
 2. $\beta(m, n + n') = \beta(m, n) + \beta(m, n')$;
 3. $\beta(mr, n) = \beta(m, rn)$.
+:::
+
+::: lean def:tnsm-balanced-map
 :::
 
 Quy tắc 1 và 2 nói rằng $\beta$ cộng tính theo từng biến. Chúng cho $\beta(0, n) = \beta(m, 0) = 0$ và $\beta(km, n) = k\, \beta(m, n) = \beta(m, kn)$ với mỗi số nguyên $k$. Quy tắc 3 chuyển một vô hướng qua dấu phẩy.

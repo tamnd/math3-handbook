@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.29pt" height="162.65pt" viewBox="0 0 377.29 162.65">
 <!-- figure n1-p-series-map from figs/N1/n1-p-series-map.py, function p_series_map; fig:ser-p-series-map -->
-<metadata id="m3-figure">{"name": "n1-p-series-map", "source": "figs/N1/n1-p-series-map.py", "function": "p_series_map", "labels": ["fig:ser-p-series-map"], "sha256": "ac51dc4643511d905730355e82ce5ca2f1bfee1635390391eeeac433140611fb", "alt": "Partial sums of three p-series, and a line of p split at 1 into divergence and convergence."}</metadata>
+<metadata id="m3-figure">{"name": "n1-p-series-map", "source": "figs/N1/n1-p-series-map.py", "function": "p_series_map", "labels": ["fig:ser-p-series-map"], "sha256": "387e0b0d4ba9e74b234248247aa486f1f1d02a0db7a71262df24cbdddc7a2cc2", "alt": "On the left, the partial sums of three p-series: for p = 1/2 they climb fast, for p = 1 they climb slowly, and for p = 2 they level off below 2. On the right, a line of p is split at 1: up to 1 and at 1 the series diverges, to the right of 1 it converges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

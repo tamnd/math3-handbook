@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/01-locally-ringed-spaces/exercises.md
-source_hash: "8ba434e9"
+source_hash: "68362dce"
 translator: agent
 reviewed_by: ""
 ---
@@ -135,6 +135,9 @@ import Mathlib.RingTheory.LocalRing.RingHom.Basic
 example {K R : Type*} [Field K] [CommRing R] [IsLocalRing R] (f : K →+* R) : IsLocalHom f := by
   sorry
 ```
+:::
+
+::: lean exr:lrs-lean-field
 :::
 
 ## Cùng trao đổi

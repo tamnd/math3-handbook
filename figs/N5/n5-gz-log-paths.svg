@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="156.77pt" height="120.83pt" viewBox="0 0 156.77 120.83">
 <!-- figure n5-gz-log-paths from figs/N5/n5-gz-log-paths.py, function log_paths; fig:gz-log-paths -->
-<metadata id="m3-figure">{"name": "n5-gz-log-paths", "source": "figs/N5/n5-gz-log-paths.py", "function": "log_paths", "labels": ["fig:gz-log-paths"], "sha256": "44adffc83761adfcdad3e64359d55c8ce5fcf18c140909301e64151c02c886f5", "alt": "The unit circle split into two halves. The upper half runs from 1 to -1 and is labelled log(-1) = i pi; the lower half, dashed, runs from 1 to -1 and is labelled log(-1) = -i pi. The point 0 is a hollow dot."}</metadata>
+<metadata id="m3-figure">{"name": "n5-gz-log-paths", "source": "figs/N5/n5-gz-log-paths.py", "function": "log_paths", "labels": ["fig:gz-log-paths"], "sha256": "bbf1f602625fe2dc0edee17e00c07f1a07c267a8881adc38bde4ee3f59304da3", "alt": "The unit circle split into two halves. The upper half runs from 1 to -1 and is labelled i pi, a value of log(-1); the lower half, dashed, runs from 1 to -1 and is labelled -i pi, another value. The point 0 is a hollow dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

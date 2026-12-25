@@ -18,6 +18,9 @@ The number $x = 2\cos 20^\circ$ is a root of $x^3 - 3x - 1$, and this polynomial
 Put $\theta = 20^\circ$ in @eq:rcc-triple: $4c^3 - 3c = \cos 60^\circ = \frac12$. Multiply by 2 and write $x = 2c$; then $x^3 - 3x - 1 = 0$. A rational root of this monic polynomial is an integer dividing 1. But $1 - 3 - 1 = -3$ and $-1 + 3 - 1 = 1$, so there is none, and the cubic is irreducible by @thm:irrt-degree-three. Since $\mathbb{Q}(\cos 20^\circ) = \mathbb{Q}(x)$, both have degree 3.
 :::
 
+::: lean prop:rcc-cos20
+:::
+
 The three roots of $x^3 - 3x - 1$ are $2\cos 20^\circ$, $2\cos 140^\circ$ and $2\cos 260^\circ$, since each of these angles has triple $60^\circ$ up to a multiple of $360^\circ$. @fig:rcc-trisect shows the angle and the cubic.
 
 ::: figure fig:rcc-trisect {fig=a5-rcc-trisect width=0.95}

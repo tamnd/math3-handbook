@@ -32,6 +32,9 @@ $$ \theta_1 = \alpha_1\alpha_2 + \alpha_3\alpha_4, \qquad \theta_2 = \alpha_1\al
 The **resolvent cubic** of $f$ is $R = (x - \theta_1)(x - \theta_2)(x - \theta_3)$.
 :::
 
+::: lean def:cgal-resolvent-cubic
+:::
+
 A permutation of the roots permutes the three pairings, so it permutes the $\theta_i$. So the coefficients of $R$ are symmetric in the roots, and by @cor:splf-symmetric-roots they lie in $K$. Expanding them in the elementary symmetric polynomials gives
 $$ R = x^3 - bx^2 + (ac - 4d)x - (a^2d - 4bd + c^2) . $$
 For $x^4 + px^2 + qx + r$ this is $x^3 - px^2 - 4rx + 4pr - q^2$. @exr:kumm-lagrange-quartic of Chapter 8 met the same cubic, with the same roots, written there as $p - \theta_i$ for the $\theta_i$ of @thm:kumm-quartic.

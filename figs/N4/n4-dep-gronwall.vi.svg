@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.39pt" height="166.21pt" viewBox="0 0 181.39 166.21">
 <!-- figure n4-dep-gronwall from figs/N4/n4-dep-gronwall.py, function gronwall; fig:dep-gronwall -->
-<metadata id="m3-figure">{"name": "n4-dep-gronwall", "source": "figs/N4/n4-dep-gronwall.py", "function": "gronwall", "labels": ["fig:dep-gronwall"], "sha256": "53f82b9e125618c4dd809df606773ef757bcd0ee3293ec05f5ce4367a1960825", "alt": "Three increasing curves from the point (0, 1) to the time 2. The lowest, solid, rises in waves to about 3. Above it a dashed curve rises smoothly to about 4.4. The top curve is the exponential, which reaches about 7.4 at the time 2."}</metadata>
+<metadata id="m3-figure">{"name": "n4-dep-gronwall", "source": "figs/N4/n4-dep-gronwall.py", "function": "gronwall", "labels": ["fig:dep-gronwall"], "sha256": "89649c6fbdacdf7ecd57ae32083508dae1caffef82f2381e9bc1d550ffe9e0c2", "alt": "Three increasing curves from the point (0, 1) to the time 2. The lowest, solid, rises in waves to about 3. Above it a dashed curve rises smoothly to about 4.5. The top curve is the exponential, which reaches about 7.4 at the time 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

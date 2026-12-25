@@ -21,6 +21,9 @@ $$ fi = kv, \qquad rf = p, \qquad gk = j, \qquad qg = u[1]\,r , $$ {#eq:tria-oct
 such that the triangle $P \xrightarrow{f} R \xrightarrow{g} Q \xrightarrow{i[1]q} P[1]$ is distinguished.
 :::
 
+::: lean def:tria-triangulated
+:::
+
 TR4 is the **octahedral axiom**. @fig:tria-triangle shows a triangle that turns by TR2, and @fig:tria-fill shows TR3.
 
 ::: figure fig:tria-triangle {fig=a10-tria-triangle width=0.95}
@@ -47,6 +50,9 @@ Three nested subspaces of dimension $2$, $3$ and $5$. Each row marks one subquot
 In a distinguished triangle, $vu = 0$, $wv = 0$ and $u[1]w = 0$.
 :::
 
+::: lean prop:tria-composites
+:::
+
 The proof is @exr:tria-composites.
 
 ::: proposition prop:tria-long-exact (Long exact sequences)
@@ -64,6 +70,9 @@ Let $b\colon W \to Y$ satisfy $vb = 0$. By TR1 and TR2 the triangle $W \to 0 \to
 Let $b\colon Y \to W$ satisfy $bu = 0$. By TR1 and TR2 the triangle $0 \to W \xrightarrow{1} W \to 0$ is distinguished. TR3 with $X \to 0$ and $b$ gives a $c\colon Z \to W$ with $cv = b$.
 :::
 
+::: lean prop:tria-long-exact
+:::
+
 ::: proposition prop:tria-five (The third object)
 1. Let $(a, b, c)$ be a morphism of distinguished triangles. If $a$ and $b$ are isomorphisms, so is $c$.
 2. The third object of a distinguished triangle on $u$ is unique up to isomorphism.
@@ -76,9 +85,12 @@ Let $b\colon Y \to W$ satisfy $bu = 0$. By TR1 and TR2 the triangle $0 \to W \xr
 3. If $Z = 0$, then $\operatorname{Hom}(W, u)$ is bijective for each $W$ by @eq:tria-hom-out. If $u$ is an isomorphism, then $(1, u)$ extends to a morphism from the triangle of $1_X$ to $(u, v, w)$, and $0 \cong Z$ by part 1.
 :::
 
+::: lean prop:tria-five
+:::
+
 The isomorphism in part 2 is not unique, because $c$ in TR3 is not unique. @sec:tria-limits shows that this is a real loss.
 
-::: proposition prop:tria-mono-splits (Every mono splits)
+::: proposition prop:tria-mono-splits (Every mono splits) {lean="none: this library has not stated the retraction and the section yet"}
 For a distinguished triangle $(u, v, w)$ these are equivalent: $u$ is mono; $w = 0$; there is an $r\colon Y \to X$ with $ru = 1$; there is an $s\colon Z \to Y$ with $vs = 1$.
 :::
 

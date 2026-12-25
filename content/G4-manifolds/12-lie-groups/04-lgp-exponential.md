@@ -8,6 +8,9 @@ On $\mathrm{GL}_n(\mathbb{R})$ the left-invariant field of $A$ is $A^L(g) = gA$.
 A **one-parameter subgroup** of a Lie group $G$ is a smooth map $\gamma \colon \mathbb{R} \to G$ that is a homomorphism, $\gamma(s + t) = \gamma(s) \gamma(t)$.
 :::
 
+::: lean def:lgp-one-parameter-subgroup
+:::
+
 The name is traditional: the subgroup is the map, not its image. On $S^1$ the maps $t \mapsto e^{ict}$ are one-parameter subgroups, and on $T^2$ the maps $t \mapsto (e^{iat}, e^{ibt})$. For an irrational $b/a$ the image of the second is dense in $T^2$ (@prop:sie-dense-line).
 
 ::: theorem thm:lgp-exponential (One-parameter subgroups) {lean="none: the statement uses maximal integral curves, which this library has not defined yet"}

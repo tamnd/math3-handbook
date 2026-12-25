@@ -33,12 +33,13 @@ ALT = ("A picture in space. A shaded square through the origin is the plane H_1.
        "in the plane, at a right angle to e_2, is the line H_2 spanned by e_3, which is drawn as a third arrow.")
 
 
-@figure("n7-cst-steps", size=(2.8, 2.4), view=(200, 25), alt=ALT)
+@figure("n7-cst-steps", size=(2.8, 2.4), view=(0, 10), alt=ALT)
 def steps(c):
     c.polygon3(PLANE, fill="accent", k=0.88, opacity=0.6, edge="muted")
     o = np.zeros(3)
     c.segment3(-1.25 * E3, 1.25 * E3, color="muted", width=0.6, dash="dashed")
-    c.arrow3(o, 1.2 * E1, color="accent", width=1.1, label="e_1")
+    c.arrow3(o, 1.2 * E1, color="accent", width=1.1)
+    c.label(0.8 * E1, "e_1", pos="above left", color="accent")
     c.arrow3(o, E2, color="ink", width=0.9, label="e_2")
     c.arrow3(o, E3, color="ink", width=0.9, label="e_3")
     c.point(o, r=1.2)

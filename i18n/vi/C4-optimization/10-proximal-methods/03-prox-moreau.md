@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ không giãn và bao Moreau"
 source: content/C4-optimization/10-proximal-methods/03-prox-moreau.md
-source_hash: "bc364737"
+source_hash: "8e711374"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ $$ M_{\lambda f}(v) = \min_{x \in \mathbb{R}^n} \Big( f(x) + \frac{1}{2\lambda} 
 
 Cách chọn $x = v$ cho $M_{\lambda f}(v) \le f(v)$. Bao này hữu hạn khắp nơi, kể cả nơi $f = +\infty$. Với hàm chỉ thị của một tập lồi đóng $C$ nó bằng $\frac{1}{2\lambda} d(v, C)^2$, trong đó $d(v, C)$ là khoảng cách từ $v$ tới $C$.
 
-::: theorem thm:prox-moreau-smooth (Bao Moreau là trơn)
+::: theorem thm:prox-moreau-smooth (Bao Moreau là trơn) {lean="none: chứng minh tính khả vi cần một ước lượng hai phía dài mà Mathlib không có"}
 Cho $f$ chính thường, lồi và đóng, và cho $\lambda > 0$. Khi đó $M_{\lambda f}$ lồi và khả vi trên $\mathbb{R}^n$, với
 $$ \nabla M_{\lambda f}(v) = \frac{1}{\lambda} \big( v - \operatorname{prox}_{\lambda f}(v) \big) , $$ {#eq:prox-envelope-gradient}
 và gradient này là $\frac{1}{\lambda}$-Lipschitz, nên $M_{\lambda f}$ là $\frac{1}{\lambda}$-trơn. Các hàm $M_{\lambda f}$ và $f$ có cùng giá trị cực tiểu và cùng các điểm cực tiểu.
@@ -81,7 +81,7 @@ Giá trị tuyệt đối $\lvert v \rvert$ (nét liền) và các bao Moreau c�
 
 Các toán tử gần kề của $f$ và của hàm liên hợp $f^*$ của nó (@def:cvxf-conjugate) tách mỗi vectơ thành hai phần.
 
-::: proposition prop:prox-moreau-decomposition (Phân tích Moreau)
+::: proposition prop:prox-moreau-decomposition (Phân tích Moreau) {lean="none: chứng minh cần dưới vi phân của hàm liên hợp, mà Mathlib không có"}
 Cho $f$ chính thường, lồi và đóng. Khi đó với mọi $v \in \mathbb{R}^n$
 $$ v = \operatorname{prox}_f(v) + \operatorname{prox}_{f^*}(v) . $$ {#eq:prox-moreau-decomposition}
 :::

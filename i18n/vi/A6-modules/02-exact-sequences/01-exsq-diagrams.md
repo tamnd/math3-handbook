@@ -1,7 +1,7 @@
 ---
 title: Dãy khớp và biểu đồ
 source: content/A6-modules/02-exact-sequences/01-exsq-diagrams.md
-source_hash: "a8229cfd"
+source_hash: "d4190ed3"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Một biểu đồ các môđun có các môđun ở các đỉnh và các đồ
 
 ::: definition def:exsq-commutative-diagram (Biểu đồ giao hoán)
 Một biểu đồ gồm các môđun và các đồng cấu là một *biểu đồ giao hoán* khi hai đường đi bất kỳ có cùng điểm đầu và cùng điểm cuối đều cho cùng một ánh xạ hợp.
+:::
+
+::: lean def:exsq-commutative-diagram
 :::
 
 Với một hình vuông có $f: A \to B$, $g: C \to D$ ở cạnh trên và cạnh dưới, và $a: A \to C$, $b: B \to D$ ở hai cạnh bên, điều kiện là $bf = ga$. Một ánh xạ giữa các dãy khớp ngắn là một biểu đồ giao hoán

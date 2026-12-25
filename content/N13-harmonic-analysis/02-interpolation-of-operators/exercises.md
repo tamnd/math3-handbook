@@ -79,6 +79,9 @@ $$ \int_Y |Tf| \, d\nu \le 2 \nu(Y) + 2 M_0 \int_X |f| \log^+ |f| \, d\mu + \fra
 State and prove in Lean that $a^{1-\theta} b^\theta \le (1 - \theta) a + \theta b$ for real $a, b \ge 0$ and $0 \le \theta \le 1$. Where does this chapter use it?
 :::
 
+::: lean exr:hip-lean
+:::
+
 ## Talk about it
 
 - Teach a classmate why the type diagram has the coordinates $\frac1p$ and $\frac1q$.

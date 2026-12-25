@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.08pt" height="158.49pt" viewBox="0 0 333.08 158.49">
 <!-- figure n5-rmt-square-root from figs/N5/n5-rmt-square-root.py, function square_root; fig:rmt-square-root -->
-<metadata id="m3-figure">{"name": "n5-rmt-square-root", "source": "figs/N5/n5-rmt-square-root.py", "function": "square_root", "labels": ["fig:rmt-square-root"], "sha256": "038e4a99eb464e44c40f47ab72599577b2c888dd2aaec002ea7b433b06365337", "alt": "Two panels. On the left, a shaded ring around the origin with a gap on the negative real axis, so that it is shaped like the letter C, and the dot 1. On the right, a smaller curved region on the right of the origin, its mirror image on the left, lighter, and a dashed circle about -1 inside the mirror image."}</metadata>
+<metadata id="m3-figure">{"name": "n5-rmt-square-root", "source": "figs/N5/n5-rmt-square-root.py", "function": "square_root", "labels": ["fig:rmt-square-root"], "sha256": "e4e188a9080050fb043b1e85fdeac940e551fe8264e97ac1c1035d857537f876", "alt": "Two panels. On the left, a shaded ring around the origin with a gap on the negative real axis, so that it is shaped like a mirrored letter C, and the dot 1. On the right, a smaller curved region on the right of the origin, its mirror image on the left, lighter, and a dashed circle about -1 inside the mirror image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

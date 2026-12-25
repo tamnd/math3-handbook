@@ -54,9 +54,10 @@ C, R, DASH = ends(PHI + math.radians(64), PHI + math.radians(140))
 assert abs(abs(C) ** 2 - 1 - R * R) < 1e-12 and all(abs(z) <= 1 + 1e-12 for z in DASH)
 assert all((z * cmath.exp(-1j * PHI)).imag > 0.2 for z in DASH)
 
-ALT = ("Two panels. (a) The unit disc. Five solid curves pass through a point a on the right. One is a diameter, the others are "
-       "circular arcs that meet the unit circle at right angles. A dashed arc cuts off a part of the disc at the top. (b) The upper "
-       "half-plane over the real line, with half circles of several sizes standing on the line and two vertical half lines.")
+ALT = ("Two panels. (a) The unit disc. Five solid curves pass through a point a on the right. One is a diameter, the "
+       "others are circular arcs that meet the unit circle at right angles. A dashed arc cuts off a part of the disc "
+       "at the upper left. (b) The upper half-plane over the real line, with half circles of several sizes standing "
+       "on the line and two vertical half lines.")
 
 
 def xy(z):

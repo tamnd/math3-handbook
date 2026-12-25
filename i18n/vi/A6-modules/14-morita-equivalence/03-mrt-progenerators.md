@@ -1,7 +1,7 @@
 ---
 title: Môđun sinh xạ ảnh
 source: content/A6-modules/14-morita-equivalence/03-mrt-progenerators.md
-source_hash: "88b0171c"
+source_hash: "73c91208"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong @thm:mrt-matrix, môđun $S E_{11}$ của $S = M_n(R)$ đã làm nên mọ
 
 ::: definition def:mrt-generator (Môđun sinh)
 Một $R$-môđun trái $P$ là một **môđun sinh của phạm trù môđun**, ở đây là của $R\text{-Mod}$, khi $R$ đẳng cấu với một hạng tử trực tiếp của $P^n$ với một $n \geq 1$ nào đó. Khi đó ta gọi $P$ là một môđun sinh.
+:::
+
+::: lean def:mrt-generator
 :::
 
 ::: lemma lem:mrt-generator (Môđun sinh và thương) {lean="none: ba dạng của một môđun sinh cần các tổng trực tiếp của các bản sao của một môđun và một phép nâng phần tử đơn vị, một lập luận dài mà Lean chưa có"}
@@ -32,11 +35,14 @@ Mỗi môđun tự do khác không $R^m$ là một môđun sinh. Trên $\mathbb{
 Một **môđun sinh xạ ảnh** là một môđun sinh xạ ảnh hữu hạn sinh.
 :::
 
+::: lean def:mrt-progenerator
+:::
+
 ## Môđun sinh bởi một lũy đẳng
 
 Cho $e$ là một lũy đẳng của $R$. Iđêan trái $Re$ là một hạng tử của $R$, vì $R = Re \oplus R(1 - e)$, nên nó hữu hạn sinh và xạ ảnh. Iđêan hai phía $ReR$ là tập các tổng $\sum_i a_i e b_i$. Ta gọi $e$ là đầy đủ khi $ReR = R$.
 
-::: proposition prop:mrt-full-idempotent (Môđun $Re$)
+::: proposition prop:mrt-full-idempotent (Môđun $Re$) {lean="none: thư viện này mới chỉ phát biểu phần 1, về các ánh xạ đi ra từ môđun"}
 Cho $e$ là một lũy đẳng của một vành $R$ và $M$ là một $R$-môđun trái.
 
 1. Ánh xạ $f \mapsto f(e)$ là một đẳng cấu nhóm $\operatorname{Hom}_R(Re, M) \to eM$.

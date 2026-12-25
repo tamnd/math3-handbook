@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/A8-representations-of-finite-groups/01-representations-modules/02-rgal-examples.md
-source_hash: "fbf2c9ac"
+source_hash: "51dcc0a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ Mọi nhóm đều có **biểu diễn tầm thường**, trên $V = k$ với $\
 Cho $G$ tác động lên một tập hữu hạn $X$. **Biểu diễn hoán vị** của tác động là không gian $k^X$ với cơ sở $e_x$, $x \in X$, và $\rho(g)e_x = e_{gx}$.
 :::
 
+::: lean def:rgal-permutation
+:::
+
 Đây là một biểu diễn, vì $\rho(g)\rho(h)e_x = e_{g(hx)} = e_{(gh)x} = \rho(gh)e_x$. Mỗi $\rho(g)$ hoán vị cơ sở, nên ma trận của nó là một ma trận hoán vị. Hệ số đường chéo của nó tại $x$ bằng $1$ khi $gx = x$ và bằng $0$ trong trường hợp còn lại, nên $\operatorname{tr}\rho(g)$ là số điểm của $X$ mà $g$ giữ nguyên. Bậc là $|X|$. Nếu tác động là bắc cầu, thì $|X| = [G : G_x]$ với một điểm $x$ có nhóm con ổn định $G_x$, theo A3, @thm:act-orbit-stabilizer. Các đỉnh của tam giác cho các ma trận $P(g)$ của @sec:rgal-opening.
 
 ::: definition def:rgal-regular (Biểu diễn chính quy)
 **Biểu diễn chính quy** của một nhóm hữu hạn $G$ là biểu diễn hoán vị của tác động của $G$ lên chính nó bằng phép nhân bên trái. Không gian của nó là $k[G]$, với cơ sở $G$, và $\rho_{\mathrm{reg}}(g)$ là phép nhân với $g$ từ bên trái.
+:::
+
+::: lean def:rgal-regular
 :::
 
 Bậc là $|G|$. Vì $gx = x$ kéo theo $g = 1$, vết của $\rho_{\mathrm{reg}}(g)$ bằng $|G|$ tại $g = 1$ và bằng $0$ tại mọi phần tử khác. Với tư cách một không gian vectơ, $k[G]$ là đại số nhóm của A6, @def:lmod-group-algebra. @fig:rgal-regular cho thấy sáu ma trận của $S_3$.

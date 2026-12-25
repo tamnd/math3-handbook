@@ -1,7 +1,7 @@
 ---
 title: Nhóm Galois
 source: content/A5-galois-theory/07-cyclotomic/04-cycl-galois.md
-source_hash: "00a26c50"
+source_hash: "3574069a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $G = \operatorname{Gal}(\mathbb{Q}(\zeta)/\mathbb{Q})$. Mở rộng là Galo
 Cho $\sigma \in G$. Khi đó $\sigma(\zeta)$ là một nghiệm của $\Phi_n$, đa thức tối tiểu của $\zeta$, nên $\sigma(\zeta) = \zeta^a$ với $\gcd(a, n) = 1$. Vì $\zeta$ có cấp $n$, lớp $a \bmod n$ được xác định bởi $\sigma$. Gọi lớp đó là $\omega(\sigma)$. Ta được một ánh xạ $\omega : G \to (\mathbb{Z}/n\mathbb{Z})^\times$.
 
 Đó là một đồng cấu. Nếu $\sigma(\zeta) = \zeta^a$ và $\tau(\zeta) = \zeta^b$, thì $\sigma\tau(\zeta) = \sigma(\zeta^b) = \sigma(\zeta)^b = \zeta^{ab}$. Nó đơn ánh, vì $\sigma$ được xác định bởi $\sigma(\zeta)$. Cả hai nhóm có $\varphi(n)$ phần tử, nên $\omega$ là một đẳng cấu. Nghịch đảo của nó đưa $a$ tới $\sigma_a$.
+:::
+
+::: lean thm:cycl-galois-group
 :::
 
 Nhóm $(\mathbb{Z}/n\mathbb{Z})^\times$ là nhóm $U(n)$ của A3. Cấu trúc của nó đã biết từ A3 (@prop:fab-units-structure, @cor:fab-units-cyclic). Nó cyclic khi $n$ là $1, 2, 4, p^k$ hoặc $2p^k$ với $p$ là một số nguyên tố lẻ, và với các $n$ khác nó là một tích các nhóm cyclic. Phép liên hợp phức là tự đẳng cấu $\sigma_{-1}$, vì $\bar\zeta = \zeta^{-1}$.

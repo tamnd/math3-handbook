@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-tihi-speedup.py in Vietnamese.
+'six steps': 'sáu bước'
+'in the state: position 4': 'trong trạng thái: vị trí 4'
+alt:
+  d14-tihi-speedup: "Ở trên là một hàng gồm mười tám ô nhỏ với các chữ số 0 và 1. Hai đường đậm hơn chia hàng này thành ba khối, mỗi khối sáu ô, và khối giữa được tô màu. Một tam giác nhỏ đánh dấu đầu đọc ở phía trên ô thứ tư của khối giữa, và một mũi tên hai đầu ở phía trên tam giác đi sáu ô sang trái và sáu ô sang phải. Ở dưới là một hàng gồm ba ô rộng, mỗi ô nằm dưới một khối. Mỗi ô chứa sáu chữ số của khối tương ứng, viết thành một từ. Đầu đọc của máy thứ hai ở phía dưới ô giữa, bên cạnh có số 4. Các dấu chấm ở hai đầu của hai hàng cho biết các băng còn kéo dài tiếp."

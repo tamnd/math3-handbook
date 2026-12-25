@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.74pt" height="192.41pt" viewBox="0 0 365.74 192.41">
 <!-- figure g8-rgeo-exp from figs/G8/g8-rgeo-exp.py, function picture; fig:rgeo-exp -->
-<metadata id="m3-figure">{"name": "g8-rgeo-exp", "source": "figs/G8/g8-rgeo-exp.py", "function": "picture", "labels": ["fig:rgeo-exp"], "sha256": "9a5ba0a85ea5510d6dde5100439614df5e2098b970d65b851d8687840383cd71", "alt": "On the left a disc with 24 straight rays and four circles. On the right the images of the rays and circles seen from above. Away from the bump they look like the left picture. The rays that pass over the sides of the bump bend towards each other and cross behind it."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rgeo-exp", "source": "figs/G8/g8-rgeo-exp.py", "function": "picture", "labels": ["fig:rgeo-exp"], "sha256": "83bba92db539a7f1ec02f38e5b6b766e4cdebb6b44e6950cf791421abc42676d", "alt": "On the left a disc with 24 straight rays and four circles. On the right the images of the rays and circles seen from above. A dashed circle on the right side marks the bump. Away from the bump they look like the left picture. The rays that pass over the sides of the bump bend towards each other and cross behind it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

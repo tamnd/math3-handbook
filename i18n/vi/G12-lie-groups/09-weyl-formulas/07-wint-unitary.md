@@ -1,7 +1,7 @@
 ---
 title: "Nhóm unita"
 source: content/G12-lie-groups/09-weyl-formulas/07-wint-unitary.md
-source_hash: "8c84b023"
+source_hash: "b0368f2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Ta lại thu hẹp lên $U(n - 2)$ và cứ thế cho đến $U(1)$, nơi mọi 
 
 ::: definition def:wint-gelfand-tsetlin (Mẫu)
 Một **mẫu Gelfand-Tsetlin** có hàng trên cùng $\lambda = (\lambda_1, \dots, \lambda_n)$ là một tam giác các số nguyên có các hàng với độ dài $n, n - 1, \dots, 1$ và có $\lambda$ là hàng thứ nhất, trong đó hai hàng kề nhau bất kỳ thỏa mãn @eq:wint-interlace.
+:::
+
+::: lean def:wint-gelfand-tsetlin
 :::
 
 Vậy số chiều của $V(\lambda)$ là số các mẫu có hàng trên cùng $\lambda$. Theo @eq:wint-branch-weight, mẫu có các hàng $r_n = \lambda, r_{n-1}, \dots, r_1$ ứng với một vectơ có trọng $\mu$ với

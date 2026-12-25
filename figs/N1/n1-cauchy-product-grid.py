@@ -12,7 +12,7 @@ diag = {n: [(i, n - i) for i in range(n + 1)] for n in range(N + 1)}
 assert all(len(diag[n]) == n + 1 for n in diag) and sum(len(d) for d in diag.values()) == (N + 1) * (N + 2) // 2
 
 
-@figure("n1-cauchy-product-grid", size=(HALF, 2.4), alt="A square grid of dots with the anti-diagonals drawn through them and labelled c_0 to c_4.")
+@figure("n1-cauchy-product-grid", size=(HALF, 2.4), alt="A square grid of dots, five by five. The columns have the labels a_0 to a_4 from left to right, the rows b_0 to b_4 from bottom to top. The falling anti-diagonals are drawn through the dots and labelled c_1 to c_4, and c_0 is the single dot at the lower left corner. The dots beyond the last diagonal are grey.")
 def cauchy_grid(c):
     for n in range(N + 1):
         c.segment((n, 0), (0, n), color="accent", width=style.VECTOR)

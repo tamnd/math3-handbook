@@ -1,7 +1,7 @@
 ---
 title: "Thứ tự trội"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/03-symr-dominance.md
-source_hash: "1021a369"
+source_hash: "71c2d4da"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\xi^\lambda$ có thể có những thành phần nào? Câu trả lời dùng m
 Cho $\lambda$ và $\mu$ là các phân hoạch của $n$. Khi đó $\mu$ trội hơn $\lambda$, viết là $\mu \trianglerighteq \lambda$, nếu
 $$ \mu_1 + \dots + \mu_i \ge \lambda_1 + \dots + \lambda_i \qquad \text{for all } i \ge 1 . $$
 Quan hệ này là **thứ tự trội**. Ta viết $\mu \triangleright \lambda$ khi $\mu \trianglerighteq \lambda$ và $\mu \ne \lambda$.
+:::
+
+::: lean def:symr-dominance
 :::
 
 Quan hệ này có tính phản xạ và bắc cầu. Nó phản đối xứng, vì các tổng riêng xác định các phần. Vậy nó là một thứ tự bộ phận. Phân hoạch $(n)$ trội hơn mọi phân hoạch khác, và mọi phân hoạch khác trội hơn $(1^n)$. Với $n \le 5$ hai phân hoạch bất kỳ đều so sánh được, nhưng với $n = 6$ các tổng riêng của $(4, 1, 1)$ là $4, 5, 6$ và các tổng riêng của $(3, 3)$ là $3, 6, 6$. Không phân hoạch nào trội hơn phân hoạch kia. Điều tương tự đúng với $(4, 1^{n - 4})$ và $(3, 3, 1^{n - 6})$, nên thứ tự này không toàn phần với $n \ge 6$. @fig:symr-dominance vẽ thứ tự này trên $11$ phân hoạch của $6$.

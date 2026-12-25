@@ -60,6 +60,9 @@ example (i : ZMod (2 * 2)) :
 ```
 :::
 
+::: lean exr:fsi-lean-quaternion
+:::
+
 ::: exercise exr:fsi-indicator-trace {level=3}
 Show that $T \mapsto A^{\mathsf T} T A$ has the trace $\operatorname{tr}(A)^2$ on all $n \times n$ matrices and $\frac{1}{2}(\operatorname{tr}(A)^2 + \operatorname{tr}(A^2))$ on the symmetric ones. Average over $A = \rho(g)$ to prove @thm:fsi-indicator again.
 :::

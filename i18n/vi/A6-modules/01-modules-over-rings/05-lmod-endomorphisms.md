@@ -1,7 +1,7 @@
 ---
 title: Vành tự đồng cấu
 source: content/A6-modules/01-modules-over-rings/05-lmod-endomorphisms.md
-source_hash: "5397cebf"
+source_hash: "0a426ee5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,14 @@ Các đồng cấu từ một môđun vào chính nó có thể cộng và hợp
 Cho $M$ là một $R$-môđun trái. **Vành tự đồng cấu** $\operatorname{End}_R(M)$ là tập $\operatorname{Hom}_R(M, M)$ với phép cộng $(\varphi + \psi)(m) = \varphi(m) + \psi(m)$ và phép nhân $\varphi\psi = \varphi \circ \psi$.
 :::
 
+::: lean def:lmod-endomorphism-ring
+:::
+
 Hợp thành của hai đồng cấu là một đồng cấu, và phép hợp thành có tính kết hợp và phân phối đối với phép cộng, nên $\operatorname{End}_R(M)$ là một vành với phần tử đơn vị $\mathrm{id}_M$. Môđun $M$ là một môđun trái trên $\operatorname{End}_R(M)$ với $\varphi \cdot m = \varphi(m)$, và điều kiện $\varphi(rm) = r\varphi(m)$ nói rằng hai tác động giao hoán với nhau.
 
 Với $R = k$ và $M = k^n$, vành $\operatorname{End}_k(k^n)$ là $M_n(k)$. Với $R = k[x]$ và $M$ là môđun của một ma trận $A$, một tự đồng cấu là một ma trận $X$ với $XA = AX$, nên $\operatorname{End}_{k[x]}(M)$ là tâm hóa tử của $A$. Trong @sec:lmod-concrete ta đã đếm số chiều của nó với các $A$ nhỏ; @alg:lmod-commutant tìm một cơ sở của tâm hóa tử của một danh sách ma trận bất kỳ.
 
-::: algorithm alg:lmod-commutant (Tâm hóa tử của một danh sách ma trận)
+::: algorithm alg:lmod-commutant (Tâm hóa tử của một danh sách ma trận) {lean="none: thư viện này có hệ tuyến tính, nhưng không có phép khử hàng và cơ sở"}
 Đầu vào: các ma trận $A_1, \dots, A_s$ cỡ $n \times n$ trên một trường $k$. Đầu ra: một cơ sở của $\{X : XA_i = A_iX \text{ với mọi } i\}$.
 
 1. Viết $X$ với $n^2$ phần tử chưa biết. Mỗi phương trình $XA_i - A_iX = 0$ cho $n^2$ phương trình tuyến tính theo các ẩn.
@@ -61,6 +64,9 @@ $\operatorname{End}_R(R)$ là gì, với môđun trái ${}_R R$? Một đồng c
 Đoạn văn ở trên cho thấy ánh xạ này là toàn ánh, và nó là đơn ánh vì $\rho_a(1) = a$. Nó cộng tính, và $\rho_{a * b} = \rho_{ba} = \rho_a\rho_b$, nên nó là một đồng cấu vành từ $R^{\mathrm{op}}$.
 :::
 
+::: lean thm:lmod-end-of-r
+:::
+
 ::: figure fig:lmod-endomorphism {fig=a6-lmod-endomorphism width=0.9}
 Các tự đồng cấu của ${}_R R$ với $R = \mathbb{Z}/6$, vẽ trên chiếc đồng hồ 6 điểm. Bên trái: tác động trái của $r = 5$, đổi chỗ $1$ với $5$ và đổi chỗ $2$ với $4$. Bên phải: một tự đồng cấu được xác định bởi ảnh $a$ của $1$, và nó là phép nhân bên phải với $a$; các mũi tên chỉ $\rho_2$. Làm $\rho_a$ rồi làm $\rho_b$ là phép nhân bên phải với $ab$, đọc từ bên phải, tức là tích $b * a$ của vành đối.
 :::
@@ -73,6 +79,9 @@ Với $n \geq 1$, $\operatorname{End}_R(R^n) \cong M_n(R^{\mathrm{op}})$.
 
 ::: proof
 Cho $e_1, \dots, e_n$ là cơ sở chính tắc, và viết các phần tử của $R^n$ thành hàng $(r_1, \dots, r_n) = \sum r_i e_i$. Một tự đồng cấu $\varphi$ được xác định bởi các hàng $\varphi(e_i) = \sum_j a_{ij} e_j$, vì $\varphi(\sum r_i e_i) = \sum_i r_i\varphi(e_i)$. Vậy $\varphi$ là $r \mapsto rA$, hàng $r$ nhân với ma trận $A = (a_{ij})$, và mọi $A \in M_n(R)$ cho một tự đồng cấu theo cách này. Nếu $\varphi$ là $r \mapsto rA$ và $\psi$ là $r \mapsto rB$, thì $\varphi\psi$ là $r \mapsto rBA$. Vậy $\operatorname{End}_R(R^n)$ là $M_n(R)$ với tích bị đảo ngược, tức là $M_n(R)^{\mathrm{op}}$. Cuối cùng, phép chuyển vị là một đẳng cấu $M_n(R)^{\mathrm{op}} \to M_n(R^{\mathrm{op}})$: phần tử $(i, j)$ của $(BA)^{\mathsf{T}}$ là $\sum_k b_{jk}a_{ki} = \sum_k a_{ki} * b_{jk}$, và đó là phần tử $(i, j)$ của tích của $A^{\mathsf{T}}$ và $B^{\mathsf{T}}$ trong $M_n(R^{\mathrm{op}})$.
+:::
+
+::: lean thm:lmod-end-free
 :::
 
 Với $n = 1$ đây là @thm:lmod-end-of-r. Với $R = k$ là một trường, đây là đẳng cấu quen thuộc $\operatorname{End}_k(k^n) \cong M_n(k)$.
@@ -93,6 +102,9 @@ Cho $M$ là một $R$-môđun trái.
 1. Các tập $eM$ và $(1 - e)M$ là ảnh của các đồng cấu $e$ và $1 - e$, nên chúng là các môđun con. Mỗi $m$ bằng $em + (1 - e)m$, nên $M = eM + (1 - e)M$. Nếu $m = ex = (1 - e)y$, thì $m = ex = e^2 x = e(1 - e)y = (e - e^2)y = 0$. Vậy tổng này là trực tiếp. Cuối cùng, $e(1 - e) = 0$ cho $(1 - e)M \subseteq \ker e$, và $m \in \ker e$ cho $m = (1 - e)m$.
 2. Phép chiếu $e(n + k) = n$ là một đồng cấu, và $e^2 = e$ vì $e(n) = n$ với $n \in N$. Ảnh của nó là $N$ và hạt nhân của nó là $K$.
 3. Xuất phát từ $e$, phần 1 cho cặp $(eM, \ker e)$, và phép chiếu lên $eM$ dọc theo $\ker e$ lại là $e$. Xuất phát từ $(N, K)$, phần 2 cho $e$ với $eM = N$ và $\ker e = K$.
+:::
+
+::: lean thm:lmod-summands-idempotents
 :::
 
 ::: figure fig:lmod-idempotent-summand {fig=a6-lmod-idempotent-summand width=0.85}

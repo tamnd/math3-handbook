@@ -54,7 +54,7 @@ Two marginals of the Gaussian family with the covariance $\min(s, t)$ agree. (a)
 
 To sample $\mathcal{N}(0, K_J)$, factor $K_J = L L^{\mathsf T}$ with a lower triangular $L$, and take $LZ$ for independent standard normal $Z_i$. This is part 1 of @prop:lind-gaussian-linear.
 
-::: algorithm alg:kext-gaussian-sample (Sampling a Gaussian family at finitely many times)
+::: algorithm alg:kext-gaussian-sample (Sampling a Gaussian family at finitely many times) {lean="none: this library has not stated the Cholesky factor and its correctness yet"}
 ```go file=examples/P4/projective/projective.go region=gaussian
 // CovMatrix returns the matrix K with K[i][j] = k(t[i], t[j]).
 func CovMatrix(t []float64, k func(s, u float64) float64) [][]float64 {
@@ -110,9 +110,6 @@ func GaussianSample(rng *rand.Rand, L [][]float64) []float64 {
 }
 
 ```
-:::
-
-::: lean alg:kext-gaussian-sample
 :::
 
 For $\min(s, t)$ at the times $1, 2, 3$ the factor $L$ has the rows $(1)$, $(1, 1)$ and $(1, 1, 1)$. So $LZ = (Z_1, Z_1 + Z_2, Z_1 + Z_2 + Z_3)$ is the Gaussian walk of the opening.

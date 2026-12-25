@@ -64,6 +64,9 @@ example : Transcendental ℤ (liouvilleNumber 10) := by
 ```
 :::
 
+::: lean exr:aclo-lean
+:::
+
 ::: exercise exr:aclo-countable-construction {level=3}
 Let $K$ be a countable field. List the monic polynomials of degree at least 1 over $K$ as $f_1, f_2, \dots$. Let $E_0 = K$, and let $E_n$ be a splitting field of $f_n$ over $E_{n-1}$. Show that the union of the $E_n$ is an algebraic closure of $K$. This proves @thm:aclo-existence for countable fields without Zorn's lemma. (A polynomial over the union has its coefficients in some $E_n$. Show that each of its roots is algebraic over $K$, and that the minimal polynomial over $K$ of such a root is some $f_N$.)
 :::

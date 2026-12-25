@@ -79,6 +79,9 @@ By part 2 of the theorem all maximal tori of $G$ have the same dimension.
 Let $G$ be a compact connected Lie group. The **rank of a compact Lie group** $G$ is the dimension of its maximal tori.
 :::
 
+::: lean def:mtor-rank
+:::
+
 By @ex:mtor-classical-tori the groups $U(n)$, $SO(2n)$, $SO(2n + 1)$ and $Sp(n)$ have the rank $n$, and $SU(n)$ has the rank $n - 1$. A product $T_1 \times T_2$ of maximal tori is a maximal torus of $G_1 \times G_2$, so ranks add up.
 
 ::: pitfall pit:mtor-hypotheses (Both hypotheses are needed)

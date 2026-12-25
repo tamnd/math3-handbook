@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.15pt" height="162.28pt" viewBox="0 0 164.15 162.28">
 <!-- figure n1-cauchy-product-grid from figs/N1/n1-cauchy-product-grid.py, function cauchy_grid; fig:ser-cauchy-grid -->
-<metadata id="m3-figure">{"name": "n1-cauchy-product-grid", "source": "figs/N1/n1-cauchy-product-grid.py", "function": "cauchy_grid", "labels": ["fig:ser-cauchy-grid"], "sha256": "cec43f40c48b3c58248d186803f7938b19d949c4aea12a82fe0aae375106931c", "alt": "A square grid of dots with the anti-diagonals drawn through them and labelled c_0 to c_4."}</metadata>
+<metadata id="m3-figure">{"name": "n1-cauchy-product-grid", "source": "figs/N1/n1-cauchy-product-grid.py", "function": "cauchy_grid", "labels": ["fig:ser-cauchy-grid"], "sha256": "0fea5253ad30ea32afc433367acf334aefb352c9ea8a12456cedd45ee329de79", "alt": "A square grid of dots, five by five. The columns have the labels a_0 to a_4 from left to right, the rows b_0 to b_4 from bottom to top. The falling anti-diagonals are drawn through the dots and labelled c_1 to c_4, and c_0 is the single dot at the lower left corner. The dots beyond the last diagonal are grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

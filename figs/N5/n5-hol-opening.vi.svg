@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.54pt" height="154.69pt" viewBox="0 0 330.54 154.69">
 <!-- figure n5-hol-opening from figs/N5/n5-hol-opening.py, function opening; fig:hol-opening -->
-<metadata id="m3-figure">{"name": "n5-hol-opening", "source": "figs/N5/n5-hol-opening.py", "function": "opening", "labels": ["fig:hol-opening"], "sha256": "cfc760fb27c3feeb3f0eed9aa3e16c6edff0e064e0b4356e5b101fae7cd0a092", "alt": "Two panels. Left: a square grid of seven vertical and seven horizontal lines in the first quadrant, with the point 1 + i marked. Right: the image grid, two families of parabolas that open left and right and fill the upper half plane, with the point 2i marked where two of them cross at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "n5-hol-opening", "source": "figs/N5/n5-hol-opening.py", "function": "opening", "labels": ["fig:hol-opening"], "sha256": "4c7c53519e9214d0586488621349b0b80c93794c4dce5121524295e7910af134", "alt": "Two panels. Left: a square grid of seven vertical and seven horizontal lines in the first quadrant, with the point 1 + i marked. Right: the image grid, two families of parabolas that open left and right and cover a pointed region of the upper half plane, with the point 2i marked where two of them cross at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

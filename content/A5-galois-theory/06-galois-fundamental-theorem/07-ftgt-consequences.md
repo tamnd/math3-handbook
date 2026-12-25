@@ -27,6 +27,9 @@ By the first Sylow theorem (A3, @thm:syl-first), $G$ has a subgroup $P$ of order
 Now let $H = \operatorname{Gal}(L/\mathbb{C})$, a subgroup of $G$ of order $2^{k-1}$, since $[\mathbb{C} : \mathbb{R}] = 2$. Suppose $k \geq 2$. By @prop:jh-p-group-series, $H$ has a subgroup $H_1$ of index 2. Its fixed field $L^{H_1}$ has degree $[H : H_1] = 2$ over $\mathbb{C}$, which is impossible. So $k = 1$ and $L = \mathbb{C}$. Since $E \subseteq L$, $E = \mathbb{C}$.
 :::
 
+::: lean thm:ftgt-fta
+:::
+
 @fig:ftgt-fta draws the two halves of the proof. Analysis appears only in the two facts. Sylow's theorem pushes the odd part of the degree down to $\mathbb{R}$, where it must vanish, and the 2-group that is left would need a quadratic extension of $\mathbb{C}$.
 
 ::: figure fig:ftgt-fta {fig=a5-ftgt-fta width=0.7}

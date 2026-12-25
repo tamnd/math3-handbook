@@ -8,6 +8,9 @@ The group $SO(3)$ moves the points of $S^2$, and it can move each point to each 
 A **smooth action** of a Lie group $G$ on a manifold $M$ is a smooth map $G \times M \to M$, $(g, x) \mapsto g \cdot x$, with $e \cdot x = x$ and $g \cdot (h \cdot x) = (gh) \cdot x$ for all $g, h \in G$ and $x \in M$.
 :::
 
+::: lean def:lgp-smooth-action
+:::
+
 The orbit $G \cdot x$ and the stabilizer $G_x$ are those of the underlying group action (@def:act-stabilizer), and the action is transitive if there is one orbit. For each $g$ the map $\theta_g(x) = g \cdot x$ is a diffeomorphism with the inverse $\theta_{g^{-1}}$. Some examples:
 
 1. $\mathrm{GL}_n(\mathbb{R})$ acts on $\mathbb{R}^n$ by $A \cdot x = Ax$, with the two orbits $\{0\}$ and $\mathbb{R}^n \setminus \{0\}$. Its subgroup $SO(n)$ acts on each sphere $\lVert x \rVert = r$.
@@ -34,6 +37,9 @@ The pattern holds for every transitive action.
 
 ::: definition def:lgp-homogeneous-space (Smooth homogeneous space)
 A **smooth homogeneous space** of a Lie group $G$ is a manifold $M$ with a transitive smooth action of $G$. It is a homogeneous space in the sense of @def:erl-homogeneous-space with smoothness added.
+:::
+
+::: lean def:lgp-homogeneous-space
 :::
 
 ::: theorem thm:lgp-homogeneous (Homogeneous spaces are quotients) {lean="none: the proof needs the closed subgroup theorem, which Mathlib does not have"}

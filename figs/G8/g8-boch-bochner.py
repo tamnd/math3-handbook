@@ -13,8 +13,9 @@ LIST = [("S^3", 3, 0, "> 0"), (r"\mathbb{R}P^2", 2, 0, "> 0"), (r"S^1 \times S^2
         ("K", 2, 1, "= 0"), ("HW", 3, 0, "= 0"), (r"\Sigma_2", 2, 4, "< 0"), ("N", 3, 2, r"\pm")]
 for name, n, b1, sign in LIST[:6]:
     assert b1 <= n and (b1 == n) == (name == "T^2")
-ALT = ("Eight columns with a dot for the first Betti number. The first six have a bar that ends at the dimension, and the dot is on the "
-       "top of the bar only for the torus. The dot of the surface of genus 2 is at 4, without a bar.")
+ALT = ("Eight columns with a dot for the first Betti number. The first six have a bar that ends at the dimension, "
+       "and the dot is on the top of the bar only for the torus. The last two have no bar: the dot of the surface of "
+       "genus 2 is at 4, and the dot of N is at 2.")
 
 
 @figure("g8-boch-bochner", size=(FULL, 2.4), alt=ALT)

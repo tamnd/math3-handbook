@@ -56,7 +56,7 @@ The ball $\lVert p \rVert \le \Delta_k$ is the trust region. It is compact, so @
 
 The cheapest useful step minimizes the model along $-g$ in the ball. From now on $g = \nabla f(x_k) \ne 0$, $B = B_k$, $\Delta = \Delta_k$ and $m(p) = g^{\mathsf T} p + \frac12 p^{\mathsf T} B p$, without the constant $f(x_k)$.
 
-::: proposition prop:qnwt-cauchy-point (The Cauchy point)
+::: proposition prop:qnwt-cauchy-point (The Cauchy point) {lean="none: Mathlib has no trust region results, and the case analysis of the one dimensional model is long"}
 Let $B$ be symmetric, $g \ne 0$ and $\Delta > 0$. Put $\tau = 1$ if $g^{\mathsf T} B g \le 0$, and $\tau = \min \big( \lVert g \rVert^3 / (\Delta \, g^{\mathsf T} B g), 1 \big)$ otherwise. Then the Cauchy point $p^C = -\tau (\Delta / \lVert g \rVert) \, g$ minimizes $m$ over the segment $\{ -s g / \lVert g \rVert : 0 \le s \le \Delta \}$, and
 $$ m(0) - m(p^C) \ge \frac12 \lVert g \rVert \min \Big( \Delta, \frac{\lVert g \rVert}{\lVert B \rVert} \Big) , $$ {#eq:qnwt-cauchy-decrease}
 where the minimum is $\Delta$ if $B = 0$.
@@ -112,7 +112,7 @@ The dogleg for $g = (-1.5, -2)$, $B = \operatorname{diag}(1, 4)$ and $\Delta = 1
 
 ## The algorithm
 
-::: algorithm alg:qnwt-trust-region (Dogleg trust region method)
+::: algorithm alg:qnwt-trust-region (Dogleg trust region method) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ with its gradient and Hessian, a start $x_0$, radii $0 < \Delta_0 \le \Delta_{\max}$, $\eta \in [0, \frac14)$ and a tolerance $\varepsilon$.
 1. set $x = x_0$ and $\Delta = \Delta_0$
 2. while $\lVert \nabla f(x) \rVert \ge \varepsilon$:

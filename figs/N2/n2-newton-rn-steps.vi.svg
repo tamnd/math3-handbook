@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.15pt" height="183.71pt" viewBox="0 0 347.15 183.71">
 <!-- figure n2-newton-rn-steps from figs/N2/n2-newton-rn-steps.py, function newton_rn_steps; fig:inv-newton-rn-steps -->
-<metadata id="m3-figure">{"name": "n2-newton-rn-steps", "source": "figs/N2/n2-newton-rn-steps.py", "function": "newton_rn_steps", "labels": ["fig:inv-newton-rn-steps"], "sha256": "6b76ed80669ff6526df6aeab60a94556ce7a9f3214fbbed71ca4b34e60df85e7", "alt": "Left: a circle of radius 2 and the two branches of the hyperbola xy = 1, meeting in four points. Two broken lines of Newton steps start at (1, 0) and at (0.2, 1.2) and end after a few steps at two of the meeting points. Right: a plot of the logarithm of the error against the step number; the points fall faster and faster, from about 0.5 to about 1e-12 in four steps."}</metadata>
+<metadata id="m3-figure">{"name": "n2-newton-rn-steps", "source": "figs/N2/n2-newton-rn-steps.py", "function": "newton_rn_steps", "labels": ["fig:inv-newton-rn-steps"], "sha256": "001019ccf2e4de7662bf75834f53b57ac72e49b1a3e9e890b2ce2011511e727e", "alt": "Left: a part of the circle of radius 2 and one branch of the hyperbola xy = 1, meeting in two points. Two broken lines of Newton steps start at (1, 0) and at (0.2, 1.2) and end after a few steps at the two meeting points. Right: a plot of the logarithm of the error against the step number; the points fall faster and faster, from about 0.5 to about 1e-12 in four steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

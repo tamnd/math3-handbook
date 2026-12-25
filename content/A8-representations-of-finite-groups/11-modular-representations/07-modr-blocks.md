@@ -12,6 +12,9 @@ A central idempotent $f \ne 0$ is primitive if it is not the sum of two nonzero 
 The **block of a group algebra** $k[G]$ for $f_i$ is the two-sided ideal $B_i = k[G]f_i$. Then $k[G] = B_1 \times \dots \times B_s$ as rings.
 :::
 
+::: lean def:modr-block
+:::
+
 A module $M$ is $f_1M \oplus \dots \oplus f_sM$, so an indecomposable module lies in one block: one $f_i$ acts on it as $1$, and the others as $0$. Then $f_i$ acts as $1$ on all its composition factors. So each $P_j$ and its factors lie in one block, and $C$ is block diagonal.
 
 The blocks also split $\operatorname{Irr}(G)$. Let $\rho$ have its matrices in $\mathrm{GL}_d(R)$. A class sum $z_K$ acts as the scalar $\omega_\chi(z_K)$ (@def:chor-central-character), and $\rho(z_K)$ has entries in $R$, so $\omega_\chi(z_K) \in R$. The reduction of $z_K$ is the class sum in $k[G]$, which acts on $k^d$ as $\theta(\omega_\chi(z_K))$. The class sums span $Z(k[G])$, by the proof of @prop:chor-class-sums. So the center acts on $k^d$ by scalars, and exactly one $f_i$ acts as $1$. So all the composition factors of $\bar\chi$ lie in one block, which is the block of $\chi$.

@@ -1,7 +1,7 @@
 ---
 title: Chỉ số de Bruijn
 source: content/F7-type-theory/01-untyped-lambda/04-ulc-de-bruijn.md
-source_hash: "38c6974b"
+source_hash: "0f19c458"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ Dưới $\lambda$ ngưỡng tăng thêm $1$, vì các chỉ số nhỏ hơn nó 
 2. dịch chuyển: duyệt cây của $M$; tại một chỉ số $i \ge c$ viết $i + d$; dưới một $\lambda$ đi tiếp với $c + 1$
 3. thế: duyệt cây của $M$; tại chỉ số $j$ viết $N$; dưới một $\lambda$ đi tiếp với $j + 1$ và $\mathrm{shift}^1_0(N)$
 4. β: với $(\lambda.M) N$, trả về $\mathrm{shift}^{-1}_0(M[0 := \mathrm{shift}^1_0(N)])$
+:::
+
+::: lean alg:ulc-subst
 :::
 
 ```go file=examples/F7/ulc/subst.go region=shift

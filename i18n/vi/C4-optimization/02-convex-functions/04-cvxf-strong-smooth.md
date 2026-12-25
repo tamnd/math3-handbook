@@ -1,7 +1,7 @@
 ---
 title: "Tính lồi mạnh và tính L-trơn"
 source: content/C4-optimization/02-convex-functions/04-cvxf-strong-smooth.md
-source_hash: "6ac24374"
+source_hash: "ce1e6679"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Một hàm lồi mạnh có đúng một điểm cực tiểu. Theo @eq:cvxf-str
 
 Với bất đẳng thức ma trận, $A \preceq B$ nghĩa là $B - A$ nửa xác định dương.
 
-::: proposition prop:cvxf-hessian-bounds (Tính lồi mạnh và tính trơn qua ma trận Hesse)
+::: proposition prop:cvxf-hessian-bounds (Tính lồi mạnh và tính trơn qua ma trận Hesse) {lean="none: Mathlib không có phép thử ma trận Hesse cho tính lồi với nhiều biến"}
 Cho $f$ thuộc lớp $C^2$, và cho $0 < \mu \le L$.
 
 1. Hàm $f$ lồi mạnh với môđun $\mu$ khi và chỉ khi $\mu I \preceq \nabla^2 f(x)$ với mọi $x$.
@@ -86,7 +86,7 @@ Bình phương tối thiểu là ví dụ xuyên suốt của các chương sau.
 
 Với một hàm lồi và L-trơn, gradient có một tính chất mạnh hơn tính đơn điệu. Chương 6 dùng nó để chứng minh tốc độ của phương pháp hạ gradient mà không cần tính lồi mạnh.
 
-::: proposition prop:cvxf-cocoercive (Tính đồng bức của gradient)
+::: proposition prop:cvxf-cocoercive (Tính đồng bức của gradient) {lean="none: chứng minh cần một chuỗi cận cho các hàm lồi trơn mà Mathlib không có"}
 Cho $f$ lồi và L-trơn. Khi đó với mọi $x, y$
 $$ \langle \nabla f(x) - \nabla f(y), x - y \rangle \ge \frac1L \lVert \nabla f(x) - \nabla f(y) \rVert^2 . $$ {#eq:cvxf-cocoercive}
 :::

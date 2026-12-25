@@ -10,6 +10,9 @@ A ring $R$ is a left module over itself, and its submodules are the left ideals.
 A ring $R$ is *left Noetherian* (*left Artinian*) when $R$, as a left module over itself, is Noetherian (Artinian). It is *right Noetherian* (*right Artinian*) when $R$, as a right module over itself, is Noetherian (Artinian).
 :::
 
+::: lean def:flen-left-artinian
+:::
+
 A right $R$-module is a left module over the opposite ring $R^{\mathrm{op}}$ (@prop:lmod-right-is-left). So @sec:flen-chains applies to right modules too, and $R$ is right Artinian exactly when $R^{\mathrm{op}}$ is left Artinian. For a commutative ring, left and right ideals are the ideals, and both conditions are the conditions of A4. In general the two sides can differ.
 
 ## A ring that is Noetherian on one side only

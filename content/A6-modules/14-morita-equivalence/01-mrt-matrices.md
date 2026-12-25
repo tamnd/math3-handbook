@@ -42,6 +42,9 @@ where $Ax$ is the product in the $S$-module $(E_{11}N)^n$. So $\varphi_N$ is $S$
 The map $f^n$ commutes with matrices since $f$ is $R$-linear, and $g$ commutes with each matrix, so it maps $E_{11}N$ into $E_{11}N'$ and $g\varphi_N = \varphi_{N'}g^n$.
 :::
 
+::: lean thm:mrt-matrix
+:::
+
 By part 3, $M$ is simple exactly when $M^n$ is simple, and part 4 of @thm:mrt-keeps shows the same for projective modules. The function `Glue` of `examples/A6/morita` computes $\varphi_N$ for modules given by matrices (@alg:mrt-columns).
 
 ::: example ex:mrt-lattices (Two lattices of submodules)

@@ -1,7 +1,7 @@
 ---
 title: Bổ đề con rắn
 source: content/A6-modules/02-exact-sequences/03-exsq-snake.md
-source_hash: "79c29659"
+source_hash: "3e1bd946"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \begin{array}{ccccccccc} & & A & \xrightarrow{f} & B & \xrightarrow{g} & C & 
 là một biểu đồ giao hoán các $R$-môđun trái với các hàng khớp. Khi đó tồn tại một đồng cấu $\delta: \ker c \to \operatorname{coker} a$ sao cho
 $$ \ker a \xrightarrow{\ f\ } \ker b \xrightarrow{\ g\ } \ker c \xrightarrow{\ \delta\ } \operatorname{coker} a \xrightarrow{\ \bar f'\ } \operatorname{coker} b \xrightarrow{\ \bar g'\ } \operatorname{coker} c $$ {#eq:exsq-snake}
 là khớp. Nếu $f$ là đơn ánh thì $\ker a \to \ker b$ cũng vậy. Nếu $g'$ là toàn ánh thì $\operatorname{coker} b \to \operatorname{coker} c$ cũng vậy.
+:::
+
+::: lean thm:exsq-snake
 :::
 
 Với các hàng khớp ngắn, cả hai điều kiện thêm đều thỏa, và @eq:exsq-snake trở thành một dãy khớp sáu số hạng với $0$ ở mỗi đầu. @fig:exsq-opening vẽ dãy này như một con rắn bò dọc theo các hạt nhân, vòng xuống qua biểu đồ, rồi bò dọc theo các đối hạt nhân.
@@ -68,6 +71,9 @@ Với các nhóm abel hữu hạn, mỗi bước có thể làm bằng cách tì
 2. Liệt kê các hạt nhân của $a$, $b$, $c$ bằng cách thử từng phần tử, và liệt kê các đối hạt nhân bằng phần tử nhỏ nhất của mỗi lớp kề của ảnh.
 3. Với mỗi $z \in \ker c$, tìm trong $B$ một $y$ với $g(y) = z$, và tìm trong $A'$ một $x$ với $f'(x) = b(y)$. Đặt $\delta(z)$ là phần tử nhỏ nhất của $x + \operatorname{im} a$.
 4. Kiểm tra tính khớp tại mỗi số hạng trong sáu số hạng.
+:::
+
+::: lean alg:exsq-snake
 :::
 
 Vòng lặp của bước 3 trong `examples/A6/exact`:

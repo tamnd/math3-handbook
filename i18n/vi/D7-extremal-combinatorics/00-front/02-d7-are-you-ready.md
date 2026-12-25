@@ -1,14 +1,14 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/D7-extremal-combinatorics/00-front/02-d7-are-you-ready.md
-source_hash: "b0886a0d"
+source_hash: "09f7314e"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách này dùng từ D4 Phương pháp xác suất và từ các cuốn sách trước nó. Bài có 15 câu hỏi. Hãy làm với bút chì và không dùng máy tính. Phần lớn mọi người cần khoảng 60 phút. Đáp án nằm ở cuối cuốn sách, trong @sec:d7-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Câu 1, 2 và 6 cần cho Chương 1, Câu 3 cho Chương 2, và Câu 4 và 9 cho Chương 3. Câu 5 cần cho Chương 4, Câu 13 cho Chương 6, và Câu 11 và 15 cho Chương 7. Câu 7, 12 và 14 cần cho Chương 8, Câu 10 cho Chương 11, và Câu 8 cho Chương 12.
+Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Câu 1, 2 và 6 cần cho Chương 1, Câu 3 cho Chương 2, và Câu 4 và 9 cho Chương 3. Câu 5 cần cho Chương 4, Câu 10 cho Chương 5, Câu 13 cho Chương 6, và Câu 11 và 15 cho Chương 7. Câu 7, 12 và 14 cần cho Chương 8, và Câu 8 cho Chương 12.
 
 ## Đồ thị
 

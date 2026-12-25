@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.64pt" height="194.27pt" viewBox="0 0 377.64 194.27">
 <!-- figure n1-exp-partial-sums from figs/N1/n1-exp-partial-sums.py, function exp_partial; fig:elem-exp-partial-sums -->
-<metadata id="m3-figure">{"name": "n1-exp-partial-sums", "source": "figs/N1/n1-exp-partial-sums.py", "function": "exp_partial", "labels": ["fig:elem-exp-partial-sums"], "sha256": "07664dc8b8cb4f91202d215e1e40ab1f12c7af361e0d232a54813165e30e2d48", "alt": "The graph of exp x on [-4, 3] and five polynomials. The line 1 + x touches exp at 0; the polynomials of degree 2, 3 and 6 follow exp over longer and longer stretches, and the one of degree 6 is close to exp on most of the window but turns away from it near x = -4."}</metadata>
+<metadata id="m3-figure">{"name": "n1-exp-partial-sums", "source": "figs/N1/n1-exp-partial-sums.py", "function": "exp_partial", "labels": ["fig:elem-exp-partial-sums"], "sha256": "738946a086ec5a961457b86c9becbae3ba38edcb14d0f9bc3833fbdfc7ecc8b1", "alt": "The graph of exp x on [-4, 3] and four polynomials. The line 1 + x touches exp at 0; the polynomials of degree 2, 3 and 6 follow exp over longer and longer stretches, and the one of degree 6 is close to exp on most of the window but turns away from it near x = -4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

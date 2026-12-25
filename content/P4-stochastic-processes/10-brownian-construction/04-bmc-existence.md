@@ -41,7 +41,7 @@ The dyadic Hölder quotient $K_n(\gamma)$ of one simulated path with $2^{20}$ st
 
 This is the second construction of Brownian motion, after Lévy's. Lévy's is a sum of explicit functions with independent normal coefficients, and a program can follow it: each level fills in the midpoints of the last.
 
-::: algorithm alg:bmc-levy (Lévy's midpoints)
+::: algorithm alg:bmc-levy (Lévy's midpoints) {lean="none: this library has only the covariances of one step, not the joint law"}
 Given the values at the two ends of an interval of length $h$, the midpoint value is their mean plus an independent $N(0, h/4)$ variable. After $n$ levels the path is known at the times $k 2^{-n}$, with the exact joint law.
 
 ```go file=examples/P4/brownian/brownian.go region=levy
@@ -61,9 +61,6 @@ func LevyPath(rng *rand.Rand, n int) []float64 {
     return b
 }
 ```
-:::
-
-::: lean alg:bmc-levy
 :::
 
 The construction of this section gives no such recipe. In return it needs only the laws and a moment bound, so it works for every process of Section 10.8. The two processes have the same law on the space of continuous functions, since a law there is fixed by its finite-dimensional laws. This law is Wiener measure (@def:brown-wiener-measure).

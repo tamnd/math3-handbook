@@ -1,7 +1,7 @@
 ---
 title: Định lý nhúng Whitney
 source: content/G4-manifolds/04-partitions-whitney/05-pou-whitney.md
-source_hash: "b32959d1"
+source_hash: "15cdab96"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $F$ là đơn ánh. Cho $F(p) = F(q)$, và lấy $i$ với $p \in V_i$. Khi đó
 $F$ là một phép dìm. Cho $p \in V_i$. Gần $p$ hàm $\rho_i$ bằng $1$, nên các thành phần $\rho_i \varphi_i$ của $F$ trùng với $\varphi_i$ gần $p$. Vi phân $d(\varphi_i)_p$ là một đẳng cấu, nên $dF_p$ là đơn ánh.
 
 Cuối cùng, $M$ compact và $\mathbb{R}^N$ Hausdorff, nên theo @thm:tcpt-homeomorphism đơn ánh liên tục $F$ là một đồng phôi lên ảnh của nó. Vậy $F$ là một phép nhúng trơn.
+:::
+
+::: lean prop:pou-compact-embedding
 :::
 
 Đây là chứng minh của @thm:ury-manifold-embedding trong G1, với các hàm bướu trơn. Cận $N = k(n + 1)$ phụ thuộc vào số bản đồ. Với $S^2$ và hai bản đồ chiếu nổi của nó, cận này cho $N = 6$, trong khi $S^2$ nằm trong $\mathbb{R}^3$.

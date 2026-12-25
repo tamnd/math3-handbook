@@ -1,7 +1,7 @@
 ---
 title: Kéo lùi
 source: content/G4-manifolds/08-forms-on-manifolds/03-dfm-pullback.md
-source_hash: "e4372a2e"
+source_hash: "fbb3c5b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Một $1$-dạng trên $S^1$ và kéo lùi của nó lên $\mathbb{R}$. (a) Thu 
 Cho $F \colon M \to N$ là một ánh xạ trơn và $\omega \in \Omega^k(N)$. **Kéo lùi của một dạng** $\omega$ bởi $F$ là $k$-dạng $F^*\omega$ trên $M$ với
 $$ (F^*\omega)_p(v_1, \dots, v_k) = \omega_{F(p)}\big( dF_p(v_1), \dots, dF_p(v_k) \big) , \qquad v_1, \dots, v_k \in T_pM . $$ {#eq:dfm-pullback}
 Với một hàm, $F^* f = f \circ F$.
+:::
+
+::: lean def:dfm-pullback
 :::
 
 Đây là phép kéo lùi các trường tensor @eq:tlie-pullback-tensor, áp dụng cho một trường tensor thay phiên. Đổi chỗ $v_i$ và $v_j$ thì đổi chỗ $dF_p(v_i)$ và $dF_p(v_j)$, nên $F^*\omega$ thay phiên. Chương 7 đã chỉ ra rằng nó trơn. Ánh xạ $F$ không cần là một vi phôi, cũng không cần đi giữa hai đa tạp cùng số chiều: các dạng kéo lùi được qua mọi ánh xạ trơn. Các trường vectơ thì không.

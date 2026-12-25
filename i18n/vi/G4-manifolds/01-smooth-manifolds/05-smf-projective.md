@@ -1,7 +1,7 @@
 ---
 title: Không gian xạ ảnh và đa tạp Grassmann
 source: content/G4-manifolds/01-smooth-manifolds/05-smf-projective.md
-source_hash: "868864ab"
+source_hash: "1c177779"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mỗi điểm của mặt phẳng xạ ảnh của @sec:smf-four-examples là m�
 
 ::: definition def:smf-real-projective-space (Không gian xạ ảnh thực)
 **Không gian xạ ảnh thực** $\mathbb{R}P^n$ là tập các đường thẳng qua $0$ trong $\mathbb{R}^{n+1}$. Ta viết $[\mathbf{x}] = [x^1 : \dots : x^{n+1}]$ cho đường thẳng qua $\mathbf{x} \ne \mathbf{0}$, nên $[\mathbf{x}] = [\lambda\mathbf{x}]$ với mỗi $\lambda \ne 0$. Tôpô của nó là tôpô của không gian quỹ đạo $S^n/\{ \pm 1 \}$ trong G1, qua song ánh $\{ \pm \mathbf{x} \} \mapsto [\mathbf{x}]$ với $\mathbf{x} \in S^n$.
+:::
+
+::: lean def:smf-real-projective-space
 :::
 
 Các số $x^1, \dots, x^{n+1}$ là các tọa độ thuần nhất của điểm $[\mathbf{x}]$. Chúng không phải là tọa độ theo nghĩa của một bản đồ, vì mọi bội khác không của chúng đều chỉ cùng một điểm. Các bản đồ có được bằng cách chia cho một trong các tọa độ đó. Với $i = 1, \dots, n + 1$, cho
@@ -52,6 +55,9 @@ Một đường thẳng qua $0$ là một không gian con có số chiều $1$. 
 
 ::: definition def:smf-grassmannian (Đa tạp Grassmann)
 Cho $0 < k < n$. **Đa tạp Grassmann** $\mathrm{Gr}(k, \mathbb{R}^n)$ là tập các không gian con tuyến tính $k$ chiều của $\mathbb{R}^n$.
+:::
+
+::: lean def:smf-grassmannian
 :::
 
 Vậy $\mathrm{Gr}(1, \mathbb{R}^{n+1})$ là tập $\mathbb{R}P^n$. Để tìm các bản đồ, ta cố định một phân tích $\mathbb{R}^n = P \oplus Q$ với $\dim P = k$ và $\dim Q = n - k$. Cho $U_Q$ là tập các không gian con $k$ chiều $S$ với $S \cap Q = \{ \mathbf{0} \}$. Mỗi $S$ như vậy là đồ thị của đúng một ánh xạ tuyến tính $A \colon P \to Q$:

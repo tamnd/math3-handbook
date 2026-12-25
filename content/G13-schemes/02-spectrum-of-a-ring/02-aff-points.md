@@ -16,6 +16,9 @@ $$ \kappa(x) = A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}} , $$
 which is the field of fractions of $A/\mathfrak{p}$. The *value* $f(x) \in \kappa(x)$ of an element $f \in A$ at $x$ is the image of $f$ under $A \to A/\mathfrak{p} \to \kappa(x)$.
 :::
 
+::: lean def:aff-residue-field
+:::
+
 The kernel of $A \to \kappa(x)$ is $\mathfrak{p}_x$. So $f(x) = 0$ exactly when $f \in \mathfrak{p}_x$. As in A7, $V(I)$ is the set of the common zeros of the elements of $I$, and $D(f)$ is the set where $f$ is not zero. A fraction $a/s \in A_{\mathfrak{p}}$ has a value at $x$ too, the quotient $a(x)/s(x)$, since $s(x) \ne 0$. If $\mathfrak{p}$ is a maximal ideal, then $A/\mathfrak{p}$ is already a field, and it is $\kappa(x)$. The maximal ideals are the closed points, since the closure of $x$ is $V(\mathfrak{p}_x)$ (@ex:prsp-closure-point).
 
 ::: example ex:aff-z12 (The spectrum of $\mathbb{Z}/12$)

@@ -18,6 +18,9 @@ $$ \operatorname{Hom}_S(S \otimes_R M, N) \cong \operatorname{Hom}_R(M, \operato
 The map $\operatorname{Hom}_S(S, N) \to N$, $h \mapsto h(1)$, is an isomorphism of groups (@prop:modh-hom-from-r). It is $R$-linear for the module structure of part 1 of @thm:hadj-adjunction, since $(rh)(1) = h(\varphi(r)) = \varphi(r)h(1)$. The composite sends $f$ to $m \mapsto \Phi(f)(m)(1) = f(1 \otimes m)$, that is, to $f\iota$. The inverse sends $g$ to the map with $s \otimes m \mapsto h_m(s)$, where $h_m(1) = g(m)$, so $h_m(s) = s\,g(m)$.
 :::
 
+::: lean thm:hadj-scalars
+:::
+
 ::: example ex:hadj-scalars (Changes of ring)
 Let $A$ be an abelian group.
 
@@ -33,6 +36,9 @@ Let $G$ be a finite group, $H$ a subgroup and $k$ a field. Then $k[H]$ is a subr
 ::: definition def:hadj-induced-module (Induced module)
 Let $H$ be a subgroup of a finite group $G$, $k$ a field and $V$ a $k[H]$-module. The **induced module** is the $k[G]$-module
 $$ \operatorname{Ind}_H^G V = k[G] \otimes_{k[H]} V , \qquad g(x \otimes v) = gx \otimes v . $$
+:::
+
+::: lean def:hadj-induced-module
 :::
 
 Choose representatives $g_1, \dots, g_t$ of the left cosets, $G = g_1 H \cup \dots \cup g_t H$ with $t = [G : H]$. As a right $k[H]$-module, $k[G] = \bigoplus_i g_i k[H]$, and $x \mapsto g_i x$ is an isomorphism $k[H] \to g_i k[H]$. By @prop:tnsm-direct-sums and @prop:tnsm-unit,
@@ -54,6 +60,9 @@ $$ \operatorname{Hom}_{k[G]}(\operatorname{Ind}_H^G V, W) \cong \operatorname{Ho
 
 ::: proof
 This is @thm:hadj-scalars for the inclusion $k[H] \to k[G]$.
+:::
+
+::: lean prop:hadj-frobenius-reciprocity
 :::
 
 In @ex:hadj-induced-s3, take $W = k$ with each $g$ acting as the identity. The right side is $\operatorname{Hom}_{k[H]}(k, k) = k$, of dimension $1$. On the left, an $S_3$-linear map $f: k^3 \to k$ has $f(x_i) = f(x_{g(i)})$ for all $g$, so it is a multiple of $x_i \mapsto 1$. Take instead $W = k$ with $g$ acting by its sign, and let $k$ have characteristic other than $2$. The right side is $0$, since $(1\,2)$ acts by $1$ on $V$ and by $-1$ on $W$. On the left, $f(x_3) = f((1\,2)x_3) = -f(x_3)$, so $f(x_3) = 0$, and $x_1 = (1\,3)x_3$ and $x_2 = (2\,3)x_3$ give $f = 0$. A8 uses the dimensions in this rule to compute characters.

@@ -1,14 +1,14 @@
 ---
 title: "Các căn của đơn vị"
 source: content/T5-local-fields/06-unramified-ramified/08-lunr-cyclotomic.md
-source_hash: "c66f184b"
+source_hash: "702ca6d1"
 translator: agent
 reviewed_by: ""
 ---
 
 Các căn của đơn vị có cấp nguyên tố cùng nhau với $p$ cho các mở rộng không phân nhánh. Các căn của đơn vị có cấp là một lũy thừa của $p$ cho trường hợp ngược lại.
 
-::: theorem thm:lunr-cyclotomic (Các căn của đơn vị có cấp là lũy thừa của $p$)
+::: theorem thm:lunr-cyclotomic (Các căn của đơn vị có cấp là lũy thừa của $p$) {lean="none: thư viện này chỉ có một bước của chứng minh, đa thức chia đường tròn đã tịnh tiến"}
 Cho $p$ là một số nguyên tố, $n \geq 1$, và cho $\zeta \in \bar{\mathbb{Q}}_p$ là một căn của đơn vị có cấp $p^n$. Đặt $L = \mathbb{Q}_p(\zeta)$.
 
 1. Mở rộng $L/\mathbb{Q}_p$ phân nhánh hoàn toàn bậc $\varphi(p^n) = p^{n - 1}(p - 1)$.
