@@ -165,5 +165,31 @@ The two numbers $a_3$ and $b_3$ agree to 9 digits, and their mean is $0.84721308
 1. For $n = 0$ the claim is $f(1) = 1$. The step is $f(n + 1 + 1) = (n + 1) f(n + 1) = (n + 1) \cdot n!$.
 2. The theorem of Mathlib gives $f = \Gamma$ on $(0, \infty)$. Its hypotheses are the three hypotheses of @thm:gmfn-bohr-mollerup and the positivity.
 
-@@LEAN@@
+```lean
+import Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup
+import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
+
+open Real Set
+
+theorem natural_values (f : ℝ → ℝ) (h1 : f 1 = 1)
+    (hf : ∀ x : ℝ, 0 < x → f (x + 1) = x * f x) (n : ℕ) :
+    f (n + 1) = n.factorial := by
+  induction n with
+  | zero => simpa using h1
+  | succ n ih =>
+    have h := hf (n + 1) (by positivity)
+    rw [ih] at h
+    push_cast [Nat.factorial_succ]
+    exact h
+
+theorem half_value (f : ℝ → ℝ) (h1 : f 1 = 1)
+    (hf : ∀ x : ℝ, 0 < x → f (x + 1) = x * f x)
+    (hpos : ∀ x : ℝ, 0 < x → 0 < f x)
+    (hconv : ConvexOn ℝ (Ioi 0) (log ∘ f)) :
+    f (1 / 2) = √π := by
+  have h : EqOn f Gamma (Ioi 0) :=
+    eq_Gamma_of_log_convex hconv (fun {y} hy => hf y hy)
+      (fun {y} hy => hpos y hy) h1
+  rw [h (show (0 : ℝ) < 1 / 2 by norm_num), Gamma_one_half_eq]
+```
 :::

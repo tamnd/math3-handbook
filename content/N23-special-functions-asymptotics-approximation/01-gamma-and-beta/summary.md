@@ -13,7 +13,7 @@ title: Summary
 - The integral of $x_1^{a_1 - 1} \cdots x_d^{a_d - 1} (1 - x_1 - \dots - x_d)^{a_0 - 1}$ over the simplex is $\frac{\Gamma(a_0) \cdots \Gamma(a_d)}{\Gamma(a_0 + \dots + a_d)}$ (@thm:gmfn-dirichlet). It gives the volume of the set $\sum |x_i|^p \le 1$ for each $p > 0$ (@cor:gmfn-p-balls).
 - $\frac{1}{\Gamma(z)} = \frac{1}{2\pi i} \int_H e^t t^{-z} \, dt$ for every complex $z$ (@thm:gmfn-hankel). On a vertical line this gives Cauchy's beta integral (@prop:gmfn-cauchy-beta).
 - $\gamma(a, x)$ and $\Gamma(a, x)$ are the two parts of the integral for $\Gamma(a)$ (@def:gmfn-incomplete), with a series for the first one (@prop:gmfn-incomplete-series). For $x > 0$, $\operatorname{erfc}(x)$ lies between two simple bounds, and their quotient tends to 1 (@prop:gmfn-erfc-bounds).
-- A shift with the power series gives $\operatorname{Log} \Gamma$ to 15 digits with 32 terms (@alg:gmfn-shift), and the trapezoidal rule on a parabola gives $1/\Gamma$ (@eq:gmfn-contour-rule).
+- A shift by 16 steps with 16 terms of the power series gives $\Gamma(2 + 3i)$ to 14 digits (@alg:gmfn-shift), and the trapezoidal rule on a parabola gives $1/\Gamma$ (@eq:gmfn-contour-rule).
 
 ## Symbols
 
