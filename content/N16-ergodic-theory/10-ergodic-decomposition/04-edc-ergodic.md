@@ -30,7 +30,7 @@ One null set is enough for all $f \in D$. So $T_* \mu_x$ and $\mu_x$ give the sa
 If the system is ergodic, then $\mu_x = \mu$ for almost every $x$.
 
 ::: example ex:edc-third (The rotation by $\frac13$)
-Let $T x = x + \frac13$ on the circle. A set $A$ is invariant if with $x$ it contains $x + \frac13$ and $x + \frac23$. So $\mathbb{E}[f \mid \mathcal{I}](x)$ is the mean of $f$ over these three points, and
+Let $T x = x + \frac13$ on the circle. A set $A$ is invariant exactly if with $x$ it contains $x + \frac13$ and $x + \frac23$. So $\mathbb{E}[f \mid \mathcal{I}](x)$ is the mean of $f$ over these three points, and
 $$ \mu_x = \tfrac13 \big( \delta_x + \delta_{x + 1/3} + \delta_{x + 2/3} \big) . $$
 On its three points $T$ is a cycle, which is ergodic. There is one part for each $x \in [0, \frac13)$.
 :::
@@ -42,7 +42,7 @@ and zeros at the other places. The stationary laws of the blocks are $(\frac56, 
 :::
 
 ::: pitfall pit:edc-mean (The mean over many runs)
-Start a system with several ergodic parts many times and take the mean of $f$ over all runs. The result is near $\int f \, d\mu$. One long run gives $\int f \, d\mu_x$ for the part of its start. The two numbers agree only if the integrals over almost all parts are equal.
+Start a system with several ergodic parts many times and take the mean of $f$ over all runs. The result is near $\int f \, d\mu$. One long run gives $\int f \, d\mu_x$ for the part of its start. The two numbers agree for almost every start only if the integrals over almost all parts are equal.
 :::
 
 ::: check chk:edc-ergodic

@@ -68,7 +68,7 @@ The last two rows are long runs. In the folder `examples` the command `go test -
 
 ## The sum over the divisors
 
-::: algorithm alg:anbv-titchmarsh-sum (The sum of the divisors of $p - 1$)
+::: algorithm alg:anbv-titchmarsh-sum (The sum of the numbers of divisors of $p - 1$)
 **Input:** a limit $x$.
 
 1. Compute $\tau(n)$ for all $n \le x$ in blocks, by a sieve that divides out the primes up to $\sqrt x$.

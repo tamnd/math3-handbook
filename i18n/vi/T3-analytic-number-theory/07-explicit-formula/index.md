@@ -1,7 +1,7 @@
 ---
 title: "Công thức tường minh"
 source: content/T3-analytic-number-theory/07-explicit-formula/index.md
-source_hash: "0e596a46"
+source_hash: "17e69767"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 Hiệu $\psi(x) - x$ với $2 \le x \le 100$ (đường mảnh màu đen có các bước nhảy). Đường cong nét đứt màu cam được tạo ra từ 10 cặp không điểm đầu tiên của $\zeta(s)$, và đường cong nét liền màu xanh lam từ 50 cặp đầu tiên. Để vẽ hai đường cong này, ta không dùng số nguyên tố nào.
 :::
 
-Hai đường cong trơn bám sát nhiễu này. Chúng xuất phát từ một danh sách không nhắc gì tới các số nguyên tố: các độ cao $14.1347$, $21.0220$, $25.0109, \dots$ của các không điểm của $\zeta(s)$ trong dải tới hạn. Mỗi cặp không điểm cho một sóng, và hai đường cong là tổng của 10 sóng và của 50 sóng. Làm sao các không điểm của một hàm số có thể biết các số nguyên tố?
+Hai đường cong trơn bám sát nhiễu này. Chúng xuất phát từ một danh sách không nhắc gì tới các số nguyên tố: các độ cao $14.1347$, $21.0220$, $25.0109, \dots$ của các không điểm của $\zeta(s)$ trong dải tới hạn. Mỗi cặp không điểm cho một sóng, và hai đường cong dùng 10 sóng đầu tiên và 50 sóng đầu tiên. Làm sao các không điểm của một hàm số có thể biết các số nguyên tố?
 
 Năm 1859, Riemann viết ra câu trả lời dưới dạng một công thức, và năm 1895, von Mangoldt chứng minh công thức đó. Trong chương này, ta chứng minh nó, cùng với một số hạng sai số khi ta chỉ lấy tổng theo hữu hạn không điểm. Khi đó các câu hỏi về số nguyên tố trở thành các câu hỏi về vị trí của các không điểm. Một miền không chứa không điểm cho một số hạng sai số trong định lý số nguyên tố, và giả thuyết Riemann tương đương với việc có được sai số tốt nhất mà phương pháp này có thể cho.
 

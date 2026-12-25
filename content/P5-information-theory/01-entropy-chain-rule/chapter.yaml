@@ -1,0 +1,5 @@
+title: Entropy and its chain rule
+budget: 31
+concepts: [shannon-entropy, bit-of-information, gibbs-inequality-entropy, joint-entropy, conditional-entropy-variable, entropy-chain-rule, grouping-rule-entropy]
+figures: [p5-entr-questions, p5-entr-binary, p5-entr-surprise, p5-entr-simplex, p5-entr-chain, p5-entr-table, p5-entr-grouping, p5-entr-concave, p5-entr-coins]
+sources: [coverthomas2006, polyanskiywu2025, shannon1948, hartley1928, knuthyao1976, vonneumann1951, elias1972, faddeev1956, mathlib2026]

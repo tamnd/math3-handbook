@@ -34,9 +34,9 @@ AREA = sum(cross(lift(corner(i, j, N)), lift(corner(i + 1, j, N)), lift(corner(i
 GAMMA = math.sqrt(T * T - Y[0] ** 2 - Y[1] ** 2)
 assert abs(AREA / (4 * S * S * T / GAMMA) - 1) < 0.03
 
-ALT = ("A flat disc in the plane, seen from the side, with a transparent half sphere above it. A small square on "
-       "the disc near its edge is shaded, and vertical dashed lines join its corners with a larger curved patch on "
-       "the sphere. The center x of the disc and the height gamma are marked.")
+ALT = ("A flat disc in the plane, seen from the side, with a transparent half sphere above it. A small square on the "
+       "disc between its center and its edge is shaded, and vertical dashed lines join its corners with a larger "
+       "curved patch on the sphere. The center x of the disc and the height gamma are marked.")
 
 
 @figure("n9-pwv-descent", size=(WIDE * 0.9, 2.3), view=(-62, 22), alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.32pt" height="169.27pt" viewBox="0 0 302.32 169.27">
 <!-- figure c4-gdes-descent-lemma from figs/C4/c4-gdes-descent-lemma.py, function descent_lemma; fig:gdes-descent-lemma -->
-<metadata id="m3-figure">{"name": "c4-gdes-descent-lemma", "source": "figs/C4/c4-gdes-descent-lemma.py", "function": "descent_lemma", "labels": ["fig:gdes-descent-lemma"], "sha256": "7b671e1feeb53db461b0ba8645aff39bf52ea67ac4057c7d8565aba3325c685e", "alt": "A convex curve rising from left to right, and a narrower parabola above it that touches it at the point x_k = 3 on the right. The lowest point of the parabola lies above the point x_{k+1} = -0.45 of the axis; the curve at x_{k+1} is lower still. Dashed vertical lines mark x_k and x_{k+1}."}</metadata>
+<metadata id="m3-figure">{"name": "c4-gdes-descent-lemma", "source": "figs/C4/c4-gdes-descent-lemma.py", "function": "descent_lemma", "labels": ["fig:gdes-descent-lemma"], "sha256": "476c25c09b6e8fffe500e7cc1016e6ea28ee3a1f02c42982e385adfc865a8b54", "alt": "A convex curve with its lowest point near x = -1.2, and a narrower parabola above it that touches it at the point x_k = 3 on the right. The lowest point of the parabola lies above the point x_{k+1} = -0.45 of the axis; the curve at x_{k+1} is lower still. Dashed vertical lines mark x_k and x_{k+1}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,12 +1,12 @@
 ---
 title: "Hai hệ quả, và nhiều hơn nữa"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/08-anrh-consequences.md
-source_hash: "4064c1de"
+source_hash: "e869563c"
 translator: agent
 reviewed_by: ""
 ---
 
-Giả thuyết cho các cận mạnh trong những bài toán không nhắc tới không điểm. Ta chứng minh một ví dụ, và phát biểu các ví dụ khác kèm theo nguồn.
+Giả thuyết cho các cận mạnh trong những bài toán không nhắc tới không điểm. Ta chứng minh hai hệ quả của nó. Một hệ quả là một cận cho số nguyên tố đầu tiên mà tại đó một đặc trưng khác $1$, và hệ quả kia là một cận cho số không phải thặng dư bậc hai nhỏ nhất. Ta phát biểu các hệ quả khác kèm theo nguồn.
 
 ## Phi thặng dư nhỏ nhất
 

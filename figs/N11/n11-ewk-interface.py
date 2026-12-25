@@ -55,4 +55,4 @@ def draw(one, two):
             c.path(pts, color="accent", width=0.9)
             if abs(pts[45][1]) < Y - 0.05:
                 c.path(pts[25:46], color="accent", width=0.9, arrow="->")
-        c.label((0, 0), name, pos="center", size="footnotesize", halo=True)
+        c.caption = f"${name}$"

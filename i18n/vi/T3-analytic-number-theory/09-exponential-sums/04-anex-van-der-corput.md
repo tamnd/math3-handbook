@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp van der Corput"
 source: content/T3-analytic-number-theory/09-exponential-sums/04-anex-van-der-corput.md
-source_hash: "969fef95"
+source_hash: "6bc4ace5"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Nếu $\lambda \ge \frac14$, số hạng thứ nhất ít nhất là $\frac32 N$
 
 Đặt $\delta = \sqrt{\lambda / \pi}$, nên $\delta < \frac12$. Với một số nguyên $k$, các điểm có $|f'(x) - k| < \delta$ tạo thành một khoảng, nếu có điểm nào như vậy. Độ dài của khoảng này không vượt quá $\frac{2\delta}{\lambda}$, vì $f'' \ge \lambda$. Vậy nó chứa nhiều nhất $\frac{2\delta}{\lambda} + 1$ số nguyên, và ở đó ta dùng cận tầm thường. Có nhiều nhất $L + 1 + 2\delta \le L + 2$ số nguyên $k$ xuất hiện.
 
-Các điểm còn lại nằm trong nhiều nhất $L + 2$ khoảng, trên mỗi khoảng đó $k + \delta \le f'(x) \le k + 1 - \delta$ với một $k$ nào đó. Trên mỗi khoảng, @thm:anex-kusmin-landau cho nhiều nhất $\frac{2}{\pi\delta}$. Với $\delta$ đã chọn, cả $\frac{2\delta}{\lambda}$ và $\frac{2}{\pi\delta}$ đều bằng $\frac{2}{\sqrt{\pi\lambda}}$. Vì $1 < \frac{1}{2\sqrt\lambda}$, tổng không vượt quá $(R \lambda N + 2) (\frac{4}{\sqrt{\pi\lambda}} + 1) \le (R\lambda N + 2) \frac{2.8}{\sqrt\lambda}$. Điều này chứng minh cận.
+Các điểm còn lại nằm trong nhiều nhất $L + 2$ khoảng, trên mỗi khoảng đó $k + \delta \le f'(x) \le k + 1 - \delta$ với một $k$ nào đó. Trên mỗi khoảng, @thm:anex-kusmin-landau cho nhiều nhất $\frac{2}{\pi\delta}$. Với $\delta$ đã chọn, cả $\frac{2\delta}{\lambda}$ và $\frac{2}{\pi\delta}$ đều bằng $\frac{2}{\sqrt{\pi\lambda}}$. Vì $1 < \frac{1}{2\sqrt\lambda}$, tổng có giá trị tuyệt đối không vượt quá $(R \lambda N + 2) (\frac{4}{\sqrt{\pi\lambda}} + 1) \le (R\lambda N + 2) \frac{2.8}{\sqrt\lambda}$. Điều này chứng minh cận.
 :::
 
 Số hạng thứ nhất đếm các số nguyên $k$ mà $f'$ gặp, khoảng $\lambda N$ số. Mỗi số như vậy cho khoảng $\frac{1}{\sqrt\lambda}$ số hạng gần như cùng hướng.
@@ -54,7 +54,7 @@ $$ \Big|\sum_{n = a}^b e(f(n)) \Big| \le 6 R^{2/K} N \lambda^{\frac{1}{2K - 2}} 
 Các hằng số 6 và 8 không phụ thuộc vào $k$. Mục sau cần điều này. Với $k = 3$, các hằng số tốt hơn một chút.
 
 ::: theorem thm:anex-third-derivative (Tiêu chuẩn đạo hàm cấp ba)
-Cho $k = 3$ trong @thm:anex-kth-derivative, nên $\lambda \le f''' \le R\lambda$ hoặc $\lambda \le -f''' \le R\lambda$ trên $[a, b]$. Khi đó tổng của $e(f(n))$ theo $a \le n \le b$ không vượt quá $5 \sqrt R \, N \lambda^{1/6} + 7 \sqrt N \, \lambda^{-1/6}$.
+Cho $k = 3$ trong @thm:anex-kth-derivative, nên $\lambda \le f''' \le R\lambda$ hoặc $\lambda \le -f''' \le R\lambda$ trên $[a, b]$. Khi đó tổng của $e(f(n))$ theo $a \le n \le b$ có giá trị tuyệt đối không vượt quá $5 \sqrt R \, N \lambda^{1/6} + 7 \sqrt N \, \lambda^{-1/6}$.
 :::
 
 ::: proof
@@ -72,7 +72,7 @@ Cho $k \ge 3$, nên $K \ge 4$, và giả sử cận đúng cho $k - 1$ với cá
 $$ |S|^2 \le (2 + 4 \sqrt2 \, C_1) R^{4/K} N^2 \lambda^{\frac{1}{K - 1}} + 8 C_2 N^{2 - \frac 4K} \lambda^{- \frac{1}{K - 1}} . $$
 Lấy căn bậc hai và dùng $\sqrt{u + v} \le \sqrt u + \sqrt v$. Đây là cận cho $k$ với các hằng số $\sqrt{2 + 4 \sqrt2 \, C_1}$ và $\sqrt{8 C_2}$.
 
-*Bước 5: các hằng số.* Từ $C_1 = 3$ và $C_2 = 6$, ta được $\sqrt{18.98} < 5$ và $\sqrt{48} < 7$. Đây là @thm:anex-third-derivative. Nếu $C_1 \le 6$ và $C_2 \le 8$, thì $2 + 4\sqrt2 \cdot 6 < 36$ và $8 \cdot 8 = 64$, nên các hằng số mới lại không vượt quá 6 và 8. Điều này chứng minh @thm:anex-kth-derivative với mọi $k$.
+*Bước 5: các hằng số.* Từ $C_1 = 3$ và $C_2 = 6$, ta được $\sqrt{2 + 12\sqrt2} < 5$ và $\sqrt{48} < 7$. Đây là @thm:anex-third-derivative. Nếu $C_1 \le 6$ và $C_2 \le 8$, thì $2 + 4\sqrt2 \cdot 6 < 36$ và $8 \cdot 8 = 64$, nên các hằng số mới lại không vượt quá 6 và 8. Điều này chứng minh @thm:anex-kth-derivative với mọi $k$.
 :::
 
 ::: example ex:anex-zeta-block (Một khối của một tổng zeta)

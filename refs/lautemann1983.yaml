@@ -1,0 +1,12 @@
+key: lautemann1983
+type: article
+authors: [Clemens Lautemann]
+title: BPP and the polynomial hierarchy
+journal: Information Processing Letters
+volume: 17
+number: 4
+year: 1983
+pages: 215-217
+doi: 10.1016/0020-0190(83)90044-3
+open: false
+note: A short proof that BPP lies in the second level of the polynomial hierarchy, with shifts of the set of good coin words.

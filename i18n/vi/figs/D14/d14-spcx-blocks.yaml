@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-spcx-blocks.py in Vietnamese.
+'block': 'khối'
+'interval': 'khoảng'
+alt:
+  d14-spcx-blocks: "Một dải băng với năm khối từ -1 đến 3, mỗi khối bốn ô, từ trái sang phải, và thời gian từ 0 đến 28 bước đi xuống dưới, được cắt thành các khoảng từ 1 đến 7. Trong mỗi khoảng có ba khối được tô màu: từ -1 đến 1 trong các khoảng 1, 2 và 7, từ 0 đến 2 trong các khoảng 3 và 6, và từ 1 đến 3 trong các khoảng 4 và 5. Một đường biểu diễn đầu đọc xuất phát từ khối 0, trước hết đi sang trái một ít, rồi sang phải tới khối 2, và trở lại tới khối -1. Đường này luôn nằm trong các khối được tô màu. Một chấm đánh dấu lúc bắt đầu của mỗi khoảng."

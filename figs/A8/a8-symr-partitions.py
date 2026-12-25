@@ -37,8 +37,8 @@ def cycle_type(q):
 for n in range(1, 8):
     assert len({cycle_type(q) for q in itertools.permutations(range(n))}) == p[n]
 
-ALT = ("A plot of log p(n) against n for n from 1 to 30, with the vertical axis marked 1, 10, 100, 1000 and 10000. "
-       "The points rise from p(1) = 1 along a curve that bends slightly downward, to p(30) = 5604. The points "
+ALT = ("A plot of p(n) against n for n from 1 to 30, with a logarithmic vertical axis marked 1, 10, 100, 1000 and "
+       "10000. The points rise from p(1) = 1 along a curve that bends slightly downward, to p(30) = 5604. The points "
        "p(10) = 42 and p(30) = 5604 are labeled.")
 SX, SY = 0.38, 1.0
 

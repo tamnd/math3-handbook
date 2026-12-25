@@ -31,8 +31,8 @@ assert SV[-1] / D[-1] < 1e-6
 
 ALT = ("A plot against the index i from 1 to 50 of two sequences on a scale of powers of ten from 10 to the -9 to "
        "10. The black dots |r_ii| = s to the i - 1 fall on a straight line from 1 at i = 1 to about 3 times 10 to "
-       "the -2 at i = 50. The accent dots sigma_i lie on or a little above the black ones from 4 down to 4 times "
-       "10 to the -2 at i = 49, and the last one drops to 1.6 times 10 to the -8.")
+       "the -2 at i = 50. The accent dots sigma_i lie on or a little above the black ones after the first, which is "
+       "6.1, down to 4 times 10 to the -2 at i = 49, and the last one drops to 1.6 times 10 to the -8.")
 
 
 @figure("c3-qrl-kahan", size=(WIDE, 2.4), aspect="auto", alt=ALT)

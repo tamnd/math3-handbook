@@ -31,9 +31,9 @@ assert max(abs(psi(t)) for t in TS if t <= 80) <= 0.013
 ERR = [[max(abs(h[-1 - i] - (100 - i)), 1e-16) for i in range(5)] for h in HIST]
 
 ALT = ("Two panels. (a) A plot on a log scale of |psi(t)/psi(100)| for t from 1 to 100: the curve dips to 0 at the "
-       "ten shifts, marked as dots between 1 and 79, stays below about 10^{-2} up to 80, and rises steeply to 1 "
-       "at 100. (b) The errors of the five wanted Ritz values on a log scale against the restart from 0 to 16, "
-       "falling from between 0.2 and 17 to the level of rounding, the top eigenvalue first.")
+       "ten shifts, marked as dots between 1 and 70, stays below about 10^{-2} up to 80, and rises steeply to 1 at "
+       "100. (b) The errors of the five wanted Ritz values on a log scale against the restart from 0 to 16, falling "
+       "from between 0.2 and 17 to the level of rounding, the top eigenvalue first.")
 
 
 @figure("c3-arn-restart", size=(WIDE, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

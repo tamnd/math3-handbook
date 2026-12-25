@@ -72,9 +72,9 @@ for c, cs in CURVES.items():
 S = grid(lambda u, v: show(torus(u, v, A, B)), 0, 2 * math.pi, 0, 2 * math.pi, 48, 24)
 ALT = ("Two panels. On the left, a torus standing upright like a wheel, with four horizontal level curves of the "
        "height: near the top and near the bottom one closed curve each, and at two middle heights two closed curves "
-       "each, one on the front and one on the back of the hole. Four dots mark the top, the bottom, and the top and "
-       "bottom of the hole. On the right, a vertical axis with the heights 2.75, 1.25, -1.25 and -2.75 marked, and "
-       "between them the number of circles: none, one, two, one, none.")
+       "each, one on each side of the hole. Four dots mark the top, the bottom, and the top and bottom of the hole. "
+       "On the right, a vertical axis with the heights 2.75, 1.25, -1.25 and -2.75 marked, and between them the "
+       "number of circles: none, one, two, one, none.")
 
 COUNTS = [(3.1, "empty"), (2.0, "1 circle"), (0.0, "2 circles"), (-2.0, "1 circle"), (-3.1, "empty")]
 assert [len(level(c)) for c in (2.0, 0.0, -2.0)] == [1, 2, 1]

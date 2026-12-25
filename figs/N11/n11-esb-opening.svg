@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.05pt" height="133.23pt" viewBox="0 0 358.05 133.23">
 <!-- figure n11-esb-opening from figs/N11/n11-esb-opening.py, function draw; fig:esb-opening -->
-<metadata id="m3-figure">{"name": "n11-esb-opening", "source": "figs/N11/n11-esb-opening.py", "function": "draw", "labels": ["fig:esb-opening"], "sha256": "a9ce3cf26da55f697019ac22cc14f2ac1398fb6724ead173273eb93cd4d4f6e3", "alt": "Three panels. (a) Three rounded valleys over the interval from -1 to 1, one below the other, and below them the graph of the absolute value with a sharp corner at 0. (b) Three rising curves from near -1 to near 1. They are steeper and steeper at 0 and approach a step from -1 to 1. (c) Sixteen dots that rise from 0.43 toward a dashed line at the height 2."}</metadata>
+<metadata id="m3-figure">{"name": "n11-esb-opening", "source": "figs/N11/n11-esb-opening.py", "function": "draw", "labels": ["fig:esb-opening"], "sha256": "ee41b7be4bc43b8a2b401f289339cb518c5f1b900050b281072cb6d5eb124c70", "alt": "Three panels. (a) Three rounded valleys over the interval from -1 to 1, one below the other, and below them the graph of the absolute value with a sharp corner at 0. (b) Three rising curves from near -1 to near 1. They are steeper and steeper at 0 and approach a step from -1 to 1. (c) Sixteen dots that rise from 0.43 toward a dashed line at the height 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -107,12 +107,11 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="39.957" y="26.896"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 51.37 51.88 L 44.41 51.88 C 43.87 51.88 43.43 52.32 43.43 52.87 L 43.43 58.37 C 43.43 58.91 43.87 59.36 44.41 59.36 L 51.37 59.36 C 51.91 59.36 52.36 58.91 52.36 58.37 L 52.36 52.87 C 52.36 52.32 51.91 51.88 51.37 51.88 Z M 51.37 51.88 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="44.911" y="56.405"/>
+<use xlink:href="#glyph-2-0" x="53.62" y="52.995"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="48.073" y="57.861"/>
+<use xlink:href="#glyph-3-0" x="56.781" y="54.451"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="13.74" y="65.998"/>
@@ -154,7 +153,7 @@
 <use xlink:href="#glyph-1-1" x="165.573" y="25.43"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="166.334" y="72.978"/>
+<use xlink:href="#glyph-1-2" x="176.741" y="72.696"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="179.165" y="108.657"/>

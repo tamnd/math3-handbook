@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/G17-geometric-group-theory/07-amenability/09-amen-computing.md
-source_hash: "b82aae05"
+source_hash: "2f7723ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ func Least[E comparable](sets []map[E]bool, gens []E, mul func(g, s E) E) (int, 
 }
 ```
 
-Với các tập $F_1, \dots, F_{10}$ của @ex:amen-lamplighter, chương trình trả về tập cuối cùng và tỉ số $\frac15$. Trong nhóm Heisenberg, lấy hình hộp gồm các phần tử $(p, q, r) = z^ry^qx^p$ với $0 \leq p, q < n$ và $0 \leq r < n^2$. Các phần tử sinh $x^{\pm 1}$ thay đổi $p$, và có $2n^3$ cạnh đi ra khỏi hình hộp theo các hướng này. Phần tử sinh $y$ đổi $q$ thành $q + 1$ và $r$ thành $r + p$. Nó đi ra khỏi hình hộp từ $n^3$ phần tử có $q = n - 1$, và từ $(n - 1) \sum_p p = \frac12n(n - 1)^2$ phần tử khác. Với $y^{-1}$, ta đếm cũng những cạnh ấy từ phía bên kia của hình hộp. Tổng cộng, ta có
+Với các tập $F_1, \dots, F_{10}$ của @ex:amen-lamplighter, chương trình trả về tập cuối cùng và tỉ số $\frac15$. Trong nhóm Heisenberg, lấy hình hộp gồm các phần tử $(p, q, r) = z^ry^qx^p$ với $0 \leq p, q < n$ và $0 \leq r < n^2$. Các phần tử sinh $x^{\pm 1}$ thay đổi $p$, và có $2n^3$ cạnh đi ra khỏi hình hộp theo các hướng này. Phần tử sinh $y$ đổi $q$ thành $q + 1$ và $r$ thành $r + p$. Nó đi ra khỏi hình hộp từ $n^3$ phần tử có $q = n - 1$, và từ $(n - 1) \sum_p p = \frac12n(n - 1)^2$ phần tử khác. Với $y^{-1}$, ta đếm được cùng số cạnh như vậy, từ phía bên kia của hình hộp. Tổng cộng, ta có
 $$ \frac{|\partial F|}{|F|} = \frac{4n^3 + n(n - 1)^2}{n^4} < \frac5n . $$ {#eq:amen-heisenberg}
 Với $n = 10$, có $4810$ cạnh cho $10000$ phần tử. Bảng tiếp theo có các căn từ @alg:amen-returns và các cận $\lambda_R$ từ phép lặp $f \mapsto \frac12(f + Af)$ trên hình cầu.
 

@@ -32,10 +32,10 @@ EPS = Fraction(1, 1000)
 for k, q in enumerate(Q, 1):
     assert math.isclose(df(q + EPS, 11) - df(q - EPS, 11), 2 * 2.0 ** -k)
 
-ALT = ("Two panels. (a) Three graphs over the interval from 0 to 1. The first is a straight line of slope one half. The second "
-       "has three straight parts over it, and the third is a little higher and nearly equal to the second. (b) The derivative "
-       "of the last sum, a step function that jumps upward at eleven points. The jumps are large at 0 and 1 and at one half, "
-       "and small at the others.")
+ALT = ("Two panels. (a) Three graphs over the interval from 0 to 1. The first is a straight line of slope one half. "
+       "The second has two straight parts over it, and the third is a little higher and nearly equal to the second. "
+       "(b) The derivative of the last sum, a step function that jumps upward at eleven points. The jumps are large "
+       "at 0 and 1 and at one half, and small at the others.")
 
 
 @figure("n20-lipf-sum", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

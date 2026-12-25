@@ -38,9 +38,9 @@ for x in DOTS:
     assert abs(transform(h, x) - (float(Hf(x)) ** 2 - float(f(x)) ** 2) / 2) < 1e-3
 assert abs(transform(h, 0.0) + 0.5) < 1e-3
 
-ALT = ("Two panels over -2.5 < x < 2.5. Left: the triangle f with the height 1 and its transform Hf, an odd curve with "
-       "a maximum a little below 1/2 near x = 0.7. Right: the product f Hf, odd and zero outside [-1, 1], and its "
-       "transform, an even curve with the value -1/2 at 0. Dots at 13 points lie on this curve.")
+ALT = ("Two panels over -2.5 < x < 2.5. Left: the triangle f with the height 1 and its transform Hf, an odd curve "
+       "with a maximum a little above 1/2, about 0.56, near x = 0.7. Right: the product f Hf, odd and zero outside "
+       "[-1, 1], and its transform, an even curve with the value -1/2 at 0. Dots at 13 points lie on this curve.")
 
 XS = np.linspace(-2.5, 2.5, 401)
 

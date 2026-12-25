@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.65pt" height="167.3pt" viewBox="0 0 299.65 167.3">
 <!-- figure c4-qnwt-damped from figs/C4/c4-qnwt-damped.py, function phases; no label -->
-<metadata id="m3-figure">{"name": "c4-qnwt-damped", "source": "figs/C4/c4-qnwt-damped.py", "function": "phases", "labels": [], "sha256": "59f5e2f5d9ab46ce5e39fbbb6859059f87db564300315c0a5d26468ffe49b4ca", "alt": "A plot of the Newton decrement lambda_k on a logarithmic scale against k from 0 to 7, for three starting points. The main run from (10, 2) starts near 2 times 10^4 and falls to about 3 at k = 2 with three short damped steps, drawn as hollow dots. From k = 3 every step is a full step, drawn as filled dots, and the curve plunges: 0.63, 0.18, 0.0085, 2.6 times 10^-5 and 2.3 times 10^-10. The runs from (6, 6) and (-8, 4) are shorter and show the same pattern: one or two damped steps, then a fast drop."}</metadata>
+<metadata id="m3-figure">{"name": "c4-qnwt-damped", "source": "figs/C4/c4-qnwt-damped.py", "function": "phases", "labels": [], "sha256": "583694f4727e886959b13a4673b3744d6582a04358d9781147ef3c13d95e1cd1", "alt": "A plot of the Newton decrement lambda_k on a logarithmic scale against k from 0 to 7, for three starting points. The main run from (10, 2) starts near 2 times 10^4 and falls to about 3 at k = 2 with three short damped steps, drawn as hollow dots. From k = 3 every step is a full step, drawn as filled dots, and the curve plunges: 0.63, 0.18, 0.0085, 2.6 times 10^-5 and 2.3 times 10^-10. The runs from (6, 6) and (-8, 4) are shorter and show the same pattern: two damped steps, then a fast drop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

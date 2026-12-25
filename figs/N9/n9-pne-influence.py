@@ -33,8 +33,9 @@ for t in TIMES:
     assert second(r + 0.1, t) - first(r + 0.1, t) > 0.01
 
 ALT = ("Three panels for t = 0, 0.4 and 0.8. Each has two curves and a shaded strip around x = 0 with the half width "
-       "1, 0.6 and 0.2. In the strip the two curves are the same. Right of the strip the second curve has "
-       "an additional hump, which reaches exactly to the strip.")
+       "1, 0.6 and 0.2. In the strip the two curves are the same. Right of the strip the second curve has an "
+       "additional hump, which reaches exactly to the strip; for t = 0.4 and 0.8 it has split into two humps, and "
+       "the left one reaches to the strip.")
 
 
 @figure("n9-pne-influence", size=(FULL * 0.97, 1.6), panels=3, share=False, aspect="auto", alt=ALT)

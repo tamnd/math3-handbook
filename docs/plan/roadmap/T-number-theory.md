@@ -10,10 +10,10 @@ Shelf T holds number theory: elementary, algebraic, analytic and arithmetic, and
 | T2 | Algebraic Number Theory | undergraduate | 4 | T1, A7, N5 | 450 |
 | T3 | Analytic Number Theory | graduate | | T1, N5 | 450 |
 | T4 | Elliptic Curves | undergraduate | 3 | T1, A5, N5 | 400 |
-| T5 | Local Fields | graduate | | T2, G1 | 400 |
+| T5 | Local Fields | graduate | | T2, G1 | 510 |
 | T6 | Class Field Theory | graduate | | T5, A10 | 450 |
 | T7 | Modular Forms | graduate | | T3, G6 | 450 |
-| T8 | Diophantine Approximation | graduate | | T2, N6 | 350 |
+| T8 | Diophantine Approximation | graduate | | T2, N6 | 390 |
 | T9 | Sieve Methods | research | | T3 | 400 |
 | T10 | Abelian Varieties | graduate | | T4, G14 | 400 |
 | T11 | Automorphic Forms | graduate | | T6, T7, G12, N12, A21 | 500 |
@@ -29,7 +29,7 @@ Shelf T holds number theory: elementary, algebraic, analytic and arithmetic, and
 | T21 | Heights and Unlikely Intersections | research | | T8, T10 | 400 |
 | T22 | Transcendence and Periods | research | | T8, G14 | 400 |
 
-Totals: 22 volumes, 9,200 pages; by level: undergraduate 3 volumes, 1,200 pages (year 2: 1 volume, 350 pages; year 3: 1 volume, 400 pages; year 4: 1 volume, 450 pages); graduate 8 volumes, 3,400 pages; research 11 volumes, 4,600 pages.
+Totals: 22 volumes, 9,350 pages; by level: undergraduate 3 volumes, 1,200 pages (year 2: 1 volume, 350 pages; year 3: 1 volume, 400 pages; year 4: 1 volume, 450 pages); graduate 8 volumes, 3,550 pages; research 11 volumes, 4,600 pages.
 
 ## Undergraduate
 
@@ -140,7 +140,7 @@ title: Local Fields
 slug: local-fields
 level: graduate
 prereqs: [T2, G1]
-pages: 400
+pages: 510
 msc: [11S, 12J]
 status: writing
 ```
@@ -215,7 +215,7 @@ title: Diophantine Approximation
 slug: diophantine-approximation
 level: graduate
 prereqs: [T2, N6]
-pages: 350
+pages: 390
 msc: [11J]
 status: planned
 ```
@@ -604,3 +604,4 @@ Weak spots. In class 11, the computational side (11Y) has only T1 chapter 11 and
 7. **Choices of field.** p-adic Hodge theory and perfectoid methods stay on T (T14), as in the first roadmap; A27 uses them for commutative algebra. Additive and arithmetic combinatorics stays on D (D8): its methods (Fourier analysis on groups, regularity, Gowers norms) are combinatorial, and D8 already holds Green-Tao; T19 takes the classical additive problems that the circle method solves. The Langlands program as a whole stays on X3; T17 holds only the analytic theory of L-functions. Homogeneous dynamics and its use for Littlewood and Oppenheim stays on X8. Periods appear in X9 chapter 10, which recalls T22. For unlikely intersections, shelf F has the research volume F18 O-Minimality and Diophantine Geometry (Pila-Wilkie, André-Oort, Ax-Schanuel). T21 was planned to cover those topics, but more than a third of its concepts would then have a home there (rule 2). So T21 takes the height and equidistribution side, and Ax-Schanuel is left out of T22.
 8. **No high school volume.** The roadmap README says shelf T may start at level high, with an olympiad volume. I did not add one, for three reasons. First, its core concepts already have homes. Divisibility, gcd, Euclid, Bézout, primes, the fundamental theorem of arithmetic, congruences, Fermat, Euler and the Chinese remainder theorem are in F1, whose plan in 05_year_one.md is fixed. Orders, primitive roots, quadratic residues, Pell's equation and sums of squares are in T1. That is far more than a third of the volume, so by D5 and growth rule 2 it would be chapters, not a volume. Second, it could not become the home of those concepts, because F1 is a year 1 volume and cannot take a T prerequisite. Third, the learner loses nothing: T1 needs only F1, so a strong high school student can read F1 and then T1, whose last chapter gives the olympiad methods (orders, lifting the exponent, Vieta jumping, Zsigmondy). If the editor wants a high level T volume, congruences must first move from F1 to a high level volume, and F1's plan must change. That is a change to 05_year_one.md, outside this file.
 9. **Edges that break the old Rule G1** (shelf order F, A, N, G, T, D, P, C, X at the same level). This file checks levels and acyclicity instead. All prerequisites of T at the same level come from earlier shelves (A, N, G), so no T edge breaks G1. The edges into T from shelf A that do break it are listed in A-algebra.md (A21 needs T5, A27 needs T14).
+10. **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: T5 510 (was 400), T8 390 (was 350).

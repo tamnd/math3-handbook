@@ -1,0 +1,5 @@
+# The labels of figs/P5/p5-mutu-functions.py in Vietnamese.
+'$\text{majority}$': '$\text{đa số}$'
+'$\text{parity}$': '$\text{chẵn lẻ}$'
+alt:
+  p5-mutu-functions: "Các chấm nằm phía trên các số từ 0 đến 8. Tại 0 và 8 có một chấm ở độ cao 0. Chấm cao nhất nằm tại 4, trên đường nét đứt ở độ cao 0.531. Bên dưới chấm này, cũng tại 4, có thêm các chấm khác; chấm cao nhất trong số đó ở độ cao 0.457 ứng với hàm đa số, và chấm thấp nhất ở độ cao 0.198 ứng với tính chẵn lẻ. Một đường nét liền ở độ cao 0.64 nằm phía trên mọi chấm."

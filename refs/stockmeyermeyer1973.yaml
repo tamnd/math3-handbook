@@ -1,0 +1,10 @@
+key: stockmeyermeyer1973
+type: inproceedings
+authors: [L. J. Stockmeyer, A. R. Meyer]
+title: "Word problems requiring exponential time (preliminary report)"
+venue: "Proceedings of the Fifth Annual ACM Symposium on Theory of Computing"
+pages: 1-9
+year: 1973
+doi: 10.1145/800125.804029
+open: false
+note: Proves that the set of true quantified Boolean formulas is complete for polynomial space, and defines the levels of the polynomial hierarchy.

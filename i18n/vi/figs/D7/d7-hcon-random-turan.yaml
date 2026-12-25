@@ -1,0 +1,5 @@
+# The labels of figs/D7/d7-hcon-random-turan.py in Vietnamese.
+'no triangles': '\shortstack{không có\\tam giác}'
+'few triangles': 'ít tam giác'
+alt:
+  d7-hcon-random-turan: "Hai hình với độ cao từ 0.4 đến 1. Hình bên trái: mười điểm ứng với p từ 0.1 đến 1 đi xuống từ khoảng 0.97 đến khoảng 0.55. Hình bên phải: trục hoành là số mũ a từ 0 đến 1.5, và giá trị là một phần hai khi a nhỏ hơn một phần hai và là 1 khi a lớn hơn một phần hai. Phần có a lớn hơn 1 được tô xám."

@@ -1,7 +1,7 @@
 ---
 title: "Nhiều tổng cùng một lúc"
 source: content/T3-analytic-number-theory/10-large-sieve/01-anls-opening.md
-source_hash: "75a79f68"
+source_hash: "36b15aa5"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Cận tầm thường cho thương là $32 \cdot 100 = 3200$. Hằng số tốt 
 
 ## Vì sao đó là một cái sàng?
 
-Cho $\mathcal Z$ là một tập số nguyên trong khoảng $(M, M + N]$, và đặt $a_n = 1$ khi $n \in \mathcal Z$ và $a_n = 0$ trong trường hợp còn lại. Khi đó cả $S(0)$ và $\sum |a_n|^2$ đều là số phần tử $Z$. Nếu mọi phần tử của $\mathcal Z$ đều lẻ, thì $S(\frac12) = -Z$. Cũng như vậy, một tập bỏ trống một lớp modulo $p$ có $S(\frac ap)$ lớn với một $a$ nào đó. Nếu nhiều số nguyên tố cùng đóng góp, thì @eq:anls-ls nói rằng $Z^2$ nhân với một số lớn thì không vượt quá $\Delta Z$. Vậy $Z$ nhỏ.
+Cho $\mathcal Z$ là một tập số nguyên trong khoảng $(M, M + N]$, và đặt $a_n = 1$ khi $n \in \mathcal Z$ và $a_n = 0$ trong trường hợp còn lại. Khi đó cả $S(0)$ và $\sum |a_n|^2$ đều là số phần tử $Z$. Nếu mọi phần tử của $\mathcal Z$ đều lẻ, thì $S(\frac12) = -Z$. Cũng như vậy, một tập bỏ trống một lớp modulo $p$ có $|S(\frac ap)| \ge \frac{Z}{p - 1}$ với một $a$ nào đó nguyên tố cùng nhau với $p$. Nếu nhiều số nguyên tố cùng đóng góp, thì @eq:anls-ls nói rằng $Z^2$ nhân với một số lớn thì không vượt quá $\Delta Z$. Vậy $Z$ nhỏ.
 
 Linnik tìm ra điều này vào năm 1941 [@linnik1941]. Cái sàng của ông là *lớn* vì nó có thể loại nhiều lớp modulo mỗi số nguyên tố, chẳng hạn một nửa số lớp.
 

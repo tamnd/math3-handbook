@@ -18,7 +18,7 @@ On $(0, 1)$ the zeta function is negative. For $K = 0$ and $N = 1$ the remainder
 $$ \zeta(\sigma) \le \frac{1}{\sigma - 1} + \frac12 + \frac{\sigma}{12} < -1 + \frac12 + \frac1{12} < 0 \qquad (0 < \sigma < 1) . $$ {#eq:anzf-negative}
 For example, $\zeta(\frac12) = -1.4603545\ldots$ So a nontrivial zero is never real.
 
-At the even integers $\zeta(2k)$ is a rational multiple of $\pi^{2k}$ by @eq:gz-zeta-even, and at the negative integers the values are rational (@prop:gz-zeta-bernoulli). At the odd integers $3, 5, 7, \dots$ no such formula is known. The formula @eq:anzf-zeta-em with $N = 10$ and $K = 5$ gives $\zeta(3) = 1.2020569031596$ with an error below $2 \cdot 10^{-14}$. Apéry proved that $\zeta(3)$ is irrational [@apery1979]. We state this without proof. As of December 2026 no refereed proof is known that $\zeta(5)$ is irrational. A preprint of OpenAI, dated December 9, 2026, claims that $\pi, \zeta(3), \zeta(5), \zeta(7), \dots$ are algebraically independent [@openai2026q], and this chapter does not use it.
+At the positive even integers $\zeta(2k)$ is a rational multiple of $\pi^{2k}$ by @eq:gz-zeta-even, and at the negative integers the values are rational (@prop:gz-zeta-bernoulli). At the odd integers $3, 5, 7, \dots$ no such formula is known. The formula @eq:anzf-zeta-em with $N = 10$ and $K = 5$ gives $\zeta(3) = 1.2020569031596$ with an error below $2 \cdot 10^{-14}$. Apéry proved that $\zeta(3)$ is irrational [@apery1979]. We state this without proof. As of December 2026 no refereed proof is known that $\zeta(5)$ is irrational. A preprint of OpenAI, dated December 9, 2026, claims that $\pi, \zeta(3), \zeta(5), \zeta(7), \dots$ are algebraically independent [@openai2026q], and this chapter does not use it.
 
 ## No zeros below height 14
 
@@ -43,14 +43,14 @@ We find ten zeros above $14$ and subtract their terms from the sum. Zeros below 
 
 The values of $\zeta$ come from @eq:anzf-zeta-em with $N = 20$ and $K = 6$, and the bound for the error is below $2 \cdot 10^{-6}$ at all points. The angle comes from the main term of @eq:anzf-stirling at $z = \frac14 + \frac{it}{2}$. By @eq:anzf-stirling-bound with $\delta = \frac\pi2$ its error is at most $\frac{1}{6|z|} \le 0.024$. An error in the angle changes the value by at most that error times $|\zeta(\frac12 + it)|$. So each sign in the table is proved.
 
-The signs alternate. So $Z$ has a zero between each two neighbors, and $\zeta$ has ten different zeros on the critical line. If $p$ is the right end of its interval, a zero $\frac12 + i\gamma_\rho$ and its conjugate add $\frac{1}{1/4 + \gamma_\rho^2} \ge \frac{1}{1/4 + p^2}$ to the sum of $\operatorname{Re} \frac1\rho$. The ten right ends $14.2, 21.1, \dots, 49.8$ give together at least $0.01344$. By @eq:anzf-b-sum and @eq:anzf-b-value the sum over all zeros is less than $0.02310$. So all the other zeros together add less than $0.00966$.
+The signs alternate. So $Z$ has a zero between any two neighbors, and $\zeta$ has ten different zeros on the critical line. If $p$ is the right end of its interval, a zero $\frac12 + i\gamma_\rho$ and its conjugate add $\frac{1}{1/4 + \gamma_\rho^2} \ge \frac{1}{1/4 + p^2}$ to the sum of $\operatorname{Re} \frac1\rho$. The ten right ends $14.2, 21.1, \dots, 49.8$ give together at least $0.01344$. By @eq:anzf-b-sum and @eq:anzf-b-value the sum over all zeros is less than $0.02310$. So all the other zeros together add less than $0.00966$.
 
 *Step 2: zeros on the line below 14.* At $s = \frac12 + it$ we have $s (s - 1) = -(\frac14 + t^2)$, and @eq:anzf-xi gives
 $$ \xi\big( \tfrac12 + it \big) = -\tfrac12 \big( \tfrac14 + t^2 \big) \, \pi^{-1/4} \, \big| \Gamma\big( \tfrac14 + \tfrac{it}{2} \big) \big| \, Z(t) . $$ {#eq:anzf-xi-hardy}
 So $\xi(\frac12 + 14i) > 0$, since $Z(14) < 0$. Also $\xi(\frac12) > 0$, since $\zeta(\frac12) < 0$. A real function changes its sign exactly at its zeros of odd order. So the number of zeros with $0 < t < 14$, counted with their orders, is even. If it is not $0$, there are at least two, and with their conjugates they add at least $\frac{2}{1/4 + 14^2} = 0.01019\ldots$ This is more than $0.00966$. So there are none.
 
-*Step 3: zeros off the line.* Let $\rho = \beta + i\gamma_\rho$ be such a zero with $|\gamma_\rho| \le 14$. By @eq:anzf-negative it is not real. So by @prop:anzf-zeros there are four different zeros $\beta \pm i\gamma_\rho$ and $1 - \beta \pm i\gamma_\rho$. They add
-$$ \frac{2\beta}{\beta^2 + \gamma_\rho^2} + \frac{2 (1 - \beta)}{(1 - \beta)^2 + \gamma_\rho^2} \ge \frac{2\beta + 2 (1 - \beta)}{1 + \gamma_\rho^2} \ge \frac{2}{197} = 0.01015\ldots $$
+*Step 3: zeros off the line.* Let $\rho = \beta_\rho + i\gamma_\rho$ be such a zero with $|\gamma_\rho| \le 14$. By @eq:anzf-negative it is not real. So by @prop:anzf-zeros there are four different zeros $\beta_\rho \pm i\gamma_\rho$ and $1 - \beta_\rho \pm i\gamma_\rho$. They add
+$$ \frac{2\beta_\rho}{\beta_\rho^2 + \gamma_\rho^2} + \frac{2 (1 - \beta_\rho)}{(1 - \beta_\rho)^2 + \gamma_\rho^2} \ge \frac{2\beta_\rho + 2 (1 - \beta_\rho)}{1 + \gamma_\rho^2} \ge \frac{2}{197} = 0.01015\ldots $$
 This is more than $0.00966$, so there is none.
 :::
 

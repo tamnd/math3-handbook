@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.84pt" height="147.67pt" viewBox="0 0 377.84 147.67">
 <!-- figure c1-qdr-gauss-vs-cc from figs/C1/c1-qdr-gauss-vs-cc.py, function compare; fig:qdr-gauss-vs-cc -->
-<metadata id="m3-figure">{"name": "c1-qdr-gauss-vs-cc", "source": "figs/C1/c1-qdr-gauss-vs-cc.py", "function": "compare", "labels": ["fig:qdr-gauss-vs-cc"], "sha256": "bac2121c015b5123976085c6bf60c22c5f2e0cba37708ac780c7fef587c56f7c", "alt": "Three panels of the error against the number of points N, from 0 to 65, on scales of powers of ten. Black dots are Gauss and accent hollow dots Clenshaw-Curtis. (a) For e^x both fall steeply to 10^-16, Gauss by N = 7 and Clenshaw-Curtis by N = 13. (b) For 1/(1 + 16 x^2) the two sets of dots fall together along a straight line to about 10^-13. (c) For |x|^3 the two sets fall together, slowly, to about 10^-7."}</metadata>
+<metadata id="m3-figure">{"name": "c1-qdr-gauss-vs-cc", "source": "figs/C1/c1-qdr-gauss-vs-cc.py", "function": "compare", "labels": ["fig:qdr-gauss-vs-cc"], "sha256": "dfab945865e9d3d9ba1bd5eeb664addda512c18b3dd4765c1f62df3e2455dfd3", "alt": "Three panels of the error against the number of points N, from 0 to 65, on scales of powers of ten. Black dots are Gauss and accent hollow dots Clenshaw-Curtis. (a) For e^x both fall steeply to 10^-16, Gauss by N = 7 and Clenshaw-Curtis by N = 13. (b) For 1/(1 + 16 x^2) the two sets of dots fall together along a straight line until about N = 45; then Gauss goes on to about 10^-14, and Clenshaw-Curtis bends away to about 10^-12. (c) For |x|^3 the two sets fall together, slowly, to about 10^-7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,3 @@
+# The alt text of figs/P5/p5-entr-concave.py in Vietnamese.
+alt:
+  p5-entr-concave: "Ba đường trên đoạn từ 0 đến 1. Đường thấp nhất là một đoạn thẳng nét đứt từ 0.469 đến 0.722. Hai đường kia là các đường cong hình vòm có cùng hai đầu: cận trên vẽ nét đứt, và entropy của hỗn hợp vẽ nét liền, nằm thấp hơn cận trên một chút. Tại 1/2 các đường có các chấm ở độ cao 0.595, 1.595 và 1.458."

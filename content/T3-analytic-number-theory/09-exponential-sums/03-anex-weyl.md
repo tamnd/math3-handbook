@@ -2,7 +2,7 @@
 title: Weyl's method
 ---
 
-The phase $n^2\alpha$ changes from $n$ to $n + 1$ by $(2n + 1)\alpha$, and this runs through all values modulo 1. Weyl's idea is to look at $|S|^2$ instead of $S$. In the square we find products of two terms, and their phase is a difference.
+The phase $n^2\alpha$ changes from $n$ to $n + 1$ by $(2n + 1)\alpha$, and for irrational $\alpha$ this comes near every value modulo 1. Weyl's idea is to look at $|S|^2$ instead of $S$. In the square we find products of two terms, and their phase is a difference.
 
 ## The square of a sum
 
@@ -40,7 +40,7 @@ Let $K = 2^{k - 1}$. If $q > N^k$, the bracket is larger than 1, and the trivial
 
 *Step 1: linear sums.* By @lem:anex-differencing and @lem:anex-geometric $|S|^K$ is at most $(2N)^{K - k}$ times the sum of $\min(N, \frac12 \lVert k! \, h_1 \cdots h_{k - 1} \alpha \rVert^{-1})$ over the $h_i$.
 
-*Step 2: one variable.* If the product of the $h_i$ is 0, then one of them is 0. There are at most $(k - 1) (2N)^{k - 2}$ such choices, and each gives $N$. In the other terms put $m = k! \, |h_1 \cdots h_{k - 1}|$, so $1 \le m \le k! \, N^{k - 1}$. A given $m$ comes from at most $2^{k - 1} \tau(m)^{k - 1}$ choices, since each $|h_i|$ divides $m$. This is $O_{k, \varepsilon}(N^\varepsilon)$ by the *divisor bound* $\tau(m) = O_\varepsilon(m^\varepsilon)$ for each $\varepsilon > 0$. (Proof: $\tau(m) m^{-\varepsilon}$ is the product of the numbers $\frac{j + 1}{p^{j\varepsilon}}$ over the prime powers $p^j$ in $m$. If $p^\varepsilon \ge 2$, such a number is at most $\frac{j + 1}{2^j} \le 1$. For each of the finitely many other primes it is bounded.) Hence $|S|^K = O_{k, \varepsilon}(N^{K - k + \varepsilon} (N^{k - 1} + \sum_m \min(N, \frac{1}{2 \lVert m\alpha \rVert})))$ with the sum over $m \le k! \, N^{k - 1}$.
+*Step 2: one variable.* If the product of the $h_i$ is 0, then at least one of them is 0. There are at most $(k - 1) (2N)^{k - 2}$ such choices, and each gives $N$. In the other terms put $m = k! \, |h_1 \cdots h_{k - 1}|$, so $1 \le m \le k! \, N^{k - 1}$. A given $m$ comes from at most $2^{k - 1} \tau(m)^{k - 1}$ choices, since each $|h_i|$ divides $m$. This is $O_{k, \varepsilon}(N^\varepsilon)$ by the *divisor bound* $\tau(m) = O_\varepsilon(m^\varepsilon)$ for each $\varepsilon > 0$. (Proof: $\tau(m) m^{-\varepsilon}$ is the product of the numbers $\frac{j + 1}{p^{j\varepsilon}}$ over the prime powers $p^j$ in $m$. If $p^\varepsilon \ge 2$, such a number is at most $\frac{j + 1}{2^j} \le 1$. For each of the finitely many other primes it is bounded.) Hence $|S|^K = O_{k, \varepsilon}(N^{K - k + \varepsilon} (N^{k - 1} + \sum_m \min(N, \frac{1}{2 \lVert m\alpha \rVert})))$ with the sum over $m \le k! \, N^{k - 1}$.
 
 *Step 3: the sum of the minima.* By @lem:anex-sum-minima (a) the sum over $m$ is at most $(k! \, N^{k - 1} q^{-1} + 1) (3N + q \log 8q)$. This is $O_{k, \varepsilon}(N^\varepsilon (N^k q^{-1} + N^{k - 1} + N + q))$, because $\log 8q = O_{k, \varepsilon}(N^\varepsilon)$ for $q \le N^k$ and $N \ge 2$. (For $N = 1$ the theorem says nothing.) Since $k \ge 2$, the term $N$ is at most $N^{k - 1}$. Together
 $$ |S|^K = O_{k, \varepsilon}\Big( N^{K + 2\varepsilon} \Big( \frac1q + \frac1N + \frac{q}{N^k} \Big) \Big) . $$

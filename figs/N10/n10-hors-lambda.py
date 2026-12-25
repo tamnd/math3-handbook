@@ -45,4 +45,4 @@ def lam(c):
         c.path([p, q], color="accent", width=style.CURVE)
         c.point((0, 2 ** -n), r=1.0)
         if n < 3:
-            c.label(q, names[n], pos="right", size="footnotesize")
+            c.label(q, names[n], pos="above right" if n == 1 else "right", size="footnotesize")

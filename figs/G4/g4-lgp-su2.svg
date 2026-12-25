@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.77pt" height="169.38pt" viewBox="0 0 347.77 169.38">
 <!-- figure g4-lgp-su2 from figs/G4/g4-lgp-su2.py, function su2; fig:lgp-su2 -->
-<metadata id="m3-figure">{"name": "g4-lgp-su2", "source": "figs/G4/g4-lgp-su2.py", "function": "su2", "labels": ["fig:lgp-su2"], "sha256": "2d2445654ae07c3645aed472a5dffca6f02fe2f53dd8f624a4a43836b8367af0", "alt": "Two panels. On the left, a faint sphere with a circle drawn around it through its top and bottom, and three pairs of opposite points on the circle, each pair in its own colour. On the right, two circles with one centre: seven points on the outer circle, evenly spaced all the way around, are joined by thin spiral arcs to seven points on the inner circle that cover only its upper half."}</metadata>
+<metadata id="m3-figure">{"name": "g4-lgp-su2", "source": "figs/G4/g4-lgp-su2.py", "function": "su2", "labels": ["fig:lgp-su2"], "sha256": "adbd87f449e93ee16d7a1e28cbbd980b372fffd91d9f383e973b0282f177cd7d", "alt": "Two panels. On the left, a faint sphere with a circle drawn around it through its top and bottom, and three pairs of opposite points on the circle, each pair in its own colour. On the right, two circles with one centre: six points on the outer circle, evenly spaced all the way around, are joined by seven thin spiral arcs to seven points on the inner circle that cover only its upper half; the rightmost outer point is joined to two of them, 1 and -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

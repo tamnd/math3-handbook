@@ -39,8 +39,8 @@ The second way explains the formula. The [[tent-map|tent map]] $x \mapsto 1 - \l
 :::
 
 ::: example ex:mps-gauss (The Gauss map)
-Let $Gx = \frac1x - \lfloor \frac1x \rfloor$ on $(0, 1)$, with $Gx = 0$ replaced by any other value. The branch on $(\frac{1}{n+1}, \frac1n)$ gives the preimage $x = \frac{1}{n + y}$ of $y$ for $n = 1, 2, \dots$, and $\lvert G'(x) \rvert = x^{-2} = (n + y)^2$. Take $\rho(x) = \frac{1}{\ln 2} \cdot \frac{1}{1 + x}$. Then
-$$ \mathcal{L} \rho(y) = \frac{1}{\ln 2} \sum_{n \ge 1} \frac{1}{(n + y)^2} \cdot \frac{n + y}{n + y + 1} = \frac{1}{\ln 2} \sum_{n \ge 1} \left( \frac{1}{n + y} - \frac{1}{n + y + 1} \right) = \frac{1}{\ln 2} \cdot \frac{1}{1 + y} . $$
+Let $Gx = \frac1x - \lfloor \frac1x \rfloor$ on $(0, 1)$, with $Gx = 0$ replaced by any other value. The branch on $(\frac{1}{n+1}, \frac1n)$ gives the preimage $x = \frac{1}{n + y}$ of $y$ for $n = 1, 2, \dots$, and $\lvert G'(x) \rvert = x^{-2} = (n + y)^2$. Take $\rho(x) = \frac{1}{\log 2} \cdot \frac{1}{1 + x}$. Then
+$$ \mathcal{L} \rho(y) = \frac{1}{\log 2} \sum_{n \ge 1} \frac{1}{(n + y)^2} \cdot \frac{n + y}{n + y + 1} = \frac{1}{\log 2} \sum_{n \ge 1} \left( \frac{1}{n + y} - \frac{1}{n + y + 1} \right) = \frac{1}{\log 2} \cdot \frac{1}{1 + y} . $$
 So $\rho$ is invariant, and $\int_0^1 \rho \, dm = 1$. Chapter 6 uses this density to count the digits of continued fractions.
 :::
 

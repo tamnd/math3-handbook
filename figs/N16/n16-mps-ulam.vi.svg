@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.26pt" height="137.75pt" viewBox="0 0 374.26 137.75">
 <!-- figure n16-mps-ulam from figs/N16/n16-mps-ulam.py, function ulams; fig:mps-ulam -->
-<metadata id="m3-figure">{"name": "n16-mps-ulam", "source": "figs/N16/n16-mps-ulam.py", "function": "ulams", "labels": ["fig:mps-ulam"], "sha256": "bd867bbbb6b56b89ab678b0c15b5f5574de250692668b5456d530bc655b709b3", "alt": "Three panels with a step curve and a dashed curve with two levels, 1.17 on the left of 0.62 and 0.72 on the right. The step curve with 16 cells differs from the dashed one near the jump, with 64 cells it has smaller steps, and with 256 cells the two curves are nearly the same."}</metadata>
+<metadata id="m3-figure">{"name": "n16-mps-ulam", "source": "figs/N16/n16-mps-ulam.py", "function": "ulams", "labels": ["fig:mps-ulam"], "sha256": "b5f74f71cc62e11bcb21d5a3d1e0ee10941fc17f386944c9c8cead55c21ca953", "alt": "Three panels with a step curve and a dashed curve with two levels, 1.17 on the left of 0.62 and 0.72 on the right. The step curve with 16 cells differs from the dashed one near the jump and near both ends, with 64 cells it has smaller steps, and with 256 cells the two curves are nearly the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

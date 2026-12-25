@@ -1,0 +1,12 @@
+key: csiszar1975
+type: article
+authors: [Imre Csiszár]
+title: I-divergence geometry of probability distributions and minimization problems
+journal: The Annals of Probability
+volume: 3
+number: 1
+year: 1975
+pages: 146-158
+doi: 10.1214/aop/1176996454
+open: true
+note: Studies the law nearest to a given law in a convex set of laws, with the inequality for three laws.

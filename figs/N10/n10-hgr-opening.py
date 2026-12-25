@@ -91,10 +91,10 @@ for O in NL:
     assert len(O) >= 4
     assert all(side(p) * side(q) < 0 for p, q in zip(O, O[1:]) if math.hypot(*p) < 0.2 and math.hypot(*q) < 0.2)
 
-ALT = ("Two square panels centred on the fixed point. Left: two accent curves cross at the centre, a steep one, the "
-       "stable curve, and a shallow one that bends, the unstable curve; four orbits of dots come in along the steep "
-       "curve and leave along the shallow one, hopping from one side to the other at each step. Right: the same "
-       "picture for the linear map, with two straight accent lines in place of the curves.")
+ALT = ("Two square panels centred on the fixed point. Left: two accent curves cross at the centre, a steep one that "
+       "bends a little, the stable curve, and a shallow one that is almost straight, the unstable curve; four orbits "
+       "of dots come in along the steep curve and leave along the shallow one, hopping from one side to the other at "
+       "each step. Right: the same picture for the linear map, with two straight accent lines in place of the curves.")
 
 
 @figure("n10-hgr-opening", size=(FULL, 2.7), panels=2, share=False, alt=ALT)

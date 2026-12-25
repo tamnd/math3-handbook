@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.8pt" height="203.11pt" viewBox="0 0 259.8 203.11">
 <!-- figure c8-lagm-opening from figs/C8/c8-lagm-opening.py, function opening; fig:lagm-opening -->
-<metadata id="m3-figure">{"name": "c8-lagm-opening", "source": "figs/C8/c8-lagm-opening.py", "function": "opening", "labels": ["fig:lagm-opening"], "sha256": "2b0787a121a0ea3a8f20545df74f0de0dcc9c5c840baf7e345281872c67eee4a", "alt": "A shaded torus seen from above and from the side. A smooth curve starts at a dot, with a sharp turn, and winds over the surface with several loops. Its parts behind the torus are dashed. Two arrows show the directions of the angles: theta one runs along the ring around the axis, and theta two runs around the tube."}</metadata>
+<metadata id="m3-figure">{"name": "c8-lagm-opening", "source": "figs/C8/c8-lagm-opening.py", "function": "opening", "labels": ["fig:lagm-opening"], "sha256": "669dc1d61e9e61bb5981c984500e5f2e27a394be44f3f057c08fb7355977648c", "alt": "A shaded torus seen from above and from the side. A curve starts at a dot, winds over the surface with several loops and ends in a small hook. Its parts behind the torus are dashed. Two arrows show the directions of the angles: theta one runs along the ring around the axis, and theta two runs around the tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

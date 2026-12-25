@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.37pt" height="168.5pt" viewBox="0 0 353.37 168.5">
 <!-- figure a4-noeth-chain from figs/A4/a4-noeth-chain.py, function chain; fig:noeth-chain -->
-<metadata id="m3-figure">{"name": "a4-noeth-chain", "source": "figs/A4/a4-noeth-chain.py", "function": "chain", "labels": ["fig:noeth-chain"], "sha256": "97e5c29fd2cd744d1bfc5f0cbec3df5f6ef9e229f3f258dfbd3ffe30f4a8e1c4", "alt": "Two panels. Left: four rows of the integers 0 to 12, from bottom to top the ideals (12), (6), (3) and (1); each row marks the multiples of its generator, and the label on the left says which generator the step adds: 18, then 15, then 10. The top row marks every integer, and the chain stops. Right: a column of the ideals (x_1), (x_1, x_2), (x_1, x_2, x_3), (x_1, ..., x_4) joined by upward arrows marked as strict, with dots above to show that it never stops."}</metadata>
+<metadata id="m3-figure">{"name": "a4-noeth-chain", "source": "figs/A4/a4-noeth-chain.py", "function": "chain", "labels": ["fig:noeth-chain"], "sha256": "8fff4255cdba4ac46675f5650c8e14369b2504ffe0b4d0cbd577ae916929a785", "alt": "Two panels. Left: four rows of the integers 0 to 12, from bottom to top the ideals (12), (6), (3) and (1); each row marks the multiples of its generator, and the label on the right says which generator the step adds: 18, then 15, then 10. The top row marks every integer, and the chain stops. Right: a column of the ideals (x_1), (x_1, x_2), (x_1, x_2, x_3), (x_1, ..., x_4) joined by upward arrows marked as strict, with dots above to show that it never stops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

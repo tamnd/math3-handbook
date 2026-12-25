@@ -38,9 +38,10 @@ assert all(a > b for a, b in zip(D, D[1:]))
 Q = [b / a for a, b in zip(D, D[1:])]
 assert all(a > b > 2 ** (-1 / 6) for a, b in zip(Q, Q[1:])) and Q[-1] - 2 ** (-1 / 6) < 0.006
 
-ALT = ("Two panels. Left: the curve |x|^(-1/2) with a pole at 0 over (-1/2, 1/2), and two partial sums that wave about it "
-       "and have finite peaks at 0, a low one for N = 4 and a higher one for N = 16. Right: dots for the distance in "
-       "the norm of L^(3/2) against N = 1, 2, 4, ..., 64 on a logarithmic scale; they decrease slowly.")
+ALT = ("Two panels. Left: the curve |x|^(-1/2) with a pole at 0 over (-1/2, 1/2), and two partial sums that wave "
+       "about it and have finite peaks at 0, a low one for N = 4 and a higher one for N = 16. Right: dots for the "
+       "distance in the norm of L^(3/2) against N = 1, 2, 4, ..., 64 on a logarithmic scale; they decrease slowly "
+       "and from N = 16 on lie on a dashed falling curve.")
 
 
 @figure("n13-hht-partial-sums", size=(FULL * 0.95, 2.4), panels=2, share=False, aspect="auto", alt=ALT)

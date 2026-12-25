@@ -50,8 +50,8 @@ Y0, Y1 = -5.0, 1.0
 ALT = ("Two panels. (a) The nested diamonds |x| + 2|y| = 1, 2, 3 and 4 around the origin and a path of 24 iterates "
        "from (2, 1). The path jumps to (1, -1), then zigzags across the x axis, back and forth between points above "
        "and below the axis, and creeps toward the origin. (b) Against k from 1 to 1000 on logarithmic axes: the "
-       "values f(x_k) jump up and down between two bands, the best value so far falls from 4 to about 10^-5, and the "
-       "dashed bound of order 1/sqrt(k) stays above both.")
+       "values f(x_k) jump up and down between two bands, the best value so far falls from 3 to about 2 10^-5, and "
+       "the dashed bound of order 1/sqrt(k) stays above both.")
 
 
 @figure("c4-prox-subgradient", size=(FULL, 2.4), panels=2, share=False, alt=ALT)

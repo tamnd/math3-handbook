@@ -1,0 +1,3 @@
+# The alt text of figs/D14/d14-spcx-registers.py in Vietnamese.
+alt:
+  d14-spcx-registers: "Một bảng có ba hàng X, Y, Z và 17 cột. Cột đầu tiên là 3, 1, 2. Sau đó là bốn vòng với lambda từ 1 đến 4, mỗi vòng có bốn cột: nhân với lambda, cộng các bit, Z trừ f, và trở về. Cuối mỗi vòng, X là 3 và Y là 1. Hàng Z có 2, rồi 0 sau vòng thứ nhất, 4 sau vòng thứ hai, 1 sau vòng thứ ba và 3 sau vòng thứ tư. Trong mỗi cột sau cột đầu tiên, các ô mà bước này đã ghi vào có màu nền."

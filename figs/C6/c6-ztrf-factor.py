@@ -40,9 +40,9 @@ assert np.allclose(ENERGY, [[1, 2.69, 3.7716, 3.874], [0.25, 2.21, 3.4644, 3.874
 assert all((ENERGY[0] >= e - 1e-12).all() for e in ENERGY)
 
 ALT = ("Three plots. The first shows the unit circle with three dots inside and three small circles outside, and a "
-       "line from each dot to its mirror image. The second is a positive curve from 0 to pi that is "
-       "small up to about pi/3, with its lowest value near 1, and high near pi. The third shows four rising curves over the taps 0 to 3 that end at 3.874. The solid one is "
-       "above the three others at the first three taps.")
+       "line from each dot to its mirror image. The second is a positive curve from 0 to pi that is small up to "
+       "about pi/3, with its lowest point near the frequency 1, and high near pi. The third shows four rising curves "
+       "over the taps 0 to 3 that end at 3.874. The solid one is above the three others at the first three taps.")
 
 
 @figure("c6-ztrf-factor", size=(FULL, 1.95), panels=3, aspect="equal", alt=ALT)

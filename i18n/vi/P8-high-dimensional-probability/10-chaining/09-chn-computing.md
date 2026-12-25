@@ -1,7 +1,7 @@
 ---
 title: "Tính tổng entropy"
 source: content/P8-high-dimensional-probability/10-chaining/09-chn-computing.md
-source_hash: "64b7d0d1"
+source_hash: "6b7163db"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Cho $T = \{t_1, \ldots, t_V\}$. Cho $G(\varepsilon)$ là số $j$ nhỏ nhất c
 :::
 
 ::: proof
-Trong số các tâm, $j = G(\varepsilon)$ tâm đầu tiên tạo thành một lưới bán kính $\varepsilon$, vì $\rho_j < \varepsilon$. Với $j \ge 2$, mỗi tâm $c_i$ với $i \le j$ có khoảng cách $\rho_{i-1} \ge \rho_{j-1} \ge \varepsilon$ đến các tâm trước đó. Vậy $G(\varepsilon) \le P(T, d, \varepsilon) \le N(T, d, \varepsilon/2)$ theo @prop:rmn-packing. Tích phân của $\sqrt{\log N(T, d, \varepsilon/2)}$ là $2I$. Với $\rho_{j+1} < \varepsilon \le \rho_j$, ta có $G(\varepsilon) = j + 1$, và từ đó suy ra công thức cho $Q$.
+Trong số các tâm, $j = G(\varepsilon)$ tâm đầu tiên tạo thành một lưới bán kính $\varepsilon$, vì $\rho_j < \varepsilon$. Với $j \ge 2$, mỗi tâm $c_i$ với $2 \le i \le j$ có khoảng cách $\rho_{i-1} \ge \rho_{j-1} \ge \varepsilon$ đến các tâm trước đó. Vậy $G(\varepsilon) \le P(T, d, \varepsilon) \le N(T, d, \varepsilon/2)$ theo @prop:rmn-packing. Tích phân của $\sqrt{\log N(T, d, \varepsilon/2)}$ là $2I$. Với $\rho_{j+1} < \varepsilon \le \rho_j$, ta có $G(\varepsilon) = j + 1$, và từ đó suy ra công thức cho $Q$.
 :::
 
 Với $X_t = \langle g, t \rangle$, suy ra $w(T) \le 4 \sqrt2 \, I \le 4 \sqrt 2 \, Q$. Các khoảng cách đến tập các tâm được giữ trong một danh sách, nên chi phí nhiều nhất là chừng $V^2$ lần tính khoảng cách.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.87pt" height="182.43pt" viewBox="0 0 182.87 182.43">
 <!-- figure a1-row-picture-2d from figs/A1/a1-row-picture-2d.py; fig:row-picture-2d -->
-<metadata id="m3-figure">{"name": "a1-row-picture-2d", "source": "figs/A1/a1-row-picture-2d.py", "function": "", "labels": ["fig:row-picture-2d"], "sha256": "ad85d9ec55b889fe8bb0db531a0907d4e9f4eb15e25f17b04b7c2a23a7fc578d"}</metadata>
+<metadata id="m3-figure">{"name": "a1-row-picture-2d", "source": "figs/A1/a1-row-picture-2d.py", "function": "", "labels": ["fig:row-picture-2d"], "sha256": "ad85d9ec55b889fe8bb0db531a0907d4e9f4eb15e25f17b04b7c2a23a7fc578d", "alt": "Two lines on a grid, the rising line x - 2y = 1 and the steep falling line 3x + 2y = 11. They cross at the marked point (3, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
