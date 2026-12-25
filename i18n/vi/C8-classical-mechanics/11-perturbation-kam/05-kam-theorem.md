@@ -1,7 +1,7 @@
 ---
 title: "Định lý KAM"
 source: content/C8-classical-mechanics/11-perturbation-kam/05-kam-theorem.md
-source_hash: "b814d9ef"
+source_hash: "94734d00"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Năm 1954 Kolmogorov công bố rằng phần lớn các xuyến bất biến t�
 ::: definition def:kam-nondegenerate (Điều kiện không suy biến Kolmogorov)
 Hàm Hamilton khả tích $H_0(I)$ thỏa mãn **điều kiện không suy biến Kolmogorov** trên $D$ nếu
 $$ \det\frac{\partial^2H_0}{\partial I^2}(I) \ne 0 \qquad \text{với mọi } I \in D . $$ {#eq:kam-nondegenerate}
+:::
+
+::: lean def:kam-nondegenerate
 :::
 
 Ma trận này là đạo hàm của ánh xạ tần số $\nu = \partial H_0/\partial I$. Vậy theo @thm:inverse-function ánh xạ là một vi phôi địa phương, và gần mỗi vectơ tần số có các vectơ Diophantus thuộc về một xuyến nào đó.

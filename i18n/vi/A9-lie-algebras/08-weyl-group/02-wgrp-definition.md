@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Weyl"
 source: content/A9-lie-algebras/08-weyl-group/02-wgrp-definition.md
-source_hash: "faf83c10"
+source_hash: "3c7db813"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Theo định nghĩa, **nhóm Weyl** $W = W(\Phi)$ của một hệ nghiệm $\Ph
 
 Vì $s_\alpha^{-1} = s_\alpha$, các phần tử của $W$ là các tích $s_{\beta_1}s_{\beta_2}\cdots s_{\beta_k}$ với $\beta_1, \dots, \beta_k \in \Phi$. Tích rỗng là $e$. Với hệ nghiệm của một đại số Lie nửa đơn, $W$ được gọi là nhóm Weyl của đại số đó.
 
-::: proposition prop:wgrp-finite (Tác động trên các nghiệm)
+::: proposition prop:wgrp-finite (Tác động trên các nghiệm) {lean="none: thư viện này chỉ có phần thứ nhất, rằng W giữ các dạng bất biến và hoán vị các nghiệm, chưa có việc W hữu hạn và công thức liên hợp các phép phản xạ"}
 Cho $w \in W$.
 
 1. $w$ giữ nguyên tích trong, $w\Phi = \Phi$, và $\langle wv, w\alpha\rangle = \langle v, \alpha\rangle$ với $v \in E$ và $\alpha \in \Phi$.
@@ -35,9 +35,6 @@ Cho $w \in W$.
 3. Với $v \in E$ ta có
 $$ ws_\alpha w^{-1}(v) = w\bigl(w^{-1}v - \langle w^{-1}v, \alpha\rangle\alpha\bigr) = v - \langle v, w\alpha\rangle w\alpha = s_{w\alpha}(v) , $$ {#eq:wgrp-conjugate}
 trong đó phần 1 cho $\langle w^{-1}v, \alpha\rangle = \langle v, w\alpha\rangle$.
-:::
-
-::: lean prop:wgrp-finite
 :::
 
 Phần 3 nói rằng $w$ mang gương của $\alpha$ đến gương của $w\alpha$. Ta dùng công thức này trong gần như mọi chứng minh dưới đây.

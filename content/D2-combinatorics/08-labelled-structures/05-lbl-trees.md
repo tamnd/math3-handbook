@@ -47,7 +47,7 @@ There are $n^n$ mappings of $[n]$, by the count of functions of D1. @fig:lbl-map
 The functional graph of a mapping of $[12]$. It has two components. The cyclic points 3, 7 and 11 form a cycle, and the cyclic point 5 is a fixed point. Each cyclic point is the root of a tree of points that reach it first, and each tree has its own colour. The arcs point towards the cycles.
 :::
 
-::: theorem thm:lbl-mappings (Mappings)
+::: theorem thm:lbl-mappings (Mappings) {lean="none: this library has only the number of mappings, not the decomposition and the series"}
 Let $\mathcal{M}$ be the class of the mappings, with $m_n = n^n$. Then $\mathcal{M} \cong \operatorname{SET}(\operatorname{CYC}(\mathcal{T}))$, and
 $$ M(x) = \sum_{n \ge 0} n^n \frac{x^n}{n!} = \frac{1}{1 - T(x)} . $$ {#eq:lbl-mappings}
 The connected mappings, whose functional graph is connected as an undirected graph, have the series $\log \frac{1}{1 - T(x)}$.
@@ -59,9 +59,6 @@ Let $f$ be a mapping of $[n]$, and let $Z$ be its set of cyclic points. If $i \i
 For $c \in Z$, the points $i$ with $r(i) = c$ and the arcs from $i$ to $f(i)$ for $i \ne c$ form a tree with the root $c$. Indeed, each such $i \ne c$ has one arc towards $c$, and the path from $i$ ends at $c$. So $f$ gives a set of cycles, the cycles of $f$ on $Z$, in which each cyclic point carries a rooted tree. Conversely, such a set of cycles of trees gives back $f$: send each non-root point to its parent, and each root to the next root on its cycle. These maps are inverse to each other. So $\mathcal{M} \cong \operatorname{SET}(\operatorname{CYC}(\mathcal{T}))$, and the series is $\exp \log \frac{1}{1 - T} = \frac{1}{1 - T}$.
 
 A component of the functional graph is one cycle of trees. So the connected mappings form $\operatorname{CYC}(\mathcal{T})$, with the series $\log \frac{1}{1 - T}$.
-:::
-
-::: lean thm:lbl-mappings
 :::
 
 For $n = 3$, @eq:lbl-mappings gives $3! \, [x^3] (T + T^2 + T^3) = 6 \bigl( \frac32 + 2 + 1 \bigr) = 27 = 3^3$. The connected mappings of $[n]$ number $1, 3, 17, 142, 1569$ for $n \le 5$. In `examples/D2/labelled` the function `Mappings` computes $T$ by iterating $T \gets x \exp T$, and then the coefficients of $1/(1 - T)$. The test checks them against $n^n$ for $n \le 11$.

@@ -48,7 +48,7 @@ So $\int_0^1 \big( w(S_t, \bar S_t) - \sqrt{2 R(y)} \operatorname{vol} S_t \big)
 
 ## The inequality
 
-::: theorem thm:spc-cheeger (Cheeger inequality)
+::: theorem thm:spc-cheeger (Cheeger inequality) {lean="none: this library has only the lower bound, not the upper bound"}
 Let $W$ be a similarity graph with all degrees positive, and let $\lambda_2 = \lambda_2(L_{\mathrm{sym}})$. Then
 $$ \frac{\lambda_2}{2} \le \varphi(G) \le \sqrt{2 \lambda_2} . $$
 Moreover, let $g$ be an eigenvector of $L_{\mathrm{rw}}$ for $\lambda_2$ with $g^{\mathsf T} D \mathbf{1} = 0$, and order the vertices so that $g_{v_1} \le \dots \le g_{v_n}$. Then one of the sets $\{v_1, \dots, v_j\}$ with $1 \le j < n$ has conductance at most $\sqrt{2 \lambda_2}$.
@@ -66,9 +66,6 @@ $$ (z_i - z_j)^2 \ge (z^+_i - z^+_j)^2 + (z^-_i - z^-_j)^2 . $$
 When $z_i$ and $z_j$ have the same sign, one term on the right is 0 and the other is the left side. When $z_i > 0 > z_j$, the left side is $(z_i + \lvert z_j \rvert)^2 \ge z_i^2 + z_j^2$, which is the right side. Summing over the edges gives $z^{\mathsf T} L z \ge (z^+)^{\mathsf T} L z^+ + (z^-)^{\mathsf T} L z^-$. The supports of $z^+$ and $z^-$ are disjoint, so $z^{\mathsf T} D z = (z^+)^{\mathsf T} D z^+ + (z^-)^{\mathsf T} D z^-$. For $a_1, a_2 \ge 0$ and $b_1, b_2 > 0$, $(a_1 + a_2) / (b_1 + b_2) \ge \min(a_1 / b_1, a_2 / b_2)$. So one of $z^+$ and $z^-$ is not zero and has Rayleigh quotient at most $R(z) \le \lambda_2$. If one of them is zero, the other equals $\pm z$.
 
 Call this vector $y$. Its support has volume at most $\operatorname{vol} V / 2$, so @prop:spc-sweep applies and gives a level set $S$ with $\varphi(S) \le \sqrt{2 \lambda_2}$. For $y = z^+$ the level sets are $\{ i : g_i > m + \sqrt t \}$, the last vertices in the order. For $y = z^-$ they are $\{ i : g_i < m - \sqrt t \}$, the first vertices. Since $\varphi(S) = \varphi(\bar S)$, in both cases a set $\{v_1, \dots, v_j\}$ has conductance at most $\sqrt{2 \lambda_2}$.
-:::
-
-::: lean thm:spc-cheeger
 :::
 
 Both sides of the inequality are tight up to constants. For the hypercube $Q_d$ the left side is attained: $\lambda_2 = 2/d$ and $\varphi = 1/d$. For the cycle $C_n$ with $n$ even, $\lambda_2 = 1 - \cos(2\pi/n)$ is about $2 \pi^2 / n^2$, while $\varphi = 2/n$ is about $\sqrt{2 \lambda_2} / \pi$. So the square root cannot be removed (@exr:spc-cheeger-tight).

@@ -50,7 +50,7 @@ The true distribution function of $\sqrt n(\bar X_n - 1)$ for the exponential la
 
 Let $X_1, \dots, X_n$ be uniform on $(0, \theta)$. The maximum $X_{(n)}$ estimates $\theta$, and its error $\theta - X_{(n)}$ is of order $\frac1n$ (Chapter 3). The bootstrap copy of the error is $X_{(n)} - X_{(n)}^*$, where $X_{(n)}^*$ is the largest value of a resample.
 
-::: theorem thm:boot-max-fails (The bootstrap of the maximum fails)
+::: theorem thm:boot-max-fails (The bootstrap of the maximum fails) {lean="none: this library has only the chance that the resample keeps the maximum, not the comparison with the true law"}
 Let $X_1, \dots, X_n$ be i.i.d. uniform on $(0, \theta)$. For every sample with distinct values,
 $$ P^*\big( X_{(n)}^* = X_{(n)} \big) = 1 - \Big( 1 - \frac1n \Big)^n \ge 1 - e^{-1} , $$
 and this probability tends to $1 - e^{-1} \approx 0.632$. The true law of $n(\theta - X_{(n)})$ has no atom: for $0 \le t \le n\theta$,
@@ -62,9 +62,6 @@ So the bootstrap distribution function of $n(X_{(n)} - X_{(n)}^*)$ differs from 
 The resample misses the largest data value exactly when none of the $n$ independent indices $J_j$ points to it. Each index misses it with the probability $1 - \frac1n$, so $P^*(X_{(n)}^* < X_{(n)}) = (1 - \frac1n)^n$. Since $\ln(1 - u) \le -u$, we get $(1 - \frac1n)^n \le e^{-1}$, and @lem:clt-exp-limit with $c_n = -1$ gives the limit $e^{-1}$.
 
 For the true law, $n(\theta - X_{(n)}) > t$ exactly when all $X_i < \theta - \frac tn$. This has the probability $(1 - \frac{t}{n\theta})^n$, and @lem:clt-exp-limit with $c_n = -\frac t\theta$ gives the limit. At $t = 0$ the true distribution function is 0, while the bootstrap one is $P^*(X_{(n)}^* = X_{(n)}) \ge 1 - e^{-1}$.
-:::
-
-::: lean thm:boot-max-fails
 :::
 
 @fig:boot-max shows the jump at 0 for one sample.

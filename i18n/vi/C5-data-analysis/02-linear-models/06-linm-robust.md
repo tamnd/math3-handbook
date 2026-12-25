@@ -1,7 +1,7 @@
 ---
 title: "Hồi quy vững"
 source: content/C5-data-analysis/02-linear-models/06-linm-robust.md
-source_hash: "68ea7a2d"
+source_hash: "e3fc6516"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Nếu $T(Z_m)$ không xác định với một $Z_m$ nào đó, cận trên đú
 
 Với một hồi quy, một điểm là một cặp $(x_i, y_i)$.
 
-::: theorem thm:linm-breakdown (Điểm sụp đổ của bình phương tối thiểu và của trung vị)
+::: theorem thm:linm-breakdown (Điểm sụp đổ của bình phương tối thiểu và của trung vị) {lean="none: thư viện này có điểm sụp đổ của bình phương tối thiểu, nhưng chưa có điểm sụp đổ của trung vị"}
 1. Cho $X$ có hạng $p$ và có một cột toàn số một. Ước lượng bình phương tối thiểu có $\varepsilon^* = 1/n$ tại mọi tập dữ liệu. Nếu $y_i$ được thay bằng $y_i + t$, thì $\hat\beta$ thay đổi một lượng $t\,(X^{\mathsf T} X)^{-1} x_i$.
 2. Trung vị mẫu của $n$ số có $\varepsilon^* = \lceil n/2 \rceil / n$ tại mọi tập dữ liệu.
 :::
@@ -29,9 +29,6 @@ Với một hồi quy, một điểm là một cặp $(x_i, y_i)$.
 ::: proof
 1. Ước lượng $\hat\beta = (X^{\mathsf T} X)^{-1} X^{\mathsf T} y$ tuyến tính theo $y$, và $y + t e_i$ cộng thêm $t x_i$ vào $X^{\mathsf T} y$. Hàng $x_i$ có phần tử 1 của hệ số chặn, nên thay đổi $t (X^{\mathsf T} X)^{-1} x_i$ là $t$ nhân một vectơ khác không cố định. Một điểm bị thay là đủ.
 2. @exr:linm-breakdown-median yêu cầu chứng minh, một phép đếm các điểm ở mỗi phía của trung vị.
-:::
-
-::: lean thm:linm-breakdown
 :::
 
 Với các xe, một lỗi đánh máy 162 trong mức tiết kiệm nhiên liệu của xe đầu tiên, một chiếc Chevrolet Chevelle Malibu, làm hệ số góc của @eq:linm-line thay đổi 0.30. Ta muốn một mô hình khớp gần với trung vị hơn mà vẫn giữ được phần lớn hiệu quả của trung bình.

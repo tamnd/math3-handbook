@@ -1,7 +1,7 @@
 ---
 title: "Những đường nào cắt nhau"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/07-cubs-configuration.md
-source_hash: "91762b9a"
+source_hash: "f9c06fa8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $S$ là một mặt bậc ba trơn, viết dưới dạng $\mathbb{P}^2$ được nổ tại sáu điểm như trong @thm:cubs-six-points. Các đường thẳng của nó là $a_i$ và $b_i$ với $1 \le i \le 6$, và $c_{ij} = c_{ji}$ với $1 \le i < j \le 6$. Ký hiệu này là của Schläfli. Bảng trong @fig:cubs-incidence cho thấy những đường nào cắt nhau.
 
-::: proposition prop:cubs-meeting (Những đường nào cắt nhau)
+::: proposition prop:cubs-meeting (Những đường nào cắt nhau) {lean="none: thư viện này chỉ có các tích của 27 lớp, chưa có các đường thẳng trên một mặt bậc ba"}
 Hai đường thẳng khác nhau của $S$ cắt nhau đúng trong các trường hợp sau.
 
 - Hai đường $a_i$ và $b_j$ cắt nhau khi $i \ne j$.
@@ -24,24 +24,18 @@ $$ a_i = (0; -e_i) , \qquad b_j = (2; e - e_j) , \qquad c_{ij} = (1; e_i + e_j) 
 trong đó $e_1, \dots, e_6$ là cơ sở chính tắc của $\mathbb{Z}^6$ và $e$ là tổng các vectơ của cơ sở này. Tích @eq:blw-form cho $a_i \cdot a_j = 0$, và $a_i \cdot b_j$ là thành phần của $e - e_j$ ở vị trí $i$. Tương tự, $a_i \cdot c_{jk}$ là thành phần của $e_j + e_k$ ở vị trí $i$. Với $i \ne j$ ta có $b_i \cdot b_j = 4 - 4 = 0$. Cuối cùng, $b_i \cdot c_{jk}$ bằng $2 - 2 = 0$ nếu $i \notin \{j, k\}$, và bằng $2 - 1 = 1$ nếu không. Và $c_{ij} \cdot c_{kl} = 1 - |\{i, j\} \cap \{k, l\}|$. Hai đường thẳng cắt nhau khi và chỉ khi tích này bằng $1$.
 :::
 
-::: lean prop:cubs-meeting
-:::
-
 ::: figure fig:cubs-incidence {fig=g7-cubs-incidence width=0.72}
 Bảng của $27$ đường thẳng. Một ô được tô nếu đường thẳng của hàng và đường thẳng của cột cắt nhau. Mỗi hàng có mười ô được tô. Bảng này như nhau với mọi mặt bậc ba trơn.
 :::
 
 Vậy mọi mặt bậc ba trơn có cùng một bảng cho biết những đường nào cắt nhau. Ta gọi nó là *cấu hình* của $27$ đường thẳng. Ngoài con số $27$, nó còn chứa nhiều con số khác.
 
-::: proposition prop:cubs-numbers (Các con số của cấu hình)
+::: proposition prop:cubs-numbers (Các con số của cấu hình) {lean="none: thư viện này chỉ có các số đếm 45 và 216 cho một bảng 27 ký hiệu, chưa có cho các đường thẳng trên một mặt bậc ba"}
 Một mặt bậc ba trơn có $45$ mặt phẳng tiếp xúc tại ba điểm và $216$ cặp đường thẳng chéo nhau. Các đường thẳng của nó chứa $72$ tập gồm sáu đường thẳng đôi một chéo nhau.
 :::
 
 ::: proof
 Mỗi đường thẳng nằm trong $5$ mặt phẳng tiếp xúc tại ba điểm, và mỗi mặt phẳng này chứa $3$ đường thẳng. Vậy có $27 \cdot 5/3 = 45$ mặt phẳng. Mỗi đường thẳng chéo với $16$ đường khác, nên có $27 \cdot 16/2 = 216$ cặp. Con số $72$ là một phần của chứng minh của @thm:cubs-group.
-:::
-
-::: lean prop:cubs-numbers
 :::
 
 Một *bộ sáu* là một tập gồm sáu đường thẳng của $S$ đôi một chéo nhau. Các đường thẳng $a_1, \dots, a_6$ là một ví dụ, và $b_1, \dots, b_6$ là một ví dụ khác.
@@ -51,7 +45,7 @@ Một *bộ sáu* là một tập gồm sáu đường thẳng của $S$ đôi m
 Một *phép đối xứng* của cấu hình là một hoán vị của $27$ đường thẳng chuyển các đường cắt nhau thành các đường cắt nhau, và các đường chéo nhau thành các đường chéo nhau. Một hoán vị của các số $1, \dots, 6$ cho một phép đối xứng. Một phép đối xứng khó thấy hơn trộn lẫn ba loại đường thẳng. Với một lớp $v = (d; m_1, \dots, m_6)$, đặt $t = d - m_1 - m_2 - m_3$ và
 $$ s(v) = (d + t; \, m_1 + t, \, m_2 + t, \, m_3 + t, \, m_4, \, m_5, \, m_6) . $$ {#eq:cubs-reflection}
 
-::: theorem thm:cubs-group (Các phép đối xứng của 27 đường thẳng)
+::: theorem thm:cubs-group (Các phép đối xứng của 27 đường thẳng) {lean="none: thư viện này chỉ có phần 1 và một trường hợp của tính duy nhất, chưa có sự tồn tại và cấp của nhóm"}
 1. Ánh xạ $s$ cho một phép đối xứng đổi chỗ hai đường thẳng của mỗi cặp trong sáu cặp
 $$ a_1, c_{23} \qquad a_2, c_{13} \qquad a_3, c_{12} \qquad b_4, c_{56} \qquad b_5, c_{46} \qquad b_6, c_{45} $$ {#eq:cubs-exchange}
 và cố định $15$ đường thẳng còn lại.
@@ -77,9 +71,6 @@ Với các lớp @eq:cubs-classes số $t$ bằng $1$ với $a_1, a_2, a_3$ và 
 *Phần 3.* Số lựa chọn ở mỗi bước không phụ thuộc vào các đường thẳng mà ta đã chọn trước đó, vì $N$ nối mọi lựa chọn với nhau. Vậy số các bộ sáu có thứ tự là
 $$ 27 \cdot 16 \cdot 10 \cdot 6 \cdot 2 = 51840 . $$ {#eq:cubs-order}
 Theo phần 2 đây là số các phép đối xứng. Mỗi bộ sáu có $6! = 720$ thứ tự, và $51840/720 = 72$.
-:::
-
-::: lean thm:cubs-group
 :::
 
 Theo chứng minh này, các hoán vị của các số và $s$ sinh ra cả nhóm. Trong A9 nhóm này lại xuất hiện, với tư cách nhóm Weyl của hệ nghiệm $E_6$. Ánh xạ $s$ có một ý nghĩa hình học: nó đến từ ánh xạ bậc hai của @prop:mrat-cremona với các điểm $p_1, p_2, p_3$.

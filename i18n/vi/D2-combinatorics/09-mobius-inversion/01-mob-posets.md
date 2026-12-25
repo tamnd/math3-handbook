@@ -1,7 +1,7 @@
 ---
 title: Tập sắp thứ tự
 source: content/D2-combinatorics/09-mobius-inversion/01-mob-posets.md
-source_hash: "14f12a3f"
+source_hash: "bbecaa10"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,11 +66,8 @@ Các số hữu tỉ với thứ tự thông thường không hữu hạn địa
 
 Các tập con của $[n]$ chia thành các tầng gồm các tập cỡ $k$, và mỗi bước của một xích tối đại đi lên một tầng. Nhiều tập sắp thứ tự trong chương này có các tầng như vậy.
 
-::: definition def:mob-graded (Tập sắp thứ tự phân bậc)
+::: definition def:mob-graded (Tập sắp thứ tự phân bậc) {lean="none: thư viện này chỉ có một hàm hạng tăng 1 theo mỗi quan hệ phủ, chưa có điều kiện về các dây chuyền cực đại"}
 Một tập sắp thứ tự hữu hạn $P$ có phần tử nhỏ nhất $\hat{0}$ là **phân bậc** hạng $n$ nếu mỗi xích tối đại của $P$ có độ dài $n$. Hàm hạng $\rho$ của nó gán cho mỗi $t \in P$ độ dài của một xích tối đại của đoạn $[\hat{0}, t]$.
-:::
-
-::: lean def:mob-graded
 :::
 
 Hàm hạng được định nghĩa tốt. Lấy $t \in P$, và cố định một xích tối đại $D$ gồm các phần tử $u \ge t$. Một xích tối đại của $[\hat{0}, t]$ nối tiếp bởi $D$ là một xích tối đại của $P$, nên độ dài của nó bằng $n$ trừ độ dài của $D$, như nhau với mọi xích của $[\hat{0}, t]$. Cùng lập luận đó cho $\rho(t) = \rho(s) + 1$ mỗi khi $t$ phủ $s$, và $\rho(\hat{0}) = 0$. Vậy bạn đọc hạng của một phần tử trên biểu đồ Hasse là số bước của nó phía trên $\hat{0}$, dọc theo bất kỳ đường đi lên nào.

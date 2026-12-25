@@ -66,6 +66,9 @@ theorem convexOn_sq_add_norm :
 ```
 :::
 
+::: lean exr:cvxf-lean-convex
+:::
+
 ::: exercise exr:cvxf-first-order-proof {level=3}
 Prove part 2 of @thm:cvxf-first-order. Let $f$ be differentiable on an open convex set $C$.
 

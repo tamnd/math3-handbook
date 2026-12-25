@@ -1,7 +1,7 @@
 ---
 title: "Rôto bị kích"
 source: content/C8-classical-mechanics/11-perturbation-kam/06-kam-standard-map.md
-source_hash: "30d949fc"
+source_hash: "35a83d4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hệ đơn giản nhất mà trong đó ta thấy được định lý KAM là m
 Ta gọi là **rôto bị kích** với độ mạnh của cú kích $K \ge 0$ hệ có góc $q$, động lượng $p$ và hàm Hamilton
 $$ H = \frac{p^2}2 + K\cos q\sum_{m \in \mathbb{Z}}\delta(t - m) . $$ {#eq:kam-rotor-hamiltonian}
 Giữa các cú kích $p$ không đổi và $q$ tăng với tốc độ $p$. Tại mỗi cú kích $p$ nhảy một lượng $K\sin q$.
+:::
+
+::: lean def:kam-kicked-rotor
 :::
 
 Cho $(q, p)$ là trạng thái ngay trước một cú kích. Khi đó trạng thái ngay trước cú kích tiếp theo là
@@ -53,6 +56,9 @@ return q, p, j, top
 1. Ánh xạ @eq:kam-rotor có định thức $1$ tại mỗi điểm.
 2. Cho $n = 1$, và cho $H(q, p, t)$ có chu kỳ $T$ theo $t$. Ánh xạ đưa trạng thái tại thời điểm $0$ đến trạng thái tại thời điểm $T$ giữ nguyên $dq \wedge dp$.
 3. Cho $H(q, p)$ có hai bậc tự do. Trên mặt $q^2 = c$, $H = E$, tại các điểm có $\partial H/\partial p_2 > 0$, dùng các tọa độ $(q^1, p_1)$. Ánh xạ quay về của dòng trên mặt này giữ nguyên $dq^1 \wedge dp_1$, ở nơi nó xác định.
+:::
+
+::: lean prop:kam-section-area
 :::
 
 Bạn chứng minh điều này trong @exr:kam-section-area. Khẳng định 3 là lý do vì sao mặt cắt Poincaré, @def:pbt-poincare-map, lại hữu ích như vậy trong cơ học. Một mặt năng lượng có số chiều ba trở thành một ánh xạ của một miền phẳng, và một xuyến bất biến trở thành một đường cong bất biến.

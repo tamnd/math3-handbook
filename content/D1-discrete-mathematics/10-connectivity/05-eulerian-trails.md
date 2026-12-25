@@ -15,7 +15,7 @@ An **Eulerian trail** in a multigraph $G$ is a trail that uses each edge of $G$ 
 
 The parity argument of @sec:graphs-as-models shows two facts. If $G$ has an Eulerian circuit, every vertex has an even degree. If $G$ has an Eulerian trail from $x$ to $y \ne x$, then $x$ and $y$ have odd degrees and all other vertices have even degrees. The theorem says that for connected multigraphs these conditions are also enough.
 
-::: theorem thm:euler-trail (Euler's theorem)
+::: theorem thm:euler-trail (Euler's theorem) {lean="none: this library has the theorem only for simple graphs, not for the multigraphs of this section"}
 Let $G$ be a connected multigraph with at least one edge.
 
 1. $G$ has an Eulerian circuit if and only if every vertex of $G$ has an even degree.
@@ -28,9 +28,6 @@ The parity argument gives "only if" in both parts. For "if" in part 1 we use [[s
 If $C$ uses all edges, it is an Eulerian circuit. If not, let $H$ be $G$ without the edges of $C$. Each vertex loses an even number of edges, so all degrees in $H$ are even. Each component of $H$ with an edge has fewer than $m$ edges, so by induction it has an Eulerian circuit. Each such component $K$ shares a vertex with $C$. To see this, take a path in $G$ from $v$ to a vertex of $K$, and let $w$ be its last vertex on $C$. After $w$ the path uses only edges of $H$, so $w$ lies in $K$. At a shared vertex $u$, put the circuit of the component into $C$: go along $C$ to $u$, then around the circuit back to $u$, then along the rest of $C$. Do this for each component, and the result is an Eulerian circuit of $G$.
 
 For "if" in part 2, let $x$ and $y$ be the two vertices of odd degree. Add a new edge $xy$, a second one if $xy$ is already an edge. The new multigraph is connected and all its degrees are even, so it has an Eulerian circuit by part 1. Start it with the new edge, going from $y$ to $x$, and drop this first step. What remains is an Eulerian trail of $G$ from $x$ to $y$.
-:::
-
-::: lean thm:euler-trail
 :::
 
 Part 2 is why the section works with multigraphs: the added edge can be a second edge between $x$ and $y$. In Königsberg all four vertices have an odd degree, so Königsberg has neither an Eulerian circuit nor an Eulerian trail.

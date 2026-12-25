@@ -8,6 +8,9 @@ The set of diets in @eq:cvxs-diet is not closed under scaling: half of a good di
 A nonempty set $K \subseteq \mathbb{R}^n$ is a cone when $x \in K$ and $t \ge 0$ give $tx \in K$. A **convex cone** is a cone that is convex. A **conic combination** of $x_1, \dots, x_k$ is a point $\lambda_1 x_1 + \dots + \lambda_k x_k$ with all $\lambda_i \ge 0$.
 :::
 
+::: lean def:cvxs-convex-cone
+:::
+
 A cone contains $0$, since $0 = 0 \cdot x$. A cone $K$ is convex exactly when $x, y \in K$ give $x + y \in K$. Indeed, if $K$ is convex, then $x + y = 2 (\frac12 x + \frac12 y) \in K$. Conversely, if $K$ is closed under sums, then $(1 - t) x + t y$ is the sum of the points $(1 - t) x$ and $t y$ of $K$. So a convex cone contains every conic combination of its points, and, as for the hull, the set of all conic combinations of points of $S$ is the smallest convex cone that contains $S$. We write it $\operatorname{cone} S$.
 
 The first two are drawn in @fig:cvxs-cones, next to a finitely generated cone.
@@ -57,6 +60,9 @@ In the opening of the chapter the multipliers $(1, 1, 0)$ turned the three deman
 ::: definition def:cvxs-dual-cone (Dual cone)
 The **dual cone** of a set $K \subseteq \mathbb{R}^n$ is
 $$ K^* = \{ y \in \mathbb{R}^n : \langle y, x \rangle \ge 0 \text{ for all } x \in K \} . $$ {#eq:cvxs-dual-cone}
+:::
+
+::: lean def:cvxs-dual-cone
 :::
 
 For each $x$ the set of $y$ with $\langle y, x \rangle \ge 0$ is a closed half-space through 0, or all of $\mathbb{R}^n$ when $x = 0$. So $K^*$ is an intersection of closed half-spaces through 0, and it is a closed convex cone for every set $K$, even when $K$ is not convex. If $K \subseteq L$, then $L^* \subseteq K^*$: a larger set gives more conditions. For a finitely generated cone it is enough to test the generators:

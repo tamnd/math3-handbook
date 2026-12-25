@@ -17,7 +17,7 @@ The module $V(4)$ on its standard basis, with the weights $4, 2, 0, -2, -4$ belo
 
 ## The classification
 
-::: theorem thm:sltw-classification (The irreducible modules of $\mathfrak{sl}_2$ over the complex numbers)
+::: theorem thm:sltw-classification (The irreducible modules of $\mathfrak{sl}_2$ over the complex numbers) {lean="none: this library has only that the weight is a natural number, not the classification of the irreducible modules"}
 1. Let $V$ be a module over $\mathfrak{sl}_2(\mathbb{C})$ with a primitive vector $v_0$ of weight $\lambda$. Put $v_{-1} = 0$ and $v_i = f^iv_0/i!$ for $i \ge 0$. Then for all $i \ge 0$
 $$ h v_i = (\lambda - 2i) v_i, \qquad f v_i = (i + 1) v_{i+1}, \qquad e v_i = (\lambda - i + 1) v_{i-1} . $$ {#eq:sltw-action}
 2. If in addition $\dim V$ is finite, then $\lambda$ is an integer $m \ge 0$. The vectors $v_0, \dots, v_m$ are linearly independent, $v_i = 0$ for $i > m$, and the span of $v_0, \dots, v_m$ is an irreducible submodule of $V$.
@@ -34,9 +34,6 @@ $$ e^Nw = a_N\, m(m - 1) \cdots (m - N + 1)\, v_0 . $$ {#eq:sltw-climb}
 The coefficient is not $0$, since $N \le m$. So $v_0 \in W$. Then $v_i = f^iv_0/i! \in W$ for all $i$, and $W = U$. So $U$ is irreducible.
 
 For part 3, $x^m$ is a primitive vector of weight $m$ in $V(m)$, and the vectors that part 1 builds from it are the standard basis @eq:sltw-standard-basis. They span $V(m)$, so $V(m)$ is irreducible by part 2. Let $V$ be any irreducible module of dimension $m + 1$. By @prop:sltw-primitive-exists it has a primitive vector $v_0$, and by part 2 its weight is an integer $n \ge 0$ and $v_0, \dots, v_n$ span an irreducible submodule. Since $V$ is irreducible, this submodule is $V$. So $n = m$. The linear map $V \to V(m)$ that takes $v_i$ to the $i$-th standard basis vector is bijective, and it commutes with $e$, $h$ and $f$, since both sides follow @eq:sltw-action with $\lambda = m$. So it is an isomorphism.
-:::
-
-::: lean thm:sltw-classification
 :::
 
 So any primitive vector of weight $m$ in any module of finite dimension generates a copy of $V(m)$. The weights of that copy are $m, m - 2, \dots, -m$, each with a weight space of dimension $1$. The submodule that $v_0$ generates is called the [string]{.idx} of $v_0$.

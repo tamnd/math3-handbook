@@ -11,6 +11,9 @@ Let $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ be proper. Its **c
 $$ f^*(y) = \sup_{x \in \operatorname{dom} f} \big( \langle y, x \rangle - f(x) \big) , \qquad y \in \mathbb{R}^n . $$ {#eq:cvxf-conjugate}
 :::
 
+::: lean def:cvxf-conjugate
+:::
+
 The affine function $x \mapsto \langle y, x \rangle - c$ lies below $f$ exactly when $c \ge \langle y, x \rangle - f(x)$ for all $x$, that is, when $c \ge f^*(y)$. So $-f^*(y)$ is the largest intercept of a line of slope $y$ below the graph of $f$, as in @fig:cvxf-conjugate (a). For each $x$ the function $y \mapsto \langle y, x \rangle - f(x)$ is affine, so $f^*$ is a supremum of affine functions and is convex by @prop:cvxf-supremum, even when $f$ is not convex. Its epigraph is an intersection of closed half-spaces, so it is closed.
 
 ::: figure fig:cvxf-conjugate {fig=c4-cvxf-conjugate width=0.95}
@@ -36,6 +39,9 @@ Let $f$ be convex and proper, and let $x \in \operatorname{dom} f$. Then $f(x) +
 
 ::: proof
 The equality says $\langle y, x \rangle - f(x) \ge \langle y, z \rangle - f(z)$ for all $z$, that is, $f(z) \ge f(x) + \langle y, z - x \rangle$ for all $z$. This is @eq:cvxf-subgradient.
+:::
+
+::: lean prop:cvxf-fenchel-young-equality
 :::
 
 ## The biconjugate

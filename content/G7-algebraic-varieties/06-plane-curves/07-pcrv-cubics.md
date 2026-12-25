@@ -12,16 +12,13 @@ $$ F = \tfrac{3}{4}uv^2 + \tfrac{1}{4}u^3 + z^3 . $$
 With $u = -\frac{4}{3}w$ this becomes $F = -\bigl(v^2w - z^3 + \frac{16}{27}w^3\bigr)$. So the curve is $v^2w = z^3 - \frac{16}{27}w^3$. The flex has moved to infinity.
 :::
 
-::: theorem thm:pcrv-cubics (Normal form of cubics)
+::: theorem thm:pcrv-cubics (Normal form of cubics) {lean="none: this library has only one direction of the smoothness criterion, not the normal form"}
 Let $\operatorname{char} k \ne 2, 3$. Let $F$ be an irreducible cubic.
 
 1. After a projective change of coordinates and multiplication by a constant,
 $$ F = y^2z - x^3 - axz^2 - bz^3 \qquad \text{with } a, b \in k . $$ {#eq:pcrv-normal-cubic}
 2. For all $a, b \in k$ the form @eq:pcrv-normal-cubic is irreducible. It is smooth if and only if $4a^3 + 27b^2 \ne 0$.
 3. An irreducible cubic that is not smooth has exactly one singular point, a node or a cusp. If it is a node, then $F$ becomes $y^2z - x^3 - x^2z$ after a change of coordinates and multiplication by a constant. If it is a cusp, then $F$ becomes $y^2z - x^3$ in this way.
-:::
-
-::: lean thm:pcrv-cubics
 :::
 
 @fig:pcrv-cubics shows the possible real shapes.

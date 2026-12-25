@@ -1,7 +1,7 @@
 ---
 title: "Cực điểm, không điểm và hình dạng độ lợi"
 source: content/C6-signal-processing/05-z-transform/05-ztrf-geometry.md
-source_hash: "b8a8b025"
+source_hash: "555209cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Một **bộ lọc toàn thông** là một bộ lọc ổn định với $|\hat
 
 Phép làm trễ $z^{-1}$ là một bộ lọc như vậy. Các bộ lọc khác ghép một cực điểm $p$ với một không điểm tại $1/\bar p$, ảnh đối xứng của $p$ qua đường tròn đơn vị.
 
-::: proposition prop:ztrf-all-pass (Các bộ lọc toàn thông)
+::: proposition prop:ztrf-all-pass (Các bộ lọc toàn thông) {lean="none: thư viện này chỉ có phần (b), chưa có việc bộ lọc là bộ lọc thông tất"}
 (a) Cho $|p| < 1$. Bộ lọc đệ quy với
 $$ H_p(z) = \frac{z^{-1} - \bar p}{1 - p\, z^{-1}} $$ {#eq:ztrf-all-pass}
 là một bộ lọc toàn thông nhân quả. Cực điểm của nó là $p$, và với $p \ne 0$ không điểm của nó là $1/\bar p$. Tích của các thừa số như vậy và của các hằng số có môđun $1$ cũng là bộ lọc toàn thông.
@@ -76,9 +76,6 @@ là một bộ lọc toàn thông nhân quả. Cực điểm của nó là $p$, 
 (b) $|H_p(z)| < 1$ khi $|z| > 1$, và $|H_p(z)| > 1$ khi $|z| < 1$ với $z \ne 0, p$.
 
 (c) Trễ nhóm của $H_p$ là $\tau(\omega) = \dfrac{1 - |p|^2}{|e^{i\omega} - p|^2} > 0$.
-:::
-
-::: lean prop:ztrf-all-pass
 :::
 
 Chứng minh là @exr:ztrf-all-pass. Trên đường tròn $\bar z = z^{-1}$, nên $|z^{-1} - \bar p| = |\bar z - \bar p| = |z - p| = |1 - p z^{-1}|$. Theo @eq:ltis-inversion, một bộ lọc toàn thông giữ nguyên năng lượng của mọi tín hiệu trong $\ell^2$. Với $p = 0.5$ độ trễ là $3$ mẫu tại tần số $0$ và $\frac13$ mẫu tại $\pi$, nên các sóng chậm đến muộn hơn các sóng nhanh.

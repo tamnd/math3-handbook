@@ -1,7 +1,7 @@
 ---
 title: "Cơ sở nghiệm"
 source: content/A9-lie-algebras/07-root-systems/05-rsys-bases.md
-source_hash: "42f237cc"
+source_hash: "4fa4242f"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Khi đó $(v, v) = \sum_{\alpha \in P}\sum_{\beta \in M} c_\alpha(-c_\beta)(\alp
 
 ## Cơ sở nghiệm tồn tại
 
-::: theorem thm:rsys-base-exists (Cơ sở nghiệm từ các vectơ chính quy)
+::: theorem thm:rsys-base-exists (Cơ sở nghiệm từ các vectơ chính quy) {lean="none: thư viện này chỉ có sự tồn tại của một cơ sở, chưa có việc các cơ sở là các tập Δ(γ) của các vectơ chính quy γ"}
 Cho $\Phi$ là một hệ nghiệm trong $E$.
 
 1. Nếu $\gamma \in E$ chính quy, thì $\Delta(\gamma)$ là một cơ sở nghiệm của $\Phi$, và tập các nghiệm dương của nó là $\Phi^+(\gamma)$.
@@ -89,9 +89,6 @@ Cho $\Phi$ là một hệ nghiệm trong $E$.
 2. Cho $\Delta$ là một cơ sở nghiệm với các nghiệm dương $\Phi^+$. Vì $\Delta$ là một cơ sở của $E$, ánh xạ tuyến tính $E \to \mathbb{R}^\ell$, $v \mapsto ((v, \alpha))_{\alpha \in \Delta}$, là đơn ánh: một vectơ trực giao với một cơ sở là $0$. Các số chiều bằng nhau, nên nó là song ánh. Vậy có $\gamma \in E$ với $(\gamma, \alpha) = 1$ với mọi $\alpha \in \Delta$. Với một nghiệm $\beta = \sum k_\alpha\alpha$ ta được $(\beta, \gamma) = \sum k_\alpha$. Đây là một số nguyên dương nếu $\beta \in \Phi^+$ và một số nguyên âm nếu $\beta \in \Phi^-$. Vậy $\gamma$ chính quy, và $\Phi^+(\gamma) = \Phi^+$.
 
 Cho $\alpha \in \Delta$. Nếu $\alpha = \beta_1 + \beta_2$ với $\beta_1, \beta_2 \in \Phi^+(\gamma)$, thì $1 = (\alpha, \gamma) = (\beta_1, \gamma) + (\beta_2, \gamma) \geq 2$, mâu thuẫn. Vậy $\alpha \in \Delta(\gamma)$, và $\Delta \subseteq \Delta(\gamma)$. Theo phần 1 cả hai tập là cơ sở nghiệm của $\Phi$, nên cả hai có $\ell$ phần tử. Vậy $\Delta = \Delta(\gamma)$.
-:::
-
-::: lean thm:rsys-base-exists
 :::
 
 Chứng minh dùng (R4) trong @lem:rsys-obtuse, nơi hiệu của hai nghiệm phải là một nghiệm. (R2) tham gia ở cùng chỗ đó, qua @prop:rsys-pairs. (R3) tham gia hai lần: nó cho $-\alpha \in \Phi$, và nó được dùng trong chứng minh của @cor:rsys-difference. Điều kiện sinh trong (R1) cho (B1).
