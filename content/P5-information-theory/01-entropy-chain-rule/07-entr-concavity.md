@@ -27,7 +27,7 @@ with equality exactly if $\lambda = 0$, $\lambda = 1$ or the supports of $p$ and
 :::
 
 ::: proof
-Let $0 < \lambda < 1$, $\mu = 1 - \lambda$ and $r = \lambda p + \mu q$. Then $r(x) \ge \lambda p(x)$ and $r(x) \ge \mu q(x)$. Split $H(r)$ into two sums, over the support of $p$ and over the support of $q$:
+For $\lambda = 0$ and $\lambda = 1$ both sides agree, since $h(0) = h(1) = 0$. Let $0 < \lambda < 1$, $\mu = 1 - \lambda$ and $r = \lambda p + \mu q$. Then $r(x) \ge \lambda p(x)$ and $r(x) \ge \mu q(x)$. Split $H(r)$ into two sums, over the support of $p$ and over the support of $q$:
 $$ H(r) = \sum_x \lambda p(x) \log \frac1{r(x)} + \sum_x \mu q(x) \log \frac1{r(x)} \le \sum_x \lambda p(x) \log \frac1{\lambda p(x)} + \sum_x \mu q(x) \log \frac1{\mu q(x)} . $$
 Since $\log \frac1{\lambda p(x)} = \log \frac1\lambda + \log \frac1{p(x)}$, the first sum on the right is $\lambda \log \frac1\lambda + \lambda H(p)$. In the same way the second is $\mu \log \frac1\mu + \mu H(q)$. The total is $\lambda H(p) + \mu H(q) + h(\lambda)$. Equality holds exactly if $r(x) = \lambda p(x)$ on the support of $p$ and $r(x) = \mu q(x)$ on the support of $q$. This says that no letter has $p(x) > 0$ and $q(x) > 0$.
 :::
@@ -48,7 +48,7 @@ Take a little chance from a likely letter and give it to a less likely one. Then
 :::
 
 ::: proof
-*Part 1.* Let $m = \lambda s + (1 - \lambda) t$. If $m = 0$, then $\lambda s = 0$ and $(1 - \lambda) t = 0$, and both sides are 0. Let $m > 0$. Then
+*Part 1.* Let $m = \lambda s + (1 - \lambda) t$. If $m = 0$, then $\lambda s = 0$ and $(1 - \lambda) t = 0$, and both sides are 0. For $0 < \lambda < 1$ this case has $s = t = 0$. Let $m > 0$. Then
 $$ \varphi(s) \le s \log \frac1m + (\log e)(m - s) , $$
 with equality only for $s = m$. For $s > 0$ this is $\ln u \le u - 1$ at $u = m/s$, times $s \log e$. For $s = 0$ it says $0 \le (\log e) \, m$, and this is strict. The same holds for $t$. Multiply by $\lambda$ and $1 - \lambda$ and add. The last terms cancel, and the right side is $m \log \frac1m = \varphi(m)$. If $0 < \lambda < 1$ and equality holds, then $s = m = t$.
 

@@ -23,11 +23,11 @@ Prove with the chain rule that $H(X, Y, Z) + H(Y) \le H(X, Y) + H(Y, Z)$. When d
 :::
 
 ::: exercise exr:entr-twelve-coins {level=2}
-One of twelve coins is false, and it is either lighter or heavier than the others. A balance compares two groups of coins. Its result is "left is heavier", "right is heavier" or "equal".
+One of twelve coins is false, and it is either lighter or heavier than the others. A balance compares two groups of coins. Its result is "left is heavier", "right is heavier" or "equal". The difference in weight is not known, and it can be as small as you like. A method must name the false coin and say if it is light or heavy.
 
 1. All 24 cases are equally likely. Show that two weighings never suffice.
 2. Three weighings suffice for a certain method. Show that its first weighing must compare four coins with four coins.
-3. Find three weighings, fixed in advance, that always find the false coin and say if it is light or heavy.
+3. Find a method with three weighings that are fixed in advance.
 :::
 
 ::: exercise exr:entr-given-mean {level=2}
@@ -50,8 +50,8 @@ Let $X$, $Y$ and $Z$ have finitely many values.
 A deck has $n \ge 2$ cards. In one step, two places are chosen among the $\binom n2$ pairs with equal chances, and their cards are exchanged. The steps are independent. Let $\Pi_t$ be the order of the deck after $t$ steps, from a fixed first order.
 
 1. Show that $H(\Pi_t) \le t \log \binom n2$ and that $H(\Pi_t) \le \log (n!/2)$ for each $t \ge 1$.
-2. For $n = 52$, how many steps are needed at least before the order can have the entropy $\log(n!/2)$?
-3. Now exchange, for $i = 1, 2, \ldots, n - 1$, the card at place $i$ with the card at a uniform random place in $\{i, \ldots, n\}$. Show that the order at the end is uniform, and compare the entropy of the choices with $\log n!$.
+2. For $n = 52$, how many steps are needed at least before $H(\Pi_t)$ can be larger than $\log(n!/2) - 1$?
+3. Now exchange, for $i = 1, 2, \ldots, n - 1$, the card at place $i$ with the card at a uniform random place in $\{i, \ldots, n\}$, independently of the earlier choices. Show that the order at the end is uniform, and compare the entropy of the choices with $\log n!$.
 :::
 
 ::: exercise exr:entr-doubly-stochastic {level=2}

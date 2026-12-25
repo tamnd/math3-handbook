@@ -73,7 +73,8 @@ func TestShuffles(t *testing.T) {
 	}
 	near(t, "log 52!", bits, 225.58, 5e-3)
 	near(t, "log 1326", math.Log2(1326), 10.373, 5e-4)
-	near(t, "transpositions", (bits-1)/math.Log2(1326), 21.65, 5e-3)
+	near(t, "transpositions", (bits-2)/math.Log2(1326), 21.55, 5e-3)
+	near(t, "21 transpositions", 21*math.Log2(1326), 217.83, 5e-3)
 }
 
 func TestMixture(t *testing.T) {

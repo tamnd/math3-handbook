@@ -27,7 +27,7 @@ title: Solutions
 
 3. One of the values has the chance 1.
 
-4. Yes. A fair flip has 1 bit. Let a variable have a thousand values, and let one of them have the chance 0.999. By the grouping rule of @prop:entr-grouping its entropy is at most $h(0.001) + 0.001 \log 999 = 0.021$.
+4. Yes. A fair flip has 1 bit. Let a variable have a thousand values. Let one of them have the chance 0.999, and each other value the chance $0.001/999$. The entropy is $0.999 \log \frac1{0.999} + 0.001 \log 999000 = 0.0014 + 0.0199 = 0.021$.
 :::
 
 ::: answer chk:entr-chain-rule
@@ -111,7 +111,7 @@ Equality holds exactly if for each $y$ with $p(y) > 0$ the variables $X$ and $Z$
 ::: solution exr:entr-twelve-coins
 1. Let $X$ be the case, uniform on 24 values. The results $R_1$ and $R_2$ of two weighings have three values each, also if the second weighing depends on the first result. So $H(R_1, R_2) \le \log 9$ by @thm:entr-bounds. If they determine $X$, then $X$ is a function of $(R_1, R_2)$, and $\log 24 = H(X) \le \log 9$, which is false.
 
-2. After the first weighing two weighings are left. They have at most 9 pairs of results, so at most 9 cases can be left after each result. We compare groups of equal size. With groups of different sizes, the balance can go down on the side with more coins in every case, and then it says nothing about the false coin. Compare $k$ coins with $k$ coins. The result "left is heavier" leaves $2k$ cases: a heavy coin on the left, or a light coin on the right. The result "equal" leaves the $2(12 - 2k)$ cases of the other coins. So $2k \le 9$ and $24 - 4k \le 9$. The first gives $k \le 4$, and the second gives $k \ge 3.75$. Hence $k = 4$.
+2. After the first weighing two weighings are left. They have at most 9 pairs of results, so at most 9 cases can be left after each result. Suppose that the first weighing compares groups of different sizes, and that the difference in weight is very small. Then the side with more coins goes down in all 24 cases. So 24 cases are left, more than 9. Hence both groups have the same size $k$. The result "left is heavier" leaves $2k$ cases: a heavy coin on the left, or a light coin on the right. The result "equal" leaves the $2(12 - 2k)$ cases of the other coins. So $2k \le 9$ and $24 - 4k \le 9$. The first gives $k \le 4$, and the second gives $k \ge 3.75$. Hence $k = 4$.
 
 3. Number the coins from 1 to 12, and compare
 
@@ -139,7 +139,7 @@ Let $X$ be a fair choice from $\{0, 1\}$, and let $Y = -X$. Then $H(X) = H(Y) = 
 :::
 
 ::: solution exr:entr-determined
-1. $H(Y \mid X)$ is a sum of nonnegative terms $p(x) H(Y \mid X = x)$. It is 0 exactly if $H(Y \mid X = x) = 0$ for each $x$ with $p(x) > 0$. By @thm:entr-bounds this means that given $X = x$ one value $f(x)$ of $Y$ has the conditional chance 1. Take these values, and any value of $f$ at the other $x$. Then $\mathbb{P}(Y = f(X)) = \sum_x p(x) \cdot 1 = 1$. Conversely, if $\mathbb{P}(Y = f(X)) = 1$, then $\mathbb{P}(Y = f(x) \mid X = x) = 1$ for each $x$ with $p(x) > 0$, since otherwise the sum $\sum_x p(x) \, \mathbb{P}(Y = f(x) \mid X = x)$ would be below 1.
+1. $H(Y \mid X)$ is a sum of nonnegative terms $p(x) H(Y \mid X = x)$. It is 0 exactly if $H(Y \mid X = x) = 0$ for each $x$ with $p(x) > 0$. By @thm:entr-bounds this means that given $X = x$ one value $f(x)$ of $Y$ has the conditional chance 1. Take these values, and any value of $f$ at the other $x$. Then $\mathbb{P}(Y = f(X)) = \sum_x p(x) \cdot 1 = 1$. Conversely, if $\mathbb{P}(Y = f(X)) = 1$, then $\mathbb{P}(Y = f(x) \mid X = x) = 1$ for each $x$ with $p(x) > 0$, since otherwise the sum $\sum_x p(x) \, \mathbb{P}(Y = f(x) \mid X = x)$ would be below 1. So each conditional law is a sure law, and $H(Y \mid X) = 0$.
 
 2. The pair is at least as uncertain as its first part, also under a condition. So by part 3 of the chain rule and part 2 of @thm:entr-conditioning,
 $$ H(X \mid Z) \le H(X, Y \mid Z) = H(Y \mid Z) + H(X \mid Y, Z) \le H(Y \mid Z) + H(X \mid Y) . $$
@@ -150,7 +150,7 @@ $$ H(X \mid Z) \le H(X, Y \mid Z) = H(Y \mid Z) + H(X \mid Y, Z) \le H(Y \mid Z)
 ::: solution exr:entr-transpositions
 1. The order $\Pi_t$ is a function of the $t$ choices, which are independent and uniform on $\binom n2$ pairs. So $H(\Pi_t) \le t \log \binom n2$ by @prop:entr-functions. Each exchange changes the sign of the permutation. So $\Pi_t$ is always in one of the two classes of even and odd permutations, relative to the first order, and each class has $n!/2$ elements for $n \ge 2$. By @thm:entr-bounds, $H(\Pi_t) \le \log(n!/2)$.
 
-2. We need $t \log \binom{52}2 \ge \log(52!/2)$. Here $\binom{52}2 = 1326$ with $\log 1326 = 10.373$, and $\log(52!/2) = 225.58 - 1 = 224.58$. The quotient is 21.65, so $t \ge 22$. This is only a lower bound, and the shuffle needs many more steps to come near the uniform law.
+2. Here $\binom{52}2 = 1326$ with $\log 1326 = 10.373$, and $\log(52!/2) - 1 = 225.58 - 2 = 223.58$. By part 1 we need $t \cdot 10.373 > 223.58$, so $t > 21.55$ and $t \ge 22$. After 21 steps the entropy is at most $21 \cdot 10.373 = 217.83$ bits. This is only a lower bound, and the shuffle needs many more steps to come near the uniform law.
 
 3. Let $J_i$ be the place chosen in step $i$. There are $n (n - 1) \cdots 2 = n!$ lists $(J_1, \ldots, J_{n-1})$, all equally likely. Two different lists give different orders. To see this, take the first step $i$ at which they differ. Before it the decks agree. After it different cards stand at place $i$, and the later steps do not touch this place. So each of the $n!$ orders comes from exactly one list, and the order is uniform. The choices have the entropy $\sum_{i=1}^{n-1} \log(n - i + 1) = \log n!$, the same as the order. No choice is wasted.
 :::
@@ -250,7 +250,7 @@ For $p = 0.3$ the program finds 0.210 bits for each flip with $N = 2$, 0.492 wit
 
 | $n$ | 25 | 100 | 400 | 1600 |
 | --- | --- | --- | --- | --- |
-| mean error | $-0.63$ | $-0.16$ | $-0.04$ | $-0.01$ |
+| mean error | $-0.63$ | $-0.17$ | $-0.04$ | $-0.01$ |
 | standard deviation | 0.22 | 0.11 | 0.05 | 0.03 |
 
 The estimate is too small in the mean, and four times as many letters make the error about four times smaller. A single estimate varies too, by the standard deviation in the last row.

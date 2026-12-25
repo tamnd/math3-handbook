@@ -2,7 +2,7 @@
 title: Conditioning cannot increase entropy
 ---
 
-More information cannot make you less sure. As a rule of life this is doubtful: a doctor's report can raise questions that you did not have before. As a theorem about the mean it is true. This section proves it, and then shows what a single observation can do.
+More information cannot make you less sure. As a theorem about the mean this is true. This section proves it, and shows what one observation can do.
 
 ::: theorem thm:entr-conditioning (Conditioning cannot increase entropy) {lean="none: planned"}
 Let $X$, $Y$ and $Z$ have values in finite alphabets.
@@ -33,7 +33,7 @@ A machine has a fault on one day in ten. A warning lamp is on whenever there is 
 | no fault | 0.8 | 0.1 | 0.9 |
 | fault | 0 | 0.1 | 0.1 |
 
-In the morning, before you look at the lamp, $H(X) = h(0.1) = 0.469$. If the lamp is on, a fault has the chance $\frac12$, and $H(X \mid Y = 1) = 1$. The lamp has made you less sure than before. If the lamp is off, there is no fault, and $H(X \mid Y = 0) = 0$. The mean is $H(X \mid Y) = 0.2 \cdot 1 + 0.8 \cdot 0 = 0.2$, below 0.469. The theorem speaks about the mean, and not about a single value of $Y$.
+Before you look at the lamp, $H(X) = h(0.1) = 0.469$. If the lamp is on, a fault has the chance $\frac12$, and $H(X \mid Y = 1) = 1$. If the lamp is off, there is no fault, and $H(X \mid Y = 0) = 0$. The mean is $H(X \mid Y) = 0.2 \cdot 1 + 0.8 \cdot 0 = 0.2$, below 0.469. The theorem speaks about the mean, and not about a single value of $Y$.
 :::
 
 ## Sums of entropies
@@ -52,7 +52,7 @@ All numbers are finite, so equality holds exactly if $X_i$ is independent of the
 
 Pairs are not enough for the equality. Let $X$ and $Y$ be independent fair flips with the values 0 and 1, and let $Z = 1$ if $X \ne Y$, and $Z = 0$ otherwise. Each two of the three variables are independent, so each pair has the entropy 2. But $Z$ is a function of $(X, Y)$, so $H(X, Y, Z) = 2$ as well, and the sum of the three entropies is 3.
 
-The conditional form is true too. By part 3 of the chain rule and part 2 of @thm:entr-conditioning, $H(X, Y \mid Z) \le H(X \mid Z) + H(Y \mid Z)$.
+The conditional form is true too. By part 3 of the chain rule and part 2 of @thm:entr-conditioning, $H(X, Y \mid Z) \le H(X \mid Z) + H(Y \mid Z)$. Equality holds exactly if $X$ and $Y$ are independent under the conditional law given $Z = z$, for each $z$ with $p(z) > 0$.
 
 ## Functions of a variable
 
@@ -68,8 +68,6 @@ Given $X = x$, the value of $f(X)$ is sure, so $H(f(X) \mid X) = 0$. The chain r
 $$ H(X) = H(X) + H(f(X) \mid X) = H(X, f(X)) = H(f(X)) + H(X \mid f(X)) . $$
 The last term is at least 0. It is 0 exactly if for each $z$ with $\mathbb{P}(f(X) = z) > 0$ the conditional law of $X$ given $f(X) = z$ is a sure law, by @thm:entr-bounds. This means that only one letter of the support has the value $z$. So $f$ is one-to-one on the support.
 :::
-
-For the sum of two dice, the difference $5.170 - 3.274 = 1.896$ is the entropy of the pair given the sum.
 
 If you know only a function of $Y$, you know less about $X$. The pair $(Y, f(Y))$ carries the same information as $Y$, so part 2 of @thm:entr-conditioning gives
 $$ H(X \mid Y) = H(X \mid Y, f(Y)) \le H(X \mid f(Y)) . $$ {#eq:entr-less-known}

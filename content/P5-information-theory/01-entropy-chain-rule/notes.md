@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Ralph Hartley measured information by the logarithm of the number of possible messages in 1928 [@hartley1928]. Claude Shannon refers to him on the first page of the paper of 1948 [@shannon1948]. This paper has the formula for unequal chances, the name entropy, the chain rule, the theorem that conditioning cannot increase the entropy, and the characterization of @thm:entr-uniqueness in its second appendix. Shannon writes there that John W. Tukey suggested the word "bit". He also names the older use of the formula in statistical mechanics.
+Ralph Hartley measured information by the logarithm of the number of possible messages in 1928 [@hartley1928]. Claude Shannon refers to him on the first page of the paper of 1948 [@shannon1948]. This paper has the formula for unequal chances, the name entropy, the chain rule, the theorem that conditioning cannot increase the entropy, and the characterization of @thm:entr-uniqueness in its second appendix. Shannon writes in this paper that John W. Tukey suggested the word "bit". He also names the older use of the formula in statistical mechanics.
 
 Dmitry Faddeev published a paper on the concept of entropy for finite laws in 1956 [@faddeev1956]. The characterization of @exr:entr-two-letters, with continuity for two letters only, often has his name. John von Neumann's paper with the trick for a biased coin is from 1951 [@vonneumann1951], and Peter Elias's paper on unbiased random sequences is from 1972 [@elias1972]. Donald Knuth and Andrew Yao gave their theory of trees at a symposium in 1976 [@knuthyao1976].
 

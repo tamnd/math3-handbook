@@ -12,7 +12,7 @@ We write $|\mathcal{X}|$ for the number of letters. The uniform law gives each l
 
 This agrees with P1. Number the letters by a one-to-one map $\nu : \mathcal{X} \to \{1, \ldots, |\mathcal{X}|\}$. Then $\nu(X)$ is a discrete random variable as in @def:rv-discrete, and its mass function takes the value $p_X(x)$ at the point $\nu(x)$. The event $\{X = x\}$ is the event $\{\nu(X) = \nu(x)\}$, so nothing that we say about events depends on the numbering. In this way each fact of P1 on discrete variables holds for variables with letters as values.
 
-Some examples need an infinite alphabet, such as the number of tosses until the first head. We say so each time: a countable alphabet is a finite or countably infinite set, and the definitions stay the same. We then use one fact all the time. A series of nonnegative terms has a sum in $[0, \infty]$ (@prop:ser-nonneg-bounded), and this sum does not depend on the order of the terms. For a finite sum this is @prop:ser-rearrange-absolute. An infinite sum stays infinite in each order, since otherwise the first order would be a rearrangement of a convergent one.
+Some examples need an infinite alphabet, such as the number of tosses until the first head. We say so each time: a countable alphabet is a finite or countably infinite set, and the definitions stay the same. We then use two facts all the time. A series of nonnegative terms has a sum in $[0, \infty]$ (@prop:ser-nonneg-bounded), and this sum does not depend on the order of the terms. We can also add the terms in groups, first inside each group and then over the groups. Each way gives the supremum of the same finite sums, as in @sec:exp-discrete.
 
 ## Pairs
 

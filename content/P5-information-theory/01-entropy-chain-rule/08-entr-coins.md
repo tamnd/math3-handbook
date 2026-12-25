@@ -58,7 +58,7 @@ So the sum is at most 0, and @eq:entr-digits holds.
 Now sum @eq:entr-digits over the support of $p$. The right side has the finite total $H(p) + 2$. The differences of the two sides are positive for each letter, so their sum is positive, also for infinitely many letters. Hence $\mathbb{E}[N] = \sum_x \nu(p(x)) < H(p) + 2$.
 :::
 
-In part 1 equality holds exactly if each letter has one leaf, so exactly if each chance is a power of 2. The eight horses are such a case. In @exr:entr-optimal-tree you prove that the tree of the digits is the best one for each law. So the least mean number of flips is $\sum_x \nu(p(x))$.
+Let $H(p)$ be finite. Then equality holds in part 1 exactly if each letter of the support has one leaf, since then $2^{-d(\ell)} = p(x)$. Such a tree exists exactly if each positive chance has the form $2^{-d}$ with a whole number $d \ge 0$. The eight horses are such a case. In @exr:entr-optimal-tree you prove that the tree of the digits is the best one for each law. So the least mean number of flips is $\sum_x \nu(p(x))$.
 
 ::: example ex:entr-die-coins (A die from a coin)
 One way is to flip three times, use six of the eight results, and begin again after the other two. A round succeeds with the chance $\frac34$, so the mean is $3 \cdot \frac43 = 4$ flips.
@@ -68,7 +68,7 @@ $$ \mathbb{E}[N] = 6 \Big( \frac38 + \frac5{32} + \frac7{128} + \cdots \Big) = \
 The entropy is $\log 6 = 2.585$. The saving comes from the two results that the first way throws away: they are still one fair bit.
 :::
 
-Can the number 2 in the theorem be smaller? No. For the law $(2^{-n}, 1 - 2^{-n})$ the digits of $1 - 2^{-n}$ are $n$ times 1, and the best tree has the mean $2 - 2^{1-n}$. For $n = 10$ this is 1.998, but the entropy is only $h(2^{-10}) = 0.011$. For one letter the cost can be far from the entropy. For a long word it cannot. To make $n$ independent copies of $X$ in one tree, we need less than $n H(X) + 2$ flips (@ex:entr-copies). So the cost of each letter is less than $H(X) + \frac2n$. This is what the entropy measures.
+Can the number 2 in the theorem be smaller? No. For the law $(2^{-n}, 1 - 2^{-n})$ the digits of $1 - 2^{-n}$ are $n$ times 1, and the best tree has the mean $2 - 2^{1-n}$. For $n = 10$ this is 1.998, but the entropy is only $h(2^{-10}) = 0.011$. For one letter the cost can be far from the entropy. For a long word it cannot. Let $H(X)$ be finite. To make $n$ independent copies of $X$ in one tree, we need less than $n H(X) + 2$ flips (@ex:entr-copies). So the cost of each letter is less than $H(X) + \frac2n$.
 
 ## The program
 

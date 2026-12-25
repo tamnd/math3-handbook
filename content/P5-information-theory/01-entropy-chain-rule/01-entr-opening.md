@@ -8,7 +8,7 @@ These numbers add up to 1. Your friend knows the winner and answers yes or no. Y
 
 ## Two methods
 
-**Method A.** Number the horses from 1 to 8, and ask "is the number of the winner at most 4?" The answer leaves four horses. A second question leaves two, and a third leaves one. So three questions are always enough, whatever the chances are. For eight equally likely horses this is a good method.
+**Method A.** Number the horses from 1 to 8, and ask "is the number of the winner at most 4?" The answer leaves four horses. A second question leaves two, and a third leaves one. So three questions are always enough, whatever the chances are.
 
 **Method B.** Ask about horse 1, then about horse 2, horse 3 and horse 4, until an answer is yes. If all four answers are no, one of the four outsiders has won, and two more questions find it. This is the tree of @fig:entr-questions.
 
@@ -29,7 +29,7 @@ Look at the table again. A horse with the chance $\frac12$ takes one question, a
 $$ \sum_{x} p(x) \log \frac1{p(x)} , $$
 where the sum runs over the horses. This is the formula that Shannon called the entropy. It makes sense for each list of chances, also when the numbers $\log(1/p(x))$ are not whole.
 
-Method B has one more property. At each question, both answers are equally likely. Before the first question the favourite has the chance $\frac12$. If the answer is no, horse 2 has the chance $\frac14$ in a remaining total of $\frac12$, which is again one half. The same holds at each later question. So each answer is like the flip of a fair coin, and no answer can be guessed. This suggests that no question is wasted, but it proves nothing. Is there a method C with a mean of 1.9 questions? There is none: in @ex:entr-no-fewer we prove that the mean number of questions is at least the sum above, for each method and for each list of chances. For eight horses with equal chances the sum is $\log 8 = 3$, and method A reaches it.
+Method B has one more property. At each question, both answers are equally likely. For example, after the first no, horse 2 has the chance $\frac14$ in a remaining total of $\frac12$. So each answer is like the flip of a fair coin, and no answer can be guessed. This suggests that no question is wasted, but it proves nothing. In @ex:entr-no-fewer we prove that the mean number of questions is at least the sum above, for each method and for each list of chances. For eight horses with equal chances the sum is $\log 8 = 3$, and method A reaches it.
 
 Method B has a second reading, which leads to the last section of this chapter. Let a fair coin give the answers. Then the tree of questions chooses a horse, and it chooses each horse with exactly its chance in the race. The mean number of flips is 2. So the number 2 measures two things: what it costs to find out the winner, and what it costs to make a winner.
 

@@ -9,15 +9,15 @@ Let $X$ be a random variable with values in a finite or countable alphabet and w
 $$ H(X) = H(p) = \sum_{x : p(x) > 0} p(x) \log \frac1{p(x)} . $$
 :::
 
-Each term is at least 0, since $p(x) \le 1$. So the sum has a value in $[0, \infty]$, in each order. For a finite alphabet it is finite. The letters outside the support add nothing, and we write this as the rule $0 \log 0 = 0$. The rule fits the function $t \log(1/t)$. Since $\ln s \le s - 1 < s$ for $s > 0$, we have for $0 < t \le 1$, with $s = 1/\sqrt t$,
+Each term is at least 0, since $p(x) \le 1$. So the sum has a value in $[0, \infty]$, in each order. For a finite alphabet it is finite. The letters outside the support add nothing, and we write this as the rule $0 \log 0 = 0$. The rule fits the function $t \log(1/t)$. Since $\ln s \le s - 1 < s$ for $s > 0$ (@prop:log-rules), we have for $0 < t \le 1$, with $s = 1/\sqrt t$,
 $$ 0 \le t \ln \frac1t = 2 t \ln \frac1{\sqrt t} \le 2 \sqrt t . $$ {#eq:entr-small}
 So $t \log(1/t)$ tends to 0 as $t \to 0$, and with the value 0 at 0 it is a continuous function on $[0, 1]$.
 
 The entropy is a mean: $H(X) = \mathbb{E}\big[\log(1/p(X))\big]$, where $p(X)$ is the chance of the letter that appears. It depends only on the chances. If you give the letters new names, the entropy stays the same.
 
-The unit is the **bit of information**: the entropy of one flip of a fair coin is $\frac12 \log 2 + \frac12 \log 2 = 1$. A letter 0 or 1 in a computer is called a bit too. Its entropy is one bit only if both values are equally likely. With another base only the unit changes. Since $\log t = \log e \cdot \ln t$, the sum with $\ln$ is the entropy divided by $\log e \approx 1.443$.
+The unit is the **bit of information**: the entropy of one flip of a fair coin is $\frac12 \log 2 + \frac12 \log 2 = 1$. A letter 0 or 1 in a computer is called a bit too. Its entropy is one bit only if both values are equally likely. With another base only the unit changes, since $\log t = \log e \cdot \ln t$.
 
-@fig:entr-surprise shows the terms of the sum. A frequent letter gives little surprise, and a rare letter gives much, but seldom. Both terms are small.
+@fig:entr-surprise shows the terms of the sum.
 
 ::: figure fig:entr-surprise {fig=p5-entr-surprise width=0.9}
 The surprise $\log(1/p)$ of a letter with the chance $p$. A letter adds the area of its rectangle to the entropy. For $p = \frac18$ the area is $\frac38$, for $p = \frac12$ it is $\frac12$, and for $p = 0.9$ it is only 0.137.
@@ -42,7 +42,7 @@ func H(p []float64) float64 {
 
 For two letters with the chances $p$ and $1 - p$ the entropy is a function of the number $p$. It is the binary entropy function
 $$ h(p) = p \log \frac1p + (1 - p) \log \frac1{1 - p} , \qquad 0 \le p \le 1 . $$
-Then $h(0) = h(1) = 0$ and $h(\frac12) = 1$, and $h(1 - p) = h(p)$. @fig:entr-binary shows the graph. A coin that shows heads once in ten flips has the entropy $h(0.1) = 0.469$. This is almost half the entropy of a fair coin. Near 0 the graph is steep. A lamp that fails with the chance 0.01 has the entropy 0.081, eight times the chance itself.
+Then $h(0) = h(1) = 0$ and $h(\frac12) = 1$, and $h(1 - p) = h(p)$. @fig:entr-binary shows the graph. A coin that shows heads once in ten flips has the entropy $h(0.1) = 0.469$. Near 0 the graph is steep. A lamp that fails with the chance 0.01 has the entropy 0.081, eight times the chance itself.
 
 ::: figure fig:entr-binary {fig=p5-entr-binary width=0.8}
 The binary entropy function. The marked values are $h(0.1) = 0.469$, $h(0.2) = 0.722$ and $h(0.5) = 1$. The graph is symmetric about $\frac12$, and its tangents at the two ends are vertical.
@@ -59,7 +59,7 @@ The alphabet is infinite, and the entropy is 2 bits. You can learn the value of 
 :::
 
 ::: example ex:entr-copies (Independent copies)
-Let $X_1, \ldots, X_n$ be independent copies of $X$. Then $p(X^n) = p(X_1) \cdots p(X_n)$, so $\log(1/p(X^n))$ is the sum of the numbers $\log(1/p(X_i))$. Take the mean, by linearity (@thm:linearity-expectation): $H(X^n) = n H(X)$. A word of 1000 flips of the coin with the chance 0.1 has the entropy 469 bits.
+Let $H(X)$ be finite, and let $X_1, \ldots, X_n$ be independent copies of $X$. Then $p(X^n) = p(X_1) \cdots p(X_n)$, so $\log(1/p(X^n))$ is the sum of the numbers $\log(1/p(X_i))$. Take the mean, by linearity (@thm:linearity-expectation): $H(X^n) = n H(X)$. A word of 1000 flips of the coin with the chance 0.1 has the entropy 469 bits.
 :::
 
 ## Gibbs' inequality
@@ -72,7 +72,7 @@ $$ \sum_{x} p(x) \log \frac1{p(x)} \le \sum_{x} p(x) \log \frac1{q(x)} , $$
 where both sums run over the support of $p$, and a term with $q(x) = 0$ is $\infty$. If the left side is finite, equality holds exactly if $q(x) = p(x)$ for each $x$ in $\mathcal{X}$.
 :::
 
-This is **Gibbs' inequality**. All terms on both sides are at least 0, since $q(x) \le 1$, so both sums have a meaning. The proof uses one inequality of N1: $\ln t \le t - 1$ for $t > 0$, with equality only at $t = 1$.
+This is **Gibbs' inequality**. All terms on both sides are at least 0, since $q(x) \le 1$, so both sums have a meaning. The proof uses part 4 of @prop:log-rules: $\ln t \le t - 1$ for $t > 0$, with equality only at $t = 1$.
 
 ::: proof
 Let $S$ be the support of $p$. If $q(x) = 0$ for some $x \in S$, the right side is $\infty$, and the inequality holds. In this case $q \ne p$, and there is no equality when the left side is finite.
@@ -91,9 +91,9 @@ The lemma allows a total of $q$ below 1. This is useful at once.
 ::: example ex:entr-no-fewer (No method asks fewer questions)
 A method of yes-no questions finds the winner $X$, and it asks $d(x)$ questions if the winner is $x$. We claim that $\mathbb{E}[d(X)] \ge H(X)$.
 
-Let a fair coin give the answers in place of your friend, and stop when the method names a horse. The method reaches the horse $x$ exactly if the $d(x)$ flips agree with the $d(x)$ true answers for $x$. This has the chance $q(x) = 2^{-d(x)}$. For two horses these events exclude each other, since the method names one horse at the end. So $\sum_x q(x) \le 1$, and Gibbs' inequality gives
+The next question of a method depends only on the answers so far, and so does the decision to stop. Let a fair coin give the answers in place of your friend. The first $d(x)$ flips are the $d(x)$ true answers for the horse $x$ with the chance $q(x) = 2^{-d(x)}$. For two horses these events exclude each other: the same answers lead to the same questions, and the method names one horse at the end. (The flips can also agree with no horse.) So $\sum_x q(x) \le 1$, and Gibbs' inequality gives
 $$ H(X) \le \sum_x p(x) \log \frac1{q(x)} = \sum_x p(x) \, d(x) = \mathbb{E}[d(X)] . $$
-Equality holds exactly if $d(x) = \log(1/p(x))$ for each horse. For the race of @sec:entr-opening the bound is 2, and method B reaches it.
+Equality holds exactly if $d(x) = \log(1/p(x))$ for each horse with $p(x) > 0$. For the race of @sec:entr-opening the bound is 2, and method B reaches it.
 :::
 
 ## The largest and the smallest entropy
@@ -112,7 +112,7 @@ $$ H(X) \le \sum_x p(x) \log |\mathcal{X}| = \log |\mathcal{X}| . $$
 The left side is finite, so equality holds exactly if $p = q$.
 :::
 
-For an alphabet with one letter both bounds are 0, and the only law is uniform. The lower bound and its case of equality hold for countable alphabets, by the same proof. There is no upper bound for them.
+The lower bound and its case of equality hold for countable alphabets, by the same proof. There is no upper bound for them.
 
 @fig:entr-simplex shows the laws with three letters. A law $(p_1, p_2, p_3)$ is a point of a triangle, with the three sure laws at the corners. The entropy is 0 at the corners and grows to $\log 3 = 1.585$ at the centre. On an edge, one letter has the chance 0, and the entropy is the binary entropy of the other two.
 

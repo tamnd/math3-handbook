@@ -23,7 +23,7 @@ Let all variables have values in finite alphabets.
 
 1. $H(X, Y) = H(X) + H(Y \mid X) = H(Y) + H(X \mid Y)$.
 2. $H(X_1, \ldots, X_n) = \displaystyle\sum_{i=1}^{n} H(X_i \mid X^{i-1})$, where the first term is $H(X_1)$.
-3. $H(X, Y \mid Z) = H(X \mid Z) + H(Y \mid X, Z)$.
+3. $H(X_1, \ldots, X_n \mid Z) = \displaystyle\sum_{i=1}^{n} H(X_i \mid X^{i-1}, Z)$, where the first term is $H(X_1 \mid Z)$. For two variables this is $H(X, Y \mid Z) = H(X \mid Z) + H(Y \mid X, Z)$.
 :::
 
 This is the **chain rule for entropy**.
@@ -35,9 +35,9 @@ Multiply by $p(x, y)$, and sum over all pairs with $p(x, y) > 0$. The left side 
 
 *Part 2.* For $n = 1$ this is $H(X_1) = H(X_1)$. Let $n \ge 2$, and let the formula hold for $n - 1$ variables. Part 1 for the pair of $X^{n-1}$ and $X_n$ gives $H(X^n) = H(X^{n-1}) + H(X_n \mid X^{n-1})$. The formula for $n - 1$ variables ends the proof.
 
-*Part 3.* Part 1, used two times with the pair $(X, Z)$, gives
-$$ H(Z) + H(X, Y \mid Z) = H(X, Y, Z) = H(X, Z) + H(Y \mid X, Z) = H(Z) + H(X \mid Z) + H(Y \mid X, Z) . $$
-Subtract the finite number $H(Z)$.
+*Part 3.* Let $p(z) > 0$, and use part 2 under the conditional law given $Z = z$. For a word $w$ with $p(w \mid z) > 0$, the law of $X_i$ given $X^{i-1} = w$ is then the law given $X^{i-1} = w$ and $Z = z$. So
+$$ H(X^n \mid Z = z) = \sum_{i=1}^n \sum_{w : p(w \mid z) > 0} p(w \mid z) \, H(X_i \mid X^{i-1} = w, Z = z) . $$
+Multiply by $p(z)$, and sum over all $z$ with $p(z) > 0$. The left side becomes $H(X^n \mid Z)$. Since $p(z) \, p(w \mid z) = p(w, z)$, the term with the index $i$ becomes $H(X_i \mid X^{i-1}, Z)$.
 :::
 
 @fig:entr-chain shows part 1 as a bar that is cut in two ways.
@@ -61,7 +61,7 @@ The joint law of @ex:entr-table, one bar for each value of $Y$. The width of a b
 
 ## Long chains
 
-The second part of the theorem is the way to find the entropy of a complicated object. Build the object step by step, and add the uncertainty of each step.
+To find the entropy of a complicated object, build it step by step, and add the uncertainty of each step.
 
 ::: example ex:entr-deck (A shuffled deck)
 A deck of 52 cards is shuffled well, so each of the $52!$ orders has the same chance. Then the entropy is $\log 52! = 225.58$ bits. The chain rule gives the same number card by card. The first card is uniform on 52 values. Given the first $i - 1$ cards, card $i$ is uniform on the $53 - i$ cards that are left. So
@@ -75,7 +75,7 @@ $$ H(X^n) = 1 + (n - 1) \, h(0.1) = 1 + 0.469 \, (n - 1) . $$
 Each $X_i$, looked at without the others, is a fair flip with one bit. But a record of 1000 days has only 469.5 bits, not 1000. Chapter 4 studies such sources.
 :::
 
-Parts 1 and 2 hold for countable alphabets too, if we allow the value $\infty$. All terms in the proof are at least 0, so the sums over pairs can be taken in each order.
+The definition and all three parts hold for countable alphabets too, if we allow the value $\infty$. All terms in the proof are at least 0, so the sums can be taken in groups and in each order. The left side is $\infty$ exactly if a term on the right is $\infty$. Subtract a term only if it is finite.
 
 ::: check chk:entr-chain-rule
 1. Let $X$ be the result of a fair die, and let $Y$ say if the result is even. Compute $H(X, Y)$, $H(Y \mid X)$ and $H(X \mid Y)$.

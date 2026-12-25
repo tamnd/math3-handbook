@@ -43,7 +43,7 @@ Let $F$ give a real number $F(p)$ to each law $p$ on each nonempty finite set. A
 Then $F(p) = c \, H(p)$ for each law $p$, with the constant $c = A(2) > 0$.
 :::
 
-By condition 1 the value depends only on the list of the chances, so the notation $F(p_1, \ldots, p_m)$ in condition 2 makes sense. Conversely, $c H$ with $c > 0$ satisfies all four conditions: it is continuous by @eq:entr-small, and $A(m) = c \log m$ increases.
+By condition 1 the value depends only on the list of the chances, so the notation $F(p_1, \ldots, p_m)$ in condition 2 makes sense. Shannon does not write condition 1 down. Conversely, $c H$ with $c > 0$ satisfies all four conditions: it is continuous by @eq:entr-small, and $A(m) = c \log m$ increases.
 
 The idea of the proof is to begin with uniform laws. A uniform law on a product $mn$ is a uniform choice in two steps, so $A$ turns products into sums, as a logarithm does. Then each law with rational chances comes from grouping a uniform law.
 
@@ -62,7 +62,7 @@ $$ F(p) = c \sum_{i=1}^k \frac{m_i}M \big( \log M - \log m_i \big) = c \sum_{i=1
 *Step 3: all laws.* Let $p = (p_1, \ldots, p_k)$ be a law, where some of the chances can be 0. For $n \ge 1$ let $m_i = \lfloor n p_i \rfloor + 1$, and let $M = m_1 + \cdots + m_k$. Then $n p_i < m_i \le n p_i + 1$, and by adding, $n < M \le n + k$. So $m_i / M \to p_i$ as $n \to \infty$, for each $i$. By step 2, $F = c H$ at the laws $(m_1/M, \ldots, m_k/M)$. Both $F$ and $H$ are continuous at $p$, by condition 2 and by @eq:entr-small. So $F(p) = c \, H(p)$.
 :::
 
-The constant $c$ is the choice of the unit. The condition $c = 1$ says that one fair flip has one bit. Shannon himself did not rest his theory on this theorem. He wrote that the conditions are not necessary for the theory, and that the real justification of the definitions lies in what follows from them. For us this begins in @sec:entr-coins, where the entropy is the answer to a question that does not mention a logarithm.
+The constant $c$ is the choice of the unit. The condition $c = 1$ says that one fair flip has one bit. Shannon himself did not rest his theory on this theorem. He wrote that the conditions are not necessary for the theory, and that the real justification of the definitions lies in what follows from them. For us this begins in @sec:entr-coins.
 
 ::: check chk:entr-axioms
 1. Use the grouping rule to compute the entropy of a law that has the chance $\frac12$ on one letter and is uniform with the total $\frac12$ on eight others.
