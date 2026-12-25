@@ -139,7 +139,7 @@ Use induction on $j$, starting at $k$. Let $\sigma_j \subseteq \sigma_k$. If $A 
 
 ```lean
 import Mathlib.Order.Monotone.Basic
-import Mathlib.Data.Set.Basic
+import Mathlib.Order.BooleanAlgebra.Set
 
 theorem collapse {β : Type*} (E : Set (Set β) → Set (Set β)) (hE : Monotone E)
     (σ π : ℕ → Set (Set β)) (hπ : ∀ k, π k = {A | Aᶜ ∈ σ k})

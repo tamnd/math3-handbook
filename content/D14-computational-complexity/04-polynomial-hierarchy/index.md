@@ -8,7 +8,7 @@ The 5-cycle has an independent set with $2$ vertices, and the set $\{1, 3\}$ pro
 The 5-cycle with its largest independent set $\{1, 3\}$ filled. Statement 1, "some set of $2$ vertices is independent", has the set as its proof. Statement 2, "no set of $3$ vertices is independent", is about all $10$ sets of $3$ vertices: each of them contains two neighbors, and the figure marks one such pair for the set $\{1, 3, 4\}$.
 :::
 
-How far can a short proof and a check in polynomial time take us, if the proof may contain answers of a player who disagrees? What do the levels have in common with machines that may ask a question to an oracle? And which proof methods cannot decide if $\mathrm{P} = \mathrm{NP}$?
+Which problems need two quantifiers, and which need more? What do the levels have in common with machines that may ask questions to an oracle? And which proof methods cannot decide if $\mathrm{P} = \mathrm{NP}$?
 
 ## Goals
 

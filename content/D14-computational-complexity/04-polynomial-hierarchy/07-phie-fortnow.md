@@ -2,7 +2,7 @@
 title: SAT needs time or space
 ---
 
-On 25 December 2026 nobody can prove that $\mathrm{SAT}$ needs time $n^{1 + \varepsilon}$, for some $\varepsilon > 0$, on the machines of @def:tihi-machine. But a machine that uses little time and little space at once can be ruled out. The proof uses alternation twice: it puts a quantifier in by cutting a run into parts, and it takes a quantifier out with the fast machine for $\mathrm{SAT}$. If both steps were cheap, nondeterministic time $n^2$ would collapse to a smaller time, against the hierarchy theorem of @sec:tihi-ntime.
+On 25 December 2026 nobody can prove that $\mathrm{SAT}$ needs time $n^{1 + \varepsilon}$, for some $\varepsilon > 0$, on the machines of @def:tihi-machine. But a machine that uses little time and little space at once can be ruled out. The proof puts a quantifier in by cutting a run into parts, and takes a quantifier out with the fast machine for $\mathrm{SAT}$. If both steps were cheap, nondeterministic time $n^2$ would collapse to a smaller time, against the hierarchy theorem of @sec:tihi-ntime.
 
 ## The model and the code
 
@@ -14,7 +14,7 @@ We fix a code of formulas. A formula in conjunctive normal form is written with 
 For no constant $c$ does a machine decide $\mathrm{SAT}$ in time $c \, m^{1.2}$ and space $c \, m^{0.2}$, where $m$ is the length of the input.
 :::
 
-This is the [[time-space-tradeoff-sat|**time-space tradeoff for satisfiability**]], in a form given by Fortnow and by Fortnow, Lipton, van Melkebeek and Viglas (@fortnow1997, @fortnowlipton2005). For the proof, assume that a machine $\mathrm{Sol}$ decides $\mathrm{SAT}$ in time $c \, m^{1.2}$ and space $c \, m^{0.2}$. The first lemma says that $\mathrm{Sol}$ makes nondeterministic time deterministic at a small cost in time and space. The second puts in a quantifier.
+This is the [[time-space-tradeoff-sat|**time-space tradeoff for satisfiability**]], in a form given by Fortnow and by Fortnow, Lipton, van Melkebeek and Viglas (@fortnow1997, @fortnowlipton2005). For the proof, assume that a machine $\mathrm{Sol}$ decides $\mathrm{SAT}$ in time $c \, m^{1.2}$ and space $c \, m^{0.2}$.
 
 ## Taking out a quantifier
 
@@ -36,7 +36,7 @@ The formula of @thm:npcr-short-cook-levin for $L$ is too long to write down in t
 
 ## Putting in a quantifier
 
-A machine with time $t$ and space $s$ goes through configurations of length $O(s)$. To check its run, one player names the configurations at $k$ points of time, and the other player picks one of the $k$ parts. That part has only $t/k$ steps (@fig:phie-speedup).
+To check the run of a machine, one player names the configurations at the ends of $k$ parts, and the other player picks one part. That part has only $t/k$ steps (@fig:phie-speedup).
 
 ::: figure fig:phie-speedup {fig=d14-phie-speedup width=0.95}
 The run of a machine with time $t$ and space $s$, cut into $k$ parts. The first player names the configurations $C_1, \dots, C_{k-1}$, each of length $O(s)$. The second player picks one part, here the third, and a machine checks in $t/k$ steps that $C_2$ leads to $C_3$. For $t = n^{2.4}$, $s = n^{0.4}$ and $k = n$, the configurations and the part both have length about $n^{1.4}$.
@@ -63,7 +63,7 @@ A nondeterministic machine decides $Q$ as follows. It counts $n$ and computes $\
 Let $L \in \mathrm{NTIME}(n^2)$. @lem:phie-solver gives a machine for $L$ with time $t \approx n^{2.4}$ and space $s \approx n^{0.4}$, up to powers of $\log n$. With $k \approx n$ parts, the words $C$ have length about $k s \approx n^{1.4}$, and each part has $t/k \approx n^{1.4}$ steps. So $Q$ is decided in nondeterministic linear time on inputs of length $M \approx n^{1.4}$. @lem:phie-solver for $Q$ gives a deterministic machine with time about $M^{1.2} \approx n^{1.68}$. A machine that guesses $C$ and runs it on $\langle x, C \rangle$ decides $L$ in nondeterministic time about $n^{1.68}$, which is less than $n^2$.
 :::
 
-The choice $k \approx \sqrt{t / s}$ makes both quantities $k s$ and $t / k$ equal to $\sqrt{t s}$. The powers of $\log n$ change the exponent $1.68$ only by a factor $(\log n)^a$, and there is room up to $2$.
+
 
 ::: proof (of @thm:phie-fortnow)
 Let $g(n) = n^2 + 2$ and $f(n) = \lfloor n^{19/10} \rfloor + 2$. Both are tidy and time-constructible: a machine counts its input and computes the numeral by a binary search for the root. The function $f$ is nondecreasing, and $f(n + 1) = o(g(n))$. By @thm:tihi-ntime-hierarchy there is a set $L \in \mathrm{NTIME}(g) \setminus \mathrm{NTIME}(f)$. We show $L \in \mathrm{NTIME}(f)$, which is a contradiction.
@@ -75,9 +75,9 @@ $$ O\big( n + M^{1.2} (\log M)^{a'} \big) = O\big( n^{1.68} (\log n)^{1.2 a + a'
 which is at most a constant times $f(n)$, since $1.68 < 1.9$. So $L \in \mathrm{NTIME}(f)$.
 :::
 
-The proof starts from time $n^2$ for a reason. The input $\langle x, C \rangle$ of $Q$ contains $x$, so $M \geq n$. From $\mathrm{NTIME}(n)$ the same steps give $t \approx n^{1.2}$, $k s \approx n^{0.7}$, so $M \approx n$, and the last machine has time about $n^{1.2}$: no contradiction. Starting at $n^2$ makes the guessed words longer than $x$, and no padding is needed. The proof does not relativize in this form, since Part 3 of @thm:npcr-short-cook-levin describes machines without an oracle.
+The proof starts from time $n^2$, since the input $\langle x, C \rangle$ of $Q$ contains $x$. From $\mathrm{NTIME}(n)$ the same steps give $M \approx n$ and a last machine with time about $n^{1.2}$: no contradiction.
 
-The same proof works with time $n^c$ and space $n^{\varepsilon}$ as long as $c (c + \varepsilon) < 2$ (@exr:phie-root-two). With more alternations, Fortnow, Lipton, van Melkebeek and Viglas ruled out time $n^c$ with space $n^{o(1)}$ for every $c$ below the golden ratio $(1 + \sqrt{5})/2 \approx 1.618$ (@fortnowlipton2005). On 25 December 2026 the best exponent known for space $n^{o(1)}$ is due to Williams: no such machine for $\mathrm{SAT}$ runs in time $n^c$ for any $c < 2 \cos(\pi/7) \approx 1.8019$ (@williams2008). Buss and Williams proved that proofs that only trade alternations in this way cannot give a larger exponent (@busswilliams2015).
+The same proof works with time $n^c$ and space $n^{\varepsilon}$ as long as $c (c + \varepsilon) < 2$ (@exr:phie-root-two). With more alternations, the four authors ruled out time $n^c$ with space $n^{o(1)}$ for every $c < (1 + \sqrt{5})/2 \approx 1.618$ (@fortnowlipton2005). On 25 December 2026 the best exponent known for space $n^{o(1)}$ is due to Williams: no such machine for $\mathrm{SAT}$ runs in time $n^c$ for any $c < 2 \cos(\pi/7) \approx 1.8019$ (@williams2008). Buss and Williams proved that proofs that only trade alternations in this way cannot give a larger exponent (@busswilliams2015).
 
 ::: check chk:phie-fortnow
 1. In the proof of @lem:phie-solver, why does $D$ put the $n$ clauses for $x$ first?

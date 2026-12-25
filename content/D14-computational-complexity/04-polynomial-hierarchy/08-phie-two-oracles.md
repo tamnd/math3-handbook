@@ -2,23 +2,21 @@
 title: Two oracles
 ---
 
-Most proofs of this chapter relativize: they stay correct when all machines get the same oracle. F5 states that such a proof cannot settle whether $\mathrm{P} = \mathrm{NP}$ (@thm:pnp-baker-gill-solovay) and sketches the reason. Here we prove it with an oracle for each answer.
+Most proofs of this chapter relativize: they stay correct when all machines get the same oracle. F5 states that such a proof cannot settle whether $\mathrm{P} = \mathrm{NP}$ (@thm:pnp-baker-gill-solovay). Here we prove it with an oracle for each answer.
 
 ::: theorem thm:phie-baker-gill-solovay (Baker, Gill and Solovay) {lean="none: Mathlib has no classes defined by time"}
 1. $\mathrm{P}^{\mathrm{TQBF}} = \mathrm{NP}^{\mathrm{TQBF}} = \mathrm{PSPACE}$.
 2. There is a decidable set $B$ with $\mathrm{P}^B \neq \mathrm{NP}^B$.
 :::
 
-A proof that $\mathrm{P} \neq \mathrm{NP}$ which relativizes would give $\mathrm{P}^{\mathrm{TQBF}} \neq \mathrm{NP}^{\mathrm{TQBF}}$, against Part 1. A proof that $\mathrm{P} = \mathrm{NP}$ which relativizes would give $\mathrm{P}^B = \mathrm{NP}^B$, against Part 2 (@baker1975). The idea of Part 1 is that an oracle for $\mathrm{PSPACE}$ makes guesses cheap. In Part 2 the oracle hides one word of a length among $2^n$ words, and a machine in polynomial time cannot ask about all of them.
+A proof that $\mathrm{P} \neq \mathrm{NP}$ which relativizes would give $\mathrm{P}^{\mathrm{TQBF}} \neq \mathrm{NP}^{\mathrm{TQBF}}$, against Part 1. A proof that $\mathrm{P} = \mathrm{NP}$ which relativizes would give $\mathrm{P}^B = \mathrm{NP}^B$, against Part 2 (@baker1975). In Part 2 the oracle hides one word among the $2^n$ words of a length, and a machine in polynomial time cannot ask about all of them.
 
 ## A strong oracle
 
 ::: proof (of Part 1)
 *$\mathrm{PSPACE} \subseteq \mathrm{P}^{\mathrm{TQBF}}$.* Let $L \in \mathrm{PSPACE}$. By @thm:spcx-tqbf there is a reduction $f$ with $L \leq_p \mathrm{TQBF}$. A machine computes $f(x)$ on the query tape, asks, and accepts after $q_{\mathrm{yes}}$.
 
-*$\mathrm{P}^{\mathrm{TQBF}} \subseteq \mathrm{NP}^{\mathrm{TQBF}}$* holds since a deterministic machine is a nondeterministic one.
-
-*$\mathrm{NP}^{\mathrm{TQBF}} \subseteq \mathrm{PSPACE}$.* Let $N$ decide $L$ with the oracle $\mathrm{TQBF}$ in time $p(n)$. A deterministic machine $D$ goes through all choice words $b \in \{0, 1\}^{p(n)}$, in the order of a binary counter, and runs $N$ with the choices $b$. When $N$ asks a question $u$, the machine $D$ has $u$ on a tape of its own, with $|u| \leq p(n)$. It decides if $u \in \mathrm{TQBF}$ with a machine that uses space $r(|u|)$ for a polynomial $r$, by @thm:spcx-tqbf, then erases this work and goes on with the answer. $D$ accepts if one run accepts. The space is $O(p(n))$ for $b$, for the tapes of $N$ and for the question word, plus $r(p(n))$ for the answer, and all runs use the same cells again. So $L \in \mathrm{PSPACE}$.
+*$\mathrm{NP}^{\mathrm{TQBF}} \subseteq \mathrm{PSPACE}$.* This is enough, since $\mathrm{P}^{\mathrm{TQBF}} \subseteq \mathrm{NP}^{\mathrm{TQBF}}$. Let $N$ decide $L$ with the oracle $\mathrm{TQBF}$ in time $p(n)$. A deterministic machine $D$ goes through all choice words $b \in \{0, 1\}^{p(n)}$, in the order of a binary counter, and runs $N$ with the choices $b$. When $N$ asks a question $u$, the machine $D$ has $u$ on a tape of its own, with $|u| \leq p(n)$. It decides if $u \in \mathrm{TQBF}$ with a machine that uses space $r(|u|)$ for a polynomial $r$, by @thm:spcx-tqbf, then erases this work and goes on with the answer. $D$ accepts if one run accepts. The space is $O(p(n))$ for $b$, for the tapes of $N$ and for the question word, plus $r(p(n))$ for the answer, and all runs use the same cells again. So $L \in \mathrm{PSPACE}$.
 :::
 
 So for every $k$, $\Sigma_k^{p, \mathrm{TQBF}} = \mathrm{PSPACE}$: relative to $\mathrm{TQBF}$ the whole hierarchy stops at level $0$ (@exr:phie-simulation).
@@ -57,7 +55,7 @@ Stage 1 needs $2n < 2^n$, which first holds for $n_1 = 3$. $P_1$ asks $000$, get
 The first three stages of the construction of $B$ for the machines of @ex:phie-stages, on a logarithmic axis of lengths. Stage $i$ works at the length $n_i$, and its questions have length at most $p_i(n_i)$, which is $6$, $98$ and $39\,204$. The next stage starts above this bound, so it cannot change the earlier answers. The filled words $001$ and $0000111$ are in $B$.
 :::
 
-The program below runs the stages against a list of machines given as functions with an oracle and a bound. The function `below(b, n)` tells if $b < 2^n$, without an overflow for large $n$. The tests check the stages against an exhaustive search for the least word not asked, and they run each machine again with the final $B$.
+The program below runs the stages against a list of machines given as functions with an oracle and a bound. The function `below(b, n)` tells if $b < 2^n$, without an overflow for large $n$. The tests run each machine again with the final $B$.
 
 ```go file=examples/D14/hierarchy/stages.go region=stages
 // Stages runs the construction of B against the machines ms. It returns the lengths n_i and
@@ -83,7 +81,7 @@ func Stages(ms []Machine) ([]int, map[string]bool) {
 }
 ```
 
-The construction diagonalizes. Diagonalization runs machines as black boxes, and so it relativizes. Part 2 shows that it cannot prove $\mathrm{P} = \mathrm{NP}$, and Part 1 that it cannot prove $\mathrm{P} \neq \mathrm{NP}$. The same holds for the levels: the proofs that use only simulation and diagonalization cannot separate $\Sigma_2^p$ from $\Sigma_1^p$ (@exr:phie-simulation). Chapter 9 gives more oracles, and Chapter 10 a result whose proof does not relativize.
+A proof that uses only simulation and diagonalization relativizes, so it cannot settle whether $\mathrm{P} = \mathrm{NP}$. It also cannot separate $\Sigma_2^p$ from $\Sigma_1^p$ (@exr:phie-simulation). Chapter 9 gives more oracles, and Chapter 10 a result whose proof does not relativize.
 
 ::: check chk:phie-two-oracles
 1. In @ex:phie-stages, what is $n_2$ if $p_2(n) = 4n^2$?

@@ -75,7 +75,7 @@ An abstract hierarchy has classes $\sigma_k$ and $\pi_k$ of sets, with $\pi_k$ t
 
 ```lean
 import Mathlib.Order.Monotone.Basic
-import Mathlib.Data.Set.Basic
+import Mathlib.Order.BooleanAlgebra.Set
 
 theorem collapse {β : Type*} (E : Set (Set β) → Set (Set β)) (hE : Monotone E)
     (σ π : ℕ → Set (Set β)) (hπ : ∀ k, π k = {A | Aᶜ ∈ σ k})
