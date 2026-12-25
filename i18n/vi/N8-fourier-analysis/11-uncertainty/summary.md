@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/11-uncertainty/summary.md
-source_hash: "4a468fa6"
+source_hash: "55ab3e23"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,9 +18,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mu(f)$ | trung bình của mật độ của một hàm trong L^2 | @sec:uncp-heisenberg |
-| $\Delta(f)$ | độ phân tán của một hàm trong L^2 | @sec:uncp-heisenberg |
-| $C$ | toán tử sinh hạt x - (1/2 pi) d/dx | @sec:uncp-oscillator |
-| $D$ | toán tử hủy hạt x + (1/2 pi) d/dx | @sec:uncp-oscillator |
-| $\operatorname{supp} f$ | các điểm mà tại đó f khác 0 | @sec:uncp-finite |
-| $V_g f$ | biến đổi Fourier thời gian ngắn với cửa sổ g | @sec:uncp-gabor |
+| $\mu(f)$ | trung bình của mật độ của một hàm trong $L^2$ | @sec:uncp-heisenberg |
+| $\Delta(f)$ | độ phân tán của một hàm trong $L^2$ | @sec:uncp-heisenberg |
+| $C$ | toán tử sinh hạt $x - \frac{1}{2\pi} \frac{d}{dx}$ | @sec:uncp-oscillator |
+| $D$ | toán tử hủy hạt $x + \frac{1}{2\pi} \frac{d}{dx}$ | @sec:uncp-oscillator |
+| $\operatorname{supp} f$ | các điểm mà tại đó $f$ khác 0 | @sec:uncp-finite |
+| $V_g f$ | biến đổi Fourier thời gian ngắn với cửa sổ $g$ | @sec:uncp-gabor |

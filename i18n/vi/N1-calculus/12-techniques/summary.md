@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N1-calculus/12-techniques/summary.md
-source_hash: "183e94fe"
+source_hash: "f975f466"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\int_{a}^{\infty} f$ | tích phân suy rộng của f trên [a, ∞), giới hạn của các tích phân trên [a, b] khi b → ∞ | @sec:tech-improper |
-| $\gamma$ | hằng số Euler, giới hạn của H_n - ln n, khoảng 0.5772 | @sec:tech-integral-test |
-| $\Gamma(x)$ | hàm gamma, tích phân của t^(x-1) e^(-t) trên (0, ∞), với Γ(n + 1) = n! | @sec:tech-gamma-stirling |
+| $\int_{a}^{\infty} f$ | tích phân suy rộng của $f$ trên $[a, \infty)$, giới hạn của các tích phân trên $[a, b]$ khi $b \to \infty$ | @sec:tech-improper |
+| $\gamma$ | hằng số Euler, giới hạn của $H_n - \ln n$, khoảng 0.5772 | @sec:tech-integral-test |
+| $\Gamma(x)$ | hàm gamma, tích phân của $t^{x - 1} e^{-t}$ trên $(0, \infty)$, với $\Gamma(n + 1) = n!$ | @sec:tech-gamma-stirling |

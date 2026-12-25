@@ -16,12 +16,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{Spec} A$ | the prime spectrum of a ring A | @sec:prsp-opening |
-| $\operatorname{nil}(A)$ | the nilradical of A | @sec:prsp-radical |
-| $\operatorname{rad}(I)$ | the radical of an ideal I | @sec:prsp-radical |
-| $V(I)$ | the primes that contain I, a closed set | @sec:prsp-zariski |
-| $D(f)$ | the primes that do not contain f, a basic open set | @sec:prsp-zariski |
-| $I(Y)$ | the intersection of the primes in a set Y | @sec:prsp-correspondence |
-| $\overline{Y}$ | the closure of a set Y of points | @sec:prsp-correspondence |
-| $\dim A$ | the Krull dimension of A | @sec:prsp-dimension |
+| $\operatorname{Spec} A$ | the prime spectrum of a ring $A$ | @sec:prsp-opening |
+| $\operatorname{nil}(A)$ | the nilradical of $A$ | @sec:prsp-radical |
+| $\operatorname{rad}(I)$ | the radical of an ideal $I$ | @sec:prsp-radical |
+| $V(I)$ | the primes that contain $I$, a closed set | @sec:prsp-zariski |
+| $D(f)$ | the primes that do not contain $f$, a basic open set | @sec:prsp-zariski |
+| $I(Y)$ | the intersection of the primes in a set $Y$ | @sec:prsp-correspondence |
+| $\overline{Y}$ | the closure of a set $Y$ of points | @sec:prsp-correspondence |
+| $\dim A$ | the Krull dimension of $A$ | @sec:prsp-dimension |
 | $\operatorname{ht}(\mathfrak{p})$ | the height of a prime ideal | @sec:prsp-dimension |

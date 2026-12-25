@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G1-topology/02-maps-and-homeomorphisms/summary.md
-source_hash: "806adce5"
+source_hash: "e2dc1a20"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,5 +17,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $X \cong Y$ | hai không gian X và Y đồng phôi | @sec:tmap-homeomorphisms |
-| $f^{-1}(V)$ | nghịch ảnh của V qua f, các điểm mà f biến vào V | @sec:tmap-continuity |
+| $X \cong Y$ | hai không gian $X$ và $Y$ đồng phôi | @sec:tmap-homeomorphisms |
+| $f^{-1}(V)$ | nghịch ảnh của $V$ qua $f$, các điểm mà $f$ biến vào $V$ | @sec:tmap-continuity |

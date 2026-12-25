@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D1-discrete-mathematics/13-colorings-planar/summary.md
-source_hash: "5bd986ab"
+source_hash: "148d99bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\chi(G)$ | sắc số của một đồ thị G, số k nhỏ nhất sao cho G có một cách tô màu đúng bằng k màu | @sec:vertex-colorings |
-| $\alpha(G)$ | số độc lập của một đồ thị G, cỡ lớn nhất của một tập độc lập các đỉnh | @sec:vertex-colorings |
-| $\chi'(G)$ | chỉ số sắc của một đồ thị G, số k nhỏ nhất sao cho G có một cách tô màu cạnh đúng bằng k màu | @sec:edge-colorings |
+| $\chi(G)$ | sắc số của một đồ thị $G$, số $k$ nhỏ nhất sao cho $G$ có một cách tô màu đúng bằng $k$ màu | @sec:vertex-colorings |
+| $\alpha(G)$ | số độc lập của một đồ thị $G$, cỡ lớn nhất của một tập độc lập các đỉnh | @sec:vertex-colorings |
+| $\chi'(G)$ | chỉ số sắc của một đồ thị $G$, số $k$ nhỏ nhất sao cho $G$ có một cách tô màu cạnh đúng bằng $k$ màu | @sec:edge-colorings |

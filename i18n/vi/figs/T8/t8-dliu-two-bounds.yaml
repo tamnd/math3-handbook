@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dliu-two-bounds.py in Vietnamese.
+alt:
+  t8-dliu-two-bounds: "Các chấm ứng với n từ 1 đến 24 đi xuống từ khoảng -3 đến dưới -14, với những bước nhảy lên tại các số nguyên tố từ 5 trở đi. Một đường mảnh nằm trên các chấm là cận trên của chúng. Một đường nét đứt nằm ngang tại -log 1000, khoảng -6.9, nằm trên đường mảnh với nhiều n kể từ n = 10. Điểm đầu tiên như vậy được đánh dấu."

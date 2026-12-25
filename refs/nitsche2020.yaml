@@ -1,0 +1,9 @@
+key: nitsche2020
+type: preprint
+authors: [Martin Nitsche]
+title: "Computer proofs for Property (T), and SDP duality"
+year: 2020
+arxiv: "2009.05134"
+url: https://arxiv.org/abs/2009.05134
+open: true
+note: Version 3 is of December 2022. It has a computer proof of property (T) for the automorphism group of the free group of rank 4.

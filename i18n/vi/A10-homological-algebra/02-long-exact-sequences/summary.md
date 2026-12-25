@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A10-homological-algebra/02-long-exact-sequences/summary.md
-source_hash: "adbffe39"
+source_hash: "66e8baa7"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\delta$ | cấu xạ nối của một dãy khớp dài | @sec:lexh-sequence |
-| ${}_nM$ | phần n-xoắn của một nhóm abel | @sec:lexh-bockstein |
+| ${}_nM$ | phần $n$-xoắn của một nhóm abel | @sec:lexh-bockstein |
 | $\beta$ | đồng cấu Bockstein | @sec:lexh-bockstein |
 | $\operatorname{cone}(f)$ | nón của một cấu xạ, với các cấu xạ $\iota$ và $\pi$ | @sec:lexh-cone |
 | $\operatorname{cyl}(f)$ | trụ của một cấu xạ | @sec:lexh-ses-cone |

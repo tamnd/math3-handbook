@@ -1,0 +1,12 @@
+key: nikiforov2011
+type: article
+authors: [V. Nikiforov]
+title: The number of cliques in graphs of given order and size
+journal: Transactions of the American Mathematical Society
+volume: 363
+number: 3
+year: 2011
+pages: 1599-1618
+doi: 10.1090/S0002-9947-2010-05189-X
+open: false
+note: Proves the clique density conjecture of Lovász and Simonovits for complete graphs on four vertices, with a new proof for triangles.

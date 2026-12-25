@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G3-curves-and-surfaces/01-space-curves/summary.md
-source_hash: "bb6e4fd8"
+source_hash: "c1fb4a39"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\kappa(s)$ | độ cong của một đường cong tại tham số s | @sec:scv-any-parameter |
-| $\tau(s)$ | độ xoắn của một đường cong trong không gian tại tham số s | @sec:scv-any-parameter |
+| $\kappa(s)$ | độ cong của một đường cong tại tham số $s$ | @sec:scv-any-parameter |
+| $\tau(s)$ | độ xoắn của một đường cong trong không gian tại tham số $s$ | @sec:scv-any-parameter |
 | $\mathbf{T}(s)$ | vectơ tiếp tuyến đơn vị của một đường cong chính quy | @sec:scv-any-parameter |
 | $\mathbf{N}(s)$ | vectơ pháp tuyến chính của một đường cong có độ cong dương | @sec:scv-any-parameter |
-| $\mathbf{B}(s)$ | vectơ trùng pháp tuyến của một đường cong trong không gian, tích có hướng của T và N | @sec:scv-any-parameter |
+| $\mathbf{B}(s)$ | vectơ trùng pháp tuyến của một đường cong trong không gian, tích có hướng của $\mathbf{T}$ và $\mathbf{N}$ | @sec:scv-any-parameter |

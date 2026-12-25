@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A2-advanced-linear-algebra/01-vector-spaces/summary.md
-source_hash: "0c49cc97"
+source_hash: "4900b0f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{F}_p$ | trường các số nguyên modulo một số nguyên tố p | @sec:fld-fields |
+| $\mathbb{F}_p$ | trường các số nguyên modulo một số nguyên tố $p$ | @sec:fld-fields |
 | $\operatorname{char} F$ | đặc số của một trường | @sec:fld-fields |
-| $F[x]$ | các đa thức theo x có hệ số thuộc một trường | @sec:fld-spaces |
+| $F[x]$ | các đa thức theo $x$ có hệ số thuộc một trường | @sec:fld-spaces |
 | $\dim_F V$ | số chiều của một không gian trên một trường cho trước | @sec:fld-dimension |
 | $\operatorname{Hom}(V, W)$ | không gian các ánh xạ tuyến tính từ một không gian vào một không gian khác | @sec:fld-hom |
 | $\operatorname{End}(V)$ | không gian các ánh xạ tuyến tính từ một không gian vào chính nó | @sec:fld-hom |

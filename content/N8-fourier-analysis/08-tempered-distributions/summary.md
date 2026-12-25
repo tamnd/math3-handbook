@@ -15,9 +15,9 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\mathcal{S}'(\mathbb{R}^n)$ | the space of tempered distributions | @sec:tdis-definition |
-| $q_N$ | the sum of the Schwartz seminorms up to N | @sec:tdis-definition |
+| $q_N$ | the sum of the Schwartz seminorms up to $N$ | @sec:tdis-definition |
 | $T * \varphi$ | the convolution with a Schwartz function | @sec:tdis-operations |
-| $\hat T$ | the Fourier transform of T | @sec:tdis-fourier |
-| $\delta_L$ | the Dirac comb of the lattice L | @sec:tdis-comb |
+| $\hat T$ | the Fourier transform of $T$ | @sec:tdis-fourier |
+| $\delta_L$ | the Dirac comb of the lattice $L$ | @sec:tdis-comb |
 | $c_n(T)$ | the Fourier coefficient of a periodic distribution | @sec:tdis-comb |
-| $H^s(\mathbb{R}^n)$ | the Sobolev space of order s | @sec:tdis-sobolev |
+| $H^s(\mathbb{R}^n)$ | the Sobolev space of order $s$ | @sec:tdis-sobolev |

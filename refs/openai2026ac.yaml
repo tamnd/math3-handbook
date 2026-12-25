@@ -1,0 +1,11 @@
+key: openai2026ac
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Uniform bounds for planar polynomial limit cycles
+series: Preprint of September 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026.pdf
+open: true
+note: Claims that the number of limit cycles of a polynomial system in the plane is at most a bound that depends only on the degree. Not refereed.

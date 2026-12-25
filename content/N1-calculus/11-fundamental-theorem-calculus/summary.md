@@ -15,4 +15,4 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $[G]_{a}^{b}$ | the change G(b) - G(a) of a function G, usually an antiderivative, from a to b | @sec:ftc-second |
+| $[G]_{a}^{b}$ | the change $G(b) - G(a)$ of a function $G$, usually an antiderivative, from $a$ to $b$ | @sec:ftc-second |

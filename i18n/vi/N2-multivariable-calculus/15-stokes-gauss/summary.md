@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N2-multivariable-calculus/15-stokes-gauss/summary.md
-source_hash: "cc89e0c7"
+source_hash: "a4e94b3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\operatorname{curl} \mathbf{F}$ | rot của một trường vectơ trong không gian, (R_y - Q_z, P_z - R_x, Q_x - P_y) | @sec:sg-curl-div |
-| $\nabla \times \mathbf{F}$ | rot của một trường vectơ F trong không gian, viết bằng toán tử nabla | @sec:sg-curl-div |
-| $\nabla \cdot \mathbf{F}$ | độ phân kỳ của một trường vectơ F, viết bằng toán tử nabla | @sec:sg-curl-div |
+| $\operatorname{curl} \mathbf{F}$ | rot của một trường vectơ trong không gian, $(R_y - Q_z, P_z - R_x, Q_x - P_y)$ | @sec:sg-curl-div |
+| $\nabla \times \mathbf{F}$ | rot của một trường vectơ $\mathbf{F}$ trong không gian, viết bằng toán tử nabla | @sec:sg-curl-div |
+| $\nabla \cdot \mathbf{F}$ | độ phân kỳ của một trường vectơ $\mathbf{F}$, viết bằng toán tử nabla | @sec:sg-curl-div |

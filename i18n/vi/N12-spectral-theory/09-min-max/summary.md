@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N12-spectral-theory/09-min-max/summary.md
-source_hash: "f3cc093d"
+source_hash: "209af578"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,8 +17,8 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mu_k(A)$ | giá trị min-max thứ k của A | @sec:mmax-principle |
-| $\Sigma$ | đáy của phổ cốt yếu của A | @sec:mmax-principle |
-| $N(\lambda, A)$ | hàm đếm trị riêng của A | @sec:mmax-consequences |
+| $\mu_k(A)$ | giá trị min-max thứ $k$ của $A$ | @sec:mmax-principle |
+| $\Sigma$ | đáy của phổ cốt yếu của $A$ | @sec:mmax-principle |
+| $N(\lambda, A)$ | hàm đếm trị riêng của $A$ | @sec:mmax-consequences |
 | $N_D(\lambda)$ | tổng các hàm đếm Dirichlet của các hình hộp | @sec:mmax-bracketing |
 | $N_N(\lambda)$ | tổng các hàm đếm Neumann của các hình hộp | @sec:mmax-bracketing |

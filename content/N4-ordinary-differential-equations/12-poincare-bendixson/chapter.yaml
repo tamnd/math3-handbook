@@ -2,4 +2,4 @@ title: "Periodic orbits and the Poincaré-Bendixson theorem"
 budget: 31
 concepts: [periodic-orbit, limit-cycle, van-der-pol-equation, omega-limit-set, alpha-limit-set, transversal-segment, trapping-region, lienard-equation, poincare-map]
 figures: [n4-pbt-opening, n4-pbt-polar, n4-pbt-omega, n4-pbt-transversal, n4-pbt-jordan, n4-pbt-proof, n4-pbt-trapping, n4-pbt-glycolysis, n4-pbt-poincare-map, n4-pbt-relaxation]
-sources: [poincare1881a, bendixson1901, jordan1887, veblen1905, vanderpol1926, lienard1928, selkov1968, lorenz1963, strogatz2018, hirsch2013, teschl2012, mathlib2026]
+sources: [poincare1881a, bendixson1901, jordan1887, veblen1905, vanderpol1926, lienard1928, selkov1968, lorenz1963, strogatz2018, hirsch2013, teschl2012, mathlib2026, openai2026ac]

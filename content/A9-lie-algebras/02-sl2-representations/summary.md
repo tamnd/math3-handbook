@@ -15,6 +15,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $V_{\lambda}$ | the eigenspace of h for the eigenvalue lambda in a module V of sl_2, the weight space of lambda | @sec:sltw-weights |
-| $V(m)$ | the irreducible module of sl_2 of dimension m + 1 | @sec:sltw-irreducible |
-| $c$ | the operator ef + fe + h^2/2 on a module of sl_2, which commutes with e, h and f | @sec:sltw-casimir |
+| $V_{\lambda}$ | the eigenspace of $h$ for the eigenvalue $\lambda$ in a module $V$ of $\mathfrak{sl}_2$, the weight space of $\lambda$ | @sec:sltw-weights |
+| $V(m)$ | the irreducible module of $\mathfrak{sl}_2$ of dimension $m + 1$ | @sec:sltw-irreducible |
+| $c$ | the operator $ef + fe + h^2/2$ on a module of $\mathfrak{sl}_2$, which commutes with $e$, $h$ and $f$ | @sec:sltw-casimir |

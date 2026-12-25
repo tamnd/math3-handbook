@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N8-fourier-analysis/07-poisson-summation/summary.md
-source_hash: "5022e57b"
+source_hash: "124082c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,9 +17,9 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $f_{\mathrm{per}}$ | tuần hoàn hóa của f, tổng của f(x + n) trên các số nguyên n | @sec:psum-periodization |
-| $\operatorname{vol}(L)$ | thể tích của một ô của dàn L | @sec:psum-formula |
-| $L^*$ | dàn đối ngẫu của L, gồm các vectơ w với w.v nguyên cho mọi v trong L | @sec:psum-formula |
-| $\vartheta(t)$ | hàm theta, tổng của e^{-pi n^2 t} trên các số nguyên n | @sec:psum-theta |
-| $G(N)$ | tổng Gauss bậc hai, tổng của e^{2 pi i n^2/N} trên n mod N | @sec:psum-zeta |
-| $\operatorname{sinc}(u)$ | hàm sin(pi u)/(pi u), với giá trị 1 tại 0 | @sec:psum-sampling |
+| $f_{\mathrm{per}}$ | tuần hoàn hóa của $f$, tổng của $f(x + n)$ trên các số nguyên $n$ | @sec:psum-periodization |
+| $\operatorname{vol}(L)$ | thể tích của một ô của dàn $L$ | @sec:psum-formula |
+| $L^*$ | dàn đối ngẫu của $L$, gồm các vectơ $w$ với $w \cdot v$ nguyên cho mọi $v$ trong $L$ | @sec:psum-formula |
+| $\vartheta(t)$ | hàm theta, tổng của $e^{-\pi n^2 t}$ trên các số nguyên $n$ | @sec:psum-theta |
+| $G(N)$ | tổng Gauss bậc hai, tổng của $e^{2\pi i n^2/N}$ trên $n \bmod N$ | @sec:psum-zeta |
+| $\operatorname{sinc}(u)$ | hàm $\sin(\pi u)/(\pi u)$, với giá trị 1 tại 0 | @sec:psum-sampling |

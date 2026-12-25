@@ -1,0 +1,9 @@
+title: "Mặt cầu lạ"
+budget: 39
+concepts: [exotic-sphere, milnor-sphere-bundle, milnor-invariant-mod-7, plumbing-of-disc-bundles, group-of-homotopy-spheres, twisted-sphere]
+figures: [g9-exot-opening, g9-exot-bundle, g9-exot-levels, g9-exot-closed, g9-exot-plumbing, g9-exot-e8, g9-exot-sum-tube, g9-exot-twisted, g9-exot-orders]
+sources: [milnor1956, milnorstasheff1974, kosinski1993, kervairemilnor1963, crowleyescher2003, isaksenwangxu2023, milnor1959, kervaire1960, eellskuiper1962, brieskorn1966, gromollmeyer1974, hillhopkinsravenel2016, wangxu2017, linwangxu2024, openai2026k, moise1977, perelman2002, freedman1982, mathlib2026]
+source: content/G9-differential-topology/10-exotic-spheres/chapter.yaml
+source_hash: "cba237eb"
+translator: agent
+reviewed_by: ""

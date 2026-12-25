@@ -78,7 +78,7 @@ $$ \beta_1 \ge 1 - \frac{c}{\log 2q} $$ {#eq:anzr-exceptional}
 is an **exceptional zero**. Then $\chi$ is called an exceptional character and $q$ an exceptional modulus.
 :::
 
-For each $q$ there is at most one exceptional zero (@fig:anzr-exceptional), and at most one exceptional character. The zero is less than $1$, because $L(1, \chi) \neq 0$ (@thm:anpr-nonvanishing). Exceptional zeros are also called *Siegel zeros*. What counts as exceptional depends on $c$: with a smaller $c$ a zero can stop being exceptional. Chapters 7 and 8 use the same $c$. No exceptional zero is known, and it is an open problem to prove that there is none.
+For each $q$ there is at most one exceptional zero (@fig:anzr-exceptional), and at most one exceptional character. The zero is less than $1$, because $L(1, \chi) \neq 0$ (@thm:anpr-nonvanishing). Exceptional zeros are also called *Siegel zeros*. What counts as exceptional depends on $c$: with a smaller $c$ a zero can stop being exceptional. Chapters 7 and 8 use the same $c$. No exceptional zero is known, and it is a conjecture that for a suitable $c$ there is none. A preprint of OpenAI, dated October 1, 2026, claims a proof [@openai2026n]. It is not refereed at the time of writing, and this volume does not use it.
 
 ::: figure fig:anzr-exceptional {fig=t3-anzr-exceptional width=0.7}
 The region of @thm:anzr-characters for a fixed $q$ (shaded). It has no zeros, except perhaps one simple zero on the thick segment of the real axis. The scale is not the true one.

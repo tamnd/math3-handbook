@@ -1,0 +1,11 @@
+key: openai2026k
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Exotic four-spheres detected by Khovanov homology
+series: Preprint of December 4, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+open: true
+note: Claims closed smooth manifolds that are homotopy equivalent to the 4-sphere and not diffeomorphic to it, so that the smooth Poincaré conjecture in dimension 4 would be false. Not refereed.

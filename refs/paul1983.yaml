@@ -1,0 +1,10 @@
+key: paul1983
+type: article
+authors: [Wolfgang J. Paul, Nicholas Pippenger, Endre Szemerédi, William T. Trotter]
+title: On determinism versus non-determinism and related problems
+venue: 24th Annual Symposium on Foundations of Computer Science (FOCS 1983)
+pages: 429-438
+year: 1983
+doi: 10.1109/SFCS.1983.39
+open: false
+note: Proves that for Turing machines with several tapes linear time with guesses decides more sets than linear time without guesses.

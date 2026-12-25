@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D4-probabilistic-method/03-second-moment/summary.md
-source_hash: "4326137f"
+source_hash: "7c9e4bba"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,13 +18,13 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $i \sim j$ | các chỉ số i và j có thể cho các biến cố phụ thuộc | @sec:smm-opening |
-| $\mu$ | tổng các xác suất của các biến cố A_i, trung bình của số đếm của chúng | @sec:smm-opening |
-| $\Delta$ | tổng của P(A_i và A_j) trên các cặp có thứ tự với i ∼ j | @sec:smm-opening |
-| $\Omega(n)$ | số ước nguyên tố của n, tính cả bội | @sec:smm-hardy-ramanujan |
-| $X_H$ | số bản sao của một đồ thị H trong G(n, p) | @sec:smm-k4 |
-| $a_H$ | số tự đẳng cấu của một đồ thị H | @sec:smm-k4 |
-| $X_k$ | số các clique có k đỉnh trong G(n, 1/2) | @sec:smm-clique |
-| $f(k)$ | số trung bình các clique có k đỉnh trong G(n, 1/2) | @sec:smm-clique |
-| $k_0$ | k lớn nhất với f(k) ít nhất bằng 1 | @sec:smm-clique |
-| $\omega(G)$ | số clique của một đồ thị G | @sec:smm-clique |
+| $i \sim j$ | các chỉ số $i$ và $j$ có thể cho các biến cố phụ thuộc | @sec:smm-opening |
+| $\mu$ | tổng các xác suất của các biến cố $A_i$, trung bình của số đếm của chúng | @sec:smm-opening |
+| $\Delta$ | tổng của $\mathbb{P}(A_i \cap A_j)$ trên các cặp có thứ tự với $i \sim j$ | @sec:smm-opening |
+| $\Omega(n)$ | số ước nguyên tố của $n$, tính cả bội | @sec:smm-hardy-ramanujan |
+| $X_H$ | số bản sao của một đồ thị $H$ trong $G(n, p)$ | @sec:smm-k4 |
+| $a_H$ | số tự đẳng cấu của một đồ thị $H$ | @sec:smm-k4 |
+| $X_k$ | số các clique có $k$ đỉnh trong $G(n, 1/2)$ | @sec:smm-clique |
+| $f(k)$ | số trung bình các clique có $k$ đỉnh trong $G(n, 1/2)$ | @sec:smm-clique |
+| $k_0$ | $k$ lớn nhất với $f(k)$ ít nhất bằng 1 | @sec:smm-clique |
+| $\omega(G)$ | số clique của một đồ thị $G$ | @sec:smm-clique |

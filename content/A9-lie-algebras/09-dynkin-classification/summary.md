@@ -17,12 +17,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $C = (c_{ij})$ | the Cartan matrix, with the pairing of alpha_i and alpha_j in place (i, j) | @sec:dynk-cartan-matrix |
-| $T_{p,q,r}$ | the tree with three arms of p, q and r vertices that share one vertex | @sec:dynk-classification-diagrams |
-| $E_6$, $E_7$, $E_8$, $F_4$ | the exceptional root systems besides G_2, and their diagrams | @sec:dynk-construction |
+| $C = (c_{ij})$ | the Cartan matrix, with the pairing of $\alpha_i$ and $\alpha_j$ in place $(i, j)$ | @sec:dynk-cartan-matrix |
+| $T_{p,q,r}$ | the tree with three arms of $p$, $q$ and $r$ vertices that share one vertex | @sec:dynk-classification-diagrams |
+| $E_6$, $E_7$, $E_8$, $F_4$ | the exceptional root systems besides $G_2$, and their diagrams | @sec:dynk-construction |
 | $\theta$ | the highest root | @sec:dynk-construction |
-| $e_i$, $f_i$, $h_i$ | the generators that belong to the simple root alpha_i | @sec:dynk-isomorphism |
-| $L(C)$ | the Lie algebra with the Serre relations of C | @sec:dynk-isomorphism |
+| $e_i$, $f_i$, $h_i$ | the generators that belong to the simple root $\alpha_i$ | @sec:dynk-isomorphism |
+| $L(C)$ | the Lie algebra with the Serre relations of $C$ | @sec:dynk-isomorphism |
 | $\mathfrak{e}_6$, $\mathfrak{e}_7$, $\mathfrak{e}_8$, $\mathfrak{f}_4$, $\mathfrak{g}_2$ | the exceptional Lie algebras | @sec:dynk-classification |
 | $N$ | the number of positive roots | @sec:dynk-classification |
 | $q(d)$ | the quadratic form of a quiver | @sec:dynk-ade |

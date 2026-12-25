@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C6-signal-processing/04-filters/summary.md
-source_hash: "1e56ecfe"
+source_hash: "b3ebcbed"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,6 @@ reviewed_by: ""
 | $A(\omega)$ | biên độ của một bộ lọc pha tuyến tính, một hàm thực có độ lớn là độ lợi | @sec:fltr-linear-phase |
 | $W$ | trọng số của một sai số khi thiết kế một bộ lọc | @sec:fltr-least-squares |
 | $E$ | sai số lớn nhất nhỏ nhất trên một tập compact | @sec:fltr-equiripple |
-| $c_x[k]$ | tự hiệp phương sai của một dãy x dừng theo nghĩa rộng | @sec:fltr-wiener |
-| $S_x(\omega)$ | mật độ phổ công suất của một dãy x dừng theo nghĩa rộng | @sec:fltr-wiener |
-| $h_n$ | các hệ số của bộ lọc biết học trước mẫu n | @sec:fltr-lms |
+| $c_x[k]$ | tự hiệp phương sai của một dãy $x$ dừng theo nghĩa rộng | @sec:fltr-wiener |
+| $S_x(\omega)$ | mật độ phổ công suất của một dãy $x$ dừng theo nghĩa rộng | @sec:fltr-wiener |
+| $h_n$ | các hệ số của bộ lọc biết học trước mẫu $n$ | @sec:fltr-lms |

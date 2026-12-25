@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/G3-curves-and-surfaces/02-global-plane-curves/summary.md
-source_hash: "0f10b9f8"
+source_hash: "24bee43d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,5 +19,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\kappa_{s}(s)$ | độ cong có dấu của một đường cong phẳng tại tham số s | @sec:gpc-signed |
+| $\kappa_{s}(s)$ | độ cong có dấu của một đường cong phẳng tại tham số $s$ | @sec:gpc-signed |
 | $\theta(s)$ | một hàm góc của vectơ tiếp tuyến đơn vị của một đường cong phẳng | @sec:gpc-signed |

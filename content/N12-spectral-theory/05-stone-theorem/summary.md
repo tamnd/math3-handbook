@@ -17,6 +17,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $e^{itA}$ | the unitary group of a self-adjoint operator A, the function e^(it lambda) of A | @sec:ston-groups |
-| $e^{-tA}$ | the heat semigroup of a positive self-adjoint operator A | @sec:ston-calculus |
-| $\mathcal{H}_c$ | the continuous subspace of a self-adjoint operator, the orthogonal complement of H_pp | @sec:ston-rage |
+| $e^{itA}$ | the unitary group of a self-adjoint operator $A$, the function $e^{it \lambda}$ of $A$ | @sec:ston-groups |
+| $e^{-tA}$ | the heat semigroup of a positive self-adjoint operator $A$ | @sec:ston-calculus |
+| $\mathcal{H}_c$ | the continuous subspace of a self-adjoint operator, the orthogonal complement of $\mathcal{H}_{pp}$ | @sec:ston-rage |

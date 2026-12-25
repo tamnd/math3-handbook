@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-fnam-extension.py in Vietnamese.
+'ordinals': 'số thứ tự'
+alt:
+  f9-fnam-extension: "Hai hình nón có chung đỉnh ở dưới cùng và có cùng chiều cao alpha. Hình nón hẹp ở giữa là M, và hình nón rộng bao quanh nó là M[G]. Phần nằm giữa hai hình nón được tô màu. Các số thứ tự là một đường thẳng đứng ở giữa. Poset P là một điểm trong M, và G là một điểm trong phần được tô màu."

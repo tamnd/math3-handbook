@@ -15,6 +15,6 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $p_C$ | the Minkowski functional of a set C, p_C(x) = inf of the t > 0 with x in tC | @sec:hahn-minkowski |
-| $X^{**}$ | the bidual of a normed space X, the dual of its dual | @sec:hahn-bidual |
-| $J$ | the canonical embedding of a normed space X into its bidual, (Jx)(f) = f(x) | @sec:hahn-bidual |
+| $p_C$ | the Minkowski functional of a set $C$, $p_C(x) = \inf \{ t > 0 : x \in tC \}$ | @sec:hahn-minkowski |
+| $X^{**}$ | the bidual of a normed space $X$, the dual of its dual | @sec:hahn-bidual |
+| $J$ | the canonical embedding of a normed space $X$ into its bidual, $(Jx)(f) = f(x)$ | @sec:hahn-bidual |

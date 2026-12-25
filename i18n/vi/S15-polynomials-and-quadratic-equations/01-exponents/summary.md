@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/S15-polynomials-and-quadratic-equations/01-exponents/summary.md
-source_hash: "2623b745"
+source_hash: "7847604e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $a^n$ | lũy thừa bậc n của a, tích của n thừa số, mỗi thừa số bằng a | @sec:exp-powers |
-| $a^0$ | lũy thừa bậc không của một số a khác 0, bằng 1 | @sec:exp-zero-negative |
-| $a^{-n}$ | lũy thừa của một số a khác 0 với số mũ âm -n, bằng 1/a^n | @sec:exp-zero-negative |
-| $a \times 10^n$ | một số viết dưới dạng ký hiệu khoa học, với 1 <= a < 10 và một số nguyên n | @sec:exp-scientific |
+| $a^n$ | lũy thừa bậc $n$ của $a$, tích của $n$ thừa số, mỗi thừa số bằng $a$ | @sec:exp-powers |
+| $a^0$ | lũy thừa bậc không của một số $a$ khác 0, bằng 1 | @sec:exp-zero-negative |
+| $a^{-n}$ | lũy thừa của một số $a$ khác 0 với số mũ âm $-n$, bằng $\frac{1}{a^n}$ | @sec:exp-zero-negative |
+| $a \times 10^n$ | một số viết dưới dạng ký hiệu khoa học, với $1 \le a < 10$ và một số nguyên $n$ | @sec:exp-scientific |

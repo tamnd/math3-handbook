@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N12-spectral-theory/03-bounded-spectral-theorem/summary.md
-source_hash: "a5af1383"
+source_hash: "b1e43a06"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,14 +20,14 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mu_x$ | độ đo phổ của vectơ x | @sec:spbd-borel |
-| $\mu_{x, y}$ | độ đo phổ phức của x và y, theo đồng nhất thức phân cực | @sec:spbd-borel |
-| $B_b(K)$ | các hàm Borel bị chặn trên K | @sec:spbd-borel |
-| $f(A)$ | phép tính hàm Borel của A | @sec:spbd-borel |
-| $\chi_\Omega$ | hàm chỉ thị của tập Omega | @sec:spbd-borel |
-| $E(\Omega)$ | phép chiếu phổ của tập Borel Omega | @sec:spbd-pvm |
-| $\int f \, dE$ | tích phân của f theo một độ đo giá trị phép chiếu | @sec:spbd-pvm |
-| $\mathcal{H}_x$ | không gian con cyclic của x | @sec:spbd-multiplication |
+| $\mu_x$ | độ đo phổ của vectơ $x$ | @sec:spbd-borel |
+| $\mu_{x, y}$ | độ đo phổ phức của $x$ và $y$, theo đồng nhất thức phân cực | @sec:spbd-borel |
+| $B_b(K)$ | các hàm Borel bị chặn trên $K$ | @sec:spbd-borel |
+| $f(A)$ | phép tính hàm Borel của $A$ | @sec:spbd-borel |
+| $\chi_\Omega$ | hàm chỉ thị của tập $\Omega$ | @sec:spbd-borel |
+| $E(\Omega)$ | phép chiếu phổ của tập Borel $\Omega$ | @sec:spbd-pvm |
+| $\int f \, dE$ | tích phân của $f$ theo một độ đo giá trị phép chiếu | @sec:spbd-pvm |
+| $\mathcal{H}_x$ | không gian con cyclic của $x$ | @sec:spbd-multiplication |
 | $\mathcal{H}_{pp}, \mathcal{H}_{ac}, \mathcal{H}_{sc}$ | các không gian con điểm thuần túy, liên tục tuyệt đối và kỳ dị liên tục | @sec:spbd-types |
 | $\sigma_{pp}, \sigma_{ac}, \sigma_{sc}$ | các phổ điểm thuần túy, liên tục tuyệt đối và kỳ dị liên tục | @sec:spbd-types |
-| $J_N$ | ma trận Jacobi của N bước Lanczos | @sec:spbd-computing |
+| $J_N$ | ma trận Jacobi của $N$ bước Lanczos | @sec:spbd-computing |

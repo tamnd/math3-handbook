@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C5-data-analysis/07-k-means/summary.md
-source_hash: "fa24a09a"
+source_hash: "e0a102c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,11 +19,11 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $W(\mathcal{C})$ | tổng bình phương trong cụm của một phân hoạch hoặc của một cụm | @sec:kmc-problem |
-| $W_k$ | tổng bình phương trong cụm nhỏ nhất trên các phân hoạch thành nhiều nhất k cụm | @sec:kmc-problem |
-| $V_j$ | ô Voronoi của tâm m_j, gồm các điểm không có tâm nào gần hơn | @sec:kmc-problem |
-| $\varphi(M)$ | chi phí k-means của các tâm M, tổng các bình phương khoảng cách từ các điểm đến tâm gần nhất của chúng | @sec:kmc-problem |
-| $D(x)$ | khoảng cách từ một điểm x đến tâm gần nhất đã chọn đến lúc đó | @sec:kmc-plusplus |
-| $d(A, B)$ | độ bất tương đồng liên kết của hai cụm rời nhau A và B | @sec:kmc-hierarchical |
-| $s(i)$ | silhouette của điểm x_i trong một phân hoạch | @sec:kmc-validity |
-| $\operatorname{Gap}(k)$ | thống kê khoảng cách, bằng trung bình của log W_k trên các tập tham chiếu đều trừ đi log W_k của dữ liệu | @sec:kmc-validity |
+| $W_k$ | tổng bình phương trong cụm nhỏ nhất trên các phân hoạch thành nhiều nhất $k$ cụm | @sec:kmc-problem |
+| $V_j$ | ô Voronoi của tâm $m_j$, gồm các điểm không có tâm nào gần hơn | @sec:kmc-problem |
+| $\varphi(M)$ | chi phí k-means của các tâm $M$, tổng các bình phương khoảng cách từ các điểm đến tâm gần nhất của chúng | @sec:kmc-problem |
+| $D(x)$ | khoảng cách từ một điểm $x$ đến tâm gần nhất đã chọn đến lúc đó | @sec:kmc-plusplus |
+| $d(A, B)$ | độ bất tương đồng liên kết của hai cụm rời nhau $A$ và $B$ | @sec:kmc-hierarchical |
+| $s(i)$ | silhouette của điểm $x_i$ trong một phân hoạch | @sec:kmc-validity |
+| $\operatorname{Gap}(k)$ | thống kê khoảng cách, bằng trung bình của $\log W_k$ trên các tập tham chiếu đều trừ đi $\log W_k$ của dữ liệu | @sec:kmc-validity |
 | $\operatorname{ARI}(\mathcal{U}, \mathcal{V})$ | chỉ số Rand hiệu chỉnh của hai phân hoạch trên cùng các điểm | @sec:kmc-validity |

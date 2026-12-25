@@ -15,8 +15,8 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\gamma(G)$ | the domination number of a graph G, the least size of a dominating set | @sec:altr-dominating |
-| $\operatorname{cr}(G)$ | the crossing number of a graph G, the least number of crossings in a good drawing of G | @sec:altr-crossing |
-| $H(n)$ | the number of crossings of Hill's drawings of K_n, about n^4/64 | @sec:altr-crossing |
-| $I(P, L)$ | the number of incidences between a set P of points and a set L of lines or curves | @sec:altr-crossing |
-| $V(n, r)$ | the number of words in {0,1}^n at Hamming distance at most r from a fixed word | @sec:altr-codes |
+| $\gamma(G)$ | the domination number of a graph $G$, the least size of a dominating set | @sec:altr-dominating |
+| $\operatorname{cr}(G)$ | the crossing number of a graph $G$, the least number of crossings in a good drawing of $G$ | @sec:altr-crossing |
+| $H(n)$ | the number of crossings of Hill's drawings of $K_n$, about $n^4/64$ | @sec:altr-crossing |
+| $I(P, L)$ | the number of incidences between a set $P$ of points and a set $L$ of lines or curves | @sec:altr-crossing |
+| $V(n, r)$ | the number of words in $\{0, 1\}^n$ at Hamming distance at most $r$ from a fixed word | @sec:altr-codes |

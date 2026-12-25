@@ -1,0 +1,11 @@
+key: openai2026p
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Goldfeld's analytic density conjecture and the 2-converse for elliptic curves
+series: Preprint of October 7, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-October-7-2026/paper.pdf
+open: true
+note: Claims that in the family of quadratic twists of an elliptic curve over Q the analytic ranks 0 and 1 each have density 1/2. Not refereed.

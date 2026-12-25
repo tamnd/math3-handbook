@@ -15,14 +15,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $E_n$ | the congruent number curve y^2 = x^3 - n^2 x | @sec:cnum-curve |
-| $\mathcal{T}_n$ | the rational triples (a, b, c) with a^2 + b^2 = c^2 and ab = 2n | @sec:cnum-curve |
-| $T_1, T_2, T_3$ | the points (0, 0), (n, 0), (-n, 0) of order 2 on E_n | @sec:cnum-curve |
-| $E^{(d)}$ | the quadratic twist of E by d | @sec:cnum-twists |
-| $a_p(E)$ | the trace p + 1 - #E(F_p) | @sec:cnum-twists |
-| $w(E)$ | the root number of E, the sign of its functional equation | @sec:cnum-twists |
-| $s$ | the 2-Selmer rank of E_n, with 2^(s + 2) elements in the 2-Selmer group | @sec:cnum-twists |
-| $A(m)$ | the number of integer points of x^2 + 2y^2 + 8z^2 = m | @sec:cnum-tunnell |
-| $B(m)$ | the number of integer points of x^2 + 2y^2 + 32z^2 = m | @sec:cnum-tunnell |
-| $C(m)$ | the number of integer points of x^2 + 4y^2 + 8z^2 = m | @sec:cnum-tunnell |
-| $D(m)$ | the number of integer points of x^2 + 4y^2 + 32z^2 = m | @sec:cnum-tunnell |
+| $E_n$ | the congruent number curve $y^2 = x^3 - n^2 x$ | @sec:cnum-curve |
+| $\mathcal{T}_n$ | the rational triples $(a, b, c)$ with $a^2 + b^2 = c^2$ and $ab = 2n$ | @sec:cnum-curve |
+| $T_1, T_2, T_3$ | the points $(0, 0)$, $(n, 0)$, $(-n, 0)$ of order 2 on $E_n$ | @sec:cnum-curve |
+| $E^{(d)}$ | the quadratic twist of $E$ by $d$ | @sec:cnum-twists |
+| $a_p(E)$ | the trace $p + 1 - \#E(\mathbb{F}_p)$ | @sec:cnum-twists |
+| $w(E)$ | the root number of $E$, the sign of its functional equation | @sec:cnum-twists |
+| $s$ | the 2-Selmer rank of $E_n$, with $2^{s + 2}$ elements in the 2-Selmer group | @sec:cnum-twists |
+| $A(m)$ | the number of integer points of $x^2 + 2y^2 + 8z^2 = m$ | @sec:cnum-tunnell |
+| $B(m)$ | the number of integer points of $x^2 + 2y^2 + 32z^2 = m$ | @sec:cnum-tunnell |
+| $C(m)$ | the number of integer points of $x^2 + 4y^2 + 8z^2 = m$ | @sec:cnum-tunnell |
+| $D(m)$ | the number of integer points of $x^2 + 4y^2 + 32z^2 = m$ | @sec:cnum-tunnell |

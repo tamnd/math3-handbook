@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A4-rings/03-domains-fractions/summary.md
-source_hash: "4ac907e0"
+source_hash: "05f0dfe7"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $\mathbb{Z}[\sqrt d]$ | vành các số a + b sqrt(d) với a và b nguyên | @sec:idom-quadratic |
-| $N(x)$ | chuẩn a^2 - d b^2 của a + b sqrt(d) | @sec:idom-quadratic |
-| $\operatorname{char} R$ | đặc số của một vành R | @sec:idom-characteristic |
-| $\operatorname{Fr}$ | ánh xạ Frobenius a ↦ a^p của một vành có đặc số p | @sec:idom-frobenius |
-| $\operatorname{Frac} R$ | trường các thương của một miền nguyên R | @sec:idom-fractions |
-| $S^{-1}R$ | vành các thương của R với mẫu số trong S | @sec:idom-localization |
-| $\mathbb{Z}_{(p)}$ | vành các phân số a/b với b nguyên tố cùng nhau với p | @sec:idom-localization |
+| $\mathbb{Z}[\sqrt d]$ | vành các số $a + b \sqrt{d}$ với $a$ và $b$ nguyên | @sec:idom-quadratic |
+| $N(x)$ | chuẩn $a^2 - d b^2$ của $a + b\sqrt{d}$ | @sec:idom-quadratic |
+| $\operatorname{char} R$ | đặc số của một vành $R$ | @sec:idom-characteristic |
+| $\operatorname{Fr}$ | ánh xạ Frobenius $a \mapsto a^p$ của một vành có đặc số $p$ | @sec:idom-frobenius |
+| $\operatorname{Frac} R$ | trường các thương của một miền nguyên $R$ | @sec:idom-fractions |
+| $S^{-1}R$ | vành các thương của $R$ với mẫu số trong $S$ | @sec:idom-localization |
+| $\mathbb{Z}_{(p)}$ | vành các phân số $a/b$ với $b$ nguyên tố cùng nhau với $p$ | @sec:idom-localization |

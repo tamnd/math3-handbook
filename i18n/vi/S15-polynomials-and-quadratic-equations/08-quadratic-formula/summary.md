@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/summary.md
-source_hash: "51e04bd5"
+source_hash: "8c656141"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,5 +22,5 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $D$ | biệt thức b^2 - 4ac của đa thức bậc hai ax^2 + bx + c | @sec:qf-discriminant |
-| $D'$ | biệt thức thu gọn b'^2 - ac của ax^2 + 2b'x + c | @sec:qf-even |
+| $D$ | biệt thức $b^2 - 4ac$ của đa thức bậc hai $ax^2 + bx + c$ | @sec:qf-discriminant |
+| $D'$ | biệt thức thu gọn $b'^2 - ac$ của $ax^2 + 2b'x + c$ | @sec:qf-even |

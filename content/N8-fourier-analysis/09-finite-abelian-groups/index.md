@@ -16,7 +16,7 @@ After this chapter you can:
 
 - find all characters of a finite abelian group that is given as a product of cyclic groups;
 - expand a function on such a group in its characters, and prove inversion, Plancherel's identity and the convolution rule;
-- write the indicator of a residue class as a sum of Dirichlet characters, and say how this leads to primes in progressions;
+- write the indicator of a residue class as a linear combination of Dirichlet characters, and say how this leads to primes in progressions;
 - diagonalize circulant matrices, compute a Walsh-Hadamard transform, and bound the time a random walk takes to mix;
 - derive the radix-2 fast Fourier transform, count its multiplications, and program it by recursion and in place;
 - multiply polynomials and integers with three transforms.

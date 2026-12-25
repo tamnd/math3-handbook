@@ -16,16 +16,16 @@ title: Summary
 | --- | --- | --- |
 | $I$ | the unit interval $[0, 1]$ | @sec:htpy-examples |
 | $H_t$ | the map $x \mapsto H(x, t)$ of a homotopy $H$ | @sec:htpy-examples |
-| $f \simeq g$ | the maps f and g are homotopic | @sec:htpy-classes |
-| $[X, Y]$ | the set of homotopy classes of maps from X to Y | @sec:htpy-classes |
-| $X \simeq Y$ | the spaces X and Y have the same homotopy type | @sec:htpy-equivalence |
+| $f \simeq g$ | the maps $f$ and $g$ are homotopic | @sec:htpy-classes |
+| $[X, Y]$ | the set of homotopy classes of maps from $X$ to $Y$ | @sec:htpy-classes |
+| $X \simeq Y$ | the spaces $X$ and $Y$ have the same homotopy type | @sec:htpy-equivalence |
 | $\Theta$ | the theta graph | @sec:htpy-retraction |
-| $M_f$ | the mapping cylinder of a map f | @sec:htpy-cylinder |
+| $M_f$ | the mapping cylinder of a map $f$ | @sec:htpy-cylinder |
 | $[x, s]$ | the point of $M_f$ that comes from $(x, s)$ | @sec:htpy-cylinder |
-| $C X$ | the cone on X | @sec:htpy-cylinder |
-| $S X$ | the suspension of X | @sec:htpy-cylinder |
-| $U_x$ | the smallest open set that contains a point x of a finite space | @sec:htpy-finite |
+| $C X$ | the cone on $X$ | @sec:htpy-cylinder |
+| $S X$ | the suspension of $X$ | @sec:htpy-cylinder |
+| $U_x$ | the smallest open set that contains a point $x$ of a finite space | @sec:htpy-finite |
 | $x \le y$ | the order of a finite space: $x \in U_y$ | @sec:htpy-finite |
-| $\hat{U}_x$ | the points below x in a finite space | @sec:htpy-finite |
-| $\hat{F}_x$ | the points above x in a finite space | @sec:htpy-finite |
-| $\mathcal{X}(K)$ | the face space of a simplicial complex K | @sec:htpy-finite |
+| $\hat{U}_x$ | the points below $x$ in a finite space | @sec:htpy-finite |
+| $\hat{F}_x$ | the points above $x$ in a finite space | @sec:htpy-finite |
+| $\mathcal{X}(K)$ | the face space of a simplicial complex $K$ | @sec:htpy-finite |

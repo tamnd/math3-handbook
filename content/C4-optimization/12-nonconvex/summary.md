@@ -13,11 +13,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\varepsilon$ | a tolerance epsilon > 0, on the norm of the gradient or on the value of f | @sec:ncvx-stationary |
-| $L$ | a Lipschitz constant, of the gradient of f, or of f itself for a global method | @sec:ncvx-stationary |
-| $\mu$ | the constant mu > 0 of the Polyak-Lojasiewicz inequality | @sec:ncvx-pl |
-| $\theta$ | the exponent theta in [1/2, 1) of the Lojasiewicz inequality | @sec:ncvx-pl |
+| $\varepsilon$ | a tolerance $\varepsilon > 0$, on the norm of the gradient or on the value of $f$ | @sec:ncvx-stationary |
+| $L$ | a Lipschitz constant, of the gradient of $f$, or of $f$ itself for a global method | @sec:ncvx-stationary |
+| $\mu$ | the constant $\mu > 0$ of the Polyak-Lojasiewicz inequality | @sec:ncvx-pl |
+| $\theta$ | the exponent $\theta$ in $[1/2, 1)$ of the Lojasiewicz inequality | @sec:ncvx-pl |
 | $\lambda_{\min}(\cdot)$ | the smallest eigenvalue of a symmetric matrix | @sec:ncvx-saddles |
-| $\rho$ | the Lipschitz constant rho of the Hessian matrix of f | @sec:ncvx-escape |
-| $\ell_k$ | the sawtooth lower bound ell_k of Piyavskii's algorithm after k evaluations | @sec:ncvx-hard |
-| $\lambda_i$ | the i-th largest eigenvalue of a symmetric matrix, as lambda_i | @sec:ncvx-benign |
+| $\rho$ | the Lipschitz constant $\rho$ of the Hessian matrix of $f$ | @sec:ncvx-escape |
+| $\ell_k$ | the sawtooth lower bound $\ell_k$ of Piyavskii's algorithm after $k$ evaluations | @sec:ncvx-hard |
+| $\lambda_i$ | the $i$-th largest eigenvalue of a symmetric matrix | @sec:ncvx-benign |

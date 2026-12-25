@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/C6-signal-processing/09-sparse-representations/summary.md
-source_hash: "4dc855c8"
+source_hash: "d89aeb43"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $\operatorname{supp} x$ | giá của một vectơ, tập các chỉ số có thành phần khác không | @sec:sprs-opening |
-| $\lVert x \rVert_0$ | số thành phần khác không của x | @sec:sprs-opening |
-| $\sigma_k(x)$ | sai số của xấp xỉ tốt nhất của x với k thành phần khác không; với chỉ số 1 ở ngoài là sai số theo chuẩn 1 | @sec:sprs-opening |
-| $S_\lambda$ | ngưỡng mềm ở mức lambda | @sec:sprs-denoising |
-| $\operatorname{spark}(A)$ | số nhỏ nhất các cột phụ thuộc tuyến tính của A | @sec:sprs-dictionary |
-| $\mu(A)$ | độ kết hợp tương hỗ của A | @sec:sprs-dictionary |
-| $A_S$, $x_S$ | các cột của A và các thành phần của x có chỉ số trong S | @sec:sprs-hardness |
+| $\lVert x \rVert_0$ | số thành phần khác không của $x$ | @sec:sprs-opening |
+| $\sigma_k(x)$ | sai số của xấp xỉ tốt nhất của $x$ với $k$ thành phần khác không; với chỉ số 1 ở ngoài là sai số theo chuẩn 1 | @sec:sprs-opening |
+| $S_\lambda$ | ngưỡng mềm ở mức $\lambda$ | @sec:sprs-denoising |
+| $\operatorname{spark}(A)$ | số nhỏ nhất các cột phụ thuộc tuyến tính của $A$ | @sec:sprs-dictionary |
+| $\mu(A)$ | độ kết hợp tương hỗ của $A$ | @sec:sprs-dictionary |
+| $A_S$, $x_S$ | các cột của $A$ và các thành phần của $x$ có chỉ số trong $S$ | @sec:sprs-hardness |
 | $\lVert M \rVert_F$ | chuẩn Frobenius của một ma trận | @sec:sprs-learning |
