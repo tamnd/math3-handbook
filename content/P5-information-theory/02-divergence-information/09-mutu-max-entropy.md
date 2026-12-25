@@ -46,18 +46,18 @@ The other cases are different. If $f$ is constant, its value is the only possibl
 ::: example ex:mutu-die (The die with the mean 4.5)
 Here $f(x) = x$ for $x = 1, \ldots, 6$, and each face is $2^\lambda$ times as probable as the face before. The equation $m(\lambda) = 4.5$ has the solution $\lambda = 0.5353$, so the factor is $2^\lambda = 1.449$. The law is
 $$ p^* = (0.054, 0.079, 0.114, 0.165, 0.240, 0.348) , \qquad H(p^*) = 2.328 . $$
-The law with $\frac12$ on $4$ and $5$ has the entropy $1$ and the divergence $D(p \,\Vert\, p^*) = 1.328$, as @eq:mutu-entropy-gap says. For the mean $2.5$ the probabilities appear in the opposite order, with $-\lambda$. For the mean $3.5$ the best law is the fair die.
+The law with $\frac12$ on $4$ and $5$ has the entropy $1$ and the divergence $D(p \,\Vert\, p^*) = 1.328$, as @eq:mutu-entropy-gap says. For the mean $2.5$ the probabilities appear in the opposite order, with $-\lambda$. For the mean $3.5$ the best law is the fair die. @fig:mutu-maxent shows the three laws.
 :::
 
 ::: figure fig:mutu-maxent {fig=p5-mutu-maxent width=1.0 panels=3}
 The laws of largest entropy on the six faces of a die for the means $2.5$, $3.5$ and $4.5$. In each panel the quotient of two neighbours is constant: $0.690$, $1$ and $1.449$. The entropies are $2.328$, $2.585$ and $2.328$.
 :::
 
-@fig:mutu-maxent shows the three laws. The same form appears in physics. If $f(x)$ is the energy of the state $x$ and the mean energy is known, then the law of largest entropy is the Gibbs law $2^{\lambda f(x)}/Z$ with a negative $\lambda$ at positive temperature. The method is a rule for choosing a law. It does not prove that the die has these probabilities.
+The same form appears in physics. If $f(x)$ is the energy of the state $x$ and the mean energy is known, then the law of largest entropy is the Gibbs law $2^{\lambda f(x)}/Z$ with a negative $\lambda$ at positive temperature. The method is a rule for choosing a law. It does not prove that the die has these probabilities.
 
 ## The nearest law in a convex set
 
-For the uniform law $u$ on $m$ letters, $D(p \,\Vert\, u) = \log m - H(p)$. So the law of largest entropy is the law that is nearest to $u$, measured by the divergence. We now replace $u$ by any law $q$, and the means by any closed [[convex-set|convex set]] $C$ of laws. Convex means that with two laws $C$ contains all their mixtures. Closed means that limits of sequences in $C$ are in $C$.
+For the uniform law $u$ on $m$ letters, $D(p \,\Vert\, u) = \log m - H(p)$. So the law of largest entropy is the law that is nearest to $u$, measured by the divergence. We now replace $u$ by any law $q$, and the means by any closed convex set $C$ of laws. Convex means that with two laws $C$ contains all their mixtures. Closed means that limits of sequences in $C$ are in $C$.
 
 ::: theorem thm:mutu-projection (The nearest law) {lean="none: not in Mathlib"}
 Let $q$ be a law on $\mathcal{X}$, and let $C$ be a closed convex set of laws on $\mathcal{X}$ that contains a law with a finite divergence from $q$. Then exactly one law $p^* \in C$ has the least value of $D(p \,\Vert\, q)$ over $p \in C$. It is the **information projection** of $q$ on $C$. For all $p \in C$,

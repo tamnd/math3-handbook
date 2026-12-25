@@ -85,7 +85,7 @@ Let $X^n$ be $n$ independent fair bits, and let $f$ be a function from $\{0, 1\}
 $$ I(f(X^n); Y^n) \le (1 - 2p)^2 . $$ {#eq:mutu-boolean-bound}
 
 ::: example ex:mutu-three-bits (All questions about three bits)
-For $n = 3$ there are $2^8 = 256$ functions. For $p = 0.1$ the program computes $I(f(X^3); Y^3)$ for all of them. The largest value is $0.5310$. It belongs to the six functions $x_i$ and $1 - x_i$, which ask for one bit. The next value is $0.4572$, for the majority of the three bits and the functions that come from it by exchanging $0$ and $1$ in some places. The product $x_1 x_2$ gives $0.3975$. The parity $x_1 + x_2 + x_3$ modulo $2$ gives $0.1984 = 1 - h(p_3)$, with $p_3 = 0.244$ from @ex:mutu-ten-copies.
+For $n = 3$ there are $2^8 = 256$ functions. For $p = 0.1$ the program computes $I(f(X^3); Y^3)$ for all of them, and @fig:mutu-functions shows the values. The largest value is $0.5310$. It belongs to the six functions $x_i$ and $1 - x_i$, which ask for one bit. The next value is $0.4572$, for the majority of the three bits and the functions that come from it by exchanging $0$ and $1$ in some places. The product $x_1 x_2$ gives $0.3975$. The parity $x_1 + x_2 + x_3$ modulo $2$ gives $0.1984 = 1 - h(p_3)$, with $p_3 = 0.244$ from @ex:mutu-ten-copies.
 
 We check the value for the parity by hand. The parity of $Y^3$ differs from the parity of $X^3$ exactly if the number of errors is odd, and this has the probability $p * p * p = 0.244$. By symmetry nothing else in $Y^3$ helps.
 :::
@@ -94,7 +94,7 @@ We check the value for the parity by hand. The parity of $Y^3$ differs from the 
 The information $I(f(X^3); Y^3)$ for all $256$ functions of three fair bits with the noise $0.1$. The horizontal axis is the number of words with $f = 1$. Many functions share one dot. The dashed line is $1 - h(0.1) = 0.531$, and the upper line is the bound $(1 - 2p)^2 = 0.64$.
 :::
 
-@fig:mutu-functions shows that no question about three bits beats the question for one bit. Is this true for all $n$?
+So no question about three bits beats the question for one bit. Is this true for all $n$?
 
 ::: remark rem:mutu-courtade-kumar (The Courtade-Kumar conjecture) {lean="none: a conjecture"}
 Thomas Courtade and Gowtham Kumar conjectured the following [@courtadekumar2014]. For all $n \ge 1$, all $p \in [0, 1]$ and all $f : \{0, 1\}^n \to \{0, 1\}$, with $X^n$ uniform on $\{0, 1\}^n$,
