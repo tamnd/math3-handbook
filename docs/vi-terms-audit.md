@@ -4831,6 +4831,29 @@ Words that need a choice:
 | maximum principle (of N5); circle of integration; entire function | nguyên lý môđun cực đại; đường tròn lấy tích phân; hàm nguyên |
 | Gelfond's auxiliary function; first value that is not zero; gain, cost (of a choice) | hàm phụ trợ của Gelfond; giá trị khác không đầu tiên; cái lợi, cái giá |
 | conjecture on four exponentials; preprint; refereed | giả thuyết bốn hàm mũ; bản thảo; đã qua phản biện |
+| divided derivative $\partial_{jh}$ | đạo hàm chia, with the English in brackets once: đạo hàm riêng chia cho các giai thừa. D5 says đạo hàm Hasse for the same operation on the polynomials of codes |
+| weight (of a variable, of a term); order of the choices | trọng số; thứ tự các lựa chọn |
+| minor; Cauchy-Binet formula; Smith normal form; Gauss's lemma | định thức con; công thức Cauchy-Binet; dạng chuẩn Smith; bổ đề Gauss |
+| kernel lattice; fundamental domain; cross product | dàn các nghiệm; miền cơ bản; tích có hướng |
+| Wronskian; discriminant | định thức Wronski; biệt thức |
+| Thue's polynomial; two solutions exclude each other | đa thức của Thue; hai nghiệm loại trừ lẫn nhau |
+| minimal polynomial over $\mathbb{Z}$; leading coefficient; fraction in lowest terms | đa thức tối tiểu trên $\mathbb{Z}$; hệ số cao nhất; phân số tối giản |
+| asymptote; Newton's method; slice (of a cube) | đường tiệm cận; phương pháp Newton; lát cắt |
+| sup norm; geometric mean; sharp form (of a lemma) | chuẩn sup; trung bình nhân; dạng chặt nhất |
+| Siegel's exponent, Dyson's exponent; Vojta's height conjecture | số mũ của Siegel, số mũ của Dyson; giả thuyết Vojta về độ cao |
+| Roth's lemma; generalized Wronskian; multi-index | bổ đề Roth; định thức Wronski suy rộng; đa chỉ số |
+| counting lemma; share (of the points); exponential moment method; Hoeffding's lemma, Hoeffding's inequality | bổ đề đếm; tỉ lệ; phương pháp mômen mũ; bổ đề Hoeffding, bất đẳng thức Hoeffding |
+| lexicographic order; total (of an order); in each coordinate | thứ tự từ điển; toàn phần; theo từng tọa độ |
+| auxiliary polynomial; integer combination | đa thức phụ trợ; tổ hợp nguyên |
+| term (of a polynomial, of a Taylor expansion); term (of a series) | hạng tử; số hạng |
+| good fractions; balance of the degrees; bracket (of a formula) | phân số tốt; sự cân bằng của các bậc; biểu thức trong ngoặc |
+| derivation (of a field); split (of $P$); loss (of index) | phép lấy đạo hàm; phép tách; phần mất |
+| window (of denominators); law of Gauss and Kuzmin | cửa sổ; luật Gauss-Kuzmin |
+| several places; product formula; absolute height | nhiều chỗ; công thức tích; độ cao tuyệt đối |
+| Ridout's theorem; Lang's theorem; theorem of Davenport and Roth; Schmidt's subspace theorem | định lý Ridout; định lý Lang; định lý Davenport và Roth; định lý không gian con Schmidt |
+| Waring's problem; fractional part | bài toán Waring; phần lẻ |
+| truncated (of the height conjecture); dictionary (of Vojta) | với hàm đếm cắt cụt; từ điển |
+| effective; computable | hữu hiệu; tính được |
 
 Terms that the plan homes, by chapter:
 

@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dsie-slice.py in Vietnamese.
+alt:
+  t8-dsie-slice: "Bên trái: hình vuông đơn vị với một dải dọc theo đường chéo từ (0, 1) đến (1, 0), giữa hai đường thẳng x + y = 0.9 và x + y = 1.1. Bên phải: hình lập phương đơn vị với một lát cắt giữa hai hình lục giác song song, là các thiết diện x + y + z = 1.35 và x + y + z = 1.65."
