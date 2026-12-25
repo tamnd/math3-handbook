@@ -1,7 +1,7 @@
 ---
 title: "Mọi đa tạp là một tập đóng trong một không gian Euclid"
 source: content/G9-differential-topology/01-sard-theorem/07-msrd-whitney.md
-source_hash: "85e15b11"
+source_hash: "08307511"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ có nhiều nhất một số hạng khác $0$ tại mỗi điểm. Ở gần m�
 *Hạ xuống $2n + 1$.* Hai phần đầu của $F$ có chuẩn không vượt quá $1$. Vậy $F(M)$ cách trục tọa độ cuối không quá $2$. Chừng nào không gian đích còn có số chiều $N \geq 2n + 2$, hầu hết mọi hướng $a$ thỏa mãn cả ba phần của @lem:msrd-projection, vì hai điểm $\pm e$ có độ đo không trong $S^{N-1}$. Ánh xạ mới lại là một phép dìm đơn ánh và là ánh xạ riêng, và ảnh của nó vẫn ở gần một đường thẳng. Ta dừng lại ở $\mathbb{R}^{2n+1}$. Theo @thm:sie-proper-embedding, ánh xạ cuối cùng là một phép nhúng có ảnh đóng. Thêm một phép chiếu nữa, theo phần 1, cho một phép dìm vào $\mathbb{R}^{2n}$.
 :::
 
-Chứng minh này bao gồm cả trường hợp $n = 0$ và các đa tạp có vô số thành phần liên thông. Nếu không có điều kiện $a \neq \pm e$ thì tính chất thứ ba không còn đúng: phép chiếu của đường cong thứ ba trong @ex:msrd-closed-curves dọc theo trục cuối là đường xoắn ốc.
+Chứng minh này bao gồm cả trường hợp $n = 0$ và các đa tạp có vô số thành phần liên thông. Nếu không có điều kiện $a \neq \pm e$ thì tính chất thứ ba có thể không còn đúng: trục cuối trong $\mathbb{R}^3$ là ảnh của ánh xạ riêng $t \mapsto (0, 0, t)$, và phép chiếu của nó dọc theo chính nó là một điểm. Đường cong thứ ba trong @ex:msrd-closed-curves không ở gần trục này, nhưng nó cũng mất tính chất đó: phép chiếu của nó dọc theo trục cuối là đường xoắn ốc, và đó không phải là ánh xạ riêng.
 
 Chương 2 dùng định lý này để thay các ánh xạ liên tục bằng các ánh xạ trơn. Số $2n + 1$ không phải là số tốt nhất có thể. Whitney chứng minh rằng mỗi đa tạp trơn $n$ chiều với $n \geq 1$ nhúng được vào $\mathbb{R}^{2n}$ [@whitney1944]. Để làm điều đó, ông loại bỏ các điểm kép của một phép dìm, và Mục 9.4 chứng minh thủ thuật đứng sau bước này.
 

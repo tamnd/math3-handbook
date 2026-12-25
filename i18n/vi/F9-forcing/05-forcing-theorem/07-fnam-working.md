@@ -1,7 +1,7 @@
 ---
 title: "Cách làm việc với các tên"
 source: content/F9-forcing/05-forcing-theorem/07-fnam-working.md
-source_hash: "6dbe8b79"
+source_hash: "3b01f5e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Dán các tên trên một phản xích $\{q_0, q_1, q_2\}$. Dưới $q_i$, tên
 
 ## Nguyên lý cực đại
 
-Nếu $p \Vdash \exists x\, \varphi(x)$, thì trong mỗi mở rộng có một nhân chứng. Các bộ lọc khác nhau có thể cần các nhân chứng khác nhau, và quy tắc trong @cor:fnam-rules chỉ bảo đảm rằng mỗi điều kiện trong một tập trù mật có một tên riêng làm nhân chứng. Nhờ bổ đề dán, ta có một tên dùng cho tất cả. Đây là **nguyên lý cực đại của forcing**.
+Nếu $p \Vdash \exists x\, \varphi(x)$, thì trong mỗi mở rộng $M[G]$ với $p \in G$ có một nhân chứng. Các bộ lọc khác nhau có thể cần các nhân chứng khác nhau, và quy tắc trong @cor:fnam-rules chỉ bảo đảm rằng mỗi điều kiện trong một tập trù mật có một tên riêng làm nhân chứng. Nhờ bổ đề dán, ta có một tên dùng cho tất cả. Đây là **nguyên lý cực đại của forcing**.
 
 ::: lemma lem:fnam-maximum (Nguyên lý cực đại)
 Cho $p \in \mathbb{P}$, cho $\varphi(x, \bar{y})$ là một công thức và cho $\bar{\tau}$ là các tên trong $M^{\mathbb{P}}$. Nếu $p \Vdash \exists x\, \varphi(x, \bar{\tau})$, thì có một tên $\pi \in M^{\mathbb{P}}$ với $p \Vdash \varphi(\pi, \bar{\tau})$.

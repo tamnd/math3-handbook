@@ -120,7 +120,7 @@ year: 3
 prereqs: [D3, P3]
 pages: 400
 msc: [05D, 05C, 60C]
-status: writing
+status: released
 ```
 
 **Why read it.** To show that a graph with some property exists, you often cannot build it, but you can choose a graph at random and prove that the property holds with positive probability. This volume teaches that method and its tools (moments, the local lemma, concentration), and it ends with a theorem from 2022 whose proof you can read in full.
@@ -144,7 +144,7 @@ year: 4
 prereqs: [D2, A5]
 pages: 350
 msc: [94B, 05B]
-status: writing
+status: released
 ```
 
 **Why read it.** Every phone call, disk and QR code corrects errors with the codes of this volume. You learn how to build codes from finite fields and polynomials, how far they can be pushed (the bounds), and how to decode them fast, up to list decoding beyond half the minimum distance.

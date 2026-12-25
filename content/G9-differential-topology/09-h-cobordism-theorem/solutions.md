@@ -102,7 +102,7 @@ $$ \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \to \begin{pmatrix} 1 & 1 \\ -1
 
 ::: solution exr:hcob-other-side
 1. By @thm:coh-uct all groups $H^j(W, V)$ are $0$, since all $H_i(W, V)$ are. The duality gives $H_k(W, V') \cong H^{n-k}(W, V) = 0$, with the roles of $V$ and $V'$ exchanged.
-2. Let $C$ be the complex of a decomposition relative to $V$. It is exact and consists of free groups of finite rank. So each $C_\lambda$ is $\ker D_\lambda \oplus C_\lambda'$, and $D_\lambda$ maps $C_\lambda'$ isomorphically onto $\ker D_{\lambda-1}$. Here we use that $\ker D_{\lambda-1}$ is free. So in suitable bases each matrix is $\begin{pmatrix} 0 & I \\ 0 & 0 \end{pmatrix}$. The transposed matrices have this form as well, with the blocks in the opposite order, and they form an exact complex. By @eq:hndl-dual-matrix they are the matrices of the dual decomposition up to signs, and signs change neither kernels nor images.
+2. Let $C$ be the complex of a decomposition relative to $V$. It is exact and consists of free abelian groups of finite rank. So each $C_\lambda$ is $\ker D_\lambda \oplus C_\lambda'$, and $D_\lambda$ maps $C_\lambda'$ isomorphically onto $\ker D_{\lambda-1}$. Here we use that $\ker D_{\lambda-1}$ is free. So in suitable bases each matrix is $\begin{pmatrix} 0 & I \\ 0 & 0 \end{pmatrix}$. The transposed matrices have this form as well, with the blocks in the opposite order, and they form an exact complex. By @eq:hndl-dual-matrix they are the matrices of the dual decomposition up to signs, and signs change neither kernels nor images.
 3. In the proposition $W$ is simply connected, so it is orientable by part 4 of @prop:pdual-orientation-cover, applied to the interior. So part 1 shows that condition 2 implies condition 3. Turn $W$ upside down: the same argument with $V$ and $V'$ exchanged gives the other direction.
 :::
 
@@ -142,7 +142,7 @@ Let $D = D^{n+3}$, and let $T \cong \Delta \times D^2$ be the closed tube. The n
 :::
 
 ::: solution exr:hcob-surface-curves
-*The circle.* Take a circle $a_1$ in $F_1$ that does not separate $F_1$, and such a circle $a_2$ in $F_2$. Join them by a narrow band that crosses $M$ once. The two circles without the ends of the band, together with the two long sides of the band, form a circle $N$. It meets $M$ in two points, one on each side of the band. Since $M$ is the boundary of $F_1$, its class is $0$, and $I(M, N) = 0$. So the signs are opposite. With suitable orientations $[N] = [a_1] + [a_2]$, since the band is the boundary between $N$ and the two circles.
+*The circle.* Take a circle $a_1$ in $F_1$ that does not separate $F_1$, and such a circle $a_2$ in $F_2$. Join them by a narrow band that crosses $M$ once. The two circles without the ends of the band, together with the two long sides of the band, form a circle $N$. It meets $M$ in two points, one on each side of the band. Since $M$ is the boundary of $F_1$, its class is $0$, and $I(M, N) = 0$. So the signs are opposite. With suitable orientations $[N] = [a_1] + [a_2]$, since the chain $N - a_1 - a_2$ is the boundary of the band up to sign.
 
 *No isotopy.* Suppose that $\Phi_1(M) \cap N = \emptyset$ for an isotopy $\Phi$ of $F$. Then $N' = \Phi_1^{-1}(N)$ does not meet $M$. It is connected, so it lies in $F_1$ or in $F_2$. Its class is equal to $[N]$, since $\Phi_1$ is homotopic to the identity. But $H_1(F) = H_1(F_1) \oplus H_1(F_2)$, and $[N]$ has the components $[a_1] \neq 0$ and $[a_2] \neq 0$. So $[N]$ lies in none of the two summands. This is a contradiction.
 
@@ -197,7 +197,7 @@ The function `TestRandom` in `examples/G9/hcobordism` makes this experiment.
 :::
 
 ::: solution exr:hcob-lean-matrices
-The matrix $S$ is a product of three elementary matrices, and $T$ is one of them. So the closure contains both generators that Mathlib knows. The equation for $S$ is the list of three slides for the matrix $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$. All matrices here have fixed integer entries, so `decide` proves the equations between them.
+The matrix $S$ is a product of three elementary matrices, and $T$ is itself elementary. So the closure contains both generators that Mathlib knows. The equation for $S$ is the list of three slides for the matrix $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$. All matrices here have fixed integer entries, so `decide` proves the equations between them.
 
 ```lean
 import Mathlib.LinearAlgebra.Matrix.FixedDetMatrices

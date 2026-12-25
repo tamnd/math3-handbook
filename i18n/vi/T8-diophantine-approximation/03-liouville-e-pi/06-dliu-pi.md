@@ -1,7 +1,7 @@
 ---
 title: 'Số $\pi$ siêu việt'
 source: content/T8-diophantine-approximation/03-liouville-e-pi/06-dliu-pi.md
-source_hash: "c917d69a"
+source_hash: "0bf2de01"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ \lvert J\rvert \leq nBe^B \cdot l^{np-1}B^{p-1}M^p \leq C^p $$
 với một hằng số $C$ phụ thuộc vào $n$, $l$, $B$ và $M$, nhưng không phụ thuộc vào $p$. Với một số nguyên tố $p$ lớn, ta có $C^p < (p-1)!$, và đây là một mâu thuẫn.
 :::
 
-Điểm mới là không có riêng một $F(\beta_j)$ nào là số nguyên. Chỉ tổng trên tất cả chúng là số nguyên, vì tổng này đối xứng.
+Điểm mới là một $F(\beta_j)$ riêng lẻ không nhất thiết là số nguyên. Nhưng tổng trên tất cả chúng là số nguyên, vì tổng này đối xứng.
 
 ::: example ex:dliu-root-ten (Số $\pi$ có bằng căn bậc hai của mười không?)
 Số $\sqrt{10} = 3.162\ldots$ gần $\pi$. Ta hãy theo chứng minh với giả thiết $\pi = \sqrt{10}$. Các liên hợp của $i\sqrt{10}$ là $\pm i\sqrt{10}$, nên $d = 2$. Bốn tổng là $0$, $i\sqrt{10}$, $-i\sqrt{10}$ và $0$. Hai trong số đó bằng $0$, nên $A = 2$ và $n = 2$, và

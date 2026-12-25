@@ -1,14 +1,14 @@
 ---
 title: "Bất đẳng thức đẳng kính"
 source: content/N20-geometric-measure-theory/01-hausdorff-coverings/03-hcov-isodiametric.md
-source_hash: "2f1070ba"
+source_hash: "c067d756"
 translator: agent
 reviewed_by: ""
 ---
 
 N6 đã phát biểu mà không chứng minh hằng số chính xác giữa độ đo Hausdorff và thể tích. Bước còn thiếu là một định lý về một tập. Chứng minh làm cho tập đó tròn dần qua từng bước.
 
-## Một tập có đường kính d không nằm trong một hình cầu có đường kính d
+## Một tập có đường kính d không nhất thiết nằm trong một hình cầu có đường kính d
 
 ::: pitfall pit:hcov-ball (Chứng minh sai)
 “Một tập có đường kính $d$ nằm trong một hình cầu có đường kính $d$, nên thể tích của nó không quá thể tích của hình cầu này.” Nửa đầu là sai. Một tam giác đều cạnh $1$ có đường kính $1$. Hình tròn nhỏ nhất chứa nó có bán kính $\frac{1}{\sqrt3} = 0.577$ chứ không phải $\frac12$.
