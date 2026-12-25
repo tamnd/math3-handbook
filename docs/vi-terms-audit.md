@@ -5054,3 +5054,92 @@ Terms that the plan homes, by chapter:
 | 12 | broadcast channel; degraded broadcast channel; superposition code; Mrs. Gerber's lemma | kênh quảng bá; kênh quảng bá suy giảm; mã chồng chất; bổ đề bà Gerber |
 
 Volumes named in the front and back matter: P2 Thống kê; P3 Lý thuyết xác suất; P7 Thống kê toán học; P8 Xác suất nhiều chiều; P19 Lý thuyết mã hiện đại; D5 Lý thuyết mã; D8 Tổ hợp cộng tính; N16 Lý thuyết ergodic; C9 Mật mã học; C38 Tính toán lượng tử; F5 Tính toán được.
+
+### 5.44 Integral equations (N24)
+
+These words were decided from the plan (docs/plan/82_n24.md) and compared with the registry and with the Vietnamese pages of N3, N5, N7, N8, N9, N12, N13, C1, C3, C6 and P4. They hold for the whole volume. The words of those volumes stay. When a chapter makes a word a registry concept, the registry term rules.
+
+These words have no firm source and wait for a native reader (#2560): tautochrone, single layer and double layer potential, jump relations, regularizer, finite part integral, partial indices, outer function, collectively compact, graded mesh, source condition, quadrature by expansion and finite section method. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| kernel (of an integral equation); null space | nhân, as in N7 and N8; hạt nhân (the kernel of a linear map). Hạch stays in the fixed name hạch Mercer |
+| equation of the first kind, of the second kind | phương trình loại một, loại hai, as in N7 |
+| given function; unknown function; data | hàm cho trước; hàm ẩn; dữ kiện |
+| resolvent kernel; resolvent of an operator | nhân giải; giải thức của toán tử, as in N7 and N12 |
+| kernel with a weak singularity; singular kernel | nhân kỳ dị yếu; nhân kỳ dị |
+| characteristic value; eigenvalue | giá trị đặc trưng, the reciprocal of an eigenvalue; trị riêng. Giá trị kỳ dị is a singular value |
+| Fredholm alternative; solvable; condition for solvability | định lý luân phiên Fredholm; giải được; điều kiện giải được |
+| determinant; minor; regularized determinant | định thức; định thức con; định thức chính quy hóa |
+| Tikhonov's method, regularization; ill posed | chỉnh hóa Tikhonov, the registry form; đặt không chỉnh |
+| regularizer (of an operator) | toán tử chính quy hóa (regularizer). It has no link with chỉnh hóa Tikhonov |
+| rate (of decay); noise; noisy data | tốc độ (giảm); nhiễu; dữ kiện có nhiễu |
+| renewal; life (of a lamp); replacement | đổi mới, as in P4; tuổi thọ; sự thay thế |
+| line transform; support; tomography | biến đổi theo đường thẳng; giá; chụp cắt lớp |
+| layer; density (on a curve); charge | lớp; mật độ; điện tích |
+| potential | thế vị (of a density or a measure), as in thế vị Newton. Thế năng is an energy |
+| jump (of a potential at a curve); jump relation | bước nhảy; hệ thức bước nhảy |
+| inside, outside (of a closed curve); normal | phía trong, phía ngoài; pháp tuyến. The normal points out of the region: pháp tuyến hướng ra ngoài |
+| Dirichlet problem, Neumann problem; outer problem | bài toán Dirichlet, bài toán Neumann; bài toán ngoài |
+| capacity | dung tích lôgarit in the full name, as dung tích in the registry. Dung lượng is the capacity of a channel |
+| corner (of a curve); arc; end of an arc | điểm gãy, as in N5; cung; đầu mút của cung |
+| principal value; finite part | giá trị chính; phần hữu hạn |
+| boundary value (of a function); boundary value problem | giá trị biên; bài toán biên |
+| plate; wing; lift; crack; stress | tấm phẳng; cánh; lực nâng; vết nứt; ứng suất |
+| symbol (of an operator) | ký hiệu, as in ký hiệu chính |
+| index | chỉ số. The full name says of what: chỉ số của toán tử Fredholm, chỉ số của hệ số |
+| winding number | số vòng quấn, the registry form |
+| factorization; factor | phép phân tích thành nhân tử; nhân tử |
+| half-line; half-plane; edge | nửa đường thẳng; nửa mặt phẳng; mép |
+| Hankel operator, Hankel matrix; Toeplitz operator, Toeplitz matrix | toán tử Hankel, ma trận Hankel; toán tử Toeplitz, ma trận Toeplitz. The kind of object is always written |
+| shift; compression to a half | toán tử dịch; phép thu hẹp lên một nửa |
+| modulo compact operators; compact change | modulo các toán tử compact; thay đổi compact |
+| nodes; weights; rule; step | nút; trọng số; công thức cầu phương; bước |
+| mesh; graded mesh | lưới; lưới phân bậc |
+| condition number; iteration | số điều kiện; phép lặp |
+| source, target (of a fast sum); near list, far list; tree of squares | điểm nguồn, điểm đích; danh sách gần, danh sách xa; cây các hình vuông |
+| bound (noun); lower bound, upper bound; to bound | cận; cận dưới, cận trên; chặn. Bound is never giới hạn, and chặn is only the verb |
+| stated without proof; conjecture; open | được phát biểu mà không chứng minh; giả thuyết; mở |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | resolvent kernel; iterated kernel; Volterra kernel with a weak singularity | nhân giải; nhân lặp; nhân Volterra kỳ dị yếu |
+| 1 | Mittag-Leffler function; comparison principle for Volterra equations; Volterra equation of the first kind | hàm Mittag-Leffler; nguyên lý so sánh cho phương trình Volterra; phương trình Volterra loại một |
+| 1 | theorem of Paley and Wiener on Volterra equations; renewal density | định lý Paley-Wiener về phương trình Volterra; mật độ đổi mới |
+| 2 | degenerate kernel; kernel with a weak singularity; transposed kernel | nhân suy biến; nhân kỳ dị yếu; nhân chuyển vị |
+| 2 | characteristic value of a kernel; Hadamard's inequality for determinants | giá trị đặc trưng của một nhân; bất đẳng thức Hadamard cho định thức |
+| 2 | Fredholm determinant; Fredholm's first minor; regularized determinant | định thức Fredholm; định thức con thứ nhất của Fredholm; định thức chính quy hóa |
+| 2 | determinant of the identity plus a trace class operator | định thức của toán tử đồng nhất cộng một toán tử lớp vết |
+| 3 | singular value expansion of a kernel; best degenerate approximation; approximation number of an operator | khai triển của một nhân theo giá trị kỳ dị; xấp xỉ suy biến tốt nhất; số xấp xỉ của một toán tử |
+| 3 | Weyl's inequality between eigenvalues and singular values; integral equation of the first kind | bất đẳng thức Weyl giữa trị riêng và giá trị kỳ dị; phương trình tích phân loại một |
+| 3 | Picard's criterion; source condition; Jentzsch's theorem | tiêu chuẩn Picard; điều kiện nguồn; định lý Jentzsch |
+| 4 | Abel's equation with a general kernel; tautochrone; line transform of a radial function | phương trình Abel với nhân tổng quát; đường đẳng thời; biến đổi theo đường thẳng của hàm xuyên tâm |
+| 4 | Radon's inversion formula; Cormack's formula | công thức nghịch đảo Radon; công thức Cormack |
+| 4 | support theorem for the Radon transform; moment conditions for the Radon transform | định lý về giá cho biến đổi Radon; điều kiện mômen cho biến đổi Radon |
+| 5 | double layer potential; single layer potential; jump relations | thế vị lớp kép; thế vị lớp đơn; các hệ thức bước nhảy |
+| 5 | boundary integral equation; equilibrium density; logarithmic capacity | phương trình tích phân biên; mật độ cân bằng; dung tích lôgarit |
+| 5 | Neumann-Poincaré operator; Plemelj's symmetrization | toán tử Neumann-Poincaré; phép đối xứng hóa Plemelj |
+| 6 | Cauchy integral of a density; Sokhotski-Plemelj formulas; singular Cauchy operator | tích phân Cauchy của một mật độ; các công thức Sokhotski-Plemelj; toán tử Cauchy kỳ dị |
+| 6 | Privalov's theorem; Poincaré-Bertrand formula; Hilbert kernel | định lý Privalov; công thức Poincaré-Bertrand; nhân Hilbert |
+| 7 | singular integral equation; regularizer of an operator; transposed singular equation | phương trình tích phân kỳ dị; toán tử chính quy hóa của một toán tử; phương trình kỳ dị chuyển vị |
+| 7 | finite Hilbert transform; airfoil equation; Symm's equation | biến đổi Hilbert hữu hạn; phương trình cánh máy bay; phương trình Symm |
+| 7 | finite part integral; hypersingular integral equation | tích phân phần hữu hạn; phương trình tích phân siêu kỳ dị |
+| 8 | Riemann-Hilbert problem; index of the coefficient of a Riemann-Hilbert problem; canonical solution of a Riemann-Hilbert problem | bài toán Riemann-Hilbert; chỉ số của hệ số trong bài toán Riemann-Hilbert; nghiệm chính tắc của bài toán Riemann-Hilbert |
+| 8 | Hilbert's boundary value problem; partial indices; Birkhoff factorization | bài toán biên Hilbert; các chỉ số riêng; phân tích Birkhoff |
+| 9 | Wiener-Hopf operator; symbol of a Wiener-Hopf operator; Wiener-Hopf factorization | toán tử Wiener-Hopf; ký hiệu của toán tử Wiener-Hopf; phân tích Wiener-Hopf |
+| 9 | Krein's theorem on the half-line; Wiener-Hopf technique; Milne problem | định lý Krein trên nửa đường thẳng; kỹ thuật Wiener-Hopf; bài toán Milne |
+| 9 | Hopf's constant; finite section method | hằng số Hopf; phương pháp cắt hữu hạn |
+| 10 | Hardy space of the circle; outer function; Toeplitz operator; symbol of a Toeplitz operator | không gian Hardy của đường tròn; hàm ngoài; toán tử Toeplitz; ký hiệu của toán tử Toeplitz |
+| 10 | Hankel operator; Toeplitz determinant; Nehari's theorem | toán tử Hankel; định thức Toeplitz; định lý Nehari |
+| 10 | first limit theorem of Szegő; strong limit theorem of Szegő; Fisher-Hartwig symbol | định lý giới hạn thứ nhất của Szegő; định lý giới hạn mạnh của Szegő; ký hiệu Fisher-Hartwig |
+| 11 | Atkinson's theorem; Calkin algebra; Toeplitz algebra; Gohberg-Krein index theorem | định lý Atkinson; đại số Calkin; đại số Toeplitz; định lý chỉ số Gohberg-Krein |
+| 11 | Coburn's lemma; trace formula for the index; Noether's index theorem; matrix symbol | bổ đề Coburn; công thức vết cho chỉ số; định lý chỉ số Noether; ký hiệu ma trận |
+| 12 | Nyström method; collectively compact; product integration; quadrature for a logarithmic kernel | phương pháp Nyström; compact chung; cầu phương theo tích; cầu phương cho nhân lôgarit |
+| 12 | graded mesh; quadrature by expansion; projection method | lưới phân bậc; cầu phương bằng khai triển; phương pháp chiếu |
+| 12 | multipole expansion; local expansion; fast multipole method | khai triển đa cực; khai triển địa phương; phương pháp đa cực nhanh |
+
+Volumes named in the front and back matter: N9 Phương trình đạo hàm riêng; N11 Phương trình eliptic; N12 Lý thuyết phổ; N13 Giải tích điều hòa; N23 Hàm đặc biệt, tiệm cận và xấp xỉ; N25 Phương trình vi phân và sai phân trong miền phức; N28 Lý thuyết chỉ số; N38 Phương trình Painlevé và bài toán Riemann-Hilbert; N40 Bài toán ngược; N52 Độ đo điều hòa và tính khả trường; P3 Lý thuyết xác suất; P4 Quá trình ngẫu nhiên; P9 Ma trận ngẫu nhiên; C1 Giải tích số; C3 Đại số tuyến tính số; C6 Xử lý tín hiệu; C26 Đại số tuyến tính số ngẫu nhiên hóa; C42 Sóng điện từ và quang tử.
