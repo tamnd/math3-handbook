@@ -92,7 +92,7 @@ The theorem needs the decisional assumption, and @prop:dlgc-ddh-fails shows why.
 
 An ElGamal ciphertext can be changed into a ciphertext of a related message. If $(c_1, c_2)$ encrypts $m$, then for each $u \in \mathbb{G}$
 $$ (c_1, u c_2) = (g^r, (um) h^r) $$
-encrypts $um$. This is the property of @prop:symc-malleable, and it breaks the game with chosen ciphertexts. The adversary sends any two different messages $m_0, m_1$ and gets $c^* = (c_1, c_2)$. It asks for the decryption of $(c_1, g c_2)$, which is a different word and so an allowed query. The answer is $g m_b$. It divides by $g$, compares with $m_0$ and $m_1$, and always wins, with advantage $\frac12$. In the running group the word $(1777, 930 \cdot 4 \bmod 2039) = (1777, 1681)$ decrypts to $81 = 4 \cdot 530 \bmod 2039$, and the program checks this.
+encrypts $um$. This is the property of @prop:symc-malleable, and it breaks the game with chosen ciphertexts. The adversary sends any two different messages $m_0, m_1$ and gets $c^* = (c_1, c_2)$. It asks for the decryption of $(c_1, g c_2)$, which is a different ciphertext and so an allowed query. The answer is $g m_b$. It divides by $g$, compares with $m_0$ and $m_1$, and always wins, with advantage $\frac12$. In the running group the ciphertext $(1777, 930 \cdot 4 \bmod 2039) = (1777, 1681)$ decrypts to $81 = 4 \cdot 530 \bmod 2039$, and the program checks this.
 
 The defect is not a flaw of the proof. A scheme whose ciphertexts can be changed in a controlled way can never be secure under chosen ciphertexts. @sec:dlgc-cramer-shoup adds a check that makes changed ciphertexts fail.
 
@@ -111,5 +111,5 @@ So hashed ElGamal is secure under chosen plaintexts in the random oracle model i
 The idea of the proof uses the first two facts about the oracle from Chapter 4. Let $Z^* = g^{xr}$ be the shared element of the challenge, and let $E$ be the event that $\mathcal{A}$ asks $H$ for $Z^*$. Until $E$ happens, the pad $H(Z^*)$ is a uniform string that $\mathcal{A}$ has never seen, so the challenge hides $b$ completely. The game $G_1$, where the challenge uses a fresh uniform pad, agrees with the real game $G_0$ until $E$. By the difference lemma (@lem:secd-difference) $\lvert \Pr[b' = b \text{ in } G_0] - \frac12 \rvert \le \Pr[E \text{ in } G_1]$. The adversary $\mathcal{B}$ gets $(g^x, g^r)$, runs $G_1$ for $\mathcal{A}$ with $pk = g^x$ and $c_1 = g^r$, answers the queries with a table, and at the end returns one of the at most $Q$ queries, chosen uniformly. It is right with probability at least $\Pr[E]/Q$. @exr:dlgc-hashed-elgamal asks for the details. Hashed ElGamal can be changed like plain ElGamal: flipping a bit of $c_2$ flips the same bit of $m$. So it is not secure under chosen ciphertexts either.
 
 ::: check chk:dlgc-elgamal
-In the running group with $pk = 572$, the word $(4, 1144)$ is an ElGamal ciphertext. Which exponent $r$ was used, and what is the message? Why must the sender draw a new $r$ for each message?
+In the running group with $pk = 572$, the pair $(4, 1144)$ is an ElGamal ciphertext. Which exponent $r$ was used, and what is the message? Why must the sender draw a new $r$ for each message?
 :::
