@@ -42,7 +42,7 @@ The game does not count $(m^*, t^*) \in Q$ as a win. So an unforgeable code does
 
 Chapter 2 defined pseudorandom functions, and we state the definition again. A keyed function $F$ computes a value $F_k(x) \in \{0, 1\}^{\ell}$ from a key $k \in \{0, 1\}^\lambda$ and an input $x \in \{0, 1\}^n$ in polynomial time, where $n = n(\lambda)$ and $\ell = \ell(\lambda)$ are polynomials. A distinguisher $\mathcal{D}$ gets $1^\lambda$ and sends inputs of its choice, one after the other. In one world the answers are $F_k(x)$ for one uniform key $k$. In the other world they are $R(x)$ for one uniform random function $R \colon \{0, 1\}^n \to \{0, 1\}^{\ell}$. $\mathcal{D}$ returns a bit, and its advantage is
 $$ \mathrm{Adv}^{\mathrm{prf}}_F(\mathcal{D}) = \bigl\lvert \Pr[\mathcal{D}^{F_k} = 1] - \Pr[\mathcal{D}^{R} = 1] \bigr\rvert . $$ {#eq:hmsg-prf}
-$F$ is a pseudorandom function if this advantage is negligible for each efficient $\mathcal{D}$. A uniform random function need not be drawn at the start: it gives the same law to draw a new uniform value for each new input and to repeat the old value for an old input.
+$F$ is a pseudorandom function if this advantage is negligible for each efficient $\mathcal{D}$. A uniform random function need not be drawn at the start. Draw a new uniform value for each new input, and repeat the old value for an old input: the answers have the same law.
 
 A pseudorandom function is a code: let $\mathrm{Mac}_k(m) = F_k(m)$ for $m \in \{0, 1\}^n$, with the usual check. The proof of its security is a first reduction of this chapter, and it is short.
 
@@ -85,7 +85,7 @@ The adversary does not know $k$ and does not break $E$. It uses the chain: the x
 ::: example ex:hmsg-cbc-forgery (A forgery with two queries)
 Take blocks of 8 bits, written in hexadecimal, and the toy cipher
 $$ E_k(x) = 167 \cdot (x \oplus k) + 13 \bmod 256 $$
-with the key $k = \texttt{5a}$. It is a permutation of the bytes, since 167 is odd, and it is of course not secure. The adversary does not know $k$.
+with the key $k = \texttt{5a}$. It is a permutation of the bytes, since 167 is odd, and it is not secure. The adversary does not know $k$.
 
 The first query is $m_1 = \texttt{41}$. Then $\texttt{41} \oplus \texttt{5a} = \texttt{1b} = 27$, and $167 \cdot 27 + 13 = 4522 \equiv 170 \pmod{256}$, so $t_1 = \texttt{aa}$. The second query is $m_2 = \texttt{42}$. Then $\texttt{42} \oplus \texttt{5a} = \texttt{18} = 24$ and $167 \cdot 24 + 13 = 4021 \equiv 181$, so $t_2 = \texttt{b5}$.
 
