@@ -1,0 +1,12 @@
+key: milstein1974
+type: article
+authors: [G. N. Milstein]
+title: Approximate integration of stochastic differential equations
+journal: Theory of Probability and Its Applications
+volume: 19
+number: 3
+year: 1974
+pages: 557-562
+doi: 10.1137/1119062
+open: false
+note: The English translation of the paper in Teoriya Veroyatnostei i ee Primeneniya 19, pages 583 to 588, of 1974. Adds a term with the derivative of the diffusion coefficient to the scheme of Euler and Maruyama and gets mean square order 1.

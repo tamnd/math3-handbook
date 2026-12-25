@@ -1,0 +1,12 @@
+key: maruyama1955
+type: article
+authors: [Gisiro Maruyama]
+title: Continuous Markov processes and stochastic equations
+journal: Rendiconti del Circolo Matematico di Palermo
+volume: 4
+number: 1
+year: 1955
+pages: 48-90
+doi: 10.1007/BF02846028
+open: false
+note: Studies diffusions as solutions of stochastic equations and approximates them by the scheme with frozen coefficients on each step, the scheme now named after Euler and Maruyama.

@@ -1,0 +1,12 @@
+key: ito1946
+type: article
+authors: [Kiyosi Itô]
+title: On a stochastic integral equation
+journal: Proceedings of the Japan Academy
+volume: 22
+number: 2
+year: 1946
+pages: 32-35
+doi: 10.3792/pja/1195572371
+open: true
+note: The first paper on a stochastic integral equation. It solves an equation driven by Brownian motion by successive approximation, with coefficients that satisfy a Lipschitz condition.

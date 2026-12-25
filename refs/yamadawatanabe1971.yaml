@@ -1,0 +1,12 @@
+key: yamadawatanabe1971
+type: article
+authors: [Toshio Yamada, Shinzo Watanabe]
+title: On the uniqueness of solutions of stochastic differential equations
+journal: Journal of Mathematics of Kyoto University
+volume: 11
+number: 1
+year: 1971
+pages: 155-167
+doi: 10.1215/kjm/1250523691
+open: false
+note: Proves pathwise uniqueness in dimension one when the diffusion coefficient has a modulus h with the integral of 1/h^2 near 0 infinite, and shows that weak existence with pathwise uniqueness gives a strong solution.

@@ -4929,3 +4929,57 @@
     vi: []
   home: P6/03-ito-formula/06-itof-bessel
   prerequisites: [bessel-process]
+- id: stochastic-differential-equation
+  term:
+    en: stochastic differential equation
+    vi: phương trình vi phân ngẫu nhiên
+  forms:
+    en: [stochastic differential equations, SDE]
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [ito-integral, differential-equation, brownian-motion]
+- id: strong-solution-sde
+  term:
+    en: strong solution
+    vi: nghiệm mạnh
+  forms:
+    en: [strong solutions]
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [stochastic-differential-equation, filtration]
+- id: pathwise-uniqueness
+  term:
+    en: pathwise uniqueness
+    vi: tính duy nhất theo quỹ đạo
+  forms:
+    en: []
+    vi: []
+  home: P6/05-strong-solutions/02-ssde-definitions
+  prerequisites: [strong-solution-sde]
+- id: stochastic-flow
+  term:
+    en: stochastic flow
+    vi: luồng ngẫu nhiên
+  forms:
+    en: [stochastic flows]
+    vi: []
+  home: P6/05-strong-solutions/04-ssde-flows
+  prerequisites: [strong-solution-sde, kolmogorov-chentsov-theorem]
+- id: geometric-brownian-motion
+  term:
+    en: geometric Brownian motion
+    vi: chuyển động Brown hình học
+  forms:
+    en: []
+    vi: []
+  home: P6/05-strong-solutions/06-ssde-linear
+  prerequisites: [stochastic-differential-equation, stochastic-exponential]
+- id: euler-maruyama-scheme
+  term:
+    en: Euler-Maruyama scheme
+    vi: lược đồ Euler-Maruyama
+  forms:
+    en: [scheme of Euler and Maruyama]
+    vi: []
+  home: P6/05-strong-solutions/09-ssde-euler
+  prerequisites: [stochastic-differential-equation, euler-method]

@@ -1,0 +1,12 @@
+key: oksendal2003
+type: book
+authors: [Bernt Øksendal]
+title: "Stochastic Differential Equations: An Introduction with Applications"
+edition: 6
+publisher: Springer
+series: Universitext
+year: 2003
+isbn: 3-540-04758-1
+doi: 10.1007/978-3-642-14394-6
+open: false
+note: An introduction to the Itô integral and stochastic differential equations with applications to filtering, stopping, control and finance; Chapter 5 proves existence and uniqueness for Lipschitz coefficients.

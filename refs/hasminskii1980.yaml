@@ -1,0 +1,11 @@
+key: hasminskii1980
+type: book
+authors: [Rafail Z. Has'minskii]
+title: Stochastic Stability of Differential Equations
+publisher: Sijthoff and Noordhoff
+address: Alphen aan den Rijn
+series: "Monographs and Textbooks on Mechanics of Solids and Fluids, Mechanics: Analysis 7"
+year: 1980
+isbn: 90-286-0100-7
+open: false
+note: Translated from the Russian by D. Louvish. Treats the stability and the long time behaviour of stochastic differential equations by Lyapunov functions, with the test for no explosion by a function V with LV at most cV.

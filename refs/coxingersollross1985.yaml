@@ -1,0 +1,12 @@
+key: coxingersollross1985
+type: article
+authors: [John C. Cox, Jonathan E. Ingersoll, Stephen A. Ross]
+title: A theory of the term structure of interest rates
+journal: Econometrica
+volume: 53
+number: 2
+year: 1985
+pages: 385-408
+doi: 10.2307/1911242
+open: false
+note: Derives the term structure of interest rates from an equilibrium model; the short rate follows the equation dr = k(theta - r) dt + sigma sqrt(r) dB, now named after the three authors.
