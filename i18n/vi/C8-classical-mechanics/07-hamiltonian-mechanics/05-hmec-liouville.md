@@ -1,7 +1,7 @@
 ---
 title: "Thể tích của không gian pha không đổi"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/05-hmec-liouville.md
-source_hash: "276a938d"
+source_hash: "823b1b3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ Nếu dòng $\Phi_t$ xác định trên một tập compact đo được Jordan 
 
 ::: proof
 Các số hạng đầu là các phương trình Hamilton của $\lvert p\rvert^2/(2m) + U$, với độ phân kỳ $0$. Các số hạng $-cp_i$ thêm $-c$ cho mỗi $i$. Vậy độ phân kỳ là hằng số $-nc$, và phần 2 của @prop:dep-volume cho khẳng định.
+:::
+
+::: lean prop:hmec-damped
 :::
 
 Ở đây $p = mq'$, và lực ma sát là $-cmq'$. Nếu viết nó là $-bq'$, thì $c = b/m$. Với $v = p/m$ thay cho $p$, mọi thể tích thay đổi theo cùng một hệ số $m^{-n}$, nên tỉ số vẫn là $e^{-nct}$. @fig:hmec-damped cho thấy một miền tại bốn thời điểm.

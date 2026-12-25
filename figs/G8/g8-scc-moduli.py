@@ -44,8 +44,9 @@ def images():
 
 P = 0.4 + 1.8j
 assert abs(P.real) <= 0.5 and abs(P) >= 1 and abs(-1 / RHO - (RHO - 1)) < 1e-12
-ALT = ("A strip that is closed below by an arc of the unit circle and open above. The points i and the two corners are marked. "
-       "Dashed arcs continue the pattern to the sides and below.")
+ALT = ("A strip that is closed below by an arc of the unit circle and open above. The points i and the two corners "
+       "are marked. One arrow goes from the left side to the right side, and another one runs over the arc from left "
+       "to right. Dashed arcs continue the pattern to the sides and below.")
 
 
 def xy(zs):

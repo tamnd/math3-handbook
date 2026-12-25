@@ -72,7 +72,7 @@ The derivative of $\log(1 + e^{-m})$ is $-e^{-m}/(1 + e^{-m}) = -1/(1 + e^m)$. I
 
 The gradient of a term is a multiple of $a_i$, plus the penalty. A sample with a large margin moves $x$ little.
 
-::: proposition prop:sgd-logistic-convex (Logistic regression is convex and smooth)
+::: proposition prop:sgd-logistic-convex (Logistic regression is convex and smooth) {lean="none: the smoothness constant of the sum needs the largest eigenvalue of a matrix, which is long to link to smoothness in Lean"}
 Each term $f_i$ of @eq:sgd-logistic is convex and L-smooth with the constant $\lVert a_i \rVert^2/4 + \lambda$. The sum $f$ is L-smooth with $L = \lambda_{\max}(A^{\mathsf T} A)/(4n) + \lambda$, where $A$ has the rows $a_i$. When $\lambda > 0$, each $f_i$ and $f$ are strongly convex with the modulus $\lambda$.
 :::
 

@@ -1,0 +1,12 @@
+key: chendengteng2009
+type: article
+authors: [Xi Chen, Xiaotie Deng, Shang-Hua Teng]
+title: Settling the complexity of computing two-player Nash equilibria
+venue: Journal of the ACM
+volume: "56"
+number: "3"
+pages: 1-57
+year: 2009
+doi: 10.1145/1516512.1516516
+open: false
+note: Proves that the search for a Nash equilibrium of a game with two players is complete for the class PPAD.

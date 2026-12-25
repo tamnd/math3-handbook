@@ -1,7 +1,7 @@
 ---
 title: Các trường con
 source: content/A5-galois-theory/05-finite-fields/04-ffld-subfields.md
-source_hash: "55669365"
+source_hash: "a891c372"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \{a \in \mathbb{F}_{p^n} : a^{p^m} = a\} . $$
 Theo @prop:ffld-roots-xq, $x^{p^n} - x$ phân rã trên $\mathbb{F}_{p^n}$ với các nghiệm phân biệt. Vậy nhân tử $x^{p^m} - x$ của nó có $p^m$ nghiệm phân biệt trong $\mathbb{F}_{p^n}$. Như trong chứng minh của @thm:ffld-existence, các nghiệm này tạo thành một trường con $E$ có $p^m$ phần tử.
 
 Về tính duy nhất, cho $E'$ là một trường con bất kỳ có $p^m$ phần tử. Theo @prop:ffld-roots-xq áp dụng cho $E'$, mọi phần tử của $E'$ là một nghiệm của $x^{p^m} - x$, nên $E' \subseteq E$. Cả hai đều có $p^m$ phần tử, nên $E' = E$.
+:::
+
+::: lean thm:ffld-subfields
 :::
 
 Vậy $\mathbb{F}_{16}$ chứa $\mathbb{F}_2$ và $\mathbb{F}_4$, và không chứa $\mathbb{F}_8$, vì 3 không chia hết 4. Trong @ex:ffld-f16, trường con $\mathbb{F}_4$ là tập các nghiệm của $a^4 = a$: đó là $0$ và các phần tử có cấp chia hết 3, cụ thể là $1$, $\alpha^5 = \alpha^2 + \alpha$ và $\alpha^{10} = \alpha^2 + \alpha + 1$. Bạn có thể kiểm tra rằng $\alpha^5$ là một nghiệm của $x^2 + x + 1$, như mọi phần tử của $\mathbb{F}_4 \setminus \mathbb{F}_2$ phải là.

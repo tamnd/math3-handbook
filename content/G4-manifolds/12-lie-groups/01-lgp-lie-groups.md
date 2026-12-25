@@ -8,6 +8,9 @@ The unit circle $S^1 = \{ z \in \mathbb{C} : |z| = 1 \}$ is a manifold and a gro
 A **Lie group** is a group $G$ with the structure of a smooth manifold such that the multiplication $m \colon G \times G \to G$, $m(g, h) = gh$, and the inversion $i \colon G \to G$, $i(g) = g^{-1}$, are smooth maps.
 :::
 
+::: lean def:lgp-lie-group
+:::
+
 A Lie group is a topological group in the sense of @def:spq-topological-group, since smooth maps are continuous. We write $e$ for the identity. The two conditions can be checked at once. If $(g, h) \mapsto gh^{-1}$ is smooth, then $g \mapsto g^{-1}$ is smooth as its restriction to $\{ e \} \times G$, and $gh = g (h^{-1})^{-1}$ is a composite of smooth maps.
 
 ## Examples
@@ -40,6 +43,9 @@ In a Lie group, each element moves the whole group around by multiplication.
 
 ::: definition def:lgp-left-translation (Left translation)
 For $g \in G$, the left translation by $g$ is the map $L_g \colon G \to G$, $L_g(h) = gh$, and the right translation is $R_g(h) = hg$.
+:::
+
+::: lean def:lgp-left-translation
 :::
 
 The map $L_g$ is smooth, as the composite of $h \mapsto (g, h)$ and $m$. It has the smooth inverse $L_{g^{-1}}$, so it is a diffeomorphism, and $L_g \circ L_h = L_{gh}$. It sends $e$ to $g$, so its differential $d(L_g)_e \colon T_eG \to T_gG$ is a linear isomorphism. Translations make a Lie group look the same near each of its points.

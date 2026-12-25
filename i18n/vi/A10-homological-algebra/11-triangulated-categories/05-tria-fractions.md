@@ -1,7 +1,7 @@
 ---
 title: "Nghịch đảo các cấu xạ"
 source: content/A10-homological-algebra/11-triangulated-categories/05-tria-fractions.md
-source_hash: "1e793456"
+source_hash: "4a3bf34f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một vành $R$ có các phân thức với mẫu số trong một tập $S$. M�
 Cho $S$ là một lớp các cấu xạ của một phạm trù $\mathcal{C}$. Một **địa phương hóa của một phạm trù** $\mathcal{C}$ tại $S$ là một hàm tử $Q\colon \mathcal{C} \to \mathcal{C}[S^{-1}]$ gửi mỗi $s \in S$ đến một đẳng cấu, và có tính phổ dụng. Điều này nghĩa là mọi hàm tử $F$ trên $\mathcal{C}$ có tính chất này là $\bar{F}Q$ với đúng một hàm tử $\bar{F}$.
 :::
 
+::: lean def:tria-localization
+:::
+
 Một cấu xạ của $\mathcal{C}[S^{-1}]$ là một chuỗi các cấu xạ và các nghịch đảo, chẳng hạn $f_1 s_1^{-1} f_2 s_2^{-1}$. Nói chung, khó thấy được khi nào hai chuỗi bằng nhau. Ba điều kiện làm cho một mẫu số là đủ.
 
 ::: definition def:tria-calculus (Phép tính phân thức)
@@ -22,6 +25,9 @@ Lớp $S$ có một **phép tính phân thức** nếu ba điều kiện sau đ�
 - **F1.** $S$ chứa các cấu xạ đồng nhất, và nó đóng dưới phép hợp thành.
 - **F2.** Với $f\colon X \to Y$ và $s\colon Y' \to Y$ trong $S$, có $t\colon X' \to X$ trong $S$ và $f'\colon X' \to Y'$ với $sf' = ft$.
 - **F3.** Nếu $sf = sg$ với $s \in S$, thì $ft = gt$ với một $t \in S$ nào đó.
+:::
+
+::: lean def:tria-calculus
 :::
 
 F2 đổi $s^{-1}f$ thành $f't^{-1}$ (@fig:tria-ore). Một *mái* từ $X$ đến $Y$ là một cặp
@@ -62,6 +68,9 @@ và $\bar{F}$ là một hàm tử.
 *Phần 2.* Một sự tương đương của $(1, f)$ và $(1, g)$ là một cặp $a = b \in S$ với $fa = gb$.
 
 *Phần 3.* Theo F2, hai mái từ $X$ đến $Y$ tương đương với các mái $(r, f)$ và $(r, g)$ có cùng một mẫu số. Tổng của chúng là $(r, f + g)$. Cho $(r', f')$ và $(r', g')$ là một cách chọn khác, với $rc = r'c' \in S$. Khi đó $Q(fc) = Q(f'c')$ và $Q(gc) = Q(g'c')$. Theo phần 2, có một $m \in S$ với $fcm = f'c'm$ và $gcm = g'c'm$, và $(r, f + g) \sim (r', f' + g')$. Phép hợp thành là song tuyến tính: các mái mà ta cộng có một mẫu số chung, và $f \mapsto fc$ và $f \mapsto gf$ là cộng tính trong $\mathcal{C}$. Vậy $Q$ là cộng tính. Nó giữ vật không và các phương trình của một song tích.
+:::
+
+::: lean thm:tria-fractions
 :::
 
 Các điều kiện ở đây dành cho các mẫu số ở bên phải, như trong $fs^{-1}$. Các điều kiện với mọi mũi tên đảo chiều cho các phân thức $s^{-1}f$, và nếu cả hai bộ điều kiện đúng, thì hai phạm trù là cùng một địa phương hóa.

@@ -1,0 +1,11 @@
+key: erdostarski1943
+type: article
+authors: [Paul Erdős, Alfred Tarski]
+title: On families of mutually exclusive sets
+journal: Annals of Mathematics
+volume: 44
+year: 1943
+pages: 315-329
+doi: 10.2307/1968767
+open: false
+note: Shows that the least infinite size that no antichain of a partial order has is a regular uncountable cardinal.

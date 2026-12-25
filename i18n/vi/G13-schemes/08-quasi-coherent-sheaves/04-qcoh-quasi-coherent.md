@@ -1,7 +1,7 @@
 ---
 title: "Các bó tựa mạch lạc"
 source: content/G13-schemes/08-quasi-coherent-sheaves/04-qcoh-quasi-coherent.md
-source_hash: "4ada192f"
+source_hash: "2fd21511"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mỗi $A$-môđun có các phần tử sinh và các hệ thức. Nói cách kh�
 Cho $X$ là một lược đồ. Một **bó tựa mạch lạc** trên $X$ là một $\mathcal{O}_X$-môđun $\mathcal{F}$ có tính chất sau. Mỗi điểm có một lân cận mở $U$ với một dãy khớp
 $$ \mathcal{O}_U^{(J)} \longrightarrow \mathcal{O}_U^{(I)} \longrightarrow \mathcal{F}|_U \longrightarrow 0 $$ {#eq:qcoh-presentation}
 với các tập $I$ và $J$ nào đó, hữu hạn hay vô hạn.
+:::
+
+::: lean def:qcoh-quasi-coherent
 :::
 
 Một bó tự do địa phương là tựa mạch lạc, với $J = \varnothing$. Trên $\operatorname{Spec} A$, bó $\widetilde{M}$ là tựa mạch lạc: áp dụng @prop:qcoh-tilde-rules cho các phần tử sinh và các hệ thức của $M$.
@@ -54,6 +57,9 @@ Mỗi điểm có một lân cận $D(g)$ nằm trong một tập $U$ như trong
 1. Cấu xạ chính tắc ứng với ánh xạ đồng nhất của $M$ trong @eq:qcoh-tilde-hom. Trên $D(f)$ nó là ánh xạ $M_f \to \Gamma(D(f), \mathcal{F})$, $m/f^n \mapsto f^{-n}m|_{D(f)}$. Theo @lem:qcoh-affine-extension, ánh xạ này là đơn ánh và toàn ánh. Các tập $D(f)$ là một cơ sở, nên cấu xạ là một đẳng cấu.
 2. Hàm tử này đầy đủ và trung thành theo @prop:qcoh-tilde-functor. Theo phần 1, mỗi bó tựa mạch lạc đẳng cấu với một bó $\widetilde{M}$ với $M = \Gamma(X, \mathcal{F})$.
 3. Nếu $\mathcal{F}$ là tựa mạch lạc thì $\mathcal{F}|_U$ cũng vậy, và phần 1 cho điều kiện này. Ngược lại, điều kiện này nói rằng $\widetilde{M} \to \mathcal{F}|_U$ với $M = \Gamma(U, \mathcal{F})$ là song ánh trên mọi $D(f)$. Vậy $\mathcal{F}|_U \cong \widetilde{M}$ là tựa mạch lạc với mỗi $U$ afin.
+:::
+
+::: lean thm:qcoh-affine
 :::
 
 Vậy một tính chất mà ta biết cho các môđun là một tính chất của các bó tựa mạch lạc trên các lược đồ afin. Công dụng đầu tiên là ở đó, việc lấy các lát cắt toàn cục bảo toàn tính khớp.

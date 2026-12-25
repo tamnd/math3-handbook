@@ -14,6 +14,9 @@ Let $H$ be a group, let $T \subseteq H$, and let $\kappa = \max(|T|, \aleph_0)$.
 By @prop:cos-words, each element of $\langle T \rangle$ is a product $t_1^{\epsilon_1} \cdots t_n^{\epsilon_n}$ with $n \ge 0$, $t_i \in T$ and $\epsilon_i = \pm 1$. Let $A_n$ be the set of these products of length $n$. It is the image of $(T \times \{1, -1\})^n$. By @thm:crd-hessenberg, $|T \times \{1, -1\}| \le \kappa \cdot \kappa = \kappa$, and by induction on $n$, $|A_n| \le \kappa^n = \kappa$ for $n \ge 1$. Also $|A_0| = 1$. By @thm:crd-union-bound, $|\langle T \rangle| = |\bigcup_n A_n| \le \aleph_0 \cdot \kappa = \kappa$.
 :::
 
+::: lean prop:aft-size-bound
+:::
+
 The bound is sharp in both ways. The free group on a finite nonempty set is countably infinite, so $\aleph_0$ is needed. A set $T$ of $\kappa$ distinct elements gives at least $\kappa$ elements, so $|T|$ is needed.
 
 ## The free group by the general theorem
@@ -74,6 +77,9 @@ For a finite group $G$ and a set $\{1, \dots, k\}$, the package `aft` lists the 
 1. for each map $f \colon \{1, \dots, k\} \to G$, in the order of an odometer
 2. | compute $H = \langle f(1), \dots, f(k) \rangle$, as the closure of $\{e\}$ under left multiplication by each $f(i)$
 3. | if $H$ is on the list, add $1$ to its count; otherwise add $H$ to the list with the count $1$
+:::
+
+::: lean alg:aft-solution-set
 :::
 
 In a finite group, a nonempty subset closed under products is a subgroup, since $g^{-1}$ is a power of $g$. So step 2 computes $\langle f(1), \dots, f(k) \rangle$. There are $|G|^k$ maps, and step 2 takes $O(k \, |G|)$ products for each, so the algorithm takes $O(k \, |G|^{k+1})$ products. Here is the loop.

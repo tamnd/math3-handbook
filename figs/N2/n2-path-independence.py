@@ -25,8 +25,9 @@ assert abs(seg(GRAD, O, P) - 2) < 1e-12 and abs(seg(GRAD, O, M) + seg(GRAD, M, P
 assert abs(seg(ROT, O, P)) < 1e-12 and abs(seg(ROT, O, M) + seg(ROT, M, P) - 2) < 1e-12
 GRID = [(x, y) for x in np.arange(-0.5, 1.6, 0.5) for y in np.arange(-0.5, 2.6, 0.5)]
 ALT = ("Two panels with grey arrows and the same two paths from the origin to the point (1, 2): a straight segment, "
-       "and a path that goes right along the x-axis and then straight up. (a) The arrows point up and right, more "
-       "steeply far from the origin. (b) The arrows go around the origin counterclockwise.")
+       "and a path that goes right along the x-axis and then straight up. (a) Above the x-axis and right of the "
+       "y-axis the arrows point up and right, steeply near the x-axis and almost flat near the y-axis. (b) The "
+       "arrows go around the origin counterclockwise.")
 
 
 @figure("n2-path-independence", size=(FULL, 2.6), panels=2, alt=ALT)

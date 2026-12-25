@@ -1,7 +1,7 @@
 ---
 title: Đa tạp con dìm
 source: content/G4-manifolds/03-submersions-immersions/07-sie-immersed.md
-source_hash: "b079ade2"
+source_hash: "32eb231a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hình số tám và đường thẳng trù mật không phải là đa tạp con
 
 ::: definition def:sie-immersed-submanifold (Đa tạp con dìm)
 Một **đa tạp con dìm** của $M$ là một tập con $S \subseteq M$ cùng với một tôpô và một cấu trúc trơn, không nhất thiết là tôpô con, sao cho phép bao hàm $\iota \colon S \to M$ là một phép dìm trơn.
+:::
+
+::: lean def:sie-immersed-submanifold
 :::
 
 Mỗi đa tạp con nhúng là một đa tạp con dìm. Nếu $F \colon P \to M$ là một phép dìm đơn ánh thì ảnh $F(P)$ của nó là một đa tạp con dìm: cho $F(P)$ tôpô và cấu trúc trơn làm cho song ánh $F \colon P \to F(P)$ là một vi phôi. Khi đó phép bao hàm của $F(P)$ là $F \circ F^{-1}$, một phép dìm. Ngược lại, mỗi đa tạp con dìm là ảnh của phép dìm đơn ánh $\iota$. Vậy các đa tạp con dìm chính là ảnh của các phép dìm đơn ánh, với cấu trúc được chuyển sang.

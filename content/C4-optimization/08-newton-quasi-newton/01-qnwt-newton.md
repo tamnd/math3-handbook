@@ -30,7 +30,7 @@ If $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ with $A$ positive defini
 
 Gradient descent depends on the coordinates: with $z = \sqrt{\kappa} \, y$ the valley becomes the round bowl $\frac12 (x^2 + z^2)$, which gradient descent solves in one step. Newton's method does not see such a change.
 
-::: proposition prop:qnwt-affine-invariance (Affine invariance)
+::: proposition prop:qnwt-affine-invariance (Affine invariance) {lean="none: the proof needs the chain rule for the Hessian, which Mathlib does not give in matrix form"}
 Let $A$ be an invertible $n \times n$ matrix, $b \in \mathbb{R}^n$ and $g(y) = f(Ay + b)$. Let $y_0 \in \mathbb{R}^n$ and $x_0 = A y_0 + b$. If the Newton iterates $x_k$ of $f$ from $x_0$ are defined, then so are the Newton iterates $y_k$ of $g$ from $y_0$, and $x_k = A y_k + b$ for all $k$.
 :::
 
@@ -46,7 +46,7 @@ The gradient step of $g$ becomes $-t A A^{\mathsf T} \nabla f(x_k)$ in the coord
 
 The norm of a matrix below is the operator norm $\lVert H \rVert = \max_{\lVert v \rVert = 1} \lVert H v \rVert$. For a symmetric $H$ it is the largest $\lvert \lambda \rvert$ over the eigenvalues $\lambda$ of $H$.
 
-::: theorem thm:qnwt-local-quadratic (Local quadratic convergence)
+::: theorem thm:qnwt-local-quadratic (Local quadratic convergence) {lean="none: Mathlib has no convergence results for the Newton method in several variables"}
 Let $\mu > 0$ and $L > 0$, let $x^* \in \mathbb{R}^n$, and let $f$ be of class $C^2$ on an open set that contains the closed ball $\bar B = \{ x : \lVert x - x^* \rVert \le \mu / (2L) \}$. Assume that $\nabla f(x^*) = 0$, that $\nabla^2 f(x^*) \succeq \mu I$, and that
 $$ \lVert \nabla^2 f(x) - \nabla^2 f(y) \rVert \le L \lVert x - y \rVert \qquad \text{for all } x, y \in \bar B . $$
 If $x_k \in \bar B$, then $\nabla^2 f(x_k) \succeq \frac{\mu}{2} I$, the Newton step at $x_k$ is defined, and

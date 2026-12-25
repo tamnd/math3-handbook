@@ -42,7 +42,7 @@ The equality says $\langle y, x \rangle - f(x) \ge \langle y, z \rangle - f(z)$ 
 
 The conjugate of $f^*$ is the *biconjugate* $f^{**}$. By @eq:cvxf-fenchel-young, $\langle x, y \rangle - f^*(y) \le f(x)$ for all $y$, so $f^{**} \le f$. When some affine function lies below $f$, the function $f^{**}$ is the supremum of all such functions. For the double well of @fig:cvxf-conjugate (b) it is the convex envelope, the largest convex function below $f$. On $[-1, 1]$ the well is above $0$, and the horizontal line $0$ is the best affine minorant there. A function is *closed* when its epigraph is a closed set. The theorem of Fenchel and Moreau says that convexity and closedness are exactly what $f^{**} = f$ needs.
 
-::: theorem thm:cvxf-biconjugate (Fenchel-Moreau)
+::: theorem thm:cvxf-biconjugate (Fenchel-Moreau) {lean="none: Mathlib writes a closed convex function as a supremum of affine maps only when its domain is closed, so the general form needs more work"}
 Let $f$ be proper, convex and closed. Then $f^{**} = f$.
 :::
 

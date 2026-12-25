@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi"
 source: content/T5-local-fields/02-completions/03-lcmp-series.md
-source_hash: "5d948a2f"
+source_hash: "001e4695"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ \lvert s_m - s_n \rvert = \lvert a_{n + 1} + \cdots + a_m \rvert \leq \max_{n
 Vậy các tổng riêng tạo thành một dãy Cauchy, và chúng hội tụ. Đặt $M = \max_n \lvert a_n \rvert$, giá trị này tồn tại vì $a_n \to 0$. Mọi tổng riêng thỏa mãn $\lvert s_n \rvert \leq M$, và giới hạn cũng vậy. Nếu có đúng một số hạng $a_j$ với $\lvert a_j \rvert = M$ thì tổng của các số hạng khác có giá trị tuyệt đối nhỏ hơn $M$, vì giá trị tuyệt đối lớn nhất của chúng nhỏ hơn $M$. Khi đó $\lvert s \rvert = M$ theo @eq:padl-isosceles.
 
 2. Lấy $\varepsilon$ và $N$ như trong phần 1, và gọi $s$ là tổng. Theo @eq:lcmp-cauchy, $\lvert s - s_N \rvert \leq \varepsilon$. Với $n$ đủ lớn, các chỉ số $\sigma(0), \ldots, \sigma(n)$ chứa tất cả các số $0, \ldots, N$. Các số hạng khác trong số đó có $\lvert a_i \rvert \leq \varepsilon$. Vậy $a_{\sigma(0)} + \cdots + a_{\sigma(n)}$ khác $s_N$ nhiều nhất là $\varepsilon$, và khác $s$ nhiều nhất là $\varepsilon$.
+:::
+
+::: lean prop:lcmp-series
 :::
 
 Nếu $K$ không đầy đủ thì một chuỗi có các số hạng tiến tới 0 có tổng trong $\hat K$, và tổng này có thể nằm ngoài $K$.
@@ -57,6 +60,9 @@ Với $i$ cố định, ta có $b_{ij} \to 0$ khi $j \to \infty$, nên $r_i = \s
 Cho $\varepsilon > 0$, và chọn $N$ sao cho mọi cặp có $\lvert b_{ij} \rvert > \varepsilon$ đều có $i, j \leq N$. Đặt $S = \sum_{i, j \leq N} b_{ij}$, một tổng hữu hạn. Phần còn lại của chuỗi gồm các số hạng có độ lớn nhiều nhất là $\varepsilon$, nên $\lvert s - S \rvert \leq \varepsilon$. Với $n \geq N$, tổng $r_0 + \cdots + r_n$ khác $S$ một tổng của $n + 1$ chuỗi hội tụ mà các số hạng có độ lớn nhiều nhất là $\varepsilon$. Vậy $\lvert r_0 + \cdots + r_n - S \rvert \leq \varepsilon$, và $\lvert r_0 + \cdots + r_n - s \rvert \leq \varepsilon$.
 :::
 
+::: lean lem:lcmp-double-series
+:::
+
 ::: pitfall pit:lcmp-rows (Các hàng và các cột tiến tới 0)
 Đặt $b_{ii} = 1$, $b_{i, i + 1} = -1$ và mọi $b_{ij}$ khác bằng 0. Mỗi hàng và mỗi cột có nhiều nhất hai số hạng khác 0. Mọi tổng theo hàng bằng 0, nên tổng của chúng bằng 0. Cột đầu tiên có tổng 1 và mọi cột khác có tổng 0, nên tổng của các tổng theo cột bằng 1. Giả thiết của @lem:lcmp-double-series không được thỏa mãn, vì có vô hạn số hạng có giá trị tuyệt đối 1.
 :::
@@ -68,6 +74,9 @@ $$ \Bigl( \sum_i a_i \Bigr) \Bigl( \sum_j b_j \Bigr) = \sum_{n \geq 0} \; \sum_{
 
 ::: proof
 Gọi $M$ là một cận chung của mọi $\lvert a_i \rvert$ và $\lvert b_j \rvert$. Nếu $\lvert a_ib_j \rvert > \varepsilon$ thì $\lvert a_i \rvert > \frac{\varepsilon}{M}$ và $\lvert b_j \rvert > \frac{\varepsilon}{M}$ (với $M = 0$ thì không có gì để chứng minh). Điều này chỉ đúng với hữu hạn cặp. Theo bổ đề, tổng theo hàng, tức là vế trái, là tổng theo thứ tự bất kỳ. Ở vế phải, các cặp được xếp theo thứ tự của $i + j$.
+:::
+
+::: lean cor:lcmp-product
 :::
 
 Đối với các chuỗi số thực, sự hội tụ của hai thừa số chưa đủ để có công thức cuối cùng. Ở đây thì đủ. Trong @sec:lcmp-opening, ta đã dùng công thức này mà không nói ra: các tổng $c_n$ của @fig:lcmp-opening là các tổng bên trong của @eq:lcmp-cauchy-product.

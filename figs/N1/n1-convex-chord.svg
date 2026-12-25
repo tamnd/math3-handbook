@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.04pt" height="158.72pt" viewBox="0 0 294.04 158.72">
 <!-- figure n1-convex-chord from figs/N1/n1-convex-chord.py, function convex_chord; fig:mvt-convex-chord -->
-<metadata id="m3-figure">{"name": "n1-convex-chord", "source": "figs/N1/n1-convex-chord.py", "function": "convex_chord", "labels": ["fig:mvt-convex-chord"], "sha256": "47f5c4fa19172e452d6d15e53335a4c16d4101f8b5e1322fbb5102a8c3c0638a", "alt": "A curve that bends upward, like a bowl, with a straight chord between its points above x = 0 and x = 3. Above x = 2 a dashed vertical line shows the curve at height 1, below the chord at height 1.5."}</metadata>
+<metadata id="m3-figure">{"name": "n1-convex-chord", "source": "figs/N1/n1-convex-chord.py", "function": "convex_chord", "labels": ["fig:mvt-convex-chord"], "sha256": "2736145eade02dba04112c3de40bb6831f7554556788d49b40c8867c9a01df0f", "alt": "A curve that bends upward, like a bowl, with a straight chord between its points above two places x and y on the axis. Above a place z between them, twice as far from x as from y, a dashed vertical line shows the curve at height 1, below the chord at height 1.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Phạm trù đồng luân là tam giác"
 source: content/A10-homological-algebra/11-triangulated-categories/03-tria-homotopy-category.md
-source_hash: "22548d59"
+source_hash: "ec6eaebb"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $$ \begin{aligned} (dH + Hd)(x', y', x, z) &= (dx,\ -ux,\ x,\ 0) + (x' - dx,\ 0,
 Vậy $\psi$ là một tương đương đồng luân. Cuối cùng, $\psi\iota = g$ và $\pi\sigma = h$. Vậy $(1, 1, \psi)$ là một đẳng cấu từ tam giác nón của $f$ đến $(f, g, h)$ trong $\mathsf{K}(\mathcal{A})$.
 
 Một nón của các phức bị chặn thì bị chặn ở cùng phía, nên chứng minh đúng với ba phạm trù con.
+:::
+
+::: lean thm:tria-homotopy-category
 :::
 
 Hình bát diện đúng cho các phức với các phương trình nghiêm ngặt. Chỉ bước cuối cùng cần một đồng luân.

@@ -1,7 +1,7 @@
 ---
 title: "Định lý Noether"
 source: content/C8-classical-mechanics/05-symmetry-noether/03-symn-noether.md
-source_hash: "89fccf71"
+source_hash: "a9e2be71"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ $$ I_X(p, v) = \Bigl\langle\frac{\partial L}{\partial v}(p, v), X(p)\Bigr\rangle
 trên $TQ$. Nếu dòng $h_s$ của $X$ giữ nguyên $L$, thì $I_X$ là tích phân Noether của $h_s$.
 :::
 
+::: lean def:symn-noether-integral
+:::
+
 ::: theorem thm:symn-noether (Định lý Noether)
 Cho $(Q, L)$ là một hệ Lagrangian và $h_s$ là một nhóm một tham số các đối xứng với phần tử sinh $X$. Khi đó
 $$ I_X = \Bigl\langle\frac{\partial L}{\partial v}, \frac{d}{ds}\Big|_{s=0} h_s\Bigr\rangle $$
 không đổi dọc theo mỗi chuyển động. Điều này cũng đúng nếu $h_s$ chỉ là dòng địa phương của một trường $X$ giữ nguyên $L$. Nếu $L$ không phụ thuộc vào $t$ và ma trận $W$ khả nghịch trên $TQ$, thì $I_X$ là một tích phân đầu của trường $Z$ của các chuyển động trên $TQ$.
+:::
+
+::: lean thm:symn-noether
 :::
 
 Đây là **định lý Noether** cho cơ học. Ta đưa ra hai chứng minh. Chứng minh thứ nhất là một phép tính ngắn. Chứng minh thứ hai cho thấy hằng số này từ đâu mà có.

@@ -11,6 +11,9 @@ Let $F \colon M \to N$ be a smooth map and $p \in M$. The **differential** of $F
 $$ dF_p(v)(f) = v(f \circ F) \qquad \text{for } v \in T_pM , \ f \in C^\infty(N) . $$ {#eq:tgt-differential}
 :::
 
+::: lean def:tgt-differential
+:::
+
 The function $f \circ F$ is smooth on $M$ by @prop:tgt-composition, so the right side makes sense. The map $dF_p(v)$ is linear in $f$, and it is a derivation at $F(p)$:
 $$ dF_p(v)(fg) = v\big( (f \circ F)(g \circ F) \big) = f(F(p)) \, dF_p(v)(g) + g(F(p)) \, dF_p(v)(f) . $$
 The map $dF_p$ is linear in $v$, since the sum and multiples of derivations are taken value by value. So $dF_p$ is a linear map between the tangent spaces. Many books write $F_*$ for it and call it the pushforward. @fig:tgt-differential shows the picture behind the definition, which @prop:tgt-velocity-derivation below makes precise: $dF_p$ sends the velocity of a curve through $p$ to the velocity of its image.
@@ -29,6 +32,9 @@ Also $d(\mathrm{id}_M)_p = \mathrm{id}_{T_pM}$. If $F$ is a diffeomorphism, then
 For $v \in T_pM$ and $f \in C^\infty(P)$,
 $$ d(G \circ F)_p(v)(f) = v(f \circ G \circ F) = dF_p(v)(f \circ G) = dG_{F(p)}\big( dF_p(v) \big)(f) . $$
 The identity gives $d(\mathrm{id})_p(v)(f) = v(f)$. If $F$ has the smooth inverse $F^{-1}$, apply @eq:tgt-chain-rule to $F^{-1} \circ F = \mathrm{id}_M$ and to $F \circ F^{-1} = \mathrm{id}_N$.
+:::
+
+::: lean thm:tgt-chain-rule
 :::
 
 Compare this with the chain rule of N2, where the proof needed estimates of remainders. Here all the analysis sits in @thm:tgt-basis, and the chain rule is a formal consequence of the definition. The analysis comes back when we compute $dF_p$ in coordinates.
@@ -68,6 +74,9 @@ The **coordinate tangent vectors** of the chart $(U, \varphi)$ at $p$ are
 $$ \frac{\partial}{\partial x^i}\Big|_p = (d\varphi_p)^{-1}\Big( \frac{\partial}{\partial x^i}\Big|_{\varphi(p)} \Big) , \qquad i = 1, \dots, n . $$
 They act on a function $f$ defined near $p$ by the partial derivatives of its local representative:
 $$ \frac{\partial}{\partial x^i}\Big|_p f = \frac{\partial \hat{f}}{\partial x^i}\big( \varphi(p) \big) , \qquad \hat{f} = f \circ \varphi^{-1} . $$ {#eq:tgt-coordinate-vector}
+:::
+
+::: lean def:tgt-coordinate-vectors
 :::
 
 The formula follows from @eq:tgt-differential with $F = \varphi^{-1}$, since $(d\varphi_p)^{-1} = d(\varphi^{-1})_{\varphi(p)}$. By @cor:tgt-dimension and its proof, the coordinate tangent vectors at $p$ form a basis of $T_pM$. Each $v \in T_pM$ is
@@ -135,6 +144,9 @@ A smooth curve in $M$ is a smooth map $\gamma \colon J \to M$ on an open interva
 Let $\gamma \colon J \to M$ be a smooth curve and $t_0 \in J$. The **velocity of a curve** $\gamma$ at $t_0$ is
 $$ \gamma'(t_0) = d\gamma_{t_0}\Big( \frac{d}{dt}\Big|_{t_0} \Big) \in T_{\gamma(t_0)}M . $$
 It acts on functions by $\gamma'(t_0) f = (f \circ \gamma)'(t_0)$.
+:::
+
+::: lean def:tgt-velocity
 :::
 
 In a chart $(x^i)$, the curve has the components $\hat{\gamma}^i = x^i \circ \gamma$, and @eq:tgt-differential-coordinates gives $\gamma'(t_0) = \sum_i (\hat{\gamma}^i)'(t_0) \, \partial/\partial x^i|_{\gamma(t_0)}$. If $M$ is an open set of $\mathbb{R}^n$, this is the usual velocity vector of N1 and N2.

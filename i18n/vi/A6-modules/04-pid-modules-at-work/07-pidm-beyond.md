@@ -1,7 +1,7 @@
 ---
 title: Vượt ra ngoài miền iđêan chính
 source: content/A6-modules/04-pid-modules-at-work/07-pidm-beyond.md
-source_hash: "29af274c"
+source_hash: "b9f948aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 Cho $k$ là một trường, $R = k[x, y]$ và $\mathfrak{m} = (x, y)$, iđêan gồm các đa thức có hệ số tự do bằng $0$. Nó là một môđun con hữu hạn sinh của môđun tự do $R$, và nó không có xoắn. Trên một miền iđêan chính, một môđun như vậy là tự do (@thm:snf-submodule-free). Trên $R$ thì không.
 
-::: proposition prop:pidm-xy-not-free (Iđêan $(x, y)$)
+::: proposition prop:pidm-xy-not-free (Iđêan $(x, y)$) {lean="none: thư viện này chưa phát biểu rằng iđêan không phân tích được và không tự do"}
 Cho $R = k[x, y]$ và $\mathfrak{m} = (x, y)$.
 
 1. Hai phần tử bất kỳ của $\mathfrak{m}$ đều phụ thuộc tuyến tính trên $R$, và $\mathfrak{m}$ không tự do.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.78pt" height="137.15pt" viewBox="0 0 346.78 137.15">
 <!-- figure g6-unfm-poisson from figs/G6/g6-unfm-poisson.py, function plot; fig:unfm-poisson -->
-<metadata id="m3-figure">{"name": "g6-unfm-poisson", "source": "figs/G6/g6-unfm-poisson.py", "function": "plot", "labels": ["fig:unfm-poisson"], "sha256": "d8e5ee0dbb169d24c85c67e6656573af9e1eb22f7b449e590817c60af1812894", "alt": "Two panels. (a) A graph over the real axis. The solid curve is a rounded bowl between -1 and 1, with the value 2 over pi at 0, and goes on as the lines of the absolute value outside. The dashed lines of the absolute value reach down to 0. (b) The unit circle with level lines. Outside the circle they are vertical. Inside, the lines with small values bend to the vertical axis and join there, and the lines with large values bend a little inwards."}</metadata>
+<metadata id="m3-figure">{"name": "g6-unfm-poisson", "source": "figs/G6/g6-unfm-poisson.py", "function": "plot", "labels": ["fig:unfm-poisson"], "sha256": "ff94f8fe58d9cf776fe41c470503f5c4f716af377b741bae9e42492de154be17", "alt": "Two panels. (a) A graph over the real axis. The solid curve is a rounded bowl between -1 and 1, with the value 2 over pi at 0, and goes on as the lines of the absolute value outside. The dashed lines of the absolute value reach down to 0. (b) The unit circle with level lines. Outside the circle they are vertical. Inside, the lines with small values bend to the vertical axis and join there. One pair of lines crosses at the centre, and the lines with large values bend a little inwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,8 +18,8 @@ for a in VALS:
         assert abs(abs(1 / complex(a, t) - 1 / (2 * a)) - 1 / (2 * abs(a))) < 1e-12
         assert abs(abs(1 / complex(t, a) + 1j / (2 * a)) - 1 / (2 * abs(a))) < 1e-12
 ALT = ("Two panels. Left: a grid of six vertical and six horizontal lines and the two axes. Right: the images, "
-       "circles that all touch one another at 0, with centers on the real axis for the vertical lines and on the "
-       "imaginary axis for the horizontal lines.")
+       "circles that all pass through 0, with centers on the real axis for the vertical lines and on the imaginary "
+       "axis for the horizontal lines.")
 
 
 def halo_axes(c, *args, **kw):

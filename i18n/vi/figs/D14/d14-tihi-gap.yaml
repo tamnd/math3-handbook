@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-tihi-gap.py in Vietnamese.
+'steps': 'số bước'
+'free': 'còn trống'
+alt:
+  d14-tihi-gap: "Một trục hoành cho số bước với các vạch 4, 16, 2 lũy thừa 17 và 2 lũy thừa 131073. Ba điểm trên trục đánh dấu các thời điểm dừng 4, 13 và 64. Phía trên trục có ba thanh cho ba khoảng, mỗi khoảng không gồm đầu trái và gồm đầu phải. Thanh thứ nhất đi từ 4 đến 16 và nằm trên điểm 13. Thanh thứ hai đi từ 17 đến 2 lũy thừa 17 và nằm trên điểm 64. Thanh thứ ba có màu khác hai thanh đầu và dài khoảng gấp sáu lần thanh thứ hai. Bên dưới thanh này không có điểm nào, và đầu trái của nó được ghi là t(3)."

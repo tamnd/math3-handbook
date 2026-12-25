@@ -16,7 +16,7 @@ assert sum((P[k] - P[k - 1]) * 1 for k in range(1, len(P))) == 1
 assert sum((P[k] - P[k - 1]) * 0 for k in range(1, len(P))) == 0
 
 
-@figure("n1-dirichlet-not-integrable", size=(FULL, 1.9), panels=2, aspect="auto", alt="Left: two dotted horizontal lines at heights 0 and 1 over the unit interval. Right: the unit square split into five tall rectangles of height 1, the upper rectangles; the lower rectangles have height 0.")
+@figure("n1-dirichlet-not-integrable", size=(FULL, 1.9), panels=2, aspect="auto", alt="Left: two dotted horizontal lines over the unit interval, one at height 1 for the rational x and one at height 0 for the irrational x. Right: the unit square split into five tall rectangles of height 1, the upper rectangles; the lower rectangles have height 0.")
 def dirichlet(a, b):
     a.axes(0, 1.1, 0, 1.25, xlabel="x", ylabel="y", xticks=[1], yticks=[1])
     a.segment((0, 1), (1, 1), color="accent", width=style.CURVE, dash="dotted")

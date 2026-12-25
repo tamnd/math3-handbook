@@ -58,6 +58,9 @@ example {G : Type*} [Group G] (H K : Subgroup G) (a : G) :
 ```
 :::
 
+::: lean exr:mck-lean-double-coset
+:::
+
 ::: exercise exr:mck-intertwining-direct {level=3}
 Prove @cor:mck-intertwining directly from @def:indr-induced-character, summing over $G$ and then over double cosets $KsH$. Then deduce @thm:mck-formula from it with reciprocity.
 :::

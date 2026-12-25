@@ -98,6 +98,9 @@ example {K : Type*} [NormedField K] [IsUltrametricDist K] [CompleteSpace K]
 ```
 :::
 
+::: lean exr:lcmp-lean
+:::
+
 ## Talk about it
 
 1. In $\mathbb{Q}_p$ a series converges as soon as its terms go to 0. Which facts of a course on real series become easier, and which become false?

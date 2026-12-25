@@ -1,7 +1,7 @@
 ---
 title: Đối vectơ
 source: content/G4-manifolds/02-tangent-spaces/07-tgt-cotangent.md
-source_hash: "6daa07b9"
+source_hash: "44919388"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một hàm trơn $f$ trên $M$ có vi phân $df_p \colon T_pM \to T_{f(p)}\mathb
 
 ::: definition def:tgt-cotangent-space (Không gian đối tiếp xúc)
 **Không gian đối tiếp xúc** của $M$ tại $p$ là [[dual-space|không gian đối ngẫu]] $T_p^*M$ của $T_pM$, tức là không gian các ánh xạ tuyến tính $T_pM \to \mathbb{R}$ (@def:dual-space). Các phần tử của nó là **các đối vectơ** tại $p$.
+:::
+
+::: lean def:tgt-cotangent-space
 :::
 
 Với một hàm trơn $f$, đồng nhất $T_{f(p)}\mathbb{R}$ với $\mathbb{R}$ qua $c \, d/dt \mapsto c$. Khi đó $df_p$ trở thành đối vectơ
@@ -58,6 +61,9 @@ Hình ảnh này khớp với phép đổi tọa độ. Kéo giãn mặt phẳng
 
 ::: definition def:tgt-cotangent-bundle (Phân thớ đối tiếp xúc)
 **Phân thớ đối tiếp xúc** của $M$ là hợp rời $T^*M = \bigsqcup_{p \in M} T_p^*M$ của các không gian đối tiếp xúc, với phép chiếu $\pi(p, \omega) = p$. Với một bản đồ trơn $(U, (x^i))$, bản đồ tự nhiên của nó biến $\big( p, \sum_i \xi_i \, dx^i|_p \big)$ thành $(x^1(p), \dots, x^n(p), \xi_1, \dots, \xi_n)$.
+:::
+
+::: lean def:tgt-cotangent-bundle
 :::
 
 Chứng minh của @thm:tgt-tangent-bundle lại dùng được, từng chữ một. Thay đổi duy nhất là ánh xạ chuyển, bây giờ là

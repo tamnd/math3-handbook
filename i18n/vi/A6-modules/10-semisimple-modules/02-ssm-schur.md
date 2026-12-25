@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Schur
 source: content/A6-modules/10-semisimple-modules/02-ssm-schur.md
-source_hash: "7dd93118"
+source_hash: "697a3fbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $S$ và $T$ là các $R$-môđun trái đơn và $f : S \to T$ là một án
 Hạt nhân $\ker f$ là một môđun con của $S$, nên nó là $0$ hoặc $S$. Ảnh $f(S)$ là một môđun con của $T$, nên nó là $0$ hoặc $T$. Nếu $\ker f = S$, thì $f = 0$. Ngược lại thì $\ker f = 0$, nên $f(S) \neq 0$ vì $S \neq 0$. Khi đó $f(S) = T$, và $f$ là đơn ánh và toàn ánh.
 
 Với $S = T$, mỗi $f \in \operatorname{End}_R(S)$ khác không đều là song ánh, và ánh xạ ngược của nó là $R$-tuyến tính. Vậy mỗi phần tử khác không của vành $\operatorname{End}_R(S)$ đều có nghịch đảo. Vành này khác $0$, vì ánh xạ đồng nhất của $S \neq 0$ khác $0$. Vậy nó là một vành chia.
+:::
+
+::: lean thm:ssm-schur
 :::
 
 Kết quả này là **bổ đề Schur**. Nó là lý do các vành chia xuất hiện trong lý thuyết môđun. Chúng xuất hiện dưới dạng các vành tự đồng cấu của các môđun đơn.
@@ -40,6 +43,9 @@ Cho $k$ là một trường đóng đại số, $R$ là một $k$-đại số, v
 
 ::: proof
 Ánh xạ $f$ là $k$-tuyến tính trên không gian hữu hạn chiều $S \neq 0$. Đa thức đặc trưng của nó có một nghiệm $c \in k$, vì $k$ đóng đại số. Vậy $f - c \cdot \mathrm{id}$ không phải là đơn ánh. Nó là $R$-tuyến tính, nên nó bằng $0$ theo @thm:ssm-schur.
+:::
+
+::: lean prop:ssm-schur-closed
 :::
 
 Điều kiện trên $k$ là cần thiết. Trên $\mathbb{R}$, môđun $S = \mathbb{R}[x]/(x^2 + 1)$ là đơn trên $A = \mathbb{R}[x]$, vì $x^2 + 1$ bất khả quy. Các ánh xạ $A$-tuyến tính của nó là các ánh xạ $s \mapsto as$ với $a$ thuộc vành giao hoán $S$ (@thm:lmod-end-of-r, với $R = S$, vì $A$ tác động thông qua $S$). Vậy $\operatorname{End}_A(S) \cong \mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$. Đây là một vành chia lớn hơn $\mathbb{R}$. Trong cơ sở $1, x$, lớp của $x$ tác động như phép quay $J$ một góc vuông. Các ánh xạ giao hoán với $J$ là các $a I + b J$, bản sao của $\mathbb{C}$ trong $M_2(\mathbb{R})$.

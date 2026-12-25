@@ -15,6 +15,9 @@ $$ V_+(I) = \{ \mathfrak{p} : I \subseteq \mathfrak{p} \} , \qquad D_+(f) = \{ \
 The closed sets of $\operatorname{Proj} S_\bullet$ are the sets $V_+(I)$.
 :::
 
+::: lean def:prj-proj
+:::
+
 This is the topology of a subspace of the spectrum. A homogeneous $\mathfrak{p}$ contains an ideal exactly when it contains all homogeneous parts of its elements. So $V_+(I)$ is the intersection of the sets $V_+(f)$ for the homogeneous $f \in I$, and the sets $D_+(f)$ are a basis. Those with $f$ of *positive* degree are enough. Let $f$ have degree $0$ and $\mathfrak{p} \in D_+(f)$. Some homogeneous $g$ of positive degree is not in $\mathfrak{p}$, and then $\mathfrak{p} \in D_+(fg) \subseteq D_+(f)$. By definition of a prime ideal $D_+(f) \cap D_+(g) = D_+(fg)$.
 
 To test whether a homogeneous ideal $\mathfrak{p} \ne S_\bullet$ is prime, homogeneous elements are enough. Let $a, b \notin \mathfrak{p}$, and let $a_i$ and $b_j$ be their parts of the highest degrees that are not in $\mathfrak{p}$. The part of degree $i + j$ of $ab$ is $a_ib_j$ plus elements of $\mathfrak{p}$. So if $a_ib_j \notin \mathfrak{p}$, then $ab \notin \mathfrak{p}$.
@@ -55,6 +58,9 @@ Let $a/f^m \in S_{(f)}$ become $0$ in $S_{fg}$. Then $f^Ng^Na = 0$ for some $N$,
 *Part 3.* On $D_+(f)$ let $\mathcal{O}_f$ be the structure sheaf of $\operatorname{Spec} S_{(f)}$, moved by $\varphi_f$. By part 2 the restrictions of $\mathcal{O}_f$ and $\mathcal{O}_g$ to $D_+(fg)$ are both isomorphic to $\mathcal{O}_{fg}$. On a set $D_+(fgh)$ all these isomorphisms are the maps of fractions to $S_{(fgh)}$. So they satisfy the condition for gluing, and @thm:lrs-glue-sheaves gives $\mathcal{O}$. The sets $D_+(f)$ cover $\operatorname{Proj} S_\bullet$, so it is a scheme. The maps $S_0 \to S_{(f)}$ are compatible with fractions, and they glue to a morphism to $\operatorname{Spec} S_0$ (@thm:schm-glue).
 :::
 
+::: lean thm:prj-proj
+:::
+
 The scheme $\operatorname{Proj} S_\bullet$ is called **Proj of a graded ring**. The local ring at $\mathfrak{p}$ consists of the fractions $a/s$ with $a$ and $s$ homogeneous of the same degree and $s \notin \mathfrak{p}$.
 
 ::: pitfall pit:prj-degree-zero (Elements of degree 0)
@@ -89,6 +95,9 @@ If $g^N \in I$, then each prime that contains $I$ contains $g$. Conversely let $
 ::: proof
 1. We use the cover by the sets $D_+(f)$ and @prop:vlc-cover. The intersection $D_+(f) \cap D_+(g) = D_+(fg)$ is affine. By @eq:prj-fraction each element of $S_{(fg)}$ is a product of an element of $S_{(f)}$ and the element $(g^d/f^e)^{-m} = f^{me}/g^{md}$ of $S_{(g)}$. So $S_{(f)} \otimes_{S_0} S_{(g)} \to S_{(fg)}$ is surjective.
 2. If $\operatorname{Proj} S_\bullet$ is quasi-compact, finitely many $D_+(f_i)$ cover it. Conversely, if finitely many $D_+(f_i)$ cover it, then it is a finite union of affine schemes, so it is quasi-compact. They cover exactly when $V_+(f_1, \dots, f_r)$ is empty. By @lem:prj-radical this is the condition on the powers.
+:::
+
+::: lean prop:prj-separated
 :::
 
 For $k[x_1, x_2, \dots]$ with infinitely many variables of degree $1$ the scheme $\operatorname{Proj}$ is not quasi-compact. Finitely many $f_i$ of positive degree contain only finitely many variables, say $x_1, \dots, x_m$, and no power of $x_{m + 1}$ lies in $(x_1, \dots, x_m)$.

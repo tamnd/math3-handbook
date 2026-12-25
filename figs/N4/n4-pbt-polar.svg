@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.16pt" height="159.82pt" viewBox="0 0 300.16 159.82">
 <!-- figure n4-pbt-polar from figs/N4/n4-pbt-polar.py, function polar_fig; fig:pbt-polar -->
-<metadata id="m3-figure">{"name": "n4-pbt-polar", "source": "figs/N4/n4-pbt-polar.py", "function": "polar_fig", "labels": ["fig:pbt-polar"], "sha256": "09d91e79e1bdfdcfe3218244b1ea813e645134c1fe41f0e84fde203efac0cc12", "alt": "Two panels. Left: the unit circle in accent, one grey orbit spiralling out to it from near the origin and one spiralling in from outside. Right: graphs of the radius against time; curves that start below 1 rise to the dashed line at height 1, curves that start above fall to it, and one curve stays at 1."}</metadata>
+<metadata id="m3-figure">{"name": "n4-pbt-polar", "source": "figs/N4/n4-pbt-polar.py", "function": "polar_fig", "labels": ["fig:pbt-polar"], "sha256": "2bb3afcd91a8d9082263b993b2b431f55499158197e6a8a27589c46082df674c", "alt": "Two panels. Left: the unit circle in accent, one grey orbit spiralling out to it from near the origin and one spiralling in from outside. Right: graphs of the radius against time; curves that start below 1 rise to the accent line at height 1, curves that start above fall to it, and one curve stays at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

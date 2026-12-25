@@ -11,6 +11,9 @@ Let $A$ and $B$ be complexes in an additive category. The **Hom complex** $\oper
 $$ \operatorname{Hom}^n(A, B) = \prod_{i \in \mathbb{Z}} \operatorname{Hom}(A^i, B^{i+n}), \qquad d(f) = d_B f - (-1)^n f d_A \ \text{ for } f \in \operatorname{Hom}^n(A, B) . $$ {#eq:chcx-hom-complex}
 :::
 
+::: lean def:chcx-hom-complex
+:::
+
 The sign makes $d^2 = 0$: in $d(d(f))$ the two terms $d_B f d_A$ have opposite signs (@exr:chcx-signs). It follows the *rule of signs*: when a symbol of degree $p$ moves past a symbol of degree $q$, the sign $(-1)^{pq}$ appears. The differential has degree $1$. In terms of elements, @eq:chcx-hom-complex says
 $$ d(f(a)) = (df)(a) + (-1)^n f(da) . $$ {#eq:chcx-leibniz-hom}
 

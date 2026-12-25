@@ -11,6 +11,9 @@ Let $M \subseteq \mathbb{R}^n$ be an embedded submanifold of dimension $m$. The 
 $$ NM = \{ (p, v) \in M \times \mathbb{R}^n : v \perp T_pM \} , \qquad (p, v) \mapsto p . $$ {#eq:vbd-normal-bundle}
 :::
 
+::: lean def:vbd-normal-bundle
+:::
+
 ::: proposition prop:vbd-normal-subbundle (The normal bundle is a bundle) {lean="none: this library has not stated it yet"}
 The normal bundle $NM$ is a subbundle of $M \times \mathbb{R}^n$ of rank $n - m$, and $TM \oplus NM \cong M \times \mathbb{R}^n$.
 :::

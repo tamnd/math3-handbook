@@ -49,8 +49,9 @@ for c in CIRCLES + RAYS:
         assert abs(z) < 1 and not (z.real <= 0 and abs(z.imag) < 1e-9)
         assert abs(finv(f(z)) - z) < 1e-9
 ALT = ("Two panels. On the left, the unit disc with a slit along the negative real radius, filled with a curved grid "
-       "of closed curves around the point one half and of arcs that leave it; the curves crowd near the slit and "
-       "near the circle. On the right, the unit disc with four circles about the centre and sixteen radii.")
+       "of closed curves around the point one half and of arcs that leave it; the curves crowd near the end of the "
+       "slit at 0 and near the right side of the circle. On the right, the unit disc with four circles about the "
+       "centre and sixteen radii.")
 
 
 def pts(c):

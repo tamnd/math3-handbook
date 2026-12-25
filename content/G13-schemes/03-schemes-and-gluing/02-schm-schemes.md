@@ -12,6 +12,9 @@ A **scheme** is a [[locally-ringed-space|locally ringed space]] $X$ in which eve
 An open set $U \subseteq X$ is *affine* if $(U, \mathcal{O}_X|_U)$ is an affine scheme. An *affine open cover* of $X$ is a cover by affine open sets.
 :::
 
+::: lean def:schm-scheme
+:::
+
 So a morphism of schemes is a continuous map with a pullback of functions that sends zeros to zeros (@prop:lrs-vanish). For a scheme $X$ and a ring $A$, @thm:aff-adjunction gives all morphisms $X \to \operatorname{Spec} A$: they are the ring homomorphisms $A \to \Gamma(X, \mathcal{O}_X)$.
 
 If $U$ is an affine open set with the ring $A = \mathcal{O}_X(U)$, we identify $U$ with $\operatorname{Spec} A$ by the canonical isomorphism of @cor:aff-canonical-map. For $f \in A$ the open set $U_f = D(f)$ is affine with the ring $A_f$ (@prop:aff-basic-affine). We call these sets the *basic open sets* of $U$. @fig:schm-pieces shows a curve with three affine pieces.
@@ -42,6 +45,9 @@ Let $X$ be a scheme.
 1. Let $W$ be open and $x \in W$. The point $x$ has an affine open neighbourhood $U$. The basic open sets of $U$ are a basis of the topology of $U$, so one of them contains $x$ and lies in $W \cap U$. It is affine.
 2. By part 1 each point of $U$ has an affine open neighbourhood inside $U$.
 3. Choose $f \in \mathcal{O}_X(U)$ with $x \in U_f \subseteq U \cap V$, and then $g \in \mathcal{O}_X(V)$ with $x \in V_g \subseteq U_f$. Put $W = V_g$. The restriction of $g$ to $U_f$ is an element of $\mathcal{O}_X(U)_f$, so it is $h/f^n$ with $h \in \mathcal{O}_X(U)$. The set $W$ consists of the points of $U_f$ at which $g$ is not $0$. On $U_f$ the function $f$ is a unit, so these are the points of $U_f$ at which $h$ is not $0$. Hence $W = U_f \cap U_h = U_{fh}$.
+:::
+
+::: lean prop:schm-basis
 :::
 
 The scheme $(U, \mathcal{O}_X|_U)$ is an **open subscheme** of $X$. A morphism $Y \to X$ whose image lies in $U$ is the same as a morphism $Y \to U$, as we saw in @sec:lrs-open.

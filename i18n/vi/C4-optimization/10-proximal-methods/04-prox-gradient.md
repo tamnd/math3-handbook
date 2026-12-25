@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp gradient gần kề"
 source: content/C4-optimization/10-proximal-methods/04-prox-gradient.md
-source_hash: "97aee278"
+source_hash: "4a0830cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Các điểm bất động của @eq:prox-gradient là các điểm cực tiểu
 
 Nếu $f$ còn lồi mạnh với hằng số $\mu$ (@def:cvxf-strongly-convex), cận lồi có thêm số hạng $\frac{\mu}{2} \lVert x - y \rVert^2$, và vế phải của @eq:prox-basic cũng vậy.
 
-::: theorem thm:prox-gradient-rate (Tốc độ của phương pháp gradient gần kề)
+::: theorem thm:prox-gradient-rate (Tốc độ của phương pháp gradient gần kề) {lean="none: Mathlib không có tốc độ hội tụ cho phương pháp gradient gần kề"}
 Cho $f$ lồi và L-trơn, cho $g$ chính thường, lồi và đóng, và cho $x^*$ cực tiểu hóa $F = f + g$. Chạy @eq:prox-gradient từ $x_0 \in \operatorname{dom} g$.
 
 1. Các giá trị $F(x_k)$ không tăng, và với $k \ge 1$
@@ -80,7 +80,7 @@ Chương 4 đã tìm ra cùng con số này từ bài toán đối ngẫu. Việ
 
 Hằng số $L$ có thể chưa biết, hoặc lớn hơn độ cong gần nghiệm. Tìm kiếm quay lui tìm một bước dùng được, bằng phép thử của @alg:gdes-backtracking áp dụng cho mô hình.
 
-::: algorithm alg:prox-ista (Phương pháp gradient gần kề với tìm kiếm quay lui)
+::: algorithm alg:prox-ista (Phương pháp gradient gần kề với tìm kiếm quay lui) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, toán tử $\operatorname{prox}_{\lambda g}$, một điểm xuất phát $x_0$, một giá trị đoán đầu $L_0 > 0$, một hệ số $\eta > 1$ và một số bước $n$.
 1. đặt $x = x_0$ và $L = L_0$
 2. với $k = 0, 1, \dots, n - 1$:
@@ -114,7 +114,7 @@ Trên lasso của @sec:prox-fista, với $L = \lVert A \rVert^2 = 2.84047$, ISTA
 
 Trong thực hành ta giải lasso với nhiều giá trị của $\lambda$ và chọn một giá trị theo độ khớp của nó với dữ liệu mới (@sec:prox-link-p2). Mỗi lần giải bắt đầu từ nghiệm trước đó, gọi là khởi động ấm.
 
-::: algorithm alg:prox-lasso-path (Đường đi lasso)
+::: algorithm alg:prox-lasso-path (Đường đi lasso) {lean="none: thủ tục làm việc với các số dấu phẩy động và một dung sai, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $A$, $b$, một số lượng trọng số $N$, một tỉ số $\theta \in (0, 1)$, một dung sai $\varepsilon$.
 1. đặt $\lambda_{\max} = \lVert A^{\mathsf T} b \rVert_\infty$, $L = \lVert A \rVert^2$ và $x = 0$
 2. với $j = 0, 1, \dots, N$:

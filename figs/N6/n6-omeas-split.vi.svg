@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="126.35pt" viewBox="0 0 373.06 126.35">
-<!-- figure n6-omeas-split from figs/N6/n6-omeas-split.py, function split; fig:omeas-split -->
-<metadata id="m3-figure">{"name": "n6-omeas-split", "source": "figs/N6/n6-omeas-split.py", "function": "split", "labels": ["fig:omeas-split"], "sha256": "7b844dee7a39c11c1ca2ded3027491fdf929f9971983440a6e350a7adb561145", "alt": "Two panels. Left: an ellipse E and a circle A that overlaps its right end; the part of E inside A is dark and the rest of E is light. Right: a number line with the interval E from 0.3 to 1.6 and the half line A from 1 to the right; the piece of E in A, of length 0.6, is dark and the piece outside, of length 0.7, is light."}</metadata>
+<!-- figure n6-omeas-split from figs/N6/n6-omeas-split.py, function split; no label -->
+<metadata id="m3-figure">{"name": "n6-omeas-split", "source": "figs/N6/n6-omeas-split.py", "function": "split", "labels": ["fig:omeas-split"], "sha256": "25b40c8ed387c5ad62873c4dd6c4c0edf1dded7cc1fc6644b7d1252b64dbe76e", "alt": "Two panels. Left: an ellipse E and a circle A that overlaps its right end; the part of E inside A is dark and the rest of E is light. Right: a number line with the interval E from 0.3 to 1.6 and the half line A from 1 to the right; the piece of E in A, of length 0.6, is dark and the piece outside, of length 0.7, is light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,17 +99,17 @@
 <use xlink:href="#glyph-1-1" x="93.114" y="118.599"/>
 <use xlink:href="#glyph-1-2" x="97.191" y="118.599"/>
 </g>
+<path fill="#efdfe9" d="M 243.79 62.96 L 283.67 62.96 L 283.67 53.85 L 243.79 53.85 Z M 243.79 62.96 "/>
+<path fill="#c58bad" d="M 283.67 62.96 L 317.82 62.96 L 317.82 53.85 L 283.67 53.85 Z M 283.67 62.96 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 231.03 -67.61 L 351.81 -67.61 " transform="matrix(0.995, 0, 0, -0.995, -6.273, 2.549)"/>
 <path fill="#1f2328" d="M 221.73 69.81 L 224.3 70.74 L 223.45 69.81 L 224.3 68.88 Z M 221.73 69.81 "/>
 <g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(-0.995, 0, 0, 0.995, 225.118, 69.81)"/>
 </g>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.94 Z M 3.4 0 " transform="matrix(0.995, 0, 0, -0.995, 342.192, 69.81)"/>
-<path fill="#efdfe9" d="M 243.79 62.96 L 283.67 62.96 L 283.67 53.85 L 243.79 53.85 Z M 243.79 62.96 "/>
-<path fill="#c58bad" d="M 283.67 62.96 L 317.82 62.96 L 317.82 53.85 L 283.67 53.85 Z M 283.67 62.96 "/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 291.43 -41.84 L 363.01 -41.84 " transform="matrix(0.995, 0, 0, -0.995, -6.273, 2.549)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.995, 0, 0, -0.995, 353.02, 44.175)"/>
-<path fill="none" stroke-width="2.59" stroke="#962c6a" stroke-miterlimit="10" d="M 251.35 -56.16 L 291.43 -56.16 " transform="matrix(0.995, 0, 0, -0.995, -6.273, 2.549)"/>
+<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 251.35 -60.72 L 325.76 -60.72 L 325.76 -51.56 L 251.35 -51.56 Z M 251.35 -60.72 " transform="matrix(0.995, 0, 0, -0.995, -6.273, 2.549)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 234.17 -69.59 L 234.17 -65.6 " transform="matrix(0.995, 0, 0, -0.995, -6.273, 2.549)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 262.8 -69.59 L 262.8 -65.6 " transform="matrix(0.995, 0, 0, -0.995, -6.273, 2.549)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 291.43 -69.59 L 291.43 -65.6 " transform="matrix(0.995, 0, 0, -0.995, -6.273, 2.549)"/>

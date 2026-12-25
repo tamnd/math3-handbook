@@ -1,0 +1,12 @@
+key: borgs2008
+type: article
+authors: [Christian Borgs, Jennifer Chayes, László Lovász, Vera T. Sós, Katalin Vesztergombi]
+title: "Convergent sequences of dense graphs I: Subgraph frequencies, metric properties and testing"
+journal: Advances in Mathematics
+volume: 219
+number: 6
+year: 2008
+pages: 1801-1851
+doi: 10.1016/j.aim.2008.07.008
+open: false
+note: Defines the cut distance for graphs with different numbers of vertices, and proves that convergence of the densities is convergence in this distance.

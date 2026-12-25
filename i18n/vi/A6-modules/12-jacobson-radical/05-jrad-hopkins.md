@@ -1,7 +1,7 @@
 ---
 title: Định lý Hopkins-Levitzki
 source: content/A6-modules/12-jacobson-radical/05-jrad-hopkins.md
-source_hash: "48846735"
+source_hash: "d261f58b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $M = \bigoplus_{a \in A} S_a$ là một tổng trực tiếp các môđun đ
 Nếu $A$ hữu hạn, các tổng $S_{a_1} \oplus \dots \oplus S_{a_i}$ tạo thành một chuỗi hợp thành có độ dài $|A|$, nên $M$ có độ dài hữu hạn và cả hai điều kiện dây chuyền đều thỏa mãn (@thm:flen-finite-length). Nếu $A$ vô hạn, chọn các phần tử phân biệt $a_1, a_2, \ldots \in A$. Các tổng $\bigoplus_{i \leq n} S_{a_i}$ tăng mãi mãi, và các tổng $\bigoplus_{a \neq a_1, \dots, a_n} S_a$ giảm mãi mãi.
 :::
 
+::: lean lem:jrad-semisimple-chains
+:::
+
 ## Định lý
 
 ::: theorem thm:jrad-hopkins-levitzki (Định lý Hopkins-Levitzki)
@@ -30,6 +33,9 @@ $$ M \supseteq JM \supseteq J^2 M \supseteq \dots \supseteq J^k M = 0 . $$
 Mỗi tầng $V_i = J^i M / J^{i+1} M$ bị triệt tiêu bởi $J$, nên nó là một môđun trên $R/J$, và các $R$-môđun con của nó chính là các $R/J$-môđun con của nó. Vì $R/J$ nửa đơn (@thm:jrad-semisimple-quotient), $V_i$ là một môđun nửa đơn (@thm:ssm-ring-modules).
 
 Giả sử $M$ là Artin. Khi đó mỗi $V_i$ là Artin, vì là thương của một môđun con (@prop:flen-extension). Theo @lem:jrad-semisimple-chains, mỗi $V_i$ có độ dài hữu hạn. Bằng quy nạp lùi theo $i$, xuất phát từ $J^kM = 0$ và dùng @thm:flen-length-additive, mỗi $J^iM$ có độ dài hữu hạn, và do đó $M$ cũng vậy. Vậy $M$ là Noether. Nếu $M$ là Noether, cùng lập luận với Noether thay cho Artin cho độ dài hữu hạn, nên $M$ là Artin. Với $M = R$, điều này cho câu cuối cùng.
+:::
+
+::: lean thm:jrad-hopkins-levitzki
 :::
 
 Chứng minh cho ta độ dài: $\ell(M) = \sum_i \ell(J^i M / J^{i+1} M)$. Với $R = T_3(k)$, xét môđun trái $R$. Phép nhân trái với $E_{jj}$ giữ lại các phần tử ở hàng $j$ và xóa các phần tử khác. Vậy $R/J \cong S_1 \oplus S_2 \oplus S_3$, trong khi $J/J^2$, sinh bởi ảnh của $E_{12}$ và $E_{23}$, là $S_1 \oplus S_2$, và $J^2 = kE_{13}$ là $S_1$ (@fig:jrad-filtration). Vậy $\ell(R) = 3 + 2 + 1 = 6 = \dim_k R$. Nhân tử $S_1$ xuất hiện ba lần, $S_2$ hai lần và $S_3$ một lần.

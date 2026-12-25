@@ -8,6 +8,9 @@ Chapter 4 found that a finite extension has exactly $[L : K]$ automorphisms when
 A finite extension $L/K$ is a **Galois extension**, or $L$ is Galois over $K$, when it is normal and separable.
 :::
 
+::: lean def:ftgt-galois-extension
+:::
+
 ## Four equivalent conditions
 
 ::: theorem thm:ftgt-galois-equiv (Characterizations of Galois extensions)
@@ -33,6 +36,9 @@ Each $\sigma \in G$ permutes the $\alpha_i$, so it permutes the factors of $g$ a
 (b) ⇒ (a). Write $L = K(\alpha_1, \dots, \alpha_n)$, and let $f$ be the product of the distinct polynomials among $m_{\alpha_1}, \dots, m_{\alpha_n}$. Each factor is separable, and two distinct monic irreducible polynomials have no common root, so $f$ is separable. Each factor splits over $L$ since $L/K$ is normal. The roots of $f$ include $\alpha_1, \dots, \alpha_n$, so they generate $L$ over $K$. So $L$ is a splitting field of $f$.
 :::
 
+::: lean thm:ftgt-galois-equiv
+:::
+
 ::: figure fig:ftgt-galois-diamond {fig=a5-ftgt-galois-diamond width=0.95}
 The four conditions of @thm:ftgt-galois-equiv and the cycle of implications in its proof. Each arrow uses one earlier result. The bound on automorphisms gives (a) ⇒ (c), and Artin's theorem gives (c) ⇒ (d). A product over an orbit gives (d) ⇒ (b), and the product of minimal polynomials gives (b) ⇒ (a).
 :::
@@ -49,6 +55,9 @@ where $\beta$ runs over the distinct elements $\sigma(\alpha)$, $\sigma \in G$. 
 
 ::: proof
 The first part is the step (d) ⇒ (b) above, since $L^G = K$. The second is the orbit-stabilizer theorem (A3, @thm:act-orbit-stabilizer).
+:::
+
+::: lean prop:ftgt-orbit-minpoly
 :::
 
 The conjugates of $\alpha$ over $K$, the roots of $m_\alpha$, are thus its images under the Galois group. For example, in $\mathbb{Q}(\sqrt 2, \sqrt 3)$ the orbit of $\sqrt 2 + \sqrt 3$ under $V_4$ is $\{\pm\sqrt 2 \pm \sqrt 3\}$, four elements, and the product of the four factors is $x^4 - 10x^2 + 1$.
@@ -72,6 +81,9 @@ Let $L/K$ be Galois and $E$ an intermediate field. Then $L/E$ is Galois, and $\o
 
 ::: proof
 By (a), $L$ is the splitting field over $K$ of a separable $f \in K[x]$. Then $L$ is also generated over $E$ by the roots of $f$, so it is the splitting field of $f$ over $E$. So $L/E$ is Galois by (a), and $\lvert\operatorname{Gal}(L/E)\rvert = [L : E]$ by (c). An automorphism that fixes $E$ fixes $K$, so $\operatorname{Gal}(L/E) \subseteq \operatorname{Gal}(L/K)$.
+:::
+
+::: lean prop:ftgt-galois-over-intermediate
 :::
 
 The field $E$ itself need not be Galois over $K$: $\mathbb{Q}(\sqrt[3]{2})$ lies in the Galois extension $\mathbb{Q}(\sqrt[3]{2}, \omega)$ of $\mathbb{Q}$. Which intermediate fields are Galois over $K$ is part 3 of the fundamental theorem.

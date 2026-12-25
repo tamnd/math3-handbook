@@ -25,9 +25,9 @@ assert abs(trap - AREA) < 1e-10 and abs(AREA - 3.628) < 5e-4
 g = [1 / (2 + math.cos(2 * math.pi * k / N)) for k in range(N + 1)]
 assert abs(min(g) - 1 / 3) < 1e-9 and abs(max(g) - 1) < 1e-12
 
-ALT = ("Two panels. Left: the unit circle in the complex plane, a filled point at -0.268 inside it and a hollow point "
-       "at -3.732 outside it. Right: the graph of 1/(2 + cos t) for t from 0 to 2 pi, with the area under it shaded; "
-       "the graph starts at 1/3, rises to 1 at t = pi and falls back to 1/3.")
+ALT = ("Two panels. Left: the unit circle in the complex plane, a filled point at -0.268 inside it and a hollow "
+       "point at -3.732 outside it. Right: the graph of 1/(2 + cos theta) for theta from 0 to 2 pi, with the area "
+       "under it shaded; the graph starts at 1/3, rises to 1 at theta = pi and falls back to 1/3.")
 
 
 def halo_axes(c, *args, **kw):

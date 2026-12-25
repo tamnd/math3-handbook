@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/04-fibre-products/exercises.md
-source_hash: "13cd41d3"
+source_hash: "5d32b3ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ Dùng @alg:fpr-fibre cho $f = x^3 - x - 1$ và mọi số nguyên tố $p < 1000
 
 ::: exercise exr:fpr-lean {level=2 lean=true}
 Phát biểu và chứng minh @lem:fpr-affine trong Lean. Mathlib đã biết rằng tích tensor là một hình vuông đối tích thớ của các vành giao hoán.
+:::
+
+::: lean exr:fpr-lean
 :::
 
 ## Cùng trao đổi

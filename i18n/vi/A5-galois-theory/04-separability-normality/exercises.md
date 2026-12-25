@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/04-separability-normality/exercises.md
-source_hash: "a2428c79"
+source_hash: "8d526b3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ open Polynomial in
 example : (X ^ 3 - C (2 : ℚ)).Separable := by
   sorry
 ```
+:::
+
+::: lean exr:sepn-lean-separable
 :::
 
 ::: exercise exr:sepn-higher-multiplicity {level=3}

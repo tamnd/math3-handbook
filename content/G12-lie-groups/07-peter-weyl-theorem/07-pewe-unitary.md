@@ -8,6 +8,9 @@ $L^2(G)$ is a sum of representations of finite dimension. The same is true for e
 A [unitary representation]{.idx} of $G$ on a Hilbert space $H$ is a homomorphism from $G$ to the group of the unitary operators of $H$ such that $g \mapsto gv$ is continuous for each $v \in H$.
 :::
 
+::: lean def:pewe-unitary
+:::
+
 Continuity in the operator norm would be too much to ask. In the regular representation of the circle let $a = e^{i\pi/m}$. Then $R_a$ takes $e^{imt}$ to its negative, so $\lVert R_a - I \rVert = 2$, although $a \to 1$ as $m \to \infty$.
 
 $H$ is the orthogonal sum of closed subspaces $H_1, H_2, \dots$ if these are pairwise orthogonal and the finite sums of their elements are dense in $H$. Then each $v \in H$ is a convergent sum $\sum_j v_j$, where $v_j$ is the orthogonal projection of $v$ onto $H_j$.

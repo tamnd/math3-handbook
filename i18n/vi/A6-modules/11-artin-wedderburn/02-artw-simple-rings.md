@@ -1,7 +1,7 @@
 ---
 title: Vành đơn
 source: content/A6-modules/11-artin-wedderburn/02-artw-simple-rings.md
-source_hash: "eea60ebd"
+source_hash: "a0d360fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Với một iđêan hai phía $I$ của $R$, tập $M_n(I)$ đóng với phép c
 Cho $J$ là một iđêan hai phía của $M_n(R)$, và cho $I = \{ a \in R : a E_{11} \in J \}$. Khi đó $I$ là một iđêan hai phía, vì $(rE_{11})(aE_{11})(sE_{11}) = ras E_{11}$. Với $A \in J$,
 $$ E_{1k} \, A \, E_{l1} = a_{kl} E_{11} \in J , $$
 nên mỗi phần tử của $A$ nằm trong $I$, và $J \subseteq M_n(I)$. Ngược lại, với $A \in M_n(I)$, mỗi số hạng của $A = \sum_{k,l} E_{k1}(a_{kl} E_{11}) E_{1l}$ nằm trong $J$, nên $M_n(I) \subseteq J$.
+:::
+
+::: lean prop:artw-matrix-ideals
 :::
 
 Vậy các iđêan hai phía của $M_2(\mathbb{Z})$ là các $M_2(n\mathbb{Z})$ với $n \geq 0$, và chúng được sắp thứ tự giống như các iđêan của $\mathbb{Z}$ (@fig:artw-two-sided). Các iđêan trái thì nhiều hơn nhiều. Các ma trận có các hàng nằm trong $\mathbb{Z} \cdot (1, 2)$ tạo thành một iđêan trái, theo lập luận của @prop:artw-left-ideals, và iđêan này không có dạng $M_2(I)$.
@@ -63,6 +66,9 @@ Cho $R$ là một vành đơn có một iđêan trái tối tiểu $L$. Khi đó
 
 ::: proof
 Với $r \in R$, ánh xạ $L \to R$, $x \mapsto xr$, là một ánh xạ môđun trái có ảnh $Lr$. Hạt nhân của nó là $0$ hoặc $L$, vì $L$ đơn. Vậy $Lr$ bằng $0$ hoặc đẳng cấu với $L$. Tổng $\sum_{r \in R} Lr$ là một iđêan trái, và nó đóng với phép nhân phải, vì $(Lr)s = L(rs)$. Vậy nó là một iđêan hai phía. Nó chứa $L = L \cdot 1 \neq 0$, nên nó bằng $R$. Do đó ${}_R R$ là một tổng các môđun con đơn, mỗi môđun đẳng cấu với $L$, và $R$ nửa đơn. Theo @thm:ssm-equivalent và @cor:ssm-ring-finite, $R$ là một tổng trực tiếp hữu hạn của một số $Lr$, nên $R \cong L^n$. Khẳng định cuối là @cor:ssm-ring-finite.
+:::
+
+::: lean lem:artw-minimal-semisimple
 :::
 
 ::: check chk:artw-simple-rings

@@ -1,7 +1,7 @@
 ---
 title: "Bó Zariski"
 source: content/G13-schemes/12-functor-of-points/03-fop-zariski.md
-source_hash: "8306f248"
+source_hash: "3ade29c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $F$ là một hàm tử phản biến từ các $S$-lược đồ đến cá
 Hàm tử $F$ là một **bó Zariski** nếu điều sau đúng với mỗi $S$-lược đồ $T$ và mỗi phủ mở $T = \bigcup_i T_i$. Với mọi họ $\xi_i \in F(T_i)$ thỏa mãn $\xi_i|_{T_i \cap T_j} = \xi_j|_{T_i \cap T_j}$ với mọi $i, j$, tồn tại đúng một $\xi \in F(T)$ sao cho $\xi|_{T_i} = \xi_i$ với mọi $i$.
 
 Một hàm tử hiệp biến $G$ trên các $k$-đại số là một *bó Zariski* nếu điều sau đúng với mọi $a_1, \dots, a_r$ sinh ra iđêan đơn vị của một $k$-đại số $A$. Ánh xạ $G(A) \to \prod_i G(A_{a_i})$ là đơn ánh. Ảnh của nó là tập các họ có $\xi_i = \xi_j$ trong $G(A_{a_ia_j})$ với mọi $i, j$.
+:::
+
+::: lean def:fop-sheaf
 :::
 
 Vậy $F$ là một bó trên mỗi lược đồ $T$, và các bó này tương thích với nhau. Với lược đồ rỗng và phủ rỗng, điều kiện nói rằng $F(\varnothing)$ có một phần tử. Với vành không ta lấy $r = 0$.

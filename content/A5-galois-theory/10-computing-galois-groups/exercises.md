@@ -47,6 +47,9 @@ example : (⟨1, 0, -3, 1⟩ : Cubic ℚ).discr = 81 := by
 ```
 :::
 
+::: lean exr:cgal-lean-cubic-disc
+:::
+
 ::: exercise exr:cgal-biquadratic {level=3}
 Let $f = x^4 + bx^2 + d \in \mathbb{Q}[x]$ be irreducible. Show that $R = (x - b)(x^2 - 4d)$ and $\Delta(f) = 16d(b^2 - 4d)^2$. Deduce that the group of $f$ is $V_4$ when $d$ is a square, $C_4$ when $d(b^2 - 4d)$ is a square, and $D_4$ otherwise.
 :::

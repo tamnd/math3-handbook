@@ -1,7 +1,7 @@
 ---
 title: Tự đẳng cấu của một mở rộng
 source: content/A5-galois-theory/02-splitting-fields/06-splf-automorphisms.md
-source_hash: "5b739ec3"
+source_hash: "6909f572"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Phép liên hợp phức $a + bi \mapsto a - bi$ là một song ánh $\mathbb{C}
 
 ::: definition def:splf-automorphism (Tự đẳng cấu của một mở rộng)
 Cho $L/K$ là một mở rộng. Một **tự đẳng cấu của mở rộng** $L/K$, hay một **K-tự đẳng cấu** của $L$, là một đẳng cấu trường $\sigma \colon L \to L$ với $\sigma(c) = c$ với mọi $c \in K$. Các K-tự đẳng cấu của $L$ tạo thành một nhóm với phép hợp thành, ký hiệu là $\operatorname{Aut}(L/K)$.
+:::
+
+::: lean def:splf-automorphism
 :::
 
 Ánh xạ đồng nhất là một K-tự đẳng cấu, hợp thành của hai K-tự đẳng cấu giữ cố định $K$, và nghịch đảo của một K-tự đẳng cấu cũng vậy. Vậy $\operatorname{Aut}(L/K)$ là một nhóm con của nhóm mọi [[automorphism|tự đẳng cấu]] của $L$. Một K-tự đẳng cấu cũng là một ánh xạ tuyến tính của $L$ như một không gian vectơ trên $K$, vì $\sigma(c\beta) = \sigma(c)\sigma(\beta) = c\,\sigma(\beta)$.
@@ -28,6 +31,9 @@ Cho $\sigma \in \operatorname{Aut}(L/K)$ và $f \in K[x]$.
 3. Phép thu hẹp tôn trọng phép hợp thành, nên nó là một đồng cấu. Nó là đơn ánh theo phần 2.
 :::
 
+::: lean prop:splf-roots-permuted
+:::
+
 Vậy với một trường phân rã của một đa thức bậc $n$, $\operatorname{Aut}(L/K)$ đẳng cấu với một nhóm con của $S_n$ (A3, @def:grp-symmetric-group). Theo định lý Lagrange (A3, @thm:cos-lagrange), cấp của nó chia hết $n!$. Định lý tiếp theo cho một cận chặt hơn.
 
 ::: theorem thm:splf-aut-bound (Cấp của nhóm tự đẳng cấu)
@@ -36,6 +42,9 @@ Cho $L$ là một trường phân rã của $f \in K[x]$ trên $K$. Khi đó $\l
 
 ::: proof
 Áp dụng @thm:splf-uniqueness với $K' = K$, $L' = L$ và $\sigma$ là ánh xạ đồng nhất. Các đẳng cấu $L \to L$ mở rộng ánh xạ đồng nhất của $K$ chính là các phần tử của $\operatorname{Aut}(L/K)$.
+:::
+
+::: lean thm:splf-aut-bound
 :::
 
 ## Ba nhóm

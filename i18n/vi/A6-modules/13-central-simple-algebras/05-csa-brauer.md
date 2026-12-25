@@ -1,7 +1,7 @@
 ---
 title: Nhóm Brauer
 source: content/A6-modules/13-central-simple-algebras/05-csa-brauer.md
-source_hash: "b49cd893"
+source_hash: "8306aed4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Với một đại số $A$, vành ma trận $M_m(A)$ đẳng cấu với $A \ot
 
 ::: definition def:csa-brauer-equivalence (Tương đương Brauer)
 Hai đại số đơn tâm $A$ và $B$ trên $k$ là **tương đương Brauer với nhau** khi $M_m(A) \cong M_n(B)$ với các $m, n \geq 1$ nào đó. Ta viết $[A]$ cho lớp của $A$.
+:::
+
+::: lean def:csa-brauer-equivalence
 :::
 
 Cho $A \cong M_r(D)$ và $B \cong M_s(D')$ với các đại số chia $D$ và $D'$. Nếu $M_m(A) \cong M_n(B)$ thì $M_{mr}(D) \cong M_{ns}(D')$, và $D \cong D'$ theo tính duy nhất trong @thm:artw-wedderburn. Ngược lại, nếu $D \cong D'$ thì $M_s(A) \cong M_{rs}(D) \cong M_r(B)$. Vậy $A$ và $B$ tương đương Brauer với nhau đúng khi chúng có các đại số chia đẳng cấu. Điều này cho thấy tương đương Brauer là một quan hệ tương đương, và mỗi lớp chứa đúng một đại số chia, sai khác một đẳng cấu. Chẳng hạn, $[M_n(k)] = [k]$ và $[M_n(\mathbb{H})] = [\mathbb{H}]$.

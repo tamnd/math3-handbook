@@ -7,6 +7,9 @@ For $n \geq 0$ the $n$-th **Witt polynomial** for the prime $p$ is
 $$ w_n(X_0, \dots, X_n) = \sum_{i = 0}^{n} p^iX_i^{p^{n - i}} . $$ {#eq:lwit-witt-polynomial}
 :::
 
+::: lean def:lwit-witt-polynomial
+:::
+
 The first ones are $w_0 = X_0$, $w_1 = X_0^p + pX_1$ and $w_2 = X_0^{p^2} + pX_1^p + p^2X_2$. For $n \geq 1$ we have
 $$ w_n(X_0, \dots, X_n) = w_{n - 1}(X_0^p, \dots, X_{n - 1}^p) + p^nX_n . $$ {#eq:lwit-recursion}
 
@@ -20,6 +23,9 @@ Let $R$ be a ring and $J$ an ideal of $R$ with $p \in J$. Let $m \geq 1$, and le
 It is enough to treat $n = 1$. Write $x = y + z$ with $z \in J^m$. Then
 $$ x^p - y^p = \sum_{i = 1}^{p - 1} \binom pi y^{p - i}z^i + z^p . $$
 In the sum the binomial coefficients are divisible by $p \in J$, and $z^i \in J^m$. So these terms lie in $J^{m + 1}$. The last term lies in $J^{pm}$, and $pm \geq m + 1$.
+:::
+
+::: lean lem:lwit-congruence
 :::
 
 Which sequences $u_0, u_1, \ldots$ are values of the polynomials $w_0, w_1, \ldots$ at one sequence $x_0, x_1, \ldots$? If we may divide by $p$, each sequence is. The next lemma answers the question in a ring where we may not divide. It is due to Dwork.
@@ -48,6 +54,9 @@ By @eq:lwit-dwork-step the right side is congruent to $u_n - \varphi(u_{n - 1})$
 Let $\Phi \in \mathbb{Z}[X, Y]$. There is exactly one sequence of polynomials $\Phi_n \in \mathbb{Z}[X_0, \dots, X_n, Y_0, \dots, Y_n]$, $n = 0, 1, 2, \ldots$, with
 $$ w_n(\Phi_0, \dots, \Phi_n) = \Phi\big(w_n(X_0, \dots, X_n), \, w_n(Y_0, \dots, Y_n)\big) \qquad \text{for all } n \geq 0 . $$ {#eq:lwit-integral}
 The same holds for $\Phi$ in one unknown or in more than two unknowns.
+:::
+
+::: lean thm:lwit-integral
 :::
 
 With rational coefficients the theorem is trivial: we solve @eq:lwit-integral for $\Phi_n$, one after the other, and divide by $p^n$. The content is that the divisions leave no remainder.

@@ -1,7 +1,7 @@
 ---
 title: "Một nhóm con chuẩn tắc"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/04-grss-normal-subgroup.md
-source_hash: "0fcc8c28"
+source_hash: "43354d74"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Chẳng hạn, cho $N$ tác động lên $A$ như ánh xạ đồng nhất. Khi 
 
 Cho $f$ là một đối xích của $Q$ với giá trị trong $A^N$. Ta hợp thành nó với $G \to Q$ và được một đối xích của $G$ với giá trị trong $A$. Điều này định nghĩa *ánh xạ nâng từ nhóm thương* (inflation) $\operatorname{inf}\colon H^n(Q, A^N) \to H^n(G, A)$, gọi tắt là ánh xạ nâng.
 
-::: corollary cor:grss-inflation-restriction (Dãy nâng và hạn chế)
+::: corollary cor:grss-inflation-restriction (Dãy nâng và hạn chế) {lean="none: Mathlib chỉ có ba số hạng đầu, ở bậc một"}
 Cho $n \geq 1$, và cho $H^q(N, A) = 0$ với $0 < q < n$. Khi đó
 $$ 0 \to H^n(Q, A^N) \xrightarrow{\ \operatorname{inf}\ } H^n(G, A) \xrightarrow{\ \operatorname{res}\ } H^n(N, A)^Q \xrightarrow{\ d_{n+1}\ } H^{n+1}(Q, A^N) \xrightarrow{\ \operatorname{inf}\ } H^{n+1}(G, A) $$ {#eq:grss-inflation-restriction}
 là khớp. Đặc biệt, điều này đúng với $n = 1$ mà không cần điều kiện nào về $A$.

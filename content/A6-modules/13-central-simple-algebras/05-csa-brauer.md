@@ -12,6 +12,9 @@ For an algebra $A$, the matrix ring $M_m(A)$ is isomorphic to $A \otimes M_m(k)$
 Two central simple algebras $A$ and $B$ over $k$ are **Brauer equivalent** when $M_m(A) \cong M_n(B)$ for some $m, n \geq 1$. We write $[A]$ for the class of $A$.
 :::
 
+::: lean def:csa-brauer-equivalence
+:::
+
 Let $A \cong M_r(D)$ and $B \cong M_s(D')$ with division algebras $D$ and $D'$. If $M_m(A) \cong M_n(B)$, then $M_{mr}(D) \cong M_{ns}(D')$, and $D \cong D'$ by the uniqueness in @thm:artw-wedderburn. Conversely, if $D \cong D'$, then $M_s(A) \cong M_{rs}(D) \cong M_r(B)$. So $A$ and $B$ are Brauer equivalent exactly when they have isomorphic division algebras. This shows that Brauer equivalence is an equivalence relation, and that each class contains exactly one division algebra up to isomorphism. For example, $[M_n(k)] = [k]$ and $[M_n(\mathbb{H})] = [\mathbb{H}]$.
 
 ::: theorem thm:csa-brauer-group (The Brauer group) {lean="none: Mathlib has the Brauer group only as a set of classes with no group law"}

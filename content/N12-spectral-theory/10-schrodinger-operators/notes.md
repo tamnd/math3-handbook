@@ -8,7 +8,7 @@ Balmer fitted the four visible lines of hydrogen with one formula in 1885 [@balm
 
 ## Where it goes
 
-Chapter 11 treats trace ideals, with $e^{-t\bar H}$ of @prop:schr-mehler-trace as an example, and the Weyl law, of which @eq:schr-oscillator-multiplicity is an explicit case. Chapter 12 treats scattering, which studies the part of the spectrum in $[0, \infty)$ that this chapter leaves aside. N9 Chapter 7 has the spherical harmonics of $S^2$ with the Legendre polynomials, the addition theorem and Laplace's series. C14 proves the stability of matter, with the inequality of Lieb and Thirring stated in @sec:schr-stability.
+Chapter 11 treats trace ideals, with $e^{-t\bar H}$ of @prop:schr-mehler-trace as an example, and the Weyl law, of which @eq:schr-oscillator-multiplicity is an explicit case. Chapter 12 treats scattering, which studies the part of the spectrum in $[0, \infty)$ that this chapter leaves aside. N9 Chapter 7 has the spherical harmonics of $S^2$ with the Legendre polynomials, the addition theorem and Laplace's series. The planned volume C39 Quantum Many-Body Systems takes up the stability of matter, with the inequality of Lieb and Thirring stated in @sec:schr-stability.
 
 ## Other books
 

@@ -1,7 +1,7 @@
 ---
 title: "Định lý liên hợp"
 source: content/G12-lie-groups/08-maximal-tori/04-mtor-conjugacy.md
-source_hash: "d2e21d99"
+source_hash: "1b0d809e"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Theo phần 2 của định lý, mọi xuyến tối đại của $G$ có cùng 
 
 ::: definition def:mtor-rank (Hạng)
 Cho $G$ là một nhóm Lie compact liên thông. **Hạng của nhóm Lie compact** $G$ là số chiều của các xuyến tối đại của nó.
+:::
+
+::: lean def:mtor-rank
 :::
 
 Theo @ex:mtor-classical-tori, các nhóm $U(n)$, $SO(2n)$, $SO(2n + 1)$ và $Sp(n)$ có hạng $n$, và $SU(n)$ có hạng $n - 1$. Tích $T_1 \times T_2$ của các xuyến tối đại là một xuyến tối đại của $G_1 \times G_2$, nên các hạng cộng lại với nhau.

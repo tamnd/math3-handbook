@@ -1,7 +1,7 @@
 ---
 title: "Từ môđun đến bó"
 source: content/G13-schemes/08-quasi-coherent-sheaves/03-qcoh-tilde.md
-source_hash: "9616243c"
+source_hash: "99359347"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $M$ là một môđun trên một vành $A$, và $X = \operatorname{Spec} A$
 *Một bó trên cơ sở.* Các tập $D(f)$ là một cơ sở của $X$ đóng đối với giao hữu hạn. Nếu $D(g) \subseteq D(f)$ thì $f$ là phần tử khả nghịch trong $A_g$ (@lem:aff-basic-inclusion), nên có một ánh xạ chính tắc duy nhất $M_f \to M_g$ của các $A$-môđun. Với $D(f) = D(g)$ nó là một đẳng cấu, và ta có thể đặt $\widetilde{M}(D(f)) = M_f$. (Với @eq:aff-values, giá trị được định nghĩa mà không cần chọn $f$.) Cho $D(f)$ là hợp của $D(f_1), \dots, D(f_n)$. Ảnh của các $f_i$ sinh ra iđêan đơn vị của $A_f$. Vậy @thm:aff-exact cho vành $A_f$ và môđun $M_f$ chính là điều kiện bó cho phủ này. Mỗi $D(f)$ là tựa compact. Theo @prop:lrs-finite-covers, các phủ hữu hạn là đủ, nên ta có một bó trên cơ sở.
 
 *Mở rộng.* Theo @thm:lrs-basis, nó mở rộng thành một bó trên $X$, duy nhất sai khác một đẳng cấu duy nhất, với thớ $\varinjlim_{f \notin \mathfrak{p}} M_f = M_{\mathfrak{p}}$. Với một tập mở $U$, một lát cắt trên $U$ là một họ các phần tử $m_f \in M_f$ cho các $D(f) \subseteq U$, tương thích với phép thu hẹp. Một hàm $a \in \mathcal{O}_X(U)$ nhân họ này với $a|_{D(f)} \in A_f$. Điều đó làm cho $\widetilde{M}$ thành một $\mathcal{O}_X$-môđun. Đẳng cấu của phần 2 là tuyến tính, vì nó tuyến tính trên các tập $D(f)$. Với $f = 1$ ta được $\Gamma(X, \widetilde{M}) = M$.
+:::
+
+::: lean thm:qcoh-tilde
 :::
 
 Ta gọi $\widetilde{M}$ là **bó liên kết với một môđun** $M$. Với $M = A$ nó là $\mathcal{O}_X$.
@@ -56,6 +59,9 @@ là song ánh. Nói riêng, $\operatorname{Hom}_{\mathcal{O}_X}(\widetilde{M}, \
 
 ::: proof
 Cho $u : M \to \Gamma(X, \mathcal{F})$ là tuyến tính. Trên $\mathcal{F}(D(f))$ hàm $f$ tác động như một song ánh. Vậy $u$ cho đúng một ánh xạ $A_f$-tuyến tính $M_f \to \mathcal{F}(D(f))$ với $m/f^n \mapsto f^{-n}\, u(m)|_{D(f)}$. Các ánh xạ này giao hoán với phép thu hẹp. Theo phần 3 của @thm:lrs-basis, chúng đến từ đúng một cấu xạ $\widetilde{M} \to \mathcal{F}$, và cấu xạ này là tuyến tính vì nó tuyến tính trên các tập $D(f)$.
+:::
+
+::: lean prop:qcoh-tilde-functor
 :::
 
 ::: proposition prop:qcoh-tilde-rules (Các quy tắc cho bó của một môđun) {lean="none: chứng minh dài và được để lại cho một lượt sau"}

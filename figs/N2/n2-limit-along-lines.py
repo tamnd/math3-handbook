@@ -26,9 +26,10 @@ for m in MS:
     assert abs(g(m)(1e-6)) < 1e-5
 for t in (-1.5, -0.1, 0.01, 0.7, 2.0):
     assert abs(f(t ** 2, t) - 0.5) < 1e-12
-ALT = ("Axes t and value, for t from -2 to 2. Three curves pass through the origin, one for each line y = m x with "
-       "m = 1/2, 1 and 2; each is odd, rises to at most 1/2 and falls back, and each is 0 at t = 0. A horizontal "
-       "dashed line at height 1/2, with a hollow dot at t = 0, gives the values along the parabola x = y^2.")
+ALT = ("Axes t and value, for t from -2 to 2. Three curves pass through the origin, one for each line y = m x with m "
+       "= 1/2, 1 and 2; each is odd and 0 at t = 0. For m = 1 and m = 2 the curve rises to 1/2 and falls back; for m "
+       "= 1/2 it still rises at t = 2. A horizontal dashed line at height 1/2, with a hollow dot at t = 0, gives the "
+       "values along the parabola x = y^2.")
 NAMES = [r"m = \tfrac12", "m = 1", "m = 2"]
 LABEL_T = [1.75, -1.0, -0.25]
 POS = ["below", "below", "below"]

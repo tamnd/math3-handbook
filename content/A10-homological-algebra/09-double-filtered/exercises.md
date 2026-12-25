@@ -75,3 +75,6 @@ Make $100$ random double complexes with commuting squares over $\mathbb{F}_3$. C
 ::: exercise exr:dbcx-lean {level=2 lean=true}
 Prove in Lean the case of two exact rows: let $f\colon A \to B$ be a homomorphism with $fd = df$, where $A$ and $B$ are abelian groups with an endomorphism $d$ and $\ker d = \operatorname{im} d$. Then $D(a, b) = (-da, fa + db)$ has the same property on $A \times B$.
 :::
+
+::: lean exr:dbcx-lean
+:::

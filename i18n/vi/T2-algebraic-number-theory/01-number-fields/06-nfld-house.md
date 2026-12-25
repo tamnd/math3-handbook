@@ -1,7 +1,7 @@
 ---
 title: "Số nguyên có độ lớn bị chặn"
 source: content/T2-algebraic-number-theory/01-number-fields/06-nfld-house.md
-source_hash: "1483f56a"
+source_hash: "bec80752"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Các phần 1 và 2 đúng với mỗi $\lvert \sigma_i(\cdot) \rvert$, và ta l
 
 ## Hữu hạn số nguyên
 
-::: theorem thm:nfld-bounded (Số nguyên có các liên hợp bị chặn)
+::: theorem thm:nfld-bounded (Số nguyên có các liên hợp bị chặn) {lean="none: thư viện này chỉ có phát biểu cho các số nguyên của một trường số, không có cho mọi số nguyên đại số có bậc bị chặn"}
 Cho $n \geq 1$ là một số nguyên và $B \geq 0$ là một số thực. Chỉ có hữu hạn số nguyên đại số có bậc không quá $n$ mà mọi liên hợp đều có giá trị tuyệt đối không quá $B$.
 :::
 
@@ -47,9 +47,6 @@ $$ m_\alpha(x) = \prod_{i=1}^{d} (x - \alpha_i) = x^d + a_1x^{d-1} + \dots + a_d
 trong đó $(-1)^ka_k$ là tổng của mọi tích của $k$ số $\alpha_i$ với các chỉ số khác nhau. Có $\binom{d}{k}$ tích như vậy, và mỗi tích có giá trị tuyệt đối không quá $B^k$, nên
 $$ \lvert a_k \rvert \leq \binom{d}{k}B^k \qquad (1 \leq k \leq d) . $$ {#eq:nfld-coefficient-bound}
 Các $a_k$ là các số nguyên hữu tỉ theo @prop:nfld-minimal-polynomial. Vậy có hữu hạn cách chọn cho mỗi $a_k$, và hữu hạn đa thức $m_\alpha$ có bậc không quá $n$. Mỗi đa thức có không quá $n$ nghiệm.
-:::
-
-::: lean thm:nfld-bounded
 :::
 
 Mọi giả thiết đều cần thiết. Các số $\sqrt[k]{2}$ đều có nhà không quá $2$, nhưng bậc của chúng tăng. Và cận phải đúng cho mọi liên hợp: các lũy thừa của $\sqrt 2 - 1$ là vô hạn số nguyên bậc $2$ trong khoảng $(0, 1)$. Số $\alpha$ cũng phải là một số nguyên, vì có vô hạn số hữu tỉ giữa $0$ và $1$.

@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-cnch-opening.py in Vietnamese.
+'two different rows': 'hai hàng khác nhau'
+alt:
+  f9-cnch-opening: "Một bảng gồm các ô trống. Các hàng có các nhãn 0, 1, 2, omega, omega + 1 và omega_1, với các dấu chấm dọc ở giữa, và các cột có các nhãn từ 0 đến 8 rồi đến các dấu chấm. Chín ô chứa số 0 hoặc số 1. Hai ô ở cột 3 được tô bóng: ô ở hàng 1 chứa số 0, và ô ở hàng omega chứa số 1."

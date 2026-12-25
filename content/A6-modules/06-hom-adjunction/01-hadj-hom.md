@@ -24,6 +24,9 @@ $$ N[I] = \{ n \in N : an = 0 \text{ for all } a \in I \} . $$
 2. Here $R$ is commutative, so $N[I]$ is a submodule and the map of part 1 is $R$-linear. Let $N = R/(b)$ and $I = (a)$. Write $a = da'$ and $b = db'$ with $a'$ and $b'$ coprime. For $x \in R$, $b \mid ax$ exactly when $b' \mid a'x$, that is, when $b' \mid x$. So $N[(a)]$ is the set of classes $cb' + (b)$. The map $c \mapsto cb' + (b)$ from $R$ onto $N[(a)]$ has kernel $\{c : db' \mid cb'\} = (d)$. By part 1 the homomorphism that sends $1 + (a)$ to $cb' + (b)$ is $x + (a) \mapsto cb'x + (b)$.
 :::
 
+::: lean prop:hadj-cyclic-hom
+:::
+
 For $R = \mathbb{Z}$, part 2 is @prop:modh-hom-cyclic. For $\mathbb{Z}/4 \to \mathbb{Z}/6$ we get $d = 2$ and $b/d = 3$, so the two homomorphisms are $x \mapsto 0$ and $x \mapsto 3x$. @fig:hadj-cyclic draws the second one. For $R = k[x]$, part 2 is the tool of @sec:hadj-commuting.
 
 ::: figure fig:hadj-cyclic {fig=a6-hadj-cyclic width=0.85}
@@ -55,6 +58,9 @@ Let $(M_i)_{i \in I}$ and $(N_j)_{j \in J}$ be families of left $R$-modules, and
 2. A map $f$ into the product is fixed by its coordinates $\pi_j f$. Conversely, for maps $f_j: M \to N_j$, the map $m \mapsto (f_j(m))_j$ is $R$-linear with coordinates $f_j$.
 
 3. For finite $J$ the direct sum and the product are the same module. By parts 1 and 2, $f$ is fixed by the maps $f_{ji} = \pi_j f \iota_i$. For $g$ out of $\bigoplus_j N_j$, the rule $\sum_j \iota_j \pi_j = 1$ gives $\pi_k g f \iota_i = \sum_j (\pi_k g \iota_j)(\pi_j f \iota_i)$.
+:::
+
+::: lean prop:hadj-sums-products
 :::
 
 Part 3 needs $J$ finite. For infinite $J$, a map into $\bigoplus_j N_j$ can have infinitely many nonzero coordinates $\pi_j f$, so $\operatorname{Hom}(M, \bigoplus_j N_j)$ can be larger than $\bigoplus_j \operatorname{Hom}(M, N_j)$. Let $M = \bigoplus_{n \geq 1} \mathbb{Z}$ and $J = \{1, 2, \dots\}$. The identity map of $M$ is in $\operatorname{Hom}(M, \bigoplus_j \mathbb{Z})$, but all its coordinates are nonzero, so it is not in $\bigoplus_j \operatorname{Hom}(M, \mathbb{Z})$. In the same way, part 1 gives a product and not a sum: $\operatorname{Hom}_{\mathbb{Z}}\bigl(\bigoplus_{n \geq 1} \mathbb{Z}, \mathbb{Z}\bigr) \cong \prod_{n \geq 1} \mathbb{Z}$, which is not countable.

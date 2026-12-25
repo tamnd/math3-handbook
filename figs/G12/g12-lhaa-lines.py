@@ -31,8 +31,8 @@ MEET = int(HIT.sum())
 assert MEET == 36
 many = np.abs(rng.uniform(-1, 1, 200000)) <= h(rng.uniform(0, math.pi, 200000))
 assert abs(many.mean() - length / (2 * math.pi)) < 0.005
-ALT = ("A circle with an ellipse inside and sixty lines in all directions. The lines that cross the ellipse are blue, the "
-       "other lines are gray.")
+ALT = ("A circle with an ellipse inside and sixty lines in all directions. The lines that cross the ellipse are "
+       "green, the other lines are gray.")
 
 
 @figure("g12-lhaa-lines", size=(0.6 * FULL, 3.0), alt=ALT)

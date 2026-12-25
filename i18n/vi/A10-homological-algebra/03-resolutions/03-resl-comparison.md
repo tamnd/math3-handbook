@@ -1,7 +1,7 @@
 ---
 title: "Định lý so sánh"
 source: content/A10-homological-algebra/03-resolutions/03-resl-comparison.md
-source_hash: "3099a245"
+source_hash: "299aee72"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,17 @@ Cho $A \xrightarrow{f} B \xrightarrow{g} C$ là khớp tại $B$ trong một ph�
 Cấu xạ $x$ phân tích qua $\ker g$, và $\ker g = \operatorname{im} f$. Cấu xạ $A \to \operatorname{im} f$ là toàn cấu, nên $P \to \operatorname{im} f$ nâng lên được đến $A$.
 :::
 
+::: lean lem:resl-lift
+:::
+
 ::: theorem thm:resl-comparison (Định lý so sánh)
 Cho $f\colon M \to N$ là một cấu xạ trong một phạm trù abel $\mathcal{A}$.
 
 1. Cho $P$ là một phức các vật xạ ảnh với $P^i = 0$ với $i > 0$, và cho $\varepsilon\colon P \to M$ là một cấu xạ giữa các phức. Cho $\eta\colon Q \to N$ là một tựa đẳng cấu từ một phức với $Q^i = 0$ với $i > 0$. Khi đó có một cấu xạ giữa các phức $\varphi\colon P \to Q$ với $\eta\varphi = f\varepsilon$, và hai cấu xạ như vậy bất kỳ đồng luân với nhau.
 2. Cho $I$ là một phức các vật nội xạ với $I^i = 0$ với $i < 0$, và cho $\eta\colon N \to I$ là một cấu xạ giữa các phức. Cho $\varepsilon\colon M \to Q$ là một tựa đẳng cấu đến một phức với $Q^i = 0$ với $i < 0$. Khi đó có một cấu xạ giữa các phức $\varphi\colon Q \to I$ với $\varphi\varepsilon = \eta f$, và hai cấu xạ như vậy bất kỳ đồng luân với nhau.
+:::
+
+::: lean thm:resl-comparison
 :::
 
 Đây là **định lý so sánh các giải thức**. Trong phần 1 các số hạng của $Q$ không cần xạ ảnh, và $P$ không cần khớp. @fig:resl-lift cho thấy một bước của chứng minh.
@@ -45,6 +51,9 @@ Vậy $\theta_n - s_{n-1}d$ nâng lên được thành $s_n\colon P_n \to Q_{n+1
 
 ::: corollary cor:resl-unique (Hai giải thức của một vật)
 Cho $P$ và $P'$ là các giải thức xạ ảnh của $M$. Có một tương đương đồng luân $\varphi\colon P \to P'$ với $\varepsilon'\varphi = \varepsilon$, và nó là duy nhất sai khác đồng luân. Điều tương tự đúng với hai giải thức nội xạ $I$ và $I'$ của $M$, với một tương đương đồng luân $\varphi\colon I \to I'$ sao cho $\varphi\eta = \eta'$.
+:::
+
+::: lean cor:resl-unique
 :::
 
 @exr:resl-unique yêu cầu chứng minh. Cho $\mathcal{A}$ có đủ vật xạ ảnh, và chọn một giải thức xạ ảnh $P_M$ của mỗi vật $M$. Một hợp thành các cấu xạ nâng là một cấu xạ nâng của hợp thành. Vậy các lớp của các cấu xạ nâng $P_M \to P_N$ lập thành một hàm tử cộng tính $\mathcal{A} \to \mathsf{K}(\mathcal{A})$, và một lựa chọn khác của các giải thức cho một hàm tử đẳng cấu. Điều tương tự đúng với các giải thức nội xạ.

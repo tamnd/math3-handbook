@@ -16,8 +16,14 @@ Let $K$ be a field of characteristic 0, let $f \in K[x]$ be irreducible of degre
 Since $\beta = g(\alpha)$, we have $K(\beta) \subseteq K(\alpha)$. Both have degree $n$ over $K$, so they are equal by the tower law. Let $L$ be a splitting field of $f$, and $G = \operatorname{Gal}(L/K)$. The polynomial $\prod_{\sigma \in G} (x - \sigma(\beta))$ has coefficients in $L^G = K$ (@thm:ftgt-fundamental) and has $\beta$ as a root, so the minimal polynomial $h$ of $\beta$ divides it. Hence every root of $h$ is $\sigma(\beta) = g(\sigma(\alpha))$ for some $\sigma \in G$, and it lies in $L$. Thus the splitting field $M$ of $h$ inside $L$ satisfies $M \subseteq L$. Applying $\sigma$ to $K(\beta) = K(\alpha)$ gives $K(\sigma\beta) = K(\sigma\alpha)$, so $M$ contains every root $\sigma(\alpha)$ of $f$. So $M = L$.
 :::
 
+::: lean prop:quin-bring
+:::
+
 ::: definition def:quin-bring-form (Bring's form)
 A quintic is in **Bring's form** when it is $x^5 + x + a$ for a constant $a$.
+:::
+
+::: lean def:quin-bring-form
 :::
 
 Bring in 1786 and Jerrard in 1834 found a substitution $y = g(x)$ with $g$ of degree 4 that turns every quintic into $y^5 + by + c$. Its coefficients come from a quadratic and a cubic equation, so they need only square and cube roots. A scaling $y = \lambda z$ with $\lambda^4 = b$ then gives $z^5 + z + c/\lambda^5$, which is in Bring's form. These steps use radicals, so by @prop:quin-bring and @thm:quin-abel-ruffini the quintic $x^5 + x + a$ with $a$ a variable is not solvable by radicals. What remains is one function of one variable: the root $B(a)$ of $x^5 + x + a$ near $-a$ for small $a$, called the Bring radical. With it and radicals, every quintic is solvable.

@@ -62,6 +62,9 @@ example : Group.IsSolvable ((X ^ 5 - C (2 : ℚ)).Gal) := by
 ```
 :::
 
+::: lean exr:kumm-lean-x5-minus-2
+:::
+
 ::: exercise exr:kumm-xp-minus-a {level=3}
 Let $K$ be a field of characteristic 0, let $p$ be a prime and let $a \in K$. Show that $x^p - a$ is either irreducible over $K$ or has a root in $K$. (Let $\alpha$ be a root in a splitting field. If $g$ is a monic factor of degree $d$ with $0 < d < p$, its constant term is $\pm\eta\alpha^d$ for a $p$-th root of unity $\eta$. Use $ud + vp = 1$.)
 :::

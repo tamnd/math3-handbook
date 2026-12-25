@@ -6,7 +6,7 @@ Many problems are a sum of two convex functions, one for the data and one for th
 
 ## The theorem
 
-::: theorem thm:ldual-fenchel (Fenchel duality)
+::: theorem thm:ldual-fenchel (Fenchel duality) {lean="none: the equality of the two values needs a separation argument that Mathlib does not have in this form"}
 Let $f \colon \mathbb{R}^n \to \mathbb{R}$ and $g \colon \mathbb{R}^m \to \mathbb{R}$ be convex, and let $A$ be an $m \times n$ matrix. Put
 $$ p^* = \inf_x \big( f(x) + g(Ax) \big) , \qquad d^* = \sup_y \big( -f^*(A^{\mathsf T} y) - g^*(-y) \big) . $$ {#eq:ldual-fenchel}
 Then $d^* \le p^*$. If $p^*$ is finite, then $d^* = p^*$ and the supremum is attained.

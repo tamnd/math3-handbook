@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.39pt" height="165.7pt" viewBox="0 0 341.39 165.7">
 <!-- figure g8-boch-bochner from figs/G8/g8-boch-bochner.py, function picture; no label -->
-<metadata id="m3-figure">{"name": "g8-boch-bochner", "source": "figs/G8/g8-boch-bochner.py", "function": "picture", "labels": [], "sha256": "18d95ba8c2d1533eb65de7ca86b031ff41c07d84e73940f968c5d2cf6e9e06a4", "alt": "Eight columns with a dot for the first Betti number. The first six have a bar that ends at the dimension, and the dot is on the top of the bar only for the torus. The dot of the surface of genus 2 is at 4, without a bar."}</metadata>
+<metadata id="m3-figure">{"name": "g8-boch-bochner", "source": "figs/G8/g8-boch-bochner.py", "function": "picture", "labels": [], "sha256": "2b9b1efa5850564be4863afa2710058aeaac23b16e81907d976462684679b60c", "alt": "Eight columns with a dot for the first Betti number. The first six have a bar that ends at the dimension, and the dot is on the top of the bar only for the torus. The last two have no bar: the dot of the surface of genus 2 is at 4, and the dot of N is at 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

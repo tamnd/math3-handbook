@@ -26,6 +26,9 @@ Let $V$ be an irreducible representation of $G$ over $\mathbb{C}$ with the chara
 3. $V$ has **quaternionic type** if $\chi$ is real valued and $V$ does not have real type.
 :::
 
+::: lean def:fsi-type
+:::
+
 Each irreducible representation has exactly one type. We also say that $\chi$ has the type of $V$. The trivial character has real type, and so does every character with values $\pm 1$. The character $\psi$ of $D_4$ has real type, and the character $\psi$ of $Q_8$ has quaternionic type, by the argument above. The name comes from @thm:fsi-real-realizable: a representation of quaternionic type is a module over the quaternions $\mathbb{H}$.
 
 The cyclic group $C_3 = \langle g \rangle$ has the characters $1$, $\chi_1$ and $\chi_2$ with $\chi_1(g) = \omega$ and $\chi_2(g) = \omega^2$, where $\omega = e^{2\pi i/3}$. The last two have complex type. Their sum is the character of the rotation of the plane by $2\pi/3$:

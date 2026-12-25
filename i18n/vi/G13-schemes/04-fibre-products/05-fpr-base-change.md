@@ -1,7 +1,7 @@
 ---
 title: "Đổi cơ sở"
 source: content/G13-schemes/04-fibre-products/05-fpr-base-change.md
-source_hash: "7a0d5c9f"
+source_hash: "9678c616"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong tích $X \times_S Y$ hai nhân tử có vai trò ngang nhau. Thường th�
 
 ::: definition def:fpr-base-change (Phép đổi cơ sở)
 Cho $X$ là một $S$-lược đồ và $S' \to S$ là một cấu xạ. **Phép đổi cơ sở của một lược đồ** $X$ sang $S'$ là $S'$-lược đồ $X_{S'} = X \times_S S'$, với phép chiếu thứ hai làm cấu xạ cấu trúc. Với $S' = \operatorname{Spec} A$ ta viết $X_A$. Một $S$-cấu xạ $u : X \to Y$ cho $S'$-cấu xạ $u_{S'} = u \times \mathrm{id}_{S'} : X_{S'} \to Y_{S'}$.
+:::
+
+::: lean def:fpr-base-change
 :::
 
 Cho $T$ là một $S'$-lược đồ. Một $S'$-cấu xạ $T \to X_{S'}$ là một cặp gồm một $S$-cấu xạ $T \to X$ và cấu xạ cấu trúc $T \to S'$. Vậy

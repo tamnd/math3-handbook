@@ -10,6 +10,9 @@ The area form $\omega_p(v, w) = \det(p, v, w)$ of $S^2$ (@eq:dfm-area-form) is p
 A **volume form** on a manifold $M$ of dimension $n \ge 1$ is an $n$-form $\mu \in \Omega^n(M)$ with $\mu_p \ne 0$ at each point $p$. It is positive for an orientation of $M$ if $\mu_p(v_1, \dots, v_n) > 0$ for each positive basis of each $T_pM$.
 :::
 
+::: lean def:stk-volume-form
+:::
+
 In a chart, $\mu = f \, dx^1 \wedge \dots \wedge dx^n$ with $f = \mu(\partial_1, \dots, \partial_n)$ and $f \ne 0$. On $S^2$ the area form is $\sin\varphi \, d\varphi \wedge d\theta$ in spherical coordinates (@eq:dfm-area-spherical), with $\sin\varphi > 0$, and $-4(1 + u^2 + v^2)^{-2} \, du \wedge dv$ in the chart $\varphi_N$ (@eq:dfm-area-stereo). So the spherical chart $(\varphi, \theta)$ is positive for the outward orientation, and $\varphi_N$ is negative.
 
 ::: theorem thm:stk-volume-form-orientable (Volume forms and orientations) {lean="none: this library has orientations and volume forms, but not this result"}
@@ -32,6 +35,9 @@ The torus $T^2$ has the volume form $d\theta \wedge d\varphi$ of its angle chart
 Let $M$ and $N$ be oriented manifolds of the same dimension, and let $F \colon M \to N$ be a local diffeomorphism. Then $F$ is **orientation preserving** if each $dF_p$ maps positive bases of $T_pM$ to positive bases of $T_{F(p)}N$, and orientation reversing if it maps them to negative bases.
 :::
 
+::: lean def:stk-orientation-preserving
+:::
+
 If $\mu$ is a positive volume form on $N$, then by the definition of the pullback, $F$ preserves the orientation exactly when $F^*\mu$ is positive on $M$. For a map of open sets of $\mathbb{R}^n$ this is the sign of the Jacobian determinant, by @prop:dfm-top-pullback. A chart is positive exactly when it preserves the orientation as a map to $\mathbb{R}^n$. The antipodal map of $S^n$ preserves the outward orientation if $n$ is odd and reverses it if $n$ is even, as in @sec:stk-orientation.
 
 ## The orientation double cover
@@ -40,6 +46,9 @@ A manifold that cannot be oriented has a cover with two sheets that can. A point
 
 ::: definition def:stk-orientation-cover (Orientation double cover)
 Let $M$ be a manifold of dimension $n \ge 1$. Its **orientation double cover** is the set $\widetilde{M}$ of the pairs $(p, o)$, where $p \in M$ and $o$ is an orientation of $T_pM$, with the map $\pi(p, o) = p$. For each chart $(U, x)$ of $M$, the two sets $U^\pm = \{(p, \pm o_x(p)) : p \in U\}$, where $o_x(p)$ is the class of the coordinate basis, are the domains of the charts $x \circ \pi$ of $\widetilde{M}$.
+:::
+
+::: lean def:stk-orientation-cover
 :::
 
 ::: proposition prop:stk-double-cover (The orientation double cover) {lean="none: this library has the orientation double cover as a set, but not its smooth structure"}

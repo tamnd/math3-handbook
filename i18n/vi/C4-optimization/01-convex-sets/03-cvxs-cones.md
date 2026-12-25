@@ -1,7 +1,7 @@
 ---
 title: Nón
 source: content/C4-optimization/01-convex-sets/03-cvxs-cones.md
-source_hash: "46e90832"
+source_hash: "b15cbfa0"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Ví dụ: các cột $(1, 0)$, $(1, 1)$ và $(0, 1)$ sinh ra góc phần tư $\m
 
 Phiên bản cho nón của định lý Carathéodory nói rằng các phần tử sinh độc lập là đủ.
 
-::: lemma lem:cvxs-caratheodory-cone (Định lý Carathéodory cho nón)
+::: lemma lem:cvxs-caratheodory-cone (Định lý Carathéodory cho nón) {lean="none: Mathlib không có dạng nón của định lý Carathéodory"}
 Mọi điểm của $\operatorname{cone} \{ a_1, \dots, a_k \}$ là một tổ hợp nón của một tập con độc lập tuyến tính của $\{ a_1, \dots, a_k \}$. Nói riêng, cần không quá $m$ phần tử sinh.
 :::
 
@@ -42,7 +42,7 @@ Cho $b = \sum_{i \in I} \lambda_i a_i$ với mọi $\lambda_i > 0$, và chọn m
 
 Chứng minh này là chứng minh của @thm:cvxs-caratheodory bỏ đi điều kiện các trọng số có tổng bằng 1. Bổ đề cho một tính chất mà chứng minh bổ đề Farkas ở @sec:cvxs-farkas cần đến.
 
-::: proposition prop:cvxs-cone-closed (Nón hữu hạn sinh là đóng)
+::: proposition prop:cvxs-cone-closed (Nón hữu hạn sinh là đóng) {lean="none: Mathlib không có chứng minh rằng một nón sinh hữu hạn là đóng"}
 Với mọi ma trận $A$ cỡ $m \times k$, nón $\{ Ax : x \ge 0 \}$ là đóng.
 :::
 
@@ -73,7 +73,7 @@ Nón $K$ sinh bởi $(2, 1)$ và $(1, 2)$, và nón đối ngẫu $K^*$ của n�
 
 Một số nón là đối ngẫu của chính chúng. Một nón có $K^* = K$ là một **nón tự đối ngẫu**.
 
-::: proposition prop:cvxs-self-dual (Ba nón tự đối ngẫu)
+::: proposition prop:cvxs-self-dual (Ba nón tự đối ngẫu) {lean="none: các phần về nón nửa xác định và nón bậc hai cần nhiều công sức mà Mathlib chưa có"}
 Góc tọa độ $\mathbb{R}^n_+$, nón bậc hai $\mathcal{Q}_n$ và nón $\mathbb{S}^n_+$ là tự đối ngẫu. Với $\mathbb{S}^n_+$, tích trong của $\mathbb{S}^n$ là $\langle X, Y \rangle = \operatorname{tr}(XY) = \sum_{i,j} x_{ij} y_{ij}$.
 :::
 

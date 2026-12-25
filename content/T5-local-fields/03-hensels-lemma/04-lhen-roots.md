@@ -4,7 +4,7 @@ title: Roots
 
 For roots we have the stronger form of T2, where the derivative can lie in $\mathfrak{m}$. It holds over every complete field, with the same proof.
 
-::: proposition prop:lhen-newton (Newton's method)
+::: proposition prop:lhen-newton (Newton's method) {lean="none: Mathlib has the statement only for the p-adic integers"}
 Let $K$ be complete, $f \in \mathcal{O}[x]$ and $a \in \mathcal{O}$ with
 $$ \lvert f(a) \rvert < \lvert f'(a) \rvert^2 . $$ {#eq:lhen-newton}
 Then $f(x)$ has exactly one root $\xi \in \mathcal{O}$ with $\lvert \xi - a \rvert < \lvert f'(a) \rvert$. It satisfies $\lvert \xi - a \rvert = \lvert f(a)/f'(a) \rvert$ and $\lvert f'(\xi) \rvert = \lvert f'(a) \rvert$. Let $t = \lvert f(a) \rvert/\lvert f'(a) \rvert^2$. The sequence $a_0 = a$, $a_{n + 1} = a_n - f(a_n)/f'(a_n)$ is defined, and $\lvert \xi - a_n \rvert \leq \lvert f'(a) \rvert\,t^{2^n}$.
@@ -50,7 +50,7 @@ So $\mathbb{Q}_p$ contains the roots of unity of order $p - 1$, and $\mathbb{F}_
 
 ## Powers
 
-::: proposition prop:lhen-powers (Elements near $1$ are powers)
+::: proposition prop:lhen-powers (Elements near $1$ are powers) {lean="none: this library has the statement only for the p-adic integers"}
 Let $K$ be complete, and let $m \geq 1$ be an integer that is not $0$ in $K$. If $\lvert u - 1 \rvert < \lvert m \rvert^2$, then there is exactly one $v \in K$ with $v^m = u$ and $\lvert v - 1 \rvert < \lvert m \rvert$. It satisfies $\lvert v - 1 \rvert = \lvert u - 1 \rvert/\lvert m \rvert$. So for a nontrivial absolute value the group $K^{\times m}$ of $m$-th powers is open in $K^\times$.
 :::
 

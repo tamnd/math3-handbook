@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu Fenchel"
 source: content/C4-optimization/04-lagrange-duality/06-ldual-fenchel.md
-source_hash: "8e295f81"
+source_hash: "f38de433"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nhiều bài toán là tổng của hai hàm lồi, một hàm cho dữ liệu v
 
 ## Định lý
 
-::: theorem thm:ldual-fenchel (Đối ngẫu Fenchel)
+::: theorem thm:ldual-fenchel (Đối ngẫu Fenchel) {lean="none: đẳng thức của hai giá trị cần một lập luận tách mà Mathlib không có ở dạng này"}
 Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ và $g \colon \mathbb{R}^m \to \mathbb{R}$ lồi, và cho $A$ là một ma trận cỡ $m \times n$. Đặt
 $$ p^* = \inf_x \big( f(x) + g(Ax) \big) , \qquad d^* = \sup_y \big( -f^*(A^{\mathsf T} y) - g^*(-y) \big) . $$ {#eq:ldual-fenchel}
 Khi đó $d^* \le p^*$. Nếu $p^*$ hữu hạn, thì $d^* = p^*$ và supremum đạt được.

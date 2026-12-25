@@ -1,7 +1,7 @@
 ---
 title: "Quy hoạch nón"
 source: content/C4-optimization/09-interior-point/07-ipm-conic.md
-source_hash: "f406ced9"
+source_hash: "625d2280"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ \text{maximize } \langle b, y \rangle \quad \text{subject to} \quad S = C - \
 
 Quy hoạch tuyến tính là trường hợp các ma trận đường chéo. Dạng đối ngẫu nói rằng một hàm afin của $y$ nhận giá trị trong $\mathbb{S}^n_+$, một bất đẳng thức ma trận tuyến tính.
 
-::: theorem thm:ipm-sdp-duality (Đối ngẫu cho quy hoạch nửa xác định)
+::: theorem thm:ipm-sdp-duality (Đối ngẫu cho quy hoạch nửa xác định) {lean="none: phần thứ hai cần đối ngẫu mạnh cho quy hoạch nửa xác định, mà Mathlib không có"}
 1. Nếu $X$ chấp nhận được cho @eq:ipm-sdp và $y$ chấp nhận được cho @eq:ipm-sdp-dual, thì $\langle C, X \rangle - \langle b, y \rangle = \langle X, S \rangle \ge 0$.
 2. Nếu cả hai bài toán có điểm chấp nhận được ngặt, với $X \succ 0$ và $S \succ 0$, thì cả hai có nghiệm và giá trị của chúng bằng nhau.
 :::
@@ -46,7 +46,7 @@ Bất đẳng thức tam giác cho "$\le$", và $\Delta = \rho \, u x^{\mathsf T
 
 Hàm chắn của $\mathbb{R}^n_+$ là $-\sum_j \log x_j$. Hai nón còn lại có các hàm chắn cùng loại.
 
-::: proposition prop:ipm-socp-barrier (Hàm chắn của hai nón)
+::: proposition prop:ipm-socp-barrier (Hàm chắn của hai nón) {lean="none: Mathlib không có kết quả về tính lồi của lôgarit của định thức"}
 1. Hàm $\varphi(x, t) = -\log (t^2 - \lVert x \rVert^2)$ lồi trên phần trong của $\mathcal{Q}_n$, và $\varphi(sx, st) = \varphi(x, t) - 2 \log s$ với $s > 0$.
 2. Hàm $\varphi(X) = -\log \det X$ lồi trên các ma trận xác định dương, và $\varphi(sX) = \varphi(X) - n \log s$.
 :::

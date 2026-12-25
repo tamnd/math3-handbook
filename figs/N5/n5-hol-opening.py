@@ -24,8 +24,8 @@ for a in KS[1:]:
 # slopes du/dv at v = 2 for a = b = 1
 assert -2 / 2 == -1 and 2 / 2 == 1
 ALT = ("Two panels. Left: a square grid of seven vertical and seven horizontal lines in the first quadrant, with the "
-       "point 1 + i marked. Right: the image grid, two families of parabolas that open left and right and fill the "
-       "upper half plane, with the point 2i marked where two of them cross at a right angle.")
+       "point 1 + i marked. Right: the image grid, two families of parabolas that open left and right and cover a "
+       "pointed region of the upper half plane, with the point 2i marked where two of them cross at a right angle.")
 
 
 def halo_axes(c, *args, **kw):

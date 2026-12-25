@@ -1,14 +1,14 @@
 ---
 title: "Các nhóm spin và các nhóm có số chiều thấp"
 source: content/G12-lie-groups/04-lie-correspondence/06-lcor-spin.md
-source_hash: "deb96cfe"
+source_hash: "f5726ae9"
 translator: agent
 reviewed_by: ""
 ---
 
 Theo @thm:gsub-pi1-classical, nhóm $\pi_1(SO(n))$ có hai phần tử với $n \ge 3$. Vậy phép phủ phổ dụng của $SO(n)$ có hai lá.
 
-::: definition def:lcor-spin (Nhóm spin)
+::: definition def:lcor-spin (Nhóm spin) {lean="none: Mathlib có nhóm spin từ đại số Clifford, nhưng không có dưới dạng nhóm phủ phổ dụng"}
 Cho $n \ge 3$. **Nhóm spin** $\mathrm{Spin}(n)$ là nhóm phủ phổ dụng của $SO(n)$.
 :::
 

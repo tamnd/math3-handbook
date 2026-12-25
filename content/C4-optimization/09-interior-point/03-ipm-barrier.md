@@ -14,7 +14,7 @@ and $\varphi(x) = +\infty$ for other $x$. For a polyhedron $Ax \le b$ with the r
 
 The number $s_i = b_i - a_i^{\mathsf T} x$ is the slack of the constraint $i$. As $x$ moves to a point of the boundary, some slack goes to $0$, and $\varphi(x) \to +\infty$.
 
-::: proposition prop:ipm-barrier-convex (The barrier is convex)
+::: proposition prop:ipm-barrier-convex (The barrier is convex) {lean="none: the Hessian formulas and the test for strict convexity need second derivatives in several variables, which Mathlib does not give in matrix form"}
 1. If each $g_i$ is convex, then $\varphi$ is convex on $D^\circ$, with
 $$ \nabla \varphi = \sum_{i=1}^m \frac{\nabla g_i}{-g_i} , \qquad \nabla^2 \varphi = \sum_{i=1}^m \frac{\nabla g_i \nabla g_i^{\mathsf T}}{g_i^2} + \sum_{i=1}^m \frac{\nabla^2 g_i}{-g_i} . $$
 2. For a polyhedron, $\nabla^2 \varphi(x) = A^{\mathsf T} S^{-2} A$ with $S = \operatorname{diag}(s_1, \dots, s_m)$, and $\varphi$ is strictly convex exactly when $A$ has rank $n$.
@@ -42,7 +42,7 @@ So $x^*(1) = (3 - \sqrt5)/2 \approx 0.382$, $x^*(4) \approx 0.191$ and $x^*(16) 
 The barrier $\varphi(x) = -\log x - \log(1 - x)$ of $[0, 1]$, in grey, and the functions $t x + \varphi(x)$ for $t = 1$, $4$ and $16$. The points mark their minimizers $x^*(t) \approx 0.382$, $0.191$ and $0.0586$, which move to the solution $0$ as $t$ grows.
 :::
 
-::: proposition prop:ipm-central-path-exists (The central path of a bounded polyhedron)
+::: proposition prop:ipm-central-path-exists (The central path of a bounded polyhedron) {lean="none: the existence of the minimizer needs a long argument on the growth of the barrier near the boundary"}
 Let $P = \{ x : Ax \le b \}$ be bounded, with a point where $Ax < b$. Then for every $c \in \mathbb{R}^n$ and $t > 0$ the function $t \langle c, x \rangle + \varphi(x)$ has exactly one minimizer. So the central path of "minimize $\langle c, x \rangle$ on $P$" exists, and so does the analytic centre.
 :::
 
@@ -78,7 +78,7 @@ The pair $(x^*(t), \lambda^*(t))$ satisfies the KKT conditions @eq:kkt-condition
 
 The bound $m/t$ suggests the method: center for some $t$, raise $t$ by a factor, and center again from the last point.
 
-::: algorithm alg:ipm-barrier (Barrier method)
+::: algorithm alg:ipm-barrier (Barrier method) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Input: a strictly feasible $x$, a first parameter $t_0 > 0$, a factor $\kappa > 1$ and a tolerance $\varepsilon > 0$.
 1. set $t = t_0$
 2. repeat:
@@ -101,7 +101,7 @@ t *= kappa
 
 The centering stops when $\frac12 \lambda(x)^2 \le 10^{-5}$, with the Newton decrement of @def:qnwt-decrement. The damped Newton method never leaves $D^\circ$, since $\varphi = +\infty$ outside and backtracking shortens each step that would leave it.
 
-::: corollary cor:ipm-barrier-count (The number of centering steps)
+::: corollary cor:ipm-barrier-count (The number of centering steps) {lean="none: the claim is about runs of the barrier method, which has no Lean version in Mathlib"}
 Let each centering of @alg:ipm-barrier be exact, and let $m / (t_0 \varepsilon) \ge 1$. Then the method stops after $k + 1$ centering steps, where $k$ is the least integer with $m/(t_0 \kappa^k) < \varepsilon$, that is $k = \lfloor \log(m/(t_0 \varepsilon)) / \log \kappa \rfloor + 1$. The point it returns has $f(x) - p^* < \varepsilon$.
 :::
 

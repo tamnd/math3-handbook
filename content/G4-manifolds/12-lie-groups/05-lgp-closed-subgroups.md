@@ -8,6 +8,9 @@ The determinant $\det \colon \mathrm{GL}_n(\mathbb{R}) \to \mathbb{R}^{\times}$ 
 A **Lie group homomorphism** is a smooth map $F \colon G \to H$ between Lie groups with $F(gh) = F(g) F(h)$ for all $g, h \in G$. If $F$ is also a diffeomorphism, it is an isomorphism of Lie groups.
 :::
 
+::: lean def:lgp-homomorphism
+:::
+
 A one-parameter subgroup is a Lie group homomorphism $\mathbb{R} \to G$. The map $\mathbb{R} \to S^1$, $t \mapsto e^{it}$, is a homomorphism onto $S^1$ with kernel $2\pi\mathbb{Z}$. For each $g \in G$ the conjugation $C_g(h) = g h g^{-1}$ is an isomorphism of $G$ onto itself.
 
 ::: theorem thm:lgp-homomorphism (Homomorphisms and their derivatives) {lean="none: the statement uses the exponential map of a Lie group, which this library has not defined yet"}

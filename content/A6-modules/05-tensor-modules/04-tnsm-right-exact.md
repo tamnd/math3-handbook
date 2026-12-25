@@ -48,6 +48,9 @@ $$ \beta(m'', n) = m \otimes n + L . $$
 It does not depend on $m$: if $g(m_1) = m''$, then $m - m_1 = f(m')$ for some $m'$, so $(m - m_1) \otimes n \in L$. The map $\beta$ is balanced, since $g(m + m_1) = g(m) + g(m_1)$, $g(mr) = g(m)r$ and $mr \otimes n = m \otimes rn$. So @thm:tnsm-universal gives $h$ with $h(g(m) \otimes n) = m \otimes n + L$. Then $h\bar g$ fixes the classes $m \otimes n + L$, which generate $(M \otimes_R N)/L$, so $h\bar g = \mathrm{id}$. Thus $\bar g$ is one to one and $\ker(g \otimes 1) = L$.
 :::
 
+::: lean thm:tnsm-right-exact
+:::
+
 So $M'' \otimes_R N$ is the quotient of $M \otimes_R N$ by the image of $M' \otimes_R N$. Chapter 7 calls a module $N$ flat when $- \otimes_R N$ keeps all one to one maps one to one, and so keeps all exact sequences exact. By the example above, $\mathbb{Z}/2$ is not flat over $\mathbb{Z}$.
 
 ## Direct sums
@@ -60,6 +63,9 @@ In the same way, $M \otimes_R \bigoplus_j N_j \cong \bigoplus_j (M \otimes_R N_j
 
 ::: proof
 For $m = (m_i)_i$, only finitely many $m_i$ are nonzero, so $(m, n) \mapsto (m_i \otimes n)_i$ is a balanced map into $\bigoplus_i (M_i \otimes_R N)$. So @thm:tnsm-universal gives $\Phi$ with $\Phi(m \otimes n) = (m_i \otimes n)_i$. With the inclusions $\iota_i$ (@def:modh-direct-sum), let $\Psi(x) = \sum_i (\iota_i \otimes 1)(x_i)$. Then $\Psi\Phi(m \otimes n) = m \otimes n$, and $\Phi\Psi(x) = x$ when $x$ has one nonzero coordinate $x_k = m_k \otimes n$. Such elements generate the direct sum, so $\Phi$ and $\Psi$ are inverse to each other.
+:::
+
+::: lean prop:tnsm-direct-sums
 :::
 
 For example, $(\mathbb{Z} \oplus \mathbb{Z}/4) \otimes \mathbb{Z}/10 \cong \mathbb{Z}/10 \oplus \mathbb{Z}/2$.
@@ -80,6 +86,9 @@ Let $R$ be a ring.
 $$ R^n \otimes_R M \cong \bigoplus_{i = 1}^n (R \otimes_R M) \cong M^n, \qquad (r_i)_i \otimes m \mapsto (r_i \otimes m)_i \mapsto (r_i m)_i . $$
 Both maps are $R$-linear for the action of @prop:tnsm-bimodule.
 2. Write $E = \bigoplus_i R e_i$. As in item 1, @prop:tnsm-direct-sums and @prop:tnsm-unit give $E \otimes_R F \cong \bigoplus_{i \in I} F$, and $e_i \otimes f_j$ goes to $f_j$ in place $i$. These elements are a basis of $\bigoplus_i F$.
+:::
+
+::: lean thm:tnsm-free
 :::
 
 For $x = \sum_i x_i e_i$ and $y = \sum_j y_j f_j$, $x \otimes y = \sum_{i, j} x_i y_j\, e_i \otimes f_j$, with the coefficient matrix $x y^{\mathsf T}$. In $\mathbb{Z}^2 \otimes \mathbb{Z}^3$, for example, $(1, 2) \otimes (3, -1, 4)$ has the coefficients $\begin{pmatrix} 3 & -1 & 4 \\ 6 & -2 & 8 \end{pmatrix}$. A pure tensor has a coefficient matrix of rank at most $1$, so $e_1 \otimes f_1 + e_2 \otimes f_2$ is not a pure tensor.

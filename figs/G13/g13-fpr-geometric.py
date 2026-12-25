@@ -13,9 +13,10 @@ for t in (1 + 2j, -0.5 + 1j):
     x, y = t.conjugate(), (1j * t).conjugate()
     assert x * x + y * y == 0 and y == -1j * x
 
-ALT = ("Above, two lines that cross at one point, x + iy = 0 and x - iy = 0. A double arrow with the letter sigma joins a point of one "
-       "line to a point of the other. Below, one line with one marked point, the origin. Dashed vertical segments join the crossing "
-       "point to the origin, and the two points that sigma exchanges to one point of the line below.")
+ALT = ("Above, two lines that cross at one point, x + iy = 0 and x - iy = 0. A double arrow with the letter sigma "
+       "joins a point of one line to a point of the other. Below, one line with two marked points, the origin and "
+       "one more. Dashed vertical segments join the crossing point to the origin, and the two points that sigma "
+       "exchanges to one point of the line below.")
 
 
 @figure("g13-fpr-geometric", size=(FULL, 2.8), alt=ALT)

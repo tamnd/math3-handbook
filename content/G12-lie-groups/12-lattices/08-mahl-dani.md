@@ -16,6 +16,9 @@ For each irrational number $\alpha$ there are infinitely many $q \ge 1$ with $q\
 Let $t > 1$. By @cor:mahl-hermite the lattice $g_t\Lambda_\alpha$ has a nonzero vector $(e^tx, e^{-t}q)$ with $x = q\alpha - p$ and $e^{2t}x^2 + e^{-2t}q^2 \le 2/\sqrt3$. If $q = 0$, then $|x| \ge 1$, which is false because $e^2 > 2/\sqrt3$. So we can take $q \ge 1$. By the inequality between the arithmetic and the geometric mean, $2q|x| \le 2/\sqrt3$. Moreover, $0 < |x| < 2e^{-t}$. If $t$ is large, then this $|x|$ is smaller than the finitely many numbers $\lVert q'\alpha \rVert$ of any finite set of $q'$. So we find new numbers $q$ again and again.
 :::
 
+::: lean prop:mahl-dirichlet
+:::
+
 ::: theorem thm:mahl-dani (Bounded orbits) {lean="none: not in Mathlib"}
 Let $\alpha$ be a real number.
 

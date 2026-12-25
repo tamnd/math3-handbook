@@ -4,7 +4,7 @@ title: Paths on finer grids
 
 The finite-dimensional laws of Brownian motion are simple: $B_0 = 0$, and the increments over disjoint intervals are independent with the laws $N(0, t - s)$ (@prop:brown-increments). So a path on a grid takes one normal variable for each step.
 
-::: algorithm alg:bmc-random-walk (A Brownian path on a grid)
+::: algorithm alg:bmc-random-walk (A Brownian path on a grid) {lean="none: this library has only the covariances, not the joint law"}
 The value at $k/n$ is the sum of $k$ independent steps with the law $N(0, 1/n)$. The result has exactly the joint law of $(B_0, B_{1/n}, \ldots, B_1)$.
 
 ```go file=examples/P4/brownian/brownian.go region=walk
@@ -18,9 +18,6 @@ func WalkPath(rng *rand.Rand, n int) []float64 {
     return b
 }
 ```
-:::
-
-::: lean alg:bmc-random-walk
 :::
 
 This program makes no error at the grid times, but it says nothing about the times between them. So we ask: does a process with the finite-dimensional laws of Brownian motion have continuous paths?

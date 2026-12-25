@@ -1,7 +1,7 @@
 ---
 title: Bài toán cư trú
 source: content/F7-type-theory/03-curry-howard/05-cuho-inhabitation.md
-source_hash: "6fc875e3"
+source_hash: "3fa7b328"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Việc hạng thức “có thể lấy là” một $\lambda$ hoặc một cặ
 6. Nếu không trường hợp nào cho một hạng thức, thất bại.
 
 Trong các bước 3 tới 5, mục tiêu $\Gamma \vdash A$ được thêm vào danh sách các mục tiêu ở trên cho các cuộc tìm kiếm mà nó khởi động.
+:::
+
+::: lean alg:cuho-inhabit
 :::
 
 ```go file=examples/F7/cuho/inhabit.go region=cuho-inhabit

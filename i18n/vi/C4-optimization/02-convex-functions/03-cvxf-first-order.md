@@ -1,7 +1,7 @@
 ---
 title: "Hàm lồi khả vi"
 source: content/C4-optimization/02-convex-functions/03-cvxf-first-order.md
-source_hash: "07ee8a74"
+source_hash: "a0f8ff19"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Một ánh xạ $F \colon C \to \mathbb{R}^n$ với $\langle F(x) - F(y), x - y 
 
 ## Phép thử cấp hai
 
-::: proposition prop:cvxf-hessian-test (Phép thử bằng ma trận Hesse)
+::: proposition prop:cvxf-hessian-test (Phép thử bằng ma trận Hesse) {lean="none: Mathlib chỉ có phép thử đạo hàm cấp hai cho tính lồi với các hàm một biến thực"}
 Cho $f$ thuộc lớp $C^2$ trên $C$.
 
 1. Hàm $f$ lồi khi và chỉ khi $\nabla^2 f(x)$ nửa xác định dương với mỗi $x \in C$.

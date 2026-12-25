@@ -14,19 +14,26 @@ def f(x):
     return x * math.sin(1 / x) if x != 0 else 0.0
 
 
+# points at equal steps of 1/x, so that each swing has many of them; below 1/60 the swings are thinner than the line
+END = 1 / 60
+SWINGS = [(1 / t, f(1 / t)) for t in (2.5 + 0.02 * i for i in range(2876))]
+assert abs(SWINGS[-1][0] - END) < 1e-12
 assert all(abs(f(x)) <= abs(x) + 1e-15 for x in [k / 1000 - 0.4 for k in range(801)])
 
 
 @figure("n1-x-sin-inv-x", size=(WIDE, 2.4), aspect="auto", alt="A curve that oscillates between two dashed lines through the origin, with swings that shrink to zero at the origin.")
 def x_sin(c):
     c.axes(-0.4, 0.4, -0.4, 0.4, xlabel="x", ylabel="y", xticks=[-0.4, -0.2, 0.2, 0.4], yticks=[-0.2, 0.2], zero="",
-           halo=["x-0.2"])
+           xticklabels=["-0.4", "", "", "0.4"])
+    for x in (-0.2, 0.2):
+        c.label((x, 0), str(x), pos="above", size="footnotesize", gap=2.6)
     c.label((0, -0.03), "0", pos="below left", size="footnotesize", gap=2)
     c.segment((-0.4, -0.4), (0.4, 0.4), color="muted", width=style.CTRL, dash="dashed")
     c.segment((-0.4, 0.4), (0.4, -0.4), color="muted", width=style.CTRL, dash="dashed")
     # the swings near 0 are dense; the curve goes under the axes so that the x axis shows through them
-    c.function(f, 0.004, 0.4, n=4000, color="accent", layer=FILL)
-    c.function(f, -0.4, -0.004, n=4000, color="accent", layer=FILL)
+    for s in (1, -1):
+        c.curve([(s * x, y) for x, y in SWINGS], layer=FILL)
+        c.region([(0, 0), (s * END, END), (s * END, -END)], k=0)
     c.point((0, 0), color="accent", r=1.5)
     c.label((0.33, 0.33), "y = x", pos="above left", size="footnotesize")
     c.label((0.33, -0.33), "y = -x", pos="below left", size="footnotesize")

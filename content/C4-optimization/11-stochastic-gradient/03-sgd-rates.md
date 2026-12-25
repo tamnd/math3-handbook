@@ -10,7 +10,7 @@ We assume a bound on the mean square of the stochastic gradients along the run,
 $$ \mathbb{E} \lVert \nabla f_{i_k}(x_k) \rVert^2 \le G^2 \quad \text{for all } k . $$ {#eq:sgd-bounded}
 By @eq:sgd-variance-shortcut, the left side is $\mathbb{E} \lVert \nabla f(x_k) \rVert^2 + \mathbb{E}\, \sigma^2(x_k)$: the bound covers the gradient and the noise. A strongly convex $f$ has $\lVert \nabla f(x) \rVert \ge \mu \lVert x - x^* \rVert$, so @eq:sgd-bounded cannot hold for all points of $\mathbb{R}^d$. It holds when the iterates stay in a bounded set, for example when each iterate is projected onto a ball that contains $x^*$. The projection does not increase the distance to $x^*$ (@prop:cvxs-nonexpansive), so the proofs below hold with it.
 
-::: proposition prop:sgd-one-step (One step of SGD)
+::: proposition prop:sgd-one-step (One step of SGD) {lean="none: the claim is about expected values over random index sequences, which needs probability that is long to set up in Lean"}
 Let $f$ be a finite sum @eq:sgd-finite-sum with a minimizer $x^*$, and run SGD @eq:sgd-step. Then
 $$ \mathbb{E} \lVert x_{k+1} - x^* \rVert^2 = \mathbb{E} \lVert x_k - x^* \rVert^2 - 2 \alpha_k \mathbb{E} \langle \nabla f(x_k), x_k - x^* \rangle + \alpha_k^2 \mathbb{E} \lVert \nabla f_{i_k}(x_k) \rVert^2 . $$ {#eq:sgd-one-step-identity}
 If $f$ is convex and @eq:sgd-bounded holds, then
@@ -29,7 +29,7 @@ The inequality @eq:sgd-one-step is @eq:prox-subgradient-one-step of the subgradi
 
 ## Convex functions
 
-::: theorem thm:sgd-convex-rate (Rate of SGD for convex functions)
+::: theorem thm:sgd-convex-rate (Rate of SGD for convex functions) {lean="none: Mathlib has no convergence rates for stochastic gradient descent"}
 Let $f$ be a convex finite sum with a minimizer $x^*$, let $\lVert x_0 - x^* \rVert \le R$, and let @eq:sgd-bounded hold. Fix a count $K$ of steps, run SGD with the constant step $\alpha = R/(G \sqrt{K})$, and let $\bar x_K = \frac1K (x_0 + \dots + x_{K-1})$. Then
 $$ \mathbb{E} f(\bar x_K) - f^* \le \frac{RG}{\sqrt{K}} . $$ {#eq:sgd-convex-rate}
 :::
@@ -47,7 +47,7 @@ The difference from Chapter 10 is in the cost. To reach the gap $\varepsilon$, S
 
 For a strongly convex $f$ the steps can shrink like $1/k$, as in the mean example.
 
-::: theorem thm:sgd-strong-rate (Rate of SGD for strongly convex functions)
+::: theorem thm:sgd-strong-rate (Rate of SGD for strongly convex functions) {lean="none: Mathlib has no convergence rates for stochastic gradient descent"}
 Let $f$ be a finite sum that is strongly convex with the modulus $\mu$, with the minimizer $x^*$, and let @eq:sgd-bounded hold. Run SGD with the steps $\alpha_k = 1/\big(\mu (k + k_0)\big)$ for a number $k_0 \ge 1$. Then for each $k \ge 1$
 $$ \mathbb{E} \lVert x_k - x^* \rVert^2 \le \frac{C}{k + k_0 - 1} , \qquad C = \max\Big( (k_0 - 1) \lVert x_0 - x^* \rVert^2 , \frac{G^2}{\mu^2} \Big) . $$ {#eq:sgd-strong-rate}
 For $k_0 = 1$ the bound is $G^2/(\mu^2 k)$. If $f$ is also L-smooth, then $\mathbb{E} f(x_k) - f^* \le \frac{L}{2} \mathbb{E} \lVert x_k - x^* \rVert^2$.
@@ -64,7 +64,7 @@ The rate $1/k$ is better than the $1/\sqrt{k}$ of the convex case, but it needs 
 
 A constant step does not converge, but it is the common choice in practice.
 
-::: theorem thm:sgd-constant-step (SGD with a constant step)
+::: theorem thm:sgd-constant-step (SGD with a constant step) {lean="none: Mathlib has no convergence rates for stochastic gradient descent"}
 Let $f$ be a finite sum that is strongly convex with the modulus $\mu$, with the minimizer $x^*$, and let @eq:sgd-bounded hold. Run SGD with a constant step $0 < \alpha \le 1/(2\mu)$. Then for each $k \ge 0$
 $$ \mathbb{E} \lVert x_k - x^* \rVert^2 \le (1 - 2 \alpha \mu)^k \lVert x_0 - x^* \rVert^2 + \frac{\alpha G^2}{2 \mu} . $$ {#eq:sgd-constant-step}
 :::

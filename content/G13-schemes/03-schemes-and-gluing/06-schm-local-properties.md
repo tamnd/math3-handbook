@@ -21,6 +21,9 @@ Let $V$ be an affine open set with the ring $A$. For each $x \in V$ choose $i$ w
 These sets $V_f$ cover $V$, and $V$ is quasi-compact (@prop:prsp-quasi-compact). So $V = V_{f_1} \cup \dots \cup V_{f_n}$ for finitely many of them. No prime of $A$ contains all $f_i$, so they generate the ideal $A$. By condition 2 the ring $A$ has $P$.
 :::
 
+::: lean lem:schm-communication
+:::
+
 The proof first makes the pieces small, then puts finitely many of them together (@fig:schm-communication).
 
 ::: figure fig:schm-communication {fig=g13-schm-communication width=0.95}
@@ -54,6 +57,9 @@ Let $X$ be a scheme.
 - $X$ is *locally Noetherian* if $\mathcal{O}_X(U)$ is a Noetherian ring for every affine open set $U$. It is a **Noetherian scheme** if it is also quasi-compact.
 :::
 
+::: lean def:schm-reduced
+:::
+
 By the two lemmas it is enough to check the rings of one affine open cover. If $X$ is reduced, then $\mathcal{O}_X(U)$ is reduced for all open sets $U$, since a function that is $0$ on each affine piece is $0$. For Noetherian rings such a statement is false: there are Noetherian schemes $X$ for which the ring $\Gamma(X, \mathcal{O}_X)$ is not Noetherian. Take $\operatorname{Spec} k[x, y, \varepsilon]/(\varepsilon^2, y\varepsilon)$ without the point $(x, y, \varepsilon)$, which is $D(x) \cup D(y)$. On $D(y)$ we have $\varepsilon = 0$. So the ring of global functions is $k[x, y] \oplus \varepsilon k[x, 1/x]$. Its ideal $\varepsilon k[x, 1/x]$ is not finitely generated, because $y$ and $\varepsilon$ act on it as $0$ and $k[x, 1/x]$ is not a finitely generated $k[x]$-module.
 
 A Noetherian scheme is a finite union of spectra of Noetherian rings, so its space is a [[noetherian-space|Noetherian space]] (@prop:prsp-noetherian-space). In particular, all its open sets are quasi-compact, and it has finitely many irreducible components (@thm:prsp-components).
@@ -70,6 +76,9 @@ A Noetherian scheme is a finite union of spectra of Noetherian rings, so its spa
 A scheme $X$ is an **integral scheme** if it is nonempty and $\mathcal{O}_X(U)$ is an integral domain for every nonempty open set $U \subseteq X$.
 :::
 
+::: lean def:schm-integral
+:::
+
 This condition is not of the kind of @lem:schm-communication. The scheme $\operatorname{Spec}(k \times k)$ is a union of two copies of $\operatorname{Spec} k$, and $k \times k$ is not a domain. The next result shows what is missing (@fig:schm-integral).
 
 ::: proposition prop:schm-integral (Integral means reduced and irreducible)
@@ -84,6 +93,9 @@ Conversely, let $X$ be reduced and irreducible, and let $U \ne \varnothing$ be o
 The space $\operatorname{Spec} A$ is irreducible exactly when $A$ has exactly one minimal prime (@cor:prsp-minimal-components). If $A$ is reduced too, the intersection of all primes is $0$, so this prime is $0$, and $A$ is a domain. Conversely, a domain is reduced with the one minimal prime $0$.
 :::
 
+::: lean prop:schm-integral
+:::
+
 ::: figure fig:schm-integral {fig=g13-schm-integral width=0.95}
 Four schemes over a field $k$. The parabola is integral. The two axes $xy = 0$ are reduced and reducible. The line with $y^2 = 0$ is irreducible and has a nilpotent function. The scheme $xy^2 = 0$ is neither: it has two components, and one of them is thick.
 :::
@@ -92,7 +104,7 @@ Four schemes over a field $k$. The parabola is integral. The two axes $xy = 0$ a
 
 An integral scheme $X$ has one generic point $\eta$ with closure $X$ (@prop:schm-generic), and $\eta$ lies in each nonempty open set.
 
-::: proposition prop:schm-function-field (The function field)
+::: proposition prop:schm-function-field (The function field) {lean="none: this library has not stated that the stalk is a field and the field of fractions of each affine open set"}
 Let $X$ be an integral scheme with the generic point $\eta$. The stalk $K(X) = \mathcal{O}_{X,\eta}$ is a field. For each nonempty affine open set $U$ it is the field of fractions of $\mathcal{O}_X(U)$. For each nonempty open set $U$ the homomorphism $\mathcal{O}_X(U) \to K(X)$ is injective. For nonempty open sets $V \subseteq U$ the restriction $\mathcal{O}_X(U) \to \mathcal{O}_X(V)$ is injective.
 :::
 

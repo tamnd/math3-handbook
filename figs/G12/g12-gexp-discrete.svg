@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.73pt" height="175.07pt" viewBox="0 0 293.73 175.07">
 <!-- figure g12-gexp-discrete from figs/G12/g12-gexp-discrete.py, function picture; fig:gexp-discrete -->
-<metadata id="m3-figure">{"name": "g12-gexp-discrete", "source": "figs/G12/g12-gexp-discrete.py", "function": "picture", "labels": ["fig:gexp-discrete"], "sha256": "4cc0b9a18b76eac9512ba1f5c564f9ef370eabaec52491667d473fa57ece7e2e", "alt": "Points of a lattice on four parallel lines. A circle around the point 0 passes through the end of the arrow v1, and no point is inside it. A second arrow v2 leads from 0 to a point of the next line."}</metadata>
+<metadata id="m3-figure">{"name": "g12-gexp-discrete", "source": "figs/G12/g12-gexp-discrete.py", "function": "picture", "labels": ["fig:gexp-discrete"], "sha256": "bbc3c909548929784bfc84f1ecd9ae32ed8f56cee16676af0b5c9e78ed9283a0", "alt": "Points of a lattice on four parallel lines. A circle around the point 0 passes through the end of the arrow v1, and no other point is inside it. A second arrow v2 leads from 0 to a point of the next line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Dàn"
 source: content/G12-lie-groups/12-lattices/02-mahl-lattices.md
-source_hash: "c555108c"
+source_hash: "a7a18e1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Cho $\Gamma$ là một nhóm con rời rạc của một nhóm Lie $G$. Nó đó
 
 ::: definition def:mahl-lattice (Dàn trong một nhóm Lie)
 Một nhóm con rời rạc $\Gamma$ của một nhóm Lie $G$ là một **dàn trong nhóm Lie** $G$ nếu $G/\Gamma$ có một độ đo Radon $G$-bất biến $\lambda$ với $0 < \lambda(G/\Gamma) < \infty$. Dàn này là *đối compact* nếu $G/\Gamma$ compact.
+:::
+
+::: lean def:mahl-lattice
 :::
 
 Nói bằng lời, một [[lattice-in-lie-group|dàn trong một nhóm Lie]] là một nhóm con rời rạc có thương với thể tích hữu hạn.

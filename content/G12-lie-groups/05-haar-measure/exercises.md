@@ -96,3 +96,6 @@ example (f : ℝ → ℝ) {c : ℝ} (hc : 0 < c) :
   sorry
 ```
 :::
+
+::: lean exr:lhaa-lean
+:::

@@ -93,3 +93,6 @@ example (a b : ℕ) : Even ((a + 1) * (b + 1) * (a + b + 2)) := by
   sorry
 ```
 :::
+
+::: lean exr:wint-even
+:::

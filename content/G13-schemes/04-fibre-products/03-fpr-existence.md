@@ -14,6 +14,9 @@ Let $R \to A$ and $R \to B$ be ring homomorphisms. Then $\operatorname{Spec}(A \
 Let $T$ be a scheme and $\Gamma = \Gamma(T, \mathcal{O}_T)$. By @thm:aff-adjunction a pair of morphisms $T \to \operatorname{Spec} A$ and $T \to \operatorname{Spec} B$ is a pair of homomorphisms $\alpha : A \to \Gamma$ and $\beta : B \to \Gamma$. The morphisms agree over $\operatorname{Spec} R$ exactly when $\alpha$ and $\beta$ agree on $R$. By part 3 of @thm:tnsm-algebra such pairs correspond to the homomorphisms $\gamma : A \otimes_R B \to \Gamma$ with $\gamma(a \otimes 1) = \alpha(a)$ and $\gamma(1 \otimes b) = \beta(b)$. By @thm:aff-adjunction again, these are the morphisms $T \to \operatorname{Spec}(A \otimes_R B)$ with the right composites.
 :::
 
+::: lean lem:fpr-affine
+:::
+
 The test scheme $T$ is any scheme here. So the affine scheme $\operatorname{Spec}(A \otimes_R B)$ has the universal property in the category of all schemes. The next lemma cuts fibre products into pieces.
 
 ::: lemma lem:fpr-open (Open pieces of a fibre product) {lean="none: the proof is long and is left to a later pass"}
@@ -56,6 +59,9 @@ It remains to show that the morphisms $\psi_i \circ h_i$ agree on overlaps. On $
 *Step 4. $S$ is any scheme.* Take an affine open cover $S = \bigcup_i S_i$, and let $X_i = f^{-1}(S_i)$ and $Y_i = g^{-1}(S_i)$. By Step 3 the product $X_i \times_{S_i} Y_i$ exists. It is a fibre product of $X_i$ and $Y$ over $S$. Indeed, let $a : T \to X_i$ and $b : T \to Y$ agree over $S$. Then $g(b(T)) = f(a(T)) \subseteq S_i$, so $b(T) \subseteq Y_i$. Hence these pairs are the pairs of morphisms to $X_i$ and $Y_i$ that agree over $S_i$. The sets $X_i$ cover $X$, and Step 1 gives $X \times_S Y$.
 
 *Part 2.* By @lem:fpr-open the open subscheme $p^{-1}(U) \cap q^{-1}(V)$ is $U \times_S V$. This is $U \times_W V$, because two morphisms to $W$ are equal when they are equal as morphisms to $S$. By @lem:fpr-affine it is $\operatorname{Spec}(A \otimes_R B)$. Let $z \in X \times_S Y$. Choose $W$ around $f(p(z)) = g(q(z))$, and then $U$ in $f^{-1}(W)$ around $p(z)$ and $V$ in $g^{-1}(W)$ around $q(z)$. Then $z \in p^{-1}(U) \cap q^{-1}(V)$.
+:::
+
+::: lean thm:fpr-existence
 :::
 
 The construction never looks at a tensor product after Step 2 (@fig:fpr-gluing). All pieces agree on the overlaps because each piece is the solution of a universal problem, and such a solution is unique. No transition map is chosen.

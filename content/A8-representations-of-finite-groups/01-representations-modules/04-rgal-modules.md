@@ -17,6 +17,9 @@ Let $G$ be a finite group and $k$ a field.
 Part 1 is A6, @prop:lmod-group-action. For part 2, a module homomorphism $f$ satisfies $f(av) = af(v)$ for $a \in k$, so it is linear, and $f(gv) = gf(v)$, so it is an intertwining map. Conversely, a linear $f$ with $f\rho(g) = \sigma(g)f$ satisfies $f\bigl(\sum a_g \rho(g)v\bigr) = \sum a_g \sigma(g)f(v)$. An isomorphism of modules is a bijective homomorphism, which is an equivalence. For part 3, a subspace is closed under all of $k[G]$ exactly when it is closed under each $\rho(g)$, since an element of $k[G]$ is a linear combination of the $g$. A simple module is a nonzero module with no submodules other than $0$ and itself, which is the definition of an irreducible representation. Part 4 holds since $\rho_{\mathrm{reg}}(g)$ is the left multiplication by $g$ in $k[G]$.
 :::
 
+::: lean thm:rgal-modules
+:::
+
 @fig:rgal-dictionary puts the two languages side by side. Direct sums also match: $\rho \oplus \sigma$ acts on $V \oplus W$ by block diagonal matrices, which is the direct sum of modules.
 
 ::: figure fig:rgal-dictionary {fig=a8-rgal-dictionary width=0.95}
@@ -35,6 +38,9 @@ Let $G$ be a finite abelian group. Every irreducible representation of $G$ over 
 Let $V$ be irreducible and $h \in G$. Since $hg = gh$ for all $g$, the map $\rho(h)$ satisfies $\rho(h)\rho(g) = \rho(g)\rho(h)$, so it is an intertwining map $V \to V$. By Schur's lemma $\rho(h)$ is a scalar. So every subspace of $V$ is a subrepresentation, and since $V$ is irreducible, $\dim V = 1$.
 :::
 
+::: lean thm:rgal-abelian-degree-one
+:::
+
 The same argument applied to the center $Z(G)$ gives a fact for every group.
 
 ::: corollary cor:rgal-center-scalar (The center acts by scalars)
@@ -43,6 +49,9 @@ Let $V$ be an irreducible representation of $G$ over $\mathbb{C}$. Each element 
 
 ::: proof
 Since $z$ commutes with every $g$, the map $\rho(z)$ is an intertwining map $V \to V$, and Schur's lemma makes it a scalar.
+:::
+
+::: lean cor:rgal-center-scalar
 :::
 
 In $Q_8$ the element $-1$ is central, and it acts as $-I$ in the representation of degree $2$. In $D_4$ the element $r^2$ is central, and it acts as $-I$ on the square. Both representations are irreducible over $\mathbb{C}$ (@exr:rgal-q8-check and @sec:rgal-small).

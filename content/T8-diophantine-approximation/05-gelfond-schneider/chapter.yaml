@@ -1,0 +1,5 @@
+title: The Gelfond-Schneider theorem
+budget: 28
+concepts: [gelfond-schneider-theorem, hilbert-seventh-problem, liouville-inequality, siegel-lemma, interpolation-determinant, six-exponentials-theorem]
+figures: [t8-dgsc-power, t8-dgsc-siegel, t8-dgsc-siegel-table, t8-dgsc-points, t8-dgsc-real-zeros, t8-dgsc-parameters, t8-dgsc-circles, t8-dgsc-sizes, t8-dgsc-exponentials]
+sources: [hilbert1902b, gelfond1929, siegel1929, kuzmin1930, gelfond1934, schneider1935, alaoglu1944, niven1956, lang1966, ramachandra1968, reid1970, baker1975b, laurent1994, waldschmidt2000, mathlib2026, openai2026j, sutherland2026schanuel]

@@ -117,6 +117,9 @@ Let $G = \operatorname{Aut}(\overline{\mathbb{F}}_p/\mathbb{F}_p)$. The Frobeniu
 A compatible family is a sequence $(a_n)_{n \geq 1}$ with $a_n \in \mathbb{Z}/n$ and $a_n \equiv a_m \pmod m$ whenever $m \mid n$. The **profinite integers** $\widehat{\mathbb{Z}}$ are the compatible families, added and multiplied level by level.
 :::
 
+::: lean def:igal-zhat
+:::
+
 The integer $k$ gives the family $(k \bmod n)_n$, and different integers give different families, so $\mathbb{Z} \subseteq \widehat{\mathbb{Z}}$. @sec:igal-limits shows that $\widehat{\mathbb{Z}}$ has many more elements.
 
 ::: theorem thm:igal-galois-fp (The Galois group of the algebraic closure of a finite field) {lean="none: Mathlib has no isomorphism from the Galois group of the algebraic closure of a finite field to the profinite integers"}

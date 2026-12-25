@@ -13,11 +13,17 @@ The step of the **symplectic Euler method** with $h > 0$ is $(q, p) \mapsto (q_+
 $$ p_+ = p - h\nabla U(q) , \qquad q_+ = q + h\nabla T(p_+) . $$ {#eq:cano-symplectic-euler}
 :::
 
+::: lean def:cano-symplectic-euler
+:::
+
 The only difference from Euler's method (@alg:euler-method) is that the second formula uses the new momentum. There is a second version, which first changes $q$ and then uses the new position in the kick. In this chapter the numbers belong to @eq:cano-symplectic-euler.
 
 ::: definition def:cano-stormer-verlet (Störmer-Verlet method)
 The step of the **Störmer-Verlet method** with $h > 0$ is
 $$ p_{1/2} = p - \frac{h}{2}\nabla U(q) , \qquad q_+ = q + h\nabla T(p_{1/2}) , \qquad p_+ = p_{1/2} - \frac{h}{2}\nabla U(q_+) . $$ {#eq:cano-verlet}
+:::
+
+::: lean def:cano-stormer-verlet
 :::
 
 The method is also called the leapfrog method. A one-step method is a **symplectic integrator** if each step for a Hamiltonian system is a canonical map, on the open set where the step is defined.
@@ -72,10 +78,16 @@ Two gradients of $U$ appear in the last algorithm, but the second one is the fir
 Let $U$ be smooth on an open set $W \subseteq \mathbb{R}^n$ and $T$ smooth on $\mathbb{R}^n$. For each $h$ the map @eq:cano-symplectic-euler is a canonical diffeomorphism from $W \times \mathbb{R}^n$ onto an open subset of $\mathbb{R}^{2n}$.
 :::
 
+::: lean prop:cano-euler-canonical
+:::
+
 You prove this in @exr:cano-euler-canonical.
 
 ::: proposition prop:cano-verlet-canonical (Störmer-Verlet is canonical)
 With $U$ and $T$ as before, let $S_h$ be the step @eq:cano-verlet on the open set of all $(q, p) \in W \times \mathbb{R}^n$ with $q_+ \in W$. Then $S_h$ is a canonical diffeomorphism onto its image, and its inverse is $S_{-h}$, the same formula with $-h$ in place of $h$.
+:::
+
+::: lean prop:cano-verlet-canonical
 :::
 
 You prove this in @exr:cano-verlet-composition. Compare the explicit Euler step for $n = 1$, $(q + hT'(p), p - hU'(q))$. Its derivative has the determinant $1 + h^2T''(p)U''(q)$. For the pendulum this is $1 + h^2\cos q$, which is not $1$. Near the stable rest point each step makes areas larger.

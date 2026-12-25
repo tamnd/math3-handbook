@@ -35,8 +35,8 @@ assert np.allclose(RS[i, 0] * I + RS[i, 1] * P1 + RS[i, 2] * P2, expm(A, TS[i]),
 assert abs(TS[i] - 2) < 1e-12 and math.isclose(RS[0, 0], 1)
 
 ALT = ("Three curves against t from 0 to 10. The first, r1, starts at 1 and decays. The second, r2, starts at 0, "
-       "rises to a peak near 0.5 at t about 1.4 and decays. The third, r3, starts at 0, rises more slowly to a "
-       "lower peak near t = 2.5 and decays.")
+       "rises to a peak near 0.5 at t about 1.4 and decays. The third, r3, starts at 0, rises more slowly to a lower "
+       "peak near t = 2 and decays.")
 H_IN = 2.3
 
 

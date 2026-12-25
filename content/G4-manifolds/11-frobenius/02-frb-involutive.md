@@ -10,14 +10,23 @@ The horizontal planes have the frame $\partial/\partial x$, $\partial/\partial y
 Let $\mathcal{D}$ be a distribution on $M$. An **integral manifold** of $\mathcal{D}$ is an immersed submanifold $S \subseteq M$ (@def:sie-immersed-submanifold) with $T_pS = \mathcal{D}_p$ at each $p \in S$.
 :::
 
+::: lean def:frb-integral-manifold
+:::
+
 Here $T_pS$ is the image of the tangent space of $S$ under the differential of the inclusion. The planes $z = c$ are integral manifolds of $\ker dz$, and the spheres about $0$ are integral manifolds of the planes $p^\perp$. For a field of lines, the images of the integral curves of a local frame are integral manifolds.
 
 ::: definition def:frb-integrable (Integrable distribution)
 A distribution $\mathcal{D}$ on $M$ is an **integrable distribution** when each point of $M$ lies in an integral manifold of $\mathcal{D}$.
 :::
 
+::: lean def:frb-integrable
+:::
+
 ::: definition def:frb-involutive (Involutive distribution)
 A distribution $\mathcal{D}$ on $M$ is **involutive** when for each open set $U$ and any two fields $X$, $Y$ that lie in $\mathcal{D}$ on $U$, the bracket $[X, Y]$ lies in $\mathcal{D}$ on $U$.
+:::
+
+::: lean def:frb-involutive
 :::
 
 It suffices to test a local frame $X_1, \dots, X_k$ near each point. Each field in $\mathcal{D}$ is $\sum_i f^i X_i$ near the point. By part 3 of @thm:vff-bracket-jacobi,

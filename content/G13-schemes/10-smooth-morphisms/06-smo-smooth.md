@@ -12,6 +12,9 @@ $$ A[x_1, \dots, x_n]/(f_1, \dots, f_r) \quad\text{with}\quad 0 \le r \le n \qua
 A morphism $f : X \to S$ of schemes is *smooth* at $x \in X$ if there are affine open sets $U = \operatorname{Spec} B \ni x$ and $V = \operatorname{Spec} A$ with $f(U) \subseteq V$ such that $B$ is standard smooth over $A$. The number $n - r$ is the **relative dimension** of $f$ at $x$. It is a **smooth morphism of schemes** if it is smooth at each point, and *smooth of relative dimension $d$* if in addition $n - r = d$ at each point.
 :::
 
+::: lean def:smo-smooth
+:::
+
 The set of points at which $f$ is smooth is open. The next proposition shows that $n - r$ does not depend on the presentation. The definition in [@grothendieck1967] is different: $f$ is locally of finite presentation and has the lifting property of @sec:smo-lifting. An equivalent form there is "flat, locally of finite presentation, with geometrically regular fibres". That smooth morphisms are flat is @thm:flm-smooth in Chapter 11, and we do not use it before.
 
 ::: proposition prop:smo-locally-free (Differentials of a smooth morphism)
@@ -26,6 +29,9 @@ is exact, and it splits on small open sets.
 2. The question is local. So by @def:smo-smooth we may take $S = \operatorname{Spec} A$, $Y = \operatorname{Spec} B$ and $X = \operatorname{Spec} C$, with $C = B[x_1, \dots, x_n]/(f_1, \dots, f_r)$ standard smooth over $B$. Let $D : B \to M$ be an $A$-derivation into a $C$-module. For $D(x_{r + 1}) = \dots = D(x_n) = 0$ the elements $D(x_1), \dots, D(x_r)$ must solve
 $$ f_i^D(x) + \sum_{j = 1}^{r} \frac{\partial f_i}{\partial x_j}\,D(x_j) = 0 \qquad (i = 1, \dots, r), $$
 where $f_i^D$ has the coefficients of $f_i$ after applying $D$. The matrix is invertible over $C$, so there is a solution, and $D$ extends to $C$. By @thm:smo-sequences the first map is injective and splits.
+:::
+
+::: lean prop:smo-locally-free
 :::
 
 A minor that is not $0$ at one point is enough, since we can invert it.
@@ -61,6 +67,9 @@ Let $B = \mathbb{Z}[x, y]/(y^2 - x^3 + x)$ and $X = \operatorname{Spec} B$. The 
 ::: proposition prop:smo-permanence (Base change and composition)
 1. If $X \to S$ is smooth of relative dimension $d$ and $S' \to S$ is any morphism, then $X \times_S S' \to S'$ is smooth of relative dimension $d$. In particular the fibres $X_s$ are smooth over the fields $\kappa(s)$.
 2. If $f : X \to Y$ is smooth at $x$ and $g : Y \to S$ is smooth at $f(x)$, then $g \circ f$ is smooth at $x$. The relative dimensions add up.
+:::
+
+::: lean prop:smo-permanence
 :::
 
 The proof of part 1 is short: a presentation @eq:smo-standard of $B$ over $A$ is a presentation of $B \otimes_A A'$ over $A'$, and a homomorphism of rings sends units to units. The proof of part 2 is @exr:smo-composition.

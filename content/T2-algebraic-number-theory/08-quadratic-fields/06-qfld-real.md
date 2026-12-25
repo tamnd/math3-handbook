@@ -6,7 +6,7 @@ For $d > 0$ there are infinitely many units, and the forms take values of both s
 
 ## The units
 
-::: proposition prop:qfld-units (Units of a real quadratic field)
+::: proposition prop:qfld-units (Units of a real quadratic field) {lean="none: this library has only the solutions of the Pell equation, not the units of the ring of integers"}
 Let $d > 0$ be a fundamental discriminant. There is a least unit $\varepsilon > 1$ in $\mathcal{O}_K$, and every unit is $\pm\varepsilon^k$ with exactly one $k \in \mathbb{Z}$. We have $\varepsilon = (x + y\sqrt d)/2$, where $y$ is the least positive integer for which $dy^2 - 4$ or $dy^2 + 4$ is a square $x^2$. If both are squares, which happens only for $d = 5$, then $x^2 = dy^2 - 4$.
 :::
 
@@ -16,9 +16,6 @@ By @thm:pell-existence there are positive integers with $x^2 - dy^2 = 1$, so the
 Let $\eta > 0$ be a unit, and let $\varepsilon^k \leq \eta < \varepsilon^{k + 1}$. Then $\eta\varepsilon^{-k}$ is a unit in the interval $[1, \varepsilon)$, so it is $1$. For $\eta < 0$ take $-\eta$.
 
 By @eq:qfld-integers the units $> 1$ are the numbers $(x + y\sqrt d)/2$ with $x, y \geq 1$ and $x^2 - dy^2 = \pm 4$. The parity condition holds, since $x^2 \equiv dy^2 \pmod 4$. Let $\varepsilon^k = (x_k + y_k\sqrt d)/2$. Then $y_{k+1} = (x_1y_k + y_1x_k)/2$. For $x_1 \geq 2$ this gives $y_{k+1} > y_k$, so $\varepsilon$ has the least $y$. If $x_1 = 1$, then $dy_1^2 = 5$, so $d = 5$ and $\varepsilon = (1 + \sqrt 5)/2$. If $dy^2 + 4$ and $dy^2 - 4$ are both squares, they differ by $8$, so they are $9$ and $1$, and $d = 5$ again.
-:::
-
-::: lean prop:qfld-units
 :::
 
 This is more than @thm:pell-all-solutions, which treats only the norm $1$ and only $\mathbb{Z}[\sqrt d]$. We call $\varepsilon$ the *fundamental unit* of $K$. For $d = 5, 8, 12, 13$ it is

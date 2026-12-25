@@ -9,6 +9,9 @@ Let $F \colon M \to N$ be smooth, and let $X$ and $Y$ be smooth vector fields on
 $$ dF_p(X_p) = Y_{F(p)} \qquad \text{for all } p \in M . $$ {#eq:vff-related}
 :::
 
+::: lean def:vff-related
+:::
+
 ::: example ex:vff-related-circle (The line and the circle)
 Let $F \colon \mathbb{R} \to S^1$, $F(t) = (\cos t, \sin t)$. The differential sends $d/dt$ at $t$ to the velocity of $F$ at $t$, which is $\partial_\theta$ at $F(t)$. So $d/dt$ and the rotation field $\partial_\theta$ of @ex:vff-circle are $F$-related. The field $t \, d/dt$ is related to no field of $S^1$, since the points $0$ and $2\pi$ have the same image but $d F(t\, d/dt)$ is $0$ at the first and $2\pi \, \partial_\theta$ at the second.
 :::
@@ -30,6 +33,9 @@ If $F$ is a diffeomorphism, each point of $N$ is the image of exactly one point 
 ::: definition def:vff-pushforward (Pushforward)
 Let $F \colon M \to N$ be a diffeomorphism and $X$ a smooth vector field on $M$. The **pushforward of a vector field** $X$ by $F$ is the field $F_*X$ on $N$ with
 $$ (F_*X)_q = dF_{F^{-1}(q)}\big( X_{F^{-1}(q)} \big) . $$ {#eq:vff-pushforward}
+:::
+
+::: lean def:vff-pushforward
 :::
 
 As a map $N \to TN$, $F_*X = dF \circ X \circ F^{-1}$, a composite of smooth maps by @prop:tgt-global-differential. So $F_*X$ is smooth. It is the only field on $N$ that is $F$-related to $X$. On functions, @lem:vff-related-functions gives $(F_*X)f = \big( X(f \circ F) \big) \circ F^{-1}$. In charts, the components of $F_*X$ at $F(p)$ are the Jacobian matrix of the local representative of $F$ applied to the components of $X$ at $p$.

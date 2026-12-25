@@ -1,7 +1,7 @@
 ---
 title: Dạng chuẩn Hermite
 source: content/A6-modules/04-pid-modules-at-work/03-pidm-hermite.md
-source_hash: "28000e2a"
+source_hash: "b1a5525a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Một ma trận nguyên $H$ cỡ $m \times n$ có **dạng chuẩn Hermite** khi
 2. phần tử khác không đầu tiên của hàng $i$, tức phần tử trụ của hàng đó, nằm ở cột $j_i$, với $j_1 < j_2 < \dots < j_r$;
 3. mỗi phần tử trụ đều dương;
 4. các phần tử phía trên mỗi phần tử trụ đã được rút gọn: $0 \leq h_{k j_i} < h_{i j_i}$ với $k < i$.
+:::
+
+::: lean def:pidm-hermite-form
 :::
 
 Điều kiện 1 và 2 tạo thành một dạng bậc thang, nên các phần tử phía dưới mỗi phần tử trụ bằng $0$. Số nguyên $r$ là hạng của $H$, và các hàng khác không độc lập tuyến tính. Trên $\mathbb{Z}$, nói chung các phép biến đổi hàng không biến được một phần tử trụ thành $1$, và điều kiện 4 thay “các phần tử phía trên một phần tử trụ bằng $0$” bằng “chúng là các số dư modulo phần tử trụ”.
@@ -104,7 +107,7 @@ Trong $\mathbb{Z}^3$, cách đếm tương tự dùng được với các ma tr�
 
 Dạng chuẩn Smith giải được các phương trình tuyến tính với nghiệm nguyên. Cho $R$ là một miền iđêan chính, $A$ là một ma trận cỡ $m \times n$ trên $R$ và $b \in R^m$. Ta tìm mọi $x \in R^n$ với $Ax = b$.
 
-::: theorem thm:pidm-integer-systems (Hệ phương trình tuyến tính trên một miền iđêan chính)
+::: theorem thm:pidm-integer-systems (Hệ phương trình tuyến tính trên một miền iđêan chính) {lean="none: thư viện này chưa phát biểu tiêu chuẩn chia hết và dạng của các nghiệm"}
 Cho $D = PAQ$ là dạng chuẩn Smith của $A$, với các phần tử đường chéo khác không $d_1, \dots, d_r$, và cho $c = Pb$.
 
 1. Hệ $Ax = b$ có nghiệm trong $R^n$ khi và chỉ khi $d_i \mid c_i$ với $i \leq r$ và $c_i = 0$ với $r < i \leq m$.

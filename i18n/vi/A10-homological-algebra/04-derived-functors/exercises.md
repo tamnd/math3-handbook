@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/04-derived-functors/exercises.md
-source_hash: "95a9737e"
+source_hash: "e925e97e"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,4 +108,7 @@ example {C D : Type*} [Category C] [Category D] [Abelian C] [Abelian D]
     Nonempty (F.rightDerived 0 ≅ F) := by
   sorry
 ```
+:::
+
+::: lean exr:drvf-lean-zero
 :::

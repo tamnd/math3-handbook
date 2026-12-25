@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/05-properties-of-morphisms/exercises.md
-source_hash: "6b98f7e6"
+source_hash: "06767952"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ Cho $h : \mathbb{A}^2 \to \mathbb{A}^2$ là $(x, y) \mapsto (xy, x^2y + x)$ vớ
 
 ::: exercise exr:mph-lean {level=2 lean=true}
 Phát biểu và chứng minh phần 3 của @prop:mph-finite-local trong Lean: một cấu xạ giữa các lược đồ là hữu hạn khi và chỉ khi nó là nguyên và có kiểu hữu hạn địa phương. Từ “địa phương” không tạo ra khác biệt nào, vì một cấu xạ nguyên là afin và do đó là tựa compact.
+:::
+
+::: lean exr:mph-lean
 :::
 
 ::: exercise exr:mph-normal-not-geometric {level=3}

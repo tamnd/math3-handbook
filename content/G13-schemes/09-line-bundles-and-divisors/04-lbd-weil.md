@@ -10,6 +10,9 @@ In this section $X$ is a Noetherian integral normal scheme with the function fie
 A **prime divisor on a scheme** $X$ is a closed integral subscheme $Y$ of codimension $1$. A **Weil divisor** on $X$ is an element $D = \sum_Y n_Y Y$ of the free abelian group $\operatorname{Div}(X)$ on the prime divisors: $n_Y \in \mathbb{Z}$, and only finitely many $n_Y$ are not $0$. The divisor $D$ is *effective*, $D \geq 0$, if all $n_Y \geq 0$.
 :::
 
+::: lean def:lbd-weil
+:::
+
 A closed integral subscheme is determined by its generic point. So prime divisors correspond to the points $y$ with $\dim\mathcal{O}_{X, y} = 1$. Such a local ring is Noetherian and integrally closed. So it is a discrete valuation ring (@thm:dede-dvr), with a valuation $v_Y : K^\times \to \mathbb{Z}$. We call $v_Y(f)$ the *order* of $f$ along $Y$. If it is positive, then $f$ has a zero along $Y$, and if it is negative, a pole.
 
 ::: lemma lem:lbd-finite (Finitely many zeros and poles) {lean="none: the proof is long and is left to a later pass"}

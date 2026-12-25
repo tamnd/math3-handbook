@@ -10,6 +10,9 @@ $$ (as)|_V = a|_V \, s|_V \qquad \text{for } V \subseteq U,\ a \in \mathcal{O}_X
 A *morphism* $\varphi : \mathcal{F} \to \mathcal{G}$ of $\mathcal{O}_X$-modules is a morphism of sheaves such that each $\varphi_U$ is $\mathcal{O}_X(U)$-linear. An $\mathcal{O}_X$-*submodule* of $\mathcal{F}$ is a subsheaf $\mathcal{F}'$ such that each $\mathcal{F}'(U)$ is a submodule of $\mathcal{F}(U)$.
 :::
 
+::: lean def:qcoh-module
+:::
+
 The structure sheaf $\mathcal{O}_X$ is an $\mathcal{O}_X$-module. The stalk $\mathcal{F}_x$ is a module over $\mathcal{O}_{X, x}$, by $a_x s_x = (as)_x$. We write $\mathcal{F}|_U$ for the restriction to an open set $U$. It is a module over $\mathcal{O}_U = \mathcal{O}_X|_U$.
 
 Which constructions with sheaves of abelian groups give $\mathcal{O}_X$-modules? The kernel of a morphism $\varphi$ is $U \mapsto \ker \varphi_U$, and this is a submodule. For the cokernel and the image we need the sheafification of a presheaf $\mathcal{P}$ of $\mathcal{O}_X$-modules. A section of the sheafification over $U$ is a family of germs $(p_x)_{x \in U}$ that comes locally from sections of $\mathcal{P}$ (@thm:shv-sheafification). If $a \in \mathcal{O}_X(U)$, then $(a_x p_x)_x$ is again such a family. So the sheafification is an $\mathcal{O}_X$-module, and each morphism from $\mathcal{P}$ to an $\mathcal{O}_X$-module factors through it by a linear map.
@@ -20,6 +23,9 @@ Let $X$ be a ringed space. The kernel, the image and the cokernel of a morphism 
 
 ::: proof
 We have seen the first claim. The universal properties of kernel and cokernel hold for linear maps, since the maps that they give are linear. A morphism that is an isomorphism of sheaves of abelian groups has a linear inverse. So the axioms of an [[abelian-category|abelian category]] follow from those for sheaves of abelian groups, and so does the test on stalks (@thm:shv-abelian).
+:::
+
+::: lean prop:qcoh-abelian
 :::
 
 The *direct sum* $\bigoplus_i \mathcal{F}_i$ is the sheafification of $U \mapsto \bigoplus_i \mathcal{F}_i(U)$. For finitely many summands this presheaf is a sheaf already. Its stalks are the direct sums of the stalks, and a morphism from it is a family of morphisms $\mathcal{F}_i \to \mathcal{G}$.
@@ -59,6 +65,9 @@ In the other direction the inverse image $f^{-1}\mathcal{G}$ of an $\mathcal{O}_
 The **pullback of a sheaf of modules** $\mathcal{G}$ on $Y$ under $f : X \to Y$ is the $\mathcal{O}_X$-module $f^\ast \mathcal{G} = \mathcal{O}_X \otimes_{f^{-1}\mathcal{O}_Y} f^{-1}\mathcal{G}$.
 :::
 
+::: lean def:qcoh-pullback
+:::
+
 By @eq:lrs-pullback-stalk and @eq:qcoh-tensor-stalk its stalks are
 $$ (f^\ast \mathcal{G})_x = \mathcal{O}_{X, x} \otimes_{\mathcal{O}_{Y, f(x)}} \mathcal{G}_{f(x)} . $$ {#eq:qcoh-pullback-stalk}
 For the inclusion of an open set $U$ the pullback is the restriction $\mathcal{G}|_U$. A section $t$ of $\mathcal{G}$ over $V$ gives the section $f^\ast t = 1 \otimes t$ of $f^\ast \mathcal{G}$ over $f^{-1}(V)$.
@@ -73,6 +82,9 @@ It sends $\varphi$ to the morphism $t \mapsto \varphi(f^\ast t)$.
 For sheaves of abelian groups, @thm:shv-image-adjunction gives a natural bijection between the morphisms $\psi : \mathcal{G} \to f_\ast \mathcal{F}$ and the morphisms $\varphi_0 : f^{-1}\mathcal{G} \to \mathcal{F}$. On germs it is $\varphi_0(t_{f(x)}) = \psi(t)_x$ for $x \in X$. Now $\psi$ is $\mathcal{O}_Y$-linear when $\psi(bt) = f^\flat(b)\psi(t)$ for all sections $b, t$. Two sections of $\mathcal{F}$ are equal when their germs are. So this says $\varphi_0(b_{f(x)} t_{f(x)}) = f^\flat(b)_x\, \varphi_0(t_{f(x)})$ for all $x$, that is, $\varphi_0$ is linear over $f^{-1}\mathcal{O}_Y$. By the universal property of the tensor product such a $\varphi_0$ is the same as an $\mathcal{O}_X$-linear map $\varphi : f^\ast\mathcal{G} \to \mathcal{F}$, with $\varphi(a \otimes t) = a\varphi_0(t)$.
 :::
 
+::: lean prop:qcoh-adjunction
+:::
+
 ::: proposition prop:qcoh-pullback-rules (Rules for the pullback)
 Let $f : X \to Y$ be a morphism of ringed spaces.
 
@@ -85,6 +97,9 @@ Let $f : X \to Y$ be a morphism of ringed spaces.
 1. The first claim is $\mathcal{O}_X \otimes_{f^{-1}\mathcal{O}_Y} f^{-1}\mathcal{O}_Y = \mathcal{O}_X$. By @eq:qcoh-adjunction a morphism from $f^\ast \mathcal{G}$ is a morphism from $\mathcal{G}$, and the universal properties of cokernels and direct sums are about morphisms from them.
 2. The bilinear maps $(t, t') \mapsto f^\ast t \otimes f^\ast t'$ give a morphism $\mathcal{G} \otimes \mathcal{G}' \to f_\ast(f^\ast\mathcal{G} \otimes f^\ast\mathcal{G}')$, so a morphism from $f^\ast(\mathcal{G} \otimes \mathcal{G}')$. On the stalks it is the isomorphism $B \otimes_A (M \otimes_A M') \cong (B \otimes_A M) \otimes_B (B \otimes_A M')$. For the second claim, $(g \circ f)_\ast = g_\ast f_\ast$, and an adjoint functor is unique up to isomorphism (@thm:adj-unique).
 3. If $\mathcal{G}|_V \cong \mathcal{O}_V^r$, then the pullback is $\mathcal{O}^r$ on $f^{-1}(V)$ by part 1.
+:::
+
+::: lean prop:qcoh-pullback-rules
 :::
 
 The pullback does not keep kernels, because the tensor product of modules does not. The direct image keeps kernels but not cokernels (@prop:lrs-exact, @ex:lrs-not-exact).

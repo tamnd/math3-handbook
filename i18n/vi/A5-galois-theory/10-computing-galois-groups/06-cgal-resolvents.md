@@ -1,7 +1,7 @@
 ---
 title: Giải thức
 source: content/A5-galois-theory/10-computing-galois-groups/06-cgal-resolvents.md
-source_hash: "3d6419aa"
+source_hash: "5ea5e716"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Với $F \in K[x_1, \dots, x_n]$ và $\tau \in S_n$, viết $\tau F$ cho đa th�
 Cho $f \in K[x]$ tách được, bậc $n$, với các nghiệm $\alpha_1, \dots, \alpha_n$. Cho $F \in K[x_1, \dots, x_n]$ có nhóm con ổn định $H$ trong $S_n$, và cho $\tau_1H, \dots, \tau_mH$ là các lớp kề của $H$. **Giải thức của đa thức** $f$ ứng với $F$ là
 $$ R_F(y) = \prod_{k=1}^m \big(y - (\tau_kF)(\alpha_1, \dots, \alpha_n)\big) , $$
 có bậc $m = [S_n : H]$.
+:::
+
+::: lean def:cgal-resolvent
 :::
 
 Mọi $\sigma \in S_n$ hoán vị các lớp kề $\tau_kH$ bằng phép nhân trái. Vậy các hệ số của $R_F$ là các đa thức đối xứng theo các $\alpha_i$, và chúng nằm trong $K$ theo @cor:splf-symmetric-roots. Với $F = \delta = \prod_{i<j}(x_i - x_j)$, nhóm con ổn định là $A_n$, các lớp kề cho $\pm\delta$, và $R_F = y^2 - \delta^2$, tức là $y^2 - \Delta$ với $f$ monic. Với $F = x_1x_2 + x_3x_4$, nhóm con ổn định là nhóm $D_4$ của @sec:cgal-quartics, và $R_F$ là giải thức bậc ba.

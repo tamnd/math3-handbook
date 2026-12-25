@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.55pt" height="140.19pt" viewBox="0 0 296.55 140.19">
 <!-- figure n1-logistic from figs/N1/n1-logistic.py, function logistic; fig:ode-logistic -->
-<metadata id="m3-figure">{"name": "n1-logistic", "source": "figs/N1/n1-logistic.py", "function": "logistic", "labels": ["fig:ode-logistic"], "sha256": "93627281e6fb0bae5982572521aaf107f277e3ee18b69cd26bfd0060b02e9cb7", "alt": "Five curves on [0, 8]. The three that start at 0.02, 0.1 and 0.5 rise in the shape of an S and level off at the dashed line y = 1; the curve from 0.02 crosses the dashed line y = 1/2 at t = 3.89. The two that start at 1.5 and 2 fall to the line y = 1."}</metadata>
+<metadata id="m3-figure">{"name": "n1-logistic", "source": "figs/N1/n1-logistic.py", "function": "logistic", "labels": ["fig:ode-logistic"], "sha256": "a7ecbdcfd8d8cd2cbb5332abb4266ff9fb90fe745d483ea4dbd98e65c851b13c", "alt": "Five curves on [0, 8]. The three that start at 0.02, 0.1 and 0.5 rise and level off at the dashed line y = 1, the first two of them in the shape of an S; the curve from 0.02 crosses the dashed line y = 1/2 at t = 3.89. The two that start at 1.5 and 2 fall to the line y = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

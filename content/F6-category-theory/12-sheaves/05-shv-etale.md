@@ -46,6 +46,9 @@ For a set $A$, the stalks of the constant presheaf $P_A$ are all $A$, and the ge
 Let $A$ be a set. The **constant sheaf** $\underline{A}$ on $X$ has as its sections over $U$ the locally constant functions $U \to A$, the continuous maps for the discrete topology on $A$. A sheaf $F$ is a **locally constant sheaf** when each point has an open neighbourhood $U$ such that the restriction of $F$ to the open subsets of $U$ is isomorphic to a constant sheaf.
 :::
 
+::: lean def:shv-constant
+:::
+
 With $A$ discrete, $\underline{A} = C(-, A)$, so it is a sheaf by @prop:shv-continuous. When $U$ has the [[top-component|components]] $U_1, \dots, U_n$, each open, a locally constant function is a choice of one value on each component, and $\underline{A}(U) \cong A^n$. @fig:shv-etale draws the étalé space of $\underline{\{0, 1\}}$ on $\mathbb{R}$.
 
 ::: figure fig:shv-etale {fig=f6-shv-etale width=0.95}

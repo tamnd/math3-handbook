@@ -1,7 +1,7 @@
 ---
 title: Những gì còn đúng từ A4
 source: content/A6-modules/01-modules-over-rings/04-lmod-carry-over.md
-source_hash: "b7607ec8"
+source_hash: "ab50fa76"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Môđun con sinh bởi một tập con $S$ là tập các tổng hữu hạn $r_
 
 Khi $M$ hữu hạn và vành được cho bởi một vài phần tử sinh tác động lên $M$, ta có thể tính môđun con sinh bởi một tập bằng cách lấy bao đóng của tập đó đối với phép cộng và đối với các phần tử sinh. Làm việc này lần lượt cho từng phần tử, ta liệt kê được mọi môđun con.
 
-::: algorithm alg:lmod-submodules (Các môđun con của một môđun hữu hạn)
+::: algorithm alg:lmod-submodules (Các môđun con của một môđun hữu hạn) {lean="none: thư viện này chỉ có một bước của thuật toán"}
 Đầu vào: một nhóm abel hữu hạn $M$ và các ánh xạ $g_1, \dots, g_s$ của $M$ sinh ra tác động của vành. Đầu ra: danh sách các môđun con của $M$.
 
 1. Bắt đầu danh sách với môđun con không.

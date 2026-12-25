@@ -10,6 +10,9 @@ The map $z \mapsto z^2$ of $\mathbb{C}$ is a covering outside $0$: each small di
 A morphism $f : X \to S$ is *étale* at $x$ if it is smooth at $x$ of relative dimension $0$. It is *unramified* at $x$ if it is locally of finite type near $x$ and $(\Omega_{X/S})_x = 0$. It is an **étale morphism** or an **unramified morphism of schemes** if it is so at each point.
 :::
 
+::: lean def:smo-etale
+:::
+
 So étale means that $X$ is locally given by $n$ equations in $n$ unknowns, with an invertible Jacobian determinant. An étale morphism is unramified, by @prop:smo-locally-free. For "unramified" the Stacks project asks for "locally of finite type" as we do [@stacksproject2026], and [@grothendieck1967] asks for "locally of finite presentation". Over a locally Noetherian base this is the same.
 
 ::: proposition prop:smo-unramified (Unramified at a point) {lean="none: the proof is long and is left to a later pass"}

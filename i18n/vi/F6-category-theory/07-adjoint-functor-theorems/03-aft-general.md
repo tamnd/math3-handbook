@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm tử liên hợp tổng quát
 source: content/F6-category-theory/07-adjoint-functor-theorems/03-aft-general.md
-source_hash: "e32a0110"
+source_hash: "b6030b96"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,6 +112,9 @@ là tích của phạm trù dấu phẩy $(x \downarrow G)$, vì bước cân b�
 4. | nếu $x \not\le G(m)$, dừng: không có liên hợp trái
 5. | đặt $F(x) = m$
 6. kiểm tra rằng $x \le G(y)$ khi và chỉ khi $F(x) \le y$, với mọi $x$ và $y$
+:::
+
+::: lean alg:aft-poset
 :::
 
 Khi $G$ bảo toàn các cận dưới lớn nhất, $G(m)$ là cận dưới lớn nhất của $G(T_x)$, nên $x \le G(m)$ và bước 4 không dừng. Khi đó $m$ là phần tử nhỏ nhất của $T_x$, nên @alg:aft-poset trả về cùng một ánh xạ như @alg:adj-galois. Bước 2 tốn $O(|Q|)$ phép so sánh cho mỗi $x$. Ở bước 3, `Meet` so sánh mỗi phần tử của $Q$ với toàn bộ $T_x$, tốn $O(|Q|^2)$ phép so sánh. Bước 6 tốn $O(|P| \, |Q|)$, nên cả thuật toán tốn thời gian $O(|P| \, |Q|^2)$. Đây là vòng lặp.

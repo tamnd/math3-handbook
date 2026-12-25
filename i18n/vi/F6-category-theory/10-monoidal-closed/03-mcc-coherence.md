@@ -1,7 +1,7 @@
 ---
 title: Tính nhất quán và hàm tử monoidal
 source: content/F6-category-theory/10-monoidal-closed/03-mcc-coherence.md
-source_hash: "fe28db01"
+source_hash: "d0b1b8ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Với các không gian vectơ, gói kiểm tra ngũ giác bằng ma trận.
 2. đặt $P = \alpha_{U, V, W \otimes X} \, \alpha_{U \otimes V, W, X}$
 3. đặt $Q = (1_U \otimes \alpha_{V, W, X}) \, \alpha_{U, V \otimes W, X} \, (\alpha_{U, V, W} \otimes 1_X)$, với $\otimes$ tính theo @alg:mcc-kronecker
 4. trả về $P = Q$ hay không
+:::
+
+::: lean alg:mcc-pentagon
 :::
 
 Với $N$ là tích của bốn số chiều, ba phép nhân ma trận tốn $O(N^3)$ phép tính. Câu trả lời là “có” với mọi số chiều, theo @sec:mcc-monoidal, và hàm `Pentagon` xác nhận điều này cho @fig:mcc-pentagon và cho các không gian phân bậc của @sec:mcc-braided.

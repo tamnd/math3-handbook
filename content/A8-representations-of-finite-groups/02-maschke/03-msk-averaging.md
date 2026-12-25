@@ -10,6 +10,9 @@ $$ e = \frac{1}{|G|} \sum_{g \in G} g . $$
 On a representation $V$ it acts by the **averaging operator** $\rho(e) = \frac{1}{|G|}\sum_g \rho(g)$, also called the Reynolds operator.
 :::
 
+::: lean def:msk-averaging
+:::
+
 The element $e$ is $N/|G|$, for the $N$ of @prop:msk-converse. It has three properties.
 
 1. $he = e = eh$ for every $h \in G$, since $hg$ and $gh$ run over $G$ when $g$ does. So $e$ commutes with every element of $k[G]$, and $e$ is central.
@@ -35,6 +38,9 @@ $$ \dim V^G = \frac{1}{|G|}\sum_{g \in G} \operatorname{tr}\rho(g) . $$ {#eq:msk
 
 ::: proof
 By the third property, $\rho(e)$ is a projection with image $V^G$. In a basis made of a basis of $V^G$ followed by a basis of $\ker\rho(e)$, its matrix is diagonal with $\dim V^G$ ones and then zeros. So $\operatorname{tr}\rho(e) = \dim V^G$, as an element of $k$. The trace is linear, so $\operatorname{tr}\rho(e) = \frac{1}{|G|}\sum_g \operatorname{tr}\rho(g)$. In characteristic $0$ the integer $\dim V^G$ is determined by its image in $k$.
+:::
+
+::: lean prop:msk-invariants-dim
 :::
 
 In characteristic $p \nmid |G|$ the same proof gives the formula as an equation in $k$, so it gives $\dim V^G$ only mod $p$. The function $g \mapsto \operatorname{tr}\rho(g)$ is the character of $\rho$, and this is its first appearance in the book. Chapter 3 shows that it decides $V$ up to equivalence over $\mathbb{C}$.

@@ -1,7 +1,7 @@
 ---
 title: Các trường bậc hai và các mở rộng abel
 source: content/A5-galois-theory/07-cyclotomic/06-cycl-quadratic.md
-source_hash: "95653845"
+source_hash: "a7cc34c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Viết $\lvert d\rvert = 2^k p_1 \cdots p_r$ với $k \in \{0, 1\}$ và các s�
 
 ::: definition def:cycl-abelian-extension (Mở rộng abel)
 Một mở rộng Galois hữu hạn $L/K$ là một **mở rộng abel** khi nhóm Galois $\operatorname{Gal}(L/K)$ của nó là abel.
+:::
+
+::: lean def:cycl-abelian-extension
 :::
 
 Mọi trường con $E$ của $\mathbb{Q}(\zeta_n)$ đều là một mở rộng abel của $\mathbb{Q}$. Nhóm của nó là một thương của nhóm abel $(\mathbb{Z}/n\mathbb{Z})^\times$ theo phần 3 của @thm:ftgt-fundamental. Các trường bậc hai, $\mathbb{Q}(\cos(2\pi/7))$, và trường $\mathbb{Q}(\xi_0)$ bậc 4 bên trong $\mathbb{Q}(\zeta_{17})$ là các ví dụ. Trường phân rã của $x^3 - 2$ không abel: nhóm của nó là $S_3$ (@prop:ftgt-s3). Vậy nó không nằm trong trường chia đường tròn nào.

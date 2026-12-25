@@ -1,7 +1,7 @@
 ---
 title: "Dưới gradient"
 source: content/C4-optimization/02-convex-functions/05-cvxf-subgradients.md
-source_hash: "af98903a"
+source_hash: "4c5b8ec9"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Theo ngôn ngữ của Chương 1, $g$ là một dưới gradient tại $x$ khi 
 
 Dưới vi phân $\partial f(x)$ là giao của các nửa không gian đóng của $\mathbb{R}^n$, mỗi nửa không gian ứng với một $y$, nên nó đóng và lồi. Nó có thể rỗng tại một điểm của miền xác định: hàm $f(x) = -\sqrt{x}$ với $x \ge 0$ và $+\infty$ với $x < 0$ không có dưới gradient tại $0$, vì $-\sqrt{x} \ge gx$ sai với $x > 0$ nhỏ.
 
-::: theorem thm:cvxf-subgradient-exists (Dưới gradient tồn tại tại các điểm trong)
+::: theorem thm:cvxf-subgradient-exists (Dưới gradient tồn tại tại các điểm trong) {lean="none: Mathlib không có kết quả về sự tồn tại của dưới gradient của hàm lồi"}
 Cho $x$ là một điểm trong của $\operatorname{dom} f$. Khi đó $\partial f(x)$ khác rỗng và bị chặn.
 :::
 
@@ -66,7 +66,7 @@ là nón pháp tuyến của $C$ tại $x$, mà Chương 3 nghiên cứu (@exr:c
 
 ## Phép tính dưới vi phân
 
-::: proposition prop:cvxf-subdifferential-rules (Các quy tắc cho dưới vi phân)
+::: proposition prop:cvxf-subdifferential-rules (Các quy tắc cho dưới vi phân) {lean="none: quy tắc tổng cần một lập luận tách cho dưới vi phân mà Mathlib không có"}
 Cho $f_1, f_2$ lồi và hữu hạn trên toàn bộ $\mathbb{R}^n$, và cho $c > 0$.
 
 1. $\partial (c f_1)(x) = c \, \partial f_1(x)$.

@@ -121,6 +121,9 @@ example (R : Type*) [CommRing R] (f g : R) :
 ```
 :::
 
+::: lean exr:aff-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend how a number can be a function, and what the pole of $7/12$ at $3$ is.

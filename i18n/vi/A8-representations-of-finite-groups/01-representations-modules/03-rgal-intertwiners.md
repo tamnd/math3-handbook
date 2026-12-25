@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ đan xen"
 source: content/A8-representations-of-finite-groups/01-representations-modules/03-rgal-intertwiners.md
-source_hash: "f55e5780"
+source_hash: "9f60d392"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ reviewed_by: ""
 Cho $(V, \rho)$ và $(W, \sigma)$ là các biểu diễn của $G$ trên $k$. Một **ánh xạ đan xen** là một ánh xạ tuyến tính $f: V \to W$ với $f\rho(g) = \sigma(g)f$ cho mọi $g \in G$. Chúng tạo thành một không gian con $\operatorname{Hom}_G(V, W)$ của $\operatorname{Hom}(V, W)$. Nếu một ánh xạ đan xen là song ánh, thì $V$ và $W$ là **các biểu diễn tương đương**, và ta viết $V \cong W$.
 :::
 
+::: lean def:rgal-intertwining
+:::
+
 Trong các cơ sở, hai biểu diễn ma trận $\rho$ và $\sigma$ bậc $n$ là tương đương khi có cùng một ma trận khả nghịch $P$ với $\sigma(g) = P\rho(g)P^{-1}$ cho mọi $g$. Vậy hai dạng ma trận của tam giác trong @sec:rgal-opening là tương đương. Hai biểu diễn bậc $1$ chỉ tương đương khi chúng bằng nhau, vì các ma trận $1 \times 1$ giao hoán với nhau. Chẳng hạn, các biểu diễn $g \mapsto \omega$ và $g \mapsto \omega^2$ của $C_3$, với $\omega = e^{2\pi i/3}$, không tương đương.
 
 ::: definition def:rgal-subrepresentation (Biểu diễn con)
 Một **biểu diễn con** của $(V, \rho)$ là một không gian con $U$ với $\rho(g)U \subseteq U$ cho mọi $g \in G$.
+:::
+
+::: lean def:rgal-subrepresentation
 :::
 
 Các ánh xạ $\rho(g)$ thu hẹp về $U$ và cho một biểu diễn của $G$ trên $U$. Trong $k^n$ với tác động hoán vị của $S_n$, đường thẳng sinh bởi $(1, \dots, 1)$ và không gian con $V_0$ của @sec:rgal-examples là các biểu diễn con.
@@ -28,10 +34,16 @@ Cho $f: V \to W$ là một ánh xạ đan xen. Khi đó $\ker f$ là một biể
 Nếu $f(v) = 0$, thì $f(\rho(g)v) = \sigma(g)f(v) = 0$, nên $\rho(g)v \in \ker f$. Nếu $w = f(v)$, thì $\sigma(g)w = f(\rho(g)v)$ nằm trong $\operatorname{im} f$. Nếu $f$ là song ánh, thì $f^{-1}\sigma(g) = f^{-1}\sigma(g)ff^{-1} = f^{-1}f\rho(g)f^{-1} = \rho(g)f^{-1}$.
 :::
 
+::: lean prop:rgal-kernel-image
+:::
+
 ## Biểu diễn bất khả quy
 
 ::: definition def:rgal-irreducible (Biểu diễn bất khả quy)
 Một biểu diễn $V$ là một **biểu diễn bất khả quy** nếu $V \ne 0$ và các biểu diễn con duy nhất của nó là $0$ và $V$.
+:::
+
+::: lean def:rgal-irreducible
 :::
 
 Mọi biểu diễn bậc $1$ đều bất khả quy. Biểu diễn hoán vị $k^n$ với $n \ge 2$ thì không, vì nó chứa đường thẳng của $(1, \dots, 1)$. Mặt phẳng của tam giác là trường hợp đầu tiên cần một lập luận.

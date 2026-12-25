@@ -1,7 +1,7 @@
 ---
 title: "Không gian xạ ảnh và lược đồ Grassmann"
 source: content/G13-schemes/12-functor-of-points/04-fop-grassmannian.md
-source_hash: "93c6bd07"
+source_hash: "f092489f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trên một trường $K$, điểm $(a_0 : \dots : a_n)$ cho ánh xạ $q(v) = \
 
 ::: definition def:fop-grassmannian (Hàm tử Grassmann)
 Cho $0 \le r \le n$. Một môđun con $\mathcal{W} \subseteq \mathcal{O}_T^n$ là *hạng tử trực tiếp địa phương hạng* $r$ nếu $T$ có một phủ mở gồm các tập $V$ với tính chất sau. Môđun $\mathcal{W}|_V$ tự do hạng $r$, và $\mathcal{O}_V^n = \mathcal{W}|_V \oplus \mathcal{W}'$ với một môđun con tự do $\mathcal{W}'$. Gọi $\operatorname{Gr}(r, n)(T)$ là tập các môđun con này. Một cấu xạ $g : T' \to T$ gửi $\mathcal{W}$ đến $g^\ast\mathcal{W}$. **Lược đồ Grassmann** $\operatorname{Gr}(r, n)$ là lược đồ biểu diễn hàm tử này. Nó tồn tại theo @thm:fop-grassmannian.
+:::
+
+::: lean def:fop-grassmannian
 :::
 
 Kéo lùi xác định được là nhờ tổng trực tiếp: môđun $g^\ast\mathcal{O}_T^n = \mathcal{O}_{T'}^n$ là tổng trực tiếp của các kéo lùi, nên $g^\ast\mathcal{W}$ lại là một môđun con. Chỉ cần đòi hỏi rằng $\mathcal{O}_T^n/\mathcal{W}$ là tự do địa phương hạng $n - r$. Khi đó ánh xạ thương chẻ ra một cách địa phương, và $\mathcal{W}$ là hạng tử trực tiếp địa phương, nên nó cũng tự do địa phương (@prop:flt-projective). Các điểm với giá trị trong $K$, với một trường $K$, là các không gian con $r$ chiều trong $K^n$, như trong G7 (@def:grsm-variety).

@@ -1,7 +1,7 @@
 ---
 title: "Ký hiệu Hilbert"
 source: content/T5-local-fields/11-hilbert-symbol/04-lqfm-symbol.md
-source_hash: "c7f142c4"
+source_hash: "629ba8d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bây giờ ta xét các dạng hạng $3$. Nếu nhân $ax^2 + by^2 + cz^2$ vớ
 Cho $K$ là một trường địa phương có đặc số khác $2$, hoặc $K = \mathbb{R}$, hoặc $K = \mathbb{C}$. Với $a, b \in K^\times$, **ký hiệu Hilbert** là
 $$ (a, b) = \begin{cases} 1 & \text{nếu } z^2 = ax^2 + by^2 \text{ có một nghiệm } (x, y, z) \neq (0, 0, 0) \text{ trong } K^3 , \\ -1 & \text{nếu không.} \end{cases} $$ {#eq:lqfm-symbol}
 Với một chỗ $v$ của $\mathbb{Q}$ và $a, b \in \mathbb{Q}^\times$, ta viết $(a, b)_v$ để chỉ ký hiệu trong $\mathbb{Q}_v$, trong đó $\mathbb{Q}_\infty = \mathbb{R}$.
+:::
+
+::: lean def:lqfm-symbol
 :::
 
 Vậy $(a, b) = 1$ có nghĩa là dạng $\langle a, b, -1 \rangle$ đẳng hướng. Theo @cor:lqfm-represents, điều này tương đương với việc dạng $\langle a, b \rangle$ biểu diễn $1$. Có ba quy tắc thấy được ngay. Ký hiệu này đối xứng, $(a, b) = (b, a)$. Nó chỉ phụ thuộc vào các lớp của $a$ và $b$ modulo bình phương. Ngoài ra, $(1, b) = 1$ với mọi $b$. Khi hạng bằng $3$, ta có quy tắc

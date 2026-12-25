@@ -8,6 +8,9 @@ title: Quasi-isomorphisms
 Let $\mathcal{A}$ be abelian. A morphism of complexes $f\colon A \to B$ is a **quasi-isomorphism** when $H^i(f)$ is an isomorphism for every $i$.
 :::
 
+::: lean def:chcx-quasi-isomorphism
+:::
+
 So $C$ is acyclic exactly when $0 \to C$ is a quasi-isomorphism. Two composable morphisms and their composite have the property of *two out of three*: if two of them are quasi-isomorphisms, so is the third. A homotopy equivalence is a quasi-isomorphism, since $H^i$ is a functor on $\mathsf{K}(\mathcal{A})$. The converse is false.
 
 ::: example ex:chcx-no-inverse (A quasi-isomorphism without an inverse)

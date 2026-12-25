@@ -17,6 +17,9 @@ Let $\mathcal{A}$ have enough injectives, and let $\mathsf{K}^+(\operatorname{In
 Part 1 is @prop:dcat-hom with @lem:resl-acyclic-maps. So the functor in part 2 is fully faithful. An object of $\mathsf{D}^+(\mathcal{A})$ is isomorphic to a complex $X$ that is bounded below, by @eq:dcat-truncation. By @thm:resl-complex-injective there is a quasi-isomorphism from $X$ to a complex of injective objects that is bounded below. So every object is isomorphic to one in the image. The cone of a morphism in $\mathsf{K}^+(\operatorname{Inj}\mathcal{A})$ has injective terms and is bounded below, so $\mathsf{K}^+(\operatorname{Inj}\mathcal{A})$ is a triangulated subcategory, and the functor is the restriction of $Q$.
 :::
 
+::: lean thm:dcat-injectives
+:::
+
 @fig:dcat-injectives shows the content of the theorem.
 
 ::: figure fig:dcat-injectives {fig=a10-dcat-injectives width=0.95}

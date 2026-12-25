@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ động lượng"
 source: content/C8-classical-mechanics/05-symmetry-noether/04-symn-momentum-map.md
-source_hash: "b07d319b"
+source_hash: "a7d499ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Tác động này có **ánh xạ động lượng** là ánh xạ $J \colon TQ 
 $$ \langle J(p, v), \xi\rangle = \Bigl\langle\frac{\partial L}{\partial v}(p, v), \xi_Q(p)\Bigr\rangle , \qquad \xi \in \mathfrak{g} . $$ {#eq:symn-momentum-map}
 :::
 
+::: lean def:symn-momentum-map
+:::
+
 Với mỗi $\xi$, số $\langle J, \xi\rangle$ là hàm $I_{\xi_Q}$ của @def:symn-noether-integral. Định nghĩa không cần $G$ giữ nguyên $L$. Định lý tiếp theo thì cần.
 
 ::: theorem thm:symn-momentum-map (Ánh xạ động lượng không đổi trên các chuyển động)
@@ -27,6 +30,9 @@ Cho $G$ tác động lên $Q$ và giữ nguyên $L$. Khi đó $J$ không đổi 
 
 ::: proof
 Cố định $\xi \in \mathfrak{g}$. Theo @thm:lgp-exponential, $s \mapsto \exp(s\xi)$ là một nhóm con một tham số của $G$. Vậy $h_s(p) = \exp(s\xi) \cdot p$ là một nhóm một tham số các đối xứng với phần tử sinh $\xi_Q$. Theo @thm:symn-noether, $\langle J, \xi\rangle$ không đổi dọc theo mỗi chuyển động. Điều này đúng với mọi $\xi$ trong một cơ sở của $\mathfrak{g}$, và các số này xác định $J$.
+:::
+
+::: lean thm:symn-momentum-map
 :::
 
 ::: example ex:symn-so2 (Các phép quay của mặt phẳng)
@@ -46,6 +52,9 @@ Cho $G$ tác động lên $Q$ và giữ nguyên $L$, và đặt $g \cdot (p, v)$
 $$ \langle J(g \cdot (p, v)), \xi\rangle = \langle J(p, v), \mathrm{Ad}_{g^{-1}}\xi\rangle , \qquad g \in G , \ \xi \in \mathfrak{g} . $$ {#eq:symn-equivariance}
 :::
 
+::: lean prop:symn-equivariance
+:::
+
 Nói bằng lời: trước hết tác động lên trạng thái bằng $g$ rồi lấy $J$, hoặc trước hết lấy $J$ rồi tác động bằng $g$ lên $\mathfrak{g}^*$. Kết quả là như nhau. Bạn chứng minh điều này trong @exr:symn-equivariance. Với một nhóm giao hoán, $\mathrm{Ad}_g$ là ánh xạ đồng nhất, và $J$ không thay đổi chút nào. Đây là trường hợp trong @ex:symn-so2.
 
 ::: proposition prop:symn-so3 (Ánh xạ động lượng của các phép quay là mômen động lượng)
@@ -60,6 +69,9 @@ $$ \langle J, \hat{\mathbf{w}}\rangle = \sum_i m_i\mathbf{v}_i \cdot (\mathbf{w}
 Đây là công thức thứ nhất. Công thức thứ hai đúng vì $(R\mathbf{a}) \times (R\mathbf{b}) = R(\mathbf{a} \times \mathbf{b})$ với $R \in SO(3)$. Nếu $U$ bất biến, thì $SO(3)$ giữ nguyên $L$, và @thm:symn-momentum-map cho khẳng định cuối cùng.
 :::
 
+::: lean prop:symn-so3
+:::
+
 Công thức thứ hai khớp với @eq:symn-equivariance. Với các ma trận, $R^{-1}\hat{\mathbf{w}}R$ là ma trận có mũ của $R^{-1}\mathbf{w}$, và $\mathbf{M} \cdot R^{-1}\mathbf{w} = R\mathbf{M} \cdot \mathbf{w}$. Mệnh đề này cũng giải thích vì sao một mômen động lượng chỉ là một vectơ trong số chiều $3$. Trong $\mathbb{R}^n$ nó là một phần tử của đối ngẫu của $\mathfrak{so}(n)$, có số chiều $n(n-1)/2$.
 
 ## Mười tích phân
@@ -72,6 +84,9 @@ Cho $Q \subseteq (\mathbb{R}^3)^N$ là tập các vị trí không có va chạm
 1. Nếu định luật bất biến Galileo (@prop:nwtn-galilean-invariance), thì $U(R\mathbf{x}_1 + \mathbf{b}, \dots, R\mathbf{x}_N + \mathbf{b}) = U(\mathbf{x}_1, \dots, \mathbf{x}_N)$ với mọi $R \in SO(3)$ và $\mathbf{b} \in \mathbb{R}^3$.
 2. Nếu $U$ có tính chất này, thì các thành phần của $\mathbf{P}$ và $\mathbf{M}$ và năng lượng $E = T + U$ không đổi dọc theo mỗi chuyển động. Chúng là bảy hàm trên $TQ$.
 3. Ba thành phần của $\mathbf{K} = m\mathbf{X} - t\mathbf{P}$ cũng không đổi dọc theo mỗi chuyển động, trong đó $m = \sum_i m_i$ và $\mathbf{X}$ là khối tâm. Chúng phụ thuộc vào $t$, và $\mathbf{K} = m\mathbf{X}(0)$.
+:::
+
+::: lean prop:symn-ten-integrals
 :::
 
 Bạn chứng minh điều này trong @exr:symn-ten-integrals. Các chuyển động đều cho $\mathbf{K}$, như @prop:symn-boost sẽ chỉ ra. Giả thiết ở đây là có một thế năng. Với các lực không có thế năng ta vẫn có một phần của kết quả. Nếu các lực đi theo từng cặp $\mathbf{F}_{ji} = -\mathbf{F}_{ij}$, thì $\mathbf{P}$ và $\mathbf{K}$ không đổi (@prop:nwtn-momentum). Nếu mỗi $\mathbf{F}_{ij}$ còn hướng dọc theo đường thẳng qua hai điểm, thì $\mathbf{M}$ không đổi, vì các mômen lực của một cặp cộng lại thành $(\mathbf{x}_i - \mathbf{x}_j) \times \mathbf{F}_{ij} = \mathbf{0}$. Năng lượng cần nhiều hơn: ma sát giữa hai điểm dọc theo đường nối chúng giữ nguyên $\mathbf{P}$, $\mathbf{K}$ và $\mathbf{M}$, nhưng $E$ giảm.

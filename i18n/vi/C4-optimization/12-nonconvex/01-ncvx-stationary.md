@@ -1,7 +1,7 @@
 ---
 title: "Điểm dừng"
 source: content/C4-optimization/12-nonconvex/01-ncvx-stationary.md
-source_hash: "fc6e0e51"
+source_hash: "60927cfd"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Thừa số $t(1 - Lt/2)$ lớn nhất tại $t = 1/L$, nơi nó bằng $1/(2L)$
 
 Phương pháp dừng tại điểm lặp ε-dừng đầu tiên:
 
-::: algorithm alg:ncvx-gd-stationary (Phương pháp hạ gradient tới một điểm ε-dừng)
+::: algorithm alg:ncvx-gd-stationary (Phương pháp hạ gradient tới một điểm ε-dừng) {lean="none: thủ tục làm việc với các số dấu phẩy động và một dung sai, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: gradient $\nabla f$, một điểm xuất phát $x_0$, một bước $t > 0$ và một dung sai $\varepsilon > 0$.
 1. với $k = 0, 1, 2, \dots$:
 2. | đặt $g = \nabla f(x_k)$

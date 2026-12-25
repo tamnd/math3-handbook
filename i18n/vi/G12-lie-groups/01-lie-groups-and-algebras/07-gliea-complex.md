@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm phức và các dạng thực"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/07-gliea-complex.md
-source_hash: "885b4398"
+source_hash: "80cbf538"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Một ánh xạ trơn giữa các tập mở của $\mathbb{C}^m$ và $\mathbb{C
 Một **nhóm Lie phức** là một nhóm Lie $G$ với các bản đồ đến các tập mở của $\mathbb{C}^n$ phủ $G$, sao cho các phép đổi bản đồ, phép nhân và phép nghịch đảo đều chỉnh hình.
 :::
 
+::: lean def:gliea-complex-lie-group
+:::
+
 Khi đó $\mathfrak{g} = T_eG$ là một không gian vectơ phức. Mỗi $C_g$ chỉnh hình, nên $\operatorname{Ad}(g)$ tuyến tính phức. Theo @eq:gliea-ad, móc $[X, Y]$ tuyến tính phức theo $Y$, và do đó cũng theo $X$. Vậy $\mathfrak{g}$ là một đại số Lie phức.
 
 Các nhóm $GL(n, \mathbb{C})$, $SL(n, \mathbb{C})$, $O(n, \mathbb{C})$ và $Sp(2n, \mathbb{C})$ là các nhóm phức. Tổng quát hơn, cho $G$ là một nhóm con đóng của $GL(n, \mathbb{C})$ có đại số Lie $\mathfrak{g}$ là một không gian con phức của $M(n, \mathbb{C})$. Các ánh xạ $X \mapsto he^X$, với $h \in G$ và $X$ gần $0$ trong $\mathfrak{g}$, là các ánh xạ ngược của các bản đồ. Một phép đổi bản đồ là $X \mapsto \log(h'^{-1}he^X)$. Nó chỉnh hình, vì $\exp$ là một chuỗi lũy thừa và $\log$ là ánh xạ ngược của nó ở gần $I$. Lập luận đó cũng dùng được cho phép nhân và phép nghịch đảo. Với $U(n)$, đại số Lie không phải là một không gian con phức: nếu cả $X$ và $iX$ đều phản Hermite thì $X = 0$.
 
 ::: definition def:gliea-real-form (Dạng thực)
 Cho $\mathfrak{h}$ là một đại số Lie phức. Một **dạng thực** của $\mathfrak{h}$ là một đại số Lie con thực $\mathfrak{g}$ với $\mathfrak{h} = \mathfrak{g} \oplus i\mathfrak{g}$ như một không gian vectơ thực.
+:::
+
+::: lean def:gliea-real-form
 :::
 
 Khi đó $X + iY \mapsto X + iY$ là một đẳng cấu từ [[complexification|phức hóa]] $\mathfrak{g}_{\mathbb{C}}$ đến $\mathfrak{h}$. Chẳng hạn, $\mathfrak{u}(n)$ là một dạng thực của $\mathfrak{gl}(n, \mathbb{C})$, vì

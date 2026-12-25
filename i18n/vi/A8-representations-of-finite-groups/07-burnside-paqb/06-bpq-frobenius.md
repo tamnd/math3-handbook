@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Frobenius"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/06-bpq-frobenius.md
-source_hash: "f07bf98a"
+source_hash: "756cd938"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các đặc trưng còn chứng minh được một định lý thứ hai về c
 Một **nhóm Frobenius** là một nhóm hữu hạn $G$ cùng với một nhóm con $H$, trong đó $1 \ne H \ne G$ và $H \cap gHg^{-1} = 1$ với mọi $g \in G$ mà $g \notin H$. Nhóm con $H$ là một **phần bù Frobenius**. Tập
 $$ N = \Bigl(G \setminus \bigcup_{g \in G} gHg^{-1}\Bigr) \cup \{1\} $$
 là **hạt nhân Frobenius**.
+:::
+
+::: lean def:bpq-frobenius-group
 :::
 
 Các nhóm Frobenius đến từ các tác động. Cho $G$ tác động bắc cầu lên một tập $X$ với $|X| > 1$, sao cho không có phần tử nào khác $1$ giữ cố định hai điểm, và có một phần tử khác $1$ giữ cố định một điểm. Gọi $H$ là nhóm con ổn định của $x \in X$. Với $g \notin H$, nhóm $gHg^{-1}$ là nhóm con ổn định của $gx \ne x$. Vậy $H \cap gHg^{-1}$ giữ cố định hai điểm và bằng $1$. Khi đó $G$ là một nhóm Frobenius, và $N$ gồm $1$ và các phần tử không giữ cố định điểm nào.

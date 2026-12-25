@@ -1,7 +1,7 @@
 ---
 title: "Nhóm cyclic và nhóm tự do"
 source: content/A10-homological-algebra/06-group-cohomology/03-grco-cyclic.md
-source_hash: "2b9ffe51"
+source_hash: "639ed23a"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ H_{2i-1}(G, A) \cong A^G/NA , \qquad H_{2i}(G, A) \cong {}_NA/(s-1)A . $$
 Cho $x = \sum x_i s^i \in \mathbb{Z}[G]$. Khi đó $sx = x$ đúng khi mọi $x_i$ bằng nhau, tức là khi $x = x_0N$. Vậy hạt nhân của $s - 1$ là ảnh của $N$. Tiếp theo, $Nx = \varepsilon(x)N$. Vậy hạt nhân của $N$ là $I_G$, hạt nhân của $\varepsilon$. Nó được sinh bởi các phần tử $s^i - 1$, và mỗi phần tử này là một bội của $s - 1$. Vậy $I_G$ là ảnh của $s - 1$, và phức là khớp.
 
 Áp dụng $\operatorname{Hom}_G(-, A)$. Vì $\operatorname{Hom}_G(\mathbb{Z}[G], A) = A$, ta được phức $A \xrightarrow{s-1} A \xrightarrow{N} A \xrightarrow{s-1} \cdots$ bắt đầu ở bậc $0$. Hạt nhân của $s - 1$ trên $A$ là $A^G$. Điều này cho đối đồng điều. Với đồng điều, áp dụng $- \otimes_G A$. Phức là $\cdots \xrightarrow{N} A \xrightarrow{s^{-1}-1} A$, vì $s$ tác động bên phải như $s^{-1}$. Phần tử $s^{-1} - 1 = -s^{-1}(s - 1)$ có cùng hạt nhân và cùng ảnh với $s - 1$.
+:::
+
+::: lean thm:grco-cyclic
 :::
 
 Với $n = 2$ và $A$ viết với $s$, đây là phức @eq:drvf-c2-complex. Vậy nhóm $T^1(A)$ của Chương 4 là $H^1(C_2, A)$, và nhóm $T^2(A)$ của @sec:grco-opening là $H^2(C_2, A)$.

@@ -47,6 +47,9 @@ $$ A_{\mathfrak{p}} \to \mathcal{O}_{X,x} , \qquad b/s \mapsto \varphi_x(b) \var
 For $s \notin \mathfrak{p}$ the germ $\varphi_x(s)$ is not in $\mathfrak{m}_x$, so it is a unit. For $b \in \mathfrak{p}$ the germ $\varphi_x(b)$ is in $\mathfrak{m}_x$. So $\mathfrak{p}A_{\mathfrak{p}}$ goes into $\mathfrak{m}_x$, and the homomorphism is local. Hence $f$ is a morphism of locally ringed spaces.
 :::
 
+::: lean thm:aff-adjunction
+:::
+
 The local rings are used at two places. That $\mathcal{O}_{X,x}$ is a local ring gives us a prime ideal, and so a point $f(x)$. That a morphism is local on stalks forces $f(x)$ to be this point. Without the second condition the theorem is false.
 
 ::: pitfall pit:aff-not-local (Morphisms of ringed spaces that no homomorphism gives)
@@ -67,6 +70,9 @@ The bijection @eq:aff-adjunction respects composition. For a morphism $h : X' \t
 2. The functor $\operatorname{Spec}$ sends $\varphi$ to the morphism of part 1, and it reverses the direction. By part 1 it is fully faithful. Each affine scheme is isomorphic to some $\operatorname{Spec} A$ by definition. So it is a dual equivalence by @thm:eqv-criterion (@def:eqv-dual). For an affine scheme $X \cong \operatorname{Spec} A$ the ring $\Gamma(X, \mathcal{O}_X)$ is isomorphic to $A$, and $f \mapsto f^\flat$ is the inverse on morphisms.
 :::
 
+::: lean cor:aff-duality
+:::
+
 ::: corollary cor:aff-canonical-map (The canonical map to an affine scheme)
 Let $X$ be a locally ringed space and $B = \Gamma(X, \mathcal{O}_X)$. The identity of $B$ gives a morphism $u_X : X \to \operatorname{Spec} B$. The space $X$ is an affine scheme exactly when $u_X$ is an isomorphism. Moreover, $\operatorname{Spec}\mathbb{Z}$ receives exactly one morphism from each locally ringed space, and $\operatorname{Spec} 0 = \varnothing$ has exactly one morphism to each locally ringed space.
 :::
@@ -75,6 +81,9 @@ Let $X$ be a locally ringed space and $B = \Gamma(X, \mathcal{O}_X)$. The identi
 If $u_X$ is an isomorphism, then $X$ is affine by definition. Conversely, let $g : X \to \operatorname{Spec} A$ be an isomorphism. Then $\varphi = g^\flat : A \to B$ is an isomorphism of rings, and it gives an isomorphism $h : \operatorname{Spec} B \to \operatorname{Spec} A$. The composite $h \circ u_X$ belongs to $\varphi$, as $g$ does. So $h \circ u_X = g$ and $u_X = h^{-1} \circ g$ is an isomorphism.
 
 From $\mathbb{Z}$ there is exactly one homomorphism to each ring, so there is one morphism $X \to \operatorname{Spec}\mathbb{Z}$. The empty space has exactly one continuous map to each space $Y$, and $f^\flat$ has only the zero ring as its target.
+:::
+
+::: lean cor:aff-canonical-map
 :::
 
 So every locally ringed space lies over $\operatorname{Spec}\mathbb{Z}$ in one way. A point $x$ goes to the prime $(p)$ with $p = \operatorname{char}\kappa(x)$, or to $(0)$ if the characteristic is $0$. For $\operatorname{Spec}\mathbb{Z}[x]$ these are the fibres in @fig:aff-zx.
