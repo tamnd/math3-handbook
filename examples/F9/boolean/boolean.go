@@ -40,6 +40,8 @@ func (B Algebra) In(s, t Name) uint64 {
 	return B.Some(t, func(x Name) uint64 { return B.Eq(s, x) })
 }
 
+// endregion
+
 // All gives the value of "for each x in t, body(x)".
 func (B Algebra) All(t Name, body func(x Name) uint64) uint64 {
 	value := B.One()
@@ -58,7 +60,6 @@ func (B Algebra) Some(t Name, body func(x Name) uint64) uint64 {
 	return value
 }
 
-// endregion
 
 // Separate gives the name of the set of all x in t with body(x).
 func (B Algebra) Separate(t Name, body func(x Name) uint64) Name {

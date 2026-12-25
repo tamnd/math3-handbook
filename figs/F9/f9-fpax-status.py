@@ -4,7 +4,7 @@ from mhb.figlib import FULL, figure, tint
 
 SYSTEMS = ("Isabelle/ZF", "Lean 3", "Lean 4")
 ROWS = [        # full: published and refereed; claim: files that only their author reports; none: we found none
-    ("AC holds in L", "3", ("full", "none", "claim")),
+    ("AC by the class L", "3", ("full", "none", "claim")),
     ("GCH holds in L", "3", ("none", "none", "none")),
     ("the forcing theorem or its Boolean form", "5", ("full", "full", "claim")),
     ("a model without CH", "6", ("full", "full", "claim")),
@@ -17,7 +17,7 @@ ROWS = [        # full: published and refereed; claim: files that only their aut
 FULL_ROWS = [r for r in ROWS if "full" in r[2]]
 assert len(FULL_ROWS) == 5 and {r[1] for r in FULL_ROWS} == {"3", "5", "6", "11"}
 
-ALT = ("A table with nine theorems of this volume and three systems, Isabelle/ZF, Lean 3 and Lean 4. AC holds in L, "
+ALT = ("A table with nine theorems of this volume and three systems, Isabelle/ZF, Lean 3 and Lean 4. AC by the class L, "
        "Chapter 3: published in Isabelle/ZF, claimed in Lean 4. GCH holds in L, Chapter 3: none found. The forcing "
        "theorem or its Boolean form, Chapter 5, and a model without CH, Chapter 6: published in Isabelle/ZF and in "
        "Lean 3, claimed in Lean 4. ZFC proves neither CH nor its negation, Chapter 6: published in Lean 3, claimed in "

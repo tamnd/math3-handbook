@@ -9,4 +9,4 @@ year: 2003
 pages: 198-248
 doi: 10.1112/S1461157000000449
 open: true
-note: The class L and the proof that the axiom of choice holds in it, in Isabelle/ZF. A free copy is arXiv 2104.12674.
+note: In Isabelle/ZF, the class L, a proof that L satisfies V = L, and a proof that V = L implies the axiom of choice. A free copy is arXiv 2104.12674.
