@@ -1,0 +1,5 @@
+title: Zero-knowledge proofs
+budget: 30
+concepts: [interactive-proof, soundness-error, zero-knowledge-proof, simulator, commitment-scheme, pedersen-commitment, sigma-protocol, proof-of-knowledge, knowledge-extractor, fiat-shamir-transform, inner-product-argument, polynomial-commitment]
+figures: [c9-zkpf-isomorphism, c9-zkpf-simulator, c9-zkpf-box, c9-zkpf-coloring, c9-zkpf-rounds, c9-zkpf-extractor, c9-zkpf-or, c9-zkpf-folding, c9-zkpf-schwartz-zippel]
+sources: [bonehshoup2023, goldreich2001, goldwassermicalirackoff1989, gmw1991, fiatshamir1987, pedersen1992, naor1991, schwartz1980, zippel1979, kate2010]
