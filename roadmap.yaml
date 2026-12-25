@@ -1944,7 +1944,7 @@ volumes:
     slug: extremal-combinatorics
     shelf: D
     level: graduate
-    budget: 510
+    budget: 518
     prerequisites: [D4]
     msc: ["05D", "05C"]
     status: writing
@@ -2166,7 +2166,7 @@ volumes:
     slug: information-theory
     shelf: P
     level: graduate
-    budget: 400
+    budget: 475
     prerequisites: [P1, N3]
     msc: ["94A", "62B"]
     status: writing
