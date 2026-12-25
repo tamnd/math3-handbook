@@ -2,7 +2,9 @@ package signatures
 
 import (
 	"bytes"
+	"crypto/ed25519"
 	"crypto/sha256"
+	"encoding/hex"
 	"fmt"
 	"math"
 	"math/big"
@@ -143,4 +145,72 @@ func TestSchnorrRepeatedNonce(t *testing.T) {
 	if got := gr.Extract(e1, s1, e2, s2); got.Cmp(x) != 0 {
 		t.Fatalf("extracted %v, want 123", got)
 	}
+}
+
+func TestEdCurve(t *testing.T) {
+	// d = -121665/121666 and d is not a square modulo p.
+	d := new(big.Int).ModInverse(big.NewInt(121666), edP)
+	d.Mul(d, big.NewInt(-121665)).Mod(d, edP)
+	if d.Cmp(edD) != 0 {
+		t.Fatal("d is not -121665/121666")
+	}
+	e := new(big.Int).Rsh(new(big.Int).Sub(edP, big.NewInt(1)), 1)
+	if new(big.Int).Exp(edD, e, edP).Cmp(new(big.Int).Sub(edP, big.NewInt(1))) != 0 {
+		t.Fatal("d is a square")
+	}
+	if o := EdMul(edL, edB); o.X.Sign() != 0 || o.Y.Cmp(big.NewInt(1)) != 0 {
+		t.Fatal("[L]B is not the neutral element")
+	}
+}
+
+func TestEdRFC8032(t *testing.T) {
+	priv := mustHex(t, "9d61b19deffd5a60ba844af492ec2cc44449c5697b326919703bac031cae7f60")
+	pub := mustHex(t, "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a")
+	want := mustHex(t, "e5564300c360ac729086e2cc806e828a84877f1eb8e5d974d873e065224901555fb8821590a33bacc61e39701cf9b46bd25bf5f0595bbe24655141438e7a100b")
+	if got := EdPublic(priv); !bytes.Equal(got, pub) {
+		t.Fatalf("public key %x", got)
+	}
+	sig := EdSign(priv, nil)
+	if !bytes.Equal(sig, want) {
+		t.Fatalf("signature %x", sig)
+	}
+	if !EdVerify(pub, nil, sig) {
+		t.Fatal("test vector rejected")
+	}
+}
+
+// The scheme agrees with crypto/ed25519 on 100 random keys and messages.
+func TestEdAgainstLibrary(t *testing.T) {
+	r := seeded(4)
+	for i := 0; i < 100; i++ {
+		seed := make([]byte, ed25519.SeedSize)
+		msg := make([]byte, 1+int(r.Uint64()%200))
+		r.Read(seed)
+		r.Read(msg)
+		key := ed25519.NewKeyFromSeed(seed)
+		pub := key.Public().(ed25519.PublicKey)
+		if got := EdPublic(seed); !bytes.Equal(got, pub) {
+			t.Fatalf("key %d: public keys differ", i)
+		}
+		sig := EdSign(seed, msg)
+		if !bytes.Equal(sig, ed25519.Sign(key, msg)) {
+			t.Fatalf("message %d: signatures differ", i)
+		}
+		if !EdVerify(pub, msg, sig) || !ed25519.Verify(pub, msg, sig) {
+			t.Fatalf("message %d: valid signature rejected", i)
+		}
+		msg[0] ^= 1
+		if EdVerify(pub, msg, sig) {
+			t.Fatalf("message %d: changed message accepted", i)
+		}
+	}
+}
+
+func mustHex(t *testing.T, s string) []byte {
+	t.Helper()
+	b, err := hex.DecodeString(s)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return b
 }
