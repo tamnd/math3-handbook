@@ -57,7 +57,7 @@ Let there be a measurable cardinal. Then $\mathcal{P}(\alpha) \cap \mathbf{L}$ i
 :::
 
 ::: proof
-Let $\omega \le \alpha < \omega_1$. We repeat the last proof with $P = \mathcal{P}(\alpha) \cap \mathbf{L}$, and we add a constant for each $\xi \le \alpha$ to the language. The language is still countable. The ordinal $\omega_1$ is a cardinal in $\mathbf{L}$ and $\alpha \subseteq \omega_1$. So by @lem:gchl-subsets in $\mathbf{L}$ we get $P \subseteq L_{\omega_2} \subseteq L_\kappa$. We have $|P| \le 2^{\aleph_0} < \kappa$. The set $X$ of the lemma contains $\alpha + 1$, because of the constants. So $\pi$ fixes each element of $\alpha \cup \{\alpha\}$, and as before each $x \in P$ is in $X$. So $P$ is countable.
+For a finite $\alpha$ the set $\mathcal{P}(\alpha)$ is finite. Let $\omega \le \alpha < \omega_1$. We repeat the last proof with $P = \mathcal{P}(\alpha) \cap \mathbf{L}$, and we add a constant for each $\xi \le \alpha$ to the language. The language is still countable. The ordinal $\omega_1$ is a cardinal in $\mathbf{L}$ and $\alpha \subseteq \omega_1$. So by @lem:gchl-subsets in $\mathbf{L}$ we get $P \subseteq L_{\omega_2} \subseteq L_\kappa$. We have $|P| \le 2^{\aleph_0} < \kappa$. The set $X$ of the lemma contains $\alpha + 1$, because of the constants. So $\pi$ fixes each element of $\alpha \cup \{\alpha\}$, and as before each $x \in P$ is in $X$. So $P$ is countable.
 
 Let $\theta = \omega_1^{\mathbf{V}}$. It is a regular uncountable cardinal in $\mathbf{V}$, and so in $\mathbf{L}$. Let $\mu < \theta$ be a cardinal of $\mathbf{L}$. In $\mathbf{L}$ there is a bijection from $\mathcal{P}(\mu) \cap \mathbf{L}$ to the ordinal $(2^\mu)^{\mathbf{L}}$. By the first part this ordinal is countable in $\mathbf{V}$, so $(2^\mu)^{\mathbf{L}} < \theta$. So $\theta$ is a strong limit in $\mathbf{L}$.
 :::
@@ -76,13 +76,13 @@ We say that $0^\#$ *exists* if there is a limit ordinal $\lambda$ such that $L_\
 Here each formula has a number by a fixed coding, so $0^\#$ is a real. A measurable cardinal $\kappa$ gives such indiscernibles at once. Color each finite set $\{\xi_1 < \dots < \xi_n\} \subseteq \kappa$ with the set of the formulas that are true in $L_\kappa$ for $\xi_1, \dots, \xi_n$. There are at most $2^{\aleph_0} < \kappa$ colors. By part 2 of @thm:msbl-rowbottom there is a homogeneous $H$ of size $\kappa$, and $H$ is a set of indiscernibles.
 
 ::: theorem thm:msbl-silver (Silver)
-Suppose that $0^\#$ exists. Then there is a closed unbounded class $I$ of ordinals with these properties. It contains each uncountable cardinal of $\mathbf{V}$, and for each uncountable cardinal $\kappa$ the set $I \cap \kappa$ is a set of indiscernibles for $L_\kappa$. For all uncountable cardinals $\kappa < \lambda$ we have $(L_\kappa, \in) \preccurlyeq (L_\lambda, \in)$, and each of them is inaccessible in $\mathbf{L}$.
+Suppose that $0^\#$ exists. Then there is a closed unbounded class $I$ of ordinals with these properties. It contains each uncountable cardinal of $\mathbf{V}$, and for each uncountable cardinal $\kappa$ the set $I \cap \kappa$ is a set of indiscernibles for $L_\kappa$. For all uncountable cardinals $\kappa < \lambda$ we have $(L_\kappa, \in) \preccurlyeq (L_\lambda, \in)$, and $\kappa$ and $\lambda$ are inaccessible in $\mathbf{L}$.
 :::
 
-Jack Silver proved this in his thesis [@silver1971]. The books [@jech2003, Chapter 18] and [@kanamori2003, Section 9] have the proof, and also the converse direction. So if $0^\#$ exists, then $\mathbf{L}$ cannot tell the cardinals $\aleph_1, \aleph_2, \dots$ of $\mathbf{V}$ apart. The real $0^\#$ is not in $\mathbf{L}$. If it does not exist, then a theorem of Ronald Jensen says that $\mathbf{L}$ is close to $\mathbf{V}$ in a precise sense. No proof in this book uses it.
+Jack Silver proved this in his thesis [@silver1971]. The books [@jech2003, Chapter 18] and [@kanamori2003, Section 9] have the proof, and also the converse direction. So if $0^\#$ exists, then $\mathbf{L}$ cannot tell the cardinals $\aleph_1, \aleph_2, \dots$ of $\mathbf{V}$ apart. The real $0^\#$ is not in $\mathbf{L}$. If it does not exist, then a theorem of Ronald Jensen says that $\mathbf{L}$ is close to $\mathbf{V}$ in a precise sense [@jech2003, Chapter 18]. No proof in this book uses it.
 
 ::: check chk:msbl-reals-of-l
 1. In the proof of @thm:msbl-reals-of-l, why does the ordinary downward Löwenheim-Skolem theorem not help? It gives an $X$ such that $X \cap P$ is countable.
-2. Let $\mathfrak{A} = (L_\kappa, \in)$, and let $P$ be the set of all ordinals below $\kappa$. Is there an $\mathfrak{B}$ as in the lemma for this $P$? Where does the proof fail?
+2. Let $\mathfrak{A} = (L_\kappa, \in)$, and let $P$ be the set of all ordinals below $\kappa$. Is there a $\mathfrak{B}$ as in the lemma for this $P$? Where does the proof fail?
 3. Is $\aleph_\omega^{\mathbf{V}}$ a regular cardinal in $\mathbf{L}$ if $0^\#$ exists? How can this be, when it is singular in $\mathbf{V}$?
 :::

@@ -2,7 +2,7 @@
 title: Forcing and the hierarchy
 ---
 
-A measurable cardinal decides if $\mathbf{V} = \mathbf{L}$. Does it also decide CH? Gödel hoped that large cardinals could do this. For measurable cardinals the answer came soon after Cohen's work, from Azriel Lévy and Robert Solovay [@levysolovay1967], and it is no. The reason is that CH is a statement about small sets, and we can change it with a small poset.
+A measurable cardinal decides if $\mathbf{V} = \mathbf{L}$. Does it also decide CH? In 1947 Kurt Gödel hoped that new axioms of this kind could do this [@godel1947]. For measurable cardinals the answer came soon after Cohen's work, from Azriel Lévy and Robert Solovay [@levysolovay1967], and it is no. The reason is that CH is a statement about small sets, and we can change it with a small poset.
 
 ## Small forcing keeps large cardinals
 
@@ -71,7 +71,7 @@ How far can the recipe go? The best case would be $M = \mathbf{V}$. Kenneth Kune
 There is no nontrivial elementary embedding $j : \mathbf{V} \to \mathbf{V}$.
 :::
 
-For a $j$ that is defined by a formula, as in @def:msbl-embedding, this is a schema of ZFC. The theorem in [@kunen1971] is stronger. It allows any class $j$, also one without a definition, if the axiom of replacement may be used for formulas that mention $j$. @exr:msbl-kunen leads through a proof of this form. All known proofs of it use the axiom of choice. It is not known if such an embedding can exist in a model of ZF without choice.
+For a $j$ that is defined by a formula, as in @def:msbl-embedding, this is a schema of ZFC. The theorem in [@kunen1971] is stronger. It allows any class $j$, also one without a definition, if the axiom of replacement may be used for formulas that mention $j$. @exr:msbl-kunen leads through a proof of this form. All known proofs of this form use the axiom of choice. For a $j$ that is defined by a formula, ZF is enough [@suzuki1999]. It is not known if an embedding without a definition can exist in a model of ZF without choice.
 
 ## What the steps decide
 
@@ -106,7 +106,7 @@ In 2024 Juan P. Aguilera, Joan Bagaria and Philipp Lücke defined *exacting card
 
 ::: check chk:msbl-hierarchy
 1. In the proof of @thm:msbl-levy-solovay, which step fails for the collapse $\operatorname{Fn}(\omega, \kappa)$?
-2. Let $\kappa$ be measurable in $M$. Show that for each $n \ge 1$ there is a generic extension of $M$ in which $\kappa$ is measurable and $2^{\aleph_0} = \aleph_n$.
+2. Let $\kappa$ be measurable in $M$. Let $n \ge 1$. Show that with two generic extensions, one after the other, we can get from $M$ to a model in which $\kappa$ is measurable and $2^{\aleph_0} = \aleph_n$.
 3. Let $\kappa$ be a strong cardinal. Use $\lambda = \kappa + 2$ to show that there is a measurable cardinal below $\kappa$.
 4. Let $j : \mathbf{V} \to M$ be the embedding for an ultrafilter on $\kappa$. Which condition in the definition of a supercompact cardinal does $j$ satisfy for $\lambda = \kappa$? Does it satisfy it for $\lambda = \kappa^+$?
 :::
