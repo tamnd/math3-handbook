@@ -115,6 +115,31 @@ func TestCramerShoup(t *testing.T) {
 	}
 }
 
+func TestCramerShoupExample(t *testing.T) {
+	gr := Running()
+	sk := CSSecret{n(11), n(22), n(0), n(0), n(33), n(44)}
+	pk := CSKey(gr, n(1024), sk, nil)
+	same(t, "g2", gr.Exp(gr.G, n(5)).Int64(), int64(1024))
+	same(t, "c", pk.C.Int64(), int64(1565))
+	same(t, "h", pk.H.Int64(), int64(681))
+	ct := CSEncrypt(gr, pk, n(530), n(456), false)
+	same(t, "u1", ct.U1.Int64(), int64(1777))
+	same(t, "u2", ct.U2.Int64(), int64(386))
+	same(t, "e", ct.E.Int64(), int64(1641))
+	same(t, "v", ct.V.Int64(), int64(1016))
+	m, ok := CSDecrypt(gr, pk, sk, ct, false)
+	same(t, "decrypts", ok && m.Int64() == 530, true)
+	mal := ct
+	mal.E = gr.Mul(ct.E, gr.G)
+	same(t, "e g1", mal.E.Int64(), int64(447))
+	m, ok = CSDecrypt(gr, pk, sk, mal, false)
+	same(t, "changed e decrypts to 81", ok && m.Int64() == 81, true)
+	bad := ct
+	bad.U2 = gr.Mul(ct.U2, gr.G)
+	_, ok = CSDecrypt(gr, pk, sk, bad, false)
+	same(t, "changed u2 refused", ok, false)
+}
+
 func TestKangaroo(t *testing.T) {
 	const p, q, g = 2039, 1019, 4
 	x, ok, jumps := Kangaroo(p, q, g, 572, 0, q-1, 7, 48)
