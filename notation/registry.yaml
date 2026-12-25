@@ -407,6 +407,8 @@ symbols:
         meaning: the affine cone over a projective variety X, as C(X)
       - scope: T3/08-siegel-walfisz
         meaning: 'the constant of the theorem of Siegel, which the proof does not compute'
+      - scope: D14/06-circuits
+        meaning: 'the value of the output of the circuit C for the word x, as C(x)'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -478,6 +480,8 @@ symbols:
         meaning: 'the count 9^n of families of disjoint balls that is enough in the covering theorem of Besicovitch in R^n, as N(n)'
       - scope: D7/04-regularity-lemma
         meaning: 'the neighborhood of a vertex v, the set of its neighbors'
+      - scope: D14/06-circuits
+        meaning: 'the number of lists of S gates for n inputs, as N(n, S)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -505,6 +509,8 @@ symbols:
         meaning: the biproduct of two objects of a preadditive category
       - scope: C9
         meaning: the xor of two words of the same length, their sum modulo 2 bit by bit
+      - scope: D14/06-circuits
+        meaning: 'the gate that gives 1 if exactly one of its two bits is 1'
   - latex: '\mathbb{F}_2'
     meaning: the field with the two elements 0 and 1, where 1 + 1 = 0
     concept: field
@@ -4650,6 +4656,8 @@ symbols:
         meaning: the best constant in the Sobolev inequality for p = 2
       - scope: T5/09-witt-vectors
         meaning: the polynomial over Z for the n-th component of a sum of Witt vectors
+      - scope: D14/06-circuits
+        meaning: 'the largest size of a Boolean function of n variables'
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -5330,6 +5338,9 @@ symbols:
     meaning: the connective of the biconditional inside a formula
     concept: propositional-formula
     volume: F2
+    local:
+      - scope: D14/06-circuits
+        meaning: 'the gate that gives 1 if its two bits are equal'
   - latex: '\operatorname{Sub}(.)'
     meaning: the set of the subformulas of a formula
     concept: subformula
@@ -11142,6 +11153,8 @@ symbols:
         meaning: the Gabber-Galil graph on the n^2 pairs modulo n
       - scope: P4/13-donsker
         meaning: 'the polygon through the points (U_(i), i/(n+1)) of n uniform points, as G_n(t)'
+      - scope: D14/06-circuits
+        meaning: 'the function of a generator that gives words of length n'
   - latex: 'A_t'
     meaning: the age at the time t
     volume: P3
@@ -16513,6 +16526,36 @@ symbols:
   - latex: '\mathrm{UPATH}'
     meaning: the triples of an undirected graph and two vertices that a path joins
     concept: undirected-connectivity-problem
+    volume: D14
+  # D14 Computational Complexity, Chapter 6
+  - latex: '\mathrm{P/poly}'
+    meaning: the sets that circuits of polynomial size decide
+    concept: p-poly-class
+    volume: D14
+  - latex: '\mathrm{CVP}'
+    meaning: the pairs of a circuit C and a word x with C(x) = 1
+    concept: circuit-value-problem
+    volume: D14
+  - latex: 'L_k'
+    meaning: "Kannan's set for the exponent k"
+    volume: D14
+    local:
+      - scope: P4/02-countable-chains
+        meaning: 'the length of the k-th excursion'
+  - latex: '\mathrm{NC}^i'
+    meaning: the sets with log-space uniform circuits of depth O((log n)^i)
+    concept: nc-class
+    volume: D14
+  - latex: '\mathrm{NC}'
+    meaning: the union of the classes \mathrm{NC}^i for i >= 1
+    concept: nc-class
+    volume: D14
+  - latex: '\mathrm{AC}^i'
+    meaning: the sets with log-space uniform circuits of depth O((log n)^i), with gates for and and or with any number of nodes
+    concept: ac-zero-class
+    volume: D14
+  - latex: 'A_5'
+    meaning: the group of the 60 even permutations of five points
     volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'

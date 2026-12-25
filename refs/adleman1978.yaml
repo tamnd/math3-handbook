@@ -1,0 +1,10 @@
+key: adleman1978
+type: inproceedings
+authors: [Leonard Adleman]
+title: "Two theorems on random polynomial time"
+venue: "19th Annual Symposium on Foundations of Computer Science (FOCS 1978)"
+year: 1978
+pages: 75-83
+doi: 10.1109/SFCS.1978.37
+open: false
+note: Shows that random polynomial time has circuits of polynomial size, because one sequence of coins is good for all inputs of one length.
