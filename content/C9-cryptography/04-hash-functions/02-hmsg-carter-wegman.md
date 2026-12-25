@@ -32,11 +32,7 @@ The bound does not depend on the time of the adversary. For $\lvert F \rvert = 2
 
 The proof also says what the code is as a family of functions. Fix the pad. For two different messages the values $P_m(k)$ and $P_{m'}(k)$ agree for at most $l$ points $k$, so a uniform $k$ makes them equal with probability at most $l / \lvert F \rvert$. Carter and Wegman called a family with such a bound on collisions universal [@carter1979]. D12 uses universal families for hash tables, where nobody attacks the function. Here the pad hides the value, and the adversary sees nothing of $k$.
 
-::: figure fig:hmsg-polynomials {fig=c9-hmsg-polynomials width=0.95}
-Two message polynomials over the field with 1019 elements: $P_m(x)$ for $m = (3, 141)$ as small blue dots, and $P_{m'}(x) + \delta$ for $m' = (500, 27)$ and $\delta = 912$ as larger orange dots, for all 1019 points $x$. Both have degree 3. They agree at the three ringed points $x = 345, 490, 664$, and at no other point.
-:::
-
-::: example ex:hmsg-poly-code (A polynomial code over F_1019)
+::: example ex:hmsg-poly-code (A polynomial code over a field of 1019 elements)
 Take $F = \mathbb{F}_{1019}$, the point $k = 345$, the pad $r = 712$ and the message $m = (3, 141)$. Its length block is 2, so $P_m(x) = 3x^3 + 141x^2 + 2x$ and $l = 3$ is enough. Horner's rule gives $a = 3$, then $3 \cdot 345 + 141 = 1176 \equiv 157$, then $157 \cdot 345 + 2 = 54167 \equiv 160$, and at the end $160 \cdot 345 = 55200 \equiv 174$. The tag is $174 + 712 = 886$. In the same way $m' = (500, 27)$ gets the tag $993$.
 
 The adversary who sees only $(m, 886)$ knows nothing about $k$. It has to guess $P_{m^*}(k)$ for its new message, and @thm:hmsg-carter-wegman bounds its chance by $3/1019$.
@@ -52,12 +48,16 @@ $$ D(x) = P_m(x) - P_{m'}(x) - (t - t') $$ {#eq:hmsg-nonce-difference}
 of degree at most $l$. An adversary that knows $m$, $m'$, $t$ and $t'$ can forge a tag for any new message with probability at least $1/l$.
 :::
 
-The proof is @exr:hmsg-nonce-reuse. The roots of $D$ can be found in time polynomial in $l$ and $\log \lvert F \rvert$ by the algorithms for factoring polynomials over finite fields. In a small field the adversary simply tries all points.
+The proof is @exr:hmsg-nonce-reuse. The roots of $D$ can be found in time polynomial in $l$ and $\log \lvert F \rvert$ by the algorithms for factoring polynomials over finite fields. In a small field the adversary tries all points.
 
 ::: example ex:hmsg-nonce-reuse (The point after a repeated nonce)
 In @ex:hmsg-poly-code the two tags used the same pad. The adversary forms $D(x) = P_m(x) - P_{m'}(x) - (886 - 993)$. Modulo 1019 this is
 $$ D(x) = 522 x^3 + 114 x^2 + 107 , $$
 since $3 - 500 \equiv 522$, $141 - 27 = 114$ and $993 - 886 = 107$. The linear terms cancel because both messages have two blocks. Trying all 1019 points gives the three roots $345$, $490$ and $664$, as many as the degree allows, and @fig:hmsg-polynomials shows them. Each root gives a pad, $r = t - P_m(x)$, namely $712$, $1016$ and $433$. The adversary picks one of the three pairs and tags any message with it; it is right with probability $1/3$. A third message with the same pad leaves one candidate in general.
+:::
+
+::: figure fig:hmsg-polynomials {fig=c9-hmsg-polynomials width=0.95}
+Two message polynomials over the field with 1019 elements: $P_m(x)$ for $m = (3, 141)$ as small blue dots, and $P_{m'}(x) + \delta$ for $m' = (500, 27)$ and $\delta = 912$ as larger orange dots, for all 1019 points $x$. Both have degree 3. They agree at the three ringed points $x = 345, 490, 664$, and at no other point.
 :::
 
 The attack does not need a weak field. It works the same in the field with $2^{128}$ elements, where two messages of one block give a polynomial of degree 2 and at most two candidates. This is why the standards for GCM and ChaCha20-Poly1305 forbid a second use of a nonce under one key [@dworkin2007; @rfc8439].
