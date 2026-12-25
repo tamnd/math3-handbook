@@ -47,7 +47,7 @@ ALT = ("A triangle with the letters a, b and c at its corners. Closed curves wit
 @figure("p5-entr-simplex", size=(0.75 * FULL, 3.3), alt=ALT)
 def simplex(c):
     c.polygon([tuple(p) for p in CORNERS], color="ink", width=0.8)
-    turn = np.linspace(np.pi / 2, np.pi / 2 + 2 * np.pi, 361)
+    turn = np.linspace(-np.pi / 2, 3 * np.pi / 2, 361)
     for level in LEVELS:
         run = []
         for angle in [*turn, None]:
