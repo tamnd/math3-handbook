@@ -50,7 +50,7 @@ The variable $i_h/d_h$ has the variance $\frac{d_h + 2}{12d_h}$, which is $\frac
 
 ## Why one and two variables are not enough
 
-Each point of small weight gives a condition with coefficients in $\mathbb{Q}(\alpha)$, which is $n$ conditions with rational coefficients. For at most $\frac N2$ conditions on the $N$ unknowns we need a share of at most $\frac1{2n}$. For $m = 1$ the share is about $\frac12 - \varepsilon$, and for $m = 2$ it is about $\frac{(1 - 2\varepsilon)^2}2$. Both are far above $\frac1{2n}$ when $n \geq 2$. With two variables one must give up the index $(\frac12 - \varepsilon)m$ and take a smaller one, and this gives Dyson's exponent $\sqrt{2n}$ (@eq:dsie-dyson-count). With many variables the share goes to $0$ for every fixed $\varepsilon > 0$.
+Each point of small weight gives a condition with coefficients in $\mathbb{Q}(\alpha)$, which is $n$ conditions with rational coefficients. For at most $\frac N2$ conditions on the $N$ unknowns we need a share of at most $\frac1{2n}$. For $m = 1$ the share is about $\frac12 - \varepsilon$, and for $m = 2$ it is about $\frac{(1 - 2\varepsilon)^2}2$. For $n \geq 2$ and small $\varepsilon$ both are above $\frac1{2n}$. With two variables one must give up the index $(\frac12 - \varepsilon)m$ and take a smaller one, and this gives Dyson's exponent $\sqrt{2n}$ (@eq:dsie-dyson-count). With many variables the share goes to $0$ for every fixed $\varepsilon > 0$.
 
 ::: check chk:drot-counting
 1. Count the points of $\{0, \dots, 4\}^2$ with $i_1 + i_2 \leq 3$, and compare with the bound of @lem:drot-counting for $d_h = 4$, $m = 2$ and the right $\varepsilon$.

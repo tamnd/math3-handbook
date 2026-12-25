@@ -47,7 +47,7 @@ In one variable the proof chooses $J_i = i - 1$, so the ordinary Wronskian of in
 
 ## The statement
 
-We follow the proof in Schmidt's book [@schmidt1980, Chapter V], with constants of our own that are simpler and weaker.
+We follow the proof in Schmidt's book [@schmidt1980, Chapter V], with constants of our own.
 
 ::: theorem thm:drot-roth-lemma (Roth's lemma) {lean="none: Mathlib has no generalized Wronskians"}
 Let $m \geq 1$, let $\omega$ be a real number, let $d_1, \dots, d_m$ be positive integers, and let $p_1/q_1, \dots, p_m/q_m$ be fractions in lowest terms with $q_h \geq 1$. Let $P \in \mathbb{Z}[x_1, \dots, x_m]$, $P \neq 0$, have degree at most $d_h$ in $x_h$. Suppose that
@@ -103,7 +103,7 @@ So the index of $U$ with the weights $1/(ld_h)$ is at most $10(2\omega)^{2^{2-m}
 
 *Step 7: the index of $W$ from below.* The degrees decrease, so $d_h \geq d_{m-1}$ for $h < m$, and the weight of $J_i$ is at most $\lvert J_i\rvert/d_{m-1} \leq (i - 1)/d_{m-1}$. By rule 3 of @prop:drot-index-rules the entry $(i, k)$ of @eq:drot-w has an index of at least $\max(0, \theta - \frac{k-1}{d_m}) - \frac{i-1}{d_{m-1}}$. A term of the determinant takes one entry from each row and each column. By rules 1 and 2,
 $$ \operatorname{ind}W \geq \sum_{k=0}^{l-1}\max\Bigl(0, \theta - \frac k{d_m}\Bigr) - \frac{l(l-1)}{2d_{m-1}} . $$
-The last term is at most $\frac{l\,d_m}{2d_{m-1}} \leq \frac{l\omega}2$, since $l - 1 \leq d_m \leq \omega d_{m-1}$. For the sum $s$ there are two cases, with $d = d_m$. If $\theta d \geq l - 1$, all terms are $\theta - k/d$, and $s = l\theta - \frac{l(l-1)}{2d} \geq \frac{l\theta}2$. If $\theta d < l - 1$, let $K = \lfloor\theta d\rfloor$. The nonzero terms have $k \leq K$, and $s = (K + 1)(\theta - \frac K{2d}) \geq (K + 1)\frac\theta2 > \frac{\theta^2d}2 \geq \frac{l\theta^2}4$, because $K \leq \theta d < K + 1$ and $l \leq d + 1 \leq 2d$. In both cases $s \geq \frac l4\min(\theta, \theta^2)$, and
+The last term is at most $\frac{l\,d_m}{2d_{m-1}} \leq \frac{l\omega}2$, since $l - 1 \leq d_m \leq \omega d_{m-1}$. We may assume $\theta > 0$, since for $\theta = 0$ there is nothing to prove. For the sum $s$ there are two cases, with $d = d_m$. If $\theta d \geq l - 1$, all terms are $\theta - k/d$, and $s = l\theta - \frac{l(l-1)}{2d} \geq \frac{l\theta}2$. If $\theta d < l - 1$, let $K = \lfloor\theta d\rfloor$. The nonzero terms have $k \leq K$, and $s = (K + 1)(\theta - \frac K{2d}) \geq (K + 1)\frac\theta2 > \frac{\theta^2d}2 \geq \frac{l\theta^2}4$, because $K \leq \theta d < K + 1$ and $l \leq d + 1 \leq 2d$. In both cases $s \geq \frac l4\min(\theta, \theta^2)$, and
 $$ \operatorname{ind}W \geq \frac l4\min(\theta, \theta^2) - \frac{l\omega}2 . $$ {#eq:drot-ind-w}
 
 *Step 8: the end.* By rule 2, $\operatorname{ind}W = \operatorname{ind}U + \operatorname{ind}V$, since $uv$ is a nonzero constant. From steps 5 and 6 and @eq:drot-ind-w, after division by $\frac l4$,
@@ -111,7 +111,7 @@ $$ \min(\theta, \theta^2) \leq 40\,(2\omega)^{2^{2-m}} + 8\omega + 2\omega \leq 
 Here $2^{2^{2-m}} \leq 2$, and $\omega \leq \omega^{2^{2-m}}$ because $\omega < 1$ and $2^{2-m} \leq 1$. By hypothesis 1, $\omega^{2^{2-m}} = (\omega^{2^{1-m}})^2 \leq \frac1{100}$, so the right side is at most $0.9$. If $\theta \geq 1$, the left side would be $\theta \geq 1$. So $\theta < 1$, the left side is $\theta^2$, and $\theta \leq \sqrt{90}\,\omega^{2^{1-m}} < 10\,\omega^{2^{1-m}}$. This is @eq:drot-roth-lemma for $m$ variables.
 :::
 
-Each step takes a square root at the end, and this forces the size of $\omega$ in hypothesis 1. For $m = 139$, the value of Section 8.4 for a quadratic number and $\varepsilon = \frac1{10}$, this is $10^{-2^{138}}$. So the proof needs fractions far beyond any computation.
+Each step takes a square root at the end, and this forces the size of $\omega$ in hypothesis 1. For $m = 139$, the value of the counting lemma for a quadratic number and $\varepsilon = \frac1{10}$, this is $10^{-2^{138}}$. Section 8.7 uses that lemma with $\frac\varepsilon{12}$, so its $m$ is far larger. So the proof needs fractions far beyond any computation.
 
 ::: check chk:drot-lemma
 1. Find a nonzero generalized Wronskian of $1$, $x$ and $x^2 + y$ in $\mathbb{Q}[x, y]$.

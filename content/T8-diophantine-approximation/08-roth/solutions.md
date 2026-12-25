@@ -189,7 +189,7 @@ For the second triple $(x + y) + (x - y) - 2x = 0$, so the polynomials are linea
 ::: solution exr:drot-char-p
 Let $K$ have characteristic $p$, and take $k = 1$, $\varphi_1 = 1$ and $\varphi_2 = x^p$. They are linearly independent over $K$. A generalized Wronskian has $J_1 = 0$ and $J_2 \in \{0, 1\}$. For $J_2 = 0$ the two rows are equal, so the determinant is $0$. For $J_2 = 1$ the second row is $(0, px^{p-1}) = (0, 0)$, and the determinant is $0$ too. So all generalized Wronskians are $0$, although the polynomials are independent.
 
-The proof breaks at step 3: the function $x^p$ has the derivative $0$, but it is not a constant.
+The proof breaks at step 1. The chain does not grow from $W_0$ to $W_1$, but it grows again at $W_p$, since $\partial^{(p)}x^p = 1$. There the factor $j'_h + 1 = p$ is $0$ in $K$.
 :::
 
 ::: solution exr:drot-lemma-one

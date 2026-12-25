@@ -14,7 +14,7 @@ On 2026-12-24 Lang's question is open for every algebraic number of degree at le
 
 ## The continued fraction of the cube root of 2
 
-In partial quotients Roth's theorem says that $\log a_{n+1}/\log q_n \to 0$, and Lang's question asks that $a_{n+1}$ be at most a power of $\log q_n$ for large $n$.
+In partial quotients Roth's theorem says that $\log a_{n+1}/\log q_n \to 0$, and Lang's question asks if $a_{n+1} \leq (\log q_n)^{1+\varepsilon}$ for every $\varepsilon > 0$ and all large $n$.
 
 The program `examples/T8/roth/drot_cfrac.go` computes the first hundred partial quotients of $\sqrt[3]2$ with integers: from the polynomial $f = x^3 - 2$ it takes the integer part $a$ of the real root, and it goes on with $x^3f(a + 1/x)$. The largest of them is $a_{35} = 534$. Among the hundred, $39$ are equal to $1$, against the share $\log_2\frac43 \approx 41.5\%$ that the law of Gauss and Kuzmin (@prop:cfr-gauss-kuzmin) predicts for almost every number. @fig:drot-cube-root compares the frequencies.
 

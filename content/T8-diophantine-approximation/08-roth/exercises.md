@@ -23,7 +23,7 @@ Show that $x^4 - 2y^4 = x + y$ has only finitely many solutions in integers.
 :::
 
 ::: exercise exr:drot-almost-all {level=2}
-Use the theorem of Khinchin of Chapter 11 to show that for almost every real $\alpha$ the inequality $\lvert\alpha - p/q\rvert < 1/(q^2\log q)$ has infinitely many solutions, and $\lvert\alpha - p/q\rvert < 1/(q^2(\log q)^{1+\varepsilon})$ only finitely many.
+Use the theorem of Khinchin of Chapter 11 to show that for almost every real $\alpha$ the inequality $\lvert\alpha - p/q\rvert < 1/(q^2\log q)$ has infinitely many solutions with $q \geq 2$, and $\lvert\alpha - p/q\rvert < 1/(q^2(\log q)^{1+\varepsilon})$ only finitely many for each $\varepsilon > 0$.
 :::
 
 ::: exercise exr:drot-count-one {level=2 lean=true}
@@ -40,7 +40,7 @@ example (d : ℕ) (hd : 1 ≤ d) (ε : ℝ) (h0 : 0 ≤ ε) (h1 : ε ≤ 1 / 2) 
 :::
 
 ::: exercise exr:drot-chebyshev {level=2}
-Prove a weaker counting lemma with Chebyshev's inequality: the share of the points of the box with $\sum_h i_h/d_h \leq m(\frac12 - \varepsilon)$ is at most $1/(4\varepsilon^2m)$. Is it enough for the proof of Roth's theorem?
+Prove a weaker counting lemma with Chebyshev's inequality: for $\varepsilon > 0$ the share of the points of the box with $\sum_h i_h/d_h \leq m(\frac12 - \varepsilon)$ is at most $1/(4\varepsilon^2m)$. Is it enough for the proof of Roth's theorem?
 :::
 
 ::: exercise exr:drot-expansion {level=2}
