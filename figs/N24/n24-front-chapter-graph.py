@@ -11,7 +11,7 @@ checks the drawing: no arrow runs through a box, and no two arrows cross.
 from mhb.figlib import FULL, figure, tint
 
 TITLES = {1: "Volterra", 2: "Fredholm", 3: "Singular values", 4: "Abel, Radon", 5: "Potentials", 6: "Cauchy integral",
-          7: "Singular kernels", 8: "Jump problems", 9: "Half-line", 10: "Toeplitz", 11: "Index", 12: "Programs"}
+          7: "Singular kernel", 8: "Jump problems", 9: "Half-line", 10: "Toeplitz", 11: "Index", 12: "Programs"}
 PARTS = {"I": [1, 2, 3], "II": [4, 5], "III": [6, 7, 8], "IV": [9, 10, 11], "V": [12]}
 MILESTONE = {8, 10, 11}   # the chapters with sections on the shortest path to the milestone
 # The chapters that each chapter uses, from docs/plan/82_n24.md, Section 4.
@@ -119,7 +119,7 @@ for name, path in PATHS.items():
 assert {c for c, _ in PATHS["milestone"]} == MILESTONE
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box. There are five columns and three rows.
-W, H = 4.2, 1.0
+W, H = 4.4, 1.0
 XS = [2.35, 7.5, 12.65, 17.8, 22.95]
 YS = [0.8, 2.7, 4.6]
 AT = {1: (XS[0], YS[2]), 3: (XS[0], YS[1]), 2: (XS[0], YS[0]), 4: (XS[1], YS[2]), 5: (XS[1], YS[0]),
