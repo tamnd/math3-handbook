@@ -4769,6 +4769,10 @@ Words of the running text:
 | master condition; predense below $q$ | điều kiện chủ của $X$, with the English in brackets the first time; tiền trù mật dưới $q$ |
 | end extension; initial part; to add a club inside a stationary set | mở rộng cuối; phần đầu; thêm một tập club vào trong một tập dừng |
 | centered set of conditions; decreasing sequence; lower bound | tập điều kiện có tâm; dãy giảm; cận dưới |
+| law of order; law of cofinality; to break a law; rule (of the calculator) | luật thứ tự; luật độ đồng cuối; vi phạm một luật; quy tắc |
+| Easton product; coordinate; full support; lower part and upper part at $\lambda$ | tích Easton; tọa độ; giá đầy đủ; phần dưới và phần trên tại $\lambda$ |
+| class poset; proper class; definable with parameters | poset lớp; lớp thực sự; định nghĩa được với tham số |
+| almost disjoint functions; regressive function; possible cofinalities; gimel function | các hàm hầu rời nhau; hàm lùi; các độ đồng cuối có thể có; hàm gimel |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
 ### 5.37 Diophantine approximation (T8)
