@@ -8,11 +8,12 @@ CUT = (X[LOWER - 1] + W + X[LOWER]) / 2
 HEIGHT = [0.8 + 0.12 * i for i in range(LOWER + UPPER)]
 assert X[LOWER - 1] + W < CUT < X[LOWER]
 
-ALT = ("Twelve columns whose heights increase from left to right, for regular cardinals. A dashed vertical line cuts them "
-       "after the fifth column, which has the name lambda. The five columns on the left are shaded. The brace under them "
-       "says: lower part, kappa at most lambda, the lambda-plus-cc. The brace under the seven columns on the right says: "
-       "upper part, kappa greater than lambda, lambda-plus-closed. An arrow goes from the lower part up to the words: all "
-       "subsets of lambda.")
+ALT = ("Twelve columns whose heights increase from left to right, for regular cardinals. A dashed vertical line cuts "
+       "them after the fifth column, which has the name lambda. The five columns on the left are shaded. The brace "
+       "under them has the name P_E with the exponent at most lambda, and the words: coordinates kappa at most "
+       "lambda, lambda-plus-cc. The brace under the seven columns on the right has the name P_E with the exponent "
+       "greater than lambda, and the words: coordinates kappa greater than lambda, lambda-plus-closed. An arrow goes "
+       "from the shaded columns up to the words: all subsets of lambda.")
 
 
 @figure("f9-east-split", size=(FULL * 0.92, 2.5), alt=ALT)
