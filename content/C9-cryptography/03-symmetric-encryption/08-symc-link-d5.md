@@ -8,7 +8,7 @@ This section links MixColumns to the codes of D5. The rest of the book does not 
 
 Write the four bytes of a column $u$ and the four bytes of its image $Mu$ next to each other. The set
 $$ C = \{ (u, Mu) : u \in \mathbb{F}_{256}^4 \} $$ {#eq:symc-code}
-is a subspace of $\mathbb{F}_{256}^8$ of dimension 4. So it is a [[linear-code|linear code]] (@def:lcod-linear-code) with the generator matrix $G = [\, I_4 \mid M^{\mathsf T} \,]$. The alphabet of the code has 256 symbols, one for each byte. The [[hamming-weight|weight]] of the word $(u, Mu)$ is $\mathrm{wt}(u) + \mathrm{wt}(Mu)$. The least weight of a word other than 0 is the [[minimum-distance|minimum distance]] of the code, by @thm:lcod-min-weight. But it is also the branch number of $M$ as we defined it in @sec:symc-aes. So we have a dictionary.
+is a subspace of $\mathbb{F}_{256}^8$ of dimension 4. So it is a [[linear-code|linear code]] (@def:lcod-linear-code) with the generator matrix $G = [\, I_4 \mid M^{\mathsf T} \,]$. The alphabet of the code has 256 symbols, one for each byte. The [[hamming-weight|weight]] of the word $(u, Mu)$ is $\operatorname{wt}(u) + \operatorname{wt}(Mu)$. The least weight of a word other than 0 is the [[minimum-distance|minimum distance]] of the code, by @thm:lcod-min-weight. But it is also the branch number of $M$ as we defined it in @sec:symc-aes. So we have a dictionary.
 
 | In AES | In coding theory |
 | --- | --- |
@@ -32,7 +32,7 @@ The fourth line of the table is the criterion of @prop:cbd-mds-columns. Choose $
 How many columns $u$ reach the value 5? Choose 5 of the 8 positions. The words of $C$ that are 0 at the other three positions form a space of dimension $4 - 3 = 1$, because every 3 columns of $G$ are independent. So there are 255 such words other than 0. They have weight at most 5, and since $d = 5$, exactly 5. Altogether there are $\binom{8}{5} \cdot 255 = 14280$ words of weight 5, among $2^{32} - 1$ words other than 0.
 :::
 
-Compare the small cipher of @sec:symc-differential. It only moves bits, and such a map $A$ has $\mathrm{wt}(Au) = \mathrm{wt}(u)$. So a single bit goes to a single bit, and the branch number, counted in bits, is 2. This is why its best trail has only four active S-boxes in three rounds.
+Compare the small cipher of @sec:symc-differential. It only moves bits, and such a map $A$ has $\operatorname{wt}(Au) = \operatorname{wt}(u)$. So a single bit goes to a single bit, and the branch number, counted in bits, is 2. This is why its best trail has only four active S-boxes in three rounds.
 
 The code also gives a second fact. An MDS code with $d = 5$ corrects 4 erasures (@prop:chan-erasures). In AES this means that any four of the eight bytes of a column and its image determine the other four. An adversary who knows two bytes before MixColumns and two after knows the whole column.
 

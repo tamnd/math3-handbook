@@ -17,17 +17,15 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $G(k)$ | the pad that a generator $G$ makes from the key $k$ | @sec:symc-opening |
 | $x \lll s$ | the rotation of a word of 32 bits by $s$ places | @sec:symc-opening |
 | $F_k$ | a keyed function, here a pseudorandom function with the key $k$ | @sec:symc-cpa |
-| $\mathcal{D}^{F}$ | a distinguisher that may ask for values of $F$ | @sec:symc-cpa |
 | $n$, $\kappa$ | the block length and the key length of a block cipher | @sec:symc-aes |
 | $E_k$ | the permutation of the blocks that a block cipher $E$ gives for the key $k$ | @sec:symc-aes |
-| $M$ | the matrix of MixColumns | @sec:symc-aes |
+| $M$ | the matrix of MixColumns in AES | @sec:symc-aes |
 | $S$ | an S-box | @sec:symc-aes |
-| $\mathrm{wt}(u)$ | the number of nonzero entries of $u$ | @sec:symc-aes |
+| $\operatorname{wt}(u)$ | the number of nonzero entries of $u$ | @sec:symc-aes |
 | $c_1 \,\|\, c_2$ | two words written one after the other | @sec:symc-modes |
-| $\nu$, $t$ | the lengths of the nonce and of the counter in counter mode, with $\nu + t = n$ | @sec:symc-modes |
+| $\nu$ | the length of the nonce in counter mode | @sec:symc-modes |
 | $\sigma$ | the number of blocks of all messages together | @sec:symc-modes |
 | $\bot$ | the answer of $\mathrm{Dec}$ to a word that is no correct ciphertext | @sec:symc-cca |
 | $D_S(a, b)$ | the number of $x$ with $S(x \oplus a) \oplus S(x) = b$ | @sec:symc-differential |

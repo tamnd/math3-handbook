@@ -87,7 +87,7 @@ Tables of differences for the input differences $\texttt{01}$ to $\texttt{20}$ (
 
 ## The matrix
 
-An S-box changes one byte. The matrix $M$ makes one changed byte into many. To measure this, let $\mathrm{wt}(u)$ be the number of nonzero entries of a column $u$. The **branch number** of an invertible matrix $M$ is the least value of $\mathrm{wt}(u) + \mathrm{wt}(Mu)$ over all columns $u \ne 0$.
+An S-box changes one byte. The matrix $M$ makes one changed byte into many. To measure this, let $\operatorname{wt}(u)$ be the number of nonzero entries of a column $u$. The **branch number** of an invertible matrix $M$ is the least value of $\operatorname{wt}(u) + \operatorname{wt}(Mu)$ over all columns $u \ne 0$.
 
 ::: proposition prop:symc-mixcolumns (The branch number of MixColumns)
 The matrix $M$ of @eq:symc-mix has branch number 5. So if two columns differ in $j \ge 1$ bytes, their images under $M$ differ in at least $5 - j$ bytes.

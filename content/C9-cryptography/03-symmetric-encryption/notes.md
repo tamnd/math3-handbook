@@ -8,7 +8,7 @@ Feistel and his colleagues at IBM designed the cipher that became DES in 1977. D
 
 ## Where it goes
 
-All ciphers of this chapter hide a text and leave it open to changes. Chapter 4 adds a tag to each ciphertext, so that the receiver can reject changed ones. The keys of this chapter fell from the sky: Alice and Bob met one time and agreed on them. Chapter 5 shows how two people who have never met get a common key over an open line. In practice a public-key method gives such a key, and then a cipher of this chapter encrypts the long text.
+All ciphers of this chapter hide a text and leave it open to changes. Chapter 4 adds a tag to each ciphertext, so that the receiver can reject changed ones. In this chapter Alice and Bob met one time and agreed on a key. Chapter 5 shows how two people who have never met get a common key over an open line. In practice a public-key method gives such a key, and then a cipher of this chapter encrypts the long text.
 
 ## Other books
 

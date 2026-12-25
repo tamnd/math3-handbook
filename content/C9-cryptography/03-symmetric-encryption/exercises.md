@@ -84,7 +84,7 @@ Prove @prop:symc-sbox in these steps.
 :::
 
 ::: exercise exr:symc-mixcolumns {level=3}
-1. Let $A$ be a matrix of size $r$ over a field, and let every square submatrix of $A$ be invertible. Show that $\mathrm{wt}(u) + \mathrm{wt}(Au) \ge r + 1$ for each $u \ne 0$.
+1. Let $A$ be a matrix of size $r$ over a field, and let every square submatrix of $A$ be invertible. Show that $\operatorname{wt}(u) + \operatorname{wt}(Au) \ge r + 1$ for each $u \ne 0$.
 2. The matrix $M$ of @eq:symc-mix is a polynomial in the matrix $P$ of a cyclic shift. Compute $M^2$ and $M^4$, and deduce $\det M = 1$ and $M^{-1} = M^3$.
 3. A square submatrix of $M$ has size 1, 2, 3 or 4. Show that the 69 determinants are not 0. Use part 2 for size 3, and use the cyclic shift for size 2.
 4. Finish the proof of @prop:symc-mixcolumns.
@@ -102,7 +102,7 @@ Let $(\mathrm{Gen}, \mathrm{Enc}, \mathrm{Dec})$ be a cipher with CPA security, 
 The padding attack in the form of Vaudenay [@vaudenay2002]. Let a block have $b$ bytes, where a byte is a word of $s$ bits with $W = 2^s > b$ values. A correct padding consists of $p$ bytes with the value $p$ at the end of the block, for some $1 \le p \le b$. The adversary knows a block $c$, and $x = E_k^{-1}(c)$ has the bytes $x_1, \ldots, x_b$. The oracle says whether $x \oplus r$ ends in a correct padding.
 
 1. Let $r$ be uniform. Show that the answer is yes with probability $W^{-1} + W^{-2} + \cdots + W^{-b}$. Show that after a yes the padding has length 1 with probability more than $1 - 1/W$.
-2. The answer for $r$ was yes. The adversary changes byte 1 of $r$ and asks, then changes byte 2 as well and asks, and so on up to byte $b - 1$. Show how the answers give the length $p$ of the padding, and so the last $p$ bytes of $x$.
+2. The answer for $r$ was yes. The adversary changes byte 1 of $r$ and asks. Then it changes byte 2 as well and asks, and so on up to byte $b - 1$. Show how the answers give the length $p$ of the padding, and so the last $p$ bytes of $x$.
 3. Let $x$ be uniform. Give a complete attack that finds $x$ with at most $b(W+1)/2 + b - 1$ queries on average. What is this for $b = 16$ and $W = 256$?
 4. In another kind of padding only the last byte has the value $p$, with $1 \le p \le b$, and the bytes before it are arbitrary and are not checked. Let $b = 16$ and $W = 256$. Show that the oracle gives the last byte of $x$ and tells nothing about the other bytes.
 :::
