@@ -13,7 +13,7 @@ Bước 3 của kế hoạch phải chứng tỏ rằng một đa thức nguyên
 Cho $K$ là một trường có đặc số $0$, và cho $\varphi_1, \dots, \varphi_l \in K[x_1, \dots, x_k]$.
 
 ::: definition def:drot-wronskian (Định thức Wronski suy rộng)
-Cho $J_1, \dots, J_l$ là các đa chỉ số trong $\mathbb{Z}_{\geq0}^k$ với $\lvert J_i\rvert \leq i - 1$ với mỗi $i$. **Định thức Wronski suy rộng** của $\varphi_1, \dots, \varphi_l$ ứng với $J_1, \dots, J_l$ là định thức
+Cho $J_1, \dots, J_l$ là các đa chỉ số trong $\mathbb{Z}_{\geq0}^k$ sao cho $\lvert J_i\rvert \leq i - 1$ với mỗi $i$. **Định thức Wronski suy rộng** của $\varphi_1, \dots, \varphi_l$ ứng với $J_1, \dots, J_l$ là định thức
 $$ \det\bigl(\partial_{J_i}\varphi_\nu\bigr)_{1\leq i,\nu\leq l} . $$ {#eq:drot-wronskian}
 :::
 
@@ -38,9 +38,9 @@ Bổ đề Roth dùng chiều “độc lập suy ra có một định thức Wr
 $$ (j'_h + 1)\,\partial_J\Phi = D_h\partial_{J'}\Phi = \sum_I(D_hg_I)\,\partial_I\Phi + \sum_Ig_I\,(i_h + 1)\,\partial_{I+e_h}\Phi . $$
 Tổng thứ nhất thuộc $W_s$, tổng thứ hai thuộc $W_{s+1} = W_s$. Vì $j'_h + 1 \neq 0$ trong $K$, ta được $\partial_J\Phi \in W_s$. Vậy $W_{s+2} = W_{s+1}$: dãy $W_0 \subseteq W_1 \subseteq \dots$ là hằng kể từ $s$ đầu tiên mà tại đó nó không tăng. Vì $\dim W_0 = 1$, ta có $\dim W_s \geq s + 1$ cho đến khi dãy dừng. Gọi $W$ là không gian cuối cùng, tức là không gian sinh bởi mọi $\partial_J\Phi$.
 
-*Bước 2: $W = F^l$.* Giả sử điều này sai. Khi đó không gian $V$ gồm mọi $g \in F^l$ với $\sum_\nu g_\nu\partial_J\varphi_\nu = 0$ với mọi $J$ là khác $0$. Nó đóng đối với mỗi $D_h$. Thật vậy, áp dụng $D_h$ vào hệ thức cho $J$ và dùng hệ thức cho $J + e_h$, ta được $\sum_\nu(D_hg_\nu)\,\partial_J\varphi_\nu = -\sum_\nu g_\nu\,(j_h + 1)\,\partial_{J+e_h}\varphi_\nu = 0$. Chọn $g \in V$, $g \neq 0$, có số tọa độ khác không nhỏ nhất, và chia nó cho một trong các tọa độ đó, để $g_\mu = 1$. Khi đó $D_hg \in V$ có tọa độ $D_h1 = 0$ tại $\mu$, và chỉ có tọa độ khác không ở những chỗ mà $g$ cũng có. Theo cách chọn $g$, $D_hg = 0$ với mọi $h$.
+*Bước 2: $W = F^l$.* Giả sử điều này sai. Khi đó không gian $V$ gồm mọi $g \in F^l$ thỏa mãn $\sum_\nu g_\nu\partial_J\varphi_\nu = 0$ cho mọi $J$ là một không gian khác $0$. Nó đóng đối với mỗi $D_h$. Thật vậy, áp dụng $D_h$ vào hệ thức cho $J$ và dùng hệ thức cho $J + e_h$, ta được $\sum_\nu(D_hg_\nu)\,\partial_J\varphi_\nu = -\sum_\nu g_\nu\,(j_h + 1)\,\partial_{J+e_h}\varphi_\nu = 0$. Chọn $g \in V$, $g \neq 0$, có số tọa độ khác không nhỏ nhất, và chia nó cho một trong các tọa độ đó, để $g_\mu = 1$. Khi đó $D_hg \in V$ có tọa độ $D_h1 = 0$ tại $\mu$, và chỉ có tọa độ khác không ở những chỗ mà $g$ cũng có. Theo cách chọn $g$, $D_hg = 0$ với mọi $h$.
 
-*Bước 3: các hằng số.* Một hàm hữu tỉ $g_\nu \in F$ với $D_hg_\nu = 0$ với mọi $h$ thuộc $K$. Để thấy điều này, viết $L = K(x_2, \dots, x_k)$, nên $F = L(x_1)$, và $g_\nu = u/v$ với $u, v \in L[x_1]$ nguyên tố cùng nhau, $v$ monic. Khi đó $D_1u\cdot v = u\cdot D_1v$, nên $v$ là ước của $u\,D_1v$, và do đó là ước của $D_1v$. Vì $D_1v$ có bậc nhỏ hơn, $D_1v = 0$, và trong đặc số $0$ điều này cho $v = 1$. Khi đó $D_1u = 0$, và $u \in L$ theo cùng cách. Vậy $g_\nu \in K(x_2, \dots, x_k)$, và ta tiếp tục với $x_2$ trong trường này. Sau $k$ bước, $g_\nu \in K$.
+*Bước 3: các hằng số.* Một hàm hữu tỉ $g_\nu \in F$ thỏa mãn $D_hg_\nu = 0$ với mọi $h$ thì thuộc $K$. Để thấy điều này, viết $L = K(x_2, \dots, x_k)$, nên $F = L(x_1)$, và $g_\nu = u/v$ với $u, v \in L[x_1]$ nguyên tố cùng nhau, $v$ monic. Khi đó $D_1u\cdot v = u\cdot D_1v$, nên $v$ là ước của $u\,D_1v$, và do đó là ước của $D_1v$. Vì $D_1v$ có bậc nhỏ hơn, $D_1v = 0$, và trong đặc số $0$ điều này cho $v = 1$. Khi đó $D_1u = 0$, và $u \in L$ theo cùng cách. Vậy $g_\nu \in K(x_2, \dots, x_k)$, và ta tiếp tục với $x_2$ trong trường này. Sau $k$ bước, $g_\nu \in K$.
 
 Vậy $g \in K^l$ khác $0$, và hệ thức của nó với $J = 0$ là $\sum_\nu g_\nu\varphi_\nu = 0$. Điều này mâu thuẫn với tính độc lập. Do đó $W = F^l$.
 
@@ -88,7 +88,7 @@ $$ P = \sum_{\nu=1}^l\varphi_\nu(x')\,\psi_\nu(x_m), \qquad \psi_\nu = \sum_{k=0
 $$ W = \det\bigl(\partial_{J_i}\partial_m^{(k-1)}P\bigr)_{1\leq i,k\leq l} . $$ {#eq:drot-w}
 Theo @eq:drot-split, ma trận này là tích của hai ma trận kia, và $W = U_0V_0 \neq 0$.
 
-*Bước 3: các nhân tử nguyên.* Ta có $W \in \mathbb{Z}[x]$. Viết $U_0 = uU$ và $V_0 = vV$ với $u, v$ hữu tỉ và $U \in \mathbb{Z}[x']$, $V \in \mathbb{Z}[x_m]$ nguyên bản, tức là có các hệ số nguyên nguyên tố cùng nhau. Các hệ số của $UV$ là các tích của một hệ số của $U$ và một hệ số của $V$, vì các biến là khác nhau. Một số nguyên tố là ước của mọi tích này thì là ước của mọi hệ số của $U$ hoặc của mọi hệ số của $V$. Vậy $UV$ là nguyên bản. Vì $W = uv\,UV$ có hệ số nguyên, $uv$ là một số nguyên khác không. Do đó $H(U)\,H(V) = H(UV) \leq H(W)$.
+*Bước 3: các nhân tử nguyên.* Ta có $W \in \mathbb{Z}[x]$. Viết $U_0 = uU$ và $V_0 = vV$ với $u, v$ hữu tỉ và $U \in \mathbb{Z}[x']$, $V \in \mathbb{Z}[x_m]$ nguyên bản, tức là có các hệ số nguyên nguyên tố cùng nhau. Các hệ số của $UV$ là các tích của một hệ số của $U$ và một hệ số của $V$, vì hai đa thức này không có biến chung. Một số nguyên tố là ước của mọi tích này thì là ước của mọi hệ số của $U$ hoặc của mọi hệ số của $V$. Vậy $UV$ là nguyên bản. Vì $W = uv\,UV$ có hệ số nguyên, $uv$ là một số nguyên khác không. Do đó $H(U)\,H(V) = H(UV) \leq H(W)$.
 
 *Bước 4: độ lớn của $W$.* Mỗi phần tử của @eq:drot-w có bậc không quá $d_h$ theo $x_h$, nên có không quá $2^D$ đơn thức. Các hệ số của nó không quá $2^DH(P)$, theo hệ quả thứ hai của @eq:drot-divided-monomial. Với các đa thức $A$ và $B$, ta có $H(AB) \leq aH(A)H(B)$ nếu $A$ có $a$ đơn thức. Vậy mỗi tích trong $l!$ tích của định thức có các hệ số không quá $2^{D(l-1)}(2^DH(P))^l$. Với $l! \leq l^l \leq (d_m + 1)^l \leq 2^{Dl}$,
 $$ H(W) \leq l!\,2^{D(l-1)}\,2^{Dl}H(P)^l \leq \bigl(8^DH(P)\bigr)^l . $$

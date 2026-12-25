@@ -16,13 +16,13 @@ Theo @lem:drot-integer, ta có thể giả sử $\alpha$ là một số nguyên 
 2. *Số biến.* Cho $m$ là một số nguyên với $m > \log(2n)/\eta^2 = 144\log(2n)/\varepsilon^2$.
 3. *Độ giảm của các bậc.* Đặt $\omega = (\varepsilon/400)^{2^{m-1}}$. Khi đó $\omega \leq 10^{-2^{m-1}}$, và $10\,\omega^{2^{1-m}} = \frac\varepsilon{40}$.
 4. *Phân số thứ nhất.* Chọn một nghiệm tối giản $p_1/q_1$ với $q_1^\eta \geq C_1$ và $q_1^\omega \geq c^2$. Vì $c \geq 8$, ta cũng có $q_1^\omega \geq 64$.
-5. *Các phân số khác.* Chọn các nghiệm tối giản $p_2/q_2, \dots, p_m/q_m$ với $\log q_{h+1} \geq \frac2\omega\log q_h$ với $1 \leq h < m$. Đây là chỗ ta cần có vô hạn nghiệm.
+5. *Các phân số khác.* Chọn các nghiệm tối giản $p_2/q_2, \dots, p_m/q_m$ sao cho $\log q_{h+1} \geq \frac2\omega\log q_h$ với $1 \leq h < m$. Đây là chỗ ta cần có vô hạn nghiệm.
 6. *Các bậc.* Chọn một số nguyên $d_1$ với $\eta d_1\log q_1 \geq \log q_m$ và $\omega d_1\log q_1 \geq 2\log q_m$, và đặt $d_h = \lceil d_1\log q_1/\log q_h\rceil$ với $h = 1, \dots, m$.
 
 Các bậc đến cuối cùng vì chúng phải cân bằng các mẫu số, như trong @eq:drot-balance và @fig:drot-degrees.
 
 ::: lemma lem:drot-degrees (Các bậc thỏa mãn yêu cầu) {lean="none: for this chapter only"}
-Với các lựa chọn này, với $1 \leq h \leq m$,
+Với các lựa chọn này và với $1 \leq h \leq m$, ta có
 $$ q_1^{d_1} \leq q_h^{d_h} \leq q_1^{(1+\eta)d_1}, \qquad d_{h+1} \leq \omega d_h \ (h < m), \qquad d_1 + \dots + d_m \leq 2d_1 . $$
 :::
 

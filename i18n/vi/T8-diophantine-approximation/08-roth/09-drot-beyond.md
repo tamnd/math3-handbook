@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Về số mũ, một số vô tỉ đại số giống như hầu mọi số thực. Các câu hỏi tinh hơn hỏi rằng điều này có đúng cho cả các thừa số nhỏ hơn hay không. Người ta hầu như chưa biết gì.
+Về số mũ, một số vô tỉ đại số giống như hầu mọi số thực. Các câu hỏi tinh hơn hỏi liệu điều này có đúng cho cả các thừa số nhỏ hơn hay không. Người ta hầu như chưa biết gì.
 
 ## Câu hỏi của Lang
 
-Với hầu mọi số thực $\alpha$, bất đẳng thức $\lvert\alpha - p/q\rvert < 1/(q^2\log q)$ có vô hạn nghiệm, và $\lvert\alpha - p/q\rvert < 1/(q^2(\log q)^{1+\varepsilon})$ chỉ có hữu hạn nghiệm (@exr:drot-almost-all và Chương 11). Lang hỏi rằng khẳng định thứ hai có đúng với mọi số vô tỉ đại số $\alpha$ và mọi $\varepsilon > 0$ hay không [@lang1991].
+Với hầu mọi số thực $\alpha$, bất đẳng thức $\lvert\alpha - p/q\rvert < 1/(q^2\log q)$ có vô hạn nghiệm, và $\lvert\alpha - p/q\rvert < 1/(q^2(\log q)^{1+\varepsilon})$ chỉ có hữu hạn nghiệm (@exr:drot-almost-all và Chương 11). Lang hỏi liệu khẳng định thứ hai có đúng với mọi số vô tỉ đại số $\alpha$ và mọi $\varepsilon > 0$ hay không [@lang1991].
 
 ::: remark rem:drot-lang-open (Một câu hỏi mở)
 Tính đến ngày 24 tháng 12 năm 2026, theo như ta biết, câu hỏi của Lang còn mở với mọi số đại số bậc ít nhất $3$. Với các số bậc hai, câu trả lời là có, vì các thương riêng của chúng bị chặn (@exr:drot-quadratic).
