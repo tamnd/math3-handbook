@@ -49,12 +49,21 @@ func TestElGamal(t *testing.T) {
 	c1, c2 := ElGamalEncrypt(gr, h, n(530), n(456))
 	same(t, "c1", c1.Int64(), int64(1777))
 	same(t, "c2", c2.Int64(), int64(930))
-	same(t, "decryption", ElGamalDecrypt(gr, n(123), c1, c2).Int64(), int64(530))
+	m0, ok := ElGamalDecrypt(gr, n(123), c1, c2)
+	same(t, "decryption", ok && m0.Int64() == 530, true)
+	// 7 is a primitive root, not a square modulo 2039, so (c1, 7) is refused.
+	_, ok = ElGamalDecrypt(gr, n(123), c1, n(7))
+	same(t, "7 refused", ok, false)
+	// Multiplying c2 by g = 4 multiplies the text by 4: 1681 decrypts to 81.
+	m4, _ := ElGamalDecrypt(gr, n(123), c1, gr.Mul(c2, gr.G))
+	same(t, "c2 g", gr.Mul(c2, gr.G).Int64(), int64(1681))
+	same(t, "text 4m", m4.Int64(), int64(81))
 	// The text 2m: multiply c2 by 2, which is a square modulo 2039.
 	same(t, "2 is a square", gr.Exp(n(2), gr.Q).Int64(), int64(1))
 	c2x := gr.Mul(c2, n(2))
 	same(t, "changed c2", c2x.Int64(), int64(1860))
-	same(t, "changed text", ElGamalDecrypt(gr, n(123), c1, c2x).Int64(), int64(1060))
+	m2, _ := ElGamalDecrypt(gr, n(123), c1, c2x)
+	same(t, "changed text", m2.Int64(), int64(1060))
 	// The group of 256 bits.
 	g256 := Group256()
 	x, _ := rand.Int(rand.Reader, g256.Q)
@@ -62,7 +71,8 @@ func TestElGamal(t *testing.T) {
 	m := g256.Exp(g256.G, n(987654321))
 	h256 := g256.Exp(g256.G, x)
 	d1, d2 := ElGamalEncrypt(g256, h256, m, r)
-	same(t, "256-bit round trip", ElGamalDecrypt(g256, x, d1, d2).Cmp(m), 0)
+	m256, ok := ElGamalDecrypt(g256, x, d1, d2)
+	same(t, "256-bit round trip", ok && m256.Cmp(m) == 0, true)
 }
 
 func TestCramerShoup(t *testing.T) {

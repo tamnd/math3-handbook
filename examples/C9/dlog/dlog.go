@@ -49,6 +49,11 @@ func (gr Group) Inv(x *big.Int) *big.Int {
 	return new(big.Int).ModInverse(x, gr.P)
 }
 
+// In reports whether x is an element of the group: 0 < x < P and x^Q = 1.
+func (gr Group) In(x *big.Int) bool {
+	return x.Sign() > 0 && x.Cmp(gr.P) < 0 && gr.Exp(x, gr.Q).Cmp(big.NewInt(1)) == 0
+}
+
 // region exchange
 
 // Exchange returns the public values A = g^a and B = g^b and the shared
@@ -78,9 +83,13 @@ func ElGamalEncrypt(gr Group, h, m, r *big.Int) (c1, c2 *big.Int) {
 	return gr.Exp(gr.G, r), gr.Mul(m, gr.Exp(h, r))
 }
 
-// ElGamalDecrypt returns c2 / c1^x.
-func ElGamalDecrypt(gr Group, x, c1, c2 *big.Int) *big.Int {
-	return gr.Mul(c2, gr.Inv(gr.Exp(c1, x)))
+// ElGamalDecrypt returns c2 / c1^x and true, or nil and false (the symbol
+// bot) when c1 or c2 is not in the group.
+func ElGamalDecrypt(gr Group, x, c1, c2 *big.Int) (*big.Int, bool) {
+	if !gr.In(c1) || !gr.In(c2) {
+		return nil, false
+	}
+	return gr.Mul(c2, gr.Inv(gr.Exp(c1, x))), true
 }
 
 // endregion
@@ -137,9 +146,14 @@ func CSEncrypt(gr Group, pk CSPublic, m, r *big.Int, full bool) CSCiphertext {
 	return CSCiphertext{u1, u2, e, v}
 }
 
-// CSDecrypt checks v and returns m and true, or nil and false (the symbol
-// bot) when the check fails.
+// CSDecrypt checks that the four parts are in the group and that v is right,
+// and returns m and true, or nil and false (the symbol bot) when a check fails.
 func CSDecrypt(gr Group, pk CSPublic, sk CSSecret, ct CSCiphertext, full bool) (*big.Int, bool) {
+	for _, x := range []*big.Int{ct.U1, ct.U2, ct.E, ct.V} {
+		if !gr.In(x) {
+			return nil, false
+		}
+	}
 	a1, a2 := new(big.Int).Set(sk.X1), new(big.Int).Set(sk.X2)
 	if full {
 		alpha := csHash(gr, pk.S, ct.U1, ct.U2, ct.E)
@@ -375,4 +389,3 @@ func crt(rs, ms []int64) int64 {
 	}
 	return x % m
 }
-
