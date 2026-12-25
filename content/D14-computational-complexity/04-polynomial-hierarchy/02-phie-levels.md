@@ -2,7 +2,7 @@
 title: Quantifiers with a length bound
 ---
 
-A set is on level $k$ if a machine checks in polynomial time a statement with $k$ alternating quantifiers, each over words of polynomial length. For words of known lengths we write a tuple as one word: $\langle x, y_1 y_2 \cdots y_k \rangle$ is the pair of $x$ and of the word $y_1 y_2 \cdots y_k$ (@sec:tihi-machines). All words are over $\{0, 1\}$.
+Level $k$ allows $k$ alternating quantifiers. For words of known lengths we write a tuple as one word: $\langle x, y_1 y_2 \cdots y_k \rangle$ is the pair of $x$ and of the word $y_1 y_2 \cdots y_k$ (@sec:tihi-machines). All words are over $\{0, 1\}$.
 
 ::: definition def:phie-hierarchy (The polynomial hierarchy) {lean="none: Mathlib has no classes defined by time"}
 Let $k \geq 1$. A set $A$ is in $\Sigma_k^p$ if there are a polynomial $q$ and a set $D \in \mathrm{P}$ such that for every word $x$
@@ -14,7 +14,7 @@ By @def:npc-verifier, $\Sigma_1^p = \mathrm{NP}$ (@exr:phie-sigma-one). Since $\
 
 ## Rules for the quantifiers
 
-The quantified words may have different lengths, as long as the matrix can tell how many letters of each word it must read. So two quantifiers of the same kind merge into one.
+The lengths may differ if the matrix can compute them. So two quantifiers of the same kind merge into one.
 
 ::: proposition prop:phie-rules (Rules for the quantifiers) {lean="none: Mathlib has no classes defined by time"}
 Let $k \geq 1$.
@@ -35,19 +35,17 @@ Let $k \geq 1$.
 @fig:phie-levels shows the inclusions of Part 2, so $\mathrm{PH}$ is also the union of the classes $\Pi_k^p$. A machine checks all values of the quantified words one after the other in polynomial space, and thus $\mathrm{PH} \subseteq \mathrm{PSPACE}$ (@exr:phie-ph-pspace).
 
 ::: figure fig:phie-levels {fig=d14-phie-levels width=0.85}
-The levels of the polynomial hierarchy, from $\mathrm{P}$ at the bottom to $\mathrm{PSPACE}$ at the top. A line from a class up to another class is an inclusion. The class $\Delta_{k+1}^p$ of @sec:phie-oracles lies between level $k$ and level $k + 1$. On 25 December 2026 no inclusion of the figure is known to be proper.
+The levels of the polynomial hierarchy. A line from a class up to another class is an inclusion. The class $\Delta_{k+1}^p$ of @sec:phie-oracles lies between level $k$ and level $k + 1$.
 :::
 
 ## When the hierarchy stops
 
 ::: theorem thm:phie-collapse (The hierarchy stops at a level) {lean="none: Mathlib has no classes defined by time; @exr:phie-lean proves the abstract step"}
-Let $k \geq 1$ and $\Sigma_k^p \subseteq \Pi_k^p$. Then $\Sigma_k^p = \Pi_k^p = \mathrm{PH}$.
+Let $k \geq 1$, and let $\Sigma_k^p \subseteq \Pi_k^p$ or $\Pi_k^p \subseteq \Sigma_k^p$. Then $\Sigma_k^p = \Pi_k^p = \mathrm{PH}$.
 :::
 
-The idea: in a statement with $k + 1$ quantifiers, replace the last $k$ by quantifiers that start with $\exists$, which merges with the first one.
-
 ::: proof
-*The other inclusion.* Let $A \in \Pi_k^p$. Its complement is in $\Sigma_k^p \subseteq \Pi_k^p$. So $A$ is the complement of a set in $\Pi_k^p$, which is in $\Sigma_k^p$. Hence $\Sigma_k^p = \Pi_k^p$.
+*The other inclusion.* Let $\Sigma_k^p \subseteq \Pi_k^p$ and $A \in \Pi_k^p$. Then $\overline{A} \in \Sigma_k^p \subseteq \Pi_k^p$, so $A \in \Sigma_k^p$. The case $\Pi_k^p \subseteq \Sigma_k^p$ is the same with the two classes exchanged. Hence $\Sigma_k^p = \Pi_k^p$.
 
 *One level up.* Let $A \in \Sigma_{k+1}^p$, with the polynomial $q$ and the matrix $D$. Let $B$ be the set of the pairs $\langle x, y \rangle$ with $|y| = q(|x|)$ and
 $$ \forall y_2 \, \exists y_3 \cdots \mathsf{Q} y_{k+1} \; \langle x, y \, y_2 \cdots y_{k+1} \rangle \in D , $$
@@ -56,13 +54,11 @@ where the $y_i$ have the length $q(|x|)$. So $B \in \Pi_k^p$ by Part 1 of @prop:
 *All levels.* Now $\Sigma_{k+1}^p \subseteq \Pi_{k+1}^p$, so the argument applies to $k + 1$. By induction $\Sigma_j^p = \Sigma_k^p$ for all $j \geq k$, and $\mathrm{PH} = \Sigma_k^p$.
 :::
 
-We say that the hierarchy *stops* at level $k$, or *collapses* to it (@fig:phie-collapse). For $k = 1$ the theorem says: if $\mathrm{NP} = \mathrm{coNP}$, then $\mathrm{PH} = \mathrm{NP}$. The same proof with $k = 0$ shows that $\mathrm{P} = \mathrm{NP}$ implies $\mathrm{PH} = \mathrm{P}$ (@exr:phie-p-np).
+We say that the hierarchy *stops* at level $k$, or *collapses* to it (@fig:phie-collapse). For $k = 1$ the theorem says: if $\mathrm{NP} = \mathrm{coNP}$, then $\mathrm{PH} = \mathrm{NP}$. For $k = 0$ the hypothesis always holds. But $\mathrm{P} = \mathrm{NP}$ implies $\mathrm{PH} = \mathrm{P}$ (@exr:phie-p-np).
 
 ::: figure fig:phie-collapse {fig=d14-phie-collapse width=0.85}
-The levels after a collapse at level $2$. If $\Sigma_2^p = \Pi_2^p$, then every higher class is equal to $\Sigma_2^p$, and the hierarchy is the shaded part. The levels below $2$ can still be different.
+The levels after a collapse at level $2$. The shaded part is the whole hierarchy, and the classes above it are equal to $\Sigma_2^p$. The levels below $2$ can still be different.
 :::
-
-Most researchers believe that the hierarchy does not stop. Chapter 6 proves that it stops at level $2$ if $\mathrm{SAT}$ has circuits of polynomial size.
 
 ::: check chk:phie-levels
 1. Write the set of the pairs $\langle G, k \rangle$ with $\alpha(G) = k$ in the form @eq:phie-sigma. Which level does the form give?

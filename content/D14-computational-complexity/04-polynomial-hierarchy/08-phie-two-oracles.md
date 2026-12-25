@@ -2,14 +2,14 @@
 title: Two oracles
 ---
 
-Most proofs of this chapter relativize: they stay correct when all machines get the same oracle. F5 states that such a proof cannot settle whether $\mathrm{P} = \mathrm{NP}$ (@thm:pnp-baker-gill-solovay). Here we prove this.
+Most proofs of this chapter relativize: they stay correct when all machines get the same oracle. F5 states that such a proof cannot settle whether $\mathrm{P} = \mathrm{NP}$ (@thm:pnp-baker-gill-solovay).
 
 ::: theorem thm:phie-baker-gill-solovay (Baker, Gill and Solovay) {lean="none: Mathlib has no classes defined by time"}
 1. $\mathrm{P}^{\mathrm{TQBF}} = \mathrm{NP}^{\mathrm{TQBF}} = \mathrm{PSPACE}$.
 2. There is a decidable set $B$ with $\mathrm{P}^B \neq \mathrm{NP}^B$.
 :::
 
-A proof that relativizes and settles $\mathrm{P} = \mathrm{NP}$ would give the same answer for all oracles, against Part 1 or Part 2 (@baker1975). In Part 2 the oracle hides one word among the $2^n$ words of a length, and a machine in polynomial time cannot ask about all of them.
+A proof that relativizes and settles $\mathrm{P} = \mathrm{NP}$ would give the same answer for all oracles, against Part 1 or Part 2 (@baker1975).
 
 ## A strong oracle
 
@@ -19,13 +19,11 @@ A proof that relativizes and settles $\mathrm{P} = \mathrm{NP}$ would give the s
 *$\mathrm{NP}^{\mathrm{TQBF}} \subseteq \mathrm{PSPACE}$.* This is enough, since $\mathrm{P}^{\mathrm{TQBF}} \subseteq \mathrm{NP}^{\mathrm{TQBF}}$. Let $N$ decide $L$ with the oracle $\mathrm{TQBF}$ in time $p(n)$. A deterministic machine goes through all choice words $b \in \{0, 1\}^{p(n)}$, in the order of a binary counter, and runs $N$ with the choices $b$. It writes each question $u$ of $N$ on a tape of its own, with $|u| \leq p(n)$, and decides if $u \in \mathrm{TQBF}$ in space $r(|u|)$ for a polynomial $r$, by @thm:spcx-tqbf. It accepts if one run accepts. All runs use the same cells again, so the space is $O(p(n) + r(p(n)))$, and $L \in \mathrm{PSPACE}$.
 :::
 
-So relative to $\mathrm{TQBF}$ the hierarchy stops at level $0$ (@exr:phie-simulation).
-
 ## An oracle that hides a word
 
 For a set $B$ let $L_B = \{ 1^n : B \text{ contains a word of length } n \}$. A nondeterministic machine with the oracle $B$ guesses a word of length $n$, asks it, and accepts after $q_{\mathrm{yes}}$. So $L_B \in \mathrm{NP}^B$ for every $B$. We build $B$ so that each machine in polynomial time is wrong about $L_B$ on one input.
 
-We need a list of the oracle machines with clocks. Number all deterministic oracle machines by their codes, as in @sec:tihi-machines; a code now also lists the query tape and the three new states. The clock of @lem:tihi-clock runs on tapes of its own and counts every step, a question included. So the proof of @prop:tihi-clocked-list carries over. There are oracle machines $P_1, P_2, \dots$ and polynomials $p_1, p_2, \dots$ such that $P_j$ with any oracle $X$ halts within $p_j(n)$ steps. Every set of $\mathrm{P}^X$ is decided by some $P_j$ with the oracle $X$. The list and the bounds $p_j$ do not depend on $X$.
+We need a list of the oracle machines with clocks. Number all deterministic oracle machines by their codes, as in @sec:tihi-machines; a code now also lists the query tape and the three new states. The clock of @lem:tihi-clock runs on tapes of its own and counts every step, a question included. So the proof of @prop:tihi-clocked-list carries over. There are oracle machines $P_1, P_2, \dots$ and polynomials $p_1, p_2, \dots$ such that $P_j$ with any oracle $X$ halts within $p_j(n)$ steps. Every set of $\mathrm{P}^X$ is decided by some $P_j$ with the oracle $X$.
 
 ::: proof (of Part 2)
 *The stages.* Let $B_0 = \emptyset$ and $n_0 = 0$. In stage $i \geq 1$ choose the least $n_i$ with
@@ -50,7 +48,7 @@ Stage 1 needs $2n < 2^n$, which first holds for $n_1 = 3$. $P_1$ asks $000$, get
 :::
 
 ::: figure fig:phie-separation {fig=d14-phie-separation width=0.95}
-The first three stages for the machines of @ex:phie-stages, on a logarithmic axis of lengths. The questions of stage $i$ have length at most $p_i(n_i)$, which is $6$, $98$ and $39\,204$, and the next stage starts above this bound. The filled words $001$ and $0000111$ are in $B$.
+The first three stages for the machines of @ex:phie-stages, on a logarithmic axis of lengths. The questions of stage $i$ have length at most $p_i(n_i)$, which is $6$, $98$ and $39\,204$. The filled words $001$ and $0000111$ are in $B$.
 :::
 
 The program below runs the stages against a list of machines given as functions with a bound. The function `below(b, n)` tells if $b < 2^n$.
@@ -79,7 +77,7 @@ func Stages(ms []Machine) ([]int, map[string]bool) {
 }
 ```
 
-A proof that relativizes also cannot separate $\Sigma_2^p$ from $\Sigma_1^p$ (@exr:phie-simulation). Chapter 10 has a result whose proof does not relativize.
+A proof that relativizes also cannot separate $\Sigma_2^p$ from $\Sigma_1^p$ (@exr:phie-simulation).
 
 ::: check chk:phie-two-oracles
 1. In @ex:phie-stages, what is $n_2$ if $p_2(n) = 4n^2$?

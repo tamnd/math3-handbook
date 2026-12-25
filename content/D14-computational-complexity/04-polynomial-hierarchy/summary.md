@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A set is in $\Sigma_k^p$ if it has a description with $k$ alternating quantifiers over words of polynomial length, starting with $\exists$, and a matrix in $\mathrm{P}$ (@def:phie-hierarchy). If $\Sigma_k^p \subseteq \Pi_k^p$ and $k \geq 1$, then $\mathrm{PH} = \Sigma_k^p$ (@thm:phie-collapse).
+- A set is in $\Sigma_k^p$ if it has a description with $k$ alternating quantifiers over words of polynomial length, starting with $\exists$, and a matrix in $\mathrm{P}$ (@def:phie-hierarchy). If $k \geq 1$, and $\Sigma_k^p \subseteq \Pi_k^p$ or $\Pi_k^p \subseteq \Sigma_k^p$, then $\mathrm{PH} = \Sigma_k^p$ (@thm:phie-collapse).
 - For $k \geq 1$, $\Sigma_k\mathrm{SAT}$ is complete for $\Sigma_k^p$ and $\Pi_k\mathrm{SAT}$ is complete for $\Pi_k^p$ (@thm:phie-sigma-sat). If $\mathrm{PH}$ has a complete set, it stops at a level (@cor:phie-complete-collapse).
 - $\Sigma_{k+1}^p = \mathrm{NP}^{\Sigma_k^p}$ and $\Pi_{k+1}^p = \mathrm{coNP}^{\Sigma_k^p}$ for $k \geq 0$ (@thm:phie-oracle).
 - EXACT-INDEPENDENT-SET is complete for $\mathrm{DP}$ (@prop:phie-exact-independence). A logarithmic number of questions to $\mathrm{NP}$ decides the same sets as polynomially many questions in parallel (@prop:phie-parallel).

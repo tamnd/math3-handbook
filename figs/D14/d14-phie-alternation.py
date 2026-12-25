@@ -41,8 +41,8 @@ ALT = ("A game tree for the word 1011. At the top is the claim 1, 5, 0 in a box.
        "goes down to a round node with the sign for all. It has two edges down, to the claims 1, 3, 1 and 3, 5, 2. "
        "Each of them has again an edge with the guess r 1 equals 1 to a round node with the sign for all, and this "
        "has two edges to leaves. The four leaves are the claims 1, 2, 1 and 2, 3, 0 and 3, 4, 1 and 4, 5, 1. Below "
-       "them are the letters that they read: x 1 is 1, x 2 is 0, x 3 is 1 and x 4 is 1. The names existential and "
-       "universal stand at the left of the first two rows.")
+       "them are the letters that they read: x 1 is 1, x 2 is 0, x 3 is 1 and x 4 is 1. At the left stand the names "
+       "of the five rows: existential, universal, existential, universal, leaves.")
 
 
 @figure("d14-phie-alternation", size=(FULL, 3.2), alt=ALT)

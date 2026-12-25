@@ -5,10 +5,8 @@ title: The polynomial hierarchy and oracles
 The 5-cycle has an independent set with $2$ vertices, and the set $\{1, 3\}$ proves it. It has no independent set with $3$ vertices, and a proof of this must speak about all sets of $3$ vertices. So the sentence "the largest independent set of the 5-cycle has exactly $2$ vertices" joins a statement with "there is" and a statement with "for all" (@fig:phie-exact). This chapter sorts problems by the quantifiers that they need.
 
 ::: figure fig:phie-exact {fig=d14-phie-exact width=0.8}
-The 5-cycle with its largest independent set $\{1, 3\}$ filled. It proves Statement 1, "some set of $2$ vertices is independent". Statement 2, "no set of $3$ vertices is independent", is about all $10$ sets of $3$ vertices. Each contains two neighbors, and the figure marks such a pair for the set $\{1, 3, 4\}$.
+The 5-cycle with the independent set $\{1, 3\}$ and with the set $\{1, 3, 4\}$, which contains two neighbors.
 :::
-
-What do the levels have in common with machines that may ask questions to an oracle? And which proof methods cannot decide if $\mathrm{P} = \mathrm{NP}$?
 
 ## Goals
 

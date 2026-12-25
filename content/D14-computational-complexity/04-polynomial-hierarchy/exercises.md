@@ -55,7 +55,7 @@ A deterministic oracle machine $M$ decides correctly, with every oracle $X$, whe
 :::
 
 ::: exercise exr:phie-simulation {level=3}
-(a) Show that $\Sigma_k^{p, \mathrm{TQBF}} = \mathrm{PSPACE}$ for every $k \geq 1$. (b) Conclude that a proof of $\Sigma_2^p \neq \Sigma_1^p$ cannot relativize. Such proofs include those by simulation and diagonalization only.
+(a) Show that $\Sigma_k^{p, \mathrm{TQBF}} = \mathrm{PSPACE}$ for every $k \geq 1$. (b) Conclude that a proof of $\Sigma_2^p \neq \Sigma_1^p$ cannot relativize. Proofs that use only simulation and diagonalization relativize.
 :::
 
 ::: exercise exr:phie-root-two {level=3}

@@ -23,7 +23,8 @@ ALT = ("A shaded area holds, from below, P, then Sigma 1 on the left and Pi 1 on
        "top one class with the text Sigma 2 equals Pi 2 equals PH. Lines go up from each class to the next ones. "
        "Above the area, in gray, are Sigma 3 and Pi 3 and above them Sigma 4 and Pi 4. Dashed arrows go down from "
        "Sigma 4 to Sigma 3, from Pi 4 to Pi 3, and from Sigma 3 and Pi 3 to the class at the top of the area. "
-       "Between them is the text equals Sigma 2.")
+       "Between them is the text equals Sigma 2. Gray texts at the left name the levels. Dots at the top show that "
+       "the levels go on.")
 
 
 @figure("d14-phie-collapse", size=(WIDE, 3.0), alt=ALT)

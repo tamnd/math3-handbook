@@ -7,13 +7,13 @@ title: Solutions
 ::: answer chk:phie-opening
 1. Question 1 is in $\mathrm{NP}$, with "there is a set of $k$ vertices". Question 2 is in $\mathrm{coNP}$, with "for all sets of $k + 1$ vertices". Question 3 uses both quantifiers. It is in $\mathrm{NP}$ or in $\mathrm{coNP}$ only if $\mathrm{NP} = \mathrm{coNP}$, since it is complete for $\mathrm{DP}$ (@prop:phie-exact-independence, @pit:phie-dp).
 2. A proof that no set of $4$ vertices is independent: each of the $\binom{6}{4} = 15$ sets of $4$ vertices contains an edge.
-3. "There is an input $a$ such that $D(a) \neq C(a)$ for each circuit $D$ with fewer gates." One input must separate $C$ from all smaller circuits at once. If $C$ has at least $3$ gates, then $x_1 \wedge \neg x_1$ and $x_1 \vee \neg x_1$ have fewer gates, and one of them agrees with $C$ at $a$. So the statement is false for these $C$.
+3. "There is an input $a$ such that $D(a) \neq C(a)$ for each circuit $D$ with fewer gates." If $C$ has at least $3$ gates, then $x_1 \wedge \neg x_1$ and $x_1 \vee \neg x_1$ have fewer gates, and one of them agrees with $C$ at $a$. So the statement is false for these $C$.
 :::
 
 ::: answer chk:phie-levels
 1. Let $n$ be the number of vertices, and let $y_1$ and $y_2$ be sets of vertices, written as words of $n$ letters. Then $\alpha(G) = k$ exactly if $\exists y_1 \, \forall y_2$: $y_1$ is an independent set with $k$ vertices, and $y_2$ is not an independent set with $k + 1$ vertices. By Part 1 of @prop:phie-rules with $\ell_i(x) = n$ the set is in $\Sigma_2^p$.
-2. The matrix must find $\ell_i(x)$ to cut the words. Let $\ell(x) = 1$ if the machine with the code $\operatorname{bin}(|x|)$ halts on the empty word, and $\ell(x) = 0$ if not, and let $D$ be the set of the pairs $\langle x, 1 \rangle$. Then $\exists y \in \{0, 1\}^{\ell(x)} \, \langle x, y \rangle \in D$ holds exactly if $\ell(x) = 1$. This set is undecidable, so it is not in $\Sigma_1^p$.
-3. Complements give $\Sigma_3^p \subseteq \Pi_3^p$. By @thm:phie-collapse, $\Sigma_j^p = \Pi_j^p = \Sigma_3^p = \mathrm{PH}$ for all $j \geq 3$, and so $\Delta_j^p = \mathrm{PH}$ for $j \geq 4$.
+2. The matrix must find $\ell_i(x)$ to cut the words. Let $\ell(x) = 1$ if $|x| \geq 1$ and the machine with the code $\operatorname{bin}(|x|)$ halts on the empty word, and $\ell(x) = 0$ if not. Let $D$ be the set of the pairs $\langle x, 1 \rangle$. Then $\exists y \in \{0, 1\}^{\ell(x)} \, \langle x, y \rangle \in D$ holds exactly if $\ell(x) = 1$. This set is undecidable, so it is not in $\Sigma_1^p$.
+3. By @thm:phie-collapse, $\Sigma_j^p = \Pi_j^p = \Sigma_3^p = \mathrm{PH}$ for all $j \geq 3$, and so $\Delta_j^p = \mathrm{PH}$ for $j \geq 4$.
 :::
 
 ::: answer chk:phie-complete
@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:phie-oracles
-1. $7$ steps: $2$ for writing $01$, $1$ for the question, $3$ for writing $110$ and $1$ for the question. The query tape is blank after each question without extra steps.
+1. $7$ steps: $2$ for writing $01$, $1$ for the question, $3$ for writing $110$ and $1$ for the question.
 2. For $k = 2$ the quantifiers of a no answer are at the places $2$ and $3$. So $w_1^j$ is in $Z_2$, which has $\forall$.
 3. By Part 1 of @prop:phie-oracle-rules, $\mathrm{P}^A = \mathrm{P}^{\overline{A}}$, and $A \in \mathrm{NP}$ exactly if $\overline{A} \in \mathrm{coNP}$. So both unions run over the same classes $\mathrm{P}^A$.
 :::
@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:phie-few-questions
 1. Ask "is $\alpha(G) \geq k$?" and "is $\alpha(G) \geq k + 1$?" in parallel, and accept unless the answers are yes and no. The set is the complement of a set that is complete for $\mathrm{DP}$. So it is in $\mathrm{DP}$ exactly if $\mathrm{DP}$ is closed under complements. On 25 December 2026 nobody knows whether it is.
 2. $\alpha(H) = 2a + b$ with $a \in \{3, 2\}$ and $b \in \{2, 1\}$ gives $8$, $7$, $6$ and $5$. Here $k = 7$, the case "$\varphi$ satisfiable, $\psi$ not".
-3. With $s < t$, a certificate for $B_2$ may choose only some of the yes answers, and then the word $a$ has a wrong $0$. With $s > t$, no such indices exist. Only for $s = t$ is $a$ the word of the right answers.
+3. With $s < t$, a certificate for $B_2$ may choose only some of the yes answers, and then the word $a$ has a wrong $0$. With $s > t$, no such indices exist.
 :::
 
 ::: answer chk:phie-alternation
@@ -41,8 +41,8 @@ title: Solutions
 :::
 
 ::: answer chk:phie-fortnow
-1. The input head of $\mathrm{Sol}$ moves by one cell at a time. With the clauses for $x$ first, the clause $j < n$ needs the letter $x_{j+1}$, and $D$ keeps its own input head on that cell. At other places, $D$ would have to move its head far for one letter.
-2. Then $ks \approx n^{0.9}$, but each part has $t/k \approx n^{1.9}$ steps. The condition $t \leq k^2 s$ of @lem:phie-cut fails. $Q$ needs time about $n^{1.9}$ on inputs of length $M \approx 2n$, and @lem:phie-solver gives time about $n^{2.28}$, which is more than $n^2$: no contradiction.
+1. The input head of $\mathrm{Sol}$ moves by one cell at a time. With the clauses for $x$ first, the clause $j < n$ needs the letter $x_{j+1}$, and $D$ keeps its own input head on that cell.
+2. Then $ks \approx n^{0.9}$, but each part has $t/k \approx n^{1.9}$ steps. The condition $t \leq k^2 s$ of @lem:phie-cut fails. $Q$ needs time about $n^{1.9}$ on inputs of length $m \approx 2n$, and @lem:phie-solver gives time about $n^{2.28}$, which is more than $n^2$: no contradiction.
 3. The time of the last machine is $n^{1.68}$ times a power of $\log n$, which is not $O(n^{1.68})$. The function $f$ must also be time-constructible with integer values and satisfy $f(n + 1) = o(g(n))$. Any exponent strictly between $1.68$ and $2$ works.
 :::
 
@@ -85,7 +85,7 @@ Let $\varphi$ have the clauses $C_1, \dots, C_m$, and let $\varphi_i$ be $\varph
 ::: solution exr:phie-last-assignment
 (a) Find $a_1, a_2, \dots$ in turn. With $a_1, \dots, a_{i-1}$ fixed, ask $\mathrm{SAT}$ if $\varphi$ with $x_1 = a_1, \dots, x_{i-1} = a_{i-1}, x_i = 1$ is satisfiable, and put $a_i = 1$ after yes and $a_i = 0$ after no. The first question checks that $\varphi$ is satisfiable. These are $n + 1$ questions. So $\mathrm{LASTBIT} \in \mathrm{P}^{\mathrm{NP}}$.
 
-(b) Let $A \in \mathrm{P}^{\mathrm{NP}}$. By Part 3 of @prop:phie-oracle-rules a machine $M$ decides $A$ with the oracle $\mathrm{SAT}$ in time $p(n)$, with at most $p(n)$ questions. Let $V$ be the deterministic machine that gets $x$, a word $a$ of $p(n)$ claimed answers, a bit $r$ and words $w_1, \dots, w_{p(n)}$. It runs $M$ on $x$ with the answers $a_j$, and accepts if $r$ is the answer of this run and $w_j$ satisfies the question $u_j$ for each $j$ with $a_j = 1$. As in the proof of @thm:phie-sigma-sat, @thm:npcr-short-cook-levin gives a formula $\psi_x$ in conjunctive normal form, with the variables of $a$, then $r$, then all others. The formula $\psi_x$ is satisfiable with given values of $a$, $r$ and the $w_j$ exactly if $V$ accepts. It is computed in polynomial time.
+(b) Let $A \in \mathrm{P}^{\mathrm{NP}}$. By Part 3 of @prop:phie-oracle-rules a machine $M$ decides $A$ with the oracle $\mathrm{SAT}$ in time $p(n)$, with at most $p(n)$ questions. Let $V$ be the deterministic machine that gets $x$, a word $a$ of $p(n)$ claimed answers, a bit $r$ and words $w_1, \dots, w_{p(n)}$. It runs $M$ on $x$ with the answers $a_j$, stops the run after $p(n)$ steps, and then takes the answer $0$. It accepts if $r$ is the answer of this run and $w_j$ satisfies $u_j$ for each question $u_j$ that is asked and has $a_j = 1$. As in the proof of @thm:phie-sigma-sat, @thm:npcr-short-cook-levin gives a formula $\psi_x$ in conjunctive normal form, with the variables of $a$, then $r$, then all others. The formula $\psi_x$ is satisfiable with given values of $a$, $r$ and the $w_j$ exactly if $V$ accepts. It is computed in polynomial time.
 
 The largest satisfying assignment has the right answers in $a$. Suppose that $a_1, \dots, a_{j-1}$ are right. Then $u_j$ is fixed. If $u_j \in \mathrm{SAT}$, then $a_j = 1$ is possible with a satisfying $w_j$, so the largest assignment has $a_j = 1$. If $u_j \notin \mathrm{SAT}$, then $a_j = 1$ is impossible. So $a$ is right, and then $r$ is the answer of $M$ on $x$. The formula is satisfiable, with $a = 0 \cdots 0$ and the matching $r$. So $x \mapsto \langle \psi_x, p(n) + 1 \rangle$ reduces $A$ to $\mathrm{LASTBIT}$.
 :::
@@ -121,13 +121,13 @@ Let $w$ be a word of length $n$ that $M$ does not ask on $1^n$ with the oracle $
 :::
 
 ::: solution exr:phie-root-two
-Follow the proof of @thm:phie-fortnow with $g(n) = n^2 + 2$ and $f(n) = \lfloor n^e \rfloor + 2$ for a rational $e$ with $c (c + \varepsilon) < e < 2$. Let $L \in \mathrm{NTIME}(g) \setminus \mathrm{NTIME}(f)$. @lem:phie-solver, with the exponents $c$ and $\varepsilon$ in place of $1.2$ and $0.2$, gives a machine for $L$ with time $t \approx n^{2c}$ and space $s \approx n^{2\varepsilon}$, up to powers of $\log n$. Take $k \approx n^{c - \varepsilon}$, so that $k^2 s \approx t$. Since $c \geq 1$ and $c (c + \varepsilon) < 2$, we have $\varepsilon < 1 \leq c$, so $k$ grows. @lem:phie-cut gives $Q \in \mathrm{NTIME}(M + 1)$ with $M \approx ks \approx n^{c + \varepsilon} \geq n$. @lem:phie-solver for $Q$ gives time about $M^c \approx n^{c (c + \varepsilon)}$, and guessing $C$ gives $L \in \mathrm{NTIME}(f)$, a contradiction. For $\varepsilon \to 0$ the condition becomes $c^2 < 2$, so every $c < \sqrt{2}$ is allowed with a small enough $\varepsilon$.
+Follow the proof of @thm:phie-fortnow with $g(n) = n^2 + 2$ and $f(n) = \lfloor n^e \rfloor + 2$ for a rational $e$ with $c (c + \varepsilon) < e < 2$. Let $L \in \mathrm{NTIME}(g) \setminus \mathrm{NTIME}(f)$. @lem:phie-solver, with the exponents $c$ and $\varepsilon$ in place of $1.2$ and $0.2$, gives a machine for $L$ with time $t \approx n^{2c}$ and space $s \approx n^{2\varepsilon}$, up to powers of $\log n$. Take $k \approx n^{c - \varepsilon}$, so that $k^2 s \approx t$. Since $c \geq 1$ and $c (c + \varepsilon) < 2$, we have $\varepsilon < 1 \leq c$, so $k$ grows. @lem:phie-cut gives $Q \in \mathrm{NTIME}(m + 1)$ with $m \approx ks \approx n^{c + \varepsilon} \geq n$. @lem:phie-solver for $Q$ gives time about $m^c \approx n^{c (c + \varepsilon)}$, and guessing $C$ gives $L \in \mathrm{NTIME}(f)$, a contradiction. For $\varepsilon \to 0$ the condition becomes $c^2 < 2$, so every $c < \sqrt{2}$ is allowed with a small enough $\varepsilon$.
 :::
 
 ::: solution exr:phie-sparse
 Let $|S \cap \{0, 1\}^{\leq r}| \leq d(r)$ for a polynomial $d$, and let $c(r)$ be this number, the *census*. The set of the pairs $\langle 1^r, s \rangle$ with $c(r) \geq s$ is in $\mathrm{NP}$: a certificate lists $s$ different words of $S$ of length at most $r$, each with its certificate. So a machine with an oracle in $\mathrm{NP}$ finds $c(r)$ by a binary search with about $\log d(r)$ questions.
 
-Let $A \in \Sigma_2^p$, with $x \in A$ exactly if $\exists y \, \langle x, y \rangle \in B$, where $|y| = q(|x|)$ and $B \in \mathrm{coNP}$. The complement of $B$ reduces to $\mathrm{SAT}$, so $B \leq_T^p \mathrm{SAT} \leq_T^p S$, and a machine $M$ decides $B$ with the oracle $S$ in time $r(m)$ on inputs of length $m$. A deterministic machine for $A$ computes $m = 2|x| + 2 + q(|x|)$ and the census $c(r(m))$. Then it asks one question to $\mathrm{NP}$, about a word $y$ and a list of $c(r(m))$ different words of $S$ of length at most $r(m)$, each with a certificate. Are there such $y$ and such a list for which $M$ accepts $\langle x, y \rangle$ when it answers its questions by "in the list"? The list is all of $S$ up to the length $r(m)$, so these answers are right. Hence $A \in \mathrm{P}^{\mathrm{NP}} = \Delta_2^p$. So $\Sigma_2^p \subseteq \Delta_2^p \subseteq \Pi_2^p$, and @thm:phie-collapse gives $\mathrm{PH} = \Sigma_2^p = \Delta_2^p$.
+Let $A \in \Sigma_2^p$, with $x \in A$ exactly if $\exists y \, \langle x, y \rangle \in B$, where $|y| = q(|x|)$ and $B \in \mathrm{coNP}$. The complement of $B$ reduces to $\mathrm{SAT}$, so $B \leq_T^p \mathrm{SAT} \leq_T^p S$, and a machine $M$ decides $B$ with the oracle $S$ in time $r(m)$ on inputs of length $m$. A deterministic machine for $A$ computes $m = 2|x| + 2 + q(|x|)$ and the census $c(r(m))$. Then it asks one question to $\mathrm{NP}$, about a word $y$ and a list of $c(r(m))$ different words of $S$ of length at most $r(m)$, each with a certificate. Are there such $y$ and such a list for which $M$ accepts $\langle x, y \rangle$ within $r(m)$ steps when it gets the answer yes exactly for the words in the list? The list is all of $S$ up to the length $r(m)$, so these answers are right. Hence $A \in \mathrm{P}^{\mathrm{NP}} = \Delta_2^p$. So $\Sigma_2^p \subseteq \Delta_2^p \subseteq \Pi_2^p$, and @thm:phie-collapse gives $\mathrm{PH} = \Sigma_2^p = \Delta_2^p$.
 :::
 
 ::: solution exr:phie-compute
@@ -159,5 +159,5 @@ theorem collapse {β : Type*} (E : Set (Set β) → Set (Set β)) (hE : Monotone
     exact (hE hj).trans (hmerge k)
 ```
 
-The step with the two complements is the first part of the proof of @thm:phie-collapse. In the hierarchy, $E$ is the existential quantifier over words of polynomial length, and $E(\sigma_k) \subseteq \sigma_k$ is Part 3 of @prop:phie-rules.
+In the hierarchy, $\sigma_k$ stands for $\Sigma_{k+1}^p$, since $E(\mathrm{P}) = \mathrm{NP}$. There $E$ is the existential quantifier over words of polynomial length, and $E(\sigma_k) \subseteq \sigma_k$ is Part 3 of @prop:phie-rules.
 :::

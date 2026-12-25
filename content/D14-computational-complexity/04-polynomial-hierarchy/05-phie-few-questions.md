@@ -2,7 +2,7 @@
 title: Few questions
 ---
 
-The question "is $\alpha(G) = k$?" of @sec:phie-opening joins a statement in $\mathrm{NP}$ and a statement in $\mathrm{coNP}$. So a machine with an oracle in $\mathrm{NP}$ decides it with two questions.
+The question "is $\alpha(G) = k$?" of @sec:phie-opening joins a statement in $\mathrm{NP}$ and a statement in $\mathrm{coNP}$.
 
 ## The class DP
 
@@ -26,13 +26,13 @@ The set of the pairs $\langle u, v \rangle$ with $u \in C$ is in $\mathrm{NP}$, 
 Let $A = L_1 \cap L_2$ with $L_1 \in \mathrm{NP}$ and $L_2 \in \mathrm{coNP}$. Then $L_1 \leq_p C$ by a function $f$, and $\overline{L_2} \leq_p C$ by a function $g$. So $x \in A$ exactly if $\langle f(x), g(x) \rangle \in C_{\mathrm{DP}}$.
 :::
 
-With $C = \mathrm{SAT}$ the set $C_{\mathrm{DP}}$ is often called SAT-UNSAT. Problems with exact numbers led to the class $\mathrm{DP}$ (@papadimitriouyannakakis1984).
+With $C = \mathrm{SAT}$ the set $C_{\mathrm{DP}}$ is often called SAT-UNSAT.
 
 ::: proposition prop:phie-exact-independence (Exact independence is complete for DP) {lean="none: Mathlib has no classes defined by time"}
 The set EXACT-INDEPENDENT-SET of the pairs $\langle G, k \rangle$ with $\alpha(G) = k$ is complete for $\mathrm{DP}$ under $\leq_p$.
 :::
 
-A formula $\varphi$ with $m$ clauses will give a graph with independence number $m$ if $\varphi$ is satisfiable and $m - 1$ if not. Two such graphs, one counted twice, give a sum that reveals both answers.
+The idea: two graphs, one counted twice, give a sum that reveals both answers.
 
 ::: proof
 *Membership.* $\alpha(G) \geq k$ is in $\mathrm{NP}$ and $\alpha(G) \leq k$ is in $\mathrm{coNP}$ (@sec:phie-opening).
@@ -51,23 +51,23 @@ The independence number of $H$ is the sum over its parts. So $\alpha(H) = 2a + b
 2. $\mathrm{P}_{\parallel}^{\mathrm{NP}}$ is the class of the sets $A$ for which there are a set $B \in \mathrm{NP}$, a function $g$ computed in polynomial time, and a set $E \in \mathrm{P}$, as follows. For each $x$, $g(x)$ is a list of words $u_1, \dots, u_m$, and $x \in A$ exactly if $\langle x, a_1 \cdots a_m \rangle \in E$, where $a_j = 1$ if $u_j \in B$ and $a_j = 0$ if not.
 :::
 
-In the second class the machine asks polynomially many questions *in parallel*: it computes all of them before it sees any answer. In the first class each question may depend on the answers before.
+In the second class the machine asks polynomially many questions *in parallel*: it computes all of them before it sees any answer.
 
 ::: proposition prop:phie-parallel (Few questions equal questions in parallel) {lean="none: Mathlib has no classes defined by time"}
 $\mathrm{P}^{\mathrm{NP}[\log]} = \mathrm{P}_{\parallel}^{\mathrm{NP}}$.
 :::
 
 ::: proof
-*$\mathrm{P}^{\mathrm{NP}[\log]} \subseteq \mathrm{P}_{\parallel}^{\mathrm{NP}}$.* Let $M$ decide $A$ with the oracle $B \in \mathrm{NP}$, with at most $L = \lfloor c \log (n + 2) \rfloor$ questions, in time $p(n)$. The function $g$ runs $M$ on $x$ once for each word $a \in \{0, 1\}^L$, with the answer $a_j$ to the question $j$ in place of the oracle, and lists all questions of these runs. There are $2^L \leq (n + 2)^c$ words $a$, so $g$ is computed in polynomial time. One of the words $a$ holds the right answers, so all questions of $M$ with the oracle $B$ are in the list. Given $x$ and the answers to the list, a machine runs $M$ and takes each answer from the list. So $E$, "this run accepts", is in $\mathrm{P}$.
+*$\mathrm{P}^{\mathrm{NP}[\log]} \subseteq \mathrm{P}_{\parallel}^{\mathrm{NP}}$.* Let $M$ decide $A$ with the oracle $B \in \mathrm{NP}$, with at most $L = \lfloor c \log (n + 2) \rfloor$ questions, in time $p(n)$. The function $g$ runs $M$ on $x$ once for each word $a \in \{0, 1\}^L$, with the answer $a_j$ to the question $j$ in place of the oracle, and lists all questions of these runs. It stops each run after $p(n)$ steps, and before a question $L + 1$. There are $2^L \leq (n + 2)^c$ words $a$, so $g$ is computed in polynomial time. One of the words $a$ holds the right answers, so all questions of $M$ with the oracle $B$ are in the list. Given $x$ and the answers to the list, a machine runs $M$ in the same way and takes each answer from the list. So $E$, "this run halts and accepts", is in $\mathrm{P}$.
 
 *$\mathrm{P}_{\parallel}^{\mathrm{NP}} \subseteq \mathrm{P}^{\mathrm{NP}[\log]}$.* Let $A$ be given by $B$, $g$ and $E$, with $m \leq p(n)$ questions. Let $t$ be the number of the $j$ with $u_j \in B$, the *census* of yes answers. Let $B_1$ be the set of the pairs $\langle x, s \rangle$ such that at least $s$ of the words $u_j$ of $g(x)$ are in $B$. Let $B_2$ be the set of the pairs $\langle x, s \rangle$ with $s$ indices $j$ as follows: $u_j \in B$ for each of them, and $\langle x, a \rangle \in E$ for the word $a$ with $a_j = 1$ exactly at these indices.
 
-Both are in $\mathrm{NP}$: a certificate lists $s$ different indices $j$ with a certificate for each $u_j \in B$. So $B' = \{0w : w \in B_1\} \cup \{1w : w \in B_2\}$ is in $\mathrm{NP}$. The machine computes $g(x)$ and finds $t$ by the binary search of @ex:phie-binary-search, with $\lceil \log (m + 1) \rceil$ questions $0 \langle x, s \rangle$ to $B'$. Then it asks $1 \langle x, t \rangle$ and gives this answer.
+Both are in $\mathrm{NP}$: a certificate lists $s$ different indices $j$ with a certificate for each $u_j \in B$. So $B' = \{0w : w \in B_1\} \cup \{1w : w \in B_2\}$ is in $\mathrm{NP}$. The machine computes $g(x)$ and finds $t$ by the binary search of @ex:phie-binary-search, with at most $\lceil \log (m + 1) \rceil$ questions $0 \langle x, s \rangle$ to $B'$. Then it asks $1 \langle x, t \rangle$ and gives this answer.
 
 Since exactly $t$ of the words $u_j$ are in $B$, for $s = t$ the word $a$ in the definition of $B_2$ is the word of the right answers. So $\langle x, t \rangle \in B_2$ exactly if $x \in A$. The machine asks at most $\lceil \log (p(n) + 1) \rceil + 1 \leq c \log (n + 2)$ questions, for a constant $c$.
 :::
 
-Two questions decide a set of $\mathrm{DP}$, so $\mathrm{NP} \subseteq \mathrm{DP} \subseteq \mathrm{P}^{\mathrm{NP}[\log]} \subseteq \mathrm{P}^{\mathrm{NP}} = \Delta_2^p$. On 25 December 2026 nobody knows whether any of these inclusions is proper.
+So $\mathrm{NP} \subseteq \mathrm{DP} \subseteq \mathrm{P}^{\mathrm{NP}[\log]} \subseteq \mathrm{P}^{\mathrm{NP}} = \Delta_2^p$. On 25 December 2026 nobody knows whether any of these inclusions is proper.
 
 ::: check chk:phie-few-questions
 1. Show that the set of the pairs $\langle G, k \rangle$ with $\alpha(G) \neq k$ is in $\mathrm{P}_{\parallel}^{\mathrm{NP}}$. Is it in $\mathrm{DP}$?

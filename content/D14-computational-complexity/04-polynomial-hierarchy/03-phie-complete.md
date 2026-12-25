@@ -2,7 +2,7 @@
 title: Complete problems
 ---
 
-Each level of the hierarchy has a complete problem: satisfiability with the quantifiers of the level in front of the formula. On level $1$ this is $\mathrm{SAT}$. A formula with *blocks* of variables $X_1, \dots, X_k$ has the form
+Each level of the hierarchy has a complete problem: satisfiability with the quantifiers of the level in front of the formula. A formula with *blocks* of variables $X_1, \dots, X_k$ has the form
 $$ \exists X_1 \, \forall X_2 \, \exists X_3 \cdots \mathsf{Q} X_k \; \varphi , $$ {#eq:phie-blocks}
 where the blocks are disjoint lists of variables, every variable of $\varphi$ is in one block, and $\exists X_i$ means "there is a value for each variable of $X_i$". A block may be empty. Such a formula is a formula of $\mathrm{TQBF}$ (@sec:spcx-tqbf) with the quantifiers of one block written together.
 
@@ -14,22 +14,20 @@ These are the problems of [[quantified-sat-level|**satisfiability with $k$ block
 
 ::: example ex:phie-exists-forall (A formula with two blocks)
 Take $\exists x \, \forall y \, (x \vee y)$. The last quantifier is $\forall$, and $x \vee y$ is in disjunctive normal form with the two terms $x$ and $y$. For $x = 1$ the term $x$ is true for both values of $y$. So the formula is true and its code is in $\Sigma_2\mathrm{SAT}$.
-
-The program `Sigma2` in `examples/D14/hierarchy/sigma2.go` decides such formulas with two loops.
 :::
 
-The normal form must fit the last quantifier. If this is $\exists$ and $\varphi$ is in disjunctive normal form, a machine finds term by term, in polynomial time, if $\exists X_k \, \varphi$ is true. Then the last block adds nothing, and the problem is one level lower. The same holds for $\forall$ and a conjunctive normal form.
+The normal form must fit the last quantifier. If this is $\exists$ and $\varphi$ is in disjunctive normal form, a machine decides $\exists X_k \, \varphi$ term by term in polynomial time. Then the problem is one level lower. The same holds for $\forall$ and a conjunctive normal form.
 
 ::: theorem thm:phie-sigma-sat (Satisfiability with k blocks is complete) {lean="none: Mathlib has no classes defined by time"}
 Let $k \geq 1$. The set $\Sigma_k\mathrm{SAT}$ is complete for $\Sigma_k^p$, and $\Pi_k\mathrm{SAT}$ is complete for $\Pi_k^p$, under $\leq_p$.
 :::
 
-The formula of the Cook-Levin theorem describes the run of the matrix on the word $\langle x, y_1 \cdots y_k \rangle$. We fix the letters of $x$, leave the letters of each $y_i$ as a block of variables, and put the variables of the run into the last block.
+The idea: the variables that describe the run of the matrix go into the last block.
 
 ::: proof
 *The set is in the class.* Let the word $y_i$ be the values of the variables in $X_i$. Then the code is in $\Sigma_k\mathrm{SAT}$ exactly if @eq:phie-sigma holds with the matrix "the word is a code, and $\varphi$ is true for these values". A machine evaluates a formula in polynomial time, so Part 1 of @prop:phie-rules gives $\Sigma_k\mathrm{SAT} \in \Sigma_k^p$.
 
-*Hardness for odd $k$.* Let $A \in \Sigma_k^p$ with the polynomial $q$ and the matrix $D$. A deterministic machine decides $D$ in time $c \, T$ with $T(m) = m^c + c$, for a constant $c$. This $T$ is time-constructible (@prop:tihi-constructible), and a deterministic machine is a nondeterministic machine with $\delta_0 = \delta_1$. Take $\Phi_m$ of @thm:npcr-short-cook-levin for the length $m = 2n + 2 + k \, q(n)$ of $\langle x, y_1 \cdots y_k \rangle$, where $n = |x|$. The first $2n + 2$ letters of this word depend only on $x$. Let $\psi_x$ be $\Phi_m$ with the $2n + 2$ clauses of one literal that fix the first $2n + 2$ variables $z$ to these letters. Let $Y_i$ be the list of the $q(n)$ variables $z$ for the letters of $y_i$, and let $Z$ be the list of all other variables of $\Phi_m$. By Part 1 of @thm:npcr-short-cook-levin, for each value of $Y_1, \dots, Y_k$
+*Hardness for odd $k$.* Let $A \in \Sigma_k^p$ with the polynomial $q$ and the matrix $D$. A deterministic machine decides $D$ in time $c \, T$ with $T(m) = m^c + c$, for a constant $c$. This $T$ is time-constructible, as in the proof of @prop:tihi-constructible, and a deterministic machine is a nondeterministic machine with $\delta_0 = \delta_1$. Take $\Phi_m$ of @thm:npcr-short-cook-levin for the length $m = 2n + 2 + k \, q(n)$ of $\langle x, y_1 \cdots y_k \rangle$, where $n = |x|$. The first $2n + 2$ letters of this word depend only on $x$. Let $\psi_x$ be $\Phi_m$ with the $2n + 2$ clauses of one literal that fix the first $2n + 2$ variables $z$ to these letters. Let $Y_i$ be the list of the $q(n)$ variables $z$ for the letters of $y_i$, and let $Z$ be the list of all other variables of $\Phi_m$. By Part 1 of @thm:npcr-short-cook-levin, for each value of $Y_1, \dots, Y_k$
 $$ \langle x, y_1 \cdots y_k \rangle \in D \iff \exists Z \; \psi_x(Y_1, \dots, Y_k, Z) . $$
 For odd $k$ the last quantifier of @eq:phie-sigma is $\exists$. So $x \in A$ exactly if $\exists Y_1 \, \forall Y_2 \cdots \exists (Y_k, Z) \; \psi_x$ is true. This formula has $k$ blocks, and $\psi_x$ is in conjunctive normal form. By Part 2 of @thm:npcr-short-cook-levin a machine computes it in time polynomial in $T(m)$, and so in $n$.
 
@@ -52,17 +50,15 @@ If some set is complete for $\mathrm{PH}$ under $\leq_p$, then $\mathrm{PH} = \S
 Let $C$ be complete. Since $C \in \mathrm{PH}$, there is a $k$ with $C \in \Sigma_k^p$. Every set of $\mathrm{PH}$ reduces to $C$, so it is in $\Sigma_k^p$ by Part 4 of @prop:phie-rules. So $\mathrm{PH} = \Sigma_k^p$.
 :::
 
-The set $\mathrm{TQBF}$ is complete for $\mathrm{PSPACE}$ (@thm:spcx-tqbf). Thus $\mathrm{PH} = \mathrm{PSPACE}$ would also stop the hierarchy (@exr:phie-ph-pspace-collapse).
+The set $\mathrm{TQBF}$ is complete for $\mathrm{PSPACE}$ (@thm:spcx-tqbf). So $\mathrm{PH} = \mathrm{PSPACE}$ would stop the hierarchy (@exr:phie-ph-pspace-collapse).
 
-## Problems on level 2
-
-An *implicant* of a formula $\varphi$ is a conjunction of literals that implies $\varphi$.
+## A problem on level 2
 
 ::: theorem thm:phie-umans (Umans) {lean="none: Mathlib has no classes defined by time"}
-The following problem is complete for $\Sigma_2^p$ under $\leq_p$: given a formula $\varphi$ and a number $k$, is there an implicant of $\varphi$ with at most $k$ literals?
+Given are a formula $\varphi$ in disjunctive normal form and a number $k$. Is there an equivalent formula in disjunctive normal form with at most $k$ occurrences of literals? This problem is complete for $\Sigma_2^p$ under $\leq_p$.
 :::
 
-This is stated without proof (@umans2001). The problem is in $\Sigma_2^p$: there is a conjunction $t$ of at most $k$ literals such that for all assignments, if $t$ is true then $\varphi$ is true.
+This is stated without proof (@umans2001). The problem is in $\Sigma_2^p$: there is a formula $\psi$ of this form, not longer than $\varphi$, such that for all assignments $\psi$ and $\varphi$ have the same value.
 
 ::: check chk:phie-complete
 1. Is the formula $\forall x \, \exists y \, \big( (x \vee y) \wedge (\neg x \vee \neg y) \big)$ in $\Pi_2\mathrm{SAT}$? Check the normal form and the value.

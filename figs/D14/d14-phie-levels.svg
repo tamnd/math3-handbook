@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.41pt" height="255.67pt" viewBox="0 0 292.41 255.67">
 <!-- figure d14-phie-levels from figs/D14/d14-phie-levels.py, function levels; fig:phie-levels -->
-<metadata id="m3-figure">{"name": "d14-phie-levels", "source": "figs/D14/d14-phie-levels.py", "function": "levels", "labels": ["fig:phie-levels"], "sha256": "40bedec379d1e01bb94bf42b9d24ee966f659bc4132a187c045db6de090a18d2", "alt": "A tower of classes, joined by lines that go up from a class to a larger one. At the bottom is P, which is Delta 1. Above it are Sigma 1, which is NP, on the left and Pi 1, which is coNP, on the right. Both have lines up to Delta 2 in the middle. Delta 2 has lines up to Sigma 2 on the left and Pi 2 on the right, and both have lines up to Delta 3. Above are Sigma 3 and Pi 3, then dots, then PH, and at the top PSPACE."}</metadata>
+<metadata id="m3-figure">{"name": "d14-phie-levels", "source": "figs/D14/d14-phie-levels.py", "function": "levels", "labels": ["fig:phie-levels"], "sha256": "bc4c70dd30476d55edd9b7b1bb2460cd330af1248ab9140444568a8ea28a155b", "alt": "A tower of classes, joined by lines that go up from a class to a larger one. At the bottom is P, which is Delta 1. Above it are Sigma 1, which is NP, on the left and Pi 1, which is coNP, on the right. Both have lines up to Delta 2 in the middle. Delta 2 has lines up to Sigma 2 on the left and Pi 2 on the right, and both have lines up to Delta 3. Above are Sigma 3 and Pi 3, then dots, then PH, and at the top PSPACE. Gray texts at the left name the levels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

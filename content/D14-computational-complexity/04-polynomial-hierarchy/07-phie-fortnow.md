@@ -2,16 +2,16 @@
 title: SAT needs time or space
 ---
 
-On 25 December 2026 nobody can prove that $\mathrm{SAT}$ needs time $n^{1 + \varepsilon}$, for some $\varepsilon > 0$, on the machines of @def:tihi-machine. But a machine that uses little time and little space at once can be ruled out. The proof puts a quantifier in by cutting a run into parts, and takes a quantifier out with the fast machine for $\mathrm{SAT}$. The result would contradict the hierarchy theorem of @sec:tihi-ntime.
+On 25 December 2026 nobody can prove that $\mathrm{SAT}$ needs time $n^{1 + \varepsilon}$, for some $\varepsilon > 0$, on the machines of @def:tihi-machine. But a machine that uses little time and little space at once can be ruled out.
 
 ## The model and the code
 
-All machines in this section are machines of @def:tihi-machine, with space as in @def:spcx-space. A machine decides a set *in time $t$ and space $s$* if the same machine does both on every input. In a bound, $\log n$ means at least $1$.
+All machines in this section are machines of @def:tihi-machine, with space as in @def:spcx-space. A machine decides a set *in time $t$ and space $s$* if the same machine does both on every input.
 
-We fix a code of formulas in conjunctive normal form, with the five symbols $0$, $1$, $+$, $-$ and $;$, each coded by three bits. A literal is a sign, $+$ for a variable and $-$ for its negation, followed by the numeral of the variable, where leading zeros are allowed. A clause is the list of its literals followed by $;$, and a literal may occur twice. $\mathrm{SAT}$ is the set of the codes of the satisfiable formulas. We call a function $f$ *tidy* if $f(n) \leq n^d$ for a constant $d$ and a machine computes $\operatorname{bin}(f(n))$ from $\operatorname{bin}(n)$ in time polynomial in $\log n$. Sums and products of tidy functions are tidy, and so are $\lfloor n^r \rfloor$ for rational $r > 0$ and $\lceil \log n \rceil^a$, since a binary search finds a root.
+We fix a code of formulas in conjunctive normal form, with the five symbols $0$, $1$, $+$, $-$ and $;$, each coded by three bits. A literal is a sign, $+$ for a variable and $-$ for its negation, followed by the numeral of the variable, where leading zeros are allowed. A clause is the list of its literals followed by $;$, and a literal may occur twice. $\mathrm{SAT}$ is the set of the codes of the satisfiable formulas. We call a function $f$ *tidy* if there is a constant $d$ with $f(n) \leq n^d + d$ for all $n \geq 1$, and a machine computes $\operatorname{bin}(f(n))$ from $\operatorname{bin}(n)$ in time polynomial in $\log n$. The finite control of our machines handles the input of length $0$. Sums and products of tidy functions are tidy, and so are $\lfloor n^r \rfloor$ for rational $r > 0$ and $\lceil \log n \rceil^a$, since a binary search finds a root.
 
 ::: theorem thm:phie-fortnow (Time and space for SAT) {lean="none: Mathlib has no such machines"}
-For no constant $c$ does a machine decide $\mathrm{SAT}$ in time $c \, m^{1.2}$ and space $c \, m^{0.2}$, where $m$ is the length of the input.
+For no constant $c$ does a machine decide $\mathrm{SAT}$ in time $c \, m^{1.2}$ and space $c \, m^{0.2}$, where $m \geq 1$ is the length of the input.
 :::
 
 This is the [[time-space-tradeoff-sat|**time-space tradeoff for satisfiability**]], in a form given by Fortnow and by Fortnow, Lipton, van Melkebeek and Viglas (@fortnow1997, @fortnowlipton2005). For the proof, assume that a machine $\mathrm{Sol}$ decides $\mathrm{SAT}$ in time $c \, m^{1.2}$ and space $c \, m^{0.2}$.
@@ -22,7 +22,7 @@ This is the [[time-space-tradeoff-sat|**time-space tradeoff for satisfiability**
 Assume $\mathrm{Sol}$ as above. Let $T$ be tidy and time-constructible, and let $L \in \mathrm{NTIME}(T)$. Then for a constant $a$, a machine decides $L$ in time $O(T(n)^{1.2} (\log n)^a)$ and space $O(T(n)^{0.2} (\log n)^a)$.
 :::
 
-The formula of @thm:npcr-short-cook-levin for $L$ is too long to write down in the space. So the machine computes each letter that $\mathrm{Sol}$ reads when it reads it, by Part 3 of the theorem.
+The formula for $L$ is too long for the space. So the machine computes each letter that $\mathrm{Sol}$ reads, by Part 3 of @thm:npcr-short-cook-levin.
 
 ::: proof
 *The formula.* Let $N$ decide $L$ in time $c_0 T$. Part 3 of @thm:npcr-short-cook-levin applies, since $T$ is tidy. By its proof, a machine computes from $\operatorname{bin}(n)$ in time polynomial in $\log n$ the number $K$ of the clauses of $\Phi_n$. It also computes a number $b = O(\log n)$ of digits that suffices for all variables of $\Phi_n$. Let $w_x$ be the code of $\varphi_x$ with three changes. The $n$ clauses that fix $z_1 \cdots z_n = x$ come first, in this order. Each clause gets exactly three literals, by repeating a literal. Each numeral gets exactly $b$ digits. Then each clause has the code of the same length $W = 3 (3(b + 1) + 1)$, and $w_x$ has the length $m' = (n + K) W = O(T(n) (\log n)^2)$. By Part 1, $x \in L$ exactly if $w_x \in \mathrm{SAT}$.
@@ -36,40 +36,39 @@ The formula of @thm:npcr-short-cook-levin for $L$ is too long to write down in t
 
 ## Putting in a quantifier
 
-To check the run of a machine, one player names the configurations at the ends of $k$ parts, and the other player picks one part. That part has only $t/k$ steps (@fig:phie-speedup).
+To check the run of a machine, one player names the configurations at the ends of $k$ parts, and the other player picks one part (@fig:phie-speedup).
 
 ::: figure fig:phie-speedup {fig=d14-phie-speedup width=0.95}
-The run of a machine with time $t$ and space $s$, cut into $k$ parts. The first player names $C_1, \dots, C_{k-1}$. The second player picks one part, here the third, and a machine checks in $t/k$ steps that $C_2$ leads to $C_3$. For $t = n^{2.4}$, $s = n^{0.4}$ and $k = n$, both lengths are about $n^{1.4}$.
+The run of a machine with time $t$ and space $s$, cut into $k$ parts. The first player names $C_1, \dots, C_{k-1}$. The second player picks one part, here the third, and a machine checks that $C_2$ leads to $C_3$.
 :::
 
 ::: lemma lem:phie-cut (Cutting a run into parts) {lean="none: Mathlib has no such machines"}
-Let a machine $D$ decide $L$ in time $t$ and space $s$, and let $k \geq 2$, where $t$, $s \geq \log n$ and $k$ are tidy and $t(n) \leq k(n)^2 s(n)$. Then there are a tidy function $\lambda$ with $\lambda(n) = O(k(n) s(n))$ and a set $Q \in \mathrm{NTIME}(M + 1)$, where $M$ is the length of the input, such that
+Let a machine $D$ decide $L$ in time $t$ and space $s$, and let $k \geq 2$, where $t$, $s \geq \log n$ and $k$ are tidy and $t(n) \leq k(n)^2 s(n)$. Then there are a tidy function $\lambda$ with $\lambda(n) = O(k(n) s(n))$ and a set $Q \in \mathrm{NTIME}(m + 1)$, where $m$ is the length of the input, such that for all $x$ of length at least $1$
 $$ x \in L \iff \exists C \in \{0, 1\}^{\lambda(|x|)} \; \langle x, C \rangle \notin Q . $$
 :::
 
 ::: proof
-We write $t$, $s$, $k$ and $\lambda$ for the values at $n$. We may let $D$ erase its tapes and move its heads to cell $0$ before it accepts, so that it has one accepting configuration $C_{\mathrm{acc}}$. Code each configuration of $D$ on an input of length $n$ by a word of length exactly $e s$, for a constant $e$, with the position of the input head in binary; this uses $s \geq \log n$. Let $\lambda = (k - 1) e s$ and $u = \lceil t/k \rceil$.
+We write $t$, $s$, $k$ and $\lambda$ for the values at $n$. We may let $D$ erase its tapes and move its heads to cell $0$ before it accepts, so that it has one accepting configuration $C_{\mathrm{acc}}$. This multiplies $t$ by a constant. We write $t$ for the new bound, so $t \leq e_0 k^2 s$ for a constant $e_0$. Code each configuration of $D$ on an input of length $n$ by a word of length exactly $e s$, for a constant $e$, with the position of the input head in binary; this uses $s \geq \log n$. Let $\lambda = (k - 1) e s$ and $u = \lceil t/k \rceil$.
 
 Let $C_0$ be the start configuration on $x$ and $C_k = C_{\mathrm{acc}}$. Let $\langle x, C \rangle \notin Q$ if $C$ is a list of $k - 1$ codes of configurations $C_1, \dots, C_{k-1}$ with $|C| = \lambda$, and $D$ goes from $C_{i-1}$ to $C_i$ in $u$ steps for each $i \leq k$. A halted run counts as staying where it is. All other words are in $Q$.
 
 If $x \in L$, let $C_i$ be the configuration of $D$ on $x$ after $i u$ steps. Then $C_k = C_{\mathrm{acc}}$, since $k u \geq t$, and $\langle x, C_1 \cdots C_{k-1} \rangle \notin Q$. If $\langle x, C \rangle \notin Q$, the parts join to a run of $D$ on $x$ from the start to $C_{\mathrm{acc}}$, so $x \in L$.
 
-A nondeterministic machine decides $Q$ as follows. It counts $n$ and computes $\lambda$, $k$, $u$ and $e s$ in time $O(n)$. It checks the form of the input in time $O(M)$, and accepts if it is wrong. Otherwise it guesses $i$, copies $C_{i-1}$ to its work tapes, moves its input head to the letter of $x$ under the input head of $D$, and runs $D$ for $u$ steps. It accepts if the result differs from $C_i$. This takes time $O(M + u)$. Since $k - 1 \geq k/2$, we have $u \leq t/k + 1 \leq k s + 1 = O(\lambda + 1)$, and $\lambda \leq M$ on the paths that run $D$. So all paths halt in time $O(M + 1)$.
+A nondeterministic machine decides $Q$ as follows. It counts $n$ and computes $\lambda$, $k$, $u$ and $e s$ in time $O(n)$. It checks the form of the input in time $O(m)$, and accepts if it is wrong. Otherwise it guesses $i$, copies $C_{i-1}$ to its work tapes, moves its input head to the letter of $x$ under the input head of $D$, and runs $D$ for $u$ steps. It accepts if the result differs from $C_i$. This takes time $O(m + u)$. Since $k - 1 \geq k/2$, we have $u \leq t/k + 1 \leq e_0 k s + 1 = O(\lambda + 1)$, and $\lambda \leq m$ on the paths that run $D$. So all paths halt in time $O(m + 1)$.
 :::
 
 ## The proof
 
 ::: example ex:phie-exponents (The exponents)
-Let $L \in \mathrm{NTIME}(n^2)$. Up to powers of $\log n$, @lem:phie-solver gives a machine for $L$ with time $t \approx n^{2.4}$ and space $s \approx n^{0.4}$. With $k \approx n$ parts, the words $C$ have length about $k s \approx n^{1.4}$, and each part has $t/k \approx n^{1.4}$ steps. So $Q$ is decided in nondeterministic linear time on inputs of length $M \approx n^{1.4}$, and by @lem:phie-solver deterministically in time about $M^{1.2} \approx n^{1.68}$. A machine that guesses $C$ and asks if $\langle x, C \rangle \notin Q$ decides $L$ in nondeterministic time about $n^{1.68}$, which is less than $n^2$.
+Let $L \in \mathrm{NTIME}(n^2)$. Up to powers of $\log n$, @lem:phie-solver gives a machine for $L$ with time $t \approx n^{2.4}$ and space $s \approx n^{0.4}$. With $k \approx n$ parts, the words $C$ have length about $k s \approx n^{1.4}$, and each part has $t/k \approx n^{1.4}$ steps. So $Q$ is decided in nondeterministic linear time on inputs of length $m \approx n^{1.4}$, and by @lem:phie-solver deterministically in time about $m^{1.2} \approx n^{1.68}$. So a machine that guesses $C$ decides $L$ in nondeterministic time about $n^{1.68}$, which is less than $n^2$.
 :::
-
 
 ::: proof (of @thm:phie-fortnow)
 Let $g(n) = n^2 + 2$ and $f(n) = \lfloor n^{19/10} \rfloor + 2$. Both are tidy and time-constructible: a machine counts its input and computes the numeral by a binary search for the root. The function $f$ is nondecreasing, and $f(n + 1) = o(g(n))$. By @thm:tihi-ntime-hierarchy there is a set $L \in \mathrm{NTIME}(g) \setminus \mathrm{NTIME}(f)$. We show $L \in \mathrm{NTIME}(f)$, which is a contradiction.
 
-By @lem:phie-solver, a machine $D$ decides $L$ in time $t(n) = c_1 (\lfloor n^{12/5} \rfloor + 1) \lceil \log n \rceil^a$ and space $s(n) = c_1 (\lfloor n^{2/5} \rfloor + 1) \lceil \log n \rceil^a$, for constants $c_1$ and $a$; for large $n$, $(n^2 + 2)^{1.2} \leq 2 n^{2.4}$. Let $k(n) = c_2 (n + 1)$ with a constant $c_2$ so large that $t(n) \leq k(n)^2 s(n)$. @lem:phie-cut gives $\lambda(n) = O(n^{1.4} (\log n)^a)$ and $Q \in \mathrm{NTIME}(M + 1)$. The function $M + 1$ is tidy and time-constructible. By @lem:phie-solver, a machine decides $Q$, and so also its complement, in time $O(M^{1.2} (\log M)^{a'})$.
+By @lem:phie-solver, a machine $D$ decides $L$ in time $t(n) = c_1 (\lfloor n^{12/5} \rfloor + 1) \lceil \log n \rceil^a$ and space $s(n) = c_1 (\lfloor n^{2/5} \rfloor + 1) \lceil \log n \rceil^a$, for constants $c_1$ and $a$; for large $n$, $(n^2 + 2)^{1.2} \leq 2 n^{2.4}$. Let $k(n) = c_2 (n + 1)$ with a constant $c_2$ so large that $t(n) \leq k(n)^2 s(n)$. @lem:phie-cut gives $\lambda(n) = O(n^{1.4} (\log n)^a)$ and $Q \in \mathrm{NTIME}(m + 1)$. The function $m + 1$ is tidy and time-constructible. By @lem:phie-solver, a machine decides $Q$, and so also its complement, in time $O(m^{1.2} (\log m)^{a'})$.
 
-A nondeterministic machine for $L$ computes $\lambda(n)$, guesses $C$ of this length, writes $\langle x, C \rangle$ on a work tape, and runs the machine for the complement of $Q$ on this word. Here $M = 2n + 2 + \lambda(n) = O(n^{1.4} (\log n)^a)$. So the time is $O(n + M^{1.2} (\log M)^{a'}) = O(n^{1.68} (\log n)^{1.2 a + a'})$, which is at most a constant times $f(n)$, since $1.68 < 1.9$. So $L \in \mathrm{NTIME}(f)$.
+A nondeterministic machine for $L$ computes $\lambda(n)$, guesses $C$ of this length, writes $\langle x, C \rangle$ on a work tape, and runs the machine for the complement of $Q$ on this word. Here $m = 2n + 2 + \lambda(n) = O(n^{1.4} (\log n)^a)$. So the time is $O(n + m^{1.2} (\log m)^{a'}) = O(n^{1.68} (\log n)^{1.2 a + a'})$, which is at most a constant times $f(n)$, since $1.68 < 1.9$. So $L \in \mathrm{NTIME}(f)$.
 :::
 
 The same proof works with time $n^c$ and space $n^{\varepsilon}$ as long as $c (c + \varepsilon) < 2$ (@exr:phie-root-two). With more alternations, the four authors ruled out time $n^c$ with space $n^{o(1)}$ for every $c < (1 + \sqrt{5})/2 \approx 1.618$ (@fortnowlipton2005). On 25 December 2026 the best result known for space $n^{o(1)}$ is due to Williams: it covers every $c < 2 \cos(\pi/7) \approx 1.8019$ (@williams2008). Buss and Williams proved that proofs that only trade alternations in this way cannot give a larger exponent (@busswilliams2015).

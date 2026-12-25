@@ -9,7 +9,7 @@ A graph $G$ and a number $k$ give three questions, and each needs a different pr
 3. *Is $\alpha(G) = k$?* This is the conjunction of the first two statements.
 
 ::: example ex:phie-five-cycle (The 5-cycle)
-Let $C_5$ have the vertices $0, 1, 2, 3, 4$ and the edges $\{i, i + 1\}$, with $i + 1$ taken modulo $5$. The set $\{1, 3\}$ is independent, so $\alpha(C_5) \geq 2$. Take any $3$ of the $5$ vertices. The other $2$ vertices cut the cycle into at most $2$ runs of consecutive vertices, and the $3$ chosen vertices lie in these runs. So one run holds at least $2$ of them, and two of these are neighbors. Thus each of the $\binom{5}{3} = 10$ sets of $3$ vertices contains an edge, and $\alpha(C_5) = 2$ (@fig:phie-exact).
+Let $C_5$ have the vertices $0, 1, 2, 3, 4$ and the edges $\{i, i + 1\}$, with $i + 1$ taken modulo $5$. The set $\{1, 3\}$ is independent, so $\alpha(C_5) \geq 2$. Each vertex lies on $2$ of the $5$ edges. So $3$ vertices have $6$ ends of edges, and some edge has both ends among them. Thus $\alpha(C_5) = 2$ (@fig:phie-exact).
 :::
 
 Each question uses quantifiers over words of polynomial length, followed by a check in polynomial time. The third uses "there is" and "for all" side by side.
@@ -18,7 +18,7 @@ The quantifiers can also come one after the other. A *circuit* computes a Boolea
 
 4. *Is the circuit $C$ the smallest for its function?* It says: for each circuit $D$ with fewer gates, there is an input $a$ with $D(a) \neq C(a)$.
 
-Here "for all $D$" comes first, and "there is $a$" depends on $D$. On 25 December 2026 nobody knows how to write this question with one quantifier, or with two quantifiers side by side. The order matters, as it does for the formulas $\forall x \, \exists y \, (x \neq y)$ and $\exists y \, \forall x \, (x \neq y)$ of @sec:spcx-tqbf: the first is true and the second is false.
+Here "for all $D$" comes first, and "there is $a$" depends on $D$. On 25 December 2026 nobody knows how to write this question with one quantifier, or with two quantifiers side by side. The order matters (@sec:spcx-tqbf).
 
 F5 sorts the sets of numbers by the number of alternating quantifiers in front of a decidable relation (@def:ahier-sigma-n), and proves that the levels are different (@thm:ahier-proper). In this chapter the quantified words have polynomial length, and the relation is decided in polynomial time. On 25 December 2026 nobody knows if any two of these levels are different.
 

@@ -31,7 +31,8 @@ assert len(LINES) == 2 * LEVELS + 2 * (LEVELS - 1) + 1
 ALT = ("A tower of classes, joined by lines that go up from a class to a larger one. At the bottom is P, which is "
        "Delta 1. Above it are Sigma 1, which is NP, on the left and Pi 1, which is coNP, on the right. Both have "
        "lines up to Delta 2 in the middle. Delta 2 has lines up to Sigma 2 on the left and Pi 2 on the right, and "
-       "both have lines up to Delta 3. Above are Sigma 3 and Pi 3, then dots, then PH, and at the top PSPACE.")
+       "both have lines up to Delta 3. Above are Sigma 3 and Pi 3, then dots, then PH, and at the top PSPACE. Gray "
+       "texts at the left name the levels.")
 
 
 @figure("d14-phie-levels", size=(WIDE, 3.6), alt=ALT)
