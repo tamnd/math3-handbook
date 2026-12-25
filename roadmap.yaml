@@ -1425,7 +1425,7 @@ volumes:
     budget: 450
     prerequisites: [G5, C8]
     msc: ["53D", "37J"]
-    status: planned
+    status: writing
   - code: G17
     title: Geometric Group Theory
     slug: geometric-group-theory

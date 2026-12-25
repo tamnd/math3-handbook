@@ -1,0 +1,12 @@
+# Labels and alt text of figs/T8/t8-dsub-uses.py in Vietnamese.
+'$\text{theorem,\ }n = 3$': '$\text{định lý,\ }n = 3$'
+'$\text{theorem,\ }n \geq 4$': '$\text{định lý,\ }n \geq 4$'
+'several places, 9.8': 'nhiều chỗ, 9.8'
+'two numbers, 9.2': 'hai số, 9.2'
+'norm forms in three variables, 9.9': 'dạng norm với ba biến, 9.9'
+'three or more numbers, 9.2': 'ba số trở lên, 9.2'
+'digits, 9.9': 'chữ số, 9.9'
+'recurrences, 9.9': 'dãy truy hồi, 9.9'
+'unit equations, Chapter 10': 'phương trình phần tử khả nghịch, Chương 10'
+alt:
+  t8-dsub-uses: "Ba hộp ở bên trái: định lý với n = 3, viền liền; định lý với n ít nhất là 4, viền nét đứt; và định lý với nhiều chỗ của Mục 9.8, viền nét đứt. Các mũi tên đi đến sáu hộp ở bên phải. Từ n = 3 là các hộp viền liền cho phép xấp xỉ hai số và cho các dạng norm với ba biến. Từ n ít nhất là 4 là một hộp viền nét đứt cho ba số trở lên. Từ nhiều chỗ là các hộp viền nét đứt cho các chữ số, các dãy truy hồi và các phương trình phần tử khả nghịch của Chương 10."
