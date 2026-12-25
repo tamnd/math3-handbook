@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N23-special-functions-asymptotics-approximation/00-front/01-n23-how-to-use.md
-source_hash: "7f056780"
+source_hash: "14910063"
 translator: agent
 reviewed_by: ""
 ---

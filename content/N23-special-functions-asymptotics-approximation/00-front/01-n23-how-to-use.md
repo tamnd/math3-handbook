@@ -2,7 +2,7 @@
 title: How to use this book
 ---
 
-Add the numbers $1, \frac14, \frac19, \frac1{16}, \ldots$ until you have ten of them. The sum is 1.5497677. The infinite series has the sum $\frac{\pi^2}{6} = 1.6449341$, so ten terms leave an error of almost 0.1. There is a cheap way to do better. Add $\frac1{10} - \frac1{200} + \frac1{6000}$ to the sum of the ten terms. The error is now $3.3 \cdot 10^{-7}$. With more terms of the series alone, you need about three million of them for an error of this size. Euler and Maclaurin knew where these three corrections come from, and how to find the next ones.
+Add the numbers $1, \frac14, \frac19, \frac1{16}, \ldots$ until you have ten of them. The sum is 1.5497677. The infinite series has the sum $\frac{\pi^2}{6} = 1.6449341$, so ten terms leave an error of almost 0.1. There is a cheap way to do better. Add $\frac1{10} - \frac1{200} + \frac1{6000}$ to the sum of the ten terms. The error is now $3.3 \cdot 10^{-7}$. Without the corrections, you need about three million terms for an error of this size. Euler and Maclaurin knew where these three corrections come from, and how to find the next ones.
 
 The next ones hold a surprise. The corrections become smaller for a while, and then they grow without an end, so their series diverges. It is still a good tool, if you stop at the right place. The integral $S(x) = \int_0^\infty \frac{e^{-t}}{1 + xt} \, dt$ shows this in a short example. Its series is $1 - x + 2x^2 - 6x^3 + \cdots$, and it diverges for each $x > 0$. At $x = 0.1$ nine terms give the integral with an error of $1.9 \cdot 10^{-4}$. Fifteen terms are worse, and thirty terms give $-65$ in place of 0.9156. The book says in what sense such a series belongs to a function, and where to stop.
 
@@ -41,10 +41,10 @@ The book is for students in the first year of a graduate program who have finish
 
 You do not need functional analysis beyond a few facts on Hilbert spaces, and no number theory. The facts on primes that Chapter 4 uses are proved there or in N5. You need these parts of earlier books.
 
-- From N4: Section 2.7 on the Laplace transform, Sections 5.3 and 5.4 on the Wronskian, and Sections 6.2 to 6.7 on series solutions with the functions of Legendre, Hermite, Airy and Bessel. Also Section 8.3 on the zeros of solutions.
+- From N4: Section 2.7 on the Laplace transform, and Sections 5.3 and 5.4 on the Wronskian. Then Sections 6.2 to 6.7 on series solutions with the functions of Legendre, Hermite, Airy and Bessel, and Section 8.3 on the zeros of solutions.
 - From N5: Sections 2.6 and 2.7 on logarithms and powers, Chapter 4 on Cauchy's integral formula, and Chapter 6 on residues. Also Section 7.2 on the argument principle, Section 11.7 on Hadamard's theorem, and Sections 12.4 to 12.8 on the gamma function and the zeta function.
 - From N6: Chapter 6 on dominated convergence, Chapter 7 on the theorems of Tonelli and Fubini, and Sections 8.2 to 8.6 on the spaces $L^p$.
-- From N8: Sections 2.4 to 2.6 on the means of a Fourier series, Section 3.7 on the Bernoulli polynomials, Chapter 5 on the Fourier transform, and Sections 7.3 and 7.4 on Poisson summation.
+- From N8: Sections 2.4 to 2.6 on the means of a Fourier series, and Section 3.7 on the Bernoulli polynomials. Then Chapter 5 on the Fourier transform, and Sections 7.3 and 7.4 on Poisson summation.
 - From N3: Chapter 12 on functions of bounded variation, and Sections 14.6 and 14.7 on approximation by polynomials.
 - From N7: Section 2.5 on orthonormal bases, and Section 5.2 on the theorem of Banach and Steinhaus.
 - From N1: Sections 12.4 to 12.7 on improper integrals and the gamma function, and Section 15.6 on Abel's theorem.
@@ -121,6 +121,6 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - Special functions: Sections 1.3, 1.7, 2.2, 2.3, 2.5, 5.2, 5.5, 5.6 and 6.5. Then read Chapters 7, 8 and 9.
 - Transforms: Sections 1.3, 1.7, 1.8, 2.2 to 2.5, 2.7, 5.2, 5.5, 5.6, 7.2, 8.2, 8.6 and 8.7. Then read Sections 9.2, 9.3, 10.1 to 10.5, 10.8, 10.9 and 11.2 to 11.8.
 - Approximation: Chapters 12 and 13.
-- The path to N25 Differential and Difference Equations in the Complex Domain: Sections 1.3, 1.7, 5.2 to 5.8, 6.5, 6.6, 7.2 to 7.5, 7.7 and 9.2 to 9.4.
+- The path to N25 Differential and Difference Equations in the Complex Domain: Sections 1.3, 1.7, 5.2 to 5.8, 6.5 and 6.6. Then Sections 7.2 to 7.5, 7.7 and 9.2 to 9.4.
 - The path to N39 Rational Approximation: Chapter 12, and Sections 13.2 to 13.7 and 13.9.
 - A course of one semester: Sections 1.2, 1.3, 1.7, 2.2 to 2.4, 3.2, 3.4, 4.2, 4.4, 4.5 and 4.7. Then read Sections 5.2, 5.5, 5.6, 6.2, 6.5, 6.6, 7.2, 8.2 to 8.4 and 8.7. End with Sections 9.2 to 9.5, 12.2 to 12.5, 13.2, 13.3, 13.5 and 13.6.
