@@ -12,7 +12,7 @@ from mhb.figlib import FULL, figure
 PS = [(0.5, "series3"), (1, "ink"), (2, "series1"), (4, "series2")]
 
 
-def quarter(p, n=400):
+def quarter(p, n=100):
     """Points of the curve in the first quadrant from (1, 0) to (0, 1)."""
     out = []
     for i in range(n + 1):

@@ -42,7 +42,7 @@ Dirichlet used his integral to find volumes. For $p > 0$ let
 $$ B_p^d = \{ x \in \mathbb{R}^d : |x_1|^p + \dots + |x_d|^p \le 1 \} . $$ {#eq:gmfn-p-ball}
 @fig:gmfn-p-balls shows four of these sets in the plane. For $p \ge 1$ the set is convex. For $p < 1$ and $d \ge 2$ it is not.
 
-::: figure fig:gmfn-p-balls {fig=n23-gmfn-p-balls width=0.55}
+::: figure fig:gmfn-p-balls {fig=n23-gmfn-p-balls width=0.48}
 The curves $|x|^p + |y|^p = 1$ for $p = \frac12$, $1$, $2$ and $4$, from the inside to the outside. The areas inside are $\frac23$, $2$, $\pi$ and $3.7081$. As $p \to \infty$ the sets fill the square $|x| \le 1$, $|y| \le 1$ with the area $4$.
 :::
 

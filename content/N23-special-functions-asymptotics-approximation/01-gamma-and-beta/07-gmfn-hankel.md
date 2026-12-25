@@ -11,7 +11,7 @@ $$ |t^{-z}| = \rho^{-\operatorname{Re} z} \, e^{\theta \operatorname{Im} z} \le 
 
 Let $r > 0$ and $0 < \delta < \frac\pi2$. The contour $H_{r,\delta}$ has three parts. It comes from infinity on the ray $\operatorname{Arg} t = -(\pi - \delta)$ to the circle $|t| = r$. Then it goes on this circle in the positive direction to the ray $\operatorname{Arg} t = \pi - \delta$. On this ray it goes back to infinity. For $\delta = 0$ both rays lie on the cut $(-\infty, 0]$. There we use the limits of $t^{-z}$ from the two sides: for $\rho > 0$ the value at $t = -\rho$ is $\rho^{-z} e^{i\pi z}$ on the first ray (below the cut) and $\rho^{-z} e^{-i\pi z}$ on the last ray (above the cut). Each of these contours, and each contour of the kind in part 2 of the theorem, is a **Hankel contour**. @fig:gmfn-contour shows two of them.
 
-::: figure fig:gmfn-contour {fig=n23-gmfn-contour width=0.72}
+::: figure fig:gmfn-contour {fig=n23-gmfn-contour width=0.5}
 A Hankel contour $H_{r,\delta}$ with $r = 1$ and $\delta = 0.35$ (solid), and the parabola $t = \mu (iu + 1)^2$ with $\mu = 1.6$ (dashed). Both come from infinity below the cut $(-\infty, 0]$ (thick) and return to infinity above it.
 :::
 
