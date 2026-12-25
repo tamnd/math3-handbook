@@ -6718,6 +6718,137 @@
     vi: [các bản số siêu compact]
   home: F9/10-measurable-cardinals/08-msbl-hierarchy
   prerequisites: [critical-point-of-embedding]
+# F9 Chapter 11: descriptive set theory and determinacy
+- id: borel-hierarchy
+  term:
+    en: Borel hierarchy
+    vi: phân cấp Borel
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [open-set, countable-set, baire-sequence-space]
+- id: analytic-set
+  term:
+    en: analytic set
+    vi: tập giải tích
+  forms:
+    en: [analytic sets]
+    vi: [các tập giải tích]
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [baire-sequence-space, closed-set]
+- id: projective-set
+  term:
+    en: projective set
+    vi: tập xạ ảnh
+  forms:
+    en: [projective sets]
+    vi: [các tập xạ ảnh]
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [analytic-set]
+- id: lightface-class
+  term:
+    en: lightface class
+    vi: lớp chữ mảnh
+  forms:
+    en: [lightface classes]
+    vi: [các lớp chữ mảnh]
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [projective-set]
+- id: suslin-theorem-borel
+  term:
+    en: "Suslin's theorem"
+    vi: định lý Suslin
+  home: F9/11-descriptive-determinacy/03-dsdt-trees
+  prerequisites: [borel-hierarchy, analytic-set]
+- id: perfect-set-property
+  term:
+    en: perfect set property
+    vi: tính chất tập hoàn hảo
+  home: F9/11-descriptive-determinacy/03-dsdt-trees
+  prerequisites: [countable-set, cantor-set]
+- id: property-of-baire
+  term:
+    en: property of Baire
+    vi: tính chất Baire
+  home: F9/11-descriptive-determinacy/04-dsdt-regularity
+  prerequisites: [open-set, meagre-set]
+- id: shoenfield-absoluteness
+  term:
+    en: Shoenfield absoluteness
+    vi: tính tuyệt đối Shoenfield
+  home: F9/11-descriptive-determinacy/05-dsdt-absoluteness
+  prerequisites: [absolute-formula, lightface-class]
+- id: infinite-game
+  term:
+    en: infinite game
+    vi: trò chơi vô hạn
+  forms:
+    en: [infinite games]
+    vi: [các trò chơi vô hạn]
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [baire-sequence-space]
+- id: winning-strategy
+  term:
+    en: winning strategy
+    vi: chiến lược thắng
+  forms:
+    en: [winning strategies]
+    vi: [các chiến lược thắng]
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [infinite-game]
+- id: determined-game
+  term:
+    en: determined game
+    vi: trò chơi xác định
+  forms:
+    en: [determined games]
+    vi: [các trò chơi xác định]
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [winning-strategy]
+- id: gale-stewart-theorem
+  term:
+    en: Gale-Stewart theorem
+    vi: định lý Gale-Stewart
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [determined-game, open-set, well-order]
+- id: banach-mazur-game
+  term:
+    en: Banach-Mazur game
+    vi: trò chơi Banach-Mazur
+  forms:
+    en: [Banach-Mazur games]
+    vi: [các trò chơi Banach-Mazur]
+  home: F9/11-descriptive-determinacy/08-dsdt-determinacy
+  prerequisites: [infinite-game, meagre-set]
+- id: axiom-of-determinacy
+  term:
+    en: axiom of determinacy
+    vi: tiên đề xác định
+  home: F9/11-descriptive-determinacy/08-dsdt-determinacy
+  prerequisites: [determined-game, axiom-of-choice]
+# F9 Chapter 12: forcing in a proof assistant
+- id: sets-as-trees
+  term:
+    en: sets as trees
+    vi: tập hợp như cây
+  home: F9/12-forcing-proof-assistant/02-fpax-sets
+  prerequisites: [pre-set, universe-of-types]
+- id: deep-embedding
+  term:
+    en: deep embedding
+    vi: phép nhúng sâu
+  forms:
+    en: [deep embeddings]
+    vi: [các phép nhúng sâu]
+  home: F9/12-forcing-proof-assistant/03-fpax-syntax
+  prerequisites: [first-order-formula, first-order-derivation]
+- id: boolean-valued-model
+  term:
+    en: Boolean-valued model
+    vi: mô hình giá trị Boole
+  forms:
+    en: [Boolean-valued models]
+    vi: [các mô hình giá trị Boole]
+  home: F9/12-forcing-proof-assistant/04-fpax-boolean
+  prerequisites: [complete-boolean-algebra, sets-as-trees, boolean-value, forcing-name]
 - id: linear-monoidal-category
   term:
     en: linear monoidal category
