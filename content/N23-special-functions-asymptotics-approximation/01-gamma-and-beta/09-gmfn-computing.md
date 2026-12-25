@@ -15,7 +15,7 @@ $$ T_k(c) \le \frac{(c - 1)^{1-k}}{k - 1} , \qquad \Big| \sum_{k > K} \frac{(-1)
 With $m$ and $K$ of the size $\frac n2$, the number $q$ is of the order $\frac{|w|}{n}$, so the error decreases faster than every geometric sequence. The numbers $T_k(c)$ do not depend on $w$. A program computes them once.
 
 ::: algorithm alg:gmfn-shift (Log Γ by a shift and a power series)
-**Input:** $z \in \mathbb{C} \setminus (-\infty, 0]$ and integers $m \ge 0$, $K \ge 2$ with $m + \operatorname{Re} z > 0$ and $|w| < c$ for the numbers $c$ and $w$ of step 1.
+**Input:** $z \in \mathbb{C} \setminus (-\infty, 0]$ and integers $m \ge 0$, $K \ge 2$ with $m + \operatorname{Re} z > 0$, $c \ge 2$ and $|w| < c - 1$ for the numbers $c$ and $w$ of step 1.
 
 **Output:** an approximation of $\operatorname{Log} \Gamma(z)$ with the error in @eq:gmfn-shift-error.
 
@@ -64,7 +64,7 @@ return cmplx.Pow(complex(mu, 0), 1-z) * sum * complex(h/math.Pi, 0)
 
 The sum has two parameters. For a fixed $\mu$ and a small $h$ the rule is accurate, but the nodes must reach the points where $e^{\mu(1 - u^2)}$ is small. For $z$ near the real axis, $\mu = \frac{\pi n}{24}$ and $h = \frac6n$ is a good choice. Then the last node is close to $u = 3$, where the exponential factor has the modulus $e^{-8\mu} = e^{-\pi n/3}$. For $n = 24$ this means $\mu = \pi$ and $h = \frac14$, and the rule gives $1/\Gamma(\frac12)$ with an error of $7.1 \cdot 10^{-12}$. For complex $z$ other values are better. For $z = 2 + 3i$ and 24 nodes these two values give an absolute error of $2.2 \cdot 10^{-7}$, but $\mu = 5.45$ and $h = 0.185$ give $8.0 \cdot 10^{-12}$. Why a rule with equal weights is so accurate here is the subject of @sec:eums-trapezoid. Schmelzer and Trefethen compare several contours of this kind [@schmelzertrefethen2007].
 
-The table shows the relative error of $\Gamma(2 + 3i) = -0.0823952727 + 0.0917742874 \, i$ for the three methods. For method B, $m = K = \frac n2$. @fig:gmfn-errors shows the same comparison for all $n$.
+The table shows the relative error, computed in double precision, of $\Gamma(2 + 3i) = -0.0823952727 + 0.0917742874 \, i$ for the three methods. For method B, $m = K = \frac n2$. Below about $10^{-14}$ the numbers are mainly rounding errors, and they change from program to program. @fig:gmfn-errors shows the same comparison for the even $n$ from 4 to 40.
 
 | $n$ | A: quotient of Gauss | B: shift and series | C: contour |
 | --- | --- | --- | --- |
@@ -85,11 +85,11 @@ For $x \ge 0$,
 $$ e^{x^2} \operatorname{erfc}(x) = \frac{1}{2\pi i} \int_H \frac{e^t}{\sqrt t \, (\sqrt t + x)} \, dt , $$ {#eq:gmfn-erfc-contour}
 where $H$ is a Hankel contour $H_{r,\delta}$ with $0 < \delta < \frac\pi2$ and $\sqrt t$ is the principal root. Since $\operatorname{Re} \sqrt t > 0$, the denominator is not 0.
 
-*Proof.* Let $G(x)$ be the right side. It is differentiable for $x > 0$ and continuous for $x \ge 0$, because $|\sqrt t + x| \ge \operatorname{Re} \sqrt t$ gives an integrable bound (@thm:mct-parameter-derivative). First, $G(0) = \frac{1}{2\pi i} \int_H \frac{e^t}{t} \, dt = \frac{1}{\Gamma(1)} = 1$. Second, the derivative of $\frac{1}{\sqrt t + x}$ with respect to $t$ is $-\frac{1}{2 \sqrt t (\sqrt t + x)^2}$. So an integration by parts gives
+*Proof.* Let $G(x)$ be the right side. It is differentiable for $x > 0$ and continuous for $x \ge 0$, because $|\sqrt t + x| \ge \operatorname{Re} \sqrt t$ gives an integrable bound (@thm:mct-parameter-continuity and @thm:mct-parameter-derivative). First, $G(0) = \frac{1}{2\pi i} \int_H \frac{e^t}{t} \, dt = \frac{1}{\Gamma(1)} = 1$. Second, the derivative of $\frac{1}{\sqrt t + x}$ with respect to $t$ is $-\frac{1}{2 \sqrt t (\sqrt t + x)^2}$. So an integration by parts gives
 $$ G'(x) = -\frac{1}{2\pi i} \int_H \frac{e^t \, dt}{\sqrt t \, (\sqrt t + x)^2} = -\frac{2}{2\pi i} \int_H \frac{e^t}{\sqrt t + x} \, dt . $$
 With $\frac{1}{\sqrt t + x} = \frac{1}{\sqrt t} - \frac{x}{\sqrt t (\sqrt t + x)}$ and $\frac{1}{\Gamma(1/2)} = \frac{1}{\sqrt\pi}$ this is $G' = 2xG - \frac{2}{\sqrt\pi}$. The function $e^{x^2} \operatorname{erfc}(x)$ satisfies the same equation and has the value 1 at 0. So the two are equal.
 
-On the parabola $t = \mu (1 + iu)^2$ we have $\sqrt t = \sqrt\mu \, (1 + iu)$, and the integral becomes $\frac{\sqrt\mu}{\pi} \int \frac{e^{\mu(1 + iu)^2}}{\sqrt\mu (1 + iu) + x} \, du$. The trapezoidal rule with 32 nodes gives $\operatorname{erfc}(3) = 2.20904969986 \cdot 10^{-5}$ and $\operatorname{erfc}(6) = 2.15197367125 \cdot 10^{-17}$. No digits cancel, although $1 - \operatorname{erf}(6)$ is $0$ on a computer.
+The integrand in @eq:gmfn-erfc-contour is holomorphic on the slit plane. Since $\operatorname{Re} \sqrt t > 0$ and $x \ge 0$, we have $|\sqrt t + x| \ge |\sqrt t|$, so the modulus of the integrand is at most $|e^t| / |t|$. Hence the integrals over the arcs in the proof of @thm:gmfn-hankel tend to 0 as before, and we may replace $H$ by a parabola as in @ex:gmfn-parabola. On the parabola $t = \mu (1 + iu)^2$ we have $\sqrt t = \sqrt\mu \, (1 + iu)$, and the integral becomes $\frac{\sqrt\mu}{\pi} \int \frac{e^{\mu(1 + iu)^2}}{\sqrt\mu (1 + iu) + x} \, du$. The trapezoidal rule with 32 nodes gives $\operatorname{erfc}(3) = 2.20904969986 \cdot 10^{-5}$ and $\operatorname{erfc}(6) = 2.15197367125 \cdot 10^{-17}$. No digits cancel, although $1 - \operatorname{erf}(6)$ is $0$ on a computer.
 :::
 
 ::: pitfall pit:gmfn-log-branch (Log Γ is not the logarithm of Γ)

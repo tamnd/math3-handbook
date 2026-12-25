@@ -49,7 +49,7 @@ The two expressions for $\operatorname{erfc}$ agree by @thm:gaussian-integral. T
 $$ \operatorname{erf}(x) = \frac{1}{\sqrt\pi} \, \gamma \big( \tfrac12, x^2 \big) , \qquad \operatorname{erfc}(x) = \frac{1}{\sqrt\pi} \, \Gamma \big( \tfrac12, x^2 \big) . $$ {#eq:gmfn-erf-gamma}
 We put this into @eq:gmfn-incomplete-series, with $(\frac12)_{n+1} = \frac{1 \cdot 3 \cdots (2n + 1)}{2^{n+1}}$:
 $$ \operatorname{erf}(x) = \frac{2}{\sqrt\pi} \, e^{-x^2} \sum_{n=0}^{\infty} \frac{2^n \, x^{2n+1}}{1 \cdot 3 \cdots (2n + 1)} , \qquad x \in \mathbb{R} . $$ {#eq:gmfn-erf-series}
-All terms have the same sign, so nothing cancels. The power series of the integrand gives a second series, $\operatorname{erf}(x) = \frac{2}{\sqrt\pi} \sum_{n \ge 0} \frac{(-1)^n x^{2n+1}}{n! \, (2n + 1)}$. Its terms change the sign, and for $x = 5$ the largest term is above $6 \cdot 10^8$, while the sum is less than 1.
+All terms have the same sign, so nothing cancels. The power series of the integrand gives a second series, $\operatorname{erf}(x) = \frac{2}{\sqrt\pi} \sum_{n \ge 0} \frac{(-1)^n x^{2n+1}}{n! \, (2n + 1)}$. Its terms change the sign, and for $x = 5$ the largest term, with the factor $\frac{2}{\sqrt\pi}$, is above $6 \cdot 10^8$, while the sum is less than 1.
 
 For large $x$ the number $\operatorname{erfc}(x)$ is so small that $1 - \operatorname{erf}(x)$ loses its digits. Two simple functions enclose it.
 

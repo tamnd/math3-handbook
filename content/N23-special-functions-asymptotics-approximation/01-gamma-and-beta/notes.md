@@ -6,9 +6,9 @@ title: Notes
 
 Leonhard Euler found the gamma function in 1729 and 1730. He described it in letters to Christian Goldbach, first as an infinite product and then as an integral. Philip Davis tells this story [@davis1959].
 
-Carl Friedrich Gauss took the limit formula @eq:gz-gauss as the definition in his memoir on the hypergeometric series [@gauss1813b]. The multiplication formula and the values of the digamma function at rational points are in the same work. The bounds of @cor:gmfn-gauss-bounds are a late addition to his formula.
+Carl Friedrich Gauss took the limit formula @eq:gz-gauss as the definition in his memoir on the hypergeometric series [@gauss1813b]. The multiplication formula and the values of the digamma function at rational points are in the same work. The bounds of @cor:gmfn-gauss-bounds come from the proof of @thm:gmfn-bohr-mollerup.
 
-Dirichlet found the integral of @thm:gmfn-dirichlet in his work on integrals in several variables. Joseph Ludwig Raabe found the integral of $\ln \Gamma$ over an interval of length 1 [@raabe1843], and Ernst Eduard Kummer found the Fourier series of @exr:gmfn-kummer [@kummer1847b]. Hermann Hankel introduced the contour of @sec:gmfn-hankel, which now has his name.
+Joseph Ludwig Raabe found the integral of $\ln \Gamma$ over an interval of length 1 [@raabe1843], and Ernst Eduard Kummer found the Fourier series of @exr:gmfn-kummer [@kummer1847b]. Hermann Hankel introduced the contour of @sec:gmfn-hankel, which now has his name [@olver2026, Section 5.9(i)].
 
 Otto Hölder proved in 1886 that $\Gamma$ satisfies no algebraic differential equation whose coefficients are rational functions [@holder1886]. So $\Gamma$ is not a solution of an equation like the ones for the exponential function or for Bessel's functions. This is one reason why people looked for other properties that determine it. Harald Bohr and Johannes Mollerup published their theorem in 1922 in a Danish textbook of analysis. Emil Artin made it the center of a short book [@artin1931]. Helmut Wielandt found his theorem in 1939. It stayed little known, and Reinhold Remmert wrote an article about it with several uses [@remmert1996].
 

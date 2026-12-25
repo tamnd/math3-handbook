@@ -156,7 +156,7 @@ The two numbers $a_3$ and $b_3$ agree to 9 digits, and their mean is $0.84721308
 :::
 
 ::: solution exr:gmfn-contour-compute
-1. The errors $|S_n - 1/\Gamma(z)|$ are $1.0$, $5.8 \cdot 10^{-4}$, $2.2 \cdot 10^{-7}$ and $7.0 \cdot 10^{-11}$.
+1. The errors $|S_n - 1/\Gamma(z)|$ are $1.0$, $5.9 \cdot 10^{-4}$, $2.2 \cdot 10^{-7}$ and $7.0 \cdot 10^{-11}$.
 2. The error for $\mu = 5.45$ and $h = 0.185$ is $8.0 \cdot 10^{-12}$. On the grid with $2 \le \mu < 8$ and $0.1 \le h < 0.35$ this pair is the best one.
 3. A larger $n$ removes only the error from the ends of the sum. The error of the rule on the whole line with the step $h = \frac14$ stays. It depends on $\mu$, $h$ and $z$ and not on $n$.
 :::

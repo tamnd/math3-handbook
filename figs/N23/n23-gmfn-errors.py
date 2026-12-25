@@ -66,8 +66,8 @@ for _n, _row in TABLE.items():
 assert err(shift, 32) < 1e-13 and err(contour, 32) < 1e-10 and err(contour, 40) < 1e-13
 
 ALT = ("Three broken lines with dots show the logarithm of the relative error for n from 4 to 40. The line A stays near 0. "
-       "The line B falls fastest and is close to -15 from n = 32 on. The line C falls on nearly a straight line to about "
-       "-15 at n = 40. A dashed horizontal line is at -16.")
+       "The line B falls fastest and stays close to -14 from n = 32 on. From n = 8 on, the line C falls on nearly a "
+       "straight line, to about -14.4 at n = 40. A dashed horizontal line is at -16.")
 
 
 @figure("n23-gmfn-errors", size=(FULL * 0.72, 2.6), aspect="auto", alt=ALT)

@@ -4,7 +4,7 @@ title: Integrals over a simplex
 
 ## Dirichlet's integral
 
-The beta function is an integral over the interval $0 < x < 1$ with a power of $x$ and a power of $1 - x$. Dirichlet replaced the interval by the simplex
+The beta function is an integral over the interval $0 < x < 1$ with a power of $x$ and a power of $1 - x$. Now we replace the interval by the simplex
 $$ S_d = \{ x \in \mathbb{R}^d : x_1 > 0, \dots, x_d > 0 , \; x_1 + \dots + x_d < 1 \} . $$ {#eq:gmfn-simplex}
 @fig:gmfn-simplex shows $S_3$. The cut at the height $x_3 = y$ is a triangle that is similar to $S_2$, with the ratio $1 - y$. The proof uses this fact.
 
@@ -38,7 +38,7 @@ For $j = k = 0$ this is the area $\frac12$. For $j = 1$ and $k = 0$ it is $\frac
 
 ## Volumes
 
-Dirichlet used his integral to find volumes. For $p > 0$ let
+The integral also gives volumes. For $p > 0$ let
 $$ B_p^d = \{ x \in \mathbb{R}^d : |x_1|^p + \dots + |x_d|^p \le 1 \} . $$ {#eq:gmfn-p-ball}
 @fig:gmfn-p-balls shows four of these sets in the plane. For $p \ge 1$ the set is convex. For $p < 1$ and $d \ge 2$ it is not.
 
