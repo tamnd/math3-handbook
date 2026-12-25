@@ -47,7 +47,7 @@ Theo @ex:dsie-constants, $m_0 = 53$, nên có nhiều nhất $10$ nghiệm với
 
 ## Những gì đã biết về độ lớn
 
-Với $\sqrt[3]{2}$ và một số số khác, các phương pháp khác cho các cận hữu hiệu với số mũ nhỏ hơn bậc (Chương 10). Định lý Baker cho một số mũ hữu hiệu nhỏ hơn $n$ một chút với mỗi $\alpha$ có bậc $n \geq 3$. Xét một $\alpha$ tổng quát và mọi số mũ lớn hơn $\frac n2 + 1$, hoặc mọi số mũ lớn hơn $2$. Ta không biết một cận hữu hiệu nào như vậy trong các tài liệu đã qua phản biện (ngày 24 tháng 12 năm 2026). Một bản thảo ngày 11 tháng 12 năm 2026 khẳng định một dạng hữu hiệu của giả thuyết Vojta về độ cao trên các trường số [@openai2026al]. Nó chưa qua phản biện. Việc nó cũng sẽ cho một hằng số tính được trong định lý Roth về xấp xỉ là nhận xét của chúng tôi, và không có gì trong quyển sách này dựa vào nó.
+Với $\sqrt[3]{2}$ và một số số khác, các phương pháp khác cho các cận hữu hiệu với số mũ nhỏ hơn bậc (Chương 10). Định lý Baker cho một số mũ hữu hiệu nhỏ hơn $n$ một chút với mỗi $\alpha$ có bậc $n \geq 3$. Xét một $\alpha$ tổng quát và mọi số mũ lớn hơn $\frac n2 + 1$, hoặc mọi số mũ lớn hơn $2$. Ta không biết một cận hữu hiệu nào như vậy trong các tài liệu đã qua phản biện (ngày 24 tháng 12 năm 2026). Một bản thảo ngày 11 tháng 12 năm 2026 khẳng định một dạng hữu hiệu của giả thuyết Vojta về độ cao trên các trường số [@openai2026al]. Nó chưa qua phản biện. Việc nó cũng sẽ cho một hằng số tính được trong định lý Roth về xấp xỉ là nhận xét của quyển sách này, và không có gì trong sách dựa vào nó.
 
 ::: check chk:dsie-ineffective
 1. Một người bạn nói: “Lấy $\varepsilon = \frac1{10}$, tính $Q_0$ và thử mọi $q < Q_0$. Khi đó bạn có mọi nghiệm.” Điều gì sai ở đây?
