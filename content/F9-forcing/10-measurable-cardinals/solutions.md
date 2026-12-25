@@ -181,7 +181,7 @@ open Cardinal Set
 universe u
 
 theorem least_complete {α : Type u} (U : Ultrafilter α)
-    [CountableInterFilter (U : Filter α)]
+    [CountableInterFilter (U : Filter α)] (hU : ∀ a, {a} ∉ U)
     (least : ∀ (β : Type u) (D : Ultrafilter β),
       CountableInterFilter (D : Filter β) → (∀ b, {b} ∉ D) → #α ≤ #β) :
     CardinalInterFilter (U : Filter α) #α := by
@@ -212,5 +212,5 @@ theorem least_complete {α : Type u} (U : Ultrafilter α)
     exact key x hxN (this ▸ hxs)
 ```
 
-The set `S` has fewer than `#α` members, all of them in `U`. If its intersection is not in `U`, then the complement of the intersection is. The function `f` sends each point `x` of this complement to a member of `S` that does not contain `x`. The image `U.map f` is a countably complete ultrafilter on `S`. It is nonprincipal: a point `x` in the complement with `f x = s` is not in `s`, but `s` is large. So `least` gives `#α ≤ #S`, a contradiction. The proof does not use that `U` is nonprincipal, so this is not a hypothesis. For a principal `U` the claim is true for any `α`.
+The set `S` has fewer than `#α` members, all of them in `U`. If its intersection is not in `U`, then the complement of the intersection is. The function `f` sends each point `x` of this complement to a member of `S` that does not contain `x`. The image `U.map f` is a countably complete ultrafilter on `S`. It is nonprincipal: a point `x` in the complement with `f x = s` is not in `s`, but `s` is large. So `least` gives `#α ≤ #S`, a contradiction. The proof never uses the hypothesis `hU`, and Lean reports it as an unused variable. The claim is also true for a principal `U`.
 :::
