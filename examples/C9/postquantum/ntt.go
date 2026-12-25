@@ -7,8 +7,8 @@
 // the package crypto of the Go standard library, for example crypto/mlkem.
 package postquantum
 
-// BitRev returns the number whose bits binary digits are those of k in the
-// reverse order.
+// BitRev returns the number whose binary digits are the lowest bits digits of
+// k in the reverse order.
 func BitRev(k, bits int) int {
 	r := 0
 	for i := 0; i < bits; i++ {
