@@ -4967,6 +4967,103 @@
     en: [semantically secure]
   home: C9/01-security-definitions/06-secd-reductions
   prerequisites: [security-reduction, efficient-adversary, negligible-function]
+# Chapter 9
+- id: interactive-proof
+  term:
+    en: interactive proof
+    vi: chứng minh tương tác
+  forms:
+    en: [interactive proofs]
+  home: C9/09-zero-knowledge/01-zkpf-opening
+  prerequisites: [graph-isomorphism, efficient-adversary]
+- id: soundness-error
+  term:
+    en: soundness error
+    vi: sai số đúng đắn
+  forms:
+    en: [soundness errors]
+  home: C9/09-zero-knowledge/01-zkpf-opening
+  prerequisites: [interactive-proof]
+- id: zero-knowledge-proof
+  term:
+    en: zero-knowledge proof
+    vi: chứng minh không tiết lộ tri thức
+  forms:
+    en: [zero-knowledge proofs, zero-knowledge, zero knowledge]
+  home: C9/09-zero-knowledge/02-zkpf-simulator
+  prerequisites: [interactive-proof, total-variation-distance, negligible-function]
+- id: simulator
+  term:
+    en: simulator
+    vi: bộ mô phỏng
+  forms:
+    en: [simulators]
+  home: C9/09-zero-knowledge/02-zkpf-simulator
+  prerequisites: [zero-knowledge-proof]
+- id: commitment-scheme
+  term:
+    en: commitment scheme
+    vi: lược đồ cam kết
+  forms:
+    en: [commitment schemes, commitment, commitments]
+  home: C9/09-zero-knowledge/03-zkpf-commitments
+  prerequisites: [security-game, adversary-advantage]
+- id: pedersen-commitment
+  term:
+    en: Pedersen commitment
+    vi: cam kết Pedersen
+  forms:
+    en: [Pedersen commitments, Pedersen's commitment]
+  home: C9/09-zero-knowledge/03-zkpf-commitments
+  prerequisites: [commitment-scheme, group, discrete-logarithm-field]
+- id: sigma-protocol
+  term:
+    en: Sigma protocol
+    vi: giao thức Sigma
+  forms:
+    en: [Sigma protocols]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [interactive-proof, simulator]
+- id: proof-of-knowledge
+  term:
+    en: proof of knowledge
+    vi: chứng minh tri thức
+  forms:
+    en: [proofs of knowledge]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [interactive-proof, soundness-error]
+- id: knowledge-extractor
+  term:
+    en: knowledge extractor
+    vi: bộ trích xuất tri thức
+  forms:
+    en: [knowledge extractors, extractor]
+  home: C9/09-zero-knowledge/05-zkpf-sigma
+  prerequisites: [proof-of-knowledge]
+- id: fiat-shamir-transform
+  term:
+    en: Fiat-Shamir transform
+    vi: phép biến đổi Fiat-Shamir
+  forms:
+    en: [Fiat-Shamir heuristic]
+  home: C9/09-zero-knowledge/06-zkpf-fiat-shamir
+  prerequisites: [sigma-protocol, hash-function]
+- id: inner-product-argument
+  term:
+    en: inner-product argument
+    vi: lập luận tích trong
+  forms:
+    en: [inner-product arguments]
+  home: C9/09-zero-knowledge/07-zkpf-short
+  prerequisites: [pedersen-commitment, proof-of-knowledge]
+- id: polynomial-commitment
+  term:
+    en: polynomial commitment
+    vi: cam kết đa thức
+  forms:
+    en: [polynomial commitments]
+  home: C9/09-zero-knowledge/08-zkpf-kzg
+  prerequisites: [commitment-scheme, polynomial-ring]
 - id: averaging-principle
   term:
     en: averaging principle
