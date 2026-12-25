@@ -565,7 +565,7 @@ level: graduate
 prereqs: [N4, N8]
 pages: 450
 msc: [33B, 33C, 40E, 40G, 41A, 44A, 42C]
-status: planned
+status: writing
 ```
 
 **Why read it.** Physics and number theory need concrete functions and concrete numbers: the gamma function, Bessel functions, orthogonal polynomials, the size of a sum or an integral as a parameter grows. This volume gives the classical methods that compute them: summation and Tauberian theorems, asymptotic expansions, integral transforms and best approximation by polynomials.
