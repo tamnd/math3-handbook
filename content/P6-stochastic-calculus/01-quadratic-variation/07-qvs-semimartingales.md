@@ -34,7 +34,7 @@ $$ \Big\lvert \sum_k \Delta_k M \, \Delta_k C \Big\rvert \le \max_k \lvert \Delt
 where $w(\delta)$ is the largest change of the path of $M$ between two times in $[0, t]$ at a distance at most $\delta$. The path is uniformly continuous on $[0, t]$, so $w(\lvert \pi_n \rvert) \to 0$, and this bound tends to $0$ for every $\omega$. The other two cross terms have the same bound with $A$ or with $N$ in the maximum. A sum of terms that tend to $0$ uniformly in probability does the same. With $Y = X$ the sums are $Q_s(X, \pi_n)$.
 :::
 
-A process of finite variation is a continuous semimartingale with $M = 0$, so its bracket is $0$: the sums of squares of a path of finite variation tend to $0$, as for the smooth functions of @sec:qvs-opening. By @cor:qvs-bracket-zero, a continuous semimartingale with $\langle X \rangle = 0$ is a process of finite variation plus $X_0$.
+A process of finite variation is a continuous semimartingale with $M = 0$, so its bracket is $0$. Hence the sums of squares of a path of finite variation tend to $0$, as for the smooth functions of @sec:qvs-opening. By @cor:qvs-bracket-zero, a continuous semimartingale with $\langle X \rangle = 0$ is a process of finite variation plus $X_0$.
 
 ::: example ex:qvs-semimartingale-examples (Drift, and squares of martingales)
 1. Let $X_t = x + \sigma B_t + \mu t$. Its parts are $M = \sigma B$ and $A_t = \mu t$, and by @exr:qvs-scaling, $\langle X \rangle_t = \sigma^2 \langle B \rangle_t = \sigma^2 t$. So the sums of squares on one path on $[0, t]$ give $\sigma^2$ in the limit, while the drift $\mu$ leaves no trace in them.

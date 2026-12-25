@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.48pt" height="145.93pt" viewBox="0 0 376.48 145.93">
-<!-- figure p6-qvs-sums from figs/P6/p6-qvs-sums.py, function two_sums; no label -->
-<metadata id="m3-figure">{"name": "p6-qvs-sums", "source": "figs/P6/p6-qvs-sums.py", "function": "two_sums", "labels": [], "sha256": "d3be1dbc51c3dc679cb672eef805e7cc2883873eb3709ebbbfc3c1939687a6a4", "alt": "Two panels with log2 of n from 0 to 12 on the horizontal axes, marked 1, 16, 256 and 4096. Left: dots for the sum of squares, which wander for small n and settle on a dashed horizontal line at 1. Right: dots for the sum of absolute increments on a logarithmic scale, which climb along a dashed straight line, the curve sqrt(2n/pi)."}</metadata>
+<!-- figure p6-qvs-sums from figs/P6/p6-qvs-sums.py, function two_sums; fig:qvs-sums -->
+<metadata id="m3-figure">{"name": "p6-qvs-sums", "source": "figs/P6/p6-qvs-sums.py", "function": "two_sums", "labels": ["fig:qvs-sums"], "sha256": "d3be1dbc51c3dc679cb672eef805e7cc2883873eb3709ebbbfc3c1939687a6a4", "alt": "Two panels with log2 of n from 0 to 12 on the horizontal axes, marked 1, 16, 256 and 4096. Left: dots for the sum of squares, which wander for small n and settle on a dashed horizontal line at 1. Right: dots for the sum of absolute increments on a logarithmic scale, which climb along a dashed straight line, the curve sqrt(2n/pi)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

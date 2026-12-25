@@ -78,7 +78,7 @@ Let $M \in \mathbb{H}^2$ and let $\tau$ be a stopping time.
 :::
 
 ::: exercise exr:qvs-morters2010 {level=4 source=morters2010}
-Show that almost surely there are partitions $\pi_n$ of $[0, 1]$, chosen from the path, with $\lvert \pi_n \rvert \to 0$ and $Q(B, \pi_n) \to \infty$. So the limit in @thm:qvs-bracket needs partitions that are fixed in advance. Use @cor:bpth-local-lil at each fixed time and Fubini's theorem to find, almost surely, a set of times of full measure at which $(B_{s+h} - B_s)^2 \ge K h$ for arbitrarily small $h$, and choose disjoint intervals by the Vitali covering lemma (@thm:ldiff-vitali-lemma). The remark is in the book of Mörters and Peres [@morters2010].
+Show that almost surely there are partitions $\pi_n$ of $[0, 1]$, chosen from the path, with $\lvert \pi_n \rvert \to 0$ and $Q(B, \pi_n) \to \infty$. So the limit in @thm:qvs-bracket needs partitions that are fixed in advance. Use @cor:bpth-local-lil at each fixed time and Fubini's theorem to find, almost surely, a set of times of full measure at which $(B_{s+h} - B_s)^2 \ge K h$ for arbitrarily small $h$. Then choose disjoint intervals by the Vitali covering lemma (@thm:ldiff-vitali-lemma). The remark is in the book of Mörters and Peres [@morters2010].
 :::
 
 ::: exercise exr:qvs-compute-sums {level=2 compute=true}

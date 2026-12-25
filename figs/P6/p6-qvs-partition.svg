@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.15pt" height="145.33pt" viewBox="0 0 375.15 145.33">
-<!-- figure p6-qvs-partition from figs/P6/p6-qvs-partition.py, function partition; no label -->
-<metadata id="m3-figure">{"name": "p6-qvs-partition", "source": "figs/P6/p6-qvs-partition.py", "function": "partition", "labels": [], "sha256": "1eb2965d1e8528a7bbce1ff3e7c979a0303f655f48262744f8b3a092a6a808ae", "alt": "A ragged path that starts at height 0 at the time 0 and ends at the time 1. Eight short vertical bars stand at the times 1/8, 2/8, up to 1; each bar runs from the height of the path at the previous of these times to its height at its own time. A dashed polygon joins the nine dots of the path at the times 0, 1/8, up to 1."}</metadata>
+<!-- figure p6-qvs-partition from figs/P6/p6-qvs-partition.py, function partition; fig:qvs-partition -->
+<metadata id="m3-figure">{"name": "p6-qvs-partition", "source": "figs/P6/p6-qvs-partition.py", "function": "partition", "labels": ["fig:qvs-partition"], "sha256": "1eb2965d1e8528a7bbce1ff3e7c979a0303f655f48262744f8b3a092a6a808ae", "alt": "A ragged path that starts at height 0 at the time 0 and ends at the time 1. Eight short vertical bars stand at the times 1/8, 2/8, up to 1; each bar runs from the height of the path at the previous of these times to its height at its own time. A dashed polygon joins the nine dots of the path at the times 0, 1/8, up to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

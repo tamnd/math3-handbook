@@ -4,6 +4,12 @@ title: Quadratic variation and continuous semimartingales
 
 Cut a Brownian path on $[0, 1]$ into many small pieces, square the increments and add them up. The sum is close to $1$, and it stays close to $1$ when you cut finer. For a smooth function the same sum tends to $0$. This chapter shows that the first behaviour is the rule for a large class of random processes, the continuous local martingales, and that the limit of the sums is a process $\langle M \rangle_t$, the bracket. The bracket is the clock of stochastic calculus: Chapter 2 builds the stochastic integral with it, and Chapter 4 shows that a continuous local martingale is a Brownian motion run with the clock $\langle M \rangle_t$.
 
+@fig:qvs-partition shows such a cut into a few pieces.
+
+::: figure fig:qvs-partition {fig=p6-qvs-partition width=0.95}
+A Brownian path on $[0, 1]$ and the partition into $8$ equal pieces. The vertical bars are the increments $B_{t_k} - B_{t_{k-1}}$, and the dashed polygon joins the points of the path above the partition. The sums of the chapter add the squares of the bars, or their lengths.
+:::
+
 The tools come first: processes of finite variation, against which one integrates path by path, and local martingales, which are martingales up to a sequence of stopping times. The bracket theorem, the covariation and the space $\mathbb{H}^2$ follow. The chapter ends with the semimartingales, the processes for which Chapter 2 defines the integral, and with one process with jumps, where the two natural brackets differ.
 
 ## Goals

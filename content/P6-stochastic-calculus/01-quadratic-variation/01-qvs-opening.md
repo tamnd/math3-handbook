@@ -4,11 +4,7 @@ title: Sums along a path
 
 Let $\pi$ be a partition $0 = t_0 < t_1 < \cdots < t_n = t$ of $[0, t]$ with the mesh $\lvert \pi \rvert = \max_k (t_k - t_{k-1})$. For a function or a path $x$ on $[0, t]$ put
 $$ Q(x, \pi) = \sum_{k=1}^n (x_{t_k} - x_{t_{k-1}})^2 , \qquad V(x, \pi) = \sum_{k=1}^n \lvert x_{t_k} - x_{t_{k-1}} \rvert . $$ {#eq:qvs-sums}
-The first is the sum of the squared increments along $\pi$, the second the sum of the absolute increments. @fig:qvs-partition shows the increments of a Brownian path along a partition.
-
-::: figure fig:qvs-partition {fig=p6-qvs-partition width=0.95}
-A Brownian path on $[0, 1]$ and the partition into $8$ equal pieces. The vertical bars are the increments $B_{t_k} - B_{t_{k-1}}$, and the dashed polygon joins the points of the path above the partition. $Q(B, \pi)$ adds the squares of the bars, $V(B, \pi)$ their lengths.
-:::
+The first is the sum of the squared increments along $\pi$, the second the sum of the absolute increments. In @fig:qvs-partition, $Q(B, \pi)$ adds the squares of the bars and $V(B, \pi)$ their lengths.
 
 ::: example ex:qvs-opening-sums (Sums on one path)
 Take one Brownian path on $[0, 1]$ on a grid of $1000$ steps (Go, seed $1$), and the partitions $\pi_n$ into $n$ equal pieces. The increments along $\pi_n$ are independent with the law $N(0, \frac1n)$, so $\mathbb{E}[Q(B, \pi_n)] = 1$, and since the variance of $(\Delta B)^2$ is $2 (\Delta t)^2$, the standard deviation of $Q(B, \pi_n)$ is $\sqrt{2/n}$. Since $\mathbb{E} \lvert \Delta B \rvert = \sqrt{2 \Delta t / \pi}$, the mean of $V(B, \pi_n)$ is $\sqrt{2n/\pi}$.

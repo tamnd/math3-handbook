@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.91pt" height="147.63pt" viewBox="0 0 376.91 147.63">
-<!-- figure p6-qvs-fv-path from figs/P6/p6-qvs-fv-path.py, function fv_path; no label -->
-<metadata id="m3-figure">{"name": "p6-qvs-fv-path", "source": "figs/P6/p6-qvs-fv-path.py", "function": "fv_path", "labels": [], "sha256": "dae8d64c9dfd2d11bcaec8b78824064f9482d317cf3f305d398489d3da93fb7a", "alt": "Two panels with the time from 0 to 1. Left: a ragged Brownian path that crosses 0. Right: a smooth solid curve A that rises while the path on the left is above 0 and falls while it is below 0, and a dashed curve V that starts with A at 0 and rises all the time, staying above the solid curve."}</metadata>
+<!-- figure p6-qvs-fv-path from figs/P6/p6-qvs-fv-path.py, function fv_path; fig:qvs-fv-path -->
+<metadata id="m3-figure">{"name": "p6-qvs-fv-path", "source": "figs/P6/p6-qvs-fv-path.py", "function": "fv_path", "labels": ["fig:qvs-fv-path"], "sha256": "dae8d64c9dfd2d11bcaec8b78824064f9482d317cf3f305d398489d3da93fb7a", "alt": "Two panels with the time from 0 to 1. Left: a ragged Brownian path that crosses 0. Right: a smooth solid curve A that rises while the path on the left is above 0 and falls while it is below 0, and a dashed curve V that starts with A at 0 and rises all the time, staying above the solid curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

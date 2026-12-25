@@ -18,7 +18,7 @@ $$ \sup_{s \le t} \big\lvert Q_s(M, \pi_n) - \langle M \rangle_s \big\rvert \to 
 The process $\langle M \rangle$ is the **quadratic variation process** of $M$, or its bracket.
 
 ::: proof
-*Uniqueness.* If $A$ and $A'$ both have the properties of part 1, then $A - A' = (M^2 - A') - (M^2 - A)$ is a continuous local martingale and a process of finite variation, as a difference of two increasing processes, with the value $0$ at time $0$. By @thm:qvs-fv-constant, $A = A'$.
+*Uniqueness.* If $A$ and $A'$ both have the properties of part 1, then $A - A' = (M^2 - A') - (M^2 - A)$ is a continuous local martingale. It is also a process of finite variation, as a difference of two increasing processes, and its value at time $0$ is $0$. By @thm:qvs-fv-constant, $A = A'$.
 
 *Step 1: a bounded martingale with $M_0 = 0$.* Let $\lvert M_t \rvert \le C$ for all $t$, and fix $K > 0$. For a partition $\pi$ of $[0, K]$ with the points $t_k$, put $\Delta_k = M_{t_k} - M_{t_{k-1}}$ and
 $$ X^\pi_s = \sum_{k=1}^m M_{t_{k-1}} \big( M_{t_k \wedge s} - M_{t_{k-1} \wedge s} \big), \qquad 0 \le s \le K . $$

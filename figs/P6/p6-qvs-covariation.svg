@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.71pt" height="147.63pt" viewBox="0 0 378.71 147.63">
-<!-- figure p6-qvs-covariation from figs/P6/p6-qvs-covariation.py, function covariation; no label -->
-<metadata id="m3-figure">{"name": "p6-qvs-covariation", "source": "figs/P6/p6-qvs-covariation.py", "function": "covariation", "labels": [], "sha256": "635a7010fc4e9f77cce89d417575f99d46a828cef31436fa12c170121a714dff", "alt": "Two panels with the time from 0 to 1. Left: two ragged paths, one solid and one dashed, that start at 0 and move up and down mostly together. Right: a ragged rising solid curve, the sum of the products of the increments, which stays close to a dashed straight line from 0 to 0.6."}</metadata>
+<!-- figure p6-qvs-covariation from figs/P6/p6-qvs-covariation.py, function covariation; fig:qvs-covariation -->
+<metadata id="m3-figure">{"name": "p6-qvs-covariation", "source": "figs/P6/p6-qvs-covariation.py", "function": "covariation", "labels": ["fig:qvs-covariation"], "sha256": "635a7010fc4e9f77cce89d417575f99d46a828cef31436fa12c170121a714dff", "alt": "Two panels with the time from 0 to 1. Left: two ragged paths, one solid and one dashed, that start at 0 and move up and down mostly together. Right: a ragged rising solid curve, the sum of the products of the increments, which stays close to a dashed straight line from 0 to 0.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

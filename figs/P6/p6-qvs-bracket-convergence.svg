@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.65pt" height="157.97pt" viewBox="0 0 372.65 157.97">
-<!-- figure p6-qvs-bracket-convergence from figs/P6/p6-qvs-bracket-convergence.py, function bracket; no label -->
-<metadata id="m3-figure">{"name": "p6-qvs-bracket-convergence", "source": "figs/P6/p6-qvs-bracket-convergence.py", "function": "bracket", "labels": [], "sha256": "a47b1db0e32d6df11fa555aeee491eb7f082e0e2700a7f9b0b24f688d7cb4880", "alt": "Four ragged curves over s from 0 to 1 that start at 0, and a dashed diagonal from (0, 0) to (1, 1). The curve for n = 4 strays furthest from the diagonal, the curves for n = 16 and 64 come closer, and the curve for n = 1024 almost follows it. A key at the top left names the four values of n."}</metadata>
+<!-- figure p6-qvs-bracket-convergence from figs/P6/p6-qvs-bracket-convergence.py, function bracket; fig:qvs-bracket-convergence -->
+<metadata id="m3-figure">{"name": "p6-qvs-bracket-convergence", "source": "figs/P6/p6-qvs-bracket-convergence.py", "function": "bracket", "labels": ["fig:qvs-bracket-convergence"], "sha256": "a47b1db0e32d6df11fa555aeee491eb7f082e0e2700a7f9b0b24f688d7cb4880", "alt": "Four ragged curves over s from 0 to 1 that start at 0, and a dashed diagonal from (0, 0) to (1, 1). The curve for n = 4 strays furthest from the diagonal, the curves for n = 16 and 64 come closer, and the curve for n = 1024 almost follows it. A key at the top left names the four values of n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

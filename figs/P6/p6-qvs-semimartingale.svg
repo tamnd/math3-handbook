@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="154.24pt" viewBox="0 0 377.99 154.24">
-<!-- figure p6-qvs-semimartingale from figs/P6/p6-qvs-semimartingale.py, function semimartingale; no label -->
-<metadata id="m3-figure">{"name": "p6-qvs-semimartingale", "source": "figs/P6/p6-qvs-semimartingale.py", "function": "semimartingale", "labels": [], "sha256": "7cf8d3df9b84ac175dc504e94b373f377a21e03e629bdfe9fcac667d6ed31f80", "alt": "Three curves over the time from 0 to 2. A solid ragged curve X stays at or above 0. A dashed ragged curve M lies below it by the time t and goes below 0. A dotted straight line A rises from 0 to 2. At each time the solid curve is the sum of the other two."}</metadata>
+<!-- figure p6-qvs-semimartingale from figs/P6/p6-qvs-semimartingale.py, function semimartingale; fig:qvs-semimartingale -->
+<metadata id="m3-figure">{"name": "p6-qvs-semimartingale", "source": "figs/P6/p6-qvs-semimartingale.py", "function": "semimartingale", "labels": ["fig:qvs-semimartingale"], "sha256": "7cf8d3df9b84ac175dc504e94b373f377a21e03e629bdfe9fcac667d6ed31f80", "alt": "Three curves over the time from 0 to 2. A solid ragged curve X stays at or above 0. A dashed ragged curve M lies below it by the time t and goes below 0. A dotted straight line A rises from 0 to 2. At each time the solid curve is the sum of the other two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

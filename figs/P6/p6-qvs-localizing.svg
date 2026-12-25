@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.99pt" height="159.73pt" viewBox="0 0 377.99 159.73">
-<!-- figure p6-qvs-localizing from figs/P6/p6-qvs-localizing.py, function localizing; no label -->
-<metadata id="m3-figure">{"name": "p6-qvs-localizing", "source": "figs/P6/p6-qvs-localizing.py", "function": "localizing", "labels": [], "sha256": "50f19e10fecedf927a4bb36ef78dc40fbb1dc6afc0066b54ba97fefd8c6a4afd", "alt": "A ragged path that starts at 0 at the time 0, with dotted horizontal lines at the heights 1, 2, 3 and -1, -2, -3. Dots mark the first times T_1, T_2, T_3 at which the path is at the distance 1, 2 and 3 from 0, labelled on the time axis. The path is solid up to T_2 and then continues as a solid flat line at its value at T_2, while the rest of the path after T_2 is dashed."}</metadata>
+<!-- figure p6-qvs-localizing from figs/P6/p6-qvs-localizing.py, function localizing; fig:qvs-localizing -->
+<metadata id="m3-figure">{"name": "p6-qvs-localizing", "source": "figs/P6/p6-qvs-localizing.py", "function": "localizing", "labels": ["fig:qvs-localizing"], "sha256": "50f19e10fecedf927a4bb36ef78dc40fbb1dc6afc0066b54ba97fefd8c6a4afd", "alt": "A ragged path that starts at 0 at the time 0, with dotted horizontal lines at the heights 1, 2, 3 and -1, -2, -3. Dots mark the first times T_1, T_2, T_3 at which the path is at the distance 1, 2 and 3 from 0, labelled on the time axis. The path is solid up to T_2 and then continues as a solid flat line at its value at T_2, while the rest of the path after T_2 is dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
