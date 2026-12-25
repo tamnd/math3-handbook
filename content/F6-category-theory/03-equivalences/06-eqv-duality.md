@@ -40,7 +40,7 @@ A Boolean algebra is a set $B$ with operations $\wedge$ and $\vee$, a complement
 
 A map $f \colon X \to Y$ gives the inverse image $f^{-1} \colon \mathcal{P}(Y) \to \mathcal{P}(X)$, and $f^{-1}$ keeps intersections, unions and complements. This is the contravariant power set functor of Chapter 2, now with values in $\mathsf{FinBool}$.
 
-::: theorem thm:eqv-boolean (Finite sets and finite Boolean algebras)
+::: theorem thm:eqv-boolean (Finite sets and finite Boolean algebras) {lean="none: this library has the functor, but not the proof that it is an equivalence"}
 The contravariant functor $\mathcal{P} \colon \mathsf{FinSet} \to \mathsf{FinBool}$, $X \mapsto \mathcal{P}(X)$, $f \mapsto f^{-1}$, is a dual equivalence. So $\mathsf{FinSet}^{\mathrm{op}} \simeq \mathsf{FinBool}$.
 :::
 
@@ -50,9 +50,6 @@ The contravariant functor $\mathcal{P} \colon \mathsf{FinSet} \to \mathsf{FinBoo
 *Each finite Boolean algebra is a power set.* Let $B$ be finite. An atom is a minimal element of $B \setminus \{0\}$. Let $A$ be the set of atoms and $h(b) = \{a \in A : a \le b\}$. For an atom $a$ and any $b$, the element $a \wedge b$ is $0$ or $a$, since $a \wedge b \le a$. If $a \wedge b = 0$, then $a = a \wedge (b \vee b') = a \wedge b'$. So $a$ lies below $b$ or $b'$, and not below both, since $b \wedge b' = 0$. Hence $h(b') = A \setminus h(b)$. Also $a \le b \wedge c$ exactly when $a \le b$ and $a \le c$, so $h(b \wedge c) = h(b) \cap h(c)$. By De Morgan, $h$ keeps $\vee$ too, and $h(0) = \varnothing$, $h(1) = A$. So $h$ is a homomorphism $B \to \mathcal{P}(A)$.
 
 Each element $b \ne 0$ has an atom below it, since $B$ is finite. If $b \ne c$, then $b \wedge c' \ne 0$ or $c \wedge b' \ne 0$, since otherwise $b \le c \le b$. An atom below $b \wedge c'$ lies in $h(b)$ and not in $h(c)$, so $h$ is injective. For $S \subseteq A$, let $s$ be the join of $S$. An atom $a \notin S$ meets each $t \in S$ in $0$, since $a \wedge t$ is $0$ or equal to both $a$ and $t$. So $a \wedge s = 0$ by distributivity, and $h(s) = S$. Thus $h$ is an isomorphism $B \cong \mathcal{P}(A)$, and $\mathcal{P}$ reaches every object up to isomorphism.
-:::
-
-::: lean thm:eqv-boolean
 :::
 
 So a finite Boolean algebra has $2^n$ elements, and a homomorphism $\mathcal{P}(X) \to \mathcal{P}(Y)$ is the inverse image of exactly one map $Y \to X$. There are $|X|^{|Y|}$ of them. @fig:eqv-boolean shows one.

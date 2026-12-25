@@ -10,12 +10,18 @@ In this section $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ is con
 A convex function $f$ is continuous on the interior of $\operatorname{dom} f$. More precisely, each interior point $x$ has a ball $B(x, 2r)$ in the domain on which $f \le M$, and $f$ is Lipschitz with the constant $2 (M - f(x)) / r$ on $B(x, r)$.
 :::
 
+::: lean thm:cvxf-continuity
+:::
+
 The proof has three steps, and @exr:cvxf-continuity-proof asks for them. First, $f$ is bounded above on the cross-polytope with the corners $x \pm \delta e_i$ in the domain, by its values at the corners and Jensen's inequality, and so on a ball inside it. Second, $f$ is bounded below on the ball, since $f(x) \le \frac12 f(x + h) + \frac12 f(x - h)$. Third, the slope of $f$ along each segment in $B(x, r)$ is controlled by the two bounds over the distance $r$ to the edge of $B(x, 2r)$. On the boundary of the domain continuity can fail: the function equal to $0$ on $(0, 1)$ and to $1$ at $0$ and $1$ is convex on $[0, 1]$.
 
 ::: definition def:cvxf-subgradient (Subgradient and subdifferential)
 Let $x \in \operatorname{dom} f$. A vector $g \in \mathbb{R}^n$ is a **subgradient** of $f$ at $x$ when
 $$ f(y) \ge f(x) + \langle g, y - x \rangle \qquad \text{for all } y \in \mathbb{R}^n . $$ {#eq:cvxf-subgradient}
 The set $\partial f(x)$ of all subgradients of $f$ at $x$ is the **subdifferential** of $f$ at $x$.
+:::
+
+::: lean def:cvxf-subgradient
 :::
 
 In the language of Chapter 1, $g$ is a subgradient at $x$ when the hyperplane $\{ (y, s) : s = f(x) + \langle g, y - x \rangle \}$ supports the epigraph of $f$ at $(x, f(x))$, with the epigraph above it. @fig:cvxf-subgradients shows the lines of slope $g \in [-1, 1]$ below $\lvert x \rvert$ and the lines below a smooth function, where there is only one.
@@ -46,6 +52,9 @@ Let $f$ be differentiable at an interior point $x$ of $\operatorname{dom} f$. Th
 For $y \in \operatorname{dom} f$ and $0 < t \le 1$, convexity gives $\frac1t (f(x + t(y - x)) - f(x)) \le f(y) - f(x)$, and the left side tends to $\langle \nabla f(x), y - x \rangle$ as $t \to 0$. So $\nabla f(x)$ is a subgradient. Let $g$ be a subgradient, and let $v \in \mathbb{R}^n$. For small $t > 0$, $f(x + tv) - f(x) \ge t \langle g, v \rangle$. Divide by $t$ and let $t \to 0$: $\langle \nabla f(x), v \rangle \ge \langle g, v \rangle$. With $v = g - \nabla f(x)$ this gives $\lVert g - \nabla f(x) \rVert^2 \le 0$.
 :::
 
+::: lean prop:cvxf-subgradient-gradient
+:::
+
 The rule of Fermat for convex functions needs no derivative.
 
 ::: proposition prop:cvxf-optimality-subgradient (Optimality by subgradients)
@@ -54,6 +63,9 @@ A point $x^*$ minimizes $f$ if and only if $0 \in \partial f(x^*)$.
 
 ::: proof
 With $g = 0$, @eq:cvxf-subgradient reads $f(y) \ge f(x^*)$ for all $y$.
+:::
+
+::: lean prop:cvxf-optimality-subgradient
 :::
 
 This is the form of the optimality conditions that Chapters 3 and 10 use. To minimize a convex differentiable $f \colon \mathbb{R}^n \to \mathbb{R}$ over a closed convex set $C$, apply it to $f + \iota_C$. Since $f$ is finite everywhere, the subdifferential at $x \in C$ is $\nabla f(x) + N_C(x)$ [@rockafellar1970, Theorem 23.8], where

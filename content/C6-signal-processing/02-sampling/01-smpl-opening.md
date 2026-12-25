@@ -10,16 +10,13 @@ You can check this by hand. A sample of the tone is $\cos(2\pi \cdot 7000 \cdot 
 
 In this chapter $F > 0$ is the sampling rate, that is, how many samples we take per second. The samples of a function $f$ of the time $t$ are the numbers $x[n] = f(\frac nF)$ for $n \in \mathbb{Z}$.
 
-::: proposition prop:smpl-folding (Folding of a tone)
+::: proposition prop:smpl-folding (Folding of a tone) {lean="none: this library has only part 1 of four, not the frequency to which a tone folds"}
 Let $F > 0$ and let $\nu$ be a real number. Put $r = \nu - F \lfloor \nu/F \rfloor$, so $0 \le r < F$. Let $\nu_0 = r$ and $s = 1$ if $r \le \frac F2$, and let $\nu_0 = F - r$ and $s = -1$ if $r > \frac F2$.
 
 1. For all integers $j$ and $n$, $\cos(2\pi \nu \frac nF) = \cos(2\pi |\nu - jF| \frac nF)$.
 2. Exactly one number in $[0, \frac F2]$ has the form $|\nu - jF|$ with an integer $j$. It is $\nu_0$.
 3. For every integer $n$, $\sin(2\pi \nu \frac nF) = s \sin(2\pi \nu_0 \frac nF)$. If $\nu_0$ is $0$ or $\frac F2$, all these numbers are $0$.
 4. Two different frequencies in $[0, \frac F2]$ have cosines with different samples.
-:::
-
-::: lean prop:smpl-folding
 :::
 
 Part 1 is the computation above. For part 2, the points $jF$ cut the line, and each number has a distance of at most $\frac F2$ to the nearest of them. @exr:smpl-folding asks for the details. For $\nu = \frac F2$ both $j = 0$ and $j = 1$ give the value $\frac F2$, but the value is still unique.

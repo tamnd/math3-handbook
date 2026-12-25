@@ -1,7 +1,7 @@
 ---
 title: "Tổng hữu hạn và gradient ngẫu nhiên"
 source: content/C4-optimization/11-stochastic-gradient/01-sgd-finite-sums.md
-source_hash: "ea3da37e"
+source_hash: "b71f045a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Phần lớn các bài toán khớp một mô hình với dữ liệu có cùng 
 Một **bài toán tổng hữu hạn** là bài toán cực tiểu hóa
 $$ f(x) = \frac1n \sum_{i=1}^n f_i(x) $$ {#eq:sgd-finite-sum}
 trên $x \in \mathbb{R}^d$, trong đó mỗi số hạng $f_i \colon \mathbb{R}^d \to \mathbb{R}$ khả vi. Ta viết $x^*$ cho một điểm cực tiểu và $f^* = f(x^*)$.
+:::
+
+::: lean def:sgd-finite-sum
 :::
 
 Gradient của $f$ là trung bình các gradient của các số hạng, $\nabla f(x) = \frac1n \sum_i \nabla f_i(x)$. Vậy một gradient của $f$ tốn $n$ gradient của các số hạng. Ta đếm công việc của mọi phương pháp trong chương này bằng số gradient của các số hạng. Một *lượt* qua dữ liệu gồm $n$ gradient như vậy, bằng chi phí của một gradient của $f$.
@@ -31,6 +34,9 @@ Cho $f$ là một tổng hữu hạn @eq:sgd-finite-sum, và cho chỉ số $i$ 
 $$ \sigma^2(x) = \frac1n \sum_{i=1}^n \lVert \nabla f_i(x) - \nabla f(x) \rVert^2 . $$ {#eq:sgd-variance}
 :::
 
+::: lean def:sgd-stochastic-gradient
+:::
+
 Gradient ngẫu nhiên tốn một gradient của một số hạng. Nó là một vectơ ngẫu nhiên, và ta viết $\mathbb{E}$ cho [[expected-value|giá trị kỳ vọng]] theo chỉ số ngẫu nhiên, hoặc về sau theo mọi chỉ số ngẫu nhiên của một lần chạy.
 
 ::: proposition prop:sgd-unbiased (Gradient ngẫu nhiên là không chệch)
@@ -40,6 +46,9 @@ $$ \mathbb{E} \lVert \nabla f_i(x) - \nabla f(x) \rVert^2 = \sigma^2(x) = \frac1
 
 ::: proof
 Mỗi chỉ số có xác suất $1/n$, nên $\mathbb{E}\, \nabla f_i(x) = \frac1n \sum_i \nabla f_i(x)$, và đại lượng này là $\nabla f(x)$. Đẳng thức thứ nhất của @eq:sgd-variance-shortcut chính là định nghĩa @eq:sgd-variance. Với đẳng thức thứ hai, khai triển $\lVert \nabla f_i(x) - \nabla f(x) \rVert^2 = \lVert \nabla f_i(x) \rVert^2 - 2 \langle \nabla f_i(x), \nabla f(x) \rangle + \lVert \nabla f(x) \rVert^2$ rồi lấy trung bình theo $i$. Theo phần thứ nhất, số hạng ở giữa có trung bình $-2 \lVert \nabla f(x) \rVert^2$. Đây là quy tắc rút gọn $\operatorname{Var} X = \mathbb{E} X^2 - (\mathbb{E} X)^2$ của @thm:rvr-shortcut, áp dụng cho từng thành phần rồi cộng lại.
+:::
+
+::: lean prop:sgd-unbiased
 :::
 
 Vậy gradient ngẫu nhiên đúng theo trung bình: nó là một ước lượng không chệch của $\nabla f(x)$. Sai số của nó được đo bởi $\sigma^2(x)$. Tại một điểm cực tiểu $\nabla f(x^*) = 0$, và @eq:sgd-variance-shortcut cho $\sigma^2(x^*) = \frac1n \sum_i \lVert \nabla f_i(x^*) \rVert^2$. Đại lượng này dương trừ khi $\nabla f_i(x^*) = 0$ với mọi $i$, điều xảy ra khi một bài toán bình phương tối thiểu khớp chính xác mọi hàng của nó.
@@ -59,6 +68,9 @@ Cho các mẫu là $(a_i, y_i)$ với $a_i \in \mathbb{R}^d$ và các nhãn $y_i
 $$ f(x) = \frac1n \sum_{i=1}^n f_i(x) , \qquad f_i(x) = \log\big( 1 + e^{-y_i \langle a_i, x \rangle} \big) + \frac{\lambda}{2} \lVert x \rVert^2 . $$ {#eq:sgd-logistic}
 :::
 
+::: lean def:sgd-logistic-loss
+:::
+
 Mất mát $\ell(m)$ là âm của lôgarit xác suất của nhãn đúng. Vậy, với $\lambda = 0$, hồi quy logistic chọn các tham số làm cho các nhãn quan sát được có xác suất lớn nhất. @fig:sgd-logistic so sánh nó với hàm mất mát đếm số lỗi và với hàm mất mát bản lề $\max(0, 1 - m)$ của máy vectơ hỗ trợ. Hàm đếm số lỗi có đạo hàm $0$ ở mọi nơi nó khả vi, nên các phương pháp gradient không dùng được nó. Hàm mất mát logistic là một cận lồi trơn cho nó, sai khác một hệ số $1/\log 2$.
 
 ::: figure fig:sgd-logistic {fig=c4-sgd-logistic width=1}
@@ -72,6 +84,9 @@ $$ \nabla f_i(x) = -\frac{y_i}{1 + e^{m_i}} \, a_i + \lambda x , \qquad \nabla^2
 
 ::: proof
 Đạo hàm của $\log(1 + e^{-m})$ là $-e^{-m}/(1 + e^{-m}) = -1/(1 + e^m)$. Đạo hàm của biểu thức này là $e^m/(1 + e^m)^2$, bằng $1/\big((1 + e^m)(1 + e^{-m})\big)$. Mẫu số là $2 + e^m + e^{-m} \ge 4$, nên $0 < \ell''(m) \le \frac14$. Theo quy tắc dây chuyền, gradient của $\ell(y_i \langle a_i, x \rangle)$ là $\ell'(m_i) y_i a_i$, và ma trận Hesse của nó là $\ell''(m_i) y_i^2 a_i a_i^{\mathsf T}$ với $y_i^2 = 1$. Số hạng phạt cộng thêm $\lambda x$ và $\lambda I$.
+:::
+
+::: lean prop:sgd-logistic-gradient
 :::
 
 Gradient của một số hạng là một bội của $a_i$, cộng với phần của số hạng phạt. Một mẫu có lề lớn chỉ dịch chuyển $x$ một chút.

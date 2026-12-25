@@ -23,7 +23,7 @@ The unit balls $\{ x : \Phi(x) \le 1 \}$ in the plane of three symmetric gauge f
 
 Each matrix norm of our list is a symmetric gauge function of the singular values. The Frobenius norm is the 2-norm of $\sigma(A)$, the 2-norm is the max norm of $\sigma(A)$, and the nuclear norm is the 1-norm. J. von Neumann proved that this holds for every unitarily invariant norm [@vonneumann1937]. For $x \in \mathbb{R}^\nu$ let $\operatorname{diag}(x)$ be the $m \times n$ matrix with $x_1, \dots, x_\nu$ on the diagonal and zeros elsewhere.
 
-::: proposition prop:eym-ui-gauge (Von Neumann)
+::: proposition prop:eym-ui-gauge (Von Neumann) {lean="none: this library has only the direction from norms to gauge functions, for square matrices"}
 Let $\lVert \cdot \rVert$ be a unitarily invariant norm on the real $m \times n$ matrices. Then $\Phi(x) = \lVert \operatorname{diag}(x) \rVert$ is a symmetric gauge function, and
 $$ \lVert A \rVert = \Phi(\sigma(A)) \qquad \text{for every } A . $$ {#eq:eym-ui-gauge}
 Conversely, for every symmetric gauge function $\Phi$ on $\mathbb{R}^\nu$, the function $A \mapsto \Phi(\sigma(A))$ is a unitarily invariant norm.
@@ -35,9 +35,6 @@ The map $x \mapsto \operatorname{diag}(x)$ is linear and one to one, so $\Phi$ i
 In the same way, let $D$ be diagonal with entries $\pm 1$, and $\tilde D = \operatorname{diag}(D, I_{m - \nu})$. Then $\operatorname{diag}(Dx) = \tilde D \operatorname{diag}(x)$ with $\tilde D$ orthogonal, so $\Phi(Dx) = \Phi(x)$. Finally, let $A = U \operatorname{diag}(\sigma(A)) V^{\mathsf T}$ be a full SVD, with $U$ and $V$ orthogonal. Then $\lVert A \rVert = \lVert \operatorname{diag}(\sigma(A)) \rVert = \Phi(\sigma(A))$.
 
 For the converse, $\Phi(\sigma(A))$ is unchanged by orthogonal factors, since they do not change $\sigma(A)$. It is positive for $A \ne 0$, and $\sigma(cA) = \lvert c \rvert \sigma(A)$. The triangle inequality is the hard part. It follows from von Neumann's trace inequality @eq:cond-trace-inequality, and @exr:eym-mirsky-gauge asks for the proof.
-:::
-
-::: lean prop:eym-ui-gauge
 :::
 
 The converse shows that each symmetric gauge function gives a norm. For the Ky Fan norms C3 proved the triangle inequality directly [@fan1951]. We need two more facts. The first is that a gauge function grows with the absolute values of its entries.
@@ -63,7 +60,7 @@ Let $\operatorname{rank} B \le k$, so $\sigma_{k+1}(B) = 0$. Weyl's inequality @
 $$ \sigma_i(A - B) \ge \sigma_{i+k}(A) , \qquad i = 1, \dots, \nu . $$ {#eq:eym-weyl-shift}
 A matrix of rank $k$ can remove at most $k$ singular values. The $i$-th singular value of what remains is at least $\sigma_{i+k}(A)$.
 
-::: theorem thm:eym-mirsky-approximation (The Eckart-Young-Mirsky theorem)
+::: theorem thm:eym-mirsky-approximation (The Eckart-Young-Mirsky theorem) {lean="none: this library has only the error of the truncated matrix, not that it is the least error"}
 Let $A$ be a real $m \times n$ matrix and $0 \le k < \nu$. For every unitarily invariant norm with the gauge function $\Phi$ and every $m \times n$ matrix $B$ with $\operatorname{rank} B \le k$,
 $$ \lVert A - B \rVert \ge \lVert A - A_k \rVert = \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0) . $$ {#eq:eym-mirsky}
 :::
@@ -71,9 +68,6 @@ $$ \lVert A - B \rVert \ge \lVert A - A_k \rVert = \Phi(\sigma_{k+1}, \dots, \si
 ::: proof
 The matrix $A - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ has the singular values $\sigma_{k+1}, \dots, \sigma_\nu$ and $k$ zeros. So @prop:eym-ui-gauge gives the equality in @eq:eym-mirsky. Now let $\operatorname{rank} B \le k$. By @eq:eym-weyl-shift, $\sigma_i(A - B) \ge \sigma_{i+k}(A) \ge 0$ for $i = 1, \dots, \nu$, where $\sigma_{i+k}(A) = 0$ for $i + k > \nu$. So the entries of $\sigma(A - B)$ are at least those of $(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$. By @prop:eym-gauge-monotone and @prop:eym-ui-gauge,
 $$ \lVert A - B \rVert = \Phi(\sigma(A - B)) \ge \Phi(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0) = \lVert A - A_k \rVert . $$
-:::
-
-::: lean thm:eym-mirsky-approximation
 :::
 
 This is the **Eckart-Young-Mirsky theorem**. C. Eckart and G. Young proved the Frobenius case in 1936 [@eckart1936], and L. Mirsky proved the general case in 1960 [@mirsky1960]. In words: the best approximation of rank $k$ in every unitarily invariant norm is the truncated SVD, and its error is the norm of the tail $(\sigma_{k+1}, \dots, \sigma_\nu)$ of the singular values. For the max norm of $\sigma$ this is $\sigma_{k+1}$, and for the 2-norm of $\sigma$ it is $(\sigma_{k+1}^2 + \dots + \sigma_\nu^2)^{1/2}$. These are the two cases of @thm:eckart-young, which A1 proved by other means.

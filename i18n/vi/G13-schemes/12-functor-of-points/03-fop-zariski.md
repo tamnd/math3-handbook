@@ -1,7 +1,7 @@
 ---
 title: "Bó Zariski"
 source: content/G13-schemes/12-functor-of-points/03-fop-zariski.md
-source_hash: "3ade29c6"
+source_hash: "88ddfe3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Vậy $F$ là một bó trên mỗi lược đồ $T$, và các bó này tương
 Các phần tử của $F$ trên ba tập mở của $T$, trùng nhau trên các phần giao. Các mảnh được vẽ ở những độ cao khác nhau để dễ phân biệt. Nếu $F$ là một bó Zariski thì chúng là các thu hẹp của đúng một phần tử trên $T$.
 :::
 
-::: proposition prop:fop-sheaf (Các điểm dán được với nhau)
+::: proposition prop:fop-sheaf (Các điểm dán được với nhau) {lean="none: thư viện này chỉ có phần 1 cho các lược đồ trên vành số nguyên, chưa có phần 2"}
 1. Với một $S$-lược đồ $X$, hàm tử $h_X$ là một bó Zariski. Nếu $S = \operatorname{Spec} k$ thì $A \mapsto X(A)$ là một bó Zariski trên các $k$-đại số.
 2. Cho $u : F \to G$ là một phép biến đổi tự nhiên giữa các bó Zariski trên các $S$-lược đồ. Nếu $u$ là song ánh trên $T$ với mọi lược đồ afin $T$ thì nó là song ánh với mọi $T$.
 :::
@@ -67,7 +67,7 @@ Giả sử điều kiện về các trường đúng. Cho $\xi \in F(T)$ và $t 
 
 Như trong F6, ta gọi $F$ là [[representable-functor|biểu diễn được]] nếu có một $S$-lược đồ $X$ sao cho nó đẳng cấu với $h_X$. Một cách tương đương, có một phần tử phổ dụng $\xi \in F(X)$: với mỗi $T$ và $\eta \in F(T)$ có đúng một $g : T \to X$ với $g^\ast\xi = \eta$ (@prop:yon-universal). Trong @fig:fop-open-cover bạn thấy chứng minh của định lý tiếp theo.
 
-::: theorem thm:fop-representable (Các hàm tử có một phủ gồm các lược đồ)
+::: theorem thm:fop-representable (Các hàm tử có một phủ gồm các lược đồ) {lean="none: thư viện này chỉ có kết quả cho các lược đồ trên vành số nguyên, chưa có cho cơ sở tổng quát"}
 Cho $F$ là một bó Zariski trên các $S$-lược đồ, và cho $F_i$ ($i \in I$) là các hàm tử con mở phủ $F$. Nếu mỗi $F_i$ được biểu diễn bởi một $S$-lược đồ $X_i$ thì $F$ được biểu diễn bởi một $S$-lược đồ $X$. Các $X_i$ là các lược đồ con mở của $X$ và phủ $X$, còn $X_i \cap X_j$ biểu diễn hàm tử con $F_i \cap F_j$.
 :::
 

@@ -43,7 +43,7 @@ for all $y$ and $z$ of class $C^2$ that meet the conditions. For complex $z$ we 
 
 ## Real eigenvalues and orthogonal eigenfunctions
 
-::: theorem thm:strm-real-orthogonal (Eigenvalues are real, eigenfunctions are orthogonal)
+::: theorem thm:strm-real-orthogonal (Eigenvalues are real, eigenfunctions are orthogonal) {lean="none: this library has the orthogonality of the eigenfunctions, but not that every eigenvalue is real"}
 For a regular Sturm-Liouville problem every eigenvalue is real. If $y$ and $z$ are eigenfunctions for eigenvalues $\lambda \ne \mu$, then $\langle y, z \rangle_w = 0$.
 :::
 
@@ -53,9 +53,6 @@ $$ 0 = \int_a^b \big( \bar y \, L y - y \, L \bar y \big) \, dt = (\lambda - \ba
 The integral is positive, so $\lambda = \bar\lambda$.
 
 Now let $L y = \lambda w y$ and $L z = \mu w z$ with real $\lambda \ne \mu$. We may take $y$ and $z$ real, since the real or the imaginary part of an eigenfunction is a real eigenfunction. Then @eq:strm-green gives $0 = \int (z L y - y L z) \, dt = (\lambda - \mu) \int y z w \, dt$, so $\langle y, z \rangle_w = 0$.
-:::
-
-::: lean thm:strm-real-orthogonal
 :::
 
 The weight enters the orthogonality. For @ex:strm-euler the theorem says

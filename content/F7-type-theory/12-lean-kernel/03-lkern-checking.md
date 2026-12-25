@@ -31,7 +31,7 @@ In step 3, the major premise of a recursor is put in weak head normal form first
 
 ## Definitional equality
 
-::: definition def:lkern-defeq (The definitional equality check of Lean)
+::: definition def:lkern-defeq (The definitional equality check of Lean) {lean="none: this library has only seven examples of equations that hold by rfl, not the check itself"}
 The kernel decides $t \equiv s$ by the first of these steps that gives an answer:
 
 1. a quick test: the same expression, or two sorts, two λ-terms, two Π-types or two literals, compared part by part;
@@ -45,9 +45,6 @@ The kernel decides $t \equiv s$ by the first of these steps that gives an answer
 9. η for structures (@prop:lkern-eta-structure);
 10. expand a string literal and compare;
 11. if the type of $t$ is a structure with no fields, answer yes when the types are equal.
-:::
-
-::: lean def:lkern-defeq
 :::
 
 These are the steps of the function `is_def_eq_core` in the file `type_checker.cpp` of Lean 4.36.0, in its order. Step 2 is the path of `decide`: its proof term gives `Eq.refl true` the type `decide p = true`, and step 2 computes `decide p` to the end. Steps 1, 3 and 5 to 8 do the work of @alg:cic-defeq, made faster. Steps 4, 9 and 11 are new: they are equations that no reduction gives. In Lean, all of these are shown by `rfl`:

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/07-acceleration/exercises.md
-source_hash: "ca0390d0"
+source_hash: "38c6dd55"
 translator: agent
 reviewed_by: ""
 ---
@@ -104,4 +104,7 @@ theorem nest_t_sequence (t : ℝ) :
       - (1 + Real.sqrt (1 + 4 * t ^ 2)) / 2 = t ^ 2 := by
   sorry
 ```
+:::
+
+::: lean exr:nest-lean-t-sequence
 :::

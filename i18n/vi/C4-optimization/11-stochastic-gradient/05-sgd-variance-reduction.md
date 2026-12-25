@@ -1,7 +1,7 @@
 ---
 title: "Giảm phương sai"
 source: content/C4-optimization/11-stochastic-gradient/05-sgd-variance-reduction.md
-source_hash: "83681436"
+source_hash: "6d60360d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Giữ một điểm chụp $\tilde x$ cùng gradient đầy đủ $\nabla f(\til
 Cho $f$ là một tổng hữu hạn @eq:sgd-finite-sum. Với một điểm chụp $\tilde x$ và một điểm $x$, gradient **SVRG** với chỉ số $i$ là
 $$ v = \nabla f_i(x) - \nabla f_i(\tilde x) + \nabla f(\tilde x) . $$ {#eq:sgd-svrg-gradient}
 Phương pháp SVRG chạy theo các epoch. Mỗi epoch tính $\nabla f(\tilde x)$, bắt đầu tại $x_0 = \tilde x$, thực hiện $m$ bước $x_{t+1} = x_t - \eta v_t$ với gradient @eq:sgd-svrg-gradient tại $x_t$ và một chỉ số đều mới $i_t$ ở mỗi bước, rồi đặt một điểm chụp mới.
+:::
+
+::: lean def:sgd-svrg
 :::
 
 ::: algorithm alg:sgd-svrg (SVRG) {lean="none: thủ tục rút các chỉ số ngẫu nhiên, nên kết quả của nó là ngẫu nhiên và không có giá trị chính xác để chứng minh"}

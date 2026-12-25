@@ -1,23 +1,20 @@
 ---
 title: "Các trị riêng"
 source: content/D3-graph-theory/11-strongly-regular/02-srg-eigenvalues.md
-source_hash: "e2c433c8"
+source_hash: "e9dcdbe5"
 translator: agent
 reviewed_by: ""
 ---
 
 Định nghĩa đếm các hành trình độ dài 2. Ma trận kề cũng đếm chúng (@thm:walks), nên định nghĩa trở thành một phương trình ma trận.
 
-::: theorem thm:srg-matrix-equation (Phương trình ma trận)
+::: theorem thm:srg-matrix-equation (Phương trình ma trận) {lean="none: thư viện này chỉ có phương trình cho đồ thị chính quy mạnh, chưa có chiều ngược lại"}
 Một đồ thị $G$ không đầy đủ và có cạnh là chính quy mạnh với các tham số $(n, k, a, c)$ khi và chỉ khi ma trận kề $A$ của nó thỏa
 $$ A^2 = kI + aA + c(J - I - A) . $$ {#eq:srg-matrix}
 :::
 
 ::: proof
 Phần tử của $A^2$ tại $(u, v)$ là số hành trình độ dài 2 từ $u$ tới $v$. Với $u = v$ đó là bậc của $u$. Với $u \ne v$ đó là số đỉnh kề chung của $u$ và $v$. Ma trận $J - I - A$ là ma trận kề của phần bù. Vậy ở vế phải, phần tử tại $(u, u)$ là $k$, phần tử tại một cặp kề nhau là $a$, và phần tử tại một cặp không kề nhau là $c$. Vậy hai vế bằng nhau đúng khi ba điều kiện của @def:srg-strongly-regular đều đúng.
-:::
-
-::: lean thm:srg-matrix-equation
 :::
 
 Vì $G$ là $k$-chính quy, $A\mathbf 1 = k\mathbf 1$, và $k$ là một trị riêng. Phương trình xác định các trị riêng còn lại.

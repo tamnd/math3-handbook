@@ -24,6 +24,9 @@ $$ \lVert XSe - \mu e \rVert \le \theta \mu , $$
 where $\mu = \langle x, s \rangle / n$ and $S = \operatorname{diag}(s)$.
 :::
 
+::: lean def:ipm-neighbourhood
+:::
+
 In $\mathcal{N}_2(\theta)$ each product $x_j s_j$ lies between $(1 - \theta) \mu$ and $(1 + \theta) \mu$. The wide neighbourhood asks only $x_j s_j \ge \gamma \mu$ for a small $\gamma$, and it allows much longer steps [@wright1997, Chapter 5].
 
 ## The Newton step

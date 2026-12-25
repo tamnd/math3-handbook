@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi z"
 source: content/C6-signal-processing/05-z-transform/02-ztrf-transform.md
-source_hash: "35a516f1"
+source_hash: "fec413e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Nếu miền hội tụ chứa đường tròn đơn vị thì $x \in \ell^1$. C
 
 ## Các quy tắc
 
-::: proposition prop:ztrf-rules (Các quy tắc của biến đổi z)
+::: proposition prop:ztrf-rules (Các quy tắc của biến đổi z) {lean="none: thư viện này chỉ có các biến đổi của phần (a) và (b), chưa có các miền và các quy tắc khác"}
 Cho $x$ và $y$ có các biến đổi $X$ và $Y$ với các miền hội tụ khác rỗng $A_x$ và $A_y$, và cho $c \in \mathbb{C} \setminus \{0\}$.
 
 (a) Với $k \in \mathbb{Z}$, tín hiệu bị dời $S^k x$ có biến đổi $z^{-k} X(z)$ và miền hội tụ $A_x$.
@@ -88,9 +88,6 @@ Phần (a) là @exr:ztrf-shift. Với (b), $\sum_n c^n x[n] z^{-n} = \sum_n x[n]
 (e) Cho $z \in A_x \cap A_y$. Vì mọi số hạng đều không âm, ta được lấy tổng theo thứ tự bất kỳ:
 $$ \sum_n \sum_k |x[k]\, y[n-k]|\, |z|^{-n} = \Big( \sum_k |x[k]| |z|^{-k} \Big) \Big( \sum_m |y[m]| |z|^{-m} \Big) < \infty . $$
 Vậy tổng bên trong hữu hạn với mỗi $n$, và cũng phép đổi thứ tự ấy, khi bỏ các dấu giá trị tuyệt đối, cho $X(z) Y(z)$.
-:::
-
-::: lean prop:ztrf-rules
 :::
 
 Phần (e) biến một tích chập thành một tích, như @eq:ltis-product-rule làm trên đường tròn, nhưng nó cũng dùng được cho những tín hiệu tăng lên.

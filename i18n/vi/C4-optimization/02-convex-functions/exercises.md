@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/02-convex-functions/exercises.md
-source_hash: "7c7b8911"
+source_hash: "05acdb22"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ theorem convexOn_sq_add_norm :
     ConvexOn ℝ Set.univ (fun x : ℝ => x ^ 2 + ‖x‖) := by
   sorry
 ```
+:::
+
+::: lean exr:cvxf-lean-convex
 :::
 
 ::: exercise exr:cvxf-first-order-proof {level=3}

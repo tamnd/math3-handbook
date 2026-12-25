@@ -13,7 +13,7 @@ Recall from @def:reparametrization that a reparametrization of $\boldsymbol{\gam
 
 The reversed curve $-\boldsymbol{\gamma}$ of @sec:li-integrals is the reparametrization with $\varphi(t) = a + b - t$, which reverses the direction. For a piecewise smooth curve, $\varphi$ maps the partition points of $\boldsymbol{\delta}$ to the partition points of $\boldsymbol{\gamma}$, and $\boldsymbol{\delta}$ is again piecewise smooth.
 
-::: theorem thm:line-integral-reparametrization (Line integrals and reparametrization)
+::: theorem thm:line-integral-reparametrization (Line integrals and reparametrization) {lean="none: this library has parts 1 and 2 only for a smooth curve and a field on the whole space, and not part 3"}
 Let $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ be piecewise smooth, let $\boldsymbol{\delta} = \boldsymbol{\gamma} \circ \varphi$ be a reparametrization, and let $\mathbf{F}$ and $f$ be continuous on an open set that contains the trace.
 
 1. If $\varphi$ keeps the direction, then $\int_{\boldsymbol{\delta}} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$.
@@ -29,9 +29,6 @@ Let $g(t) = \mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$, a
 If $\varphi$ keeps the direction, the limits are $a$ and $b$, and we get $\int_a^b g(t) \, dt = \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$. If $\varphi$ reverses the direction, the limits are $b$ and $a$, and we get $\int_b^a g(t) \, dt = -\int_a^b g(t) \, dt$. This proves parts 1 and 2.
 
 For part 3 the integrand is $f(\boldsymbol{\gamma}(\varphi(u))) \, \lVert \boldsymbol{\gamma}'(\varphi(u)) \rVert \, |\varphi'(u)|$, with the absolute value of $\varphi'$. If $\varphi' > 0$, the substitution gives $\int_a^b f(\boldsymbol{\gamma}(t)) \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$. If $\varphi' < 0$, then $|\varphi'| = -\varphi'$, and the substitution gives $-\int_b^a$ of the same function, which is again $\int_a^b$.
-:::
-
-::: lean thm:line-integral-reparametrization
 :::
 
 So the line integral of a vector field depends on the trace and on a direction, which we call an orientation of the curve. The line integral of a function depends on the trace only. @fig:li-reversal shows why: when the direction changes, each velocity vector turns around and each dot product $\mathbf{F} \cdot \boldsymbol{\gamma}'$ changes sign, but the speed $\lVert \boldsymbol{\gamma}' \rVert$ stays the same.
