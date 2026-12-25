@@ -74,7 +74,7 @@ func (B Algebra) Union(t Name) Name {
 	var u Name
 	for _, e := range t {
 		for _, d := range e.Name {
-			u = append(u, Entry{d.Name, B.In(d.Name, e.Name) & e.Val})
+			u = append(u, Entry{d.Name, d.Val & e.Val})
 		}
 	}
 	return u
