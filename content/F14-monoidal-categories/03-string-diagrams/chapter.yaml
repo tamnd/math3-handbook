@@ -1,0 +1,5 @@
+title: String diagrams and why they are correct
+budget: 23
+concepts: [monoidal-signature, string-diagram, interchange-move, progressive-plane-graph]
+figures: [f14-strd-interchange, f14-strd-layers, f14-strd-tensor, f14-strd-value, f14-strd-isotopy, f14-strd-scalars, f14-strd-zigzag, f14-strd-monad]
+sources: [joyalstreet1991, selinger2010, coeckekissinger2017, kellylaplaza1980, delpeuchvicary2022, heunenvicary2019, mathlib2026]
