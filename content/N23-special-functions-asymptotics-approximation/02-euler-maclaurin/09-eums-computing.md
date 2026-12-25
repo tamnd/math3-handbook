@@ -39,6 +39,15 @@ Input: a number $s = \sigma + it$ with $\sigma > 0$ and $s \ne 1$, a tolerance $
 The algorithm stops, because for fixed $J$ the bound with $m = J$ tends to 0 as $N \to \infty$. The number of additions is about $|t|/\pi$ for large $|t|$. In the Go package `examples/N23/eulermac` the central loop has this form.
 
 ```go file=examples/N23/eulermac/zeta.go region=loop
+for m := 0; m <= J; m++ {
+    k := float64(2*m + 1)
+    bound := cmplx.Abs(s+complex(k, 0)) / (real(s) + k) * cmplx.Abs(t)
+    if bound <= eps {
+        return z, bound
+    }
+    z += t
+    t *= ratio(s, N, m) // from T_{m+1} to T_{m+2}
+}
 ```
 
 ::: example ex:eums-zeta-half (Zeta at one half)
