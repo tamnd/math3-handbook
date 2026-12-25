@@ -42,7 +42,7 @@ Compare two functions by what they do on a set in $U$. Then $f_0 > f_1 > f_2 > \
 
 Now suppose that $U$ is closed under countable intersections, on some set $S$. Let $f_0, f_1, \dots$ be functions from $S$ to the ordinals with $B_n = \{s : f_{n + 1}(s) < f_n(s)\} \in U$ for each $n$. The set $\bigcap_n B_n$ is in $U$, so it is not empty. Take a point $s$ in it. Then $f_0(s) > f_1(s) > f_2(s) > \dots$ is an infinite decreasing sequence of ordinals, which is impossible.
 
-So on such a set there are no infinite decreasing sequences of functions. This is the main property for us, and we shall use it twice: in Section 10.3 to find a least function, and in Section 10.4 to see that the ultrapower of the universe is well founded.
+So on such a set there are no infinite decreasing sequences of functions. This is the main property for us, and we shall use it twice. In Section 10.3 it gives a least function. In Section 10.4 it shows that the ultrapower of the universe is well founded.
 
 ::: check chk:msbl-opening
 1. Let $m$ be a function with properties 1 to 3 on $S$, and let $f : S \to T$ be a map such that $m(f^{-1}(\{t\})) = 0$ for each $t \in T$. Find such a function on $T$.

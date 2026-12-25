@@ -2,7 +2,7 @@
 title: The ultrapower of the universe
 ---
 
-In F2 the ultrapower of a structure $\mathfrak{B}$ consists of classes of functions from an index set to $B$. Now we take for $\mathfrak{B}$ the universe $\mathbf{V}$ with the relation $\in$. This is not a set, so we have to be careful in three places: the classes of functions are too large, truth in $\mathbf{V}$ is not one formula, and the result is a class and not a set.
+In F2 the ultrapower of a structure $\mathfrak{B}$ consists of classes of functions from an index set to $B$. Now we take for $\mathfrak{B}$ the universe $\mathbf{V}$ with the relation $\in$. This is not a set, so we have to be careful in three places. The classes of functions are too large, truth in $\mathbf{V}$ is not one formula, and the result is a class and not a set.
 
 Let $S$ be a set and $U$ an ultrafilter on $S$. In this section a *function* $f, g, \dots$ is always a function with domain $S$ and with any sets as values.
 
