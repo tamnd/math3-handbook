@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-In 1905 Julius König proved that the sum of an increasing sequence of nonzero cardinals is less than their product [@konig1905]. The general inequality has his name today, and the law of cofinality follows from it. The recursion formula for powers with a successor as the base is in a paper of Felix Hausdorff from 1904 [@hausdorff1904].
+In 1905 Julius König proved that the sum of an increasing sequence $\kappa_0 < \kappa_1 < \kappa_2 < \dots$ of nonzero cardinals, one for each natural number, is less than their product [@konig1905]. The general inequality has his name today, and the law of cofinality follows from it. The recursion formula for powers with a successor as the base is in a paper of Felix Hausdorff from 1904 [@hausdorff1904].
 
 After Cohen's work Robert Solovay studied which cardinals $2^{\aleph_0}$ can be [@solovay1965]. He also gave values to finitely many of the powers $2^{\aleph_n}$ at the same time [@kanamori2008]. William Easton then took all regular cardinals at the same time. His thesis of 1964 at Princeton was published in 1970 [@easton1970]. The product with its special supports and the lemma of Section 8.4 come from this work.
 

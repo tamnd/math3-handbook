@@ -28,7 +28,7 @@ The order is $p \le q$ if $\operatorname{dom}(p) \supseteq \operatorname{dom}(q)
 The largest condition is the empty function. If $\kappa \notin \operatorname{dom}(p)$, then $p$ says nothing about the subsets of $\kappa$. So it means the same as $p(\kappa) = \emptyset$.
 
 ::: example ex:east-condition (Which supports are allowed?)
-Let $\operatorname{dom}(E)$ be the set of all regular cardinals below some large cardinal, and let $X \subseteq \operatorname{dom}(E)$. When is $X$ an Easton support? We look at the regular cardinals $\theta$ in turn.
+Let $\operatorname{dom}(E)$ be the set of all regular cardinals below some sufficiently large cardinal, and let $X \subseteq \operatorname{dom}(E)$. When is $X$ an Easton support? We look at the regular cardinals $\theta$ in turn.
 
 - $\theta = \omega$. There is no infinite cardinal below $\omega$, so $X \cap \omega = \emptyset$.
 - $\theta = \aleph_{\alpha + 1}$. The infinite cardinals below $\theta$ are the $\aleph_\beta$ with $\beta \le \alpha$. There are $|\alpha + 1| \le \aleph_\alpha$ of them. So $|X \cap \theta| < \theta$ is true for each $X$.

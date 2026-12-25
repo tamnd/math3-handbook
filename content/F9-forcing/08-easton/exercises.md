@@ -9,7 +9,7 @@ Let $2^{\aleph_0} = \aleph_4$. Which of the cardinals $\aleph_3$, $\aleph_4$, $\
 :::
 
 ::: exercise exr:east-omega-one {level=1}
-Show that $2^{\aleph_0} = \aleph_{\omega_1}$ breaks none of the two laws. Is there a smaller singular cardinal that $2^{\aleph_0}$ can be? What is the least value that the two laws allow for $2^{\aleph_1}$?
+Show that $2^{\aleph_0} = \aleph_{\omega_1}$ breaks neither of the two laws. Is there a smaller singular cardinal that $2^{\aleph_0}$ can be? What is the least value that the two laws allow for $2^{\aleph_1}$?
 :::
 
 ::: exercise exr:east-cube {level=1}
@@ -81,11 +81,11 @@ Count the lists of four indices from 1 to 6 that satisfy the two laws at $\aleph
 Let GCH be true in $M$, and let $\theta$ be the first inaccessible cardinal of $M$.
 
 1. Find an extension with the same cardinals in which $\theta$ is the first inaccessible cardinal and the least infinite cardinal at which GCH fails.
-2. Let $E(\kappa) = \kappa^{++}$ for all regular $\kappa < \theta$, and let $G$ be generic on $\mathbb{P}_E^M$. Is $\theta$ still inaccessible in $M[G]$? Find $2^\theta$.
+2. Let $E(\kappa) = \kappa^{++}$ for all regular $\kappa < \theta$, and let $G$ be generic on $\mathbb{P}_E^M$ over $M$. Is $\theta$ still inaccessible in $M[G]$? Find $2^\theta$.
 :::
 
 ::: exercise exr:east-class-countable {level=3}
-Let $\mathbb{P}$ be the class of all finite functions $p$ in $M$ with $\operatorname{dom}(p) \subseteq \mathrm{Ord}^M \times \omega$ and $p(\alpha, n) < \alpha$ for all $(\alpha, n) \in \operatorname{dom}(p)$. The order is $\supseteq$. Let $G$ meet each dense subclass of $\mathbb{P}$ that is definable in $M$ with parameters, and let $M[G]$ be the set of the values of all names.
+Let $\mathbb{P}$ be the class of all finite functions $p$ in $M$ with $\operatorname{dom}(p) \subseteq \mathrm{Ord}^M \times \omega$ and $p(\alpha, n) < \alpha$ for all $(\alpha, n) \in \operatorname{dom}(p)$. The order is $\supseteq$. Let $G$ be a filter on $\mathbb{P}$ that meets each dense subclass of $\mathbb{P}$ that is definable in $M$ with parameters, and let $M[G]$ be the set of the values of all names.
 
 1. Show that each ordinal of $M[G]$ is countable in $M[G]$.
 2. For an ordinal $\beta$ of $M$ let $G_\beta$ be the set of all $p \in G$ with $\operatorname{dom}(p) \subseteq \beta \times \omega$. Show that $M[G_\beta]$ is a model of ZFC, and that $M[G]$ is the union of these models.
