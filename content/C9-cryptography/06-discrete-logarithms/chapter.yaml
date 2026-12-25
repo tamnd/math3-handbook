@@ -1,0 +1,5 @@
+title: Diffie-Hellman and discrete logarithms
+budget: 30
+concepts: [man-in-the-middle-attack, computational-diffie-hellman, decisional-diffie-hellman, random-self-reduction, elgamal-encryption, cramer-shoup-cryptosystem, generic-group-model, kangaroo-method, index-calculus]
+figures: [c9-dlgc-middle, c9-dlgc-problems, c9-dlgc-legendre, c9-dlgc-randomize, c9-dlgc-elgamal, c9-dlgc-kangaroos, c9-dlgc-generic, c9-dlgc-relations, c9-dlgc-lattice]
+sources: [katzlindell2020, bonehshoup2023, diffie1976, elgamal1985, adleman1979, pollard1978, shoup1997, cramershoup1998, adrian2015]
