@@ -68,7 +68,7 @@ Let $B$ be a Brownian motion in $\mathbb{R}$ from $0$, and $Z = \mathcal{E}(B)$.
 :::
 
 ::: exercise exr:itof-taylor {level=3}
-Let $f \in C^2(\mathbb{R})$ with $f''$ bounded, and let $B$ be a Brownian motion in $\mathbb{R}$. Prove @eq:itof-one from Taylor's formula along partitions of $[0, t]$ with mesh tending to $0$: the first order sums converge by @prop:itoi-riemann, the second order sums with $(\Delta B)^2$ replaced by $\Delta t$ make an error that tends to $0$ in $L^2$, and the remainder is controlled by the modulus of continuity of $f''$ on the range of the path.
+Let $f \in C^2(\mathbb{R})$ with $f''$ bounded, and let $B$ be a Brownian motion in $\mathbb{R}$. Prove @eq:itof-one from Taylor's formula along partitions of $[0, t]$ with mesh tending to $0$. The first order sums converge by @prop:itoi-riemann. The second order sums with $(\Delta B)^2$ replaced by $\Delta t$ make an error that tends to $0$ in $L^2$. The remainder is controlled by the modulus of continuity of $f''$ on the range of the path.
 :::
 
 ::: exercise exr:itof-c1 {level=4}

@@ -148,7 +148,7 @@ The test `TestMomentsSizes` of `examples/P6/itoformula` does this, with `Moments
 | $10^5$ | $2.9584$ | $0.0301$ | $0.0310$ | $14.5058$ | $0.3069$ | $0.3189$ |
 | $10^6$ | $3.0044$ | $0.0098$ | $0.0098$ | $15.0263$ | $0.1021$ | $0.1008$ |
 
-The standard errors fall by a factor near $\sqrt{10}$ at each step, and every mean lies within $1.6$ predicted standard errors of $3$ or $15$. For small $n$ the sample standard error of $B_1^6$ is far below the prediction, half of it at $n = 10^3$. The variance of $Z^6$ involves $\mathbb{E} Z^{12} = 10395$, and $77$ percent of this comes from draws with $\lvert Z \rvert > 3$, which have probability $0.0027$; a sample of $1000$ has about three of them, and it can easily miss the largest ones. So for heavy tailed quantities a small sample underestimates its own error, and the exact variance from @prop:itof-moments is the safer guide.
+The standard errors fall by a factor near $\sqrt{10}$ at each step, and every mean lies within $1.6$ predicted standard errors of $3$ or $15$. For small $n$ the sample standard error of $B_1^6$ is far below the prediction, half of it at $n = 10^3$. The variance of $Z^6$ involves $\mathbb{E} Z^{12} = 10395$, and $77$ percent of this comes from draws with $\lvert Z \rvert > 3$, which have probability $0.0027$. A sample of $1000$ has about three of them, and it can easily miss the largest ones. So for heavy tailed quantities a small sample underestimates its own error, and the exact variance from @prop:itof-moments is the safer guide.
 :::
 
 ::: solution exr:itof-discrete-product

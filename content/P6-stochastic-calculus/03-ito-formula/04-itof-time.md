@@ -10,7 +10,7 @@ $$ f(t, X_t) = f(0, X_0) + \int_0^t \partial_t f(s, X_s) \, ds + \sum_i \int_0^t
 :::
 
 ::: proof
-For a polynomial $f$ in $(t, x)$, apply @thm:itof-ito in $\mathbb{R}^{d+1}$ to the semimartingale $(t, X_t)$. Its first component has finite variation, so its covariations with all components vanish, and @eq:itof-ito becomes @eq:itof-time. For general $f$, choose polynomials by the second part of @lem:itof-approx, with $\partial_t p_k$, $\partial_i p_k$ and $\partial_{ij} p_k$ within $1/k$ of the derivatives of $f$ on $[-k, k] \times K_k$, and pass to the limit as in Step 2 of the proof of @thm:itof-ito. The new integral $\int_0^t \partial_t p_k(s, X_s) \, ds$ converges for every path, by uniform convergence.
+For a polynomial $f$ in $(t, x)$, apply @thm:itof-ito in $\mathbb{R}^{d+1}$ to the semimartingale $(t, X_t)$. Its first component has finite variation, so its covariations with all components vanish, and @eq:itof-ito becomes @eq:itof-time. For general $f$, choose polynomials by the second part of @lem:itof-approx, with $\partial_t p_k$, $\partial_i p_k$ and $\partial_{ij} p_k$ within $1/k$ of the derivatives of $f$ on $[-k, k] \times K_k$. Then pass to the limit as in Step 2 of the proof of @thm:itof-ito. The new integral $\int_0^t \partial_t p_k(s, X_s) \, ds$ converges for every path, by uniform convergence.
 :::
 
 For a Brownian motion in $\mathbb{R}^d$ and $U = \mathbb{R}^d$, @eq:itof-time reads

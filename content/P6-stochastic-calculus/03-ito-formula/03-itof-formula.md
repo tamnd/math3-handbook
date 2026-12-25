@@ -9,7 +9,7 @@ Let $U \subseteq \mathbb{R}^m$ be open, $f \in C^2(U)$, $K \subset U$ compact an
 :::
 
 ::: proof
-First a cutoff. The function $\psi(u) = 6u^5 - 15u^4 + 10u^3$ on $[0, 1]$, with $\psi = 0$ for $u < 0$ and $\psi = 1$ for $u > 1$, is in $C^2(\mathbb{R})$, since $\psi'$ and $\psi''$ vanish at $0$ and at $1$. For a cube $Q$ with the centre $c$ and the half side $r$, the function $\chi_Q(x) = \prod_i \psi(2 - \lvert x_i - c_i \rvert / r)$ is in $C^2$, equals $1$ on $Q$, and vanishes outside the cube $2Q$ with the same centre and the half side $2r$. Cover $K$ by finitely many open cubes $Q_1, \dots, Q_N$ with $2\overline{Q}_l \subset U$, and put $\chi = 1 - \prod_l (1 - \chi_{Q_l})$. Then $g = \chi f$, set to $0$ outside $U$, is in $C^2(\mathbb{R}^m)$ with compact support, and $g = f$ on a neighbourhood of $K$. A change of scale $x \mapsto x/c$ keeps polynomials polynomials, so we may assume that $g$ vanishes outside $[-\frac12, \frac12]^m$ and that $K \subset [-\frac14, \frac14]^m$.
+First a cutoff. The function $\psi(u) = 6u^5 - 15u^4 + 10u^3$ on $[0, 1]$, with $\psi = 0$ for $u < 0$ and $\psi = 1$ for $u > 1$, is in $C^2(\mathbb{R})$, since $\psi'$ and $\psi''$ vanish at $0$ and at $1$. For a cube $Q$ with the centre $c$ and the half side $r$, let $\chi_Q(x) = \prod_i \psi(2 - \lvert x_i - c_i \rvert / r)$. This function is in $C^2$, equals $1$ on $Q$, and vanishes outside the cube $2Q$ with the same centre and the half side $2r$. Cover $K$ by finitely many open cubes $Q_1, \dots, Q_N$ with $2\overline{Q}_l \subset U$, and put $\chi = 1 - \prod_l (1 - \chi_{Q_l})$. Then $g = \chi f$, set to $0$ outside $U$, is in $C^2(\mathbb{R}^m)$ with compact support, and $g = f$ on a neighbourhood of $K$. A change of scale $x \mapsto x/c$ keeps polynomials polynomials, so we may assume that $g$ vanishes outside $[-\frac12, \frac12]^m$ and that $K \subset [-\frac14, \frac14]^m$.
 
 Let $Q_n(s) = c_n (1 - s^2)^n$ be the Landau kernel of @eq:sw-landau, here as a polynomial on all of $\mathbb{R}$, and $L_n(z) = \prod_{i=1}^m Q_n(z_i)$. Then
 $$ p_n(x) = \int_{\mathbb{R}^m} g(y) \, L_n(x - y) \, dy $$
@@ -51,7 +51,7 @@ $$ f(B_t) = f(B_0) + \int_0^t \nabla f(B_s) \cdot dB_s + \frac12 \int_0^t \Delta
 where $\int \nabla f(B) \cdot dB = \sum_i \int \partial_i f(B) \, dB^i$.
 
 ::: figure fig:itof-table {fig=p6-itof-table width=0.62}
-The products of the increments over a step of length $h$. $\Delta B^i \, \Delta B^i$ is of the order $h$ and adds up to the elapsed time; $\Delta B^i \, \Delta B^j$ for $i \ne j$ is of the order $h$ but has the mean $0$ and adds up to $0$; $\Delta B \, h$ is of the order $h^{3/2}$ and $h^2$ of the order $h^2$, so their sums vanish in the limit.
+The products of the increments over a step of length $h$. $\Delta B^i \, \Delta B^i$ is of the order $h$ and adds up to the elapsed time. The product $\Delta B^i \, \Delta B^j$ for $i \ne j$ is of the order $h$ but has the mean $0$ and adds up to $0$. The product $\Delta B \, h$ is of the order $h^{3/2}$ and $h^2$ of the order $h^2$, so their sums vanish in the limit.
 :::
 
 ::: example ex:itof-powers (Powers and the squared distance)

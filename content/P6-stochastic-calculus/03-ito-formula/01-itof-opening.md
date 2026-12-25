@@ -16,10 +16,6 @@ The rule of thumb is $(dB)^2 = dt$: in the expansion of $df(B)$ to second order,
 Take $f(x) = e^x$, so $f' = f'' = f$, and the path of @ex:itoi-three-sums on $[0, 1]$ with $2000$ steps, which ends at $B_1 = -0.0520$. The change is $e^{B_1} - 1 = -0.0507$. The left sum of $e^{B} \, dB$ is $-0.7394$, so the chain rule misses the change by about $0.689$. Half the left sum of $e^{B} \, dt$ is $0.7033$, and the two sums of @eq:itof-one together give $-0.0361$. The remaining error, about $-0.015$, comes from the grid; on every tenth point of the same path, with $200$ steps, it is about $-0.077$. @fig:itof-taylor follows the three terms in time.
 :::
 
-::: figure fig:itof-taylor {fig=p6-itof-taylor width=0.95}
-(a) The path of @ex:itof-exp. (b) The change $e^{B_t} - 1$ (solid), the prediction $\int_0^t e^{B} \, dB$ of the chain rule (dashed), and the prediction plus $\frac12 \int_0^t e^{B} \, ds$ (dotted), which follows the solid curve. The gap between the solid and the dashed curve grows like $\frac12 \int_0^t e^{B_s} \, ds$.
-:::
-
 ::: algorithm alg:itof-terms (The terms of the formula along a path)
 The function `ExpTerms` reads a path on a grid of $[0, t]$ and returns the change $e^{B_t} - e^{B_0}$ and the two sums of @eq:itof-one for $f(x) = e^x$.
 

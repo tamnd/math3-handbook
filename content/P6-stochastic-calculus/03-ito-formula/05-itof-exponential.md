@@ -38,7 +38,7 @@ The mean stays $1$, yet almost every path of $\mathcal{E}(B)$ tends to $0$. The 
 (a) Eight paths of $\mathcal{E}(B)_t = e^{B_t - t/2}$ on $[0, 4]$; most of them end near $0$, and one climbs above $3$. (b) The sample mean of $\mathcal{E}(B)_t$ over $4000$ paths (solid), which stays near $1$ within its standard error $((e^t - 1)/4000)^{1/2}$, $0.116$ at $t = 4$, and the median $e^{-t/2}$ (dashed), which falls to $0.1353$.
 :::
 
-The exponential of $\theta B$ is a martingale for every $\theta$, and so is the exponential of $\int H \, dB$ for a bounded progressive $H$ (@exr:itof-exp-bounded). For an unbounded $H$ this can fail. The inverse distance of Section 3.6 is a positive local martingale whose mean falls, and so it is a stochastic exponential that is a strict local martingale: by @thm:itof-exponential (1) every positive continuous local martingale $N$ with $N_0 = 1$ is $\mathcal{E}(L)$ for $L = \int N^{-1} \, dN$, by the uniqueness for the equation $N = 1 + \int N \, dL$.
+The exponential of $\theta B$ is a martingale for every $\theta$, and so is the exponential of $\int H \, dB$ for a bounded progressive $H$ (@exr:itof-exp-bounded). For an unbounded $H$ this can fail. The inverse distance of Section 3.6 is a positive local martingale whose mean falls, and so it is a stochastic exponential that is a strict local martingale. Indeed, by @thm:itof-exponential (1) every positive continuous local martingale $N$ with $N_0 = 1$ is $\mathcal{E}(L)$ for $L = \int N^{-1} \, dN$. This follows from the uniqueness for the equation $N = 1 + \int N \, dL$.
 
 ::: check chk:itof-exponential
 1. Compute $\mathcal{E}(X)$ for $X_t = 2 B_t + t$, and write its differential.

@@ -44,7 +44,7 @@ A planar sketch of @ex:itof-annulus: the start at the distance $1$ from $0$, the
 :::
 
 ::: algorithm alg:itof-annulus (Leaving an annulus by the walk on spheres)
-From a point at the distance $\rho$ from $0$, the largest ball around it inside the annulus has the radius $\min(\rho - a, b - \rho)$, and by rotation invariance the path leaves this ball at a uniform point of its sphere. The function `Annulus` jumps from point to point in this way and stops within $10^{-6}$ of one of the two spheres.
+From a point at the distance $\rho$ from $0$, the largest ball around it inside the annulus has the radius $\min(\rho - a, b - \rho)$. By rotation invariance the path leaves this ball at a uniform point of its sphere. The function `Annulus` jumps from point to point in this way and stops within $10^{-6}$ of one of the two spheres.
 
 ```go file=examples/P6/itoformula/itoformula.go region=annulus
 for {
@@ -75,7 +75,7 @@ for {
 ```
 :::
 
-The inverse distance in three dimensions is the example @ex:qvs-inverse-norm of Chapter 1, whose local martingale property was left to this section.
+The inverse distance in three dimensions is @ex:qvs-inverse-norm of Chapter 1, whose local martingale property was left to this section.
 
 ::: proposition prop:itof-inverse-strict (The inverse distance is a strict local martingale)
 Let $d = 3$ and $\lvert x \rvert = 1$. Then $N_t = 1/\lvert B_t \rvert$ is a continuous local martingale with $N_t = 1 - \sum_i \int_0^t B^i_s \lvert B_s \rvert^{-3} \, dB^i_s$, and a supermartingale. Its mean is $2\Phi(1/\sqrt t) - 1$, so it is a strict local martingale.
