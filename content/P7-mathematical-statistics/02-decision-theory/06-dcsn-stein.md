@@ -60,7 +60,7 @@ All these functions are at most $(d - 2)^2/\lvert x \rvert^2$ in absolute value.
 
 This is the **James-Stein estimator**. A **shrinkage estimator** is an estimator that moves the data toward a fixed point or toward a set, here toward $0$. The point is our choice. For each $v \in \mathbb{R}^d$ the rule $v + \delta_{JS}(X - v)$ has a risk below $d$ for every $\theta$, and the gain is large if $\theta$ is near $v$.
 
-To compute the risk, use that $\lvert X \rvert^2$ has a [[noncentral-chi-squared|noncentral chi-squared law]], which is a mixture over a Poisson variable $K$ with the mean $\frac12 \lvert \theta \rvert^2$ (@prop:nlm-noncentral-mean). Given $K = k$ it is a chi-squared law with $d + 2k$ degrees of freedom, and the last step of the proof with $d + 2k$ in place of $d$ gives the mean of its inverse. So
+To compute the risk, use that $\lvert X \rvert^2$ has a [[noncentral-chi-squared-distribution|noncentral chi-squared law]], which is a mixture over a Poisson variable $K$ with the mean $\frac12 \lvert \theta \rvert^2$ (@prop:nlm-noncentral-mean). Given $K = k$ it is a chi-squared law with $d + 2k$ degrees of freedom, and the last step of the proof with $d + 2k$ in place of $d$ gives the mean of its inverse. So
 $$ E_\theta \lvert X \rvert^{-2} = E \, \frac{1}{d - 2 + 2K} \ge \frac{1}{d - 2 + \lvert \theta \rvert^2} , $$ {#eq:dcsn-poisson}
 where the inequality is Jensen's. The next table has the risk for $d = 10$ from this formula. The rule $X$ has the risk $10$.
 
