@@ -43,5 +43,5 @@ def elementary(a, b):
     b.path([(0.5, HALF), (1, HALF)], color="muted", width=0.4, dash="dashed")
     b.curve(thin(T, B, 300), color="series1", width=0.6)
     b.curve(thin(T[500:], I[500:], 150), color="series2", width=0.6)
-    b.label((1, float(B[-1])), "B_t", pos="right", color="series1", size="footnotesize")
-    b.label((1, float(I[-1])), r"(H \cdot B)_t", pos="right", color="series2", size="footnotesize")
+    b.label((1, float(B[-1])), "B_t", pos="below right", color="series1", size="footnotesize")
+    b.label((1, float(I[-1])), r"(H \cdot B)_t", pos="above right", color="series2", size="footnotesize")

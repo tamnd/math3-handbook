@@ -32,7 +32,7 @@ Let $B^n$ be the polygon that interpolates $B$ at the dyadic points $k 2^{-n}$. 
 ::: theorem thm:itoi-wong-zakai (Wong-Zakai theorem, stated)
 Let $b$ and $\sigma$ be functions on $\mathbb{R}$ with bounded continuous derivatives of order $1$ and $2$, and let $\sigma$ be bounded. Let $x^n$ solve the ordinary equation $\frac{d}{dt} x^n_t = b(x^n_t) + \sigma(x^n_t) \frac{d}{dt} B^n_t$ with $x^n_0 = x$. Then $\sup_{t \le T} |x^n_t - X_t| \to 0$ in probability for every $T$, where $X$ solves the Stratonovich equation
 $$ X_t = x + \int_0^t b(X_s) \, ds + \int_0^t \sigma(X_s) \circ dB_s . $$ {#eq:itoi-wong-zakai}
-The source is [@wongzakai1965].
+The source is [@wongzakai1965]; the form stated here is in [@ikedawatanabe1989, Chapter VI, Section 7].
 :::
 
 Wong and Zakai proved this result, the **Wong-Zakai theorem**, in 1965. This chapter does not prove it: the meaning of a solution of @eq:itoi-wong-zakai and its existence come in Chapter 5. In Itô form, $\sigma(X) \circ dB = \sigma(X) \, dB + \frac12 \sigma'(X) \sigma(X) \, dt$, since $\langle \sigma(X), B \rangle = \int \sigma'(X) \sigma(X) \, ds$ by Chapter 3. So a model with smooth noise, solved in the Itô sense, needs the drift correction $\frac12 \sigma \sigma'$. For $\sigma(x) = x$ and $b = 0$ the theorem does not apply, since $\sigma$ is not bounded, but the solutions are explicit and show the same thing. The solution $x^n_t = x e^{B^n_t}$ tends to the Stratonovich solution $x e^{B_t}$, not to the solution $x e^{B_t - t/2}$ of the Itô equation $dX = X \, dB$ (@fig:itoi-wong-zakai).

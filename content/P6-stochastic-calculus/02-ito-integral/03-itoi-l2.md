@@ -80,7 +80,7 @@ Section 2.5 shows that the integral is $(B_1^2 - 1)/2$, and indeed $\mathbb{E}(B
 ::: example ex:itoi-sign (An integrand that jumps)
 Let $H_s = \mathbf{1}_{\{B_s > 0\}}$. It is progressive, since $B$ is progressive and $\mathbf{1}_{(0, \infty)}$ is a Borel function, but its paths jump each time $B$ crosses $0$, so $H$ is neither continuous nor elementary. It is in $L^2(B^1)$, because $H^2 \le 1$, and @thm:itoi-integral defines $\int_0^1 H \, dB$. The isometry gives
 $$ \mathbb{E} \Bigl( \int_0^1 \mathbf{1}_{\{B_s > 0\}} \, dB_s \Bigr)^2 = \int_0^1 \mathbb{P}(B_s > 0) \, ds = \frac12 . $$
-In the same way, with $\operatorname{sgn}(0) = -1$ and a fixed $T$, the process $Y = \operatorname{sgn}(B) \cdot B^T$ has the bracket $\langle Y \rangle_t = \int_0^{t \wedge T} \operatorname{sgn}(B_s)^2 \, ds = t \wedge T$, as for a Brownian motion stopped at $T$. So $Y^2 - t \wedge T$ is a local martingale (@thm:qvs-bracket), and since $Y \in \mathbb{H}^2$, @prop:qvs-h2-bracket gives $\mathbb{E} Y_t^2 = t \wedge T$. Chapter 4 shows that $Y$ is a Brownian motion stopped at $T$, and Chapter 9 relates $Y$ to $|B|$ and the local time of $B$ at $0$.
+In the same way, with $\operatorname{sgn}(0) = -1$ and a fixed $T$, the process $Y = \operatorname{sgn}(B) \cdot B^T$ has the bracket $\langle Y \rangle_t = \int_0^{t \wedge T} \operatorname{sgn}(B_s)^2 \, ds = t \wedge T$, as for a Brownian motion stopped at $T$. So $Y^2 - t \wedge T$ is a local martingale (@thm:qvs-bracket), and since $Y \in \mathbb{H}^2$, @prop:qvs-h2-bracket applied to $Y^t$ gives $\mathbb{E} Y_t^2 = t \wedge T$. Chapter 4 shows that $Y$ is a Brownian motion stopped at $T$, and Chapter 9 relates $Y$ to $|B|$ and the local time of $B$ at $0$.
 :::
 
 ::: check chk:itoi-l2

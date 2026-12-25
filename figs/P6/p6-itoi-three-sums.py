@@ -32,8 +32,9 @@ assert -1.2 < B.min() and B.max() < 1.2
 ALT = ("Two panels. The first one shows a ragged Brownian path on the interval from 0 to 1 that stays mostly above 0, "
        "rises to about 0.7 near the middle and ends near 0. The second one shows three rows of dots, joined by "
        "lines, against the number of intervals on a logarithmic scale from 10 to 1000: "
-       "the right sums start near 0.28, dip to about 0.23 at 20 intervals, jump to about 0.47 and then stay just "
-       "below the dashed line at 0.5; the left sums are the mirror image of the right sums in the level 0, so they stay just above the dashed line at -0.5; "
+       "the right sums start near 0.28, dip to about 0.23 at 20 intervals, jump to about 0.47 at 25 intervals and then "
+       "stay between about 0.39 and 0.48, below the dashed line at 0.5; the left sums are the mirror image of the "
+       "right sums in the level 0, so they stay between about -0.48 and -0.39, above the dashed line at -0.5; "
        "the middle sums stay near the dashed line at 0.")
 
 
