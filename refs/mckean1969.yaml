@@ -3,6 +3,7 @@ type: book
 authors: [Henry P. McKean]
 title: Stochastic Integrals
 publisher: Academic Press
+series: Probability and Mathematical Statistics 5
 year: 1969
-isbn: 978-1-4832-3054-2
+isbn: 978-0-12-483450-7
 note: A short book on the integral and the formula of Itô, with Brownian motion in several dimensions, Bessel processes and stochastic differential equations. Reprinted by the American Mathematical Society in 2005.

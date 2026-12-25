@@ -32,10 +32,10 @@ $$ \mathbb{E} \, e^{\theta (B_t - B_0)} = \frac{1}{\sqrt{2\pi t}} \int_{\mathbb{
 So $\mathbb{E} \, \mathcal{E}(\theta B)_t = 1$ for all $t$.
 :::
 
-The mean stays $1$, yet almost every path of $\mathcal{E}(B)$ tends to $0$. The median of $\mathcal{E}(B)_t = e^{B_t - t/2}$ for $B_0 = 0$ is $e^{-t/2}$, since $B_t$ has the median $0$; at $t = 4$ it is $0.1353$, while the mean is $1$. The mean is carried by rare paths that climb high. @fig:itof-exponential shows this, and @exr:itof-exp-sup computes the law of the maximum: $\mathbb{P}(\sup_t \mathcal{E}(B)_t > a) = 1/a$ for $a \ge 1$.
+The mean stays $1$, yet almost every path of $\mathcal{E}(B)$ tends to $0$. The median of $\mathcal{E}(B)_t = e^{B_t - t/2}$ for $B_0 = 0$ is $e^{-t/2}$, since $B_t$ has the median $0$; at $t = 4$ it is $0.1353$, while the mean is $1$. The mean is carried by rare paths that climb high. @fig:itof-exponential shows this, and @exr:itof-exp-sup computes the law of the maximum: $\mathbb{P}(\sup_t \mathcal{E}(B)_t \ge a) = 1/a$ for $a \ge 1$.
 
 ::: figure fig:itof-exponential {fig=p6-itof-exponential width=0.95}
-(a) Eight paths of $\mathcal{E}(B)_t = e^{B_t - t/2}$ on $[0, 4]$; most of them end near $0$, and one climbs above $3$. (b) The sample mean of $\mathcal{E}(B)_t$ over $4000$ paths (solid), which stays near $1$ within its standard error $((e^t - 1)/4000)^{1/2}$, $0.116$ at $t = 4$, and the median $e^{-t/2}$ (dashed), which falls to $0.1353$.
+(a) Eight paths of $\mathcal{E}(B)_t = e^{B_t - t/2}$ on $[0, 4]$; most of them end near $0$, and one climbs just above $3$. (b) The sample mean of $\mathcal{E}(B)_t$ over $4000$ paths (solid), which stays within two standard errors $((e^t - 1)/4000)^{1/2}$ of $1$ ($0.116$ at $t = 4$, where the sample mean is $0.87$), and the median $e^{-t/2}$ (dashed), which falls to $0.1353$.
 :::
 
 The exponential of $\theta B$ is a martingale for every $\theta$, and so is the exponential of $\int H \, dB$ for a bounded progressive $H$ (@exr:itof-exp-bounded). For an unbounded $H$ this can fail. The inverse distance of Section 3.6 is a positive local martingale whose mean falls, and so it is a stochastic exponential that is a strict local martingale. Indeed, by @thm:itof-exponential (1) every positive continuous local martingale $N$ with $N_0 = 1$ is $\mathcal{E}(L)$ for $L = \int N^{-1} \, dN$. This follows from the uniqueness for the equation $N = 1 + \int N \, dL$.

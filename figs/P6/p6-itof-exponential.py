@@ -22,12 +22,15 @@ SE = np.sqrt(np.expm1(TM) / 4000)
 assert int((P.max(axis=1) > 3).sum()) == 1 and P.max() < 3.5
 assert int((P[:, -1] < 0.3).sum()) >= 5
 assert round(math.exp(-2), 4) == 0.1353 and round(float(SE[-1]), 3) == 0.116
+assert np.all(np.abs(MEAN - 1) <= 2 * SE) and round(float(MEAN[-1]), 2) == 0.87
 assert np.all(np.abs(MEAN - 1) <= 3 * SE + 1e-12) and 0.8 < MEAN.min() and MEAN.max() < 1.1
 
-ALT = ("Two panels. The first one shows eight positive ragged paths that start at 1. Most of them sink toward 0 by "
-       "the time 4; one climbs above 3 near the middle and comes down again. The second one shows a slightly ragged "
-       "sample mean that stays between about 0.87 and 1.03, close to the level 1, and a dashed curve, the median, "
-       "that falls smoothly from 1 to about 0.14.")
+ALT = ("Two panels. The first one shows eight positive ragged paths that start at 1, with a dashed line at the "
+       "level 1. Most of them sink toward 0 by the time 4; one climbs just above 3 near the time 0.5 and comes "
+       "down again, and another rises again to about 1.9 shortly before the end. The second one shows a slightly "
+       "ragged sample mean that stays between about 0.87 and 1.03, close to the level 1, and ends near 0.87, and "
+       "a dashed curve, the median, that falls smoothly from 1 to about 0.14.")
+
 
 COLORS = ("series1", "series2", "series3", "series4", "series5", "series1", "series2", "series3")
 

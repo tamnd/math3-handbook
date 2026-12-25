@@ -2683,6 +2683,8 @@ symbols:
         meaning: 'the integer points of the group H of a quadratic form, as H_Z'
       - scope: N16/07-spectral-theory
         meaning: 'the closed span of the eigenfunctions of a system, as H_d, and its orthogonal complement, as H_c'
+      - scope: P6/03-ito-formula
+        meaning: 'the space-time polynomial H_n(t, x), the coefficient of \theta^n / n! in e^{\theta x - \theta^2 t / 2}'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -6632,6 +6634,8 @@ symbols:
         scope: P3/07-lindeberg-feller
       - scope: P4/13-donsker
         meaning: 'the number of the last step at which a walk of n steps meets or crosses 0, as L_n'
+      - scope: P6/03-ito-formula
+        meaning: 'the product Landau kernel L_n(z) = Q_n(z_1) ... Q_n(z_m) on \mathbb{R}^m'
   - latex: '\ell_n(.)'
     meaning: the log-likelihood of a sample of size n, the logarithm of the likelihood
     concept: log-likelihood

@@ -2,7 +2,7 @@
 title: "The chain rule fails"
 ---
 
-For a path $a$ in $C^1$ and $f$ in $C^1$, the chain rule of ordinary calculus gives $f(a(t)) = f(a(0)) + \int_0^t f'(a(s)) \, a'(s) \, ds$. The same holds for a continuous path of finite variation, with the Stieltjes integral $\int f'(a) \, da$ (@prop:bv-change-variables). Applied to a Brownian path with $f(x) = x^2$, it would give $B_t^2 = 2 \int_0^t B_s \, dB_s$. Section 2.5 found instead
+For a path $a$ in $C^1$ and $f$ in $C^1$, the chain rule of ordinary calculus gives $f(a(t)) = f(a(0)) + \int_0^t f'(a(s)) \, a'(s) \, ds$. The same holds for a continuous path of finite variation, with the Stieltjes integral $\int f'(a) \, da$. Indeed, for a partition $0 = t_0 < t_1 < \dots < t_n = t$, the mean value theorem and the continuity of $a$ give points $s_k$ in $[t_k, t_{k+1}]$ with $f(a(t_{k+1})) - f(a(t_k)) = f'(a(s_k)) \, (a(t_{k+1}) - a(t_k))$. The sum of these terms is $f(a(t)) - f(a(0))$ for every partition, and as the mesh tends to $0$ it tends to the Stieltjes integral, which exists by @thm:bv-rs-exists because $f'(a)$ is continuous. Applied to a Brownian path with $f(x) = x^2$, it would give $B_t^2 = 2 \int_0^t B_s \, dB_s$. Section 2.5 found instead
 $$ B_t^2 = 2 \int_0^t B_s \, dB_s + t , $$
 which is @eq:itoi-bdb. The extra term $t$ is the quadratic variation of $B$.
 

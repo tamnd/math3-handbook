@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.08pt" height="156.33pt" viewBox="0 0 378.08 156.33">
-<!-- figure p6-itof-bessel from figs/P6/p6-itof-bessel.py, function bessel; no label -->
-<metadata id="m3-figure">{"name": "p6-itof-bessel", "source": "figs/P6/p6-itof-bessel.py", "function": "bessel", "labels": [], "sha256": "5ae1723f0840bf64c4a0c4b9ad0688be34bd67f1ffa409aaaf6e29110e524b63", "alt": "Three ragged paths start together at the height 1. The path for dimension 2 dips to about 0.16 near the start and ends near 1.8, the path for dimension 3 stays just above it and ends near 1.85, and the path for dimension 5 stays above both and ends near 2.6. Three dashed curves rise from 1, the highest one for dimension 5."}</metadata>
+<!-- figure p6-itof-bessel from figs/P6/p6-itof-bessel.py, function bessel; fig:itof-bessel -->
+<metadata id="m3-figure">{"name": "p6-itof-bessel", "source": "figs/P6/p6-itof-bessel.py", "function": "bessel", "labels": ["fig:itof-bessel"], "sha256": "304b0c94ec95e67e578236b8206eece87ff03a0bedd5a0f2557f8693d0d1db3c", "alt": "Three ragged paths start together at the height 1 at the time 0. The paths for dimensions 2 and 3 stay close together, the one for dimension 2 just below; both fall to about 0.2 near the time 0.75 and then rise, ending near 1.8 and 1.85 at the time 2. The path for dimension 5 stays above both, with its lowest value about 0.7 near the time 0.75, and ends near 2.6. Three dashed curves rise from 1 to about 2.2, 2.6 and 3.3 at the time 2, labelled d = 2, d = 3 and d = 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

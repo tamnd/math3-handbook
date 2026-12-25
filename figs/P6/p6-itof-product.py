@@ -9,9 +9,10 @@ from mhb.figlib import figure
 XK, YK, DX, DY = 2.0, 1.4, 0.8, 0.6
 assert abs((XK + DX) * (YK + DY) - XK * YK - (XK * DY + YK * DX + DX * DY)) < 1e-12
 
-ALT = ("A rectangle in the corner of two axes, with the width x sub k and the height y sub k. A strip on its right "
-       "side, of width delta x, is labelled y sub k delta x. A strip on its top, of height delta y, is labelled x sub "
-       "k delta y. A small square in the upper right corner is labelled delta x delta y.")
+ALT = ("A rectangle in the corner of two axes, with the width x sub k and the height y sub k, labelled x sub k y "
+       "sub k. A strip on its right side, of width delta x, is labelled y sub k delta x. A strip on its top, of "
+       "height delta y, is labelled x sub k delta y. A small square sits in the upper right corner, labelled delta "
+       "x delta y just outside it. The axes are marked x sub k, x sub k plus 1, y sub k and y sub k plus 1.")
 
 
 def box(x0, y0, x1, y1):

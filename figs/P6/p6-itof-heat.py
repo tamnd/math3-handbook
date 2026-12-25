@@ -30,10 +30,12 @@ def level(c, sign):
     return [(round(float(t), 4), round(sign * math.sqrt(t + c), 4)) for t in t0 + (2 - t0) * np.linspace(0, 1, 121) ** 2]
 
 
-ALT = ("Two panels. The first one shows nested parabolas opening to the right in the plane of t and x, symmetric about "
-       "the t axis, and a ragged path that starts at the origin, dips a little below 0, then climbs to about 1.5 and "
-       "ends near 1.3 at the time 2. The second one shows the value B squared minus t along the path: it starts at 0, "
-       "falls to about -1.6 and comes back up to about -0.2.")
+ALT = ("Two panels. The first one shows nested parabolas opening to the right in the plane of t and x, symmetric "
+       "about the t axis, and a ragged path from the origin that rises to about 0.9, dips to about -0.2 near the "
+       "time 1.4, then climbs to about 1.5 and ends near 1.3 at the time 2. The second one shows the value B "
+       "squared minus t along the path, with a dashed line at 0: it starts at 0, stays mostly below 0, falls to "
+       "about -1.6 near the time 1.6, jumps up to about 0.3 near the time 1.9 and ends near -0.2.")
+
 
 
 @figure("p6-itof-heat", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

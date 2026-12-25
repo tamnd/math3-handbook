@@ -6,12 +6,12 @@ title: Solutions
 
 ::: answer chk:itof-opening
 1. The chain rule predicts $B_t^3 = B_0^3 + 3 \int_0^t B_s^2 \, dB_s$. With $f(x) = x^3$ and $f''(x) = 6x$, @eq:itof-one adds $\frac12 \int_0^t 6 B_s \, ds = 3 \int_0^t B_s \, ds$.
-2. For $x \in C^1$ the sum $\sum_k f''(x_{t_k}) (\Delta x_k)^2$ is at most $\max \lvert f'' \rvert \cdot \max_k \lvert \Delta x_k \rvert \cdot \sum_k \lvert \Delta x_k \rvert$, with the maximum of $\lvert f'' \rvert$ over the range of $x$. The last sum is at most $t \max \lvert x' \rvert$, and $\max_k \lvert \Delta x_k \rvert \to 0$ with the mesh.
+2. For $x \in C^1$ the sum $\sum_k f''(\xi_k) (\Delta x_k)^2$, with $\xi_k$ between $x_{t_k}$ and $x_{t_{k+1}}$, is at most $\max \lvert f'' \rvert \cdot \max_k \lvert \Delta x_k \rvert \cdot \sum_k \lvert \Delta x_k \rvert$, with the maximum of $\lvert f'' \rvert$ over the range of $x$. The last sum is at most $t \max \lvert x' \rvert$, and $\max_k \lvert \Delta x_k \rvert \to 0$ with the mesh.
 :::
 
 ::: answer chk:itof-product
 1. The process $e^t$ has finite variation, so its bracket with $B^2$ is $0$, and $d(B_t^2 e^t) = e^t (2 B_t \, dB_t + dt) + B_t^2 e^t \, dt = 2 e^t B_t \, dB_t + e^t (1 + B_t^2) \, dt$.
-2. $\langle M, A \rangle = 0$, so $M_t A_t = M_0 A_0 + \int_0^t M_s \, dA_s + \int_0^t A_s \, dM_s$, the integration by parts of a smooth function and a process of finite variation.
+2. $\langle M, A \rangle = 0$, so $M_t A_t = M_0 A_0 + \int_0^t M_s \, dA_s + \int_0^t A_s \, dM_s$, integration by parts as in ordinary calculus: the bracket term is $0$ because $A$ has finite variation.
 :::
 
 ::: answer chk:itof-formula
@@ -110,7 +110,7 @@ For the mean, $B_t = x + \sqrt t \, Z$ in law, so $\ln \lvert B_t \rvert - \frac
 
 ::: solution exr:itof-inverse-l2
 Let $p_t(y) = (2 \pi t)^{-3/2} e^{-\lvert y - x \rvert^2 / (2t)}$ be the density of $B_t$. Split $\mathbb{E} N_t^2 = \int \lvert y \rvert^{-2} p_t(y) \, dy$ at $\lvert y \rvert = 1/2$. Where $\lvert y \rvert \ge 1/2$ the integrand is at most $4 p_t(y)$, which contributes at most $4$. Where $\lvert y \rvert < 1/2$, $\lvert y - x \rvert \ge 1/2$, so $p_t(y) \le (2\pi t)^{-3/2} e^{-1/(8t)}$. With $u = 1/t$, the function $(u / 2\pi)^{3/2} e^{-u/8}$ is largest at $u = 12$, where it is $0.589$. And $\int_{\lvert y \rvert < 1/2} \lvert y \rvert^{-2} \, dy = 4\pi \cdot \frac12 = 2\pi$. So
-$$ \mathbb{E} N_t^2 \le 4 + 0.589 \cdot 2\pi \le 7.7 \qquad (t > 0), $$
+$$ \mathbb{E} N_t^2 \le 4 + 0.589 \cdot 2\pi \le 7.71 \qquad (t > 0), $$
 and $N_0 = 1$. A family bounded in $L^2$ is uniformly integrable. $N$ is a continuous local martingale and not a martingale by @prop:itof-inverse-strict; its mean $2\Phi(1/\sqrt t) - 1$ (@eq:qvs-inverse-norm-mean) falls to $0$.
 :::
 
@@ -169,4 +169,6 @@ example (x y : ℕ → ℝ) (n : ℕ) :
     rw [sum_range_succ, ← ih]
     ring
 ```
+
+The code was checked with Lean 4.36.0 and Mathlib.
 :::

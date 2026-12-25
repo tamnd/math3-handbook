@@ -21,10 +21,11 @@ R = {d: np.sqrt((X[:, :d] ** 2).sum(axis=1)) for d in (2, 3, 5)}
 assert all(R[d][0] == 1 for d in R) and min(R[d].min() for d in R) > 0.15 and max(R[d].max() for d in R) < 3
 assert np.all(R[2] <= R[3] + 1e-12) and np.all(R[3] <= R[5] + 1e-12)
 
-ALT = ("Three ragged paths start together at the height 1. The path for dimension 2 dips to about 0.16 near the "
-       "start and ends near 1.8, the path for dimension 3 stays just above it and ends near 1.85, and the path for "
-       "dimension 5 stays above both and ends near 2.6. Three dashed curves rise from 1, the highest one for "
-       "dimension 5.")
+ALT = ("Three ragged paths start together at the height 1 at the time 0. The paths for dimensions 2 and 3 stay "
+       "close together, the one for dimension 2 just below; both fall to about 0.2 near the time 0.75 and then "
+       "rise, ending near 1.8 and 1.85 at the time 2. The path for dimension 5 stays above both, with its lowest "
+       "value about 0.7 near the time 0.75, and ends near 2.6. Three dashed curves rise from 1 to about 2.2, 2.6 "
+       "and 3.3 at the time 2, labelled d = 2, d = 3 and d = 5.")
 
 COLOR = {2: "series1", 3: "series2", 5: "series3"}
 
