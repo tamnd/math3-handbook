@@ -87,7 +87,7 @@ Let $p$ be an odd prime with a primitive root $g$, and write each unit as $y = g
 :::
 
 ::: exercise exr:owfn-weak-strong {level=4 source=goldreich2001}
-Prove @prop:owfn-weak-strong, as in [@goldreich2001, Section 2.3]. Let $\mathcal{A}$ invert $g$ with probability $\delta \ge 1/q(\lambda)$ for infinitely many $\lambda$. Call $x$ good if, for some place $i$, the tuple with $f(x)$ at place $i$ and $f$ of uniform words elsewhere is inverted with probability at least $\delta/(2t)$.
+Prove @prop:owfn-weak-strong, as in [@goldreich2001, Section 2.3]. Let $\mathcal{A}$ invert $g$ with probability $\delta \ge 1/q(\lambda)$ for infinitely many $\lambda$. Call $x$ good if, for some place $i$, the tuple with $f(x)$ at place $i$ and $f$ of uniform words elsewhere is inverted with probability at least $1/(2t\,q(\lambda))$.
 
 1. Give an inverter for $f$ that succeeds on each good $x$ with probability at least $1 - e^{-\lambda}$.
 2. Show that the good words have probability at least $1 - 1/(2p(\lambda))$ for these $\lambda$, when $\lambda$ is large. Bound $\Pr[\mathcal{A} \text{ wins}]$ by the cases that some $x_i$ is bad and that all are good.
