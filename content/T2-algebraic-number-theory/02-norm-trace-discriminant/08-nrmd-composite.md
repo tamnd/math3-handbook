@@ -8,7 +8,7 @@ Let $K$ and $L$ be number fields in $\mathbb{C}$ whose integers we know. This se
 
 If $x_1, \dots, x_k$ and $w_1, \dots, w_l$ are integral bases of $K$ and $L$, then the products $x_iw_j$ span $KL$ over $\mathbb{Q}$. They are a basis exactly when $[KL : \mathbb{Q}] = kl$. They are integers, but they need not span all of $\mathcal{O}_{KL}$.
 
-::: theorem thm:nrmd-composite (Integers of a compositum)
+::: theorem thm:nrmd-composite (Integers of a compositum) {lean="none: this library has the discriminant formula only up to sign, and not the integral basis of products"}
 Let $K$ and $L$ be number fields of degrees $k$ and $l$ with $[KL : \mathbb{Q}] = kl$ and $\gcd(d_K, d_L) = 1$. Let $x_1, \dots, x_k$ be an integral basis of $K$ and $w_1, \dots, w_l$ one of $L$. Then the $kl$ products $x_iw_j$ are an integral basis of $KL$, and
 $$ d_{KL} = d_K^{\,l}\, d_L^{\,k} . $$ {#eq:nrmd-composite}
 :::
@@ -31,9 +31,6 @@ is an algebraic integer, and it is in $L$. So $d_Ky_i = \sum_j \frac{d_Kc_{ij}}{
 *The discriminant.* Let $\rho_1, \dots, \rho_l$ be the embeddings of $L$. For $x, x' \in K$ and $w, w' \in L$ the sum over all pairs gives
 $$ \operatorname{Tr}_{KL/\mathbb{Q}}(xw \cdot x'w') = \sum_{h,g} \sigma_h(xx')\,\rho_g(ww') = \operatorname{Tr}_{K/\mathbb{Q}}(xx')\operatorname{Tr}_{L/\mathbb{Q}}(ww') . $$
 So the trace matrix of the products is the [[kronecker-product|Kronecker product]] $A \otimes B$ of the two trace matrices $A$ and $B$, of size $k$ and $l$. We have $A \otimes B = (A \otimes I_l)(I_k \otimes B)$. The second factor is block diagonal with $k$ blocks $B$. The first is block diagonal with $l$ blocks $A$ after the same change of order of the rows and of the columns. So the determinant is $\det(A)^l\det(B)^k = d_K^{\,l}d_L^{\,k}$. This is @eq:nrmd-composite.
-:::
-
-::: lean thm:nrmd-composite
 :::
 
 The last part of the proof did not use $\gcd(d_K, d_L) = 1$. So when $[KL : \mathbb{Q}] = kl$, the products always have the discriminant $d_K^{\,l}d_L^{\,k}$, and $d_{KL}$ is a quotient of it by a square. The middle part gives more too: the number $r$ always divides $\gcd(d_K, d_L)$.

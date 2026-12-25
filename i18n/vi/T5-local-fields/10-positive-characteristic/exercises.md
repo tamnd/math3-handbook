@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/10-positive-characteristic/exercises.md
-source_hash: "42101e3b"
+source_hash: "75004aec"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,6 +109,9 @@ Cho $q$ lẻ, và cho $g \in \mathbb{F}_q[t]$ là một đa thức monic bậc $
 
 ::: exercise exr:lpos-lean {level=2 lean=true}
 Trong Lean, hãy chứng minh rằng một dạng bậc $d \geq 1$ có nhiều hơn $d$ biến trên một trường hữu hạn có một nghiệm không tầm thường. Mathlib có định lý Chevalley-Warning với tên `char_dvd_card_solutions`.
+:::
+
+::: lean exr:lpos-lean
 :::
 
 ## Thảo luận

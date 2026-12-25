@@ -18,6 +18,9 @@ $$ E_{1k} \, A \, E_{l1} = a_{kl} E_{11} \in J , $$
 so each entry of $A$ lies in $I$, and $J \subseteq M_n(I)$. Conversely, for $A \in M_n(I)$ each term of $A = \sum_{k,l} E_{k1}(a_{kl} E_{11}) E_{1l}$ lies in $J$, so $M_n(I) \subseteq J$.
 :::
 
+::: lean prop:artw-matrix-ideals
+:::
+
 So the two-sided ideals of $M_2(\mathbb{Z})$ are the $M_2(n\mathbb{Z})$ with $n \geq 0$, and they are ordered like the ideals of $\mathbb{Z}$ (@fig:artw-two-sided). The left ideals are many more. The matrices whose rows lie in $\mathbb{Z} \cdot (1, 2)$ form a left ideal, by the argument of @prop:artw-left-ideals, and it is not of the form $M_2(I)$.
 
 ::: figure fig:artw-two-sided {fig=a6-artw-two-sided width=0.9}
@@ -59,6 +62,9 @@ Let $R$ be a simple ring with a minimal left ideal $L$. Then $R$ is a semisimple
 
 ::: proof
 For $r \in R$ the map $L \to R$, $x \mapsto xr$, is a map of left modules with image $Lr$. Its kernel is $0$ or $L$, since $L$ is simple. So $Lr$ is $0$ or isomorphic to $L$. The sum $\sum_{r \in R} Lr$ is a left ideal, and it is closed under right multiplication, since $(Lr)s = L(rs)$. So it is a two-sided ideal. It contains $L = L \cdot 1 \neq 0$, so it is $R$. Thus ${}_R R$ is a sum of simple submodules, each isomorphic to $L$, and $R$ is semisimple. By @thm:ssm-equivalent and @cor:ssm-ring-finite, $R$ is a finite direct sum of some of the $Lr$, so $R \cong L^n$. The last statement is @cor:ssm-ring-finite.
+:::
+
+::: lean lem:artw-minimal-semisimple
 :::
 
 ::: check chk:artw-simple-rings

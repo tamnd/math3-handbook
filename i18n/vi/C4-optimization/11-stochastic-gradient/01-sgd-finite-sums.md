@@ -1,7 +1,7 @@
 ---
 title: "Tổng hữu hạn và gradient ngẫu nhiên"
 source: content/C4-optimization/11-stochastic-gradient/01-sgd-finite-sums.md
-source_hash: "1df770ba"
+source_hash: "ea3da37e"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ $$ \nabla f_i(x) = -\frac{y_i}{1 + e^{m_i}} \, a_i + \lambda x , \qquad \nabla^2
 
 Gradient của một số hạng là một bội của $a_i$, cộng với phần của số hạng phạt. Một mẫu có lề lớn chỉ dịch chuyển $x$ một chút.
 
-::: proposition prop:sgd-logistic-convex (Hồi quy logistic là lồi và trơn)
+::: proposition prop:sgd-logistic-convex (Hồi quy logistic là lồi và trơn) {lean="none: hằng số trơn của tổng cần giá trị riêng lớn nhất của một ma trận, điều dài để liên hệ với tính trơn trong Lean"}
 Mỗi số hạng $f_i$ của @eq:sgd-logistic là lồi và L-trơn với hằng số $\lVert a_i \rVert^2/4 + \lambda$. Tổng $f$ là L-trơn với $L = \lambda_{\max}(A^{\mathsf T} A)/(4n) + \lambda$, trong đó $A$ có các hàng $a_i$. Khi $\lambda > 0$, mỗi $f_i$ và cả $f$ đều lồi mạnh với môđun $\lambda$.
 :::
 

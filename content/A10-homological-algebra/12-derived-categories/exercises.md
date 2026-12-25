@@ -98,3 +98,6 @@ example {C : Type u} [Category.{v} C] [Abelian C] [HasDerivedCategory.{w} C]
   sorry
 ```
 :::
+
+::: lean exr:dcat-lean-localization
+:::

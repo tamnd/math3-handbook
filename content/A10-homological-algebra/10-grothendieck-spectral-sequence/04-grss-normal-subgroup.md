@@ -42,7 +42,7 @@ For example let $N$ act on $A$ as the identity. Then $Q$ acts on $H^1(N, A) = \o
 
 Let $f$ be a cochain of $Q$ with values in $A^N$. We compose it with $G \to Q$ and get a cochain of $G$ with values in $A$. This defines the *inflation* $\operatorname{inf}\colon H^n(Q, A^N) \to H^n(G, A)$.
 
-::: corollary cor:grss-inflation-restriction (Inflation-restriction sequence)
+::: corollary cor:grss-inflation-restriction (Inflation-restriction sequence) {lean="none: Mathlib has only the first three terms, in degree one"}
 Let $n \geq 1$, and let $H^q(N, A) = 0$ for $0 < q < n$. Then
 $$ 0 \to H^n(Q, A^N) \xrightarrow{\ \operatorname{inf}\ } H^n(G, A) \xrightarrow{\ \operatorname{res}\ } H^n(N, A)^Q \xrightarrow{\ d_{n+1}\ } H^{n+1}(Q, A^N) \xrightarrow{\ \operatorname{inf}\ } H^{n+1}(G, A) $$ {#eq:grss-inflation-restriction}
 is exact. In particular this holds for $n = 1$ without a condition on $A$.

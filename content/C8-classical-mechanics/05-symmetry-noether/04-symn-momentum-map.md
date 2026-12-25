@@ -15,6 +15,9 @@ The **momentum map** of the action is the map $J \colon TQ \to \mathfrak{g}^*$ i
 $$ \langle J(p, v), \xi\rangle = \Bigl\langle\frac{\partial L}{\partial v}(p, v), \xi_Q(p)\Bigr\rangle , \qquad \xi \in \mathfrak{g} . $$ {#eq:symn-momentum-map}
 :::
 
+::: lean def:symn-momentum-map
+:::
+
 For each $\xi$ the number $\langle J, \xi\rangle$ is the function $I_{\xi_Q}$ of @def:symn-noether-integral. The definition does not need that $G$ keeps $L$. The next theorem does.
 
 ::: theorem thm:symn-momentum-map (The momentum map is constant on motions)
@@ -23,6 +26,9 @@ Let $G$ act on $Q$ and keep $L$. Then $J$ is constant along each motion of $(Q, 
 
 ::: proof
 Fix $\xi \in \mathfrak{g}$. By @thm:lgp-exponential, $s \mapsto \exp(s\xi)$ is a one-parameter subgroup of $G$. So $h_s(p) = \exp(s\xi) \cdot p$ is a one-parameter group of symmetries with the generator $\xi_Q$. By @thm:symn-noether, $\langle J, \xi\rangle$ is constant along each motion. This holds for all $\xi$ in a basis of $\mathfrak{g}$, and these numbers determine $J$.
+:::
+
+::: lean thm:symn-momentum-map
 :::
 
 ::: example ex:symn-so2 (Rotations of the plane)
@@ -42,6 +48,9 @@ Let $G$ act on $Q$ and keep $L$, and let $g \cdot (p, v)$ be the tangent lift of
 $$ \langle J(g \cdot (p, v)), \xi\rangle = \langle J(p, v), \mathrm{Ad}_{g^{-1}}\xi\rangle , \qquad g \in G , \ \xi \in \mathfrak{g} . $$ {#eq:symn-equivariance}
 :::
 
+::: lean prop:symn-equivariance
+:::
+
 In plain words: first act on the state with $g$ and then take $J$, or first take $J$ and then act with $g$ on $\mathfrak{g}^*$. The result is the same. You prove this in @exr:symn-equivariance. For a commutative group $\mathrm{Ad}_g$ is the identity, and $J$ does not change at all. This is the case in @ex:symn-so2.
 
 ::: proposition prop:symn-so3 (The momentum map of the rotations is the angular momentum)
@@ -56,6 +65,9 @@ $$ \langle J, \hat{\mathbf{w}}\rangle = \sum_i m_i\mathbf{v}_i \cdot (\mathbf{w}
 This is the first formula. The second one holds since $(R\mathbf{a}) \times (R\mathbf{b}) = R(\mathbf{a} \times \mathbf{b})$ for $R \in SO(3)$. If $U$ is invariant, $SO(3)$ keeps $L$, and @thm:symn-momentum-map gives the last statement.
 :::
 
+::: lean prop:symn-so3
+:::
+
 The second formula agrees with @eq:symn-equivariance. For matrices $R^{-1}\hat{\mathbf{w}}R$ is the hat of $R^{-1}\mathbf{w}$, and $\mathbf{M} \cdot R^{-1}\mathbf{w} = R\mathbf{M} \cdot \mathbf{w}$. The proposition also explains why an angular momentum is a vector only in dimension $3$. In $\mathbb{R}^n$ it is an element of the dual of $\mathfrak{so}(n)$, which has the dimension $n(n-1)/2$.
 
 ## The ten integrals
@@ -68,6 +80,9 @@ Let $Q \subseteq (\mathbb{R}^3)^N$ be the set of positions without collisions. L
 1. If the law is Galilean invariant (@prop:nwtn-galilean-invariance), then $U(R\mathbf{x}_1 + \mathbf{b}, \dots, R\mathbf{x}_N + \mathbf{b}) = U(\mathbf{x}_1, \dots, \mathbf{x}_N)$ for all $R \in SO(3)$ and $\mathbf{b} \in \mathbb{R}^3$.
 2. If $U$ has this property, then the components of $\mathbf{P}$ and $\mathbf{M}$ and the energy $E = T + U$ are constant along each motion. They are seven functions on $TQ$.
 3. The three components of $\mathbf{K} = m\mathbf{X} - t\mathbf{P}$ are also constant along each motion, where $m = \sum_i m_i$ and $\mathbf{X}$ is the center of mass. They depend on $t$, and $\mathbf{K} = m\mathbf{X}(0)$.
+:::
+
+::: lean prop:symn-ten-integrals
 :::
 
 You prove this in @exr:symn-ten-integrals. The boosts give $\mathbf{K}$, as @prop:symn-boost will show. The hypothesis is a potential. For forces without a potential we still have parts of the result. If the forces come in pairs $\mathbf{F}_{ji} = -\mathbf{F}_{ij}$, then $\mathbf{P}$ and $\mathbf{K}$ are constant (@prop:nwtn-momentum). If each $\mathbf{F}_{ij}$ also points along the line through the two points, then $\mathbf{M}$ is constant, since the torques of a pair add to $(\mathbf{x}_i - \mathbf{x}_j) \times \mathbf{F}_{ij} = \mathbf{0}$. The energy needs more: friction between two points along their line keeps $\mathbf{P}$, $\mathbf{K}$ and $\mathbf{M}$, but $E$ falls.

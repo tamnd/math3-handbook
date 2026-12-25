@@ -1,7 +1,7 @@
 ---
 title: "FISTA"
 source: content/C4-optimization/10-proximal-methods/05-prox-fista.md
-source_hash: "8ec410ac"
+source_hash: "e2c2f57d"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ x_{k+1} = \operatorname{prox}_{g/L} \Big( y_k - \frac1L \nabla f(y_k) \Big) ,
 
 Tên này viết tắt của thuật toán co rút và lấy ngưỡng lặp nhanh (fast iterative shrinkage-thresholding algorithm). Với $g = 0$ nó là @eq:nest-agd. Với lasso, dòng đầu là bước @eq:prox-ista lấy tại $y_k$. Vậy một bước của FISTA tốn cùng các tích với $A$ và $A^{\mathsf T}$ như một bước của ISTA, cộng thêm $O(n)$ cho động lượng.
 
-::: theorem thm:prox-fista-rate (Tốc độ của FISTA)
+::: theorem thm:prox-fista-rate (Tốc độ của FISTA) {lean="none: Mathlib không có tốc độ hội tụ cho các phương pháp tăng tốc"}
 Cho $f$ lồi và L-trơn, cho $g$ chính thường, lồi và đóng, và cho $x^*$ cực tiểu hóa $F = f + g$. Khi đó các điểm lặp của @eq:prox-fista thỏa mãn, với $k \ge 1$,
 $$ F(x_k) - F^* \le \frac{2L \lVert x_0 - x^* \rVert^2}{(k + 1)^2} . $$ {#eq:prox-fista-rate}
 :::
@@ -30,7 +30,7 @@ Theo cận dưới của @thm:nest-lower-convex, vì $g = 0$ thuộc lớp này,
 
 Giống phương pháp Nesterov, FISTA không phải là một phương pháp giảm: các giá trị $F(x_k)$ có thể tăng lên. Khởi động lại thích nghi (@alg:nest-restart) bỏ động lượng ở mỗi bước mà giá trị tăng.
 
-::: algorithm alg:prox-fista (FISTA với khởi động lại thích nghi)
+::: algorithm alg:prox-fista (FISTA với khởi động lại thích nghi) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, toán tử $\operatorname{prox}_{\lambda g}$, hằng số $L$, một điểm xuất phát $x_0$ và một số bước $n$.
 1. đặt $x = y = x_0$ và $t = 1$
 2. với $k = 0, 1, \dots, n - 1$:

@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu mạnh"
 source: content/C4-optimization/04-lagrange-duality/04-ldual-strong.md
-source_hash: "fde6bef5"
+source_hash: "deb7d82d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Khi $\mathcal{G}$ lồi, định lý siêu phẳng tựa đặt một đường 
 
 ## Định lý
 
-::: theorem thm:ldual-strong-duality (Đối ngẫu mạnh cho các bài toán lồi)
+::: theorem thm:ldual-strong-duality (Đối ngẫu mạnh cho các bài toán lồi) {lean="none: Mathlib không có định lý đối ngẫu mạnh cho bài toán quy hoạch lồi"}
 Cho $f, g_1, \dots, g_m \colon \mathbb{R}^n \to \mathbb{R}$ lồi, cho các ràng buộc đẳng thức là $Ax = b$ với một ma trận $A$ cỡ $p \times n$, và giả sử có một $\bar x$ với $A \bar x = b$ và $g_i(\bar x) < 0$ với mọi $i$. Nếu $p^*$ hữu hạn, thì $d^* = p^*$, và bài toán đối ngẫu có một cặp tối ưu.
 :::
 

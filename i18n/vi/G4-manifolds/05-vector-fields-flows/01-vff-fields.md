@@ -1,7 +1,7 @@
 ---
 title: Trường vectơ trên đa tạp
 source: content/G4-manifolds/05-vector-fields-flows/01-vff-fields.md
-source_hash: "8b07a34b"
+source_hash: "e323de33"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong N2, một trường vectơ trên một tập mở $U$ của $\mathbb{R}^n$
 
 ::: definition def:vff-vector-field (Trường vectơ)
 Cho $M$ là một đa tạp trơn với phân thớ tiếp xúc $\pi \colon TM \to M$. Một **trường vectơ trên đa tạp** $M$ là một ánh xạ $X \colon M \to TM$ với $\pi \circ X = \mathrm{id}_M$. Như vậy $X$ gán cho mỗi điểm $p$ một vectơ tiếp xúc $X_p \in T_pM$. Nó là một **trường vectơ trơn** khi $X$ trơn với tư cách một ánh xạ giữa các đa tạp $M$ và $TM$. Các trường vectơ trơn trên $M$ tạo thành một không gian vectơ $\mathfrak{X}(M)$.
+:::
+
+::: lean def:vff-vector-field
 :::
 
 Tổng và tích với số được lấy tại từng điểm: $(X + Y)_p = X_p + Y_p$ và $(cX)_p = c X_p$. Ta cũng có thể nhân với một hàm trơn, $(fX)_p = f(p) X_p$. Một điểm với $X_p = 0$ là một không điểm của $X$. Một trường không có không điểm được gọi là không triệt tiêu tại điểm nào.

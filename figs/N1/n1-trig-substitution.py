@@ -16,7 +16,7 @@ area = sum(math.sqrt(1 - ((k + 0.5) / n) ** 2) for k in range(n)) / n
 assert abs(area - math.pi / 4) < 1e-5 and abs(math.pi / 4 - 0.785) < 1e-3
 
 
-@figure("n1-trig-substitution", size=(FULL, 2.2), panels=2, aspect="equal", alt="Left: a unit circle with a point at angle theta = 0.7 and the right triangle under it, with the vertical side x = sin theta and the horizontal side cos theta = square root of 1 minus x squared. Right: the quarter disk under the curve y = square root of 1 minus x squared from 0 to 1, shaded, with the area pi over 4.")
+@figure("n1-trig-substitution", size=(FULL, 2.2), panels=2, aspect="equal", alt="Left: a quarter of the unit circle with a point at angle theta = 0.7 and the right triangle under it, with the vertical side x = sin theta and the horizontal side cos theta = square root of 1 minus x squared. Right: the quarter disk under the curve y = square root of 1 minus x squared from 0 to 1, shaded, with the area pi over 4.")
 def trig_substitution(p, q):
     p.axes(-0.2, 1.15, -0.2, 1.15, xlabel="", ylabel="", xticks=[1], yticks=[1])
     p.arc((0, 0), 1, 0, 90, color="muted", width=style.CONSTR)

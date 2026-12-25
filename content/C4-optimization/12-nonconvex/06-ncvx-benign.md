@@ -20,7 +20,7 @@ A point $x$ of the sphere is a critical point of $R$ on the sphere if the deriva
 $$ \nabla_S R(x) = 2 \big( Ax - R(x) x \big) , $$ {#eq:ncvx-sphere-gradient}
 is the gradient of $R$ on the sphere. We test the second order along great circles: a critical point $x$ is a strict saddle of the maximization if some great circle through $x$ has $R$ with a positive second derivative at $x$.
 
-::: theorem thm:ncvx-rayleigh-landscape (The Rayleigh quotient is benign)
+::: theorem thm:ncvx-rayleigh-landscape (The Rayleigh quotient is benign) {lean="none: the critical points on the sphere need Lagrange multipliers and the spectral theorem in a form that is long to use"}
 Let $A$ be symmetric with the distinct eigenvalues $\lambda_1 > \lambda_2 > \dots > \lambda_n$ and the unit eigenvectors $v_1, \dots, v_n$. On the unit sphere:
 
 1. the critical points of $R(x) = x^{\mathsf T} A x$ are the $2n$ points $\pm v_i$;
@@ -48,7 +48,7 @@ The Rayleigh quotient of the matrix $A$ with the rows $(2, 1, 0)$, $(1, 3, 1)$ a
 
 Projected gradient ascent on the sphere takes the step $t$ along @eq:ncvx-sphere-gradient and returns to the sphere: $x \leftarrow y/\lVert y \rVert$ with $y = x + 2t(Ax - R(x)x)$. Let $R(x) > 0$, and take the step $t = 1/(2R(x))$. Then $y = Ax/R(x)$, and the step is $x \leftarrow Ax/\lVert Ax \rVert$, the power method.
 
-::: algorithm alg:ncvx-power (The power method)
+::: algorithm alg:ncvx-power (The power method) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Input: a symmetric matrix $A$, a start $x_0 \ne 0$ and a tolerance $\varepsilon > 0$.
 1. set $x = x_0/\lVert x_0 \rVert$
 2. repeat:
@@ -86,7 +86,7 @@ Let $M$ be an $m \times n$ matrix and $r \ge 1$. Write a matrix of rank at most 
 $$ f(U, V) = \lVert U V^{\mathsf T} - M \rVert_F^2 . $$ {#eq:ncvx-factorization}
 The Eckart-Young-Mirsky theorem gives the minimum: the truncated singular value decomposition $M_r = \sum_{i \le r} \sigma_i u_i v_i^{\mathsf T}$. The function $f$ is not convex, and its minimizers are not isolated: $(UG, VG^{-\mathsf T})$ has the same value for every invertible $r \times r$ matrix $G$.
 
-::: proposition prop:ncvx-baldi-hornik (Baldi and Hornik)
+::: proposition prop:ncvx-baldi-hornik (Baldi and Hornik) {lean="none: Mathlib has no results on the landscape of matrix factorization, and the proof needs the singular value decomposition"}
 Let the nonzero singular values of $M$ be distinct, and let $r$ be at most the rank of $M$. Every local minimizer $(U, V)$ of @eq:ncvx-factorization is a global minimizer, with $UV^{\mathsf T} = M_r$. At every other critical point, $UV^{\mathsf T} = \sum_{i \in I} \sigma_i u_i v_i^{\mathsf T}$ for a set $I$ of at most $r$ indices other than $\{1, \dots, r\}$, and the point is a saddle point.
 :::
 

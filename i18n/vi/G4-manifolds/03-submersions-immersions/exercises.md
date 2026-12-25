@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/03-submersions-immersions/exercises.md
-source_hash: "744c69b0"
+source_hash: "398b3a63"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,4 +102,7 @@ example {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] {n : ℕ}
     ContMDiff (𝓡 n) 𝓘(ℝ, E) ∞ ((↑) : sphere (0 : E) 1 → E) := by
   sorry
 ```
+:::
+
+::: lean exr:sie-lean
 :::

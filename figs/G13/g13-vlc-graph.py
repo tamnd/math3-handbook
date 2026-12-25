@@ -7,9 +7,10 @@ u = lambda x: x * x
 PTS = [(x / 40, u(x / 40)) for x in range(-60, 61)]
 assert PTS[60] == (0, 0) and PTS[0][1] == PTS[-1][1] == 2.25
 
-ALT = ("Left, two axes and a parabola, which is a closed curve in the plane. Right, a diagonal line. At the place of the zeros the "
-       "vertical axis has two points, one above the other. The line goes through the lower point, which is filled. The upper one "
-       "is an open circle.")
+ALT = ("Left, two axes and a parabola, which is a closed curve in the plane. Right, a diagonal line. A vertical axis "
+       "stands at the far right. At the place of the zero it has two filled points, o_1 below and o_2 above. The "
+       "diagonal line goes through the filled point (0, o_1). Just above this point is an open circle, the point (0, "
+       "o_2).")
 
 
 @figure("g13-vlc-graph", size=(FULL, 2.3), alt=ALT)

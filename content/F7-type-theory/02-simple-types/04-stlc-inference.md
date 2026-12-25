@@ -65,6 +65,9 @@ Input: a closed pure term $M$. Output: the principal type of $M$, or the answer 
 8. Go to step 2.
 :::
 
+::: lean alg:stlc-infer
+:::
+
 Step 5 is the step that solves for a variable, and the test in it is the occurs check. The equation $t_1 = t_1 \to t_2$ of the term $\lambda x.x x$ fails there: no tree equals a tree that has it as a proper part. Steps 4 to 7 are the function `Unify`, which writes a line of its log at each step: "drop" for step 4, "put" for step 5, "split" for step 6 and "fail".
 
 ```go file=examples/F7/stlc/infer.go region=stlc-unify

@@ -1,7 +1,7 @@
 ---
 title: Nhóm tới hạn của một đồ thị
 source: content/A6-modules/04-pid-modules-at-work/04-pidm-critical.md
-source_hash: "2f8a1fd3"
+source_hash: "254071fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho $G$ là một đồ thị liên thông với các đỉnh $1, \dots, n$, kh�
 
 ::: definition def:pidm-chip-firing (Bắn chip)
 **Bắn** một đỉnh $v$ của $G$ là chuyển một chip từ $v$ đi dọc theo mỗi cạnh tại $v$: $v$ mất $\deg v$ chip, và mỗi đỉnh kề của $v$ nhận thêm một chip. Trên các cấu hình, việc bắn $v$ là ánh xạ $c \mapsto c - Le_v$. Một quá trình bắn lặp đi lặp lại được gọi là **bắn chip**.
+:::
+
+::: lean def:pidm-chip-firing
 :::
 
 Nếu đỉnh $v$ bắn $f_v$ lần, theo thứ tự bất kỳ, thì kết quả là $c - Lf$ với $f = (f_1, \dots, f_n)$, vì các bước chuyển cộng dồn lại. Tổng số chip được giữ nguyên, vì các cột của $L$ có tổng bằng $0$. @fig:pidm-chip-firing thực hiện năm lần bắn trên chu trình $C_5$.
@@ -28,6 +31,9 @@ Cố định một đỉnh $q$, và cho $L_q$ là ma trận $L$ sau khi xóa hà
 
 ::: definition def:pidm-critical-group (Nhóm tới hạn)
 **Nhóm tới hạn** của $G$ là $K(G) = \mathbb{Z}^{n-1} / L_q\mathbb{Z}^{n-1}$.
+:::
+
+::: lean def:pidm-critical-group
 :::
 
 ::: theorem thm:pidm-critical-order (Cấp của nhóm tới hạn) {lean="none: chứng minh cần định lý cây ma trận, mà Mathlib không có"}

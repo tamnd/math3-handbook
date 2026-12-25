@@ -1,7 +1,7 @@
 ---
 title: Định lý phần tử nguyên thủy
 source: content/A5-galois-theory/04-separability-normality/06-sepn-primitive.md
-source_hash: "8752962e"
+source_hash: "cccff2b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $L/K$ là một mở rộng. Một phần tử $\gamma \in L$ với $L = K(\
 
 ::: theorem thm:sepn-primitive-element (Định lý phần tử nguyên thủy)
 Mọi mở rộng hữu hạn tách được $L/K$ đều có một phần tử nguyên thủy. Chính xác hơn, cho $L = K(\alpha, \beta)$ hữu hạn với $\beta$ tách được trên $K$, và cho $K$ vô hạn. Khi đó $L = K(\alpha + c\beta)$ với mọi $c \in K$ trừ hữu hạn giá trị.
+:::
+
+::: lean thm:sepn-primitive-element
 :::
 
 Đây là **định lý phần tử nguyên thủy**. Trong phần thứ hai, chỉ $\beta$ cần tách được; $\alpha$ có thể là một phần tử đại số bất kỳ.

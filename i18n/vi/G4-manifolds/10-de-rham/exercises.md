@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/10-de-rham/exercises.md
-source_hash: "3f024774"
+source_hash: "c69b8450"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,4 +116,7 @@ example (f : ℝ → ℝ) (s : Set ℝ) (hs : IsOpen s) (hc : IsPreconnected s)
     (hx : x ∈ s) (hy : y ∈ s) : f x = f y := by
   sorry
 ```
+:::
+
+::: lean exr:drc-lean
 :::

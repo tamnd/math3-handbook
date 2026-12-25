@@ -13,6 +13,9 @@ $$ R_1 = \{1, \dots, \lambda_1\}, \quad R_2 = \{\lambda_1 + 1, \dots, \lambda_1 
 The **Young subgroup** $S_\lambda$ is the subgroup of the permutations $\sigma \in S_n$ with $\sigma(R_i) = R_i$ for $i = 1, \dots, k$.
 :::
 
+::: lean def:symr-young-subgroup
+:::
+
 A permutation in $S_\lambda$ is a list of permutations of the blocks, one for each block. So $S_\lambda \cong S_{\lambda_1} \times \dots \times S_{\lambda_k}$, and $|S_\lambda| = \lambda_1! \cdots \lambda_k!$. For example, $S_{(n)} = S_n$, $S_{(1^n)} = 1$, and $S_{(2, 2)} = \{1, (1\ 2), (3\ 4), (1\ 2)(3\ 4)\}$. If $B_1, \dots, B_k$ are any blocks that cut $\{1, \dots, n\}$ with $|B_i| = \lambda_i$, choose $s \in S_n$ with $s(R_i) = B_i$. Then the stabilizer of all the $B_i$ is $sS_\lambda s^{-1}$. So the order of the blocks and the choice of their entries change $S_\lambda$ only by a conjugate.
 
 ## Tabloids
@@ -21,6 +24,9 @@ A filling of the diagram of $\lambda$ puts the numbers $1, \dots, n$ into its bo
 
 ::: definition def:symr-tabloid (Tabloid)
 Two fillings of $\lambda$ are row equivalent if each row of one holds the same set of numbers as the same row of the other. A **tabloid** of shape $\lambda$ is a class of row equivalent fillings. We write $\{t\}$ for the tabloid of a filling $t$.
+:::
+
+::: lean def:symr-tabloid
 :::
 
 So a tabloid is a list $(T_1, \dots, T_k)$ of disjoint sets with $|T_i| = \lambda_i$ that cover $\{1, \dots, n\}$: the rows of a filling, with no order inside a row. We draw it as the filling with lines between the rows only. The rule $\sigma\{t\} = \{\sigma t\}$ is well defined, since $\sigma$ maps equal rows to equal rows. The number of tabloids of shape $\lambda$ is the multinomial coefficient
@@ -35,6 +41,9 @@ The six tabloids of shape $(2, 2)$. Each is a choice of the two numbers of the t
 
 ::: definition def:symr-permutation-module (Young permutation module)
 The **Young permutation module** $M^\lambda$ is the permutation representation of $S_n$ on the tabloids of shape $\lambda$, over $\mathbb{C}$ (@def:rgal-permutation). Its character is written $\xi^\lambda$.
+:::
+
+::: lean def:symr-permutation-module
 :::
 
 The action on tabloids is transitive, since $S_n$ is transitive on fillings. The tabloid $\{t_0\}$ with the rows $R_1, \dots, R_k$ has the stabilizer $S_\lambda$. By @prop:indr-induced-perm,

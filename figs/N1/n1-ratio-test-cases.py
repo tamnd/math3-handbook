@@ -33,7 +33,7 @@ def panel(c, series, top):
             c.point(p, color=color, hollow=hollow, r=1.5)
 
 
-@figure("n1-ratio-test-cases", size=(FULL, 1.9), panels=3, share=True, aspect="auto", alt="Three plots of the ratios of consecutive terms: one tends to one half, one pair tends to 1, one tends to 2.")
+@figure("n1-ratio-test-cases", size=(FULL, 1.9), panels=3, share=True, aspect="auto", alt="Three plots of the ratios of consecutive terms: for n/2^n they tend to one half, for 1/n and 1/n^2 they tend to 1, and for 2^n/n^2 they tend to 2.")
 def ratio_cases(a, b, c):
     panel(a, [(R1, "accent", False)], 2.2)
     a.caption = r"$n/2^n$"

@@ -133,6 +133,9 @@ example {K R : Type*} [Field K] [CommRing R] [IsLocalRing R] (f : K →+* R) : I
 ```
 :::
 
+::: lean exr:lrs-lean-field
+:::
+
 ## Talk about it
 
 - Explain to a friend what the function $\varepsilon$ on the double point remembers of a curve.

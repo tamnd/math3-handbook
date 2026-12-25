@@ -16,6 +16,9 @@ Let $F$ be a free left $R$-module, let $p: M \to N$ be an onto homomorphism, and
 Let $(b_j)$ be a basis of $F$. Since $p$ is onto, for each $j$ choose $m_j \in M$ with $p(m_j) = f(b_j)$. Let $g: F \to M$ be the homomorphism with $g(b_j) = m_j$. Then $pg$ and $f$ agree on the basis, so $pg = f$ by the uniqueness in @thm:modh-free-universal.
 :::
 
+::: lean lem:proj-free-lift
+:::
+
 The lift $g$ is not unique: any element of the coset $m_j + \ker p$ will do. @fig:proj-lifting shows one case.
 
 ::: figure fig:proj-lifting {fig=a6-proj-lifting width=0.95}

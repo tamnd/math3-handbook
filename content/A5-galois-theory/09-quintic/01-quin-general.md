@@ -48,6 +48,9 @@ $$ g = x^n - s_1x^{n-1} + s_2x^{n-2} - \dots + (-1)^ns_n $$
 in $K(s_1, \dots, s_n)[x]$.
 :::
 
+::: lean def:quin-general-polynomial
+:::
+
 By part 3 of @thm:quin-general-group, the ring map $K[s_1, \dots, s_n] \to K[e_1, \dots, e_n]$ with $s_i \mapsto e_i$ is onto and has kernel 0. It is an isomorphism, so it extends to an isomorphism of fields $K(s_1, \dots, s_n) \to E$ that sends $g$ to $f$. By the uniqueness of splitting fields (@thm:splf-uniqueness), the general polynomial $g$ has the Galois group $S_n$ over $K(s_1, \dots, s_n)$. Its roots are $n$ new elements $t_1, \dots, t_n$, and every permutation of them is an automorphism.
 
 For $n = 2$ this is the quadratic formula. The field $E(\sqrt{\Delta})$ with $\Delta = (t_1 - t_2)^2 = e_1^2 - 4e_2$ is all of $F$, since $t_1 = (e_1 + \sqrt\Delta)/2$. For $n = 3$ the group $S_3$ is solvable with the chain $S_3 \supset A_3 \supset 1$, and @thm:kumm-cubic follows this chain.

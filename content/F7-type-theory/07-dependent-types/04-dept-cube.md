@@ -85,6 +85,9 @@ Input: the sorts, axioms and rules of a system, a context, and a term $t$. Outpu
 5. If $t = f\,a$, normalize the type of $f$ to $\Pi x{:}A.B$, infer the type $A'$ of $a$, compare the normal forms of $A$ and $A'$, and return $B[x := a]$.
 :::
 
+::: lean alg:dept-pts
+:::
+
 The steps follow generation, and normalization uses the method of @sec:dept-checking. Step 3 in `pts.go` reads:
 
 ```go file=examples/F7/dept/pts.go region=dept-pts

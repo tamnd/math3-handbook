@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.06pt" height="154.4pt" viewBox="0 0 298.06 154.4">
 <!-- figure n1-alternating-zigzag from figs/N1/n1-alternating-zigzag.py, function zigzag; fig:ser-alternating-zigzag -->
-<metadata id="m3-figure">{"name": "n1-alternating-zigzag", "source": "figs/N1/n1-alternating-zigzag.py", "function": "zigzag", "labels": ["fig:ser-alternating-zigzag"], "sha256": "7abc0df65f46b30286bbb4eb72db95d1cba7cf35b2909400573a5eddb502a44a", "alt": "Partial sums that jump up and down around a dashed level line, with jumps that shrink."}</metadata>
+<metadata id="m3-figure">{"name": "n1-alternating-zigzag", "source": "figs/N1/n1-alternating-zigzag.py", "function": "zigzag", "labels": ["fig:ser-alternating-zigzag"], "sha256": "e34e3b0112e33a46812b5a459d5772b03d7ff24193ec434546e89ae42f285c3b", "alt": "Sixteen partial sums s_n that jump up and down around a dashed level line L, with jumps that shrink. The filled points for odd n lie above the line and fall toward it, the open points for even n lie below it and rise toward it. A brace between the sixth and the seventh point has the label a_7: it is the length of this jump."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,6 +10,9 @@ A unit of a ring has an inverse on both sides (@def:rng-unit). In $\mathbb{Z}_{(
 A ring $R \neq 0$ is a **local ring** when the sum of two non-units of $R$ is a non-unit.
 :::
 
+::: lean def:flen-local-ring
+:::
+
 ::: figure fig:flen-local {fig=a6-flen-local width=0.85}
 The fractions $a/b$ of $\mathbb{Z}_{(2)}$ with $|a| \leq 6$ and $b \in \{1, 3, 5, 7\}$, at the point $(a, b)$. The non-units, with $a$ even, form the columns in the accent colour. They are closed under addition, and they form the ideal $2\mathbb{Z}_{(2)}$.
 :::

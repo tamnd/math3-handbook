@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/03-resolutions/exercises.md
-source_hash: "ef92297f"
+source_hash: "578afab4"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,4 +99,7 @@ example {C : Type*} [Category C] [Abelian C] {X : C}
     Nonempty (HomotopyEquiv P.complex Q.complex) := by
   sorry
 ```
+:::
+
+::: lean exr:resl-lean
 :::

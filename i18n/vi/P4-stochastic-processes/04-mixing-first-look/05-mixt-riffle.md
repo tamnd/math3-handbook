@@ -1,7 +1,7 @@
 ---
 title: Phép xáo bài kiểu riffle
 source: content/P4-stochastic-processes/04-mixing-first-look/05-mixt-riffle.md
-source_hash: "ebe19b9a"
+source_hash: "d1dccf6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,15 +25,12 @@ Một lần xáo bài kiểu riffle 8 lá, với các bit $0, 1, 0, 0, 1, 1, 0, 
 
 Nghịch đảo của một lần xáo kiểu riffle dễ theo dõi hơn. Gán cho mỗi lá bài trong bộ một bit cân đối, chuyển các lá có bit $0$ lên trên, và giữ thứ tự bên trong hai nhóm. Với cùng danh sách bit, việc này hoàn tác lần xáo kiểu riffle. Phép xáo ngược là một xích khác, nhưng nó trộn với cùng tốc độ.
 
-::: lemma lem:mixt-inverse (Một phép xáo và nghịch đảo của nó)
+::: lemma lem:mixt-inverse (Một phép xáo và nghịch đảo của nó) {lean="none: thư viện này chưa phát biểu phân phối của nghịch đảo của một tích các bước"}
 Cho $g_1, g_2, \ldots$ là các hoán vị ngẫu nhiên độc lập có cùng phân phối. Khi đó với mỗi $t$, các tích $g_1 g_2 \cdots g_t$ và $g_1^{-1} g_2^{-1} \cdots g_t^{-1}$ có cùng khoảng cách biến phân toàn phần đến phân phối đều trên các hoán vị, và cùng khoảng cách tách.
 :::
 
 ::: proof
 Tích thứ hai là nghịch đảo của $h = g_t \cdots g_2 g_1$. Vì các $g_i$ độc lập và có cùng phân phối, $h$ có phân phối của $g_1 g_2 \cdots g_t$. Vậy tích thứ hai có phân phối của $(g_1 \cdots g_t)^{-1}$. Ánh xạ $g \mapsto g^{-1}$ là một song ánh của $n!$ hoán vị. Nó hoán vị các số hạng $|\mu(g) - \frac{1}{n!}|$ của khoảng cách biến phân toàn phần, và các tỉ số $n! \, \mu(g)$ của khoảng cách tách. Vậy không khoảng cách nào thay đổi.
-:::
-
-::: lean lem:mixt-inverse
 :::
 
 Một phép xáo áp dụng một hoán vị ngẫu nhiên của các vị trí lên bộ bài. Sau $t$ lần xáo, bộ bài là bộ bài ban đầu được di chuyển bởi một tích của $t$ hoán vị độc lập có cùng phân phối. Thứ tự nhân không ảnh hưởng đến phân phối. Từ một điểm xuất phát khác, các tích được nhân với một hoán vị cố định, và đây lại là một song ánh. Vậy $d(t)$ và $s(t)$ là các khoảng cách trong bổ đề, cho phép xáo kiểu riffle và cho phép xáo ngược của nó.

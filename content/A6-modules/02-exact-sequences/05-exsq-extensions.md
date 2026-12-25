@@ -12,6 +12,9 @@ $$ \begin{array}{ccccccccc} 0 & \to & A & \xrightarrow{f} & E & \xrightarrow{g} 
 commutes.
 :::
 
+::: lean def:exsq-module-extension
+:::
+
 By the short five lemma (@prop:exsq-short-five) the map $\varphi$ is an isomorphism, and its inverse is again such a map. So equivalence is an equivalence relation: it is reflexive with $\varphi = \mathrm{id}$, symmetric with $\varphi^{-1}$, and transitive by composition. The *split extension* is $0 \to A \to A \oplus C \to C \to 0$, and an extension is equivalent to it exactly when it splits, by @thm:modh-split.
 
 Equivalence asks for more than $E \cong E'$. The isomorphism must be the identity on $A$ and over $C$. We now see that this is a real restriction.

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/exercises.md
-source_hash: "b5f4d8b7"
+source_hash: "d5027699"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ example {k G V : Type*} [Field k] [Group G] [Finite G] [AddCommGroup V] [Module 
     IsIntegral ℤ (ρ.character g * ρ.character h + ρ.character (g * h)) := by
   sorry
 ```
+:::
+
+::: lean exr:bpq-lean
 :::
 
 ::: exercise exr:bpq-kronecker {level=3}

@@ -1,7 +1,7 @@
 ---
 title: "Trung bình trên một nhóm compact"
 source: content/G12-lie-groups/05-haar-measure/06-lhaa-averaging.md
-source_hash: "6bc8b7f0"
+source_hash: "d19c0875"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Biểu diễn phụ hợp của một nhóm compact có một tích vô hướng
 ::: definition def:lhaa-compact-algebra (Đại số Lie compact)
 Một đại số Lie thực $\mathfrak{g}$ có số chiều hữu hạn là một **đại số Lie compact** nếu nó có một tích vô hướng với
 $$ \langle [X, Y], Z \rangle = -\langle Y, [X, Z] \rangle \qquad \text{với mọi } X, Y, Z \in \mathfrak{g} . $$ {#eq:lhaa-invariant}
+:::
+
+::: lean def:lhaa-compact-algebra
 :::
 
 Một tích vô hướng như vậy được gọi là bất biến, như trong @def:kill-invariant. Điều kiện nói rằng mỗi $\operatorname{ad} X$ phản đối xứng.

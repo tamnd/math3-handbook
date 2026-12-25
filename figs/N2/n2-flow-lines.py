@@ -34,7 +34,7 @@ assert np.allclose(sol[-1], (math.cos(1.0), math.sin(1.0)), atol=1e-9)
 sol = rk4(SAD, (0.5, 2.0), 0.01, 100)
 assert np.allclose(sol[-1], (0.5 * math.e, 2.0 / math.e), atol=1e-8)
 GRID = [(x, y) for x in np.arange(-2, 2.01, 0.5) for y in np.arange(-2, 2.01, 0.5)]
-ALT = ("Two panels with grey arrows. (a) Five circles about the origin, each with an arrow head that shows the "
+ALT = ("Two panels with grey arrows. (a) Four circles about the origin, each with an arrow head that shows the "
        "counterclockwise direction. (b) Hyperbolas in the four quadrants and the two axes; the arrow heads show "
        "motion in along the vertical axis and out along the horizontal axis.")
 

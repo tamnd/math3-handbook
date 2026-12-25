@@ -50,9 +50,9 @@ for k in KS:
 assert [C[k] for k in KS] == [Q(4, 3), Q(8, 7), Q(16, 15)]
 
 ALT = ("A graph over the interval from 0 to 1. A shaded band of half-width 1 surrounds the falling line x_0 from 2 "
-       "to -2. Three broken lines n_2, n_4 and n_8 run from just below 1 at t = 0 to 0 at t = 1/2 and to just "
-       "above -1 at t = 1, with a steep piece near the middle. Each one leaves the band near the ends and at its "
-       "corners, and it comes closer to the band for larger k.")
+       "to -2. Three broken lines n_2, n_4 and n_8 run from just below 1 at t = 0 to 0 at t = 1/2 and to just above "
+       "-1 at t = 1, with a rising piece in the middle. The two outer pieces of each one run just outside the band, "
+       "parallel to its edges, and they come closer to the band for larger k.")
 
 
 @figure("n7-refl-no-nearest", size=(4.25, 2.4), aspect="auto", alt=ALT)

@@ -1,7 +1,7 @@
 ---
 title: Các đa thức bậc năm giải được
 source: content/A5-galois-theory/09-quintic/05-quin-solvable.md
-source_hash: "8fc6bc8c"
+source_hash: "b4001dfb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một số đa thức bậc năm trên $\mathbb{Q}$ giải được bằng căn 
 
 ::: definition def:quin-transitive-subgroup (Nhóm con bắc cầu)
 Một nhóm con $G$ của $S_n$ là một **nhóm con bắc cầu** khi nó tác động bắc cầu lên $\{1, \dots, n\}$: với mọi $i$ và $j$, có một $\sigma \in G$ thỏa $\sigma(i) = j$.
+:::
+
+::: lean def:quin-transitive-subgroup
 :::
 
 Nhóm Galois của một đa thức bất khả quy bậc $n$ là một nhóm con bắc cầu của $S_n$, một khi các nghiệm đã được đánh số (@prop:ftgt-transitive). Đánh số lại các nghiệm thay $G$ bằng một liên hợp $\pi G \pi^{-1}$, nên nhóm của một đa thức được xác định sai khác một phép liên hợp trong $S_n$.

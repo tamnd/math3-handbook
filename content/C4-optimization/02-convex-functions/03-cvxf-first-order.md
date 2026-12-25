@@ -39,7 +39,7 @@ A map $F \colon C \to \mathbb{R}^n$ with $\langle F(x) - F(y), x - y \rangle \ge
 
 ## The test of the second order
 
-::: proposition prop:cvxf-hessian-test (The Hessian test)
+::: proposition prop:cvxf-hessian-test (The Hessian test) {lean="none: Mathlib has the second derivative test for convexity only for functions of one real variable"}
 Let $f$ be of class $C^2$ on $C$.
 
 1. The function $f$ is convex if and only if $\nabla^2 f(x)$ is positive semidefinite for each $x \in C$.

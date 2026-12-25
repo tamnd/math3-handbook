@@ -1,7 +1,7 @@
 ---
 title: Vượt ra ngoài căn thức
 source: content/A5-galois-theory/09-quintic/06-quin-beyond.md
-source_hash: "fc001131"
+source_hash: "69c6a665"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,8 +20,14 @@ Cho $K$ là một trường có đặc số 0, $f \in K[x]$ bất khả quy bậ
 Vì $\beta = g(\alpha)$, ta có $K(\beta) \subseteq K(\alpha)$. Cả hai có bậc $n$ trên $K$, nên chúng bằng nhau theo công thức tháp. Cho $L$ là một trường phân rã của $f$, và $G = \operatorname{Gal}(L/K)$. Đa thức $\prod_{\sigma \in G} (x - \sigma(\beta))$ có hệ số trong $L^G = K$ (@thm:ftgt-fundamental) và có $\beta$ là một nghiệm, nên đa thức tối tiểu $h$ của $\beta$ chia hết nó. Do đó mọi nghiệm của $h$ là $\sigma(\beta) = g(\sigma(\alpha))$ với một $\sigma \in G$ nào đó, và nó nằm trong $L$. Vậy trường phân rã $M$ của $h$ bên trong $L$ thỏa $M \subseteq L$. Áp dụng $\sigma$ vào $K(\beta) = K(\alpha)$ cho $K(\sigma\beta) = K(\sigma\alpha)$, nên $M$ chứa mọi nghiệm $\sigma(\alpha)$ của $f$. Vậy $M = L$.
 :::
 
+::: lean prop:quin-bring
+:::
+
 ::: definition def:quin-bring-form (Dạng Bring)
 Một đa thức bậc năm ở **dạng Bring** khi nó là $x^5 + x + a$ với một hằng số $a$.
+:::
+
+::: lean def:quin-bring-form
 :::
 
 Bring năm 1786 và Jerrard năm 1834 tìm ra một phép thế $y = g(x)$ với $g$ bậc 4 biến mọi đa thức bậc năm thành $y^5 + by + c$. Các hệ số của phép thế đến từ một phương trình bậc hai và một phương trình bậc ba, nên chúng chỉ cần căn bậc hai và căn bậc ba. Một phép co giãn $y = \lambda z$ với $\lambda^4 = b$ khi đó cho $z^5 + z + c/\lambda^5$, đa thức này ở dạng Bring. Các bước này dùng căn thức, nên theo @prop:quin-bring và @thm:quin-abel-ruffini, đa thức bậc năm $x^5 + x + a$ với $a$ là một biến không giải được bằng căn thức. Phần còn lại là một hàm của một biến: nghiệm $B(a)$ của $x^5 + x + a$ gần $-a$ khi $a$ nhỏ, gọi là căn Bring. Với nó và các căn thức, mọi đa thức bậc năm đều giải được.

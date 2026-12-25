@@ -32,6 +32,9 @@ at all times. So $\alpha$ grows without bound. The component $\Omega_2$ turns ba
 Part 2. Now $\Omega_2' = \pm\sigma(A^2 - \Omega_2^2)$, and the sign is constant as long as $\Omega_1\Omega_3 \ne 0$. By @eq:rigb-eliminate, $\Omega_1\Omega_3 = 0$ means $\lvert\Omega_2\rvert = A$ and $\Omega_1 = \Omega_3 = 0$, which is a constant solution. So the sign never changes, and the solutions of this equation with $\lvert\Omega_2\rvert < A$ are the given ones.
 :::
 
+::: lean prop:rigb-quadrature
+:::
+
 If $A = 0$ or $B = 0$, the solution is a stationary rotation about the third or the first axis. The elliptic integral in the time is the same function as for the pendulum in Chapter 1.
 
 ## Numbers for the book

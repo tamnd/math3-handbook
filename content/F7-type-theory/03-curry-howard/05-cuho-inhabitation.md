@@ -31,6 +31,9 @@ Input: a formula $A$ without $\vee$. Output: a closed normal term of $A$, or the
 In steps 3 to 5, the goal $\Gamma \vdash A$ is added to the list of the goals above for the searches it starts.
 :::
 
+::: lean alg:cuho-inhabit
+:::
+
 ```go file=examples/F7/cuho/inhabit.go region=cuho-inhabit
 // Inhabit searches for a closed term of the type a, a formula built with →, ∧ and ⊥. It gives the term, or nil if
 // there is none, and the search tree. A goal Γ ⊢ A → B becomes Γ, x : A ⊢ B, and Γ ⊢ A ∧ B becomes two goals. For

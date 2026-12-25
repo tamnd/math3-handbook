@@ -11,7 +11,7 @@ $$ L_\rho(x, \nu) = f(x) + \langle \nu, h(x) \rangle + \frac{\rho}{2} \lVert h(x
 
 It is the Lagrange function @eq:kkt-lagrange-function plus the quadratic penalty. Its gradient in $x$ is $\nabla f(x) + J(x)^{\mathsf T} (\nu + \rho h(x))$. So if $x_+$ minimizes $L_\rho(\cdot, \nu)$, then $x_+$ satisfies the Lagrange condition with the multiplier $\nu + \rho h(x_+)$, and only the constraint $h(x_+) = 0$ can fail. This suggests the update of the multipliers.
 
-::: algorithm alg:ipm-multipliers (Method of multipliers)
+::: algorithm alg:ipm-multipliers (Method of multipliers) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and $h$ with their derivatives, a start $x_0$, a first multiplier $\nu_0$, a penalty $\rho > 0$ and a count $N$ of rounds.
 1. set $x = x_0$ and $\nu = \nu_0$
 2. for $k = 0, 1, \dots, N - 1$:

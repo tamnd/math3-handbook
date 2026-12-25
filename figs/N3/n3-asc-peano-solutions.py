@@ -52,10 +52,11 @@ POLYS = [euler(10.0 ** -k) for k in KS]
 assert [round(p[-1][1], 3) for p in POLYS] == [2.425, 2.056, 1.9, 1.792]
 assert all(y == 0 for _, y in euler(0.0))
 TS = [3 * i / 300 for i in range(301)]
-ALT = ("Two panels. Left: axes with t from -3 to 3. Grey half parabolas leave the t-axis upward to the right at t = 0, "
-       "1 and 2, and downward to the left at t = 0, -1 and -2. One coloured solution comes up from below to the "
+ALT = ("Two panels. Left: axes with t from -3 to 3. Grey half parabolas leave the t-axis upward to the right at t = "
+       "0, 1 and 2, and downward to the left at t = 0, -1 and -2. One coloured solution comes up from below to the "
        "t-axis at -1, runs along it to 2, and rises after 2. Right: five broken lines on t from 0 to 3; one stays on "
-       "the axis, the others leave it after short delays and rise below a dashed parabola.")
+       "the axis, three leave it after short delays and rise below a dashed parabola, and one, for k = 2, rises "
+       "above it.")
 
 
 def halo_axes(c, *args, **kw):

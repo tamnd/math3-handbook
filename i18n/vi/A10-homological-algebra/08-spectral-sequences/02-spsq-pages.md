@@ -1,7 +1,7 @@
 ---
 title: "Các trang"
 source: content/A10-homological-algebra/08-spectral-sequences/02-spsq-pages.md
-source_hash: "0ecf7f68"
+source_hash: "a2c2aefe"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ với mọi $p$ và $q$, với $d_rd_r = 0$;
 $$ E_{r+1}^{p,q} \cong \ker\left( d_r\colon E_r^{p,q} \to E_r^{p+r,\,q-r+1} \right) \big/ \operatorname{im}\left( d_r\colon E_r^{p-r,\,q+r-1} \to E_r^{p,q} \right) . $$ {#eq:spsq-next-page}
 
 Một *cấu xạ* $f\colon E \to E'$ của các dãy phổ là một họ các cấu xạ $f_r\colon E_r^{p,q} \to E_r'^{p,q}$ giao hoán với các $d_r$, sao cho $f_{r+1}$ là cấu xạ mà $f_r$ cảm sinh trên đối đồng điều.
+:::
+
+::: lean def:spsq-spectral-sequence
 :::
 
 Vậy $d_r$ đi $r$ bước sang phải và $r - 1$ bước xuống dưới, và nó tăng bậc toàn phần thêm $1$. @fig:spsq-arrows cho thấy bốn trang đầu tiên. Một trang cùng vi phân của nó xác định trang tiếp theo, nhưng không xác định vi phân tiếp theo. Các vi phân là thông tin mới trên mỗi trang, và chúng là phần khó. Các đẳng cấu ở phần 3 thuộc về dữ liệu, và chúng tôi dùng chúng như các đẳng thức.

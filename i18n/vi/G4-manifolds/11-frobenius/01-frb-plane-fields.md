@@ -1,7 +1,7 @@
 ---
 title: Các trường mặt phẳng trong không gian
 source: content/G4-manifolds/11-frobenius/01-frb-plane-fields.md
-source_hash: "a8ca1f42"
+source_hash: "eb6c4d30"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Các mặt phẳng $\ker(dz - y \, dx)$. (a) Dọc trục $x$, nơi $y = 0$, m�
 
 ::: definition def:frb-distribution (Phân bố)
 Cho $M$ là một đa tạp trơn có số chiều $n$, và cho $1 \le k \le n$. Một **phân bố trên đa tạp** $M$, có hạng $k$, là một cách chọn một không gian con tuyến tính $\mathcal{D}_p \subseteq T_pM$ có số chiều $k$ tại mỗi $p \in M$, trơn theo nghĩa sau. Mỗi điểm của $M$ có một lân cận $U$ cùng các trường vectơ trơn $X_1, \dots, X_k$ trên $U$ lập thành một cơ sở của $\mathcal{D}_q$ tại mỗi $q \in U$. Các trường như vậy là một khung địa phương của $\mathcal{D}$. Một trường vectơ $X$ trên một tập mở $U$ nằm trong $\mathcal{D}$ khi $X_q \in \mathcal{D}_q$ với mỗi $q \in U$.
+:::
+
+::: lean def:frb-distribution
 :::
 
 Hợp của các không gian $\mathcal{D}_p$ là một phân thớ con của $TM$ có hạng $k$, như trong @sec:vbd-constructions, và mỗi phân thớ con của $TM$ đều sinh ra theo cách này. Một phân bố hạng $1$ là một trường đường thẳng, và một phân bố hạng $2$ là một trường mặt phẳng. Từ này không liên quan gì đến các phân bố của giải tích.

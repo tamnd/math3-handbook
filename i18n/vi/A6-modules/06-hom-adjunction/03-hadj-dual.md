@@ -1,7 +1,7 @@
 ---
 title: Môđun đối ngẫu
 source: content/A6-modules/06-hom-adjunction/03-hadj-dual.md
-source_hash: "e1c63681"
+source_hash: "135a3a69"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong mục này $R$ là một vành giao hoán. A2 đã nghiên cứu không gi
 
 ::: definition def:hadj-dual-module (Môđun đối ngẫu)
 Cho $M$ là một môđun trên một vành giao hoán $R$. **Môđun đối ngẫu** của $M$ là $M^* = \operatorname{Hom}_R(M, R)$. Với một đồng cấu $f: M \to N$, ánh xạ đối ngẫu là $f^*: N^* \to M^*$, $\varphi \mapsto \varphi f$.
+:::
+
+::: lean def:hadj-dual-module
 :::
 
 Trên một trường, $M^*$ là không gian đối ngẫu và $f^*$ là ánh xạ đối ngẫu của A2 (@def:dual-map).
@@ -45,6 +48,9 @@ $$ f^{**}(\mathrm{ev}_M(m))(\psi) = \mathrm{ev}_M(m)(\psi f) = \psi(f(m)) = \mat
 3. Viết $A = \mathbb{Z}^r \oplus T$ với $T$ hữu hạn (@cor:snf-abelian-groups). Như ở phần 2, $\mathrm{ev}_A = \mathrm{ev}_{\mathbb{Z}^r} \oplus \mathrm{ev}_T$. Ánh xạ thứ nhất là một đẳng cấu, và $T^{**} = 0$ vì $T^* = 0$. Vậy $\mathrm{ev}_A$ là toàn ánh với hạt nhân $T$.
 :::
 
+::: lean prop:hadj-double-dual
+:::
+
 @fig:hadj-double-dual minh họa phần 3 với $A = \mathbb{Z} \oplus \mathbb{Z}/2$. Quy tắc ở phần 1 nói rằng $\mathrm{ev}$ không phụ thuộc vào các lựa chọn. Một nhóm abel hữu hạn $A$ và đối ngẫu $\operatorname{Hom}(A, \mathbb{Q}/\mathbb{Z})$ của nó đẳng cấu với nhau, nhưng chỉ thông qua một cách chọn các phần tử sinh (@exr:hadj-pontryagin).
 
 ::: figure fig:hadj-double-dual {fig=a6-hadj-double-dual width=0.85}
@@ -67,6 +73,9 @@ Nếu $M$ hữu hạn sinh và xạ ảnh, thì $\theta$ là một đẳng cấu
 Với $M = R$, dùng $R^* \cong R$ qua $\varphi \mapsto \varphi(1)$, $R \otimes N \cong N$ (@prop:tnsm-unit) và $\operatorname{Hom}(R, N) \cong N$ qua $h \mapsto h(1)$ (@prop:modh-hom-from-r). Cả $\varphi \otimes n$ và $\theta(\varphi \otimes n)$ đều đi tới $\varphi(1)n$, nên $\theta_R$ là một đẳng cấu.
 
 Với $M = M_1 \oplus M_2$, cả hai vế đều tách thành hai hạng tử, theo @prop:hadj-sums-products và @prop:tnsm-direct-sums. Theo quy tắc cho $u$, áp dụng cho các phép nhúng và các phép chiếu, ta có $\theta_M = \theta_{M_1} \oplus \theta_{M_2}$. Vậy $\theta$ là một đẳng cấu với $M = R^n$. Với $M \oplus Q \cong R^n$, ánh xạ $\theta_{R^n} = \theta_M \oplus \theta_Q$ là một đẳng cấu, nên $\theta_M$ cũng vậy.
+:::
+
+::: lean thm:hadj-dual-tensor
 :::
 
 Điều kiện trên $M$ là cần thiết. Với $M = N = \mathbb{Z}/2$ trên $\mathbb{Z}$, ta có $M^* = 0$, nên $M^* \otimes N = 0$, nhưng $\operatorname{Hom}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$. Với một không gian vectơ vô hạn chiều, ảnh của $\theta$ là tập các ánh xạ có hạng hữu hạn (@exr:hadj-finite-rank). Với $M = N = R^n$, phần tử $\theta(e_j^* \otimes e_i)$ là ma trận đơn vị cơ sở $E_{ij}$, và ánh xạ $\varphi \otimes m \mapsto \varphi(m)$ gửi $E_{ij}$ tới $\delta_{ij}$. Vậy nó là vết, như trong @prop:tp-trace-contraction.

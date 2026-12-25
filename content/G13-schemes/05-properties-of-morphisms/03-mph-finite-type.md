@@ -44,6 +44,9 @@ Let $f : X \to Y$ be a morphism of schemes. It is *locally of finite type* if $\
 It is *locally of finite presentation* if these algebras are of finite presentation. It is a **morphism of finite presentation** if it is also quasi-compact and quasi-separated.
 :::
 
+::: lean def:mph-finite-type
+:::
+
 ::: proposition prop:mph-finite-type-test (One pair of covers is enough) {lean="none: the proof is long and is left to a later pass"}
 Let $Y = \bigcup_i V_i$ be an affine open cover, and for each $i$ let $f^{-1}(V_i) = \bigcup_j U_{ij}$ be an affine open cover. If each $\mathcal{O}_X(U_{ij})$ is of finite type over $\mathcal{O}_Y(V_i)$, then $f$ is locally of finite type. The same holds for finite presentation.
 :::
@@ -66,6 +69,9 @@ So a morphism $\operatorname{Spec} B \to \operatorname{Spec} A$ is of finite typ
 2. For an open immersion the preimage of an affine open set $V$ is covered by basic open sets $V_a$ of $V$, and $\mathcal{O}_Y(V)_a = \mathcal{O}_Y(V)[x]/(ax - 1)$ is of finite presentation. A closed immersion is $\operatorname{Spec} A/I \to \operatorname{Spec} A$ on affine pieces, and it is affine.
 3. Take affine open sets $W \subseteq S$, $V \subseteq g^{-1}(W)$ and $U \subseteq f^{-1}(V)$. If finitely many elements generate $\mathcal{O}_X(U)$ over $\mathcal{O}_S(W)$, then they generate it over $\mathcal{O}_Y(V)$.
 4. A finitely generated algebra over a Noetherian ring is Noetherian and of finite presentation. If $Y$ is Noetherian, then it is a finite union of affine open sets $V_i$, and $f^{-1}(V_i)$ is quasi-compact. So $X$ is a finite union of spectra of Noetherian rings.
+:::
+
+::: lean prop:mph-finite-type-permanence
 :::
 
 By parts 3 and 4 each $S$-morphism between schemes of finite type over a Noetherian scheme $S$ is of finite type.
@@ -109,6 +115,9 @@ Let $Y$ be a Noetherian scheme and $f : X \to Y$ a morphism of finite type. If $
 *Step 3. Noetherian induction.* Assume that $f(X)$ is not constructible. Among the closed subsets $Z$ of $Y$ for which $f(X) \cap Z$ is not constructible there is a minimal one, because $Y$ is a Noetherian space. The empty set is constructible, so $Z \ne \varnothing$. If $Z = Z_1 \cup Z_2$ with smaller closed sets, then $f(X) \cap Z$ is the union of two constructible sets. So $Z$ is irreducible. Take $W$ from Step 2. Then
 $$ f(X) \cap Z = \big( f(X) \cap W \big) \cup \big( f(X) \cap (Z \setminus W) \big) . $$ {#eq:mph-chevalley}
 The first set is $W$ or $\varnothing$. The second is constructible, since $Z \setminus W$ is a smaller closed set. So $f(X) \cap Z$ is constructible, a contradiction.
+:::
+
+::: lean thm:mph-chevalley
 :::
 
 @fig:mph-chevalley follows the proof for the map of @sec:mph-opening.

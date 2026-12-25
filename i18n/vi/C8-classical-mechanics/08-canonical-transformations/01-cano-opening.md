@@ -1,7 +1,7 @@
 ---
 title: "Đổi tọa độ trong không gian pha"
 source: content/C8-classical-mechanics/08-canonical-transformations/01-cano-opening.md
-source_hash: "5a9e2a08"
+source_hash: "b74b3aac"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Với một ma trận thực cỡ $2n \times 2n$, gọi là $P$, các điều sa
 3. $PJP^{\mathsf T} = J$.
 
 Trong trường hợp này $P^{-1} = -JP^{\mathsf T}J$ và $\det P = 1$. Với $n = 1$, điều kiện $\det P = 1$ cũng là đủ.
+:::
+
+::: lean prop:cano-linear
 :::
 
 Bạn chứng minh điều này trong @exr:cano-linear. Với $n \ge 2$, định thức không quyết định được: $\operatorname{diag}(2, \frac12, 1, 1)$ theo thứ tự $(q^1, q^2, p_1, p_2)$ có định thức $1$, nhưng nó đổi $dq^1 \wedge dp_1$ thành $2\,dq^1 \wedge dp_1$. Trong Mathlib của Lean, ma trận `Matrix.J` là $-J$. Các điều kiện 2 và 3 cho $-J$ và cho $J$ là như nhau.

@@ -1,7 +1,7 @@
 ---
 title: "Các hệ Lagrangian trên TQ"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/04-lagm-tq.md
-source_hash: "d9b51554"
+source_hash: "e7770b92"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,9 +77,6 @@ trong đó $a = (a^i)$ là nghiệm của $\sum_j W_{ij}a^j = \partial L/\partia
 Trong hai bản đồ tự nhiên $L(q, v) = \tilde{L}(\tau(q), D\tau(q)v)$, nên $W = D\tau^{\mathsf T}\,\tilde{W}\,D\tau$, và giả thiết không phụ thuộc vào bản đồ. Theo quy tắc Cramer $a(q, v)$ trơn. Vậy @eq:lagm-second-order định nghĩa một trường trơn trên miền của mỗi bản đồ tự nhiên. Các đường cong tích phân của nó thỏa mãn $(q^i)' = v^i$ và $(v^i)' = a^i(q, v)$. Các phương trình thứ nhất nói rằng đường cong là đường nâng của $q(t)$, và các phương trình thứ hai là @eq:lagm-expanded. Vậy các đường cong tích phân trong bản đồ là các đường nâng của các chuyển động trong bản đồ.
 
 Cho hai bản đồ tự nhiên chứa $(p, v)$. Cho $\gamma$ là chuyển động qua $(p, v)$ trong bản đồ thứ nhất. Theo @thm:lagm-coordinate-free nó là một chuyển động trong bản đồ thứ hai. Vậy đường nâng của nó là một đường cong tích phân của cả hai trường, và cả hai có giá trị $\frac{d}{dt}(\gamma, \gamma')$ tại $(p, v)$. Các trường trùng nhau trên miền chung, và chúng tạo thành một trường $Z$ trên $TQ$. Nó là duy nhất, vì đường cong tích phân của nó qua mỗi điểm đã được cho. Khẳng định cuối là @thm:vff-integral-curves cho $Z$.
-:::
-
-::: lean prop:lagm-second-order-field
 :::
 
 Một trường có dạng @eq:lagm-second-order là một trường vectơ cấp hai: hình chiếu của nó xuống $Q$ tại $(p, v)$ là $v$. Với một hệ tự nhiên $W = (g_{ij})$ xác định dương, nên mệnh đề đúng. Khi đó vị trí và vận tốc ban đầu xác định chuyển động. Với con lắc kép

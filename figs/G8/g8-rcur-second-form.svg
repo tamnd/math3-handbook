@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.5pt" height="112.93pt" viewBox="0 0 377.5 112.93">
 <!-- figure g8-rcur-second-form from figs/G8/g8-rcur-second-form.py, function second; fig:rcur-second-form -->
-<metadata id="m3-figure">{"name": "g8-rcur-second-form", "source": "figs/G8/g8-rcur-second-form.py", "function": "second", "labels": ["fig:rcur-second-form"], "sha256": "479514a598ebcbacc8e3514a03a9e1cd3822972ffce884f3874d261e5a5debb4", "alt": "Two panels. On the left a bowl with a curve through its lowest point. At a point of the curve a vertical arrow is the diagonal of a rectangle of a tangent arrow and a normal arrow. On the right the curve in its plane, with unit normals at five points that lean towards the axis, and tangent arrows that are longest at the lowest point."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rcur-second-form", "source": "figs/G8/g8-rcur-second-form.py", "function": "second", "labels": ["fig:rcur-second-form"], "sha256": "0d61da6cd6e73a20012eea59005dce385bca81c2103922c2399b29b833dbf185", "alt": "Two panels. On the left a bowl with a curve through its lowest point. At a point of the curve a vertical arrow is the diagonal of a rectangle of a tangent arrow and a normal arrow. On the right the curve in its plane, with unit normals at five points that lean towards the axis, and tangent arrows that are longest at the lowest point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -554,6 +554,7 @@
 </g>
 </g>
 <path fill="#1f2328" d="M 123.8 75.37 L 123.69 74.8 L 123.38 74.35 L 122.9 74.01 L 122.34 73.9 L 121.77 74.01 L 121.29 74.35 L 120.98 74.8 L 120.86 75.37 L 120.98 75.94 L 121.29 76.42 L 121.77 76.76 L 122.34 76.84 L 122.9 76.76 L 123.38 76.42 L 123.69 75.94 Z"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 92.46 32.66 L 65.75 32.66 C 65.2 32.66 64.76 33.11 64.76 33.66 L 64.76 41.95 C 64.76 42.5 65.2 42.94 65.75 42.94 L 92.46 42.94 C 93.01 42.94 93.46 42.5 93.46 41.95 L 93.46 33.66 C 93.46 33.11 93.01 32.66 92.46 32.66 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="66.251" y="39.968"/>
 <use xlink:href="#glyph-0-0" x="68.615" y="39.968"/>

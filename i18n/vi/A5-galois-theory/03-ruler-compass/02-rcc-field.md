@@ -1,7 +1,7 @@
 ---
 title: Các số dựng được tạo thành một trường
 source: content/A5-galois-theory/03-ruler-compass/02-rcc-field.md
-source_hash: "377b9e06"
+source_hash: "bfc76b9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Một phép dựng là một chuỗi các bước, và mỗi bước tạo ra m�
 Một **tháp mở rộng bậc hai** là một chuỗi các trường con của $\mathbb{C}$
 $$ \mathbb{Q} = K_0 \subset K_1 \subset \dots \subset K_n $$
 với $[K_i : K_{i-1}] = 2$ với $i = 1, \dots, n$. Theo công thức tháp, $[K_n : \mathbb{Q}] = 2^n$.
+:::
+
+::: lean def:rcc-quadratic-tower
 :::
 
 Một mở rộng bậc 2 luôn được tạo ra bởi một căn bậc hai, miễn là $2 \neq 0$ trong trường. Cho $[L : K] = 2$ và lấy $\alpha \in L \setminus K$. Khi đó $L = K(\alpha)$, và $\alpha$ có một đa thức tối tiểu $x^2 + bx + c$ trên $K$. Hoàn thành bình phương, $(\alpha + b/2)^2 = b^2/4 - c$. Vậy $L = K(\sqrt d)$ với $d = b^2/4 - c \in K$, trong đó $\sqrt d$ ký hiệu $\alpha + b/2$.

@@ -1,7 +1,7 @@
 ---
 title: Đa thức tách được
 source: content/A5-galois-theory/04-separability-normality/02-sepn-separable.md
-source_hash: "d0269ab0"
+source_hash: "88b1561c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $K$ là một trường.
 1. Một đa thức $f \in K[x]$ bậc ít nhất 1 là một **đa thức tách được** khi nó không có nghiệm bội nào trong một trường phân rã. Trong trường hợp ngược lại, $f$ là một **đa thức không tách được**.
 2. Cho $L/K$ là một mở rộng. Một phần tử $\alpha \in L$ đại số trên $K$ là một **phần tử tách được** trên $K$ khi đa thức tối tiểu $m_\alpha$ của nó trên $K$ tách được.
 3. Một mở rộng đại số $L/K$ là một **mở rộng tách được** khi mọi phần tử của $L$ đều tách được trên $K$.
+:::
+
+::: lean def:sepn-separable
 :::
 
 Theo @thm:sepn-multiple-root, $f$ tách được đúng khi $\gcd(f, f') = 1$, và điều này không phụ thuộc vào trường phân rã. Đa thức $x^2 - 2$ tách được trên $\mathbb{Q}$. Đa thức $(x - 1)^2$ thì không, trên bất kỳ trường nào. Một số sách cũ gọi một đa thức là tách được khi mỗi nhân tử bất khả quy của nó có các nghiệm phân biệt, nên $(x - 1)^2$ sẽ thỏa. Ta theo Mathlib, nơi `Polynomial.Separable f` nói rằng $f$ và $f'$ nguyên tố cùng nhau.
@@ -35,6 +38,9 @@ Cho $f \in K[x]$ bất khả quy.
 2. Cho $f = a_nx^n + \dots + a_0$ với $n \geq 1$ và $a_n \neq 0$. Hệ số của $x^{n-1}$ trong $f'$ là $na_n$, khác 0 trong đặc số 0. Vậy $f' \neq 0$, và phần 1 áp dụng được. Với một mở rộng đại số, mỗi đa thức tối tiểu là bất khả quy nên tách được.
 :::
 
+::: lean thm:sepn-char-zero
+:::
+
 Vậy trên $\mathbb{Q}$, $\mathbb{R}$ và $\mathbb{C}$, mọi đa thức bất khả quy đều có các nghiệm phân biệt, và mọi mở rộng đại số đều tách được. Giả thiết “bất khả quy” là quan trọng: $x^2$ không tách được trên $\mathbb{Q}$.
 
 ## Đặc số $p$
@@ -52,6 +58,9 @@ Cho $K$ có đặc số $p > 0$ và $f \in K[x]$.
 1. Hệ số của $x^{i-1}$ trong $f'$ là $ia_i$. Trong một trường đặc số $p$, $i \cdot 1 = 0$ đúng khi $p \mid i$. Vậy $ia_i = 0$ đúng khi $a_i = 0$ hoặc $p \mid i$. Mọi hệ số này đều bằng 0 đúng khi $a_i = 0$ với mọi $i$ nguyên tố cùng nhau với $p$.
 
 2. Theo @thm:sepn-char-zero, một đa thức $f$ bất khả quy và không tách được có $f' = 0$, và phần 1 áp dụng được.
+:::
+
+::: lean prop:sepn-inseparable-form
 :::
 
 Trên chính $\mathbb{F}_p$, một đa thức $f$ như vậy không bao giờ bất khả quy, như mục tiếp theo chỉ ra. Ta cần một trường lớn hơn. Cho $K = \mathbb{F}_p(t)$ là trường các thương của $\mathbb{F}_p[t]$, tức các hàm phân thức theo một biến $t$ (A4, @thm:idom-fraction-field).

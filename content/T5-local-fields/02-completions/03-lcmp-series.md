@@ -21,6 +21,9 @@ So the partial sums form a Cauchy sequence, and they converge. Let $M = \max_n \
 2. Let $\varepsilon$ and $N$ be as in part 1, and let $s$ be the sum. By @eq:lcmp-cauchy, $\lvert s - s_N \rvert \leq \varepsilon$. For large $n$ the indices $\sigma(0), \ldots, \sigma(n)$ contain all of $0, \ldots, N$. The other terms among them have $\lvert a_i \rvert \leq \varepsilon$. So $a_{\sigma(0)} + \cdots + a_{\sigma(n)}$ differs from $s_N$ by at most $\varepsilon$, and from $s$ by at most $\varepsilon$.
 :::
 
+::: lean prop:lcmp-series
+:::
+
 If $K$ is not complete, a series whose terms go to 0 has a sum in $\hat K$, and this sum may lie outside $K$.
 
 ::: example ex:lcmp-geometric (The geometric series)
@@ -53,6 +56,9 @@ For fixed $i$ we have $b_{ij} \to 0$ for $j \to \infty$, so $r_i = \sum_j b_{ij}
 Let $\varepsilon > 0$, and choose $N$ such that all pairs with $\lvert b_{ij} \rvert > \varepsilon$ have $i, j \leq N$. Let $S = \sum_{i, j \leq N} b_{ij}$, a finite sum. The rest of the series consists of terms of size at most $\varepsilon$, so $\lvert s - S \rvert \leq \varepsilon$. For $n \geq N$ the sum $r_0 + \cdots + r_n$ differs from $S$ by a sum of $n + 1$ convergent series whose terms have size at most $\varepsilon$. So $\lvert r_0 + \cdots + r_n - S \rvert \leq \varepsilon$, and $\lvert r_0 + \cdots + r_n - s \rvert \leq \varepsilon$.
 :::
 
+::: lean lem:lcmp-double-series
+:::
+
 ::: pitfall pit:lcmp-rows (Rows and columns that go to 0)
 Let $b_{ii} = 1$, $b_{i, i + 1} = -1$ and all other $b_{ij} = 0$. Each row and each column has at most two terms that are not 0. All row sums are 0, so their sum is 0. The first column has the sum 1 and all other columns have the sum 0, so their sum is 1. The hypothesis of @lem:lcmp-double-series fails, since infinitely many terms have the absolute value 1.
 :::
@@ -64,6 +70,9 @@ $$ \Bigl( \sum_i a_i \Bigr) \Bigl( \sum_j b_j \Bigr) = \sum_{n \geq 0} \; \sum_{
 
 ::: proof
 Let $M$ be a common bound for all $\lvert a_i \rvert$ and $\lvert b_j \rvert$. If $\lvert a_ib_j \rvert > \varepsilon$, then $\lvert a_i \rvert > \frac{\varepsilon}{M}$ and $\lvert b_j \rvert > \frac{\varepsilon}{M}$ (for $M = 0$ there is nothing to prove). This holds for finitely many pairs. By the lemma the sum by rows, which is the left side, is the sum in any order. On the right side the pairs come in the order of $i + j$.
+:::
+
+::: lean cor:lcmp-product
 :::
 
 For real series the convergence of the two factors is not enough for the last formula. Here it is enough. In @sec:lcmp-opening we used it and did not say so: the sums $c_n$ of @fig:lcmp-opening are the inner sums of @eq:lcmp-cauchy-product.

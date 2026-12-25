@@ -1,7 +1,7 @@
 ---
 title: "Điểm hình học"
 source: content/G13-schemes/04-fibre-products/08-fpr-geometric.md
-source_hash: "cb99a978"
+source_hash: "e1c987ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ Một tính chất vẫn còn đúng sau mọi mở rộng của trường cho b
 Một **điểm hình học** của một lược đồ $X$ là một cấu xạ $\operatorname{Spec}\Omega \to X$ với một trường đóng đại số $\Omega$.
 :::
 
+::: lean def:fpr-geometric-point
+:::
+
 Một điểm hình học là một điểm $x \in X$ cùng với một đồng cấu $\kappa(x) \to \Omega$ (@prop:schm-points). Cho $k$ là một trường với một bao đóng đại số $\overline{k}$, và cho $X$ là một $k$-lược đồ có một phủ gồm các phổ của các $k$-đại số hữu hạn sinh. Theo @eq:fpr-base-change, các $k$-cấu xạ $\operatorname{Spec}\overline{k} \to X$ là các điểm $\overline{k}$-hữu tỉ của $X_{\overline{k}}$. Theo @prop:nlst-residue-fields, chúng là các điểm đóng của các mảnh afin của $X_{\overline{k}}$. Với $X = \operatorname{Spec} k[x_1, \dots, x_n]/(F_1, \dots, F_r)$ chúng là các nghiệm trong $\overline{k}^n$. Một điểm đóng $x$ của $X$ là ảnh của nhiều nhất $[\kappa(x) : k]$ điểm trong số đó, mỗi $k$-đồng cấu $\kappa(x) \to \overline{k}$ cho một điểm.
 
 ## Các tính chất hình học
 
 ::: definition def:fpr-geometrically (Bất khả quy, rút gọn, liên thông hình học)
 Cho $X$ là một lược đồ trên một trường $k$. Nó là một **lược đồ bất khả quy hình học** trên $k$ nếu $X_K$ là bất khả quy với mỗi trường mở rộng $K$ của $k$. Nó là *rút gọn hình học* nếu mỗi $X_K$ là rút gọn, và *liên thông hình học* nếu mỗi $X_K$ là liên thông. Nó là *nguyên hình học* nếu mỗi $X_K$ là nguyên.
+:::
+
+::: lean def:fpr-geometrically
 :::
 
 Trường $k$ là một phần của định nghĩa. Lược đồ $\operatorname{Spec}\mathbb{C}$ là bất khả quy hình học trên $\mathbb{C}$ nhưng không bất khả quy hình học trên $\mathbb{R}$. Định nghĩa đòi hỏi điều kiện với mọi trường $K$. Ta chứng tỏ rằng $K = \overline{k}$ là đủ. Phần đại số lấy từ G7.

@@ -1,7 +1,7 @@
 ---
 title: Định hướng
 source: content/G4-manifolds/09-integration-stokes/01-stk-orientation.md
-source_hash: "e758e352"
+source_hash: "761f2500"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,18 @@ Trên một đa tạp, ta chọn một định hướng cho mỗi không gian ti
 Cho $M$ là một đa tạp trơn có số chiều $n \ge 1$, có biên hoặc không có biên. Một định hướng theo từng điểm của $M$ chọn một định hướng của $T_pM$ cho mỗi $p \in M$. Một bản đồ $(U, x)$ là dương nếu cơ sở tọa độ của nó là dương tại mỗi điểm của $U$, và là âm nếu nó là âm tại mỗi điểm. Định hướng theo từng điểm là liên tục nếu mỗi điểm của $M$ nằm trong miền của một bản đồ dương hoặc âm. Một **định hướng của đa tạp** là một định hướng theo từng điểm liên tục. Một đa tạp là **định hướng được** nếu nó có một định hướng. Một đa tạp đã định hướng là một đa tạp cùng với một định hướng đã chọn.
 :::
 
+::: lean def:stk-orientation
+:::
+
 Một $0$-đa tạp là một tập điểm, và một định hướng của nó là một sự lựa chọn dấu tại mỗi điểm. Nếu $M$ liên thông và định hướng được, thì nó có đúng hai định hướng. Thật vậy, hai định hướng trùng nhau trên một tập mở và khác nhau trên một tập mở, theo tính liên tục, và một trong hai tập này là rỗng. Định hướng ngược của một $M$ đã định hướng được ký hiệu là $-M$.
 
 Các bản đồ cho một mô tả thứ hai. Hai bản đồ dương $(U, x)$ và $(V, y)$ biến cơ sở dương $(\partial / \partial x^i)$ thành cơ sở dương $(\partial / \partial y^j)$ bằng ma trận Jacobi của ánh xạ chuyển $y \circ x^{-1}$. Vậy [[jacobian-determinant|định thức Jacobi]] của ánh xạ chuyển là dương trên $x(U \cap V)$.
 
 ::: definition def:stk-oriented-atlas (Tập bản đồ định hướng)
 Một **tập bản đồ định hướng** của $M$ là một tập bản đồ mà mọi ánh xạ chuyển của nó đều có định thức Jacobi dương tại mỗi điểm.
+:::
+
+::: lean def:stk-oriented-atlas
 :::
 
 Nếu $n \ge 2$ hoặc $\partial M$ rỗng, các bản đồ dương của một định hướng tạo thành một tập bản đồ định hướng, theo đoạn tiếp theo. Ngược lại, một tập bản đồ định hướng xác định một định hướng: tại $p$, lấy lớp của cơ sở tọa độ của một bản đồ bất kỳ của tập bản đồ tại $p$. Các ánh xạ chuyển có định thức dương, nên lớp này không phụ thuộc vào bản đồ, và mỗi bản đồ của tập bản đồ là dương. Vậy một đa tạp có số chiều $n \ge 2$, hoặc không có biên, là định hướng được khi và chỉ khi nó có một tập bản đồ định hướng.

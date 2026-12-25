@@ -1,7 +1,7 @@
 ---
 title: Dạng symplectic
 source: content/G4-manifolds/08-forms-on-manifolds/08-dfm-symplectic.md
-source_hash: "d68771c7"
+source_hash: "fc98d8d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ Tại mỗi điểm $p$, ánh xạ $v \mapsto i_v \omega$ từ $T_pM$ đến $T_
 ::: definition def:dfm-hamiltonian-field (Trường vectơ Hamilton)
 Cho $(M, \omega)$ là một đa tạp symplectic và $H$ là một hàm trơn trên $M$. **Trường vectơ Hamilton** của $H$ là trường vectơ $X_H$ với
 $$ i_{X_H} \omega = dH . $$ {#eq:dfm-hamiltonian}
+:::
+
+::: lean def:dfm-hamiltonian-field
 :::
 
 Trường $X_H$ là trơn, vì nghịch đảo của đẳng cấu có các thành phần trơn trong một bản đồ. Trong tọa độ chính tắc với $\omega = \sum_i dq^i \wedge dp_i$, chứng minh ở trên cho thấy $i_{X} \omega = dH$ có nghĩa là

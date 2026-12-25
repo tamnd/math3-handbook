@@ -16,7 +16,7 @@ AREAS = [(XS[i + 1] - XS[i]) * (YS[j + 1] - YS[j]) for i, j in itertools.product
 assert len(AREAS) == 12 and abs(sum(AREAS) - 6.0) < 1e-12
 ALT = ("A rectangle from 0 to 3 along x and from 0 to 2 along y, cut by three vertical lines and two horizontal "
        "lines into twelve smaller rectangles of different sizes. The cut points x_0 to x_4 and y_0 to y_3 are "
-       "labelled on the axes, and the rectangle R in the second column and the third row is shaded.")
+       "labelled on the axes, and the rectangle R in the second column and the top row is shaded.")
 
 
 @figure("n2-box-partition", size=(3.2, 2.2), alt=ALT)

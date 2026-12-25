@@ -10,7 +10,7 @@ The structure theorem (@thm:snf-structure) has two hypotheses: the ring is a pri
 
 Let $k$ be a field, $R = k[x, y]$ and $\mathfrak{m} = (x, y)$, the ideal of the polynomials with constant term $0$. It is a finitely generated submodule of the free module $R$, and it has no torsion. Over a principal ideal domain such a module is free (@thm:snf-submodule-free). Over $R$ it is not.
 
-::: proposition prop:pidm-xy-not-free (The ideal $(x, y)$)
+::: proposition prop:pidm-xy-not-free (The ideal $(x, y)$) {lean="none: this library has not stated that the ideal is indecomposable and not free"}
 Let $R = k[x, y]$ and $\mathfrak{m} = (x, y)$.
 
 1. Any two elements of $\mathfrak{m}$ are linearly dependent over $R$, and $\mathfrak{m}$ is not free.

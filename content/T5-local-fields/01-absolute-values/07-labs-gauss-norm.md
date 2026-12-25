@@ -32,6 +32,9 @@ Let $K$ be a nonarchimedean valued field and $r > 0$.
 3. For $r = 1$ the residue field of $K(x)$ is $k(\bar x)$, where $k$ is the residue field of $K$, and $\bar x$ is transcendental over $k$.
 :::
 
+::: lean thm:labs-gauss-norm
+:::
+
 This absolute value is the **Gauss norm** for the radius $r$. Only the product rule needs an idea. The products in a coefficient of $gh$ could cancel. So we look for a coefficient in which one product is larger than all others.
 
 ::: proof
@@ -60,6 +63,9 @@ Let $K$ be a nonarchimedean valued field, let $g \in \mathcal{O}_K[x]$ be monic,
 
 ::: proof
 A monic polynomial has a coefficient $1$, so $\lVert g_1 \rVert \geq 1$ and $\lVert g_2 \rVert \geq 1$. The product is $\lVert g \rVert = 1$. So both norms are $1$.
+:::
+
+::: lean cor:labs-monic-factors
 :::
 
 ::: pitfall pit:labs-max-points (The norm is not the largest value)

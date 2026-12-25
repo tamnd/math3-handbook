@@ -1,7 +1,7 @@
 ---
 title: "Hai bài toán giải qua bài toán đối ngẫu"
 source: content/C4-optimization/04-lagrange-duality/07-ldual-applications.md
-source_hash: "8eee3b31"
+source_hash: "054a4063"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ với các biến $w \in \mathbb{R}^n$ và $\beta \in \mathbb{R}$. Một điểm
 
 Bài toán là một quy hoạch toàn phương lồi với $n + 1$ biến và $N$ ràng buộc. Số điểm $N$ thường lớn hơn $n$ nhiều, và các điểm đi vào bài toán đối ngẫu chỉ qua các tích trong của chúng.
 
-::: proposition prop:ldual-svm-dual (Bài toán đối ngẫu của SVM)
+::: proposition prop:ldual-svm-dual (Bài toán đối ngẫu của SVM) {lean="none: phép tính bài toán đối ngẫu và sự tồn tại của điểm tối ưu cần đối ngẫu mạnh, mà Mathlib không có"}
 Bài toán đối ngẫu của @eq:ldual-svm là
 $$ \text{cực đại hóa } \sum_k \lambda_k - \frac12 \Big\lVert \sum_k \lambda_k y_k a_k \Big\rVert^2 \quad \text{với ràng buộc} \quad \lambda \ge 0 , \quad \sum_k \lambda_k y_k = 0 . $$ {#eq:ldual-svm-dual}
 Nếu cả hai lớp khác rỗng và có một siêu phẳng tách ngặt chúng, thì cả hai bài toán có điểm tối ưu, các giá trị bằng nhau, và $w^* = \sum_k \lambda^*_k y_k a_k$.
@@ -32,7 +32,7 @@ $$ \tfrac12 \lVert w \rVert^2 + \sum_k \lambda_k \big( 1 - y_k (\langle w, a_k \
 Số hạng chứa $\beta$ chỉ bị chặn dưới khi $\sum_k \lambda_k y_k = 0$. Phần chứa $w$ đạt cực tiểu tại $w = \sum_k \lambda_k y_k a_k$, và ở đó nó bằng $-\frac12 \lVert w \rVert^2$. Điều này cho @eq:ldual-svm-dual. Một siêu phẳng tách ngặt, sau khi co giãn, thỏa mãn các ràng buộc với một $(w, \beta)$ nào đó, và khi đó $(2w, 2\beta)$ thỏa mãn chúng một cách ngặt, tức là một điểm Slater. Hàm mục tiêu bị chặn dưới bởi $0$, nên @thm:ldual-strong-duality cho các giá trị bằng nhau và một $\lambda^*$ tối ưu đối ngẫu. Bài toán gốc có một điểm cực tiểu. Một điểm nhãn $+1$ chặn dưới $\beta$ bởi $1 - \langle w, a_k \rangle$, và một điểm nhãn $-1$ chặn trên nó bởi $-1 - \langle w, a_k \rangle$. Vậy các điểm chấp nhận được có $\lVert w \rVert \le \lVert w_0 \rVert$, với một $(w_0, \beta_0)$ chấp nhận được, tạo thành một tập compact, và hàm mục tiêu đạt cực tiểu trên đó. Theo @prop:ldual-kkt-gap, gradient theo $w$ của hàm Lagrange bằng không tại $(w^*, \lambda^*)$, và đó là công thức cho $w^*$.
 :::
 
-::: proposition prop:ldual-support-vectors (Các vectơ hỗ trợ)
+::: proposition prop:ldual-support-vectors (Các vectơ hỗ trợ) {lean="none: chứng minh cần đối ngẫu mạnh cho bài toán này, mà Mathlib không có"}
 Cho $(w^*, \beta^*)$ là nghiệm của @eq:ldual-svm và $\lambda^*$ là nghiệm của @eq:ldual-svm-dual. Nếu $\lambda^*_k > 0$, thì $y_k (\langle w^*, a_k \rangle + \beta^*) = 1$, nên $a_k$ nằm trên mép của dải, và $\beta^* = y_k - \langle w^*, a_k \rangle$.
 :::
 
@@ -60,7 +60,7 @@ Các điểm của @fig:ldual-svm cùng với hai điểm nữa trong mỗi lớ
 
 Bài toán đối ngẫu có một phương trình và một hộp, và điều này gợi ý thay đổi hai nhân tử mỗi lần. Dịch $\lambda_i$ một lượng $y_i t$ và $\lambda_j$ một lượng $-y_j t$. Việc này giữ $\sum_k \lambda_k y_k$ cố định, và $w$ dịch một lượng $t (a_i - a_j)$. Dọc theo đường thẳng này, hàm mục tiêu đối ngẫu là một hàm bậc hai lõm của $t$ với đạo hàm cấp hai $-\lVert a_i - a_j \rVert^2$, nên $t$ tốt nhất cho bởi một công thức, rồi cắt vào hộp. Đây là phương pháp của J. Platt, gọi là *sequential minimal optimization* (tối ưu hóa nhỏ nhất tuần tự), ở đây với mọi cặp được lấy lần lượt [@platt1998].
 
-::: algorithm alg:ldual-svm-coordinate (Leo dốc theo tọa độ từng cặp cho bài toán đối ngẫu của SVM)
+::: algorithm alg:ldual-svm-coordinate (Leo dốc theo tọa độ từng cặp cho bài toán đối ngẫu của SVM) {lean="none: thủ tục là một phương pháp lặp trên các số dấu phẩy động với một dung sai, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: các điểm $a_k$, các nhãn $y_k$, cận $C$ (hoặc $+\infty$), một dung sai.
 1. $\lambda \leftarrow 0$, $w \leftarrow 0$
 2. với mỗi cặp $i \ne j$ có $a_i \ne a_j$:
@@ -100,7 +100,7 @@ $$ \text{cực đại hóa } H(p) \quad \text{với ràng buộc} \quad p \in \D
 Hàm $-H$ lồi, vì nó là tổng của các hàm lồi $p_k \log p_k$. Đặt
 $$ Z(\theta) = \sum_k e^{\langle \theta, f_k \rangle} , \qquad p_\theta(k) = \frac{e^{\langle \theta, f_k \rangle}}{Z(\theta)} , \qquad \theta \in \mathbb{R}^d . $$
 
-::: proposition prop:ldual-max-entropy (Entropy cực đại qua bài toán đối ngẫu)
+::: proposition prop:ldual-max-entropy (Entropy cực đại qua bài toán đối ngẫu) {lean="none: Mathlib không có kết quả entropy cực đại cho họ mũ, và chứng minh cần các phép tính gradient dài"}
 Với mọi phân phối $p$ có các trung bình $m$ và mọi $\theta$,
 $$ H(p) \le \log Z(\theta) - \langle \theta, m \rangle . $$ {#eq:ldual-entropy-bound}
 Nếu $\theta^*$ cực tiểu hóa hàm lồi $\phi(\theta) = \log Z(\theta) - \langle \theta, m \rangle$, thì $p_{\theta^*}$ có các trung bình $m$, và nó là nghiệm duy nhất của @eq:ldual-max-entropy.
@@ -116,7 +116,7 @@ Hàm $\log Z$ là một log-sum-exp của các hàm tuyến tính của $\theta$
 
 Cận @eq:ldual-entropy-bound là đối ngẫu yếu, và $\phi$ là số đối của hàm đối ngẫu. Lấy nhân tử $-\theta$ cho các trung bình và nhân tử tốt nhất cho $\sum_k p_k = 1$. Khi đó infimum của hàm Lagrange là $\langle \theta, m \rangle - \log Z(\theta)$ (@exr:ldual-die). Bài toán gốc có $N$ ẩn, còn bài toán đối ngẫu chỉ có $d$. Lời giải có dạng một phân phối Gibbs, hàm mũ của một hàm tuyến tính của các đặc trưng, mà @exr:kkt-entropy đã tìm ra từ các điều kiện KKT. Bài toán đối ngẫu trơn và lồi, và ma trận Hesse của nó là ma trận hiệp phương sai của các đặc trưng dưới $p_\theta$, nên phương pháp Newton thích hợp với nó.
 
-::: algorithm alg:ldual-max-entropy (Entropy cực đại bằng phương pháp Newton trên bài toán đối ngẫu)
+::: algorithm alg:ldual-max-entropy (Entropy cực đại bằng phương pháp Newton trên bài toán đối ngẫu) {lean="none: thủ tục là một phương pháp Newton lặp trên các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: các đặc trưng $f_1, \dots, f_N \in \mathbb{R}^d$, các trung bình $m$, một dung sai.
 1. $\theta \leftarrow 0$
 2. tính $p_\theta$, gradient $g = \sum_k p_\theta(k) f_k - m$ và hiệp phương sai $H = \sum_k p_\theta(k) (f_k - \bar f)(f_k - \bar f)^{\mathsf T}$, trong đó $\bar f = g + m$

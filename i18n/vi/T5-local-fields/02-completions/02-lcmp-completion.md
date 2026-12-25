@@ -1,7 +1,7 @@
 ---
 title: "Phép bổ sung đầy đủ giữ lại những gì"
 source: content/T5-local-fields/02-completions/02-lcmp-completion.md
-source_hash: "d371e419"
+source_hash: "649de74d"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Cho $K$ và $L$ là các trường có giá trị tuyệt đối, trong đó $L$
 Giả sử $a_n \to x$ và $b_n \to y$. Khi đó $a_n + b_n \to x + y$ và $a_nb_n \to xy$, và các phép toán của $L$ liên tục. Vậy $\hat\sigma(x + y) = \hat\sigma(x) + \hat\sigma(y)$ và $\hat\sigma(xy) = \hat\sigma(x)\hat\sigma(y)$. Ngoài ra, $\hat\sigma(1) = 1$ và $\lvert \hat\sigma(x) \rvert = \lim \lvert a_n \rvert = \lvert x \rvert$.
 
 Theo cách dựng, ảnh nằm trong bao đóng của $\sigma(K)$. Vì $\hat\sigma$ bảo toàn khoảng cách, ảnh là một không gian đầy đủ, nên nó đóng trong $L$. Nó chứa $\sigma(K)$, nên nó là toàn bộ bao đóng.
+:::
+
+::: lean prop:lcmp-extension
 :::
 
 ::: corollary cor:lcmp-recognize (Cách nhận ra một bổ sung đầy đủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}

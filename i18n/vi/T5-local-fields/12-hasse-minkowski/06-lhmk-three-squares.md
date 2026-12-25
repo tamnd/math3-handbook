@@ -1,7 +1,7 @@
 ---
 title: "Ba bình phương"
 source: content/T5-local-fields/12-hasse-minkowski/06-lhmk-three-squares.md
-source_hash: "ebe685e1"
+source_hash: "d19bef46"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Những số nào là tổng của ba bình phương? Ta thử các số đầu 
 Các số từ $1$ đến $256$ trong bốn khối với các hàng tám số. Bên trái mỗi hàng là số đầu tiên của hàng. Một ô được tô là một số không phải là tổng của ba bình phương. Cột của $7$, $15$, $23$ và tiếp theo được tô hết. Các ô được tô khác là $4$ và $16$ nhân với các số như vậy.
 :::
 
-::: theorem thm:lhmk-three-squares (Ba bình phương)
+::: theorem thm:lhmk-three-squares (Ba bình phương) {lean="none: thư viện này chỉ có một chiều, cho một lớp số modulo 8"}
 Cho $n \geq 1$ là một số nguyên. Khi đó $n = x^2 + y^2 + z^2$ có nghiệm với $x, y, z \in \mathbb{Z}$ khi và chỉ khi $n$ không có dạng $4^a(8b + 7)$ với $a, b \geq 0$.
 :::
 

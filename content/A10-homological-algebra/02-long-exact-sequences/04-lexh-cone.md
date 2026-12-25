@@ -13,6 +13,9 @@ It comes with the two morphisms of complexes
 $$ B \xrightarrow{\ \iota\ } \operatorname{cone}(f) \xrightarrow{\ \pi\ } A[1], \qquad \iota(b) = (0, b), \qquad \pi(a, b) = a . $$ {#eq:lexh-iota-pi}
 :::
 
+::: lean def:lexh-cone
+:::
+
 As in Chapter 1 the letters $a$ and $b$ stand for morphisms from an object $X$. We have $d^2(a, b) = (d^2a,\ -fda + dfa + d^2b) = 0$. The minus sign in the first component makes this work, and it is also the sign of the shift $A[1]$. So $\iota$ and $\pi$ commute with the differentials, and $A[1]$ appears with its own differential, as promised in @sec:chcx-shift. @fig:lexh-cone shows the three arrows.
 
 ::: figure fig:lexh-cone {fig=a10-lexh-cone width=0.95}
@@ -46,6 +49,9 @@ A morphism $f$ of complexes in an abelian category is a quasi-isomorphism exactl
 
 ::: proof
 In @eq:lexh-cone-long all $H^i(\operatorname{cone}(f))$ are $0$ exactly when all $H^i(f)$ are isomorphisms.
+:::
+
+::: lean cor:lexh-cone-qis
 :::
 
 This is @lem:chcx-row-cone again, with a shorter proof.

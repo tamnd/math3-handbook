@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ và phép đổi cơ sở"
 source: content/G13-schemes/07-proj/04-prj-functorial.md
-source_hash: "8b46c79c"
+source_hash: "2441eb0f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Ba dạng $F_0, F_1, F_2$ cùng bậc theo hai biến xác định một ánh xạ $(s : t) \mapsto (F_0 : F_1 : F_2)$ từ đường thẳng đến mặt phẳng, ở những nơi mà chúng không đồng thời bằng $0$. Theo ngôn ngữ của các vành, đây là một đồng cấu $x_i \mapsto F_i$ nhân các bậc với một hằng số.
 
-::: proposition prop:prj-maps (Các cấu xạ từ các đồng cấu)
+::: proposition prop:prj-maps (Các cấu xạ từ các đồng cấu) {lean="none: Mathlib chỉ có cấu xạ cho các phần tử bậc một, và không có tính duy nhất"}
 Cho $\varphi : S_\bullet \to T_\bullet$ là một đồng cấu vành và $d \ge 1$ với $\varphi(S_n) \subseteq T_{dn}$ với mọi $n$. Gọi $U$ là tập các $\mathfrak{q} \in \operatorname{Proj} T_\bullet$ với $\varphi(S_+) \not\subseteq \mathfrak{q}$.
 
 1. Tập $U$ là mở, và có đúng một cấu xạ $\psi : U \to \operatorname{Proj} S_\bullet$ có tính chất sau. Với mọi phần tử thuần nhất $f \in S_\bullet$ bậc dương, $\psi^{-1}(D_+(f)) = D_+(\varphi(f))$, và trên tập này $\psi$ được cho bởi $S_{(f)} \to T_{(\varphi(f))}$, $a/f^m \mapsto \varphi(a)/\varphi(f)^m$.

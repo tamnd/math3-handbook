@@ -26,9 +26,9 @@ TS = [(j / 20000) ** 2 for j in range(20001)]
 ERR = {n: max(math.sqrt(t) - p(n, t) for t in TS) for n in NS}
 assert [round(ERR[n], 4) for n in NS] == [0.5, 0.259, 0.1336, 0.0681, 0.0344]
 assert all(ERR[n] <= 2 / (n + 1) for n in NS)
-ALT = ("Five error curves over [0, 1], plotted against the square root of t, all starting at 0. The top one rises to 0.5 at t = 1. The other four are "
-       "humps that rise fast, peak near the left end and fall slowly; each is lower than the one before and peaks "
-       "closer to 0. Dashed horizontal lines in the same colours mark the bounds 2/(n+1).")
+ALT = ("Five error curves over [0, 1], plotted against the square root of t, all starting at 0. The top one rises to "
+       "0.5 at t = 1. The other four are humps; each is lower than the one before and peaks closer to 0. Dashed "
+       "horizontal lines in the colours of the humps mark their bounds 2/(n+1).")
 
 
 @figure("n3-sw-square-root", size=(FULL * 0.85, 2.3), aspect="auto", alt=ALT)

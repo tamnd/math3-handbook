@@ -74,6 +74,9 @@ For $1 \le M \le 10^4$ let $N(M)$ be the number of integer points on the circle 
 Show in Lean that two different circles in $\mathbb{R}^2$ with the same radius have at most two common points. Use this form: if $k$ and $l$ lie on both circles and $k \ne l$, then every common point is $k$ or $l$. Then compute the number $396$ of @ex:hrs-circle-five by `decide`.
 :::
 
+::: lean exr:hrs-lean
+:::
+
 ## Talk about it
 
 - The restriction of $\hat f$ to a sphere makes sense for $f \in L^p$ with some $p > 1$, but not for a hyperplane. What is different for the two surfaces, first in words for a small piece of the surface and then in the proof?

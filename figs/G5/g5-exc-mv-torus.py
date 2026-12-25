@@ -117,7 +117,6 @@ def plot(a, b):
     draw_runs(a, circle_v(math.pi), "accent", 1.1)
     a.label(proj(point(FRONT, 0.0)), "T^2 \\setminus V", pos="below", size="footnotesize", gap=11)
     a.label(proj(point(math.pi / 2, math.pi)), "T^2 \\setminus U", pos="above", size="footnotesize")
-    a.label((-3.0, 1.55), "(a)", pos="right", math=False)
     body(b)
     draw_runs(b, circle_v(0.0), "muted", 0.7, hidden=None, shown="dashed")
     draw_runs(b, circle_v(math.pi), "muted", 0.7, hidden=None, shown="dashed")
@@ -125,4 +124,3 @@ def plot(a, b):
     draw_runs(b, circle_v(3 * math.pi / 2), "accent", 1.3)
     b.label(proj(point(FRONT + 0.5, math.pi / 2)), "\\alpha", pos="above", color="accent", halo=True)
     b.label(proj(point(FRONT - 0.5, 3 * math.pi / 2)), "\\beta", pos="below", color="accent", halo=True)
-    b.label((-3.0, 1.55), "(b)", pos="right", math=False)

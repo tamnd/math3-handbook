@@ -12,6 +12,9 @@ The $\mathbb{Z}/4$-module $\mathbb{Z}/2$ fails the test. The map $f: (2) \to \ma
 Let $R$ be a ring and $E$ a left $R$-module. Then $E$ is injective exactly when, for each left ideal $I$ of $R$, each $R$-linear map $f: I \to E$ extends to an $R$-linear map $R \to E$. Equivalently, for each such $f$ there is $e \in E$ with $f(a) = ae$ for all $a \in I$.
 :::
 
+::: lean thm:injf-baer
+:::
+
 The two forms of the condition agree, since an $R$-linear map $g: R \to E$ is $r \mapsto r\,g(1)$. So $g$ extends $f$ exactly when $e = g(1)$ has $f(a) = ae$ on $I$.
 
 ::: proof
@@ -36,6 +39,9 @@ Over $\mathbb{Z}$, Baer's condition is easy to read. A nonzero ideal is $n\mathb
 Let $R$ be an integral domain. An $R$-module $D$ is a **divisible module** if for each $d \in D$ and each nonzero $r \in R$ there is $x \in D$ with $rx = d$, that is, if $rD = D$ for each $r \neq 0$. A divisible $\mathbb{Z}$-module is a divisible group.
 :::
 
+::: lean def:injf-divisible
+:::
+
 ::: theorem thm:injf-pid-divisible (Injective means divisible)
 Let $R$ be an integral domain and $E$ an $R$-module.
 
@@ -47,6 +53,9 @@ Let $R$ be an integral domain and $E$ an $R$-module.
 1. Let $d \in E$ and $r \neq 0$. Since $R$ is a domain, $sr = 0$ only for $s = 0$, so $f: Rr \to E$, $f(sr) = sd$, is a well defined linear map. By @thm:injf-baer there is $e$ with $f(a) = ae$ on $Rr$. At $a = r$ this gives $re = d$.
 
 2. Let $I$ be an ideal and $f: I \to E$ linear. Then $I = (a)$ for some $a$. If $a = 0$, the map $0$ extends $f$. If $a \neq 0$, choose $e$ with $ae = f(a)$. Then $f(sa) = s f(a) = (sa)e$ for each $sa \in I$. By @thm:injf-baer, $E$ is injective.
+:::
+
+::: lean thm:injf-pid-divisible
 :::
 
 ::: example ex:injf-divisible-groups (Divisible groups)

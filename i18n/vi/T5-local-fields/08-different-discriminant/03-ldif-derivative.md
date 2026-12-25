@@ -1,7 +1,7 @@
 ---
 title: "Đạo hàm"
 source: content/T5-local-fields/08-different-discriminant/03-ldif-derivative.md
-source_hash: "60afc2ff"
+source_hash: "a3a8c7c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ R^\vee = g'(x)^{-1}R . $$ {#eq:ldif-dual-order}
 *Phần 1.* Từ $R \subseteq \mathcal{O}_L$, ta được $\mathcal{O}_L^\vee \subseteq R^\vee = g'(x)^{-1}R \subseteq g'(x)^{-1}\mathcal{O}_L$. Do đó $g'(x)\mathcal{O}_L^\vee \subseteq \mathcal{O}_L$, và điều này có nghĩa là $g'(x) \in \mathfrak{D}_{L/K}$.
 
 *Phần 2.* Nếu $R = \mathcal{O}_L$ thì @eq:ldif-dual-order trở thành $\mathcal{O}_L^\vee = g'(x)^{-1}\mathcal{O}_L$. Ngược lại, giả sử $\mathfrak{D}_{L/K} = g'(x)\mathcal{O}_L$. Khi đó $g'(x)^{-1}\mathcal{O}_L = \mathcal{O}_L^\vee \subseteq g'(x)^{-1}R$, nên $\mathcal{O}_L \subseteq R$.
+:::
+
+::: lean prop:ldif-derivative
 :::
 
 Nếu $\ell/k$ tách được thì có một $x$ sao cho $\mathcal{O}_L = \mathcal{O}_K[x]$, theo @thm:lrmg-monogenic. Vậy một đạo hàm là đủ để tính iđêan sai phân. Với một trường địa phương, điều này luôn làm được. Gọi $x = x_1, x_2, \dots, x_n$ là các nghiệm của $g(X)$ trong $\bar K$. Khi đó $g'(x) = \prod_{i \geq 2}(x - x_i)$, và
@@ -64,6 +67,9 @@ Hai phát biểu cuối tương đương theo phần 1 của @prop:ldif-rules.
 *Giả sử $e > 1$.* Lớp $y$ của $\Pi$ khác $0$ trong $V$, và $y^e = 0$. Do đó phép nhân với $yz$ là lũy linh với mọi $z \in V$, và vết của nó bằng $0$. Vậy dạng này suy biến.
 
 *Giả sử $e = 1$.* Khi đó $V = \ell$. Nếu $\ell/k$ tách được thì dạng này không suy biến theo A7, @lem:intx-trace-form. Bây giờ giả sử $\ell/k$ không tách được, và gọi $p$ là đặc số của các trường này. Ta chứng tỏ rằng vết của mọi $y \in \ell$ bằng $0$. Vết này bằng $[\ell : k(y)]$ nhân với vết của $y$ đối với $k(y)/k$. Nếu $y$ tách được trên $k$ thì $\ell/k(y)$ không tách được, và $p$ là ước của bậc của mở rộng đó. Nếu $y$ không tách được trên $k$ thì đa thức tối tiểu của nó là một đa thức theo $X^p$. Do đó hệ số thứ hai của đa thức này bằng $0$, và vết là số đối của hệ số đó. Vậy dạng này bằng $0$.
+:::
+
+::: lean thm:ldif-unramified
 :::
 
 ::: check chk:ldif-derivative

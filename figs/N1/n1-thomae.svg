@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.69pt" height="168.11pt" viewBox="0 0 294.69 168.11">
 <!-- figure n1-thomae from figs/N1/n1-thomae.py, function thomae; fig:cont-thomae -->
-<metadata id="m3-figure">{"name": "n1-thomae", "source": "figs/N1/n1-thomae.py", "function": "thomae", "labels": ["fig:cont-thomae"], "sha256": "a599ddc5fd01980b9ec5ed1b32ec6f4b3b3d8c83423f5b4dcc8007b2adeda5ac", "alt": "Dots that form a pattern like popcorn: one dot at height 1 at each end, one at height one half in the middle, two at height one third, and many small dots near the x-axis."}</metadata>
+<metadata id="m3-figure">{"name": "n1-thomae", "source": "figs/N1/n1-thomae.py", "function": "thomae", "labels": ["fig:cont-thomae"], "sha256": "ae6b96b8cac4ada3434b8807ca5943fb5c967509cc3ad6fc37e0d16900d88cdf", "alt": "Dots that form a pattern like popcorn: one dot at height 1 at each end, one at height one half in the middle, two at height one third, two at height one quarter, and many small dots below them, crowding toward the x-axis. A dashed line at the height epsilon has only the seven large dots above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

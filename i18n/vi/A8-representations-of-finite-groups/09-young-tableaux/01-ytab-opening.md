@@ -1,7 +1,7 @@
 ---
 title: "Các cách điền một biểu đồ"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/01-ytab-opening.md
-source_hash: "a4a4352c"
+source_hash: "bf4accc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ Cho $\lambda$ là một phân hoạch của $n$, đồng nhất với biểu đ�
 Một **bảng Young** có hình dạng $\lambda$ là một cách điền vào biểu đồ của $\lambda$ các số $1, \dots, n$, mỗi ô một số. Ta viết $t(i, j)$ cho số nằm trong ô $(i, j)$.
 :::
 
+::: lean def:ytab-tableau
+:::
+
 Vậy một bảng Young là một song ánh từ tập các ô lên $\{1, \dots, n\}$, và với mỗi hình dạng có $n!$ bảng như vậy. Đây là các cách điền của @def:symr-tabloid. Nhóm $S_n$ tác động lên chúng: $\sigma t$ là bảng với $(\sigma t)(i, j) = \sigma(t(i, j))$. Tác động này tự do và bắc cầu, nên với hai bảng $t$ và $s$ cùng hình dạng có đúng một $\sigma$ với $s = \sigma t$.
 
 ::: definition def:ytab-standard (Bảng Young chuẩn)
 Một bảng Young là một **bảng Young chuẩn** nếu các số của nó tăng dần từ trái sang phải dọc theo mỗi hàng và từ trên xuống dưới dọc theo mỗi cột.
+:::
+
+::: lean def:ytab-standard
 :::
 
 Trong một bảng chuẩn, số $1$ nằm ở ô $(1, 1)$, và số $n$ nằm ở một ô vừa kết thúc hàng của nó vừa kết thúc cột của nó. Các bảng chuẩn có hình dạng $\lambda$ là các cách điền mà @sec:symr-lattice đã ghép với các đường đi tới $\lambda$ trong dàn Young. Vậy số lượng của chúng là $f^\lambda$. Với $(3, 2)$, năm bảng chuẩn của @fig:ytab-opening có các hàng
@@ -32,6 +38,9 @@ Một bảng $t$ chia $\{1, \dots, n\}$ theo hai cách: thành các tập số c
 
 ::: definition def:ytab-row-column-groups (Nhóm hàng và nhóm cột)
 Cho $t$ là một bảng Young. Nhóm hàng $R_t$ là nhóm các hoán vị $\sigma \in S_n$ biến tập số của mỗi hàng của $t$ lên chính nó. Nhóm cột $C_t$ là nhóm các hoán vị biến tập số của mỗi cột của $t$ lên chính nó.
+:::
+
+::: lean def:ytab-row-column-groups
 :::
 
 Cho $t_0$ là bảng có các số $1, \dots, n$ xếp theo thứ tự dọc theo các hàng. Khi đó $R_{t_0}$ là nhóm con Young $S_\lambda$ của @def:symr-young-subgroup. Tổng quát, $R_t \cong S_{\lambda_1} \times S_{\lambda_2} \times \cdots$ và $C_t \cong S_{\lambda'_1} \times S_{\lambda'_2} \times \cdots$. Ba sự kiện sau được dùng đi dùng lại.

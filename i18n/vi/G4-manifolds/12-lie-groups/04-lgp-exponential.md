@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ mũ
 source: content/G4-manifolds/12-lie-groups/04-lgp-exponential.md
-source_hash: "0b5098da"
+source_hash: "2a0072e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trên $\mathrm{GL}_n(\mathbb{R})$, trường bất biến trái của $A$ là $A
 
 ::: definition def:lgp-one-parameter-subgroup (Nhóm con một tham số)
 Một **nhóm con một tham số** của một nhóm Lie $G$ là một ánh xạ trơn $\gamma \colon \mathbb{R} \to G$ là một đồng cấu, $\gamma(s + t) = \gamma(s) \gamma(t)$.
+:::
+
+::: lean def:lgp-one-parameter-subgroup
 :::
 
 Tên gọi này có từ truyền thống: nhóm con là ánh xạ, không phải ảnh của nó. Trên $S^1$ các ánh xạ $t \mapsto e^{ict}$ là các nhóm con một tham số, và trên $T^2$ là các ánh xạ $t \mapsto (e^{iat}, e^{ibt})$. Với $b/a$ vô tỉ, ảnh của ánh xạ thứ hai trù mật trong $T^2$ (@prop:sie-dense-line).

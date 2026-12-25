@@ -27,8 +27,8 @@ for n in NS:
         assert abs(p(n, k)) < 1e-9
 assert abs(p(10, 0.5) - 1) < abs(p(3, 0.5) - 1) < abs(p(1, 0.5) - 1)
 ALT = ("A graph over x from -3 to 3. The thick sine curve sin pi x has zeros at the integers and height 1. Three "
-       "thin curves follow it near 0 with the same zeros up to 1, 3 and 10, and leave it farther out, the one for "
-       "N = 1 at once after x = 1, the one for N = 10 hardly in this range.")
+       "thin curves follow it near 0 with the same zeros up to 1, 3 and 10, and leave it farther out, the one for N "
+       "= 1 at once after x = 1, the one for N = 10 slowly, with a wave of height about 1.8 between 2 and 3.")
 
 
 def halo_axes(c, *args, **kw):

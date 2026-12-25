@@ -18,6 +18,9 @@ $$ d\,(1 \otimes 1) = u\,(m \otimes 1) + v\,(1 \otimes n) = u\,(0 \otimes 1) + v
 So the group has at most $d$ elements, and the onto map $\tilde\mu$ is a bijection.
 :::
 
+::: lean prop:tnsm-cyclic-groups
+:::
+
 In $\mathbb{Z}/4 \otimes \mathbb{Z}/6$, $d = 2$, so a pure tensor $a \otimes b$ is $1 \otimes 1$ when $ab$ is odd and $0$ otherwise (@fig:tnsm-cyclic).
 
 ::: figure fig:tnsm-cyclic {fig=a6-tnsm-cyclic width=0.95}
@@ -37,6 +40,9 @@ Let $T$ be a torsion abelian group. Then $\mathbb{Q} \otimes T = 0$. In particul
 ::: proof
 It is enough to show $q \otimes t = 0$ for pure tensors. Let $n \geq 1$ with $nt = 0$. Then
 $$ q \otimes t = \Bigl(n \cdot \frac{q}{n}\Bigr) \otimes t = \frac{q}{n} \otimes nt = \frac{q}{n} \otimes 0 = 0 . $$
+:::
+
+::: lean prop:tnsm-q-torsion
 :::
 
 @fig:tnsm-torsion shows the chain for $\frac12 \otimes 1$. The proof uses only that each element of $\mathbb{Q}$ is $n$ times some element, for each $n \geq 1$. So it shows $D \otimes T = 0$ for any group $D$ with this property, such as $\mathbb{R}$ or $\mathbb{Q}/\mathbb{Z}$. Chapter 7 calls these groups divisible.
@@ -75,6 +81,9 @@ The left side is a left $R$-module by @prop:tnsm-bimodule. The map $\beta(r + I,
 For the inverse, let $\psi(m) = (1 + I) \otimes m$. For $a \in I$, $\psi(am) = (a + I) \otimes m = 0$, so $\psi$ induces $\bar\psi : M/IM \to R/I \otimes_R M$. Then $\varphi\bar\psi(m + IM) = m + IM$, and $\bar\psi\varphi((r + I) \otimes m) = (1 + I) \otimes rm = (r + I) \otimes m$. So $\bar\psi\varphi$ is the identity on pure tensors, hence everywhere.
 :::
 
+::: lean thm:tnsm-quotient
+:::
+
 For ideals $I$ and $J$ of a commutative ring, $M = R/J$ gives $IM = (I + J)/J$, and so $R/I \otimes_R R/J \cong R/(I + J)$ (@thm:modh-isomorphism-theorems). For example, $\mathbb{Q}[x]/(x - 1) \otimes_{\mathbb{Q}[x]} \mathbb{Q}[x]/(x + 1) = 0$, since $(x + 1) - (x - 1) = 2$ is a unit of $\mathbb{Q}[x]$.
 
 ## Finite abelian groups
@@ -82,7 +91,7 @@ For ideals $I$ and $J$ of a commutative ring, $M = R/J$ gives $IM = (I + J)/J$, 
 A finite abelian group has the form $A \cong \mathbb{Z}/a_1 \oplus \dots \oplus \mathbb{Z}/a_s$ with invariant factors $1 < a_1 \mid \dots \mid a_s$ (@cor:snf-abelian-groups). With $B \cong \bigoplus_j \mathbb{Z}/b_j$, @prop:tnsm-cyclic-groups and @prop:tnsm-direct-sums (proved in @sec:tnsm-right-exact) give
 $$ A \otimes B \cong \bigoplus_{i, j} \mathbb{Z}/\gcd(a_i, b_j) . $$ {#eq:tnsm-groups}
 
-::: algorithm alg:tnsm-groups (The tensor product of two finite abelian groups)
+::: algorithm alg:tnsm-groups (The tensor product of two finite abelian groups) {lean="none: this library has only the step for two cyclic groups"}
 Input: the invariant factors $a_1 \mid \dots \mid a_s$ of $A$ and $b_1 \mid \dots \mid b_t$ of $B$. Output: the invariant factors of $A \otimes B$.
 
 1. $L \gets$ the list of $\gcd(a_i, b_j)$ over all pairs $(i, j)$

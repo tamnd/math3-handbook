@@ -1,7 +1,7 @@
 ---
 title: Các nhóm ma trận
 source: content/G4-manifolds/12-lie-groups/02-lgp-matrix-groups.md
-source_hash: "9f2ac0ef"
+source_hash: "569b13cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $H$ là một nhóm con của một nhóm Lie $G$ đồng thời là một �
 
 ::: definition def:lgp-matrix-lie-group (Nhóm Lie ma trận)
 Một **nhóm Lie ma trận** là một nhóm con của $\mathrm{GL}_n(\mathbb{R})$ vừa là một tập con đóng vừa là một đa tạp con nhúng của $\mathrm{GL}_n(\mathbb{R})$.
+:::
+
+::: lean def:lgp-matrix-lie-group
 :::
 
 Theo @sec:lgp-closed-subgroups, điều kiện thứ hai suy ra từ điều kiện thứ nhất: mỗi nhóm con đóng của $\mathrm{GL}_n(\mathbb{R})$ là một đa tạp con. Một ma trận phức $A + iB$ tác động trên $\mathbb{C}^n = \mathbb{R}^{2n}$ như ma trận thực $\begin{pmatrix} A & -B \\ B & A \end{pmatrix}$. Điều này đặt $\mathrm{GL}_n(\mathbb{C})$ vào trong $\mathrm{GL}_{2n}(\mathbb{R})$ như một nhóm con đóng, nên các nhóm ma trận phức cũng được tính là nhóm Lie ma trận.
@@ -68,6 +71,9 @@ Cho $G$ là một nhóm Lie liên thông, và cho $U$ là một tập mở chứ
 
 ::: proof
 Gọi $H$ là tập các tích như vậy, một nhóm con của $G$. Với $h \in H$, tập mở $hU$ nằm trong $H$, nên $H$ mở. Mỗi lớp kề $gH$ cũng mở, vì là ảnh của $H$ qua vi phôi $L_g$. Phần bù của $H$ là một hợp các lớp kề, nên nó mở, và $H$ đóng. Vì $G$ liên thông và $H \ne \emptyset$, ta có $H = G$.
+:::
+
+::: lean lem:lgp-generated
 :::
 
 ## Nhóm Lorentz và hyperboloid

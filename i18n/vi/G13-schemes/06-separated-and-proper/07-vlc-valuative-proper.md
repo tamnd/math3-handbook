@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn của tính riêng"
 source: content/G13-schemes/06-separated-and-proper/07-vlc-valuative-proper.md
-source_hash: "c957fb5a"
+source_hash: "b8e9b683"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Cho $x \in X$, và cho $s'$ là một điểm đặc biệt hóa của $s = f(x)
 Cho $Z = \overline{\{\xi\}} \subseteq X_R$ với cấu trúc rút gọn của nó. Nó là một lược đồ nguyên với trường hàm $K$. Vì $f$ là đóng phổ dụng, ảnh của $Z$ trong $\operatorname{Spec} R$ là đóng. Ảnh này chứa điểm tổng quát, nên nó chứa điểm đóng. Cho $z \in Z$ là một điểm trên điểm đóng, và $O = \mathcal{O}_{Z,z}$. Khi đó
 $$ R \subseteq O \subseteq K , \qquad \mathfrak{m}_R \subseteq \mathfrak{m}_O . $$ {#eq:vlc-domination}
 Ta khẳng định rằng $O = R$. Cho $e \in O$ với $e \notin R$. Vì $R$ là một vành định giá, $e^{-1} \in \mathfrak{m}_R \subseteq \mathfrak{m}_O$. Khi đó $1 = e \cdot e^{-1} \in \mathfrak{m}_O$, mâu thuẫn. Vậy cấu xạ chính tắc của điểm $z$ là một cấu xạ $\operatorname{Spec} R = \operatorname{Spec} O \to Z \to X_R$ trên $\operatorname{Spec} R$. Tại điểm tổng quát nó là $a'$. Vậy nó là một phép nâng của biểu đồ gồm $a'$ và cấu xạ đồng nhất của $\operatorname{Spec} R$. Theo @lem:vlc-lifts, hợp thành của nó với $X_R \to X$ là một phép nâng của $(a, b)$.
+:::
+
+::: lean thm:vlc-proper
 :::
 
 Đây là **tiêu chuẩn định giá của tính riêng**. Chứng minh cho thấy mỗi giả thiết có vai trò gì.

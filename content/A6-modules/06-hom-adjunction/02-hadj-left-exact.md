@@ -29,6 +29,9 @@ Let $M$ and $N$ be left $R$-modules.
 2. If $hg = 0$, then $h = 0$, since $g$ is onto. Next, $f^* g^* = (gf)^* = 0$. Let $h: B \to N$ with $hf = 0$. Then $h$ is $0$ on $f(A) = \ker g$. By @thm:modh-isomorphism-theorems, $g$ induces an isomorphism $\bar g: B/\ker g \to C$, and $h$ induces $\bar h: B/\ker g \to N$. So $h = h'g$ with $h' = \bar h \bar g^{-1}$.
 :::
 
+::: lean thm:hadj-left-exact
+:::
+
 In words, $\operatorname{Hom}(M, -)$ keeps kernels, and $\operatorname{Hom}(-, N)$ turns cokernels into kernels. The example shows that $\operatorname{Hom}(M, -)$ need not keep onto maps, and that $\operatorname{Hom}(-, N)$ need not turn one to one maps into onto maps.
 
 ## Projective modules
@@ -45,6 +48,9 @@ For a left $R$-module $P$ the following are equivalent.
 
 ::: proof
 For $f \in \operatorname{Hom}(P, C)$, a map $g$ with $pg = f$ is an element of $\operatorname{Hom}(P, B)$ with $p_*(g) = f$. So 2 is @def:proj-projective. By @thm:hadj-left-exact, 2 gives 3. Conversely, for an onto map $p: B \to C$ the sequence $0 \to \ker p \to B \to C \to 0$ is exact, and 3 makes $p_*$ onto.
+:::
+
+::: lean thm:hadj-projective
 :::
 
 In @thm:hadj-projective, item 2 is the lifting property of @def:proj-projective, and item 3 is new. So with the four forms of @thm:proj-equivalent there are now five forms of projectivity. The example above shows again that $\mathbb{Z}/2$ is not projective over $\mathbb{Z}$. Over $\mathbb{Z}/6$, $\mathbb{Z}/2$ is projective (@prop:proj-crt-summands). For the onto map $\mathbb{Z}/6 \to \mathbb{Z}/2$, @prop:hadj-cyclic-hom gives $\operatorname{Hom}_{\mathbb{Z}/6}(\mathbb{Z}/2, \mathbb{Z}/6) \cong \{0, 3\}$ and $\operatorname{Hom}_{\mathbb{Z}/6}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$, and the map sends $3$ to $1$, so it is onto. Chapter 7 studies the modules $N$ for which $\operatorname{Hom}(-, N)$ keeps exact sequences exact, the injective modules.

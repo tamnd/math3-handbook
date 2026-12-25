@@ -34,8 +34,14 @@ The plan: from 1 to 2 we enlarge a small compact disc by a multiplication. From 
 *From 3 to 1.* Let $S$ be a finite set of representatives with $0 \in S$. By @thm:lcmp-expansion each element of $\mathcal{O}_K$ is congruent modulo $\pi^n$ to one of the finitely many sums $s_0 + s_1\pi + \cdots + s_{n - 1}\pi^{n - 1}$ with $s_i \in S$. So for each $n$ finitely many discs of radius $\lvert \pi \rvert^n$ cover $\mathcal{O}_K$, and $\mathcal{O}_K$ is [[totally-bounded|totally bounded]]. It is closed in the complete space $K$, so it is compact (@cor:cpt-closed-totally-bounded). Each $x \in K$ lies in the set $x + \mathcal{O}_K$, which is open and compact.
 :::
 
+::: lean thm:lcmp-locally-compact
+:::
+
 ::: definition def:lcmp-local-field (Local field)
 A **local field** is a field $K$ with a nontrivial nonarchimedean absolute value that satisfies the conditions of @thm:lcmp-locally-compact. So $K$ is complete, with a discrete valuation and a finite residue field. Equivalent absolute values give the same local field.
+:::
+
+::: lean def:lcmp-local-field
 :::
 
 $\mathbb{Q}_p$ is a local field, and so is $\mathbb{F}_q((t))$ for each finite field $\mathbb{F}_q$, by @prop:lcmp-laurent-field. The completion of $\mathbb{F}_3(t)$ in @ex:lcmp-f9 is one, with nine elements in its residue field. The field $\mathbb{C}((t))$ is not a local field, although it is complete with a discrete valuation.
@@ -65,6 +71,9 @@ Equivalent absolute values belong to one local field, and we want to choose one 
 ::: definition def:lcmp-normalized (Normalized absolute value)
 Let $K$ be a local field whose residue field has $q$ elements. The **normalized absolute value** of $K$ is
 $$ \lvert x \rvert_K = q^{-v_K(x)} \quad (x \neq 0) , \qquad \lvert 0 \rvert_K = 0 . $$ {#eq:lcmp-normalized}
+:::
+
+::: lean def:lcmp-normalized
 :::
 
 For $\mathbb{Q}_p$ it is the usual $\lvert x \rvert_p$, with $\lvert p \rvert_p = \frac1p$. In $\mathbb{F}_q((t))$ we have $\lvert t \rvert_K = \frac1q$. In the completion of $\mathbb{F}_3(t)$ at $P = t^2 + 1$ we have $\lvert P \rvert_K = \frac19$. This is the choice for which the product formula of $\mathbb{F}_q(t)$ holds without exponents (@prop:labs-product-formula). It also counts classes: for $x \in \mathcal{O}_K$ with $x \neq 0$ the number $\lvert x \rvert_K^{-1}$ is the index of $x\mathcal{O}_K$ in $\mathcal{O}_K$ (@exr:lcmp-index).

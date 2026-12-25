@@ -29,10 +29,10 @@ assert not np.allclose(vel(-1), vel(1))
 for t in TIMES:
     h = 1e-6
     assert np.allclose((gamma(t + h) - gamma(t - h)) / (2 * h), vel(t), atol=1e-6)
-ALT = ("A curve in the plane shaped like a fish: it starts at the upper right, comes down to the left, turns at the "
-       "origin, goes back to the right below the x-axis, crosses itself at the point (1, 0), and ends at the lower "
-       "right. Five arrows along the curve show the velocity at five times; at the crossing point two arrows point "
-       "in different directions.")
+ALT = ("A curve in the plane shaped like a fish: it starts at the lower right, goes up through the point (1, 0), "
+       "runs back above the x-axis to the origin, goes to the right below the x-axis, crosses itself at (1, 0), and "
+       "ends at the upper right. Five arrows along the curve show the velocity at five times; at the crossing point "
+       "two arrows point in different directions.")
 
 
 @figure("n2-curve-velocity", size=(3.6, 2.9), alt=ALT)

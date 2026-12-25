@@ -1,7 +1,7 @@
 ---
 title: "Phép dịch chuyển và phép cắt cụt"
 source: content/A10-homological-algebra/01-chain-complexes/06-chcx-shift.md
-source_hash: "8b03af46"
+source_hash: "c3fdf333"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Cho $C$ là một phức và $n \in \mathbb{Z}$. **Phép dịch chuyển phức** $C$ đi $n$ bước cho phức $C[n]$ với
 $$ C[n]^i = C^{i+n}, \qquad d_{C[n]} = (-1)^n d_C . $$ {#eq:chcx-shift}
 Với một cấu xạ $f\colon A \to B$, cấu xạ $f[n]\colon A[n] \to B[n]$ là $f^{i+n}$ ở bậc $i$, không có dấu.
+:::
+
+::: lean def:chcx-shift
 :::
 
 Vậy $C[1]$ là $C$ được chuyển một chỗ sang trái, với vi phân đối, như trong @fig:chcx-shift. Một vật $M$ ở bậc $0$ trở thành $M[n]$, với $M$ ở bậc $-n$. Dấu không làm thay đổi các hạt nhân và các ảnh, nên

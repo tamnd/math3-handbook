@@ -1,7 +1,7 @@
 ---
 title: Các λ-hạng thức thuần
 source: content/F7-type-theory/01-untyped-lambda/02-ulc-terms.md
-source_hash: "8a0a0f0f"
+source_hash: "9b39bc45"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ Hai hạng thức với $M =_\alpha N$ là tương đương α.
 1. Tính phản xạ và tính đối xứng suy ra bằng quy nạp theo kích thước, vì các điều kiện 1 tới 3 là đối xứng. Với tính bắc cầu, cho $M =_\alpha N$ và $N =_\alpha P$, và quy nạp theo kích thước của $M$. Trong điều kiện 3, chọn một biến $z$ không xuất hiện trong cả ba hạng thức; nó dùng được cho cả hai cặp, vì cách chọn không quan trọng, và giả thiết quy nạp nối các thân đã đổi tên.
 2. Bằng quy nạp theo kích thước của $M$. Trong điều kiện 3, $\operatorname{FV}(\lambda x.M) = \operatorname{FV}(M\{z/x\}) \setminus \{ z \}$ vì $z$ không xuất hiện trong $M$, và điều tương tự đúng cho $\lambda y.N$; giả thiết quy nạp cho $\operatorname{FV}(M\{z/x\}) = \operatorname{FV}(N\{z/y\})$.
 3. Trước hết, nếu $A =_\alpha B$ và một biến $v$ không xuất hiện trong $A$ lẫn trong $B$, thì $A\{v/u\} =_\alpha B\{v/u\}$ với mỗi biến $u$. Ta chứng minh điều này bằng quy nạp theo kích thước của $A$, với một biến mới trong điều kiện 3 khác $u$ và $v$. Bây giờ quy nạp theo kích thước của $M$. Một biến không có biến ràng buộc nào. Nếu $M = P Q$, giả thiết quy nạp cho $P' =_\alpha P$ với tập $X$, rồi cho $Q' =_\alpha Q$ với $X$ có thêm các biến của $P'$, và điều kiện 2 cho $P' Q' =_\alpha P Q$. Nếu $M = \lambda x.P$, lấy một biến $z$ không xuất hiện trong $M$ lẫn trong $X$; có một biến như vậy, vì tập các biến là vô hạn. Hạng thức $P\{z/x\}$ có kích thước của $P$, nên giả thiết quy nạp cho $P' =_\alpha P\{z/x\}$ mà các biến ràng buộc của nó đôi một khác nhau và khác $X \cup \{ z \}$. Khi đó $\lambda z.P' =_\alpha \lambda x.P$ theo điều kiện 3: với một biến $w$ không xuất hiện trong cả hai hạng thức, sự kiện ở đầu phần này cho $P'\{w/z\} =_\alpha P\{z/x\}\{w/z\} = P\{w/x\}$.
+:::
+
+::: lean prop:ulc-alpha
 :::
 
 Từ nay ta coi các hạng thức tương đương α là bằng nhau, và ta viết $M = N$ thay cho $M =_\alpha N$. Với phần 3 của @prop:ulc-alpha, ta cũng theo quy ước của Barendregt [@barendregt1984, Section 2.1]. Trong một chứng minh hoặc một định nghĩa có hữu hạn hạng thức, các biến ràng buộc của chúng được chọn khác nhau và khác các biến tự do của chúng. Mọi định nghĩa dưới đây cho các kết quả tương đương α trên các hạng thức tương đương α, nên quy ước này là an toàn; @sec:ulc-de-bruijn làm cho điều này chính xác bằng một cách ký hiệu trong đó các hạng thức tương đương α là trùng nhau.

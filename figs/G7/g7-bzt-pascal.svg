@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.09pt" height="165.67pt" viewBox="0 0 239.09 165.67">
 <!-- figure g7-bzt-pascal from figs/G7/g7-bzt-pascal.py, function pascal; no label -->
-<metadata id="m3-figure">{"name": "g7-bzt-pascal", "source": "figs/G7/g7-bzt-pascal.py", "function": "pascal", "labels": [], "sha256": "7ca6b4e876aa5fb579b66b2655c31f2c4aad8d4a40a0e471fdbf3dbe65a7339c", "alt": "An ellipse with six points q_1 to q_6 that are joined in this order by a closed path of six segments. The path crosses itself. The three points r_1, r_2, r_3 where opposite sides cross lie on a dashed line inside the ellipse."}</metadata>
+<metadata id="m3-figure">{"name": "g7-bzt-pascal", "source": "figs/G7/g7-bzt-pascal.py", "function": "pascal", "labels": [], "sha256": "5573c833bd26cd574ad9587ebb7cedd6edddea07e415e5624fea83100b72dc41", "alt": "An ellipse with six points q_1 to q_6 that are joined in this order by a closed path of six segments. The path crosses itself. The three points r_1, r_2, r_3 where opposite sides cross lie inside the ellipse, on a dashed line that goes on beyond it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

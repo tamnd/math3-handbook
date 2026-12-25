@@ -15,10 +15,10 @@ tr = Y[(Y > -1) & (Y < 1)]
 assert tr.min() == 0 and tr.max() < 1
 ball = Y[np.abs(Y) < 0.5]
 assert ball.min() == 0 and ball.max() < 0.5
-ALT = ("A number line from -1 to 1.5. The space Y = [0, 1] is a thick grey segment with filled ends. Above the line, "
-       "a dashed open interval from -1 to 1 with hollow ends. On Y, the part from 0, filled, to 1, hollow, is drawn "
-       "in colour: the trace [0, 1). Below the line, a shorter coloured piece from 0 to 1/2 marks the ball of Y "
-       "about 0, next to a dashed interval from -1/2 to 1/2.")
+ALT = ("A number line from -1 to 1.5. The space Y = [0, 1] is a thick grey segment. Above the line, a dashed open "
+       "interval from -1 to 1 with hollow ends. On Y, the part from 0, filled, to 1, hollow, is drawn in colour: the "
+       "trace [0, 1). Below the line, a shorter coloured piece from 0 to 1/2 marks the ball of Y about 0, next to a "
+       "dashed interval from -1/2 to 1/2.")
 
 
 @figure("n3-mtop-relative-open", size=(FULL, 1.5), alt=ALT)

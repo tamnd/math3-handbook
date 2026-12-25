@@ -15,7 +15,7 @@ By @thm:lunr-eisenstein $\mathcal{O}_L = \mathcal{O}_K[\Pi]$. So $d(L/K)$ is the
 
 So the number $d(L)$ of @lem:lunr-discriminant, which counts in Serre's mass formula, is the exponent of the different.
 
-::: theorem thm:ldif-exponent (Bounds for the exponent)
+::: theorem thm:ldif-exponent (Bounds for the exponent) {lean="none: this library has only a lower bound for the exponent"}
 Let $L/K$ be a finite separable extension with a separable residue extension.
 
 1. If $L/K$ is tame, then $d(L/K) = e - 1$.

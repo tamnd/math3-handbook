@@ -72,6 +72,9 @@ The category $\mathcal{F}$ contains $0$ and is closed under direct sums, so it i
 Now let $f = 2 \colon \mathbb{Z} \to \mathbb{Z}$. Its kernel is $0$, so $f$ is mono by @prop:abc-mono-kernel. Here $S = \mathbb{Z}$, so its cokernel in $\mathcal{F}$ is $\mathbb{Z} \to 0$, and $f$ is epi by the dual statement. But $f$ is not an isomorphism, since $1 \notin 2 \mathbb{Z}$. By the remark after @def:abc-abelian, $\mathcal{F}$ is not abelian.
 :::
 
+::: lean prop:abc-free-not-abelian
+:::
+
 In the language of @thm:abc-coimage-image, the map $2$ has the coimage $\mathbb{Z} / 0 = \mathbb{Z}$ and the image $\ker(\mathbb{Z} \to 0) = \mathbb{Z}$, and $\bar f = 2$ is not an isomorphism. Two more categories fail in other ways.
 
 1. *Topological abelian groups.* They form an additive category with kernels and cokernels. The identity of $\mathbb{R}$, from the discrete topology to the usual topology, is continuous, mono and epi. Its coimage is $\mathbb{R}$ with the discrete topology and its image is $\mathbb{R}$ with the usual topology, and $\bar f$ is not a homeomorphism.

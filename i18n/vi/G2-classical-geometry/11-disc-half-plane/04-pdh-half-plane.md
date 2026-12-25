@@ -1,7 +1,7 @@
 ---
 title: Nửa mặt phẳng
 source: content/G2-classical-geometry/11-disc-half-plane/04-pdh-half-plane.md
-source_hash: "07777048"
+source_hash: "82bef605"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $$\cosh d(z, w) = 1 + \frac{|z - w|^2}{2 \operatorname{Im} z \operatorname{Im} w
 Đặt $z = \psi(\zeta)$ và $w = \psi(\omega)$. Theo @prop:pdh-cayley-map,
 $$\frac{|z - w|^2}{2 \operatorname{Im} z \operatorname{Im} w} = \frac{4 |\zeta - \omega|^2}{|1 - \zeta|^2 |1 - \omega|^2} \cdot \frac{|1 - \zeta|^2 |1 - \omega|^2}{2 (1 - |\zeta|^2)(1 - |\omega|^2)} = \frac{2 |\zeta - \omega|^2}{(1 - |\zeta|^2)(1 - |\omega|^2)},$$
 và theo @prop:pdh-distance-disc, biểu thức này bằng $\cosh d(\zeta, \omega) - 1$.
+:::
+
+::: lean thm:pdh-distance-half-plane
 :::
 
 Với hai điểm $i a$ và $i b$ trên trục ảo, với $0 < a < b$, công thức cho $\cosh d = (a^2 + b^2)/(2ab) = \cosh \ln(b/a)$, nên

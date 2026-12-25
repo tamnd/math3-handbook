@@ -1,7 +1,7 @@
 ---
 title: Định lý nhỏ Wedderburn
 source: content/A6-modules/13-central-simple-algebras/06-csa-little-wedderburn.md
-source_hash: "962c33dc"
+source_hash: "78cc5704"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trên $\mathbb{R}$ có một đại số chia không giao hoán, đó là các q
 
 ::: theorem thm:csa-little-wedderburn (Định lý nhỏ Wedderburn)
 Mọi vành chia hữu hạn đều giao hoán, nên nó là một trường.
+:::
+
+::: lean thm:csa-little-wedderburn
 :::
 
 Đây là **định lý nhỏ Wedderburn** [@wedderburn1905]. A4 đã đưa ra một chứng minh có hướng dẫn ở @exr:rng-wedderburn, và chứng minh dưới đây đi theo cùng con đường đó.

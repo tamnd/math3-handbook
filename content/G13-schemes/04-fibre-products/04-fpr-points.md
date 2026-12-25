@@ -59,6 +59,9 @@ Let $f : X \to S$ be a morphism and $s \in S$. The **fibre of a morphism** $f$ o
 $$ X_s = X \times_S \operatorname{Spec}\kappa(s) . $$ {#eq:fpr-fibre}
 :::
 
+::: lean def:fpr-fibre
+:::
+
 By @prop:fpr-points, applied to the only point of $\operatorname{Spec}\kappa(s)$, the points of $X_s$ are the points $x \in X$ with $f(x) = s$, one for each $x$, with the same residue fields. The projection $X_s \to X$ is a homeomorphism onto $f^{-1}(s)$. To check this for the topology, take affine open sets $\operatorname{Spec} R \ni s$ and $\operatorname{Spec} B \subseteq f^{-1}(\operatorname{Spec} R)$. The open piece of $X_s$ over $\operatorname{Spec} B$ is $\operatorname{Spec}(B \otimes_R \kappa(s))$, and @prop:aff-fibre applies to it. So the new fibre is the fibre of @sec:aff-fibres on affine pieces. In particular $X_s = \varnothing$ exactly when $s$ is not in the image of $f$.
 
 A morphism $f : X \to S$ is a family of schemes $X_s$, one over each point $s$. Even for a map between two lines the members can be different.

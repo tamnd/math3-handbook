@@ -49,6 +49,9 @@ Let $(M, \omega)$ be a symplectic manifold and $H$ a smooth function on $M$. The
 $$ i_{X_H} \omega = dH . $$ {#eq:dfm-hamiltonian}
 :::
 
+::: lean def:dfm-hamiltonian-field
+:::
+
 The field $X_H$ is smooth, since the inverse of the isomorphism has smooth components in a chart. In canonical coordinates with $\omega = \sum_i dq^i \wedge dp_i$, the proof above shows that $i_{X} \omega = dH$ means
 $$ X_H = \sum_{i=1}^n \Big( \frac{\partial H}{\partial p_i} \, \partial_{q^i} - \frac{\partial H}{\partial q^i} \, \partial_{p_i} \Big) , \qquad q^{i\prime} = \frac{\partial H}{\partial p_i} , \quad p_i' = -\frac{\partial H}{\partial q^i} . $$ {#eq:dfm-hamilton-equations}
 These are Hamilton's equations. For the pendulum, $X_H = p \, \partial_q - \sin q \, \partial_p$, the motion of the opening. On $S^2$ with the area form, take the height $H = z$. Then $i_X \omega = dz$ for the rotation field $X = -y \, \partial_x + x \, \partial_y$, by @eq:dfm-rotation-interior. So the Hamiltonian field of the height is the rotation about the vertical axis, and its orbits are the circles of latitude.

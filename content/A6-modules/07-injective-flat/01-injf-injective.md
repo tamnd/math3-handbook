@@ -12,9 +12,12 @@ Look at what "onto" means here. A map $f$ out of the first $\mathbb{Z}$ is a map
 Let $R$ be a ring. A left $R$-module $E$ is an **injective module** if each $R$-linear map $f: A \to E$ extends along each injective $R$-linear map $i: A \to B$ of left $R$-modules. That is, there is an $R$-linear map $g: B \to E$ with $gi = f$.
 :::
 
+::: lean def:injf-injective
+:::
+
 The map $g$ is an extension of $f$ from $A$ to the larger module $B$. It need not be unique. This is the definition of a projective module (@def:proj-projective) with the arrows reversed: a projective module lifts maps along surjective maps, and an injective module extends maps along injective maps. @fig:injf-dual-triangles in @sec:injf-table shows the two side by side.
 
-::: proposition prop:injf-injective-forms (Three forms of injectivity)
+::: proposition prop:injf-injective-forms (Three forms of injectivity) {lean="none: this library has only one of the implications"}
 For a left $R$-module $E$ the following are equivalent.
 
 1. $E$ is injective.

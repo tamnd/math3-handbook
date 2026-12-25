@@ -1,7 +1,7 @@
 ---
 title: Giải thức
 source: content/A6-modules/03-projective-modules/07-proj-resolutions.md
-source_hash: "461eac02"
+source_hash: "66bf385c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \cdots \to P_2 \xrightarrow{d_2} P_1 \xrightarrow{d_1} P_0 \xrightarrow{\vare
 trong đó mọi $P_i$ đều xạ ảnh. Nó là một giải thức tự do khi mọi $P_i$ đều tự do. Nó có độ dài $t$ khi $P_t \neq 0$ và $P_i = 0$ với $i > t$.
 :::
 
+::: lean def:proj-resolution
+:::
+
 Bỏ $M$ đi. Khi đó $P$ là một phức xích theo nghĩa của @def:exsq-chain-complex, và tính khớp nói rằng $H_k(P) = 0$ với $k \geq 1$ và $H_0(P) = P_0 / \operatorname{im} d_1 \cong M$. Vậy một giải thức thay $M$ bằng một phức gồm các môđun xạ ảnh có cùng đồng điều. A10 tính toán với những phức như vậy.
 
 Mọi môđun đều có một giải thức tự do. Chọn một toàn ánh $\varepsilon: F_0 \to M$ từ một môđun tự do (@prop:modh-quotient-of-free). Chọn một toàn ánh từ một môđun tự do $F_1$ lên $\ker \varepsilon$, và cho $d_1$ là ánh xạ hợp của nó với phép nhúng $\ker \varepsilon \to F_0$. Khi đó $\operatorname{im} d_1 = \ker \varepsilon$. Tiếp tục với $\ker d_1$, và cứ thế. Nếu $R$ là giao hoán và Noether và $M$ là hữu hạn sinh, thì mỗi hạt nhân đều hữu hạn sinh, nên mỗi $F_i$ có thể chọn là $R^{n_i}$.
@@ -28,7 +31,7 @@ là một giải thức tự do có độ dài nhiều nhất là $1$. Vậy tr�
 
 Dạng chuẩn Smith tìm ra $d_1$. Nếu $D = PAQ$ với $P$ và $Q$ khả nghịch và $D$ là ma trận đường chéo hạng $r$, thì $AQ = P^{-1}D$. Các cột của nó sau $r$ cột đầu tiên đều bằng $0$, và $r$ cột đầu tiên của nó là $P^{-1}$ áp dụng vào $d_je_j$ với $d_j \neq 0$, nên chúng độc lập tuyến tính. Vì $Q$ khả nghịch, $AQ$ và $A$ có cùng ảnh.
 
-::: algorithm alg:proj-resolution (Một giải thức tự do trên một miền Euclid)
+::: algorithm alg:proj-resolution (Một giải thức tự do trên một miền Euclid) {lean="none: thư viện này chưa phát biểu các bước của thuật toán"}
 Đầu vào: một ma trận $A$ cỡ $n \times m$ trên $\mathbb{Z}$ hoặc $\mathbb{Q}[x]$. Đầu ra: một ma trận $d_1$ cỡ $n \times r$ có các cột độc lập tuyến tính và có cùng ảnh với $A$, sao cho $0 \to R^r \xrightarrow{d_1} R^n \to R^n/AR^m \to 0$ là một giải thức tự do.
 
 1. Tính dạng chuẩn Smith $D = PAQ$ và hạng $r$ của nó.

@@ -1,13 +1,16 @@
 ---
 title: "Chỉ số phân nhánh và bậc thặng dư"
 source: content/T5-local-fields/05-extensions/04-lext-ef.md
-source_hash: "8ee2125a"
+source_hash: "c757194f"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:lext-ef (Chỉ số phân nhánh và bậc thặng dư)
 Cho $L$ là một mở rộng của một trường $K$ có giá trị tuyệt đối phi Archimedes, với một giá trị tuyệt đối thác triển giá trị tuyệt đối của $K$. **Chỉ số phân nhánh của một mở rộng** $L/K$ là chỉ số $e = e(L/K)$ của nhóm $\lvert K^\times \rvert$ trong $\lvert L^\times \rvert$. **Bậc thặng dư của một mở rộng** $L/K$ là $f = f(L/K) = [\ell : k]$, tức là bậc của mở rộng các trường thặng dư.
+:::
+
+::: lean def:lext-ef
 :::
 
 Với $K$ đầy đủ và $L/K$ hữu hạn, giá trị tuyệt đối của $L$ là duy nhất, nên $e$ và $f$ chỉ phụ thuộc vào các trường. Nếu cả hai định giá đều rời rạc, với các phần tử đơn trị hóa $\pi$ và $\Pi$, thì $\pi\mathcal{O}_L = \Pi^e\mathcal{O}_L$ và $v_L(x) = e\,v_K(x)$ với $x \in K$. Vậy $e$ là chỉ số phân nhánh của iđêan nguyên tố $\mathfrak{m}_L$ trên $\mathfrak{m}_K$ như trong T2. Ta đã biết rằng $ef \leq n$ đối với một mở rộng hữu hạn bậc $n$ (@lem:lcmp-ef-bound).
@@ -74,6 +77,9 @@ Phương pháp này dùng được trong trường hợp tổng quát. Nếu hai
 
 ::: definition def:lext-defect (Độ khuyết)
 Cho $K$ là một trường có giá trị tuyệt đối phi Archimedes, và cho $L$ là một mở rộng có bậc hữu hạn $n$ sao cho giá trị tuyệt đối của $K$ có đúng một cách thác triển lên $L$. **Độ khuyết của một mở rộng** $L/K$ là số $\frac{n}{ef}$. Mở rộng không có độ khuyết nếu số này bằng $1$.
+:::
+
+::: lean def:lext-defect
 :::
 
 @thm:lext-ef nói rằng trên một trường đầy đủ với một định giá rời rạc thì không có độ khuyết. Ostrowski đã chứng minh một kết quả tổng quát, mà ta phát biểu không kèm chứng minh và không dùng tới. Độ khuyết luôn là một lũy thừa của đặc số của $k$, và nó bằng $1$ nếu $k$ có đặc số $0$ [@ostrowski1935]. Hai ví dụ tiếp theo cho thấy không thể bỏ giả thiết nào trong hai giả thiết "đầy đủ" và "rời rạc".

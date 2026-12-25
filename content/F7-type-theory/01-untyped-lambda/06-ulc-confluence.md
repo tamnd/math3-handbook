@@ -219,6 +219,9 @@ If $M \to_\eta N_1$ and $M \to_\eta N_2$, then $N_1 = N_2$ or there is a $P$ wit
 The first claim is @exr:ulc-eta. It says that the relation "$M \to_\eta N$ or $M = N$" has the diamond property. Zero or more steps of this relation are the same as zero or more steps of $\to_\eta$, so @lem:ulc-tiling gives the second claim.
 :::
 
+::: lean prop:ulc-eta-confluent
+:::
+
 The relation $\to_{\beta\eta}$ is confluent too. The proof shows that $\twoheadrightarrow_\beta$ and $\twoheadrightarrow_\eta$ commute, and then joins the two confluent relations; see Barendregt [@barendregt1984, Chapter 3]. So a term has at most one βη-normal form, and $M =_{\beta\eta} N$ if and only if $M \twoheadrightarrow_{\beta\eta} P$ and $N \twoheadrightarrow_{\beta\eta} P$ for some $P$.
 
 ::: check chk:ulc-confluence

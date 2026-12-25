@@ -30,6 +30,9 @@ Hence $\mathbf{M}' = -\boldsymbol{\Omega} \times \mathbf{M} = \mathbf{M} \times 
 For the converse, the motion with the same $R(0)$ and $R'(0)$ gives an $\boldsymbol{\Omega}$ that solves @eq:rigb-euler with the same start. By the uniqueness of solutions (@thm:exu-picard-lindelof) this is the given $\boldsymbol{\Omega}$. Then both rotations solve the linear equation $R' = R\hat{\boldsymbol{\Omega}}$ with the same start, so they are equal.
 :::
 
+::: lean thm:rigb-euler-equations
+:::
+
 These are **Euler's equations of a rigid body** [@euler1765; @arnold1989, §29]. They do not contain $R$. So you can find $\boldsymbol{\Omega}$ first, and $R$ later. In @exr:rigb-lagrange-so3 you derive them from Lagrange's equations without Noether's theorem.
 
 ::: pitfall pit:rigb-sign (The sign depends on the frame)
@@ -48,6 +51,9 @@ You prove this in @exr:rigb-torque from d'Alembert's principle. With $\mathbf{F}
 Let $I_1, I_2, I_3 > 0$. The functions
 $$ 2E = I_1\Omega_1^2 + I_2\Omega_2^2 + I_3\Omega_3^2 , \qquad \lvert\mathbf{M}\rvert^2 = I_1^2\Omega_1^2 + I_2^2\Omega_2^2 + I_3^2\Omega_3^2 $$ {#eq:rigb-integrals}
 are first integrals of Euler's equations. All solutions exist for all $t \in \mathbb{R}$.
+:::
+
+::: lean prop:rigb-integrals
 :::
 
 The proof is @exr:rigb-integrals. The value of $E$ is the energy $T$. The length $\lvert\mathbf{M}\rvert = \lvert\mathbf{M}_s\rvert$ is all that the body can see of the constant vector $\mathbf{M}_s$, since it does not know its own position.

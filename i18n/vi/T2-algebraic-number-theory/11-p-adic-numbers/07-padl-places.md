@@ -1,7 +1,7 @@
 ---
 title: "Các chỗ của một trường số"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/07-padl-places.md
-source_hash: "94a3e4e3"
+source_hash: "1b7821f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Vậy các $h_{\mathfrak{p}}(x)$ là các nhân tử bất khả quy khác nhau 
 
 Một phép nhúng $\sigma \colon K \to \mathbb{C}$ cho giá trị tuyệt đối $\lvert \sigma(x) \rvert$, và phép nhúng liên hợp cho cùng giá trị tuyệt đối đó. Với công thức tích, ta đặt $\lvert x \rvert_\sigma = \lvert \sigma(x) \rvert$ với $\sigma$ thực và $\lvert x \rvert_\sigma = \lvert \sigma(x) \rvert^2$ với phép nhúng phức. Bình phương này không phải một giá trị tuyệt đối (@pit:padl-square), nhưng nó đếm cả hai phép nhúng liên hợp.
 
-::: theorem thm:padl-places (Các chỗ của $K$ và công thức tích)
+::: theorem thm:padl-places (Các chỗ của $K$ và công thức tích) {lean="none: thư viện này có công thức tích, nhưng chưa có danh sách tất cả các chỗ"}
 1. Mỗi giá trị tuyệt đối không tầm thường trên $K$ tương đương với $\lvert x \rvert_{\mathfrak{p}}$ với một nguyên tố $\mathfrak{p}$, hoặc với $\lvert \sigma(x) \rvert$ với một phép nhúng $\sigma$, duy nhất sai khác phép lấy liên hợp.
 2. Cho $x \in K^\times$. Khi đó $\lvert x \rvert_v = 1$ với mọi chỗ $v$ trừ hữu hạn chỗ, và $\prod_v \lvert x \rvert_v = 1$. Ở đây $v$ chạy qua các nguyên tố và qua các phép nhúng sai khác phép lấy liên hợp.
 :::
@@ -69,9 +69,6 @@ Một phép nhúng $\sigma \colon K \to \mathbb{C}$ cho giá trị tuyệt đố
 
     *Tính duy nhất.* Cho $\lvert \sigma(x) \rvert = \lvert \tau(x) \rvert^s$ với mọi $x \in K$. Với $x = 2$, ta được $s = 1$. Ta so sánh $\lvert \sigma(a + 1) \rvert^2$ và $\lvert \tau(a + 1) \rvert^2$ và thấy rằng $\sigma(a)$ và $\tau(a)$ có cùng phần thực. Vậy chúng bằng nhau hoặc liên hợp với nhau.
 2. Chỉ cần lấy $x \in \mathcal{O}_K$, vì mỗi phần tử của $K^\times$ là thương của các phần tử như vậy. Chỉ các nguyên tố chia hết $(x)$ mới có $\lvert x \rvert_{\mathfrak{p}} \neq 1$. Chuẩn của iđêan có tính nhân (@thm:idfn-norm-multiplicative). Vậy tích trên mọi nguyên tố là $1/\operatorname{N}(x\mathcal{O}_K)$, và đây là $1/\lvert \operatorname{N}(x) \rvert$ theo @prop:idfn-norm-principal. Tích trên các phép nhúng là $\lvert \operatorname{N}(x) \rvert$ theo @prop:nrmd-embeddings.
-:::
-
-::: lean thm:padl-places
 :::
 
 Vậy các chỗ của $K$ nằm trên các chỗ của $\mathbb{Q}$, và trên mỗi chỗ đó, các bậc địa phương có tổng $n$ (@fig:padl-places). Với $\infty$, đây là $r_1 + 2r_2 = n$ với $r_1$ phép nhúng thực và $r_2$ cặp phép nhúng phức.

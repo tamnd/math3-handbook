@@ -10,6 +10,9 @@ The numbers $i$, $\sqrt 2$ and $\omega = e^{2\pi i/3}$ are not integers, but eac
 A complex number $\alpha$ is an **algebraic integer** if $f(\alpha) = 0$ for a monic polynomial $f = x^n + a_{n-1}x^{n-1} + \dots + a_0$ with $n \ge 1$ and $a_0, \dots, a_{n-1} \in \mathbb{Z}$.
 :::
 
+::: lean def:bpq-algebraic-integer
+:::
+
 Every integer $m$ is one, a root of $x - m$. Every root of unity $\varepsilon$ with $\varepsilon^n = 1$ is one, a root of $x^n - 1$. The golden ratio $\varphi = \frac{1 + \sqrt 5}{2}$ is one, a root of $x^2 - x - 1$. Each algebraic integer is an [[algebraic-number|algebraic number]], but not each algebraic number is an algebraic integer.
 
 For $\alpha \in \mathbb{C}$, let $\mathbb{Z}[\alpha]$ be the set of the numbers $f(\alpha)$ with $f \in \mathbb{Z}[x]$. It is the smallest subring of $\mathbb{C}$ that contains $\alpha$. Since $\omega^2 = -1 - \omega$, each power of $\omega$ is $a + b\omega$ with $a, b \in \mathbb{Z}$. So $\mathbb{Z}[\omega]$ is the set of these numbers, a lattice in the plane (@fig:bpq-lattice). The product of two lattice points is again a lattice point. For example,
@@ -41,6 +44,9 @@ For $\alpha \in \mathbb{C}$ the following are equivalent.
 (2) implies (1). Let $f_1(\alpha), \dots, f_s(\alpha)$ generate $\mathbb{Z}[\alpha]$, with $f_i \in \mathbb{Z}[x]$, and let $K$ exceed the degree of each $f_i$. Then $\alpha^K = \sum_i c_if_i(\alpha)$ with integers $c_i$. So $\alpha$ is a root of $x^K - \sum_i c_if_i$, which is monic with integer coefficients.
 :::
 
+::: lean prop:bpq-module-criterion
+:::
+
 ## Sums and products
 
 ::: theorem thm:bpq-ring (Algebraic integers form a ring)
@@ -49,6 +55,9 @@ If $\alpha$ and $\beta$ are algebraic integers, then so are $\alpha + \beta$, $\
 
 ::: proof
 Let $\alpha$ and $\beta$ be roots of monic polynomials in $\mathbb{Z}[x]$ of degrees $n$ and $m$. Let $M$ be the $\mathbb{Z}$-span of the $nm$ numbers $\alpha^i\beta^j$ with $0 \le i < n$ and $0 \le j < m$. Then $1 \in M$. As in the proof of @prop:bpq-module-criterion, $\alpha^n$ is an integer combination of $1, \dots, \alpha^{n-1}$, so $\alpha M \subseteq M$. In the same way $\beta M \subseteq M$. So $(\alpha + \beta)M \subseteq M$ and $\alpha\beta M \subseteq M$, and part 3 of @prop:bpq-module-criterion applies to $\alpha + \beta$ and to $\alpha\beta$. Finally $-\alpha$ is a root of $(-1)^nf(-x)$ if $\alpha$ is a root of $f$.
+:::
+
+::: lean thm:bpq-ring
 :::
 
 The proof gives no polynomial. For $\sqrt 2 + \sqrt 3$, squaring twice gives $(x^2 - 5)^2 = 24$, so it is a root of $x^4 - 10x^2 + 1$.
@@ -67,6 +76,9 @@ Let $\alpha$ be an algebraic integer.
 2. For rational $\alpha$, $m = x - \alpha$. By part 1, $\alpha \in \mathbb{Z}$.
 :::
 
+::: lean prop:bpq-rational
+:::
+
 So a rational number that is a root of a monic integer polynomial is an integer, and $\frac12$ is not an algebraic integer.
 
 ## Character values
@@ -77,6 +89,9 @@ Let $\chi$ be a character of $G$. Each value $\chi(g)$ is an algebraic integer. 
 
 ::: proof
 By part 2 of @prop:chor-basic, $\chi(g)$ is a sum of roots of unity. Each root of unity is an algebraic integer, and so is the sum by @thm:bpq-ring. The second claim is part 2 of @prop:bpq-rational.
+:::
+
+::: lean prop:bpq-character-values
 :::
 
 The value $\varphi$ of a character of degree $3$ of $A_5$ (@thm:ctab-a5) is an algebraic integer that is not rational. A character of degree $2$ at an element of order $5$ takes the value $\varepsilon_1 + \varepsilon_2$ for two fifth roots of unity. @fig:bpq-sums shows the $15$ possible values. Their moduli are $2$, $\varphi$ and $\varphi - 1$.

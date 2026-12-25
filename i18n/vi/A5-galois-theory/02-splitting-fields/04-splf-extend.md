@@ -1,7 +1,7 @@
 ---
 title: Mở rộng các đẳng cấu
 source: content/A5-galois-theory/02-splitting-fields/04-splf-extend.md
-source_hash: "b2f8132b"
+source_hash: "b35f6c40"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ K(\alpha) \longrightarrow K[x]/(m) \longrightarrow K'[x]/(m^\sigma) \longrigh
 Đẳng cấu thứ nhất là nghịch đảo của $f + (m) \mapsto f(\alpha)$, và đẳng cấu thứ ba là $g + (m^\sigma) \mapsto g(\alpha')$ (@thm:fext-simple-structure). Đẳng cấu ở giữa là $f + (m) \mapsto f^\sigma + (m^\sigma)$. Nó được định nghĩa tốt và là song ánh vì $f \mapsto f^\sigma$ là một đẳng cấu vành ánh xạ iđêan $(m)$ lên $(m^\sigma)$. Hợp thành $\tau$ gửi $c \in K$ tới $\sigma(c)$ và $\alpha$ tới $\alpha'$.
 
 Mọi phần tử của $K(\alpha)$ có dạng $\sum_{i<n} c_i\alpha^i$ với $c_i \in K$. Một đồng cấu $\rho$ trùng với $\sigma$ trên $K$ gửi nó tới $\sum \sigma(c_i)\rho(\alpha)^i$. Vậy giá trị $\rho(\alpha)$ xác định $\rho$, và điều này chứng minh rằng $\tau$ là duy nhất. Giá trị đó là một nghiệm của $m^\sigma$, vì $0 = \rho(m(\alpha)) = m^\sigma(\rho(\alpha))$. Ngược lại, mỗi nghiệm $\alpha'$ của $m^\sigma$ trong $M$ cho một đồng cấu như vậy, theo phần thứ nhất. Vậy các đồng cấu tương ứng với các nghiệm phân biệt của $m^\sigma$ trong $M$, và có nhiều nhất $\deg m^\sigma = \deg m$ nghiệm.
+:::
+
+::: lean thm:splf-extension
 :::
 
 @fig:splf-extend vẽ định lý dưới dạng một hình vuông. Các đường thẳng đứng là các phép nhúng bao hàm, và các mũi tên nằm ngang là $\sigma$ ở dưới và mở rộng $\tau$ của nó ở trên.

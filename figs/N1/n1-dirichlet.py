@@ -16,7 +16,7 @@ IRR = [k * math.sqrt(2) % 1 for k in range(1, 121)]
 assert len(RAT) > 60 and min(abs(float(r) - x) for r in RAT for x in IRR) > 0
 
 
-@figure("n1-dirichlet", size=(WIDE, 1.6), aspect="auto", alt="Many small dots on the line y = 1 and many small dots on the line y = 0, above the interval from 0 to 1.")
+@figure("n1-dirichlet", size=(WIDE, 1.6), aspect="auto", alt="Many small dots on the line y = 1, with the label x rational, and many small dots on the line y = 0, with the label x irrational, above the interval from 0 to 1.")
 def dirichlet(c):
     c.axes(0, 1.05, -0.3, 1.35, xlabel="x", ylabel="y", xticks=[0.5, 1], yticks=[0, 1], origin=(0, -0.3))
     for r in RAT:

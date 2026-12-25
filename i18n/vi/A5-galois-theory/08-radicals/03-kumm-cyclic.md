@@ -1,7 +1,7 @@
 ---
 title: Mở rộng cyclic
 source: content/A5-galois-theory/08-radicals/03-kumm-cyclic.md
-source_hash: "f3caae3a"
+source_hash: "7cfaced1"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:kumm-resolvent (Giải thức Lagrange)
 Cho $L/K$ là một mở rộng Galois có nhóm là cyclic cấp $n$, sinh bởi $\sigma$. Cho $\zeta \in K$ với $\zeta^n = 1$, và cho $\theta \in L$. **Giải thức Lagrange** của $\theta$ ứng với $\zeta$ là
 $$ (\zeta, \theta) = \theta + \zeta\sigma(\theta) + \zeta^2\sigma^2(\theta) + \dots + \zeta^{n-1}\sigma^{n-1}(\theta) . $$
+:::
+
+::: lean def:kumm-resolvent
 :::
 
 Giải thức là một tổng các liên hợp của $\theta$, mỗi liên hợp có trọng số là một căn của đơn vị (@fig:kumm-resolvent). Áp dụng $\sigma$ dịch mỗi liên hợp đi một chỗ. Vì $\sigma$ giữ cố định $\zeta \in K$, $\sigma^n = 1$ và $\zeta^n = 1$,
@@ -33,6 +36,9 @@ Cho $K$ là một trường có đặc số 0 chứa một căn nguyên thủy b
 Cho $\sigma$ sinh ra $\operatorname{Gal}(L/K)$. Các tự đẳng cấu $1, \sigma, \dots, \sigma^{n-1}$ phân biệt, và mỗi tự đẳng cấu thu hẹp thành một đặc trưng $L^\times \to L^\times$ của nhóm $L^\times$. Theo định lý Dedekind (@thm:ftgt-dedekind), tổ hợp
 $$ \theta \mapsto \theta + \zeta\sigma(\theta) + \dots + \zeta^{n-1}\sigma^{n-1}(\theta) $$
 không bằng 0 trên toàn bộ $L^\times$, vì các hệ số của nó không đồng thời bằng 0. Vậy có $\theta \in L^\times$ với $\beta = (\zeta, \theta) \neq 0$. Như đã tính ở trên, $\sigma^j(\beta) = \zeta^{-j}\beta$ với mỗi $j$, và $\beta^n \in K$. Vì $\zeta$ nguyên thủy và $\beta \neq 0$, các phần tử $\zeta^{-j}\beta$ với $j = 0, \dots, n - 1$ phân biệt. Vậy chỉ có phần tử đơn vị của $\operatorname{Gal}(L/K)$ giữ cố định $\beta$. Theo định lý cơ bản (@thm:ftgt-fundamental), $\operatorname{Gal}(L/K(\beta)) = 1$ cho $K(\beta) = L$.
+:::
+
+::: lean thm:kumm-cyclic
 :::
 
 Gộp lại, @thm:kumm-pure và @thm:kumm-cyclic nói điều sau. Trên một trường có đặc số 0 chứa một căn nguyên thủy bậc $n$ của đơn vị, các mở rộng cyclic bậc $n$ đúng là các trường $K(\sqrt[n]{a})$ với $x^n - a$ bất khả quy. Chứng minh cũng cho biết cách tìm $\sqrt[n]{a}$: thử các giải thức $(\zeta, \theta)$ cho tới khi gặp một giải thức khác 0. Thường thì $\theta$ có thể là một phần tử sinh của $L$.

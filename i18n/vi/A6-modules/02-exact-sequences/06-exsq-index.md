@@ -1,7 +1,7 @@
 ---
 title: Chỉ số của một ánh xạ
 source: content/A6-modules/02-exact-sequences/06-exsq-index.md
-source_hash: "c6de9af8"
+source_hash: "002b6c44"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $f: M \to N$ là một đồng cấu môđun có hạt nhân và đối hạ
 $$ i(f) = \frac{|\operatorname{coker} f|}{|\ker f|}. $$ {#eq:exsq-index}
 :::
 
+::: lean def:exsq-index
+:::
+
 ::: example ex:exsq-index-n (Phép nhân với n)
 Cho $n \neq 0$ và cho $f: \mathbb{Z} \to \mathbb{Z}$ là $f(x) = nx$. Khi đó $\ker f = 0$ và $\operatorname{coker} f = \mathbb{Z}/n$, nên $i(f) = |n|$. Trên $\mathbb{Z}/6$, phép nhân với $2$ có hạt nhân $\{0, 3\}$ và ảnh $\{0, 2, 4\}$, nên đối hạt nhân của nó là $\mathbb{Z}/2$ và chỉ số của nó là $2/2 = 1$. @fig:exsq-index vẽ hai ánh xạ này.
 :::
@@ -25,7 +28,7 @@ Bên trái: phép nhân với $3$ trên $\mathbb{Z}$, với hạt nhân $0$ và 
 
 ## Cấp dọc theo một dãy khớp
 
-::: lemma lem:exsq-alternating-product (Tích đan dấu của các cấp)
+::: lemma lem:exsq-alternating-product (Tích đan dấu của các cấp) {lean="none: thư viện này chỉ có trường hợp của một dãy khớp ngắn"}
 Cho $0 \to A_1 \to A_2 \to \cdots \to A_k \to 0$ là một dãy khớp của các môđun hữu hạn. Khi đó
 $$ |A_1| \, |A_2|^{-1} \, |A_3| \cdots |A_k|^{(-1)^{k+1}} = 1. $$ {#eq:exsq-alternating-product}
 :::
@@ -68,6 +71,9 @@ Cho $f: M \to N$ là một đồng cấu giữa các môđun hữu hạn. Khi đ
 
 ::: proof
 Dãy $0 \to \ker f \to M \xrightarrow{f} N \to \operatorname{coker} f \to 0$ là khớp. Theo @lem:exsq-alternating-product, $|\ker f| \, |N| = |M| \, |\operatorname{coker} f|$.
+:::
+
+::: lean prop:exsq-index-endomorphism
 :::
 
 Đây là bản tương tự của $\dim \ker f - \dim \operatorname{coker} f = \dim V - \dim W$. Chỉ số không nhìn thấy ánh xạ, mà chỉ thấy nguồn và đích của nó. Ánh xạ giữa các môđun vô hạn có thể có chỉ số bất kỳ: chỉ số của phép nhân với $n$ trên $\mathbb{Z}$ là $|n|$. Với một ma trận nguyên vuông $A$ có $\det A \neq 0$, @exr:exsq-index-det chứng tỏ rằng $i(A) = |\det A|$ trên $\mathbb{Z}^n$, và khi đó @thm:exsq-index-product cho lại đẳng thức $|\det AB| = |\det A| \, |\det B|$.

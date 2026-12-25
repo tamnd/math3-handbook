@@ -15,6 +15,9 @@ $$ e_k = \sum_{i_1 < i_2 < \dots < i_k} x_{i_1}x_{i_2}\cdots x_{i_k}, \qquad k =
 with $e_0 = 1$ and $e_k = 0$ for $k > n$. The **power sums** are $p_k = x_1^k + x_2^k + \dots + x_n^k$ for $k \geq 1$.
 :::
 
+::: lean def:splf-symmetric
+:::
+
 For $n = 3$, with variables $x, y, z$:
 $$ e_1 = x + y + z, \qquad e_2 = xy + xz + yz, \qquad e_3 = xyz . $$
 Sums and products of symmetric polynomials are symmetric, so the symmetric polynomials form a subring. It contains every polynomial in $e_1, \dots, e_n$. The elementary symmetric polynomials are the coefficients of the polynomial with roots $x_1, \dots, x_n$. Expanding the product gives
@@ -41,6 +44,9 @@ Every symmetric polynomial $p \in R[x_1, \dots, x_n]$ is a polynomial in $e_1, \
 Existence. Let $p \neq 0$ be symmetric of total degree $d$, with leading term $c\,x^a$. By fact 1, $a_1 \geq \dots \geq a_n$. With $b_i = a_i - a_{i+1}$, put $p' = p - c\,e_1^{b_1}\cdots e_n^{b_n}$. By fact 2, $p'$ has no term $x^a$, so it is zero or its leading exponent is smaller than $a$. It is symmetric, and its total degree is at most $d$, since $e_1^{b_1}\cdots e_n^{b_n}$ is homogeneous of degree $b_1 + 2b_2 + \dots + nb_n = a_1 + \dots + a_n \le d$. There are finitely many exponents of total degree at most $d$, so repeating the step reaches 0 after finitely many steps. Adding up the subtracted terms writes $p$ as a polynomial in the $e_k$.
 
 Uniqueness. It is enough to show that $q(e_1, \dots, e_n) \neq 0$ for $q \neq 0$. Let $q = \sum c_b\,y^b$. By fact 2, $b \mapsto (b_1 + \dots + b_n, b_2 + \dots + b_n, \dots, b_n)$ is the leading exponent of $e^b = e_1^{b_1}\cdots e_n^{b_n}$, and this map is injective. So the products $e^b$ with $c_b \neq 0$ have distinct leading exponents. The largest of them occurs in only one $e^b$, with coefficient $c_b \neq 0$, and no other term cancels it.
+:::
+
+::: lean thm:splf-symmetric-fundamental
 :::
 
 The proof is an algorithm. @fig:splf-symmetric-reduction runs it on $x^3 + y^3 + z^3$.
@@ -118,6 +124,9 @@ $$ -tE'(t) \equiv E(t)\,(p_1t + p_2t^2 + \dots + p_mt^m) \pmod{t^{m+1}} . $$
 The coefficient of $t^m$ on the left is $-m(-1)^m e_m$. On the right it is $\sum_{k=0}^{m-1}(-1)^k e_k p_{m-k}$. Moving everything to one side gives the identity.
 :::
 
+::: lean prop:splf-newton-identities
+:::
+
 The cases $m = 1, 2, 3$ read
 $$ p_1 = e_1, \qquad p_2 = e_1p_1 - 2e_2 = e_1^2 - 2e_2, \qquad p_3 = e_1p_2 - e_2p_1 + 3e_3 = e_1^3 - 3e_1e_2 + 3e_3 . $$
 The last agrees with @ex:splf-sum-cubes. For $m > n$ the last term is 0, and each $p_m$ is a combination of the $n$ previous ones. Read the other way, the identities give $e_m$ from $p_1, \dots, p_m$ when we can divide by $m$ in $R$, as in $\mathbb{Q}$.
@@ -163,6 +172,9 @@ A symmetric function of the roots of two polynomials tells whether they have a c
 ::: definition def:splf-resultant (Resultant)
 Let $f = a\prod_{i=1}^m(x - \alpha_i)$ and $g = b\prod_{j=1}^n(x - \beta_j)$ have degrees $m, n \geq 1$, with all roots in a field $L \supseteq K$. The **resultant** of $f$ and $g$ is
 $$ \operatorname{Res}(f, g) = a^n\prod_{i=1}^m g(\alpha_i) = a^nb^m\prod_{i=1}^m\prod_{j=1}^n(\alpha_i - \beta_j) . $$
+:::
+
+::: lean def:splf-resultant
 :::
 
 The product $\prod_i g(\alpha_i)$ is a symmetric polynomial in the $\alpha_i$ with coefficients in $K$. So $\operatorname{Res}(f, g)$ lies in $K$, by @cor:splf-symmetric-roots applied to $f/a$. It is 0 exactly when some $\alpha_i$ equals some $\beta_j$, that is, when $f$ and $g$ have a common root. For example $\operatorname{Res}((x - 1)(x - 2), x^2 + 1) = g(1)g(2) = 2 \cdot 5 = 10$.

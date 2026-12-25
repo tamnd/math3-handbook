@@ -11,6 +11,9 @@ A *morphism of ringed spaces* $(X, \mathcal{O}_X) \to (Y, \mathcal{O}_Y)$ is a p
 $$ f^\flat : \mathcal{O}_Y \to f_\ast\mathcal{O}_X . $$
 :::
 
+::: lean def:lrs-ringed
+:::
+
 So for each open $V \subseteq Y$ there is a ring homomorphism $f^\flat_V : \mathcal{O}_Y(V) \to \mathcal{O}_X(f^{-1}(V))$, and these commute with restrictions. We think of $f^\flat(h)$ as the pullback of $h$ along $f$. When functions are maps, it is often $h \circ f$. In general $f$ does not determine $f^\flat$.
 
 By @eq:lrs-stalk-map the morphism $f^\flat$ gives a ring homomorphism on stalks for each $x \in X$,

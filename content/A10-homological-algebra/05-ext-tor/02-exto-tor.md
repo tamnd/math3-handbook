@@ -12,6 +12,9 @@ $$ \operatorname{Tor}_i^R(M, N) = L_i(M \otimes_R -)(N) = H_i(M \otimes_R Q) , $
 where $Q \to N$ is a projective resolution.
 :::
 
+::: lean def:exto-tor
+:::
+
 So $\operatorname{Tor}_0^R(M, N) \cong M \otimes_R N$. A short exact sequence $0 \to N' \to N \to N'' \to 0$ gives the long exact sequence
 $$ \cdots \to \operatorname{Tor}_1^R(M, N) \to \operatorname{Tor}_1^R(M, N'') \xrightarrow{\ \delta\ } M \otimes_R N' \to M \otimes_R N \to M \otimes_R N'' \to 0 , $$ {#eq:exto-tor-long}
 by the dual of @thm:drvf-long-exact. A homomorphism $M \to M'$ gives $M \otimes_R Q \to M' \otimes_R Q$, so $\operatorname{Tor}_i^R$ is a functor of both variables.
@@ -47,7 +50,7 @@ If $R$ is commutative, all $\operatorname{Tor}_i^R(M, N)$ are $R$-modules, and t
 
 ## The test for flatness
 
-::: theorem thm:exto-flat (Flatness by Tor)
+::: theorem thm:exto-flat (Flatness by Tor) {lean="none: this library has not stated the conditions with Tor yet"}
 For a left $R$-module $N$ the following are equivalent.
 
 1. $N$ is flat.

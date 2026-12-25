@@ -26,6 +26,9 @@ On $S^1$ the homology $H_1$ is spanned by the circle, and $I$ is the isomorphism
 A **good cover** of a manifold $M$ of dimension $n$ is an open cover $\{U_\alpha\}$ of $M$ in which each nonempty finite intersection $U_{\alpha_1} \cap \dots \cap U_{\alpha_r}$ is diffeomorphic to $\mathbb{R}^n$.
 :::
 
+::: lean def:drc-good-cover
+:::
+
 Each manifold has a good cover. Choose a Riemannian metric, and cover $M$ by small geodesically convex balls. An intersection of such balls is again geodesically convex, and a geodesically convex open set is diffeomorphic to $\mathbb{R}^n$ [@bott1982, Theorem 5.1]. A compact manifold has a finite good cover. The circle has the good cover by three arcs, but not by two, since two arcs meet in two pieces.
 
 ::: theorem thm:drc-de-rham (De Rham's theorem) {lean="none: Mathlib has no de Rham cohomology"}

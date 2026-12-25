@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.29pt" height="122.47pt" viewBox="0 0 233.29 122.47">
 <!-- figure n5-ent-cotangent from figs/N5/n5-ent-cotangent.py, function cotangent; fig:ent-cotangent -->
-<metadata id="m3-figure">{"name": "n5-ent-cotangent", "source": "figs/N5/n5-ent-cotangent.py", "function": "cotangent", "labels": ["fig:ent-cotangent"], "sha256": "e85f2f1fb19c89f9d1eb2d94f78e0f125cc0b473d204b6529015057b8c0c0106", "alt": "A graph over x from 0 to 2 with vertical asymptotes at 0 and 1. The thick curve pi cot pi x falls from plus infinity to minus infinity on each interval between the asymptotes and crosses zero at 1/2 and 3/2. Two thin curves follow it near the poles and lie above it in the middle, the curve for N = 4 closer than the one for N = 1."}</metadata>
+<metadata id="m3-figure">{"name": "n5-ent-cotangent", "source": "figs/N5/n5-ent-cotangent.py", "function": "cotangent", "labels": ["fig:ent-cotangent"], "sha256": "cd46ca2731fed3126b7c02c98ec9d1865bf8dc1572ab61c8d68c3c2e2ed4cce2", "alt": "A graph over x from 0 to 2 with vertical asymptotes at 0 and 1. The thick curve pi cot pi x falls from plus infinity to minus infinity on each interval between the asymptotes and crosses zero at 1/2 and 3/2. Two thin curves lie above it and follow it near 0 and 1, the curve for N = 4 closer than the one for N = 1. The curve for N = 1 does not fall near 2 but stays positive."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

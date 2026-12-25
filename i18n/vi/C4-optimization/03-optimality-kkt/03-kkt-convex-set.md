@@ -1,7 +1,7 @@
 ---
 title: "Cực tiểu hóa trên một tập lồi"
 source: content/C4-optimization/03-optimality-kkt/03-kkt-convex-set.md
-source_hash: "a72e0fdd"
+source_hash: "6a78f33c"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $$ N_C(x) = \{ g \in \mathbb{R}^n : \langle g, y - x \rangle \le 0 \text{ với 
 Các nón pháp tuyến của một ngũ giác, được vẽ tại các điểm của chúng. Tại một điểm nằm trong một cạnh, nón là tia theo pháp tuyến hướng ra ngoài của cạnh. Tại một đỉnh, nón là hình quạt được tô màu nằm giữa các pháp tuyến của hai cạnh gặp nhau ở đó. Các hình quạt và các dải do các tia của các cạnh quét ra phủ kín mặt phẳng bên ngoài ngũ giác, vì mỗi điểm $z$ bên ngoài nằm trong $x + N_C(x)$ với hình chiếu $x = P_C(z)$ của nó.
 :::
 
-::: proposition prop:kkt-normal-cone-examples (Ba nón pháp tuyến)
+::: proposition prop:kkt-normal-cone-examples (Ba nón pháp tuyến) {lean="none: ba phép tính nón pháp tuyến không có trong Mathlib và cần các lập luận tọa độ dài"}
 1. Với hộp $C = \{ x : l \le x \le u \}$ với $l_i < u_i$, một vectơ $g$ thuộc $N_C(x)$ khi và chỉ khi $g_i \le 0$ ở những chỗ $x_i = l_i$, $g_i \ge 0$ ở những chỗ $x_i = u_i$, và $g_i = 0$ ở những chỗ $l_i < x_i < u_i$.
 2. Với quả cầu $C = \{ x : \lVert x \rVert \le r \}$ và $\lVert x \rVert = r$, $N_C(x) = \{ s x : s \ge 0 \}$.
 3. Với đơn hình chuẩn $\Delta_n$, một vectơ $g$ thuộc $N_{\Delta_n}(x)$ khi và chỉ khi có một số $s$ sao cho $g_i = s$ ở những chỗ $x_i > 0$ và $g_i \le s$ ở những chỗ $x_i = 0$.

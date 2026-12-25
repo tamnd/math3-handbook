@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/11-algebraic-closure/exercises.md
-source_hash: "69335f40"
+source_hash: "17d38c81"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ Trong Mathlib, `liouvilleNumber m` là $\sum_{i \geq 0} m^{-i!}$, tổng này đ
 example : Transcendental ℤ (liouvilleNumber 10) := by
   sorry
 ```
+:::
+
+::: lean exr:aclo-lean
 :::
 
 ::: exercise exr:aclo-countable-construction {level=3}

@@ -27,10 +27,11 @@ assert math.isclose(SPANS[0][1], 2) and math.isclose(SPANS[1][1], math.log2(17))
 assert math.isclose(SPANS[2][1], 17, abs_tol=1e-4)
 
 ALT = ("A horizontal axis for the number of steps with the marks 4, 16, 2 to the power 17 and 2 to the power 131073. "
-       "Three dots on it mark the halting times 4, 13 and 64. Above the axis are three bars, each open at its left "
-       "end and closed at its right end. The first goes from 4 to 16 and is above the dot for 13. The second goes "
-       "from 17 to 2 to the power 17 and is above the dot for 64. The third is shaded and about six times as long as "
-       "the second. There is no dot below it, and its left end is marked as t(3).")
+       "Three dots on it mark the halting times 4, 13 and 64. Above the axis are three bars for three intervals. The "
+       "left end of a bar does not belong to its interval, and the right end does. The first goes from 4 to 16 and "
+       "is above the dot for 13. The second goes from 17 to 2 to the power 17 and is above the dot for 64. The third "
+       "is in another color than the first two and about six times as long as the second. There is no dot below it, "
+       "and its left end is marked as t(3).")
 
 
 @figure("d14-tihi-gap", size=(FULL, 1.45), alt=ALT)

@@ -1,7 +1,7 @@
 ---
 title: Phép dựng Kronecker
 source: content/A5-galois-theory/02-splitting-fields/02-splf-kronecker.md
-source_hash: "6e4a2c87"
+source_hash: "10edc073"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Quy nạp theo $n$. Với $n = 1$, $f = c(x - \alpha_1)$ với $\alpha_1 \in K$,
 
 Với cận trên, cho $L = K(\alpha_1, \dots, \alpha_n)$ là một trường bất kỳ như vậy, và cho $K_i = K(\alpha_1, \dots, \alpha_i)$. Trên $K_{i-1}$, đa thức $f_i = f/(c(x - \alpha_1) \cdots (x - \alpha_{i-1}))$ có bậc $n - i + 1$ và có nghiệm $\alpha_i$. Vậy $[K_i : K_{i-1}] = \deg m_{\alpha_i, K_{i-1}} \le n - i + 1$. Theo công thức tháp (A2, @thm:fld-tower),
 $$ [L : K] = \prod_{i=1}^{n} [K_i : K_{i-1}] \le n(n-1)\cdots 1 = n! . $$
+:::
+
+::: lean thm:splf-existence
 :::
 
 Chứng minh không cần một trường nào trong đó các nghiệm đã tồn tại sẵn. Mỗi $K_i$ là một vành thương của một vành đa thức trên $K_{i-1}$, nên phép dựng áp dụng được như nhau trên $\mathbb{Q}$, trên $\mathbb{F}_p$ và trên $\mathbb{F}_p(t)$.

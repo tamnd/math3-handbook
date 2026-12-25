@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/11-noncompact-groups/exercises.md
-source_hash: "3a0503b4"
+source_hash: "7f6521e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,4 +89,7 @@ Với $a = \exp\operatorname{diag}(1, \frac14, -\frac54)$ trong $SL(3, \mathbb{R
 
 ::: exercise exr:ncss-lean {level=2 lean=true}
 Cho $F$ là một trường và $g \in SL(2, F)$. Chứng minh trong Lean rằng $g$ là tam giác trên, hoặc $g = bwb'$ với $w = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ và $b, b'$ tam giác trên có định thức $1$.
+:::
+
+::: lean exr:ncss-lean
 :::

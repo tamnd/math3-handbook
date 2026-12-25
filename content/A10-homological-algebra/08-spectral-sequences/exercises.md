@@ -113,3 +113,6 @@ example {C : Type*} [Category C] [Abelian C]
   sorry
 ```
 :::
+
+::: lean exr:spsq-lean-row
+:::

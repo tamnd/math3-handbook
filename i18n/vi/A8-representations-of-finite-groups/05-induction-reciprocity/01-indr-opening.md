@@ -1,7 +1,7 @@
 ---
 title: "Từ một nhóm con lên cả nhóm"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/01-indr-opening.md
-source_hash: "e9971088"
+source_hash: "0d27d83e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong suốt chương này, $G$ là một nhóm hữu hạn, $H$ là một nhóm
 
 ::: definition def:indr-restriction (Thu hẹp)
 Cho $\rho: G \to \mathrm{GL}(V)$ là một biểu diễn. **Thu hẹp của biểu diễn** $\rho$ về $H$ là biểu diễn $\operatorname{Res}^G_H \rho = \rho|_H$ của $H$ trên cùng không gian $V$. Nếu $\rho$ có đặc trưng $\chi$, thì biểu diễn thu hẹp có đặc trưng thu hẹp $\operatorname{Res}^G_H \chi = \chi|_H$. Với một hàm lớp $\varphi$ trên $G$, ta cũng đặt $\operatorname{Res}^G_H \varphi = \varphi|_H$ theo cách ấy.
+:::
+
+::: lean def:indr-restriction
 :::
 
 Theo ngôn ngữ của A6, $\operatorname{Res}^G_H V$ là $\mathbb{C}[G]$-môđun $V$ với vô hướng được thu hẹp về $\mathbb{C}[H]$, tức là môđun mà A6 viết là $\operatorname{Res} V$. Ta bỏ $G$ và $H$ khỏi ký hiệu khi chúng đã rõ.

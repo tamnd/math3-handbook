@@ -36,7 +36,7 @@ We have $\omega - 1 = -\lambda$ and $\omega^2 - 1 = -\lambda(1 + \omega)$, and b
 
 The descent changes the equation. Even if we begin with $x^3 + y^3 = z^3$, the next equation has a unit on the right. So we prove the theorem for all units together. @fig:cyfd-descent shows the step that the proof repeats.
 
-::: theorem thm:cyfd-three (The exponent 3)
+::: theorem thm:cyfd-three (The exponent 3) {lean="none: this library has the statement only for integers, not for the Eisenstein integers"}
 Let $u$ be a unit of $\mathbb{Z}[\omega]$. Then the equation $x^3 + y^3 = uz^3$ has no solution in $\mathbb{Z}[\omega]$ with $xyz \neq 0$. In particular, there are no integers $x, y, z$ with $x^3 + y^3 = z^3$ and $xyz \neq 0$.
 :::
 
@@ -62,9 +62,6 @@ $$ b^3 + \varepsilon c^3 = u_1 a^3 . $$ {#eq:cyfd-descent}
 The right side is divisible by $\lambda^3$, so by $3$. By @lem:cyfd-cubes $\pm1 \pm \varepsilon \equiv 0 \pmod 3$. So $\varepsilon = \pm1$ by @lem:cyfd-unit-three, and $\varepsilon = \varepsilon^3$. The new solution is $x_1 = b$, $y_1 = \varepsilon c$, $z_1 = a$.
 
 *Case C: $\lambda \mid x$ or $\lambda \mid y$.* The equation is symmetric in $x$ and $y$, so let $\lambda \mid x$. Then $\lambda \nmid yz$, and $uz^3 = x^3 + y^3 \equiv y^3 \pmod{\lambda^3}$. By @lem:cyfd-cubes $\pm u \equiv \pm 1 \pmod 3$, so $u = \pm1$ and $u = u^3$. Hence $(uz)^3 + (-y)^3 = x^3$. This is a solution of the kind of case B, with the unit $1$. So case C is also impossible.
-:::
-
-::: lean thm:cyfd-three
 :::
 
 ::: figure fig:cyfd-descent {fig=t2-cyfd-descent width=0.95}

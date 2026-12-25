@@ -28,9 +28,9 @@ TS = math.log(1 / 0.02 - 1)
 assert round(TS, 2) == 3.89 and abs(sol(0.02)(TS) - 0.5) < 1e-12
 assert round(sol(0.1)(4), 6) == 0.858486
 
-ALT = ("Five curves on [0, 8]. The three that start at 0.02, 0.1 and 0.5 rise in the shape of an S and level "
-       "off at the dashed line y = 1; the curve from 0.02 crosses the dashed line y = 1/2 at t = 3.89. The two "
-       "that start at 1.5 and 2 fall to the line y = 1.")
+ALT = ("Five curves on [0, 8]. The three that start at 0.02, 0.1 and 0.5 rise and level off at the dashed line y = "
+       "1, the first two of them in the shape of an S; the curve from 0.02 crosses the dashed line y = 1/2 at t = "
+       "3.89. The two that start at 1.5 and 2 fall to the line y = 1.")
 
 
 @figure("n1-logistic", size=(WIDE, 2.1), aspect="auto", alt=ALT)

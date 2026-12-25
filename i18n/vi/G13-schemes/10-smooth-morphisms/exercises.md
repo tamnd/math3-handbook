@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/10-smooth-morphisms/exercises.md
-source_hash: "1cc0b63b"
+source_hash: "fb83c8d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Cho $X$ và $Y$ là các lược đồ trên $S$, và cho $p$ và $q$ là các p
 
 ::: exercise exr:smo-lean {level=2 lean=true}
 Phát biểu và chứng minh bằng Lean rằng môđun các vi phân của một vành đa thức $R[x_i : i \in I]$ trên $R$ là tự do.
+:::
+
+::: lean exr:smo-lean
 :::
 
 ::: exercise exr:smo-fifty {level=2 compute=true}

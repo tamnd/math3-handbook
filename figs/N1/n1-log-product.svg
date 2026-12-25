@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.97pt" height="129.79pt" viewBox="0 0 374.97 129.79">
 <!-- figure n1-log-product from figs/N1/n1-log-product.py, function log_product; fig:ftc-log-product -->
-<metadata id="m3-figure">{"name": "n1-log-product", "source": "figs/N1/n1-log-product.py", "function": "log_product", "labels": ["fig:ftc-log-product"], "sha256": "f77897246b9518d60141751a5bdec89b572003983fd42a4c3e8b816ec6e523f1", "alt": "Two copies of the hyperbola y = 1 over t. Left: the region from 1 to 2 with eight lower rectangles. Right: the region from 1.5 to 3 with eight lower rectangles that are wider and lower; the two regions have the same area."}</metadata>
+<metadata id="m3-figure">{"name": "n1-log-product", "source": "figs/N1/n1-log-product.py", "function": "log_product", "labels": ["fig:ftc-log-product"], "sha256": "42bfaba99e051ec9b180088137361228e76b3ececc531594ef4d381505041307", "alt": "Two copies of the hyperbola y = 1 over t. Left: the region from 1 to b = 2 with eight lower rectangles. Right: the region from a = 1.5 to ab = 3 with eight lower rectangles that are wider and lower; the two regions have the same area."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

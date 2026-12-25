@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/12-kakeya/exercises.md
-source_hash: "b8160627"
+source_hash: "8618ff8a"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,6 +85,9 @@ Cho $k = 6$. Hãy bắt đầu với sáu tỉ số đều bằng $\alpha_6$ và
 
 ::: exercise exr:hkk-lean {level=2 lean=true}
 Cho $\alpha_k = 1 - \frac{\log k}{k}$. Hãy chứng minh trong Lean rằng $\alpha_k^{2k} + 2(1 - \alpha_k) \to 0$ khi $k \to \infty$.
+:::
+
+::: lean exr:hkk-lean
 :::
 
 ## Cùng trao đổi

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.72pt" height="77.68pt" viewBox="0 0 359.72 77.68">
 <!-- figure n8-pont-groups from figs/N8/n8-pont-groups.py, function groups; fig:pont-groups -->
-<metadata id="m3-figure">{"name": "n8-pont-groups", "source": "figs/N8/n8-pont-groups.py", "function": "groups", "labels": ["fig:pont-groups"], "sha256": "0aa6ccdae5ba7391a8eb10c47d16c090965f48b94e5bd03429c4afe83a32f2ea", "alt": "Left: a line with marks from -3 to 3 on which the interval from -1/2 to 1/2 is highlighted, and below it separate dots at the integers with the dot at 0 highlighted. Right: a circle on which a short arc around the point 0 is highlighted, and eight points of a circle with the point 0 highlighted."}</metadata>
+<metadata id="m3-figure">{"name": "n8-pont-groups", "source": "figs/N8/n8-pont-groups.py", "function": "groups", "labels": ["fig:pont-groups"], "sha256": "49007b460000f529ae0786fe1f2dd93c13ee447dd7edb112d568f64370c3ca50", "alt": "Left: a line on which the point 0 and the interval from -1/2 to 1/2 around it are highlighted, and below it separate dots at the integers from -3 to 3 with the dot at 0 highlighted. Right: a circle on which a short arc around the point 0 is highlighted, and eight points of a circle with the point 0 highlighted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -42,6 +42,9 @@ For vector spaces, the package checks the pentagon by matrices.
 4. return whether $P = Q$
 :::
 
+::: lean alg:mcc-pentagon
+:::
+
 For $N$ the product of the four dimensions, the three matrix products cost $O(N^3)$ operations. The answer is "yes" for all dimensions, by @sec:mcc-monoidal, and the function `Pentagon` confirms this for @fig:mcc-pentagon and for the graded spaces of @sec:mcc-braided.
 
 ```go file=examples/F6/monoidal/monoidal.go region=pentagon

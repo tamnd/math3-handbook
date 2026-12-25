@@ -12,6 +12,9 @@ $$ \cdots \to P_2 \xrightarrow{d_2} P_1 \xrightarrow{d_1} P_0 \xrightarrow{\vare
 in which every $P_i$ is projective. It is a free resolution when every $P_i$ is free. It has length $t$ when $P_t \neq 0$ and $P_i = 0$ for $i > t$.
 :::
 
+::: lean def:proj-resolution
+:::
+
 Leave out $M$. Then $P$ is a chain complex in the sense of @def:exsq-chain-complex, and exactness says $H_k(P) = 0$ for $k \geq 1$ and $H_0(P) = P_0 / \operatorname{im} d_1 \cong M$. So a resolution replaces $M$ by a complex of projective modules with the same homology. A10 computes with such complexes.
 
 Every module has a free resolution. Choose an onto map $\varepsilon: F_0 \to M$ from a free module (@prop:modh-quotient-of-free). Choose an onto map from a free module $F_1$ to $\ker \varepsilon$, and let $d_1$ be its composite with the inclusion $\ker \varepsilon \to F_0$. Then $\operatorname{im} d_1 = \ker \varepsilon$. Go on with $\ker d_1$, and so on. If $R$ is commutative and Noetherian and $M$ is finitely generated, each kernel is finitely generated, so each $F_i$ can be $R^{n_i}$.
@@ -24,7 +27,7 @@ is a free resolution of length at most $1$. So over a principal ideal domain eve
 
 The Smith normal form finds $d_1$. If $D = PAQ$ with $P$ and $Q$ invertible and $D$ diagonal of rank $r$, then $AQ = P^{-1}D$. Its columns after the first $r$ are $0$, and its first $r$ columns are $P^{-1}$ applied to $d_je_j$ with $d_j \neq 0$, so they are linearly independent. Since $Q$ is invertible, $AQ$ and $A$ have the same image.
 
-::: algorithm alg:proj-resolution (A free resolution over a Euclidean domain)
+::: algorithm alg:proj-resolution (A free resolution over a Euclidean domain) {lean="none: this library has not stated the steps of the algorithm yet"}
 Input: an $n \times m$ matrix $A$ over $\mathbb{Z}$ or $\mathbb{Q}[x]$. Output: an $n \times r$ matrix $d_1$ with linearly independent columns and the same image as $A$, so that $0 \to R^r \xrightarrow{d_1} R^n \to R^n/AR^m \to 0$ is a free resolution.
 
 1. Compute the Smith normal form $D = PAQ$ and its rank $r$.

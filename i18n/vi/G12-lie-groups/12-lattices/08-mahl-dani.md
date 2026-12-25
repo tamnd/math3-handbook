@@ -1,7 +1,7 @@
 ---
 title: "Quỹ đạo và việc xấp xỉ bằng phân số"
 source: content/G12-lie-groups/12-lattices/08-mahl-dani.md
-source_hash: "5a69a52e"
+source_hash: "08e965a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Với mọi số vô tỉ $\alpha$, có vô hạn $q \ge 1$ với $q\,\lVert q\a
 
 ::: proof
 Cho $t > 1$. Theo @cor:mahl-hermite, dàn $g_t\Lambda_\alpha$ có một vectơ khác không $(e^tx, e^{-t}q)$ với $x = q\alpha - p$ và $e^{2t}x^2 + e^{-2t}q^2 \le 2/\sqrt3$. Nếu $q = 0$ thì $|x| \ge 1$, và điều này sai vì $e^2 > 2/\sqrt3$. Vậy ta có thể lấy $q \ge 1$. Theo bất đẳng thức giữa trung bình cộng và trung bình nhân, $2q|x| \le 2/\sqrt3$. Hơn nữa, $0 < |x| < 2e^{-t}$. Nếu $t$ lớn thì $|x|$ nhỏ hơn tất cả các số $\lVert q'\alpha \rVert$ ứng với một tập hữu hạn bất kỳ các $q'$. Vậy ta tìm được các số $q$ mới hết lần này đến lần khác.
+:::
+
+::: lean prop:mahl-dirichlet
 :::
 
 ::: theorem thm:mahl-dani (Các quỹ đạo bị chặn) {lean="none: not in Mathlib"}

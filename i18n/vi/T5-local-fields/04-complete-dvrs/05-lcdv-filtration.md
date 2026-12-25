@@ -1,14 +1,14 @@
 ---
 title: "Lọc của nhóm các phần tử khả nghịch"
 source: content/T5-local-fields/04-complete-dvrs/05-lcdv-filtration.md
-source_hash: "88af8ad0"
+source_hash: "9b822030"
 translator: agent
 reviewed_by: ""
 ---
 
 Theo @prop:lcmp-units, ta biết $K^\times$ nếu ta biết $U_K$. Chương 2 đã định nghĩa các nhóm con $U_K^{(n)} = 1 + \pi^n\mathcal{O}_K$. Với $n \geq 1$, ta gọi $U_K^{(n)}$ là **nhóm khả nghịch bậc cao** thứ $n$ của $K$. Các phần tử của $U_K^{(1)}$ được gọi là các *phần tử khả nghịch chính*. Mức của $u \in U_K$ với $u \neq 1$ là $v_K(u - 1)$, số $n$ lớn nhất với $u \in U_K^{(n)}$.
 
-::: proposition prop:lcdv-filtration (Các thương của lọc)
+::: proposition prop:lcdv-filtration (Các thương của lọc) {lean="none: thư viện này mới chỉ phát biểu phần 1, về thương thứ nhất"}
 1. Phép rút gọn cho một đẳng cấu $U_K/U_K^{(1)} \cong k^\times$.
 2. Với $n \geq 1$, ánh xạ $1 + \pi^nx \mapsto \bar x$ cho một đẳng cấu từ $U_K^{(n)}/U_K^{(n + 1)}$ lên nhóm cộng $k$.
 3. Nếu $k$ có $q$ phần tử thì $U_K^{(n)}$ có chỉ số $(q - 1)q^{n - 1}$ trong $U_K$ với $n \geq 1$.

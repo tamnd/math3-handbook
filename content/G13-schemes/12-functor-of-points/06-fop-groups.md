@@ -10,6 +10,9 @@ The circle and $\operatorname{GL}_n$ give a group for each ring. The points of t
 A **group scheme** over $S$ is an $S$-scheme $G$ with a group structure on $G(T)$ for each $S$-scheme $T$ such that the maps $G(T) \to G(T')$ are homomorphisms. A *homomorphism of group schemes* $G \to H$ is an $S$-morphism such that all maps $G(T) \to H(T)$ are homomorphisms of groups.
 :::
 
+::: lean def:fop-group-scheme
+:::
+
 By the Yoneda lemma this is the same as three morphisms. The multiplications $G(T) \times G(T) \to G(T)$ form a natural map from the functor of $G \times_S G$ to $h_G$ (@eq:fpr-functor-base). So they come from one morphism $m : G \times_S G \to G$. The neutral elements come from a morphism $e : S \to G$, and the inverses from a morphism $G \to G$. The laws of a group become equalities of morphisms, for example $m \circ (m \times \operatorname{id}) = m \circ (\operatorname{id} \times m)$. If $S = \operatorname{Spec} k$, then by @thm:fop-rings it is enough to give the groups $G(A)$ for $k$-algebras $A$. For affine $G = \operatorname{Spec} B$ the morphism $m$ is a homomorphism $B \to B \otimes_k B$.
 
 ::: example ex:fop-groups (Four group schemes)
@@ -31,7 +34,7 @@ The points of the space $\mathbb{G}_a = \mathbb{A}^1_k$ have no useful addition.
 
 For a homomorphism $f : G \to H$ the groups $\ker(G(T) \to H(T))$ are the values of the fibre product $G \times_H S$ of $f$ and $e : S \to H$. So the kernel of $f$ is again a group scheme, the closed fibre of $f$ over the neutral element if $H$ is separated.
 
-::: definition def:fop-mu (Roots of unity)
+::: definition def:fop-mu (Roots of unity) {lean="none: Mathlib has the group of roots of unity of one ring, but not the scheme"}
 Let $n \ge 1$. The **scheme of n-th roots of unity** $\mu_n$ over $S$ is the kernel of $\mathbb{G}_m \to \mathbb{G}_m$, $a \mapsto a^n$. So
 $$ \mu_n(A) = \{ a \in A : a^n = 1 \} , \qquad \mu_n = \operatorname{Spec} k[x]/(x^n - 1) \quad\text{for } S = \operatorname{Spec} k . $$ {#eq:fop-mu}
 :::

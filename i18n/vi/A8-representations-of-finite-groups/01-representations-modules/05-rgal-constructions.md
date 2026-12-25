@@ -1,7 +1,7 @@
 ---
 title: "Các phép dựng"
 source: content/A8-representations-of-finite-groups/01-representations-modules/05-rgal-constructions.md
-source_hash: "b24b1c56"
+source_hash: "4b2fb74c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các phép dựng của đại số tuyến tính tạo ra biểu diễn mới t
 
 ::: definition def:rgal-dual (Biểu diễn đối ngẫu)
 **Biểu diễn đối ngẫu** của $V$ là không gian đối ngẫu $V^{*} = \operatorname{Hom}(V, k)$ với $(\rho^{*}(g)\alpha)(v) = \alpha(\rho(g^{-1})v)$.
+:::
+
+::: lean def:rgal-dual
 :::
 
 Phần tử nghịch đảo cần có để giữ đúng thứ tự của tích: $\rho^{*}(g)\rho^{*}(h)\alpha$ biến $v$ thành $\alpha(\rho(h^{-1})\rho(g^{-1})v) = \alpha(\rho((gh)^{-1})v)$, nên $\rho^{*}(g)\rho^{*}(h) = \rho^{*}(gh)$. Là một không gian vectơ, $V^{*}$ chính là môđun đối ngẫu của A6, @def:hadj-dual-module, trên trường $k$. Trong cơ sở đối ngẫu $e_1^{*}, \dots, e_n^{*}$, ma trận của $\rho^{*}(g)$ là $\rho(g^{-1})^{\mathsf{T}}$. Thật vậy, $(\rho^{*}(g)e_j^{*})(e_i) = e_j^{*}(\rho(g^{-1})e_i)$ là phần tử ở vị trí $(j, i)$ của $\rho(g^{-1})$.
@@ -28,6 +31,9 @@ Một biểu diễn của $C_3$ và đối ngẫu của nó. Bên trái, phần 
 **Tích tensor của các biểu diễn** $V$ và $W$ là $V \otimes W$ với $g(v \otimes w) = \rho(g)v \otimes \sigma(g)w$. Trong các cơ sở, ma trận của $g$ là tích Kronecker $\rho(g) \otimes \sigma(g)$ (A2, @def:tp-kronecker).
 :::
 
+::: lean def:rgal-tensor
+:::
+
 Đây là một biểu diễn, vì $(A \otimes B)(C \otimes D) = AC \otimes BD$. Bậc của nó là $\dim V \cdot \dim W$, và vết của nó tại $g$ là $\operatorname{tr}\rho(g) \cdot \operatorname{tr}\sigma(g)$, vì các khối trên đường chéo của $A \otimes B$ là $a_{ii}B$. Chẳng hạn, tích tensor của biểu diễn dấu của $S_3$ với mặt phẳng của tam giác có các ma trận $\operatorname{sgn}(g)\rho(g)$.
 
 ## Ánh xạ tuyến tính
@@ -41,6 +47,9 @@ Một biểu diễn của $C_3$ và đối ngẫu của nó. Bên trái, phần 
 ::: proof
 Theo A2, @thm:tp-hom, $\Phi$ là một đẳng cấu tuyến tính. Còn phải chỉ ra rằng nó là một ánh xạ đan xen, và chỉ cần kiểm tra điều này trên các tensor $\alpha \otimes w$, vì chúng sinh ra $V^{*} \otimes W$. Với $v \in V$,
 $$ \Phi\bigl(g(\alpha \otimes w)\bigr)(v) = \alpha(\rho(g^{-1})v)\,\sigma(g)w = \sigma(g)\bigl(\Phi(\alpha \otimes w)(\rho(g^{-1})v)\bigr) = \bigl(g\Phi(\alpha \otimes w)\bigr)(v). $$
+:::
+
+::: lean prop:rgal-dual-tensor-hom
 :::
 
 ## Hai bình phương
