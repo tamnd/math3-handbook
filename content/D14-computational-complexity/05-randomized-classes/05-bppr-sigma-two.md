@@ -46,7 +46,7 @@ So some choice of $u_1, \dots, u_m$ covers all $r$.
 *The other class.* The complement $\overline{A}$ is in $\mathrm{BPP}$ too: exchange the answers of $M$. So $\overline{A} \in \Sigma_2^p$, which means $A \in \Pi_2^p$.
 :::
 
-For the first time coins and quantifiers meet here, and one theorem on quantifiers now gives one on coins.
+A theorem on quantifiers now gives one on coins.
 
 ::: corollary cor:bppr-p-np (If P = NP, then coins do not help) {lean="none: Mathlib has no such classes"}
 If $\mathrm{P} = \mathrm{NP}$, then $\mathrm{BPP} = \mathrm{P}$.

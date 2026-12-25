@@ -66,7 +66,7 @@ The program uses these numbers without change. Its function `Value` computes all
 
 The theorem is a tool for other problems. If a question can be written as "this polynomial is not zero", and a small circuit computes the polynomial, then a machine with coins answers it. The determinant of a matrix has a circuit of polynomial size, and @exr:bppr-matching uses this for perfect matchings.
 
-Is $\mathrm{PIT}$ in $\mathrm{P}$? Nobody knew this on 25 December 2026. No other natural problem in $\mathrm{coRP}$ is as famous for resisting all attempts to remove the coins. In @sec:bppr-coins we shall see that a proof would have consequences far from this problem.
+Is $\mathrm{PIT}$ in $\mathrm{P}$? This was open on 25 December 2026. A proof would have consequences far from this problem (@sec:bppr-coins).
 
 ::: check chk:bppr-identity
 1. Give a circuit with $5$ gates whose polynomial has degree $8$.
