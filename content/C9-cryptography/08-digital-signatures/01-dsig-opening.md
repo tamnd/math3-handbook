@@ -36,7 +36,7 @@ There is a second difference. Chapter 4 builds codes for one message that resist
 
 ## Textbook RSA signatures
 
-The first proposal for signatures was RSA used backwards. The public key is $(N, e)$ and the secret key is $(N, d)$ with $ed \equiv 1 \pmod{\lambda_C(N)}$. The signature on $m \in \mathbb{Z}/N$ is $\sigma = m^d \bmod N$, and the check asks whether $\sigma^e \equiv m \pmod N$. The scheme is correct by @prop:pc-rsa-correct, whose proof works for every such $d$. We call it textbook RSA. Its signatures are easy to forge.
+The first proposal for signatures was RSA used backwards. The public key is $(N, e)$ and the secret key is $(N, d)$ with $ed \equiv 1 \pmod{\lambda_C(N)}$. The signature on $m \in \mathbb{Z}/N$ is $\sigma = m^d \bmod N$, and the check asks whether $\sigma^e \equiv m \pmod N$. The scheme is correct by @lem:rsac-carmichael: $\sigma^e = m^{de} \equiv m \pmod N$ for every $m$. We call it textbook RSA. Its signatures are easy to forge.
 
 ::: proposition prop:dsig-textbook-rsa (Textbook RSA signatures can be forged)
 Textbook RSA is not unforgeable under chosen messages.
@@ -48,7 +48,7 @@ Textbook RSA is not unforgeable under chosen messages.
 The proof is @exr:dsig-textbook-rsa. Both parts rest on the identity $(\sigma_1 \sigma_2)^e = \sigma_1^e \sigma_2^e$. The first forgery gives a message that the adversary does not choose. The second gives any message it wants. The definition counts both as wins.
 
 ::: example ex:dsig-rsa-forgery (A forgery with the running key)
-Take the running key of Chapter 5: $N = 1032247$, $e = 3$ and $d = 171703$. The adversary wants a signature on $m = 2024$, but it may not ask for it. It asks for $m_1 = 2$ and $m_2 = 1012$, and it gets $\sigma_1 = 2^{d} \bmod N = 147521$ and $\sigma_2 = 1012^{d} \bmod N = 1012999$. It outputs
+Take the running key of Chapter 5 (@ex:rsac-running-key): $N = 1032247$, $e = 3$ and $d = 171703$. The adversary wants a signature on $m = 2024$, but it may not ask for it. It asks for $m_1 = 2$ and $m_2 = 1012$, and it gets $\sigma_1 = 2^{d} \bmod N = 147521$ and $\sigma_2 = 1012^{d} \bmod N = 1012999$. It outputs
 $$ \sigma^* = 147521 \cdot 1012999 \bmod 1032247 = 227289 . $$
 The check passes: $227289^3 \bmod 1032247 = 2024$. This is exactly $2024^d \bmod N$, the signature that the signer would give. For the first forgery, the adversary picks $\sigma = 1000$ and gets the valid pair $(784904, 1000)$, since $1000^3 \bmod N = 784904$.
 :::
