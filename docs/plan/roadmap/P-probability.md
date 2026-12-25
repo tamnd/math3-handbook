@@ -163,7 +163,7 @@ level: graduate
 prereqs: [P4, N7]
 pages: 450
 msc: [60H, 60J]
-status: planned
+status: writing
 ```
 
 **Why read it.** Brownian paths have no derivative, so ordinary calculus fails on them. Itô's calculus replaces it, and with it you can solve stochastic differential equations, change the probability measure, price an option and write the solution of a parabolic PDE as an expectation.
