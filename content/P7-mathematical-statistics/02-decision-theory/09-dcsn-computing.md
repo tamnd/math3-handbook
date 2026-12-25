@@ -2,11 +2,11 @@
 title: Computing minimax rules
 ---
 
-@thm:dcsn-minimax-finite says that a least favorable prior exists, but its proof does not find one. This section computes it by a game that is repeated many times, and then treats a problem with a parameter in an interval.
+@thm:dcsn-minimax-finite says that a least favorable prior exists, but its proof does not find one. This section computes it by a game that is repeated many times.
 
 ## Repeated play
 
-Let $\Theta = \{\theta_1, \ldots, \theta_k\}$ with $k \ge 2$, let $\delta_1, \ldots, \delta_J$ be finitely many rules, and let all risks $R(\theta_i, \delta_j)$ lie in $[0, 1]$. Think of two players. One player holds a prior and puts more weight on the parameters where the risks were large. The other one answers each prior with a best rule. The first player multiplies the weights by exponential factors, a method that was found in many fields [@arorahazankale2012].
+Let $\Theta = \{\theta_1, \ldots, \theta_k\}$ with $k \ge 2$, let $\delta_1, \ldots, \delta_J$ be finitely many rules, and let all risks $R(\theta_i, \delta_j)$ lie in $[0, 1]$. One player holds a prior and puts more weight on the parameters where the risks were large, by exponential factors [@arorahazankale2012]. The other player answers each prior with a best rule.
 
 ::: algorithm alg:dcsn-least-favorable (A least favorable prior by multiplicative weights)
 Input: the risks $R(\theta_i, \delta_j)$, the number $N$ of rounds. Output: a prior $\bar\pi$, a randomized rule $\bar\delta$, and bounds $V_- \le V_+$.
@@ -18,27 +18,14 @@ Input: the risks $R(\theta_i, \delta_j)$, the number $N$ of rounds. Output: a pr
 :::
 
 ```go file=examples/P7/risk/risk.go region=play
-// Play repeats a finite decision problem. The entry risk[j][i] in [0, 1] is
-// the risk of rule j at parameter i. It returns the mean of the priors, the
-// share of each rule, and the lower and the upper bound for the minimax value.
-func Play(risk [][]float64, rounds int) (prior, share []float64, low, high float64) {
-	k, n := len(risk[0]), float64(rounds)
-	eta := math.Sqrt(8 * math.Log(float64(k)) / n)
-	prior, share = make([]float64, k), make([]float64, len(risk))
-	total := make([]float64, k) // the sum of the risks so far
-	for range rounds {
-		p := weights(total, eta)
-		j := best(risk, p)
-		share[j] += 1 / n
-		for i := range p {
-			prior[i] += p[i] / n
-			total[i] += risk[j][i]
-		}
-	}
-	for i := range total {
-		high = max(high, total[i]/n)
-	}
-	return prior, share, bayes(risk[best(risk, prior)], prior), high
+for range rounds {
+    p := weights(total, eta)
+    j := best(risk, p)
+    share[j] += 1 / n
+    for i := range p {
+        prior[i] += p[i] / n
+        total[i] += risk[j][i]
+    }
 }
 ```
 
@@ -50,22 +37,20 @@ $$ V_- \le V \le V_+ \le V_- + \sqrt{\frac{\ln k}{2N}} . $$ {#eq:dcsn-gap}
 ::: proof
 A mixture has a largest risk of at least its Bayes risk for $\bar\pi$, which is at least $V_-$. The rule $\bar\delta$ is a mixture with the largest risk $V_+$. This proves the first two inequalities.
 
-Let $G_i^{(t)}$ be the value of $G_i$ after $t$ rounds, and let $W_t = \sum_i e^{\eta G_i^{(t)}}$. Then $W_0 = k$, and
-$$ \frac{W_t}{W_{t - 1}} = \sum_i \pi^{(t)}_i \, e^{\eta R(\theta_i, \delta_{j_t})} . $$
-This is the mean of $e^{\eta Y}$ for a variable $Y$ with values in $[0, 1]$ and the mean $\rho_t = r(\pi^{(t)}, \delta_{j_t})$. By @lem:lln-hoeffding-lemma it is at most $e^{\eta \rho_t + \eta^2/8}$. Multiply over all rounds and use $W_N \ge e^{\eta N V_+}$:
+Let $G_i^{(t)}$ be the value of $G_i$ after $t$ rounds, and let $W_t = \sum_i e^{\eta G_i^{(t)}}$. Then $W_0 = k$, and $W_t/W_{t - 1} = \sum_i \pi^{(t)}_i e^{\eta R(\theta_i, \delta_{j_t})}$. This is the mean of $e^{\eta Y}$ for a variable $Y$ with values in $[0, 1]$ and the mean $\rho_t = r(\pi^{(t)}, \delta_{j_t})$. By @lem:lln-hoeffding-lemma it is at most $e^{\eta \rho_t + \eta^2/8}$. Multiply over all rounds and use $W_N \ge e^{\eta N V_+}$:
 $$ \eta N V_+ \le \ln k + \eta \sum_{t = 1}^N \rho_t + \frac{\eta^2 N}{8} . $$
 Since $\delta_{j_t}$ is a best rule for $\pi^{(t)}$, $\rho_t \le r(\pi^{(t)}, \delta_j)$ for every $j$. The mean over $t$ gives $\frac1N \sum_t \rho_t \le r(\bar\pi, \delta_j)$ for every $j$, so it is at most $V_-$. Hence $V_+ \le V_- + \frac{\ln k}{\eta N} + \frac{\eta}{8}$. For the chosen $\eta$ both terms are $\sqrt{\ln k/(8N)}$.
 :::
 
-For the coins with the chances $\frac12$ and $\frac34$ and the $16$ nonrandomized tests of three tosses, $N = 100{,}000$ rounds give $V_- = 0.3382$ and $V_+ = 0.3383$. The exact value is $\frac{23}{68} = 0.33824$. The prior is $\bar\pi = (0.529, 0.471)$, and the shares are $0.431$ for $m = 3$ and $0.569$ for $m = 2$, as in @ex:dcsn-coin. The bound @eq:dcsn-gap for the gap is $0.0019$. The method needs no more memory than the table of the risks. Its error falls only like $N^{-1/2}$, so for exact answers one solves a linear program.
+For the coins with the chances $\frac12$ and $\frac34$ and the $16$ nonrandomized tests of three tosses, $N = 100{,}000$ rounds give $V_- = 0.3382$ and $V_+ = 0.3383$. The exact value is $\frac{23}{68} = 0.33824$. The prior is $\bar\pi = (0.529, 0.471)$, and the shares are $0.431$ for $m = 3$ and $0.569$ for $m = 2$, as in @ex:dcsn-coin. The bound @eq:dcsn-gap for the gap is $0.0019$. The gap falls only like $N^{-1/2}$. For exact answers one solves a linear program.
 
 ## A normal mean in an interval
 
-Let $X$ have the law $N(\theta, 1)$, where $\theta$ is known to lie in $[-m, m]$, and let the loss be the squared error. The rule $X$ is now a poor one. It gives values outside the interval.
+Let $X$ have the law $N(\theta, 1)$, where $\theta$ is known to lie in $[-m, m]$, and let the loss be the squared error.
 
 Take the prior with the mass $\frac12$ at $m$ and at $-m$. The likelihoods are proportional to $e^{mx}$ and $e^{-mx}$, so the posterior mean is
 $$ \delta_m(x) = m \, \frac{e^{mx} - e^{-mx}}{e^{mx} + e^{-mx}} = m \tanh(mx) . $$ {#eq:dcsn-tanh}
-Its risk is the same at both ends. If it is not larger inside the interval, then $\delta_m$ is minimax by @thm:dcsn-minimax. We compute the risk by quadrature on a fine grid of $\theta$.
+Its risk is the same at both ends. If it is not larger inside the interval, then $\delta_m$ is minimax by @thm:dcsn-minimax. We compute the risk by quadrature.
 
 | $m$ | risk of $\delta_m$ at $\pm m$ | risk of $\delta_m$ at $0$ | best rule $cX$ | largest risk of $\delta_m$ |
 | --- | --- | --- | --- | --- |

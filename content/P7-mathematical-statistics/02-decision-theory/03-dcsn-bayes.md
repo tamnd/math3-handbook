@@ -27,7 +27,7 @@ Let $\rho^*(x) = \rho(\delta_\pi(x) \mid x)$. The inner integral is at least $\r
 The difference $r(\pi, \delta) - r(\pi, \delta_\pi)$ is the integral of $\int_A (\rho(a \mid x) - \rho^*(x)) \, \delta(x, da) \ge 0$. It is $0$ exactly when this function is $0$ for $M$-almost every $x$. That is the condition in the last statement.
 :::
 
-The theorem assumes that a measurable minimizer exists. For a finite set $A$ it does: take the first action in a list for which $\rho(a \mid x)$ is smallest. In the three examples that follow the minimizer is a formula.
+The theorem assumes that a measurable minimizer exists. For a finite set $A$ it does: take the first action in a list for which $\rho(a \mid x)$ is smallest.
 
 ::: example ex:dcsn-three-losses (Mean, median, cut)
 *Squared loss.* Let $A = \mathbb{R}^k \supseteq \Theta$ and $L(\theta, a) = \lvert a - \theta \rvert^2$. If some rule has a finite Bayes risk, then by @eq:dcsn-bayes-exchange $\rho(a \mid x) < \infty$ for some $a$, for almost every $x$. So the posterior law has a finite second moment and a mean $\bar\theta(x)$, and
@@ -36,12 +36,10 @@ The posterior mean is the only minimizer. All Bayes rules agree with it for $M$-
 
 *Absolute loss.* For $A = \mathbb{R}$ and $L(\theta, a) = \lvert a - \theta \rvert$ each median of the posterior law is a minimizer (@prop:conj-posterior-median). The smallest median is a measurable function of $x$.
 
-*A test.* Let the loss be $c_0$ for the rejection of $\Theta_0$ when $\theta \in \Theta_0$, and $c_1$ for the other wrong decision. Then $\rho(1 \mid x) = c_0 \, \Pi(\Theta_0 \mid x)$ and $\rho(0 \mid x) = c_1 (1 - \Pi(\Theta_0 \mid x))$. A Bayes rule rejects if
-$$ \Pi(\Theta_0 \mid x) < \frac{c_1}{c_0 + c_1} , $$
-and it does not reject if the opposite strict inequality holds. At equality it may do anything.
+*A test.* Let the loss be $c_0$ for the rejection of $\Theta_0$ when $\theta \in \Theta_0$, and $c_1$ for the other wrong decision. Then $\rho(1 \mid x) = c_0 \, \Pi(\Theta_0 \mid x)$ and $\rho(0 \mid x) = c_1 (1 - \Pi(\Theta_0 \mid x))$. A Bayes rule rejects if $\Pi(\Theta_0 \mid x) < \frac{c_1}{c_0 + c_1}$, and it does not reject if the opposite strict inequality holds. At equality it may do anything.
 :::
 
-@fig:dcsn-posterior-loss shows the three decisions for one posterior law. A coin shows $2$ heads in $10$ tosses, and the prior of $p$ is uniform. The posterior law is $\operatorname{Beta}(3, 9)$. Its mean is $0.25$ and its median is $0.236$. The posterior chance of $p \ge \frac12$ is $0.033$.
+@fig:dcsn-posterior-loss shows the three decisions for a coin with $2$ heads in $10$ tosses and a uniform prior of $p$. The posterior law is $\operatorname{Beta}(3, 9)$, with the mean $0.25$ and the median $0.236$.
 
 ::: figure fig:dcsn-posterior-loss {fig=p7-dcsn-posterior-loss width=1.0 panels=2}
 (a) The posterior density of $p$ after $2$ heads in $10$ tosses, for the uniform prior. The solid vertical line is the mean, and the dashed one is the median. The shaded area to the right of $\frac12$ is the posterior chance $0.033$ of the hypothesis $p \ge \frac12$. A test with equal costs rejects this hypothesis. (b) The posterior loss of the estimate $a$: the squared loss (solid), which is smallest at the mean, and the absolute loss (dashed), which is smallest at the median.
@@ -62,15 +60,13 @@ Let $\delta_\pi$ be a Bayes rule for the prior $\pi$.
 Let $\delta$ be better than $\delta_\pi$. Then $r(\pi, \delta) \le r(\pi, \delta_\pi) = r(\pi)$, so $\delta$ is a Bayes rule. In part 1 the two rules agree outside a set that is null under every $P_\theta$. So they have the same risk function, and $\delta$ is not better. In part 2 both risk functions are finite and hence continuous. At some $\theta_0$ the difference $R(\theta_0, \delta_\pi) - R(\theta_0, \delta)$ is $2\varepsilon > 0$, so it is at least $\varepsilon$ on an open set $U$ around $\theta_0$ in $\Theta$. It is nowhere negative. So $r(\pi, \delta_\pi) - r(\pi, \delta) \ge \varepsilon \, \pi(U) > 0$, which contradicts that $\delta_\pi$ is a Bayes rule.
 :::
 
-For part 1 it is not enough that the Bayes rule is unique up to $M$-null sets. A set can be null for $M$ and have a positive chance under a $P_\theta$ that the prior does not see. For example, let the prior have mass only at $p = 0$. After a toss with heads the posterior law is not determined, since heads have the chance $0$ under $M$. If the null sets of $M$ are null for every $P_\theta$, the two conditions are the same. This holds for the normal laws and each prior. For binomial data it holds for each prior that has some mass inside $(0, 1)$. So for the squared loss the posterior means $\frac{a + X}{a + b + n}$ for the priors $\operatorname{Beta}(a, b)$ are all admissible. In particular the estimate $(X + 1.58)/13.16$ of @sec:dcsn-opening, with exact constants, is admissible.
+For part 1 it is not enough that the Bayes rule is unique up to $M$-null sets. Let the prior of a coin have mass only at $p = 0$. Heads have the chance $0$ under $M$, so the posterior law after heads is not determined. If the null sets of $M$ are null for every $P_\theta$, the two conditions are the same. This holds for the normal laws and each prior. For binomial data it holds for each prior that has some mass inside $(0, 1)$. So for the squared loss the posterior means $\frac{a + X}{a + b + n}$ for the priors $\operatorname{Beta}(a, b)$ are all admissible.
 
 ## Measures of infinite mass
 
-Formula @eq:dcsn-posterior makes sense for some measures that are not probabilities. Let $\pi$ be a σ-finite measure on $\Theta$ with $\pi(\Theta) = \infty$ and
-$$ 0 < m(x) = \int_\Theta p_\theta(x) \, \pi(d\theta) < \infty $$ {#eq:dcsn-improper}
-for all $x$ outside a set that is null for every $P_\theta$. Then @eq:dcsn-posterior defines a probability for these $x$. A **generalized Bayes rule** for $\pi$ is a rule that minimizes the posterior loss of @eq:dcsn-posterior-loss for this law, again outside a null set of the model. For $X$ with the law $N(\theta, 1)$ and Lebesgue measure $\pi$ on $\mathbb{R}$ we get $m(x) = 1$, and the posterior law is $N(x, 1)$. So $X$ is a generalized Bayes rule for the squared loss.
+Formula @eq:dcsn-posterior makes sense for some measures that are not probabilities. Let $\pi$ be a σ-finite measure on $\Theta$ with $\pi(\Theta) = \infty$ and $0 < m(x) < \infty$ for all $x$ outside a set that is null for every $P_\theta$. Then @eq:dcsn-posterior defines a probability for these $x$. A **generalized Bayes rule** for $\pi$ is a rule that minimizes the posterior loss of @eq:dcsn-posterior-loss for this law, again outside a null set of the model. For $X$ with the law $N(\theta, 1)$ and Lebesgue measure $\pi$ on $\mathbb{R}$ we get $m(x) = 1$, and the posterior law is $N(x, 1)$. So $X$ is a generalized Bayes rule for the squared loss.
 
-The proof of @prop:dcsn-bayes-admissible says nothing about such rules, since their Bayes risk can be infinite. In fact $X$ is admissible in dimension $1$ (@sec:dcsn-admissibility) and not in dimension $3$ (@sec:dcsn-stein), although it is the generalized Bayes rule of Lebesgue measure in both cases.
+The proof of @prop:dcsn-bayes-admissible says nothing about such rules, since their Bayes risk can be infinite. In fact $X$ is admissible in dimension $1$ (@sec:dcsn-admissibility) and not in dimension $3$ (@sec:dcsn-stein).
 
 The estimator $X$ is not a Bayes rule for a prior with a finite second moment. No unbiased estimator with a positive Bayes risk is. If $\delta(X)$ is the posterior mean and $E_\theta \, \delta(X) = \theta$ for all $\theta$, then $\mathbb{E} \, \vartheta \delta(X)$ is both $\mathbb{E} \, \delta(X)^2$ and $\mathbb{E} \, \vartheta^2$. So $\mathbb{E}(\delta(X) - \vartheta)^2 = 0$ (@exr:conj-unbiased-bayes).
 

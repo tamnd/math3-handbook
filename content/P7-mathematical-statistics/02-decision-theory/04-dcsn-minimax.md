@@ -2,7 +2,7 @@
 title: Minimax rules
 ---
 
-The third way looks at the largest risk $\sup_\theta R(\theta, \delta)$ and needs no prior. A **minimax rule** is a rule $\delta$ whose largest risk is as small as possible: $\sup_\theta R(\theta, \delta) \le \sup_\theta R(\theta, \delta')$ for every rule $\delta'$, randomized or not. To prove that a rule is minimax we need a lower bound for the largest risk of every rule. Priors give it, because a mean is at most the largest value:
+The third way looks at the largest risk $\sup_\theta R(\theta, \delta)$ and needs no prior. A **minimax rule** is a rule $\delta$ whose largest risk is as small as possible: $\sup_\theta R(\theta, \delta) \le \sup_\theta R(\theta, \delta')$ for every rule $\delta'$, randomized or not. Priors give a lower bound for the largest risk of every rule, because a mean is at most the largest value:
 $$ \sup_{\theta \in \Theta} R(\theta, \delta') \ge \int_\Theta R(\theta, \delta') \, \pi(d\theta) = r(\pi, \delta') \ge r(\pi) \qquad \text{for each rule } \delta' \text{ and each prior } \pi . $$ {#eq:dcsn-prior-bound}
 We take the hypotheses on $\Theta$ and $L$ from @sec:dcsn-bayes.
 
@@ -23,7 +23,7 @@ By the hypothesis $\sup_\theta R(\theta, \delta_\pi) \le r(\pi)$, and by @eq:dcs
 Let $\delta'$ be minimax too. Then $r(\pi, \delta') \le \sup_\theta R(\theta, \delta') \le r(\pi)$, so $\delta'$ is a Bayes rule for $\pi$, and part 2 follows.
 :::
 
-The hypothesis holds in particular when the risk of $\delta_\pi$ is constant. It also holds when $\pi$ has all its mass on the points where the risk of $\delta_\pi$ is largest.
+The hypothesis holds in particular when the risk of $\delta_\pi$ is constant.
 
 ::: proposition prop:dcsn-binomial-minimax (The minimax estimate of a proportion) {lean="none: Mathlib has no minimax estimators for binomial data"}
 Let $X$ be binomial with $n \ge 1$ trials and the chance $p \in [0, 1]$. For the squared loss, with $A = \mathbb{R}$ or $A = [0, 1]$,
@@ -45,7 +45,7 @@ The densities of the least favorable priors $\operatorname{Beta}(\frac12 \sqrt n
 
 A minimax rule can be a bad choice in practice. For $n = 100$ the constant risk is $0.002066$, only a little below the largest risk $0.0025$ of $X/n$. In return, $\delta_n$ has the larger risk for all $p$ outside the interval $(0.29, 0.71)$.
 
-The coin has only two results. The rule serves for all data in $[0, 1]$.
+The rule serves for all data in $[0, 1]$.
 
 ::: corollary cor:dcsn-bounded-laws (The mean of an unknown law on the unit interval) {lean="none: Mathlib has no minimax estimators for binomial data"}
 Let $Y_1, \ldots, Y_n$ be a sample from an unknown law $Q$ on $[0, 1]$, and let $S = Y_1 + \cdots + Y_n$. For the squared loss the rule $\delta_n(S)$ is minimax for the mean of $Q$ over the class of all laws $Q$ on $[0, 1]$.
@@ -79,7 +79,7 @@ $$ r(\pi_\tau) = d \, \Big( \frac{1}{\tau^2} + \frac{n}{\sigma^2} \Big)^{-1} . $
 For $\tau \to \infty$ this tends to $d \sigma^2/n$, the risk of $\bar X$. Now use @thm:dcsn-minimax-limit.
 :::
 
-The theorem says that no rule has a largest risk below $d\sigma^2/n$. It does not say that $\bar X$ is admissible or that it is the only minimax rule. For $d \ge 3$ both are false, as we shall see in @sec:dcsn-stein.
+This does not say that $\bar X$ is admissible or that it is the only minimax rule. For $d \ge 3$ both are false (@sec:dcsn-stein).
 
 ::: check chk:dcsn-minimax
 1. Let $p$ be known to lie in $[0, \frac14]$. Is the largest risk of $X/n$ still $\frac{1}{4n}$? Is $\delta_n$ still a minimax rule by our proof?

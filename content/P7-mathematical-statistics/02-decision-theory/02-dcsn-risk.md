@@ -2,7 +2,7 @@
 title: Loss and risk
 ---
 
-An estimate names a number, and a test names one of two hypotheses. In both cases a person sees data and then does something, and the cost depends on the true law. The following definition covers both.
+In an estimate and in a test a person sees data and then does something, and the cost depends on the true law. The following definition covers both.
 
 ## The problem and its rules
 
@@ -32,11 +32,11 @@ So the risk function holds both chances of an error.
 A rule $\delta'$ is *better* than a rule $\delta$ if $R(\theta, \delta') \le R(\theta, \delta)$ for all $\theta \in \Theta$, with a strict inequality for at least one $\theta$. An **admissible rule** is a rule for which no rule, randomized or not, is better. The other rules are called *inadmissible*.
 :::
 
-An admissible rule can be useless. Let $X$ have the law $N(\theta, 1)$ with $\theta \in \mathbb{R}$, and let the loss be the squared error. The constant rule $\delta = 3$ ignores the data. Suppose that a rule $\delta'$ has $R(\theta, \delta') \le R(\theta, 3)$ for all $\theta$. At $\theta = 3$ this gives $R(3, \delta') = 0$, so $\delta'(X) = 3$ almost surely under $P_3$. All laws $N(\theta, 1)$ have the same null sets. Hence $\delta'(X) = 3$ almost surely under each $P_\theta$, and $\delta'$ is not better. The constant $3$ is admissible because it is perfect at one point. Admissibility removes bad rules, but it does not choose a good one.
+An admissible rule can be useless. Let $X$ have the law $N(\theta, 1)$ with $\theta \in \mathbb{R}$, and let the loss be the squared error. The constant rule $\delta = 3$ ignores the data. Suppose that a rule $\delta'$ has $R(\theta, \delta') \le R(\theta, 3)$ for all $\theta$. At $\theta = 3$ this gives $R(3, \delta') = 0$, so $\delta'(X) = 3$ almost surely under $P_3$. All laws $N(\theta, 1)$ have the same null sets. Hence $\delta'(X) = 3$ almost surely under each $P_\theta$, and $\delta'$ is not better. Admissibility removes bad rules, but it does not choose a good one.
 
 ## Convex losses need no random draws
 
-For real variables, P2 proves that the conditional mean given a sufficient statistic is at least as good as the estimator itself, for the squared loss (@thm:pest-rao-blackwell). The same holds for vectors and for every convex loss. The reason is Jensen's inequality. We need it for a convex function that is defined only on a convex set.
+P2 proves for real variables and the squared loss that the conditional mean given a sufficient statistic is at least as good as the estimator itself (@thm:pest-rao-blackwell). The same holds for vectors and for every convex loss. We need Jensen's inequality for a function that is defined only on a convex set.
 
 ::: lemma lem:dcsn-jensen (Jensen's inequality for vectors) {lean="none: Mathlib has ConvexOn.map_integral_le, for a continuous function on a closed convex set"}
 Let $A \subseteq \mathbb{R}^k$ be a convex Borel set, and let $Z$ be a random vector with values in $A$ and $\mathbb{E} \lvert Z \rvert < \infty$.
@@ -60,8 +60,6 @@ Put $z = Z$ and take the mean: $\mathbb{E} \, \phi(Z) \ge \phi(m)$.
 *Equality.* Let $\phi$ be strictly convex, and let $z \in C$ with $z \ne m$. By @eq:dcsn-support at the midpoint, $\phi(m) + \frac12 \ell'(z - m) \le \phi(\frac{z + m}{2}) < \frac12 \phi(z) + \frac12 \phi(m)$. So the inequality in @eq:dcsn-support is strict for $z \ne m$. If both sides have the same finite mean for $z = Z$, then $Z = m$ almost surely.
 :::
 
-The lemma does not ask that $A$ is closed or that $\phi$ is continuous. The next theorem uses it for the set of actions.
-
 ::: theorem thm:dcsn-rao-blackwell (Rao-Blackwell theorem for convex losses) {lean="none: Mathlib has no decision rule that is the mean of a kernel"}
 Let the set of actions $A \subseteq \mathbb{R}^k$ be convex, and let $a \mapsto L(\theta, a)$ be convex for each $\theta$.
 
@@ -80,17 +78,17 @@ So $\kappa_\delta$ is a randomized rule for the problem with the data $T$, and i
 *Part 3.* If the two risks are equal and finite, then $\int L(\theta, a) \, \kappa_\delta(t, da) - L(\theta, \eta(t))$ is a function of $t$ that is $\ge 0$ and has the integral $0$ with respect to $P_\theta^T$. So it is $0$ for almost every $t$. By part 3 of the lemma $\kappa_\delta(t, \cdot)$ is the unit mass at $\eta(t)$ for these $t$. Then $P_\theta(\delta(X) \ne \eta(T)) = \int \kappa_\delta(t, A \setminus \{\eta(t)\}) \, P_\theta^T(dt) = 0$.
 :::
 
-This is the **Rao-Blackwell theorem** in its general form. If the risk of $\delta$ is finite at $\theta$ and $\delta(X)$ is not almost surely a function of $T$ under $P_\theta$, then $\eta(T)$ is strictly better at this $\theta$.
+This is the [[rao-blackwell-theorem|Rao-Blackwell theorem]] in its general form. If the risk of $\delta$ is finite at $\theta$ and $\delta(X)$ is not almost surely a function of $T$ under $P_\theta$, then $\eta(T)$ is strictly better at this $\theta$.
 
 ::: example ex:dcsn-absolute-loss (One observation or the mean)
 Let $X_1, \ldots, X_n$ be a sample from $N(\theta, 1)$ with $n \ge 2$, and let $\delta = X_1$. The sum is sufficient, and by symmetry $E_\theta(X_i \mid \sum_j X_j)$ is the same for all $i$, so it is $\bar X$. The theorem says that $\bar X$ is at least as good as $X_1$ for each loss $\phi(a - \theta)$ with a convex $\phi \ge 0$, all at one time. For the absolute loss the risks are $E \lvert Z \rvert = \sqrt{2/\pi} = 0.798$ and $0.798/\sqrt n$, where $Z$ has the law $N(0, 1)$ and $\pi$ is the number.
 :::
 
-Convexity is needed. Let the model have one law, under which $X = \pm 1$ with the chance $\frac12$ each, and let the loss of the action $a \in \mathbb{R}$ be $0$ for $\lvert a \rvert \ge 1$ and $1$ for $\lvert a \rvert < 1$. The rule $\delta = X$ has the risk $0$. A constant statistic is sufficient here, and the conditional mean $\eta = 0$ has the risk $1$.
+Convexity is needed. Let $X = \pm 1$ with the chance $\frac12$ each be the only law, and let the loss be $0$ for $\lvert a \rvert \ge 1$ and $1$ otherwise. The rule $X$ has the risk $0$. A constant statistic is sufficient here, and the mean $\eta = 0$ has the risk $1$.
 
 ## Every loss: sufficiency is enough
 
-For a loss that is not convex a sufficient statistic still loses nothing, if random draws are allowed.
+For any loss a sufficient statistic loses nothing, if random draws are allowed.
 
 ::: proposition prop:dcsn-sufficient-rules (Rules that use only $T$) {lean="none: Mathlib has no sufficient statistics"}
 Let $T$ be a sufficient statistic with the kernel $\kappa$, and let $\delta$ be a rule for an arbitrary loss. Then
@@ -103,7 +101,7 @@ For each $B$ the function $t \mapsto \delta'(t, B)$ is measurable, and $\delta'(
 $$ R(\theta, \delta') = \int \int \Big( \int L(\theta, a) \, \delta(x, da) \Big) \kappa(t, dx) \, P_\theta^T(dt) = R(\theta, \delta) . $$
 :::
 
-A person can carry out $\delta'$ with @prop:smod-simulate: from $T(X)$ and one random number make new data $X'$, and then apply $\delta$ to $X'$. Since $X'$ has the law $P_\theta$, the risk is the same. So in every decision problem we may replace the data by a sufficient statistic.
+A person can carry out $\delta'$ with @prop:smod-simulate: from $T(X)$ and one random number make new data $X'$ with the law $P_\theta$, and then apply $\delta$ to $X'$. So in every decision problem we may replace the data by a sufficient statistic.
 
 ::: check chk:dcsn-risk
 1. Let $X$ be the number of heads in $n$ tosses, and let a test of $p \le \frac12$ against $p > \frac12$ reject when $X = n$. Write down its risk function for the loss $0$ or $1$.

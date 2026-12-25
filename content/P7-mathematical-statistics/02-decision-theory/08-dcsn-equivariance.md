@@ -2,15 +2,13 @@
 title: Symmetry
 ---
 
-Thirty people measure one length with the same instrument. If we move the zero of the scale by $3$ cm, all data grow by $3$, and the estimate should grow by $3$ too. This condition removes the constant rules, and among the rules that satisfy it there is a best one.
+If we move the zero of a scale by $3$ cm, all measured lengths grow by $3$, and the estimate should grow by $3$ too. Among the rules that satisfy this condition there is a best one.
 
 ## Equivariant estimators
 
-Write $\mathbf{1} = (1, \ldots, 1) \in \mathbb{R}^n$. Let $f$ be a probability density on $\mathbb{R}^n$. In a *location family* the data are
-$$ X = \theta \mathbf{1} + \varepsilon , \qquad \theta \in \mathbb{R} , $$ {#eq:dcsn-location}
-where $\varepsilon$ has the known density $f$. The coordinates of $\varepsilon$ may be dependent. The density of $P_\theta$ is $f(x - \theta \mathbf{1})$. The loss is $(a - \theta)^2$.
+Write $\mathbf{1} = (1, \ldots, 1) \in \mathbb{R}^n$. Let $f$ be a probability density on $\mathbb{R}^n$. In a *location family* the data are $X = \theta \mathbf{1} + \varepsilon$ with $\theta \in \mathbb{R}$, where $\varepsilon$ has the known density $f$. The coordinates of $\varepsilon$ may be dependent. The density of $P_\theta$ is $f(x - \theta \mathbf{1})$. The loss is $(a - \theta)^2$.
 
-An **equivariant estimator** is a measurable $\delta \colon \mathbb{R}^n \to \mathbb{R}$ with $\delta(x + c \mathbf{1}) = \delta(x) + c$ for all $x \in \mathbb{R}^n$ and $c \in \mathbb{R}$. The mean, the median and every single coordinate are equivariant. For such a rule $\delta(X) - \theta = \delta(\varepsilon)$, so the risk is the number $E_0 \, \delta(X)^2$ for every $\theta$. All risk functions are constant, and to compare two rules we compare two numbers.
+An **equivariant estimator** is a measurable $\delta \colon \mathbb{R}^n \to \mathbb{R}$ with $\delta(x + c \mathbf{1}) = \delta(x) + c$ for all $x \in \mathbb{R}^n$ and $c \in \mathbb{R}$. The mean, the median and every single coordinate are equivariant. For such a rule $\delta(X) - \theta = \delta(\varepsilon)$, so the risk is the number $E_0 \, \delta(X)^2$ for every $\theta$.
 
 ::: theorem thm:dcsn-pitman (Pitman) {lean="none: Mathlib has no equivariant estimators"}
 Suppose that some equivariant estimator $\delta_0$ has a finite risk. Let $N$ be the set of all $x$ for which $\int f(x - \theta \mathbf{1}) \, d\theta$ is $0$ or $\int (1 + \theta^2) f(x - \theta \mathbf{1}) \, d\theta$ is infinite. Then $P_\theta(N) = 0$ for all $\theta$. The rule
@@ -31,7 +29,7 @@ $$ \delta_0(x) - v(D(x)) = x_n - \frac{\int (x_n - \theta) \, f(x - \theta \math
 *The set $N$.* It does not change under shifts, so it is described by $D$, and the last step shows $P_0(N) = 0$. Hence $P_\theta(N) = P_0(N) = 0$. By the substitution $\theta \mapsto \theta + c$ the quotient in @eq:dcsn-pitman is equivariant outside $N$, and $x_n$ is equivariant. The same argument with shifts holds for the null set in the uniqueness, since the difference of two equivariant rules depends only on $D$.
 :::
 
-The rule $\delta_P$ is the **Pitman estimator** [@pitman1939]. The formula is a posterior mean: $\delta_P$ is the generalized Bayes rule for Lebesgue measure. The measure that does not change under shifts gives the best rule with this symmetry. @fig:dcsn-shifts shows the likelihoods for a sample and for its shift.
+The rule $\delta_P$ is the **Pitman estimator** [@pitman1939]. The formula is a posterior mean: $\delta_P$ is the generalized Bayes rule for Lebesgue measure. Lebesgue measure does not change under shifts (@fig:dcsn-shifts).
 
 ::: figure fig:dcsn-shifts {fig=p7-dcsn-shifts width=0.8}
 Five values (points on the lower axis) and their likelihood $\theta \mapsto f(x - \theta \mathbf{1})$ for independent errors with the density $\frac12 e^{-\lvert t \rvert}$. The same five values after a shift by $4$, with their likelihood. The curve moves with the data, and so does its center of mass, the Pitman estimate (vertical lines).
@@ -40,7 +38,7 @@ Five values (points on the lower axis) and their likelihood $\theta \mapsto f(x 
 ::: example ex:dcsn-pitman-two (Normal and uniform errors)
 For independent errors with the law $N(0, 1)$, $f(x - \theta \mathbf{1})$ is a constant in $\theta$ times $e^{-n (\theta - \bar x)^2/2}$. So $\delta_P = \bar X$.
 
-For independent errors that are uniform on $(-\frac12, \frac12)$, $f(x - \theta \mathbf{1})$ is $1$ if $\max_i x_i - \frac12 < \theta < \min_i x_i + \frac12$, and $0$ otherwise. So $\delta_P$ is the *midrange* $\frac12 (\min_i X_i + \max_i X_i)$. Its risk is $\frac{1}{2(n + 1)(n + 2)}$, and the mean has the risk $\frac{1}{12 n}$. For $n = 5$ these are $\frac{1}{84} = 0.0119$ and $\frac{1}{60} = 0.0167$. For large $n$ the first one is of the order $n^{-2}$.
+For independent errors that are uniform on $(-\frac12, \frac12)$, $f(x - \theta \mathbf{1})$ is $1$ if $\max_i x_i - \frac12 < \theta < \min_i x_i + \frac12$, and $0$ otherwise. So $\delta_P$ is the *midrange* $\frac12 (\min_i X_i + \max_i X_i)$. Its risk is $\frac{1}{2(n + 1)(n + 2)}$, and the mean has the risk $\frac{1}{12 n}$. For $n = 5$ these are $\frac{1}{84} = 0.0119$ and $\frac{1}{60} = 0.0167$.
 :::
 
 ## The best equivariant rule is minimax
@@ -55,9 +53,9 @@ $$ R_0 \ge r(\pi_M) = \frac{1}{2M} \int_{-M}^{M} R(\theta, \delta_M) \, d\theta 
 So $r(\pi_M) \to R_0$ for $M \to \infty$, and @thm:dcsn-minimax-limit proves the claim.
 :::
 
-The same is true for every $f$ for which some equivariant estimator has a finite risk (stated, [@lehmann1998]). The mean of normal data is an example that we know. The reason behind such results is an invariant measure on the group of the shifts. For tests this idea gives the theorem of Hunt and Stein, which is stated in Section 4.7.
+The same is true for every $f$ for which some equivariant estimator has a finite risk (stated, [@lehmann1998]). For tests the theorem of Hunt and Stein has the same idea. It is stated in Section 4.7.
 
-The symmetry does not always lead to an admissible rule. The mean of normal data in $\mathbb{R}^3$ is the best rule that is equivariant under all shifts of $\mathbb{R}^3$, and @thm:dcsn-james-stein improves it. The James-Stein rule is not equivariant under shifts, since it knows the point $0$.
+The best equivariant rule need not be admissible. For normal data in $\mathbb{R}^3$ it is the mean, and @thm:dcsn-james-stein improves it with a rule that is not equivariant.
 
 ::: check chk:dcsn-equivariance
 1. Which of these rules are equivariant: the largest value, $\frac{1}{n + 1} \sum_i X_i$, the trimmed mean, the rule $\bar X + 1$?

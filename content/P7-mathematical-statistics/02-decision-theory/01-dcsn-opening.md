@@ -2,9 +2,7 @@
 title: Two estimates of a proportion
 ---
 
-Let $X$ be the number of heads in $n = 10$ tosses of a coin with the chance $p$ of heads. The mean of $X/10$ is $p$, and its mean squared error is its variance,
-$$ E_p \Big( \frac{X}{10} - p \Big)^2 = \frac{p(1 - p)}{10} . $$
-It is $0$ at $p = 0$ and $p = 1$, and $0.025$ at $p = \frac12$.
+Let $X$ be the number of heads in $n = 10$ tosses of a coin with the chance $p$ of heads. The mean of $X/10$ is $p$, and its mean squared error is its variance $\frac{p(1 - p)}{10}$. This is $0$ at $p = 0$ and $p = 1$, and $0.025$ at $p = \frac12$.
 
 For the second estimate add $\frac12 \sqrt{10} = 1.58$ heads and the same number of tails to the data, which gives $(X + \frac12 \sqrt{10})/(10 + \sqrt{10})$. After seven heads the first estimate is $0.7$ and the second is $0.652$. The second estimate has a bias. The square of the bias and the variance add up to
 $$ \frac{10 \, p(1 - p) + 10 \, (\frac12 - p)^2}{(10 + \sqrt{10})^2} = \frac{10 \cdot \frac14}{(10 + \sqrt{10})^2} = 0.01443 , $$ {#eq:dcsn-ten-tosses}
@@ -14,11 +12,9 @@ The first estimate has the smaller error for $p < 0.1749$ and for $p > 0.8251$, 
 
 ## Three ways to choose
 
-1. Throw away the estimates that lose against another one for every $p$. The estimate $\frac{X + 1}{10}$ is one of them: its error is that of $\frac{X}{10}$ plus $0.01$. This does not end with one estimate, but it makes the list shorter.
+1. Throw away the estimates that lose against another one for every $p$. The estimate $\frac{X + 1}{10}$ is one of them: its error is that of $\frac{X}{10}$ plus $0.01$.
 2. Average the error with weights. For equal weights on $[0, 1]$ the mean of $p(1 - p)/10$ is $\frac{1}{60} = 0.0167$, and the second estimate has the smaller mean.
 3. Look at the largest error. The largest errors are $0.025$ and $0.01443$. We prove in @sec:dcsn-minimax that no estimate has a largest error below $0.01443$, and that no other estimate reaches this value.
-
-The rest of the chapter studies these three ways for every kind of decision: for estimates, tests, and for losses other than the squared error.
 
 ## A surprise with ten means
 

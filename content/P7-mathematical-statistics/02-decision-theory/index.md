@@ -8,7 +8,7 @@ A coin with an unknown chance $p$ of heads shows $X$ heads in ten tosses. The us
 The mean squared errors of two estimates of the chance $p$ of heads after ten tosses. The curve belongs to $X/10$. Its largest value is $0.025$. The horizontal line at the height $0.01443$ belongs to $(X + \frac12 \sqrt{10})/(10 + \sqrt{10})$. The two are equal at $p = 0.1749$ and at $p = 0.8251$ (dots).
 :::
 
-A person who asks for the best estimate has to say what "best" means. This chapter gives the three usual answers. A rule can be admissible, which means that no rule beats it everywhere. A rule can have the smallest mean error for a given prior law of the parameter. Or its largest error can be as small as possible. The three answers belong together: rules that are best for a prior are often admissible, and one of them has the smallest largest error.
+This chapter gives three meanings to the word "best". No rule beats an admissible rule everywhere. A Bayes rule has the smallest mean error for a given prior law of the parameter. A minimax rule has the smallest largest error.
 
 The chapter also has a surprise. For the means of three or more normal variables, the observations themselves are not an admissible estimate, if the total squared error counts.
 
@@ -30,6 +30,6 @@ After this chapter you can:
 
 Chapter 1: @def:smod-sufficient, @prop:smod-simulate, @lem:smod-regular-vector. P2: @def:conj-bayes-estimator, @thm:conj-beta-binomial, @thm:conj-normal-normal, @prop:conj-posterior-median, @prop:nlm-noncentral-mean. P1: @lem:lln-hoeffding-lemma. P3: @thm:cexp-disintegration, @prop:cexp-best-predictor. N6: @thm:fub-tonelli, @thm:fub-fubini, @thm:mct-dominated, @thm:ldiff-ftc. N7: @thm:hahn-separation-open. N2: @thm:bolzano-weierstrass-rn.
 
-In this chapter $\pi$ is a prior law, and $\pi$ without an argument in a formula for a density is the number $3.14159\ldots$. The dimension of a normal mean is $d$. The matrix $\mathbf{1}_d$ is the identity matrix, and $\varphi_0$ is the density of $N(0, 1)$. The length of a vector is $\lvert x \rvert$. "Better" is a word with an exact meaning from @def:dcsn-admissible on.
+In this chapter $\pi$ is a prior law, and $\pi$ without an argument in a formula for a density is the number $3.14159\ldots$. The dimension of a normal mean is $d$. The matrix $\mathbf{1}_d$ is the identity matrix, and $\varphi_0$ is the density of $N(0, 1)$. The length of a vector is $\lvert x \rvert$.
 
 The programs are in `examples/P7/risk/`.

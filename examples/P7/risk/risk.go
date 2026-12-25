@@ -115,8 +115,6 @@ func FirstCoordinateRisk(d int, t float64) float64 {
 	return sum
 }
 
-// region shrink
-
 // ShrinkToMean moves each number of y to the mean of y by one common factor,
 // which it returns too. The numbers have normal errors with the variance v.
 func ShrinkToMean(y []float64, v float64) (z []float64, factor float64) {
@@ -134,8 +132,6 @@ func ShrinkToMean(y []float64, v float64) (z []float64, factor float64) {
 	return z, factor
 }
 
-// endregion
-
 // SquaredError returns the sum of the squares of the differences of a and b.
 func SquaredError(a, b []float64) float64 {
 	sum := 0.0
@@ -145,8 +141,6 @@ func SquaredError(a, b []float64) float64 {
 	return sum
 }
 
-// region play
-
 // Play repeats a finite decision problem. The entry risk[j][i] in [0, 1] is
 // the risk of rule j at parameter i. It returns the mean of the priors, the
 // share of each rule, and the lower and the upper bound for the minimax value.
@@ -155,6 +149,7 @@ func Play(risk [][]float64, rounds int) (prior, share []float64, low, high float
 	eta := math.Sqrt(8 * math.Log(float64(k)) / n)
 	prior, share = make([]float64, k), make([]float64, len(risk))
 	total := make([]float64, k) // the sum of the risks so far
+	// region play
 	for range rounds {
 		p := weights(total, eta)
 		j := best(risk, p)
@@ -164,13 +159,12 @@ func Play(risk [][]float64, rounds int) (prior, share []float64, low, high float
 			total[i] += risk[j][i]
 		}
 	}
+	// endregion
 	for i := range total {
 		high = max(high, total[i]/n)
 	}
 	return prior, share, bayes(risk[best(risk, prior)], prior), high
 }
-
-// endregion
 
 // weights returns the probabilities proportional to exp(eta total[i]).
 func weights(total []float64, eta float64) []float64 {
