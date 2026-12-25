@@ -15,7 +15,7 @@ Let $M$ be a transitive class in which the axioms of ZF without the power set ax
 :::
 
 ::: proof
-Let $T$ be the tree of $A$ (@lem:dsdt-tree-form). A program decides $T_x$ from $x$ and $a$, so $T_x \in M$, and $M$ computes the same tree. By @prop:absm-well-founded the statement "$T_x$ is well-founded" is true in $M$ exactly if it is true in $\mathbf{V}$. A tree on $\omega$ that is not well-founded has a branch: we always take the least possible next number. This is a proof in ZF without the power set axiom, so it holds also in $M$. So $T_x$ has a branch in $M$ exactly if it has one in $\mathbf{V}$.
+Let $T$ be the tree of $A$ (@lem:dsdt-tree-form). A program decides $T_x$ from $x$ and $a$, so $T_x \in M$, and $M$ computes the same tree. By @prop:absm-well-founded the statement "$T_x$ is well-founded" is true in $M$ exactly if it is true in $\mathbf{V}$. A tree on $\omega$ that is not well-founded has a branch: we always take the least next number that keeps the rest of the tree not well-founded. This is a proof in ZF without the power set axiom, so it holds also in $M$. So $T_x$ has a branch in $M$ exactly if it has one in $\mathbf{V}$.
 :::
 
 If there is a witness $y$ somewhere, then there is also one in $M$. It is perhaps another one. A *finite list* of the axioms is enough here, and also in the next theorem. For the list we need only the instances that the two proofs use (@rem:absm-finite-list).
@@ -28,7 +28,7 @@ $$ x \in A \iff \text{there is a } y \in \mathcal{N} \text{ such that } T_{x, y}
 
 where $T_{x, y}$ is the set of the $t$ with $(x \restriction \operatorname{len}(t), y \restriction \operatorname{len}(t), t) \in T$. The set $T_{x, y}$ is a tree on $\omega$. To say that it is well-founded we need all reals again. The trick is to use a witness for this too: a map from the tree into the ordinals that gives smaller values to longer nodes. Such a map is a sequence of ordinals. So we can search for $y$ and the map *together* in one tree (@fig:dsdt-shoenfield).
 
-Let $t_0, t_1, t_2, \dots$ be a computable list of $\omega^{<\omega}$ without repetition and with $\operatorname{len}(t_i) \le i$ for all $i$. Let $\delta$ be an ordinal. The tree $S^\delta_x$ on $\omega \times \delta$ contains a pair $(u, h)$ of sequences of the same length $n$ if
+Let $t_0, t_1, t_2, \dots$ be a computable list of $\omega^{<\omega}$ without repetition and with $\operatorname{len}(t_i) \le i$ for all $i$. Let $\delta \ge 1$ be an ordinal. The tree $S^\delta_x$ on $\omega \times \delta$ contains a pair $(u, h)$ of sequences of the same length $n$ if
 
 $$ h(i) < h(j) \quad \text{for all } i, j < n \text{ such that } t_i, t_j \in T_{x, u} \text{ and } t_i \text{ properly extends } t_j . $$ {#eq:dsdt-shoenfield-tree}
 
@@ -45,7 +45,7 @@ The tree on the ordinals. Left: a finite part of a well-founded tree $T_{x, y}$,
 
 ::: proof
 1. An infinite branch of $T_{x, y}$ would give an infinite decreasing sequence of ordinals $h(i)$.
-2. Let $h(i)$ be the rank of $t_i$ in $T_{x, y}$, the least ordinal that is greater than the ranks of all proper extensions of $t_i$ in $T_{x, y}$. If $t_i \notin T_{x, y}$, let $h(i) = 0$. If $\delta = 0$, then $T_{x, y} = \emptyset$, and we can replace $\delta$ by $1$.
+2. Let $h(i)$ be the rank of $t_i$ in $T_{x, y}$, the least ordinal that is greater than the ranks of all proper extensions of $t_i$ in $T_{x, y}$. If $t_i \notin T_{x, y}$, let $h(i) = 0$.
 :::
 
 ::: theorem thm:dsdt-shoenfield (Shoenfield)
@@ -57,7 +57,7 @@ It is enough to treat a $\Sigma^1_2(a)$ set $A$. Let $T$ be its tree in @eq:dsdt
 
 *From $M$ to $N$.* Let $y \in M$ be a witness in $M$. So "$T_{x, y}$ is well-founded" is true in $M$. By @prop:absm-well-founded it is true in $\mathbf{V}$, and so also in $N$. So $y$ is a witness in $N$.
 
-*From $N$ to $M$.* Let $y \in N$ be such that $T_{x, y}$ is well-founded. We work in $N$. The ranks of the nodes of $T_{x, y}$ form an ordinal $\delta$: with each rank all smaller ordinals occur as ranks. (Again we take $\delta = 1$ if the tree is empty.) The tree is countable, so $\delta$ is countable in $N$. By @lem:dsdt-shoenfield-tree the tree $S^\delta_x$ has a branch.
+*From $N$ to $M$.* Let $y \in N$ be such that $T_{x, y}$ is well-founded. We work in $N$. The ranks of the nodes of $T_{x, y}$ form an ordinal $\delta$: with each rank all smaller ordinals occur as ranks. (We take $\delta = 1$ if the tree is empty.) The tree is countable, so $\delta$ is countable in $N$. By @lem:dsdt-shoenfield-tree the tree $S^\delta_x$ has a branch.
 
 By hypothesis $\delta \in M$. So $S^\delta_x \in M$, because $M$ can form this set of finite sequences from $x$, $a$ and $\delta$ with the same result. This tree has a branch in $N$, so it is not well-founded. By @prop:absm-well-founded this is also true in $M$. The nodes are finite sequences of elements of a well-ordered set. So in $M$ we find a branch if we always take the least possible next step that keeps the rest of the tree not well-founded. Let $(y', h')$ be this branch. Then $y' \in M$, and by @lem:dsdt-shoenfield-tree in $M$, the tree $T_{x, y'}$ is well-founded in $M$. So $y'$ is a witness in $M$.
 :::

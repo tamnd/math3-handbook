@@ -12,7 +12,7 @@ Let $X$ be a nonempty set and $A \subseteq X^\omega$. In the **infinite game** $
 A *strategy* of I is a function $\tau$ from the finite sequences of even length to $X$. A play *follows* $\tau$ if $x_{2k} = \tau(x \restriction 2k)$ for all $k$. A strategy of II is a function $\rho$ from the finite sequences of odd length to $X$, and a play follows $\rho$ if $x_{2k + 1} = \rho(x \restriction (2k + 1))$ for all $k$. A **winning strategy** is a strategy such that its player wins each play that follows it. The game is a **determined game** if one of the players has a winning strategy.
 :::
 
-In Chapters 4 to 9 the letter $G$ was a generic filter. From here on $G(A)$ is a game. Finite sequences are also called *positions*.
+Until now the letter $G$ was a generic filter, and in $M[G]$ it still is. From here on $G(A)$ is a game. Finite sequences are also called *positions*.
 
 It is impossible that both players have a winning strategy: there is a play that follows both, and only one player wins it. So "I has no winning strategy" follows from "II has one". The converse is the question of determinacy.
 

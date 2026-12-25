@@ -64,7 +64,7 @@ Lebesgue wrote in 1905 that the projection of a Borel set in the plane to a line
 ::: definition def:dsdt-projective (Analytic and projective sets)
 A set $A \subseteq X$ is an **analytic set**, or $\boldsymbol{\Sigma}^1_1$, if there is a closed set $F \subseteq X \times \mathcal{N}$ with
 $$ x \in A \quad \Longleftrightarrow \quad \text{there is a } y \in \mathcal{N} \text{ with } (x, y) \in F . $$ {#eq:dsdt-projection}
-For $n \ge 1$ a set is $\boldsymbol{\Pi}^1_n$ if its complement is $\boldsymbol{\Sigma}^1_n$. A set $A \subseteq X$ is $\boldsymbol{\Sigma}^1_{n + 1}$ if it is the projection of a $\boldsymbol{\Pi}^1_n$ set $B \subseteq X \times \mathcal{N}$, so $x \in A$ exactly if $(x, y) \in B$ for some $y$. A set is $\boldsymbol{\Delta}^1_n$ if it is both $\boldsymbol{\Sigma}^1_n$ and $\boldsymbol{\Pi}^1_n$. A set that is $\boldsymbol{\Sigma}^1_n$ for some $n$ is a **projective set**. The $\boldsymbol{\Pi}^1_1$ sets are called *coanalytic*.
+For $n \ge 1$ a set is $\boldsymbol{\Pi}^1_n$ if its complement is $\boldsymbol{\Sigma}^1_n$. A set $A \subseteq X$ is $\boldsymbol{\Sigma}^1_{n + 1}$ if it is the projection of a $\boldsymbol{\Pi}^1_n$ set $B \subseteq X \times \mathcal{N}$, so $x \in A$ exactly if $(x, y) \in B$ for some $y$. A set is $\boldsymbol{\Delta}^1_n$ if it is both $\boldsymbol{\Sigma}^1_n$ and $\boldsymbol{\Pi}^1_n$. A set that is $\boldsymbol{\Sigma}^1_n$ for some $n$ is a **projective set**. The $\boldsymbol{\Pi}^1_1$ sets are called *coanalytic*. (These words have no link with the analytic functions.)
 :::
 
 ::: figure fig:dsdt-analytic {fig=f9-dsdt-analytic width=0.8}
@@ -112,7 +112,7 @@ where a program decides $R(x, y, k)$ from $k$ and the values of $x$, $y$ and $a$
 
 *The case $n = 1$.* We put quantifiers together. For "there is an $m$" we write $m$ in front of $y$. For "there is a $z$" we code $y$ and $z$ in one real. For "for all $m$" we use
 $$ \forall m \, \exists y \, \forall k \ R(x, m, y, k) \iff \exists z \, \forall m \, \forall k \ R(x, m, (z)_m, k) , $$ {#eq:dsdt-skolem}
-where countable choice picks the $y$ for each $m$, and the code of a pair $(m, k)$ makes one quantifier of two. "Or" and "and" are quantifiers over $m \in \{0, 1\}$. If we put a computable $f(x)$ into $R$, a program still decides it. So the rules 2 to 4 hold for $\Sigma^1_1(a)$, and by complements for $\Pi^1_1(a)$. Relations that a program decides are in both classes, so with rule 2 each arithmetical set is.
+where countable choice picks the $y$ for each $m$ (if $y$ is a natural number, we take the least one, so rule 1 needs no choice), and the code of a pair $(m, k)$ makes one quantifier of two. "Or" and "and" are quantifiers over $m \in \{0, 1\}$. If we put a computable $f(x)$ into $R$, a program still decides it. So the rules 2 to 4 hold for $\Sigma^1_1(a)$, and by complements for $\Pi^1_1(a)$. Relations that a program decides are in both classes, so with rule 2 each arithmetical set is.
 
 *The step from $n$ to $n + 1$.* A $\Sigma^1_{n + 1}(a)$ set has the form $\exists y \, B(x, y)$ with $B$ in $\Pi^1_n(a)$, and $\Pi^1_n(a)$ satisfies the rules. The same formulas prove them for $\Sigma^1_{n + 1}(a)$.
 

@@ -36,7 +36,7 @@ title: Solutions
 1. Yes. It says: there is a program that stops for each input $n$ after finitely many steps with the output $x(n)$. This is arithmetical.
 2. @thm:dsdt-mostowski, once for $M$ and once for $M[G]$. "The set $B$ is empty" means that each real $x$ is outside of $B$. Since $B$ is $\Delta^1_1(a)$ for a code $a$, this is $\Pi^1_1(a)$.
 3. The least uncountable ordinal of $N$ can be greater than the one of $M$, and it need not even be an element of $M$. So "$\omega_1$" would mean different trees. The proof uses a fixed ordinal $\delta \in M$.
-4. No. Suppose that ZFC proves that CH is equivalent to a $\Pi^1_2$ sentence $\psi$. ZFC with $\mathbf{V} = \mathbf{L}$ proves CH, so it proves $\psi$. By @cor:dsdt-arithmetic ZF proves $\psi$, and so ZFC proves CH. This is false if ZFC is consistent. By complements the same is true for $\Sigma^1_2$ sentences: apply part 2 of the corollary to $\neg \psi$.
+4. No. Suppose that ZFC proves that CH is equivalent to a $\Pi^1_2$ sentence $\psi$. ZFC with $\mathbf{V} = \mathbf{L}$ proves CH, so it proves $\psi$. By @cor:dsdt-arithmetic ZF proves $\psi$, and so ZFC proves CH. This is false if ZFC is consistent. The same proof works for a $\Sigma^1_2$ sentence $\psi$.
 :::
 
 ::: answer chk:dsdt-reals-of-l
@@ -106,7 +106,7 @@ $$ F = \{(x, y) : (x, y') \in F_{y_0}\} , \qquad K = \{(x, y) : (x, (y)_i) \in F
 ::: solution exr:dsdt-no-universal-borel
 Suppose that $U$ is such a set. The map $x \mapsto (x, x)$ is continuous, so $\{x : (x, x) \in U\}$ is a Borel set. Its complement $E$ is Borel too, so $E = U_a$ for some $a$. Then $a \in E \iff (a, a) \in U \iff a \notin E$, a contradiction.
 
-@prop:dsdt-borel-strict gives a universal set $U^\alpha$ for each single level. No countable level contains all Borel sets. The union of all $U^\alpha$ or a similar combination needs $\omega_1$ steps, and it is not a Borel set.
+@prop:dsdt-borel-strict gives a universal set $U^\alpha$ for each single level. No countable level contains all Borel sets. To put all the $U^\alpha$ together we would need $\omega_1$ steps, and the exercise shows that no Borel set does this.
 :::
 
 ::: solution exr:dsdt-borel-continuum
@@ -183,7 +183,7 @@ Suppose that ZFC proves that this sentence $\varphi$ is equivalent to a sentence
 
 3. Let $t \in \mathcal{C}$. We call a sentence *$t$-true* if $t$ has the value $1$ at its number. Consider these conditions:
 
-   - (a) the set of the $t$-true sentences is closed under proofs, contains exactly one of $\varphi$ and $\neg \varphi$ for each sentence $\varphi$, and contains $\sigma^+$ and the axiom of extensionality;
+   - (a) $t$ has the value $0$ at each number that is not the number of a sentence, and the set of the $t$-true sentences is closed under proofs, contains exactly one of $\varphi$ and $\neg \varphi$ for each sentence $\varphi$, and contains $\sigma^+$ and the axiom of extensionality;
    - (b) for each formula $\varphi(v)$ the sentence "if there is a $v$ with $\varphi(v)$, then there is exactly one $\vartheta$-least $v$ with $\varphi(v)$" is $t$-true.
 
    Let $t$ satisfy them. Take the formulas $\varphi(v)$ for which "there is exactly one $v$ with $\varphi(v)$" is $t$-true. Call two of them equal if the sentence "they define the same element" is $t$-true, and take from each class the formula with the least number. Let $\varphi \mathrel{E} \psi$ if "the element of $\varphi$ is a member of the element of $\psi$" is $t$-true. This gives a structure $H_t$. Its domain is infinite, since each natural number is definable. We number the domain and get a structure on $\omega$ that is arithmetical in $t$. By induction on formulas a statement is true in $H_t$ about some elements exactly if the sentence that speaks about their definitions is $t$-true. In the step for "there is" condition (b) gives a definable example. So the sentences that are true in $H_t$ are the $t$-true ones, and each element of $H_t$ is definable in $H_t$.

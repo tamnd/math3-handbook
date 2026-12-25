@@ -9,7 +9,7 @@ Two players write six bits in turn, and I begins. Player I wins if the number of
 :::
 
 ::: exercise exr:dsdt-rationals {level=1}
-Show that the set $\mathbb{Q}$ of the rational numbers is a $\boldsymbol{\Sigma}^0_2$ subset of $\mathbb{R}$, and that it is not $\boldsymbol{\Pi}^0_2$.
+Show that the set $\mathbb{Q}$ of the rational numbers is a $\boldsymbol{\Sigma}^0_2$ subset of $\mathbb{R}$, and that it is not $\boldsymbol{\Pi}^0_2$. (The definition of the classes for $\mathbb{R}$ is the same.)
 :::
 
 ::: exercise exr:dsdt-finite-win {level=1}

@@ -8,10 +8,10 @@ DOTS, ALPHA, LIMIT = 5.2, 6.6, 8.2
 PROJ = {1: 10.0, 2: 12.2}
 assert LIMIT < PROJ[1] < PROJ[2]
 
-ALT = ("Two rows of classes from left to right. The upper row has Sigma zero 1, 2, 3, dots, Sigma zero alpha, and the "
-       "lower row has the Pi classes. Lines go from each class to both classes in the next column. A shaded box with "
-       "the name \"Borel sets\" contains these columns. To the right are Sigma one 1 above and Pi one 1 below, then "
-       "Sigma one 2 and Pi one 2, then dots.")
+ALT = ("Two rows of classes from left to right. The upper row has Sigma zero 1, 2, 3, dots, Sigma zero alpha, and "
+       "the lower row has the Pi classes. Lines go from the classes of the levels 1 and 2 to both classes in the "
+       "next column. A shaded box with the name \"Borel sets\" contains these columns. Two lines go from the box to "
+       "Sigma one 1 above and Pi one 1 below. Lines go from these to Sigma one 2 and Pi one 2, then come dots.")
 
 
 @figure("f9-dsdt-hierarchy", size=(FULL * 0.98, 2.1), alt=ALT)

@@ -18,7 +18,7 @@ For the measure we need one fact that belongs to measure theory. The volume N6 c
 
 So $\mu([s])$ is the probability that a fair coin gives the bits of $s$. A set $A \subseteq \mathcal{C}$ is a *null set* if it is contained in Borel sets of arbitrarily small measure. Then it is contained in a Borel set of measure $0$. A set $A \subseteq \mathcal{C}$ is *measurable* if $A \mathbin{\triangle} B$ is a null set for some Borel set $B$, and then $\mu(A) = \mu(B)$.
 
-This is the same as Lebesgue measurability on $[0, 1]$. The binary digits map $\mathcal{C}$ onto $[0, 1]$, and $[s]$ goes to an interval of the length $2^{-\operatorname{len}(s)}$. Only countably many points have two preimages.
+This is the same as Lebesgue measurability on $[0, 1]$. The binary digits map $\mathcal{C}$ onto $[0, 1]$, and $[s]$ goes to an interval of the length $2^{-\operatorname{len}(s)}$. Only countably many points have two preimages. And a set is Lebesgue measurable exactly if it is a Borel set up to a null set [@oxtoby1980].
 
 ## One proof for both
 

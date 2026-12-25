@@ -92,7 +92,7 @@ This is **Suslin's theorem**. A description of a set by countably many steps fro
 
 A set $P \subseteq \mathcal{N}$ is *perfect* if it is closed and not empty and has no isolated points. A set of reals has the **perfect set property** if it is countable or has a perfect subset.
 
-Let $f : \mathcal{C} \to \mathcal{N}$ be continuous and injective. The space $\mathcal{C}$ is compact (@def:tych-cantor-cube). So $f$ is a homeomorphism from $\mathcal{C}$ to a closed set, and this set is perfect. Conversely, each perfect set contains such an image, since we can split each piece $P \cap [s]$ into two smaller ones again and again. So a set with a perfect subset has $2^{\aleph_0}$ elements.
+Let $f : \mathcal{C} \to \mathcal{N}$ be continuous and injective. The space $\mathcal{C}$ is compact (@thm:tych-cantor-cube). So $f$ is a homeomorphism from $\mathcal{C}$ to a closed set, and this set is perfect. Conversely, each perfect set contains such an image, since we can split each piece $P \cap [s]$ into two smaller ones again and again. So a set with a perfect subset has $2^{\aleph_0}$ elements.
 
 ::: theorem thm:dsdt-perfect-set (Perfect set theorem)
 Each uncountable analytic set of reals has a perfect subset.

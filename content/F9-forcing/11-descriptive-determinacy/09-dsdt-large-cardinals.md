@@ -74,7 +74,7 @@ We state the further results without proof. @fig:dsdt-map collects them.
 Where the regularity of definable sets is proved and refuted. A row is a class of sets of reals, and a column is a property. "ZFC" means that ZFC proves it for the whole class. "MC" means that $\mathbf{V} = \mathbf{L}$ refutes it and a measurable cardinal proves it. "WC" means that $\mathbf{V} = \mathbf{L}$ refutes it and Woodin cardinals prove it.
 :::
 
-Coanalytic sets are measurable in ZFC. But that each uncountable one has a perfect subset is not a theorem of ZFC, if ZFC is consistent. For $\boldsymbol{\Sigma}^1_2$ sets a measurable cardinal gives all three regularity properties, by a theorem of Solovay [@moschovakis2009, Section 6G]. It does not give the determinacy of all $\boldsymbol{\Sigma}^1_2$ games.
+Coanalytic sets are measurable in ZFC. But that each uncountable one has a perfect subset is not a theorem of ZFC, if ZFC is consistent. For $\boldsymbol{\Sigma}^1_2$ sets a measurable cardinal gives all three regularity properties, by a theorem of Solovay [@moschovakis2009, Section 6G]. But if ZFC with a measurable cardinal is consistent, it does not prove that all $\boldsymbol{\Sigma}^1_2$ games are determined.
 
 Under $\mathbf{V} = \mathbf{L}$ the good behavior stops as early as ZFC permits, and large cardinals move the border upwards. In Section 10.8 we saw that these cardinals do not decide CH. CH speaks about *all* sets of reals, and there the axiom of choice makes sets without any regularity.
 
