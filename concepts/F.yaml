@@ -6619,3 +6619,39 @@
     vi: [các đa diện kết hợp]
   home: F14/02-coherence/08-mlch-rewriting
   prerequisites: [monoidal-category]
+- id: monoidal-signature
+  term:
+    en: monoidal signature
+    vi: bộ ký hiệu monoidal
+  forms:
+    en: [monoidal signatures]
+    vi: [các bộ ký hiệu monoidal]
+  home: F14/03-string-diagrams/02-strd-diagrams
+  prerequisites: [monoidal-category]
+- id: string-diagram
+  term:
+    en: string diagram
+    vi: biểu đồ dây
+  forms:
+    en: [string diagrams]
+    vi: [các biểu đồ dây]
+  home: F14/03-string-diagrams/02-strd-diagrams
+  prerequisites: [monoidal-signature]
+- id: interchange-move
+  term:
+    en: interchange move
+    vi: bước hoán đổi
+  forms:
+    en: [interchange moves]
+    vi: [các bước hoán đổi]
+  home: F14/03-string-diagrams/03-strd-interchange
+  prerequisites: [string-diagram]
+- id: progressive-plane-graph
+  term:
+    en: progressive plane graph
+    vi: đồ thị phẳng tiến
+  forms:
+    en: [progressive plane graphs]
+    vi: [các đồ thị phẳng tiến]
+  home: F14/03-string-diagrams/05-strd-isotopy
+  prerequisites: [string-diagram]

@@ -1095,6 +1095,8 @@ symbols:
         meaning: the bottom of the essential spectrum of A
       - scope: P8/11-applications
         meaning: 'the matrix of the second moments of a random vector X, the mean of X X^T'
+      - scope: F14/03-string-diagrams
+        meaning: 'a monoidal signature with the letters S and the boxes B'
   - latex: '\lVert . \rVert_F'
     meaning: the Frobenius norm of a matrix, the square root of the sum of the squares of its entries
     concept: frobenius-norm
@@ -3763,6 +3765,8 @@ symbols:
         meaning: 'the edge density of two sets A and B of vertices, the number of pairs (a, b) that are edges divided by |A| |B|, as d(A, B)'
       - scope: G17/06-bass-serre-theory
         meaning: 'the number of edges of the reduced path between two vertices v and w of a tree, as d(v, w)'
+      - scope: F14/03-string-diagrams
+        meaning: 'the value d(X) of a string diagram d for an assignment X'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -4777,6 +4781,8 @@ symbols:
         scope: D5/02-linear-codes
       - scope: G7/08-divisors-riemann-roch
         meaning: the defect s(D) = deg D + 1 - l(D) of a divisor D on a curve
+      - scope: F14/03-string-diagrams
+        meaning: 'the source of a box f of a monoidal signature, a word, as s(f)'
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -5532,6 +5538,8 @@ symbols:
         meaning: 'the tower function, t(0) = 1 and t(j + 1) = 2^{t(j)}'
       - scope: D7/11-graph-limits
         meaning: 'the density of a graph H in a graphon W or a graph G, the share of the maps that are homomorphisms, as t(H, W)'
+      - scope: F14/03-string-diagrams
+        meaning: 'the target of a box f of a monoidal signature, a word, as t(f)'
   # D3 Graph Theory, Chapter 5
   - latex: '\operatorname{col}(.)'
     meaning: the coloring number of the graph G, one more than the largest least degree of a subgraph
@@ -10410,6 +10418,8 @@ symbols:
     local:
       - scope: N13/07-bmo
         meaning: the family of the dyadic cubes of a cube Q, as D(Q), with Q, its children, their children and so on
+      - scope: F14
+        meaning: 'the category of the string diagrams over a monoidal signature \Sigma, modulo the interchange move, as \mathcal{D}(\Sigma); with a set R of equations, \mathcal{D}(\Sigma \mid R)'
   - latex: "\\mathcal{D}'(\\Omega)"
     meaning: the space of the distributions on an open set Omega
     concept: schwartz-distribution
@@ -13057,6 +13067,8 @@ symbols:
     local:
       - scope: G13
         meaning: the open set of the points x of a locally ringed space at which a function f has a value that is not 0
+      - scope: F14/03-string-diagrams
+        meaning: 'the morphism of the box f in an assignment X of a monoidal signature'
   - latex: 'X(\mathbb{F}_q)'
     meaning: the set of the points of a variety X with coordinates in the finite field F_q
     volume: G7
@@ -15405,6 +15417,9 @@ symbols:
     meaning: the set of the points of a manifold X where a function f is at most a
     concept: sublevel-set-of-morse-function
     volume: G9
+    local:
+      - scope: F14/03-string-diagrams
+        meaning: 'the object of the letter a in an assignment X of a monoidal signature'
   - latex: 'D_-(p)'
     meaning: the descending disc of a critical point p of a Morse function
     concept: descending-disc
@@ -16129,6 +16144,15 @@ symbols:
     meaning: "the search problems that reduce to this one: given a start of a path in a directed graph with at most one edge in and one edge out at each vertex, find another end"
     concept: tfnp-class
     volume: D14
+  # F14 Monoidal Categories, Chapter 3
+  - latex: 'd_{.}(.)'
+    meaning: 'the value d_{v, w}(X) of a string diagram d from the bracketed word v to the bracketed word w, for an assignment X'
+    concept: string-diagram
+    volume: F14
+  - latex: '\sim_R'
+    meaning: 'the relation between two string diagrams that differ by interchange moves and by the equations in a set R'
+    concept: interchange-move
+    volume: F14
   # F14 Monoidal Categories, Chapter 2
   - latex: '\bar v'
     meaning: 'the plain word of a word v: the sequence of its letters, without brackets and units'
