@@ -2,7 +2,7 @@
 title: Lebesgue spectrum
 ---
 
-At the other end are systems whose operator moves functions to orthogonal functions. Let $L^2_0(\mu) = \{ f \in L^2(\mu) : \int f \, d\mu = 0 \}$.
+At the other end are systems whose operator moves each function of a suitable basis to a function that is orthogonal to it. Let $L^2_0(\mu) = \{ f \in L^2(\mu) : \int f \, d\mu = 0 \}$.
 
 ::: definition def:kpm-lebesgue (Countable Lebesgue spectrum)
 An invertible system has **countable Lebesgue spectrum** if there are functions $f_1, f_2, \dots$ in $L^2_0(\mu)$, infinitely many, such that the functions $U^n f_j$ with $n \in \mathbb{Z}$ and $j \ge 1$ form an orthonormal basis of $L^2_0(\mu)$.

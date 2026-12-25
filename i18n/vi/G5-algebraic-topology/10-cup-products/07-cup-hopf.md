@@ -1,7 +1,7 @@
 ---
 title: "Bất biến Hopf"
 source: content/G5-algebraic-topology/10-cup-products/07-cup-hopf.md
-source_hash: "def93248"
+source_hash: "9f4d3471"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,14 +12,14 @@ reviewed_by: ""
 
 Cho $n \ge 2$ và cho $f \colon S^{2n-1} \to S^n$ là một ánh xạ. Hãy dán một ô $2n$ chiều vào $S^n$ bằng $f$, và đặt $C_f = S^n \cup_f e^{2n}$. Đây là một phức CW với một ô ở mỗi số chiều $0$, $n$ và $2n$. Các ánh xạ biên tế bào của nó bằng $0$, vì $n \ge 2$, nên $H^k(C_f) \cong \mathbb{Z}$ với $k = 0, n, 2n$ và $H^k(C_f) = 0$ trong các trường hợp khác. Cho $a$ sinh ra $H^n(C_f)$ và $b$ sinh ra $H^{2n}(C_f)$.
 
-::: definition def:cup-hopf-invariant (Bất biến Hopf)
+::: definition def:cup-hopf-invariant (Bất biến Hopf) {lean="none: định nghĩa dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Ta gọi **bất biến Hopf** của $f$ là số nguyên $H(f)$ với
 $$ a \smile a = H(f) \, b . $$ {#eq:cup-hopf}
 :::
 
 Đổi dấu của $b$ biến $H(f)$ thành $- H(f)$, nên $H(f)$ được xác định sai khác một dấu. Nếu $f$ và $f'$ đồng luân, thì $C_f$ và $C_{f'}$ tương đương đồng luân qua một ánh xạ là ánh xạ đồng nhất trên $S^n$ [@hatcher2002, Proposition 0.18], nên $| H(f) | = | H(f') |$.
 
-::: proposition prop:cup-hopf-basic (Các tính chất đầu tiên)
+::: proposition prop:cup-hopf-basic (Các tính chất đầu tiên) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Cho $n \ge 2$ và $f \colon S^{2n-1} \to S^n$.
 
 1. Nếu $n$ lẻ, thì $H(f) = 0$.
@@ -43,7 +43,7 @@ Thớ của $h$ trên một điểm là đường tròn $\{ (\lambda z_1, \lambd
 Các thớ của $h \colon S^3 \to S^2$, vẽ trong $\mathbb{R}^3$ bằng phép chiếu nổi từ một điểm của $S^3$. Mỗi thớ là một đường tròn, thớ đi qua điểm ở vô cực là trục thẳng đứng, và hai thớ bất kỳ móc vào nhau một lần.
 :::
 
-::: theorem thm:cup-hopf-map (Ánh xạ Hopf)
+::: theorem thm:cup-hopf-map (Ánh xạ Hopf) {lean="none: phát biểu dùng đối đồng điều kỳ dị, mà Mathlib không có"}
 Không gian $C_h$ là $\mathbb{C}P^2$, và $H(h) = \pm 1$. Vậy $h$ không đồng luân không.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="142.53pt" height="222.5pt" viewBox="0 0 142.53 222.5">
 <!-- figure g2-isp-screw from figs/G2/g2-isp-screw.py, function screw; fig:isp-screw -->
-<metadata id="m3-figure">{"name": "g2-isp-screw", "source": "figs/G2/g2-isp-screw.py", "function": "screw", "labels": ["fig:isp-screw"], "sha256": "f9701e9a3ba3960405cbca22a834561d3ef433e576a56e3fd30a83dba2cd2e91", "alt": "A vertical axis labelled l with seven triangles stacked around it. Each triangle is the one below it turned by a sixth of a full turn about the axis and lifted by the same step, so the seventh lies straight above the first, which is shaded darker. A grey helix passes through one vertex of each triangle."}</metadata>
+<metadata id="m3-figure">{"name": "g2-isp-screw", "source": "figs/G2/g2-isp-screw.py", "function": "screw", "labels": ["fig:isp-screw"], "sha256": "8e1b6b5e0a21524c42f8d0738bd4ba1fa7c58177b6058ecd71f9fc6117c96fc4", "alt": "A vertical axis labelled l with seven triangles stacked around it. Each triangle is the one below it turned by a sixth of a full turn about the axis and lifted by the same step, so the seventh lies straight above the first, which is orange; the other six are blue. A grey helix passes through one vertex of each triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

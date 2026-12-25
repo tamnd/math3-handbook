@@ -47,8 +47,10 @@ ALT = ("Two panels drawn at the same scale. Left: the Gaussian bump u, of height
 
 @figure("n12-spub-multiplication", size=(FULL, 1.9), panels=2, aspect="auto", alt=ALT)
 def multiplication(a, b):
-    a.axes(-2, 2, YLO, YHI, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[-2, 2, 4, 6])
-    b.axes(-2, 2, YLO, YHI, xlabel=r"\xi", ylabel="", xticks=[-1, 1], yticks=[-2, 2, 4, 6])
+    a.axes(-2, 2, YLO, YHI, xlabel="x", ylabel="", xticks=[-1, 0, 1], yticks=[-2, 0, 2, 4, 6],
+           origin=(-2, 0))
+    b.axes(-2, 2, YLO, YHI, xlabel=r"\xi", ylabel="", xticks=[-1, 0, 1], yticks=[-2, 0, 2, 4, 6],
+           origin=(-2, 0))
     a.function(u, -2, 2, n=200, color="ink", width=0.8)
     a.function(minus_u2, -2, 2, n=300, color="accent")
     b.function(u, -2, 2, n=200, color="ink", width=0.8)

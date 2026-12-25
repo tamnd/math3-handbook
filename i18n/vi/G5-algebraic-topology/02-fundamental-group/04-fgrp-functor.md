@@ -1,7 +1,7 @@
 ---
 title: "Đồng cấu cảm sinh"
 source: content/G5-algebraic-topology/02-fundamental-group/04-fgrp-functor.md
-source_hash: "0d554734"
+source_hash: "3f747fcc"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Các quy tắc này đã cho thấy một số ánh xạ không tồn tại. Cho
 
 Cho $F$ là một đồng luân từ $f$ tới $g \colon X \to Y$, và cho $x_0 \in X$. Đường đi $h(t) = F(x_0, t)$ là vết của điểm gốc, từ $f(x_0)$ tới $g(x_0)$. Hai đồng cấu $f_*$ và $g_*$ đi tới các nhóm tại hai điểm khác nhau, và vết này so sánh chúng.
 
-::: theorem thm:fgrp-homotopy-invariance (Tính bất biến đồng luân)
+::: theorem thm:fgrp-homotopy-invariance (Tính bất biến đồng luân) {lean="none: Mathlib có tương đương của các grupoit cơ bản của một tương đương đồng luân, nhưng không có đẳng cấu của các nhóm cơ bản"}
 1. Cho $F$ là một đồng luân từ $f$ tới $g \colon X \to Y$ và $h(t) = F(x_0, t)$. Khi đó $g_* = \beta_h \circ f_*$ như các đồng cấu từ $\pi_1(X, x_0)$ tới $\pi_1(Y, g(x_0))$.
 2. Nếu $f \colon X \to Y$ là một tương đương đồng luân, thì $f_* \colon \pi_1(X, x_0) \to \pi_1(Y, f(x_0))$ là một đẳng cấu với mỗi $x_0 \in X$.
 :::
@@ -50,7 +50,7 @@ Vậy giờ mỗi bất biến của Chương 1 đều có một nhóm. Theo @pr
 
 Cho $\mathrm{pr}_X \colon X \times Y \to X$ và $\mathrm{pr}_Y \colon X \times Y \to Y$ là hai phép chiếu.
 
-::: proposition prop:fgrp-product (Nhóm cơ bản của một tích)
+::: proposition prop:fgrp-product (Nhóm cơ bản của một tích) {lean="none: Mathlib có tích của các grupoit cơ bản, nhưng không có đẳng cấu của các nhóm cơ bản"}
 Cho $x_0 \in X$ và $y_0 \in Y$. Ánh xạ
 $$ \pi_1(X \times Y, (x_0, y_0)) \to \pi_1(X, x_0) \times \pi_1(Y, y_0) , \qquad [\gamma] \mapsto ((\mathrm{pr}_X)_* [\gamma], (\mathrm{pr}_Y)_* [\gamma]) $$
 là một đẳng cấu.

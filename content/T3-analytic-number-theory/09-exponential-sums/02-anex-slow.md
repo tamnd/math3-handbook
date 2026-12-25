@@ -13,7 +13,7 @@ If $\alpha$ is an integer, the minimum is $N$.
 :::
 
 ::: proof
-The bound $N$ is the trivial bound. Let $\alpha$ be no integer, and let $a, a + 1, \dots, a + M - 1$ be the integers of $I$. The sum is $e(a\alpha) \frac{e(M\alpha) - 1}{e(\alpha) - 1}$. We have $|e(\alpha) - 1| = 2 |\sin \pi\alpha| = 2 \sin(\pi \lVert \alpha \rVert)$ and $|e(M\alpha) - 1| \le 2$. So the sum is at most $\frac{1}{\sin \pi \lVert \alpha \rVert}$. For $0 \le y \le \frac12$ the sine is concave, so $\sin \pi y \ge 2y$.
+The bound $N$ is the trivial bound. Let $\alpha$ be no integer, and let $a, a + 1, \dots, a + M - 1$ be the integers of $I$. The sum is $e(a\alpha) \frac{e(M\alpha) - 1}{e(\alpha) - 1}$. We have $|e(\alpha) - 1| = 2 |\sin \pi\alpha| = 2 \sin(\pi \lVert \alpha \rVert)$ and $|e(M\alpha) - 1| \le 2$. So the sum is at most $\frac{1}{\sin \pi \lVert \alpha \rVert}$ in absolute value. For $0 \le y \le \frac12$ the sine is concave, so $\sin \pi y \ge 2y$.
 :::
 
 Most proofs of this chapter lead to many linear sums with the phases $m\alpha$. How often is $m\alpha$ close to an integer? If $\alpha$ is near a fraction $\frac aq$, then $q$ consecutive points are near the $q$ different fractions with denominator $q$. @fig:anex-minima shows this.
@@ -61,7 +61,7 @@ If $a = b$, the sum has size 1, and $\cot \frac{\pi\lambda}{2} \ge \cot \frac\pi
 *Step 2: a telescoping sum.* Write $e_n = e(f(n))$ and $g_n = f(n + 1) - f(n)$ for $a \le n < b$. By the mean value theorem $g_n$ is a value of $f'$ in $(n, n + 1)$. So $\lambda \le g_a \le g_{a + 1} \le \dots \le g_{b - 1} \le 1 - \lambda$. Since $e_n - e_{n + 1} = e_n (1 - e(g_n))$, we have $e_n = (e_n - e_{n + 1}) \, C_n$ with $C_n = \frac{1}{1 - e(g_n)} = \frac12 (1 + i \cot \pi g_n)$. Add these for $a \le n < b$, add $e_b$, and collect the factors of each $e_n$:
 $$ \sum_{n = a}^b e_n = e_a C_a + \sum_{n = a + 1}^{b - 1} e_n (C_n - C_{n - 1}) + e_b (1 - C_{b - 1}) . $$ {#eq:anex-telescoping}
 
-*Step 3: the sizes.* The cotangent falls on $(0, \pi)$, so the numbers $\cot \pi g_n$ fall. The middle sum is at most $\frac12 (\cot \pi g_a - \cot \pi g_{b - 1})$. Moreover $|C_a| = \frac{1}{2 \sin \pi g_a}$ and $|1 - C_{b - 1}| = \frac{1}{2 \sin \pi g_{b - 1}}$. The formulas $\frac{1 + \cos y}{\sin y} = \cot \frac y2$ and $\frac{1 - \cos y}{\sin y} = \tan \frac y2$ give in total
+*Step 3: the sizes.* The cotangent falls on $(0, \pi)$, so the numbers $\cot \pi g_n$ fall. The middle sum is at most $\frac12 (\cot \pi g_a - \cot \pi g_{b - 1})$ in absolute value. Moreover $|C_a| = \frac{1}{2 \sin \pi g_a}$ and $|1 - C_{b - 1}| = \frac{1}{2 \sin \pi g_{b - 1}}$. The formulas $\frac{1 + \cos y}{\sin y} = \cot \frac y2$ and $\frac{1 - \cos y}{\sin y} = \tan \frac y2$ give in total
 $$ \Big|\sum_{n = a}^b e_n \Big| \le \frac12 \cot \frac{\pi g_a}{2} + \frac12 \tan \frac{\pi g_{b - 1}}{2} \le \frac12 \cot \frac{\pi\lambda}{2} + \frac12 \tan\Big( \frac\pi2 - \frac{\pi\lambda}{2} \Big) = \cot \frac{\pi\lambda}{2} . $$
 The last inequality of the theorem is $\tan y \ge y$ for $0 \le y < \frac\pi2$.
 :::

@@ -31,8 +31,8 @@ def path(seed):
 PATHS = [path(s) for s in range(1, 11)]
 assert abs(RATE - 0.5575) < 5e-5 and all(abs(p[-1][1] - RATE) < 0.06 for p in PATHS)
 
-ALT = ("Ten thin curves against n from 25 to 2000. At the left they spread between about 0.2 and 0.9, and at the "
-       "right they are close to a level line at 0.5575.")
+ALT = ("Nine thin grey curves and one thicker colored curve against n from 25 to 2000. At the left they spread "
+       "between about 0.15 and 0.95, and at the right they are close to a level line at 0.5575.")
 
 
 @figure("n16-kse-smb", size=(FULL * 0.85, 2.5), aspect="auto", alt=ALT)

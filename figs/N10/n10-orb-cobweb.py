@@ -1,7 +1,7 @@
 """N10, Chapter 1, fig:orb-cobweb. Cobweb diagrams of the logistic map at an attracting and at a repelling fixed
 point.
 
-(a) mu = 2.8 from x_0 = 0.15: the fixed point p = 1 - 1/mu = 9/14 has f'(p) = 2 - mu = -0.8, and the path spirals in.
+(a) mu = 2.8 from x_0 = 0.2: the fixed point p = 1 - 1/mu = 9/14 has f'(p) = 2 - mu = -0.8, and the path spirals in.
 (b) mu = 3.3 from x_0 = 0.69: the fixed point p = 23/33 has f'(p) = -1.3, and the path spirals out, towards the
 2-cycle. The program checks the fixed points, the derivatives, that the distances to p shrink in (a) and grow in (b)
 over the steps drawn.
@@ -11,7 +11,7 @@ from n10kit import cobweb_points, draw_graph, graph_square, logistic
 
 from mhb.figlib import FULL, figure, style
 
-CASES = [(2.8, 0.15, 14), (3.3, 0.69, 9)]
+CASES = [(2.8, 0.2, 14), (3.3, 0.69, 9)]
 for mu, x0, n in CASES:
     p = 1 - 1 / mu
     f = logistic(mu)
@@ -36,5 +36,5 @@ def cobweb(a, b):
         c.path(PTS[mu], color="accent", width=style.VECTOR)
         p = 1 - 1 / mu
         c.point((p, p), r=1.6)
-        c.label((p + 0.09, p - 0.02), "p", pos="center", halo=True)
+        c.label((p + 0.13, p + 0.02), "p", pos="center")
         c.caption = cap

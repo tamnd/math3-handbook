@@ -1,0 +1,5 @@
+title: The polynomial hierarchy and oracles
+budget: 28
+concepts: [polynomial-hierarchy, quantified-sat-level, oracle-complexity-class, polynomial-time-turing-reduction, complexity-class-dp, alternating-turing-machine, time-space-tradeoff-sat]
+figures: [d14-phie-exact, d14-phie-levels, d14-phie-collapse, d14-phie-oracle-tree, d14-phie-alternation, d14-phie-square, d14-phie-speedup, d14-phie-separation]
+sources: [arora2009, sipser2013, meyerstockmeyer1972, baker1975, stockmeyer1976, wrathall1976, chandrakozenstockmeyer1981, papadimitriouyannakakis1984, wagner1987, fortnow1997, umans2001, fortnowlipton2005, williams2008, busswilliams2015, mahaney1982]

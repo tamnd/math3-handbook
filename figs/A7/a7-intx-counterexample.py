@@ -26,8 +26,8 @@ assert line(0, 0) == -1 and line(1, 0) == 0 and line(0, 1) == 0
 assert any(x * (x - 1) * ((1 - x) - x) != 0 for x in (Q(1, 3), Q(2, 3)))
 
 ALT = ("A square piece of the plane. The vertical lines x = 0 and x = 1 are drawn in accent colour, with short "
-       "double arrows between them to show the gluing. The origin is a filled dot labeled q = (x, y), and (1, 0) is a "
-       "filled dot. A muted line x + y = 1 runs through (1, 0) and (0, 1) and misses the origin.")
+       "double arrows between them to show the gluing. The origin is a filled dot labeled q = (x, y), and (1, 0) is "
+       "a filled dot. A black line x + y = 1 runs through (1, 0) and (0, 1) and misses the origin.")
 
 COL = "accent"
 

@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/T3-analytic-number-theory/99-back/02-t3-where-next.md
-source_hash: "27e83fb5"
+source_hash: "c996beb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ T2 chứng minh định lý Dirichlet theo một cách khác. Hàm zeta của tr
 
 ## T6 Lý thuyết trường các lớp
 
-Một lớp modulo $q$ là một phép đối xứng của trường các căn của đơn vị cấp $q$, và định lý Dirichlet nói rằng mỗi phép đối xứng ứng với vô số số nguyên tố. Định lý Chebotarev nói điều tương tự cho mọi mở rộng Galois của một trường số. T6 cần T5 Trường địa phương và A10 Đại số đồng điều.
+Một lớp modulo $q$ nguyên tố cùng nhau với $q$ là một phép đối xứng của trường các căn của đơn vị cấp $q$, và định lý Dirichlet nói rằng mỗi phép đối xứng ứng với vô số số nguyên tố. Định lý Chebotarev nói điều tương tự cho mọi mở rộng Galois của một trường số. T6 cần T5 Trường địa phương và A10 Đại số đồng điều.
 
 ## N8 Giải tích Fourier và N10 Hệ động lực
 

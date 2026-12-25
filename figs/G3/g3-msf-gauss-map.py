@@ -52,9 +52,9 @@ def gauss_map(a, b):
     ts = np.linspace(0, 2 * math.pi, 65)
     rs = np.linspace(0, R, 41)
     for r in CIRCLES:
-        s.curve([pol(x)(r, t) for t in ts], color="ink", width=0.8, bias=0.03)
+        s.curve([pol(x)(r, t) for t in ts], color="ink", width=0.8, bias=0.12)
     for t in RAYS:
-        s.curve([pol(x)(r, t) for r in rs], color="ink", width=0.8, bias=0.03)
+        s.curve([pol(x)(r, t) for r in rs], color="ink", width=0.8, bias=0.12)
     s.draw()
     b.camera = Camera(-50, -25)
     s = Scene(b)
@@ -68,7 +68,7 @@ def gauss_map(a, b):
     def front(pts):
         for p, q in zip(pts[:-1], pts[1:]):
             if (p + q) @ eye > 0:
-                s.curve([p, q], color="ink", width=0.8, bias=0.03)
+                s.curve([p, q], color="ink", width=0.8, bias=0.12)
 
     for r in CIRCLES:
         front([pol(sigma)(r, t) for t in ts])

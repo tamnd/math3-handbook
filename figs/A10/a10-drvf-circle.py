@@ -15,9 +15,9 @@ for u in range(N):
         classes.setdefault((v - u) % N, set()).add(frozenset(((u + a) % N, (v + a) % N) for a, _ in image))
 assert len(classes) == N and all(len(s) == 1 for s in classes.values())
 
-ALT = ("Left: a circle made of a colored left arc Z1 with the constant x and a black right arc Z2 with the constant "
-       "y. They meet at the top in p and at the bottom in q. Right: the two arcs drawn apart, with dashed lines "
-       "between their ends at p and at q, and x minus y written at both lines.")
+ALT = ("Left: a circle made of a colored left arc Z1 and a black right arc Z2. They meet at the top in p and at the "
+       "bottom in q. Right: the two arcs drawn apart, with the constant x at the left arc and the constant y at the "
+       "right arc, with dashed lines between their ends at p and at q, and x minus y written at both lines.")
 
 
 @figure("a10-drvf-circle", size=(FULL, 2.4), alt=ALT)

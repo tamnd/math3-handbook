@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.98pt" height="171.01pt" viewBox="0 0 349.98 171.01">
 <!-- figure n10-rotn-order from figs/N10/n10-rotn-order.py, function order; fig:rotn-order -->
-<metadata id="m3-figure">{"name": "n10-rotn-order", "source": "figs/N10/n10-rotn-order.py", "function": "order", "labels": ["fig:rotn-order"], "sha256": "697474695ca3fd5d2c396104c84744f343206cc8eb3efef70c4777d721d63e0d", "alt": "Two circles side by side, each with twelve dots numbered 0 to 11. The dots on the left circle are unevenly spaced, those on the right are spread in the pattern of a rotation; read counterclockwise from the dot 0 at the right of each circle, the numbers come in the same order on both."}</metadata>
+<metadata id="m3-figure">{"name": "n10-rotn-order", "source": "figs/N10/n10-rotn-order.py", "function": "order", "labels": ["fig:rotn-order"], "sha256": "8c569f09326bc32162ed8dfaf6bb9500118c8ff4fde12f19f7a03acb292abbcf", "alt": "Two circles side by side, each with twelve dots numbered 0 to 11. The dots on the left circle are unevenly spaced, those on the right are spread in the pattern of a rotation; read counterclockwise from the dot 0 at the right of each circle, the numbers come in the same order on both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -101,7 +101,7 @@
 <use xlink:href="#glyph-0-1" x="31.461" y="113.034"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="113.673" y="38.214"/>
+<use xlink:href="#glyph-0-2" x="110.798" y="35.593"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="103.753" y="125.468"/>
@@ -125,8 +125,8 @@
 <use xlink:href="#glyph-0-9" x="19.596" y="70.05"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="123.809" y="37.901"/>
-<use xlink:href="#glyph-0-0" x="127.494" y="37.901"/>
+<use xlink:href="#glyph-0-1" x="118.933" y="46.694"/>
+<use xlink:href="#glyph-0-0" x="122.618" y="46.694"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="91.06" y="130.593"/>

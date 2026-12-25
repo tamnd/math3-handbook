@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="203.28pt" height="237.55pt" viewBox="0 0 203.28 237.55">
 <!-- figure g2-rpp-desargues from figs/G2/g2-rpp-desargues.py, function desargues; fig:rpp-desargues -->
-<metadata id="m3-figure">{"name": "g2-rpp-desargues", "source": "figs/G2/g2-rpp-desargues.py", "function": "desargues", "labels": ["fig:rpp-desargues"], "sha256": "fe83747bee134ba1ce04708ddfea631a76d7fed958ead29f8dc5594ab089bb34", "alt": "Three lines leave a point O on the left. Each carries two points: A and A', B and B', C and C'. The triangles ABC and A'B'C' are drawn. Their sides AB and A'B' are extended to meet at P, AC and A'C' at Q, and BC and B'C' at R. The points P, Q and R lie on one line, drawn in colour."}</metadata>
+<metadata id="m3-figure">{"name": "g2-rpp-desargues", "source": "figs/G2/g2-rpp-desargues.py", "function": "desargues", "labels": ["fig:rpp-desargues"], "sha256": "192bbbb4e7b59776ec2fd1a84bb72c52a31ef35dc8a4d97ddcd9bedbf1ffd233", "alt": "Three lines leave a point O on the left. Each carries two points: A and A', B and B', C and C'. The triangles ABC and A'B'C' are drawn. Their sides AB and A'B' are extended to meet at P, AC and A'C' at Q, and BC and B'C' at R. The points P, Q and R lie on one line, drawn thick and black."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="153.87pt" viewBox="0 0 378.1 153.87">
 <!-- figure n10-symb-cat-markov from figs/N10/n10-symb-cat-markov.py, function cat_markov; fig:symb-cat-markov -->
-<metadata id="m3-figure">{"name": "n10-symb-cat-markov", "source": "figs/N10/n10-symb-cat-markov.py", "function": "cat_markov", "labels": ["fig:symb-cat-markov"], "sha256": "b9211c7eaa0c3e02b762389bcc74330f9d2f836bc76f355089a1b1babc91d56b", "alt": "Two panels. Left: a dashed unit square with dots at its corners; a large tilted square standing on the origin, labelled R1, and on its upper left side a smaller tilted square, labelled R2, whose top corner is the point (0, 1). Right: the same two squares and their neighbours in a tiling of the plane by tilted squares of the two sizes, with two long thin shaded rectangles across them, sloping gently upwards."}</metadata>
+<metadata id="m3-figure">{"name": "n10-symb-cat-markov", "source": "figs/N10/n10-symb-cat-markov.py", "function": "cat_markov", "labels": ["fig:symb-cat-markov"], "sha256": "0f9bd063d9b352930d1259e0e34cd7cb1fa5c3e7e0391a3d771f5b2475c0cb58", "alt": "Two panels. Left: a dashed unit square with dots at its corners; a large tilted square standing on the origin, labelled R1, and on its upper left side a smaller tilted square, labelled R2, whose right corner is the point (0, 1). Right: the same two squares and their neighbours in a tiling of the plane by tilted squares of the two sizes, with two long thin shaded rectangles across them, sloping gently upwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -126,6 +126,7 @@
 <g fill="#962c6a">
 <use xlink:href="#glyph-4-3" x="366.156" y="25.384"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 312.29 33.24 L 294.55 33.24 C 294 33.24 293.55 33.68 293.55 34.23 L 293.55 41.77 C 293.55 42.32 294 42.77 294.55 42.77 L 312.29 42.77 C 312.84 42.77 313.29 42.32 313.29 41.77 L 313.29 34.23 C 313.29 33.68 312.84 33.24 312.29 33.24 Z M 312.29 33.24 "/>
 <g fill="#962c6a">
 <use xlink:href="#glyph-4-0" x="295.044" y="39.807"/>
 <use xlink:href="#glyph-4-1" x="299.935" y="39.807"/>

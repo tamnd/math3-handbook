@@ -1,0 +1,5 @@
+# The labels of figs/D14/d14-npcr-left-set.py in Vietnamese.
+'no': 'không'
+'yes': 'có'
+alt:
+  d14-npcr-left-set: "Một hàng gồm 32 chấm, đánh số từ 0 đến 31. Các chấm từ 0 đến 12 rỗng, và các chấm từ 13 đến 31 tô đặc. Một đường thẳng đứng nét đứt nằm trước chấm 13, chấm này có nhãn a sao. Tám chấm có một vòng tròn bao quanh: 13, 14, 16, 17, 18, 24, 25 và 26. Bên trái đường thẳng có chữ “không”, và bên phải có chữ “có”."

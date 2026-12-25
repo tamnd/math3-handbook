@@ -44,10 +44,10 @@ assert FSTAR_PLANE == tuple(tuple(I2[i][j] + MAT["r^2"][i][j] for j in range(2))
 planch = Fraction(F_TRIV * F_TRIV + F_SGN * F_SGN + 2 * tr(mm(F_PLANE, FSTAR_PLANE)), 6)
 assert planch == 2 == sum(F[g] ** 2 for g in MAT)
 
-ALT = ("Left: the six elements of S 3 as dots in two rows, 1, r, r squared above and s 1, s 2, s 3 below, with "
-       "the dots for 1 and r filled and the others hollow. An arrow labeled hat leads right to three coefficients: "
-       "hat f of 1 equals 2, hat f of sgn equals 2, and hat f of chi equals the matrix with rows 1, minus 1 and 1, "
-       "0. Below them stand the weights d equal to 1, 1 and 2.")
+ALT = ("Left: the six elements of S 3 as dots in two rows, 1, r, r squared above and s 1, s 2, s 3 below, with the "
+       "dots for 1 and r filled and the others hollow. An arrow leads right to three coefficients: hat f of 1 equals "
+       "2, hat f of sgn equals 2, and hat f of chi equals the matrix with rows 1, minus 1 and 1, 0. Below them stand "
+       "the weights d equal to 1, 1 and 2.")
 
 ORDER = [["1", "r", "r^2"], ["s_1", "s_2", "s_3"]]
 

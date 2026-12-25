@@ -43,8 +43,10 @@ for e in runs:
     assert e[k + 1] < 1.7 * e[k] and e[-1] < -11
 STYLE = [("accent", "solid", "shear"), ("ink", "dashed", "random"), ("muted", "solid", r"$\kappa = 10^4$")]
 
-ALT = ("A plot of the logarithm of the error against the step, from 0 to 20 steps. Three broken lines start near the "
-       "top, stay level or fall slowly for a few steps, and then drop steeply below 10 to the minus 14.")
+ALT = ("A plot of the logarithm of the error against the step, from 0 to 20 steps. Three broken lines start near 1. "
+       "The lines for a shear and for a random matrix fall faster and faster to about 10 to the minus 15 at steps 6 "
+       "and 7. The line for a matrix with condition number 10 to the 4 first jumps up, falls slowly until about step "
+       "14, and then drops to about 10 to the minus 12 at step 18.")
 
 
 @figure("a2-spec-newton", size=(FULL, 2.4), aspect="auto", alt=ALT)

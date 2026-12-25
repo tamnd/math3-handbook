@@ -47,7 +47,9 @@ ALT = ("Two panels. Left: three curves of difference quotients of the Gaussian, 
 
 @figure("n12-ston-generator", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def generator(a, b):
-    a.axes(-2, 2, -1.7, 1.7, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[-1, 1], origin=(-2, 0), zero="")
+    a.axes(-2, 2, -1.7, 1.7, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[-1, 1], origin=(-2, 0), zero="",
+           bare="x1")
+    a.label((1, 0), "1", pos="above", size="footnotesize", gap=2.6)
     for t, col in ((0.5, "series1"), (0.2, "series2"), (0.05, "series3")):
         a.function(lambda x, t=t: float((gauss(x + t) - gauss(x)) / t), -2, 2, n=240, color=col)
     a.function(lambda x: float(-2 * np.pi * x * gauss(x)), -2, 2, n=240, color="ink", width=0.7, dash="dashed")

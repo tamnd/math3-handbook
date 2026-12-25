@@ -12,7 +12,7 @@ Let $A \subseteq X$. The pair $(X, A)$ has the **homotopy extension property** w
 
 So a homotopy of the part $A$ can be extended to a homotopy of the whole, if its start already extends. When $A$ is closed, the sets $X \times \{ 0 \}$ and $A \times I$ are closed in $X \times I$, and $f$ and $H$ together form one map $h$ on their union, by the pasting lemma. The property then asks for an extension of $h$ to $X \times I$.
 
-::: lemma lem:htpy-hep-retraction (The property by a retraction)
+::: lemma lem:htpy-hep-retraction (The property by a retraction) {lean="none: this library has not stated it yet"}
 Let $A$ be closed in $X$. Then $(X, A)$ has the homotopy extension property exactly when $X \times \{ 0 \} \cup A \times I$ is a retract of $X \times I$.
 :::
 
@@ -20,7 +20,7 @@ Let $A$ be closed in $X$. Then $(X, A)$ has the homotopy extension property exac
 Write $R = X \times \{ 0 \} \cup A \times I$. If $\rho \colon X \times I \to R$ is a retraction, then $F = h \rho$ extends each map $h \colon R \to Y$. Conversely, apply the property with $Y = R$, to $f(x) = (x, 0)$ and to $H(a, t) = (a, t)$. The extension $F \colon X \times I \to R$ fixes each point of $R$, so it is a retraction.
 :::
 
-::: theorem thm:htpy-disc-hep (The disc and its boundary)
+::: theorem thm:htpy-disc-hep (The disc and its boundary) {lean="none: the proof needs an explicit retraction of the cylinder over the disc onto its base and side, and it is long"}
 For $n \ge 1$ the pair $(D^n, S^{n-1})$ has the homotopy extension property. A retraction $r$ of $D^n \times I$ onto $D^n \times \{ 0 \} \cup S^{n-1} \times I$ is the projection from the point $(0, 2)$ of $\mathbb{R}^n \times \mathbb{R}$:
 $$ r(x, t) = \begin{cases} \Bigl( \dfrac{2x}{2 - t}, 0 \Bigr) & |x| \le 1 - t/2 , \\[2ex] \Bigl( \dfrac{x}{|x|}, 2 - \dfrac{2 - t}{|x|} \Bigr) & |x| \ge 1 - t/2 . \end{cases} $$
 :::
@@ -33,7 +33,7 @@ For $n = 1$ the theorem says that $(I, \{ 0, 1 \})$ has the property, after the 
 
 ## Collapsing a contractible subspace
 
-::: theorem thm:htpy-collapse (Collapsing a contractible subspace)
+::: theorem thm:htpy-collapse (Collapsing a contractible subspace) {lean="none: the proof needs the homotopy extension property of the pair, and it is long"}
 Let $(X, A)$ have the homotopy extension property, and let $A$ be contractible. Then the quotient map $q \colon X \to X/A$ is a homotopy equivalence.
 :::
 
@@ -58,7 +58,7 @@ Step 4. We have $g q = F_1 \simeq F_0 = \mathrm{id}_X$ by $F$. Next, $q g q = q 
 
 A finite graph is a space made from a finite set of vertices and finitely many copies of $I$, its edges, by gluing each end of each edge to a vertex. A subgraph is a union of vertices and edges with their ends. A tree is a connected graph in which no closed walk of positive length uses each of its edges once, and a maximal tree of $G$ is a tree that contains all vertices of $G$. Chapter 3 treats graphs in detail; here we need three facts.
 
-::: lemma lem:htpy-graph-hep (Graphs and subgraphs)
+::: lemma lem:htpy-graph-hep (Graphs and subgraphs) {lean="none: this library has no graphs as spaces yet"}
 Let $G$ be a finite graph and $T$ a subgraph that contains all vertices of $G$. Then $(G, T)$ has the homotopy extension property.
 :::
 
@@ -66,7 +66,7 @@ Let $G$ be a finite graph and $T$ a subgraph that contains all vertices of $G$. 
 We build a retraction $\rho$ of $G \times I$ onto $R = G \times \{ 0 \} \cup T \times I$, edge by edge. On $e \times I$ for an edge $e$ of $T$, and on $v \times I$ for a vertex $v$, let $\rho$ be the identity. On $e \times I$ for an edge $e$ not in $T$, let $\rho$ be the retraction of @thm:htpy-disc-hep for $n = 1$, with $e$ as $D^1$ and its ends as $S^0$. Its ends are vertices, so they lie in $T$, and $\rho$ maps $e \times I$ into $R$. Two pieces meet only in sets $v \times I$, where both are the identity. The space $G \times I$ is a quotient of the disjoint union of the pieces by @lem:htpy-quotient-product, so $\rho$ is continuous by @thm:spq-quotient-universal. Then @lem:htpy-hep-retraction applies.
 :::
 
-::: lemma lem:htpy-tree (Trees are contractible)
+::: lemma lem:htpy-tree (Trees are contractible) {lean="none: this library has no graphs as spaces yet"}
 A finite tree is contractible.
 :::
 
@@ -76,7 +76,7 @@ By induction on the number of edges. A tree with no edge is one vertex, since it
 
 The proof also shows that a tree with $V$ vertices has $V - 1$ edges, since each step removes one vertex and one edge. A connected finite graph has a maximal tree: start with one vertex, and add an edge from the tree to a new vertex as long as there is one. Connectedness makes the process reach each vertex.
 
-::: proposition prop:htpy-graph-wedge (A graph is a wedge of circles)
+::: proposition prop:htpy-graph-wedge (A graph is a wedge of circles) {lean="none: this library has no graphs as spaces yet"}
 Let $G$ be a connected finite graph with $V$ vertices and $E$ edges. Then $G$ has the homotopy type of a wedge of $E - V + 1$ circles.
 :::
 
@@ -90,13 +90,13 @@ In the theta graph the edge $c$ is a subgraph that contains all vertices, and it
 
 The graphs are the first case of the CW complexes of Chapter 5, which are glued from discs of each dimension along their boundary spheres. Chapter 5 proves that a CW complex $X$ and a subcomplex $A$ form a pair $(X, A)$ with the homotopy extension property, by @thm:htpy-disc-hep cell by cell, as in @lem:htpy-graph-hep. Two more facts, which we state without proof, explain the role of the property. Hatcher proves both [@hatcher2002].
 
-::: proposition prop:htpy-hep-retract (When an inclusion is a homotopy equivalence)
+::: proposition prop:htpy-hep-retract (When an inclusion is a homotopy equivalence) {lean="none: the proof is long and is left to a later pass"}
 Let $(X, A)$ have the homotopy extension property, and let the inclusion $A \to X$ be a homotopy equivalence. Then $A$ is a deformation retract of $X$.
 :::
 
 We also state without proof that for each map $f \colon X \to Y$ the bottom $X \times \{ 0 \}$ of the mapping cylinder is a closed copy of $X$ in $M_f$. The pair $(M_f, X)$ has the homotopy extension property, which we also state without proof [@hatcher2002, Chapter 0]. If $f$ is a homotopy equivalence, then so is the map $j$ of $X$ into $M_f$, since $f = r j$ with $r$ the homotopy equivalence of @thm:htpy-mapping-cylinder. So @prop:htpy-hep-retract makes $X$ a deformation retract of $M_f$, and $Y$ is one too. This gives the converse of @prop:htpy-common-retract.
 
-::: proposition prop:htpy-retract-converse (Homotopy type by deformation retracts)
+::: proposition prop:htpy-retract-converse (Homotopy type by deformation retracts) {lean="none: the proof needs the mapping cylinder, which Mathlib does not have"}
 Two spaces $X$ and $Y$ have the same homotopy type exactly when there is a space $Z$ that contains copies of both as deformation retracts.
 :::
 

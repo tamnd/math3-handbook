@@ -10,7 +10,7 @@ Let $C$ be a chain complex and $G$ an abelian group. For a cocycle $\varphi \in 
 $$ \operatorname{ev} \colon H^n(C; G) \to \operatorname{Hom}(H_n(C), G) , \qquad \operatorname{ev}[\varphi]([z]) = \varphi(z) . $$ {#eq:coh-evaluation}
 It is natural: for a chain map $f \colon C \to C'$ and a cocycle $\varphi$ of $C'$, $\operatorname{ev}(f^* [\varphi]) = \operatorname{ev}[\varphi] \circ f_*$.
 
-::: theorem thm:coh-uct (The universal coefficient theorem for cohomology)
+::: theorem thm:coh-uct (The universal coefficient theorem for cohomology) {lean="none: Mathlib has no universal coefficient theorem"}
 Let $C$ be a chain complex of free abelian groups, and let $G$ be an abelian group. For each $n$ there is a short exact sequence
 $$ 0 \to \operatorname{Ext}(H_{n-1}(C), G) \to H^n(C; G) \xrightarrow{\operatorname{ev}} \operatorname{Hom}(H_n(C), G) \to 0 . $$ {#eq:coh-uct}
 It is natural in chain maps $C \to C'$ of free chain complexes. It splits, so
@@ -58,7 +58,7 @@ The free part stays in degree $n$, and the torsion moves up from degree $n - 1$ 
 
 The same proof, with $\cdot \otimes G$ in place of $\operatorname{Hom}(\cdot, G)$, gives the homology with coefficients.
 
-::: theorem thm:coh-uct-homology (The universal coefficient theorem for homology)
+::: theorem thm:coh-uct-homology (The universal coefficient theorem for homology) {lean="none: Mathlib has no universal coefficient theorem"}
 Let $C$ be a chain complex of free abelian groups, and let $G$ be an abelian group. For each $n$ there is a natural short exact sequence
 $$ 0 \to H_n(C) \otimes G \to H_n(C; G) \to \operatorname{Tor}(H_{n-1}(C), G) \to 0 . $$ {#eq:coh-uct-homology}
 It splits, but the splitting is not natural.
@@ -72,7 +72,7 @@ As in step 3 of the proof of @thm:coh-uct, the connecting map is $i \otimes 1$. 
 
 For $\mathbb{R}P^2$ and $G = \mathbb{Z}/2$ the theorem gives $H_2(\mathbb{R}P^2; \mathbb{Z}/2) \cong 0 \oplus \operatorname{Tor}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$, as in @prop:coh-rp2. The class $\sigma + \tau$ found there is the $\operatorname{Tor}$ part.
 
-::: corollary cor:coh-quasi-iso (Chain maps that are isomorphisms on homology)
+::: corollary cor:coh-quasi-iso (Chain maps that are isomorphisms on homology) {lean="none: the proof needs the universal coefficient theorem, which Mathlib does not have"}
 Let $f \colon C \to C'$ be a chain map of chain complexes of free abelian groups such that $f_* \colon H_n(C) \to H_n(C')$ is an isomorphism for each $n$. Then for each abelian group $G$ and each $n$, the maps $f^* \colon H^n(C'; G) \to H^n(C; G)$ and $f_* \colon H_n(C; G) \to H_n(C'; G)$ are isomorphisms.
 :::
 

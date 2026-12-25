@@ -22,7 +22,7 @@ The table separates what we prove from what we only state. Each stated result ha
 
 | Result | Status | Section |
 | --- | --- | --- |
-| The hypothesis is the same as $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ | proved | 12.2 |
+| The hypothesis is equivalent to $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ | proved | 12.2 |
 | Forms for $\psi$, $\pi$ and the least common multiple | proved | 12.2 |
 | Criteria of Robin and Lagarias, Mertens' conjecture is false | stated | 12.2 |
 | Infinitely many zeros lie on the line (Hardy) | proved | 12.3 |

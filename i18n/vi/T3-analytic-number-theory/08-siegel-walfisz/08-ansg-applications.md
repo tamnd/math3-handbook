@@ -1,7 +1,7 @@
 ---
 title: "Hai ứng dụng"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/08-ansg-applications.md
-source_hash: "87d9dfb1"
+source_hash: "fc44bf5b"
 translator: agent
 reviewed_by: ""
 ---

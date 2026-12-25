@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="102.24pt" viewBox="0 0 378.1 102.24">
 <!-- figure g3-gmap-dupin from figs/G3/g3-gmap-dupin.py, function dupin; fig:gmap-dupin -->
-<metadata id="m3-figure">{"name": "g3-gmap-dupin", "source": "figs/G3/g3-gmap-dupin.py", "function": "dupin", "labels": ["fig:gmap-dupin"], "sha256": "6fa8c2ad748ecace9c3f3bceb3163b3875d99399b1a071b9349929fb58ba73b9", "alt": "Four square panels with the principal axes. First: an ellipse, wider than tall. Second: two pairs of hyperbola branches, left and right, and up and down, sharing two dashed asymptotes through the centre. Third: two vertical parallel lines. Fourth: no indicatrix, and in grey six curved branches in six sectors, the level curves of the monkey saddle."}</metadata>
+<metadata id="m3-figure">{"name": "g3-gmap-dupin", "source": "figs/G3/g3-gmap-dupin.py", "function": "dupin", "labels": ["fig:gmap-dupin"], "sha256": "8f34905f33f4a64c38bbc7f0135e4fb3e1484cc2be50d2ea077384d53176bfbc", "alt": "Four square panels with the principal axes. First: an ellipse, taller than wide. Second: two pairs of hyperbola branches, left and right, and up and down, sharing two dashed asymptotes through the centre. Third: two vertical parallel lines. Fourth: no indicatrix, and in grey six curved branches in six sectors, the level curves of the monkey saddle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

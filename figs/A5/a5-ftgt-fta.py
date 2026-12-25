@@ -13,9 +13,9 @@ order = 2 ** k * m
 assert order // 2 ** k == m and m % 2 == 1
 
 ALT = ("A tower of fields drawn upward from R. On the left, R, then C of degree 2 over R, then E of degree 2 over C "
-       "with a cross on the edge from C, then L at the top. On the right, R, then L to the P, the fixed field of a Sylow "
-       "2-subgroup, of odd degree m over R, then L at the top, of degree 2 to the k over L to the P. Notes: odd "
-       "degree forces m = 1; no field of degree 2 over C, so L = C.")
+       "with a cross on the edge from C, then L at the top. On the right, R, then L to the P, the fixed field of a "
+       "Sylow 2-subgroup, of odd degree m over R, then L at the top, of degree 2 to the k over L to the P. Notes: "
+       "intermediate value theorem, m = 1; no quadratic extension of C.")
 
 
 @figure("a5-ftgt-fta", size=(4.6, 2.6), alt=ALT)

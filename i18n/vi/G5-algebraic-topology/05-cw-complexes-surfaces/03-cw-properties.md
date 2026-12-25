@@ -1,7 +1,7 @@
 ---
 title: Các tính chất của phức CW
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/03-cw-properties.md
-source_hash: "b78930fa"
+source_hash: "666ef8b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mục này chứng minh các sự kiện về phức CW mà phần còn lại c�
 
 ## Tập compact và phức hữu hạn
 
-::: theorem thm:cw-compact-finite (Tập compact gặp hữu hạn ô)
+::: theorem thm:cw-compact-finite (Tập compact gặp hữu hạn ô) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X$ là một phức CW.
 
 1. Mỗi tập con compact $C$ của $X$ chỉ gặp hữu hạn ô mở. Đặc biệt, $C$ nằm trong một khung $X^n$ nào đó.
@@ -30,7 +30,7 @@ Phần 2 là tính chất “hữu hạn bao đóng”. Một số phân hoạch
 
 Cấu trúc ô của một không gian compact có thể lớn. Mặt xuyến có cấu trúc với $1$, $2$ và $1$ ô, và cấu trúc mịn hơn của @fig:cw-skeleta với $4$, $8$ và $4$ ô. Nhưng theo phần 3, mỗi cấu trúc trên mặt xuyến đều hữu hạn.
 
-::: proposition prop:cw-finite-hausdorff (Phức hữu hạn là Hausdorff)
+::: proposition prop:cw-finite-hausdorff (Phức hữu hạn là Hausdorff) {lean="none: phát biểu dùng một phức CW xem như một không gian riêng, mà Mathlib không có"}
 Một phức CW hữu hạn là một không gian Hausdorff compact.
 :::
 
@@ -48,7 +48,7 @@ Mọi phức CW đều Hausdorff, và thậm chí chuẩn tắc. Ta không cần
 
 Mục 1.6 đã chứng minh tính chất mở rộng đồng luân cho một đĩa và biên của nó (@thm:htpy-disc-hep), và cho một đồ thị cùng một đồ thị con chứa mọi đỉnh (@lem:htpy-graph-hep). Nó đã hứa điều tương tự cho mọi cặp CW. Chứng minh dưới đây dựng phép co rút của @lem:htpy-hep-retraction lần lượt từng chiều một, với công thức của @thm:htpy-disc-hep trên mỗi ô.
 
-::: theorem thm:cw-hep (Các cặp CW có tính chất mở rộng đồng luân)
+::: theorem thm:cw-hep (Các cặp CW có tính chất mở rộng đồng luân) {lean="none: chứng minh cần tính chất mở rộng đồng luân của một đĩa và mặt cầu biên của nó, mà thư viện này chưa phát biểu"}
 Cho $A$ là một phức con của một phức CW $X$. Khi đó $X \times \{ 0 \} \cup A \times I$ là một co rút của $X \times I$, nên cặp $(X, A)$ có tính chất mở rộng đồng luân.
 :::
 
@@ -72,7 +72,7 @@ Chứng minh không bao giờ hợp thành vô hạn ánh xạ. Mỗi điểm c�
 
 ## Co một phức con co rút được
 
-::: proposition prop:cw-quotient-contractible (Co một phức con co rút được)
+::: proposition prop:cw-quotient-contractible (Co một phức con co rút được) {lean="none: chứng minh cần tính chất mở rộng đồng luân của một cặp CW, mà thư viện này chưa phát biểu"}
 Cho $A$ là một phức con co rút được của một phức CW $X$. Khi đó ánh xạ thương $q \colon X \to X/A$ là một tương đương đồng luân.
 :::
 
@@ -88,7 +88,7 @@ Một ví dụ thứ hai dùng cấu trúc của @fig:cw-skeleta trên mặt xuy
 
 Đường tròn không co rút được, vì nhóm của nó là $\mathbb{Z}$ (@thm:fgrp-circle). Không mặt cầu $S^n$ nào co rút được, một sự kiện cần đến đồng điều khi $n \ge 2$. Hợp $S^\infty$ của mọi mặt cầu thì khác.
 
-::: proposition prop:cw-s-infinity (Mặt cầu vô hạn chiều co rút được)
+::: proposition prop:cw-s-infinity (Mặt cầu vô hạn chiều co rút được) {lean="none: Mathlib không có mặt cầu vô hạn chiều"}
 Không gian $S^\infty$ co rút được.
 :::
 

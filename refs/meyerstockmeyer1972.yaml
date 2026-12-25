@@ -1,0 +1,10 @@
+key: meyerstockmeyer1972
+type: inproceedings
+authors: [A. R. Meyer, L. J. Stockmeyer]
+title: "The equivalence problem for regular expressions with squaring requires exponential space"
+venue: "13th Annual Symposium on Switching and Automata Theory (SWAT 1972)"
+pages: 125-129
+year: 1972
+doi: 10.1109/SWAT.1972.29
+open: false
+note: Gives a natural decidable problem that provably needs exponential space.

@@ -40,8 +40,9 @@ REST = reduce("".join(u + "xyXY" + inverse(u) for u in STICKS[1:]))
 assert REST == "xxyxyyXXXYYY"
 
 ALT = ("Two grids of small squares. On the left nine squares, numbered from below to above in each column, with the "
-       "right column first. A heavy path goes two steps right and two steps up to the corner of square 3. On the right "
-       "the lower right square is missing, and the heavy loop round the other eight squares goes in at that corner.")
+       "right column first. A heavy path goes two steps right and two steps up to the corner of square 3. On the "
+       "right the square 1 at the lower right is missing, and the heavy loop round the other eight squares goes "
+       "round this gap.")
 
 
 @figure("g17-wmet-area", size=(FULL, 2.45), panels=2, share=True, alt=ALT)

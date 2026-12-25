@@ -26,7 +26,7 @@ Let $X$ be a CW complex, and let $\alpha \in J_n$. The **characteristic map** $\
 
 By @lem:cw-attach, the map $\Phi_\alpha$ sends $\operatorname{int} D^n$ homeomorphically onto $e_\alpha$, and $e_\alpha$ is open in $X^n$. But $e_\alpha$ need not be open in $X$, since cells of higher dimension attach to it. For example, the $1$-cell $a$ of the torus is not open in $T^2$, since each disc around a point of $a$ meets the $2$-cell. The closed cell is the image of a compact set, so it is compact (@thm:tcpt-image). By continuity it lies in the closure of $e_\alpha$.
 
-::: lemma lem:cw-topology (The topology of a CW complex)
+::: lemma lem:cw-topology (The topology of a CW complex) {lean="none: this library has parts 2 and 3 in another form, but not part 1"}
 Let $X$ be a CW complex.
 
 1. Each skeleton $X^n$ is a closed subset of $X$, and the topology of $X^n$ is its subspace topology.
@@ -76,7 +76,7 @@ G1 defined the real projective space $\mathbb{R}P^n$ as the orbit space $S^n / \
 
 The **complex projective space** $\mathbb{C}P^n$ is the space of complex lines through the origin of $\mathbb{C}^{n+1}$. It is the orbit space of the unit sphere $S^{2n+1} \subseteq \mathbb{C}^{n+1}$ under the circle group, where $\lambda \in S^1$ acts by $z \mapsto \lambda z$. We write $[z]$ for the class of $z$, so $[z] = [\lambda z]$ for $|\lambda| = 1$. The same arguments show that $\mathbb{C}P^n$ is compact and Hausdorff: if $z z^* = w w^*$ for the conjugate transpose $w^*$, then $z = (w^* z) \, w$ with $|w^* z| = 1$. Again $\mathbb{C}P^{n-1} \subseteq \mathbb{C}P^n$ by $[z] \mapsto [z, 0]$. The space $\mathbb{C}P^0$ is one point.
 
-::: proposition prop:cw-projective (Projective spaces)
+::: proposition prop:cw-projective (Projective spaces) {lean="none: Mathlib has no CW structure on the projective spaces"}
 1. $\mathbb{R}P^n$ is a CW complex with one cell in each dimension $0, 1, \ldots, n$. Its $k$-skeleton is $\mathbb{R}P^k$, and the attaching map of the $k$-cell is the quotient map $S^{k-1} \to \mathbb{R}P^{k-1}$.
 2. $\mathbb{C}P^n$ is a CW complex with one cell in each dimension $0, 2, \ldots, 2n$. Its $2k$-skeleton is $\mathbb{C}P^k$, and the attaching map of the $2k$-cell is the quotient map $S^{2k-1} \to \mathbb{C}P^{k-1}$.
 :::
@@ -97,7 +97,7 @@ The projective plane $\mathbb{R}P^2$ as a CW complex. (a) The disc $D^2$, with e
 
 The lens spaces of Chapter 4 also have one cell in each dimension, but their attaching maps are not quotient maps [@hatcher2002, Example 2.43]. Let $n \ge 2$, $m \ge 2$, $\zeta = e^{2 \pi i / m}$, and let $r_1, \ldots, r_n$ be integers prime to $m$. Let $L$ be the orbit space of the action $k \cdot z = (\zeta^{k r_1} z_1, \ldots, \zeta^{k r_n} z_n)$ on $S^{2n-1} \subseteq \mathbb{C}^n$ of @exr:covr-lens-higher, with the orbit map $\pi$. For $n = 2$, $r_1 = 1$ and $r_2 = r$ this is the lens space $L(m, r)$ of @eq:covr-lens-action. For $m = 2$ it is $\mathbb{R}P^{2n-1}$. For $k \le n$ we view $S^{2k-1}$ as the set of the points of $S^{2n-1}$ with $z_j = 0$ for $j > k$.
 
-::: proposition prop:cw-lens (Cells of a lens space)
+::: proposition prop:cw-lens (Cells of a lens space) {lean="none: Mathlib has no lens spaces"}
 The space $L$ is a CW complex with one cell in each dimension $0, 1, \ldots, 2n - 1$. For $1 \le k \le n$ the following hold.
 
 1. The $(2k-1)$-skeleton is $\pi(S^{2k-1})$.

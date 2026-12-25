@@ -6,7 +6,7 @@ This section proves the facts about CW complexes that the rest of the volume use
 
 ## Compact sets and finite complexes
 
-::: theorem thm:cw-compact-finite (Compact sets meet finitely many cells)
+::: theorem thm:cw-compact-finite (Compact sets meet finitely many cells) {lean="none: this library has not stated it yet"}
 Let $X$ be a CW complex.
 
 1. Each compact subset $C$ of $X$ meets only finitely many open cells. In particular $C$ lies in some skeleton $X^n$.
@@ -26,7 +26,7 @@ Part 2 is the property "closure finite". Some partitions of a space into open ce
 
 The cell structure of a compact space can be large. The torus has the structure with $1$, $2$ and $1$ cells, and the finer structure of @fig:cw-skeleta with $4$, $8$ and $4$ cells. But by part 3, each structure on the torus is finite.
 
-::: proposition prop:cw-finite-hausdorff (Finite complexes are Hausdorff)
+::: proposition prop:cw-finite-hausdorff (Finite complexes are Hausdorff) {lean="none: the statement uses a CW complex as a space of its own, which Mathlib does not have"}
 A finite CW complex is a compact Hausdorff space.
 :::
 
@@ -44,7 +44,7 @@ Every CW complex is Hausdorff, and even normal. We do not need this, and we refe
 
 Section 1.6 proved the homotopy extension property for a disc and its boundary (@thm:htpy-disc-hep), and for a graph and a subgraph that contains all vertices (@lem:htpy-graph-hep). It promised the same for all CW pairs. The proof below builds the retraction of @lem:htpy-hep-retraction one dimension at a time, with the formula of @thm:htpy-disc-hep on each cell.
 
-::: theorem thm:cw-hep (CW pairs have the homotopy extension property)
+::: theorem thm:cw-hep (CW pairs have the homotopy extension property) {lean="none: the proof needs the homotopy extension property of a disc and its boundary sphere, which this library has not stated yet"}
 Let $A$ be a subcomplex of a CW complex $X$. Then $X \times \{ 0 \} \cup A \times I$ is a retract of $X \times I$, so the pair $(X, A)$ has the homotopy extension property.
 :::
 
@@ -68,7 +68,7 @@ The proof never composes infinitely many maps. Each point of $X \times I$ lies i
 
 ## Collapsing a contractible subcomplex
 
-::: proposition prop:cw-quotient-contractible (Collapsing a contractible subcomplex)
+::: proposition prop:cw-quotient-contractible (Collapsing a contractible subcomplex) {lean="none: the proof needs the homotopy extension property of a CW pair, which this library has not stated yet"}
 Let $A$ be a contractible subcomplex of a CW complex $X$. Then the quotient map $q \colon X \to X/A$ is a homotopy equivalence.
 :::
 
@@ -84,7 +84,7 @@ A second example uses the structure of @fig:cw-skeleta on the torus. Its $1$-ske
 
 The circle is not contractible, since its group is $\mathbb{Z}$ (@thm:fgrp-circle). No sphere $S^n$ is contractible, a fact that needs homology for $n \ge 2$. The union $S^\infty$ of all spheres is different.
 
-::: proposition prop:cw-s-infinity (The infinite sphere is contractible)
+::: proposition prop:cw-s-infinity (The infinite sphere is contractible) {lean="none: Mathlib has no infinite sphere"}
 The space $S^\infty$ is contractible.
 :::
 

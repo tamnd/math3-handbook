@@ -183,7 +183,7 @@ There are $664579$ primes up to $10^7$.
 | 1000 | 73059 | 11.0 percent | 35.0 percent |
 | 3162 | 172293 | 25.9 percent | |
 
-For the same $Q$ the share falls by a factor of about 3, which is $\sqrt{10}$. At $Q = \sqrt x$ it is 35.0 percent for $10^6$ and 25.9 percent for $10^7$. The command `go test -v ./T3/average -run TestLevel -args -level 10000000` in the folder `examples` prints this table.
+For the same $Q$ the share falls by a factor of about $\sqrt{10} = 3.16\dots$ from $10^6$ to $10^7$. At $Q = \sqrt x$ it is 35.0 percent for $10^6$ and 25.9 percent for $10^7$. The command `go test -v ./T3/average -run TestLevel -args -level 10000000` in the folder `examples` prints this table.
 :::
 
 ::: solution exr:anbv-lean

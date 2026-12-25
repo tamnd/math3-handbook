@@ -52,7 +52,7 @@ The sum of the squares for $\psi$, for all $Q \le 1000$, both axes logarithmic. 
 
 ## Why larger moduli are possible
 
-For $Q > \sqrt x$ the last section says nothing, and here $Q$ may be almost as large as $x$. The reason is the number of classes. Up to $Q$ there are $\sum_{q \le Q} \varphi(q) \approx 0.304 \, Q^2$ classes. For $Q \ge x (\log x)^{-A}$ the theorem says that the mean square for one class is at most a constant times $\frac{x \log x}{Q}$, which is the size of random errors. So for almost all pairs of $q$ and $a$ the error is small.
+For $Q > \sqrt x$ @thm:anbv-bombieri-vinogradov says nothing, and here $Q$ may be almost as large as $x$. The reason is the number of classes. Up to $Q$ there are $\sum_{q \le Q} \varphi(q) \approx 0.304 \, Q^2$ classes. For $Q \ge x (\log x)^{-A}$ the theorem says that the mean square for one class is at most a constant times $\frac{x \log x}{Q}$, which is the size of random errors. So for almost all pairs of $q$ and $a$ the error is small.
 
 Can we go back to the worst class? The largest square is at most the sum of all squares. Suppose that the sum in @eq:anbv-bdh is $O(Qx \log x)$ for every $Q$, as the table suggests. By Cauchy's inequality the largest errors for $q \le Q$ then add up to $O(Q \sqrt{x \log x})$, and this is smaller than $x$ only for $Q < \sqrt x$. We meet the same barrier. And for one fixed class, such as $a = 1$, the mean square says nothing.
 

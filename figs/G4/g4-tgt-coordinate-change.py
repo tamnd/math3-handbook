@@ -37,10 +37,10 @@ ALT = ("A shaded sphere with a point p in the upper front. Through p pass a meri
 def coordinate_change(a):
     s = Scene(a)
     s.surface(S, color="series4", edge="series4", width=0.05, k=(0.3, 0.85))
-    s.curve([sphere(TH, t) for t in np.linspace(-math.pi / 2, math.pi / 2, 121)], color="series1", width=0.8)
-    s.curve([sphere(t, PH) for t in np.linspace(0, 2 * math.pi, 181)], color="series1", width=0.8)
+    s.curve([sphere(TH, t) for t in np.linspace(-math.pi / 2, math.pi / 2, 121)], color="series1", width=0.8, bias=0.2)
+    s.curve([sphere(t, PH) for t in np.linspace(0, 2 * math.pi, 181)], color="series1", width=0.8, bias=0.2)
     for e in np.eye(2):
-        s.curve([stereo_north_inv(U0 + t * e) for t in np.linspace(-6, 6, 241)], color="series2", width=0.8)
+        s.curve([stereo_north_inv(U0 + t * e) for t in np.linspace(-6, 6, 241)], color="series2", width=0.8, bias=0.2)
     s.draw()
     s = Scene(a)
     for d, col in ((D_TH, "series1"), (D_PH, "series1"), (D_U1, "series2"), (D_U2, "series2")):
@@ -50,5 +50,5 @@ def coordinate_change(a):
     a.label(P, "p", pos=-118, gap=7, halo=True)
     a.label(P + D_TH, r"\partial/\partial\theta", pos="right", color="series1", size="footnotesize")
     a.label(P + D_PH, r"\partial/\partial\phi", pos="above", color="series1", size="footnotesize")
-    a.label(P + D_U1, r"\partial/\partial u^1", pos="below left", color="series2", size="footnotesize")
-    a.label(P + D_U2, r"\partial/\partial u^2", pos="left", color="series2", size="footnotesize", halo=True)
+    a.label(P + D_U1, r"\partial/\partial u^1", pos="left", color="series2", size="footnotesize", halo=True)
+    a.label(P + D_U2, r"\partial/\partial u^2", pos="right", color="series2", size="footnotesize", halo=True)

@@ -45,7 +45,8 @@ assert ORD == [120, 60, 60]
 assert D1 == D2
 
 ALT = ("Three bars of heights 120, 60 and 60 for S_5, its derived subgroup A_5 and the derived subgroup of A_5, "
-       "which is A_5 again. A loop arrow on the last bar marks that the series is stuck and never reaches 1.")
+       "which is A_5 again. An arrow marked same leads to the last bar, and a note says that the series is stuck and "
+       "never reaches the trivial group.")
 
 NAME = [r"S_5", r"S_5' = A_5", r"A_5' = A_5"]
 COL = ["series1", "series2", "series2"]

@@ -39,9 +39,10 @@ t = (1, 0, 3, 2)
 assert {t[0], t[1]} == {0, 1} and {t[0], t[2]} != {0, 2}  # fixes the pair {1, 2}, moves the pair {1, 3}
 
 ALT = ("Two chains side by side, joined by double arrows. Left, from the bottom: S 4, A 4, V 4, Z mod 2 and 1, with "
-       "indices 2, 3, 2, 2. Right, from the bottom: K, K of d, K of theta 1, theta 2, theta 3, then the field with "
-       "s 1, then L. Beside the steps: the square root d of the discriminant of R; the cube root that solves R, "
-       "after omega; s 1 is the square root of minus theta 1; s 2 is the square root of minus theta 2.")
+       "indices 2, 3, 2, 2. Right, from the bottom: K, the fixed field of A 4, K of theta 1, theta 2, theta 3, then "
+       "the fixed field of Z mod 2, then L. Beside the steps: the square root of the discriminant of R; the cube "
+       "root that solves R, after omega; s 1 is the square root of minus theta 1; s 2 is the square root of minus "
+       "theta 2.")
 
 GROUPS = [r"S_4", r"A_4", r"V_4", r"\mathbb{Z}/2", r"1"]
 FIELDS = [r"K", r"L^{A_4}", r"L^{V_4} = K(\theta_1, \theta_2, \theta_3)", r"L^{\mathbb{Z}/2}", r"L"]

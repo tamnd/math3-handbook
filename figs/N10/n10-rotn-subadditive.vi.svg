@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.46pt" viewBox="0 0 378.1 162.46">
 <!-- figure n10-rotn-subadditive from figs/N10/n10-rotn-subadditive.py, function subadditive; fig:rotn-subadditive -->
-<metadata id="m3-figure">{"name": "n10-rotn-subadditive", "source": "figs/N10/n10-rotn-subadditive.py", "function": "subadditive", "labels": ["fig:rotn-subadditive"], "sha256": "ef36f923f9ba693ec0d33a2d684ad692e3443d80de2e71782a865d1cb26c5be3", "alt": "Two panels. Left: a shaded band around the line y = 0.28 n for n from 0 to 30, and inside it three rising staircase-like broken lines, the displacements of three points. Right: two sequences of dots against n from 1 to 60, one above and one below a dashed horizontal line at 0.28; both close in on the line."}</metadata>
+<metadata id="m3-figure">{"name": "n10-rotn-subadditive", "source": "figs/N10/n10-rotn-subadditive.py", "function": "subadditive", "labels": ["fig:rotn-subadditive"], "sha256": "3a17b8e69b7cdb22d605831b1eb101c950001928fd777bc67b960d79f00e0d2e", "alt": "Two panels. Left: a shaded band around the line y = 0.28 n for n from 0 to 30, and inside it three rising staircase-like broken lines, the displacements of three points. Right: two sequences of dots against n from 1 to 60, one above and one below a dashed horizontal line at 0.28; both close in on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -93,6 +93,7 @@
 <path clip-rule="nonzero" d="M 2.16 14 L 174 14 L 174 138 L 2.16 138 Z M 2.16 14 "/>
 </clipPath>
 </defs>
+<path fill="#f0f1f2" d="M 12.7 126.1 L 27.65 126.1 L 32.62 124.57 L 37.62 121.18 L 42.59 117.79 L 47.59 114.4 L 57.54 107.62 L 62.54 104.2 L 72.48 97.42 L 77.48 94.03 L 82.46 90.64 L 87.43 87.25 L 92.43 83.86 L 97.41 80.47 L 102.38 77.05 L 107.38 73.66 L 117.32 66.88 L 122.32 63.49 L 132.27 56.71 L 137.27 53.32 L 142.24 49.9 L 147.24 46.51 L 157.19 39.73 L 162.19 36.34 L 162.19 12.21 L 157.19 15.6 L 147.24 22.38 L 142.24 25.77 L 137.27 29.16 L 132.27 32.58 L 122.32 39.36 L 117.32 42.75 L 107.38 49.54 L 102.38 52.93 L 97.41 56.32 L 92.43 59.73 L 87.43 63.12 L 77.48 69.91 L 72.48 73.3 L 67.51 76.68 L 62.54 80.07 L 57.54 83.46 L 52.57 86.89 L 47.59 90.27 L 42.59 93.66 L 37.62 97.05 L 32.62 100.45 L 22.68 107.23 L 17.68 110.62 L 12.7 114.04 Z M 12.7 126.1 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 14.32 -123.96 L 166.71 -123.96 " transform="matrix(0.997, 0, 0, -0.997, -1.566, 2.55)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0.997, 0, 0, -0.997, 163.04, 126.1)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 14.32 -123.96 L 14.32 -5.47 " transform="matrix(0.997, 0, 0, -0.997, -1.566, 2.55)"/>
@@ -100,7 +101,6 @@
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0, -0.997, -0.997, 0, 12.702, 9.552)"/>
 </g>
-<path fill="#f0f1f2" d="M 12.7 126.1 L 27.65 126.1 L 32.62 124.57 L 37.62 121.18 L 42.59 117.79 L 47.59 114.4 L 57.54 107.62 L 62.54 104.2 L 72.48 97.42 L 77.48 94.03 L 82.46 90.64 L 87.43 87.25 L 92.43 83.86 L 97.41 80.47 L 102.38 77.05 L 107.38 73.66 L 117.32 66.88 L 122.32 63.49 L 132.27 56.71 L 137.27 53.32 L 142.24 49.9 L 147.24 46.51 L 157.19 39.73 L 162.19 36.34 L 162.19 12.21 L 157.19 15.6 L 147.24 22.38 L 142.24 25.77 L 137.27 29.16 L 132.27 32.58 L 122.32 39.36 L 117.32 42.75 L 107.38 49.54 L 102.38 52.93 L 97.41 56.32 L 92.43 59.73 L 87.43 63.12 L 77.48 69.91 L 72.48 73.3 L 67.51 76.68 L 62.54 80.07 L 57.54 83.46 L 52.57 86.89 L 47.59 90.27 L 42.59 93.66 L 37.62 97.05 L 32.62 100.45 L 22.68 107.23 L 17.68 110.62 L 12.7 114.04 Z M 12.7 126.1 "/>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 14.32 -123.96 L 19.31 -120.33 L 24.32 -115.23 L 29.31 -113.1 L 34.3 -110.41 L 39.32 -105.73 L 44.31 -102.16 L 49.32 -99.98 L 54.31 -96.55 L 59.3 -91.39 L 64.32 -89.18 L 69.31 -86.65 L 74.3 -82.29 L 79.31 -78.1 L 84.3 -75.97 L 89.29 -72.68 L 94.31 -67.52 L 99.3 -65.2 L 104.29 -62.79 L 109.31 -58.68 L 114.3 -54.09 L 119.29 -51.96 L 124.3 -48.84 L 129.29 -43.74 L 134.28 -41.22 L 139.3 -38.89 L 144.29 -35.01 L 149.3 -30.13 L 154.29 -28.03 L 159.28 -25.12 L 164.3 -20.15 " transform="matrix(0.997, 0, 0, -0.997, -1.566, 2.55)"/>
 </g>
@@ -173,6 +173,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.84 -104.8 L 221.81 -104.8 " transform="matrix(0.997, 0, 0, -0.997, -1.566, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.84 -62.87 L 221.81 -62.87 " transform="matrix(0.997, 0, 0, -0.997, -1.566, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.84 -20.95 L 221.81 -20.95 " transform="matrix(0.997, 0, 0, -0.997, -1.566, 2.55)"/>
+<path fill="#1d4ed8" d="M 221.38 12.02 C 221.38 11.46 220.94 11.02 220.39 11.02 C 219.84 11.02 219.39 11.46 219.39 12.02 C 219.39 12.56 219.84 13.01 220.39 13.01 C 220.94 13.01 221.38 12.56 221.38 12.02 Z M 221.38 12.02 "/>
 <path fill="#b45309" d="M 221.38 118.41 C 221.38 117.87 220.94 117.42 220.39 117.42 C 219.84 117.42 219.39 117.87 219.39 118.41 C 219.39 118.96 219.84 119.41 220.39 119.41 C 220.94 119.41 221.38 118.96 221.38 118.41 Z M 221.38 118.41 "/>
 <path fill="#1d4ed8" d="M 223.75 39.05 C 223.75 38.5 223.31 38.06 222.76 38.06 C 222.21 38.06 221.77 38.5 221.77 39.05 C 221.77 39.6 222.21 40.05 222.76 40.05 C 223.31 40.05 223.75 39.6 223.75 39.05 Z M 223.75 39.05 "/>
 <path fill="#b45309" d="M 223.75 109.26 C 223.75 108.71 223.31 108.27 222.76 108.27 C 222.21 108.27 221.77 108.71 221.77 109.26 C 221.77 109.81 222.21 110.25 222.76 110.25 C 223.31 110.25 223.75 109.81 223.75 109.26 Z M 223.75 109.26 "/>

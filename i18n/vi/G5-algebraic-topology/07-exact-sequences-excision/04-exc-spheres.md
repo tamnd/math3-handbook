@@ -1,7 +1,7 @@
 ---
 title: "Các mặt cầu"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/04-exc-spheres.md
-source_hash: "78a6fbe9"
+source_hash: "a0c44f30"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Hãy nhớ lại nón $C X = (X \times I) / (X \times \{ 1 \})$ và phép treo $S X$ của Chương 1 (@prop:htpy-cone-contractible, @prop:htpy-suspension-sphere). Ta xem $X$ là đáy $X \times \{ 0 \}$ của nón.
 
-::: proposition prop:exc-suspension (Phép treo dịch chuyển đồng điều)
+::: proposition prop:exc-suspension (Phép treo dịch chuyển đồng điều) {lean="none: Mathlib không có phép treo của một không gian"}
 Với mỗi không gian khác rỗng $X$ và mỗi $k$, $\tilde{H}_{k+1}(S X) \cong \tilde{H}_k(X)$.
 :::
 
@@ -22,7 +22,7 @@ $$ 0 \to H_{k+1}(C X, X) \xrightarrow{\partial} \tilde{H}_k(X) \to 0 , $$
 nên $\partial$ là một đẳng cấu.
 :::
 
-::: theorem thm:exc-spheres (Đồng điều của các mặt cầu)
+::: theorem thm:exc-spheres (Đồng điều của các mặt cầu) {lean="none: chứng minh cần định lý cắt bỏ, mà Mathlib không có"}
 Với $n \ge 0$, $\tilde{H}_k(S^n) \cong \mathbb{Z}$ khi $k = n$, và $\tilde{H}_k(S^n) = 0$ khi $k \ne n$.
 :::
 
@@ -34,7 +34,7 @@ Theo ngôn ngữ không rút gọn, $H_0(S^n) \cong H_n(S^n) \cong \mathbb{Z}$ v
 
 ## Định lý điểm bất động
 
-::: corollary cor:exc-brouwer (Định lý điểm bất động Brouwer)
+::: corollary cor:exc-brouwer (Định lý điểm bất động Brouwer) {lean="none: chứng minh cần đồng điều của các mặt cầu, mà thư viện này chưa phát biểu"}
 Cho $n \ge 1$.
 
 1. Không có phép co rút $r \colon D^n \to S^{n-1}$ nào.
@@ -52,7 +52,7 @@ Với $n = 1$, ý 2 là định lý giá trị trung gian, và với $n = 2$, n�
 
 N3, Chương 6, chứng minh rằng $\mathbb{R}$ và $\mathbb{R}^2$ không đồng phôi, vì $\mathbb{R}$ bỏ đi một điểm thì không liên thông. Nó để lại $\mathbb{R}^2$ và $\mathbb{R}^3$ cho tôpô đại số. Đồng điều hoàn tất lập luận: nó nhìn thấy mặt cầu $S^{n-1}$ bao quanh một điểm của $\mathbb{R}^n$.
 
-::: corollary cor:exc-invariance-dimension (Tính bất biến của số chiều)
+::: corollary cor:exc-invariance-dimension (Tính bất biến của số chiều) {lean="none: chứng minh cần đồng điều của các mặt cầu, mà thư viện này chưa phát biểu"}
 Cho $U \subseteq \mathbb{R}^m$ và $V \subseteq \mathbb{R}^n$ là các tập mở khác rỗng. Nếu $U$ và $V$ đồng phôi thì $m = n$. Nói riêng, $\mathbb{R}^m$ và $\mathbb{R}^n$ không đồng phôi khi $m \ne n$.
 :::
 

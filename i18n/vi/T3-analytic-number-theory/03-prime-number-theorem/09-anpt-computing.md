@@ -1,7 +1,7 @@
 ---
 title: "Tính π(x)"
 source: content/T3-analytic-number-theory/03-prime-number-theorem/09-anpt-computing.md
-source_hash: "2cc0728d"
+source_hash: "e6f5a2de"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ $$ \operatorname{li}(x) = \log \log x - \log \log 2 + \sum_{k = 1}^\infty \frac{
 Khác với @eq:anpt-li-expansion, chuỗi này hội tụ với mọi $x \ge 2$, và mọi số hạng của nó đều $\ge 0$, nên không có chữ số nào bị mất do triệt tiêu.
 
 ::: algorithm alg:anpt-li (Tích phân lôgarit)
-**Đầu vào:** một số thực $x \ge 2$ và số các số hạng $K$, chẳng hạn $K = 3 \log x + 50$.
+**Đầu vào:** một số thực $x \ge 2$ và số các số hạng $K$, chẳng hạn $K = \lceil 3 \log x \rceil + 50$.
 
 1. đặt $u = \log x$, $a = \log 2$, $r = 1$, $q = 1$ và $s = \log \frac ua$
 2. với $k = 1, \dots, K$

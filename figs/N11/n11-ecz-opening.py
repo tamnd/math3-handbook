@@ -73,5 +73,5 @@ def draw(one, two):
         c.path([(-1, -1), (1, -1), (1, 1), (-1, 1)], color="ink", width=0.8, closed=True)
     for p, s in (((1.09, 0), "0"), ((0, 1.09), "0"), ((1.09, 1.09), "2"), ((-1.09, 1.09), "-2")):
         one.label(p, s, pos="center", size="footnotesize")
-    for v, name in ((0.5, r"\frac12"), (0, "0"), (-0.5, r"-\frac12")):
-        two.label(polar(level(v, math.pi / 4), math.pi / 4), name, pos="center", size="scriptsize", halo=True)
+    for v, name in ((0.5, r"\frac12"), (0, "0")):
+        two.label((level(v, 0), 0), name, pos="right", size="scriptsize", gap=1.5)

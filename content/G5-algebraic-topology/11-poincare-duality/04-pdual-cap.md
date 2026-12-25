@@ -8,7 +8,7 @@ The cup product multiplies two cochains. The cap product lets a cochain act on a
 
 As in Section 10.2, for a singular simplex $\sigma \colon \Delta^n \to X$ we write $\sigma | [v_0, \ldots, v_p]$ for its front $p$-face and $\sigma | [v_p, \ldots, v_n]$ for its back $(n - p)$-face.
 
-::: definition def:pdual-cap (Cap product)
+::: definition def:pdual-cap (Cap product) {lean="none: the definition uses singular cochains, which Mathlib does not have"}
 Let $\varphi \in C^p(X; R)$ and let $\sigma$ be a singular $n$-simplex with $n \ge p$. The **cap product** of $\varphi$ and $\sigma$ is the chain
 $$ \varphi \frown \sigma = \varphi(\sigma | [v_0, \ldots, v_p]) \, \sigma | [v_p, \ldots, v_n] \in C_{n-p}(X; R) . $$ {#eq:pdual-cap}
 It extends linearly to a map $C^p(X; R) \times C_n(X; R) \to C_{n-p}(X; R)$.
@@ -23,7 +23,7 @@ The cap product of a $1$-cochain $\varphi$ with a $2$-simplex $\sigma$. The coch
 
 ## The boundary formula
 
-::: proposition prop:pdual-cap-boundary (The boundary of a cap product)
+::: proposition prop:pdual-cap-boundary (The boundary of a cap product) {lean="none: the statement uses the cap product, which this library has not defined yet"}
 For $\varphi \in C^p(X; R)$ and $\sigma \in C_n(X; R)$,
 $$ \partial (\varphi \frown \sigma) = (-1)^p \left( \varphi \frown \partial \sigma - \delta \varphi \frown \sigma \right) . $$ {#eq:pdual-cap-boundary}
 :::
@@ -45,7 +45,7 @@ The second form is the one that duality uses, with $A = M \setminus K$ for a com
 
 ## Naturality and the cup product
 
-::: proposition prop:pdual-cap-cup (Naturality and the cup product)
+::: proposition prop:pdual-cap-cup (Naturality and the cup product) {lean="none: the statement uses the cap product, which this library has not defined yet"}
 Let $f \colon X \to Y$ be a map, $\varphi \in C^p(Y; R)$, $\psi \in C^q(X; R)$ and $\sigma \in C_n(X; R)$.
 
 1. *Naturality.* $f_\sharp(f^\sharp \varphi \frown \sigma) = \varphi \frown f_\sharp \sigma$. So $f_*(f^* a \frown x) = a \frown f_* x$ for classes, and the same holds for maps of pairs in both relative forms.

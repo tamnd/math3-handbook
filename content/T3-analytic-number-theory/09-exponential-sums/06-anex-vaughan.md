@@ -53,7 +53,7 @@ With $\log m \; e(dm\alpha)$ in place of $e(dm\alpha)$ the bound gets the factor
 :::
 
 ::: proof
-By @lem:anex-geometric the inner sum is at most $\min(\frac Nd, \frac{1}{2 \lVert d\alpha \rVert})$. Use @lem:anex-sum-minima (b) with $X = N$ and $M = D$. For the factor $\log m$ use partial summation. If $|\sum_{m \le y} z_m| \le Z$ for all $y \le Y$, then $|\sum_{m \le Y} z_m \log m| \le 2 Z \log Y$, because $\log m$ grows from 0 to at most $\log Y$.
+By @lem:anex-geometric the inner sum is at most $\min(\frac Nd, \frac{1}{2 \lVert d\alpha \rVert})$ in absolute value. Use @lem:anex-sum-minima (b) with $X = N$ and $M = D$. For the factor $\log m$ use partial summation. If $|\sum_{m \le y} z_m| \le Z$ for all $y \le Y$, then $|\sum_{m \le Y} z_m \log m| \le 2 Z \log Y$, because $\log m$ grows from 0 to at most $\log Y$.
 :::
 
 ::: lemma lem:anex-type-two (Type II)
@@ -64,7 +64,7 @@ $$ \Big|\sum_{M < m \le 2M} \ \sum_{n \le N/m} a_m b_n \, e(mn\alpha) \Big|^2 \l
 ::: proof
 By the Cauchy-Schwarz inequality in $m$ the left side is at most
 $$ \sum_m |a_m|^2 \sum_{M < m \le 2M} \Big|\sum_{n \le N/m} b_n \, e(mn\alpha) \Big|^2 = \sum_m |a_m|^2 \sum_{n, n'} b_n \overline{b_{n'}} \sum_{m \in I(n, n')} e(m (n - n') \alpha) . $$
-Here $I(n, n')$ is the set of integers with $M < m \le \min(2M, \frac Nn, \frac{N}{n'})$. It is an interval, and this is all that the condition $mn \le N$ does. By @lem:anex-geometric the inner sum is at most $\min(M, \frac{1}{2 \lVert (n - n') \alpha \rVert})$. Now $|b_n b_{n'}| \le \frac12 |b_n|^2 + \frac12 |b_{n'}|^2$, and the bound is symmetric in $n$ and $n'$. So the triple sum is at most
+Here $I(n, n')$ is the set of integers with $M < m \le \min(2M, \frac Nn, \frac{N}{n'})$. It is an interval, and this is all that the condition $mn \le N$ does. By @lem:anex-geometric the inner sum is at most $\min(M, \frac{1}{2 \lVert (n - n') \alpha \rVert})$ in absolute value. Now $|b_n b_{n'}| \le \frac12 |b_n|^2 + \frac12 |b_{n'}|^2$, and the bound is symmetric in $n$ and $n'$. So the triple sum is at most
 $$ \sum_n |b_n|^2 \cdot \max_n \sum_{n' \le N/M} \min\Big( M, \frac{1}{2 \lVert (n - n') \alpha \rVert} \Big) \le \sum_n |b_n|^2 \Big( \frac{N}{Mq} + 1 \Big) (3M + q \log 8q) $$
 by @lem:anex-sum-minima (a). Multiply out and use $\log 8q \ge 1$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Đồng điều địa phương và định lý bất biến miền"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/06-exc-invariance.md
-source_hash: "cbec559a"
+source_hash: "3cb65c63"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Đồng điều địa phương
 
-::: definition def:exc-local-homology (Đồng điều địa phương)
+::: definition def:exc-local-homology (Đồng điều địa phương) {lean="none: định nghĩa dùng đồng điều tương đối, mà Mathlib không có"}
 Cho $X$ là một không gian và $x \in X$. Các **nhóm đồng điều địa phương** của $X$ tại $x$ là các nhóm $H_n(X, X \setminus \{ x \})$, mà ta viết là $H_n(X, X - x)$.
 :::
 
@@ -24,7 +24,7 @@ Một phép đồng phôi $f \colon X \to Y$ biến cặp $(X, X - x)$ lên $(Y,
 
 Gọi $\mathbb{H}^n = \{ y \in \mathbb{R}^n : y_n \ge 0 \}$ là nửa không gian đóng, với siêu phẳng biên $y_n = 0$.
 
-::: proposition prop:exc-manifold-local (Đồng điều địa phương của một đa tạp)
+::: proposition prop:exc-manifold-local (Đồng điều địa phương của một đa tạp) {lean="none: phát biểu dùng đồng điều tương đối, mà Mathlib không có"}
 Cho $X$ là một không gian Hausdorff, $x \in X$ và $n \ge 1$.
 
 1. Nếu $x$ có một lân cận mở đồng phôi với $\mathbb{R}^n$ thì $H_k(X, X - x)$ bằng $\mathbb{Z}$ khi $k = n$ và bằng $0$ khi $k \ne n$.
@@ -40,7 +40,7 @@ các nhóm ở hai đầu bằng $0$, vì $\mathbb{R}^n$ co rút được. Vậy
 
 Một đa tạp $n$ chiều có biên là một không gian Hausdorff $M$ trong đó mỗi điểm có một lân cận mở đồng phôi với một tập con mở của $\mathbb{H}^n$. Một điểm là điểm trong nếu có một phép đồng phôi như vậy gửi nó tới một điểm với $y_n > 0$, và là điểm biên nếu có một phép đồng phôi như vậy gửi nó tới một điểm với $y_n = 0$. G4 Mục 1.7 dùng hệ quả sau để định nghĩa biên.
 
-::: corollary cor:exc-boundary (Biên được định nghĩa tốt)
+::: corollary cor:exc-boundary (Biên được định nghĩa tốt) {lean="none: chứng minh cần đồng điều địa phương, mà Mathlib không có"}
 Cho $M$ là một đa tạp $n$ chiều có biên, $n \ge 1$. Không có điểm nào của $M$ vừa là điểm trong vừa là điểm biên. Một phép đồng phôi giữa các đa tạp có biên gửi các điểm biên lên các điểm biên.
 :::
 
@@ -52,7 +52,7 @@ Tại một điểm trong, một quả cầu mở nhỏ quanh điểm ảnh nằ
 
 ## Mặt cầu và đĩa bên trong một mặt cầu
 
-::: proposition prop:exc-complements (Phần bù của một đĩa hoặc một mặt cầu)
+::: proposition prop:exc-complements (Phần bù của một đĩa hoặc một mặt cầu) {lean="none: chứng minh cần dãy Mayer-Vietoris, mà Mathlib không có"}
 Cho $n \ge 1$.
 
 1. Với mỗi phép nhúng $h \colon I^k \to S^n$, tập $S^n \setminus h(I^k)$ có $\tilde{H}_i = 0$ với mọi $i$.
@@ -70,7 +70,7 @@ Với $k = 1$ và $n = 3$, phần bù của mỗi nút trong $S^3$ có đồng �
 
 ## Định lý Jordan-Brouwer
 
-::: theorem thm:exc-jordan-brouwer (Định lý tách Jordan-Brouwer)
+::: theorem thm:exc-jordan-brouwer (Định lý tách Jordan-Brouwer) {lean="none: chứng minh cần dãy Mayer-Vietoris, mà Mathlib không có"}
 Cho $n \ge 1$, và cho $h \colon S^{n-1} \to S^n$ là một phép nhúng, với ảnh $C$. Khi đó $S^n \setminus C$ có đúng hai thành phần liên thông đường. Chúng là các tập mở, và $C$ là biên của mỗi thành phần.
 :::
 
@@ -86,7 +86,7 @@ Nếu $C$ bỏ sót một điểm của $S^n$ thì bỏ điểm này đi ta đư
 
 ## Định lý bất biến miền
 
-::: theorem thm:exc-invariance-domain (Định lý bất biến miền)
+::: theorem thm:exc-invariance-domain (Định lý bất biến miền) {lean="none: Mathlib không có định lý bất biến miền"}
 Cho $U \subseteq \mathbb{R}^n$ là tập mở, và cho $f \colon U \to \mathbb{R}^n$ liên tục và đơn ánh. Khi đó $f(U)$ là tập mở, và $f$ là một phép đồng phôi từ $U$ lên $f(U)$.
 :::
 

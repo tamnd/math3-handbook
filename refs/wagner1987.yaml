@@ -1,0 +1,12 @@
+key: wagner1987
+type: article
+authors: [Klaus W. Wagner]
+title: "More complicated questions about maxima and minima, and some closures of NP"
+venue: "Theoretical Computer Science"
+volume: "51"
+number: "1-2"
+pages: 53-80
+year: 1987
+doi: 10.1016/0304-3975(87)90049-1
+open: false
+note: Studies the classes with few questions to NP and their complete problems.

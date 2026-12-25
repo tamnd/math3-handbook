@@ -6,7 +6,7 @@ Chapter 1 proved that a connected finite graph has the homotopy type of a wedge 
 
 ## Graphs and trees
 
-::: definition def:svk-graph (Graph)
+::: definition def:svk-graph (Graph) {lean="none: this library has no graphs as spaces yet"}
 A **topological graph** $X$ is given by a set $X^0$ of vertices, a set $E$ of edges, and for each edge $e$ a start and an end in $X^0$, which may be equal. As a space, $X$ is a quotient of the disjoint union of $X^0$ and of one copy $I_e$ of $I$ for each edge. In it, $0 \in I_e$ is glued to the start of $e$ and $1 \in I_e$ to its end. The image of $I_e$ is the closed edge $e$.
 :::
 
@@ -14,13 +14,13 @@ By the definition of the quotient topology, a set $W \subseteq X$ is open exactl
 
 A *tree* is a connected graph in which no closed walk of positive length runs through distinct edges, as in Chapter 1. A finite tree is contractible (@lem:htpy-tree). A tree with infinitely many edges is contractible too. The induction of @lem:htpy-tree no longer ends, and @exr:svk-tree-contractible gives another proof, for all trees [@hatcher2002, Section 1.A].
 
-::: definition def:svk-maximal-tree (Maximal tree)
+::: definition def:svk-maximal-tree (Maximal tree) {lean="none: Mathlib has spanning trees only for simple graphs"}
 A **maximal tree** of a graph $X$ is a subgraph that is a tree and contains every vertex of $X$.
 :::
 
 A tree $T$ in $X$ that contains every vertex is maximal among the subgraphs of $X$ that are trees. An edge of $X$ outside $T$ has both its ends in $T$, so adding it to $T$ makes a closed walk through distinct edges. The converse is the next lemma, which also proves that maximal trees exist.
 
-::: lemma lem:svk-maximal-tree (Maximal trees exist)
+::: lemma lem:svk-maximal-tree (Maximal trees exist) {lean="none: Mathlib has spanning trees only for simple graphs"}
 Each connected graph $X$ has a maximal tree.
 :::
 
@@ -38,7 +38,7 @@ A graph with $5$ vertices and $7$ edges. The four thick edges form a maximal tre
 
 Let $X$ be a connected graph, $T$ a maximal tree and $x_0$ a vertex. For each edge $e$ outside $T$ let $\gamma_e$ be the following loop at $x_0$. It runs in $T$ to the start of $e$, then along $e$, and then in $T$ back from the end of $e$ to $x_0$. The paths in $T$ are unique up to homotopy with fixed ends. Indeed, $T$ is contractible (@exr:svk-tree-contractible), so its group is trivial (@thm:fgrp-homotopy-invariance). For two paths $p$ and $p'$ in $T$ with the same ends, the loop $p \cdot \bar{p}'$ is nullhomotopic, so $p \simeq p'$. Thus the class $[\gamma_e]$ depends only on $e$.
 
-::: theorem thm:svk-graph-free (The group of a graph is free)
+::: theorem thm:svk-graph-free (The group of a graph is free) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 Let $X$ be a connected graph with a maximal tree $T$. Then $\pi_1(X, x_0)$ is the free group with the basis $[\gamma_e]$, for the edges $e$ of $X$ that are not in $T$.
 :::
 
@@ -50,7 +50,7 @@ For each edge $e$ outside $T$ let $A_e = N(T \cup e) = N(T) \cup e$. These sets 
 
 This is the proof that A3 promised in its notes: the fundamental group of a graph is free.
 
-::: corollary cor:svk-graph-rank (The rank of a graph)
+::: corollary cor:svk-graph-rank (The rank of a graph) {lean="none: the proof needs the group of a graph, which this library has not stated yet"}
 A connected finite graph with $V$ vertices and $E$ edges has the group $F_{E - V + 1}$. Two connected finite graphs have the same homotopy type exactly when they have the same number $E - V$.
 :::
 
@@ -60,7 +60,7 @@ A maximal tree has $V - 1$ edges, so $E - V + 1$ edges lie outside it, and @thm:
 
 The graph of @fig:svk-maximal-tree has $7 - 5 + 1 = 3$ free generators. The complete graph on $4$ vertices has $E = 6$ and $V = 4$, so its group is $F_3$. The theta graph has $E = 3$ and $V = 2$, and its group is $F_2$, in agreement with @ex:svk-figure-eight.
 
-::: definition def:svk-bouquet (Bouquet of circles)
+::: definition def:svk-bouquet (Bouquet of circles) {lean="none: Mathlib has no bouquet of circles"}
 The **bouquet of circles** indexed by a set $J$ is the wedge $\bigvee_{j \in J} S^1$. As a graph it has one vertex and one edge for each $j \in J$, with both ends at the vertex.
 :::
 

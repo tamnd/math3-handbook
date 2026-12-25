@@ -31,8 +31,8 @@ COUNTS = laps(MU, 4)
 assert COUNTS == [2, 4, 8, 14] == [grid_laps(n) for n in NS]
 
 ALT = ("Four unit squares side by side, each with the dashed diagonal and the graph of an iterate of the map: one "
-       "hump for n = 1, two for n = 2, four for n = 3 and seven humps of uneven height for n = 4, labelled with "
-       "the lap numbers 2, 4, 8 and 14.")
+       "hump for n = 1, two for n = 2, four for n = 3 and seven humps of the same height, with valleys of uneven "
+       "depth, for n = 4, labelled with the lap numbers 2, 4, 8 and 14.")
 
 
 @figure("n10-chao-laps", size=(FULL, 1.55), panels=4, alt=ALT)
