@@ -92,10 +92,10 @@ The volumes with the most dependents (volumes that have them in their prerequisi
 
 The largest prerequisite closures, in pages (the honest size of the road to a volume):
 
-- X12 Quantum Topology: 75 volumes, 28,840 pages before it.
-- X14 Arithmetic Quantum Chaos: 74 volumes, 28,190 pages before it.
-- X4 Geometric Langlands: 71 volumes, 27,190 pages before it.
-- X3 The Langlands Program: 65 volumes, 24,490 pages before it.
-- X11 Combinatorial Hodge Theory: 64 volumes, 23,990 pages before it.
+- X12 Quantum Topology: 75 volumes, 29,128 pages before it.
+- X14 Arithmetic Quantum Chaos: 74 volumes, 28,560 pages before it.
+- X4 Geometric Langlands: 71 volumes, 27,425 pages before it.
+- X3 The Langlands Program: 65 volumes, 24,725 pages before it.
+- X7 Topological Field Theory: 64 volumes, 24,159 pages before it.
 
-The longest chain sets the pace of the writing. A university volume is not released before its university prerequisites, so the 13 university volumes of the chain (F1 to X12) need 13 releases in sequence. The pilot is the one exception: A2 is released before F1 and N1, and its references to them stay open promises (C009) until phase 2. The edges from S24 to A1, F1 and G24 carry no Lean import and do not order the writing ([lean.md](../../lean.md)): the school track and the university track run in parallel (phases.md). The dependents column sets the order inside a phase: F1, A1 and N1 first, as more than 250 volumes stand on each. The closure sizes are the honest promise to a reader who starts from zero: about 28,000 pages lie before the deepest research volumes.
+The longest chain sets the pace of the writing. A university volume is not released before its university prerequisites, so the 13 university volumes of the chain (F1 to X12) need 13 releases in sequence. The pilot is the one exception: A2 is released before F1 and N1, and its references to them stay open promises (C009) until phase 2. The edges from S24 to A1, F1 and G24 carry no Lean import and do not order the writing ([lean.md](../../lean.md)): the school track and the university track run in parallel (phases.md). The dependents column sets the order inside a phase: F1, A1 and N1 first, as more than 250 volumes stand on each. The closure sizes are the honest promise to a reader who starts from zero: more than 28,000 pages lie before the deepest research volumes.

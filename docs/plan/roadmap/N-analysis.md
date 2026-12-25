@@ -8,24 +8,24 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | --- | --- | --- | --- | --- | --- |
 | N1 | Calculus | undergraduate | 1 | F1 | 550 |
 | N2 | Multivariable Calculus | undergraduate | 1 | N1, A1 | 500 |
-| N3 | Real Analysis | undergraduate | 2 | N1 | 450 |
-| N4 | Ordinary Differential Equations | undergraduate | 2 | N2, N3, A2 | 400 |
+| N3 | Real Analysis | undergraduate | 2 | N1 | 464 |
+| N4 | Ordinary Differential Equations | undergraduate | 2 | N2, N3, A2 | 427 |
 | N5 | Complex Analysis | undergraduate | 2 | N2, N3 | 450 |
 | N6 | Measure | undergraduate | 3 | N2, G1 | 450 |
 | N7 | Functional Analysis | undergraduate | 3 | N6, A2 | 450 |
 | N8 | Fourier Analysis | undergraduate | 4 | N5, N7 | 400 |
 | N9 | Partial Differential Equations | undergraduate | 4 | N4, N8 | 450 |
-| N10 | Dynamical Systems | undergraduate | 3 | N4, G1 | 400 |
+| N10 | Dynamical Systems | undergraduate | 3 | N4, G1 | 429 |
 | N11 | Elliptic Equations | graduate | | N9 | 500 |
-| N12 | Spectral Theory | graduate | | N8 | 400 |
-| N13 | Harmonic Analysis | graduate | | N8 | 450 |
+| N12 | Spectral Theory | graduate | | N8 | 413 |
+| N13 | Harmonic Analysis | graduate | | N8 | 475 |
 | N14 | Operator Algebras | graduate | | N12 | 450 |
 | N15 | Several Complex Variables | graduate | | N5, N7, G4 | 400 |
 | N16 | Ergodic Theory | graduate | | N10, N7, P3 | 400 |
-| N17 | Calculus of Variations | graduate | | N11 | 400 |
+| N17 | Calculus of Variations | graduate | | N11, C8 | 400 |
 | N18 | Nonlinear Dispersive and Wave Equations | research | | N22 | 450 |
 | N19 | Microlocal Analysis | graduate | | N11, N13, G4 | 400 |
-| N20 | Geometric Measure Theory | graduate | | N11, G4 | 400 |
+| N20 | Geometric Measure Theory | graduate | | N11, G4 | 530 |
 | N21 | Optimal Transport | research | | N17, P3, G8 | 400 |
 | N22 | Evolution Equations | graduate | | N11, N13 | 450 |
 | N23 | Special Functions, Asymptotics and Approximation | graduate | | N4, N8 | 450 |
@@ -59,7 +59,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N51 | Amenability and Property (T) | research | | N26 | 350 |
 | N52 | Harmonic Measure and Rectifiability | research | | N20, N29 | 400 |
 
-Totals: 52 volumes, 21,750 pages; by level: undergraduate 10 volumes, 4,500 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,300 pages; year 3: 3 volumes, 1,300 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,200 pages; research 25 volumes, 10,050 pages.
+Totals: 52 volumes, 21,988 pages; by level: undergraduate 10 volumes, 4,570 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,341 pages; year 3: 3 volumes, 1,329 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,368 pages; research 25 volumes, 10,050 pages.
 
 ## Undergraduate
 
@@ -120,7 +120,7 @@ slug: real-analysis
 level: undergraduate
 year: 2
 prereqs: [N1]
-pages: 450
+pages: 464
 msc: [26A, 54E, 46B]
 status: released
 ```
@@ -144,7 +144,7 @@ slug: ordinary-differential-equations
 level: undergraduate
 year: 2
 prereqs: [N2, N3, A2]
-pages: 400
+pages: 427
 msc: [34A, 34B, 34C, 34D]
 status: released
 ```
@@ -288,7 +288,7 @@ slug: dynamical-systems
 level: undergraduate
 year: 3
 prereqs: [N4, G1]
-pages: 400
+pages: 429
 msc: [37B, 37C, 37E, 37G]
 status: released
 ```
@@ -338,7 +338,7 @@ title: Spectral Theory
 slug: spectral-theory
 level: graduate
 prereqs: [N8]
-pages: 400
+pages: 413
 msc: [47A, 47B, 81Q, 35P]
 status: writing
 ```
@@ -363,7 +363,7 @@ title: Harmonic Analysis
 slug: harmonic-analysis
 level: graduate
 prereqs: [N8]
-pages: 450
+pages: 475
 msc: [42B, 42A]
 status: writing
 ```
@@ -513,7 +513,7 @@ title: Geometric Measure Theory
 slug: geometric-measure-theory
 level: graduate
 prereqs: [N11, G4]
-pages: 400
+pages: 530
 msc: [28A, 26B, 49Q]
 status: writing
 ```
@@ -1398,3 +1398,4 @@ Classes 39, 40 and 44 are the thinnest. Class 39 has two chapters in N25 (linear
 - **Homogeneous dynamics.** X8 Homogeneous Dynamics stays on shelf X. This shelf does not repeat it; N42 treats the smooth side of rigidity and points to X8.
 - **Overlap with shelf G.** N34 Minimal Surfaces and Min-Max Theory overlaps G20 Geometric Analysis, which covers minimal surfaces with mean curvature flow and Ricci flow. N34 is the home of min-max theory and the regularity of minimal hypersurfaces; G20 should point to it. N28 Index Theory and the class 58 split follow the agreed line: this shelf covers elliptic operators and index theory, shelf G the topology and geometry of manifolds.
 - **Dropped.** No old code is dropped.
+- **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: N3 464 (was 450), N4 427 (was 400), N10 429 (was 400), N12 413 (was 400), N13 475 (was 450), N20 530 (was 400).

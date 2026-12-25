@@ -56,7 +56,7 @@ S22 Statistics is not on this list: it is not needed for the university volumes,
 | S4 | Big Numbers | elementary | 3, 4 | S3 | 200 |
 | S5 | Fractions | elementary | 3, 4, 5 | S4 | 220 |
 | S6 | Decimals and Percent | elementary | 4, 5 | S5 | 200 |
-| S7 | Shapes, Area and Volume | elementary | 3, 4, 5 | S6 | 220 |
+| S7 | Shapes, Area and Volume | elementary | 3, 4, 5 | S6 | 226 |
 | S8 | Patterns, Rules and Data | elementary | 5 | S7 | 180 |
 | S9 | Ratio and Rate | middle | 6, 7 | S8 | 260 |
 | S10 | Integers and Rational Numbers | middle | 6, 7 | S8 | 240 |
@@ -75,7 +75,7 @@ S22 Statistics is not on this list: it is not needed for the university volumes,
 | S23 | Vectors and Complex Numbers | high | 11, 12 | S19, S20 | 320 |
 | S24 | Precalculus | high | 12 | S21, S23 | 340 |
 
-Totals: 24 volumes, 6,440 pages; by level: elementary 8 volumes, 1,540 pages; middle 6 volumes, 1,640 pages; high 10 volumes, 3,260 pages.
+Totals: 24 volumes, 6,446 pages; by level: elementary 8 volumes, 1,546 pages; middle 6 volumes, 1,640 pages; high 10 volumes, 3,260 pages.
 
 The graph is a chain through the elementary years (S1 to S8). In the middle years it splits into number (S9, S10), algebra and geometry (S11, S12) and data (S13), and joins again at S14. In high school, S15 opens two lines, geometry (S16) and functions (S17, S18, S20), which meet in trigonometry (S19) and in vectors and complex numbers (S23); counting (S21) and S23 meet in S24. S22 branches off S21 and is not in the closure of S24.
 
@@ -246,7 +246,7 @@ slug: shapes-area-and-volume
 level: elementary
 grades: [3, 4, 5]
 prereqs: [S6]
-pages: 220
+pages: 226
 msc: [97G]
 status: released
 ```
@@ -756,6 +756,7 @@ The first roadmap had no school shelf: all 24 volumes of shelf S are new, with t
 1. **The anchors.** Volumes of other shelves that name `SCHOOL_MIDDLE` take `S14`, and those that name `SCHOOL_HIGH` take `S24` (section Anchors).
 2. **One concept, one home (D5).** Four concepts are met at school and again in a first-year volume: function (S14, S17; F1 chapter 5), proof by induction and sigma notation (S20; F1 chapter 7), the binomial theorem (S21; F1 chapter 7), and the number e and limits of sequences (S18, S20, S24; N1). The S volumes treat the limit informally and point to N1; for function, induction and the binomial theorem the concept registry must choose one home, either the S volume (then F1 recalls it and adds the formal proof) or F1 (then the S volume is a first meeting that the registry marks as informal).
 3. **Statistics outside the capstone.** S22 Statistics is not in the closure of S24, because no university volume of the first year needs it and P2 Statistics builds its subject again from P1. It stays on the shelf because every school curriculum of the Standards table teaches it.
+4. **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: S7 226 (was 220).
 
 ## Anchors
 
