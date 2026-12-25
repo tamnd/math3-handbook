@@ -2,7 +2,11 @@
 title: "The Itô integral"
 ---
 
-A Brownian path has infinite variation on every interval, so $\int_0^t H_s \, dB_s$ is not a Stieltjes integral path by path. Sums of the form $\sum H(s_k)(B(t_{k+1}) - B(t_k))$ still converge in probability, but the limit depends on where the point $s_k$ lies in $[t_k, t_{k+1}]$. Itô's choice is the left end. With it the integral of a bounded process is a martingale, and its second moment is given by an isometry.
+A Brownian path has infinite variation on every interval, so $\int_0^t H_s \, dB_s$ is not a Stieltjes integral path by path. Sums of the form $\sum H(s_k)(B(t_{k+1}) - B(t_k))$ still converge in probability, but the limit depends on where the point $s_k$ lies in $[t_k, t_{k+1}]$. For $H = B$ on one path, the sums with the left end, the midpoint and the right end settle at three different values (@fig:itoi-three-sums). Itô's choice is the left end. With it the integral of a bounded process is a martingale, and its second moment is given by an isometry.
+
+::: figure fig:itoi-three-sums {fig=p6-itoi-three-sums width=0.95}
+(a) The path of @ex:itoi-three-sums on $[0, 1]$, with $B_1 = -0.0520$. (b) The left, middle and right sums against the number $n$ of intervals, for the divisors $n$ of $1000$ from $10$ on, with the three limits of @eq:itoi-three-limits as horizontal lines.
+:::
 
 This chapter builds the integral in four steps. Section 2.2 integrates step processes against a martingale of $\mathbb{H}^2$. Section 2.3 extends the integral to all of $L^2(M)$ by density, and characterizes $H \cdot M$ by its covariation with every $N \in \mathbb{H}^2$. Section 2.4 proves the rules of calculation, and Section 2.5 passes to locally bounded integrands and to continuous semimartingales by stopping. Section 2.6 studies deterministic integrands, which give Gaussian processes, and Section 2.7 defines the Stratonovich integral, which takes the midpoint.
 
