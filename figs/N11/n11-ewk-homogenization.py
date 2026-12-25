@@ -35,9 +35,9 @@ assert GAP[0] > 1.5 * GAP[1] > 2.25 * GAP[2]
 assert abs(limit(0.5) - 0.078125) < 1e-12
 
 ALT = ("Two panels over x from 0 to 1. (a) Three wavy arches with smaller and smaller waves follow a smooth arch "
-       "with the top at 0.078. A dashed arch with the top at 0.05 lies below them. (b) A curve that jumps up and "
-       "down between two falling lines eight times, and the straight line of the limit between them. All pass near 0"
-       " at x = 0.5.")
+       "with the top at 0.078. A dashed arch with the top at 0.05 lies below the smooth arch; near the right end the "
+       "wavy arches go below the dashed one for a short way. (b) A curve that jumps up and down between two falling "
+       "lines eight times, and the straight line of the limit between them. All pass near 0 at x = 0.5.")
 XS = [i / 100 for i in range(101)]
 
 

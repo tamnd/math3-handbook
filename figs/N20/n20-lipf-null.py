@@ -51,9 +51,10 @@ A, B = G[1][8]                                 # the first interval of G_2 in th
 assert math.isclose(A, 2 / 3 - E / 81)
 PART = [(x, y) for x, y in GRAPH if A - 0.0035 <= x <= B + 0.0035]
 PART = [(A - 0.0035, height(A - 0.0035))] + PART + [(B + 0.0035, height(B + 0.0035))]
-ALT = ("Two panels. (a) Three rows of intervals. The first is one interval, the second has 16 short intervals in four groups, "
-       "and the third has 256 very short ones, which look like dust. (b) A falling graph with 16 short steps upward. A frame "
-       "shows one step enlarged: there the graph rises, with 16 short steps downward.")
+ALT = ("Two panels. (a) Three rows of intervals. The first is one interval, the second has 16 short intervals in "
+       "four groups, and the third has 256 very short ones, which look like groups of thin lines. (b) A falling "
+       "graph with 16 short steps upward. A frame shows one step enlarged: there the graph rises, with 16 short "
+       "steps downward.")
 
 
 @figure("n20-lipf-null", size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

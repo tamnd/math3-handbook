@@ -36,7 +36,7 @@ for i in range(3):
         assert not any(inside(BLOBS[j], p) for p in outline(BLOBS[i], 1.0))
         assert not any(inside(BLOBS[i], p) for p in outline(BLOBS[j], 1.0))
 ALT = ("Three separate shaded blobs with dashed outlines, labelled C_1 (large, on the left), C_2 and C_3 (small, on "
-       "the right). Inside C_1 a coloured curve joins two dots.")
+       "the right). Inside C_1 a black curve joins two dots.")
 
 
 @figure("g1-tcon-open-set", size=(FULL * 0.8, 2.0), alt=ALT)

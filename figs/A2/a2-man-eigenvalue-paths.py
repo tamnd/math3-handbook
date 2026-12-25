@@ -52,10 +52,10 @@ assert abs(END[0] - END[1].conjugate()) < 0.05
 MEET = TS[next(k for k in range(len(TS)) if abs(PATHS[0][k].imag) > 0.05)]
 assert 0.93 < MEET < 0.96
 
-ALT = ("Four shaded discs in the complex plane: two overlapping discs centred at 0 and 1.8 on the real axis, a disc "
-       "at 4.5 + 1.2i and a disc at 1.5 - 2.5i. From each centre a curve runs to an eigenvalue. The curves from 0 "
-       "and 1.8 move towards each other along the real axis, nearly meet near 0.9 and turn up and down as an almost conjugate pair. "
-       "The other two curves are short and stay inside their own discs.")
+ALT = ("Four discs in the complex plane, drawn as circles: two overlapping discs centred at 0 and 1.8 on the real "
+       "axis, a disc at 4.5 + 1.2i and a disc at 1.5 - 2.5i. From each centre a curve runs to an eigenvalue. The "
+       "curves from 0 and 1.8 move towards each other along the real axis, nearly meet near 0.9 and turn up and down "
+       "as an almost conjugate pair. The other two curves are short and stay inside their own discs.")
 
 
 @figure("a2-man-eigenvalue-paths", size=(FULL, 2.6), alt=ALT)

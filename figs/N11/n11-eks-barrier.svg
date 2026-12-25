@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.9pt" height="161.51pt" viewBox="0 0 312.9 161.51">
 <!-- figure n11-eks-barrier from figs/N11/n11-eks-barrier.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "n11-eks-barrier", "source": "figs/N11/n11-eks-barrier.py", "function": "draw", "labels": [], "sha256": "f68e3bcf708167557c8bde10bfedf7dc95a4a038dc662929ca552a34db09e201", "alt": "Two falling curves over the radius from 0 to 2.83 on a logarithmic scale. One starts near 1000 and one near 90000. Both pass through height 2 at the radius 2.12 and fall to 0 at the radius 2.83. A dashed vertical line at 1/4 shows where the curves change their formula."}</metadata>
+<metadata id="m3-figure">{"name": "n11-eks-barrier", "source": "figs/N11/n11-eks-barrier.py", "function": "draw", "labels": [], "sha256": "0738734c5ffd294c54c374efc9c1df2114a8fdf0d2e5abb1f249bdc22819293c", "alt": "Two falling curves over the radius from 0 to 2.83 on a logarithmic scale. One starts near 1000 and one near 90000. Both pass through height 2 at the radius 2.12 and fall to 0 at the radius 2.83. A dashed vertical line at 1/4 shows where the curves change their formula."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,41 +181,41 @@
 <use xlink:href="#glyph-2-0" x="156.2" y="123.899"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="69.621" y="99.975"/>
+<use xlink:href="#glyph-2-7" x="69.621" y="104.751"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="73.022" y="101.643"/>
+<use xlink:href="#glyph-1-0" x="73.022" y="106.42"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="76.29" y="99.975"/>
-<use xlink:href="#glyph-2-7" x="80.461" y="99.975"/>
+<use xlink:href="#glyph-2-8" x="76.29" y="104.751"/>
+<use xlink:href="#glyph-2-7" x="80.461" y="104.751"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="83.862" y="101.643"/>
+<use xlink:href="#glyph-1-6" x="83.862" y="106.42"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="89.338" y="99.975"/>
+<use xlink:href="#glyph-2-6" x="89.338" y="104.751"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="96.688" y="99.975"/>
+<use xlink:href="#glyph-2-4" x="96.688" y="104.751"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-2-7" x="88.248" y="70.452"/>
+<use xlink:href="#glyph-2-7" x="89.52" y="69.181"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-1-0" x="91.649" y="72.121"/>
+<use xlink:href="#glyph-1-0" x="92.921" y="70.849"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-2-8" x="94.917" y="70.452"/>
-<use xlink:href="#glyph-2-7" x="99.089" y="70.452"/>
+<use xlink:href="#glyph-2-8" x="96.189" y="69.181"/>
+<use xlink:href="#glyph-2-7" x="100.36" y="69.181"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-1-6" x="102.49" y="72.121"/>
+<use xlink:href="#glyph-1-6" x="103.761" y="70.849"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-2-6" x="107.965" y="70.452"/>
+<use xlink:href="#glyph-2-6" x="109.236" y="69.181"/>
 </g>
 <g fill="#962c6a">
-<use xlink:href="#glyph-2-0" x="115.315" y="70.452"/>
+<use xlink:href="#glyph-2-0" x="116.587" y="69.181"/>
 </g>
 </svg>

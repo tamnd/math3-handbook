@@ -1,0 +1,5 @@
+# The labels of figs/N20/n20-scon-cone.py in Vietnamese.
+'(a)~the profile': '(a)~biên dạng'
+'(b)~two circles over the marked point': '(b)~hai đường tròn trên điểm được đánh dấu'
+alt:
+  n20-scon-cone: "Hai hình con. (a) Một góc phần tư với các tọa độ |x| và |y|. Nón là đường chéo, và nó gặp phần tư của đường tròn đơn vị tại một điểm được đánh dấu. Miền ở trên đường chéo được tô màu và có chữ E. (b) Hai đường tròn có cùng bán kính 1 trên căn bậc hai của 2, một đường trong mặt phẳng của x và một đường trong mặt phẳng của y."

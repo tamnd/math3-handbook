@@ -1,0 +1,4 @@
+# Labels and alt text of figs/T8/t8-drot-counting.py in Vietnamese.
+'share': 'tỉ lệ'
+alt:
+  t8-drot-counting: "Một đồ thị theo m từ 1 đến 40 với trục đứng lôgarit từ 0.01 đến 1. Các điểm là các tỉ lệ. Chúng giảm từ 0.45 tại m = 1 xuống 0.024 tại m = 40. Đường cong liền nét exp(-m/50) giảm chậm xuống 0.45. Đường cong nét đứt 10/m bắt đầu từ 1 tại m = 10 và giảm xuống 0.25. Mọi điểm đều nằm dưới cả hai đường cong."

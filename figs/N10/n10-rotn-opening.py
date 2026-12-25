@@ -30,9 +30,10 @@ for (p, q), want in (((1, 2), 0.0740), ((1, 3), 0.0306), ((2, 5), 0.0102)):
 inside = (W > STEPS[(1, 2)][0] + 1e-3) & (W < STEPS[(1, 2)][1] - 1e-3)
 assert np.all(np.abs(R[inside] - 0.5) < 1 / N)
 
-ALT = ("A nondecreasing staircase from (0, 0) to (1, 1) below the dashed diagonal on the left half and above it on "
-       "the right half. Flat steps sit at the heights 0, 1/3, 1/2, 2/3 and 1, the one at 1/2 the widest in the "
-       "middle, with many smaller steps between them.")
+ALT = ("A nondecreasing staircase from (0, 0) to (1, 1) mostly below the dashed diagonal on the left half and mostly "
+       "above it on the right half; only around the middle step it is the other way round. Flat steps sit at the "
+       "heights 0, 1/3, 1/2, 2/3 and 1, the one at 1/2 the widest in the middle, with many smaller steps between "
+       "them.")
 
 
 @figure("n10-rotn-opening", size=(WIDE, 2.6), aspect="auto", alt=ALT)

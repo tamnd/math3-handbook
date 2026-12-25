@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="53.88pt" viewBox="0 0 359 53.88">
 <!-- figure g1-tcpt-omega-one from figs/G1/g1-tcpt-omega-one.py, function omega_one; fig:tcpt-omega-one -->
-<metadata id="m3-figure">{"name": "g1-tcpt-omega-one", "source": "figs/G1/g1-tcpt-omega-one.py", "function": "omega_one", "labels": ["fig:tcpt-omega-one"], "sha256": "3f10bd243f3f2974d693c090092170dd7548ad501afa4b8fe7381d0cc2bffbdc", "alt": "A horizontal line of ordinals. From the left, marks for 0, omega, omega times 2 and omega squared, then a point gamma, then a dashed stretch and a hollow point omega one at the far right. Coloured dots of a sequence lie between 0 and gamma; the dots of a subsequence crowd up to gamma from the left, inside a thick short interval that ends at gamma."}</metadata>
+<metadata id="m3-figure">{"name": "g1-tcpt-omega-one", "source": "figs/G1/g1-tcpt-omega-one.py", "function": "omega_one", "labels": ["fig:tcpt-omega-one"], "sha256": "14f8926ca2519dbe156c16c40c5d5e5f33897bca8dae89a778bf32ef0a6e16a5", "alt": "A horizontal line of ordinals. From the left, marks for 0, omega, omega times 2 and omega squared, then a point gamma, then a dashed stretch and a hollow point omega one at the far right. The twelve dots of a sequence lie between 0 and gamma. Six of them are grey and stand on the line. The other six, a subsequence, are coloured, stand just above the line and crowd up to gamma from the left. A thick short interval goes from a hollow dot delta to gamma, and the last four coloured dots stand over it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

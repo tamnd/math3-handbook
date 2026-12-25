@@ -67,9 +67,10 @@ def clip(pts):
     return out
 
 
-ALT = ("The plane with the place x across and the time t upward. Thin lines are the paths of cars. They come from the left "
-       "with the same slope, become vertical at a thick line that goes from the light to the left, and stay vertical for "
-       "some time. A thick vertical segment at x = 0 from t = 0 to t = 3 is the red light. After t = 3 the paths bend to "
+ALT = ("The plane with the place x across and the time t upward. Thin lines are the paths of cars. They come from "
+       "the left with the same slope, become vertical at a thick line that goes from the light to the left, and stay "
+       "vertical for some time. Above t = 4 the thick line curves, and from about t = 5 on it goes back to the "
+       "right. A thick vertical segment at x = 0 from t = 0 to t = 3 is the red light. After t = 3 the paths bend to "
        "the right, the first one with the largest speed. The cars that passed before t = 0 move on at the right side.")
 
 

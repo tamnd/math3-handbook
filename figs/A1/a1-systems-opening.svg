@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="412.5pt" height="204.69pt" viewBox="0 0 412.5 204.69">
 <!-- figure a1-systems-opening from figs/A1/a1-systems-opening.py; fig:systems-opening -->
-<metadata id="m3-figure">{"name": "a1-systems-opening", "source": "figs/A1/a1-systems-opening.py", "function": "", "labels": ["fig:systems-opening"], "sha256": "a8ce19b72c14bd1e51cbf41495daefc20e47b4d287585485cdf652bd2981688c"}</metadata>
+<metadata id="m3-figure">{"name": "a1-systems-opening", "source": "figs/A1/a1-systems-opening.py", "function": "", "labels": ["fig:systems-opening"], "sha256": "a8ce19b72c14bd1e51cbf41495daefc20e47b4d287585485cdf652bd2981688c", "alt": "(a) Three planes in a box, labelled x + y + z = 6, 2x + y - z = 1 and x - y + 2z = 5, cross in pairs along three lines that meet at the dot (1, 2, 3). (b) Arrows a1, 2 a2 and 3 a3 laid end to end from the origin of three axes reach the tip of the arrow b = (6, 1, 5)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

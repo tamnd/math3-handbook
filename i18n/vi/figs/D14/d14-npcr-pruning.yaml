@@ -1,0 +1,8 @@
+# The labels of figs/D14/d14-npcr-pruning.py in Vietnamese.
+'round 1': 'vòng 1'
+'round 2': 'vòng 2'
+'round 3': 'vòng 3'
+'round 4': 'vòng 4'
+'round 5': 'vòng 5'
+alt:
+  d14-npcr-pruning: "Năm hàng hộp trên các số từ 0 đến 32, mỗi vòng một hàng, từ trên xuống dưới. Mỗi hộp là khoảng của một từ, và các hộp của một hàng rộng bằng nửa các hộp của hàng ở ngay trên. Hàng 1: hai hộp tô màu với các nhãn s0 và s1. Hàng 2: một hộp rỗng t2 và ba hộp tô màu. Hàng 3: một hộp rỗng, ba hộp tô màu và hai hộp có sọc. Hàng 4: ba hộp tô màu và ba hộp có sọc. Hàng 5: một hộp rỗng, ba hộp tô màu và hai hộp có sọc. Một đường thẳng đứng nét đứt tại số 13 đi qua một hộp tô màu trong mỗi hàng."

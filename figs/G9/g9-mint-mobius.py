@@ -38,9 +38,11 @@ def heads(ax, p, q, n, size=0.09, at=0.5):
         ax.polygon([tip, tip - size * d + 0.55 * size * e, tip - size * d - 0.55 * size * e], fill="ink", color="ink", width=0.3)
 
 
-ALT = ("Three panels. On the left, a strip with opposite arrows on its ends: a curve starts above the middle line, crosses it "
-       "once and ends below it. In the middle, a strip with equal arrows: a curve runs beside the middle line. On the right, "
-       "a square with two vertical lines and one horizontal line that crosses both.")
+ALT = ("Three panels. On the left, a strip with opposite arrows on its ends: a curve starts above the middle line, "
+       "crosses it once and ends below it. In the middle, a strip with equal arrows: a curve runs beside the middle "
+       "line. On the right, a square with two vertical lines and one horizontal line that crosses both. The left and "
+       "the right side of the square have equal arrows. On the top and the bottom side the arrows are opposite, in "
+       "the left half and in the right half separately.")
 
 
 @figure("g9-mint-mobius", size=(FULL * 0.9, 1.6), panels=3, share=False, ratios=(1.25, 1.25, 1.0), alt=ALT)

@@ -37,9 +37,9 @@ for t in (0.1, 1.0):
         assert abs(img - math.exp(-t) * math.pi ** -0.25 * math.exp(-x * x / 2)) < 1e-10
 assert abs(kernel(1.0, 0.0, 0.0) - 0.2095) < 1e-4
 
-ALT = ("Two surfaces over the square from -3 to 3 in x and y, drawn as white meshes in perspective. Left, t = 0.1: "
-       "a narrow ridge along the diagonal x = y, highest near the centre and lower towards the corners. Right, "
-       "t = 1: a low round bump in the middle, about a quarter as high as the ridge.")
+ALT = ("Two surfaces over the square from -3 to 3 in x and y, drawn as grey meshes in perspective, shaded blue where "
+       "they are high. Left, t = 0.1: a narrow ridge along the diagonal x = y, highest near the centre and lower "
+       "towards the corners. Right, t = 1: a low round bump in the middle, about a quarter as high as the ridge.")
 
 CAM = Camera(-60.0, 28.0)
 ZS = 2.5

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.56pt" height="147.24pt" viewBox="0 0 358.56 147.24">
 <!-- figure n16-flr-definitions from figs/N16/n16-flr-definitions.py, function definitions; fig:flr-definitions -->
-<metadata id="m3-figure">{"name": "n16-flr-definitions", "source": "figs/N16/n16-flr-definitions.py", "function": "definitions", "labels": ["fig:flr-definitions"], "sha256": "961c57d9a24c3582899e5b137f1d0657607b4ec4b309372ce135e36bae3524ef", "alt": "Four boxes at the corners of a rectangle. An arrow from the Følner sequence to the invariant mean has the label Banach limit. An arrow from the mean to Reiter's condition has the label separation. An arrow from there to the finite sets has the label level sets of p. An arrow from the finite sets back to the Følner sequence has the label larger and larger K."}</metadata>
+<metadata id="m3-figure">{"name": "n16-flr-definitions", "source": "figs/N16/n16-flr-definitions.py", "function": "definitions", "labels": ["fig:flr-definitions"], "sha256": "9f056d5521273616884ce3954cea77d447f466bf27740949a40480a3287f8774", "alt": "Four boxes at the corners of a rectangle. An arrow from the Følner sequence to the invariant mean has the label Banach limit. An arrow from the mean to Reiter's condition has the label separation. An arrow from there to the finite sets has the label: the sets where p is larger than t. An arrow from the finite sets back to the Følner sequence has the label larger and larger K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
