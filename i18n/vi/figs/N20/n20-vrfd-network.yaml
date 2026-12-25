@@ -1,0 +1,6 @@
+# The labels of figs/N20/n20-vrfd-network.py in Vietnamese.
+'(a)~length $2.7321$': '(a)~độ dài $2.7321$'
+'(b)~length $2.2365$': '(b)~độ dài $2.2365$'
+'(c)~length $1.8660$': '(c)~độ dài $1.8660$'
+alt:
+  n20-vrfd-network: "Ba hình con. Bốn điểm là các đỉnh của một hình chữ nhật, và hai nút tự do được nối với chúng và với nhau. (a) Một hình vuông. Mạng nét đứt lúc bắt đầu bị lệch. Mạng nét liền lúc kết thúc có hai điểm nối ba trên một đoạn thẳng nằm ngang ở giữa. (b) Một hình chữ nhật hẹp. Hai điểm nối ba đã nhập lại với nhau, và mạng trông giống hai đường chéo. (c) Cùng hình chữ nhật đó với một mạng có đoạn thẳng ở giữa thẳng đứng, với một điểm nối ba ở gần cạnh trên và một ở gần cạnh dưới."
