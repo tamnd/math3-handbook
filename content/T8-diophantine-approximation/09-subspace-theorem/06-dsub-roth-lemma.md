@@ -16,7 +16,7 @@ There is $b \neq a$ with $\lvert N_a\rvert/g_b \geq H^{1/(n-1)}$.
 We show $\prod_{b\neq a}g_b \leq \lvert N_a\rvert^{n-2}$; then the smallest $g_b$ is at most $\lvert N_a\rvert^{(n-2)/(n-1)}$. Let $\ell$ be a prime, and $\ell^e$ the power of $\ell$ in $N_a$. Since $N$ is primitive, some $N_b$ is not divisible by $\ell$, and then $\ell \nmid g_b$. The other $n - 2$ numbers $g_b$ have at most the factor $\ell^e$ each. So the power of $\ell$ in the product is at most $\ell^{(n-2)e}$, for every $\ell$.
 :::
 
-Then $-N_b/N_a = p/q$ in lowest terms, with $q = \lvert N_a\rvert/g_b \geq H^{1/(n-1)}$. For $n = 2$ the product is empty, $g_b = 1$, and $q = H$.
+Then $-N_b/N_a = p/q$ in lowest terms, with $q = \lvert N_a\rvert/g_b \geq H^{1/(n-1)}$. For $n = 2$ the product has only one factor, $g_b = 1$, and $q = H$.
 
 ::: example ex:dsub-two-coordinates (Not every pair is good)
 Let $N = (6, 10, 15)$, so $H = 15$, $a = 3$ and $H^{1/2} = 3.87\ldots$. Here $g_1 = 3$ and $g_2 = 5$, and their product $15$ is at most $15^{n-2} = 15$. The pair $(3, 1)$ gives $-\frac6{15} = -\frac25$ with $q = 5$, and it is good. The pair $(3, 2)$ gives $-\frac{10}{15} = -\frac23$ with $q = 3 < 3.87$.
