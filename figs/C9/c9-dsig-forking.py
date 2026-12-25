@@ -24,19 +24,19 @@ ALT = ("A path of dots from the left, labelled h_1 up to h_{J-1}, shared by two 
 
 @figure("c9-dsig-forking", size=(4.6, 2.3), aspect="auto", alt=ALT)
 def forking(c):
-    c.view(-0.6, 12.2, -0.6, 5.0)
+    c.view(-0.6, 13.2, -0.9, 5.0)
     y0 = 2.2
     trunk = [0.0, 1.2, 2.4, 3.6]
-    c.segment((0.0, y0), (3.6, y0), color="muted", width=0.8)
+    c.segment((0.0, y0), (4.8, y0), color="muted", width=0.8)
     for x, lab in zip(trunk, ["h_1", "h_2", r"\cdots", "h_{J-1}"]):
         c.point((x, y0), lab, pos="below", color="ink", size="footnotesize")
-    c.point((3.6, y0), r"\text{query } J = (R, m)", pos="above", color="accent", size="footnotesize")
+    c.point((4.8, y0), r"\text{query } J = (R, m)", pos="above left", color="accent", size="footnotesize")
     for sign, e, s, tag in [(1, E1, S1, "h_J"), (-1, E2, S2, "h'_J")]:
         y1 = y0 + 1.5 * sign
-        c.segment((3.6, y0), (5.2, y1), color="accent", width=0.8)
-        c.segment((5.2, y1), (7.6, y1), color="accent", width=0.8)
-        c.point((5.2, y1), rf"{tag} = {e}", pos="above", color="accent", size="footnotesize")
-        c.point((6.4, y1), color="accent")
-        c.label((7.7, y1), rf"s{'' if sign > 0 else chr(39)} = {s}", pos="right", size="footnotesize")
-    c.label((10.6, y0), r"x = \frac{%d - %d}{%d - %d} = %d" % (S1, S2, E1, E2, X), pos="center", size="footnotesize")
-    c.text((5.8, -0.3), f"R = {R}; both forgeries pass the check", pos="center", size="scriptsize", color="muted")
+        c.segment((4.8, y0), (6.4, y1), color="accent", width=0.8)
+        c.segment((6.4, y1), (8.8, y1), color="accent", width=0.8)
+        c.point((6.4, y1), rf"{tag} = {e}", pos="above" if sign > 0 else "below", color="accent", size="footnotesize")
+        c.point((7.6, y1), color="accent")
+        c.label((8.9, y1), rf"s{'' if sign > 0 else chr(39)} = {s}", pos="right", size="footnotesize")
+    c.label((11.6, y0), r"x = \frac{%d - %d}{%d - %d} = %d" % (S1, S2, E1, E2, X), pos="center", size="footnotesize")
+    c.text((6.2, -0.6), f"R = {R}; both forgeries pass the check", pos="center", size="scriptsize", color="muted")
