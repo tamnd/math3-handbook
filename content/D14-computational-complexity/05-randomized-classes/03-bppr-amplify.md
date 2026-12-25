@@ -32,6 +32,18 @@ The error of a majority vote with $k$ runs, for odd $k$, if each run is wrong wi
 The exact values come from this function, with fractions of large integers.
 
 ```go file=examples/D14/random/random.go region=vote
+// VoteError is the exact probability that at least half of k independent runs are
+// wrong, if each run is wrong with probability p.
+func VoteError(k int, p *big.Rat) *big.Rat {
+    q := new(big.Rat).Sub(big.NewRat(1, 1), p)
+    sum := new(big.Rat)
+    for i := (k + 1) / 2; i <= k; i++ {
+        term := new(big.Rat).SetInt(new(big.Int).Binomial(int64(k), int64(i)))
+        term.Mul(term, power(p, i))
+        sum.Add(sum, term.Mul(term, power(q, k-i)))
+    }
+    return sum
+}
 ```
 
 For $\mathrm{RP}$ no vote is needed. Run $M$ for $k$ times and accept if at least one run accepts. A set member is missed with probability at most $2^{-k}$, and a non-member is never accepted. The same rule shows that in the definition of $\mathrm{RP}$ we can put $n^{-c}$ in place of $\frac12$ (@exr:bppr-weak-rp).
@@ -55,7 +67,7 @@ Let $Y$ be the set of the words $\langle M, x, 1^t \rangle$ for which the probab
 The proof is @exr:bppr-promise. Is there also a *set* that is complete for $\mathrm{BPP}$ under $\leq_p$? If $\mathrm{BPP} = \mathrm{P}$, then yes: each set in $\mathrm{P}$ other than $\emptyset$ and $\{0, 1\}^*$ is complete. Without this hypothesis no such set is known on 25 December 2026. For the same reason there is no known hierarchy theorem for the time of machines with bounded error. The proof of Chapter 1 needs a list of all machines, and here only the machines that keep the promise may be on the list.
 
 ::: check chk:bppr-amplify
-1. One run is wrong with probability at most $\frac14$. Use Hoeffding's inequality to find a number of runs that makes the error of the vote less than $e^{-10}$.
+1. One run is wrong with probability at most $\frac14$. Use Hoeffding's inequality to find how many runs make the error of the vote less than $e^{-10}$.
 2. Why does the proof of the theorem need new coins for each run?
 3. Let $A$ be a set in $\mathrm{BPP}$. What are the sets $Y$ and $N$ if we see $A$ as a promise problem?
 :::

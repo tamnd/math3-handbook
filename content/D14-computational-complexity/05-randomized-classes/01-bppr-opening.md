@@ -39,6 +39,30 @@ The second picture shows that more errors do not always help much. With the erro
 Here is the test as a program. The function `Agree` is the test for one vector, and `Freivalds` repeats it.
 
 ```go file=examples/D14/random/random.go region=freivalds
+// Agree says if A(Br) = Cr. If AB = C, then it is true for each vector r.
+func Agree(a, b, c Matrix, r []int64) bool {
+    left, right := a.Apply(b.Apply(r)), c.Apply(r)
+    for i := range left {
+        if left[i] != right[i] {
+            return false
+        }
+    }
+    return true
+}
+
+// Freivalds makes k tests with random vectors of zeros and ones.
+func Freivalds(a, b, c Matrix, k int, rng *rand.Rand) bool {
+    r := make([]int64, len(a))
+    for range k {
+        for j := range r {
+            r[j] = rng.Int64N(2)
+        }
+        if !Agree(a, b, c, r) {
+            return false
+        }
+    }
+    return true
+}
 ```
 
 If $C$ is wrong, $k$ independent vectors all miss the error with probability at most $2^{-k}$. For $k = 30$ this is less than $10^{-9}$. For $n = 1000$ these $30$ tests make $90$ million multiplications, still far fewer than $10^9$.

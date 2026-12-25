@@ -10,9 +10,9 @@ $\mathrm{BPP} \subseteq \Sigma_2^p \cap \Pi_2^p$.
 
 M. Sipser proved that $\mathrm{BPP}$ is in the hierarchy, and P. Gács found the level [@sipser1983]. The short proof here is by C. Lautemann [@lautemann1983]. For the classes of the hierarchy see @def:phie-hierarchy.
 
-The idea: let $S_x \subseteq \{0, 1\}^m$ be the set of the coin words that accept $x$. If $x \in A$, then $S_x$ is nearly everything. If $x \notin A$, then it is a very small part. For $u \in \{0, 1\}^m$ let
+The idea: let $S_x \subseteq \{0, 1\}^m$ be the set of the coin words that accept $x$. If $x \in A$, then $S_x$ is nearly everything. If $x \notin A$, then it is a tiny part. For $u \in \{0, 1\}^m$ let
 $$ S_x \oplus u = \{ s \oplus u : s \in S_x \} $$
-be the set *shifted* by $u$, where $\oplus$ adds the letters at each place modulo $2$. A few shifts of a large set cover the whole space. The same number of shifts of a small set cannot cover it. "There are shifts that cover each point" has the form $\exists \forall$.
+be the set *shifted* by $u$, where $\oplus$ adds the letters at each place modulo $2$. A few shifts of a large set cover the whole space (@fig:bppr-shifts). The same number of shifts of a small set cannot cover it. "There are shifts that cover each point" has the form $\exists \forall$.
 
 ::: figure fig:bppr-shifts {fig=d14-bppr-shifts width=0.95}
 The $16$ words of length $4$ as cells. Left, a set with $14$ words, and its shift by a word $u$: together they cover all cells. Right, a set with $2$ words and four shifts of it: they cover at most $8$ cells.

@@ -9,4 +9,4 @@ year: 2004
 pages: 1-46
 doi: 10.1007/s00037-004-0182-6
 open: false
-note: Theorem 4.1 says that three statements cannot all be true: NEXP has small Boolean circuits, the permanent has small arithmetic circuits, and identity testing is easy.
+note: Theorem 4.1 says that three statements cannot all be true, namely that NEXP has small Boolean circuits, the permanent has small arithmetic circuits, and identity testing is easy.

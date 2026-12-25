@@ -125,9 +125,9 @@ because $m + 1 < 2m$. If $x \notin A$, then $N \leq 2^{m - 1}$ and $q' \leq \fra
 :::
 
 ::: solution exr:bppr-bpp-bpp
-The inclusion $\mathrm{BPP} \subseteq \mathrm{BPP}^A$ is clear, since a machine need not ask. Let $M$ be an oracle machine that decides $B$ with the oracle $A$ in time $p(n)$. A majority vote brings its error to at most $\frac16$; the proof of @thm:bppr-amplification does not change with an oracle. So let $M$ have this error, still with $p(n)$ for the time.
+The inclusion $\mathrm{BPP} \subseteq \mathrm{BPP}^A$ holds, since a machine need not ask. Let $M$ be an oracle machine that decides $B$ with the oracle $A$ in time $p(n)$. A majority vote brings its error to at most $\frac16$; the proof of @thm:bppr-amplification does not change with an oracle. So let $M$ have this error, still with $p(n)$ for the time.
 
-Let $M_A$ be a machine for $A \in \mathrm{BPP}$. By a vote with a number of runs that is polynomial in $n$, we get an error of at most $\frac{1}{6 p(n)}$ on each question of length at most $p(n)$. The new machine simulates $M$ on $x$. In place of a question to the oracle it uses this vote.
+Let $M_A$ be a machine for $A \in \mathrm{BPP}$. By a vote with polynomially many runs we get an error of at most $\frac{1}{6 p(n)}$ on each question of length at most $p(n)$. The new machine simulates $M$ on $x$. In place of a question to the oracle it uses this vote.
 
 Fix the coins of $M$. With right answers $M$ asks at most $p(n)$ questions, and these are fixed words. If some answer of the vote is wrong, then the first wrong one is an answer to one of these questions. By the union bound this has probability at most $p(n) \cdot \frac{1}{6 p(n)} = \frac16$. So the new machine is wrong with probability at most $\frac16 + \frac16 = \frac13$, and $B \in \mathrm{BPP}$.
 :::

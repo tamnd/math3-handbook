@@ -2,7 +2,7 @@
 title: Is this circuit zero?
 ---
 
-Is $(x + y)(x - y) - (x^2 - y^2)$ the zero polynomial? We can expand it and see. Now take a product of $100$ sums such as $(x_1 + x_2)(x_3 + x_4) \cdots$. Expanded, it has $2^{100}$ terms. A short rule for a polynomial can stand for a very long sum.
+Is $(x + y)(x - y) - (x^2 - y^2)$ the zero polynomial? We can expand it and see. Now take a product of $100$ sums such as $(x_1 + x_2)(x_3 + x_4) \cdots$. Expanded, it has $2^{100}$ terms. A short rule for a polynomial can stand for a sum that nobody can write down.
 
 ::: definition def:bppr-pit (Arithmetic circuits and identity testing) {lean="none: Mathlib has no arithmetic circuits"}
 An *arithmetic circuit* of size $s$ is a list of $s$ gates. Each gate is a variable $x_j$, or the constant $1$, or has the form $g + h$, $g - h$ or $g \times h$, where $g$ and $h$ are earlier gates and may be the same. Each gate computes a polynomial with integer coefficients, and the last one is the polynomial of the circuit. [[polynomial-identity-testing|**Polynomial identity testing**]] is the question if the polynomial of a given circuit is zero. The set $\mathrm{PIT}$ has the circuits for which the answer is yes.
@@ -62,6 +62,44 @@ Then the value modulo $k$ is not $0$. Since the point and $k$ are independent, o
 The program uses these numbers without change. Its function `Value` computes all gates modulo $k$.
 
 ```go file=examples/D14/random/random.go region=identity
+// Value is the value of the circuit at the point a modulo k.
+func (c Circuit) Value(a []*big.Int, k *big.Int) *big.Int {
+    v := make([]*big.Int, len(c))
+    for i, g := range c {
+        v[i] = new(big.Int)
+        switch g.Op {
+        case 'x':
+            v[i].Set(a[g.I])
+        case '1':
+            v[i].SetInt64(1)
+        case '+':
+            v[i].Add(v[g.I], v[g.J])
+        case '-':
+            v[i].Sub(v[g.I], v[g.J])
+        case '*':
+            v[i].Mul(v[g.I], v[g.J])
+        }
+        v[i].Mod(v[i], k)
+    }
+    return v[len(c)-1]
+}
+
+// IsZero makes 8(s+2) rounds. It is true for each circuit of the zero polynomial,
+// and false with probability at least 1/2 for each other circuit.
+func (c Circuit) IsZero(vars int, rng *rand.Rand) bool {
+    s := len(c)
+    a := make([]*big.Int, vars)
+    for range 8 * (s + 2) {
+        for j := range a {
+            a[j] = randomBits(s+1, rng)
+        }
+        k := randomBits(2*s+4, rng)
+        if c.Value(a, k.Add(k, big.NewInt(1))).Sign() != 0 {
+            return false
+        }
+    }
+    return true
+}
 ```
 
 The theorem is a tool for other problems. If a question can be written as "this polynomial is not zero", and a small circuit computes the polynomial, then a machine with coins answers it. The determinant of a matrix has a circuit of polynomial size, and @exr:bppr-matching uses this for perfect matchings.

@@ -120,9 +120,40 @@ The proof has no condition on $n$. It covers even $n$, where $|a| = \frac n2$ ca
 
 ## The true values
 
-The bound is not sharp for small $n$. The program multiplies a random vector with the sum $0$ again and again by the matrix. The part of the eigenvector with the largest $|\mu|$ wins.
+The bound is not sharp for small $n$. The program multiplies a random vector with the sum $0$ again and again by the matrix. The part of the eigenvector with the largest $|\mu|$ wins. The table and @fig:bppr-eigenvalues show the results.
 
 ```go file=examples/D14/random/random.go region=eigenvalue
+// OtherEigenvalue is the largest absolute value of an eigenvalue of the Gabber-Galil
+// graph other than the first. It multiplies a vector with the sum 0 by the matrix.
+func OtherEigenvalue(n, steps int, rng *rand.Rand) float64 {
+    f, length := make([]float64, n*n), 0.0
+    for i := range f {
+        f[i] = rng.Float64()
+    }
+    for range steps {
+        mean := 0.0
+        for _, x := range f {
+            mean += x / float64(n*n)
+        }
+        norm := 0.0
+        for i := range f {
+            f[i] -= mean
+            norm += f[i] * f[i]
+        }
+        g := make([]float64, n*n)
+        for i := range g {
+            for _, w := range Neighbours(i/n, i%n, n) {
+                g[i] += f[w[0]*n+w[1]] / math.Sqrt(norm)
+            }
+        }
+        length = 0
+        for _, x := range g {
+            length += x * x
+        }
+        f = g
+    }
+    return math.Sqrt(length)
+}
 ```
 
 | $n$ | $2$ | $3$ | $5$ | $10$ | $20$ | $40$ |
@@ -133,7 +164,7 @@ The bound is not sharp for small $n$. The program multiplies a random vector wit
 The number $\lambda(G_n)$ for $n = 2, \dots, 40$. The upper line is the degree $8$, the dashed line is the bound $5 \sqrt 2$ of the theorem, and the dotted line is $2 \sqrt 7$, a lower limit for large $8$-regular graphs.
 :::
 
-The values grow slowly with $n$ (@fig:bppr-eigenvalues). For a fixed degree they cannot be made very small: $\lambda(G) \geq 2 \sqrt{d - 1} \, (1 - o(1))$ as the number of vertices grows (@exr:bppr-lower-bound). For $d = 8$ this is $5.29$. Graphs with $\lambda(G) \leq 2 \sqrt{d - 1}$ for all eigenvalues other than $\pm d$ are called Ramanujan graphs. A. Lubotzky, R. Phillips and P. Sarnak built such families for some degrees [@lubotzky1988].
+The values grow slowly with $n$. For a fixed degree they cannot come near $0$: $\lambda(G) \geq 2 \sqrt{d - 1} \, (1 - o(1))$ as the number of vertices grows (@exr:bppr-lower-bound). For $d = 8$ this is $5.29$. Graphs with $\lambda(G) \leq 2 \sqrt{d - 1}$ for all eigenvalues other than $\pm d$ are called Ramanujan graphs. A. Lubotzky, R. Phillips and P. Sarnak built such families for some degrees [@lubotzky1988].
 
 A smaller ratio $\lambda / d$ is easy to get at the price of a larger degree. Let $G^k$ have the matrix $A^k$, so that its edges are the walks of length $k$ in $G$. Then $G^k$ is $d^k$-regular, and its spectral expansion is $(\lambda / d)^k$.
 

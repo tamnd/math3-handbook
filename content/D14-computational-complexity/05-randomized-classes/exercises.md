@@ -33,7 +33,7 @@ A machine that runs in polynomial time never accepts an $x \notin A$. It accepts
 Let $p$ be an odd prime. Exactly half of the numbers $1, \dots, p - 1$ are not squares modulo $p$, and $z$ is one of them exactly if $z^{(p - 1)/2} \equiv -1 \pmod p$. There is a deterministic algorithm (Tonelli) that runs in polynomial time and computes a square root of $a$ modulo $p$ from $p$, a square $a$ and a number $z$ that is not a square.
 
 1. Let $2^\tau$ be the least power of two with $2^\tau \geq p$. Choose $z$ uniformly from $\{0, \dots, 2^\tau - 1\}$. Show that $z < p$ and $z$ is not a square modulo $p$ with probability at least $\frac16$.
-2. Let $A$ be the set of the triples $\langle p, a, i \rangle$ such that $p$ is an odd prime, $a$ is a nonzero square modulo $p$, and the binary digit number $i$ of the smaller square root of $a$ in $\{1, \dots, p - 1\}$ is $1$. Show that $A \in \mathrm{ZPP}$.
+2. Let $p$ be an odd prime and $a$ a nonzero square modulo $p$. Let $r$ be the smaller of its two square roots in $\{1, \dots, p - 1\}$. Let $A$ be the set of the triples $\langle p, a, i \rangle$ of this kind such that the binary digit number $i$ of $r$ is $1$. Show that $A \in \mathrm{ZPP}$.
 3. Bound the expected number of choices of $z$ in a machine without a clock.
 :::
 
