@@ -66,6 +66,8 @@ func Compress(h *[8]uint32, block []byte) {
 	h[7] += hh
 }
 
+// endregion
+
 // Pad returns the bytes that SHA-256 appends to a message of n bytes: the
 // byte 0x80, zero bytes up to 56 modulo 64, and the length in bits in 8 bytes.
 func Pad(n int) []byte {
@@ -89,5 +91,3 @@ func Sum256(m []byte) [32]byte {
 	}
 	return out
 }
-
-// endregion

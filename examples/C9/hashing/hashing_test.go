@@ -51,3 +51,25 @@ func TestRhoCollision(t *testing.T) {
 		}
 	}
 }
+
+func TestToyExtension(t *testing.T) {
+	tag := ToyHash([]uint64{345, 3, 141})
+	same(t, "tag of (3, 141) under the key 345", tag, uint64(459))
+	same(t, "forged tag", ToyExtend(tag, 3, []uint64{500}), uint64(350))
+	same(t, "true tag", ToyHash([]uint64{345, 3, 141, 3, 500}), uint64(350))
+	rng := rand.New(rand.NewSource(7))
+	for i := 0; i < 1000; i++ {
+		b := make([]uint64, 1+rng.Intn(8))
+		y := make([]uint64, rng.Intn(5))
+		for j := range b {
+			b[j] = uint64(rng.Intn(Q))
+		}
+		for j := range y {
+			y[j] = uint64(rng.Intn(Q))
+		}
+		full := append(append(append([]uint64{}, b...), uint64(len(b))), y...)
+		if ToyExtend(ToyHash(b), len(b), y) != ToyHash(full) {
+			t.Fatalf("extension %d fails", i)
+		}
+	}
+}
