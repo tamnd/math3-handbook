@@ -10,7 +10,7 @@ $$ \mathrm{Enc}(k, m) = G(k) \oplus m, \qquad \mathrm{Dec}(k, c) = G(k) \oplus c
 The word $G(k)$ is the pad.
 :::
 
-A shorter message uses the start of the pad. The cipher is only as good as $G$. Recall from Section 2.4 that $G$ is a secure pseudorandom generator if no efficient distinguisher tells $G(k)$, for a uniform $k$, from a uniform word of the same length, except with negligible advantage.
+A shorter message uses the start of the pad. The cipher is only as good as $G$. The function $G$ is a **secure pseudorandom generator** if no efficient distinguisher tells $G(k)$, for a uniform $k$, from a uniform word of the same length, except with negligible advantage.
 
 ::: proposition prop:symc-stream-secure (One message under a generated pad)
 If $G$ is a secure pseudorandom generator, then its stream cipher is secure for one message.
@@ -44,7 +44,7 @@ $$ \begin{aligned} a &\leftarrow a + b, & d &\leftarrow (d \oplus a) \lll 16, & 
 ::: example ex:symc-quarter (One quarter round by hand)
 We write words in hexadecimal digits. Take $a = \texttt{00000001}$ and $b = c = d = 0$. The first half gives $a = \texttt{00000001}$, then $d = a \lll 16 = \texttt{00010000}$, then $c = \texttt{00010000}$, and $b = c \lll 12 = \texttt{10000000}$. The second half starts with $a = \texttt{10000001}$. Next $d \oplus a = \texttt{10010001}$, and moved up by two digits it is $d = \texttt{01000110}$. Then $c = \texttt{00010000} + \texttt{01000110} = \texttt{01010110}$. Last, $b \oplus c = \texttt{11010110}$, and the rotation by 7 places gives $b = \texttt{80808808}$.
 
-One bit of the input has changed 14 bits in all four words. In a test with 20000 random states, one changed bit of the nonce changed on average 21 bits of the state after one round, 161 after two, and half of the 512 bits after four.
+The quarter round takes four zero words to four zero words. So one changed bit of the input has changed 14 bits of the output, and they lie in all four words. In a test with 20000 random states, one changed bit of the nonce changed on average 21 bits of the state after one round, 161 after two, and half of the 512 bits after four.
 :::
 
 ::: figure fig:symc-chacha {fig=c9-symc-chacha width=1.0}

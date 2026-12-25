@@ -72,7 +72,7 @@ $$ \mathrm{Adv}(\mathcal{A}) \le \mathrm{Adv}(\mathcal{D}) + \frac{\sigma(\sigma
 ::: proof
 Let $W$ be the event that $\mathcal{A}$ wins. Game 0 is the game with $q$ pairs. In game 1 a uniform permutation $P$ of $\{0, 1\}^n$ takes the place of $E_k$. The distinguisher $\mathcal{D}$ plays the challenger and asks its own oracle for the pads, as in the proof of @thm:symc-prf-encryption. So $\lvert \Pr_0[W] - \Pr_1[W] \rvert = \mathrm{Adv}(\mathcal{D})$.
 
-In game 2 a uniform function $R$ takes the place of $P$. Section 2.7 shows that $\sigma$ queries tell a uniform permutation from a uniform function with advantage at most $\sigma(\sigma-1)/2^{n+1}$, because the two differ only when the function takes a value twice. This is the second term.
+In game 2 a uniform function $R$ takes the place of $P$. The challenger needs the values at $\sigma$ inputs or fewer. For $R$ it can draw an independent uniform block for each new input. For $P$ it does the same, but when a block repeats an earlier answer, it draws again until the block is new. So games 1 and 2 agree unless a block repeats in the first draws. This is the situation of @ex:secd-repeats with blocks of $n$ bits, and @eq:secd-repeats gives the second term.
 
 In game 3 each block gets a new uniform pad. Games 2 and 3 agree unless two inputs of $R$ are equal. Two inputs of one message have different counters. Two inputs of different messages can be equal only if the nonces are equal, and this happens for some pair of messages with probability at most $q(q-1)/2^{\nu+1}$. Now @lem:secd-difference gives the third term. In game 3 the ciphertexts are independent of $b$, so $\Pr_3[W] = \frac12$.
 

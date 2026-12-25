@@ -10,7 +10,11 @@ For AES-128 one pair leaves about one wrong key, and two pairs leave none in pra
 
 ## Why DES ended
 
-The Data Encryption Standard, DES, was the standard of the United States from 1977 to 2005. It is a Feistel network in the sense of Section 2.8 with 16 rounds, blocks of 64 bits and keys of 56 bits. Its rounds have stood up well. Its key was too short from the first day. In 1977 Diffie and Hellman described a machine of one million chips that would try all keys in a day, and they put its price at 20 million dollars [@diffiehellman1977]. In 1998 a machine for less than 250,000 dollars found a key in 56 hours.
+The Data Encryption Standard, DES, was the standard of the United States from 1977 to 2005. It is a Feistel network. Such a cipher cuts a block into two halves $(L, R)$ of the same length. One **Feistel round** with the round key $k_i$ and the round function $f$ is
+$$ (L, R) \mapsto \bigl(R,\; L \oplus f(k_i, R)\bigr) . $$ {#eq:symc-feistel}
+The half $R$ comes out unchanged. So whoever knows $k_i$ can compute $f(k_i, R)$ again and add it a second time, which gives $L$ back. This works for every function $f$, also when $f$ itself cannot be inverted. A **Feistel network** is several such rounds in a row, and it is decrypted by undoing the rounds, the last one first.
+
+DES has 16 rounds, blocks of 64 bits and keys of 56 bits. Its rounds have stood up well. Its key was too short from the first day. In 1977 Diffie and Hellman described a machine of one million chips that would try all keys in a day, and they put its price at 20 million dollars [@diffiehellman1977]. In 1998 a machine for less than 250,000 dollars found a key in 56 hours [@eff1998].
 
 ::: example ex:symc-key-sizes (56 bits and 128 bits)
 Let one processor try $10^9$ keys per second. For DES it needs $2^{56}/10^9$ seconds, or 2.3 years. The search splits perfectly: 1000 processors need 20 hours. For AES-128 take $10^9$ such processors. They need $2^{128}/10^{18}$ seconds, and this is about $10^{13}$ years, some 800 times the age of the universe.
@@ -40,7 +44,7 @@ Steps 2 and 3 of @alg:symc-meet-middle make $2^{\kappa+1}$ cipher calls and stor
 The proof is @exr:symc-double. For DES the attack makes $2^{57}$ cipher calls, not $2^{112}$. It needs memory for $2^{56}$ entries, and this is a real cost, but not one to rely on. About $2^{112 - 64} = 2^{48}$ wrong candidates remain after one pair, and a second pair removes nearly all.
 
 ::: example ex:symc-meet (A toy cipher with 16-bit keys)
-The cipher `Toy` of our program is a Feistel network of 8 rounds, with blocks of 32 bits and keys of 16 bits. We take the keys $k_1 = \texttt{1a2b}$ and $k_2 = \texttt{3c4d}$ and give the program two pairs. The message $\texttt{00000000}$ has the ciphertext $\texttt{cc82fb7d}$, and $\texttt{00000001}$ has $\texttt{0365f5be}$.
+The cipher `Toy` of our program is a Feistel network of 8 rounds (@eq:symc-feistel) with a swap of the halves at the end. It has blocks of 32 bits and keys of 16 bits. We take the keys $k_1 = \texttt{1a2b}$ and $k_2 = \texttt{3c4d}$ and give the program two pairs. The message $\texttt{00000000}$ has the ciphertext $\texttt{cc82fb7d}$, and $\texttt{00000001}$ has $\texttt{0365f5be}$.
 
 After $2^{17} = 131072$ cipher calls there are three candidates: $(\texttt{95fd}, \texttt{307e})$, $(\texttt{1a2b}, \texttt{3c4d})$ and $(\texttt{18b4}, \texttt{eb59})$. Only the second fits the other pair. A plain search has $2^{32}$, or more than four billion, pairs of keys to go through. The formula $2^{2\kappa - n}$ predicts about one wrong candidate, and over 60 random pairs of keys the program finds 1.10 on average.
 :::

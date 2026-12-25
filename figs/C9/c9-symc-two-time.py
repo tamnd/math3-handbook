@@ -43,7 +43,7 @@ assert SUM == xor(A, B)
 for c in (C1, C2):
     assert 0.45 < sum(map(sum, c)) / (W * H) < 0.55
 
-ALT = ("Three square grids of dark and white pixels. The first two look like random noise. In the third the outlines "
+ALT = ("Three grids of dark and white pixels. The first two look like random noise. In the third the outlines "
        "of a house and of a key lie over each other, and the pixels where both pictures are dark have become white.")
 
 

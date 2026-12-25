@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="101.42pt" viewBox="0 0 378.07 101.42">
 <!-- figure c9-symc-two-time from figs/C9/c9-symc-two-time.py, function two_time; fig:symc-two-time -->
-<metadata id="m3-figure">{"name": "c9-symc-two-time", "source": "figs/C9/c9-symc-two-time.py", "function": "two_time", "labels": ["fig:symc-two-time"], "sha256": "9cecae45a59855f9fe47c53fcfe1ce7e3a44011026e8a9f1d968f9c0cfcac3eb", "alt": "Three square grids of dark and white pixels. The first two look like random noise. In the third the outlines of a house and of a key lie over each other, and the pixels where both pictures are dark have become white."}</metadata>
+<metadata id="m3-figure">{"name": "c9-symc-two-time", "source": "figs/C9/c9-symc-two-time.py", "function": "two_time", "labels": ["fig:symc-two-time"], "sha256": "22968db99b12b4d811033d1fc87d3362b473cc55e7a002eb9a542007d5350a15", "alt": "Three grids of dark and white pixels. The first two look like random noise. In the third the outlines of a house and of a key lie over each other, and the pixels where both pictures are dark have become white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

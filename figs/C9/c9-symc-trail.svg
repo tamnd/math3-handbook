@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="248.47pt" viewBox="0 0 370.9 248.47">
 <!-- figure c9-symc-trail from figs/C9/c9-symc-trail.py, function trail; no label -->
-<metadata id="m3-figure">{"name": "c9-symc-trail", "source": "figs/C9/c9-symc-trail.py", "function": "trail", "labels": [], "sha256": "b19f74b0254dac7e5584ca93e499fb197ad2a7be00e7f5038a63d64155e15f92", "alt": "Four rows of four boxes, with sixteen wires that cross between the rows. In the first row the first and third box are shaded, with probability 1/2 each. Their marked wires lead to the third box of the second row, with probability 3/8, then to the first box of the third row, with 3/8, and from there to the second and the fourth box of the last row."}</metadata>
+<metadata id="m3-figure">{"name": "c9-symc-trail", "source": "figs/C9/c9-symc-trail.py", "function": "trail", "labels": [], "sha256": "a8a2bcb04d402c739c8c537238c10a792d1a76513c7d3f539bbb8e23c058218a", "alt": "Four rows of four boxes, with sixteen wires that cross between the rows. In the first row the first and third box are shaded, with probability 1/2 each. Their marked wires lead to the third box of the second row, with probability 3/8, then to the first box of the third row, with 3/8, and from there to the second and the fourth box of the last row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

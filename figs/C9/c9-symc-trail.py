@@ -1,7 +1,7 @@
 """C9, Chapter 3, fig:symc-trail. The best trail through three rounds of the small cipher.
 
-The program searches all trails over three rounds, as the Go package symmetric does, and asserts that the best one is
-b0b0, 00a0, 2000, 0808 with probability 9/256. The wires of its active bits are drawn in the accent colour.
+The Go package symmetric searches all trails over three rounds and finds the trail b0b0, 00a0, 2000, 0808. This program
+draws it and checks that its probability is 9/256. The wires of its active bits are drawn in the accent colour.
 """
 
 from mhb.figlib import figure, style, tint
