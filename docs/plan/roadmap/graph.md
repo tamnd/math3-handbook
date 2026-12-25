@@ -58,7 +58,7 @@ The topics below appear in more than one volume. Their homes are fixed now so th
 
 ## 4. Edges between shelves (generated)
 
-The graph has 597 direct edges: 361 inside a shelf and 236 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
+The graph has 596 direct edges: 360 inside a shelf and 236 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
 
 | From \ to | S | F | A | N | G | T | D | P | C | X |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
