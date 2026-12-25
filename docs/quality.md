@@ -24,6 +24,8 @@ This file decides how Math 3.0 knows that a chapter and a volume are good: the m
 | S010 | The tables of the rules in docs/quality.md are the list of mhb (`mhb rules`) | warning |
 | S011 | No bare bar in the inline math of a row of a pipe table, which GitHub reads as the end of the cell: write `\lvert` and `\rvert`, or `\mid` | fault |
 | S012 | Each fenced code block prints as code: a fence that ends a block has nothing after it, and no code block is inside display math or a figure | fault |
+| S013 | No TeX in a row of a pipe table outside `$...$` and code (a command, `x^2`, `x^{n}`, `F_p`), which the page prints as it is | warning |
+| S014 | A row of a pipe table in summary.md has no formula in words outside `$...$` and code: the name of a Greek letter or a sign `=`, `<`, `>`, `->` (names of the subject such as "gamma function" or "beta numbers" are right) | warning |
 
 ### Labels and references (R)
 

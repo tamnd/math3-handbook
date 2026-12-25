@@ -1,0 +1,5 @@
+title: "Cohen: the independence of CH"
+budget: 40
+concepts: [delta-system, delta-system-lemma, countable-chain-condition, independence-of-ch, cohen-real, cohen-forcing, symmetric-submodel, hereditarily-symmetric-name, dedekind-finite-set]
+figures: [f9-cnch-opening, f9-cnch-delta-system, f9-cnch-triangles, f9-cnch-approximation, f9-cnch-milestone, f9-cnch-values, f9-cnch-countable-conditions, f9-cnch-nowhere-dense, f9-cnch-symmetry]
+sources: [kunen2011, jech2003, weaver2014, cohen1963, cohen1964, cohen1966, kanamori2008, solovay1965, easton1970, shanin1946, erdosrado1960, abbottgardner1969, halpernlevy1971, han2020]
