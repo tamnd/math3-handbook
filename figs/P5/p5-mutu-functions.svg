@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.15pt" height="165.21pt" viewBox="0 0 374.15 165.21">
 <!-- figure p5-mutu-functions from figs/P5/p5-mutu-functions.py, function functions; fig:mutu-functions -->
-<metadata id="m3-figure">{"name": "p5-mutu-functions", "source": "figs/P5/p5-mutu-functions.py", "function": "functions", "labels": ["fig:mutu-functions"], "sha256": "92fac4d93e74ccce59763041110f56acca835af8572a92e4a5e28d8f99389e8e", "alt": "Dots over the numbers 0 to 8. At 0 and 8 there is one dot at the height 0. The highest dot is at 4, on the dashed line at 0.531. Under it at 4 are more dots, the highest at 0.457 for the majority and the lowest at 0.198 for the parity. A line at 0.64 is above all dots."}</metadata>
+<metadata id="m3-figure">{"name": "p5-mutu-functions", "source": "figs/P5/p5-mutu-functions.py", "function": "functions", "labels": ["fig:mutu-functions"], "sha256": "3e9782fdab4e599a0fa8802cff26fcf75330ad9423a69319bd8f5f7623663ee8", "alt": "Dots over the numbers 0 to 8. At 0 and 8 there is one dot at the height 0. The highest dot is at 4, on the dashed line at 0.531. Under it at 4 are more dots, the highest at 0.457 for the majority and the lowest at 0.198 for the parity. A line at 0.64 is above all dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -230,14 +230,14 @@
 <use xlink:href="#glyph-0-1" x="342.98" y="56.937"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="179.468" y="56.58"/>
-<use xlink:href="#glyph-2-1" x="185.734" y="56.58"/>
-<use xlink:href="#glyph-2-2" x="189.359" y="56.58"/>
-<use xlink:href="#glyph-2-3" x="191.517" y="56.58"/>
-<use xlink:href="#glyph-2-4" x="195.515" y="56.58"/>
-<use xlink:href="#glyph-2-5" x="198.465" y="56.58"/>
-<use xlink:href="#glyph-2-6" x="200.615" y="56.58"/>
-<use xlink:href="#glyph-2-7" x="203.122" y="56.58"/>
+<use xlink:href="#glyph-2-0" x="178.424" y="59.345"/>
+<use xlink:href="#glyph-2-1" x="184.69" y="59.345"/>
+<use xlink:href="#glyph-2-2" x="188.315" y="59.345"/>
+<use xlink:href="#glyph-2-3" x="190.473" y="59.345"/>
+<use xlink:href="#glyph-2-4" x="194.471" y="59.345"/>
+<use xlink:href="#glyph-2-5" x="197.422" y="59.345"/>
+<use xlink:href="#glyph-2-6" x="199.571" y="59.345"/>
+<use xlink:href="#glyph-2-7" x="202.078" y="59.345"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-8" x="180.765" y="114.35"/>

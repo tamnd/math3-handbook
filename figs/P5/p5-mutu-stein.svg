@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.15pt" height="154.83pt" viewBox="0 0 374.15 154.83">
 <!-- figure p5-mutu-stein from figs/P5/p5-mutu-stein.py, function stein; fig:mutu-stein -->
-<metadata id="m3-figure">{"name": "p5-mutu-stein", "source": "figs/P5/p5-mutu-stein.py", "function": "stein", "labels": ["fig:mutu-stein"], "sha256": "ae2aef66e38dccf7024ce0f15bdcb2fb036ace73b0bd7a9d5649c6ece8ac1f32", "alt": "Two panels, each with two laws drawn as steps in the shape of a hill. The law under q is a little to the left of 0, and the law under p is a little to the right. Dashed vertical lines mark the means -0.029 and 0.029. Left: for n = 20 the hills are wide and lie over each other for the most part. Right: for n = 200 they are narrow, and only their sides lie over each other."}</metadata>
+<metadata id="m3-figure">{"name": "p5-mutu-stein", "source": "figs/P5/p5-mutu-stein.py", "function": "stein", "labels": ["fig:mutu-stein"], "sha256": "8c73eaa2ff55b83e594316ab15efdea8adf7d08dd84d11244d7a41c5c27d2b2d", "alt": "Two panels, each with two laws drawn as steps in the shape of a hill. The law under q is a little to the left of 0, and the law under p is a little to the right. Dashed vertical lines mark the means -0.029 and 0.029. Left: for n = 20 the axis has marks at -0.3 and 0.3, and the hills lie over each other for the most part. Right: for n = 200 the marks are at -0.1 and 0.1, and only the sides of the hills lie over each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
