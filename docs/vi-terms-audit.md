@@ -5054,3 +5054,100 @@ Terms that the plan homes, by chapter:
 | 12 | broadcast channel; degraded broadcast channel; superposition code; Mrs. Gerber's lemma | kênh quảng bá; kênh quảng bá suy giảm; mã chồng chất; bổ đề bà Gerber |
 
 Volumes named in the front and back matter: P2 Thống kê; P3 Lý thuyết xác suất; P7 Thống kê toán học; P8 Xác suất nhiều chiều; P19 Lý thuyết mã hiện đại; D5 Lý thuyết mã; D8 Tổ hợp cộng tính; N16 Lý thuyết ergodic; C9 Mật mã học; C38 Tính toán lượng tử; F5 Tính toán được.
+
+### 5.43 Special functions, asymptotics and approximation (N23)
+
+These words were decided from the plan (docs/plan/81_n23.md) and compared with the registry and with the Vietnamese pages of N1, N3, N4, N5, N7, N8, N12, N13, T3, C1, C4, D1, D2 and P1. They hold for the whole volume. The words of those volumes stay. When a chapter makes a word a registry concept, the registry term rules.
+
+These words have no firm source and wait for a native reader (#2560): slowly decreasing function, division lemma, smooth cutoff sum, optimal truncation, contiguous relation, connection formula, fundamental strip, harmonic sum (of a Mellin transform), strong uniqueness, saturation class and lethargy theorem. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| special function; elementary function | hàm đặc biệt; hàm sơ cấp |
+| asymptotic (formula, expansion, form); asymptotics; f is asymptotic to g | tiệm cận; dáng điệu tiệm cận; $f$ tương đương tiệm cận với $g$. The line that a curve approaches is đường tiệm cận |
+| approximation; best approximation; to approximate | xấp xỉ; xấp xỉ tốt nhất, as in N3; xấp xỉ. Phép xấp xỉ is the act |
+| summability; summable (by a method); to sum a series | tính khả tổng; khả tổng, as in N8; lấy tổng một chuỗi. Khả tổng Abel and khả tổng Cesàro stand without a preposition |
+| summability method; regular (method, matrix) | phương pháp khả tổng; chính quy. Phương pháp lấy tổng is not used |
+| divergent series; partial sum; mean | chuỗi phân kỳ; tổng riêng; trung bình |
+| Tauberian (theorem, condition) | Tauber, as in N12 and T3: định lý Tauber, điều kiện Tauber |
+| kernel | nhân, as in N8 and N13. Hạch is the kernel of a homomorphism, and of machine learning |
+| slowly decreasing | giảm chậm |
+| division lemma | bổ đề chia |
+| translate (of a function); closure | tịnh tiến; bao đóng |
+| remainder (of an expansion); error; error bound | số hạng dư; sai số; cận sai số. Phần dư Taylor of N1 stays |
+| first omitted term; correction | số hạng bị bỏ đầu tiên; số hạng hiệu chỉnh |
+| truncation; optimal truncation | ngắt chuỗi; ngắt tối ưu. |
+| cutoff function; smooth cutoff | hàm cắt; hàm cắt trơn |
+| scale (of functions) | thang |
+| sector; strip; half-plane; cut | hình quạt; dải; nửa mặt phẳng; vết cắt, as in N5 |
+| contour; path; loop | chu tuyến, as in N5; đường lấy tích phân; vòng. Đường viền is not used |
+| branch; principal branch; principal value (of a power) | nhánh; nhánh chính; giá trị chính, as in N5. Phân nhánh stays for ramified |
+| saddle point | điểm yên ngựa, as in N2 and D2 |
+| steepest descent; path of steepest descent | đường dốc nhất. Phương pháp đường dốc nhất is a form of gradient descent in C4, so the name in this volume ends with cho tích phân |
+| stationary phase; stationary point | pha dừng, as in N13; điểm dừng, as in N1 |
+| hypergeometric; confluent | siêu bội, as in P1; hợp lưu. Siêu hình học is not used |
+| contiguous relation; connection formula | hệ thức kề; công thức nối |
+| parameter; argument (of a function); argument (of a complex number); order (of a Bessel function) | tham số; đối số; acgumen, as in N5; cấp. Bậc is the degree of a polynomial, and the order of a mean or of a differential equation is cấp too |
+| zero (of a function); simple zero; interlacing zeros | không điểm, as in N5; không điểm đơn; các không điểm xen kẽ. Nghiệm is a solution of an equation |
+| first coefficient (of a polynomial) | hệ số đầu |
+| recurrence | hệ thức truy hồi, as in C1 |
+| weight; moment | trọng, and hàm trọng as in N13; mômen, as in P1 |
+| rule (Gauss rule); node; quadrature | quy tắc; nút; cầu phương, as in C1 |
+| generating function; addition theorem | hàm sinh; định lý cộng |
+| transform (of a function); inverse transform; inversion | biến đổi; biến đổi ngược; phép nghịch đảo, as in T3 |
+| abscissa of convergence | hoành độ hội tụ, as in T3 |
+| completely monotone | đơn điệu hoàn toàn |
+| fractional (integral) | phân thứ, as in chuyển động Brown phân thứ of P4 |
+| operational calculus | phép tính toán tử. Phép tính hàm is the functional calculus of N12 |
+| alternation; alternate signs; exchange | luân phiên, as in N3; đổi dấu luân phiên; thay điểm. Định lý luân phiên alone is the theorem of the alternative in C4, so the name here ends with cho không gian Haar |
+| strong uniqueness | tính duy nhất mạnh |
+| rate (of an approximation); direct theorem; inverse theorem | tốc độ; định lý thuận; định lý ngược |
+| smoothness; saturation; lethargy | độ trơn; sự bão hòa; sự hội tụ chậm tùy ý. The first use has the word lethargy |
+| bound (noun); lower bound, upper bound; to bound | cận; cận dưới, cận trên; chặn. Bound is never giới hạn, and chặn is only the verb |
+| stated without proof; conjecture; claimed, not refereed; preprint | được phát biểu mà không chứng minh; giả thuyết; được công bố, chưa qua phản biện; bản thảo |
+| milestone (of the volume) | cột mốc |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | log-convex function; Bohr-Mollerup theorem | hàm lồi loga; định lý Bohr-Mollerup |
+| 1 | digamma function; polygamma function; Gauss's digamma theorem | hàm digamma; hàm polygamma; định lý Gauss về hàm digamma |
+| 1 | Gauss multiplication formula; Dirichlet's simplex integral | công thức nhân Gauss; tích phân Dirichlet trên đơn hình |
+| 1 | Hankel contour; incomplete gamma function; error function; Pochhammer symbol | chu tuyến Hankel; hàm gamma không đầy đủ; hàm sai số; ký hiệu Pochhammer |
+| 2 | Bernoulli polynomial; Euler-Maclaurin summation; Stirling series | đa thức Bernoulli; phép lấy tổng Euler-Maclaurin; chuỗi Stirling |
+| 2 | Binet's function; Abel-Plana formula | hàm Binet; công thức Abel-Plana |
+| 3 | summability method; regular summability method; Silverman-Toeplitz theorem | phương pháp khả tổng; phương pháp khả tổng chính quy; định lý Silverman-Toeplitz |
+| 3 | Cesàro mean of order k; Borel sum; Euler sum | trung bình Cesàro cấp $k$; tổng Borel; tổng Euler |
+| 3 | Nörlund mean; Lambert summability; smooth cutoff sum | trung bình Nörlund; tính khả tổng Lambert; tổng với hàm cắt trơn |
+| 4 | Tauberian theorem; slowly decreasing function; Hardy-Littlewood Tauberian theorem | định lý Tauber; hàm giảm chậm; định lý Tauber của Hardy-Littlewood |
+| 4 | Wiener's division lemma; Wiener's Tauberian theorem; Pitt's theorem; Wiener-Ikehara theorem | bổ đề chia của Wiener; định lý Tauber của Wiener; định lý Pitt; định lý Wiener-Ikehara |
+| 5 | asymptotic scale; asymptotic expansion; Borel-Ritt theorem | thang tiệm cận; khai triển tiệm cận; định lý Borel-Ritt |
+| 5 | Watson's lemma; optimal truncation; Stokes phenomenon | bổ đề Watson; ngắt tối ưu; hiện tượng Stokes |
+| 6 | Laplace's method; stationary phase expansion; uniform asymptotic expansion | phương pháp Laplace; khai triển pha dừng; khai triển tiệm cận đều |
+| 6 | saddle point of a holomorphic function; path of steepest descent; method of steepest descent for integrals | điểm yên ngựa của hàm chỉnh hình; đường dốc nhất; phương pháp đường dốc nhất cho tích phân |
+| 7 | hypergeometric function; generalized hypergeometric series; confluent hypergeometric function | hàm siêu bội; chuỗi siêu bội tổng quát; hàm siêu bội hợp lưu |
+| 7 | contiguous relation; connection formula; quadratic transformation; Mellin-Barnes integral | hệ thức kề; công thức nối; phép biến đổi bậc hai; tích phân Mellin-Barnes |
+| 8 | orthonormal polynomials of a measure; Christoffel-Darboux formula; Christoffel function | đa thức trực chuẩn của một độ đo; công thức Christoffel-Darboux; hàm Christoffel |
+| 8 | Jacobi matrix; Gauss rule of a measure; Favard's theorem; moment problem | ma trận Jacobi ba đường chéo; quy tắc Gauss của một độ đo; định lý Favard; bài toán mômen |
+| 8 | Jacobi polynomial; Gegenbauer polynomial; Laguerre polynomial; Mehler-Heine formula | đa thức Jacobi; đa thức Gegenbauer; đa thức Laguerre; công thức Mehler-Heine |
+| 9 | Hankel function; modified Bessel function; spherical Bessel function | hàm Hankel; hàm Bessel biến dạng; hàm Bessel cầu |
+| 9 | Fourier-Bessel series; McMahon expansion | chuỗi Fourier-Bessel; khai triển McMahon |
+| 10 | abscissa of convergence of a Laplace transform; Lerch's theorem; Bromwich integral; Post-Widder formula | hoành độ hội tụ của biến đổi Laplace; định lý Lerch; tích phân Bromwich; công thức Post-Widder |
+| 10 | completely monotone function; operational calculus; fractional integral | hàm đơn điệu hoàn toàn; phép tính toán tử; tích phân phân thứ |
+| 10 | Abel's integral equation; Titchmarsh convolution theorem; Talbot's method | phương trình tích phân Abel; định lý tích chập Titchmarsh; phương pháp Talbot |
+| 11 | Mellin transform; Mellin inversion theorem; fundamental strip | biến đổi Mellin; định lý nghịch đảo Mellin; dải cơ bản |
+| 11 | harmonic sum; Ramanujan's master theorem; Hankel transform | tổng điều hòa (của biến đổi Mellin); định lý bậc thầy Ramanujan; biến đổi Hankel |
+| 12 | Haar space; Kolmogorov criterion; alternation theorem for Haar spaces | không gian Haar; tiêu chuẩn Kolmogorov; định lý luân phiên cho không gian Haar |
+| 12 | strong uniqueness; exchange method | tính duy nhất mạnh; phương pháp thay điểm |
+| 12 | type of a rational function; Newman's theorem on rational approximation | kiểu của hàm hữu tỉ; định lý Newman về xấp xỉ hữu tỉ |
+| 13 | Jackson's theorem; Favard's inequality; inverse theorem of approximation | định lý Jackson; bất đẳng thức Favard; định lý ngược của lý thuyết xấp xỉ |
+| 13 | Bernstein's inequality for trigonometric polynomials; Markov brothers' inequality; interpolation formula of M. Riesz | bất đẳng thức Bernstein cho đa thức lượng giác; bất đẳng thức anh em Markov; công thức nội suy M. Riesz |
+| 13 | second modulus of continuity; Zygmund class | môđun liên tục bậc hai; lớp Zygmund |
+| 13 | saturation class; lethargy theorem; Bernstein constant | lớp bão hòa; định lý về sự hội tụ chậm tùy ý; hằng số Bernstein |
+
+The registry has ma trận Jacobi for the matrix of partial derivatives. So the matrix of a recurrence is ma trận Jacobi ba đường chéo at its home, and ma trận Jacobi alone is a form of it only inside Chapter 8.
+
+Volumes named in the front and back matter: N9 Phương trình đạo hàm riêng; N12 Lý thuyết phổ; N13 Giải tích điều hòa; N24 Phương trình tích phân; N25 Phương trình vi phân và sai phân trong miền phức; N39 Xấp xỉ hữu tỉ; T3 Lý thuyết số giải tích; C1 Giải tích số; D2 Tổ hợp; P3 Lý thuyết xác suất.
