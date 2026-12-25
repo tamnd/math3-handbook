@@ -26,9 +26,11 @@ title: Summary
 | $\mathrm{IV}$ | the fixed first chain value | @sec:hmsg-merkle-damgard |
 | $z_i$ | the chain value after $i$ steps | @sec:hmsg-merkle-damgard |
 | $\mathrm{pad}(L)$ | the bits that the construction appends to an input of $L$ bits | @sec:hmsg-merkle-damgard |
-| $\mathrm{ipad}$, $\mathrm{opad}$ | the bytes 36 and 5c, repeated to one block, in HMAC | @sec:hmsg-hmac-sponge |
-| $r$, $c$ | the rate and the capacity of a sponge | @sec:hmsg-hmac-sponge |
+| $\mathrm{ipad}$ | the byte 36 repeated to one block, in HMAC | @sec:hmsg-hmac-sponge |
+| $\mathrm{opad}$ | the byte 5c repeated to one block, in HMAC | @sec:hmsg-hmac-sponge |
+| $r$ | the rate of a sponge | @sec:hmsg-hmac-sponge |
+| $c$ | the capacity of a sponge | @sec:hmsg-hmac-sponge |
 | $v_{j,k}$ | the value of node $k$ on level $j$ of a Merkle tree | @sec:hmsg-merkle-tree |
 | $\pi_j$ | the value on level $j$ in the proof for one leaf | @sec:hmsg-merkle-tree |
 | $J_0$ | the first counter block of GCM, made from the nonce | @sec:hmsg-authenticated |
-| $H$ in GCM | the point $E_K(0^{128})$ of the code of GCM, not a hash function | @sec:hmsg-authenticated |
+| $H$ | the point $E_K(0^{128})$ of the code of GCM | @sec:hmsg-authenticated |

@@ -1051,6 +1051,8 @@ symbols:
         meaning: 'the subgroup of SL(n, R) that preserves a quadratic form Q'
       - scope: N20/12-simons-cone-bernstein
         meaning: 'the mean curvature of a hypersurface, the sum of the principal curvatures'
+      - scope: C9/04-hash-functions
+        meaning: 'the point E_K(0^128) of the code of GCM'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1389,6 +1391,8 @@ symbols:
         meaning: 'the interest rate'
       - scope: P6/11-black-scholes
         meaning: 'the interest rate'
+      - scope: C9/04-hash-functions
+        meaning: 'the rate of a sponge'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -6398,6 +6402,8 @@ symbols:
         meaning: the number of a film between two rings, its vertical pull divided by 2 pi
       - scope: T3/06-zero-free-regions
         meaning: 'the constant of the zero-free region'
+      - scope: C9/04-hash-functions
+        meaning: 'the capacity of a sponge'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -12788,6 +12794,46 @@ symbols:
         meaning: 'an abelian category'
       - scope: D7/09-polynomial-method
         meaning: 'the ten triples in [6] without a sunflower with three petals'
+  # C9 Cryptography, Chapter 4
+  - latex: '\mathrm{Mac}_k(.)'
+    meaning: 'the tag of the message m under the key k'
+    concept: message-authentication-code
+    volume: C9
+  - latex: '\mathrm{Vrfy}_k(.)'
+    meaning: 'the check of a code: 1 if t is a valid tag of m, else 0'
+    concept: message-authentication-code
+    volume: C9
+  - latex: '\mathrm{Adv}^{\mathrm{prf}}_F(.)'
+    meaning: 'the advantage of the distinguisher D against the keyed function F'
+    volume: C9
+  - latex: 'H^s'
+    meaning: 'the hash function with the public key s'
+    concept: collision-resistance
+    volume: C9
+  - latex: 'h^s'
+    meaning: 'a compression function with the public key s'
+    concept: merkle-damgard-construction
+    volume: C9
+  - latex: '\mathrm{IV}'
+    meaning: 'the fixed first chain value'
+    concept: merkle-damgard-construction
+    volume: C9
+  - latex: '\mathrm{pad}(.)'
+    meaning: 'the bits that the construction appends to an input of L bits'
+    concept: merkle-damgard-construction
+    volume: C9
+  - latex: '\mathrm{ipad}'
+    meaning: 'the byte 36 repeated to one block, in HMAC'
+    concept: hmac-code
+    volume: C9
+  - latex: '\mathrm{opad}'
+    meaning: 'the byte 5c repeated to one block, in HMAC'
+    concept: hmac-code
+    volume: C9
+  - latex: 'J_0'
+    meaning: 'the first counter block of GCM, made from the nonce'
+    concept: authenticated-encryption
+    volume: C9
   # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space

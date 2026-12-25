@@ -39,7 +39,7 @@ Prove @prop:hmsg-nonce-reuse. Show first that $D$ is a nonzero polynomial of deg
 :::
 
 ::: exercise exr:hmsg-length-extension {level=2}
-The package `examples/C9/hashing` has the function `Compress`, which carries out one step of the chain of SHA-256 on a chain value of eight words, and the function `Pad`, which returns the padding of a text of $n$ bytes.
+The package `examples/C9/hashing` has the function `Compress`, which carries out one step of the chain of SHA-256 on a chain value of eight words. It also has the function `Pad`, which returns the padding of a text of $n$ bytes.
 
 1. Write a function that gets a value $t = \mathrm{SHA256}(x)$, the length $n$ of $x$ in bytes and a string $y$, and returns $\mathrm{SHA256}(x \,\|\, \mathrm{Pad}(n) \,\|\, y)$ without using $x$. Follow the proof of @prop:hmsg-length-extension.
 2. Test it with a key that you know. Let $x = k \,\|\, m$, where $k$ is the 16 bytes $\texttt{00}, \texttt{01}, \ldots, \texttt{0f}$ and $m$ is the text `colour=red`, and let $y$ be the text `&colour=blue`. Compare the result of your function with `Sum256` of the whole string.
