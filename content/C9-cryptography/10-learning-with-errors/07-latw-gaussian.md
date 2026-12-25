@@ -93,7 +93,7 @@ The coset mass $\rho_s(\mathbb{Z} + x)/s$ for $0 \le x \le 1$ and three widths. 
 :::
 
 ::: example ex:latw-smoothing (Smoothing the running lattice)
-The running lattice $L$ has $L^* = \frac{1}{11}\{(u, v) \in \mathbb{Z}^2 : u + 3v \equiv 0 \pmod{11}\}$, with the shortest dual vectors $\pm\frac{1}{11}(3, -1)$ of length $0.2875$. By (d), $\eta_\varepsilon(L) \ge \sqrt{\ln(2/\varepsilon)/\pi}/0.2875$, which is $7.49$ for $\varepsilon = 2^{-20}$. The upper bound @eq:latw-smoothing-upper with $n = 2$ and $\lambda_2(L) = \sqrt{13}$ gives $\eta_\varepsilon(L) \le \sqrt{\ln(4(1 + 2^{20}))/\pi} \cdot 3.6056 = 7.94$. A numerical search over the dual lattice gives the true value $7.4908$, just above the lower bound. So a Gaussian of width $s = 7.5$ on the running lattice has, up to a relative error of $2^{-20}$, the same mass on every coset.
+The running lattice $L$ has $L^* = \frac{1}{11}\{(u, v) \in \mathbb{Z}^2 : u + 3v \equiv 0 \pmod{11}\}$, with the shortest dual vectors $\pm\frac{1}{11}(3, -1)$ of length $0.2875$. By (d), $\eta_\varepsilon(L) \ge \sqrt{\ln(2/\varepsilon)/\pi}/0.2875$, which is $7.49$ for $\varepsilon = 2^{-20}$. The upper bound @eq:latw-smoothing-upper with $n = 2$ and $\lambda_2(L) = \sqrt{13}$ gives $\eta_\varepsilon(L) \le \sqrt{\ln(4(1 + 2^{20}))/\pi} \cdot 3.6056 = 7.94$. A numerical search over the dual lattice gives the true value $7.4908$, slightly above the lower bound. So a Gaussian of width $s = 7.5$ on the running lattice has, up to a relative error of $2^{-20}$, the same mass on every coset.
 :::
 
 ::: pitfall pit:latw-sigma-s (The width is not the standard deviation)

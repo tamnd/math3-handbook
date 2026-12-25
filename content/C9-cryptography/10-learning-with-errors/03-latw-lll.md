@@ -81,7 +81,7 @@ func LLL(b [][]int64, delta *big.Rat) ([][]int64, int) {
 }
 ```
 
-The indices in Go start at $0$, so `k` runs from $1$ to $n - 1$. Recomputing all of Gram-Schmidt after a swap is slow but plain. A swap changes only $b_{k-1}^*$, $b_k^*$ and a few $\mu_{ij}$, and fast programs update just those.
+The indices in Go start at $0$, so `k` runs from $1$ to $n - 1$. Recomputing all of Gram-Schmidt after a swap is slow but plain. A swap changes only $b_{k-1}^*$, $b_k^*$ and a few $\mu_{ij}$, and fast programs update only those.
 
 ::: example ex:latw-lll-plane (LLL on the bad basis)
 Start with $b_1 = (23, 14)$, $b_2 = (37, 23)$. Here $\mu_{21} = \frac{1173}{725} = 1.618$, so $c = 2$ and $b_2 = (37, 23) - 2(23, 14) = (-9, -5)$. Now $\mu_{21} = -\frac{277}{725}$ and $\lvert b_2^* \rvert^2 = \frac{121}{725}$, far below $(\frac34 - \mu_{21}^2) \cdot 725$, so we swap.
