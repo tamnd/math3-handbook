@@ -9865,6 +9865,9 @@ symbols:
     meaning: the j-invariant c_4^3/Delta of a Weierstrass equation
     concept: j-invariant-weierstrass
     volume: T4
+    local:
+      - scope: F9/10-measurable-cardinals
+        meaning: 'an elementary embedding of the universe \mathbf{V} into a transitive class M'
   # T4 Elliptic Curves, Chapter 3
   - latex: '\psi_{.}'
     meaning: the division polynomial psi_n of y^2 = x^3 + ax + b, zero at the points of E[n] other than O
@@ -10364,6 +10367,9 @@ symbols:
     meaning: the homotopy class of a map f, or the path homotopy class of a path f
     concept: path-homotopy
     volume: G5
+    local:
+      - scope: F9/10-measurable-cardinals
+        meaning: 'the element of the ultrapower of the universe that the function f represents'
   - latex: 'f_*'
     meaning: the homomorphism induced by a map f
     concept: induced-homomorphism
@@ -15865,4 +15871,26 @@ symbols:
     volume: F9
   - latex: '\mathbb{C}_S'
     meaning: the poset of the countable closed subsets of S with a maximum, which adds a club inside S
+    volume: F9
+  # F9 Forcing, Chapter 10
+  - latex: 'f <_U g'
+    meaning: 'f(\xi) < g(\xi) for all \xi in a set of the ultrafilter U'
+    volume: F9
+  - latex: '[A]^n'
+    meaning: 'the set of the subsets of A with exactly n elements'
+    volume: F9
+  - latex: '[A]^{<\omega}'
+    meaning: 'the set of the finite subsets of A'
+    volume: F9
+  - latex: '\operatorname{Ult}(\mathbf{V}, U)'
+    meaning: 'the ultrapower of the universe by the ultrafilter U'
+    concept: ultrapower-of-universe
+    volume: F9
+  - latex: '\operatorname{crit}(.)'
+    meaning: 'the critical point of an elementary embedding j, the least ordinal that j moves'
+    concept: critical-point-of-embedding
+    volume: F9
+  - latex: '0^\#'
+    meaning: 'zero sharp, the set of the numbers of the formulas that are true in L for \omega_1, ..., \omega_n'
+    concept: zero-sharp
     volume: F9

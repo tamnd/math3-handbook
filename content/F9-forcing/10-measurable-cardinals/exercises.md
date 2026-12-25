@@ -13,7 +13,7 @@ Let $\mu$ be an infinite cardinal and $U$ an ultrafilter on $S$. Show that $U$ i
 :::
 
 ::: exercise exr:msbl-omega {level=1}
-Show that $\omega$ satisfies the definition of a measurable cardinal except for the word "uncountable". Which of the two parts of the proof of @thm:msbl-inaccessible are true for $\omega$? Is there an ultrafilter on $\omega$ with the property of $f$ in @def:msbl-normal?
+Show that $\omega$ satisfies the definition of a measurable cardinal except for the word "uncountable". Which of the two parts of the proof of @thm:msbl-inaccessible are true for $\omega$? Is there a nonprincipal ultrafilter on $\omega$ such that each function with $f(n) < n$ on a large set is constant on a large set?
 :::
 
 ::: exercise exr:msbl-not-moved {level=1}
