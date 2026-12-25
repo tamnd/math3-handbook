@@ -2,7 +2,7 @@
 title: How small L becomes
 ---
 
-Scott's theorem says that $\mathbf{L}$ is not everything if there is a measurable cardinal. It does not say where the first missing set is. It could have a huge rank. In this section we find it at the bottom: almost all real numbers are missing. As before, a *real* is a subset of $\omega$, or its characteristic function in $2^\omega$.
+Scott's theorem says that $\mathbf{L}$ is not everything if there is a measurable cardinal. It does not say where the first missing set is. It could have a large rank. In this section we find it at the bottom: almost all real numbers are missing. As before, a *real* is a subset of $\omega$, or its characteristic function in $2^\omega$.
 
 ## Large submodels with small parts
 
@@ -13,6 +13,8 @@ Let $\kappa$ be a measurable cardinal. Let $\mathfrak{A}$ be a structure for a c
 :::
 
 ::: proof
+This is the hardest proof of the section. You can skip it on a first reading.
+
 *Skolem functions.* For each formula $\varphi(y, x_1, \dots, x_n)$ of the language choose a function $h_\varphi : A^n \to A$ such that $h_\varphi(\bar{a})$ is some $b$ with $\mathfrak{A} \models \varphi[b, \bar{a}]$ if there is one. A formula without variables $x_i$ gets one that does not occur, so $n \ge 1$. Let $T$ be the smallest set of functions $t : A^n \to A$ with $n \ge 1$ that contains the projections $t(a_1, \dots, a_n) = a_i$ and all $h_\varphi$, and that is closed under composition. The set $T$ is countable. If $X \subseteq A$ is not empty, then the set of all values $t(\bar{a})$ with $t \in T$ and $\bar{a}$ from $X$ is the universe of an elementary substructure, by the Tarski-Vaught test (@thm:lsk-tarski-vaught).
 
 *Colors.* Fix a bijection $e : \kappa \to A$ and a normal ultrafilter $U$ on $\kappa$. For each $t \in T$ with $n$ variables we color the sets in $[\kappa]^n$. For $\xi_1 < \dots < \xi_n$ let
@@ -60,7 +62,7 @@ Let $\omega \le \alpha < \omega_1$. We repeat the last proof with $P = \mathcal{
 Let $\theta = \omega_1^{\mathbf{V}}$. It is a regular uncountable cardinal in $\mathbf{V}$, and so in $\mathbf{L}$. Let $\mu < \theta$ be a cardinal of $\mathbf{L}$. In $\mathbf{L}$ there is a bijection from $\mathcal{P}(\mu) \cap \mathbf{L}$ to the ordinal $(2^\mu)^{\mathbf{L}}$. By the first part this ordinal is countable in $\mathbf{V}$, so $(2^\mu)^{\mathbf{L}} < \theta$. So $\theta$ is a strong limit in $\mathbf{L}$.
 :::
 
-Compare this with Chapter 6. By forcing we can add reals to $\mathbf{L}$, but $\omega_1^{\mathbf{L}}$ stays a cardinal if we use Cohen's poset. A measurable cardinal, far above the continuum, makes $\omega_1^{\mathbf{L}}$ countable. A statement about a very large set decides something about the reals.
+Compare this with Chapter 6. By forcing we can add reals to $\mathbf{L}$, but $\omega_1^{\mathbf{L}}$ stays a cardinal if we use Cohen's poset. A measurable cardinal, far above the continuum, makes $\omega_1^{\mathbf{L}}$ countable. A statement about a set far above the reals decides something about the reals.
 
 ## Zero sharp
 
@@ -74,10 +76,10 @@ We say that $0^\#$ *exists* if there is a limit ordinal $\lambda$ such that $L_\
 Here each formula has a number by a fixed coding, so $0^\#$ is a real. A measurable cardinal $\kappa$ gives such indiscernibles at once. Color each finite set $\{\xi_1 < \dots < \xi_n\} \subseteq \kappa$ with the set of the formulas that are true in $L_\kappa$ for $\xi_1, \dots, \xi_n$. There are at most $2^{\aleph_0} < \kappa$ colors. By part 2 of @thm:msbl-rowbottom there is a homogeneous $H$ of size $\kappa$, and $H$ is a set of indiscernibles.
 
 ::: theorem thm:msbl-silver (Silver)
-Suppose that $0^\#$ exists. Then there is a closed unbounded class $I$ of ordinals that contains each uncountable cardinal of $\mathbf{V}$, such that for each uncountable cardinal $\kappa$ the set $I \cap \kappa$ is a set of indiscernibles for $L_\kappa$, and $(L_\kappa, \in) \preccurlyeq (L_\lambda, \in)$ for all uncountable cardinals $\kappa < \lambda$. Each uncountable cardinal of $\mathbf{V}$ is inaccessible in $\mathbf{L}$.
+Suppose that $0^\#$ exists. Then there is a closed unbounded class $I$ of ordinals with these properties. It contains each uncountable cardinal of $\mathbf{V}$, and for each uncountable cardinal $\kappa$ the set $I \cap \kappa$ is a set of indiscernibles for $L_\kappa$. For all uncountable cardinals $\kappa < \lambda$ we have $(L_\kappa, \in) \preccurlyeq (L_\lambda, \in)$, and each of them is inaccessible in $\mathbf{L}$.
 :::
 
-Jack Silver proved this in his thesis [@silver1971]. The books [@jech2003, Chapter 18] and [@kanamori2003, Section 9] have the proof, and also the converse direction. So if $0^\#$ exists, then $\mathbf{L}$ cannot tell the cardinals $\aleph_1, \aleph_2, \dots$ of $\mathbf{V}$ apart. The real $0^\#$ is not in $\mathbf{L}$. If it does not exist, then a famous theorem of Ronald Jensen says that $\mathbf{L}$ is close to $\mathbf{V}$ in a precise sense. No proof in this book uses it.
+Jack Silver proved this in his thesis [@silver1971]. The books [@jech2003, Chapter 18] and [@kanamori2003, Section 9] have the proof, and also the converse direction. So if $0^\#$ exists, then $\mathbf{L}$ cannot tell the cardinals $\aleph_1, \aleph_2, \dots$ of $\mathbf{V}$ apart. The real $0^\#$ is not in $\mathbf{L}$. If it does not exist, then a theorem of Ronald Jensen says that $\mathbf{L}$ is close to $\mathbf{V}$ in a precise sense. No proof in this book uses it.
 
 ::: check chk:msbl-reals-of-l
 1. In the proof of @thm:msbl-reals-of-l, why does the ordinary downward Löwenheim-Skolem theorem not help? It gives an $X$ such that $X \cap P$ is countable.

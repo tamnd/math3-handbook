@@ -88,6 +88,8 @@ We return to $M$ and $j$ for a nonprincipal $\kappa$-complete ultrafilter $U$ on
 :::
 
 ::: proof
+This is the hardest proof of the section. You can skip it on a first reading.
+
 *Part 1.* Let $a_\alpha = [f_\alpha]$ and $\kappa = [h]$ with $h : \kappa \to \kappa$. For $\xi < \kappa$ let $F(\xi)$ be the function with domain $h(\xi)$ and the values $F(\xi)(\alpha) = f_\alpha(\xi)$ for $\alpha < h(\xi)$. By @thm:msbl-los, $[F]$ is a function in $M$ with domain $[h] = \kappa$. Let $\alpha < \kappa$. For all $\xi$ in the large set $\{\xi : h(\xi) > \alpha\}$ we have $F(\xi)(\alpha) = f_\alpha(\xi)$. So the value of $[F]$ at $j(\alpha) = \alpha$ is $[f_\alpha] = a_\alpha$. Hence $[F]$ is the sequence. For $X \subseteq \kappa$ take the sequence of zeros and ones that describes $X$.
 
 *Part 2.* By part 1, $M$ and $\mathbf{V}$ have the same subsets of $\kappa$. In $M$ there is a bijection between $\mathcal{P}(\kappa)$ and the ordinal $(2^\kappa)^M$. So $2^\kappa \le (2^\kappa)^M$ in $\mathbf{V}$. Since $\kappa$ is inaccessible in $\mathbf{V}$, the ordinal $j(\kappa)$ is inaccessible in $M$. In particular it is a strong limit there, and $\kappa < j(\kappa)$. So $(2^\kappa)^M < j(\kappa)$. Each ordinal below $j(\kappa)$ is $[f]$ for a function $f : \kappa \to \kappa$, and there are $\kappa^\kappa = 2^\kappa$ such functions. So $|j(\kappa)| \le 2^\kappa$, that is, $j(\kappa) < (2^\kappa)^+$.
@@ -95,7 +97,7 @@ We return to $M$ and $j$ for a nonprincipal $\kappa$-complete ultrafilter $U$ on
 *Part 3.* Suppose that $U \in M$. By part 1 all functions from $\kappa$ to $\kappa$ are in $M$, so they form a set $W \in M$. The relation $f <_U g$ on $W$ is defined from $U$, so it is in $M$. The map $f \mapsto [f]$ on $W$ is its collapse onto the ordinal $j(\kappa)$. By @thm:absm-recursion this map is in $M$. So in $M$ there is a map from $W$ onto $j(\kappa)$, and $W$ has $(2^\kappa)^M$ elements there. By part 2 this ordinal is less than $j(\kappa)$, and $j(\kappa)$ is a cardinal in $M$. This is a contradiction.
 :::
 
-Part 2 tells us exactly where $j(\kappa)$ is, up to its cardinality. In $M$ it is a huge cardinal: inaccessible, and measurable by elementarity. In $\mathbf{V}$ it is not even a cardinal, since it is between $2^\kappa$ and the next cardinal. So $\mathbf{V}$ knows a map from $2^\kappa$ onto $j(\kappa)$, and $M$ does not.
+Part 2 tells us exactly where $j(\kappa)$ is, up to its cardinality. In $M$ it is a large cardinal: inaccessible, and measurable by elementarity. In $\mathbf{V}$ it is not even a cardinal, since it is between $2^\kappa$ and the next cardinal. So $\mathbf{V}$ knows a map from $2^\kappa$ onto $j(\kappa)$, and $M$ does not.
 
 ## Reflection
 

@@ -44,7 +44,7 @@ Let $\kappa$ be measurable, and let $a$ be a real, or any other set in $V_\kappa
 
 So a measurable cardinal is far away from $\mathbf{L}$. We cannot reach $\mathbf{V}$ from $\mathbf{L}$ by adding one real, or one set in $V_\kappa$. The next section shows that the distance can be seen much lower, in the set of the real numbers.
 
-Scott's theorem does not say that $\mathbf{V} = \mathbf{L}$ is false. It says that two attractive statements exclude each other. If you accept measurable cardinals, then you reject $\mathbf{V} = \mathbf{L}$. If you accept $\mathbf{V} = \mathbf{L}$, then Ulam's question has the answer no.
+Scott's theorem does not say that $\mathbf{V} = \mathbf{L}$ is false. It says that two statements exclude each other, and that we can accept only one of them. If you accept measurable cardinals, then you reject $\mathbf{V} = \mathbf{L}$. If you accept $\mathbf{V} = \mathbf{L}$, then Ulam's question has the answer no.
 
 ::: check chk:msbl-scott
 1. The proof takes the least measurable cardinal. Suppose that you take any measurable $\kappa$. At which place does the proof fail?

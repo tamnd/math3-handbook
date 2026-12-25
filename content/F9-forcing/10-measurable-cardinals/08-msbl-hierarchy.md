@@ -11,6 +11,8 @@ Let $M$ be a countable transitive model of ZFC. Let $\kappa$ be a measurable car
 :::
 
 ::: proof
+This is the hardest proof of the section. You can skip it on a first reading.
+
 Let $U \in M$ be a nonprincipal $\kappa$-complete ultrafilter on $\kappa$ in $M$. In $M[G]$ the set $\kappa$ can have new subsets, so $U$ is perhaps no ultrafilter there. We take the filter that $U$ generates. In $M[G]$ let
 $$ W = \{X \subseteq \kappa : A \subseteq X \text{ for some } A \in U\} . $$ {#eq:msbl-generated}
 Then $\kappa \in W$ and $\emptyset \notin W$, and $W$ is closed under supersets and finite intersections. Each set in $U$ is infinite, so $W$ contains no set with one element.
@@ -98,7 +100,7 @@ So large cardinals do decide natural statements about the reals, if these have a
 
 This last part reports on open questions. We checked the sources on 25 December 2026.
 
-$\mathbf{L}$ is too small for a measurable cardinal, and $\mathbf{L}[U]$ has only one. Is there an inner model that looks like $\mathbf{L}$, is close to $\mathbf{V}$, and has all large cardinals that $\mathbf{V}$ has? W. Hugh Woodin's program searches for such a model, called *Ultimate L* [@woodin2017]. It is connected with the class $\mathbf{HOD}$ of @thm:cstr-hod. Woodin proved a dichotomy: above a large enough cardinal, called extendible, $\mathbf{HOD}$ is either very close to $\mathbf{V}$ or very far from it. His *HOD conjecture* says, roughly, that ZFC with such a cardinal proves the first case. It is open.
+$\mathbf{L}$ is too small for a measurable cardinal, and $\mathbf{L}[U]$ has only one. Is there an inner model that looks like $\mathbf{L}$, is close to $\mathbf{V}$, and has all large cardinals that $\mathbf{V}$ has? W. Hugh Woodin's program searches for such a model, called *Ultimate L* [@woodin2017]. It is connected with the class $\mathbf{HOD}$ of @thm:cstr-hod. Woodin proved a dichotomy: above a large enough cardinal, called extendible, $\mathbf{HOD}$ is either close to $\mathbf{V}$ or far from it. His *HOD conjecture* says, roughly, that ZFC with such a cardinal proves the first case. It is open.
 
 In 2024 Juan P. Aguilera, Joan Bagaria and Philipp Lücke defined *exacting cardinals* [@aguilerabagarialucke2024]. They state that an exacting cardinal implies $\mathbf{V} \ne \mathbf{HOD}$. They also state that an exacting cardinal above an extendible one gives the second case of the dichotomy. So if ZFC with such a pair of cardinals is consistent, then the HOD conjecture is false. They prove the consistency of this theory from the consistency of some large cardinals in ZF that contradict the axiom of choice. Nobody knows if those are consistent. The paper is a preprint, and its page on arXiv named no journal on the day of our check.
 

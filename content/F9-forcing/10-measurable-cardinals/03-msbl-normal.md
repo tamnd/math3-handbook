@@ -76,6 +76,8 @@ Let $U$ be a normal ultrafilter on $\kappa$, and let $\gamma < \kappa$.
 :::
 
 ::: proof
+This is the hardest proof of the section. You can skip it on a first reading.
+
 *Part 1.* We use induction on $n$, for the fixed $U$ and all functions $F$. For $n = 1$ the function $F$ cuts $\kappa$ into at most $|\gamma|$ parts. This is less than $\kappa$, so one part is large.
 
 Let the claim be true for $n$, and let $F : [\kappa]^{n + 1} \to \gamma$. For each $\alpha < \kappa$ define a coloring $F_\alpha$ of the sets $x \in [\kappa]^n$ by

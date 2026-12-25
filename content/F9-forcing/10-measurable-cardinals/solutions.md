@@ -173,8 +173,44 @@ The algorithm finds 4 points two times, 5 points seven times and 6 points eleven
 
 ::: solution exr:msbl-lean
 ```lean
-LEANHERE
+import Mathlib.Order.Filter.CardinalInter
+import Mathlib.Order.Filter.Ultrafilter.Basic
+
+open Cardinal Set
+
+universe u
+
+theorem least_complete {α : Type u} (U : Ultrafilter α)
+    [CountableInterFilter (U : Filter α)]
+    (least : ∀ (β : Type u) (D : Ultrafilter β),
+      CountableInterFilter (D : Filter β) → (∀ b, {b} ∉ D) → #α ≤ #β) :
+    CardinalInterFilter (U : Filter α) #α := by
+  classical
+  refine ⟨fun S hS hmem ↦ ?_⟩
+  by_contra hnot
+  have hN : (⋂₀ S)ᶜ ∈ U := Ultrafilter.compl_mem_iff_notMem.2 hnot
+  obtain ⟨s₀, h₀⟩ : S.Nonempty := by
+    rw [nonempty_iff_ne_empty]
+    rintro rfl
+    exact hnot (by simp)
+  let f : α → S := fun x ↦
+    if h : ∃ s ∈ S, x ∉ s then ⟨h.choose, h.choose_spec.1⟩ else ⟨s₀, h₀⟩
+  have key : ∀ x ∈ (⋂₀ S)ᶜ, x ∉ (f x : Set α) := by
+    intro x hx
+    have h : ∃ s ∈ S, x ∉ s := by simpa using hx
+    simp only [f, dif_pos h]
+    exact h.choose_spec.2
+  refine absurd (least S (U.map f) ?_ fun s hs ↦ ?_) (not_le.2 hS)
+  · rw [Ultrafilter.coe_map]
+    infer_instance
+  · have h1 : f ⁻¹' {s} ∈ U := hs
+    have h2 : (s : Set α) ∈ U := hmem s s.2
+    refine U.empty_notMem (Filter.mem_of_superset
+      (Filter.inter_mem (Filter.inter_mem h1 h2) hN) ?_)
+    rintro x ⟨⟨hx, hxs⟩, hxN⟩
+    have : f x = s := hx
+    exact key x hxN (this ▸ hxs)
 ```
 
-The set `S` has fewer than `#α` members, all of them in `U`. If its intersection is not in `U`, then the complement of the intersection is. The function `f` sends each point `x` of this complement to a member of `S` that does not contain `x`. The image `U.map f` is a countably complete ultrafilter on `S`. It is nonprincipal: a point `x` in the complement with `f x = s` is not in `s`, but `s` is large. So `least` gives `#α ≤ #S`, a contradiction.
+The set `S` has fewer than `#α` members, all of them in `U`. If its intersection is not in `U`, then the complement of the intersection is. The function `f` sends each point `x` of this complement to a member of `S` that does not contain `x`. The image `U.map f` is a countably complete ultrafilter on `S`. It is nonprincipal: a point `x` in the complement with `f x = s` is not in `s`, but `s` is large. So `least` gives `#α ≤ #S`, a contradiction. The proof does not use that `U` is nonprincipal, so this is not a hypothesis. For a principal `U` the claim is true for any `α`.
 :::
