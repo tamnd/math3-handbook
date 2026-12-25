@@ -35,7 +35,7 @@ reviewed_by: ""
 
 ::: answer chk:itoi-wiener
 1. Theo @prop:itoi-wiener-gaussian, nó có phân phối chuẩn với trung bình $0$ và phương sai $\int_0^2 (1 + s)^2 \, ds = (27 - 1)/3 = 26/3$.
-2. Có. $B_1 = \int_0^1 1 \, dB$, nên cặp này là Gauss theo @prop:itoi-wiener-gaussian, với hiệp phương sai $\int_0^1 (1 - 2s) \, ds = 0$. Các biến Gauss đồng thời có hiệp phương sai $0$ thì độc lập.
+2. Có. $B_1 = \int_0^1 1 \, dB$, nên cặp này là một vectơ Gauss theo @prop:itoi-wiener-gaussian, với hiệp phương sai $\int_0^1 (1 - 2s) \, ds = 0$. Các biến Gauss đồng thời có hiệp phương sai $0$ thì độc lập.
 :::
 
 ::: answer chk:itoi-stratonovich
@@ -46,7 +46,7 @@ reviewed_by: ""
 ::: solution exr:itoi-parts
 Cho $0 = t_0 < \dots < t_n = t$ là một phân hoạch. Tổng của $t_{k+1} B(t_{k+1}) - t_k B(t_k)$ thu gọn thành $t B_t$, nên đẳng thức đã cho dẫn đến
 $$ t B_t = \sum_k t_k \Delta_k + \sum_k B(t_{k+1})(t_{k+1} - t_k) . $$
-Khi đường kính dần tới $0$, tổng thứ nhất là một tổng trái của hàm liên tục $s$, và nó dần tới $\int_0^t s \, dB_s$ theo xác suất theo @prop:itoi-riemann. Tổng thứ hai là một tổng Riemann của quỹ đạo liên tục $B$, và nó dần tới $\int_0^t B_s \, ds$ trên mọi quỹ đạo. Vế trái không thay đổi, nên $t B_t = \int_0^t s \, dB_s + \int_0^t B_s \, ds$ hầu chắc chắn.
+Khi đường kính dần tới $0$, tổng thứ nhất là một tổng trái của hàm liên tục $s$, và nó dần tới $\int_0^t s \, dB_s$ theo xác suất, nhờ @prop:itoi-riemann. Tổng thứ hai là một tổng Riemann của quỹ đạo liên tục $B$, và nó dần tới $\int_0^t B_s \, ds$ trên mọi quỹ đạo. Vế trái không thay đổi, nên $t B_t = \int_0^t s \, dB_s + \int_0^t B_s \, ds$ hầu chắc chắn.
 :::
 
 ::: solution exr:itoi-mean-square
@@ -54,7 +54,7 @@ Bằng phép đẳng cự, $\mathbb{E} (\int_0^1 B \, dB)^2 = \int_0^1 \mathbb{E
 :::
 
 ::: solution exr:itoi-elementary-martingale
-Đặt $X = B_{t \wedge b} - B_{t \wedge a}$. Khi đó $Y_t = \xi X$, và $\mathbb{E} |Y_t| \le (\mathbb{E} \xi^2)^{1/2} (\mathbb{E} X^2)^{1/2} < \infty$. Cho $s \le t$. Nếu $t \le a$, thì $Y_s = Y_t = 0$. Nếu $s \ge a$, thì $\xi$ là $\mathcal{F}_s$-đo được, $Y_t - Y_s = \xi (B_{t \wedge b} - B_{s \wedge b})$, và cả $\xi$ lẫn tích đều khả tích, nên $\mathbb{E}[Y_t - Y_s \mid \mathcal{F}_s] = \xi \, \mathbb{E}[B_{t \wedge b} - B_{s \wedge b} \mid \mathcal{F}_s] = 0$. Nếu $s < a < t$, thì trường hợp này với $a$ thay cho $s$ cho $\mathbb{E}[Y_t \mid \mathcal{F}_a] = Y_a = 0$, và quy tắc tháp cho $\mathbb{E}[Y_t \mid \mathcal{F}_s] = 0 = Y_s$. Vậy $Y$ là một martingale.
+Đặt $X = B_{t \wedge b} - B_{t \wedge a}$. Khi đó $Y_t = \xi X$, và $\mathbb{E} |Y_t| \le (\mathbb{E} \xi^2)^{1/2} (\mathbb{E} X^2)^{1/2} < \infty$. Cho $s \le t$. Nếu $t \le a$, thì $Y_s = Y_t = 0$. Nếu $s \ge a$, thì $\xi$ là $\mathcal{F}_s$-đo được, $Y_t - Y_s = \xi (B_{t \wedge b} - B_{s \wedge b})$, và cả $\xi$ lẫn tích đều khả tích, nên $\mathbb{E}[Y_t - Y_s \mid \mathcal{F}_s] = \xi \, \mathbb{E}[B_{t \wedge b} - B_{s \wedge b} \mid \mathcal{F}_s] = 0$. Nếu $s < a < t$, thì áp dụng trường hợp này với $a$ thay cho $s$, ta được $\mathbb{E}[Y_t \mid \mathcal{F}_a] = Y_a = 0$, và quy tắc tháp cho $\mathbb{E}[Y_t \mid \mathcal{F}_s] = 0 = Y_s$. Vậy $Y$ là một martingale.
 
 Với mômen bậc hai, $X$ độc lập với $\mathcal{F}_a$ và có $\mathbb{E} X^2 = t \wedge b - t \wedge a$, còn $\xi^2$ là $\mathcal{F}_a$-đo được. Vậy $\mathbb{E} Y_t^2 = \mathbb{E} \xi^2 \, \mathbb{E} X^2 = \mathbb{E} \xi^2 \, (t \wedge b - t \wedge a)$. Điều kiện $\xi$ bị chặn trong @def:itoi-elementary chỉ để cho tiện; bình phương khả tích là đủ.
 :::
@@ -75,13 +75,13 @@ và tương tự $\mathbb{E} |\langle X, N - N^j \rangle_t| \le (\mathbb{E} \lan
 ::: solution exr:itoi-associativity
 Đặt $X = H \cdot M$. Theo @eq:itoi-characterization với $N = X$ rồi với $N = M$, $\langle X \rangle = \int H \, d\langle M, X \rangle = \int H^2 \, d\langle M \rangle$. Vậy $\mathbb{E} \int K^2 \, d\langle X \rangle = \mathbb{E} \int K^2 H^2 \, d\langle M \rangle < \infty$, và $K \in L^2(X)$. Với $N \in \mathbb{H}^2$, đặc trưng ấy cho $K \cdot X$ rồi cho $X$ dẫn đến
 $$ \langle K \cdot X, N \rangle_t = \int_0^t K_s \, d\langle X, N \rangle_s = \int_0^t K_s H_s \, d\langle M, N \rangle_s , $$
-vì một tích phân Stieltjes theo $\int H \, dA$ là tích phân của tích theo $A$. Vậy $K \cdot X$ thỏa mãn đặc trưng của $(KH) \cdot M$. Tính duy nhất trong @thm:itoi-integral cho $K \cdot X = (KH) \cdot M$.
+vì một tích phân Stieltjes theo $\int H \, dA$ bằng tích phân theo $A$ của tích hai hàm. Vậy $K \cdot X$ thỏa mãn đặc trưng của $(KH) \cdot M$. Tính duy nhất trong @thm:itoi-integral cho $K \cdot X = (KH) \cdot M$.
 :::
 
 ::: solution exr:itoi-cube
 Trên một phân hoạch của $[0, t]$, đẳng thức với $a = B(t_k)$ và $b = B(t_{k+1})$ cho
 $$ B_t^3 = 3 \sum_k B(t_k)^2 \Delta_k + 3 \sum_k B(t_k) \Delta_k^2 + \sum_k \Delta_k^3 . $$
-Khi đường kính dần tới $0$, tổng thứ nhất dần tới $3 \int_0^t B^2 \, dB$ theo xác suất theo @prop:itoi-riemann. Tổng cuối có giá trị tuyệt đối không vượt quá $\max_k |\Delta_k| \sum_k \Delta_k^2$, và cận này dần tới $0 \cdot t = 0$ theo xác suất. Trong tổng ở giữa, đặt $h_k = t_{k+1} - t_k$. Các số hạng $B(t_k)(\Delta_k^2 - h_k)$ có trung bình $0$ khi biết $\mathcal{F}_{t_k}$, nên chúng trực giao, và
+Khi đường kính dần tới $0$, tổng thứ nhất dần tới $3 \int_0^t B^2 \, dB$ theo xác suất, nhờ @prop:itoi-riemann. Tổng cuối có giá trị tuyệt đối không vượt quá $\max_k |\Delta_k| \sum_k \Delta_k^2$, và cận này dần tới $0 \cdot t = 0$ theo xác suất. Trong tổng ở giữa, đặt $h_k = t_{k+1} - t_k$. Các số hạng $B(t_k)(\Delta_k^2 - h_k)$ có trung bình $0$ khi biết $\mathcal{F}_{t_k}$, nên chúng trực giao, và
 $$ \mathbb{E} \Bigl( \sum_k B(t_k)(\Delta_k^2 - h_k) \Bigr)^2 = \sum_k t_k \cdot 2 h_k^2 \le 2 t^2 \max_k h_k \to 0 . $$
 Ngoài ra $\sum_k B(t_k) h_k \to \int_0^t B_s \, ds$ trên mọi quỹ đạo. Vậy
 $$ \int_0^t B_s^2 \, dB_s = \frac{B_t^3}{3} - \int_0^t B_s \, ds . $$
@@ -121,7 +121,7 @@ vì $M^\tau_u = M_{u \wedge \tau}$ với mọi $u$.
 ::: solution exr:itoi-lambda-point
 Đặt $h_k = t_{k+1} - t_k$, $s_k = t_k + \lambda h_k$, $a_k = B(s_k) - B(t_k)$ và $b_k = B(t_{k+1}) - B(s_k)$. Khi đó $\Delta_k = a_k + b_k$, và
 $$ S_n = L_n + \sum_k a_k \Delta_k = L_n + \sum_k a_k^2 + \sum_k a_k b_k , $$
-trong đó $L_n$ là tổng trái. Theo @eq:itoi-left-identity, $\mathbb{E}(L_n - (B_t^2 - t)/2)^2 = \frac14 \operatorname{Var} \sum_k \Delta_k^2 = \frac12 \sum_k h_k^2$, dần tới $0$. Các $a_k^2$ độc lập, có trung bình $\lambda h_k$ và phương sai $2 \lambda^2 h_k^2$, nên $\mathbb{E}(\sum_k a_k^2 - \lambda t)^2 = 2 \lambda^2 \sum_k h_k^2 \to 0$. Các tích $a_k b_k$ có trung bình $0$, chúng trực giao, và $\mathbb{E}(\sum_k a_k b_k)^2 = \lambda (1 - \lambda) \sum_k h_k^2 \to 0$. Vì $\sum_k h_k^2 \le t \max_k h_k$, cả ba phần đều hội tụ trong $L^2$, và $S_n \to (B_t^2 - t)/2 + \lambda t$. Giá trị $\lambda = 0$ cho tích phân Itô, và $\lambda = 1/2$ cho $B_t^2/2$, tích phân Stratonovich của @exr:itoi-strat-bb.
+trong đó $L_n$ là tổng trái. Theo @eq:itoi-left-identity, $\mathbb{E}(L_n - (B_t^2 - t)/2)^2 = \frac14 \operatorname{Var} \sum_k \Delta_k^2 = \frac12 \sum_k h_k^2$, và đại lượng này dần tới $0$. Các $a_k^2$ độc lập, có trung bình $\lambda h_k$ và phương sai $2 \lambda^2 h_k^2$, nên $\mathbb{E}(\sum_k a_k^2 - \lambda t)^2 = 2 \lambda^2 \sum_k h_k^2 \to 0$. Các tích $a_k b_k$ có trung bình $0$, chúng trực giao, và $\mathbb{E}(\sum_k a_k b_k)^2 = \lambda (1 - \lambda) \sum_k h_k^2 \to 0$. Vì $\sum_k h_k^2 \le t \max_k h_k$, cả ba phần đều hội tụ trong $L^2$, và $S_n \to (B_t^2 - t)/2 + \lambda t$. Giá trị $\lambda = 0$ cho tích phân Itô, và $\lambda = 1/2$ cho $B_t^2/2$, tích phân Stratonovich của @exr:itoi-strat-bb.
 :::
 
 ::: solution exr:itoi-random-interval
@@ -133,7 +133,7 @@ Mỗi $T_n$ là một dạng tuyến tính trên không gian Banach $C[0, 1]$ v�
 
 Dãy $T_n f$ hội tụ, nên nó bị chặn với mỗi $f$. Theo nguyên lý bị chặn đều (@thm:omap-banach-steinhaus), $V = \sup_n V_n < \infty$. Bây giờ cho $0 = s_0 < s_1 < \dots < s_m = 1$ là một phân hoạch bất kỳ, và đặt $d_j^n = \lfloor 2^n s_j \rfloor 2^{-n}$. Với mỗi $n$, các $d_j^n$ là những điểm tăng dần của phân hoạch nhị phân thứ $n$, nên bất đẳng thức tam giác cho $\sum_j |g(d_{j+1}^n) - g(d_j^n)| \le V_n \le V$. Khi $n \to \infty$, $d_j^n \to s_j$, và $g$ liên tục, nên $\sum_j |g(s_{j+1}) - g(s_j)| \le V$. Vậy $g$ có biến phân hữu hạn, không vượt quá $V$.
 
-Hầu hết các quỹ đạo Brown có biến phân vô hạn trên $[0, 1]$ (@prop:bpth-infinite-variation). Vậy với hầu hết các quỹ đạo, có một hàm liên tục $f$, phụ thuộc vào quỹ đạo, mà các tổng Stieltjes nhị phân theo quỹ đạo đó phân kỳ.
+Hầu hết mọi quỹ đạo Brown có biến phân vô hạn trên $[0, 1]$ (@prop:bpth-infinite-variation). Vậy với hầu hết mọi quỹ đạo, có một hàm liên tục $f$, phụ thuộc vào quỹ đạo, mà các tổng Stieltjes nhị phân của nó theo quỹ đạo đó phân kỳ.
 :::
 
 ::: solution exr:itoi-three-sums-mc

@@ -36,14 +36,14 @@ Do tính tuyến tính, với khẳng định thứ nhất và với @eq:itoi-el
 
 Với $M = B$, phép đẳng cự là một phép tính trực tiếp. Với $\Delta_k = B(t_{k+1}) - B(t_k)$,
 $$ \mathbb{E} \Bigl( \sum_k \xi_k \Delta_k \Bigr)^2 = \sum_k \mathbb{E} \xi_k^2 (t_{k+1} - t_k), $$ {#eq:itoi-elementary-brownian}
-vì với $j < k$, biến $\xi_j \xi_k \Delta_j$ là $\mathcal{F}_{t_k}$-đo được và $\Delta_k$ độc lập với $\mathcal{F}_{t_k}$, có trung bình $0$. Chứng minh dùng việc $\xi_k$ đã biết ở đầu trái của bước tương ứng. Một độ cao nhìn trước tương lai làm mất tính chất martingale. Với $\xi = \operatorname{sgn}(B_1 - B_{1/2})$ trên $(1/2, 1]$, tích phân bằng $|B_1 - B_{1/2}|$, và trung bình không còn là $0$ mà là $1/\sqrt{\pi}$.
+vì với $j < k$, biến $\xi_j \xi_k \Delta_j$ là $\mathcal{F}_{t_k}$-đo được và $\Delta_k$ độc lập với $\mathcal{F}_{t_k}$, có trung bình $0$. Chứng minh dùng việc $\xi_k$ đã biết ở đầu trái của bước tương ứng. Một bậc có độ cao phụ thuộc vào tương lai làm mất tính chất martingale. Với $\xi = \operatorname{sgn}(B_1 - B_{1/2})$ trên $(1/2, 1]$, tích phân bằng $|B_1 - B_{1/2}|$, và trung bình không còn là $0$ mà là $1/\sqrt{\pi}$.
 
 ::: example ex:itoi-elementary (Một chiến lược đi theo dấu)
 Cho $H = \mathbf{1}_{(0, 1/2]} + \operatorname{sgn}(B_{1/2}) \mathbf{1}_{(1/2, 1]}$. Khi đó $(H \cdot B)_1 = B_{1/2} + \operatorname{sgn}(B_{1/2})(B_1 - B_{1/2})$, và @eq:itoi-elementary-brownian cho $\mathbb{E} (H \cdot B)_1^2 = 1/2 + 1/2 = 1$. Thật ra $(H \cdot B)_1$ có phân phối $N(0, 1)$: khi biết $\mathcal{F}_{1/2}$, số hạng thứ hai là $\pm (B_1 - B_{1/2})$, có phân phối $N(0, 1/2)$ với mỗi dấu và độc lập với $\mathcal{F}_{1/2}$. Vì $|H| = 1$ trên $(0, 1]$, móc của $H \cdot B$ ở đó là $t$, và đặc trưng Lévy trong Chương 4 cho thấy $H \cdot B$ là một chuyển động Brown trên $[0, 1]$. @fig:itoi-elementary vẽ một quỹ đạo.
 :::
 
 ::: figure fig:itoi-elementary {fig=p6-itoi-elementary width=0.95}
-(a) Quá trình sơ cấp $H = \mathbf{1}_{(0, 1/2]} + \operatorname{sgn}(B_{1/2}) \mathbf{1}_{(1/2, 1]}$ trên một quỹ đạo với $B_{1/2} < 0$. (b) Quỹ đạo $B$ và tích phân $H \cdot B$, đi theo $B$ cho đến $1/2$ và đi theo ảnh gương của $B$ qua mức $B_{1/2}$ sau $1/2$.
+(a) Quá trình sơ cấp $H = \mathbf{1}_{(0, 1/2]} + \operatorname{sgn}(B_{1/2}) \mathbf{1}_{(1/2, 1]}$ trên một quỹ đạo với $B_{1/2} < 0$. (b) Quỹ đạo $B$ và tích phân $H \cdot B$, đi theo $B$ cho đến $1/2$, rồi đi theo ảnh gương của quỹ đạo này qua mức $B_{1/2}$ sau $1/2$.
 :::
 
 ::: check chk:itoi-elementary

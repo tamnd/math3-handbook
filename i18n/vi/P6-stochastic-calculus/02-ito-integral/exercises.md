@@ -36,7 +36,7 @@ Dùng các tổng trái, chứng minh rằng $\int_0^t B_s^2 \, dB_s \ne B_t^3/3
 :::
 
 ::: exercise exr:itoi-exp-variance {level=2}
-Tìm phân phối của $\int_0^1 e^s \, dB_s$, và cho phương sai của nó đến bốn chữ số thập phân.
+Tìm phân phối của $\int_0^1 e^s \, dB_s$, và tính phương sai của nó đến bốn chữ số thập phân.
 :::
 
 ::: exercise exr:itoi-sign {level=2}
@@ -72,7 +72,7 @@ Cho $g$ là một hàm liên tục trên $[0, 1]$, và cho $\pi_n$ là các phâ
 :::
 
 ::: exercise exr:itoi-three-sums-mc {level=2 compute=true}
-Lấy mẫu $1000$ quỹ đạo trên $[0, 1]$, và tính ba tổng của Mục 2.1 với $n = 10$, $100$ và $1000$. Cho các trung bình và độ lệch chuẩn của $L_n$, $M_n$ và $R_n$, và so sánh với các giá trị chính xác $\operatorname{Var} L_n = (n - 1)/(2n)$, $\operatorname{Var} M_n = (2n + 1)/(4n)$ và $\operatorname{Var} R_n = (n + 3)/(2n)$ trên $[0, 1]$.
+Lấy mẫu $1000$ quỹ đạo trên $[0, 1]$, và tính ba tổng của Mục 2.1 với $n = 10$, $100$ và $1000$. Nêu các trung bình và độ lệch chuẩn của $L_n$, $M_n$ và $R_n$, và so sánh với các giá trị chính xác $\operatorname{Var} L_n = (n - 1)/(2n)$, $\operatorname{Var} M_n = (2n + 1)/(4n)$ và $\operatorname{Var} R_n = (n + 3)/(2n)$ trên $[0, 1]$.
 :::
 
 ::: exercise exr:itoi-discrete-ito {level=2 lean=true}

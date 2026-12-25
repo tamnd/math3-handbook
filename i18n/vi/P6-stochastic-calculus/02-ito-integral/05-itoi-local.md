@@ -12,9 +12,9 @@ Cho $M$ là một martingale địa phương liên tục với $M_0 = 0$, và ch
 $$ \int_0^t H_s^2 \, d\langle M \rangle_s < \infty \quad \text{với mọi } t, \text{ hầu chắc chắn}. $$ {#eq:itoi-local-condition}
 Đặt $T_n = \inf \{ t : |M_t| \ge n \text{ hoặc } \int_0^t H_s^2 \, d\langle M \rangle_s \ge n \}$. Đây là các thời điểm dừng, chúng tăng tới $\infty$ theo @eq:itoi-local-condition, $M^{T_n}$ là một martingale bị chặn (@prop:qvs-supermartingale), do đó thuộc $\mathbb{H}^2$, và $\lVert H \rVert_{L^2(M^{T_n})}^2 \le n$. Với $m > n$, @prop:itoi-stopping (3) cho $(H \cdot M^{T_m})^{T_n} = H \cdot M^{T_n}$. Vậy có một quá trình liên tục $H \cdot M$ duy nhất với
 $$ (H \cdot M)^{T_n} = H \cdot M^{T_n} \quad \text{với mọi } n . $$ {#eq:itoi-localization}
-Nó là một martingale địa phương liên tục với $\langle H \cdot M, N \rangle = \int H \, d\langle M, N \rangle$ với mọi martingale địa phương liên tục $N$, theo @eq:itoi-characterization sau khi dừng cả $N - N_0$ (biến phân bậc hai chéo không phụ thuộc vào $N_0$). Nó là quá trình duy nhất như vậy có giá trị ban đầu $0$, và các quy tắc của @prop:itoi-stopping đúng cho nó, nhờ phép dừng. Với $M \in \mathbb{H}^2$ và $H \in L^2(M)$, nó trùng với quá trình của @thm:itoi-integral. Một giá trị ban đầu $M_0 \neq 0$ không làm thay đổi tích phân: $H \cdot M = H \cdot (M - M_0)$.
+Nó là một martingale địa phương liên tục thỏa mãn $\langle H \cdot M, N \rangle = \int H \, d\langle M, N \rangle$ với mọi martingale địa phương liên tục $N$, theo @eq:itoi-characterization sau khi dừng cả $N - N_0$ (biến phân bậc hai chéo không phụ thuộc vào $N_0$). Nó là quá trình duy nhất như vậy có giá trị ban đầu $0$, và các quy tắc của @prop:itoi-stopping đúng cho nó, nhờ phép dừng. Với $M \in \mathbb{H}^2$ và $H \in L^2(M)$, nó trùng với quá trình của @thm:itoi-integral. Một giá trị ban đầu $M_0 \neq 0$ không làm thay đổi tích phân: $H \cdot M = H \cdot (M - M_0)$.
 
-Một quá trình đo được lũy tiến $H$ là bị chặn địa phương nếu $\sup_{s \le t} |H_s| < \infty$ với mọi $t$, hầu chắc chắn. Các quá trình thích nghi liên tục là bị chặn địa phương, và với chúng @eq:itoi-local-condition đúng với mọi $M$, vì $\int_0^t H^2 \, d\langle M \rangle \le \sup_{s \le t} H_s^2 \, \langle M \rangle_t$. Nhiều cuốn sách lại đòi hỏi các thời điểm dừng $T_n \uparrow \infty$ sao cho $H \mathbf{1}_{(0, T_n]}$ bị chặn. Điều kiện đó kéo theo điều kiện ở đây, và các chứng minh dưới đây chỉ dùng @eq:itoi-local-condition, vốn đúng dưới cả hai điều kiện.
+Một quá trình đo được lũy tiến $H$ là bị chặn địa phương nếu $\sup_{s \le t} |H_s| < \infty$ với mọi $t$, hầu chắc chắn. Các quá trình thích nghi liên tục là bị chặn địa phương, và với chúng @eq:itoi-local-condition đúng với mọi $M$, vì $\int_0^t H^2 \, d\langle M \rangle \le \sup_{s \le t} H_s^2 \, \langle M \rangle_t$. Nhiều cuốn sách lại đòi hỏi có các thời điểm dừng $T_n \uparrow \infty$ sao cho $H \mathbf{1}_{(0, T_n]}$ bị chặn. Điều kiện đó kéo theo điều kiện ở đây, và các chứng minh dưới đây chỉ dùng @eq:itoi-local-condition, vốn đúng dưới cả hai điều kiện.
 
 ::: definition def:itoi-semimartingale-integral (Tích phân theo một semimartingale)
 Cho $X = X_0 + M + A$ là một semimartingale liên tục (@def:qvs-semimartingale), và cho $H$ là một quá trình đo được lũy tiến, bị chặn địa phương. Tích phân của $H$ theo $X$ là
@@ -30,7 +30,7 @@ $$ \sup_{s \le t} |(H^n \cdot X)_s - (H \cdot X)_s| \to 0 \quad \text{theo xác 
 :::
 
 ::: proof
-Cho $X = X_0 + M + A$ và $D^n = H^n - H$, nên $|D^n| \le 2K$ và $D^n \to 0$. Với phần $A$, $\sup_{s \le t} |\int_0^s D^n \, dA| \le \int_0^t |D^n| \, d|A|$, và vế phải dần tới $0$ với hầu hết $\omega$ theo định lý hội tụ bị trội (@thm:mct-dominated) cho độ đo hữu hạn $d|A|$ trên $[0, t]$ và cận $2 \sup_{s \le t} K_s$.
+Viết $X = X_0 + M + A$ và đặt $D^n = H^n - H$, nên $|D^n| \le 2K$ và $D^n \to 0$. Với phần $A$, $\sup_{s \le t} |\int_0^s D^n \, dA| \le \int_0^t |D^n| \, d|A|$, và vế phải dần tới $0$ với hầu hết $\omega$ theo định lý hội tụ bị trội (@thm:mct-dominated) cho độ đo hữu hạn $d|A|$ trên $[0, t]$ và cận $2 \sup_{s \le t} K_s$.
 
 Với phần $M$, đặt $T_p = \inf \{ s : |M_s| \ge p \text{ hoặc } \int_0^s K_r^2 \, d\langle M \rangle_r \ge p \}$. Khi đó $M^{T_p} \in \mathbb{H}^2$, và theo @eq:itoi-localization, bất đẳng thức Doob (@prop:ctm-doob) và phép đẳng cự,
 $$ \mathbb{E} \sup_{s \le t} |(D^n \cdot M)_{s \wedge T_p}|^2 \le 4 \, \mathbb{E} \int_0^{t \wedge T_p} (D^n_s)^2 \, d\langle M \rangle_s . $$
@@ -57,12 +57,12 @@ Sai số bình phương trung bình của tổng trái cho $\int_0^1 B \, dB$ v�
 :::
 
 ::: example ex:itoi-bdb (Tích phân của $B$ theo $B$)
-Theo @prop:itoi-riemann với các tổng trái, và đẳng thức @eq:itoi-left-identity của Mục 2.1,
+Theo @prop:itoi-riemann với các tổng trái, và đẳng thức @eq:itoi-left-identity của Mục 2.1, ta có
 $$ \int_0^t B_s \, dB_s = \frac{B_t^2 - t}{2} . $$ {#eq:itoi-bdb}
 Sai số của tổng trái với $n$ bước bằng nhau là $(t - \sum_k \Delta_k^2)/2$, có trung bình bình phương $\frac14 \cdot n \cdot 2 (t/n)^2 = t^2/(2n)$, vì các $\Delta_k^2$ độc lập, có phương sai $2 (t/n)^2$.
 :::
 
-Cũng phép tính ấy dùng được cho mọi semimartingale liên tục $X = X_0 + M + A$. Đẳng thức @eq:itoi-left-identity đúng với $X$ thay cho $B$ và $X_t^2 - X_0^2$ thay cho $B_t^2$. Các tổng trái dần tới $\int_0^t X \, dX$ theo @prop:itoi-riemann, và các tổng bình phương số gia dần tới $\langle X \rangle_t = \langle M \rangle_t$ theo xác suất theo @thm:qvs-semimartingale-bracket. Vậy
+Cũng phép tính ấy dùng được cho mọi semimartingale liên tục $X = X_0 + M + A$. Đẳng thức @eq:itoi-left-identity đúng với $X$ thay cho $B$ và $X_t^2 - X_0^2$ thay cho $B_t^2$. Các tổng trái dần tới $\int_0^t X \, dX$ theo @prop:itoi-riemann, và các tổng bình phương số gia dần tới $\langle X \rangle_t = \langle M \rangle_t$ theo xác suất, nhờ @thm:qvs-semimartingale-bracket. Vậy
 $$ X_t^2 = X_0^2 + 2 \int_0^t X_s \, dX_s + \langle X \rangle_t . $$ {#eq:itoi-square}
 Với chuyển động Brown có độ trôi $X_t = B_t + \mu t$, điều này cho $\int_0^t X \, dX = (X_t^2 - t)/2$, cùng số hạng hiệu chỉnh như với $B$. Với $X$ có biến phân hữu hạn, $\langle X \rangle = 0$, và @eq:itoi-square là quy tắc $d(X^2) = 2 X \, dX$ của phép tính vi tích phân thông thường. Với một martingale địa phương liên tục $M$ có $M_0 = 0$, nó cho thấy $M^2 - \langle M \rangle = 2 \int M \, dM$, một martingale địa phương, đúng như @thm:qvs-bracket đòi hỏi. Chương 3 mở rộng @eq:itoi-square từ $x^2$ sang mọi hàm thuộc $C^2$, và kết quả là công thức Itô.
 

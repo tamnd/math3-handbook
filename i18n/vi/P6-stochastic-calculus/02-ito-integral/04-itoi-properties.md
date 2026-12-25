@@ -19,7 +19,7 @@ Cho $M, N \in \mathbb{H}^2$, $H \in L^2(M)$, $K \in L^2(N)$, và cho $\tau$ là 
 ::: proof
 (1) Tính tuyến tính theo $H$ là một phần của @cor:itoi-isometry. Xét như các độ đo, $\langle M + M' \rangle \le 2 \langle M \rangle + 2 \langle M' \rangle$, vì $2 \langle M \rangle + 2 \langle M' \rangle - \langle M + M' \rangle = \langle M - M' \rangle$ là một quá trình tăng. Vậy $H \in L^2(M + M')$, và $H \cdot M + H \cdot M'$ thỏa mãn @eq:itoi-characterization với $M + M'$ vì biến phân bậc hai chéo là song tuyến tính.
 
-(2) Các tích phân tồn tại theo @thm:qvs-kunita-watanabe. Theo @eq:itoi-characterization cho $K \cdot N$ và tính đối xứng của biến phân bậc hai chéo, $\langle M, K \cdot N \rangle = \int K \, d\langle M, N \rangle$. Khi đó @eq:itoi-characterization cho $H \cdot M$, với $K \cdot N$ thay cho $N$, cho
+(2) Các tích phân tồn tại theo @thm:qvs-kunita-watanabe. Theo @eq:itoi-characterization cho $K \cdot N$ và tính đối xứng của biến phân bậc hai chéo, $\langle M, K \cdot N \rangle = \int K \, d\langle M, N \rangle$. Khi đó, áp dụng @eq:itoi-characterization cho $H \cdot M$, với $K \cdot N$ thay cho $N$, ta được
 $$ \langle H \cdot M, K \cdot N \rangle_t = \int_0^t H_s \, d\Bigl( \int_0^s K_r \, d\langle M, N \rangle_r \Bigr) = \int_0^t H_s K_s \, d\langle M, N \rangle_s . $$
 
 (3) Quá trình $\mathbf{1}_{[0, \tau]}(t) = \mathbf{1}_{\{t \le \tau\}}$ là giới hạn từng điểm của các quá trình thích nghi liên tục $1 - \min(1, n(t - \tau)^+)$. Các quá trình này đo được lũy tiến theo @prop:qvs-continuous-progressive, phần 1, nên giới hạn đo được lũy tiến, và $H \mathbf{1}_{[0, \tau]} \in L^2(M)$. Vì $\langle M^\tau \rangle = \langle M \rangle^\tau$, ta cũng có $H \in L^2(M^\tau)$. Chứng minh của @thm:itoi-integral đã cho thấy $\langle Y^\tau, N \rangle = \langle Y, N \rangle^\tau$ với $Y, N \in \mathbb{H}^2$. Vậy với mọi $N \in \mathbb{H}^2$, ba quá trình có biến phân bậc hai chéo
@@ -32,7 +32,7 @@ $$ K \cdot (H \cdot M) = (KH) \cdot M . $$ {#eq:itoi-associativity}
 @exr:itoi-associativity chứng minh điều này bằng cùng phương pháp. Trong ký hiệu vi phân, @eq:itoi-associativity nói rằng $dY = H \, dM$ kéo theo $K \, dY = KH \, dM$.
 
 ::: example ex:itoi-stopping (Dừng một tích phân của $B$)
-Cho $\tau = \inf \{ t : |B_t| = 1 \} \wedge 1$ và $H = B \mathbf{1}_{[0, 1]}$. Theo @prop:itoi-stopping (3), dừng tích phân $(H \cdot B^1)$ tại $\tau$ cho cùng một quá trình như lấy tích phân $B \mathbf{1}_{[0, \tau]}$. Theo (2), móc của nó là $\int_0^{t \wedge \tau} B_s^2 \, ds$, và phép đẳng cự cho
+Cho $\tau = \inf \{ t : |B_t| = 1 \} \wedge 1$ và $H = B \mathbf{1}_{[0, 1]}$. Theo @prop:itoi-stopping (3), dừng tích phân $(H \cdot B^1)$ tại $\tau$ cho cùng một quá trình với việc lấy tích phân của $B \mathbf{1}_{[0, \tau]}$. Theo (2), móc của nó là $\int_0^{t \wedge \tau} B_s^2 \, ds$, và phép đẳng cự cho
 $$ \mathbb{E} \Bigl( \int_0^\tau B_s \, dB_s \Bigr)^2 = \mathbb{E} \int_0^\tau B_s^2 \, ds \le \mathbb{E} \tau \le 1 . $$
 Ở đây, Mục 2.5 cho thấy $\int_0^\tau B \, dB = (B_\tau^2 - \tau)/2$. @fig:itoi-stopping vẽ tích phân được dừng trên một quỹ đạo, tính theo cả hai cách.
 :::
