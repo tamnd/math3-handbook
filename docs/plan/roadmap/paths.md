@@ -17,15 +17,15 @@ A reading path is an ordered list of volumes for one kind of reader. The reader 
 | 1 | Pure mathematics major, to the end of a first graduate year | A10, G8, G6, G7, T2, N8, A8, A9, F3, P3, D3 | F1, A1, N1, A2, N2, D1, P1, F3, A3, A4, N3, N5, G1, G3, T1, D3, F6, A5, A6, A8, N6, N7, G4, G5, P3, A7, A9, N8, G6, G7, T2, A10, G8 | 33 | 14,433 |
 | 2 | Applied mathematics | C10, C13, N17, P6, C3, N10, C6, C24, C5 | F1, A1, N1, A2, N2, D1, P1, F3, N3, N4, N5, G1, D3, P2, C1, N6, N7, N10, G4, P3, C3, C4, C5, N8, N9, P4, C6, C8, N11, N17, P6, C10, C13, C24 | 34 | 14,914 |
 | 3 | Physicist | C16, C15, G16, G11, G12, C19, N12, N14, C8 | F1, A1, N1, A2, N2, D1, P1, F3, A3, A4, N3, N4, N5, G1, G3, A6, N6, N7, G4, G5, P3, A9, N8, N9, C8, N12, N14, G8, G11, G12, G16, C14, C15, C19, C16 | 35 | 15,456 |
-| 4 | Computer scientist | D14, D15, F7, F5, C9, D4, C7, F6, D5, P5 | F1, A1, N1, A2, N2, D1, P1, F2, F3, F4, A3, A4, N3, N5, G1, T1, D2, D3, D12, F5, F6, F7, A5, N6, T4, P3, D4, C4, D5, P4, C9, D14, D15, P5, C7 | 35 | 14,910 |
-| 5 | Data scientist | C12, P7, P8, C13, C5, P5, C17 | F1, A1, N1, A2, N2, D1, P1, F3, N3, G1, D3, P2, C1, N6, N7, P3, C3, C4, C5, P4, P5, P7, P8, C12, C13, C17 | 26 | 11,408 |
+| 4 | Computer scientist | D14, D15, F7, F5, C9, D4, C7, F6, D5, P5 | F1, A1, N1, A2, N2, D1, P1, F2, F3, F4, A3, A4, N3, N5, G1, T1, D2, D3, D12, F5, F6, F7, A5, N6, T4, P3, D4, C4, D5, P4, C9, D14, D15, P5, C7 | 35 | 14,985 |
+| 5 | Data scientist | C12, P7, P8, C13, C5, P5, C17 | F1, A1, N1, A2, N2, D1, P1, F3, N3, G1, D3, P2, C1, N6, N7, P3, C3, C4, C5, P4, P5, P7, P8, C12, C13, C17 | 26 | 11,483 |
 | 6 | Self-learner aiming at algebraic geometry | G22, G23, G19, G6 | F1, A1, N1, A2, N2, F3, A3, A4, N3, N4, N5, G1, G3, F6, A5, A6, A8, N6, N7, G4, G5, A7, A9, N8, N9, G6, G7, F14, A10, A11, N11, G8, G11, G13, G14, G15, G19, G22, G23 | 39 | 17,196 |
 | 7 | Self-learner aiming at the analysis of PDE | N18, N19, N22, N11, N13, N12, N17 | F1, A1, N1, A2, N2, F3, N3, N4, N5, G1, N6, N7, G4, N8, N9, C8, N11, N12, N13, N17, N19, N22, N18 | 23 | 10,252 |
 | 8 | Number theorist aiming at the Langlands program | X3 | F1, A1, N1, A2, N2, F3, A3, A4, N3, N5, G1, T1, F6, A5, A6, A8, N6, N7, G4, G5, T4, A7, A9, N8, G6, G7, T2, F14, A10, A11, N12, G12, G13, G14, G19, T3, T5, A21, T6, T7, T11, T12, X3 | 43 | 19,079 |
 | 9 | Probabilist | P9, P10, P12, P13, P14 | F1, A1, N1, A2, N2, D1, P1, F3, N3, N5, G1, D3, N6, N7, P3, P4, P6, P8, P9, P10, P12, P13, P14 | 23 | 10,008 |
-| 10 | Logician | F16, F19, F20, F13, F8, F9 | F1, A1, N1, A2, N2, D1, P1, F2, F3, F4, A3, A4, N3, G1, D3, F5, F7, A5, N6, P3, D4, F8, F9, F13, D7, F16, F19, F20 | 28 | 12,225 |
+| 10 | Logician | F16, F19, F20, F13, F8, F9 | F1, A1, N1, A2, N2, D1, P1, F2, F3, F4, A3, A4, N3, G1, D3, F5, F7, A5, N6, P3, D4, F8, F9, F13, D7, F16, F19, F20 | 28 | 12,233 |
 | 11 | Topologist | G34, X10, G18, G32 | F1, A1, N1, A2, N2, F3, A3, A4, N3, N4, N5, G1, G3, F6, A6, N6, N7, G4, G5, N8, N9, A10, N11, G8, G9, G10, G11, G17, G18, G21, G32, G34, X1, X10 | 34 | 15,084 |
-| 12 | Combinatorialist | D10, D17, D18, D21, D22 | F1, A1, N1, A2, N2, D1, P1, F2, F3, A3, A4, N3, N4, N5, G1, D2, D3, D12, F5, A5, N6, N7, N10, G5, P3, D4, N8, D5, P4, N16, D7, D14, D16, P5, D8, D10, D17, D18, D21, D22 | 40 | 17,074 |
+| 12 | Combinatorialist | D10, D17, D18, D21, D22 | F1, A1, N1, A2, N2, D1, P1, F2, F3, A3, A4, N3, N4, N5, G1, D2, D3, D12, F5, A5, N6, N7, N10, G5, P3, D4, N8, D5, P4, N16, D7, D14, D16, P5, D8, D10, D17, D18, D21, D22 | 40 | 17,157 |
 | 13 | Olympiad student, after high school | G24, D11, T1, D2 | G24, F1, A1, D1, D11, T1, D2 | 7 | 2,823 |
 
 ## Notes on the paths

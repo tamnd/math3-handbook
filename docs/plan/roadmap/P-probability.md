@@ -10,7 +10,7 @@ Shelf P holds probability theory and stochastic processes (MSC 60), statistics (
 | P2 | Statistics | undergraduate | 2 | P1, N2, A2 | 450 |
 | P3 | Probability Theory | undergraduate | 3 | P1, N6 | 466 |
 | P4 | Stochastic Processes | undergraduate | 4 | P3 | 455 |
-| P5 | Information Theory | graduate | | P1, N3 | 400 |
+| P5 | Information Theory | graduate | | P1, N3 | 475 |
 | P6 | Stochastic Calculus | graduate | | P4, N7 | 450 |
 | P7 | Mathematical Statistics | graduate | | P2, P3 | 450 |
 | P8 | High-Dimensional Probability | graduate | | P3, N7 | 400 |
@@ -26,7 +26,7 @@ Shelf P holds probability theory and stochastic processes (MSC 60), statistics (
 | P18 | Distribution-Free Inference | research | | P7 | 350 |
 | P19 | Modern Coding Theory | research | | P5, D5 | 400 |
 
-Totals: 19 volumes, 7,871 pages; by level: undergraduate 4 volumes and 1,821 pages (year 1: 1 volume, 450 pages; year 2: 1 volume, 450 pages; year 3: 1 volume, 466 pages; year 4: 1 volume, 455 pages), graduate 4 volumes and 1,700 pages, research 11 volumes and 4,350 pages.
+Totals: 19 volumes, 7,946 pages; by level: undergraduate 4 volumes and 1,821 pages (year 1: 1 volume, 450 pages; year 2: 1 volume, 450 pages; year 3: 1 volume, 466 pages; year 4: 1 volume, 455 pages), graduate 4 volumes and 1,775 pages, research 11 volumes and 4,350 pages.
 
 ## Undergraduate
 
@@ -136,7 +136,7 @@ title: Information Theory
 slug: information-theory
 level: graduate
 prereqs: [P1, N3]
-pages: 400
+pages: 475
 msc: [94A, 62B]
 status: planned
 ```
@@ -528,4 +528,4 @@ Shelf D adds 94B at graduate level (D16) and at research level (D25), and 94C at
 - **P11 Stochastic PDE.** The integrable side of KPZ moves to the new P13; P11 keeps the KPZ equation as a singular SPDE.
 - **New research volumes.** P12 Schramm-Loewner Evolution and Liouville Quantum Gravity, P13 Interacting Particles and KPZ Universality, P14 Mixing Times, P15 High-Dimensional Statistics, P16 Causal Inference, P17 Bayesian Nonparametrics, P18 Distribution-Free Inference and P19 Modern Coding Theory. P15 to P18 give MSC 62 research volumes, and P19 gives MSC 94 one; quantum codes are a chapter of P19, not a volume.
 - **Budget.** The shelf grows from 11 volumes and 4,650 pages to 19 volumes and 7,850 pages at that time.
-- **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: P3 466 (was 450), P4 455 (was 450).
+- **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: P3 466 (was 450), P4 455 (was 450), P5 475 (was 400).

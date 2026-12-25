@@ -10,9 +10,9 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,610 |
 | undergraduate | 54 | 22,846 |
-| graduate | 86 | 37,247 |
+| graduate | 86 | 37,330 |
 | research | 137 | 55,600 |
-| total | 302 | 122,489 |
+| total | 302 | 122,572 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -22,8 +22,8 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | N Analysis | 52 | 21,988 |
 | G Geometry and topology | 44 | 18,789 |
 | T Number theory | 22 | 9,350 |
-| D Discrete mathematics | 26 | 10,260 |
-| P Probability and statistics | 19 | 7,871 |
+| D Discrete mathematics | 26 | 10,268 |
+| P Probability and statistics | 19 | 7,946 |
 | C Computation and applications | 42 | 17,600 |
 | X Frontiers | 15 | 6,250 |
 
@@ -191,14 +191,14 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [T11](T-number-theory.md#t11-automorphic-forms) | Automorphic Forms | T6, T7, G12, N12, A21 | 500 |
 | [T16](T-number-theory.md#t16-arithmetic-of-elliptic-curves) | Arithmetic of Elliptic Curves | T4, T6 | 400 |
 | [D6](D-discrete.md#d6-algebraic-combinatorics) | Algebraic Combinatorics | D2, A8 | 400 |
-| [D7](D-discrete.md#d7-extremal-combinatorics) | Extremal Combinatorics | D4 | 510 |
+| [D7](D-discrete.md#d7-extremal-combinatorics) | Extremal Combinatorics | D4 | 518 |
 | [D8](D-discrete.md#d8-additive-combinatorics) | Additive Combinatorics | D7, N8, N16, A3, P5 | 400 |
 | [D9](D-discrete.md#d9-boolean-functions) | Boolean Functions | D4 | 350 |
 | [D13](D-discrete.md#d13-posets,-lattices-and-matroids) | Posets, Lattices and Matroids | D2, D3 | 400 |
 | [D14](D-discrete.md#d14-computational-complexity) | Computational Complexity | F5, D4, D12 | 450 |
 | [D15](D-discrete.md#d15-randomized-algorithms) | Randomized Algorithms | D4, D12, P4 | 400 |
 | [D16](D-discrete.md#d16-pseudorandomness) | Pseudorandomness | D5, D14 | 400 |
-| [P5](P-probability.md#p5-information-theory) | Information Theory | P1, N3 | 400 |
+| [P5](P-probability.md#p5-information-theory) | Information Theory | P1, N3 | 475 |
 | [P6](P-probability.md#p6-stochastic-calculus) | Stochastic Calculus | P4, N7 | 450 |
 | [P7](P-probability.md#p7-mathematical-statistics) | Mathematical Statistics | P2, P3 | 450 |
 | [P8](P-probability.md#p8-high-dimensional-probability) | High-Dimensional Probability | P3, N7 | 400 |
