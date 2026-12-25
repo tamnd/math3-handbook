@@ -1,5 +1,5 @@
 ---
-title: "The integral on $\mathbb{H}^2$"
+title: The integral on $\mathbb{H}^2$
 ---
 
 Fix $M \in \mathbb{H}^2$. The isometry @eq:itoi-elementary-isometry says that $H \mapsto H \cdot M$ keeps a norm, so it extends to the closure of the elementary processes. This section identifies the closure and characterizes the extension by covariations.
