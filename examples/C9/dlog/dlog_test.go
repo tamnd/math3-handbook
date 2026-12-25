@@ -159,6 +159,40 @@ func TestKangaroo(t *testing.T) {
 	same(t, "worst case", worst, 123)
 }
 
+// TestKangarooSettings checks the table of the exercise exr:dlgc-compute:
+// the run for 572 and the count of failures over all targets for four
+// choices of k and N.
+func TestKangarooSettings(t *testing.T) {
+	const p, q, g = 2039, 1019, 4
+	cases := []struct {
+		k, n, jumps, fails int
+		ok                 bool
+	}{
+		{5, 20, 215, 0, true},
+		{6, 32, 166, 802, false},
+		{7, 48, 102, 0, true},
+		{8, 64, 77, 2, true},
+	}
+	for _, c := range cases {
+		x, ok, jumps := Kangaroo(p, q, g, 572, 0, q-1, c.k, c.n)
+		same(t, "found 572", ok, c.ok)
+		same(t, "jumps for 572", jumps, c.jumps)
+		if ok {
+			same(t, "log of 572", x, int64(123))
+		}
+		fails := 0
+		for e := int64(0); e < q; e++ {
+			xe, oke, _ := Kangaroo(p, q, g, powMod(g, e, p), 0, q-1, c.k, c.n)
+			if !oke {
+				fails++
+			} else if xe != e {
+				t.Fatalf("wrong logarithm %d for %d", xe, e)
+			}
+		}
+		same(t, "failures", fails, c.fails)
+	}
+}
+
 func TestRho(t *testing.T) {
 	const q = 1048889 // the least safe prime above 2^20
 	p := int64(2*q + 1)
