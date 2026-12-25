@@ -3844,3 +3844,27 @@
     vi: định lý Dyson
   home: T8/07-siegels-lemma/08-dsie-more
   prerequisites: [thue-theorem-approximation, index-of-polynomial]
+- id: roth-approximation-theorem
+  term:
+    en: Roth's theorem on approximation
+    vi: định lý Roth về xấp xỉ
+  home: T8/08-roth/01-drot-opening
+  prerequisites: [irrationality-exponent, siegel-lemma]
+- id: roth-lemma
+  term:
+    en: Roth's lemma
+    vi: bổ đề Roth
+  home: T8/08-roth/06-drot-lemma
+  prerequisites: [generalized-wronskian]
+- id: generalized-wronskian
+  term:
+    en: generalized Wronskian
+    vi: định thức Wronski suy rộng
+  home: T8/08-roth/06-drot-lemma
+  prerequisites: [wronskian]
+- id: ridout-theorem
+  term:
+    en: Ridout's theorem
+    vi: định lý Ridout
+  home: T8/08-roth/08-drot-places
+  prerequisites: [roth-approximation-theorem]

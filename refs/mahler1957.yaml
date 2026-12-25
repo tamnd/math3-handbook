@@ -1,0 +1,12 @@
+key: mahler1957
+type: article
+authors: [Kurt Mahler]
+title: On the fractional parts of the powers of a rational number (II)
+journal: Mathematika
+volume: 4
+number: 2
+year: 1957
+pages: 122-124
+doi: 10.1112/S0025579300001170
+open: false
+note: Deduces from Ridout's theorem that the distance from (p/q)^n to the nearest integer is more than e^{-εn} for large n, with a constant that is not effective.

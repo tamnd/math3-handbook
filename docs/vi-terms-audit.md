@@ -4984,3 +4984,83 @@ Terms that the plan homes, by chapter:
 | 12 | Håstad's three-bit theorem; Goemans-Williamson algorithm; integrality gap; unique games conjecture | định lý ba bit của Håstad; thuật toán Goemans-Williamson; khoảng cách nguyên; giả thuyết trò chơi duy nhất |
 
 Volumes named in the front and back matter: A22 Bài toán thỏa mãn ràng buộc; A28 Hạng tensor; C7 Tối ưu tổ hợp; C9 Mật mã học; C38 Tính toán lượng tử; D9 Hàm Boole; D15 Thuật toán ngẫu nhiên hóa; D16 Giả ngẫu nhiên; D24 Độ phức tạp mạch và chứng minh; D25 Chứng minh kiểm tra được theo xác suất; D26 Độ phức tạp chi tiết.
+
+### 5.40 Information theory (P5)
+
+These words were decided from the plan (docs/plan/78_p5.md) and compared with the registry and with the Vietnamese pages of D5, D7, D12, P1, P2, P3, P8, C4, C6 and N16. They hold for the whole volume. The words of those volumes stay. When a chapter makes a word a registry concept, the registry term rules.
+
+These words have no firm source and wait for a native reader (#2560): typical set, regret, varentropy, expurgation, channel dispersion, polarization, degraded, superposition code, time sharing and test channel. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| information; bit; law (of a variable) | thông tin; bit; phân phối. Luật stays in names such as luật số lớn |
+| entropy; to have n bits of entropy | entropy, never entrôpi or độ hỗn loạn; có entropy bằng n bit |
+| chain rule (for entropy, for information) | quy tắc dây chuyền, as in D7 and N16 |
+| conditional entropy of X given Y | entropy có điều kiện của $X$ khi biết $Y$, as in D7 |
+| divergence of two laws; relative entropy | độ phân kỳ của hai phân phối; entropy tương đối, as in P3, only where the text compares the names. Phân kỳ of a series is another word |
+| source; letter; alphabet; word; block | nguồn; chữ cái; bảng chữ cái; từ; khối. Nguồn has no link with điểm đẩy or hố of a flow |
+| code; code word; code word length; to encode; to decode | mã; từ mã; độ dài từ mã; mã hóa; giải mã, as in D5 |
+| prefix code; uniquely decodable | mã tiền tố, as in D12; giải mã được duy nhất |
+| lossless; to compress; compression | không mất mát; nén; phép nén |
+| rate (of a code); entropy rate; achievable rate | tốc độ, as in D5; tốc độ entropy; tốc độ đạt được. The rate function of P3 is hàm tốc độ and does not occur here |
+| channel; input; output; use of a channel | kênh; đầu vào; đầu ra; lần dùng kênh |
+| memoryless; feedback | không nhớ; phản hồi |
+| noise; power; signal; band | nhiễu; công suất; tín hiệu; dải tần. Lũy thừa is the power of a number |
+| capacity; converse | dung lượng; phần đảo, as in D5. The converse of an implication is mệnh đề đảo |
+| weak converse; strong converse | phần đảo yếu; phần đảo mạnh |
+| average error; maximal error; error exponent | sai số trung bình; sai số lớn nhất; số mũ sai số |
+| sender; receiver; message | bên gửi; bên nhận; thông điệp |
+| typical (word, set, pair) | điển hình. Điểm điển hình of N16 is a point of a measure |
+| type (of a word); type class | kiểu; lớp kiểu. Phương pháp kiểu is the word of P3 |
+| random coding; codebook | mã hóa ngẫu nhiên; bảng mã |
+| universal (code) | phổ dụng. Vạn năng stays for the universal machine of F5 |
+| redundancy; regret | độ dư thừa; độ hối tiếc |
+| parsing; phrase (of a parsing); pointer; window | phép tách từ thành cụm; cụm; con trỏ; cửa sổ |
+| stationary; ergodic; irreducible (chain) | dừng; ergodic; bất khả quy, as in P1, P4 and N16 |
+| distortion; reproduction letter; quantizer; cell | độ méo; chữ cái tái tạo; bộ lượng tử hóa, as in C6; ô |
+| capacity region; corner point; pentagon | miền dung lượng; điểm góc; hình ngũ giác |
+| broadcast channel; degraded | kênh quảng bá; suy giảm. Suy biến is degenerate and is not used for it |
+| cloud center; satellite | tâm đám mây; vệ tinh |
+| water-filling; water level | rót nước, as in C4; mực nước |
+| bound (noun); lower bound, upper bound; to bound | cận; cận dưới, cận trên; chặn. Bound is never giới hạn, and chặn is only the verb |
+| fair coin; biased coin | đồng xu cân đối; đồng xu lệch |
+| shadow (of a set of points); cover (by sets) | hình chiếu; phủ |
+| stated without proof; conjecture; open; claimed, not refereed | được phát biểu mà không chứng minh; giả thuyết; mở; được công bố, chưa qua phản biện |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Shannon entropy; bit of information; Gibbs' inequality | entropy Shannon; bit thông tin; bất đẳng thức Gibbs |
+| 1 | joint entropy; conditional entropy of a random variable | entropy đồng thời; entropy có điều kiện của biến ngẫu nhiên |
+| 1 | chain rule for entropy; grouping rule for entropy | quy tắc dây chuyền cho entropy; quy tắc nhóm cho entropy |
+| 2 | divergence of two laws; log sum inequality | độ phân kỳ của hai phân phối; bất đẳng thức tổng lôgarit |
+| 2 | mutual information; conditional mutual information | thông tin tương hỗ; thông tin tương hỗ có điều kiện |
+| 2 | Markov triple of random variables; data processing inequality; strong data processing inequality | bộ ba Markov của các biến ngẫu nhiên; bất đẳng thức xử lý dữ liệu; bất đẳng thức xử lý dữ liệu mạnh |
+| 2 | Stein's lemma for tests; law of maximum entropy; information projection | bổ đề Stein cho kiểm định; phân phối có entropy cực đại; phép chiếu thông tin |
+| 3 | submodularity of entropy; Han's inequality; Shearer's inequality | tính dưới môđun của entropy; bất đẳng thức Han; bất đẳng thức Shearer |
+| 3 | fractional edge cover; Kahn's bound for independent sets; Brègman's theorem | phủ cạnh phân số; cận Kahn cho tập độc lập; định lý Brègman |
+| 3 | entropic Ruzsa distance; non-Shannon inequality | khoảng cách Ruzsa theo entropy; bất đẳng thức không thuộc kiểu Shannon |
+| 4 | asymptotic equipartition property; typical set; varentropy | tính chất phân hoạch đều tiệm cận; tập điển hình; phương sai thông tin (varentropy) |
+| 4 | type class of a word; entropy rate; ergodic source | lớp kiểu của một từ; tốc độ entropy; nguồn ergodic |
+| 5 | uniquely decodable code; McMillan's inequality; Sardinas-Patterson test | mã giải mã được duy nhất; bất đẳng thức McMillan; phép thử Sardinas-Patterson |
+| 5 | Shannon code; Shannon-Fano-Elias code; arithmetic code | mã Shannon; mã Shannon-Fano-Elias; mã số học |
+| 6 | universal code; regret of a code | mã phổ dụng; độ hối tiếc của một mã |
+| 6 | Krichevsky-Trofimov estimator; Lempel-Ziv parsing | hàm ước lượng Krichevsky-Trofimov; phép tách Lempel-Ziv |
+| 7 | discrete memoryless channel; channel capacity; Z-channel; symmetric channel | kênh rời rạc không nhớ; dung lượng của kênh; kênh Z; kênh đối xứng |
+| 7 | Blahut-Arimoto algorithm; zero-error capacity; redundancy-capacity theorem | thuật toán Blahut-Arimoto; dung lượng với sai số không; định lý độ dư thừa và dung lượng |
+| 8 | Fano's inequality; Fano's method; channel code; maximal error of a code | bất đẳng thức Fano; phương pháp Fano; mã cho kênh; sai số lớn nhất của một mã |
+| 8 | achievable rate; weak converse; strong converse; feedback code | tốc độ đạt được; phần đảo yếu; phần đảo mạnh; mã có phản hồi |
+| 9 | jointly typical sequences; random coding; expurgation of a code | các dãy điển hình đồng thời; mã hóa ngẫu nhiên; phép loại bỏ từ mã xấu (expurgation) |
+| 9 | information density; channel dispersion; random coding exponent | mật độ thông tin; độ phân tán của kênh; số mũ của mã hóa ngẫu nhiên |
+| 9 | channel polarization; source-channel separation | sự phân cực kênh; sự tách mã nguồn và mã kênh |
+| 10 | differential entropy; Gaussian channel; power constraint | entropy vi phân; kênh Gauss; ràng buộc công suất |
+| 10 | signal-to-noise ratio; entropy power inequality | tỉ số tín hiệu trên nhiễu; bất đẳng thức công suất entropy |
+| 11 | distortion function; rate distortion function; test channel | hàm độ méo; hàm tốc độ theo độ méo; kênh thử |
+| 11 | distortion typical pair; scalar quantizer | cặp điển hình theo độ méo; bộ lượng tử hóa vô hướng |
+| 12 | multiple access channel; capacity region; time sharing; successive decoding | kênh đa truy nhập; miền dung lượng; chia sẻ thời gian; giải mã lần lượt |
+| 12 | broadcast channel; degraded broadcast channel; superposition code; Mrs. Gerber's lemma | kênh quảng bá; kênh quảng bá suy giảm; mã chồng chất; bổ đề bà Gerber |
+
+Volumes named in the front and back matter: P2 Thống kê; P3 Lý thuyết xác suất; P7 Thống kê toán học; P8 Xác suất nhiều chiều; P19 Lý thuyết mã hiện đại; D5 Lý thuyết mã; D8 Tổ hợp cộng tính; N16 Lý thuyết ergodic; C9 Mật mã học; C38 Tính toán lượng tử; F5 Tính toán được.
