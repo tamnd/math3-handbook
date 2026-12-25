@@ -3898,3 +3898,45 @@
     vi: định lý Adamczewski-Bugeaud
   home: T8/09-subspace-theorem/09-dsub-uses
   prerequisites: [p-adic-subspace-theorem, algebraic-number]
+- id: thue-equation
+  term:
+    en: Thue equation
+    vi: phương trình Thue
+  home: T8/10-thue-s-unit-equations/01-dsun-opening
+  prerequisites: [thue-theorem-approximation]
+- id: hypergeometric-method
+  term:
+    en: hypergeometric method
+    vi: phương pháp siêu bội
+  home: T8/10-thue-s-unit-equations/04-dsun-hypergeometric
+  prerequisites: [pade-approximant, thue-equation]
+- id: thue-mahler-equation
+  term:
+    en: Thue-Mahler equation
+    vi: phương trình Thue-Mahler
+  home: T8/10-thue-s-unit-equations/06-dsun-counting
+  prerequisites: [thue-equation]
+- id: nondegenerate-solution
+  term:
+    en: nondegenerate solution
+    vi: nghiệm không suy biến
+  home: T8/10-thue-s-unit-equations/07-dsun-more
+  prerequisites: [s-unit-equation]
+- id: abc-conjecture
+  term:
+    en: abc conjecture
+    vi: giả thuyết abc
+  home: T8/10-thue-s-unit-equations/08-dsun-abc
+  prerequisites: [prime-factorization]
+- id: mason-stothers-theorem
+  term:
+    en: Mason-Stothers theorem
+    vi: định lý Mason-Stothers
+  home: T8/10-thue-s-unit-equations/08-dsun-abc
+  prerequisites: [polynomial-ring, wronskian]
+- id: siegel-integral-points-theorem
+  term:
+    en: Siegel's theorem on integral points
+    vi: định lý Siegel về điểm nguyên
+  home: T8/10-thue-s-unit-equations/09-dsun-integral-points
+  prerequisites: [thue-equation]

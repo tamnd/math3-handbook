@@ -3982,6 +3982,8 @@ symbols:
         meaning: 'the translation length of an isometry g'
       - scope: G9/10-exotic-spheres
         meaning: 'Milnor''s invariant modulo 7 of a boundary M of dimension 7, as \ell(M)'
+      - scope: T8/10-thue-s-unit-equations
+        meaning: 'the vector of the logarithms \log|u|_v of an S-unit u for the places v in M_S, as \ell(u)'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -4513,6 +4515,8 @@ symbols:
     local:
       - scope: A7/01-prime-spectrum
         meaning: the radical of an ideal I, the elements with a power in I, as \operatorname{rad}(I)
+      - scope: T8/10-thue-s-unit-equations
+        meaning: 'the product of the different primes that divide an integer n, as \operatorname{rad}(n), or of the different monic irreducible factors of a polynomial'
   - latex: '(n_+, n_-)'
     meaning: the signature of a real quadratic form, the numbers of positive and of negative squares
     concept: signature
@@ -12632,6 +12636,8 @@ symbols:
         meaning: 'the number \alpha_1^{b_1} \cdots \alpha_n^{b_n} - 1 for algebraic numbers \alpha_i and integers b_i'
       - scope: P6/11-black-scholes
         meaning: 'the gamma of an option, the second derivative of its price in the price of the stock'
+      - scope: T8/10-thue-s-unit-equations
+        meaning: 'a number of the form \alpha_0\alpha_1^{b_1} \cdots \alpha_r^{b_r} - 1, a small quotient minus 1'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -16436,3 +16442,12 @@ symbols:
   - latex: 'D_t F'
     meaning: 'the Malliavin derivative at the time t of a functional F of a Brownian path'
     volume: P6
+  # T8 Diophantine Approximation, Chapter 10
+  - latex: 'M_S'
+    meaning: 'the infinite places of a number field together with the places of the primes in the finite set S'
+    concept: place-of-number-field
+    volume: T8
+  - latex: 'A_N(., .)'
+    meaning: 'the form of degree N in a and b that multiplies a^{2N+1} in the identity of Thue between the powers a^{2N+1}, b^{2N+1} and (a+b)^{2N+1}; B_N and C_N multiply the other two powers'
+    concept: hypergeometric-method
+    volume: T8
