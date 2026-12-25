@@ -2,7 +2,7 @@
 title: Exponential families
 ---
 
-In P2 an [[exponential-family|exponential family]] is a family of laws on the line with one form of density. Here the sample space is any measurable space, and the parameter is a vector in its natural form.
+In P2 an [[exponential-family|exponential family]] is a family on the line. Here the sample space is any measurable space, and the parameter is a vector in its natural form.
 
 ::: definition def:smod-exponential (Exponential family in natural form)
 Let $\mu$ be a σ-finite measure on $\mathcal{X}$, let $T \colon \mathcal{X} \to \mathbb{R}^k$ and $h \colon \mathcal{X} \to [0, \infty)$ be measurable, and let $\int h \, d\mu > 0$. The **natural parameter space** is
@@ -13,7 +13,7 @@ For $\eta \in \Xi$ let $P_\eta$ be the law with the density $p_\eta(x) = \exp(\l
 2. It is a **curved exponential family** if $\Xi_0$ is a smooth curve or surface of a dimension less than $k$ that lies in no hyperplane.
 :::
 
-By @thm:smod-factorization $T$ is sufficient. All $P_\eta$ have the same null sets: $N$ is null exactly when $\int_N h \, d\mu = 0$. So "almost surely" does not depend on $\eta$. For a sample of size $n$ the densities multiply, and the sample has the density $\exp\big( \langle \eta, \sum_i T(x_i) \rangle - n A(\eta) \big) \prod_i h(x_i)$. This is again an exponential family, with the same $\Xi$, the statistic $\sum_i T(x_i)$ and the log-normalizer $n A$. The number of components stays $k$ for every $n$.
+By @thm:smod-factorization $T$ is sufficient. All $P_\eta$ have the same null sets: $N$ is null exactly when $\int_N h \, d\mu = 0$. So "almost surely" does not depend on $\eta$. For a sample of size $n$ the densities multiply, and the sample has the density $\exp\big( \langle \eta, \sum_i T(x_i) \rangle - n A(\eta) \big) \prod_i h(x_i)$. This is again an exponential family, with the same $\Xi$, the statistic $\sum_i T(x_i)$ and the log-normalizer $n A$.
 
 | Family | $\eta$ | $T(x)$ | $A(\eta)$ | $\Xi$ |
 |---|---|---|---|---|
@@ -70,7 +70,6 @@ and the mean map is one-to-one. Its derivative is $\operatorname{Cov}_\eta T$. F
 ::: example ex:smod-gamma (The gamma family)
 From the table $A(\eta) = \ln \Gamma(\eta_1) - \eta_1 \ln(-\eta_2)$. So
 $$ E X = \partial_2 A = -\frac{\eta_1}{\eta_2} = \frac{a}{b} , \quad \operatorname{Var} X = \partial_2^2 A = \frac{\eta_1}{\eta_2^2} = \frac{a}{b^2} , \quad \operatorname{Cov}(\ln X, X) = \partial_1 \partial_2 A = -\frac{1}{\eta_2} = \frac1b . $$
-No integral with a logarithm was needed. The covariance does not depend on the shape $a$.
 :::
 
 ::: example ex:smod-truncated (Poisson without the value 0)

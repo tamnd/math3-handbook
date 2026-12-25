@@ -2,7 +2,7 @@
 title: Sufficient statistics
 ---
 
-Ben's machine of @sec:smod-opening is a conditional law that does not contain the parameter. For a law with a density each value of $T$ has the chance $0$, and a conditional probability is fixed only up to null sets. These null sets may depend on $\theta$. So the definition for general models asks for one [[probability-kernel|probability kernel]] that works for all $\theta$ (@def:cexp-kernel). We write $P_\theta^T$ for the law of $T = T(X)$ under $P_\theta$.
+Ben's machine of @sec:smod-opening is a conditional law without the parameter. For a law with a density, a conditional probability is fixed only up to null sets, which may depend on $\theta$. So the general definition asks for one [[probability-kernel|probability kernel]] that works for all $\theta$ (@def:cexp-kernel). We write $P_\theta^T$ for the law of $T = T(X)$ under $P_\theta$.
 
 ## Conditional laws of a vector
 
@@ -40,7 +40,7 @@ $$ P_\theta(X \in B, \, T \in C) = \int_C \kappa(t, B) \, P_\theta^T(dt) \qquad 
 for all measurable $B \subseteq \mathcal{X}$ and $C \subseteq \mathcal{T}$.
 :::
 
-The definition of P2 (@def:pest-sufficient) asks for one function $q_B$ for each set $B$. For a dominated model on a Borel subset of $\mathbb{R}^m$ the two agree. Indeed, let $\kappa$ be a regular conditional law under $P^*$. Then $\kappa(T, B) = q_B(T)$ holds $P^*$-almost surely, so it holds $P_\theta$-almost surely for each $\theta$.
+The definition of P2 (@def:pest-sufficient) asks for one function $q_B$ for each set $B$. For a dominated model on a Borel subset of $\mathbb{R}^m$ the two agree: take a regular conditional law $\kappa$ under $P^*$.
 
 ::: example ex:smod-ordered (The ordered sample)
 Let $X_1, \ldots, X_n$ be independent real variables, all with the same law $P$, and let $P$ be any probability measure on $\mathbb{R}$. The *ordered sample* is $T = (X_{(1)}, \ldots, X_{(n)})$ with $X_{(1)} \le \cdots \le X_{(n)}$. Let $\kappa(t, B)$ be the share of the $n!$ rearrangements of the vector $t$ that lie in $B$. For each permutation $\sigma$ the vector $X_\sigma = (X_{\sigma(1)}, \ldots, X_{\sigma(n)})$ has the same law as $X$, and it has the same ordered sample. So
@@ -48,7 +48,7 @@ $$ P(X \in B, \, T \in C) = \frac{1}{n!} \sum_\sigma P(X_\sigma \in B, \, T \in 
 The kernel does not depend on $P$. The ordered sample is sufficient for this model, which is not dominated.
 :::
 
-@fig:smod-orbits shows how a statistic cuts the space of the data into sets on which it is constant. The kernel $\kappa(t, \cdot)$ is a law on the set $T = t$.
+@fig:smod-orbits shows the sets on which a statistic is constant. The kernel $\kappa(t, \cdot)$ is a law on the set $T = t$.
 
 ::: figure fig:smod-orbits {fig=p7-smod-orbits width=0.85 panels=2}
 (a) The four results of two tosses, with $1$ for heads. The number of heads cuts them into three sets. In the middle set each result has the conditional chance $\frac12$. (b) Two values $x_1$ and $x_2$ from the law $N(0, \sigma^2)$. The statistic $x_1^2 + x_2^2$ is constant on each circle. The density is constant there too, so for every $\sigma$ the conditional law on a circle is the uniform one.
@@ -66,11 +66,11 @@ $$ P_\theta(X' \in B, \, T \in C) = \int_C \mathbb{P}(r(t, U) \in B) \, P_\theta
 which is $P_\theta(X \in B, T \in C)$ by @eq:smod-sufficient.
 :::
 
-So a person who has only $T(X)$ and a random number can do whatever a person with $X$ can do. Chapter 2 makes this precise for all decision problems.
+Chapter 2 uses this for all decision problems: a person with $T(X)$ and a random number can do whatever a person with $X$ can do.
 
 ## The factorization theorem
 
-To find a conditional law is hard work. For a dominated model the density shows if $T$ is sufficient. The proof goes through the measure $P^*$ of the model.
+For a dominated model the density shows if $T$ is sufficient. The proof goes through $P^*$.
 
 ::: lemma lem:smod-star (Densities with respect to $P^*$) {lean="none: Mathlib has no sufficient statistics"}
 Let $\{P_\theta\}$ be a dominated model on a Borel subset $\mathcal{X}$ of $\mathbb{R}^m$, let $P^* = \sum_j 2^{-j} P_{\theta_j}$ be as in @lem:smod-halmos-savage, and let $T$ be a statistic. Then $T$ is sufficient if and only if for each $\theta$ there is a measurable $g_\theta \colon \mathcal{T} \to [0, \infty)$ with
@@ -106,11 +106,11 @@ P2 states the theorem and proves it for countable spaces (@thm:pest-factorizatio
 ::: example ex:smod-uniform-interval (Two numbers for one parameter)
 Let $X_1, \ldots, X_n$ be a sample from the uniform law on $(\theta - \frac12, \theta + \frac12)$, with $\theta \in \mathbb{R}$. Write $x_{(1)}$ and $x_{(n)}$ for the smallest and the largest value. With Lebesgue measure on $\mathbb{R}^n$ the density is
 $$ p_\theta(x) = \mathbf{1}\big\{ x_{(n)} - \tfrac12 < \theta < x_{(1)} + \tfrac12 \big\} . $$ {#eq:smod-interval-density}
-It depends on $x$ only through $T(x) = (x_{(1)}, x_{(n)})$. So $T$ is sufficient, with $h = 1$.
+So $T(x) = (x_{(1)}, x_{(n)})$ is sufficient, with $h = 1$.
 :::
 
 ::: pitfall pit:smod-larger-model (Sufficient for which model?)
-For a sample from $N(\theta, 1)$ the sum $\sum_i X_i$ is sufficient, since $\sum_i (x_i - \theta)^2 = \sum_i x_i^2 - 2\theta \sum_i x_i + n\theta^2$ and only the middle term holds both $x$ and $\theta$. Now let the variance be unknown too. Given the sum, the law of $\sum_i (X_i - \bar X)^2$ depends on $\sigma$, so for $n \ge 2$ the sum is not sufficient in the larger model. The word "sufficient" always means sufficient for a model. A person who reports only a sufficient statistic removes the data that could show that the model is wrong.
+For a sample from $N(\theta, 1)$ the sum $\sum_i X_i$ is sufficient, since $\sum_i (x_i - \theta)^2 = \sum_i x_i^2 - 2\theta \sum_i x_i + n\theta^2$ and only the middle term holds both $x$ and $\theta$. Now let the variance be unknown too. Given the sum, the law of $\sum_i (X_i - \bar X)^2$ depends on $\sigma$, so for $n \ge 2$ the sum is not sufficient in the larger model.
 :::
 
 ::: check chk:smod-sufficiency

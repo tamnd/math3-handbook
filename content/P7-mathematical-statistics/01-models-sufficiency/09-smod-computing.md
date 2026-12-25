@@ -4,7 +4,7 @@ title: Computing
 
 ## Does the maximum exist?
 
-Let $x_1, \ldots, x_n$ be a sample from an exponential family of full rank with $\Xi_0 = \Xi$ open. The log-likelihood is $n \ell(\eta)$ plus a term without $\eta$, where $\ell(\eta) = \langle \eta, \bar t \rangle - A(\eta)$ and $\bar t = \frac1n \sum_i T(x_i)$. A point of $\Xi$ where $\ell$ is largest is a [[maximum-likelihood-estimator|maximum likelihood estimate]]. Let $K$ be the *convex support*: the smallest closed convex set with $P_\eta(T \in K) = 1$. It is the closed convex hull of the support of $T$, and it is the same for all $\eta$. By full rank $K$ lies in no hyperplane, so its interior $K^\circ$ is not empty.
+Let $x_1, \ldots, x_n$ be a sample from an exponential family of full rank with $\Xi_0 = \Xi$ open. The log-likelihood is $n \ell(\eta)$ plus a term without $\eta$, where $\ell(\eta) = \langle \eta, \bar t \rangle - A(\eta)$ and $\bar t = \frac1n \sum_i T(x_i)$. A point of $\Xi$ where $\ell$ is largest is a [[maximum-likelihood-estimator|maximum likelihood estimate]]. Let $K$ be the *convex support*: the smallest closed convex set with $P_\eta(T \in K) = 1$. It is the same for all $\eta$. By full rank $K$ lies in no hyperplane, so its interior $K^\circ$ is not empty.
 
 ::: proposition prop:smod-mle (Existence of the maximum likelihood estimate) {lean="none: Mathlib has no exponential families"}
 The function $\ell$ has a maximum on $\Xi$ if and only if $\bar t \in K^\circ$. Then the maximum is at exactly one point $\hat\eta$, and $\hat\eta$ is the only solution of
@@ -54,7 +54,7 @@ func (f Family) MLE(t, eta, tol float64) (path []float64, ok bool) {
 :::
 
 ::: example ex:smod-newton (Counts without 0)
-Take @ex:smod-truncated with $\bar t = 2.5$ and the start $\lambda = e^\eta = 2.5$. The values of $\lambda$ are $2.5$, $2.24919$, $2.23170$, $2.231612$, and later steps change no digit that is printed. So $\hat\eta = \ln 2.231612 = 0.8027$. The variance of $T$ at this point is $A''(\hat\eta) = 1.829$. Newton's method for the same equation with the unknown $\lambda$ takes another path, $2.5$, $2.2357$, $2.23161$, to the same limit. Without the correction for the missing value $0$, one would report $2.5$.
+Take @ex:smod-truncated with $\bar t = 2.5$ and the start $\lambda = e^\eta = 2.5$. The values of $\lambda$ are $2.5$, $2.24919$, $2.23170$, $2.231612$, and later steps change no digit that is printed. So $\hat\eta = \ln 2.231612 = 0.8027$. The variance of $T$ at this point is $A''(\hat\eta) = 1.829$. Newton's method for the same equation with the unknown $\lambda$ takes another path, $2.5$, $2.2357$, $2.23161$, to the same limit.
 :::
 
 ## New samples and a test of fit
@@ -89,7 +89,7 @@ func FitP(x []int, d func([]int) float64, b int, rng *rand.Rand) float64 {
 ```
 :::
 
-If the model holds, then given the sum the $B + 1$ sets of counts, the observed one and the $B$ new ones, are independent with the same law, whatever the rate is. The $p$-value of the program is the share of the sets whose $D$ is at least the observed one. In every collection of $B + 1$ numbers at most $\alpha (B + 1)$ of them have a share of at most $\alpha$. So the chance that the $p$-value is at most $\alpha$ is at most $\alpha$, for every rate and every $B$. No estimate of the rate is needed. @exr:smod-fit-compute does this for the ten counts.
+If the model holds, then given the sum the $B + 1$ sets of counts, the observed one and the $B$ new ones, are independent with the same law, whatever the rate is. The $p$-value of the program is the share of the sets whose $D$ is at least the observed one. At most $\alpha (B + 1)$ of the sets can have a share of at most $\alpha$. So the chance that the $p$-value is at most $\alpha$ is at most $\alpha$, for every rate and every $B$. No estimate of the rate is needed. @exr:smod-fit-compute does this for the ten counts.
 
 ::: check chk:smod-computing
 1. For which samples does the exponential law with $\Xi = (-\infty, 0)$ have a maximum likelihood estimate?

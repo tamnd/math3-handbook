@@ -2,13 +2,13 @@
 title: Statistical models, sufficiency and exponential families
 ---
 
-A detector counts the particles from a weak source in ten seconds. Do we have to keep the ten counts, or is their sum enough? If the counts follow a Poisson law with an unknown rate, the sum is enough. From the sum alone, and without the rate, a computer makes ten new counts that have the same law as the old ones. @fig:smod-ten-counts shows three such sets.
+A detector counts the particles from a weak source in ten seconds. Do we have to keep the ten counts? If they follow a Poisson law with an unknown rate, their sum is enough. From the sum, and without the rate, a computer makes ten new counts that have the same law as the old ones. @fig:smod-ten-counts shows three such sets.
 
 ::: figure fig:smod-ten-counts {fig=p7-smod-ten-counts width=1.0 panels=4}
-(a) The ten counts of the detector, with the sum $36$. (b) to (d) Three sets of new counts. For each set a program threw $36$ particles, each into one of the ten seconds with the same chance. If the counts follow a Poisson law with one rate, then (a) and each new set have the same law, for every value of the rate.
+(a) The ten counts of the detector, with the sum $36$. (b) to (d) Three sets of new counts. For each set a program threw $36$ particles, each into one of the ten seconds with the same chance.
 :::
 
-A summary with this property is sufficient. This chapter studies sufficient statistics for general models. It asks which of them is the shortest, which of them hold no useless part, and which families of laws have a short one for every sample size. The last question leads to exponential families, which are the main examples of the whole volume.
+A summary with this property is sufficient. This chapter asks which sufficient statistic is the shortest, which hold no useless part, and which families of laws have a short one for every sample size. The last question leads to exponential families, the main examples of the whole volume.
 
 ## Goals
 

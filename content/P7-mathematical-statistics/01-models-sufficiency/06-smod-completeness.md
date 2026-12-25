@@ -10,7 +10,7 @@ $$ E_\theta \, \varphi(T) = 0 \ \text{ for all } \theta \quad \text{implies} \qu
 It is a **boundedly complete statistic** if @eq:smod-complete holds for every bounded measurable $\varphi$.
 :::
 
-If $T$ is complete, two functions of $T$ with the same mean for all $\theta$ are equal almost surely. Chapter 3 builds best unbiased estimators on this fact, as in @thm:pest-lehmann-scheffe. A larger model has more conditions on $\varphi$. So a larger model helps completeness, while it makes sufficiency harder.
+If $T$ is complete, two functions of $T$ with the same mean for all $\theta$ are equal almost surely. Chapter 3 builds best unbiased estimators on this fact, as in @thm:pest-lehmann-scheffe. A larger model helps completeness, while it makes sufficiency harder.
 
 ## Families with an open set of parameters
 
@@ -61,8 +61,6 @@ Write $X_i = \theta Z_i$ with $Z_i$ from $N(1, 1)$. The factor $\theta$ cancels 
 :::
 
 ## All laws with a density
-
-If nothing is known about the law beyond a density, the ordered sample is complete.
 
 ::: theorem thm:smod-order-complete (The ordered sample is complete) {lean="none: Mathlib has no complete statistics"}
 Let $\mathcal{P}$ be a family of laws on $\mathbb{R}$ with densities with respect to Lebesgue measure. Suppose that $\mathcal{P}$ contains every law $Q_\eta$, $\eta \in \mathbb{R}^n$, with a density in proportion to

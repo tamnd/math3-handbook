@@ -32,7 +32,7 @@ Let $X_1$ and $X_2$ be independent Poisson counts with the means $\lambda_1$ and
 ::: example ex:smod-table (A table with four cells)
 A treatment helped $12$ of $20$ patients, and a placebo helped $5$ of $20$. So the rows of the table are $(12, 8)$ and $(5, 15)$. Let the two numbers of successes $X$ and $Y$ be independent and binomial, with $20$ trials and the chances $p$ and $p'$. The exponent is $\theta x + \zeta (x + y)$, where $\zeta = \ln \frac{p'}{1 - p'}$ and $\psi = e^\theta = \frac{p/(1 - p)}{p'/(1 - p')}$ is the odds ratio. Given $X + Y = 17$, all margins of the table are fixed, and
 $$ P(X = x \mid X + Y = 17) = \frac{1}{m(\psi)} \binom{20}{x} \binom{20}{17 - x} \psi^x , \qquad 0 \le x \le 17 . $$ {#eq:smod-table}
-The unknown $\zeta$ is gone. For $\psi = 1$ the mean is $8.5$, the value $12$ has the chance $0.0220$, and $12$ or more has the chance $0.0268$. @fig:smod-conditional shows the law for three values of $\psi$.
+For $\psi = 1$ the mean is $8.5$, the value $12$ has the chance $0.0220$, and $12$ or more has the chance $0.0268$. @fig:smod-conditional shows the law for three values of $\psi$.
 :::
 
 ::: figure fig:smod-conditional {fig=p7-smod-conditional width=0.95 panels=3}
@@ -40,10 +40,10 @@ The law of the first cell of the table given its margins, for the odds ratios $\
 :::
 
 ::: example ex:smod-normal-given-squares (A normal sample given the sum of squares)
-For a sample from $N(m, \sigma^2)$ with $n \ge 2$ the exponent is $\theta U + \zeta T$ with $U = \sum_i x_i$, $\theta = m/\sigma^2$, $T = \sum_i x_i^2$ and $\zeta = -\frac{1}{2\sigma^2}$. For $m = 0$ the law is invariant under rotations, so given $T = t$ the sample has the uniform law on the sphere of radius $\sqrt t$. Then $W = U/\sqrt{nT}$ is one coordinate of a uniform point on the unit sphere, with a density in proportion to $(1 - w^2)^{(n-3)/2}$ on $(-1, 1)$. This does not depend on $t$. For general $\theta$ the conditional density of $W$ given $T = t$ is in proportion to $e^{\theta \sqrt{nt} \, w} (1 - w^2)^{(n-3)/2}$, without $\zeta$.
+For a sample from $N(m, \sigma^2)$ with $n \ge 2$ the exponent is $\theta U + \zeta T$ with $U = \sum_i x_i$, $\theta = m/\sigma^2$, $T = \sum_i x_i^2$ and $\zeta = -\frac{1}{2\sigma^2}$. For $m = 0$ the law is invariant under rotations, so given $T = t$ the sample has the uniform law on the sphere of radius $\sqrt t$. Then $W = U/\sqrt{nT}$ is one coordinate of a uniform point on the unit sphere, with a density in proportion to $(1 - w^2)^{(n-3)/2}$ on $(-1, 1)$. For general $\theta$ the conditional density of $W$ given $T = t$ is in proportion to $e^{\theta \sqrt{nt} \, w} (1 - w^2)^{(n-3)/2}$, without $\zeta$.
 :::
 
-In each example the question $\theta = 0$ is of interest: equal rates, a treatment without effect, a mean $0$. Given $T$ the law of $U$ is then known completely. Chapter 4 makes its best unbiased tests from this fact, among them the test of Fisher for tables and the $t$ test.
+For $\theta = 0$, that is, for equal rates, a treatment without effect or a mean $0$, the law of $U$ given $T$ is known completely. Chapter 4 makes its best unbiased tests from this fact.
 
 ::: check chk:smod-conditional
 1. For two Poisson counts with the sum $6$ and $\theta = \ln 2$, find the conditional chance of $X_1 = 6$.
