@@ -6,7 +6,7 @@ This section compares the formulas of this chapter with the methods that T3 uses
 
 ## The zeta function in the critical strip {#sec:eums-link-zeta link=T3}
 
-The zeros of $\zeta$ with $0 < \operatorname{Re} s < 1$ decide how regular the prime numbers are. T3 has the same Euler-Maclaurin formula as @thm:anzf-zeta-em, and @thm:eums-zeta agrees with it. The bound @eq:anzf-em-bound there is the bound of @prop:eums-zeta-error. T3 uses it in @alg:anzf-sign-changes to find zeros on the line $\operatorname{Re} s = \frac12$: there a real function with the same absolute value as $\zeta(\frac12 + it)$ is computed, and each change of its sign proves that there is a zero. The error bound is a part of that proof, because a sign is certain only if the value is larger than the bound.
+The zeros of $\zeta$ with $0 < \operatorname{Re} s < 1$ decide how regular the prime numbers are. T3 has the same Euler-Maclaurin formula as @thm:anzf-zeta-em, and @thm:eums-zeta agrees with it. The bound @eq:anzf-em-bound there is the bound of @prop:eums-zeta-error. T3 uses it in @alg:anzf-sign-changes to find zeros on the line $\operatorname{Re} s = \frac12$. The algorithm computes a real function with the same absolute value as $\zeta(\frac12 + it)$, and each change of its sign proves that there is a zero. The error bound is a part of that proof, because a sign is certain only if the value is larger than the bound.
 
 The first zeros are at $t = 14.134725$, $21.022040$ and $25.010858$. In @fig:eums-zeta they are the points where the curve touches the axis. @exr:eums-zeta-zero computes $\zeta$ near the first one.
 

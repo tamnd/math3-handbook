@@ -63,7 +63,7 @@ $$ h \sum_{k=-K}^{L} f(kh) = \oint_{\partial R} f(z) \, g(z) \, dz . $$
 
 *The horizontal sides.* On the lower side $|g(z)| \le \frac{1}{e^{2\pi b/h} - 1}$. On the upper side we use @eq:eums-two-sides again. The integrals over the full lines converge absolutely by hypothesis. So the limit exists, and
 $$ h \sum_{k=-\infty}^{\infty} f(kh) = \int_{\operatorname{Im} z = -b} f(z) g(z) \, dz + \int_{\operatorname{Im} z = b} f(z) \, dz + \int_{\operatorname{Im} z = b} \frac{f(z)}{e^{-2\pi i z/h} - 1} \, dz . $$
-The first and the last integral are at most $\frac{M}{e^{2\pi b/h} - 1}$ in absolute value. The middle one is $\int_{-\infty}^{\infty} f(x) \, dx$: Cauchy's theorem for the upper half of $R$ gives the difference of the two as the limit of the integrals of $f$ over two short vertical sides, and these tend to 0. Let $b \to a$.
+The first and the last integral are at most $\frac{M}{e^{2\pi b/h} - 1}$ in absolute value. The middle one is $\int_{-\infty}^{\infty} f(x) \, dx$. By Cauchy's theorem for the upper half of $R$, the difference of the two is the limit of the integrals of $f$ over two short vertical sides, and these tend to 0. Let $b \to a$.
 :::
 
 ::: remark rem:eums-line-hypotheses (The hypotheses)
