@@ -73,7 +73,7 @@ Take the graph of all bracketings of $n \ge 3$ factors.
 :::
 
 ::: exercise exr:mlch-count {level=2 compute=true}
-Use `LeftBrackets`, `Graph` and `Count` of the package `coherence`. For $n = 3, 4, 5, 6, 7$ find the number of bracketings, the number of steps between them, the number of routes from all brackets on the left to all brackets on the right, and the lengths of the shortest and the longest route. Compare with @prop:mlch-routes and @exr:mlch-degree.
+Use `LeftBrackets`, `Graph` and `Count` of the package `coherence`. For $n = 3, 4, 5, 6, 7$ find the number of bracketings and the number of steps between them. Then count the routes from all brackets on the left to all brackets on the right, and find the lengths of the shortest and the longest route. Compare with @prop:mlch-routes and @exr:mlch-degree.
 :::
 
 ::: exercise exr:mlch-lean {level=2 lean=true}

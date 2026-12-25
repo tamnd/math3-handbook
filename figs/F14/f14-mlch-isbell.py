@@ -44,7 +44,7 @@ def isbell(a):
     a.segment((-0.5, 3.4), (-0.5, -0.3), color="light", width=0.6)
     a.segment((-1.4, 2.8), (3.1, 2.8), color="light", width=0.6)
     d.arr("k2", "k9", "", color="accent")
-    a.label((0.5, 1.3), r"f \times g", pos=35, color="accent", size="scriptsize")
+    a.label((0.68, 1.2), r"f \times g", pos="right", color="accent", size="scriptsize")
     d.obj("s", (4.7, 1.2), "2 = (0, 1)")
     d.obj("u", (8.3, 2.2), "(1, 3) = 13", color="accent")
     d.obj("v", (8.3, 0.2), "(1, 1) = 5", color="accent")

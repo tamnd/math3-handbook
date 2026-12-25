@@ -53,11 +53,11 @@ assert not any(crosses(e, f) for e, f in combinations(EDGES, 2))
 FACES = {b: [w for w in WORDS if b in blocks(w)] for b in {b for w in WORDS for b in blocks(w)}}
 assert sorted(len(f) for f in FACES.values()) == [4] * 3 + [5] * 6 and len(FACES) == 9
 assert {tex(w) for w in FACES["bcd"]} == {"(a((bc)d))e", "(a(b(cd)))e", "a(((bc)d)e)", "a((b(cd))e)"}
-LABEL = {"(((ab)c)d)e": "left", "((a(bc))d)e": "above", "(a((bc)d))e": "above", "(a(b(cd)))e": "below",
-         "((ab)(cd))e": "below", "((ab)c)(de)": -40, "(a(bc))(de)": "above", "(ab)((cd)e)": "below",
-         "(ab)(c(de))": 140, "a(((bc)d)e)": "above", "a((b(cd))e)": "below", "a((bc)(de))": "above",
-         "a(b((cd)e))": "below", "a(b(c(de)))": "right"}
-PLACE = {"abc": (3.05, 3.4), "cde": (6.95, 2.0)}
+LABEL = {"(((ab)c)d)e": "left", "((a(bc))d)e": -35, "(a((bc)d))e": "above", "(a(b(cd)))e": "below",
+         "((ab)(cd))e": 35, "((ab)c)(de)": -40, "(a(bc))(de)": "above", "(ab)((cd)e)": "below",
+         "(ab)(c(de))": 140, "a(((bc)d)e)": "above", "a((b(cd))e)": "below", "a((bc)(de))": 215,
+         "a(b((cd)e))": 145, "a(b(c(de)))": "right"}
+PLACE = {"abc": (3.05, 3.2), "cde": (6.95, 2.2), "abcd": (0.8, 3.6), "bcde": (9.2, 1.8)}
 
 ALT = ("A graph with 14 points, each with its bracketing of a, b, c, d, e, and 21 edges. The outer face is a square, and "
        "inside it are two more squares with the letter s and six pentagons with the letter p. A solid route with three "

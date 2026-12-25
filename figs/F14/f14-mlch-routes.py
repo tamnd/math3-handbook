@@ -26,7 +26,10 @@ ALT = ("Seven horizontal lines for the measures 10 to 4. Both routes begin at ((
 def routes(a):
     h = 0.75
     for m in range(4, 11):
-        a.segment((0.0, h * m), (10.0, h * m), color="light", width=0.5)
+        cuts = [0.0] + [c for c, on in (((2.2, 3.4), m in (7, 5)), ((3.05, 3.4), m == 6), ((6.6, 7.8), 4 < m < 10)) if on
+                        for c in c] + [10.0]       # the line leaves room for the words
+        for x0, x1 in zip(cuts[::2], cuts[1::2]):
+            a.segment((x0, h * m), (x1, h * m), color="light", width=0.5)
         a.label((0.0, h * m), str(m), pos="left", size="footnotesize", color="muted")
     a.label((0.0, h * 10 + 0.42), "m", pos="left", size="footnotesize", color="muted")
     for route, x, dash, side in ((SHORT, 3.4, "solid", "left"), (LONG, 6.6, "dashed", "right")):

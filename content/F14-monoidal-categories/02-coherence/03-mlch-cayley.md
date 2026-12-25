@@ -25,11 +25,11 @@ $$ \theta_{X \otimes Y} \circ \gamma_{X, Y} = \gamma'_{X, Y} \circ (\theta_X \ot
 for all objects $X$ and $Y$. The category of module endofunctors is $\mathcal{E}(\mathcal{C})$.
 :::
 
+@fig:mlch-module-functor shows the two rules. The first compares two ways to take $Y$ and $Z$ into $F$, and it has five arrows like the pentagon. The word "module" comes from algebra: a map $f$ of right modules satisfies $f(xy) = f(x) y$, and here $\mathcal{C}$ acts on itself from the right. The composite of two morphisms is a morphism, by @eq:mlch-module-morphism for both, so $\mathcal{E}(\mathcal{C})$ is a category.
+
 ::: figure fig:mlch-module-functor {fig=f14-mlch-module-functor width=0.95}
 The two rules for $\gamma$, written $FX$ for $F(X)$ and $XY$ for $X \otimes Y$. Left: two ways from $((FX) Y) Z$ to $F(X(YZ))$. The upper way takes in $Y$ and then $Z$, and moves the brackets inside $F$. The lower way moves the brackets first and takes in $YZ$ at once. Right: taking in the unit and removing it inside $F$ is the same as removing it outside.
 :::
-
-@fig:mlch-module-functor shows the two rules. The first compares two ways to take $Y$ and $Z$ into $F$, and it has five arrows like the pentagon. The word "module" comes from algebra: a map $f$ of right modules satisfies $f(xy) = f(x) y$, and here $\mathcal{C}$ acts on itself from the right. The composite of two morphisms is a morphism, by @eq:mlch-module-morphism for both, so $\mathcal{E}(\mathcal{C})$ is a category.
 
 The main example is multiplication from the left. For an object $A$ take $F = A \otimes -$. Then $\gamma$ must be a map $(A \otimes X) \otimes Y \to A \otimes (X \otimes Y)$, and $\alpha_{A, X, Y}$ is one. @sec:mlch-strictification checks the rules.
 

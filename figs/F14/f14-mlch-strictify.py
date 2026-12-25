@@ -35,6 +35,7 @@ def strictify(a):
     d.obj("L", (9.0, 2.0), r"(A \otimes -, \, \alpha)", color="accent")
     d.obj("A1", (6.0, 0.0), "A")
     d.obj("AI", (9.0, 0.0), r"A \otimes I")
+    d.half["AI"] = (0.36, 0.17)
     d.arr("A", "L", r"\Lambda", color="accent")
     d.arr("A", "A1", "1", side="right")
     d.arr("L", "AI", r"\text{value at } I", side="left")

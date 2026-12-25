@@ -7,7 +7,7 @@ The statement that we want to prove says "every diagram of associators and unit 
 ## Words
 
 ::: definition def:mlch-word (Word, plain word, normal form)
-Let $S$ be a set. The *words* over $S$ are the expressions that we get by these rules: each $s \in S$ is a word, the symbol $I$ is a word, and if $v$ and $w$ are words, then $(v \otimes w)$ is a word. The *plain word* $\bar v$ of a word $v$ is the finite sequence of its letters from $S$, read from left to right. So
+Let $S$ be a set. The *words* over $S$ are the expressions that we get by these rules. Each $s \in S$ is a word, and the symbol $I$ is a word. If $v$ and $w$ are words, then $(v \otimes w)$ is a word. The *plain word* $\bar v$ of a word $v$ is the finite sequence of its letters from $S$, read from left to right. So
 $$ \bar s = s , \qquad \bar I = () , \qquad \overline{v \otimes w} = \bar v \, \bar w , $$
 where $()$ is the empty sequence and $\bar v \, \bar w$ is the sequence $\bar v$ followed by $\bar w$. For a finite sequence $p$ of letters, the *normal form* $r(p)$ is the word with
 $$ r(()) = I , \qquad r(s) = s , \qquad r(s \, p) = s \otimes r(p) \quad \text{for } p \neq () . $$
@@ -31,12 +31,13 @@ and $\alpha_{u, v, w}^{-1}$, $\lambda_v^{-1}$ and $\rho_v^{-1}$ in the other dir
 Let $\sim$ be the smallest equivalence relation on expressions with the same source and target such that
 
 1. it is compatible with $\circ$ and $\otimes$: from $f \sim g$ and $f' \sim g'$ follow $f' \circ f \sim g' \circ g$ and $f \otimes f' \sim g \otimes g'$, whenever these are defined;
-2. it contains the axioms: the laws of a category, the two rules that make $\otimes$ a functor, the equations that make $\alpha^{-1}$, $\lambda^{-1}$ and $\rho^{-1}$ inverses, the naturality of $\alpha$, $\lambda$ and $\rho$, the pentagon @eq:mcc-pentagon and the triangle @eq:mcc-triangle.
+2. it contains the laws of a category, the two rules that make $\otimes$ a functor, and the equations that make $\alpha^{-1}$, $\lambda^{-1}$ and $\rho^{-1}$ inverses;
+3. it contains the naturality of $\alpha$, $\lambda$ and $\rho$, the pentagon @eq:mcc-pentagon and the triangle @eq:mcc-triangle.
 
 The **free monoidal category** $\mathcal{F}(S)$ has the words over $S$ as objects and the classes of expressions as morphisms. We call its morphisms *formal morphisms*.
 :::
 
-By rule 1 the operations $\circ$ and $\otimes$ are defined on classes, and by rule 2 all axioms of a monoidal category hold. So $\mathcal{F}(S)$ is a monoidal category. Each formal morphism is an isomorphism, since each expression has only invertible parts.
+By rule 1 the operations $\circ$ and $\otimes$ are defined on classes, and by rules 2 and 3 all axioms of a monoidal category hold. So $\mathcal{F}(S)$ is a monoidal category. Each formal morphism is an isomorphism, since each expression has only invertible parts.
 
 The definition is like that of a group by generators and relations. As there, we can describe all maps out of $\mathcal{F}(S)$, but we do not see which expressions are equal. The maps are in the next proposition. Recall that a [[monoidal-functor|monoidal functor]] is strict if $\varphi$ and $\varphi_0$ are identities (@def:mcc-monoidal-functor).
 
@@ -52,7 +53,7 @@ For existence, take these equations as the definition of $E$ on words and on exp
 
 We write $v(X)$ for the object $\operatorname{ev}_X(v)$ and $f(X)$ for the morphism $\operatorname{ev}_X(f)$. For the word $v = (a \otimes b) \otimes I$ this is $v(X) = (X_a \otimes X_b) \otimes I$.
 
-Now we can say which diagrams the theorem is about. A **formal diagram** in $\mathcal{C}$ is the image of a diagram in some $\mathcal{F}(S)$ under a functor $\operatorname{ev}_X$. In words: each object of the diagram comes with a bracketed word, each arrow is built from $\alpha$, $\lambda$, $\rho$, their inverses and identities with $\circ$ and $\otimes$, and an arrow that ends at a word is followed only by an arrow that starts at the same word.
+Now we can say which diagrams the theorem is about. A **formal diagram** in $\mathcal{C}$ is the image of a diagram in some $\mathcal{F}(S)$ under a functor $\operatorname{ev}_X$. In words: each object of the diagram comes with a bracketed word. Each arrow is built from $\alpha$, $\lambda$, $\rho$, their inverses and identities with $\circ$ and $\otimes$. An arrow that ends at a word is followed only by an arrow that starts at the same word.
 
 ::: example ex:mlch-two-formal-routes (Two formal routes)
 Let $v = ((I \otimes a) \otimes (b \otimes I)) \otimes c$, the word of @fig:mlch-words. Its plain word is $a, b, c$, and its normal form is $a \otimes (b \otimes c)$. One route removes the units first:

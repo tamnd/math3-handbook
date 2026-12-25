@@ -33,7 +33,7 @@ If $\alpha$ is an identity, then its naturality is the equation $f \times (g \ti
 :::
 
 ::: example ex:mlch-isbell-numbers (One place where the two sides differ)
-We choose a bijection. Each number $k + 1 \ge 1$ is $2^m (2n + 1)$ for exactly one pair $(m, n)$. Let $k = 2^m(2n + 1) - 1$ stand for the pair $(m, n)$. So $0$ stands for $(0, 0)$, $1$ for $(1, 0)$, and $2$ for $(0, 1)$. Let $f(n) = n + 1$ and $g(n) = 2n$. The number $2$ stands for $(0, 1)$, and $f \times g$ sends this pair to $(1, 2)$. The number of $(1, 2)$ is $2 \cdot 5 - 1 = 9$. But $f(2) = 3$ and $g(2) = 4$, so $f \times g$ is neither $f$ nor $g$.
+We choose a bijection. Each number $k + 1 \ge 1$ is $2^m (2n + 1)$ for exactly one pair $(m, n)$. Let $k = 2^m(2n + 1) - 1$ stand for the pair $(m, n)$. So $0$ stands for $(0, 0)$, $1$ for $(1, 0)$, and $2$ for $(0, 1)$. Let $f(n) = n + 1$ and $g(n) = 2n$. The number $2$ stands for $(0, 1)$, and $f \times g$ sends this pair to $(1, 2)$. The number of $(1, 2)$ is $2 \cdot 5 - 1 = 9$. But $f(2) = 3$ and $g(2) = 4$, so $f \times g$ is neither $f$ nor $g$. The left half of @fig:mlch-isbell shows this step.
 
 Now take $h = 1$ and look at the number $2$ again. For $f \times (g \times 1)$ we apply $f$ to $0$ and $g \times 1$ to $1$. The number $1$ stands for $(1, 0)$, and $g \times 1$ sends this to $(2, 0)$, which has the number $3$. So we get $(1, 3)$, the number $13$. For $(f \times g) \times 1$ we apply $f \times g$ to $0$, which stands for $(0, 0)$. This gives $(1, 0)$, the number $1$. The second entry stays $1$. So we get $(1, 1)$, the number $5$.
 :::

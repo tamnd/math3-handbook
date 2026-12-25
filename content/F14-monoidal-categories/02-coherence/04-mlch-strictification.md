@@ -21,6 +21,8 @@ The plan of the proof has four steps:
 3. $\Lambda$ is full and faithful, since a morphism of $\mathcal{E}(\mathcal{C})$ is fixed by its value at $I$.
 4. Each $(F, \gamma)$ is isomorphic to $\Lambda(F(I))$.
 
+@fig:mlch-strictify shows the idea of Steps 3 and 4: the value at $I$ leads back to $\mathcal{C}$.
+
 ::: figure fig:mlch-strictify {fig=f14-mlch-strictify width=0.95}
 The proof as a square of functors, and the same square for one object $A$. The functor $\Lambda$ on top sends $A$ to the multiplication by $A$ from the left. The arrow on the left is the identity, and the arrow on the right takes the value at $I$. The square commutes up to the isomorphism $\rho_A \colon A \otimes I \to A$. The right column is the reason why nothing is lost: an object $(F, \gamma)$ is recovered from $F(I)$, and a morphism $\theta$ from $\theta_I$.
 :::
@@ -55,7 +57,7 @@ The steps are @eq:mlch-module-pentagon for $I$, $X$, $Y$, then the first equatio
 By Steps 3 and 4 and @thm:eqv-criterion, $\Lambda$ is an equivalence of categories.
 :::
 
-The pentagon came three times, each time with the free place $X$ or $Y$ at another position. @fig:mlch-strictify shows Steps 3 and 4. A strict monoidal category together with a monoidal equivalence from $\mathcal{C}$ is a **strictification** of $\mathcal{C}$. By @thm:mnct-equivalence there is also a monoidal equivalence back to $\mathcal{C}$.
+The pentagon came three times, each time with the free place $X$ or $Y$ at another position. A strict monoidal category together with a monoidal equivalence from $\mathcal{C}$ is a **strictification** of $\mathcal{C}$. By @thm:mnct-equivalence there is also a monoidal equivalence back to $\mathcal{C}$.
 
 *Size.* If $\mathcal{C}$ is large, its functors are not elements of a class. Then we keep only the products $\Lambda(A_1) \otimes \dots \otimes \Lambda(A_n)$ with $n \ge 0$, one for each finite sequence of objects. They are closed under $\otimes$, they contain the unit, and Steps 1 to 4 hold for them. In @sec:mlch-coherence we apply the theorem to the small category $\mathcal{F}(S)$ only.
 
