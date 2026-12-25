@@ -217,7 +217,7 @@ level: graduate
 prereqs: [T2, N6]
 pages: 390
 msc: [11J]
-status: planned
+status: writing
 ```
 
 **Why read it.** How well can an irrational number be approximated by fractions? The answer decides whether $e$ and $\pi$ are transcendental, whether a Thue equation has finitely many solutions, and how large those solutions can be. This volume goes from Dirichlet's pigeonhole argument to Roth's theorem and Schmidt's subspace theorem.
@@ -242,7 +242,7 @@ level: graduate
 prereqs: [T4, G14]
 pages: 400
 msc: [11G, 14K]
-status: planned
+status: writing
 ```
 
 **Why read it.** Abelian varieties are the higher-dimensional elliptic curves, and every curve of higher genus sits inside one, its Jacobian. You need them to state and use Faltings's theorem, the Tate conjecture and the modularity of abelian surfaces. This volume treats them over the complex numbers and over any field.
@@ -267,7 +267,7 @@ level: graduate
 prereqs: [T6, T7, G12, N12, A21]
 pages: 500
 msc: [11F, 22E]
-status: planned
+status: writing
 ```
 
 **Why read it.** A modular form becomes, on the adeles, a representation of $\mathrm{GL}_2(\mathbb{A})$, and then the theory extends to $\mathrm{GL}_n$ and to every reductive group. This is the language of the Langlands program. This volume makes the translation, proves the first comparisons by the trace formula, and prepares you for X3.
@@ -292,7 +292,7 @@ level: graduate
 prereqs: [T4, T6]
 pages: 400
 msc: [11G, 14H]
-status: planned
+status: writing
 ```
 
 **Why read it.** T4 proves Mordell's theorem over $\mathbb{Q}$ by hand. This volume does it over every number field with Galois cohomology, and studies the groups that measure the failure of the local-global principle: the Selmer and Tate-Shafarevich groups. These are the objects of the Birch and Swinnerton-Dyer conjecture, of Iwasawa theory and of arithmetic statistics.

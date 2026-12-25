@@ -1753,7 +1753,7 @@ volumes:
     budget: 390
     prerequisites: [T2, N6]
     msc: ["11J"]
-    status: planned
+    status: writing
   - code: T9
     title: Sieve Methods
     slug: sieve-methods
@@ -1771,7 +1771,7 @@ volumes:
     budget: 400
     prerequisites: [T4, G14]
     msc: ["11G", "14K"]
-    status: planned
+    status: writing
   - code: T11
     title: Automorphic Forms
     slug: automorphic-forms
@@ -1780,7 +1780,7 @@ volumes:
     budget: 500
     prerequisites: [T6, T7, G12, N12, A21]
     msc: ["11F", "22E"]
-    status: planned
+    status: writing
   - code: T12
     title: Galois Representations
     slug: galois-representations
@@ -1825,7 +1825,7 @@ volumes:
     budget: 400
     prerequisites: [T4, T6]
     msc: ["11G", "14H"]
-    status: planned
+    status: writing
   - code: T17
     title: Automorphic L-Functions
     slug: automorphic-l-functions
