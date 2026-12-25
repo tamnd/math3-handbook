@@ -20,7 +20,7 @@ $$ c_i = E_k(m_i \oplus c_{i-1}) \qquad (i = 1, \ldots, \ell) . $$ {#eq:symc-cbc
 The ciphertext is $c_0 \,\|\, c_1 \,\|\, \cdots \,\|\, c_\ell$, and $m_i = E_k^{-1}(c_i) \oplus c_{i-1}$.
 :::
 
-The block $c_0$ is called the initial value. Each ciphertext block serves as the random mask for the next message block. Counter mode has another idea. It does not send the message through $E_k$ at all, but uses $E_k$ to make a pad.
+The block $c_0$ is called the initial value. Each ciphertext block serves as the random mask for the next message block. Counter mode has another idea. It does not send the message through $E_k$ at all, but uses $E_k$ to make a pad (@fig:symc-cbc-ctr).
 
 ::: definition def:symc-ctr (Counter mode)
 Let $E$ be a block cipher with block length $n$, and let $n = \nu + t$. In **counter mode**, or CTR mode, a message of $\ell \le 2^t$ blocks is encrypted with a new nonce $N \leftarrow \{0, 1\}^\nu$ and
@@ -32,7 +32,7 @@ where $\langle j \rangle$ is the number $j$ written with $t$ bits. The ciphertex
 The two modes for a message of three blocks. In (a) each block waits for the one before it. In (b) the columns do not depend on each other.
 :::
 
-@fig:symc-cbc-ctr shows both. Common sizes for counter mode with AES are $\nu = 96$ and $t = 32$, so one message can have up to $2^{32}$ blocks, or 64 GiB. The program has the same sizes. It agrees with the Go library on random messages of 0 to 200 bytes. A final incomplete block needs no extra line, since the function `Xor` stops at the end of the shorter word.
+Common sizes for counter mode with AES are $\nu = 96$ and $t = 32$, so one message can have up to $2^{32}$ blocks, or 64 GiB. The program has the same sizes. It agrees with the Go library on random messages of 0 to 200 bytes. A final incomplete block needs no extra line, since the function `Xor` stops at the end of the shorter word.
 
 ```go file=examples/C9/symmetric/modes.go region=modes
 // CBC encrypts msg, whose length is a multiple of 16, by cipher block
