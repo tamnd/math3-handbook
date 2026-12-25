@@ -4779,6 +4779,11 @@ Words that need a choice:
 | place; finite place; infinite place; local degree | chỗ; chỗ hữu hạn; chỗ vô hạn; bậc địa phương |
 | unit; S-unit; S-integer; unit equation | phần tử khả nghịch; phần tử S-khả nghịch; S-số nguyên; phương trình phần tử S-khả nghịch. Đơn vị is the unit of measure and is not used for a unit of a ring |
 | root of unity; reciprocal polynomial | căn của đơn vị, the only use of đơn vị here; đa thức thuận nghịch |
+| multiplicatively independent, dependent; reversed polynomial | độc lập nhân tính, phụ thuộc nhân tính; đa thức đảo ngược |
+| reduction (of Baker and Davenport); first bound (before a reduction) | phép rút gọn; cận ban đầu |
+| computable constant; explicit bound | hằng số tính được; cận tường minh. Hữu hiệu is only for effective |
+| strip, half width (in the reduction); distance to the nearest integer | dải, nửa bề rộng; khoảng cách đến số nguyên gần nhất |
+| imaginary quadratic field with class number one; consecutive powers; exact power (of a prime that divides) | trường bậc hai ảo có số lớp bằng một; hai lũy thừa liên tiếp; lũy thừa đúng |
 | auxiliary function; auxiliary polynomial | hàm phụ trợ; đa thức phụ trợ |
 | exponential polynomial; exponential sum | đa thức mũ; tổng các hàm mũ, or tổng mũ for the sums of T3 and N10 |
 | index (of a polynomial at a point); index (of a sublattice) | chỉ số for both; the text always says chỉ số của $P$ tại điểm or chỉ số của dàn con |
@@ -4819,6 +4824,13 @@ Words that need a choice:
 | telescoping sum; base (of a power); critical point | tổng thu gọn; cơ số; điểm tới hạn |
 | zero of order $s$ | không điểm cấp $s$ |
 | Mahler's classes; $S$-number, $U$-number; squaring the circle | các lớp của Mahler; số $S$, số $U$; cầu phương hình tròn |
+| house of $x$, bound for a house; denominator of an algebraic number | nhà của $x$, cận của nhà, and the first use says nhà (house); mẫu số của số đại số $x$ |
+| value of $\alpha^\beta$, value of $\log\alpha$; form with logarithms | giá trị của $\alpha^\beta$, giá trị của $\log\alpha$; cách phát biểu với lôgarit |
+| unknown; spare unknown; box (of integer vectors); solution of a system | ẩn; ẩn dư; hộp; nghiệm của hệ |
+| multiplicity; counted with multiplicity; order (of a zero, of a derivative) | bội của không điểm; tính cả bội; cấp for both |
+| maximum principle (of N5); circle of integration; entire function | nguyên lý môđun cực đại; đường tròn lấy tích phân; hàm nguyên |
+| Gelfond's auxiliary function; first value that is not zero; gain, cost (of a choice) | hàm phụ trợ của Gelfond; giá trị khác không đầu tiên; cái lợi, cái giá |
+| conjecture on four exponentials; preprint; refereed | giả thuyết bốn hàm mũ; bản thảo; đã qua phản biện |
 
 Terms that the plan homes, by chapter:
 
