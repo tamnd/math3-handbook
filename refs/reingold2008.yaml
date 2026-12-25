@@ -1,0 +1,12 @@
+key: reingold2008
+type: article
+authors: [Omer Reingold]
+title: Undirected connectivity in log-space
+venue: Journal of the ACM
+volume: "55"
+number: "4"
+pages: 1-24
+year: 2008
+doi: 10.1145/1391289.1391291
+open: false
+note: Proves that a deterministic machine with logarithmic space decides if two vertices of an undirected graph are connected.

@@ -1,0 +1,12 @@
+key: sipser1980
+type: article
+authors: [Michael Sipser]
+title: "Halting space-bounded computations"
+venue: "Theoretical Computer Science"
+volume: "10"
+number: "3"
+pages: 335-338
+year: 1980
+doi: 10.1016/0304-3975(80)90053-5
+open: false
+note: Shows that a machine with a space bound can be made to halt on every input within the same space, without a computation of the bound.

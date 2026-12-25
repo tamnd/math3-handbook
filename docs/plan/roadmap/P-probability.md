@@ -8,9 +8,9 @@ Shelf P holds probability theory and stochastic processes (MSC 60), statistics (
 | --- | --- | --- | --- | --- | --- |
 | P1 | Probability | undergraduate | 1 | N1, D1 | 450 |
 | P2 | Statistics | undergraduate | 2 | P1, N2, A2 | 450 |
-| P3 | Probability Theory | undergraduate | 3 | P1, N6 | 450 |
-| P4 | Stochastic Processes | undergraduate | 4 | P3 | 450 |
-| P5 | Information Theory | graduate | | P1, N3 | 400 |
+| P3 | Probability Theory | undergraduate | 3 | P1, N6 | 466 |
+| P4 | Stochastic Processes | undergraduate | 4 | P3 | 455 |
+| P5 | Information Theory | graduate | | P1, N3 | 475 |
 | P6 | Stochastic Calculus | graduate | | P4, N7 | 450 |
 | P7 | Mathematical Statistics | graduate | | P2, P8 | 450 |
 | P8 | High-Dimensional Probability | graduate | | P3, N7 | 400 |
@@ -26,7 +26,7 @@ Shelf P holds probability theory and stochastic processes (MSC 60), statistics (
 | P18 | Distribution-Free Inference | research | | P7 | 350 |
 | P19 | Modern Coding Theory | research | | P5, D5 | 400 |
 
-Totals: 19 volumes, 7,850 pages; by level: undergraduate 4 volumes and 1,800 pages (year 1: 1 volume, 450 pages; year 2: 1 volume, 450 pages; year 3: 1 volume, 450 pages; year 4: 1 volume, 450 pages), graduate 4 volumes and 1,700 pages, research 11 volumes and 4,350 pages.
+Totals: 19 volumes, 7,946 pages; by level: undergraduate 4 volumes and 1,821 pages (year 1: 1 volume, 450 pages; year 2: 1 volume, 450 pages; year 3: 1 volume, 466 pages; year 4: 1 volume, 455 pages), graduate 4 volumes and 1,775 pages, research 11 volumes and 4,350 pages.
 
 ## Undergraduate
 
@@ -87,7 +87,7 @@ slug: probability-theory
 level: undergraduate
 year: 3
 prereqs: [P1, N6]
-pages: 450
+pages: 466
 msc: [60A, 60F, 60G]
 status: released
 ```
@@ -111,7 +111,7 @@ slug: stochastic-processes
 level: undergraduate
 year: 4
 prereqs: [P3]
-pages: 450
+pages: 455
 msc: [60J, 60G, 60K]
 status: writing
 ```
@@ -136,7 +136,7 @@ title: Information Theory
 slug: information-theory
 level: graduate
 prereqs: [P1, N3]
-pages: 400
+pages: 475
 msc: [94A, 62B]
 status: writing
 ```
@@ -527,4 +527,5 @@ Shelf D adds 94B at graduate level (D16) and at research level (D25), and 94C at
 - **P10 Percolation and Lattice Models.** The chapter on Schramm-Loewner evolution moves to the new P12; P10 ends with Cardy's formula.
 - **P11 Stochastic PDE.** The integrable side of KPZ moves to the new P13; P11 keeps the KPZ equation as a singular SPDE.
 - **New research volumes.** P12 Schramm-Loewner Evolution and Liouville Quantum Gravity, P13 Interacting Particles and KPZ Universality, P14 Mixing Times, P15 High-Dimensional Statistics, P16 Causal Inference, P17 Bayesian Nonparametrics, P18 Distribution-Free Inference and P19 Modern Coding Theory. P15 to P18 give MSC 62 research volumes, and P19 gives MSC 94 one; quantum codes are a chapter of P19, not a volume.
-- **Budget.** The shelf grows from 11 volumes and 4,650 pages to 19 volumes and 7,850 pages.
+- **Budget.** The shelf grows from 11 volumes and 4,650 pages to 19 volumes and 7,850 pages at that time.
+- **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: P3 466 (was 450), P4 455 (was 450), P5 475 (was 400).

@@ -1,0 +1,12 @@
+key: immerman1988
+type: article
+authors: [Neil Immerman]
+title: "Nondeterministic Space is Closed under Complementation"
+venue: "SIAM Journal on Computing"
+volume: "17"
+number: "5"
+pages: 935-938
+year: 1988
+doi: 10.1137/0217058
+open: false
+note: Proves by inductive counting that nondeterministic space classes are closed under complement.
