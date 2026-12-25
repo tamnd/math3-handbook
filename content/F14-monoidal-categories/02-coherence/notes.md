@@ -10,9 +10,9 @@ Epstein proved a coherence theorem for functors in 1966 [@epstein1966b]. The pro
 
 ## Where it goes
 
-From here on this volume writes tensor products without brackets, by the convention of @sec:mlch-coherence. Chapter 3 draws morphisms as string diagrams. A diagram shows neither brackets nor units, and this is safe because of @thm:mlch-coherence. Chapter 5 adds exchange maps to the formal morphisms. The two exchange maps $A \otimes B \to B \otimes A$ of a braided category can differ, and the plain word no longer decides if two morphisms are equal. One needs the braid that they draw.
+From here on this volume writes tensor products without brackets, by the convention of @sec:mlch-coherence. Chapter 3 draws morphisms as string diagrams. A diagram shows neither brackets nor units, and this is safe because of @thm:mlch-coherence. Chapter 5 adds exchange maps to the formal morphisms, and there the plain word no longer decides if two morphisms are equal.
 
-@prop:mlch-skeletal is the start of a classification: a cocycle $\omega$ is what remains of the associator when all isomorphic objects are made equal. The associahedra lead to algebras and categories in which a product is associative up to a chain of higher and higher corrections. The volumes on algebraic topology and on higher categories study them.
+@prop:mlch-skeletal is the start of a classification: a cocycle $\omega$ is what remains of the associator when all isomorphic objects are made equal.
 
 ## Mathlib
 
@@ -22,4 +22,4 @@ The tactics are `monoidal`, `monoidal_nf` and `monoidal_coherence`. The monoidal
 
 ## Other books
 
-[@maclane1998, Chapter VII] proves the theorem in one variable first and then for functors in several variables, and it has Isbell's example. [@etingof2015, Chapter 2] deduces the coherence theorem from strictification with a picture of a prism. The recursion for the maps $\varphi_v$ in our proof says the same with formulas. The same chapter has a strict model of graded spaces with a cocycle that uses a larger group.
+[@maclane1998, Chapter VII] has the proof by rewriting and Isbell's example. [@etingof2015, Chapter 2] deduces the coherence theorem from strictification with a picture of a prism. The same chapter has a strict model of graded spaces with a cocycle that uses a larger group.

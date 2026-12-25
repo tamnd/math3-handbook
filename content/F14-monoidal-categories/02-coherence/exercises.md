@@ -91,10 +91,6 @@ example {V : Type*} [Category V] [MonoidalCategory V] (A B C : V) :
 ```
 :::
 
-::: exercise exr:mlch-unit-rule {level=3}
-Let $F \colon \mathcal{C} \to \mathcal{C}$ be a functor with natural isomorphisms $\gamma_{X, Y} \colon F(X) \otimes Y \to F(X \otimes Y)$ that satisfy @eq:mlch-module-pentagon. Show that they satisfy @eq:mlch-module-unit too. So the second rule in @def:mlch-module-endofunctor follows from the first one.
-:::
-
 ::: exercise exr:mlch-termination {level=3}
 We allow units in the words. A step replaces a part $(x \otimes y) \otimes z$ of a word by $x \otimes (y \otimes z)$, or a part $I \otimes x$ by $x$, or a part $x \otimes I$ by $x$. Here $x$, $y$ and $z$ are any words.
 
@@ -114,6 +110,5 @@ Prove @thm:mlch-coherence for all words, with units, from the pentagon, the tria
 ## Talk about it
 
 - *Teach it.* Explain to a friend the difference between "all diagrams of associators commute" and "all formal diagrams commute". Use one object $T$ and the sign $-1$.
-- In a program, a list can stand for a product of several factors. Which of the two strictifications of this chapter does a list look like? What do you gain, and what must the program compute when it joins two lists?
 - Some books say "by Mac Lane's theorem we may assume that $\mathcal{C}$ is strict". Find a statement about monoidal categories for which this sentence is a correct first step of a proof, and one for which it is not.
-- Project: extend the package `coherence` to words with units, with the steps of @exr:mlch-termination. Draw the graph of all words that you can reach from $((I \otimes a) \otimes (b \otimes I)) \otimes c$, and mark for each face which axiom or which theorem closes it.
+- Project: extend the package `coherence` to words with units, with the steps of @exr:mlch-termination. Draw the graph of all words that you can reach from $((I \otimes a) \otimes (b \otimes I)) \otimes c$.

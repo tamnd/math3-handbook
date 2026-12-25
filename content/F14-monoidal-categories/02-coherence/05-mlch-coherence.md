@@ -6,8 +6,6 @@ In a strict monoidal category all formal morphisms are identities. Each monoidal
 
 ## The statement
 
-Recall from @def:mlch-word that $\bar v$ is the plain word of $v$, the sequence of its letters without brackets and units.
-
 ::: theorem thm:mlch-coherence (Mac Lane's coherence theorem)
 Let $S$ be a set, and let $v$ and $w$ be words over $S$. If $\bar v = \bar w$, then there is exactly one morphism $v \to w$ in the free monoidal category $\mathcal{F}(S)$, and it is an isomorphism. If $\bar v \neq \bar w$, then there is none.
 :::
@@ -24,7 +22,7 @@ The plan of the proof of @thm:mlch-coherence:
 1. Existence: we bring each word to its normal form, by moving brackets to the right and removing units.
 2. For uniqueness we apply the functor $\Lambda$ of @thm:mlch-strictification to $\mathcal{C} = \mathcal{F}(S)$. For each word $v$ we build one isomorphism $\varphi_v \colon N(v) \to \Lambda(v)$, where $N(v)$ depends on $\bar v$ only.
 3. Each generator $f \colon v \to w$ satisfies $\Lambda(f) \circ \varphi_v = \varphi_w$. This passes to all formal morphisms.
-4. So $\Lambda(f) = \varphi_w \circ \varphi_v^{-1}$ depends on $v$ and $w$ only. Since $\Lambda$ is faithful, so does $f$.
+4. So $\Lambda(f) = \varphi_w \circ \varphi_v^{-1}$ depends on $v$ and $w$ only. The functor $\Lambda$ is faithful, so $f$ too depends on $v$ and $w$ only.
 
 ## The proof
 
@@ -69,8 +67,6 @@ For part 2 let $h_s \colon X_s \to Y_s$ be morphisms of $\mathcal{C}$. For a wor
 
 Together with @thm:mlch-strictification this proves the coherence theorem as F6 states it (@thm:mcc-coherence). We used the pentagon, the triangle and Kelly's theorem, and nothing else.
 
-@fig:mlch-ladder explains the word "coherence". The maps $\varphi_v$ go from one fixed object to all bracketings, and all formal morphisms are compatible with them. So the words with the same letters are like one object with many names, and between two names there is one translation.
-
 ## How to use it
 
 ::: example ex:mlch-one-line (An equation in one line)
@@ -81,15 +77,12 @@ $$ (1_A \otimes \lambda_{B \otimes C}) \circ (1_A \otimes \alpha_{I, B, C}) \cir
 Both are formal morphisms from the word $((a \otimes I) \otimes b) \otimes c$ to the word $a \otimes (b \otimes c)$, so they are equal by @cor:mlch-diagrams. A proof by hand uses the first equation of @thm:mnct-kelly, the naturality of $\alpha$ and the triangle, in this order.
 :::
 
-The recipe is always the same. Write a word under each object, with one letter for each factor that the maps do not open. Check that each map is formal for these words. Then two maps with the same start and the same end are equal.
-
-*A convention for this volume.* From here on we write $A \otimes B \otimes C$ without brackets, and we write $A$ for $I \otimes A$ and $A \otimes I$. We leave out $\alpha$, $\lambda$ and $\rho$ in formulas, wherever the coherence theorem permits it. This means: a formula without brackets stands for any formula that we get if we put brackets and formal morphisms where they are needed. By @cor:mlch-diagrams each way to do this gives the same morphism, after we fix the brackets of the source and of the target. For example, let $f \colon A \otimes B \to C$ and $g \colon D \to B \otimes E$. The formula
+*A convention for this volume.* From here on we write $A \otimes B \otimes C$ without brackets, and we write $A$ for $I \otimes A$ and $A \otimes I$. We leave out $\alpha$, $\lambda$ and $\rho$ in formulas, wherever the coherence theorem permits it. A formula without brackets stands for any formula that we get if we put brackets and formal morphisms where they are needed. By @cor:mlch-diagrams each way to do this gives the same morphism, after we fix the brackets of the source and of the target. For example, let $f \colon A \otimes B \to C$ and $g \colon D \to B \otimes E$. The formula
 $$ (f \otimes 1_E) \circ (1_A \otimes g) \colon A \otimes D \to C \otimes E $$
-has a gap, since $1_A \otimes g$ ends at $A \otimes (B \otimes E)$ and $f \otimes 1_E$ starts at $(A \otimes B) \otimes E$. The only formal morphism that fits is $\alpha_{A, B, E}^{-1}$. We write the maps again when they are the subject, as in the rest of this chapter.
+has a gap, since $1_A \otimes g$ ends at $A \otimes (B \otimes E)$ and $f \otimes 1_E$ starts at $(A \otimes B) \otimes E$. The only formal morphism that fits is $\alpha_{A, B, E}^{-1}$. In the rest of this chapter the maps are the subject, and we still write them.
 
 ::: check chk:mlch-coherence
 1. In the proof, where do we need that $\Lambda$ is faithful, and where that $\mathcal{D}$ is strict?
 2. Is $\lambda_I = \rho_I$ a case of @cor:mlch-diagrams? Could we use this as a proof of the third equation of @thm:mnct-kelly?
 3. Write the map $n_v$ of the proof for $v = (a \otimes b) \otimes (c \otimes d)$.
-4. Let $f \colon A \to B$ be any morphism. Is $\alpha_{B, C, D} \circ ((f \otimes 1_C) \otimes 1_D) = (f \otimes (1_C \otimes 1_D)) \circ \alpha_{A, C, D}$ a case of @cor:mlch-diagrams?
 :::

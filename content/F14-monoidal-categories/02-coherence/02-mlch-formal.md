@@ -2,7 +2,7 @@
 title: Formal morphisms
 ---
 
-The statement that we want to prove says "every diagram of associators and unit maps commutes". Is it true as it stands? Let $\mathcal{C}$ be a category in which $(A \otimes A) \otimes A$ and $A \otimes (A \otimes A)$ happen to be the same object. Then $\alpha_{A, A, A}$ and the identity are two maps from this object to itself, and nothing forces them to be equal. In @sec:mlch-limits we will see a category where they differ. So a precise statement must speak about the expressions $(a \otimes a) \otimes a$ and $a \otimes (a \otimes a)$, which are always different, and not about the objects.
+"Every diagram of associators and unit maps commutes." Is this true as it stands? Let $\mathcal{C}$ be a category in which $(A \otimes A) \otimes A$ and $A \otimes (A \otimes A)$ happen to be the same object. Then $\alpha_{A, A, A}$ and the identity are two maps from this object to itself, and nothing forces them to be equal. In @sec:mlch-limits we will see a category where they differ. So a precise statement must speak about the expressions $(a \otimes a) \otimes a$ and $a \otimes (a \otimes a)$, which are always different, and not about the objects.
 
 ## Words
 
@@ -13,7 +13,7 @@ where $()$ is the empty sequence and $\bar v \, \bar w$ is the sequence $\bar v$
 $$ r(()) = I , \qquad r(s) = s , \qquad r(s \, p) = s \otimes r(p) \quad \text{for } p \neq () . $$
 :::
 
-We leave out the outer brackets. The normal form of the sequence $a, b, c, d$ is $a \otimes (b \otimes (c \otimes d))$. All its brackets are on the right, and it has no $I$. A letter can occur several times in a word. @fig:mlch-words shows a word as a tree. The plain word forgets the tree and the symbols $I$, and it keeps the order of the letters.
+We leave out the outer brackets. The normal form of the sequence $a, b, c, d$ is $a \otimes (b \otimes (c \otimes d))$. A letter can occur several times in a word. @fig:mlch-words shows a word as a tree. The plain word forgets the tree and the symbols $I$, and it keeps the order of the letters.
 
 ::: figure fig:mlch-words {fig=f14-mlch-words width=0.95}
 A word and its plain word. Left: the word $((I \otimes a) \otimes (b \otimes I)) \otimes c$ as a tree, with one node for each $\otimes$. We read the letters at the ends of the branches from left to right and leave out the two units. Right: the normal form of the same plain word, $a \otimes (b \otimes c)$.
@@ -21,7 +21,7 @@ A word and its plain word. Left: the word $((I \otimes a) \otimes (b \otimes I))
 
 ## The free monoidal category
 
-Now we define the morphisms between words. We take all expressions that the maps $\alpha$, $\lambda$ and $\rho$ can form, and we identify two of them only if the axioms force us to.
+For the morphisms we take all expressions that the maps $\alpha$, $\lambda$ and $\rho$ can form, and we identify two of them only if the axioms force us to.
 
 ::: definition def:mlch-free (Free monoidal category)
 Let $S$ be a set. The *formal expressions* over $S$ are built as follows, each with a source and a target among the words over $S$. For all words $u$, $v$ and $w$ there are the expressions
@@ -39,7 +39,7 @@ The **free monoidal category** $\mathcal{F}(S)$ has the words over $S$ as object
 
 By rule 1 the operations $\circ$ and $\otimes$ are defined on classes, and by rules 2 and 3 all axioms of a monoidal category hold. So $\mathcal{F}(S)$ is a monoidal category. Each formal morphism is an isomorphism, since each expression has only invertible parts.
 
-The definition is like that of a group by generators and relations. As there, we can describe all maps out of $\mathcal{F}(S)$, but we do not see which expressions are equal. The maps are in the next proposition. Recall that a [[monoidal-functor|monoidal functor]] is strict if $\varphi$ and $\varphi_0$ are identities (@def:mcc-monoidal-functor).
+The definition is like that of a group by generators and relations. We can describe all maps out of $\mathcal{F}(S)$, but we do not see which expressions are equal. Recall that a [[monoidal-functor|monoidal functor]] is strict if $\varphi$ and $\varphi_0$ are identities (@def:mcc-monoidal-functor).
 
 ::: proposition prop:mlch-free (Universal property of the free monoidal category)
 Let $\mathcal{C}$ be a monoidal category, and choose an object $X_s$ of $\mathcal{C}$ for each $s \in S$. Then there is exactly one strict monoidal functor $\operatorname{ev}_X \colon \mathcal{F}(S) \to \mathcal{C}$ with $\operatorname{ev}_X(s) = X_s$ for all $s \in S$.
@@ -65,15 +65,13 @@ They are the same formal morphism. By the triangle, $(1_b \otimes \lambda_c) \ci
 
 ## Strict monoidal categories
 
-In some monoidal categories all formal morphisms are identities.
-
 ::: definition def:mlch-strict (Strict monoidal category)
 A **strict monoidal category** is a monoidal category in which each $\alpha_{A, B, C}$, each $\lambda_A$ and each $\rho_A$ is an identity morphism.
 :::
 
-Then $(A \otimes B) \otimes C = A \otimes (B \otimes C)$ and $I \otimes A = A = A \otimes I$ as objects. The naturality of $\alpha$, $\lambda$ and $\rho$ gives the same equations for morphisms. The pentagon and the triangle say nothing. Conversely, let $\otimes \colon \mathcal{D} \times \mathcal{D} \to \mathcal{D}$ be a functor and $I$ an object such that these equations hold for objects and for morphisms. Then $\mathcal{D}$ with identities as structure maps is a strict monoidal category. Matrices with the Kronecker product, a monoid with identity morphisms only, and the functors $\mathcal{C} \to \mathcal{C}$ of a small category with composition are examples (@sec:mnct-examples).
+Then $(A \otimes B) \otimes C = A \otimes (B \otimes C)$ and $I \otimes A = A = A \otimes I$ as objects, and by naturality the same equations hold for morphisms. Conversely, let $\otimes \colon \mathcal{D} \times \mathcal{D} \to \mathcal{D}$ be a functor and $I$ an object such that these equations hold for objects and for morphisms. Then $\mathcal{D}$ with identities as structure maps is a strict monoidal category. Matrices with the Kronecker product and the functors $\mathcal{C} \to \mathcal{C}$ of a small category with composition are examples.
 
-In a strict monoidal category we can write $X_1 \otimes X_2 \otimes \dots \otimes X_n$ without brackets. The object $v(X)$ depends only on the plain word of $v$, and each $f(X)$ is an identity. So each formal diagram commutes there, for a trivial reason. The next two sections use this for a category that is not strict.
+In a strict monoidal category we can write $X_1 \otimes X_2 \otimes \dots \otimes X_n$ without brackets. The object $v(X)$ depends only on the plain word of $v$, and each $f(X)$ is an identity. So each formal diagram commutes there, for a trivial reason.
 
 ::: check chk:mlch-formal
 1. Find the plain word and the normal form of $(I \otimes I) \otimes (a \otimes (b \otimes a))$.

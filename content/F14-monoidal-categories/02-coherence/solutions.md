@@ -7,7 +7,6 @@ title: Solutions
 ::: answer chk:mlch-opening
 1. It moves $b$, $c$ and $d$ by $\alpha_{b, c, d}$, multiplied by $a$ from the left and by $e$ from the right.
 2. One step leads to $a(b(c(de)))$. Two steps lead into it, from $((ab)c)(de)$ and from $(ab)((cd)e)$.
-3. The step of the outer brackets, with $x = ab$, $y = cd$ and $z = e$, gives $(ab)((cd)e)$. The step inside the left factor gives $(a(b(cd)))e$.
 :::
 
 ::: answer chk:mlch-formal
@@ -18,44 +17,38 @@ title: Solutions
 :::
 
 ::: answer chk:mlch-cayley
-1. For example the constant map $f(0) = f(1) = f(2) = 0$. For $x = 0$ and $y = 1$ we get $f(x + y) = 0$ and $f(x) + y = 1$. Each map that is not a rotation is an answer.
-2. The maps $f(y) = wy$ that write a fixed string $w = f(\text{empty string})$ in front.
-3. The pentagon for $A$, $X$, $Y$ and $Z$.
-4. The composite $A \otimes (B \otimes -) = (A \otimes B) \otimes -$, with $\gamma = 1$.
+1. The maps $f(y) = wy$ that write a fixed string $w = f(\text{empty string})$ in front.
+2. The pentagon for $A$, $X$, $Y$ and $Z$.
+3. The composite $A \otimes (B \otimes -) = (A \otimes B) \otimes -$, with $\gamma = 1$.
 :::
 
 ::: answer chk:mlch-strictification
 1. In Step 2, for the equation with $\Lambda(\rho_A)$. The two equations of Kelly's theorem that we use also depend on it.
 2. It is a strict functor, because $\varphi$ and $\varphi_0$ are identities. In general it is not an isomorphism of categories. Take $\mathrm{Mat}_K$ and an invertible $n \times n$ matrix $P_n$ for each $n$. The functor $F(n) = n$, $F(A) = P_n A P_m^{-1}$ with $\gamma_{m, n} = P_{mn}(P_m^{-1} \otimes 1)$ is a module endofunctor. If $F$ is not the identity functor, it is isomorphic to $\Lambda(1)$ but not equal to any $\Lambda(k)$.
 3. The monoid $M$ is isomorphic to the monoid of the maps $f \colon M \to M$ with $f(xy) = f(x)y$, by $a \mapsto L_a$.
-4. Yes. The two numbers of $e_i \otimes e_k \otimes e_l$ are $(i + km) + l(mn)$ and $i + (k + ln)m$, and they are equal.
 :::
 
 ::: answer chk:mlch-coherence
 1. Faithfulness is used in the last step, to go from $\Lambda(f) = \Lambda(g)$ to $f = g$. Strictness is used for $N(v)$, which has no brackets, so that $N(v) = N(w)$. It is used again in the claim, where the structure maps of $\mathcal{D}$ are identities.
 2. Yes, both are formal morphisms $I \otimes I \to I$. The proof of the coherence theorem uses only the first two equations of @thm:mnct-kelly, so we could deduce the third one from it. The first two equations must be proved before.
 3. For $a \otimes b$ and $c \otimes d$ the maps $n$ are identities. So $n_v = j_{(a, b), (c, d)} = (1 \otimes j_{b, (c, d)}) \circ \alpha_{a, b, c \otimes d} = \alpha_{a, b, c \otimes d}$.
-4. Not of part 1, because $f$ is not formal. The equation is the naturality of $\alpha$, a case of part 2.
 :::
 
 ::: answer chk:mlch-limits
 1. The proof needs an object with $N \times N = N$ and with more than one map $N \to N$. For a finite set this forces $N$ to have at most one element, and then there is one map only.
 2. The number $5$ stands for $(1, 1)$, since $6 = 2 \cdot 3$. The map sends this to $(2, 2)$, the number $4 \cdot 5 - 1 = 19$.
-3. No. The exchange $\sigma$ is not formal.
-4. Strictness gives the equation for $\beta$ without an associator. Skeletality gives $D_a \otimes D_b = D_{a + b}$, so that $\mu_{a, b}$ is an automorphism and has a scalar $\beta(a, b)$.
+3. Strictness gives the equation for $\beta$ without an associator. Skeletality gives $D_a \otimes D_b = D_{a + b}$, so that $\mu_{a, b}$ is an automorphism and has a scalar $\beta(a, b)$.
 :::
 
 ::: answer chk:mlch-functors
 1. One is $\varphi_{X, Y}$. The other is $F(\rho_X \otimes 1_Y) \circ \varphi_{X \otimes I, Y} \circ (\varphi_{X, I} \otimes 1) \circ ((1 \otimes \varphi_0) \otimes 1) \circ (\rho^{-1}_{F(X)} \otimes 1)$. They are equal by the third equation of @def:mcc-monoidal-functor and the naturality of $\varphi$.
 2. The objects of $\mathcal{C}'$ are the finite sequences of elements of $M$. There is one morphism between two sequences if they have the same product in $M$, and none otherwise. The functor $G$ applies the homomorphism to each entry.
-3. The factors are $c^{2 - 1}$ for $G(f)$ and $c^{1 - 3}$ for $G(g)$. Their product is $c^{-1} = c^{2 - 3}$, the factor of $G(g \circ f)$.
 :::
 
 ::: answer chk:mlch-rewriting
 1. The measure of $(ab)((cd)e)$ is $2 + 1 + 2 + 1 = 6$, and that of the last word is $4$. So there are at most two steps. Two steps are possible, one for $ab$ and one for $(cd)e$, and both are needed. So each route has two steps.
 2. The results are $((ab)c)(de)$, $((ab)(cd))e$ and $((a(bc))d)e$. The first and the second start a pentagon, with the blocks $ab$, $c$, $d$, $e$. The second and the third start a pentagon with the blocks $a$, $b$, $c$, $d$. The first and the third start a square, since the third step happens inside the block $(ab)c$ of the first.
-3. By @eq:mlch-normalize it is $c_{(a), b} \circ (c_{(), a} \otimes 1) \circ \alpha_{I, a, b}^{-1} = \alpha_{I, a, b}^{-1}$. The target is $(I \otimes a) \otimes b$.
-4. No. The two sides are not formal morphisms between the same words, and the equation is false in general.
+3. No. The two sides are not formal morphisms between the same words, and the equation is false in general.
 :::
 
 ## Exercises
@@ -159,14 +152,6 @@ example {V : Type*} [Category V] [MonoidalCategory V] (A B C : V) :
 ```
 
 The first proof does not tell you which axioms it uses. The second one shows them in the order of the text.
-:::
-
-::: solution exr:mlch-unit-rule
-Take @eq:mlch-module-pentagon for the objects $X$, $I$, $Z$ and compose with $F(1_X \otimes \lambda_Z)$. On the left-hand side the triangle gives $F(1_X \otimes \lambda_Z) \circ F(\alpha_{X, I, Z}) = F(\rho_X \otimes 1_Z)$. By the naturality of $\gamma$ for $\rho_X$ we get
-$$ F(\rho_X \otimes 1_Z) \circ \gamma_{X \otimes I, Z} \circ (\gamma_{X, I} \otimes 1_Z) = \gamma_{X, Z} \circ \bigl( (F(\rho_X) \circ \gamma_{X, I}) \otimes 1_Z \bigr) . $$
-On the right-hand side the naturality of $\gamma$ for $\lambda_Z$ and the triangle for $F(X)$ and $Z$ give
-$$ F(1_X \otimes \lambda_Z) \circ \gamma_{X, I \otimes Z} \circ \alpha_{F(X), I, Z} = \gamma_{X, Z} \circ (1_{F(X)} \otimes \lambda_Z) \circ \alpha_{F(X), I, Z} = \gamma_{X, Z} \circ (\rho_{F(X)} \otimes 1_Z) . $$
-Since $\gamma_{X, Z}$ is an isomorphism, $(F(\rho_X) \circ \gamma_{X, I}) \otimes 1_Z = \rho_{F(X)} \otimes 1_Z$ for all $Z$. Put $Z = I$. By the naturality of $\rho$, two morphisms $g$ and $h$ with $g \otimes 1_I = h \otimes 1_I$ are equal. This gives @eq:mlch-module-unit.
 :::
 
 ::: solution exr:mlch-termination

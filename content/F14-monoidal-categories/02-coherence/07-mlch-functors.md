@@ -2,13 +2,11 @@
 title: Coherence for functors
 ---
 
-Let $F$ be a monoidal functor and $X$, $Y$, $Z$ three objects. How many maps from $F(X) \otimes F(Y) \otimes F(Z)$ to $F(X \otimes Y \otimes Z)$ can we build? We can join $X$ and $Y$ first or $Y$ and $Z$ first. We can also insert units by $\varphi_0$, move brackets inside or outside of $F$, and remove the units again. Do all these ways agree?
+Let $F$ be a monoidal functor and $X$, $Y$, $Z$ three objects. How many maps from $F(X) \otimes F(Y) \otimes F(Z)$ to $F(X \otimes Y \otimes Z)$ can we build? We can join $X$ and $Y$ first or $Y$ and $Z$ first. We can also insert units by $\varphi_0$ and remove them again. Do all these ways agree?
 
 ## The iterated structure map
 
-We work with a lax monoidal functor $(F, \varphi, \varphi_0) \colon \mathcal{C} \to \mathcal{D}$. In the proof of @thm:mlch-coherence we built a map $\varphi_v$ for the functor $\Lambda$ by recursion on the word $v$. Now we do this for $F$.
-
-Let $X_s$ be objects of $\mathcal{C}$ for $s \in S$, and let $F X$ be the family of the objects $F(X_s)$ of $\mathcal{D}$. For a word $v$ we have the object $v(X)$ of $\mathcal{C}$ and the object $v(F X)$ of $\mathcal{D}$. For $v = (a \otimes b) \otimes I$ these are $(X_a \otimes X_b) \otimes I$ and $(F(X_a) \otimes F(X_b)) \otimes I$. The *standard map* $\varphi_v \colon v(FX) \to F(v(X))$ is
+We work with a lax monoidal functor $(F, \varphi, \varphi_0) \colon \mathcal{C} \to \mathcal{D}$. Let $X_s$ be objects of $\mathcal{C}$ for $s \in S$, and let $F X$ be the family of the objects $F(X_s)$ of $\mathcal{D}$. For a word $v$ we have the object $v(X)$ of $\mathcal{C}$ and the object $v(F X)$ of $\mathcal{D}$. For $v = (a \otimes b) \otimes I$ these are $(X_a \otimes X_b) \otimes I$ and $(F(X_a) \otimes F(X_b)) \otimes I$. The *standard map* $\varphi_v \colon v(FX) \to F(v(X))$ is defined by recursion, as in the proof of @thm:mlch-coherence:
 $$ \varphi_s = 1 , \qquad \varphi_I = \varphi_0 , \qquad \varphi_{v \otimes w} = \varphi_{v(X), w(X)} \circ (\varphi_v \otimes \varphi_w) . $$ {#eq:mlch-standard-map}
 
 Which other maps can one build? Consider objects of $\mathcal{D}$ such as $F(X \otimes Y) \otimes (F(Z) \otimes I)$. Such an object is given by a word $u$ and one word $w_t$ for each letter $t$ of $u$: we put $F(w_t(X))$ in the place of $t$. We call this a *mixed word* $P$. If we take $w_t(FX)$ in the place of $F(w_t(X))$, we get a word in the letters $S$ without $F$, the *expansion* $P^\circ$ of $P$. In the example $P = F(X \otimes Y) \otimes (F(Z) \otimes I)$ it is $(x \otimes y) \otimes (z \otimes I)$. A *step* $P \to Q$ is one of the following maps, tensored with identities:
@@ -39,11 +37,9 @@ For a map $\alpha$, $\lambda$, $\rho$ of $\mathcal{D}$ or an inverse this is nat
 The property @eq:mlch-step passes to composites. So let $h$ be a composite of steps from $P = v(FX)$ to $Q = F(w(X))$. Here $\varphi_P = 1$ and $\varphi_Q = \varphi_w$, so $h = \varphi_w \circ h^\circ(FX)$ with a formal morphism $h^\circ \colon v \to w$. By @thm:mlch-coherence there is only one, $h^\circ = c$. If $F$ is strong, all $\varphi_P$ are isomorphisms, and a step $h$ with @eq:mlch-step has an inverse with the same property.
 :::
 
-The first equation of @def:mcc-monoidal-functor is the case of three factors without units. For a word $v$ with all brackets on the right and no units, we get one standard map
+For a word $v$ with all brackets on the right and no units, we get one standard map
 $$ F(X_1) \otimes F(X_2) \otimes \dots \otimes F(X_n) \to F(X_1 \otimes X_2 \otimes \dots \otimes X_n) , $$
-and for $n = 0$ it is $\varphi_0$. For the free vector space functor it sends $e_{x_1} \otimes \dots \otimes e_{x_n}$ to $e_{(x_1, \dots, x_n)}$. For the lax functor from spaces to sets that forgets the linear structure, it sends a list of vectors to their tensor product.
-
-A lax functor needs care in one point: the theorem compares maps in the direction from many factors $F(X_i)$ to one $F$. In the other direction a lax functor gives no maps. Epstein proved a coherence theorem of this kind for categories with a symmetry [@epstein1966b].
+and for $n = 0$ it is $\varphi_0$. For the free vector space functor it sends $e_{x_1} \otimes \dots \otimes e_{x_n}$ to $e_{(x_1, \dots, x_n)}$. A lax functor gives no maps in the other direction, from $F$ of the product to the factors. Epstein proved a theorem of this kind for categories with a symmetry [@epstein1966b].
 
 ## A strict functor
 
@@ -75,14 +71,9 @@ So $G(f) \otimes' G(g) = G(f \otimes' g)$, and $G$ is a strict monoidal functor.
 *The square.* On objects $G(E(X)) = (F(X)) = E'(F(X))$. For a sequence with one entry the standard map is the identity, so $G(E(f)) = F(f) = E'(F(f))$. By @prop:mnct-compose the structure of $G \circ E$ is $G$ applied to the identity of $X \otimes Y$, as a morphism $(X, Y) \to (X \otimes Y)$. This is $1^{-1} \circ F(1) \circ \varphi_{X, Y} = \varphi_{X, Y}$. The structure of $E' \circ F$ is $\varphi_{X, Y}$ too. For the unit both are $\varphi_0$.
 :::
 
-The proof gives more than an isomorphism: the square commutes on the nose. The price is a large category. Its objects are lists, and the list $(X, Y)$ is isomorphic to the list $(X \otimes Y)$ but not equal to it. This is another strictification of $\mathcal{C}$, and its objects are easier to describe than module endofunctors.
-
-::: example ex:mlch-lists (The standard map for a scalar)
-Let $F$ be the identity functor of $\mathsf{Vect}_K$ with $\varphi = c$ and $\varphi_0 = c^{-1}$ for a number $c \neq 0$ of $K$. This is a strong monoidal functor: in the first equation of @def:mcc-monoidal-functor both sides have the factor $c^2$, and in the other two the factors cancel. For a word with $n$ letters and $k$ units, there are $n + k - 1$ products. So the standard map is $c^{n + k - 1} \cdot c^{-k} = c^{n - 1}$. As @thm:mlch-iterated says, it depends on the plain word only. The strict functor $G$ is the identity on lists and it multiplies a morphism from a list of length $n$ to a list of length $m$ by $c^{n - m}$.
-:::
+The square commutes on the nose. The price is a large category: the list $(X, Y)$ is isomorphic to the list $(X \otimes Y)$ but not equal to it.
 
 ::: check chk:mlch-functors
 1. Let $F$ be lax. Write the two composites of steps from $F(X) \otimes F(Y)$ to $F(X \otimes Y)$, one with $\varphi$ only and one that inserts a unit between the factors.
 2. Let $F$ be a homomorphism of monoids, seen as a monoidal functor. What is $\mathcal{C}'$ for a monoid $M$, and what is $G$?
-3. In @ex:mlch-lists let $f$ go from a list of length $2$ to a list of length $1$, and $g$ from there to a list of length $3$. Check $G(g \circ f) = G(g) \circ G(f)$.
 :::

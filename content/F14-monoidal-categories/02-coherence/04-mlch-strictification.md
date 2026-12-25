@@ -2,7 +2,7 @@
 title: Strictification
 ---
 
-We have a strict category $\mathcal{E}(\mathcal{C})$ and a candidate for a functor into it, $A \mapsto A \otimes -$. For a monoid $M$ the map $a \mapsto L_a$ was an isomorphism onto the maps that commute with the right multiplication. What do we get here?
+We have a strict category $\mathcal{E}(\mathcal{C})$ and a candidate for a functor into it, $A \mapsto A \otimes -$. For a monoid $M$ the map $a \mapsto L_a$ was an isomorphism. What do we get here?
 
 ## The theorem
 
@@ -24,7 +24,7 @@ The plan of the proof has four steps:
 @fig:mlch-strictify shows the idea of Steps 3 and 4: the value at $I$ leads back to $\mathcal{C}$.
 
 ::: figure fig:mlch-strictify {fig=f14-mlch-strictify width=0.95}
-The proof as a square of functors, and the same square for one object $A$. The functor $\Lambda$ on top sends $A$ to the multiplication by $A$ from the left. The arrow on the left is the identity, and the arrow on the right takes the value at $I$. The square commutes up to the isomorphism $\rho_A \colon A \otimes I \to A$. The right column is the reason why nothing is lost: an object $(F, \gamma)$ is recovered from $F(I)$, and a morphism $\theta$ from $\theta_I$.
+The proof as a square of functors, and the same square for one object $A$. The functor $\Lambda$ on top sends $A$ to the multiplication by $A$ from the left. The arrow on the left is the identity, and the arrow on the right takes the value at $I$. The square commutes up to the isomorphism $\rho_A \colon A \otimes I \to A$.
 :::
 
 ::: proof
@@ -57,21 +57,21 @@ The steps are @eq:mlch-module-pentagon for $I$, $X$, $Y$, then the first equatio
 By Steps 3 and 4 and @thm:eqv-criterion, $\Lambda$ is an equivalence of categories.
 :::
 
-The pentagon came three times, each time with the free place $X$ or $Y$ at another position. A strict monoidal category together with a monoidal equivalence from $\mathcal{C}$ is a **strictification** of $\mathcal{C}$. By @thm:mnct-equivalence there is also a monoidal equivalence back to $\mathcal{C}$.
+A strict monoidal category together with a monoidal equivalence from $\mathcal{C}$ is a **strictification** of $\mathcal{C}$. By @thm:mnct-equivalence there is also a monoidal equivalence back to $\mathcal{C}$.
 
 *Size.* If $\mathcal{C}$ is large, its functors are not elements of a class. Then we keep only the products $\Lambda(A_1) \otimes \dots \otimes \Lambda(A_n)$ with $n \ge 0$, one for each finite sequence of objects. They are closed under $\otimes$, they contain the unit, and Steps 1 to 4 hold for them. In @sec:mlch-coherence we apply the theorem to the small category $\mathcal{F}(S)$ only.
 
 ## Two strictifications
 
-Is the strict category always so large? For spaces there is a small model.
+For spaces there is a strict model that is much smaller.
 
 ::: example ex:mlch-matrices (Matrices as a strict model)
 Let $K$ be a field. The category $\mathrm{Mat}_K$ has the objects $0, 1, 2, \dots$, and a morphism $m \to n$ is an $n \times m$ matrix. The functor $n \mapsto K^n$ is an equivalence to the finite-dimensional spaces (@thm:eqv-mat-vect). With the Kronecker product, $\mathrm{Mat}_K$ is strict monoidal. The maps
 $$ K^m \otimes K^n \to K^{mn} , \qquad e_i \otimes e_k \mapsto e_{in + k} \qquad (0 \le i < m, \; 0 \le k < n) $$
-make the functor strong monoidal. For three factors, the two ways to number the basis vector $e_i \otimes e_k \otimes e_l$ of $K^m \otimes K^n \otimes K^p$ give $(in + k)p + l$ and $i(np) + (kp + l)$, the same number. So matrices calculate without brackets, and this is why nobody writes them there.
+make the functor strong monoidal. For three factors, the two ways to number the basis vector $e_i \otimes e_k \otimes e_l$ of $K^m \otimes K^n \otimes K^p$ give $(in + k)p + l$ and $i(np) + (kp + l)$, the same number.
 :::
 
-In this model each class of isomorphic spaces has one object, the number $n$. That is an extra piece of luck. The next example has a category where the strictification must keep different isomorphic objects.
+In this model each class of isomorphic spaces has one object, the number $n$. In the next example the strictification must keep different isomorphic objects.
 
 ::: example ex:mlch-graded-strict (The strictification of graded spaces with a cocycle)
 Let $\omega$ be a normalized 3-cocycle of $G$, and $\mathcal{C} = \mathsf{Vect}_K(G, \omega)$. We look at the objects $K_a$, one copy of $K$ in degree $a$. The functor $\Lambda(K_a) = K_a \otimes -$ shifts the degrees by $a$, and its $\gamma$ is multiplication by $\omega(a, x, y)$ on vectors of degrees $x$ and $y$. By @eq:mlch-module-product, the product $\Lambda(K_a) \otimes \Lambda(K_b)$ shifts by $ab$, and its $\gamma$ is multiplication by
@@ -81,11 +81,10 @@ The object $\Lambda(K_{ab})$ shifts by $ab$ too, but with $\omega(ab, x, y)$. Th
 Take $G = \mathbb{Z}/2$ and the sign of @prop:mnct-z2, so $\omega(a, b, c) = (-1)^{abc}$. We identify $K_1 \otimes (K_1 \otimes V)$ with $V$ as a space. Then $\Lambda(K_1) \otimes \Lambda(K_1)$ is the identity functor with $\gamma = (-1)^{xy + (1 + x)y} = (-1)^y$. The unit object is the identity functor with $\gamma = 1$. The scalars $\theta_x = \omega(1, 1, x) = (-1)^x$ give an isomorphism $\theta$ between them, since $\theta_{x + y} = (-1)^y \, \theta_x$. The associator of the strict category is an identity. Where did the sign go? Look at $T \otimes T \otimes T$ for $T = \Lambda(K_1)$. We can apply $\theta$ to the first two factors or to the last two. By the formula for the product of morphisms, these two maps to $T$ are $\theta_{1 + x} = (-1)^{1 + x}$ and $\theta_x = (-1)^x$ in degree $x$. They differ by $-1$.
 :::
 
-In the original category there is one isomorphism $m \colon K_1 \otimes K_1 \to K_0$ up to scalars, and $m \otimes 1$ and $1 \otimes m$ differ by the sign of $\alpha$. In the strict category $\alpha$ is gone and the same two maps still differ. The strictification moved the sign from the associator into the choice of the isomorphism. @prop:mlch-skeletal shows that it cannot be removed.
+The strictification moved the sign from the associator into the choice of the isomorphism. @prop:mlch-skeletal shows that it cannot be removed.
 
 ::: check chk:mlch-strictification
 1. Where does the proof use the triangle?
 2. Let $\mathcal{C}$ be strict. Is $\Lambda \colon \mathcal{C} \to \mathcal{E}(\mathcal{C})$ a strict functor? Is it an isomorphism of categories?
 3. What does @thm:mlch-strictification say for a monoid $M$, seen as a monoidal category with identity morphisms only?
-4. In @ex:mlch-matrices number the pairs in the other order, $e_i \otimes e_k \mapsto e_{i + km}$. Is the associator still the identity?
 :::

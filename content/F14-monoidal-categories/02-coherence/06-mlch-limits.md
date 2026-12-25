@@ -2,16 +2,12 @@
 title: What the theorem does not say
 ---
 
-"In a monoidal category all diagrams of associators commute." People say this, and it is false. Here is a diagram with one object and two arrows. Take $\mathsf{Vect}_K(\mathbb{Z}/2, \omega)$ with the sign of @prop:mnct-z2, and suppose that we have made it skeletal, so that isomorphic objects are equal. Let $T$ be the object $K_1$. Then $(T \otimes T) \otimes T$ and $T \otimes (T \otimes T)$ are both the object $T$. The associator $\alpha_{T, T, T}$ is a map $T \to T$, and so is $1_T$. If we identify $K_1 \otimes K_1$ with $K_0$ and $K_0 \otimes K_1$ and $K_1 \otimes K_0$ with $K_1$ by $x \otimes y \mapsto xy$, then $\alpha_{T, T, T}$ is multiplication by $-1$. So the two arrows are different if $1 \neq -1$ in $K$.
+"In a monoidal category all diagrams of associators commute." People say this, and it is false. Take $\mathsf{Vect}_K(\mathbb{Z}/2, \omega)$ with the sign of @prop:mnct-z2, and suppose that we have made it skeletal, so that isomorphic objects are equal. Let $T$ be the object $K_1$. Then $(T \otimes T) \otimes T$ and $T \otimes (T \otimes T)$ are both the object $T$. The associator $\alpha_{T, T, T}$ is a map $T \to T$, and so is $1_T$. If we identify $K_1 \otimes K_1$ with $K_0$ and $K_0 \otimes K_1$ and $K_1 \otimes K_0$ with $K_1$ by $x \otimes y \mapsto xy$, then $\alpha_{T, T, T}$ is multiplication by $-1$. So the two arrows are different if $1 \neq -1$ in $K$.
 
-This does not contradict the coherence theorem. The arrows $\alpha_{T, T, T}$ and $1_T$ are images of formal morphisms, but not of two formal morphisms between the same words. The two words $(t \otimes t) \otimes t$ and $t \otimes (t \otimes t)$ have the same value by accident.
-
-## Formal and accidental
-
-Two ways lead out of the theorem. In the first, two different words have the same object as value. In the second, a map in the diagram is not built from $\alpha$, $\lambda$ and $\rho$.
+This does not contradict the coherence theorem. The two words $(t \otimes t) \otimes t$ and $t \otimes (t \otimes t)$ have the same value by accident, and the arrows are not the values of two formal morphisms between the same words. A diagram can also leave the theorem in another way: it has a map that is not built from $\alpha$, $\lambda$ and $\rho$.
 
 ::: example ex:mlch-not-formal (A diagram that is not formal)
-In the category of $K$-spaces let $V$ have dimension at least $2$. The exchange map $\sigma \colon V \otimes V \to V \otimes V$, $x \otimes y \mapsto y \otimes x$, is an isomorphism that is given by a formula. Still $\sigma \neq 1$, because $\sigma(e_1 \otimes e_2) = e_2 \otimes e_1$. The coherence theorem says that the only formal morphism $a \otimes a \to a \otimes a$ is the identity. So $\sigma$ is not formal. The plain words show why: $\sigma$ exchanges the two letters, and formal morphisms keep the order. For exchange maps we need other axioms and another theorem, and this is the subject of Chapter 5.
+Let $V$ be a $K$-space of dimension at least $2$. The exchange map $\sigma \colon V \otimes V \to V \otimes V$, $x \otimes y \mapsto y \otimes x$, is an isomorphism that is given by a formula. Still $\sigma \neq 1$, because $\sigma(e_1 \otimes e_2) = e_2 \otimes e_1$. The only formal morphism $a \otimes a \to a \otimes a$ is the identity, so $\sigma$ is not formal. It exchanges the two letters, and formal morphisms keep the order. Exchange maps need other axioms and another theorem, and this is the subject of Chapter 5.
 :::
 
 ## A skeleton that is not strict
@@ -44,7 +40,7 @@ Isbell's example with $f(n) = n + 1$ and $g(n) = 2n$. Left: the number in the co
 
 ## Strict and skeletal at the same time
 
-The example with sets uses infinite sets. For the second counterexample we need only spaces of dimension $1$ and one sign. By @thm:mlch-strictification the category $\mathsf{Vect}_K(\mathbb{Z}/2, \omega)$ is equivalent to a strict one. It is also equivalent to a skeletal one, as every category is (@thm:eqv-skeleton). Both at once is too much.
+For the second counterexample we need only spaces of dimension $1$ and one sign. By @thm:mlch-strictification the category $\mathsf{Vect}_K(\mathbb{Z}/2, \omega)$ is equivalent to a strict one. It is also equivalent to a skeletal one, as every category is (@thm:eqv-skeleton). Both at once is too much.
 
 ::: proposition prop:mlch-skeletal (Strict or skeletal)
 Let $K$ be a field of characteristic different from $2$, and let $\omega$ be the normalized 3-cocycle of $\mathbb{Z}/2$ with $\omega(1, 1, 1) = -1$ of @prop:mnct-z2. Then $\mathsf{Vect}_K(\mathbb{Z}/2, \omega)$ is not monoidally equivalent to a monoidal category that is strict and skeletal.
@@ -68,7 +64,7 @@ $$ \omega(a, b, c) = \frac{\beta(b, c) \, \beta(a, b + c)}{\beta(a + b, c) \, \b
 and this is the coboundary of $\beta$. By @prop:mnct-z2, $\omega$ is not a coboundary if the characteristic of $K$ is not $2$.
 :::
 
-In characteristic $2$ we have $-1 = 1$, so $\omega$ is the constant $1$ and the proof finds no contradiction. We saw the reason for the proposition in @ex:mlch-graded-strict. The strict category there had $T \otimes T$ and the unit as two different objects, isomorphic by $\theta$, and the sign was in $\theta$. A skeletal category has no room for it.
+In characteristic $2$ we have $-1 = 1$, so $\omega$ is the constant $1$ and there is no contradiction. The strict category of @ex:mlch-graded-strict had $T \otimes T$ and the unit as two different objects, and the sign was in the isomorphism $\theta$ between them. A skeletal category has no room for it.
 
 ::: pitfall pit:mlch-strict
 "Each monoidal category is strict" is true up to equivalence only. You may replace $\mathcal{C}$ by a strict category when you prove a statement that monoidal equivalences preserve. You may not assume that a given category with given objects is strict, and you may not make it skeletal at the same time.
@@ -77,6 +73,5 @@ In characteristic $2$ we have $-1 = 1$, so $\omega$ is the constant $1$ and the 
 ::: check chk:mlch-limits
 1. In the proof of @prop:mlch-isbell, why does the argument not work for a skeleton of the finite sets?
 2. Use the numbering of @ex:mlch-isbell-numbers. Find $(f \times g)(5)$.
-3. Is the diagram with the arrows $\alpha_{V, V, V}$ and $\alpha_{V, V, V} \circ (\sigma \otimes 1_V)$ in $K$-spaces formal?
-4. Where does the proof of @prop:mlch-skeletal use that $\mathcal{D}$ is strict, and where that it is skeletal?
+3. Where does the proof of @prop:mlch-skeletal use that $\mathcal{D}$ is strict, and where that it is skeletal?
 :::

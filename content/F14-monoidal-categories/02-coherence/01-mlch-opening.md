@@ -14,28 +14,19 @@ Each route gives an isomorphism from the first object to the last one. Are the t
 
 For sets they are. An element of $(((AB)C)D)E$ has the form $((((a, b), c), d), e)$. Each step moves brackets and keeps the five entries in their order. So both routes send this element to $(a, (b, (c, (d, e))))$. This argument uses elements, and the objects of a general category have none.
 
-::: example ex:mlch-signs (Two routes with signs)
-Let $K$ be a field, and take the category $\mathsf{Vect}_K(\mathbb{Z}/2, \omega)$ of @prop:mnct-z2. Its associator has the sign $\omega(x, y, z) = (-1)^{xyz}$ on vectors of degrees $x$, $y$, $z$. Let $a$, $b$, $c$, $d$ and $e$ be five vectors of degree $1$. The degree of a block is the number of its letters modulo $2$. The three steps of @eq:mlch-short-route have the signs
-$$ \omega(1, 1, 1) = -1 , \qquad \omega(0, 1, 0) = 1 , \qquad \omega(1, 1, 1) = -1 , $$
-and their product is $1$. In the second step the blocks are $ab$, $c$ and $de$, so the degrees are $0$, $1$ and $0$. The six steps of @eq:mlch-long-route have the signs
-$$ \omega(1, 1, 1) , \quad \omega(1, 0, 1) , \quad \omega(1, 1, 1) , \quad \omega(1, 1, 1) , \quad \omega(1, 0, 1) , \quad \omega(1, 1, 1) . $$
-Four of them are $-1$ and two are $1$, so the product is $1$ again.
-:::
-
-The two products agree, and nothing in the computation says why. The axioms of a monoidal category speak about four factors and here we have five.
+The axioms of a monoidal category speak about four factors, and here we have five.
 
 ## The graph of all bracketings
 
-There are 14 ways to bracket five factors (@sec:mnct-opening). Draw a point for each of them, and join two points by an edge if one step leads from the first to the second. The program of @sec:mlch-rewriting finds 21 edges. The result is @fig:mlch-associahedron on the first page of this chapter. It is not a random graph: the points and edges are those of a polyhedron with nine faces. Six faces are pentagons and three are squares.
+There are 14 ways to bracket five factors (@sec:mnct-opening). Draw a point for each of them, and join two points by an edge if one step leads from the first to the second. The program of @sec:mlch-rewriting finds 21 edges. The result is @fig:mlch-associahedron on the first page of this chapter. The points and edges are those of a polyhedron with nine faces, six pentagons and three squares.
 
 This picture answers the question for five factors. Go once around a face with five edges: it is the pentagon axiom, with a block in the place of one factor, or multiplied by one more factor. Go around a square: its two steps change separate parts of the word, so their order does not matter. If each face commutes, then the two routes around a union of faces agree too.
 
-Can we do the same for all words? For six factors there are 42 points and 84 edges, for seven there are 132 and 330. A computer can check each of these graphs, but not all of them. The unit makes it worse. The words $a$, $Ia$, $I(Ia)$ and $(II)(aI)$ all stand for the object $a$ up to isomorphism, so there are infinitely many words even for one letter.
+Can we do the same for all words? For six factors there are 42 points and 84 edges. A computer can check each of these graphs, but not all of them. The unit makes it worse. The words $a$, $Ia$, $I(Ia)$ and $(II)(aI)$ all stand for the object $a$ up to isomorphism, so there are infinitely many words even for one letter.
 
-We need an argument that treats all words at once. The plan has three parts. First we say precisely what a diagram of associators and unit maps is (@sec:mlch-formal). Then we replace the category by an equivalent one in which brackets do not matter (@sec:mlch-cayley and @sec:mlch-strictification). In that category there is nothing to prove, and @sec:mlch-coherence carries the result back.
+We need an argument that treats all words at once. First we say precisely what a diagram of associators and unit maps is (@sec:mlch-formal). Then we replace the category by an equivalent one in which brackets do not matter.
 
 ::: check chk:mlch-opening
 1. Which three blocks does the third step of @eq:mlch-long-route move, and by which associator?
 2. From $(ab)(c(de))$ there are three edges in the graph. Find the three bracketings at their other ends.
-3. The word $((ab)(cd))e$ contains two places where a step $(xy)z \to x(yz)$ is possible. Find both results.
 :::
