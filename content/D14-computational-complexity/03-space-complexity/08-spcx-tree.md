@@ -40,7 +40,7 @@ Let $p = 5$. The children have the bits $1$ and $0$, and $f(x, y) = x + y - 2xy$
 :::
 
 ::: figure fig:spcx-registers {fig=d14-spcx-registers width=0.95}
-The three registers of @ex:spcx-registers modulo $5$. Each column is one moment, and time goes from left to right. In each round, $X$ and $Y$ are multiplied by $\lambda$, get the bits $1$ and $0$, and go back to their old values. Only $Z$ changes from round to round. The shaded cells have just changed.
+The three registers of @ex:spcx-registers modulo $5$. Each column is one moment, and time goes from left to right. In each round, $X$ and $Y$ are multiplied by $\lambda$, get the bits $1$ and $0$, and go back to their old values. Only $Z$ changes from round to round. The shaded cells have changed in the last step.
 :::
 
 For a larger tree we do not have the values of the children. But we can *add* them to $X$ and $Y$ by the same method, one level lower. Then $X$ is the target, and the other two registers $Y$ and $Z$ are in use and come back unchanged. In Go:

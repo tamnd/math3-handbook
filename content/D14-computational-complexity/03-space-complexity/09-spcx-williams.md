@@ -55,7 +55,8 @@ The tree of the seven intervals of @fig:spcx-blocks. At each edge stands what th
 
 *A wrong table shows itself.* For a table $G$ we define the tree with the numbers $q_j(i)$ that $G$ gives. We add a special value $\bot$. The function $f_u$ of a vertex with the interval $i$ does this:
 
-- if the value of a child is $\bot$ or is not a record of the right form, or if for some $j$ the position of the head of the tape $j$ in the record of $i - 1$ is not in the block $q_j(i)$, the value is $\bot$;
+- if the value of a child is $\bot$ or is not a record of the right form, the value is $\bot$;
+- if for some $j$ the head of the tape $j$ is not in the block $q_j(i)$ in the record of $i - 1$, the value is $\bot$;
 - otherwise it simulates $b$ steps, from the state and the positions in the record of $i - 1$ and from the contents of the blocks as above;
 - if $i < B$ and if for some $j$ the head of the tape $j$ is not in the block $q_j(i) + g_j(i)$ at the end, the value is $\bot$;
 - otherwise the value is the new record.
