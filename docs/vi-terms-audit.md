@@ -4766,6 +4766,9 @@ Words of the running text:
 | sunflower; petal; root (of a Δ-system) | hoa hướng dương; cánh hoa; lõi |
 | support of a name; thin tree; random real | giá của tên; cây mảnh; số thực ngẫu nhiên |
 | to dominate (a function); meagre set | trội hơn; tập gầy |
+| master condition; predense below $q$ | điều kiện chủ của $X$, with the English in brackets the first time; tiền trù mật dưới $q$ |
+| end extension; initial part; to add a club inside a stationary set | mở rộng cuối; phần đầu; thêm một tập club vào trong một tập dừng |
+| centered set of conditions; decreasing sequence; lower bound | tập điều kiện có tâm; dãy giảm; cận dưới |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
 ### 5.37 Diophantine approximation (T8)
@@ -5027,6 +5030,93 @@ Terms that the plan homes, by chapter:
 | 12 | Håstad's three-bit theorem; Goemans-Williamson algorithm; integrality gap; unique games conjecture | định lý ba bit của Håstad; thuật toán Goemans-Williamson; khoảng cách nguyên; giả thuyết trò chơi duy nhất |
 
 Volumes named in the front and back matter: A22 Bài toán thỏa mãn ràng buộc; A28 Hạng tensor; C7 Tối ưu tổ hợp; C9 Mật mã học; C38 Tính toán lượng tử; D9 Hàm Boole; D15 Thuật toán ngẫu nhiên hóa; D16 Giả ngẫu nhiên; D24 Độ phức tạp mạch và chứng minh; D25 Chứng minh kiểm tra được theo xác suất; D26 Độ phức tạp chi tiết.
+
+### 5.39 Stochastic calculus (P6)
+
+These words were decided from the plan (docs/plan/77_p6.md) and compared with the registry, with Sections 5.5 (P3), 5.9 (N7), 5.17 (N9), 5.22 (N11) and 5.32 (P8), and with the P4 parts of the audit and the pages of P4 and N9. They hold for the whole volume. The words of P3, P4, N6, N7, N9 and N11 stay: martingale, bộ lọc, thích nghi, khả đoán, thời điểm dừng, chuyển động Brown, biến phân bậc hai, tính Markov mạnh, các điều kiện thông thường, công thức Dynkin, độ trôi, nửa nhóm, toán tử sinh, nghiệm nhớt and phương trình truyền nhiệt. Strict is ngặt, as in P4 Chapters 9 and 11. When a chapter makes a word a registry concept, the registry term rules.
+
+These words have no firm source and wait for a native reader (#2560): progressive, localizing sequence, strict local martingale, covariation, occupation times formula, market price of risk, self-financing, Greeks, verification theorem and stochastic flow. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| stochastic calculus; stochastic integral; stochastic differential | giải tích ngẫu nhiên; tích phân ngẫu nhiên; vi phân ngẫu nhiên |
+| semimartingale; continuous semimartingale | semimartingale, kept like martingale and never nửa martingale; semimartingale liên tục |
+| local martingale; strict local martingale; localizing sequence | martingale địa phương; martingale địa phương ngặt; dãy địa phương hóa |
+| process of finite variation; quadratic variation process | quá trình có biến phân hữu hạn; quá trình biến phân bậc hai |
+| covariation (of two martingales) | biến phân bậc hai chéo. Hiệp biến is covariant in G4 and is not used here |
+| progressive (process); elementary process | (quá trình) đo được lũy tiến; quá trình sơ cấp |
+| Itô integral; Itô isometry; Itô's formula; Itô product rule | tích phân Itô; phép đẳng cự Itô; công thức Itô, as in the P4 table of this audit; quy tắc tích Itô. The name keeps its circumflex: Itô |
+| Stratonovich integral; Wiener integral | tích phân Stratonovich; tích phân Wiener |
+| stochastic exponential; exponential martingale | hàm mũ ngẫu nhiên; martingale mũ, as in P4 Chapter 12 |
+| Bessel process; squared Bessel process | quá trình Bessel; quá trình Bessel bình phương |
+| time change; Lévy's characterization | phép đổi thời gian, as in P4 Chapter 5; đặc trưng Lévy của chuyển động Brown |
+| stochastic differential equation (SDE) | phương trình vi phân ngẫu nhiên, written in full each time, with no Vietnamese abbreviation |
+| strong solution; weak solution | nghiệm mạnh; nghiệm yếu. These are the words of N11 for elliptic equations; the equation in the sentence tells them apart |
+| pathwise uniqueness; uniqueness in law | tính duy nhất theo quỹ đạo; tính duy nhất theo phân phối |
+| drift; diffusion coefficient; diffusion matrix | độ trôi; hệ số khuếch tán; ma trận khuếch tán |
+| geometric Brownian motion; Euler-Maruyama scheme; stochastic flow | chuyển động Brown hình học; lược đồ Euler-Maruyama; luồng ngẫu nhiên |
+| martingale problem | bài toán martingale |
+| change of measure; density process; Novikov's criterion | phép đổi độ đo; quá trình mật độ; tiêu chuẩn Novikov |
+| Cameron-Martin space; inverse Gaussian distribution | không gian Cameron-Martin; phân phối Gauss nghịch đảo |
+| Brownian filtration; martingale representation theorem | bộ lọc Brown; định lý biểu diễn martingale |
+| multiple Wiener-Itô integral; Wiener chaos expansion | tích phân Wiener-Itô bội; khai triển hỗn loạn Wiener. Hỗn loạn is also the chaos of dynamical systems in Section 5.1, and the word Wiener stays next to it |
+| Malliavin derivative; Clark-Ocone formula | đạo hàm Malliavin; công thức Clark-Ocone |
+| local time; occupation times formula | thời gian địa phương; công thức thời gian lưu trú |
+| reflected Brownian motion; Skorokhod's reflection lemma | chuyển động Brown phản xạ; bổ đề phản xạ Skorokhod |
+| controlled diffusion; control; admissible control | quá trình khuếch tán có điều khiển; điều khiển; điều khiển chấp nhận được |
+| value function; dynamic programming principle; verification theorem | hàm giá trị. Hàm giá trị tối ưu is the optimal value function of C4 and is not used here; nguyên lý quy hoạch động, as quy hoạch động in D; định lý kiểm chứng |
+| linear quadratic regulator; optimal stopping | bộ điều chỉnh tuyến tính bậc hai, as in Section 5.1 (N4); dừng tối ưu |
+| option; European call, European put | quyền chọn; quyền chọn mua kiểu châu Âu, quyền chọn bán kiểu châu Âu |
+| strike; maturity; payoff | giá thực hiện; ngày đáo hạn; khoản chi trả |
+| portfolio; self-financing strategy; hedge | danh mục đầu tư; chiến lược tự tài trợ; phòng hộ |
+| arbitrage, arbitrage opportunity | kinh doanh chênh lệch giá, cơ hội kinh doanh chênh lệch giá |
+| complete market; equivalent martingale measure; market price of risk | thị trường đầy đủ; độ đo martingale tương đương; giá thị trường của rủi ro |
+| volatility; implied volatility; local volatility | độ biến động; độ biến động ngụ ý; độ biến động địa phương |
+| Greeks (delta, gamma, vega, theta) | các hệ số Hy Lạp (delta, gamma, vega, theta), with the Greek names kept |
+| interest rate; stock; bond | lãi suất; cổ phiếu; trái phiếu |
+| Itô diffusion; generator of a diffusion | khuếch tán Itô; toán tử sinh của một quá trình khuếch tán |
+| Feller semigroup; transition density | nửa nhóm Feller; mật độ chuyển tiếp |
+| exit time; mean exit time | thời điểm thoát; thời gian thoát trung bình, as in P4 Chapter 12 |
+| invariant law | phân phối bất biến, which is độ đo bất biến of P4 Chapter 2 when it has mass one |
+| Langevin diffusion; time reversal of a diffusion | khuếch tán Langevin; phép đảo thời gian của một quá trình khuếch tán, as đảo thời gian của xích in P4 Chapter 6 |
+| score in x; score-based diffusion model | hàm điểm theo x, with the word hàm điểm of `score-function` in P2; the P6 score is ∇_x log p_t, the gradient in the state, not the P2 score in the parameter, and the text never links it to that concept; mô hình khuếch tán dựa trên hàm điểm |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | process of finite variation; progressive process; local martingale; localizing sequence; strict local martingale | quá trình có biến phân hữu hạn; quá trình đo được lũy tiến; martingale địa phương; dãy địa phương hóa; martingale địa phương ngặt |
+| 1 | quadratic variation process; quadratic covariation; Kunita-Watanabe inequality | quá trình biến phân bậc hai; biến phân bậc hai chéo; bất đẳng thức Kunita-Watanabe |
+| 1 | space of martingales bounded in L²; continuous semimartingale | không gian các martingale bị chặn trong L²; semimartingale liên tục |
+| 2 | elementary process; Itô integral; Itô isometry | quá trình sơ cấp; tích phân Itô; phép đẳng cự Itô |
+| 2 | Wiener integral; Stratonovich integral; Wong-Zakai theorem | tích phân Wiener; tích phân Stratonovich; định lý Wong-Zakai |
+| 3 | Itô product rule; Itô's formula; stochastic exponential | quy tắc tích Itô; công thức Itô; hàm mũ ngẫu nhiên |
+| 3 | Bessel process; squared Bessel process | quá trình Bessel; quá trình Bessel bình phương |
+| 4 | Lévy's characterization of Brownian motion; Dambis-Dubins-Schwarz theorem | đặc trưng Lévy của chuyển động Brown; định lý Dambis-Dubins-Schwarz |
+| 4 | complex Brownian motion; conformal invariance of Brownian motion; Burkholder-Davis-Gundy inequality | chuyển động Brown phức; tính bất biến bảo giác của chuyển động Brown; bất đẳng thức Burkholder-Davis-Gundy |
+| 5 | stochastic differential equation; strong solution; pathwise uniqueness | phương trình vi phân ngẫu nhiên; nghiệm mạnh; tính duy nhất theo quỹ đạo |
+| 5 | geometric Brownian motion; stochastic flow; Euler-Maruyama scheme | chuyển động Brown hình học; luồng ngẫu nhiên; lược đồ Euler-Maruyama |
+| 6 | weak solution; uniqueness in law; Yamada-Watanabe theorem | nghiệm yếu; tính duy nhất theo phân phối; định lý Yamada-Watanabe |
+| 6 | martingale problem; Stroock-Varadhan theorem | bài toán martingale; định lý Stroock-Varadhan |
+| 7 | density process; Girsanov's theorem; Novikov's criterion; Kazamaki's criterion | quá trình mật độ; định lý Girsanov; tiêu chuẩn Novikov; tiêu chuẩn Kazamaki |
+| 7 | Cameron-Martin space; Cameron-Martin theorem; inverse Gaussian distribution | không gian Cameron-Martin; định lý Cameron-Martin; phân phối Gauss nghịch đảo |
+| 8 | Itô representation theorem; martingale representation theorem; Brownian filtration | định lý biểu diễn Itô; định lý biểu diễn martingale; bộ lọc Brown |
+| 8 | multiple Wiener-Itô integral; Wiener chaos expansion; Malliavin derivative; Clark-Ocone formula | tích phân Wiener-Itô bội; khai triển hỗn loạn Wiener; đạo hàm Malliavin; công thức Clark-Ocone |
+| 9 | local time; Tanaka's formula; Itô-Tanaka formula; occupation times formula | thời gian địa phương; công thức Tanaka; công thức Itô-Tanaka; công thức thời gian lưu trú |
+| 9 | Skorokhod's reflection lemma; reflected Brownian motion; Ray-Knight theorem | bổ đề phản xạ Skorokhod; chuyển động Brown phản xạ; định lý Ray-Knight |
+| 10 | controlled diffusion; value function; dynamic programming principle | quá trình khuếch tán có điều khiển; hàm giá trị; nguyên lý quy hoạch động |
+| 10 | Hamilton-Jacobi-Bellman equation; verification theorem; linear quadratic regulator | phương trình Hamilton-Jacobi-Bellman; định lý kiểm chứng; bộ điều chỉnh tuyến tính bậc hai |
+| 10 | Merton problem; optimal stopping; viscosity solution | bài toán Merton; dừng tối ưu; nghiệm nhớt |
+| 11 | self-financing strategy; arbitrage opportunity; equivalent martingale measure; complete market | chiến lược tự tài trợ; cơ hội kinh doanh chênh lệch giá; độ đo martingale tương đương; thị trường đầy đủ |
+| 11 | European option; Black-Scholes equation; Black-Scholes formula | quyền chọn kiểu châu Âu; phương trình Black-Scholes; công thức Black-Scholes |
+| 11 | option Greeks; implied volatility; local volatility | các hệ số Hy Lạp của quyền chọn; độ biến động ngụ ý; độ biến động địa phương |
+| 12 | Itô diffusion; generator of a diffusion; Feynman-Kac formula | khuếch tán Itô; toán tử sinh của một quá trình khuếch tán; công thức Feynman-Kac |
+| 12 | exit time; Feller semigroup; transition density | thời điểm thoát; nửa nhóm Feller; mật độ chuyển tiếp |
+| 12 | Langevin diffusion; time reversal of a diffusion; score-based diffusion model | khuếch tán Langevin; phép đảo thời gian của một quá trình khuếch tán; mô hình khuếch tán dựa trên hàm điểm |
+
+Volumes named in the front and back matter: P11 Phương trình đạo hàm riêng ngẫu nhiên; P12 Tiến hóa Schramm-Loewner và hấp dẫn lượng tử Liouville; C22 Toán tài chính; C24 Lý thuyết điều khiển; N35 Trò chơi trường trung bình; N22 Phương trình tiến hóa; N21 Vận tải tối ưu; P10 Thấm và các mô hình lưới; P8 Xác suất nhiều chiều; N9 Phương trình đạo hàm riêng; C36 Toán học của tiến hóa; C23 Toán sinh học.
 
 ### 5.40 Information theory (P5)
 

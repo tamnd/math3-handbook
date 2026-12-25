@@ -1,0 +1,12 @@
+key: papadimitriouyannakakis1984
+type: article
+authors: [C. H. Papadimitriou, M. Yannakakis]
+title: "The complexity of facets (and some facets of complexity)"
+venue: "Journal of Computer and System Sciences"
+volume: "28"
+number: "2"
+pages: 244-259
+year: 1984
+doi: 10.1016/0022-0000(84)90068-0
+open: false
+note: Defines the class DP and finds complete problems for it.

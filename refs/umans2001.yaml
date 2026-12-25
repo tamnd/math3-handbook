@@ -1,0 +1,12 @@
+key: umans2001
+type: article
+authors: [Christopher Umans]
+title: "The Minimum Equivalent DNF Problem and Shortest Implicants"
+venue: "Journal of Computer and System Sciences"
+volume: "63"
+number: "4"
+pages: 597-611
+year: 2001
+doi: 10.1006/jcss.2001.1775
+open: false
+note: Proves that problems on smallest formulas and shortest implicants are complete for the second level of the polynomial hierarchy.

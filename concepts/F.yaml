@@ -6510,6 +6510,52 @@
     vi: [poset thích đáng, các poset thích đáng]
   home: F9/07-chain-conditions/08-pcar-proper
   prerequisites: [forcing-poset, dense-subset-of-poset, elementary-substructure, stationary-set]
+# F9 Chapter 8: Easton's theorem on the continuum function
+- id: continuum-function
+  term:
+    en: continuum function
+    vi: hàm continuum
+  forms:
+    en: [continuum functions]
+    vi: [các hàm continuum]
+  home: F9/08-easton/01-east-opening
+  prerequisites: [cardinal-exponentiation, cofinality]
+- id: easton-function
+  term:
+    en: Easton function
+    vi: hàm Easton
+  forms:
+    en: [Easton functions]
+    vi: [các hàm Easton]
+  home: F9/08-easton/05-east-product
+  prerequisites: [continuum-function, regular-cardinal]
+- id: easton-support
+  term:
+    en: Easton support
+    vi: giá Easton
+  forms:
+    en: [Easton supports]
+    vi: [các giá Easton]
+  home: F9/08-easton/05-east-product
+  prerequisites: [easton-function, inaccessible-cardinal]
+- id: easton-theorem
+  term:
+    en: Easton's theorem
+    vi: định lý Easton
+  home: F9/08-easton/06-east-theorem
+  prerequisites: [easton-support, generic-filter, generalized-continuum-hypothesis]
+- id: class-forcing
+  term:
+    en: class forcing
+    vi: forcing bằng lớp
+  home: F9/08-easton/07-east-class
+  prerequisites: [easton-theorem]
+- id: singular-cardinals-hypothesis
+  term:
+    en: singular cardinals hypothesis
+    vi: giả thuyết về bản số kỳ dị
+  home: F9/08-easton/08-east-singular
+  prerequisites: [singular-cardinal, cardinal-exponentiation]
 - id: linear-monoidal-category
   term:
     en: linear monoidal category

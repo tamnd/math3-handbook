@@ -1,0 +1,10 @@
+key: fortnow1997
+type: inproceedings
+authors: [L. Fortnow]
+title: "Nondeterministic polynomial time versus nondeterministic logarithmic space: time-space tradeoffs for satisfiability"
+venue: "Proceedings of Computational Complexity, Twelfth Annual IEEE Conference"
+pages: 52-60
+year: 1997
+doi: 10.1109/CCC.1997.612300
+open: false
+note: Gives lower bounds for machines that decide satisfiability with little time and little space at once.
