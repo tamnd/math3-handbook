@@ -4967,6 +4967,79 @@
     en: [semantically secure]
   home: C9/01-security-definitions/06-secd-reductions
   prerequisites: [security-reduction, efficient-adversary, negligible-function]
+# C9 Chapter 6
+- id: man-in-the-middle-attack
+  term:
+    en: man-in-the-middle attack
+    vi: tấn công người đứng giữa
+  forms:
+    en: [man-in-the-middle attacks, man in the middle]
+  home: C9/06-discrete-logarithms/01-dlgc-opening
+  prerequisites: [diffie-hellman]
+- id: computational-diffie-hellman
+  term:
+    en: computational Diffie-Hellman problem
+    vi: bài toán Diffie-Hellman tính toán
+  forms:
+    en: [CDH, computational Diffie-Hellman assumption]
+  home: C9/06-discrete-logarithms/02-dlgc-assumptions
+  prerequisites: [diffie-hellman, cyclic-group, efficient-adversary]
+- id: decisional-diffie-hellman
+  term:
+    en: decisional Diffie-Hellman problem
+    vi: bài toán Diffie-Hellman quyết định
+  forms:
+    en: [DDH, decisional Diffie-Hellman assumption]
+  home: C9/06-discrete-logarithms/02-dlgc-assumptions
+  prerequisites: [computational-diffie-hellman, distinguisher]
+- id: random-self-reduction
+  term:
+    en: random self-reduction
+    vi: phép tự quy dẫn ngẫu nhiên
+  forms:
+    en: [random self-reductions, randomly self-reducible]
+  home: C9/06-discrete-logarithms/03-dlgc-self-reduction
+  prerequisites: [decisional-diffie-hellman, security-reduction]
+- id: elgamal-encryption
+  term:
+    en: ElGamal encryption
+    vi: mã hóa ElGamal
+  forms:
+    en: [ElGamal scheme, hashed ElGamal]
+  home: C9/06-discrete-logarithms/04-dlgc-elgamal
+  prerequisites: [decisional-diffie-hellman, semantic-security]
+- id: cramer-shoup-cryptosystem
+  term:
+    en: Cramer-Shoup cryptosystem
+    vi: hệ mã Cramer-Shoup
+  forms:
+    en: [scheme of Cramer and Shoup]
+  home: C9/06-discrete-logarithms/05-dlgc-cramer-shoup
+  prerequisites: [elgamal-encryption, decisional-diffie-hellman]
+- id: kangaroo-method
+  term:
+    en: kangaroo method
+    vi: phương pháp chuột túi
+  forms:
+    en: [lambda method, kangaroos]
+  home: C9/06-discrete-logarithms/06-dlgc-generic
+  prerequisites: [discrete-logarithm, pollard-rho]
+- id: generic-group-model
+  term:
+    en: generic group model
+    vi: mô hình nhóm tổng quát
+  forms:
+    en: [generic algorithm, generic algorithms]
+  home: C9/06-discrete-logarithms/06-dlgc-generic
+  prerequisites: [cyclic-group, discrete-logarithm, baby-step-giant-step]
+- id: index-calculus
+  term:
+    en: index calculus
+    vi: phép tính chỉ số
+  forms:
+    en: [index calculus method]
+  home: C9/06-discrete-logarithms/07-dlgc-index-calculus
+  prerequisites: [discrete-logarithm, smooth-number, primitive-root]
 - id: averaging-principle
   term:
     en: averaging principle

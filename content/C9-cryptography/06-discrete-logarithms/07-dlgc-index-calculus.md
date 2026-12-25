@@ -2,7 +2,7 @@
 title: Index calculus
 ---
 
-Shoup's bound of @sec:dlgc-generic holds for algorithms that see the group only through its law. In $(\mathbb{Z}/p\mathbb{Z})^\times$ an element is a number between 1 and $p - 1$, and a number has a factorization into primes. The method of this section uses the factorization. It finds the logarithms of a few small primes first, and then the logarithm of any element from them. Its cost grows more slowly than any power of $p$. This is the reason why a prime $p$ for the exchange must have thousands of bits, while a curve group of 256 bits is enough.
+Shoup's bound of @sec:dlgc-generic holds for algorithms that see the group only through its law. In $(\mathbb{Z}/p\mathbb{Z})^\times$ an element is a number between 1 and $p - 1$, and a number has a factorization into primes. The method of this section, **index calculus**, uses the factorization. It finds the logarithms of a few small primes first, and then the logarithm of any element from them. Its cost grows more slowly than any power of $p$. This is the reason why a prime $p$ for the exchange must have thousands of bits, while a curve group of 256 bits is enough.
 
 ## Relations over small primes
 
