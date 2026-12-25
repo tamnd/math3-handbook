@@ -2,7 +2,7 @@
 title: Loss and risk
 ---
 
-In an estimate and in a test a person sees data and then does something, and the cost depends on the true law. The following definition covers both.
+In an estimate and in a test a person sees data and then does something, and the cost depends on the true law.
 
 ## The problem and its rules
 
@@ -26,17 +26,15 @@ with values in $[0, \infty]$.
 
 To estimate a parameter in $\mathbb{R}^k$ take $A = \mathbb{R}^k$. For the squared loss $L(\theta, a) = \lvert a - \theta \rvert^2$ the risk is the [[mean-squared-error|mean squared error]]. For a test of $\Theta_0$ against $\Theta_1 = \Theta \setminus \Theta_0$ take $A = \{0, 1\}$, where $1$ means that we reject $\Theta_0$, and let the loss be $1$ for a wrong decision and $0$ for a right one. A rule is then a function $\phi(x) = \delta(x, \{1\})$, the chance that we reject after we saw $x$. This is a [[randomized-test|randomized test]], and
 $$ R(\theta, \phi) = E_\theta \, \phi(X) \ \text{ for } \theta \in \Theta_0 , \qquad R(\theta, \phi) = 1 - E_\theta \, \phi(X) \ \text{ for } \theta \in \Theta_1 . $$ {#eq:dcsn-test-risk}
-So the risk function holds both chances of an error.
-
 ::: definition def:dcsn-admissible (Better rules and admissible rules)
 A rule $\delta'$ is *better* than a rule $\delta$ if $R(\theta, \delta') \le R(\theta, \delta)$ for all $\theta \in \Theta$, with a strict inequality for at least one $\theta$. An **admissible rule** is a rule for which no rule, randomized or not, is better. The other rules are called *inadmissible*.
 :::
 
-An admissible rule can be useless. Let $X$ have the law $N(\theta, 1)$ with $\theta \in \mathbb{R}$, and let the loss be the squared error. The constant rule $\delta = 3$ ignores the data. Suppose that a rule $\delta'$ has $R(\theta, \delta') \le R(\theta, 3)$ for all $\theta$. At $\theta = 3$ this gives $R(3, \delta') = 0$, so $\delta'(X) = 3$ almost surely under $P_3$. All laws $N(\theta, 1)$ have the same null sets. Hence $\delta'(X) = 3$ almost surely under each $P_\theta$, and $\delta'$ is not better. Admissibility removes bad rules, but it does not choose a good one.
+An admissible rule can be useless. Let $X$ have the law $N(\theta, 1)$ with $\theta \in \mathbb{R}$, and let the loss be the squared error. The constant rule $\delta = 3$ ignores the data. Suppose that a rule $\delta'$ has $R(\theta, \delta') \le R(\theta, 3)$ for all $\theta$. At $\theta = 3$ this gives $R(3, \delta') = 0$, so $\delta'(X) = 3$ almost surely under $P_3$. All laws $N(\theta, 1)$ have the same null sets. Hence $\delta'(X) = 3$ almost surely under each $P_\theta$, and $\delta'$ is not better.
 
 ## Convex losses need no random draws
 
-P2 proves for real variables and the squared loss that the conditional mean given a sufficient statistic is at least as good as the estimator itself (@thm:pest-rao-blackwell). The same holds for vectors and for every convex loss. We need Jensen's inequality for a function that is defined only on a convex set.
+P2 proves @thm:pest-rao-blackwell for real variables and the squared loss. It holds for vectors and for every convex loss. We need Jensen's inequality for a function that is defined only on a convex set.
 
 ::: lemma lem:dcsn-jensen (Jensen's inequality for vectors) {lean="none: Mathlib has ConvexOn.map_integral_le, for a continuous function on a closed convex set"}
 Let $A \subseteq \mathbb{R}^k$ be a convex Borel set, and let $Z$ be a random vector with values in $A$ and $\mathbb{E} \lvert Z \rvert < \infty$.
@@ -83,8 +81,6 @@ This is the [[rao-blackwell-theorem|Rao-Blackwell theorem]] in its general form.
 Convexity is needed. Let $X = \pm 1$ with the chance $\frac12$ each be the only law, and let the loss be $0$ for $\lvert a \rvert \ge 1$ and $1$ otherwise. The rule $X$ has the risk $0$. A constant statistic is sufficient here, and the mean $\eta = 0$ has the risk $1$.
 
 ## Every loss: sufficiency is enough
-
-For any loss a sufficient statistic loses nothing, if random draws are allowed.
 
 ::: proposition prop:dcsn-sufficient-rules (Rules that use only $T$) {lean="none: Mathlib has no sufficient statistics"}
 Let $T$ be a sufficient statistic with the kernel $\kappa$, and let $\delta$ be a rule for an arbitrary loss. Then

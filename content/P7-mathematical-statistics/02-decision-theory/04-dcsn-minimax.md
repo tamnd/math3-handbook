@@ -59,7 +59,7 @@ On the other side, the laws on $\{0, 1\}$ belong to the class. For them the data
 
 ## A sequence of priors
 
-For a parameter in all of $\mathbb{R}$ there is often no least favorable prior. Then a sequence of priors does the work.
+For a parameter in $\mathbb{R}$ there is often no least favorable prior, but a sequence of priors can do the work.
 
 ::: theorem thm:dcsn-minimax-limit (Minimax rules from a sequence of priors) {lean="none: Mathlib has the inequality ProbabilityTheory.iSup_bayesRisk_le_minimaxRisk, but no minimax rules"}
 Let $\delta$ be a rule, and let $\pi_1, \pi_2, \ldots$ be priors with $\lim_j r(\pi_j) = \sup_\theta R(\theta, \delta)$. Then $\delta$ is minimax.
@@ -79,7 +79,7 @@ $$ r(\pi_\tau) = d \, \Big( \frac{1}{\tau^2} + \frac{n}{\sigma^2} \Big)^{-1} . $
 For $\tau \to \infty$ this tends to $d \sigma^2/n$, the risk of $\bar X$. Now use @thm:dcsn-minimax-limit.
 :::
 
-This does not say that $\bar X$ is admissible or that it is the only minimax rule. For $d \ge 3$ both are false (@sec:dcsn-stein).
+For $d \ge 3$ the mean is not the only minimax rule, and it is not admissible (@sec:dcsn-stein).
 
 ::: check chk:dcsn-minimax
 1. Let $p$ be known to lie in $[0, \frac14]$. Is the largest risk of $X/n$ still $\frac{1}{4n}$? Is $\delta_n$ still a minimax rule by our proof?

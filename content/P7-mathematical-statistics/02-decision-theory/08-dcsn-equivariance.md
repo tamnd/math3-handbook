@@ -27,7 +27,7 @@ $$ \delta_0(x) - v(D(x)) = x_n - \frac{\int (x_n - \theta) \, f(x - \theta \math
 *The set $N$.* It does not change under shifts, so it is described by $D$, and the last step shows $P_0(N) = 0$. Hence $P_\theta(N) = P_0(N) = 0$. By the substitution $\theta \mapsto \theta + c$ the quotient in @eq:dcsn-pitman is equivariant outside $N$, and $x_n$ is equivariant. The same argument with shifts holds for the null set in the uniqueness, since the difference of two equivariant rules depends only on $D$.
 :::
 
-The rule $\delta_P$ is the **Pitman estimator** [@pitman1939]. The formula is a posterior mean: $\delta_P$ is the generalized Bayes rule for Lebesgue measure. Lebesgue measure does not change under shifts (@fig:dcsn-shifts).
+The rule $\delta_P$ is the **Pitman estimator** [@pitman1939]. It is the generalized Bayes rule for Lebesgue measure, which does not change under shifts (@fig:dcsn-shifts).
 
 ::: figure fig:dcsn-shifts {fig=p7-dcsn-shifts width=0.8}
 Five values (points on the lower axis) and their likelihood $\theta \mapsto f(x - \theta \mathbf{1})$ for independent errors with the density $\frac12 e^{-\lvert t \rvert}$. The same five values after a shift by $5$, with their likelihood. The curve moves with the data, and so does its center of mass, the Pitman estimate (vertical lines).

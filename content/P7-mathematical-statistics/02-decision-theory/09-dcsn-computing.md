@@ -2,7 +2,7 @@
 title: Computing minimax rules
 ---
 
-@thm:dcsn-minimax-finite says that a least favorable prior exists, but its proof does not find one. This section computes it by a game that is repeated many times.
+The proof of @thm:dcsn-minimax-finite does not find the least favorable prior. This section computes it by a repeated game.
 
 ## Repeated play
 
@@ -42,7 +42,7 @@ $$ \eta N V_+ \le \ln k + \eta \sum_{t = 1}^N \rho_t + \frac{\eta^2 N}{8} . $$
 Since $\delta_{j_t}$ is a best rule for $\pi^{(t)}$, $\rho_t \le r(\pi^{(t)}, \delta_j)$ for every $j$. The mean over $t$ gives $\frac1N \sum_t \rho_t \le r(\bar\pi, \delta_j)$ for every $j$, so it is at most $V_-$. Hence $V_+ \le V_- + \frac{\ln k}{\eta N} + \frac{\eta}{8}$. For the chosen $\eta$ both terms are $\sqrt{\ln k/(8N)}$.
 :::
 
-For the coins with the chances $\frac12$ and $\frac34$ and the $16$ nonrandomized tests of three tosses, $N = 100{,}000$ rounds give $V_- = 0.3382$ and $V_+ = 0.3383$. The exact value is $\frac{23}{68} = 0.33824$. The prior is $\bar\pi = (0.529, 0.471)$, and the shares are $0.431$ for $m = 3$ and $0.569$ for $m = 2$, as in @ex:dcsn-coin. The bound @eq:dcsn-gap for the gap is $0.0019$. The gap falls only like $N^{-1/2}$. For exact answers one solves a linear program.
+For the coins with the chances $\frac12$ and $\frac34$ and the $16$ nonrandomized tests of three tosses, $N = 100{,}000$ rounds give $V_- = 0.3382$ and $V_+ = 0.3383$. The exact value is $\frac{23}{68} = 0.33824$. The prior is $\bar\pi = (0.529, 0.471)$, and the shares are $0.431$ for $m = 3$ and $0.569$ for $m = 2$, as in @ex:dcsn-coin. The bound @eq:dcsn-gap for the gap is $0.0019$. For exact answers one solves a linear program.
 
 ## A normal mean in an interval
 

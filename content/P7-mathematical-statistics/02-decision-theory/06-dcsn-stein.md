@@ -38,7 +38,7 @@ The right side of @eq:dcsn-stein-risk is the mean of $d + 2 \operatorname{div} g
 
 ## The theorem of James and Stein
 
-The risk is smaller than $d$ if $2 \operatorname{div} g + \lvert g \rvert^2 < 0$ everywhere. There is such a $g$ of the form $-c x/\lvert x \rvert^2$.
+The risk is smaller than $d$ if $2 \operatorname{div} g + \lvert g \rvert^2 < 0$ everywhere. This holds for a suitable $g$ of the form $-c x/\lvert x \rvert^2$.
 
 ::: theorem thm:dcsn-james-stein (James and Stein) {lean="none: Mathlib has no estimators for the normal mean"}
 Let $X$ have the law $N(\theta, \mathbf{1}_d)$ with $d \ge 3$. The rule
@@ -103,7 +103,7 @@ The mean of the 18 averages is $\bar y = 0.265$. With $v = \bar y (1 - \bar y)/4
 $$ z_i = \bar y + c \, (y_i - \bar y) , \qquad c = 1 - \frac{(18 - 3) \, v}{\sum_i (y_i - \bar y)^2} = 0.212 . $$ {#eq:dcsn-players}
 The number $d - 2$ is replaced by $d - 3$, because $\bar y$ comes from the same data (@exr:dcsn-common-mean). For Roberto Clemente, who had $0.400$, this gives $0.294$, and he had $0.346$ in the rest of the season. For Thurman Munson $0.178$ becomes $0.247$, and he had $0.316$.
 
-The sum of the squared errors is $\sum_i (y_i - p_i)^2 = 0.075$ for the first averages and $\sum_i (z_i - p_i)^2 = 0.021$ for the shrunken ones. The number $z_i$ is nearer to $p_i$ than $y_i$ for 16 of the 18 players. The other two are Swoboda and Rodriguez (@fig:dcsn-players).
+The sum of the squared errors is $\sum_i (y_i - p_i)^2 = 0.075$ for the first averages and $\sum_i (z_i - p_i)^2 = 0.021$ for the shrunken ones. The number $z_i$ is nearer to $p_i$ than $y_i$ for 16 of the 18 players. @fig:dcsn-players shows them all.
 :::
 
 ::: figure fig:dcsn-players {fig=p7-dcsn-players width=0.75}
@@ -111,7 +111,7 @@ Three numbers for each of 18 players, joined by lines: the average $y_i$ after 4
 :::
 
 ::: pitfall pit:dcsn-one-coordinate (The gain is in the total)
-Stein's phenomenon is a statement about the total squared error. The error of one coordinate can grow. Let $d = 10$ and $\theta = (3, 0, \ldots, 0)$. Then the total risk of $\delta_{JS}$ is below $10$, but the risk $E_\theta (\delta_{JS}(X)_1 - \theta_1)^2$ of the first coordinate is $2.84$, and $X_1$ has the risk $1$. A coordinate that is far from all others pays for the gain of the rest. If one $\theta_i$ is the reason for the experiment, the total error is the wrong loss.
+Stein's phenomenon is a statement about the total squared error. The error of one coordinate can grow. Let $d = 10$ and $\theta = (3, 0, \ldots, 0)$. The risk $E_\theta (\delta_{JS}(X)_1 - \theta_1)^2$ of the first coordinate is $2.84$, and $X_1$ has the risk $1$. A coordinate that is far from all others pays for the gain of the rest.
 :::
 
 ::: check chk:dcsn-stein

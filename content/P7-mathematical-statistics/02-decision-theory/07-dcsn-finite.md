@@ -10,7 +10,7 @@ The *risk vector* of a rule $\delta$ is $(R(\theta_1, \delta), \ldots, R(\theta_
 
 The set $S \subseteq [0, \infty)^k$ is convex. Let $\delta$ and $\delta'$ have the risk vectors $s$ and $s'$, and let $0 \le t \le 1$. The kernel $t \, \delta(x, \cdot) + (1 - t) \, \delta'(x, \cdot)$ is the rule that chooses $\delta$ with the chance $t$ and $\delta'$ with the chance $1 - t$. Its risk vector is $t s + (1 - t) s'$.
 
-The Bayes risk of a rule with the risk vector $s$ is $\langle \pi, s \rangle = \sum_i \pi_i s_i$. If some $\pi_i$ are $0$, a rule with an infinite risk at $\theta_i$ can have a finite Bayes risk, and it has no point in $S$. This does not matter.
+The Bayes risk of a rule with the risk vector $s$ is $\langle \pi, s \rangle = \sum_i \pi_i s_i$. Rules with an infinite risk at some $\theta_i$ have no point in $S$. This does not matter.
 
 ::: lemma lem:dcsn-risk-set (Bayes risks from the risk set) {lean="none: a statement about the risk set, which Mathlib does not have"}
 For each prior $\pi$ on $\Theta$ we have $r(\pi) = \inf_{s \in S} \, \langle \pi, s \rangle$.
@@ -76,7 +76,7 @@ The converse of part 1 is false for priors with zeros.
 On three points let $P_1 = (\frac12, \frac12, 0)$ and $P_2 = (0, \frac12, \frac12)$, with the loss $0$ or $1$. For the prior $(1, 0)$ the rule that always says $1$ is a Bayes rule. Its risk vector is $(0, 1)$. The rule that says $2$ only at the third point has the risk vector $(0, \frac12)$, so it is better. If all $\pi_i$ are positive, a Bayes rule with a finite Bayes risk is admissible, because a better rule has a smaller Bayes risk.
 :::
 
-For an infinite $\Theta$ the statement needs limits of Bayes rules or measures with infinite mass, as for the mean of normal data. The first theorems of this kind are due to Abraham Wald.
+For an infinite $\Theta$ the statement needs limits of Bayes rules, as for the mean of normal data.
 
 ::: check chk:dcsn-finite
 1. In @ex:dcsn-coin (a), find a prior for which the rules with $m = 2$ and $m = 3$ are both Bayes rules.

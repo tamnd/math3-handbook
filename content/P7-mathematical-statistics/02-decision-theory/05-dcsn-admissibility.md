@@ -2,7 +2,7 @@
 title: Admissible rules
 ---
 
-The mean of normal data is a generalized Bayes rule, and @prop:dcsn-bayes-admissible does not reach it. Colin Blyth found a method that compares such a rule with a sequence of Bayes rules [@blyth1951].
+For a generalized Bayes rule like the mean of normal data, Colin Blyth found a method that compares such a rule with a sequence of Bayes rules [@blyth1951].
 
 ## Blyth's method
 
@@ -24,7 +24,7 @@ $$ r(\pi_j, \delta) - r(\pi_j) \ge r(\pi_j, \delta) - r(\pi_j, \delta') \ge \var
 which contradicts property 3. The differences have a meaning by property 1.
 :::
 
-This is **Blyth's method**. Property 2 says that the measures do not fade away on any part of $\Theta$. Probability measures are often not enough: a prior that is spread over all of $\mathbb{R}$ has little mass in $U$.
+This is **Blyth's method**. Property 2 says that the measures do not fade away on any part of $\Theta$.
 
 ## The mean in one dimension
 
@@ -57,7 +57,7 @@ The Bayes rule for $N(0, j)$ is $\frac{j}{1 + j} X$. It has a smaller risk than 
 For $d = 2$ the same measures do not work. The measure that keeps the density at $0$ is $j \cdot N(0, j \mathbf{1}_2)$, and the difference of the Bayes risks is $j \cdot \frac{2}{1 + j} \to 2$. The mean is still admissible for $d = 2$. Charles Stein proved this in 1956 [@stein1956a]. The proof needs priors whose density falls more slowly than a normal one (@exr:dcsn-plane). For $d \ge 3$ no choice of priors can work, because the statement is false.
 
 ::: pitfall pit:dcsn-admissible-good (Admissible is not the same as good)
-The constant rule $3$ is admissible, and nobody would use it. An inadmissible rule can be a sensible choice when each better rule is hard to compute. To choose between two admissible rules we need a prior, the largest risk, or a condition of symmetry as in @sec:dcsn-equivariance.
+The constant rule $3$ is admissible and useless. An inadmissible rule can be a sensible choice when each better rule is hard to compute. To choose between two admissible rules we need a prior, the largest risk, or a condition of symmetry as in @sec:dcsn-equivariance.
 :::
 
 ::: check chk:dcsn-admissibility

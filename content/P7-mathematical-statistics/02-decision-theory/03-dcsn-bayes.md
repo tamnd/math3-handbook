@@ -66,7 +66,7 @@ For part 1 it is not enough that the Bayes rule is unique up to $M$-null sets. L
 
 Formula @eq:dcsn-posterior makes sense for some measures that are not probabilities. Let $\pi$ be a σ-finite measure on $\Theta$ with $\pi(\Theta) = \infty$ and $0 < m(x) < \infty$ for all $x$ outside a set that is null for every $P_\theta$. Then @eq:dcsn-posterior defines a probability for these $x$. A **generalized Bayes rule** for $\pi$ is a rule that minimizes the posterior loss of @eq:dcsn-posterior-loss for this law, again outside a null set of the model. For $X$ with the law $N(\theta, 1)$ and Lebesgue measure $\pi$ on $\mathbb{R}$ we get $m(x) = 1$, and the posterior law is $N(x, 1)$. So $X$ is a generalized Bayes rule for the squared loss.
 
-The proof of @prop:dcsn-bayes-admissible says nothing about such rules, since their Bayes risk can be infinite. In fact $X$ is admissible in dimension $1$ (@sec:dcsn-admissibility) and not in dimension $3$ (@sec:dcsn-stein).
+The Bayes risk of such a rule can be infinite, so @prop:dcsn-bayes-admissible does not apply. In fact $X$ is admissible in dimension $1$ (@sec:dcsn-admissibility) and not in dimension $3$ (@sec:dcsn-stein).
 
 The estimator $X$ is not a Bayes rule for a prior with a finite second moment. No unbiased estimator with a positive Bayes risk is. If $\delta(X)$ is the posterior mean and $E_\theta \, \delta(X) = \theta$ for all $\theta$, then $\mathbb{E} \, \vartheta \delta(X)$ is both $\mathbb{E} \, \delta(X)^2$ and $\mathbb{E} \, \vartheta^2$. So $\mathbb{E}(\delta(X) - \vartheta)^2 = 0$ (@exr:conj-unbiased-bayes).
 

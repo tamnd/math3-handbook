@@ -8,7 +8,7 @@ For the second estimate add $\frac12 \sqrt{10} = 1.58$ heads and the same number
 $$ \frac{10 \, p(1 - p) + 10 \, (\frac12 - p)^2}{(10 + \sqrt{10})^2} = \frac{10 \cdot \frac14}{(10 + \sqrt{10})^2} = 0.01443 , $$ {#eq:dcsn-ten-tosses}
 because $p(1 - p) + (\frac12 - p)^2 = \frac14$. The error does not depend on $p$. The number $\frac12 \sqrt{10}$ was chosen for this.
 
-The first estimate has the smaller error for $p < 0.1749$ and for $p > 0.8251$, and the second one has the smaller error between these values. For most coins $p$ is near $\frac12$. For the chance of a rare fault in a factory $p$ is near $0$. So the choice depends on what we know about $p$ before the experiment, and on what we fear.
+The first estimate has the smaller error for $p < 0.1749$ and for $p > 0.8251$, and the second one has the smaller error between these values. The choice depends on what we know about $p$ before the experiment, and on what we fear.
 
 ## Three ways to choose
 
@@ -20,7 +20,7 @@ The first estimate has the smaller error for $p < 0.1749$ and for $p > 0.8251$, 
 
 Ten laboratories measure ten quantities $\theta_1, \ldots, \theta_{10}$ that have nothing to do with each other. Each gets one value $X_i$ with the law $N(\theta_i, 1)$, and the values are independent. As an estimate of $\theta_i$ take $X_i$. The total squared error $\sum_i (X_i - \theta_i)^2$ has the mean $10$.
 
-Now multiply all ten values by the factor $1 - \frac{8}{X_1^2 + \cdots + X_{10}^2}$, which is made from all of them. The mean of the total squared error of these ten numbers is less than $10$, for all values of $\theta_1, \ldots, \theta_{10}$. If all $\theta_i$ are $0$, it is $2$. If $\sum_i \theta_i^2 = 20$, it is $7.59$. We prove this in @sec:dcsn-stein. The gain is in the total. For one laboratory the new estimate can be worse than $X_i$.
+Now multiply all ten values by the factor $1 - \frac{8}{X_1^2 + \cdots + X_{10}^2}$, which is made from all of them. The mean of the total squared error of these ten numbers is less than $10$, for all values of $\theta_1, \ldots, \theta_{10}$. If all $\theta_i$ are $0$, it is $2$. If $\sum_i \theta_i^2 = 20$, it is $7.59$. We prove this in @sec:dcsn-stein. For one laboratory the new estimate can be worse than $X_i$.
 
 ::: check chk:dcsn-opening
 1. Compute the mean squared error of the estimate $(X + 1)/12$ for ten tosses at $p = \frac12$ and at $p = 0$.
