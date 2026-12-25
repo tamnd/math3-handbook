@@ -1,7 +1,7 @@
 ---
 title: Móc Lie
 source: content/G4-manifolds/05-vector-fields-flows/06-vff-bracket.md
-source_hash: "8552664a"
+source_hash: "316b8c04"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Các đạo hàm cấp hai triệt tiêu nhau trong hiệu, và $X(Yf) - Y(Xf) =
 ::: definition def:vff-lie-bracket (Móc Lie)
 Cho $X$ và $Y$ là các trường vectơ trơn trên $M$. **Móc Lie** $[X, Y]$ của chúng là toán tử trên $C^\infty(M)$ cho bởi
 $$ [X, Y] f = X(Yf) - Y(Xf) . $$ {#eq:vff-bracket}
+:::
+
+::: lean def:vff-lie-bracket
 :::
 
 Toán tử $[X, Y]$ tuyến tính, và nó tuân theo quy tắc tích: khi ta khai triển $X(Y(fg)) - Y(X(fg))$, các số hạng có một đạo hàm trên mỗi thừa số triệt tiêu nhau từng cặp, như @exr:vff-bracket-derivation yêu cầu bạn kiểm tra. Vậy theo @prop:vff-derivation, $[X, Y]$ là một trường vectơ trơn, gọi là **móc Lie của các trường vectơ** $X$ và $Y$. Tại một điểm, $[X, Y]_p f = X_p(Yf) - Y_p(Xf)$.
@@ -48,6 +51,9 @@ $$ YZXh - YXZh - ZXYh + XZYh , \qquad ZXYh - ZYXh - XYZh + YXZh . $$
 Mỗi thứ tự trong sáu thứ tự của $X$, $Y$, $Z$ xuất hiện hai lần, mỗi lần với một dấu, nên tổng bằng $0$.
 3. Áp dụng $[fX, gY]$ vào $h$. Theo quy tắc tích, $fX(gYh) = fg \, XYh + f \, (Xg) \, Yh$, và $gY(fXh) = gf \, YXh + g \, (Yf) \, Xh$. Trừ hai đẳng thức.
 4. Dùng @lem:vff-related-functions hai lần, $X_1 X_2 (f \circ F) = X_1 \big( (Y_2 f) \circ F \big) = (Y_1 Y_2 f) \circ F$. Trừ đi đẳng thức tương tự với $1$ và $2$ đổi chỗ cho nhau, và dùng @lem:vff-related-functions thêm một lần nữa.
+:::
+
+::: lean thm:vff-bracket-jacobi
 :::
 
 Với một vi phôi, mục 4 nói rằng $F_*[X, Y] = [F_*X, F_*Y]$. Vậy móc không phụ thuộc vào bản đồ, dù @eq:vff-bracket-coordinates dùng một bản đồ. Mục 3 cho thấy móc không tuyến tính trên $C^\infty(M)$: các đạo hàm của $f$ và $g$ tham gia vào. Một không gian vectơ với một phép nhân song tuyến tính phản đối xứng và tuân theo @eq:vff-jacobi là một đại số Lie. Vậy $\mathfrak{X}(M)$ là một đại số Lie với móc, có số chiều vô hạn khi $\dim M \ge 1$.

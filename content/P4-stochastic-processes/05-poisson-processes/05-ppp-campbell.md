@@ -61,9 +61,6 @@ Part 4 is @prop:ppp-laplace.
 *Part 3, the characteristic function.* Let $f = \sum_j a_j \mathbf{1}_{A_j}$ be simple with disjoint $A_j$ of finite mass. By @prop:chf-table and independence, the left side of @eq:ppp-campbell-chf is $\prod_j \exp(\Lambda(A_j)(e^{i \theta a_j} - 1))$, which is the right side. For a general $f$ take simple $f_n \to f$ with $\lvert f_n \rvert \le \lvert f \rvert$. The sets where $f_n$ takes a nonzero value have finite mass, since $\int \min(\lvert f_n \rvert, 1) \, d\Lambda < \infty$. On the event $W < \infty$, $\sum_i f_n(X_i) \to \sum_i f(X_i)$ by dominated convergence for sums. So the left sides converge. On the right, $\lvert e^{i \theta f_n} - 1 \rvert \le \min(2, \lvert \theta f_n \rvert) \le (2 + \lvert \theta \rvert) \min(\lvert f \rvert, 1)$, and dominated convergence applies again.
 :::
 
-::: lean thm:ppp-campbell
-:::
-
 ::: example ex:ppp-shot-noise (Shot noise)
 Electrons arrive at an electrode at the points $X_i$ of a homogeneous Poisson process of rate $\lambda$ on $\mathbb{R}$. An electron that arrives at the time $x$ adds the current $h(t - x)$ at the time $t$, with $h(s) = 0$ for $s < 0$. The total current is $I(t) = \sum_i h(t - X_i)$. If $h$ is integrable and square integrable, @thm:ppp-campbell with $f(x) = h(t - x)$ gives
 $$ \mathbb{E}[I(t)] = \lambda \int_0^\infty h(s) \, ds , \quad \operatorname{Var}(I(t)) = \lambda \int_0^\infty h(s)^2 \, ds , \quad \operatorname{Cov}(I(t), I(t + u)) = \lambda \int_0^\infty h(s) h(s + u) \, ds $$

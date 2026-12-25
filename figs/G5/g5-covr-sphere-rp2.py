@@ -58,7 +58,8 @@ assert all(front(m(s)) for s in S if s <= 0.7) and not front(m(1))
 
 ALT = ("Two pictures of a sphere. In the first, three pairs of opposite points, each pair joined by a dashed segment "
        "through the centre, and a shaded cap V at the top with a fainter shaded cap -V at the bottom, behind. In the "
-       "second, a thick half circle runs on the front of the sphere from the north pole x to the south pole -x.")
+       "second, a thick half circle runs from the north pole x down the front of the sphere to the south pole -x; "
+       "its last part, near -x, lies behind and is dashed.")
 
 
 def ball(c):

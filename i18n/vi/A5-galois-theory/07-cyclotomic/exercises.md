@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/07-cyclotomic/exercises.md
-source_hash: "e525d30f"
+source_hash: "dffd08d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Chứng minh trong Lean rằng $\Phi_{12}$ có bậc $\varphi(12) = 4$. Bổ đ�
 example : (Polynomial.cyclotomic 12 ℚ).natDegree = 4 := by
   sorry
 ```
+:::
+
+::: lean exr:cycl-lean-phi12
 :::
 
 ::: exercise exr:cycl-integer-galois {level=3}

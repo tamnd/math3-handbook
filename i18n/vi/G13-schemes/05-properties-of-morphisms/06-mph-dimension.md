@@ -1,7 +1,7 @@
 ---
 title: "Số chiều"
 source: content/G13-schemes/05-properties-of-morphisms/06-mph-dimension.md
-source_hash: "05c80903"
+source_hash: "135a3c00"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong mặt phẳng có những xích như điểm, đường cong, mặt phẳn
 Cho $X$ là một lược đồ. **Số chiều của một lược đồ** $X$ là cận trên đúng $\dim X$ của các số $n$ mà với chúng có một xích $Z_0 \subsetneq Z_1 \subsetneq \dots \subsetneq Z_n$ gồm các tập con đóng bất khả quy của $X$. Ta đặt $\dim\varnothing = -\infty$.
 
 Cho $Z \subseteq X$ là một tập con đóng bất khả quy. **Đối chiều của một tập con đóng** $Z$ trong $X$ là cận trên đúng $\operatorname{codim}(Z, X)$ của các số $n$ mà với chúng có một xích như vậy với $Z_0 = Z$.
+:::
+
+::: lean def:mph-dimension
 :::
 
 ::: proposition prop:mph-dimension-local (Số chiều và các vành địa phương) {lean="none: chứng minh dài và được để lại cho một lượt sau"}

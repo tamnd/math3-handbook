@@ -1,7 +1,7 @@
 ---
 title: Các ví dụ
 source: content/A6-modules/12-jacobson-radical/02-jrad-examples.md
-source_hash: "04eba6cd"
+source_hash: "d288edc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Một iđêan trái $I$ của $R$ là một **iđêan nil** khi mỗi phần tử của $I$ đều lũy linh. Nó là một **iđêan lũy linh** khi $I^m = 0$ với một $m \geq 1$ nào đó, trong đó $I^m$ là tập các tổng của các tích $x_1 \cdots x_m$ với mọi $x_i \in I$.
 :::
 
+::: lean def:jrad-nil-ideal
+:::
+
 Một iđêan trái lũy linh là nil, vì $x^m \in I^m$. Điều ngược lại sai. Trong $R = k[x_1, x_2, \dots]/(x_1^2, x_2^3, x_3^4, \dots)$, cho $I$ là iđêan sinh bởi các $x_i$. Mỗi phần tử của $I$ là một đa thức theo hữu hạn phần tử lũy linh giao hoán với nhau, có hệ số tự do $0$, nên nó lũy linh. Nhưng $x_n^n \neq 0$ nằm trong $I^n$, nên $I^n \neq 0$ với mỗi $n$.
 
 ::: proposition prop:jrad-nil-in-radical (Các iđêan nil nằm trong căn)
@@ -20,6 +23,9 @@ Mỗi iđêan trái nil $I$ của $R$ nằm trong $J(R)$.
 
 ::: proof
 Cho $x \in I$ và $r \in R$. Khi đó $rx \in I$ lũy linh, nên $1 - rx$ khả nghịch theo @prop:jrad-unit-criterion. Theo @thm:jrad-characterizations, $x \in J(R)$.
+:::
+
+::: lean prop:jrad-nil-in-radical
 :::
 
 Trong một vành giao hoán, các phần tử lũy linh tạo thành một iđêan, nên chúng nằm trong $J(R)$.

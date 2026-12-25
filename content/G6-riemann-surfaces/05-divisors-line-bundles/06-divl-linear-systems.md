@@ -62,7 +62,7 @@ Let $X$ be the surface $y^2 = x^5 - 1$. The basis $1, x$ of $L(2 \infty)$ gives 
 
 ## The torus as a cubic curve
 
-::: proposition prop:divl-torus-cubic (The torus is a smooth plane cubic)
+::: proposition prop:divl-torus-cubic (The torus is a smooth plane cubic) {lean="none: this library has not stated the embedding of the torus as a cubic curve yet"}
 Let $X = \mathbb{C}/\Lambda$, and let $g_2, g_3$ be the invariants of $\Lambda$. The basis $\wp, \wp', 1$ of $L(3 [0])$ gives the map
 $$ \varphi(z) = (\wp(z) : \wp'(z) : 1) , \qquad \varphi(0) = (0 : 1 : 0) . $$ {#eq:divl-torus-cubic}
 It is an embedding of $X$ into $\mathbb{P}^2$. Its image is the smooth projective plane curve
@@ -80,9 +80,6 @@ This gives $\varphi(0) = (0 : 1 : 0)$.
 *Immersion.* At $[0]$ the quotient $\wp/\wp'$ has the derivative $- \frac{1}{2}$ by @eq:divl-cubic-at-zero. At $z \notin \Lambda$ we need $\wp'(z) \neq 0$ or $\wp''(z) \neq 0$. By @prop:ell-distinct-roots the zeros of $\wp'$, the half periods, are simple. So $\wp'' \neq 0$ there.
 
 *Smoothness.* Let $F = Y^2 Z - 4 X^3 + g_2 X Z^2 + g_3 Z^3$. At $(0 : 1 : 0)$, $F_Z = Y^2 = 1$. At a point with $Z = 1$ and $F_X = F_Y = 0$ we would have $y = 0$ and $12 x^2 = g_2$, so $x$ would be a multiple root of $4x^3 - g_2 x - g_3$. This polynomial has distinct roots by @prop:ell-distinct-roots. So $E$ is smooth. As the image of $X$ it is connected, so it is a compact Riemann surface by @thm:rsurf-projective-curve. On $E$ one of the quotients of coordinates is a chart near each point. So $\varphi \colon X \to E$ is holomorphic, and a bijective holomorphic map has a holomorphic inverse by @thm:rsurf-local-normal-form.
-:::
-
-::: lean prop:divl-torus-cubic
 :::
 
 Here the hyperplanes are lines. By part 3 of @thm:divl-linear-system-map the line $\alpha X + \beta Y + \gamma Z = 0$ meets $E$ in the three points of an effective divisor $[a] + [b] + [c] \sim 3 [0]$, repetitions allowed. By @prop:divl-torus-classes this says that $a + b + c = 0$. So three points of $E$ lie on a line exactly when their sum on the torus is $0$ (@fig:divl-cubic). This is the chord construction of the group law in N5, now read from a linear system. A line through $(0 : 1 : 0)$ other than $Z = 0$ is vertical, and it is the case $c = 0$, $b = -a$. The line $Z = 0$ is the case $a = b = c = 0$.

@@ -54,8 +54,9 @@ for e, f in itertools.combinations(EDGES, 2):
     assert not meets(e, f), (e, f)
 
 ALT = ("A tree drawn in the plane. From a centre dot marked 1, four edges go right, up, left and down. From the end "
-       "of each, three shorter edges go on in the three other directions, and so on four times, each step half as "
-       "long as the one before. Horizontal edges are marked a and vertical edges b.")
+       "of each, three shorter edges go on in the three other directions, and so on, with four levels of edges in "
+       "all, each half as long as the one before. Horizontal edges are coloured and vertical edges black. The ends "
+       "of the first four edges are marked a, b, a inverse and b inverse.")
 
 
 @figure("g5-svk-cayley-tree", size=(FULL * 0.55, 2.6), alt=ALT)

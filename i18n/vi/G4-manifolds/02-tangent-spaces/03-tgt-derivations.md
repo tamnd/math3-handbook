@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm tại một điểm
 source: content/G4-manifolds/02-tangent-spaces/03-tgt-derivations.md
-source_hash: "0418dfc5"
+source_hash: "5acd5c74"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,12 +17,18 @@ Cho $M$ là một đa tạp trơn và $p \in M$. Một **đạo hàm tại một
 $$ v(fg) = f(p) \, v(g) + g(p) \, v(f) \qquad \text{với mọi } f, g \in C^\infty(M) . $$ {#eq:tgt-leibniz}
 :::
 
+::: lean def:tgt-derivation
+:::
+
 Đẳng thức @eq:tgt-leibniz là quy tắc tích, hay quy tắc Leibniz, tại $p$. Các giá trị của $f$ và $g$ chỉ tham gia tại một điểm $p$.
 
 ::: definition def:tgt-tangent-space (Không gian tiếp xúc)
 Tập các đạo hàm tại $p$ là **không gian tiếp xúc của đa tạp** $M$ tại $p$, ký hiệu $T_pM$. Nó là một không gian vectơ với
 $$ (v + w)(f) = v(f) + w(f) , \qquad (cv)(f) = c \, v(f) . $$
 Một phần tử của $T_pM$ là một **vectơ tiếp xúc** của $M$ tại $p$.
+:::
+
+::: lean def:tgt-tangent-space
 :::
 
 Tổng của hai đạo hàm tại $p$ lại là một đạo hàm tại $p$, vì cả hai vế của @eq:tgt-leibniz đều tuyến tính theo $v$. Vậy $T_pM$ là một không gian con của không gian đối ngẫu của $C^\infty(M)$, một không gian vô hạn chiều. Định lý của mục này nói rằng $T_pM$ có số chiều $n$ với mỗi đa tạp $n$ chiều.
@@ -47,6 +53,9 @@ Cho $v \in T_pM$. Khi đó $v(c) = 0$ với mọi hàm hằng $c$. Nếu $f(p) =
 Theo @eq:tgt-leibniz với $f = g = 1$, ta có $v(1) = v(1 \cdot 1) = 1 \cdot v(1) + 1 \cdot v(1) = 2v(1)$. Vậy $v(1) = 0$, và $v(c) = c \, v(1) = 0$ theo tính tuyến tính. Nếu $f(p) = g(p) = 0$ thì cả hai số hạng ở vế phải của @eq:tgt-leibniz đều bằng không.
 :::
 
+::: lean prop:tgt-constants
+:::
+
 ## Đạo hàm tại một điểm có tính địa phương
 
 Một đạo hàm tại một điểm được định nghĩa trên các hàm xác định trên toàn $M$. Ta mong rằng nó chỉ phụ thuộc vào các giá trị của $f$ gần $p$. Để chứng minh điều này, ta cần các hàm bằng $1$ gần $p$ và bằng $0$ ở xa $p$. Chương 4 nghiên cứu kỹ các hàm bướu này; ở đây ta dựng hàm mà ta cần.
@@ -61,6 +70,9 @@ Cho $W$ là một lân cận mở của một điểm $p$ của $M$. Tồn tại
 Lấy một bản đồ trơn $(U, \varphi)$ tại $p$ với $U \subseteq W$ và $\varphi(p) = \mathbf{0}$, và một $r > 0$ sao cho hình cầu đóng $\bar{B}_{2r}$ tâm $\mathbf{0}$ nằm trong $\varphi(U)$. Hàm
 $$ b(\mathbf{x}) = H\Big( \frac{4r^2 - \lVert \mathbf{x} \rVert^2}{3r^2} \Big) $$
 trơn trên $\mathbb{R}^n$, bằng $1$ khi $\lVert \mathbf{x} \rVert \le r$ và bằng $0$ khi $\lVert \mathbf{x} \rVert \ge 2r$. Đặt $\beta = b \circ \varphi$ trên $U$ và $\beta = 0$ bên ngoài $U$. Tập $K = \varphi^{-1}(\bar{B}_{2r})$ compact, vì nó là ảnh của một tập compact qua ánh xạ liên tục $\varphi^{-1}$. Vì $M$ Hausdorff nên $K$ đóng. Trên tập mở $U$, $\beta$ trơn vì nó là hợp của $b$ và bản đồ. Trên tập mở $M \setminus K$, $\beta = 0$. Hai tập mở này phủ $M$, nên $\beta$ trơn. Nó bằng $1$ trên tập mở $\varphi^{-1}(B_r)$ chứa $p$.
+:::
+
+::: lean lem:tgt-bump
 :::
 
 Đây là chỗ điều kiện Hausdorff của đa tạp có ý nghĩa cho giải tích. Trên đường thẳng có hai gốc, một hàm bướu tại một gốc không thể triệt tiêu gần gốc kia, và chứng minh không còn đúng.

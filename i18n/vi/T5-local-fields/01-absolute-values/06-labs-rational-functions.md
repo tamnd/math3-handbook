@@ -1,7 +1,7 @@
 ---
 title: "Các chỗ của k(t)"
 source: content/T5-local-fields/01-absolute-values/06-labs-rational-functions.md
-source_hash: "c480dd9c"
+source_hash: "2d4586c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Cho $k$ là một trường, và cho $\lvert f \rvert$ là một giá trị tuy�
 2. $\lvert f \rvert$ tương đương với $\lvert f \rvert_\infty$.
 
 Trường thặng dư là $k[t]/(P)$ trong trường hợp thứ nhất và là $k$ trong trường hợp thứ hai.
+:::
+
+::: lean thm:labs-rational-places
 :::
 
 Kế hoạch giống như của định lý Ostrowski. Nếu $t$ không lớn thì các đa thức nhỏ tạo thành một iđêan nguyên tố, và iđêan này cho $P$. Nếu $t$ lớn thì hạng tử bậc cao nhất quyết định độ lớn, và ta ở vô cực.
@@ -65,7 +68,7 @@ Vì sao nhiều điểm lại cho một chỗ? Gọi $\alpha$ và $\alpha + 1$ l
 
 ## Công thức tích
 
-::: proposition prop:labs-product-formula (Công thức tích cho $k(t)$)
+::: proposition prop:labs-product-formula (Công thức tích cho $k(t)$) {lean="none: thư viện này chỉ có công thức cho các đa thức, không có cho các hàm hữu tỉ"}
 Cho $f \in k(t)^\times$. Khi đó $\operatorname{ord}_P(f) = 0$ với mọi $P$ trừ hữu hạn đa thức, và
 $$ \operatorname{ord}_\infty(f) + \sum_P \deg(P)\operatorname{ord}_P(f) = 0 , \qquad \text{tức là} \qquad \lvert f \rvert_\infty \cdot \prod_P \lvert f \rvert_P = 1 . $$ {#eq:labs-product-formula}
 Ở đây $P$ chạy qua các đa thức bất khả quy có hệ số cao nhất 1 trong $k[t]$.

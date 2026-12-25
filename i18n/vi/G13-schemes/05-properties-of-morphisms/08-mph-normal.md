@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ chuẩn tắc và phép chuẩn hóa"
 source: content/G13-schemes/05-properties-of-morphisms/08-mph-normal.md
-source_hash: "26f0c924"
+source_hash: "c38ff18c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trên đường cong có điểm lùi $y^2 = x^3$ trên một trường $k$, th�
 
 ::: definition def:mph-normal (Lược đồ chuẩn tắc)
 Một lược đồ $X$ là một **lược đồ chuẩn tắc** nếu vành địa phương $\mathcal{O}_{X,x}$ là một miền đóng nguyên với mỗi $x \in X$.
+:::
+
+::: lean def:mph-normal
 :::
 
 ::: proposition prop:mph-normal-affine (Lược đồ chuẩn tắc trên các mảnh afin) {lean="none: chứng minh dài và được để lại cho một lượt sau"}

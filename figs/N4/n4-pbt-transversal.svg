@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="160.13pt" viewBox="0 0 302.5 160.13">
 <!-- figure n4-pbt-transversal from figs/N4/n4-pbt-transversal.py, function transversal; fig:pbt-transversal -->
-<metadata id="m3-figure">{"name": "n4-pbt-transversal", "source": "figs/N4/n4-pbt-transversal.py", "function": "transversal", "labels": ["fig:pbt-transversal"], "sha256": "6be47bbf34b3d96a9053b3bfe4d127cedfb78aa003737a46707aecccbabf72bf", "alt": "Two panels. Left: an accent segment slanting up to the right, with short grey arrows at seven of its points all pointing down and to the right across it, and seven grey curves crossing it in the same direction. Right: a grey orbit spirals out clockwise from near the origin, and accent dots mark where it crosses the positive horizontal axis, further out each time."}</metadata>
+<metadata id="m3-figure">{"name": "n4-pbt-transversal", "source": "figs/N4/n4-pbt-transversal.py", "function": "transversal", "labels": ["fig:pbt-transversal"], "sha256": "c3ab381905fced6033ddc4a5b63b7510f5dc9035ff9c735518400d9dceeda72b", "alt": "Two panels. Left: an accent segment slanting up to the right, with short black arrows at seven of its points all pointing down and to the right across it, and seven grey curves crossing it in the same direction. Right: a grey orbit spirals out clockwise from near the origin, and accent dots mark where it crosses the positive horizontal axis, further out each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

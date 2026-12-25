@@ -1,7 +1,7 @@
 ---
 title: Tích tensor của các đại số
 source: content/A6-modules/05-tensor-modules/06-tnsm-algebras.md
-source_hash: "aa42c062"
+source_hash: "bdf38368"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:tnsm-algebra (Đại số trên một vành giao hoán)
 Cho $R$ là một vành giao hoán. Một **đại số trên một vành** $R$, hay một **$R$-đại số**, là một vành $A$ cùng một đồng cấu vành $\iota : R \to A$ có ảnh nằm trong tâm của $A$: $\iota(r)a = a\iota(r)$ với mọi $r \in R$ và $a \in A$. Một đồng cấu $R$-đại số $A \to B$ là một đồng cấu vành $f$ với $f(\iota_A(r)) = \iota_B(r)$ với mọi $r$.
+:::
+
+::: lean def:tnsm-algebra
 :::
 
 Một $R$-đại số $A$ là một $R$-môđun với $ra = \iota(r)a$, có phép nhân $R$-song tuyến tính, vì $\iota(r)$ nằm trong tâm. Ngược lại, một $R$-môđun có một phép nhân song tuyến tính kết hợp và một phần tử đơn vị $1$ là một $R$-đại số, với $\iota(r) = r1$.
@@ -40,6 +43,9 @@ $$ h\bigl((a \otimes b)(a' \otimes b')\bigr) = f(aa')g(bb') = f(a)g(b) \cdot f(a
 Theo tính song tuyến tính, $h(ww') = h(w)h(w')$ ở mọi nơi, và $h(1 \otimes 1) = 1$. Mọi $h$ như vậy đều thỏa $h(a \otimes b) = h(a \otimes 1)h(1 \otimes b) = f(a)g(b)$, nên $h$ là duy nhất.
 :::
 
+::: lean thm:tnsm-algebra
+:::
+
 Phép đổi vành cơ sở $S \otimes_R A$ của một $R$-đại số $A$ là một $S$-đại số, như với $\mathbb{Z}[i]/(p)$ trong @ex:tnsm-gaussian-mod-p.
 
 ::: example ex:tnsm-polynomials (Hai vành đa thức)
@@ -62,6 +68,9 @@ $$ \kappa\bigl((A \otimes B)(C \otimes D)\bigr) = \kappa(AC \otimes BD) = AC \ot
 nên $\kappa$ bảo toàn phép nhân theo tính song tuyến tính, và $\kappa(I_m \otimes I_n) = I_{mn}$. Theo @def:tp-kronecker, $\kappa(E_{ij} \otimes E_{kl})$ là ma trận đơn vị cơ sở ở hàng $(i - 1)n + k$ và cột $(j - 1)n + l$. Cách này cho mỗi ma trận đơn vị cơ sở của $M_{mn}(k)$ đúng một lần, nên $\kappa$ biến cơ sở $E_{ij} \otimes E_{kl}$ của miền nguồn (@thm:tnsm-free) thành một cơ sở.
 :::
 
+::: lean prop:tnsm-matrix-algebras
+:::
+
 Chẳng hạn, $(E_{12} \otimes E_{21})(E_{21} \otimes E_{11}) = E_{11} \otimes E_{21}$. Trong @fig:tnsm-kronecker, đẳng thức này đọc là $E_{23}E_{31} = E_{21}$ trong $M_4(k)$.
 
 ::: figure fig:tnsm-kronecker {fig=a6-tnsm-kronecker width=0.8}
@@ -82,6 +91,9 @@ là các phần tử lũy đẳng với $e_1 + e_2 = 1 \otimes 1$ và $e_1e_2 = 
 Các ánh xạ $f(z) = (z, z)$ và $g(w) = (w, \bar w)$ là các đồng cấu $\mathbb{R}$-đại số, nên phần 3 của @thm:tnsm-algebra làm cho $\psi(z \otimes w) = f(z)g(w)$ là một đồng cấu. Trên cơ sở thực, nó cho
 $$ \psi(1 \otimes 1) = (1, 1), \quad \psi(1 \otimes i) = (i, -i), \quad \psi(i \otimes 1) = (i, i), \quad \psi(i \otimes i) = (-1, 1) . $$
 Một nửa hiệu và một nửa tổng của giá trị đầu và giá trị cuối cho $\psi(e_1) = (1, 0)$ và $\psi(e_2) = (0, 1)$. Tương tự, hai giá trị ở giữa cho $(i, 0)$ và $(0, i)$. Vậy $\psi$ là toàn ánh, do đó là một đẳng cấu, vì cả hai vế đều có số chiều $4$ trên $\mathbb{R}$. Khi đó $e_1$ và $e_2$ có các tính chất đã nêu, vì ảnh của chúng có các tính chất đó.
+:::
+
+::: lean prop:tnsm-cc
 :::
 
 @fig:tnsm-cc cho thấy hai tọa độ của $\psi$. Vì $\psi$ là một đẳng cấu vành lên $\mathbb{C} \times \mathbb{C}$ nên $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ có ước của không: $(i \otimes 1 - 1 \otimes i)(i \otimes 1 + 1 \otimes i) = -1 \otimes 1 + 1 \otimes 1 = 0$.

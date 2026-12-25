@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/09-line-bundles-and-divisors/exercises.md
-source_hash: "61d1f6f3"
+source_hash: "095c8561"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Cho $k = \mathbb{F}_p$, và cho $f, g \in k[t]$ là các đa thức khác không
 
 ::: exercise exr:lbd-lean {level=2 lean=true}
 Phát biểu và chứng minh trong Lean rằng $v(ab) = v(a) + v(b)$ với cấp $v$ của một vành định giá rời rạc, trong đó giá trị tại $0$ là $\infty$.
+:::
+
+::: lean exr:lbd-lean
 :::
 
 ::: exercise exr:lbd-cone-n {level=3}

@@ -16,7 +16,7 @@ EPS = 0.2
 assert sum(1 for r in PTS if 1 / r.denominator > EPS) == 7
 
 
-@figure("n1-thomae", size=(WIDE, 2.4), aspect="auto", alt="Dots that form a pattern like popcorn: one dot at height 1 at each end, one at height one half in the middle, two at height one third, and many small dots near the x-axis.")
+@figure("n1-thomae", size=(WIDE, 2.4), aspect="auto", alt="Dots that form a pattern like popcorn: one dot at height 1 at each end, one at height one half in the middle, two at height one third, two at height one quarter, and many small dots below them, crowding toward the x-axis. A dashed line at the height epsilon has only the seven large dots above it.")
 def thomae(c):
     c.axes(0, 1.05, 0, 1.1, xlabel="x", ylabel="y", xticks=[0.25, 0.5, 0.75, 1],
            xticklabels=[r"$\tfrac14$", r"$\tfrac12$", r"$\tfrac34$", "1"], yticks=[EPS, 0.5, 1],

@@ -1,20 +1,17 @@
 ---
 title: "Phép nhúng lôgarit"
 source: content/T2-algebraic-number-theory/07-unit-theorem/02-unth-log.md
-source_hash: "9ee5b7aa"
+source_hash: "bd4d9386"
 translator: agent
 reviewed_by: ""
 ---
 
 Như trong @def:geon-embedding, cho $\sigma_1, \dots, \sigma_{r_1}$ là các phép nhúng thực của $K$, và cho $\sigma_{r_1+1}, \dots, \sigma_{r_1+r_2}$ là các phép nhúng phức, mỗi cặp lấy một. Theo @eq:geon-norm, chuẩn của $\alpha$ là, sai khác dấu, tích của các $\lvert\sigma_i(\alpha)\rvert$, trong đó giá trị tuyệt đối của một phép nhúng phức xuất hiện hai lần. Ta đưa nhân tử $2$ này vào định nghĩa.
 
-::: definition def:unth-log (Phép nhúng lôgarit)
+::: definition def:unth-log (Phép nhúng lôgarit) {lean="none: Mathlib chỉ có ánh xạ logarit trên các đơn vị, và bỏ đi một tọa độ"}
 Ta gọi **phép nhúng lôgarit** của $K$ là ánh xạ $\operatorname{Log}_K \colon K^{\times} \to \mathbb{R}^{r_1+r_2}$ với
 $$ \operatorname{Log}_K(\alpha) = \bigl( e_1\log\lvert\sigma_1(\alpha)\rvert, \dots, e_{r_1+r_2}\log\lvert\sigma_{r_1+r_2}(\alpha)\rvert \bigr) , $$
 trong đó $e_i = 1$ với một phép nhúng thực $\sigma_i$ và $e_i = 2$ với một phép nhúng phức.
-:::
-
-::: lean def:unth-log
 :::
 
 Ánh xạ này biến tích thành tổng: $\operatorname{Log}_K(\alpha\beta) = \operatorname{Log}_K(\alpha) + \operatorname{Log}_K(\beta)$. Nó không phụ thuộc vào cách chọn trong mỗi cặp, vì $\lvert\bar z\rvert = \lvert z\rvert$. Tên “phép nhúng” là theo truyền thống, nhưng ánh xạ không đơn ánh: $\alpha$ và $-\alpha$ có cùng ảnh. Theo @eq:geon-norm, tổng các tọa độ của $\operatorname{Log}_K(\alpha)$ là $\log\lvert\operatorname{N}(\alpha)\rvert$. Với một phần tử khả nghịch, tổng này là $0$. Vậy các phần tử khả nghịch đi vào

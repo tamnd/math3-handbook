@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.69pt" height="118.83pt" viewBox="0 0 358.69 118.83">
 <!-- figure g6-hodg-bump from figs/G6/g6-hodg-bump.py, function plot; fig:hodg-bump -->
-<metadata id="m3-figure">{"name": "g6-hodg-bump", "source": "figs/G6/g6-hodg-bump.py", "function": "plot", "labels": ["fig:hodg-bump"], "sha256": "1a64f4a1af7cda195991c71e6cab57de645183ed826799bf5d5db80a81da9cb8", "alt": "Three graphs over the same interval. (a) A curve with a low and a high peak on the two sides of p, equal to 0 near both ends. (b) A smooth wave of small height. (c) The difference: the same two peaks, and then a smooth descent to 0 at the ends."}</metadata>
+<metadata id="m3-figure">{"name": "g6-hodg-bump", "source": "figs/G6/g6-hodg-bump.py", "function": "plot", "labels": ["fig:hodg-bump"], "sha256": "62ef834d19f8e220e59242f3b20726843eb08853fc0ab943fa70f5da6ae4a53d", "alt": "Three graphs over the same interval. (a) A curve with a deep valley on the left of 0 and an equally high peak on the right, equal to 0 near both ends. (b) A smooth wave of small height. (c) The difference: almost the same valley and peak, and then a smooth return to 0 at the ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

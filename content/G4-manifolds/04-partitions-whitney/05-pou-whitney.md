@@ -24,6 +24,9 @@ $F$ is an immersion. Let $p \in V_i$. Near $p$ the function $\rho_i$ is $1$, so 
 Finally, $M$ is compact and $\mathbb{R}^N$ is Hausdorff, so the continuous injection $F$ is a homeomorphism onto its image by @thm:tcpt-homeomorphism. So $F$ is a smooth embedding.
 :::
 
+::: lean prop:pou-compact-embedding
+:::
+
 This is the proof of @thm:ury-manifold-embedding in G1, with smooth bump functions. The bound $N = k(n + 1)$ depends on the number of charts. For $S^2$ with its two stereographic charts it gives $N = 6$, while $S^2$ sits in $\mathbb{R}^3$.
 
 ## Projections that keep an embedding

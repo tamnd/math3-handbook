@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.5pt" height="104.15pt" viewBox="0 0 301.5 104.15">
 <!-- figure n1-dirichlet from figs/N1/n1-dirichlet.py, function dirichlet; fig:cont-dirichlet -->
-<metadata id="m3-figure">{"name": "n1-dirichlet", "source": "figs/N1/n1-dirichlet.py", "function": "dirichlet", "labels": ["fig:cont-dirichlet"], "sha256": "f89832b50e497416bef0ce1d0d451026da796dd0e4b1c733578da9418f327aa4", "alt": "Many small dots on the line y = 1 and many small dots on the line y = 0, above the interval from 0 to 1."}</metadata>
+<metadata id="m3-figure">{"name": "n1-dirichlet", "source": "figs/N1/n1-dirichlet.py", "function": "dirichlet", "labels": ["fig:cont-dirichlet"], "sha256": "e0ea2ca9d7fc4b136d75455d0a1ebd3aab8dfce3f3076141ae7b31cae9697cce", "alt": "Many small dots on the line y = 1, with the label x rational, and many small dots on the line y = 0, with the label x irrational, above the interval from 0 to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

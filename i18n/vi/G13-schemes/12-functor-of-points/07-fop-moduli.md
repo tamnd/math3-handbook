@@ -1,7 +1,7 @@
 ---
 title: "Các họ như hàm tử"
 source: content/G13-schemes/12-functor-of-points/07-fop-moduli.md
-source_hash: "1bd832c7"
+source_hash: "062e3251"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ Cho $T = \mathbb{P}^1_k$ với phủ $T = U_0 \cup U_1$ của nó, và $\mathcal
 
 ::: definition def:fop-moduli (Không gian moduli mịn)
 Cho $F$ là một hàm tử gửi một lược đồ $T$ đến tập các lớp đẳng cấu của các họ trên $T$ gồm một loại đối tượng nào đó. Một lược đồ $M$ cùng với một đẳng cấu $h_M \cong F$ là một **không gian moduli mịn** cho các đối tượng này. Họ trên $M$ ứng với $\operatorname{id}_M$ là *họ phổ dụng*.
+:::
+
+::: lean def:fop-moduli
 :::
 
 Theo bổ đề Yoneda, mỗi họ trên $T$ là kéo lùi của họ phổ dụng theo đúng một cấu xạ $T \to M$. Các lược đồ Grassmann, các không gian xạ ảnh và các lược đồ Hilbert là các không gian moduli mịn. Các đối tượng của chúng là các đối tượng con của một đối tượng cố định, hoặc các thương, và các đối tượng như vậy không có tự đẳng cấu.

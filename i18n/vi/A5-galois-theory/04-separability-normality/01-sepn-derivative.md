@@ -1,7 +1,7 @@
 ---
 title: Nghiệm bội và đạo hàm
 source: content/A5-galois-theory/04-separability-normality/01-sepn-derivative.md
-source_hash: "83a616eb"
+source_hash: "015786bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong N1, đạo hàm của $x^n$ là $nx^{n-1}$, tìm được như giới hạ
 Cho $K$ là một trường và $f = a_0 + a_1x + a_2x^2 + \dots + a_nx^n \in K[x]$. **Đạo hàm hình thức** của $f$ là
 $$ f' = a_1 + 2a_2x + 3a_3x^2 + \dots + na_nx^{n-1} \in K[x] . $$
 Ở đây $ia_i$ nghĩa là $a_i + \dots + a_i$ với $i$ số hạng, tức tích của $a_i$ với phần tử $i \cdot 1$ của $K$.
+:::
+
+::: lean def:sepn-formal-derivative
 :::
 
 Trên $\mathbb{R}$, đây là đạo hàm của N1, theo quy tắc lũy thừa và tính tuyến tính. Chương 6 của A4 đã dùng cùng định nghĩa này và viết $Df$ (@lem:irrt-squarefree). Đạo hàm hình thức không cần giới hạn, nên nó dùng được trên $\mathbb{F}_p$, nơi giới hạn không có nghĩa gì.
@@ -29,6 +32,9 @@ Cho $f, g \in K[x]$, $c \in K$ và $n \geq 1$. Khi đó
 
 ::: proof
 Phần 1 và 4 suy ra từ định nghĩa, từng hệ số một. Cả hai vế của phần 2 tuyến tính theo $f$ khi cố định $g$, và tuyến tính theo $g$ khi cố định $f$. Vậy chỉ cần kiểm tra phần 2 với $f = x^i$ và $g = x^j$. Vế trái là $(i + j)x^{i+j-1}$. Vế phải là $ix^{i-1}x^j + x^ijx^{j-1}$, cũng bằng vậy. Phần 3 suy ra từ phần 2 bằng quy nạp theo $n$: $(f^{n+1})' = (f^n)'f + f^nf' = nf^{n-1}f'f + f^nf' = (n + 1)f^nf'$.
+:::
+
+::: lean prop:sepn-derivative-rules
 :::
 
 Một số quy tắc của giải tích còn đúng, một số thì không. Bậc của $f'$ là $\deg f - 1$ trong đặc số 0, vì hệ số cao nhất $na_n$ khác 0. Trong đặc số $p$, nhân tử $n$ có thể bằng 0.
@@ -60,6 +66,9 @@ Nếu $m = 1$ thì $f'(\alpha) = g(\alpha) \neq 0$. Nếu $m \geq 2$, nhân tử
 3. Theo @thm:splf-existence, có một mở rộng $L$ mà trên đó $f$ phân rã. Nếu $\alpha$ là một nghiệm bội trong một mở rộng nào đó, thì theo phần 1, $x - \alpha$ chia hết $f$ và $f'$, nên nó chia hết $d$, và $d \neq 1$. Nếu $d \neq 1$, thì $d$ chia hết $f$, nên $d$ phân rã trên $L$ (@prop:splf-split-factors). Mỗi nghiệm của $d$ là một nghiệm của $f$ và của $f'$, do đó là một nghiệm bội theo phần 1. Cùng lập luận đó cho thấy các nghiệm bội chính là các nghiệm của $d$.
 
 4. Trong công thức của $f'$, nhân tử thứ hai có giá trị $m\,g(\alpha)$ tại $\alpha$. Trong đặc số 0, giá trị này khác 0. Vậy $(x - \alpha)^{m-1}$ chia hết $f'$ còn $(x - \alpha)^m$ thì không.
+:::
+
+::: lean thm:sepn-multiple-root
 :::
 
 Phần 2 là điều làm cho định lý hữu ích. Để biết $f$ có nghiệm bội hay không, ta không bao giờ phải rời khỏi $K[x]$: thuật toán Euclid trên $f$ và $f'$ trả lời câu hỏi mà không cần có trong tay nghiệm nào.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.14pt" height="161pt" viewBox="0 0 378.14 161">
 <!-- figure g12-gliea-coset from figs/G12/g12-gliea-coset.py, function coset; fig:gliea-coset -->
-<metadata id="m3-figure">{"name": "g12-gliea-coset", "source": "figs/G12/g12-gliea-coset.py", "function": "coset", "labels": ["fig:gliea-coset"], "sha256": "6397a2723df98daa8256449b6ac8ae9c14d16b38fca71d6aca2fe12f987789a9", "alt": "On the left seven rings. The inner one is a short arc at the right, each next one is longer, and the outer one is a whole circle. On the right two circles: the left one is solid with the point e, the right one is dashed."}</metadata>
+<metadata id="m3-figure">{"name": "g12-gliea-coset", "source": "figs/G12/g12-gliea-coset.py", "function": "coset", "labels": ["fig:gliea-coset"], "sha256": "4f0dcfee6870ea5c844f6e4339cafc6a28d2c67e7d873219f1191566be609190", "alt": "On the left seven rings. The inner one is a short arc at the right, each next one is longer, and the outer one is a whole circle. On the right two circles: the left one is solid with the point e in the middle of a thick arc U, the right one is dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

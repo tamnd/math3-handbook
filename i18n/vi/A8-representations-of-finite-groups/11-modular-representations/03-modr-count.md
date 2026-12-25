@@ -1,7 +1,7 @@
 ---
 title: "Phép đếm của Brauer"
 source: content/A8-representations-of-finite-groups/11-modular-representations/03-modr-count.md
-source_hash: "34356e17"
+source_hash: "dc14b30e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trên $\mathbb{C}$, số biểu diễn bất khả quy bằng số lớp (@thm:c
 
 ::: definition def:modr-p-regular (Phần tử p-chính quy)
 Cho $p$ là một số nguyên tố. Một phần tử $g \in G$ là một **phần tử p-chính quy** nếu $p$ không chia hết cấp của nó. Một lớp là $p$-chính quy nếu mọi phần tử của nó đều như vậy.
+:::
+
+::: lean def:modr-p-regular
 :::
 
 Mỗi $g$ là một tích $g = g_pg_{p'}$ của các lũy thừa giao hoán của $g$, trong đó cấp của $g_p$ là một lũy thừa của $p$ và $g_{p'}$ là $p$-chính quy. Thật vậy, cho $g$ có cấp $p^bc$ với $p \nmid c$, và lấy các số nguyên $u, v$ với $up^b + vc = 1$. Đặt $g_{p'} = g^{up^b}$ và $g_p = g^{vc}$.

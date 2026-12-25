@@ -11,6 +11,9 @@ Let $\mathcal{T}$ and $\mathcal{T}'$ be triangulated categories.
 2. A **triangulated functor** is an additive functor $F\colon \mathcal{T} \to \mathcal{T}'$ with a natural isomorphism $\varphi_X\colon F(X[1]) \to F(X)[1]$, such that $(Fu,\ Fv,\ \varphi_X \circ Fw)$ is distinguished for each distinguished triangle $(u, v, w)$.
 :::
 
+::: lean def:tria-homological
+:::
+
 By TR2 a homological functor gives a long exact sequence
 $$ \cdots \to H(X[n]) \to H(Y[n]) \to H(Z[n]) \to H(X[n+1]) \to \cdots . $$ {#eq:tria-homological}
 The functors $\operatorname{Hom}(W, -)$ are homological by @prop:tria-long-exact. The functor $H^0$ on $\mathsf{K}(\mathcal{A})$ is homological by @prop:lexh-cone-sequence, for an abelian category $\mathcal{A}$, and $H^0(C[n]) = H^n(C)$. An additive functor $F\colon \mathcal{A} \to \mathcal{B}$ gives a triangulated functor $\mathsf{K}(\mathcal{A}) \to \mathsf{K}(\mathcal{B})$ with $\varphi = 1$, because it sends cones to cones. It need not be exact.
@@ -42,6 +45,9 @@ $$ (Gu, v', w') \longrightarrow (Gu,\ Gv,\ \psi_X G(w)) . $$
 We show that $c^\flat$ is an isomorphism. Apply $\operatorname{Hom}(S, -)$. The first triangle gives an exact sequence. By the adjunction and $\psi$ the second one gives the sequence @eq:tria-hom-out for $W = FS$ and the triangle $(u, v, w)$. It is exact too. By the five lemma $\operatorname{Hom}(S, c^\flat)$ is bijective for each $S$, so $c^\flat$ is an isomorphism. By TR1 the second triangle is distinguished.
 
 The opposite category of a triangulated category is triangulated, with the inverse shift. So the statement for a left adjoint follows.
+:::
+
+::: lean thm:tria-adjoint
 :::
 
 ## Compact objects

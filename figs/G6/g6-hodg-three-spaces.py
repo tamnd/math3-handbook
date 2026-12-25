@@ -19,9 +19,9 @@ def pr(p):
     return (p[0] - 0.62 * p[1], p[2] - 0.5 * p[1])
 
 
-ALT = ("Three axes from one point 0: E to the right, the space of harmonic forms upwards, and E star towards the lower "
-       "left. The plane of E and the harmonic forms is shaded and labelled closed. A vector omega ends at the corner of "
-       "a dashed box whose edges on the axes end at e, e star and h.")
+ALT = ("Three axes from one point 0: E to the right, the space of harmonic forms upwards, and E star towards the "
+       "lower left. The plane of E and the harmonic forms is shaded and labelled d omega = 0, the closed forms. A "
+       "vector omega ends at the corner of a dashed box whose edges on the axes end at e, e star and h.")
 
 
 @figure("g6-hodg-three-spaces", size=(FULL * 0.62, 2.3), alt=ALT)

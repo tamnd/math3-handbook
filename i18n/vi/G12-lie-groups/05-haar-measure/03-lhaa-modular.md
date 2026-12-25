@@ -1,7 +1,7 @@
 ---
 title: "Hàm modula"
 source: content/G12-lie-groups/05-haar-measure/03-lhaa-modular.md
-source_hash: "bf43b111"
+source_hash: "591f891b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho $g \in G$. Độ đo $A \mapsto \mu_G(Ag)$ bất biến trái, vì $(hA)g = 
 **Hàm modula** của một nhóm Lie $G$ là hàm $\Delta_G \colon G \to (0, \infty)$ với
 $$ \mu_G(Ag) = \Delta_G(g) \, \mu_G(A) $$ {#eq:lhaa-modular}
 với mọi tập Borel $A$. Nhóm $G$ là một **nhóm đơn modula** nếu $\Delta_G = 1$, tức là nếu $\mu_G$ cũng là một độ đo Haar phải.
+:::
+
+::: lean def:lhaa-modular
 :::
 
 Với hàm chỉ thị của $A$, ta có $1_A(xg^{-1}) = 1_{Ag}(x)$. Vậy với mỗi hàm Borel $f \ge 0$
@@ -70,6 +73,9 @@ Một nhóm Lie $G$ là đơn modula trong mỗi trường hợp sau:
 3\. Mỗi $\operatorname{ad} X$ là một ánh xạ lũy linh, nên vết của nó là $0$. Theo @eq:gliea-ad-exp, $\det\operatorname{Ad}(\exp X) = \det e^{\operatorname{ad} X} = e^{\operatorname{tr}\operatorname{ad} X} = 1$. Các phần tử $\exp X$ sinh ra nhóm liên thông $G$ (@lem:lgp-generated), và $\Delta_G$ là một đồng cấu.
 
 4\. Số phần tử của một tập bất biến từ cả hai phía.
+:::
+
+::: lean prop:lhaa-unimodular
 :::
 
 Trong phần 2, định thức của $\operatorname{Ad}(g)$ có thể là $-1$, như với một phép phản xạ $g$ trong $O(4)$. Trường hợp 3 sai nếu bỏ từ “liên thông”. Cho $G$ là nhóm các ánh xạ $x \mapsto 2^kx + b$ với $k \in \mathbb{Z}$ và $b \in \mathbb{R}$. Đại số Lie của nó là $\mathbb{R}$, và đại số này giao hoán. Ánh xạ $\operatorname{Ad}(2^k, b)$ là phép nhân với $2^k$, nên $\Delta_G(2^k, b) = 2^{-k}$.

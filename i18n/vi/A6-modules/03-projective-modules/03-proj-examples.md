@@ -1,7 +1,7 @@
 ---
 title: Các môđun xạ ảnh không tự do
 source: content/A6-modules/03-projective-modules/03-proj-examples.md
-source_hash: "0237201c"
+source_hash: "3584fba3"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Như các môđun trên $R = \mathbb{Z}/6$, các môđun con $3R = \{0, 3\} \con
 
 ::: proof
 Trong $R$, ta có $3^2 = 9 = 3$, $4^2 = 16 = 4$, $3 + 4 = 1$ và $3 \cdot 4 = 0$. Vậy $3$ là một lũy đẳng và $4 = 1 - 3$, và @eq:proj-ring-split cho $R = 3R \oplus 4R$, với cả hai hạng tử đều xạ ảnh. Một $R$-môđun tự do hạng $n$ có $6^n$ phần tử, còn $3R$ và $4R$ có $2$ và $3$ phần tử. Vậy chúng không tự do.
+:::
+
+::: lean prop:proj-crt-summands
 :::
 
 @fig:proj-crt cho thấy hai lũy đẳng này. Điều tương tự đúng cho mọi tích $R = R_1 \times R_2$ của hai vành khác không: iđêan trái $R_1 \times 0$ là xạ ảnh, và nó không tự do khi $R_1$ và $R_2$ hữu hạn, bằng cách đếm phần tử như trên.
@@ -52,6 +55,9 @@ Cho $R$ là một miền iđêan chính. Mọi $R$-môđun xạ ảnh hữu hạ
 
 ::: proof
 Cho $P$ là hữu hạn sinh và xạ ảnh. Theo @thm:proj-equivalent, $P$ là một hạng tử trực tiếp của một $R^n$ nào đó, nên nó là một môđun con của $R^n$. Một môđun con của $R^n$ trên một miền iđêan chính là tự do (@thm:snf-submodule-free).
+:::
+
+::: lean thm:proj-pid-free
 :::
 
 Vậy trên $\mathbb{Z}$, trên $k[x]$ và trên một trường, các môđun xạ ảnh hữu hạn sinh chính là các môđun tự do, và một môđun như $\mathbb{Z}/n$ với $n \geq 2$ không xạ ảnh. Định lý vẫn đúng khi bỏ điều kiện “hữu hạn sinh”, vì mọi môđun con của một môđun tự do bất kỳ trên một miền iđêan chính đều tự do, nhưng A4 chỉ chứng minh trường hợp hữu hạn. Các ví dụ ở trên cho thấy định lý có thể sai khi $R$ có lũy đẳng khác $0$ và $1$, chẳng hạn trong một tích các vành hay trong một vành ma trận. Mục tiếp theo chỉ ra rằng nó cũng sai với một miền nguyên không phải miền iđêan chính.

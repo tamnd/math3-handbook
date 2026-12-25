@@ -83,6 +83,9 @@ Give each of $64$ equal intervals of $[0, 1)$ a random value $1$ or $-1$, and le
 Let $\mu$ be a finite measure, $f$ a real integrable function with the mean $m$, and $c$ a real number. Prove in Lean that $\int |f - m| \, d\mu \le 2 \int |f - c| \, d\mu$. Is $\mu \ne 0$ needed?
 :::
 
+::: lean exr:hbm-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why the logarithm of a function with values between $1$ and $10^{100}$ can have a small seminorm in BMO, and what this says about the level sets.

@@ -1,7 +1,7 @@
 ---
 title: Dịch bệnh như các quá trình phân nhánh
 source: content/P4-stochastic-processes/08-branching-processes/07-brp-epidemics.md
-source_hash: "38c15667"
+source_hash: "5f5962e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,11 +42,8 @@ func ReedFrost(n int, p float64, rng *rand.Rand) int {
 ::: lean alg:brp-reed-frost
 :::
 
-::: definition def:brp-reproduction (Số sinh sản cơ bản)
+::: definition def:brp-reproduction (Số sinh sản cơ bản) {lean="none: thư viện này chỉ có công thức, chưa có số người bị lây trung bình"}
 Ta gọi số người trung bình mà một người đang nhiễm lây nhiễm, khi mọi người khác đều dễ nhiễm, là **số sinh sản cơ bản** $R_0$. Trong mô hình Reed-Frost, $R_0 = np$.
-:::
-
-::: lean def:brp-reproduction
 :::
 
 @fig:brp-epidemic cho thấy quy mô cuối cùng của 10 000 dịch bệnh mô phỏng với $n = 1000$. Với $R_0 = 0.8$, khoảng 97 phần trăm có nhiều nhất 25 ca, và dịch lớn nhất có 167 ca. Với $R_0 = 2$, một dịch bệnh hoặc ở dưới 25 ca, hoặc lây nhiễm cho khoảng 800 người. Không có gì nằm ở giữa.

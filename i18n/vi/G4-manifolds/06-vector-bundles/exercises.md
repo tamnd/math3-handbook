@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/06-vector-bundles/exercises.md
-source_hash: "224f50af"
+source_hash: "79ab74f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -130,4 +130,7 @@ example (B F : Type*) [TopologicalSpace B] [NormedAddCommGroup F] [NormedSpace �
     VectorBundle ℝ F (Bundle.Trivial B F) := by
   sorry
 ```
+:::
+
+::: lean exr:vbd-lean
 :::

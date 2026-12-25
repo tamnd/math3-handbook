@@ -22,7 +22,7 @@ The proof uses the fast growth only in the last step. Any sequence of roots of u
 
 So we complete once more. Is the completion algebraically closed, or must we start again? The next theorem says that the process ends here.
 
-::: theorem thm:lext-complex (Completion of an algebraically closed field)
+::: theorem thm:lext-complex (Completion of an algebraically closed field) {lean="none: this library has the statement only in characteristic zero"}
 Let $M$ be an algebraically closed field with a nonarchimedean absolute value. Then its completion $\hat M$ is algebraically closed.
 :::
 
@@ -34,6 +34,9 @@ So $\alpha$ is the limit of a sequence in $M$. The complete field $\hat M$ is cl
 
 ::: definition def:lext-complex (The field $\mathbb{C}_p$)
 The field $\mathbb{C}_p$ of **p-adic complex numbers** is the completion of $\bar{\mathbb{Q}}_p$ for its absolute value.
+:::
+
+::: lean def:lext-complex
 :::
 
 So $\mathbb{C}_p$ is complete and algebraically closed, and $\bar{\mathbb{Q}}_p$ is dense in it. It has the same value group and residue field as $\bar{\mathbb{Q}}_p$ (@prop:lcmp-invariants). The value group is $p^{\mathbb{Q}}$ and the residue field is $\bar{\mathbb{F}}_p$. @fig:lext-complex shows the three steps from $\mathbb{Q}$ to $\mathbb{C}_p$.

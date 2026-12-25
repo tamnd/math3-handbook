@@ -52,8 +52,8 @@ for x0 in X0S:
 BOX = (0.0, 4.6, 0.0, 6.2)
 
 ALT = ("Five nested closed curves in the quadrant around a dot at (1, 2), the largest reaching from near the y axis "
-       "to x = 4 and from near the x axis to y = 6. A vertical and a horizontal dashed line through the dot cut the "
-       "quadrant into four parts. Arrows show counterclockwise motion; the middle curve is in accent.")
+       "to x = 4 and from near the x axis to y about 5.7. A vertical and a horizontal dashed line through the dot "
+       "cut the quadrant into four parts. Arrows show counterclockwise motion; the middle curve is in accent.")
 
 
 @figure("n4-phpl-lotka-volterra", size=(WIDE, 2.7), alt=ALT)

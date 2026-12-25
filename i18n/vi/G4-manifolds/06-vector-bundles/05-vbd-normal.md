@@ -1,7 +1,7 @@
 ---
 title: Phân thớ pháp và các ống
 source: content/G4-manifolds/06-vector-bundles/05-vbd-normal.md
-source_hash: "497403bf"
+source_hash: "c59a6b1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Lấy một đường cong đóng trong $\mathbb{R}^3$ và một đĩa nhỏ t�
 ::: definition def:vbd-normal-bundle (Phân thớ pháp)
 Cho $M \subseteq \mathbb{R}^n$ là một đa tạp con nhúng có số chiều $m$. Không gian pháp tại $p \in M$ là $N_pM = (T_pM)^\perp$, phần bù trực giao của $T_pM$ trong $\mathbb{R}^n$. **Phân thớ pháp** của $M$ là
 $$ NM = \{ (p, v) \in M \times \mathbb{R}^n : v \perp T_pM \} , \qquad (p, v) \mapsto p . $$ {#eq:vbd-normal-bundle}
+:::
+
+::: lean def:vbd-normal-bundle
 :::
 
 ::: proposition prop:vbd-normal-subbundle (Phân thớ pháp là một phân thớ) {lean="none: thư viện này chưa phát biểu kết quả này"}

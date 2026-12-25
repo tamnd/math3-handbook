@@ -29,9 +29,9 @@ for s in (0.3, 0.7, 1.0):
 LEVELS = [1, 2, 4, 8]
 
 ALT = ("Two panels. Left: the unit square with its diagonal, and four curves below the diagonal and four above it, "
-       "mirror images of each other, which wrap tighter and tighter around the corner at the origin. Right: two "
-       "graphs over [0, 1], one decreasing from 1 to 1/2 with the area under it shaded, the other its mirror image "
-       "below the axis, rising from -1 to -1/2, with the area above it shaded.")
+       "mirror images of each other, each starting at the origin along the diagonal and bending back to an axis. "
+       "Right: two graphs over [0, 1], one decreasing from 1 to 1/2 with the area under it shaded, the other its "
+       "mirror image below the axis, rising from -1 to -1/2, with the area above it shaded.")
 
 
 def level(c):

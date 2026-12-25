@@ -1,7 +1,7 @@
 ---
 title: "Các phức nội xạ và xạ ảnh"
 source: content/A10-homological-algebra/12-derived-categories/04-dcat-injectives.md
-source_hash: "dece9be1"
+source_hash: "d0cdf681"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $\mathcal{A}$ có đủ vật nội xạ, và cho $\mathsf{K}^+(\operatornam
 
 ::: proof
 Phần 1 là @prop:dcat-hom cùng với @lem:resl-acyclic-maps. Vậy hàm tử trong phần 2 là đầy và trung thành. Một vật của $\mathsf{D}^+(\mathcal{A})$ đẳng cấu với một phức $X$ bị chặn dưới, theo @eq:dcat-truncation. Theo @thm:resl-complex-injective có một tựa đẳng cấu từ $X$ đến một phức vật nội xạ bị chặn dưới. Vậy mọi vật đều đẳng cấu với một vật trong ảnh. Nón của một cấu xạ trong $\mathsf{K}^+(\operatorname{Inj}\mathcal{A})$ có các số hạng nội xạ và bị chặn dưới, nên $\mathsf{K}^+(\operatorname{Inj}\mathcal{A})$ là một phạm trù con tam giác, và hàm tử là hạn chế của $Q$.
+:::
+
+::: lean thm:dcat-injectives
 :::
 
 @fig:dcat-injectives cho thấy nội dung của định lý.

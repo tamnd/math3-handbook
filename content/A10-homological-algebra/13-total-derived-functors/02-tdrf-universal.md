@@ -12,6 +12,9 @@ $$ \theta_A = \bar\theta_A \circ \eta_A \quad \text{for all } A . $$ {#eq:tdrf-u
 A total derived functor on the left is a functor $\mathbf{L}F$ with $\varepsilon\colon \mathbf{L}F \circ Q \to F$, such that each $G \circ Q \to F$ factors through $\varepsilon$ in exactly one way.
 :::
 
+::: lean def:tdrf-right
+:::
+
 ::: figure fig:tdrf-universal {fig=a10-tdrf-universal width=0.9}
 The universal property. The triangle does not commute, but $\eta$ goes from $F$ to the detour through $\mathcal{D}$. Every other detour $G$ with a transformation $\theta$ gets it from $\mathbf{R}F$.
 :::
@@ -29,7 +32,7 @@ Let $\mathcal{L}$ be a class of objects of $\mathcal{K}$ that is closed under is
 On the left the quasi-isomorphisms are $L \to A$.
 :::
 
-::: theorem thm:tdrf-existence (Existence of derived functors)
+::: theorem thm:tdrf-existence (Existence of derived functors) {lean="none: this library has the statement only for injective objects, not for an adapted class"}
 Let $\mathcal{L}$ be an adapted class for $F$ on the right.
 
 1. $\mathbf{R}F$ exists, it is a triangulated functor, and $\eta_L$ is an isomorphism for $L \in \mathcal{L}$.

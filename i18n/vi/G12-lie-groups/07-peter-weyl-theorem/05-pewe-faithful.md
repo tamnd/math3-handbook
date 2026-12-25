@@ -1,7 +1,7 @@
 ---
 title: "Một biểu diễn trung thành"
 source: content/G12-lie-groups/07-peter-weyl-theorem/05-pewe-faithful.md
-source_hash: "36e30e12"
+source_hash: "87428af4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Mỗi nhóm Lie compact có phải là một nhóm ma trận không? Với các 
 
 ::: definition def:pewe-faithful (Biểu diễn trung thành)
 Một **biểu diễn trung thành của một nhóm compact** $G$ là một biểu diễn mà trong đó chỉ $e$ tác động như ánh xạ đồng nhất.
+:::
+
+::: lean def:pewe-faithful
 :::
 
 Hạt nhân của một biểu diễn là một nhóm con chuẩn tắc đóng. Nếu $K_1$ và $K_2$ là các hạt nhân của $V_1$ và $V_2$ thì $K_1 \cap K_2$ là hạt nhân của $V_1 \oplus V_2$. Vậy ta cộng thêm các biểu diễn cho đến khi hạt nhân nhỏ như ta muốn.

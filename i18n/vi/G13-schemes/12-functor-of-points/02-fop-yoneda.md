@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ như hàm tử"
 source: content/G13-schemes/12-functor-of-points/02-fop-yoneda.md
-source_hash: "a2347d06"
+source_hash: "5cbac9bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cố định một lược đồ cơ sở $S$. Mọi lược đồ trong mục n
 **Hàm tử điểm** của một $S$-lược đồ $X$ là hàm tử phản biến $h_X$ từ các $S$-lược đồ đến các tập hợp với
 $$ h_X(T) = X(T) = \operatorname{Hom}_S(T, X) . $$ {#eq:fop-points}
 Nó gửi một $S$-cấu xạ $g : T' \to T$ đến ánh xạ $X(T) \to X(T')$, $s \mapsto s \circ g$.
+:::
+
+::: lean def:fop-points
 :::
 
 Với $S = \operatorname{Spec} k$, trong đó $k$ là một vành, ta cũng dùng các giá trị $X(A) = X(\operatorname{Spec} A)$ cho các $k$-đại số $A$. Một đồng cấu $A \to B$ cho một cấu xạ $\operatorname{Spec} B \to \operatorname{Spec} A$, và do đó một ánh xạ $X(A) \to X(B)$. Vậy trên các vành, hàm tử là hiệp biến. Cả chương dùng một quy ước: các hàm tử trên các lược đồ là phản biến, các hàm tử trên các vành là hiệp biến. Với cùng một $X$, chúng chỉ khác nhau ở $\operatorname{Spec}$.

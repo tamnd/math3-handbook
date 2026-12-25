@@ -1,7 +1,7 @@
 ---
 title: "Phẳng và trơn"
 source: content/G13-schemes/11-flat-morphisms/05-flm-smooth.md
-source_hash: "dde4f482"
+source_hash: "4074535b"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ g = \sum_i p_i\Bigl( u_i - \sum_j a_{ij}v_j \Bigr) \in \mathfrak{p}J' . $$
 Iđêan $J'$ hữu hạn sinh trên vành địa phương $R'$, và $\mathfrak{p}R'$ nằm trong iđêan tối đại. Vậy $J' = 0$ theo bổ đề Nakayama. Vì $J$ hữu hạn sinh, $J$ và $(f_1, \dots, f_r)$ trùng nhau sau khi ta làm cho một phần tử $h \in P \setminus \mathfrak{q}$ trở thành khả nghịch. Vậy ở gần $x$, lược đồ $X$ là một lược đồ con mở của $\operatorname{Spec} P/(f_1, \dots, f_r)$, và $f$ trơn tại $x$ với số chiều tương đối $n - r$ theo @lem:smo-minor.
 :::
 
+::: lean thm:flm-smooth
+:::
+
 Với một đáy không phải là Noether, định lý đúng cho các cấu xạ trình bày hữu hạn địa phương [@grothendieck1967, Théorème 17.5.1].
 
 Với số chiều tương đối $0$, định lý cho định nghĩa của các cấu xạ étale trong nhiều cuốn sách. Với $S$ và $f$ như trên, $f$ étale tại $x$ khi và chỉ khi nó phẳng và không phân nhánh tại $x$. Thật vậy, $\Omega_{X/S} \otimes \kappa(x)$ chỉ phụ thuộc vào thớ, và trên một trường thì không phân nhánh và étale là như nhau (@prop:smo-unramified).
@@ -62,7 +65,7 @@ Với số chiều tương đối $0$, định lý cho định nghĩa của các
 
 ## Hệ quả
 
-::: corollary cor:flm-smooth-locus (Nơi các thớ là trơn)
+::: corollary cor:flm-smooth-locus (Nơi các thớ là trơn) {lean="none: thư viện này chưa phát biểu các phần về quỹ tích trơn"}
 Cho $S$ là Noether địa phương và $f : X \to S$ có kiểu hữu hạn địa phương.
 
 1. Nếu $f$ trơn thì $f$ phẳng, và nó mở.

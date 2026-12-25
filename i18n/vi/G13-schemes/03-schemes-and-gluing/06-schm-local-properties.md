@@ -1,7 +1,7 @@
 ---
 title: "Các tính chất trên các mảnh afin"
 source: content/G13-schemes/03-schemes-and-gluing/06-schm-local-properties.md
-source_hash: "4411daf0"
+source_hash: "c7b3c5c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Cho $X$ là một lược đồ với một phủ mở afin $X = \bigcup_i U_i$ 
 Cho $V$ là một tập mở afin với vành $A$. Với mỗi $x \in V$, chọn $i$ với $x \in U_i$. Theo phần 3 của @prop:schm-basis có một tập mở $W$ với $x \in W \subseteq U_i \cap V$ là tập mở cơ bản trong $U_i$ và trong $V$. Vậy $W = V_f$ với một $f \in A$ nào đó, và $\mathcal{O}_X(W) = A_f$. Cũng vành đó là địa phương hóa của $\mathcal{O}_X(U_i)$ tại một phần tử. Theo điều kiện 1 nó có $P$.
 
 Các tập $V_f$ này phủ $V$, và $V$ là tựa compact (@prop:prsp-quasi-compact). Vậy $V = V_{f_1} \cup \dots \cup V_{f_n}$ với hữu hạn tập trong số đó. Không iđêan nguyên tố nào của $A$ chứa mọi $f_i$, nên chúng sinh ra iđêan $A$. Theo điều kiện 2, vành $A$ có $P$.
+:::
+
+::: lean lem:schm-communication
 :::
 
 Chứng minh này trước hết làm cho các mảnh nhỏ đi, rồi ghép hữu hạn mảnh trong số đó lại với nhau (@fig:schm-communication).
@@ -58,6 +61,9 @@ Cho $X$ là một lược đồ.
 - Ta gọi $X$ là *Noether địa phương* nếu $\mathcal{O}_X(U)$ là một vành Noether với mọi tập mở afin $U$. Nó là một **lược đồ Noether** nếu nó còn là tựa compact.
 :::
 
+::: lean def:schm-reduced
+:::
+
 Theo hai bổ đề, chỉ cần kiểm tra các vành của một phủ mở afin. Nếu $X$ là rút gọn thì $\mathcal{O}_X(U)$ là rút gọn với mọi tập mở $U$, vì một hàm bằng $0$ trên mỗi mảnh afin thì bằng $0$. Với các vành Noether, một khẳng định như vậy là sai: có những lược đồ Noether $X$ mà vành $\Gamma(X, \mathcal{O}_X)$ không phải là Noether. Lấy $\operatorname{Spec} k[x, y, \varepsilon]/(\varepsilon^2, y\varepsilon)$ bỏ đi điểm $(x, y, \varepsilon)$, tức là $D(x) \cup D(y)$. Trên $D(y)$ ta có $\varepsilon = 0$. Vậy vành các hàm toàn cục là $k[x, y] \oplus \varepsilon k[x, 1/x]$. Iđêan $\varepsilon k[x, 1/x]$ của nó không hữu hạn sinh, vì $y$ và $\varepsilon$ tác động lên iđêan này như $0$, và $k[x, 1/x]$ không phải là một $k[x]$-môđun hữu hạn sinh.
 
 Một lược đồ Noether là một hợp hữu hạn của các phổ của các vành Noether, nên không gian của nó là một [[noetherian-space|không gian Noether]] (@prop:prsp-noetherian-space). Nói riêng, mọi tập mở của nó đều tựa compact, và nó có hữu hạn thành phần bất khả quy (@thm:prsp-components).
@@ -74,6 +80,9 @@ Một lược đồ Noether là một hợp hữu hạn của các phổ của c
 Một lược đồ $X$ là một **lược đồ nguyên** nếu nó khác rỗng và $\mathcal{O}_X(U)$ là một miền nguyên với mọi tập mở khác rỗng $U \subseteq X$.
 :::
 
+::: lean def:schm-integral
+:::
+
 Điều kiện này không thuộc loại trong @lem:schm-communication. Lược đồ $\operatorname{Spec}(k \times k)$ là hợp của hai bản sao của $\operatorname{Spec} k$, và $k \times k$ không phải là một miền nguyên. Kết quả tiếp theo cho thấy điều còn thiếu (@fig:schm-integral).
 
 ::: proposition prop:schm-integral (Nguyên nghĩa là rút gọn và bất khả quy)
@@ -88,6 +97,9 @@ Ngược lại, cho $X$ là rút gọn và bất khả quy, và cho $U \ne \varn
 Không gian $\operatorname{Spec} A$ là bất khả quy khi và chỉ khi $A$ có đúng một iđêan nguyên tố tối tiểu (@cor:prsp-minimal-components). Nếu $A$ cũng là rút gọn thì giao của mọi iđêan nguyên tố là $0$. Vậy iđêan nguyên tố tối tiểu này là $0$, và $A$ là một miền nguyên. Ngược lại, một miền nguyên là rút gọn với iđêan nguyên tố tối tiểu duy nhất là $0$.
 :::
 
+::: lean prop:schm-integral
+:::
+
 ::: figure fig:schm-integral {fig=g13-schm-integral width=0.95}
 Bốn lược đồ trên một trường $k$. Parabol là nguyên. Hai trục $xy = 0$ là rút gọn và khả quy. Đường thẳng với $y^2 = 0$ là bất khả quy và có một hàm lũy linh. Lược đồ $xy^2 = 0$ không rút gọn và cũng không bất khả quy: nó có hai thành phần, và một trong hai thành phần là dày.
 :::
@@ -96,7 +108,7 @@ Bốn lược đồ trên một trường $k$. Parabol là nguyên. Hai trục $
 
 Một lược đồ nguyên $X$ có một điểm tổng quát $\eta$ với bao đóng là $X$ (@prop:schm-generic), và $\eta$ nằm trong mỗi tập mở khác rỗng.
 
-::: proposition prop:schm-function-field (Trường hàm)
+::: proposition prop:schm-function-field (Trường hàm) {lean="none: thư viện này chưa phát biểu rằng thớ là một trường và là trường các thương của mỗi tập mở affine"}
 Cho $X$ là một lược đồ nguyên với điểm tổng quát $\eta$. Thớ $K(X) = \mathcal{O}_{X,\eta}$ là một trường. Với mỗi tập mở afin khác rỗng $U$, nó là trường các thương của $\mathcal{O}_X(U)$. Với mỗi tập mở khác rỗng $U$, đồng cấu $\mathcal{O}_X(U) \to K(X)$ là đơn ánh. Với các tập mở khác rỗng $V \subseteq U$, phép thu hẹp $\mathcal{O}_X(U) \to \mathcal{O}_X(V)$ là đơn ánh.
 :::
 

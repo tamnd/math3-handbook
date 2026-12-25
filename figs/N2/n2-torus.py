@@ -43,7 +43,7 @@ assert all(abs(np.linalg.norm(r(u, v)[:2]) - (R + A)) < 1e-12 and abs(r(u, v)[2]
 assert all(abs(np.linalg.norm(r(u, v) - np.array([R, 0, 0])) - A) < 1e-12 for u, v in MERIDIAN)
 ALT = ("A shaded ring, a torus, seen from above at an angle, with the hole in the middle. A horizontal circle in "
        "colour runs around the outer edge of the ring. A small circle in colour goes once around the tube on the "
-       "front left of the ring.")
+       "front right of the ring.")
 
 
 @figure("n2-torus", size=(3.7, 2.1), view=VIEW, alt=ALT)

@@ -48,6 +48,9 @@ Let $\chi \in \operatorname{Irr}(G)$ have the representation $\rho$ on $V$. By t
 The **central character** of $\chi \in \operatorname{Irr}(G)$ is the map $\omega_\chi: Z(\mathbb{C}[G]) \to \mathbb{C}$ with $\rho(z) = \omega_\chi(z)I$.
 :::
 
+::: lean def:chor-central-character
+:::
+
 It is a homomorphism of algebras, since $\rho$ is. Taking traces in $\rho(z_C) = \omega_\chi(z_C)I$ gives $|C|\chi(g) = \chi(1)\omega_\chi(z_C)$ for $g \in C$, so
 $$ \omega_\chi(z_C) = \frac{|C|\,\chi(g)}{\chi(1)}. $$
 For $S_3$, on $z_1, z_2, z_3$, the trivial character gives $1, 3, 2$, the sign gives $1, -3, 2$, and the plane gives $1, 0, -1$. Each list satisfies $z_3^2 = 2z_1 + z_3$: for the plane, $(-1)^2 = 2 - 1$. Chapter 7 shows that these values are algebraic integers, and that $\chi(1)$ divides $|G|$.

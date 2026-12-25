@@ -1,7 +1,7 @@
 ---
 title: Các đa thức chia đường tròn
 source: content/A5-galois-theory/07-cyclotomic/02-cycl-polynomials.md
-source_hash: "8675f603"
+source_hash: "dca09fc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \Phi_n(x) = \prod_{\substack{1 \leq a \leq n \\ \gcd(a, n) = 1}} (x - \zeta_n
 tích các $x - \zeta$ trên các căn nguyên thủy bậc $n$ của đơn vị $\zeta$ trong $\mathbb{C}$.
 :::
 
+::: lean def:cycl-cyclotomic-polynomial
+:::
+
 Vậy $\Phi_n$ là đa thức monic bậc $\varphi(n)$. Với một số nguyên tố $p$, mọi căn bậc $p$ của đơn vị khác 1 đều nguyên thủy, nên
 $$ \Phi_p(x) = \frac{x^p - 1}{x - 1} = x^{p-1} + x^{p-2} + \dots + x + 1 . $$
 Đây là đa thức của A4 (@prop:irrt-cyclotomic-prime). Ngoài ra $\Phi_1 = x - 1$, $\Phi_2 = x + 1$ và $\Phi_4 = (x - i)(x + i) = x^2 + 1$.
@@ -27,6 +30,9 @@ $$ x^n - 1 = \prod_{d \mid n} \Phi_d(x) . $$
 
 ::: proof
 Trong $\mathbb{C}$, $x^n - 1$ là tích các $x - a$ trên $n$ căn của đơn vị $a$. Mỗi căn $a$ có một cấp $d$ với $d \mid n$, và khi đó $a$ là một căn nguyên thủy bậc $d$ của đơn vị. Ngược lại, mỗi căn nguyên thủy bậc $d$ với $d \mid n$ là một căn bậc $n$. Nhóm các nhân tử $x - a$ theo cấp của $a$ cho tích các $\Phi_d$.
+:::
+
+::: lean prop:cycl-product
 :::
 
 So sánh bậc cho $\sum_{d \mid n} \varphi(d) = n$, lại chính là @prop:cos-phi-sum. Với $n = 12$, công thức có dạng
@@ -49,6 +55,9 @@ Với mọi $n \geq 1$, $\Phi_n$ là một đa thức monic trong $\mathbb{Z}[x]
 Quy nạp mạnh theo $n$. Với $n = 1$, $\Phi_1 = x - 1$. Cho $n > 1$, và giả sử $\Phi_d \in \mathbb{Z}[x]$ với mọi $d < n$. Theo @prop:cycl-product, $x^n - 1 = \Phi_n g$ với
 $$ g = \prod_{d \mid n, \ d < n} \Phi_d . $$
 Theo giả thiết quy nạp, $g$ là monic với hệ số nguyên. Phép chia cho một đa thức monic không cần chia các hệ số. Vậy có $q, r \in \mathbb{Z}[x]$ với $x^n - 1 = qg + r$ và $\deg r < \deg g$. Trong $\mathbb{C}[x]$, thương và dư là duy nhất, và $x^n - 1 = \Phi_n g + 0$. Vậy $\Phi_n = q$, nằm trong $\mathbb{Z}[x]$.
+:::
+
+::: lean thm:cycl-integer-coeffs
 :::
 
 Chứng minh là một thuật toán. Bắt đầu từ $x^n - 1$ và chia cho $\Phi_d$ với mỗi ước thực sự $d$ của $n$, ước nhỏ nhất trước. Mỗi phép chia đều chia hết và ở lại trong $\mathbb{Z}[x]$.

@@ -41,9 +41,9 @@ QT = [Q((math.cos(t), math.sin(t))) for t in T]
 assert abs(max(QT) - 6) < 1e-5 and abs(min(QT) - 1) < 1e-5
 assert all(abs(q - (3.5 + 1.5 * math.cos(2 * t) + 2 * math.sin(2 * t))) < 1e-9 for q, t in zip(QT, T))
 ALT = ("Two panels. On the left, the unit circle with two ellipses: a long thin one, Q = 1, inside the circle "
-       "touching it at two opposite points v2 and -v2, and a wide one, Q = 6, outside the circle touching it at "
-       "v1 and -v1, at a right angle to v2. On the right, the graph of Q(cos t, sin t) for t from 0 to 2 pi, a "
-       "wave between 1 and 6 with two maxima and two minima.")
+       "touching it at two opposite points v2 and -v2, and a larger one of the same shape, Q = 6, outside the circle "
+       "touching it at v1 and -v1, at a right angle to v2. On the right, the graph of Q(cos t, sin t) for t from 0 "
+       "to 2 pi, a wave between 1 and 6 with two maxima and two minima.")
 
 
 @figure("n2-rayleigh-sphere", size=(4.6, 2.2), panels=2, share=False, ratios=(1, 1.35), alt=ALT)

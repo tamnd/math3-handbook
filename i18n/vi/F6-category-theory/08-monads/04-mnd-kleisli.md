@@ -1,7 +1,7 @@
 ---
 title: Phạm trù Kleisli và phạm trù Eilenberg-Moore
 source: content/F6-category-theory/08-monads/04-mnd-kleisli.md
-source_hash: "365ec511"
+source_hash: "9860b141"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Phạm trù Kleisli của đơn tử maybe đẳng cấu với phạm trù $\mat
 Mỗi hàm bộ phận từ $X$ đến $Y$ đến từ đúng một ánh xạ $X \to Y + 1$, nên hàm tử là một song ánh trên mỗi tập hom. Cấu xạ đồng nhất $\eta_X$ là phép bao hàm $X \to X + 1$, xác định ở mọi nơi. Cho $f \colon X \to Y + 1$ và $g \colon Y \to Z + 1$. Ánh xạ $T(g)$ bằng $g$ trên $Y$ và gửi $\ast$ tới điểm mới bên ngoài, còn $\mu_Z$ gộp hai điểm mới làm một. Vậy $(g \circ_T f)(x)$ là $g(f(x))$ khi $f(x) \in Y$, và là $\ast$ khi $f(x) = \ast$. Đây là hợp thành của các hàm bộ phận: nó xác định tại $x$ khi $f$ xác định tại $x$ và $g$ xác định tại $f(x)$.
 :::
 
+::: lean prop:mnd-maybe-partial
+:::
+
 @fig:mnd-kleisli tính một hợp thành của các hàm bộ phận theo cách này.
 
 ::: figure fig:mnd-kleisli {fig=f6-mnd-kleisli width=0.95}
@@ -50,6 +53,9 @@ Gói `monad` hợp thành các cấu xạ Kleisli bằng @alg:mnd-kleisli.
 2. với mỗi $x \in X$
 3. | đặt $h(x) = \mu_Z(T(g)(f(x)))$
 4. trả về $h$
+:::
+
+::: lean alg:mnd-kleisli
 :::
 
 Chi phí là $O(|X|)$ bước sau các bảng của bước 1, vốn tốn $O(|T(Y)| + |T(T(Z))|)$. Đây là vòng lặp.

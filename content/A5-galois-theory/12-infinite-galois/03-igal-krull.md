@@ -24,6 +24,9 @@ Let $L/K$ be Galois, and let $\mathcal{E}$ be the set of intermediate fields $E$
 3. Write $E$ as a splitting field of $f \in K[x]$. Then $\sigma$ permutes the roots of $f$ in $L$, so $\sigma(E) \subseteq E$. A one to one $K$-linear map of the finite dimensional space $E$ to itself is onto.
 :::
 
+::: lean prop:igal-finite-pieces
+:::
+
 By part 3, restriction gives a homomorphism $\operatorname{Gal}(L/K) \to \operatorname{Gal}(E/K)$ for each $E \in \mathcal{E}$. Order $\mathcal{E}$ by inclusion. By part 2 it is a directed set, and for $E \subseteq E'$ restriction gives maps $\operatorname{Gal}(E'/K) \to \operatorname{Gal}(E/K)$.
 
 ::: theorem thm:igal-galois-limit (The Galois group as an inverse limit)
@@ -36,6 +39,9 @@ So $\operatorname{Gal}(L/K)$ is a profinite group.
 The restrictions $\sigma|_E$ are compatible, and restriction respects products. If every $\sigma|_E$ is the identity, then $\sigma$ fixes $L$ by part 1 of @prop:igal-finite-pieces.
 
 Let $(\sigma_E)$ be a compatible family. For $\alpha \in L$ choose $E \ni \alpha$ and put $\sigma(\alpha) = \sigma_E(\alpha)$. If also $\alpha \in E'$, then $\sigma_{EE'}$ restricts to $\sigma_E$ and to $\sigma_{E'}$, so the two choices agree. Any two elements lie in a common $E$, where $\sigma_E$ is a field automorphism. So $\sigma$ is a homomorphism that fixes $K$, and the family $(\sigma_E^{-1})$ gives its inverse.
+:::
+
+::: lean thm:igal-galois-limit
 :::
 
 For $\overline{\mathbb{F}}_p$ the fields in $\mathcal{E}$ are the $\mathbb{F}_{p^n}$, and the theorem is @thm:igal-galois-fp.
@@ -56,6 +62,9 @@ We extend $\rho$ to $FM_1$, then to $FM_2$, and so on, each step extending the l
 The union of these maps is a homomorphism $\sigma \colon L \to L$ that fixes $K$. It maps each $M_n$ into $M_n$, as in part 3 of @prop:igal-finite-pieces, and so onto $M_n$. So $\sigma$ is onto $L$.
 :::
 
+::: lean prop:igal-extend
+:::
+
 For an uncountable $L$ the same proof runs with Zorn's lemma (@thm:fld-zorn) in place of the induction. Part 1 of @thm:aclo-uniqueness gives that argument. With $F = E \in \mathcal{E}$, the proposition says that restriction $\operatorname{Gal}(L/K) \to \operatorname{Gal}(E/K)$ is onto.
 
 ## The Krull topology
@@ -64,6 +73,9 @@ Let $G = \operatorname{Gal}(L/K)$. For $E \in \mathcal{E}$ write $N_E = \operato
 
 ::: definition def:igal-krull (Krull topology)
 Let $L/K$ be Galois with group $G$. A subset $U \subseteq G$ is open in the **Krull topology** when for each $\sigma \in U$ there is $E \in \mathcal{E}$ with $\sigma N_E \subseteq U$. A subset is closed when its complement is open. The closure $\overline{A}$ of $A \subseteq G$ is the set of $\sigma$ such that every $\sigma N_E$ meets $A$.
+:::
+
+::: lean def:igal-krull
 :::
 
 The sets $\sigma N_E$ are the elements that agree with $\sigma$ on $E$. So $\sigma$ is in the closure of $A$ when, on each finite piece $E$, some element of $A$ agrees with $\sigma$. For a subgroup $H$ this reads
@@ -87,6 +99,9 @@ Let $L/K$ be Galois with group $G$, and let $H$ be a subgroup.
 3. An open $H$ contains $1$, so it contains some $N_E$. Conversely, if $N_E \subseteq H$ then $\sigma N_E \subseteq H$ for each $\sigma \in H$. The index of $H$ is at most that of $N_E$, which is at most $\lvert\operatorname{Gal}(E/K)\rvert$. If $\sigma \in \overline{H}$, then some $h \in H$ agrees with $\sigma$ on $E$, so $\sigma \in hN_E \subseteq H$.
 
 4. Let $\sigma_1 H, \dots, \sigma_r H$ be the cosets other than $H$, and let $\tau \in H$. Then $\sigma_i^{-1}\tau \notin H = \overline{H}$. So some $\sigma_i^{-1}\tau N_{E_i}$ misses $H$, that is, $\tau N_{E_i}$ misses $\sigma_i H$. With $E = E_1\cdots E_r$, the set $\tau N_E$ misses every $\sigma_i H$, so $\tau N_E \subseteq H$.
+:::
+
+::: lean prop:igal-closed-open
 :::
 
 ## The open subgroups of the profinite integers

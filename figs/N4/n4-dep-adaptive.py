@@ -42,8 +42,9 @@ for p in YS[::5]:
 
 ALT = ("Two panels. Left: an ellipse with the origin near its right end, and dots on it at the points where the "
        "solver stops; the dots are far apart on the left part of the ellipse and crowd together where the curve "
-       "turns sharply around the origin. Right: the step size against the time on a logarithmic scale; it is "
-       "about 0.4 at the start and the end and drops to about 0.015 in the middle, at the time pi.")
+       "turns sharply around the origin. Right: the step size against the time on a logarithmic scale; after a first "
+       "step of 0.1 it is almost 0.5, drops to about 0.015 in the middle, at the time pi, and climbs back to almost "
+       "0.5.")
 H_IN = 2.3
 
 

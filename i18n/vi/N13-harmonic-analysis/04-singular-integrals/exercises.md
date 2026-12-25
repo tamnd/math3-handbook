@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/04-singular-integrals/exercises.md
-source_hash: "e09b5cfb"
+source_hash: "75b2eb6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Trên xuyến cho $s = \sin^2 \pi x_1 + \sin^2 \pi x_2$. Cho $f_\varepsilon$ là
 
 ::: exercise exr:hcz-lean {level=3 lean=true}
 Cho một bảng các số hữu tỉ $a_j \ge 0$. Viết trong Lean một hàm đệ quy tìm các khối nhị phân lớn nhất có trung bình lớn hơn $\alpha$ trong một khối có độ dài $2^m$. Chứng minh rằng mỗi trung bình lớn hơn $\alpha$, rằng nó không quá $2\alpha$ nếu trung bình trên cả khối không quá $\alpha$, và rằng $a_j \le \alpha$ ở ngoài các khối. Thử hàm đó với @ex:hcz-one-cube.
+:::
+
+::: lean exr:hcz-lean
 :::
 
 ## Cùng trao đổi

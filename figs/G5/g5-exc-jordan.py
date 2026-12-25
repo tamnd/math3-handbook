@@ -58,7 +58,7 @@ ALT = ("A wavy closed curve C in the plane that does not cross itself. The regio
 def plot(c):
     c.view(-1.7, 1.7, -1.35, 1.3)
     pts = [tuple(p) for p in PTS]
-    c.path(pts, closed=True, fill=tint("accent", 0.15), color="accent", width=1.3)
+    c.path(pts, closed=True, fill=tint("accent", 0.85), color="accent", width=1.3)
     c.circle(tuple(X), NR, color="muted", width=0.6, dash="dashed")
     c.point(tuple(X), "x", pos="right", halo=True)
     c.label(tuple(C(math.radians(130)) * 1.12), "C", pos="center", color="accent")

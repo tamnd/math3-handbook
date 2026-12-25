@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/03-ruler-compass/exercises.md
-source_hash: "2e0ef206"
+source_hash: "465e4a34"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ Dùng `Phi` và `Constructible` của gói `examples/A5/construct` để liệt 
 example (n : ℕ) : ¬ (3 ∣ 2 ^ n) := by
   sorry
 ```
+:::
+
+::: lean exr:rcc-lean-power-of-two
 :::
 
 ::: exercise exr:rcc-phi-power-two {level=3}

@@ -138,3 +138,6 @@ example {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] {k : ℕ}
   sorry
 ```
 :::
+
+::: lean exr:dfm-lean
+:::

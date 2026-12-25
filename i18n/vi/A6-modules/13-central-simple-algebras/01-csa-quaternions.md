@@ -1,7 +1,7 @@
 ---
 title: Đại số quaternion
 source: content/A6-modules/13-central-simple-algebras/01-csa-quaternions.md
-source_hash: "8e853c63"
+source_hash: "fa904c8e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong mục này, $1 + 1 \neq 0$ trong $k$. A4 viết $k$ cho tích $ij$ của H
 
 ::: definition def:csa-quaternion-algebra (Đại số quaternion)
 Cho $a, b \in k$ khác không, và cho $q(x, y) = ax^2 + by^2$ trên $k^2$. **Đại số quaternion** $(a, b)_k$ là đại số Clifford $\operatorname{Cl}(k^2, q)$ (@def:talg-clifford-algebra). Ta viết $i$ và $j$ cho ảnh của các vectơ cơ sở $e_1$ và $e_2$ của $k^2$.
+:::
+
+::: lean def:csa-quaternion-algebra
 :::
 
 Ở đây $B_q(e_1, e_2) = q(1, 1) - q(1, 0) - q(0, 1) = 0$, nên $e_1, e_2$ là một cơ sở trực giao. Theo @thm:talg-clifford-dimension, bốn phần tử $1, i, j, ij$ là một cơ sở của $(a, b)_k$, và @eq:talg-clifford-rule cho
@@ -34,13 +37,16 @@ Cho $B$ là một đại số, và cho $u, w \in B$ với $u^2 = a$, $w^2 = b$ v
 Cho $f : k^2 \to B$ là ánh xạ tuyến tính với $f(e_1) = u$ và $f(e_2) = w$. Khi đó $f(x, y)^2 = x^2u^2 + xy(uw + wu) + y^2w^2 = ax^2 + by^2 = q(x, y)$. Vậy $f$ mở rộng thành đúng một đồng cấu $\operatorname{Cl}(k^2, q) \to B$.
 :::
 
+::: lean lem:csa-quaternion-maps
+:::
+
 ## Chuẩn
 
 Với $x = x_0 + x_1 i + x_2 j + x_3 ij$, liên hợp là $\bar x = x_0 - x_1 i - x_2 j - x_3 ij$, và **chuẩn của quaternion** $x$ là $N(x) = x \bar x$. Viết $x = x_0 + v$ với $v = x_1 i + x_2 j + x_3 ij$. Khi đó $\bar x = x_0 - v$ và $x \bar x = x_0^2 - v^2 = \bar x x$. Trong $v^2$, các số hạng chéo triệt tiêu nhau, vì hai vectơ cơ sở khác nhau trong $i$, $j$, $ij$ phản giao hoán với nhau. Vậy
 $$ N(x) = x\bar x = \bar x x = x_0^2 - a x_1^2 - b x_2^2 + ab x_3^2 . $$ {#eq:csa-norm}
 Xem như một hàm của các tọa độ, $N$ là một dạng toàn phương trên $k^4$, gọi là dạng chuẩn của $(a, b)_k$.
 
-::: proposition prop:csa-quaternion-norm (Chuẩn của một quaternion)
+::: proposition prop:csa-quaternion-norm (Chuẩn của một quaternion) {lean="none: thư viện này mới chỉ phát biểu phần 1, về các tích, chưa phát biểu về các phần tử khả nghịch và vành chia"}
 Cho $x, y \in (a, b)_k$.
 
 1. $\overline{xy} = \bar y \bar x$ và $N(xy) = N(x)N(y)$.
@@ -108,6 +114,9 @@ Các điểm $(x, y)$ của $\mathbb{F}_p^2$ với $x^2 + y^2 + 1 = 0$, cho $p =
 1. đặt $xy = \sum_{s, t} x_s y_t\, e_s e_t$, trong đó $e_0, \dots, e_3$ là cơ sở $1, i, j, ij$ và mỗi $e_s e_t$ được đọc từ @fig:csa-quaternion-table
 2. đặt $N(x) = x_0^2 - ax_1^2 - bx_2^2 + abx_3^2$, và kiểm tra $x\bar x = N(x)$ bằng bước 1
 3. nếu $N(x) = 0$, dừng: $x$ không khả nghịch; nếu không, đặt $x^{-1} = N(x)^{-1}\bar x$, kiểm tra $xx^{-1} = x^{-1}x = 1$, và trả về
+:::
+
+::: lean alg:csa-quaternion
 :::
 
 Bước 2 và bước 3 là @prop:csa-quaternion-norm. Các hàm `Mul`, `Norm` và `Inv` của `examples/A6/quaternion` làm theo thuật toán này trên $\mathbb{Q}$ và trên $\mathbb{F}_p$. Tích, sau khi gom theo các tọa độ, là

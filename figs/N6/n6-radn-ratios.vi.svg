@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.08pt" height="126.03pt" viewBox="0 0 377.08 126.03">
 <!-- figure n6-radn-ratios from figs/N6/n6-radn-ratios.py, function ratios; fig:radn-ratios -->
-<metadata id="m3-figure">{"name": "n6-radn-ratios", "source": "figs/N6/n6-radn-ratios.py", "function": "ratios", "labels": ["fig:radn-ratios"], "sha256": "7f6374107e3e29029452c08a5a52c067ce00912aa4c7fb8d271365c7b016af59", "alt": "Three graphs on [0, 1] of a wave that rises to 1.8 and falls to 0.2. Over it, step functions with 4, 16 and 64 steps; the steps follow the wave more closely each time."}</metadata>
+<metadata id="m3-figure">{"name": "n6-radn-ratios", "source": "figs/N6/n6-radn-ratios.py", "function": "ratios", "labels": ["fig:radn-ratios"], "sha256": "499a19ab14293beba36632fb86fb31d6839798684534037fe0b2b32caf25962b", "alt": "Three graphs on [0, 1] of a wave that rises to 1.8 and falls to 0.2. Over it, step functions on 4, 16 and 64 equal cells; the steps follow the wave more closely each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

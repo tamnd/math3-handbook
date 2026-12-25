@@ -24,8 +24,8 @@ assert round(sinc(9.5), 4) == -0.0335 and round(1 / (9.5 * PI), 4) == 0.0335
 X0 = 1 / (1.1 * PI)
 
 ALT = ("The curve sin(pi xi)/(pi xi) for xi from 0 to 10: it starts at 1, crosses zero at every integer, and its "
-       "waves shrink slowly between the dashed curves 1/(pi xi) and -1/(pi xi). At xi = 9.5 the wave still has the "
-       "height 0.0335.")
+       "waves shrink slowly between the dashed curves 1/(pi xi) and -1/(pi xi). At xi = 9.5, marked by a dot, the "
+       "value is still -0.0335.")
 
 
 @figure("n8-ftr-riemann-lebesgue", size=(FULL * 0.85, 1.9), aspect="auto", alt=ALT)

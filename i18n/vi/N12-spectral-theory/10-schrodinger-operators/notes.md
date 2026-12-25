@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N12-spectral-theory/10-schrodinger-operators/notes.md
-source_hash: "ee0a361d"
+source_hash: "7c7c9cbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Năm 1885, Balmer khớp bốn vạch nhìn thấy được của hiđrô bằng
 
 ## Đi tiếp từ đây
 
-Chương 11 trình bày các iđêan vết, với $e^{-t\bar H}$ của @prop:schr-mehler-trace là một ví dụ, và định luật Weyl, mà @eq:schr-oscillator-multiplicity là một trường hợp tường minh. Chương 12 trình bày lý thuyết tán xạ, nghiên cứu phần phổ trong $[0, \infty)$ mà chương này không xét tới. Chương 7 của N9 có các hàm điều hòa cầu của $S^2$ với các đa thức Legendre, định lý cộng và chuỗi Laplace. Quyển C14 chứng minh tính ổn định của vật chất, với bất đẳng thức Lieb-Thirring được phát biểu trong @sec:schr-stability.
+Chương 11 trình bày các iđêan vết, với $e^{-t\bar H}$ của @prop:schr-mehler-trace là một ví dụ, và định luật Weyl, mà @eq:schr-oscillator-multiplicity là một trường hợp tường minh. Chương 12 trình bày lý thuyết tán xạ, nghiên cứu phần phổ trong $[0, \infty)$ mà chương này không xét tới. Chương 7 của N9 có các hàm điều hòa cầu của $S^2$ với các đa thức Legendre, định lý cộng và chuỗi Laplace. Quyển dự kiến C39 Hệ lượng tử nhiều hạt bàn về tính ổn định của vật chất, với bất đẳng thức Lieb-Thirring được phát biểu trong @sec:schr-stability.
 
 ## Sách khác
 

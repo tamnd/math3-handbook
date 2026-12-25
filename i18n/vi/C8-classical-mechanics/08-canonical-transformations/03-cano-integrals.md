@@ -1,7 +1,7 @@
 ---
 title: "Tích phân đầu và định lý Poisson"
 source: content/C8-classical-mechanics/08-canonical-transformations/03-cano-integrals.md
-source_hash: "bbaf27b7"
+source_hash: "10a1b969"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $$ \{M_i, q^j\} = \sum_k \varepsilon_{ijk}\,q^k , \qquad \{M_i, p_j\} = \sum_k \
 Nếu $f$ là một hàm trơn của $\lvert\mathbf{q}\rvert^2$, $\lvert\mathbf{p}\rvert^2$ và $\mathbf{q} \cdot \mathbf{p}$, thì $\{M_i, f\} = 0$ với $i = 1, 2, 3$. Nói riêng $\{M_i, \lvert\mathbf{M}\rvert^2\} = 0$.
 :::
 
+::: lean prop:cano-angular-brackets
+:::
+
 Bạn chứng minh điều này trong @exr:cano-angular. Viết ra, $\{M_1, M_2\} = M_3$, $\{M_2, M_3\} = M_1$ và $\{M_3, M_1\} = M_2$.
 
 ::: example ex:cano-angular-point (Các móc tại một điểm)
@@ -73,6 +76,9 @@ $$ \{M_i, A_j\} = \sum_k \varepsilon_{ijk}A_k , \qquad \{A_i, A_j\} = -\frac{2H}
 Trên $N_-$, sáu hàm $M_i$, $D_i$ là các tích phân đầu, chúng độc lập tuyến tính, và
 $$ \{M_i, M_j\} = \sum_k \varepsilon_{ijk}M_k , \quad \{M_i, D_j\} = \sum_k \varepsilon_{ijk}D_k , \quad \{D_i, D_j\} = \sum_k \varepsilon_{ijk}M_k . $$ {#eq:cano-so4}
 Bao tuyến tính của chúng là một đại số Lie với móc này, và nó đẳng cấu với đại số Lie $\mathfrak{so}(4)$ của các ma trận $4 \times 4$ phản đối xứng, tức là đại số Lie của $SO(4)$.
+:::
+
+::: lean prop:cano-kepler-algebra
 :::
 
 Bạn chứng minh điều này trong @exr:cano-kepler-algebra. Các phép quay của không gian chỉ giải thích $\mathbf{M}$. Ba tích phân đầu còn lại không có nguồn gốc đơn giản như vậy (@prop:symn-not-from-space), và vì thế người ta nói đến một đối xứng ẩn. Các tổ hợp $\mathbf{B}^\pm = \frac12(\mathbf{M} \pm \mathbf{D})$ tách đại số này ra: theo @eq:cano-so4

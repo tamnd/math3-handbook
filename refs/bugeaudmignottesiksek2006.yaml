@@ -1,0 +1,13 @@
+key: bugeaudmignottesiksek2006
+type: article
+authors: [Yann Bugeaud, Maurice Mignotte, Samir Siksek]
+title: Classical and modular approaches to exponential Diophantine equations I. Fibonacci and Lucas perfect powers
+journal: Annals of Mathematics
+volume: 163
+number: 3
+year: 2006
+pages: 969-1018
+doi: 10.4007/annals.2006.163.969
+url: https://arxiv.org/abs/math/0403046
+open: true
+note: Theorem 9.4 states the bound of Matveev for a product of powers. The paper finds all perfect powers among the Fibonacci numbers.

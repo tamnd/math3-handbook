@@ -8,7 +8,7 @@ Which numbers are sums of three squares? Try the first ones: $1$, $2 = 1 + 1$, $
 The numbers from $1$ to $256$ in four blocks with rows of eight. On the left of each row is its first number. A filled cell is a number that is not a sum of three squares. The column of $7$, $15$, $23$ and so on is filled. The other filled cells are $4$ and $16$ times such numbers.
 :::
 
-::: theorem thm:lhmk-three-squares (Three squares)
+::: theorem thm:lhmk-three-squares (Three squares) {lean="none: this library has only one direction, for one class of numbers modulo 8"}
 Let $n \geq 1$ be a whole number. Then $n = x^2 + y^2 + z^2$ has a solution with $x, y, z \in \mathbb{Z}$ if and only if $n$ does not have the form $4^a(8b + 7)$ with $a, b \geq 0$.
 :::
 

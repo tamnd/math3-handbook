@@ -14,6 +14,9 @@ A chain of specializations. The generic point $\eta$ of the plane stands for the
 Let $X$ be a scheme and $x, y \in X$. The point $x$ is a **specialization** of $y$, and $y$ is a *generization* of $x$, if $x \in \overline{\{y\}}$. A subset $T$ of $X$ is *stable under specialization* if it contains with each point all specializations of this point.
 :::
 
+::: lean def:vlc-specialization
+:::
+
 In $\operatorname{Spec} A$ the prime $\mathfrak{q}$ is a specialization of $\mathfrak{p}$ exactly when $\mathfrak{p} \subseteq \mathfrak{q}$. If $x$ lies in an open set $U$, then all generizations of $x$ lie in $U$. A continuous map $f$ takes a specialization of $y$ to a specialization of $f(y)$.
 
 Every closed set is stable under specialization. The converse is false. The set of all closed points of $\mathbb{A}^1_k$ is stable under specialization, and it is not closed. It is the image of the disjoint union of the schemes $\operatorname{Spec}\kappa(x)$ over all closed points $x$. This union is not quasi-compact, and the next theorem shows that this is the reason.

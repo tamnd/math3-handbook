@@ -1,7 +1,7 @@
 ---
 title: Những môđun bạn đã gặp
 source: content/A6-modules/01-modules-over-rings/01-lmod-concrete.md
-source_hash: "232a018b"
+source_hash: "0d27e411"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $n \geq 1$. Một $\mathbb{Z}/n$-môđun cũng chính là một nhóm abel $
 
 ::: proof
 Nếu $A$ là một $\mathbb{Z}/n$-môđun, thì nó là một $\mathbb{Z}$-môđun qua $\mathbb{Z} \to \mathbb{Z}/n$, nên $ka$ là bội thứ $k$ của $a$, và $na = (n + n\mathbb{Z})a = 0 \cdot a = 0$. Ngược lại, nếu $na = 0$ với mọi $a$, thì $ka$ chỉ phụ thuộc vào $k + n\mathbb{Z}$, vì $(k + nt)a = ka + t(na) = ka$. Vậy phép nhân $(k + n\mathbb{Z})a = ka$ được xác định tốt, và bốn tiên đề của môđun đúng vì chúng đúng cho phép nhân của $\mathbb{Z}$.
+:::
+
+::: lean prop:lmod-zn-modules
 :::
 
 Vậy $\mathbb{Z}/4 \oplus \mathbb{Z}/2$ là một môđun trên $\mathbb{Z}/4$ và trên $\mathbb{Z}/8$, nhưng không là môđun trên $\mathbb{Z}/2$, vì $2 \cdot (1, 0) \neq 0$. Một môđun trên $\mathbb{Z}/p$ với $p$ nguyên tố là một không gian vectơ trên trường $\mathbb{F}_p$.
@@ -42,7 +45,7 @@ Ba môđun có cùng một không gian vectơ nhưng có các vành tự đồng
 
 Vành $k[x, y]$ các đa thức hai biến cho ta một loại môđun mới. Hai biến của nó giao hoán với nhau, nên tác động của chúng cũng phải giao hoán với nhau.
 
-::: proposition prop:lmod-commuting-pairs (Môđun trên k[x, y])
+::: proposition prop:lmod-commuting-pairs (Môđun trên k[x, y]) {lean="none: thư viện này chỉ có một chiều, và chỉ cho phần 1"}
 Cho $k$ là một trường và $V$ là một không gian vectơ trên $k$.
 
 1. Một cấu trúc $k[x, y]$-môđun trên $V$ cũng chính là một cặp ánh xạ tuyến tính $X, Y: V \to V$ với $XY = YX$. Phép nhân là $f \cdot v = f(X, Y)v$.

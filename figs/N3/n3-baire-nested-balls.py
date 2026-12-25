@@ -48,10 +48,10 @@ for n, ((c, r), cur) in enumerate(zip(BALLS, CURVES)):
 for (c, r), (c2, r2) in zip(BALLS, BALLS[1:]):
     assert math.hypot(c[0] - c2[0], c[1] - c2[1]) + r2 < r
 COLS = ("series1", "series2", "series3", "series4")
-ALT = ("Two square panels. In the first, two wavy curves cross the square, and a large disc lies between them, "
-       "touching neither the first curve nor its own edge; a smaller disc lies inside it on one side of the second "
-       "curve. The second panel enlarges the square around the smaller disc: two more wavy curves cross it, and "
-       "two more discs, each inside the one before, avoid them in turn.")
+ALT = ("Two square panels. In the first, two wavy curves cross the square, and a large disc avoids the first curve, "
+       "but the second curve cuts through it. A smaller disc lies inside the large one, on one side of the second "
+       "curve. The second panel enlarges the square around the smaller disc: two more wavy curves cross it, and two "
+       "more discs, each inside the one before, avoid them in turn.")
 
 
 def disc(c, n, ball):

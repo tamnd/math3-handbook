@@ -14,6 +14,9 @@ $$ H_k(C) = \ker d_k / \operatorname{im} d_{k+1}, $$ {#eq:exsq-homology}
 the **homology of a complex** $C$ in degree $k$. A *chain map* $f: A \to B$ of complexes is a family of homomorphisms $f_k: A_k \to B_k$ with $d_k f_k = f_{k-1} d_k$ for every $k$.
 :::
 
+::: lean def:exsq-chain-complex
+:::
+
 A complex is exact at $C_k$ exactly when $H_k(C) = 0$. A chain map sends $\ker d_k$ into $\ker d_k$ and $\operatorname{im} d_{k+1}$ into $\operatorname{im} d_{k+1}$, so it induces a homomorphism $H_k(f): H_k(A) \to H_k(B)$, with $H_k(f)[x] = [f_k(x)]$. In most complexes below, $C_k = 0$ for $k < 0$ and for large $k$.
 
 ## The circle and the triangle
@@ -110,6 +113,9 @@ and the vertical maps $\bar d_k$. The squares commute because $f$ and $g$ are ch
 By @thm:exsq-snake the sequence
 $$ H_k(A) \to H_k(B) \to H_k(C) \xrightarrow{\delta} H_{k-1}(A) \to H_{k-1}(B) \to H_{k-1}(C) $$
 is exact. The maps between kernels and between cokernels are the maps induced by $f$ and $g$. The sequences for $k$ and $k + 1$ overlap in three terms, and together they give exactness at every place of @eq:exsq-long-exact.
+:::
+
+::: lean thm:exsq-long-exact
 :::
 
 The four steps of @sec:exsq-snake give $\delta$ directly. For a class $[z] \in H_k(C)$, lift $z$ to $y \in B_k$, apply $d$, and find the $x \in A_{k-1}$ with $f(x) = d y$; then $\delta[z] = [x]$. The long exact sequence is the main tool of homology. @exr:exsq-mod-two uses it to compute homology modulo $2$, and A10 proves its versions for Ext and Tor.

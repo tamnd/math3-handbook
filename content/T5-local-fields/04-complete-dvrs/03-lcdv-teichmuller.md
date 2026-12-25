@@ -12,6 +12,9 @@ Let $k$ have characteristic $p > 0$, and let $x, y \in \mathcal{O}_K$ with $x \e
 It is enough to treat $s = 1$. Write $x = y + \pi^nz$. In the binomial formula for $x^p$ the terms with $(\pi^nz)^i$ for $1 \leq i \leq p - 1$ have a coefficient divisible by $p$, so they are divisible by $\pi^{n + 1}$. The last term is divisible by $\pi^{pn}$, and $pn \geq n + 1$.
 :::
 
+::: lean lem:lcdv-congruence
+:::
+
 If two lifts of an element $b \in k$ differ, their $p^n$-th powers are near each other. This removes the choice of the lift. The price is that the class is raised to the power $p^n$ too, so we must start from a $p^n$-th root in $k$. A field $k$ of characteristic $p$ is [[perfect-field|perfect]] exactly when each $a \in k$ has a $p$-th root in $k$. The root is unique, and we write $a^{1/p^n}$ for the $p^n$-th root. Each finite field is perfect.
 
 ::: theorem thm:lcdv-teichmuller (Multiplicative representatives)
@@ -34,6 +37,9 @@ If $y_n$ is in the class of $b^{1/p^n}$, then $x_ny_n$ is in the class of $(ab)^
 Let $s: k \to \mathcal{O}_K$ be a map as in part 1. Then $s(a) = s(a^{1/p^n})^{p^n}$, and $s(a^{1/p^n})$ is a possible choice for $x_n$. So $s(a) \equiv [a] \pmod{\pi^{n + 1}}$ for all $n$, and $s(a) = [a]$.
 
 For part 3, $[a] = [a^{1/p^n}]^{p^n}$. Conversely let $x = y_n^{p^n}$ with $y_n \in \mathcal{O}_K$ for each $n$, and let $a$ be the class of $x$. Then $y_n$ is in the class of $a^{1/p^n}$. By part 2 the constant sequence $x$ has the limit $[a]$.
+:::
+
+::: lean thm:lcdv-teichmuller
 :::
 
 The element $[a]$ is called the **Teichmüller representative** of $a$. We have $[0] = 0$ and $[1] = 1$. So the elements $[a]$ are a set of representatives with $0$, and @thm:lcmp-expansion applies: each $x \in \mathcal{O}_K$ is a sum

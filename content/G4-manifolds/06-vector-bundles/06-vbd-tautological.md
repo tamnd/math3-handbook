@@ -10,6 +10,9 @@ $$ \gamma^1_n = \{ ([\mathbf{x}], \mathbf{v}) \in \mathbb{R}P^n \times \mathbb{R
 The fibre over $[\mathbf{x}]$ is the line $\mathbb{R}\mathbf{x}$ itself. More generally, the tautological bundle $\gamma^k(\mathbb{R}^n)$ over the Grassmannian $\mathrm{Gr}(k, \mathbb{R}^n)$ of @def:smf-grassmannian has the fibre $S$ over the point $S$.
 :::
 
+::: lean def:vbd-tautological
+:::
+
 The bundle $\gamma^1_n$ is a line subbundle of the product $\mathbb{R}P^n \times \mathbb{R}^{n+1}$. On the affine chart $U_i = \{ x^i \ne 0 \}$ of @eq:smf-affine-chart, the section
 $$ s_i[\mathbf{x}] = \Big( [\mathbf{x}], \ \frac{\mathbf{x}}{x^i} \Big) $$
 does not depend on the choice of $\mathbf{x}$ on the line, and it spans the fibre. In the chart, $\mathbf{x}/x^i$ is the vector $\mathbf{v}$ of @thm:smf-projective, with the entry $1$ at the place $i$ and the chart coordinates elsewhere, so $s_i$ is smooth. By @thm:vbd-frame-trivial it gives the local trivialization $\Phi_i([\mathbf{x}], \mathbf{v}) = ([\mathbf{x}], v^i)$ over $U_i$, since $\mathbf{v} = v^i \, \mathbf{x}/x^i$. The transition functions follow: if $\mathbf{v} = c\,\mathbf{x}/x^j$, then $v^i = c\,x^i/x^j$. So

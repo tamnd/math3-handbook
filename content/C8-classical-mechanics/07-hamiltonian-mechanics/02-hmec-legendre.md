@@ -16,6 +16,9 @@ The Legendre transform of $f$ is the function
 $$ g(p) = \sup_{v \in \mathbb{R}^n} \bigl( p \cdot v - f(v) \bigr) , \qquad p \in \mathbb{R}^n . $$ {#eq:hmec-transform}
 :::
 
+::: lean def:hmec-legendre-transform
+:::
+
 For $n = 1$, @fig:hmec-legendre gives the picture. The number $p \cdot v - f(v)$ is the height of the line of slope $p$ through $0$ over the graph of $f$. We look for the place where the gap is largest. There the tangent of the graph has the slope $p$.
 
 ::: figure fig:hmec-legendre {fig=c8-hmec-legendre width=0.72}
@@ -47,6 +50,9 @@ Let $f$ be of class $C^1$, strictly convex, and grow faster than every linear fu
 4. The derivative of $\nabla f$ is the Hessian, which is invertible. By @thm:inverse-function the inverse map $\nabla g$ is smooth, and its derivative at $p$ is the inverse matrix.
 :::
 
+::: lean prop:hmec-legendre-involution
+:::
+
 ::: corollary cor:hmec-young (Young's inequality)
 For all $v$ and $p$ in $\mathbb{R}^n$,
 $$ p \cdot v \le f(v) + g(p) , $$ {#eq:hmec-young}
@@ -55,6 +61,9 @@ with equality exactly when $p = \nabla f(v)$.
 
 ::: proof
 This is the definition of $g(p)$ as a supremum, with part 1 of @prop:hmec-legendre-involution for the equality.
+:::
+
+::: lean cor:hmec-young
 :::
 
 ::: example ex:hmec-quadratic (A quadratic form)

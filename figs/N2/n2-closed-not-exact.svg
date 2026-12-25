@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.22pt" height="183.04pt" viewBox="0 0 183.22 183.04">
 <!-- figure n2-closed-not-exact from figs/N2/n2-closed-not-exact.py, function closed_not_exact; fig:df-closed-not-exact -->
-<metadata id="m3-figure">{"name": "n2-closed-not-exact", "source": "figs/N2/n2-closed-not-exact.py", "function": "closed_not_exact", "labels": ["fig:df-closed-not-exact"], "sha256": "cb08e24449b22e8e650ff37f225125b598ead33253b0f50cc2b525c146610db9", "alt": "Sixteen rays from the origin at equal angles, drawn in grey, with a small hollow circle at the origin. The unit circle, drawn in colour with an arrow pointing counterclockwise, crosses each ray once. The ray along the negative x axis is dashed."}</metadata>
+<metadata id="m3-figure">{"name": "n2-closed-not-exact", "source": "figs/N2/n2-closed-not-exact.py", "function": "closed_not_exact", "labels": ["fig:df-closed-not-exact"], "sha256": "f6f3efc3f27c5baa843e823292c69d7b3968ac5824e76b715fea5173ba9c4c30", "alt": "Sixteen rays from the origin at equal angles, drawn in grey, with a small hollow circle at the origin. The unit circle, drawn in colour with an arrow pointing counterclockwise, crosses each ray once. The ray along the negative x axis is dashed and marked as a jump. The integral of d theta along the circle is 2 pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

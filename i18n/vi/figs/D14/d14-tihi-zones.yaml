@@ -1,0 +1,8 @@
+# The labels of figs/D14/d14-tihi-zones.py in Vietnamese.
+'after round 3': 'sau vòng 3'
+'after round 4': 'sau vòng 4'
+'zone 0': 'vùng 0'
+'zone 1': 'vùng 1'
+'zone 2': 'vùng 2'
+alt:
+  d14-tihi-zones: "Hai hàng ô, hàng này ở trên hàng kia, với ô 0 ở giữa mỗi hàng. Ở mỗi phía của ô 0 lần lượt là vùng 0 với sáu khối một ô, vùng 1 với sáu khối hai ô và vùng 2 với sáu khối bốn ô. Các khối tô màu là đầy, các khối trắng là rỗng, và trong mỗi vùng các khối đầy ở gần ô 0 nhất. Trong hàng trên, sau vòng 3, mỗi vùng 0 và 1 có bốn khối đầy ở bên trái và hai khối đầy ở bên phải, còn vùng 2 có ba khối đầy ở mỗi phía. Trong hàng dưới, sau vòng 4, mỗi vùng 0 và 1 có ba khối đầy ở mỗi phía, còn vùng 2 có bốn khối đầy ở bên trái và hai khối đầy ở bên phải. Tô đậm hơn là các khối sau: ở bên trái, hai khối của vùng 1 trong hàng trên và một khối của vùng 2 trong hàng dưới; ở bên phải, một khối của vùng 2 trong hàng trên và hai khối của vùng 1 trong hàng dưới. Các mũi tên nối chúng với nhau."

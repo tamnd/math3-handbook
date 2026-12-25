@@ -1,7 +1,7 @@
 ---
 title: Mở rộng và bậc
 source: content/A5-galois-theory/01-field-extensions/02-fext-extensions.md
-source_hash: "cf2e1678"
+source_hash: "58a1f4fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong mỗi trường của @sec:fext-examples, một trường nhỏ hơn nằm
 
 ::: definition def:fext-extension (Mở rộng trường)
 Một **trường con** của một trường $L$ là một tập con $K$ chứa $0$ và $1$ và đóng với phép cộng, phép lấy số đối, phép nhân và phép lấy nghịch đảo của các phần tử khác không. Một **mở rộng trường** $L/K$ là một trường $L$ cùng với một trường con $K$. Ta đọc $L/K$ là “$L$ trên $K$”, và ta gọi $L$ là một mở rộng của $K$.
+:::
+
+::: lean def:fext-extension
 :::
 
 Dấu gạch chéo không phải là một phép lấy thương. Một trường con là một trường với các phép toán của $L$, và mọi trường con của $L$ đều chứa trường nguyên tố của $L$, một bản sao của $\mathbb{Q}$ hoặc của $\mathbb{F}_p$ (A2, @sec:fld-fields). Vậy mọi trường đều là một mở rộng của trường nguyên tố của nó.
@@ -34,6 +37,9 @@ Cho $K$ và $L$ là các trường. Mọi đồng cấu vành $\sigma \colon K \
 Hạt nhân của $\sigma$ là một iđêan của $K$. Một trường chỉ có các iđêan $(0)$ và $K$ (A4, @sec:rng-ideals). Hạt nhân không phải là $K$, vì $\sigma(1) = 1 \neq 0$. Vậy nó là $(0)$, và $\sigma$ là đơn ánh. Ảnh đóng với phép cộng, phép nhân và phép lấy số đối. Nó đóng với phép lấy nghịch đảo vì $\sigma(a)\sigma(a^{-1}) = \sigma(1) = 1$.
 :::
 
+::: lean prop:fext-hom-injective
+:::
+
 Vậy một đồng cấu $K \to L$ làm $L$ thành một mở rộng của một bản sao của $K$, và ta xem nó là một mở rộng của $K$. Phép dựng của A4, @thm:rquo-adjoin-root, là ví dụ chính: với một $f \in K[x]$ bất khả quy, trường $K[x]/(f)$ là một mở rộng của $K$ trong đó $f$ có một nghiệm.
 
 ## Bậc
@@ -42,6 +48,9 @@ Một mở rộng $L/K$ làm $L$ thành một không gian vectơ trên $K$: ta c
 
 ::: definition def:fext-finite (Mở rộng hữu hạn)
 Một mở rộng $L/K$ là một **mở rộng hữu hạn** khi $[L : K]$ hữu hạn. Nếu không, ta viết $[L : K] = \infty$, và mở rộng là vô hạn.
+:::
+
+::: lean def:fext-finite
 :::
 
 Chữ “hữu hạn” nói về số chiều, không nói về số phần tử: $\mathbb{Q}(\sqrt 2)/\mathbb{Q}$ là một mở rộng hữu hạn của các trường vô hạn.
@@ -62,12 +71,18 @@ $[L : K] = 1$ khi và chỉ khi $L = K$.
 Nếu $L = K$, thì $\{1\}$ là một cơ sở. Nếu $[L : K] = 1$, thì $\{1\}$ là một cơ sở, vì $1 \neq 0$ và số chiều là 1. Vậy mọi phần tử của $L$ đều là $c \cdot 1 = c$ với $c \in K$.
 :::
 
+::: lean prop:fext-degree-one
+:::
+
 A2 đã dùng bậc để đếm các phần tử: một trường hữu hạn $F$ có đặc số $p$ có $p^n$ phần tử, trong đó $n = [F : \mathbb{F}_p]$ (A2, @prop:fld-finite-field-size). Chương 5 chỉ ra rằng một trường có $p^n$ phần tử tồn tại với mỗi số nguyên tố $p$ và mỗi $n \geq 1$.
 
 ## Trường trung gian
 
 ::: definition def:fext-intermediate (Trường trung gian)
 Cho $L/K$ là một mở rộng. Một **trường trung gian** của $L/K$ là một trường con $E$ của $L$ với $K \subseteq E \subseteq L$. Các trường trung gian, được sắp thứ tự theo quan hệ bao hàm, tạo thành **dàn các trường trung gian** của $L/K$.
+:::
+
+::: lean def:fext-intermediate
 :::
 
 Hai đầu $K$ và $L$ là các trường trung gian. Giao của một tập bất kỳ các trường trung gian lại là một trường trung gian, vì mỗi điều kiện của @def:fext-intermediate đúng trong từng trường của tập đó. Vậy hai trường trung gian $E$ và $F$ có một trường trung gian lớn nhất nằm dưới cả hai, là $E \cap F$. Chúng cũng có một trường trung gian nhỏ nhất nằm trên cả hai, là giao của mọi trường con chứa $E$ và $F$. @sec:fext-tower gọi nó là trường hợp thành $EF$. Hai phép toán này làm tập các trường trung gian thành một dàn, theo nghĩa của [[subgroup-lattice|dàn các nhóm con]] của A3 (A3, @sec:cos-lattice).

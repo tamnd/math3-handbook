@@ -1,7 +1,7 @@
 ---
 title: "Nhóm con"
 source: content/A10-homological-algebra/06-group-cohomology/06-grco-subgroups.md
-source_hash: "760c08b8"
+source_hash: "a2de1ed8"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ H^n(G, \operatorname{Coind}_H^G B) \cong H^n(H, B) , \qquad H_n(G, \mathbb{Z}
 
 ::: proof
 Cho $P \to \mathbb{Z}$ là một giải thức xạ ảnh trên $\mathbb{Z}[G]$. Với $\Phi \in \operatorname{Hom}_G(P_n, \operatorname{Coind}_H^GB)$ ta gán $\Psi(p) = \Phi(p)(1)$. Ánh xạ này là $H$-tuyến tính, vì $\Phi(hp)(1) = (h\Phi(p))(1) = \Phi(p)(h) = h\Phi(p)(1)$. Ngược lại, cho $\Psi$ là $H$-tuyến tính, và đặt $\Phi(p)(x) = \Psi(xp)$. Khi đó $\Phi(p)(hx) = h\Phi(p)(x)$, và $\Phi(gp)(x) = \Psi(xgp) = (g\Phi(p))(x)$. Hai phép gán là nghịch đảo của nhau, vì $\Phi(p)(x) = (x\Phi(p))(1) = \Phi(xp)(1)$. Chúng giao hoán với các vi phân. Vậy các phức $\operatorname{Hom}_G(P, \operatorname{Coind}_H^GB)$ và $\operatorname{Hom}_H(P, B)$ đẳng cấu với nhau, và đẳng cấu này là đẳng cấu trong khẳng định cuối. Với đồng điều, $P \otimes_G (\mathbb{Z}[G] \otimes_H B) = P \otimes_H B$.
+:::
+
+::: lean thm:grco-shapiro
 :::
 
 ::: corollary cor:grco-coinduced-acyclic (Môđun đối cảm sinh là acyclic) {lean="none: chứng minh dài và được để lại cho một lượt sau"}

@@ -1105,6 +1105,8 @@ symbols:
         meaning: the residue field of the local ring at a point x
       - scope: G12/02-exponential-map
         meaning: 'the power series of (z/2) coth(z/2), also at a linear map'
+      - scope: D7/11-graph-limits
+        meaning: 'the density of the end y of a random edge of a graphon W whose other end is x, as \kappa(y \mid x)'
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -3295,6 +3297,8 @@ symbols:
         meaning: the regular tree in which each vertex has the valence k, as T_k
       - scope: N16/12-amenable-groups
         meaning: 'the map of the group element g in an action, as T_g'
+      - scope: T8/06-linear-forms-in-logarithms
+        meaning: 'the order N^2/2^J of the zeros after J steps of the extrapolation, as T_J'
       - scope: G17/10-mapping-class-groups
         meaning: 'the left Dehn twist about a curve a, as T_a'
   - latex: 'R_{.}'
@@ -3750,6 +3754,8 @@ symbols:
         meaning: 'the matrix coefficient g to <v, gw> of a representation, as varphi_{v,w}'
       - scope: N16/12-amenable-groups
         meaning: 'the sum modulo 2 of the bits x_u with u in S, as \varphi_S'
+      - scope: T8/06-linear-forms-in-logarithms
+        meaning: 'the derivative of the auxiliary function of order m on the diagonal, with the powers of the logarithms divided out, as \varphi_m'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -4010,6 +4016,8 @@ symbols:
         meaning: 'a constant in the large sieve inequality, the best one or a bound for it'
       - scope: G17/03-growth
         meaning: 'the operator 1 - A for the mean A of the right translations by the generators of a group'
+      - scope: T8/05-gelfond-schneider
+        meaning: 'the interpolation determinant of L functions at L points'
       - scope: G17/08-property-t
         meaning: 'the element |S| - \sum_{s \in S} s of the group ring for a finite set S of generators'
   # N2 Multivariable Calculus, Chapter 13
@@ -5465,6 +5473,8 @@ symbols:
         meaning: the number of triangles that contain the vertex v, as t(v)
       - scope: D7/04-regularity-lemma
         meaning: 'the tower function, t(0) = 1 and t(j + 1) = 2^{t(j)}'
+      - scope: D7/11-graph-limits
+        meaning: 'the density of a graph H in a graphon W or a graph G, the share of the maps that are homomorphisms, as t(H, W)'
   # D3 Graph Theory, Chapter 5
   - latex: '\operatorname{col}(.)'
     meaning: the coloring number of the graph G, one more than the largest least degree of a subgraph
@@ -5662,6 +5672,9 @@ symbols:
         meaning: 'the set of the sets with hereditary cardinality less than \kappa, as H(\kappa)'
       - scope: D7/07-sunflowers
         meaning: 'the entropy of a random variable with finitely many values, to the base 2, as H(X); H(X \mid Y) is the conditional entropy'
+      - scope: T8/06-linear-forms-in-logarithms
+        meaning: 'the absolute Weil height e^{h(\alpha)} of an algebraic number \alpha, as H(\alpha), and in one exercise the largest absolute value of a coefficient of a polynomial P, as H(P)'
+        concept: absolute-weil-height
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -6975,6 +6988,8 @@ symbols:
         meaning: the number of the narrow cuts that cross a narrow cut A, as m(A)
       - scope: T8/02-continued-fractions-revisited
         meaning: 'the greatest lower bound of |f| at the integer points other than 0, for a quadratic form f, as m(f)'
+      - scope: D7/11-graph-limits
+        meaning: 'the degree of the point x of a graphon divided by the edge density, the density of the end of a random edge'
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -9722,6 +9737,8 @@ symbols:
         meaning: 'the sum of f over the first N points of the orbit of a point, as S_N f'
       - scope: G9/07-handle-decompositions
         meaning: 'the attaching sphere S_\beta of the handle \beta'
+      - scope: T8/06-linear-forms-in-logarithms
+        meaning: 'the range N^{1 + J/(8n)} of the points after J steps of the extrapolation, as S_J'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -11164,6 +11181,8 @@ symbols:
     local:
       - scope: T3/10-large-sieve
         meaning: 'the number of integers up to N^2 without a prime factor above y'
+      - scope: T8/05-gelfond-schneider
+        meaning: 'the interpolation determinant with all points multiplied by z, as \Psi(z)'
   # G5 Algebraic Topology, Chapter 8
   - latex: '\deg . |_{.}'
     meaning: the local degree of a map f at an isolated point x of the preimage of a point, as deg f|_x
@@ -12383,6 +12402,8 @@ symbols:
         meaning: 'a countable group that acts on a probability space'
       - scope: N12/12-scattering
         meaning: the width of a resonance, minus twice the imaginary part of the pole in the energy
+      - scope: T8/06-linear-forms-in-logarithms
+        meaning: 'the number \alpha_1^{b_1} \cdots \alpha_n^{b_n} - 1 for algebraic numbers \alpha_i and integers b_i'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -15676,6 +15697,34 @@ symbols:
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
     volume: F9
+  # D7 Extremal Combinatorics, Chapter 11
+  - latex: 'W_G'
+    meaning: 'the graphon of a graph G with n vertices, 1 on the blocks of side 1/n that belong to edges and 0 elsewhere'
+    concept: graphon
+    volume: D7
+  - latex: 'd_W(.)'
+    meaning: 'the degree of a point x in a graphon W, the integral of W(x, y) over y'
+    concept: graphon
+    volume: D7
+  - latex: '\lVert . \rVert_\square'
+    meaning: 'the cut norm of a bounded symmetric function U, the largest absolute value of its integral over a product S x T of two sets'
+    concept: cut-norm
+    volume: D7
+  - latex: 'W^\varphi'
+    meaning: 'the graphon W(\varphi(x), \varphi(y)) for a rearrangement \varphi of [0, 1]'
+    concept: cut-distance
+    volume: D7
+  - latex: '\delta_\square(., .)'
+    meaning: 'the cut distance of two graphons U and W, the infimum of the cut norm of U - W^\varphi over all rearrangements \varphi'
+    concept: cut-distance
+    volume: D7
+  - latex: 'W_{\mathcal{P}}'
+    meaning: 'the graphon of the averages of W over the products of two parts of a partition \mathcal{P} of [0, 1]'
+    volume: D7
+  - latex: '\mathbb{G}(n, W)'
+    meaning: 'the W-random graph with n vertices'
+    concept: w-random-graph
+    volume: D7
   # T8 Diophantine Approximation, Chapter 4
   - latex: 'J_i'
     meaning: 'the sum of \beta_k I_i(\alpha_k) over k, for the exponents \alpha_k and the coefficients \beta_k of a formal sum'
@@ -15706,6 +15755,19 @@ symbols:
     meaning: the algebra of the regular open sets of X, as \operatorname{RO}(X)
     concept: regular-open-set
     volume: F9
+  # T8 Diophantine Approximation, Chapter 5
+  - latex: 'c_K'
+    meaning: 'the constant of a number field K with an integral basis in the lemma of Siegel over \mathcal{O}_K'
+    concept: siegel-lemma
+    volume: T8
+  - latex: '\eta_{ab}'
+    meaning: 'the coefficient of e^{(a + b\beta)\lambda z} in the auxiliary function of Gelfond, an algebraic integer'
+    concept: gelfond-schneider-theorem
+    volume: T8
+  - latex: '\rho_r(l)'
+    meaning: 'the derivative of order r of the auxiliary function of Gelfond at the integer l, divided by \lambda^r'
+    concept: gelfond-schneider-theorem
+    volume: T8
   # G9 Differential Topology, Chapter 10
   - latex: '\Theta_{.}'
     meaning: the group of homotopy spheres of dimension n up to h-cobordism, as \Theta_n
@@ -15881,4 +15943,17 @@ symbols:
   - latex: '. \Vdash_N .'
     meaning: 'the condition p forces that a statement is true in the symmetric submodel N'
     concept: symmetric-submodel
+    volume: F9
+  # F9 Forcing, Chapter 7
+  - latex: '\lambda^{<\kappa}'
+    meaning: the supremum of the powers \lambda^\mu for the cardinals \mu < \kappa
+    volume: F9
+  - latex: '\mathbb{P}_T'
+    meaning: a tree T as a forcing poset, where a higher node is a stronger condition
+    volume: F9
+  - latex: '\operatorname{Col}(\kappa, {<}\theta)'
+    meaning: the Lévy collapse of all ordinals below \theta to \kappa, as \operatorname{Col}(\kappa, {<}\theta)
+    volume: F9
+  - latex: '\mathbb{C}_S'
+    meaning: the poset of the countable closed subsets of S with a maximum, which adds a club inside S
     volume: F9

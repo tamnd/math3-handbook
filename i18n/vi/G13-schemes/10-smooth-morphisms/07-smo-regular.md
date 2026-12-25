@@ -1,7 +1,7 @@
 ---
 title: "Trơn và chính quy"
 source: content/G13-schemes/10-smooth-morphisms/07-smo-regular.md
-source_hash: "9f85dab2"
+source_hash: "63617c6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một đa tạp đại số trên một trường đóng đại số là trơn t
 
 ::: definition def:smo-regular (Lược đồ chính quy)
 Một lược đồ Noether địa phương $X$ là *chính quy* tại một điểm $x$ nếu $\mathcal{O}_{X,x}$ là một vành địa phương chính quy (@def:rlr-regular-local). Nó là một **lược đồ chính quy** nếu nó chính quy tại mỗi điểm.
+:::
+
+::: lean def:smo-regular
 :::
 
 Vậy $\operatorname{Spec} A$ là chính quy khi và chỉ khi $A$ là một vành chính quy (@def:rlr-regular-ring). Theo một định lý của Serre, trên một lược đồ Noether chỉ cần xét các điểm đóng. A7 phát biểu định lý này mà không chứng minh (@sec:rlr-regular-rings), và ta không dùng nó.

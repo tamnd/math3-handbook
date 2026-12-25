@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa chứng minh
 source: content/F7-type-theory/03-curry-howard/04-cuho-normalization.md
-source_hash: "e9d8fd1e"
+source_hash: "51a7dba6"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Bộ chuẩn hóa co đường vòng ngoài cùng bên trái cho tới khi khôn
 1. Nếu $M$ là một đường vòng, thay nó bằng kết quả rút gọn của nó, như trong @def:cuho-detour; kết quả rút gọn loại $\bot$ dùng kiểu của $M$, mà ngữ cảnh $\Gamma$ cho.
 2. Nếu không, tìm đường vòng ngoài cùng bên trái trong các phần của $M$, với $\Gamma$ được mở rộng thêm biến ràng buộc khi cuộc tìm kiếm đi vào dưới một $\lambda$ hoặc vào một nhánh của một case, và thay nó.
 3. Lặp lại cho tới khi không còn đường vòng, hoặc cho tới khi đạt giới hạn.
+:::
+
+::: lean alg:cuho-normalize
 :::
 
 ```go file=examples/F7/cuho/normalize.go region=cuho-detour
@@ -213,10 +216,16 @@ trong đó các đối số $N$ trong các xương sống cũng là chuẩn tắ
 Bằng quy nạp theo hạng thức chuẩn tắc $M$. Nếu $M$ là một biến hoặc một phép đưa vào, nó có một trong các dạng, và các phần của nó là chuẩn tắc. Nếu $M$ là một phép loại bỏ, phần chính $P$ của nó là chuẩn tắc. Nó không phải là một phép đưa vào, vì khi đó $M$ sẽ là một đường vòng thuộc loại thứ nhất (một hạng thức có kiểu không thể loại bỏ một phép đưa vào của một phép nối khác). Nó không phải là một abort hay một case, vì khi đó $M$ sẽ là một đường vòng thuộc loại thứ hai hoặc thứ ba. Vậy theo giả thiết quy nạp $P$ là một xương sống, và $M$ là một xương sống dài hơn, hoặc $\operatorname{abort}_A P$, hoặc một case trên $P$.
 :::
 
+::: lean lem:cuho-normal-shape
+:::
+
 ## Tính chất công thức con
 
 ::: theorem thm:cuho-subformula (Tính chất công thức con)
 Cho $\Gamma \vdash N : A$ với $N$ chuẩn tắc. Khi đó kiểu của mỗi hạng thức con của $N$, trong ngữ cảnh mà nó xuất hiện, là một công thức con của $A$ hoặc của một công thức của $\Gamma$. Nói riêng mỗi công thức trong một phép suy dẫn chuẩn tắc của $A$ là một công thức con của $A$ hoặc của một giả thiết mở.
+:::
+
+::: lean thm:cuho-subformula
 :::
 
 Vậy các hạng thức chuẩn tắc có **tính chất công thức con**: một phép suy dẫn chuẩn tắc không dùng công thức nào không phải là một phần của kết luận hoặc của các giả thiết mở của nó. Các [[subformula|công thức con]] là các công thức con của F2: tập $\operatorname{Sub}(A)$ chứa $A$ và, nếu $A$ là $B \wedge C$, $B \vee C$ hoặc $B \to C$, chứa các tập $\operatorname{Sub}(B)$ và $\operatorname{Sub}(C)$.
@@ -248,6 +257,9 @@ Nếu $\vdash_{\mathrm{i}} A \vee B$, thì $\vdash_{\mathrm{i}} A$ hoặc $\vdas
 
 ::: proof
 Lấy một hạng thức đóng của $A \vee B$ và dạng chuẩn tắc $N$ của nó. Như trong chứng minh trước, $N$ không phải là một xương sống, một abort hay một case, vì các dạng này có một biến tự do. Vậy $N$ là một phép đưa vào có kiểu $A \vee B$, tức là $\operatorname{inl}_B N_1$ với $\vdash N_1 : A$ hoặc $\operatorname{inr}_A N_2$ với $\vdash N_2 : B$. Theo @thm:cuho-curry-howard, $\vdash_{\mathrm{i}} A$ trong trường hợp thứ nhất và $\vdash_{\mathrm{i}} B$ trong trường hợp thứ hai.
+:::
+
+::: lean prop:cuho-disjunction
 :::
 
 **Tính chất tuyển** là cách đọc BHK của $\vee$ trở thành sự thật: một chứng minh của $A \vee B$ cho biết vế nào đúng, và dạng chuẩn tắc của chứng minh chỉ ra vế nào. Logic cổ điển không có tính chất này: theo lối cổ điển $\vdash p \vee \neg p$, nhưng cả $p$ lẫn $\neg p$ đều không suy dẫn được, vì mỗi công thức sai dưới một phép gán giá trị.

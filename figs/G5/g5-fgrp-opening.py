@@ -124,9 +124,9 @@ CONTOUR = contour()
 assert len(HOLE) > 20
 
 ALT = ("Three pictures of the same torus, a doughnut seen from above and in front. In each a point x_0 on the upper "
-       "front of the surface. On the left a small loop c beside x_0. In the middle a loop a that goes once round "
-       "the tube, with its back half dashed. On the right a loop b that goes once round the hole, on the upper "
-       "side of the surface, where all of it is in view.")
+       "front of the surface. On the left a small loop c that starts and ends at x_0. In the middle a loop a that "
+       "goes once round the tube, with its back half dashed. On the right a loop b that goes once round the hole, on "
+       "the upper side of the surface, where all of it is in view.")
 
 
 def torus(c):

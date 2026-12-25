@@ -175,7 +175,7 @@ Let $t = c \, T(n)$ be a bound for the steps of $M$, and let $b = \lceil \sqrt t
 
 *The answer is right.* Let $\Lambda$ be a list that passes, perhaps not the true one. We follow the true run of $M$. By induction, while the true head is in a piece, the simulation of this piece does the same steps. At the start this holds. When the head leaves a piece in a state $q$, the check of this piece has found $q$ as the next entry for this border. The neighbor piece waits for its head at the same border, and the same entry lets it go on in the state $q$, with the content that the true run left there. So the true run follows the list until $M$ halts, and then the piece in which it halts is a piece that halts in the check. There is only one, so the answer is the true one.
 
-*The space.* The list and one piece take $O(\sqrt t)$ cells, and the counters take $O(\log t)$. So $A \in \mathrm{SPACE}(\sqrt T)$. No tree and no field are needed. A preprint of 25 September 2026 claims space $T^{2/5}$ for one tape, up to powers of $\log T$ [@openai2026ak]. On 24 December 2026 this claim was not refereed.
+*The space.* The list and one piece take $O(\sqrt t)$ cells, and the counters take $O(\log t)$. So $A \in \mathrm{SPACE}(\sqrt T)$. No tree and no field are needed. A preprint of 25 September 2026 claims space $T^{2/5}$ for one tape, up to powers of $\log T$ [@openai2026onetape]. On 24 December 2026 this claim was not refereed.
 :::
 
 ::: solution exr:spcx-count-calls

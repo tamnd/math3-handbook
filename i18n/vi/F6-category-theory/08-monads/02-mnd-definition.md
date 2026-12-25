@@ -1,7 +1,7 @@
 ---
 title: Đơn tử và đối đơn tử
 source: content/F6-category-theory/08-monads/02-mnd-definition.md
-source_hash: "072dc810"
+source_hash: "4700e9b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Gói `monad` lưu một đơn tử trên các tập hữu hạn bằng các bả
 3. nếu $\mu_X \circ T(\eta_X) \ne 1$, dừng: luật đơn vị phải không đúng
 4. nếu $\mu_X \circ T(\mu_X) \ne \mu_X \circ \mu_{T(X)}$ trên $T(T(T(X)))$, dừng: luật kết hợp không đúng
 5. trả về đúng
+:::
+
+::: lean alg:mnd-laws
 :::
 
 Các bước 2 và 3 tốn $O(t)$ bước, và bước 4 tốn $O(|T(T(T(X)))|)$ bước. Với đơn tử tập lũy thừa trên $2$ điểm, $t = 4$ và $|T(T(T(X)))| = 2^{16}$. Hàm `CheckLaws` cũng kiểm tra tính tự nhiên trên mọi ánh xạ giữa các tập nhỏ. Sau đây là ba luật.

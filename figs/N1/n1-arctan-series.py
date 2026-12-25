@@ -24,7 +24,8 @@ assert abs(s(21, 1.3) - math.atan(1.3)) > 3
 
 ALT = ("One panel. The black graph of arctan x rises gently through the origin. Four polynomial curves agree with it "
        "near 0, where a point marks x = 1/5; between the dashed vertical lines at -1 and 1 they stay close to it, "
-       "and outside these lines they turn sharply up or down.")
+       "and outside these lines the curves of degree 9 and 21 turn away sharply, up on the right and down on the "
+       "left. The line of degree 1 and the curve of degree 3 leave it more slowly.")
 
 
 @figure("n1-arctan-series", size=(FULL, 2.2), aspect="auto", alt=ALT)

@@ -10,6 +10,9 @@ A smooth function $f$ on $M$ has a differential $df_p \colon T_pM \to T_{f(p)}\m
 The **cotangent space** of $M$ at $p$ is the [[dual-space|dual space]] $T_p^*M$ of $T_pM$, the space of the linear maps $T_pM \to \mathbb{R}$ (@def:dual-space). Its elements are the **covectors** at $p$.
 :::
 
+::: lean def:tgt-cotangent-space
+:::
+
 For a smooth function $f$, identify $T_{f(p)}\mathbb{R}$ with $\mathbb{R}$ by $c \, d/dt \mapsto c$. Then $df_p$ becomes the covector
 $$ df_p(v) = v(f) , \qquad v \in T_pM . $$ {#eq:tgt-df}
 Indeed $df_p(v)$ is the derivation $g \mapsto v(g \circ f)$, and its coefficient of $d/dt$ is its value $v(f)$ on the coordinate function $t$ of $\mathbb{R}$. So $df_p$ records the derivatives of $f$ along all tangent vectors at $p$. In $\mathbb{R}^n$, $df_{\mathbf{a}}(\mathbf{v}) = \nabla f(\mathbf{a}) \cdot \mathbf{v}$: the covector is the row of partial derivatives that acts on column vectors.
@@ -54,6 +57,9 @@ This picture fits the change of coordinates. Stretch the plane by $2$ in the $x$
 
 ::: definition def:tgt-cotangent-bundle (Cotangent bundle)
 The **cotangent bundle** of $M$ is the disjoint union $T^*M = \bigsqcup_{p \in M} T_p^*M$ of the cotangent spaces, with the projection $\pi(p, \omega) = p$. For a smooth chart $(U, (x^i))$ its natural chart sends $\big( p, \sum_i \xi_i \, dx^i|_p \big)$ to $(x^1(p), \dots, x^n(p), \xi_1, \dots, \xi_n)$.
+:::
+
+::: lean def:tgt-cotangent-bundle
 :::
 
 The proof of @thm:tgt-tangent-bundle works again, word for word. The only change is the transition map, which is now

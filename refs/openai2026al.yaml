@@ -1,0 +1,11 @@
+key: openai2026al
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Vojta's conjecture and strong Bombieri-Lang
+series: Preprint of December 11, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf
+open: true
+note: Claims an effective form of Vojta's truncated height conjecture over number fields for points of bounded degree, Lang's geometric conjecture and the strong Bombieri-Lang conjecture over finitely generated fields of characteristic zero. Not refereed.

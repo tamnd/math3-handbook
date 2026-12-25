@@ -1,7 +1,7 @@
 ---
 title: Nhóm tự do không cần từ
 source: content/F6-category-theory/07-adjoint-functor-theorems/04-aft-free-groups.md
-source_hash: "8b4aeb18"
+source_hash: "5439b6dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $H$ là một nhóm, cho $T \subseteq H$, và đặt $\kappa = \max(|T|, \al
 
 ::: proof
 Theo @prop:cos-words, mỗi phần tử của $\langle T \rangle$ là một tích $t_1^{\epsilon_1} \cdots t_n^{\epsilon_n}$ với $n \ge 0$, $t_i \in T$ và $\epsilon_i = \pm 1$. Cho $A_n$ là tập các tích như vậy có độ dài $n$. Nó là ảnh của $(T \times \{1, -1\})^n$. Theo @thm:crd-hessenberg, $|T \times \{1, -1\}| \le \kappa \cdot \kappa = \kappa$, và theo quy nạp theo $n$, $|A_n| \le \kappa^n = \kappa$ với $n \ge 1$. Ngoài ra $|A_0| = 1$. Theo @thm:crd-union-bound, $|\langle T \rangle| = |\bigcup_n A_n| \le \aleph_0 \cdot \kappa = \kappa$.
+:::
+
+::: lean prop:aft-size-bound
 :::
 
 Cận này là tốt nhất theo cả hai nghĩa. Nhóm tự do trên một tập hữu hạn khác rỗng là vô hạn đếm được, nên cần có $\aleph_0$. Một tập $T$ gồm $\kappa$ phần tử phân biệt cho ít nhất $\kappa$ phần tử, nên cần có $|T|$.
@@ -78,6 +81,9 @@ Với một nhóm hữu hạn $G$ và một tập $\{1, \dots, k\}$, gói `aft` 
 1. với mỗi ánh xạ $f \colon \{1, \dots, k\} \to G$, theo thứ tự của một đồng hồ đo đường
 2. | tính $H = \langle f(1), \dots, f(k) \rangle$, là bao đóng của $\{e\}$ dưới phép nhân trái với mỗi $f(i)$
 3. | nếu $H$ có trong danh sách thì cộng $1$ vào số đếm của nó; nếu không thì thêm $H$ vào danh sách với số đếm $1$
+:::
+
+::: lean alg:aft-solution-set
 :::
 
 Trong một nhóm hữu hạn, một tập con khác rỗng đóng với phép nhân là một nhóm con, vì $g^{-1}$ là một lũy thừa của $g$. Vậy bước 2 tính được $\langle f(1), \dots, f(k) \rangle$. Có $|G|^k$ ánh xạ, và bước 2 tốn $O(k \, |G|)$ phép nhân cho mỗi ánh xạ, nên thuật toán tốn $O(k \, |G|^{k+1})$ phép nhân. Đây là vòng lặp.

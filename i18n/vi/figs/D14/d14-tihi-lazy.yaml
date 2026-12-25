@@ -1,0 +1,7 @@
+# The labels of figs/D14/d14-tihi-lazy.py in Vietnamese.
+'yes if both': 'có nếu cả hai từ'
+'words below say yes': 'bên dưới trả lời có'
+'yes if the path': 'có nếu nhánh'
+'does not accept': 'không chấp nhận'
+alt:
+  d14-tihi-lazy: "Một cây nhị phân có bốn mức với gốc y ở trên cùng. Bên dưới y là y0 và y1, rồi đến bốn từ từ y00 đến y11, và ở dưới cùng là tám lá từ y000 đến y111 trong các khung tô màu. Ở bên trái ba mức trên có dòng chữ: có nếu cả hai từ bên dưới trả lời có. Ở bên trái các lá có dòng chữ: có nếu nhánh không chấp nhận."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.78pt" height="150.77pt" viewBox="0 0 369.78 150.77">
 <!-- figure n1-harmonic-blocks from figs/N1/n1-harmonic-blocks.py, function harmonic_blocks; fig:ser-harmonic-blocks -->
-<metadata id="m3-figure">{"name": "n1-harmonic-blocks", "source": "figs/N1/n1-harmonic-blocks.py", "function": "harmonic_blocks", "labels": ["fig:ser-harmonic-blocks"], "sha256": "ea9ab15b478805904ad2874d6975203b2e5edb6e7009054d144e638dfd3591da", "alt": "Bars of height 1/k, grouped in blocks of 1, 2, 4 and 8 bars, each block with a shaded rectangle of area one half."}</metadata>
+<metadata id="m3-figure">{"name": "n1-harmonic-blocks", "source": "figs/N1/n1-harmonic-blocks.py", "function": "harmonic_blocks", "labels": ["fig:ser-harmonic-blocks"], "sha256": "ee44fee9b12f8d476c817fc75b6f3c7e623485fe49747f52783d93c7187bb133", "alt": "Bars of height 1/k, grouped in blocks of 1, 2, 4 and 8 bars, each block with a shaded rectangle of area one half. Before these blocks stands the first bar, of height 1, by itself."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,5 @@
+# Labels and alt text of figs/T8/t8-dgsc-sizes.py in Vietnamese.
+'lower bound': 'cận dưới'
+'upper bound': 'cận trên'
+alt:
+  t8-dgsc-sizes: "Hai đường đi xuống theo lôgarit cơ số 10 của r, từ 0 đến 7. Cận trên bắt đầu tại 1 và giảm nhanh hơn, với hệ số góc -3/2. Cận dưới bắt đầu tại -1 với hệ số góc -1. Hai đường cắt nhau tại 4, tức là khi r bằng 10^4. Hình nêm giữa chúng ở bên trái 4 được tô."

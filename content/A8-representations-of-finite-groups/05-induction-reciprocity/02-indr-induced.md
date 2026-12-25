@@ -36,6 +36,9 @@ $$ \operatorname{Ind}_H^G \psi(g) = \frac{1}{|H|}\sum_{x \in G}\psi^{\circ}(x^{-
 If $\psi$ is a character of $H$, then $\operatorname{Ind}_H^G\psi$ is called the **induced character**.
 :::
 
+::: lean def:indr-induced-character
+:::
+
 ::: theorem thm:indr-induced-character (The character of an induced representation) {lean="none: Mathlib has induced representations but not the formula for their characters, and the proof is left to a later pass"}
 Let $W$ be a representation of $H$ with the character $\psi$.
 

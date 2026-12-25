@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/06-multipliers/exercises.md
-source_hash: "d90c8632"
+source_hash: "3026d19e"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ Chạy @alg:hml-lower-bound với $20$ bước cho hình vuông và cho hình tr
 
 ::: exercise exr:hml-lean {level=2 lean=true}
 Mathlib có toán tử $T_g$ trên các hàm Schwartz với tên `SchwartzMap.fourierMultiplierCLM`. Chứng minh trong Lean rằng $T_g T_h = T_{gh}$ với hai ký hiệu tăng ôn hòa, và rằng $T_g$ và $T_h$ giao hoán.
+:::
+
+::: lean exr:hml-lean
 :::
 
 ## Cùng trao đổi

@@ -18,6 +18,9 @@ So equivalent representations have the same traces. The converse is the question
 The **character of a representation** $\rho: G \to \mathrm{GL}(V)$ is the function $\chi_\rho: G \to \mathbb{C}$ with $\chi_\rho(g) = \operatorname{tr}\rho(g)$. We also write $\chi_V$. The degree of $\chi_\rho$ is the degree of $\rho$. The character of an irreducible representation is an **irreducible character**, and $\operatorname{Irr}(G)$ is the set of the irreducible characters of $G$.
 :::
 
+::: lean def:chor-character
+:::
+
 If $f: V \to W$ is an equivalence from $\rho$ to $\sigma$, then $\sigma(g) = f\rho(g)f^{-1}$, and the computation above gives $\chi_\sigma = \chi_\rho$. A character is not a homomorphism in general, since the trace of a product is not the product of the traces.
 
 The first examples come from Chapter 1.
@@ -51,6 +54,9 @@ Let $\chi$ be the character of a representation $\rho: G \to \mathrm{GL}(V)$ of 
 2. $\rho(g)^m = \rho(g^m) = I$, so the minimal polynomial of $\rho(g)$ divides $x^m - 1$. This polynomial has the $m$ distinct roots $e^{2\pi ik/m}$, so $\rho(g)$ is diagonalizable by A2, @thm:minp-diagonalizable, and each eigenvalue is a root of $x^m - 1$. The trace is the sum of the eigenvalues.
 3. In a basis of eigenvectors, $\rho(g^{-1}) = \rho(g)^{-1}$ is diagonal with the entries $\lambda_i^{-1}$. Since $|\lambda_i| = 1$, $\lambda_i^{-1} = \overline{\lambda_i}$, and the sum is $\overline{\chi(g)}$.
 4. The triangle inequality gives $|\chi(g)| \le \sum |\lambda_i| = n$. Also $|\chi(g)|^2 = \sum_{i,j} \lambda_i\overline{\lambda_j}$, and each of the $n^2$ terms has real part at most $1$, with equality only when $\lambda_i = \lambda_j$. So $|\chi(g)| = n$ exactly when all $\lambda_i$ are equal to one $\lambda$. Then the diagonalizable map $\rho(g)$ has the one eigenvalue $\lambda$, so it is $\lambda I$. Conversely, $\rho(g) = cI$ with $c^m = 1$ gives $|\chi(g)| = n|c| = n$.
+:::
+
+::: lean prop:chor-basic
 :::
 
 So a character is a function on the conjugacy classes, and its values are sums of roots of unity. @fig:chor-eigenvalues shows part 2 for the standard representation of $S_4$. A cycle of length $\ell$ acts on its $\ell$ coordinates with the eigenvalues $1, \zeta, \dots, \zeta^{\ell - 1}$, where $\zeta = e^{2\pi i/\ell}$. So a permutation has on $\mathbb{C}^4$ the roots of unity of all its cycles, and on $V_0$ the same list with one eigenvalue $1$ removed. For $(1\ 2\ 3\ 4)$ this leaves $i, -1, -i$, with the sum $-1$.

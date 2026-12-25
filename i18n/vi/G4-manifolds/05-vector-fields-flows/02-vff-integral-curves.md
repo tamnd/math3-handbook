@@ -1,7 +1,7 @@
 ---
 title: Đường cong tích phân
 source: content/G4-manifolds/05-vector-fields-flows/02-vff-integral-curves.md
-source_hash: "624a5734"
+source_hash: "d26d2b23"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một đường dòng của một trường trong $\mathbb{R}^n$ là một đư�
 Cho $X$ là một trường vectơ trơn trên $M$. Một **đường cong tích phân** của $X$ là một đường cong trơn $\gamma \colon J \to M$ trên một khoảng mở $J \subseteq \mathbb{R}$ sao cho
 $$ \gamma'(t) = X_{\gamma(t)} \qquad \text{với mọi } t \in J . $$ {#eq:vff-integral-curve}
 Nếu $0 \in J$, điểm $\gamma(0)$ là điểm xuất phát của nó.
+:::
+
+::: lean def:vff-integral-curve
 :::
 
 Trong một bản đồ $(U, (x^i))$, viết $\hat{\gamma}^i = x^i \circ \gamma$ cho các tọa độ của đường cong và $\hat{X}^i = X^i \circ \varphi^{-1}$ cho các thành phần của trường như các hàm trên $\varphi(U)$. Theo @def:tgt-velocity, $\gamma'(t) = \sum_i (\hat{\gamma}^i)'(t) \, \partial/\partial x^i$. Vậy chừng nào đường cong còn nằm trong $U$, @eq:vff-integral-curve là hệ phương trình vi phân
@@ -52,6 +55,9 @@ Cho $X$ là một trường vectơ trơn trên $M$ và $p \in M$.
 1. Lấy một bản đồ $(U, \varphi)$ tại $p$ và một quả cầu đóng $\bar{B}$ tâm $\varphi(p)$ trong $\varphi(U)$. Cắt trường $\hat{X} = (\hat{X}^1, \dots, \hat{X}^n)$ theo @lem:vff-cutoff, được một ánh xạ Lipschitz $\tilde{X}$ bằng $\hat{X}$ trên $\bar{B}$. Theo @thm:cmap-picard-lindelof trên $[0, 1]$, và trên $[-1, 0]$ sau phép thế $t \mapsto -t$, bài toán $\mathbf{y}' = \tilde{X}(\mathbf{y})$, $\mathbf{y}(0) = \varphi(p)$, có một nghiệm trên $[-1, 1]$. Nghiệm này liên tục, nên nó nằm trong quả cầu mở $B$ khi $|t| < \varepsilon$, với một $\varepsilon > 0$ nào đó. Ở đó nó là nghiệm của @eq:vff-ode. Nghiệm thuộc lớp $C^1$, nên $\hat{X}(\mathbf{y}(t))$ thuộc lớp $C^1$, nên $\mathbf{y}$ thuộc lớp $C^2$, và cứ thế: $\mathbf{y}$ trơn. Đường cong $\gamma = \varphi^{-1} \circ \mathbf{y}$ là đường cong tích phân cần tìm.
 2. Cho $\gamma_1$ và $\gamma_2$ là các đường cong tích phân trên $J_1$ và $J_2$ trùng nhau tại thời điểm $t_0$. Cho $S$ là tập các $t \in J_1 \cap J_2$ với $\gamma_1(t) = \gamma_2(t)$. Nó chứa $t_0$. Nó đóng trong $J_1 \cap J_2$, vì $M$ Hausdorff. Nó mở: nếu $\gamma_1(t_1) = \gamma_2(t_1) = q$, lấy một bản đồ tại $q$ và một trường đã cắt $\tilde{X}$ như trong mục 1. Gần $t_1$, cả hai đường cong nằm trong quả cầu mà trên đó $\tilde{X} = \hat{X}$, nên cả hai đều là nghiệm của $\mathbf{y}' = \tilde{X}(\mathbf{y})$ với cùng giá trị tại $t_1$. Tính duy nhất trong @thm:cmap-picard-lindelof cho $\gamma_1 = \gamma_2$ gần $t_1$. Khoảng $J_1 \cap J_2$ liên thông, nên $S = J_1 \cap J_2$.
 3. Cho $J_p$ là hợp của các miền xác định của mọi đường cong tích phân xuất phát tại $p$. Nó là một khoảng mở, vì là hợp của các khoảng mở chứa $0$. Với $t \in J_p$, đặt $\gamma_p(t) = \gamma(t)$ với một đường cong $\gamma$ bất kỳ như vậy có miền xác định chứa $t$. Theo mục 2, giá trị này không phụ thuộc vào cách chọn $\gamma$. Gần mỗi $t$, $\gamma_p$ trùng với một đường cong tích phân, nên nó là một đường cong tích phân.
+:::
+
+::: lean thm:vff-integral-curves
 :::
 
 Đường cong $\gamma_p$ là **đường cong tích phân cực đại** của $X$ xuất phát tại $p$. Cực đại nghĩa là nó không thể được kéo dài thành một đường cong tích phân trên một khoảng lớn hơn. Trong N2, một đường dòng chỉ cần thuộc lớp $C^1$, nhưng theo lập luận của mục 1, các đường dòng của một trường trơn là trơn.

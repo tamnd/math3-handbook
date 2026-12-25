@@ -1,7 +1,7 @@
 ---
 title: "Số nguyên đại số"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/02-bpq-integers.md
-source_hash: "67219bc3"
+source_hash: "608eff6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các số $i$, $\sqrt 2$ và $\omega = e^{2\pi i/3}$ không phải là số nguy
 
 ::: definition def:bpq-algebraic-integer (Số nguyên đại số)
 Một số phức $\alpha$ là một **số nguyên đại số** nếu $f(\alpha) = 0$ với một đa thức monic $f = x^n + a_{n-1}x^{n-1} + \dots + a_0$ nào đó, trong đó $n \ge 1$ và $a_0, \dots, a_{n-1} \in \mathbb{Z}$.
+:::
+
+::: lean def:bpq-algebraic-integer
 :::
 
 Mỗi số nguyên $m$ là một số nguyên đại số, là nghiệm của $x - m$. Mỗi căn của đơn vị $\varepsilon$ với $\varepsilon^n = 1$ là một số nguyên đại số, là nghiệm của $x^n - 1$. Tỉ số vàng $\varphi = \frac{1 + \sqrt 5}{2}$ là một số nguyên đại số, là nghiệm của $x^2 - x - 1$. Mỗi số nguyên đại số là một [[algebraic-number|số đại số]], nhưng không phải mỗi số đại số đều là số nguyên đại số.
@@ -45,6 +48,9 @@ Với $\alpha \in \mathbb{C}$, các khẳng định sau là tương đương.
 (2) kéo theo (1). Cho $f_1(\alpha), \dots, f_s(\alpha)$ sinh ra $\mathbb{Z}[\alpha]$, với $f_i \in \mathbb{Z}[x]$, và cho $K$ lớn hơn bậc của mỗi $f_i$. Khi đó $\alpha^K = \sum_i c_if_i(\alpha)$ với các số nguyên $c_i$. Vậy $\alpha$ là một nghiệm của $x^K - \sum_i c_if_i$, một đa thức monic với hệ số nguyên.
 :::
 
+::: lean prop:bpq-module-criterion
+:::
+
 ## Tổng và tích
 
 ::: theorem thm:bpq-ring (Các số nguyên đại số tạo thành một vành)
@@ -53,6 +59,9 @@ Nếu $\alpha$ và $\beta$ là các số nguyên đại số, thì $\alpha + \be
 
 ::: proof
 Cho $\alpha$ và $\beta$ là nghiệm của các đa thức monic trong $\mathbb{Z}[x]$ có bậc $n$ và $m$. Gọi $M$ là $\mathbb{Z}$-bao tuyến tính của $nm$ số $\alpha^i\beta^j$ với $0 \le i < n$ và $0 \le j < m$. Khi đó $1 \in M$. Như trong chứng minh của @prop:bpq-module-criterion, $\alpha^n$ là một tổ hợp nguyên của $1, \dots, \alpha^{n-1}$, nên $\alpha M \subseteq M$. Tương tự, $\beta M \subseteq M$. Vậy $(\alpha + \beta)M \subseteq M$ và $\alpha\beta M \subseteq M$, và phần 3 của @prop:bpq-module-criterion áp dụng được cho $\alpha + \beta$ và cho $\alpha\beta$. Cuối cùng, $-\alpha$ là một nghiệm của $(-1)^nf(-x)$ nếu $\alpha$ là một nghiệm của $f$.
+:::
+
+::: lean thm:bpq-ring
 :::
 
 Chứng minh này không chỉ ra đa thức cụ thể nào. Với $\sqrt 2 + \sqrt 3$, bình phương hai lần cho $(x^2 - 5)^2 = 24$, nên nó là một nghiệm của $x^4 - 10x^2 + 1$.
@@ -71,6 +80,9 @@ Cho $\alpha$ là một số nguyên đại số.
 2. Với $\alpha$ hữu tỉ, $m = x - \alpha$. Theo phần 1, $\alpha \in \mathbb{Z}$.
 :::
 
+::: lean prop:bpq-rational
+:::
+
 Vậy một số hữu tỉ là nghiệm của một đa thức monic với hệ số nguyên thì là một số nguyên, và $\frac12$ không phải là số nguyên đại số.
 
 ## Các giá trị của đặc trưng
@@ -81,6 +93,9 @@ Cho $\chi$ là một đặc trưng của $G$. Mỗi giá trị $\chi(g)$ là m�
 
 ::: proof
 Theo phần 2 của @prop:chor-basic, $\chi(g)$ là một tổng các căn của đơn vị. Mỗi căn của đơn vị là một số nguyên đại số, và tổng cũng vậy theo @thm:bpq-ring. Khẳng định thứ hai là phần 2 của @prop:bpq-rational.
+:::
+
+::: lean prop:bpq-character-values
 :::
 
 Giá trị $\varphi$ của một đặc trưng bậc $3$ của $A_5$ (@thm:ctab-a5) là một số nguyên đại số không hữu tỉ. Một đặc trưng bậc $2$ tại một phần tử cấp $5$ nhận giá trị $\varepsilon_1 + \varepsilon_2$ với hai căn bậc năm của đơn vị. @fig:bpq-sums cho thấy $15$ giá trị có thể có. Giá trị tuyệt đối của chúng là $2$, $\varphi$ và $\varphi - 1$.

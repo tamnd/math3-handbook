@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ trên một cơ sở"
 source: content/G13-schemes/04-fibre-products/02-fpr-base.md
-source_hash: "7ff554e5"
+source_hash: "92fd1c03"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một đại số trên $\mathbb{R}$ là một vành cùng với một đồng c
 
 ::: definition def:fpr-over (Lược đồ trên một cơ sở)
 Cho $S$ là một lược đồ. Một **S-lược đồ** là một lược đồ $X$ cùng với một cấu xạ $X \to S$, gọi là *cấu xạ cấu trúc*. Một *$S$-cấu xạ* từ $X$ đến $Y$ là một cấu xạ $h : X \to Y$ mà hợp thành của $h$ với $Y \to S$ là cấu xạ cấu trúc của $X$. Ta viết $\operatorname{Hom}_S(X, Y)$ cho tập các $S$-cấu xạ. Nếu $S = \operatorname{Spec} A$, ta cũng nói *$A$-lược đồ* và *$A$-cấu xạ*.
+:::
+
+::: lean def:fpr-over
 :::
 
 Theo @thm:aff-adjunction, một $A$-lược đồ là một lược đồ $X$ cùng với một đồng cấu $A \to \Gamma(X, \mathcal{O}_X)$. Vậy mọi vành $\mathcal{O}_X(U)$ là các $A$-đại số, và các phép thu hẹp là $A$-tuyến tính. Một cấu xạ là một $A$-cấu xạ khi và chỉ khi phép kéo lùi các hàm của nó là $A$-tuyến tính. Với một trường, đây là điều kiện của @rem:lrs-linear. Với $S = \operatorname{Spec} k$ ta được các $k$-lược đồ và các $k$-cấu xạ của @sec:schm-points. Mỗi lược đồ là một $\mathbb{Z}$-lược đồ theo đúng một cách (@cor:aff-canonical-map), và mọi cấu xạ đều là $\mathbb{Z}$-cấu xạ.
@@ -34,6 +37,9 @@ Cho $X$ và $Y$ là các $S$-lược đồ. Ta tìm $S$-lược đồ có các �
 
 ::: definition def:fpr-fibre-product (Tích thớ của các lược đồ)
 Cho $f : X \to S$ và $g : Y \to S$ là các cấu xạ giữa các lược đồ. Một **tích thớ của các lược đồ** $X$ và $Y$ trên $S$ là một lược đồ $X \times_S Y$ cùng với các cấu xạ $p : X \times_S Y \to X$ và $q : X \times_S Y \to Y$ sao cho $f \circ p = g \circ q$, và có tính chất phổ dụng sau. Với mỗi lược đồ $T$ và mọi cấu xạ $a : T \to X$ và $b : T \to Y$ thỏa mãn $f \circ a = g \circ b$, có đúng một cấu xạ $h : T \to X \times_S Y$ với $p \circ h = a$ và $q \circ h = b$. Ta viết $h = (a, b)$.
+:::
+
+::: lean def:fpr-fibre-product
 :::
 
 Định nghĩa nói rằng hình vuông trong @fig:fpr-square là một hình vuông tích thớ trong phạm trù các lược đồ. Theo các điểm với giá trị trong $T$, ta có một song ánh

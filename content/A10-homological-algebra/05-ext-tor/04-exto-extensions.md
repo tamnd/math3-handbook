@@ -14,6 +14,9 @@ The sequence $\xi$ gives a connecting morphism $\delta\colon \operatorname{Hom}(
 The *class* of the extension $\xi$ is $c(\xi) = \delta(1_A) \in \operatorname{Ext}^1(A, B)$.
 :::
 
+::: lean def:exto-class
+:::
+
 The class is $0$ exactly when $1_A$ comes from $\operatorname{Hom}(A, E)$, that is, when $\xi$ splits. So $c(\xi)$ is the obstacle to a splitting. The next lemma computes it.
 
 ::: lemma lem:exto-class (The class by a resolution) {lean="none: the proof is long and is left to a later pass"}
@@ -68,6 +71,9 @@ Let $(b, e, a)$ be a morphism from an extension $\xi$ of $A$ by $B$ to an extens
 
 ::: proof
 The morphism of extensions gives a morphism of the long exact sequences of $\operatorname{Hom}(A, -)$. So $b_\ast\delta(1_A) = \delta'(a)$ for $\delta'\colon \operatorname{Hom}(A, A') \to \operatorname{Ext}^1(A, B')$. Composition with $a$ is a natural transformation $\operatorname{Hom}(A', -) \to \operatorname{Hom}(A, -)$, and the connecting morphisms commute with it. So $\delta'(a) = \delta'(a^\ast 1_{A'}) = a^\ast c(\xi')$. The last claims are the cases $a = 1$ and $b = 1$.
+:::
+
+::: lean prop:exto-morphism
 :::
 
 In @sec:exto-opening the extension $E$ is the pullback of $0 \to \mathbb{Z} \xrightarrow{6} \mathbb{Z} \to \mathbb{Z}/6 \to 0$ along $g$.

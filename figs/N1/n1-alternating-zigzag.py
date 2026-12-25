@@ -24,7 +24,7 @@ for n in range(N):
 assert all(S[2 * i] > S[2 * i + 2] for i in range((N - 1) // 2)) and all(S[2 * i + 1] < S[2 * i + 3] for i in range((N - 2) // 2))
 
 
-@figure("n1-alternating-zigzag", size=(WIDE, 2.3), aspect="auto", alt="Partial sums that jump up and down around a dashed level line, with jumps that shrink.")
+@figure("n1-alternating-zigzag", size=(WIDE, 2.3), aspect="auto", alt="Sixteen partial sums s_n that jump up and down around a dashed level line L, with jumps that shrink. The filled points for odd n lie above the line and fall toward it, the open points for even n lie below it and rise toward it. A brace between the sixth and the seventh point has the label a_7: it is the length of this jump.")
 def zigzag(c):
     c.axes(0, N + 0.6, 0.4, 1.05, xlabel="n", ylabel="s_n", xticks=[1, 4, 8, 12, 16], yticks=[0.5, L, 1],
            yticklabels=["0.5", r"$L$", "1"], origin=(0, 0.4), zero="")

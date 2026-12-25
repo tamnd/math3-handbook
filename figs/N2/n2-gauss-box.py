@@ -47,9 +47,9 @@ for pts, n in FACES:
     assert abs(np.linalg.norm(n) - 1) < 1e-12 and (m - CENTRE) @ n > 0
     for p, q in itertools.combinations(pts, 2):
         assert abs((q - p) @ n) < 1e-12
-ALT = ("A box drawn in space with its hidden edges dashed. From the middle of each face an arrow points straight "
-       "out of the box; the arrows on the three hidden faces show dimmed. A line parallel to the long side of the "
-       "box enters it through the back face, marked minus e1, and leaves through the front face, marked e1.")
+ALT = ("A box drawn in space with its hidden edges dashed. From the middle of each face an arrow points straight out "
+       "of the box; the arrows on the three hidden faces show dimmed. A line parallel to the long side of the box "
+       "enters it through the left face, marked minus e1, and leaves through the right face, marked e1.")
 
 
 @figure("n2-gauss-box", size=(3.0, 2.3), view=VIEW, alt=ALT)

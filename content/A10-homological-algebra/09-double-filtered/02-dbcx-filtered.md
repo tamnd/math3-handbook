@@ -16,6 +16,9 @@ A **filtered complex** is a complex $C$ with subcomplexes $F^pC$ for $p \in \mat
 A morphism of filtered complexes is a morphism of complexes $f\colon C \to C'$ with $f(F^pC) \subseteq F^pC'$ for all $p$.
 :::
 
+::: lean def:dbcx-filtered
+:::
+
 The numbers $s$ and $t$ may depend on $n$. A bounded filtration is bounded below and exhaustive. @fig:dbcx-filtration shows the layers. The filtration of $C$ gives one of the cohomology:
 $$ F^pH^n(C) = \operatorname{im}\big(H^n(F^pC) \to H^n(C)\big) . $$ {#eq:dbcx-limit-filtration}
 These are the classes that have a cocycle in $F^pC$.

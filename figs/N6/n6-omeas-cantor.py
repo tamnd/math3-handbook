@@ -31,8 +31,8 @@ assert sum(Fr(2 ** (n - 1), 3 ** n) for n in range(1, 200)) > 1 - Fr(1, 10 ** 30
 
 ALT = ("Five rows. The top row is the interval from 0 to 1. Each row below keeps the outer thirds of each piece of "
        "the row above, so the rows have 1, 2, 4, 8 and 16 pieces. The removed middle thirds are dashed, and the "
-       "numbers 1/3, 2/9, 4/27 and 8/81 on the right give their total length in each row; the sum of all of them "
-       "is 1.")
+       "numbers 1/3, 2/9, 4/27 and 8/81 on the right give their total length in each row; the whole series 1/3 + 2/9 "
+       "+ 4/27 and so on has the sum 1.")
 
 
 @figure("n6-omeas-cantor", size=(FULL * 0.9, 1.9), aspect="auto", alt=ALT)

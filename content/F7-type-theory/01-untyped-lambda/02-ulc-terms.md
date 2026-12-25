@@ -73,6 +73,9 @@ Clause 3 compares the bodies after both bound variables are renamed to one new v
 3. First, if $A =_\alpha B$ and a variable $v$ occurs in neither $A$ nor $B$, then $A\{v/u\} =_\alpha B\{v/u\}$ for each variable $u$. The proof is by induction on the size of $A$, with a new variable in clause 3 that is different from $u$ and $v$. Now induct on the size of $M$. A variable has no bound variables. If $M = P Q$, the induction hypothesis gives $P' =_\alpha P$ for the set $X$, and then $Q' =_\alpha Q$ for $X$ with the variables of $P'$ added, and clause 2 gives $P' Q' =_\alpha P Q$. If $M = \lambda x.P$, take a variable $z$ that occurs neither in $M$ nor in $X$; there is one, since the set of variables is infinite. The term $P\{z/x\}$ has the size of $P$, so the induction hypothesis gives $P' =_\alpha P\{z/x\}$ whose bound variables differ from each other and from $X \cup \{ z \}$. Then $\lambda z.P' =_\alpha \lambda x.P$ by clause 3: for a variable $w$ that occurs in neither term, the fact at the start of this part gives $P'\{w/z\} =_\alpha P\{z/x\}\{w/z\} = P\{w/x\}$.
 :::
 
+::: lean prop:ulc-alpha
+:::
+
 From now on we treat α-equivalent terms as equal, and we write $M = N$ for $M =_\alpha N$. With part 3 of @prop:ulc-alpha we also follow the convention of Barendregt [@barendregt1984, Section 2.1]. In a proof or a definition that involves finitely many terms, their bound variables are chosen different from each other and from their free variables. Every definition below gives α-equivalent results on α-equivalent terms, so the convention is safe; @sec:ulc-de-bruijn makes this exact by a notation in which α-equivalent terms are the same.
 
 Lean treats bound names in the same way. Its terms keep the names of bound variables only as hints for printing (@sec:ulc-de-bruijn), so two functions that differ in their bound names are the same term, and `rfl` proves them equal.

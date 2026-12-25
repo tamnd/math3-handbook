@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/exercises.md
-source_hash: "5cb2661d"
+source_hash: "fccb7ab1"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,4 +94,7 @@ example {n : Type*} [Fintype n] [DecidableEq n] (g : (Matrix n n ℝ)ˣ)
         (g : Matrix n n ℝ) * Y * (↑g⁻¹ : Matrix n n ℝ)⁆ := by
   sorry
 ```
+:::
+
+::: lean exr:gliea-lean
 :::

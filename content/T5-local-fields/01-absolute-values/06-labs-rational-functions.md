@@ -21,6 +21,9 @@ Let $k$ be a field, and let $\lvert f \rvert$ be a nontrivial absolute value on 
 The residue field is $k[t]/(P)$ in the first case and $k$ in the second.
 :::
 
+::: lean thm:labs-rational-places
+:::
+
 The plan is that of Ostrowski's theorem. If $t$ is not large, the small polynomials form a prime ideal, and it gives $P$. If $t$ is large, the term of highest degree decides, and we are at infinity.
 
 ::: proof
@@ -61,7 +64,7 @@ Why do several points give one place? Let $\alpha$ and $\alpha + 1$ be the zeros
 
 ## The product formula
 
-::: proposition prop:labs-product-formula (Product formula for $k(t)$)
+::: proposition prop:labs-product-formula (Product formula for $k(t)$) {lean="none: this library has the formula only for polynomials, not for rational functions"}
 Let $f \in k(t)^\times$. Then $\operatorname{ord}_P(f) = 0$ for all but finitely many $P$, and
 $$ \operatorname{ord}_\infty(f) + \sum_P \deg(P)\operatorname{ord}_P(f) = 0 , \qquad \text{that is,} \qquad \lvert f \rvert_\infty \cdot \prod_P \lvert f \rvert_P = 1 . $$ {#eq:labs-product-formula}
 Here $P$ runs through the monic irreducible polynomials in $k[t]$.

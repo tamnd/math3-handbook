@@ -16,6 +16,9 @@ By @thm:snf-elementary, $V_A \cong \bigoplus_{j} k[x]/(p_j^{e_j})$, with each $p
 If each $e_j = 1$, then $V_A$ is a direct sum of the simple modules $k[x]/(p_j)$, so it is semisimple. Let some $e = e_j \geq 2$, with $p = p_j$. The summand $U = k[x]/(p^e)$ is a submodule of $V_A$. Its submodules are the $(p^i)/(p^e)$ with $0 \leq i \leq e$, a chain, by the correspondence of @thm:modh-isomorphism-theorems. The only simple one is $(p^{e-1})/(p^e)$, which is not all of $U$. So $U$ is not semisimple, and neither is $V_A$, by @prop:ssm-sub-quotient.
 :::
 
+::: lean thm:ssm-operator
+:::
+
 Over $\mathbb{C}$ each irreducible polynomial has degree $1$. So $V_A$ is semisimple exactly when $A$ is diagonalizable (@prop:canf-diagonalizable). Over $\mathbb{R}$ the rotation by a right angle has $m_A = x^2 + 1$, so it is semisimple, while it has no eigenvector.
 
 ::: example ex:ssm-jordan (A diagonal matrix and a Jordan block)
@@ -39,6 +42,9 @@ Input: an $n \times n$ matrix $A$ over $\mathbb{Q}$, $n \geq 1$. Output: $m_A$, 
 2. $g \gets \gcd(m, m')$, made monic, by Euclid's algorithm
 3. $r \gets m / g$
 4. return $m$, $r$, and whether $g = 1$
+:::
+
+::: lean alg:ssm-test
 :::
 
 The invariant factors come from the Smith form of $xI - A$ over $\mathbb{Q}[x]$, which presents $V_A$ (@thm:canf-presentation). The function `Test` in `examples/A6/semisimple` follows the algorithm, with the invariant factors of the package `canonical` of A4:

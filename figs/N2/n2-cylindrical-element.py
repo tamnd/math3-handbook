@@ -27,8 +27,8 @@ def arc(r, z):
 
 ALT = ("Three axes x, y, z. A small solid shaped like a piece of a thick pipe floats above the x, y plane: it lies "
        "between two cylinders about the z-axis, between two half planes through the z-axis, and between two "
-       "horizontal planes. Its three edges at one corner are labelled delta r, r delta theta and delta z. Faint "
-       "lines drop from it to its shadow in the x, y plane, a polar rectangle.")
+       "horizontal planes. Three of its edges are labelled delta r, r delta theta and delta z. Faint lines drop from "
+       "it to its shadow in the x, y plane, a polar rectangle.")
 
 
 @figure("n2-cylindrical-element", size=(3.0, 2.6), view=(30, 22), alt=ALT)
@@ -46,8 +46,8 @@ def cyl_element(c):
         for t in (T0, T1):
             c.segment3((r * math.cos(t), r * math.sin(t), 0), (r * math.cos(t), r * math.sin(t), Z0),
                        color="light", width=0.4, dash="dashed")
-    e0, e1 = (math.cos(T0), math.sin(T0)), (math.cos(T1), math.sin(T1))
-    c.label(((R0 + DR / 2) * e0[0], (R0 + DR / 2) * e0[1], Z1), r"\Delta r", pos="left", size="small", gap=6)
+    e1 = (math.cos(T1), math.sin(T1))
+    c.label(((R0 + DR / 2) * e1[0], (R0 + DR / 2) * e1[1], Z1), r"\Delta r", pos="above right", size="small")
     tm = (T0 + T1) / 2
     c.label(((R0 + DR) * math.cos(tm), (R0 + DR) * math.sin(tm), Z0), r"r\,\Delta\theta", pos="below right",
             size="small")

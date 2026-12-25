@@ -105,7 +105,7 @@ Two regular closed curves on $S^2$ are regularly homotopic if and only if they h
 1. Show that $\psi(1/z)$ is the image of $\psi(z)$ under a rotation of the sphere. Conclude that for a regular closed curve $c$ in $\mathbb{C} \setminus \{0\}$ the curves $\psi \circ c$ and $\psi \circ (1/c)$ are regularly homotopic on the sphere.
 2. Show that $\operatorname{tn}(1/c) = \operatorname{tn}(c) - 2w$, where $w$ is the winding number of $c$ around $0$.
 3. Let $|k| \geq 2$. Find a curve with turning number $k$ and winding number $1$ around $0$, and one with turning number $k$ and winding number $-1$.
-4. Finish the proof. Where do curves go that pass through the north pole?
+4. Finish the proof. What do you do with curves that pass through the north pole?
 :::
 
 ::: exercise exr:hpri-twice-dimension {level=3}

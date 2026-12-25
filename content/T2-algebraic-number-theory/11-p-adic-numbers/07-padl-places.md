@@ -53,7 +53,7 @@ So the $h_{\mathfrak{p}}(x)$ are different irreducible factors of $h(x)$. The su
 
 An embedding $\sigma \colon K \to \mathbb{C}$ gives the absolute value $\lvert \sigma(x) \rvert$, and the conjugate embedding gives the same one. For the product formula we set $\lvert x \rvert_\sigma = \lvert \sigma(x) \rvert$ for a real $\sigma$ and $\lvert x \rvert_\sigma = \lvert \sigma(x) \rvert^2$ for a complex one. The square is not an absolute value (@pit:padl-square), but it counts both conjugate embeddings.
 
-::: theorem thm:padl-places (The places of $K$ and the product formula)
+::: theorem thm:padl-places (The places of $K$ and the product formula) {lean="none: this library has the product formula, but not the list of all places"}
 1. Every nontrivial absolute value on $K$ is equivalent to $\lvert x \rvert_{\mathfrak{p}}$ for one prime $\mathfrak{p}$, or to $\lvert \sigma(x) \rvert$ for one embedding $\sigma$, which is unique up to conjugation.
 2. Let $x \in K^\times$. Then $\lvert x \rvert_v = 1$ for all but finitely many places $v$, and $\prod_v \lvert x \rvert_v = 1$. Here $v$ runs through the primes and through the embeddings up to conjugation.
 :::
@@ -65,9 +65,6 @@ An embedding $\sigma \colon K \to \mathbb{C}$ gives the absolute value $\lvert \
 
     *Uniqueness.* Let $\lvert \sigma(x) \rvert = \lvert \tau(x) \rvert^s$ for all $x \in K$. With $x = 2$ we get $s = 1$. We compare $\lvert \sigma(a + 1) \rvert^2$ and $\lvert \tau(a + 1) \rvert^2$ and see that $\sigma(a)$ and $\tau(a)$ have the same real part. So they are equal or conjugate.
 2. It is enough to take $x \in \mathcal{O}_K$, since every element of $K^\times$ is a quotient of such elements. Only the primes that divide $(x)$ have $\lvert x \rvert_{\mathfrak{p}} \neq 1$. The norm of ideals is multiplicative (@thm:idfn-norm-multiplicative). So the product over all primes is $1/\operatorname{N}(x\mathcal{O}_K)$, and this is $1/\lvert \operatorname{N}(x) \rvert$ by @prop:idfn-norm-principal. The product over the embeddings is $\lvert \operatorname{N}(x) \rvert$ by @prop:nrmd-embeddings.
-:::
-
-::: lean thm:padl-places
 :::
 
 So the places of $K$ lie over the places of $\mathbb{Q}$, and over each of them the local degrees have the sum $n$ (@fig:padl-places). For $\infty$ this is $r_1 + 2r_2 = n$ with $r_1$ real embeddings and $r_2$ pairs of complex ones.

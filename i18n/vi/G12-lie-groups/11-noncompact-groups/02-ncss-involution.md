@@ -1,7 +1,7 @@
 ---
 title: "Các phép đối hợp Cartan"
 source: content/G12-lie-groups/11-noncompact-groups/02-ncss-involution.md
-source_hash: "6d71e4c0"
+source_hash: "3ac210f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một ma trận thực là tổng của một phần phản đối xứng và m�
 Một **phép đối hợp Cartan** của $\mathfrak{g}$ là một tự đẳng cấu $\theta$ với $\theta^2 = 1$ sao cho dạng đối xứng
 $$ \kappa_\theta(X, Y) = -\kappa(X, \theta Y) $$ {#eq:ncss-kappa-theta}
 xác định dương. Các không gian riêng của nó là $\mathfrak{k} = \{X : \theta X = X\}$ và $\mathfrak{p} = \{X : \theta X = -X\}$.
+:::
+
+::: lean def:ncss-cartan-involution
 :::
 
 Dạng $\kappa_\theta$ đối xứng vì các tự đẳng cấu bảo toàn $\kappa$ (@prop:kill-iso). Ánh xạ đồng nhất là một phép đối hợp Cartan đúng khi $\kappa$ xác định âm. Khi đó $\mathfrak{p} = 0$. Theo @thm:lhaa-compact-algebra, đây là trường hợp của một đại số Lie compact.

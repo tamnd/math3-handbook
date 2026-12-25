@@ -10,6 +10,9 @@ A ring $R$ has fractions with denominators in a set $S$. A category has them too
 Let $S$ be a class of morphisms of a category $\mathcal{C}$. A **localization of a category** $\mathcal{C}$ at $S$ is a functor $Q\colon \mathcal{C} \to \mathcal{C}[S^{-1}]$ that sends each $s \in S$ to an isomorphism, and that is universal. This means that every functor $F$ on $\mathcal{C}$ with this property is $\bar{F}Q$ for exactly one functor $\bar{F}$.
 :::
 
+::: lean def:tria-localization
+:::
+
 A morphism of $\mathcal{C}[S^{-1}]$ is a chain of morphisms and of inverses, such as $f_1 s_1^{-1} f_2 s_2^{-1}$. In general it is hard to see when two chains are equal. Three conditions make one denominator enough.
 
 ::: definition def:tria-calculus (Calculus of fractions)
@@ -18,6 +21,9 @@ The class $S$ admits a **calculus of fractions** if three conditions hold.
 - **F1.** $S$ contains the identities, and it is closed under composition.
 - **F2.** For $f\colon X \to Y$ and $s\colon Y' \to Y$ in $S$ there are $t\colon X' \to X$ in $S$ and $f'\colon X' \to Y'$ with $sf' = ft$.
 - **F3.** If $sf = sg$ with $s \in S$, then $ft = gt$ for some $t \in S$.
+:::
+
+::: lean def:tria-calculus
 :::
 
 F2 turns $s^{-1}f$ into $f't^{-1}$ (@fig:tria-ore). A *roof* from $X$ to $Y$ is a pair
@@ -58,6 +64,9 @@ and $\bar{F}$ is a functor.
 *Part 2.* An equivalence of $(1, f)$ and $(1, g)$ is a pair $a = b \in S$ with $fa = gb$.
 
 *Part 3.* By F2 two roofs from $X$ to $Y$ are equivalent to roofs $(r, f)$ and $(r, g)$ with one denominator. Their sum is $(r, f + g)$. Let $(r', f')$ and $(r', g')$ be another choice, with $rc = r'c' \in S$. Then $Q(fc) = Q(f'c')$ and $Q(gc) = Q(g'c')$. By part 2 there is an $m \in S$ with $fcm = f'c'm$ and $gcm = g'c'm$, and $(r, f + g) \sim (r', f' + g')$. Composition is bilinear: roofs that we add have a common denominator, and $f \mapsto fc$ and $f \mapsto gf$ are additive in $\mathcal{C}$. So $Q$ is additive. It keeps the zero object and the equations of a biproduct.
+:::
+
+::: lean thm:tria-fractions
 :::
 
 The conditions here are for denominators on the right, as in $fs^{-1}$. The conditions with all arrows reversed give fractions $s^{-1}f$, and if both sets hold, the two categories are the same localization.

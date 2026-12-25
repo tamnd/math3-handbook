@@ -57,6 +57,9 @@ We restrict again, to $U(n - 2)$ and so on down to $U(1)$, where all irreducible
 A **Gelfand-Tsetlin pattern** with the top row $\lambda = (\lambda_1, \dots, \lambda_n)$ is a triangle of integers with rows of the lengths $n, n - 1, \dots, 1$ and with $\lambda$ as the first row, in which any two neighboring rows satisfy @eq:wint-interlace.
 :::
 
+::: lean def:wint-gelfand-tsetlin
+:::
+
 So the dimension of $V(\lambda)$ is the number of the patterns with the top row $\lambda$. By @eq:wint-branch-weight the pattern with the rows $r_n = \lambda, r_{n-1}, \dots, r_1$ belongs to a vector of the weight $\mu$ with
 $$ \mu_k = |r_k| - |r_{k-1}| , \qquad |r_0| = 0 . $$ {#eq:wint-pattern-weight}
 So the multiplicity of $\mu$ is the number of the patterns with this weight. The $V(\mu)$ in @thm:wint-branching are pairwise different. So the chain $U(1) \subset \dots \subset U(n)$ determines the lines, and $V(\lambda)$ has an orthogonal basis with one vector for each pattern, unique up to factors.

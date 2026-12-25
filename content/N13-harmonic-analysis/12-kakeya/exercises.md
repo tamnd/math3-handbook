@@ -83,6 +83,9 @@ Let $k = 6$. Start with six equal ratios $\alpha_6$ and change one ratio at a ti
 Let $\alpha_k = 1 - \frac{\log k}{k}$. Prove in Lean that $\alpha_k^{2k} + 2(1 - \alpha_k) \to 0$ for $k \to \infty$.
 :::
 
+::: lean exr:hkk-lean
+:::
+
 ## Talk about it
 
 - Cut a triangle of paper into eight thin triangles and slide them as in @fig:hkk-step. Measure how small you can make the shadow of the pile.

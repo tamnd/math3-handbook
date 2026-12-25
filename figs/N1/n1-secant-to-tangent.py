@@ -40,7 +40,7 @@ def secant_to_tangent(c):
         x = 1 + float(h)
         if h == 1:
             c.point((x, f(x)))
-            c.label((1.86, 1.72), name, pos="above left", size="footnotesize")
+            c.label((2.22, 1.06), name, pos="center", size="footnotesize")
         else:
             c.point((x, f(x)), name, pos="right" if h > 1 else "below right", size="footnotesize")
     c.function(lambda x: P[1] + 0.5 * (x - 1), -0.6, 3.5, color="accent", width=style.VECTOR)

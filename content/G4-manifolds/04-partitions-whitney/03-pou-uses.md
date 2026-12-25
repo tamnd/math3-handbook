@@ -14,6 +14,9 @@ Let $M$ be a smooth manifold, $A \subseteq M$ closed and $U \supseteq A$ open. T
 The open sets $U$ and $M \setminus A$ cover $M$. Take a smooth partition of unity $(\psi_U, \psi_0)$ subordinate to this cover by @thm:pou-partition-exists, and let $\psi = \psi_U$. Then $\operatorname{supp} \psi \subseteq U$. On $A$ we have $\psi_0 = 0$, since $\operatorname{supp} \psi_0 \subseteq M \setminus A$, so $\psi = 1 - \psi_0 = 1$. For the second statement take $U = M \setminus B$.
 :::
 
+::: lean prop:pou-cutoff
+:::
+
 This is the smooth form of Urysohn's lemma of G1. In Mathlib it is `exists_contMDiffMap_zero_one_of_isClosed` (@exr:pou-lean).
 
 ## Extending smooth functions
@@ -36,6 +39,9 @@ The set $A$ must be closed. On $A = (0, \infty) \subseteq \mathbb{R}$, which is 
 
 ::: definition def:pou-exhaustion (Exhaustion function)
 A continuous function $f \colon M \to \mathbb{R}$ is an **exhaustion function** when each of its sublevel sets $f^{-1}\big( (-\infty, c] \big)$, $c \in \mathbb{R}$, is compact.
+:::
+
+::: lean def:pou-exhaustion
 :::
 
 On a compact manifold every continuous function is an exhaustion function. On $\mathbb{R}^n$, $f(\mathbf{x}) = \lVert \mathbf{x} \rVert^2$ is one, with the closed balls as sublevel sets. On the open interval $(0, 1)$, $f(x) = 1/x + 1/(1 - x)$ is one: it tends to $\infty$ at both ends. An exhaustion function is large far out in $M$. It measures how far a point is from a fixed compact set, with no distance on $M$.
@@ -68,6 +74,9 @@ $$ f = \sum_{j \ge 1} \frac{b_j}{2^j (1 + c_j)} . $$
 For each multi-index $\alpha$, the series of the partial derivatives $\partial^\alpha$ of the terms is dominated by $\sum 2^{-j}$ from $j = \lvert \alpha \rvert$ on, so it converges uniformly. By @thm:uniform-limit-derivative, applied in one variable at a time, $f$ is smooth and its derivatives are the sums of the derivatives of the terms. The function $f$ is positive exactly on the union of the $B_j$, which is $W$. Also $f \le \sum 2^{-j} \le 1$.
 
 Now let $M$ be a manifold. Take an open cover of $M$ by domains of charts $(U_i, \varphi_i)$ and a smooth partition of unity $(\psi_i)$ subordinate to it. The set $\varphi_i(U_i \setminus A)$ is open in $\mathbb{R}^n$, so the first step gives a smooth $f_i \colon \mathbb{R}^n \to [0, 1]$ that is positive exactly on it. Let $f = \sum_i \psi_i \, (f_i \circ \varphi_i)$, each term set to $0$ outside $U_i$. It is smooth with values in $[0, 1]$. If $p \in A$, each term vanishes at $p$. If $p \notin A$, some $\psi_i(p) > 0$, so $p \in U_i \setminus A$ and $f_i(\varphi_i(p)) > 0$. So $f(p) > 0$.
+:::
+
+::: lean prop:pou-zero-set
 :::
 
 So on a manifold the closed sets are exactly the zero sets of smooth functions. The zero sets of analytic functions are much more special: on $\mathbb{R}$ they are discrete or all of $\mathbb{R}$.

@@ -1,7 +1,7 @@
 ---
 title: "Dãy khớp dài"
 source: content/A10-homological-algebra/02-long-exact-sequences/02-lexh-sequence.md
-source_hash: "b98c9fd2"
+source_hash: "d3f64bda"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ là khớp. Nó là **dãy khớp dài đối đồng điều**, và $\delta$ l�
 Với một phức $X$, vi phân $d^i$ cảm sinh một cấu xạ $\bar d_X\colon X^i/B^i(X) \to Z^{i+1}(X)$. Theo @eq:chcx-four-term, hạt nhân của nó là $H^i(X)$ và đối hạt nhân của nó là $H^{i+1}(X)$. Xét biểu đồ
 $$ \begin{array}{ccccccccc} & & A^i/B^i(A) & \to & B^i/B^i(B) & \to & C^i/B^i(C) & \to & 0 \\ & & \downarrow \bar d_A & & \downarrow \bar d_B & & \downarrow \bar d_C & & \\ 0 & \to & Z^{i+1}(A) & \to & Z^{i+1}(B) & \to & Z^{i+1}(C) & & \end{array} $$ {#eq:lexh-diagram}
 Nó giao hoán, vì $f$ và $g$ là các cấu xạ phức. Hàng trên gồm các đối hạt nhân của ba cấu xạ $d^{i-1}$, và hàng dưới gồm các hạt nhân của ba cấu xạ $d^{i+1}$. Vậy các hàng là khớp, theo hai đầu của @eq:chcx-snake cho các vi phân $d^{i-1}$ và $d^{i+1}$ của dãy đã cho. Ở đây hàng trên kết thúc bằng $0$ vì $g$ là toàn cấu ở bậc $i$, và hàng dưới bắt đầu bằng $0$ vì $f$ là đơn cấu ở bậc $i + 1$. Bây giờ @thm:chcx-snake cho @eq:lexh-diagram cho phần của @eq:lexh-long-exact từ $H^i(A)$ đến $H^{i+1}(C)$ và tính khớp của phần đó. Các phần ứng với $i$ và với $i + 1$ chồng lên nhau ở ba số hạng, với cùng các cấu xạ giữa chúng. Mọi số hạng của @eq:lexh-long-exact là một số hạng bên trong của một trong các phần này.
+:::
+
+::: lean thm:lexh-long-exact
 :::
 
 ## Công thức cho cấu xạ nối
@@ -58,6 +61,9 @@ Với $\delta$, lấy $c = 1$ trong $C^0$. Nó nâng lên $b = 1$ trong $\mathbb
 Cho $(\alpha, \beta, \gamma)$ là một cấu xạ từ một dãy khớp ngắn các phức $0 \to A \to B \to C \to 0$ đến một dãy thứ hai, $0 \to A' \to B' \to C' \to 0$. Khi đó
 $$ \delta' H^i(\gamma) = H^{i+1}(\alpha)\, \delta , $$
 nên hai dãy khớp dài và ba họ $H(\alpha)$, $H(\beta)$, $H(\gamma)$ lập thành một biểu đồ giao hoán.
+:::
+
+::: lean prop:lexh-natural
 :::
 
 @exr:lexh-natural yêu cầu chứng minh. Cùng với bổ đề năm (@thm:chcx-five), nó cho một quy tắc mà ta dùng thường xuyên: nếu hai trong số $\alpha$, $\beta$ và $\gamma$ là tựa đẳng cấu, thì cấu xạ thứ ba cũng vậy (@exr:lexh-two-of-three).

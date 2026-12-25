@@ -17,6 +17,9 @@ An environment $\rho$ assigns to each type variable $X$ of a finite set $\operat
 Here $\rho[X \mapsto R]$ is $\rho$ with $X$ sent to $B$, $C$ and $R$. For a closed type $A$ we write $[\![A]\!]$ for $[\![A]\!]\rho$ with any $\rho$.
 :::
 
+::: lean def:sysf-relation
+:::
+
 Clause 3 says that related polymorphic terms give related instances at any two types, for any relation between them. @fig:sysf-relation draws clause 2 for the type $X \to X$.
 
 ::: figure fig:sysf-relation {fig=f7-sysf-relation width=1.0}
@@ -36,6 +39,9 @@ Each part is by induction on $A$.
 1. For $X$ this holds since $\rho X$ is a relation. If $(f, g) \in [\![A \to B]\!]\rho$ and $f =_\beta f'$, $g =_\beta g'$, then $f'\,a =_\beta f\,a$ and $g'\,b =_\beta g\,b$, so the induction hypothesis for $B$ gives $(f'\,a, g'\,b) \in [\![B]\!]\rho$. The case of $\forall$ is the same with $f'\,[B] =_\beta f\,[B]$.
 2. The relation of a type depends only on the values of $\rho$ at its free variables.
 3. For $A = X$ both sides are $[\![B]\!]\rho$, and for another variable both are its value. The case of $\to$ follows from the induction hypothesis. For $A = \forall Y.D$, rename $Y$ so that $Y \ne X$, $Y \notin \operatorname{dom}(\rho)$ and $Y \notin \operatorname{FTV}(B)$. Then $A[X := B] = \forall Y.D[X := B]$, and for each $R$ the induction hypothesis gives $[\![D[X := B]]\!]\rho[Y \mapsto R] = [\![D]\!]\rho[Y \mapsto R][X \mapsto [\![B]\!]\rho[Y \mapsto R]]$. By part 2, $[\![B]\!]\rho[Y \mapsto R] = [\![B]\!]\rho$, and the two updates commute since $X \ne Y$.
+:::
+
+::: lean lem:sysf-relation
 :::
 
 ## The abstraction theorem

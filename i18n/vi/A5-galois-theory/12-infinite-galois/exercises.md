@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A5-galois-theory/12-infinite-galois/exercises.md
-source_hash: "595832d6"
+source_hash: "48b8f065"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ example {k K : Type*} [Field k] [Field K] [Algebra k K] [IsGalois k K]
     (L M : IntermediateField k K) (h : L.fixingSubgroup = M.fixingSubgroup) : L = M := by
   sorry
 ```
+:::
+
+::: lean exr:igal-lean
 :::
 
 ::: exercise exr:igal-finite-closed {level=2}
