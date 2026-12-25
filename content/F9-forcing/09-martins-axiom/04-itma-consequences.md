@@ -42,7 +42,7 @@ $$ D_\gamma = \{q \in \mathbb{Q} : q \le p_\alpha \text{ for some } \alpha \ge \
 Each $q \in \mathbb{Q}$ is compatible with $p_\alpha$ for some $\alpha \ge \gamma$, and a common extension is in $D_\gamma$. So $D_\gamma$ is dense in $\mathbb{Q}$. By $\mathrm{MA}(\aleph_1)$ there is a filter $H$ on $\mathbb{Q}$ that meets each $D_\gamma$. Let $G$ be the set of all conditions of $\mathbb{P}$ that are above some element of $H$. This is a filter on $\mathbb{P}$. The set $K = \{\alpha : p_\alpha \in G\}$ contains an ordinal $\alpha \ge \gamma$ for each $\gamma < \omega_1$, so it is uncountable.
 :::
 
-This keeps a promise of Section 7.6: under $\mathrm{MA}(\aleph_1)$ each poset with the ccc has the Knaster property (@def:pcar-knaster). So products are safe.
+This keeps a promise of Section 7.6: under $\mathrm{MA}(\aleph_1)$ each poset with the ccc has the Knaster property (@def:pcar-knaster). So the product of two such posets is safe.
 
 ::: theorem thm:itma-product (MA and products)
 Assume $\mathrm{MA}(\aleph_1)$. If $\mathbb{P}$ and $\mathbb{Q}$ have the ccc, then $\mathbb{P} \times \mathbb{Q}$ has the ccc.

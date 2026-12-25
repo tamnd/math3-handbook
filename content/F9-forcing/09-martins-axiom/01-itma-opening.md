@@ -29,7 +29,7 @@ The total length is $\frac{3}{4}$, so there is length $\frac{1}{4}$ left. Whatev
 $$ D_x = \{p : x \in p\} $$
 is dense. If a filter $G$ meets $D_x$, then the open set $U = \bigcup G$ contains $x$.
 
-For countably many points $x$ such a filter exists by the lemma of Rasiowa and Sikorski (@lem:fpos-rasiowa-sikorski). That is the proof above in other words. For the $\aleph_1$ points of $X$ we need a filter that meets $\aleph_1$ dense sets. The lemma does not give one. Its proof goes down a sequence $p_0 \ge p_1 \ge p_2 \ge \dots$, one step for each dense set. After infinitely many steps there is no reason that a condition is below all of them. Here is such a sequence: let $p_n$ be a chain of unions whose lengths tend to $1$.
+For countably many points $x$ such a filter exists by the lemma of Rasiowa and Sikorski (@lem:fpos-rasiowa-sikorski). That is the proof above in other words. For the $\aleph_1$ points of $X$ we need a filter that meets $\aleph_1$ dense sets. The lemma does not give one. Its proof goes down a sequence $p_0 \ge p_1 \ge p_2 \ge \dots$, one step for each dense set. After infinitely many steps there is no reason that a condition is below all of them. Here is a sequence with no such condition: let $p_n$ be a chain of unions whose lengths tend to $1$.
 
 Suppose nevertheless that a filter $G$ meets $D_x$ for each $x \in X$. Then $X \subseteq U$. Any finite number of conditions in $G$ lie in one condition of $G$. So any finite part of $U$ has length less than $\varepsilon$, and we shall see that $U$ is covered by intervals of total length at most $\varepsilon$. This is possible for each $\varepsilon$, and so $X$ has measure zero.
 

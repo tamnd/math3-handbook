@@ -45,7 +45,7 @@ These sets are dense: a finite function can be extended at a place where it is n
 So MA by itself is weak: it is true in $\mathbf{L}$. The axiom that says something new is the pair "MA and not CH". It implies $\mathrm{MA}(\aleph_1)$, and most of the consequences below use only $\mathrm{MA}(\aleph_1)$. Conversely $\mathrm{MA}(\aleph_1)$ gives $2^{\aleph_0} > \aleph_1$ by part 3.
 
 ::: example ex:itma-atoms (A poset where nothing happens)
-Let $\mathbb{P}$ have an *atom*: a condition $a$ whose extensions are pairwise compatible. Then $G = \{p : p \text{ is compatible with } a\}$ meets every dense set, since each dense set contains an extension of $a$. It is a filter. Let $p, q \in G$, let $p' \le p, a$ and $q' \le q, a$. Then $p'$ and $q'$ are compatible, and a common extension $r$ is below $p$ and $q$, and it is in $G$. So for such posets all of MA is true without an axiom. The axiom speaks about atomless posets, or about the atomless part of a poset.
+Let $\mathbb{P}$ have an *atom*: a condition $a$ whose extensions are pairwise compatible. Then $G = \{p : p \text{ is compatible with } a\}$ meets every dense set, since each dense set contains an extension of $a$. It is a filter. Let $p, q \in G$, let $p' \le p, a$ and $q' \le q, a$. Then $p'$ and $q'$ are compatible, and a common extension $r$ is below $p$ and $q$, and it is in $G$. For such posets all of MA is true without an axiom. So the axiom says something new only about posets without atoms.
 :::
 
 ## Small posets are enough
@@ -76,11 +76,11 @@ Every proof with MA has the same form.
 1. We want an object: an open set, a set of natural numbers, a branch of a tree.
 2. A condition gives a finite or small part of the object, and it can also contain a promise about the rest.
 3. We prove that the poset has the ccc. Here is the work.
-4. For each demand on the object we find a dense set. There are less than $2^{\aleph_0}$ demands.
+4. For each demand on the object we find a dense set. There are fewer than $2^{\aleph_0}$ demands.
 5. The filter gives the object.
 :::
 
-The third step has a pattern too. If the finite parts come from a countable set and two conditions with the same finite part are compatible, then the poset has the ccc. For among uncountably many conditions two have the same finite part. The promises can then be as large as we like. Two of the posets in the next sections are of this kind.
+The third step has a pattern too. If the finite parts come from a countable set and two conditions with the same finite part are compatible, then the poset has the ccc. For among uncountably many conditions two have the same finite part. The promises can then be as large as we like. Two of the posets in the next two sections are of this kind.
 
 ::: pitfall
 MA is not a statement about generic filters over a model. The filter $G$ is a set in the universe in which we work. It meets the given $\kappa$ dense sets, and by part 3 of @prop:itma-bounds it cannot meet all dense sets if $\mathbb{P} = \operatorname{Fn}(\omega, 2)$.

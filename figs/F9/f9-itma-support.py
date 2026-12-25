@@ -11,7 +11,8 @@ DX, DY = 0.82, 0.62
 
 ALT = ("Four rows of small open circles, one row for each condition. The filled circles are the support. In all four "
        "rows the places 1 and 3 are filled, and two shaded columns mark them as the root R. A dashed vertical line, "
-       "beta, stands to the right of the root. The other filled circles are in different columns in different rows.")
+       "beta, stands to the right of the root. The other filled circles are in different columns in different rows. A "
+       "solid line, alpha, stands at the right end.")
 
 
 @figure("f9-itma-support", size=(FULL * 0.95, 2.0), alt=ALT)

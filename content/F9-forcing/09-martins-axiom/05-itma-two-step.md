@@ -15,7 +15,7 @@ For each $n \in \omega$ let $C_n$ be a small poset with $n + 3$ elements: an ele
 
 Let $\mathbb{P} = \operatorname{Fn}(\omega, 2)$, let $G$ be generic on $\mathbb{P}$ over $M$, and let $c = \bigcup G$ be the new real. In $M[G]$ let $\mathbb{Q}$ consist of $\mathbb{1}$ and of the components $C_n$ with $c(n) = 1$.
 
-No poset in $M$ is isomorphic to $\mathbb{Q}$. For suppose that $S \in M$ is isomorphic to $\mathbb{Q}$. Then $c(n) = 1$ if and only if some element of $S$ has exactly $n + 2$ elements strictly below it. So $M$ could compute $c$ from $S$. But $c \notin M$ (@lem:cnch-rows).
+No poset in $M$ is isomorphic to $\mathbb{Q}$. For suppose that $S \in M$ is isomorphic to $\mathbb{Q}$. Then $c(n) = 1$ if and only if some element of $S$ has exactly $n + 2$ elements strictly below it. ($\mathbb{1}$ has infinitely many.) So $M$ could compute $c$ from $S$. But $c \notin M$ (@lem:cnch-rows).
 
 Yet $M$ has a *name* for $\mathbb{Q}$, namely
 $$ \dot{\mathbb{Q}} = \{(\check{\mathbb{1}}, \emptyset)\} \cup \{(\check{x}, p) : p \in \mathbb{P} \text{ and there is an } n \in \operatorname{dom}(p) \text{ with } p(n) = 1 \text{ and } x \in C_n\} . $$ {#eq:itma-second-name}

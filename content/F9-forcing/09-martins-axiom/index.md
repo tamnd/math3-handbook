@@ -5,7 +5,7 @@ title: "Iterated forcing and Martin's axiom"
 A countable set of real numbers has measure zero. The whole line does not. If CH is false, then there are sets of reals between these two, with $\aleph_1$ elements. Must such a set have measure zero? In some models of ZFC the answer is yes, in others it is no. This chapter studies an axiom that answers this question and many others like it, always in the same direction: small uncountable sets behave as countable sets do. Where does such an axiom come from, and how do we know that it is safe to use?
 
 ::: figure fig:itma-opening {fig=f9-itma-opening width=0.95}
-The sizes from $\aleph_0$ to $2^{\aleph_0}$. For countable sets and for sets of the size of the line the answers are theorems. For the sizes between them ZFC leaves the three questions open, and Martin's axiom gives the answer of the countable case.
+The sizes from $\aleph_0$ to $2^{\aleph_0}$. For countable sets and for sets of the size of the line the answers are theorems. For the sizes between them ZFC does not decide the three questions, and Martin's axiom gives the answer of the countable case.
 :::
 
 In @fig:itma-opening the left end is known from analysis. The axiom moves these facts to the right, up to the size of the line but not to the line itself. It is a statement on posets: a filter that meets countably many dense sets always exists, and now we ask for filters that meet more.

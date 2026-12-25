@@ -50,7 +50,7 @@ Let $\mathcal{F}$ be a family of at most $\kappa$ sets with the strong finite in
 :::
 
 ::: figure fig:itma-inequalities {fig=f9-itma-inequalities width=0.95}
-The order of the cardinals. An arrow goes from the smaller cardinal to the larger one. The mark between $\mathfrak{p}$ and $\mathfrak{t}$ stands for a theorem of Malliaris and Shelah: the two are equal.
+The order of the cardinals. An arrow means $\le$. The mark between $\mathfrak{p}$ and $\mathfrak{t}$ stands for a theorem of Malliaris and Shelah: the two are equal.
 :::
 
 ## Three models
@@ -78,7 +78,7 @@ Let $M$ be a countable transitive model of ZFC and $\mathbf{V} = \mathbf{L}$. Th
 
 *Second row.* $2^{\aleph_0} = \aleph_2$ by @thm:cnch-continuum. Since ◊ implies CH (@prop:gchl-diamond-ch), ◊ is false. The poset has the Knaster property (@prop:pcar-knaster), and $M$ has a normal Suslin tree. So SH is false by @prop:itma-suslin-stays. By @prop:pcar-power-bound $2^{\aleph_1}$ is at most $\aleph_2^{\aleph_1}$ of $M$, which is $\aleph_2$. For $\mathfrak{b}$ look at the first $\omega_1$ rows $g_\alpha$ of the generic function (@lem:cnch-rows), and let $f_\alpha(n)$ be the place of the $n$-th one in the row $g_\alpha$. We claim that the set of these $f_\alpha$ is not bounded.
 
-Let $h \in \omega^\omega$ be in $M[G]$. A nice name for $h$ as a subset of $\omega \times \omega$ uses countably many conditions. So it speaks about countably many rows, and some $\alpha < \omega_1$ is not among them. By @thm:pcar-product $h$ is in a model $M[G']$ over which $g_\alpha$ is given by a generic filter on $\operatorname{Fn}(\omega, 2)$. For each $m$ it is dense to have an $n \ge m$ with $f_\alpha(n) > h(n)$. Extend a condition to a finite sequence with at least $m$ ones. Let the next one have the number $n$, and write more than $h(n)$ zeros before it. So $f_\alpha \le^* h$ is false.
+Let $h \in \omega^\omega$ be in $M[G]$. A nice name for $h$ as a subset of $\omega \times \omega$ uses countably many conditions. So it speaks about countably many rows, and some $\alpha < \omega_1$ is not among them. Let $G'$ be the part of $G$ on the other rows. By @thm:pcar-product $h$ is in $M[G']$, and over this model $g_\alpha$ is given by a generic filter on $\operatorname{Fn}(\omega, 2)$. For each $m$ it is dense to have an $n \ge m$ with $f_\alpha(n) > h(n)$. Extend a condition to a finite sequence with at least $m$ ones. Let the next one have the number $n$, and write more than $h(n)$ zeros before it. So $f_\alpha \le^* h$ is false.
 
 *Third row.* SH is true by @thm:itma-suslin, $2^{\aleph_1} = 2^{\aleph_0}$ by @thm:itma-almost-disjoint, and $\mathfrak{b} = 2^{\aleph_0}$ by @prop:itma-ma-characteristics.
 :::
@@ -101,7 +101,7 @@ The **proper forcing axiom** (PFA) says: let $\mathbb{P}$ be a proper poset, and
 
 So MM implies PFA, and PFA implies $\mathrm{MA}(\aleph_1)$. We state without proof:
 
-- If ZFC with "there is a supercompact cardinal" is consistent, then so are ZFC with PFA (Baumgartner, using Shelah's theory of proper forcing) and ZFC with MM [@foremanmagidorshelah1988]. A supercompact cardinal is much larger than the measurable cardinals of Chapter 10.
+- If ZFC with "there is a supercompact cardinal" is consistent, then so are ZFC with PFA (Baumgartner, using Shelah's theory of proper forcing [@moore2010]) and ZFC with MM [@foremanmagidorshelah1988]. A supercompact cardinal is much larger than the measurable cardinals of Chapter 10.
 - MM implies $2^{\aleph_0} = \aleph_2$ [@foremanmagidorshelah1988]. Todorčević and Veličković showed that PFA is enough for this; see the survey [@moore2010].
 
 So both axioms refute CH. Asperó and Schindler proved that a stronger form of MM, called $\mathrm{MM}^{++}$, implies the axiom $(*)$ of Woodin [@asperoschindler2021]. This answered a question of the 1990s about two axioms that both give $2^{\aleph_0} = \aleph_2$.

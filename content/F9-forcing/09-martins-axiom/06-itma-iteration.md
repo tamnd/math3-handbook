@@ -93,7 +93,7 @@ Work in $M$. Each $C_\xi$ is countable, and each condition in it has a finite su
 Let $p \in C_\xi$. The support of $p$ is contained in $\alpha$, so $p = i_{\alpha\kappa}(p \restriction \alpha)$. By part 4 of @lem:itma-restriction we have $p \in G$ if and only if $p \restriction \alpha \in G_\alpha$. So $X$ is the set of all $\xi < \mu$ such that $p \restriction \alpha \in G_\alpha$ for some $p \in C_\xi$. This set is in $M[G_\alpha]$.
 :::
 
-For $\mu = \omega$ this says that each real of the last model is in an earlier model. The next section uses the lemma for codes of posets of size less than $\kappa$. It is false for large sets, for example for $G$ itself.
+For $\mu = \omega$ this says that each real of the last model is in an earlier model. The next section uses the lemma for codes of posets of size less than $\kappa$. It is in general false for large sets, for example for $G$ itself.
 
 ::: check chk:itma-iteration
 1. In @ex:itma-cohen-iteration let $p$ be the condition for the partial function $\{((0, 3), 1), ((5, 0), 0), ((5, 2), 1)\}$. What are $\operatorname{supp}(p)$ and $p \restriction 5$?

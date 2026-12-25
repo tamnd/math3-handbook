@@ -4,7 +4,7 @@ title: Summary
 
 - $\mathrm{MA}(\kappa)$ gives, for each ccc poset and at most $\kappa$ dense sets, a filter that meets them all (@def:itma-ma). It is true for $\kappa = \aleph_0$ and false for $\kappa = 2^{\aleph_0}$ (@prop:itma-bounds). Posets of size at most $\kappa$ are enough (@lem:itma-small).
 - Under $\mathrm{MA}(\kappa)$ a union of $\kappa$ null sets is null (@thm:itma-null), and a union of $\kappa$ meagre sets is meagre (@thm:itma-meager).
-- Under $\mathrm{MA}(\aleph_1)$ there is no Suslin line (@thm:itma-suslin), and products of ccc posets have the ccc (@thm:itma-product).
+- Under $\mathrm{MA}(\aleph_1)$ there is no Suslin line (@thm:itma-suslin), and the product of two ccc posets has the ccc (@thm:itma-product).
 - Under $\mathrm{MA}(\kappa)$ one subset of $\omega$ codes a subset of an almost disjoint family of size $\kappa$. So $2^\kappa = 2^{\aleph_0}$ (@thm:itma-almost-disjoint), and under MA the continuum is regular (@cor:itma-regular).
 - Two steps of forcing are one step with $\mathbb{P} * \dot{\mathbb{Q}}$ (@thm:itma-two-step). The ccc of both steps gives the ccc (@thm:itma-ccc-two-step).
 - Finite support iterations keep the ccc (@thm:itma-ccc-iteration). If the length is regular and uncountable, small sets appear before the last step (@lem:itma-reals-last-stage).

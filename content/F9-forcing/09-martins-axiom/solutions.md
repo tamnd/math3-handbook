@@ -122,7 +122,7 @@ Let $(s', E') \le (s, E)$ if $s \subseteq s'$, $E \subseteq E'$, and $s'(n) \ge 
 
 *The ccc.* $(s, E \cup E')$ extends $(s, E)$ and $(s, E')$, and there are only countably many finite sequences $s$.
 
-*Dense sets.* For $f \in F$ the set of the conditions with $f \in E$ is dense. For $n \in \omega$ the set of the conditions with $n \in \operatorname{dom}(s)$ is dense: add places one after the other, and at a new place $k$ write the largest $f(k)$ with $f \in E$.
+*Dense sets.* For $f \in F$ the set of the conditions with $f \in E$ is dense. For $n \in \omega$ the set of the conditions with $n \in \operatorname{dom}(s)$ is dense: add places one after the other, and at a new place $k$ write the largest $f(k)$ with $f \in E$, or $0$ if $E = \emptyset$.
 
 Let $G$ be a filter that meets these at most $\kappa$ sets. The sequences $s$ of the conditions in $G$ fit together, and their union is a function $g: \omega \to \omega$. Let $f \in F$, and let $(s, E) \in G$ with $f \in E$. Let $n \notin \operatorname{dom}(s)$. Take $(s', E') \in G$ with $n \in \operatorname{dom}(s')$, and a common extension $(s'', E'')$ of the two. Then $g(n) = s''(n) \ge f(n)$. So $f \le^* g$.
 :::

@@ -103,7 +103,7 @@ A task $(\beta, \gamma)$ *waits* from step $\beta$ to its turn. Look at the task
 :::
 
 ::: exercise exr:itma-lean {level=2 lean=true}
-Prove @lem:itma-branches in Lean for sequences `x : ℕ → Bool`. The branch of `x` is the set of the lists `(List.range n).map x`.
+Prove in Lean the main part of @lem:itma-branches for sequences `x : ℕ → Bool`: each branch is infinite, and the branches of two different sequences have a finite intersection. The branch of `x` is the set of the lists `(List.range n).map x`.
 :::
 
 ## Talk about it

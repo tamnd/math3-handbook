@@ -35,7 +35,7 @@ $$ \mathrm{MA} \quad \text{and} \quad 2^{\aleph_0} = \kappa \quad \text{are true
 The proof has three parts: a count, the choice of the names, and the check that the last model is as we want. On a first reading take the count for granted.
 
 ::: proof
-*The count.* Work in $M$. Let $\mu < \kappa$ be an infinite cardinal. Since $\kappa$ is regular, each function from $\mu$ to $\kappa$ is bounded. So
+*The count.* Work in $M$. Let $\mu < \kappa$ be an infinite cardinal. Since $\kappa$ is regular, each function from $\mu$ to $\kappa$ is bounded. Also $|\alpha|^\mu \le 2^{|\alpha| \cdot \mu} \le 2^{<\kappa}$ (@eq:pcar-weak-power). So
 $$ \kappa^\mu \le \sum_{\alpha < \kappa} |\alpha|^\mu \le \kappa \cdot 2^{<\kappa} = \kappa . $$ {#eq:itma-count}
 
 We build a finite support iteration of length $\kappa$, and we take each $\dot{\mathbb{Q}}_\alpha$ to be the check name of a cardinal $\mu_\alpha$ with $0 < \mu_\alpha < \kappa$, with the largest element $\check{0}$. Only the order is a new name. Then $p(\alpha)$ is always $\check{\xi}$ for some $\xi < \mu_\alpha$. So a condition in $\mathbb{P}_\alpha$ is given by a finite subset of $\alpha$ and finitely many ordinals less than $\kappa$. Hence $|\mathbb{P}_\alpha| \le \kappa$ for each $\alpha \le \kappa$.

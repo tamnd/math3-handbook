@@ -6,7 +6,7 @@ title: Whitehead groups
 
 This section links the chapter to the homological algebra of A10, and the rest of the book does not depend on it. All groups here are abelian and written with $+$. A group is *free* if it has a basis: each element is in exactly one way a sum of integer multiples of finitely many basis elements.
 
-Let $f: B \to A$ be a homomorphism onto $A$. A *splitting* of $f$ is a homomorphism $g: A \to B$ with $f(g(a)) = a$ for all $a \in A$. If $A$ is free, then each such $f$ has a splitting: choose a value for each basis element. A group $A$ is a **Whitehead group** if each homomorphism onto $A$ whose kernel is isomorphic to $\mathbb{Z}$ has a splitting. So free groups are Whitehead groups. Whitehead asked whether all Whitehead groups are free. For countable groups the answer is yes. For size $\aleph_1$ Shelah showed that the axioms of this chapter decide the question, in different directions.
+Let $f: B \to A$ be a homomorphism onto $A$. A *splitting* of $f$ is a homomorphism $g: A \to B$ with $f(g(a)) = a$ for all $a \in A$. If $A$ is free, then each such $f$ has a splitting: choose a value for each basis element. A group $A$ is a **Whitehead group** if each homomorphism onto $A$ whose kernel is isomorphic to $\mathbb{Z}$ has a splitting. So free groups are Whitehead groups. Whitehead asked whether all Whitehead groups are free. For countable groups the answer is yes. For size $\aleph_1$ Shelah showed that two axioms of this volume decide the question, in different directions.
 
 ::: theorem thm:itma-shelah-whitehead (Shelah)
 1. If $\mathbf{V} = \mathbf{L}$, then each Whitehead group of size $\aleph_1$ is free.
