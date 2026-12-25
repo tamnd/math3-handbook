@@ -1,0 +1,12 @@
+key: merkle1989
+type: inproceedings
+authors: [Ralph C. Merkle]
+title: One way hash functions and DES
+booktitle: Advances in Cryptology, CRYPTO '89
+series: Lecture Notes in Computer Science 435
+publisher: Springer
+year: 1990
+pages: 428-446
+doi: 10.1007/0-387-34805-0_40
+open: false
+note: Builds a hash function for long messages by iterating a function on fixed blocks, with the length of the message in the padding, and proves that a collision of the hash gives a collision of the fixed function.
