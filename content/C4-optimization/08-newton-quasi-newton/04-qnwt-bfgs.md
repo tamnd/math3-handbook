@@ -28,7 +28,7 @@ The **BFGS method** is the quasi-Newton method with this update. It is named aft
 
 It satisfies the secant equation, since $B_{k+1} s_k = B_k s_k - B_k s_k + y_k$. Among the symmetric matrices that satisfy it, $B_{k+1}^{-1}$ is the closest to $B_k^{-1}$ in a weighted Frobenius norm [@nocedal2006, Section 6.1]. Below we write $s = s_k$, $y = y_k$ and $\sigma_k = 1/(y^{\mathsf T} s)$.
 
-::: proposition prop:qnwt-bfgs-inverse (The inverse update)
+::: proposition prop:qnwt-bfgs-inverse (The inverse update) {lean="none: the matrix identity for the inverse is long to check in Lean, and Mathlib has no BFGS results"}
 Let $B_k$ be symmetric positive definite, $H_k = B_k^{-1}$ and $s^{\mathsf T} y > 0$. Then $B_{k+1}$ of @eq:qnwt-bfgs-b is invertible, and its inverse is
 $$ H_{k+1} = (I - \sigma_k s y^{\mathsf T}) \, H_k \, (I - \sigma_k y s^{\mathsf T}) + \sigma_k s s^{\mathsf T} . $$ {#eq:qnwt-bfgs-h}
 :::
@@ -68,7 +68,7 @@ The curvature condition rules out steps that are too short, after which $\varphi
 The Wolfe steps for $\varphi(t) = 1 - 1.35 t + 1.8 t^2 - 0.85 t^3 + 0.125 t^4$ with $c_1 = 0.1$ (large, to make the line visible) and $c_2 = 0.5$. The curvature condition fails for $t < 0.220$. The dashed line of @eq:qnwt-armijo-w lies below $\varphi$ on $(1.578, 1.8)$ and for $t > 3.422$. The shaded steps $[0.220, 1.578] \cup [1.8, 3.422]$ remain.
 :::
 
-::: theorem thm:qnwt-wolfe-exists (Wolfe steps exist)
+::: theorem thm:qnwt-wolfe-exists (Wolfe steps exist) {lean="none: the proof needs a long argument with the intermediate value and mean value theorems"}
 Let $f$ be continuously differentiable, $\nabla f(x)^{\mathsf T} p < 0$, and $\varphi(t) = f(x + tp)$ bounded below on $(0, \infty)$. If $0 < c_1 < c_2 < 1$, then an open interval of steps $t > 0$ satisfies the strong Wolfe conditions, and so the Wolfe conditions.
 :::
 
@@ -80,7 +80,7 @@ The proof has three steps [@nocedal2006, Lemma 3.1]; @exr:qnwt-wolfe-exists-proo
 
 ## A line search for the Wolfe conditions
 
-::: algorithm alg:qnwt-wolfe-search (Line search for the strong Wolfe conditions)
+::: algorithm alg:qnwt-wolfe-search (Line search for the strong Wolfe conditions) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $\varphi(t) = f(x + tp)$ and $\varphi'$ with $\varphi'(0) < 0$, and $0 < c_1 < c_2 < 1$.
 1. set $t_- = 0$ and $t = 1$
 2. repeat:
@@ -100,7 +100,7 @@ Nocedal and Wright choose the trial steps by interpolation instead [@nocedal2006
 
 ## The BFGS method
 
-::: algorithm alg:qnwt-bfgs (BFGS method)
+::: algorithm alg:qnwt-bfgs (BFGS method) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, a start $x_0$ and a tolerance $\varepsilon$.
 1. set $x = x_0$, $H = I$ and $g = \nabla f(x)$
 2. for $k = 0, 1, 2, \dots$ while $\lVert g \rVert \ge \varepsilon$:
@@ -143,14 +143,14 @@ The older DFP update [@davidon1959] is @eq:qnwt-bfgs-h with $B$ for $H$ and $y$ 
 
 A sequence $x_k \to x^*$ has **superlinear convergence** if $\lVert x_{k+1} - x^* \rVert / \lVert x_k - x^* \rVert \to 0$, which is faster than every linear rate.
 
-::: proposition prop:qnwt-dennis-more (Dennis and Moré)
+::: proposition prop:qnwt-dennis-more (Dennis and Moré) {lean="none: Mathlib has no results on superlinear convergence"}
 Let $f$ be twice continuously differentiable, and let $x_{k+1} = x_k + p_k$ with $B_k p_k = -\nabla f(x_k)$ and $p_k \ne 0$. Let $x_k \to x^*$, where $\nabla f(x^*) = 0$ and $\nabla^2 f(x^*)$ is positive definite. Then the convergence is superlinear if and only if
 $$ \lim_{k \to \infty} \frac{\lVert (B_k - \nabla^2 f(x^*)) \, p_k \rVert}{\lVert p_k \rVert} = 0 . $$ {#eq:qnwt-dennis-more}
 :::
 
 We do not prove it [@dennis1974]. The matrices $B_k$ need not converge to the Hessian; they must become right along the steps.
 
-::: theorem thm:qnwt-bfgs-superlinear (Convergence of BFGS)
+::: theorem thm:qnwt-bfgs-superlinear (Convergence of BFGS) {lean="none: Mathlib has no convergence results for the BFGS method"}
 Run BFGS on a twice continuously differentiable $f$ with Wolfe steps, $c_1 < \frac12$, and the step $t = 1$ tried first.
 
 1. If the level set $\{ x : f(x) \le f(x_0) \}$ is convex and $m I \preceq \nabla^2 f(x) \preceq M I$ on it with $m > 0$, then $x_k$ converges to the minimizer $x^*$ from every symmetric positive definite $H_0$.

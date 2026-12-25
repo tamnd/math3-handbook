@@ -8,7 +8,7 @@ On @eq:ncvx-saddle, gradient descent from a random start reached a minimizer. Th
 
 J. D. Lee, M. Simchowitz, M. I. Jordan and B. Recht proved this in 2016 [@lee2016].
 
-::: theorem thm:ncvx-saddle-measure-zero (Gradient descent avoids strict saddles)
+::: theorem thm:ncvx-saddle-measure-zero (Gradient descent avoids strict saddles) {lean="none: Mathlib has no stable manifold theorem"}
 Let $f \colon \mathbb{R}^n \to \mathbb{R}$ be of class $C^2$ with an L-Lipschitz gradient, and let $0 < t < 1/L$. Let $x^*$ be a strict saddle point of $f$. The set of starts $x_0$ from which gradient descent with the step $t$ converges to $x^*$ has Lebesgue measure zero. If the critical points of $f$ are isolated, then for a start drawn from a probability density, the iterates converge to a strict saddle with probability $0$.
 :::
 
@@ -24,7 +24,7 @@ The theorem does not say that the iterates converge, nor how long they take. S. 
 
 A small random kick at an ε-stationary point moves the iterate off the stable manifold by a distance that is not tiny, and the escape then takes a bounded time. If $f$ does not fall after the kick, the point was close to a second-order stationary point.
 
-::: algorithm alg:ncvx-perturbed (Perturbed gradient descent)
+::: algorithm alg:ncvx-perturbed (Perturbed gradient descent) {lean="none: the routine draws random perturbations, so its output is random and has no exact value to prove"}
 Input: $f$ and its gradient, a start $x_0$, a step $t$, a tolerance $\varepsilon$, a radius $r$, a decrease $f_{\mathrm{drop}}$ and a waiting time $T$.
 1. set $x = x_0$, and mark that no perturbation was made
 2. for $k = 0, 1, 2, \dots$:
@@ -67,7 +67,7 @@ On @eq:ncvx-saddle, take $t = \frac18$, $\varepsilon = 10^{-3}$, $r = 10^{-2}$, 
 
 The analysis of C. Jin, R. Ge, P. Netrapalli, S. M. Kakade and M. I. Jordan sets the parameters as functions of $L$, $\rho$, $\varepsilon$, the dimension $n$ and a failure probability $\delta$ [@jin2017]. The kick lands on a thin slab around the stable manifold with small probability, and from outside the slab the negative curvature lowers $f$ by $f_{\mathrm{drop}}$ within $T$ steps. Since $f$ can fall by at most $f(x_0) - f_{\inf}$ in total, there are few kicks.
 
-::: theorem thm:ncvx-perturbed (Perturbed gradient descent)
+::: theorem thm:ncvx-perturbed (Perturbed gradient descent) {lean="none: the claim is about a random method, and Mathlib has no results on its runs"}
 Let $f$ be L-smooth and bounded below, with a $\rho$-Lipschitz Hessian. For each $\varepsilon \le L^2/\rho$ and $\delta \in (0, 1)$ there are choices of the threshold of line 4, of $r$, $f_{\mathrm{drop}}$ and $T$, with constants as in [@jin2017], with this property. With the step $t = 1/L$, @alg:ncvx-perturbed returns an ε-second-order stationary point with probability at least $1 - \delta$, after
 $$ O \Big( \frac{L \big( f(x_0) - f_{\inf} \big)}{\varepsilon^2} \log^4 \Big( \frac{n L \big( f(x_0) - f_{\inf} \big)}{\varepsilon^2 \delta} \Big) \Big) $$ {#eq:ncvx-perturbed}
 steps.
@@ -79,7 +79,7 @@ Up to the logarithm, this is the count of @thm:ncvx-gd-stationary, which only pr
 
 Newton's method solves $\nabla f(x) = 0$, and a saddle solves it as well as a minimizer does.
 
-::: proposition prop:ncvx-newton-saddle (Newton's method converges to the saddle)
+::: proposition prop:ncvx-newton-saddle (Newton's method converges to the saddle) {lean="none: the proof needs a long analysis of the Newton iterates for this function"}
 On @eq:ncvx-saddle, Newton's method $x^+ = x - \nabla^2 f(x)^{-1} \nabla f(x)$ (@def:qnwt-newton-step) converges to the saddle $(0, 0)$ from every start with $\lvert y_0 \rvert < 1/\sqrt5$.
 :::
 

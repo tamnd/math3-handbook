@@ -1,7 +1,7 @@
 ---
 title: "Hình học của một bài toán quy hoạch tuyến tính"
 source: content/C4-optimization/05-linear-programming/02-lpsx-geometry.md
-source_hash: "a778e581"
+source_hash: "d05cd1ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Bài toán khẩu phần @eq:lpsx-diet-standard có $\binom53 = 10$ danh sách g
 
 Đây là bốn góc của @fig:lpsx-opening. Sáu cơ sở còn lại cho các điểm nằm ngoài miền. Chẳng hạn $x_1, x_2, s_2$ cho $(\frac65, \frac85)$ với $s_2 = -\frac15$: tại đó nhu cầu thứ nhất và thứ ba được đáp ứng vừa đủ, còn nhu cầu thứ hai thiếu $\frac15$.
 
-::: proposition prop:lpsx-bfs-extreme (Các nghiệm cơ sở chấp nhận được là các điểm cực biên)
+::: proposition prop:lpsx-bfs-extreme (Các nghiệm cơ sở chấp nhận được là các điểm cực biên) {lean="none: Mathlib không có mối liên hệ giữa nghiệm cơ sở chấp nhận được và điểm cực biên, và chứng minh cần đại số tuyến tính dài"}
 Cho $x \in P$, và cho $S = \{ j : x_j > 0 \}$ là giá của nó. Các khẳng định sau tương đương.
 
 1. $x$ là một nghiệm cơ sở chấp nhận được của một cơ sở nào đó.
@@ -57,7 +57,7 @@ Một cơ sở xác định nghiệm cơ sở của nó, nhưng một nghiệm c
 
 Một đa diện lồi là một tập đa diện bị chặn (@prop:cvxs-minkowski-weyl-bounded). Tập chấp nhận được của các bài toán quy hoạch tuyến tính thường không bị chặn, như miền khẩu phần. Đối với các tập này, ta cần dạng tổng quát của định lý, với các hướng mà theo đó tập đi ra vô cùng. Với các vectơ $d_1, \dots, d_l$ cho $\operatorname{cone} \{ d_1, \dots, d_l \} = \{ \sum_j \mu_j d_j : \mu \ge 0 \}$ là nón mà chúng sinh ra, với $\operatorname{cone} \emptyset = \{ 0 \}$. Một nón loại này là hữu hạn sinh.
 
-::: lemma lem:lpsx-cone-generated (Nón đa diện là hữu hạn sinh)
+::: lemma lem:lpsx-cone-generated (Nón đa diện là hữu hạn sinh) {lean="none: Mathlib không có chứng minh rằng một nón đa diện là sinh hữu hạn"}
 Cho $M$ là một ma trận cỡ $k \times n$. Nón $K = \{ z \in \mathbb{R}^n : Mz \le 0 \}$ là hữu hạn sinh.
 :::
 
@@ -71,7 +71,7 @@ Chứng minh chỉ dùng nửa đầu của @prop:cvxs-minkowski-weyl-bounded, n
 
 Bổ đề cho **định lý Minkowski-Weyl**: mọi tập đa diện là tổng của một đa diện lồi và một nón hữu hạn sinh, và mọi tổng như vậy là một tập đa diện.
 
-::: theorem thm:lpsx-minkowski-weyl (Định lý Minkowski-Weyl)
+::: theorem thm:lpsx-minkowski-weyl (Định lý Minkowski-Weyl) {lean="none: Mathlib không có định lý Minkowski Weyl"}
 Một tập khác rỗng $Q \subseteq \mathbb{R}^n$ là một tập đa diện khi và chỉ khi có các điểm $v_1, \dots, v_k$ với $k \ge 1$ và các vectơ $d_1, \dots, d_l$ với $l \ge 0$ sao cho
 $$ Q = \operatorname{conv} \{ v_1, \dots, v_k \} + \operatorname{cone} \{ d_1, \dots, d_l \} . $$ {#eq:lpsx-minkowski-weyl}
 :::
@@ -92,7 +92,7 @@ Với miền khẩu phần, ta có thể lấy bốn góc làm các $v_i$ và ha
 
 ## Có một góc là tối ưu
 
-::: theorem thm:lpsx-fundamental (Định lý cơ bản của quy hoạch tuyến tính)
+::: theorem thm:lpsx-fundamental (Định lý cơ bản của quy hoạch tuyến tính) {lean="none: Mathlib không có định lý cơ bản của quy hoạch tuyến tính"}
 Xét bài toán @eq:lpsx-standard với $A$ có hạng $m$.
 
 1. Nếu $P$ khác rỗng, thì $P$ có một nghiệm cơ sở chấp nhận được.

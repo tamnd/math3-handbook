@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-cnch-countable-conditions.py in Vietnamese.
+'all values of $f$': 'mọi giá trị của $f$'
+alt:
+  f9-cnch-countable-conditions: "Các thanh nằm dưới nhau, tất cả có cùng đầu bên trái. Các thanh p_0, p_1, p_2 và p_3 ngày càng dài, và phần mới của mỗi thanh được tô bóng. Ở bên phải của p_1, p_2 và p_3 là các giá trị mới f(0) = a_0, f(1) = a_1 và f(2) = a_2. Sau các dấu chấm là thanh q, dài hơn mọi thanh khác, với dòng chữ: mọi giá trị của f. Một mũi tên bên dưới các thanh là hàng có độ dài omega_1."

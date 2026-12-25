@@ -1,7 +1,7 @@
 ---
 title: "Toán tử gần kề"
 source: content/C4-optimization/10-proximal-methods/02-prox-operator.md
-source_hash: "a8551ee9"
+source_hash: "d05090f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \operatorname{prox}_{\lambda f}(v) = \operatorname*{argmin}_{x \in \mathbb{R}
 
 Điểm $\operatorname{prox}_{\lambda f}(v)$ cân bằng hai mong muốn: một giá trị nhỏ của $f$, và một khoảng cách nhỏ tới $v$. Số $\lambda$ đặt ra sự cân bằng đó. Khi $\lambda \to 0$ điểm này tiến tới $v$, và khi $\lambda$ tăng nó dịch về phía một điểm cực tiểu của $f$. Cái tên đến từ J. Moreau [@moreau1965], người gọi điểm này là điểm gần kề của $v$. Ánh xạ này cũng được gọi là ánh xạ gần kề, và ta viết $\operatorname{prox}_f$ khi $\lambda = 1$.
 
-::: proposition prop:prox-well-defined (Toán tử gần kề được xác định tốt)
+::: proposition prop:prox-well-defined (Toán tử gần kề được xác định tốt) {lean="none: sự tồn tại của điểm cực tiểu cần một cận dưới afin cho một hàm lồi đóng, mà Mathlib chỉ cho khi miền của nó là đóng"}
 Cho $f$ chính thường, lồi và đóng, và cho $\lambda > 0$. Với mỗi $v \in \mathbb{R}^n$ hàm $h(x) = f(x) + \frac{1}{2\lambda} \lVert x - v \rVert^2$ có đúng một điểm cực tiểu.
 :::
 

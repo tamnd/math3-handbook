@@ -1,7 +1,7 @@
 ---
 title: "Tính lồi mạnh và hội tụ tuyến tính"
 source: content/C4-optimization/06-gradient-descent/03-gdes-strong.md
-source_hash: "2340aff3"
+source_hash: "683ed2e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Khoảng cách giá trị $f(x_k) - f^*$ của phương pháp hạ gradient vớ
 
 Với một hàm lớp $C^2$, bước của phương pháp hạ gradient là một [[metric-contraction|ánh xạ co]] của $\mathbb{R}^n$, và định lý điểm bất động Banach (@thm:cmap-banach) cho tốc độ hội tụ của khoảng cách.
 
-::: proposition prop:gdes-contraction (Bước của phương pháp hạ gradient là một ánh xạ co)
+::: proposition prop:gdes-contraction (Bước của phương pháp hạ gradient là một ánh xạ co) {lean="none: Mathlib không có các cận của ma trận Hesse cho hàm nhiều biến"}
 Cho $f$ thuộc lớp $C^2$ với $\mu I \preceq \nabla^2 f(x) \preceq L I$ với mọi $x$, trong đó $0 < \mu \le L$. Với $t > 0$ đặt $T(x) = x - t \nabla f(x)$. Khi đó $T$ Lipschitz với hằng số
 $$ q(t) = \max \big( \lvert 1 - t\mu \rvert , \lvert 1 - tL \rvert \big) . $$ {#eq:gdes-contraction-factor}
 Với $0 < t < 2/L$ ta có $q(t) < 1$, và các điểm lặp của phương pháp hạ gradient với bước $t$ thỏa mãn
@@ -70,7 +70,7 @@ Bước tốt nhất cần $\mu$, một đại lượng thường không biết;
 
 ## Số bước cho một dung sai
 
-::: corollary cor:gdes-iteration-count (Số bước cho một dung sai)
+::: corollary cor:gdes-iteration-count (Số bước cho một dung sai) {lean="none: chứng minh cần tốc độ hội tụ của hạ gradient, mà Mathlib không có"}
 Cho $\varepsilon > 0$ và $\delta > 0$.
 
 1. Nếu $f$ lồi và L-trơn với một điểm cực tiểu $x^*$, phương pháp hạ gradient với $t = 1/L$ có $f(x_k) - f^* \le \varepsilon$ với mọi $k \ge L \lVert x_0 - x^* \rVert^2 / (2\varepsilon)$.

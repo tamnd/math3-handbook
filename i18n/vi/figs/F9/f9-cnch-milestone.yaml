@@ -1,0 +1,10 @@
+# The labels of figs/F9/f9-cnch-milestone.py in Vietnamese.
+'CH is true': 'CH đúng'
+'CH is true or false': 'CH đúng hoặc sai'
+'CH is false': 'CH sai'
+'Chapter 3': 'Chương 3'
+'constructible sets': 'tập xây dựng được'
+'this chapter': 'chương này'
+'new reals': 'số thực mới'
+alt:
+  f9-cnch-milestone: "Ba hình tam giác đứng trên một đỉnh, tất cả có cùng chiều cao, với một đường nét đứt dọc theo các cạnh trên của chúng cho các số thứ tự của M. Hình bên trái hẹp nhất: L đọc trong M, với dòng chữ: CH đúng. Hình ở giữa là M, với dòng chữ: CH đúng hoặc sai. Hình bên phải rộng nhất: M[G], với dòng chữ: CH sai. Các mô hình nhỏ hơn được vẽ bên trong các mô hình lớn hơn. Một mũi tên đi từ M sang trái, với các dòng chữ: Chương 3, tập xây dựng được. Một mũi tên đi từ M sang phải, với các dòng chữ: chương này, số thực mới."

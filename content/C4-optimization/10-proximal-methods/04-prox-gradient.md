@@ -31,7 +31,7 @@ The fixed points of @eq:prox-gradient are the minimizers of $F$. If $y^+ = y$, t
 
 If $f$ is also $\mu$-strongly convex (@def:cvxf-strongly-convex), the convexity bound gains the term $\frac{\mu}{2} \lVert x - y \rVert^2$, and so does the right side of @eq:prox-basic.
 
-::: theorem thm:prox-gradient-rate (Rate of the proximal gradient method)
+::: theorem thm:prox-gradient-rate (Rate of the proximal gradient method) {lean="none: Mathlib has no convergence rates for the proximal gradient method"}
 Let $f$ be convex and L-smooth, let $g$ be proper, convex and closed, and let $x^*$ minimize $F = f + g$. Run @eq:prox-gradient from $x_0 \in \operatorname{dom} g$.
 
 1. The values $F(x_k)$ do not increase, and for $k \ge 1$
@@ -76,7 +76,7 @@ Chapter 4 found the same number from the dual. A search for $\lambda$ starts the
 
 The constant $L$ may be unknown, or larger than the curvature near the solution. Backtracking finds a step that works, by the test of @alg:gdes-backtracking applied to the model.
 
-::: algorithm alg:prox-ista (Proximal gradient method with backtracking)
+::: algorithm alg:prox-ista (Proximal gradient method with backtracking) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, the operator $\operatorname{prox}_{\lambda g}$, a start $x_0$, a first guess $L_0 > 0$, a factor $\eta > 1$ and a count of steps $n$.
 1. set $x = x_0$ and $L = L_0$
 2. for $k = 0, 1, \dots, n - 1$:
@@ -110,7 +110,7 @@ On the lasso of @sec:prox-fista, with $L = \lVert A \rVert^2 = 2.84047$, ISTA wi
 
 In practice we solve the lasso for many values of $\lambda$ and choose one by its fit to new data (@sec:prox-link-p2). Each solve starts from the last solution, a warm start.
 
-::: algorithm alg:prox-lasso-path (Lasso path)
+::: algorithm alg:prox-lasso-path (Lasso path) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Input: $A$, $b$, a count of weights $N$, a ratio $\theta \in (0, 1)$, a tolerance $\varepsilon$.
 1. set $\lambda_{\max} = \lVert A^{\mathsf T} b \rVert_\infty$, $L = \lVert A \rVert^2$ and $x = 0$
 2. for $j = 0, 1, \dots, N$:

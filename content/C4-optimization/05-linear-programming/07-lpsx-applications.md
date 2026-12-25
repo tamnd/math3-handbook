@@ -30,7 +30,7 @@ The **minimax theorem** is @thm:ldual-von-neumann, now proved by linear programm
 
 To solve a game by the simplex method, first add a constant $k$ to all payoffs, so that $P + k$ has entries $\ge 1$. This adds $k$ to the value, which becomes $\ge 1$. Then substitute $u = x / s$: the column player's problem becomes "maximize $\sum_j u_j$ subject to $(P + k) u \le \mathbf 1$, $u \ge 0$", with the slack basis at $u = 0$ feasible. At the optimum $\sum_j u_j = 1 / s^*$, $x^* = s^* u$, and the value of $P$ is $s^* - k$. The row player's strategy comes from the multipliers.
 
-::: algorithm alg:lpsx-game (Solving a matrix game)
+::: algorithm alg:lpsx-game (Solving a matrix game) {lean="none: the routine runs the simplex method, which has no Lean version in Mathlib"}
 Input: an $m \times n$ matrix $P$ of integers.
 1. choose $k$ with $P_{ij} + k \ge 1$ for all $i, j$
 2. solve "minimize $-\sum_j u_j$ subject to $(P + k) u + w = \mathbf 1$, $u, w \ge 0$" by @alg:lpsx-tableau with Bland's rule, from the basis of $w$
@@ -92,7 +92,7 @@ The matrix is skew-symmetric, $P^{\mathsf T} = -P$, so $\langle y, Py \rangle = 
 
 ## Transport
 
-::: proposition prop:lpsx-transport-dual (The dual of the transportation problem)
+::: proposition prop:lpsx-transport-dual (The dual of the transportation problem) {lean="none: the optimality test needs the duality theorem, which Mathlib does not have"}
 The dual of the transportation problem @eq:lpsx-transport is
 $$ \text{maximize } \ \sum_j d_j v_j - \sum_i s_i w_i \quad \text{subject to} \quad v_j - w_i \le c_{ij} \ \text{for all } i, j . $$ {#eq:lpsx-transport-dual}
 A plan $x$ and prices $(v, w)$, both feasible, are optimal if and only if $x_{ij} > 0$ only on routes with $v_j - w_i = c_{ij}$.
@@ -116,7 +116,7 @@ The transportation problem has a useful property: if the supplies and demands ar
 $$ \text{maximize } \sum_{j=1}^n 10^{n-j} x_j \quad \text{subject to} \quad 2 \sum_{j < i} 10^{i-j} x_j + x_i \le 100^{i-1} \ (i = 1, \dots, n) , \quad x \ge 0 . $$ {#eq:lpsx-klee-minty}
 Each constraint $i$ gives $x_i \le 100^{i-1}$. So at a point with $x_i = 0$ the left side of the constraint $i$ is at most $2 \sum_{j < i} 10^{i-j} \, 100^{j-1} < \frac29 \, 100^{i-1}$, and the constraint $i$ and the constraint $x_i \ge 0$ are never both active. A vertex has $n$ active constraints, so it has exactly one of each pair. Conversely, each of the $2^n$ choices of one constraint from each pair gives a vertex, found by forward substitution. The feasible set is a squeezed cube, the **Klee-Minty cube**. Its optimum is $x = (0, \dots, 0, 100^{n-1})$, with the value $100^{n-1}$.
 
-::: proposition prop:lpsx-klee-minty (Klee-Minty cube)
+::: proposition prop:lpsx-klee-minty (Klee-Minty cube) {lean="none: the claim is about runs of the simplex method, which has no Lean version in Mathlib"}
 On @eq:lpsx-klee-minty, from the vertex $x = 0$, the simplex method with Dantzig's rule takes $2^n - 1$ pivots and visits all $2^n$ vertices.
 :::
 

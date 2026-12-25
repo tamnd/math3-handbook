@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Polyak-Łojasiewicz"
 source: content/C4-optimization/12-nonconvex/02-ncvx-pl.md
-source_hash: "2208da50"
+source_hash: "fa2b1113"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một hàm khả vi lồi mạnh với hằng số $\mu$ (@def:cvxf-strongly-con
 
 ## Một hàm không lồi
 
-::: proposition prop:ncvx-pl-example (Một hàm không lồi thỏa bất đẳng thức PL)
+::: proposition prop:ncvx-pl-example (Một hàm không lồi thỏa bất đẳng thức PL) {lean="none: cận PL cho hàm này cần một ước lượng cẩn thận các số hạng lượng giác, điều dài trong Lean"}
 Hàm $f(x) = x^2 + 3 \sin^2 x$ trên $\mathbb{R}$ là L-trơn với $L = 8$ và không lồi. Nó thỏa bất đẳng thức PL với hằng số $\mu = \frac{1}{32}$.
 :::
 
@@ -64,7 +64,7 @@ Bước 1 là chứng minh của @thm:gdes-strong-rate với @eq:cvxf-pl thay ch
 
 Bất đẳng thức PL đúng cho bài toán bình phương tối thiểu với ma trận có hạng bất kỳ, trong khi tính lồi mạnh cần hạng cột đầy đủ (@prop:gdes-least-squares-constants).
 
-::: proposition prop:ncvx-least-squares-pl (Bình phương tối thiểu thỏa bất đẳng thức PL)
+::: proposition prop:ncvx-least-squares-pl (Bình phương tối thiểu thỏa bất đẳng thức PL) {lean="none: các hằng số cần giá trị kỳ dị của ma trận, mà Mathlib không liên hệ với tính trơn hay bất đẳng thức PL"}
 Cho $A$ là một ma trận khác không cỡ $m \times n$ có hạng $r$ với các giá trị kỳ dị $\sigma_1 \ge \dots \ge \sigma_r > 0$, cho $b \in \mathbb{R}^m$, và cho $f(x) = \frac12 \lVert Ax - b \rVert^2$. Khi đó $f$ là L-trơn với $L = \sigma_1^2$, và nó thỏa bất đẳng thức PL với hằng số $\mu = \sigma_r^2$. Phương pháp hạ gradient với bước $1/\sigma_1^2$ có tốc độ @eq:ncvx-pl-linear với $\mu/L = (\sigma_r/\sigma_1)^2$.
 :::
 

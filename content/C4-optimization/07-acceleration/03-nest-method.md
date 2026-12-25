@@ -40,7 +40,7 @@ The number $3$ returns in the differential equation of @sec:nest-restart.
 
 ## The algorithm
 
-::: algorithm alg:nest-agd (Nesterov's method with the sequence $t_k$)
+::: algorithm alg:nest-agd (Nesterov's method with the sequence $t_k$) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Input: $f$ and its gradient, the constant $L$, a start $x_0$ and a count of steps $n$.
 1. set $x = y = x_0$ and $t = 1$; record $f(x)$
 2. for $k = 0, 1, \dots, n - 1$:
@@ -65,7 +65,7 @@ t = tn
 
 ## The rate
 
-::: theorem thm:nest-convex-rate (Rate of Nesterov's method)
+::: theorem thm:nest-convex-rate (Rate of Nesterov's method) {lean="none: Mathlib has no convergence rates for accelerated methods"}
 Let $f$ be convex and L-smooth with a minimizer $x^*$. The iterates of @eq:nest-agd satisfy, for each $k \ge 1$,
 $$ f(x_k) - f^* \le \frac{2L \lVert x_0 - x^* \rVert^2}{(k + 1)^2} . $$ {#eq:nest-convex-rate}
 :::
@@ -76,7 +76,7 @@ The lower bound @thm:nest-lower-convex is $3L \lVert x_0 - x^* \rVert^2 / (32 (k
 
 The proof of @thm:gdes-convex-rate used that the values $f(x_k)$ fall, and here they do not always fall (@prop:nest-not-monotone). A **Lyapunov function of a method** is a number $E_k$ computed from the iterates that does not increase from step to step and that bounds the error. It acts like the energy of a system with friction.
 
-::: proposition prop:nest-lyapunov (An energy that does not increase)
+::: proposition prop:nest-lyapunov (An energy that does not increase) {lean="none: Mathlib has no energy bounds for accelerated methods, and the proof is a long chain of bounds"}
 Let $f$ be convex and L-smooth with a minimizer $x^*$, run @eq:nest-agd, and write $v_k = f(x_k) - f^*$. For $k \ge 1$ put
 $$ u_k = t_{k-1} x_k - (t_{k-1} - 1) x_{k-1} - x^* , \qquad E_k = \frac2L t_{k-1}^2 v_k + \lVert u_k \rVert^2 . $$ {#eq:nest-energy}
 Then $E_{k+1} \le E_k$ for each $k \ge 1$, and $E_1 \le \lVert x_0 - x^* \rVert^2$.
@@ -105,7 +105,7 @@ $$ f(x_k) - f^* = v_k \le \frac{L \lVert x_0 - x^* \rVert^2}{2 t_{k-1}^2} \le \f
 
 ## The method is not monotone
 
-::: proposition prop:nest-not-monotone (The values can rise)
+::: proposition prop:nest-not-monotone (The values can rise) {lean="none: the example needs bounds on nested square roots in the iterates that are long to check in Lean"}
 Nesterov's method is not a descent method: there are convex L-smooth functions and starts with $f(x_{k+1}) > f(x_k)$ for some $k$. For example, let $f(x) = \frac12 x^2$ on $\mathbb{R}$, take $L = 2$ and $x_0 = 1$. Then $f(x_5) > f(x_4)$.
 :::
 

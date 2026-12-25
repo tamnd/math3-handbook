@@ -1,0 +1,4 @@
+# The labels of figs/D14/d14-tihi-diagonal.py in Vietnamese.
+'opposite': 'ngược lại'
+alt:
+  d14-tihi-diagonal: "Một bảng các ô vuông có năm hàng, ghi tên các máy có mã từ w1 đến w5, và năm cột, ghi các từ từ w1 đến w5. Ô vuông tô đặc nghĩa là máy chấp nhận từ, ô vuông rỗng nghĩa là máy không chấp nhận từ. Năm ô vuông trên đường chéo có khung đậm. Bên dưới bảng có thêm một hàng, ghi “ngược lại”. Hàng này rỗng ở cột mà ô vuông trên đường chéo tô đặc, và tô đặc ở cột mà ô vuông đó rỗng."

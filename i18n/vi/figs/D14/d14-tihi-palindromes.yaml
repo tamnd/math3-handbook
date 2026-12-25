@@ -1,0 +1,8 @@
+# The labels of figs/D14/d14-tihi-palindromes.py in Vietnamese.
+'steps': 'số bước'
+'head on cell': 'đầu đọc ở ô'
+'heads on cells': 'đầu đọc ở ô'
+'one tape': 'một băng'
+'two tapes': 'hai băng'
+alt:
+  d14-tihi-palindromes: "Hai đồ thị cho vị trí của đầu đọc theo số bước. Hình bên trái có một đường gấp khúc nét liền cho máy có một băng: đường này đi từ ô 0 tới ô 10, quay về bên trái, rồi lại sang phải, và cứ như thế, mỗi lượt ngắn hơn lượt trước. Nó kết thúc sau 67 bước. Hình bên phải là máy có hai băng, với cùng thang thời gian. Cả hai đầu đọc cùng đi lên tới ô 10. Đường nét liền của đầu đọc thứ nhất quay về ô -1 rồi lại đi lên tới ô 10, còn đường nét đứt của đầu đọc thứ hai chờ rồi đi xuống, nên hai đường cắt nhau. Hai đường kết thúc sau 34 bước."

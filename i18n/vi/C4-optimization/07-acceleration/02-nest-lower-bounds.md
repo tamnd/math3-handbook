@@ -1,7 +1,7 @@
 ---
 title: "Các cận dưới cho phương pháp bậc nhất"
 source: content/C4-optimization/07-acceleration/02-nest-lower-bounds.md
-source_hash: "59c2b486"
+source_hash: "66f4d059"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Cố định một lớp hàm, chẳng hạn các hàm lồi L-trơn có một �
 
 Cận đến từ một chuỗi: mỗi tọa độ được ghép với hai tọa độ láng giềng, và chỉ tọa độ đầu tiên cảm nhận số hạng tuyến tính.
 
-::: proposition prop:nest-worst-function (Hàm xấu nhất)
+::: proposition prop:nest-worst-function (Hàm xấu nhất) {lean="none: các cận giá trị riêng và công thức của điểm cực tiểu của hàm bậc hai này cần đại số ma trận dài"}
 Cho $L > 0$ và $n \ge 1$, và cho
 $$ f_n(x) = \frac{L}{4} \Big( \frac12 \Big( x_1^2 + \sum_{i=1}^{n-1} (x_i - x_{i+1})^2 + x_n^2 \Big) - x_1 \Big) , \qquad x \in \mathbb{R}^n . $$ {#eq:nest-worst}
 1. $f_n(x) = \frac12 x^{\mathsf T} A_n x - b^{\mathsf T} x$, trong đó $A_n = \frac{L}{4} T_n$, ma trận $T_n$ là ma trận ba đường chéo với $2$ trên đường chéo và $-1$ bên cạnh, và $b = \frac{L}{4} e_1$.
@@ -46,7 +46,7 @@ $$ f_n(x) = \frac{L}{4} \Big( \frac12 \Big( x_1^2 + \sum_{i=1}^{n-1} (x_i - x_{i
 5. Khi $x_{k+1} = \dots = x_n = 0$, bình phương $(x_k - x_{k+1})^2$ là $x_k^2$, các bình phương sau đó và $x_n^2$ bằng $0$, và @eq:nest-worst trở thành công thức của $f_k$.
 :::
 
-::: algorithm alg:nest-worst (Hàm xấu nhất và điểm cực tiểu của nó)
+::: algorithm alg:nest-worst (Hàm xấu nhất và điểm cực tiểu của nó) {lean="none: thủ tục dựng ma trận và điểm cực tiểu với số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: một số chiều $n$ và một hằng số $L > 0$.
 1. đặt $A$ là ma trận không cỡ $n \times n$
 2. với $i = 1, \dots, n$:
@@ -61,7 +61,7 @@ Các hàm `Worst` và `WorstMin` trong `examples/C4/accel/` làm theo thuật to
 
 ## Mỗi gradient một tọa độ
 
-::: proposition prop:nest-krylov-zeros (Mỗi gradient làm lộ ra một tọa độ)
+::: proposition prop:nest-krylov-zeros (Mỗi gradient làm lộ ra một tọa độ) {lean="none: chứng minh cần cấu trúc dải của ma trận cùng điều kiện bao tuyến tính, điều dài để viết trong Lean"}
 Cho $f = f_n$ là hàm @eq:nest-worst, và cho một phương pháp bậc nhất xuất phát tại $x_0 = 0$. Khi đó với mỗi $k < n$ các điểm $y_k$ và $x_k$ có các phần tử bằng không ở các tọa độ $k + 1, \dots, n$.
 :::
 
@@ -81,7 +81,7 @@ Các phần tử $x_k(i)$ của phương pháp Nesterov (@sec:nest-method) trên
 
 ## Cận cho các hàm lồi
 
-::: theorem thm:nest-lower-convex (Cận dưới cho các hàm lồi)
+::: theorem thm:nest-lower-convex (Cận dưới cho các hàm lồi) {lean="none: Mathlib không có cận dưới về độ phức tạp cho các phương pháp bậc một"}
 Cho $L > 0$, cho $k \ge 1$ và $n \ge 2k + 1$, và cho $x_0 \in \mathbb{R}^n$. Có một hàm lồi L-trơn $f$ trên $\mathbb{R}^n$ với một điểm cực tiểu $x^*$ sao cho mọi phương pháp bậc nhất xuất phát tại $x_0$ thỏa
 $$ f(x_k) - f^* \ge \frac{3L \lVert x_0 - x^* \rVert^2}{32 (k + 1)^2} . $$ {#eq:nest-lower-convex}
 :::
@@ -106,7 +106,7 @@ Phương pháp Nesterov thỏa $f(x_k) - f^* \le 2L \lVert x_0 - x^* \rVert^2 / 
 
 Với các hàm lồi mạnh, cùng chuỗi đó, dịch đi một bội của ma trận đơn vị, cho cận tương ứng. Điểm cực tiểu của nó có vô số phần tử khác không, nên ta làm việc trong không gian $\ell^2$ các dãy số thực $x = (x_1, x_2, \dots)$ với $\sum x_i^2 < \infty$.
 
-::: theorem thm:nest-lower-strong (Cận dưới cho các hàm lồi mạnh)
+::: theorem thm:nest-lower-strong (Cận dưới cho các hàm lồi mạnh) {lean="none: Mathlib không có cận dưới về độ phức tạp cho các phương pháp bậc một"}
 Cho $0 < \mu < L$, $\kappa = L/\mu$ và $q = (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$. Có một hàm lồi mạnh $f$ trên $\ell^2$ với môđun $\mu$, L-trơn, với điểm cực tiểu $x^*$, sao cho mọi phương pháp bậc nhất xuất phát tại $x_0 = 0$ thỏa, với mọi $k \ge 0$,
 $$ \lVert x_k - x^* \rVert^2 \ge q^{2k} \lVert x_0 - x^* \rVert^2 , \qquad f(x_k) - f^* \ge \frac{\mu}{2} q^{2k} \lVert x_0 - x^* \rVert^2 . $$ {#eq:nest-lower-strong}
 :::

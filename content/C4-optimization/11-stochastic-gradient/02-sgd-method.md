@@ -11,7 +11,7 @@ Let $f$ be a finite sum @eq:sgd-finite-sum. **Stochastic gradient descent**, or 
 $$ x_{k+1} = x_k - \alpha_k \nabla f_{i_k}(x_k) . $$ {#eq:sgd-step}
 :::
 
-::: algorithm alg:sgd-basic (Stochastic gradient descent)
+::: algorithm alg:sgd-basic (Stochastic gradient descent) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
 Input: the terms $f_1, \dots, f_n$ with a rule for $\nabla f_i$, a start $x_0$, the steps $\alpha_k$, a count of steps $K$, and a source of random indices.
 1. set $x = x_0$
 2. for $k = 0, 1, \dots, K - 1$:
@@ -42,7 +42,7 @@ for every vector $v_k$ that depends on $i_0, \dots, i_{k-1}$ only. In the langua
 On the mean example of @sec:sgd-finite-sums everything can be computed. A step of SGD moves $x_k$ toward the number $a_{i_k}$:
 $$ x_{k+1} = (1 - \alpha_k) x_k + \alpha_k a_{i_k} . $$
 
-::: proposition prop:sgd-mean-example (SGD on the mean of n numbers)
+::: proposition prop:sgd-mean-example (SGD on the mean of n numbers) {lean="none: the claim is about expected values over random index sequences, which needs probability that is long to set up in Lean"}
 Run SGD on the mean example from $x_0$, and let $e_0 = (x_0 - \bar a)^2$.
 
 1. With the steps $\alpha_k = 1/(k + 1)$, the iterate $x_k$ for $k \ge 1$ is the mean $\frac1k (a_{i_0} + \dots + a_{i_{k-1}})$ of the numbers drawn so far, and $\mathbb{E} (x_k - \bar a)^2 = \sigma^2/k$.

@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Nesterov"
 source: content/C4-optimization/07-acceleration/03-nest-method.md
-source_hash: "5c07aa31"
+source_hash: "f8e49f9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Số $3$ xuất hiện lại trong phương trình vi phân của @sec:nest-rest
 
 ## Thuật toán
 
-::: algorithm alg:nest-agd (Phương pháp Nesterov với dãy $t_k$)
+::: algorithm alg:nest-agd (Phương pháp Nesterov với dãy $t_k$) {lean="none: thủ tục làm việc với các số dấu phẩy động, và Mathlib không có đặc tả cho kết quả của nó"}
 Đầu vào: $f$ và gradient của nó, hằng số $L$, một điểm xuất phát $x_0$ và một số bước $n$.
 1. đặt $x = y = x_0$ và $t = 1$; ghi lại $f(x)$
 2. với $k = 0, 1, \dots, n - 1$:
@@ -69,7 +69,7 @@ t = tn
 
 ## Tốc độ
 
-::: theorem thm:nest-convex-rate (Tốc độ của phương pháp Nesterov)
+::: theorem thm:nest-convex-rate (Tốc độ của phương pháp Nesterov) {lean="none: Mathlib không có tốc độ hội tụ cho các phương pháp tăng tốc"}
 Cho $f$ lồi và L-trơn với một điểm cực tiểu $x^*$. Các điểm lặp của @eq:nest-agd thỏa mãn, với mỗi $k \ge 1$,
 $$ f(x_k) - f^* \le \frac{2L \lVert x_0 - x^* \rVert^2}{(k + 1)^2} . $$ {#eq:nest-convex-rate}
 :::
@@ -80,7 +80,7 @@ Cận dưới @thm:nest-lower-convex là $3L \lVert x_0 - x^* \rVert^2 / (32 (k 
 
 Chứng minh của @thm:gdes-convex-rate dùng việc các giá trị $f(x_k)$ giảm, và ở đây chúng không phải lúc nào cũng giảm (@prop:nest-not-monotone). Một **hàm Lyapunov của một phương pháp** là một số $E_k$ tính từ các điểm lặp, không tăng từ bước này sang bước sau và chặn sai số. Nó đóng vai trò như năng lượng của một hệ có ma sát.
 
-::: proposition prop:nest-lyapunov (Một năng lượng không tăng)
+::: proposition prop:nest-lyapunov (Một năng lượng không tăng) {lean="none: Mathlib không có các cận năng lượng cho các phương pháp tăng tốc, và chứng minh là một chuỗi cận dài"}
 Cho $f$ lồi và L-trơn với một điểm cực tiểu $x^*$, chạy @eq:nest-agd, và viết $v_k = f(x_k) - f^*$. Với $k \ge 1$ đặt
 $$ u_k = t_{k-1} x_k - (t_{k-1} - 1) x_{k-1} - x^* , \qquad E_k = \frac2L t_{k-1}^2 v_k + \lVert u_k \rVert^2 . $$ {#eq:nest-energy}
 Khi đó $E_{k+1} \le E_k$ với mỗi $k \ge 1$, và $E_1 \le \lVert x_0 - x^* \rVert^2$.
@@ -109,7 +109,7 @@ $$ f(x_k) - f^* = v_k \le \frac{L \lVert x_0 - x^* \rVert^2}{2 t_{k-1}^2} \le \f
 
 ## Phương pháp không đơn điệu
 
-::: proposition prop:nest-not-monotone (Các giá trị có thể tăng)
+::: proposition prop:nest-not-monotone (Các giá trị có thể tăng) {lean="none: ví dụ cần các cận cho các căn bậc hai lồng nhau trong các bước lặp, điều dài để kiểm tra trong Lean"}
 Phương pháp Nesterov không phải là một phương pháp giảm: có các hàm lồi L-trơn và các điểm xuất phát với $f(x_{k+1}) > f(x_k)$ với một $k$ nào đó. Ví dụ, cho $f(x) = \frac12 x^2$ trên $\mathbb{R}$, lấy $L = 2$ và $x_0 = 1$. Khi đó $f(x_5) > f(x_4)$.
 :::
 

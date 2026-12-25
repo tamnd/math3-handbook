@@ -1,7 +1,7 @@
 ---
 title: "Các bước thích nghi và động lượng"
 source: content/C4-optimization/11-stochastic-gradient/06-sgd-adaptive.md
-source_hash: "acb80c12"
+source_hash: "717e3351"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho $g_0, g_1, \dots$ là các gradient ngẫu nhiên của một lần chạy, 
 $$ x_{k+1,j} = x_{k,j} - \frac{\eta}{\sqrt{G_{k,j}} + \epsilon}\, g_{k,j} , \qquad G_{k,j} = \sum_{s=0}^{k} g_{s,j}^2 . $$ {#eq:sgd-adagrad}
 :::
 
-::: algorithm alg:sgd-adagrad (AdaGrad)
+::: algorithm alg:sgd-adagrad (AdaGrad) {lean="none: thủ tục dùng các gradient ngẫu nhiên và các số dấu phẩy động, nên kết quả của nó không có giá trị chính xác để chứng minh"}
 Đầu vào: một quy tắc tính gradient ngẫu nhiên, một điểm xuất phát $x_0$, bước $\eta$, số $\epsilon$, và một số bước $K$.
 1. đặt $G_{-1,j} = 0$ với $j = 1, \dots, d$
 2. với $k = 0, \dots, K - 1$:
@@ -30,7 +30,7 @@ Bước của tọa độ $j$ xấp xỉ $\eta / \sqrt{G_{k,j}}$. Một tọa đ
 
 Cận của [@duchi2011] đúng cho học trực tuyến, trong đó hàm có thể thay đổi ở mỗi bước. Ta phát biểu nó cho một hàm lồi cố định. Cận này dùng phiên bản có phép chiếu của phương pháp. Sau mỗi bước, nó đưa điểm lặp về điểm gần nhất của một tập $X$ theo chuẩn có trọng số với bình phương $\sum_j \sqrt{G_{k,j}}\, z_j^2$, chứ không theo chuẩn Euclid. Trên một hộp, đây là phép cắt ngọn, từng tọa độ một.
 
-::: theorem thm:sgd-adagrad-rate (Tốc độ của AdaGrad)
+::: theorem thm:sgd-adagrad-rate (Tốc độ của AdaGrad) {lean="none: Mathlib không có tốc độ hội tụ cho các phương pháp thích nghi"}
 Cho $f$ lồi, cho $X$ là một tập lồi đóng chứa một điểm cực tiểu $x^*$, và cho $D_\infty$ là một cận của $\lVert x - y \rVert_\infty$ với $x, y \in X$. Chạy AdaGrad, có chiếu lên $X$ theo chuẩn có trọng số này, với $\eta = D_\infty / \sqrt{2}$ trong $T$ bước với các gradient ngẫu nhiên không chệch, và đặt $\bar x_T$ là trung bình của $x_0, \dots, x_{T-1}$. Khi đó
 $$ \mathbb{E} f(\bar x_T) - f^* \le \frac{\sqrt{2}\, D_\infty}{T}\, \mathbb{E} \sum_{j=1}^d \Big( \sum_{k=0}^{T-1} g_{k,j}^2 \Big)^{1/2} . $$ {#eq:sgd-adagrad-rate}
 :::
@@ -49,7 +49,7 @@ $$ x_{k,j} = x_{k-1,j} - \alpha\, \frac{m_{k,j} / (1 - \beta_1^k)}{\sqrt{v_{k,j}
 
 Phần lớn các chương trình dùng các giá trị $\beta_1 = 0.9$, $\beta_2 = 0.999$ và $\epsilon = 10^{-8}$ của [@kingma2015]. Số $m_k$ là một trung bình của các gradient trước đó với trọng số mũ, nên nó đem lại động lượng. Số $v_k$ là trung bình các bình phương của RMSProp. Các số chia $1 - \beta_1^k$ và $1 - \beta_2^k$ hiệu chỉnh việc bắt đầu tại không: nếu mọi $g_k$ đều bằng $g$, thì $m_k = (1 - \beta_1^k) g$, nên trung bình đã hiệu chỉnh bằng $g$.
 
-::: algorithm alg:sgd-adam (Adam)
+::: algorithm alg:sgd-adam (Adam) {lean="none: thủ tục dùng các gradient ngẫu nhiên và các số dấu phẩy động, nên kết quả của nó không có giá trị chính xác để chứng minh"}
 Đầu vào: một quy tắc tính gradient ngẫu nhiên, một điểm xuất phát $x_0$, bước $\alpha$, các trọng số $\beta_1$ và $\beta_2$, số $\epsilon$, và một số bước $K$.
 1. đặt $m = 0$ và $v = 0$
 2. với $k = 1, \dots, K$:

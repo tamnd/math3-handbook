@@ -8,7 +8,7 @@ The guarantees so far are local. This section shows why nothing stronger comes c
 
 A symmetric matrix $D$ is copositive if $x^{\mathsf T} D x \ge 0$ for every $x \ge 0$. Every positive semidefinite matrix is copositive, and so is every matrix with nonnegative entries.
 
-::: theorem thm:ncvx-local-min-hard (Murty and Kabadi)
+::: theorem thm:ncvx-local-min-hard (Murty and Kabadi) {lean="none: Mathlib has no theory of NP hardness"}
 Let $D$ be a symmetric $n \times n$ matrix with integer entries. The following problems are NP-hard:
 
 1. decide whether $0$ is a local minimizer of $x^{\mathsf T} D x$ subject to $x \ge 0$;
@@ -37,7 +37,7 @@ The least point is easy to find. Sort the points, and let $x_i < x_{i+1}$ be nei
 $$ x = \frac{x_i + x_{i+1}}{2} + \frac{f_i - f_{i+1}}{2L} , \qquad \ell_k(x) = \frac{f_i + f_{i+1}}{2} - \frac{L (x_{i+1} - x_i)}{2} . $$ {#eq:ncvx-sawtooth-min}
 The method compares the gaps by the second formula and splits the gap with the least value.
 
-::: algorithm alg:ncvx-piyavskii (Piyavskii's algorithm)
+::: algorithm alg:ncvx-piyavskii (Piyavskii's algorithm) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Input: $f$ on $[a, b]$, a Lipschitz constant $L$ and a tolerance $\varepsilon > 0$.
 1. evaluate $f$ at $a$ and $b$
 2. repeat:
@@ -78,7 +78,7 @@ pts = append(pts, x)
 Piyavskii's algorithm on $f(x) = \sin x + \sin(10x/3)$ over $[2.7, 7.5]$, with $L = \frac{13}{3}$, after $3$, $6$ and $12$ evaluations. The function has three local minima and the global minimum $-1.8996$ at $x = 5.1457$. Each panel shows $f$, the sawtooth $\ell_k$ below it, and the evaluated points. The new point is always at the lowest tooth. After $12$ evaluations a point lies within $0.03$ of the minimizer.
 :::
 
-::: proposition prop:ncvx-piyavskii-count (Evaluations of Piyavskii's algorithm)
+::: proposition prop:ncvx-piyavskii-count (Evaluations of Piyavskii's algorithm) {lean="none: the count of evaluations and the matching lower bound need a long argument on the runs of the method"}
 Let $f$ be L-Lipschitz on $[a, b]$ and let $0 < \varepsilon < L(b - a)$.
 
 1. Piyavskii's algorithm stops after fewer than $L(b - a)/\varepsilon + 1$ evaluations, with a value within $\varepsilon$ of $\min f$.
@@ -96,7 +96,7 @@ So Piyavskii's algorithm is optimal up to the factor $2$ in the worst case. On $
 
 In $n$ variables the same argument costs a power $n$.
 
-::: proposition prop:ncvx-lower-bound-dimension (Global minimization needs exponentially many evaluations)
+::: proposition prop:ncvx-lower-bound-dimension (Global minimization needs exponentially many evaluations) {lean="none: the adversary argument over all methods needs a long construction that Mathlib does not have"}
 Let $L > 0$ and $\varepsilon > 0$, and let $M$ be a positive integer with $M < L/(2\varepsilon)$. Let a method evaluate $f$ at fewer than $M^n$ points of the cube $[0, 1]^n$ and return the best value found. Then there is an L-Lipschitz function $f$ on the cube for which the returned value exceeds $\min f$ by more than $\varepsilon$.
 :::
 
@@ -114,7 +114,7 @@ Take the integer program
 $$ \text{maximize} \quad 5x_1 + 4x_2 \quad \text{subject to} \quad x_1 + x_2 \le 5 , \quad 10x_1 + 6x_2 \le 45 , \quad x_1, x_2 \ge 0 \text{ integers} . $$ {#eq:ncvx-integer-program}
 Its feasible set is a finite set of points, which is not convex. Drop the condition that $x$ be integer, and the result is a [[linear-program|linear program]] (@def:lpsx-linear-program), the relaxation. Its feasible set contains the integer points, so for a maximization its optimal value is an upper bound.
 
-::: algorithm alg:ncvx-branch-bound (Branch and bound for an integer program)
+::: algorithm alg:ncvx-branch-bound (Branch and bound for an integer program) {lean="none: the routine solves relaxations in floating point, and Mathlib has no specification for its output"}
 Input: an integer program to maximize, with the bounds $\mathrm{lo} \le x \le \mathrm{hi}$ on its variables.
 1. set the best value $v^* = -\infty$ and put the root, with no extra bounds, on a stack
 2. while the stack is not empty:

@@ -1,7 +1,7 @@
 ---
 title: "Bình phương tối thiểu làm bài toán thử"
 source: content/C4-optimization/06-gradient-descent/04-gdes-least-squares.md
-source_hash: "99ee6dd8"
+source_hash: "5f530597"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $A$ là một ma trận $m \times n$ và $b \in \mathbb{R}^m$, và đặt
 $$ f(x) = \frac12 \lVert Ax - b \rVert^2 , \qquad \nabla f(x) = A^{\mathsf T} (Ax - b) , \qquad \nabla^2 f(x) = A^{\mathsf T} A . $$ {#eq:gdes-ls}
 Các điểm cực tiểu của $f$ là các [[least-squares-solution|nghiệm bình phương tối thiểu]] của $Ax = b$. Cho $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_n \ge 0$ là các [[singular-value|giá trị kỳ dị]] của $A$, với $\sigma_i = 0$ khi $i > m$ nếu $m < n$.
 
-::: proposition prop:gdes-least-squares-constants (Các hằng số của bình phương tối thiểu)
+::: proposition prop:gdes-least-squares-constants (Các hằng số của bình phương tối thiểu) {lean="none: chứng minh cần giá trị kỳ dị của ma trận, mà Mathlib không liên hệ với các hằng số trơn"}
 Hàm $f$ của @eq:gdes-ls là lồi và L-trơn với $L = \sigma_1^2$, và đây là $L$ nhỏ nhất như vậy. Nó lồi mạnh khi và chỉ khi $A$ có hạng $n$, và khi đó môđun tốt nhất là $\mu = \sigma_n^2$, nên
 $$ \kappa = \frac{L}{\mu} = \Big( \frac{\sigma_1}{\sigma_n} \Big)^2 . $$
 :::
