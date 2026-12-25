@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:dsie-opening
-1. The error is $\frac{29}{23} - \sqrt[3]{2} = 9.485 \cdot 10^{-4}$, and $\log(1/9.485 \cdot 10^{-4})/\log 23 = 2.22$.
+1. The error is $\frac{29}{23} - \sqrt[3]{2} = 9.485 \cdot 10^{-4}$, and $\log(1/(9.485 \cdot 10^{-4}))/\log 23 = 2.22$.
 2. The values of $\frac9{s+1} + s$ for $s = 0, 1, 2, 3$ are $9$, $5.5$, $5$ and $5.25$, and they grow from $s = 3$ on. So $s = 2$ gives the minimum. The five exponents are $9$, $5.5$, $5$, $\sqrt{18} = 4.243\ldots$ and $2$.
 3. You need the constant $c(\alpha)$. A solution has $q < c(\alpha)^{-1/(\tau - n)}$, and for each such $q$ you test the integers $p$ near $q\alpha$.
 :::
@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:dsie-thue
 1. The numbers $\delta$, $c$ and $Q_0$ depend only on $\alpha$ and $\varepsilon$. The number $m$ depends on both $q_1$ and $q_2$.
-2. Then $\varepsilon = 0$, and the coefficient of $m$ is $\frac{n\delta}2 + (\tau - 1)\theta + \gamma > 0$. The exponent $E$ is not negative for large $m$, and there is no contradiction.
+2. Then $\varepsilon = 0$, and the coefficient of $m$ is $\frac{n\delta}2 + (\tau - 1)\theta + \gamma > 0$. So the upper bound for $E$ is not negative for large $m$, and there is no contradiction.
 3. $\tau = 3.5$ and $m_0 = \lfloor 14\rfloor + 1 = 15$.
 :::
 
@@ -69,7 +69,7 @@ The polynomial is its own Taylor expansion at $(0, 0)$. The term $x^2y$ has the 
 ::: solution exr:dsie-liouville-constant
 Here $n = 3$ and $f = x^3 - 2$, so $H(f) = 2$ and
 $$ c(\sqrt[3]{2}) = \frac1{9 \cdot 2 \cdot (1 + \sqrt[3]{2})^2} = \frac1{91.93\ldots} = 0.010878\ldots $$
-For $\frac11$ we get $1^3 \cdot 0.259921 = 0.2599$, and for $\frac54$ we get $64 \cdot 0.0099213 = 0.6349$. Both are much larger than $c(\sqrt[3]{2})$. The constant of Liouville's proof is far from the truth.
+For $\frac11$ we get $1^3 \cdot 0.259921 = 0.2599$, and for $\frac54$ we get $64 \cdot 0.0099210 = 0.6349$. Both are much larger than $c(\sqrt[3]{2})$. The constant of Liouville's proof is far from the truth.
 :::
 
 ::: solution exr:dsie-cross-product
@@ -103,7 +103,7 @@ With $P_0 = 2t(x^3 + 1) + 6sx$ and $P_1 = 3tx^2 + s(x^3 + 4)$ we have $P_0' = 6t
 $$ W = -6t^2x^4 + 12s^2x^3 + 12t^2x - 24s^2 = -6(x^3 - 2)(t^2x - 2s^2) . $$
 For $s = 0$ and $t = 1$ this is the $W$ of @ex:dsie-determinant.
 
-Let $R(x) = P(x, y)$ for a fixed $y$. If $R$ and $R'$ vanish at $x_0$, then $W(x_0) = R(x_0)P_1'(x_0) - R'(x_0)P_1(x_0) = 0$, as in the proof of @lem:dsie-nonvanishing. The factor $x^3 - 2$ has no rational zero. So for $t \neq 0$ the only possible fraction is $p_1/q_1 = 2s^2/t^2$, and for $t = 0$ there is none.
+Let $R(x) = P(x, y)$ for a fixed $y$. If $R$ and $R'$ vanish at $x_0$, then $W(x_0) = R(x_0)P_1'(x_0) - R'(x_0)P_1(x_0) = 0$, as in the proof of @lem:dsie-nonvanishing. The factor $x^3 - 2$ has no rational zero. So for $t = 0$, $s \neq 0$ there is no such fraction, and for $t \neq 0$ the only candidate is $x_0 = 2s^2/t^2$. With $u = (s/t)^3$ we get $P_1(x_0) = 4s(2u + 1)(u + 1)$, and $2u + 1 \neq 0$ because $s/t$ is rational. If $s = 0$ or $s = -t$, then $P_1(x_0) = 0$, and $P_0(x_0)$ is $2t$ or $6t$. So $R(x_0) \neq 0$ for each $y$, and the answer is again none. In all other cases $P_1(x_0) \neq 0$. Take $y = P_0(x_0)/P_1(x_0)$. Then $R(x_0) = 0$ and $R'(x_0) = -W(x_0)/P_1(x_0) = 0$, so both vanish at $(x_0, y)$.
 :::
 
 ::: solution exr:dsie-gap-five-halves
@@ -127,7 +127,7 @@ By @thm:dsie-thue with $\varepsilon = \frac14$ there are finitely many such frac
 ::: solution exr:dsie-degree-two
 For $n = 2$ the exponent is $\tau = 2 + \varepsilon > n$. Liouville's bound gives $c(\alpha)q^{-2} \leq \lvert\alpha - p/q\rvert < q^{-2-\varepsilon}$, so $q^\varepsilon < 1/c(\alpha)$, and there are finitely many solutions.
 
-Let $\alpha = a/b$ be rational, in lowest terms with $b \geq 1$. The proof fails at property 4 of @prop:dsie-thue-polynomial. The pair $P_0 = a$, $P_1 = b$ gives $P_0 - \alpha P_1 = 0$, so $u - v\alpha$ can be $0$, and then $W = 0$. Rational numbers have a better bound: for $p/q \neq a/b$ the integer $aq - bp$ is not zero, so $\lvert\alpha - p/q\rvert \geq 1/(bq)$. A solution of @eq:dsie-tau with $p/q \neq \alpha$ then has $q^{\tau - 1} < b$. So every $\tau > 1$ gives finitely many solutions. For $\tau < 1$ there are infinitely many. If $\alpha$ is not an integer, take $q$ prime and large and $p$ the integer part of $q\alpha$. If $\alpha$ is an integer, take $p = q\alpha + 1$. In both cases $\lvert\alpha - p/q\rvert < 1/q < q^{-\tau}$.
+Let $\alpha = a/b$ be rational, in lowest terms with $b \geq 1$. The proof fails at property 4 of @prop:dsie-thue-polynomial. The pair $P_0 = a$, $P_1 = b$ gives $P_0 - \alpha P_1 = 0$, so $u - v\alpha$ can be $0$, and then $W = 0$. Rational numbers have a better bound: for $p/q \neq a/b$ the integer $aq - bp$ is not zero, so $\lvert\alpha - p/q\rvert \geq 1/(bq)$. A solution of @eq:dsie-tau with $p/q \neq \alpha$ then has $q^{\tau - 1} < b$. So every $\tau > 1$ gives finitely many solutions. For $\tau \leq 1$ and $\alpha$ not an integer there are infinitely many: take $q$ prime and large and $p$ the integer part of $q\alpha$, with $\lvert\alpha - p/q\rvert < 1/q \leq q^{-\tau}$. For an integer $\alpha$ and $\tau < 1$ take $p = q\alpha + 1$, with $\lvert\alpha - p/q\rvert = 1/q < q^{-\tau}$ for $q \geq 2$. For an integer $\alpha$ and $\tau = 1$ the only solution is $\alpha$.
 :::
 
 ::: solution exr:dsie-quadratic
@@ -163,8 +163,8 @@ Let $q_0 = \max(2, 2^{2/(\tau - 2)})$. For a solution with $q < q_0$ the number 
 
 Now take the solutions with $q \geq q_0$. Two of them with the same $q$ would have $q^{\tau - 2} < 2$ by @lem:dsie-gap, so $q < q_0$. Hence their denominators $q_1 < q_2 < \dots$ are different. For $q \geq q_0$ we have $q^{\tau/2 - 1} \geq 2$, so
 $$ q_{i+1} > \tfrac12q_i^{\tau-1} \geq q_i^{\tau/2} . $$
-So $\log q_i > (\frac\tau2)^{i-1}\log q_1 \geq (\frac\tau2)^{i-1}\log 2$. If $q_r \leq N$, then $(\frac\tau2)^{r-1} < \log_2N$, and
-$$ r < 1 + \frac{\log\log_2N}{\log(\tau/2)} . $$
+So $\log q_i \geq (\frac\tau2)^{i-1}\log q_1 \geq (\frac\tau2)^{i-1}\log 2$. If $q_r \leq N$, then $(\frac\tau2)^{r-1} \leq \log_2N$, and
+$$ r \leq 1 + \frac{\log\log_2N}{\log(\tau/2)} . $$
 Finally $\log\log_2N = \log\log N - \log\log 2 \leq \log\log N + 0.37$, and $\log\log N > 0$ for $N \geq 4$. So we can take $c_2 = 1/\log(\tau/2)$ and $c_1 = 2q_0 + 1 + 0.37c_2$.
 :::
 

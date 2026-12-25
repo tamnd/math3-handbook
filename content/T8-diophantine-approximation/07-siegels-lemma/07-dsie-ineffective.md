@@ -19,10 +19,10 @@ $$ \frac1{qq'} \leq \left\lvert\frac pq - \frac{p'}{q'}\right\rvert < \frac1{q^\
 Multiply by $\frac12q^\tau q'$.
 :::
 
-Since $\tau - 1 > 1$, the numbers $\log q$ grow at least geometrically, so @fig:dsie-gaps uses the scale $\log\log q$.
+Since $\tau - 1 > 1$, the numbers $\log q$ of the large solutions grow at least geometrically, so @fig:dsie-gaps uses the scale $\log\log q$.
 
 ::: figure fig:dsie-gaps {fig=t8-dsie-gaps width=0.85}
-The denominators $2 \leq q \leq 10^{12}$ of the solutions for $\tau = 2.2$ and $\alpha = \sqrt[3]{2}$, $\sqrt[3]{3}$, $\sqrt[3]{5}$, on a line with the scale $\log\log q$. A bar goes from $q$ to $\frac12q^{\tau-1}$ for $q > 32$. By @lem:dsie-gap the next solution lies beyond the bar.
+The denominators $2 \leq q \leq 10^{12}$ of the solutions for $\tau = 2.2$ and $\alpha = \sqrt[3]{2}$, $\sqrt[3]{3}$, $\sqrt[3]{5}$, on a line with the scale $\log\log q$. A bar goes from $q$ to $\frac12q^{\tau-1}$ for $q > 32$; the first bars are so short that their points hide them. By @lem:dsie-gap the next solution lies beyond the bar.
 :::
 
 ::: corollary cor:dsie-count (The number of solutions) {lean="none: rests on Thue's theorem"}
@@ -38,7 +38,7 @@ Now take the solutions with $q \geq Q_0$. We have $\tau - 1 \geq \frac32 + \vare
 :::
 
 ::: example ex:dsie-count (The cube root of 2 with the exponent 2.6)
-By @ex:dsie-constants $m_0 = 53$, so there are at most $10$ solutions with $q \geq Q_0$. The gap principle also works below $Q_0$. For the solutions with $4 \leq q < Q_0$ let $u_i = \log_2q_i - \frac53$. Then $u_{i+1} > \frac85u_i$ and $u_1 \geq \frac13$, while $\log_2Q_0 < 167490$. This leaves at most $28$. For $q \leq 3$ there are the two solutions $\frac11$ and $\frac21$. The total is at most $40$. We know three, $\frac11$, $\frac21$ and $\frac54$, and the theorem says nothing against a fourth one with a thousand digits.
+By @ex:dsie-constants $m_0 = 53$, so there are at most $10$ solutions with $q \geq Q_0$. The gap principle also works below $Q_0$. For the solutions with $4 \leq q < Q_0$ let $u_i = \log_2q_i - \frac53$. Then $u_{i+1} > \frac85u_i$ and $u_1 \geq \frac13$, while $\log_2Q_0 < 167490$. This leaves at most $28$. For $q \leq 3$ there are the two solutions $\frac11$ and $\frac21$. The total is at most $40$. We know three, $\frac11$, $\frac21$ and $\frac54$, and our theorem does not exclude a fourth one with a thousand digits. An effective bound does: Bennett proved $\lvert\sqrt[3]{2} - p/q\rvert > \frac14q^{-5/2}$ [@bennett1997]. So each solution has $q < 4^{10}$, and a search among the convergents finds only these three.
 :::
 
 ## What is known about the size

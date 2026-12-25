@@ -45,10 +45,10 @@ The bound for $j$ is a small part of $m$ if $\log q_1$ is large compared with $\
 ::: example ex:dsie-determinant (The determinant for the cube root of 2)
 For $P_0 = 2x^3 + 2$ and $P_1 = 3x^2$ we get
 $$ W = (2x^3 + 2)6x - 6x^2 \cdot 3x^2 = -6x(x^3 - 2) . $$
-Its only rational zero is $0$, and it is simple. So at a point with $p_1 \neq 0$ the polynomial $P$ or $\partial_{10}P$ is not zero, whatever $p_2/q_2$ is.
+Its only rational zero is $0$, and it is simple. So at a point with $p_1 \neq 0$ the polynomial $P$ or $\partial_{10}P$ is not zero, whatever $p_2/q_2$ is. For $p_1 = 0$ we have $P(0, y) = 2$.
 :::
 
-The factor $x^3 - 2$ is no accident. With $\alpha$ in place of $\eta$ the proof gives $W = RP_1' - R'P_1$ for $R = P_0 - \alpha P_1$, so $f^{m-1}$ divides $W$. Such a degree count fails in many variables, but Gauss's lemma still works there, and Chapter 8 needs it.
+The factor $x^3 - 2$ is no accident. With $\alpha$ in place of $\eta$ the proof gives $W = RP_1' - R'P_1$ for $R = P_0 - \alpha P_1$, so $f^{m-1}$ divides $W$, and the order of $W$ at $p_1/q_1$ is at most $\deg W - n(m - 1)$. Such a degree count fails in many variables, but Gauss's lemma still works there, and Chapter 8 needs it.
 
 ::: check chk:dsie-wronskian
 1. Compute $W$ for $P_0 = x^4 + 4x$ and $P_1 = 2x^3 + 2$, and factor it.

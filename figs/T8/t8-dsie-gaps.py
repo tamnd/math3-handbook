@@ -75,7 +75,7 @@ def xpos(q):
 
 ALT = ("Three horizontal lines for the cube roots of 2, 3 and 5, with a scale of log log q from q = 2 to 10^12. On "
        "each line the denominators of the good fractions are points. From each point with q above 32 a short bar goes "
-       "to the right, and the next point always lies beyond it.")
+       "to the right, and the next point always lies beyond it. The first bars are hidden under their points.")
 
 
 @figure("t8-dsie-gaps", size=(4.8, 2.1), aspect="auto", alt=ALT)

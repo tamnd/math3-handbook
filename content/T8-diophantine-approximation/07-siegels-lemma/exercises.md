@@ -68,7 +68,7 @@ Let $\alpha$ be real and $\tau > 2$. Show that there are numbers $c_1$ and $c_2$
 :::
 
 ::: exercise exr:dsie-siegel-exponent {level=4}
-Let $1 \leq s < n$. Take $P = \sum_{h \leq s}P_h(x)y^h$ with $(x - \alpha)^m \mid P(x, \alpha)$. Assume that a derivative $\partial_{j0}P$ with $j \leq s + \theta m$ does not vanish at $(p_1/q_1, p_2/q_2)$, where $\theta \to 0$ as $q_1 \to \infty$. Siegel proved this with a determinant of size $s + 1$. Show that @eq:dsie-tau then has finitely many solutions for $\tau > \frac n{s+1} + s$.
+Let $1 \leq s < n$. Take $P = \sum_{h \leq s}P_h(x)y^h$ with $(x - \alpha)^m \mid P(x, \alpha)$. Assume that a derivative $\partial_{j0}P$ with $j \leq s + \theta m$ does not vanish at $(p_1/q_1, p_2/q_2)$, where $\theta$ does not depend on $m$ and $p_2/q_2$, and $\theta \to 0$ as $q_1 \to \infty$. Siegel proved this with a determinant of size $s + 1$. Show that @eq:dsie-tau then has finitely many solutions for $\tau > \frac n{s+1} + s$.
 :::
 
 ::: exercise exr:dsie-lean {level=2 lean=true}

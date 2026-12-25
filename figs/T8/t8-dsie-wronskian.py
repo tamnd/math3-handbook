@@ -35,7 +35,7 @@ ALT = ("Two graphs over x from 1.24 to 1.28, with a vertical scale from -0.0005 
 @figure("t8-dsie-wronskian", size=(4.4, 2.8), aspect="auto", alt=ALT)
 def plot(c):
     c.view(1.2345, 1.2885, -0.75, 1.95)
-    c.axes(1.238, 1.282, -0.55, 1.6, xlabel="x", ylabel="", xticks=[1.25, 1.27], yticks=[-0.5, 0.5, 1, 1.5],
+    c.axes(1.238, 1.282, -0.55, 1.6, xlabel="x", ylabel="", xticks=[1.245, 1.275], yticks=[-0.5, 0.5, 1, 1.5],
            yticklabels=["-0.0005", "0.0005", "0.001", "0.0015"], origin=(1.238, 0), zero="", over=0.002)
     c.function(lambda x: S * P(x, A), 1.2385, 1.281, n=200, color="series1", dash="dashed")
     c.function(lambda x: S * P(x, float(Y)), 1.2385, 1.281, n=200, color="series2")

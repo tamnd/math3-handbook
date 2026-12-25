@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.1pt" height="147.67pt" viewBox="0 0 342.1 147.67">
 <!-- figure t8-dsie-gaps from figs/T8/t8-dsie-gaps.py, function plot; fig:dsie-gaps -->
-<metadata id="m3-figure">{"name": "t8-dsie-gaps", "source": "figs/T8/t8-dsie-gaps.py", "function": "plot", "labels": ["fig:dsie-gaps"], "sha256": "10240e846aaa99b8ae61424bd68863992bfadb50f09922c31ef2dd143bcfff08", "alt": "Three horizontal lines for the cube roots of 2, 3 and 5, with a scale of log log q from q = 2 to 10^12. On each line the denominators of the good fractions are points. From each point with q above 32 a short bar goes to the right, and the next point always lies beyond it."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dsie-gaps", "source": "figs/T8/t8-dsie-gaps.py", "function": "plot", "labels": ["fig:dsie-gaps"], "sha256": "1939fd9e337155a82836c9fc763e84fa2b6c50a3b86bddc4d95ba0a4787c1b02", "alt": "Three horizontal lines for the cube roots of 2, 3 and 5, with a scale of log log q from q = 2 to 10^12. On each line the denominators of the good fractions are points. From each point with q above 32 a short bar goes to the right, and the next point always lies beyond it. The first bars are hidden under their points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

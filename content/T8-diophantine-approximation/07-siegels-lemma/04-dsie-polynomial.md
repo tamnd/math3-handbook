@@ -68,7 +68,7 @@ The linear system for $\sqrt[3]{2}$, $m = 2$ and $k = 3$. The columns are the ei
 
 The equation $P = 0$ gives $y = P_0(x)/P_1(x)$. For the polynomial of the example this is
 $$ y = \frac{2x^3 + 2}{3x^2} = x - \frac{x^3 - 2}{3x^2} , $$
-one step of Newton's method for $x^3 = 2$. A zero of order $m$ of $P_0 - \alpha P_1$ says that $P_0/P_1$ is close to $\alpha$ when $x$ is, with an error of the order $(x - \alpha)^m$. From $x = \frac54$ Newton's method gives $\frac{63}{50}$.
+one step of Newton's method for $x^3 = 2$. If $P_1(\alpha) \neq 0$, a zero of order $m$ of $P_0 - \alpha P_1$ says that $P_0/P_1$ is close to $\alpha$ when $x$ is, with an error of the order $(x - \alpha)^m$. From $x = \frac54$ Newton's method gives $\frac{63}{50}$.
 
 For a larger $m$ a program solves the system with exact integers. The table uses the least degree $k = \lfloor\frac{3m}2\rfloor$ with more unknowns than equations, and the shortest solution that the program finds.
 

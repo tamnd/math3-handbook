@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Thue proved his theorem in 1909 [@thue1909] and used it for the equations that now carry his name. Siegel lowered the exponent in his thesis of 1921 [@siegel1921a]. In 1929 he stated his lemma in the form that we use, and he showed that a curve of genus at least $1$ has only finitely many integral points [@siegel1929]. Dyson [@dyson1947] and Gelfond [@gelfond1960] reached $\sqrt{2n}$. Roth reached $2$ in 1955 [@roth1955]. Bombieri and Vaaler proved the sharp form of Siegel's lemma in 1983 [@bombierivaaler1983].
+Thue proved his theorem in 1909 [@thue1909] and used it for the equations that now carry his name. Siegel lowered the exponent in his thesis of 1920, printed in 1921 [@siegel1921a]. In 1929 he stated his lemma in the form that we use, and he showed that a curve of genus at least $1$ has only finitely many integral points [@siegel1929]. Dyson [@dyson1947] and Gelfond [@gelfond1960] reached $\sqrt{2n}$. Roth reached $2$ in 1955 [@roth1955]. Bombieri and Vaaler proved the sharp form of Siegel's lemma in 1983 [@bombierivaaler1983].
 
 ## Where it goes
 

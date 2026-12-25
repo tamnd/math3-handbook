@@ -37,7 +37,7 @@ If $\tau > n$, then a solution of @eq:dsie-tau has $q^{\tau - n} < 1/c(\alpha)$.
 - Dyson 1947 [@dyson1947], and Gelfond [@gelfond1960]: $\tau > \sqrt{2n}$.
 - Roth 1955 [@roth1955]: $\tau > 2$.
 
-Roth's exponent is the best possible, by Dirichlet's theorem. This chapter proves Thue's theorem, and Chapter 8 proves Roth's. @fig:dsie-exponents shows the five exponents for each degree.
+For $n \geq 2$ Roth's exponent is the best possible, by Dirichlet's theorem. This chapter proves Thue's theorem, and Chapter 8 proves Roth's. @fig:dsie-exponents shows the five exponents for each degree.
 
 ::: example ex:dsie-five-exponents (The degrees 3 and 7)
 For $n = 3$ the exponents of Liouville and Thue are $3$ and $\frac52$. Siegel's minimum runs over $3$, $\frac32 + 1$ and $1 + 2$, so it is $\frac52$ too. The others are $\sqrt6 = 2.449\ldots$ and $2$.
@@ -59,7 +59,7 @@ The curve $x^3 - 2y^3 = 1$ and its asymptote $x = \sqrt[3]{2}\,y$, dashed. The f
 
 ## The plan of Thue
 
-Liouville's proof takes the value of one polynomial at one fraction. A better polynomial in one variable does not help. If $P \in \mathbb{Z}[x]$ has a zero of order $m$ at $\alpha$, then $f^m$ divides $P$. So $P(p/q)$ is about $\lvert\alpha - p/q\rvert^m$, with a denominator up to $q^{nm}$, and we are back at the exponent $n$.
+Liouville's proof takes the value of one polynomial at one fraction. A better polynomial in one variable does not help. If $P \in \mathbb{Z}[x]$ has a zero of order $m$ at $\alpha$, then $f^m$ divides $P$. So $P(p/q)$ is about $\lvert\alpha - p/q\rvert^m$, with the denominator $q^{\deg P}$ and $\deg P \geq nm$, and we are back at the exponent $n$.
 
 Thue takes a polynomial $P(x, y)$ in two variables and two good fractions $p_1/q_1$ and $p_2/q_2$. The proof has the four steps of @sec:dliu-hermite.
 
