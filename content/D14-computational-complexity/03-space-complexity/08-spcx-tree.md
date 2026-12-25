@@ -40,7 +40,7 @@ Let $p = 5$. The children have the bits $1$ and $0$, and $f(x, y) = x + y - 2xy$
 :::
 
 ::: figure fig:spcx-registers {fig=d14-spcx-registers width=0.95}
-The three registers of @ex:spcx-registers modulo $5$. Each column is one moment, and time goes from left to right. In each round, $X$ and $Y$ are multiplied by $\lambda$, get the bits $1$ and $0$, and go back to their old values. Only $Z$ changes from round to round. The shaded cells have changed in the last step.
+The three registers of @ex:spcx-registers modulo $5$. Each column is one moment, and time goes from left to right. In each round, $X$ and $Y$ change and go back to their old values. Only $Z$ changes from round to round. The shaded cells have changed in the last step.
 :::
 
 For a larger tree we do not have the values of the children. But we can *add* them to $X$ and $Y$ by the same method, one level lower. Then $X$ is the target, and the other two registers $Y$ and $Z$ are in use and come back unchanged. In Go:
@@ -90,7 +90,7 @@ For $m = 1000$ the lemma promises at least $92$ primes up to $2000$, since $1000
 
 ## The theorem
 
-The method works for all trees. A short account of it is in [@goldreich2025].
+The method works for all trees.
 
 ::: theorem thm:spcx-cook-mertz (Cook and Mertz) {lean="none: Mathlib has no space classes"}
 Let a machine $F$ compute the data of a tree from an input $x$ in space $\sigma$. It gives the numbers $b$, $h$ and $d \geq 2$ as in @def:spcx-tree-evaluation. From the name of a vertex $u$ it gives the number $d_u$ and the value of a leaf. From the name and $a_1, \dots, a_{d_u} \in \{0, 1\}^b$ it gives the word $f_u(a_1, \dots, a_{d_u})$. Then a deterministic machine computes the value of the root in space
@@ -98,12 +98,7 @@ $$ O(db + h \log(db) + \sigma) . $$
 If the tree is given as an input of length $N$, with a table for each $f_u$, then the space is $O(db + h \log(db) + \log N)$.
 :::
 
-The plan has four steps:
-
-1. Write all values as vectors over $\mathbb{F}_p$ with about $\log(db)$ bits in each entry.
-2. Replace each function $f_u$ by polynomials with degree less than $p - 1$, where $p$ is a prime of size polynomial in $db$.
-3. Take two blocks of registers for the whole tree. A procedure adds the value of $u$ to one block and gives the other one back, by @lem:spcx-dirty-sum.
-4. Count: the blocks have $O(db)$ bits once, and each level has $O(\log(db))$ bits.
+The proof writes all values as vectors over $\mathbb{F}_p$ and the functions as polynomials. Then a procedure adds the value of a vertex to one of two blocks of registers and gives the other one back.
 
 ::: proof
 *Step 1, vectors.* Let $a = \lceil \log(db) \rceil$ and $M = \lceil db / a \rceil$. Since $db \geq 2$, we have $a \geq 1$, $M \leq db$ and $2^a \leq 2db$. We cut a word of $db$ bits into $M$ pieces of $a$ bits, the last one filled up with zeros. We read each piece as a number in $H = \{0, 1, \dots, 2^a - 1\}$. So a word becomes a vector in $H^M$, and we see it as a vector in $\mathbb{F}_p^M$. For $y \in \{0, 1\}^b$ and $1 \leq j \leq d$ let $e_j(y) \in H^M$ be the vector of the word that has $y$ in the $j$-th part of $b$ bits and zeros in all other places. Then the vector of the word $a_1 a_2 \dots a_d$ is the sum $e_1(a_1) + \dots + e_d(a_d)$, because no two terms have a $1$ at the same place.

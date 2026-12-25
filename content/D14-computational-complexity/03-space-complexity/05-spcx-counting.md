@@ -57,7 +57,7 @@ Let $N$ decide $A$ in space $c_0 \, S(n)$. As in the proof of @thm:spcx-savitch 
 *The space.* At any moment the memory holds the numbers $i$, $r_i$, $r$ and $c$, the vertices $v$ and $u$, the vertex at which the guessed path is now, and the number of its edges. These are eight words of at most $m + 1$ digits. The next vertex of the path is one of the at most two followers of the present configuration. So the space is $O(m) = O(S(n))$. All loops are finite, so every path halts.
 :::
 
-As for Savitch's theorem, one can do without the hypothesis that $S$ is space-constructible [@immerman1988]. The machine tries $s = 1, 2, 3, \dots$ and shows with the same counting for each $s$ that $N$ does, or does not, reach a configuration with more than $s$ cells.
+This theorem and Savitch's theorem also hold if $S$ is not space-constructible [@immerman1988]. Here the machine tries $s = 1, 2, 3, \dots$ and shows with the same counting for each $s$ that $N$ does, or does not, reach a configuration with more than $s$ cells.
 
 @fig:spcx-layers shows the sets $R_i$ in a small graph.
 
@@ -70,7 +70,7 @@ In the graph of @fig:spcx-layers the numbers are $1, 3, 4, 5, 5, 5$. Look at the
 
 A path that guesses "no" for the vertex $2$ and "no" for the vertex $3$ would find $c = 1$ for $v = 4$. Without the comparison with $r_1$ it would say that $4 \notin R_2$, which is wrong. With the comparison it gives up.
 
-At the end $r_5 = 5$. The machine confirms the five vertices $1, 2, 3, 4, 5$. The vertex $6$ is not among them, so there is no path from $1$ to $6$.
+At the end $r_5 = 5$, and the machine confirms the vertices $1$ to $5$. So there is no path from $1$ to $6$.
 :::
 
 The function `Next` in `examples/D14/space` is @alg:spcx-next, with the guesses as an argument. A test gives it many wrong guesses, and each time it returns the right number or gives up.
@@ -78,8 +78,6 @@ The function `Next` in `examples/D14/space` is @alg:spcx-next, with the guesses 
 ## What does not carry over
 
 For time the argument breaks down. A machine with polynomial time cannot go through all $2^m$ configurations. So we learn nothing about $\mathrm{NP}$ and $\mathrm{coNP}$.
-
-The theorem makes $\mathrm{NL}$ easier to use. To show that a set is in $\mathrm{NL}$, we may also give certificates for the words outside the set. @exr:spcx-two-sat does this for the satisfiable formulas with two literals in each clause.
 
 ::: check chk:spcx-counting
 1. In @alg:spcx-walk a path guesses "yes" for a vertex that is not in $R_i$. What happens?

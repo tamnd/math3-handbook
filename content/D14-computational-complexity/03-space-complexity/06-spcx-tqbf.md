@@ -30,7 +30,7 @@ The input is $Q_1 x_1 \dots Q_n x_n \, \varphi$. A machine evaluates it from lef
 
 ## A short formula for a long computation
 
-For the other half we need a formula that says "the machine $M$ accepts $x$". In the proof of the Cook-Levin theorem, the formula has variables for each step of the machine. But a machine with polynomial space can make exponentially many steps. We use the room in the middle of the way, from the opening of this chapter. If the formula has a new copy for each half, it becomes too long. So we use one copy for both halves (@fig:spcx-tqbf).
+For the other half we need a formula that says "the machine $M$ accepts $x$". In the proof of the Cook-Levin theorem, the formula has variables for each step of the machine. But a machine with polynomial space can make exponentially many steps. We use the room in the middle of the way, from the opening of this chapter. If the formula has a new copy for each half, its length doubles at each level. So we use one copy for both halves (@fig:spcx-tqbf).
 
 ::: figure fig:spcx-tqbf {fig=d14-spcx-tqbf width=0.95}
 Two ways to say that $D$ follows from $C$ in at most $2^i$ steps. Left, the formula has one copy of the formula for $2^{i-1}$ for each half, so after three levels there are eight copies. Right, the pair $(U, W)$ can be each of the two halves, and one copy speaks about $(U, W)$.
@@ -53,8 +53,6 @@ A quantifier for a block stands for $m$ quantifiers. The formula inside has to h
 
 *All quantifiers to the front.* In a quantified Boolean formula all quantifiers stand at the left. In $\operatorname{reach}_i$ the quantifiers of $\operatorname{reach}_{i-1}$ stand on the right side of an implication. If the variable $y$ does not occur in $\alpha$, then $\alpha \to \exists y \, \beta$ is equivalent to $\exists y \, (\alpha \to \beta)$, and the same holds for $\forall$. All names are different, so we can move all quantifiers to the front, in the order in which they stand. The length does not change.
 :::
-
-The formula with two copies, $\exists E \, (\operatorname{reach}_{i-1}(C, E) \wedge \operatorname{reach}_{i-1}(E, D))$, is right too, but its length doubles at each level. For $i = 10$ it has $1024$ copies of $\operatorname{step}$, and the formula of the proof has one.
 
 ## A normal form
 

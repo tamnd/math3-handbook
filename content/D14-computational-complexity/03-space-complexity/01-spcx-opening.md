@@ -15,9 +15,9 @@ What must be in the memory? At each of the $20$ levels, the question that is ope
 $$ 20 \cdot (20 + 20 + 20) = 1200 $$
 bits, and a few more to know which half we are in.
 
-The price is time. If a question has the answer no, then for each of the $10^6$ rooms $w$ at least one of the two smaller questions has the answer no. So if there is no way from $s$ to $t$, there are at least $(10^6)^{20} = 10^{120}$ questions at the lowest level. A search with marks needs a few million steps. We cannot use Savitch's method for a real maze with a million rooms, but it shows that a small memory is enough.
+The price is time. If a question has the answer no, then for each of the $10^6$ rooms $w$ at least one of the two smaller questions has the answer no. So if there is no way from $s$ to $t$, there are at least $(10^6)^{20} = 10^{120}$ questions at the lowest level. A search with marks needs a few million steps. Savitch's method is too slow for a real maze, but it shows that a small memory is enough.
 
-First we treat paths in directed graphs (@sec:spcx-classes to @sec:spcx-counting), because the computation of a machine is such a path. Then come the hardest problems for a polynomial amount of memory, formulas with quantifiers and games (@sec:spcx-tqbf, @sec:spcx-games). The last two sections prove theorems of 2024 and 2025. A memory that is full of other data is still useful, and time $T$ never needs much more than $\sqrt T$ cells.
+@sec:spcx-classes to @sec:spcx-counting treat paths in directed graphs, because the computation of a machine is such a path. The last two sections prove theorems of 2024 and 2025: time $T$ never needs much more than $\sqrt T$ cells.
 
 ::: check chk:spcx-opening
 1. How many bits does the method need for a maze with $1000$ rooms?

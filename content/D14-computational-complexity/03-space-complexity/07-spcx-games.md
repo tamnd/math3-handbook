@@ -54,12 +54,10 @@ The graph has at most $4n + 1 + 4r$ vertices, and a machine writes it in polynom
 ::: example ex:spcx-geography (The formula with two variables)
 To give $\forall x \, \exists y \, (x \neq y)$ the right shape, we put $\exists z$ in front, with a variable $z$ that occurs in no clause. The two clauses are $x \vee y$ and $\neg x \vee \neg y$. So the graph of @fig:spcx-geography has $3$ diamonds with $12$ vertices, then $c$, two clauses and four literals, together $19$ vertices. It has $25$ edges.
 
-Suppose that II chooses $x = 1$. Then I chooses $y = 0$. At $c$ II can take the clause $x \vee y$. I takes the literal $x$, its edge goes to the vertex $t$ of $x$, which is visited, and II loses. If II takes $\neg x \vee \neg y$, then I takes $\neg y$. A program that searches all games confirms that I has a winning plan. For the formula $\exists y \, \forall x \, \exists z \, (x \neq y)$ the same program finds that II has one.
+Suppose that II chooses $x = 1$. Then I chooses $y = 0$. At $c$ II can take the clause $x \vee y$. I takes the literal $x$, its edge goes to the vertex $t$ of $x$, which is visited, and II loses. If II takes $\neg x \vee \neg y$, then I takes $\neg y$. A program that searches all games confirms that I has a winning plan.
 :::
 
 For board games one looks at boards with $n \times n$ fields and asks who can win from a given position. D. Lichtenstein and M. Sipser proved that this problem is PSPACE-hard for the game of Go [@lichtensteinsipser1980]. For chess on large boards a game can be exponentially long. A. S. Fraenkel and D. Lichtenstein proved that the problem is EXP-complete [@fraenkellichtenstein1981]. So by @cor:tihi-p-exp no algorithm solves it in polynomial time. We do not prove these two results.
-
-A solution of a puzzle is one list of moves. But a winning plan must have an answer to each move of the other player, so it can be exponentially large. Chapter 4 studies games with a fixed number of moves.
 
 ::: check chk:spcx-games
 1. A graph has only the edges $s \to u$, $u \to v$ and $s \to v$. Who wins?

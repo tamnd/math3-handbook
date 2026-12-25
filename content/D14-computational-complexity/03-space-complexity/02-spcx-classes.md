@@ -15,9 +15,9 @@ A nondeterministic machine accepts if at least one of its paths accepts (@def:ti
 A bound can be smaller than $n$. Then the machine cannot copy its input, but it can still read all of it, as often as it likes. In a bound, $\log n$ means at least $1$, as in Chapter 1.
 
 ::: example ex:spcx-two-blocks (Two blocks of the same length)
-Let $A = \{ 0^a 1^a : a \geq 0 \}$. The machine $R$ reads the input once. It writes a mark for each $0$ on its work tape, and at each $1$ it goes back by one mark. It accepts if the input has the right form and the marks are used up exactly at the end. On $0^a 1^a$ it uses $a + 1$ cells, so its space is of the order of $n$.
+Let $A = \{ 0^a 1^a : a \geq 0 \}$. The machine $R$ reads the input once. It writes a mark for each $0$ on its work tape, and at each $1$ it goes back by one mark. It accepts if the input has the right form and the marks are used up exactly at the end. On $0^a 1^a$ it uses $a + 1$ cells.
 
-A second machine $R'$ keeps the number of zeros as a binary numeral. It adds $1$ for each $0$ and subtracts $1$ for each $1$. This number is at most $n$, so $R'$ visits at most $\ell(n) + 2$ cells: the digits of the counter and a blank at each end. Here $\ell(n)$ is the number of binary digits of $n$ (@sec:tihi-clocks), with $\ell(0) = 1$. So $A \in \mathrm{SPACE}(\log n)$. For $n = 10^6$ the second machine needs at most $22$ cells.
+A second machine $R'$ keeps the number of zeros in binary. It adds $1$ for each $0$ and subtracts $1$ for each $1$. So it visits at most $\ell(n) + 2$ cells: the digits and a blank at each end. Here $\ell(n)$ is the number of binary digits of $n$ (@sec:tihi-clocks), with $\ell(0) = 1$. So $A \in \mathrm{SPACE}(\log n)$, and $22$ cells are enough for $n = 10^6$.
 :::
 
 ## Configurations
@@ -130,7 +130,7 @@ We have $\log n = o(n)$ and $n^a = o(n^b)$, and $n$ and $n^b$ are space-construc
 
 So at least one inclusion between $\mathrm{L}$ and $\mathrm{PSPACE}$ in @eq:spcx-chain is strict. It is not known which one (@fig:spcx-classes).
 
-The proofs of this section use a machine only through its runs and its number of configurations. They stay true if all machines get the same oracle, when the cells of the tape for the questions count as space. Such a proof is said to *relativize*. The proofs of @thm:spcx-savitch and @thm:spcx-immerman-szelepcsenyi do so too. The proofs of @thm:spcx-tqbf and @thm:spcx-williams do not, as they stand. They need that one step depends on a few cells only, but a question to an oracle can be long. For the same reason we use oracles only with polynomial space or more.
+The proofs of this section, of @thm:spcx-savitch and of @thm:spcx-immerman-szelepcsenyi use a machine only through its steps and configurations. They stay true if all machines get the same oracle, when the cells of the tape for the questions count as space. Such a proof is said to *relativize*. The proofs of @thm:spcx-tqbf and @thm:spcx-williams do not, as they stand. There one step must depend on a few cells only, but a question to an oracle can be long. For the same reason we use oracles only with polynomial space or more.
 
 ::: check chk:spcx-classes
 1. A machine uses at most $10$ cells on every input, and it halts on every input. Show that its time is $O(n)$.

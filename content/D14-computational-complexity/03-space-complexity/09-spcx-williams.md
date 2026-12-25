@@ -24,7 +24,7 @@ Let $M$ decide $A$ in at most $t = c \, T(n)$ steps, for a constant $c \geq 1$, 
 A head can go over the border of a block at any moment, also in the middle of an interval. But in $b$ steps it moves by at most $b$ cells. Suppose that the head of the tape $j$ is in the block $q_j(i)$ at the start of the interval $i$. Then during the whole interval it is in one of the three blocks $q_j(i) - 1$, $q_j(i)$, $q_j(i) + 1$, as in @fig:spcx-blocks. At the end of the interval its block is $q_j(i + 1) = q_j(i) + g_j(i)$ with $g_j(i) \in \{-1, 0, 1\}$.
 
 ::: figure fig:spcx-blocks {fig=d14-spcx-blocks width=0.95}
-The way of one head over a tape that is cut into blocks of $b = 4$ cells. Time goes downward, with seven intervals of $4$ steps. The shaded blocks are the three blocks around the block in which the head starts the interval. The head never leaves them during the interval. A dot marks the start of an interval.
+The way of one head over a tape that is cut into blocks of $b = 4$ cells. Time goes downward, with seven intervals of $4$ steps. A dot marks the start of an interval. During the interval the head never leaves the three shaded blocks.
 :::
 
 Let the *record* of the interval $i$ be the following data at the *end* of the interval $i$:
@@ -73,7 +73,7 @@ $$ O(b + B \log b + \sigma) = O\Bigl( b + \Bigl( \frac tb + 1 \Bigr) \log b \Big
 *The choice of $b$.* Let $b$ be the least whole number with $b^2 \geq t \, \ell(t)$. Since $t \geq \ell(t)$, we have $b \geq \ell(t) \geq \log t$. Moreover $b \leq \sqrt{t \, \ell(t)} + 1$ and $t / b \leq \sqrt{t / \ell(t)}$, and $\log b = O(\log t)$. So both terms are $O(\sqrt{t \log t}) = O(\sqrt{T \log T})$, since $t = c \, T(n)$. The machine computes $\operatorname{bin}(T(n))$ in the allowed space, by the hypothesis, and then $t$, $b$ and $B$ with numbers of $O(\log t)$ digits. The position of the input head needs $\ell(n + 1) = O(\log t)$ cells, because $T(n) \geq n$.
 :::
 
-For $T = 10^{12}$ steps, $\sqrt{T \log T}$ is about $6.3 \cdot 10^6$. There are about $1.6 \cdot 10^5$ intervals. So up to a constant factor, a few million cells are enough.
+For $T = 10^{12}$ steps, $\sqrt{T \log T}$ is about $6.3 \cdot 10^6$. So up to a constant factor, a few million cells are enough.
 
 One can do without the hypothesis on $T$. The machine tries $t = 1, 2, 4, 8, \dots$, and each time it looks if the state at the root is a state in which $M$ halts. The last $t$ is less than $2c \, T(n)$.
 
@@ -90,8 +90,6 @@ Suppose that $A \in \mathrm{DTIME}(n^{2 - \varepsilon})$ for some $\varepsilon >
 $$ \sqrt{T \log T} = O\bigl( n^{1 - \varepsilon/2} \sqrt{\log n} \bigr) = O\Bigl( \frac n{\log n} \Bigr) . $$
 So $A \in \mathrm{SPACE}(f)$, a contradiction.
 :::
-
-With @thm:spcx-hpv in place of @thm:spcx-williams one gets only times below $n \log n$. Each set that is complete for $\mathrm{SPACE}(n)$ under reductions in linear time has the same property.
 
 If one could replace the exponent $\frac12$ by every $\delta > 0$, then $\mathrm{P} \neq \mathrm{PSPACE}$ would follow by a similar argument. On 24 December 2026 no better exponent than $\frac12$ was known for machines with several tapes.
 

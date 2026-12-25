@@ -35,7 +35,7 @@ If $f$ and $g$ are reductions, then so is the composition, and $\le_{\ell}$ is t
 The machine $H$ computes $f(x)$ again for each step of $G$. This trade occurs in the whole chapter: compute a value again and do not store it.
 
 ::: pitfall pit:spcx-output (The output is not a memory)
-The cells of the output tape do not count, but the machine cannot use them. It writes from left to right and cannot read what it has written.
+The cells of the output tape do not count, because the machine cannot read what it has written.
 :::
 
 ## Certificates that are read once
@@ -53,7 +53,7 @@ Let $N$ decide $A$ in logarithmic space. A path of $N$ has at most $p(n)$ steps,
 Conversely let $V$ be given. A nondeterministic machine $N$ simulates $V$. It guesses each letter of $y$ at the moment when $V$ moves its head to it, and it keeps only this letter in its state. It may also guess that the word ends here, and then all later letters are blanks. A counter makes sure that $|y| \leq p(n)$. The machine $V$ never comes back to an old letter, so $N$ need not remember it.
 :::
 
-The condition that the head never goes back is necessary. Suppose that $V$ may move the head on $y$ in both directions. Then the certificates give exactly $\mathrm{NP}$. Such a $V$ still runs in polynomial time, so the sets are in $\mathrm{NP}$. Conversely let $N$ decide $A$ in polynomial time. Let $y$ be the list of the configurations of an accepting path, all written with the same length. A machine with a few counters goes to and fro between neighboring configurations and compares them cell by cell. So it checks the list in logarithmic space.
+If $V$ may move the head on $y$ in both directions, the certificates give exactly $\mathrm{NP}$. Such a $V$ still runs in polynomial time, so the sets are in $\mathrm{NP}$. Conversely let $N$ decide $A$ in polynomial time. Let $y$ be the list of the configurations of an accepting path, all written with the same length. A machine with a few counters goes to and fro between neighboring configurations and compares them cell by cell. So it checks the list in logarithmic space.
 
 But a fixed number of passes from left to right adds nothing. $N$ can guess the configurations of $V$ between the passes, run all passes at the same time, and check its guesses at the end. A counter for the steps stops every path.
 
@@ -75,7 +75,7 @@ A machine writes $\langle G_x, s, t \rangle$ in logarithmic space. First it mark
 :::
 
 ::: example ex:spcx-reduction-size (The size of the graph)
-Take the machine $R'$ of @ex:spcx-two-blocks, and inputs with $n = 1000$ letters. The position of the input head is a number up to $1001$ and needs $10$ digits. The counter has at most $10$ digits, and with the blanks $R'$ uses $12$ cells. If a cell with one of three symbols and the place of the head takes $3$ digits, the work tape needs $36$ digits. For the state $3$ digits are enough. So $L \leq 49$, and the graph has $2^{49} \approx 5.6 \cdot 10^{14}$ vertices, nearly all without an edge.
+Take the machine $R'$ of @ex:spcx-two-blocks, and inputs with $n = 1000$ letters. The position of the input head needs $10$ digits, the state $3$, and the $12$ cells of the work tape $36$, with $3$ digits for a symbol and the sign of the head. So $L \leq 49$, and the graph has $2^{49} \approx 5.6 \cdot 10^{14}$ vertices, nearly all without an edge.
 :::
 
 So $\mathrm{L} = \mathrm{NL}$ exactly if $\mathrm{PATH} \in \mathrm{L}$, by @prop:spcx-log-composition. Savitch's method for the maze solves $\mathrm{PATH}$ in space $O(\log^2 n)$. On 24 December 2026 no way was known to solve it in space $o(\log^2 n)$. For undirected graphs logarithmic space is enough. This is a theorem of O. Reingold [@reingold2008], and Chapter 5 comes back to it.

@@ -31,8 +31,6 @@ Let $N$ decide $A$ in space $c \, S(n)$. As in the proof of @thm:spcx-space-time
 *The count.* There are at most $m$ records with a middle $E$, for the levels $m, \dots, 1$, and one short record for the level $0$. For the level $0$ the machine compares $C$ with $D$ and looks into the table of $N$ and at one letter of $x$. A record has at most $3m + 1$ letters, so the space is $O(m^2) = O(S(n)^2)$. The machine halts, because each loop has $2^m$ rounds and the depth is at most $m$.
 :::
 
-Only the marks at the start use the hypothesis that $S$ is space-constructible. One can do without it. The machine tries $s = 1, 2, 3, \dots$ as the bound. For each $s$ it asks with Reach if $N$ on $x$ gets from the start to a configuration with more than $s$ visited cells, by a path whose other configurations have at most $s$. The first $s$ with the answer no is large enough, and $s \leq c \, S(n)$.
-
 ::: example ex:spcx-savitch-path (A path with eight vertices)
 Let the graph be the path $1 \to 2 \to \dots \to 8$, and ask Reach($1$, $8$, $3$). The middle $E$ goes through $1, 2, \dots, 8$ in this order. Both halves can have at most $4$ edges, so the first middle that works is $E = 4$. For $E = 1$, $2$ and $3$ the second half fails. Below, Reach($1$, $4$, $2$) finds the middle $2$, and Reach($4$, $8$, $2$) finds the middle $6$. @fig:spcx-savitch shows the tree of the middles.
 
@@ -53,7 +51,7 @@ $\mathrm{NPSPACE} = \mathrm{PSPACE}$. Moreover $\mathrm{NL} \subseteq \mathrm{SP
 The square of $n^k$ is $n^{2k}$. This gives the first statement. The second is the case $S(n) = \ell(n)$. Since $\log^2 n = o(n)$, @thm:spcx-hierarchy gives $\mathrm{SPACE}(\log^2 n) \subsetneq \mathrm{SPACE}(n) \subseteq \mathrm{PSPACE}$.
 :::
 
-So with polynomial space, a machine that guesses can do no more than one that does not. @fig:spcx-classes shows what we know about the classes of @eq:spcx-chain.
+@fig:spcx-classes shows what we know about the classes of @eq:spcx-chain.
 
 ::: figure fig:spcx-classes {fig=d14-spcx-classes width=0.95}
 The classes from $\mathrm{L}$ to $\mathrm{EXP}$. Each one contains those to its left. The two arcs join classes that are known to be different, so all pairs around these are different too. For every other pair the question was open on 24 December 2026.
