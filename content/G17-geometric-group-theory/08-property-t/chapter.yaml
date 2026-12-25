@@ -1,0 +1,5 @@
+title: "Kazhdan's property (T)"
+budget: 32
+concepts: [almost-invariant-vectors, kazhdan-pair, property-t, affine-isometric-action, property-fh, zuk-criterion, relative-property-t, bounded-generation, expander-family]
+figures: [g17-kazh-opening, g17-kazh-pair, g17-kazh-centre, g17-kazh-heawood, g17-kazh-torus, g17-kazh-matrices, g17-kazh-gaps, g17-kazh-squares]
+sources: [bekka2008, kazhdan1967, margulis1973, guichardet1972, delorme1977, watatani1982, carterkeller1983, burger1991, shalom1999, zuk2003, hoory2006, grunewaldlubotzky2009, netzerthom2015, ozawa2016, kalubanowak2018, kalubanowakozawa2019, nitsche2020, kalubakielaknowak2021, nitsche2026, drutukapovich2018, mathlib2026]
