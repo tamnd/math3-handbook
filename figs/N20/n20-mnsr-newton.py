@@ -72,7 +72,7 @@ ALT = ("(a) A saddle surface over a square that is drawn with dashed lines on th
        "middle of two opposite sides and lowest in the middle of the other two. (b) The square with the level lines of"
        " the surface. The two diagonals have the level 0. Four solid curves on the left and four on the right, four "
        "dashed ones above and four below bend towards the center. The point one half on the first axis is marked, "
-       "between the first and the center.")
+       "between the center and the innermost solid curve on the right.")
 
 
 @figure("n20-mnsr-newton", size=(FULL * 0.95, 2.5), panels=2, share=False, view=(-60, 28), alt=ALT)
