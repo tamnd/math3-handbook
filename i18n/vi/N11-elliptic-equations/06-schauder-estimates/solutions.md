@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N11-elliptic-equations/06-schauder-estimates/solutions.md
-source_hash: "05df2cab"
+source_hash: "47911430"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ Với $n \ge 2$, lấy $H = x_1 x_2$ và $g = (-\log r)^{1/2}$ với $r = |x|$. 
 :::
 
 ::: solution exr:esc-no-solution
-Cho $v$ là một hàm như vậy, với $\rho \le \frac14$. Khi đó $\int v \, \Delta \varphi \, dx = -\int f \varphi \, dx$ với mọi $\varphi \in C_c^\infty(B_\rho)$. Theo @prop:esc-counterexample, điều tương tự đúng cho $u$. Vậy $\int (u - v) \, \Delta \varphi \, dx = 0$, và theo bổ đề Weyl @thm:plp-weyl, $u - v$ điều hòa trong $B_\rho$. Khi đó $\partial_{12} u = \partial_{12} v + \partial_{12}(u - v)$ bị chặn ở gần $0$. Điều này sai.
+Cho $v$ là một hàm như vậy, với $\rho \le \frac14$. Khi đó $\int v \, \Delta \varphi \, dx = -\int f \varphi \, dx$ với mọi $\varphi \in C_c^\infty(B_\rho)$. Theo @prop:esc-counterexample, điều tương tự đúng cho $u$. Vậy $\int (u - v) \, \Delta \varphi \, dx = 0$, và theo bổ đề Weyl (@thm:plp-weyl), $u - v$ điều hòa trong $B_\rho$. Khi đó $\partial_{12} u = \partial_{12} v + \partial_{12}(u - v)$ bị chặn ở gần $0$. Điều này sai.
 :::
 
 ::: solution exr:esc-interpolation-line

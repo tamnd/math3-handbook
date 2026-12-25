@@ -14,7 +14,7 @@ $$ u(x) = \frac{1}{\pi^2} \Big( \frac12 - x - \frac12 \cos \pi x \Big) + t \sin 
 :::
 
 The general case is the same, with the *adjoint form* $a^*(v, u) = a(u, v)$. For smooth coefficients it belongs to the operator $L^* v = -\operatorname{div}(A^T \nabla v) - \operatorname{div}(b v) + c v$. Let
-$$ N = \{ u \in H_0^1(U) : a(u, v) = 0 \text{ for all } v \in H_0^1(U) \} , \quad N^* = \{ v \in H_0^1(U) : a(u, v) = 0 \text{ for all } u \in H_0^1(U) \} . $$
+$$ \begin{gathered} N = \{ u \in H_0^1(U) : a(u, v) = 0 \text{ for all } v \in H_0^1(U) \} , \\ N^* = \{ v \in H_0^1(U) : a(u, v) = 0 \text{ for all } u \in H_0^1(U) \} . \end{gathered} $$
 $N$ is the set of the solutions of $Lu = 0$, and $N^*$ is the set of the solutions of $L^* v = 0$.
 
 ::: theorem thm:ewk-fredholm (Fredholm alternative for elliptic operators)

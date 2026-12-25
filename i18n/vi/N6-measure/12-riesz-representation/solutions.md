@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N6-measure/12-riesz-representation/solutions.md
-source_hash: "8ca5ca4a"
+source_hash: "c192f1db"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Bước 2. Cho $f = 0$ ở ngoài $A$ với $\mu(A) < \infty$. Các tập $A \ca
 
 ::: solution exr:rmk-weak-cdf
 Cố định $x$ và $h > 0$. Cho $g$ bằng $1$ trên $(-\infty, x]$, bằng $0$ trên $[x + h, \infty)$ và tuyến tính ở giữa, và cho $G(y) = g(y + h)$. Cả hai đều liên tục và bị chặn, và $G \le \mathbf{1}_{(-\infty, x]} \le g$. Vậy
-$$ F(x - h) \le \int G \, d\mu = \lim_n \int G \, d\mu_n \le \liminf_n F_n(x) \le \limsup_n F_n(x) \le \lim_n \int g \, d\mu_n = \int g \, d\mu \le F(x + h) . $$
+$$ \begin{aligned} F(x - h) &\le \int G \, d\mu = \lim_n \int G \, d\mu_n \le \liminf_n F_n(x) \\ &\le \limsup_n F_n(x) \le \lim_n \int g \, d\mu_n = \int g \, d\mu \le F(x + h) . \end{aligned} $$
 Cho $h \to 0$. Nếu $F$ liên tục tại $x$, cả hai đầu đều dần tới $F(x)$.
 :::
 

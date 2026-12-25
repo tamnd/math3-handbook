@@ -1,7 +1,7 @@
 ---
 title: "Định lý ergodic từng điểm"
 source: content/N16-ergodic-theory/03-ergodic-theorems/05-bkh-pointwise.md
-source_hash: "5e911c31"
+source_hash: "3cf40013"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Hệ này là ergodic, và hầu mọi quỹ đạo có chung một giới hạn
 
 ::: example ex:bkh-two-parts (Hai phần ergodic)
 Cho $T$ đưa mỗi nửa của $[0, 1)$ vào chính nó bằng phép nhân đôi: $Tx = 2x \bmod \frac12$ trên $[0, \frac12)$ và $Tx = \frac12 + \big( 2(x - \frac12) \bmod \frac12 \big)$ trên $[\frac12, 1)$. Mỗi nửa mang một bản sao của ánh xạ nhân đôi, thu nhỏ theo tỉ lệ $\frac12$. Vậy $T$ bảo toàn $m$, và một tập bất biến gặp mỗi nửa theo một tập không hoặc theo hầu hết nửa ấy. Sai khác các tập không, $\mathcal{I}$ gồm $\emptyset$, hai nửa và $[0, 1)$. Kỳ vọng có điều kiện là trung bình trên nửa chứa $x$. Với $f(x) = x^2$ điều này cho
-$$ \lim_{N \to \infty} A_N f(x) = 2 \int_0^{1/2} t^2 \, dt = \frac{1}{12} \ \text{ với hầu mọi } x < \tfrac12 , \qquad 2 \int_{1/2}^{1} t^2 \, dt = \frac{7}{12} \ \text{ với hầu mọi } x \ge \tfrac12 . $$
+$$ \begin{gathered} \lim_{N \to \infty} A_N f(x) = 2 \int_0^{1/2} t^2 \, dt = \frac{1}{12} \ \text{ với hầu mọi } x < \tfrac12 , \\ 2 \int_{1/2}^{1} t^2 \, dt = \frac{7}{12} \ \text{ với hầu mọi } x \ge \tfrac12 . \end{gathered} $$
 Tích phân của $f$ trên toàn bộ không gian là $\frac13$, và không quỹ đạo điển hình nào có trung bình này (@fig:bkh-two-parts).
 :::
 

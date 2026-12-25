@@ -112,7 +112,7 @@ With $\varepsilon$, the equilibria solve $y^2 - ry - \varepsilon = 0$, with the 
 
 ::: solution exr:foe-exact-test-proof
 The second integral is $\int_{y_0}^y N(t, s) \, ds$, and the first does not depend on $y$. So $F_y = N(t, y)$ by the fundamental theorem of calculus. For $F_t$, the first integral gives $M(t, y_0)$. In the second, $N_t$ is continuous on the rectangle, so we may differentiate under the integral sign:
-$$ F_t(t, y) = M(t, y_0) + \int_{y_0}^y N_t(t, s) \, ds = M(t, y_0) + \int_{y_0}^y M_y(t, s) \, ds = M(t, y_0) + M(t, y) - M(t, y_0) = M(t, y) . $$
+$$ \begin{aligned} F_t(t, y) &= M(t, y_0) + \int_{y_0}^y N_t(t, s) \, ds \\ &= M(t, y_0) + \int_{y_0}^y M_y(t, s) \, ds = M(t, y_0) + M(t, y) - M(t, y_0) = M(t, y) . \end{aligned} $$
 The segments of the path stay in $R$, since $R$ is a rectangle. On a set of another shape they may leave it, and then the Poincaré lemma is needed.
 :::
 

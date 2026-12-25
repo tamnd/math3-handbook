@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/01-measure-preserving/solutions.md
-source_hash: "10263223"
+source_hash: "a75c4f71"
 translator: agent
 reviewed_by: ""
 ---
@@ -160,7 +160,7 @@ và $T$ bảo toàn $\rho \, dm$ theo @prop:mps-transfer. Với ánh xạ vàng 
 *Các phân phối $\omega_z$.* Gọi $H$ là tập các $z = x + iy$ với $y > 0$. Mật độ của $\omega_z$ là $P_z(t) = - \frac1\pi \operatorname{Im} \frac{1}{z - t}$, và tích phân của nó trên $\mathbb{R}$ là $1$. Với $z \in H$ số $Tz = z - \frac1z$ có phần ảo $y + \frac{y}{\lvert z \rvert^2} > 0$, nên $T$ biến $H$ vào $H$.
 
 *Phân phối của $T$ dưới $\omega_z$ là $\omega_{Tz}$.* Cố định $s \in \mathbb{R}$ và gọi $t_1, t_2$ là các nghiệm thực của $t - \frac1t = s$, nên $t_1 t_2 = -1$. Với $w \in H$,
-$$ \frac{1}{Tw - s} = \frac{w}{w^2 - sw - 1} = \frac{w}{(w - t_1)(w - t_2)} = \frac{r_1}{w - t_1} + \frac{r_2}{w - t_2} , \qquad r_1 = \frac{t_1}{t_1 - t_2} = \frac{t_1}{t_1 + t_1^{-1}} = \frac{1}{1 + t_1^{-2}} . $$
+$$ \begin{gathered} \frac{1}{Tw - s} = \frac{w}{w^2 - sw - 1} = \frac{w}{(w - t_1)(w - t_2)} = \frac{r_1}{w - t_1} + \frac{r_2}{w - t_2} , \\ r_1 = \frac{t_1}{t_1 - t_2} = \frac{t_1}{t_1 + t_1^{-1}} = \frac{1}{1 + t_1^{-2}} . \end{gathered} $$
 Vậy $r_1 = \frac{1}{T'(t_1)}$, và tương tự $r_2 = \frac{1}{T'(t_2)}$. Hãy lấy $- \frac1\pi$ lần phần ảo tại $w = z$. Điều này cho $P_{Tz}(s) = \sum_{Tt = s} \frac{P_z(t)}{T'(t)}$. Theo @prop:mps-transfer vế phải là mật độ của $T_*\omega_z$.
 
 *Hàm $u$.* Cho $T^{-1}A = A$ và $u(z) = \omega_z(A)$ với $z \in H$. Khi đó $u(Tz) = \omega_z(T^{-1}A) = u(z)$. Ta chứng minh rằng $u$ là hằng.

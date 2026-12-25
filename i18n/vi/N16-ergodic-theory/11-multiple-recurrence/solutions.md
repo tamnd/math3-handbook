@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/11-multiple-recurrence/solutions.md
-source_hash: "41f3fcc5"
+source_hash: "ed0b02fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -195,7 +195,7 @@ cấp số cộng ba số hạng. Vậy $c = \frac{\delta}{4m^3}$ và $N_0 = m$ 
 Chương trình cho @alg:fmr-r3 tìm ra các giá trị và các tập này. Bảng cho thấy các $N$ với $r_3(N) > r_3(N - 1)$. Với mọi $N \le 40$ khác, giá trị và tập là của số $N$ cuối cùng trước đó trong bảng.
 
 | $N$ | $r_3(N)$ | một tập lớn nhất |
-| --- | --- | --- |
+| --- | --- | --------------- |
 | $1$ | $1$ | $1$ |
 | $2$ | $2$ | $1, 2$ |
 | $4$ | $3$ | $1, 3, 4$ |

@@ -62,7 +62,7 @@ title: Answers and solutions
 
 ::: solution exr:mdns-three-radii
 The masses are $F(\frac19) = \frac14$, $F(\frac29) = \frac14$ and $F(\frac13) = \frac12$. With $9^s = 4$ and $3^s = 2$ we get
-$$ q(0, \tfrac19) = \tfrac14 \big( \tfrac92 \big)^s = 2^{-s} = 0.6458 , \quad q(0, \tfrac29) = \tfrac14 \big( \tfrac94 \big)^s = 4^{-s} = 0.4170 , \quad q(0, \tfrac13) = \tfrac12 \big( \tfrac32 \big)^s = 2^{-s} = 0.6458 . $$
+$$ \begin{gathered} q(0, \tfrac19) = \tfrac14 \big( \tfrac92 \big)^s = 2^{-s} = 0.6458 , \quad q(0, \tfrac29) = \tfrac14 \big( \tfrac94 \big)^s = 4^{-s} = 0.4170 , \\ q(0, \tfrac13) = \tfrac12 \big( \tfrac32 \big)^s = 2^{-s} = 0.6458 . \end{gathered} $$
 These are the two extreme values of @eq:mdns-extremes.
 :::
 

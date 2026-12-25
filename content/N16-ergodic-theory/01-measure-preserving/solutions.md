@@ -156,7 +156,7 @@ and $T$ keeps $\rho \, dm$ by @prop:mps-transfer. For the golden map this is the
 *The laws $\omega_z$.* Let $H$ be the set of the $z = x + iy$ with $y > 0$. The density of $\omega_z$ is $P_z(t) = - \frac1\pi \operatorname{Im} \frac{1}{z - t}$, and its integral over $\mathbb{R}$ is $1$. For $z \in H$ the number $Tz = z - \frac1z$ has the imaginary part $y + \frac{y}{\lvert z \rvert^2} > 0$, so $T$ maps $H$ into $H$.
 
 *The law of $T$ under $\omega_z$ is $\omega_{Tz}$.* Fix $s \in \mathbb{R}$ and let $t_1, t_2$ be the real roots of $t - \frac1t = s$, so $t_1 t_2 = -1$. For $w \in H$,
-$$ \frac{1}{Tw - s} = \frac{w}{w^2 - sw - 1} = \frac{w}{(w - t_1)(w - t_2)} = \frac{r_1}{w - t_1} + \frac{r_2}{w - t_2} , \qquad r_1 = \frac{t_1}{t_1 - t_2} = \frac{t_1}{t_1 + t_1^{-1}} = \frac{1}{1 + t_1^{-2}} . $$
+$$ \begin{gathered} \frac{1}{Tw - s} = \frac{w}{w^2 - sw - 1} = \frac{w}{(w - t_1)(w - t_2)} = \frac{r_1}{w - t_1} + \frac{r_2}{w - t_2} , \\ r_1 = \frac{t_1}{t_1 - t_2} = \frac{t_1}{t_1 + t_1^{-1}} = \frac{1}{1 + t_1^{-2}} . \end{gathered} $$
 So $r_1 = \frac{1}{T'(t_1)}$, and in the same way $r_2 = \frac{1}{T'(t_2)}$. Take $- \frac1\pi$ times the imaginary part at $w = z$. This gives $P_{Tz}(s) = \sum_{Tt = s} \frac{P_z(t)}{T'(t)}$. By @prop:mps-transfer the right side is the density of $T_*\omega_z$.
 
 *The function $u$.* Let $T^{-1}A = A$ and $u(z) = \omega_z(A)$ for $z \in H$. Then $u(Tz) = \omega_z(T^{-1}A) = u(z)$. We show that $u$ is constant.

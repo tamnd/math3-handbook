@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N4-ordinary-differential-equations/01-first-order/solutions.md
-source_hash: "04964b57"
+source_hash: "d954e48a"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,7 +116,7 @@ Khi có $\varepsilon$, các điểm cân bằng là nghiệm của $y^2 - ry - \
 
 ::: solution exr:foe-exact-test-proof
 Tích phân thứ hai là $\int_{y_0}^y N(t, s) \, ds$, và tích phân thứ nhất không phụ thuộc vào $y$. Vậy $F_y = N(t, y)$ theo định lý cơ bản của giải tích. Với $F_t$, tích phân thứ nhất cho $M(t, y_0)$. Trong tích phân thứ hai, $N_t$ liên tục trên hình chữ nhật, nên ta có thể lấy đạo hàm dưới dấu tích phân:
-$$ F_t(t, y) = M(t, y_0) + \int_{y_0}^y N_t(t, s) \, ds = M(t, y_0) + \int_{y_0}^y M_y(t, s) \, ds = M(t, y_0) + M(t, y) - M(t, y_0) = M(t, y) . $$
+$$ \begin{aligned} F_t(t, y) &= M(t, y_0) + \int_{y_0}^y N_t(t, s) \, ds \\ &= M(t, y_0) + \int_{y_0}^y M_y(t, s) \, ds = M(t, y_0) + M(t, y) - M(t, y_0) = M(t, y) . \end{aligned} $$
 Các đoạn của đường đi nằm trong $R$, vì $R$ là một hình chữ nhật. Trên một tập có hình dạng khác, chúng có thể đi ra ngoài tập, và khi đó cần đến bổ đề Poincaré.
 :::
 

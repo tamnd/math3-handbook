@@ -88,7 +88,7 @@ So $\lVert F \rVert_1^{2/3} \ge 3^{-1/3} \sigma^{2/3}$, and $\lVert F \rVert_1 \
 
 ::: solution exr:hlp-marcinkiewicz-zygmund
 Take first a finite list $f_1, \dots, f_N$. For each $t$ the function $\sum_j r_j(t) \, Tf_j$ is $T \big( \sum_j r_j(t) f_j \big)$, because $T$ is linear. We use @eq:hlp-khinchin at the point $y$ with $a_j = Tf_j(y)$, Tonelli's theorem, the bound of $T$ for each $t$, Tonelli's theorem again, and @eq:hlp-khinchin at the point $x$:
-$$ A_p^p \int \Big( \sum_j |Tf_j|^2 \Big)^{p/2} d\nu \le \int_0^1 \Big\lVert T \Big( \sum_j r_j(t) f_j \Big) \Big\rVert_p^p \, dt \le M^p \int \! \int_0^1 \Big| \sum_j r_j(t) f_j \Big|^p dt \, d\mu \le M^p B_p^p \int \Big( \sum_j |f_j|^2 \Big)^{p/2} d\mu . $$
+$$ \begin{aligned} A_p^p \int \Big( \sum_j |Tf_j|^2 \Big)^{p/2} d\nu &\le \int_0^1 \Big\lVert T \Big( \sum_j r_j(t) f_j \Big) \Big\rVert_p^p \, dt \\ &\le M^p \int \! \int_0^1 \Big| \sum_j r_j(t) f_j \Big|^p dt \, d\mu \le M^p B_p^p \int \Big( \sum_j |f_j|^2 \Big)^{p/2} d\mu . \end{aligned} $$
 The root of order $p$ is @eq:hlp-marcinkiewicz-zygmund for finite lists. For a sequence let $N \to \infty$ and use monotone convergence.
 :::
 

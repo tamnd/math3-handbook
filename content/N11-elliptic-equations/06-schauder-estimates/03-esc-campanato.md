@@ -7,7 +7,7 @@ title: Hölder continuity by integrals
 A weak solution comes with integrals, not with values. So we want to see Hölder continuity in integrals. For a bounded measurable set $E$ of positive measure and $g \in L^2(E)$, with values in $\mathbb{R}$ or $\mathbb{R}^m$, let $g_E$ be the mean of $g$ over $E$ and
 $$ J(g, E) = \int_E |g - g_E|^2 \, dx . $$ {#eq:esc-oscillation}
 We call $J(g, E)$ the *oscillation integral*. Three rules make it easy to use:
-$$ J(g, E) = \min_m \int_E |g - m|^2 \, dx , \qquad J(g, E) \le J(g, E') \ \text{ for } E \subset E' , \qquad J(g + h, E) \le 2 J(g, E) + 2 J(h, E) . $$ {#eq:esc-oscillation-rules}
+$$ \begin{gathered} J(g, E) = \min_m \int_E |g - m|^2 \, dx , \qquad J(g, E) \le J(g, E') \ \text{ for } E \subset E' , \\ J(g + h, E) \le 2 J(g, E) + 2 J(h, E) . \end{gathered} $$ {#eq:esc-oscillation-rules}
 The minimum runs over constants $m$. The first rule holds because $\int_E |g - m|^2 \, dx = J(g, E) + |E| \, |g_E - m|^2$. The second follows if we take $m = g_{E'}$ on the smaller set. The third is $|p + q|^2 \le 2|p|^2 + 2|q|^2$.
 
 If $g$ is Hölder continuous with the seminorm $M$, then $|g - g(x)| \le M r^\gamma$ on $B_r(x)$, and the first rule gives $J(g, B_r(x)) \le \omega_n M^2 r^{n + 2\gamma}$. The surprise is the converse. @fig:esc-campanato shows $J$ for a function with two different exponents.

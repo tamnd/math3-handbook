@@ -71,7 +71,7 @@ Compare with the proof of @thm:ston-stone: where does each route use the continu
 
 ::: exercise exr:ston-ruelle {level=4 source=ruelle1969}
 Let $H$ be self-adjoint in $L^2(\mathbb{R}^n)$, let $\chi_R$ be the indicator of $\{ |x| \le R \}$, and suppose that $\chi_R (H + i)^{-1}$ is compact for every $R$. Ruelle characterized the two spectral subspaces by the motion of their states [@ruelle1969]. Prove that
-$$ \mathcal{H}_c = \Big\{ x : \lim_{T \to \infty} \frac1T \int_0^T \lVert \chi_R e^{-itH} x \rVert^2 \, dt = 0 \text{ for every } R \Big\} , \qquad \mathcal{H}_{pp} = \Big\{ x : \lim_{R \to \infty} \sup_{t} \lVert (1 - \chi_R) e^{-itH} x \rVert = 0 \Big\} . $$
+$$ \begin{gathered} \mathcal{H}_c = \Big\{ x : \lim_{T \to \infty} \frac1T \int_0^T \lVert \chi_R e^{-itH} x \rVert^2 \, dt = 0 \text{ for every } R \Big\} , \\ \mathcal{H}_{pp} = \Big\{ x : \lim_{R \to \infty} \sup_{t} \lVert (1 - \chi_R) e^{-itH} x \rVert = 0 \Big\} . \end{gathered} $$
 For $\subset$, argue as in @ex:ston-sech-well and use @exr:ston-rage-pp. For $\supset$, write $x = x_{pp} + x_c$ and show that the condition on $x$ passes to $x_{pp}$ or to $x_c$.
 :::
 

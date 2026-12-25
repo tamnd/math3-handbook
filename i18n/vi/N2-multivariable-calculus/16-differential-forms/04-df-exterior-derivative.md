@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm ngoài
 source: content/N2-multivariable-calculus/16-differential-forms/04-df-exterior-derivative.md
-source_hash: "bcc2db55"
+source_hash: "5d29955c"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Vậy ta lấy đạo hàm các hệ số và giữ nguyên mỗi $dx_I$. Quy t�
 Trong $\mathbb{R}^3$, cho $f$ là một hàm và $\mathbf{F} = (P, Q, R)$ là một trường. Với một 1-dạng, @eq:df-d cho
 $$ d(P \, dx + Q \, dy + R \, dz) = (P_y \, dy + P_z \, dz) \wedge dx + (Q_x \, dx + Q_z \, dz) \wedge dy + (R_x \, dx + R_y \, dy) \wedge dz , $$
 vì các số hạng $P_x \, dx \wedge dx$, $Q_y \, dy \wedge dy$ và $R_z \, dz \wedge dz$ bằng 0. Gom các số hạng bằng @prop:df-wedge-rules. Với 2-dạng cho $\mathbf{F} \cdot (\mathbf{u} \times \mathbf{v})$ của @eq:df-two-form-flux, ta được ba công thức:
-$$ \begin{aligned} df &= f_x \, dx + f_y \, dy + f_z \, dz , \\ d(P \, dx + Q \, dy + R \, dz) &= (R_y - Q_z) \, dy \wedge dz + (P_z - R_x) \, dz \wedge dx + (Q_x - P_y) \, dx \wedge dy , \\ d(P \, dy \wedge dz + Q \, dz \wedge dx + R \, dx \wedge dy) &= (P_x + Q_y + R_z) \, dx \wedge dy \wedge dz . \end{aligned} $$ {#eq:df-grad-curl-div}
+$$ \begin{aligned} df &= f_x \, dx + f_y \, dy + f_z \, dz , \\ d(P \, dx + Q \, dy + R \, dz) &= (R_y - Q_z) \, dy \wedge dz + (P_z - R_x) \, dz \wedge dx \\ &\quad + (Q_x - P_y) \, dx \wedge dy , \\ d(P \, dy \wedge dz + Q \, dz \wedge dx + R \, dx \wedge dy) &= (P_x + Q_y + R_z) \, dx \wedge dy \wedge dz . \end{aligned} $$ {#eq:df-grad-curl-div}
 Ở dòng cuối, $dy \wedge dz \wedge dx$ và $dz \wedge dx \wedge dy$ bằng $dx \wedge dy \wedge dz$, vì một phép dịch vòng ba thừa số là hai lần đổi chỗ. Vậy đạo hàm ngoài của một hàm là dạng công của gradient của nó. Đạo hàm ngoài của dạng công của $\mathbf{F}$ là dạng thông lượng của $\operatorname{curl} \mathbf{F}$. Đạo hàm ngoài của dạng thông lượng của $\mathbf{F}$ là $\operatorname{div} \mathbf{F} \, dx \wedge dy \wedge dz$. @fig:df-forms-table cho thấy bảng đối chiếu này. Trong mặt phẳng, $d(P \, dx + Q \, dy) = (Q_x - P_y) \, dx \wedge dy$ là rot vô hướng của @def:scalar-curl.
 
 ::: figure fig:df-forms-table {fig=n2-forms-table width=1.0}

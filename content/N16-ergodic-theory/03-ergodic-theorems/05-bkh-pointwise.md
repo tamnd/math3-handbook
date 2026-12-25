@@ -37,7 +37,7 @@ This system is ergodic, and almost all orbits have the same limit. The next exam
 
 ::: example ex:bkh-two-parts (Two ergodic parts)
 Let $T$ map each half of $[0, 1)$ to itself by doubling: $Tx = 2x \bmod \frac12$ on $[0, \frac12)$ and $Tx = \frac12 + \big( 2(x - \frac12) \bmod \frac12 \big)$ on $[\frac12, 1)$. Each half carries a copy of the doubling map, scaled by $\frac12$. So $T$ keeps $m$, and an invariant set meets each half in a null set or in almost all of it. Up to null sets $\mathcal{I}$ consists of $\emptyset$, the two halves and $[0, 1)$. The conditional expectation is the mean over the half that contains $x$. For $f(x) = x^2$ this gives
-$$ \lim_{N \to \infty} A_N f(x) = 2 \int_0^{1/2} t^2 \, dt = \frac{1}{12} \ \text{ for almost every } x < \tfrac12 , \qquad 2 \int_{1/2}^{1} t^2 \, dt = \frac{7}{12} \ \text{ for almost every } x \ge \tfrac12 . $$
+$$ \begin{gathered} \lim_{N \to \infty} A_N f(x) = 2 \int_0^{1/2} t^2 \, dt = \frac{1}{12} \ \text{ for almost every } x < \tfrac12 , \\ 2 \int_{1/2}^{1} t^2 \, dt = \frac{7}{12} \ \text{ for almost every } x \ge \tfrac12 . \end{gathered} $$
 The integral of $f$ over the whole space is $\frac13$, and no typical orbit has this average (@fig:bkh-two-parts).
 :::
 
