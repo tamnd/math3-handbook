@@ -8,6 +8,9 @@ title: Stably free modules
 A left $R$-module $P$ is a **stably free module** when $P \oplus R^m \cong R^n$ for some $m$ and $n$.
 :::
 
+::: lean def:proj-stably-free
+:::
+
 A free module of finite rank is stably free, with $m = 0$, and a stably free module is projective, as a direct summand of $R^n$. The ideal $I$ of @sec:proj-ideal is projective and not stably free. By part 3 of @thm:proj-steinitz, applied to $I \oplus R^m = R^{(m + 1) - 1} \oplus I$ and $R^n = R^{n - 1} \oplus R$, an isomorphism $I \oplus R^m \cong R^n$ would need $n = m + 1$ and $I = \lambda R$, and $I$ is not principal. So the three classes are different:
 $$ \text{free of finite rank} \subsetneq \text{stably free} \subsetneq \text{finitely generated projective} , $$
 and this section shows that the first inclusion is strict.

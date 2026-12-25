@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A10-homological-algebra/11-triangulated-categories/exercises.md
-source_hash: "e1061568"
+source_hash: "40ed1658"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,7 @@ Lấy các phức ngẫu nhiên của các không gian vectơ trên $\mathbb{F}_
 
 ::: exercise exr:tria-lean {level=1 lean=true}
 Chứng minh trong Lean với Mathlib rằng hợp thành của hai cấu xạ đầu tiên của một tam giác phân biệt là $0$. Phát biểu khẳng định cho `Pretriangulated.distinguishedTriangles`.
+:::
+
+::: lean exr:tria-lean
 :::

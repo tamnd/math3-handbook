@@ -1,7 +1,7 @@
 ---
 title: Đồng luân và tính hoành
 source: content/G4-manifolds/04-partitions-whitney/06-pou-transversality.md
-source_hash: "6acb663f"
+source_hash: "64cd5767"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ G1 đã định nghĩa một đồng luân là một ánh xạ liên tục $H \c
 Cho $F, G \colon M \to N$ là các ánh xạ trơn. Một **đồng luân trơn** từ $F$ đến $G$ là một ánh xạ trơn $H \colon M \times \mathbb{R} \to N$ với $H(p, 0) = F(p)$ và $H(p, 1) = G(p)$ với mọi $p \in M$. Các ánh xạ $F$ và $G$ là **đồng luân trơn** với nhau khi có một đồng luân trơn từ $F$ đến $G$. Ta viết $H_t = H(\cdot, t)$.
 :::
 
+::: lean def:pou-smooth-homotopy
+:::
+
 Các giá trị của $H$ với $t$ nằm ngoài $[0, 1]$ không đóng vai trò gì, và ta có thể làm cho chúng là hằng. Với hàm bậc thang trơn $h$ của @eq:pou-step, ánh xạ $\tilde{H}(p, t) = H\big( p, h(3t - 1) \big)$ lại là một đồng luân trơn từ $F$ đến $G$. Nó bằng $F$ khi $t \le 1/3$ và bằng $G$ khi $t \ge 2/3$, nên nó dừng gần hai đầu mút của $[0, 1]$. Với các đồng luân như vậy, quan hệ đồng luân trơn là một quan hệ tương đương (@exr:pou-homotopy-relation): hai đồng luân dừng ở các đầu mút có thể nối lại thành một ánh xạ trơn.
 
 Hai ánh xạ $F, G \colon M \to \mathbb{R}^k$ đồng luân trơn với nhau qua $H(p, t) = (1 - t) F(p) + t G(p)$. Với ánh xạ vào một mặt cầu, công thức này có thể đi ra ngoài mặt cầu, và có những ánh xạ từ $S^n$ vào chính nó không đồng luân trơn với nhau. @sec:pou-degree-mod-2 tìm ra một bất biến phân biệt được chúng.
@@ -28,6 +31,9 @@ Cho $Z$ là một đa tạp con nhúng của $N$ (@def:sie-embedded-submanifold)
 Một ánh xạ trơn $F \colon M \to N$ là **hoành** với một đa tạp con nhúng $Z \subseteq N$ khi
 $$ dF_p(T_pM) + T_{F(p)}Z = T_{F(p)}N \qquad \text{với mỗi } p \in F^{-1}(Z) . $$ {#eq:pou-transverse}
 Ta viết $F \pitchfork Z$. Hai đa tạp con nhúng $M, Z$ của $N$ là hoành với nhau khi phép bao hàm của $M$ hoành với $Z$, tức là $T_qM + T_qZ = T_qN$ tại mỗi $q \in M \cap Z$.
+:::
+
+::: lean def:pou-transverse
 :::
 
 Điều kiện chỉ liên quan đến các điểm của $F^{-1}(Z)$. Nếu $F(M)$ không gặp $Z$ thì $F \pitchfork Z$. Ba ví dụ sau cho thấy phạm vi của định nghĩa.

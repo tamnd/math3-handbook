@@ -10,6 +10,9 @@ Over an algebraic closure each central simple algebra becomes a matrix ring (@pr
 Let $A$ be central simple over $k$ of degree $n$. A field $K \supseteq k$ splits $A$ when $A \otimes K \cong M_n(K)$ as algebras over $K$. Such a field is a **splitting field of an algebra** $A$.
 :::
 
+::: lean def:csa-splitting-field
+:::
+
 An algebraic closure $\bar k$ splits each $A$, by @prop:csa-dimension-square. The field $k$ splits $A$ exactly when $A \cong M_n(k)$, that is, when $[A] = 1$ in $\operatorname{Br}(k)$. If $K$ splits $A$ and $L \supseteq K$ is a larger field, then $L$ splits $A$, since $A \otimes_k L \cong (A \otimes_k K) \otimes_K L \cong M_n(K) \otimes_K L \cong M_n(L)$.
 
 ## The quaternions over the complex numbers

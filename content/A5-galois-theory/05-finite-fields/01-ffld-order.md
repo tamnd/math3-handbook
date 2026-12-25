@@ -10,6 +10,9 @@ The fields $\mathbb{F}_p = \mathbb{Z}/p\mathbb{Z}$ are the finite fields of A2 a
 A **finite field** is a field with finitely many elements. A finite field is also called a **Galois field**.
 :::
 
+::: lean def:ffld-finite-field
+:::
+
 A finite field $F$ cannot contain $\mathbb{Q}$, so its characteristic is a prime $p$, and its prime field is $\mathbb{F}_p$. Then $F$ is a vector space over $\mathbb{F}_p$ of some finite dimension $n$, and it has $p^n$ elements. This is @prop:fld-finite-field-size of A2. In the language of Chapter 1, $F/\mathbb{F}_p$ is a finite extension of degree $n$.
 
 So no field has 6, 10 or 12 elements. The question is the converse: for which prime powers $q = p^n$ is there a field with $q$ elements, and how many? @sec:ffld-exist answers: exactly one for each $q$, up to isomorphism.

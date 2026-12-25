@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.65pt" height="127.59pt" viewBox="0 0 211.65 127.59">
 <!-- figure n2-gauss-box from figs/N2/n2-gauss-box.py, function gauss_box; fig:sg-gauss-box -->
-<metadata id="m3-figure">{"name": "n2-gauss-box", "source": "figs/N2/n2-gauss-box.py", "function": "gauss_box", "labels": ["fig:sg-gauss-box"], "sha256": "d4d221ca5fd44feafefef3a42a8c0561a8dc3f78942b790f5163deec4e7ce0c4", "alt": "A box drawn in space with its hidden edges dashed. From the middle of each face an arrow points straight out of the box; the arrows on the three hidden faces show dimmed. A line parallel to the long side of the box enters it through the back face, marked minus e1, and leaves through the front face, marked e1."}</metadata>
+<metadata id="m3-figure">{"name": "n2-gauss-box", "source": "figs/N2/n2-gauss-box.py", "function": "gauss_box", "labels": ["fig:sg-gauss-box"], "sha256": "671e8a17e1a840ac31ffd2903c77999abeabec55949232b2fe35fba380026d8e", "alt": "A box drawn in space with its hidden edges dashed. From the middle of each face an arrow points straight out of the box; the arrows on the three hidden faces show dimmed. A line parallel to the long side of the box enters it through the left face, marked minus e1, and leaves through the right face, marked e1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Đủ nhiều biến"
 source: content/T5-local-fields/10-positive-characteristic/07-lpos-c2.md
-source_hash: "a96d95ea"
+source_hash: "f55fd0b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một *dạng* bậc $d \geq 1$ là một đa thức thuần nhất bậc đó. 
 
 ::: definition def:lpos-cr (Tính chất $C_r$)
 Cho $r \geq 0$ là một số nguyên. Một trường $k$ là một **trường $C_r$** nếu với mỗi $d \geq 1$, mỗi dạng bậc $d$ trên $k$ có nhiều hơn $d^r$ biến đều có một nghiệm không tầm thường trong $k$.
+:::
+
+::: lean def:lpos-cr
 :::
 
 Với $r = 0$, điều này nói rằng mỗi dạng hai biến đều có một nghiệm không tầm thường, và điều này đúng khi và chỉ khi $k$ là trường đóng đại số. Một trường có tính chất $C_r$ thì cũng có tính chất $C_{r + 1}$.
@@ -32,9 +35,12 @@ Với $y \in \mathbb{F}_q$, lũy thừa $y^{q - 1}$ bằng $1$ nếu $y \neq 0$,
 Bậc của $N(x)$ không vượt quá $(q - 1)(d_1 + \dots + d_m) < (q - 1)n$. Vậy trong mỗi đơn thức $x_1^{a_1} \cdots x_n^{a_n}$ của $N(x)$, có một số mũ $a_j$ nhỏ hơn $q - 1$. Tổng của đơn thức này trên $\mathbb{F}_q^n$ là tích $s_{a_1} \cdots s_{a_n}$, và thừa số $s_{a_j}$ bằng $0$. Vậy toàn bộ tổng bằng $0$.
 :::
 
+::: lean thm:lpos-chevalley-warning
+:::
+
 Đây là **định lý Chevalley-Warning**. Ta dùng nó chủ yếu cho các dạng.
 
-::: corollary cor:lpos-common-zero (Các dạng trên một trường hữu hạn)
+::: corollary cor:lpos-common-zero (Các dạng trên một trường hữu hạn) {lean="none: thư viện này chỉ có phát biểu cho một dạng, không có cho một hệ các dạng"}
 Nếu $f_1, \dots, f_m$ là các dạng trên $\mathbb{F}_q$ và tổng các bậc của chúng nhỏ hơn số biến thì chúng có một nghiệm chung không tầm thường. Nói riêng, $\mathbb{F}_q$ là một trường $C_1$.
 :::
 

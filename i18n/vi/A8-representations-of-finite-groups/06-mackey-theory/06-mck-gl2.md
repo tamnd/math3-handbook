@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng của GL2 trên một trường hữu hạn"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/06-mck-gl2.md
-source_hash: "a8169232"
+source_hash: "86249b7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Tác động lên các đường thẳng là bắc cầu kép, vì $G$ biến m�
 **Biểu diễn Steinberg** của $G$ là biểu diễn bất khả quy có đặc trưng $\mathrm{St} = \pi - 1$, trong đó $\pi = \operatorname{Ind}_B^G 1$ là đặc trưng hoán vị trên $q + 1$ đường thẳng.
 :::
 
+::: lean def:mck-steinberg
+:::
+
 ::: proposition prop:mck-steinberg (Các giá trị của đặc trưng Steinberg) {lean="none: phát biểu là một phép tính trong GL2 trên một trường hữu hạn, phần này dài và được để lại cho một lượt sau"}
 Đặc trưng $\mathrm{St}$ bất khả quy, có bậc $q$. Các giá trị của nó tại các lớp vô hướng, một khối, tách và eliptic là $q$, $0$, $1$ và $-1$.
 :::
@@ -71,6 +74,9 @@ là một đặc trưng tuyến tính của $B$, vì đường chéo của một
 
 ::: definition def:mck-principal-series (Chuỗi chính)
 **Biểu diễn chuỗi chính** $W(\alpha, \beta)$ là $\operatorname{Ind}_B^G(\alpha \otimes \beta)$, có bậc $[G : B] = q + 1$. Ta cũng viết $W(\alpha, \beta)$ cho đặc trưng của nó.
+:::
+
+::: lean def:mck-principal-series
 :::
 
 ::: theorem thm:mck-principal-series (Chuỗi chính) {lean="none: phát biểu là một phép tính trong GL2 trên một trường hữu hạn, phần này dài và được để lại cho một lượt sau"}
@@ -98,6 +104,9 @@ Danh sách đến lúc này có $q - 1$ đặc trưng $\alpha(\det)$ bậc $1$, 
 
 ::: definition def:mck-cuspidal (Biểu diễn cusp)
 Một biểu diễn bất khả quy $V$ của $G$ là một **biểu diễn cusp** khi không có vectơ khác không nào của $V$ được $U$ giữ cố định.
+:::
+
+::: lean def:mck-cuspidal
 :::
 
 ::: theorem thm:mck-gl2-degrees (Các đặc trưng bất khả quy của GL2) {lean="none: phát biểu là một phép tính trong GL2 trên một trường hữu hạn, phần này dài và được để lại cho một lượt sau"}

@@ -37,6 +37,9 @@ where $T(\mathfrak{g})$ is the tensor algebra (@def:talg-tensor-algebra) and $J$
 2. By @eq:lieh-module a module structure on the vector space $M$ is a map $f$ as in part 1 with $A = \operatorname{End}_k(M)$. Since $\mathfrak{g}$ generates $U(\mathfrak{g})$, a linear map commutes with $\mathfrak{g}$ exactly when it commutes with $U(\mathfrak{g})$.
 :::
 
+::: lean prop:lieh-enveloping
+:::
+
 The trivial module $k$ gives the *augmentation* $\varepsilon\colon U(\mathfrak{g}) \to k$ with $\varepsilon(x) = 0$ for $x \in \mathfrak{g}$. Its kernel is the left ideal $U(\mathfrak{g})\mathfrak{g}$, since products of elements of $\mathfrak{g}$ and the number $1$ span $U(\mathfrak{g})$.
 
 The relation $yx = xy - [x, y]$ puts each product in order, at the price of a shorter product. So the ordered products span. The next theorem says that there are no other relations.

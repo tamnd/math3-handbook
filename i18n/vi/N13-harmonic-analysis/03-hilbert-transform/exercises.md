@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N13-harmonic-analysis/03-hilbert-transform/exercises.md
-source_hash: "5086415a"
+source_hash: "3588831f"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Với $n = 16, 64, 256$ chọn các số ngẫu nhiên $a_1, \dots, a_n$ với $
 Chứng minh trong Lean rằng với các số thực phân biệt $x, y, z$
 $$ \frac{1}{(x - y)(y - z)} + \frac{1}{(y - z)(z - x)} + \frac{1}{(z - x)(x - y)} = 0 . $$
 Đẳng thức này dẫn tới số hạng $2 H(f \, Hf)$ của @lem:hht-square như thế nào?
+:::
+
+::: lean exr:hht-lean
 :::
 
 ## Cùng trao đổi

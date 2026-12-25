@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng phân nhánh hiền"
 source: content/T5-local-fields/06-unramified-ramified/06-lunr-tame.md
-source_hash: "f358b7de"
+source_hash: "5f0de3e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một đa thức Eisenstein bậc $n$ có $n$ hệ số. Nếu đặc số thặ
 
 ::: definition def:lunr-tame (Mở rộng phân nhánh hiền)
 Cho $K$ là một trường đầy đủ với một định giá rời rạc và đặc số thặng dư $p \geq 0$. Một mở rộng hữu hạn $L/K$ là một **mở rộng phân nhánh hiền** nếu $\ell/k$ tách được và $p$ không phải là ước của $e(L/K)$. Khi $p = 0$, điều kiện thứ hai luôn đúng.
+:::
+
+::: lean def:lunr-tame
 :::
 
 Ta nói gọn là *hiền*. Mỗi mở rộng không phân nhánh đều là hiền. Một mở rộng không phải là hiền được gọi là *hoang dã*, và Chương 7 đo xem nó hoang dã đến mức nào.

@@ -19,7 +19,7 @@ The submodule spanned by a subset $S$ is the set of finite sums $r_1 s_1 + \dots
 
 When $M$ is finite and the ring is given by a few generators that act on $M$, the span can be computed by closing a set under sums and under the generators. Doing this for every element in turn lists all the submodules.
 
-::: algorithm alg:lmod-submodules (Submodules of a finite module)
+::: algorithm alg:lmod-submodules (Submodules of a finite module) {lean="none: this library has only one step of the algorithm"}
 Input: a finite abelian group $M$ and maps $g_1, \dots, g_s$ of $M$ that generate the action of the ring. Output: the list of the submodules of $M$.
 
 1. Start the list with the zero submodule.

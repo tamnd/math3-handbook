@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm compact đơn"
 source: content/G12-lie-groups/10-compact-classification/07-ccls-table.md
-source_hash: "667206a5"
+source_hash: "76bc4a1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Hệ nghiệm của một nhóm nửa đơn là hợp của các thành phần b
 
 ::: definition def:ccls-simple (Nhóm Lie compact đơn)
 Một **nhóm Lie compact đơn** là một nhóm Lie compact liên thông mà đại số Lie của nó không abel và không có iđêan nào ngoài $0$ và chính nó.
+:::
+
+::: lean def:ccls-simple
 :::
 
 Một nhóm như vậy có thể có các nhóm con chuẩn tắc. Chẳng hạn $SU(n)$ có tâm $\mathbb{Z}/n$. Nhưng các nhóm con ấy đều nhỏ.

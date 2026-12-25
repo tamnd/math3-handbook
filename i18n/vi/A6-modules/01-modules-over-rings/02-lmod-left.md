@@ -1,7 +1,7 @@
 ---
 title: Môđun trái trên một vành bất kỳ
 source: content/A6-modules/01-modules-over-rings/02-lmod-left.md
-source_hash: "463f897c"
+source_hash: "d783ddfa"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $R$ là một vành. Một **môđun trái** trên $R$, hay một $R$-môđu
 2. $(r + s)m = rm + sm$;
 3. $(rs)m = r(sm)$;
 4. $1m = m$.
+:::
+
+::: lean def:lmod-left-module
 :::
 
 Các tiên đề giống hệt từng chữ các tiên đề của A4, @def:modh-module. Điều mới là $rs$ và $sr$ có thể khác nhau, và tiên đề 3 cố định thứ tự: để tác động bởi $rs$, ta tác động trước bởi $s$ rồi sau đó bởi $r$. Các quy tắc dấu vẫn đúng với cùng chứng minh (A4, @prop:modh-signs). Ta viết ${}_R M$ khi cần gọi tên vành. Trừ khi nói khác đi, trong cuốn sách này “môđun” có nghĩa là môđun trái.
@@ -42,9 +45,12 @@ Cho $G$ là một nhóm hữu hạn và $k$ là một trường. **Đại số n
 $$ \Bigl(\sum_{g} a_g g\Bigr)\Bigl(\sum_{h} b_h h\Bigr) = \sum_{g, h} a_g b_h \, gh . $$
 :::
 
+::: lean def:lmod-group-algebra
+:::
+
 Phần tử đơn vị của $G$ là phần tử $1$ của $k[G]$, và $k$ nằm trong $k[G]$ dưới dạng các bội của $1$. Luật kết hợp của $k[G]$ đến từ luật kết hợp của $G$, nên $k[G]$ là một vành có số chiều $|G|$ trên $k$. Nó giao hoán khi và chỉ khi $G$ là nhóm abel. Với nhóm cyclic $C_n = \langle g \rangle$, ánh xạ $k[x] \to k[C_n]$ với $x \mapsto g$ là toàn ánh, và hạt nhân của nó là $(x^n - 1)$, nên $k[C_n] \cong k[x]/(x^n - 1)$.
 
-::: proposition prop:lmod-group-action (Môđun trên một đại số nhóm)
+::: proposition prop:lmod-group-action (Môđun trên một đại số nhóm) {lean="none: thư viện này chỉ có chiều từ một biểu diễn đến một môđun"}
 Cho $G$ là một nhóm hữu hạn và $k$ là một trường. Một $k[G]$-môđun trái cũng chính là một không gian vectơ $V$ trên $k$ cùng một đồng cấu nhóm $\rho: G \to \mathrm{GL}(V)$. Hai cấu trúc liên hệ với nhau bởi $gv = \rho(g)v$ và $\bigl(\sum a_g g\bigr)v = \sum a_g \rho(g)v$.
 :::
 
@@ -79,6 +85,9 @@ $$ \partial X - X \partial = 1 . $$ {#eq:lmod-weyl}
 **Đại số Weyl** $A_1(k)$ là vành con của $\operatorname{End}_k(k[x])$ sinh bởi $k$, $X$ và $\partial$. Các phần tử của nó là các toán tử vi phân $\sum_{i} f_i(x) \partial^i$ với hệ số đa thức, và $k[x]$ là một $A_1(k)$-môđun trái.
 :::
 
+::: lean def:lmod-weyl-algebra
+:::
+
 Mọi tích của $X$ và $\partial$ đều có dạng này khi ta chuyển mỗi $\partial$ sang bên phải nhờ @eq:lmod-weyl.
 
 ::: proposition prop:lmod-weyl-no-finite (Đại số Weyl không có môđun nhỏ)
@@ -87,6 +96,9 @@ Cho $k$ là một trường có đặc số 0. Mọi $A_1(k)$-môđun trái khá
 
 ::: proof
 Cho $V$ là một môđun có số chiều hữu hạn $n$, và gọi $P$ và $Q$ là các ma trận mà qua đó $\partial$ và $X$ tác động lên nó. Theo @eq:lmod-weyl, $PQ - QP = I$. Vết của $PQ - QP$ bằng $0$, còn vết của $I$ bằng $n$. Vậy $n = 0$ trong $k$, và vì đặc số bằng 0, ta có $n = 0$.
+:::
+
+::: lean prop:lmod-weyl-no-finite
 :::
 
 ::: pitfall pit:lmod-order (Thứ tự của các thừa số)

@@ -1,7 +1,7 @@
 ---
 title: "Vật xạ ảnh và vật nội xạ"
 source: content/A10-homological-algebra/03-resolutions/02-resl-objects.md
-source_hash: "95e2cfc7"
+source_hash: "661739a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Môđun xạ ảnh và môđun nội xạ có một định nghĩa chỉ dùng c
 Cho $\mathcal{A}$ là một phạm trù abel. Một vật $P$ là một **vật xạ ảnh** khi với mỗi toàn cấu $g\colon B \to C$ và mỗi $x\colon P \to C$ có một $y\colon P \to B$ với $gy = x$. Một vật $I$ là một **vật nội xạ** khi với mỗi đơn cấu $f\colon A \to B$ và mỗi $x\colon A \to I$ có một $y\colon B \to I$ với $yf = x$.
 :::
 
+::: lean def:resl-projective-injective
+:::
+
 Một vật nội xạ của $\mathcal{A}$ là một vật xạ ảnh của phạm trù abel $\mathcal{A}^{\mathrm{op}}$. Vậy mỗi khẳng định về vật xạ ảnh có một đối ngẫu. Vật $P$ là xạ ảnh đúng khi hàm tử khớp trái $\operatorname{Hom}(P, -)$ là khớp, và $I$ là nội xạ đúng khi $\operatorname{Hom}(-, I)$ gửi các dãy khớp ngắn đến các dãy khớp ngắn (@thm:abc-hom-left-exact). Một tổng trực tiếp các vật xạ ảnh là xạ ảnh, và một hạng tử trực tiếp của một vật xạ ảnh cũng vậy. Một tích các vật nội xạ là nội xạ (@exr:resl-product). Một đơn cấu $I \to B$ từ một vật nội xạ chẻ ra, vì $1_I$ mở rộng được lên $B$, và một toàn cấu đến một vật xạ ảnh chẻ ra.
 
 ::: definition def:resl-enough (Đủ vật xạ ảnh, đủ vật nội xạ)
 Phạm trù $\mathcal{A}$ có **đủ vật xạ ảnh** khi mỗi vật $A$ có một toàn cấu $P \to A$ từ một vật xạ ảnh. Nó có **đủ vật nội xạ** khi mỗi vật $A$ có một đơn cấu $A \to I$ vào một vật nội xạ.
+:::
+
+::: lean def:resl-enough
 :::
 
 Các môđun trên một vành có cả hai: mỗi môđun là một thương của một môđun tự do, và nó nhúng vào một môđun nội xạ (@thm:injf-enough-injectives). Trong phạm trù các nhóm abel hữu hạn chỉ $0$ là xạ ảnh (@exr:resl-finite-groups), và theo đối ngẫu $\operatorname{Hom}(-, \mathbb{Q}/\mathbb{Z})$ chỉ $0$ là nội xạ. @sec:resl-enough-injectives tìm ra một phạm trù có đủ vật nội xạ nhưng có quá ít vật xạ ảnh.
@@ -31,6 +37,9 @@ Cho $M$ là một vật của $\mathcal{A}$, đọc như một phức với $M$ 
 2. Một **giải thức nội xạ** của $M$ là một phức $I$ các vật nội xạ với $I^i = 0$ với $i < 0$, và một tựa đẳng cấu $\eta\colon M \to I$.
 
 Một giải thức có *độ dài* không quá $n$ khi các số hạng $P^{-i}$, hay $I^i$, của nó bằng $0$ với $i > n$.
+:::
+
+::: lean def:resl-resolution
 :::
 
 Ta viết $P_n = P^{-n}$ cho các số hạng của một giải thức xạ ảnh, như A6, và $d_n\colon P_n \to P_{n-1}$ cho các ánh xạ của nó. Cấu xạ $\varepsilon$ là một tựa đẳng cấu đúng khi dãy
@@ -56,6 +65,9 @@ Cho $F\colon \mathcal{A} \to \mathcal{B}$ và $G\colon \mathcal{B} \to \mathcal{
 
 ::: proof
 Cho $F$ là khớp, cho $J$ là nội xạ trong $\mathcal{B}$, cho $f\colon A \to A'$ là đơn cấu và $x\colon A \to G(J)$. Theo phép liên hợp, $x$ ứng với một cấu xạ $x'\colon F(A) \to J$. Cấu xạ $F(f)$ là đơn cấu, nên $x' = y'F(f)$ với một $y'\colon F(A') \to J$ nào đó. Cho $y\colon A' \to G(J)$ ứng với $y'$. Phép liên hợp tự nhiên theo $A$, nên $yf$ ứng với $y'F(f) = x'$. Do đó $yf = x$. Phần 2 là khẳng định đối ngẫu.
+:::
+
+::: lean prop:resl-adjoint
 :::
 
 ::: example ex:resl-adjoints (Ba cách dùng)

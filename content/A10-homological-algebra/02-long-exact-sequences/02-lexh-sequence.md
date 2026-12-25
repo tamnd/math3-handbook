@@ -18,6 +18,9 @@ $$ \begin{array}{ccccccccc} & & A^i/B^i(A) & \to & B^i/B^i(B) & \to & C^i/B^i(C)
 It commutes, since $f$ and $g$ are morphisms of complexes. The upper row consists of the cokernels of the three morphisms $d^{i-1}$, and the lower row of the kernels of the three morphisms $d^{i+1}$. So the rows are exact, by the two ends of @eq:chcx-snake for the differentials $d^{i-1}$ and $d^{i+1}$ of the given sequence. Here the upper row ends in $0$ because $g$ is epi in degree $i$, and the lower row begins with $0$ because $f$ is mono in degree $i + 1$. Now @thm:chcx-snake for @eq:lexh-diagram gives the part of @eq:lexh-long-exact from $H^i(A)$ to $H^{i+1}(C)$ and its exactness. The parts for $i$ and for $i + 1$ overlap in three terms, with the same morphisms between them. Every term of @eq:lexh-long-exact is an inner term of one of these parts.
 :::
 
+::: lean thm:lexh-long-exact
+:::
+
 ## The formula for the connecting morphism
 
 To compute, we need $\delta$ in terms of cocycles. A morphism $c\colon X \to C^i$ with $dc = 0$ has a class $[c]\colon X \to H^i(C)$. After a cover every morphism $X \to H^i(C)$ is of this form, since $Z^i(C) \to H^i(C)$ is epi.
@@ -54,6 +57,9 @@ For $\delta$, take $c = 1$ in $C^0$. It lifts to $b = 1$ in $\mathbb{Z}/4$, then
 Let $(\alpha, \beta, \gamma)$ be a morphism from a short exact sequence $0 \to A \to B \to C \to 0$ of complexes to a second one, $0 \to A' \to B' \to C' \to 0$. Then
 $$ \delta' H^i(\gamma) = H^{i+1}(\alpha)\, \delta , $$
 so the two long exact sequences and the three families $H(\alpha)$, $H(\beta)$, $H(\gamma)$ form a commutative diagram.
+:::
+
+::: lean prop:lexh-natural
 :::
 
 @exr:lexh-natural asks for the proof. With the five lemma (@thm:chcx-five) it gives a rule that we use often: if two of $\alpha$, $\beta$ and $\gamma$ are quasi-isomorphisms, so is the third (@exr:lexh-two-of-three).

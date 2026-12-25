@@ -14,6 +14,9 @@ $$ \ker a \xrightarrow{\ f\ } \ker b \xrightarrow{\ g\ } \ker c \xrightarrow{\ \
 is exact. If $f$ is one to one, so is $\ker a \to \ker b$. If $g'$ is onto, so is $\operatorname{coker} b \to \operatorname{coker} c$.
 :::
 
+::: lean thm:exsq-snake
+:::
+
 For short exact rows both extra conditions hold, and @eq:exsq-snake becomes an exact sequence of six terms with $0$ at each end. @fig:exsq-opening draws the sequence as a snake that runs along the kernels, turns down through the diagram, and runs along the cokernels.
 
 ## The connecting homomorphism
@@ -64,6 +67,9 @@ Input: finite abelian groups $A, B, C, A', B', C'$, written as sums of cyclic gr
 2. List the kernels of $a$, $b$, $c$ by testing each element, and list the cokernels by the least element of each coset of the image.
 3. For each $z \in \ker c$, search $B$ for $y$ with $g(y) = z$, and search $A'$ for $x$ with $f'(x) = b(y)$. Let $\delta(z)$ be the least element of $x + \operatorname{im} a$.
 4. Check exactness at each of the six terms.
+:::
+
+::: lean alg:exsq-snake
 :::
 
 The loop of step 3 in `examples/A6/exact`:

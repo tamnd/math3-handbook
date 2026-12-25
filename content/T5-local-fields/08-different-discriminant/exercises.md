@@ -109,6 +109,9 @@ example (L : Type*) [Field L] [NumberField L] (x : 𝓞 L)
 ```
 :::
 
+::: lean exr:ldif-lean-gaussian
+:::
+
 ## Talk about it
 
 - Two students computed the discriminant of the same cubic field. One used an integral basis, and the other one used the completions. What does each of them know at the end that the other one does not know?

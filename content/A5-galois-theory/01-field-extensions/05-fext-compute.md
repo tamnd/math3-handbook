@@ -86,6 +86,9 @@ Let $L/K$ be a finite extension and $\alpha \in L$. Then $\alpha$ is algebraic o
 For $f \in K[x]$, the operator $f(\mu_\alpha)$ is $\mu_{f(\alpha)}$, since $\mu_\alpha^k = \mu_{\alpha^k}$ and the map $\beta \mapsto \mu_\beta$ is $K$-linear. Now $\mu_{f(\alpha)}$ sends $1$ to $f(\alpha)$, so it is zero exactly when $f(\alpha) = 0$. So the polynomials that kill the operator are those with the root $\alpha$. The operator has a nonzero minimal polynomial because $L$ has finite dimension, so $\alpha$ is algebraic and the two monic generators agree. On $K(\alpha)$, the vector $1$ has the images $\alpha, \alpha^2, \dots$ under $\mu_\alpha$, so $1$ generates $K(\alpha)$ as a cyclic subspace, and the matrix in the basis $1, \alpha, \dots, \alpha^{n-1}$ is $C(m_\alpha)$ by A2, @thm:rcf-cyclic-companion.
 :::
 
+::: lean prop:fext-operator-minpoly
+:::
+
 For $\theta = \sqrt[3]{2}$, the images of $1, \theta, \theta^2$ are $\theta, \theta^2, 2$ (@fig:fext-companion), so
 $$ \mu_\theta = \begin{pmatrix} 0 & 0 & 2 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \qquad \det(xI - \mu_\theta) = x^3 - 2 . $$
 
@@ -97,6 +100,9 @@ Multiplication by $\theta = \sqrt[3]{2}$ on the basis $1, \theta, \theta^2$ of $
 
 ::: definition def:fext-norm-trace (Field norm and field trace)
 Let $L/K$ be a finite extension and $\beta \in L$. The **field norm** of $\beta$ is $N_{L/K}(\beta) = \det \mu_\beta$, and the **field trace** of $\beta$ is $\operatorname{Tr}_{L/K}(\beta) = \operatorname{tr} \mu_\beta$. We also call $N_{L/K}$ the norm from $L$ to $K$.
+:::
+
+::: lean def:fext-norm-trace
 :::
 
 The determinant and the trace do not depend on the basis, so the norm and the trace are well defined, and they lie in $K$. When the fields are clear we write $N$ and $\operatorname{Tr}$.
@@ -115,6 +121,9 @@ Let $L/K$ be a finite extension of degree $n$, let $\beta, \gamma \in L$ and $c 
 2. $\mu_c$ is $c$ times the identity of a space of dimension $n$.
 3. If $\beta \neq 0$, then $\mu_{\beta^{-1}}$ is an inverse of $\mu_\beta$, so $\det \mu_\beta \neq 0$. And $\mu_0 = 0$.
 4. By @prop:fext-operator-minpoly, the characteristic polynomial $\det(xI - \mu_\alpha)$ is $m_\alpha$. Its constant term is $\det(-\mu_\alpha) = (-1)^n N(\alpha)$, and its coefficient of $x^{n-1}$ is $-\operatorname{tr} \mu_\alpha$.
+:::
+
+::: lean prop:fext-norm-multiplicative
 :::
 
 ::: example ex:fext-norms (Norms and traces)

@@ -1,7 +1,7 @@
 ---
 title: "Tích phân Fourier và chuỗi Fourier"
 source: content/N13-harmonic-analysis/03-hilbert-transform/06-hht-fourier.md
-source_hash: "fe1b35c8"
+source_hash: "ebf5439b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\mathbb{T} = \mathbb{R} / \mathbb{Z}$ với độ đo Lebesgue trên $[0, 1
 ::: definition def:hht-conjugate (Hàm liên hợp tuần hoàn)
 **Hàm liên hợp tuần hoàn** của $f \in L^2(\mathbb{T})$ là hàm $\tilde f \in L^2(\mathbb{T})$ với
 $$ c_k(\tilde f) = -i \operatorname{sgn}(k) \, c_k(f) \qquad (k \in \mathbb{Z}) . $$ {#eq:hht-conjugate}
+:::
+
+::: lean def:hht-conjugate
 :::
 
 Vậy hàm liên hợp của $\cos 2 \pi k x$ là $\sin 2 \pi k x$ với $k \ge 1$, và hàm liên hợp của một hằng số là $0$. Nếu $f$ là một đa thức lượng giác với $c_0(f) = 0$, được kéo dài với chu kỳ $1$, thì $\tilde f$ là $Hf$ theo nghĩa của @exr:hht-sine. @exr:hht-cotangent cho nhân $\cot \pi x$.

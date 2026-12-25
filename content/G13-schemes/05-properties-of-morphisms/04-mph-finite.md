@@ -24,6 +24,9 @@ Let $f : X \to Y$ be a morphism of schemes.
 3. $f$ is a **quasi-finite morphism** if it is of finite type and each fibre has finitely many points.
 :::
 
+::: lean def:mph-finite
+:::
+
 In G7 a [[finite-morphism|finite morphism]] is a morphism of varieties with the same condition on affine open sets (@def:vdim-finite). The equivalence of @thm:schm-varieties carries one notion to the other.
 
 ::: pitfall pit:mph-finite-words (Finite and of finite type)
@@ -46,6 +49,9 @@ In G7 a [[finite-morphism|finite morphism]] is a morphism of varieties with the 
 3. This is @prop:intx-tower for algebras: a finite algebra is integral, and an integral algebra with finitely many generators is finite. You prove it in Lean in @exr:mph-lean.
 :::
 
+::: lean prop:mph-finite-local
+:::
+
 ::: proposition prop:mph-finite-closed (Finite morphisms are closed with finite fibres)
 Let $f : X \to Y$ be a morphism of schemes.
 
@@ -56,6 +62,9 @@ Let $f : X \to Y$ be a morphism of schemes.
 ::: proof
 1. A subset of $Y$ is closed when its intersection with each member of an open cover is closed there. So let $Y = \operatorname{Spec} A$, $X = \operatorname{Spec} B$ and $Z = V(J)$. Let $I$ be the preimage of $J$ in $A$. Then $A/I \to B/J$ is injective, and $B/J$ is integral over $A/I$. By @thm:intx-lying-over each prime of $A$ that contains $I$ is the preimage of a prime of $B$ that contains $J$. So $f(Z) = V(I)$, a closed set.
 2. A finite algebra is of finite type. Let $y \in V$ and $B = \mathcal{O}_X(f^{-1}(V))$. The fibre is $\operatorname{Spec} F$ with $F = B \otimes \kappa(y)$, a vector space over $\kappa(y)$ of dimension at most $n$. For a prime $\mathfrak{q}$ of $F$ the domain $F/\mathfrak{q}$ is integral over the field $\kappa(y)$, so it is a field by @prop:intx-field. So all primes are maximal, and all points are closed. If $\mathfrak{q}_1, \dots, \mathfrak{q}_r$ are different maximal ideals, then $F \to F/\mathfrak{q}_1 \times \dots \times F/\mathfrak{q}_r$ is surjective by @thm:rcrt-crt. The right side has dimension at least $r$, so $r \le n$.
+:::
+
+::: lean prop:mph-finite-closed
 :::
 
 The base change of a finite morphism is finite, so the image of a closed set remains closed after every base change. Chapter 6 gives this property a name and builds the notion of a proper morphism on it.

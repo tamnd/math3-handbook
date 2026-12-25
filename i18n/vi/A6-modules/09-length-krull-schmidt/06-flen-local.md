@@ -1,7 +1,7 @@
 ---
 title: Vành địa phương
 source: content/A6-modules/09-length-krull-schmidt/06-flen-local.md
-source_hash: "dd640dcb"
+source_hash: "a3d0e798"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một phần tử khả nghịch của một vành có nghịch đảo ở cả 
 
 ::: definition def:flen-local-ring (Vành địa phương)
 Một vành $R \neq 0$ là một **vành địa phương** khi tổng của hai phần tử không khả nghịch của $R$ là một phần tử không khả nghịch.
+:::
+
+::: lean def:flen-local-ring
 :::
 
 ::: figure fig:flen-local {fig=a6-flen-local width=0.85}

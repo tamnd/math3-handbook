@@ -1,7 +1,7 @@
 ---
 title: "Các nhân và giá trị biên"
 source: content/N13-harmonic-analysis/01-maximal-function/08-hmx-kernels.md
-source_hash: "6e57b9f7"
+source_hash: "1561b558"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,10 @@ $$ P_t(x) = c_n \frac{t}{(t^2 + |x|^2)^{(n+1)/2}} , \qquad c_n = \frac{\Gamma\bi
 Với $1 \le p \le \infty$ và $f \in L^p(\mathbb{R}^n)$, mở rộng Poisson của $f$ là $u(x, t) = P_t * f(x)$.
 :::
 
-::: proposition prop:hmx-poisson (Các tính chất của nhân Poisson)
+::: lean def:hmx-poisson
+:::
+
+::: proposition prop:hmx-poisson (Các tính chất của nhân Poisson) {lean="none: thư viện này chỉ có tính dương của nhân"}
 1. Ta có $P_t > 0$, $\int P_t \, dx = 1$, và $\hat{P_t}(\xi) = e^{-2\pi t |\xi|}$.
 2. Với $f \in L^p(\mathbb{R}^n)$, $1 \le p \le \infty$, hàm $u$ điều hòa trong $\mathbb{R}^{n+1}_+$.
 3. Với $f \in L^p(\mathbb{R}^n)$, $\sup_{t > 0} |u(x, t)| \le Mf(x)$ với mỗi $x$.

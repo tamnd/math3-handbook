@@ -42,10 +42,10 @@ RATIO = [ERR[m][4] / ERR[m][5] for m in ("euler", "heun", "rk4")]
 assert [round(r, 2) for r in RATIO] == [1.99, 3.99, 15.96], RATIO
 
 LX = [math.log10(1 / n) for n in NS]
-ALT = ("Three rows of six points on logarithmic axes, error against step. The points of Euler's method lie on a "
-       "line of slope 1, from about 0.1 down to 0.004. The points of Heun's method lie on a line of slope 2, from "
-       "0.004 down to 0.000004. The points of the Runge-Kutta method lie on a line of slope 4, from 0.000002 "
-       "down to about 10 to the power -11.")
+ALT = ("Three rows of six points on logarithmic axes, error against step. The points of Euler's method lie on a line "
+       "of slope 1, from about 0.1 down to 0.004. The points of Heun's method lie on a line of slope 2, from 0.004 "
+       "down to 0.000004. The points of the Runge-Kutta method lie on a line of slope 4, from 0.000002 down to about "
+       "2 times 10 to the power -12.")
 H_IN = 2.5
 
 

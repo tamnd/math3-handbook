@@ -1,7 +1,7 @@
 ---
 title: "Đa giác Newton"
 source: content/T5-local-fields/05-extensions/05-lext-newton-polygon.md
-source_hash: "069f9152"
+source_hash: "133797f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ta có thể đọc được độ lớn của các nghiệm của $g(x)$ từ �
 
 ::: definition def:lext-newton-polygon (Đa giác Newton)
 **Đa giác Newton** của $g(x)$ là biên dưới của bao lồi của các điểm $(i, v(a_i))$ với $a_i \neq 0$. Nó là đồ thị của hàm lồi lớn nhất $h$ trên $[0, n]$ thỏa mãn $h(i) \leq v(a_i)$ với mọi $i$. Các *cạnh* của nó là các đoạn thẳng cực đại của đồ thị. Mỗi cạnh có một *hệ số góc* và một *độ dài*, tức là độ dài của hình chiếu của nó lên trục hoành.
+:::
+
+::: lean def:lext-newton-polygon
 :::
 
 Các hệ số góc tăng từ trái sang phải, và tổng các độ dài bằng $n$. Các đầu mút của các cạnh được gọi là các *đỉnh*. Mỗi đỉnh là một trong các điểm $(i, v(a_i))$.

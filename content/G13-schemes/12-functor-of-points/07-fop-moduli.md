@@ -68,6 +68,9 @@ What went wrong? A line bundle has automorphisms, the units. We can glue trivial
 Let $F$ be a functor that sends a scheme $T$ to the set of the isomorphism classes of families over $T$ of some kind of objects. A scheme $M$ with an isomorphism $h_M \cong F$ is a **fine moduli space** for these objects. The family over $M$ that belongs to $\operatorname{id}_M$ is the *universal family*.
 :::
 
+::: lean def:fop-moduli
+:::
+
 By the Yoneda lemma each family over $T$ is the pullback of the universal family along exactly one morphism $T \to M$. Grassmannians, projective spaces and Hilbert schemes are fine moduli spaces. Their objects are subobjects of a fixed object, or quotients, and such objects have no automorphisms.
 
 ::: example ex:fop-no-moduli (Curves of genus 0)

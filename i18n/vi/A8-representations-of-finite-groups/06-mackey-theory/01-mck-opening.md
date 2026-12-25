@@ -1,7 +1,7 @@
 ---
 title: "Lớp kép"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/01-mck-opening.md
-source_hash: "a82f0b33"
+source_hash: "06e57239"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Trong suốt chương, $G$ là một nhóm hữu hạn, $H$ và $K$ là các nh�
 Cho $H$ và $K$ là các nhóm con của $G$, và cho $g \in G$. **Lớp kép** của $g$ là tập
 $$ HgK = \{hgk : h \in H, \ k \in K\}. $$
 Tập tất cả các lớp kép được viết là $H \backslash G / K$.
+:::
+
+::: lean def:mck-double-coset
 :::
 
 Nhóm $H \times K$ tác động lên $G$ bởi $(h, k) \cdot g = hgk^{-1}$, và quỹ đạo của $g$ là $HgK$. Vậy hai lớp kép hoặc bằng nhau hoặc rời nhau, và $G$ là hợp rời của chúng. Một tập $S \subseteq G$ gặp mỗi lớp kép đúng một lần là một hệ đại diện, và $G = \bigsqcup_{s \in S} HsK$. Nếu $H = 1$, các lớp kép là các lớp kề trái $gK$. Nếu $K = 1$, chúng là các lớp kề phải $Hg$.

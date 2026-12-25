@@ -16,6 +16,9 @@ and $i$ is a homeomorphism onto the set $f^{-1}(y)$ with the topology of a subse
 By @thm:lclz-fibre the map $i$ is a bijection onto $f^{-1}(y)$. We have to compare the topologies. The ring $F = B \otimes_A \kappa(y)$ arises from $B$ in two steps. The field $\kappa(y)$ is the localization of $A/\mathfrak{p}$ at the nonzero elements. So $F$ is the localization of $C = B/\mathfrak{p}B$ at the image of $A \setminus \mathfrak{p}$. By @prop:prsp-functorial $\operatorname{Spec} C \to \operatorname{Spec} B$ is a homeomorphism onto a closed subset. For the second step let $j : \operatorname{Spec} F \to \operatorname{Spec} C$. The basic open set $D(c/s)$ of $\operatorname{Spec} F$ is $D(c/1) = j^{-1}(D(c))$. So each open set of $\operatorname{Spec} F$ is the preimage of an open set, and the injective continuous map $j$ is a homeomorphism onto its image. If $\mathfrak{p}$ is maximal, then $\kappa(y) = A/\mathfrak{p}$ and $F = B/\mathfrak{p}B$.
 :::
 
+::: lean prop:aff-fibre
+:::
+
 In this chapter the *fibre* of $f$ over $y$ is the affine scheme $\operatorname{Spec}(B \otimes_A \kappa(y))$. A point $x$ in the fibre has the same residue field in the fibre and in $\operatorname{Spec} B$. The reason is that a quotient by an ideal inside $\mathfrak{p}_x$ and a localization at elements outside $\mathfrak{p}_x$ do not change $\kappa(x)$. But the ring of the fibre can have nonzero nilpotent elements also when $B$ has none.
 
 For $A = \mathbb{Z}$ and $B = \mathbb{Z}[x]$ the fibre over $(p)$ is $\operatorname{Spec}\mathbb{F}_p[x]$, and over $(0)$ it is $\operatorname{Spec}\mathbb{Q}[x]$. For $B = \mathbb{Z}[x]/(F)$ the fibre over $(p)$ is $\operatorname{Spec}\mathbb{F}_p[x]/(\bar F)$.

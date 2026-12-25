@@ -19,6 +19,9 @@ $$ E_{r+1}^{p,q} \cong \ker\left( d_r\colon E_r^{p,q} \to E_r^{p+r,\,q-r+1} \rig
 A *morphism* $f\colon E \to E'$ of spectral sequences is a family of morphisms $f_r\colon E_r^{p,q} \to E_r'^{p,q}$ that commute with the $d_r$, such that $f_{r+1}$ is the morphism that $f_r$ induces on cohomology.
 :::
 
+::: lean def:spsq-spectral-sequence
+:::
+
 So $d_r$ goes $r$ steps to the right and $r - 1$ steps down, and it raises the total degree by $1$. @fig:spsq-arrows shows the first four pages. A page with its differential determines the next page, but not the next differential. The differentials are new information on each page, and they are the difficult part. The isomorphisms in part 3 belong to the data, and we use them as equalities.
 
 ::: figure fig:spsq-arrows {fig=a10-spsq-arrows width=0.95}

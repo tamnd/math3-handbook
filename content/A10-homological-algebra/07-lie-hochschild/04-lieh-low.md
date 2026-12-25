@@ -30,7 +30,7 @@ as in @fig:lieh-extension.
 An extension as a strip over $\mathfrak{g}$. The section $s$ picks one point over each point of $\mathfrak{g}$. The bracket of $s(x)$ and $s(y)$ lies over $[x, y]$, and $f(x, y)$ is its distance from $s([x, y])$ in the direction of $M$.
 :::
 
-::: theorem thm:lieh-extensions (Abelian extensions and $H^2$)
+::: theorem thm:lieh-extensions (Abelian extensions and $H^2$) {lean="none: Mathlib has no bijection between the extensions of Lie algebras and the second cohomology"}
 Let $M$ be a $\mathfrak{g}$-module. The map $\mathfrak{e} \mapsto [f]$ is a bijection from the equivalence classes of extensions of $\mathfrak{g}$ by $M$ with the action @eq:lieh-action equal to the given one, to $H^2(\mathfrak{g}, M)$. An extension splits exactly when its class is $0$.
 :::
 

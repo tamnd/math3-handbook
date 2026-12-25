@@ -88,3 +88,6 @@ theorem exp_add_of_commuting {n : Type*} [Fintype n] [DecidableEq n]
   sorry
 ```
 :::
+
+::: lean exr:gexp-lean
+:::

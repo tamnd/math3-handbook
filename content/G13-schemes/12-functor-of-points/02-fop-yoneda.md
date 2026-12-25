@@ -12,6 +12,9 @@ $$ h_X(T) = X(T) = \operatorname{Hom}_S(T, X) . $$ {#eq:fop-points}
 It sends an $S$-morphism $g : T' \to T$ to the map $X(T) \to X(T')$, $s \mapsto s \circ g$.
 :::
 
+::: lean def:fop-points
+:::
+
 For $S = \operatorname{Spec} k$ with a ring $k$ we also use the values $X(A) = X(\operatorname{Spec} A)$ for $k$-algebras $A$. A homomorphism $A \to B$ gives a morphism $\operatorname{Spec} B \to \operatorname{Spec} A$ and hence a map $X(A) \to X(B)$. So on rings the functor is covariant. One convention holds in the whole chapter: functors on schemes are contravariant, functors on rings are covariant, and for the same $X$ they differ only by $\operatorname{Spec}$.
 
 ::: example ex:fop-vectors (Vectors, units and matrices)

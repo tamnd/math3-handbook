@@ -1,7 +1,7 @@
 ---
 title: "Vành hoàn chỉnh"
 source: content/T5-local-fields/09-witt-vectors/05-lwit-perfect.md
-source_hash: "a2781c29"
+source_hash: "ee23c49c"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ $$ \sum_{i = 0}^{n} p^i\,\tau(x_i^{1/p^n})^{p^{n - i}} = \sum_{i = 0}^{n} p^i\,\
 Một đồng cấu $h$ giữa các vành hoàn chỉnh có đặc số $p$ và đồng cấu nâng $H = W(h)$ của nó. Các ánh xạ dọc là các phép rút gọn modulo $p$, $x \mapsto x_0$. Mũi tên nét đứt là đồng cấu vành duy nhất làm cho hình vuông giao hoán.
 :::
 
-::: corollary cor:lwit-unramified (Các trường hữu hạn)
+::: corollary cor:lwit-unramified (Các trường hữu hạn) {lean="none: thư viện này chỉ có trường nguyên tố, chưa có các trường hữu hạn khác"}
 1. Ta có $W(\mathbb{F}_p) \cong \mathbb{Z}_p$ và $W_n(\mathbb{F}_p) \cong \mathbb{Z}/p^n$.
 2. Đặt $q = p^f$, và gọi $K_f$ là mở rộng không phân nhánh bậc $f$ của $\mathbb{Q}_p$. Khi đó $W(\mathbb{F}_q) \cong \mathcal{O}_{K_f}$. Đẳng cấu này biến $[a]$ thành đại diện Teichmüller của $a$, và biến $F$ thành phần tử sinh $\varphi$ của $\operatorname{Gal}(K_f/\mathbb{Q}_p)$ trong @cor:lunr-each-degree.
 :::
@@ -81,7 +81,7 @@ Theo @ex:lcdv-digits-of-two, số $2 \in \mathbb{Z}_5$ có các chữ số Teich
 Trên $\mathbb{F}_4$, các chữ số và các thành phần khác nhau. Theo @ex:lwit-first-carries, phần tử $1 + \omega \in \mathbb{Z}_2[\omega]$ có các chữ số $a_0 = \omega^2$ và $a_1 = \omega^2$. Các thành phần của nó là $x_0 = \omega^2$ và $x_1 = a_1^2 = \omega$. Đa thức $S_1$ cho cùng kết quả: với $(1, 0) + (\omega, 0)$, giá trị của nó là $-1 \cdot \omega = \omega$.
 :::
 
-::: corollary cor:lwit-dvr (Các trường hoàn chỉnh)
+::: corollary cor:lwit-dvr (Các trường hoàn chỉnh) {lean="none: thư viện này chưa phát biểu tính đầy đủ, trường thặng dư và tính duy nhất"}
 Cho $k$ là một trường hoàn chỉnh có đặc số $p$. Khi đó $W(k)$ là một [[discrete-valuation-ring|vành định giá rời rạc]] đầy đủ có đặc số $0$, với phần tử đơn trị hóa $p$ và trường thặng dư $k$. Với mỗi vành $B$ khác như vậy, có đúng một đẳng cấu từ $B$ đến $W(k)$ cảm sinh ánh xạ đồng nhất trên $k$.
 :::
 

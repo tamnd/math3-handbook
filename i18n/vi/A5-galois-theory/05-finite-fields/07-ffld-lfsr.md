@@ -1,7 +1,7 @@
 ---
 title: Thanh ghi dịch và trường có 256 phần tử
 source: content/A5-galois-theory/05-finite-fields/07-ffld-lfsr.md
-source_hash: "00db5cd7"
+source_hash: "4eaa5d71"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Các trường hữu hạn được dựng sẵn trong phần cứng. Một hàn
 ::: definition def:ffld-lfsr (Thanh ghi dịch phản hồi tuyến tính)
 Cho $f = x^n + c_{n-1}x^{n-1} + \dots + c_1x + c_0 \in \mathbb{F}_2[x]$. **Thanh ghi dịch phản hồi tuyến tính** với đa thức phản hồi $f$ có $n$ ô $s_0, \dots, s_{n-1}$, mỗi ô chứa một bit. Một bước thay trạng thái $(s_0, \dots, s_{n-1})$ bởi
 $$ (c_0s_{n-1},\ s_0 + c_1s_{n-1},\ s_1 + c_2s_{n-1},\ \dots,\ s_{n-2} + c_{n-1}s_{n-1}) . $$
+:::
+
+::: lean def:ffld-lfsr
 :::
 
 Mỗi bit dịch lên một ô, và bit rời khỏi ô trên cùng được cộng vào các ô $i$ có $c_i = 1$. Trong phần cứng, đây là một hàng mạch lật (flip-flop) và vài cổng XOR.

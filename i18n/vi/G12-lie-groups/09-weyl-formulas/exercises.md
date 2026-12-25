@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/09-weyl-formulas/exercises.md
-source_hash: "2135c477"
+source_hash: "3595a1f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,4 +96,7 @@ import Mathlib.Algebra.Group.Nat.Even
 example (a b : ℕ) : Even ((a + 1) * (b + 1) * (a + b + 2)) := by
   sorry
 ```
+:::
+
+::: lean exr:wint-even
 :::

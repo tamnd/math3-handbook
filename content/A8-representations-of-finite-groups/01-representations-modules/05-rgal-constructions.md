@@ -10,6 +10,9 @@ The constructions of linear algebra make new representations from old ones. Let 
 The **dual representation** of $V$ is the dual space $V^{*} = \operatorname{Hom}(V, k)$ with $(\rho^{*}(g)\alpha)(v) = \alpha(\rho(g^{-1})v)$.
 :::
 
+::: lean def:rgal-dual
+:::
+
 The inverse is needed for the order of products: $\rho^{*}(g)\rho^{*}(h)\alpha$ sends $v$ to $\alpha(\rho(h^{-1})\rho(g^{-1})v) = \alpha(\rho((gh)^{-1})v)$, so $\rho^{*}(g)\rho^{*}(h) = \rho^{*}(gh)$. As a vector space $V^{*}$ is the dual module of A6, @def:hadj-dual-module, over the field $k$. In the dual basis $e_1^{*}, \dots, e_n^{*}$, the matrix of $\rho^{*}(g)$ is $\rho(g^{-1})^{\mathsf{T}}$. Indeed, $(\rho^{*}(g)e_j^{*})(e_i) = e_j^{*}(\rho(g^{-1})e_i)$ is the entry $(j, i)$ of $\rho(g^{-1})$.
 
 The representation $g \mapsto \omega$ of $C_3$ has the dual $g \mapsto \omega^{-1} = \omega^2$, which is not equivalent to it (@fig:rgal-dual). The real plane of the rotation through $120^\circ$ is equal to its dual, since a rotation matrix $R$ has $(R^{-1})^{\mathsf{T}} = R$.
@@ -22,6 +25,9 @@ A representation of $C_3$ and its dual. On the left the generator acts on $\math
 
 ::: definition def:rgal-tensor (Tensor product of representations)
 The **tensor product of representations** $V$ and $W$ is $V \otimes W$ with $g(v \otimes w) = \rho(g)v \otimes \sigma(g)w$. In bases, the matrix of $g$ is the Kronecker product $\rho(g) \otimes \sigma(g)$ (A2, @def:tp-kronecker).
+:::
+
+::: lean def:rgal-tensor
 :::
 
 It is a representation, since $(A \otimes B)(C \otimes D) = AC \otimes BD$. Its degree is $\dim V \cdot \dim W$, and its trace at $g$ is $\operatorname{tr}\rho(g) \cdot \operatorname{tr}\sigma(g)$, since the diagonal blocks of $A \otimes B$ are $a_{ii}B$. For example, the sign representation of $S_3$ tensored with the plane of the triangle has the matrices $\operatorname{sgn}(g)\rho(g)$.
@@ -37,6 +43,9 @@ The map $\Phi: V^{*} \otimes W \to \operatorname{Hom}(V, W)$ with $\Phi(\alpha \
 ::: proof
 By A2, @thm:tp-hom, $\Phi$ is a linear isomorphism. It remains to show that it is an intertwining map, and it is enough to check this on the tensors $\alpha \otimes w$, which span $V^{*} \otimes W$. For $v \in V$,
 $$ \Phi\bigl(g(\alpha \otimes w)\bigr)(v) = \alpha(\rho(g^{-1})v)\,\sigma(g)w = \sigma(g)\bigl(\Phi(\alpha \otimes w)(\rho(g^{-1})v)\bigr) = \bigl(g\Phi(\alpha \otimes w)\bigr)(v). $$
+:::
+
+::: lean prop:rgal-dual-tensor-hom
 :::
 
 ## The two squares

@@ -6,7 +6,7 @@ title: Two exact sequences
 
 A chain of rings $A \to B \to C$ gives three modules of differentials. How are they related? The first sequence below is the chain rule. The second one describes a closed subscheme.
 
-::: theorem thm:smo-sequences (Two exact sequences)
+::: theorem thm:smo-sequences (Two exact sequences) {lean="none: this library has only the first exact sequence"}
 Let $A \to B \to C$ be homomorphisms of rings.
 
 1. The sequence of $C$-modules
@@ -41,7 +41,7 @@ Still, $\omega \neq 0$. Otherwise $(3y, -2x) = c\,(-3x^2, 2y)$ for some $c \in B
 
 ## Localization and base change
 
-::: proposition prop:smo-base-change (Localization and base change)
+::: proposition prop:smo-base-change (Localization and base change) {lean="none: this library has the base change in part 3, but not the localizations in parts 1 and 2"}
 Let $A \to B$ be a homomorphism of rings.
 
 1. Let $T$ be a multiplicative subset of $B$. Then $T^{-1}\Omega_{B/A} \to \Omega_{T^{-1}B/A}$ is an isomorphism.

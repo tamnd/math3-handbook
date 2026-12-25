@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="214.4pt" height="162.07pt" viewBox="0 0 214.4 162.07">
 <!-- figure n4-lzn-stable-manifold from figs/N4/n4-lzn-stable-manifold.py, function stable_manifold; no label -->
-<metadata id="m3-figure">{"name": "n4-lzn-stable-manifold", "source": "figs/N4/n4-lzn-stable-manifold.py", "function": "stable_manifold", "labels": [], "sha256": "43a9cace901688f28692132fb89dbec1e4c5c6f580af8d02eeae6e3fd622a0b8", "alt": "The plane of x and y from -2 to 2 and -1.5 to 1.5. An open circle at the origin and filled dots at (1, 0) and (-1, 0). A solid accent curve comes into the origin from upper left and lower right after winding between the dots; a dashed accent curve leaves the origin to both sides and spirals into the two dots. Short muted dashed lines through the origin touch the two accent curves there. A few black curves spiral into the dots."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lzn-stable-manifold", "source": "figs/N4/n4-lzn-stable-manifold.py", "function": "stable_manifold", "labels": [], "sha256": "9a8a7373c242b0f27e0203da7a0be1a61362b5a4631df7fd7e10890807080deb", "alt": "The plane of x and y from -2 to 2 and -1.5 to 1.5. An open circle at the origin and filled dots at (1, 0) and (-1, 0). A solid accent curve comes into the origin from upper left and lower right after passing around the outside of the dots; a dashed accent curve leaves the origin to both sides and spirals into the two dots. Short muted dashed lines through the origin touch the two accent curves there. A few black curves spiral into the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

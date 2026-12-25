@@ -115,6 +115,9 @@ example (A B C M : Type*) [CommRing A] [CommRing B] [CommRing C] [Algebra A B] [
 ```
 :::
 
+::: lean exr:flm-lean
+:::
+
 ## Talk about it
 
 1. "A flat family is a family without surprises." Which surprises does flatness forbid, and which does it allow? Use $xy = t$, $tx = 1$ and the blow-up.

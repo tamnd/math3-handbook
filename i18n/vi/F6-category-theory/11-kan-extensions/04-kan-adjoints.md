@@ -1,7 +1,7 @@
 ---
 title: Các liên hợp như mở rộng Kan
 source: content/F6-category-theory/11-kan-extensions/04-kan-adjoints.md
-source_hash: "3f7dd0cc"
+source_hash: "a8225472"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ với đơn vị $\eta$ và đối đơn vị $\varepsilon$.
 
 ::: proof
 Cho $S \colon \mathcal{D} \to \mathcal{E}$ là một hàm tử, và cho $\alpha \colon A \Rightarrow S F$. Phép biến đổi $\beta$ với $\beta F \circ A \eta = \alpha$ là $\beta_Y = S(\varepsilon_Y) \circ \alpha_{G(Y)}$. Hai đẳng thức tam giác của @thm:adj-unit-counit chỉ ra rằng nó thỏa mãn @eq:kan-left và rằng nó là phép biến đổi duy nhất như vậy, và @exr:kan-prove-adjoints viết chi tiết điều này. Với $A = 1_{\mathcal{C}}$ đây là nửa thứ nhất của @eq:kan-adjoints. Nửa thứ hai là phát biểu đối ngẫu cho phép liên hợp $G^{\mathrm{op}} \dashv F^{\mathrm{op}}$.
+:::
+
+::: lean thm:kan-adjoints
 :::
 
 Một mở rộng Kan được mọi hàm tử $A$ bảo toàn, như trong định lý, được gọi là tuyệt đối. Một chiều đảo đúng cho nửa thứ hai của @eq:kan-adjoints. Một hàm tử $G \colon \mathcal{D} \to \mathcal{C}$ có liên hợp trái khi và chỉ khi $\operatorname{Ran}_G 1_{\mathcal{D}}$ tồn tại và $G$ bảo toàn nó, và khi đó liên hợp trái là $\operatorname{Ran}_G 1_{\mathcal{D}}$ [@maclane1998, Section X.7].

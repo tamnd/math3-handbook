@@ -10,6 +10,9 @@ The number $e$ is transcendental, and so is $e^2$. But the two are tied by the e
 Let $L/K$ be an extension. Elements $t_1, \dots, t_n \in L$ are **algebraically independent** over $K$ when the only polynomial $f \in K[x_1, \dots, x_n]$ with $f(t_1, \dots, t_n) = 0$ is $f = 0$. Otherwise they are algebraically dependent. A subset $S \subseteq L$ is algebraically independent when every finite list of distinct elements of $S$ is.
 :::
 
+::: lean def:aclo-independent
+:::
+
 Equivalently, the homomorphism $K[x_1, \dots, x_n] \to L$ with $x_i \mapsto t_i$ is injective. Then it is an isomorphism onto $K[t_1, \dots, t_n]$, and it extends to an isomorphism of the fields of fractions
 $$ K(x_1, \dots, x_n) \cong K(t_1, \dots, t_n) . $$
 So algebraically independent elements behave exactly like variables. For one element, algebraically independent means transcendental, and the isomorphism is @prop:fext-transcendental.
@@ -36,6 +39,9 @@ Suppose that $t$ is algebraic over $K(S)$, with $h(t) = 0$ for some nonzero $h \
 Conversely, suppose that $f(s_1, \dots, s_m, t) = 0$ for a nonzero $f$ and distinct $s_i \in S$. Write $f = \sum_j g_j(x_1, \dots, x_m)\,x^j$ with some $g_j \neq 0$. Since $S$ is independent, $g_j(s_1, \dots, s_m) \neq 0$. So $h = \sum_j g_j(s_1, \dots, s_m)\,x^j$ is a nonzero polynomial in $K(S)[x]$ with $h(t) = 0$. So $t$ is algebraic over $K(S)$.
 :::
 
+::: lean lem:aclo-adjoin
+:::
+
 The lemma gives a test that works one element at a time. The list $x$, $x^2$ fails at the second step, since $x^2$ is algebraic over $\mathbb{Q}(x)$. The list $x$, $\sqrt{x^2 + y^2}$ of @ex:aclo-independent passes: $\sqrt{x^2 + y^2}$ is transcendental over $\mathbb{Q}(x)$, since otherwise $y$ would be algebraic over $\mathbb{Q}(x)$.
 
 ## The exchange lemma
@@ -50,6 +56,9 @@ Let $S \subseteq L$, let $s \in S$, and let $S' = S \setminus \{s\}$. Suppose th
 Since $t$ is algebraic over $K(S') (s)$, there is a nonzero polynomial $F(y, x)$ with coefficients in $K(S')$, such that $F(s, t) = 0$. Clear the denominators of the coefficients that are rational functions of $s$, so that $F$ is a polynomial in $y$ and $x$ over $K(S')$. Write
 $$ F(y, x) = \sum_i h_i(x)\,y^i , \qquad h_i \in K(S')[x] . $$
 If $F$ did not involve $y$, then $F = h_0(x)$ would be a nonzero polynomial over $K(S')$ with $h_0(t) = 0$, and $t$ would be algebraic over $K(S')$. So some $h_i$ with $i \geq 1$ is nonzero. Then $h_i(t) \neq 0$, since $t$ is transcendental over $K(S')$. So $F(y, t)$ is a nonzero polynomial in $y$ over $K(S' \cup \{t\})$, and it vanishes at $y = s$.
+:::
+
+::: lean prop:aclo-exchange
 :::
 
 @fig:aclo-exchange shows one exchange that works and one that fails.

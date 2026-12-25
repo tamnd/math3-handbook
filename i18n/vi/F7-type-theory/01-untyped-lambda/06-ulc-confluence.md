@@ -1,7 +1,7 @@
 ---
 title: Tính hợp lưu
 source: content/F7-type-theory/01-untyped-lambda/06-ulc-confluence.md
-source_hash: "0f2d45ca"
+source_hash: "15e3e522"
 translator: agent
 reviewed_by: ""
 ---
@@ -221,6 +221,9 @@ Nếu $M \to_\eta N_1$ và $M \to_\eta N_2$, thì $N_1 = N_2$ hoặc có một $
 
 ::: proof
 Khẳng định thứ nhất là @exr:ulc-eta. Nó nói rằng quan hệ “$M \to_\eta N$ hoặc $M = N$” có tính chất kim cương. Không hoặc nhiều bước của quan hệ này cũng là không hoặc nhiều bước $\to_\eta$, nên @lem:ulc-tiling cho khẳng định thứ hai.
+:::
+
+::: lean prop:ulc-eta-confluent
 :::
 
 Quan hệ $\to_{\beta\eta}$ cũng hợp lưu. Chứng minh chỉ ra rằng $\twoheadrightarrow_\beta$ và $\twoheadrightarrow_\eta$ giao hoán, rồi ghép hai quan hệ hợp lưu đó lại; xem Barendregt [@barendregt1984, Chapter 3]. Vậy một hạng thức có nhiều nhất một dạng chuẩn tắc βη, và $M =_{\beta\eta} N$ khi và chỉ khi $M \twoheadrightarrow_{\beta\eta} P$ và $N \twoheadrightarrow_{\beta\eta} P$ với một $P$ nào đó.

@@ -47,9 +47,9 @@ assert [round(p[-1][1], 3) for p in POLYS] == [1.375, 1.559, 1.639, 1.636]
 assert round(SOL[-1][1], 3) == 1.633
 for p in POLYS:
     assert all(abs(q[1] - r[1]) <= 1.25 * (q[0] - r[0]) + 1e-12 for r, q in zip(p, p[1:]))
-ALT = ("Axes with t from 0 to 3 and y from 0 to 2. A smooth curve starts at height 1, dips to about 0.8 near t = 1 "
-       "and rises to about 1.63 at t = 3. Four broken lines start at the same point. The one with two segments is far "
-       "from the curve, and the ones with 4, 8 and 16 segments come closer and closer to it.")
+ALT = ("Axes with t from 0 to 3 and y from about -0.5 to 2. A smooth curve starts at height 1, dips to about 0.8 "
+       "near t = 0.6 and rises to about 1.63 at t = 3. Four broken lines start at the same point. The one with two "
+       "segments is far from the curve, and the ones with 4, 8 and 16 segments come closer and closer to it.")
 
 
 @figure("n3-asc-euler-polygons", size=(FULL * 0.62, 2.3), aspect="auto", alt=ALT)
@@ -60,5 +60,6 @@ def polygons(c):
         c.polyline(p, color=col, width=0.7)
         c.point(p[-1], r=1.1, color=col)
     c.curve(SOL, color="ink", width=1.0)
-    c.label(POLYS[0][-1], "m = 2", pos="right", size="scriptsize", color=COLS[0])
-    c.label(POLYS[2][-1], "m = 8", pos="right", size="scriptsize", color=COLS[2])
+    # the names stand in the order of the end points, with equal steps, since three of the ends nearly meet
+    for i, y in ((2, 1.81), (3, 1.66), (1, 1.51), (0, 1.36)):
+        c.label((3, y), f"m = {MS[i]}", pos="right", size="scriptsize", color=COLS[i], gap=4)

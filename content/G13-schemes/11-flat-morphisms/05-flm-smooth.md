@@ -47,6 +47,9 @@ $$ g = \sum_i p_i\Bigl( u_i - \sum_j a_{ij}v_j \Bigr) \in \mathfrak{p}J' . $$
 The ideal $J'$ is finitely generated over the local ring $R'$, and $\mathfrak{p}R'$ lies in the maximal ideal. So $J' = 0$ by Nakayama's lemma. Since $J$ is finitely generated, $J$ and $(f_1, \dots, f_r)$ agree after we invert one element $h \in P \setminus \mathfrak{q}$. So near $x$ the scheme $X$ is an open subscheme of $\operatorname{Spec} P/(f_1, \dots, f_r)$, and $f$ is smooth at $x$ of relative dimension $n - r$ by @lem:smo-minor.
 :::
 
+::: lean thm:flm-smooth
+:::
+
 For a base that is not Noetherian the theorem holds for morphisms that are locally of finite presentation [@grothendieck1967, Théorème 17.5.1].
 
 For relative dimension $0$ the theorem gives the definition of étale morphisms in many books: with $S$ and $f$ as above, $f$ is étale at $x$ exactly when it is flat and unramified at $x$. Indeed $\Omega_{X/S} \otimes \kappa(x)$ depends only on the fibre, and over a field unramified and étale are the same (@prop:smo-unramified).
@@ -58,7 +61,7 @@ For relative dimension $0$ the theorem gives the definition of étale morphisms 
 
 ## Consequences
 
-::: corollary cor:flm-smooth-locus (Where the fibres are smooth)
+::: corollary cor:flm-smooth-locus (Where the fibres are smooth) {lean="none: this library has not stated the parts on the smooth locus yet"}
 Let $S$ be locally Noetherian and $f : X \to S$ locally of finite type.
 
 1. If $f$ is smooth, then $f$ is flat, and it is open.

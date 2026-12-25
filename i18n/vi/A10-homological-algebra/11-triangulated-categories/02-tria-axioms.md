@@ -1,7 +1,7 @@
 ---
 title: "Các tiên đề"
 source: content/A10-homological-algebra/11-triangulated-categories/02-tria-axioms.md
-source_hash: "35221303"
+source_hash: "7605da6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ X \xrightarrow{u} Y \xrightarrow{i} P \xrightarrow{p} X[1], \qquad Y \xrighta
 Khi đó có $f\colon P \to R$ và $g\colon R \to Q$ với
 $$ fi = kv, \qquad rf = p, \qquad gk = j, \qquad qg = u[1]\,r , $$ {#eq:tria-octahedron}
 sao cho tam giác $P \xrightarrow{f} R \xrightarrow{g} Q \xrightarrow{i[1]q} P[1]$ là phân biệt.
+:::
+
+::: lean def:tria-triangulated
 :::
 
 TR4 là **tiên đề bát diện**. @fig:tria-triangle cho thấy một tam giác xoay theo TR2, và @fig:tria-fill cho thấy TR3.
@@ -51,6 +54,9 @@ Ba không gian con lồng nhau có số chiều $2$, $3$ và $5$. Mỗi hàng đ
 Trong một tam giác phân biệt, $vu = 0$, $wv = 0$ và $u[1]w = 0$.
 :::
 
+::: lean prop:tria-composites
+:::
+
 Chứng minh là @exr:tria-composites.
 
 ::: proposition prop:tria-long-exact (Các dãy khớp dài)
@@ -68,6 +74,9 @@ Cho $b\colon W \to Y$ thỏa $vb = 0$. Theo TR1 và TR2, tam giác $W \to 0 \to 
 Cho $b\colon Y \to W$ thỏa $bu = 0$. Theo TR1 và TR2, tam giác $0 \to W \xrightarrow{1} W \to 0$ là phân biệt. TR3 với $X \to 0$ và $b$ cho một $c\colon Z \to W$ với $cv = b$.
 :::
 
+::: lean prop:tria-long-exact
+:::
+
 ::: proposition prop:tria-five (Vật thứ ba)
 1. Cho $(a, b, c)$ là một cấu xạ của các tam giác phân biệt. Nếu $a$ và $b$ là các đẳng cấu, thì $c$ cũng vậy.
 2. Vật thứ ba của một tam giác phân biệt trên $u$ là duy nhất sai khác đẳng cấu.
@@ -80,9 +89,12 @@ Cho $b\colon Y \to W$ thỏa $bu = 0$. Theo TR1 và TR2, tam giác $0 \to W \xri
 3. Nếu $Z = 0$, thì $\operatorname{Hom}(W, u)$ là song ánh với mỗi $W$ theo @eq:tria-hom-out. Nếu $u$ là một đẳng cấu, thì $(1, u)$ mở rộng được thành một cấu xạ từ tam giác của $1_X$ đến $(u, v, w)$, và $0 \cong Z$ theo phần 1.
 :::
 
+::: lean prop:tria-five
+:::
+
 Đẳng cấu trong phần 2 không duy nhất, vì $c$ trong TR3 không duy nhất. @sec:tria-limits chỉ ra rằng đây là một mất mát thật sự.
 
-::: proposition prop:tria-mono-splits (Mọi đơn cấu chẻ ra)
+::: proposition prop:tria-mono-splits (Mọi đơn cấu chẻ ra) {lean="none: thư viện này chưa phát biểu phép co rút và lát cắt"}
 Với một tam giác phân biệt $(u, v, w)$, các điều sau tương đương: $u$ là đơn cấu; $w = 0$; có một $r\colon Y \to X$ với $ru = 1$; có một $s\colon Z \to Y$ với $vs = 1$.
 :::
 

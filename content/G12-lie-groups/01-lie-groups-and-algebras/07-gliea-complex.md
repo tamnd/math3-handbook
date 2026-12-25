@@ -10,12 +10,18 @@ A smooth map between open sets of $\mathbb{C}^m$ and $\mathbb{C}^n$ is holomorph
 A **complex Lie group** is a Lie group $G$ with charts to open sets of $\mathbb{C}^n$ that cover $G$, such that the changes of charts, the multiplication and the inversion are holomorphic.
 :::
 
+::: lean def:gliea-complex-lie-group
+:::
+
 Then $\mathfrak{g} = T_eG$ is a complex vector space. Each $C_g$ is holomorphic, so $\operatorname{Ad}(g)$ is complex linear. By @eq:gliea-ad the bracket $[X, Y]$ is complex linear in $Y$, and so also in $X$. So $\mathfrak{g}$ is a complex Lie algebra.
 
 The groups $GL(n, \mathbb{C})$, $SL(n, \mathbb{C})$, $O(n, \mathbb{C})$ and $Sp(2n, \mathbb{C})$ are complex. More generally, let $G$ be a closed subgroup of $GL(n, \mathbb{C})$ whose Lie algebra $\mathfrak{g}$ is a complex subspace of $M(n, \mathbb{C})$. The maps $X \mapsto he^X$, for $h \in G$ and $X$ near $0$ in $\mathfrak{g}$, are inverses of charts. A change of charts is $X \mapsto \log(h'^{-1}he^X)$. It is holomorphic, because $\exp$ is a power series and $\log$ is its inverse near $I$. The same argument works for the product and the inverse. For $U(n)$ the Lie algebra is not a complex subspace: if $X$ and $iX$ are both skew-Hermitian, then $X = 0$.
 
 ::: definition def:gliea-real-form (Real form)
 Let $\mathfrak{h}$ be a complex Lie algebra. A **real form** of $\mathfrak{h}$ is a real Lie subalgebra $\mathfrak{g}$ with $\mathfrak{h} = \mathfrak{g} \oplus i\mathfrak{g}$ as a real vector space.
+:::
+
+::: lean def:gliea-real-form
 :::
 
 Then $X + iY \mapsto X + iY$ is an isomorphism from the [[complexification|complexification]] $\mathfrak{g}_{\mathbb{C}}$ to $\mathfrak{h}$. For example, $\mathfrak{u}(n)$ is a real form of $\mathfrak{gl}(n, \mathbb{C})$, because

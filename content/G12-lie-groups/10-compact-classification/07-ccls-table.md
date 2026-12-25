@@ -8,6 +8,9 @@ The root system of a semisimple group is a union of irreducible parts. So the cl
 A **simple compact Lie group** is a compact connected Lie group whose Lie algebra is not abelian and has no ideals except $0$ and itself.
 :::
 
+::: lean def:ccls-simple
+:::
+
 Such a group can have normal subgroups. For example $SU(n)$ has the center $\mathbb{Z}/n$. But they are all small.
 
 ::: proposition prop:ccls-simple (Simple groups and their roots) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}

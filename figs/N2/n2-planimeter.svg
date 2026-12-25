@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.96pt" height="110.22pt" viewBox="0 0 256.96 110.22">
 <!-- figure n2-planimeter from figs/N2/n2-planimeter.py, function planimeter; fig:green-planimeter -->
-<metadata id="m3-figure">{"name": "n2-planimeter", "source": "figs/N2/n2-planimeter.py", "function": "planimeter", "labels": ["fig:green-planimeter"], "sha256": "a6eb0281b7bec36d67d6ea7f6020a57bf7677d23bd2821bbe002e9fbd8422723", "alt": "A horizontal rail at the bottom. A point E slides on the rail, and a straight arm of length L goes from E up and to the right to a point T on the boundary of a shaded ellipse. At T a short thick bar shows the wheel, and an arrow n at a right angle to the arm shows the direction in which the wheel rolls. An arrow on the ellipse shows that T goes around it counterclockwise."}</metadata>
+<metadata id="m3-figure">{"name": "n2-planimeter", "source": "figs/N2/n2-planimeter.py", "function": "planimeter", "labels": ["fig:green-planimeter"], "sha256": "9cdf772627c123107fa20f633cca5f5a617626faf3d61c41492b125bc1c14195", "alt": "A horizontal rail runs across the lower part of a shaded ellipse. A point E slides on the rail, and a straight arm of length L goes from E up and to the right to a point T on the boundary of the ellipse. At T a short thick bar shows the wheel, and an arrow n at a right angle to the arm shows the direction in which the wheel rolls. An arrow on the ellipse shows that T goes around it counterclockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

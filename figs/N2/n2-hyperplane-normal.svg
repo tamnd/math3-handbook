@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="125.01pt" height="161.34pt" viewBox="0 0 125.01 161.34">
-<!-- figure n2-hyperplane-normal from figs/N2/n2-hyperplane-normal.py, function hyperplane; fig:rn-hyperplane-normal -->
-<metadata id="m3-figure">{"name": "n2-hyperplane-normal", "source": "figs/N2/n2-hyperplane-normal.py", "function": "hyperplane", "labels": ["fig:rn-hyperplane-normal"], "sha256": "09c63d02a77e5831c3642140dfbfce0eb4ed32911d75e2a07f31423ff830d022", "alt": "A shaded square patch of the plane x + 2y + 2z = 6, seen at a slant. From its point p an arrow a rises at a right angle to the patch. A second arrow from p to another point x of the plane lies in the patch and is labelled x - p, with a right angle mark between it and a."}</metadata>
+<!-- figure n2-hyperplane-normal from figs/N2/n2-hyperplane-normal.py, function hyperplane; no label -->
+<metadata id="m3-figure">{"name": "n2-hyperplane-normal", "source": "figs/N2/n2-hyperplane-normal.py", "function": "hyperplane", "labels": ["fig:rn-hyperplane-normal"], "sha256": "f4b9ce50828bd3f1c0f233fef48a58e4075a5e5ab4572d3b188f36ba0dce94cd", "alt": "A shaded square patch of the plane x + 2y + 2z = 6, seen at a slant. From its point p an arrow a rises at a right angle to the patch. A second arrow from p to another point x of the plane lies in the patch and is labelled x - p, with a right angle mark between it and a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -37,8 +37,8 @@
 </clipPath>
 </defs>
 <path fill="#efdfe9" fill-opacity="0.85" d="M 2.18 2.48 L 23.89 64.36 L 121.51 158.21 L 99.79 96.33 Z M 2.18 2.48 "/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 109.02 -82.06 L 115.37 -76.48 " transform="matrix(0.992, 0, 0, -0.992, -45.073, 2.483)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 115.37 -76.48 L 114.09 -72.88 " transform="matrix(0.992, 0, 0, -0.992, -45.073, 2.483)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 103.35 -72.31 L 109.7 -66.73 " transform="matrix(0.992, 0, 0, -0.992, -45.073, 2.483)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 109.7 -66.73 L 114.09 -72.88 " transform="matrix(0.992, 0, 0, -0.992, -45.073, 2.483)"/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="1.196" stroke="#962c6a" stroke-miterlimit="10" d="M 107.78 -78.47 L 156.05 -35.88 " transform="matrix(0.992, 0, 0, -0.992, -45.073, 2.483)"/>
 </g>

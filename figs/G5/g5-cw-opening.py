@@ -142,7 +142,8 @@ def plot(a, b, c):
         b.circle((sgn * R, 0), R, color="ink", width=1.0)
         b.arrow((sgn * R - 0.01, R), (sgn * R + 0.01, R), width=1.0)
         b.label((sgn * R, R), x, pos="above", size="footnotesize")
-    b.point((0, 0), "v", pos="below", r=2.4, color="accent", lcolor="ink", size="footnotesize", halo=True)
+    b.point((0, 0), r=2.4, color="accent")
+    b.label((0, -0.43), "v", pos="center", size="footnotesize")
 
     poly(c, WORD, R=0.85, center=(-1.25, 0))
     c.arrow((-0.25, 0), (0.25, 0), width=0.6)

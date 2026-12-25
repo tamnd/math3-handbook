@@ -1,7 +1,7 @@
 ---
 title: "Tính tham số"
 source: content/F7-type-theory/05-system-f/06-sysf-parametricity.md
-source_hash: "7bdd2ff4"
+source_hash: "daee767f"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Một môi trường $\rho$ gán cho mỗi biến kiểu $X$ của một tập h
 3. $(f, g) \in [\![\forall X.A]\!]\rho$ nếu $(f\,[B], g\,[C]) \in [\![A]\!]\rho[X \mapsto R]$ với mọi kiểu đóng $B$, $C$ và mọi quan hệ $R : B \leftrightarrow C$.
 
 Ở đây $\rho[X \mapsto R]$ là $\rho$ với $X$ được gửi tới $B$, $C$ và $R$. Với một kiểu đóng $A$, ta viết $[\![A]\!]$ cho $[\![A]\!]\rho$ với $\rho$ bất kỳ.
+:::
+
+::: lean def:sysf-relation
 :::
 
 Điều 3 nói rằng các hạng thức đa hình có quan hệ với nhau cho các thể hiện có quan hệ với nhau ở hai kiểu bất kỳ, với mọi quan hệ giữa chúng. @fig:sysf-relation vẽ điều 2 cho kiểu $X \to X$.
@@ -40,6 +43,9 @@ Mỗi phần được chứng minh bằng quy nạp theo $A$.
 1. Với $X$, điều này đúng vì $\rho X$ là một quan hệ. Nếu $(f, g) \in [\![A \to B]\!]\rho$ và $f =_\beta f'$, $g =_\beta g'$, thì $f'\,a =_\beta f\,a$ và $g'\,b =_\beta g\,b$, nên giả thiết quy nạp cho $B$ cho $(f'\,a, g'\,b) \in [\![B]\!]\rho$. Trường hợp của $\forall$ cũng vậy với $f'\,[B] =_\beta f\,[B]$.
 2. Quan hệ của một kiểu chỉ phụ thuộc vào các giá trị của $\rho$ tại các biến tự do của nó.
 3. Với $A = X$, cả hai vế đều là $[\![B]\!]\rho$, và với một biến khác, cả hai vế đều là giá trị của nó. Trường hợp của $\to$ suy ra từ giả thiết quy nạp. Với $A = \forall Y.D$, đổi tên $Y$ để $Y \ne X$, $Y \notin \operatorname{dom}(\rho)$ và $Y \notin \operatorname{FTV}(B)$. Khi đó $A[X := B] = \forall Y.D[X := B]$, và với mỗi $R$, giả thiết quy nạp cho $[\![D[X := B]]\!]\rho[Y \mapsto R] = [\![D]\!]\rho[Y \mapsto R][X \mapsto [\![B]\!]\rho[Y \mapsto R]]$. Theo phần 2, $[\![B]\!]\rho[Y \mapsto R] = [\![B]\!]\rho$, và hai phép cập nhật giao hoán vì $X \ne Y$.
+:::
+
+::: lean lem:sysf-relation
 :::
 
 ## Định lý trừu tượng hóa

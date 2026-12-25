@@ -51,6 +51,9 @@ example : (Polynomial.cyclotomic 12 ℚ).natDegree = 4 := by
 ```
 :::
 
+::: lean exr:cycl-lean-phi12
+:::
+
 ::: exercise exr:cycl-integer-galois {level=3}
 Give a second proof of @thm:cycl-integer-coeffs. Show first that each automorphism of $\mathbb{Q}(\zeta_n)$ permutes the primitive $n$-th roots, without using @thm:cycl-irreducible. Deduce that the coefficients of $\Phi_n$ are rational. Then use @prop:pring-irreducible-over-fraction-field to show that they are integers.
 :::

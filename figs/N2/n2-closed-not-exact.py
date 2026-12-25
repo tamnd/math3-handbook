@@ -27,7 +27,7 @@ assert len({round(math.cos(a), 9) + 10 * round(math.sin(a), 9) for a in RAYS}) =
 R = 1.9
 ALT = ("Sixteen rays from the origin at equal angles, drawn in grey, with a small hollow circle at the origin. The "
        "unit circle, drawn in colour with an arrow pointing counterclockwise, crosses each ray once. The ray along "
-       "the negative x axis is dashed.")
+       "the negative x axis is dashed and marked as a jump. The integral of d theta along the circle is 2 pi.")
 
 
 @figure("n2-closed-not-exact", size=(2.6, 2.6), alt=ALT)

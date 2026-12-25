@@ -22,6 +22,9 @@ The sum commutes with $A$, but on $W$ it is $2 = 0$ times the identity, so it ki
 A representation $V$ of $G$ over $k$ is **completely reducible** when it is a direct sum $V = V_1 \oplus \dots \oplus V_m$ of irreducible subrepresentations. The zero representation is the empty sum.
 :::
 
+::: lean def:msk-completely-reducible
+:::
+
 By @thm:rgal-modules a representation is a $k[G]$-module, and $V$ is completely reducible exactly when this module is semisimple. So A6, @thm:ssm-equivalent, applies: $V$ is completely reducible exactly when every subrepresentation of $V$ has an invariant complement. The swap is completely reducible, as $\mathbb{R}^2 = W \oplus U$. The shear over $\mathbb{F}_2$ is not, since its only irreducible subrepresentation is $W$, and $W \neq \mathbb{F}_2^2$. A subrepresentation and a quotient of a completely reducible representation are completely reducible, by A6, @prop:ssm-sub-quotient.
 
 ## The shear as a module over a polynomial ring

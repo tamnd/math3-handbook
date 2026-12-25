@@ -73,3 +73,6 @@ The nilpotent Lie algebras of dimension $4$ are the abelian one, $\mathfrak{h} \
 ::: exercise exr:lieh-lean {level=2 lean=true}
 Mathlib has the invariants of a Lie module as `LieModule.maxTrivSubmodule`. Prove in Lean that a homomorphism of Lie modules maps invariants to invariants.
 :::
+
+::: lean exr:lieh-lean
+:::

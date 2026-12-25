@@ -80,6 +80,9 @@ Let $C \subset \mathbb{P}^3$ over $\mathbb{F}_p$ be the twisted cubic with the i
 Show in Lean that a closed immersion followed by a proper morphism is proper. Deduce that a closed subscheme of $\operatorname{Proj} S_\bullet$ is proper over $\operatorname{Spec} S_0$ if $S_\bullet$ is a finitely generated algebra over $S_0$.
 :::
 
+::: lean exr:prj-lean
+:::
+
 ## Talk about it
 
 1. A friend says that $\operatorname{Proj}$ is $\operatorname{Spec}$ of the homogeneous ideals. What is right, and what is lost with the irrelevant ideal?

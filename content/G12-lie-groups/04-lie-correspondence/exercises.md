@@ -91,3 +91,6 @@ theorem kernel_conj (q : ℍ[ℝ]) (hq : normSq q = 1)
   sorry
 ```
 :::
+
+::: lean exr:lcor-lean-kernel
+:::

@@ -1,7 +1,7 @@
 ---
 title: "Các phương trình Euler"
 source: content/C8-classical-mechanics/06-rigid-bodies/04-rigb-euler.md
-source_hash: "5ddfa8f6"
+source_hash: "18b43415"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Do đó $\mathbf{M}' = -\boldsymbol{\Omega} \times \mathbf{M} = \mathbf{M} \time
 Với chiều ngược lại, chuyển động có cùng $R(0)$ và $R'(0)$ cho một $\boldsymbol{\Omega}$ là nghiệm của @eq:rigb-euler với cùng điểm xuất phát. Theo tính duy nhất của nghiệm (@thm:exu-picard-lindelof) đây là $\boldsymbol{\Omega}$ đã cho. Khi đó cả hai phép quay là nghiệm của phương trình tuyến tính $R' = R\hat{\boldsymbol{\Omega}}$ với cùng điểm xuất phát, nên chúng bằng nhau.
 :::
 
+::: lean thm:rigb-euler-equations
+:::
+
 Đây là các **phương trình Euler của vật rắn** [@euler1765; @arnold1989, §29]. Chúng không chứa $R$. Vậy bạn có thể tìm $\boldsymbol{\Omega}$ trước, và $R$ sau. Trong @exr:rigb-lagrange-so3 bạn suy ra chúng từ các phương trình Lagrange mà không dùng định lý Noether.
 
 ::: pitfall pit:rigb-sign (Dấu phụ thuộc vào hệ quy chiếu)
@@ -52,6 +55,9 @@ Bạn chứng minh điều này trong @exr:rigb-torque từ nguyên lý d’Alem
 Cho $I_1, I_2, I_3 > 0$. Các hàm
 $$ 2E = I_1\Omega_1^2 + I_2\Omega_2^2 + I_3\Omega_3^2 , \qquad \lvert\mathbf{M}\rvert^2 = I_1^2\Omega_1^2 + I_2^2\Omega_2^2 + I_3^2\Omega_3^2 $$ {#eq:rigb-integrals}
 là các tích phân đầu của các phương trình Euler. Mọi nghiệm tồn tại với mọi $t \in \mathbb{R}$.
+:::
+
+::: lean prop:rigb-integrals
 :::
 
 Chứng minh là @exr:rigb-integrals. Giá trị của $E$ là năng lượng $T$. Độ dài $\lvert\mathbf{M}\rvert = \lvert\mathbf{M}_s\rvert$ là tất cả những gì vật có thể thấy được của vectơ không đổi $\mathbf{M}_s$, vì nó không biết vị trí của chính mình.

@@ -26,6 +26,9 @@ Let $x = \sum x_i s^i \in \mathbb{Z}[G]$. Then $sx = x$ exactly when all $x_i$ a
 Apply $\operatorname{Hom}_G(-, A)$. Since $\operatorname{Hom}_G(\mathbb{Z}[G], A) = A$, we get the complex $A \xrightarrow{s-1} A \xrightarrow{N} A \xrightarrow{s-1} \cdots$ that begins in degree $0$. The kernel of $s - 1$ on $A$ is $A^G$. This gives the cohomology. For the homology apply $- \otimes_G A$. The complex is $\cdots \xrightarrow{N} A \xrightarrow{s^{-1}-1} A$, since $s$ acts on the right as $s^{-1}$. The element $s^{-1} - 1 = -s^{-1}(s - 1)$ has the same kernel and image as $s - 1$.
 :::
 
+::: lean thm:grco-cyclic
+:::
+
 For $n = 2$ and $A$ written with $s$, this is the complex @eq:drvf-c2-complex. So the group $T^1(A)$ of Chapter 4 is $H^1(C_2, A)$, and the group $T^2(A)$ of @sec:grco-opening is $H^2(C_2, A)$.
 
 ::: example ex:grco-cyclic (Three modules for a cyclic group)

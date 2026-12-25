@@ -14,6 +14,9 @@ $$ HgK = \{hgk : h \in H, \ k \in K\}. $$
 The set of all double cosets is written $H \backslash G / K$.
 :::
 
+::: lean def:mck-double-coset
+:::
+
 The group $H \times K$ acts on $G$ by $(h, k) \cdot g = hgk^{-1}$, and the orbit of $g$ is $HgK$. So two double cosets are equal or disjoint, and $G$ is their disjoint union. A set $S \subseteq G$ that meets each double coset exactly once is a set of representatives, and $G = \bigsqcup_{s \in S} HsK$. If $H = 1$, the double cosets are the left cosets $gK$. If $K = 1$, they are the right cosets $Hg$.
 
 A double coset is a union of left cosets of $K$: $HgK = \bigcup_{h \in H} hgK$. These left cosets form the orbit of $gK$ under $H$ acting on $G/K$ from the left. So the double cosets $H \backslash G/K$ match the orbits of $H$ on $G/K$, and in the same way the orbits of $K$ on $H \backslash G$ from the right.

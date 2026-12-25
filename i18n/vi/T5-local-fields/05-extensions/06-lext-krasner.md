@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Krasner"
 source: content/T5-local-fields/05-extensions/06-lext-krasner.md
-source_hash: "f87f193d"
+source_hash: "86a27cc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Khi đó $K(a) \subseteq K(b)$.
 Cho $a''$ là một phần tử liên hợp của $a$ trên $K(b)$. Có một đẳng cấu $\sigma \colon K(b, a) \to K(b, a'')$ trên $K(b)$ với $\sigma(a) = a''$. Nó bảo toàn giá trị tuyệt đối (@cor:lext-conjugates), nên
 $$ \lvert b - a'' \rvert = \lvert \sigma(b - a) \rvert = \lvert b - a \rvert . $$
 Khi đó $\lvert a'' - a \rvert \leq \max(\lvert a'' - b \rvert, \lvert b - a \rvert) = \lvert b - a \rvert$. Ngoài ra, $a''$ là một phần tử liên hợp của $a$ trên $K$. Theo @eq:lext-krasner, điều này chỉ có thể xảy ra khi $a'' = a$. Vậy $a$ không có phần tử liên hợp nào khác trên $K(b)$. Vì $a$ tách được trên $K(b)$ nên nó nằm trong $K(b)$.
+:::
+
+::: lean thm:lext-krasner
 :::
 
 **Bổ đề Krasner** nói rằng một điểm $b$ ở gần $a$ chứa đủ thông tin để tìm lại $a$: từ $b$ và các phần tử của $K$, ta có thể tính $a$ bằng các phép toán của trường. @fig:lext-krasner cho thấy đĩa này. Đó là đĩa lớn nhất có thể mà không chứa phần tử liên hợp nào khác.

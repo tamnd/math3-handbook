@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="180.04pt" viewBox="0 0 302.5 180.04">
 <!-- figure n4-lvar-mathieu-chart from figs/N4/n4-lvar-mathieu-chart.py, function chart; fig:lvar-mathieu-chart -->
-<metadata id="m3-figure">{"name": "n4-lvar-mathieu-chart", "source": "figs/N4/n4-lvar-mathieu-chart.py", "function": "chart", "labels": ["fig:lvar-mathieu-chart"], "sha256": "b472a5a68d8463e3e8d1e5e4ebab8c5b21ab5eb435374ac32b76f072f650f2c9", "alt": "The plane with a from minus 1 to 10 across and q from 0 to 4 up. Shaded tongues of instability rise from the points a = 0, 1, 4 and 9 of the bottom axis and widen upward; the one from 0 covers the left edge. Between them white regions of stability narrow as q grows. Three dots sit near the bottom: one in the tongue at a = 1, and two at a = minus 0.1, one in the white region and one just inside the shaded part."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lvar-mathieu-chart", "source": "figs/N4/n4-lvar-mathieu-chart.py", "function": "chart", "labels": ["fig:lvar-mathieu-chart"], "sha256": "377c718b6452f3b73ccef5573c9e896b623a7cdc3e2d313a9950b102040f37a4", "alt": "The plane with a from minus 1 to 10 across and q from 0 to 4 up. Shaded tongues of instability rise from the points a = 1, 4 and 9 of the bottom axis and widen upward. Another shaded region, left of a = 0, fills the lower left corner. Between them white regions of stability narrow as q grows. Three dots sit near the bottom: one in the tongue at a = 1, and two at a = minus 0.1, one in the white region and one just inside the shaded part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

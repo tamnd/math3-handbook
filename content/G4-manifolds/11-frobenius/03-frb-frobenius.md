@@ -14,6 +14,9 @@ A flat chart. (a) The integral surfaces $u = c \, e^{xy}$ of the planes $du = yu
 Let $\mathcal{D}$ be a distribution of rank $k$ on $M$. A chart $(U, (x^i))$ is flat for $\mathcal{D}$ when $\mathcal{D}_q$ is spanned by $\partial/\partial x^1, \dots, \partial/\partial x^k$ at $q$, for each $q \in U$.
 :::
 
+::: lean def:frb-flat-chart
+:::
+
 In a flat chart the slices $x^{k+1} = c^{k+1}, \dots, x^n = c^n$ are integral manifolds. So a distribution with a flat chart at each point is integrable. On $\mathbb{R}^3 \setminus \{0\}$ the spherical angles and the radius, in this order, give flat charts for the planes $p^\perp$ away from the $z$-axis, and after a rotation near it.
 
 ::: theorem thm:frb-frobenius (The Frobenius theorem) {lean="none: Mathlib has no Frobenius theorem"}

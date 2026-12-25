@@ -13,6 +13,9 @@ Let $\lambda$ be a partition and $(i, j)$ a box of $\lambda$. The hook of $(i, j
 $$ h(i, j) = (\lambda_i - j) + (\lambda'_j - i) + 1 . $$
 :::
 
+::: lean def:ytab-hook
+:::
+
 The two terms count the boxes to the right of $(i, j)$ and the boxes below it. A box has $h(i, j) = 1$ exactly when it is a corner. Reflection in the diagonal sends the hook of $(i, j)$ in $\lambda$ to the hook of $(j, i)$ in $\lambda'$. @fig:ytab-hooks shows the hook lengths of $(4, 3, 2, 1)$.
 
 ::: figure fig:ytab-hooks {fig=a8-ytab-hooks width=0.95}

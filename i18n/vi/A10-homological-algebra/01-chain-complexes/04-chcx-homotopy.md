@@ -1,7 +1,7 @@
 ---
 title: "Đồng luân"
 source: content/A10-homological-algebra/01-chain-complexes/04-chcx-homotopy.md
-source_hash: "d65c8bcb"
+source_hash: "186e09e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ f^i - g^i = d_B^{i-1} s^i + s^{i+1} d_A^i $$ {#eq:chcx-homotopy}
 với mọi $i$. Nếu có một đồng luân như vậy, $f$ và $g$ *đồng luân với nhau*.
 :::
 
+::: lean def:chcx-homotopy
+:::
+
 Viết gọn, $f - g = ds + sd$. Các $s^i$ không nhất thiết giao hoán với $d$. Chúng là các mũi tên chéo trong @fig:chcx-homotopy.
 
 ::: figure fig:chcx-homotopy {fig=a10-chcx-homotopy width=0.95}
@@ -24,6 +27,9 @@ Một đồng luân. Hiệu $f^i - g^i$ là tổng của hai đường đi từ 
 
 ::: proposition prop:chcx-homotopy-cohomology (Các cấu xạ đồng luân bằng nhau trên đối đồng điều)
 Cho $\mathcal{A}$ là abel, và cho $f, g\colon A \to B$ đồng luân với nhau. Khi đó $H^i(f) = H^i(g)$ với mọi $i$.
+:::
+
+::: lean prop:chcx-homotopy-cohomology
 :::
 
 Lý do là $sd$ bằng $0$ trên một đối chu trình, và $ds$ có giá trị trong các đối bờ. @exr:chcx-homotopy-cohomology yêu cầu chứng minh điều này.
@@ -36,10 +42,16 @@ Lý do là $sd$ bằng $0$ trên một đối chu trình, và $ds$ có giá tr�
 Nếu $f - g = ds + sd$ và $g - g' = ds' + s'd$, thì $g - f = d(-s) + (-s)d$ và $f - g' = d(s + s') + (s + s')d$. Ngoài ra $f - f = d0 + 0d$. Vì $h$ và $e$ giao hoán với $d$, $h(ds + sd)e = d(hse) + (hse)d$. Các cấu xạ $ds + sd$ đóng dưới phép trừ.
 :::
 
+::: lean prop:chcx-homotopy-ideal
+:::
+
 ## Phạm trù đồng luân
 
 ::: definition def:chcx-homotopy-category (Phạm trù đồng luân)
 **Phạm trù đồng luân các phức** $\mathsf{K}(\mathcal{A})$ có các vật là các phức trong $\mathcal{A}$, và $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(A, B)$ là nhóm $\operatorname{Hom}_{\mathsf{Ch}(\mathcal{A})}(A, B)$ modulo các cấu xạ đồng luân với $0$. Một cấu xạ phức là một *tương đương đồng luân* khi nó là một đẳng cấu trong $\mathsf{K}(\mathcal{A})$. Một phức $C$ là một **phức co rút được** khi $1_C$ đồng luân với $0$.
+:::
+
+::: lean def:chcx-homotopy-category
 :::
 
 Phép hợp thành được định nghĩa tốt theo @prop:chcx-homotopy-ideal, và $\mathsf{K}(\mathcal{A})$ là một phạm trù cộng tính với các song tích của $\mathsf{Ch}(\mathcal{A})$. Vậy $f\colon A \to B$ là một tương đương đồng luân khi có một $g\colon B \to A$ sao cho $gf$ và $fg$ đồng luân với các cấu xạ đồng nhất. Một phức co rút được đúng khi nó đẳng cấu với $0$ trong $\mathsf{K}(\mathcal{A})$. Theo @prop:chcx-homotopy-cohomology, đối đồng điều là một hàm tử trên $\mathsf{K}(\mathcal{A})$. Với $\mathsf{Ch}^+$, $\mathsf{Ch}^-$ và $\mathsf{Ch}^b$ ta được các phạm trù con đầy $\mathsf{K}^+(\mathcal{A})$, $\mathsf{K}^-(\mathcal{A})$ và $\mathsf{K}^b(\mathcal{A})$.
@@ -58,6 +70,9 @@ Cho $F\colon \mathcal{A} \to \mathcal{B}$ là cộng tính. Nếu $f$ và $g$ đ
 
 ::: proof
 Một hàm tử cộng tính giữ các tổng và các hợp thành, nên $F(f) - F(g) = dF(s) + F(s)d$.
+:::
+
+::: lean prop:chcx-additive-homotopy
 :::
 
 Điều này trả lời câu hỏi thứ nhất của @sec:chcx-opening. Nếu một đồng luân là lý do của một đẳng thức về đối đồng điều, thì đẳng thức đó vẫn còn sau mọi hàm tử cộng tính. Chẳng hạn, lấy tích tensor của tam giác với một nhóm abel $M$ bất kỳ cho một phức có đồng điều $M$ ở bậc $0$ và $0$ ở các bậc khác.

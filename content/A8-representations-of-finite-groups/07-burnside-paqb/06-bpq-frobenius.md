@@ -12,6 +12,9 @@ $$ N = \Bigl(G \setminus \bigcup_{g \in G} gHg^{-1}\Bigr) \cup \{1\} $$
 is the **Frobenius kernel**.
 :::
 
+::: lean def:bpq-frobenius-group
+:::
+
 Frobenius groups come from actions. Let $G$ act transitively on a set $X$ with $|X| > 1$, so that no element other than $1$ fixes two points, and some element other than $1$ fixes a point. Let $H$ be the stabilizer of $x \in X$. For $g \notin H$, the group $gHg^{-1}$ is the stabilizer of $gx \ne x$. So $H \cap gHg^{-1}$ fixes two points and is $1$. Then $G$ is a Frobenius group, and $N$ consists of $1$ and the elements that fix no point.
 
 1. $S_3$ on three points, with $H = \langle (1\ 2) \rangle$. The kernel is $A_3$.

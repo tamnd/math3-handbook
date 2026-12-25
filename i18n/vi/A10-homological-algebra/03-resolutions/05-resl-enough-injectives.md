@@ -1,7 +1,7 @@
 ---
 title: "Đủ vật nội xạ"
 source: content/A10-homological-algebra/03-resolutions/05-resl-enough-injectives.md
-source_hash: "e42dbaff"
+source_hash: "331dd61f"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,10 +64,16 @@ Các môđun và các bó có đủ vật nội xạ vì một lý do chung. M�
 Một **phạm trù Grothendieck** là một phạm trù abel có mọi đối tích, trong đó các đối giới hạn lọc là khớp, và có một vật sinh.
 :::
 
+::: lean def:resl-grothendieck-category
+:::
+
 Với các môđun trên một vành $R$, môđun $R$ là một vật sinh. Với các bó trên $X$, tổng trực tiếp của các bó $\mathbb{Z}_U$ trên mọi tập mở $U$ là một vật sinh, vì $\operatorname{Hom}(\mathbb{Z}_U, \mathcal{F}) \cong \mathcal{F}(U)$. Điều này đúng với mọi tập mở $U$ của mọi không gian: một cấu xạ được cho bởi ảnh của lát cắt $1$ trên $U$, như trong lời giải của @exr:resl-finite-space. Các đối giới hạn lọc của các bó là khớp, vì chúng giao hoán với các thớ và là khớp với các nhóm abel.
 
 ::: theorem thm:resl-grothendieck (Grothendieck, phát biểu)
 Mỗi phạm trù Grothendieck có đủ vật nội xạ [@grothendieck1957].
+:::
+
+::: lean thm:resl-grothendieck
 :::
 
 ::: check chk:resl-enough-injectives

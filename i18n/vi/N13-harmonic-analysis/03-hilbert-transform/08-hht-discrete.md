@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Hilbert rời rạc"
 source: content/N13-harmonic-analysis/03-hilbert-transform/08-hht-discrete.md
-source_hash: "5532adca"
+source_hash: "79be99cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Còn lại gì của $H$ nếu ta thay đường thẳng bởi các số nguyên
 ::: definition def:hht-discrete (Biến đổi Hilbert rời rạc)
 Cho $1 \le p < \infty$. **Biến đổi Hilbert rời rạc** của $a \in \ell^p(\mathbb{Z})$ là dãy
 $$ (H_d a)_n = \sum_{m \ne n} \frac{a_m}{n - m} \qquad (n \in \mathbb{Z}) . $$ {#eq:hht-discrete}
+:::
+
+::: lean def:hht-discrete
 :::
 
 Chuỗi hội tụ tuyệt đối theo bất đẳng thức Hölder, vì $\sum_{k \ge 1} k^{-p'} < \infty$ với $p' > 1$. Ở đây không có thừa số $\frac1\pi$, nên ta chờ đợi chuẩn $\pi$ trên $\ell^2$.

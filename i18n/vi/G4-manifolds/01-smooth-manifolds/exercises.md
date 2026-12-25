@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/01-smooth-manifolds/exercises.md
-source_hash: "e9b36805"
+source_hash: "9145773a"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,4 +109,7 @@ example (p : Metric.sphere (0 : EuclideanSpace ℝ (Fin 3)) 1) :
     p ∈ (chartAt (EuclideanSpace ℝ (Fin 2)) p).source := by
   sorry
 ```
+:::
+
+::: lean exr:smf-lean
 :::

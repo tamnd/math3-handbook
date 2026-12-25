@@ -89,6 +89,9 @@ The package computes $\delta$ on finite groups by trying every lift.
 6. return $d$
 :::
 
+::: lean alg:abc-snake
+:::
+
 Step 3 searches $A'$, so the cost is $O(|B| \, |A'|)$ evaluations, plus $O(|\operatorname{im} a|)$ additions for each class in step 4. A run that does not fail checks that $\delta(z)$ does not depend on the lift. Here is the body of the loop.
 
 ```go file=examples/F6/abelian/abelian.go region=snake

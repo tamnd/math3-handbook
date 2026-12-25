@@ -72,7 +72,7 @@ For a number field $K$ and a real number $X > 0$ let $I_K(X)$ be the number of n
 These numbers are finite by @prop:idfn-finite. We put
 $$ \kappa_K = \frac{2^{r_1}(2\pi)^{r_2}R_K}{w_K\sqrt{\lvert d_K\rvert}} . $$ {#eq:dzet-kappa}
 
-::: theorem thm:dzet-ideal-count (The number of ideals)
+::: theorem thm:dzet-ideal-count (The number of ideals) {lean="none: Mathlib has the limit, but not the error term"}
 Let $K$ be a number field of degree $n$. There is a constant $A$ such that for each ideal class $C$ of $K$ and all $X \geq 1$
 $$ \lvert I_C(X) - \kappa_KX \rvert \leq A\,X^{1 - 1/n} . $$
 So $\lvert I_K(X) - h_K\kappa_KX \rvert \leq h_KA\,X^{1-1/n}$.
@@ -86,9 +86,6 @@ $$ w_K\,I_C(X) = \#\{ \alpha \in \mathfrak{b} : j_K(\alpha) \in F \text{ and } \
 Let $t = (X\operatorname{N}\mathfrak{b})^{1/n}$. Then $t \geq 1$. Since $\mathcal{N}(tx) = t^n\mathcal{N}(x)$ and $tF = F$, the set on the right is $j_K(\mathfrak{b}) \cap tF_1$. Now @thm:dzet-lattice-count applies to $F_1$ and to the lattice $j_K(\mathfrak{b})$, whose covolume is $2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}$ (@thm:geon-covolume). The main term is
 $$ \frac{2^{r_1}\pi^{r_2}R_K}{2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}} \cdot X\operatorname{N}\mathfrak{b} = w_K\kappa_KX . $$
 The error is at most a constant times $t^{n-1} = (X\operatorname{N}\mathfrak{b})^{1-1/n}$. We divide by $w_K$. There are finitely many classes (@thm:fcls-finite), so one constant $A$ is enough for all of them. The last statement is the sum over the $h_K$ classes.
-:::
-
-::: lean thm:dzet-ideal-count
 :::
 
 The main term does not depend on the class. So in the limit each of the $h_K$ classes contains the same share of the ideals.

@@ -10,11 +10,14 @@ The homomorphisms from a module to itself can be added and composed, so they for
 Let $M$ be a left $R$-module. The **endomorphism ring** $\operatorname{End}_R(M)$ is the set $\operatorname{Hom}_R(M, M)$ with the sum $(\varphi + \psi)(m) = \varphi(m) + \psi(m)$ and the product $\varphi\psi = \varphi \circ \psi$.
 :::
 
+::: lean def:lmod-endomorphism-ring
+:::
+
 The composite of two homomorphisms is a homomorphism, and composition is associative and distributes over the sum, so $\operatorname{End}_R(M)$ is a ring with identity $\mathrm{id}_M$. The module $M$ is a left module over $\operatorname{End}_R(M)$ by $\varphi \cdot m = \varphi(m)$, and the condition $\varphi(rm) = r\varphi(m)$ says that the two actions commute.
 
 For $R = k$ and $M = k^n$, the ring $\operatorname{End}_k(k^n)$ is $M_n(k)$. For $R = k[x]$ and $M$ the module of a matrix $A$, an endomorphism is a matrix $X$ with $XA = AX$, so $\operatorname{End}_{k[x]}(M)$ is the commutant of $A$. In @sec:lmod-concrete we counted its dimension for small $A$; @alg:lmod-commutant finds a basis of the commutant of any list of matrices.
 
-::: algorithm alg:lmod-commutant (Commutant of a list of matrices)
+::: algorithm alg:lmod-commutant (Commutant of a list of matrices) {lean="none: this library has the linear system, but not the row reduction and the basis"}
 Input: $n \times n$ matrices $A_1, \dots, A_s$ over a field $k$. Output: a basis of $\{X : XA_i = A_iX \text{ for all } i\}$.
 
 1. Write $X$ with $n^2$ unknown entries. Each equation $XA_i - A_iX = 0$ gives $n^2$ linear equations in the unknowns.
@@ -57,6 +60,9 @@ The map $R^{\mathrm{op}} \to \operatorname{End}_R({}_R R)$, $a \mapsto \rho_a$ w
 The paragraph above shows that the map is onto, and it is one to one since $\rho_a(1) = a$. It is additive, and $\rho_{a * b} = \rho_{ba} = \rho_a\rho_b$, so it is a ring homomorphism from $R^{\mathrm{op}}$.
 :::
 
+::: lean thm:lmod-end-of-r
+:::
+
 ::: figure fig:lmod-endomorphism {fig=a6-lmod-endomorphism width=0.9}
 The endomorphisms of ${}_R R$ for $R = \mathbb{Z}/6$ drawn on the clock with 6 points. Left: the left action of $r = 5$, which swaps $1$ and $5$ and swaps $2$ and $4$. Right: an endomorphism is fixed by the image $a$ of $1$, and it is right multiplication by $a$; the arrows show $\rho_2$. Doing $\rho_a$ and then $\rho_b$ is right multiplication by $ab$, read from the right, which is the product $b * a$ of the opposite ring.
 :::
@@ -69,6 +75,9 @@ For $n \geq 1$, $\operatorname{End}_R(R^n) \cong M_n(R^{\mathrm{op}})$.
 
 ::: proof
 Let $e_1, \dots, e_n$ be the standard basis, and write elements of $R^n$ as rows $(r_1, \dots, r_n) = \sum r_i e_i$. An endomorphism $\varphi$ is fixed by the rows $\varphi(e_i) = \sum_j a_{ij} e_j$, since $\varphi(\sum r_i e_i) = \sum_i r_i\varphi(e_i)$. So $\varphi$ is $r \mapsto rA$, the row $r$ times the matrix $A = (a_{ij})$, and every $A \in M_n(R)$ gives an endomorphism in this way. If $\varphi$ is $r \mapsto rA$ and $\psi$ is $r \mapsto rB$, then $\varphi\psi$ is $r \mapsto rBA$. So $\operatorname{End}_R(R^n)$ is $M_n(R)$ with the reversed product, that is $M_n(R)^{\mathrm{op}}$. Finally, the transpose is an isomorphism $M_n(R)^{\mathrm{op}} \to M_n(R^{\mathrm{op}})$: the $(i, j)$ entry of $(BA)^{\mathsf{T}}$ is $\sum_k b_{jk}a_{ki} = \sum_k a_{ki} * b_{jk}$, which is the $(i, j)$ entry of the product of $A^{\mathsf{T}}$ and $B^{\mathsf{T}}$ in $M_n(R^{\mathrm{op}})$.
+:::
+
+::: lean thm:lmod-end-free
 :::
 
 For $n = 1$ this is @thm:lmod-end-of-r. For $R = k$ a field, it is the familiar $\operatorname{End}_k(k^n) \cong M_n(k)$.
@@ -89,6 +98,9 @@ Let $M$ be a left $R$-module.
 1. The sets $eM$ and $(1 - e)M$ are the images of the homomorphisms $e$ and $1 - e$, so they are submodules. Each $m$ is $em + (1 - e)m$, so $M = eM + (1 - e)M$. If $m = ex = (1 - e)y$, then $m = ex = e^2 x = e(1 - e)y = (e - e^2)y = 0$. So the sum is direct. Finally $e(1 - e) = 0$ gives $(1 - e)M \subseteq \ker e$, and $m \in \ker e$ gives $m = (1 - e)m$.
 2. The projection $e(n + k) = n$ is a homomorphism, and $e^2 = e$ since $e(n) = n$ for $n \in N$. Its image is $N$ and its kernel is $K$.
 3. Starting from $e$, part 1 gives the pair $(eM, \ker e)$, and the projection onto $eM$ along $\ker e$ is $e$ again. Starting from $(N, K)$, part 2 gives $e$ with $eM = N$ and $\ker e = K$.
+:::
+
+::: lean thm:lmod-summands-idempotents
 :::
 
 ::: figure fig:lmod-idempotent-summand {fig=a6-lmod-idempotent-summand width=0.85}

@@ -106,3 +106,6 @@ example (p : Metric.sphere (0 : EuclideanSpace ℝ (Fin 3)) 1) :
   sorry
 ```
 :::
+
+::: lean exr:smf-lean
+:::

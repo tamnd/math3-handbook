@@ -75,6 +75,9 @@ example (G : Type*) [Group G] [Finite G] :
 ```
 :::
 
+::: lean exr:ctab-lean-commuting
+:::
+
 ::: exercise exr:ctab-normal-proof {level=3}
 Let $N$ be a normal subgroup of $G$, and let $\operatorname{Irr}(G \mid N)$ be the set of the $\chi \in \operatorname{Irr}(G)$ with $N \subseteq \ker\chi$.
 

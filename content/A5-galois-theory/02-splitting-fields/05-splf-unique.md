@@ -28,12 +28,18 @@ $$ r \cdot \frac{[L : K]}{d} \le d \cdot \frac{[L : K]}{d} = [L : K] . $$
 When the roots of $f^\sigma$ are distinct, so are those of its factor $p^\sigma$. Then $r = d$, every count above is an equality, and the number is $[L : K]$.
 :::
 
+::: lean thm:splf-uniqueness
+:::
+
 ::: corollary cor:splf-unique-over-k (Splitting fields over the same field)
 Any two splitting fields $L_1$ and $L_2$ of $f \in K[x]$ over $K$ are isomorphic by an isomorphism that fixes every element of $K$.
 :::
 
 ::: proof
 Apply @thm:splf-uniqueness with $K' = K$ and $\sigma$ the identity, so that $f^\sigma = f$.
+:::
+
+::: lean cor:splf-unique-over-k
 :::
 
 So we may speak of the splitting field of $f$ over $K$, as long as we keep in mind that the isomorphism between two copies is not unique. For $f$ over $\mathbb{Q}$ we take the copy inside $\mathbb{C}$.

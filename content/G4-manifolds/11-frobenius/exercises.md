@@ -107,3 +107,6 @@ example {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] {U V W : E → E}
   sorry
 ```
 :::
+
+::: lean exr:frb-lean
+:::

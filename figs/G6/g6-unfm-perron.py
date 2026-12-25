@@ -30,9 +30,10 @@ for x in XS:
     assert all(p <= q + 1e-12 for p, q in zip(vals, vals[1:]))
 assert abs(omega(r) - 1) < 1e-12 and omega(1) == 0 and all(abs(member(r, R) - 1) < 1e-12 for R in RS)
 
-ALT = ("Graphs over the interval from -1 to 1, symmetric about 0. Over the short middle interval D nothing is drawn. On both "
-       "sides four curves start at height 1 at the ends of D and fall. Three dashed ones reach 0 at the distances 0.35, 0.5 and "
-       "0.7 from 0. The solid one lies above them and reaches 0 at the distance 1.")
+ALT = ("Graphs over the interval from -1 to 1, symmetric about 0. Over the short middle interval D stands a grey "
+       "band of the height 1. On both sides four curves start at height 1 at the ends of D and fall. Three dashed "
+       "ones reach 0 at the distances 0.35, 0.5 and 0.7 from 0. The solid one lies above them and reaches 0 at the "
+       "distance 1.")
 
 
 @figure("g6-unfm-perron", size=(FULL * 0.85, 1.95), aspect="auto", alt=ALT)

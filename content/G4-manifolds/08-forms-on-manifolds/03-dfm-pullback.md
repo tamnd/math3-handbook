@@ -22,6 +22,9 @@ $$ (F^*\omega)_p(v_1, \dots, v_k) = \omega_{F(p)}\big( dF_p(v_1), \dots, dF_p(v_
 For a function, $F^* f = f \circ F$.
 :::
 
+::: lean def:dfm-pullback
+:::
+
 This is the pullback of tensor fields @eq:tlie-pullback-tensor, applied to an alternating tensor field. A swap of $v_i$ and $v_j$ swaps $dF_p(v_i)$ and $dF_p(v_j)$, so $F^*\omega$ is alternating. Chapter 7 showed that it is smooth. The map $F$ need not be a diffeomorphism, nor between manifolds of one dimension: forms pull back by every smooth map. Vector fields do not.
 
 The pullback obeys these rules, for $\alpha$, $\beta$ forms and $f$ a function on $N$, and $G \colon N \to P$ smooth.

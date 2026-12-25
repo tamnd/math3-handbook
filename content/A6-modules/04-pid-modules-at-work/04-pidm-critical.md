@@ -10,6 +10,9 @@ Let $G$ be a connected graph with the vertices $1, \dots, n$, without loops, and
 To **fire** a vertex $v$ of $G$ is to move one chip from $v$ along each edge at $v$: $v$ loses $\deg v$ chips, and each neighbour of $v$ gains one. On configurations, firing $v$ is the map $c \mapsto c - Le_v$. A process of repeated firing is called **chip firing**.
 :::
 
+::: lean def:pidm-chip-firing
+:::
+
 If the vertex $v$ fires $f_v$ times, in any order, the result is $c - Lf$ with $f = (f_1, \dots, f_n)$, since the moves add. The total number of chips is kept, since the columns of $L$ add up to $0$. @fig:pidm-chip-firing fires the cycle $C_5$ five times.
 
 ::: figure fig:pidm-chip-firing {fig=a6-pidm-chip-firing width=0.95}
@@ -24,6 +27,9 @@ Fix a vertex $q$, and let $L_q$ be the matrix $L$ with the row and the column of
 
 ::: definition def:pidm-critical-group (Critical group)
 The **critical group** of $G$ is $K(G) = \mathbb{Z}^{n-1} / L_q\mathbb{Z}^{n-1}$.
+:::
+
+::: lean def:pidm-critical-group
 :::
 
 ::: theorem thm:pidm-critical-order (The order of the critical group) {lean="none: the proof needs the matrix tree theorem, which Mathlib does not have"}

@@ -1,7 +1,7 @@
 ---
 title: "Hệ tuyến tính và ánh xạ vào không gian xạ ảnh"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/06-divl-linear-systems.md
-source_hash: "ba3cd0dd"
+source_hash: "61cc1a3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Cho $X$ là mặt $y^2 = x^5 - 1$. Cơ sở $1, x$ của $L(2 \infty)$ cho $(1 :
 
 ## Xuyến như một đường bậc ba
 
-::: proposition prop:divl-torus-cubic (Xuyến là một đường bậc ba phẳng trơn)
+::: proposition prop:divl-torus-cubic (Xuyến là một đường bậc ba phẳng trơn) {lean="none: thư viện này chưa phát biểu phép nhúng hình xuyến thành một đường cong bậc ba"}
 Cho $X = \mathbb{C}/\Lambda$, và cho $g_2, g_3$ là các bất biến của $\Lambda$. Cơ sở $\wp, \wp', 1$ của $L(3 [0])$ cho ánh xạ
 $$ \varphi(z) = (\wp(z) : \wp'(z) : 1) , \qquad \varphi(0) = (0 : 1 : 0) . $$ {#eq:divl-torus-cubic}
 Đó là một phép nhúng $X$ vào $\mathbb{P}^2$. Ảnh của nó là đường cong phẳng xạ ảnh trơn
@@ -84,9 +84,6 @@ $$ \varphi(z) = \Big( \frac{\wp}{\wp'} : 1 : \frac{1}{\wp'} \Big) , \qquad \frac
 *Phép dìm.* Tại $[0]$, thương $\wp/\wp'$ có đạo hàm $- \frac{1}{2}$ theo @eq:divl-cubic-at-zero. Tại $z \notin \Lambda$, ta cần $\wp'(z) \neq 0$ hoặc $\wp''(z) \neq 0$. Theo @prop:ell-distinct-roots, các không điểm của $\wp'$, tức là các nửa chu kỳ, đều là không điểm đơn. Vậy tại đó $\wp'' \neq 0$.
 
 *Tính trơn.* Đặt $F = Y^2 Z - 4 X^3 + g_2 X Z^2 + g_3 Z^3$. Tại $(0 : 1 : 0)$ ta có $F_Z = Y^2 = 1$. Tại một điểm có $Z = 1$ và $F_X = F_Y = 0$, ta sẽ có $y = 0$ và $12 x^2 = g_2$, nên $x$ sẽ là một nghiệm bội của $4x^3 - g_2 x - g_3$. Đa thức này có các nghiệm phân biệt theo @prop:ell-distinct-roots. Vậy $E$ trơn. Là ảnh của $X$, nó liên thông, nên nó là một mặt Riemann compact theo @thm:rsurf-projective-curve. Trên $E$, gần mỗi điểm có một thương các tọa độ là một bản đồ. Vậy $\varphi \colon X \to E$ chỉnh hình, và một ánh xạ chỉnh hình song ánh có ánh xạ ngược chỉnh hình theo @thm:rsurf-local-normal-form.
-:::
-
-::: lean prop:divl-torus-cubic
 :::
 
 Ở đây các siêu phẳng là các đường thẳng. Theo phần 3 của @thm:divl-linear-system-map, đường thẳng $\alpha X + \beta Y + \gamma Z = 0$ cắt $E$ tại ba điểm của một ước hữu hiệu $[a] + [b] + [c] \sim 3 [0]$, các điểm có thể lặp lại. Theo @prop:divl-torus-classes, điều này nghĩa là $a + b + c = 0$. Vậy ba điểm của $E$ nằm trên một đường thẳng khi và chỉ khi tổng của chúng trên xuyến bằng $0$ (@fig:divl-cubic). Đây là phép dựng bằng dây cung cho luật nhóm trong N5, giờ được đọc ra từ một hệ tuyến tính. Một đường thẳng qua $(0 : 1 : 0)$ khác $Z = 0$ là đường thẳng đứng, và đó là trường hợp $c = 0$, $b = -a$. Đường thẳng $Z = 0$ là trường hợp $a = b = c = 0$.

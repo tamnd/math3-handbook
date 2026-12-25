@@ -1,7 +1,7 @@
 ---
 title: "Đồng dạng và định lý virial"
 source: content/C8-classical-mechanics/05-symmetry-noether/07-symn-similarity.md
-source_hash: "f3865613"
+source_hash: "6341753b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ cũng là một nghiệm. Các vận tốc của nó bằng $c^{k/2}$ lần các
 
 ::: proof
 Lấy đạo hàm @eq:symn-homogeneous theo $\mathbf{x}_i$. Điều này cho $c\,\partial_iU(c\mathbf{x}) = c^k\,\partial_iU(\mathbf{x})$, nên $\partial_iU(\mathbf{y}(t)) = c^{k-1}\,\partial_iU(\mathbf{x}(t/\lambda))$. Mặt khác, $\mathbf{y}_i'' = c\lambda^{-2}\mathbf{x}_i''(t/\lambda)$, và $c\lambda^{-2} = c^{k-1}$. Vậy $m_i\mathbf{y}_i'' = -\partial_iU(\mathbf{y})$. Vận tốc có thừa số $c/\lambda = c^{k/2}$. Các thừa số khác suy ra từ đó.
+:::
+
+::: lean prop:symn-similarity
 :::
 
 Đây là tính chất **đồng dạng cơ học**. Nếu một chuyển động tuần hoàn với chu kỳ $T$, thì chuyển động đồng dạng với nó có chu kỳ $c^{1 - k/2}T$.
@@ -53,6 +56,9 @@ Cho $U$ trơn trên $Q$ và thuần nhất bậc $k$. Cho $\mathbf{x}(t)$ là m�
 $$ 2\langle T\rangle_\tau - k\langle U\rangle_\tau \to 0 \qquad (\tau \to \infty) , $$ {#eq:symn-virial}
 và hiệu này không quá $C/\tau$ với một hằng số $C$. Nếu $k \ne -2$, thì cả hai trung bình có giới hạn, và
 $$ 2\langle T\rangle = k\langle U\rangle , \qquad \langle T\rangle = \frac{k}{k + 2}E , \qquad \langle U\rangle = \frac{2}{k + 2}E . $$ {#eq:symn-virial-energy}
+:::
+
+::: lean prop:symn-virial
 :::
 
 Đây là **định lý virial**. Chứng minh là @exr:symn-virial. Nó xét $G = \sum_i m_i\mathbf{x}_i \cdot \mathbf{x}_i'$, có đạo hàm là $2T - kU$. Trung bình của một đạo hàm thì nhỏ khi hàm bị chặn.

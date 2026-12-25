@@ -33,7 +33,7 @@ Parts 1 and 2 hold for each $\lvert \sigma_i(\cdot) \rvert$, and we take the max
 
 ## Finitely many integers
 
-::: theorem thm:nfld-bounded (Integers with bounded conjugates)
+::: theorem thm:nfld-bounded (Integers with bounded conjugates) {lean="none: this library has the statement only for the integers of one number field, not for all algebraic integers of bounded degree"}
 Let $n \geq 1$ be an integer and $B \geq 0$ a real number. There are finitely many algebraic integers of degree at most $n$ whose conjugates all have absolute value at most $B$.
 :::
 
@@ -43,9 +43,6 @@ $$ m_\alpha(x) = \prod_{i=1}^{d} (x - \alpha_i) = x^d + a_1x^{d-1} + \dots + a_d
 where $(-1)^ka_k$ is the sum of all products of $k$ of the $\alpha_i$ with different indices. There are $\binom{d}{k}$ such products, and each has absolute value at most $B^k$, so
 $$ \lvert a_k \rvert \leq \binom{d}{k}B^k \qquad (1 \leq k \leq d) . $$ {#eq:nfld-coefficient-bound}
 The $a_k$ are rational integers by @prop:nfld-minimal-polynomial. So there are finitely many choices for each $a_k$, and finitely many polynomials $m_\alpha$ of degree at most $n$. Each has at most $n$ roots.
-:::
-
-::: lean thm:nfld-bounded
 :::
 
 All hypotheses are needed. The numbers $\sqrt[k]{2}$ all have house at most $2$, but their degrees grow. And the bound must hold for all conjugates: the powers of $\sqrt 2 - 1$ are infinitely many integers of degree $2$ in the interval $(0, 1)$. The number $\alpha$ must also be an integer, since there are infinitely many rational numbers between $0$ and $1$.

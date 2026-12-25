@@ -1,7 +1,7 @@
 ---
 title: Mở rộng Galois
 source: content/A5-galois-theory/06-galois-fundamental-theorem/03-ftgt-galois.md
-source_hash: "10e04234"
+source_hash: "d21f6462"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Chương 4 đã chỉ ra rằng một mở rộng hữu hạn có đúng $[L : K
 
 ::: definition def:ftgt-galois-extension (Mở rộng Galois)
 Một mở rộng hữu hạn $L/K$ là một **mở rộng Galois**, hay $L$ là Galois trên $K$, khi nó chuẩn tắc và tách được.
+:::
+
+::: lean def:ftgt-galois-extension
 :::
 
 ## Bốn điều kiện tương đương
@@ -37,6 +40,9 @@ Mỗi $\sigma \in G$ hoán vị các $\alpha_i$, nên nó hoán vị các nhân 
 (b) ⇒ (a). Viết $L = K(\alpha_1, \dots, \alpha_n)$, và cho $f$ là tích của các đa thức phân biệt trong số $m_{\alpha_1}, \dots, m_{\alpha_n}$. Mỗi nhân tử tách được, và hai đa thức bất khả quy monic phân biệt không có nghiệm chung, nên $f$ tách được. Mỗi nhân tử phân rã trên $L$ vì $L/K$ chuẩn tắc. Các nghiệm của $f$ bao gồm $\alpha_1, \dots, \alpha_n$, nên chúng sinh ra $L$ trên $K$. Vậy $L$ là một trường phân rã của $f$.
 :::
 
+::: lean thm:ftgt-galois-equiv
+:::
+
 ::: figure fig:ftgt-galois-diamond {fig=a5-ftgt-galois-diamond width=0.95}
 Bốn điều kiện của @thm:ftgt-galois-equiv và chu trình các phép kéo theo trong chứng minh của nó. Mỗi mũi tên dùng một kết quả trước đó. Cận trên của số tự đẳng cấu cho (a) ⇒ (c), và định lý Artin cho (c) ⇒ (d). Một tích trên một quỹ đạo cho (d) ⇒ (b), và tích các đa thức tối tiểu cho (b) ⇒ (a).
 :::
@@ -53,6 +59,9 @@ trong đó $\beta$ chạy qua các phần tử phân biệt $\sigma(\alpha)$, $\
 
 ::: proof
 Phần thứ nhất là bước (d) ⇒ (b) ở trên, vì $L^G = K$. Phần thứ hai là định lý quỹ đạo-nhóm con ổn định (A3, @thm:act-orbit-stabilizer).
+:::
+
+::: lean prop:ftgt-orbit-minpoly
 :::
 
 Như vậy các liên hợp của $\alpha$ trên $K$, tức là các nghiệm của $m_\alpha$, là các ảnh của nó dưới nhóm Galois. Chẳng hạn, trong $\mathbb{Q}(\sqrt 2, \sqrt 3)$, quỹ đạo của $\sqrt 2 + \sqrt 3$ dưới $V_4$ là $\{\pm\sqrt 2 \pm \sqrt 3\}$, gồm bốn phần tử, và tích của bốn nhân tử là $x^4 - 10x^2 + 1$.
@@ -76,6 +85,9 @@ Cho $L/K$ là Galois và $E$ là một trường trung gian. Khi đó $L/E$ là 
 
 ::: proof
 Theo (a), $L$ là trường phân rã trên $K$ của một đa thức tách được $f \in K[x]$. Khi đó $L$ cũng được sinh trên $E$ bởi các nghiệm của $f$, nên nó là trường phân rã của $f$ trên $E$. Vậy $L/E$ là Galois theo (a), và $\lvert\operatorname{Gal}(L/E)\rvert = [L : E]$ theo (c). Một tự đẳng cấu giữ cố định $E$ thì giữ cố định $K$, nên $\operatorname{Gal}(L/E) \subseteq \operatorname{Gal}(L/K)$.
+:::
+
+::: lean prop:ftgt-galois-over-intermediate
 :::
 
 Bản thân trường $E$ không nhất thiết Galois trên $K$: $\mathbb{Q}(\sqrt[3]{2})$ nằm trong mở rộng Galois $\mathbb{Q}(\sqrt[3]{2}, \omega)$ của $\mathbb{Q}$. Những trường trung gian nào là Galois trên $K$ là phần 3 của định lý cơ bản.

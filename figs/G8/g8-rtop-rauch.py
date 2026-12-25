@@ -47,5 +47,5 @@ def picture(a, b):
         for t in (-A / 2, A / 2):
             ax.path([f(s, t) for s in np.linspace(0, S, 41)], color="ink", width=1.2)
         ax.path([f(S, t) for t in np.linspace(-A / 2, A / 2, 41)], color="accent", width=1.9)
-        ax.point(f(0, 0), "p", pos="above", r=1.7)
+        ax.point(f(0, 0), "p", pos="above", r=1.7, halo=True)
         ax.label(f(S, 0), text, pos="below", size="footnotesize", gap=4)

@@ -48,6 +48,9 @@ The set $U$ is a union of affine open sets that are mapped into affine open sets
 By Chevalley's theorem (@thm:mph-chevalley) $f(X)$ is constructible. So its complement $Z = S \setminus f(X)$ is constructible. We claim that $Z$ is stable under specialization. Let $\mathfrak{p}_0 \in Z$ and $\mathfrak{p}_1 \supseteq \mathfrak{p}_0$. If $\mathfrak{p}_1$ were the image of a prime $\mathfrak{q}_1$ of $B$, then by going down (@thm:flt-going-down) some $\mathfrak{q}_0 \subseteq \mathfrak{q}_1$ would lie over $\mathfrak{p}_0$. This contradicts $\mathfrak{p}_0 \in Z$. So $\mathfrak{p}_1 \in Z$. A constructible set of a Noetherian scheme that is stable under specialization is closed (@exr:mph-specialization). So $f(X)$ is open.
 :::
 
+::: lean thm:flm-open
+:::
+
 The Noetherian hypothesis enters twice: in Chevalley's theorem and in the last step. For any base it is enough that $f$ is flat and locally of finite presentation [@grothendieck1965, Théorème 2.4.6]. We do not prove this.
 
 ::: example ex:flm-open (Open and not open)

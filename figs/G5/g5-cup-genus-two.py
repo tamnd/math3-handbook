@@ -79,8 +79,8 @@ def plot(a, b):
         a.arrow(m - u, m + u, color="ink", width=1.0)
         a.label(m * 1.17, w, pos="center", size="footnotesize")
     a.segment(CORNERS[DIAG[0]], CORNERS[DIAG[1]], color="series2", width=1.2, dash="dashed")
-    a.label((-0.45, 0.05), "P_1", pos="center", size="footnotesize")
-    a.label((0.45, -0.05), "P_2", pos="center", size="footnotesize")
+    a.label((-0.45, 0.05), "P_2", pos="center", size="footnotesize")
+    a.label((0.45, -0.05), "P_1", pos="center", size="footnotesize")
     for p in CORNERS:
         a.point(p, r=1.8)
     a.view(-1.35, 1.35, -1.35, 1.35)

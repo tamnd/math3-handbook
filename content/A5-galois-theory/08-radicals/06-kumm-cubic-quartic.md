@@ -32,6 +32,9 @@ Since $(1 - \omega)(1 - \omega^2) = 2 - \omega - \omega^2 = 3$, the product is $
 3. The sum $r_1 + r_2$ is $3x_1$. The other two follow in the same way from $1 + \omega + \omega^2 = 0$ and $x_1 + x_2 + x_3 = 0$.
 :::
 
+::: lean thm:kumm-cubic
+:::
+
 The theorem gives Cardano's formula with $u = r_1/3$ and $v = r_2/3$: then $uv = -p/3$ and $u^3 + v^3 = -q$, as in @prop:kumm-cardano. It also shows each step of the formula as a step of the group (@fig:kumm-cubic). Suppose $f$ is irreducible over $K$ with group $S_3$, and let $L$ be its splitting field.
 
 - The first step adjoins $\delta = \sqrt{-4p^3 - 27q^2}$. It is fixed by $A_3$ and by nothing larger, so $K(\delta) = L^{A_3}$.
@@ -71,6 +74,9 @@ and in the same way the other differences are products of differences of roots. 
 2. Since $x_2 + x_3 + x_4 = -x_1$, expanding gives $s_1s_2s_3 = x_1(x_2x_3 + x_2x_4 + x_3x_4) + x_2x_3x_4 = e_3 = -q$.
 3. For example $s_1 - s_2 - s_3 = x_2 - x_1 - x_3 - x_4 = 2x_2$. The others are alike.
 4. Each $\theta_i$ depends only on a splitting of $\{1, 2, 3, 4\}$ into two pairs, and there are three such splittings. A permutation of the four indices permutes the three splittings, and this gives a homomorphism $S_4 \to S_3$. Each element of $V_4$ maps every splitting to itself. The transposition $(1\,2)$ swaps the second and third splittings, and $(2\,3)$ swaps the first and the second. So the image is all of $S_3$, and the kernel has $24/6 = 4$ elements, so it is $V_4$.
+:::
+
+::: lean thm:kumm-quartic
 :::
 
 The numbers $x_1x_2 + x_3x_4 = p - \theta_1$, and the two like it, are the roots of a cubic that Chapter 10 calls the resolvent cubic. It differs from $R$ by the shift $z \mapsto p - z$, and @exr:kumm-lagrange-quartic finds it.

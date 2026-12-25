@@ -41,8 +41,8 @@ BOX = (-2.0, 2.0, -2.0, 2.0)
 TS = np.linspace(0, 3.5, 200)
 
 ALT = ("Two panels. Left: the unit circle in accent, one grey orbit spiralling out to it from near the origin and "
-       "one spiralling in from outside. Right: graphs of the radius against time; curves that start below 1 rise "
-       "to the dashed line at height 1, curves that start above fall to it, and one curve stays at 1.")
+       "one spiralling in from outside. Right: graphs of the radius against time; curves that start below 1 rise to "
+       "the accent line at height 1, curves that start above fall to it, and one curve stays at 1.")
 
 
 @figure("n4-pbt-polar", size=(WIDE, 2.4), panels=2, share=False, alt=ALT)

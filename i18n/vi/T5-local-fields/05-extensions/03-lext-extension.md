@@ -1,7 +1,7 @@
 ---
 title: "Thác triển giá trị tuyệt đối"
 source: content/T5-local-fields/05-extensions/03-lext-extension.md
-source_hash: "dedf7e0d"
+source_hash: "6ecc57fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Gọi $f(x)$ là đa thức tối tiểu của $a$, với hạng tử tự do $a
 **Giá trị tuyệt đối.** Hàm @eq:lext-extension có tính nhân, chỉ bằng $0$ tại $0$, và với $c \in K$ nó cho $\lvert c^n \rvert^{1/n} = \lvert c \rvert$. Cho $a, b \in L$ với $\lvert a \rvert \leq \lvert b \rvert$ và $b \neq 0$. Khi đó $\lvert a/b \rvert \leq 1$, nên $a/b \in B$ theo @eq:lext-integral. Tập $B$ là một vành, nên $1 + a/b \in B$, và $\lvert 1 + a/b \rvert \leq 1$. Nhân với $\lvert b \rvert$, ta được $\lvert a + b \rvert \leq \lvert b \rvert = \max(\lvert a \rvert, \lvert b \rvert)$. Lại theo @eq:lext-integral, ta có $\mathcal{O}_L = B$.
 :::
 
+::: lean thm:lext-extension
+:::
+
 Giá trị tuyệt đối không phụ thuộc vào trường $L$ mà ta dùng để tính nó. Nếu $a$ có đa thức tối tiểu $x^m + \dots + a_0$ trên $K$ thì
 $$ \lvert a \rvert = \lvert a_0 \rvert^{1/m} , \qquad v(a) = \tfrac1m v(a_0) . $$ {#eq:lext-from-minpoly}
 Điều này cũng suy ra từ @eq:lext-norm-power. Vậy giá trị tuyệt đối thác triển lên mọi mở rộng đại số, hữu hạn hay vô hạn.
@@ -44,6 +47,9 @@ Cho $K$ là một trường đầy đủ phi Archimedes, và cho $\bar K$ là m�
 1. Hai phần tử bất kỳ của $\bar K$ nằm trong một mở rộng hữu hạn của $K$, nên @eq:lext-from-minpoly xác định một giá trị tuyệt đối trên $\bar K$. Nó là duy nhất, vì nó là duy nhất trên mỗi mở rộng hữu hạn.
 2. Các phần tử $x$ và $\sigma(x)$ có cùng đa thức tối tiểu trên $K$.
 3. Theo @eq:lext-from-minpoly, các giá trị là số hữu tỉ. Một nghiệm của $x^m = \pi$ có định giá $\frac1m$, nên mọi số hữu tỉ đều xuất hiện.
+:::
+
+::: lean cor:lext-conjugates
 :::
 
 ::: example ex:lext-sizes (Bốn độ lớn)

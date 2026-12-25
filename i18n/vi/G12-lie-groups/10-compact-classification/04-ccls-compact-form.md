@@ -1,7 +1,7 @@
 ---
 title: "Các đẳng cấu và dạng thực compact"
 source: content/G12-lie-groups/10-compact-classification/04-ccls-compact-form.md
-source_hash: "300029bd"
+source_hash: "a9a0f106"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Các phép chiếu từ $D$ đến $L$ và đến $L'$ là toàn ánh, vì các 
 
 ::: definition def:ccls-compact-form (Dạng thực compact)
 Cho $L$ là một đại số Lie phức hữu hạn chiều. Một **dạng thực compact** của $L$ là một [[real-form|dạng thực]] của $L$, đồng thời là một đại số Lie compact (@def:lhaa-compact-algebra).
+:::
+
+::: lean def:ccls-compact-form
 :::
 
 Vậy $\mathfrak{su}(n)$ là một dạng thực compact của $\mathfrak{sl}(n, \mathbb{C})$. Trên dạng này, ánh xạ $\sigma X = -X^*$ là ánh xạ đồng nhất. Trên $\mathfrak{sl}(n, \mathbb{C})$, ánh xạ này phản tuyến tính, nó là một tự đẳng cấu của đại số Lie thực, và nó đưa vectơ nghiệm $E_{jk}$ đến $-E_{kj}$. Ta tìm một ánh xạ như vậy trong trường hợp tổng quát.

@@ -1,7 +1,7 @@
 ---
 title: Định lý de Rham
 source: content/G4-manifolds/10-de-rham/07-drc-de-rham-theorem.md
-source_hash: "05d5a28a"
+source_hash: "ae23203d"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Trên $S^1$, đồng điều $H_1$ được sinh bởi đường tròn, và $I$ 
 
 ::: definition def:drc-good-cover (Phủ tốt)
 Một **phủ tốt** của một đa tạp $M$ có số chiều $n$ là một phủ mở $\{U_\alpha\}$ của $M$ trong đó mỗi giao hữu hạn khác rỗng $U_{\alpha_1} \cap \dots \cap U_{\alpha_r}$ vi phôi với $\mathbb{R}^n$.
+:::
+
+::: lean def:drc-good-cover
 :::
 
 Mỗi đa tạp đều có một phủ tốt. Hãy chọn một mêtric Riemann, và phủ $M$ bằng các quả cầu nhỏ lồi trắc địa. Một giao của các quả cầu như vậy lại lồi trắc địa, và một tập mở lồi trắc địa vi phôi với $\mathbb{R}^n$ [@bott1982, Theorem 5.1]. Một đa tạp compact có một phủ tốt hữu hạn. Đường tròn có phủ tốt gồm ba cung, nhưng không có phủ tốt gồm hai cung, vì hai cung gặp nhau theo hai mảnh.

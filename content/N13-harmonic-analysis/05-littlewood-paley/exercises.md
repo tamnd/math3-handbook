@@ -79,6 +79,9 @@ $$ S(u) = 2^N \Big( u^4 + 6 u^2 \sigma^2 + 3 \sigma^4 - 2 \sum_{j=1}^N a_j^4 \Bi
 For $u = 0$ this is @eq:hlp-fourth-moment. Why does the induction need all $u$?
 :::
 
+::: lean exr:hlp-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why the square function in @thm:hlp-sharp does not change if we change the signs of some pieces $D_j f$, and why this says something about the norm of $f$.

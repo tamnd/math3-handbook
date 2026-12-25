@@ -16,6 +16,9 @@ The same group permutes the three vertices. Let $P(g)$ be the $3 \times 3$ matri
 Let $G$ be a group and $k$ a field. A **representation** of $G$ over $k$ is a vector space $V$ over $k$ with a homomorphism $\rho: G \to \mathrm{GL}(V)$ into the group of the invertible linear maps of $V$. The **degree of the representation** is $\dim V$.
 :::
 
+::: lean def:rgal-representation
+:::
+
 We say that $V$ is a representation when $\rho$ is clear, and we write $gv$ for $\rho(g)v$. A homomorphism gives $\rho(1) = I$ and $\rho(g^{-1}) = \rho(g)^{-1}$ (@exr:rgal-lean-inverse). In this book $G$ is finite and $V$ has finite dimension, unless we say otherwise. A basis $e_1, \dots, e_n$ of $V$ turns each $\rho(g)$ into a matrix, and so gives a homomorphism $G \to \mathrm{GL}_n(k)$, a matrix representation of degree $n$. The triangle gives a representation of $S_3$ of degree $2$, and the vertices give one of degree $3$.
 
 ## A change of basis

@@ -15,10 +15,10 @@ assert AN * BN - A * B == AN * (BN - B) + B * (AN - A) == F(91, 100)
 assert AN * (BN - B) == F(46, 100) and B * (AN - A) == F(45, 100)
 a, b, an, bn = (float(t) for t in (A, B, AN, BN))
 
-ALT = ("A rectangle of width 2 and height 1.5, shaded grey and labelled ab, inside a larger rectangle of width 2.3 "
-       "and height 1.7. The extra area is two strips in colour: one along the top, of width 2.3 and height 0.2, "
-       "labelled a_n times (b_n - b); one along the right side, of width 0.3 and height 1.5, labelled b times "
-       "(a_n - a).")
+ALT = ("A rectangle of width a = 2 and height b = 1.5, shaded grey and labelled ab, inside a larger rectangle of "
+       "width a_n = 2.3 and height b_n = 1.7. The extra area is two strips in colour: one along the top, of width "
+       "2.3 and height 0.2, labelled a_n times (b_n - b); one along the right side, of width 0.3 and height 1.5, "
+       "labelled b times (a_n - a).")
 
 
 @figure("n1-limit-product", size=(FULL * 0.62, 2.3), alt=ALT)

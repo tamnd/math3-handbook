@@ -17,6 +17,9 @@ $$ \eta\eta' = \zeta^3 + \zeta^4 + \zeta^6 + \zeta^7 = \zeta^3 + \zeta^4 + \zeta
 So $\eta$ and $\eta'$ are the roots of $x^2 + x - 1$, which are $\frac{-1 \pm \sqrt 5}{2}$. Since $\cos 72^\circ > 0$, $\eta = \frac{\sqrt 5 - 1}{2}$, and $\cos 72^\circ = \eta/2$.
 :::
 
+::: lean prop:rcc-pentagon
+:::
+
 The proof grouped the roots $\zeta^k$ in pairs and found a quadratic for the sums. Gauss turned this grouping into a method, and Chapter 7 uses it for the 17-gon. @fig:rcc-pentagon turns the formula into a construction.
 
 ::: figure fig:rcc-pentagon {fig=a5-rcc-pentagon width=0.75}
@@ -35,6 +38,9 @@ $$ \eta_1\eta_2 = \eta_1 + \eta_3, \qquad \eta_2\eta_3 = \eta_1 + \eta_2, \qquad
 For example $\eta_1\eta_2 = \zeta^3 + \zeta^6 + \zeta^8 + \zeta^{11} = \zeta^3 + \zeta^6 + \zeta + \zeta^4$. The sum of the three products is $2(\eta_1 + \eta_2 + \eta_3) = -2$. Finally $\eta_1\eta_2\eta_3 = (\eta_1 + \eta_3)\eta_3 = \eta_2 + \eta_3 + \eta_3^2$, and $\eta_3^2 = \zeta^6 + 2 + \zeta^8 = \eta_1 + 2$. So the product is $\eta_1 + \eta_2 + \eta_3 + 2 = 1$. By Vieta's formulas (@eq:splf-vieta) the $\eta_k$ are the roots of
 $$ x^3 + x^2 - 2x - 1 . $$
 A rational root would be $\pm 1$, and these give $-1$ and $1$. So the cubic is irreducible by @thm:irrt-degree-three, and $\eta_1$ has degree 3. By @thm:rcc-wantzel, $\cos(2\pi/7) = \eta_1/2$ is not constructible.
+:::
+
+::: lean prop:rcc-heptagon
 :::
 
 @fig:rcc-heptagon shows the three numbers $\eta_k/2$ as the feet of vertical chords.
@@ -59,10 +65,16 @@ $$ \Phi(x) \equiv \frac{(x - 1)^{p^a}}{(x - 1)^{p^{a-1}}} = (x - 1)^{p^{a-1}(p-1
 So every coefficient of $\Phi(x + 1)$ but the leading one is divisible by $p$. The constant term is $\Phi(1) = p$, since $y = 1$ at $x = 1$, and $p^2$ does not divide it. By @thm:irrt-eisenstein, $\Phi(x + 1)$ is irreducible, and so is $\Phi$. So $\Phi$ is the minimal polynomial of $\zeta$.
 :::
 
+::: lean lem:rcc-prime-power
+:::
+
 For $a = 1$ this is the irreducibility of $1 + x + \dots + x^{p-1}$ from A4 (@prop:irrt-cyclotomic-prime). The primes that the regular polygons allow have a special form.
 
 ::: definition def:rcc-fermat-prime (Fermat prime)
 A **Fermat prime** is a prime number of the form $2^{2^k} + 1$ with $k \geq 0$.
+:::
+
+::: lean def:rcc-fermat-prime
 :::
 
 For $k = 0, 1, 2, 3, 4$ the numbers $2^{2^k} + 1$ are 3, 5, 17, 257 and 65537, all prime. Fermat guessed that all such numbers are prime. Euler found that $2^{32} + 1 = 641 \cdot 6700417$. No other Fermat prime is known.

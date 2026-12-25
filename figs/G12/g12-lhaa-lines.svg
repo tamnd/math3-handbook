@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.01pt" height="211.84pt" viewBox="0 0 212.01 211.84">
 <!-- figure g12-lhaa-lines from figs/G12/g12-lhaa-lines.py, function picture; fig:lhaa-lines -->
-<metadata id="m3-figure">{"name": "g12-lhaa-lines", "source": "figs/G12/g12-lhaa-lines.py", "function": "picture", "labels": ["fig:lhaa-lines"], "sha256": "b876bbbd1b2a61eb4336015932e64d0ae08bea6d84c26a121ca3e3a1d267663e", "alt": "A circle with an ellipse inside and sixty lines in all directions. The lines that cross the ellipse are blue, the other lines are gray."}</metadata>
+<metadata id="m3-figure">{"name": "g12-lhaa-lines", "source": "figs/G12/g12-lhaa-lines.py", "function": "picture", "labels": ["fig:lhaa-lines"], "sha256": "3d6111727b63919c09ad77886ff2511116799e3cf641bbec7b860c9282714042", "alt": "A circle with an ellipse inside and sixty lines in all directions. The lines that cross the ellipse are green, the other lines are gray."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 77 0.41 L 180 0.41 L 180 192 L 77 192 Z M 77 0.41 "/>

@@ -107,6 +107,9 @@ Let $q$ be odd, and let $g \in \mathbb{F}_q[t]$ be monic and squarefree of degre
 Prove in Lean that a form of degree $d \geq 1$ in more than $d$ variables over a finite field has a nontrivial zero. Mathlib has the theorem of Chevalley and Warning as `char_dvd_card_solutions`.
 :::
 
+::: lean exr:lpos-lean
+:::
+
 ## Talk about it
 
 1. *Which column is the model?* Many theorems were found first for numbers and then for polynomials, and some the other way round. Take the reciprocity law, the Riemann hypothesis and the conjecture of Artin. In which column was the first proof, and what did the other column learn from it?

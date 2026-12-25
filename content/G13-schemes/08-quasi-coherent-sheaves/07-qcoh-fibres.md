@@ -16,6 +16,9 @@ The fibre is the pullback of $\mathcal{F}$ under the morphism $\operatorname{Spe
 The **support of a sheaf** $\mathcal{F}$ of modules is the set $\operatorname{Supp}\mathcal{F}$ of the points $x$ with $\mathcal{F}_x \ne 0$.
 :::
 
+::: lean def:qcoh-support
+:::
+
 For $\widetilde{M}$ this is the support of the module $M$ (@def:lclz-support).
 
 ## Generators of the fibre

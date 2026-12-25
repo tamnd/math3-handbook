@@ -10,6 +10,9 @@ Some quintics over $\mathbb{Q}$ are solvable by radicals. The polynomial $x^5 - 
 A subgroup $G$ of $S_n$ is a **transitive subgroup** when it acts transitively on $\{1, \dots, n\}$: for all $i$ and $j$ some $\sigma \in G$ has $\sigma(i) = j$.
 :::
 
+::: lean def:quin-transitive-subgroup
+:::
+
 The Galois group of an irreducible polynomial of degree $n$ is a transitive subgroup of $S_n$, once the roots are numbered (@prop:ftgt-transitive). Renumbering the roots replaces $G$ by a conjugate $\pi G \pi^{-1}$, so the group of a polynomial is defined up to conjugacy in $S_n$.
 
 To name the subgroups of $S_5$, number the points $0, 1, 2, 3, 4$ and read them as the elements of $\mathbb{Z}/5$. The maps $k \mapsto ak + b$ with $a \in (\mathbb{Z}/5)^\times$ and $b \in \mathbb{Z}/5$ form a group $F_{20}$ of order 20. It contains these subgroups:

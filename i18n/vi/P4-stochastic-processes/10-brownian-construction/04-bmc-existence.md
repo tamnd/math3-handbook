@@ -1,7 +1,7 @@
 ---
 title: Chuyển động Brown từ định lý Kolmogorov
 source: content/P4-stochastic-processes/10-brownian-construction/04-bmc-existence.md
-source_hash: "77c4aa1f"
+source_hash: "7e1f9c67"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Thương Hölder nhị phân $K_n(\gamma)$ của một quỹ đạo mô phỏng 
 
 Đây là cách dựng thứ hai của chuyển động Brown, sau cách dựng của Lévy. Cách dựng của Lévy là một tổng các hàm tường minh với các hệ số chuẩn độc lập, và một chương trình có thể làm theo nó. Mỗi mức điền các trung điểm của mức trước.
 
-::: algorithm alg:bmc-levy (Các trung điểm của Lévy)
+::: algorithm alg:bmc-levy (Các trung điểm của Lévy) {lean="none: thư viện này chỉ có các hiệp phương sai của một bước, chưa có phân phối đồng thời"}
 Biết các giá trị tại hai đầu mút của một khoảng độ dài $h$, giá trị tại trung điểm là trung bình của chúng cộng một biến $N(0, h/4)$ độc lập. Sau $n$ mức, quỹ đạo được biết tại các thời điểm $k 2^{-n}$, với đúng phân phối đồng thời.
 
 ```go file=examples/P4/brownian/brownian.go region=levy
@@ -65,9 +65,6 @@ func LevyPath(rng *rand.Rand, n int) []float64 {
     return b
 }
 ```
-:::
-
-::: lean alg:bmc-levy
 :::
 
 Cách dựng của mục này không cho một công thức như vậy. Bù lại, nó chỉ cần các phân phối và một cận mômen, nên nó dùng được cho mọi quá trình của Mục 10.8. Hai quá trình có cùng phân phối trên không gian các hàm liên tục, vì một phân phối ở đó được xác định bởi các phân phối hữu hạn chiều của nó. Phân phối này là độ đo Wiener (@def:brown-wiener-measure).

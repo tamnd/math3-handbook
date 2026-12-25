@@ -1,7 +1,7 @@
 ---
 title: "Các cấu xạ phẳng"
 source: content/G13-schemes/11-flat-morphisms/02-flm-flat.md
-source_hash: "70588ce1"
+source_hash: "33efadad"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,12 @@ Cho $f : X \to S$ là một cấu xạ của các lược đồ và $x \in X$ v�
 Một bó $\mathcal{F}$ các $\mathcal{O}_X$-môđun là *phẳng trên $S$ tại $x$* nếu $\mathcal{F}_x$ là một môđun phẳng trên $\mathcal{O}_{S,f(x)}$. Nó là *phẳng trên $S$* nếu điều này đúng tại mỗi $x \in X$. Cấu xạ $f$ là một **cấu xạ phẳng** nếu $\mathcal{O}_X$ phẳng trên $S$. Trong trường hợp này ta cũng gọi các thớ $X_s$, với $s \in S$, là một **họ phẳng** trên $S$.
 :::
 
+::: lean def:flm-flat
+:::
+
 Để tính toán, ta cần các vành của các tập mở afin.
 
-::: proposition prop:flm-affine (Phép thử afin)
+::: proposition prop:flm-affine (Phép thử afin) {lean="none: Mathlib chỉ có phát biểu cho bó cấu trúc, không có cho một bó tựa nhất quán"}
 Cho $f : X \to S$ là một cấu xạ và $\mathcal{F}$ là một bó tựa mạch lạc trên $X$. Các điều sau tương đương.
 
 1. Bó $\mathcal{F}$ phẳng trên $S$.
@@ -48,10 +51,16 @@ Với $X = \operatorname{Spec} B$ và $S = \operatorname{Spec} A$, cấu xạ l�
 2. Lược đồ $X_T$ được phủ bởi các tập afin $\operatorname{Spec} B \otimes_A A'$, trong đó $\operatorname{Spec} B \subseteq X$ và $\operatorname{Spec} A' \subseteq T$ được ánh xạ vào $\operatorname{Spec} A \subseteq S$. Trên một tập như vậy, kéo lùi ứng với môđun $M \otimes_B (B \otimes_A A') = M \otimes_A A'$ với $M = \mathcal{F}(\operatorname{Spec} B)$. Môđun này phẳng trên $A'$ theo phần 1 của @prop:flt-base-change.
 :::
 
+::: lean prop:flm-permanence
+:::
+
 Một cấu xạ phẳng không nhất thiết đi qua mọi điểm của đáy.
 
 ::: definition def:flm-faithfully-flat (Cấu xạ phẳng trung thành)
 Một cấu xạ của các lược đồ là một **cấu xạ phẳng trung thành** nếu nó phẳng và toàn ánh.
+:::
+
+::: lean def:flm-faithfully-flat
 :::
 
 Theo @thm:flt-faithful, $\operatorname{Spec} B \to \operatorname{Spec} A$ là phẳng trung thành khi và chỉ khi $B$ là một $A$-môđun phẳng trung thành. Các cấu xạ toàn ánh vẫn là toàn ánh qua phép đổi cơ sở (@exr:fpr-surjective), nên các cấu xạ phẳng trung thành cũng vậy.

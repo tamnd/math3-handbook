@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/08-forms-on-manifolds/exercises.md
-source_hash: "1dc78578"
+source_hash: "9874de1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -141,4 +141,7 @@ example {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] {k : ℕ}
     extDeriv (extDeriv ω) = 0 := by
   sorry
 ```
+:::
+
+::: lean exr:dfm-lean
 :::

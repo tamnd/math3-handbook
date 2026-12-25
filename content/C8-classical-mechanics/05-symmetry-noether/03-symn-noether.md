@@ -16,10 +16,16 @@ $$ I_X(p, v) = \Bigl\langle\frac{\partial L}{\partial v}(p, v), X(p)\Bigr\rangle
 on $TQ$. If the flow $h_s$ of $X$ keeps $L$, then $I_X$ is the Noether integral of $h_s$.
 :::
 
+::: lean def:symn-noether-integral
+:::
+
 ::: theorem thm:symn-noether (Noether's theorem)
 Let $(Q, L)$ be a Lagrangian system and let $h_s$ be a one-parameter group of symmetries with the generator $X$. Then
 $$ I_X = \Bigl\langle\frac{\partial L}{\partial v}, \frac{d}{ds}\Big|_{s=0} h_s\Bigr\rangle $$
 is constant along each motion. The same is true if $h_s$ is only the local flow of a field $X$ that keeps $L$. If $L$ does not depend on $t$ and the matrix $W$ is invertible on $TQ$, then $I_X$ is a first integral of the field $Z$ of the motions on $TQ$.
+:::
+
+::: lean thm:symn-noether
 :::
 
 This is **Noether's theorem** for mechanics. We give two proofs. The first is a short calculation. The second shows where the constant comes from.

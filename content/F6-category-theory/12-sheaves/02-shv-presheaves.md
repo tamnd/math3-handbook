@@ -74,6 +74,9 @@ The package `sheaf` stores a finite space by the sets $U_x$, as bit masks, like 
 5. check that each map from $U$ to $U$ is the identity, and that restricting from $U$ to $V$ and then to $W$ is restricting from $U$ to $W$
 :::
 
+::: lean alg:shv-presheaf
+:::
+
 ```go file=examples/F6/sheaf/sheaf.go region=presheaf
 for i, u := range p.Opens {
     p.Res[i] = make([][]int, n)

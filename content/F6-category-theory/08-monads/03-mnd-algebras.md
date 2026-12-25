@@ -42,6 +42,9 @@ For $n \ge 1$, take $L = [[x_1, \dots, x_{n-1}], [x_n]]$. The law gives $a([x_1,
 Let $f \colon (X, a) \to (Y, b)$ be a morphism of algebras. The equation $f \circ a = b \circ T(f)$ at $[\,]$ and at $[x, y]$ gives $f(e) = e$ and $f(x y) = f(x) f(y)$. Conversely, a monoid homomorphism preserves products of $n$ elements, so $f(a(w)) = b(T(f)(w))$ for each list $w$.
 :::
 
+::: lean thm:mnd-list-monoids
+:::
+
 So the category of algebras for the list monad is the category $\mathsf{Mon}$ of monoids, up to an isomorphism of categories. Three instances follow.
 
 1. $\mathbb{Z}/3\mathbb{Z}$ under addition gives the structure map of @fig:mnd-algebra.
@@ -82,6 +85,9 @@ For a monad on finite sets, the package `monad` lists the algebras on $\{0, \dot
 3. | compute the table of $T(a) \colon T(T(X)) \to T(X)$
 4. | if $a(\mu_X(s)) = a(T(a)(s))$ for each $s \in T(T(X))$, record $a$
 5. return the recorded maps
+:::
+
+::: lean alg:mnd-algebras
 :::
 
 There are at most $n^{t - n}$ choices in step 2, and each costs $O(|T(T(X))|)$ steps. For the maybe monad on $3$ points this finds the $3$ choices of a base point. For the power set monad on $2$ points it finds the $2$ orders of the set as a chain. For $\mathbb{Z}/2 \times -$ on $3$ points it finds the $4$ actions of $\mathbb{Z}/2$ on a $3$-set. The list monad is infinite, so the function `ListAlgebras` uses the lists of length at most $3$, and on $2$ points it finds the $4$ monoids. Here is the test of step 4.

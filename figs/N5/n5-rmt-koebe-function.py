@@ -48,8 +48,8 @@ def clipped(c):
 
 ALT = ("Two panels. On the left, the unit disc with four circles about the centre and twelve radii. On the right, "
        "the plane with a thick ray along the negative real axis from -1/4 to the left edge, nested closed curves "
-       "around the origin that stretch far to the right, arcs that leave the origin and run out of the window, and a "
-       "small dashed circle of radius 1/4 about the origin that touches the end of the ray.")
+       "around the origin that stretch far to the right, arcs that leave the origin and bend back to the ray or run "
+       "out of the window, and a small dashed circle of radius 1/4 about the origin that touches the end of the ray.")
 
 
 @figure("n5-rmt-koebe-function", size=(FULL, 2.4), panels=2, share=False, ratios=(1, 1.15), alt=ALT)

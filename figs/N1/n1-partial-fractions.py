@@ -35,7 +35,7 @@ assert p1(Fr(3)) == Fr(2, 3) and p2(Fr(3)) == Fr(1, 3) and f(Fr(3)) == 1
 Y = 4.0
 
 
-@figure("n1-partial-fractions", size=(FULL, 2.4), aspect="auto", alt="The graph of a rational function with poles at x = -2 and x = 1, drawn dark, and the graphs of its two simple parts, each with one of the poles, drawn light and dashed. At x = 3 the dark height 1 is the sum of the heights 2/3 and 1/3.")
+@figure("n1-partial-fractions", size=(FULL, 2.4), aspect="auto", alt="The graph of a rational function with poles at x = -2 and x = 1, drawn dark, and the graphs of its two simple parts, each with one of the poles, drawn in grey, the one with the pole at x = 1 solid and the one with the pole at x = -2 dashed. At x = 3 the dark height 1 is the sum of the heights 2/3 and 1/3.")
 def partial_fractions(c):
     c.axes(-5, 5, -Y, Y, xlabel="x", ylabel="y", xticks=[-4, -2, 1, 3, 4], yticks=[-2, 1, 2], origin=(-5, 0),
            xticklabels=["", "", "", "3", "4"])

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G12-lie-groups/02-exponential-map/exercises.md
-source_hash: "9d3d88b9"
+source_hash: "ae6807d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,4 +91,7 @@ theorem exp_add_of_commuting {n : Type*} [Fintype n] [DecidableEq n]
     exp (A + B) = exp A * exp B := by
   sorry
 ```
+:::
+
+::: lean exr:gexp-lean
 :::

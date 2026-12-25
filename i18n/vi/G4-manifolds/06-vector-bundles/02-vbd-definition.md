@@ -1,7 +1,7 @@
 ---
 title: Phân thớ vectơ
 source: content/G4-manifolds/06-vector-bundles/02-vbd-definition.md
-source_hash: "d24fa2d4"
+source_hash: "9a6adb0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,8 +17,14 @@ Cho $M$ là một đa tạp trơn và $k \ge 0$ là một số nguyên. Một **
 Đa tạp $E$ là không gian toàn phần, $M$ là không gian đáy và $\pi$ là phép chiếu. Một phân thớ hạng $1$ là một phân thớ đường.
 :::
 
+::: lean def:vbd-vector-bundle
+:::
+
 ::: definition def:vbd-trivialization (Tầm thường hóa địa phương)
 Một ánh xạ $\Phi$ như trong điều kiện 2 của @def:vbd-vector-bundle là một **tầm thường hóa địa phương** của $E$ trên $U$. Ta viết $\Phi(\xi) = (\pi(\xi), \Phi_p(\xi))$ với $\xi \in E_p$, để $\Phi_p \colon E_p \to \mathbb{R}^k$ là một đẳng cấu tuyến tính. Một tầm thường hóa địa phương trên toàn bộ $M$ là một tầm thường hóa toàn cục.
+:::
+
+::: lean def:vbd-trivialization
 :::
 
 @fig:vbd-trivialization vẽ hai tầm thường hóa địa phương của cùng một phân thớ đường trên hai khoảng giao nhau.
@@ -51,6 +57,9 @@ $$ \Phi_\alpha \circ \Phi_\beta^{-1}(p, v) = \big( p, \, g_{\alpha\beta}(p) \, v
 Ánh xạ $g_{\alpha\beta} \colon U_\alpha \cap U_\beta \to \mathrm{GL}(k, \mathbb{R})$ là **hàm chuyển** từ $\Phi_\beta$ sang $\Phi_\alpha$.
 :::
 
+::: lean def:vbd-transition
+:::
+
 Hàm chuyển là trơn. Cột thứ $j$ của nó tại $p$ là thành phần thứ hai của $\Phi_\alpha \circ \Phi_\beta^{-1}(p, \mathbf{e}_j)$, một hàm trơn theo $p$.
 
 ::: example ex:vbd-tangent-transition (Các hàm chuyển của TM)
@@ -67,6 +76,9 @@ Trên xích đạo $\lVert \mathbf{u} \rVert = 1$, ma trận này là $I - 2\mat
 1. Cho $(\Phi_\alpha)$ là các tầm thường hóa địa phương của một phân thớ vectơ hạng $k$ trên các tập $U_\alpha$, với các hàm chuyển $g_{\alpha\beta}$. Khi đó $g_{\alpha\alpha}(p) = I$ với $p \in U_\alpha$, và
 $$ g_{\alpha\beta}(p) \, g_{\beta\gamma}(p) = g_{\alpha\gamma}(p) , \qquad p \in U_\alpha \cap U_\beta \cap U_\gamma . $$ {#eq:vbd-cocycle}
 2. Ngược lại, cho $(U_\alpha)$ là một phủ mở của một đa tạp trơn $n$ chiều $M$, và cho $g_{\alpha\beta} \colon U_\alpha \cap U_\beta \to \mathrm{GL}(k, \mathbb{R})$ là các ánh xạ trơn với $g_{\alpha\alpha} = I$ và @eq:vbd-cocycle. Khi đó có một phân thớ vectơ $\pi \colon E \to M$ hạng $k$ với các tầm thường hóa địa phương $\Phi_\alpha$ trên $U_\alpha$ có các hàm chuyển là các ánh xạ $g_{\alpha\beta}$.
+:::
+
+::: lean thm:vbd-cocycle
 :::
 
 Quy tắc @eq:vbd-cocycle là **điều kiện đối chu trình**, và một họ $(g_{\alpha\beta})$ thỏa nó là một đối chu trình. Với $\gamma = \alpha$, nó cho $g_{\alpha\beta} \, g_{\beta\alpha} = I$, nên $g_{\beta\alpha}(p) = g_{\alpha\beta}(p)^{-1}$.
@@ -247,6 +259,9 @@ Phép thử `TestCocycle` lấy mẫu $1000$ điểm ngẫu nhiên trên mỗi p
 
 ::: definition def:vbd-bundle-map (Đồng cấu phân thớ)
 Cho $\pi \colon E \to M$ và $\pi' \colon E' \to M'$ là các phân thớ vectơ. Một **đồng cấu phân thớ** trên một ánh xạ trơn $f \colon M \to M'$ là một ánh xạ trơn $F \colon E \to E'$ với $\pi' \circ F = f \circ \pi$ và tuyến tính trên mỗi thớ, như một ánh xạ $E_p \to E'_{f(p)}$. Khi $M' = M$ và $f = \mathrm{id}$, nó là một đồng cấu phân thớ trên $M$. Một đẳng cấu phân thớ là một đồng cấu phân thớ trên $M$ có nghịch đảo cũng là một đồng cấu phân thớ. Các phân thớ đẳng cấu được ký hiệu $E \cong E'$.
+:::
+
+::: lean def:vbd-bundle-map
 :::
 
 Trong các tầm thường hóa địa phương trên $U$, một đồng cấu phân thớ trên $M$ có dạng $(p, v) \mapsto (p, A(p) v)$ với một ánh xạ trơn $A$ từ $U$ vào tập các ma trận cỡ $k' \times k$.

@@ -8,11 +8,14 @@ title: The quotient of Verdier
 A *triangulated subcategory* $\mathcal{N}$ of a triangulated category $\mathcal{T}$ is a full subcategory that contains $0$ and is closed under isomorphisms and under the shifts $[1]$ and $[-1]$. If it contains the first two objects of a distinguished triangle, it also contains the third one. It is a **thick subcategory** if it also contains $X$ and $Y$ whenever it contains $X \oplus Y$.
 :::
 
+::: lean def:tria-thick
+:::
+
 By TR2 it then contains all three objects of a distinguished triangle if it contains any two of them. For an abelian category $\mathcal{A}$ the acyclic complexes form a thick subcategory of $\mathsf{K}(\mathcal{A})$. More generally, @exr:tria-kernel does this for each homological functor.
 
 We want to make the objects of $\mathcal{N}$ zero. Then the morphisms with a third object in $\mathcal{N}$ must become isomorphisms, by @prop:tria-five. Let $S_{\mathcal{N}}$ be the class of the morphisms $s\colon X \to Y$ that have a distinguished triangle $X \xrightarrow{s} Y \to N \to X[1]$ with $N \in \mathcal{N}$. For the acyclic complexes $S_{\mathcal{N}}$ is the class of the quasi-isomorphisms (@cor:lexh-cone-qis).
 
-::: theorem thm:tria-verdier-quotient (Verdier quotient)
+::: theorem thm:tria-verdier-quotient (Verdier quotient) {lean="none: this library has not stated the quotient category and its universal property yet"}
 Let $\mathcal{N}$ be a triangulated subcategory of $\mathcal{T}$.
 
 1. $S_{\mathcal{N}}$ admits a calculus of fractions.

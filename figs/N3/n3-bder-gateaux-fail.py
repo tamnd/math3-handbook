@@ -24,9 +24,9 @@ for s in S:
 X = [-1.25 + 2.5 * i / 300 for i in range(301)]
 T = [-1.5 + 3 * i / 300 for i in range(301)]
 ALT = ("Two panels. Left: in the plane, six cubic curves y = s x cubed through the origin, on which the function is "
-       "constant, with values one half on y = x cubed and minus one half on y = minus x cubed, and a dashed line "
-       "y = x. Right: the values of the function along the line y = x, a bump that tends to 0 at 0, and along the "
-       "curve y = x cubed, the constant one half.")
+       "constant, with values one half on y = x cubed and minus one half on y = minus x cubed, and a dashed line y = "
+       "x. Right: the values of the function along the line y = x, a curve with two humps that falls to 0 at 0 "
+       "between them, and along the curve y = x cubed, the constant one half.")
 
 
 def halo_axes(c, *args, **kw):

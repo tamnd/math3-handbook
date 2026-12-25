@@ -1,7 +1,7 @@
 ---
 title: "Số mũ 3"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/07-cyfd-exponent-three.md
-source_hash: "fc9b3ee6"
+source_hash: "68d47778"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Ta có $\omega - 1 = -\lambda$ và $\omega^2 - 1 = -\lambda(1 + \omega)$, và c�
 
 Phép xuống thang làm đổi phương trình. Ngay cả khi ta bắt đầu với $x^3 + y^3 = z^3$, phương trình tiếp theo có một đơn vị ở vế phải. Vậy ta chứng minh định lý cho mọi đơn vị cùng một lúc. @fig:cyfd-descent cho thấy bước mà chứng minh lặp lại.
 
-::: theorem thm:cyfd-three (Số mũ 3)
+::: theorem thm:cyfd-three (Số mũ 3) {lean="none: thư viện này chỉ có phát biểu cho các số nguyên, không có cho các số nguyên Eisenstein"}
 Cho $u$ là một đơn vị của $\mathbb{Z}[\omega]$. Khi đó phương trình $x^3 + y^3 = uz^3$ không có nghiệm nào trong $\mathbb{Z}[\omega]$ với $xyz \neq 0$. Nói riêng, không có các số nguyên $x, y, z$ với $x^3 + y^3 = z^3$ và $xyz \neq 0$.
 :::
 
@@ -66,9 +66,6 @@ $$ b^3 + \varepsilon c^3 = u_1 a^3 . $$ {#eq:cyfd-descent}
 Vế phải chia hết cho $\lambda^3$, nên chia hết cho $3$. Theo @lem:cyfd-cubes, $\pm1 \pm \varepsilon \equiv 0 \pmod 3$. Vậy $\varepsilon = \pm1$ theo @lem:cyfd-unit-three, và $\varepsilon = \varepsilon^3$. Nghiệm mới là $x_1 = b$, $y_1 = \varepsilon c$, $z_1 = a$.
 
 *Trường hợp C: $\lambda \mid x$ hoặc $\lambda \mid y$.* Phương trình đối xứng theo $x$ và $y$, nên cho $\lambda \mid x$. Khi đó $\lambda \nmid yz$, và $uz^3 = x^3 + y^3 \equiv y^3 \pmod{\lambda^3}$. Theo @lem:cyfd-cubes, $\pm u \equiv \pm 1 \pmod 3$, nên $u = \pm1$ và $u = u^3$. Do đó $(uz)^3 + (-y)^3 = x^3$. Đây là một nghiệm thuộc loại của trường hợp B, với đơn vị $1$. Vậy trường hợp C cũng là không thể.
-:::
-
-::: lean thm:cyfd-three
 :::
 
 ::: figure fig:cyfd-descent {fig=t2-cyfd-descent width=0.95}

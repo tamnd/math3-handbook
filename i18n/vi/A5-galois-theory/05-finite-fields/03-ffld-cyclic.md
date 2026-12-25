@@ -1,7 +1,7 @@
 ---
 title: Nhóm nhân
 source: content/A5-galois-theory/05-finite-fields/03-ffld-cyclic.md
-source_hash: "e735b20d"
+source_hash: "34c026f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong mỗi ví dụ của @sec:ffld-order, có một phần tử mà các lũy 
 
 ::: definition def:ffld-generator (Phần tử sinh và lôgarit rời rạc)
 Cho $\mathbb{F}_q$ là một trường hữu hạn. Một **phần tử sinh của nhóm nhân** là một phần tử $g$ mà các lũy thừa $g^0, g^1, \dots, g^{q-2}$ của nó là mọi phần tử của $\mathbb{F}_q^\times$. Với một $g$ như vậy và $a \in \mathbb{F}_q^\times$, **lôgarit rời rạc trong trường hữu hạn** của $a$ theo cơ số $g$ là số $k$ duy nhất với $0 \leq k < q - 1$ và $g^k = a$. Ta viết nó là $\operatorname{ind}_g(a)$, như T1 làm với modulo một số nguyên tố.
+:::
+
+::: lean def:ffld-generator
 :::
 
 ::: proposition prop:ffld-generators (Các phần tử sinh của nhóm nhân)
@@ -26,6 +29,9 @@ Cho $q$ là một lũy thừa của số nguyên tố.
 1. $\mathbb{F}_q^\times$ là một nhóm con hữu hạn của chính nó, nên nó là nhóm cyclic theo @prop:fab-field-cyclic. Nó có $q - 1$ phần tử.
 2. Trong một nhóm cyclic cấp $m$ với phần tử sinh $g$, phần tử $g^k$ có cấp $m/\gcd(k, m)$. Vậy $g^k$ có cấp $m$ đúng khi $\gcd(k, m) = 1$, và có $\varphi(m)$ số $k$ như vậy với $0 \leq k < m$.
 3. Đặt $m = q - 1$ và gọi $d$ là cấp của $a$, một ước của $m$. Nếu $d < m$ thì $m/d > 1$ có một ước nguyên tố $\ell$, và $d$ chia hết $m/\ell$. Khi đó $a^{m/\ell} = 1$. Ngược lại, nếu $a^{m/\ell} = 1$ với một $\ell$ nào đó thì $d \leq m/\ell < m$.
+:::
+
+::: lean prop:ffld-generators
 :::
 
 Phép thử ở phần 3 chỉ cần các số nguyên tố chia hết $q - 1$, và một lũy thừa cho mỗi số. Một phần tử ngẫu nhiên là một phần tử sinh với xác suất $\varphi(q - 1)/(q - 1)$, ít nhất là $1/3$ với mọi trường của chương này. Vậy một phép tìm kiếm qua các phần tử kết thúc sau vài lần thử.
