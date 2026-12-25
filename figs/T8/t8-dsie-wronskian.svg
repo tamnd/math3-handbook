@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.42pt" height="198.07pt" viewBox="0 0 309.42 198.07">
 <!-- figure t8-dsie-wronskian from figs/T8/t8-dsie-wronskian.py, function plot; fig:dsie-wronskian -->
-<metadata id="m3-figure">{"name": "t8-dsie-wronskian", "source": "figs/T8/t8-dsie-wronskian.py", "function": "plot", "labels": ["fig:dsie-wronskian"], "sha256": "322d2051fd2a66e7d8e305226b2acc135233fd0b1ea8521b145440c6e477a505", "alt": "Two graphs over x from 1.24 to 1.28, with a vertical scale from -0.0005 to 0.0015. The dashed graph of P(x, alpha) touches the x axis at alpha = 1.2599 and stays above it. The solid graph of P(x, 63/50) lies a little lower and crosses the axis twice, at 5/4 and at about 1.2697."}</metadata>
+<metadata id="m3-figure">{"name": "t8-dsie-wronskian", "source": "figs/T8/t8-dsie-wronskian.py", "function": "plot", "labels": ["fig:dsie-wronskian"], "sha256": "bef37074be03331fccdd71b6bc2acd8ac36a86fab5c0ec3175a6645be8d8f87f", "alt": "Two graphs over x from 1.24 to 1.28, with a vertical scale from -0.0005 to 0.0015. The dashed graph of P(x, alpha) touches the x axis at alpha = 1.2599 and stays above it. The solid graph of P(x, 63/50) lies a little lower and crosses the axis twice, at 5/4 and at about 1.2699."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

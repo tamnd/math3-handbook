@@ -27,9 +27,9 @@ Z2 = lo
 assert 1.26 < Z2 < 1.271
 S = 1000  # the vertical unit is 1/1000
 
-ALT = ("Two graphs over x from 1.24 to 1.28, with a vertical scale from -0.0005 to 0.0015. The dashed graph of "
-       "P(x, alpha) touches the x axis at alpha = 1.2599 and stays above it. The solid graph of P(x, 63/50) lies a "
-       "little lower and crosses the axis twice, at 5/4 and at about 1.2697.")
+ALT = ("Two graphs over x from 1.24 to 1.28, with a vertical scale from -0.0005 to 0.0015. The dashed graph of P(x, "
+       "alpha) touches the x axis at alpha = 1.2599 and stays above it. The solid graph of P(x, 63/50) lies a little "
+       "lower and crosses the axis twice, at 5/4 and at about 1.2699.")
 
 
 @figure("t8-dsie-wronskian", size=(4.4, 2.8), aspect="auto", alt=ALT)
