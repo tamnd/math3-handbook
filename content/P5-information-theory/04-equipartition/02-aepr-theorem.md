@@ -42,7 +42,7 @@ For the coin with $a = 0.1$, $n = 1000$ and $\varepsilon = 0.05$ the bound is $\
 @fig:aepr-paths shows the strong form of the theorem. Each line follows one sequence of tosses, and the lines run together at the height $0.469$.
 
 ::: figure fig:aepr-paths {fig=p5-aepr-paths width=1.0}
-Twenty random sequences from the coin with the chance $0.1$. Each line shows $\frac1n \log \frac1{p(X^n)}$ for $n$ from $10$ to $2000$. The dashed line is the entropy $h(0.1) = 0.469$. At $n = 2000$ all values lie between $0.433$ and $0.507$.
+Twenty random sequences from the coin with the chance $0.1$. Each line shows $\frac1n \log \frac1{p(X^n)}$ for $n$ from $10$ to $2000$. The dashed line is the entropy $h(0.1) = 0.469$. At $n = 2000$ all values lie between $0.432$ and $0.508$.
 :::
 
 ## What "equal" means here
