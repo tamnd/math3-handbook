@@ -103,11 +103,11 @@ If $\mathcal{C}$ is not strict, apply the theorem in an equivalent strict catego
 
 A picture built from $\mu$ and $\eta$ is thus the image of a map in $\mathsf{Ord}$, and we read this map by following each strand from the top to the bottom. Two pictures are equal in all monoids exactly if they give the same map. So there are four morphisms $M^{\otimes 3} \to M^{\otimes 2}$, those of @ex:hpfm-four-maps.
 
+There is also a normal form. Each $f \colon m \to n$ is in exactly one way a surjection $m \to r$ followed by an injection $r \to n$, where $r$ is the number of values of $f$. The surjection consists of the products and the injection of the units, as in @fig:hpfm-ordinals. So each picture of a monoid can be redrawn with all products first and all units last.
+
 ::: figure fig:hpfm-ordinals {fig=f14-hpfm-ordinals width=0.95}
 The map $f \colon 5 \to 4$ with the sizes $(2, 0, 3, 0)$. Left: the map with arrows. Middle: the same map as a surjection $5 \to 2$ followed by an injection $2 \to 4$. Right: the string diagram. All products stand above all units.
 :::
-
-There is also a normal form. Each $f \colon m \to n$ is in exactly one way a surjection $m \to r$ followed by an injection $r \to n$, where $r$ is the number of values of $f$. The surjection consists of the products and the injection of the units, as in @fig:hpfm-ordinals. So each picture of a monoid can be redrawn with all products first and all units last.
 
 ::: check chk:hpfm-monoids
 1. What is a module over the one-element monoid in sets?

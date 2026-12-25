@@ -13,6 +13,8 @@ A **Hopf algebra** is a bialgebra $H$ in which $1_H$ has an inverse $S \colon H 
 $$ \sum S(x_1) x_2 = \varepsilon(x) 1 = \sum x_1 S(x_2) . $$ {#eq:hpfm-antipode}
 :::
 
+In @fig:hpfm-antipode the strand of $x$ splits, and its two parts meet again after $S$ has acted on one of them.
+
 ::: figure fig:hpfm-antipode {fig=f14-hpfm-antipode width=0.95}
 The axiom of the antipode. Split, apply $S$ to one of the two strands, and multiply. The result is the counit followed by the unit, so the strand is cut.
 :::

@@ -74,6 +74,8 @@ Define $\Delta(a) = ac = ca$. Then $\Delta(ab) = a(bc) = a \Delta(b)$ and $\Delt
 $$ \sum_i \Delta(u_i) \otimes v_i = \sum_i c u_i \otimes v_i = \sum_{i, j} u_j \otimes v_j u_i \otimes v_i = \sum_j u_j \otimes v_j c = \sum_j u_j \otimes \Delta(v_j) . $$
 :::
 
+In @fig:hpfm-frobenius the two equations are three pictures of one shape.
+
 ::: figure fig:hpfm-frobenius {fig=f14-hpfm-frobenius width=0.95}
 The Frobenius law $a \Delta(b) = \Delta(ab) = \Delta(a) b$. A strand between a coproduct and a product can slide from one side to the other. All three pictures have the same connected shape, with two ends above and two ends below.
 :::

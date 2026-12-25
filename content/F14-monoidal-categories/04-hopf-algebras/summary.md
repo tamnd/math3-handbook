@@ -18,14 +18,14 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\mathsf{Mod}_M(\mathcal{C})$ | the category of modules over the monoid object $M$ | @sec:hpfm-monoids |
-| $\mathsf{Ord}$, $\oplus$ | the category of finite ordered sets $n$, with the sum as tensor product | @sec:hpfm-monoids |
+| $\mathsf{Ord}$ | the category of finite ordered sets $n$, with the sum $m \oplus n$ as tensor product | @sec:hpfm-monoids |
 | $\mu_k$ | the product of $k$ factors in a monoid object | @sec:hpfm-monoids |
 | $\Delta$, $\varepsilon$ | the coproduct and the counit | @sec:hpfm-coalgebras |
-| $\sum c_1 \otimes c_2$ | the coproduct of $c$ in Sweedler notation | @sec:hpfm-coalgebras |
+| $c_1 \otimes c_2$ | with a sum sign, the coproduct of $c$ in Sweedler notation | @sec:hpfm-coalgebras |
 | $f * g$ | the convolution of $f$ and $g$ | @sec:hpfm-coalgebras |
 | $G(C)$, $P(C)$ | the group-like and the primitive elements | @sec:hpfm-coalgebras, @sec:hpfm-bialgebras |
 | $S$ | the antipode | @sec:hpfm-antipode |
 | $\beta$ | the shear map $x \otimes y \mapsto \sum x_1 \otimes x_2 y$ | @sec:hpfm-hopf-monoids |
 | $H_{n, q}$ | Taft's algebra | @sec:hpfm-taft |
-| $H^*$, $\widehat{G}$ | the dual Hopf algebra, the group of characters | @sec:hpfm-frobenius |
+| $\widehat{G}$ | the group of characters of $G$ | @sec:hpfm-frobenius |
 | $\tau$, $a \tau$ | a Frobenius form, the form $x \mapsto \tau(xa)$ | @sec:hpfm-frobenius |

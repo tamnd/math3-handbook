@@ -25,11 +25,11 @@ Now write out the second condition. By @eq:hpfm-tensor-coalgebra the map $\mu \c
 A **bialgebra** over $K$ is a vector space with an algebra structure and a coalgebra structure that satisfy the four equations @eq:hpfm-bialgebra-product and @eq:hpfm-bialgebra-counit. A map of bialgebras is a linear map that is a homomorphism of algebras and a morphism of coalgebras.
 :::
 
+In @fig:hpfm-bialgebra the first axiom has a crossing, the symmetry $\sigma$. So the pictures have a meaning in each symmetric monoidal category, and @sec:hpfm-hopf-monoids uses this.
+
 ::: figure fig:hpfm-bialgebra {fig=f14-hpfm-bialgebra width=0.95}
 The four axioms of a bialgebra. Left: first multiply and then split is the same as first split both factors, exchange the two middle strands, and then multiply twice. Right: the units and counits pass through $\Delta$ and $\mu$, and a unit followed by a counit is the empty picture.
 :::
-
-In @fig:hpfm-bialgebra the first axiom has a crossing, the symmetry $\sigma$. So the pictures have a meaning in each symmetric monoidal category, and @sec:hpfm-hopf-monoids uses this.
 
 ::: example ex:hpfm-bialgebras (Four bialgebras)
 1. *Monoid algebras.* For a monoid $M$ the algebra $K[M]$ with $\Delta(m) = m \otimes m$ and $\varepsilon(m) = 1$ is a bialgebra. The four equations hold on the basis $M$.

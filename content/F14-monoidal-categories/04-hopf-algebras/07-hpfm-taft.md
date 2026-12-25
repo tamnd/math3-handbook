@@ -78,18 +78,18 @@ The Go program in `examples/F14/hopf` stores such an algebra by its tables. It c
 at := func(i, j int) int { return i*n + j%n } // the place of x^i g^j
 h.One[at(0, 0)] = 1
 for i := range n {
-	for j := range n {
-		for k := range n - i { // (x^i g^j)(x^k g^l) = q^(jk) x^(i+k) g^(j+l)
-			for l := range n {
-				h.Mul[at(i, j)][at(k, l)][at(i+k, j+l)] = power(q, j*k, p)
-			}
-		}
-	}
+    for j := range n {
+        for k := range n - i { // (x^i g^j)(x^k g^l) = q^(jk) x^(i+k) g^(j+l)
+            for l := range n {
+                h.Mul[at(i, j)][at(k, l)][at(i+k, j+l)] = power(q, j*k, p)
+            }
+        }
+    }
 }
 g, x := h.basis(at(0, 1)), h.basis(at(1, 0))
 h.extend(at, n,
-	h.Tensor(g, g), h.sum(h.Tensor(h.One, x), h.Tensor(x, g)), // Δ(g), Δ(x)
-	h.basis(at(0, n-1)), h.scale(p-1, h.basis(at(1, n-1)))) // S(g), S(x)
+    h.Tensor(g, g), h.sum(h.Tensor(h.One, x), h.Tensor(x, g)), // Δ(g), Δ(x)
+    h.basis(at(0, n-1)), h.scale(p-1, h.basis(at(1, n-1)))) // S(g), S(x)
 ```
 
 ::: check chk:hpfm-taft
