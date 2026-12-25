@@ -527,5 +527,5 @@ Shelf D adds 94B at graduate level (D16) and at research level (D25), and 94C at
 - **P10 Percolation and Lattice Models.** The chapter on Schramm-Loewner evolution moves to the new P12; P10 ends with Cardy's formula.
 - **P11 Stochastic PDE.** The integrable side of KPZ moves to the new P13; P11 keeps the KPZ equation as a singular SPDE.
 - **New research volumes.** P12 Schramm-Loewner Evolution and Liouville Quantum Gravity, P13 Interacting Particles and KPZ Universality, P14 Mixing Times, P15 High-Dimensional Statistics, P16 Causal Inference, P17 Bayesian Nonparametrics, P18 Distribution-Free Inference and P19 Modern Coding Theory. P15 to P18 give MSC 62 research volumes, and P19 gives MSC 94 one; quantum codes are a chapter of P19, not a volume.
-- **Budget.** The shelf grows from 11 volumes and 4,650 pages to 19 volumes and 7,850 pages.
+- **Budget.** The shelf grows from 11 volumes and 4,650 pages to 19 volumes and 7,850 pages at that time.
 - **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: P3 466 (was 450), P4 455 (was 450).
