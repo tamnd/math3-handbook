@@ -4967,6 +4967,87 @@
     en: [semantically secure]
   home: C9/01-security-definitions/06-secd-reductions
   prerequisites: [security-reduction, efficient-adversary, negligible-function]
+# Chapter 5
+- id: public-key-encryption
+  term:
+    en: public-key encryption scheme
+    vi: hệ mã hóa khóa công khai
+  forms:
+    en: [public-key encryption, public-key encryption schemes]
+  home: C9/05-rsa-encryption/01-rsac-opening
+  prerequisites: [public-key, symmetric-cipher, security-game]
+- id: key-encapsulation-mechanism
+  term:
+    en: key encapsulation mechanism
+    vi: cơ chế đóng gói khóa
+  forms:
+    en: [KEM, key encapsulation mechanisms]
+  home: C9/05-rsa-encryption/02-rsac-hybrid
+  prerequisites: [public-key-encryption]
+- id: hybrid-encryption
+  term:
+    en: hybrid encryption
+    vi: mã hóa lai
+  forms:
+    en: [hybrid scheme, hybrid schemes]
+  home: C9/05-rsa-encryption/02-rsac-hybrid
+  prerequisites: [key-encapsulation-mechanism, symmetric-cipher]
+- id: trapdoor-permutation
+  term:
+    en: trapdoor permutation
+    vi: hoán vị cửa sập
+  forms:
+    en: [trapdoor permutations]
+  home: C9/05-rsa-encryption/03-rsac-assumption
+  prerequisites: [efficient-adversary, negligible-function]
+- id: rsa-problem
+  term:
+    en: RSA problem
+    vi: bài toán RSA
+  forms:
+    en: [RSA assumption]
+  home: C9/05-rsa-encryption/03-rsac-assumption
+  prerequisites: [rsa, trapdoor-permutation, carmichael-function]
+- id: wiener-attack
+  term:
+    en: Wiener's attack
+    vi: tấn công Wiener
+  home: C9/05-rsa-encryption/05-rsac-small-exponents
+  prerequisites: [rsa, cf-convergent]
+- id: oaep-padding
+  term:
+    en: OAEP
+    vi: OAEP
+  forms:
+    en: [optimal asymmetric encryption padding]
+  home: C9/05-rsa-encryption/06-rsac-padding
+  prerequisites: [rsa-problem, public-key-encryption]
+- id: rabin-cryptosystem
+  term:
+    en: Rabin cryptosystem
+    vi: hệ mật Rabin
+  home: C9/05-rsa-encryption/07-rsac-rabin
+  prerequisites: [quadratic-residue, chinese-remainder-theorem, public-key-encryption]
+- id: goldwasser-micali-cryptosystem
+  term:
+    en: Goldwasser-Micali cryptosystem
+    vi: hệ mật Goldwasser-Micali
+  forms:
+    en: [Goldwasser-Micali scheme]
+  home: C9/05-rsa-encryption/07-rsac-rabin
+  prerequisites: [jacobi-symbol, quadratic-residue, public-key-encryption]
+- id: quadratic-residuosity-assumption
+  term:
+    en: quadratic residuosity assumption
+    vi: giả thiết thặng dư bậc hai
+  home: C9/05-rsa-encryption/07-rsac-rabin
+  prerequisites: [jacobi-symbol, quadratic-residue, negligible-function]
+- id: quadratic-sieve
+  term:
+    en: quadratic sieve
+    vi: sàng bậc hai
+  home: C9/05-rsa-encryption/08-rsac-factoring
+  prerequisites: [smooth-number, chinese-remainder-theorem]
 - id: averaging-principle
   term:
     en: averaging principle

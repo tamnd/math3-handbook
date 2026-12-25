@@ -39,7 +39,7 @@ Let $(\mathrm{Gen}, \mathrm{Enc}, \mathrm{Dec})$ be a public-key encryption sche
 
 In the game with chosen ciphertexts $\mathcal{A}$ may also, at any time, send a word $c$ and get $\mathrm{Dec}(sk, c)$. After step 2 the query $c = c^*$ is not allowed.
 
-The scheme is secure under chosen plaintexts, or **CPA-secure**, if for each efficient adversary the advantage $\mathrm{Adv}(\mathcal{A}) = \lvert \Pr[b' = b] - \frac12 \rvert$ in the first game is negligible. It is secure under chosen ciphertexts, or **CCA-secure**, if the same holds in the second game.
+The scheme is secure under chosen plaintexts, or CPA-secure, if for each efficient adversary the advantage $\mathrm{Adv}(\mathcal{A}) = \lvert \Pr[b' = b] - \frac12 \rvert$ in the first game is negligible. It is secure under chosen ciphertexts, or CCA-secure, if the same holds in the second game.
 :::
 
 Compare this with @def:symc-cpa. There $\mathcal{A}$ may ask for encryptions under the hidden key. Here the key for encryption is not hidden, and $\mathcal{A}$ computes $\mathrm{Enc}(pk, m)$ itself for each $m$ that it likes. So an encryption oracle would give nothing new, and the game has none. The game with chosen ciphertexts is the game of @def:symc-cca with a public key. The decryption queries model a receiver who answers questions about ciphertexts. A server that reports "bad padding" for some words and "accepted" for others is such a receiver, and @sec:rsac-padding shows that this is enough for an attack.

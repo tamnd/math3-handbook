@@ -4,6 +4,12 @@ title: RSA
 
 Two people who never met want to share a secret, and every message between them passes over an open line. All the ciphers of Chapters 1 to 4 begin with a key that both sides already have. Where does that first key come from? In 1976 Diffie and Hellman proposed an answer: split the key in two parts [@diffie1976]. One part locks and the other part unlocks. The lock can be given to everybody, and only its owner can open it. A year later Rivest, Shamir and Adleman found such a lock in the integers [@rivest1978]. Raise a number to a power $e$ modulo $N = pq$, and only the person who knows $p$ and $q$ can undo the power.
 
+::: figure fig:rsac-hybrid {fig=c9-rsac-hybrid width=0.9}
+How a message travels under a public key. The sender draws a fresh key $k$ for a symmetric cipher and locks it with the public key $pk$ of the receiver. The message goes under $k$. The receiver opens the first part with the secret key $sk$, and then the second part with $k$. @sec:rsac-hybrid proves that this pair is as secure as its two parts.
+:::
+
+Public-key operations are slow, so the lock holds only a short key, and a symmetric cipher of Chapter 3 carries the message, as @fig:rsac-hybrid shows.
+
 F1 shows that the lock works: decryption gives the message back. This chapter asks whether the lock is secure, and what "secure" means here. The answer has three parts. First, a definition: the games of Chapter 3, played with a public key. Second, an assumption: the power map is hard to invert without the factors. Third, a construction that turns the assumption into a scheme that satisfies the definition. The plain power map, called textbook RSA, does not satisfy it. We show this with attacks on toy numbers, and each attack shows why a definition or a parameter is needed.
 
 All examples of the chapter use one running key. The modulus is $N = 1019 \cdot 1013 = 1032247$, and the key and its message come back in every section. The numbers are small, so that you can check each step by hand or with a few lines of code. Real moduli have at least 2048 bits.
