@@ -4744,6 +4744,9 @@ Words of the running text:
 | sunflower; petal; root (of a Δ-system) | hoa hướng dương; cánh hoa; lõi |
 | support of a name; thin tree; random real | giá của tên; cây mảnh; số thực ngẫu nhiên |
 | to dominate (a function); meagre set | trội hơn; tập gầy |
+| master condition; predense below $q$ | điều kiện chủ của $X$, with the English in brackets the first time; tiền trù mật dưới $q$ |
+| end extension; initial part; to add a club inside a stationary set | mở rộng cuối; phần đầu; thêm một tập club vào trong một tập dừng |
+| centered set of conditions; decreasing sequence; lower bound | tập điều kiện có tâm; dãy giảm; cận dưới |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 
 ### 5.37 Diophantine approximation (T8)
