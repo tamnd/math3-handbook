@@ -6510,3 +6510,66 @@
     vi: [poset thích đáng, các poset thích đáng]
   home: F9/07-chain-conditions/08-pcar-proper
   prerequisites: [forcing-poset, dense-subset-of-poset, elementary-substructure, stationary-set]
+- id: linear-monoidal-category
+  term:
+    en: linear monoidal category
+    vi: phạm trù monoidal tuyến tính
+  forms:
+    en: [linear monoidal categories]
+    vi: [các phạm trù monoidal tuyến tính]
+  home: F14/01-monoidal-categories/02-mnct-examples
+  prerequisites: [monoidal-category, vector-space]
+- id: eckmann-hilton-argument
+  term:
+    en: Eckmann-Hilton argument
+    vi: lập luận Eckmann-Hilton
+  forms:
+    en: [Eckmann-Hilton arguments]
+    vi: [các lập luận Eckmann-Hilton]
+  home: F14/01-monoidal-categories/04-mnct-scalars
+  prerequisites: [monoid]
+- id: scalar-of-a-monoidal-category
+  term:
+    en: scalar of a monoidal category
+    vi: vô hướng của phạm trù monoidal
+  forms:
+    en: [scalars of a monoidal category]
+    vi: [các vô hướng của phạm trù monoidal]
+  home: F14/01-monoidal-categories/04-mnct-scalars
+  prerequisites: [monoidal-category]
+- id: oplax-monoidal-functor
+  term:
+    en: oplax monoidal functor
+    vi: hàm tử monoidal đối lỏng
+  forms:
+    en: [oplax monoidal functors]
+    vi: [các hàm tử monoidal đối lỏng]
+  home: F14/01-monoidal-categories/05-mnct-functors
+  prerequisites: [monoidal-functor]
+- id: monoidal-natural-transformation
+  term:
+    en: monoidal natural transformation
+    vi: phép biến đổi tự nhiên monoidal
+  forms:
+    en: [monoidal natural transformations]
+    vi: [các phép biến đổi tự nhiên monoidal]
+  home: F14/01-monoidal-categories/05-mnct-functors
+  prerequisites: [monoidal-functor, natural-transformation]
+- id: monoidal-equivalence
+  term:
+    en: monoidal equivalence
+    vi: tương đương monoidal
+  forms:
+    en: [monoidal equivalences, monoidally equivalent]
+    vi: [các tương đương monoidal, tương đương monoidal với nhau]
+  home: F14/01-monoidal-categories/06-mnct-equivalence
+  prerequisites: [monoidal-functor, equivalence-of-categories]
+- id: three-cocycle
+  term:
+    en: 3-cocycle of a group
+    vi: 3-đối chu trình của nhóm
+  forms:
+    en: [3-cocycles of a group, 3-cocycle, 3-cocycles]
+    vi: [các 3-đối chu trình của nhóm, 3-đối chu trình, các 3-đối chu trình]
+  home: F14/01-monoidal-categories/07-mnct-cocycle
+  prerequisites: [group, monoidal-category]
