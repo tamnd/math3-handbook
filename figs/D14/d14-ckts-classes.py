@@ -4,13 +4,13 @@ from mhb.figlib import FULL, figure, tint
 
 CHAIN = [r"\mathrm{AC}^0", r"\mathrm{NC}^1", r"\mathrm{L}", r"\mathrm{NL}", r"\mathrm{AC}^1", r"\mathrm{NC}^2",
          r"\mathrm{NC}", r"\mathrm{P}", r"\mathrm{BPP}", r"\mathrm{P/poly}"]
-STRICT = {0, 8}   # the places of the inclusions that are known to be strict
+STRICT = {0, 8}   # the places of the inclusions that are strict by the theorems of the chapter
 assert len(CHAIN) == 10 and max(STRICT) == len(CHAIN) - 2
 
 ALT = ("A row of ten boxes from left to right, joined by lines: AC 0, NC 1, L, NL, AC 1, NC 2, NC, P, BPP and P/poly. "
        "Each class is contained in the next one. Colored signs for not equal stand above the first line, between AC 0 and NC 1, and "
-       "above the last line, between BPP and P/poly. A brace below the boxes from NC 1 to BPP has the text no strict "
-       "inclusion known between neighbors. The first and the last box are colored.")
+       "above the last line, between BPP and P/poly. A brace below the boxes from NC 1 to BPP has the text this book "
+       "does not decide which are strict. The first and the last box are colored.")
 
 
 @figure("d14-ckts-classes", size=(FULL, 1.3), alt=ALT)
@@ -32,6 +32,6 @@ def classes(c):
     c.segment((left, y + 0.12), (left, y), width=0.6, color="muted")
     c.segment((right, y + 0.12), (right, y), width=0.6, color="muted")
     c.segment((left, y), (right, y), width=0.6, color="muted")
-    c.text(((left + right) / 2, y), "no strict inclusion known between neighbors", pos="below", size="footnotesize",
+    c.text(((left + right) / 2, y), "this book does not decide which are strict", pos="below", size="footnotesize",
            color="muted")
     c.view(-0.45, at[-1] + 0.65, -0.95, 0.45)

@@ -18,7 +18,7 @@ Let $A \in \mathrm{BPP}$. The error of its machine is at most $\frac13 \leq \fra
 Fix $n \geq 2$ and choose $r \in \{0, 1\}^{p(n)}$ at random. By the union bound, $M(x, r)$ is wrong for at least one $x$ of length $n$ with probability less than $2^n \cdot 2^{-n} = 1$. So there is a word $r_n$ for which $M(x, r_n)$ is right for all $x$ of length $n$. Take $r_n$ as the advice. The set of all $\langle x, r \rangle$ such that $M(x, r)$ accepts is in $\mathrm{P}$. For the three words of length less than $2$ the machine uses a table. So $A \in \mathrm{P/poly}$ by @thm:ckts-advice.
 :::
 
-Most words $r$ are good if we make the error smaller still. But the proof gives no fast way to find one and to be sure of it. A generator as in @prop:ckts-generator would do more.
+The proof gives no fast way to find a good word. A generator as in @prop:ckts-generator would do more.
 
 ## Small circuits for SAT
 
@@ -50,7 +50,7 @@ where $C$ runs through the circuits with $m$ inputs and at most $p(n)$ gates. If
 *The level.* The codes of the circuits have one length, and this length can be computed from $n$ in polynomial time. So @eq:ckts-karp-lipton has the form $\exists \forall$ of @def:phie-hierarchy, by Part 1 of @prop:phie-rules. This shows $\Pi_2^p \subseteq \Sigma_2^p$, and @thm:phie-collapse gives $\mathrm{PH} = \Sigma_2^p$.
 :::
 
-The original proof asks a circuit for $\mathrm{SAT}$ and fixes one variable after the other. Then the formulas become shorter, and one needs a circuit for each length or a formula that is made longer again. The set $B$ avoids this.
+One can also ask a circuit for $\mathrm{SAT}$ and fix one variable after the other. Then the formulas become shorter, and one needs a circuit for each length. The set $B$ avoids this.
 
 ::: example ex:ckts-karp-lipton (One input with four pairs of letters)
 Let $x$ be the code of a formula, and let $\langle x, yz \rangle \in D$ if $y_1 y_2 z_1 z_2$ satisfies it. For
@@ -60,7 +60,7 @@ a right circuit $C$ finds $z = 10, 11, 00, 11$ for $y = 00, 01, 10, 11$. For $y 
 The circuit that always says yes gives $z = 11$ for all $y$. For $y = 00$ the last clause is false. So this circuit is no proof of $x \in A$.
 :::
 
-If the hierarchy does not stop at level $2$, then $\mathrm{SAT}$ has no circuits of polynomial size. So we expect that $\mathrm{SAT}$ needs large circuits, for the same reason for which we expect that the levels are different. Together the two theorems of this section show more: if $\mathrm{NP} \subseteq \mathrm{BPP}$, then $\mathrm{PH} = \Sigma_2^p$.
+So if the hierarchy does not stop at level $2$, then $\mathrm{SAT}$ has no circuits of polynomial size. With @thm:ckts-adleman, $\mathrm{NP} \subseteq \mathrm{BPP}$ also gives $\mathrm{PH} = \Sigma_2^p$.
 
 ::: check chk:ckts-karp-lipton
 1. Why is an error of $\frac13$ for each $x$ not enough for the union bound in the proof of @thm:ckts-adleman?

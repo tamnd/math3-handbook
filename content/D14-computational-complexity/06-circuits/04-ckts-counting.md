@@ -27,7 +27,7 @@ For $n = 100$ most functions need more than $2^{100} / 200 > 6 \cdot 10^{27}$ ga
 :::
 
 ::: figure fig:ckts-count {fig=d14-ckts-count width=0.8}
-The number $\log N(10, s)$ for $s$ gates against $\log 2^{2^{10}} = 1024$. For $s = \lfloor 2^{10} / 20 \rfloor = 51$ the count is far below the line.
+The number $\log N(10, s)$ for $s$ gates against $\log 2^{2^{10}} = 1024$. For $s = \lfloor 2^{10} / 20 \rfloor = 51$ the count is far below the line. From $s = 70$ on, the count is larger than the number of functions.
 :::
 
 ## Every function has a circuit of nearly this size
@@ -82,7 +82,7 @@ So the size grows by at most $n$ in each step. Take the first function in this s
 
 By @thm:ckts-shannon hard functions are everywhere, but the count does not show one. For a function that depends on all its $n$ variables, $n - 1$ gates are necessary (@exr:ckts-all-variables). A proof of $\mathrm{P} \neq \mathrm{NP}$ by @cor:ckts-lower-bound needs a set in $\mathrm{NP}$ whose size grows faster than each polynomial.
 
-J. Li and T. Yang proved in 2022 that a certain function which is computable in polynomial time needs $3.1 \, n - o(n)$ gates [@liyang2022]. This is a constant times $n$, and the corollary needs more than each polynomial. In a manuscript of 25 October 2026, OpenAI claims that the exponential time hypothesis is false. As a consequence it claims that some set in $\mathrm{E}$ with an oracle in $\mathrm{NP}$ needs more than $c \, n$ gates for each constant $c$ and infinitely many $n$ [@openai2026an]. On 25 December 2026 this had not been refereed. That set need not be in $\mathrm{NP}$.
+J. Li and T. Yang proved in 2022 that a certain function which is computable in polynomial time needs $3.1 \, n - o(n)$ gates [@liyang2022]. This is a constant times $n$, and the corollary needs more than each polynomial. In a manuscript of 25 October 2026, not refereed on 25 December 2026, OpenAI claims an algorithm for $\mathrm{3SAT}$ with $n$ variables in time $2^{o(n)}$ [@openai2026an]. This is said to give a set in $\mathrm{E}$ with an oracle in $\mathrm{NP}$ that needs more than $c \, n$ gates, for each constant $c$ and infinitely many $n$.
 
 ::: check chk:ckts-counting
 1. Where does the proof of @thm:ckts-shannon use that the output is the last gate?

@@ -3,6 +3,8 @@
 // function, and Barrington's programs with permutations of five points.
 package circuits
 
+import "slices"
+
 // Op is a function of two bits. The bit 2a+b of the number is its value at (a, b).
 type Op uint8
 
@@ -65,17 +67,13 @@ func (c *Circuit) Eval(x []bool) []bool {
 	return out
 }
 
-// Depth returns the largest number of gates on a way from an input to an output.
+// Depth returns the largest depth of a node.
 func (c *Circuit) Depth() int {
 	d := make([]int, 2+c.N, 2+c.N+len(c.Gates))
 	for _, g := range c.Gates {
 		d = append(d, 1+max(d[g.A], d[g.B]))
 	}
-	depth := 0
-	for _, w := range c.Out {
-		depth = max(depth, d[w])
-	}
-	return depth
+	return slices.Max(d)
 }
 
 // Majority returns the circuit of Section 6.1 with four gates for the majority of three bits.

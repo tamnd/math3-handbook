@@ -2,7 +2,7 @@
 title: Five states are enough
 ---
 
-A machine reads the letters of $x$ in a fixed order, some of them many times. Between two reads it keeps only a little information: one of $w$ states. How much can it compute for a constant $w$? With $w = 2$ it finds the parity. The majority seems to need a counter, and so about $\log n$ bits. For some years people tried to prove this.
+A machine reads the letters of $x$ in a fixed order, some of them many times. Between two reads it keeps only a little information: one of $w$ states. How much can it compute for a constant $w$? With $w = 2$ it finds the parity. The majority seems to need a counter, and so about $\log n$ bits.
 
 ::: definition def:ckts-branching (Branching program) {lean="none: Mathlib has no branching programs"}
 A [[branching-program|**branching program**]] with $n$ inputs, *width* $w$ and *length* $\ell$ is a list of $\ell$ *instructions* $(v_t, g_t, h_t)$ with a set $F \subseteq \{1, \dots, w\}$. Here $v_t$ is one of the inputs $x_1, \dots, x_n$ or a constant, and $g_t$ and $h_t$ are functions from $\{1, \dots, w\}$ to itself. The program starts in the state $1$. In step $t$ it changes the state $a$ to $g_t(a)$ if $v_t = 1$, and to $h_t(a)$ if $v_t = 0$. It *accepts* $x$ if the state is in $F$ after the last step.
@@ -101,7 +101,7 @@ With $\sigma = (1\,3\,2\,5\,4)$ the gate $x \wedge y$ gives the program
 $$ (x, \alpha, e) , \quad (y, \beta, e) , \quad (x, \alpha^{-1}, e) , \quad (y, \beta^{-1}, e) . $$
 @fig:ckts-barrington follows five tokens. For $x = y = 1$ the token $1$ ends at $3$. For $x = 1$ and $y = 0$ only $\alpha$ and $\alpha^{-1}$ act, and each token comes back.
 
-A circuit of depth $6$ gives at most $4^6 = 4096$ instructions. The complete tree of depth $6$ with gates $\wedge$ and $\vee$ needs all of them. A program of width $2^{6}$ could store more, but here $5$ states are enough.
+A circuit of depth $6$ without gates $\oplus$ and $\leftrightarrow$ gives at most $4^6 = 4096$ instructions. For the complete tree of depth $6$ with gates $\wedge$ and $\vee$ the construction gives exactly this number. A program of width $2^{6}$ could store more, but here $5$ states are enough.
 :::
 
 ::: figure fig:ckts-barrington {fig=d14-ckts-barrington width=0.95}
@@ -120,7 +120,7 @@ For a set $A \subseteq \{0, 1\}^*$ the following are equivalent.
 From 1 to 2: for depth $D \leq c \log n + c$ the length is at most $16^D \leq 16^c n^{4c}$ for $n \geq 1$. From 2 to 3 there is nothing to prove. From 3 to 1: code a function from $\{1, \dots, w\}$ to itself by $w^2$ bits. The function of one instruction depends on one bit. The composition of two functions is a circuit of constant size, and a balanced tree composes $\ell$ functions in depth $O(1 + \log \ell)$.
 :::
 
-So also the majority of $n$ bits has a program of width $5$ and polynomial length, since it has circuits of depth $O(\log n)$. The counter is not necessary. The information is spread over a long product.
+So also the majority of $n$ bits has a program of width $5$ and polynomial length. To see that depth $O(\log n)$ is enough, count the ones. A block of constant depth turns three numbers into two with the same sum: the digits of $a \oplus b \oplus c$, and the carries. After $O(\log n)$ layers of such blocks two numbers with $O(\log n)$ digits remain. One can add them and compare the sum with $\frac n2$ in depth $O(\log n)$. The program needs no counter. The information is spread over a long product.
 
 ::: check chk:ckts-barrington
 1. Which list computes $x \vee y$ with $\sigma = (1\,3\,2\,5\,4)$? How long is it?

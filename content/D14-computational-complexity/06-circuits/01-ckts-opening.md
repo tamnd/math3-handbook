@@ -66,7 +66,7 @@ The $256$ functions of three variables, sorted by the least number of gates.
 
 For $n = 6$ there are $2^{64}$ functions, too many for a program. We ask two questions.
 
-1. How many gates does a function of $n$ variables need? @sec:ckts-counting counts circuits, and the answer is close to $2^n/n$ for most functions.
+1. How many gates does a function of $n$ variables need? @sec:ckts-counting counts circuits: for most functions the number is between $2^n/(2n)$ and about $2^n/n$.
 2. What do circuits say about machines? For a set $A \subseteq \{0, 1\}^*$ take one circuit for each length $n$. If $A \in \mathrm{P}$, then these circuits need only polynomially many gates (@sec:ckts-classes). So a set in $\mathrm{NP}$ that needs more gates would show $\mathrm{P} \neq \mathrm{NP}$.
 
 ::: check chk:ckts-opening

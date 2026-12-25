@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:ckts-machines
 1. $K_1$ is the snapshot before step $1$. It contains the start state, a blank and $x_1$, so it depends on $x_1$. The snapshot $K_2$ depends on $x_2$, and $K_3$ on $x_1$, $x_2$ and $x_3$.
-2. With $\frac16$ we get only $\frac23 - \frac16 = \frac12$, and this is not more than half. Every constant below $\frac16$ works.
+2. With error $\frac13$ we get only $\frac23 - \frac16 = \frac12$, and this is not more than half. If the error of $M$ is first made less than $\delta$ (@thm:bppr-amplification), each constant that is at most $\frac12 - \delta$ works. So every constant below $\frac12$ is enough.
 3. $2^{3 \cdot 10} = 1024^3 \approx 1.07 \cdot 10^9$ runs.
 :::
 
@@ -108,7 +108,7 @@ With $L \leq s + 1$ we take $j = \lceil \log_{3/2} (s + 1) \rceil$, and a last n
 ::: solution exr:ckts-monotone-cvp
 $\mathrm{MCVP} \in \mathrm{P}$, since a machine evaluates the circuit. For the hardness we reduce $\mathrm{CVP}$ to it (@thm:ckts-cvp, @prop:spcx-log-composition). Let $\langle C, x \rangle$ be given. The new circuit has for each node $u$ of $C$ two nodes $u^+$ and $u^-$ with the values of $u$ and $\neg u$. For the input $x_i$ these are two inputs, and the new input word is $x$ followed by the word of all negated letters. For a constant they are the two constants.
 
-For a gate $u = o(v, w)$ write $v^1 = v^+$ and $v^0 = v^-$. Then $u^+$ is the disjunction of the terms $v^a \wedge w^b$ over all $(a, b)$ with $o(a, b) = 1$, and $u^-$ is the same with $o(a, b) = 0$. We use four gates $\wedge$ and three gates $\vee$ for each, and we fill places that are not needed with the constant $0$. So each gate becomes a block of $14$ gates, and the numbers of the new nodes are explicit. The machine needs only a few counters, so the reduction works in logarithmic space. The output is $u^+$ for the output $u$ of $C$.
+For a gate $u = o(v, w)$ write $v^1 = v^+$ and $v^0 = v^-$. Then $u^+$ is the disjunction of the terms $v^a \wedge w^b$ over all $(a, b)$ with $o(a, b) = 1$, and $u^-$ is the same with $o(a, b) = 0$. We use four gates $\wedge$ and three gates $\vee$ for each, and we fill places that are not needed with the constant $0$. So each gate becomes a block of $14$ gates, and the numbers of the new nodes are explicit. The machine needs only a few counters, so the reduction works in logarithmic space. The output is $u^+$ for the output $u$ of $C$. All words that are not of the form $\langle C, x \rangle$ go to one fixed word outside of $\mathrm{MCVP}$.
 :::
 
 ::: solution exr:ckts-bpp-advice

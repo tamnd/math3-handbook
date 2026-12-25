@@ -12,7 +12,7 @@ So far a family of circuits could contain anything, also undecidable information
 A family $C_0, C_1, \dots$ of circuits is *log-space uniform* if a machine computes the code of $C_n$ from $1^n$ in space $O(\log n)$. Then its size is polynomial.
 
 1. For $i \geq 1$ let $\mathrm{NC}^i$ be the class of the sets that a log-space uniform family of circuits with depth $O((\log n)^i)$ decides. The union $\mathrm{NC} = \bigcup_{i \geq 1} \mathrm{NC}^i$ is the [[nc-class|**class NC**]].
-2. For $i \geq 0$ let $\mathrm{AC}^i$ be the class that we get if the gates are $\neg$ and gates $\wedge$ and $\vee$ with any finite number of nodes, and the depth is $O((\log n)^i)$. In particular $\mathrm{AC}^0$ is the [[ac-zero-class|**class AC⁰**]] of the sets with circuits of polynomial size and constant depth.
+2. For $i \geq 0$ let $\mathrm{AC}^i$ be the class that we get if the gates are $\neg$ and gates $\wedge$ and $\vee$ with any finite number of nodes, and the depth is $O((\log n)^i)$. In particular $\mathrm{AC}^0$ is the [[ac-zero-class|**class AC⁰**]] of the sets with log-space uniform circuits of constant depth and with such gates.
 :::
 
 As before, $\log n$ means at least $1$ here.

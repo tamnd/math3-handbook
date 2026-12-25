@@ -27,6 +27,13 @@ func TestLeast(t *testing.T) {
 	if size[maj] != 4 || size[X1^X2^X3] != 2 {
 		t.Fatalf("majority %d, parity %d", size[maj], size[X1^X2^X3])
 	}
+	two := make([]int, 2) // the 16 functions of the first two variables
+	for o := range Op(16) {
+		two[size[combine(o, X1, X2)]]++
+	}
+	if !slices.Equal(two, []int{4, 12}) {
+		t.Fatalf("functions of two variables with 0 and 1 gates: %v", two)
+	}
 }
 
 func TestFormulas(t *testing.T) {
@@ -89,7 +96,7 @@ func TestMajorityAndAdder(t *testing.T) {
 
 func TestFromTable(t *testing.T) {
 	r := rand.New(rand.NewPCG(14, 6))
-	for _, v := range [][2]int{{2, 1}, {4, 1}, {5, 2}, {8, 2}, {10, 2}} {
+	for _, v := range [][2]int{{2, 0}, {4, 1}, {5, 1}, {8, 2}, {10, 2}} {
 		n, k := v[0], v[1]
 		table := make([]bool, 1<<n)
 		for i := range table {

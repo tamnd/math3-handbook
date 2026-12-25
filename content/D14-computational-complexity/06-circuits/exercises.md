@@ -55,7 +55,7 @@ Let $A_4$ be the group of the $12$ even permutations of $\{1, 2, 3, 4\}$. (a) Sh
 :::
 
 ::: exercise exr:ckts-log-advice {level=3}
-Let $S$ be the set of all $\langle \varphi, u \, 1 \, 0^{m - |u|} \rangle$ such that $\varphi$ is a formula with $m$ variables, $|u| \leq m$, and some satisfying assignment of $\varphi$ begins with $u$. Suppose that there are a set $D \in \mathrm{P}$, a constant $c$ and words $a_n$ with $|a_n| \leq c \log n + c$ for $n \geq 1$, such that $w \in S \iff \langle w, a_{|w|} \rangle \in D$ for all $w$. Show that $\mathrm{P} = \mathrm{NP}$.
+Let $S$ be the set of all $\langle \varphi, u \, 1 \, 0^{m - |u|} \rangle$ such that $\varphi$ is a formula with $m$ variables, $|u| \leq m$, and some satisfying assignment of $\varphi$ begins with $u$. This set takes the place of $\mathrm{SAT}$, because all questions about one $\varphi$ then have the same length. Suppose that there are a set $D \in \mathrm{P}$, a constant $c$ and words $a_n$ with $|a_n| \leq c \log n + c$ for $n \geq 1$, such that $w \in S \iff \langle w, a_{|w|} \rangle \in D$ for all $w$. Show that $\mathrm{P} = \mathrm{NP}$.
 :::
 
 ::: exercise exr:ckts-kannan-both {level=3}

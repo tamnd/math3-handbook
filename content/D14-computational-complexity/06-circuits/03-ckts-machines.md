@@ -83,7 +83,7 @@ Let $m = \max(q(n), p(n), n_0, 1)$. We regard this circuit as a circuit with $m$
 If $x \in A$, then at least $\frac23$ of all $r$ lead to acceptance, so at least $\frac23 - \frac1{10} = \frac{17}{30} > \frac12$ of the seeds do. If $x \notin A$, these are at most $\frac13 + \frac1{10} = \frac{13}{30} < \frac12$ of the seeds. The number of seeds is polynomial in $m$, and $m$ is polynomial in $n$. So $A \in \mathrm{P}$.
 :::
 
-A generator against circuits with $n$ gates is enough for all polynomials, because we may use a longer word than $M$ needs. The seed grows only by a constant factor.
+The circuits in the condition may have only $n$ gates. This is enough, because we may use a longer word than $M$ needs.
 
 Where do such generators come from? N. Nisan and A. Wigderson found that one hard function is enough. Take $n$ subsets of the letters of the seed, such that any two have only few letters in common. The $i$-th letter of $G_n(u)$ is the value of the hard function at the letters of $u$ in the $i$-th subset. This is the [[nisan-wigderson-generator|**Nisan-Wigderson generator**]]. We state the theorem without proof [@nisanwigderson1994].
 
@@ -101,6 +101,6 @@ The words "for all large $n$" matter. If the condition holds only for infinitely
 
 ::: check chk:ckts-machines
 1. In @ex:ckts-snapshots, on which letters do $K_1$, $K_2$ and $K_3$ depend?
-2. Why can the constant $\frac{1}{10}$ in @prop:ckts-generator not be replaced by $\frac16$? Which constants work?
+2. Why does the proof of @prop:ckts-generator fail with $\frac16$ in the place of $\frac{1}{10}$? Which constants work if the error of $M$ is made small first?
 3. A generator has $s(n) = 3 \log n$ for the powers of $2$. How many runs does the machine of @prop:ckts-generator make for $m = 1024$?
 :::
