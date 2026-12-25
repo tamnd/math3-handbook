@@ -25,7 +25,7 @@ Cho $E$ là một tập cực tiểu hóa trong $U$. Khi đó $V_E = \mathbf{v}(
 Theo @thm:fper-degiorgi, tập $\partial^*E$ là $(n-1)$-khả trường, và $|D1_E| = \mathcal{H}^{n-1} \llcorner \partial^*E$ hữu hạn trên các tập con compact của $U$. Đây là khẳng định thứ nhất, và @eq:mnsr-boundary cho giá.
 
 Cho $X \in C_c^1(U; \mathbb{R}^n)$ với giá nằm trong tập compact $K$, và cho $\varphi_t(x) = x + t X(x)$ như trong @thm:vrfd-first-variation. Đặt $F = \varphi_t(E)$. Các tập $E$ và $F$ trùng nhau ở ngoài $K$. Nếu các hàm $u_h$ xấp xỉ $1_E$ như trong @thm:fper-approximation trong một tập mở $W$ với $K \subset W \Subset U$, thì $u_h \circ \varphi_t^{-1} \to 1_F$ với các biến phân toàn phần bị chặn. Vậy $F$ có chu vi hữu hạn trong $W$, và nó là một tập so sánh. Ánh xạ $\varphi_t$ và nghịch đảo của nó là Lipschitz trên $K$. Vậy một điểm có mật độ $0$ đối với $E$ khi và chỉ khi ảnh của nó có mật độ $0$ đối với $F$, và điều tương tự đúng với các phần bù. Do đó $\varphi_t(U \cap \partial^eE) = U \cap \partial^eF$. Theo @thm:fper-federer, $\partial^*F = \varphi_t(\partial^*E)$ sai khác một tập có độ đo $\mathcal{H}^{n-1}$ bằng không, và @prop:vrfd-image cho $(\varphi_t)_\# V_E = V_F$. Bây giờ ta có
-$$ \lVert (\varphi_t)_\# V_E \rVert(K) = P(F; K) \ge P(E; K) = \lVert V_E \rVert(K) \qquad \text{với mọi } |t| \text{ nhỏ} . $$ {#eq:mnsr-stationary}
+$$ \lVert (\varphi_t)_\# V_E \rVert(K) = P(F; K) \ge P(E; K) = \lVert V_E \rVert(K) \qquad \text{với mọi giá trị nhỏ của } |t| . $$ {#eq:mnsr-stationary}
 Vế trái có cực tiểu tại $t = 0$, nên đạo hàm $\delta V_E(X)$ của nó bằng $0$.
 :::
 

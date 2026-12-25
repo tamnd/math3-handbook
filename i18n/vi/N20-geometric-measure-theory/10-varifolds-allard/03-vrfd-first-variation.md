@@ -34,7 +34,7 @@ trong đó $|R|$ có một cận chỉ phụ thuộc vào $n$ và $\sup |DX|$, v
 Các chuyển động khác $\varphi_t = \mathrm{id} + tX + o(t)$, với $o(t)$ theo chuẩn $C^1$, cho cùng đạo hàm. Vậy luồng của $X$ cũng cho đạo hàm đó.
 
 ::: definition def:vrfd-first-variation (Biến phân bậc nhất) {lean="none: Mathlib has no varifolds"}
-**Biến phân bậc nhất của một varifold** $V$ là ánh xạ tuyến tính
+**Biến phân bậc nhất của varifold** $V$ là ánh xạ tuyến tính
 $$ \delta V(X) = \int \operatorname{div}_S X(x) \, dV(x, S) \qquad \text{với } X \in C_c^1(U; \mathbb{R}^n) . $$ {#eq:vrfd-delta}
 Với $W \subset U$ mở, cho $|\delta V|(W) = \sup \{ \delta V(X) : X \in C_c^1(W; \mathbb{R}^n), \, |X| \le 1 \}$. Biến phân bậc nhất là *bị chặn địa phương* nếu $|\delta V|(W) < \infty$ với mỗi tập mở $W \Subset U$. Nếu $\delta V = 0$ thì $V$ là một **varifold dừng**.
 :::
