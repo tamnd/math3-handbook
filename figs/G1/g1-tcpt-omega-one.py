@@ -20,9 +20,10 @@ assert all(a < b for a, b in zip(EVEN, EVEN[1:])) and max(SEQ) <= G
 for d in (D, 6.0, 6.3, 6.4):
     assert any(all(d < e <= G for e in EVEN[m:]) for m in range(len(EVEN)))
 ALT = ("A horizontal line of ordinals. From the left, marks for 0, omega, omega times 2 and omega squared, then a "
-       "point gamma, then a dashed stretch and a hollow point omega one at the far right. Coloured dots of a sequence "
-       "lie between 0 and gamma; the dots of a subsequence crowd up to gamma from the left, inside a thick short "
-       "interval that ends at gamma.")
+       "point gamma, then a dashed stretch and a hollow point omega one at the far right. The twelve dots of a "
+       "sequence lie between 0 and gamma. Six of them are grey and stand on the line. The other six, a subsequence, "
+       "are coloured, stand just above the line and crowd up to gamma from the left. A thick short interval goes "
+       "from a hollow dot delta to gamma, and the last four coloured dots stand over it.")
 
 
 @figure("g1-tcpt-omega-one", size=(FULL * 0.95, 1.1), alt=ALT)

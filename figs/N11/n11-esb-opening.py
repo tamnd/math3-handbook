@@ -43,9 +43,10 @@ def draw(one, two, three):
     for k, col in KS:
         one.path([(x, u(k, x)) for x in xs], color=col, width=0.9)
     one.path([(-1, 1), (0, 0), (1, 1)], color="ink", width=1.4)
-    one.label((0, 0.5), "u_2", pos="above", size="scriptsize", gap=2, halo=True)
+    one.label((0.22, u(2, 0.22)), "u_2", pos="above", size="scriptsize", gap=2)
     one.label((-0.62, 0.55), "|x|", pos="below left", size="scriptsize", gap=2)
-    two.axes(-1.1, 1.1, -1.15, 1.2, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[1], over=0.3)
+    two.axes(-1.1, 1.1, -1.15, 1.2, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[1], over=0.3, zero="")
+    two.label((0, 0), "0", pos="below right", size="footnotesize")
     two.label((0, -1), "-1", pos="right", size="footnotesize", gap=4)
     for k, col in KS:
         two.path([(x, du(k, x)) for x in xs], color=col, width=0.9)

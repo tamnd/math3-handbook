@@ -1,7 +1,7 @@
 ---
 title: Các lớp đồng luân
 source: content/G5-algebraic-topology/01-homotopy/02-htpy-classes.md
-source_hash: "8d76d5c9"
+source_hash: "891c6170"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Một ánh xạ $f \colon X \to Y$ là một **ánh xạ đồng luân không** 
 
 Mọi ánh xạ vào một tập lồi hoặc hình sao đều đồng luân không. Mỗi ánh xạ $f \colon X \to S^n$ không toàn ánh cũng đồng luân không. Nếu $f$ bỏ qua điểm $p$, thì $f$ ánh xạ vào $S^n \setminus \{ p \}$. Tập này đồng phôi với $\mathbb{R}^n$ qua phép chiếu nổi trong chứng minh của @prop:tcpt-sphere, sau một phép quay, và trong $\mathbb{R}^n$ đường thẳng cho đồng luân. Với các ánh xạ đi ra từ một mặt cầu, có một phép thử bằng mở rộng.
 
-::: proposition prop:htpy-nullhomotopic-extends (Các ánh xạ đồng luân không từ mặt cầu)
+::: proposition prop:htpy-nullhomotopic-extends (Các ánh xạ đồng luân không từ mặt cầu) {lean="none: chứng minh cần đĩa xem như nón trên mặt cầu, mà Mathlib không có"}
 Một ánh xạ $f \colon S^n \to Y$ đồng luân không khi và chỉ khi nó mở rộng được thành một ánh xạ $F \colon D^{n+1} \to Y$.
 :::
 

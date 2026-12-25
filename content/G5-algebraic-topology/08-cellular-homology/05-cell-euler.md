@@ -11,7 +11,7 @@ $$ \chi(X) = \sum_{k \ge 0} (-1)^k c_k = c_0 - c_1 + c_2 - \cdots . $$
 
 As defined, $\chi(X)$ depends on the cells. The next theorem shows that it depends only on the homology of $X$, hence only on its homotopy type. This is the promise of G3, Section 10.4, where the number $V - E + F$ of a triangulated surface was shown to be the same for all triangulations by curvature, for smooth surfaces only.
 
-::: theorem thm:cell-euler-invariance (The Euler characteristic is a homotopy invariant)
+::: theorem thm:cell-euler-invariance (The Euler characteristic is a homotopy invariant) {lean="none: the proof needs cellular homology, which Mathlib does not have"}
 Let $X$ be a finite CW complex. Then
 $$ \chi(X) = \sum_{k \ge 0} (-1)^k b_k(X) , $$ {#eq:cell-euler-betti}
 where $b_k(X)$ is the Betti number of @def:shom-betti. So two finite CW complexes of the same homotopy type have the same Euler characteristic, whatever their cells are.
@@ -40,7 +40,7 @@ The functions `EulerCells` and `EulerBetti` of the package `cellular` compute $\
 
 A convex polyhedron $P$ in $\mathbb{R}^3$ has $V$ vertices, $E$ edges and $F$ faces. Choose a point $o$ inside $P$. Each ray from $o$ meets the boundary $\partial P$ in exactly one point, by convexity, and this gives a homeomorphism from $\partial P$ onto the unit sphere round $o$. The vertices, the open edges and the open faces are the cells of a CW structure on $\partial P$. Each face is a convex polygon, a closed disc whose boundary is a cycle of edges.
 
-::: corollary cor:cell-euler-polyhedra (Euler's formula)
+::: corollary cor:cell-euler-polyhedra (Euler's formula) {lean="none: the proof needs the invariance of the Euler characteristic, which this library has not stated yet"}
 For a convex polyhedron with $V$ vertices, $E$ edges and $F$ faces, $V - E + F = 2$.
 :::
 
@@ -62,7 +62,7 @@ The $4$-cube has $16$ vertices, $32$ edges, $24$ squares and $8$ cubes on its bo
 
 A covering of a finite complex with $k$ sheets lifts each cell $k$ times. So it multiplies every count $c_n$ by $k$.
 
-::: proposition prop:cell-covering-euler (Euler characteristic of a covering)
+::: proposition prop:cell-covering-euler (Euler characteristic of a covering) {lean="none: this library has not stated it yet"}
 Let $X$ be a connected finite CW complex, and let $p \colon \tilde{X} \to X$ be a covering map with $k$ sheets, $1 \le k < \infty$. Then $\tilde{X}$ is a finite CW complex with $k c_n$ cells of dimension $n$, where $c_n$ is the number of $n$-cells of $X$. Hence $\chi(\tilde{X}) = k \, \chi(X)$.
 :::
 

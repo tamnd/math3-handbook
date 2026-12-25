@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.64pt" height="133.51pt" viewBox="0 0 376.64 133.51">
 <!-- figure a8-fsi-rotation from figs/A8/a8-fsi-rotation.py, function rotation; fig:fsi-rotation -->
-<metadata id="m3-figure">{"name": "a8-fsi-rotation", "source": "figs/A8/a8-fsi-rotation.py", "function": "rotation", "labels": ["fig:fsi-rotation"], "sha256": "d8c3f8cdd67e89e920b803630f1bcb1a63b2e6d2c2e3a3c1049537f6c55ad419", "alt": "Left: the real plane with a line l through 0 and its images R l and R squared l, three different lines; an arrow turns l by 120 degrees to R l. Right: the two complex lines spanned by (1, minus i) and (1, i), drawn as discs; on the first, R turns a vector by 120 degrees, multiplication by omega; on the second by 240 degrees, multiplication by omega squared."}</metadata>
+<metadata id="m3-figure">{"name": "a8-fsi-rotation", "source": "figs/A8/a8-fsi-rotation.py", "function": "rotation", "labels": ["fig:fsi-rotation"], "sha256": "435a2b594b45703fd39a8665cdede6bac873a277ea7ca163e6a0219553e22dd2", "alt": "Left: the real plane with a line l through 0 and its images R l and R squared l, three different lines; an arrow turns l by 120 degrees to R l. Right: the two complex lines spanned by (1, minus i) and (1, i), drawn as discs; on the first, R turns a vector by 120 degrees, multiplication by omega; on the second by 240 degrees, drawn as 120 degrees clockwise, multiplication by omega squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

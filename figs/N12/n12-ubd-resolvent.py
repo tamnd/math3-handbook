@@ -64,9 +64,9 @@ AS = np.linspace(A0, A1, 501)
 LY = [math.log10(rnorm(float(a))) for a in AS]
 assert -1 < min(LY) and max(LY) < 1.6
 
-ALT = ("A curve on logarithmic vertical scale for a from -4 to 6. It rises slowly from 0.24 at a = -4, through the "
-       "dot 2/pi = 0.64 at a = 0, and then fast, to about 34 at a = 6. Two dashed curves follow it: 1/|a| on the left "
-       "and e^a/(2a) on the right, which it approaches as |a| grows.")
+ALT = ("A curve on logarithmic vertical scale for a from -4 to 6. It rises slowly from 0.21 at a = -4, through the "
+       "dot 2/pi = 0.64 at a = 0, and then fast, to about 34 at a = 6. Two dashed curves follow it: 1/|a| on the "
+       "left and e^a/(2a) on the right, which it approaches as |a| grows.")
 
 
 @figure("n12-ubd-resolvent", size=(FULL * 0.85, 2.2), aspect="auto", alt=ALT)

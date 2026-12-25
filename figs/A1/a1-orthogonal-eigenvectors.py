@@ -44,7 +44,7 @@ def orthogonal(a, b):
     for v in (v1, v2):
         b.line(-2 * v, 2 * v, color="accent", dash="dashed")
     b.arrow((0, 0), v1, color="accent", label=r"\lambda = 2", pos="below")
-    b.arrow((0, 0), v2, color="accent", label=r"\lambda = 1", pos="above left")
+    b.arrow((0, 0), v2, color="accent", label=r"\lambda = 1", pos="below left")
     b.angle((0, 0), -v2, v1, label=r"45^\circ", r=16)
     a.caption = r"$S = \left[\begin{smallmatrix} 2 & 1 \\ 1 & 2 \end{smallmatrix}\right]$, symmetric"
     b.caption = r"$A = \left[\begin{smallmatrix} 2 & 1 \\ 0 & 1 \end{smallmatrix}\right]$, not symmetric"

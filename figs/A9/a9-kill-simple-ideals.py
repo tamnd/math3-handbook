@@ -69,10 +69,11 @@ K = killing(6, table(6, RULES))
 assert K == [[-2 if i == j else 0 for j in range(6)] for i in range(6)]
 
 TX, TY = comb(2, X[0], 0, X[0]), comb(2, Y[0], 0, Y[0])
-ALT = ("A 6 by 6 matrix with rows and columns X_1, X_2, X_3, Y_1, Y_2, Y_3. The diagonal entries are -2 and the others are "
-       "empty. The top left block is shaded and named I, the bottom right block is shaded and named I perp. On the right "
-       "are the 4 by 4 matrices of 2X_1, with rows (0, 0, 0, -1), (0, 0, -1, 0), (0, 1, 0, 0), (1, 0, 0, 0), and of "
-       "2Y_1, with rows (0, 0, 0, 1), (0, 0, -1, 0), (0, 1, 0, 0), (-1, 0, 0, 0).")
+ALT = ("A 6 by 6 matrix with rows and columns X_1, X_2, X_3, Y_1, Y_2, Y_3. The diagonal entries are -2. Each of the "
+       "two blocks off the diagonal holds one 0, and the other cells are empty. The top left block is shaded and "
+       "named I, the bottom right block is shaded and named I perp. On the right are the 4 by 4 matrices of 2X_1, "
+       "with rows (0, 0, 0, -1), (0, 0, -1, 0), (0, 1, 0, 0), (1, 0, 0, 0), and of 2Y_1, with rows (0, 0, 0, 1), (0, "
+       "0, -1, 0), (0, 1, 0, 0), (-1, 0, 0, 0).")
 S, T = 0.31, 0.24
 
 

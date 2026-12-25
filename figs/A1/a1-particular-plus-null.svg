@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.06pt" height="142.75pt" viewBox="0 0 232.06 142.75">
 <!-- figure a1-particular-plus-null from figs/A1/a1-particular-plus-null.py; fig:particular-plus-null -->
-<metadata id="m3-figure">{"name": "a1-particular-plus-null", "source": "figs/A1/a1-particular-plus-null.py", "function": "", "labels": ["fig:particular-plus-null"], "sha256": "8f8d4a127209e15ffedeb16ddf7499ad47ba4a12a7b124ae0bcc00c6b39d5c46"}</metadata>
+<metadata id="m3-figure">{"name": "a1-particular-plus-null", "source": "figs/A1/a1-particular-plus-null.py", "function": "", "labels": ["fig:particular-plus-null"], "sha256": "8f8d4a127209e15ffedeb16ddf7499ad47ba4a12a7b124ae0bcc00c6b39d5c46", "alt": "Two parallel falling lines on a grid: x + 2y = 0, dashed, through the origin with the arrow s to (-2, 1), and x + 2y = 4, solid. The arrow xp goes from the origin to (4, 0) on the solid line, and two copies of s lead from there along the line to the point xp + 2s = (0, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

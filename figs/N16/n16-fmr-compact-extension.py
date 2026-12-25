@@ -32,9 +32,9 @@ def height(a):
     return a if a < 1 + LOW else a - 1
 
 
-ALT = ("A strip with seven bands, one for each function of the net, over the times j from 0 to 34. Each j has one dot "
-       "at the angle of its function, in the band of its color. Three dots at equal distances in the same band have "
-       "rings.")
+ALT = ("A strip with seven bands, one for each function of the net, over the times j from 0 to 34. Each j has one "
+       "dot at the angle of its function, in the band of the nearest function. Three dots at equal distances in the "
+       "same band have rings.")
 
 
 @figure("n16-fmr-compact-extension", size=(FULL * 0.95, 2.5), aspect="auto", alt=ALT)

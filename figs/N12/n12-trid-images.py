@@ -54,7 +54,10 @@ ALT = ("Two panels. Left: on the line from -3 to 3, three dashed Gaussian bumps,
 
 @figure("n12-trid-images", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def images_fig(a, b):
-    a.axes(-3.2, 3.2, -1, 1, xlabel="x", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-0.5, 0.5], over=0.1)
+    a.axes(-3.2, 3.7, -1, 1, xlabel="x", ylabel="", xticks=[-2, -1, 0, 1, 2], yticks=[-0.5, 0, 0.5], over=0.1,
+           origin=(-3.2, 0), bare=("x-1", "x1"))
+    a.label((-1, 0), "-1", pos="above left", size="footnotesize", gap=4)
+    a.label((1, 0), "1", pos="above right", size="footnotesize", gap=4)
     for j in (-1, 0, 1):
         a.function(lambda x, j=j: (-1) ** abs(j) * float(K(T, x - 2 * j)), -3.1, 3.1, n=300, color="series2",
                    dash="dashed", width=0.6)

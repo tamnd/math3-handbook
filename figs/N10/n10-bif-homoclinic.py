@@ -82,7 +82,8 @@ BC = BC + rk4(field(-0.8), BC[-1], H, int(3 / H))[1:]   # on past the saddle, ou
 ALT = ("Three phase portraits with a saddle at the origin and a hollow dot at (1, 0). (a) The curve leaving the "
        "saddle to the right turns clockwise around (1, 0) and winds onto a closed orbit drawn in the accent colour. "
        "(b) The curve leaving the saddle goes around (1, 0) and comes back into the saddle, forming a loop. (c) The "
-       "curve goes around (1, 0), passes to the left of the saddle and leaves the picture.")
+       "curve goes around (1, 0), leaves the picture at the bottom, comes back in below the saddle and leaves it "
+       "again on the left.")
 
 
 @figure("n10-bif-homoclinic", size=(FULL, 2.1), panels=3, share=False, aspect="auto", alt=ALT)

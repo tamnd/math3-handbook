@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="182.06pt" viewBox="0 0 359 182.06">
 <!-- figure n13-hbm-spaces from figs/N13/n13-hbm-spaces.py, function spaces; fig:hbm-spaces -->
-<metadata id="m3-figure">{"name": "n13-hbm-spaces", "source": "figs/N13/n13-hbm-spaces.py", "function": "spaces", "labels": ["fig:hbm-spaces"], "sha256": "8ead8c767c853c4a86f6eb2deafb1f6ede1f8560163a879c62dfcd315b99294b", "alt": "An oval for the space L^p contains an oval for BMO. In BMO there are two ovals that overlap, one for L-infinity and one for VMO. The functions 1_{x &gt; 0} log|x|, log|x|, sin log|x| and log log(1/|x|) stand in the four gaps."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hbm-spaces", "source": "figs/N13/n13-hbm-spaces.py", "function": "spaces", "labels": ["fig:hbm-spaces"], "sha256": "52c554f17f9436bb9dc9493d3cf2657825ccf94247885635d32afcd90ab6e15a", "alt": "An oval for the space L^p contains an oval for BMO. In BMO there are two ovals that overlap, one for L-infinity and one for VMO. The functions 1_{x &gt; 0} log|x|, log|x|, sin log|x| and log log(1/|x|) stand in the four gaps, and C_c^infinity stands in the part that L-infinity and VMO share."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

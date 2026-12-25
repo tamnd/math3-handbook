@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="98.42pt" viewBox="0 0 377.47 98.42">
 <!-- figure n12-schr-harmonics from figs/N12/n12-schr-harmonics.py, function harmonics; fig:schr-harmonics -->
-<metadata id="m3-figure">{"name": "n12-schr-harmonics", "source": "figs/N12/n12-schr-harmonics.py", "function": "harmonics", "labels": ["fig:schr-harmonics"], "sha256": "da391041691edc2fbdc4ca049febf1cac32e0572a714e32cddcec23aabdd24df", "alt": "Four spheres in a row. The first is dark all over. The second is dark above the equator and light below. The third is light in a band around the equator and dark in two caps around the poles, bounded by two circles of latitude. The fourth is cut by two great circles through the poles into four lunes, dark and light in turn."}</metadata>
+<metadata id="m3-figure">{"name": "n12-schr-harmonics", "source": "figs/N12/n12-schr-harmonics.py", "function": "harmonics", "labels": ["fig:schr-harmonics"], "sha256": "5eec1e3e639bf4ec1f805eaa565291c3d470934ab6d30428ba474050da26d752", "alt": "Four spheres in a row. The first is dark all over. The second is dark above the equator and light below. The third is dark in a band around the equator and light in two caps around the poles, bounded by two circles of latitude. The fourth is cut by two great circles through the poles into four lunes, dark and light in turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

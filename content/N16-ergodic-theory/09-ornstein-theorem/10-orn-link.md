@@ -4,7 +4,7 @@ title: "Link: codes in topology, in probability and in practice"
 
 ## From measures to orbits {#sec:orn-link-n10 link=N10}
 
-N10 studies the same shifts without a measure. There a conjugacy is a homeomorphism that commutes with the shift, so it is a sliding block code in both directions. By @thm:chao-entropy-conjugacy it keeps the topological entropy. So the full shifts with $4$ and $5$ symbols are different there. A measure lets us forget a null set, and on what is left the two are the same.
+N10 studies the same shifts without a measure. There a conjugacy is a homeomorphism that commutes with the shift, so it is a sliding block code in both directions. By @thm:chao-entropy-conjugacy it keeps the topological entropy. So the full shifts with $4$ and $5$ symbols are different there. A measure lets us forget a null set. With the two laws of @fig:orn-opening the two systems are the same on what is left.
 
 ## Independence and martingales {#sec:orn-link-p3 link=P3}
 

@@ -15,7 +15,7 @@ $$ L(f) = \sum_{k \ge 0} (-1)^k \operatorname{tr} \big( f_* \colon H_k(X; \mathb
 
 Let $F_k = H_k(X) / T_k$ for the torsion subgroup $T_k$, a free group of rank $b_k$. The map $f_*$ sends $T_k$ into $T_k$, so it induces a map of $F_k$, with an integer matrix in a basis of $F_k$. That basis is also a basis of $H_k(X) \otimes \mathbb{Q}$, where $f_*$ has the same matrix. So $L(f)$ is the alternating sum of the traces of $f_*$ on the free parts of $H_k(X)$, and it is an integer.
 
-::: proposition prop:lef-homotopy-invariance (Rules for the Lefschetz number)
+::: proposition prop:lef-homotopy-invariance (Rules for the Lefschetz number) {lean="none: this library has not stated it yet"}
 Let $X$ and $Y$ be as in @def:lef-number.
 
 1. If $f \simeq g \colon X \to X$, then $L(f) = L(g)$.
@@ -36,7 +36,7 @@ For the Klein bottle $K$, $H_1(K; \mathbb{Q}) \cong \mathbb{Q}$ and $H_2(K; \mat
 
 The definition uses homology. The chain groups are often easier, since a map acts on them by explicit matrices. The next lemma is linear algebra.
 
-::: lemma lem:lef-chain-trace (Traces on a chain complex)
+::: lemma lem:lef-chain-trace (Traces on a chain complex) {lean="none: this library has not stated it yet"}
 Let $C$ be a chain complex of vector spaces over $\mathbb{Q}$, with $\dim C_k < \infty$ for all $k$ and $C_k = 0$ for $k < 0$ and $k > N$. Let $\varphi \colon C \to C$ be a chain map, and $\varphi_*$ the induced map on $H_k(C)$. Then
 $$ \sum_{k=0}^{N} (-1)^k \operatorname{tr} \varphi_k = \sum_{k=0}^{N} (-1)^k \operatorname{tr} \varphi_* |_{H_k(C)} . $$ {#eq:lef-chain-trace}
 :::
@@ -49,7 +49,7 @@ where $\bar{\varphi}_k$ is the map induced on $C_k / Z_k$. The boundary $\partia
 
 Let $X$ be a finite CW complex and $f \colon X \to X$ a cellular map. By @def:cell-cellular-map, $f$ induces a chain map $f_k$ of the cellular chain complex $C^{\mathrm{CW}}(X)$, and its maps on homology are $f_*$ under the isomorphism of @thm:cell-cellular-singular. Choose an orientation of each cell, so that $C^{\mathrm{CW}}_k(X) = \mathbb{Z}^{c_k}$ and $f_k$ is an integer matrix.
 
-::: theorem thm:lef-hopf-trace (The Hopf trace formula)
+::: theorem thm:lef-hopf-trace (The Hopf trace formula) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 Let $X$ be a finite CW complex of dimension $N$, and let $f \colon X \to X$ be a cellular map. Then
 $$ L(f) = \sum_{k=0}^{N} (-1)^k \operatorname{tr} \big( f_k \colon C^{\mathrm{CW}}_k(X) \to C^{\mathrm{CW}}_k(X) \big) . $$ {#eq:lef-hopf-trace}
 :::

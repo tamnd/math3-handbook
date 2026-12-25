@@ -26,9 +26,9 @@ assert NEAR == [p for p in PAIRS6 if (p[0] - p[1]) % 2 == 0]
 
 ALT = ("Two panels. Left: a grid of dots for the pairs of integers (a, b) with b not 0, with b across and a up. Six "
        "dots on a line through the origin are marked: (1, 2), (2, 4), (3, 6) and their negatives, the class of one "
-       "half. Right: a six by five grid of cells for the pairs (a, b) of Z/6 with b from 1 to 5. The cells with a - b "
-       "even are filled; these are the pairs related to (3, 3). The cells (1, 1) and (3, 1) are ringed and joined by "
-       "a crossed dashed line, since they are not related to each other.")
+       "half. Right: a six by five grid of cells for the pairs (a, b) of Z/6 with b from 1 to 5. The cells with a - "
+       "b even are filled; these are the pairs related to (3, 3). The cells (1, 1), (3, 1) and (3, 3) are ringed, "
+       "and a crossed dashed curve joins the first two, since they are not related to each other.")
 
 
 @figure("a4-idom-pairs", size=(FULL, 2.4), panels=2, ratios=(1.25, 1), share=False, alt=ALT)

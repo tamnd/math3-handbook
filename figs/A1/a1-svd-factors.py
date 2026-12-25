@@ -48,13 +48,13 @@ def factors(c):
         c.text((0.25, mid), name, pos="center", size="footnotesize")
         x = block(c, 0.8, top, m, n, lambda i, j: True)
         c.label((0.8 + n * H / 2, top - m * H), "A", pos="below", size="scriptsize")
-        c.label((x + 0.2, mid), "=", pos="center")
-        x0 = x + 0.4
+        c.label((x + 0.17, mid), "=", pos="center")
+        x0 = x + 0.34
         x = block(c, x0, top, m, m, lambda i, j: j < r)
         c.label(((x0 + x) / 2, top - m * H), "U", pos="below", size="scriptsize")
-        x0 = x + 0.15
+        x0 = x + 0.12
         x = block(c, x0, top, m, n, lambda i, j: i == j and i < r, light=None)
         c.label(((x0 + x) / 2, top - m * H), r"\Sigma", pos="below", size="scriptsize")
-        x0 = x + 0.15
+        x0 = x + 0.12
         x = block(c, x0, top, n, n, lambda i, j: i < r)
         c.label(((x0 + x) / 2, top - n * H), r"V^{\mathsf T}", pos="below", size="scriptsize")

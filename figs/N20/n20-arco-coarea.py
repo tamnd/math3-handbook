@@ -39,9 +39,10 @@ for t in LEVELS:
     strip = (u(x, y) >= t) & (u(x, y) < t + WIDTH)
     mean = np.mean([length(t + WIDTH * (k + 0.5) / 20) for k in range(20)])
     assert math.isclose(float(grad[strip].sum()) * 0.0025 ** 2 / WIDTH, mean, rel_tol=0.01)
-ALT = ("Two panels. (a) Three level lines. The level one quarter consists of two small ovals, one on each side of the origin. "
-       "The level 1 is a figure eight through the origin. The level 4 is one large oval with dents at the top and the bottom. "
-       "(b) Thin strips along the same lines. They are widest near the origin and near the points straight above and below it.")
+ALT = ("Two panels. (a) Three level lines. The level one quarter consists of two small ovals, one on each side of "
+       "the origin. The level 1 is a figure eight through the origin. The level 4 is one large oval with dents at "
+       "the top and the bottom. (b) Thin strips along the same lines. They are widest near the origin. The strips of "
+       "the two small ovals are wide at the top and the bottom. The strip of the large oval is very thin.")
 
 
 @figure("n20-arco-coarea", size=(FULL * 0.95, 2.9), panels=2, alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.34pt" height="133.58pt" viewBox="0 0 262.34 133.58">
 <!-- figure a7-lclz-support from figs/A7/a7-lclz-support.py, function support; fig:lclz-support -->
-<metadata id="m3-figure">{"name": "a7-lclz-support", "source": "figs/A7/a7-lclz-support.py", "function": "support", "labels": ["fig:lclz-support"], "sha256": "d0a38aa2fd0ea32e1092744bfcc3528ed17d2e89d9c8d87859e5b64c9316e540", "alt": "Two panels. Left: two crossing axes, labeled Supp k[x, y]/(xy) = V(xy). Right: the vertical axis only, labeled Supp k[x, y]/(x^2, xy) = V(x), with a ring around the origin."}</metadata>
+<metadata id="m3-figure">{"name": "a7-lclz-support", "source": "figs/A7/a7-lclz-support.py", "function": "support", "labels": ["fig:lclz-support"], "sha256": "a8c505e9ec1ce5c82c82500c5609d0dde45cca4c6bf1f78d61169d4cdd35a3d2", "alt": "Two panels. Left: two crossing axes, labeled Supp k[x, y]/(xy) = V(xy). Right: the vertical axis only, labeled V(x^2, xy) = V(x), the support of k[x, y]/(x^2, xy), with a ring around the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

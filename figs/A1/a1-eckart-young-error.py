@@ -24,9 +24,9 @@ for k in MARK:
     assert np.isclose(np.linalg.norm(E, 2) / S[0], SPEC[k], atol=1e-9)
     assert np.isclose(np.linalg.norm(E, "fro") / TOTAL, FROB[k], atol=1e-9)
 assert FROB[66] < 1e-9
-ALT = ("Two falling curves against k from 0 to 66: the Frobenius error starts at 1 and the spectral error starts at "
-       "1; after k = 1 both are below 0.3 and they fall toward 0, the Frobenius curve above the spectral one. Points "
-       "at k = 1, 5, 20, 50 are marked.")
+ALT = ("Two falling curves in percent against k from 1 to 66: at k = 1 the Frobenius error is 27 and the spectral "
+       "error is 16, and both fall to 0, the Frobenius curve above the spectral one. Points at k = 1, 5, 20, 50 are "
+       "marked.")
 
 
 @figure("a1-eckart-young-error", size=(WIDE, 2.3), aspect="auto", alt=ALT)

@@ -26,9 +26,9 @@ for _ in range(50):
 
 ALT = ("Three 2 by 2 matrices in a row. The first has entries a, b, c, d, with the first column a, c tinted in one "
        "colour and the second column b, d tinted in a second colour. An equals sign, then the matrix with first "
-       "column a, c and zeros in the second column, then a plus sign, then the matrix with zeros in the first "
-       "column and b, d in the second. Under the three matrices: M 2 of k, M 2 of k times e 1 1, and M 2 of k times "
-       "e 2 2. A second line reads: each summand is isomorphic to k squared, the column vectors.")
+       "column a, c and zeros in the second column, then a plus sign, then the matrix with zeros in the first column "
+       "and b, d in the second. Above the three matrices stand A, A e 1 1 and A e 2 2. Under them stand M 2 of k, M "
+       "2 of k times e 1 1, and M 2 of k times e 2 2, and each of the last two is marked as isomorphic to k squared.")
 
 DX, DY = 0.55, 0.5          # the gap between the columns and between the rows of a matrix
 

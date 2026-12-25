@@ -1,7 +1,7 @@
 ---
 title: "Hai trường hợp dễ"
 source: content/N16-ergodic-theory/11-multiple-recurrence/03-fmr-extremes.md
-source_hash: "7e6c9784"
+source_hash: "401476f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Với một ánh xạ trộn yếu và một tập có độ đo $0.1$ giới h�
 
 ## Kế hoạch của chứng minh
 
-Một hệ tổng quát không compact và cũng không trộn yếu. Xét tích lệch $F(x, y) = (x + \alpha, y + x)$ của @ex:kpm-skew. Các hàm của $x$ có quỹ đạo hoàn toàn bị chặn, còn sóng $e^{2\pi i y}$ trực giao với mọi ảnh của nó. Nhưng trên mỗi $x$ cố định, các ảnh của $e^{2\pi i y}$ là các bội của cùng một hàm. Vậy $F$ là compact tương đối với tọa độ thứ nhất của nó. Ý tưởng của Furstenberg là xây dựng mỗi hệ theo các bước, mỗi bước là compact hoặc trộn yếu tương đối với bước trước đó (@fig:fmr-tower).
+Một hệ tổng quát không compact và cũng không trộn yếu. Xét tích lệch $F(x, y) = (x + \alpha, y + x)$ của @ex:kpm-skew. Các hàm của $x$ có quỹ đạo hoàn toàn bị chặn, còn sóng $e^{2\pi i y}$ trực giao với mỗi ảnh của nó qua $F^n$ với $n \ne 0$. Nhưng trên mỗi $x$ cố định, các ảnh của $e^{2\pi i y}$ là các bội của cùng một hàm. Vậy $F$ là compact tương đối với tọa độ thứ nhất của nó. Ý tưởng của Furstenberg là xây dựng mỗi hệ theo các bước, mỗi bước là compact hoặc trộn yếu tương đối với bước trước đó (@fig:fmr-tower).
 
 ::: figure fig:fmr-tower {fig=n16-fmr-tower width=0.8}
 Cái tháp. Nó bắt đầu với nhân tử gồm một điểm. Chừng nào mở rộng từ $\mathcal{Y}$ đến $\mathcal{B}$ chưa trộn yếu, ta còn có một mở rộng compact $\mathcal{Z}$ của $\mathcal{Y}$. Tại một bước giới hạn ta lấy σ-đại số do xích sinh ra.

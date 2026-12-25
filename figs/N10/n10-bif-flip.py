@@ -30,9 +30,9 @@ sgn = [g29(A + (B - A) * k / 1000) - (A + (B - A) * k / 1000) for k in range(100
 assert sum(1 for u, v in zip(sgn, sgn[1:]) if u * v <= 0) == 1
 
 ALT = ("Three panels, each with the dashed diagonal and the graph of the second iterate of the logistic map on a "
-       "window around the fixed point. At mu = 2.9 the graph crosses the diagonal once, at a shallow slope. At "
-       "mu = 3 it touches the diagonal and crosses it. At mu = 3.2 it crosses the diagonal three times: steeply at "
-       "the hollow middle point and at two solid points of the 2-cycle on either side.")
+       "window around the fixed point. At mu = 2.9 the graph crosses the diagonal once, with a slope a little below "
+       "1. At mu = 3 it touches the diagonal and crosses it. At mu = 3.2 it crosses the diagonal three times: "
+       "steeply at the hollow middle point and at two solid points of the 2-cycle on either side.")
 
 
 @figure("n10-bif-flip", size=(FULL, 2.2), panels=3, share=False, alt=ALT)

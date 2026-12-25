@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.37pt" height="161.58pt" viewBox="0 0 371.37 161.58">
 <!-- figure a1-elimination-cost from figs/A1/a1-elimination-cost.py; fig:elimination-cost -->
-<metadata id="m3-figure">{"name": "a1-elimination-cost", "source": "figs/A1/a1-elimination-cost.py", "function": "", "labels": ["fig:elimination-cost"], "sha256": "08bf183dbae9a865728c2e9579e78025680839bd05161fbb7509d1886f925376"}</metadata>
+<metadata id="m3-figure">{"name": "a1-elimination-cost", "source": "figs/A1/a1-elimination-cost.py", "function": "", "labels": ["fig:elimination-cost"], "sha256": "08bf183dbae9a865728c2e9579e78025680839bd05161fbb7509d1886f925376", "alt": "Two plots on log scales against the size n. (a) The number of operations as dots, from about 10 at n = 2 to nearly 10 to the 9 at n = 1000, close to the line two thirds of n cubed. (b) The measured time of Solve as dots, from about 5 times 10 to the -5 seconds at n = 25 to about 1 second at n = 800, close to a dashed line of slope 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -32,11 +32,11 @@ ON_PLANE = BASIS.T @ P @ BASIS
 assert np.allclose(BASIS @ ON_PLANE, P @ BASIS)                  # g maps the plane into itself
 assert np.allclose(ON_PLANE, ROT) or np.allclose(ON_PLANE, ROT.T)  # a rotation through 2 pi / 3
 
-ALT = ("Two panels. Left: axes in the plane with three arrows v, gv and g squared v from the origin, at angles "
-       "of 120 degrees, whose tips are joined into an equilateral triangle; a curved arrow marks the rotation g. "
-       "Right: three axes e1, e2, e3 in space with curved arrows from e1 to e2, e2 to e3 and e3 to e1; a line "
-       "through the origin and (1, 1, 1) is marked as fixed by g, and a shaded hexagon in the plane x + y + z = 0 "
-       "is marked as rotated by g.")
+ALT = ("Two panels. Left: axes in the plane with three arrows v, gv and g squared v from the origin, at angles of "
+       "120 degrees, whose tips are joined into an equilateral triangle; a curved arrow marks the rotation g. Right: "
+       "three axes e1, e2, e3 in space with curved arrows from e1 to e2, e2 to e3 and e3 to e1; a line through the "
+       "origin, which g fixes, is labelled R(1, 1, 1), and a shaded hexagon, which g rotates, is labelled x + y + z "
+       "= 0.")
 
 
 @figure("a6-lmod-group-action", size=(FULL, 2.3), panels=2, share=False, view=(35, 22), alt=ALT)

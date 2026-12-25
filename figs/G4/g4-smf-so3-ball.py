@@ -36,8 +36,8 @@ for _ in range(200):
 PTS = [(math.pi / 2 * E[2], r"R_1", "series1", "right"), (2 * math.pi / 3 * n2, r"R_2", "series2", "above right"),
        (math.pi * E[0], r"R_3", "series3", "below")]
 ALT = ("A ball drawn as a circle with an equator, its radius marked pi. From the centre, labelled I, three arrows go "
-       "to three marked points: R 1 straight up at half the radius, R 2 at two thirds of the radius toward the "
-       "viewer, and R 3 on the boundary sphere. A dashed diameter joins R 3 to the opposite boundary point, which "
+       "to three marked points: R 1 straight up at half the radius, R 2 up and to the right at two thirds of the "
+       "radius, and R 3 on the boundary sphere. A dashed diameter joins R 3 to the opposite boundary point, which "
        "carries the same label, since both are the rotation by pi about the first axis.")
 
 

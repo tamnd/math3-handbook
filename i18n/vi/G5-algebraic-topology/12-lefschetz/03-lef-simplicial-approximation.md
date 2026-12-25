@@ -1,7 +1,7 @@
 ---
 title: "Xấp xỉ đơn hình"
 source: content/G5-algebraic-topology/12-lefschetz/03-lef-simplicial-approximation.md
-source_hash: "639d2a67"
+source_hash: "de0a3551"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $\mathcal{K}$ và $\mathcal{L}$ là các phức đơn hình hữu hạn. M�
 
 Ánh xạ $|g|$ là thu hẹp của ánh xạ tuyến tính gửi $e_v$ thành $e_{g(v)}$, nên nó liên tục. Nó afin trên mỗi đơn hình đóng và gửi $|s|$ lên $|g(s)|$, một đơn hình có thể có số chiều nhỏ hơn. Ta viết $g$ thay cho $|g|$. Một ánh xạ đơn hình là ánh xạ tế bào đối với các cấu trúc có các ô là các đơn hình mở, vì nó gửi các đơn hình $k$ chiều vào hợp của các đơn hình có số chiều không vượt quá $k$.
 
-::: definition def:lef-star (Sao mở)
+::: definition def:lef-star (Sao mở) {lean="none: định nghĩa dùng không gian của một phức đơn hình, mà Mathlib không có"}
 Ta gọi **sao mở** của một đỉnh $v$ của $\mathcal{K}$ là tập $\operatorname{St} v = \{ x \in |\mathcal{K}| : x_v > 0 \}$.
 :::
 
@@ -28,7 +28,7 @@ Tọa độ $x_v$ liên tục, nên $\operatorname{St} v$ mở trong $|\mathcal{
 (a) Một hình đĩa được tam giác phân và sao mở của đỉnh $v$, được tô bóng. Nó chứa các tam giác mở và các cạnh mở tại $v$ cùng điểm $v$, nhưng không chứa các cạnh ngoài của những tam giác đó. (b) Điều kiện sao: một ánh xạ $f$ gửi sao mở của $v$ vào sao mở của đỉnh $g(v)$.
 :::
 
-::: lemma lem:lef-stars (Các sao gặp nhau)
+::: lemma lem:lef-stars (Các sao gặp nhau) {lean="none: phát biểu dùng sao mở, mà thư viện này chưa định nghĩa"}
 Cho $w_0, \ldots, w_k$ là các đỉnh của $\mathcal{L}$. Một điểm $y$ nằm trong $\operatorname{St} w_0 \cap \cdots \cap \operatorname{St} w_k$ khi và chỉ khi $w_0, \ldots, w_k$ là các đỉnh của giá của $y$. Vậy giao này khác rỗng khi và chỉ khi $\{ w_0, \ldots, w_k \}$ là một đơn hình của $\mathcal{L}$.
 :::
 
@@ -38,12 +38,12 @@ Khẳng định thứ nhất chính là định nghĩa: $y_{w_i} > 0$ với mỗ
 
 ## Xấp xỉ đơn hình
 
-::: definition def:lef-simplicial-approximation (Xấp xỉ đơn hình)
+::: definition def:lef-simplicial-approximation (Xấp xỉ đơn hình) {lean="none: định nghĩa dùng sao mở, mà Mathlib không có"}
 Cho $f \colon |\mathcal{K}| \to |\mathcal{L}|$ là một ánh xạ. Một **xấp xỉ đơn hình** của $f$ là một ánh xạ $g$ từ các đỉnh của $\mathcal{K}$ vào các đỉnh của $\mathcal{L}$ sao cho
 $$ f(\operatorname{St} v) \subseteq \operatorname{St} g(v) \qquad \text{for each vertex } v \text{ of } \mathcal{K} . $$ {#eq:lef-star-condition}
 :::
 
-::: lemma lem:lef-approximation-close (Một xấp xỉ đơn hình thì ở gần)
+::: lemma lem:lef-approximation-close (Một xấp xỉ đơn hình thì ở gần) {lean="none: phát biểu dùng xấp xỉ đơn hình, mà thư viện này chưa định nghĩa"}
 Cho $g$ là một xấp xỉ đơn hình của $f \colon |\mathcal{K}| \to |\mathcal{L}|$. Khi đó $g$ là một ánh xạ đơn hình. Với mỗi $x \in |\mathcal{K}|$, các điểm $f(x)$ và $g(x)$ nằm trong đơn hình đóng $|t|$ của giá $t$ của $f(x)$. Các ánh xạ $f$ và $g$ đồng luân qua $h_s(x) = (1 - s) f(x) + s \, g(x)$.
 :::
 
@@ -59,7 +59,7 @@ Phép chia trọng tâm $\operatorname{Sd} \mathcal{K}$ là phức đơn hình c
 $$ \operatorname{mesh} \operatorname{Sd}^r \mathcal{K} \le \Big( \frac{n}{n+1} \Big)^r \operatorname{mesh} \mathcal{K} , $$
 và vế phải dần tới $0$ khi $r \to \infty$.
 
-::: theorem thm:lef-simplicial-approximation (Xấp xỉ đơn hình)
+::: theorem thm:lef-simplicial-approximation (Xấp xỉ đơn hình) {lean="none: phát biểu dùng xấp xỉ đơn hình, mà thư viện này chưa định nghĩa"}
 Cho $\mathcal{K}$ và $\mathcal{L}$ là các phức đơn hình hữu hạn, và cho $f \colon |\mathcal{K}| \to |\mathcal{L}|$ là một ánh xạ. Khi đó tồn tại một số $r \ge 0$ và một xấp xỉ đơn hình $g \colon \operatorname{Sd}^r \mathcal{K} \to \mathcal{L}$ của $f$, và $g \simeq f$. Hơn nữa, $r$ có thể là bất kỳ số nguyên nào sao cho $\operatorname{mesh} \operatorname{Sd}^r \mathcal{K}$ nhỏ hơn một số Lebesgue của phủ của $|\mathcal{K}|$ bởi các tập $f^{-1}(\operatorname{St} w)$.
 :::
 

@@ -56,7 +56,7 @@ Let $f$ be a loop in $S^1$ and $\tilde{f}$ a lift of $f$. The **degree of a loop
 
 The number $\deg f$ is an integer, since $p(\tilde{f}(1)) = f(1) = f(0) = p(\tilde{f}(0))$. It does not depend on the lift, since two lifts differ by a constant (@lem:fgrp-unique-lift). For the loops of @eq:fgrp-omega, $s \mapsto n s$ is a lift of $\omega_n$, so $\deg \omega_n = n$. The loop of @fig:fgrp-helix has degree $2$.
 
-::: lemma lem:fgrp-degree-homotopy (Homotopy through loops)
+::: lemma lem:fgrp-degree-homotopy (Homotopy through loops) {lean="none: this library has not stated it yet"}
 Let $F \colon I \times I \to S^1$ be a map with $F(0, t) = F(1, t)$ for all $t$. Then the loops $F(\cdot, 0)$ and $F(\cdot, 1)$ have the same degree.
 :::
 
@@ -86,7 +86,7 @@ Let $u(s) = (\cos \pi s, \sin \pi s)$ and $l(s) = (\cos \pi s, -\sin \pi s)$, th
 Let $\tau(x, y) = (x, -y)$ be the reflection of $S^1$ in the $x$-axis. It fixes $(1, 0)$, and $\tau \circ \omega_n = \omega_{-n}$, so $\tau_*$ is multiplication by $-1$ on $\pi_1(S^1, (1, 0)) \cong \mathbb{Z}$. The rotation $\mathrm{rot}_\alpha$ by the angle $\alpha$ is homotopic to $\mathrm{id}_{S^1}$ by the homotopy $(z, t) \mapsto \mathrm{rot}_{t\alpha}(z)$. The track of $(1, 0)$ is an arc $h$, and part 1 of @thm:fgrp-homotopy-invariance gives $(\mathrm{rot}_\alpha)_* = \beta_h$. Let $d$ be the change of a lift of the path $h$. A lift of $\bar{h} \cdot f \cdot h$ moves by $-d$, then by $\deg f$, then by $d$, so $\beta_h[f]$ has the degree of $[f]$. So each rotation has degree $1$, and $\tau$ has degree $-1$. Thus $\tau$ is not homotopic to a rotation. The antipodal map $z \mapsto -z$ is the rotation by $\pi$, so on $S^1$ it is homotopic to the identity.
 :::
 
-::: proposition prop:fgrp-circle-classes (Maps of the circle up to homotopy)
+::: proposition prop:fgrp-circle-classes (Maps of the circle up to homotopy) {lean="none: Mathlib has the winding number of a loop, but not the degree of a map of the circle"}
 Two maps $S^1 \to S^1$ are homotopic exactly when they have the same degree. So the degree is a bijection from the set $[S^1, S^1]$ of homotopy classes onto $\mathbb{Z}$, and the class of degree $n$ contains the map $z \mapsto z^n$.
 :::
 
@@ -100,7 +100,7 @@ This computes the set $[S^1, S^1]$ of Chapter 1. Each map $S^1 \to S^1$ is homot
 
 ## The torus
 
-::: corollary cor:fgrp-torus (The fundamental group of the torus)
+::: corollary cor:fgrp-torus (The fundamental group of the torus) {lean="none: the proof needs the fundamental group of a product, which this library has not stated yet"}
 Let $x_0 = ((1, 0), (1, 0))$. Then $\pi_1(T^2, x_0) \cong \mathbb{Z}^2$, and the class of the loop $(\omega_m, \omega_n)$ corresponds to $(m, n)$. The loops $a$ and $b$ of @ex:fgrp-torus-loops give the generators $(1, 0)$ and $(0, 1)$.
 :::
 

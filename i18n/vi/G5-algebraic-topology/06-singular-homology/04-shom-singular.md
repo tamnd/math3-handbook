@@ -1,7 +1,7 @@
 ---
 title: "Đồng điều kỳ dị"
 source: content/G5-algebraic-topology/06-singular-homology/04-shom-singular.md
-source_hash: "9a71cb42"
+source_hash: "2856893a"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Vậy các không gian đồng phôi có các nhóm đồng điều đẳng cấ
 
 Ảnh của một đơn hình kỳ dị là liên thông đường, vì $\Delta^n$ lồi. Vậy nó nằm trong một thành phần liên thông đường của $X$ (@def:tcon-path-component). Điều này tách phức xích thành tổng trực tiếp.
 
-::: lemma lem:shom-components (Đồng điều tách theo các thành phần liên thông đường)
+::: lemma lem:shom-components (Đồng điều tách theo các thành phần liên thông đường) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X_\alpha$ là các thành phần liên thông đường của $X$, và $i_\alpha \colon X_\alpha \to X$ là các phép bao hàm. Khi đó các ánh xạ $(i_\alpha)_*$ cho một đẳng cấu
 $$ \bigoplus_\alpha H_n(X_\alpha) \cong H_n(X) . $$
 :::
@@ -83,7 +83,7 @@ với $\partial_1 = 0$, $\partial_2 = 1$, $\partial_3 = 0$, và cứ thế. Vớ
 
 Nhóm $\mathbb{Z}$ ở bậc $0$ của một điểm gây phiền: một không gian có đồng điều tầm thường ở mọi bậc chỉ khi nó rỗng. Đồng điều rút gọn loại bỏ nhóm này.
 
-::: definition def:shom-reduced (Đồng điều rút gọn)
+::: definition def:shom-reduced (Đồng điều rút gọn) {lean="none: Mathlib có đồng điều kỳ dị, nhưng không có đồng điều rút gọn"}
 Cho $X$ là một không gian khác rỗng. Phức xích tăng cường $\tilde{C}(X)$ trùng với $C(X)$ ở mỗi bậc $n \ne -1$, và nó có $\tilde{C}_{-1}(X) = \mathbb{Z}$, với ánh xạ tăng cường $\varepsilon \colon C_0(X) \to \mathbb{Z}$, $\varepsilon(\sum m_x x) = \sum m_x$, làm $\partial_0$. Đồng điều của nó là **đồng điều rút gọn** $\tilde{H}_n(X)$ của $X$.
 :::
 

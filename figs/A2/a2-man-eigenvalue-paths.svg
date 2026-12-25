@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.59pt" height="183.04pt" viewBox="0 0 225.59 183.04">
 <!-- figure a2-man-eigenvalue-paths from figs/A2/a2-man-eigenvalue-paths.py, function eigenvalue_paths; fig:man-eigenvalue-paths -->
-<metadata id="m3-figure">{"name": "a2-man-eigenvalue-paths", "source": "figs/A2/a2-man-eigenvalue-paths.py", "function": "eigenvalue_paths", "labels": ["fig:man-eigenvalue-paths"], "sha256": "714702ab39ae1f435374d8b26265ff8b766b74054bcfe029cd6d35bfe4a97844", "alt": "Four shaded discs in the complex plane: two overlapping discs centred at 0 and 1.8 on the real axis, a disc at 4.5 + 1.2i and a disc at 1.5 - 2.5i. From each centre a curve runs to an eigenvalue. The curves from 0 and 1.8 move towards each other along the real axis, nearly meet near 0.9 and turn up and down as an almost conjugate pair. The other two curves are short and stay inside their own discs."}</metadata>
+<metadata id="m3-figure">{"name": "a2-man-eigenvalue-paths", "source": "figs/A2/a2-man-eigenvalue-paths.py", "function": "eigenvalue_paths", "labels": ["fig:man-eigenvalue-paths"], "sha256": "2befc1b95fe4176c29a3b25e26f898e0d1420837ef3223d4e7e3b8a737b4dcca", "alt": "Four discs in the complex plane, drawn as circles: two overlapping discs centred at 0 and 1.8 on the real axis, a disc at 4.5 + 1.2i and a disc at 1.5 - 2.5i. From each centre a curve runs to an eigenvalue. The curves from 0 and 1.8 move towards each other along the real axis, nearly meet near 0.9 and turn up and down as an almost conjugate pair. The other two curves are short and stay inside their own discs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

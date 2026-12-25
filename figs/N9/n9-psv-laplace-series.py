@@ -43,10 +43,10 @@ def partial(top, r, x):
 assert [f"{partial(l, 0.5, 1.0):.4f}" for l in (0, 1, 3, 5, 7)] == ["0.5000", "0.8750", "0.8203", "0.8311", "0.8288"]
 assert abs(partial(41, 0.5, 1.0) - 0.8291796) < 1e-6
 
-ALT = ("Two panels with the angle from 0 to pi. (a) The data are 1 up to pi/2 and 0 after it. The sum of degree 1 is a "
-       "smooth falling curve, that of degree 3 is steeper with one wave on each side, and that of degree 15 goes in "
-       "small waves around the data. (b) At r = 1/2 all three curves fall smoothly from about 0.83 to about 0.17, and "
-       "the last two almost lie on each other.")
+ALT = ("Two panels with the angle from 0 to pi. (a) The data are 1 up to pi/2 and 0 after it. The sum of degree 1 is "
+       "a smooth falling curve, that of degree 3 is steeper with one wave on each side, and that of degree 15 goes "
+       "in small waves around the data. (b) At r = 1/2 all three curves fall smoothly, the first from about 0.88 to "
+       "about 0.12 and the others from about 0.83 to about 0.17, and the last two almost lie on each other.")
 
 SUMS = ((1, "series1", "dotted"), (3, "series2", "dashed"), (15, "series3", "solid"))
 

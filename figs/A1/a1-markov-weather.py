@@ -21,7 +21,8 @@ POS = [np.array([0.0, 1.7]), np.array([-1.5, 0.0]), np.array([1.5, 0.0])]
 RAD = 0.42
 LOOP = [90, 180, 0]
 ALT = ("Three circles labelled sunny, cloudy and rainy, joined by pairs of curved arrows in both directions, each "
-       "with a probability, and a loop with a probability at each circle.")
+       "with a probability: sunny to cloudy 0.2, sunny to rainy 0.1, cloudy to sunny 0.3, cloudy to rainy 0.1, rainy "
+       "to sunny 0.3, rainy to cloudy 0.2. The loops have 0.7 at sunny, 0.6 at cloudy and 0.5 at rainy.")
 
 
 @figure("a1-markov-weather", size=(3.4, 2.7), alt=ALT)

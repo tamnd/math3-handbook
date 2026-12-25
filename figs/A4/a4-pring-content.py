@@ -33,8 +33,8 @@ PRIM = [a // CONTENT for a in COEFFS]
 assert PRIM == [2, 3, 1] and reduce(gcd, PRIM) == 1
 REST = [[str(a // CONTENT)] if a // CONTENT > 1 else ["1"] for a in COEFFS]
 
-ALT = ("Top: three cells holding 12, 18 and 6, the coefficients of 12x^2 + 18x + 6. Under each cell its prime "
-       "factors: 2 times 3 times 2, 2 times 3 times 3, and 2 times 3, with the common part 2 times 3 shaded in each. "
+ALT = ("Top: three cells holding 12, 18 and 6, the coefficients of 12x^2 + 18x + 6. Under each cell its factors: 2 "
+       "times 3 times 2, 2 times 3 times 3, and 2 times 3 times 1, with the common part 2 times 3 shaded in each. "
        "Arrows lead down to the bottom row: a shaded cell 6 for the content, then the cells 2, 3 and 1 of the "
        "primitive part 2x^2 + 3x + 1.")
 

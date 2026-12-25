@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.51pt" height="133.23pt" viewBox="0 0 374.51 133.23">
 <!-- figure n12-spub-halfline from figs/N12/n12-spub-halfline.py, function halfline; fig:spub-halfline -->
-<metadata id="m3-figure">{"name": "n12-spub-halfline", "source": "figs/N12/n12-spub-halfline.py", "function": "halfline", "labels": ["fig:spub-halfline"], "sha256": "080d13a247b4c270b0bd6019a915550047b14febd229e4dc548c2251c9c302e0", "alt": "Two panels. Left: three sine waves starting at 0 at the origin, with frequencies 1/2, 1 and 2, the slowest making one arch over the interval and the fastest four full oscillations; none decays. Right: the curve x e^(-x^2/2), which rises to about 0.61 at x = 1 and decays, with dots of its sine transform lying on it."}</metadata>
+<metadata id="m3-figure">{"name": "n12-spub-halfline", "source": "figs/N12/n12-spub-halfline.py", "function": "halfline", "labels": ["fig:spub-halfline"], "sha256": "51814532df64c5d6e31201f9e75c4dcb3dca625baa207b94b879cac88bfe68ea", "alt": "Two panels. Left: three sine waves starting at 0 at the origin, with frequencies 1/2, 1 and 2, the slowest making one full oscillation, an arch and a trough, over the interval and the fastest four full oscillations; none decays. Right: the curve x e^(-x^2/2), which rises to about 0.61 at x = 1 and decays, with dots of its sine transform lying on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -161,22 +161,22 @@
 <use xlink:href="#glyph-3-1" x="58.706" y="17.305"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="17.556" y="17.866"/>
+<use xlink:href="#glyph-2-0" x="101.474" y="17.245"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-1" x="22.832" y="17.866"/>
+<use xlink:href="#glyph-2-1" x="106.751" y="17.245"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-2" x="29.253" y="17.866"/>
+<use xlink:href="#glyph-2-2" x="113.172" y="17.245"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-0" x="92.315" y="17.245"/>
+<use xlink:href="#glyph-2-0" x="128.954" y="17.245"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-1" x="97.591" y="17.245"/>
+<use xlink:href="#glyph-2-1" x="134.231" y="17.245"/>
 </g>
 <g fill="#0d9488">
-<use xlink:href="#glyph-2-3" x="104.012" y="17.245"/>
+<use xlink:href="#glyph-2-3" x="140.651" y="17.245"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-4-0" x="71.702" y="125.365"/>

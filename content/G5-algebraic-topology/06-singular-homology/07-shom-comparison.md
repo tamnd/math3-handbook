@@ -8,7 +8,7 @@ We now have two homology theories. Simplicial homology is finite and computable,
 
 Let $X$ be a Delta complex with the space $|X|$. Each $n$-simplex $x$ has its characteristic map $\sigma_x \colon \Delta^n \to |X|$, a singular simplex of $|X|$. Define $\theta \colon C^\Delta_n(X) \to C_n(|X|)$ on the basis by $\theta(x) = \sigma_x$.
 
-::: lemma lem:shom-comparison-chain-map (The comparison map is a chain map)
+::: lemma lem:shom-comparison-chain-map (The comparison map is a chain map) {lean="none: the statement uses the space of a Delta complex, which this library has not defined yet"}
 For each $n$-simplex $x$ and each $i$, $\sigma_x \circ \delta_i = \sigma_{d_i x}$. So $\theta$ is a chain map, and it induces homomorphisms $\theta_* \colon H^\Delta_n(X) \to H_n(|X|)$.
 :::
 
@@ -18,7 +18,7 @@ $$ \partial \theta(x) = \sum_i (-1)^i \sigma_x \circ \delta_i = \sum_i (-1)^i \s
 and @prop:shom-chain-map-homology gives $\theta_*$.
 :::
 
-::: theorem thm:shom-simplicial-singular (Simplicial and singular homology agree)
+::: theorem thm:shom-simplicial-singular (Simplicial and singular homology agree) {lean="none: the statement uses the space of a Delta complex, which this library has not defined yet"}
 For each Delta complex $X$ and each $n$, the map $\theta_* \colon H^\Delta_n(X) \to H_n(|X|)$ is an isomorphism.
 :::
 
@@ -41,7 +41,7 @@ Let $X$ be a space whose homology groups are finitely generated. The **Betti num
 
 By @thm:fab-structure, $H_n(X) \cong \mathbb{Z}^{b_n(X)} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_k$, with the torsion coefficients $d_1 \mid d_2 \mid \cdots \mid d_k$ larger than $1$. These numbers determine the group. The Betti number $b_n$ is also the dimension of the vector space $H_n(X) \otimes \mathbb{Q}$, and @thm:shom-snf-homology gives $b_n = c_n - r_n - r_{n+1}$ for a finite complex.
 
-::: proposition prop:shom-euler (The Euler characteristic)
+::: proposition prop:shom-euler (The Euler characteristic) {lean="none: this library has not stated it yet"}
 Let $C$ be a chain complex with $C_n = \mathbb{Z}^{c_n}$, and $c_n = 0$ for $n < 0$ and $n > N$. Then
 $$ \sum_{n=0}^{N} (-1)^n c_n = \sum_{n=0}^{N} (-1)^n \operatorname{rank} H_n(C) . $$
 :::

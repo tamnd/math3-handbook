@@ -1,0 +1,10 @@
+key: stearnshartmanislewis1965
+type: inproceedings
+authors: [R. E. Stearns, J. Hartmanis, P. M. Lewis]
+title: "Hierarchies of memory limited computations"
+venue: "6th Annual Symposium on Switching Circuit Theory and Logical Design (SWCT 1965)"
+pages: 179-190
+year: 1965
+doi: 10.1109/FOCS.1965.11
+open: false
+note: Defines space classes with a read-only input tape and proves the hierarchy theorem for them.

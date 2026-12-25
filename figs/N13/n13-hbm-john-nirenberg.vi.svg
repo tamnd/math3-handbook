@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.32pt" height="176.61pt" viewBox="0 0 347.32 176.61">
 <!-- figure n13-hbm-john-nirenberg from figs/N13/n13-hbm-john-nirenberg.py, function generations; fig:hbm-john-nirenberg -->
-<metadata id="m3-figure">{"name": "n13-hbm-john-nirenberg", "source": "figs/N13/n13-hbm-john-nirenberg.py", "function": "generations", "labels": ["fig:hbm-john-nirenberg"], "sha256": "6e84d5bb681158b0bb1bbf1425123315fde2c277187f1eddcf5914eac59562de", "alt": "Two unit squares. Left: gray stopping squares of several sizes, the large ones around two centers, one at the upper left and one at the lower right. Right: the outlines of the same squares, and inside the large ones a few small dark squares near the two centers."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hbm-john-nirenberg", "source": "figs/N13/n13-hbm-john-nirenberg.py", "function": "generations", "labels": ["fig:hbm-john-nirenberg"], "sha256": "78143ab921268d10a72f4b12bae9400b7e79f7e0c11e5c673ec7648a502591e3", "alt": "Two unit squares. Left: gray stopping squares of several sizes, the largest ones beside two centers, one at the upper left and one at the lower right, and in the upper right corner, with smaller ones in the other two left corners. Right: the outlines of the same squares, and inside the large ones a few small dark squares near the two centers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
