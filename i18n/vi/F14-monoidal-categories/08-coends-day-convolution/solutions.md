@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:cody-tensor
 1. Với $w \in W(1)$ và $x \in F(0)$, đồng nhất $(w f, x)$ trong tập thứ nhất với $(w, f x)$ trong tập thứ hai.
 2. $\operatorname{tr}(g f) = 3 + 8 = 11$. Ma trận $f g$ có các hàng $(3, 4)$ và $(6, 8)$, và vết của nó là $3 + 8 = 11$.
-3. Ở chỗ nó đi từ các ma trận đơn vị tới mọi $h$, và trong $v_K(\delta_{ij}) = \delta_{ij} z$.
+3. Ở chỗ nó đi từ các ma trận đơn vị cơ sở tới mọi $h$, và trong $v_K(\delta_{ij}) = \delta_{ij} z$.
 :::
 
 ::: answer chk:cody-profunctors

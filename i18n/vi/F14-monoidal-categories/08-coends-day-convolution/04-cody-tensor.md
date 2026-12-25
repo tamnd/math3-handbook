@@ -56,7 +56,7 @@ Với $f \colon V \to V'$ và $g \in T(V', V)$ ta có $T(f, V)(g) = g \circ f$ v
 $$ v_V(g \circ f) = v_{V'}(f \circ g) . $$ {#eq:cody-trace-cowedge}
 Các vết là tuyến tính và thỏa mãn nó, vì cả hai vế đều là $\sum_{i, j} g_{ij} f_{ji}$.
 
-Cho $v_V \colon \operatorname{Hom}_K(V, V) \to Z$ là các ánh xạ tuyến tính thỏa @eq:cody-trace-cowedge. Một ánh xạ tuyến tính $u \colon K \to Z$ với $u \circ \operatorname{tr}_V = v_V$ với mọi $V$ phải thỏa mãn $u(1) = v_K(1)$, vì $\operatorname{tr}_K$ là ánh xạ đồng nhất của $K$. Vậy $u$ là duy nhất. Đặt $z = v_K(1)$ và $u(t) = t z$. Ta phải chứng minh $v_V(h) = \operatorname{tr}(h) z$ với $V = K^n$. Cả hai vế đều tuyến tính theo $h$, nên ta có thể lấy $h$ là ma trận đơn vị $E_{ij}$.
+Cho $v_V \colon \operatorname{Hom}_K(V, V) \to Z$ là các ánh xạ tuyến tính thỏa @eq:cody-trace-cowedge. Một ánh xạ tuyến tính $u \colon K \to Z$ với $u \circ \operatorname{tr}_V = v_V$ với mọi $V$ phải thỏa mãn $u(1) = v_K(1)$, vì $\operatorname{tr}_K$ là ánh xạ đồng nhất của $K$. Vậy $u$ là duy nhất. Đặt $z = v_K(1)$ và $u(t) = t z$. Ta phải chứng minh $v_V(h) = \operatorname{tr}(h) z$ với $V = K^n$. Cả hai vế đều tuyến tính theo $h$, nên ta có thể lấy $h$ là ma trận đơn vị cơ sở $E_{ij}$.
 
 Nó phân tích qua $K$: ta có $E_{ij} = \iota_i \circ \pi_j$, với $\iota_i \colon K \to K^n$, $t \mapsto t e_i$, và $\pi_j \colon K^n \to K$ là tọa độ thứ $j$. Theo @eq:cody-trace-cowedge,
 $$ v_V(E_{ij}) = v_V(\iota_i \circ \pi_j) = v_K(\pi_j \circ \iota_i) = v_K(\delta_{ij}) = \delta_{ij} \, z = \operatorname{tr}(E_{ij}) \, z . $$

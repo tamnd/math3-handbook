@@ -1,0 +1,3 @@
+# The labels of figs/F14/f14-cody-profunctor.py in Vietnamese.
+alt:
+  f14-cody-profunctor: "Ba hộp cạnh nhau cho các phạm trù C, B và A. Hộp bên trái chứa vật c, hộp ở giữa chứa b ở phía trên b', và hộp bên phải chứa a. Trong hộp ở giữa, mũi tên g đi xuống từ b tới b'. Đường trên từ c tới a đi bằng q tới b và bằng pg tới a. Đường dưới đi bằng gq tới b' và bằng p tới a."
