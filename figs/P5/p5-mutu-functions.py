@@ -57,6 +57,6 @@ def functions(c):
         c.point((x, y), color="accent", r=1.9)
     c.label((8.2, BOUND), "(1 - 2p)^2 = 0.64", pos="above", size="footnotesize")
     c.label((8.2, BIT), "1 - h(p) = 0.531", pos="below", size="footnotesize")
-    c.label((4.02, 0.492), "\\text{majority}", pos="right", size="footnotesize", gap=3)
+    c.label((3.99, 0.478), "\\text{majority}", pos="right", size="footnotesize", gap=3)
     c.label((4, ALL[parity]), "\\text{parity}", pos="right", size="footnotesize", gap=5)
     c.label((4, BIT), "x_i", pos="above", size="footnotesize", gap=4)

@@ -40,5 +40,4 @@ def processing(c):
     for k, v in enumerate(BOUND):
         c.point((k, v), color="ink", r=1.3)
     c.label((1.5, 0.66), "\\text{bound } 0.64^k", pos="right", size="footnotesize")
-    c.label((5.4, 0.36), "I(X_0; X_k)", pos="right", color="accent", size="footnotesize")
-    c.segment((5.5, 0.32), (4.35, 0.12), color="accent", width=0.4)
+    c.label((4.4, 0.3), "\\text{bars } I(X_0; X_k)", pos="right", color="accent", size="footnotesize")

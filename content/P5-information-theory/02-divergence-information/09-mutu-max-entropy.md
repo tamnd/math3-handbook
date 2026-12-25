@@ -41,7 +41,7 @@ The bracket is the variance of $f$ under $p_\lambda$. It is positive, because $f
 Let $M = \max f$. Divide the numerator and the denominator of $m(\lambda)$ by $2^{\lambda M}$. For $\lambda \to \infty$ all factors $2^{\lambda (f(x) - M)}$ with $f(x) < M$ tend to $0$, and the others are $1$. So $m(\lambda) \to M$. In the same way $m(\lambda) \to \min f$ for $\lambda \to -\infty$. By @thm:intermediate-value the continuous function $m$ takes the value $\alpha$.
 :::
 
-The other cases are different. If $f$ is constant, its value is the only possible mean, and all laws have it. The uniform law is then the best one, with $\lambda = 0$. If $\alpha = \max f$, then $p$ must live on the places where $f$ is largest, and the best law is uniform on these places. If $f$ is not constant, this law has zeros, so it has not the form @eq:mutu-gibbs-law.
+The other cases are different. If $\alpha$ is outside $[\min f, \max f]$, no law has this mean. If $f$ is constant, its value is the only possible mean, and all laws have it. The uniform law is then the best one, with $\lambda = 0$. If $\alpha = \max f$, then $p$ must live on the places where $f$ is largest, and the best law is uniform on these places. The case $\alpha = \min f$ is the same with the least value. If $f$ is not constant, this law has zeros, so it has not the form @eq:mutu-gibbs-law.
 
 ::: example ex:mutu-die (The die with the mean 4.5)
 Here $f(x) = x$ for $x = 1, \ldots, 6$, and each face is $2^\lambda$ times as probable as the face before. The equation $m(\lambda) = 4.5$ has the solution $\lambda = 0.5353$, so the factor is $2^\lambda = 1.449$. The law is
@@ -69,11 +69,11 @@ $$ D(p \,\Vert\, q) \ge D(p \,\Vert\, p^*) + D(p^* \,\Vert\, q) . $$ {#eq:mutu-p
 $$ D(p \,\Vert\, q) = \sum_{x \in S} \Big( p(x) \log p(x) + p(x) \log \frac1{q(x)} \Big) $$
 is continuous, since $t \log t$ is continuous on $[0, 1]$. At $t = 0$ this is the limit $t \log t \to 0$. By @thm:mcont-extreme-value it has a least value on $C_S$, at some $p^*$. All other laws of $C$ have the divergence $\infty$.
 
-*Uniqueness.* The function $t \log t$ is strictly convex on $[0, 1]$: its second derivative is $\frac1{t \ln 2} > 0$ for $t > 0$, and it is continuous at $0$. So for two different laws in $C_S$ the divergence of their midpoint from $q$ is less than the mean of the two divergences. Two different laws with the least value would have a better midpoint, and this law is in $C$.
+*Uniqueness.* The function $t \log t$ is strictly convex on $[0, 1]$: it is continuous there, and its derivative $\log t + \frac1{\ln 2}$ is strictly increasing on $(0, 1]$. So for two different laws in $C_S$ the divergence of their midpoint from $q$ is less than the mean of the two divergences. Two different laws with the least value would have a better midpoint, and this law is in $C$.
 
 *The support.* Let $p \in C$. If $D(p \,\Vert\, q) = \infty$, then @eq:mutu-pythagoras is true. Let it be finite, so $p \in C_S$. For $0 \le t \le 1$ the law $p_t = (1 - t) p^* + t p$ is in $C_S$. Put $g(t) = D(p_t \,\Vert\, q)$. Then $g(t) \ge g(0)$ for all $t$. We look at the quotient $\frac{g(t) - g(0)}t$ for $t \to 0$, one place $x \in S$ at a time.
 
-A place with $p^*(x) > 0$ gives a function of $t$ that is differentiable at $0$, with the derivative $(p(x) - p^*(x)) \big( \log \frac{p^*(x)}{q(x)} + \frac1{\ln 2} \big)$. A place with $p^*(x) = 0 < p(x)$ gives the term $t p(x) \log \frac{t p(x)}{q(x)}$. Divided by $t$, it tends to $-\infty$. If there were such a place, the quotient would tend to $-\infty$, and $g(t) < g(0)$ for small $t$. This is impossible. So $p(x) > 0$ only where $p^*(x) > 0$, and $D(p \,\Vert\, p^*) < \infty$.
+A place with $p^*(x) > 0$ gives a function of $t$ that is differentiable at $0$, with the derivative $(p(x) - p^*(x)) \big( \log \frac{p^*(x)}{q(x)} + \frac1{\ln 2} \big)$. A place with $p^*(x) = 0 < p(x)$ gives the term $t p(x) \log \frac{t p(x)}{q(x)}$. Divided by $t$, it tends to $-\infty$. A place with $p^*(x) = p(x) = 0$ gives $0$. If there were such a place, the quotient would tend to $-\infty$, and $g(t) < g(0)$ for small $t$. This is impossible. So $p(x) > 0$ only where $p^*(x) > 0$, and $D(p \,\Vert\, p^*) < \infty$.
 
 *The inequality.* The quotient is never negative, so its limit is not negative. The parts with $\frac1{\ln 2}$ add up to $0$, since $p$ and $p^*$ have the same sum. Hence
 $$ 0 \le \sum_{x : p^*(x) > 0} (p(x) - p^*(x)) \log \frac{p^*(x)}{q(x)} . $$ {#eq:mutu-projection-derivative}
@@ -88,7 +88,7 @@ Let $q = u$ be the fair die, and let $C$ be the set of the laws with the mean at
 Take the die that always shows six. It is in $C$, with $D(p \,\Vert\, u) = 2.585$ and $D(p \,\Vert\, p^*) = 1.525$. The inequality says $2.585 \ge 1.525 + 0.257$. For the law with $\frac12$ on $4$ and $5$, whose mean is exactly $4.5$, both sides are equal: $1.585 = 1.328 + 0.257$.
 :::
 
-This projection also answers a question about samples. If a fair die is thrown $n$ times and the mean is at least $4.5$, then the probability of this rare event is $2^{-0.257 n}$ up to factors of smaller order. The relative numbers of the faces are then near $p^*$. P3 proves theorems of this kind for large deviations. Chapter 4 counts the words with given numbers of letters.
+This projection also answers a question about samples. If a fair die is thrown $n$ times and the mean is at least $4.5$, then the probability of this rare event is $2^{-0.257 n}$ up to factors of smaller order. P3 proves this with Sanov's theorem. If the event occurs, the relative numbers of the faces are near $p^*$ with a probability that tends to $1$. We do not prove this second fact. Chapter 4 counts the words with given numbers of letters.
 
 ::: check chk:mutu-max-entropy
 1. A letter takes values in $\{0, 1, 2\}$ with the mean $1$. Which law has the largest entropy? Which one if the mean is $2$?

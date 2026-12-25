@@ -39,7 +39,7 @@ Let $D(p \,\Vert\, q) = \infty$. Then some letter $x$ has $p(x) > 0 = q(x)$. Let
 @fig:mutu-stein shows why the test works. The two laws of $\frac1n \ell(X^n)$, under $p$ and under $q$, have the means $D(p \,\Vert\, q)$ and $-D(q \,\Vert\, p)$. With more samples they become narrow and separate.
 
 ::: figure fig:mutu-stein {fig=p5-mutu-stein width=1.0 panels=2}
-The laws of the mean log ratio $\frac1n \ell(X^n)$ for the coins $0.5$ (law $p$) and $0.6$ (law $q$). Left: $n = 20$. The laws overlap almost everywhere. Right: $n = 200$. They have separated for the most part. The vertical lines are the means $D(p \,\Vert\, q) = 0.0294$ and $-D(q \,\Vert\, p) = -0.0290$.
+The laws of the mean log ratio $\frac1n \ell(X^n)$ for the coins $0.5$ (law $p$) and $0.6$ (law $q$). Left: $n = 20$. The laws overlap for the most part. Right: $n = 200$. They have separated for the most part. The horizontal scale on the right is three times as large. The vertical lines are the means $D(p \,\Vert\, q) = 0.0294$ and $-D(q \,\Vert\, p) = -0.0290$.
 :::
 
 ## Two coins and a thousand tosses
@@ -54,7 +54,7 @@ The exact value is a finite sum. All words have the same probability $2^{-n}$ un
 | $1000$ | $29.4$ | $22.50$ | $0.2$ to $44.4$ | $33.47$ | $16.4$ to $49.9$ |
 | $5000$ | $147.2$ | $126.95$ | $81.8$ to $179.2$ | $152.39$ | $118.0$ to $190.6$ |
 
-So with $1000$ tosses and $\varepsilon = 0.1$ the error under $q$ is $2^{-22.5}$, which is $1.7 \cdot 10^{-7}$. With $\varepsilon = 0.5$ it is $2^{-33.5}$. The difference from $nD$ grows like $\sqrt n$, so the exponent for one toss converges slowly. For $\varepsilon = 0.1$ it is $0.0211$, $0.0225$ and $0.0254$ in the three rows, and the limit is $0.0294$. The value of $\varepsilon$ changes the term of the order $\sqrt n$, but not the limit.
+So with $1000$ tosses and $\varepsilon = 0.1$ the error under $q$ is $2^{-22.5}$, which is $1.7 \cdot 10^{-7}$. With $\varepsilon = 0.5$ it is $2^{-33.5}$. For $\varepsilon = 0.1$ the exact value is below $nD$ by $0.8$, $6.9$ and $20.3$ in the three rows, which is growth of the order $\sqrt n$. For $\varepsilon = 0.5$ it is above $nD$ by only $2.6$, $4.0$ and $5.2$. So the exponent for one toss converges slowly for $\varepsilon = 0.1$: it is $0.0211$, $0.0225$ and $0.0254$, and the limit is $0.0294$. The value of $\varepsilon$ changes the size of the difference, but not the limit.
 
 ## Data processing gives a quick bound
 

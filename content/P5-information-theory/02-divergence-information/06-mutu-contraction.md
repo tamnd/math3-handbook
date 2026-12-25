@@ -101,10 +101,10 @@ Thomas Courtade and Gowtham Kumar conjectured the following [@courtadekumar2014]
 $$ I(f(X^n); Y^n) \le 1 - h(p) . $$ {#eq:mutu-courtade-kumar}
 The function $f(x) = x_1$ attains the bound. For $p = 0.1$ the conjecture says $0.531$, and @eq:mutu-boolean-bound proves $0.64$.
 
-Status on December 25, 2026: five preprints of September 2026 claim proofs or stronger statements [@chengohari2026; @kytran2026; @mahdavifar2026; @openai2026ba; @openai2026bb]. None of them is refereed, and the abstract of the first one says that Lean has checked its entire proof. In this book the statement stays a conjecture, and no proof uses it.
+Status on December 25, 2026: several preprints since September 2026 claim proofs or stronger statements, among them [@chengohari2026; @kytran2026; @mahdavifar2026; @openai2026ba; @openai2026bb; @ky2026]. We know of no refereed version. The abstract of the first one says that Lean has checked its entire proof. In this book the statement stays a conjecture, and no proof uses it.
 :::
 
-@fig:mutu-contraction compares the proved bound with the conjecture for all $p$. They agree for $p = 0$ and $p = \frac12$. For $p \to \frac12$ the quotient of $1 - h(p)$ and $(1 - 2p)^2$ tends to $\frac1{2 \ln 2} = 0.721$.
+@fig:mutu-contraction compares the proved bound with the value of the conjecture for $p \le \frac12$. Both are symmetric about $\frac12$. They agree for $p = 0$ and $p = \frac12$. For $p \to \frac12$ the quotient of $1 - h(p)$ and $(1 - 2p)^2$ tends to $\frac1{2 \ln 2} = 0.721$.
 
 ::: figure fig:mutu-contraction {fig=p5-mutu-contraction width=1.0}
 The factor $(1 - 2p)^2$ of the strong data processing inequality and the value $1 - h(p)$ of one noisy bit, for the noise $p$ from $0$ to $\frac12$. At $p = 0.1$ the values are $0.640$ and $0.531$.

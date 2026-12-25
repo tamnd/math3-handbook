@@ -16,7 +16,7 @@ Now let the coin have the chance $0.9$, and let the player believe in a fair coi
 $$ 0.9 \log(2 \cdot 0.9) + 0.1 \log(2 \cdot 0.1) = 0.763 - 0.232 = 0.531 $$ {#eq:mutu-bet-two}
 for each toss. The wrong belief costs $0.531$ doublings, and not $0.737$. So the two mistakes have different prices. It is worse to be nearly sure of something false than to be too careful.
 
-Is $b = 0.9$ the best choice when the chance is $0.9$? For the chance $a$ and the bet $b$ the mean change is $1 + a \log b + (1 - a) \log(1 - b)$. Its derivative in $b$ has the sign of $\frac ab - \frac{1 - a}{1 - b}$, so it is positive for $b < a$ and negative for $b > a$. The best bet is $b = a$. In both games above, the cost is therefore the best mean change minus the mean change of the player:
+Is $b = 0.9$ the best choice when the chance is $0.9$? For the chance $a$ and the bet $b$, both between $0$ and $1$ and not at the ends, the mean change is $1 + a \log b + (1 - a) \log(1 - b)$. Its derivative in $b$ has the sign of $\frac ab - \frac{1 - a}{1 - b}$, so it is positive for $b < a$ and negative for $b > a$. The best bet is $b = a$. In both games above, the cost is therefore the best mean change minus the mean change of the player:
 $$ a \log \frac ab + (1 - a) \log \frac{1 - a}{1 - b} . $$ {#eq:mutu-cost}
 
 ## The same cost in questions

@@ -9,7 +9,7 @@ P1 measures this with the [[total-variation-distance|total variation]] $d_{TV}(p
 ::: theorem thm:mutu-pinsker (Pinsker's inequality) {lean="none: not in Mathlib"}
 For all laws $p$ and $q$ on $\mathcal{X}$,
 $$ D(p \,\Vert\, q) \ge \frac2{\ln 2} \, d_{TV}(p, q)^2 . $$ {#eq:mutu-pinsker}
-The constant $\frac2{\ln 2} = 2.885$ is the largest one for which this holds for all $p$ and $q$.
+If $\mathcal{X}$ has at least two letters, the constant $\frac2{\ln 2} = 2.885$ is the largest one for which this holds for all $p$ and $q$.
 :::
 
 ::: proof
@@ -22,7 +22,7 @@ $$ d(a \,\Vert\, b) \ge \frac2{\ln 2} (a - b)^2 \quad \text{for all } a, b \in [
 $$ g'(b) = \frac{b - a}{\ln 2} \Big( \frac1{b(1 - b)} - 4 \Big) . $$ {#eq:mutu-pinsker-derivative}
 Since $b(1 - b) \le \frac14$, the bracket is not negative. So $g$ decreases for $b < a$ and increases for $b > a$, by @prop:derivative-sign-monotone. If $0 < a < 1$, the least value is $g(a) = 0$. If $a = 0$, then $g$ increases on $(0, 1)$. There $g(b) = -\log(1 - b) - \frac2{\ln 2} b^2$ tends to $0$ as $b \to 0$, so $g \ge 0$. The case $a = 1$ follows if we exchange the two sides of the coins.
 
-*The constant.* For the coins $a = \frac12 + \varepsilon$ and $b = \frac12$ the total variation is $\varepsilon$. The function $a \mapsto d(a \,\Vert\, \frac12)$ has the value $0$ and the derivative $0$ at $\frac12$, and its second derivative there is $\frac4{\ln 2}$. So $d(\frac12 + \varepsilon \,\Vert\, \frac12)/\varepsilon^2 \to \frac2{\ln 2}$ as $\varepsilon \to 0$, by @thm:taylor-lagrange. No larger constant is possible.
+*The constant.* Take two letters of $\mathcal{X}$, and give the others the probability $0$ under both laws. For the coins $a = \frac12 + \varepsilon$ and $b = \frac12$ the total variation is $\varepsilon$. The function $a \mapsto d(a \,\Vert\, \frac12)$ has the value $0$ and the derivative $0$ at $\frac12$, and its second derivative there is $\frac4{\ln 2}$. So $d(\frac12 + \varepsilon \,\Vert\, \frac12)/\varepsilon^2 \to \frac2{\ln 2}$ as $\varepsilon \to 0$, by @thm:taylor-lagrange. No larger constant is possible.
 :::
 
 In nats the inequality is $D \ge 2 \, d_{TV}^2$. @fig:mutu-pinsker shows the case $b = \frac12$.

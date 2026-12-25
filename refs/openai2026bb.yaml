@@ -8,4 +8,4 @@ publisher: OpenAI
 year: 2026
 url: https://github.com/openai/math/blob/main/preprints/Hellinger-contraction-with-arbitrary-Boolean-output-bias-September-24-2026/main.pdf
 open: true
-note: Claims the Hellinger conjecture for Boolean functions with noise, which would also give the Courtade-Kumar bound. Not refereed.
+note: Claims the Hellinger conjecture for Boolean functions with noise, which would also give the Courtade-Kumar bound. We know of no refereed version.

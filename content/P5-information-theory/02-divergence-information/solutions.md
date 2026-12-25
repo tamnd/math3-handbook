@@ -17,7 +17,7 @@ title: Solutions
 
 ::: answer chk:mutu-information
 1. $Y$ is a function of $X$, so $H(Y \mid X) = 0$ and $I(X; Y) = H(Y) = 1$.
-2. $I(X; Y) \le H(Y) \le 20$ bits, by @thm:entr-bounds.
+2. $I(X; Y) \le H(Y) \le 20$ bits, by @thm:entr-bounds. It is $20$ if the hash value is uniform on the words of $20$ bits.
 3. $I(X_1; Y) = 0$ and $I(X_2; Y \mid X_1) = 0$, since $X_3$ makes $Y$ a fair bit whatever $X_1$ and $X_2$ are. If $X_1$ and $X_2$ are known, then $Y$ gives $X_3$, so $I(X_3; Y \mid X_1, X_2) = 1$. The whole information comes with the last bit.
 :::
 
@@ -52,7 +52,7 @@ title: Solutions
 
 ::: answer chk:mutu-max-entropy
 1. The uniform law has the mean $1$ and the largest entropy of all laws on three letters. For the mean $2$ only one law is possible, with all the probability on the letter $2$.
-2. The law of two independent bits. With $X$ and $Y$ given, $H(X, Y) = H(X) + H(Y) - I(X; Y)$, and the first two terms are fixed. The largest value has $I(X; Y) = 0$.
+2. The law of two independent bits. The laws of $X$ and $Y$ are fixed, and $H(X, Y) = H(X) + H(Y) - I(X; Y)$. So the first two terms are fixed. The largest value has $I(X; Y) = 0$.
 3. In the uniqueness, where the midpoint must be in $C$, and in the step with $p_t \in C$. The existence does not use it.
 :::
 
@@ -103,7 +103,7 @@ This does not depend on $u$, so $U \to T \to X$. Since $T$ is a function of $X$,
 :::
 
 ::: solution exr:mutu-chi-square
-1. The logarithm is concave on $(0, \infty)$. By @prop:jensen-finite for the points $x$ with $p(x) > 0$,
+1. The logarithm is concave on $(0, \infty)$. By @prop:jensen-finite, applied to $-\log$ and the points $x$ with $p(x) > 0$,
 $$ \sum_x p(x) \log \frac{p(x)}{q(x)} \le \log \sum_x \frac{p(x)^2}{q(x)} . $$
 Since $\frac{(p - q)^2}q = \frac{p^2}q - 2p + q$ at each place, $\sum_x \frac{p(x)^2}{q(x)} = 1 + \chi^2(p, q)$. The second inequality is $\ln(1 + t) \le t$.
 
@@ -126,7 +126,7 @@ Let $E = 1$ if the letter is lost and $E = 0$ if not. $E$ is a function of $Y$, 
 :::
 
 ::: solution exr:mutu-small-tilt
-Let $\lvert g \rvert \le M$ and $\varepsilon M \le \frac12$. Then all $q_\varepsilon(x) \ge 0$, and their sum is $1$.
+Let $\lvert g \rvert \le M$ and $\lvert \varepsilon \rvert M \le \frac12$. Then all $q_\varepsilon(x) \ge 0$, and their sum is $1$.
 
 1. $D(p \,\Vert\, q_\varepsilon) = -\frac1{\ln 2} \sum_x p(x) \ln(1 + \varepsilon g(x))$. By @thm:taylor-lagrange, $\ln(1 + t) = t - \frac{t^2}2 + O(t^3)$ for $\lvert t \rvert \le \frac12$. The linear terms add up to $0$, since $\sum_x p(x) g(x) = 0$. The quadratic terms give the claim.
 2. $D(q_\varepsilon \,\Vert\, p) = \frac1{\ln 2} \sum_x p(x) (1 + \varepsilon g(x)) \ln(1 + \varepsilon g(x))$, and $(1 + t) \ln(1 + t) = t + \frac{t^2}2 + O(t^3)$. The linear terms are $0$ again.
@@ -159,14 +159,14 @@ Let $\eta = (1 - 2p)^2$. All bits of the tree are fair, by induction on the dept
 $$ I(S; L_n) = H(L_n) - H(L_n \mid S) \le \sum_{i=1}^b H(L^{(i)}) - \sum_{i=1}^b H(L^{(i)} \mid S) = \sum_{i=1}^b I(S; L^{(i)}) , $$
 by @cor:entr-subadditivity and the chain rule for entropy. By part 1 each term is at most $\eta$ times the information between a child and the bits at depth $n - 1$ below it. This is $I(S; L_{n-1})$, since the tree below a child is a tree of the same kind. So $I(S; L_n) \le b \eta \, I(S; L_{n-1})$. With $I(S; L_0) = H(S) = 1$ the claim follows by induction.
 
-   @thm:mutu-contraction-many needs independent bits before the noise. The bits at depth $n - 1$ are not independent, because they come from the same root. A node with $b$ children gives $b$ equal bits before the noise. For depth $1$ this is the example of two noisy looks in @sec:mutu-contraction, where the factor $\eta$ is too small.
+   @thm:mutu-contraction-many needs independent bits before the noise. The bits at depth $n - 1$ are not independent, because they come from the same root. A node with $b$ children gives $b$ equal bits before the noise. For depth $1$ and $b = 2$ this is the example of two noisy looks in @sec:mutu-contraction, where the factor $\eta$ is too small.
 
 3. $I(S; L_n)$ is the divergence of the joint law of $(S, L_n)$ from the product of its marginals. The event $\{(s, l) : g(l) = s\}$ has the probability $\frac12$ under the product, because there $S$ is a fair bit that is independent of $L_n$. By @thm:mutu-pinsker, $I(S; L_n) \ge \frac2{\ln 2} \big( \mathbb{P}(g(L_n) = S) - \frac12 \big)^2$, which is the claim. For $b \eta < 1$ the information tends to $0$, and each guess is right with a probability of at most $\frac12 + o(1)$. The number of leaves grows, but the root is lost. For example $b = 2$ and $p = 0.2$ give $b \eta = 0.72$, and for $n = 10$ each guess is right with a probability of at most $0.614$.
 :::
 
 ::: solution exr:mutu-four-bits
 1. For all five noises the largest value is $1 - h(p)$. It is $0.9192$, $0.7136$, $0.5310$, $0.1887$ and $0.0290$. Only the eight functions $x_i$ and $1 - x_i$ have it. The program is `All` in `examples/P5/divergence/`, and its test checks this.
-2. The second values are $0.8947$, $0.6687$, $0.4810$, $0.1606$ and $0.0241$. The functions that have them are nearly a coordinate. For $p = 0.1$ one of them is $1$ on seven words: all words with $x_4 = 0$ except one.
+2. The second values are $0.8947$, $0.6687$, $0.4810$, $0.1606$ and $0.0241$. For all five noises they belong to the same $128$ functions: those that differ from a function $x_i$ or $1 - x_i$ at exactly one word. An example is the function that is $1$ on all words with $x_4 = 0$ except one.
 :::
 
 ::: solution exr:mutu-lean-log-sum
@@ -181,9 +181,11 @@ theorem log_sum_term {a b t : ℝ} (ha : 0 < a) (hb : 0 < b) (ht : 0 < t) :
   have h := Real.log_le_sub_one_of_pos (show 0 < b * t / a by positivity)
   rw [Real.log_div (mul_pos hb ht).ne' ha.ne', Real.log_mul hb.ne' ht.ne'] at h
   rw [Real.log_div ha.ne' hb.ne']
-  have h2 := mul_le_mul_of_nonneg_left h ha.le
-  have h3 : a * (b * t / a - 1) = b * t - a := by
+  have ha0 : a ≠ 0 := ha.ne'
+  have h1 : a * (b * t / a) = b * t := by
     field_simp
+  have h2 := mul_le_mul_of_nonneg_left h ha.le
+  rw [mul_sub a (b * t / a), h1] at h2
   linarith
 
 theorem log_sum_two {a₁ a₂ b₁ b₂ : ℝ} (ha₁ : 0 < a₁) (ha₂ : 0 < a₂)
@@ -194,6 +196,8 @@ theorem log_sum_two {a₁ a₂ b₁ b₂ : ℝ} (ha₁ : 0 < a₁) (ha₂ : 0 < 
   have h₁ := log_sum_term ha₁ hb₁ ht
   have h₂ := log_sum_term ha₂ hb₂ ht
   have h₃ : b₁ * ((a₁ + a₂) / (b₁ + b₂)) + b₂ * ((a₁ + a₂) / (b₁ + b₂)) = a₁ + a₂ := by
+    have hb : b₁ + b₂ ≠ 0 := by positivity
+    rw [← add_mul]
     field_simp
   linarith
 ```

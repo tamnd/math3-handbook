@@ -26,7 +26,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: @def:entr-entropy, @lem:entr-gibbs, @thm:entr-bounds, @def:entr-conditional, @thm:entr-chain-rule, @thm:entr-conditioning. P1: @def:jd-joint-pmf, @def:conditional-pmf, @def:independent-random-variables, @thm:chebyshev-inequality, @thm:variance-of-sum, @prop:markov-tv-formula. N1: @thm:taylor-lagrange, @thm:intermediate-value, @prop:derivative-sign-monotone, @prop:convex-second-derivative. N3: @thm:cpt-heine-borel, @thm:mcont-extreme-value.
+Chapter 1: @def:entr-entropy, @lem:entr-gibbs, @thm:entr-bounds, @def:entr-conditional, @thm:entr-chain-rule, @thm:entr-conditioning. The exercises also use @thm:entr-concave and @cor:entr-subadditivity. P1: @def:jd-joint-pmf, @def:conditional-pmf, @def:independent-random-variables, @thm:chebyshev-inequality, @thm:variance-of-sum, @def:total-variation, @prop:markov-tv-formula, and @def:stationary-distribution for two exercises. N1: @thm:taylor-lagrange, @thm:intermediate-value, @prop:derivative-sign-monotone, @prop:convex-second-derivative, and @prop:jensen-finite for one exercise. N3: @thm:cpt-heine-borel, @thm:mcont-extreme-value.
 
 As in Chapter 1, all sets $\mathcal{X}, \mathcal{Y}, \mathcal{Z}, \mathcal{U}$ are finite and not empty, a law on $\mathcal{X}$ is a function $p \ge 0$ with $\sum_x p(x) = 1$, and $\log$ is the logarithm to the base $2$. We write $\ln$ for the natural logarithm. The support of $p$ is the set of all $x$ with $p(x) > 0$. The joint law of $(X, Y)$ is $P_{XY}$, and $P_X$ and $P_Y$ are its marginals. The word $(x_1, \ldots, x_n)$ is $x^n$, and $p^n$ is the law of $n$ independent samples of $p$.
 

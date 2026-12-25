@@ -42,8 +42,8 @@ assert np.allclose(OVERLAP, [0.65, 0.16], atol=0.01)
 
 ALT = ("Two panels, each with two laws drawn as steps in the shape of a hill. The law under q is a little to the "
        "left of 0, and the law under p is a little to the right. Dashed vertical lines mark the means -0.029 and "
-       "0.029. Left: for n = 20 the hills are wide and lie over each other for the most part. Right: for n = 200 "
-       "they are narrow, and only their sides lie over each other.")
+       "0.029. Left: for n = 20 the axis runs from -0.3 to 0.3, and the hills lie over each other for the most part. "
+       "Right: for n = 200 the axis runs only from -0.1 to 0.1, and only the sides of the hills lie over each other.")
 
 
 @figure("p5-mutu-stein", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

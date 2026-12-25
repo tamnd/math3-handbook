@@ -45,7 +45,7 @@ A fair input bit and the noise $0.1$ give $0.531$ bits, and the noise $0.3$ give
 Now fix the noise $0.1$. The laws with the chances $0.1$ and $0.9$ give $0.211$ bits each. Their mixture is the fair bit, and it gives $0.531$ bits.
 :::
 
-The two parts have different uses. A sender looks for the largest value over $p$, and a concave function has no false peaks. Chapter 7 finds this maximum. A designer who must lose information at the lowest cost looks for the least value over $W$, and there convexity helps. Chapter 8 returns to this.
+The two parts have different uses. A sender looks for the largest value over $p$, and a concave function has no false peaks. Chapter 7 finds this maximum. Someone who may keep only a rough copy of the data looks for the least value over $W$, and there convexity helps. Chapter 11 returns to this.
 
 ## Small changes change the information a little
 
@@ -59,9 +59,9 @@ The function $\varphi(t) = t \log \frac1t$ with $\varphi(0) = 0$ is continuous o
 So the entropy $H(r) = \sum_y \varphi(r(y))$ is a continuous function of the law $r$ on a finite set. The numbers $(p_k W^{(k)})(y)$ are finite sums of products, and they converge to $(pW)(y)$. Hence both parts of @eq:mutu-ipw converge.
 :::
 
-This includes laws with zeros. The divergence does not behave so well. For $q_k = (\frac1k, 1 - \frac1k)$ and $p = (\frac12, \frac12)$ all numbers $D(p \,\Vert\, q_k)$ are finite. They tend to $\infty$, because the limit of $q_k$ has a zero. And $p_k = (\frac1k, 1 - \frac1k)$ with $q = (0, 1)$ has $D(p_k \,\Vert\, q) = \infty$ for each $k$, while the limits are equal. Information escapes this, since a joint law is never compared with a product that is $0$ where the joint law is positive.
+This includes laws with zeros. The divergence does not behave so well. For $k \ge 2$ let $q_k = (\frac1k, 1 - \frac1k)$, and let $p = (\frac12, \frac12)$. Then all numbers $D(p \,\Vert\, q_k)$ are finite. They tend to $\infty$, because the limit of $q_k$ has a zero. And $p_k = (\frac1k, 1 - \frac1k)$ with $q = (0, 1)$ has $D(p_k \,\Vert\, q) = \infty$ for each $k$, while the limits are equal. Information escapes this, since a joint law is never compared with a product that is $0$ where the joint law is positive.
 
 ::: check chk:mutu-convexity
-1. Let $p_1, p_2$ be laws, $\lambda \in [0, 1]$, and $p = \lambda p_1 + (1 - \lambda) p_2$. Show with @eq:mutu-mean-divergence that $\lambda D(p_1 \,\Vert\, p) + (1 - \lambda) D(p_2 \,\Vert\, p) \le h(\lambda)$.
+1. Let $p_1, p_2$ be laws, $\lambda \in (0, 1)$, and $p = \lambda p_1 + (1 - \lambda) p_2$. Show with @eq:mutu-mean-divergence that $\lambda D(p_1 \,\Vert\, p) + (1 - \lambda) D(p_2 \,\Vert\, p) \le h(\lambda)$.
 2. The channels $W$ and $V$ send a bit $x$ to $x$ and to $1 - x$. Find $I(p, W)$, $I(p, V)$ and $I(p, \frac12 W + \frac12 V)$ for a fair input.
 :::
