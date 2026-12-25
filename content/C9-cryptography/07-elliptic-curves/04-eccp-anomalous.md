@@ -8,16 +8,16 @@ The idea is to leave $\mathbb{F}_p$. Lift the two points to a curve over $\mathb
 
 ## The lift
 
-Fix a prime $p > 3$ and an elliptic curve $\tilde{E} : y^2 = x^3 + ax + b$ over $\mathbb{F}_p$ with $\# \tilde{E}(\mathbb{F}_p) = p$. Let $\bar{P} \ne O$ and $\bar{Q} = k\bar{P}$ with $0 \le k < p$. If $\bar{Q}$ is $O$ or $\pm \bar{P}$, then $k$ is $0$, $1$ or $p - 1$. Otherwise the two points have different first coordinates. Choose integers $x_1, y_1$ whose residues are the coordinates of $\bar{P}$, and $x_2, y_2$ for $\bar{Q}$, so that $u = x_1 - x_2$ is prime to $p$. There is exactly one curve
+Fix a prime $p > 3$ and an elliptic curve $\tilde{E} : y^2 = x^3 + ax + b$ over $\mathbb{F}_p$ with $\# \tilde{E}(\mathbb{F}_p) = p$. Let $\tilde{P} \ne O$ and $\tilde{Q} = k\tilde{P}$ with $0 \le k < p$. If $\tilde{Q}$ is $O$ or $\pm \tilde{P}$, then $k$ is $0$, $1$ or $p - 1$. Otherwise the two points have different first coordinates. Choose integers $x_1, y_1$ whose residues are the coordinates of $\tilde{P}$, and $x_2, y_2$ for $\tilde{Q}$, so that $u = x_1 - x_2$ is prime to $p$. There is exactly one curve
 $$ E : y^2 = x^3 + Ax + B , \qquad A = \frac{(y_1^2 - x_1^3) - (y_2^2 - x_2^3)}{x_1 - x_2} , \quad B = y_1^2 - x_1^3 - Ax_1 , $$ {#eq:eccp-lift}
-over $\mathbb{Q}$ that passes through $P = (x_1, y_1)$ and $Q = (x_2, y_2)$. The denominators of $A$ and $B$ divide $u$, so they are prime to $p$, and $A, B$ reduce to $a, b$: modulo $p$ the two linear equations for $A$ and $B$ have the unique solution $(a, b)$, since $\bar{x}_1 \ne \bar{x}_2$.
+over $\mathbb{Q}$ that passes through $P = (x_1, y_1)$ and $Q = (x_2, y_2)$. The denominators of $A$ and $B$ divide $u$, so they are prime to $p$, and $A, B$ reduce to $a, b$: modulo $p$ the two linear equations for $A$ and $B$ have the unique solution $(a, b)$, since $\tilde{x}_1 \ne \tilde{x}_2$.
 
 T4 works with integer coefficients. The change $(x, y) \mapsto (u^2 x, u^3 y)$ gives the curve $y^2 = x^3 + u^4 A x + u^6 B$ with integer coefficients and maps the group isomorphically. It does not change $v_p(x)$ and $v_p(y)$, and it divides $t = x/y$ by the unit $u$. So the results of T4 that we use hold for $E$ as well, and we apply them to $E$ directly. Here a congruence of rational numbers modulo $p^j$ means that the difference has $p$-adic valuation at least $j$.
 
 From T4 we need three facts. The kernel of reduction $E(p)$ is the set of points $(x, y)$ of $E(\mathbb{Q})$ with $v_p(x) < 0$, together with $O$. By @thm:tors-reduction-injective, reduction is a homomorphism $E(\mathbb{Q}) \to \tilde{E}(\mathbb{F}_p)$ with kernel $E(p)$; it applies since $p$ does not divide $2(4a^3 + 27b^2)$. By @lem:tors-denominators, a point of $E(p)$ has $v_p(x) = -2j$ and $v_p(y) = -3j$ for some $j \ge 1$, so $t = x/y$ has $v_p(t) = j$. The point lies in the smaller group $E(p^2)$ exactly when $j \ge 2$, that is when $v_p(t) \ge 2$. By @thm:tors-filtration, $t(S_1 + S_2) \equiv t(S_1) + t(S_2) \pmod{p^5}$ for $S_1, S_2 \in E(p)$. Induction and $t(-S) = -t(S)$ give $t(jS) \equiv j\,t(S) \pmod{p^5}$ for every integer $j$.
 
 ::: theorem thm:eccp-anomalous (The logarithm on an anomalous curve)
-Let $p > 3$, $\tilde{E}$, $\bar{P}$, $\bar{Q} = k\bar{P}$ and the lifts $P, Q$ on $E$ be as above.
+Let $p > 3$, $\tilde{E}$, $\tilde{P}$, $\tilde{Q} = k\tilde{P}$ and the lifts $P, Q$ on $E$ be as above.
 
 1. The points $pP$ and $pQ$ lie in $E(p)$, and $t(pQ) \equiv k\, t(pP) \pmod{p^2}$.
 2. If $pP \notin E(p^2)$, then $t(pP)/p$ is prime to $p$, and $k \equiv \dfrac{t(pQ)/p}{t(pP)/p} \pmod p$.
@@ -25,14 +25,14 @@ Let $p > 3$, $\tilde{E}$, $\bar{P}$, $\bar{Q} = k\bar{P}$ and the lifts $P, Q$ o
 :::
 
 ::: proof
-Part 1. The point $P$ reduces to $\bar{P}$, and $p\bar{P} = O$, since the group $\tilde{E}(\mathbb{F}_p)$ has order $p$. So $pP$ reduces to $O$ and lies in $E(p)$. The same holds for $pQ$. The point $R = Q - kP$ reduces to $\bar{Q} - k\bar{P} = O$, so $R \in E(p)$ and $v_p(t(R)) \ge 1$. Then $t(pR) \equiv p\, t(R) \pmod{p^5}$ gives $v_p(t(pR)) \ge 2$. Now $pQ = k(pP) + pR$ is a sum in $E(p)$, so
+Part 1. The point $P$ reduces to $\tilde{P}$, and $p\tilde{P} = O$, since the group $\tilde{E}(\mathbb{F}_p)$ has order $p$. So $pP$ reduces to $O$ and lies in $E(p)$. The same holds for $pQ$. The point $R = Q - kP$ reduces to $\tilde{Q} - k\tilde{P} = O$, so $R \in E(p)$ and $v_p(t(R)) \ge 1$. Then $t(pR) \equiv p\, t(R) \pmod{p^5}$ gives $v_p(t(pR)) \ge 2$. Now $pQ = k(pP) + pR$ is a sum in $E(p)$, so
 $$ t(pQ) \equiv k\, t(pP) + t(pR) \equiv k\, t(pP) \pmod{p^2} . $$
 
 Part 2. If $pP \in E(p) \setminus E(p^2)$, then $v_p(t(pP)) = 1$, so $t(pP)/p$ has valuation 0. Divide the congruence of part 1 by $p$; it becomes a congruence modulo $p$, and we divide it by the unit $t(pP)/p$.
 
-Part 3. Compute $S$ by double and add (@alg:eccr-double-add) from $P$. Each step doubles a point $jP$ with $1 \le j < p$, or adds $P$ to $jP$ with $2 \le j \le p - 2$. The reductions $j\bar{P}$ are not $O$, and $j\bar{P} \ne \pm \bar{P}$ in the second case. Also $\tilde{E}(\mathbb{F}_p)$ has odd order, so no point of it has $\bar{y} = 0$. So every denominator $x_2 - x_1$ or $2y_1$ in the formulas of @prop:glaw-formulas is prime to $p$. Then the formulas, computed modulo $p^2$, give the residues modulo $p^2$ of the rational coordinates. By @prop:eccr-double-add-cost there are at most $2\log_2 p$ steps.
+Part 3. Compute $S$ by double and add (@alg:eccr-double-add) from $P$. Each step doubles a point $jP$ with $1 \le j < p$, or adds $P$ to $jP$ with $2 \le j \le p - 2$. The reductions $j\tilde{P}$ are not $O$, and $j\tilde{P} \ne \pm \tilde{P}$ in the second case. Also $\tilde{E}(\mathbb{F}_p)$ has odd order, so no point of it has $\tilde{y} = 0$. So every denominator $x_2 - x_1$ or $2y_1$ in the formulas of @prop:glaw-formulas is prime to $p$. Then the formulas, computed modulo $p^2$, give the residues modulo $p^2$ of the rational coordinates. By @prop:eccr-double-add-cost there are at most $2\log_2 p$ steps.
 
-For the formula, let $pP = S + P = (x_3, y_3)$. If $pP = O$, then $x_S = x_1$, and both sides are 0. Otherwise $\bar{S} = -\bar{P}$, so $x_S \equiv x_1$ and $y_1 - y_S \equiv 2y_1 \not\equiv 0 \pmod p$. The chord through $S$ and $P$ has slope $\lambda$ with $\mu = 1/\lambda = (x_1 - x_S)/(y_1 - y_S)$ and $v_p(\mu) \ge 1$. By @eq:glaw-short-add, $x_3 = \lambda^2 - x_1 - x_S$ and $y_3 = \lambda(x_1 - x_3) - y_1$. Multiply both by $\mu^3$:
+For the formula, let $pP = S + P = (x_3, y_3)$. If $pP = O$, then $x_S = x_1$, and both sides are 0. Otherwise $\tilde{S} = -\tilde{P}$, so $x_S \equiv x_1$ and $y_1 - y_S \equiv 2y_1 \not\equiv 0 \pmod p$. The chord through $S$ and $P$ has slope $\lambda$ with $\mu = 1/\lambda = (x_1 - x_S)/(y_1 - y_S)$ and $v_p(\mu) \ge 1$. By @eq:glaw-short-add, $x_3 = \lambda^2 - x_1 - x_S$ and $y_3 = \lambda(x_1 - x_3) - y_1$. Multiply both by $\mu^3$:
 $$ \mu^3 x_3 = \mu \bigl( 1 - (x_1 + x_S)\mu^2 \bigr) , \qquad \mu^3 y_3 = -1 + (2x_1 + x_S)\mu^2 - y_1 \mu^3 . $$
 The second factor is $\equiv -1 \pmod{p^2}$, and the first is $\equiv \mu \pmod{p^3}$. So $t(pP) = x_3/y_3 \equiv -\mu \pmod{p^3}$, which is the formula.
 :::
@@ -46,27 +46,27 @@ The lift attack on $y^2 = x^3 + 5x + 33$ over $\mathbb{F}_{1019}$. The points $\
 ## The attack
 
 ::: algorithm alg:eccp-smart (The logarithm on an anomalous curve)
-Input: a prime $p > 3$, a curve $\tilde{E} : y^2 = x^3 + ax + b$ over $\mathbb{F}_p$ with $p$ points, $\bar{P} \ne O$ and $\bar{Q} = k\bar{P}$.
+Input: a prime $p > 3$, a curve $\tilde{E} : y^2 = x^3 + ax + b$ over $\mathbb{F}_p$ with $p$ points, $\tilde{P} \ne O$ and $\tilde{Q} = k\tilde{P}$.
 
-1. If $\bar{Q} = O$, $\bar{P}$ or $-\bar{P}$, return $0$, $1$ or $p - 1$.
-2. Choose random integers $x_1, y_1, x_2, y_2$ modulo $p^2$ that reduce to the coordinates of $\bar{P}$ and $\bar{Q}$.
+1. If $\tilde{Q} = O$, $\tilde{P}$ or $-\tilde{P}$, return $0$, $1$ or $p - 1$.
+2. Choose random integers $x_1, y_1, x_2, y_2$ modulo $p^2$ that reduce to the coordinates of $\tilde{P}$ and $\tilde{Q}$.
 3. Compute $A$ and $B$ modulo $p^2$ by @eq:eccp-lift.
 4. On $y^2 = x^3 + Ax + B$ modulo $p^2$, compute $S = (p - 1)(x_1, y_1)$ and $T = (p - 1)(x_2, y_2)$.
 5. Put $\psi_P = \frac{x_S - x_1}{p} \cdot \frac{1}{y_1 - y_S} \bmod p$ and $\psi_Q = \frac{x_T - x_2}{p} \cdot \frac{1}{y_2 - y_T} \bmod p$.
 6. If $\psi_P = 0$, go back to step 2. Otherwise return $k = \psi_Q / \psi_P \bmod p$.
 :::
 
-By @thm:eccp-anomalous, the answer is correct whenever $\psi_P \ne 0$, and one pass costs $O(\log p)$ operations modulo $p^2$. The pass fails when $pP \in E(p^2)$. This is one condition modulo $p$ on the lift, and one expects it for about one lift in $p$. For the running curve and $\bar{P} = (2, 207)$, a program tried $10^6$ random lifts: 969 of them failed, close to $10^6/1019 \approx 981$, and none gave a wrong $k$. So step 6 almost never repeats, and the expected cost is $O(\log p)$ operations modulo $p^2$. This is exponentially faster than the $\sqrt{p}$ steps of rho.
+By @thm:eccp-anomalous, the answer is correct whenever $\psi_P \ne 0$, and one pass costs $O(\log p)$ operations modulo $p^2$. The pass fails when $pP \in E(p^2)$. This is one condition modulo $p$ on the lift, and one expects it for about one lift in $p$. For the running curve and $\tilde{P} = (2, 207)$, a program tried $10^6$ random lifts: 969 of them failed, close to $10^6/1019 \approx 981$, and none gave a wrong $k$. So step 6 almost never repeats, and the expected cost is $O(\log p)$ operations modulo $p^2$. This is exponentially faster than the $\sqrt{p}$ steps of rho.
 
 ```go file=examples/C9/curves/smart.go region=smart
 ```
 
 ::: example ex:eccp-anomalous (One logarithm on the anomalous curve)
-On $y^2 = x^3 + 5x + 33$ over $\mathbb{F}_{1019}$ take $\bar{P} = (2, 207)$ and $\bar{Q} = (505, 839)$. Lift both with the same integers. Then @eq:eccp-lift gives, modulo $1019^2 = 1038361$,
+On $y^2 = x^3 + 5x + 33$ over $\mathbb{F}_{1019}$ take $\tilde{P} = (2, 207)$ and $\tilde{Q} = (505, 839)$. Lift both with the same integers. Then @eq:eccp-lift gives, modulo $1019^2 = 1038361$,
 $$ A \equiv 63183 , \qquad B \equiv 954836 , $$
-and indeed $63183 \equiv 5$ and $954836 \equiv 33 \pmod{1019}$. On this curve modulo $p^2$ the program finds $S = 1018\bar{P} \equiv (920159, 962748)$ and $T = 1018\bar{Q} \equiv (349003, 283462)$. Now $x_S - x_1 = 920157 = 903 \cdot 1019$ and $y_1 - y_S \equiv 414 \pmod{1019}$, so $\psi_P = 903/414 = 364$ in $\mathbb{F}_{1019}$. In the same way $x_T - x_2 = 348498 = 342 \cdot 1019$ and $y_2 - y_T \equiv 659$, so $\psi_Q = 342/659 = 50$. The answer is
+and indeed $63183 \equiv 5$ and $954836 \equiv 33 \pmod{1019}$. On this curve modulo $p^2$ the program finds $S = 1018\tilde{P} \equiv (920159, 962748)$ and $T = 1018\tilde{Q} \equiv (349003, 283462)$. Now $x_S - x_1 = 920157 = 903 \cdot 1019$ and $y_1 - y_S \equiv 414 \pmod{1019}$, so $\psi_P = 903/414 = 364$ in $\mathbb{F}_{1019}$. In the same way $x_T - x_2 = 348498 = 342 \cdot 1019$ and $y_2 - y_T \equiv 659$, so $\psi_Q = 342/659 = 50$. The answer is
 $$ k = 50/364 = 700 \quad \text{in } \mathbb{F}_{1019} , $$
-and indeed $364 \cdot 700 = 254800 = 250 \cdot 1019 + 50$. A search over all multiples confirms that $700\bar{P} = \bar{Q}$.
+and indeed $364 \cdot 700 = 254800 = 250 \cdot 1019 + 50$. A search over all multiples confirms that $700\tilde{P} = \tilde{Q}$.
 :::
 
 Three groups found the attack independently, at about the same time: Semaev [@semaev1998], Satoh and Araki, and Smart [@smart1999]. We follow the form of Smart, with the lift. The lesson for the choice of curves is a rule in the standards: a curve over $\mathbb{F}_q$ must not have exactly $q$ points. SP 800-186 states it among its criteria, "so as to avoid attacks using additive transfers" [@sp800186, Appendix C.1]. The word transfer fits: $\psi$ is a homomorphism from the group of points onto the additive group of $\mathbb{F}_p$, where logarithms are divisions. @sec:eccp-mov meets a second transfer, into a multiplicative group.
