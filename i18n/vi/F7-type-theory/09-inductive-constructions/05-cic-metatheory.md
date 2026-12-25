@@ -34,15 +34,12 @@ Một bước ι $T.\mathrm{rec}\,\vec{p}\,M\,\vec{f}\,\vec{\imath}\,(c_j\,\vec{
 ::: lean thm:cic-subject-reduction
 :::
 
-::: proposition prop:cic-unique-type (Tính duy nhất của kiểu)
+::: proposition prop:cic-unique-type (Tính duy nhất của kiểu) {lean="none: tính duy nhất chỉ được chứng minh trong Lean cho một mảnh với các kiểu đơn, nơi phép chuyển đổi là đẳng thức, và phép tính với sort và kiểu Π chưa có trong Lean"}
 Nếu $\mathcal{E}; \Gamma \vdash t : A$ và $\mathcal{E}; \Gamma \vdash t : B$, thì $A \equiv B$.
 :::
 
 ::: proof
 Bằng quy nạp trên $t$, với bổ đề sinh. Một loại $\mathrm{Sort}\,u$ có các kiểu chuyển đổi được với $\mathrm{Sort}\,(u+1)$, một biến có các kiểu chuyển đổi được với kiểu của nó trong $\Gamma$, và một hằng với kiểu của nó trong $\mathcal{E}$. Với $\Pi x{:}A_0.B_0$, cả hai kiểu đều chuyển đổi được với các loại $\mathrm{Sort}\,(\mathrm{imax}(u, v))$, trong đó $u$ và $v$ là các mức của loại của $A_0$ và $B_0$. Theo giả thiết quy nạp các loại này chuyển đổi được, nên các mức của chúng bằng nhau theo phần 1 của @thm:cic-confluence. Với $\lambda x{:}A_0.b$, cả hai kiểu đều chuyển đổi được với $\Pi x{:}A_0.B$ cho các kiểu $B$ của $b$, và các kiểu này chuyển đổi được với nhau theo giả thiết quy nạp. Với $f\,a$, cả hai kiểu của $f$ đều chuyển đổi được với các kiểu Π, và các kiểu Π này chuyển đổi được với nhau theo giả thiết quy nạp. Tính đơn ánh của Π cho các đối miền chuyển đổi được $B$ và $B'$, và khi đó $B[x := a] \equiv B'[x := a]$.
-:::
-
-::: lean prop:cic-unique-type
 :::
 
 Định lý tiếp theo là định lý khó. Tính chuẩn hóa mạnh của phép tính các cấu trúc (@thm:dept-coc-sn) dùng các ứng viên khả quy, như ở Chương 6. Các hàm đệ quy nguyên thủy vào $\square$ định nghĩa các kiểu bằng đệ quy, nên các ứng viên cũng phải được định nghĩa bằng đệ quy. Werner đã làm điều này trong luận án của ông, cho hệ sau đây.
@@ -53,7 +50,7 @@ Lấy phép tính các cấu trúc của @def:dept-coc, với các kiểu quy n�
 
 Các hàm đệ quy nguyên thủy vào $\square$ là phép khử mạnh. Định lý không bao gồm phân cấp $\mathrm{Sort}\,u$ của chương này, lý thuyết của Coq, hay lý thuyết của Lean. Với Lean nó sai, theo @prop:cic-abel-coquand. Các định nghĩa không thêm gì: hãy thay mỗi hằng bằng giá trị của nó, từ khai báo cuối cùng ngược về khai báo đầu tiên. Khi đó mỗi bước δ biến mất, mỗi bước khác trở thành ít nhất một bước, và chỉ có hữu hạn bước δ liên tiếp, vì mỗi định nghĩa chỉ dùng các hằng đứng trước nó.
 
-::: theorem thm:cic-decidable (Tính quyết định được của việc kiểm tra kiểu)
+::: theorem thm:cic-decidable (Tính quyết định được của việc kiểm tra kiểu) {lean="none: tính quyết định được chỉ được chứng minh trong Lean cho một mảnh với các kiểu đơn, không cần chuẩn hóa, và trường hợp của phép tính, từ chuẩn hóa mạnh và tính hợp lưu, chưa có trong Lean"}
 Cho $\mathcal{E}$ là một môi trường hợp lệ của một hệ trong đó mọi hạng thức có kiểu đều chuẩn hóa mạnh và các hạng thức có kiểu là hợp lưu, như trong @thm:cic-sn và @thm:cic-confluence. Khi đó, với một ngữ cảnh $\Gamma$ và các hạng thức $t$ và $A$, việc $\mathcal{E}; \Gamma \vdash t : A$ hay không là quyết định được, và việc một khai báo có chấp nhận được trong $\mathcal{E}$ hay không cũng quyết định được.
 :::
 
@@ -61,9 +58,6 @@ Cho $\mathcal{E}$ là một môi trường hợp lệ của một hệ trong đ�
 Chứng minh của phần 3 trong @thm:dept-decidable chuyển sang được. Suy ra một kiểu của $t$ bằng các quy tắc đọc từ dưới lên. Một loại, một biến hoặc một hằng có kiểu của nó. Với Π, suy ra loại của hai phần và lấy $\mathrm{imax}$. Với λ, suy ra kiểu của thân. Với $f\,a$, rút gọn kiểu của $f$ về một kiểu Π $\Pi x{:}A'.B$, suy ra kiểu của $a$, kiểm tra rằng nó chuyển đổi được với $A'$, và trả về $B[x := a]$. Mỗi bước là một trường hợp của bổ đề sinh, nên kiểu tìm được tồn tại khi $t$ có kiểu, và theo @prop:cic-unique-type nó là kiểu duy nhất sai khác chuyển đổi. Thuật toán chỉ rút gọn kiểu của các hạng thức có kiểu, vốn bản thân có kiểu, nên mỗi lần rút gọn đều dừng. Phép thử chuyển đổi trên hai hạng thức có kiểu rút gọn cả hai về dạng chuẩn tắc và so sánh chúng sai khác η và tên các biến bị buộc; nhờ tính hợp lưu, điều này quyết định $\equiv$. Khi đó $\mathcal{E}; \Gamma \vdash t : A$ đúng khi và chỉ khi $A$ có một loại và kiểu tìm được chuyển đổi được với $A$.
 
 Với một khai báo, các điều kiện 1, 2 và 5 của @def:cic-inductive là các phép kiểm tra kiểu và so sánh mức. Các điều kiện 3 và 4 là các phép thử trên cú pháp của các hàm tạo, mà chương trình của Chương 8 thực hiện.
-:::
-
-::: lean thm:cic-decidable
 :::
 
 Nhân của mục tiếp theo không rút gọn về dạng chuẩn tắc đầy đủ. Nó dùng dạng chuẩn tắc đầu yếu và so sánh các phần, cách này nhanh hơn và cho cùng câu trả lời trên các hạng thức có kiểu. Phân cấp loại của nó nằm ngoài @thm:cic-sn, nên như trong @rem:dept-sn-hypothesis, tính dừng của nó dựa trên một giả thuyết về tính chuẩn hóa mạnh.

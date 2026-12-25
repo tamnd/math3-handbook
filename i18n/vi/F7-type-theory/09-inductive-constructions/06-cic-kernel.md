@@ -12,7 +12,7 @@ Gói Go `examples/F7/cic` kiểm tra phép tính của @def:cic-judgement, với
 Luồng dữ liệu của nhân. Một khai báo được phân tích cú pháp và được kiểm tra theo @def:cic-inductive, rồi hàm tạo kiểu, các hàm tạo và hàm đệ quy nguyên thủy của nó đi vào môi trường. Một định nghĩa được kiểm tra và đi vào cùng với độ cao của nó. Một phán đoán $t : A$ được kiểm tra bằng suy luận kiểu, vốn gọi phép chuẩn hóa đầu yếu và phép kiểm tra chuyển đổi, và cả hai phép này đều đọc môi trường.
 :::
 
-::: algorithm alg:cic-kernel (Một nhân cho phép tính này)
+::: algorithm alg:cic-kernel (Một nhân cho phép tính này) {lean="none: nhân trong Lean chỉ phủ một mảnh với các kiểu đơn, không có sort, kiểu Π và phép thử chuyển đổi bằng dạng chuẩn tắc đầu yếu, nên thuật toán của sách chưa được viết bằng Lean"}
 Đầu vào: một môi trường hợp lệ $\mathcal{E}$, một ngữ cảnh $\Gamma$ và một hạng thức $t$. Đầu ra: một kiểu của $t$, hoặc quy tắc đầu tiên thất bại, với từng phán đoán được in ra.
 
 1. Nếu $t = \mathrm{Sort}\,u$, trả về $\mathrm{Sort}\,(u+1)$.
@@ -22,9 +22,6 @@ Luồng dữ liệu của nhân. Một khai báo được phân tích cú pháp 
 5. Nếu $t = f\,a$, rút gọn kiểu của $f$ bằng @alg:cic-whnf về $\Pi x{:}A.B$, suy ra kiểu $A'$ của $a$, kiểm tra $A' \equiv A$ bằng @alg:cic-defeq, và trả về $B[x := a]$.
 
 Để kiểm tra $t : A$, ta tìm ra rằng $A$ có một loại, suy ra một kiểu của $t$, và kiểm tra rằng kiểu đó chuyển đổi được thành $A$. Để thêm một khai báo, ta kiểm tra năm điều kiện của @def:cic-inductive theo thứ tự. Để thêm một định nghĩa $c : A := d$, ta kiểm tra $d : A$ và cho $c$ độ cao lớn hơn một so với độ cao lớn nhất của một định nghĩa trong $d$.
-:::
-
-::: lean alg:cic-kernel
 :::
 
 Bước 5 là chỗ duy nhất mà nhân so sánh các kiểu, trong vùng `cic-infer-app` của `kernel.go`.
@@ -93,15 +90,12 @@ Mỗi dòng là một quy tắc của @def:cic-judgement: const hai lần, app h
 Vết của nhân trên $n + 0 = n$. Cây các phán đoán, đọc từ các lá lên: hai hằng, hai phép áp dụng và một λ. Ở gốc, quy tắc chuyển đổi thay đổi kiểu, với các bước δ, β, β và ι của phép kiểm tra chuyển đổi.
 :::
 
-::: proposition prop:cic-kernel-sound (Nhân là đúng đắn)
+::: proposition prop:cic-kernel-sound (Nhân là đúng đắn) {lean="none: tính đúng đắn chỉ được chứng minh trong Lean cho nhân của một mảnh với các kiểu đơn, và nhân của toàn bộ phép tính chưa có trong Lean"}
 Nếu nhân chấp nhận các khai báo của một môi trường $\mathcal{E}$ và sau đó chấp nhận $t : A$, thì $\mathcal{E}$ hợp lệ và $\mathcal{E}; \cdot \vdash t : A$.
 :::
 
 ::: proof
 Trước hết, mỗi bước mà @alg:cic-whnf thực hiện là một bước của $\to$. Mỗi câu trả lời có của @alg:cic-defeq đến từ đẳng thức sai khác tên biến bị buộc, từ các bước của $\to$, từ tính tương đẳng trên các phần, hoặc từ η. Vậy $a \equiv b$ mỗi khi phép kiểm tra nói có. Tiếp theo, bằng quy nạp theo các lời gọi của @alg:cic-kernel, một kiểu $B$ được trả về cho $t$ trong $\Gamma$ cho ta $\mathcal{E}; \Gamma \vdash t : B$. Các ngữ cảnh nảy sinh đều hợp lệ, vì một ràng buộc $x : A$ chỉ được thêm vào sau khi $A$ có một loại. Các bước 1 đến 3 là các quy tắc cho loại, biến, hằng và Π. Ở bước 4, kiểu $B$ của thân là một loại hoặc có một loại, theo việc định kiểu của các kiểu, nên $\Pi x{:}A.B$ có một loại và quy tắc cho λ áp dụng được. Ở bước 5, kiểu của $f$ chuyển đổi thành $\Pi x{:}A.B$, và kiểu của $a$ chuyển đổi thành $A$. Kiểu Π có một loại nhờ tính bảo toàn kiểu qua rút gọn, và hai lần dùng quy tắc chuyển đổi cùng quy tắc cho phép áp dụng cho ta $f\,a : B[x := a]$. Một phép kiểm tra $t : A$ thêm một lần dùng quy tắc chuyển đổi nữa, với loại của $A$ được tìm trước. Về môi trường, mỗi định nghĩa được kiểm tra trước khi nó đi vào. Mỗi khai báo chỉ được chấp nhận khi hàm tạo kiểu và các hàm tạo của nó có loại, khi tính dương ngặt đúng với các tham số đồng nhất, như `indt.Positive` kiểm tra, và khi các cấp thỏa mãn điều kiện 5, nên nó chấp nhận được.
-:::
-
-::: lean prop:cic-kernel-sound
 :::
 
 Chiều ngược lại là tính đầy đủ: nhân chấp nhận mọi phán đoán đúng. Nó cần tính chuẩn hóa, để mỗi lời gọi đều kết thúc, và nó không đúng với Lean, như @sec:cic-limits cho thấy.
