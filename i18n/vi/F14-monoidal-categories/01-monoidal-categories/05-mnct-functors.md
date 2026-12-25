@@ -16,7 +16,7 @@ $$ F(\lambda_A) \circ \varphi_{I, A} \circ (\varphi_0 \otimes 1) = \lambda_{F(A)
 @fig:mnct-lax vẽ các đẳng thức này. Hàm tử là monoidal mạnh nếu $\varphi_0$ và mọi $\varphi_{A, B}$ là các đẳng cấu, và ta gọi nó là một *hàm tử monoidal*. Một số sách dùng từ này cho các hàm tử lỏng.
 
 ::: figure fig:mnct-lax {fig=f14-mnct-lax width=0.95}
-Các đẳng thức của một hàm tử monoidal lỏng $F$, với cách viết $FA$ cho $F(A)$ và $AB$ cho $A \otimes B$. Bên trái: ba nhân tử. Hai đường đi từ $(FA \, FB) FC$ tới $F(A(BC))$ trùng nhau. Bên phải: vật đơn vị. Đường đi qua $F(IA)$ cho phép đơn vị của $FA$. Một hàm tử đối lỏng có các mũi tên $\varphi$ và $\varphi_0$ theo chiều ngược lại.
+Các đẳng thức của một hàm tử monoidal lỏng $F$, với cách viết $FA$ cho $F(A)$ và $AB$ cho $A \otimes B$. Bên trái: ba nhân tử. Hai đường đi từ $(FA \, FB) FC$ tới $F(A(BC))$ cho cùng một ánh xạ. Bên phải: vật đơn vị. Đường đi qua $F(IA)$ cho phép đơn vị của $FA$. Một hàm tử đối lỏng có các mũi tên $\varphi$ và $\varphi_0$ theo chiều ngược lại.
 :::
 
 ::: definition def:mnct-oplax (Hàm tử monoidal đối lỏng)
@@ -28,7 +28,7 @@ $$ \lambda_{F(A)} \circ (\psi_0 \otimes 1) \circ \psi_{I, A} = F(\lambda_A) , \q
 Phạm trù đối $\mathcal{C}^{\mathrm{op}}$ của một phạm trù monoidal là monoidal với cùng tích đó và với các ánh xạ nghịch đảo $\alpha^{-1}$, $\lambda^{-1}$ và $\rho^{-1}$. Một hàm tử đối lỏng $\mathcal{C} \to \mathcal{D}$ cũng chính là một hàm tử lỏng $\mathcal{C}^{\mathrm{op}} \to \mathcal{D}^{\mathrm{op}}$. Vậy mỗi phát biểu về hàm tử lỏng cho một phát biểu về hàm tử đối lỏng. Nếu $\varphi$ và $\varphi_0$ là các đẳng cấu, thì $(F, \varphi, \varphi_0)$ là lỏng khi và chỉ khi $(F, \varphi^{-1}, \varphi_0^{-1})$ là đối lỏng.
 
 ::: example ex:mnct-functors (Bốn hàm tử)
-1. *Biểu diễn.* Hàm tử quên $\operatorname{Rep}_K(G) \to \mathsf{Vect}_K$ là monoidal. Ở đây $\varphi$ và $\varphi_0$ là các ánh xạ đồng nhất. Hàm tử $\mathsf{Vect}_K(G) \to \mathsf{Vect}_K$ quên các bậc cũng monoidal theo cùng cách.
+1. *Biểu diễn.* Hàm tử quên $\operatorname{Rep}_K(G) \to \mathsf{Vect}_K$ là monoidal. Ở đây $\varphi$ và $\varphi_0$ là các ánh xạ đồng nhất. Hàm tử $\mathsf{Vect}_K(G) \to \mathsf{Vect}_K$ quên các bậc cũng là monoidal theo cùng cách.
 2. *Tập lũy thừa.* Cho $P(X)$ là tập các tập con của $X$, và với $f \colon X \to Y$, đặt $P(f)(S) = f(S)$. Với $\varphi(S, T) = S \times T$ và $\varphi_0(\ast) = \{\ast\}$, đây là một hàm tử lỏng từ $(\mathsf{Set}, \times, 1)$ tới chính nó. Nó không thể mạnh với bất kỳ ánh xạ nào khác, vì $P(1)$ có hai phần tử còn $1$ có một phần tử (@exr:mnct-power-set).
 3. *Không gian vectơ tự do.* Hàm tử $X \mapsto K^{(X)}$ là monoidal từ $(\mathsf{Set}, \times, 1)$ tới $(\mathsf{Vect}_K, \otimes, K)$, theo @prop:mcc-free-strong. Ở đây $\varphi(e_x \otimes e_y) = e_{(x, y)}$.
 4. *Không gian đối ngẫu.* Không gian đối ngẫu đảo chiều các mũi tên, nên nó là một hàm tử $V \mapsto V^*$ từ $\mathsf{Vect}_K^{\mathrm{op}}$ tới $\mathsf{Vect}_K$. Nó là lỏng với
@@ -66,7 +66,7 @@ $$ \varphi_{A, B}(x, y) = (x \otimes y) \circ \lambda_I^{-1} \colon I \to I \oti
 ::: proof
 Tính tự nhiên là luật hoán đổi: $(f \otimes g) \circ (x \otimes y) = (f \circ x) \otimes (g \circ y)$. Cho $x \colon I \to A$, $y \colon I \to B$ và $z \colon I \to C$. Một vế của @eq:mnct-lax-assoc gửi $((x, y), z)$ tới
 $$ \alpha_{A, B, C} \circ ((x \otimes y) \otimes z) \circ (\lambda_I^{-1} \otimes 1_I) \circ \lambda_I^{-1} = (x \otimes (y \otimes z)) \circ \alpha_{I, I, I} \circ (\lambda_I^{-1} \otimes 1_I) \circ \lambda_I^{-1} , $$
-và vế kia gửi nó tới $(x \otimes (y \otimes z)) \circ (1_I \otimes \lambda_I^{-1}) \circ \lambda_I^{-1}$. Theo tam giác và $\rho_I = \lambda_I$, ta có $(1_I \otimes \lambda_I) \circ \alpha_{I, I, I} = \lambda_I \otimes 1_I$. Vậy $\alpha_{I, I, I} \circ (\lambda_I^{-1} \otimes 1_I) = 1_I \otimes \lambda_I^{-1}$, và hai vế trùng nhau. Với vật đơn vị, $\lambda_A \circ (1_I \otimes y) \circ \lambda_I^{-1} = y$ theo tính tự nhiên của $\lambda$. Tương tự, $\rho_A \circ (x \otimes 1_I) \circ \rho_I^{-1} = x$, và ở đây lại có $\rho_I = \lambda_I$.
+và vế kia gửi nó tới $(x \otimes (y \otimes z)) \circ (1_I \otimes \lambda_I^{-1}) \circ \lambda_I^{-1}$. Theo tam giác và $\rho_I = \lambda_I$, ta có $(1_I \otimes \lambda_I) \circ \alpha_{I, I, I} = \lambda_I \otimes 1_I$. Vậy $\alpha_{I, I, I} \circ (\lambda_I^{-1} \otimes 1_I) = 1_I \otimes \lambda_I^{-1}$, và hai vế bằng nhau. Với vật đơn vị, $\lambda_A \circ (1_I \otimes y) \circ \lambda_I^{-1} = y$ theo tính tự nhiên của $\lambda$. Tương tự, $\rho_A \circ (x \otimes 1_I) \circ \rho_I^{-1} = x$, và ở đây lại có $\rho_I = \lambda_I$.
 :::
 
 Với các $K$-không gian, đây là hàm tử quên tới các tập hợp với $\varphi(v, w) = v \otimes w$. Với các biểu diễn, các điểm của $V$ là các vectơ bất biến, tức là các vectơ có $gv = v$ với mọi $g$. Mệnh đề nói rằng $v \otimes w$ bất biến nếu $v$ và $w$ bất biến.
@@ -87,7 +87,7 @@ Hợp thành của hai phép biến đổi tự nhiên monoidal là monoidal, v�
 :::
 
 ::: check chk:mnct-functors
-1. Hàm tử $F(V) = V \oplus V$ trên các $K$-không gian hữu hạn chiều có $F(V) \otimes F(W)$ với số chiều $4mn$ và $F(V \otimes W)$ với số chiều $2mn$ khi $\dim V = m$ và $\dim W = n$. $F$ có là monoidal mạnh với một $\varphi$ nào đó không? Nó có là lỏng với một $\varphi$ nào đó không?
+1. Hàm tử $F(V) = V \oplus V$ trên các $K$-không gian hữu hạn chiều có $F(V) \otimes F(W)$ với số chiều $4mn$ và $F(V \otimes W)$ với số chiều $2mn$ khi $\dim V = m$ và $\dim W = n$. $F$ có là monoidal mạnh với một $\varphi$ nào đó không? Nó có là monoidal lỏng với một $\varphi$ nào đó không?
 2. Một điểm của một không gian $G$-phân bậc là gì?
 3. Với hàm tử không gian vectơ tự do $F$ và hàm tử quên $U$, mô tả $\chi_{X, Y}$ của hợp thành $U \circ F$ trên một cặp phần tử.
 :::

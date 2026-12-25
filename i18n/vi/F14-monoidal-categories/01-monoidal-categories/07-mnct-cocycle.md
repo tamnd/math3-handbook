@@ -33,7 +33,7 @@ Vậy với mỗi 3-đối chu trình chuẩn hóa $\omega$, các không gian ph
 ::: proof
 Không gian $(U \otimes V) \otimes W$ là tổng trực tiếp của các không gian $(U_a \otimes V_b) \otimes W_c$, và trên mỗi không gian đó $\alpha^\omega$ là $\alpha$ nhân với một vô hướng khác không. Vậy nó là một đẳng cấu, và nó giữ các bậc. Các cấu xạ của các không gian phân bậc cũng giữ các bậc, nên chúng giao hoán với các vô hướng này, và $\alpha^\omega$ là tự nhiên.
 
-1. Cho $u$, $v$, $w$ và $x$ có các bậc $a$, $b$, $c$ và $d$. Cả hai đường đi gửi $((u \otimes v) \otimes w) \otimes x$ tới một bội của $u \otimes (v \otimes (w \otimes x))$. Trên đường dài, ba cạnh cho các vô hướng $\omega(a, b, c)$, rồi $\omega(a, bc, d)$, vì $v \otimes w$ có bậc $bc$, rồi $\omega(b, c, d)$. Trên đường ngắn, chúng là $\omega(ab, c, d)$, vì $u \otimes v$ có bậc $ab$, rồi $\omega(a, b, cd)$. Nếu @eq:mnct-cocycle đúng, hai đường đi trùng nhau trên các vectơ này, và các vectơ này sinh ra không gian. Ngược lại, lấy $K_a$, $K_b$, $K_c$ và $K_d$ với các vectơ $1$. Nếu hai đường đi trùng nhau, thì các vô hướng bằng nhau.
+1. Cho $u$, $v$, $w$ và $x$ có các bậc $a$, $b$, $c$ và $d$. Cả hai đường đi gửi $((u \otimes v) \otimes w) \otimes x$ tới một bội của $u \otimes (v \otimes (w \otimes x))$. Trên đường dài, ba cạnh cho các vô hướng $\omega(a, b, c)$, rồi $\omega(a, bc, d)$, vì $v \otimes w$ có bậc $bc$, rồi $\omega(b, c, d)$. Trên đường ngắn, chúng là $\omega(ab, c, d)$, vì $u \otimes v$ có bậc $ab$, rồi $\omega(a, b, cd)$. Nếu @eq:mnct-cocycle đúng, hai đường đi cho cùng một kết quả trên các vectơ này, và các vectơ này sinh ra không gian. Ngược lại, lấy $K_a$, $K_b$, $K_c$ và $K_d$ với các vectơ $1$. Nếu hai đường đi cho cùng một ánh xạ, thì các vô hướng bằng nhau.
 2. Cho $u$ có bậc $a$ và $v$ có bậc $b$. Phần tử $z \in K$ có bậc $1$. Khi đó $(1 \otimes \lambda) \circ \alpha^\omega$ gửi $(u \otimes z) \otimes v$ tới $\omega(a, 1, b) \, u \otimes z v$, còn $\rho \otimes 1$ gửi nó tới $zu \otimes v$. Hai kết quả này trùng nhau với mọi $u$, $z$ và $v$ khi và chỉ khi $\omega(a, 1, b) = 1$.
 
 Các ánh xạ $\alpha^\omega$, $\lambda$ và $\rho$ là các đẳng cấu, và $\otimes$ song tuyến tính trên các cấu xạ như với các không gian vectơ.
@@ -50,7 +50,7 @@ Cho $\omega$ và $\omega'$ là các 3-đối chu trình chuẩn hóa của $G$ v
 :::
 
 ::: proof
-Cho $\varphi_{V, W} \colon V \otimes W \to V \otimes W$ là một đẳng cấu tự nhiên. Trên $K_a \otimes K_b$, có số chiều $1$, nó là một vô hướng $\beta(a, b) \in K^\times$. Với $v \in V_a$ và $w \in W_b$ có các cấu xạ $K_a \to V$, $1 \mapsto v$, và $K_b \to W$, $1 \mapsto w$. Tính tự nhiên của $\varphi$ đối với chúng cho $\varphi(v \otimes w) = \beta(a, b) \, v \otimes w$. Ngược lại, mỗi ánh xạ $\beta \colon G^2 \to K^\times$ cho một đẳng cấu tự nhiên theo công thức này. Ánh xạ $\varphi_0 \colon K \to K$ là một vô hướng $c \neq 0$.
+Cho $\varphi_{V, W} \colon V \otimes W \to V \otimes W$ là một đẳng cấu tự nhiên. Trên $K_a \otimes K_b$, có số chiều $1$, nó là một vô hướng $\beta(a, b) \in K^\times$. Với $v \in V_a$ và $w \in W_b$, ta có các cấu xạ $K_a \to V$, $1 \mapsto v$, và $K_b \to W$, $1 \mapsto w$. Tính tự nhiên của $\varphi$ đối với chúng cho $\varphi(v \otimes w) = \beta(a, b) \, v \otimes w$. Ngược lại, mỗi ánh xạ $\beta \colon G^2 \to K^\times$ cho một đẳng cấu tự nhiên theo công thức này. Ánh xạ $\varphi_0 \colon K \to K$ là một vô hướng $c \neq 0$.
 
 Trên các vectơ có bậc $a$, $b$ và $c'$, đẳng thức @eq:mnct-lax-assoc nói rằng
 $$ \omega(a, b, c') \, \beta(ab, c') \, \beta(a, b) = \beta(a, bc') \, \beta(b, c') \, \omega'(a, b, c') . $$ {#eq:mnct-omega-beta}
@@ -72,14 +72,14 @@ Cho $\omega \colon (\mathbb{Z}/2)^3 \to K^\times$ là ánh xạ với $\omega(1,
 ::: proof
 Ta có $\omega(a, b, c) = (-1)^{abc}$. Với @eq:mnct-cocycle, ta so sánh các số mũ modulo $2$. Modulo $2$, ta có thể tính với $b + c$ như với một tổng các số nguyên. Vế trái có số mũ
 $$ bcd + a(b + c)d + abc = bcd + abd + acd + abc , $$
-và vế phải có $ab(c + d) + (a + b)cd = abc + abd + acd + bcd$. Chúng bằng nhau. Giá trị tại $(a, 0, c)$ là $1$, nên $\omega$ là chuẩn hóa.
+và vế phải có số mũ $ab(c + d) + (a + b)cd = abc + abd + acd + bcd$. Chúng bằng nhau. Giá trị tại $(a, 0, c)$ là $1$, nên $\omega$ là chuẩn hóa.
 
 Cho $\beta \colon (\mathbb{Z}/2)^2 \to K^\times$ là một ánh xạ bất kỳ. Theo @eq:mnct-coboundary,
 $$ \partial \beta(1, 1, 1) = \frac{\beta(1, 1) \, \beta(1, 0)}{\beta(0, 1) \, \beta(1, 1)} = \frac{\beta(1, 0)}{\beta(0, 1)} , \qquad \partial \beta(1, 0, 1) = \frac{\beta(0, 1) \, \beta(1, 1)}{\beta(1, 1) \, \beta(1, 0)} = \frac{\beta(0, 1)}{\beta(1, 0)} . $$
 Vậy $\partial \beta(1, 1, 1) \cdot \partial \beta(1, 0, 1) = 1$ với mỗi đối bờ. Nhưng $\omega(1, 1, 1) \, \omega(1, 0, 1) = -1$, và $-1 \neq 1$ trong $K$.
 :::
 
-@fig:mnct-pentagon-z2 cho thấy vì sao dấu này được còn $-\alpha$ thì không. Trên đường dài, cạnh ở giữa có thừa số $\omega(1, 1 + 1, 1) = \omega(1, 0, 1) = 1$, nên chỉ còn hai dấu, và chúng triệt tiêu nhau.
+@fig:mnct-pentagon-z2 cho thấy vì sao dấu này thỏa mãn ngũ giác còn $-\alpha$ thì không. Trên đường dài, cạnh ở giữa có thừa số $\omega(1, 1 + 1, 1) = \omega(1, 0, 1) = 1$, nên chỉ còn hai dấu, và chúng triệt tiêu nhau.
 
 ::: figure fig:mnct-pentagon-z2 {fig=f14-mnct-pentagon-z2 width=0.95}
 Ngũ giác cho bốn vectơ bậc $1$ trong $\mathbb{Z}/2$, với đối chu trình của @prop:mnct-z2. Mỗi đỉnh ghi các bậc của các nhân tử, và mỗi cạnh ghi giá trị $\omega$ của nó. Tích của các giá trị là $1$ trên cả hai đường đi.
@@ -90,7 +90,7 @@ Với $\mathbb{Z}/2$, điều kiện @eq:mnct-cocycle là một danh sách $2^4 
 $$ \omega(1, 0, 1) \, \omega(1, 1, 1) \, \omega(1, 1, 0) = \omega(1, 1, 1) \, \omega(0, 0, 1) , \qquad 1 \cdot (-1) \cdot 1 = (-1) \cdot 1 . $$
 Phương trình của $(1, 1, 1, 1)$ là phương trình trong hình, và nó nói rằng $(-1) \cdot 1 \cdot (-1) = 1 \cdot 1$.
 
-Có $2^8 = 256$ hàm $(\mathbb{Z}/2)^3 \to \{1, -1\}$. Một chương trình thử tất cả. Đúng $8$ hàm là đối chu trình, và $2$ trong số đó là chuẩn hóa: hằng số $1$ và $\omega$.
+Có $2^8 = 256$ hàm $(\mathbb{Z}/2)^3 \to \{1, -1\}$. Một chương trình thử tất cả. Có đúng $8$ hàm là đối chu trình, và $2$ trong số đó là chuẩn hóa: hằng số $1$ và $\omega$.
 :::
 
 ## Một chương trình cho ngũ giác

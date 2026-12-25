@@ -11,11 +11,11 @@ reviewed_by: ""
 ::: answer chk:mnct-opening
 1. Năm tích là $((ab)c)d$, $(a(bc))d$, $(ab)(cd)$, $a((bc)d)$ và $a(b(cd))$. Bằng một bước, bạn tới $(a(bc))d$ và $(ab)(cd)$.
 2. $p_6 = 1 \cdot 14 + 1 \cdot 5 + 2 \cdot 2 + 5 \cdot 1 + 14 \cdot 1 = 42$.
-3. Đường ngắn có thừa số $c^2$ và đường dài có thừa số $c^3$. Chúng trùng nhau với $c = 0$ và $c = 1$. Với $c = 0$, ánh xạ $c \alpha$ không phải là một đẳng cấu, nên chỉ còn lại chính $\alpha$.
+3. Đường ngắn có thừa số $c^2$ và đường dài có thừa số $c^3$. Hai thừa số này bằng nhau khi $c = 0$ và khi $c = 1$. Với $c = 0$, ánh xạ $c \alpha$ không phải là một đẳng cấu, nên chỉ còn lại chính $\alpha$.
 :::
 
 ::: answer chk:mnct-examples
-1. Có hai tập con của $I \times I$: quan hệ rỗng $\varnothing$ và quan hệ đồng nhất $\{(\ast, \ast)\}$. Hợp thành chỉ là quan hệ đồng nhất nếu cả hai quan hệ là quan hệ đồng nhất, và trong trường hợp khác nó là $\varnothing$.
+1. Có hai tập con của $I \times I$: quan hệ rỗng $\varnothing$ và quan hệ đồng nhất $\{(\ast, \ast)\}$. Hợp thành là quan hệ đồng nhất chỉ khi cả hai quan hệ đều là quan hệ đồng nhất; nếu không, nó là $\varnothing$.
 2. Phần bậc $0$ là $V_0 \otimes V_0 \oplus V_1 \otimes V_1$ với số chiều $4 + 1 = 5$. Phần bậc $1$ là $V_0 \otimes V_1 \oplus V_1 \otimes V_0$ với số chiều $2 + 2 = 4$.
 3. Đồng cấu $g \mapsto \chi(g) \psi(g)$, vì $g(v \otimes w) = \chi(g) v \otimes \psi(g) w$.
 :::
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mnct-scalars
-1. Cho luật đơn vị phải $s \star 1_I = s$. Tính tự nhiên của $\rho$ cho luật này với $\rho_I$, còn tích $\star$ được định nghĩa bằng $\lambda_I$.
+1. Ở luật đơn vị phải $s \star 1_I = s$. Tính tự nhiên của $\rho$ cho luật này với $\rho_I$, còn tích $\star$ được định nghĩa bằng $\lambda_I$.
 2. Cho $a \cdot b = ab$, và cho $a \star b = 1$ nếu $a = b$ và $0$ trong trường hợp khác. Cả hai có đơn vị $1$. Ta có $(0 \star 0) \cdot (0 \star 1) = 1 \cdot 0 = 0$, nhưng $(0 \cdot 0) \star (0 \cdot 1) = 0 \star 0 = 1$.
 3. Tâm của vành ma trận là tập các ma trận vô hướng, nên $\operatorname{End}(I) \cong K$ theo @prop:mnct-center.
 :::
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:mnct-cocycle
 1. Phương trình là $\omega(1, 1, 1) \, \omega(0, 0, 1) \, \omega(0, 1, 1) = \omega(0, 1, 0) \, \omega(1, 1, 1)$, tức là $(-1) \cdot 1 \cdot 1 = 1 \cdot (-1)$.
 2. Khi đó $-1 = 1$, nên $\omega$ là hằng số $1$. Đây là $\partial \beta$ với $\beta = 1$.
-3. Phương trình nói rằng $(-1)^3 = (-1)^2$. Vậy nó chỉ là một đối chu trình nếu $K$ có đặc số $2$. Đây là ánh xạ $-\alpha$ của @sec:mnct-opening.
+3. Phương trình nói rằng $(-1)^3 = (-1)^2$. Vậy nó là một đối chu trình chỉ khi $K$ có đặc số $2$. Đây là ánh xạ $-\alpha$ của @sec:mnct-opening.
 :::
 
 ## Bài tập
@@ -71,7 +71,7 @@ Với tích của các tập hợp, có một ánh xạ $\{\ast\} \to \{\ast\}$,
 :::
 
 ::: solution exr:mnct-topological-group
-1. Cho $H$ là một phép đồng luân của các vòng lặp từ $f$ tới $f'$ và $H'$ là một phép từ $g$ tới $g'$. Tích của $G$ liên tục và $ee = e$. Vậy $(t, s) \mapsto H(t, s) H'(t, s)$ là một phép đồng luân của các vòng lặp từ $t \mapsto f(t) g(t)$ tới $t \mapsto f'(t) g'(t)$. Vòng lặp hằng $c_e$ thỏa mãn $f(t) e = f(t) = e f(t)$, nên $[c_e]$ là một đơn vị của $\star$. Với tích của các vòng lặp, nó là đơn vị của nhóm $\pi_1(G, e)$.
+1. Cho $H$ là một phép đồng luân của các vòng lặp từ $f$ tới $f'$ và $H'$ là một phép đồng luân từ $g$ tới $g'$. Tích của $G$ liên tục và $ee = e$. Vậy $(t, s) \mapsto H(t, s) H'(t, s)$ là một phép đồng luân của các vòng lặp từ $t \mapsto f(t) g(t)$ tới $t \mapsto f'(t) g'(t)$. Vòng lặp hằng $c_e$ thỏa mãn $f(t) e = f(t) = e f(t)$, nên $[c_e]$ là một đơn vị của $\star$. Với tích của các vòng lặp, nó là đơn vị của nhóm $\pi_1(G, e)$.
 2. Các vòng lặp $t \mapsto f(t) g(t)$ và $t \mapsto f'(t) g'(t)$, đi vòng này rồi vòng kia, là vòng lặp
 $$ t \mapsto \begin{cases} f(2t) \, g(2t) & \text{nếu } t \le 1/2 , \\ f'(2t - 1) \, g'(2t - 1) & \text{nếu } t \ge 1/2 . \end{cases} $$
 Đây cũng là tích từng điểm của $f * f'$ và $g * g'$. Vậy @eq:mnct-two-products đúng, và định lý nói rằng hai tích bằng nhau và giao hoán.
@@ -79,19 +79,19 @@ $$ t \mapsto \begin{cases} f(2t) \, g(2t) & \text{nếu } t \le 1/2 , \\ f'(2t -
 :::
 
 ::: solution exr:mnct-invariants
-Một cấu xạ $f \colon V \to W$ gửi $V^G$ vào $W^G$, vì $g f(v) = f(gv) = f(v)$. Vậy ta có một hàm tử. Với $v \in V^G$ và $w \in W^G$, ta có $g(v \otimes w) = v \otimes w$, nên phép nhúng $V^G \otimes W^G \to V \otimes W$ có ảnh nằm trong $(V \otimes W)^G$. Đây là $\varphi_{V, W}$. Nó là đơn ánh, vì một cơ sở của $V^G$ và một cơ sở của $W^G$ mở rộng được thành các cơ sở của $V$ và $W$. Ánh xạ $\varphi_0 \colon K \to K^G = K$ là phép đồng nhất. Mọi ánh xạ là hạn chế của các ánh xạ của không gian vectơ, nên @eq:mnct-lax-assoc và @eq:mnct-lax-unit đúng.
+Một cấu xạ $f \colon V \to W$ gửi $V^G$ vào $W^G$, vì $g f(v) = f(gv) = f(v)$. Vậy ta có một hàm tử. Với $v \in V^G$ và $w \in W^G$, ta có $g(v \otimes w) = v \otimes w$, nên phép bao hàm $V^G \otimes W^G \to V \otimes W$ có ảnh nằm trong $(V \otimes W)^G$. Đây là $\varphi_{V, W}$. Nó là đơn ánh, vì một cơ sở của $V^G$ và một cơ sở của $W^G$ mở rộng được thành các cơ sở của $V$ và $W$. Ánh xạ $\varphi_0 \colon K \to K^G = K$ là phép đồng nhất. Mọi ánh xạ là thu hẹp của các ánh xạ của không gian vectơ, nên @eq:mnct-lax-assoc và @eq:mnct-lax-unit đúng.
 
 Với số chiều $1$, không gian $V^G$ là $V$ nếu $\chi = 1$, và là $0$ trong trường hợp khác. Vậy $V^G \otimes W^G$ có số chiều $1$ khi và chỉ khi $\chi = \psi = 1$, và $(V \otimes W)^G$ có số chiều $1$ khi và chỉ khi $\chi \psi = 1$. Ánh xạ $\varphi_{V, W}$ là một đẳng cấu trừ trường hợp $\chi \psi = 1$ với $\chi \neq 1$.
 :::
 
 ::: solution exr:mnct-graded-characters
-Cho $\theta$ là một phép biến đổi tự nhiên của hàm tử đồng nhất. Trên $K_a$, nó là một vô hướng $\chi(a) \in K$. Với một vectơ $v \in V_a$, lấy cấu xạ $K_a \to V$, $1 \mapsto v$. Theo tính tự nhiên, $\theta_V(v) = \chi(a) v$. Ngược lại, với mỗi ánh xạ $\chi \colon G \to K$, công thức này định nghĩa một phép biến đổi tự nhiên. Đẳng thức thứ nhất của @eq:mnct-transformation nói rằng $\theta_{V \otimes W} = \theta_V \otimes \theta_W$. Trên $K_a \otimes K_b$, đây là $\chi(ab) = \chi(a) \chi(b)$, và điều này là đủ cho mọi $V$ và $W$. Đẳng thức thứ hai nói rằng $\chi(1) = 1$. Vậy $\chi(a) \chi(a^{-1}) = 1$, và $\chi$ là một đồng cấu tới $K^\times$.
+Cho $\theta$ là một phép biến đổi tự nhiên từ hàm tử đồng nhất tới chính nó. Trên $K_a$, nó là một vô hướng $\chi(a) \in K$. Với một vectơ $v \in V_a$, lấy cấu xạ $K_a \to V$, $1 \mapsto v$. Theo tính tự nhiên, $\theta_V(v) = \chi(a) v$. Ngược lại, với mỗi ánh xạ $\chi \colon G \to K$, công thức này định nghĩa một phép biến đổi tự nhiên. Đẳng thức thứ nhất của @eq:mnct-transformation nói rằng $\theta_{V \otimes W} = \theta_V \otimes \theta_W$. Trên $K_a \otimes K_b$, đây là $\chi(ab) = \chi(a) \chi(b)$, và điều này là đủ cho mọi $V$ và $W$. Đẳng thức thứ hai nói rằng $\chi(1) = 1$. Vậy $\chi(a) \chi(a^{-1}) = 1$, và $\chi$ là một đồng cấu tới $K^\times$.
 
-Với $\mathbb{Z}/2$, ta cần $\chi(1)^2 = 1$, nên $\chi(1) = \pm 1$. Đây là hai phép biến đổi, và là một phép nếu $K$ có đặc số $2$.
+Với $\mathbb{Z}/2$, ta cần $\chi(1)^2 = 1$, nên $\chi(1) = \pm 1$. Đây là hai phép biến đổi, và chỉ là một phép nếu $K$ có đặc số $2$.
 :::
 
 ::: solution exr:mnct-one-object
-1. Nếu có một cấu trúc monoidal, thì vật đơn vị là $\ast$ và $\operatorname{End}(\ast) = M$ giao hoán theo @cor:mnct-scalars. Ngược lại, cho $M$ giao hoán, và cho $m \otimes n = mn$. Luật hoán đổi nói rằng $(m' m)(n' n) = (m' n')(m n)$, và điều này đúng. Với $\alpha = \lambda = \rho = 1$, mọi tiên đề đúng.
+1. Nếu có một cấu trúc monoidal, thì vật đơn vị là $\ast$ và $\operatorname{End}(\ast) = M$ giao hoán theo @cor:mnct-scalars. Ngược lại, cho $M$ giao hoán, và cho $m \otimes n = mn$. Luật hoán đổi nói rằng $(m' m)(n' n) = (m' n')(m n)$, và điều này đúng. Với $\alpha = \lambda = \rho = 1$, mọi tiên đề đều đúng.
 2. Cho $a$ là phần tử $\alpha$. Khi đó $1 \otimes a = a = a \otimes 1$, nên ngũ giác nói rằng $a^3 = a^2$. Vì $a$ khả nghịch, $a = 1$. Tam giác nói rằng $\lambda = \rho$. Với một phần tử khả nghịch $u$, các ánh xạ $\lambda = \rho = u$ là tự nhiên, vì $M$ giao hoán, và tam giác đúng.
 :::
 
@@ -100,7 +100,7 @@ Cho $F$ và $F'$ là các tương đương monoidal với các tựa nghịch đ
 :::
 
 ::: solution exr:mnct-identity-endomorphisms
-1. Theo @prop:mnct-center, chúng là các phần tử của tâm. Tâm là $\mathbb{Z}$ với $\mathbb{Z}$, và là tập các ma trận vô hướng, một bản sao của $K$, với $M_n(K)$. Một phần tử $\sum_g x_g g$ của $K[S_3]$ thuộc tâm khi và chỉ khi $x_g$ không đổi trên các lớp liên hợp. Nhóm $S_3$ có $3$ lớp, nên tâm có số chiều $3$.
+1. Theo @prop:mnct-center, chúng là các phần tử của tâm. Tâm là $\mathbb{Z}$ khi vành là $\mathbb{Z}$, và là tập các ma trận vô hướng, một bản sao của $K$, khi vành là $M_n(K)$. Một phần tử $\sum_g x_g g$ của $K[S_3]$ thuộc tâm khi và chỉ khi $x_g$ không đổi trên các lớp liên hợp. Nhóm $S_3$ có $3$ lớp, nên tâm có số chiều $3$.
 2. Cho $\theta$ là tự nhiên. Một tự đồng cấu của $\mathbb{Z}/n$ là phép nhân với một $c_n \in \mathbb{Z}/n$ nào đó. Tính tự nhiên đối với ánh xạ thương $\mathbb{Z}/n \to \mathbb{Z}/m$ cho điều kiện về $c_n$ và $c_m$. Nếu $x \in A$ có cấp $n$, đồng cấu $\mathbb{Z}/n \to A$, $1 \mapsto x$, cho $\theta_A(x) = c_n x$. Vậy $\theta$ được xác định bởi họ này. Ngược lại, cho trước một họ, và đặt $\theta_A(x) = c_n x$ với một $n$ bất kỳ có $nx = 0$. Theo điều kiện, giá trị này không phụ thuộc vào $n$. Với $x, y \in A$ và $n = \lvert A \rvert$, ta được $\theta_A(x + y) = \theta_A(x) + \theta_A(y)$, và $\theta$ giao hoán với các đồng cấu.
 
 Với $n = 2^k m$ trong đó $m$ lẻ, cho $c_n$ là lớp có $c_n \equiv 0 \pmod{2^k}$ và $c_n \equiv 1 \pmod m$. Các lớp này thỏa mãn điều kiện. Nếu một số nguyên $c$ cho họ này, nó sẽ chia hết cho mọi lũy thừa của $2$, nên $c = 0$. Nhưng $c \equiv 1 \pmod 3$. Phép biến đổi này là phép chiếu của một nhóm abel hữu hạn lên phần cấp lẻ của nó.
@@ -111,7 +111,7 @@ Với $n = 2^k m$ trong đó $m$ lẻ, cho $c_n$ là lớp có $c_n \equiv 0 \pm
 $$ \frac{\beta(c, d) \, \beta(b, cd) \, \beta(a, bcd)}{\beta(abc, d) \, \beta(ab, c) \, \beta(a, b)} . $$
 Trong vế phải $\partial \beta(a, b, cd) \, \partial \beta(ab, c, d)$, thừa số $\beta(ab, cd)$ triệt tiêu, và kết quả cũng như vậy.
 2. Với $a = b = c = d = 1$, phương trình @eq:mnct-cocycle nói rằng $\omega(1, 1, 1)^3 = \omega(1, 1, 1)^2$.
-3. Ta có $\partial \beta(a, 1, b) = \beta(1, b)/\beta(a, 1)$. Cho $\beta(a, 1) = \omega(a, 1, 1)$ và $\beta(1, b) = \omega(1, 1, b)^{-1}$, và $\beta(a, b) = 1$ nếu $a \neq 1$ và $b \neq 1$. Với $a = b = 1$, hai quy tắc trùng nhau theo phần 2. Phương trình cho $(a, 1, 1, b)$ cho $\omega(a, 1, b) = \omega(a, 1, 1) \, \omega(1, 1, b)$. Vậy $\omega(a, 1, b) \, \partial \beta(a, 1, b) = 1$. Theo phần 1, $\omega \cdot \partial \beta$ là một đối chu trình, và nó là chuẩn hóa.
+3. Ta có $\partial \beta(a, 1, b) = \beta(1, b)/\beta(a, 1)$. Cho $\beta(a, 1) = \omega(a, 1, 1)$ và $\beta(1, b) = \omega(1, 1, b)^{-1}$, và $\beta(a, b) = 1$ nếu $a \neq 1$ và $b \neq 1$. Với $a = b = 1$, hai quy tắc cho cùng một giá trị theo phần 2. Từ phương trình ứng với $(a, 1, 1, b)$, ta được $\omega(a, 1, b) = \omega(a, 1, 1) \, \omega(1, 1, b)$. Vậy $\omega(a, 1, b) \, \partial \beta(a, 1, b) = 1$. Theo phần 1, $\omega \cdot \partial \beta$ là một đối chu trình, và nó là chuẩn hóa.
 :::
 
 ::: solution exr:mnct-z3
@@ -134,11 +134,11 @@ Còn phải chứng minh rằng $\omega$ là một đối bờ nếu $N(\omega) 
 
 ::: solution exr:mnct-compute-z4
 1. `Pentagon(Cyclic(4), Carry(4, k), 4)` trả về true với mỗi $k$, và `Invariant(4, Carry(4, k), 4)` là $k$. Theo @exr:mnct-z3, bốn đối chu trình thuộc bốn lớp khác nhau.
-2. Đúng $11$ phương trình không đúng nữa. Mỗi thừa số trong năm thừa số của @eq:mnct-cocycle là $\omega(1, 1, 1)$ với $4$ bộ bốn, và điều này cho $20$ trường hợp. Với $(0, 1, 1, 1)$, $(1, 0, 1, 1)$, $(1, 1, 0, 1)$ và $(1, 1, 1, 0)$, giá trị đã đổi nằm ở cả hai vế và triệt tiêu. Điều này bớt đi $8$ trường hợp. Với $(1, 1, 1, 1)$, nó xuất hiện hai lần ở vế trái, và vế này được nhân với $i^2 = -1$. Trong $10$ bộ bốn còn lại, nó xuất hiện một lần.
+2. Có đúng $11$ phương trình không còn đúng. Mỗi thừa số trong năm thừa số của @eq:mnct-cocycle là $\omega(1, 1, 1)$ với $4$ bộ bốn, và điều này cho $20$ trường hợp. Với $(0, 1, 1, 1)$, $(1, 0, 1, 1)$, $(1, 1, 0, 1)$ và $(1, 1, 1, 0)$, giá trị đã đổi nằm ở cả hai vế và triệt tiêu. Điều này bớt đi $8$ trường hợp. Với $(1, 1, 1, 1)$, nó xuất hiện hai lần ở vế trái, và vế này được nhân với $i^2 = -1$. Trong $10$ bộ bốn còn lại, nó xuất hiện một lần.
 :::
 
 ::: solution exr:mnct-lean-units
-Chứng minh theo phần cuối của chứng minh của @thm:mnct-kelly. Bước `h1` là $\lambda_{I \otimes I} = 1_I \otimes \lambda_I$, và `h2` là $\lambda_I \otimes 1_I = \rho_I \otimes 1_I$. Bổ đề `leftUnitor_tensor_hom` là @eq:mnct-kelly-left, và `whiskerRight_iff` là phép giản ước vật đơn vị.
+Chứng minh này đi theo phần cuối của chứng minh của @thm:mnct-kelly. Bước `h1` là $\lambda_{I \otimes I} = 1_I \otimes \lambda_I$, và `h2` là $\lambda_I \otimes 1_I = \rho_I \otimes 1_I$. Bổ đề `leftUnitor_tensor_hom` là @eq:mnct-kelly-left, và `whiskerRight_iff` là phép giản ước vật đơn vị.
 
 ```lean
 import Mathlib.CategoryTheory.Monoidal.Category

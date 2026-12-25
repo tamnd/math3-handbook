@@ -51,9 +51,9 @@ Ta đã dùng tính tự nhiên của $\psi$ với $\varepsilon_I \circ L(\varph
 *Phần 4.* Hợp thành $R \circ L$ có cấu trúc $\chi = R(\psi^{-1}) \circ \varphi_{L(A), L(B)}$, và @eq:mnct-mate-unit nói rằng $\eta_{A \otimes B} = \chi_{A, B} \circ (\eta_A \otimes \eta_B)$. Đây là đẳng thức thứ nhất của @eq:mnct-transformation cho $\eta$. Hợp thành $L \circ R$ có cấu trúc $L(\varphi_{X, Y}) \circ \psi_{R(X), R(Y)}^{-1}$, và @eq:mnct-mate-counit là đẳng thức cho $\varepsilon$. Các đẳng thức đơn vị của @eq:mnct-transformation là $\eta_I = R(\psi_0^{-1}) \circ \varphi_0$ và $\varepsilon_I \circ L(\varphi_0) \circ \psi_0^{-1} = 1_I$. Chúng suy ra từ công thức cho $\varphi_0$ trong @eq:mnct-mate và công thức cho $\psi_0$ trong @eq:mnct-mate-back.
 :::
 
-Với hàm tử không gian vectơ tự do, $\psi(e_{(x, y)}) = e_x \otimes e_y$. Định lý cho hàm tử quên cấu trúc lỏng $(v, w) \mapsto e_{(v, w)} \mapsto e_v \otimes e_w \mapsto v \otimes w$. Vậy một liên hợp trái mạnh cho một liên hợp phải lỏng, và liên hợp phải này thường không mạnh.
+Với hàm tử không gian vectơ tự do, $\psi(e_{(x, y)}) = e_x \otimes e_y$. Theo định lý, hàm tử quên nhận cấu trúc lỏng $(v, w) \mapsto e_{(v, w)} \mapsto e_v \otimes e_w \mapsto v \otimes w$. Vậy một liên hợp trái mạnh cho một liên hợp phải lỏng, và liên hợp phải này thường không mạnh.
 
-## Tương đương của các phạm trù monoidal
+## Tương đương giữa các phạm trù monoidal
 
 ::: definition def:mnct-monoidal-equivalence (Tương đương monoidal)
 Một **tương đương monoidal** là một hàm tử monoidal mạnh $(F, \varphi, \varphi_0) \colon \mathcal{C} \to \mathcal{D}$ sao cho $F$ là một tương đương phạm trù. Nếu có một hàm tử như thế, thì $\mathcal{C}$ và $\mathcal{D}$ tương đương monoidal.
@@ -73,7 +73,7 @@ $$ \varepsilon_{X \otimes Y} \circ F(\gamma_{X, Y}) \circ \varphi_{G(X), G(Y)} =
 Mọi ánh xạ ở đây trừ $F(\gamma_{X, Y})$ và $F(\gamma_0)$ là các đẳng cấu đã cho, nên hai ánh xạ này được xác định. Vì $F$ là trung thành (@thm:eqv-criterion), $\gamma$ và $\gamma_0$ được xác định.
 :::
 
-Với một tựa nghịch đảo bất kỳ, phát biểu này sai. Cho $K$ có một phần tử $c \neq 0, 1$. Lấy $F = G = 1$ trên $\mathsf{Vect}_K$, trong đó $F$ có cấu trúc là các ánh xạ đồng nhất, với $\varepsilon = 1$ và $\eta = c$. Nếu $\varepsilon$ là monoidal, thì $\gamma = 1$, và khi đó $\eta$ chỉ là monoidal nếu $c = c^2$. Nhưng $c^2 \neq c$.
+Với một tựa nghịch đảo bất kỳ, phát biểu này sai. Giả sử $K$ có một phần tử $c \neq 0, 1$. Lấy $F = G = 1$ trên $\mathsf{Vect}_K$, trong đó $F$ có cấu trúc là các ánh xạ đồng nhất, với $\varepsilon = 1$ và $\eta = c$. Nếu $\varepsilon$ là monoidal, thì $\gamma = 1$, và khi đó $\eta$ là monoidal chỉ khi $c = c^2$. Nhưng $c^2 \neq c$.
 
 ## Chuyển cấu trúc
 
@@ -103,7 +103,7 @@ Với $e = \alpha_{A, B, C}$, đây là định nghĩa của $\alpha$. Với $e 
 ::: example ex:mnct-transport (Hai khung)
 1. *Ma trận từ các cơ sở có thứ tự.* Cho $F \colon \mathrm{Mat}_K \to \mathsf{Vect}_K$ là hàm tử $n \mapsto K^n$, với cơ sở $e_0, \dots, e_{n-1}$. Chọn $m \boxtimes n = mn$ và
 $$ \varphi_{m, n} \colon K^m \otimes K^n \to K^{mn} , \qquad e_i \otimes e_k \mapsto e_{in + k} . $$
-Đây là thứ tự của tích Kronecker. Vậy $A \boxtimes B$ là tích Kronecker của các ma trận, và phép kết hợp gửi $e_{(in + k)p + l}$ tới $e_{i(np) + (kp + l)}$, là cùng một vectơ. Cấu trúc được chuyển sang là cấu trúc ngặt trong bảng của @sec:mnct-examples. Nếu ta sắp các cặp theo cột, với $e_i \otimes e_k \mapsto e_{i + km}$, ta được $B \boxtimes A$ ở chỗ của $A \boxtimes B$, và cấu trúc đó cũng ngặt.
+Đây là thứ tự của tích Kronecker. Vậy $A \boxtimes B$ là tích Kronecker của các ma trận, và phép kết hợp gửi $e_{(in + k)p + l}$ tới $e_{i(np) + (kp + l)}$, và đó là cùng một vectơ. Cấu trúc được chuyển sang là cấu trúc ngặt trong bảng của @sec:mnct-examples. Nếu ta sắp các cặp theo cột, với $e_i \otimes e_k \mapsto e_{i + km}$, ta được $B \boxtimes A$ ở chỗ của $A \boxtimes B$, và cấu trúc đó cũng ngặt.
 2. *Tập hữu hạn.* Các tập $[n] = \{0, \dots, n - 1\}$ lập thành một khung của phạm trù các tập hữu hạn. Với $[m] \boxtimes [n] = [mn]$ và các song ánh $(i, k) \mapsto in + k$, ta được một cấu trúc monoidal trên khung này với $(f \boxtimes g)(in + k) = f(i) n' + g(k)$ cho $f \colon [m] \to [m']$ và $g \colon [n] \to [n']$. Phép kết hợp lại là phép đồng nhất.
 :::
 

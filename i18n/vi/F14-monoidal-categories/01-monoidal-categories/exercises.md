@@ -29,7 +29,7 @@ Cho $P(X)$ là tập các tập con của $X$, với $\varphi(S, T) = S \times T
 ::: exercise exr:mnct-topological-group {level=2}
 Dành cho bạn đọc của G1. Cho $G$ là một nhóm tôpô với phần tử trung hòa $e$. Nhóm cơ bản $\pi_1(G, e)$ có tích $[f] \cdot [g] = [f * g]$, đi theo vòng lặp $f$ trước rồi theo vòng lặp $g$. Cho $[f] \star [g]$ là lớp của vòng lặp $t \mapsto f(t) g(t)$.
 
-1. Chứng minh rằng tích $\star$ được định nghĩa tốt, và cả hai tích có đơn vị là lớp của vòng lặp hằng.
+1. Chứng minh rằng tích $\star$ được xác định tốt, và cả hai tích có đơn vị là lớp của vòng lặp hằng.
 2. Từ @thm:mnct-eckmann-hilton, suy ra rằng $\pi_1(G, e)$ giao hoán và $f * g$ đồng luân với $t \mapsto f(t) g(t)$.
 3. Bạn đã dùng những tính chất nào của một nhóm cho tích của $G$?
 :::

@@ -11,7 +11,7 @@ reviewed_by: ""
 - Hai tích có đơn vị thỏa mãn luật hoán đổi thì bằng nhau, giao hoán và có tính kết hợp (@thm:mnct-eckmann-hilton). Vậy các vô hướng $\operatorname{End}(I)$ giao hoán (@cor:mnct-scalars). Chúng tác động lên các cấu xạ từ cả hai phía, và hai tác động có thể khác nhau (@prop:mnct-two-actions).
 - Các hàm tử monoidal lỏng, đối lỏng (@def:mnct-oplax) và mạnh giữ tích bằng một ánh xạ theo một chiều, theo chiều kia, hoặc bằng một đẳng cấu. Hợp thành có cùng loại (@prop:mnct-compose), và $\operatorname{Hom}(I, -)$ là lỏng (@prop:mnct-points). Một phép biến đổi tự nhiên monoidal tôn trọng các ánh xạ này (@def:mnct-monoidal-transformation).
 - Với $L \dashv R$, các cấu trúc đối lỏng trên $L$ tương ứng với các cấu trúc lỏng trên $R$ (@thm:mnct-adjoint). Tựa nghịch đảo liên hợp của một tương đương monoidal có đúng một cấu trúc monoidal mạnh phù hợp (@thm:mnct-equivalence). Có thể chuyển một cấu trúc monoidal dọc theo một tương đương (@prop:mnct-transport).
-- Các vô hướng $\omega(a, b, c)$ trên các không gian $G$-phân bậc cho một phép kết hợp khi và chỉ khi $\omega$ là một 3-đối chu trình, và các phép đơn vị thông thường phù hợp khi và chỉ khi $\omega$ là chuẩn hóa (@thm:mnct-vec-omega). Các ánh xạ tích có thể bỏ đúng các đối bờ (@prop:mnct-coboundary).
+- Các vô hướng $\omega(a, b, c)$ trên các không gian $G$-phân bậc cho một phép kết hợp khi và chỉ khi $\omega$ là một 3-đối chu trình, và các phép đơn vị thông thường phù hợp khi và chỉ khi $\omega$ là chuẩn hóa (@thm:mnct-vec-omega). Các ánh xạ tích có thể khử các đối bờ, và chỉ khử được các đối bờ (@prop:mnct-coboundary).
 - Với $\mathbb{Z}/2$, dấu $\omega(1, 1, 1) = -1$ là một đối chu trình và không phải là đối bờ nếu $-1 \neq 1$ (@prop:mnct-z2).
 
 ## Ký hiệu
