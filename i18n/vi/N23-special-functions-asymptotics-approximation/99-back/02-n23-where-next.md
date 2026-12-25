@@ -22,7 +22,7 @@ Phương pháp pha dừng ở Chương 6 dành cho một biến. N13 có các t�
 
 ## N9 Phương trình đạo hàm riêng
 
-Các hàm Bessel và các đa thức Legendre đến từ phương trình truyền nhiệt và phương trình sóng trên một đĩa và trong một hình cầu. N9 rút ra chúng ở đó, và chứng minh rằng các chuỗi của Mục 9.7 là nghiệm của các phương trình ấy. Cuốn sách chứng minh sự tồn tại và tính duy nhất cho ba bài toán mẫu, của phương trình Laplace, phương trình truyền nhiệt và phương trình sóng, và đó là cột mốc của nó. N9 cần N4 và N8.
+Các hàm Bessel và các đa thức Legendre đến từ phương trình truyền nhiệt và phương trình sóng trên một hình tròn và trong một hình cầu. N9 rút ra chúng ở đó, và chứng minh rằng các chuỗi của Mục 9.7 là nghiệm của các phương trình ấy. Cuốn sách chứng minh sự tồn tại và tính duy nhất cho ba bài toán mẫu, của phương trình Laplace, phương trình truyền nhiệt và phương trình sóng, và đó là cột mốc của nó. N9 cần N4 và N8.
 
 ## N12 Lý thuyết phổ
 

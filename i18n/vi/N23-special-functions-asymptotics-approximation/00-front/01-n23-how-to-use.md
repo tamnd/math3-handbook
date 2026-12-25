@@ -108,7 +108,7 @@ Phần I, Chương 1 đến 4, nói về tổng và giới hạn. Chương 1 tì
 
 Phần II, Chương 5 và 6, nói về tiệm cận. Chương 5 nói khai triển tiệm cận là gì, và chứng minh bổ đề Watson. Bổ đề này biến một chuỗi ở gần 0 thành một khai triển ở gần vô cùng. Chương 6 xét các tích phân có tham số lớn. Chương này dời đường lấy tích phân qua một điểm yên ngựa, và tìm dáng điệu của các hàm Airy ở cả hai phía của 0.
 
-Phần III, Chương 7 đến 9, nói về các hàm đặc biệt. Chương 7 có các hàm siêu bội, một họ có ba tham số chứa lôgarit, arcsin và các tích phân eliptic. Chương 8 bắt đầu từ một độ đo và dựng các đa thức trực giao của nó, các không điểm của chúng và những quy tắc tốt nhất để tính gần đúng tích phân. Chương 9 nói về các hàm Bessel: các tích phân, độ lớn, các không điểm của chúng và các sóng trên một đĩa.
+Phần III, Chương 7 đến 9, nói về các hàm đặc biệt. Chương 7 có các hàm siêu bội, một họ có ba tham số chứa lôgarit, arcsin và các tích phân eliptic. Chương 8 bắt đầu từ một độ đo và dựng các đa thức trực giao của nó, các không điểm của chúng và những quy tắc tốt nhất để tính gần đúng tích phân. Chương 9 nói về các hàm Bessel: các tích phân, độ lớn, các không điểm của chúng và các sóng trên một hình tròn.
 
 Phần IV, Chương 10 và 11, nói về các phép biến đổi. Chương 10 chứng minh rằng biến đổi Laplace xác định hàm ban đầu, điều mà N4 đã dùng mà không chứng minh. Chương này nghịch đảo phép biến đổi bằng một tích phân trong mặt phẳng và bằng các đạo hàm trên đường thẳng thực. Chương 11 cho thấy các cực điểm của một biến đổi Mellin cho biết dáng điệu của một hàm ở gần 0. Chương kết thúc với biến đổi Hankel.
 
