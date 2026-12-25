@@ -11,7 +11,7 @@ A wave $\frac{x^\rho}{\rho}$ has the size $\frac{x^{\beta_\rho}}{|\rho|}$. So th
 | $10^5$ | $51.6$ | $3360.5$ | $41915$ |
 | $10^6$ | $413.4$ | $24308.7$ | $190868$ |
 
-The function in the third column is smaller than $\frac{x}{\log^A x}$ for each $A$ and large $x$, but larger than $x^{0.99}$. We will prove an error of this shape. The last column belongs to the Riemann hypothesis. For $x \le 10^6$ it is the largest one, and it wins only from about $2.3 \cdot 10^9$ on (@fig:anxf-error). The true error is far below both.
+The function in the third column is smaller than $\frac{x}{\log^A x}$ for each $A$ and large $x$, but larger than $x^{0.99}$ for all $x$ from some point on. We will prove an error of this shape. The last column belongs to the Riemann hypothesis. For $x \le 10^6$ it is the largest one, and it wins only from about $2.3 \cdot 10^9$ on (@fig:anxf-error). The true error is far below both.
 
 ::: figure fig:anxf-error {fig=t3-anxf-error width=0.85}
 The largest value of $|\psi(y) - y|$ for $10 \le y \le x$ (steps), $x e^{-\sqrt{\log x}}$ (dashed) and $\sqrt x \log^2 x$ (dotted) on logarithmic axes. The two bounds have the constant $1$ here, which we do not prove.

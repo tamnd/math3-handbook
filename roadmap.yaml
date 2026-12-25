@@ -2178,7 +2178,7 @@ volumes:
     budget: 450
     prerequisites: [P4, N7]
     msc: ["60H", "60J"]
-    status: planned
+    status: writing
   - code: P7
     title: Mathematical Statistics
     slug: mathematical-statistics
