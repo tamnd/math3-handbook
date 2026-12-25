@@ -1,0 +1,12 @@
+key: fiatshamir1987
+type: inproceedings
+authors: [Amos Fiat, Adi Shamir]
+title: "How to prove yourself: practical solutions to identification and signature problems"
+booktitle: Advances in Cryptology, CRYPTO '86
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 1987
+pages: 186-194
+doi: 10.1007/3-540-47721-7_12
+open: false
+note: An identification scheme from square roots modulo N, and a signature scheme that replaces the challenge of the verifier by a hash of the message and the first message.
