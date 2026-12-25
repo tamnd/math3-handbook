@@ -4469,9 +4469,14 @@ Terms that the plan homes, by chapter:
 | 11 | graphon; homomorphism density; $W$-random graph | graphon; mật độ đồng cấu; đồ thị $W$-ngẫu nhiên |
 | 11 | cut norm; cut distance | chuẩn lát cắt; khoảng cách lát cắt |
 | 11 | Sidorenko property; Sidorenko's conjecture; forcing graph | tính chất Sidorenko; giả thuyết Sidorenko; đồ thị cưỡng bức |
+| 11 | half graph; folded half graph; growing graph; binomial random graph | đồ thị nửa; đồ thị nửa gấp lại; đồ thị lớn dần; đồ thị ngẫu nhiên nhị thức |
+| 11 | submartingale; exchangeable array; infimum; fractional part | martingale dưới; mảng hoán đổi được; cận dưới đúng; phần lẻ |
+| 11 | walk, closed walk; subdivision of the edges; forcing conjecture; divisibility condition | hành trình, hành trình đóng; chia nhỏ các cạnh; giả thuyết cưỡng bức; điều kiện chia hết |
 | 12 | independent set of a hypergraph; maximum codegree | tập độc lập của siêu đồ thị; bậc chung lớn nhất |
 | 12 | container; fingerprint of an independent set; hypergraph container lemma | container; dấu vân tay của tập độc lập; bổ đề container cho siêu đồ thị |
 | 12 | 2-density; random Turán theorem | 2-mật độ; định lý Turán cho đồ thị ngẫu nhiên |
+| 12 | codegree; full set; open vertex; round (of the algorithm) | bậc chung; tập đầy; đỉnh còn mở; vòng |
+| 12 | $t$-near to bipartite; list chromatic number; $k$-term progression | $t$-gần đồ thị hai phía; số màu theo danh sách; cấp số cộng $k$ số hạng |
 
 Words of the running text:
 
