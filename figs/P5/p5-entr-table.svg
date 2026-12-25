@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.56pt" height="157.58pt" viewBox="0 0 303.56 157.58">
 <!-- figure p5-entr-table from figs/P5/p5-entr-table.py, function table; fig:entr-table -->
-<metadata id="m3-figure">{"name": "p5-entr-table", "source": "figs/P5/p5-entr-table.py", "function": "table", "labels": ["fig:entr-table"], "sha256": "d392308f8964b6b6c958620fbc654ffbeaf90065dc2f532fc3f9130188512197", "alt": "Three bars of the same height next to each other, for Y = 1, 2, 3, with the widths 0.35, 0.35 and 0.3. The lower part of each bar is the chance of a, which is 6/7, 2/7 and 1/3, and the upper part is the chance of b. The numbers 0.592, 0.863 and 0.918 stand above the bars."}</metadata>
+<metadata id="m3-figure">{"name": "p5-entr-table", "source": "figs/P5/p5-entr-table.py", "function": "table", "labels": ["fig:entr-table"], "sha256": "811c4842be5429bb20bfa6513c5745a2ad83e99ed5ad886c47aa64d6ca343203", "alt": "Three bars of the same height next to each other, for Y = 1, 2, 3, with the widths 0.35, 0.35 and 0.3. The lower part of each bar is the chance of a, which is 6/7, 2/7 and 1/3, and the upper part is the chance of b. The numbers 0.592, 0.863 and 0.918 stand above the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,30 +121,30 @@
 <path fill="#ababd5" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 231.59 -127.22 L 300.96 -127.22 L 300.96 -90.25 L 231.59 -90.25 Z M 231.59 -127.22 " transform="matrix(0.997, 0, 0, -0.997, 0.445, 0.259)"/>
 <path fill="#eaeaf4" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 231.59 -90.25 L 300.96 -90.25 L 300.96 -16.38 L 231.59 -16.38 Z M 231.59 -90.25 " transform="matrix(0.997, 0, 0, -0.997, 0.445, 0.259)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="87.034" y="81.54"/>
+<use xlink:href="#glyph-0-0" x="88.276" y="81.54"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="93.571" y="81.54"/>
+<use xlink:href="#glyph-0-1" x="92.336" y="81.54"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="101.967" y="77.247"/>
+<use xlink:href="#glyph-1-0" x="100.725" y="77.247"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -56.76 74.08 L -53.99 74.08 " transform="matrix(0.997, 0, 0, -0.997, 158.582, 153.095)"/>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -59.25 74.08 L -56.48 74.08 " transform="matrix(0.997, 0, 0, -0.997, 159.824, 153.095)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="101.967" y="85.833"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="87.877" y="26.261"/>
+<use xlink:href="#glyph-1-1" x="100.725" y="85.833"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="93.528" y="26.261"/>
+<use xlink:href="#glyph-2-0" x="88.981" y="26.261"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="101.125" y="22.445"/>
+<use xlink:href="#glyph-2-1" x="92.431" y="26.261"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -58.46 73.82 L -55.67 73.82 " transform="matrix(0.997, 0, 0, -0.997, 159.425, 97.815)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="101.125" y="30.077"/>
+<use xlink:href="#glyph-1-2" x="100.02" y="22.445"/>
+</g>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -60.67 73.82 L -57.89 73.82 " transform="matrix(0.997, 0, 0, -0.997, 160.529, 97.815)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="100.02" y="30.077"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="87.183" y="10.817"/>
@@ -169,30 +169,30 @@
 <use xlink:href="#glyph-2-5" x="99.205" y="152.007"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="174.675" y="113.117"/>
+<use xlink:href="#glyph-0-0" x="175.917" y="113.117"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="181.212" y="113.117"/>
+<use xlink:href="#glyph-0-1" x="179.977" y="113.117"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="189.609" y="108.824"/>
+<use xlink:href="#glyph-1-3" x="188.367" y="108.824"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -56.76 74.07 L -53.99 74.07 " transform="matrix(0.997, 0, 0, -0.997, 246.223, 184.671)"/>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -59.26 74.07 L -56.47 74.07 " transform="matrix(0.997, 0, 0, -0.997, 247.465, 184.671)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="189.609" y="117.41"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="174.765" y="57.849"/>
+<use xlink:href="#glyph-1-1" x="188.367" y="117.41"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="181.123" y="57.849"/>
+<use xlink:href="#glyph-0-10" x="176.007" y="57.849"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="189.519" y="53.556"/>
+<use xlink:href="#glyph-0-1" x="179.888" y="57.849"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -56.94 74.08 L -54.16 74.08 " transform="matrix(0.997, 0, 0, -0.997, 246.312, 129.403)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="189.519" y="62.142"/>
+<use xlink:href="#glyph-1-4" x="188.277" y="53.556"/>
+</g>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -59.44 74.08 L -56.65 74.08 " transform="matrix(0.997, 0, 0, -0.997, 247.555, 129.403)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="188.277" y="62.142"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="174.824" y="10.825"/>
@@ -217,30 +217,30 @@
 <use xlink:href="#glyph-2-5" x="186.847" y="152.007"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="256.55" y="110.49"/>
+<use xlink:href="#glyph-0-0" x="257.792" y="110.49"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="263.087" y="110.49"/>
+<use xlink:href="#glyph-0-1" x="261.852" y="110.49"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="271.483" y="106.197"/>
+<use xlink:href="#glyph-1-2" x="270.241" y="106.197"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -56.76 74.08 L -53.99 74.08 " transform="matrix(0.997, 0, 0, -0.997, 328.097, 182.045)"/>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -59.25 74.08 L -56.48 74.08 " transform="matrix(0.997, 0, 0, -0.997, 329.34, 182.045)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="271.483" y="114.783"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="256.639" y="55.226"/>
+<use xlink:href="#glyph-1-5" x="270.241" y="114.783"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="262.997" y="55.226"/>
+<use xlink:href="#glyph-0-10" x="257.881" y="55.226"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="271.394" y="50.933"/>
+<use xlink:href="#glyph-0-1" x="261.762" y="55.226"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -56.94 74.08 L -54.17 74.08 " transform="matrix(0.997, 0, 0, -0.997, 328.187, 126.78)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="271.394" y="59.518"/>
+<use xlink:href="#glyph-1-3" x="270.152" y="50.933"/>
+</g>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -59.43 74.08 L -56.66 74.08 " transform="matrix(0.997, 0, 0, -0.997, 329.429, 126.78)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-5" x="270.152" y="59.518"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="256.698" y="10.817"/>
