@@ -24,7 +24,7 @@ $$ J_0(z) = \sum_{k=0}^\infty\frac{(-1)^k}{(k!)^2}\Bigl(\frac z2\Bigr)^{2k} = \s
 là một hàm $E$. Các số $4^{-k}\binom{2k}{k}$ nằm giữa $0$ và $1$, và $4^k$ là một mẫu số chung cho đến chỉ số $2k$. Phương trình là $zJ_0'' + J_0' + zJ_0 = 0$. Chuỗi $\sum_{n \geq 1}z^n/n = \sum_{n \geq 1}(n-1)!\,z^n/n!$ không phải là một hàm $E$, vì các $a_n$ của nó tăng quá nhanh.
 :::
 
-::: theorem thm:dlwt-siegel-shidlovskii (Siegel và Shidlovskii, chỉ phát biểu) {lean="none: far from Mathlib; T22 proves the theorem"}
+::: theorem thm:dlwt-siegel-shidlovskii (Siegel và Shidlovskii, phát biểu mà không chứng minh) {lean="none: far from Mathlib; T22 proves the theorem"}
 Cho $f_1, \dots, f_n$ là các hàm $E$ với $f_i' = \sum_{j=1}^nq_{ij}f_j$ với $1 \leq i \leq n$, trong đó các $q_{ij}$ là hàm hữu tỉ trên $\overline{\mathbb{Q}}$. Giả sử $f_1, \dots, f_n$ độc lập đại số trên trường $\mathbb{C}(z)$ các hàm hữu tỉ. Cho $\alpha \neq 0$ là một số đại số không phải là cực điểm của $q_{ij}$ nào. Khi đó các số $f_1(\alpha), \dots, f_n(\alpha)$ độc lập đại số trên $\mathbb{Q}$.
 :::
 

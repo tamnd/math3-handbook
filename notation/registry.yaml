@@ -1122,6 +1122,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: D14/02-np-revisited
+        meaning: the set in the proof of Ladner's theorem
       - scope: P8/10-chaining
         meaning: 'the largest value of e times the square root of log N(T, e) over all e > 0'
       - scope: N12/12-scattering
@@ -2298,6 +2300,8 @@ symbols:
     concept: lower-sum
     volume: N1
     local:
+      - scope: D14/02-np-revisited
+        meaning: the number of steps in the first r rounds of the simulation, as L(r)
       - scope: T5/10-positive-characteristic
         meaning: 'the L-function of the quadratic extension of F_q(t) by the square root of g, as L(u, g)'
       - scope: N2/03-curves
@@ -5648,6 +5652,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: D14/02-np-revisited
+        meaning: the slowly growing function in the proof of Ladner's theorem, as H(n)
       - scope: G9/08-cobordism
         meaning: 'the Hopf invariant of a map f from the sphere of dimension 2n - 1 to the n-sphere, as H(f)'
       - scope: N12/08-essential-spectrum
@@ -6990,6 +6996,8 @@ symbols:
     concept: posterior-distribution
     volume: P2
     local:
+      - scope: D14/02-np-revisited
+        meaning: the number with the numeral 1x, as m(x)
       - meaning: the least number of edges of a k-uniform hypergraph without property B
         scope: D4/01-first-moment
       - scope: D4/04-random-graphs
@@ -10307,6 +10315,8 @@ symbols:
     concept: banach-star-algebra
     volume: N7
     local:
+      - scope: D14/02-np-revisited
+        meaning: the leftmost satisfying assignment of a formula
       - scope: N12/10-schrodinger-operators
         meaning: the creation operator (x - d/dx)/sqrt 2 on S(R), the adjoint of a
   - latex: 'C^*(T)'
@@ -12110,6 +12120,8 @@ symbols:
     concept: cyclotomic-coset
     volume: D5
     local:
+      - scope: D14/02-np-revisited
+        meaning: the snapshot before the step s
       - scope: A8/06-mackey-theory
         meaning: the intersection of K and sHs^{-1}
   - latex: 'V_j'
@@ -15916,6 +15928,51 @@ symbols:
   - latex: '\mathbb{C}_S'
     meaning: the poset of the countable closed subsets of S with a maximum, which adds a club inside S
     volume: F9
+  # D14 Computational Complexity, Chapter 2
+  - latex: '\mathrm{SAT}'
+    meaning: the codes of the satisfiable formulas in conjunctive normal form
+    concept: cnf-sat
+    volume: D14
+  - latex: '\mathrm{3SAT}'
+    meaning: the codes of the satisfiable formulas with three literals in each clause
+    concept: three-sat
+    volume: D14
+  - latex: '\Phi_n'
+    meaning: the short formula for all inputs of length n
+    concept: cook-levin-theorem
+    volume: D14
+  - latex: '\varphi_x'
+    meaning: the short formula for the input x
+    concept: cook-levin-theorem
+    volume: D14
+  - latex: 'U_A'
+    meaning: the tally set for the set A, the words 1^{m(x)} for x in A
+    concept: tally-set
+    volume: D14
+  - latex: '\mathrm{pad}'
+    meaning: the padding function of a paddable set
+    concept: paddable-set
+    volume: D14
+  - latex: '\mathrm{dec}'
+    meaning: the decoder of a padding function
+    concept: paddable-set
+    volume: D14
+  - latex: '\mathrm{Left}'
+    meaning: the left set of SAT, the pairs of a formula and an assignment a with a satisfying assignment b <= a
+    concept: left-set
+    volume: D14
+  - latex: '\mathrm{FACTOR}'
+    meaning: the pairs of N and d for which N has a divisor e with 1 < e <= d
+    concept: np-verifier
+    volume: D14
+  - latex: '\mathrm{TFNP}'
+    meaning: the search problems that always have a solution of polynomial length, which can be checked in polynomial time
+    concept: tfnp-class
+    volume: D14
+  - latex: '\mathrm{PPAD}'
+    meaning: "the search problems that reduce to this one: given a start of a path in a directed graph with at most one edge in and one edge out at each vertex, find another end"
+    concept: tfnp-class
+    volume: D14
   # D7 Extremal Combinatorics, Chapter 12
   - latex: 'd_{\mathcal{H}}(.)'
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'

@@ -69,7 +69,7 @@ The powers of $r$ decide, and the constants do not matter (@fig:dgsc-sizes). In 
 The house has the exponent $\frac12 + \frac12 = 1$, and Liouville's inequality multiplies it by $-(d-1)$. The upper bound has the exponent $\frac12 + 1 - \frac m2$. A contradiction needs $\frac32 - \frac m2 < -(d-1)$, that is $m > 2d + 1$. So $m = 2d + 2$ is the least number of points for which this argument works. For $m = 2d + 1$ the powers of $r$ are equal, and the constants would decide.
 
 ::: figure fig:dgsc-sizes {fig=t8-dgsc-sizes width=0.8}
-The two bounds of @eq:dgsc-balance for $\frac1r\log\lvert\rho\rvert$ in the case $d = 2$, with the values $C_4 = C_6 = 10$ as an illustration. The slopes are $-(d-1)$ and $-(d - \frac12)$. To the right of $r = 10^4$ no number $\rho$ satisfies both.
+The two bounds of @eq:dgsc-balance for $\frac1r\log_{10}\lvert\rho\rvert$ in the case $d = 2$, with the values $C_4 = C_6 = 10$ as an illustration. The slopes are $-(d-1)$ and $-(d - \frac12)$. To the right of $r = 10^4$ no number $\rho$ satisfies both.
 :::
 
 Each hypothesis has its place in the proof. The number $\beta$ must be algebraic, so that $(a + b\beta)^r$ is in a number field. It must be irrational, so that the exponents are distinct (@lem:dgsc-first-order). And $\lambda \neq 0$ lets us divide by $\lambda^r$.
