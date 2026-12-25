@@ -59,7 +59,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N51 | Amenability and Property (T) | research | | N26 | 350 |
 | N52 | Harmonic Measure and Rectifiability | research | | N20, N29 | 400 |
 
-Totals: 52 volumes, 21,700 pages; by level: undergraduate 10 volumes, 4,500 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,300 pages; year 3: 3 volumes, 1,300 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,150 pages; research 25 volumes, 10,050 pages.
+Totals: 52 volumes, 21,750 pages; by level: undergraduate 10 volumes, 4,500 pages (year 1: 2 volumes, 1,050 pages; year 2: 3 volumes, 1,300 pages; year 3: 3 volumes, 1,300 pages; year 4: 2 volumes, 850 pages); graduate 17 volumes, 7,200 pages; research 25 volumes, 10,050 pages.
 
 ## Undergraduate
 
@@ -313,7 +313,7 @@ title: Elliptic Equations
 slug: elliptic-equations
 level: graduate
 prereqs: [N9]
-pages: 450
+pages: 500
 msc: [35J, 35B, 46E]
 status: writing
 ```
@@ -1390,6 +1390,7 @@ Classes 39, 40 and 44 are the thinnest. Class 39 has two chapters in N25 (linear
 - **Prerequisites.** N1 takes [F1] (05_year_one.md), so N3 drops F1, which is now redundant, and takes [N1]. N6 takes [N2, G1] in place of [G1], because Lebesgue measure in ℝ^n uses the change of variables of N2. N20 takes [N11, G4] in place of [N17, G4], so that geometric measure theory does not wait for the calculus of variations. The last step of its milestone uses the theorem of De Giorgi, Nash and Moser and the estimates of Schauder, which are in N11. All other old prerequisites stay.
 - **N3.** The chapters change. N1 now holds the Riemann integral, uniform convergence and power series, and N2 holds the inverse and implicit function theorems in ℝ^n, so N3 works in metric and normed spaces and ends with Stone-Weierstrass and Arzelà-Ascoli. Lebesgue's criterion for Riemann integrability has its home in N3, chapter 12, as 05_year_one.md requires.
 - **N5.** The chapters are reordered so that the Riemann mapping theorem is the milestone.
+- **N11.** The budget goes from 450 to 500 pages (2026-12-23, [59_n11.md](../59_n11.md), Section 1.3).
 - **N18.** Retitled from Evolution Equations to Nonlinear Dispersive and Wave Equations, and split. The linear theory, semigroups, Strichartz estimates and the first results on Navier-Stokes go to the new graduate volume N22 Evolution Equations. Fluid equations go to N30 Mathematical Fluid Dynamics and kinetic equations to N31 Kinetic Theory. N18 keeps the code and is now research, with prerequisite [N22].
 - **Moved chapters.** The old N13 chapter on harmonic analysis on groups moves to the new N26 Abstract Harmonic Analysis. The old N17 chapter on the minimal surface equation moves to N20 (chapter 11) and N34; N17 gets a chapter on Hamilton-Jacobi equations and viscosity solutions in its place.
 - **New graduate volumes.** N22 Evolution Equations; N23 Special Functions, Asymptotics and Approximation (classes 33, 40, 41, 44); N24 Integral Equations (45, 47); N25 Differential and Difference Equations in the Complex Domain (34, 39); N26 Abstract Harmonic Analysis (43); N27 Smooth Dynamical Systems; N28 Index Theory (58); N29 Geometric Function Theory (30, 31).

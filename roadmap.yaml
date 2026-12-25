@@ -902,7 +902,7 @@ volumes:
     slug: elliptic-equations
     shelf: N
     level: graduate
-    budget: 450
+    budget: 500
     prerequisites: [N9]
     msc: ["35J", "35B", "46E"]
     status: writing
@@ -1378,7 +1378,7 @@ volumes:
     shelf: G
     level: graduate
     budget: 400
-    prerequisites: [G5, G8]
+    prerequisites: [G8]
     msc: ["55R", "57R", "19L"]
     status: planned
   - code: G12
