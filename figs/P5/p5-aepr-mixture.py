@@ -45,14 +45,15 @@ def thin(path):
     return [*keep, path[-1]]
 
 
-ALT = ("Sixteen thin lines over the axis from n = 10 to n = 2000. At the left they are spread between 0.2 and 1.1. One "
-       "group soon runs along the height 1. The other group comes closer and closer to the height 0.469. A dashed "
-       "horizontal line at 0.734 lies between the groups, and at the right no line is near it.")
+ALT = ("Sixteen thin lines over the axis from n = 10 to n = 2000. The lines of one group lie on each other. They "
+       "fall from 1.1 and soon run along the height 1. The lines of the other group are spread between 0.2 and 1 at "
+       "the left, and they come closer and closer to the height 0.469. A dashed horizontal line at 0.734 lies between "
+       "the groups, and at the right no line is near it.")
 
 
 @figure("p5-aepr-mixture", size=(FULL, 2.4), aspect="auto", alt=ALT)
 def mixture(c):
-    c.axes(0, 2000, 0, 1.15, xlabel="n", ylabel="", xticks=[500, 1000, 1500, 2000], yticks=[0.469, 0.734, 1],
+    c.axes(0, 2080, 0, 1.15, xlabel="n", ylabel="", xticks=[500, 1000, 1500, 2000], yticks=[0.469, 0.734, 1],
            over=0.05)
     for coin, path in PATHS:
         c.curve(thin(path), color="accent" if coin == 0.1 else "ink", width=0.5)

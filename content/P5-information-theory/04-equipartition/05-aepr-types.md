@@ -63,7 +63,7 @@ and $(1 - a)^n \bigl( \frac a{1 - a} \bigr)^{an} = a^{an} (1 - a)^{(1 - a)n} = 2
 The sum counts the words that differ from a given word in at most $an$ places. This set is called a ball, and Chapters 7 and 11 need its size. For $n = 1000$ and $a = 0.1$ the exact size is $2^{464.6}$, and the bound is $2^{469.0}$. The condition $a \le \frac12$ is needed: for $a = 1$ the sum is $2^n$ and the right side is $1$. In @fig:aepr-ball the exponents for $n = 20$, $100$ and $1000$ come close to $h(a)$ from below.
 
 ::: figure fig:aepr-ball {fig=p5-aepr-ball width=1.0}
-The exponent $\frac1n \log \sum_{k \le an} \binom nk$ of the size of a ball, for $n = 20$ (steps), $n = 100$ and $n = 1000$, against $a$. The upper curve is $h(a)$ for $a \le \frac12$. Beyond $\frac12$ a ball has more than half of all words, and its exponent stays near $1$.
+The exponent $\frac1n \log \sum_{k \le an} \binom nk$ of the size of a ball, for $n = 20$ (steps), $n = 100$ (thin curve) and $n = 1000$ (dashed), against $a$. The upper curve is $h(a)$ for $a \le \frac12$. Beyond $\frac12$ a ball has more than half of all words, and its exponent stays near $1$.
 :::
 
 ## One list for all sources

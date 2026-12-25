@@ -21,7 +21,7 @@ and each limit has the probability $\frac12$.
 @fig:aepr-mixture shows some paths. They split into two groups, and no path runs to the entropy rate.
 
 ::: figure fig:aepr-mixture {fig=p5-aepr-mixture width=1.0}
-Sixteen sequences from the mixture of the coins $0.1$ and $0.5$. Each line shows $\frac1n \log \frac1{p(X^n)}$. The paths with the first coin tend to $0.469$, and those with the second coin tend to $1$. The dashed line is the entropy rate $0.734$.
+Sixteen sequences from the mixture of the coins $0.1$ and $0.5$. Each line shows $\frac1n \log \frac1{p(X^n)}$. The paths with the first coin tend to $0.469$, and those with the second coin tend to $1$ and look like one line. The dashed line is the entropy rate $0.734$.
 :::
 
 For storage this source is bad news. An error below $\frac12$ needs about $n$ bits for $n$ letters, since the list must serve the fair coin too. The rate $0.734$ is the right number only for the mean length of a code, which Chapter 5 studies.

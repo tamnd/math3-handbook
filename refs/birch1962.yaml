@@ -1,0 +1,12 @@
+key: birch1962
+type: article
+authors: [John J. Birch]
+title: Approximations for the entropy for functions of Markov chains
+journal: The Annals of Mathematical Statistics
+volume: 33
+number: 3
+year: 1962
+pages: 930-938
+doi: 10.1214/aoms/1177704462
+open: true
+note: Bounds the entropy rate of a function of a finite Markov chain from both sides, and shows that the bounds meet at an exponential speed.

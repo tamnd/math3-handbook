@@ -34,6 +34,6 @@ ALT = ("Two panels with the number of ones from 0 to 1000 on the horizontal axis
 def typical(a, b):
     for c, law, words in ((a, WORDS, "each word counts the same"), (b, COIN, "each word with its probability")):
         c.region([(85, 0), (85, 0.048), (115, 0.048), (115, 0)], color="accent", k=0.7)
-        c.axes(0, 1000, 0, 0.048, xlabel="", ylabel="", xticks=[100, 500, 1000], yticks=[0.02, 0.04], over=0.0025)
+        c.axes(0, 1060, 0, 0.048, xlabel="", ylabel="", xticks=[100, 500, 1000], yticks=[0.02, 0.04], over=0.0025)
         c.curve(hill(law), color="ink", width=1.0)
         c.caption = words

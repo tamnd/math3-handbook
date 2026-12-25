@@ -45,7 +45,7 @@ ALT = ("Twenty thin lines over the axis from n = 10 to n = 2000. At the left the
 
 @figure("p5-aepr-paths", size=(FULL, 2.4), aspect="auto", alt=ALT)
 def paths(c):
-    c.axes(0, 2000, 0, TOP, xlabel="n", ylabel="", xticks=[500, 1000, 1500, 2000], yticks=[0.469, 1], over=0.05,
+    c.axes(0, 2080, 0, TOP, xlabel="n", ylabel="", xticks=[500, 1000, 1500, 2000], yticks=[0.469, 1], over=0.05,
            origin=(0, 0))
     for i, path in enumerate(PATHS):
         c.curve(thin(path), color="accent" if i % 2 else "muted", width=0.5)

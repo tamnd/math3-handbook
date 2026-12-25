@@ -29,8 +29,8 @@ assert E[20][10] > 0.95 and all(E[n][n] == 1 for n in E)
 STEPS = [(r / 20 + s, E[20][r]) for r in range(20) for s in (0, 0.05)] + [(1, 1)]
 
 ALT = ("A graph with a from 0 to 1 on the horizontal axis and the exponent from 0 to 1 on the vertical one. The upper "
-       "curve is h(a), which rises from 0 to 1 at a = 0.5 and ends there. A curve for n = 1000 lies just below it, and "
-       "a curve for n = 100 is a little lower. The steps for n = 20 are the lowest. To the right of 0.5 the curves "
+       "curve is h(a), which rises from 0 to 1 at a = 0.5 and ends there. A dashed curve for n = 1000 lies just below "
+       "it, and a curve for n = 100 is a little lower. The steps for n = 20 are the lowest. To the right of 0.5 the curves "
        "stay close to the height 1.")
 
 

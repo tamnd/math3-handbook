@@ -44,5 +44,5 @@ def rate(c):
            origin=(0, 0.5), over=0.012, zero="")
     c.segment((0, RATE), (20.5, RATE), color="ink", width=0.7, dash="dashed")
     for n in range(1, LAST + 1):
+        c.point((n, MEAN[n - 1]), color="ink", hollow=True, r=3.4 if n == 1 else 2.2)
         c.point((n, NEXT[n - 1]), color="accent", r=1.7)
-        c.point((n, MEAN[n - 1]), color="ink", hollow=True, r=3.2 if n == 1 else 2.2)
