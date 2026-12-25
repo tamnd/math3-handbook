@@ -4919,6 +4919,10 @@ Words that need a choice:
 | zone; block; full, empty, free; excess; carry | vùng; khối; đầy, rỗng, còn trống; độ dư; phép nhớ |
 | path (of a nondeterministic run); tree of runs; choice word | nhánh; cây các lần chạy; từ lựa chọn |
 | crossing sequence; border (between two cells) | dãy vượt qua; ranh giới |
+| snapshot (of a machine); guess step; carry (the digit) | ảnh tức thời; bước đoán; số nhớ |
+| padding function; decoder; marker; chain (of words) | hàm chèn; hàm giải mã; dấu mốc; xích |
+| label (of an assignment); leftmost; pruning | nhãn; ngoài cùng bên trái; phép tỉa |
+| search problem; solver; solution (of a search problem) | bài toán tìm kiếm; bộ giải; nghiệm. Lời giải is the solution of an exercise |
 
 Terms that the plan homes, by chapter:
 
