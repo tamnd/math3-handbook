@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-McEliece proposed his scheme from Goppa codes in 1978, and his sample code already had length 1024 [@mceliece1978]. Fujisaki and Okamoto gave their transform in 1999; the journal version appeared in 2013 [@fujisakiokamoto2013]. Hofheinz, Hövelmanns and Kiltz split it into two steps with exact bounds that allow decryption failures, [@hhk2017]. FIPS 203 cites both papers for the transform inside ML-KEM [@fips203].
+McEliece proposed his scheme from Goppa codes in 1978, and his sample code already had length 1024 [@mceliece1978]. Fujisaki and Okamoto gave their transform in 1999; the journal version appeared in 2013 [@fujisakiokamoto2013]. Hofheinz, Hövelmanns and Kiltz split it into two steps with exact bounds that allow decryption failures [@hhk2017]. FIPS 203 cites both papers for the transform inside ML-KEM [@fips203].
 
 Lyubashevsky introduced signatures with aborts in 2009, with uniform boxes as in @thm:pqcs-aborts [@lyubashevsky2009]. In 2012 he gave the form with normal laws [@lyubashevsky2012]. FIPS 204 cites both papers as the source of its construction [@fips204].
 
