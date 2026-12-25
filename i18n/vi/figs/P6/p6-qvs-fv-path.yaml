@@ -1,2 +1,3 @@
 # The labels of figs/P6/p6-qvs-fv-path.py in Vietnamese.
-alt: 'Hai khung với thời gian từ 0 đến 1. Trái: một quỹ đạo Brown gồ ghề cắt qua 0. Phải: một đường cong trơn nét liền A đi lên khi quỹ đạo bên trái ở trên 0 và đi xuống khi nó ở dưới 0, và một đường cong nét đứt V bắt đầu cùng A tại 0, luôn đi lên và ở phía trên đường nét liền.'
+alt:
+  p6-qvs-fv-path: "Hai khung với thời gian từ 0 đến 1. Trái: một quỹ đạo Brown gồ ghề cắt qua 0. Phải: một đường cong trơn nét liền A đi lên khi quỹ đạo bên trái ở trên 0 và đi xuống khi nó ở dưới 0, và một đường cong nét đứt V bắt đầu cùng A tại 0, luôn đi lên và ở phía trên đường nét liền."

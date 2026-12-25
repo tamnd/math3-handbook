@@ -1,2 +1,3 @@
 # The labels of figs/P6/p6-qvs-sums.py in Vietnamese.
-alt: 'Hai khung với log2 của n từ 0 đến 12 trên trục ngang, được ghi 1, 16, 256 và 4096. Trái: các chấm cho tổng bình phương, dao động khi n nhỏ rồi ổn định ở một đường ngang nét đứt tại 1. Phải: các chấm cho tổng giá trị tuyệt đối của các số gia trên thang lôgarit, đi lên dọc theo một đường thẳng nét đứt, là đường cong sqrt(2n/pi).'
+alt:
+  p6-qvs-sums: "Hai khung với log2 của n từ 0 đến 12 trên trục ngang, được ghi 1, 16, 256 và 4096. Trái: các chấm cho tổng bình phương, dao động khi n nhỏ rồi ổn định ở một đường ngang nét đứt tại 1. Phải: các chấm cho tổng giá trị tuyệt đối của các số gia trên thang lôgarit, đi lên dọc theo một đường thẳng nét đứt, là đường cong sqrt(2n/pi)."

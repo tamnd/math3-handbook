@@ -1,2 +1,3 @@
 # The labels of figs/P6/p6-qvs-partition.py in Vietnamese.
-alt: 'Một quỹ đạo gồ ghề bắt đầu ở độ cao 0 tại thời điểm 0 và kết thúc tại thời điểm 1. Tám vạch ngắn thẳng đứng nằm tại các thời điểm 1/8, 2/8, cho đến 1; mỗi vạch đi từ độ cao của quỹ đạo tại thời điểm liền trước đến độ cao tại thời điểm của chính nó. Một đường gấp khúc nét đứt nối chín điểm của quỹ đạo tại các thời điểm 0, 1/8, cho đến 1.'
+alt:
+  p6-qvs-partition: "Một quỹ đạo gồ ghề bắt đầu ở độ cao 0 tại thời điểm 0 và kết thúc tại thời điểm 1. Tám vạch ngắn thẳng đứng nằm tại các thời điểm 1/8, 2/8, cho đến 1; mỗi vạch đi từ độ cao của quỹ đạo tại thời điểm liền trước đến độ cao tại thời điểm của chính nó. Một đường gấp khúc nét đứt nối chín điểm của quỹ đạo tại các thời điểm 0, 1/8, cho đến 1."
