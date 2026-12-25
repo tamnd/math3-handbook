@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.1pt" height="79.27pt" viewBox="0 0 342.1 79.27">
-<!-- figure c9-owfn-stretch from figs/C9/c9-owfn-stretch.py, function chain; no label -->
-<metadata id="m3-figure">{"name": "c9-owfn-stretch", "source": "figs/C9/c9-owfn-stretch.py", "function": "chain", "labels": [], "sha256": "0933a6fea9c373bb1ba721185b0324cf955b8aac9a1f939b642ad36682c034fe", "alt": "Four boxes marked G in a row. The seed s, also called s0, enters the first box. Each box sends a new state s1, s2, s3, s4 to the right and one output bit z1, z2, z3, z4 down."}</metadata>
+<!-- figure c9-owfn-stretch from figs/C9/c9-owfn-stretch.py, function chain; fig:owfn-stretch -->
+<metadata id="m3-figure">{"name": "c9-owfn-stretch", "source": "figs/C9/c9-owfn-stretch.py", "function": "chain", "labels": ["fig:owfn-stretch"], "sha256": "0933a6fea9c373bb1ba721185b0324cf955b8aac9a1f939b642ad36682c034fe", "alt": "Four boxes marked G in a row. The seed s, also called s0, enters the first box. Each box sends a new state s1, s2, s3, s4 to the right and one output bit z1, z2, z3, z4 down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

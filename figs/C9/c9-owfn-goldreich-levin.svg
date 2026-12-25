@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.1pt" height="82.87pt" viewBox="0 0 342.1 82.87">
-<!-- figure c9-owfn-goldreich-levin from figs/C9/c9-owfn-goldreich-levin.py, function grid; no label -->
-<metadata id="m3-figure">{"name": "c9-owfn-goldreich-levin", "source": "figs/C9/c9-owfn-goldreich-levin.py", "function": "grid", "labels": [], "sha256": "3bc9c52463e322705d91913ff53ec995c8a1f3120b5571d4b2dede452e076785", "alt": "A grid of 63 squares in three rows of 21, one square for each nonempty set J of the six samples. 48 squares are shaded and hold the vote 1, the right value of the bit. 15 squares are white and hold the vote 0. The majority is 1."}</metadata>
+<!-- figure c9-owfn-goldreich-levin from figs/C9/c9-owfn-goldreich-levin.py, function grid; fig:owfn-goldreich-levin -->
+<metadata id="m3-figure">{"name": "c9-owfn-goldreich-levin", "source": "figs/C9/c9-owfn-goldreich-levin.py", "function": "grid", "labels": ["fig:owfn-goldreich-levin"], "sha256": "3bc9c52463e322705d91913ff53ec995c8a1f3120b5571d4b2dede452e076785", "alt": "A grid of 63 squares in three rows of 21, one square for each nonempty set J of the six samples. 48 squares are shaded and hold the vote 1, the right value of the bit. 15 squares are white and hold the vote 0. The majority is 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

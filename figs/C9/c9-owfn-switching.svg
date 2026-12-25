@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.33pt" height="164.39pt" viewBox="0 0 318.33 164.39">
-<!-- figure c9-owfn-switching from figs/C9/c9-owfn-switching.py, function advantage; no label -->
-<metadata id="m3-figure">{"name": "c9-owfn-switching", "source": "figs/C9/c9-owfn-switching.py", "function": "advantage", "labels": [], "sha256": "f3c901582192653c5041d19b81af110b6a3e14168fd94dcfe3d5e8b73f04f6f0", "alt": "Two curves over the base 2 logarithm of the number q of queries, from 0 to 72, with the base 2 logarithm of the advantage from minus 80 to 0. Both rise with slope 2 and bend flat at 0. The solid curve for 64 bits reaches 0 near q equal to 2 to the 32. The dashed curve for 128 bits is at minus 65 there, at minus 33 for 2 to the 48, and reaches 0 near 2 to the 64."}</metadata>
+<!-- figure c9-owfn-switching from figs/C9/c9-owfn-switching.py, function advantage; fig:owfn-switching -->
+<metadata id="m3-figure">{"name": "c9-owfn-switching", "source": "figs/C9/c9-owfn-switching.py", "function": "advantage", "labels": ["fig:owfn-switching"], "sha256": "f3c901582192653c5041d19b81af110b6a3e14168fd94dcfe3d5e8b73f04f6f0", "alt": "Two curves over the base 2 logarithm of the number q of queries, from 0 to 72, with the base 2 logarithm of the advantage from minus 80 to 0. Both rise with slope 2 and bend flat at 0. The solid curve for 64 bits reaches 0 near q equal to 2 to the 32. The dashed curve for 128 bits is at minus 65 there, at minus 33 for 2 to the 48, and reaches 0 near 2 to the 64."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

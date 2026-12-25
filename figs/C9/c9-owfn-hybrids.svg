@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.3pt" height="162.07pt" viewBox="0 0 313.3 162.07">
-<!-- figure c9-owfn-hybrids from figs/C9/c9-owfn-hybrids.py, function hybrids; no label -->
-<metadata id="m3-figure">{"name": "c9-owfn-hybrids", "source": "figs/C9/c9-owfn-hybrids.py", "function": "hybrids", "labels": [], "sha256": "673bd47c44be09d35a7d4e8853945543d6d33a7a97d525db6e9526dfdbd49a51", "alt": "Six rows H0 to H5 of five cells. In row number i the first i cells are shaded and hold bits z of the generator, and the other cells are white and hold fair bits u. A thick frame marks the third cell in the rows H2 and H3, the only place where these two rows differ. To the left of it stands the prefix that the predictor sees."}</metadata>
+<!-- figure c9-owfn-hybrids from figs/C9/c9-owfn-hybrids.py, function hybrids; fig:owfn-hybrids -->
+<metadata id="m3-figure">{"name": "c9-owfn-hybrids", "source": "figs/C9/c9-owfn-hybrids.py", "function": "hybrids", "labels": ["fig:owfn-hybrids"], "sha256": "673bd47c44be09d35a7d4e8853945543d6d33a7a97d525db6e9526dfdbd49a51", "alt": "Six rows H0 to H5 of five cells. In row number i the first i cells are shaded and hold bits z of the generator, and the other cells are white and hold fair bits u. A thick frame marks the third cell in the rows H2 and H3, the only place where these two rows differ. To the left of it stands the prefix that the predictor sees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

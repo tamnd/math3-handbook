@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.01pt" height="157.23pt" viewBox="0 0 318.01 157.23">
-<!-- figure c9-owfn-one-way from figs/C9/c9-owfn-one-way.py, function cost; no label -->
-<metadata id="m3-figure">{"name": "c9-owfn-one-way", "source": "figs/C9/c9-owfn-one-way.py", "function": "cost", "labels": [], "sha256": "556e28fc646da825c1a859957b4fb37fbaf1585866cfe76d449bac54b1890d33", "alt": "Two curves over the number of bits of N from 128 to 4096, with the base 2 logarithm of the cost on the vertical axis. The solid curve for squaring stays between 15 and 25. The dashed curve for square roots, by the number field sieve, rises from about 34 to 156 and passes 86.8 at 1024 bits and 116.9 at 2048 bits."}</metadata>
+<!-- figure c9-owfn-one-way from figs/C9/c9-owfn-one-way.py, function cost; fig:owfn-one-way -->
+<metadata id="m3-figure">{"name": "c9-owfn-one-way", "source": "figs/C9/c9-owfn-one-way.py", "function": "cost", "labels": ["fig:owfn-one-way"], "sha256": "556e28fc646da825c1a859957b4fb37fbaf1585866cfe76d449bac54b1890d33", "alt": "Two curves over the number of bits of N from 128 to 4096, with the base 2 logarithm of the cost on the vertical axis. The solid curve for squaring stays between 15 and 25. The dashed curve for square roots, by the number field sieve, rises from about 34 to 156 and passes 86.8 at 1024 bits and 116.9 at 2048 bits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

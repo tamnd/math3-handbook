@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.5pt" height="140.47pt" viewBox="0 0 356.5 140.47">
-<!-- figure c9-owfn-feistel from figs/C9/c9-owfn-feistel.py, function ladder; no label -->
-<metadata id="m3-figure">{"name": "c9-owfn-feistel", "source": "figs/C9/c9-owfn-feistel.py", "function": "ladder", "labels": [], "sha256": "a274505431444b5e172c5acca0ab59b24bc00506c9088ebf9d490696a4c048ac", "alt": "Two horizontal rails, L above and R below. The box f1 takes R from the lower rail and adds its value to the upper rail, which then carries X. The box f2 takes X and adds its value to the lower rail, which then carries Y. The box f3 takes Y and adds its value to the upper rail, which then carries Z. Under the drawing stands that two equal values of X or two equal values of Y are the bad event."}</metadata>
+<!-- figure c9-owfn-feistel from figs/C9/c9-owfn-feistel.py, function ladder; fig:owfn-feistel -->
+<metadata id="m3-figure">{"name": "c9-owfn-feistel", "source": "figs/C9/c9-owfn-feistel.py", "function": "ladder", "labels": ["fig:owfn-feistel"], "sha256": "a274505431444b5e172c5acca0ab59b24bc00506c9088ebf9d490696a4c048ac", "alt": "Two horizontal rails, L above and R below. The box f1 takes R from the lower rail and adds its value to the upper rail, which then carries X. The box f2 takes X and adds its value to the lower rail, which then carries Y. The box f3 takes Y and adds its value to the upper rail, which then carries Z. Under the drawing stands that two equal values of X or two equal values of Y are the bad event."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

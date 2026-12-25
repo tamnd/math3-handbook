@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229pt" height="190.87pt" viewBox="0 0 229 190.87">
-<!-- figure c9-owfn-bbs from figs/C9/c9-owfn-bbs.py, function ring; no label -->
-<metadata id="m3-figure">{"name": "c9-owfn-bbs", "source": "figs/C9/c9-owfn-bbs.py", "function": "ring", "labels": [], "sha256": "a6abab77ecbdef84e7614efc30a953e479cc85bdf1353edda6af75b491d7886c", "alt": "Twelve circles on a ring, joined by arrows clockwise from the top: 4, 16, 47, 119, 158, 93, 80, 130, 180, 5, 25, 207, and back to 4. The odd states are shaded. The low bit of each state stands outside the ring; from the top they are 0 0 1 1 0 1 0 0 0 1 1 1."}</metadata>
+<!-- figure c9-owfn-bbs from figs/C9/c9-owfn-bbs.py, function ring; fig:owfn-bbs -->
+<metadata id="m3-figure">{"name": "c9-owfn-bbs", "source": "figs/C9/c9-owfn-bbs.py", "function": "ring", "labels": ["fig:owfn-bbs"], "sha256": "a6abab77ecbdef84e7614efc30a953e479cc85bdf1353edda6af75b491d7886c", "alt": "Twelve circles on a ring, joined by arrows clockwise from the top: 4, 16, 47, 119, 158, 93, 80, 130, 180, 5, 25, 207, and back to 4. The odd states are shaded. The low bit of each state stands outside the ring; from the top they are 0 0 1 1 0 1 0 0 0 1 1 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

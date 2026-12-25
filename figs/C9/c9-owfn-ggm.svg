@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.1pt" height="169.27pt" viewBox="0 0 342.1 169.27">
-<!-- figure c9-owfn-ggm from figs/C9/c9-owfn-ggm.py, function tree; no label -->
-<metadata id="m3-figure">{"name": "c9-owfn-ggm", "source": "figs/C9/c9-owfn-ggm.py", "function": "tree", "labels": [], "sha256": "6d9029ba657346a37667cafb749d5a321b6a37fe1136a5ee5037de56d8a8077a", "alt": "A binary tree with the key 2a at the root. The labels are 68 and 48 on level one, aa, a9, 44 and bd on level two, and bc, ee, 9e, 8e, 3f, 39, 68 and 32 at the leaves, under which stand the inputs 000 to 111. The thick path of the input 101 goes right, left, right through 48 and 44 to the leaf 39."}</metadata>
+<!-- figure c9-owfn-ggm from figs/C9/c9-owfn-ggm.py, function tree; fig:owfn-ggm -->
+<metadata id="m3-figure">{"name": "c9-owfn-ggm", "source": "figs/C9/c9-owfn-ggm.py", "function": "tree", "labels": ["fig:owfn-ggm"], "sha256": "6d9029ba657346a37667cafb749d5a321b6a37fe1136a5ee5037de56d8a8077a", "alt": "A binary tree with the key 2a at the root. The labels are 68 and 48 on level one, aa, a9, 44 and bd on level two, and bc, ee, 9e, 8e, 3f, 39, 68 and 32 at the leaves, under which stand the inputs 000 to 111. The thick path of the input 101 goes right, left, right through 48 and 44 to the leaf 39."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

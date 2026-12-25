@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
-<!-- figure c9-owfn-map from figs/C9/c9-owfn-map.py, function graph; no label -->
-<metadata id="m3-figure">{"name": "c9-owfn-map", "source": "figs/C9/c9-owfn-map.py", "function": "graph", "labels": [], "sha256": "50580ac8bd2d4c6f53304003467d9528b9f3bc9628ede74d75f65d9171769ebd", "alt": "Four boxes in a row: one-way function, secure generator, pseudorandom function, pseudorandom permutation. Arrows run between neighbours in both directions. The arrow from one-way function to secure generator is dashed, since it is stated without proof. A box for one-way permutation stands above, with arrows down to the first two boxes and none back."}</metadata>
+<!-- figure c9-owfn-map from figs/C9/c9-owfn-map.py, function graph; fig:owfn-map -->
+<metadata id="m3-figure">{"name": "c9-owfn-map", "source": "figs/C9/c9-owfn-map.py", "function": "graph", "labels": ["fig:owfn-map"], "sha256": "50580ac8bd2d4c6f53304003467d9528b9f3bc9628ede74d75f65d9171769ebd", "alt": "Four boxes in a row: one-way function, secure generator, pseudorandom function, pseudorandom permutation. Arrows run between neighbours in both directions. The arrow from one-way function to secure generator is dashed, since it is stated without proof. A box for one-way permutation stands above, with arrows down to the first two boxes and none back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

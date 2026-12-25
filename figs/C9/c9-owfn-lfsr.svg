@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="148.25pt" viewBox="0 0 378.1 148.25">
-<!-- figure c9-owfn-lfsr from figs/C9/c9-owfn-lfsr.py, function register; no label -->
-<metadata id="m3-figure">{"name": "c9-owfn-lfsr", "source": "figs/C9/c9-owfn-lfsr.py", "function": "register", "labels": [], "sha256": "98b665e306f526d1865f19aedce02c96bbeadc4e943cfe317b4c10f214c2c1cc", "alt": "Left: four cells in a row with the bits z k to z k plus 3. Wires from the first two cells meet in a plus sign, and the sum enters the row at the right end. Right: the first eight output bits 0 0 0 1 0 0 1 1 in four rows of five, each row moved by one place. The first four bits of a row are the coefficients of one equation, and the shaded fifth bit is its right side. The solution is c = 1, 1, 0, 0."}</metadata>
+<!-- figure c9-owfn-lfsr from figs/C9/c9-owfn-lfsr.py, function register; fig:owfn-lfsr -->
+<metadata id="m3-figure">{"name": "c9-owfn-lfsr", "source": "figs/C9/c9-owfn-lfsr.py", "function": "register", "labels": ["fig:owfn-lfsr"], "sha256": "98b665e306f526d1865f19aedce02c96bbeadc4e943cfe317b4c10f214c2c1cc", "alt": "Left: four cells in a row with the bits z k to z k plus 3. Wires from the first two cells meet in a plus sign, and the sum enters the row at the right end. Right: the first eight output bits 0 0 0 1 0 0 1 1 in four rows of five, each row moved by one place. The first four bits of a row are the coefficients of one equation, and the shaded fifth bit is its right side. The solution is c = 1, 1, 0, 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
