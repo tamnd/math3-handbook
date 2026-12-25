@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Newton và IRLS"
 source: content/C5-data-analysis/05-classification/05-clf-irls.md
-source_hash: "a1869f38"
+source_hash: "2d9ec241"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,13 +120,10 @@ Cộng cùng một vectơ vào mọi $\beta_k$ không làm thay đổi các xác
 $$ \ell(\beta_1, \dots, \beta_K) = \sum_{i=1}^n \Big( \eta_{i y_i} - \log \sum_{l=1}^K e^{\eta_{il}} \Big) $$
 chứa hàm [[log-sum-exp|log-sum-exp]] của C4. Với số hạng phạt, ta cực đại hóa $\ell_\lambda = \ell - \frac{\lambda}{2} \sum_k |\beta_k|^2$, như trong @eq:clf-ridge nhưng các hệ số chặn cũng bị phạt.
 
-::: proposition prop:clf-softmax-hessian (Ma trận Hesse của hàm log hợp lý đa thức)
+::: proposition prop:clf-softmax-hessian (Ma trận Hesse của hàm log hợp lý đa thức) {lean="none: thư viện này có gradient và tính lõm, nhưng chưa có việc công thức cho đúng các đạo hàm cấp hai"}
 Gradient của $\ell$ theo $\beta_k$ là $\sum_i (\mathbf{1}\{y_i = k\} - p_{ik}) \, x_i$. Khối $(k, l)$ của ma trận Hesse là
 $$ \frac{\partial^2 \ell}{\partial \beta_k \, \partial \beta_l^T} = -\sum_{i=1}^n p_{ik} (\delta_{kl} - p_{il}) \, x_i x_i^T . $$
 Ma trận Hesse nửa xác định âm, nên $\ell$ lõm.
-:::
-
-::: lean prop:clf-softmax-hessian
 :::
 
 Chứng minh là @exr:clf-softmax-hessian. Với số hạng phạt, bước Newton giải một hệ tuyến tính với ma trận $H + \lambda I$, trong đó $-H$ là ma trận Hesse này.

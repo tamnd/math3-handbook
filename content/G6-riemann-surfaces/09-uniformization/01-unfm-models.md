@@ -6,7 +6,7 @@ The sphere $\mathbb{P}^1$, the plane $\mathbb{C}$ and the unit disc $\mathbb{D}$
 
 ## The models and their automorphisms
 
-::: proposition prop:unfm-models (The three models)
+::: proposition prop:unfm-models (The three models) {lean="none: Mathlib has no complex structure on the Riemann sphere, so the statements about it and part 3 are missing, and Lean does not show that the Cayley map is onto the disc"}
 1. $\mathbb{P}^1$, $\mathbb{C}$ and $\mathbb{D}$ are simply connected (@def:fgrp-simply-connected), and no two of them are biholomorphic.
 2. The upper half-plane $H = \{ \operatorname{Im} z > 0 \}$ is biholomorphic to $\mathbb{D}$ by $z \mapsto \frac{z - i}{z + i}$.
 3. Each automorphism of $\mathbb{P}^1$ has a fixed point. The automorphisms of $\mathbb{C}$ without a fixed point are the translations $z \mapsto z + b$ with $b \neq 0$.
@@ -16,9 +16,6 @@ The sphere $\mathbb{P}^1$, the plane $\mathbb{C}$ and the unit disc $\mathbb{D}$
 1. The sphere $S^2$ is simply connected by @prop:fgrp-sphere. The sets $\mathbb{C}$ and $\mathbb{D}$ are convex, so they are simply connected. Only $\mathbb{P}^1$ is compact. A holomorphic map $\mathbb{C} \to \mathbb{D}$ is a bounded entire function, so it is constant by Liouville's theorem (@thm:cif-liouville), and it is not biholomorphic.
 2. We have $|z - i| < |z + i|$ exactly when $z$ is closer to $i$ than to $-i$, that is, when $\operatorname{Im} z > 0$. The inverse is $w \mapsto i \frac{1 + w}{1 - w}$.
 3. We use @thm:rsurf-automorphisms. An automorphism of $\mathbb{P}^1$ is a Möbius map $\frac{az + b}{cz + d}$. If $c = 0$, it fixes $\infty$. If $c \neq 0$, the equation $c z^2 + (d - a) z - b = 0$ has a root in $\mathbb{C}$, and the root is a fixed point. An automorphism of $\mathbb{C}$ is $az + b$ with $a \neq 0$. If $a \neq 1$, it fixes $\frac{b}{1 - a}$.
-:::
-
-::: lean prop:unfm-models
 :::
 
 The plane and the disc are homeomorphic, for example by $z \mapsto z/(1 + |z|)$ from $\mathbb{C}$ onto $\mathbb{D}$. So topology does not tell them apart, but the complex structure does. The disc has bounded holomorphic functions that are not constant, and the plane has none. The automorphisms show the same difference. Those of $\mathbb{P}^1$, of $\mathbb{C}$ and of $H$ are given by $3$ complex numbers, $2$ complex numbers and $3$ real numbers.

@@ -1,7 +1,7 @@
 ---
 title: "Vành các số nguyên là một miền Dedekind"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/02-idfn-dedekind.md
-source_hash: "cee1d806"
+source_hash: "7f44e6bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Cũng theo định lý đó của A7, mỗi [[fractional-ideal|iđêan phân]] k
 $$ \mathfrak{a} = \prod_{\mathfrak{p}} \mathfrak{p}^{v_{\mathfrak{p}}(\mathfrak{a})} $$ {#eq:idfn-factorization}
 với các số mũ trong $\mathbb{Z}$, hầu hết đều bằng $0$. Với $\alpha \in K$, $\alpha \neq 0$, ta viết $v_{\mathfrak{p}}(\alpha)$ cho số mũ $v_{\mathfrak{p}}(\alpha\mathcal{O}_K)$. Chẳng hạn trong $\mathbb{Z}[\sqrt{-26}]$, @eq:idfn-27 cho $v_{\mathfrak{q}}(3) = 1$ và $v_{\mathfrak{q}}(\beta) = 3$ và $v_{\mathfrak{q}}(\beta') = 0$. Vậy $v_{\mathfrak{q}}(\beta/3) = 2$ và $v_{\mathfrak{q}'}(\beta/3) = -1$, và $\beta/3$ không phải là số nguyên.
 
-::: proposition prop:idfn-divides (Chứa là chia hết)
+::: proposition prop:idfn-divides (Chứa là chia hết) {lean="none: thư viện này chỉ có kết quả cho iđêan nguyên, chưa có cho iđêan phân"}
 Với các iđêan phân khác không $\mathfrak{a}$ và $\mathfrak{b}$ của $\mathcal{O}_K$, các điều sau tương đương:
 
 1. $\mathfrak{a} \subseteq \mathfrak{b}$;

@@ -58,6 +58,9 @@ theorem deriv_zero_of_isLocalMin (f : ℝ → ℝ) (a : ℝ) (h : IsLocalMin f a
 ```
 :::
 
+::: lean exr:kkt-lean-fermat
+:::
+
 ::: exercise exr:kkt-variational-proof {level=3}
 Prove part 1 of @thm:kkt-variational. Take $d \in T_S(x^*)$ with $x_k = x^* + t_k d_k \in S$, and expand $f(x_k) - f(x^*) \ge 0$ to the first order.
 :::

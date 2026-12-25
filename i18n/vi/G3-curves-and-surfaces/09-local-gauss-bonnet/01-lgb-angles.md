@@ -1,7 +1,7 @@
 ---
 title: Góc dọc theo một đường cong
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/01-lgb-angles.md
-source_hash: "5ab5f153"
+source_hash: "f8a527a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Hàm $\psi$ khả vi, vì nó là tích phân của $w_1 w_2' - w_2 w_1'$ với 
 Hệ khung $\mathbf{e}_1$, $\mathbf{e}_2$ (các mũi tên đậm) của bản đồ $\mathbf{x}(u, v) = (u, v, \frac14(u^2 - v^2))$ tại bốn điểm của một đường cong, và một trường đơn vị $\mathbf{w}$ dọc theo đường cong (các mũi tên màu). Tại mỗi điểm, $\psi$ là góc từ $\mathbf{e}_1$ đến $\mathbf{w}$ trong mặt phẳng tiếp xúc.
 :::
 
-::: lemma lem:lgb-frame (Bổ đề hệ khung)
+::: lemma lem:lgb-frame (Bổ đề hệ khung) {lean="none: thư viện này chỉ có phần 1 tại một điểm, chưa có phần 2 với độ cong"}
 Cho $\mathbf{x} \colon U \to S$ là một bản đồ dương với hệ khung @eq:lgb-frame và các hàm $a$ và $b$ của @eq:lgb-connection.
 
 1. Cho $\boldsymbol{\alpha}(t) = \mathbf{x}(u(t), v(t))$ là một đường cong khả vi, $\mathbf{w}$ là một trường tiếp xúc đơn vị khả vi dọc theo nó và $\psi$ là một góc của $\mathbf{w}$ so với $\mathbf{e}_1$. Khi đó
@@ -55,9 +55,6 @@ $$ b_u - a_v = (\mathbf{e}_1 \cdot \mathbf{N}_v)(\mathbf{e}_2 \cdot \mathbf{N}_u
 Ma trận này là ma trận của ánh xạ tuyến tính $(\xi, \eta) \mapsto d\mathbf{N}(\xi\mathbf{x}_u + \eta\mathbf{x}_v)$ trong cơ sở $\mathbf{e}_1$, $\mathbf{e}_2$. Nó là tích $AB$ của ma trận $A$ của $d\mathbf{N}_{\mathbf{p}}$ trong cơ sở này và ma trận $B$ có các cột là $\mathbf{x}_u$ và $\mathbf{x}_v$ trong cơ sở này. Bây giờ $\det A = \det(-W_{\mathbf{p}}) = K$ theo @def:gcv-gauss-curvature, và
 $$ \det B = (\mathbf{x}_u \cdot \mathbf{e}_1)(\mathbf{x}_v \cdot \mathbf{e}_2) - (\mathbf{x}_v \cdot \mathbf{e}_1)(\mathbf{x}_u \cdot \mathbf{e}_2) = (\mathbf{x}_u \times \mathbf{x}_v) \cdot (\mathbf{e}_1 \times \mathbf{e}_2) = \sqrt{EG - F^2} , $$
 vì $\mathbf{e}_1 \times \mathbf{e}_2 = \mathbf{N}$ và bản đồ là dương.
-:::
-
-::: lean lem:lgb-frame
 :::
 
 Theo @eq:lgb-ab vế trái của @eq:lgb-frame-curvature chỉ phụ thuộc vào $E$, $F$ và $G$. Vậy bổ đề cho một chứng minh thứ hai rằng $K$ chỉ phụ thuộc vào dạng cơ bản thứ nhất, tức Theorema Egregium của Chương 7. Với tọa độ đẳng nhiệt, khi $E = G = \lambda^2$ và $F = 0$, @eq:lgb-ab cho $a = -\lambda_v/\lambda$ và $b = \lambda_u/\lambda$, và @eq:lgb-frame-curvature trở thành

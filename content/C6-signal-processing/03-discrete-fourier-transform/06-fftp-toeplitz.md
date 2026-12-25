@@ -14,13 +14,10 @@ The rows and columns of an $N \times N$ matrix are numbered from $0$ to $N - 1$.
 A Toeplitz matrix is constant along each diagonal. In a circulant matrix each column is the column before it, moved down by one place around the circle. For $N = 3$:
 $$ T = \begin{pmatrix} t[0] & t[-1] & t[-2] \\ t[1] & t[0] & t[-1] \\ t[2] & t[1] & t[0] \end{pmatrix} , \qquad C = \begin{pmatrix} c[0] & c[2] & c[1] \\ c[1] & c[0] & c[2] \\ c[2] & c[1] & c[0] \end{pmatrix} . $$
 
-::: proposition prop:fftp-toeplitz-product (Products with Toeplitz matrices)
+::: proposition prop:fftp-toeplitz-product (Products with Toeplitz matrices) {lean="none: this library has only part (a) on circulant matrices, not the product with a Toeplitz matrix"}
 (a) A circulant matrix with the first column $c$ satisfies $Cx = c \circledast x$. For each $k$ the vector with the entries $e^{2\pi i jk/N}$, $0 \le j < N$, is an eigenvector of $C$, and the eigenvalue is the entry $k$ of the transform of $c$.
 
 (b) Let $T$ be a Toeplitz matrix with the entries $t[j - k]$, and let $L \ge 2N - 1$. Put $c[n] = t[n]$ and $c[L - n] = t[-n]$ in the places $0 \le n < N$ and $1 \le n < N$, and $0$ in the others. Then $T$ is the upper left $N \times N$ block of the circulant matrix of $c$, and $Tx$ consists of the first $N$ entries of $c \circledast (x, 0)$.
-:::
-
-::: lean prop:fftp-toeplitz-product
 :::
 
 The proof is @exr:fftp-toeplitz-product, and (a) is also a case of @prop:fagr-circulant. So the product $Cx$ costs two transforms if the eigenvalues are stored, and so does the solution of $Cz = r$: divide by the eigenvalues instead of multiplying. For $Tx$ we take a power of 2 with $L \ge 2N - 1$. One product costs of the order of $N \log N$ operations, and we never store the matrix.

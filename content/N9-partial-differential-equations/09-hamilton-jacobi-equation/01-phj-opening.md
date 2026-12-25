@@ -6,7 +6,7 @@ Let $K \subset \mathbb{R}^n$ be a nonempty closed set. The fire that starts on $
 $$ d_K(x) = \min_{y \in K} |x - y| , $$ {#eq:phj-distance}
 the distance from $x$ to $K$. The minimum exists, since only the points of $K$ in a closed ball around $x$ matter. What equation does this function satisfy?
 
-::: proposition prop:phj-distance (The equation of the distance)
+::: proposition prop:phj-distance (The equation of the distance) {lean="none: this library has only that the distance is Lipschitz, not that its gradient has length `1`"}
 The function $d_K$ is Lipschitz with the constant $1$. If $x \notin K$ and $d_K$ is differentiable at $x$, then $|\nabla d_K(x)| = 1$. In this case exactly one point $y \in K$ is nearest to $x$, and $\nabla d_K(x) = \frac{x - y}{|x - y|}$.
 :::
 
@@ -14,9 +14,6 @@ The function $d_K$ is Lipschitz with the constant $1$. If $x \notin K$ and $d_K$
 The Lipschitz bound is @prop:ms-distance-to-set-lipschitz. It gives $|\nabla d_K(x)| \le 1$ at each point of differentiability.
 
 Let $y$ be a nearest point, let $r = |x - y| = d_K(x) > 0$ and $e = \frac{x - y}{r}$. For $0 < h < r$ the point $x - he$ has the distance $r - h$ from $y$, so $d_K(x - he) \le r - h$. Hence $d_K(x) - d_K(x - he) \ge h$, and division by $h$ and $h \to 0$ give $\nabla d_K(x) \cdot e \ge 1$. By the inequality of Cauchy and Schwarz, $|\nabla d_K(x)| \ge 1$, so it is $1$, and equality in that inequality gives $\nabla d_K(x) = e$. So the gradient determines $y = x - re$.
-:::
-
-::: lean prop:phj-distance
 :::
 
 ::: definition def:phj-eikonal (Eikonal equation)

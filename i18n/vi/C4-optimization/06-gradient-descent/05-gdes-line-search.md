@@ -1,7 +1,7 @@
 ---
 title: "Tìm kiếm theo đường"
 source: content/C4-optimization/06-gradient-descent/05-gdes-line-search.md
-source_hash: "39a7dd38"
+source_hash: "36f4db22"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Hệ số này là hệ số của bước cố định tốt nhất $2/(\mu + L
 Cho $d$ là một hướng giảm của $f$ tại $x$ (@def:gdes-descent-direction), và $c \in (0, 1)$. Một bước $t > 0$ thỏa **điều kiện Armijo** khi
 $$ f(x + t d) \le f(x) + c \, t \, \langle \nabla f(x), d \rangle . $$ {#eq:gdes-armijo}
 Với hướng $d = -g$ trong đó $g = \nabla f(x)$, điều kiện là $f(x - t g) \le f(x) - c \, t \lVert g \rVert^2$.
+:::
+
+::: lean def:gdes-armijo
 :::
 
 Điều kiện này còn được gọi là điều kiện giảm đủ. Với $\varphi(t) = f(x + t d)$, nó đòi đồ thị của $\varphi$ nằm dưới đường thẳng qua $(0, \varphi(0))$ có hệ số góc $c \varphi'(0)$, ít dốc hơn tiếp tuyến. Vì $\varphi(t) = \varphi(0) + t \varphi'(0) + o(t)$ và $\varphi'(0) < c \varphi'(0)$, điều kiện đúng với mọi $t > 0$ nhỏ. @fig:gdes-armijo cho thấy hình ảnh này.
@@ -88,6 +91,9 @@ Với $c = \frac12$ cận này là $t \ge \min(t_0, \beta/L)$.
 ::: proof
 1. Theo @prop:gdes-one-step, $f(x - t g) \le f(x) - t (1 - Lt/2) \lVert g \rVert^2$. Nếu $t \le 2(1 - c)/L$ thì $Lt/2 \le 1 - c$, nên $1 - Lt/2 \ge c$, và điều kiện Armijo đúng.
 2. Thuật toán thử các bước $t_0, \beta t_0, \beta^2 t_0, \dots$. Vì $\beta^j t_0 \to 0$, có một lần thử không quá $2(1 - c)/L$, và theo phần 1 vòng lặp dừng tại lần thử đó hoặc sớm hơn. Nếu nó chấp nhận $t_0$ thì cận đúng. Nếu không, nó chấp nhận $t = \beta^j t_0$ với $j \ge 1$, và lần thử $t/\beta$ trước đó đã thất bại. Theo phần 1, $t/\beta > 2(1 - c)/L$, nên $t > 2 \beta (1 - c)/L$.
+:::
+
+::: lean prop:gdes-armijo-step-bound
 :::
 
 Bước được chấp nhận có thể dài hơn $2/L$, vì độ cong dọc theo tia thực tế có thể nhỏ hơn $L$ nhiều. Trên thung lũng với $\kappa = 10$ từ $(10, 1)$, với $t_0 = 1$ và $\beta = c = \frac12$, các bước lặp lại mẫu $0.125, 0.5, 0.0625$, đều ít nhất là $\beta/L = 0.05$ (`TestBacktracking`). Giá trị xuống dưới $10^{-3}$ tại $k = 18$, so với $52$ bước cho bước cố định $1/L$.

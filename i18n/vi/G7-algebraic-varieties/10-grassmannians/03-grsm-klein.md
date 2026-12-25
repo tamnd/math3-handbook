@@ -1,7 +1,7 @@
 ---
 title: "Mặt bậc hai Klein"
 source: content/G7-algebraic-varieties/10-grassmannians/03-grsm-klein.md
-source_hash: "b737af6a"
+source_hash: "c1b010d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,13 +16,10 @@ Ta viết $B(p, p')$ cho vế phải, với hai vectơ bất kỳ $p, p' \in k^6
 $$ B(p, p') = Q(p + p') - Q(p) - Q(p') , \qquad B(p, p) = 2Q(p) . $$ {#eq:grsm-polar}
 Vậy $B$ là dạng song tuyến tính đối xứng ứng với $Q$. Nếu đặc số là $2$ thì $B(p, p) = 0$ với mọi $p$. Vì lý do này ta không chia cho $2$, và ta giữ $Q$ và $B$ tách riêng.
 
-::: proposition prop:grsm-klein (Mặt bậc hai Klein)
+::: proposition prop:grsm-klein (Mặt bậc hai Klein) {lean="none: thư viện này chỉ có một bao hàm thức của phần 1, chưa có đẳng thức và các phần khác"}
 1. Ta có $\mathrm{Gr}(2, 4) = V(Q) \subset \mathbb{P}^5$, và $V(Q)$ là một siêu mặt trơn có số chiều $4$, trong mọi đặc số.
 2. Hai đường thẳng $L$ và $L'$ trong $\mathbb{P}^3$ với các tọa độ Plücker $p$ và $p'$ cắt nhau hoặc bằng nhau khi và chỉ khi $B(p, p') = 0$.
 3. Với một điểm $a$ và một mặt phẳng $h$ của $\mathbb{P}^3$, gọi $\Pi_a$ là tập các đường thẳng đi qua $a$ và $\Pi_h$ là tập các đường thẳng trong $h$. Các tập này là những mặt phẳng trong $\mathbb{P}^5$ nằm trong $V(Q)$, và mọi mặt phẳng nằm trong $V(Q)$ là một trong số chúng.
-:::
-
-::: lean prop:grsm-klein
 :::
 
 Siêu mặt $V(Q)$ là **mặt bậc hai Klein**. Chứng minh của phần 3 cũng cho thấy những đường thẳng nào của $\mathbb{P}^5$ nằm trong nó. Với một điểm $a$ trong một mặt phẳng $h$, *chùm* $(a, h)$ là tập $\Pi_a \cap \Pi_h$ các đường thẳng đi qua $a$ trong $h$. Trong @fig:grsm-klein có vẽ một chùm, và trong @fig:grsm-planes có vẽ hai loại mặt phẳng.

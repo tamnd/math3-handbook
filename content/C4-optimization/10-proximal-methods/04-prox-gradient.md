@@ -17,6 +17,9 @@ The **proximal gradient method** for @eq:prox-composite starts at $x_0$ and sets
 $$ x_{k+1} = \operatorname{prox}_{g/L} \Big( x_k - \frac{1}{L} \nabla f(x_k) \Big) , \qquad k = 0, 1, 2, \dots $$ {#eq:prox-gradient}
 :::
 
+::: lean def:prox-gradient-method
+:::
+
 Each step is a gradient step on $f$, the forward step, and then a proximal step on $g$, the backward step. The method is also called forward-backward splitting [@lions1979]. Three cases are familiar. If $g = 0$, it is gradient descent with the step $1/L$. If $g = \iota_C$, @prop:prox-indicator-projection makes it the projected gradient method of Chapter 6 (@def:gdes-projected-gradient). If $f = 0$, it is the proximal point method.
 
 The vector $G_{1/L}(x) = L \big( x - \operatorname{prox}_{g/L}(x - \nabla f(x)/L) \big)$ is the gradient mapping of @def:gdes-gradient-mapping with $g$ in place of $\iota_C$. It vanishes exactly at the minimizers of $F$, as we show below, and $\lVert G_{1/L}(x) \rVert$ is a natural test to stop.
@@ -56,6 +59,9 @@ Let $A$ be an $m \times n$ matrix, $b \in \mathbb{R}^m$ and $\lambda > 0$. The *
 $$ \text{minimize} \quad F(x) = \frac12 \lVert Ax - b \rVert^2 + \lambda \lVert x \rVert_1 . $$ {#eq:prox-lasso}
 :::
 
+::: lean def:prox-lasso
+:::
+
 R. Tibshirani proposed it in 1996 [@tibshirani1996]. Chapter 4 writes its weight as $\tau$ and derives its dual @eq:ldual-lasso-dual. Here $f(x) = \frac12 \lVert Ax - b \rVert^2$ has the gradient $A^{\mathsf T}(Ax - b)$ and the constant $L = \lVert A \rVert^2$, the largest eigenvalue of $A^{\mathsf T} A$. By @prop:prox-soft-thresholding, the step @eq:prox-gradient is
 $$ x_{k+1} = S_{\lambda/L} \Big( x_k - \frac{1}{L} A^{\mathsf T} (A x_k - b) \Big) . $$ {#eq:prox-ista}
 This is ISTA, the iterative shrinkage-thresholding algorithm. I. Daubechies and her coauthors proved its convergence in 2004 [@daubechies2004]. A step costs a product with $A$ and one with $A^{\mathsf T}$, about $4mn$ operations.
@@ -68,6 +74,9 @@ The point $x = 0$ solves @eq:prox-lasso if and only if $\lambda \ge \lambda_{\ma
 
 ::: proof
 The minimizers of $F$ are the fixed points of @eq:prox-gradient, as we showed after @eq:prox-basic. So $0$ is a solution exactly when the step @eq:prox-ista sends $0$ to $0$, that is, $S_{\lambda/L}(A^{\mathsf T} b / L) = 0$. By @eq:prox-soft this says $\lvert (A^{\mathsf T} b)_i \rvert / L \le \lambda / L$ for each $i$.
+:::
+
+::: lean prop:prox-lasso-zero
 :::
 
 Chapter 4 found the same number from the dual. A search for $\lambda$ starts there.

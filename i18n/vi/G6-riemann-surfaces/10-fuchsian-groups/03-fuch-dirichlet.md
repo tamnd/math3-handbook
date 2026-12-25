@@ -1,7 +1,7 @@
 ---
 title: "Miền Dirichlet"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/03-fuch-dirichlet.md
-source_hash: "e4f4b867"
+source_hash: "9d34333f"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Cho $A$ là hợp của các tập $gD$ với $g \in \Gamma'$ và $B$ là hợp 
 
 Đặt $S(z) = - 1/z$ và $T(z) = z + 1$. N5 chứng tỏ rằng mỗi điểm của $H$ có một ảnh trong $F = \{ z \in H : |\operatorname{Re} z| \leq \frac{1}{2}, \, |z| \geq 1 \}$ (@prop:ell-fundamental-domain). N5 không chứng minh đầy đủ rằng không có phần nhỏ hơn nào của $F$ có tính chất này. Ta đặt $\rho = e^{2 \pi i/3}$.
 
-::: proposition prop:fuch-modular-domain (Miền modula)
+::: proposition prop:fuch-modular-domain (Miền modula) {lean="none: Lean chỉ chứng minh rằng S và T sinh ra nhóm và mỗi điểm có một ảnh trong F; thiếu khẳng định F là miền Dirichlet tâm 2i và các điểm eliptic"}
 Tập $F$ là miền Dirichlet của $\operatorname{PSL}(2, \mathbb{Z})$ với tâm $2i$, và $S$ và $T$ sinh ra $\operatorname{PSL}(2, \mathbb{Z})$. Trong $F$, các điểm eliptic là $i$, có cấp $2$, và $\rho$ và $\rho + 1$, có cấp $3$.
 :::
 
@@ -87,9 +87,6 @@ $$ |cz + d|^2 = c^2 |z|^2 + 2cd \operatorname{Re} z + d^2 \geq c^2 - |cd| + d^2 
 và vế phải ít nhất bằng $1$ nếu $(c, d) \neq (0, 0)$, vì khi đó $c^2 - |cd| + d^2$ là một số nguyên dương. Nếu $z$ là một điểm trong của $F$ và $c \neq 0$ thì bất đẳng thức là ngặt. Giả sử $D_{2i} \neq F$. Khi đó có một điểm trong $z$ của $F$ không nằm trong $D_{2i}$. Một $M \neq 1$ nào đó đưa nó vào $D_{2i} \subset F$. Nếu $c \neq 0$ thì $\operatorname{Im} Mz < \operatorname{Im} z$. Nhưng @eq:fuch-modular-estimate áp dụng cho $M^{-1}$ và $Mz \in F$ cho $\operatorname{Im} z \leq \operatorname{Im} Mz$. Nếu $c = 0$ thì $M$ là một phép tịnh tiến theo một số nguyên $b \neq 0$, và $|\operatorname{Re} Mz| > \frac{1}{2}$. Cả hai trường hợp đều không thể xảy ra. Vậy $D_{2i} = F$. Mỗi cạnh của $F$ nằm trên đường trung trực của $2i$ và một trong các điểm $2i \pm 1$ và $S(2i)$, nên các phép ghép là $T^{\pm 1}$ và $S$. Theo @prop:fuch-pairings-generate, chúng sinh ra nhóm.
 
 Cho $M \neq 1$ cố định $z \in F$. Khi đó $c \neq 0$ và $|cz + d| = 1$, nên đẳng thức xảy ra trong @eq:fuch-modular-estimate và $c^2 - |cd| + d^2 = 1$. Vậy $|z| = 1$, và $(c, d) = \pm (1, 0)$, hoặc $\pm (1, \pm 1)$ và khi đó $|\operatorname{Re} z| = \frac{1}{2}$. Trong trường hợp thứ nhất, $Mz = a - 1/z = a - \bar{z}$, nên $a = 2 \operatorname{Re} z$ và $z$ là $i$, $\rho$ hoặc $\rho + 1$. Tại $i$, chỉ có $\pm (c, d) = (1, 0), (0, 1)$ thỏa mãn $|ci + d| = 1$, và tại $\rho$ chỉ có $(1, 0), (0, 1), (1, 1)$. Mỗi cặp ứng với nhiều nhất một phần tử của nhóm con ổn định. Vậy các cấp lần lượt không quá $2$ và $3$. Các phần tử $S$ và $ST$ cố định $i$ và $\rho$ và có các cấp đó, và $T \rho = \rho + 1$.
-:::
-
-::: lean prop:fuch-modular-domain
 :::
 
 @fig:fuch-modular vẽ một số ảnh. Điểm $i$ là trung điểm của cung của $F$, nơi $S$ ghép cung đó với chính nó.

@@ -13,10 +13,16 @@ Let $f \colon \mathbb{R}^n \to \mathbb{R}$ be of class $C^2$. A point $x$ is a *
 $$ \lVert \nabla f(x) \rVert \le \varepsilon \qquad \text{and} \qquad \lambda_{\min} \big( \nabla^2 f(x) \big) \ge -\sqrt{\rho \varepsilon} . $$ {#eq:ncvx-eps-second-order}
 :::
 
+::: lean def:ncvx-second-order-stationary
+:::
+
 The two tolerances scale alike: $\sqrt{\rho \varepsilon}$ has the units of the Hessian. The scaling comes from the cubic regularization of Newton's method of Y. Nesterov and B. Polyak, which finds such points [@nesterov2018, Section 4.1].
 
 ::: definition def:ncvx-strict-saddle (Strict saddle point)
 Let $f$ be of class $C^2$. A critical point $x$ of $f$ is a **strict saddle point** if $\lambda_{\min}(\nabla^2 f(x)) < 0$.
+:::
+
+::: lean def:ncvx-strict-saddle
 :::
 
 At a strict saddle there is a direction $d$ with $d^{\mathsf T} \nabla^2 f(x) d < 0$, a direction of negative curvature, and $f$ decreases along it at second order. So a strict saddle is not a local minimizer. Each critical point of a $C^2$ function is either a second-order stationary point or a strict saddle. The trouble is that a second-order stationary point need not be a local minimizer. The function $f(x, y) = x^2 + y^3$ has the single critical point $0$, with the Hessian $\operatorname{diag}(2, 0)$, which is positive semidefinite. Yet $f(0, y) = y^3 < 0$ for $y < 0$. @sec:ncvx-hard shows that no efficient test can decide such cases in general. Second-order stationarity is the goal that methods can reach.

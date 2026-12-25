@@ -1,7 +1,7 @@
 ---
 title: "Máy vectơ hỗ trợ"
 source: content/C5-data-analysis/11-kernel-methods/05-krn-svm.md
-source_hash: "17913e06"
+source_hash: "6fb4e591"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ trên $f \in \mathcal{H}$ và $\beta \in \mathbb{R}$, và nó phân loại $x$ t
 ::: lean def:krn-soft-svm
 :::
 
-::: theorem thm:krn-svm-dual (Bài toán đối ngẫu hạch)
+::: theorem thm:krn-svm-dual (Bài toán đối ngẫu hạch) {lean="none: thư viện này có đối ngẫu yếu và tính duy nhất của điểm cực tiểu, nhưng chưa có đối ngẫu mạnh"}
 Trong @def:krn-soft-svm, giả sử cả hai nhãn đều xuất hiện, và cho $K$ là ma trận Gram của các điểm.
 
 1. Bài toán @eq:krn-soft-svm có một điểm cực tiểu $(f^*, \beta^*)$, và $f^*$ là duy nhất.
@@ -58,9 +58,6 @@ $$ f^*(x) + \beta^* = \sum_{i = 1}^n \lambda^*_i y_i \, k(x, x_i) + \beta^* . $$
 *Sự tồn tại.* Điểm $w = 0$, $\beta = 0$, $\xi_i = 2$ là chấp nhận được với giá trị $2 C n$. Trên các điểm chấp nhận được có giá trị không quá $2 C n$, ta có $\lVert w \rVert^2 \le 4 C n$ và $0 \le \xi_i \le 2 n$. Một điểm có $y_i = 1$ cho $\beta \ge 1 - \xi_i - \langle w, a_i \rangle$, và một điểm có $y_l = -1$ cho $\beta \le \xi_l - 1 - \langle w, a_l \rangle$. Vậy tập này đóng và bị chặn, và hàm mục tiêu liên tục đạt giá trị nhỏ nhất trên nó. Hàm mục tiêu lồi ngặt theo $w$, nên $w^*$ là duy nhất, và $f^*$ cũng duy nhất trong số các điểm cực tiểu thuộc bao tuyến tính $S$ của các $k(\cdot, x_i)$. Vì $\Omega(t) = t^2 / 2$ tăng ngặt với $t \ge 0$, phần 2 của @thm:krn-representer đặt mọi điểm cực tiểu vào $S$, nên $f^*$ là duy nhất.
 
 *Đối ngẫu.* Cùng điểm đó thỏa các bất đẳng thức ngặt $y_i (\langle w, a_i \rangle + \beta) = 0 > 1 - \xi_i = -1$ và $\xi_i > 0$, nên nó thỏa điều kiện Slater. Theo @thm:ldual-strong-duality, bài toán đối ngẫu có một điểm cực đại và có cùng giá trị. Bài toán đối ngẫu của bài toán lề mềm là @eq:ldual-svm-dual với hộp, và $\lVert \sum_i \lambda_i y_i a_i \rVert^2 = \sum_{i, l} \lambda_i \lambda_l y_i y_l K_{il}$ biến nó thành @eq:krn-svm-dual. Với một điểm cực đại $\lambda^*$, điểm cực tiểu $(w^*, \beta^*, \xi^*)$ cực tiểu hóa hàm Lagrange tại $\lambda^*$ (@thm:kkt-convex-slater). Hàm Lagrange bằng $\frac12 \lVert w \rVert^2 - \sum_i \lambda^*_i y_i \langle w, a_i \rangle$ cộng các số hạng không chứa $w$, nên $w^* = \sum_i \lambda^*_i y_i a_i$. Khi đó $f^*(x) = \sum_i \lambda^*_i y_i k(x, x_i)$, đó chính là khẳng định.
-:::
-
-::: lean thm:krn-svm-dual
 :::
 
 Hàm quyết định cần $k(x, x_i)$ cho các điểm có $\lambda^*_i > 0$, tức là [[support-vector|các vectơ hỗ trợ]]. Điều kiện bù của C4 cho biết đó là những điểm nào.

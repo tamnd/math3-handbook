@@ -33,11 +33,8 @@ The composite $g \circ f$ is defined only when the target of $f$ is the source o
 
 The axioms are equations between morphisms, and pictures show such equations best. A diagram is a picture of objects as points and of morphisms as arrows between them.
 
-::: definition def:cat-commutative-diagram (Commutative diagram)
+::: definition def:cat-commutative-diagram (Commutative diagram) {lean="none: this library has only the commutative square, not a commutative diagram of any shape"}
 A diagram in a category is a set of objects and of morphisms between them, drawn as points and arrows. A **commutative diagram** is a diagram in which any two paths of arrows with the same start and the same end have the same composite.
-:::
-
-::: lean def:cat-commutative-diagram
 :::
 
 We say that a diagram *commutes* when it is a commutative diagram. A triangle with $f \colon X \to Y$, $g \colon Y \to Z$ and $h \colon X \to Z$ commutes when $h = g \circ f$. A square with $f \colon A \to B$, $g \colon B \to D$, $u \colon A \to C$ and $v \colon C \to D$ commutes when $g \circ f = v \circ u$. A path of length zero at an object is its identity, so a loop $e \colon X \to X$ in a commutative diagram must be $1_X$, unless we say that the loop is excluded.

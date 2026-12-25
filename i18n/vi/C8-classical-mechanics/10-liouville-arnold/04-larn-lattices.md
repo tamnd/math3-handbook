@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm con rời rạc và các xuyến"
 source: content/C8-classical-mechanics/10-liouville-arnold/04-larn-lattices.md
-source_hash: "c21ad549"
+source_hash: "a2a190c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,11 +17,17 @@ $\Gamma$ là một nhóm con đóng của $\mathbb{R}^n$ không phụ thuộc v�
 Trước hết, $0 \in \Gamma$. Với $\tau, \sigma \in \Gamma$ ta có $g^{\tau - \sigma}(x_0) = g^{-\sigma}(g^\tau(x_0)) = g^{-\sigma}(x_0) = x_0$. Vậy $\Gamma$ là một nhóm con. Nó đóng vì là nghịch ảnh của một điểm qua ánh xạ liên tục $\Theta$. Cho $y = g^\sigma(x_0)$ là một điểm khác; theo @lem:larn-open-orbit mọi điểm đều có dạng này. Nếu $\tau \in \Gamma$, thì $g^\tau(y) = g^\sigma(g^\tau(x_0)) = y$. Do tính đối xứng, các nhóm con ổn định của $x_0$ và $y$ bằng nhau. Cuối cùng, $\Theta$ là đơn ánh trên một hình cầu quanh $0$, vì nó là một vi phôi địa phương. Không $\tau \ne 0$ nào trong hình cầu này có $\Theta(\tau) = \Theta(0) = x_0$.
 :::
 
+::: lean lem:larn-stabilizer-discrete
+:::
+
 ## Mọi nhóm con rời rạc của $\mathbb{R}^n$
 
 ::: proposition prop:larn-discrete-subgroups (Các nhóm con rời rạc)
 Cho $\Gamma$ là một nhóm con rời rạc của $\mathbb{R}^n$. Khi đó có các vectơ độc lập tuyến tính $v_1, \dots, v_d \in \Gamma$, với $0 \le d \le n$, sao cho
 $$ \Gamma = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_d . $$ {#eq:larn-lattice}
+:::
+
+::: lean prop:larn-discrete-subgroups
 :::
 
 Ta gọi $v_1, \dots, v_d$ là một cơ sở của $\Gamma$. Với $d = 0$ điều này có nghĩa là $\Gamma = \{0\}$. Nếu $d = n$, thì $\Gamma$ là một dàn trong $\mathbb{R}^n$.
@@ -64,6 +70,9 @@ $$ \Psi \circ \rho = \Theta \circ L . $$ {#eq:larn-psi-square}
 Ở đây $\rho$ và $\Theta \circ L$ là các vi phôi địa phương, nên $\Psi$ trơn và là một vi phôi địa phương. Nó là toàn ánh, vì $\Theta$ là toàn ánh. Nó là đơn ánh: nếu $\Theta(L(z)) = \Theta(L(z'))$, thì $L(z - z') \in \Gamma$. Vậy $L(z - z')$ là một tổ hợp nguyên của $v_1, \dots, v_d$, tức là $\rho(z) = \rho(z')$. Một vi phôi địa phương song ánh là một vi phôi.
 
 Theo @eq:larn-orbit-map trường $e_i$ trên $\mathbb{R}^n$ là $\Theta$-liên hệ với $X_i$. Ánh xạ tuyến tính $L^{-1}$ đưa $e_i$ thành một trường hằng. Nếu $d < n$, nhân tử $\mathbb{R}^{n - d}$ không compact, và do đó $Y$ không compact.
+:::
+
+::: lean thm:larn-tori
 :::
 
 Để $\Psi$ trơn, điều quan trọng là $\Theta$ là một vi phôi địa phương. Một song ánh trơn không nhất thiết có nghịch đảo trơn, như $s \mapsto s^3$ cho thấy.

@@ -1,7 +1,7 @@
 ---
 title: "Các bài toán không lồi lành tính"
 source: content/C4-optimization/12-nonconvex/06-ncvx-benign.md
-source_hash: "bd75c0f4"
+source_hash: "9beb9fdb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các định lý của @sec:ncvx-escape tìm ra điểm dừng bậc hai. Với 
 
 ::: definition def:ncvx-benign (Hàm lành tính)
 Một hàm $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$ là một **hàm lành tính** nếu mọi điểm cực tiểu địa phương của $f$ đều là điểm cực tiểu toàn cục và mọi điểm tới hạn khác của $f$ đều là điểm yên ngựa ngặt.
+:::
+
+::: lean def:ncvx-benign
 :::
 
 Trên một hàm lành tính có các điểm tới hạn cô lập, @thm:ncvx-saddle-measure-zero nói rằng phương pháp hạ gradient từ một điểm xuất phát ngẫu nhiên, nếu hội tụ, thì hội tụ tới một điểm cực tiểu toàn cục với xác suất $1$. Hàm @eq:ncvx-saddle là lành tính. Mọi hàm lồi thuộc lớp $C^2$ có điểm cực tiểu cũng vậy, vì mọi điểm tới hạn của nó đều là điểm cực tiểu toàn cục. Hàm $x^4 - x^2$ là lành tính, vì $f''(0) = -2$ làm cho điểm cực đại địa phương $0$ của nó là một điểm yên ngựa ngặt theo nghĩa của @def:ncvx-strict-saddle. Hàm $x^3$ thì không, vì điểm tới hạn $0$ của nó không phải điểm cực tiểu cũng không phải yên ngựa ngặt.

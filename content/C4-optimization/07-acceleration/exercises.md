@@ -101,3 +101,6 @@ theorem nest_t_sequence (t : ℝ) :
   sorry
 ```
 :::
+
+::: lean exr:nest-lean-t-sequence
+:::

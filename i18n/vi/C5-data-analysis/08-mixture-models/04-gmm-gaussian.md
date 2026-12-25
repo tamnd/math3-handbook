@@ -1,7 +1,7 @@
 ---
 title: "EM cho hỗn hợp Gauss"
 source: content/C5-data-analysis/08-mixture-models/04-gmm-gaussian.md
-source_hash: "6b7a51ed"
+source_hash: "54f7dd1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với một hỗn hợp Gauss, bước E là công thức Bayes @eq:gmm-responsi
 
 Bước M cực đại hóa @eq:gmm-q-mixture với các độ trách nhiệm $\gamma_{ij}$ cố định, trong đó $\gamma_{ij} \ge 0$ và $\sum_j \gamma_{ij} = 1$, và $N_j = \sum_i \gamma_{ij}$, sao cho $N_1 + \dots + N_k = n$.
 
-::: theorem thm:gmm-m-step (Bước M của một hỗn hợp Gauss)
+::: theorem thm:gmm-m-step (Bước M của một hỗn hợp Gauss) {lean="none: thư viện này chỉ có công thức cho các trọng số, chưa có cho các trung bình và các ma trận hiệp phương sai"}
 Cho $N_j > 0$ với mọi $j$, và đặt
 $$ \hat\pi_j = \frac{N_j}{n} , \qquad \hat\mu_j = \frac{1}{N_j} \sum_{i=1}^{n} \gamma_{ij} x_i , \qquad \hat\Sigma_j = \frac{1}{N_j} \sum_{i=1}^{n} \gamma_{ij} (x_i - \hat\mu_j)(x_i - \hat\mu_j)^{\mathsf T} . $$ {#eq:gmm-m-step}
 Nếu mọi $\hat\Sigma_j$ đều xác định dương, thì $\hat\theta$ là điểm cực đại duy nhất của @eq:gmm-q-mixture.
@@ -34,9 +34,6 @@ $$ Q_j(\hat\mu_j, \Sigma) = -\frac{N_j}{2} \big( g(\Sigma) + p \log(2\pi) \big) 
 Ta chứng minh rằng $g(\Sigma) > g(S)$ với $\Sigma \ne S$. Đặt $B = S^{1/2} \Sigma^{-1} S^{1/2}$, một ma trận đối xứng xác định dương với các trị riêng $\lambda_1, \dots, \lambda_p > 0$. Khi đó $\operatorname{tr} B = \operatorname{tr}(\Sigma^{-1} S)$ và $\det B = \det S / \det \Sigma$, nên
 $$ g(\Sigma) - g(S) = \operatorname{tr} B - \log\det B - p = \sum_{l=1}^{p} (\lambda_l - \log \lambda_l - 1) \ge 0 . $$
 Dấu bằng đòi hỏi $\lambda_l = 1$ với mọi $l$, tức là $B = I$, tức là $\Sigma = S$.
-:::
-
-::: lean thm:gmm-m-step
 :::
 
 Khi mỗi $\gamma_{ij}$ bằng 0 hoặc 1, bước M cho trung bình mẫu và [[sample-covariance|ma trận hiệp phương sai mẫu]] của mỗi cụm, với số chia $N_j$.
