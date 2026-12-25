@@ -1,0 +1,12 @@
+key: limlee1997
+type: inproceedings
+authors: [Chae Hoon Lim, Pil Joong Lee]
+title: A key recovery attack on discrete log-based schemes using a prime order subgroup
+booktitle: Advances in Cryptology, CRYPTO '97
+series: Lecture Notes in Computer Science
+publisher: Springer
+year: 1997
+pages: 249-263
+doi: 10.1007/BFb0052240
+open: false
+note: Attacks with elements of small order on Diffie-Hellman schemes in the group of units modulo p that work in a subgroup of prime order, when the receiver does not test that the input lies in that subgroup.

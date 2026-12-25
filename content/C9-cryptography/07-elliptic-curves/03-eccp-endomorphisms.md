@@ -96,7 +96,7 @@ func (E BigCurve) Decompose(k *big.Int) (k1, k2 *big.Int) {
 }
 ```
 
-The method needs an endomorphism that is cheap and is not a multiplication by a small integer. Curves of the form $y^2 = x^3 + b$ with $p \equiv 1 \pmod 3$, and $y^2 = x^3 + ax$ with $p \equiv 1 \pmod 4$ and $\phi(x, y) = (-x, iy)$, have one. Both kinds have complex multiplication, the theme of T4, Chapter 10. Such curves have extra structure, and Section 7.5 shows that structure can be dangerous. NIST allows secp256k1 for blockchain uses and lists it at the strength of 128 bits [@sp800186, Appendix H.2].
+The method needs an endomorphism that is cheap and is not a multiplication by a small integer. Curves of the form $y^2 = x^3 + b$ with $p \equiv 1 \pmod 3$, and $y^2 = x^3 + ax$ with $p \equiv 1 \pmod 4$ and $\phi(x, y) = (-x, iy)$, have one. Both kinds have complex multiplication, the theme of T4, Chapter 10. Such curves have extra structure, and @sec:eccp-mov shows that structure can be dangerous. NIST allows secp256k1 for blockchain uses and lists it at the strength of 128 bits [@sp800186, Appendix H.2].
 
 ::: check chk:eccp-endomorphisms
 1. Find the digits of $1000$ by @eq:eccp-wnaf with $w = 4$, and count the additions that the main loop makes.
