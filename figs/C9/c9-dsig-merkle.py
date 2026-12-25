@@ -33,12 +33,12 @@ ALT = ("A binary tree with eight leaves pk 1 to pk 8 at the bottom and the root 
 
 def xy(lev, k):
     a, b = cover(lev, k)
-    return ((a + b) / 2, 1.0 + 1.5 * lev)
+    return ((a + b) / 2, 0.9 + 1.2 * lev)
 
 
-@figure("c9-dsig-merkle", size=(4.4, 2.3), aspect="auto", alt=ALT)
+@figure("c9-dsig-merkle", size=(4.4, 2.5), aspect="equal", alt=ALT)
 def merkle(c):
-    c.view(0.2, 8.8, 0.0, 6.2)
+    c.view(0.2, 8.8, -0.2, 4.6)
     for lev in range(1, H + 1):
         for k in range(1, 2 ** (H - lev) + 1):
             for ch in (2 * k - 1, 2 * k):
