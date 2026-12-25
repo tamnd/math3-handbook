@@ -16088,6 +16088,9 @@ symbols:
     concept: zero-sharp
     volume: F9
   # F9 Forcing, Chapter 11
+  - latex: '[s]'
+    meaning: 'the basic open set of the infinite sequences that begin with the finite sequence s'
+    volume: F9
   - latex: '\boldsymbol{\Sigma}^0_\alpha'
     meaning: 'the level $\alpha$ of the Borel hierarchy on the side of the unions; for $\alpha = 1$ the open sets'
     concept: borel-hierarchy
@@ -16117,14 +16120,14 @@ symbols:
     concept: lightface-class
     volume: F9
   - latex: '\Pi^1_n(.)'
-    meaning: 'the complements of the sets in the lightface class \Sigma^1_n(a)'
+    meaning: 'the complements of the sets in the lightface class $\Sigma^1_n(a)$'
     concept: lightface-class
     volume: F9
   - latex: '<_{\mathrm{KB}}'
     meaning: 'the Kleene-Brouwer order of the finite sequences of numbers, in which a longer sequence comes before its initial segments'
     volume: F9
   - latex: '\mathrm{WO}'
-    meaning: 'the set of the reals that code a well-order of \omega'
+    meaning: 'the set of the reals that code a well-order of $\omega$'
     volume: F9
   - latex: '\mathsf{AD}'
     meaning: 'the axiom of determinacy: for each set A of reals the game G(A) is determined'
