@@ -14,7 +14,7 @@ $$ L = \{ a_1 b_1 + \cdots + a_k b_k : a_1, \ldots, a_k \in \mathbb{Z} \} $$ {#e
 is a lattice of rank $k$, and $b_1, \ldots, b_k$ is a basis of $L$. We write the basis as the $k \times n$ matrix $B$ with the rows $b_1, \ldots, b_k$, so that $L = \{ aB : a \in \mathbb{Z}^k \}$. The lattice has full rank when $k = n$. Then its determinant is $\det L = \lvert \det B \rvert$.
 :::
 
-A lattice is a subgroup of $\mathbb{R}^n$ under addition. The integer vectors $\mathbb{Z}^n$ form the simplest one, with the standard basis. Most lattices of this chapter have full rank and lie in $\mathbb{Z}^n$. Proposition @prop:latw-bases below shows that the determinant does not depend on the basis.
+A lattice is a subgroup of $\mathbb{R}^n$ under addition. The integer vectors $\mathbb{Z}^n$ form the simplest one, with the standard basis. Most lattices of this chapter have full rank and lie in $\mathbb{Z}^n$. By @prop:latw-bases below, the determinant does not depend on the basis.
 
 Linear independence over $\mathbb{R}$ is part of the definition, and it matters. In $\mathbb{R}$ the numbers $1$ and $\sqrt 2$ are independent over $\mathbb{Q}$ but not over $\mathbb{R}$. Their integer combinations $a + b\sqrt 2$ come arbitrarily close to $0$: the powers $(\sqrt 2 - 1)^j$ are such combinations, and they tend to $0$. So the group $\mathbb{Z} + \sqrt 2\, \mathbb{Z}$ is not a lattice. In a lattice, by contrast, two different points are never closer than a fixed distance (@sec:latw-minkowski).
 
@@ -26,7 +26,7 @@ Both determinants have the absolute value $11$: $\det B = -2 - 9 = -11$ and $\de
 
 Why is $L$ the whole set and not a smaller part of it? The rows of $B$ span a subgroup of $\mathbb{Z}^2$ of index $\lvert \det B \rvert = 11$ (A3, @prop:fab-index-det). The map $(x, y) \mapsto y - 3x \bmod 11$ from $\mathbb{Z}^2$ onto $\mathbb{Z}/11$ has a kernel of index $11$, and the kernel contains the span. A subgroup of index $11$ inside another one of index $11$ is equal to it.
 
-We call $(1, 3)$, $(3, -2)$ the good basis and $(23, 14)$, $(37, 23)$ the bad basis. @fig:latw-bases shows both. The good vectors are short and nearly orthogonal. The bad vectors are long and nearly parallel: the angle between them is $0.7°$. They span the same points, but as the chapter shows, the bad basis hides the short vectors and the good basis reveals them.
+We call $(1, 3)$, $(3, -2)$ the good basis and $(23, 14)$, $(37, 23)$ the bad basis. @fig:latw-bases shows both. The good vectors are short and nearly orthogonal. The bad vectors are long and nearly parallel: the angle between them is $0.54°$. They span the same points, but as the chapter shows, the bad basis hides the short vectors and the good basis reveals them.
 
 ::: figure fig:latw-bases {fig=c9-latw-bases width=0.86}
 The running lattice $y \equiv 3x \pmod{11}$ with the good basis $(1, 3)$, $(3, -2)$ and its cell (accent), and the bad basis $(23, 14)$, $(37, 23)$ and its cell (ink). Both cells have area $11$. The thin cell is long and crosses many lattice points on its way.
@@ -62,7 +62,7 @@ $$ L^* = \{ w \in \mathbb{R}^n : \langle w, v \rangle \in \mathbb{Z} \text{ for 
 
 Let $B$ be a basis of $L$, and let $D = (B^{-1})^{\mathsf{T}}$. We claim that the rows $d_1, \ldots, d_n$ of $D$ form a basis of $L^*$. The product $DB^{\mathsf{T}}$ is the identity, so $\langle d_i, b_j \rangle = 1$ for $i = j$ and $0$ otherwise. A vector $w$ lies in $L^*$ exactly when each $\langle w, b_j \rangle$ is an integer, because the other points of $L$ are integer combinations of the $b_j$. Write $w = c_1 d_1 + \cdots + c_n d_n$ with real $c_i$, which is possible since $D$ is invertible. Then $\langle w, b_j \rangle = c_j$. So $w \in L^*$ exactly when all $c_j$ are integers.
 
-Three facts follow. The dual is a lattice of full rank. Its determinant is $\lvert \det D \rvert = 1/\det L$. And the dual of $L^*$ is $L$ again, since the matrix $((D)^{-1})^{\mathsf{T}}$ is $B$. A large lattice has a small dual: if $L$ is scaled by $c > 0$, its dual is scaled by $1/c$.
+Three facts follow. The dual is a lattice of full rank. Its determinant is $\lvert \det D \rvert = 1/\det L$. And the dual of $L^*$ is $L$ again, since the matrix $(D^{-1})^{\mathsf{T}}$ is $B$. A large lattice has a small dual: if $L$ is scaled by $c > 0$, its dual is scaled by $1/c$.
 
 ::: example ex:latw-dual (The dual of the running lattice)
 For the good basis, $\det B = -11$ and
