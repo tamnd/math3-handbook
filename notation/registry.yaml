@@ -16081,3 +16081,20 @@ symbols:
     meaning: 'zero sharp, the set of the numbers of the formulas that are true in L for \omega_1, ..., \omega_n'
     concept: zero-sharp
     volume: F9
+  # F9 Forcing, Chapter 12
+  - latex: '\mathcal{U}'
+    meaning: a universe of types, whose members are the index types of trees
+    concept: sets-as-trees
+    volume: F9
+  - latex: '(x_i)_{i : \alpha}'
+    meaning: the tree with the index type \alpha and the branches x_i, which stands for a set
+    concept: sets-as-trees
+    volume: F9
+  - latex: '\mathbf{V}^{\mathbb{B}}'
+    meaning: the class of all \mathbb{B}-names, with values in the complete Boolean algebra \mathbb{B}
+    concept: boolean-valued-model
+    volume: F9
+  - latex: '\sigma^e'
+    meaning: the \mathbb{B}-name of a \mathbb{P}-name \sigma, by the map e from \mathbb{P} to its completion \mathbb{B}
+    concept: boolean-valued-model
+    volume: F9

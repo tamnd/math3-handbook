@@ -113,13 +113,13 @@ Let $\mathbb{P}$ be a forcing poset, $\mathbb{B} = \operatorname{RO}(\mathbb{P})
 2. $\lVert \varphi(\sigma^e) \rVert$ is the join of all $e(p)$ with $p \Vdash^* \varphi(\sigma)$.
 :::
 
-The same holds for several names in $\varphi$. The clauses of @def:fnam-star say "dense below $p$" where the values have a join, and "for each $q \le p$" where they have the sign $\Rightarrow$. Part 2 follows from part 1, because each element of $\mathbb{B}$ is the join of the $e(p)$ below it. The full proof is @exr:fpax-supremum. For statements in $M[G]$ we know the result already as part 1 of @prop:fnam-boolean-rules.
+The same holds for several names in $\varphi$. The clauses of @def:fnam-star say "dense below $p$" where the values have a join, and "for each $q \le p$" where they have the sign $\Rightarrow$. Part 2 follows from part 1, because each element of $\mathbb{B}$ is the join of the $e(p)$ below it. The full proof is @exr:fpax-supremum. For statements in $M[G]$ we know the result as part 1 of @prop:fnam-boolean-rules. @fig:fpax-dictionary compares the words.
 
 ::: figure fig:fpax-dictionary {fig=f9-fpax-dictionary width=0.9}
 The words of Chapter 5 and the words of this section. The last row has no partner: in the Boolean-valued model nobody chooses a filter.
 :::
 
-The last row of @fig:fpax-dictionary is the main difference. The class $\mathbf{V}^{\mathbb{B}}$ needs no countable model $M$, and it does not decide between $a$ and $\neg a$.
+The last row is the main difference. The class $\mathbf{V}^{\mathbb{B}}$ needs no countable model $M$, and it does not decide between $a$ and $\neg a$.
 
 ## A program
 

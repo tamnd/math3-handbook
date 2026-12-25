@@ -2,7 +2,7 @@
 title: What has a machine checked?
 ---
 
-In the project of Han and van Doorn [@han2020] a computer accepted the last line of a long file. In plain words the line says: "There is no proof of CH from the axioms of ZFC, and no proof of the negation of CH." How can a computer check a sentence about all proofs, when there are infinitely many of them?
+In the project of Han and van Doorn [@han2020] a computer accepted the last line of a long file. In plain words the line says that there is no proof of CH from the axioms of ZFC, and no proof of the negation of CH. How can a computer check a sentence about all proofs? There are infinitely many of them.
 
 It does not look at all proofs. It checks *one* proof of the sentence, and this proof is a finite text in the language of the program.
 

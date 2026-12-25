@@ -68,7 +68,7 @@ If ZFC is consistent, then ZFC does not prove CH.
 The proof of @thm:fpax-cohen is a proof in ZFC, and $0 \ne 1$ in $\mathbb{B}$. Use @cor:fpax-independence.
 :::
 
-This is one half of @thm:cnch-independence. Three things have disappeared: $M$, $G$ and the definability of forcing in $M$. Three things have stayed: the Δ-system lemma, the counting of possible values, and conditions that see finitely many places only. These are the mathematics of Cohen's theorem.
+This is one half of @thm:cnch-independence. Three things have disappeared: $M$, $G$ and the definability of forcing in $M$. Three things have stayed: the Δ-system lemma, the counting of possible values, and conditions that see finitely many places only. These are the mathematics of Cohen's theorem, and @fig:fpax-cohen-map shows how they fit together.
 
 ::: figure fig:fpax-cohen-map {fig=f9-fpax-cohen-map width=0.95}
 The lemmas of the proof and the sections where they stand. The left column is the chain for the cardinals, from the Δ-system lemma on. The boxes "axioms" and "soundness" are the logic, which is the same for every other sentence.
