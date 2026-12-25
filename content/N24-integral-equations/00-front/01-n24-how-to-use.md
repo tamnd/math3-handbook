@@ -46,7 +46,7 @@ You do not need to know anything about integral equations. You need these parts 
 
 - From N7: Chapter 3 on bounded operators, Sections 9.2 to 9.8 on compact operators and the index. Also Sections 10.2 to 10.7 on the spectral theorem and singular values, and Sections 11.2 to 11.4 on Banach algebras.
 - From N8: Sections 1.3 to 1.6, 2.5 and 3.3 on Fourier series, and Sections 5.2, 5.3 and 5.6 on the Fourier transform. Also Sections 6.3 and 6.6 on Plancherel's theorem and the Hilbert transform.
-- From N5: Sections 3.6 and 3.7 on winding numbers, Chapter 4 on Cauchy's formula, Chapters 5 to 7 on residues and the argument principle, and Sections 8.2 to 8.4 on harmonic functions. Sections 11.5 to 11.7 on entire functions are needed in Chapters 2 and 10.
+- From N5: Sections 3.6 and 3.7 on winding numbers, Chapter 4 on Cauchy's formula, and Chapters 5 to 7 on residues and the argument principle. Sections 8.2 to 8.4 are on harmonic functions. Sections 11.5 to 11.7 on entire functions are needed in Chapters 2 and 10.
 - From N2 and N3: Chapter 13 of N2 on Green's theorem, and Chapter 8 of N3 on contractions, where the first integral equation is solved. Lebesgue's integral is used on almost every page, as N7 uses it.
 - From A2: Section 9.1 on the triangular form of a matrix.
 
@@ -128,9 +128,9 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The milestone: Sections 8.2, 10.2 to 10.4 and 11.2 to 11.4.
 - Equations with a memory: Sections 1.2 to 1.9.
 - Determinants of kernels: Sections 2.2, 2.4 to 2.9 and 12.2 to 12.4.
-- Equations of the first kind, and the path to inverse problems: Sections 1.2 to 1.4, 1.6, 3.2 to 3.8 and 4.2 to 4.9.
+- Equations of the first kind and inverse problems: Sections 1.2 to 1.4, 1.6, 3.2 to 3.8 and 4.2 to 4.9.
 - A solver for the Laplace equation: Sections 2.2 to 2.4, 5.2 to 5.9, 6.2 to 6.6, 7.5, 7.6 and 12.2 to 12.9.
-- Jump problems in the plane, and the path to differential equations in the complex domain: Sections 2.3, 6.2 to 6.8, 7.2 to 7.5, 7.7 and 8.2 to 8.9.
+- Jump problems in the plane: Sections 2.3, 6.2 to 6.8, 7.2 to 7.5, 7.7 and 8.2 to 8.9. This is the path to the complex differential equations of N25.
 - Equations on the half-line: Sections 1.2, 1.3, 1.7, 1.8, 8.2 and 9.2 to 9.8.
 - Toeplitz determinants: Sections 2.2, 2.4, 2.5, 2.8, 2.9 and 10.2 to 10.9.
 - The index: Sections 1.2, 1.3, 1.7, 1.8, 2.2, 2.4, 2.5, 2.8, 2.9, 6.2 to 6.6, 8.2 to 8.4 and 8.8. Then read Sections 9.2, 10.2 to 10.4 and 11.2 to 11.9.

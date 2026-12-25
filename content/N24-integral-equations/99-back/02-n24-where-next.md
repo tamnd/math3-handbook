@@ -18,7 +18,7 @@ Chapters 3 and 4 showed that an inversion can be possible and still be sensitive
 
 ## Index Theory
 
-The theorem of Gohberg and Krein says that a number of analysis equals a number of topology. The theorem of Atiyah and Singer says this for elliptic operators on a closed manifold, and it is the milestone of the planned volume N28 Index Theory. The trace formula of Section 11.6 has a counterpart there with the heat kernel. N28 needs N19 and G11.
+The theorem of Gohberg and Krein says that two numbers are equal, one from analysis and one from topology. The theorem of Atiyah and Singer says the same for elliptic operators on a closed manifold, and it is the milestone of the planned volume N28 Index Theory. The trace formula of Section 11.6 has a counterpart there with the heat kernel. N28 needs N19 and G11.
 
 ## N12 Spectral Theory
 
