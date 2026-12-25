@@ -5074,6 +5074,12 @@ Words that need a choice:
 | Haar basis, Haar system; dyadic partition; polygon (through a path) | cơ sở Haar, hệ Haar; phân hoạch nhị phân; đường gấp khúc, never đa giác |
 | Wong-Zakai theorem; correction term; chain rule | định lý Wong-Zakai; số hạng hiệu chỉnh; quy tắc dây chuyền |
 | running mean; standard error; exact sampler | trung bình chạy; sai số chuẩn; bộ lấy mẫu chính xác |
+| backward heat equation; space-time polynomial | phương trình truyền nhiệt ngược; đa thức không-thời gian |
+| polar (point or set); transience; recurrence | tập cực; tính tạm thời; tính hồi quy |
+| annulus; walk on spheres | hình vành khăn; bước đi trên các mặt cầu |
+| completing the square; cutoff (function); modulus of continuity | đưa về bình phương đủ; hàm cắt; môđun liên tục |
+| probabilists' Hermite polynomial; point mass; heavy tail; median | đa thức Hermite của xác suất; khối lượng điểm; đuôi nặng; trung vị |
+| hit (a point or a level); reach | chạm; đạt tới |
 | stochastic exponential; exponential martingale | hàm mũ ngẫu nhiên; martingale mũ, as in P4 Chapter 12 |
 | Bessel process; squared Bessel process | quá trình Bessel; quá trình Bessel bình phương |
 | time change; Lévy's characterization | phép đổi thời gian, as in P4 Chapter 5; đặc trưng Lévy của chuyển động Brown |
