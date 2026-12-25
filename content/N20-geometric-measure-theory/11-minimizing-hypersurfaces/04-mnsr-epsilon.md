@@ -5,7 +5,7 @@ title: Small excess implies smooth
 When is the boundary of a minimizer near a point the graph of a Lipschitz function? Chapter 10 has an answer for varifolds: Allard's theorem. It asks for a small tilt excess and for a mass that is close to the area of one plane. For a minimizer the second condition follows from the first one, if we measure the tilt with the normal.
 
 ::: definition def:mnsr-regular (Regular and singular points) {lean="none: Mathlib has no sets of finite perimeter"}
-Let $E$ be a minimizer in $U$. A point $x \in U \cap \partial E$ is *regular* if it has a neighborhood in which $\partial E$ is a hypersurface of class $C^\infty$ and $E$ is one side of it. The set of the regular points is $\operatorname{reg}(E)$. The **singular set** of $E$ is
+Let $E$ be a minimizer in $U$. A point $x \in U \cap \partial E$ is *regular* if it has a neighborhood in which $\partial E$ is a hypersurface of class $C^\infty$ and $E$ is one side of it. The regular points form the set $\operatorname{reg}(E)$. The **singular set of a minimizer** $E$ is
 $$ \operatorname{sing}(E) = (U \cap \partial E) \setminus \operatorname{reg}(E) . $$ {#eq:mnsr-singular-set}
 :::
 

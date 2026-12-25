@@ -45,11 +45,11 @@ If $n = 2$, then $C'$ is, up to a null set, one of the sets $\emptyset$, $\mathb
 If $n \ge 3$, then $C'$ is a minimizer and $\operatorname{sing}(C^*) = \operatorname{sing}(C') \times \mathbb{R}$ by @lem:mnsr-product. The point $p$ is singular if and only if $C^*$ is not a half-space. This holds if and only if $C'$ is not a half-space, that is, if $C'$ is singular.
 :::
 
+The cone in @fig:mnsr-reduction is a drawing of the mechanism. In $\mathbb{R}^3$ a minimizing cone has no singular ray, as Section 11.7 shows.
+
 ::: figure fig:mnsr-reduction {fig=n20-mnsr-reduction width=0.95}
 (a) A cone with a singular ray. (b) The blow-up at a point $p$ of the ray. In the limit the cone becomes a product with the line through $p$. The section orthogonal to the line is a singular cone in one dimension less.
 :::
-
-The cone in @fig:mnsr-reduction is a drawing of the mechanism. In $\mathbb{R}^3$ a minimizing cone has no singular ray, as Section 11.7 shows.
 
 ## The size of the singular set
 
