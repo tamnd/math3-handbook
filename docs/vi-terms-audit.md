@@ -5078,6 +5078,13 @@ Words that need a choice:
 | level curve | đường mức |
 | condensed form (of a series), over the powers of 2 | dạng thu gọn theo các lũy thừa của $2$ |
 | Shannon's four conditions: labels, continuity, more choices, grouping | tên gọi; tính liên tục; nhiều lựa chọn hơn; phép nhóm |
+| belief; to believe in a law; price of a belief | niềm tin; tin vào một phân phối; cái giá của một niềm tin |
+| doubling (in a bet) | lần gấp đôi |
+| mean of the logarithm of a quotient | trung bình của lôgarit của thương. Always name the word trung bình |
+| midpoint of two laws; false peak | trung điểm của hai phân phối; đỉnh giả |
+| hash; hash value | hàm băm; giá trị băm, as in D12 |
+| noisy look at a bit; link of a chain | lần nhìn có nhiễu vào một bit; mắt xích |
+| loss of information | sự mất mát thông tin |
 
 Terms that the plan homes, by chapter:
 

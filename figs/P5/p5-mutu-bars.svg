@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="154.49pt" viewBox="0 0 377.67 154.49">
 <!-- figure p5-mutu-bars from figs/P5/p5-mutu-bars.py, function bars; fig:mutu-bars -->
-<metadata id="m3-figure">{"name": "p5-mutu-bars", "source": "figs/P5/p5-mutu-bars.py", "function": "bars", "labels": ["fig:mutu-bars"], "sha256": "6e963f612181f22923576fc37b8531c43fb04bace9718439c86ef29f699c7904", "alt": "Three rows of bars with the same total length 2.366. The first row is one bar for H(X, Y). The second row is H(X) with the length 1 and then H(Y | X). The third row is H(X | Y) with the length 0.785 and then H(Y). Two dashed lines at 0.785 and 1 mark the part where the bars for H(X) and H(Y) lie over each other. It is I(X; Y)."}</metadata>
+<metadata id="m3-figure">{"name": "p5-mutu-bars", "source": "figs/P5/p5-mutu-bars.py", "function": "bars", "labels": ["fig:mutu-bars"], "sha256": "0298edd30bfa6ecc4396fed40f98b8b7d1962bd75c6e29c45f347853b9ce852f", "alt": "Three rows of bars with the same total length 2.366. The first row is one bar for H(X, Y). The second row is H(X) with the length 1 and then H(Y | X). The third row is H(X | Y) with the length 0.785 and then H(Y). Two dashed lines at 0.785 and 1 mark the part where the bars for H(X) and H(Y) lie over each other. Below the three rows, between these two lines, a short solid bar shows this part: I(X; Y) = 0.215."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

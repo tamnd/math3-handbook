@@ -25,8 +25,9 @@ assert np.allclose(INFO, [1, 0.5310, 0.3199, 0.1984, 0.1247, 0.0789, 0.0502, 0.0
 BOUND = [0.64**k for k in range(STEPS + 1)]
 assert all(i <= b + 1e-12 for i, b in zip(INFO, BOUND))
 
-ALT = ("Eleven bars for k from 0 to 10. Their heights fall from 1 over 0.531 and 0.320 to less than 0.01. A line "
-       "of dots for the bound 0.64 to the power k starts at the same height 1 and stays a little above the bars.")
+ALT = ("Eleven bars for k from 0 to 10. Their heights fall from 1 over 0.531 and 0.320 to less than 0.01. A dashed "
+       "line with dots for the bound 0.64 to the power k starts at the same height 1 and after k = 0 stays a little "
+       "above the bars.")
 
 
 @figure("p5-mutu-processing", size=(FULL, 2.1), aspect="auto", alt=ALT)
