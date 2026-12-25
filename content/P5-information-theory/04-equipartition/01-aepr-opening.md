@@ -23,9 +23,9 @@ From row to row the number of words grows and the probability of each word falls
 
 ## A short list
 
-Now we want a list of words that contains the result with a good chance. The list of all words has $2^{1000}$ entries, and a number of $1000$ bits is needed to point at one of them. Take only the words with $85$ to $115$ ones. Their number and their probability are
+Now we want a list of words that contains the result with a good chance. The list of all words has $2^{1000}$ entries, and we need $1000$ bits to point at one of them. Take only the words with $85$ to $115$ ones. Their number and their probability are
 $$ \sum_{k=85}^{115} \binom{1000}{k} \approx 2^{510.4} , \qquad \sum_{k=85}^{115} \binom{1000}{k} \, 0.1^k \, 0.9^{1000 - k} \approx 0.898 . $$ {#eq:aepr-band}
-So a number of $511$ bits is enough in $898$ of $1000$ cases. We save nearly half of the bits. The list contains only the part $2^{-489.6}$ of all words.
+So $511$ bits are enough in $898$ of $1000$ cases. We save nearly half of the bits. The list contains only the part $2^{-489.6}$ of all words.
 
 The program computes both sums with exact integers, so no rounding can spoil the result. The chance of a $1$ is the fraction `a/b`, and all words get the common denominator $b^n$.
 
@@ -44,7 +44,7 @@ func Band(n, lo, hi, a, b int64) (logSize, prob float64) {
 }
 ```
 
-The number $469.0$ is $1000 \cdot h(0.1)$, where $h$ is the binary entropy function of Chapter 1. So the entropy appears here as an exponent. A word with $100$ ones has the probability $2^{-1000 \, h(0.1)}$, and words that really occur have nearly this exponent. The rest of the chapter explains three things about this picture:
+The number $469.0$ is $1000 \cdot h(0.1)$, where $h$ is the binary entropy function of Chapter 1. So the entropy appears here as an exponent. A word with $100$ ones has the probability $2^{-1000 \, h(0.1)}$, and the words that occur have nearly this exponent. The rest of the chapter explains three things about this picture:
 
 1. why the exponent of the word that occurs is near $nH$, for each law and not only for coins;
 2. how many words we need for a given probability, such as $0.99$;

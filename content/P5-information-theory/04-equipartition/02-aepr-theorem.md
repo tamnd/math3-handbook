@@ -8,7 +8,7 @@ Now put the random word into its own probability. The number $p(X^n)$ is a rando
 $$ \mathbb{E} \log \frac1{p(X_1)} = \sum_x p(x) \log \frac1{p(x)} = H(p) . $$ {#eq:aepr-mean}
 So the law of large numbers says at once that $\frac1n \log \frac1{p(X^n)}$ is close to $H(p)$.
 
-Take a law with four letters $a, b, c, d$ and the chances $\frac12, \frac14, \frac18, \frac18$. The logarithms $\log \frac1{p(x)}$ are $1, 2, 3, 3$, and $H(p) = 1.75$. The word $abacadab$ has the logarithm $1 + 2 + 1 + 3 + 1 + 3 + 1 + 2 = 14$, so its probability is $2^{-14}$, and $\frac{14}8 = 1.75$ is exactly the entropy. The word $aaaaaaaa$ has the mean $1$, and $dddddddd$ has the mean $3$. Long words that really occur have a mean near $1.75$.
+Take a law with four letters $a, b, c, d$ and the chances $\frac12, \frac14, \frac18, \frac18$. The logarithms $\log \frac1{p(x)}$ are $1, 2, 3, 3$, and $H(p) = 1.75$. The word $abacadab$ has the logarithm $1 + 2 + 1 + 3 + 1 + 3 + 1 + 2 = 14$, so its probability is $2^{-14}$, and $\frac{14}8 = 1.75$ is exactly the entropy. The word $aaaaaaaa$ has the mean $1$, and $dddddddd$ has the mean $3$. The long words that occur have a mean near $1.75$.
 
 How close is it? The variance of one term decides.
 

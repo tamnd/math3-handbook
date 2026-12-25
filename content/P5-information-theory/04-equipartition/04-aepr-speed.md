@@ -2,7 +2,7 @@
 title: The speed
 ---
 
-For the coin with the chance $0.1$ and $n = 1000$, the least set of words with the probability $0.99$ needs $531.5$ bits, and $nH = 469.0$. The difference of $62.5$ bits is not small. @thm:aepr-source-coding says only that the difference is at most $300.7$. How large is it really, and how does it depend on $n$ and on the error?
+For the coin with the chance $0.1$ and $n = 1000$, the least set of words with the probability $0.99$ needs $531.5$ bits, and $nH = 469.0$. The difference of $62.5$ bits is not small. @thm:aepr-source-coding says only that the difference is at most $300.7$. How large is it exactly, and how does it depend on $n$ and on the error?
 
 The central limit theorem answers this. The exponent $\log \frac1{p(X^n)}$ is a sum of $n$ independent terms with the mean $H$ and the variance $V$. So it is close to a normal variable with the mean $nH$ and the standard deviation $\sqrt{nV}$, which is $30.1$ for the coin. To catch the part $0.99$ of the probability, we take the exponents up to $2.33$ standard deviations above the mean. This gives $469.0 + 2.33 \cdot 30.1 = 539.0$ bits, which is much closer to the truth.
 
