@@ -388,7 +388,7 @@ volumes:
     slug: monoidal-categories
     shelf: F
     level: graduate
-    budget: 400
+    budget: 425
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
     status: writing
@@ -2169,7 +2169,7 @@ volumes:
     budget: 475
     prerequisites: [P1, N3]
     msc: ["94A", "62B"]
-    status: writing
+    status: planned
   - code: P6
     title: Stochastic Calculus
     slug: stochastic-calculus
