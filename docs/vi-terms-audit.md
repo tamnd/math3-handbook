@@ -5103,7 +5103,7 @@ Words that need a choice:
 | dual object; dual space; dual representation | vật đối ngẫu; không gian đối ngẫu; biểu diễn đối ngẫu, as in A8 |
 | left dual, right dual | đối ngẫu trái, đối ngẫu phải; the convention of side is said at the definition, because books differ |
 | rigid; pivotal; spherical | cứng; pivotal, not translated; cầu |
-| trace; dimension; quantum dimension | vết; chiều; chiều lượng tử |
+| trace; dimension; quantum dimension | vết; số chiều; số chiều lượng tử |
 | comultiplication; counit; coproduct of objects | phép đối nhân; đối đơn vị; đối tích. Some Vietnamese texts say đối tích for the comultiplication, and F14 does not |
 | antipode; antipodal | ánh xạ đối cực; xuyên tâm đối, as in G4. The two words never meet |
 | convolution (of linear maps; of functors) | tích chập; tích chập Day |
@@ -5145,7 +5145,7 @@ Terms that the plan homes, by chapter:
 | 6 | dual object; rigid category; tensor category | vật đối ngẫu; phạm trù cứng; phạm trù tensor |
 | 6 | compact closed category; invertible object | phạm trù đóng compact; vật khả nghịch |
 | 6 | pivotal category; spherical category | phạm trù pivotal; phạm trù cầu |
-| 6 | categorical trace; categorical dimension; Temperley-Lieb category | vết phạm trù; chiều phạm trù; phạm trù Temperley-Lieb |
+| 6 | categorical trace; categorical dimension; Temperley-Lieb category | vết phạm trù; số chiều phạm trù; phạm trù Temperley-Lieb |
 | 7 | enriched category; enriched functor; enriched natural transformation | phạm trù làm giàu; hàm tử làm giàu; phép biến đổi tự nhiên làm giàu |
 | 7 | change of enrichment; Lawvere metric space | phép đổi phạm trù làm giàu; không gian mêtric Lawvere |
 | 7 | tensored category; cotensored category | phạm trù có tensor; phạm trù có đối tensor |
