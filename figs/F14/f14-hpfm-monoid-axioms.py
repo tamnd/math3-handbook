@@ -5,7 +5,7 @@ The program checks the laws on Sweedler's algebra, which has a product and a cop
 
 from mhb.figlib import FULL, figure
 
-from _hopf14 import dot, equal, ring, sweedler
+from _hopf14 import LAP, dot, equal, ring, sweedler
 from _strings14 import strand, turn
 
 H = sweedler()
@@ -32,7 +32,7 @@ def monoid_axioms(a):
             strand(a, [at(*p) for p in pts])
 
         def meet(x0, x1, y):
-            strand(a, [at(*p) for p in turn(x0, x1, y, -0.35)])
+            strand(a, [at(*p) for p in [(x0, y + LAP)] + turn(x0, x1, y, -0.35) + [(x1, y + LAP)]])
             dot(a, at((x0 + x1) / 2, y - 0.35))
             return (x0 + x1) / 2
 

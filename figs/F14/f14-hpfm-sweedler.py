@@ -64,8 +64,6 @@ def picture(a):
             a.label((x + w / 2, y + h / 2), TABLE[i][j], pos="center", size="small",
                     color="muted" if TABLE[i][j] == "0" else "ink")
     ox, oy, r, s = 7.6, 2 * h, 1.35, 0.85
-    a.segment((ox - 1.75, oy), (ox + 1.75, oy), color="light")
-    a.segment((ox, oy - 1.75), (ox, oy + 1.75), color="light")
     v = "x"
     for k, pos in enumerate(("right", "above", "left", "below")):
         t = k * pi / 2

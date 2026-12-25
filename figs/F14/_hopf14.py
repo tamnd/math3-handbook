@@ -13,6 +13,7 @@ from itertools import product
 from _strings14 import strand, turn
 
 R = 2.7                                                # the size of the dots and rings, in points
+LAP = 0.03                                             # a turn overlaps the strands at its ends, so no gap shows
 
 
 class Algebra:
@@ -89,7 +90,7 @@ def ring(c, p):
 
 def mul(c, x0: float, x1: float, y: float, h: float = 0.4):
     """A product: strands from (x0, y) and (x1, y) meet at a dot. Returns the place of the dot."""
-    strand(c, turn(x0, x1, y, -h))
+    strand(c, [(x0, y + LAP)] + turn(x0, x1, y, -h) + [(x1, y + LAP)])
     p = ((x0 + x1) / 2, y - h)
     dot(c, p)
     return p
@@ -97,7 +98,7 @@ def mul(c, x0: float, x1: float, y: float, h: float = 0.4):
 
 def comul(c, x0: float, x1: float, y: float, h: float = 0.4):
     """A coproduct: a strand splits at a dot and goes on at (x0, y) and (x1, y). Returns the place of the dot."""
-    strand(c, turn(x0, x1, y, h))
+    strand(c, [(x0, y - LAP)] + turn(x0, x1, y, h) + [(x1, y - LAP)])
     p = ((x0 + x1) / 2, y + h)
     dot(c, p)
     return p
