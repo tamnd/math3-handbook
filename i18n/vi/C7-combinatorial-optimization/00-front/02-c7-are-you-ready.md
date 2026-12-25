@@ -22,7 +22,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 6. Lấy ba tam giác không có đỉnh chung và thêm một đỉnh $v$. Nối $v$ với một đỉnh của mỗi tam giác. Một cặp ghép lớn nhất của đồ thị mười đỉnh này có bao nhiêu cạnh? Tập đỉnh nào chứng minh điều đó?
 7. Trong một đồ thị hai phía, cả hai phía có $n$ đỉnh, và mỗi đỉnh có ba cạnh. Hãy chứng minh rằng đồ thị có một cặp ghép hoàn hảo. Một phủ đỉnh nhỏ nhất có bao nhiêu đỉnh?
-8. Một đồ thị liên thông có đúng bốn đỉnh bậc lẻ. Bạn có thể đi qua mỗi cạnh đúng một lần trong một lần đi không? Hãy chỉ ra rằng hai đường đi không có cạnh chung là đủ để đi qua mỗi cạnh một lần.
+8. Một đồ thị liên thông có đúng bốn đỉnh bậc lẻ. Bạn có thể đi qua mỗi cạnh đúng một lần trong một lần đi không? Hãy chỉ ra rằng hai hành trình không có cạnh chung là đủ để đi qua mỗi cạnh một lần.
 
 ## Thuật toán
 

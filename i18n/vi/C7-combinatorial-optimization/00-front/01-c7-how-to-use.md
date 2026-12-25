@@ -1,16 +1,16 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C7-combinatorial-optimization/00-front/01-c7-how-to-use.md
-source_hash: "532a18e4"
+source_hash: "4317a68d"
 translator: agent
 reviewed_by: ""
 ---
 
-Tám thị trấn được nối với nhau bằng mười hai con đường, và tổng độ dài của mọi con đường là 57 km. Một người lái xe muốn xuất phát từ một thị trấn, ghé mỗi thị trấn còn lại đúng một lần rồi về nhà. Hành trình ngắn nhất là hành trình nào? Có $5040/2 = 2520$ hành trình, nên một người kiên nhẫn có thể thử hết. Hành trình tốt nhất dài 38 km. Với 30 thị trấn, số hành trình là một số có 31 chữ số, và không máy tính nào thử hết được.
+Tám thị trấn được nối với nhau bằng mười hai con đường, và tổng độ dài của mọi con đường là 57 km. Một người lái xe muốn xuất phát từ một thị trấn, ghé mỗi thị trấn còn lại đúng một lần rồi về nhà. Lộ trình ngắn nhất là lộ trình nào? Có $5040/2 = 2520$ lộ trình, nên một người kiên nhẫn có thể thử hết. Lộ trình tốt nhất dài 38 km. Với 30 thị trấn, số lộ trình là một số có 31 chữ số, và không máy tính nào thử hết được.
 
-Bốn câu hỏi khác trên cùng bản đồ trông rất giống câu hỏi này. Đường ngắn nhất giữa hai thị trấn A và G dài 15 km. Mạng đường rẻ nhất nối mọi thị trấn dài 31 km. Cách rẻ nhất để ghép các thị trấn thành bốn cặp tốn 18 km. Và nếu ta chia các thị trấn thành hai nhóm, thì nhiều nhất 48 trong 57 km đường chạy giữa hai nhóm. Mỗi câu hỏi có hữu hạn ứng viên, và lần nào số ứng viên cũng bùng nổ. Vậy mà ba câu hỏi đầu có thuật toán nhanh, còn với câu hỏi cuối và với hành trình thì ta chưa biết thuật toán nhanh nào.
+Bốn câu hỏi khác trên cùng bản đồ trông rất giống câu hỏi này. Đường ngắn nhất giữa hai thị trấn A và G dài 15 km. Mạng đường rẻ nhất nối mọi thị trấn dài 31 km. Cách rẻ nhất để ghép các thị trấn thành bốn cặp tốn 18 km. Và nếu ta chia các thị trấn thành hai nhóm, thì nhiều nhất 48 trong 57 km đường chạy giữa hai nhóm. Mỗi câu hỏi có hữu hạn ứng viên, và lần nào số ứng viên cũng bùng nổ. Vậy mà ba câu hỏi đầu có thuật toán nhanh, còn với câu hỏi cuối và với lộ trình thì ta chưa biết thuật toán nhanh nào.
 
-Đằng sau mỗi câu hỏi đó còn có một câu hỏi thứ hai. Làm sao thuyết phục một người bạn rằng không hành trình nào ngắn hơn 38 km, mà không đưa ra danh sách 2520 hành trình? Hãy vẽ một hình tròn quanh mỗi thị trấn, với bán kính 3 quanh hai thị trấn A và F và bán kính 2 quanh sáu thị trấn còn lại, sao cho không có hai hình tròn nào chồng lên nhau. Mỗi hành trình đi vào và đi ra khỏi mỗi hình tròn, nên độ dài của nó ít nhất bằng hai lần tổng các bán kính, tức là $2 \cdot 18 = 36$. Bây giờ hãy đào một con hào rộng 1 bao quanh cả hai hình tròn của C và F. Mỗi hành trình đi qua con hào này hai lần, và như vậy có thêm 2 km. Vậy mỗi hành trình dài ít nhất 38 km. Chín con số của chứng minh này là một nghiệm của một bài toán quy hoạch tuyến tính, bài toán đối ngẫu của bài toán cho hành trình. Phần lớn các thuật toán trong cuốn sách này tìm ra một chứng minh như vậy cùng với đáp án của chúng. @fig:c7-chapter-graph cho thấy mười hai chương của cuốn sách trong năm phần và cách chúng phụ thuộc vào nhau.
+Đằng sau mỗi câu hỏi đó còn có một câu hỏi thứ hai. Làm sao thuyết phục một người bạn rằng không lộ trình nào ngắn hơn 38 km, mà không đưa ra danh sách 2520 lộ trình? Hãy vẽ một hình tròn quanh mỗi thị trấn, với bán kính 3 quanh hai thị trấn A và F và bán kính 2 quanh sáu thị trấn còn lại. Hãy đo dọc theo các con đường. Khi đó không có hai hình tròn nào chồng lên nhau, vì tổng của hai bán kính không bao giờ lớn hơn khoảng cách giữa hai thị trấn. Mỗi lộ trình đi vào và đi ra khỏi mỗi hình tròn, nên độ dài của nó ít nhất bằng hai lần tổng các bán kính, tức là $2 \cdot 18 = 36$. Bây giờ hãy đào một con hào rộng 1 bao quanh cả hai hình tròn của C và F. Mỗi lộ trình đi qua con hào này hai lần, và như vậy có thêm 2 km. Vậy mỗi lộ trình dài ít nhất 38 km. Chín con số của chứng minh này là một nghiệm của một bài toán quy hoạch tuyến tính, bài toán đối ngẫu của bài toán cho lộ trình. Phần lớn các thuật toán trong cuốn sách này tìm ra một chứng minh như vậy cùng với đáp án của chúng. @fig:c7-chapter-graph cho thấy mười hai chương của cuốn sách trong năm phần và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:c7-chapter-graph {fig=c7-front-chapter-graph width=0.95}
 Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của năm phần. Chương 12, được tô nền, chứa cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Điều này cũng đúng với các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ các mũi tên mà không dãy mũi tên nào khác cho được. Một chương thường chỉ cần vài mục của một chương trước, và các lộ trình đọc dưới đây có tính đến điều này.
@@ -20,19 +20,19 @@ Mười hai chương của cuốn sách này, với tên ngắn, trong các khun
 
 Một công ty phải gửi từng bưu kiện, xếp từng ca làm việc và đặt từng đường cáp. Mỗi việc đó là một lựa chọn trong một danh sách hữu hạn nhưng dài đến mức không đọc hết được. Cuốn sách này xử lý các lựa chọn như vậy bằng một phương pháp. Hãy viết các ứng viên thành những điểm có tọa độ 0 và 1. Hãy lấy bao lồi của chúng, và mô tả nó bằng các bất đẳng thức tuyến tính. Khi đó một bài toán quy hoạch tuyến tính tìm ra ứng viên tốt nhất, và bài toán đối ngẫu chứng minh rằng nó là tốt nhất.
 
-Với một số bài toán, các bất đẳng thức ít và đơn giản, và phương pháp cho một thuật toán nhanh. Với các cặp ghép của một đồ thị, số bất đẳng thức lớn theo hàm mũ, và năm 1965 Edmonds đã cho thấy điều đó không quan trọng. Với các hành trình trên một bản đồ, không ai biết hết các bất đẳng thức. Ngay cả khi đó một phần của chúng vẫn có ích, vì bài toán quy hoạch tuyến tính cho một cận, và ta có thể so sánh một thuật toán tốt với cận ấy. Đó là con đường tới cột mốc của cuốn sách. Thuật toán của Christofides và Serdyukov tìm được một hành trình dài không quá 3/2 lần hành trình ngắn nhất, với mọi bảng khoảng cách thỏa mãn bất đẳng thức tam giác.
+Với một số bài toán, các bất đẳng thức ít và đơn giản, và phương pháp cho một thuật toán nhanh. Với các cặp ghép của một đồ thị, số bất đẳng thức lớn theo hàm mũ, và năm 1965 Edmonds đã cho thấy điều đó không quan trọng. Với các lộ trình trên một bản đồ, không ai biết hết các bất đẳng thức. Ngay cả khi đó một phần của chúng vẫn có ích, vì bài toán quy hoạch tuyến tính cho một cận, và ta có thể so sánh một thuật toán tốt với cận ấy. Đó là con đường tới cột mốc của cuốn sách. Thuật toán của Christofides và Serdyukov tìm được một lộ trình dài không quá 3/2 lần lộ trình ngắn nhất, với mọi bảng khoảng cách thỏa mãn bất đẳng thức tam giác.
 
 Khi học xong cuốn sách, bạn có thể:
 
 - viết một bài toán tổ hợp thành một bài toán quy hoạch tuyến tính trên một đa diện lồi, và chứng minh rằng các góc của nó có tọa độ nguyên hoặc chỉ ra một góc không như vậy;
 - đọc một định lý dạng “số lớn nhất bằng số nhỏ nhất” từ bài toán đối ngẫu của một bài toán quy hoạch tuyến tính;
 - tìm luồng có chi phí nhỏ nhất, mọi lát cắt nhỏ nhất của một mạng, và một cặp ghép hoàn hảo rẻ nhất cùng chứng minh của nó;
-- lập lộ trình cho một người đưa thư phải đi qua mọi con phố, và giải thích vì sao hành trình qua mọi thị trấn khó hơn nhiều;
+- lập lộ trình cho một người đưa thư phải đi qua mọi con phố, và giải thích vì sao lộ trình qua mọi thị trấn khó hơn nhiều;
 - tìm một tập độc lập trong cả hai matroid, và tìm cực tiểu của một hàm dưới môđun;
 - làm tròn nghiệm của một bài toán quy hoạch tuyến tính hoặc quy hoạch nửa xác định, và chứng minh bạn mất bao nhiêu;
 - xây dựng một thuật toán xấp xỉ nâng giá lên cho đến khi trả đủ;
-- chứng minh tỉ số 3/2 cho hành trình, và nói chính xác những gì đã biết ở dưới 3/2;
-- tính một cận dưới cho một hành trình, và dùng nó để chứng minh rằng một hành trình đã cho là ngắn nhất.
+- chứng minh tỉ số 3/2 cho lộ trình, và nói chính xác những gì đã biết ở dưới 3/2;
+- tính một cận dưới cho một lộ trình, và dùng nó để chứng minh rằng một lộ trình đã cho là ngắn nhất.
 
 ## Cuốn sách này dành cho ai
 
@@ -40,11 +40,11 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong C4
 
 Bạn cần những phần sau của các cuốn sách trước.
 
-- Từ C4: các tập đa diện và bổ đề Farkas ở Chương 1, quy hoạch tuyến tính và phương pháp đơn hình ở Mục 5.1 đến 5.5, và tính đối ngẫu ở Mục 5.6. Chương 11 còn cần quy hoạch nửa xác định ở Mục 9.7.
-- Từ D3 và D1: cây, đường đi Euler, và các định lý về cặp ghép của Hall và Kőnig, có trong D1. Công thức Tutte và Berge cùng các bông hoa của Edmonds nằm ở D3, Chương 2.
+- Từ C4: các tập đa diện và bổ đề Farkas ở Chương 1, quy hoạch tuyến tính và phương pháp đơn hình ở Mục 5.1 đến 5.5, và tính đối ngẫu ở Mục 5.6. Chương 7 và 12 còn dùng đối ngẫu Lagrange ở Chương 4 và nhánh và cận ở Mục 12.5. Chương 11 còn cần quy hoạch nửa xác định ở Mục 9.7.
+- Từ D3 và D1: cây, đường đi Euler, và các định lý về cặp ghép của Hall và Kőnig, có trong D1. Các thuật toán của Kruskal và Dijkstra nằm ở D1, Mục 11.4 và 16.6. Định lý Menger nằm ở D3, Chương 1. Công thức Tutte và Berge cùng các bông hoa của Edmonds nằm ở D3, Chương 2.
 - Từ D12: đường đi ngắn nhất và cây khung ở Chương 6 và 7, matroid ở Mục 7.5, quy hoạch động ở Chương 8, luồng và lát cắt ở Chương 9, và các bài toán NP-đầy đủ ở Chương 11.
 - Từ A1: định thức, và các ma trận nửa xác định dương ở Chương 12.
-- Từ P1: kỳ vọng ở Mục 4.1 đến 4.4.
+- Từ P1: kỳ vọng ở Mục 4.1 đến 4.4. Chương 11 còn dùng phân phối chuẩn ở Mục 6.3.
 
 Bạn không cần lý thuyết độ đo, giải tích hàm hay lý thuyết độ phức tạp ngoài D12. Cuốn sách không nhắc lại phương pháp đơn hình, thuật toán bông hoa không có chi phí, hay các thuật toán tìm luồng lớn nhất. Nó nói lại chúng làm được gì và nêu tên mục có chúng. Hãy làm bài kiểm tra @sec:c7-are-you-ready trước. Bài này mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -82,7 +82,7 @@ Một vài đối tượng trở lại trong nhiều chương. Hãy thử mỗi 
 - Bản đồ tám thị trấn từ A đến H, với độ dài của mười hai con đường.
 - Tam giác, mà cặp ghép phân số tốt nhất của nó có ba cạnh với giá trị 1/2.
 - Chu trình có năm đỉnh, rất xa với đồ thị hai phía và có một nghiệm tốt bằng các vectơ.
-- Hai tam giác nối với nhau bằng ba đường đi, trên đó cận cho hành trình quá nhỏ.
+- Hai tam giác nối với nhau bằng ba đường đi, trên đó cận cho lộ trình quá nhỏ.
 - Đồ thị đầy đủ có bốn đỉnh, với 16 cây khung và 3 cặp ghép hoàn hảo của nó.
 
 ## Ký hiệu

@@ -5656,7 +5656,7 @@ Words that need a choice:
 | capacity (of an arc) | khả năng thông qua, as in D12. Dung lượng is the capacity of a channel in P5 |
 | cut; minimum cut; cut (as an added inequality) | lát cắt; lát cắt cực tiểu; nhát cắt, and mặt phẳng cắt for a cutting plane |
 | arc; edge; digraph | cung; cạnh; đồ thị có hướng |
-| tour; walk; trail; closed walk | hành trình; đường đi, as in D3; vết; đường đi khép kín |
+| tour; walk; trail; closed walk | lộ trình, as in D12 and C4; hành trình, đường đi không lặp cạnh and hành trình khép kín, as in D1 and D3 |
 | arborescence | cây có hướng từ gốc. The registry concept of D3 is cây có hướng về gốc, whose arcs go to the root; in C7 the arcs leave the root, and the text says so at the first use |
 | blossom; to shrink; to expand; pseudonode | bông hoa, as in D3; co lại; mở ra; đỉnh giả |
 | moat; circle (around a town) | hào; hình tròn |
@@ -5669,7 +5669,7 @@ Words that need a choice:
 | value oracle; independence oracle | thủ tục cho giá trị; thủ tục kiểm tra tính độc lập |
 | facility; client; to open (a facility) | cơ sở phục vụ; khách hàng; mở. Cơ sở alone is a base |
 | terminal (of a Steiner tree); Steiner vertex | đỉnh bắt buộc; đỉnh Steiner |
-| travelling salesman problem; subtour | bài toán người du lịch; hành trình con |
+| travelling salesman problem; subtour | bài toán người du lịch; lộ trình con |
 | approximation algorithm; ratio; hardness of approximation | thuật toán xấp xỉ; tỉ số; độ khó của việc xấp xỉ |
 | postman; assignment; doubling | người đưa thư; phép phân công; nhân đôi |
 
@@ -5701,7 +5701,7 @@ Terms that the plan homes, by chapter:
 | 10 | maximum satisfiability problem; primal-dual method | bài toán thỏa được cực đại; phương pháp gốc-đối ngẫu |
 | 10 | Steiner tree; Steiner forest; facility location problem | cây Steiner; rừng Steiner; bài toán đặt cơ sở phục vụ |
 | 11 | vector program; random hyperplane rounding; low-rank solution; vector coloring | bài toán quy hoạch vectơ; phép làm tròn bằng siêu phẳng ngẫu nhiên; nghiệm hạng thấp; phép tô màu vectơ |
-| 12 | metric travelling salesman problem; Christofides-Serdyukov algorithm; subtour relaxation | bài toán người du lịch metric; thuật toán Christofides-Serdyukov; bài toán nới lỏng theo hành trình con |
+| 12 | metric travelling salesman problem; Christofides-Serdyukov algorithm; subtour relaxation | bài toán người du lịch metric; thuật toán Christofides-Serdyukov; bài toán nới lỏng theo lộ trình con |
 | 12 | one-tree; Held-Karp bound; asymmetric travelling salesman problem | 1-cây; cận Held-Karp; bài toán người du lịch không đối xứng |
 
 Volumes named in the front and back matter: C4 Tối ưu hóa; D3 Lý thuyết đồ thị; D1 Toán rời rạc; D12 Thuật toán; A1 Đại số tuyến tính; P1 Xác suất; C32 Quy hoạch nửa xác định và tổng bình phương; C33 Quy hoạch nguyên; C34 Thiết kế cơ chế; D13 Tập sắp thứ tự, dàn và matroid; D14 Độ phức tạp tính toán; D15 Thuật toán ngẫu nhiên hóa; P8 Xác suất nhiều chiều.
