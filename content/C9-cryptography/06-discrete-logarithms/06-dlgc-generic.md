@@ -11,6 +11,23 @@ The baby-step giant-step method of T1 (@alg:ord-bsgs) stores the baby steps $g^j
 The rho method of T4 needs almost no memory. It walks through elements of the form $g^{a_i} h^{b_i}$, where each step depends only on the element, until an element repeats. A repeat $g^{a_i} h^{b_i} = g^{a_j} h^{b_j}$ gives $(a_i - a_j) \equiv x (b_j - b_i) \pmod q$, which gives $x$ when $b_i \ne b_j$. If the walk behaves like a random map, the number of distinct elements before the first repeat has the mean $\sqrt{\pi q/2} + O(1)$ by @thm:eccr-rho-bound. For the running group this is $\sqrt{\pi \cdot 1019/2} \approx 40.0$. The walk is not a random map, so we measure it. @fig:dlgc-generic shows the mean over 300 walks for ten prime orders from $2^{11}$ to $2^{20}$. Each walk multiplies by one of 32 fixed elements $g^a h^b$, and a hash of the current element chooses which. All ten means lie within 5 percent of $\sqrt{\pi q/2}$.
 
 ```go file=examples/C9/dlog/dlog.go region=rho
+// RhoLength runs a walk with 32 multipliers g^a h^b from a random start
+// g^a0 h^b0 in the subgroup of order q modulo p, and returns the number of
+// distinct elements before the first repeat: the length of the tail and the
+// cycle of the rho.
+func RhoLength(p, q, g, h int64, rnd *rand.Rand) int {
+    var mult [32]int64
+    for i := range mult {
+        mult[i] = powMod(g, rnd.Int63n(q), p) * powMod(h, rnd.Int63n(q), p) % p
+    }
+    y := powMod(g, rnd.Int63n(q), p) * powMod(h, rnd.Int63n(q), p) % p
+    seen := make(map[int64]bool)
+    for !seen[y] {
+        seen[y] = true
+        y = y * mult[(uint64(y)*0x9E3779B1&0xFFFFFFFF)>>27] % p
+    }
+    return len(seen)
+}
 ```
 
 ::: figure fig:dlgc-generic {fig=c9-dlgc-generic width=0.8}
@@ -44,6 +61,49 @@ The kangaroos of @ex:dlgc-kangaroo. The places are the exponents modulo 1019, cl
 :::
 
 ```go file=examples/C9/dlog/dlog.go region=kangaroo
+// Kangaroo looks for x in [lo, hi] with g^x = h modulo p, where g has order
+// q. The jumps are 1, 2, 4, ..., 2^(k-1), and an element y jumps by the entry
+// y mod k. The tame kangaroo starts at g^hi and makes n jumps; its last place
+// is the trap. The wild kangaroo starts at h and jumps until it lands on the
+// trap or has gone past it. The result is x mod q, whether it was found, and
+// the number of jumps of both kangaroos.
+func Kangaroo(p, q, g, h, lo, hi int64, k, n int) (x int64, ok bool, jumps int) {
+    step := make([]int64, k)
+    mult := make([]int64, k)
+    for j := range step {
+        step[j] = int64(1) << j
+        mult[j] = powMod(g, step[j], p)
+    }
+    y, d := powMod(g, hi, p), int64(0)
+    for i := 0; i < n; i++ {
+        j := y % int64(k)
+        y, d = y*mult[j]%p, d+step[j]
+    }
+    trap, dtrap := y, d
+    w, dw := h, int64(0)
+    jumps = n
+    for dw <= hi-lo+dtrap {
+        if w == trap {
+            return ((hi+dtrap-dw)%q + q) % q, true, jumps
+        }
+        j := w % int64(k)
+        w, dw = w*mult[j]%p, dw+step[j]
+        jumps++
+    }
+    return 0, false, jumps
+}
+
+func powMod(b, e, m int64) int64 {
+    r := int64(1)
+    b %= m
+    for ; e > 0; e >>= 1 {
+        if e&1 == 1 {
+            r = r * b % m
+        }
+        b = b * b % m
+    }
+    return r
+}
 ```
 
 ## Shoup's lower bound

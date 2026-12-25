@@ -1,0 +1,12 @@
+key: shoup1997
+type: inproceedings
+authors: [Victor Shoup]
+title: Lower bounds for discrete logarithms and related problems
+booktitle: Advances in Cryptology, EUROCRYPT '97
+series: Lecture Notes in Computer Science 1233
+publisher: Springer
+year: 1997
+pages: 256-266
+doi: 10.1007/3-540-69053-0_18
+open: false
+note: Defines generic algorithms, which see group elements only through random encodings, and proves that such an algorithm needs about the square root of the largest prime factor of the group order to find discrete logarithms or to solve the Diffie-Hellman problems.

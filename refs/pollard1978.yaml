@@ -1,0 +1,12 @@
+key: pollard1978
+type: article
+authors: [John M. Pollard]
+title: "Monte Carlo methods for index computation (mod p)"
+journal: Mathematics of Computation
+volume: 32
+number: 143
+year: 1978
+pages: 918-924
+doi: 10.1090/S0025-5718-1978-0491431-9
+open: true
+note: Gives the rho method for discrete logarithms modulo a prime, and the kangaroo (lambda) method for a logarithm that lies in a known interval.

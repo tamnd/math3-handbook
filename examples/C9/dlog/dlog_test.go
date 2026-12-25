@@ -154,7 +154,9 @@ func TestIndexCalculus(t *testing.T) {
 		same(t, "check", powMod(r, logs[i], p), base[i])
 	}
 	same(t, "relations kept", len(used), 4)
-	same(t, "last relation", used[3], int64(312))
+	for i, k := range []int64{1, 232, 276, 312} {
+		same(t, "kept relation", used[i], k)
+	}
 	l572, s := TargetLog(p, r, 572, base, logs)
 	same(t, "s", s, int64(4))
 	same(t, "log_7 572", l572, int64(468))

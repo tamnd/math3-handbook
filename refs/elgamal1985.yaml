@@ -1,0 +1,12 @@
+key: elgamal1985
+type: article
+authors: [Taher ElGamal]
+title: A public key cryptosystem and a signature scheme based on discrete logarithms
+journal: IEEE Transactions on Information Theory
+volume: 31
+number: 4
+year: 1985
+pages: 469-472
+doi: 10.1109/TIT.1985.1057074
+open: false
+note: Gives the encryption scheme that sends (g^r, m h^r) for the public key h = g^x, and a signature scheme, both based on discrete logarithms modulo a prime.

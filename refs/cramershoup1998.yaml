@@ -1,0 +1,12 @@
+key: cramershoup1998
+type: inproceedings
+authors: [Ronald Cramer, Victor Shoup]
+title: A practical public key cryptosystem provably secure against adaptive chosen ciphertext attack
+booktitle: Advances in Cryptology, CRYPTO '98
+series: Lecture Notes in Computer Science 1462
+publisher: Springer
+year: 1998
+pages: 13-25
+doi: 10.1007/BFb0055717
+open: false
+note: Gives a public-key encryption scheme that is secure under adaptive chosen-ciphertext attacks if the decisional Diffie-Hellman problem is hard and the hash function is collision-resistant (universal one-way), without random oracles.

@@ -306,6 +306,8 @@ func TargetLog(p, r, t int64, base, logs []int64) (int64, int64) {
 	return -1, -1
 }
 
+// endregion
+
 // rank returns the rank modulo the prime l of the first n columns of rows.
 func rank(rows [][]int64, n int, l int64) int {
 	m := reduce(rows, n, l)
@@ -374,4 +376,3 @@ func crt(rs, ms []int64) int64 {
 	return x % m
 }
 
-// endregion

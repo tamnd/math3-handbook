@@ -1,0 +1,11 @@
+key: adleman1979
+type: inproceedings
+authors: [Leonard Adleman]
+title: A subexponential algorithm for the discrete logarithm problem with applications to cryptography
+booktitle: 20th Annual Symposium on Foundations of Computer Science (FOCS 1979)
+publisher: IEEE
+year: 1979
+pages: 55-60
+doi: 10.1109/SFCS.1979.2
+open: false
+note: Gives an index calculus algorithm for discrete logarithms modulo a prime, with relations over small primes, and shows that its running time is subexponential in the size of the prime.

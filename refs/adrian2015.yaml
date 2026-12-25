@@ -1,0 +1,11 @@
+key: adrian2015
+type: inproceedings
+authors: [David Adrian, Karthikeyan Bhargavan, Zakir Durumeric, Pierrick Gaudry, Matthew Green, J. Alex Halderman, Nadia Heninger, Drew Springall, Emmanuel Thomé, Luke Valenta, Benjamin VanderSloot, Eric Wustrow, Santiago Zanella-Béguelin, Paul Zimmermann]
+title: "Imperfect forward secrecy: how Diffie-Hellman fails in practice"
+booktitle: Proceedings of the 22nd ACM SIGSAC Conference on Computer and Communications Security (CCS 2015)
+publisher: ACM
+year: 2015
+pages: 5-17
+doi: 10.1145/2810103.2813707
+open: true
+note: Shows that the number field sieve for discrete logarithms modulo p has a precomputation that depends only on p, after which each logarithm is fast, and that many servers share a small number of primes. Section 2 gives the running time L_p(1/3, (64/9)^(1/3)).
