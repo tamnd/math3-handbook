@@ -5,5 +5,6 @@ title: "Information Theory: From Coding to Learning"
 publisher: Cambridge University Press
 year: 2025
 doi: 10.1017/9781108966351
+isbn: 978-1-108-83290-8
 open: false
-note: A modern textbook of information theory with divergences, coding, hypothesis testing, strong data processing and statistics.
+note: A graduate textbook that develops data compression, channel coding and rate-distortion theory with bounds for each block length, and applies information measures to statistics and learning.

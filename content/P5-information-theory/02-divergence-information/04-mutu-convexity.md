@@ -18,7 +18,7 @@ $$ \lambda p_1(x) \log \frac{\lambda p_1(x)}{\lambda q_1(x)} + (1 - \lambda) p_2
 The factors $\lambda$ and $1 - \lambda$ in the quotients cancel. Add over all $x$.
 :::
 
-With $q_1 = q_2 = q$ the theorem says that $D(p \,\Vert\, q)$ is convex in $p$. For the uniform law $u$ on $m$ letters this is $\log m - H(p)$. So $H$ is concave, as in @thm:entr-concave.
+With $q_1 = q_2 = q$ the theorem says that $D(p \,\Vert\, q)$ is convex in $p$. For the uniform law $u$ on $m$ letters this is $\log m - H(p)$. So $H$ is concave. This is a second proof of a fact from Chapter 1.
 
 ## Information as a function of the law and the channel
 
@@ -32,7 +32,7 @@ for the information between the input and the output.
 :::
 
 ::: proof
-1. The map $p \mapsto pW$ respects mixtures: $(\lambda p + (1 - \lambda) r)W = \lambda pW + (1 - \lambda) rW$. The entropy is concave by @thm:entr-concave, so $p \mapsto H(pW)$ is concave. The sum in @eq:mutu-ipw is linear in $p$. A concave function minus a linear one is concave.
+1. The map $p \mapsto pW$ respects mixtures: $(\lambda p + (1 - \lambda) r)W = \lambda pW + (1 - \lambda) rW$. The entropy is concave, as we saw above, so $p \mapsto H(pW)$ is concave. The sum in @eq:mutu-ipw is linear in $p$. A concave function minus a linear one is concave.
 
 2. Let $M = \lambda W + (1 - \lambda) V$. The joint law of input and output for $M$ is $p(x) M_x(y)$, and it is the mixture of the joint laws for $W$ and $V$. The product of the marginals is $p(x) (pM)(y)$. Since $pM = \lambda pW + (1 - \lambda) pV$, it is also the mixture of the two products. So @thm:mutu-jointly-convex gives $I(p, M) \le \lambda I(p, W) + (1 - \lambda) I(p, V)$.
 :::

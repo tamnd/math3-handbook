@@ -57,7 +57,7 @@ The laws of largest entropy on the six faces of a die for the means $2.5$, $3.5$
 
 ## The nearest law in a convex set
 
-For the uniform law $u$ on $m$ letters, $D(p \,\Vert\, u) = \log m - H(p)$. So the law of largest entropy is the law that is nearest to $u$, measured by the divergence. We now replace $u$ by any law $q$, and the means by any closed convex set $C$ of laws. Convex means that with two laws $C$ contains all their mixtures. Closed means that limits of sequences in $C$ are in $C$.
+For the uniform law $u$ on $m$ letters, $D(p \,\Vert\, u) = \log m - H(p)$. So the law of largest entropy is the law that is nearest to $u$, measured by the divergence. We now replace $u$ by any law $q$, and the means by any closed [[convex-set|convex set]] $C$ of laws. Convex means that with two laws $C$ contains all their mixtures. Closed means that limits of sequences in $C$ are in $C$.
 
 ::: theorem thm:mutu-projection (The nearest law) {lean="none: not in Mathlib"}
 Let $q$ be a law on $\mathcal{X}$, and let $C$ be a closed convex set of laws on $\mathcal{X}$ that contains a law with a finite divergence from $q$. Then exactly one law $p^* \in C$ has the least value of $D(p \,\Vert\, q)$ over $p \in C$. It is the **information projection** of $q$ on $C$. For all $p \in C$,
@@ -67,7 +67,7 @@ $$ D(p \,\Vert\, q) \ge D(p \,\Vert\, p^*) + D(p^* \,\Vert\, q) . $$ {#eq:mutu-p
 ::: proof
 *Existence.* Let $S$ be the support of $q$, and let $C_S$ be the set of the laws in $C$ that are $0$ outside $S$. These are the laws of $C$ with a finite divergence from $q$, so $C_S$ is not empty. It is closed and bounded in $\mathbb{R}^{\mathcal{X}}$, hence compact by @thm:cpt-heine-borel. On $C_S$ the function
 $$ D(p \,\Vert\, q) = \sum_{x \in S} \Big( p(x) \log p(x) + p(x) \log \frac1{q(x)} \Big) $$
-is continuous, since $t \log t$ is continuous on $[0, 1]$ (see the proof of @prop:mutu-continuous). By @thm:mcont-extreme-value it has a least value on $C_S$, at some $p^*$. All other laws of $C$ have the divergence $\infty$.
+is continuous, since $t \log t$ is continuous on $[0, 1]$. At $t = 0$ this is the limit $t \log t \to 0$. By @thm:mcont-extreme-value it has a least value on $C_S$, at some $p^*$. All other laws of $C$ have the divergence $\infty$.
 
 *Uniqueness.* The function $t \log t$ is strictly convex on $[0, 1]$: its second derivative is $\frac1{t \ln 2} > 0$ for $t > 0$, and it is continuous at $0$. So for two different laws in $C_S$ the divergence of their midpoint from $q$ is less than the mean of the two divergences. Two different laws with the least value would have a better midpoint, and this law is in $C$.
 

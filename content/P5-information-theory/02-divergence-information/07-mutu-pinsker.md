@@ -4,7 +4,7 @@ title: Pinsker's inequality
 
 A divergence of $0.03$ bits sounds small. But what does it say about the events that we can see? How different can the probability of one event be under $p$ and under $q$?
 
-P1 measures this with the total variation $d_{TV}(p, q)$, the largest value of $\lvert p(A) - q(A) \rvert$ over all sets $A \subseteq \mathcal{X}$. By @prop:markov-tv-formula it is half of the sum of all $\lvert p(x) - q(x) \rvert$, and the set $A = \{x : p(x) > q(x)\}$ attains it.
+P1 measures this with the [[total-variation-distance|total variation]] $d_{TV}(p, q)$, the largest value of $\lvert p(A) - q(A) \rvert$ over all sets $A \subseteq \mathcal{X}$. By @prop:markov-tv-formula it is half of the sum of all $\lvert p(x) - q(x) \rvert$, and the set $A = \{x : p(x) > q(x)\}$ attains it.
 
 ::: theorem thm:mutu-pinsker (Pinsker's inequality) {lean="none: not in Mathlib"}
 For all laws $p$ and $q$ on $\mathcal{X}$,
