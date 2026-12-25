@@ -27,23 +27,23 @@ $$ \int_D \frac{\nabla u \cdot \nabla\varphi}{\sqrt{1 + |\nabla u|^2}} \, dz = 0
 *Smoothness.* The function $G(p) = \sqrt{1 + |p|^2}$ is convex, but the eigenvalues of $D^2G(p)$ tend to $0$ for $|p| \to \infty$. So @thm:edg-smooth does not apply to $G$. Let $M$ be a bound for $|\nabla u|$. In @ex:edg-area there is a function $\tilde G \in C^\infty(\mathbb{R}^{n-1})$ with $\tilde G(p) = G(p)$ for $|p| \le M$, and the eigenvalues of $D^2\tilde G$ lie between two positive constants. Then $\nabla\tilde G(\nabla u) = \nabla G(\nabla u)$ almost everywhere, and $u \in H^1(D)$ is a weak solution of $\operatorname{div} \nabla\tilde G(\nabla u) = 0$. By @thm:edg-smooth $u \in C^\infty(D)$. Now we integrate by parts in @eq:mnsr-weak-equation and get @eq:mnsr-equation at each point.
 :::
 
-The proof of @thm:edg-smooth contains the theorem of De Giorgi, Nash and Moser (@thm:edg-holder) and the estimates of Schauder (@thm:esc-higher). For $n = 2$ the theorem says that $u$ is affine, because $u'' = 0$ is the equation. So a boundary in the plane consists of straight pieces wherever it is a graph.
+The proof of @thm:edg-smooth contains the theorem of De Giorgi, Nash and Moser (@thm:edg-holder) and the estimates of Schauder (@thm:esc-higher). For $n = 2$, which N11 leaves out, @eq:mnsr-weak-equation says that $u'/\sqrt{1 + u'^2}$ is constant. So $u$ is affine.
 
 ## A solution gives a minimizer
 
 ::: theorem thm:mnsr-graph-minimizes (Minimal graphs have least perimeter) {lean="none: Mathlib has no sets of finite perimeter"}
-Let $G \subset \mathbb{R}^{n-1}$ be open, and let $u \in C^2(G)$ solve the minimal surface equation. Then $E = \{ (z, t) : z \in G, \, t < u(z) \}$ is a minimizer in $G \times \mathbb{R}$.
+Let $D \subset \mathbb{R}^{n-1}$ be open, and let $u \in C^2(D)$ solve the minimal surface equation. Then $E = \{ (z, t) : z \in D, \, t < u(z) \}$ is a minimizer in $D \times \mathbb{R}$.
 :::
 
 ::: proof
-The normal in @eq:mnsr-graph-normal does not contain $t$. So it defines a field on all of $G \times \mathbb{R}$,
+The normal in @eq:mnsr-graph-normal does not contain $t$. So it defines a field on all of $D \times \mathbb{R}$,
 $$ X(z, t) = \frac{(-\nabla u(z), 1)}{\sqrt{1 + |\nabla u(z)|^2}} , \qquad |X| = 1 , \qquad \operatorname{div} X = -\operatorname{div} \frac{\nabla u}{\sqrt{1 + |\nabla u|^2}} = 0 . $$ {#eq:mnsr-calibration}
 It is of class $C^1$, and $X = \nu_E$ on the graph (@fig:mnsr-calibration). Let $F$ be a competitor in $W$ with $P(F; W) < \infty$, and let $A$ be the closure of $E \Delta F$. Take $\zeta \in C_c^\infty(W)$ with $0 \le \zeta \le 1$ and $\zeta = 1$ in a neighborhood of $A$. On $A$ we have $\operatorname{div}(\zeta X) = \operatorname{div} X = 0$. So $E$ and $F$ give the same integral of $\operatorname{div}(\zeta X)$, and @eq:fper-normal gives
 $$ \int \zeta \, d|D1_E| = \int \zeta X \cdot \nu_E \, d|D1_E| = \int \zeta X \cdot \nu_F \, d|D1_F| \le \int \zeta \, d|D1_F| . $$ {#eq:mnsr-calibrated}
 Outside $A$ the measures of $E$ and $F$ agree, and $\zeta = 1$ on $A$. So $P(E; A) \le P(F; A)$.
 :::
 
-The set $G$ need not be convex, and we ask nothing about the values of $u$ at $\partial G$. The competitor need not be a graph. A field with these three properties is called a *calibration* of the surface: length $1$, divergence $0$, and equal to the normal on the surface. We used this method in @ex:fper-two-arcs, and Chapter 9 has a general form of it.
+The set $D$ need not be convex, and we ask nothing about the values of $u$ at $\partial D$. The competitor need not be a graph. A field with these three properties is called a *calibration* of the surface: length $1$, divergence $0$, and equal to the normal on the surface. We used this method in @ex:fper-two-arcs, and Chapter 9 has a general form of it.
 
 ::: figure fig:mnsr-calibration {fig=n20-mnsr-calibration width=0.9}
 The normal field of a graph, moved up and down. The arrows do not depend on the height. For a solution of the minimal surface equation the field has divergence $0$. The dashed line is the boundary of a competitor, and its area is at least the flux of the field through it.
@@ -54,7 +54,7 @@ Let $Q = (-\frac\pi2, \frac\pi2)^2$ and
 $$ u(x, y) = \log \frac{\cos x}{\cos y} . $$ {#eq:mnsr-scherk}
 Then $u_x = -\tan x$, $u_y = \tan y$, $u_{xy} = 0$, $u_{xx} = -(1 + \tan^2 x)$ and $u_{yy} = 1 + \tan^2 y$. In two variables the equation has the form @eq:eql-lagrange, and
 $$ (1 + u_y^2) \, u_{xx} - 2 u_x u_y u_{xy} + (1 + u_x^2) \, u_{yy} = -(1 + \tan^2 y)(1 + \tan^2 x) + (1 + \tan^2 x)(1 + \tan^2 y) = 0 . $$
-So the region under the graph is a minimizer in $Q \times \mathbb{R}$. The formula makes sense wherever $\cos x \cos y > 0$. This is the set of the black squares of a chessboard with squares of side $\pi$. In each black square $u$ tends to $-\infty$ at the sides $x = \pm\frac\pi2$ and to $+\infty$ at the sides $y = \pm\frac\pi2$ (@fig:mnsr-scherk). At a corner of the square $u$ has no limit. The normal becomes horizontal at the sides, since $|\nabla u| \to \infty$. No solution of the equation continues $u$ across a side.
+So the region under the graph is a minimizer in $Q \times \mathbb{R}$. The formula makes sense wherever $\cos x \cos y > 0$. This is the set of the black squares of a chessboard with squares of side $\pi$. In $Q$ the function $u$ tends to $-\infty$ at the sides $x = \pm\frac\pi2$ and to $+\infty$ at the sides $y = \pm\frac\pi2$ (@fig:mnsr-scherk). At a corner of the square $u$ has no limit. The normal becomes horizontal at the sides, since $|\nabla u| \to \infty$. No solution of the equation continues $u$ across a side.
 :::
 
 ::: figure fig:mnsr-scherk {fig=n20-mnsr-scherk width=0.95}
@@ -64,7 +64,7 @@ So the region under the graph is a minimizer in $Q \times \mathbb{R}$. The formu
 Is a solution on all of $\mathbb{R}^{n-1}$ affine? For $n = 3$ we show this in Section 11.7. Chapter 12 answers the question in all dimensions.
 
 ::: check chk:mnsr-graphs
-1. Why does the proof of @thm:mnsr-graph-minimizes fail for the region under a graph if we ask for competitors in $\mathbb{R}^n$ and not in $G \times \mathbb{R}$?
+1. Why does the proof of @thm:mnsr-graph-minimizes fail for the region under a graph if we ask for competitors in $\mathbb{R}^n$ and not in $D \times \mathbb{R}$?
 2. Let $E$ be the region under the graph of $|x|$ for $n = 2$. Which step of the proof of @thm:mnsr-lipschitz-smooth shows that $E$ is no minimizer?
 3. Find the unit normal of the surface of Scherk at the point over $(0, 0)$ and at the point over $(\frac\pi4, 0)$.
 :::

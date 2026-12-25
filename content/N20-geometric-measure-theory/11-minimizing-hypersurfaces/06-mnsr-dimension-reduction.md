@@ -38,7 +38,7 @@ Let $C \subset \mathbb{R}^n$ be a minimizing cone, $p \in \partial C$ and $p \ne
 ::: proof
 Let $C_{p,r_j} \to C^*$ and $s \in \mathbb{R}$. Since $C$ is a cone, for $1 + r_j s > 0$ and almost every $z$ we have
 $$ z + sp \in C_{p,r_j} \iff (1 + r_j s) \, p + r_j z \in C \iff p + \frac{r_j z}{1 + r_j s} \in C \iff \frac{z}{1 + r_j s} \in C_{p,r_j} . $$ {#eq:mnsr-translate}
-For $j \to \infty$ the left side converges to $1_{C^*}(z + sp)$ in $L^1_{\mathrm{loc}}$. The right side converges to $1_{C^*}(z)$, because $C^*$ is invariant under dilations. So $1_{C^*}(z + sp) = 1_{C^*}(z)$ for each $s$ and almost every $z$. We take the mean over $s \in (0, 1)$ and see that $1_{C^*}$ agrees almost everywhere with a function of the variables orthogonal to $p$. So $C^* = C' \times \mathbb{R}$ up to a null set, and $C'$ is a cone in $\mathbb{R}^{n-1}$.
+For $j \to \infty$ the left side converges to $1_{C^*}(z + sp)$ in $L^1_{\mathrm{loc}}$. The right side converges to $1_{C^*}(z)$, because $C^*$ is invariant under dilations. So $1_{C^*}(z + sp) = 1_{C^*}(z)$ for each $s$ and almost every $z$. By Fubini's theorem, almost every line parallel to $p$ has a point $z$ for which this holds for almost every $s$. So $1_{C^*}$ is constant almost everywhere on that line. So $C^* = C' \times \mathbb{R}$ up to a null set, and $C'$ is a cone in $\mathbb{R}^{n-1}$.
 
 If $n = 2$, then $C'$ is, up to a null set, one of the sets $\emptyset$, $\mathbb{R}$, $(0, \infty)$ and $(-\infty, 0)$. The first two are not possible, since $0 \in \partial C^*$. So $C^*$ is a half-plane, and $p$ is regular by @cor:mnsr-regular-cone.
 

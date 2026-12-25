@@ -6,7 +6,7 @@ title: Notes
 
 De Giorgi proved the regularity theorem for the reduced boundary of a minimizer in 1961, seven years after his paper on perimeter [@degiorgi1954]. Reifenberg had shown in 1960, for sets in another sense, that near almost every point a surface of least area is a topological disc [@reifenberg1960]. Fleming deduced the theorem of Bernstein from the fact that $\mathbb{R}^3$ has no singular minimizing cone [@fleming1962]. Miranda studied limits of minimal boundaries [@miranda1967]. Almgren excluded singular minimizing cones in $\mathbb{R}^4$ [@almgren1966], and in 1968 he treated general elliptic integrals [@almgren1968]. Simons reached all dimensions up to $7$ [@simons1968]. In 1970 Federer found the dimension reduction [@federer1970]. Tamanini proved the regularity of almost minimizers [@tamanini1982], and Schoen and Simon gave a new proof for elliptic integrals [@schoensimon1982].
 
-Hardt and Simon studied minimizers near a cone with one singular point [@hardtsimon1985]. Wickramasekera proved a regularity theorem for hypersurfaces that are stable, a weaker condition than least area [@wickramasekera2014]. Naber and Valtorta showed that singular sets are rectifiable, first for harmonic maps and then for stationary varifolds [@nabervaltorta2017; @nabervaltorta2020].
+Hardt and Simon studied minimizers near a cone with one singular point [@hardtsimon1985]. Wickramasekera proved a regularity theorem for hypersurfaces that are stable, a weaker condition than least area [@wickramasekera2014]. Naber and Valtorta showed that the singular sets of minimizing harmonic maps and of minimizing hypersurfaces are rectifiable [@nabervaltorta2017; @nabervaltorta2020].
 
 ## Where it goes
 

@@ -76,7 +76,7 @@ func Saving(price Norm, phi, theta float64) float64 {
 | $135°$ | $0.15224$ | $0$ | $0$ |
 | $157.5°$ | $0.03843$ | $0$ | $0$ |
 
-The saving $0$ is exact. On the path along the two sides the direction changes from $180°$ to $\theta$. The price $\varphi_4$ is linear on each quadrant of directions, and $\varphi_8$ is linear on each sector between neighboring multiples of $45°$. If both directions lie in one such sector, then the path along the sides costs as much as the chord, and by the triangle inequality for the price no path costs less. So with four neighbors a right angle with sides along the axes stays, and with eight neighbors an angle of $135°$ stays. With eight neighbors a right angle does not stay. *A minimum cut can have corners that no minimizer has*. A finer grid does not remove them, because the prices do not depend on $h$.
+The saving $0$ is exact. On the path along the two sides the direction changes from $180°$ to $\theta$. The price $\varphi_4$ is linear on each quadrant of directions, and $\varphi_8$ is linear on each sector between neighboring multiples of $45°$. If both directions lie in one such sector, then the path along the sides costs as much as the chord, and by the triangle inequality for the price no path costs less. So with four neighbors a right angle with sides along the axes stays, and with eight neighbors an angle of $135°$ with a side along an axis stays, but no right angle does. *A minimum cut can have corners that no minimizer has*. A finer grid does not remove them, because the prices do not depend on $h$.
 
 ::: check chk:mnsr-computing
 1. Which terms of @eq:mnsr-linearized vanish at a point with $\nabla u = 0$?

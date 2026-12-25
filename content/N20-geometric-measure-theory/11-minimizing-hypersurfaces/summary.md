@@ -7,7 +7,7 @@ title: Summary
 - A Lipschitz boundary is smooth and solves the minimal surface equation (@thm:mnsr-lipschitz-smooth). The region under each solution is a minimizer (@thm:mnsr-graph-minimizes).
 - Small oriented excess in one ball gives a smooth graph (@thm:mnsr-epsilon). So the singular set is closed and is a null set for $\mathcal{H}^{n-1}$ (@cor:mnsr-reduced-regular).
 - The quotient $r^{1-n} P(E; B(x, r))$ does not decrease, and blow-ups are minimizing cones (@thm:mnsr-cones). A point is regular if and only if one blow-up cone is a half-space, or the density is $1$ (@cor:mnsr-regular-cone).
-- If $\mathbb{R}^k$ has no singular minimizing cone for $k < N$, then the singular set has at most the dimension $n - N$ (@thm:mnsr-dimension-reduction).
+- If $\mathbb{R}^k$ has no singular minimizing cone for $k < N$, then the singular set has at most the dimension $n - N$ for $n \ge N$ (@thm:mnsr-dimension-reduction).
 - Two minimizers $E \subset F$ that touch at a point that is regular for both agree near it (@prop:mnsr-maximum-principle). Minimizing cones in $\mathbb{R}^2$ and $\mathbb{R}^3$ are half-spaces (@prop:mnsr-cones-low).
 - A constraint on the volume or an obstacle gives an almost minimizer (@prop:mnsr-volume, @prop:mnsr-obstacle).
 

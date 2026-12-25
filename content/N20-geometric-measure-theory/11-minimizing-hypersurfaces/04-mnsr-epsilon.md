@@ -46,7 +46,7 @@ By @thm:mnsr-compactness a subsequence converges to a minimizer $E$ in $B$, with
 $$ \int \varphi \, |\nu_E - \nu|^2 \, d|D1_E| = 2 \int \varphi \, d|D1_E| + 2 \nu \cdot \int \varphi \, dD1_E . $$ {#eq:mnsr-excess-measure}
 The right side is continuous for the two weak-star convergences of @thm:mnsr-compactness. So the left side is $0$ for the limit, and $\nu_E = \nu$ almost everywhere for $|D1_E|$.
 
-Let $\rho_h$ be a mollifier with support in $B(0, h)$. In $B(0, 1 - h)$ the function $v = 1_E * \rho_h$ has the gradient $-\nu \, (\rho_h * |D1_E|)$. So $v$ depends only on $y \cdot \nu$ and does not increase in it. For $h \to 0$ the same is true for $1_E$ in $B$, almost everywhere. A function with the values $0$ and $1$ of this kind is $1$ for $y \cdot \nu < a$ and $0$ for $y \cdot \nu > a$. Because $0 \in \partial E$, we have $a = 0$, and $E \cap B$ is a half-ball. The disc $\nu^\perp \cap \partial B(0, \frac12)$ is a null set for $\mathcal{H}^{n-1}$. So $P(E_j; B(0, \frac12)) \to \omega_{n-1} 2^{1-n}$ by part 3 of @thm:mnsr-compactness, a contradiction.
+Let $\rho_h$ be a mollifier with support in $B(0, h)$. In $B(0, 1 - h)$ the function $v = 1_E * \rho_h$ has the gradient $-\nu \, (\rho_h * |D1_E|)$. So $v$ depends only on $y \cdot \nu$ and does not increase in it. For $h \to 0$ the same is true for $1_E$ in $B$, almost everywhere. A function with the values $0$ and $1$ of this kind is $1$ for $y \cdot \nu < a$ and $0$ for $y \cdot \nu > a$. Because $0 \in \partial E$, we have $a = 0$, and $E \cap B$ is a half-ball. The set $\nu^\perp \cap \partial B(0, \frac12)$ is a null set for $\mathcal{H}^{n-1}$. So $P(E_j; B(0, \frac12)) \to \omega_{n-1} 2^{1-n}$ by part 3 of @thm:mnsr-compactness, a contradiction.
 :::
 
 ## The theorem

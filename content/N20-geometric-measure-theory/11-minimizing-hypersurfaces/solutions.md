@@ -17,7 +17,7 @@ title: Answers and solutions
 :::
 
 ::: answer chk:mnsr-graphs
-1. A competitor in $\mathbb{R}^n$ may differ from $E$ near $\partial G \times \mathbb{R}$. There the field $X$ is not defined.
+1. A competitor in $\mathbb{R}^n$ may differ from $E$ near $\partial D \times \mathbb{R}$. There the field $X$ is not defined.
 2. The weak equation @eq:mnsr-weak-equation. Here $u'$ is $-1$ for $x < 0$ and $1$ for $x > 0$. The integral is $\frac{1}{\sqrt2} \big( \int_0^\infty \varphi' - \int_{-\infty}^0 \varphi' \big) = -\sqrt2 \, \varphi(0)$, and this is not $0$ for all $\varphi$.
 3. Over $(0, 0)$ we have $\nabla u = 0$ and $\nu = (0, 0, 1)$. Over $(\frac\pi4, 0)$ we have $\nabla u = (-1, 0)$ and $\nu = \frac{1}{\sqrt2} (1, 0, 1)$.
 :::
