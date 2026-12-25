@@ -4601,6 +4601,9 @@ Terms that the plan homes, by chapter:
 | 10 | triple point; star; network, node; zigzag; triangulated surface | điểm nối ba; hình sao; mạng, nút; đường răng cưa; mặt được chia tam giác |
 | 11 | perimeter minimizer; almost minimizer; blow-up cone; minimizing cone | tập cực tiểu hóa chu vi; tập gần cực tiểu hóa; nón phóng to; nón cực tiểu hóa |
 | 11 | epsilon-regularity theorem; Federer's dimension reduction; singular set of a minimizer | định lý chính quy epsilon; phép giảm số chiều Federer; tập kỳ dị của một tập cực tiểu hóa |
+| 11 | competitor (of a minimizer); oriented excess; blow-down; wedge, prism | tập so sánh; độ dôi có định hướng; nón thu nhỏ; hình nêm, lăng trụ |
+| 11 | cut through a corner, saving; repair; volume constraint, obstacle; surface of Scherk | nhát cắt qua một góc, phần tiết kiệm; phép sửa; ràng buộc thể tích, vật cản; mặt Scherk |
+| 11 | one-sided and two-sided boundary point; density gap; frozen coefficients | điểm một phía và điểm hai phía; khe mật độ; hệ số đóng băng |
 | 12 | second variation of area; stable minimal hypersurface; Simons' identity; Simons cone | biến phân bậc hai của diện tích; siêu mặt cực tiểu ổn định; đồng nhất thức Simons; nón Simons |
 | 12 | sub-calibration; entire minimal graph; Bernstein problem | định cỡ dưới; đồ thị cực tiểu toàn cục; bài toán Bernstein |
 
