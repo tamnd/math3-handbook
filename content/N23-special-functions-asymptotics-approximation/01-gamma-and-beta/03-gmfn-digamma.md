@@ -12,7 +12,7 @@ $$ \psi(z) = \frac{\Gamma'(z)}{\Gamma(z)} , \qquad z \in \mathbb{C} \setminus \{
 Its derivatives $\psi', \psi'', \dots$ are the **polygamma functions**. We write $\psi^{(m)}$ for the derivative of order $m \ge 1$. The first one, $\psi'$, has the name *trigamma function*.
 :::
 
-::: theorem thm:gmfn-digamma-series (The series of the digamma function) {lean="none: Mathlib has the values at 1 and at one half and the recurrence, and not this series"}
+::: theorem thm:gmfn-digamma-series (The series of the digamma function) {lean="none: Mathlib has the recurrence as Complex.digamma_apply_add_one and some values, and not this series"}
 Let $z \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$.
 
 1. With Euler's constant $\gamma$,
@@ -62,7 +62,7 @@ This is the least value of $\Gamma$ on $(0, \infty)$.
 
 ## Reflection and the logarithm of the gamma function
 
-::: proposition prop:gmfn-digamma-reflection (Reflection for the digamma function) {lean="none: Mathlib has no reflection formula for the digamma function"}
+::: proposition prop:gmfn-digamma-reflection (Reflection for the digamma function) {lean="none: Mathlib has this as Complex.digamma_one_sub, and the tie comes with the Lean module of the chapter"}
 For $z \in \mathbb{C} \setminus \mathbb{Z}$,
 $$ \psi(1 - z) - \psi(z) = \pi \cot \pi z . $$ {#eq:gmfn-digamma-reflection}
 :::
