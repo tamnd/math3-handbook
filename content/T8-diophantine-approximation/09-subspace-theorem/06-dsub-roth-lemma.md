@@ -55,7 +55,7 @@ Let $\theta_0$ be the index of $P$ along $S = S_1 \times \dots \times S_m$. For 
 *Step 4: the hypotheses.* Hypotheses 1 and 2 of @thm:drot-roth-lemma with $d_h = r_h$ are 1 and 2 here. Since $H_h^{1/(n-1)} \leq q_h \leq H_h$, hypothesis 3 gives $q_h^{r_h} \geq H_h^{r_h/(n-1)} \geq H_1^{r_1} \geq q_1^{r_1}$ and $q_1^\omega \geq H_1^{\omega/(n-1)} \geq 64$. Hypothesis 4 gives $H(G) \leq H_1^{\omega r_1/(n-1)} \leq q_1^{\omega r_1}$. So $\theta_0 \leq \operatorname{ind}G \leq 10\,\omega^{2^{1-m}}$.
 :::
 
-In @sec:dsub-three they are the planes $S(Q_h)$ of @prop:dsub-dichotomy, with $H_h$ at least $Q_h^\gamma/\sqrt n$.
+In @sec:dsub-three the $S_h$ are the planes $S(Q_h)$ of @prop:dsub-dichotomy, with $H_h$ at least $Q_h^\gamma/\sqrt n$.
 
 ::: check chk:dsub-roth-lemma
 1. For $N = (4, 6, 9)$, find $a$, the numbers $g_b$, and a good $b$.

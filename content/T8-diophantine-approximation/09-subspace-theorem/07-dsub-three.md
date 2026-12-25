@@ -20,9 +20,9 @@ If $V(I) \neq 0$, part 1 of @prop:dsub-dichotomy gives one hyperplane for all la
 The numbers are chosen in this order. Each choice depends only on the earlier ones.
 
 1. $\varepsilon = \delta/(4n)$ and $\rho = 2n^2/\gamma$.
-2. An integer $m \geq \rho\log(4nd)/(2\varepsilon^2)$. Then $4nd\,e^{-2\varepsilon^2m/\rho} \leq 1$.
+2. An integer $m \geq nd\rho/(2\varepsilon^2)$.
 3. $\theta = \delta m/(8\rho)$ and $\omega = \min(10^{-2^{m-1}}, (\theta/20)^{2^{m-1}})$. Then $10\,\omega^{2^{1-m}} \leq \theta/2$.
-4. $Q_1 \in \mathcal{Q}$ so large that $Q_1 > C'$, $Q_1^{\gamma/2} \leq H_1 \leq Q_1^n$, and $H_1^{\omega/(n-1)} \geq \max(64, C^2)$.
+4. $Q_1 \in \mathcal{Q}$ so large that $Q_1 > C'$, $H_1^{\omega/(n-1)} \geq \max(64, C^2)$, and $Q^{\gamma/2} \leq \lvert N(Q)\rvert \leq Q^n$ for all $Q \in \mathcal{Q}$ with $Q \geq Q_1$.
 5. For $h = 1, \dots, m - 1$, a number $Q_{h+1} \in \mathcal{Q}$ with $Q_{h+1} \geq Q_h$ and $H_{h+1} \geq H_h^{2(n-1)/\omega}$. It exists, since $H(S(Q)) \geq Q^\gamma$ is unbounded on $\mathcal{Q}$.
 6. An integer $r_1$ with $\omega r_1\log H_1 \geq 2\log H_m$, and $r_h = \lceil(n - 1)r_1\log H_1/\log H_h\rceil$ for $h \geq 2$.
 7. The polynomial $P$ of @prop:dsub-polynomial for these $m$, $r$, $\varepsilon$, $\rho$ and $Q_1, \dots, Q_m$.

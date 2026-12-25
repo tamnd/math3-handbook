@@ -8,7 +8,6 @@ from mhb.figlib import figure, tint
 
 # name: (column, row, first line, second line, proved)
 BOX = {
-    "hoeffding": (0, 1, "Hoeffding", "stated", False),
     "heights": (0, 0, "heights, dichotomy", "Section 9.5", True),
     "roth": (0, -1, "Roth's lemma", "Section 9.6", True),
     "poly": (1, 1, "auxiliary polynomial", "Section 9.4", True),
@@ -19,12 +18,12 @@ BOX = {
     "theorem3": (3, 0, "theorem, n = 3", "Section 9.3", True),
     "theorem4": (3, 1, "theorem, n ≥ 4", "stated", False),
 }
-EDGES = [("hoeffding", "poly"), ("poly", "penultimate"), ("heights", "penultimate"), ("roth", "penultimate"),
+EDGES = [("poly", "penultimate"), ("heights", "penultimate"), ("roth", "penultimate"),
          ("penultimate", "three"), ("davenport", "three"), ("three", "theorem3"), ("penultimate", "compound"),
          ("compound", "theorem4")]
 assert all(BOX[a][0] < BOX[b][0] or (BOX[a][0] == BOX[b][0] and BOX[a][1] > BOX[b][1]) for a, b in EDGES)
 assert {x for e in EDGES for x in e} == set(BOX)
-assert [k for k, v in BOX.items() if not v[4]] == ["hoeffding", "compound", "theorem4"]
+assert [k for k, v in BOX.items() if not v[4]] == ["compound", "theorem4"]
 
 COLX = [0.0, 14.5, 29.0, 42.5]
 WIDTH = [12.5, 12.5, 11.5, 10.5]
@@ -44,8 +43,8 @@ def anchor(name, side):
             "bottom": ((x0 + x1) / 2, y0)}[side]
 
 
-ALT = ("A diagram of ten boxes in four columns, joined by arrows. Hoeffding's inequality, dashed, leads to the auxiliary "
-       "polynomial, which leads down to the penultimate minimum. Heights and the dichotomy, and Roth's lemma, lead to "
+ALT = ("A diagram of nine boxes in four columns, joined by arrows. The auxiliary polynomial, at the top of the second "
+       "column, leads down to the penultimate minimum. Heights and the dichotomy, and Roth's lemma, lead to "
        "the penultimate minimum too. The penultimate minimum and Davenport's lemma with duality lead to the parametric "
        "theorem for n = 3, and that to the theorem for n = 3. From the penultimate minimum a path through compound "
        "bodies, dashed, leads to the theorem for n at least 4, dashed.")

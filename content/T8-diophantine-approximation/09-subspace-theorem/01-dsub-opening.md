@@ -21,13 +21,9 @@ On the plane $z = 0$ the product is $L_1L_2L_3 = (x + \sqrt2\,y)^2(x - \sqrt2\,y
 On $y = 0$ the product is $(x^2 - 3z^2)(x - \sqrt3\,z)$, and on $x = 0$ it is $-(2y^2 - 3z^2)(\sqrt2\,y + \sqrt3\,z)$. The solutions of $x^2 - 3z^2 = 1$ and of $2y^2 - 3z^2 = -1$ give small values in the same way.
 :::
 
-So each coordinate plane holds infinitely many points with $\lvert L_1L_2L_3(u)\rvert < c/\lvert u\rvert$. @fig:dsub-planes shows them.
+So each coordinate plane holds infinitely many points with $\lvert L_1L_2L_3(u)\rvert < c/\lvert u\rvert$ (@fig:dsub-planes).
 
-::: figure fig:dsub-planes {fig=t8-dsub-planes width=0.85}
-The $24$ integer points $u$ with $\lvert u\rvert \leq 60$ and $\lvert u\rvert\,\lvert L_1L_2L_3(u)\rvert < 1$ for the three forms of @ex:dsub-three-forms. Twenty of them lie in the planes $x = 0$, $y = 0$ and $z = 0$, drawn in grey. The other four lie on two lines, drawn dashed.
-:::
-
-The four points off the planes are $\pm(1, -35, 28)$ and $\pm(1, 35, -28)$. The theorem of this chapter says that finitely many proper subspaces always hold all the solutions.
+In the figure the four points off the planes are $\pm(1, -35, 28)$ and $\pm(1, 35, -28)$. The theorem of this chapter says that finitely many proper subspaces always hold all the solutions.
 
 ## The theorem
 
@@ -58,7 +54,7 @@ Let $\bar L$ be the form with the conjugate coefficients of $L$. For real $x$, $
 For $n = 2$ the theorem is Roth's theorem in another form. @fig:dsub-region shows a region of this type.
 
 ::: figure fig:dsub-region {fig=t8-dsub-region width=0.8}
-The region $\lvert xy(x + y)\rvert < 6$ in the plane, with the integer points in it. Far from $0$ the region lies near the three lines $x = 0$, $y = 0$ and $x + y = 0$. For two forms with an irrational slope the region near the line holds only finitely many points.
+The region $\lvert xy(x + y)\rvert < 6$ in the plane, with the integer points in it. Far from $0$ the region lies near the three lines $x = 0$, $y = 0$ and $x + y = 0$. For two forms with algebraic irrational slopes and the bound $\lvert x\rvert^{-\delta}$, the region holds only finitely many integer points.
 :::
 
 ::: proposition prop:dsub-two (The case of two variables) {lean="none: rests on Roth's theorem, which is not in Mathlib"}
@@ -74,7 +70,7 @@ If $\alpha = u/v$ is rational, the integer $vz_2 - uz_1$ is $0$ for large $\lver
 
 If $\alpha$ is irrational, then $z_1 \neq 0$ for large $\lvert z\rvert$, since $z_1 = 0$ gives $\lvert z_2\rvert < 1$. Also $\lvert z\rvert \geq \lvert z_1\rvert$. Write $z = tz'$ with an integer $t \neq 0$ and a primitive point $z' = (q, p)$, $q > 0$. Then
 $$ \left\lvert\alpha - \frac pq\right\rvert = \frac{\lvert z_2 - \alpha z_1\rvert}{\lvert z_1\rvert} < \frac C{\lvert z_1\rvert^{2+\delta}} \leq \frac C{q^{2+\delta}} . $$
-For $q^{\delta/2} > C$ the right side is less than $q^{-2-\delta/2}$, and Roth's theorem with $\varepsilon = \frac\delta2$ leaves finitely many fractions $p/q$. Each of them gives one line $\mathbb{Q}z'$.
+For $q^{\delta/2} > C$ the right side is less than $q^{-2-\delta/2}$, and Roth's theorem with $\varepsilon = \frac\delta2$ leaves finitely many fractions $p/q$. There are finitely many $q$ with $q^{\delta/2} \leq C$, and each has finitely many $p$, since $\lvert\alpha - p/q\rvert < C$. Each fraction gives one line $\mathbb{Q}z'$.
 
 The points with small $\lvert z\rvert$ are finitely many, and each lies on a line. So all solutions lie on finitely many lines.
 :::

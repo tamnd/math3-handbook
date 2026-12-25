@@ -37,7 +37,7 @@ If $d \geq 5$, then $f \geq 3$ in all cases: $d = 5$ forces $e = 1$, and $d \geq
 For $L = x + y\sqrt2 + z\sqrt3$ the four forms $x \pm \sqrt2\,y \pm \sqrt3\,z$ satisfy the hypothesis: each triple has determinant $\pm4\sqrt6$. On $z = 0$ we have $\gamma = \sqrt2$, $e = 2$ and $N = (x^2 - 2y^2)^2$. So $N = 1$ at $(3, 2, 0)$, $(17, 12, 0)$ and at all solutions of Pell's equation. The planes $y = 0$ and $x = 0$ behave in the same way, with the points $(2, 0, 1)$ and $(0, 1, 1)$.
 
 ::: example ex:dsub-cube-root (Degree three)
-Let $\theta = \sqrt[3]2$ and $L = x + \theta y + \theta^2z$, so $d = 3$ and the corollary does not apply. The norm form is $x^3 + 2y^3 + 4z^3 - 6xyz$, and it is $1$ at $(1, 1, 1)$. So $\varepsilon = 1 + \theta + \theta^2$ is a unit, and its powers give the solutions $(5, 4, 3)$, $(19, 15, 12)$, $(73, 58, 46)$, $\dots$ of $N(x) = 1$. They lie in no finite set of planes. Indeed, the other two conjugates of $\varepsilon$ have absolute value $\varepsilon^{-1/2} < 1$. So for integers $a \neq 0$ the value $a \cdot x$ at the point of $\varepsilon^k$ is $\varepsilon^k(\frac{a_1}3 + \frac{a_2\theta^2}6 + \frac{a_3\theta}6) + O(1)$, with a bracket that is not $0$, and it is $0$ for finitely many $k$ only.
+Let $\theta = \sqrt[3]2$ and $L = x + \theta y + \theta^2z$, so $d = 3$ and the corollary does not apply. The norm form is $x^3 + 2y^3 + 4z^3 - 6xyz$, and it is $1$ at $(1, 1, 1)$. So $\varepsilon = 1 + \theta + \theta^2$ is a unit, and its powers give the solutions $(5, 4, 3)$, $(19, 15, 12)$, $(73, 58, 46)$, $\dots$ of $N(x) = 1$. They lie in no finite set of planes. Indeed, the other two conjugates of $\varepsilon$ have absolute value $\varepsilon^{-1/2} < 1$. So for $a \in \mathbb{Z}^3$, $a \neq 0$, the value $a \cdot x$ at the point of $\varepsilon^k$ is $\varepsilon^k(\frac{a_1}3 + \frac{a_2\theta^2}6 + \frac{a_3\theta}6) + O(1)$, with a bracket that is not $0$, and it is $0$ for finitely many $k$ only.
 :::
 
 ## Digits of algebraic numbers
@@ -48,7 +48,7 @@ Let $b \geq 2$ and $0 < \xi < 1$ with the base-$b$ digits $0.a_1a_2a_3\ldots$. L
 If $\xi$ is algebraic and irrational, then $p(n)/n \to \infty$.
 :::
 
-This is the **[[subword-complexity-algebraic|theorem of Adamczewski and Bugeaud]]** [@adamczewskibugeaud2007]. We prove the step that uses @thm:dsub-p-adic. A word $UV^w$, with a real $w > 1$, is $U$ followed by $\lfloor w\rfloor$ copies of $V$ and the first $\lceil(w - \lfloor w\rfloor)\lvert V\rvert\rceil$ letters of $V$. Their combinatorial lemma [@adamczewskibugeaud2007] says: if $\xi$ is irrational and $p(n) \leq \kappa n$ for infinitely many $n$, then there are $w > 1$ and $C$ such that the digits of $\xi$ begin with $UV^w$ for infinitely many pairs of words with $\lvert V\rvert \to \infty$ and $\lvert U\rvert \leq C\lvert V\rvert$.
+This is the **[[subword-complexity-algebraic|theorem of Adamczewski and Bugeaud]]** [@adamczewskibugeaud2007]. We prove the step that uses @thm:dsub-p-adic. A word $UV^w$, with a real $w > 1$, is $U$ followed by $\lfloor w\rfloor$ copies of $V$ and the first $\lceil(w - \lfloor w\rfloor)\lvert V\rvert\rceil$ letters of $V$. Their combinatorial lemma [@adamczewskibugeaud2007] says the following. Let $\xi$ be irrational and $p(n) \leq \kappa n$ for infinitely many $n$. Then there are $w > 1$ and $C$ such that the digits of $\xi$ begin with $UV^w$ for infinitely many pairs of words, with $\lvert V\rvert \to \infty$ and $\lvert U\rvert \leq C\lvert V\rvert$.
 
 ::: proposition prop:dsub-repetitions (Repeated blocks near the start) {lean="none: rests on the p-adic subspace theorem, which is not in Mathlib"}
 Let $\xi$ be irrational, $w > 1$ and $C \geq 0$. If the digits of $\xi$ begin with $UV^w$ for infinitely many pairs with $\lvert V\rvert \to \infty$ and $\lvert U\rvert \leq C\lvert V\rvert$, then $\xi$ is transcendental.
@@ -65,14 +65,14 @@ Also $H(x) \leq \lvert x\rvert \leq b^{r+s} \leq b^{(C+1)s}$, so the product is 
 With the combinatorial lemma this proves @thm:dsub-adamczewski-bugeaud.
 
 ::: example ex:dsub-thue-morse (The Thue-Morse number)
-Let $\mu$ be the map $0 \mapsto 01$, $1 \mapsto 10$ on words, and $t = 0110100110010110\ldots$ the [[thue-morse-sequence|Thue-Morse sequence]], so that $\mu(t) = t$. Let $\xi = 0.0110100110\ldots$ in base $2$, $\xi = 0.41245\ldots$. Since $t$ begins with $0110$ and $\mu^j(t) = t$, it begins with $\mu^j(0)\mu^j(1)\mu^j(1)$. This is $UV^2$ with $\lvert U\rvert = \lvert V\rvert = 2^j$. Below we show that $\xi$ is irrational, so @prop:dsub-repetitions with $w = 2$, $C = 1$ shows that $\xi$ is transcendental.
+Let $\mu$ be the map $0 \mapsto 01$, $1 \mapsto 10$ on words, and $t = 0110100110010110\ldots$ the Thue-Morse sequence, so that $\mu(t) = t$. Let $\xi = 0.0110100110\ldots$ in base $2$, $\xi = 0.41245\ldots$. Since $t$ begins with $0110$ and $\mu^j(t) = t$, it begins with $\mu^j(0)\mu^j(1)\mu^j(1)$. This is $UV^2$ with $\lvert U\rvert = \lvert V\rvert = 2^j$. Below we show that $\xi$ is irrational, so @prop:dsub-repetitions with $w = 2$, $C = 1$ shows that $\xi$ is transcendental.
 
 Here $t_{2n} = t_n$ and $t_{2n+1} = 1 - t_n$. Let $P$ be the least eventual period. If $P = 2Q$, then $t_n = t_{2n+2Q} = t_{n+Q}$ for large $n$, against the choice of $P$. If $P = 2Q + 1$, then $t_{2n+1+P} = t_{2n+1}$ and $t_{2n+P} = t_{2n}$ give $t_{n+Q+1} = 1 - t_n = t_{n+Q}$ for large $n$. So $t$ is eventually constant, against $t_{2n+1} = 1 - t_{2n}$.
 :::
 
 ## Quotients of recurrences
 
-Corvaja and Zannier [@corvajazannier2002] studied a quotient $F(n)/G(n)$ of two [[linear-recurrence|linear recurrences]] that takes values in a finitely generated ring for infinitely many $n$. Under a condition on the roots, they proved that it agrees with a linear recurrence up to a polynomial factor. A special case follows.
+Corvaja and Zannier [@corvajazannier2002] studied a quotient $F(n)/G(n)$ of two linear recurrences that takes values in a finitely generated ring for infinitely many $n$. In a *linear recurrence* each term is a fixed linear combination of a fixed number of terms before it. Under a condition on the roots, they proved that it agrees with a linear recurrence up to a polynomial factor. A special case follows.
 
 ::: theorem thm:dsub-corvaja-zannier (Corvaja and Zannier) {lean="none: rests on the p-adic subspace theorem, which is not in Mathlib"}
 Let $a, b \geq 2$ be integers. If $a^n - 1$ divides $b^n - 1$ for infinitely many $n \geq 1$, then $b$ is a power of $a$.

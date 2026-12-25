@@ -135,7 +135,7 @@ The digit $a_j$ is $1$ exactly when $j$ is a power of $2$. There are infinitely 
 :::
 
 ::: solution exr:dsub-two-places
-Multiply each point by a power of $\ell$, so that we may take $x \in \mathbb{Z}^3$ primitive; then $H(x) = \lvert x\rvert$. The changes:
+Multiply each point by a power of $\ell$, and divide it by the common factor of its coordinates, so that $x \in \mathbb{Z}^3$ is primitive and $H(x) = \lvert x\rvert$. The power of $\ell$ changes neither side of @eq:dsub-p-adic. A factor $g$ prime to $\ell$ divides the left side by $g^3$ and does not change $H$. The changes:
 
 1. *Bodies.* There are exponents $c_{iv}$ for $i \leq 3$ and $v \in \{\infty, \ell\}$ with sum $0$. The conditions $\lvert L_{i\ell}(x)\rvert_\ell \leq Q^{c_{i\ell}}$ define a sublattice $\Lambda(Q)$ of $\mathbb{Z}^3$ (if all $c_{i\ell} \leq 0$; in general a lattice in $\mathbb{Z}[\frac1\ell]^3$). Its covolume is the product of the $\ell$-adic factors, and the real conditions give a parallelepiped. @eq:dsub-product holds for this body and lattice.
 2. *Reduction.* The exponents $\log\lvert L_{iv}(x)\rvert_v/\log\lvert x\rvert$ lie in a compact set. Liouville's inequality at $\ell$ uses the product formula for the values $L_{i\ell}(x) \neq 0$.
@@ -146,7 +146,7 @@ Multiply each point by a power of $\ell$, so that we may take $x \in \mathbb{Z}^
 :::
 
 ::: solution exr:dsub-one-lean
-The proof of @exr:dsub-one in Lean. It was not run.
+The proof of @exr:dsub-one in Lean.
 
 ```lean
 import Mathlib.Analysis.SpecialFunctions.Pow.Real

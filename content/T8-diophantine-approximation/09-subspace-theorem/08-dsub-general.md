@@ -23,14 +23,14 @@ Two points remain, and they are the work of the proof [@schmidt1980, Chapter VI;
 Let $K$ be a number field, with the absolute values $\lvert\cdot\rvert_v$ of @sec:drot-places, normalized so that the product formula holds. Let $S$ be a finite set of places of $K$ that contains the infinite places, and let $\mathcal{O}_S$ be the ring of the $x \in K$ with $\lvert x\rvert_v \leq 1$ for all $v \notin S$. The height of a point $x \in K^n$, $x \neq 0$, is $H(x) = \prod_v\max_i\lvert x_i\rvert_v$, the product over all places. For a primitive point of $\mathbb{Z}^n$ it is $\lvert x\rvert$.
 
 ::: theorem thm:dsub-p-adic (The subspace theorem with several places) {lean="none: rests on the subspace theorem, which is not in Mathlib"}
-For each $v \in S$ let $L_{1v}, \dots, L_{nv}$ be linearly independent linear forms in $n$ variables, with coefficients in $K_v$ that are algebraic over $K$. Let $\delta > 0$. Then the points $x \in \mathcal{O}_S^n$, $x \neq 0$, with
+Let $n \geq 2$, and for each $v \in S$ let $L_{1v}, \dots, L_{nv}$ be linearly independent linear forms in $n$ variables, with coefficients in $K_v$ that are algebraic over $K$. Let $\delta > 0$. Then the points $x \in \mathcal{O}_S^n$, $x \neq 0$, with
 $$ \prod_{v\in S}\prod_{i=1}^n\lvert L_{iv}(x)\rvert_v < H(x)^{-\delta} $$ {#eq:dsub-p-adic}
 lie in the union of finitely many proper subspaces of $K^n$.
 :::
 
 This is the **[[p-adic-subspace-theorem|p-adic subspace theorem]]**, proved by Schlickewei in 1977 [@schlickewei1977]. We do not prove it [@bombierigubler2006, Chapter 7; @evertsegyory2015, Chapter 3]. For $K = \mathbb{Q}$ and $S = \{\infty\}$ we have $\mathcal{O}_S = \mathbb{Z}$, and since $H(x) \leq \lvert x\rvert$ the theorem contains @thm:dsub-subspace. @sec:dsub-uses uses the case $K = \mathbb{Q}$, and Chapter 10 uses the general case for unit equations.
 
-For $n = 2$ the subspaces are lines through the solutions of Roth's inequality. On 2026-12-25, in the refereed literature that we know, for no algebraic number of degree at least $3$ is a computable bound known for every $\varepsilon > 0$ (@rem:drot-ineffective). So in general no known method computes a finite set of subspaces that holds all the solutions. A preprint of December 11, 2026 [@openai2026al], which is not refereed, claims an effective form of Vojta's truncated height conjecture over number fields, whose case of hyperplanes in projective space contains the subspace theorem. No result of this book rests on it.
+For $n = 2$ the subspaces are lines through the solutions of Roth's inequality. On 2026-12-25, in the refereed literature that we know, for no algebraic number of degree at least $3$ is a computable bound known for every $\varepsilon > 0$ (@rem:drot-ineffective). So in general no known method computes a finite set of subspaces that holds all the solutions. A preprint of December 11, 2026 [@openai2026al], which is not refereed, claims an effective form of Vojta's truncated height conjecture over number fields. For hyperplanes in projective space Vojta's conjecture has the form of the subspace theorem; this remark is ours, not a statement of the abstract. No result of this book rests on it.
 
 ::: check chk:dsub-general
 1. For $n = 4$ and $p = 2$, list the six sets $I$ and the exponents $c_I$, and check that their sum is $0$.

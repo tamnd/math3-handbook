@@ -23,7 +23,7 @@ The factor on the left is not $0$, since $1, \alpha_1, \dots, \alpha_n$ are inde
 
 The corollary rests on @thm:dsub-subspace in $n + 1$ variables. So it is proved for $n \leq 2$: for $n = 1$ it is Roth's theorem, and for $n = 2$ it rests on @thm:dsub-three. For $n \geq 3$ it rests on the stated part. Schmidt proved it in 1970 [@schmidt1970], two years before the general theorem.
 
-The corollary says $\lambda(\alpha) = \frac1n$ in the notation of @def:dgeo-exponents: if all $\lVert q\alpha_i\rVert$ are less than $q^{-1/n-\delta}$, then the product in @eq:dsub-simultaneous is less than $q^{-n\delta}$. Dirichlet's theorem shows that $\delta = 0$ is not allowed: by @cor:dgeo-infinitely-many, infinitely many $q$ have all $\lVert q\alpha_i\rVert < q^{-1/n}$, and so $q\prod\lVert q\alpha_i\rVert < 1$.
+The corollary says $\lambda(\alpha) = \frac1n$ in the notation of @def:dgeo-exponents: if all $\lVert q\alpha_i\rVert$ are less than $q^{-1/n-\delta}$, then $q\prod\lVert q\alpha_i\rVert < q^{-n\delta}$, which is @eq:dsub-simultaneous with $n\delta$ for $\delta$. Dirichlet's theorem shows that $\delta = 0$ is not allowed: by @cor:dgeo-infinitely-many, infinitely many $q$ have all $\lVert q\alpha_i\rVert < q^{-1/n}$, and so $q\prod\lVert q\alpha_i\rVert < 1$.
 
 ::: example ex:dsub-two-roots (The numbers $\sqrt2$ and $\sqrt3$)
 Let $\alpha = (\sqrt2, \sqrt3)$ and $\delta = \frac12$. A program finds $20$ integers $q \leq 2\cdot10^6$ with $q^{3/2}\lVert q\sqrt2\rVert\lVert q\sqrt3\rVert < 1$:

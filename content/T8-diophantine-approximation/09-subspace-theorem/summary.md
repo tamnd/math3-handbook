@@ -2,12 +2,12 @@
 title: Summary
 ---
 
-- For independent forms with algebraic coefficients, the nonzero integer points with $\lvert L_1(x)\cdots L_n(x)\rvert < \lvert x\rvert^{-\delta}$ lie in finitely many proper subspaces (@thm:dsub-subspace). It is proved here for $n \leq 3$.
+- For independent forms with algebraic coefficients, the nonzero integer points with $\lvert L_1(x)\cdots L_n(x)\rvert < \lvert x\rvert^{-\delta}$ lie in finitely many proper subspaces (@thm:dsub-subspace). It is proved here for $n = 2$ and $n = 3$.
 - It gives the exponents of Dirichlet's theorem as the best ones for algebraic points (@cor:dsub-simultaneous, @cor:dsub-linear-form).
 - The product of the minima of $\Pi_c(Q)$ is bounded from both sides (@eq:dsub-product), and the theorem follows from its parametric form (@prop:dsub-reduction).
 - The auxiliary polynomial vanishes on the planes of the first $n - 1$ minima (@lem:dsub-vanishing), which are fixed or of large height (@prop:dsub-dichotomy), and Roth's lemma for hyperplanes bounds the order (@thm:dsub-roth-lemma).
 - So the plane of the first $n - 1$ minima takes finitely many values (@thm:dsub-penultimate). Davenport's lemma and duality give $n = 3$ (@thm:dsub-three).
-- Norm form equations in three variables have finitely many solutions in degree at least $5$ (@cor:dsub-norm-form). Numbers with repeated blocks of digits near the start are transcendental (@prop:dsub-repetitions).
+- Norm form equations in three variables have finitely many solutions in degree at least $5$, if any three of the conjugate forms are independent (@cor:dsub-norm-form). Numbers with repeated blocks of digits near the start are transcendental (@prop:dsub-repetitions).
 
 ## Symbols
 

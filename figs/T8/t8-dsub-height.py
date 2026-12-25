@@ -37,7 +37,7 @@ for x in range(-6, 7):
             b2 = x - y
             assert b2 % 2 == 0 and add(mul(z, B1), mul(b2 // 2, B2)) == (x, y, z)
 
-S = 1.25
+S = 1.4
 CORNERS = [add(mul(s, B2), mul(t, W)) for s, t in ((-S, -S), (S, -S), (S, S), (-S, S))]
 PTS = []
 for a in range(-12, 13):

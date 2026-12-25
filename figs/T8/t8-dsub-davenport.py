@@ -52,7 +52,7 @@ def plot(a, b):
     for c, a2, lam, cap in ((a, A2, L1, r"$A_2 = 3.5$"), (b, A2 / R, N1, r"$A_2/3$")):
         c.caption = cap
         c.view(-WX - 0.2, WX + 0.4, -WY - 0.2, WY + 0.3)
-        c.axes(-WX, WX, -WY, WY, xlabel="u_1", ylabel="u_2", xticks=[-2, -1, 1, 2], yticks=[-3, -1, 1, 3], over=0.2)
+        c.axes(-WX, WX, -WY, WY, xlabel="u_1", ylabel="u_2", xticks=[-2, 2], yticks=[-3, 3], over=0.2)
         c.polygon([(-A1, -a2), (A1, -a2), (A1, a2), (-A1, a2)], color="accent", width=1.0)
         x, y = lam * A1, lam * a2
         c.polygon([(-x, -y), (x, -y), (x, y), (-x, y)], color="accent", width=0.6, dash="dashed")

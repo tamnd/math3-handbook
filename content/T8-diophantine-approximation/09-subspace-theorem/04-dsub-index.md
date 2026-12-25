@@ -21,27 +21,23 @@ We write $P$ in the forms. The products $\prod_h\prod_iL_i(X_h)^{j_{hi}}$ with $
 $$ P = \sum_Ja_J\prod_{h=1}^m\prod_{i=1}^nL_i(X_h)^{j_{hi}} , \qquad J = (j_{hi}) . $$ {#eq:dsub-in-forms}
 Let $Q_1, \dots, Q_m \geq 1$, $E_h = r_h\log Q_h$, $\Lambda = \min_hE_h$, and assume $\beta_h = E_h/\Lambda \leq \rho$ for all $h$. Let $\beta = \sum\beta_h$, so $\beta \geq m$, and
 $$ T_i(J) = \sum_{h=1}^m\beta_h\Bigl(\frac{j_{hi}}{r_h} - \frac1n\Bigr) . $$
-If $\lvert L_i(x_h)\rvert \leq Q_h^{c_i}$ for all $h$ and $i$, then the term of $J$ at $(x_1, \dots, x_m)$ is at most $\prod_hQ_h^{\sum_ic_ij_{hi}} = \exp(\Lambda\sum_ic_iT_i(J))$, since $\sum_ic_i = 0$. Few $J$ have a large $\lvert T_i(J)\rvert$, by the general case of the bound in @lem:drot-counting.
+If $\lvert L_i(x_h)\rvert \leq Q_h^{c_i}$ for all $h$ and $i$, then the term of $J$ at $(x_1, \dots, x_m)$ is at most $\prod_hQ_h^{\sum_ic_ij_{hi}} = \exp(\Lambda\sum_ic_iT_i(J))$, since $\sum_ic_i = 0$. Few $J$ have a large $\lvert T_i(J)\rvert$, and Chebyshev's inequality is enough to show it.
 
-::: lemma lem:dsub-hoeffding (Hoeffding's inequality) {lean="none: stated from the source, not proved here"}
-Let $Y_1, \dots, Y_m$ be independent random variables with $\operatorname{E}Y_h = 0$ and values in $[a_h, b_h]$. Then for $t > 0$
-$$ \operatorname{P}(Y_1 + \dots + Y_m \geq t) \leq \exp\Bigl(-\frac{2t^2}{\sum_h(b_h - a_h)^2}\Bigr) . $$
-:::
-
-This is Hoeffding's inequality [@hoeffding1963], a case of the [[azuma-hoeffding-inequality|inequality of Azuma and Hoeffding]], and we use it without proof. Now take $J$ at random, uniform over all $J$, so that the blocks are independent. For fixed $i$ the mean of $j_{hi}$ is $r_h/n$ by symmetry, and $Y_h = \beta_h(j_{hi}/r_h - \frac1n)$ has a range of length $\beta_h$. Since $\sum\beta_h^2 \leq \rho\beta$ and $\beta \geq m$, the lemma, applied to $Y_h$ and to $-Y_h$, gives for each form $L_i$
-$$ \operatorname{P}(\lvert T_i(J)\rvert > \varepsilon\beta) \leq 2\exp(-2\varepsilon^2\beta^2/(\rho\beta)) \leq 2e^{-2\varepsilon^2m/\rho} . $$ {#eq:dsub-count}
+Take $J$ at random, uniform over all $J$, so that the blocks are independent. For fixed $i$ the mean of $j_{hi}$ is $r_h/n$ by symmetry, so $Y_h = \beta_h(j_{hi}/r_h - \frac1n)$ has the mean $0$. Its values lie in an interval of length $\beta_h$, at most $\beta_h/2$ from the middle, so its variance is at most $\beta_h^2/4$. Since $T_i = \sum_hY_h$, the variance of $T_i$ is at most $\frac14\sum\beta_h^2 \leq \frac14\rho\beta$. With $\beta \geq m$ we get for each form $L_i$
+$$ \operatorname{P}(\lvert T_i(J)\rvert > \varepsilon\beta) \leq \frac{\rho\beta}{4\varepsilon^2\beta^2} \leq \frac\rho{4\varepsilon^2m} . $$ {#eq:dsub-count}
+Hoeffding's inequality [@hoeffding1963], the general case of the bound in @lem:drot-counting, gives an exponentially small share, but we do not need it.
 
 ## The polynomial
 
 ::: proposition prop:dsub-polynomial (The auxiliary polynomial) {lean="none: Mathlib has no Siegel lemma over a number field"}
-Let $\varepsilon > 0$ and $4nd\,e^{-2\varepsilon^2m/\rho} \leq 1$. There is a number $C \geq 1$ that depends only on the forms, and a polynomial $P \neq 0$ with integer coefficients, multihomogeneous of degree $r$, such that
+Let $\varepsilon > 0$ and $nd\rho \leq 2\varepsilon^2m$. There is a number $C \geq 1$ that depends only on the forms, and a polynomial $P \neq 0$ with integer coefficients, multihomogeneous of degree $r$, such that
 
 1. $a_J = 0$ for every $J$ with $\lvert T_i(J)\rvert > \varepsilon\beta$ for some $i$;
 2. $H(P) \leq C^{r_1 + \dots + r_m}$ and $\lvert a_J\rvert \leq C^{r_1 + \dots + r_m}$ for all $J$.
 :::
 
 ::: proof
-The unknowns are the coefficients of $P$, one for each monomial. Their number is $N = \prod_h\binom{r_h + n - 1}{n - 1}$, which is also the number of $J$, and $N \leq 2^{n(r_1 + \dots + r_m)}$. The conditions are $a_J = 0$ for the bad $J$. By @eq:dsub-count there are at most $2e^{-2\varepsilon^2m/\rho}N$ of them for each of the $n$ forms, so at most $N/(2d)$ in all.
+The unknowns are the coefficients of $P$, one for each monomial. Their number is $N = \prod_h\binom{r_h + n - 1}{n - 1}$, which is also the number of $J$, and $N \leq 2^{n(r_1 + \dots + r_m)}$. The conditions are $a_J = 0$ for the bad $J$. By @eq:dsub-count there are at most $\rho N/(4\varepsilon^2m)$ of them for each of the $n$ forms, so at most $N/(2d)$ in all.
 
 Let $\mu_{ki}$ be the entries of $M^{-1}$, and $b \geq 1$ an integer such that all $b\mu_{ki}$ are algebraic integers. The coefficient $a_J$ is the coefficient of $\prod Y_{hi}^{j_{hi}}$ in $P$ at $X_{hk} = \sum_i\mu_{ki}Y_{hi}$. A monomial of $P$ becomes a product of $\sum r_h$ sums of $n$ terms. So $b^{\sum r_h}a_J$ is a linear form in the coefficients of $P$, with coefficients in the ring of integers of $K$ whose conjugates are at most $A^{\sum r_h}$, where $A = nb\max\lvert\sigma(\mu_{ki})\rvert$ over all conjugates $\sigma$.
 
@@ -51,7 +47,7 @@ The system has $N$ unknowns and $M' \leq N/(2d)$ equations, so $dM' \leq N/2$ an
 ## Vanishing on the planes
 
 ::: lemma lem:dsub-vanishing (The polynomial vanishes on the planes) {lean="none: Mathlib has no index of a polynomial"}
-Let $\varepsilon = \delta/(4n)$, let $P$ be as in @prop:dsub-polynomial, and $\theta = \delta m/(8\rho)$. For each $h$ let $\lambda_{n-1}(Q_h) \leq Q_h^{-\delta}$ for the body $\Pi_c(Q_h)$, and let $S_h$ be the span of vectors $v_{h1}, \dots, v_{h,n-1}$ that attain the first $n - 1$ minima. There is a number $C'$, depending only on the forms, such that if $C' < Q_1 \leq Q_h$ for all $h$, then $P$ has an index of at least $\theta$ along $S_1 \times \dots \times S_m$.
+Let $\varepsilon = \delta/(4n)$, let $P$ be as in @prop:dsub-polynomial, and $\theta = \delta m/(8\rho)$. For each $h$ let $\lambda_{n-1}(Q_h) \leq Q_h^{-\delta}$ for the body $\Pi_c(Q_h)$, and let $S_h$ be the span of vectors $v_{h1}, \dots, v_{h,n-1}$ that attain the first $n - 1$ minima. There is a number $C'$, depending only on the forms and $\delta$, such that if $C' < Q_1 \leq Q_h$ for all $h$, then $P$ has an index of at least $\theta$ along $S_1 \times \dots \times S_m$.
 :::
 
 ::: proof
