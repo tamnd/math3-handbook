@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-east-laws.py in Vietnamese.
+alt:
+  f9-east-laws: "Một lưới có bốn cột, ứng với các lũy thừa của aleph_0 đến aleph_3, và mười hàng, từ dưới lên là aleph_1 đến aleph_7, aleph_omega, aleph_(omega+1) và aleph_(omega_1). Hàng aleph_omega có một dấu chéo trong mỗi cột, hàng aleph_(omega_1) có dấu chéo trong mọi cột trừ cột đầu tiên, và hàng aleph_(omega+1) không có dấu chéo nào. Trong cột n, với các cột được đánh số từ 0, các hàng từ aleph_1 đến aleph_n có một dấu chéo. Các chấm nằm tại aleph_3, aleph_5, aleph_5 và aleph_7. Trong cột 1, hai hàng ở dưới aleph_3 được tô bóng; trong các cột 2 và 3, bốn hàng ở dưới aleph_5 được tô bóng."
