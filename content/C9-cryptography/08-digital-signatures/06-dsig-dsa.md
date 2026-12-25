@@ -44,7 +44,7 @@ The proposition asks for exactly uniform nonces in $\mathcal{K} = \mathbb{Z}/q\m
 
 ## EdDSA
 
-EdDSA is a Schnorr signature on an Edwards curve. Its curve Ed25519 is $-x^2 + y^2 = 1 + d x^2 y^2$ over $\mathbb{F}_p$ with $p = 2^{255} - 19$ and $d = -121665/121666$ [@rfc8032, Section 5.1]. This is not exactly the form of @def:eccp-edwards, but $p \equiv 1 \pmod 4$, so $-1 = i^2$ for some $i \in \mathbb{F}_p$. The map $(x, y) \mapsto (i x, y)$ sends the curve to $X^2 + y^2 = 1 - d X^2 y^2$. A program checks that $d$, and so $-d$, is not a square modulo $p$. Hence @thm:eccp-edwards-complete applies with $-d$ in place of $d$. Carried back by the map, @eq:eccp-edwards-add becomes
+**EdDSA** is a Schnorr signature on an Edwards curve. Its curve Ed25519 is $-x^2 + y^2 = 1 + d x^2 y^2$ over $\mathbb{F}_p$ with $p = 2^{255} - 19$ and $d = -121665/121666$ [@rfc8032, Section 5.1]. This is not exactly the form of @def:eccp-edwards, but $p \equiv 1 \pmod 4$, so $-1 = i^2$ for some $i \in \mathbb{F}_p$. The map $(x, y) \mapsto (i x, y)$ sends the curve to $X^2 + y^2 = 1 - d X^2 y^2$. A program checks that $d$, and so $-d$, is not a square modulo $p$. Hence @thm:eccp-edwards-complete applies with $-d$ in place of $d$. Carried back by the map, @eq:eccp-edwards-add becomes
 $$ (x_1, y_1) + (x_2, y_2) = \left( \frac{x_1 y_2 + y_1 x_2}{1 + t}, \; \frac{y_1 y_2 + x_1 x_2}{1 - t} \right) , \qquad t = d x_1 x_2 y_1 y_2 , $$
 with a plus sign in the second numerator, since $(i x_1)(i x_2) = -x_1 x_2$. One formula adds all pairs of points, so the code has no cases that depend on the key. The base point $B$ has a prime order $L = 2^{252} + 27742317777372353535851937790883648493$, and the group of points has $8L$ elements.
 

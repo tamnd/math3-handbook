@@ -2,7 +2,7 @@
 title: The forking lemma
 ---
 
-Fiat and Shamir saw how to remove the checker from a protocol like Schnorr's [@fiatshamir1987]. The prover computes the challenge itself, as a hash of the commitment and the message. A signature is then a transcript that nobody could have made without the key. To prove this, we run a forger two times with one commitment and two answers of the hash function, and we read off the key as in @eq:dsig-extract. The forking lemma bounds the probability that this works. It is due to Pointcheval and Stern [@pointchevalstern2000]; we prove the general form of Bellare and Neven [@bellareneven2006].
+Fiat and Shamir saw how to remove the checker from a protocol like Schnorr's [@fiatshamir1987]. The prover computes the challenge itself, as a hash of the commitment and the message. A signature is then a transcript that nobody could have made without the key. To prove this, we run a forger two times with one commitment and two answers of the hash function, and we read off the key as in @eq:dsig-extract. The **forking lemma** bounds the probability that this works. It is due to Pointcheval and Stern [@pointchevalstern2000]; we prove the general form of Bellare and Neven [@bellareneven2006].
 
 ## Schnorr signatures
 

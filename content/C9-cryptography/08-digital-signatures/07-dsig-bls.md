@@ -44,7 +44,7 @@ The theorem needs a hash function into $\mathbb{G}$ whose values have no known l
 
 ## Many signatures, one check
 
-Let $n$ signers have the keys $pk_i = g^{x_i}$, and let $\sigma_i$ be a signature of signer $i$ on the message $m_i$. Anybody can multiply the signatures into one element $\sigma = \sigma_1 \cdots \sigma_n$, without a secret key and long after the signing. This is useful for a chain of certificates, whose signatures become one [@bonehshoup2023, Section 15.5.2].
+Let $n$ signers have the keys $pk_i = g^{x_i}$, and let $\sigma_i$ be a signature of signer $i$ on the message $m_i$. Anybody can multiply the signatures into one element $\sigma = \sigma_1 \cdots \sigma_n$, without a secret key and long after the signing. The product is an **aggregate signature**. This is useful for a chain of certificates, whose signatures become one [@bonehshoup2023, Section 15.5.2].
 
 ::: proposition prop:dsig-aggregate (Aggregate signatures)
 Let $\sigma_1, \ldots, \sigma_n$ be valid BLS signatures on $m_1, \ldots, m_n$ under $pk_1, \ldots, pk_n$, and let $\sigma = \sigma_1 \cdots \sigma_n$. Then

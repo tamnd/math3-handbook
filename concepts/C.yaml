@@ -4967,6 +4967,94 @@
     en: [semantically secure]
   home: C9/01-security-definitions/06-secd-reductions
   prerequisites: [security-reduction, efficient-adversary, negligible-function]
+- id: digital-signature
+  term:
+    en: digital signature
+    vi: chữ ký số
+  forms:
+    en: [digital signatures, signature scheme, signature schemes]
+  home: C9/08-digital-signatures/01-dsig-opening
+  prerequisites: [security-game, hash-function]
+- id: lamport-signature
+  term:
+    en: Lamport signature
+    vi: chữ ký Lamport
+  forms:
+    en: [Lamport signatures, one-time signature, one-time signatures]
+  home: C9/08-digital-signatures/02-dsig-one-time
+  prerequisites: [digital-signature, hash-function]
+- id: winternitz-signature
+  term:
+    en: Winternitz signature
+    vi: chữ ký Winternitz
+  forms:
+    en: [Winternitz signatures]
+  home: C9/08-digital-signatures/02-dsig-one-time
+  prerequisites: [lamport-signature]
+- id: full-domain-hash
+  term:
+    en: full-domain hash
+    vi: băm toàn miền
+  home: C9/08-digital-signatures/03-dsig-fdh
+  prerequisites: [digital-signature, rsa, hash-function]
+- id: identification-scheme
+  term:
+    en: identification scheme
+    vi: lược đồ định danh
+  forms:
+    en: [identification schemes]
+  home: C9/08-digital-signatures/04-dsig-schnorr
+  prerequisites: [security-game, discrete-logarithm]
+- id: schnorr-signature
+  term:
+    en: Schnorr signature
+    vi: chữ ký Schnorr
+  forms:
+    en: [Schnorr signatures]
+  home: C9/08-digital-signatures/05-dsig-forking
+  prerequisites: [identification-scheme, digital-signature, hash-function]
+- id: forking-lemma
+  term:
+    en: forking lemma
+    vi: bổ đề rẽ nhánh
+  home: C9/08-digital-signatures/05-dsig-forking
+  prerequisites: [schnorr-signature]
+- id: eddsa
+  term:
+    en: EdDSA
+    vi: chữ ký EdDSA
+  home: C9/08-digital-signatures/06-dsig-dsa
+  prerequisites: [schnorr-signature, elliptic-curve, hash-function]
+- id: bls-signature
+  term:
+    en: BLS signature
+    vi: chữ ký BLS
+  forms:
+    en: [BLS signatures]
+  home: C9/08-digital-signatures/07-dsig-bls
+  prerequisites: [digital-signature, weil-pairing, diffie-hellman]
+- id: aggregate-signature
+  term:
+    en: aggregate signature
+    vi: chữ ký gộp
+  forms:
+    en: [aggregate signatures]
+  home: C9/08-digital-signatures/07-dsig-bls
+  prerequisites: [bls-signature]
+- id: public-key-certificate
+  term:
+    en: public-key certificate
+    vi: chứng chỉ khóa công khai
+  forms:
+    en: [public-key certificates]
+  home: C9/08-digital-signatures/08-dsig-certificates
+  prerequisites: [digital-signature]
+- id: forward-secrecy
+  term:
+    en: forward secrecy
+    vi: bí mật chuyển tiếp
+  home: C9/08-digital-signatures/08-dsig-certificates
+  prerequisites: [diffie-hellman, public-key-certificate, security-game]
 - id: averaging-principle
   term:
     en: averaging principle

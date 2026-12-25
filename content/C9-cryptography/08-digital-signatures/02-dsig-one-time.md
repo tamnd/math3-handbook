@@ -50,7 +50,7 @@ A key must sign only one message. A second signature opens a second box in each 
 
 ## Winternitz chains
 
-Winternitz proposed to sign several bits with one secret value. Fix a base $w$, usually $w = 16$. A secret value $x$ is the start of a chain $x, f(x), f^2(x), \dots, f^{w-1}(x)$, and the end of the chain is public. A digit $a \in \{0, \dots, w - 1\}$ is signed by the point $f^{a}(x)$, and the checker applies $f$ another $w - 1 - a$ times and compares with the end. Anybody can go forward in a chain, so a digit $a$ signed this way also gives a signature on every larger digit. A checksum stops this.
+Winternitz proposed to sign several bits with one secret value, in what is now called the **Winternitz signature**. Fix a base $w$, usually $w = 16$. A secret value $x$ is the start of a chain $x, f(x), f^2(x), \dots, f^{w-1}(x)$, and the end of the chain is public. A digit $a \in \{0, \dots, w - 1\}$ is signed by the point $f^{a}(x)$, and the checker applies $f$ another $w - 1 - a$ times and compares with the end. Anybody can go forward in a chain, so a digit $a$ signed this way also gives a signature on every larger digit. A checksum stops this.
 
 ::: algorithm alg:dsig-winternitz (Winternitz signature)
 1. parameters: a base $w$, a hash length of $n$ bytes, $L_1 = \lceil 8n / \log_2 w \rceil$ and $L_2 = \lfloor \log_2 (L_1 (w - 1)) / \log_2 w \rfloor + 1$, $L = L_1 + L_2$
