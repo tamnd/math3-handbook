@@ -6510,3 +6510,426 @@
     vi: [poset thích đáng, các poset thích đáng]
   home: F9/07-chain-conditions/08-pcar-proper
   prerequisites: [forcing-poset, dense-subset-of-poset, elementary-substructure, stationary-set]
+# F9 Chapter 8: Easton's theorem on the continuum function
+- id: continuum-function
+  term:
+    en: continuum function
+    vi: hàm continuum
+  forms:
+    en: [continuum functions]
+    vi: [các hàm continuum]
+  home: F9/08-easton/01-east-opening
+  prerequisites: [cardinal-exponentiation, cofinality]
+- id: easton-function
+  term:
+    en: Easton function
+    vi: hàm Easton
+  forms:
+    en: [Easton functions]
+    vi: [các hàm Easton]
+  home: F9/08-easton/05-east-product
+  prerequisites: [continuum-function, regular-cardinal]
+- id: easton-support
+  term:
+    en: Easton support
+    vi: giá Easton
+  forms:
+    en: [Easton supports]
+    vi: [các giá Easton]
+  home: F9/08-easton/05-east-product
+  prerequisites: [easton-function, inaccessible-cardinal]
+- id: easton-theorem
+  term:
+    en: Easton's theorem
+    vi: định lý Easton
+  home: F9/08-easton/06-east-theorem
+  prerequisites: [easton-support, generic-filter, generalized-continuum-hypothesis]
+- id: class-forcing
+  term:
+    en: class forcing
+    vi: forcing bằng lớp
+  home: F9/08-easton/07-east-class
+  prerequisites: [easton-theorem]
+- id: singular-cardinals-hypothesis
+  term:
+    en: singular cardinals hypothesis
+    vi: giả thuyết về bản số kỳ dị
+  home: F9/08-easton/08-east-singular
+  prerequisites: [singular-cardinal, cardinal-exponentiation]
+
+# F9 Chapter 9: iterated forcing and Martin's axiom
+- id: martins-axiom
+  term:
+    en: Martin's axiom
+    vi: tiên đề Martin
+  home: F9/09-martins-axiom/02-itma-axiom
+  prerequisites: [forcing-poset, countable-chain-condition, generic-filter]
+- id: almost-disjoint-family
+  term:
+    en: almost disjoint family
+    vi: họ hầu rời nhau
+  forms:
+    en: [almost disjoint families]
+    vi: [các họ hầu rời nhau]
+  home: F9/09-martins-axiom/04-itma-consequences
+  prerequisites: [countable-set]
+- id: two-step-iteration
+  term:
+    en: two-step iteration
+    vi: phép lặp hai bước
+  forms:
+    en: [two-step iterations]
+    vi: [các phép lặp hai bước]
+  home: F9/09-martins-axiom/05-itma-two-step
+  prerequisites: [forcing-name, generic-extension]
+- id: iterated-forcing
+  term:
+    en: iterated forcing
+    vi: forcing lặp
+  home: F9/09-martins-axiom/06-itma-iteration
+  prerequisites: [two-step-iteration]
+- id: finite-support-iteration
+  term:
+    en: finite support iteration
+    vi: phép lặp giá hữu hạn
+  forms:
+    en: [finite support iterations]
+    vi: [các phép lặp giá hữu hạn]
+  home: F9/09-martins-axiom/06-itma-iteration
+  prerequisites: [iterated-forcing]
+- id: cardinal-characteristic-of-continuum
+  term:
+    en: cardinal characteristic of the continuum
+    vi: đặc trưng bản số của continuum
+  forms:
+    en: [cardinal characteristics of the continuum]
+    vi: [các đặc trưng bản số của continuum]
+  home: F9/09-martins-axiom/08-itma-characteristics
+  prerequisites: [continuum-hypothesis]
+- id: bounding-number
+  term:
+    en: bounding number
+    vi: số chặn
+  home: F9/09-martins-axiom/08-itma-characteristics
+  prerequisites: [cardinal-characteristic-of-continuum]
+- id: dominating-number
+  term:
+    en: dominating number
+    vi: số trội
+  home: F9/09-martins-axiom/08-itma-characteristics
+  prerequisites: [cardinal-characteristic-of-continuum]
+- id: proper-forcing-axiom
+  term:
+    en: proper forcing axiom
+    vi: tiên đề forcing thích đáng
+  home: F9/09-martins-axiom/08-itma-characteristics
+  prerequisites: [martins-axiom, proper-forcing]
+- id: martins-maximum
+  term:
+    en: Martin's maximum
+    vi: cực đại Martin
+  home: F9/09-martins-axiom/08-itma-characteristics
+  prerequisites: [proper-forcing-axiom, stationary-set]
+- id: whitehead-group
+  term:
+    en: Whitehead group
+    vi: nhóm Whitehead
+  forms:
+    en: [Whitehead groups]
+    vi: [các nhóm Whitehead]
+  home: F9/09-martins-axiom/10-itma-whitehead
+  prerequisites: [free-abelian-group]
+# F9 Chapter 10: measurable cardinals and Scott's theorem
+- id: complete-ultrafilter
+  term:
+    en: κ-complete ultrafilter
+    vi: siêu lọc κ-đầy đủ
+  forms:
+    en: [κ-complete ultrafilters, countably complete ultrafilter, countably complete ultrafilters]
+    vi: [các siêu lọc κ-đầy đủ, siêu lọc đầy đủ đếm được]
+  home: F9/10-measurable-cardinals/02-msbl-measurable
+  prerequisites: [set-ultrafilter, principal-filter]
+- id: measurable-cardinal
+  term:
+    en: measurable cardinal
+    vi: bản số đo được
+  forms:
+    en: [measurable cardinals]
+    vi: [các bản số đo được]
+  home: F9/10-measurable-cardinals/02-msbl-measurable
+  prerequisites: [complete-ultrafilter, inaccessible-cardinal]
+- id: normal-ultrafilter
+  term:
+    en: normal ultrafilter
+    vi: siêu lọc chuẩn tắc
+  forms:
+    en: [normal ultrafilters]
+    vi: [các siêu lọc chuẩn tắc]
+  home: F9/10-measurable-cardinals/03-msbl-normal
+  prerequisites: [measurable-cardinal, diagonal-intersection, fodor-lemma]
+- id: ultrapower-of-universe
+  term:
+    en: ultrapower of the universe
+    vi: siêu lũy thừa của vũ trụ
+  forms:
+    en: [ultrapowers of the universe]
+    vi: [các siêu lũy thừa của vũ trụ]
+  home: F9/10-measurable-cardinals/04-msbl-ultrapower
+  prerequisites: [ultraproduct, los-theorem, mostowski-collapse, complete-ultrafilter, inner-model]
+- id: elementary-embedding-of-universe
+  term:
+    en: elementary embedding of the universe
+    vi: phép nhúng sơ cấp của vũ trụ
+  forms:
+    en: [elementary embeddings of the universe]
+    vi: [các phép nhúng sơ cấp của vũ trụ]
+  home: F9/10-measurable-cardinals/05-msbl-embedding
+  prerequisites: [elementary-embedding, inner-model, ultrapower-of-universe]
+- id: critical-point-of-embedding
+  term:
+    en: critical point of an elementary embedding
+    vi: điểm tới hạn của phép nhúng sơ cấp
+  forms:
+    en: [critical points of elementary embeddings]
+    vi: [các điểm tới hạn của phép nhúng sơ cấp]
+  home: F9/10-measurable-cardinals/05-msbl-embedding
+  prerequisites: [elementary-embedding-of-universe]
+- id: zero-sharp
+  term:
+    en: zero sharp
+    vi: không thăng
+  home: F9/10-measurable-cardinals/07-msbl-reals-of-l
+  prerequisites: [measurable-cardinal, elementary-substructure]
+- id: woodin-cardinal
+  term:
+    en: Woodin cardinal
+    vi: bản số Woodin
+  forms:
+    en: [Woodin cardinals]
+    vi: [các bản số Woodin]
+  home: F9/10-measurable-cardinals/08-msbl-hierarchy
+  prerequisites: [critical-point-of-embedding]
+- id: supercompact-cardinal
+  term:
+    en: supercompact cardinal
+    vi: bản số siêu compact
+  forms:
+    en: [supercompact cardinals]
+    vi: [các bản số siêu compact]
+  home: F9/10-measurable-cardinals/08-msbl-hierarchy
+  prerequisites: [critical-point-of-embedding]
+# F9 Chapter 11: descriptive set theory and determinacy
+- id: borel-hierarchy
+  term:
+    en: Borel hierarchy
+    vi: phân cấp Borel
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [open-set, countable-set, baire-sequence-space]
+- id: analytic-set
+  term:
+    en: analytic set
+    vi: tập giải tích
+  forms:
+    en: [analytic sets]
+    vi: [các tập giải tích]
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [baire-sequence-space, closed-set]
+- id: projective-set
+  term:
+    en: projective set
+    vi: tập xạ ảnh
+  forms:
+    en: [projective sets]
+    vi: [các tập xạ ảnh]
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [analytic-set]
+- id: lightface-class
+  term:
+    en: lightface class
+    vi: lớp chữ mảnh
+  forms:
+    en: [lightface classes]
+    vi: [các lớp chữ mảnh]
+  home: F9/11-descriptive-determinacy/02-dsdt-classes
+  prerequisites: [projective-set]
+- id: suslin-theorem-borel
+  term:
+    en: "Suslin's theorem"
+    vi: định lý Suslin
+  home: F9/11-descriptive-determinacy/03-dsdt-trees
+  prerequisites: [borel-hierarchy, analytic-set]
+- id: perfect-set-property
+  term:
+    en: perfect set property
+    vi: tính chất tập hoàn hảo
+  home: F9/11-descriptive-determinacy/03-dsdt-trees
+  prerequisites: [countable-set, cantor-set]
+- id: property-of-baire
+  term:
+    en: property of Baire
+    vi: tính chất Baire
+  home: F9/11-descriptive-determinacy/04-dsdt-regularity
+  prerequisites: [open-set, meagre-set]
+- id: shoenfield-absoluteness
+  term:
+    en: Shoenfield absoluteness
+    vi: tính tuyệt đối Shoenfield
+  home: F9/11-descriptive-determinacy/05-dsdt-absoluteness
+  prerequisites: [absolute-formula, lightface-class]
+- id: infinite-game
+  term:
+    en: infinite game
+    vi: trò chơi vô hạn
+  forms:
+    en: [infinite games]
+    vi: [các trò chơi vô hạn]
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [baire-sequence-space]
+- id: winning-strategy
+  term:
+    en: winning strategy
+    vi: chiến lược thắng
+  forms:
+    en: [winning strategies]
+    vi: [các chiến lược thắng]
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [infinite-game]
+- id: determined-game
+  term:
+    en: determined game
+    vi: trò chơi xác định
+  forms:
+    en: [determined games]
+    vi: [các trò chơi xác định]
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [winning-strategy]
+- id: gale-stewart-theorem
+  term:
+    en: Gale-Stewart theorem
+    vi: định lý Gale-Stewart
+  home: F9/11-descriptive-determinacy/07-dsdt-games
+  prerequisites: [determined-game, open-set, well-order]
+- id: banach-mazur-game
+  term:
+    en: Banach-Mazur game
+    vi: trò chơi Banach-Mazur
+  forms:
+    en: [Banach-Mazur games]
+    vi: [các trò chơi Banach-Mazur]
+  home: F9/11-descriptive-determinacy/08-dsdt-determinacy
+  prerequisites: [infinite-game, meagre-set]
+- id: axiom-of-determinacy
+  term:
+    en: axiom of determinacy
+    vi: tiên đề xác định
+  home: F9/11-descriptive-determinacy/08-dsdt-determinacy
+  prerequisites: [determined-game, axiom-of-choice]
+- id: linear-monoidal-category
+  term:
+    en: linear monoidal category
+    vi: phạm trù monoidal tuyến tính
+  forms:
+    en: [linear monoidal categories]
+    vi: [các phạm trù monoidal tuyến tính]
+  home: F14/01-monoidal-categories/02-mnct-examples
+  prerequisites: [monoidal-category, vector-space]
+- id: eckmann-hilton-argument
+  term:
+    en: Eckmann-Hilton argument
+    vi: lập luận Eckmann-Hilton
+  forms:
+    en: [Eckmann-Hilton arguments]
+    vi: [các lập luận Eckmann-Hilton]
+  home: F14/01-monoidal-categories/04-mnct-scalars
+  prerequisites: [monoid]
+- id: scalar-of-a-monoidal-category
+  term:
+    en: scalar of a monoidal category
+    vi: vô hướng của phạm trù monoidal
+  forms:
+    en: [scalars of a monoidal category]
+    vi: [các vô hướng của phạm trù monoidal]
+  home: F14/01-monoidal-categories/04-mnct-scalars
+  prerequisites: [monoidal-category]
+- id: oplax-monoidal-functor
+  term:
+    en: oplax monoidal functor
+    vi: hàm tử monoidal đối lỏng
+  forms:
+    en: [oplax monoidal functors]
+    vi: [các hàm tử monoidal đối lỏng]
+  home: F14/01-monoidal-categories/05-mnct-functors
+  prerequisites: [monoidal-functor]
+- id: monoidal-natural-transformation
+  term:
+    en: monoidal natural transformation
+    vi: phép biến đổi tự nhiên monoidal
+  forms:
+    en: [monoidal natural transformations]
+    vi: [các phép biến đổi tự nhiên monoidal]
+  home: F14/01-monoidal-categories/05-mnct-functors
+  prerequisites: [monoidal-functor, natural-transformation]
+- id: monoidal-equivalence
+  term:
+    en: monoidal equivalence
+    vi: tương đương monoidal
+  forms:
+    en: [monoidal equivalences, monoidally equivalent]
+    vi: [các tương đương monoidal, tương đương monoidal với nhau]
+  home: F14/01-monoidal-categories/06-mnct-equivalence
+  prerequisites: [monoidal-functor, equivalence-of-categories]
+- id: three-cocycle
+  term:
+    en: 3-cocycle of a group
+    vi: 3-đối chu trình của nhóm
+  forms:
+    en: [3-cocycles of a group, 3-cocycle, 3-cocycles]
+    vi: [các 3-đối chu trình của nhóm, 3-đối chu trình, các 3-đối chu trình]
+  home: F14/01-monoidal-categories/07-mnct-cocycle
+  prerequisites: [group, monoidal-category]
+- id: free-monoidal-category
+  term:
+    en: free monoidal category
+    vi: phạm trù monoidal tự do
+  forms:
+    en: [free monoidal categories]
+    vi: [các phạm trù monoidal tự do]
+  home: F14/02-coherence/02-mlch-formal
+  prerequisites: [monoidal-category]
+  mathlib: CategoryTheory.FreeMonoidalCategory
+- id: formal-diagram
+  term:
+    en: formal diagram
+    vi: biểu đồ hình thức
+  forms:
+    en: [formal diagrams]
+    vi: [các biểu đồ hình thức]
+  home: F14/02-coherence/02-mlch-formal
+  prerequisites: [free-monoidal-category]
+- id: strict-monoidal-category
+  term:
+    en: strict monoidal category
+    vi: phạm trù monoidal ngặt
+  forms:
+    en: [strict monoidal categories]
+    vi: [các phạm trù monoidal ngặt]
+  home: F14/02-coherence/02-mlch-formal
+  prerequisites: [monoidal-category]
+- id: strictification
+  term:
+    en: strictification
+    vi: phép ngặt hóa
+  forms:
+    en: [strictifications]
+    vi: [các phép ngặt hóa]
+  home: F14/02-coherence/04-mlch-strictification
+  prerequisites: [strict-monoidal-category, monoidal-functor]
+- id: associahedron
+  term:
+    en: associahedron
+    vi: đa diện kết hợp
+  forms:
+    en: [associahedra]
+    vi: [các đa diện kết hợp]
+  home: F14/02-coherence/08-mlch-rewriting
+  prerequisites: [monoidal-category]

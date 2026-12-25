@@ -41,7 +41,7 @@ The integers from 1 to 105 in rows of 15. A cell with a mark is removed: a line 
 :::
 
 ::: example ex:anls-squares (Half of the classes)
-Suppose that $\mathcal Z$ misses at least $\frac{p - 1}2$ classes modulo each odd prime $p \le \sqrt N$. The squares have this property. Here $\frac{\nu(p)}{p - \nu(p)} = \frac{p - 1}{p + 1}$ is near 1, so $L$ is about as large as $Q$. In detail, let $f(q)$ be the product of $\frac{p - 1}{p + 1}$ over $p \mid q$ if $q$ is odd and squarefree, and $f(q) = 0$ otherwise. Then $f = 1 * g$ with a multiplicative $g$. For odd $p$ it has $g(p) = -\frac2{p + 1}$, $g(p^2) = -\frac{p - 1}{p + 1}$, and then only zeros. Also $g(2) = -1$ and $g(2^k) = 0$ for $k \ge 2$. So $\sum \frac{|g(n)|}n$ converges, and @thm:ands-mean-value gives $L \sim cQ$, where $c = \frac12 \prod_{p > 2} \big(1 - \frac1p\big) \big(1 + \frac{p - 1}{p(p + 1)}\big) = 0.307\dots$ With $Q = \lfloor \sqrt N \rfloor$ the theorem gives $Z = O(\sqrt N)$. The squares show that the order $\sqrt N$ is right. For the squares up to $10^4$ the best $Q$ is 113, and the bound is 627.6. The true number is 100.
+Suppose that $\mathcal Z$ misses at least $\frac{p - 1}2$ classes modulo each odd prime $p \le \sqrt N$. The squares have this property. Here $\frac{\nu(p)}{p - \nu(p)} = \frac{p - 1}{p + 1}$ is near 1 for large $p$, so $L$ is about as large as $Q$. In detail, let $f(q)$ be the product of $\frac{p - 1}{p + 1}$ over $p \mid q$ if $q$ is odd and squarefree, and $f(q) = 0$ otherwise. Then $f = 1 * g$ with a multiplicative $g$. For odd $p$ it has $g(p) = -\frac2{p + 1}$, $g(p^2) = -\frac{p - 1}{p + 1}$, and then only zeros. Also $g(2) = -1$ and $g(2^k) = 0$ for $k \ge 2$. So $\sum \frac{|g(n)|}n$ converges, and @thm:ands-mean-value gives $L \sim cQ$, where $c = \frac12 \prod_{p > 2} \big(1 - \frac1p\big) \big(1 + \frac{p - 1}{p(p + 1)}\big) = 0.307\dots$ With $Q = \lfloor \sqrt N \rfloor$ the theorem gives $Z = O(\sqrt N)$. The squares show that the order $\sqrt N$ is right. For the squares up to $10^4$ the best $Q$ is 113, and the bound is 627.6. The true number is 100.
 :::
 
 ## Primes in an interval
@@ -77,7 +77,7 @@ Montgomery and Vaughan removed the error term: the left side is less than $\frac
 
 The table takes $q = 1$. The second column is the least value of $\frac{y + Q^2}L$ over $Q$, and it bounds the primes in $(x, x + y]$ for all $x \ge Q$. The last column is the largest true number for $10^6 \le x \le 1.1 \cdot 10^6$.
 
-| $y$ | Sieve bound | with $Q$ | $2y/\log y$ | Largest number near $10^6$ |
+| $y$ | Sieve bound | with $Q$ | $2y/\log y$ | Largest number of primes near $10^6$ |
 | --- | --- | --- | --- | --- |
 | $10^2$ | 41.8 | 6 | 43.4 | 15 |
 | $10^3$ | 295.8 | 15 | 289.5 | 92 |

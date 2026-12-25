@@ -1,7 +1,7 @@
 ---
 title: Phạm trù các phần tử
 source: content/F6-category-theory/04-yoneda/06-yon-elements.md
-source_hash: "8f9c450c"
+source_hash: "46a8f952"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,15 +19,12 @@ Hợp thành là một cấu xạ của $\operatorname{el}(F)$. Nếu $F(f)(x) =
 
 Nhắc lại từ @sec:eqv-invariance rằng một vật là *vật cuối* khi mỗi vật có đúng một cấu xạ tới nó, và là *vật đầu* khi nó có đúng một cấu xạ tới mỗi vật.
 
-::: theorem thm:yon-elements (Phép biểu diễn là phần tử cuối)
+::: theorem thm:yon-elements (Phép biểu diễn là phần tử cuối) {lean="none: thư viện này chỉ có dạng cho hàm tử hiệp biến, chưa có tiêu chuẩn để hàm tử biểu diễn được"}
 Cho $F$ là một tiền bó trên một phạm trù nhỏ địa phương $\mathcal{C}$. Các vật cuối của $\operatorname{el}(F)$ chính là các phần tử phổ dụng của $F$. Vì vậy $F$ biểu diễn được khi và chỉ khi $\operatorname{el}(F)$ có một vật cuối. Với một hàm tử $G \colon \mathcal{C} \to \mathsf{Set}$, các vật đầu của $\operatorname{el}(G)$ chính là các phần tử phổ dụng của $G$.
 :::
 
 ::: proof
 Các cấu xạ $(Y, y) \to (A, a)$ của $\operatorname{el}(F)$ là các cấu xạ $f \colon Y \to A$ với $F(f)(a) = y$. Vì vậy $(A, a)$ là vật cuối khi và chỉ khi, với mỗi $(Y, y)$, có đúng một $f$ như thế. Đây chính là @def:yon-universal-element. Theo @prop:yon-universal, $F$ biểu diễn được khi và chỉ khi nó có một phần tử phổ dụng. Trường hợp hiệp biến cũng vậy, với các mũi tên của $\operatorname{el}(G)$ đảo chiều.
-:::
-
-::: lean thm:yon-elements
 :::
 
 Với @thm:yon-elements, @thm:yon-unique là một trường hợp của một sự kiện đơn giản: hai vật cuối của một phạm trù đẳng cấu với nhau qua đúng một đẳng cấu. Mỗi vật có đúng một cấu xạ tới vật kia và đúng một cấu xạ tới chính nó, là cấu xạ đồng nhất.

@@ -31,8 +31,8 @@ W = np.array([1] + [4 if k % 2 else 2 for k in range(1, N)] + [1])
 INTEGRAL = float((2 * math.pi / N) / 3 * W @ np.array([math.cos(t) ** 2 for t in TS]))
 assert abs(INTEGRAL - math.pi) < 1e-10
 ALT = ("Two panels. On the left, a circle with a shaded band outside it, wide at the left and the right of the "
-       "circle and thin at the top and the bottom. On the right, the graph of a wave between 0 and 1 over two and "
-       "a half periods, with the part over one period shaded.")
+       "circle and thin at the top and the bottom. On the right, the graph of a wave between 0 and 1 over three "
+       "periods, from minus pi over 2 to 5 pi over 2, with the part from 0 to 2 pi, two periods, shaded.")
 
 
 @figure("g4-dfm-pullback", size=(FULL, 2.1), panels=2, ratios=(1, 1.8), share=False, alt=ALT)

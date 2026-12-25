@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết Riemann cho ta điều gì"
 source: content/T3-analytic-number-theory/07-explicit-formula/08-anxf-riemann.md
-source_hash: "f83b6cc4"
+source_hash: "1443f606"
 translator: agent
 reviewed_by: ""
 ---

@@ -13,9 +13,15 @@ A function $A(q, p, \tau)$ is an **adiabatic invariant** of $H(q, p, \varepsilon
 $$ \bigl\lvert A\bigl( q(t), p(t), \varepsilon t \bigr) - A\bigl( q(0), p(0), 0 \bigr) \bigr\rvert < \kappa \qquad \text{for } 0 \le t \le \frac1\varepsilon . $$ {#eq:kam-adiabatic-def}
 :::
 
+::: lean def:kam-adiabatic-invariant
+:::
+
 ::: proposition prop:kam-adiabatic (The action is an adiabatic invariant)
 Suppose that for each fixed $\tau$ in an open interval that contains $[0, 1]$ the system $H(q, p, \tau)$ has action-angle variables $(\varphi, I)$ on a region with $a < I < b$. Here $I$ is the area inside the closed orbit divided by $2\pi$. Let the variables depend smoothly on $\tau$, and let the frequency be $\nu(I, \tau) > 0$. Let $a < a' < b' < b$. Then there are $C$ and $\varepsilon_0 > 0$ such that for $0 < \varepsilon < \varepsilon_0$ each solution with $a' \le I(0) \le b'$ satisfies
 $$ \lvert I(t) - I(0)\rvert \le C\varepsilon \qquad \text{for } 0 \le t \le \frac1\varepsilon . $$ {#eq:kam-adiabatic-bound}
+:::
+
+::: lean prop:kam-adiabatic
 :::
 
 You prove this in @exr:kam-adiabatic. Two facts carry the proof. First, along a solution $I' = \varepsilon g(\varphi, I, \tau)$, since $I$ is constant for a frozen $\tau$. Second, the mean of $g$ over $\varphi$ is $0$. The reason is an area. The map $(\varphi, I) \mapsto (q, p)$ preserves areas for each $\tau$. So the curve $I = \text{const}$ encloses the same area $2\pi I$ for each $\tau$, and its points move outward as much as inward. The averaging principle then gives $J' = 0$, and with one angle and $\nu > 0$ it is correct up to an error of the size $\varepsilon$.

@@ -61,7 +61,7 @@ If this were at least $\epsilon$ for all $n$, then $b(n) \geq (1 + \epsilon)^n$,
 
 ## Existence
 
-The functions of part 2 are almost harmonic for the norm, but they are flat. We need functions with a slope that is not small. The square root of $\Delta$ makes the balance, since $\|\sqrt\Delta f\|^2 = \langle f, \Delta f \rangle$ is the sum of the squares of the slopes.
+The functions of part 2 are almost harmonic for the norm, but they are flat. We need functions with a slope that is not small. The square root of $\Delta$ makes the balance, since $\|\sqrt\Delta f\|^2 = \langle f, \Delta f \rangle$ is the sum of the squares of the slopes, up to the factor $\frac{1}{2|S|}$ (@eq:grow-energy).
 
 ::: theorem thm:grow-harmonic-exists (Harmonic Lipschitz functions exist)
 Let $G$ be an infinite finitely generated group with subexponential growth, and $S$ a finite symmetric generating set. Then there is a harmonic Lipschitz function $F \colon G \to \mathbb{R}$ that is not constant.

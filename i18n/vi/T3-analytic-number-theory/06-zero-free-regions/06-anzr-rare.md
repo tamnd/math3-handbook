@@ -1,7 +1,7 @@
 ---
 title: "Các không điểm ngoại lệ rất hiếm"
 source: content/T3-analytic-number-theory/06-zero-free-regions/06-anzr-rare.md
-source_hash: "8e1cbc5e"
+source_hash: "81c85b3d"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Lấy $\chi_{-67}$ và $\chi_{-163}$. Tích của chúng là $\chi_D$ với $D =
 Một không điểm của $L(s, \chi_{-67})$ tại $0.999$ sẽ thêm $-\frac{1}{0.011} = -91$ vào hàng cuối. Nếu cả hai hàm có không điểm tại $0.999$, thì hàng này được thêm $-182$, và các số hạng dương khác quá nhỏ để bù lại.
 :::
 
-Một không điểm gần $1$ đẩy mọi không điểm khác ra xa (@fig:anzr-repulsion). Hiện tượng này được gọi là *sự đẩy*, và Mục 8.3 dựa vào nó.
+Một không điểm thực gần $1$ đẩy các không điểm thực của các đặc trưng thực nguyên thủy khác ra xa (@fig:anzr-repulsion). Hiện tượng này được gọi là *sự đẩy*, và Mục 8.3 dựa vào nó.
 
 ::: figure fig:anzr-repulsion {fig=t3-anzr-repulsion width=0.6}
 Hai không điểm thực và cận của Landau. Các trục cho $1 - \beta_1$ và $1 - \beta_2$ theo đơn vị $\frac{c}{\log(q_1 q_2)}$. Hình vuông được tô là vùng cấm: một trong hai không điểm có thể ở gần $1$, nhưng không phải cả hai.
@@ -47,10 +47,10 @@ Nếu có một đặc trưng như vậy, thì $\chi$ là thực, không điểm
 :::
 
 ::: proof
-Giả sử $1 < q \le Q$. Vì $2q \le 2Q < Q^2$, ta có $\frac{c}{2 \log Q} < \frac{c}{\log 2q}$. Vậy một không điểm như trong @eq:anzr-page nằm trong miền của @thm:anzr-characters với môđun $q$. Do đó $\chi$ là thực, không điểm là đơn và là không điểm duy nhất như vậy của $L(s, \chi)$. Với $q = 1$, hàm này là $\zeta(s)$, và nó không có không điểm thực trong miền. Giả sử có hai đặc trưng khác nhau modulo $q_1$ và $q_2$ có các không điểm như vậy. Theo @thm:anzr-landau, một trong hai không điểm không vượt quá $1 - \frac{c}{\log(q_1 q_2)} \le 1 - \frac{c}{2 \log Q}$, vì $q_1 q_2 \le Q^2$. Đây là một mâu thuẫn.
+Giả sử $1 < q \le Q$. Vì $2q \le 2Q < Q^2$, ta có $\frac{c}{2 \log Q} < \frac{c}{\log 2q}$. Vậy một không điểm như trong @eq:anzr-page nằm trong miền của @thm:anzr-characters với môđun $q$. Do đó $\chi$ là thực, không điểm là đơn và là không điểm duy nhất của $L(s, \chi)$ trong miền này. Với $q = 1$, hàm này là $\zeta(s)$, và nó không có không điểm thực trong miền. Giả sử có hai đặc trưng khác nhau modulo $q_1$ và $q_2$ có các không điểm như vậy. Theo @thm:anzr-landau, một trong hai không điểm không vượt quá $1 - \frac{c}{\log(q_1 q_2)} \le 1 - \frac{c}{2 \log Q}$, vì $q_1 q_2 \le Q^2$. Đây là một mâu thuẫn.
 :::
 
-Vậy trong một định lý về mọi môđun không vượt quá $Q$, chỉ có nhiều nhất một đặc trưng nguyên thủy xấu. Khi đó các môđun xấu là các bội của môđun $q_1$ của đặc trưng đó. Với hằng số đủ nhỏ, mỗi môđun ngoại lệ lớn hơn một lũy thừa cho trước của môđun ngoại lệ liền trước (@exr:anzr-powers). Để thấy rằng $q_1$ lớn, ta cần một cận cho một không điểm riêng lẻ.
+Vậy trong một định lý về mọi môđun không vượt quá $Q$, chỉ có nhiều nhất một đặc trưng nguyên thủy xấu. Khi đó các môđun xấu là các bội của môđun $q_1$ của đặc trưng đó. Với hằng số đủ nhỏ, mỗi môđun của một đặc trưng nguyên thủy ngoại lệ lớn hơn một lũy thừa cho trước của môđun liền trước (@exr:anzr-powers). Để thấy rằng $q_1$ lớn, ta cần một cận cho một không điểm riêng lẻ.
 
 ::: check chk:anzr-rare
 1. Hai môđun khác nhau $q_1$ và $q_2$ có thể đều là ngoại lệ do cùng một đặc trưng nguyên thủy không?

@@ -64,7 +64,7 @@ have at most one term that is not $0$ at each point. Near each point $\rho$ is b
 *Down to $2n + 1$.* The first two parts of $F$ have norm at most $1$. So $F(M)$ stays within the distance $2$ of the last coordinate axis. While the target has a dimension $N \geq 2n + 2$, almost every direction $a$ satisfies all three parts of @lem:msrd-projection, because the two points $\pm e$ have measure zero in $S^{N-1}$. The new map is again a proper injective immersion, and its image stays near a line. We stop in $\mathbb{R}^{2n+1}$. By @thm:sie-proper-embedding the last map is an embedding with a closed image. One more projection, by part 1, gives an immersion in $\mathbb{R}^{2n}$.
 :::
 
-The proof includes $n = 0$ and manifolds with infinitely many components. Without the condition $a \neq \pm e$ the third property is lost: the projection of the third curve in @ex:msrd-closed-curves along the last axis is the spiral.
+The proof includes $n = 0$ and manifolds with infinitely many components. Without the condition $a \neq \pm e$ the third property can be lost: the last axis in $\mathbb{R}^3$ is the image of the proper map $t \mapsto (0, 0, t)$, and its projection along itself is one point. The third curve in @ex:msrd-closed-curves does not stay near this axis, but it loses the same property: its projection along the last axis is the spiral, which is not proper.
 
 Chapter 2 uses the theorem to replace continuous maps by smooth ones. The number $2n + 1$ is not the best possible. Whitney proved that each smooth $n$-manifold with $n \geq 1$ embeds in $\mathbb{R}^{2n}$ [@whitney1944]. For this he removes double points of an immersion, and Section 9.4 proves the trick behind this step.
 

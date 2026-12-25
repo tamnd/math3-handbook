@@ -104,12 +104,9 @@ Let $\mathcal{B}$ be a class with $b_0 = 0$. The **powerset construction** $\ope
 
 A subset is a multiset with each $m_\beta \in \{0, 1\}$. So the factor of $\beta$ is $1 + x^{\lvert \beta \rvert}$, and the same proof gives the next theorem, as @exr:smb-powerset-proof asks you to check.
 
-::: theorem thm:smb-powerset (The powerset construction)
+::: theorem thm:smb-powerset (The powerset construction) {lean="none: this library has only the product for classes with finitely many objects, not the general formula"}
 Let $\mathcal{B}$ be a class with $b_0 = 0$. Then
 $$ \operatorname{PSET}(\mathcal{B})(x) = \prod_{n \ge 1} (1 + x^n)^{b_n} = \exp \Bigl( \sum_{k \ge 1} \frac{(-1)^{k-1}}{k} B(x^k) \Bigr) . $$ {#eq:smb-powerset}
-:::
-
-::: lean thm:smb-powerset
 :::
 
 For $\mathcal{B} = \mathcal{I}$ this is the series $\prod_n (1 + x^n)$ of the partitions into distinct parts, @eq:gf-distinct-product. With the dictionary, Euler's theorem that odd parts and distinct parts give the same count (@thm:odd-equals-distinct) says that $\operatorname{MSET}$ of the odd integers and $\operatorname{PSET}$ of all integers are isomorphic classes.

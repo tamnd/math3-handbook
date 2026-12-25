@@ -29,9 +29,9 @@ assert all(u <= 1e-12 for u, _ in FEAS) and all(u >= -1e-12 for u, _ in OUT)
 assert min(t for _, t in FEAS) == 5
 
 ALT = ("Axes u and t. A curve comes down from the upper left, at (0, 17), turns at the left near (-1, 10), and runs "
-       "down to the right to (11.25, 1.25). The part of the curve left of the t-axis is in the accent colour, with "
-       "its lowest point at (0, 5). A solid line of slope -1 touches the curve at (1.25, 3.25) and meets the t-axis "
-       "at 4.5. A dashed line of slope -2 touches the curve at (0, 5).")
+       "down to the right to its lowest point (8, 1) and on to (11.25, 1.25). The part of the curve left of the "
+       "t-axis is in the accent colour, with its lowest point at (0, 5). A solid line of slope -1 touches the curve "
+       "at (1.25, 3.25) and meets the t-axis at 4.5. A dashed line of slope -2 touches the curve at (0, 5).")
 
 
 @figure("c4-ldual-opening", size=(WIDE, 3.0), aspect="auto", alt=ALT)

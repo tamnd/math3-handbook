@@ -35,7 +35,7 @@ A **directed acyclic graph** is a directed graph with no directed cycle. A **top
 
 A [source]{.idx} is a vertex with in-degree 0, and a [sink]{.idx} is a vertex with out-degree 0. In a topological order the first vertex is a source and the last is a sink.
 
-::: theorem thm:dig-topological-order (Topological orders)
+::: theorem thm:dig-topological-order (Topological orders) {lean="none: this library has only that a graph with a topological order is acyclic, not the converse"}
 A directed graph has a topological order if and only if it is acyclic.
 :::
 
@@ -43,9 +43,6 @@ A directed graph has a topological order if and only if it is acyclic.
 Let $v_1, \dots, v_n$ be a topological order. Along a directed cycle the index of the vertex grows at each arc, so it cannot come back to its start. So $D$ is acyclic.
 
 Conversely, let $D$ be acyclic with $n \ge 1$ vertices. First, $D$ has a source. Take a longest directed path $P$, with the first vertex $u$. An arc $wu$ with $w$ on $P$ closes a directed cycle, and an arc $wu$ with $w$ off $P$ gives a longer path. So no arc enters $u$. Now use induction on $n$. Put the source $u$ first. The graph $D - u$ is acyclic, so it has a topological order by induction, and we put it after $u$. Every arc at $u$ leaves $u$, so it goes forward.
-:::
-
-::: lean thm:dig-topological-order
 :::
 
 The proof is an algorithm. It removes a source again and again, and it fails exactly when the graph has a directed cycle. A. B. Kahn gave it in 1962 for the networks of large projects [@kahn1962].

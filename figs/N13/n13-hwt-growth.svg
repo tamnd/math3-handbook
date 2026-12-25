@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.56pt" height="179.51pt" viewBox="0 0 290.56 179.51">
 <!-- figure n13-hwt-growth from figs/N13/n13-hwt-growth.py, function growth; fig:hwt-growth -->
-<metadata id="m3-figure">{"name": "n13-hwt-growth", "source": "figs/N13/n13-hwt-growth.py", "function": "growth", "labels": ["fig:hwt-growth"], "sha256": "b618da91f3874c1d1cd8f9d778c94bdb9385d5302a2605ee5608c6765cf5a599", "alt": "A plane with logarithmic axes. The characteristic runs from 1 to 12 and the norm from 1 to 50. Full points for a from 0.2 to 0.95 rise along a line of slope 1, below the dashed line of the upper bound. Hollow points for a from -0.2 to -0.95 rise with about half of this slope."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hwt-growth", "source": "figs/N13/n13-hwt-growth.py", "function": "growth", "labels": ["fig:hwt-growth"], "sha256": "32120d3f288602fdbefcad996dc9b921f7663525a8419a9725ebeaf20f4c182a", "alt": "A plane with logarithmic axes. The characteristic runs from 1 to 12 and the norm from 1 to 50. Full points for a from 0.2 to 0.95 rise along a line of slope 1, below the dashed line of the upper bound. Hollow points for a from -0.2 to -0.95 first fall a little and then rise with about half of this slope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

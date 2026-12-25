@@ -14,6 +14,9 @@ $$ v = \nabla f_i(x) - \nabla f_i(\tilde x) + \nabla f(\tilde x) . $$ {#eq:sgd-s
 The method SVRG runs in epochs. Each epoch computes $\nabla f(\tilde x)$, starts at $x_0 = \tilde x$, makes $m$ steps $x_{t+1} = x_t - \eta v_t$ with the gradient @eq:sgd-svrg-gradient at $x_t$ and a new uniform index $i_t$ at each step, and then sets a new snapshot.
 :::
 
+::: lean def:sgd-svrg
+:::
+
 ::: algorithm alg:sgd-svrg (SVRG) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
 Input: the terms $f_1, \dots, f_n$ with a rule for $\nabla f_i$, a start $\tilde x_0$, a step $\eta$, a count $m$ of inner steps, and a count $S$ of epochs.
 1. set $\tilde x = \tilde x_0$

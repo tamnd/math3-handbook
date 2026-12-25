@@ -47,7 +47,7 @@ $$ I(\xi_0^{n-1})(x) = -\log \pi_{x_0} - \sum_{j=0}^{n-2} \log P_{x_j x_{j+1}} .
 The pair $(x_j, x_{j+1})$ has the law $\pi_i P_{ij}$. The integral is $H(\xi_0^{n-1}) = H(\pi) + (n - 1) h$.
 :::
 
-So the rate is the mean of the entropies of the rows of $P$, with the weights $\pi_i$. For the matrix of @ex:kse-rate it is $\frac56 H(0.9, 0.1) + \frac16 \log 2 = 0.3864$, or $0.5575$ bits. Independent symbols with the same frequencies $(\frac56, \frac16)$ would give $0.6500$ bits. The memory of one step costs $0.0925$ bits per symbol.
+So the rate is the mean of the entropies of the rows of $P$, with the weights $\pi_i$. For the matrix of @ex:kse-rate it is $\frac56 H(0.9, 0.1) + \frac16 \log 2 = 0.3864$, or $0.5575$ bits. Independent symbols with the same frequencies $(\frac56, \frac16)$ would give $0.6500$ bits. The memory of one step lowers the entropy by $0.0925$ bits per symbol.
 
 ::: example ex:kse-rotation (Rotations have entropy zero)
 Let $R_\alpha x = x + \alpha$ on the circle, with $m$. Take the partition $\xi = \{ [0, 1 - \alpha), [1 - \alpha, 1) \}$ for $0 < \alpha < 1$. Its ends are $0$ and $-\alpha$ modulo $1$. So the ends of the cells of $\xi_0^{n-1}$ are the points $0, -\alpha, -2\alpha, \dots, -n\alpha$.

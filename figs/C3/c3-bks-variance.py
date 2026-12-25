@@ -41,8 +41,8 @@ FLOOR = -17
 ALT = ("A plot on scales of powers of ten of the relative error of the computed variance against the shift c from 1 "
        "to 10^9. The errors of the one-pass formula (accent dots) rise along the dashed line kappa squared times u "
        "from about 10^-13 to above 10^4. The errors of Welford's update (grey circles) rise along the dotted line "
-       "kappa times u to about 10^-7. The errors of the two-pass formula (black squares) stay near 10^-15 up to "
-       "c = 10^7 and then grow a little.")
+       "kappa times u to about 10^-7. The errors of the two-pass formula (black squares) stay near 10^-15 up to c = "
+       "10^7 and then grow to about 10^-11.")
 
 
 def L(v):

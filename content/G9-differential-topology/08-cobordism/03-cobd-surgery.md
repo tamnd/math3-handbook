@@ -83,7 +83,7 @@ For $m = 4$ the first case is $M = S^1 \times S^3$ with the circle $S^1 \times w
 The proof uses $m \geq 4$ at two places: the circle must have codimension at least $3$, and $S^{m-2}$ must be simply connected. For $m = 3$ the new piece $D^2 \times S^1$ has a fundamental group of its own, and one surgery can bring in as much as it takes away. The next step would be to kill the homology in dimension 2 by surgeries on spheres. In dimension $2q$ such an attempt meets an obstruction in the middle dimension. For $4k$-manifolds one part of it is the signature of Section 8.6.
 
 ::: check chk:cobd-surgery
-1. A surgery with $\lambda = 1$ on two points of the same component of an oriented surface is not oriented. Which surface does it make from $S^2$?
+1. Suppose that a surgery with $\lambda = 1$ on two points of the same component of an oriented surface is not oriented. Which surface does it make from $S^2$?
 2. Which surgeries lead from three spheres $S^2$ to the empty set? What does the cobordism look like?
 3. Check @eq:cobd-surgery-euler for the surgery from $S^1 \times S^3$ to $S^4$.
 :::

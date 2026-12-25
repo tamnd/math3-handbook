@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G9-differential-topology/07-handle-decompositions/summary.md
-source_hash: "8f61df5e"
+source_hash: "05dc45c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 - Đi qua một điểm tới hạn có chỉ số $\lambda$ là gắn một quai chỉ số $\lambda$ (@thm:hndl-morse). Vậy mỗi đa tạp compact với $\partial W = V \sqcup V'$ có một phân tích quai tương đối với $V$ (@cor:hndl-existence), và mỗi phân tích sinh ra từ một hàm Morse (@prop:hndl-function).
 - Ta gắn được các quai theo thứ tự của các chỉ số, và gắn được mọi quai có cùng chỉ số cùng một lúc (@thm:hndl-rearrangement). Khi đọc từ trên xuống, một quai chỉ số $\lambda$ là một quai chỉ số $n - \lambda$ (@prop:hndl-dual). Trong một đa tạp liên thông, chỉ cần một 0-quai hoặc không cần 0-quai nào (@prop:hndl-one-zero-handle).
 - Phức xích của một phân tích đã xếp thứ tự có một phần tử sinh cho mỗi quai, và các phần tử của các ma trận của nó là các số giao $S_\beta \cdot B_\alpha$ của các mặt cầu dán và các mặt cầu đai. Đồng điều của phức này là $H_*(W, V; \mathbb{Z})$ (@thm:hndl-boundary-operator).
-- Phân tích đối ngẫu có các ma trận chuyển vị, sai khác các dấu. Điều này chứng minh $H_k(W, V) \cong H^{n-k}(W, V')$ (@thm:hndl-duality).
+- Phân tích đối ngẫu có các ma trận chuyển vị, sai khác các dấu. Khi $W$ có định hướng, điều này chứng minh $H_k(W, V) \cong H^{n-k}(W, V')$ (@thm:hndl-duality).
 - Một $4k$-đa tạp compact có định hướng và có biên có một dạng giao và một ký số (@def:hndl-form-boundary). Dạng này là unimodular nếu mỗi thành phần của biên có đồng điều của một mặt cầu (@prop:hndl-radical).
 - Một phép trượt của một quai qua một quai khác cộng một cột của một ma trận vào một cột khác, và thực hiện bước ngược lại trên các hàng của ma trận tiếp theo (@prop:hndl-slide). Ta có thể thêm vào hoặc bỏ đi một cặp quai chuẩn (@prop:hndl-standard-pair).
 - Các phép trượt phân loại các mặt đóng. Một dải xoắn biến hai dải không xoắn xen kẽ nhau thành hai dải xoắn (@lem:hndl-three-bands, @thm:hndl-surfaces).

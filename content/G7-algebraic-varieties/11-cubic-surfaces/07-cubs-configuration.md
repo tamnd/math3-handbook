@@ -6,7 +6,7 @@ title: Which lines meet
 
 Let $S$ be a smooth cubic surface, written as the blow-up of $\mathbb{P}^2$ at six points as in @thm:cubs-six-points. Its lines are $a_i$ and $b_i$ for $1 \le i \le 6$, and $c_{ij} = c_{ji}$ for $1 \le i < j \le 6$. This notation is due to Schläfli. @fig:cubs-incidence shows which lines meet.
 
-::: proposition prop:cubs-meeting (Which lines meet)
+::: proposition prop:cubs-meeting (Which lines meet) {lean="none: this library has only the products of the 27 classes, not the lines on a cubic surface"}
 Two different lines of $S$ meet exactly in the following cases.
 
 - $a_i$ and $b_j$ meet for $i \ne j$.
@@ -20,24 +20,18 @@ $$ a_i = (0; -e_i) , \qquad b_j = (2; e - e_j) , \qquad c_{ij} = (1; e_i + e_j) 
 where $e_1, \dots, e_6$ is the standard basis of $\mathbb{Z}^6$ and $e$ is its sum. The product @eq:blw-form gives $a_i \cdot a_j = 0$, and $a_i \cdot b_j$ is the entry of $e - e_j$ at the place $i$. In the same way $a_i \cdot c_{jk}$ is the entry of $e_j + e_k$ at the place $i$. For $i \ne j$ we have $b_i \cdot b_j = 4 - 4 = 0$. Finally $b_i \cdot c_{jk}$ is $2 - 2 = 0$ if $i \notin \{j, k\}$, and else $2 - 1 = 1$. And $c_{ij} \cdot c_{kl} = 1 - |\{i, j\} \cap \{k, l\}|$. Two lines meet exactly when the product is $1$.
 :::
 
-::: lean prop:cubs-meeting
-:::
-
 ::: figure fig:cubs-incidence {fig=g7-cubs-incidence width=0.72}
 The table of the $27$ lines. A cell is filled if the lines of its row and its column meet. Each row has ten filled cells. The table is the same for all smooth cubic surfaces.
 :::
 
 So all smooth cubic surfaces have the same table of meetings. We call it the *configuration* of the $27$ lines. It contains more numbers than $27$.
 
-::: proposition prop:cubs-numbers (Numbers of the configuration)
+::: proposition prop:cubs-numbers (Numbers of the configuration) {lean="none: this library has only the counts 45 and 216 for a table of 27 symbols, not for the lines on a cubic surface"}
 A smooth cubic surface has $45$ tritangent planes and $216$ pairs of skew lines. Its lines contain $72$ sets of six lines that are skew to each other.
 :::
 
 ::: proof
 Each line is in $5$ tritangent planes, and each of these planes contains $3$ lines. So there are $27 \cdot 5/3 = 45$ planes. Each line is skew to $16$ others, so there are $27 \cdot 16/2 = 216$ pairs. The number $72$ is a part of the proof of @thm:cubs-group.
-:::
-
-::: lean prop:cubs-numbers
 :::
 
 A *six* is a set of six lines of $S$ that are skew to each other. The lines $a_1, \dots, a_6$ are one example, and $b_1, \dots, b_6$ are another one.
@@ -47,7 +41,7 @@ A *six* is a set of six lines of $S$ that are skew to each other. The lines $a_1
 A *symmetry* of the configuration is a permutation of the $27$ lines that sends lines that meet to lines that meet, and skew lines to skew lines. A permutation of the numbers $1, \dots, 6$ gives a symmetry. A less visible one mixes the three kinds of lines. For a class $v = (d; m_1, \dots, m_6)$ let $t = d - m_1 - m_2 - m_3$ and
 $$ s(v) = (d + t; \, m_1 + t, \, m_2 + t, \, m_3 + t, \, m_4, \, m_5, \, m_6) . $$ {#eq:cubs-reflection}
 
-::: theorem thm:cubs-group (Symmetries of the 27 lines)
+::: theorem thm:cubs-group (Symmetries of the 27 lines) {lean="none: this library has only part 1 and a case of the uniqueness, not the existence and the order of the group"}
 1. The map $s$ gives a symmetry that exchanges the lines of the six pairs
 $$ a_1, c_{23} \qquad a_2, c_{13} \qquad a_3, c_{12} \qquad b_4, c_{56} \qquad b_5, c_{46} \qquad b_6, c_{45} $$ {#eq:cubs-exchange}
 and fixes the other $15$ lines.
@@ -73,9 +67,6 @@ For the classes @eq:cubs-classes the number $t$ is $1$ for $a_1, a_2, a_3$ and f
 *Part 3.* The numbers of choices in these steps do not depend on the lines that we chose before, because $N$ joins all choices. So the number of ordered sixes is
 $$ 27 \cdot 16 \cdot 10 \cdot 6 \cdot 2 = 51840 . $$ {#eq:cubs-order}
 By part 2 this is the number of symmetries. Each six has $6! = 720$ orders, and $51840/720 = 72$.
-:::
-
-::: lean thm:cubs-group
 :::
 
 By the proof the permutations of the numbers and $s$ generate the whole group. In A9 this group appears again as the Weyl group of the root system $E_6$. The map $s$ has a geometric meaning: it comes from the quadratic map of @prop:mrat-cremona with the points $p_1, p_2, p_3$.

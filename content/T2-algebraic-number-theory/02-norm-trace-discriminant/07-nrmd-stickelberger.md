@@ -8,7 +8,7 @@ Some discriminants of this chapter are $-23$, $-107$, $-108$, $-300$, $-503$, $1
 
 Let $r_1$ be the number of real embeddings of $K$ and $r_2$ the number of pairs of complex ones, so that $n = r_1 + 2r_2$.
 
-::: proposition prop:nrmd-sign (Sign of the discriminant)
+::: proposition prop:nrmd-sign (Sign of the discriminant) {lean="none: this library has it only for the discriminant of the field, not for every basis"}
 For every basis $w_1, \dots, w_n$ of $K$ over $\mathbb{Q}$ the sign of $\operatorname{disc}(w_1, \dots, w_n)$ is $(-1)^{r_2}$. In particular this is the sign of $d_K$.
 :::
 

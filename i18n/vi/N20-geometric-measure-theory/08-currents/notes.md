@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-De Rham đưa ra các dòng để có một lý thuyết chung cho các dạng và các xích. Cuốn sách năm 1955 của ông dùng các phân bố của Schwartz cho định nghĩa [@derham1955]. Cuốn sách năm 1957 của Whitney có chuẩn phẳng cho các xích đa diện [@whitney1957]. Federer và Fleming định nghĩa các dòng chuẩn tắc và các dòng nguyên vào năm 1960 và dùng chúng cho các mặt có diện tích nhỏ nhất [@federerfleming1960]. Năm 2000, Ambrosio và Kirchheim đưa ra một lý thuyết về các dòng trong các không gian metric đầy đủ, nơi không có các dạng vi phân [@ambrosiokirchheim2000a].
+De Rham đưa ra các dòng để có một lý thuyết chung cho các dạng và các xích. Cuốn sách năm 1955 của ông dùng các phân bố của Schwartz cho định nghĩa [@derham1955]. Cuốn sách năm 1957 của Whitney có chuẩn phẳng cho các xích đa diện [@whitney1957]. Federer và Fleming định nghĩa các dòng chuẩn tắc và các dòng nguyên vào năm 1960 và dùng chúng cho các mặt có diện tích nhỏ nhất [@federerfleming1960]. Năm 2000, Ambrosio và Kirchheim đưa ra một lý thuyết về các dòng trong các không gian mêtric đầy đủ, nơi không có các dạng vi phân [@ambrosiokirchheim2000a].
 
 ## Đi tiếp từ đây
 

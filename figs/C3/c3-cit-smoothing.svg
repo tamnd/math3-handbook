@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297pt" height="155.05pt" viewBox="0 0 297 155.05">
 <!-- figure c3-cit-smoothing from figs/C3/c3-cit-smoothing.py, function smoothing; fig:cit-smoothing -->
-<metadata id="m3-figure">{"name": "c3-cit-smoothing", "source": "figs/C3/c3-cit-smoothing.py", "function": "smoothing", "labels": ["fig:cit-smoothing"], "sha256": "af1706d2eff16d57005991cd7b9cb86c4b1ca82b8c90596d299743af29241f0d", "alt": "Two square heat maps of the 31 by 31 grid, blue for positive and orange for negative values. Left: the start, a speckle of unrelated values. Right: the error after 10 sweeps, a few large smooth patches of one sign."}</metadata>
+<metadata id="m3-figure">{"name": "c3-cit-smoothing", "source": "figs/C3/c3-cit-smoothing.py", "function": "smoothing", "labels": ["fig:cit-smoothing"], "sha256": "c740f07e9a2eac4e0a4be30fad8e6a0dbd1a6c7c5c59044179ab1b9b873ca504", "alt": "Two square heat maps of the 31 by 31 grid, blue for positive and orange for negative values. Left: the start, a speckle of unrelated values. Right: the error after 10 sweeps, a few large smooth patches, some positive and some negative."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

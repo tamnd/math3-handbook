@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.56pt" height="162.32pt" viewBox="0 0 358.56 162.32">
 <!-- figure n16-fmr-proof from figs/N16/n16-fmr-proof.py, function proof; fig:fmr-proof -->
-<metadata id="m3-figure">{"name": "n16-fmr-proof", "source": "figs/N16/n16-fmr-proof.py", "function": "proof", "labels": ["fig:fmr-proof"], "sha256": "d044772a480e523db9691ed4967318b09776997d78ca5e65ce3b5c4d5df2fdb5", "alt": "Ten boxes. The top row has the steps 1 to 5: the trivial σ-algebra, chains, weakly mixing extensions, compact extensions, and one of the two always happens. Arrows go from them down to step 6, a maximal SZ σ-algebra. This box and the box on ergodic systems lead to Furstenberg's theorem. That theorem and the correspondence lead to Szemerédi's theorem. Under each step stand the chapters that it uses."}</metadata>
+<metadata id="m3-figure">{"name": "n16-fmr-proof", "source": "figs/N16/n16-fmr-proof.py", "function": "proof", "labels": ["fig:fmr-proof"], "sha256": "fd50d71ca5390cf3ef73827cc96f46240bdbd410d53786b30cd6379d36679a5c", "alt": "Ten boxes. The top row has the steps 1 to 5: the trivial σ-algebra, chains, weakly mixing extensions, compact extensions, and one of the two always happens. Arrows go from them down to step 6, a maximal SZ σ-algebra. This box and the box on ergodic systems lead to Furstenberg's theorem. That theorem and the correspondence lead to Szemerédi's theorem. Under most of the boxes stand the chapters that they use."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

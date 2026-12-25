@@ -1,7 +1,7 @@
 ---
 title: Tập đóng, bao đóng và phần trong
 source: content/G1-topology/01-spaces-and-bases/02-tsp-closed.md
-source_hash: "2733d8ab"
+source_hash: "1e8b7515"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Một **toán tử bao đóng Kuratowski** trên một tập $X$ là một ánh 
 ::: lean def:tsp-kuratowski
 :::
 
-::: theorem thm:tsp-closure-axioms (Toán tử bao đóng và tôpô)
+::: theorem thm:tsp-closure-axioms (Toán tử bao đóng và tôpô) {lean="none: thư viện này chỉ có việc bao đóng là toán tử Kuratowski, chưa có việc một toán tử như vậy cho ra một tôpô"}
 1. Trong mỗi không gian tôpô, ánh xạ $A \mapsto \overline{A}$ là một toán tử bao đóng Kuratowski.
 2. Cho $c$ là một toán tử bao đóng Kuratowski trên $X$. Khi đó các tập $F$ với $c(F) = F$ là các tập đóng của đúng một tôpô trên $X$, và bao đóng trong tôpô này là $c$.
 :::
@@ -89,9 +89,6 @@ Với phần 1, tập rỗng là đóng, nên nó là bao đóng của chính n�
 Với phần 2, trước hết $c$ giữ quan hệ bao hàm: nếu $A \subseteq B$, thì $c(B) = c(A \cup B) = c(A) \cup c(B) \supseteq c(A)$. Cho $\mathcal{F}$ là họ các tập $F$ với $c(F) = F$. Họ này chứa $\varnothing$ theo tính chất 1, và chứa $X$ vì $X \subseteq c(X) \subseteq X$. Nó đóng với các hợp hữu hạn theo tính chất 4. Cho $F$ là giao của một họ các phần tử $F_i$ của $\mathcal{F}$. Với mỗi $i$, $c(F) \subseteq c(F_i) = F_i$, nên $c(F) \subseteq F$, và $F \subseteq c(F)$ theo tính chất 2. Theo De Morgan, các phần bù của các phần tử của $\mathcal{F}$ tạo thành một tôpô, và $\mathcal{F}$ là họ các tập đóng của nó.
 
 Trong tôpô này, $c(A)$ đóng theo tính chất 3 và chứa $A$, nên $\overline{A} \subseteq c(A)$. Mỗi tập đóng $F \supseteq A$ có $c(A) \subseteq c(F) = F$, nên $c(A) \subseteq \overline{A}$. Một tôpô có bao đóng $c$ thì có các tập đóng là các tập với $c(F) = F$, nên nó chính là tôpô này.
-:::
-
-::: lean thm:tsp-closure-axioms
 :::
 
 Vậy một tôpô có thể được cho bởi các tập mở, bởi các tập đóng, hay bởi toán tử bao đóng của nó.

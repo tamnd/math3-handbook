@@ -34,7 +34,7 @@ Points in time with marks as heights. (a) A simulated Poisson process of rate $2
 
 **Campbell's theorem** gives the law of a sum over the points, such as the total of all claims.
 
-::: theorem thm:ppp-campbell (Campbell's theorem)
+::: theorem thm:ppp-campbell (Campbell's theorem) {lean="none: this library has only the mean for a nonnegative function, not the integrable case and parts 2 to 4"}
 Let $N$ be a point process on $S$ with the intensity $\Lambda$ and the points $X_i$, and let $f \colon S \to \mathbb{R}$ be measurable.
 
 1. If $f \ge 0$ or $\int \lvert f \rvert \, d\Lambda < \infty$, then $\mathbb{E}\big[\sum_i f(X_i)\big] = \int f \, d\Lambda$. In the second case the sum converges absolutely almost surely.

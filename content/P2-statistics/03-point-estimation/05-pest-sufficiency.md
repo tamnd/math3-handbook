@@ -37,7 +37,7 @@ This does not depend on $\lambda$, so $T$ is sufficient. Given the total, the co
 
 Computing a conditional law takes work. The next theorem finds sufficient statistics by inspection of the joint mass or density function.
 
-::: theorem thm:pest-factorization (Factorization theorem)
+::: theorem thm:pest-factorization (Factorization theorem) {lean="none: this library has it only for a finite sample space, not for a countable one or for densities"}
 Let the model have the mass functions $f(x; \theta)$ on a countable sample space. A statistic $T = t(X)$ is sufficient for $\theta$ if and only if there are functions $g$ and $h$ with
 $$ f(x; \theta) = g\big(t(x); \theta\big) \, h(x) \qquad \text{for all } x \text{ and all } \theta . $$
 The same holds for a model with densities $f(x; \theta)$ on $\mathbb{R}^n$, with the condition for almost all $x$.
@@ -51,9 +51,6 @@ which does not depend on $\theta$. So $T$ is sufficient.
 Conversely, suppose that $T$ is sufficient, and let $q(x) = P_\theta(X = x \mid T = t(x))$, the same for all $\theta$ for which $P_\theta(T = t(x)) > 0$. Put $g(s; \theta) = P_\theta(T = s)$ and $h(x) = q(x)$, with $h(x) = 0$ when $P_\theta(T = t(x)) = 0$ for all $\theta$. If $P_\theta(T = t(x)) > 0$, then
 $$ f(x; \theta) = P_\theta(X = x, \ T = t(x)) = P_\theta(T = t(x)) \, q(x) = g(t(x); \theta) \, h(x) . $$
 If $P_\theta(T = t(x)) = 0$, then $f(x; \theta) = 0$ and $g(t(x); \theta) = 0$, so both sides are 0.
-:::
-
-::: lean thm:pest-factorization
 :::
 
 For densities the proof needs conditional laws given events of probability 0, and we do not give it. The factorization lets us read sufficient statistics from the formula for the joint density.

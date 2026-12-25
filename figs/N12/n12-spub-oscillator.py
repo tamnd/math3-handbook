@@ -55,7 +55,7 @@ ALT = ("A parabola, the potential 4 pi^2 x^2, with five equally spaced levels in
 
 @figure("n12-spub-oscillator", size=(WIDE, 2.6), aspect="auto", alt=ALT)
 def oscillator(c):
-    c.axes(-XMAX, XMAX, 0, YMAX, xlabel="x", ylabel="", xticks=[-1, 1],
+    c.axes(-XMAX, XMAX, 0, YMAX, xlabel="x", ylabel="", xticks=[-1, 0, 1], origin=(-XMAX, 0),
            yticks=[level(n) for n in range(5)], yticklabels=[r"2\pi", r"6\pi", r"10\pi", r"14\pi", r"18\pi"])
     c.function(lambda x: 4 * PI * PI * x * x, -XMAX, XMAX, n=300, ymax=YMAX, color="muted", width=0.8)
     for n in range(5):

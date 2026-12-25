@@ -12,6 +12,9 @@ $$ g = \frac1b \sum_{l=1}^b \nabla f_{i_l}(x) . $$ {#eq:sgd-minibatch}
 Mini-batch SGD is @eq:sgd-step with $g$ in place of $\nabla f_{i_k}(x_k)$, with a new mini-batch at each step.
 :::
 
+::: lean def:sgd-minibatch
+:::
+
 ::: algorithm alg:sgd-minibatch (Mini-batch SGD) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
 Input: the terms $f_1, \dots, f_n$, a start $x_0$, the steps $\alpha_k$, the size $b$, a count of steps $K$, and the choice with or without replacement.
 1. set $x = x_0$
@@ -64,6 +67,9 @@ and $\mathbb{E} x_k \to x^*$ for $0 < \alpha < 2/L$. The iterates move at random
 ::: definition def:sgd-average (Iterate averaging)
 **Iterate averaging** returns, in place of the last iterate $x_k$ of SGD, the average
 $$ \bar x_k = \frac1k \sum_{j=1}^k x_j , \qquad \text{computed as} \quad \bar x_k = \bar x_{k-1} + \frac1k (x_k - \bar x_{k-1}) . $$ {#eq:sgd-average}
+:::
+
+::: lean def:sgd-average
 :::
 
 ::: algorithm alg:sgd-average (SGD with iterate averaging) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}

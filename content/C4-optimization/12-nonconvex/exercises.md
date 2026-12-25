@@ -108,3 +108,6 @@ theorem ncvx_cube_critical :
   sorry
 ```
 :::
+
+::: lean exr:ncvx-lean-cubic
+:::

@@ -45,9 +45,9 @@ $$ N(\sigma, T) \le C \, T^{4\sigma(1 - \sigma)} (\log T)^6 . $$ {#eq:anrh-densi
 ::: proof
 Let $e(\sigma) = 4\sigma(1 - \sigma) = 1 - (2\sigma - 1)^2 \ge 0$. All constants are absolute.
 
-*Step 1: blocks.* It is enough to find $O(T^{e(\sigma)} \log^5 T)$ zeros with $T < \gamma_\rho \le 2T$ for large $T$, because there are $O(\log T)$ blocks $\frac T2, \frac T4, \dots$ below. If $\sigma < \frac12 + \frac{2}{\log T}$, then $T^{e(\sigma)} \ge T e^{-16/\log T}$, and the bound $O(T \log T)$ for all zeros is enough. So let $\sigma \ge \frac12 + \frac{2}{\log T}$, and put $\sigma_0 = \sigma - \frac{1}{\log T}$ and $X = T^{2\sigma_0 - 1}$. Then $e^2 \le X \le T$, and $T^{e(\sigma_0)} \le e^4 \, T^{e(\sigma)}$ because $|e'| \le 4$.
+*Step 1: blocks.* It is enough to show that there are only $O(T^{e(\sigma)} \log^5 T)$ zeros with $T < \gamma_\rho \le 2T$ for large $T$, because there are $O(\log T)$ blocks $\frac T2, \frac T4, \dots$ below. If $\sigma < \frac12 + \frac{2}{\log T}$, then $T^{e(\sigma)} \ge T e^{-16/\log T}$, and the bound $O(T \log T)$ for all zeros is enough. So let $\sigma \ge \frac12 + \frac{2}{\log T}$, and put $\sigma_0 = \sigma - \frac{1}{\log T}$ and $X = T^{2\sigma_0 - 1}$. Then $e^2 \le X \le T$, and $T^{e(\sigma_0)} \le e^4 \, T^{e(\sigma)}$ because $|e'| \le 4$.
 
-*Step 2: the lemma.* Let $h = 1 - f^2 = \zeta P \, (2 - \zeta P)$. Each zero of $\zeta$ is a zero of $h$ with at least the same order. Take @eq:anrh-littlewood for $h$ with $a = \sigma_0$ and $b = 3$, and with heights $T_1 \in [T - 1, T]$ and $T_2 \in [2T, 2T + 1]$ at which $h$ has no zero. A zero with $\beta_\rho \ge \sigma$ contributes at least $\frac{2\pi}{\log T}$ to the left side. So the block has at most $\frac{\log T}{2\pi}$ times the right side many zeros.
+*Step 2: the lemma.* Let $h = 1 - f^2 = \zeta P \, (2 - \zeta P)$. Each zero of $\zeta$ is a zero of $h$ with at least the same order. Take @eq:anrh-littlewood for $h$ with $a = \sigma_0$ and $b = 3$, and with heights $T_1 \in [T - 1, T]$ and $T_2 \in [2T, 2T + 1]$ at which $h$ has no zero. A zero with $\beta_\rho \ge \sigma$ contributes at least $\frac{2\pi}{\log T}$ to the left side. So the number of zeros in the block is at most $\frac{\log T}{2\pi}$ times the right side.
 
 *Step 3: the left side of the rectangle.* We have $\log|h| \le \log(1 + |f|^2) \le |f|^2$. By @lem:anzf-approximation $\zeta(s) = \sum_{n \le 2T} n^{-s} + O(T^{-\sigma_0})$ on this side. Multiply by $P(s)$. The product of the two sums is $\sum c_n n^{-s}$ over $n \le 2TX$ with $c_n = \sum \mu(d)$ over the divisors $d \le X$ of $n$ with $\frac nd \le 2T$. So $c_1 = 1$, $c_n = 0$ for $1 < n \le X$, and $|c_n| \le \tau(n)$. Hence $f = \sum_{X < n \le 2TX} c_n n^{-s} + O(T^{-\sigma_0} |P|)$. Now @thm:anls-mean-value gives
 $$ \int_{T_1}^{T_2} |f(\sigma_0 + it)|^2 \, dt = O\Big( \sum_{X < n \le 2TX} \frac{\tau(n)^2}{n^{2\sigma_0}} (T + n) + T^{-2\sigma_0} \sum_{n \le X} \frac{T + n}{n^{2\sigma_0}} \Big) . $$
@@ -66,7 +66,7 @@ So for a fixed $\sigma > \frac12$ almost all zeros lie to the left of $\sigma$.
 
 ## Better exponents
 
-We write a density estimate as $N(\sigma, T) = O_\varepsilon(T^{A(\sigma)(1 - \sigma) + \varepsilon})$. Carlson has $A = 4\sigma$. The following bounds are stated without proof. The four columns in the middle show the exponent $A(\sigma)(1 - \sigma)$.
+We write a density estimate as $N(\sigma, T) = O_\varepsilon(T^{A(\sigma)(1 - \sigma) + \varepsilon})$. Carlson has $A = 4\sigma$. The bounds of Ingham, of Huxley, and of Guth and Maynard are stated without proof. The four columns in the middle show the exponent $A(\sigma)(1 - \sigma)$.
 
 | Year | $A(\sigma)$ | $\sigma = 0.6$ | $0.7$ | $0.8$ | $0.9$ | Source |
 | --- | --- | --- | --- | --- | --- | --- |

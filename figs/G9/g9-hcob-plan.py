@@ -18,7 +18,8 @@ assert ROWS[1] == set(range(1, N)) and ROWS[2] == set(range(2, N - 1)) and ROWS[
 
 ALT = ("A table of dots with nine columns, 0 to 8, and five rows. The first row has all dots, the second lacks the "
        "two outer ones, the third lacks two on each side, the fourth has only 5 and 6, the fifth has none. Curved "
-       "arrows in the first four rows show which index goes with which.")
+       "arrows in the first four rows show which index goes with which: 0 to 1 and 8 to 7 in the first, 1 to 3 and 7 "
+       "to 5 in the second, 2 to 3, 3 to 4 and 4 to 5 in the third, and 6 to 5 in the fourth.")
 
 
 @figure("g9-hcob-plan", size=(FULL, 2.35), alt=ALT)

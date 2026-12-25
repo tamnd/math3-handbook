@@ -1,7 +1,7 @@
 ---
 title: Nón
 source: content/C4-optimization/01-convex-sets/03-cvxs-cones.md
-source_hash: "b15cbfa0"
+source_hash: "290eaae2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tập các khẩu phần trong @eq:cvxs-diet không đóng với phép co giãn:
 
 ::: definition def:cvxs-convex-cone (Nón lồi)
 Một tập khác rỗng $K \subseteq \mathbb{R}^n$ là một nón khi $x \in K$ và $t \ge 0$ cho $tx \in K$. Một **nón lồi** là một nón đồng thời là một tập lồi. Một **tổ hợp nón** của $x_1, \dots, x_k$ là một điểm $\lambda_1 x_1 + \dots + \lambda_k x_k$ với mọi $\lambda_i \ge 0$.
+:::
+
+::: lean def:cvxs-convex-cone
 :::
 
 Một nón chứa $0$, vì $0 = 0 \cdot x$. Một nón $K$ lồi khi và chỉ khi $x, y \in K$ cho $x + y \in K$. Thật vậy, nếu $K$ lồi, thì $x + y = 2 (\frac12 x + \frac12 y) \in K$. Ngược lại, nếu $K$ đóng với phép cộng, thì $(1 - t) x + t y$ là tổng của các điểm $(1 - t) x$ và $t y$ của $K$. Vậy một nón lồi chứa mọi tổ hợp nón của các điểm của nó, và, như với bao, tập mọi tổ hợp nón của các điểm của $S$ là nón lồi nhỏ nhất chứa $S$. Ta viết nó là $\operatorname{cone} S$.
@@ -61,6 +64,9 @@ Mệnh đề không đúng với các nón sinh bởi vô hạn vectơ. Các vec
 ::: definition def:cvxs-dual-cone (Nón đối ngẫu)
 **Nón đối ngẫu** của một tập $K \subseteq \mathbb{R}^n$ là
 $$ K^* = \{ y \in \mathbb{R}^n : \langle y, x \rangle \ge 0 \text{ với mọi } x \in K \} . $$ {#eq:cvxs-dual-cone}
+:::
+
+::: lean def:cvxs-dual-cone
 :::
 
 Với mỗi $x$, tập các $y$ có $\langle y, x \rangle \ge 0$ là một nửa không gian đóng qua 0, hoặc là cả $\mathbb{R}^n$ khi $x = 0$. Vậy $K^*$ là một giao của các nửa không gian đóng qua 0, và nó là một nón lồi đóng với mọi tập $K$, kể cả khi $K$ không lồi. Nếu $K \subseteq L$, thì $L^* \subseteq K^*$: một tập lớn hơn cho nhiều điều kiện hơn. Với một nón hữu hạn sinh, chỉ cần kiểm tra các phần tử sinh:

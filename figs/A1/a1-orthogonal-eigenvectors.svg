@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.78pt" height="163.38pt" viewBox="0 0 342.78 163.38">
 <!-- figure a1-orthogonal-eigenvectors from figs/A1/a1-orthogonal-eigenvectors.py, function orthogonal; fig:orthogonal-eigenvectors -->
-<metadata id="m3-figure">{"name": "a1-orthogonal-eigenvectors", "source": "figs/A1/a1-orthogonal-eigenvectors.py", "function": "orthogonal", "labels": ["fig:orthogonal-eigenvectors"], "sha256": "c98d4bda471bdf84634fe569d7f8d428184d31a6d0005efd0befc82d360d022c", "alt": "Left, the two eigenvector lines of a symmetric matrix cross at a right angle. Right, the eigenvector lines of a matrix that is not symmetric cross at 45 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a1-orthogonal-eigenvectors", "source": "figs/A1/a1-orthogonal-eigenvectors.py", "function": "orthogonal", "labels": ["fig:orthogonal-eigenvectors"], "sha256": "bc04c07ea654170da98f204a94784dd5d7ca1150c121fdf2040fdfe9c1eeb409", "alt": "Left, the two eigenvector lines of a symmetric matrix cross at a right angle. Right, the eigenvector lines of a matrix that is not symmetric cross at 45 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -209,13 +209,13 @@
 <use xlink:href="#glyph-0-9" x="316.451" y="82.254"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-0" x="218.206" y="39.865"/>
+<use xlink:href="#glyph-0-0" x="218.206" y="52.659"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-1" x="225.308" y="39.865"/>
+<use xlink:href="#glyph-0-1" x="225.308" y="52.659"/>
 </g>
 <g fill="#962c54">
-<use xlink:href="#glyph-0-3" x="233.579" y="39.865"/>
+<use xlink:href="#glyph-0-3" x="233.579" y="52.659"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="217.608" y="154.618"/>

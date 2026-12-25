@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.14pt" height="176.79pt" viewBox="0 0 320.14 176.79">
 <!-- figure g2-cnq-rulings from figs/G2/g2-cnq-rulings.py, function rulings; fig:cnq-rulings -->
-<metadata id="m3-figure">{"name": "g2-cnq-rulings", "source": "figs/G2/g2-cnq-rulings.py", "function": "rulings", "labels": ["fig:cnq-rulings"], "sha256": "08367fe6fed50421ce127f71502549b75a38808658b3dd4ce69b18f4f343013c", "alt": "Left: a hyperboloid of one sheet, a tube with a narrow waist, covered by two families of straight lines that slope in opposite directions; each line of one family crosses each line of the other. Right: a saddle surface covered by a grid of straight lines in two families."}</metadata>
+<metadata id="m3-figure">{"name": "g2-cnq-rulings", "source": "figs/G2/g2-cnq-rulings.py", "function": "rulings", "labels": ["fig:cnq-rulings"], "sha256": "d9cfd89e48ee327cf97b54d368158c2cc3aa85177c16ef79346498fbfe1196e0", "alt": "Left: a hyperboloid of one sheet, a tube with a narrow waist, covered by two families of straight lines that slope in opposite directions; each drawn line of one family crosses nine of the sixteen drawn lines of the other. Right: a saddle surface covered by a grid of straight lines in two families."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

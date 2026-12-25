@@ -6,21 +6,21 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 
 | Code | Title | Level | Year | Prerequisites | Pages |
 | --- | --- | --- | --- | --- | --- |
-| F1 | Proofs | undergraduate | 1 | S24 | 350 |
+| F1 | Proofs | undergraduate | 1 | S24 | 363 |
 | F2 | Logic | undergraduate | 2 | F1 | 400 |
 | F3 | Set Theory | undergraduate | 2 | F1 | 350 |
-| F4 | Formal Mathematics | undergraduate | 2 | F1, A1 | 350 |
+| F4 | Formal Mathematics | undergraduate | 2 | F1, A1 | 367 |
 | F5 | Computability | undergraduate | 3 | F2 | 400 |
 | F6 | Category Theory | undergraduate | 3 | A4, G1 | 450 |
-| F7 | Type Theory | undergraduate | 3 | F2, F4 | 400 |
+| F7 | Type Theory | undergraduate | 3 | F2, F4 | 435 |
 | F8 | Model Theory | graduate | | F2, F3, A5 | 450 |
-| F9 | Forcing | graduate | | F2, F3, G1 | 400 |
-| F10 | Topos Theory | graduate | | F2, F3, F6 | 400 |
+| F9 | Forcing | graduate | | F2, G1 | 510 |
+| F10 | Topos Theory | graduate | | F2, F6 | 400 |
 | F11 | Homotopy Type Theory | graduate | | F7, G5 | 450 |
 | F12 | History of Mathematics | graduate | | A5, N5, G2 | 450 |
 | F13 | Proof Theory | graduate | | F3, F5, F7 | 450 |
-| F14 | Monoidal Categories | graduate | | F6, A8 | 400 |
-| F15 | History of Modern Mathematics | research | | F12, F3, F5, F6 | 400 |
+| F14 | Monoidal Categories | graduate | | F6, A8 | 425 |
+| F15 | History of Modern Mathematics | research | | F12, F5, F6 | 400 |
 | F16 | Large Cardinals and Inner Models | research | | F9 | 450 |
 | F17 | Descriptive Set Theory and Borel Combinatorics | research | | F9, D3, N16 | 400 |
 | F18 | O-Minimality and Diophantine Geometry | research | | F8, G7, T7 | 400 |
@@ -32,7 +32,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 | F24 | Large-Scale Formalization | research | | F7, A10 | 400 |
 | F25 | Tensor Categories | research | | F14, A9 | 400 |
 
-Totals: 25 volumes, 10,050 pages; by level: undergraduate 7 volumes, 2,700 pages (year 1: 1 volume, 350 pages; year 2: 3 volumes, 1,100 pages; year 3: 3 volumes, 1,250 pages); graduate 7 volumes, 3,000 pages; research 11 volumes, 4,350 pages.
+Totals: 25 volumes, 10,250 pages; by level: undergraduate 7 volumes, 2,765 pages (year 1: 1 volume, 363 pages; year 2: 3 volumes, 1,117 pages; year 3: 3 volumes, 1,285 pages); graduate 7 volumes, 3,135 pages; research 11 volumes, 4,350 pages.
 
 ## Undergraduate
 
@@ -45,7 +45,7 @@ slug: proofs
 level: undergraduate
 year: 1
 prereqs: [S24]
-pages: 350
+pages: 363
 msc: [03B, 03E]
 status: released
 ```
@@ -117,7 +117,7 @@ slug: formal-mathematics
 level: undergraduate
 year: 2
 prereqs: [F1, A1]
-pages: 350
+pages: 367
 msc: [03B, 68V]
 status: released
 ```
@@ -189,7 +189,7 @@ slug: type-theory
 level: undergraduate
 year: 3
 prereqs: [F2, F4]
-pages: 400
+pages: 435
 msc: [03B, 68N]
 status: released
 ```
@@ -239,7 +239,7 @@ title: Forcing
 slug: forcing
 level: graduate
 prereqs: [F2, G1]
-pages: 400
+pages: 510
 msc: [03E]
 status: writing
 ```
@@ -364,9 +364,9 @@ title: Monoidal Categories
 slug: monoidal-categories
 level: graduate
 prereqs: [F6, A8]
-pages: 400
+pages: 425
 msc: [18M, 18D, 16T]
-status: planned
+status: writing
 ```
 
 **Why read it.** Tensor products of vector spaces, products of sets and composition of functors all follow the same rules, and string diagrams let you compute with them by drawing. You learn to recover a group or a Hopf algebra from its category of representations, an idea that runs through representation theory, quantum topology and physics.
@@ -680,3 +680,4 @@ The research fields of 03 named in the task are all covered: set theory (F16 lar
 8. **New graduate volumes.** F12 History of Mathematics (the class 01 had no volume), F13 Proof Theory (the class 03F had no volume), F14 Monoidal Categories (the class 18M had only one chapter of F6).
 9. **New research volumes.** The old shelf F stopped at level 4, so the class 03 and the class 18 had no research volume on F, and the class 01 had none at all. New: F15 History of Modern Mathematics; F16 Large Cardinals and Inner Models; F17 Descriptive Set Theory and Borel Combinatorics; F18 O-Minimality and Diophantine Geometry; F19 Stability and Neostability; F20 Reverse Mathematics; F21 Algorithmic Randomness; F22 Proof Mining; F23 Univalent Foundations; F24 Large-Scale Formalization; F25 Tensor Categories.
 10. **Not added.** Higher categories as a research field stay on shelf X as X1, since X2, X7 and X10 need them and they join F with G and A. No volume was merged, split or dropped.
+11. **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: F1 363 (was 350), F4 367 (was 350), F7 435 (was 400), F9 510 (was 400).

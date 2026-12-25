@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.32pt" height="112.21pt" viewBox="0 0 343.32 112.21">
 <!-- figure a1-cauchy-schwarz from figs/A1/a1-cauchy-schwarz.py; fig:cauchy-schwarz -->
-<metadata id="m3-figure">{"name": "a1-cauchy-schwarz", "source": "figs/A1/a1-cauchy-schwarz.py", "function": "", "labels": ["fig:cauchy-schwarz"], "sha256": "bde48cc97ae76693718c2b6890d616491f30ccb7a3ffd388e16911803f7810fb"}</metadata>
+<metadata id="m3-figure">{"name": "a1-cauchy-schwarz", "source": "figs/A1/a1-cauchy-schwarz.py", "function": "", "labels": ["fig:cauchy-schwarz"], "sha256": "bde48cc97ae76693718c2b6890d616491f30ccb7a3ffd388e16911803f7810fb", "alt": "(a) An arrow u on a dashed line through O, and an arrow v off the line. A segment v minus p meets the line at a right angle at p, and the tinted part of the line from O to p is shorter than v. (b) The arrow v lies on the line of u and goes beyond its tip; it is labelled v = p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

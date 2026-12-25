@@ -1,7 +1,7 @@
 ---
 title: "Những nhóm nào?"
 source: content/N16-ergodic-theory/12-amenable-groups/04-flr-groups.md
-source_hash: "e0c95e6d"
+source_hash: "1bed07b2"
 translator: agent
 reviewed_by: ""
 ---

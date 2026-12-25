@@ -1,7 +1,7 @@
 ---
 title: Phân phối hình học và phân phối nhị thức âm
 source: content/P1-probability/05-discrete-distributions/02-dl-geometric.md
-source_hash: "d7545783"
+source_hash: "92a095c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,15 +91,12 @@ Ta viết $N \sim \operatorname{NegBin}(r, p)$.
 
 Vì sao tổng các số này bằng 1? Các biến cố $\{N_r = n\}$ với $n \ge r$ rời nhau, và hợp của chúng là biến cố có ít nhất $r$ lần thành công. Các biến cố thành công $H_1, H_2, \ldots$ độc lập và $\sum_n \mathbb{P}(H_n) = \infty$. Vậy theo bổ đề Borel và Cantelli thứ hai (@thm:borel-cantelli-second), vô số lần thành công xảy ra với xác suất 1, và hợp đó có xác suất 1. Tên gọi đến từ một chuỗi: đẳng thức $\sum_{n \ge r} \binom{n-1}{r-1} q^{n-r} = (1 - q)^{-r}$ là chuỗi nhị thức của @thm:binomial-series với số mũ âm $-r$.
 
-::: proposition prop:dl-negative-binomial-sum (Lần thành công thứ r là tổng của r thời gian chờ)
+::: proposition prop:dl-negative-binomial-sum (Lần thành công thứ r là tổng của r thời gian chờ) {lean="none: thư viện này lấy luật Geom(p) của mỗi thời gian chờ làm giả thiết, và chỉ chứng minh tổng cùng kỳ vọng của nó"}
 Đặt $G_1 = N_1$ và $G_j = N_j - N_{j-1}$ với $j \ge 2$ là các thời gian chờ giữa hai lần thành công liên tiếp. Mỗi $G_j$ có phân phối $\operatorname{Geom}(p)$. Vậy $N_r = G_1 + \cdots + G_r$ và $\mathbb{E}[N_r] = r / p$.
 :::
 
 ::: proof
 Cho $j \ge 2$, $m \ge 1$ và $k \ge 1$. Biến cố $\{N_{j-1} = m\}$ phụ thuộc vào các phép thử $1, \ldots, m$. Khi biết biến cố đó, $G_j = k$ nghĩa là thất bại ở các phép thử $m + 1, \ldots, m + k - 1$ và thành công ở phép thử $m + k$, một biến cố phụ thuộc vào các phép thử khác. Do tính độc lập, $\mathbb{P}(N_{j-1} = m, \, G_j = k) = \mathbb{P}(N_{j-1} = m) \, q^{k-1} p$, với $q = 1 - p$. Lấy tổng theo $m$; các biến cố $\{N_{j-1} = m\}$ có tổng xác suất bằng 1, nên $\mathbb{P}(G_j = k) = q^{k-1} p$. Tổng $N_r = G_1 + \cdots + G_r$ là tổng xếp lồng, và tính tuyến tính cùng với @prop:dl-geometric-mean-variance cho $\mathbb{E}[N_r] = r/p$.
-:::
-
-::: lean prop:dl-negative-binomial-sum
 :::
 
 Cùng lập luận đó cho thấy các thời gian chờ $G_1, \ldots, G_r$ là các biến ngẫu nhiên độc lập. Chương 7 làm điều này chính xác, và chỉ ra rằng phương sai của các biến độc lập cộng được với nhau. Khi đó $\operatorname{Var}(N_r) = r (1 - p) / p^2$. @fig:dl-negative-binomial vẽ phân phối này với ba giá trị của $r$. Khi $r$ tăng, tổng của $r$ thời gian chờ trải rộng ra và có hình quả chuông, giống như phân phối nhị thức.

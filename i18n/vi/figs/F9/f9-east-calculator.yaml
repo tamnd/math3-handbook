@@ -1,0 +1,10 @@
+# The labels of figs/F9/f9-east-calculator.py in Vietnamese.
+'$\aleph_\beta$ regular?': '$\aleph_\beta$ chính quy?'
+'$\pi$ from the table': '$\pi$ từ bảng'
+'answer $\pi$': 'đáp số $\pi$'
+'answer $\alpha$': 'đáp số $\alpha$'
+'answer $\alpha + 1$': 'đáp số $\alpha + 1$'
+'yes': 'có'
+'no': 'không'
+alt:
+  f9-east-calculator: "Một cây quyết định với bốn câu hỏi. Câu hỏi thứ nhất: aleph_beta có chính quy không? Nếu có, pi được lấy từ bảng. Nếu không, câu hỏi tiếp theo là độ đồng cuối của aleph_sigma có lớn hơn aleph_beta không. Câu trả lời “có” cho pi = sigma, câu trả lời “không” cho pi = sigma + 1. Cả ba đường đều dẫn đến câu hỏi alpha có nhỏ hơn hoặc bằng pi không. Câu trả lời “có” cho đáp số pi. Câu trả lời “không” dẫn đến câu hỏi aleph_beta có nhỏ hơn độ đồng cuối của aleph_alpha không. Câu trả lời “có” cho đáp số alpha, câu trả lời “không” cho alpha + 1. Một đường đi được đánh dấu có các ghi chú beta = 1, pi = 5, omega lớn hơn 5, aleph_1 không nhỏ hơn aleph_0, và đường đi này kết thúc tại omega + 1."

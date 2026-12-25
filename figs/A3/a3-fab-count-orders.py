@@ -33,8 +33,9 @@ assert C[64] == 11 and C[72] == 6 and C[32] == 7 and C[96] == 7 and C[16] == 5 a
 assert max(C.values()) == 11 and [n for n in C if C[n] == 11] == [64]
 assert [n for n in C if C[n] == 7] == [32, 96] and [n for n in C if C[n] == 5] == [16, 48, 80, 81]
 
-ALT = ("A bar chart of the number of abelian groups of order n for n from 1 to 100. Most bars have height 1 or 2. The "
-       "tallest bar is at n = 64 with height 11; the next are at 32 and 96 with height 7, then 16, 48, 80 and 81 with height 5.")
+ALT = ("A bar chart of the number of abelian groups of order n for n from 1 to 100. Most bars have height 1 or 2. "
+       "The tallest bar is at n = 64 with height 11; the next are at 32 and 96 with height 7, then 72 with height 6, "
+       "and 16, 48, 80 and 81 with height 5.")
 
 SX, SY = 0.1, 0.3
 

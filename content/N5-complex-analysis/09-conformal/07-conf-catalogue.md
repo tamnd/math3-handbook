@@ -24,7 +24,7 @@ and the next proposition shows that $\eta \mapsto \eta + \frac1\eta$ maps the lo
 
 ## Joukowski's map
 
-::: proposition prop:conf-joukowski (Joukowski map)
+::: proposition prop:conf-joukowski (Joukowski map) {lean="none: this library has only the condition for two points with the same image, not the images of the regions and circles"}
 The **Joukowski map** $J(z) = z + \frac1z$ has the following properties.
 
 1. $J(z) = J(w)$ exactly when $z = w$ or $zw = 1$.
@@ -38,9 +38,6 @@ The **Joukowski map** $J(z) = z + \frac1z$ has the following properties.
 2. By part 1, $J$ is injective on $|z| > 1$ and on $0 < |z| < 1$, since $zw = 1$ is impossible there for $z \ne w$. Its derivative $1 - \frac{1}{z^2}$ vanishes only at $\pm 1$. Let $w \in \mathbb{C}$. The solutions of $J(z) = w$ are the roots of $z^2 - wz + 1 = 0$, whose product is $1$. If a root $e^{it}$ lies on the unit circle, then $w = 2 \cos t \in [-2, 2]$. So for $w \notin [-2, 2]$ one root lies outside the circle and one inside.
 3. For $z = r e^{it}$, $J(z) = (r + \frac1r) \cos t + i (r - \frac1r) \sin t$. An ellipse with these semi-axes has the foci $\pm c$ with $c^2 = (r + \frac1r)^2 - (r - \frac1r)^2 = 4$.
 4. For $r < 1$ and $-\pi < t < 0$, both $r - \frac1r$ and $\sin t$ are negative, so $\operatorname{Im} J(z) > 0$. Each point of $\mathbb{H}$ has one preimage in $\mathbb{D}$ by part 2, and it lies in the lower half by this sign rule.
-:::
-
-::: lean prop:conf-joukowski
 :::
 
 @fig:conf-joukowski shows the circles and the rays. The rays $\arg z = t$ go to the arms of the hyperbolas $\frac{u^2}{4\cos^2 t} - \frac{v^2}{4\sin^2 t} = 1$, with the same foci. A circle through $-1$ that contains $1$ goes to a closed curve with a cusp at $-2$. These are the wing profiles of @fig:conf-opening.

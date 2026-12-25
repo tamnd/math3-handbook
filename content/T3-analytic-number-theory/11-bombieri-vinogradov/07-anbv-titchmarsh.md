@@ -2,7 +2,7 @@
 title: The divisors of p - 1
 ---
 
-How many divisors has $p - 1$ on average? This was Titchmarsh's question in 1930, and he needed the generalized Riemann hypothesis for the answer [@titchmarsh1930].
+How many divisors does $p - 1$ have on average? This was Titchmarsh's question in 1930, and he needed the generalized Riemann hypothesis for the answer [@titchmarsh1930].
 
 ## A small case and a table
 

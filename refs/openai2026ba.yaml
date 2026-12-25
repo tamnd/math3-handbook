@@ -1,0 +1,11 @@
+key: openai2026ba
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Sharp binary-information contraction on the discrete cube
+series: Preprint of September 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Sharp-binary-information-contraction-on-the-discrete-cube-September-24-2026/main.pdf
+open: true
+note: Claims a bound for the information that a binary channel keeps after noise, which would prove the Courtade-Kumar conjecture. We know of no refereed version.

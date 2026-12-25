@@ -22,8 +22,9 @@ assert abs(abs(2 * ALPHA) - 1.2361) < 1e-4 and abs(abs(2 * BETA) - 3.2361) < 1e-
 ORB = orbit(C, complex(0.3, 0.3), 30)
 assert abs(ORB[-1]) < 0.05 and abs(ORB[-2] + 1) < 0.05
 
-ALT = ("A dark shape along the real axis: a large round body about 0, a second round body about -1 to its left, and "
-       "smaller round blobs attached at every pinch point, down to tiny ones near the ends at about -1.6 and 1.6.")
+ALT = ("A dark shape along the real axis: a large round body about 0, a second round body about -1 to its left, an "
+       "equal one on its right, and smaller round blobs attached at every pinch point, down to tiny ones near the "
+       "ends at about -1.6 and 1.6.")
 
 
 @figure("n10-jul-basilica", size=(FULL, 2.4), aspect="equal", alt=ALT)

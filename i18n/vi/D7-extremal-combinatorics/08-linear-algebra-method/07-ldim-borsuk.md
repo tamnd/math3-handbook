@@ -1,7 +1,7 @@
 ---
 title: "Hai định lý về không gian"
 source: content/D7-extremal-combinatorics/08-linear-algebra-method/07-ldim-borsuk.md
-source_hash: "035b0011"
+source_hash: "b2b34fb4"
 translator: agent
 reviewed_by: ""
 ---
@@ -138,7 +138,7 @@ Phương trình của $\alpha$ không phải là một mẹo. Nó nói rằng đ
 Sắc số này tăng theo hàm mũ, và không thể tăng nhanh hơn hàm mũ: ta có $\chi(\mathbb{R}^n) \le (3 + o(1))^n$ khi $n \to \infty$ [@larmanrogers1972]. Cơ số 1.2071 có thể được cải thiện. Bằng các vectơ có thành phần $-1, 0, 1$, Raigorodskii đạt được cơ số 1.239 [@raigorodskii2000], xem @exr:ldim-raigorodskii.
 
 ::: pitfall pit:ldim-large (Một phát biểu cho $n$ lớn)
-Định lý không nói rằng $\chi(\mathbb{R}^n) \ge 1.2^n$ với mỗi $n$. Nhân tử $\frac{1}{n+1}$ và khoảng trống giữa $\alpha n$ và số nguyên tố kế nó bị che đi trong $o(1)$. Với một $n$ cho trước, hãy dùng @eq:ldim-chi-prime. Với $n = 10$, số nguyên tố $p = 2$ cho $\binom{10}{3} / \binom{10}{1} = 12$ màu, nhiều hơn $1.2071^{10} \approx 6.6$, nhưng các phương pháp khác tốt hơn trong các số chiều nhỏ.
+Định lý không nói rằng $\chi(\mathbb{R}^n) \ge 1.2^n$ với mỗi $n$. Nhân tử $\frac{1}{n+1}$ và khoảng trống giữa $\alpha n$ và số nguyên tố lớn nhất $p \le \alpha n$ bị che đi trong $o(1)$. Với một $n$ cho trước, hãy dùng @eq:ldim-chi-prime. Với $n = 10$, số nguyên tố $p = 2$ cho $\binom{10}{3} / \binom{10}{1} = 12$ màu, nhiều hơn $1.2071^{10} \approx 6.6$, nhưng các phương pháp khác tốt hơn trong các số chiều nhỏ.
 :::
 
 ::: check chk:ldim-borsuk

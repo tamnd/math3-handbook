@@ -33,10 +33,10 @@ for p, q in CORNERS:
     third = ((p[0] + q[0]) / 3, (p[1] + q[1]) / 3)
     assert any(math.dist(third, v) < 1e-9 for v in SHORT)
 
-ALT = ("A large hexagon with six long arrows in ink from its center to its corners, and a small hexagon with six short "
-       "arrows in color to its corners. Thin lines mark the triangle of two neighboring long roots, and the tip of a short "
-       "root is its center. The labels are alpha_1 on a short root to the right, alpha_2 at the upper left corner, "
-       "3 alpha_1 + alpha_2 at the upper right corner and 3 alpha_1 + 2 alpha_2 at the top.")
+ALT = ("A large hexagon with six long arrows in ink from its center to its corners, and a small hexagon with six "
+       "short arrows in color to its corners. The triangle of two neighboring long roots is shaded, and the tip of a "
+       "short root is its center. The labels are alpha_1 on a short root to the right, alpha_2 at the upper left "
+       "corner, 3 alpha_1 + alpha_2 at the upper right corner and 3 alpha_1 + 2 alpha_2 at the top.")
 
 
 @figure("a9-dynk-g2-in-a2", size=(3.1, 2.9), alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="98.93pt" viewBox="0 0 378.1 98.93">
 <!-- figure n10-chao-laps from figs/N10/n10-chao-laps.py, function lap_graphs; fig:chao-laps -->
-<metadata id="m3-figure">{"name": "n10-chao-laps", "source": "figs/N10/n10-chao-laps.py", "function": "lap_graphs", "labels": ["fig:chao-laps"], "sha256": "0231905bf27b3571752734375f36ca12c3bdb5a643239e08d1862f55cdc9f204", "alt": "Four unit squares side by side, each with the dashed diagonal and the graph of an iterate of the map: one hump for n = 1, two for n = 2, four for n = 3 and seven humps of uneven height for n = 4, labelled with the lap numbers 2, 4, 8 and 14."}</metadata>
+<metadata id="m3-figure">{"name": "n10-chao-laps", "source": "figs/N10/n10-chao-laps.py", "function": "lap_graphs", "labels": ["fig:chao-laps"], "sha256": "3e176cab39c3be384b206f47176c3c436ffeba582b07aee9baef31d80282b4db", "alt": "Four unit squares side by side, each with the dashed diagonal and the graph of an iterate of the map: one hump for n = 1, two for n = 2, four for n = 3 and seven humps of the same height, with valleys of uneven depth, for n = 4, labelled with the lap numbers 2, 4, 8 and 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

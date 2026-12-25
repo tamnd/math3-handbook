@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G17-geometric-group-theory/03-growth/summary.md
-source_hash: "510bb0dd"
+source_hash: "86466244"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 - Kiểu tăng trưởng của $b(n)$ là một bất biến tựa đẳng cự (@prop:grow-invariant). Giới hạn của $b(n)^{1/n}$ tồn tại, và việc nó lớn hơn $1$ không phụ thuộc vào các phần tử sinh (@prop:grow-rate).
 - Các nhóm lũy linh hữu hạn sinh có tăng trưởng đa thức (@thm:grow-nilpotent). Với $H(\mathbb{Z})$, kiểu tăng trưởng là $n^4$ (@prop:grow-heisenberg).
 - Nếu $G$ có tăng trưởng dưới hàm mũ và có một đồng cấu lên toàn bộ $\mathbb{Z}$, thì hạt nhân là hữu hạn sinh (@lem:grow-milnor). Một nhóm giải được hữu hạn sinh có tăng trưởng theo hàm mũ hoặc là lũy linh ảo (@thm:grow-milnor-wolf).
-- Một nhóm vô hạn có tăng trưởng dưới hàm mũ có một hàm Lipschitz điều hòa không phải là hàm hằng (@thm:grow-harmonic-exists). Nếu sự tăng trưởng là đa thức, các hàm này tạo thành một không gian hữu hạn chiều (@thm:grow-kleiner).
+- Một nhóm vô hạn có tăng trưởng dưới hàm mũ có một hàm Lipschitz điều hòa không phải là hàm hằng (@thm:grow-harmonic-exists). Nếu sự tăng trưởng là đa thức, tất cả các hàm Lipschitz điều hòa, kể cả các hàm hằng, tạo thành một không gian hữu hạn chiều (@thm:grow-kleiner).
 - Một nhóm hữu hạn sinh gồm các ma trận unita có tăng trưởng đa thức thì abel ảo (@thm:grow-unitary).
 - Một nhóm hữu hạn sinh có tăng trưởng đa thức khi và chỉ khi nó lũy linh ảo (@thm:grow-gromov). Vậy một nhóm tựa đẳng cự với một nhóm lũy linh thì lũy linh ảo (@cor:grow-rigidity).
 - Nhóm Grigorchuk là vô hạn, mỗi phần tử có cấp hữu hạn (@thm:grow-grigorchuk), và sự tăng trưởng của nó là trung gian (@thm:grow-intermediate).

@@ -42,7 +42,7 @@ A [[integer-partition|partition]] is a composition with the order of the parts f
 The 8 compositions of 4 as a bar of 4 unit boxes cut into pieces. Each piece is a part and has its own colour. A composition is a choice of cuts among the 3 gaps between the boxes, so there are $2^3$ of them.
 :::
 
-::: proposition prop:smb-compositions (Counting compositions)
+::: proposition prop:smb-compositions (Counting compositions) {lean="none: this library has only the number of all compositions, not the generating function"}
 Let $S$ be a set of positive integers and let $c_S(n)$ be the number of compositions of $n$ with all parts in $S$. Then
 $$ \sum_{n \ge 0} c_S(n) \, x^n = \frac{1}{1 - \sum_{s \in S} x^s} . $$ {#eq:smb-compositions}
 For $S$ the set of all positive integers, the series is $(1 - x)/(1 - 2x)$, and $n \ge 1$ has $2^{n-1}$ compositions. Exactly $\binom{n-1}{k-1}$ of them have $k$ parts.
@@ -52,9 +52,6 @@ For $S$ the set of all positive integers, the series is $(1 - x)/(1 - 2x)$, and 
 Let $\mathcal{I}_S$ be the class of the integers in $S$, with $s$ of size $s$. Its generating function is $\sum_{s \in S} x^s$, and the compositions with parts in $S$ are $\operatorname{SEQ}(\mathcal{I}_S)$. So @eq:smb-compositions is @eq:smb-sequence. For all positive integers, $\sum_{s \ge 1} x^s = x/(1 - x)$, and
 $$ \frac{1}{1 - \frac{x}{1 - x}} = \frac{1 - x}{1 - 2x} = 1 + \sum_{n \ge 1} 2^{n-1} x^n . $$
 The compositions with $k$ parts are $\mathcal{I}^k$, with the series $x^k/(1 - x)^k$, and its coefficient of $x^n$ is $\binom{n-1}{k-1}$ by @eq:gf-negative-powers.
-:::
-
-::: lean prop:smb-compositions
 :::
 
 The picture of @fig:smb-compositions gives the same counts without series. A composition of $n$ is a set of cuts among the $n - 1$ gaps of a bar, and a composition with $k$ parts is a set of $k - 1$ cuts. The series pays off when the parts are restricted.

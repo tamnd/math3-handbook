@@ -1,7 +1,7 @@
 ---
 title: "Phép chiếu Riesz và tính ổn định"
 source: content/N12-spectral-theory/07-perturbation-theory/05-krel-riesz.md
-source_hash: "c8e6d2e2"
+source_hash: "c3fd13e4"
 translator: agent
 reviewed_by: ""
 ---

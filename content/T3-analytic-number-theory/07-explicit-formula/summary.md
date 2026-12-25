@@ -8,7 +8,7 @@ title: Summary
 - $\psi_0(x)$ is $x$ minus the sum of $\frac{x^\rho}{\rho}$ minus small terms (@thm:anxf-explicit). With a smooth weight the sum converges absolutely (@thm:anxf-smooth).
 - A region without zeros gives an error term (@prop:anxf-region-to-error). The classical region gives $O(x e^{-c \sqrt{\log x}})$ for $\psi$, $\pi$ and $M$ (@thm:anxf-prime-number-error).
 - For a character $\chi \neq \chi_0$ there is no term $x$, and the constants do not depend on $q$ (@thm:anxf-explicit-l).
-- The Riemann hypothesis is the same as $\psi(x) = x + O(\sqrt x \log^2 x)$ (@thm:anxf-rh-error). The difference is never $o(\sqrt x)$ (@thm:anxf-oscillation). The generalized hypothesis gives an error for all progressions with $q \le x$ (@cor:anxf-grh-progressions).
+- The Riemann hypothesis is equivalent to $\psi(x) = x + O(\sqrt x \log^2 x)$ (@thm:anxf-rh-error). The difference is never $o(\sqrt x)$ (@thm:anxf-oscillation). The generalized hypothesis gives an error for all progressions with $q \le x$ (@cor:anxf-grh-progressions).
 - The change of the argument counts the zeros with a proof (@alg:anxf-zero-count), and a list of zeros gives $\psi(x)$ (@alg:anxf-psi-from-zeros).
 
 ## Symbols

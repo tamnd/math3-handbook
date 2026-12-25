@@ -1,7 +1,7 @@
 ---
 title: "Bức ảnh là một bảng số"
 source: content/C6-signal-processing/08-image-processing/01-imgp-opening.md
-source_hash: "c8fcc2a0"
+source_hash: "75e0c25c"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,11 +44,8 @@ Viết dưới dạng ma trận, $h = u v^{\mathsf T}$ là một cột nhân v�
 Mặt nạ của bộ lọc Gauss có độ rộng $1$ là một cột nhân với một hàng. Ô vuông sẫm là trọng số lớn.
 :::
 
-::: proposition prop:imgp-separable (Mặt nạ tách biến có hạng 1)
+::: proposition prop:imgp-separable (Mặt nạ tách biến có hạng 1) {lean="none: thư viện này chỉ có một chiều, từ tách được đến hạng 1, chưa có chiều ngược lại"}
 Một mặt nạ khác $0$ là tách biến khi và chỉ khi ma trận của nó có hạng $1$. Nếu $h = u v^{\mathsf T}$, bộ lọc có mặt nạ $h$ chính là bộ lọc với hàng $v^{\mathsf T}$, tiếp theo là bộ lọc với cột $u$.
-:::
-
-::: lean prop:imgp-separable
 :::
 
 Phần thứ nhất là một tính chất của ma trận. Với phần thứ hai, hãy lấy tổng theo $l$ trước trong @eq:imgp-filter:

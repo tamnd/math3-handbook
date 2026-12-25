@@ -20,7 +20,7 @@ The second form is the first one for the vectors $(y_k, y_k', \dots, y_k^{(n-1)}
 
 ## Abel's formula
 
-::: theorem thm:lvar-abel (Abel's formula)
+::: theorem thm:lvar-abel (Abel's formula) {lean="none: this library has only the formula for two solutions of an equation of second order, not for a linear system"}
 Let $X$ be a solution of $X' = A(t) X$ on $J$, and let $W = \det X$. For $s, t \in J$,
 $$ W(t) = W(s) \exp \int_s^t \operatorname{tr} A(r) \, dr . $$ {#eq:lvar-abel}
 For $n$ solutions $y_1, \dots, y_n$ of @eq:lvar-order-n with $g = 0$,
@@ -31,22 +31,16 @@ $$ W(y_1, \dots, y_n)(t) = W(y_1, \dots, y_n)(s) \exp \Big( -\int_s^t p_{n-1}(r)
 The first statement is @lem:dep-det of Chapter 4, which differentiates the determinant row by row. For the second, the vectors $(y_k, \dots, y_k^{(n-1)})$ solve the companion system. The companion matrix has the entries $1$ above the diagonal and the last row $(-p_0, \dots, -p_{n-1})$, so its only nonzero diagonal entry is $-p_{n-1}$ and its trace is $-p_{n-1}$.
 :::
 
-::: lean thm:lvar-abel
-:::
-
 For an equation of second order $y'' + p(t) y' + q(t) y = 0$ the formula reads
 $$ y_1 y_2' - y_1' y_2 = C \exp\Big( -\int p \Big) , $$ {#eq:lvar-abel-two}
 and this is the form in which Abel found it (@exr:lvar-abel-direct). The coefficient $q$ does not appear. In particular, if $p = 0$, as for $y'' + q(t) y = 0$, then the Wronskian of two solutions is constant.
 
-::: proposition prop:lvar-wronskian-zero (A Wronskian of solutions has no zero, or is zero)
+::: proposition prop:lvar-wronskian-zero (A Wronskian of solutions has no zero, or is zero) {lean="none: this library has only the case of two solutions of an equation of order two, not the general case"}
 Let $\mathbf{x}_1, \dots, \mathbf{x}_n$ be solutions of @eq:lvar-homogeneous on $J$ with the Wronskian $W$. Either $W(t) = 0$ for all $t \in J$, or $W(t) \ne 0$ for all $t \in J$. The second case holds exactly when $\mathbf{x}_1, \dots, \mathbf{x}_n$ is a fundamental system. The same holds for $n$ solutions of a homogeneous equation of order $n$.
 :::
 
 ::: proof
 The exponential in @eq:lvar-abel has no zero, so $W(t) = 0$ for one $t$ implies $W = 0$ everywhere. By @thm:lvar-dimension the solutions are a basis exactly when their values at one point are a basis of $\mathbb{R}^n$, that is, when $W$ does not vanish there. For an equation of order $n$ apply this to the companion system.
-:::
-
-::: lean prop:lvar-wronskian-zero
 :::
 
 ::: example ex:lvar-airy-wronskian (The Wronskian of the Airy functions)

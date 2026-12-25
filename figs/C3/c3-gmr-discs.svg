@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.02pt" height="162.03pt" viewBox="0 0 302.02 162.03">
 <!-- figure c3-gmr-discs from figs/C3/c3-gmr-discs.py, function discs; fig:gmr-discs -->
-<metadata id="m3-figure">{"name": "c3-gmr-discs", "source": "figs/C3/c3-gmr-discs.py", "function": "discs", "labels": ["fig:gmr-discs"], "sha256": "dfbe07948ce6cc35687c5997b5e87079a3178bdea395d2544bf438e1ef4b6a48", "alt": "Two panels. (a) The complex plane with two discs about 1, of radius 0.5 and 0.9, and 100 eigenvalues as dots on the boundary of each; the larger disc nearly reaches 0. (b) On a log scale against k from 0 to 60: the residual for radius 0.5 falls to 10^{-12} by step 40 and the one for radius 0.9 falls to about 10^{-3} by step 60; each stays a little below a dashed line, the rate 0.5^k or 0.9^k."}</metadata>
+<metadata id="m3-figure">{"name": "c3-gmr-discs", "source": "figs/C3/c3-gmr-discs.py", "function": "discs", "labels": ["fig:gmr-discs"], "sha256": "6e19d1a6f3a03d72fb2e23a5cc1ff4f35d103394a309e7000d2dc9d0e39d5e42", "alt": "Two panels. (a) The complex plane with two discs about 1, of radius 0.5 and 0.9, and 100 eigenvalues as dots on the boundary of each; the larger disc nearly reaches 0. (b) On a log scale against k from 0 to 60: the residual for radius 0.5 falls to 10^{-12} by step 40 and the one for radius 0.9 falls to about 10^{-3} by step 60; the first lies on the dashed line of the rate 0.5^k, and the second a little below the dashed line of the rate 0.9^k."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

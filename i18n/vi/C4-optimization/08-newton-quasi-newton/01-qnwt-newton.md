@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Newton cho bài toán cực tiểu"
 source: content/C4-optimization/08-newton-quasi-newton/01-qnwt-newton.md
-source_hash: "bf4b1429"
+source_hash: "8ad065df"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Sai số là $o(\lVert p \rVert^2)$. Nếu $\nabla^2 f(x_k)$ xác định dươn
 Cho $\nabla^2 f(x_k)$ xác định dương. **Bước Newton** tại $x_k$ là nghiệm $p_k$ của hệ tuyến tính
 $$ \nabla^2 f(x_k) \, p = - \nabla f(x_k) , $$ {#eq:qnwt-newton-system}
 tức là điểm cực tiểu của mô hình @eq:qnwt-model. **Phương pháp Newton cho bài toán cực tiểu** bắt đầu tại $x_0$ và đặt $x_{k+1} = x_k + p_k$ với $k = 0, 1, 2, \dots$
+:::
+
+::: lean def:qnwt-newton-step
 :::
 
 Vậy đây là [[newton-method|phương pháp Newton]] của N1 (@alg:newton) và N2 (@alg:newton-rn) áp dụng cho $\nabla f = 0$, mà ma trận Jacobi của nó là ma trận Hesse. Với một biến, bước là $x_{k+1} = x_k - f'(x_k) / f''(x_k)$. Bài toán cực tiểu thêm ba điều: ma trận Hesse đối xứng, nó xác định dương gần một điểm cực tiểu ngặt (@prop:kkt-second-order-unconstrained), và các giá trị của $f$ có thể đánh giá một bước.

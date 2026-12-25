@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: đếm quỹ đạo và đếm từ"
 source: content/N16-ergodic-theory/08-entropy/10-kse-link.md
-source_hash: "d910cd23"
+source_hash: "ced76e67"
 translator: agent
 reviewed_by: ""
 ---

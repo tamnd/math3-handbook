@@ -21,7 +21,7 @@ circle = np.stack([np.cos(ts), np.sin(ts)])
 d = np.array([1, 1]) / np.sqrt(2)
 
 ALT = ("A grey unit circle inside a coloured ellipse, inside a long thin black ellipse. All three share the diagonal "
-       "axes. Arrows along the rising diagonal have lengths 1, 3 and 9.")
+       "axes. Three dots on the rising diagonal, one on each curve, lie at the distances 1, 3 and 9 from the centre.")
 
 
 @figure("a2-spec-square-root", size=(WIDE, 2.6), alt=ALT)

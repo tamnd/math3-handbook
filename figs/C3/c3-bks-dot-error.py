@@ -41,10 +41,10 @@ def L(v):
 
 
 ALT = ("A plot on scales of powers of ten of the relative error of an inner product in single precision against its "
-       "length n from 10 to 10^6. The dashed line n u rises from about 6 times 10^-7 to 6 times 10^-2. The dotted line "
-       "square root of n times u rises from about 2 times 10^-7 to 6 times 10^-5. The errors of the sum from left to "
-       "right (accent dots) stay near the dotted line, a little above it at n = 10^6, and far below the dashed line. "
-       "The errors of the sum by pairs (grey circles) stay below 10^-7.")
+       "length n from 10 to 10^6. The dashed line n u rises from about 6 times 10^-7 to 6 times 10^-2. The dotted "
+       "line square root of n times u rises from about 2 times 10^-7 to 6 times 10^-5. The errors of the sum from "
+       "left to right (accent dots) lie mostly below the dotted line, a little above it near n = 10^6, and far below "
+       "the dashed line. The errors of the sum by pairs (grey circles) stay below 10^-7.")
 
 
 @figure("c3-bks-dot-error", size=(WIDE, 2.5), aspect="auto", alt=ALT)

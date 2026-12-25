@@ -26,7 +26,8 @@ assert any(q == 0 for x, q in zip(XS, Q1) if x < 1e-8)
 
 ALT = ("A plot over x from about 10^-8 to 10^-1 on a scale of powers of ten, with heights from 0 to 1. The stable "
        "formula gives a flat accent line at 1/2. The direct formula gives dots on the same line for x above about "
-       "10^-4; to the left the dots scatter more and more, and below 10^-8 they jump between 0 and values near 1.")
+       "10^-6; to the left the dots scatter more and more, up to about 0.95 just above 10^-8, and below 10^-8 they "
+       "are at 0.")
 
 
 @figure("c1-flp-cancellation", size=(FULL, 2.1), aspect="auto", alt=ALT)

@@ -69,7 +69,7 @@ for s := 0; s < p.N; s++ {
 
 A function $f$ on the elements of a poset gives a new function $g$ by summing $f$ over the elements below each point. If you know $g$, the Möbius function gives $f$ back.
 
-::: theorem thm:mob-inversion-below (Möbius inversion from below)
+::: theorem thm:mob-inversion-below (Möbius inversion from below) {lean="none: this library has only one direction, for posets with a least element"}
 Let $P$ be a poset in which each set $\{s : s \le t\}$ is finite, and let $f, g : P \to \mathbb{Q}$. Then
 $$ g(t) = \sum_{s \le t} f(s) \text{ for all } t \in P \quad \text{if and only if} \quad f(t) = \sum_{s \le t} g(s) \, \mu(s, t) \text{ for all } t \in P . $$ {#eq:mob-inversion-below}
 :::
@@ -80,19 +80,13 @@ For a function $h : P \to \mathbb{Q}$ and $\alpha \in I(P)$, let $h \alpha$ be t
 The left side of @eq:mob-inversion-below says $g = f \zeta$, and the right side says $f = g \mu$. If $g = f \zeta$, then $g \mu = f (\zeta \mu) = f \delta = f$. If $f = g \mu$, then $f \zeta = g (\mu \zeta) = g$.
 :::
 
-::: lean thm:mob-inversion-below
-:::
-
-::: theorem thm:mob-inversion-above (Möbius inversion from above)
+::: theorem thm:mob-inversion-above (Möbius inversion from above) {lean="none: this library has only one direction, for posets with a greatest element"}
 Let $P$ be a poset in which each set $\{t : t \ge s\}$ is finite, and let $f, g : P \to \mathbb{Q}$. Then
 $$ g(s) = \sum_{t \ge s} f(t) \text{ for all } s \in P \quad \text{if and only if} \quad f(s) = \sum_{t \ge s} \mu(s, t) \, g(t) \text{ for all } s \in P . $$ {#eq:mob-inversion-above}
 :::
 
 ::: proof
 Let $\alpha h$ be the function $s \mapsto \sum_{t \ge s} \alpha(s, t) \, h(t)$. As before, $\beta (\alpha h) = (\beta \alpha) h$. The left side says $g = \zeta f$, the right side says $f = \mu g$, and each follows from the other by $\mu \zeta = \zeta \mu = \delta$.
-:::
-
-::: lean thm:mob-inversion-above
 :::
 
 The two theorems together are **Möbius inversion on a poset**. In a finite poset both conditions of finiteness hold. On the numbers $0, 1, 2, \dots$ with $\mu$ of the chain, @eq:mob-inversion-below is the rule that a sum $g(n) = f(0) + \dots + f(n)$ has the differences $f(n) = g(n) - g(n - 1)$.

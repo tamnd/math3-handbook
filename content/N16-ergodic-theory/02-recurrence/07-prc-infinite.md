@@ -15,7 +15,7 @@ Let $T$ keep the σ-finite measure $\mu$. Then $X$ is the disjoint union of two 
 
 1. $T^{-1}C = C$ and $T^{-1}D = D$ up to null sets.
 2. For each $A \in \mathcal{B}$ almost every point of $A \cap C$ returns to $A$ infinitely often.
-3. If $T$ is invertible, there is one wandering set $W$ for which $D$ is the disjoint union of the sets $T^n W$, $n \in \mathbb{Z}$, up to a null set.
+3. If $T$ is invertible, there is a single wandering set $W$ for which $D$ is the disjoint union of the sets $T^n W$, $n \in \mathbb{Z}$, up to a null set.
 :::
 
 This is the **Hopf decomposition** of $T$ into the conservative part $C$ and the dissipative part $D$. Only part 3 needs an inverse, and @exr:prc-conservative proves it. For the rest we take a largest union of wandering sets, measured by a finite measure.
