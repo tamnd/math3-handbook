@@ -156,7 +156,7 @@ Steps 2 to 5 of @alg:dlgc-index-calculus depend only on $p$. The same holds for 
 
 The lesson is about the definition. @def:dlgc-cdh asks an adversary to win on a fresh exchange, but the group generator is fixed, and an adversary may spend a long time on the group before any exchange happens. A security bound for one exchange says nothing about the reward of one precomputation that breaks a million exchanges with the same $p$. The cure is a prime large enough that even the precomputation is out of reach, or a curve group.
 
-The largest such computations are public. In 2019 a team computed a discrete logarithm modulo a prime of 240 decimal digits, or 795 bits [@boudot2020]. This is a fact about one year, and larger computations may have been done since.
+Teams publish such computations. In 2019 a team computed a discrete logarithm modulo a prime of 240 decimal digits, or 795 bits [@boudot2020]. This is a fact about one year, and larger computations may have been done since.
 
 ::: check chk:dlgc-index-calculus
 Use the logarithms $L_2 = 1344$, $L_3 = 1278$ and $L_5 = 664$ of @ex:dlgc-index-calculus to find the logarithm of $360 = 2^3 \cdot 3^2 \cdot 5$ to the base 7 modulo 2039. Why must the kept relations have rank 4 modulo 2 as well as modulo 1019?

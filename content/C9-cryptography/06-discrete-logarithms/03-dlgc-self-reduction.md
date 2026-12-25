@@ -29,7 +29,7 @@ $$ p_{\mathrm{real}} = \Pr[\mathcal{D}(g^a, g^b, g^{ab}) = 1], \qquad p_{\mathrm
 with $a$, $b$ and $c$ uniform. Its advantage is $\lvert p_{\mathrm{real}} - p_{\mathrm{rand}} \rvert$.
 
 ::: theorem thm:dlgc-self-reduction (A distinguisher on average decides every triple)
-Let $\mathcal{D}$ be a distinguisher for a cyclic group $\mathbb{G}$ of prime order $q$ with time $t$ and advantage at least $\varepsilon > 0$, and let $0 < \delta < 1$. Set $n = \lceil 8 \ln(6/\delta) / \varepsilon^2 \rceil$. There is an algorithm $\mathcal{D}^*$ that makes $3n$ calls to $\mathcal{D}$ and $O(n \log q)$ further group operations, and that on every triple $(X, Y, Z) \in \mathbb{G}^3$ returns 1 if it is a Diffie-Hellman triple and 0 if not, with probability at least $1 - \delta$.
+Let $\mathcal{D}$ be a distinguisher for a cyclic group $\mathbb{G}$ of prime order $q$ with time $t$ and advantage at least $\varepsilon > 0$, and let $0 < \delta < 1$. Set $n = \lceil 8 \ln(6/\delta) / \varepsilon^2 \rceil$. There is an algorithm $\mathcal{D}^*$ that makes $3n$ calls to $\mathcal{D}$ and $O(n \log q)$ further group operations. On every triple $(X, Y, Z) \in \mathbb{G}^3$ it returns 1 if it is a Diffie-Hellman triple and 0 if not, with probability at least $1 - \delta$.
 :::
 
 The plan of the proof has three steps.
