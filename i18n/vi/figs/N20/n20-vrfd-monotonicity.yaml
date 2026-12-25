@@ -1,0 +1,6 @@
+# The labels of figs/N20/n20-vrfd-monotonicity.py in Vietnamese.
+'plane': 'mặt phẳng'
+'catenoid': 'mặt dây xích'
+'three half-planes': 'ba nửa mặt phẳng'
+alt:
+  n20-vrfd-monotonicity: "Ba đường cong theo r từ 0 tới 10. Đường của mặt phẳng là đường nằm ngang ở độ cao 1. Đường cong của mặt dây xích tăng ngay từ đầu, đạt khoảng 1.45 tại r = 2 rồi uốn dần về phía 2. Đường cong của ba nửa mặt phẳng ở độ cao 1 cho tới r = 1 rồi tăng về phía một rưỡi. Các đường nét đứt đánh dấu các độ cao một rưỡi và 2."

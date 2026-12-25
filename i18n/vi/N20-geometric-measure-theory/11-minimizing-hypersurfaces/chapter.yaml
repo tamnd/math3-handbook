@@ -1,0 +1,9 @@
+title: "Tính chính quy của các siêu mặt cực tiểu hóa diện tích"
+budget: 40
+concepts: [perimeter-minimizer, epsilon-regularity-theorem, minimizer-singular-set, minimizing-cone, blow-up-cone, dimension-reduction, almost-minimizer]
+figures: [n20-mnsr-opening, n20-mnsr-cross, n20-mnsr-density, n20-mnsr-calibration, n20-mnsr-scherk, n20-mnsr-blowup, n20-mnsr-reduction, n20-mnsr-touching, n20-mnsr-newton]
+sources: [almgren1966, almgren1968, bernstein1915, cicaleseleonardi2012, degiorgi1954, delellisdephilippishirschmassaccesi2023, federer1969, federer1970, fleming1962, giusti1984, gonzalezmassaritamanini1983, hardtsimon1979, hardtsimon1985, maggi2012, mathlib2026, miranda1967, miranda1971, nabervaltorta2017, nabervaltorta2020, reifenberg1960, schoensimon1982, simon1983a, simon1983b, simons1968, tamanini1982, wickramasekera2014]
+source: content/N20-geometric-measure-theory/11-minimizing-hypersurfaces/chapter.yaml
+source_hash: "2d3b3bfe"
+translator: agent
+reviewed_by: ""
