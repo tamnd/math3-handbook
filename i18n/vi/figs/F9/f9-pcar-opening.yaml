@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-pcar-opening.py in Vietnamese.
+'(a)~finite conditions': '(a)~các điều kiện hữu hạn'
+'(b)~countable conditions': '(b)~các điều kiện đếm được'
+alt:
+  f9-pcar-opening: "Hai hình. Hình bên trái: các số từ 0 đến 6 của omega trên một đường nằm ngang, và một đường thẳng đứng đi lên quá omega_1 một chút. Một điểm phía trên mỗi số cho thấy giá trị g(n). Bốn điểm đầu tiên nằm trong một khung có tên p. Độ cao của các điểm tiến gần đến một đường nét đứt tại omega_1. Hình bên phải: một đường nằm ngang từ 0 đến omega_1 với một hàng các chữ số 0 và 1 ở phía trên. Bảy chữ số đầu tiên nằm trong một khung có tên p, và có các dấu chấm trước omega_1."

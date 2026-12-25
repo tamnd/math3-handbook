@@ -1,0 +1,3 @@
+# The alt text of figs/F9/f9-pcar-closed.py in Vietnamese.
+alt:
+  f9-pcar-closed: "Các điểm p_0, p_1, p_2 và p_3 đi xuống từ trái sang phải và được nối bằng các đoạn thẳng. Dưới mỗi bước là giá trị mà điều kiện tiếp theo quyết định: f(0), f(1) và f(2). Tiếp theo là các dấu chấm, rồi đến một điểm lớn hơn p_omega, thấp hơn tất cả các điểm đó. Bên cạnh điểm này là những gì nó quyết định: danh sách f(0), f(1), f(2) và cứ thế tiếp tục. Thêm một đoạn thẳng đi từ p_omega xuống p_(omega+1), và tiếp theo là các dấu chấm."
