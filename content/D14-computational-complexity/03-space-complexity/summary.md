@@ -9,7 +9,7 @@ title: Summary
 - If $S(n) \geq \log n$ is space-constructible, then $\mathrm{NSPACE}(S) \subseteq \mathrm{SPACE}(S^2)$ (@thm:spcx-savitch) and $\mathrm{NSPACE}(S) = \mathrm{coNSPACE}(S)$ (@thm:spcx-immerman-szelepcsenyi). So $\mathrm{NPSPACE} = \mathrm{PSPACE}$ and $\mathrm{NL} = \mathrm{coNL}$.
 - $\mathrm{TQBF}$ and generalized geography are PSPACE-complete under $\le_p$ (@thm:spcx-tqbf, @thm:spcx-geography).
 - Let $p$ be prime and let $P$ be a polynomial over $\mathbb{F}_p$ with $\deg P < p - 1$. Then the sum of $P(\lambda \tau + v)$ over $\lambda = 1, \dots, p - 1$ is $-P(v)$ (@lem:spcx-dirty-sum). For $m \geq 1$ there are at least $m / \log(2m)$ primes up to $2m$ (@lem:spcx-primes).
-- A tree of height at most $h$, with at most $d \geq 2$ children at each vertex and values of $b$ bits, can be evaluated in space $O(db + h \log(db) + \sigma)$, if its data are computed in space $\sigma$ (@thm:spcx-cook-mertz).
+- Take a tree of height at most $h$, with at most $d \geq 2$ children at each vertex and values of $b$ bits. If its data are computed in space $\sigma$, then the value of its root is computed in space $O(db + h \log(db) + \sigma)$ (@thm:spcx-cook-mertz).
 - If $T(n) \geq n$ and if $\operatorname{bin}(T(n))$ is computed in space $O(\sqrt{T \log T})$, then $\mathrm{DTIME}(T) \subseteq \mathrm{SPACE}(\sqrt{T \log T})$ (@thm:spcx-williams). So some set in $\mathrm{SPACE}(n)$ is in $\mathrm{DTIME}(n^{2 - \varepsilon})$ for no $\varepsilon > 0$ (@cor:spcx-williams-lower).
 
 ## Symbols

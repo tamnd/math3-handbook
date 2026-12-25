@@ -77,7 +77,7 @@ The function `Next` in `examples/D14/space` is @alg:spcx-next, with the guesses 
 
 ## What does not carry over
 
-The machine $N'$ uses no property of $N$ except its graph, so the theorem relativizes. But for time the argument breaks down. A machine with polynomial time cannot go through all $2^m$ configurations. So we learn nothing about $\mathrm{NP}$ and $\mathrm{coNP}$.
+For time the argument breaks down. A machine with polynomial time cannot go through all $2^m$ configurations. So we learn nothing about $\mathrm{NP}$ and $\mathrm{coNP}$.
 
 The theorem makes $\mathrm{NL}$ easier to use. To show that a set is in $\mathrm{NL}$, we may also give certificates for the words outside the set. @exr:spcx-two-sat does this for the satisfiable formulas with two literals in each clause.
 

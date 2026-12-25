@@ -14,7 +14,7 @@ func TestMaze(t *testing.T) {
 	if digits != 20 || 1<<digits != 1048576 || digits*3*digits != 1200 {
 		t.Fatal("the memory of Section 3.1 is wrong")
 	}
-	if e := 20 * math.Log10(2e6); e < 126 || e > 127 { // (2 * 10^6)^20 questions at the lowest level
+	if e := 20 * math.Log10(2e6); e < 126 || e > 127 { // at most (2 * 10^6)^20 questions at the lowest level
 		t.Fatal(e)
 	}
 }

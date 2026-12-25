@@ -17,12 +17,12 @@ A bound can be smaller than $n$. Then the machine cannot copy its input, but it 
 ::: example ex:spcx-two-blocks (Two blocks of the same length)
 Let $A = \{ 0^a 1^a : a \geq 0 \}$. The machine $R$ reads the input once. It writes a mark for each $0$ on its work tape, and at each $1$ it goes back by one mark. It accepts if the input has the right form and the marks are used up exactly at the end. On $0^a 1^a$ it uses $a + 1$ cells, so its space is of the order of $n$.
 
-A second machine $R'$ keeps the number of zeros as a binary numeral. It adds $1$ for each $0$ and subtracts $1$ for each $1$. This number is at most $n$, so $R'$ visits at most $\ell(n) + 2$ cells: the digits of the counter and a blank at each end. So $A \in \mathrm{SPACE}(\log n)$. For $n = 10^6$ the second machine needs at most $22$ cells.
+A second machine $R'$ keeps the number of zeros as a binary numeral. It adds $1$ for each $0$ and subtracts $1$ for each $1$. This number is at most $n$, so $R'$ visits at most $\ell(n) + 2$ cells: the digits of the counter and a blank at each end. Here $\ell(n)$ is the number of binary digits of $n$ (@sec:tihi-clocks), with $\ell(0) = 1$. So $A \in \mathrm{SPACE}(\log n)$. For $n = 10^6$ the second machine needs at most $22$ cells.
 :::
 
 ## Configurations
 
-What does a machine know at one moment? All of it is in a *configuration*: the state, the contents of the work tapes, and the positions of all heads. The input is not a part of it, because it does not change. For an input $x$, the configurations are the vertices of a directed graph, the [[configuration-graph|**graph of configurations**]] of the machine on $x$. An edge goes from $C$ to $D$ if one step leads from $C$ to $D$. A machine accepts $x$ exactly if this graph has a path from the start configuration to an accepting one. @fig:spcx-configurations shows a part of such a graph.
+What does a machine know at one moment? All of it is in a *configuration*: the state, the contents of the work tapes, and the positions of all heads. The input is not a part of it, because it does not change. If the machine has an output tape, its content and its head are not a part either, because the machine cannot read them. For an input $x$, the configurations are the vertices of a directed graph, the [[configuration-graph|**graph of configurations**]] of the machine on $x$. An edge goes from $C$ to $D$ if one step leads from $C$ to $D$. A machine accepts $x$ exactly if this graph has a path from the start configuration to an accepting one. @fig:spcx-configurations shows a part of such a graph.
 
 ::: figure fig:spcx-configurations {fig=d14-spcx-configurations width=0.95}
 The graph of configurations of the machine $R$ of @ex:spcx-two-blocks on the input $0011$. Each box has the state, the position of the input head, and the work tape with a frame around the cell of its head. The last configuration accepts. The gray boxes are configurations that $R$ never reaches from its start.
@@ -128,9 +128,9 @@ $\mathrm{L} \subsetneq \mathrm{PSPACE}$. Moreover $\mathrm{SPACE}(n^a) \subsetne
 We have $\log n = o(n)$ and $n^a = o(n^b)$, and $n$ and $n^b$ are space-constructible, with $1$ in place of $0$. So $\mathrm{L} \subsetneq \mathrm{SPACE}(n) \subseteq \mathrm{PSPACE}$.
 :::
 
-So at least one inclusion between $\mathrm{L}$ and $\mathrm{PSPACE}$ in @eq:spcx-chain is strict. On 24 December 2026 it was not known which one. The questions if $\mathrm{L} = \mathrm{NL}$, if $\mathrm{L} = \mathrm{P}$, and if $\mathrm{P} = \mathrm{PSPACE}$ were all open.
+So at least one inclusion between $\mathrm{L}$ and $\mathrm{PSPACE}$ in @eq:spcx-chain is strict. It is not known which one (@fig:spcx-classes).
 
-The proofs of this section use a machine only through its runs and its number of configurations. They stay true if all machines get the same oracle, when the cells of the tape for the questions count as space. Such a proof is said to *relativize*.
+The proofs of this section use a machine only through its runs and its number of configurations. They stay true if all machines get the same oracle, when the cells of the tape for the questions count as space. Such a proof is said to *relativize*. The proofs of @thm:spcx-savitch and @thm:spcx-immerman-szelepcsenyi do so too. The proofs of @thm:spcx-tqbf and @thm:spcx-williams do not, as they stand. They need that one step depends on a few cells only, but a question to an oracle can be long. For the same reason we use oracles only with polynomial space or more.
 
 ::: check chk:spcx-classes
 1. A machine uses at most $10$ cells on every input, and it halts on every input. Show that its time is $O(n)$.

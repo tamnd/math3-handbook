@@ -57,11 +57,11 @@ Let $p$ be a prime and $i \geq 0$. Compute $\sum_{\lambda \in \mathbb{F}_p} \lam
 :::
 
 ::: exercise exr:spcx-squaring {level=3}
-Regular expressions over a finite alphabet $\Delta$ are built from letters and $\varepsilon$ by union, concatenation and star. We also allow the square $E^2$, which means $EE$. Let $\mathrm{EQ}$ be the set of all pairs of such expressions that describe the same language.
+Regular expressions over a finite alphabet $\Delta$ are built from letters and $\varepsilon$ by union, concatenation and star. We also allow the square $E^2$, which means $EE$. Let $\mathrm{EQ}_\Delta$ be the set of all pairs of such expressions that describe the same language.
 
-1. Show that $\mathrm{EQ}$ can be decided in space $2^{O(n)}$.
-2. Let a machine with one tape decide $A$ and use only the first $2^N$ cells of its tape, with $N = n + c$. Construct from an input $x$ of length $n$ an expression $E_x$ of length $O(n^2)$ that describes all of $\Delta^*$ exactly if $x \in A$. It describes the words that are *not* the list of the configurations of a rejecting run.
-3. Conclude that $\mathrm{EQ} \notin \mathrm{SPACE}(2^{n^{1/3}})$. So $\mathrm{EQ} \notin \mathrm{PSPACE}$.
+1. Show that $\mathrm{EQ}_\Delta$ can be decided in space $2^{O(n)}$.
+2. Let a machine with one tape decide $A$ and use only the first $2^N$ cells of its tape, with $N = n + c$. Choose an alphabet $\Delta$ that depends only on the machine. Construct from an input $x$ of length $n$ an expression $E_x$ over $\Delta$ of length $O(n^2)$ that describes all of $\Delta^*$ exactly if $x \in A$. It describes the words that are *not* the list of the configurations of a rejecting run.
+3. Conclude that $\mathrm{EQ}_\Delta \notin \mathrm{SPACE}(2^{n^{1/3}})$ for some $\Delta$. So $\mathrm{EQ}_\Delta \notin \mathrm{PSPACE}$ for this $\Delta$.
 :::
 
 ::: exercise exr:spcx-three-registers {level=3}

@@ -24,7 +24,7 @@ Let $M$ decide $A$ in at most $t = c \, T(n)$ steps, for a constant $c \geq 1$, 
 A head can go over the border of a block at any moment, also in the middle of an interval. But in $b$ steps it moves by at most $b$ cells. Suppose that the head of the tape $j$ is in the block $q_j(i)$ at the start of the interval $i$. Then during the whole interval it is in one of the three blocks $q_j(i) - 1$, $q_j(i)$, $q_j(i) + 1$, as in @fig:spcx-blocks. At the end of the interval its block is $q_j(i + 1) = q_j(i) + g_j(i)$ with $g_j(i) \in \{-1, 0, 1\}$.
 
 ::: figure fig:spcx-blocks {fig=d14-spcx-blocks width=0.95}
-The way of one head over a tape that is cut into blocks of $b = 4$ cells. Time goes downward, with seven intervals of $4$ steps. The shaded blocks are the three blocks around the block in which the head starts the interval. The head never leaves them during the interval.
+The way of one head over a tape that is cut into blocks of $b = 4$ cells. Time goes downward, with seven intervals of $4$ steps. The shaded blocks are the three blocks around the block in which the head starts the interval. The head never leaves them during the interval. A dot marks the start of an interval.
 :::
 
 Let the *record* of the interval $i$ be the following data at the *end* of the interval $i$:
@@ -49,16 +49,18 @@ The tree of the seven intervals of @fig:spcx-blocks. At each edge stands what th
 ## The proof
 
 ::: proof (of @thm:spcx-williams)
-*The tree.* The root is the interval $B$. The children of a vertex with the interval $i \geq 2$ are the interval $i - 1$ and the intervals $i'$ from above, one for each tape $j$ and each $e$, if it exists. A vertex with the interval $1$ is a leaf. Along an edge the number of the interval gets smaller, so the height is at most $B - 1$. Each vertex has at most $d = 3k + 1$ children, and a value is a record.
+*The tree.* The root is the interval $B$. The children of a vertex with the interval $i \geq 2$ are the interval $i - 1$ and the intervals $i'$ from above, one for each tape $j$ and each $e$, if it exists. Equal ones are taken once. A vertex with the interval $1$ is a leaf. Along an edge the number of the interval gets smaller, so the height is at most $B - 1$. Each vertex has at most $d = 3k + 1$ children, and a value is a record.
 
 *The moves are not known.* To find the children, the machine needs the numbers $q_j(i)$, and it does not know them before the computation. All of them follow from the table $G$ of the moves $g_j(i) \in \{-1, 0, 1\}$ for $1 \leq j \leq k$ and $1 \leq i < B$, because $q_j(1) = 0$. A table has $k(B - 1)$ entries, so $O(B)$ bits. The machine tries all $3^{k(B-1)}$ tables in a loop, one after the other in the same cells. It does not guess, so it is deterministic.
 
 *A wrong table shows itself.* For a table $G$ we define the tree with the numbers $q_j(i)$ that $G$ gives. We add a special value $\bot$. The function $f_u$ of a vertex with the interval $i$ does this:
 
-- if the value of a child is $\bot$, the value is $\bot$;
+- if the value of a child is $\bot$ or is not a record of the right form, or if for some $j$ the position of the head of the tape $j$ in the record of $i - 1$ is not in the block $q_j(i)$, the value is $\bot$;
 - otherwise it simulates $b$ steps, from the state and the positions in the record of $i - 1$ and from the contents of the blocks as above;
 - if $i < B$ and if for some $j$ the head of the tape $j$ is not in the block $q_j(i) + g_j(i)$ at the end, the value is $\bot$;
 - otherwise the value is the new record.
+
+In $b$ steps no head leaves its three blocks, so $f_u$ is defined for all words, as @thm:spcx-cook-mertz needs.
 
 A leaf does the same from the start configuration. If $G$ is the table of the real moves, then by induction on $i$ all values are the true records. If not, let $i$ be the first interval with a wrong entry $g_j(i)$. Up to here the numbers $q_j$ are the true ones, so the records before $i$ are true, and the value for $i$ is $\bot$. The interval $i$ is a child of $i + 1$, this is a child of $i + 2$, and so on. So the root has the value $\bot$.
 
@@ -67,7 +69,7 @@ So exactly one table gives a value at the root that is not $\bot$. The state in 
 *The space.* By @thm:spcx-cook-mertz we need a machine $F$ for the data of the tree. The table $G$ and the numbers $b$ and $B$ stand on a tape of their own. From the name of a vertex, $F$ goes down from the root with a counter for the present interval. At each vertex on the way it finds the child from $G$ with counters for sums and for intervals, in $O(\log t)$ cells. To compute $f_u$, it holds the $3k$ blocks and simulates $b$ steps, in space $O(b + \log t)$. So $\sigma = O(b + B + \log t)$. The values have length $O(b + \log t)$, the number $d$ is a constant, and $h \leq B$. If $b \geq \log t$, then the whole space is
 $$ O(b + B \log b + \sigma) = O\Bigl( b + \Bigl( \frac tb + 1 \Bigr) \log b \Bigr) . $$ {#eq:spcx-balance}
 
-*The choice of $b$.* Let $b$ be the least whole number with $b^2 \geq t \, \ell(t)$. Then $b \leq \sqrt{t \, \ell(t)} + 1$ and $t / b \leq \sqrt{t / \ell(t)}$, and $\log b = O(\log t)$. So both terms are $O(\sqrt{t \log t}) = O(\sqrt{T \log T})$, since $t = c \, T(n)$. The machine computes $\operatorname{bin}(T(n))$ in the allowed space, by the hypothesis, and then $t$, $b$ and $B$ with numbers of $O(\log t)$ digits. The position of the input head needs $\ell(n + 1) = O(\log t)$ cells, because $T(n) \geq n$.
+*The choice of $b$.* Let $b$ be the least whole number with $b^2 \geq t \, \ell(t)$. Since $t \geq \ell(t)$, we have $b \geq \ell(t) \geq \log t$. Moreover $b \leq \sqrt{t \, \ell(t)} + 1$ and $t / b \leq \sqrt{t / \ell(t)}$, and $\log b = O(\log t)$. So both terms are $O(\sqrt{t \log t}) = O(\sqrt{T \log T})$, since $t = c \, T(n)$. The machine computes $\operatorname{bin}(T(n))$ in the allowed space, by the hypothesis, and then $t$, $b$ and $B$ with numbers of $O(\log t)$ digits. The position of the input head needs $\ell(n + 1) = O(\log t)$ cells, because $T(n) \geq n$.
 :::
 
 For $T = 10^{12}$ steps, $\sqrt{T \log T}$ is about $6.3 \cdot 10^6$. There are about $1.6 \cdot 10^5$ intervals. So up to a constant factor, a few million cells are enough.
@@ -91,8 +93,6 @@ So $A \in \mathrm{SPACE}(f)$, a contradiction.
 With @thm:spcx-hpv in place of @thm:spcx-williams one gets only times below $n \log n$. Each set that is complete for $\mathrm{SPACE}(n)$ under reductions in linear time has the same property.
 
 If one could replace the exponent $\frac12$ by every $\delta > 0$, then $\mathrm{P} \neq \mathrm{PSPACE}$ would follow by a similar argument. On 24 December 2026 no better exponent than $\frac12$ was known for machines with several tapes.
-
-This proof does not relativize as it stands. With an oracle, a single step can depend on a question that lies on many blocks of its tape.
 
 ::: check chk:spcx-williams
 1. Suppose that the blocks have the length $2b$ and the intervals the length $b$. How many blocks of a tape can the head visit in an interval?

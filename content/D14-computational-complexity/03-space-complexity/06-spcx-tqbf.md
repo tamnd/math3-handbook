@@ -56,8 +56,6 @@ A quantifier for a block stands for $m$ quantifiers. The formula inside has to h
 
 The formula with two copies, $\exists E \, (\operatorname{reach}_{i-1}(C, E) \wedge \operatorname{reach}_{i-1}(E, D))$, is right too, but its length doubles at each level. For $i = 10$ it has $1024$ copies of $\operatorname{step}$, and the formula of the proof has one.
 
-The proof looks inside a step: it needs that a step changes only a few cells. If $M$ has an oracle, one step can depend on a whole long question. So this proof does not relativize as it stands, and neither does the proof of the Cook-Levin theorem.
-
 ## A normal form
 
 For reductions it is good to have formulas of a simple shape.

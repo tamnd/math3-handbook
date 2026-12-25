@@ -8,9 +8,7 @@ You stand in the maze of @fig:spcx-maze and want to know if there is a way to th
 A maze with $96$ rooms. Left, a search from the room $s$ has marked $60$ rooms when it finds the exit $t$. Right, the shortest way from $s$ to $t$ has $24$ steps. The ring is the room in the middle of the way, after $12$ steps.
 :::
 
-Now suppose that you have only a small sheet of paper, and no marks. You can write down the numbers of a few rooms, and you can wait as long as you like. Can you still find out if there is a way?
-
-Memory is different from time, because it can be used again. This chapter shows how far that goes.
+Now suppose that you have no marks, only a small sheet of paper and as much time as you like. Memory is different from time, because it can be used again. This chapter shows how far that goes.
 
 ## Goals
 

@@ -61,8 +61,6 @@ The classes from $\mathrm{L}$ to $\mathrm{EXP}$. Each one contains those to its 
 
 For $\mathrm{PATH}$, Savitch's machine needs $n^{O(\log n)}$ steps. The breadth-first search needs polynomial time, but about $n$ bits of memory. On 24 December 2026 no method was known that solves $\mathrm{PATH}$ in polynomial time and in space $O(\log^2 n)$ at once.
 
-The proof asks only if one configuration follows from another. So it relativizes, and with every oracle polynomial space with guesses is polynomial space without guesses.
-
 ::: check chk:spcx-savitch
 1. A nondeterministic machine uses $5 n$ cells. What does @thm:spcx-savitch say about a deterministic machine?
 2. Why does the sign in a record need only one bit, although Reach asks many questions?

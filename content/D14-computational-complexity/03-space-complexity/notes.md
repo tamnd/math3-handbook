@@ -12,7 +12,7 @@ The idea of a memory that is full but still useful was made precise in 2014 by H
 
 ## Where it goes
 
-Chapter 4 studies games with a fixed number of moves. Chapter 5 walks through undirected graphs in logarithmic space, and it uses @lem:spcx-primes. Chapter 9 asks which proofs still hold with an oracle. Chapter 10 gives a proof of a new kind for the truth of a quantified formula: a conversation with a verifier who has polynomial time.
+Chapter 9 asks which proofs still hold with an oracle. Chapter 10 gives a proof of a new kind for the truth of a quantified formula: a conversation with a verifier who has polynomial time.
 
 ## Other books
 
