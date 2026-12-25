@@ -1,0 +1,11 @@
+key: rfc10024
+type: report
+authors: [Krzysztof Kwiatkowski, Panos Kampanakis, Bas Westerbaan, Douglas Stebila]
+title: "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3"
+series: Request for Comments 10024
+publisher: RFC Editor
+year: 2026
+doi: 10.17487/RFC10024
+url: https://www.rfc-editor.org/rfc/rfc10024
+open: true
+note: The proposed standard of August 2026 that defines X25519MLKEM768 and two other hybrid groups for TLS 1.3, with a client share of 1216 bytes, a server share of 1120 bytes and a shared secret of 64 bytes.

@@ -1,0 +1,10 @@
+key: nistir8413
+type: report
+authors: [Gorjan Alagic, Daniel Apon, David Cooper, Quynh Dang, Thinh Dang, John Kelsey, Jacob Lichtinger, Carl Miller, Dustin Moody, Rene Peralta, Ray Perlner, Angela Robinson, Daniel Smith-Tone, Yi-Kai Liu]
+title: Status Report on the Third Round of the NIST Post-Quantum Cryptography Standardization Process
+series: NIST Interagency Report 8413 (update 1)
+publisher: National Institute of Standards and Technology
+year: 2022
+doi: 10.6028/NIST.IR.8413-upd1
+open: true
+note: The report of July 2022, updated in September 2022, on the choices of the third round. Section 4.5.3 tells how Rainbow, a finalist, lost its key to an attack of a little over two days on one laptop and was not selected.

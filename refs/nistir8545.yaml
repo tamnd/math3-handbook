@@ -1,0 +1,10 @@
+key: nistir8545
+type: report
+authors: [Gorjan Alagic, Maxime Bros, Pierre Ciadoux, David Cooper, Quynh Dang, Thinh Dang, John Kelsey, Jacob Lichtinger, Yi-Kai Liu, Carl Miller, Dustin Moody, Rene Peralta, Ray Perlner, Angela Robinson, Hamilton Silberg, Daniel Smith-Tone, Noah Waller]
+title: Status Report on the Fourth Round of the NIST Post-Quantum Cryptography Standardization Process
+series: NIST Interagency Report 8545
+publisher: National Institute of Standards and Technology
+year: 2025
+doi: 10.6028/NIST.IR.8545
+open: true
+note: The report of March 2025 on the fourth round, whose candidates were BIKE, Classic McEliece, HQC and SIKE, and on the choice of HQC.
