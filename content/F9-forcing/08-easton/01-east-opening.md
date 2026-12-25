@@ -25,7 +25,7 @@ Let $\kappa$ and $\lambda$ be infinite cardinals.
 
 We call them the law of order and the law of cofinality. They hold for all infinite cardinals, regular and singular. The law of cofinality contains the theorem of Cantor: if $\mu$ is an infinite cardinal, then $\operatorname{cf}(\mu) \le \mu$, so $\operatorname{cf}(\mu) > \kappa$ gives $\mu > \kappa$.
 
-What does the second law say about an index? By @prop:cof-aleph-omega we have $\operatorname{cf}(\aleph_\alpha) = \operatorname{cf}(\alpha)$ for a limit ordinal $\alpha$. For $\alpha = 0$ and for a successor $\alpha$ the cardinal $\aleph_\alpha$ is regular (@thm:cof-successor-regular). So we can read off which values the law allows at $\aleph_n$.
+What does the second law say about an index? By @prop:cof-aleph-omega we have $\operatorname{cf}(\aleph_\alpha) = \operatorname{cf}(\alpha)$ for a limit ordinal $\alpha$. For $\alpha = 0$ and for a successor $\alpha$ the cardinal $\aleph_\alpha$ is regular (@thm:cof-successor-regular). So we can read off which values the law allows at $\aleph_n$ (@fig:east-laws).
 
 | Value | Its cofinality | Allowed for $2^{\aleph_n}$ if |
 |---|---|---|
