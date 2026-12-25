@@ -38,7 +38,7 @@ How long? Let the nonce have 96 random bits. By @eq:secd-repeats the probability
 
 ChaCha20 is a stream cipher with a nonce. Bernstein designed ChaCha in 2008, and the version here is the one of RFC 8439 [@rfc8439]. Its key has 256 bits and its nonce 96 bits. It cuts the pad into blocks of 64 bytes and computes each block from the key, the nonce and the number of the block. So Bob can start to decrypt in the middle of a long text.
 
-The state has 16 words of 32 bits, written as a square of four rows. A word of 32 bits is also a number modulo $2^{32}$. Three operations mix the words: the sum $x + y$ modulo $2^{32}$, the xor $x \oplus y$, and the rotation $x \lll s$, which moves each bit up by $s$ places and brings the bits that fall out back at the low end. One quarter round takes four words $a, b, c, d$ and computes, in this order,
+The state has 16 words of 32 bits, written as a square of four rows (@fig:symc-chacha). A word of 32 bits is also a number modulo $2^{32}$. Three operations mix the words. They are the sum $x + y$ modulo $2^{32}$, the xor $x \oplus y$ and the rotation $x \lll s$. The rotation moves each bit up by $s$ places, and the bits that fall out come back at the low end. One quarter round takes four words $a, b, c, d$ and computes, in this order,
 $$ \begin{aligned} a &\leftarrow a + b, & d &\leftarrow (d \oplus a) \lll 16, & c &\leftarrow c + d, & b &\leftarrow (b \oplus c) \lll 12, \\ a &\leftarrow a + b, & d &\leftarrow (d \oplus a) \lll 8, & c &\leftarrow c + d, & b &\leftarrow (b \oplus c) \lll 7 . \end{aligned} $$ {#eq:symc-quarter}
 
 ::: example ex:symc-quarter (One quarter round by hand)
