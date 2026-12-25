@@ -24,4 +24,4 @@ The structures on a functor `F` are the classes `F.LaxMonoidal`, `F.OplaxMonoida
 
 ## Other books
 
-[@maclane1998, Chapter VII] introduces monoidal categories with the same direction of $\alpha$, and proves the coherence theorem. [@etingof2015, Chapter 2] treats monoidal categories, functors and transformations for categories that are linear over a field, with graded spaces and cocycles as the main example. In that book the definition of the unit is different: the unit is an object $1$ with an isomorphism $1 \otimes 1 \to 1$ such that the functors $1 \otimes -$ and $- \otimes 1$ are equivalences.
+[@maclane1998, Chapter VII] introduces monoidal categories and proves the coherence theorem. There $\alpha$ goes in the other direction, from $a \otimes (b \otimes c)$ to $(a \otimes b) \otimes c$. [@etingof2015, Chapter 2] treats monoidal categories, functors and transformations, with graded spaces and cocycles as one of the main examples. In that book the definition of the unit is different: the unit is an object $1$ with an isomorphism $1 \otimes 1 \to 1$ such that the functors $1 \otimes -$ and $- \otimes 1$ are equivalences.

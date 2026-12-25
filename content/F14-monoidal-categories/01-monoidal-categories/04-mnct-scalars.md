@@ -66,7 +66,7 @@ $$ z \mapsto z \otimes 1 \mapsto z \otimes i \mapsto z \cdot i = z \bar{\imath} 
 These are different for $z = 1$.
 :::
 
-So a scalar cannot always pass from one side of an object to the other. In a linear monoidal category over $K$ (@def:mnct-linear) this cannot happen for the scalars $c 1_I$ with $c \in K$: since $\otimes$ is bilinear, both actions send $f$ to $cf$. The category of all $(\mathbb{C}, \mathbb{C})$-bimodules is not of this kind.
+So a scalar cannot always pass from one side of an object to the other. In a linear monoidal category over $K$ (@def:mnct-linear) this cannot happen for the scalars $c 1_I$ with $c \in K$: since $\otimes$ is bilinear, both actions send $f$ to $cf$. There is no contradiction to @prop:mnct-two-actions. The category of all $(\mathbb{C}, \mathbb{C})$-bimodules is a linear monoidal category over $\mathbb{Q}$, and the scalar $s$ there is not of the form $c 1_I$ with $c \in \mathbb{Q}$.
 
 ## The center of a ring
 
@@ -84,7 +84,7 @@ $$ \theta_M(m) = \theta_M(f(1)) = f(\theta_R(1)) = cm . $$
 For $M = R$ this gives $\theta_R(r) = cr$. But $\theta_R$ is $R$-linear, so $\theta_R(r) = r \theta_R(1) = rc$. So $c$ is central and $\theta = \theta^c$. Different central elements give different values at $1 \in R$.
 :::
 
-So we can read the center of $R$ from the category of modules, without $R$. An equivalence $\mathsf{Mod}_R \simeq \mathsf{Mod}_{R'}$ carries the natural endomorphisms of one identity functor to those of the other. So the centers of $R$ and $R'$ are then isomorphic.
+So we can read the center of $R$ from the category of modules, without $R$. An equivalence $\mathsf{Mod}_R \simeq \mathsf{Mod}_{R'}$ carries the natural endomorphisms of one identity functor to those of the other. In A6 this proves that the centers of $R$ and $R'$ are then isomorphic as rings (@thm:mrt-center).
 
 ::: check chk:mnct-scalars
 1. Where does the proof of @cor:mnct-scalars use Kelly's theorem?

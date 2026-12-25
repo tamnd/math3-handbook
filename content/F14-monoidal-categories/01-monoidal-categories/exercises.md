@@ -49,7 +49,7 @@ A monoid $M$ gives a category with one object $\ast$, the elements of $M$ as mor
 Show that the composite of two monoidal equivalences is a monoidal equivalence. Deduce that "monoidally equivalent" is an equivalence relation on monoidal categories.
 :::
 
-::: exercise exr:mnct-identity-endomorphisms {level=2}
+::: exercise exr:mnct-identity-endomorphisms {level=3}
 1. Find the natural transformations of the identity functor of $\mathsf{Mod}_R$ to itself for $R = \mathbb{Z}$, for the ring $M_n(K)$ and for the group algebra $K[S_3]$.
 2. Show that for the category of finite abelian groups they correspond to the families $(c_n)_{n \ge 1}$ with $c_n \in \mathbb{Z}/n$ such that $c_n$ is sent to $c_m$ by $\mathbb{Z}/n \to \mathbb{Z}/m$ for each divisor $m$ of $n$. Find one that is not the multiplication by an integer.
 :::
@@ -63,7 +63,7 @@ Let $\omega \colon G^3 \to K^\times$ be a 3-cocycle.
 :::
 
 ::: exercise exr:mnct-z3 {level=3}
-For $0 \le b, c < n$ let $\kappa(b, c) = 1$ if $b + c \ge n$, and $0$ otherwise. This is the carry when we add $b$ and $c$ modulo $n$. For $\zeta \in K$ with $\zeta^n = 1$ let
+Let $n \ge 2$. For $0 \le b, c < n$ let $\kappa(b, c) = 1$ if $b + c \ge n$, and $0$ otherwise. This is the carry when we add $b$ and $c$ modulo $n$. For $\zeta \in K$ with $\zeta^n = 1$ let
 $$ \omega_\zeta(a, b, c) = \zeta^{a \kappa(b, c)} \qquad (0 \le a, b, c < n) . $$ {#eq:mnct-cyclic}
 
 1. Show that $\omega_\zeta$ is a normalized 3-cocycle of $\mathbb{Z}/n$. Hint: $\kappa(b, c) = (b + c - [b + c])/n$, where $[x]$ is the remainder of $x$ modulo $n$.
@@ -72,7 +72,7 @@ $$ \omega_\zeta(a, b, c) = \zeta^{a \kappa(b, c)} \qquad (0 \le a, b, c < n) . $
 :::
 
 ::: exercise exr:mnct-cyclic-classes {level=4 source=etingof2015}
-Two 3-cocycles are in the same class if their quotient is a coboundary. Show that the cyclic group $\mathbb{Z}/n$ has exactly $n$ classes of 3-cocycles with values in $\mathbb{C}^\times$. Hint: for a cocycle $\omega$ let $F(a) = \prod_{j} \omega(a, j, 1)$, and multiply the equations @eq:mnct-cocycle for $(a, b, j, 1)$ over all $j$.
+Two 3-cocycles are in the same class if their quotient is a coboundary. Show that for $n \ge 2$ the cyclic group $\mathbb{Z}/n$ has exactly $n$ classes of 3-cocycles with values in $\mathbb{C}^\times$. Hint: for a cocycle $\omega$ let $F(a) = \prod_{j} \omega(a, j, 1)$, and multiply the equations @eq:mnct-cocycle for $(a, b, j, 1)$ over all $j$.
 :::
 
 ::: exercise exr:mnct-compute-z4 {level=2 compute=true}
@@ -93,9 +93,6 @@ example {C : Type*} [Category C] [MonoidalCategory C] :
     (λ_ (𝟙_ C)).hom = (ρ_ (𝟙_ C)).hom := by
   sorry
 ```
-:::
-
-::: lean exr:mnct-lean-units
 :::
 
 ## Talk about it

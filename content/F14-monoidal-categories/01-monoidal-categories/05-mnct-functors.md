@@ -75,11 +75,11 @@ $$ \theta_{A \otimes B} \circ \varphi_{A, B} = \gamma_{A, B} \circ (\theta_A \ot
 for all objects $A$ and $B$.
 :::
 
-The composite of two monoidal natural transformations is monoidal, and if each $\theta_A$ is an isomorphism, then $\theta^{-1}$ is monoidal. To see the second statement, compose @eq:mnct-transformation with $\theta_{A \otimes B}^{-1}$ and with $\theta_A^{-1} \otimes \theta_B^{-1}$.
+The composite of two monoidal natural transformations is monoidal, and if each $\theta_A$ is an isomorphism, then $\theta^{-1}$ is monoidal. For the first statement, use @eq:mnct-transformation for one of them and then for the other. For the second, compose @eq:mnct-transformation with $\theta_{A \otimes B}^{-1}$ and with $\theta_A^{-1} \otimes \theta_B^{-1}$.
 
 ::: example ex:mnct-transformations (Two transformations)
 1. The maps $X \to P(X)$, $x \mapsto \{x\}$, form a monoidal natural transformation from the identity functor to the power set functor, since $\{x\} \times \{y\} = \{(x, y)\}$.
-2. Let $F$ be the identity functor of $\mathsf{Vect}_K$ with $\varphi = c$ and $\varphi_0 = c^{-1}$, as in the pitfall, and let $G$ be the identity functor with identity maps. Multiplication by $t \in K$ is a natural transformation $F \Rightarrow G$. The equations @eq:mnct-transformation say $tc = t^2$ and $t c^{-1} = 1$. So $t = c$ is the only solution. The many structures on the identity functor are different, but they are all isomorphic.
+2. Let $F$ be the identity functor of $\mathsf{Vect}_K$ with $\varphi = c$ and $\varphi_0 = c^{-1}$, as in the pitfall, and let $G$ be the identity functor with identity maps. Multiplication by $t \in K$ is a natural transformation $F \Rightarrow G$. The equations @eq:mnct-transformation say $tc = t^2$ and $t c^{-1} = 1$. So $t = c$ is the only solution. It is an isomorphism, since $c \neq 0$. So the structures of the pitfall are different for different $c$, but they are all isomorphic to $G$.
 :::
 
 ::: check chk:mnct-functors

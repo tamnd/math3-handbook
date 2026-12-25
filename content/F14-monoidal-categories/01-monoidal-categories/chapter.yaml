@@ -2,4 +2,4 @@ title: Monoidal categories from vector spaces, sets and functors
 budget: 24
 concepts: [linear-monoidal-category, eckmann-hilton-argument, scalar-of-a-monoidal-category, oplax-monoidal-functor, monoidal-natural-transformation, monoidal-equivalence, three-cocycle]
 figures: [f14-mnct-brackets, f14-mnct-examples, f14-mnct-kelly, f14-mnct-eckmann-hilton, f14-mnct-lax, f14-mnct-mates, f14-mnct-pentagon-z2]
-sources: [maclane1963natural, kelly1964, eckmannhilton1962, eilenbergkelly1966, kelly1974, maclane1998, etingof2015, mathlib2026]
+sources: [eilenbergmaclane1947, maclane1963natural, kelly1964, eckmannhilton1962, eilenbergkelly1966, kelly1974, maclane1998, etingof2015, mathlib2026]

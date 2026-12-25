@@ -44,7 +44,7 @@ The two are equal by @eq:mnct-oplax-assoc for the objects $R(X)$, $R(Y)$ and $R(
 $$ \lambda_X \circ (\varepsilon_I \otimes \varepsilon_X) \circ \psi_{R(I), R(X)} \circ L(\varphi_0 \otimes 1) = \lambda_X \circ (\psi_0 \otimes \varepsilon_X) \circ \psi_{I, R(X)} = \varepsilon_X \circ \lambda_{LR(X)} \circ (\psi_0 \otimes 1) \circ \psi_{I, R(X)} . $$
 We used the naturality of $\psi$ with $\varepsilon_I \circ L(\varphi_0) = \psi_0$, and then the naturality of $\lambda$. By @eq:mnct-oplax-unit the last map is $\varepsilon_X \circ L(\lambda_{R(X)})$, the transpose of $\lambda_{R(X)}$. The equation for $\rho$ is proved in the same way. This proves part 1. Part 2 is part 1 for the opposite categories, where $R^{\mathrm{op}}$ is the left adjoint of $L^{\mathrm{op}}$, and part 3 follows.
 
-*Part 4.* The composite $R \circ L$ has the structure $\chi = R(\psi^{-1}) \circ \varphi_{L(A), L(B)}$, and @eq:mnct-mate-unit says $\eta_{A \otimes B} = \chi_{A, B} \circ (\eta_A \otimes \eta_B)$. This is the first equation of @eq:mnct-transformation for $\eta$. The composite $L \circ R$ has the structure $L(\varphi_{X, Y}) \circ \psi_{R(X), R(Y)}^{-1}$, and @eq:mnct-mate-counit is the equation for $\varepsilon$. The unit equations are $\varphi_0 = R(\psi_0) \circ \eta_I$ and $\psi_0 = \varepsilon_I \circ L(\varphi_0)$.
+*Part 4.* The composite $R \circ L$ has the structure $\chi = R(\psi^{-1}) \circ \varphi_{L(A), L(B)}$, and @eq:mnct-mate-unit says $\eta_{A \otimes B} = \chi_{A, B} \circ (\eta_A \otimes \eta_B)$. This is the first equation of @eq:mnct-transformation for $\eta$. The composite $L \circ R$ has the structure $L(\varphi_{X, Y}) \circ \psi_{R(X), R(Y)}^{-1}$, and @eq:mnct-mate-counit is the equation for $\varepsilon$. The unit equations of @eq:mnct-transformation are $\eta_I = R(\psi_0^{-1}) \circ \varphi_0$ and $\varepsilon_I \circ L(\varphi_0) \circ \psi_0^{-1} = 1_I$. They follow from the formulas for $\varphi_0$ in @eq:mnct-mate and for $\psi_0$ in @eq:mnct-mate-back.
 :::
 
 For the free vector space functor, $\psi(e_{(x, y)}) = e_x \otimes e_y$. The theorem gives the forgetful functor the lax structure $(v, w) \mapsto e_{(v, w)} \mapsto e_v \otimes e_w \mapsto v \otimes w$. So a strong left adjoint gives a right adjoint that is lax and often not strong.
@@ -69,7 +69,7 @@ $$ \varepsilon_{X \otimes Y} \circ F(\gamma_{X, Y}) \circ \varphi_{G(X), G(Y)} =
 All maps here except $F(\gamma_{X, Y})$ and $F(\gamma_0)$ are given isomorphisms, so these two are determined. Since $F$ is faithful (@thm:eqv-criterion), $\gamma$ and $\gamma_0$ are determined.
 :::
 
-For an arbitrary quasi-inverse the statement is false. Take $F = G = 1$ on $\mathsf{Vect}_K$ with $\varepsilon = 1$ and $\eta = c$, where $c \neq 0, 1$. If $\varepsilon$ is monoidal, then $\gamma = 1$, and then $\eta$ is monoidal only for $c = c^2$.
+For an arbitrary quasi-inverse the statement is false. Let $K$ have an element $c \neq 0, 1$. Take $F = G = 1$ on $\mathsf{Vect}_K$, where $F$ has identity maps as its structure, with $\varepsilon = 1$ and $\eta = c$. If $\varepsilon$ is monoidal, then $\gamma = 1$, and then $\eta$ is monoidal only for $c = c^2$. But $c^2 \neq c$.
 
 ## Transport of structure
 
@@ -103,7 +103,7 @@ This is the order of the Kronecker product. So $A \boxtimes B$ is the Kronecker 
 2. *Finite sets.* The sets $[n] = \{0, \dots, n - 1\}$ form a skeleton of the category of finite sets. With $[m] \boxtimes [n] = [mn]$ and the bijections $(i, k) \mapsto in + k$ we get a monoidal structure on the skeleton with $(f \boxtimes g)(in + k) = f(i) n' + g(k)$ for $f \colon [m] \to [m']$ and $g \colon [n] \to [n']$. The associator is the identity again.
 :::
 
-In both examples a good choice of $\varphi$ gives a strict structure. On a skeleton this is not always possible: the next section has a category for which, as Chapter 2 proves, no choice is strict.
+In both examples a good choice of $\varphi$ gives a strict structure. On a skeleton this is not always possible: the next section has a category for which, as Chapter 2 proves, no choice is strict if $1 \neq -1$ in $K$.
 
 ::: check chk:mnct-equivalence
 1. In @thm:mnct-adjoint let $L$ be strong. Does $R$ have to be strong? Give an example.

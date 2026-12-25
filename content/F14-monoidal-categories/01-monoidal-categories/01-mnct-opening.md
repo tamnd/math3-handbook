@@ -18,9 +18,9 @@ This gives $p_2 = 1$, $p_3 = 1 + 1 = 2$, $p_4 = 2 + 1 + 2 = 5$ and $p_5 = 5 + 2 
 
 Let $U$, $V$ and $W$ be vector spaces over a field $K$. The spaces $(U \otimes V) \otimes W$ and $U \otimes (V \otimes W)$ are different too. The map
 $$ \alpha \colon (u \otimes v) \otimes w \mapsto u \otimes (v \otimes w) $$
-is an isomorphism (@thm:tp-isomorphisms). Is there a reason to choose this one? The map $-\alpha$ with $(u \otimes v) \otimes w \mapsto -u \otimes (v \otimes w)$ is an isomorphism too. It needs no choice of bases either.
+is an isomorphism. A2 proves this for spaces of finite dimension (@thm:tp-isomorphisms), and the argument for bimodules in @sec:mnct-examples covers all spaces. Is there a reason to choose this one? The map $-\alpha$ with $(u \otimes v) \otimes w \mapsto -u \otimes (v \otimes w)$ is an isomorphism too. It needs no choice of bases either.
 
-Four factors show the difference. We can go from $((U \otimes V) \otimes W) \otimes X$ to $U \otimes (V \otimes (W \otimes X))$ in two steps or in three (@fig:mcc-pentagon). With $\alpha$ both routes give the same map. With $-\alpha$ the short route has the sign $(-1)^2 = 1$ and the long route has the sign $(-1)^3 = -1$. If $1 \neq -1$ in $K$, the two results are different. So a natural isomorphism is not enough. We must also ask for an equation on four factors.
+Four factors show the difference. We can go from $((U \otimes V) \otimes W) \otimes X$ to $U \otimes (V \otimes (W \otimes X))$ in two steps or in three (@fig:mcc-pentagon). With $\alpha$ both routes give the same map. With $-\alpha$ the short route has the sign $(-1)^2 = 1$ and the long route has the sign $(-1)^3 = -1$. If $1 \neq -1$ in $K$ and no space is zero, the two results are different. So a natural isomorphism is not enough. We must also ask for an equation on four factors.
 
 ## Functors
 

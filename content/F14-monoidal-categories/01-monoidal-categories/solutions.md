@@ -67,7 +67,7 @@ For the product of sets there is one map $\{\ast\} \to \{\ast\}$, and for the di
 :::
 
 ::: solution exr:mnct-topological-group
-1. Let $H$ be a homotopy of loops from $f$ to $f'$ and $H'$ one from $g$ to $g'$. The product of $G$ is continuous and $ee = e$. So $(t, s) \mapsto H(t, s) H'(t, s)$ is a homotopy of loops from $f \cdot g$ to $f' \cdot g'$. The constant loop $c_e$ satisfies $f(t) e = f(t) = e f(t)$, so $[c_e]$ is a unit for $\star$. For the product of loops it is the unit of the group $\pi_1(G, e)$.
+1. Let $H$ be a homotopy of loops from $f$ to $f'$ and $H'$ one from $g$ to $g'$. The product of $G$ is continuous and $ee = e$. So $(t, s) \mapsto H(t, s) H'(t, s)$ is a homotopy of loops from $t \mapsto f(t) g(t)$ to $t \mapsto f'(t) g'(t)$. The constant loop $c_e$ satisfies $f(t) e = f(t) = e f(t)$, so $[c_e]$ is a unit for $\star$. For the product of loops it is the unit of the group $\pi_1(G, e)$.
 2. The loops $t \mapsto f(t) g(t)$ and $t \mapsto f'(t) g'(t)$, one after the other, are the loop
 $$ t \mapsto \begin{cases} f(2t) \, g(2t) & \text{if } t \le 1/2 , \\ f'(2t - 1) \, g'(2t - 1) & \text{if } t \ge 1/2 . \end{cases} $$
 This is also the pointwise product of $f * f'$ and $g * g'$. So @eq:mnct-two-products holds, and the theorem says that the two products are equal and commutative.
