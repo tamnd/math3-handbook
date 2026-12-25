@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P6-stochastic-calculus/01-quadratic-variation/notes.md
-source_hash: "8a4b6961"
+source_hash: "d0f1ac56"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Norbert Wiener (1923) dựng độ đo trên các quỹ đạo liên tục mà n
 
 Paul-André Meyer (1962, 1963) chứng minh dạng thời gian liên tục của phép tách này cho các martingale trên thuộc lớp D, cùng với tính duy nhất của nó [@meyer1962; @meyer1963]. Với một martingale bình phương khả tích $M$, nó cho quá trình tăng $\langle M \rangle$ sao cho $M^2 - \langle M \rangle$ là một martingale. Kiyosi Itô và Shinzo Watanabe (1965) đưa ra các martingale địa phương, là những quá trình trở thành martingale sau khi dừng [@itowatanabe1965]. Hiroshi Kunita và Shinzo Watanabe (1967) dựng biến phân bậc hai chéo $\langle M, N \rangle$, chứng minh bất đẳng thức của @thm:qvs-kunita-watanabe, và dùng không gian các martingale bình phương khả tích cùng chuẩn của nó để định nghĩa tích phân ngẫu nhiên [@kunitawatanabe1967].
 
-Chứng minh của @thm:qvs-bracket trong chương này tránh phép phân tích tổng quát của Meyer. Với các quỹ đạo liên tục, một cận cho mômen bậc bốn của các tổng bình phương và bất đẳng thức Doob là đủ.
+Chứng minh của @thm:qvs-bracket trong chương này tránh phép phân tích tổng quát của Meyer. Với các quỹ đạo liên tục, một cận cho các mômen bậc hai của các tổng bình phương và bất đẳng thức Doob là đủ.
 
 ## Đi tiếp từ đây
 

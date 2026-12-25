@@ -1,7 +1,7 @@
 ---
 title: Martingale địa phương
 source: content/P6-stochastic-calculus/01-quadratic-variation/03-qvs-local-martingales.md
-source_hash: "54a03e6f"
+source_hash: "4b0d35a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ $$ \mathbb{E}[N_t^2] = \mathbb{E}\Big[\sum_{k=1}^m \Delta_k^2\Big] \le \mathbb{E
 Mỗi quỹ đạo của $N$ liên tục đều trên $[0, t]$, nên $\max_k \lvert \Delta_k \rvert \to 0$ khi đường kính dần tới $0$. Giá trị lớn nhất này không vượt quá $2n$, nên theo định lý hội tụ bị trội $\mathbb{E}[N_t^2] = 0$. Do đó $M_{S_n \wedge t} = 0$ hầu chắc chắn với mỗi $t$, và khi cho $n \to \infty$, $M_t = 0$ hầu chắc chắn. Xét đồng thời mọi $t$ hữu tỉ và dùng tính liên tục, ta được: hầu chắc chắn $M_t = 0$ với mọi $t$.
 :::
 
-Vậy một martingale địa phương liên tục khác hằng có các quỹ đạo với biến phân vô hạn, giống như các quỹ đạo Brown trong @prop:bpth-infinite-variation.
+Vậy một martingale địa phương liên tục khác hằng, với xác suất dương, có các quỹ đạo với biến phân vô hạn, giống như các quỹ đạo Brown trong @prop:bpth-infinite-variation.
 
 ::: definition def:qvs-strict (Martingale địa phương ngặt)
 Một martingale địa phương liên tục không phải là martingale là một **martingale địa phương ngặt** (strict local martingale).

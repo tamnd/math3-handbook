@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P6-stochastic-calculus/01-quadratic-variation/solutions.md
-source_hash: "01c1c395"
+source_hash: "d54396af"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ $W$ liên tục với $W_0 = 0$, và $W_t - W_s = \rho (B^1_t - B^1_s) + \sqrt{1
 
 ::: solution exr:qvs-stopped-h2
 1. $M^\tau$ là một martingale địa phương liên tục có giá trị ban đầu $0$, và theo @exr:qvs-stopped-bracket $\langle M^\tau \rangle_\infty = \lim_t \langle M \rangle_{\tau \wedge t} = \langle M \rangle_\tau$. Áp dụng @prop:qvs-h2-bracket cho $M^\tau$.
-2. Theo phần 2 của @prop:ctm-recurrence, quỹ đạo đi vào $(1, \infty)$, nên do tính liên tục nó đạt tới $1$, và $\tau < \infty$. Do đó $B^\tau_t \to B_\tau = 1$. Nếu $B^\tau$ thuộc $\mathbb{H}^2$, thì $0 = B^\tau_0 = \mathbb{E}[B^\tau_\infty \mid \mathcal{F}_0] = 1$. Vậy $B^\tau \notin \mathbb{H}^2$, và theo phần 1, $\mathbb{E}[\tau] = \mathbb{E}[\langle B \rangle_\tau] = \infty$.
+2. Theo phần 2 của @prop:ctm-recurrence, quỹ đạo hầu chắc chắn đi vào $(1, \infty)$, nên do tính liên tục nó đạt tới $1$, và $\tau < \infty$. Do đó $B^\tau_t \to B_\tau = 1$. Nếu $B^\tau$ thuộc $\mathbb{H}^2$, thì $0 = B^\tau_0 = \mathbb{E}[B^\tau_\infty \mid \mathcal{F}_0] = 1$. Vậy $B^\tau \notin \mathbb{H}^2$, và theo phần 1, $\mathbb{E}[\tau] = \mathbb{E}[\langle B \rangle_\tau] = \infty$.
 :::
 
 ::: solution exr:qvs-poisson-rate-three

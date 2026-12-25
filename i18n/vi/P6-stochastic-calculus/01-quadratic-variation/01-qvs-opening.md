@@ -1,7 +1,7 @@
 ---
 title: Các tổng dọc theo một quỹ đạo
 source: content/P6-stochastic-calculus/01-quadratic-variation/01-qvs-opening.md
-source_hash: "68e083ff"
+source_hash: "e0d34921"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Lấy một quỹ đạo Brown trên $[0, 1]$ trên một lưới gồm $1000$ b
 Các tổng bình phương ổn định gần $1$, và độ phân tán của chúng giảm như $n^{-1/2}$. Các tổng giá trị tuyệt đối của số gia tăng như $\sqrt n$.
 :::
 
-@fig:qvs-sums cho thấy hai tổng trên một quỹ đạo với $n$ lên tới $4096$.
+@fig:qvs-sums cho thấy hai tổng trên một quỹ đạo với $n = 1, 2, 4, \ldots, 4096$.
 
 ::: figure fig:qvs-sums {fig=p6-qvs-sums width=0.95 panels=2}
 Một quỹ đạo Brown trên $[0, 1]$, được cắt thành $n$ đoạn bằng nhau với $n = 1, 2, 4, \ldots, 4096$. (a) Tổng bình phương các số gia theo $n$, ổn định ở $1$. (b) Tổng giá trị tuyệt đối của các số gia theo $n$, cùng với đường cong nét đứt $\sqrt{2n/\pi}$ là trung bình của nó; cả hai trục đều theo thang lôgarit.
