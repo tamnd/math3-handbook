@@ -1,0 +1,11 @@
+key: morrissaxton2016
+type: article
+authors: [Robert Morris, David Saxton]
+title: "The number of C_{2l}-free graphs"
+journal: Advances in Mathematics
+volume: 298
+year: 2016
+pages: 534-580
+doi: 10.1016/j.aim.2016.05.001
+open: false
+note: The number of graphs without a given even cycle, with containers that depend on the number of edges.

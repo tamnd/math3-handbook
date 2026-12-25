@@ -9,11 +9,11 @@ lean_lib: D14
 chapters:
   - 01-time-hierarchy
   - 02-np-revisited
-  - 03-space
+  - 03-space-complexity
   - 04-polynomial-hierarchy
   - 05-randomized-classes
   - 06-circuits
-  - 07-counting
+  - 07-counting-complexity
   - 08-quantum
   - 09-barriers
   - 10-interactive-proofs
