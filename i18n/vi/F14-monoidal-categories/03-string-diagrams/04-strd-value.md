@@ -36,7 +36,7 @@ $$ (e \circ d)_{v, w'}(X) = e_{w, w'}(X) \circ d_{v, w}(X) , \qquad (d \otimes h
 ::: proof
 Ta dựng một phạm trù monoidal ngặt từ các vật $X_a$. @thm:strd-free cho $d$ một giá trị ở đó, và ta so sánh mỗi hợp thành có dấu ngoặc với giá trị này.
 
-*Một phạm trù ngặt.* Cho $\mathcal{C}_X$ có các từ $p \in S^*$ làm vật. Một cấu xạ $p \to q$ trong $\mathcal{C}_X$ là một cấu xạ $r(p)(X) \to r(q)(X)$ của $\mathcal{C}$, và phép hợp thành là của $\mathcal{C}$. Cho $c_{p, q} \colon r(p) \otimes r(q) \to r(p \, q)$ là đẳng cấu hình thức, duy nhất theo @thm:mlch-coherence. Ta cũng viết nó cho giá trị của nó trong $\mathcal{C}$. Đặt $p \otimes q = p \, q$, và với $h \colon p \to p'$ và $k \colon q \to q'$ trong $\mathcal{C}_X$
+*Một phạm trù ngặt.* Cho $\mathcal{C}_X$ có các từ $p \in S^*$ làm vật. Một cấu xạ $p \to q$ trong $\mathcal{C}_X$ là một cấu xạ $r(p)(X) \to r(q)(X)$ của $\mathcal{C}$, và phép hợp thành là phép hợp thành của $\mathcal{C}$. Cho $c_{p, q} \colon r(p) \otimes r(q) \to r(p \, q)$ là đẳng cấu hình thức, duy nhất theo @thm:mlch-coherence. Ta dùng cùng ký hiệu này cho giá trị của nó trong $\mathcal{C}$. Đặt $p \otimes q = p \, q$, và với $h \colon p \to p'$ và $k \colon q \to q'$ trong $\mathcal{C}_X$
 $$ h \mathbin{\underline{\otimes}} k = c_{p', q'} \circ (h \otimes k) \circ c_{p, q}^{-1} . $$
 Đây là một hàm tử theo luật hoán đổi của $\mathcal{C}$, vì $c_{p', q'}^{-1} \circ c_{p', q'} = 1$ ở giữa một hợp thành. Nó kết hợp ngặt: với cấu xạ thứ ba $l$, hai tích là $(h \otimes k) \otimes l$ và $h \otimes (k \otimes l)$, mỗi tích nằm giữa hai đẳng cấu hình thức. Theo tính tự nhiên của $\alpha$, hai cấu xạ này chỉ khác nhau các phép kết hợp, và các đẳng cấu hình thức giữa cùng hai từ thì bằng nhau theo @thm:mlch-coherence. Cũng như vậy, $h \mathbin{\underline{\otimes}} 1_{()} = h$ suy ra từ tính tự nhiên của $\rho$, vì $c_{p, ()} = \rho$, và $1_{()} \mathbin{\underline{\otimes}} h = h$ từ tính tự nhiên của $\lambda$. Vậy $\mathcal{C}_X$ là một phạm trù monoidal ngặt.
 
@@ -57,7 +57,7 @@ Các vật đơn vị đi vào qua các từ. Nếu một hộp có nguồn rỗ
 Cho $f \colon a \to ()$ đứng ở trên $g \colon () \to b$, như trong @ex:strd-cup. Giá trị là $X_g \circ X_f \colon X_a \to I \to X_b$.
 
 1. Trong $(\mathsf{Vect}_K, \otimes, K)$, hộp $f$ là một dạng tuyến tính và $g$ là một vectơ $y = X_g(1)$. Giá trị là $x \mapsto X_f(x) \, y$, một ánh xạ tuyến tính có hạng nhiều nhất là 1.
-2. Trong $(\mathsf{Set}, \times, 1)$ có một ánh xạ $X_a \to 1$, và $g$ là một phần tử $y$ của $X_b$. Giá trị là ánh xạ hằng $y$.
+2. Trong $(\mathsf{Set}, \times, 1)$ có đúng một ánh xạ $X_a \to 1$, và $g$ là một phần tử $y$ của $X_b$. Giá trị là ánh xạ hằng $y$.
 3. Trong $\mathsf{Set}$ với hợp rời, vật đơn vị là $\emptyset$ (@ex:mnct-union). Một ánh xạ $X_a \to \emptyset$ chỉ tồn tại khi $X_a = \emptyset$, và khi đó giá trị là ánh xạ rỗng.
 :::
 
@@ -66,7 +66,7 @@ Cho $f \colon a \to ()$ đứng ở trên $g \colon () \to b$, như trong @ex:st
 Hai biểu đồ là *song song* nếu chúng có cùng nguồn và cùng đích.
 
 ::: corollary cor:strd-sound (Các đẳng thức giữa các hình là đúng)
-Cho $X$ là một phép gán của $\Sigma$ trong một phạm trù monoidal $\mathcal{C}$. Cho $R$ là một tập hợp các cặp $(d_i, e_i)$ biểu đồ song song có cùng giá trị theo $X$. Giả sử ta đi từ một biểu đồ $d$ tới một biểu đồ $d'$ bằng hữu hạn bước, và mỗi bước là một bước hoán đổi hoặc thay các tầng kề nhau $x \cdot d_i \cdot y$ bằng $x \cdot e_i \cdot y$ hay ngược lại. Khi đó $d_{v, w}(X) = d'_{v, w}(X)$ với mọi từ có dấu ngoặc $v$ và $w$ của nguồn và của đích.
+Cho $X$ là một phép gán của $\Sigma$ trong một phạm trù monoidal $\mathcal{C}$. Cho $R$ là một tập hợp các cặp biểu đồ song song $(d_i, e_i)$ có cùng giá trị theo $X$. Giả sử ta đi từ một biểu đồ $d$ tới một biểu đồ $d'$ bằng hữu hạn bước, và mỗi bước là một bước hoán đổi hoặc thay các tầng kề nhau $x \cdot d_i \cdot y$ bằng $x \cdot e_i \cdot y$ hay ngược lại. Khi đó $d_{v, w}(X) = d'_{v, w}(X)$ với mọi từ có dấu ngoặc $v$ và $w$ của nguồn và của đích.
 :::
 
 ::: proof
@@ -81,7 +81,7 @@ Cho $d$ và $e$ là các biểu đồ song song trên $\Sigma$. Nếu chúng có
 Phạm trù $\mathcal{D}(\Sigma)$ là ngặt theo @thm:strd-free. Trong nó, lấy phép gán $X_a = a$ và $X_f = f$. Hàm tử đồng nhất của $\mathcal{D}(\Sigma)$ là monoidal ngặt và gửi $a$ tới $X_a$ và $f$ tới $X_f$. Theo tính duy nhất trong @thm:strd-free, nó cho các giá trị, nên giá trị của $d$ là lớp của $d$. Giá trị bằng nhau nghĩa là lớp bằng nhau, tức là $d \sim e$.
 :::
 
-Ở đây, một phạm trù có thể không đủ. Trong $\mathsf{Set}$ với $\times$, hai hộp $a \to ()$ bất kỳ có cùng giá trị, nhưng hai hộp khác nhau thì không tương đương.
+Ở đây, chỉ một phạm trù có thể là chưa đủ. Trong $\mathsf{Set}$ với $\times$, hai hộp $a \to ()$ bất kỳ có cùng giá trị, nhưng hai hộp khác nhau thì không tương đương.
 
 ::: check chk:strd-value
 1. Viết một hợp thành có dấu ngoặc cho hình có $i \colon () \to a$ ở bên phải một sợi $a$, rồi tới $m \colon a \, a \to a$. Nó chứa ánh xạ đơn vị nào?

@@ -9,7 +9,7 @@ reviewed_by: ""
 Hãy vẽ một cấu xạ $f \colon A \to A'$ thành một hộp có một sợi $A$ ở phía trên và một sợi $A'$ ở phía dưới. Đặt hộp thứ hai $g \colon B \to B'$ ở bên phải $f$. @fig:strd-interchange cho thấy ba hình của cặp này.
 
 ::: figure fig:strd-interchange {fig=f14-strd-interchange width=0.95}
-Hai hộp cạnh nhau, đọc từ trên xuống dưới. Bên trái: $f$ đứng cao hơn, nên $f$ đi trước. Ở giữa: $g$ đi trước. Bên phải: hai hộp có cùng độ cao, và ta không thấy thứ tự nào. Cả ba hình đều chỉ $f \otimes g$.
+Hai hộp cạnh nhau, đọc từ trên xuống dưới. Bên trái: $f$ đứng cao hơn, nên $f$ đi trước. Ở giữa: $g$ đi trước. Bên phải: hai hộp có cùng độ cao, và ta không thấy thứ tự nào. Cả ba hình đều biểu thị $f \otimes g$.
 :::
 
 Hình bên trái là công thức $(1_{A'} \otimes g) \circ (f \otimes 1_B)$, và hình ở giữa là $(f \otimes 1_{B'}) \circ (1_A \otimes g)$. Theo luật hoán đổi, cả hai đều bằng $f \otimes g$. Nhiều bước trong một tính toán dài chỉ đổi các dấu ngoặc, các vật đơn vị và thứ tự của các phần. Một hình không cho thấy những thứ này, nên các bước ấy biến mất.
@@ -21,7 +21,7 @@ Một hình vẽ có phải là một chứng minh không? Chương này trả l
 Sau chương này, bạn có thể:
 
 - viết một hình thành một danh sách các tầng, và vẽ hình của một công thức;
-- quyết định bằng các từ xem hai tầng kề nhau có hoán đổi được không;
+- dựa vào các từ để quyết định hai tầng kề nhau có hoán đổi được không;
 - chứng minh rằng các biểu đồ, xét sai khác bước hoán đổi, lập thành phạm trù monoidal ngặt tự do trên các hộp của chúng;
 - tính giá trị của một hình trong một phạm trù monoidal không ngặt;
 - chứng minh các đẳng thức bằng một chuỗi hình, chẳng hạn các luật đơn tử của một phép liên hợp.

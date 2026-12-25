@@ -10,7 +10,7 @@ Một vật vị nhóm $M$ có một phép nhân $m \colon M \otimes M \to M$ v�
 
 ## Biểu đồ với các quy tắc
 
-Cho $R$ là một tập hợp các cặp $(d_i, e_i)$ biểu đồ song song trên $\Sigma$. Ta viết $d \sim_R d'$ nếu ta đi từ $d$ tới $d'$ bằng hữu hạn bước như trong @cor:strd-sound.
+Cho $R$ là một tập hợp các cặp biểu đồ song song $(d_i, e_i)$ trên $\Sigma$. Ta viết $d \sim_R d'$ nếu ta đi từ $d$ tới $d'$ bằng hữu hạn bước như trong @cor:strd-sound.
 
 ::: proposition prop:strd-presentation (Các hộp và các đẳng thức)
 Cho $\Sigma$ là một bộ ký hiệu monoidal và $R$ là một tập hợp các cặp biểu đồ song song.
@@ -28,7 +28,7 @@ Với phần 2, cho $D \colon \mathcal{D}(\Sigma) \to \mathcal{C}$ là hàm tử
 ::: example ex:strd-monoid (Các quy tắc của một vị nhóm)
 Cho $\Sigma$ là bộ ký hiệu của một vị nhóm, với $m \colon a \, a \to a$ và $i \colon () \to a$. Cho $R$ gồm ba đẳng thức
 $$ m \circ (m \otimes 1) = m \circ (1 \otimes m) , \qquad m \circ (i \otimes 1) = 1_a , \qquad m \circ (1 \otimes i) = 1_a . $$
-Theo @prop:strd-presentation, một hàm tử monoidal ngặt từ $\mathcal{D}(\Sigma \mid R)$ tới một phạm trù monoidal ngặt $\mathcal{C}$ cũng là một vật vị nhóm của $\mathcal{C}$. Vậy một đẳng thức mà ta chứng minh một lần bằng các hình này đúng cho mọi vật vị nhóm.
+Theo @prop:strd-presentation, một hàm tử monoidal ngặt từ $\mathcal{D}(\Sigma \mid R)$ tới một phạm trù monoidal ngặt $\mathcal{C}$ cũng chính là một vật vị nhóm của $\mathcal{C}$. Vậy một đẳng thức mà ta chứng minh một lần bằng các hình này đúng cho mọi vật vị nhóm.
 :::
 
 ## Các vô hướng
@@ -42,14 +42,14 @@ Hai vô hướng giao hoán. Hộp $s$ đi xuống ở phía bên trái của $t
 Mọi từ đều rỗng, nên chỉ có hai danh sách các tầng. Chúng khác nhau một bước hoán đổi với $u = v = w = ()$.
 
 ::: pitfall pit:strd-scalar (Một vô hướng không đi qua một sợi)
-Một vô hướng $s$ ở bên trái một sợi $a$ là tầng $((), s, a)$, và ở bên phải là $(a, s, ())$. Không có bước nào dẫn từ tầng này tới tầng kia, vì một biểu đồ có một tầng không có bước nào. Theo @prop:mnct-two-actions, có một phạm trù monoidal trong đó hai giá trị khác nhau: số $i$ ở bên trái $\overline{\mathbb{C}}$ cho phép nhân với $i$, và ở bên phải cho phép nhân với $-i$. Trong $\mathsf{Vect}_K$, hai giá trị bằng nhau, nhưng đó là một quy tắc thêm trong $R$.
+Một vô hướng $s$ ở bên trái một sợi $a$ là tầng $((), s, a)$, và ở bên phải là $(a, s, ())$. Không có bước nào dẫn từ tầng này tới tầng kia, vì một biểu đồ có một tầng không có bước nào. Theo @prop:mnct-two-actions, có một phạm trù monoidal trong đó hai giá trị khác nhau: số $i$ ở bên trái $\overline{\mathbb{C}}$ cho ta phép nhân với $i$, và ở bên phải cho ta phép nhân với $-i$. Trong $\mathsf{Vect}_K$, hai giá trị bằng nhau, nhưng đó là một quy tắc thêm trong $R$.
 :::
 
 ## Tích và phép phản xạ
 
 Quy tắc $(g \otimes k) \circ (f \otimes h) = (g \circ f) \otimes (k \circ h)$ trông như thế nào? Vế trái đọc hình theo từng hàng, là $f, h, g, k$, và vế phải đọc hình theo từng cột, là $f, g, h, k$. Hai danh sách này khác nhau một bước, bước của $h$ và $g$, và hình thì như nhau.
 
-Một hình cũng có thể được phản xạ qua một đường thẳng đứng và qua một đường nằm ngang. Để được ảnh gương, ta đảo ngược mọi từ và đổi trái với phải trong mỗi tầng. Để được hình lộn ngược, ta đổi nguồn với đích của mỗi hộp và đảo ngược thứ tự các tầng. Cả hai phép phản xạ gửi hai cặp của @eq:strd-move tới hai cặp cùng loại. Vậy nếu $d \sim_R d'$, thì các biểu đồ phản xạ liên hệ với nhau bởi các quy tắc phản xạ, và một chứng minh cho bốn chứng minh: cho hình, cho ảnh gương của nó, cho hình lộn ngược, và cho hình quay nửa vòng.
+Một hình cũng có thể được phản xạ qua một đường thẳng đứng và qua một đường nằm ngang. Để được ảnh gương, ta đảo ngược mọi từ và đổi trái với phải trong mỗi tầng. Để được hình lộn ngược, ta đổi nguồn với đích của mỗi hộp và đảo ngược thứ tự các tầng. Cả hai phép phản xạ gửi hai cặp của @eq:strd-move tới hai cặp cùng loại. Vậy nếu $d \sim_R d'$, thì ảnh phản xạ của hai biểu đồ liên hệ với nhau bởi ảnh phản xạ của các quy tắc, và một chứng minh cho bốn chứng minh: cho hình, cho ảnh gương của nó, cho hình lộn ngược, và cho hình quay nửa vòng.
 
 Ảnh gương của các quy tắc của một vị nhóm là chính tập hợp quy tắc đó. Khi lộn ngược, chúng trở thành các quy tắc cho một hộp $a \to a \, a$ và một hộp $a \to ()$. Đó là các vật đối vị nhóm của Chương 4.
 

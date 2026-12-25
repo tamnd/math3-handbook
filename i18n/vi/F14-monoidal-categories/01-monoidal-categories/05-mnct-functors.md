@@ -16,7 +16,7 @@ $$ F(\lambda_A) \circ \varphi_{I, A} \circ (\varphi_0 \otimes 1) = \lambda_{F(A)
 @fig:mnct-lax vẽ các đẳng thức này. Hàm tử là monoidal mạnh nếu $\varphi_0$ và mọi $\varphi_{A, B}$ là các đẳng cấu, và ta gọi nó là một *hàm tử monoidal*. Một số sách dùng từ này cho các hàm tử lỏng.
 
 ::: figure fig:mnct-lax {fig=f14-mnct-lax width=0.95}
-Các đẳng thức của một hàm tử monoidal lỏng $F$, với cách viết $FA$ cho $F(A)$ và $AB$ cho $A \otimes B$. Bên trái: ba nhân tử. Hai đường đi từ $(FA \, FB) FC$ tới $F(A(BC))$ cho cùng một ánh xạ. Bên phải: vật đơn vị. Đường đi qua $F(IA)$ cho phép đơn vị của $FA$. Một hàm tử đối lỏng có các mũi tên $\varphi$ và $\varphi_0$ theo chiều ngược lại.
+Các đẳng thức của một hàm tử monoidal lỏng $F$, với cách viết $FA$ cho $F(A)$ và $AB$ cho $A \otimes B$. Bên trái: ba nhân tử. Hai đường đi từ $(FA \, FB) FC$ tới $F(A(BC))$ cho cùng một ánh xạ. Bên phải: vật đơn vị. Đường đi qua $F(IA)$ cho ta phép đơn vị của $FA$. Một hàm tử đối lỏng có các mũi tên $\varphi$ và $\varphi_0$ theo chiều ngược lại.
 :::
 
 ::: definition def:mnct-oplax (Hàm tử monoidal đối lỏng)
@@ -79,7 +79,7 @@ $$ \theta_{A \otimes B} \circ \varphi_{A, B} = \gamma_{A, B} \circ (\theta_A \ot
 với mọi vật $A$ và $B$.
 :::
 
-Hợp thành của hai phép biến đổi tự nhiên monoidal là monoidal, và nếu mỗi $\theta_A$ là một đẳng cấu, thì $\theta^{-1}$ là monoidal. Với khẳng định thứ nhất, dùng @eq:mnct-transformation cho phép biến đổi này rồi cho phép biến đổi kia. Với khẳng định thứ hai, hợp thành @eq:mnct-transformation với $\theta_{A \otimes B}^{-1}$ và với $\theta_A^{-1} \otimes \theta_B^{-1}$.
+Hợp thành của hai phép biến đổi tự nhiên monoidal là monoidal, và nếu mỗi $\theta_A$ là một đẳng cấu, thì $\theta^{-1}$ là monoidal. Với khẳng định thứ nhất, áp dụng @eq:mnct-transformation với phép biến đổi này rồi với phép biến đổi kia. Với khẳng định thứ hai, hợp thành @eq:mnct-transformation với $\theta_{A \otimes B}^{-1}$ và với $\theta_A^{-1} \otimes \theta_B^{-1}$.
 
 ::: example ex:mnct-transformations (Hai phép biến đổi)
 1. Các ánh xạ $X \to P(X)$, $x \mapsto \{x\}$, lập thành một phép biến đổi tự nhiên monoidal từ hàm tử đồng nhất tới hàm tử tập lũy thừa, vì $\{x\} \times \{y\} = \{(x, y)\}$.

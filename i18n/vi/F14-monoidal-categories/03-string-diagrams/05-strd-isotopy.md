@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ta vẽ các đường cong, và các hộp ở độ cao bất kỳ. Một hình vẽ như thế có nghĩa gì trước khi có người cắt nó thành các dải? Joyal và Street trả lời câu hỏi này năm 1991. Tập sách không phụ thuộc vào định lý của họ, vì mỗi hình của nó chỉ một danh sách các tầng.
+Ta vẽ các đường cong, và các hộp ở độ cao bất kỳ. Một hình vẽ như thế có nghĩa gì trước khi có người cắt nó thành các dải? Joyal và Street trả lời câu hỏi này năm 1991. Tập sách không phụ thuộc vào định lý của họ, vì mỗi hình trong tập sách biểu thị một danh sách các tầng.
 
 ::: definition def:strd-progressive (Đồ thị phẳng tiến)
 Cho $y_0 < y_1$ là các số thực. Một **đồ thị phẳng tiến** trong dải $\mathbb{R} \times [y_0, y_1]$ gồm hữu hạn điểm ở bên trong dải, gọi là các *nút*, và hữu hạn đường cong, gọi là các *cạnh*, sao cho
@@ -21,11 +21,11 @@ Theo điều kiện 1, mỗi sợi luôn đi xuống. Tại một nút, các c�
 Một *cách gán nhãn* cho đồ thị bằng một bộ ký hiệu $\Sigma$ đặt một chữ trên mỗi cạnh và một hộp trên mỗi nút. Các chữ của các cạnh đến một nút từ phía trên phải lập thành nguồn của hộp tại đó, và các chữ của các cạnh đi xuống phải lập thành đích của nó. Các chữ trên đường phía trên lập thành nguồn $p$ của đồ thị, và các chữ trên đường phía dưới lập thành đích $q$ của nó. Một *phép biến dạng* là một họ các đồ thị tiến có nhãn trong dải, mỗi $t \in [0, 1]$ một đồ thị, trong đó các nút và các cạnh chuyển động liên tục và các nhãn giữ nguyên. @fig:strd-isotopy cho thấy một phép biến dạng.
 
 ::: figure fig:strd-isotopy {fig=f14-strd-isotopy width=0.95}
-Bên trái và ở giữa: một đồ thị phẳng tiến trước và sau một phép biến dạng. Hộp $g$ chuyển lên trên hộp $f$, và mọi sợi luôn đi xuống. Bên phải: sợi này đi xuống, quay lên, rồi lại đi xuống. Đồ thị này không tiến.
+Bên trái và ở giữa: một đồ thị phẳng tiến trước và sau một phép biến dạng. Hộp $g$ chuyển lên trên hộp $f$, và mọi sợi luôn đi xuống. Bên phải: sợi này đi xuống, quay lên, rồi lại đi xuống. Đồ thị này không phải là đồ thị tiến.
 :::
 
 ::: theorem thm:strd-joyal-street (Joyal và Street 1991)
-Cho $\mathcal{C}$ là một phạm trù monoidal ngặt với một phép gán $X$ của $\Sigma$. Mỗi đồ thị phẳng tiến với một cách gán nhãn bằng $\Sigma$ có một giá trị $p(X) \to q(X)$ trong $\mathcal{C}$. Cắt đồ thị bằng các đường nằm ngang thành các dải, sao cho mỗi dải là một hàng các hộp và các sợi cạnh nhau. Khi đó giá trị là hợp thành các giá trị của các dải, với mỗi cách cắt như thế. Giá trị không thay đổi dưới một phép biến dạng.
+Cho $\mathcal{C}$ là một phạm trù monoidal ngặt với một phép gán $X$ của $\Sigma$. Mỗi đồ thị phẳng tiến với một cách gán nhãn bằng $\Sigma$ có một giá trị $p(X) \to q(X)$ trong $\mathcal{C}$. Cắt đồ thị bằng các đường nằm ngang thành các dải, sao cho mỗi dải là một hàng các hộp và các sợi cạnh nhau. Khi đó giá trị là hợp thành của các giá trị của các dải, với mỗi cách cắt như thế. Giá trị không thay đổi dưới một phép biến dạng.
 :::
 
 Chúng tôi không chứng minh điều này [@joyalstreet1991]. Ý tưởng có ba bước.

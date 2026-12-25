@@ -16,7 +16,7 @@ Phương trình @eq:mnct-cocycle có trước các phạm trù monoidal. Eilenbe
 
 ## Đi tiếp từ đây
 
-Chương 2 chứng minh rằng mỗi biểu đồ gồm các ánh xạ $\alpha$, $\lambda$ và $\rho$ đều giao hoán, và mỗi phạm trù monoidal tương đương với một phạm trù monoidal ngặt. Chương 3 vẽ các cấu xạ thành hình. Trong Chương 5, ta hỏi những phạm trù không gian phân bậc với một đối chu trình nào có một phép bện. Chương 10 dựng lại một nhóm từ phạm trù $\operatorname{Rep}_K(G)$ cùng với hàm tử quên của nó tới $\mathsf{Vect}_K$.
+Chương 2 chứng minh rằng mỗi biểu đồ hình thức gồm các ánh xạ $\alpha$, $\lambda$ và $\rho$ đều giao hoán, và mỗi phạm trù monoidal tương đương với một phạm trù monoidal ngặt. Chương 3 vẽ các cấu xạ thành hình. Trong Chương 5, ta hỏi những phạm trù không gian phân bậc với một đối chu trình nào có một phép bện. Chương 10 dựng lại một nhóm từ phạm trù $\operatorname{Rep}_K(G)$ cùng với hàm tử quên của nó tới $\mathsf{Vect}_K$.
 
 A10 có một chương về đối đồng điều của nhóm, và tính các nhóm này cho các nhóm cyclic ở mọi bậc. Ở bậc $3$, kết quả khớp với @exr:mnct-cyclic-classes.
 

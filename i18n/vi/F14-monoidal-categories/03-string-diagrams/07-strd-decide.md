@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho hai biểu đồ có tầng, một máy tính có thể nói chúng có phải là cùng một hình không?
+Cho hai biểu đồ có tầng, máy tính có thể cho biết chúng có phải là cùng một hình không?
 
 ::: proposition prop:strd-decidable (Lớp của một biểu đồ là hữu hạn)
 Cho $d \colon p \to q$ là một biểu đồ có $n$ tầng trên một bộ ký hiệu $\Sigma$.
@@ -18,11 +18,11 @@ Cho $d \colon p \to q$ là một biểu đồ có $n$ tầng trên một bộ k�
 ::: proof
 *Phần 1.* Một bước giữ nguyên từ nguồn, số tầng, và số lần xuất hiện của mỗi hộp. Vậy một biểu đồ $e \sim d$ là một danh sách gồm cùng những hộp đó theo một thứ tự nào đó, với một từ $u$ ở bên trái mỗi hộp. Cho $L$ là độ dài của $p$ cộng với các độ dài của mọi $t(f)$ cho $n$ tầng của $d$. Mỗi từ giữa hai tầng của $e$ có nhiều nhất $L$ chữ. Nếu ta biết từ ở trên một tầng, hộp $f$ của nó và độ dài của $u$, thì ta biết tầng đó và từ ở dưới nó. Vậy $p$, thứ tự của các hộp và $n$ độ dài xác định $e$. Có nhiều nhất $n! \, (L + 1)^n$ biểu đồ như thế. Xuất phát từ $d$, ta liệt kê mọi biểu đồ mà các bước tới được, cho đến khi không có biểu đồ mới nào xuất hiện. Khi đó $e \sim d$ khi và chỉ khi $e$ có trong danh sách.
 
-*Phần 2.* Một *cách trộn* là một thứ tự của mọi hộp $f_{i, j}$ trong đó các hộp của mỗi cột giữ thứ tự của chúng. Một cách trộn cho một biểu đồ có nguồn của $d$. Khi hộp tiếp theo của cột $i$ tới, từ $u$ ở bên trái nó gồm các từ hiện tại của các cột $1, \dots, i - 1$. Số cách trộn là số trong khẳng định, vì một cách trộn là một cách chọn các chỗ của mỗi cột trong số mọi chỗ.
+*Phần 2.* Một *cách trộn* là một thứ tự của mọi hộp $f_{i, j}$ trong đó các hộp của mỗi cột giữ thứ tự của chúng. Một cách trộn cho một biểu đồ có cùng nguồn với $d$. Khi tới lượt hộp tiếp theo của cột $i$, từ $u$ ở bên trái nó gồm các từ hiện tại của các cột $1, \dots, i - 1$. Số cách trộn là số trong khẳng định, vì một cách trộn là một cách chọn các chỗ của mỗi cột trong số mọi chỗ.
 
 Các cách trộn khác nhau cho các biểu đồ khác nhau. Các từ hiện tại của mọi cột đều không rỗng, theo giả thiết. Vậy độ dài của các từ $u$ cho các cột $1, \dots, k$ tăng ngặt theo $i$, và độ dài của $u$ cho biết cột của hộp tiếp theo.
 
-Tập hợp các cách trộn đóng dưới các bước. Cho $(u, f, y)$ và $(x, g, w)$ là hai tầng kề nhau của một cách trộn. Nếu $f$ và $g$ thuộc cùng một cột, thì $u = x$. Một bước đòi hỏi $u \, t(f)$ là phần đầu của $x$ hoặc $x \, s(g)$ là phần đầu của $u$. Điều này không thể xảy ra, vì $t(f)$ và $s(g)$ không rỗng. Nếu $f$ thuộc một cột ở bên trái cột của $g$, thì $x$ dài hơn $u$, nên chỉ dạng thứ nhất của @eq:strd-move áp dụng được. Bước này hoán đổi hai hộp, và thứ tự mới là một cách trộn. Trường hợp $f$ ở bên phải cũng như vậy, với dạng thứ hai.
+Tập hợp các cách trộn đóng đối với các bước hoán đổi. Cho $(u, f, y)$ và $(x, g, w)$ là hai tầng kề nhau của một cách trộn. Nếu $f$ và $g$ thuộc cùng một cột, thì $u = x$. Một bước đòi hỏi $u \, t(f)$ là phần đầu của $x$ hoặc $x \, s(g)$ là phần đầu của $u$. Điều này không thể xảy ra, vì $t(f)$ và $s(g)$ không rỗng. Nếu $f$ thuộc một cột ở bên trái cột của $g$, thì $x$ dài hơn $u$, nên chỉ dạng thứ nhất của @eq:strd-move áp dụng được. Bước này hoán đổi hai hộp, và thứ tự mới là một cách trộn. Trường hợp $f$ ở bên phải cũng như vậy, với dạng thứ hai.
 
 Cuối cùng, ta tới được mọi cách trộn. Nếu một cách trộn không phải là danh sách có mọi hộp của cột 1 trước, rồi các hộp của cột 2, và cứ thế tiếp tục, thì có hai hộp kề nhau đứng sai thứ tự. Chúng thuộc các cột khác nhau, nên một bước hoán đổi chúng. Sau hữu hạn bước, ta tới danh sách của $d$.
 :::
@@ -35,7 +35,7 @@ Giả thiết trong phần 2 là cần thiết. Theo @ex:strd-cup, biểu đồ 
 Đầu vào: một biểu đồ $d$. Đầu ra: mọi biểu đồ tương đương với $d$.
 
 1. Đặt $d$ vào một danh sách.
-2. Lấy biểu đồ tiếp theo trong danh sách, và lập mọi biểu đồ mà một bước hoán đổi cho. Thêm những biểu đồ mới vào danh sách.
+2. Lấy biểu đồ tiếp theo trong danh sách, và lập mọi biểu đồ có được từ nó bằng một bước hoán đổi. Thêm những biểu đồ mới vào danh sách.
 3. Lặp lại bước 2 cho đến khi biểu đồ cuối cùng của danh sách đã được dùng.
 :::
 

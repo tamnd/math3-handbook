@@ -19,7 +19,7 @@ Cho $f \colon a \to b \, b$, $g \colon b \to ()$ và $h \colon b \to a$. Với m
 :::
 
 ::: exercise exr:strd-orders {level=1}
-1. Hai cột có 2 và 3 hộp, mỗi hộp có một sợi ở trên và một sợi ở dưới. Có bao nhiêu biểu đồ có tầng thuộc về hình này? Liệt kê chúng thành các từ gồm các chữ L và R, chỉ trái và phải.
+1. Hai cột có 2 và 3 hộp, mỗi hộp có một sợi ở trên và một sợi ở dưới. Có bao nhiêu biểu đồ có tầng thuộc về hình này? Liệt kê chúng thành các từ gồm các chữ L và R, ứng với trái và phải.
 2. Ba cột có 1, 1 và 2 hộp cùng loại đó. Bây giờ có bao nhiêu biểu đồ?
 :::
 
@@ -52,8 +52,8 @@ Cho $\Sigma$ có một chữ $a$ và một hộp $i \colon () \to a$. Viết $a^
 
 ::: exercise exr:strd-discrete {level=2}
 1. Cho $\Sigma$ có một chữ và không có hộp nào. Chứng minh rằng $\mathcal{D}(\Sigma)$ chỉ có các cấu xạ đồng nhất. Nó là vị nhóm nào?
-2. Chứng minh rằng với mỗi bộ ký hiệu, mọi đẳng cấu của $\mathcal{D}(\Sigma)$ là một cấu xạ đồng nhất.
-3. Cho một bộ ký hiệu $\Sigma$ và các quy tắc $R$ sao cho $\mathcal{D}(\Sigma \mid R)$ có một đẳng cấu giữa hai vật khác nhau.
+2. Chứng minh rằng với mỗi bộ ký hiệu, mọi đẳng cấu của $\mathcal{D}(\Sigma)$ đều là cấu xạ đồng nhất.
+3. Nêu một bộ ký hiệu $\Sigma$ và các quy tắc $R$ sao cho $\mathcal{D}(\Sigma \mid R)$ có một đẳng cấu giữa hai vật khác nhau.
 :::
 
 ::: exercise exr:strd-mirror {level=2}
@@ -69,7 +69,7 @@ Cho $(F, \varphi, \varphi_0) \colon \mathcal{C} \to \mathcal{C}'$ là một hàm
 
 1. Định nghĩa $(FX)_f$ cho một hộp $f$, sao cho $FX$ là một phép gán trong $\mathcal{C}'$.
 2. Chứng minh rằng $\varphi_w \circ d_{v, w}(FX) = F(d_{v, w}(X)) \circ \varphi_v$ với mỗi biểu đồ $d$.
-3. Suy ra: một đẳng thức giữa hai biểu đồ đúng cho $X$ thì đúng cho $FX$.
+3. Suy ra: nếu một đẳng thức giữa hai biểu đồ đúng cho $X$, thì nó đúng cho $FX$.
 :::
 
 ::: exercise exr:strd-composite {level=2}

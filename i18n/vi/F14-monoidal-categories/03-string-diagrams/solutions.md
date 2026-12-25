@@ -71,18 +71,18 @@ $m \circ (m \otimes 1)$ có các tầng $((), m, a)$, $((), m, ())$. Công thứ
 
 ::: solution exr:strd-subsets
 1. Trong @eq:strd-move, ta có $s(f) = s(g) = ()$ và $t(f) = t(g) = a$. Với $u = a^j$ và $v = a^l$, các số $(j, j + 1 + l)$ được thay bằng $(j + l, j)$. Vậy quy tắc là $(j, j') \leftrightarrow (j' - 1, j)$ với $j' > j$.
-2. Nếu hai số kề nhau $(x, y)$ có $x \ge y$, thì quy tắc thay chúng bằng $(y, x + 1)$, và hai số này tăng. Tổng của mọi số tăng thêm 1. Các số nhiều nhất là $n - 1$, nên tổng bị chặn, và quá trình kết thúc. Ở cuối, mọi cặp số kề nhau đều tăng.
+2. Nếu hai số kề nhau $(x, y)$ có $x \ge y$, thì quy tắc thay chúng bằng $(y, x + 1)$, và hai số này tăng. Tổng của mọi số tăng thêm 1. Các số nhiều nhất là $n - 1$, nên tổng bị chặn, và quá trình kết thúc. Khi kết thúc, mọi cặp số kề nhau đều tăng.
 3. Các biểu đồ $a^m \to a^n$ có các số tăng $j_1 < \dots < j_{n - m}$ ứng với các tập con của $\{0, \dots, n - 1\}$ có $n - m$ phần tử. Mỗi hộp sau đứng ở bên phải các hộp trước, nên $j_1, \dots, j_{n - m}$ là các chỗ của các sợi mới trong đích, đếm từ 0. Mỗi tập con đều xuất hiện: ta có $j_i \le n - 1 - (n - m - i) = m + i - 1$, và đây là số sợi ở trên tầng $i$. Vậy có nhiều nhất $\binom{n}{n - m} = \binom{n}{m}$ lớp. Hai tập con khác nhau cho hai lớp khác nhau. Để thấy điều đó, lấy phạm trù có các vật $0, 1, 2, \dots$ và các ánh xạ tăng ngặt $\{1, \dots, m\} \to \{1, \dots, n\}$ làm cấu xạ, với tích là đặt các ánh xạ cạnh nhau. Nó là ngặt. Phép gán $X_a = 1$, với $X_i$ là ánh xạ rỗng $\emptyset \to \{1\}$, gửi một biểu đồ tới ánh xạ có ảnh là tập hợp các sợi cũ. Đó là phần bù của tập con, nếu ta đếm các chỗ từ 1.
 :::
 
 ::: solution exr:strd-discrete
 1. Không có hộp thì không có tầng, nên mỗi biểu đồ là một $1_p$ nào đó. Các vật là các từ $a^n$, và $\mathcal{D}(\Sigma)$ là vị nhóm $(\mathbb{N}, +)$ xem như một phạm trù monoidal chỉ có các cấu xạ đồng nhất.
-2. Một bước hoán đổi giữ nguyên số tầng, nên số này được định nghĩa cho một lớp, và các số cộng lại khi hợp thành. Nếu $e \circ d \sim 1_p$, thì các số của $d$ và $e$ có tổng 0. Vậy cả hai không có tầng nào, và $d$ là một cấu xạ đồng nhất.
+2. Một bước hoán đổi giữ nguyên số tầng, nên số này được xác định cho mỗi lớp, và các số cộng lại khi hợp thành. Nếu $e \circ d \sim 1_p$, thì các số của $d$ và $e$ có tổng 0. Vậy cả hai không có tầng nào, và $d$ là một cấu xạ đồng nhất.
 3. Lấy các chữ $a$ và $b$, các hộp $f \colon a \to b$ và $g \colon b \to a$, và các quy tắc $g \circ f = 1_a$ và $f \circ g = 1_b$.
 :::
 
 ::: solution exr:strd-mirror
-1. Ảnh gương của luật kết hợp là cũng luật ấy với hai vế đổi chỗ. Hai quy tắc đơn vị đổi chỗ cho nhau.
+1. Ảnh gương của luật kết hợp vẫn là luật ấy với hai vế đổi chỗ cho nhau. Hai quy tắc đơn vị đổi chỗ cho nhau.
 2. Theo quy tắc đơn vị và quy tắc cho $z$, ta có $z = z \circ m \circ (i \otimes 1) = m \circ (z \otimes 1) \circ (i \otimes 1) = m \circ (z i \otimes 1)$. Ảnh gương nói: nếu $m \circ (1 \otimes z) = z \circ m$, thì $z = m \circ (1 \otimes z i)$.
 3. Với một đối vị nhóm có $\delta \colon a \to a \, a$ và $e \colon a \to ()$: nếu $(z \otimes 1) \circ \delta = \delta \circ z$, thì $z = (e z \otimes 1) \circ \delta$.
 :::
@@ -106,7 +106,7 @@ Gói Go `strings` trong thư mục `examples/F14/strings` có chương trình n�
 :::
 
 ::: solution exr:strd-lean
-Bổ đề `whisker_exchange` là bước hoán đổi. Phần còn lại là quy tắc rằng phép thêm một sợi ở bên cạnh (whiskering) tương thích với hợp thành.
+Bổ đề `whisker_exchange` là bước hoán đổi. Phần còn lại là quy tắc nói rằng phép thêm một sợi ở bên cạnh (whiskering) tương thích với hợp thành.
 
 ```lean
 example {C : Type*} [Category C] [MonoidalCategory C] {A B D A' B' D' : C}
@@ -141,7 +141,7 @@ Số cách viết $k = k_1 + \dots + k_n$ với $k_i \ge 1$ là $\binom{k - 1}{n
 
 ::: solution exr:strd-cancel
 1. Mỗi tầng của $d \cdot a$ có dạng $(u, f, v \, a)$, trong đó chữ cuối cùng thuộc về sợi mà ta đã thêm. Ta chứng minh rằng một bước hoán đổi giữ dạng này. Trong cặp thứ nhất của @eq:strd-move, tầng thứ hai là $(u \, t(f) \, v, g, w)$, nên $w = w' a$. Khi đó các tầng của cặp thứ hai có các từ $w' a$ và $v \, t(g) \, w' a$ ở bên phải, và chúng cũng có dạng ấy. Chiều kia cũng như vậy. Nếu ta bỏ chữ $a$ cuối cùng khỏi mọi tầng, thì bước ấy trở thành bước với các từ $u, v, w'$. Vậy một dãy các bước từ $d \cdot a$ tới $e \cdot a$ cho một dãy các bước từ $d$ tới $e$.
-2. Lấy $\mathsf{Set}$ với $\times$ và $A = \emptyset$. Với hai ánh xạ khác nhau $h, k \colon Y \to Z$, cả $h \times 1_\emptyset$ lẫn $k \times 1_\emptyset$ là ánh xạ rỗng.
+2. Lấy $\mathsf{Set}$ với $\times$ và $A = \emptyset$. Với hai ánh xạ khác nhau $h, k \colon Y \to Z$, cả $h \times 1_\emptyset$ lẫn $k \times 1_\emptyset$ đều là ánh xạ rỗng.
 :::
 
 ::: hint exr:strd-normal-form

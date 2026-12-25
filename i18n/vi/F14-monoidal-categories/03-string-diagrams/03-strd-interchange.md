@@ -21,7 +21,7 @@ Cả hai cặp đều dẫn từ $u \, s(f) \, v \, s(g) \, w$ tới $u \, t(f) 
 ::: example ex:strd-cup (Một hộp không có sợi ở dưới)
 Lấy $f \colon a \to ()$ và $g \colon () \to b$, và biểu đồ $a \to b$ với các tầng $((), f, ())$, $((), g, ())$. Từ ở giữa hai tầng là từ rỗng. Cặp này có dạng thứ nhất trong @eq:strd-move với $u = v = w = ()$. Bước này cho $(a, g, ())$, $((), f, b)$, với $g$ ở bên phải sợi $a$.
 
-Cũng cặp đó có cả dạng thứ hai, với $g$ là hộp bên trái và $f$ là hộp bên phải. Bước này cho $((), g, a)$, $(b, f, ())$, với $g$ ở bên trái $a$. Không có bước nào khác, nên lớp có ba biểu đồ. Chúng là ba công thức của @eq:strd-three-orders.
+Cặp này cũng có dạng thứ hai, với $g$ là hộp bên trái và $f$ là hộp bên phải. Bước này cho $((), g, a)$, $(b, f, ())$, với $g$ ở bên trái $a$. Không có bước nào khác, nên lớp có ba biểu đồ. Chúng là ba công thức của @eq:strd-three-orders.
 :::
 
 ## Hoán đổi hai biểu đồ
@@ -71,9 +71,9 @@ Ta kiểm tra rằng mọi phép toán tương thích với bước hoán đổi
 $$ (d' \otimes e') \circ (d \otimes e) = (p'' \cdot e') \circ (d' \cdot q') \circ (p' \cdot e) \circ (d \cdot q) \sim (p'' \cdot e') \circ (p'' \cdot e) \circ (d' \cdot q) \circ (d \cdot q) , $$
 theo @lem:strd-exchange cho $d'$ và $e$. Biểu đồ cuối cùng là $(p'' \cdot (e' \circ e)) \circ ((d' \circ d) \cdot q) = (d' \circ d) \otimes (e' \circ e)$. Vậy $\otimes$ là một hàm tử.
 
-*Tính ngặt.* Trên các từ, $(p \, q) \, r = p \, (q \, r)$ và $() \, p = p = p \, ()$. Cho $h \colon r \to r'$ là biểu đồ thứ ba. Khi đó $(d \otimes e) \otimes h$ và $d \otimes (e \otimes h)$ đều là danh sách $(p' \, q' \cdot h) \circ (p' \cdot e \cdot r) \circ (d \cdot q \, r)$, và $1_{()} \otimes d = d = d \otimes 1_{()}$ như các danh sách. Vậy các ánh xạ đồng nhất là các ánh xạ tự nhiên ở chỗ của $\alpha$, $\lambda$ và $\rho$, và ngũ giác và tam giác giao hoán. Điều này chứng minh phần 1.
+*Tính ngặt.* Trên các từ, $(p \, q) \, r = p \, (q \, r)$ và $() \, p = p = p \, ()$. Cho $h \colon r \to r'$ là biểu đồ thứ ba. Khi đó $(d \otimes e) \otimes h$ và $d \otimes (e \otimes h)$ đều là danh sách $(p' \, q' \cdot h) \circ (p' \cdot e \cdot r) \circ (d \cdot q \, r)$, và $1_{()} \otimes d = d = d \otimes 1_{()}$ khi xem chúng là các danh sách. Vậy các ánh xạ đồng nhất là những ánh xạ tự nhiên đóng vai trò của $\alpha$, $\lambda$ và $\rho$, và ngũ giác và tam giác giao hoán. Điều này chứng minh phần 1.
 
-*Sự tồn tại.* Gửi một từ $p$ tới $p(X)$, một tầng $(u, f, v)$ tới cấu xạ $1_{u(X)} \otimes X_f \otimes 1_{v(X)}$, một biểu đồ tới hợp thành các giá trị của các tầng của nó, và $1_p$ tới cấu xạ đồng nhất. Viết $1_u$ cho $1_{u(X)}$. Theo luật hoán đổi trong $\mathcal{C}$, cả hai cặp của @eq:strd-move có giá trị
+*Sự tồn tại.* Gửi một từ $p$ tới $p(X)$, một tầng $(u, f, v)$ tới cấu xạ $1_{u(X)} \otimes X_f \otimes 1_{v(X)}$, một biểu đồ tới hợp thành của các giá trị của các tầng của nó, và $1_p$ tới cấu xạ đồng nhất. Viết $1_u$ cho $1_{u(X)}$. Theo luật hoán đổi trong $\mathcal{C}$, cả hai cặp của @eq:strd-move có giá trị
 $$ 1_u \otimes X_f \otimes 1_v \otimes X_g \otimes 1_w . $$ {#eq:strd-both}
 Luật này đúng cho mọi vật, nên nó bao gồm trường hợp một nguồn hoặc một đích là $I$. Vậy các biểu đồ tương đương có cùng giá trị, và ta được một hàm tử $D \colon \mathcal{D}(\Sigma) \to \mathcal{C}$. Theo định nghĩa, $D(p \otimes q) = D(p) \otimes D(q)$. Vì $1_x \otimes (-) \otimes 1_y$ là một hàm tử, $D(x \cdot d \cdot y) = 1_x \otimes D(d) \otimes 1_y$. Vậy
 $$ D(d \otimes e) = \bigl( 1_{p'} \otimes D(e) \bigr) \circ \bigl( D(d) \otimes 1_q \bigr) = D(d) \otimes D(e) , $$
@@ -87,7 +87,7 @@ Ta viết $d(X)$ cho giá trị $D(d)$ của một biểu đồ, như trong ký 
 Định lý này là lý do của cách chọn bước hoán đổi. Nếu cho phép ít hoán đổi hơn, chẳng hạn bỏ những hoán đổi có từ ở giữa $v$ là rỗng, thì tích $\otimes$ không là hàm tử. Nếu cho phép nhiều hơn, thì một phép gán nào đó có hai giá trị cho một lớp.
 
 ::: check chk:strd-interchange
-1. Lấy $f \colon a \to a$ và $g \colon b \to b$. Viết hai biểu đồ $a \, b \to a \, b$ trong đó mỗi hộp xuất hiện một lần, và cho các từ $u, v, w$ của bước giữa chúng.
+1. Lấy $f \colon a \to a$ và $g \colon b \to b$. Viết hai biểu đồ $a \, b \to a \, b$ trong đó mỗi hộp xuất hiện một lần, và nêu các từ $u, v, w$ của bước hoán đổi giữa chúng.
 2. Các tầng $((), g, a)$ và $(b, f, ())$ của @ex:strd-cup có hoán đổi được theo hai cách không?
 3. Các tầng của $(p' \cdot e) \circ (d \cdot q)$ gồm 4 tầng của $d$ và 5 tầng của $e$. Chứng minh của @lem:strd-exchange dùng bao nhiêu bước?
 :::

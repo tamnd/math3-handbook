@@ -11,8 +11,8 @@ reviewed_by: ""
 - Các biểu đồ, xét sai khác bước hoán đổi, là phạm trù monoidal ngặt tự do trên bộ ký hiệu (@thm:strd-free).
 - Trong mỗi phạm trù monoidal, một biểu đồ có đúng một giá trị cho mỗi cách chọn dấu ngoặc ở nguồn và ở đích (@thm:strd-value).
 - Các đẳng thức giữa các hình là đúng trong mỗi phạm trù monoidal (@cor:strd-sound), và bước hoán đổi tìm được mọi đẳng thức đúng trong tất cả các phạm trù ấy (@cor:strd-complete).
-- Giá trị của một đồ thị phẳng tiến không thay đổi dưới một phép biến dạng (@thm:strd-joyal-street, chỉ phát biểu).
-- Các hộp và các đẳng thức trình bày một phạm trù monoidal ngặt (@prop:strd-presentation). Một vô hướng đi qua mỗi hộp, nhưng không đi qua mọi sợi.
+- Giá trị của một đồ thị phẳng tiến không thay đổi dưới một phép biến dạng (@thm:strd-joyal-street, chỉ phát biểu, không chứng minh).
+- Các hộp và các đẳng thức trình bày một phạm trù monoidal ngặt (@prop:strd-presentation). Một vô hướng đi qua được mọi hộp, nhưng không phải sợi nào nó cũng đi qua được.
 - Lớp của một biểu đồ là hữu hạn, nên sự bằng nhau là quyết định được (@prop:strd-decidable). Với $a \to ()$ ở trên $() \to b$, lớp có 3 biểu đồ.
 - Với các hàm tử, các miền là các phạm trù. Một phép liên hợp là một cặp sợi uốn cong kéo thẳng được (@prop:strd-adjunction), và các luật đơn tử của nó là một bước hoán đổi và hai zigzag.
 
@@ -29,5 +29,5 @@ reviewed_by: ""
 | $X_a$, $X_f$ | vật của $a$ và cấu xạ của $f$ trong một phép gán $X$ | @sec:strd-interchange |
 | $d(X)$ | giá trị của biểu đồ $d$ cho một phép gán $X$ | @sec:strd-value |
 | $d_{v, w}(X)$ | giá trị của $d$ đi từ $v$ tới $w$, là hai từ có dấu ngoặc | @sec:strd-value |
-| $\sim_R$ | quan hệ giữa các biểu đồ khác nhau các bước hoán đổi và các đẳng thức trong $R$ | @sec:strd-calculus |
+| $\sim_R$ | quan hệ giữa các biểu đồ chỉ khác nhau bởi các bước hoán đổi và các đẳng thức trong $R$ | @sec:strd-calculus |
 | $\mathcal{D}(\Sigma \mid R)$ | phạm trù monoidal ngặt của các biểu đồ với các đẳng thức $R$ | @sec:strd-calculus |

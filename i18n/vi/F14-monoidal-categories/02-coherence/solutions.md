@@ -159,7 +159,7 @@ Chứng minh thứ nhất không cho bạn biết nó dùng những tiên đề 
 :::
 
 ::: solution exr:mlch-termination
-1. Cho $m(w)$ là tổng sau: với mỗi tích $u \otimes v$ trong $w$, ta cộng số chữ của $u$, trong đó mỗi $I$ cũng được tính là một chữ. Một bước cho phép kết hợp làm $m$ giảm đi số chữ của $x$, như trong @prop:mlch-routes. Bước $I \otimes x \to x$ bỏ một tích có nhân tử trái gồm một chữ. Bước $x \otimes I \to x$ bỏ một tích có nhân tử trái $x$. Cả hai bớt đi một chữ, nên các nhân tử trái của các tích bao quanh phần này không lớn lên. Vậy $m$ giảm ít nhất $1$ trong mỗi trường hợp.
+1. Cho $m(w)$ là tổng sau: với mỗi tích $u \otimes v$ trong $w$, ta cộng số chữ của $u$, trong đó mỗi $I$ cũng được tính là một chữ. Một bước dùng phép kết hợp làm $m$ giảm đi số chữ của $x$, như trong @prop:mlch-routes. Bước $I \otimes x \to x$ bỏ một tích có nhân tử trái gồm một chữ. Bước $x \otimes I \to x$ bỏ một tích có nhân tử trái $x$. Cả hai bớt đi một chữ, nên các nhân tử trái của các tích bao quanh phần này không lớn lên. Vậy $m$ giảm ít nhất $1$ trong mỗi trường hợp.
 2. Ta dùng quy nạp theo số chữ. Một từ có một chữ là $s = r(s)$ hoặc $I = r(())$. Cho $w = u \otimes v$ là một từ mà không có bước nào bắt đầu ở đó. Khi đó $u$ không phải là một tích, vì loại bước thứ nhất, và $u \neq I$, vì loại bước thứ hai. Vậy $u = s$ là một chữ của $S$. Không có bước nào bắt đầu ở $v$, nên $v = r(p)$ với một $p$ nào đó. Nếu $p = ()$, thì $v = I$, và loại bước thứ ba làm được. Vậy $p \neq ()$ và $w = s \otimes r(p) = r(s \, p)$.
 3. Vì $m \ge 0$, có nhiều nhất $m(v)$ bước, và dãy bước kết thúc ở một từ $w$ mà không có bước nào bắt đầu ở đó. Theo phần 2, $w = r(p)$ với một $p$ nào đó. Các bước không thay đổi dãy chữ, nên $p = \bar w = \bar v$.
 :::
