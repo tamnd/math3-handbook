@@ -54,4 +54,4 @@ def concave(c):
     c.label((0.76, 1.02), r"H(\lambda p + (1 - \lambda) q)", pos="center")
     c.segment((0.8, 1.12), (0.82, mixed(0.82) - 0.02), color="muted", width=0.4)
     c.label((0.25, 0.4), r"\lambda H(p) + (1 - \lambda) H(q)", pos="center")
-    c.label((0.86, 1.62), r"\text{} + h(\lambda)", pos="center")
+    c.label((0.86, 1.62), r"{} + h(\lambda)", pos="center")
