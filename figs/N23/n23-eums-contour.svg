@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.67pt" height="133.27pt" viewBox="0 0 324.67 133.27">
-<!-- figure n23-eums-contour from figs/N23/n23-eums-contour.py, function contour; no label -->
-<metadata id="m3-figure">{"name": "n23-eums-contour", "source": "figs/N23/n23-eums-contour.py", "function": "contour", "labels": [], "sha256": "1a9981f269be5884f6cf1a7acf69264633c2ef75fb7bd57ad8e15dffc939bf86", "alt": "The real axis with dots at the nodes. Two dashed horizontal lines are at the heights a and -a. Between them a rectangle with arrows against the clock has its horizontal sides at the heights b and -b. It contains seven nodes, and each vertical side crosses the axis in the middle between two nodes."}</metadata>
+<!-- figure n23-eums-contour from figs/N23/n23-eums-contour.py, function contour; fig:eums-contour -->
+<metadata id="m3-figure">{"name": "n23-eums-contour", "source": "figs/N23/n23-eums-contour.py", "function": "contour", "labels": ["fig:eums-contour"], "sha256": "1a9981f269be5884f6cf1a7acf69264633c2ef75fb7bd57ad8e15dffc939bf86", "alt": "The real axis with dots at the nodes. Two dashed horizontal lines are at the heights a and -a. Between them a rectangle with arrows against the clock has its horizontal sides at the heights b and -b. It contains seven nodes, and each vertical side crosses the axis in the middle between two nodes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

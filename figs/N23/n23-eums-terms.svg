@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.12pt" height="186.02pt" viewBox="0 0 307.12 186.02">
-<!-- figure n23-eums-terms from figs/N23/n23-eums-terms.py, function terms; no label -->
-<metadata id="m3-figure">{"name": "n23-eums-terms", "source": "figs/N23/n23-eums-terms.py", "function": "terms", "labels": [], "sha256": "35bc268c13d13447bda689c0f3adeed91a5de6e8bfb5c5f18332c86f91c3f045", "alt": "Three rows of dots show the logarithm of the size of the terms for j from 1 to 40. For x = 1 the terms are least at j = 4, near -3, and then grow quickly. For x = 3 they fall to about -9 at j = 10 and grow again. For x = 10 they fall to about -28 at j = 32, and after this they begin to grow slowly. A circle marks each least term."}</metadata>
+<!-- figure n23-eums-terms from figs/N23/n23-eums-terms.py, function terms; fig:eums-terms -->
+<metadata id="m3-figure">{"name": "n23-eums-terms", "source": "figs/N23/n23-eums-terms.py", "function": "terms", "labels": ["fig:eums-terms"], "sha256": "35bc268c13d13447bda689c0f3adeed91a5de6e8bfb5c5f18332c86f91c3f045", "alt": "Three rows of dots show the logarithm of the size of the terms for j from 1 to 40. For x = 1 the terms are least at j = 4, near -3, and then grow quickly. For x = 3 they fall to about -9 at j = 10 and grow again. For x = 10 they fall to about -28 at j = 32, and after this they begin to grow slowly. A circle marks each least term."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

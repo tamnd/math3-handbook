@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.97pt" height="172.37pt" viewBox="0 0 374.97 172.37">
-<!-- figure n23-eums-zeta from figs/N23/n23-eums-zeta.py, function picture; no label -->
-<metadata id="m3-figure">{"name": "n23-eums-zeta", "source": "figs/N23/n23-eums-zeta.py", "function": "picture", "labels": [], "sha256": "8c6029b033adcb9f643645527f9c55ae95806e82f75a577d70a04e038a99460e", "alt": "The solid curve |zeta(1/2 + it)| for t from 0 to 30 starts near 1.46, falls to about 0.5 and makes growing waves with zeros at 14.13, 21.02 and 25.01. The dashed curve for N = 2 follows it to about t = 11 and then climbs out of the picture. The curve for N = 4 with dashes and dots follows it to about t = 23. Its last wave comes too late and is too high. The dotted curve for N = 6 lies almost on the solid one."}</metadata>
+<!-- figure n23-eums-zeta from figs/N23/n23-eums-zeta.py, function picture; fig:eums-zeta -->
+<metadata id="m3-figure">{"name": "n23-eums-zeta", "source": "figs/N23/n23-eums-zeta.py", "function": "picture", "labels": ["fig:eums-zeta"], "sha256": "8c6029b033adcb9f643645527f9c55ae95806e82f75a577d70a04e038a99460e", "alt": "The solid curve |zeta(1/2 + it)| for t from 0 to 30 starts near 1.46, falls to about 0.5 and makes growing waves with zeros at 14.13, 21.02 and 25.01. The dashed curve for N = 2 follows it to about t = 11 and then climbs out of the picture. The curve for N = 4 with dashes and dots follows it to about t = 23. Its last wave comes too late and is too high. The dotted curve for N = 6 lies almost on the solid one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

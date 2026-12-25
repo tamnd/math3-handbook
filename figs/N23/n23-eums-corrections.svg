@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.91pt" height="171.64pt" viewBox="0 0 302.91 171.64">
-<!-- figure n23-eums-corrections from figs/N23/n23-eums-corrections.py, function corrections; no label -->
-<metadata id="m3-figure">{"name": "n23-eums-corrections", "source": "figs/N23/n23-eums-corrections.py", "function": "corrections", "labels": [], "sha256": "9a15ac5724b26a491ae53e591d15c9d6fe06b6f5061249dbb6e0dd2ddc897379", "alt": "The logarithm of the error against the number m of corrections, for m from 0 to 16. The dots for N = 10 fall all the way from about -4 to about -23, more slowly at the end. The circles for N = 3 start near -2, fall to their lowest place near -7.6 at m = 9, and rise again to about -5.7 at m = 16."}</metadata>
+<!-- figure n23-eums-corrections from figs/N23/n23-eums-corrections.py, function corrections; fig:eums-corrections -->
+<metadata id="m3-figure">{"name": "n23-eums-corrections", "source": "figs/N23/n23-eums-corrections.py", "function": "corrections", "labels": ["fig:eums-corrections"], "sha256": "9a15ac5724b26a491ae53e591d15c9d6fe06b6f5061249dbb6e0dd2ddc897379", "alt": "The logarithm of the error against the number m of corrections, for m from 0 to 16. The dots for N = 10 fall all the way from about -4 to about -23, more slowly at the end. The circles for N = 3 start near -2, fall to their lowest place near -7.6 at m = 9, and rise again to about -5.7 at m = 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.26pt" height="122.37pt" viewBox="0 0 371.26 122.37">
-<!-- figure n23-eums-periodic from figs/N23/n23-eums-periodic.py, function periodic; no label -->
-<metadata id="m3-figure">{"name": "n23-eums-periodic", "source": "figs/N23/n23-eums-periodic.py", "function": "periodic", "labels": [], "sha256": "b85ce325bea7f346df5ca1afe718d6c9d1ed0f0b3d470cc3cad85903dbeb8efd", "alt": "Three pictures on the interval from -1 to 3. The first one is a sawtooth: on each unit interval a line climbs from -1/2 to 1/2, and dots at the lower ends mark the values at the integers. The second one is a chain of parabolas that meet in corners at the height 1/6. The third one is a smooth wave that is 0 at the integers and in the middle between them."}</metadata>
+<!-- figure n23-eums-periodic from figs/N23/n23-eums-periodic.py, function periodic; fig:eums-periodic -->
+<metadata id="m3-figure">{"name": "n23-eums-periodic", "source": "figs/N23/n23-eums-periodic.py", "function": "periodic", "labels": ["fig:eums-periodic"], "sha256": "b85ce325bea7f346df5ca1afe718d6c9d1ed0f0b3d470cc3cad85903dbeb8efd", "alt": "Three pictures on the interval from -1 to 3. The first one is a sawtooth: on each unit interval a line climbs from -1/2 to 1/2, and dots at the lower ends mark the values at the integers. The second one is a chain of parabolas that meet in corners at the height 1/6. The third one is a smooth wave that is 0 at the integers and in the middle between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

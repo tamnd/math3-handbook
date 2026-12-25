@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.17pt" height="193.11pt" viewBox="0 0 249.17 193.11">
-<!-- figure n23-eums-bernoulli from figs/N23/n23-eums-bernoulli.py, function bernoulli; no label -->
-<metadata id="m3-figure">{"name": "n23-eums-bernoulli", "source": "figs/N23/n23-eums-bernoulli.py", "function": "bernoulli", "labels": [], "sha256": "2ffe6d914d2cc67b83819ddc500fef68e1ca1058e31bb65a43706a66d272c414", "alt": "Four curves on the interval from 0 to 1. B_1 is a straight line from -1/2 to 1/2. B_2 is a parabola with the value 1/6 at both ends and its lowest point -1/12 in the middle. B_3 is a small wave that is 0 at 0, 1/2 and 1. B_4 is a flat arch with the value -1/30 at both ends and 7/240 in the middle."}</metadata>
+<!-- figure n23-eums-bernoulli from figs/N23/n23-eums-bernoulli.py, function bernoulli; fig:eums-bernoulli -->
+<metadata id="m3-figure">{"name": "n23-eums-bernoulli", "source": "figs/N23/n23-eums-bernoulli.py", "function": "bernoulli", "labels": ["fig:eums-bernoulli"], "sha256": "2ffe6d914d2cc67b83819ddc500fef68e1ca1058e31bb65a43706a66d272c414", "alt": "Four curves on the interval from 0 to 1. B_1 is a straight line from -1/2 to 1/2. B_2 is a parabola with the value 1/6 at both ends and its lowest point -1/12 in the middle. B_3 is a small wave that is 0 at 0, 1/2 and 1. B_4 is a flat arch with the value -1/30 at both ends and 7/240 in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

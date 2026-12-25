@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.68pt" height="171.52pt" viewBox="0 0 284.68 171.52">
-<!-- figure n23-eums-sector from figs/N23/n23-eums-sector.py, function sector; no label -->
-<metadata id="m3-figure">{"name": "n23-eums-sector", "source": "figs/N23/n23-eums-sector.py", "function": "sector", "labels": [], "sha256": "8d28aa95e3cc473528649dbd17b044b5c49600ac50954cb3b2e475306e06794a", "alt": "Three curves over the angle from 0 to 0.9 pi, on a logarithmic scale. All start at 1. At pi/2 they have the values 2, 4 and 16. Near the right end they climb steeply, to about 41, 1700 and 2.8 million."}</metadata>
+<!-- figure n23-eums-sector from figs/N23/n23-eums-sector.py, function sector; fig:eums-sector -->
+<metadata id="m3-figure">{"name": "n23-eums-sector", "source": "figs/N23/n23-eums-sector.py", "function": "sector", "labels": ["fig:eums-sector"], "sha256": "8d28aa95e3cc473528649dbd17b044b5c49600ac50954cb3b2e475306e06794a", "alt": "Three curves over the angle from 0 to 0.9 pi, on a logarithmic scale. All start at 1. At pi/2 they have the values 2, 4 and 16. Near the right end they climb steeply, to about 41, 1700 and 2.8 million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

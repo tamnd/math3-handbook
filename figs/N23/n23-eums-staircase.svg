@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.45pt" height="144.19pt" viewBox="0 0 369.45 144.19">
-<!-- figure n23-eums-staircase from figs/N23/n23-eums-staircase.py, function staircase; no label -->
-<metadata id="m3-figure">{"name": "n23-eums-staircase", "source": "figs/N23/n23-eums-staircase.py", "function": "staircase", "labels": [], "sha256": "21f888d6cb8f77839e6d41e767bad6a36fea7be62c25ffa157600dfd27d35e0c", "alt": "Two pictures of the falling curve f(x) = 4/x from x = 1 to x = 5. On the left four rectangles stand under the curve, with the heights 2, 4/3, 1 and 4/5, and the area between them and the curve is shaded. On the right four chords join the points of the curve at 1, 2, 3, 4 and 5. The thin area between the chords and the curve is shaded. It is large only over the first interval."}</metadata>
+<!-- figure n23-eums-staircase from figs/N23/n23-eums-staircase.py, function staircase; fig:eums-staircase -->
+<metadata id="m3-figure">{"name": "n23-eums-staircase", "source": "figs/N23/n23-eums-staircase.py", "function": "staircase", "labels": ["fig:eums-staircase"], "sha256": "21f888d6cb8f77839e6d41e767bad6a36fea7be62c25ffa157600dfd27d35e0c", "alt": "Two pictures of the falling curve f(x) = 4/x from x = 1 to x = 5. On the left four rectangles stand under the curve, with the heights 2, 4/3, 1 and 4/5, and the area between them and the curve is shaded. On the right four chords join the points of the curve at 1, 2, 3, 4 and 5. The thin area between the chords and the curve is shaded. It is large only over the first interval."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

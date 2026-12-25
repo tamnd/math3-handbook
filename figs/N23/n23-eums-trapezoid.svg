@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.48pt" height="164.44pt" viewBox="0 0 285.48 164.44">
-<!-- figure n23-eums-trapezoid from figs/N23/n23-eums-trapezoid.py, function trapezoid; no label -->
-<metadata id="m3-figure">{"name": "n23-eums-trapezoid", "source": "figs/N23/n23-eums-trapezoid.py", "function": "trapezoid", "labels": [], "sha256": "f115c8756e5903d90013b95b087460f12c3b0fb78c22a6bbf05a8a4b11a97f7e", "alt": "The logarithm of the error against the number n of intervals from 2 to 24. The dots for the periodic function lie close to a straight line that falls from about -1 to about -13.7. The circles for the exponential function fall slowly from about -1.4 to -3.6."}</metadata>
+<!-- figure n23-eums-trapezoid from figs/N23/n23-eums-trapezoid.py, function trapezoid; fig:eums-trapezoid -->
+<metadata id="m3-figure">{"name": "n23-eums-trapezoid", "source": "figs/N23/n23-eums-trapezoid.py", "function": "trapezoid", "labels": ["fig:eums-trapezoid"], "sha256": "f115c8756e5903d90013b95b087460f12c3b0fb78c22a6bbf05a8a4b11a97f7e", "alt": "The logarithm of the error against the number n of intervals from 2 to 24. The dots for the periodic function lie close to a straight line that falls from about -1 to about -13.7. The circles for the exponential function fall slowly from about -1.4 to -3.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
