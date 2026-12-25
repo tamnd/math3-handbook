@@ -28,6 +28,9 @@ Let $D$ be a division ring. Every short exact sequence $0 \to N \to M \xrightarr
 The proof of A2 that every vector space has a basis (@thm:fld-basis-exists) uses Zorn's lemma, sums, and the inverses of nonzero scalars. It never uses $ab = ba$, so it holds for left $D$-modules: $P$ has a basis, so $P$ is free. A short exact sequence that ends in a free module splits (A4, @prop:modh-free-splits), and that proof also holds over any ring: choose $m_i$ with $g(m_i) = e_i$ for each basis vector $e_i$ of $P$, and let $s(e_i) = m_i$.
 :::
 
+::: lean prop:exsq-division-ring-splits
+:::
+
 So over a division ring every submodule is a direct summand. Chapter 10 shows that the rings with this property for all their modules are exactly the semisimple rings, such as $M_n(D)$ and the group algebras $\mathbb{C}[G]$ of finite groups. Over $\mathbb{Z}$ the property fails, as @eq:exsq-zp2 shows.
 
 ::: check chk:exsq-split

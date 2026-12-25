@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure n2-divergence-source from figs/N2/n2-divergence-source.py, function sources; fig:sg-divergence-source -->
-<metadata id="m3-figure">{"name": "n2-divergence-source", "source": "figs/N2/n2-divergence-source.py", "function": "sources", "labels": ["fig:sg-divergence-source"], "sha256": "24b571eae80d9a8f9c4bae4b0b1cc010e3b9c0a69c31a6c54470755319b06de2", "alt": "Three square panels of arrows, each with a small square drawn near its upper right. Left: the arrows point away from the centre, and the arrows on the small square point out of it. Middle: the arrows point to the centre, and the arrows on the small square point into it. Right: the arrows circle the centre; on the small square two arrows point in and two point out."}</metadata>
+<metadata id="m3-figure">{"name": "n2-divergence-source", "source": "figs/N2/n2-divergence-source.py", "function": "sources", "labels": ["fig:sg-divergence-source"], "sha256": "9c09dfa1347f32f19a2da24118dc1d222dc459c9e77ca616a64a19a7afe8fddc", "alt": "Three square panels of arrows, each with a small square drawn near its upper right. Left: the arrows point away from the centre, and on the small square two short arrows point in and two longer ones point out. Middle: the arrows point to the centre, and on the small square two long arrows point in and two shorter ones point out. Right: the arrows circle the centre; on the small square two arrows point in and two point out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

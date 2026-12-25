@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/04-partitions-whitney/exercises.md
-source_hash: "a05c1af9"
+source_hash: "a6fd9144"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ example {s t : Set ℝ} (hs : IsClosed s) (ht : IsClosed t) (hd : Disjoint s t) 
     ∃ f : C^∞⟮𝓘(ℝ, ℝ), ℝ; 𝓘(ℝ, ℝ), ℝ⟯, EqOn f 0 s ∧ EqOn f 1 t ∧ ∀ x, f x ∈ Icc 0 1 := by
   sorry
 ```
+:::
+
+::: lean exr:pou-lean
 :::
 
 ::: exercise exr:pou-sard-line {level=3}

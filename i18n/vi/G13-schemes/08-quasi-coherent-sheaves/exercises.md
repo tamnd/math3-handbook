@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G13-schemes/08-quasi-coherent-sheaves/exercises.md
-source_hash: "d5049197"
+source_hash: "009ce39b"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ Cho $X = \mathbb{A}^1_k$ và cho $U$ là một tập mở của $X$ với $U \ne
 
 ::: exercise exr:qcoh-lean {level=2 lean=true}
 Phát biểu và chứng minh trong Lean rằng bó của một tổng trực tiếp $M \oplus N$ của hai $R$-môđun là tổng trực tiếp của hai bó.
+:::
+
+::: lean exr:qcoh-lean
 :::
 
 ::: exercise exr:qcoh-random-strata {level=2 compute=true}

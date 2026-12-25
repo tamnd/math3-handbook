@@ -1105,6 +1105,8 @@ symbols:
         meaning: the residue field of the local ring at a point x
       - scope: G12/02-exponential-map
         meaning: 'the power series of (z/2) coth(z/2), also at a linear map'
+      - scope: D7/11-graph-limits
+        meaning: 'the density of the end y of a random edge of a graphon W whose other end is x, as \kappa(y \mid x)'
   - latex: 'A^{+}'
     meaning: the pseudoinverse of a matrix
     concept: pseudoinverse
@@ -5473,6 +5475,8 @@ symbols:
         meaning: the number of triangles that contain the vertex v, as t(v)
       - scope: D7/04-regularity-lemma
         meaning: 'the tower function, t(0) = 1 and t(j + 1) = 2^{t(j)}'
+      - scope: D7/11-graph-limits
+        meaning: 'the density of a graph H in a graphon W or a graph G, the share of the maps that are homomorphisms, as t(H, W)'
   # D3 Graph Theory, Chapter 5
   - latex: '\operatorname{col}(.)'
     meaning: the coloring number of the graph G, one more than the largest least degree of a subgraph
@@ -6986,6 +6990,8 @@ symbols:
         meaning: the number of the narrow cuts that cross a narrow cut A, as m(A)
       - scope: T8/02-continued-fractions-revisited
         meaning: 'the greatest lower bound of |f| at the integer points other than 0, for a quadratic form f, as m(f)'
+      - scope: D7/11-graph-limits
+        meaning: 'the degree of the point x of a graphon divided by the edge density, the density of the end of a random edge'
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -15704,6 +15710,34 @@ symbols:
     meaning: the diamond principle, one sequence of guesses catches each subset of \omega_1 on a stationary set
     concept: diamond-principle
     volume: F9
+  # D7 Extremal Combinatorics, Chapter 11
+  - latex: 'W_G'
+    meaning: 'the graphon of a graph G with n vertices, 1 on the blocks of side 1/n that belong to edges and 0 elsewhere'
+    concept: graphon
+    volume: D7
+  - latex: 'd_W(.)'
+    meaning: 'the degree of a point x in a graphon W, the integral of W(x, y) over y'
+    concept: graphon
+    volume: D7
+  - latex: '\lVert . \rVert_\square'
+    meaning: 'the cut norm of a bounded symmetric function U, the largest absolute value of its integral over a product S x T of two sets'
+    concept: cut-norm
+    volume: D7
+  - latex: 'W^\varphi'
+    meaning: 'the graphon W(\varphi(x), \varphi(y)) for a rearrangement \varphi of [0, 1]'
+    concept: cut-distance
+    volume: D7
+  - latex: '\delta_\square(., .)'
+    meaning: 'the cut distance of two graphons U and W, the infimum of the cut norm of U - W^\varphi over all rearrangements \varphi'
+    concept: cut-distance
+    volume: D7
+  - latex: 'W_{\mathcal{P}}'
+    meaning: 'the graphon of the averages of W over the products of two parts of a partition \mathcal{P} of [0, 1]'
+    volume: D7
+  - latex: '\mathbb{G}(n, W)'
+    meaning: 'the W-random graph with n vertices'
+    concept: w-random-graph
+    volume: D7
   # T8 Diophantine Approximation, Chapter 4
   - latex: 'J_i'
     meaning: 'the sum of \beta_k I_i(\alpha_k) over k, for the exponents \alpha_k and the coefficients \beta_k of a formal sum'
@@ -15870,3 +15904,16 @@ symbols:
   - latex: '|x|_2'
     meaning: 'the Euclidean length of a vector x'
     volume: T8
+  # F9 Forcing, Chapter 7
+  - latex: '\lambda^{<\kappa}'
+    meaning: the supremum of the powers \lambda^\mu for the cardinals \mu < \kappa
+    volume: F9
+  - latex: '\mathbb{P}_T'
+    meaning: a tree T as a forcing poset, where a higher node is a stronger condition
+    volume: F9
+  - latex: '\operatorname{Col}(\kappa, {<}\theta)'
+    meaning: the Lévy collapse of all ordinals below \theta to \kappa, as \operatorname{Col}(\kappa, {<}\theta)
+    volume: F9
+  - latex: '\mathbb{C}_S'
+    meaning: the poset of the countable closed subsets of S with a maximum, which adds a club inside S
+    volume: F9

@@ -26,6 +26,9 @@ The rows $0 \to \Omega_{n+1}(P) \to P_n \to \Omega_n(P) \to 0$ are exact for all
 The **projective dimension** $\operatorname{pd} M$ is the least $n \geq 0$ such that $M$ has a projective resolution of length at most $n$. The **injective dimension** $\operatorname{id} M$ is the least $n \geq 0$ such that $M$ has an injective resolution of length at most $n$. If there is no such $n$, the dimension is $\infty$.
 :::
 
+::: lean def:resl-dimension
+:::
+
 So $\operatorname{pd} M = 0$ exactly when $M$ is projective, and $\operatorname{pd} 0 = 0$. A short resolution gives an upper bound. The next theorem says that one resolution decides.
 
 ::: theorem thm:resl-syzygy (One resolution decides) {lean="none: the proof is long and is left to a later pass"}

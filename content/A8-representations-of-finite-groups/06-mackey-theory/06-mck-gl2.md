@@ -51,6 +51,9 @@ The action on the lines is doubly transitive, since $G$ maps each pair of indepe
 The **Steinberg representation** of $G$ is the irreducible representation with the character $\mathrm{St} = \pi - 1$, where $\pi = \operatorname{Ind}_B^G 1$ is the permutation character on the $q + 1$ lines.
 :::
 
+::: lean def:mck-steinberg
+:::
+
 ::: proposition prop:mck-steinberg (Values of the Steinberg character) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 The character $\mathrm{St}$ is irreducible of degree $q$. Its values at the scalar, one block, split and elliptic classes are $q$, $0$, $1$ and $-1$.
 :::
@@ -67,6 +70,9 @@ is a linear character of $B$, since the diagonal of a product of triangular matr
 
 ::: definition def:mck-principal-series (Principal series)
 The **principal series representation** $W(\alpha, \beta)$ is $\operatorname{Ind}_B^G(\alpha \otimes \beta)$, of degree $[G : B] = q + 1$. We write $W(\alpha, \beta)$ also for its character.
+:::
+
+::: lean def:mck-principal-series
 :::
 
 ::: theorem thm:mck-principal-series (The principal series) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
@@ -94,6 +100,9 @@ The list so far has $q - 1$ characters $\alpha(\det)$ of degree $1$, $q - 1$ cha
 
 ::: definition def:mck-cuspidal (Cuspidal representation)
 An irreducible representation $V$ of $G$ is a **cuspidal representation** when no nonzero vector of $V$ is fixed by $U$.
+:::
+
+::: lean def:mck-cuspidal
 :::
 
 ::: theorem thm:mck-gl2-degrees (The irreducible characters of GL2) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}

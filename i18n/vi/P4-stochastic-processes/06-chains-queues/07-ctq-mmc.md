@@ -1,7 +1,7 @@
 ---
 title: Nhiều người phục vụ
 source: content/P4-stochastic-processes/06-chains-queues/07-ctq-mmc.md
-source_hash: "503798aa"
+source_hash: "29d2b5d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với $c = \infty$, mỗi khách hàng có một người phục vụ, và $\mu_
 
 ## Các phân phối dừng {#sec:ctq-mmc-law}
 
-::: proposition prop:ctq-mmc (Phân phối dừng của hàng đợi M/M/c)
+::: proposition prop:ctq-mmc (Phân phối dừng của hàng đợi M/M/c) {lean="none: thư viện này chỉ có phần đại số của các phương trình cân bằng, chưa có tính hồi quy"}
 Xích với các tốc độ @eq:ctq-mmc-rates không bùng nổ.
 
 1. Cho $c < \infty$. Nếu $\rho < 1$, xích hồi quy dương với phân phối dừng
@@ -27,9 +27,6 @@ Sau $n$ bước nhảy, trạng thái không vượt quá $Y_0 + n$, nên $q(Y_n
 Với $k \le c$, tích bằng $a^k / k!$. Với $c < \infty$, mỗi thừa số tiếp theo bằng $\lambda / (c \mu) = \rho$, nên tổng từ $k = c$ trở đi là $\frac{a^c}{c!} \sum_{i \ge 0} \rho^i$. Tổng này hữu hạn khi và chỉ khi $\rho < 1$, và khi đó nó bằng $\frac{a^c}{c! (1 - \rho)}$. Với $c = \infty$, tổng của mọi $a^k/k!$ là $e^a$, nên $\pi(k) = e^{-a} a^k / k!$.
 :::
 
-::: lean prop:ctq-mmc
-:::
-
 Với tổng đài hỗ trợ, $a = 2$, $c = 3$ và $\rho = \frac23$. Vậy $1/\pi(0) = 1 + 2 + 2 + \frac{8}{6} \cdot 3 = 9$, và $\pi = \frac19 (1, 2, 2, \frac43, \frac89, \ldots)$ (@fig:ctq-mmc). Với $c = 1$, mệnh đề cho phân phối hình học của @thm:mkv-mm1.
 
 ::: figure fig:ctq-mmc {fig=p4-ctq-mmc width=1.0 panels=3}
@@ -40,7 +37,7 @@ Phân phối dừng của hàng đợi M/M/3 với ba mức tải: (a) $\rho = 0
 
 Một khách hàng phải chờ nếu cả $c$ người phục vụ đều bận khi người đó đến (@fig:ctq-erlang).
 
-::: proposition prop:ctq-erlang-c (Công thức Erlang cho xác suất phải chờ)
+::: proposition prop:ctq-erlang-c (Công thức Erlang cho xác suất phải chờ) {lean="none: thư viện này chỉ có phần 3"}
 Cho $c < \infty$ và $\rho = a / c < 1$. Đặt
 $$ C(c, a) = \sum_{k \ge c} \pi(k) = \frac{a^c}{c! \, (1 - \rho)} \, \pi(0) . $$ {#eq:ctq-erlang-c}
 
@@ -61,9 +58,6 @@ trong đó ta lấy tổng theo $i \ge j$ trước. Đại lượng này bằng 
 (3) Đặt $G_k = \sum_{j \le k} a^j / j!$ và $b_k = (a^k / k!) / G_k$. Khi đó $b_0 = 1$, và $1/b_k = 1 + G_{k-1} \, k! / a^k = 1 + k / (a \, b_{k-1})$. Đây chính là công thức truy hồi của $B_k$, nên $B_k = b_k$. Theo @prop:ctq-mmc,
 $$ \frac{1}{C(c, a)} = 1 + (1 - \rho) \frac{G_{c-1}}{a^c / c!} = 1 + (1 - \rho) \Big( \frac{1}{B_c} - 1 \Big) , $$
 và đó là điều cần chứng minh.
-:::
-
-::: lean prop:ctq-erlang-c
 :::
 
 Trong công thức truy hồi, $B_k$ luôn nằm trong $(0, 1]$. Các lũy thừa và giai thừa trong @eq:ctq-erlang-c sẽ bị tràn số khi có vài trăm người phục vụ.

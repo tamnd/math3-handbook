@@ -1,7 +1,7 @@
 ---
 title: Mút và đối mút
 source: content/F6-category-theory/11-kan-extensions/06-kan-coends.md
-source_hash: "dfdbc710"
+source_hash: "6796d95b"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ tức là mút của hàm tử $(c', c) \mapsto \mathcal{D}(F(c'), G(c))$ trên 
 
 ::: proof
 Một phần tử của mút là một họ $\alpha_c \in \mathcal{D}(F(c), G(c))$. Với $f \colon c \to c'$, ánh xạ $H(c, f)$ biến $\alpha_c$ thành $G(f) \circ \alpha_c$, và $H(f, c')$ biến $\alpha_{c'}$ thành $\alpha_{c'} \circ F(f)$. Vậy điều kiện trên họ này là $G(f) \circ \alpha_c = \alpha_{c'} \circ F(f)$, chính là tính tự nhiên của $\alpha$.
+:::
+
+::: lean prop:kan-end-nat
 :::
 
 ## Công thức theo điểm như một đối mút

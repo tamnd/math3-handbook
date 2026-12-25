@@ -1,7 +1,7 @@
 ---
 title: "Iđêan sai phân của một mở rộng các vành định giá rời rạc"
 source: content/T5-local-fields/08-different-discriminant/02-ldif-different.md
-source_hash: "5fa81420"
+source_hash: "0a161d7f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \mathcal{O}_L^\vee = \Pi^{-d}\mathcal{O}_L \quad \text{với một số nguy�
 ::: definition def:ldif-different (Iđêan sai phân và biệt thức)
 1. **Iđêan sai phân của một mở rộng** $L/K$ là iđêan $\mathfrak{D}_{L/K} = (\mathcal{O}_L^\vee)^{-1} = \Pi^d\mathcal{O}_L$. Ta ký hiệu số mũ $d$ của nó là $d(L/K)$.
 2. Gọi $w_1, \dots, w_n$ là một cơ sở của $\mathcal{O}_L$ trên $\mathcal{O}_K$. **Biệt thức của một mở rộng** $L/K$ là iđêan $\mathfrak{d}_{L/K}$ của $\mathcal{O}_K$ sinh bởi $\det(\operatorname{Tr}_{L/K}(w_iw_j))$.
+:::
+
+::: lean def:ldif-different
 :::
 
 Khi đổi cơ sở, định thức được nhân với bình phương của một phần tử khả nghịch của $\mathcal{O}_K$. Vì vậy biệt thức không phụ thuộc vào cơ sở. Thật ra định thức còn xác định một lớp của $K^\times$ modulo bình phương của các phần tử khả nghịch, và lớp này tinh hơn iđêan. Ta chỉ cần iđêan. Iđêan sai phân nằm trong $L$, còn biệt thức nằm trong $K$.
@@ -30,7 +33,7 @@ Xét $L = \mathbb{Q}_2(\sqrt2)$ với cơ sở $1, \sqrt2$. Ma trận các vết
 
 Hình này không chỉ cho biết số mũ $d$ mà còn cho biết vết của mọi iđêan. Mệnh đề sau đây chứa sự kiện này và hai sự kiện khác.
 
-::: proposition prop:ldif-rules (Các quy tắc cho iđêan sai phân)
+::: proposition prop:ldif-rules (Các quy tắc cho iđêan sai phân) {lean="none: thư viện này mới chỉ phát biểu quy tắc cho iđêan sai phân trong một tháp"}
 1. Ta có $v_K(\mathfrak{d}_{L/K}) = f \cdot d(L/K)$. Vậy $\mathfrak{d}_{L/K}$ là iđêan sinh bởi chuẩn của các phần tử của $\mathfrak{D}_{L/K}$.
 2. Cho $M/L$ là một mở rộng hữu hạn tách được. Khi đó
 $$ d(M/K) = d(M/L) + e(M/L)\,d(L/K) , $$ {#eq:ldif-tower}

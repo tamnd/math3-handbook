@@ -8,6 +8,9 @@ In this section $K$ is a [[local-field|local field]] with uniformizer $\pi$ and 
 A point $a = (a_1, \dots, a_n) \in \mathcal{O}^n$ is primitive if $\max \lvert a_i \rvert = 1$, that is, if some $a_i$ is a unit. Let $f \in \mathcal{O}[x_1, \dots, x_n]$ be a form, that is, a homogeneous polynomial of degree at least $1$. A **primitive zero of a form** is a primitive point $a$ with $f(a) = 0$. A primitive zero modulo $\pi^m$ is a primitive point with $f(a) \equiv 0 \pmod{\pi^m}$.
 :::
 
+::: lean def:lhen-primitive
+:::
+
 Every nonzero zero of a form in $K^n$ becomes primitive after division by a coordinate with the largest absolute value.
 
 ::: proposition prop:lhen-compactness (Congruences decide) {lean="none: the proof is long and is left to a later pass"}

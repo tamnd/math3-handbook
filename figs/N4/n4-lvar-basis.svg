@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="158.34pt" viewBox="0 0 302.5 158.34">
 <!-- figure n4-lvar-basis from figs/N4/n4-lvar-basis.py, function basis; fig:lvar-basis -->
-<metadata id="m3-figure">{"name": "n4-lvar-basis", "source": "figs/N4/n4-lvar-basis.py", "function": "basis", "labels": ["fig:lvar-basis"], "sha256": "ab18c8329e67fb682543072a78890d1ac6cc54fa77d5a5ddcba62f443d8f921f", "alt": "Three curves over t from minus 8 to 2. For negative t the solid curve Ai and the dashed curve Bi oscillate with small amplitude and zeros that alternate and come closer toward the left. For positive t the solid curve decays toward 0 and the dashed curve rises steeply. A dotted curve starts at height 1 at t = 0 and also rises."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lvar-basis", "source": "figs/N4/n4-lvar-basis.py", "function": "basis", "labels": ["fig:lvar-basis"], "sha256": "8988ad172e0aa5e47413312490792b414cfb9efb1b5009d41e47b049498fada3", "alt": "Three curves over t from minus 8 to 2. For negative t the solid curve Ai and the dashed curve Bi oscillate with small amplitude and zeros that alternate and come closer toward the left. For positive t the solid curve decays toward 0 and the dashed curve rises steeply. A dotted curve passes through height 1 at t = 0; to the right it also rises, to the left it oscillates with a larger amplitude."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

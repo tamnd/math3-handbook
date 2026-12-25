@@ -77,6 +77,9 @@ from the class group of A7 (@def:dede-class-group).
 If $A$ is a Dedekind domain, then each nonzero fractional ideal is invertible (@thm:dede-invertible).
 :::
 
+::: lean prop:lbd-dedekind
+:::
+
 For a principal ideal domain both groups are $0$. For $A = \mathbb{Z}[\sqrt{-5}]$ the class group has two elements (@prop:dede-class-z-sqrt-5). So up to isomorphism there are two line bundles on $\operatorname{Spec}\mathbb{Z}[\sqrt{-5}]$: the structure sheaf and $\widetilde{P}$.
 
 On the spectrum of a local ring each invertible sheaf is free, because the only open set that contains the closed point is the whole space. So $\operatorname{Pic}$ sees how the local pieces fit together, and nothing else.

@@ -8,6 +8,9 @@ For $X \in \mathfrak{p}$ the map $\operatorname{ad} X$ is symmetric for $\kappa_
 Let $\mathfrak{a}$ be a maximal abelian subspace of $\mathfrak{p}$. For a linear form $\alpha$ on $\mathfrak{a}$ let $\mathfrak{g}_\alpha$ be the space of the $X \in \mathfrak{g}$ with $[H, X] = \alpha(H)X$ for all $H \in \mathfrak{a}$. A form $\alpha \ne 0$ with $\mathfrak{g}_\alpha \ne 0$ is a **restricted root**, and $m_\alpha = \dim\mathfrak{g}_\alpha$ is its *multiplicity*. The set of the restricted roots is $\Phi$.
 :::
 
+::: lean def:ncss-restricted-roots
+:::
+
 ::: example ex:ncss-roots-sln (The group $SL(n, \mathbb{R})$)
 Here $\mathfrak{a}$ is the space of the diagonal matrices $H = \operatorname{diag}(t_1, \dots, t_n)$ of trace $0$. As $[H, E_{ij}] = (t_i - t_j)E_{ij}$, the restricted roots are $t_i - t_j$ for $i \ne j$, all with multiplicity $1$. They form the system $A_{n - 1}$. For $SL(n, \mathbb{C})$ the space $\mathfrak{a}$ is the same, but $E_{ij}$ and $iE_{ij}$ span $\mathfrak{g}_\alpha$ over $\mathbb{R}$, so $m_\alpha = 2$.
 :::
@@ -52,6 +55,9 @@ For part 1 take $Z = 0$ in @lem:ncss-maximum. For part 2 choose a maximal abelia
 
 ::: definition def:ncss-real-rank (Real rank)
 The **real rank** of $\mathfrak{g}$, and of $G$, is $\dim\mathfrak{a}$.
+:::
+
+::: lean def:ncss-real-rank
 :::
 
 It depends only on $\mathfrak{g}$, by @thm:ncss-a-conjugate and @thm:ncss-conjugate. It is $0$ exactly if $\mathfrak{p} = 0$, so exactly if $\mathfrak{g}$ is compact.

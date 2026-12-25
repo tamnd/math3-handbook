@@ -8,8 +8,14 @@ An [[inner-product|inner product]] on a vector space measures lengths and angles
 A **Riemannian metric** on a smooth manifold $M$ is a smooth symmetric covariant $2$-tensor field $g$ on $M$ that is positive definite at each point: $g_p(v, v) > 0$ for each $p \in M$ and each $v \ne 0$ in $T_pM$.
 :::
 
+::: lean def:tlie-riemannian-metric
+:::
+
 ::: definition def:tlie-riemannian-manifold (Riemannian manifold)
 A **Riemannian manifold** is a pair $(M, g)$ of a smooth manifold $M$ and a Riemannian metric $g$ on $M$.
+:::
+
+::: lean def:tlie-riemannian-manifold
 :::
 
 We write $\langle v, w \rangle_g = g_p(v, w)$ and $\lvert v \rvert_g = \sqrt{g_p(v, v)}$ for $v, w \in T_pM$. In a chart,
@@ -84,6 +90,9 @@ A metric on $S^1$ glued from two charts, in the angle $\theta$. (a) A partition 
 Let $(M, g)$ be a Riemannian manifold, and let $\gamma \colon [a, b] \to M$ be piecewise smooth. Its length is
 $$ L_g(\gamma) = \int_a^b \lvert \gamma'(t) \rvert_g \, dt , $$ {#eq:tlie-length}
 the sum of the integrals over the intervals of a partition on which $\gamma$ is smooth.
+:::
+
+::: lean def:tlie-length
 :::
 
 In a chart, $\lvert \gamma'(t) \rvert_g = \big( \sum_{i, j} g_{ij}(\gamma(t)) \, (\gamma^i)'(t) \, (\gamma^j)'(t) \big)^{1/2}$. A change of parameter does not change the length, by the substitution rule, since the speed is multiplied by $\lvert \phi'(s) \rvert$. For the induced metric of a submanifold of $\mathbb{R}^N$, $\lvert \gamma'(t) \rvert_g$ is the Euclidean length of $\gamma'(t)$. So $L_g(\gamma)$ is the [[arc-length|arc length]] of $\gamma$ as a curve in $\mathbb{R}^N$, and on a surface of G3 it is the length of @def:ffm-length. In the stereographic chart, the circle of radius $\rho$ about $0$ has the speed $2\rho/(1 + \rho^2)$ for the metric @eq:tlie-round-metric when it is run as $t \mapsto (\rho\cos t, \rho\sin t)$, with the speed $\rho$ in the plane. So its length on $S^2$ is $4\pi\rho/(1 + \rho^2)$. This is a circle of latitude, and the unit circle is the equator, of length $2\pi$.
@@ -170,6 +179,9 @@ Let $(M, g)$ be a connected Riemannian manifold. The **Riemannian distance** of 
 $$ d_g(p, q) = \inf \{ L_g(\gamma) : \gamma \text{ is a piecewise smooth curve from } p \text{ to } q \} . $$ {#eq:tlie-distance}
 :::
 
+::: lean def:tlie-riemannian-distance
+:::
+
 On $\mathbb{R}^n$ with $\bar{g}$, $d_g(p, q) = \lVert p - q \rVert$, since the segment is the shortest curve. On the round $S^2$ the distance is the angle $\arccos(p \cdot q)$ between the two points, the length of the shorter arc of a great circle (@exr:tlie-sphere-distance). @fig:tlie-distance compares this arc with another curve between the same two points.
 
 ::: figure fig:tlie-distance {fig=g4-tlie-distance width=1.0}
@@ -199,6 +211,9 @@ Each manifold has a metric by @thm:tlie-metric-exists, and each of its component
 
 ::: definition def:tlie-isometry (Isometry)
 Let $(M, g)$ and $(N, h)$ be Riemannian manifolds. An **isometry of Riemannian manifolds** is a diffeomorphism $F \colon M \to N$ with $F^*h = g$, so that $\langle dF_p v, dF_p w \rangle_h = \langle v, w \rangle_g$ for all $p$ and all $v, w \in T_pM$. A local diffeomorphism with $F^*h = g$ is a local isometry.
+:::
+
+::: lean def:tlie-isometry
 :::
 
 An isometry keeps the lengths of curves, since $\lvert (F \circ \gamma)'(t) \rvert_h = \lvert dF(\gamma'(t)) \rvert_h = \lvert \gamma'(t) \rvert_g$. It maps the curves from $p$ to $q$ onto the curves from $F(p)$ to $F(q)$, so it keeps distances: $d_h(F(p), F(q)) = d_g(p, q)$. The isometries of $(M, g)$ onto itself form a group under composition.

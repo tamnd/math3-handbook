@@ -49,8 +49,8 @@ def ift_grid(a, b):
         a.path(ln, color="ink", width=0.5)
     a.point(A, r"\mathbf{a}", pos="above right")
     a.caption = r"a grid near $\mathbf{a}$"
-    b.view(-0.3, 1.8, 0.0, 2.0)
-    b.axes(-0.3, 1.8, 0.0, 2.0, xlabel="u", ylabel="v", xticks=(1,), yticks=(1,), yticklabels=("",), zero="")
+    b.view(-0.3, 1.8, 0.0, 2.2)
+    b.axes(-0.3, 1.8, 0.0, 2.2, xlabel="u", ylabel="v", xticks=(1,), yticks=(1,), yticklabels=("",), zero="")
     b.label((0, 1), "1", pos="left", size="footnotesize", gap=2.6, halo=True)
     for ln in lines():
         b.path([aff(p) for p in ln], color="muted", width=0.5, dash="dashed")

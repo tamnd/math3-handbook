@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/G4-manifolds/05-vector-fields-flows/exercises.md
-source_hash: "f5fdeeab"
+source_hash: "16178d60"
 translator: agent
 reviewed_by: ""
 ---
@@ -135,4 +135,7 @@ example (V W : ℝ × ℝ → ℝ × ℝ) (x : ℝ × ℝ) :
     VectorField.lieBracket ℝ V W x = - VectorField.lieBracket ℝ W V x := by
   sorry
 ```
+:::
+
+::: lean exr:vff-lean
 :::

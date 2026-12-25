@@ -1,7 +1,7 @@
 ---
 title: Mêtric Riemann
 source: content/G4-manifolds/07-tensors-lie-derivative/03-tlie-metrics.md
-source_hash: "86ec1ed4"
+source_hash: "1c7a3911"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Một [[inner-product|tích trong]] trên một không gian vectơ đo độ dà
 Một **mêtric Riemann** trên một đa tạp trơn $M$ là một trường $2$-tensor hiệp biến đối xứng trơn $g$ trên $M$ xác định dương tại mỗi điểm: $g_p(v, v) > 0$ với mỗi $p \in M$ và mỗi $v \ne 0$ trong $T_pM$.
 :::
 
+::: lean def:tlie-riemannian-metric
+:::
+
 ::: definition def:tlie-riemannian-manifold (Đa tạp Riemann)
 Một **đa tạp Riemann** là một cặp $(M, g)$ gồm một đa tạp trơn $M$ và một mêtric Riemann $g$ trên $M$.
+:::
+
+::: lean def:tlie-riemannian-manifold
 :::
 
 Ta viết $\langle v, w \rangle_g = g_p(v, w)$ và $\lvert v \rvert_g = \sqrt{g_p(v, v)}$ với $v, w \in T_pM$. Trong một bản đồ,
@@ -88,6 +94,9 @@ Một mêtric trên $S^1$ được dán từ hai bản đồ, theo góc $\theta$
 Cho $(M, g)$ là một đa tạp Riemann, và cho $\gamma \colon [a, b] \to M$ trơn từng khúc. Độ dài của nó là
 $$ L_g(\gamma) = \int_a^b \lvert \gamma'(t) \rvert_g \, dt , $$ {#eq:tlie-length}
 tức tổng các tích phân trên các khoảng của một phân hoạch mà trên đó $\gamma$ trơn.
+:::
+
+::: lean def:tlie-length
 :::
 
 Trong một bản đồ, $\lvert \gamma'(t) \rvert_g = \big( \sum_{i, j} g_{ij}(\gamma(t)) \, (\gamma^i)'(t) \, (\gamma^j)'(t) \big)^{1/2}$. Một phép đổi tham số không làm thay đổi độ dài, theo quy tắc đổi biến, vì tốc độ được nhân với $\lvert \phi'(s) \rvert$. Với mêtric cảm sinh của một đa tạp con của $\mathbb{R}^N$, đại lượng $\lvert \gamma'(t) \rvert_g$ là độ dài Euclid của $\gamma'(t)$. Vậy $L_g(\gamma)$ là [[arc-length|độ dài cung]] của $\gamma$ như một đường cong trong $\mathbb{R}^N$, và trên một mặt của G3 nó là độ dài của @def:ffm-length. Trong bản đồ chiếu nổi, đường tròn bán kính $\rho$ quanh $0$ có tốc độ $2\rho/(1 + \rho^2)$ đối với mêtric @eq:tlie-round-metric khi nó được chạy theo $t \mapsto (\rho\cos t, \rho\sin t)$, với tốc độ $\rho$ trong mặt phẳng. Vậy độ dài của nó trên $S^2$ là $4\pi\rho/(1 + \rho^2)$. Đây là một vĩ tuyến, và đường tròn đơn vị là xích đạo, có độ dài $2\pi$.
@@ -174,6 +183,9 @@ Cho $(M, g)$ là một đa tạp Riemann liên thông. **Khoảng cách Riemann*
 $$ d_g(p, q) = \inf \{ L_g(\gamma) : \gamma \text{ là một đường cong trơn từng khúc từ } p \text{ tới } q \} . $$ {#eq:tlie-distance}
 :::
 
+::: lean def:tlie-riemannian-distance
+:::
+
 Trên $\mathbb{R}^n$ với $\bar{g}$, ta có $d_g(p, q) = \lVert p - q \rVert$, vì đoạn thẳng là đường cong ngắn nhất. Trên $S^2$ với mêtric tròn, khoảng cách là góc $\arccos(p \cdot q)$ giữa hai điểm, tức độ dài của cung ngắn hơn của một đường tròn lớn (@exr:tlie-sphere-distance). @fig:tlie-distance so sánh cung này với một đường cong khác giữa cùng hai điểm đó.
 
 ::: figure fig:tlie-distance {fig=g4-tlie-distance width=1.0}
@@ -203,6 +215,9 @@ Mỗi đa tạp có một mêtric theo @thm:tlie-metric-exists, và mỗi thành
 
 ::: definition def:tlie-isometry (Phép đẳng cự)
 Cho $(M, g)$ và $(N, h)$ là các đa tạp Riemann. Một **phép đẳng cự giữa các đa tạp Riemann** là một vi phôi $F \colon M \to N$ với $F^*h = g$, tức là $\langle dF_p v, dF_p w \rangle_h = \langle v, w \rangle_g$ với mọi $p$ và mọi $v, w \in T_pM$. Một vi phôi địa phương với $F^*h = g$ là một phép đẳng cự địa phương.
+:::
+
+::: lean def:tlie-isometry
 :::
 
 Một phép đẳng cự bảo toàn độ dài của các đường cong, vì $\lvert (F \circ \gamma)'(t) \rvert_h = \lvert dF(\gamma'(t)) \rvert_h = \lvert \gamma'(t) \rvert_g$. Nó ánh xạ các đường cong từ $p$ tới $q$ lên các đường cong từ $F(p)$ tới $F(q)$, nên nó bảo toàn khoảng cách: $d_h(F(p), F(q)) = d_g(p, q)$. Các phép đẳng cự từ $(M, g)$ lên chính nó tạo thành một nhóm với phép hợp thành.

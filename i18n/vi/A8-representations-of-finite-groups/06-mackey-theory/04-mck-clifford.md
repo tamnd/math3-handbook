@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết Clifford"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/04-mck-clifford.md
-source_hash: "0fb24c7d"
+source_hash: "3b99d76a"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Trong suốt mục này, $N$ là một nhóm con chuẩn tắc của $G$. Theo M
 ::: definition def:mck-inertia (Nhóm quán tính)
 Cho $\theta \in \operatorname{Irr}(N)$. **Nhóm quán tính của một đặc trưng** $\theta$ là nhóm con ổn định của nó
 $$ I_G(\theta) = \{g \in G : {}^g\theta = \theta\}. $$
+:::
+
+::: lean def:mck-inertia
 :::
 
 Nhóm quán tính là một nhóm con, và nó chứa $N$, vì ${}^n\theta = \theta$ với $n \in N$. Theo định lý quỹ đạo và nhóm con ổn định, $\theta$ có đúng $[G : I_G(\theta)]$ liên hợp phân biệt.

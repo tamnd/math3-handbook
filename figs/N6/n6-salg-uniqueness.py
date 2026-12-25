@@ -30,10 +30,10 @@ ALT = ("(a) Three arrows pointing left from dots x1, x2, x3, each longer than th
        "levels off near 1. A brace between its heights at a and b reads mu((a, b]) = F(b) minus F(a).")
 
 
-OPTS = dict(size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=(0.8, 1.2), alt=ALT)
+OPTS = dict(size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=(0.8, 1.2))
 
 
-@figure("n6-salg-uniqueness", **OPTS)
+@figure("n6-salg-uniqueness", alt=ALT, **OPTS)
 def uniqueness(a, b):
     for i, x in enumerate([-0.6, 0.4, 1.3]):
         y = 0.35 * (2 - i)

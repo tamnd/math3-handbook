@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="156.77pt" height="156.74pt" viewBox="0 0 156.77 156.74">
 <!-- figure n5-hol-level-curves from figs/N5/n5-hol-level-curves.py, function levels; fig:hol-level-curves -->
-<metadata id="m3-figure">{"name": "n5-hol-level-curves", "source": "figs/N5/n5-hol-level-curves.py", "function": "levels", "labels": ["fig:hol-level-curves"], "sha256": "4c4e5e31d1fce0cf105c5f0bad79a21df7926a1ba431edba87bc8c45fd75bd9b", "alt": "A square plot with two families of hyperbolas. The curves of the first family open left and right and up and down, with the diagonals as the level 0. The curves of the second family lie in the quadrants, with the axes as the level 0. Every curve of one family crosses the curves of the other at right angles."}</metadata>
+<metadata id="m3-figure">{"name": "n5-hol-level-curves", "source": "figs/N5/n5-hol-level-curves.py", "function": "levels", "labels": ["fig:hol-level-curves"], "sha256": "43f02daed69435a832772378cc4c2db709c721de80fa9f65c05a09c76e55f323", "alt": "A square plot with two families of hyperbolas. The curves of the first family open left and right and up and down, with the diagonals as the level 0. The curves of the second family lie in the quadrants, with the axes as the level 0. Away from 0, every curve of one family crosses the curves of the other at right angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -70,6 +70,9 @@ example (F K L : Type*) [Field F] [Field K] [Field L] [Algebra F K] [Algebra K L
 Which example of the chapter does this statement cover?
 :::
 
+::: lean exr:fext-lean-tower
+:::
+
 ::: exercise exr:fext-simple-structure-direct {level=3}
 Prove parts of @thm:fext-simple-structure without quotient rings. Let $\alpha$ be algebraic over $K$ with minimal polynomial $m$ of degree $n$, and let $K[\alpha]$ be the set of the $f(\alpha)$ with $f \in K[x]$.
 

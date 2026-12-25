@@ -16,6 +16,9 @@ Let $(U_\alpha)_{\alpha \in A}$ be an open cover of a smooth manifold $M$. A **s
 3. $\sum_{\alpha \in A} \psi_\alpha(p) = 1$ for each $p \in M$.
 :::
 
+::: lean def:pou-partition
+:::
+
 By condition 2, each point $p$ has a neighbourhood $W$ on which all but finitely many $\psi_\alpha$ vanish. So the sum in condition 3 is a finite sum on $W$, and it raises no question of convergence. More generally, for any smooth functions $f_\alpha$ on $U_\alpha$, the sum $\sum_\alpha \psi_\alpha f_\alpha$, where each term is set to $0$ outside $U_\alpha$, is a finite sum of smooth functions on $W$. So it is smooth on $M$. This is how partitions of unity glue.
 
 Condition 1 asks for the support, which is closed, to lie inside $U_\alpha$. The weaker condition that $\psi_\alpha = 0$ outside $U_\alpha$ would not do. The function $\psi_\alpha f_\alpha$ must be smooth near the edge of $U_\alpha$, and there $f_\alpha$ may blow up.
@@ -32,6 +35,9 @@ Each topological manifold $M$ has compact sets $K_1, K_2, \dots$ with $K_j \subs
 Each point $p$ has a chart $(U, \varphi)$, and a ball $B$ with $\bar{B} \subseteq \varphi(U)$ about $\varphi(p)$. The set $\varphi^{-1}(\bar{B})$ is compact, and it is closed since $M$ is Hausdorff. So the open sets with a compact closure form a basis of the topology. Each open set of a countable basis is a union of such sets. So we may pick countably many open sets $V_1, V_2, \dots$ with compact closures that cover $M$, by second countability (each member of the countable basis that lies in some such set is one of the $V_i$).
 
 Let $K_1 = \bar{V}_1$. Suppose that $K_j$ is built. It is compact and covered by the $V_i$, so $K_j \subseteq V_1 \cup \dots \cup V_m$ for some $m$, and we may take $m \ge j + 1$. Let $K_{j+1} = \bar{V}_1 \cup \dots \cup \bar{V}_m$. It is compact, its interior contains $V_1 \cup \dots \cup V_m \supseteq K_j$, and it contains $V_{j+1}$. So the union of the $K_j$ contains every $V_i$, and it is $M$.
+:::
+
+::: lean lem:pou-compact-exhaustion
 :::
 
 On $\mathbb{R}^n$ the closed balls $K_j = \bar{B}_j$ are a compact exhaustion. On a compact manifold we can take $K_j = M$ for all $j$. The long line of G1 (@prop:metz-long-line) has no compact exhaustion, since each compact set of it lies in a countable initial piece.
@@ -54,6 +60,9 @@ The supports of the $\beta_k$ are locally finite. A point $p$ lies in the open s
 So $\beta = \sum_k \beta_k$ is a smooth function on $M$. It is positive everywhere: each $p$ lies in some ring $A_j$, so in some $V_q$, where $\beta_q = 1$. Let
 $$ \psi_\alpha = \frac{1}{\beta} \sum_{k \, : \, \alpha(k) = \alpha} \beta_k , $$
 which is $0$ when no $k$ has $\alpha(k) = \alpha$. Each $\psi_\alpha$ is smooth, with values in $[0, 1]$, and $\sum_\alpha \psi_\alpha = \beta/\beta = 1$. The union of a locally finite family of closed sets is closed, so the support of $\psi_\alpha$ lies in the union of the supports of the $\beta_k$ with $\alpha(k) = \alpha$, and this union lies in $U_\alpha$. Finally, a neighbourhood of $p$ that meets only finitely many supports of the $\beta_k$ meets only finitely many supports of the $\psi_\alpha$.
+:::
+
+::: lean thm:pou-partition-exists
 :::
 
 The last step regroups a countable family indexed by $k$ into a family indexed by the cover. The supports of the $\beta_k$ are compact, but the supports of the $\psi_\alpha$ need not be. For a finite cover of a compact manifold the proof gives finitely many functions.

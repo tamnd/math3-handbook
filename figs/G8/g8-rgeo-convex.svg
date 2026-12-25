@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.95pt" height="169.28pt" viewBox="0 0 348.95 169.28">
 <!-- figure g8-rgeo-convex from figs/G8/g8-rgeo-convex.py, function picture; fig:rgeo-convex -->
-<metadata id="m3-figure">{"name": "g8-rgeo-convex", "source": "figs/G8/g8-rgeo-convex.py", "function": "picture", "labels": ["fig:rgeo-convex"], "sha256": "d1b891fd4f208d8d26922d61fe14d0482a22bb6326eb0e006bc793d3fbcb66ef", "alt": "Two spheres. On the left a cap around p is coloured, and the arc between two of its points stays in the cap. On the right the coloured region is a ring around a white cap. The arc between two points of the ring passes through the white cap, and a dashed curve joins them in the ring."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rgeo-convex", "source": "figs/G8/g8-rgeo-convex.py", "function": "picture", "labels": ["fig:rgeo-convex"], "sha256": "cf0612a4008c4d33f5769f3e65d84c92bbddf34a8c452387f4d8ac22efcb6b8e", "alt": "Two spheres. On the left a cap around p is coloured, and the arc between two of its points stays in the cap. On the right the coloured region is a ring around a white cap. The arc between two points of the ring passes through the white cap, and a dashed curve joins them in the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1967,6 +1967,7 @@
 <path d="M 30.79 81.21 C 30.79 80.22 29.99 79.43 29 79.43 C 28.02 79.43 27.21 80.22 27.21 81.21 C 27.21 82.2 28.02 83 29 83 C 29.99 83 30.79 82.2 30.79 81.21 Z"/>
 <path d="M 124.53 81.21 C 124.53 80.22 123.73 79.43 122.74 79.43 C 121.76 79.43 120.96 80.22 120.96 81.21 C 120.96 82.2 121.76 83 122.74 83 C 123.73 83 124.53 82.2 124.53 81.21 Z"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 78.89 41.27 L 72.83 41.27 C 72.28 41.27 71.84 41.71 71.84 42.26 L 71.84 49.76 C 71.84 50.31 72.28 50.75 72.83 50.75 L 78.89 50.75 C 79.44 50.75 79.88 50.31 79.88 49.76 L 79.88 42.26 C 79.88 41.71 79.44 41.27 78.89 41.27 Z"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="73.323" y="47.139"/>
 </g>

@@ -1,7 +1,7 @@
 ---
 title: "Đếm các iđêan"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/04-dzet-ideals.md
-source_hash: "4157e1c8"
+source_hash: "8e74e3ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Với một trường số $K$ và một số thực $X > 0$, cho $I_K(X)$ là s
 Các số này hữu hạn theo @prop:idfn-finite. Ta đặt
 $$ \kappa_K = \frac{2^{r_1}(2\pi)^{r_2}R_K}{w_K\sqrt{\lvert d_K\rvert}} . $$ {#eq:dzet-kappa}
 
-::: theorem thm:dzet-ideal-count (Số các iđêan)
+::: theorem thm:dzet-ideal-count (Số các iđêan) {lean="none: Mathlib có giới hạn, nhưng không có số hạng sai số"}
 Cho $K$ là một trường số có bậc $n$. Có một hằng số $A$ sao cho với mỗi lớp iđêan $C$ của $K$ và mọi $X \geq 1$
 $$ \lvert I_C(X) - \kappa_KX \rvert \leq A\,X^{1 - 1/n} . $$
 Vậy $\lvert I_K(X) - h_K\kappa_KX \rvert \leq h_KA\,X^{1-1/n}$.
@@ -90,9 +90,6 @@ $$ w_K\,I_C(X) = \#\{ \alpha \in \mathfrak{b} : j_K(\alpha) \in F \text{ và } \
 Cho $t = (X\operatorname{N}\mathfrak{b})^{1/n}$. Khi đó $t \geq 1$. Vì $\mathcal{N}(tx) = t^n\mathcal{N}(x)$ và $tF = F$ nên tập ở vế phải là $j_K(\mathfrak{b}) \cap tF_1$. Bây giờ @thm:dzet-lattice-count áp dụng cho $F_1$ và cho dàn $j_K(\mathfrak{b})$, có đối thể tích là $2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}$ (@thm:geon-covolume). Số hạng chính là
 $$ \frac{2^{r_1}\pi^{r_2}R_K}{2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}} \cdot X\operatorname{N}\mathfrak{b} = w_K\kappa_KX . $$
 Sai số nhiều nhất là một hằng số nhân $t^{n-1} = (X\operatorname{N}\mathfrak{b})^{1-1/n}$. Ta chia cho $w_K$. Có hữu hạn lớp (@thm:fcls-finite), nên một hằng số $A$ là đủ cho tất cả. Khẳng định cuối là tổng theo $h_K$ lớp.
-:::
-
-::: lean thm:dzet-ideal-count
 :::
 
 Số hạng chính không phụ thuộc vào lớp. Vậy trong giới hạn, mỗi lớp trong $h_K$ lớp chứa cùng một phần các iđêan.

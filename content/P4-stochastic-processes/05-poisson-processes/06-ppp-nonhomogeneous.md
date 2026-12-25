@@ -31,7 +31,7 @@ For the constant rate $r$ the logarithm is $n \ln r - r (b - a)$, with the large
 $$ \ell(c) = n_1 \ln \frac{n_1}{c - a} + n_2 \ln \frac{n_2}{b - c} - n . $$ {#eq:ppp-profile}
 Between two neighbouring points $n_1$ and $n_2$ do not change, and $\ell$ is convex in $c$, since $-\ln$ is convex. So its largest value lies at an end of the gap, and we have to try only the points $x_i$, once with $x_i$ counted before the change and once after.
 
-::: algorithm alg:ppp-changepoint (Fitting a rate with one change)
+::: algorithm alg:ppp-changepoint (Fitting a rate with one change) {lean="none: this library has not stated the loop over the change times yet"}
 ```go file=examples/P4/pointproc/pointproc.go region=changepoint
 // TwoLevel is a fitted rate with the value R1 on [a, C) and R2 on [C, b].
 type TwoLevel struct {
@@ -65,9 +65,6 @@ func FitTwoLevel(x []float64, a, b float64) TwoLevel {
     return best
 }
 ```
-:::
-
-::: lean alg:ppp-changepoint
 :::
 
 ::: example ex:ppp-coal (When did the coal mines become safer?)

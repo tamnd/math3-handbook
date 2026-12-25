@@ -1,7 +1,7 @@
 ---
 title: "Không gian tiếp xúc"
 source: content/G13-schemes/12-functor-of-points/05-fop-tangent.md
-source_hash: "1e91a23d"
+source_hash: "8167b8a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $k$ là một trường và $F$ là một hàm tử hiệp biến từ các 
 ::: definition def:fop-tangent (Không gian tiếp xúc của một hàm tử)
 Cho $x \in F(k)$. **Không gian tiếp xúc của một hàm tử** $F$ tại $x$ là tập
 $$ T_xF = \{ v \in F(k[\varepsilon]) : v \mapsto x \text{ khi } \varepsilon \mapsto 0 \} . $$ {#eq:fop-tangent}
+:::
+
+::: lean def:fop-tangent
 :::
 
 Cấu trúc không gian vectơ đến từ đâu? Với $c \in k$, đồng cấu $\varepsilon \mapsto c\varepsilon$ cho một ánh xạ $T_xF \to T_xF$, đó là phép nhân với $c$. Để định nghĩa tổng, ta cần vành $D = k[\varepsilon_1, \varepsilon_2]$ với $\varepsilon_1^2 = \varepsilon_1\varepsilon_2 = \varepsilon_2^2 = 0$. Giả sử mọi cặp vectơ $v, w \in T_xF$ đều đến từ đúng một phần tử của $F(D)$, với $v$ ứng với $\varepsilon_2 \mapsto 0$ và $w$ ứng với $\varepsilon_1 \mapsto 0$. Khi đó $v + w$ là ảnh của phần tử này qua $\varepsilon_1, \varepsilon_2 \mapsto \varepsilon$. Với các lược đồ, điều kiện này đúng.

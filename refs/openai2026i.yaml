@@ -1,0 +1,11 @@
+key: openai2026i
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: A counterexample to Sidorenko's conjecture
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/A-counterexample-to-Sidorenkos-conjecture-September-23-2026/paper.pdf
+open: true
+note: Claims a bipartite graph with 35 vertices and 66 edges whose density in some finite graph is smaller than the conjectured lower bound, and that the same graph disproves the forcing conjecture. Not refereed.

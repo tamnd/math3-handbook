@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.21pt" height="180.19pt" viewBox="0 0 381.21 180.19">
 <!-- figure n1-epsilon-delta from figs/N1/n1-epsilon-delta.py, function epsilon_delta; fig:cont-epsilon-delta -->
-<metadata id="m3-figure">{"name": "n1-epsilon-delta", "source": "figs/N1/n1-epsilon-delta.py", "function": "epsilon_delta", "labels": ["fig:cont-epsilon-delta"], "sha256": "34705f208c6a5eb93afdc0eb3a41b94448be76abb9ea2d1d649294d0e9b3921c", "alt": "Two copies of a rising curve with a horizontal band of height two epsilon and a vertical band of width two delta; the curve passes through the box where they cross."}</metadata>
+<metadata id="m3-figure">{"name": "n1-epsilon-delta", "source": "figs/N1/n1-epsilon-delta.py", "function": "epsilon_delta", "labels": ["fig:cont-epsilon-delta"], "sha256": "b92a030e117e9e5e1184505297adaa9b45363e573353a2c32d83062ee2f678d6", "alt": "Two copies of a rising curve with a horizontal band of height two epsilon and a vertical band of width two delta; the curve passes through the box where they cross. On the left epsilon is 0.5 and delta is about 0.22. On the right epsilon is 0.2 and delta about 0.095, so both bands are thinner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

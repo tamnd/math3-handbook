@@ -1,7 +1,7 @@
 ---
 title: Đa thức đối xứng
 source: content/A5-galois-theory/02-splitting-fields/07-splf-symmetric.md
-source_hash: "f6220216"
+source_hash: "b630643f"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ (\pi p)(x_1, \dots, x_n) = p(x_{\pi(1)}, \dots, x_{\pi(n)}) . $$
 Một đa thức $p \in R[x_1, \dots, x_n]$ là một **đa thức đối xứng** khi $\pi p = p$ với mọi $\pi \in S_n$. Các **đa thức đối xứng sơ cấp** là
 $$ e_k = \sum_{i_1 < i_2 < \dots < i_k} x_{i_1}x_{i_2}\cdots x_{i_k}, \qquad k = 1, \dots, n , $$
 với $e_0 = 1$ và $e_k = 0$ với $k > n$. Các **tổng lũy thừa** là $p_k = x_1^k + x_2^k + \dots + x_n^k$ với $k \geq 1$.
+:::
+
+::: lean def:splf-symmetric
 :::
 
 Với $n = 3$, với các biến $x, y, z$:
@@ -45,6 +48,9 @@ Mọi đa thức đối xứng $p \in R[x_1, \dots, x_n]$ là một đa thức t
 Sự tồn tại. Cho $p \neq 0$ đối xứng có bậc toàn phần $d$, với hạng tử cao nhất $c\,x^a$. Theo sự kiện 1, $a_1 \geq \dots \geq a_n$. Với $b_i = a_i - a_{i+1}$, đặt $p' = p - c\,e_1^{b_1}\cdots e_n^{b_n}$. Theo sự kiện 2, $p'$ không có hạng tử $x^a$, nên nó bằng không hoặc số mũ cao nhất của nó nhỏ hơn $a$. Nó đối xứng, và bậc toàn phần của nó nhiều nhất là $d$, vì $e_1^{b_1}\cdots e_n^{b_n}$ thuần nhất bậc $b_1 + 2b_2 + \dots + nb_n = a_1 + \dots + a_n \le d$. Có hữu hạn số mũ có bậc toàn phần nhiều nhất là $d$, nên lặp lại bước này sẽ đi tới 0 sau hữu hạn bước. Cộng các hạng tử đã trừ đi viết $p$ thành một đa thức theo các $e_k$.
 
 Tính duy nhất. Chỉ cần chỉ ra rằng $q(e_1, \dots, e_n) \neq 0$ với $q \neq 0$. Cho $q = \sum c_b\,y^b$. Theo sự kiện 2, $b \mapsto (b_1 + \dots + b_n, b_2 + \dots + b_n, \dots, b_n)$ là số mũ cao nhất của $e^b = e_1^{b_1}\cdots e_n^{b_n}$, và ánh xạ này là đơn ánh. Vậy các tích $e^b$ với $c_b \neq 0$ có các số mũ cao nhất phân biệt. Số mũ lớn nhất trong chúng chỉ xuất hiện trong một $e^b$, với hệ số $c_b \neq 0$, và không số hạng nào khác triệt tiêu nó.
+:::
+
+::: lean thm:splf-symmetric-fundamental
 :::
 
 Chứng minh là một thuật toán. @fig:splf-symmetric-reduction chạy nó trên $x^3 + y^3 + z^3$.
@@ -122,6 +128,9 @@ $$ -tE'(t) \equiv E(t)\,(p_1t + p_2t^2 + \dots + p_mt^m) \pmod{t^{m+1}} . $$
 Hệ số của $t^m$ ở vế trái là $-m(-1)^m e_m$. Ở vế phải nó là $\sum_{k=0}^{m-1}(-1)^k e_k p_{m-k}$. Chuyển mọi thứ về một vế cho đẳng thức cần chứng minh.
 :::
 
+::: lean prop:splf-newton-identities
+:::
+
 Các trường hợp $m = 1, 2, 3$ là
 $$ p_1 = e_1, \qquad p_2 = e_1p_1 - 2e_2 = e_1^2 - 2e_2, \qquad p_3 = e_1p_2 - e_2p_1 + 3e_3 = e_1^3 - 3e_1e_2 + 3e_3 . $$
 Đẳng thức cuối khớp với @ex:splf-sum-cubes. Với $m > n$ số hạng cuối bằng 0, và mỗi $p_m$ là một tổ hợp của $n$ tổng đứng trước. Đọc theo chiều ngược lại, các hằng đẳng thức cho $e_m$ từ $p_1, \dots, p_m$ khi ta chia được cho $m$ trong $R$, như trong $\mathbb{Q}$.
@@ -167,6 +176,9 @@ Một hàm đối xứng của các nghiệm của hai đa thức cho biết ch�
 ::: definition def:splf-resultant (Kết thức)
 Cho $f = a\prod_{i=1}^m(x - \alpha_i)$ và $g = b\prod_{j=1}^n(x - \beta_j)$ có bậc $m, n \geq 1$, với mọi nghiệm nằm trong một trường $L \supseteq K$. **Kết thức** của $f$ và $g$ là
 $$ \operatorname{Res}(f, g) = a^n\prod_{i=1}^m g(\alpha_i) = a^nb^m\prod_{i=1}^m\prod_{j=1}^n(\alpha_i - \beta_j) . $$
+:::
+
+::: lean def:splf-resultant
 :::
 
 Tích $\prod_i g(\alpha_i)$ là một đa thức đối xứng theo các $\alpha_i$ với hệ số trong $K$. Vậy $\operatorname{Res}(f, g)$ nằm trong $K$, theo @cor:splf-symmetric-roots áp dụng cho $f/a$. Nó bằng 0 đúng khi có một $\alpha_i$ bằng một $\beta_j$, tức là khi $f$ và $g$ có một nghiệm chung. Chẳng hạn $\operatorname{Res}((x - 1)(x - 2), x^2 + 1) = g(1)g(2) = 2 \cdot 5 = 10$.

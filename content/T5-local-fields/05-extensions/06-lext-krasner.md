@@ -31,6 +31,9 @@ $$ \lvert b - a'' \rvert = \lvert \sigma(b - a) \rvert = \lvert b - a \rvert . $
 Then $\lvert a'' - a \rvert \leq \max(\lvert a'' - b \rvert, \lvert b - a \rvert) = \lvert b - a \rvert$. Also $a''$ is a conjugate of $a$ over $K$. By @eq:lext-krasner this is possible only for $a'' = a$. So $a$ has no other conjugate over $K(b)$. Since $a$ is separable over $K(b)$, it lies in $K(b)$.
 :::
 
+::: lean thm:lext-krasner
+:::
+
 **Krasner's lemma** says that a point $b$ which is close to $a$ knows $a$: from $b$ and the elements of $K$ we can compute $a$ with field operations. @fig:lext-krasner shows the disk. It is as large as it can be with no other conjugate in it.
 
 ::: figure fig:lext-krasner {fig=t5-lext-krasner width=0.9}

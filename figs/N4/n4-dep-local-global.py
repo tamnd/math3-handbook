@@ -23,9 +23,9 @@ for k in range(4):
 assert abs(sum(GAPS) - (math.e ** 2 - 1.5 ** 4)) < 1e-12 and round(math.e ** 2 - 1.5 ** 4, 4) == 2.3266
 
 ALT = ("A solid exponential curve from (0, 1) to (2, 7.4). Below it the broken line of Euler's method joins five "
-       "dots. From each dot a dashed exponential curve runs to the time 2, so the dashed curves form a fan. Short "
-       "coloured segments at the dots show the error of each step, and a brace at the time 2 marks the global "
-       "error, the sum of the gaps of the fan.")
+       "dots. From each of the three inner dots a dashed exponential curve runs to the time 2, so the dashed curves "
+       "form a fan. Short coloured segments at the dots show the error of each step, and a brace at the time 2 marks "
+       "the global error, the sum of the gaps of the fan.")
 H_IN = 2.5
 
 

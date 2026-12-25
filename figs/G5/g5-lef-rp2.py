@@ -40,9 +40,9 @@ for s in np.linspace(0, 2 * math.pi, 50):
     p = np.array([math.cos(s), math.sin(s)])
     assert np.allclose(F(p), R @ p)
 
-ALT = ("A disc standing for the projective plane, with opposite boundary points identified. Arrows on three "
-       "circles turn by thirty degrees and move inward; arrows on the boundary only turn. The centre is a dot, "
-       "the one fixed point.")
+ALT = ("A disc standing for the projective plane, with opposite boundary points identified. Arrows that start on "
+       "three circles inside the disc turn by thirty degrees and move inward. No arrow starts on the boundary. The "
+       "centre is a dot, the one fixed point.")
 
 
 @figure("g5-lef-rp2", size=(FULL * 0.55, 2.6), alt=ALT)

@@ -18,9 +18,9 @@ P2 = [1 / ((2 * k + 1) * math.pi * 1j) for k in KS]
 assert all(abs(cmath.exp(1 / z) - 2j) < 1e-12 for z in P1)
 assert all(abs(cmath.exp(1 / z) + 1) < 1e-12 for z in P2)
 assert all(abs((1 / z).real - math.log(2)) < 1e-12 for z in P1)
-ALT = ("Two families of points that approach the origin from above and below: filled dots on a small circle "
-       "through 0 to the right of the vertical axis, and hollow dots on the vertical axis. Two small circles about "
-       "0 of radii 0.1 and 0.05.")
+ALT = ("Two families of points that approach the origin from above and below: filled dots on an arc of a large "
+       "circle through 0 to the right of the vertical axis, and hollow dots on the vertical axis. Two small circles "
+       "about 0 of radii 0.1 and 0.05.")
 
 
 @figure("n5-laur-casorati", size=(HALF, 2.1), aspect="equal", alt=ALT)

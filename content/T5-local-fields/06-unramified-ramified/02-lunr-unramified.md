@@ -6,6 +6,9 @@ title: Unramified extensions
 A finite extension $L/K$ is an **unramified extension** if $e(L/K) = 1$ and the residue extension $\ell/k$ is separable. An algebraic extension of $K$ is unramified if each finite extension of $K$ in it is unramified.
 :::
 
+::: lean def:lunr-unramified
+:::
+
 If $k$ is perfect, for example finite, then the second condition holds always. By @thm:lext-ef a finite extension of degree $n$ with a separable residue extension is unramified exactly if $f = n$.
 
 Such an extension is easy to construct. Take a separable irreducible polynomial over $k$ and lift its coefficients to $\mathcal{O}_K$ in any way. The surprise is that the choice of the lift has no influence on the field.

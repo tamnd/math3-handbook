@@ -4,7 +4,7 @@ title: Restriction, superposition, mapping and thinning
 
 P3 merged two Poisson processes on the line and split one by coins of a fixed bias. Both operations work on every Polish space, and a third one moves the points by a map.
 
-::: proposition prop:ppp-restriction (Restriction and superposition)
+::: proposition prop:ppp-restriction (Restriction and superposition) {lean="none: this library has not stated the independence of the restrictions yet"}
 1. Let $N$ be a Poisson point process with the intensity $\Lambda$, and let $B_1, B_2, \ldots$ be disjoint Borel sets. The restrictions $N(\cdot \cap B_1), N(\cdot \cap B_2), \ldots$ are independent Poisson point processes with the intensities $\Lambda(\cdot \cap B_j)$.
 2. Let $N_1, N_2, \ldots$ be independent Poisson point processes on $S$ with the intensities $\Lambda_1, \Lambda_2, \ldots$, and let $\Lambda = \sum_j \Lambda_j$ be σ-finite. Then $\sum_j N_j$ is a Poisson point process with the intensity $\Lambda$.
 :::
@@ -13,9 +13,6 @@ P3 merged two Poisson processes on the line and split one by coins of a fixed bi
 1. Each restriction satisfies @def:ppp-poisson. For the independence it is enough to take finitely many restrictions and finitely many counts of each, since these counts give π-systems that generate the σ-algebras (@thm:indep-pi-system). The sets used inside $B_j$ cut $B_j$ into finitely many disjoint pieces. The counts of the pieces, for all $j$ together, are independent. So the groups of counts for the different $j$ are independent by @thm:indep-grouping.
 
 2. Let $N = \sum_j N_j$. By @lem:ppp-poisson-sum, $N(A) \sim \operatorname{Poisson}(\Lambda(A))$. For disjoint $A_1, \ldots, A_k$ all the variables $N_j(A_i)$ are independent, so the sums over $j$ are independent. If $S_n$ increases to $S$ with $\Lambda(S_n) < \infty$, then $N(S_n) < \infty$ almost surely, and as in Step 2 of @thm:ppp-existence the points of all $N_j$ form one list. So $N$ is a point process.
-:::
-
-::: lean prop:ppp-restriction
 :::
 
 Part 2 extends @prop:mkv-superposition to countably many processes on any Polish space.

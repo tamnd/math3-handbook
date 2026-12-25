@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T5-local-fields/07-ramification-groups/exercises.md
-source_hash: "c36ca27e"
+source_hash: "8df17315"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,6 +109,9 @@ example {G R : Type*} [Group G] [CommRing R] [MulSemiringAction G R] (I : Ideal 
     (h * g * h⁻¹) • x - x ∈ I := by
   sorry
 ```
+:::
+
+::: lean exr:lrmg-lean-inertia
 :::
 
 ## Thảo luận

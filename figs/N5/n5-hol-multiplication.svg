@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="138.91pt" height="132.32pt" viewBox="0 0 138.91 132.32">
-<!-- figure n5-hol-multiplication from figs/N5/n5-hol-multiplication.py, function multiplication; fig:hol-multiplication -->
-<metadata id="m3-figure">{"name": "n5-hol-multiplication", "source": "figs/N5/n5-hol-multiplication.py", "function": "multiplication", "labels": ["fig:hol-multiplication"], "sha256": "7ca2b18ee3c5a119d0246d0d9312b2c43402fb7b656e5577eea8ac427be60753", "alt": "The complex plane with two triangles that share the corner 0. The first, lightly shaded, has corners 0, 1 and 0.5 + 0.75i. The second, larger and turned by 45 degrees, has corners 0, 1 + i and -0.25 + 1.25i. A small arc at 0 marks the angle pi/4 between 1 and 1 + i."}</metadata>
+<!-- figure n5-hol-multiplication from figs/N5/n5-hol-multiplication.py, function multiplication; no label -->
+<metadata id="m3-figure">{"name": "n5-hol-multiplication", "source": "figs/N5/n5-hol-multiplication.py", "function": "multiplication", "labels": ["fig:hol-multiplication"], "sha256": "154b769c5b035dd10354590c508b1d7061f8f1d82970c3404f3b6b8a6c647a22", "alt": "The complex plane with two triangles that share the corner 0. The first, lightly shaded, has corners 0, 1 and 0.5 + 0.75i. The second, larger and turned by 45 degrees, has corners 0, 1 + i and -0.25 + 1.25i. A small arc at 0 marks the angle pi/4 between 1 and 1 + i."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -39,14 +39,16 @@
 <path clip-rule="nonzero" d="M 44 26.39 L 45 26.39 L 45 122 L 44 122 Z M 44 26.39 "/>
 </clipPath>
 </defs>
-<path fill="#e1e3e6" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 60.21 -114.29 L 115.71 -114.29 L 87.96 -72.65 Z M 60.21 -114.29 " transform="matrix(0.995, 0, 0, -0.995, -15.615, -1.166)"/>
-<path fill="#ead5e1" stroke-width="0.797" stroke="#962c6a" stroke-miterlimit="10" d="M 60.21 -114.29 L 115.71 -58.79 L 46.32 -44.9 Z M 60.21 -114.29 " transform="matrix(0.995, 0, 0, -0.995, -15.615, -1.166)"/>
+<path fill="#ead5e1" d="M 44.29 112.54 L 99.5 57.32 L 30.47 43.51 Z M 44.29 112.54 "/>
+<path fill="#e1e3e6" d="M 44.29 112.54 L 99.5 112.54 L 71.89 71.12 Z M 44.29 112.54 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 26.9 -114.29 L 151.97 -114.29 " transform="matrix(0.995, 0, 0, -0.995, -15.615, -1.166)"/>
 </g>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 60.21 -122.6 L 60.21 -16.95 " transform="matrix(0.995, 0, 0, -0.995, -15.615, -1.166)"/>
 </g>
+<path fill="none" stroke-width="0.797" stroke="#962c6a" stroke-miterlimit="10" d="M 60.21 -114.29 L 115.71 -58.79 L 46.32 -44.9 Z M 60.21 -114.29 " transform="matrix(0.995, 0, 0, -0.995, -15.615, -1.166)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 60.21 -114.29 L 115.71 -114.29 L 87.96 -72.65 Z M 60.21 -114.29 " transform="matrix(0.995, 0, 0, -0.995, -15.615, -1.166)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 76.14 -114.29 L 76.14 -113.73 L 76.11 -113.19 L 76.05 -112.65 L 76 -112.11 L 75.91 -111.57 L 75.8 -111.03 L 75.69 -110.52 L 75.54 -109.99 L 75.4 -109.48 L 75.23 -108.94 L 75.03 -108.43 L 74.83 -107.94 L 74.61 -107.43 L 74.35 -106.95 L 74.1 -106.47 L 73.82 -105.99 L 73.53 -105.53 L 73.22 -105.08 L 72.91 -104.66 L 72.57 -104.23 L 72.23 -103.81 L 71.86 -103.41 L 71.46 -103.01 " transform="matrix(0.995, 0, 0, -0.995, -15.615, -1.166)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 115.71 -115.77 L 115.71 -112.79 " transform="matrix(0.995, 0, 0, -0.995, -15.615, -1.166)"/>
 <g fill="#1f2328">

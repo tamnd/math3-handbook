@@ -1,7 +1,7 @@
 ---
 title: "Độ dài của một giải thức"
 source: content/A10-homological-algebra/03-resolutions/07-resl-length.md
-source_hash: "7c42c332"
+source_hash: "62303bbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Các hàng $0 \to \Omega_{n+1}(P) \to P_n \to \Omega_n(P) \to 0$ là khớp vớ
 
 ::: definition def:resl-dimension (Chiều xạ ảnh và chiều nội xạ)
 **Chiều xạ ảnh** $\operatorname{pd} M$ là số $n \geq 0$ nhỏ nhất sao cho $M$ có một giải thức xạ ảnh có độ dài không quá $n$. **Chiều nội xạ** $\operatorname{id} M$ là số $n \geq 0$ nhỏ nhất sao cho $M$ có một giải thức nội xạ có độ dài không quá $n$. Nếu không có $n$ như vậy, chiều là $\infty$.
+:::
+
+::: lean def:resl-dimension
 :::
 
 Vậy $\operatorname{pd} M = 0$ đúng khi $M$ là xạ ảnh, và $\operatorname{pd} 0 = 0$. Một giải thức ngắn cho một cận trên. Định lý tiếp theo nói rằng một giải thức là đủ để quyết định.

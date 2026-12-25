@@ -40,7 +40,7 @@ ALT = ("Four pictures. A single point e zero. A segment from e zero to e one wit
 POS = {0: "below left", 1: "below right", 2: "above", 3: "above"}
 
 
-def draw(c, V, n, shade=None, hidden=()):
+def draw(c, V, n, shade=None, hidden=(), pos=POS):
     if shade:
         c.region([V[i] for i in shade], color="accent", k=0.65)
     for i, j in edges(n):
@@ -48,7 +48,7 @@ def draw(c, V, n, shade=None, hidden=()):
         c.segment(V[i], V[j], color="ink", width=0.8, dash=dash)
         c.arrow(V[i] + 0.45 * (V[j] - V[i]), V[i] + 0.58 * (V[j] - V[i]), width=0.8)
     for i in range(n + 1):
-        c.point(V[i], f"e_{i}", pos=POS[i], r=1.8, size="footnotesize", halo=True)
+        c.point(V[i], f"e_{i}", pos=pos[i], r=1.8, size="footnotesize", halo=True)
 
 
 @figure("g5-shom-simplices", size=(FULL * 0.95, 1.35), panels=4, ratios=(0.35, 1.1, 1.1, 1.3), alt=ALT)
@@ -58,4 +58,4 @@ def plot(a, b, c, d):
     draw(b, SEG, 1)
     b.view(-0.1, 1.1, -0.1, 1.0)
     draw(c, TRI, 2)
-    draw(d, TET, 3, shade=FACE0, hidden=((0, 2),))
+    draw(d, TET, 3, shade=FACE0, hidden=((0, 2),), pos={**POS, 2: "above left"})

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.17pt" height="150.04pt" viewBox="0 0 232.17 150.04">
 <!-- figure n3-bder-quadratic from figs/N3/n3-bder-quadratic.py, function quadratic; fig:bder-quadratic -->
-<metadata id="m3-figure">{"name": "n3-bder-quadratic", "source": "figs/N3/n3-bder-quadratic.py", "function": "quadratic", "labels": ["fig:bder-quadratic"], "sha256": "7178aa121418608fb22cce87f0063c6b470f6f113ee1e96d6e056b987f8cd9c7", "alt": "Axes with the step k from 0 to 14 and the error on a log scale from 1 down to 10 to the minus 16. A row of squares falls along a straight line, about one power of ten per step. Four dots fall faster and faster, from 0.14 to 10 to the minus 3, then 10 to the minus 8, then the rounding level."}</metadata>
+<metadata id="m3-figure">{"name": "n3-bder-quadratic", "source": "figs/N3/n3-bder-quadratic.py", "function": "quadratic", "labels": ["fig:bder-quadratic"], "sha256": "d58b26315e79a7146372197787d44844de273048b8eb0ac2bc2ca5741800cf5d", "alt": "Axes with the step k from 0 to 14 and the error on a log scale from 1 down to 10 to the minus 16. A row of hollow dots falls along a straight line, about one power of ten per step. Four filled dots fall faster and faster, from 0.14 to 10 to the minus 3, then to about 10 to the minus 7, then the rounding level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

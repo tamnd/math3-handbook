@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.58pt" height="176.22pt" viewBox="0 0 372.58 176.22">
 <!-- figure g8-rcur-loop from figs/G8/g8-rcur-loop.py, function loop; fig:rcur-loop -->
-<metadata id="m3-figure">{"name": "g8-rcur-loop", "source": "figs/G8/g8-rcur-loop.py", "function": "loop", "labels": ["fig:rcur-loop"], "sha256": "b1a57809973d39f5712ba9bf491f64ae80e4cb9363b63ea4c4d97232fd6d5dd7", "alt": "Two panels. On the left a piece of a sphere with a square of coordinate lines. Arrows along the square show a vector that is carried around. At the start corner the vector that comes back is turned by about 26 degrees. On the right nine points that go down to 0 along a line as h goes to 0."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rcur-loop", "source": "figs/G8/g8-rcur-loop.py", "function": "loop", "labels": ["fig:rcur-loop"], "sha256": "e54f9eca20ce820ca19fc9f75902201135cbc84b5438e443c8d49f490417210c", "alt": "Two panels. On the left a piece of a sphere with a square of coordinate lines. Arrows along the square show a vector that is carried around. At the start corner the vector that comes back is turned by about 26 degrees. On the right nine points that go down to 0 along a line as h goes to 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -347,9 +347,11 @@
 <path fill="none" stroke-width="1.594" stroke="#6e962c" stroke-miterlimit="10" d="M 63.7 -48.79 L 85.88 -28.34 " transform="matrix(0.996, 0, 0, -0.996, -6.057, 2.023)"/>
 <path fill="#6e962c" stroke-width="1.049" stroke="#6e962c" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0.732, -0.675, -0.675, -0.732, 77.642, 31.899)"/>
 <path fill="#1f2328" d="M 59.16 50.59 L 59.02 49.91 L 58.63 49.32 L 58.04 48.93 L 57.36 48.79 L 56.65 48.93 L 56.06 49.32 L 55.69 49.91 L 55.55 50.59 L 55.69 51.3 L 56.06 51.89 L 56.65 52.29 L 57.36 52.4 L 58.04 52.29 L 58.63 51.89 L 59.02 51.3 Z M 59.16 50.59 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 98.46 37.04 L 91.96 37.04 C 91.41 37.04 90.97 37.49 90.97 38.04 L 90.97 42.61 C 90.97 43.15 91.41 43.6 91.96 43.6 L 98.46 43.6 C 99.01 43.6 99.45 43.15 99.45 42.61 L 99.45 38.04 C 99.45 37.49 99.01 37.04 98.46 37.04 Z M 98.46 37.04 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="92.459" y="42.015"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 87.82 17.27 L 76.57 17.27 C 76.02 17.27 75.58 17.71 75.58 18.26 L 75.58 24.54 C 75.58 25.09 76.02 25.53 76.57 25.53 L 87.82 25.53 C 88.36 25.53 88.81 25.09 88.81 24.54 L 88.81 18.26 C 88.81 17.71 88.36 17.27 87.82 17.27 Z M 87.82 17.27 "/>
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-1" x="77.067" y="23.948"/>
 </g>

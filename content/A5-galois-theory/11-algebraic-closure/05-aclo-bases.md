@@ -10,6 +10,9 @@ A transcendence basis is the analogue of a basis of a vector space. This section
 Let $L/K$ be an extension. A **transcendence basis** of $L/K$ is a subset $B \subseteq L$ that is algebraically independent over $K$ and such that $L$ is algebraic over $K(B)$. The **transcendence degree** of $L/K$, written $\operatorname{trdeg}_K L$, is the cardinality of a transcendence basis.
 :::
 
+::: lean def:aclo-basis
+:::
+
 The definition of the transcendence degree makes sense only after @thm:aclo-degree-invariant, which shows that all transcendence bases have the same size. A transcendence basis splits the extension into two parts (@fig:aclo-tower): a purely transcendental part $K(B)/K$ (@def:aclo-pure), isomorphic to a field of rational functions, and an algebraic part $L/K(B)$.
 
 ::: figure fig:aclo-tower {fig=a5-aclo-tower width=0.8}
@@ -37,6 +40,9 @@ So every element of $B_k$ is algebraic over $K(B_{k+1})$, and $L$ is algebraic o
 If $m > n$, the induction reaches $k = n$, and $B_n = \{c_1, \dots, c_n\}$ is a transcendence basis. Then $c_{n+1}$ is algebraic over $K(c_1, \dots, c_n)$, against the independence of $C$. So $m \leq n$. Hence every independent set has at most $n$ elements. Every other transcendence basis $C$ is then finite with $|C| \leq n$, and by symmetry $n \leq |C|$.
 
 Now let $B$ and $C$ be infinite transcendence bases. Each $b \in B$ is algebraic over $K(C)$, so it is algebraic over $K(C_b)$ for a finite set $C_b \subseteq C$. Let $C' = \bigcup_{b \in B} C_b$. Then $B \subseteq \operatorname{cl}(C')$, so $L$ is algebraic over $K(C')$. If some $c \in C$ were not in $C'$, then $c$ would be algebraic over $K(C')$, against the independence of $C$. So $C = C'$ is a union of $|B|$ finite sets, and $|C| \leq |B| \cdot \aleph_0$ by @thm:crd-union-bound. Since $B$ is infinite, $|B| \cdot \aleph_0 = |B|$ (@prop:crd-max), so $|C| \leq |B|$. By symmetry $|B| \leq |C|$, and $|B| = |C|$ by the Schröder-Bernstein theorem (@thm:schroeder-bernstein).
+:::
+
+::: lean thm:aclo-degree-invariant
 :::
 
 Part 1 is the analogue of @thm:fld-basis-exists for vector spaces.
@@ -183,6 +189,9 @@ Let $L$ and $L'$ be algebraically closed fields with the same characteristic, an
 
 ::: proof
 Let $B$ and $B'$ be transcendence bases of $L/k$ and $L'/k$, and let $\beta \colon B \to B'$ be a bijection. Since $B$ and $B'$ are algebraically independent, $\beta$ extends to an isomorphism $\sigma \colon k(B) \to k(B')$, as in the discussion after @def:aclo-independent. Now $L$ is algebraic over $k(B)$ and algebraically closed, so it is an algebraic closure of $k(B)$. In the same way $L'$ is an algebraic closure of $k(B')$, and so of $k(B)$ through $\sigma$. By @thm:aclo-uniqueness, $\sigma$ extends to an isomorphism $L \to L'$.
+:::
+
+::: lean prop:aclo-closed-isomorphic
 :::
 
 For $\mathbb{C}$ the transcendence degree over $\mathbb{Q}$ is the cardinality of $\mathbb{R}$. A transcendence basis $B$ cannot be countable: then $\mathbb{Q}(B)$ would be countable, and so would the elements algebraic over it, by the proof of @prop:aclo-countable, but these are all of $\mathbb{C}$. A sharper count of the same kind gives $|B| = |\mathbb{R}|$.

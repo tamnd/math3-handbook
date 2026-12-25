@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.33pt" height="122.28pt" viewBox="0 0 224.33 122.28">
 <!-- figure n5-ent-elementary from figs/N5/n5-ent-elementary.py, function elementary; fig:ent-elementary -->
-<metadata id="m3-figure">{"name": "n5-ent-elementary", "source": "figs/N5/n5-ent-elementary.py", "function": "elementary", "labels": ["fig:ent-elementary"], "sha256": "b7682fbd75a4b4d363a6b352ce2dd28061d0a1503752bcd39a220f40ca51405c", "alt": "A graph over x from -1 to 1 with a logarithmic vertical scale from 1e-4 to 1. Three solid curves dip towards 0 at x = 0, more steeply for larger p, and all reach 1 at x = 1. Three dashed curves, the powers |x|, |x|^2 and |x|^3, lie above the solid curve of the same colour."}</metadata>
+<metadata id="m3-figure">{"name": "n5-ent-elementary", "source": "figs/N5/n5-ent-elementary.py", "function": "elementary", "labels": ["fig:ent-elementary"], "sha256": "dbd95ed8394bffaf160808afd3d18224a2f49fb457ad9a2b8a6ff73c9b3cf46c", "alt": "A graph over x from -1 to 1 with a logarithmic vertical scale from 1e-4 to 1. Three solid curves dip towards 0 at x = 0, more steeply for larger p, and all reach 1 at x = 1. Two dashed curves, the powers |x|^2 and |x|^3, lie above the solid curves for p = 1 and p = 2; for p = 0 the solid curve is |x| itself."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

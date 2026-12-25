@@ -1,0 +1,3 @@
+# The alt text of figs/T8/t8-dbak-small-values.py in Vietnamese.
+alt:
+  t8-dbak-small-values: "Hai trục với b từ 1 đến 1000 và giá trị của dạng từ 1 xuống đến một phần triệu, cả hai đều là trục lôgarit. Kể từ b = 3, một đám điểm nằm giữa 1 và đường thẳng b^-2. Tám điểm lớn hơn đánh dấu các cặp tốt nhất, mỗi điểm thấp hơn mọi điểm ở bên trái nó. Đường cong 3^-b/2 giảm dốc và ra khỏi hình ở gần b = 12."

@@ -1,7 +1,7 @@
 ---
 title: "Cấu xạ tách"
 source: content/G13-schemes/06-separated-and-proper/02-vlc-separated.md
-source_hash: "ddc7169c"
+source_hash: "af213d35"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,8 +34,14 @@ Cho $f : X \to S$ là một cấu xạ giữa các lược đồ.
 3. Một phép nhúng đóng có ảnh đóng. Ngược lại, giả sử $\Delta_X(X)$ là đóng. Khi đó $O$ và phần bù của $\Delta_X(X)$ tạo thành một phủ mở của $X \times_S X$. Trên $O$, cấu xạ là một phép nhúng đóng theo phần 2. Trên phần bù, nó là cấu xạ từ lược đồ rỗng, và đây cũng là một phép nhúng đóng.
 :::
 
+::: lean prop:vlc-diagonal
+:::
+
 ::: definition def:vlc-separated (Cấu xạ tách)
 Một cấu xạ $f : X \to S$ là một **cấu xạ tách** nếu đường chéo $\Delta_X : X \to X \times_S X$ của nó là một phép nhúng đóng. Khi đó ta cũng nói rằng $X$ *tách trên* $S$. Một lược đồ là *tách* nếu nó tách trên $\operatorname{Spec}\mathbb{Z}$.
+:::
+
+::: lean def:vlc-separated
 :::
 
 Theo phần 3, đây là một điều kiện về một tập con. Hạt nhân của $A \otimes_R A \to A$ được sinh bởi các phần tử $a \otimes 1 - 1 \otimes a$. Thật vậy, nếu $\sum_i a_ib_i = 0$ thì $\sum_i a_i \otimes b_i = \sum_i (a_i \otimes 1)(1 \otimes b_i - b_i \otimes 1)$. Các phần tử này là các phương trình của đường chéo, giống như $x - y$ đối với đường thẳng.
@@ -74,6 +80,9 @@ Cho $S = \bigcup_i S_i$ là một phủ mở, và cho $X_i$ là nghịch ảnh c
 3. Lấy phủ của $\mathbb{P}^n_R$ gồm các tập mở afin $U_i$ với các vành $A_i = R[x_0/x_i, \dots, x_n/x_i]$ của @eq:schm-pieces. Giao của các tập ứng với $i$ và $j$ là afin, và vành của nó thu được từ $A_i$ bằng cách thêm nghịch đảo của $x_j/x_i$ (@eq:schm-overlap). Nghịch đảo này là $x_i/x_j \in A_j$. Vậy vành này được sinh bởi các ảnh của $A_i$ và $A_j$.
 :::
 
+::: lean prop:vlc-examples
+:::
+
 ::: proposition prop:vlc-separated-rules (Các quy tắc cho cấu xạ tách)
 1. Tính tách mang tính địa phương trên đích. Nó được bảo toàn khi đổi cơ sở và khi lấy hợp thành.
 2. Cho $f : X \to Y$ và $g : Y \to S$ là các cấu xạ. Nếu $g \circ f$ là tách thì $f$ là tách.
@@ -82,6 +91,9 @@ Cho $S = \bigcup_i S_i$ là một phủ mở, và cho $X_i$ là nghịch ảnh c
 ::: proof
 1. Chứng minh của @prop:vlc-examples cho thấy tính chất này mang tính địa phương trên đích. Với một cấu xạ $S' \to S$ và $X' = X \times_S S'$, lược đồ $X' \times_{S'} X'$ là $(X \times_S X) \times_S S'$, như bạn thấy từ các điểm với giá trị trong $T$. Vậy $\Delta_{X'}$ là phép đổi cơ sở của $\Delta_X$, và các phép nhúng đóng được bảo toàn khi đổi cơ sở (@prop:fpr-immersions). Phần về hợp thành là @exr:vlc-composition.
 2. Các điểm của $X \times_Y X$ với giá trị trong $T$ là các cặp $(a, b)$ gồm các điểm của $X \times_S X$ với giá trị trong $T$ mà $f \circ a = f \circ b$. Vậy cấu xạ $m : X \times_Y X \to X \times_S X$ là phép đổi cơ sở của phép nhúng $\Delta_Y : Y \to Y \times_S Y$. Do đó nó là một phép nhúng, và nó là đơn ánh. Đường chéo của $g \circ f$ là $m \circ \Delta$, trong đó $\Delta$ là đường chéo của $f$. Vậy $\Delta(X)$ là nghịch ảnh qua $m$ của một tập đóng, nên nó đóng.
+:::
+
+::: lean prop:vlc-separated-rules
 :::
 
 Theo các quy tắc này, một lược đồ trên một lược đồ afin $S$ là tách trên $S$ khi và chỉ khi nó tách trên $\operatorname{Spec}\mathbb{Z}$. Vậy với một cơ sở afin, từ “tách” không cần nhắc đến cơ sở.
@@ -98,6 +110,9 @@ Một cấu xạ $f : X \to S$ là tựa tách khi và chỉ khi $\Delta_X : X \
 Các tập $U \times_S V$ với các tập mở afin $W \subseteq S$ và $U, V \subseteq f^{-1}(W)$ là afin và phủ $X \times_S X$. Nghịch ảnh của $U \times_S V$ qua $\Delta_X$ là $U \cap V$. Nếu $f$ là tựa tách thì mọi $U \cap V$ như vậy là tựa compact, và $\Delta_X$ là tựa compact theo @thm:mph-affine-local. Ngược lại, giả sử $\Delta_X$ là tựa compact, cho $W \subseteq S$ là afin và mở, và cho $P$ và $Q$ là các tập con mở tựa compact của $f^{-1}(W)$. Chúng là các hợp hữu hạn của các tập mở afin $U_i$ và $V_j$. Mỗi $U_i \cap V_j$ là nghịch ảnh của một tập mở afin, nên nó là tựa compact. Vậy $P \cap Q$ là tựa compact.
 
 Một phép nhúng đóng là afin theo @cor:fpr-closed-pieces, nên nó là tựa compact. Điều này cho khẳng định cuối cùng.
+:::
+
+::: lean prop:vlc-quasi-separated
 :::
 
 ## Các đa tạp của G7

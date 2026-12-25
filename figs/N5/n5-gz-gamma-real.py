@@ -31,8 +31,8 @@ for n in range(5):
     assert all((-1) ** (n + 1) * math.gamma(-n - k / 10) > 0 for k in range(1, 10))
 
 ALT = ("The graph of the gamma function between -4.6 and 4.6. On the right it falls from large values near 0 to a "
-       "minimum near 1.46 and rises again through 1, 1, 2 and 6. On the left there are vertical dashed lines at 0, "
-       "-1, -2, -3 and -4, and between them branches that alternate in sign and shrink in height.")
+       "minimum near 1.46 and rises again through 1, 1 and 2 at x = 1, 2 and 3. On the left there are vertical "
+       "dashed lines at 0, -1, -2, -3 and -4, and between them branches that alternate in sign and shrink in height.")
 
 
 def piece(a, b, ym=5.0):

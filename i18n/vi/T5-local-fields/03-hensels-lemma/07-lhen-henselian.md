@@ -1,7 +1,7 @@
 ---
 title: "Vành Hensel"
 source: content/T5-local-fields/03-hensels-lemma/07-lhen-henselian.md
-source_hash: "1d0f7b4b"
+source_hash: "61373cda"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong chương này, tính đầy đủ chỉ được dùng cho một mục đ�
 
 ::: definition def:lhen-henselian (Vành Hensel)
 Cho $A$ là một vành địa phương giao hoán với iđêan tối đại $\mathfrak{m}$ và trường thặng dư $k$. $A$ là một **vành Hensel** nếu với mọi $f \in A[x]$ có hệ số cao nhất 1, mỗi nghiệm đơn của $\bar f$ trong $k$ là rút gọn của một nghiệm của $f$ trong $A$. Một giá trị tuyệt đối phi Archimedes trên một trường $K$ có tính chất Hensel nếu vành định giá $\mathcal{O}_K$ của nó là một vành Hensel.
+:::
+
+::: lean def:lhen-henselian
 :::
 
 Nghiệm được nâng là duy nhất trong mọi vành địa phương. Nếu $b$ và $b + h$ là các nghiệm với $h \in \mathfrak{m}$ và $f'(b)$ khả nghịch thì $0 = f(b + h) = h(f'(b) + gh)$ với $g \in A$, và nhân tử thứ hai khả nghịch.

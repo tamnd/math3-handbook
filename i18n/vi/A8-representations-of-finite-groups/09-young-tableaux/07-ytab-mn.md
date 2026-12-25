@@ -1,7 +1,7 @@
 ---
 title: "Quy tắc Murnaghan-Nakayama"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/07-ytab-mn.md
-source_hash: "da2ccbf8"
+source_hash: "d03b98e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\nu \subseteq \lambda$ là các phân hoạch, với biểu đồ của $\n
 
 ::: definition def:ytab-border-strip (Dải biên)
 Một biểu đồ lệch $\gamma = \lambda/\nu$ là một **dải biên** của $\lambda$ nếu nó có các tính chất sau. Nó khác rỗng, hai ô bất kỳ của nó được nối bởi một chuỗi các ô kề nhau của $\gamma$, và nó không chứa hình vuông $2 \times 2$ nào gồm các ô. Cỡ $|\gamma|$ của nó là số ô của nó, và độ cao $\operatorname{ht}(\gamma)$ của nó là số hàng của nó trừ đi $1$.
+:::
+
+::: lean def:ytab-border-strip
 :::
 
 Một dải biên còn được gọi là một móc viền. Nó chạy dọc mép dưới bên phải của $\lambda$, và bỏ nó đi thì còn lại biểu đồ $\nu$. @fig:ytab-border-strips cho thấy ba dải biên cỡ $3$ của $(4, 3, 2, 1)$.

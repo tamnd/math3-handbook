@@ -10,6 +10,9 @@ The construction of @prop:wedge-construction works over each commutative ring. A
 The [[exterior-algebra|exterior algebra]] of a module $M$ is $\Lambda(M) = T(M)/J$. We write $x_1 \wedge \dots \wedge x_k$ for the class of $x_1 \otimes \dots \otimes x_k$. The degree $k$ part is the [[exterior-power|exterior power]] $\Lambda^k(M) = T^k(M)/J_k$.
 :::
 
+::: lean def:talg-exterior-algebra
+:::
+
 In $\Lambda(M)$ we have $x \wedge x = 0$. Expand $(x + y) \wedge (x + y) = 0$ to get
 $$ x \wedge y = -\, y \wedge x \qquad (x, y \in M) . $$ {#eq:talg-anticommute}
 So a swap of neighbours changes the sign, and a repeated factor gives $0$.
@@ -30,6 +33,9 @@ Let $M$ be free with the basis $e_1, \dots, e_n$. For a subset $S = \{s_1 < \dot
 
 ::: proof
 By @lem:talg-words, the products $e_{i_1} \wedge \dots \wedge e_{i_k}$ span. Those with a repeated index are $0$, and the others are $\pm e_S$ by @eq:talg-anticommute. For independence, let $L_S(x_1, \dots, x_k)$ be the determinant of the rows $s_1, \dots, s_k$ of the matrix with the columns $x_1, \dots, x_k$. It is alternating, so it is a linear form on $\Lambda^k(M)$, with $L_S(e_T) = 1$ if $T = S$ and $0$ if $T \neq S$. Apply $L_S$ to a relation $\sum_T c_T e_T = 0$ to get $c_S = 0$.
+:::
+
+::: lean thm:talg-exterior-basis
 :::
 
 The same spanning argument shows: if $M$ has $n$ generators, then $\Lambda^k(M) = 0$ for $k > n$.

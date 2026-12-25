@@ -13,6 +13,9 @@ Let $V$ be an irreducible complex representation of a group $G$ of finite dimens
 If there is no invariant bilinear form $b \ne 0$, then $V$ is not self-dual, and it has the *complex* type.
 :::
 
+::: lean def:sutw-type
+:::
+
 Here $b$ is invariant if $b(gv, gw) = b(v, w)$. An invariant $b$ is the same as a $G$-map $V \to V^*$, $v \mapsto b(v, \cdot)$. The dual $V^*$ is irreducible too. By @prop:sutw-schur a map $b \ne 0$ is bijective, so $V \cong V^*$ is [self-dual]{.idx}, and $b$ is unique up to a factor. The form $b'(v, w) = b(w, v)$ is invariant too, so $b' = cb$, and $b'' = b$ gives $c = \pm1$. Hence each $V$ has exactly one type.
 
 ::: proposition prop:sutw-structure (What the types mean) {lean="none: the proof is long and is left to a later pass"}

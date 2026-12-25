@@ -1,7 +1,7 @@
 ---
 title: Phạm trù đóng
 source: content/F6-category-theory/10-monoidal-closed/06-mcc-closed.md
-source_hash: "4c05f0d4"
+source_hash: "65b5a690"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ Phần 1 của @prop:adj-exponential cho phép liên hợp $- \times A \dashv (-
 2. với mỗi $x$ trong $X$
 3. | đặt $\hat{f}(x)$ là mã $\sum_y f(x, y) |Z|^y$ của ánh xạ $y \mapsto f(x, y)$
 4. trả về $\hat{f}$; với phép ngược, liệt kê $\operatorname{ev}(g(x), y)$ với mọi $x$ và $y$
+:::
+
+::: lean alg:mcc-curry
 :::
 
 ```go file=examples/F6/monoidal/monoidal.go region=curry

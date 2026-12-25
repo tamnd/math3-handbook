@@ -26,6 +26,9 @@ $$ \frac{g^{(k)}(t)}{t} = s \, p_k(s) \, e^{-s} \longrightarrow 0 \qquad (t \to 
 since $e^{s}$ grows faster than each polynomial in $s$. So $g^{(k+1)}(0) = 0$. The same limit shows that $g^{(k+1)}(t) \to 0$ as $t \to 0^+$, so each derivative is continuous at $0$.
 :::
 
+::: lean lem:pou-flat
+:::
+
 The first polynomials are $p_1(s) = s^2$ and $p_2(s) = s^4 - 2s^3$. So $g'(t) = e^{-1/t}/t^2$ and $g''(t) = (1 - 2t) e^{-1/t}/t^4$ for $t > 0$. @fig:pou-bump (a) draws $g$, $g'$ and $g''$. All three leave the axis at $0$ so slowly that no derivative can see the corner.
 
 The Taylor series of $g$ at $0$ is $0$, and $g$ is not $0$ for $t > 0$. So $g$ is smooth but not analytic at $0$. This is not a defect. An analytic function on an interval that vanishes on a smaller open interval vanishes on the whole interval. So an analytic function can never be $1$ near one point and $0$ near another, and bump functions must be smooth functions that are not analytic. This is the main reason why the theory of smooth manifolds uses smooth functions and not analytic ones.
@@ -44,6 +47,9 @@ Then $h$ is smooth on $\mathbb{R}$, $h(t) = 0$ for $t \le 0$, $h(t) = 1$ for $t 
 The denominator is positive at each $t$: for $t > 0$ the term $g(t)$ is positive, and for $t \le 0$ the term $g(1 - t)$ is positive. So $h$ is a quotient of smooth functions with a denominator that is never $0$, and it is smooth. For $t \le 0$ the numerator is $0$. For $t \ge 1$, $g(1 - t) = 0$ and $h(t) = 1$. For $0 < t < 1$ both terms are positive, so $0 < h(t) < 1$. The sum $h(t) + h(1 - t)$ has the numerator $g(t) + g(1 - t)$, equal to the denominator. Finally, $1/h(t) = 1 + g(1 - t)/g(t)$ for $0 < t < 1$, and $g(1 - t)/g(t) = \exp\big( 1/t - 1/(1 - t) \big)$ decreases as $t$ increases.
 :::
 
+::: lean lem:pou-step
+:::
+
 @fig:pou-bump (b) draws $h$ and its derivative. The derivative is a smooth function that is positive on $(0, 1)$ and $0$ elsewhere, with all its derivatives $0$ at $0$ and at $1$.
 
 ## Bump functions on Euclidean space
@@ -60,6 +66,9 @@ A translate $b_{r,R}(\mathbf{x} - \mathbf{a})$ is $1$ on $\bar{B}_r(\mathbf{a})$
 
 ::: definition def:pou-bump (Bump function)
 Let $M$ be a smooth manifold, let $A \subseteq M$ be a closed set, and let $U \supseteq A$ be open. A **bump function** for $A$ supported in $U$ is a smooth function $\psi \colon M \to [0, 1]$ with $\psi = 1$ on $A$ and $\operatorname{supp} \psi \subseteq U$.
+:::
+
+::: lean def:pou-bump
 :::
 
 So $b_{r,R}$ is a bump function for $\bar{B}_r$ supported in each open set that contains $\bar{B}_R$, for instance in $B_{R'}$ with $R' > R$. The function of @lem:tgt-bump is a bump function for a closed neighbourhood of a point, supported in a given open neighbourhood $W$. On a manifold, bumps for points come from bumps on $\mathbb{R}^n$ by a chart. Bumps for arbitrary closed sets need many charts at once, and @prop:pou-cutoff builds them with a partition of unity.

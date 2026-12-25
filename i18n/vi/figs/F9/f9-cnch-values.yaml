@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-cnch-values.py in Vietnamese.
+'Cantor': 'Cantor'
+'K\"onig': 'K\"onig'
+alt:
+  f9-cnch-values: "Một đường thẳng với các dấu cho các bản số aleph_0, aleph_1, aleph_2, aleph_3, aleph_4, rồi đến các dấu chấm, rồi đến aleph_omega và aleph_{omega + 1}. Các dấu của aleph_0 và aleph_omega rỗng và bị gạch chéo, với các tên Cantor và König ở bên dưới. Mọi dấu khác là các hình tròn tô đặc."

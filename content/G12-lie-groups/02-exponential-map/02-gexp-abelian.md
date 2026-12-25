@@ -5,7 +5,7 @@ title: Abelian groups
 Suppose first that the brackets vanish. Two facts from Chapter 1 are used in the whole chapter (@thm:gliea-ad, @eq:gliea-ad-exp). For $g \in G$ and $X \in \mathfrak{g}$ we have $g \exp(X) g^{-1} = \exp(\operatorname{Ad}(g) X)$, and
 $$ \operatorname{Ad}(\exp X) = e^{\operatorname{ad} X} , \qquad \operatorname{ad} X(Y) = [X, Y] . $$ {#eq:gexp-ad}
 
-::: lemma lem:gexp-commuting (Commuting elements)
+::: lemma lem:gexp-commuting (Commuting elements) {lean="none: Mathlib has the exponential map only for matrices and normed algebras, not for a Lie group"}
 Let $X, Y \in \mathfrak{g}$ with $[X, Y] = 0$. Then $\exp X \exp Y = \exp(X + Y) = \exp Y \exp X$.
 :::
 
@@ -29,6 +29,9 @@ We use induction on the dimension $n$ of the Euclidean space. If $\Gamma = \{0\}
 *The group $p(\Gamma)$ is discrete in $W$.* Let $\gamma \in \Gamma$ with $p(\gamma) \ne 0$. Subtract from $\gamma$ a multiple $m v_1$ with $m \in \mathbb{Z}$, so that the part of $\gamma$ along $v_1$ has a length of at most $\frac{1}{2} |v_1|$. This does not change $p(\gamma)$, and $\gamma$ is still not $0$. As $v_1$ is a shortest vector, $|v_1|^2 \le |\gamma|^2 \le |p(\gamma)|^2 + \frac{1}{4} |v_1|^2$. So $|p(\gamma)| \ge \frac{\sqrt{3}}{2} |v_1|$.
 
 *A basis.* By induction there are $v_2, \dots, v_k \in \Gamma$ for which $p(v_2), \dots, p(v_k)$ are independent and span $p(\Gamma)$ over $\mathbb{Z}$. Then $v_1, \dots, v_k$ are independent. For $\gamma \in \Gamma$ there are integers $m_i$ with $p(\gamma) = \sum_{i \ge 2} m_i p(v_i)$, so $\delta = \gamma - \sum_{i \ge 2} m_i v_i$ lies in $\Gamma \cap \mathbb{R} v_1$. Subtract a multiple $m_1 v_1$ of $v_1$, so that a vector of length at most $\frac{1}{2} |v_1|$ is left. It lies in $\Gamma$, so it is $0$. So $\gamma = \sum_{i \ge 1} m_i v_i$.
+:::
+
+::: lean lem:gexp-discrete
 :::
 
 @fig:gexp-discrete shows the step from $v_1$ to $v_2$. The lemma needs that $\Gamma$ is discrete. The subgroup $\mathbb{Z} + \mathbb{Z}\sqrt{2}$ of $\mathbb{R}$ contains $(\sqrt{2} - 1)^m$ for each $m \ge 1$, and these elements tend to $0$. A4 proves that each subgroup of $\mathbb{Z}^n$ is free of rank at most $n$ (@thm:snf-submodule-free). Here $\Gamma$ is not given inside a group $\mathbb{Z}^n$.

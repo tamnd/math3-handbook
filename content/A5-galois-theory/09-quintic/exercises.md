@@ -66,6 +66,9 @@ example (n : ℕ) (hn : 5 ≤ n) : ¬ Group.IsSolvable (Equiv.Perm (Fin n)) := b
 ```
 :::
 
+::: lean exr:quin-lean-s5
+:::
+
 ::: exercise exr:quin-transitive-transposition {level=3}
 Let $p$ be a prime and $G \subseteq S_p$ a transitive subgroup that contains a transposition. Show that $G = S_p$. (Write $i \sim j$ when $i = j$ or $(i\ j) \in G$. Show that $\sim$ is an equivalence relation, that $G$ permutes its classes, and that the classes have equal size.)
 :::

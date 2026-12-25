@@ -62,7 +62,7 @@ The theorem has two uses. For $B = W(A')$ with a perfect ring $A'$ it says that 
 A homomorphism $h$ of perfect rings of characteristic $p$ and its lift $H = W(h)$. The vertical maps are the reductions modulo $p$, $x \mapsto x_0$. The dashed arrow is the only ring homomorphism that makes the square commute.
 :::
 
-::: corollary cor:lwit-unramified (Finite fields)
+::: corollary cor:lwit-unramified (Finite fields) {lean="none: this library has only the prime field, not the other finite fields"}
 1. $W(\mathbb{F}_p) \cong \mathbb{Z}_p$ and $W_n(\mathbb{F}_p) \cong \mathbb{Z}/p^n$.
 2. Let $q = p^f$, and let $K_f$ be the unramified extension of $\mathbb{Q}_p$ of degree $f$. Then $W(\mathbb{F}_q) \cong \mathcal{O}_{K_f}$. The isomorphism maps $[a]$ to the Teichmüller representative of $a$, and $F$ to the generator $\varphi$ of $\operatorname{Gal}(K_f/\mathbb{Q}_p)$ in @cor:lunr-each-degree.
 :::
@@ -77,7 +77,7 @@ By @ex:lcdv-digits-of-two the number $2 \in \mathbb{Z}_5$ has the Teichmüller d
 Over $\mathbb{F}_4$ digits and components are different. By @ex:lwit-first-carries the element $1 + \omega \in \mathbb{Z}_2[\omega]$ has the digits $a_0 = \omega^2$ and $a_1 = \omega^2$. Its components are $x_0 = \omega^2$ and $x_1 = a_1^2 = \omega$. The polynomial $S_1$ gives the same: for $(1, 0) + (\omega, 0)$ it is $-1 \cdot \omega = \omega$.
 :::
 
-::: corollary cor:lwit-dvr (Perfect fields)
+::: corollary cor:lwit-dvr (Perfect fields) {lean="none: this library has not stated the completeness, the residue field and the uniqueness yet"}
 Let $k$ be a perfect field of characteristic $p$. Then $W(k)$ is a complete [[discrete-valuation-ring|discrete valuation ring]] of characteristic $0$ with the uniformizer $p$ and the residue field $k$. Each other such ring $B$ is isomorphic to $W(k)$ by exactly one isomorphism that induces the identity on $k$.
 :::
 

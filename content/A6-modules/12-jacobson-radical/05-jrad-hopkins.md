@@ -14,6 +14,9 @@ Let $M = \bigoplus_{a \in A} S_a$ be a direct sum of simple modules. Then $M$ is
 If $A$ is finite, the sums $S_{a_1} \oplus \dots \oplus S_{a_i}$ form a composition series of length $|A|$, so $M$ has finite length and both chain conditions hold (@thm:flen-finite-length). If $A$ is infinite, choose distinct $a_1, a_2, \ldots \in A$. The sums $\bigoplus_{i \leq n} S_{a_i}$ increase for ever, and the sums $\bigoplus_{a \neq a_1, \dots, a_n} S_a$ decrease for ever.
 :::
 
+::: lean lem:jrad-semisimple-chains
+:::
+
 ## The theorem
 
 ::: theorem thm:jrad-hopkins-levitzki (Hopkins-Levitzki theorem)
@@ -26,6 +29,9 @@ $$ M \supseteq JM \supseteq J^2 M \supseteq \dots \supseteq J^k M = 0 . $$
 Each layer $V_i = J^i M / J^{i+1} M$ is killed by $J$, so it is a module over $R/J$, and its $R$-submodules are its $R/J$-submodules. Since $R/J$ is semisimple (@thm:jrad-semisimple-quotient), $V_i$ is a semisimple module (@thm:ssm-ring-modules).
 
 Suppose $M$ is Artinian. Then each $V_i$ is Artinian, as a quotient of a submodule (@prop:flen-extension). By @lem:jrad-semisimple-chains each $V_i$ has finite length. By induction downward on $i$, from $J^kM = 0$ and with @thm:flen-length-additive, each $J^iM$ has finite length, and so has $M$. So $M$ is Noetherian. If $M$ is Noetherian, the same argument with Noetherian in place of Artinian gives finite length, so $M$ is Artinian. For $M = R$ this gives the last sentence.
+:::
+
+::: lean thm:jrad-hopkins-levitzki
 :::
 
 The proof gives the length: $\ell(M) = \sum_i \ell(J^i M / J^{i+1} M)$. For $R = T_3(k)$, look at the left module $R$. Left multiplication by $E_{jj}$ keeps the entries in row $j$ and clears the others. So $R/J \cong S_1 \oplus S_2 \oplus S_3$, while $J/J^2$, spanned by the images of $E_{12}$ and $E_{23}$, is $S_1 \oplus S_2$, and $J^2 = kE_{13}$ is $S_1$ (@fig:jrad-filtration). So $\ell(R) = 3 + 2 + 1 = 6 = \dim_k R$. The factor $S_1$ occurs three times, $S_2$ twice and $S_3$ once.

@@ -12,6 +12,9 @@ Let $X$ be a scheme. The **dimension of a scheme** $X$ is the supremum $\dim X$ 
 Let $Z \subseteq X$ be an irreducible closed subset. The **codimension of a closed subset** $Z$ in $X$ is the supremum $\operatorname{codim}(Z, X)$ of the $n$ for which there is such a chain with $Z_0 = Z$.
 :::
 
+::: lean def:mph-dimension
+:::
+
 ::: proposition prop:mph-dimension-local (Dimension and local rings) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a scheme.
 

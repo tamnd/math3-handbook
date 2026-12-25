@@ -75,6 +75,9 @@ Let $C$ be the smallest number with $\big| \int_a^b e^{i\lambda\varphi(x)} \, dx
 Prove in Lean that the disc of radius $10$ contains exactly $317$ integer points.
 :::
 
+::: lean exr:hos-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend with the spiral of the introduction why the point where the phase stands still gives most of the integral.

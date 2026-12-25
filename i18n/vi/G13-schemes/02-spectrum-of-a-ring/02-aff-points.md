@@ -1,7 +1,7 @@
 ---
 title: "Các điểm và tôpô"
 source: content/G13-schemes/02-spectrum-of-a-ring/02-aff-points.md
-source_hash: "ecea1261"
+source_hash: "ddbbfd96"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Iđêan nguyên tố $\mathfrak{p}_x$ có một trường thặng dư (@def:lclz
 Cho $x$ là một điểm của $\operatorname{Spec} A$ với iđêan nguyên tố $\mathfrak{p} = \mathfrak{p}_x$. Ta gọi **trường thặng dư của một điểm** $x$ là trường
 $$ \kappa(x) = A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}} , $$
 đó cũng là trường các thương của $A/\mathfrak{p}$. *Giá trị* $f(x) \in \kappa(x)$ của một phần tử $f \in A$ tại $x$ là ảnh của $f$ qua $A \to A/\mathfrak{p} \to \kappa(x)$.
+:::
+
+::: lean def:aff-residue-field
 :::
 
 Hạt nhân của $A \to \kappa(x)$ là $\mathfrak{p}_x$. Vậy $f(x) = 0$ khi và chỉ khi $f \in \mathfrak{p}_x$. Như trong A7, $V(I)$ là tập các không điểm chung của các phần tử của $I$, và $D(f)$ là tập mà tại đó $f$ khác không. Một phân thức $a/s \in A_{\mathfrak{p}}$ cũng có một giá trị tại $x$, đó là thương $a(x)/s(x)$, vì $s(x) \ne 0$. Nếu $\mathfrak{p}$ là một iđêan tối đại thì $A/\mathfrak{p}$ đã là một trường, và nó là $\kappa(x)$. Các iđêan tối đại là các điểm đóng, vì bao đóng của $x$ là $V(\mathfrak{p}_x)$ (@ex:prsp-closure-point).

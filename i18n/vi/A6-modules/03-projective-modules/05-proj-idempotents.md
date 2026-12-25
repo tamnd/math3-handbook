@@ -1,7 +1,7 @@
 ---
 title: Ma trận lũy đẳng
 source: content/A6-modules/03-projective-modules/05-proj-idempotents.md
-source_hash: "be711d65"
+source_hash: "6521bcbb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một môđun xạ ảnh hữu hạn sinh là một hạng tử trực tiếp của một $R^n$ nào đó, và một hạng tử trực tiếp là ảnh của một tự đồng cấu lũy đẳng. Trên một vành bất kỳ, ta viết các phần tử của $R^n$ dưới dạng hàng. Theo Chương 1 (@thm:lmod-end-free và @sec:lmod-free), các tự đồng cấu của $R^n$ là các ánh xạ $u \mapsto ua$ với $a \in M_n(R)$, và ánh xạ hợp của $u \mapsto ua$ rồi $u \mapsto ub$ là $u \mapsto uab$. Vậy tự đồng cấu $u \mapsto ue$ là lũy đẳng khi và chỉ khi $e^2 = e$ trong $M_n(R)$.
 
-::: theorem thm:proj-idempotent (Môđun xạ ảnh và ma trận lũy đẳng)
+::: theorem thm:proj-idempotent (Môđun xạ ảnh và ma trận lũy đẳng) {lean="none: thư viện này chưa phát biểu các phần 1 và 3"}
 Cho $R$ là một vành.
 
 1. Một $R$-môđun trái $P$ là hữu hạn sinh và xạ ảnh khi và chỉ khi $P \cong R^n e = \{ue : u \in R^n\}$ với một $n$ nào đó và một phần tử lũy đẳng $e \in M_n(R)$ nào đó.
@@ -40,6 +40,9 @@ Cho $k$ là một trường và $e \in M_n(k)$ là một phần tử lũy đẳn
 Ta cho ma trận tác động lên cột. Theo 2 của @thm:proj-idempotent cho cột, $k^n = ek^n \oplus (1 - e)k^n$, và $(1 - e)k^n = \ker e$. Trên $ek^n$ ánh xạ $e$ là ánh xạ đồng nhất, vì $e(ev) = ev$, còn trên $\ker e$ nó bằng $0$. Lấy một cơ sở của $ek^n$, gồm $r$ vectơ, rồi tiếp theo là một cơ sở của $\ker e$. Trong cơ sở này $e$ có ma trận $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$. Vết không đổi qua phép liên hợp, nên $\operatorname{tr} e = r \cdot 1$. Hai phần tử lũy đẳng hạng $r$ đều liên hợp với cùng một ma trận đường chéo, nên chúng liên hợp với nhau. Các ma trận liên hợp có cùng hạng.
 :::
 
+::: lean prop:proj-trace-rank
+:::
+
 @fig:proj-idempotent minh họa sự phân tích trong chứng minh với $e = \begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}$. Trong cơ sở $(1, 0)$, $(1, -1)$, ma trận của nó là $\operatorname{diag}(1, 0)$, có vết $1$ và hạng $1$. Trong đặc số $p$, vết chỉ cho hạng theo modulo $p$: trên $\mathbb{F}_2$, ma trận đơn vị của $M_2(\mathbb{F}_2)$ có vết $0$ và hạng $2$.
 
 ::: figure fig:proj-idempotent {fig=a6-proj-idempotent width=0.85}
@@ -56,6 +59,9 @@ Trên một miền nguyên $R$ có trường các thương $K$, một phần t�
 1. Tính $e^2$ và so sánh với $e$ từng phần tử một. Nếu chúng khác nhau, dừng lại.
 2. Trả về tổng các phần tử đường chéo làm vết.
 3. Trên $\mathbb{Z}$ hoặc $\mathbb{Q}$, tính hạng trên $\mathbb{Q}$ bằng khử Gauss. Trên $\mathbb{Z}[\sqrt{-5}]$, thay mỗi phần tử $a + b\sqrt{-5}$ bằng khối $2 \times 2$ là $\begin{pmatrix} a & -5b \\ b & a \end{pmatrix}$, tính hạng của kết quả trên $\mathbb{Q}$ rồi chia cho $2$.
+:::
+
+::: lean alg:proj-idempotent
 :::
 
 Khối ở bước 3 là ma trận của phép nhân với $a + b\sqrt{-5}$ trên $K = \mathbb{Q}(\sqrt{-5})$ trong cơ sở $1$, $\sqrt{-5}$. Vậy ma trận khối là ma trận của $e$ xem như một ánh xạ $\mathbb{Q}$-tuyến tính của $K^n$. Vì $K$ có số chiều $2$ trên $\mathbb{Q}$, hạng của nó trên $\mathbb{Q}$ gấp đôi hạng của $e$ trên $K$. Trường hợp $\mathbb{Z}[\sqrt{-5}]$ trong `examples/A6/projective`:

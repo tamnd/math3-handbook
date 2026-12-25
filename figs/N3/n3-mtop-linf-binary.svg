@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.29pt" height="79.55pt" viewBox="0 0 377.29 79.55">
 <!-- figure n3-mtop-linf-binary from figs/N3/n3-mtop-linf-binary.py, function binary; fig:mtop-linf-binary -->
-<metadata id="m3-figure">{"name": "n3-mtop-linf-binary", "source": "figs/N3/n3-mtop-linf-binary.py", "function": "binary", "labels": ["fig:mtop-linf-binary"], "sha256": "25bdeaa6fd3bf1be2fa5959a7421706ed941dc5fbde36d97632eb411153f1a4e", "alt": "Twelve columns k = 1 to 12. In each column a filled dot marks the term s_k, 0 or 1, with a shaded bar from s_k - 1/2 to s_k + 1/2, and a ring marks t_k with a bar of a second colour. In most columns the two dots coincide and the bars overlap. In the columns 3, 6 and 10 one dot is at 0 and the other at 1, and the two bars meet only at height 1/2."}</metadata>
+<metadata id="m3-figure">{"name": "n3-mtop-linf-binary", "source": "figs/N3/n3-mtop-linf-binary.py", "function": "binary", "labels": ["fig:mtop-linf-binary"], "sha256": "b9c4c6ebfafec4da7868532d74fe7830e611fab633946d7d77cba522a7acfb0a", "alt": "Twelve columns k = 1 to 12. In each column a filled dot marks the term s_k, 0 or 1, with a shaded bar from s_k - 1/2 to s_k + 1/2, and a ring marks t_k with a bar of a second colour. In most columns the two dots have the same height and the two bars stand side by side. In the columns 3, 6 and 10 one dot is at 0 and the other at 1, and the two bars meet only at height 1/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

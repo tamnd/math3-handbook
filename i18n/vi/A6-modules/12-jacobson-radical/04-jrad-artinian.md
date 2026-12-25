@@ -1,7 +1,7 @@
 ---
 title: Căn của một vành Artin
 source: content/A6-modules/12-jacobson-radical/04-jrad-artinian.md
-source_hash: "591340c9"
+source_hash: "635fef82"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $R$ là một vành Artin trái và $J = J(R)$. Khi đó $J^k = 0$ với m�
 Dây chuyền iđêan trái $J \supseteq J^2 \supseteq J^3 \supseteq \cdots$ dừng, nên có một $k$ với $J^k = J^{k+1} = \cdots$. Đặt $I = J^k$, sao cho $I^2 = I$, và giả sử $I \neq 0$. Tập các iđêan trái $L$ với $IL \neq 0$ chứa $R$, nên nó có một phần tử tối tiểu $L$ (@def:flen-artinian-module). Vì $IL \neq 0$, có $a \in L$ với $Ia \neq 0$. Khi đó $Ia$ là một iđêan trái nằm trong $L$, và $I(Ia) = I^2 a = Ia \neq 0$. Do tính tối tiểu, $Ia = L$, nên $a = xa$ với một $x \in I \subseteq J$ nào đó. Khi đó $(1 - x)a = 0$, và $1 - x$ là một phần tử khả nghịch theo @thm:jrad-characterizations, nên $a = 0$. Điều này mâu thuẫn với $Ia \neq 0$. Vậy $J^k = 0$.
 
 Một iđêan trái lũy linh là nil, và một iđêan trái nil nằm trong $J$ theo @prop:jrad-nil-in-radical. Vì $J$ lũy linh, nó là iđêan trái lớn nhất thuộc cả hai loại.
+:::
+
+::: lean thm:jrad-artinian-nilpotent
 :::
 
 Mỗi môđun đơn bị $J$ linh hóa, nên các $R$-môđun đơn chính là các $R/J$-môđun đơn. Định lý tiếp theo cho thấy $R/J$ là nửa đơn, nên Chương 11 liệt kê chúng.
@@ -33,6 +36,9 @@ Cho $R$ là một vành Artin trái và $J = J(R)$.
 1. Vành $R/J$ là Artin trái, như một thương của $R$ (@prop:flen-extension). Cho $L/J$ là một iđêan trái lũy linh của $R/J$, với $L^m \subseteq J$. Với $J^k = 0$ từ @thm:jrad-artinian-nilpotent, $L^{mk} \subseteq J^k = 0$, nên $L$ lũy linh và $L \subseteq J$. Vậy $L/J = 0$, và $R/J$ là nửa đơn theo @thm:artw-no-nilpotent.
 
 2. Nếu $J = 0$, thì $R \cong R/J$ là nửa đơn theo 1. Nếu $R$ là nửa đơn, thì $J$ là một iđêan trái lũy linh theo @thm:jrad-artinian-nilpotent, nên $J = 0$ theo @thm:artw-no-nilpotent.
+:::
+
+::: lean thm:jrad-semisimple-quotient
 :::
 
 Vậy một vành là nửa đơn đúng khi nó là Artin trái với $J(R) = 0$, vì một vành nửa đơn có độ dài hữu hạn (@cor:ssm-ring-finite). Cả hai điều kiện đều cần: $\mathbb{Z}$ có $J = 0$ nhưng không Artin, còn $T_2(k)$ là Artin với $J \neq 0$.

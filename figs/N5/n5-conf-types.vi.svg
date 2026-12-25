@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.28pt" height="133.82pt" viewBox="0 0 345.28 133.82">
 <!-- figure n5-conf-types from figs/N5/n5-conf-types.py, function types; fig:conf-types -->
-<metadata id="m3-figure">{"name": "n5-conf-types", "source": "figs/N5/n5-conf-types.py", "function": "types", "labels": ["fig:conf-types"], "sha256": "5c879391192883be3a78c74df886d2358c11d493d898c144200ae00e9f9cd662", "alt": "Left: three circles, two around the point 1 and one around -1, each carrying twelve equally spaced orbit points of an elliptic map. Right: four circles through -1 and 1, each carrying orbit points that start near -1 and crowd together near 1."}</metadata>
+<metadata id="m3-figure">{"name": "n5-conf-types", "source": "figs/N5/n5-conf-types.py", "function": "types", "labels": ["fig:conf-types"], "sha256": "c190c564e2d42841fbcddf4a3acc5d3461ee6a9e32d984d2aa06fdeee3856381", "alt": "Left: three circles, two around the point 1 and one around -1, each carrying twelve orbit points of an elliptic map. Right: four circles through -1 and 1, each carrying orbit points that start near -1 and crowd together near 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

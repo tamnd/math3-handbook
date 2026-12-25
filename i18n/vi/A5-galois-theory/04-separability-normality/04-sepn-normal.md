@@ -1,7 +1,7 @@
 ---
 title: Mở rộng chuẩn tắc
 source: content/A5-galois-theory/04-separability-normality/04-sepn-normal.md
-source_hash: "385d6f14"
+source_hash: "ef095cc5"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trường $\mathbb{Q}(\sqrt[3]{2})$ nằm trong $\mathbb{R}$. Nó chứa một n
 
 ::: definition def:sepn-normal (Mở rộng chuẩn tắc)
 Một mở rộng đại số $L/K$ là một **mở rộng chuẩn tắc** khi mọi đa thức bất khả quy trong $K[x]$ có một nghiệm trong $L$ đều phân rã trên $L$.
+:::
+
+::: lean def:sepn-normal
 :::
 
 Nói cách khác, cùng với mỗi phần tử $\alpha \in L$, trường $L$ chứa mọi nghiệm của $m_\alpha$. @fig:sepn-normal đặt các căn bậc ba của 2 cạnh hai trường.
@@ -34,6 +37,9 @@ Giả sử $L$ là một trường phân rã của $f$ trên $K$. Cho $g \in K[x
 Theo @thm:splf-extension, có một đẳng cấu $\tau \colon K(\beta) \to K(\beta')$ cố định $K$ và biến $\beta$ thành $\beta'$. Trường $L$ là một trường phân rã của $f$ trên $K(\beta)$, vì nó chứa $\beta$ và được sinh bởi các nghiệm của $f$. Tương tự, $L(\beta')$ là một trường phân rã của $f$ trên $K(\beta')$. Vì $\tau$ cố định các hệ số của $f$, @thm:splf-uniqueness mở rộng $\tau$ thành một đẳng cấu $L \to L(\beta')$. Vậy $[L : K(\beta)] = [L(\beta') : K(\beta')]$.
 
 Cả $K(\beta)$ và $K(\beta')$ đều có bậc $\deg g$ trên $K$ (@thm:fext-degree-minpoly). Theo công thức tháp, $[L : K] = [L(\beta') : K]$. Vì $L \subseteq L(\beta')$, công thức tháp cho $[L(\beta') : L] = 1$, nên $\beta' \in L$. Mọi nghiệm của $g$ đều nằm trong $L$, và $g$ phân rã trên $L$.
+:::
+
+::: lean thm:sepn-normal-splitting
 :::
 
 ::: example ex:sepn-normal-examples (Chuẩn tắc và không chuẩn tắc)
@@ -64,6 +70,9 @@ Một mở rộng hữu hạn không chuẩn tắc nằm bên trong một mở r
 
 ::: definition def:sepn-normal-closure (Bao đóng chuẩn tắc)
 Cho $L/K$ là một mở rộng hữu hạn. Một **bao đóng chuẩn tắc của một mở rộng** $L/K$ là một mở rộng $M$ của $L$ sao cho $M/K$ chuẩn tắc và không có trường $N$ nào với $L \subseteq N \subsetneq M$ chuẩn tắc trên $K$.
+:::
+
+::: lean def:sepn-normal-closure
 :::
 
 Để dựng một bao đóng như vậy, viết $L = K(\alpha_1, \dots, \alpha_n)$ và cho $M$ là một trường phân rã trên $L$ của $f = m_{\alpha_1}\cdots m_{\alpha_n}$, tích các đa thức tối tiểu trên $K$. Các $\alpha_i$ nằm trong số các nghiệm của $f$, nên $M$ được sinh trên $K$ bởi các nghiệm của $f$. Do đó $M$ là một trường phân rã của $f$ trên $K$, và chuẩn tắc theo @thm:sepn-normal-splitting. Nếu $L \subseteq N \subseteq M$ với $N/K$ chuẩn tắc, thì mỗi $m_{\alpha_i}$ có nghiệm $\alpha_i$ trong $N$, nên nó phân rã trên $N$. Khi đó $N$ chứa mọi nghiệm của $f$, và $N = M$.

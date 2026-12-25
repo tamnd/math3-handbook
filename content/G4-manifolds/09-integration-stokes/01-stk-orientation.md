@@ -18,12 +18,18 @@ On a manifold we choose an orientation of each tangent space, and we want the ch
 Let $M$ be a smooth manifold of dimension $n \ge 1$, with or without boundary. A pointwise orientation of $M$ chooses an orientation of $T_pM$ for each $p \in M$. A chart $(U, x)$ is positive if its coordinate basis is positive at each point of $U$, and negative if it is negative at each point. The pointwise orientation is continuous if each point of $M$ lies in the domain of a chart that is positive or negative. An **orientation of a manifold** is a continuous pointwise orientation. A manifold is **orientable** if it has an orientation. An oriented manifold is a manifold with a chosen orientation.
 :::
 
+::: lean def:stk-orientation
+:::
+
 A $0$-manifold is a set of points, and an orientation of it is a choice of a sign at each point. If $M$ is connected and orientable, it has exactly two orientations. Indeed, two orientations agree on an open set and disagree on an open set, by the continuity, and one of these sets is empty. The opposite orientation of an oriented $M$ is written $-M$.
 
 Charts give a second description. Two positive charts $(U, x)$ and $(V, y)$ change the positive basis $(\partial / \partial x^i)$ into the positive basis $(\partial / \partial y^j)$ by the Jacobian matrix of the transition $y \circ x^{-1}$. So the [[jacobian-determinant|Jacobian determinant]] of the transition is positive on $x(U \cap V)$.
 
 ::: definition def:stk-oriented-atlas (Oriented atlas)
 An **oriented atlas** of $M$ is an atlas whose transition maps all have a positive Jacobian determinant at each point.
+:::
+
+::: lean def:stk-oriented-atlas
 :::
 
 If $n \ge 2$ or $\partial M$ is empty, the positive charts of an orientation form an oriented atlas, by the next paragraph. Conversely, an oriented atlas defines an orientation: at $p$ take the class of the coordinate basis of any chart of the atlas at $p$. The transitions have positive determinants, so the class does not depend on the chart, and each chart of the atlas is positive. So a manifold of dimension $n \ge 2$, or without boundary, is orientable if and only if it has an oriented atlas.

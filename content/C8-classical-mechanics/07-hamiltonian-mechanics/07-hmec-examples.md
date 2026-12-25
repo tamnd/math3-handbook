@@ -47,6 +47,9 @@ Let a point of mass $m$ and charge $e$ move in the fields with the potentials $\
     since the second derivatives are symmetric in $i$ and $j$ and the products $dx^i \wedge dx^j$ change sign. By @prop:lagm-lorentz the motions $x(t)$ are the solutions of an equation that contains only the fields. So both Lagrangians have the same motions $x(t)$. Along one of them the momenta are $m\mathbf{v} + e\mathbf{A}$ and $m\mathbf{v} + e\mathbf{A} + e\nabla\chi$.
 :::
 
+::: lean prop:hmec-magnetic
+:::
+
 So $m\mathbf{v}$ can be measured, and the canonical momentum $p$ depends on the choice of $\mathbf{A}$. A magnetic field does no work, and @eq:hmec-magnetic shows it: $H$ is the kinetic energy plus $e\phi$.
 
 ::: example ex:hmec-magnetic (Three curves for one motion)

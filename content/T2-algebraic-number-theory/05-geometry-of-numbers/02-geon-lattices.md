@@ -42,7 +42,7 @@ The lattice with the basis $(2, 1)$, $(-1, 2)$, and its cell of area $5$. The lo
 
 Often a group of vectors is given without a basis, as the image of an ideal is. The next theorem recognizes a lattice from the distances of its points. We call a subgroup $\Gamma$ of $\mathbb{R}^n$ *discrete* when every ball contains only finitely many points of $\Gamma$. It is enough that one ball around $0$ contains no point of $\Gamma$ except $0$. For then two points of $\Gamma$ have at least the distance $\varepsilon$, the radius of this ball, and a bounded set contains only finitely many such points.
 
-::: theorem thm:geon-discrete (Discrete subgroups)
+::: theorem thm:geon-discrete (Discrete subgroups) {lean="none: this library has only one direction, for lattices of full rank"}
 A subgroup $\Gamma$ of $\mathbb{R}^n$ is discrete if and only if $\Gamma = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_r$ for linearly independent vectors $v_1, \dots, v_r$ with $0 \leq r \leq n$. So the lattices in $\mathbb{R}^n$ are the discrete subgroups that span $\mathbb{R}^n$.
 :::
 
@@ -56,9 +56,6 @@ with real numbers $t_i$ and $s$. Consider the $\gamma \in \Gamma$ with $0 \leq t
 The vectors $v_1, \dots, v_r$ are independent, because $s_0 \neq 0$. We show that they generate $\Gamma$. Let $\gamma \in \Gamma$ be as in @eq:geon-discrete-coordinates, and subtract $\lfloor s/s_0 \rfloor v_r$. The new last coordinate is in $[0, s_0)$. Then subtract integer multiples of $v_1, \dots, v_{r-1}$ so that the other coordinates come into $[0, 1)$. The result $\gamma'$ is in $\Gamma$. Its last coordinate is $0$, since a positive one would contradict the choice of $s_0$. So $\gamma' \in \Gamma \cap V$ is in $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_{r-1}$, and $\gamma$ is in $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_r$.
 
 For the last sentence, $r = n$ holds exactly when $\Gamma$ spans $\mathbb{R}^n$.
-:::
-
-::: lean thm:geon-discrete
 :::
 
 ::: example ex:geon-not-discrete (A dense group)

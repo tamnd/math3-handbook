@@ -31,7 +31,7 @@ ALT = ("Four small charts of l(nO) for n from 0 to 8, for genus 0, 1, 2 and 3. T
 def dims(cs):
     for g, c in enumerate(cs):
         c.view(-1.6, N + 1.3, -1.6, N + 2.2)
-        c.axes(0, N, 0, N + 1, xlabel="n", ylabel="", xticks=[4, 8], yticks=[4, 8] , over=0.5, zero="")
+        c.axes(0, N, 0, N + 1, xlabel="n", ylabel="", xticks=[4, 8], yticks=[4, 8], over=1.1, zero="")
         c.segment((0, 1), (N, N + 1), color="muted", width=style.CTRL, dash="dashed")
         if g:
             c.segment((g - 1, 0), (N, N + 1 - g), color="muted", width=style.CTRL, dash="dashed")

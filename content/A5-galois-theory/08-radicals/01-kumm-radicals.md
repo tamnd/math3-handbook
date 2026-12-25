@@ -24,6 +24,9 @@ Put $a = -x$, $b = u$ and $c = v$. The left side becomes $-x^3 + u^3 + v^3 + 3uv
 $$ x^3 + px + q = (x - (u + v))(x - (\omega u + \omega^2 v))(x - (\omega^2 u + \omega v)) . $$
 :::
 
+::: lean prop:kumm-cardano
+:::
+
 The three expressions of @prop:kumm-cardano are **Cardano's formula**. Written out, the first root is
 $$ x = \sqrt[3]{-\frac q2 + \sqrt{\frac{q^2}{4} + \frac{p^3}{27}}} + \sqrt[3]{-\frac q2 - \sqrt{\frac{q^2}{4} + \frac{p^3}{27}}} , $$
 where the two cube roots must have product $-p/3$. The algorithm below follows the proposition. It chooses the second cube root from the first, as the proof does.
@@ -73,12 +76,18 @@ $$ K = K_0 \subseteq K_1 \subseteq \dots \subseteq K_r $$
 with $K_i = K_{i-1}(\alpha_i)$ and $\alpha_i^{n_i} \in K_{i-1}$ for some integer $n_i \geq 1$, for each $i$. An extension $L/K$ is a **radical extension** when $L = K_r$ for some radical tower over $K$.
 :::
 
+::: lean def:kumm-radical-extension
+:::
+
 For example, $\mathbb{Q}(\sqrt[3]{2}, \omega)$ is radical over $\mathbb{Q}$, with $\alpha_1 = \omega$, $n_1 = 3$, $\alpha_2 = \sqrt[3]{2}$ and $n_2 = 3$. The field $\mathbb{Q}(\sqrt{1 + \sqrt 2})$ is radical, with $\alpha_1 = \sqrt 2$ and $\alpha_2 = \sqrt{1 + \sqrt 2}$. A radical extension need not be normal: $\mathbb{Q}(\sqrt[3]{2})$ is radical but not normal over $\mathbb{Q}$.
 
 We may take each $n_i$ prime. If $\alpha^{ab} \in K$, then $\beta = \alpha^b$ has $\beta^a \in K$, and $\alpha^b = \beta \in K(\beta)$. So the step $K \subseteq K(\alpha)$ splits into $K \subseteq K(\beta) \subseteq K(\beta, \alpha)$ with exponents $a$ and $b$. Repeating this splits every exponent into its prime factors.
 
 ::: definition def:kumm-solvable-radicals (Solvable by radicals)
 Let $K$ be a field of characteristic 0. A polynomial $f \in K[x]$ is **solvable by radicals** over $K$ when there are a radical extension $R/K$ and a splitting field $L$ of $f$ over $K$ with $L \subseteq R$.
+:::
+
+::: lean def:kumm-solvable-radicals
 :::
 
 The tower above shows that every cubic over a subfield of $\mathbb{C}$ is solvable by radicals. The definition asks only that the roots lie in a radical extension. The splitting field itself need not be radical, as the next pitfall shows.

@@ -73,3 +73,6 @@ Use @alg:tdrf-quiver to find the dimensions of $\operatorname{Ext}^i(M, N)$ for 
 ::: exercise exr:tdrf-lean {level=2 lean=true}
 State and prove in Lean with Mathlib that two total derived functors of $F$ on the right are isomorphic. Use the class `Functor.IsRightDerivedFunctor`.
 :::
+
+::: lean exr:tdrf-lean
+:::

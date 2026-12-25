@@ -14,11 +14,17 @@ Let $A \xrightarrow{f} B \xrightarrow{g} C$ be exact at $B$ in an abelian catego
 The morphism $x$ factors through $\ker g$, and $\ker g = \operatorname{im} f$. The morphism $A \to \operatorname{im} f$ is epi, so $P \to \operatorname{im} f$ lifts to $A$.
 :::
 
+::: lean lem:resl-lift
+:::
+
 ::: theorem thm:resl-comparison (Comparison theorem)
 Let $f\colon M \to N$ be a morphism in an abelian category $\mathcal{A}$.
 
 1. Let $P$ be a complex of projective objects with $P^i = 0$ for $i > 0$, and let $\varepsilon\colon P \to M$ be a morphism of complexes. Let $\eta\colon Q \to N$ be a quasi-isomorphism from a complex with $Q^i = 0$ for $i > 0$. Then there is a morphism of complexes $\varphi\colon P \to Q$ with $\eta\varphi = f\varepsilon$, and any two such morphisms are homotopic.
 2. Let $I$ be a complex of injective objects with $I^i = 0$ for $i < 0$, and let $\eta\colon N \to I$ be a morphism of complexes. Let $\varepsilon\colon M \to Q$ be a quasi-isomorphism to a complex with $Q^i = 0$ for $i < 0$. Then there is a morphism of complexes $\varphi\colon Q \to I$ with $\varphi\varepsilon = \eta f$, and any two such morphisms are homotopic.
+:::
+
+::: lean thm:resl-comparison
 :::
 
 This is the **comparison theorem for resolutions**. In part 1 the terms of $Q$ need not be projective, and $P$ need not be exact. @fig:resl-lift shows one step of the proof.
@@ -41,6 +47,9 @@ So $\theta_n - s_{n-1}d$ lifts to $s_n\colon P_n \to Q_{n+1}$. With $s^{-n} = s_
 
 ::: corollary cor:resl-unique (Two resolutions of an object)
 Let $P$ and $P'$ be projective resolutions of $M$. There is a homotopy equivalence $\varphi\colon P \to P'$ with $\varepsilon'\varphi = \varepsilon$, and it is unique up to homotopy. The same holds for two injective resolutions $I$ and $I'$ of $M$, with a homotopy equivalence $\varphi\colon I \to I'$ such that $\varphi\eta = \eta'$.
+:::
+
+::: lean cor:resl-unique
 :::
 
 @exr:resl-unique asks for the proof. Let $\mathcal{A}$ have enough projectives, and choose a projective resolution $P_M$ of every object $M$. A composite of lifts lifts the composite. So the classes of the lifts $P_M \to P_N$ make an additive functor $\mathcal{A} \to \mathsf{K}(\mathcal{A})$, and another choice of the resolutions gives an isomorphic functor. The same holds for injective resolutions.

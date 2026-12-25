@@ -1,7 +1,7 @@
 ---
 title: Các trường có p^n phần tử
 source: content/A5-galois-theory/05-finite-fields/01-ffld-order.md
-source_hash: "07ad26d1"
+source_hash: "5345081a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các trường $\mathbb{F}_p = \mathbb{Z}/p\mathbb{Z}$ là các trường hữu 
 
 ::: definition def:ffld-finite-field (Trường hữu hạn)
 Một **trường hữu hạn** là một trường có hữu hạn phần tử. Một trường hữu hạn cũng được gọi là một **trường Galois**.
+:::
+
+::: lean def:ffld-finite-field
 :::
 
 Một trường hữu hạn $F$ không thể chứa $\mathbb{Q}$, nên đặc số của nó là một số nguyên tố $p$, và trường nguyên tố của nó là $\mathbb{F}_p$. Khi đó $F$ là một không gian vectơ trên $\mathbb{F}_p$ với một số chiều hữu hạn $n$, và nó có $p^n$ phần tử. Đây là @prop:fld-finite-field-size của A2. Trong ngôn ngữ của Chương 1, $F/\mathbb{F}_p$ là một mở rộng hữu hạn bậc $n$.

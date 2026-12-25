@@ -1,7 +1,7 @@
 ---
 title: "Đại số Lie và đại số bao của chúng"
 source: content/A10-homological-algebra/07-lie-hochschild/02-lieh-lie.md
-source_hash: "8f90170d"
+source_hash: "a16088b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ trong đó $T(\mathfrak{g})$ là đại số tensor (@def:talg-tensor-algebra) v
 ::: proof
 1. Theo @thm:talg-universal, $f$ mở rộng thành đúng một đồng cấu $T(\mathfrak{g}) \to A$. Nó là $0$ trên các phần tử sinh của $J$, nên nó là $0$ trên $J$.
 2. Theo @eq:lieh-module, một cấu trúc môđun trên không gian vectơ $M$ là một ánh xạ $f$ như trong phần 1 với $A = \operatorname{End}_k(M)$. Vì $\mathfrak{g}$ sinh ra $U(\mathfrak{g})$, một ánh xạ tuyến tính giao hoán với $\mathfrak{g}$ đúng khi nó giao hoán với $U(\mathfrak{g})$.
+:::
+
+::: lean prop:lieh-enveloping
 :::
 
 Môđun tầm thường $k$ cho *ánh xạ bổ sung* $\varepsilon\colon U(\mathfrak{g}) \to k$ với $\varepsilon(x) = 0$ với $x \in \mathfrak{g}$. Hạt nhân của nó là iđêan trái $U(\mathfrak{g})\mathfrak{g}$, vì các tích các phần tử của $\mathfrak{g}$ cùng số $1$ sinh ra không gian $U(\mathfrak{g})$.

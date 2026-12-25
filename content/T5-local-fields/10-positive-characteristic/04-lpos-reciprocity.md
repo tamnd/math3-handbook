@@ -11,6 +11,9 @@ Let $a \in A$ and let $P$ be monic and irreducible. We set $\left(\frac aP\right
 $$ \left(\frac ab\right) = \prod_{i = 1}^r \left(\frac a{P_i}\right) , \qquad \left(\frac a1\right) = 1 . $$ {#eq:lpos-jacobi}
 :::
 
+::: lean def:lpos-symbol
+:::
+
 The group $(A/P)^\times$ is cyclic of order $\lvert P \rvert - 1$. So we have Euler's criterion
 $$ \left(\frac aP\right) \equiv a^{(\lvert P \rvert - 1)/2} \pmod P , $$ {#eq:lpos-euler}
 and the symbol is multiplicative in $a$. By definition it is multiplicative in $b$ too, and it depends only on the class of $a$ modulo $b$. For $c \in \mathbb{F}_q^\times$ let $\chi(c) = 1$ if $c$ is a square in $\mathbb{F}_q$, and $\chi(c) = -1$ if not.

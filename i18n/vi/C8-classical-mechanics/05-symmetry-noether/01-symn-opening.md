@@ -1,7 +1,7 @@
 ---
 title: "Các tích phân từ tính đối xứng"
 source: content/C8-classical-mechanics/05-symmetry-noether/01-symn-opening.md
-source_hash: "af1c53df"
+source_hash: "79b8df68"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ là động lượng suy rộng của tọa độ $q^i$. Với một điểm có
 Tọa độ $q^1$ của một bản đồ là một **tọa độ cyclic** của $L$ nếu $\partial L/\partial q^1 = 0$ trong bản đồ tự nhiên. Nó còn được gọi là một tọa độ bỏ qua được. Vận tốc $v^1$ vẫn có thể xuất hiện trong $L$.
 :::
 
+::: lean def:symn-cyclic
+:::
+
 ::: proposition prop:symn-cyclic (Động lượng của một tọa độ cyclic)
 Cho $q^1$ là một tọa độ cyclic của $L$. Khi đó $p_1$ không đổi dọc theo mỗi chuyển động, chừng nào chuyển động còn ở trong bản đồ. Ngược lại, giả sử $L$ không phụ thuộc vào $t$, ma trận $W = (\partial^2L/\partial v^i\partial v^j)$ khả nghịch trên $TQ$, và $p_1$ không đổi dọc theo mỗi chuyển động trong bản đồ. Khi đó $q^1$ là cyclic.
 :::
@@ -26,6 +29,9 @@ Cho $q^1$ là một tọa độ cyclic của $L$. Khi đó $p_1$ không đổi d
 Dọc theo một chuyển động, phương trình Lagrange @eq:lagm-lagrange với $i = 1$ là
 $$ \frac{dp_1}{dt} = \frac{\partial L}{\partial q^1}(q, q', t) . $$ {#eq:symn-p-rate}
 Nếu $q^1$ là cyclic, thì vế phải bằng $0$. Với chiều ngược lại, lấy một điểm bất kỳ $(q_0, v_0)$ của bản đồ tự nhiên. Theo @prop:lagm-second-order-field có một chuyển động xuất phát từ đó. Với nó, vế trái của @eq:symn-p-rate bằng $0$ lúc xuất phát, nên $\partial L/\partial q^1 = 0$ tại $(q_0, v_0)$.
+:::
+
+::: lean prop:symn-cyclic
 :::
 
 Khi $W$ khả nghịch, các chuyển động là các đường cong tích phân của một trường $Z$ trên $TQ$ (@prop:lagm-second-order-field). Khi đó một hàm trên $TQ$ không đổi dọc theo mỗi chuyển động là một [[first-integral|tích phân đầu]] của $Z$ theo nghĩa của @def:exu-first-integral. Ta thường nói gọn là tích phân, kể cả với các hàm phụ thuộc vào $t$.

@@ -1,7 +1,7 @@
 ---
 title: "Các trường địa phương đến từ đâu"
 source: content/T5-local-fields/02-completions/08-lcmp-global.md
-source_hash: "73e792e8"
+source_hash: "d3a76c16"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Cho $c < 1$ sinh ra $\lvert K^\times \rvert$. Với $y \in L^\times$, lũy thừ
 
 ::: definition def:lcmp-global-field (Trường toàn cục)
 Một **trường toàn cục** là một trường số hoặc một mở rộng hữu hạn của trường $\mathbb{F}_q(t)$ với $\mathbb{F}_q$ là một trường hữu hạn.
+:::
+
+::: lean def:lcmp-global-field
 :::
 
 ::: proposition prop:lcmp-global (Các bổ sung đầy đủ của trường toàn cục) {lean="none: chứng minh cần tính hữu hạn của các trường thặng dư của một trường toàn cục, mà thư viện này chưa phát biểu"}

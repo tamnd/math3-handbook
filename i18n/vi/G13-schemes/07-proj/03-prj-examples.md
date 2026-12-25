@@ -1,7 +1,7 @@
 ---
 title: "Các trọng số và các lược đồ con đóng"
 source: content/G13-schemes/07-proj/03-prj-examples.md
-source_hash: "e2b17156"
+source_hash: "8cd1216a"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ Từ đây trở đi, cho $S_\bullet$ được sinh trên $S_0$ bởi hữu hạ
 **Phép bão hòa của một iđêan thuần nhất** $I$ của $S_\bullet$ là
 $$ I^{\mathrm{sat}} = \{ a \in S_\bullet : S_+^N a \subseteq I \text{ với một } N \ge 0 \} . $$ {#eq:prj-saturation}
 Iđêan $I$ là *bão hòa* nếu $I = I^{\mathrm{sat}}$.
+:::
+
+::: lean def:prj-saturation
 :::
 
 Nó là một iđêan với $I \subseteq I^{\mathrm{sat}}$. Nó là thuần nhất, vì $S_+^N$ được sinh bởi các phần tử thuần nhất $b$, và $ba \in I$ kéo theo $ba_m \in I$ với mỗi thành phần $a_m$ của $a$. Các phần tử bậc $0$ cũng được phép: trong $\mathbb{Z}[x_0, \dots, x_n]$, iđêan $(2x_0, \dots, 2x_n)$ có phép bão hòa là $(2)$. Ta có

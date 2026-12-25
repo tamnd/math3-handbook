@@ -1,7 +1,7 @@
 ---
 title: Hồi quy dương và hồi quy không
 source: content/P4-stochastic-processes/02-countable-chains/05-cmc-positive.md
-source_hash: "ba173554"
+source_hash: "7130b5cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Theo @thm:cmc-positive-recurrence, tính hồi quy dương là một tính chấ
 
 Với bước ngẫu nhiên đơn giản trên $\mathbb{Z}$, độ đo bất biến $\lambda(x) = 1$ có tổng khối lượng vô hạn, nên bước ngẫu nhiên là hồi quy không, như trong @ex:markov-walk-null. Đuôi của thời điểm quay lại cho thấy nó quay lại chậm đến mức nào.
 
-::: proposition prop:cmc-srw-null (Thời điểm quay lại của bước ngẫu nhiên trên Z)
+::: proposition prop:cmc-srw-null (Thời điểm quay lại của bước ngẫu nhiên trên Z) {lean="none: thư viện này chưa phát biểu tính hồi quy không và phân phối của thời gian quay lại"}
 Với bước ngẫu nhiên đơn giản trên $\mathbb{Z}$ và mỗi $n \ge 1$,
 $$ \mathbb{P}_0(\tau_0^+ > 2n) = \binom{2n}{n} 4^{-n} , \qquad \frac{1}{2 \sqrt{n}} \le \binom{2n}{n} 4^{-n} \le \frac{1}{\sqrt{2n + 1}} . $$ {#eq:cmc-srw-tail}
 Nói riêng, $m_0 = \infty$, và $0$ là hồi quy không.
@@ -54,9 +54,6 @@ $$ \sum_{n \ge 0} t_n s^n = \frac{1 - G(s)}{1 - s} = (1 - s)^{-1/2} = U(s) , $$
 và các hệ số bằng nhau: $t_n = u_n$.
 
 Để có các cận, ta viết $u_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$. Vì $(2k - 1)(2k + 1) \le (2k)^2$, mỗi thừa số của $u_n^2$ thỏa mãn $\big(\frac{2k - 1}{2k}\big)^2 \le \frac{2k - 1}{2k + 1}$, và tích của các vế phải thu gọn thành $\frac{1}{2n + 1}$. Vì $(2k - 1)^2 \ge 2k (2k - 2)$, mỗi thừa số với $k \ge 2$ ít nhất bằng $\frac{2k - 2}{2k} = \frac{k - 1}{k}$, và thừa số với $k = 1$ bằng $\frac14$. Vậy $u_n^2 \ge \frac14 \cdot \frac1n$. Nói riêng, $\mathbb{P}_0(\tau_0^+ = \infty) = \lim_n t_n = \lim_n u_n = 0$, nên $0$ là hồi quy. Cuối cùng $m_0 = \sum_{k \ge 0} \mathbb{P}_0(\tau_0^+ > k) \ge \sum_{n \ge 1} \frac{1}{2\sqrt{n}} = \infty$.
-:::
-
-::: lean prop:cmc-srw-null
 :::
 
 Công thức Stirling cho $\binom{2n}{n} 4^{-n} \sim 1/\sqrt{\pi n}$ (@fig:cmc-return-tail). Vậy sau $2n$ bước, bước ngẫu nhiên vẫn còn ở xa $0$ với xác suất khoảng $1/\sqrt{\pi n}$. Một nửa số chuyến đi đã quay lại trước thời điểm $2$, nhưng khoảng một trong $56$ chuyến đi vẫn chưa quay lại sau $2000$ bước.
@@ -75,7 +72,7 @@ với $q_0 = 0$, $p_k > 0$ khi $k \ge 0$, $q_k > 0$ khi $k \ge 1$ và $p_k + q_k
 Một xích sinh tử trên $\mathbb{N}$. Từ $k$, nó bước lên với xác suất $p_k$, bước xuống với xác suất $q_k$, và đứng yên với xác suất $r_k = 1 - p_k - q_k$.
 :::
 
-::: proposition prop:cmc-birth-death (Tính hồi quy dương của xích sinh tử)
+::: proposition prop:cmc-birth-death (Tính hồi quy dương của xích sinh tử) {lean="none: thư viện này chưa phát biểu phần về tính hồi quy dương"}
 Đặt $w_0 = 1$ và $w_k = \prod_{j=1}^{k} p_{j-1} / q_j$ với $k \ge 1$. Khi đó $w$ là một độ đo bất biến của @eq:cmc-birth-death. Xích là hồi quy dương khi và chỉ khi $\sum_k w_k < \infty$, và khi đó $\pi(k) = w_k / \sum_j w_j$.
 :::
 
@@ -83,9 +80,6 @@ Một xích sinh tử trên $\mathbb{N}$. Từ $k$, nó bước lên với xác 
 Theo định nghĩa, $w_k p_k = w_{k+1} q_{k+1}$ với mỗi $k \ge 0$. Tại $y \ge 1$, tổng trong @eq:cmc-invariant bằng
 $$ w_{y-1} p_{y-1} + w_y (1 - p_y - q_y) + w_{y+1} q_{y+1} = w_y q_y + w_y (1 - p_y - q_y) + w_y p_y = w_y , $$
 và tại $y = 0$ nó bằng $w_0 (1 - p_0) + w_1 q_1 = w_0$. Vậy $w$ là bất biến. Nếu $\sum_k w_k < \infty$ thì $w / \sum_k w_k$ là một phân phối dừng, và xích là hồi quy dương theo @thm:cmc-positive-recurrence. Ngược lại, giả sử xích là hồi quy dương với phân phối dừng $\pi$. Nó hồi quy, nên theo @thm:cmc-invariant-measure ta có $w = c \pi$ với một $c > 0$ nào đó, và $\sum_k w_k = c$.
-:::
-
-::: lean prop:cmc-birth-death
 :::
 
 Với bước ngẫu nhiên phản xạ, $w_k = r^k$ với $r = p/(1 - p)$. Vậy nó hồi quy dương khi và chỉ khi $p < \frac12$, với $\pi(k) = (1 - r) r^k$, và phân phối này là $\frac13 (\frac23)^k$ khi $p = 0.4$. Theo @eq:cmc-kac, $m_0 = 1/(1 - r) = (1 - p)/(1 - 2p)$, như @eq:cmc-reflected-m0 đã tìm được từ các chuyến đi.

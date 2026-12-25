@@ -17,9 +17,9 @@ assert max(abs(t) for t in UP) <= 1 and max(abs(t) for t in DOWN) <= 1
 assert all(abs((a + b) / 2 - t) < 1e-15 for a, b, t in zip(UP, DOWN, X))
 assert sum(1 for a, b in zip(UP, DOWN) if a != b) == 1
 
-ALT = ("Twelve dots for the coordinates of a point x of the unit ball of c_0, alternating in sign and shrinking "
-       "towards 0, between dashed lines at heights 1 and -1. At the place 4 a vertical segment goes from 0.3 - 1/2 "
-       "to 0.3 + 1/2 with hollow dots at its ends, the coordinates of x - e_4/2 and x + e_4/2.")
+ALT = ("Twelve dots for the coordinates of a point x of the unit ball of c_0, some positive and some negative, that "
+       "come close to 0, between dashed lines at heights 1 and -1. At the place 4 a vertical segment goes from 0.3 - "
+       "1/2 to 0.3 + 1/2 with hollow dots at its ends, the coordinates of x - e_4/2 and x + e_4/2.")
 
 
 @figure("n7-wtop-ball-c0", size=(FULL, 2.0), aspect="auto", alt=ALT)

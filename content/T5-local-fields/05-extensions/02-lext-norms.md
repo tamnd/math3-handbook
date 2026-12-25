@@ -25,6 +25,9 @@ Now let $x = \sum x_ie_i \neq 0$, and let $x_j$ be a coordinate with the largest
 So each norm is equivalent to the maximum norm, and $V$ is complete for it.
 :::
 
+::: lean thm:lext-norms
+:::
+
 If $K = \mathbb{R}$, there is a shorter proof with the compact unit sphere (@prop:nsp-norms-equivalent). Our $K$ need not be locally compact, and the proof uses only that $K$ is complete.
 
 @fig:lext-norms shows two norms on $K^2$ for $K = \mathbb{Q}_3$. They are the maximum norm and

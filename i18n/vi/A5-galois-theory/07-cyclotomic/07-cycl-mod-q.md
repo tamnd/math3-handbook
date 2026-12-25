@@ -1,7 +1,7 @@
 ---
 title: Đa thức chia đường tròn modulo một số nguyên tố
 source: content/A5-galois-theory/07-cyclotomic/07-cycl-mod-q.md
-source_hash: "d3e89a7c"
+source_hash: "28499eaa"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Cho $F$ là một trường phân rã của $x^n - 1$ trên $\mathbb{F}_q$. Theo
 Cho $\beta \in F$ có cấp $n$. Theo @prop:ffld-conjugates, các liên hợp của $\beta$ trên $\mathbb{F}_q$ là $\beta, \beta^q, \beta^{q^2}, \dots$, tức là quỹ đạo của nó dưới tự đẳng cấu Frobenius. Mà $\beta^{q^k} = \beta$ đúng khi $q^k \equiv 1 \pmod n$, nên quỹ đạo có $e$ phần tử. Vậy đa thức tối tiểu của $\beta$ có bậc $e$. Mỗi nhân tử bất khả quy của $\bar\Phi_n$ là đa thức tối tiểu của một trong các nghiệm của nó, nên nó có bậc $e$. Các nhân tử phân biệt, vì $x^n - 1$ không có nghiệm bội. Số các nhân tử là $\varphi(n)/e$.
 
 Phần 1 là trường hợp $e = 1$. Phần 2 là trường hợp $e = \varphi(n)$, khi các lũy thừa của $q$ lấp đầy nhóm cấp $\varphi(n)$.
+:::
+
+::: lean thm:cycl-mod-q
 :::
 
 Chứng minh là tương ứng Galois ở quy mô nhỏ. Tự đẳng cấu Frobenius của $F$ tác động lên các căn nguyên thủy bởi $\beta \mapsto \beta^q$, tức là tác động của $q \in (\mathbb{Z}/n\mathbb{Z})^\times$. Các nhân tử của $\bar\Phi_n$ tương ứng với các lớp kề của nhóm con sinh bởi $q$.
@@ -78,6 +81,9 @@ Phần thứ nhất của định lý có một chiều đảo cho các giá tr�
 1. Lớp $\bar a \in \mathbb{F}_q$ là một nghiệm của $\bar\Phi_n$. Theo chứng minh của @thm:cycl-mod-q, nó có cấp $n$ trong $\mathbb{F}_q^\times$. Theo định lý Lagrange, $n$ chia hết $q - 1$.
 
 2. Với $n = 1$ mọi số nguyên tố đều thỏa mãn, nên giả sử $n \geq 2$. Giả sử $q_1, \dots, q_r$ là tất cả các số nguyên tố $\equiv 1 \pmod n$, và đặt $a = nq_1 \cdots q_r$. Vì $\Phi_n(0) = 1$, ta có $\Phi_n(a) \equiv 1$ modulo mọi ước nguyên tố của $a$. Ngoài ra $\lvert\Phi_n(a)\rvert > 1$: mỗi căn nguyên thủy $\zeta$ khác 1, nên $\lvert a - \zeta\rvert^2 = a^2 - 2a\operatorname{Re}\zeta + 1 > (a - 1)^2 \geq 1$. Cho $q$ là một ước nguyên tố của $\Phi_n(a)$. Khi đó $q \nmid a$, nên $q \nmid n$ và $q$ không là số nào trong các $q_i$. Theo phần 1, $q \equiv 1 \pmod n$, mâu thuẫn.
+:::
+
+::: lean prop:cycl-primes-1-mod-n
 :::
 
 Với $n = 7$ và $a = 7$, $\Phi_7(7) = (7^7 - 1)/6 = 137257 = 29 \cdot 4733$, và cả hai nhân tử đều $\equiv 1 \pmod 7$. Phép thử `TestPrimeFactors` kiểm tra phần 1 với nhiều $n$ và $a$. Định lý Dirichlet cho vô số số nguyên tố trong mọi cấp số $a, a + n, a + 2n, \dots$ với $\gcd(a, n) = 1$. Chứng minh của nó cần giải tích, trong khi trường hợp $a = 1$ chỉ cần $\Phi_n$.

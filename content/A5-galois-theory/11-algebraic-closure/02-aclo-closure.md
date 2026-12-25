@@ -10,6 +10,9 @@ A field such as $\mathbb{F}_p$ or $\mathbb{F}_p(t)$ lies in no known algebraical
 Let $K$ be a field. An **algebraic closure** of $K$ is an extension $L/K$ such that $L$ is algebraic over $K$ and $L$ is algebraically closed. We write $\overline{K}$ for an algebraic closure of $K$.
 :::
 
+::: lean def:aclo-closure
+:::
+
 By @prop:aclo-qbar-closed, $\overline{\mathbb{Q}}$ is an algebraic closure of $\mathbb{Q}$. The field $\mathbb{C}$ is an algebraic closure of $\mathbb{R}$, since $[\mathbb{C} : \mathbb{R}] = 2$, but not of $\mathbb{Q}$, since $\pi$ is not algebraic over $\mathbb{Q}$.
 
 ## Artin's construction
@@ -32,6 +35,9 @@ By @prop:rquo-maximal-exists, $I$ lies in a maximal ideal $\mathfrak{m}$ of $R$.
 **Step 2: repeat.** Apply step 1 to $E_1$ to get $E_2$, then to $E_2$ to get $E_3$, and so on. This gives a chain $K \subseteq E_1 \subseteq E_2 \subseteq \cdots$ in which every polynomial of degree at least 1 over $E_n$ has a root in $E_{n+1}$. Let $E$ be the union of the chain. It is a field, since any two elements lie in one $E_n$.
 
 **Step 3: $E$ is an algebraic closure.** Each $E_{n+1}$ is algebraic over $E_n$, so each $E_n$ is algebraic over $K$, by @thm:fext-algebraic-tower and induction. So $E$ is algebraic over $K$. Let $f \in E[x]$ have degree at least 1. Its finitely many coefficients lie in some $E_n$, so $f$ has a root in $E_{n+1} \subseteq E$. So $E$ is algebraically closed.
+:::
+
+::: lean thm:aclo-existence
 :::
 
 @fig:aclo-artin shows step 1 for $K = \mathbb{Q}$.
@@ -69,6 +75,9 @@ Suppose that $M \neq L$, and let $\alpha \in L \setminus M$. It is algebraic ove
 For the last statement, take $C = L'$ and let $\sigma$ be the inclusion $K \to L'$. The field $L'$ is algebraic over $K$, so part 2 applies.
 :::
 
+::: lean thm:aclo-uniqueness
+:::
+
 The isomorphism in the theorem is not unique. For $K = \mathbb{R}$ and $L = L' = \mathbb{C}$, both the identity and complex conjugation are isomorphisms over $\mathbb{R}$, and $\overline{\mathbb{Q}}$ has uncountably many automorphisms over $\mathbb{Q}$ (@exr:aclo-galois-qbar). So $\overline{K}$ names an algebraic closure only up to an isomorphism that we do not fix.
 
 By part 1, every algebraic extension of $K$ embeds in $\overline{K}$ over $K$, so we may treat all of them as subfields of one field.
@@ -89,6 +98,9 @@ Let $\Omega$ be an algebraic closure of $\mathbb{F}_p$.
 1. The polynomial $x^{p^m} - x$ splits over $\Omega$ and has derivative $-1$, so it has $p^m$ distinct roots. They form a field by @thm:ffld-existence. Every subfield $F$ with $p^m$ elements satisfies $a^{p^m} = a$ for all $a \in F$, since $F^\times$ has order $p^m - 1$. So $F$ is contained in the set of roots, and the two sets have the same size.
 2. This is @thm:ffld-subfields applied to $\mathbb{F}_{p^n}$, since both fields lie in $\Omega$ and each is the only subfield of its size.
 3. By part 2 the fields form a chain, since $n! \mid (n + 1)!$. Let $\alpha \in \Omega$. It is algebraic over $\mathbb{F}_p$ of some degree $m$, so $\mathbb{F}_p(\alpha)$ has $p^m$ elements and equals $\mathbb{F}_{p^m}$ by part 1. Since $m \mid m!$, part 2 gives $\alpha \in \mathbb{F}_{p^{m!}}$.
+:::
+
+::: lean prop:aclo-fpbar
 :::
 
 @fig:aclo-fpbar shows the chain of part 3 and the subfields $\mathbb{F}_{p^m}$ for $m \mid 12$.

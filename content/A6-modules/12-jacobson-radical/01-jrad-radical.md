@@ -14,13 +14,16 @@ The $72$ elements of $\mathbb{Z}/72$ in six rows of $12$, so that $n = 12q + c$ 
 The **Jacobson radical** $J(R)$ of a ring $R$ is the intersection of all maximal left ideals of $R$.
 :::
 
+::: lean def:jrad-jacobson-radical
+:::
+
 If $R \neq 0$, then $R$ is a cyclic module with a simple quotient $R/\mathfrak{m}$ (@cor:ssm-simple-quotient), so $R$ has a maximal left ideal $\mathfrak{m}$, and $J(R) \neq R$. The definition uses left ideals. We show below that maximal right ideals give the same set, and that $J(R)$ is a two-sided ideal.
 
 ## Descriptions of the radical
 
 For a left module $S$, the annihilator $\operatorname{Ann}(S) = \{ r \in R : rS = 0 \}$ is a two-sided ideal: if $rS = 0$, then $(ar)S = 0$ and $(ra)S \subseteq rS = 0$.
 
-::: theorem thm:jrad-characterizations (Characterizations of the radical)
+::: theorem thm:jrad-characterizations (Characterizations of the radical) {lean="none: this library has only the equivalence of conditions 1 and 3"}
 For $x$ in a ring $R$ the following are equivalent.
 
 1. $x \in J(R)$.
@@ -52,7 +55,7 @@ In $\mathbb{Z}/72$ the simple modules are $\mathbb{Z}/2$ and $\mathbb{Z}/3$, and
 
 ## Units and nilpotent elements
 
-::: proposition prop:jrad-unit-criterion (Units modulo the radical)
+::: proposition prop:jrad-unit-criterion (Units modulo the radical) {lean="none: this library has not stated the test in the quotient by the radical yet"}
 Let $R$ be a ring.
 
 1. If $x \in R$ is nilpotent, then $1 - x$ is a unit.
@@ -73,6 +76,9 @@ Let $f : R \to R'$ be an onto ring homomorphism. Then $f(J(R)) \subseteq J(R')$.
 
 ::: proof
 If $\mathfrak{m}'$ is a maximal left ideal of $R'$, then $R/f^{-1}(\mathfrak{m}') \cong R'/\mathfrak{m}'$ is simple, so $f^{-1}(\mathfrak{m}')$ is a maximal left ideal. It contains $J(R)$, so $f(J(R)) \subseteq \mathfrak{m}'$. For the second statement, the maximal left ideals of $R/I$ are the $\mathfrak{m}/I$ with $\mathfrak{m}$ maximal in $R$ (@thm:modh-isomorphism-theorems). Each $\mathfrak{m}$ contains $I$, so the intersection of the $\mathfrak{m}/I$ is $J(R)/I$.
+:::
+
+::: lean prop:jrad-quotient
 :::
 
 ::: check chk:jrad-radical

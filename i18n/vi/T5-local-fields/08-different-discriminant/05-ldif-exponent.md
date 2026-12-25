@@ -1,7 +1,7 @@
 ---
 title: "Những số mũ nào có thể xảy ra?"
 source: content/T5-local-fields/08-different-discriminant/05-ldif-exponent.md
-source_hash: "53bd1f88"
+source_hash: "2bf6bee4"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Theo @thm:lunr-eisenstein, $\mathcal{O}_L = \mathcal{O}_K[\Pi]$. Do đó $d(L/K)
 
 Vậy số $d(L)$ của @lem:lunr-discriminant, có mặt trong công thức khối lượng Serre, chính là số mũ của iđêan sai phân.
 
-::: theorem thm:ldif-exponent (Các cận cho số mũ)
+::: theorem thm:ldif-exponent (Các cận cho số mũ) {lean="none: thư viện này chỉ có một cận dưới cho số mũ"}
 Cho $L/K$ là một mở rộng hữu hạn tách được có mở rộng thặng dư tách được.
 
 1. Nếu $L/K$ phân nhánh hiền thì $d(L/K) = e - 1$.

@@ -98,7 +98,7 @@ The sum and the product of $\frac13$ and $\frac72$ in $\mathbb{Q}_5$, with six d
 
 A computer keeps finitely many digits. In @alg:padl-arithmetic a number $x$ is stored as $p^v u$ with $u$ known modulo $p^n$. If $u$ is a unit, then $n$ is the number of correct digits. A sum can lose digits: if the units $x$ and $y$ are known with six digits and $x + y$ has the valuation $4$, then $x + y$ has two known digits.
 
-::: algorithm alg:padl-arithmetic (Arithmetic with stated precision)
+::: algorithm alg:padl-arithmetic (Arithmetic with stated precision) {lean="none: this library has not stated the count of the certain digits yet"}
 Input: two $p$-adic numbers $p^v(u + O(p^n))$ in the form of the type `Num`. Output: their sum and their product with the digits that are certain.
 
 ```go file=examples/T2/padic/padic.go region=arithmetic
@@ -117,9 +117,6 @@ func (x Num) Mul(y Num) Num {
     return reduce(x.P, x.V+y.V, min(x.N, y.N), u)
 }
 ```
-:::
-
-::: lean alg:padl-arithmetic
 :::
 
 ::: check chk:padl-field

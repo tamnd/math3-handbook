@@ -4,7 +4,7 @@ The ball of radius pi is drawn as the unit disc, and opposite points of its boun
 first crossing is the pair P = (0, 1), -P. The second crossing is the pair Q = (cos phi, sin phi), -Q. A frame with
 the angle phi is the loop: the centre O to P, a jump to -P, a curve from -P to Q, a jump to -Q, and the segment from
 -Q back to O. The curve from -P to Q is the quadratic Bezier curve with the control point 0.3 (Q - P) / 2. The frames
-(a), (b), (c) have phi = 100, 180 and 262 degrees, so Q turns from near P round to near -P. Frame (d) is the loop after
+(a), (b), (c) have phi = 100, 180 and 248 degrees, so Q turns from near P round to near -P. Frame (d) is the loop after
 the two crossings cancel: a teardrop from O towards P that stays inside the disc, with two smaller copies dashed.
 The program checks that in each frame the jumps join opposite points of the circle, that each curve stays in the
 closed disc and touches the circle only at its ends, that frames (a) to (c) cross the boundary twice and (d) not at
@@ -19,7 +19,7 @@ from mhb.figlib import FULL, figure
 
 P = np.array([0.0, 1.0])
 O = np.zeros(2)
-PHIS = (100, 180, 262)
+PHIS = (100, 180, 248)
 
 
 def bez(p, c, q, n=60):

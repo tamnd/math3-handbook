@@ -50,6 +50,9 @@ Let $a_n \to x$ and $b_n \to y$. Then $a_n + b_n \to x + y$ and $a_nb_n \to xy$,
 The image lies in the closure of $\sigma(K)$ by construction. Since $\hat\sigma$ keeps distances, the image is a complete space, so it is closed in $L$. It contains $\sigma(K)$, so it is the whole closure.
 :::
 
+::: lean prop:lcmp-extension
+:::
+
 ::: corollary cor:lcmp-recognize (How to recognize a completion) {lean="none: the proof is long and is left to a later pass"}
 Let $L$ be a complete field and $K$ a dense subfield, with the absolute value of $L$. Then the inclusion extends to an isomorphism $\hat K \cong L$ that keeps the absolute value.
 :::

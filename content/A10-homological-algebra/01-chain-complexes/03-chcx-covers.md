@@ -16,6 +16,9 @@ Let $f$ be epi and $x\colon X \to B$. Put $r = (x, -f)\colon X \oplus A \to B$, 
 Conversely, take $x = 1_B$. Then $fy = p$ is epi, so $f$ is epi.
 :::
 
+::: lean prop:chcx-covers
+:::
+
 We call $p\colon Y \to X$ a *cover* of $X$, and we say that $x$ lifts to $A$ *after a cover*. @fig:chcx-cover shows the square of the proof and the example.
 
 ::: figure fig:chcx-cover {fig=a10-chcx-cover width=0.95}
@@ -28,6 +31,9 @@ Let $A \xrightarrow{f} B \xrightarrow{g} C$ satisfy $gf = 0$. It is exact at $B$
 
 ::: proof
 Let $j\colon K \to B$ be a kernel of $g$, and write $f = je$ with $e\colon A \to K$. The sequence is exact exactly when $e$ is epi. The morphisms $x$ with $gx = 0$ are the $jx'$ with $x'\colon X \to K$, and $fy = xp$ says the same as $ey = x'p$, since $j$ is mono. So the statement is @prop:chcx-covers for $e$.
+:::
+
+::: lean prop:chcx-exact-covers
 :::
 
 A chase also has to define morphisms.
@@ -67,6 +73,9 @@ For part 1 let $x\colon X \to A_3$ satisfy $a_3 x = 0$. Then $a_4 f_3 x = g_3 a_
 Part 2 is part 1 in $\mathcal{A}^{\mathrm{op}}$. For part 3, a morphism that is mono and epi in an abelian category is an isomorphism.
 :::
 
+::: lean thm:chcx-five
+:::
+
 F6 proves these lemmas for modules and transfers them with the embedding theorem (@thm:abc-freyd-mitchell), which it does not prove. The proof above needs no embedding.
 
 ## The snake lemma
@@ -96,6 +105,9 @@ is exact. If $f$ is mono, so is $\ker a \to \ker b$. If $g'$ is epi, so is $\ope
 If $f$ is mono, then so is its restriction to $\ker a$, and the statement on $g'$ is dual.
 
 *Naturality.* Let $\varphi\colon \ker c \to \ker \tilde c$ and $\psi\colon \operatorname{coker} a \to \operatorname{coker} \tilde a$ come from a morphism to a second diagram, whose connecting morphism is $\tilde\delta$. Compose $y$ and $w$ of the construction with this morphism. The rule for $\tilde\delta$, with $x = \varphi$, gives $\tilde\delta \varphi p = \psi \pi w = \psi \delta p$, so $\tilde\delta\varphi = \psi\delta$.
+:::
+
+::: lean thm:chcx-snake
 :::
 
 The rule @eq:chcx-snake-rule is the recipe of A6 (@thm:exsq-snake): lift, apply $b$, pull back, take the class. There is no sign in it.

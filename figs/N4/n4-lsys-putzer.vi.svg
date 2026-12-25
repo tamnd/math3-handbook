@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.01pt" height="162.07pt" viewBox="0 0 300.01 162.07">
 <!-- figure n4-lsys-putzer from figs/N4/n4-lsys-putzer.py, function putzer; fig:lsys-putzer -->
-<metadata id="m3-figure">{"name": "n4-lsys-putzer", "source": "figs/N4/n4-lsys-putzer.py", "function": "putzer", "labels": ["fig:lsys-putzer"], "sha256": "1676789615a2f22217d1678ec798096c7e107c7b25143ea187760ec16d4da2d0", "alt": "Three curves against t from 0 to 10. The first, r1, starts at 1 and decays. The second, r2, starts at 0, rises to a peak near 0.5 at t about 1.4 and decays. The third, r3, starts at 0, rises more slowly to a lower peak near t = 2.5 and decays."}</metadata>
+<metadata id="m3-figure">{"name": "n4-lsys-putzer", "source": "figs/N4/n4-lsys-putzer.py", "function": "putzer", "labels": ["fig:lsys-putzer"], "sha256": "418fe21ada8feca52d6bfb45bd1a17823dac3fbbc395cdab1149c7c1e1ee42e1", "alt": "Three curves against t from 0 to 10. The first, r1, starts at 1 and decays. The second, r2, starts at 0, rises to a peak near 0.5 at t about 1.4 and decays. The third, r3, starts at 0, rises more slowly to a lower peak near t = 2 and decays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

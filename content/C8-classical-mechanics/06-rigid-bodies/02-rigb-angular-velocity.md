@@ -11,12 +11,18 @@ Let $R(t) \in SO(3)$ be smooth. Then $R^{\mathsf T}R'$ and $R'R^{\mathsf T}$ are
 $$ R' = R\,\hat{\boldsymbol{\Omega}} = \hat{\boldsymbol{\Omega}}_s\,R , \qquad \text{and} \qquad \boldsymbol{\Omega}_s = R\,\boldsymbol{\Omega} . $$ {#eq:rigb-angular-velocity}
 :::
 
+::: lean prop:rigb-angular-velocity
+:::
+
 The proof is @exr:rigb-angular-velocity. It differentiates $R^{\mathsf T}R = I$, and it uses the rule
 $$ R(\mathbf{a} \times \mathbf{b}) = R\mathbf{a} \times R\mathbf{b} \qquad \text{for } R \in SO(3) . $$ {#eq:rigb-cross-rotation}
 This rule holds since both sides have the same scalar product with each $R\mathbf{c}$: the two products are $\det(\mathbf{a}, \mathbf{b}, \mathbf{c})$ and $\det(R\mathbf{a}, R\mathbf{b}, R\mathbf{c})$, and $\det R = 1$.
 
 ::: definition def:rigb-angular-velocity (Angular velocity)
 The vector $\boldsymbol{\Omega}$ of @eq:rigb-angular-velocity is the **angular velocity** in the body, and $\boldsymbol{\Omega}_s = R\boldsymbol{\Omega}$ is the angular velocity in space.
+:::
+
+::: lean def:rigb-angular-velocity
 :::
 
 They are the components of one arrow in the two frames. If $R(t) = R(\mathbf{n}, \nu t)$ turns about a fixed axis, then $\boldsymbol{\Omega} = \boldsymbol{\Omega}_s = \nu\mathbf{n}$ by Rodrigues' formula. This is the vector of a turning frame in Chapter 2.
@@ -27,6 +33,9 @@ The point $\mathbf{x} = R\mathbf{b}$ of the body has the velocity $\mathbf{x}' =
 
 ::: proof
 By @eq:rigb-angular-velocity, $\mathbf{x}' = R'\mathbf{b} = \hat{\boldsymbol{\Omega}}_sR\mathbf{b} = \boldsymbol{\Omega}_s \times \mathbf{x}$, and $\mathbf{x}' = R\hat{\boldsymbol{\Omega}}\mathbf{b} = R(\boldsymbol{\Omega} \times \mathbf{b})$.
+:::
+
+::: lean prop:rigb-velocities
 :::
 
 So at each time with $\boldsymbol{\Omega}_s \ne \mathbf{0}$ the points at rest are those on the line of $\boldsymbol{\Omega}_s$, the instantaneous axis. The other points move at right angles to it, with a speed that grows in proportion to the distance from it.
@@ -48,6 +57,9 @@ $$ \begin{aligned} \mathbf{x}' &= R\bigl(\mathbf{b}' + \boldsymbol{\Omega} \time
 
 ::: proof
 For each smooth $\mathbf{c}(t)$ the product rule and @eq:rigb-angular-velocity give $(R\mathbf{c})' = R(\mathbf{c}' + \boldsymbol{\Omega} \times \mathbf{c})$. With $\mathbf{c} = \mathbf{b}$ this is the first formula. Take it again with $\mathbf{c} = \mathbf{b}' + \boldsymbol{\Omega} \times \mathbf{b}$. Then $\mathbf{c}' = \mathbf{b}'' + \boldsymbol{\Omega}' \times \mathbf{b} + \boldsymbol{\Omega} \times \mathbf{b}'$, and $\boldsymbol{\Omega} \times \mathbf{c}$ adds the other two terms.
+:::
+
+::: lean prop:rigb-coriolis
 :::
 
 Let $m\mathbf{x}'' = \mathbf{F}_s$, and let $\mathbf{F} = R^{\mathsf T}\mathbf{F}_s$ be the force in the body frame. Then $m\mathbf{b}''$ is $\mathbf{F}$ minus the last three terms, times $m$. For constant $\boldsymbol{\Omega}$ this is @eq:lagm-frame-equation, with the Coriolis force $-2m\,\boldsymbol{\Omega} \times \mathbf{b}'$ and the centrifugal force. The new term $-m\,\boldsymbol{\Omega}' \times \mathbf{b}$ appears when the turning itself changes [@arnold1989, §27].

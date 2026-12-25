@@ -1,7 +1,7 @@
 ---
 title: "Các phép cắt và giá trị tại một điểm"
 source: content/N13-harmonic-analysis/03-hilbert-transform/05-hht-truncations.md
-source_hash: "7740d2a8"
+source_hash: "4019f14c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cho tới lúc này $Hf$ là một giới hạn theo chuẩn hoặc theo độ �
 Cho $K$ là một hàm đo được trên $\mathbb{R}^n \setminus \{0\}$ với $|K(x)| \le A |x|^{-n}$, cho $\varepsilon > 0$, và cho $f \in L^p(\mathbb{R}^n)$ với $1 \le p < \infty$. **Tích phân kỳ dị bị cắt** của $f$ với nhân $K$ là
 $$ T_\varepsilon f(x) = \int_{|x - y| > \varepsilon} K(x - y) f(y) \, dy \qquad (x \in \mathbb{R}^n) . $$ {#eq:hht-truncation}
 Với $K(x) = \frac{1}{\pi x}$ trên đường thẳng ta viết $H_\varepsilon f$. **Biến đổi Hilbert cực đại** của $f$ là $H^* f(x) = \sup_{\varepsilon > 0} |H_\varepsilon f(x)|$.
+:::
+
+::: lean def:hht-truncation
 :::
 
 Hàm $|x|^{-n} 1_{\{|x| > \varepsilon\}}$ thuộc $L^{p'}$ với mỗi $p' > 1$, kể cả với $p' = \infty$. Vậy theo bất đẳng thức Hölder tích phân hội tụ tuyệt đối với mọi $x$. Nó là một hàm liên tục của $x$, vì phép tịnh tiến liên tục trong $L^p$ (@prop:lsp-translation). Vậy $H^* f$ là một cận trên đúng của các hàm liên tục, và các tập $\{ H^* f > \alpha \}$ là tập mở. Phép cắt của @prop:plch-principal-value còn bỏ đi cả phần $|x - y| \ge \frac1\varepsilon$.

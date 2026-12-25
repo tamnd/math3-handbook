@@ -1,7 +1,7 @@
 ---
 title: "Tâm của đại số nhóm"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/06-chor-centre.md
-source_hash: "ebb7edf1"
+source_hash: "77711d2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Cho $\chi \in \operatorname{Irr}(G)$ có biểu diễn $\rho$ trên $V$. Theo l�
 
 ::: definition def:chor-central-character (Đặc trưng trung tâm)
 **Đặc trưng trung tâm** của $\chi \in \operatorname{Irr}(G)$ là ánh xạ $\omega_\chi: Z(\mathbb{C}[G]) \to \mathbb{C}$ với $\rho(z) = \omega_\chi(z)I$.
+:::
+
+::: lean def:chor-central-character
 :::
 
 Nó là một đồng cấu đại số, vì $\rho$ là một đồng cấu đại số. Lấy vết trong $\rho(z_C) = \omega_\chi(z_C)I$ cho $|C|\chi(g) = \chi(1)\omega_\chi(z_C)$ với $g \in C$, nên

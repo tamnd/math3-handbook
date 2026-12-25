@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.14pt" height="177.87pt" viewBox="0 0 358.14 177.87">
 <!-- figure g8-hori-conformal from figs/G8/g8-hori-conformal.py, function picture; no label -->
-<metadata id="m3-figure">{"name": "g8-hori-conformal", "source": "figs/G8/g8-hori-conformal.py", "function": "picture", "labels": [], "sha256": "0d2c7cb839741d4df1feadd84bcfac154a393e1df18811c5875ca7b90d74007f", "alt": "Two discs with eight rays from the centre. The left one has one inner circle and hollow points on the boundary. The right one has four circles that crowd towards the boundary, with a dot on each ray for each circle."}</metadata>
+<metadata id="m3-figure">{"name": "g8-hori-conformal", "source": "figs/G8/g8-hori-conformal.py", "function": "picture", "labels": [], "sha256": "376e440bb106d247eb22d5983477fe34b05724de138b77a83b4f35a06b3be2ff", "alt": "Two discs with eight rays from the centre. The left one has one inner circle and hollow points on the boundary. The right one has four circles that crowd towards the boundary, with a dot on each ray for each circle and one more dot outside the last circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

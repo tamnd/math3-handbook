@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm cổ điển"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/02-gliea-classical.md
-source_hash: "ff1ecc9c"
+source_hash: "d7b48689"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Với $n = 1$ và $|P|^2 + |Q|^2 = 1$, đó là các ma trận của $SU(2)$. C�
 
 ::: definition def:gliea-sp (Nhóm symplectic compact)
 **Nhóm symplectic compact** là $Sp(n) = \{ A \in M(n, \mathbb{H}) : A^*A = I \}$, nhóm các ma trận bảo toàn dạng $v^*w$ trên $\mathbb{H}^n$.
+:::
+
+::: lean def:gliea-sp
 :::
 
 Vậy $Sp(1) = SU(2)$. Các nhóm $Sp(2n, \mathbb{R})$ và $Sp(2n, \mathbb{C})$ gồm các ma trận $2n \times 2n$ thực và phức có $A^{\mathsf{T}} J_n A = J_n$, ở đó $J_n$ có các khối $0, I$ ở hàng thứ nhất và $-I, 0$ ở hàng thứ hai.

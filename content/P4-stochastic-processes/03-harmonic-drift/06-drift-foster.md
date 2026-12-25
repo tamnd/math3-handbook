@@ -4,7 +4,7 @@ title: Foster's criterion
 
 The queue with $\rho = 1$ and the queue with $\rho < 1$ are both recurrent. In the first the drift of $x$ is $0$, and in the second it is a negative constant. A constant pull toward a finite set gives a finite mean time to reach it, and so a stationary law.
 
-::: theorem thm:drift-foster (Foster's criterion)
+::: theorem thm:drift-foster (Foster's criterion) {lean="none: this library has the bound for the minimal solution, but not the positive recurrence"}
 Let $F \subseteq S$ be finite and nonempty, let $V : S \to [0, \infty)$ and $\varepsilon > 0$, and suppose that
 $$ PV(x) \le V(x) - \varepsilon \quad (x \notin F) , \qquad PV(x) < \infty \quad (x \in F) . $$ {#eq:drift-foster}
 Then $\mathbb{E}_x[\tau_F] \le V(x) / \varepsilon$ for each $x \in S$. If $P$ is irreducible, then it is positive recurrent.
@@ -24,9 +24,6 @@ Step 3: the return to one state. Now let $P$ be irreducible, and start in $F$. B
 The return time to $a$ is $\tau_a^+ = \sigma_\kappa = \sum_{j \ge 0} (\sigma_{j+1} - \sigma_j) \mathbf{1}_{\{\kappa > j\}}$. The event $\{\kappa > j\}$ is known at the time $\sigma_j$. By the strong Markov property at $\sigma_j$ and Step 2,
 $$ \mathbb{E}_a[\tau_a^+] = \sum_{j=0}^{\infty} \mathbb{E}_a\big[ \mathbf{1}_{\{\kappa > j\}} \, \mathbb{E}_{Y_j}[\sigma_1] \big] \le B \sum_{j=0}^{\infty} \mathbb{P}_a(\kappa > j) = B \, \mathbb{E}_a[\kappa] < \infty . $$ {#eq:drift-foster-return}
 So $a$ is positive recurrent, and by @thm:cmc-positive-recurrence every state is.
-:::
-
-::: lean thm:drift-foster
 :::
 
 This theorem is the **Foster-Lyapunov criterion**, and @eq:drift-foster is its drift condition. Only Step 3 needs irreducibility. A walk on $\{0, \ldots, 20\}$ that stops at both ends satisfies @eq:drift-foster with $F = \{0, 20\}$ and $V(x) = \mathbb{E}_x[\tau_F]$, and it has two recurrent classes. @exr:drift-reducible treats this case.

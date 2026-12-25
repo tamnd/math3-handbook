@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.39pt" height="155.13pt" viewBox="0 0 325.39 155.13">
 <!-- figure n2-rayleigh-sphere from figs/N2/n2-rayleigh-sphere.py, function rayleigh; fig:lag-rayleigh -->
-<metadata id="m3-figure">{"name": "n2-rayleigh-sphere", "source": "figs/N2/n2-rayleigh-sphere.py", "function": "rayleigh", "labels": ["fig:lag-rayleigh"], "sha256": "bbb5fd0f3296343aef7d7a7041237cb2b21b9ec65eb52f6ccd6a6ca1bcf6ee43", "alt": "Two panels. On the left, the unit circle with two ellipses: a long thin one, Q = 1, inside the circle touching it at two opposite points v2 and -v2, and a wide one, Q = 6, outside the circle touching it at v1 and -v1, at a right angle to v2. On the right, the graph of Q(cos t, sin t) for t from 0 to 2 pi, a wave between 1 and 6 with two maxima and two minima."}</metadata>
+<metadata id="m3-figure">{"name": "n2-rayleigh-sphere", "source": "figs/N2/n2-rayleigh-sphere.py", "function": "rayleigh", "labels": ["fig:lag-rayleigh"], "sha256": "1434b6f33c8b87d9b2556b3ab9538cbd197306f120913a2639cfc478948a75bd", "alt": "Two panels. On the left, the unit circle with two ellipses: a long thin one, Q = 1, inside the circle touching it at two opposite points v2 and -v2, and a larger one of the same shape, Q = 6, outside the circle touching it at v1 and -v1, at a right angle to v2. On the right, the graph of Q(cos t, sin t) for t from 0 to 2 pi, a wave between 1 and 6 with two maxima and two minima."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

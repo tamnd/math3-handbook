@@ -13,6 +13,9 @@ Suppose that for each $n$ only finitely many $C^{p,q}$ with $p + q = n$ are nonz
 $$ \operatorname{Tot}(C)^n = \bigoplus_{p+q=n} C^{p,q}, \qquad D = d_I + (-1)^p d_{II} \ \text{ on } C^{p,q} . $$ {#eq:chcx-total}
 :::
 
+::: lean def:chcx-total
+:::
+
 The first index is horizontal and the squares commute. The sign turns them into squares that anticommute, so $D^2 = 0$: the two paths from $C^{p,q}$ to $C^{p+1,q+1}$ give $(-1)^{p+1} d_{II}d_I + (-1)^p d_I d_{II} = 0$. For infinitely many terms on a diagonal there are two total complexes, $\operatorname{Tot}^{\oplus}$ with direct sums and $\operatorname{Tot}^{\Pi}$ with products, if the category has these countable sums and products. They can have different cohomology (@exr:chcx-two-totals). The tensor product $A \otimes_R B$ is $\operatorname{Tot}^{\oplus}$ of the double complex $A^p \otimes_R B^q$. @fig:chcx-total shows the diagonals.
 
 ::: figure fig:chcx-total {fig=a10-chcx-total width=0.95}
