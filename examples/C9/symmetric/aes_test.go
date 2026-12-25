@@ -174,3 +174,32 @@ func TestDiffusion(t *testing.T) {
 		}
 	}
 }
+
+// TestWeightFive counts the columns u with wt(u) + wt(Mu) = 5. Those with at
+// least three nonzero bytes are the images under the inverse matrix, M^3.
+func TestWeightFive(t *testing.T) {
+	count := 0
+	for _, times := range []int{1, 3} {
+		for i := 0; i < 4; i++ {
+			for j := i; j < 4; j++ {
+				for x := 1; x < 256; x++ {
+					for y := 1; y < 256; y++ {
+						if i == j && x != y {
+							continue
+						}
+						var s State
+						s[i], s[j] = byte(x), byte(y)
+						in := weight(s[:4])
+						for k := 0; k < times; k++ {
+							s.MixColumns()
+						}
+						if in+weight(s[:4]) == 5 {
+							count++
+						}
+					}
+				}
+			}
+		}
+	}
+	same(t, "words of weight 5", count, 14280)
+}
