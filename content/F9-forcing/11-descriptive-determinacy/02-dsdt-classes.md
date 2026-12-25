@@ -112,7 +112,7 @@ where a program decides $R(x, y, k)$ from $k$ and the values of $x$, $y$ and $a$
 
 *The case $n = 1$.* We put quantifiers together. For "there is an $m$" we write $m$ in front of $y$. For "there is a $z$" we code $y$ and $z$ in one real. For "for all $m$" we use
 $$ \forall m \, \exists y \, \forall k \ R(x, m, y, k) \iff \exists z \, \forall m \, \forall k \ R(x, m, (z)_m, k) , $$ {#eq:dsdt-skolem}
-where countable choice picks the $y$ for each $m$ (if $y$ is a natural number, we take the least one, so rule 1 needs no choice), and the code of a pair $(m, k)$ makes one quantifier of two. "Or" and "and" are quantifiers over $m \in \{0, 1\}$. If we put a computable $f(x)$ into $R$, a program still decides it. So the rules 2 to 4 hold for $\Sigma^1_1(a)$, and by complements for $\Pi^1_1(a)$. Relations that a program decides are in both classes, so with rule 2 each arithmetical set is.
+where countable choice picks the $y$ for each $m$, and the code of a pair $(m, k)$ makes one quantifier of two. (For rule 1 no choice is necessary: $y$ is a natural number, and we take the least one.) "Or" and "and" are quantifiers over $m \in \{0, 1\}$. If we put a computable $f(x)$ into $R$, a program still decides it. So the rules 2 to 4 hold for $\Sigma^1_1(a)$, and by complements for $\Pi^1_1(a)$. Relations that a program decides are in both classes, so with rule 2 each arithmetical set is.
 
 *The step from $n$ to $n + 1$.* A $\Sigma^1_{n + 1}(a)$ set has the form $\exists y \, B(x, y)$ with $B$ in $\Pi^1_n(a)$, and $\Pi^1_n(a)$ satisfies the rules. The same formulas prove them for $\Sigma^1_{n + 1}(a)$.
 
