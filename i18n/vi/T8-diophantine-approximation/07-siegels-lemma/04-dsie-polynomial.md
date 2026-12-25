@@ -16,7 +16,7 @@ Các ẩn là các hệ số của $P_0$ và $P_1$. Có $2(k + 1)$ ẩn. Với m
 $$ \partial_{j0}P(\alpha, \alpha) = 0 . $$
 Các ẩn là số hữu tỉ, và $1, \alpha, \dots, \alpha^{n-1}$ độc lập trên $\mathbb{Q}$. Vì vậy, mỗi điều kiện là $n$ phương trình tuyến tính với hệ số hữu tỉ, và tổng cộng có $nm$ phương trình. Một nghiệm khác không tồn tại ngay khi $2(k + 1) > nm$, tức là với $k$ gần $\frac n2m$.
 
-Bổ đề Siegel cần nhiều ẩn dư hơn: số mũ $M/(N - M)$ của nó phải bị chặn khi $m$ tăng. Vì vậy, ta hi sinh một phần $\delta$ của bậc. Các lũy thừa của $\alpha$ có mẫu số nếu $a_n > 1$, và bổ đề sau kiểm soát chúng.
+Bổ đề Siegel cần nhiều ẩn dư hơn: số mũ $M/(N - M)$ của nó phải bị chặn khi $m$ tăng. Vì vậy, ta bỏ ra một phần $\delta$ của bậc. Các lũy thừa của $\alpha$ có mẫu số nếu $a_n > 1$, và bổ đề sau kiểm soát chúng.
 
 ::: lemma lem:dsie-powers (Tọa độ của các lũy thừa) {lean="none: Mathlib has no bound for the coordinates of the powers of a root"}
 Với mỗi số nguyên $s \geq 0$, ta có
