@@ -1,0 +1,12 @@
+key: halpernlevy1971
+type: chapter
+authors: [J. D. Halpern, Azriel Lévy]
+title: The Boolean prime ideal theorem does not imply the axiom of choice
+booktitle: Axiomatic Set Theory (Proceedings of Symposia in Pure Mathematics 13, Part 1)
+editors: [Dana S. Scott]
+publisher: American Mathematical Society
+year: 1971
+pages: 83-134
+doi: 10.1090/pspum/013.1/0284328
+open: false
+note: Proves that each Boolean algebra has a prime ideal in the basic Cohen model, in which the axiom of choice is false.
