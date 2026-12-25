@@ -35,7 +35,7 @@ def section(i, j, M):
 
 N = P.T @ S @ P
 PANELS = ((section(0, 1, S), "q_1", "q_2", "accent"), (section(0, 2, S), "q_1", "p_1", "accent"),
-          (section(0, 2, N), "q_1'", "p_1'", "series2"), (section(1, 3, N), "q_2'", "p_2'", "series2"))
+          (section(0, 2, N), "q_1'", "p_1'", "accent"), (section(1, 3, N), "q_2'", "p_2'", "accent"))
 for (_, area), want in zip(PANELS[1][:1] + PANELS[2][:1] + PANELS[3][:1], (2.221, 1.814, 3.142)):
     assert abs(area - want) < 5e-4
 

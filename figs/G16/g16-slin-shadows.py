@@ -37,9 +37,9 @@ ALT = ("Three panels with axes q1 and p1 and a dashed unit circle. The shaded sh
 @figure("g16-slin-shadows", size=(5.0, 2.75), panels=3, alt=ALT)
 def shadows(*cs):
     for c, P, words in zip(cs, MAPS, (r"area $\pi$", r"area $\pi/9$", r"area $\pi\sqrt2$")):
-        c.view(-1.75, 2.15, -3.25, 3.85)
+        c.view(-1.75, 2.6, -3.25, 3.85)
         pts, _ = outline(P)
         c.region(pts, color="accent", k=0.8, edge="accent", width=1.2)
-        c.axes(-1.65, 1.65, -3.2, 3.2, xlabel="q_1", ylabel="p_1", xticks=(), yticks=(), over=0.2, zero="")
+        c.axes(-1.65, 2.1, -3.2, 3.2, xlabel="q_1", ylabel="p_1", xticks=(), yticks=(), over=0.2, zero="")
         c.circle((0, 0), 1, color="ink", dash="dashed", width=0.8)
         c.caption = words

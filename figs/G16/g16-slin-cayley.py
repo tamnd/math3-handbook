@@ -64,8 +64,8 @@ def cayley(a, b):
     for r in RADII:
         w = r * np.exp(1j * np.linspace(0, 2 * math.pi, 721))
         for p in pieces(sigma(w)):
-            a.curve(p, color="accent", width=0.9)
-        b.circle((0, 0), r, color="accent", width=0.9)
+            a.curve(p, color="series1", width=0.9)
+        b.circle((0, 0), r, color="series1", width=0.9)
     s = np.sort(np.concatenate([np.linspace(-0.999, 0.999, 401), -1 + np.geomspace(1e-3, 0.5, 200)]))
     for deg, col in ((0, "series2"), (90, "series3"), (45, "muted"), (135, "muted")):
         w = s * np.exp(1j * math.radians(deg))

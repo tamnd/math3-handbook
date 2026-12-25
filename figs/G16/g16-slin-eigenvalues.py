@@ -45,18 +45,18 @@ def eigenvalues(*cs):
         c.circle((0, 0), 1, color="ink", width=0.8)
     one = np.exp(1j * a)
     two = np.exp(1j * b)
-    cs[0].point(xy(one), r"\lambda", pos="above right", color="accent")
-    cs[0].point(xy(1 / one), r"1/\lambda = \bar\lambda", pos="below right", color="accent")
+    cs[0].point(xy(one), r"\lambda", pos="above right", color="series1")
+    cs[0].point(xy(1 / one), r"1/\lambda = \bar\lambda", pos="below right", color="series1")
     cs[0].point(xy(two), r"\mu", pos="above left", color="series2")
     cs[0].point(xy(1 / two), r"\bar\mu", pos="below left", color="series2")
-    for x, s, p, col in ((9 / 5, r"\lambda", "above", "accent"), (5 / 9, r"1/\lambda", "above", "accent"),
+    for x, s, p, col in ((9 / 5, r"\lambda", "above", "series1"), (5 / 9, r"1/\lambda", "above", "series1"),
                          (-3 / 2, r"\mu", "above", "series2"), (-2 / 3, r"1/\mu", "above", "series2")):
         assert min(abs(VALUES[1] - x)) < 1e-9
         cs[1].point((x, 0), s, pos=p, color=col, size="footnotesize")
     c = cs[2]
     for w in (LAM, np.conj(LAM)):
         c.helper((0, 0), xy(w))
-    c.point(xy(LAM), r"\lambda", pos="right", color="accent")
-    c.point(xy(np.conj(LAM)), r"\bar\lambda", pos="right", color="accent")
-    c.point(xy(1 / np.conj(LAM)), r"1/\bar\lambda", pos="left", color="accent", size="footnotesize")
-    c.point(xy(1 / LAM), r"1/\lambda", pos="left", color="accent", size="footnotesize")
+    c.point(xy(LAM), r"\lambda", pos="right", color="series1")
+    c.point(xy(np.conj(LAM)), r"\bar\lambda", pos="right", color="series1")
+    c.point(xy(1 / np.conj(LAM)), r"1/\bar\lambda", pos="left", color="series1", size="footnotesize")
+    c.point(xy(1 / LAM), r"1/\lambda", pos="left", color="series1", size="footnotesize")

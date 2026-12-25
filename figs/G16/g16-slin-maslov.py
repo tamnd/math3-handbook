@@ -48,9 +48,9 @@ def maslov(a, b, c, d):
             p.segment((-e[0], -e[1]), e, color="accent" if x == 0 else "ink", width=1.2 if x == 0 else 0.8)
             q = direction(math.radians(x), 1.05)
             p.label(q, s, pos="above" if x == 0 else x, size="footnotesize")
-    a.arc((0, 0), 0.5, 4, 41, color="series2", arrow="->")
-    c.arc((0, 0), 0.5, 4, 46, color="series2", arrow="->")
-    c.arc((0, 0), 0.5, -46, -4, color="series2", arrow="<-")
+    a.arc((0, 0), 0.5, 4, 41, color="ink", arrow="->")
+    c.arc((0, 0), 0.5, 4, 46, color="ink", arrow="->")
+    c.arc((0, 0), 0.5, -46, -4, color="ink", arrow="<-")
     for p in (b, d):
         p.circle((0, 0), 1, color="muted", width=style.AXIS)
     b.arc((0, 0), 1, 6, 354, color="accent", width=1.2, arrow="->")
