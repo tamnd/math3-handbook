@@ -15,9 +15,9 @@ KNOWN = {(a, b) for a, b in combinations(CHAIN, 2)
 assert KNOWN == {("L", "PSPACE"), ("NL", "PSPACE"), ("L", "EXP"), ("NL", "EXP"), ("P", "EXP")}
 assert ("L", "P") not in KNOWN and ("P", "PSPACE") not in KNOWN and ("PSPACE", "EXP") not in KNOWN
 
-ALT = ("Six rounded boxes, one in the other, with the same left end. From the smallest to the largest they are L, NL, P, "
-       "NP, PSPACE and EXP, with the names from left to right. An arc above goes from NL to PSPACE, and an arc below goes "
-       "from P to EXP. Each arc has the sign for not equal.")
+ALT = ("Six rounded boxes, one in the other, with left ends close together. From the smallest to the largest they "
+       "are L, NL, P, NP, PSPACE and EXP, with the names from left to right. An arc above goes from NL to PSPACE, "
+       "and an arc below goes from P to EXP. Each arc has the sign for not equal.")
 
 
 @figure("d14-spcx-classes", size=(WIDE, 1.8), aspect="auto", alt=ALT)

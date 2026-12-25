@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.07pt" height="119.69pt" viewBox="0 0 302.07 119.69">
 <!-- figure d14-spcx-classes from figs/D14/d14-spcx-classes.py, function classes; fig:spcx-classes -->
-<metadata id="m3-figure">{"name": "d14-spcx-classes", "source": "figs/D14/d14-spcx-classes.py", "function": "classes", "labels": ["fig:spcx-classes"], "sha256": "2df3e3890262a825a4d71448a187ea6e0ba4b50456cdec6dc8008cadcab4c16b", "alt": "Six rounded boxes, one in the other, with the same left end. From the smallest to the largest they are L, NL, P, NP, PSPACE and EXP, with the names from left to right. An arc above goes from NL to PSPACE, and an arc below goes from P to EXP. Each arc has the sign for not equal."}</metadata>
+<metadata id="m3-figure">{"name": "d14-spcx-classes", "source": "figs/D14/d14-spcx-classes.py", "function": "classes", "labels": ["fig:spcx-classes"], "sha256": "70ff086b74c4f4b77c9489a45600466440359e18752efa57e9555c08f82dd5e9", "alt": "Six rounded boxes, one in the other, with left ends close together. From the smallest to the largest they are L, NL, P, NP, PSPACE and EXP, with the names from left to right. An arc above goes from NL to PSPACE, and an arc below goes from P to EXP. Each arc has the sign for not equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
