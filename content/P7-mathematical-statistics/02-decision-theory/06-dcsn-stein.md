@@ -83,7 +83,7 @@ Let $d \ge 3$, and let $\delta_+(X) = \max\big( 0, \, 1 - \frac{d - 2}{\lvert X 
 ::: proof
 Let $u(x) = \frac{d - 2}{\lvert x \rvert^2} - 1$ and $B = \{x : 0 < \lvert x \rvert^2 < d - 2\}$. On $B$ we have $u > 0$, $\delta_{JS}(x) = -u(x) x$ and $\delta_+(x) = 0$. Outside of $B$ the two rules agree almost everywhere. So
 $$ R(\theta, \delta_{JS}) - R(\theta, \delta_+) = E_\theta \, \mathbf{1}_B(X) \big( \lvert u(X) X + \theta \rvert^2 - \lvert \theta \rvert^2 \big) = E_\theta \, \mathbf{1}_B(X) \big( u(X)^2 \lvert X \rvert^2 + 2 u(X) \langle X, \theta \rangle \big) . $$
-All terms are integrable, since $u(x) \lvert x \rvert \le (d - 2)/\lvert x \rvert$ on $B$. The first term has a positive mean. For the second term note that $B$ and $u$ do not change under $x \mapsto -x$. The density $p_\theta$ of $X$ satisfies $p_\theta(x) = q(x) \, e^{\langle x, \theta \rangle}$ with an even function $q > 0$. Take the mean of the integral over $x$ and over $-x$:
+All terms are integrable, since $u(x) \lvert x \rvert \le (d - 2)/\lvert x \rvert$ on $B$. The first term has a positive mean. For the second term, $B$ and $u$ do not change under $x \mapsto -x$. The density $p_\theta$ of $X$ satisfies $p_\theta(x) = q(x) \, e^{\langle x, \theta \rangle}$ with an even function $q > 0$. Take the mean of the integral over $x$ and over $-x$:
 $$ E_\theta \, \mathbf{1}_B(X) \, u(X) \langle X, \theta \rangle = \frac12 \int_B u(x) \, q(x) \, \langle x, \theta \rangle \big( e^{\langle x, \theta \rangle} - e^{-\langle x, \theta \rangle} \big) \, dx \ge 0 , $$
 because $s (e^s - e^{-s}) \ge 0$ for each real $s$. So the difference of the risks is positive, also for $\theta = 0$.
 :::
