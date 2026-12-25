@@ -1,0 +1,8 @@
+# The labels of figs/D14/d14-phie-separation.py in Vietnamese.
+'length': 'độ dài'
+'stage 1:': 'GĐ 1:'
+'stage 2:': 'GĐ 2:'
+'stage 3:': 'GĐ 3:'
+'no word is added': 'không thêm từ nào'
+alt:
+  d14-phie-separation: "Ba hàng cho các giai đoạn (GĐ) 1, 2 và 3 nằm phía trên một trục độ dài theo thang lôgarit từ 1 đến 100000. Mỗi hàng ghi giai đoạn và độ dài n i, và có một thanh tô màu từ độ dài n i tới cận p i của n i: từ 3 đến 6, từ 7 đến 98 và từ 99 đến 39204. Các chấm tô đặc ở đầu bên trái của hai thanh đầu biểu diễn các từ 001 và 0000111. Thanh thứ ba bắt đầu bằng một chấm rỗng và dòng chữ không thêm từ nào. Một đường mảnh nét đứt đi xuống từ đầu của mỗi thanh tới trục."

@@ -6511,7 +6511,7 @@
 - id: polynomial-hierarchy
   term:
     en: polynomial hierarchy
-    vi: phân cấp đa thức
+    vi: hệ phân cấp đa thức
   home: D14/04-polynomial-hierarchy/02-phie-levels
   prerequisites: [complexity-class-np, complexity-class-conp, arithmetical-hierarchy]
 - id: quantified-sat-level
@@ -6532,7 +6532,7 @@
 - id: polynomial-time-turing-reduction
   term:
     en: polynomial-time Turing reduction
-    vi: phép quy Turing trong thời gian đa thức
+    vi: phép quy dẫn Turing trong thời gian đa thức
   forms:
     en: [polynomial-time Turing reductions]
   home: D14/04-polynomial-hierarchy/04-phie-oracles
@@ -6555,7 +6555,7 @@
 - id: time-space-tradeoff-sat
   term:
     en: time-space tradeoff for satisfiability
-    vi: đánh đổi thời gian và bộ nhớ cho bài toán thỏa được
+    vi: đánh đổi thời gian và không gian cho bài toán thỏa được
   forms:
     en: [time-space tradeoffs for satisfiability]
   home: D14/04-polynomial-hierarchy/07-phie-fortnow

@@ -4992,6 +4992,10 @@ Words that need a choice:
 | branch (of a machine); path (in a graph); winning strategy | nhánh; đường đi; chiến lược thắng |
 | list of crossings; table of moves (of the heads); interval (of time) | danh sách các lần vượt qua; bảng của các độ dời; khoảng |
 | palindrome; trial division; proper inclusion | xâu đối xứng; phép chia thử; bao hàm thực sự |
+| level (of the hierarchy); oracle machine; question tape | mức; máy có lời sấm; băng câu hỏi |
+| guessed answers; questions in parallel | các câu trả lời được đoán; các câu hỏi song song |
+| existential state, universal state; next vertex (in a game) | trạng thái tồn tại, trạng thái với mọi; đỉnh kế tiếp |
+| tidy function; choice word (of an alternating machine) | hàm gọn; từ lựa chọn |
 
 Terms that the plan homes, by chapter:
 
@@ -5010,7 +5014,7 @@ Terms that the plan homes, by chapter:
 | 3 | quantified Boolean formula; generalized geography | công thức Boole có lượng từ; trò chơi địa danh tổng quát |
 | 3 | tree evaluation problem; catalytic register | bài toán tính giá trị cây; thanh ghi xúc tác |
 | 4 | polynomial hierarchy; satisfiability with k blocks of quantifiers | hệ phân cấp đa thức; bài toán thỏa được với k khối lượng từ |
-| 4 | class with an oracle; polynomial-time Turing reduction; class DP | lớp có lời sấm; phép quy dẫn Turing thời gian đa thức; lớp DP |
+| 4 | class with an oracle; polynomial-time Turing reduction; class DP | lớp có lời sấm; phép quy dẫn Turing trong thời gian đa thức; lớp DP |
 | 4 | alternating Turing machine; time-space tradeoff for satisfiability | máy Turing luân phiên; đánh đổi thời gian và không gian cho bài toán thỏa được |
 | 5 | probabilistic Turing machine; class BPP; class RP; class ZPP; class PP | máy Turing xác suất; lớp BPP; lớp RP; lớp ZPP; lớp PP |
 | 5 | error reduction; promise problem; polynomial identity testing | phép giảm sai số; bài toán có hứa hẹn; kiểm tra đồng nhất thức đa thức |
