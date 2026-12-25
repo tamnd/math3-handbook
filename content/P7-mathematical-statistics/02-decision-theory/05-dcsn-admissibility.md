@@ -63,5 +63,5 @@ The constant rule $3$ is admissible, and nobody would use it. An inadmissible ru
 ::: check chk:dcsn-admissibility
 1. Compute the risk of the rule $\frac{j}{1 + j} X$ for $N(\theta, 1)$. For which $\theta$ is it smaller than $1$?
 2. Which property of @thm:dcsn-blyth fails for the probability measures $\pi_j = N(0, j)$? Which one fails for $\pi_j = j \cdot N(0, j)$?
-3. Let $\Theta = \mathbb{R}$ and let $X$ have the law $N(\theta, 1)$. Is $X$ admissible if we know that $\theta \ge 0$?
+3. Let $X$ have the law $N(\theta, 1)$ with $\Theta = [0, \infty)$. Is $X$ admissible for the squared loss?
 :::
