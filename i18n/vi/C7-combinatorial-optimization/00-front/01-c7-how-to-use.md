@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/C7-combinatorial-optimization/00-front/01-c7-how-to-use.md
-source_hash: "4317a68d"
+source_hash: "36739191"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,4 +118,4 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình tới C32 Quy hoạch nửa xác định và tổng bình phương: Mục 1.1 đến 1.4 và 1.6, và Chương 2. Tiếp theo là Mục 3.5, 5.1 đến 5.6, 6.1 đến 6.3, 6.8, 10.1 và 10.4, và Chương 11.
 - Lộ trình tới C33 Quy hoạch nguyên: Mục 1.1 đến 1.4, 1.6 và 1.7, và Chương 2. Tiếp theo là Mục 3.5, 4.1, 4.2, 4.7, 4.8, 5.1 đến 5.6, 5.8, 5.9, 6.1 đến 6.4, 6.6 và 6.7. Cuối cùng là Chương 7 và Mục 12.1 đến 12.6 và 12.9.
 - Lộ trình tới C34 Thiết kế cơ chế: Mục 1.1 đến 1.4, 1.6, 2.1 đến 2.4 và 2.6 đến 2.8. Tiếp theo là Mục 3.1, 3.2, 3.5, 4.1, 4.2, 4.4, 4.5, 4.7, 5.1 và 5.2. Cuối cùng là Mục 7.1, 7.3, 7.5, 8.1, 8.2, 8.4 đến 8.6 và 8.8, và Chương 9.
-- Một khóa học một học kỳ: lộ trình ngắn nhất tới cột mốc, cùng với Mục 2.5, 2.7, 7.1 đến 7.3, 7.5, 10.1, 10.2 và 11.1 đến 11.3.
+- Một khóa học một học kỳ: lộ trình ngắn nhất tới cột mốc. Hãy thêm Mục 2.5, 2.7, 7.1 đến 7.3, 7.5, 10.1, 10.2 và 11.1 đến 11.3.

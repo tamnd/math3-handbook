@@ -114,4 +114,4 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The path to C32 Semidefinite Programming and Sums of Squares: Sections 1.1 to 1.4 and 1.6, and Chapter 2. Then come Sections 3.5, 5.1 to 5.6, 6.1 to 6.3, 6.8, 10.1 and 10.4, and Chapter 11.
 - The path to C33 Integer Programming: Sections 1.1 to 1.4, 1.6 and 1.7, and Chapter 2. Then come Sections 3.5, 4.1, 4.2, 4.7, 4.8, 5.1 to 5.6, 5.8, 5.9, 6.1 to 6.4, 6.6 and 6.7. Last come Chapter 7 and Sections 12.1 to 12.6 and 12.9.
 - The path to C34 Mechanism Design: Sections 1.1 to 1.4, 1.6, 2.1 to 2.4 and 2.6 to 2.8. Then come Sections 3.1, 3.2, 3.5, 4.1, 4.2, 4.4, 4.5, 4.7, 5.1 and 5.2. Last come Sections 7.1, 7.3, 7.5, 8.1, 8.2, 8.4 to 8.6 and 8.8, and Chapter 9.
-- A course of one semester: the shortest path to the milestone, and with it Sections 2.5, 2.7, 7.1 to 7.3, 7.5, 10.1, 10.2 and 11.1 to 11.3.
+- A course of one semester: the shortest path to the milestone. Add Sections 2.5, 2.7, 7.1 to 7.3, 7.5, 10.1, 10.2 and 11.1 to 11.3.
