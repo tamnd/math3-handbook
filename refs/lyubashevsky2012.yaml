@@ -1,0 +1,12 @@
+key: lyubashevsky2012
+type: inproceedings
+authors: [Vadim Lyubashevsky]
+title: Lattice Signatures without Trapdoors
+booktitle: "Advances in Cryptology, EUROCRYPT 2012"
+series: Lecture Notes in Computer Science
+publisher: Springer
+pages: 738-755
+year: 2012
+doi: 10.1007/978-3-642-29011-4_43
+open: false
+note: A signature scheme of the Fiat-Shamir type with aborts in which the nonce and the answer follow discrete normal laws, with a rejection step that keeps the law of the answer independent of the secret key and gives shorter signatures.

@@ -1,0 +1,12 @@
+key: lyubashevsky2009
+type: inproceedings
+authors: [Vadim Lyubashevsky]
+title: "Fiat-Shamir with Aborts: Applications to Lattice and Factoring-Based Signatures"
+booktitle: "Advances in Cryptology, ASIACRYPT 2009"
+series: Lecture Notes in Computer Science
+publisher: Springer
+pages: 598-616
+year: 2009
+doi: 10.1007/978-3-642-10366-7_35
+open: false
+note: Introduces identification schemes in which the prover may abort after it sees the challenge, so that the answers it sends have a law that does not depend on the secret key, and turns them into signatures by the method of Fiat and Shamir.
