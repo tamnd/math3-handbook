@@ -21,7 +21,7 @@ $$ \mathrm{AP} = \bigcup_{k \geq 1} \mathrm{ATIME}(n^k) , \qquad \mathrm{AL} = \
 
 This is the [[alternating-turing-machine|**alternating Turing machine**]] of Chandra, Kozen and Stockmeyer (@chandrakozenstockmeyer1981). The least set exists: it is the intersection of all sets with the three properties. If all states are existential, the machine accepts exactly if some path ends in $q_{\mathrm{acc}}$, as in @def:tihi-ntime. If all paths halt, the runs on $x$ form a finite tree, and $\mathcal{A}$ is computed from the leaves up.
 
-The least set also gives a meaning to paths that never halt: a universal configuration whose second child starts a loop without $q_{\mathrm{acc}}$ is not accepted. For a time-constructible $T$, a machine may run a clock (@lem:tihi-clock) and reject when $c \, T(n)$ steps have passed. Then all its paths halt. All machines built below halt on every path without a clock.
+The least set also gives a meaning to paths that never halt. For a time-constructible $T$, a machine may run a clock (@lem:tihi-clock) and reject when $c \, T(n)$ steps have passed. Then all its paths halt. All machines built below halt on every path without a clock.
 
 ::: example ex:phie-mod-three (Ones divisible by 3 in logarithmic space)
 Let $A$ be the set of words in which the number of ones is divisible by $3$. An alternating machine works with *claims* $(i, j, r)$: "the letters $x_i \cdots x_{j-1}$ contain $r$ ones, modulo $3$". It starts with the claim $(1, n + 1, 0)$. For a claim with $j \leq i + 1$ it reads the letter $x_i$, or no letter if $j = i$, and it accepts if the claim is right. Otherwise let $h = \lfloor (i + j)/2 \rfloor$. In an existential state the machine guesses $r_1 \in \{0, 1, 2\}$, and in a universal state it chooses one of the claims $(i, h, r_1)$ and $(h, j, r - r_1 \bmod 3)$.
@@ -30,7 +30,7 @@ The work tapes hold $i$, $j$, $h$ and $r$, which is $O(\log n)$ cells. By induct
 :::
 
 ::: figure fig:phie-alternation {fig=d14-phie-alternation width=0.95}
-The game tree of the machine of @ex:phie-mod-three on $x = 1011$. Each existential node guesses the number $r_1$ of ones in the left half, and each universal node checks both halves. The tree shows only the right guesses; each leaf reads one letter. Since all leaves accept, the claim $(1, 5, 0)$ is accepted: $1011$ has three ones.
+The game tree of the machine of @ex:phie-mod-three on $x = 1011$. Each existential node guesses the number $r_1$ of ones in the left half, and each universal node checks both halves. The tree shows only the right guesses; each leaf reads one letter. All leaves accept, since $1011$ has three ones.
 :::
 
 The proofs below have the same shape: one player cuts a claim into smaller claims, and the other player checks one of them.
@@ -45,7 +45,7 @@ Let $T$ be time-constructible, and let $S$ be space-constructible with $S(n) \ge
 3. $\mathrm{ASPACE}(S) = \bigcup_{c \geq 1} \mathrm{DTIME}(2^{c \, S})$.
 :::
 
-So alternating time is deterministic space, up to a square, and alternating space is deterministic time, one exponential up (@fig:phie-square). A time-constructible $T$ has $T(n) \geq n + 1$ (@def:tihi-constructible).
+@fig:phie-square shows the theorem for the usual classes. A time-constructible $T$ has $T(n) \geq n + 1$ (@def:tihi-constructible).
 
 ::: proof
 *Part 1.* Let an alternating machine $M$ decide $A$ in time $c \, T$, with $k$ work tapes. A deterministic machine $D$ evaluates the tree of $M$ on $x$ from the leaves up, depth first. One work tape holds the word $b$ of the choices from the start to the current node, at most $c \, T(n)$ letters, and for each letter one more bit with the value of the child already done. To find the configuration of a node, $D$ runs $M$ from the start with the choices $b$ on $k$ further tapes, and erases them afterwards. These runs take at most $c \, T(n)$ steps and so visit at most $k (c \, T(n) + 1)$ cells. When the value of a node is known, $D$ goes back to its parent and combines the values by "or" for an existential node and "and" for a universal node. The space is $O(T(n))$.
@@ -54,7 +54,7 @@ So alternating time is deterministic space, up to a square, and alternating spac
 
 Reach($C$, $D$, $i$): if $i = 0$, accept if $C = D$ or if $C$ is a configuration and $D$ follows from it in one step. If $i > 0$, guess a word $E$ of length $m$ in existential states; then choose in a universal state between $(C, E)$ and $(E, D)$, and continue with this pair and $i - 1$.
 
-By induction on $i$, $M'$ accepts at Reach($C$, $D$, $i$) exactly if $M$ has a path with at most $2^i$ steps from $C$ to $D$. Indeed, such a path exists exactly if some $E$ splits it into two paths with at most $2^{i-1}$ steps each. So $M'$ accepts at Reach($C_{\mathrm{start}}$, $C_{\mathrm{acc}}$, $i_0$) exactly if $x \in A$. Unlike Savitch's procedure, $M'$ keeps no stack: the universal choice replaces the two calls one after the other. Each level writes $E$ and copies one pair, in time $O(m)$, and there are $i_0$ levels. At a leaf, $M'$ moves its input head to the position in $C$, in time $O(n + m)$, and compares. So every path halts within $O(T(n)^2)$ steps.
+By induction on $i$, $M'$ accepts at Reach($C$, $D$, $i$) exactly if $M$ has a path with at most $2^i$ steps from $C$ to $D$. So $M'$ accepts at Reach($C_{\mathrm{start}}$, $C_{\mathrm{acc}}$, $i_0$) exactly if $x \in A$. Unlike Savitch's procedure, $M'$ keeps no stack: the universal choice replaces the two calls one after the other. Each level writes $E$ and copies one pair, in time $O(m)$, and there are $i_0$ levels. At a leaf, $M'$ moves its input head to the position in $C$, in time $O(n + m)$, and compares. So every path halts within $O(T(n)^2)$ steps.
 
 *Part 3, the inclusion $\subseteq$.* Let an alternating machine $M$ decide $A$ in space $c_0 S$. Its configurations on $x$ are words of one length $m = O(S(n))$, where the position of the input head uses $S(n) \geq \log n$. As in the proof of @thm:spcx-space-time, a deterministic machine makes the list $R$ of the configurations that $M$ reaches from the start, at most $2^m$ of them, with all children of each entry. It marks the entries with $q_{\mathrm{acc}}$. Then it goes through the list again and again: it marks an existential entry with a marked child, and a universal entry with two marked children. It stops after a round without a new mark, and accepts if the start is marked.
 
@@ -80,7 +80,7 @@ For $T(n) = n^k + 1$, Parts 1 and 2 give $\mathrm{ATIME}(n^k) \subseteq \mathrm{
 :::
 
 ::: figure fig:phie-square {fig=d14-phie-square width=0.85}
-The classes of deterministic and alternating machines as a square. Down the left, deterministic time; down the right, deterministic space. Alternating space is deterministic time one exponential up, and alternating time is deterministic space. So $\mathrm{AL} = \mathrm{P}$, $\mathrm{AP} = \mathrm{PSPACE}$ and $\mathrm{APSPACE} = \mathrm{EXP}$.
+Classes of deterministic time on the left and of deterministic space on the right. An arrow adds alternation to the machines of a class. Alternating space is deterministic time one exponential up, and alternating time is deterministic space.
 :::
 
 The proof of Part 3 does not relativize in this form: the answer of an oracle depends on the whole question and not on three cells. Chapter 9 treats machines with an oracle and a bound on the space.

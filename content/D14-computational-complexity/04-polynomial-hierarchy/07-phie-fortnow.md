@@ -22,7 +22,7 @@ This is the [[time-space-tradeoff-sat|**time-space tradeoff for satisfiability**
 Assume $\mathrm{Sol}$ as above. Let $T$ be tidy and time-constructible, and let $L \in \mathrm{NTIME}(T)$. Then for a constant $a$, a machine decides $L$ in time $O(T(n)^{1.2} (\log n)^a)$ and space $O(T(n)^{0.2} (\log n)^a)$.
 :::
 
-The formula of @thm:npcr-short-cook-levin for $L$ is too long to write down in the space. So the machine runs $\mathrm{Sol}$ on the formula and computes each letter that $\mathrm{Sol}$ reads when it reads it, by Part 3 of the theorem.
+The formula of @thm:npcr-short-cook-levin for $L$ is too long to write down in the space. So the machine computes each letter that $\mathrm{Sol}$ reads when it reads it, by Part 3 of the theorem.
 
 ::: proof
 *The formula.* Let $N$ decide $L$ in time $c_0 T$. The hypothesis of Part 3 of @thm:npcr-short-cook-levin holds, since $T$ is tidy. By the proof of Part 3, a machine computes from $\operatorname{bin}(n)$ in time polynomial in $\log n$ the number $K$ of the clauses of $\Phi_n$ and a number $b = O(\log n)$ of digits that suffices for all variables of $\Phi_n$. Let $w_x$ be the code of $\varphi_x$ with three changes. The $n$ clauses that fix $z_1 \cdots z_n = x$ come first, the clause for $z_i$ being $z_i$ if $x_i = 1$ and $\neg z_i$ if $x_i = 0$. Each clause gets exactly three literals, by repeating a literal. Each numeral gets exactly $b$ digits. Then each clause has the code of the same length $W = 3 (3(b + 1) + 1)$, and $w_x$ has the length $m' = (n + K) W = O(T(n) (\log n)^2)$. By Part 1, $x \in L$ exactly if $w_x \in \mathrm{SAT}$.
@@ -39,7 +39,7 @@ The formula of @thm:npcr-short-cook-levin for $L$ is too long to write down in t
 To check the run of a machine, one player names the configurations at the ends of $k$ parts, and the other player picks one part. That part has only $t/k$ steps (@fig:phie-speedup).
 
 ::: figure fig:phie-speedup {fig=d14-phie-speedup width=0.95}
-The run of a machine with time $t$ and space $s$, cut into $k$ parts. The first player names the configurations $C_1, \dots, C_{k-1}$, each of length $O(s)$. The second player picks one part, here the third, and a machine checks in $t/k$ steps that $C_2$ leads to $C_3$. For $t = n^{2.4}$, $s = n^{0.4}$ and $k = n$, the configurations and the part both have length about $n^{1.4}$.
+The run of a machine with time $t$ and space $s$, cut into $k$ parts. The first player names $C_1, \dots, C_{k-1}$. The second player picks one part, here the third, and a machine checks in $t/k$ steps that $C_2$ leads to $C_3$. For $t = n^{2.4}$, $s = n^{0.4}$ and $k = n$, the configurations and the part both have length about $n^{1.4}$.
 :::
 
 ::: lemma lem:phie-cut (Cutting a run into parts) {lean="none: Mathlib has no such machines"}
@@ -70,9 +70,7 @@ Let $g(n) = n^2 + 2$ and $f(n) = \lfloor n^{19/10} \rfloor + 2$. Both are tidy a
 
 By @lem:phie-solver, a machine $D$ decides $L$ in time $t(n) = c_1 (\lfloor n^{12/5} \rfloor + 1) \lceil \log n \rceil^a$ and space $s(n) = c_1 (\lfloor n^{2/5} \rfloor + 1) \lceil \log n \rceil^a$, for constants $c_1$ and $a$; for large $n$, $(n^2 + 2)^{1.2} \leq 2 n^{2.4}$. Let $k(n) = c_2 (n + 1)$ with a constant $c_2$ so large that $t(n) \leq k(n)^2 s(n)$. @lem:phie-cut gives $\lambda(n) = O(n^{1.4} (\log n)^a)$ and $Q \in \mathrm{NTIME}(M + 1)$. The function $M + 1$ is tidy and time-constructible. By @lem:phie-solver, a machine decides $Q$, and so also its complement, in time $O(M^{1.2} (\log M)^{a'})$.
 
-A nondeterministic machine for $L$ computes $\lambda(n)$, guesses $C$ of this length, writes $\langle x, C \rangle$ on a work tape, and runs the machine for the complement of $Q$ with this tape as its input tape. Here $M = 2n + 2 + \lambda(n) = O(n^{1.4} (\log n)^a)$. So the time is
-$$ O\big( n + M^{1.2} (\log M)^{a'} \big) = O\big( n^{1.68} (\log n)^{1.2 a + a'} \big) , $$
-which is at most a constant times $f(n)$, since $1.68 < 1.9$. So $L \in \mathrm{NTIME}(f)$.
+A nondeterministic machine for $L$ computes $\lambda(n)$, guesses $C$ of this length, writes $\langle x, C \rangle$ on a work tape, and runs the machine for the complement of $Q$ with this tape as its input tape. Here $M = 2n + 2 + \lambda(n) = O(n^{1.4} (\log n)^a)$. So the time is $O(n + M^{1.2} (\log M)^{a'}) = O(n^{1.68} (\log n)^{1.2 a + a'})$, which is at most a constant times $f(n)$, since $1.68 < 1.9$. So $L \in \mathrm{NTIME}(f)$.
 :::
 
 The proof starts from time $n^2$, since the input $\langle x, C \rangle$ of $Q$ contains $x$. From $\mathrm{NTIME}(n)$ the same steps give $M \approx n$ and a last machine with time about $n^{1.2}$: no contradiction.

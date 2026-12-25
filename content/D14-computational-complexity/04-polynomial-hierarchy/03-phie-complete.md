@@ -10,12 +10,12 @@ where the blocks are disjoint lists of variables, every variable of $\varphi$ is
 Let $k \geq 1$. The set $\Sigma_k\mathrm{SAT}$ consists of the codes of the true formulas @eq:phie-blocks with $k$ blocks, where $\varphi$ is in conjunctive normal form if the last quantifier $\mathsf{Q}$ is $\exists$, and in disjunctive normal form if $\mathsf{Q}$ is $\forall$. The set $\Pi_k\mathrm{SAT}$ is defined in the same way with the quantifiers starting with $\forall$, and with the same rule for the last quantifier.
 :::
 
-These are the problems of [[quantified-sat-level|**satisfiability with $k$ blocks of quantifiers**]]. A formula in disjunctive normal form is a disjunction of *terms*, and a term is a conjunction of literals. The code of a formula lists the blocks and then the clauses or terms; we fix any such code that a machine reads in polynomial time. A word that is not a code is in neither set. For $k = 1$ we get the formulas $\exists X_1 \, \varphi$ with $\varphi$ in conjunctive normal form, so $\Sigma_1\mathrm{SAT}$ is $\mathrm{SAT}$ with a different code.
+These are the problems of [[quantified-sat-level|**satisfiability with $k$ blocks of quantifiers**]]. A formula in disjunctive normal form is a disjunction of *terms*, and a term is a conjunction of literals. The code of a formula lists the blocks and then the clauses or terms; we fix any such code that a machine reads in polynomial time. A word that is not a code is in neither set. So $\Sigma_1\mathrm{SAT}$ is $\mathrm{SAT}$ with a different code.
 
 ::: example ex:phie-exists-forall (A formula with two blocks)
 Take $\exists x \, \forall y \, (x \vee y)$. The last quantifier is $\forall$, so the formula after the quantifiers must be in disjunctive normal form. It is: $x \vee y$ has the two terms $x$ and $y$. For $x = 1$ the term $x$ is true for both values of $y$. So the formula is true and its code is in $\Sigma_2\mathrm{SAT}$.
 
-The program below finds this with two loops. For $x = 0$ the inner loop finds $y = 0$, where both terms are false. For $x = 1$ it finds no such $y$, and the program answers yes. The formula $\exists x \, \forall y \, \big( (x \wedge y) \vee (\neg x \wedge \neg y) \big)$ says that some $x$ is equal to every $y$, and it is false.
+The program below finds this with two loops. The formula $\exists x \, \forall y \, \big( (x \wedge y) \vee (\neg x \wedge \neg y) \big)$ says that some $x$ is equal to every $y$, and it is false.
 :::
 
 ```go file=examples/D14/hierarchy/sigma2.go region=sigma2
@@ -49,9 +49,7 @@ The formula of the Cook-Levin theorem describes the run of the matrix on the wor
 
 *Hardness for odd $k$.* Let $A \in \Sigma_k^p$ with the polynomial $q$ and the matrix $D$. A deterministic machine decides $D$ in time $c \, T$ with $T(m) = m^c + c$, for a constant $c$. This $T$ is time-constructible (@prop:tihi-constructible), and a deterministic machine is a nondeterministic machine with $\delta_0 = \delta_1$. Take $\Phi_m$ of @thm:npcr-short-cook-levin for $m = 2n + 2 + k \, q(n)$. The word $\langle x, y_1 \cdots y_k \rangle$ with $|x| = n$ and $|y_i| = q(n)$ has the length $m$. Its first $2n + 2$ letters depend only on $x$, and the letter $2n + 2 + (i - 1) q(n) + j$ is the letter $j$ of $y_i$. Let $\psi_x$ be $\Phi_m$ with the $2n + 2$ clauses of one literal that fix the first $2n + 2$ variables $z$ to these letters. Let $Y_i$ be the list of the variables $z$ that stand for the letters of $y_i$, and let $Z$ be the list of all other variables of $\Phi_m$. By Part 1 of @thm:npcr-short-cook-levin, for each value of $Y_1, \dots, Y_k$
 $$ \langle x, y_1 \cdots y_k \rangle \in D \iff \exists Z \; \psi_x(Y_1, \dots, Y_k, Z) . $$
-For odd $k$ the last quantifier of @eq:phie-sigma is $\exists$. So $x \in A$ exactly if
-$$ \exists Y_1 \, \forall Y_2 \cdots \exists (Y_k, Z) \; \psi_x $$
-is true. This formula has $k$ blocks, and $\psi_x$ is in conjunctive normal form. By Part 2 of @thm:npcr-short-cook-levin a machine computes it from $x$ in time polynomial in $T(m)$, so in time polynomial in $n$.
+For odd $k$ the last quantifier of @eq:phie-sigma is $\exists$. So $x \in A$ exactly if $\exists Y_1 \, \forall Y_2 \cdots \exists (Y_k, Z) \; \psi_x$ is true. This formula has $k$ blocks, and $\psi_x$ is in conjunctive normal form. By Part 2 of @thm:npcr-short-cook-levin a machine computes it from $x$ in time polynomial in $T(m)$, so in time polynomial in $n$.
 
 *Hardness for even $k$.* Now the last quantifier is $\forall$. The complement $\overline{D}$ is in $\mathrm{P}$, and the construction for $\overline{D}$ gives a formula $\overline{\psi}_x$ in conjunctive normal form with
 $$ \langle x, y_1 \cdots y_k \rangle \in D \iff \neg \exists Z \; \overline{\psi}_x \iff \forall Z \; \neg \overline{\psi}_x . $$
@@ -60,7 +58,7 @@ By De Morgan's laws, $\neg \overline{\psi}_x$ is a formula in disjunctive normal
 *The classes $\Pi_k^p$.* If $A \in \Pi_k^p$, then $\overline{A} \in \Sigma_k^p$ has a reduction to $\Sigma_k\mathrm{SAT}$. Negate each formula. All quantifiers change, and by De Morgan's laws the normal form changes too, as the rule for the last quantifier asks. So $x \in A$ exactly if the negated formula is in $\Pi_k\mathrm{SAT}$. In the same way $\Pi_k\mathrm{SAT} \in \Pi_k^p$.
 :::
 
-The proof does not relativize in this form: the formula describes a machine without an oracle, and its clauses cannot describe the answers of an oracle. The rules of @prop:phie-rules and @thm:phie-collapse relativize.
+The proof does not relativize in this form, since the formula describes a machine without an oracle.
 
 ## When the hierarchy has a complete problem
 
@@ -76,7 +74,7 @@ The set $\mathrm{TQBF}$ is complete for $\mathrm{PSPACE}$ (@thm:spcx-tqbf). Thus
 
 ## Problems on level 2
 
-Many natural problems are complete for $\Sigma_2^p$. Question 4 of @sec:phie-opening asks about the smallest circuit. For formulas, an *implicant* of $\varphi$ is a conjunction of literals that implies $\varphi$.
+An *implicant* of a formula $\varphi$ is a conjunction of literals that implies $\varphi$.
 
 ::: theorem thm:phie-umans (Umans) {lean="none: Mathlib has no classes defined by time"}
 The following problem is complete for $\Sigma_2^p$ under $\leq_p$: given a formula $\varphi$ and a number $k$, is there an implicant of $\varphi$ with at most $k$ literals?

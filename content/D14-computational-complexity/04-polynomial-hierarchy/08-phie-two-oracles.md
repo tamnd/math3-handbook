@@ -23,9 +23,7 @@ So for every $k$, $\Sigma_k^{p, \mathrm{TQBF}} = \mathrm{PSPACE}$: relative to $
 
 ## An oracle that hides a word
 
-For a set $B$ let
-$$ L_B = \{ 1^n : B \text{ contains a word of length } n \} . $$
-A nondeterministic machine with the oracle $B$ guesses a word of length $n$, asks it, and accepts after $q_{\mathrm{yes}}$. So $L_B \in \mathrm{NP}^B$ for every $B$. We build $B$ so that each machine in polynomial time is wrong about $L_B$ on one input.
+For a set $B$ let $L_B = \{ 1^n : B \text{ contains a word of length } n \}$. A nondeterministic machine with the oracle $B$ guesses a word of length $n$, asks it, and accepts after $q_{\mathrm{yes}}$. So $L_B \in \mathrm{NP}^B$ for every $B$. We build $B$ so that each machine in polynomial time is wrong about $L_B$ on one input.
 
 We need a list of the oracle machines with clocks. Number all deterministic oracle machines $M_1, M_2, \dots$ by their codes, as in @sec:tihi-machines; a code now also lists the query tape and the states $q_?$, $q_{\mathrm{yes}}$, $q_{\mathrm{no}}$. The clock of @lem:tihi-clock runs on tapes of its own and counts every step, a question included, whatever the answers are. So the proof of @prop:tihi-clocked-list carries over: there are oracle machines $P_1, P_2, \dots$ and polynomials $p_1, p_2, \dots$ such that $P_j$ with any oracle $X$ halts within $p_j(n)$ steps, and every set of $\mathrm{P}^X$ is decided by some $P_j$ with the oracle $X$. The list and the bounds $p_j$ do not depend on $X$.
 
@@ -52,7 +50,7 @@ Stage 1 needs $2n < 2^n$, which first holds for $n_1 = 3$. $P_1$ asks $000$, get
 :::
 
 ::: figure fig:phie-separation {fig=d14-phie-separation width=0.95}
-The first three stages of the construction of $B$ for the machines of @ex:phie-stages, on a logarithmic axis of lengths. Stage $i$ works at the length $n_i$, and its questions have length at most $p_i(n_i)$, which is $6$, $98$ and $39\,204$. The next stage starts above this bound, so it cannot change the earlier answers. The filled words $001$ and $0000111$ are in $B$.
+The first three stages of the construction of $B$ for the machines of @ex:phie-stages, on a logarithmic axis of lengths. The questions of stage $i$ have length at most $p_i(n_i)$, which is $6$, $98$ and $39\,204$, and the next stage starts above this bound. The filled words $001$ and $0000111$ are in $B$.
 :::
 
 The program below runs the stages against a list of machines given as functions with an oracle and a bound. The function `below(b, n)` tells if $b < 2^n$, without an overflow for large $n$. The tests run each machine again with the final $B$.

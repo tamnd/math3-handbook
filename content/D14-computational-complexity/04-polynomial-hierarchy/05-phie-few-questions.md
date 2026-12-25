@@ -19,9 +19,7 @@ The class $\mathrm{NP} \cap \mathrm{coNP}$ consists of the sets that are in both
 :::
 
 ::: proposition prop:phie-dp (A complete set for DP) {lean="none: Mathlib has no classes defined by time"}
-Let $C$ be complete for $\mathrm{NP}$ under $\leq_p$. Then the set
-$$ C_{\mathrm{DP}} = \{ \langle u, v \rangle : u \in C, \ v \notin C \} $$
-is complete for $\mathrm{DP}$ under $\leq_p$.
+Let $C$ be complete for $\mathrm{NP}$ under $\leq_p$. Then the set $C_{\mathrm{DP}} = \{ \langle u, v \rangle : u \in C, \ v \notin C \}$ is complete for $\mathrm{DP}$ under $\leq_p$.
 :::
 
 ::: proof
@@ -41,8 +39,7 @@ A formula $\varphi$ with $m$ clauses will give a graph with independence number 
 ::: proof
 *Membership.* $\alpha(G) \geq k$ is in $\mathrm{NP}$ and $\alpha(G) \leq k$ is in $\mathrm{coNP}$ (@sec:phie-opening).
 
-*The graph for one formula.* Let $\varphi$ be a formula of 3-SAT with $m \geq 1$ clauses (@def:ckl-three-sat), and let $G_\varphi$ be the graph of @prop:ckl-independent-set with $3m$ vertices. A triangle holds at most one vertex of an independent set, so $\alpha(G_\varphi) \leq m$, with equality exactly if $\varphi$ is satisfiable. Let $G'_\varphi$ be $G_\varphi$ with $m - 1$ new vertices, no edge between two new vertices, and an edge from each new vertex to each old vertex. An independent set lies in the old part or in the new part, so
-$$ \alpha(G'_\varphi) = \max(\alpha(G_\varphi), m - 1) = \begin{cases} m & \text{if } \varphi \text{ is satisfiable}, \\ m - 1 & \text{if not}. \end{cases} $$
+*The graph for one formula.* Let $\varphi$ be a formula of 3-SAT with $m \geq 1$ clauses (@def:ckl-three-sat), and let $G_\varphi$ be the graph of @prop:ckl-independent-set with $3m$ vertices. A triangle holds at most one vertex of an independent set, so $\alpha(G_\varphi) \leq m$, with equality exactly if $\varphi$ is satisfiable. Let $G'_\varphi$ be $G_\varphi$ with $m - 1$ new vertices, no edge between two new vertices, and an edge from each new vertex to each old vertex. An independent set lies in the old part or in the new part, so $\alpha(G'_\varphi) = \max(\alpha(G_\varphi), m - 1)$. This is $m$ if $\varphi$ is satisfiable, and $m - 1$ if not.
 
 *The reduction.* By @thm:ckl-three-sat and @prop:phie-dp the set $C_{\mathrm{DP}}$ for $C$ = 3-SAT is complete for $\mathrm{DP}$. We reduce it to EXACT-INDEPENDENT-SET. Let the input be $\langle \varphi, \psi \rangle$. If it is not a pair or $\varphi$ is not the code of a formula of 3-SAT, the output is a fixed pair not in the set, for example a graph with one vertex and $k = 0$. If $\psi$ is not such a code, then $\psi \notin C$, and we replace $\psi$ by the formula $\chi$ with all $8$ clauses on the variables $x_1, x_2, x_3$, which no assignment satisfies. A formula without clauses is satisfiable, and we replace it by the satisfiable formula $x_1 \vee x_2 \vee x_3$. Now let $\varphi$ and $\psi$ have $m_1 \geq 1$ and $m_2 \geq 1$ clauses. Let $H$ consist of two copies of $G'_\varphi$ and one copy of $G'_\psi$, with no edges between the copies, and let $k = 2 m_1 + m_2 - 1$.
 

@@ -7,8 +7,7 @@ A set is on level $k$ if a machine checks in polynomial time a statement with $k
 ::: definition def:phie-hierarchy (The polynomial hierarchy) {lean="none: Mathlib has no classes defined by time"}
 Let $k \geq 1$. A set $A$ is in $\Sigma_k^p$ if there are a polynomial $q$ and a set $D \in \mathrm{P}$ such that for every word $x$
 $$ x \in A \iff \exists y_1 \, \forall y_2 \, \exists y_3 \cdots \mathsf{Q} y_k \; \langle x, y_1 y_2 \cdots y_k \rangle \in D . $$ {#eq:phie-sigma}
-Here each $y_i$ runs through the words of length $q(|x|)$, the $k$ quantifiers alternate, and $\mathsf{Q}$ is $\exists$ for odd $k$ and $\forall$ for even $k$. The set $D$ is the *matrix*. A set is in $\Pi_k^p$ if it has the same form with the quantifiers starting with $\forall$. We put $\Sigma_0^p = \Pi_0^p = \mathrm{P}$. The [[polynomial-hierarchy|**polynomial hierarchy**]] is the class
-$$ \mathrm{PH} = \bigcup_{k \geq 0} \Sigma_k^p . $$
+Here each $y_i$ runs through the words of length $q(|x|)$, the $k$ quantifiers alternate, and $\mathsf{Q}$ is $\exists$ for odd $k$ and $\forall$ for even $k$. The set $D$ is the *matrix*. A set is in $\Pi_k^p$ if it has the same form with the quantifiers starting with $\forall$. We put $\Sigma_0^p = \Pi_0^p = \mathrm{P}$. The [[polynomial-hierarchy|**polynomial hierarchy**]] is the class $\mathrm{PH} = \bigcup_{k \geq 0} \Sigma_k^p$.
 :::
 
 By @def:npc-verifier, $\Sigma_1^p = \mathrm{NP}$ (@exr:phie-sigma-one). Since $\neg \exists$ is $\forall \neg$ and the complement of a set in $\mathrm{P}$ is in $\mathrm{P}$, a set is in $\Pi_k^p$ exactly if its complement is in $\Sigma_k^p$. So $\Pi_1^p = \mathrm{coNP}$. The question 4 of @sec:phie-opening is in $\Pi_2^p$: $y_1$ is the circuit $D$, written with padding to a length that depends only on $|x|$, and $y_2$ is the input $a$.
@@ -29,13 +28,11 @@ Let $k \geq 1$.
 ::: proof
 1. Let each $y_i$ run through the words of length $p(|x|)$, and let the new matrix $D'$ cut each $y_i$ to its first $\ell_i(x)$ letters and then ask $D$. A statement on the first $\ell$ letters of $y$ holds for some word $y$ of length $p(|x|)$ exactly if it holds for some word of length $\ell$, and the same is true for "all". So no quantifier changes its value, from the innermost to the outermost. The matrix $D'$ computes $1^{\ell_i(x)}$ and runs the machine for $D$ on a word of polynomial length, so $D' \in \mathrm{P}$.
 2. Add a quantifier on a word that the matrix ignores. At the end, the statement still starts as before. In front, it starts with the other quantifier.
-3. Let $B$ have the polynomial $q$ and the matrix $E$, with the quantified words $z_1, \dots, z_k$. For $|y| = p(|x|)$ the pair $\langle x, y \rangle$ has the length $r(|x|) = 2|x| + 2 + p(|x|)$, so the words $z_i$ have the length $q(r(|x|))$. Then $x$ is in the set exactly if
-$$ \exists y \, \forall z_1 \, \exists z_2 \cdots \; \langle \langle x, y \rangle, z_1 \cdots z_k \rangle \in E , $$
-with $k + 1$ quantifiers that start with $\exists$. By Part 1 the set is in $\Sigma_{k+1}^p$. If $B \in \Sigma_k^p$, the quantifiers are $\exists y \, \exists z_1 \, \forall z_2 \cdots$. The word $y z_1$ has the length $p(|x|) + q(r(|x|))$, so $\exists y \, \exists z_1$ is one quantifier, and the set is in $\Sigma_k^p$ by Part 1.
+3. Let $B$ have the polynomial $q$ and the matrix $E$, with the quantified words $z_1, \dots, z_k$. For $|y| = p(|x|)$ the pair $\langle x, y \rangle$ has the length $r(|x|) = 2|x| + 2 + p(|x|)$, so the words $z_i$ have the length $q(r(|x|))$. Then $x$ is in the set exactly if $\exists y \, \forall z_1 \, \exists z_2 \cdots \; \langle \langle x, y \rangle, z_1 \cdots z_k \rangle \in E$, with $k + 1$ quantifiers. By Part 1 the set is in $\Sigma_{k+1}^p$. If $B \in \Sigma_k^p$, the quantifiers are $\exists y \, \exists z_1 \, \forall z_2 \cdots$. The word $y z_1$ has the length $p(|x|) + q(r(|x|))$, so $\exists y \, \exists z_1$ is one quantifier, and the set is in $\Sigma_k^p$ by Part 1.
 4. Let $f$ be the reduction, computed in time $r(n)$, so that $|f(x)| \leq r(|x|)$. Let $B$ have the polynomial $q$, which we may take with nonnegative coefficients, so that it is nondecreasing. Then $x \in A$ is equivalent to @eq:phie-sigma for $f(x)$ with the matrix of $B$, and the words have the length $\ell(x) = q(|f(x)|) \leq q(r(|x|))$. Part 1 applies.
 :::
 
-In Part 4, $|f(x)|$ need not be a function of $|x|$, and this is why Part 1 allows lengths that depend on $x$. The proof only adds quantifiers, cuts words and runs machines. So it relativizes: it stays true when all machines have the same oracle (@sec:phie-oracles).
+In Part 4, $|f(x)|$ need not be a function of $|x|$, and this is why Part 1 allows lengths that depend on $x$. The proof relativizes: it stays true when all machines have the same oracle (@sec:phie-oracles).
 
 @fig:phie-levels shows the inclusions of Part 2, so $\mathrm{PH}$ is also the union of the classes $\Pi_k^p$. A machine checks all values of the quantified words one after the other in polynomial space, and thus $\mathrm{PH} \subseteq \mathrm{PSPACE}$ (@exr:phie-ph-pspace).
 
@@ -49,7 +46,7 @@ The levels of the polynomial hierarchy, from $\mathrm{P}$ at the bottom to $\mat
 Let $k \geq 1$ and $\Sigma_k^p \subseteq \Pi_k^p$. Then $\Sigma_k^p = \Pi_k^p = \mathrm{PH}$.
 :::
 
-One inclusion is enough, because complements turn it into the other one. In a statement with $k + 1$ quantifiers we can then replace the last $k$ by quantifiers that start with $\exists$. This $\exists$ merges with the first one.
+The idea: in a statement with $k + 1$ quantifiers, replace the last $k$ by quantifiers that start with $\exists$. This $\exists$ merges with the first one.
 
 ::: proof
 *The other inclusion.* Let $A \in \Pi_k^p$. Its complement is in $\Sigma_k^p \subseteq \Pi_k^p$. So $A$ is the complement of a set in $\Pi_k^p$, which is in $\Sigma_k^p$. Hence $\Sigma_k^p = \Pi_k^p$.
