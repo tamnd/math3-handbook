@@ -2,13 +2,13 @@
 title: The other road
 ---
 
-How many axioms of replacement does Cohen's theorem use? In Section 5.8 we said "a finite list" and did not count. Somebody who works with a proof assistant must write the list down. The answer of Gunther, Pagano, Sánchez Terraf and Steinberg [@gunther2024] is: 21 for a model without CH, and 22 if we also want the model with CH. This section shows how they came to the number.
+How many axioms of replacement does Cohen's theorem use? In Section 5.8 we said "a finite list" and did not count. Somebody who works with a proof assistant must write the list down. The answer of Gunther, Pagano, Sánchez Terraf and Steinberg [@gunther2024] is: 21 for a model without CH, and 22 if we also want the model with CH.
 
 ## Isabelle/ZF
 
 Their program is Isabelle/ZF. Its logic is first-order logic with the axioms of ZF. So its objects are sets from the start, and a countable transitive model $M$ is a set like any other.
 
-Much was there before them. Paulson [@paulson2003] built the class $\mathbf{L}$ in Isabelle/ZF. He proved that $\mathbf{L}$ satisfies $\mathbf{V} = \mathbf{L}$, and that $\mathbf{V} = \mathbf{L}$ implies the axiom of choice. For the first part he needed absoluteness for a long list of notions, as in Chapters 1 and 2. He says that the program cannot join the two parts: in the first one all quantifiers run over $\mathbf{L}$, and in the second one they run over $\mathbf{V}$. On paper we go from one to the other by a remark about proofs, and for this the program needs formulas and proofs as objects, as in Section 12.3.
+Much was there before. Paulson [@paulson2003] built the class $\mathbf{L}$ in Isabelle/ZF. He proved that $\mathbf{L}$ satisfies $\mathbf{V} = \mathbf{L}$, and that $\mathbf{V} = \mathbf{L}$ implies the axiom of choice. For the first part he needed absoluteness for a long list of notions, as in Chapters 1 and 2. He says that the program cannot join the two parts: in the first one all quantifiers run over $\mathbf{L}$, and in the second one they run over $\mathbf{V}$. On paper we go from one to the other by a remark about proofs, and for this the program needs formulas and proofs as objects, as in Section 12.3.
 
 The four authors follow the road of Chapters 4 to 6, the lower one in @fig:fpax-two-roads. They define names, their values and the relation $\Vdash^*$, and they prove the forcing theorem. The result is this. Let $M$ be a countable transitive model of ZFC. Then there is a countable transitive model $N \supseteq M$ of ZFC and $\neg$CH with the same ordinals, and there is one of ZFC and CH. The proof uses no axiom of choice outside of $M$.
 
