@@ -4,7 +4,7 @@ title: "Link: solvable groups"
 
 This section is for the readers of A3 Groups. The later chapters do not depend on it.
 
-## Why five points {#sec:ckts-link-solvable link=A3}
+## Why five points {#sec:ckts-link-five-points link=A3}
 
 Barrington's construction works with permutations of five points. Would four points do? The proof needs a set $X$ of permutations without $e$ in which each element $\sigma$ is a commutator of two elements of $X$. The 5-cycles are such a set.
 

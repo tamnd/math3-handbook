@@ -7,7 +7,7 @@ title: Circuits and advice
 ::: definition def:ckts-circuit (Boolean circuit) {lean="none: Mathlib has no Boolean circuits"}
 Let $n \geq 0$. A [[boolean-circuit|**Boolean circuit**]] $C$ with $n$ inputs is a finite sequence of *gates* $g_1, \dots, g_s$ and a list of *outputs*. Its *nodes* are the constants $0$ and $1$, the inputs $x_1, \dots, x_n$ and the gates. Each gate $g_i$ has a *type*, which is one of the $16$ functions $\{0, 1\}^2 \to \{0, 1\}$, and an ordered pair of nodes that are constants, inputs or gates $g_j$ with $j < i$. The two nodes may be equal. The outputs are nodes. If nothing else is said, there is one output.
 
-For $x \in \{0, 1\}^n$ each node has a *value*: a constant has its own value, the input $x_i$ has the $i$-th letter of $x$, and a gate applies its type to the values of its two nodes. The value $C(x)$ is the value of the output.
+For $x \in \{0, 1\}^n$ each node has a *value*. A constant has its own value, and the input $x_i$ has the $i$-th letter of $x$. A gate applies its type to the values of its two nodes. The value $C(x)$ is the value of the output.
 
 1. The [[circuit-size|**size of a circuit**]] is its number $s$ of gates. The *size of a function* $f \colon \{0, 1\}^n \to \{0, 1\}$ is the least size of a circuit with $C(x) = f(x)$ for all $x$.
 2. Constants and inputs have the depth $0$. A gate has the depth $1 + \max(d, d')$, if its nodes have the depths $d$ and $d'$. The [[circuit-depth|**depth of a circuit**]] is the largest depth of a node.
@@ -65,7 +65,7 @@ Each tally set is in $\mathrm{P/poly}$. In particular $\mathrm{P/poly}$ contains
 ::: proof
 Let $U$ be a tally set. If $1^n \in U$, let $C_n$ be the conjunction of all inputs. It has $n - 1$ gates for $n \geq 1$, and for $n = 0$ it is the constant $1$. If $1^n \notin U$, let $C_n$ be the constant $0$. This family decides $U$.
 
-Now let $U$ be the set of all $1^m$ such that the machine with the number $m$ halts on the empty word. If a machine decided $U$, it would solve the halting problem (@thm:halt-halting), because from a machine and a word $w$ one computes a machine that does on the empty word what the first one does on $w$ (@thm:halt-smn).
+Now let $U$ be the set of all $1^m$ such that the machine with the number $m$ halts on the empty word. If a machine decided $U$, it would solve the halting problem (@thm:halt-halting). For from a machine and a word $w$ one computes a machine that does on the empty word what the first one does on $w$ (@thm:halt-smn).
 :::
 
 So a lower bound for circuits is a stronger statement than a lower bound for machines: it also holds against a new idea for each length. The next rule lets us speak about $\mathrm{SAT}$ in the place of all of $\mathrm{NP}$.

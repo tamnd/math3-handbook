@@ -16,15 +16,17 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $C(x)$ | the value of the output of the circuit $C$ for the word $x$ | @sec:ckts-classes |
-| $\oplus$, $\leftrightarrow$ | the types of gates "exactly one is $1$" and "both are equal" | @sec:ckts-opening |
+| $u \oplus v$ | the gate that gives $1$ if exactly one of its two bits is $1$ | @sec:ckts-opening |
+| $u \leftrightarrow v$ | the gate that gives $1$ if its two bits are equal | @sec:ckts-opening |
 | $\mathrm{P/poly}$ | the sets that circuits of polynomial size decide | @sec:ckts-classes |
 | $\mathrm{CVP}$ | the pairs of a circuit $C$ and a word $x$ with $C(x) = 1$ | @sec:ckts-machines |
-| $G_n$, $s(n)$ | a generator, which makes $n$ letters from $s(n)$ letters | @sec:ckts-machines |
+| $G_n$ | the function of a generator that gives words of length $n$ | @sec:ckts-machines |
 | $N(n, S)$ | the number of lists of $S$ gates for $n$ inputs | @sec:ckts-counting |
 | $S_n$ | the largest size of a function of $n$ variables | @sec:ckts-counting |
 | $L_k$ | Kannan's set for the exponent $k$ | @sec:ckts-kannan |
-| $\mathrm{NC}^i$, $\mathrm{NC}$ | the sets with log-space uniform circuits of depth $O((\log n)^i)$, and the union over $i \geq 1$ | @sec:ckts-depth |
-| $\mathrm{AC}^i$ | the same with gates $\wedge$ and $\vee$ with any number of nodes, and polynomial size | @sec:ckts-depth |
+| $\mathrm{NC}^i$ | the sets with log-space uniform circuits of depth $O((\log n)^i)$ | @sec:ckts-depth |
+| $\mathrm{NC}$ | the union of the classes $\mathrm{NC}^i$ for $i \geq 1$ | @sec:ckts-depth |
+| $\mathrm{AC}^i$ | the sets with log-space uniform circuits of depth $O((\log n)^i)$, with gates $\wedge$ and $\vee$ with any number of nodes | @sec:ckts-depth |
 | $M_j$ | the table of the pairs of configurations with a path of at most $2^j$ steps | @sec:ckts-depth |
 | $(v_t, g_t, h_t)$ | an instruction of a branching program: apply $g_t$ if $v_t = 1$, and $h_t$ if $v_t = 0$ | @sec:ckts-barrington |
 | $A_5$ | the group of the $60$ even permutations of five points | @sec:ckts-barrington |

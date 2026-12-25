@@ -11,7 +11,7 @@ If $\mathrm{EXP} \subseteq \mathrm{P/poly}$, then $\mathrm{EXP} = \Sigma_2^p$.
 The table of a machine for $\mathrm{EXP}$ has exponentially many entries. If a small circuit computes them, then we can guess the circuit and test all entries with one quantifier "for all". Karp and Lipton published this theorem of A. R. Meyer in their paper.
 
 ::: proof
-*The table.* Let $A \in \mathrm{EXP}$. By @prop:tihi-one-tape a machine $M$ of F5 with one tape decides $A$ in at most $t = 2^{n^k + k}$ steps, for some $k \geq 1$. Let $R(i, j)$ be the entries of its table on $x$, for $0 \leq i \leq t$ and $|j| \leq t$, coded with $w$ bits, and let $F$ be the function that gives an entry from the three entries above it, as in the proof of @lem:ckts-table.
+*The table.* Let $A \in \mathrm{EXP}$. By @prop:tihi-one-tape a machine $M$ of F5 with one tape decides $A$ in at most $t = 2^{n^k + k}$ steps, for some $k \geq 1$. Let $R(i, j)$ be the entries of its table on $x$, for $0 \leq i \leq t$ and $|j| \leq t$, coded with $w$ bits. Let $F$ be the function that gives an entry from the three entries above it, as in the proof of @lem:ckts-table.
 
 *The set of all bits.* Let $B$ be the set of all $\langle x, i \, j \, v \rangle$ such that the bit number $v$ of $R(i, j)$ is $1$. Here $i$, $j + t$ and $v$ are written with fixed numbers of digits that depend only on $n$. These words have a length $m$ that is polynomial in $n$ and depends only on $n$. A machine that runs $M$ for $i$ steps decides $B$ in time $2^{n^{k'} + k'}$ for some $k'$, so $B \in \mathrm{EXP}$. By the hypothesis there is a polynomial $p$ such that a circuit with at most $p(n)$ gates decides $B$ for the length $m$.
 

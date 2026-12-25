@@ -45,7 +45,7 @@ Then $B \in \mathrm{NP}$. For fixed $n = |x|$ all these words have the length $m
 
 *The claim.* We have
 $$ x \in A \iff \exists C \; \forall y \; \; \langle x, \, y \, z_C(x, y) \rangle \in D , $$ {#eq:ckts-karp-lipton}
-where $C$ runs through the circuits with $m$ inputs and at most $p(n)$ gates. If the right side holds, then for each $y$ the word $z_C(x, y)$ is a good $z$, so $x \in A$. Conversely let $x \in A$, and let $C$ decide $B$ for the length $m$. Fix $y$. There is a good $z$, and the empty word is its beginning. If $u$ is the beginning of a good $z$, then so is the word with one more letter: it is $u1$ if $C$ says yes, and if $C$ says no, all good words that begin with $u$ begin with $u0$. So $z_C(x, y)$ is good.
+where $C$ runs through the circuits with $m$ inputs and at most $p(n)$ gates. If the right side holds, then for each $y$ the word $z_C(x, y)$ is a good $z$, so $x \in A$. Conversely let $x \in A$, and let $C$ decide $B$ for the length $m$. Fix $y$. There is a good $z$, and the empty word is its beginning. If $u$ is the beginning of a good $z$, then so is the word with one more letter. If $C$ says yes, it is $u1$. If $C$ says no, then all good words that begin with $u$ begin with $u0$. So $z_C(x, y)$ is good.
 
 *The level.* The codes of the circuits have one length, and this length can be computed from $n$ in polynomial time. So @eq:ckts-karp-lipton has the form $\exists \forall$ of @def:phie-hierarchy, by Part 1 of @prop:phie-rules. This shows $\Pi_2^p \subseteq \Sigma_2^p$, and @thm:phie-collapse gives $\mathrm{PH} = \Sigma_2^p$.
 :::
