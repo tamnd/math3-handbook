@@ -17,7 +17,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $R_q$ | the ring $\mathbb{Z}_q[X]/(X^n + 1)$, with $n$ a power of 2 and $q$ an odd prime | @sec:pqcs-module-lwe |
+| $R_q$ | the ring $\mathbb{Z}_q[X]/(X^n + 1)$, with $n$ a power of 2 and $q \ge 2$ | @sec:pqcs-module-lwe |
 | $\psi$ | an element of order $2n$ in $\mathbb{Z}_q$ | @sec:pqcs-ntt |
 | $\mathrm{NTT}(a)$ | the values of $a \in R_q$ at the roots $\psi, \psi^3, \dots, \psi^{2n-1}$ | @sec:pqcs-ntt |
 | $\mathrm{BitRev}_L(i)$ | the number whose $L$ binary digits are those of $i$ in reverse order | @sec:pqcs-ntt |

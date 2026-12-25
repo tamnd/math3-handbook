@@ -12504,7 +12504,7 @@ symbols:
         meaning: 'the ten triples in [6] without a sunflower with three petals'
   # C9 Cryptography, Chapter 11
   - latex: 'R_q'
-    meaning: the ring Z_q[X]/(X^n + 1), with n a power of 2 and q an odd prime
+    meaning: the ring Z_q[X]/(X^n + 1), with n a power of 2 and q an integer at least 2
     concept: quotient-ring
     volume: C9
   - latex: '\mathrm{NTT}(.)'
