@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Lynn Loomis and Hassler Whitney proved in 1949 the inequality between a body and its shadows [@loomiswhitney1949]. Te Sun Han studied in 1978 the entropies of all subsets of a list of variables, and the averages in @sec:shea-han come from him [@han1978]. The inequality of James Shearer appeared in 1986 in a paper with Fan Chung, Ronald Graham and Peter Frankl, about sets and graphs with large intersections [@chung1986]. @exr:shea-triangle-families is from there.
+Lynn Loomis and Hassler Whitney proved in 1949 the inequality between a body and its shadows [@loomiswhitney1949]. The inequality of @sec:shea-han has its name from Te Sun Han and his paper of 1978 [@han1978]. The inequality of James Shearer appeared in 1986 in a paper with Fan Chung, Ronald Graham and Peter Frankl, about families of sets with conditions on their intersections [@chung1986]. @exr:shea-triangle-families is from there.
 
-Ehud Friedgut and Jeff Kahn found in 1998 the largest number of copies of a graph in a graph with $m$ edges, up to a constant factor [@friedgutkahn1998]. Noga Alon had done this in 1981 by another way [@galvin2014, Section 4], and the new proof covers sets with more than two elements. Kahn's bound for independent sets is from 2001 [@kahn2001], and Zhao's theorem for all regular graphs from 2010 [@zhao2010].
+Ehud Friedgut and Jeff Kahn found in 1998 the largest number of copies of a graph in a graph with $m$ edges, up to a constant factor [@friedgutkahn1998]. Noga Alon had proved the upper bound first, in 1981 [@galvin2014, Section 4]. Kahn's bound for independent sets is from 2001 [@kahn2001], and Zhao's theorem for all regular graphs from 2010 [@zhao2010].
 
 Lev Brègman proved his theorem in 1973, as Henryk Minc had conjectured in 1963. Jaikumar Radhakrishnan gave the proof with entropy in 1997 [@radhakrishnan1997].
 
@@ -20,7 +20,7 @@ D8 will take the entropy of sums further. D4 needs many colorings with nearly th
 
 ## Other books
 
-Yury Polyanskiy and Yihong Wu treat Han's and Shearer's inequalities with their uses in combinatorics [@polyanskiywu2025, Chapter 1]. Thomas Cover and Joy Thomas have the averages over subsets in a chapter on inequalities [@coverthomas2006, Chapter 17]. The lectures of David Galvin are about entropy and counting only, and they prove the lower bound of Friedgut and Kahn and the theorem of Brègman [@galvin2014]. Noga Alon and Joel Spencer place the method next to other uses of chance in combinatorics [@alon2016].
+Yury Polyanskiy and Yihong Wu treat Han's and Shearer's inequalities with their uses in combinatorics [@polyanskiywu2025, Chapters 1 and 8]. Thomas Cover and Joy Thomas have the averages over subsets in a chapter on inequalities [@coverthomas2006, Chapter 17]. The lectures of David Galvin are about entropy and counting only, and they prove the lower bound of Friedgut and Kahn and the theorem of Brègman [@galvin2014]. The book of Noga Alon and Joel Spencer on the probabilistic method has a section on entropy too [@alon2016].
 
 ## Lean
 

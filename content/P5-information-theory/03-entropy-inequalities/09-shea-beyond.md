@@ -18,7 +18,7 @@ $$ \mathbb{P}(X_1 = x) \, \mathbb{P}(X_2 = y) = \mathbb{P}(X_1 = x) \, \mathbb{P
 Hence $\mathbb{P}(X_2 = y) = \mathbb{P}(X_3 = z)$ for all values $y$ and $z$. So $X_3$ is uniform, and $a = \log k$ for a whole number $k$. For $a = 0.5$ no variables belong to $f$.
 :::
 
-But $f$ for $a = 0.5$ is still a limit of functions $S \mapsto H(X_S)$. For $n = 3$ this holds for every function with the conditions above, since three variables have no further linear inequalities [@dougherty2011]. Zhang and Yeung showed that it is false for $n \ge 4$ [@zhangyeung1998]. The reason is a new inequality.
+But $f$ for $a = 0.5$ is still a limit of functions $S \mapsto H(X_S)$. We state without proof how far this goes. For each $n$ the limits of such functions form a closed convex cone, and its linear inequalities describe such a cone completely. Three variables have no linear inequalities except those that follow from the conditions above [@dougherty2011]. So for $n = 3$ every function with these conditions is such a limit. Zhang and Yeung showed that this is false for $n \ge 4$ [@zhangyeung1998]. The reason is a new inequality.
 
 ## Four variables
 

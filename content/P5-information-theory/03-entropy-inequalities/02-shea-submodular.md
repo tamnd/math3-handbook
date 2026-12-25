@@ -46,7 +46,7 @@ Three cases show what the theorem contains.
 
 - If $S \subseteq T$, then $S \setminus T$ is empty. Both terms in part 3 are the entropy of a constant, and part 2 is the equation $H(X_S) + H(X_T) = H(X_T) + H(X_S)$. The case $S = T$ belongs here.
 - If $S \cap T = \emptyset$, the condition $X_{S \cap T}$ is a constant and changes nothing. Part 2 is subadditivity, $H(X_S) + H(X_T) \ge H(X_S, X_T)$.
-- If $S = K \cup \{i\}$ and $T = K \cup \{j\}$ with $i \ne j$ outside $K$, part 3 is $H(X_i \mid X_K) - H(X_i \mid X_K, X_j)$. The new variable $X_i$ adds no more to a larger set than to a smaller one.
+- If $S = K \cup \{i\}$ and $T = K \cup \{j\}$ with $i \ne j$ outside $K$, part 3 is $H(X_i \mid X_K) - H(X_i \mid X_K, X_j)$. The new variable $X_i$ adds no more to a set than to a part of this set.
 
 The difference in part 3 has a name in Section 2.3. It is the conditional information $I(X_{S \setminus T}; X_{T \setminus S} \mid X_{S \cap T})$, by @eq:mutu-conditional-forms. So equality holds in part 2 exactly if $X_{S \setminus T}$ and $X_{T \setminus S}$ are independent given each value of $X_{S \cap T}$ that has a positive chance. In @ex:shea-table the pairs $\{1, 2\}$ and $\{2, 3\}$ give $1.5 + 1.5 = 2 + 1$. Here $X_1$ and $X_3$ are independent given $X_2$, because one of them is then sure.
 
@@ -61,7 +61,7 @@ Add the two lines and cancel $H(X_1)$. Here $X_{12}$ is short for $X_{\{1, 2\}}$
 Are there true inequalities that do not arise in this way? @sec:shea-beyond gives the answer. Until then we need nothing else.
 
 ::: pitfall pit:shea-supermodular (With the rest as a condition the inequality turns)
-Submodularity says that a new variable adds no more to a larger set than to a smaller one. A condition that involves the *rest* of the variables behaves in the opposite way. For two bits $X_1 = X_2$ with $H(X_1) = 1$ we have $H(X_1 \mid X_2) = 0$ and $H(X_2 \mid X_1) = 0$, but $H(X_1, X_2) = 1$. So $S \mapsto H(X_S \mid X_{[n] \setminus S})$ is not subadditive. It equals $H(X_{[n]}) - H(X_{[n] \setminus S})$, and for this function all signs in part 2 turn.
+Submodularity says that a new variable adds no more to a set than to a part of this set. A condition that involves the *rest* of the variables behaves in the opposite way. For two bits $X_1 = X_2$ with $H(X_1) = 1$ we have $H(X_1 \mid X_2) = 0$ and $H(X_2 \mid X_1) = 0$, but $H(X_1, X_2) = 1$. So $S \mapsto H(X_S \mid X_{[n] \setminus S})$ is not subadditive. It equals $H(X_{[n]}) - H(X_{[n] \setminus S})$, and for this function all signs in part 2 turn.
 :::
 
 ::: check chk:shea-submodular

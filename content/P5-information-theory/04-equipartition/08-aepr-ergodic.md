@@ -7,7 +7,7 @@ We have the equipartition property for independent letters and for irreducible c
 ::: example ex:aepr-mixture (A mixture of two coins)
 Somebody chooses one of two coins with equal chances and then tosses this one coin for ever. The first coin shows $1$ with the chance $0.1$, the second one with the chance $0.5$. We see the tosses and not the choice. A word $x^n$ with $k$ ones has the probability
 $$ p(x^n) = \tfrac12 \cdot 0.1^k \, 0.9^{n - k} + \tfrac12 \cdot 2^{-n} . $$ {#eq:aepr-mixture}
-It depends only on $k$ and $n$. So for each word $w$ of $n$ bits $P(X_2^{n+1} = w) = p(0w) + p(1w) = p(w0) + p(w1) = p(w)$, and the source is stationary. Each toss shows a $1$ with the chance $\frac12 (0.1 + 0.5) = 0.3$.
+It depends only on $k$ and $n$. So for each word $w$ of $n$ bits we have $\mathbb{P}(X_2^{n+1} = w) = p(0w) + p(1w) = p(w0) + p(w1) = p(w)$, and the source is stationary. Each toss shows a $1$ with the chance $\frac12 (0.1 + 0.5) = 0.3$.
 
 If the first coin was chosen, then $\frac kn \to 0.1$ with probability one. If the second coin was chosen, then $\frac kn \to 0.5$. So the part of the ones tends to $0.1$ or to $0.5$, each with the probability $\frac12$, and never to $0.3$.
 

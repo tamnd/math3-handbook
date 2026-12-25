@@ -12,7 +12,7 @@ These are questions about counting, and no chance occurs in them. This chapter a
 
 The method is always the same. Choose one of the objects at random, with equal chances. The entropy of the choice is the logarithm of the number that we want. Then split the object into parts, and compare the entropy of the whole with the entropies of the parts. For this comparison we need inequalities between the numbers $H(X_S)$, where $X_S$ is the part with the index set $S$.
 
-All these inequalities come from one property: a new variable adds no more entropy to a longer list than to a shorter one. Han's inequality and Shearer's inequality follow in a few lines. For many counting problems they give the exact answer, or an answer with the right exponent. @sec:shea-beyond shows that this property does not explain all inequalities for entropy.
+All these inequalities come from one property: a new variable adds no more entropy to a list than to a part of this list. Han's inequality and Shearer's inequality follow in a few lines. For many counting problems they give the exact answer, or an answer with the right exponent. @sec:shea-beyond shows that this property does not explain all inequalities for entropy.
 
 ## Goals
 

@@ -6,7 +6,7 @@ title: Notes
 
 Claude Shannon stated the equipartition property in 1948 for independent letters and for Markov sources, and he used it to count the words that a source produces [@shannon1948]. Brockway McMillan proved convergence in the mean for all ergodic sources in 1953 [@mcmillan1953]. Leo Breiman proved convergence with probability one in 1957 [@breiman1957]. John Birch studied approximations of the entropy of a function of a Markov chain in 1962 [@birch1962].
 
-Volker Strassen studied the correction of the order $\sqrt n$ in 1962. Yury Polyanskiy, Vincent Poor and Sergio Verdú describe his result for channels and give sharp bounds for short blocks [@polyanskiy2010]. The numbers for English in @sec:aepr-ergodic are from Shannon's paper of 1951 [@shannon1951].
+Volker Strassen gave the correction of the order $\sqrt n$ at a conference in 1962. Ioannis Kontoyiannis and Sergio Verdú proved it again in 2014, with some steps of the proof done in another way [@kontoyiannisverdu2014]. For channels, Yury Polyanskiy, Vincent Poor and Verdú found a correction of the same form in 2010, with bounds for short blocks [@polyanskiy2010]. The numbers for English in @sec:aepr-ergodic are from Shannon's paper of 1951 [@shannon1951].
 
 ## Where it goes
 
