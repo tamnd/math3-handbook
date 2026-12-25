@@ -49,12 +49,12 @@ The measure $\pi_j$ has the density $\sqrt j \cdot \frac{1}{\sqrt{2 \pi j}} \, e
 The Bayes rule for $N(0, j)$ is $\frac{j}{1 + j} X$. It has a smaller risk than $X$ near $0$ and a larger one far from $0$ (@fig:dcsn-blyth).
 
 ::: figure fig:dcsn-blyth {fig=p7-dcsn-blyth width=1.0 panels=2}
-(a) The risk of $X$, which is $1$ (thick line), and the risks $(j^2 + \theta^2)/(1 + j)^2$ of the Bayes rules for the priors $N(0, j)$ with $j = 1$, $4$ and $16$. (b) The difference of the Bayes risks for the measures with the constant density $1/\sqrt{2\pi}$ at $0$ in each coordinate. In one dimension it is $\sqrt j/(1 + j)$ and tends to $0$. In two dimensions it is $2j/(1 + j)$ and tends to $2$.
+(a) The risk of $X$, which is $1$ (thick line), and the risks $(j^2 + \theta^2)/(1 + j)^2$ of the Bayes rules for the priors $N(0, j)$ with $j = 1$, $4$ and $16$. (b) The difference of the Bayes risks for the measures $j^{d/2} \cdot N(0, j \mathbf{1}_d)$, whose density at $0$ is $(2\pi)^{-d/2}$ for every $j$. In one dimension it is $\sqrt j/(1 + j)$ and tends to $0$. In two dimensions it is $2j/(1 + j)$ and tends to $2$.
 :::
 
 ## Two dimensions, and more
 
-For $d = 2$ the same measures do not work. The measure that keeps the density at $0$ is $j \cdot N(0, j \mathbf{1}_2)$, and the difference of the Bayes risks is $j \cdot \frac{2}{1 + j} \to 2$. The mean is still admissible for $d = 2$. Charles Stein proved this in 1956 [@stein1956a]. The proof needs priors whose density falls more slowly than a normal one (@exr:dcsn-plane). For $d \ge 3$ no choice of priors can work, because the statement is false.
+For $d = 2$ the same measures do not work. The measure that keeps the density at $0$ is $j \cdot N(0, j \mathbf{1}_2)$, and the difference of the Bayes risks is $j \cdot \frac{2}{1 + j} \to 2$. The mean is still admissible for $d = 2$. Charles Stein proved this in 1956 [@stein1956a]. A proof with Blyth's method needs priors whose density falls more slowly than a normal one, and @exr:dcsn-plane gives it in full. For $d \ge 3$ no choice of priors can work, because the statement is false.
 
 ::: pitfall pit:dcsn-admissible-good (Admissible is not the same as good)
 The constant rule $3$ is admissible and useless. An inadmissible rule can be a sensible choice when each better rule is hard to compute. To choose between two admissible rules we need a prior, the largest risk, or a condition of symmetry as in @sec:dcsn-equivariance.

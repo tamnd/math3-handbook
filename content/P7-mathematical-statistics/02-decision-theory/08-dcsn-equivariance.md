@@ -53,7 +53,7 @@ So $r(\pi_M) \to R_0$ for $M \to \infty$, and @thm:dcsn-minimax-limit proves the
 
 The same is true for every $f$ for which some equivariant estimator has a finite risk (stated, [@lehmann1998]). For tests the theorem of Hunt and Stein has the same idea. It is stated in Section 4.7.
 
-The best equivariant rule need not be admissible. For normal data in $\mathbb{R}^3$ it is the mean, and @thm:dcsn-james-stein improves it with a rule that is not equivariant.
+The best equivariant rule need not be admissible. For normal data with a shift in $\mathbb{R}^3$ and the total squared error it is the mean, and @thm:dcsn-james-stein improves it with a rule that is not equivariant.
 
 ::: check chk:dcsn-equivariance
 1. Which of these rules are equivariant: the largest value, $\frac{1}{n + 1} \sum_i X_i$, the trimmed mean, the rule $\bar X + 1$?

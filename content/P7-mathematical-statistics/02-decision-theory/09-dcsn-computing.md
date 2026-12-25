@@ -37,7 +37,7 @@ $$ V_- \le V \le V_+ \le V_- + \sqrt{\frac{\ln k}{2N}} . $$ {#eq:dcsn-gap}
 ::: proof
 A mixture has a largest risk of at least its Bayes risk for $\bar\pi$, which is at least $V_-$. The rule $\bar\delta$ is a mixture with the largest risk $V_+$. This proves the first two inequalities.
 
-Let $G_i^{(t)}$ be the value of $G_i$ after $t$ rounds, and let $W_t = \sum_i e^{\eta G_i^{(t)}}$. Then $W_0 = k$, and $W_t/W_{t - 1} = \sum_i \pi^{(t)}_i e^{\eta R(\theta_i, \delta_{j_t})}$. This is the mean of $e^{\eta Y}$ for a variable $Y$ with values in $[0, 1]$ and the mean $\rho_t = r(\pi^{(t)}, \delta_{j_t})$. By @lem:lln-hoeffding-lemma it is at most $e^{\eta \rho_t + \eta^2/8}$. Multiply over all rounds and use $W_N \ge e^{\eta N V_+}$:
+Let $G_i^{(t)}$ be the value of $G_i$ after $t$ rounds, and let $W_t = \sum_i e^{\eta G_i^{(t)}}$. Then $W_0 = k$, and $W_t/W_{t - 1} = \sum_i \pi^{(t)}_i e^{\eta R(\theta_i, \delta_{j_t})}$. This is the mean of $e^{\eta Y}$ for a variable $Y$ with values in $[0, 1]$ and the mean $\rho_t = r(\pi^{(t)}, \delta_{j_t})$. By @lem:lln-hoeffding-lemma for $Y - \rho_t$ it is at most $e^{\eta \rho_t + \eta^2/8}$. Multiply over all rounds and use $W_N \ge e^{\eta N V_+}$:
 $$ \eta N V_+ \le \ln k + \eta \sum_{t = 1}^N \rho_t + \frac{\eta^2 N}{8} . $$
 Since $\delta_{j_t}$ is a best rule for $\pi^{(t)}$, $\rho_t \le r(\pi^{(t)}, \delta_j)$ for every $j$. The mean over $t$ gives $\frac1N \sum_t \rho_t \le r(\bar\pi, \delta_j)$ for every $j$, so it is at most $V_-$. Hence $V_+ \le V_- + \frac{\ln k}{\eta N} + \frac{\eta}{8}$. For the chosen $\eta$ both terms are $\sqrt{\ln k/(8N)}$.
 :::
@@ -56,7 +56,7 @@ Take the prior with the mass $\frac12$ at $m$ and at $-m$. The likelihoods are p
 | $1$ | $0.4496$ | $0.3943$ | $0.5000$ | at the ends |
 | $1.5$ | $0.4438$ | $1.2165$ | $0.6923$ | at $0$ |
 
-The rule $cX$ has the risk $c^2 + (1 - c)^2 \theta^2$. Its largest value on $[-m, m]$ is smallest for $c = \frac{m^2}{1 + m^2}$, and it is then $\frac{m^2}{1 + m^2}$, the fourth column. For $m = 0.5$ and $m = 1$ the program finds the largest risk at the ends. George Casella and William Strawderman proved that $\delta_m$ is minimax for $m \le m_0$ with $m_0 \approx 1.0567$ [@casellastrawderman1981]. For $m = 1.5$ the rule $\delta_m$ has a risk above $1$ at $\theta = 0$, more than $X$ itself (@fig:dcsn-bounded-mean). In @exr:dcsn-three-points a prior with a third point at $0$ gives a minimax value near $0.556$.
+The rule $cX$ has the risk $c^2 + (1 - c)^2 \theta^2$. Its largest value on $[-m, m]$ is smallest for $c = \frac{m^2}{1 + m^2}$, and it is then $\frac{m^2}{1 + m^2}$, the fourth column. George Casella and William Strawderman proved that $\delta_m$ is minimax for $m \le m_0$ with $m_0 \approx 1.0567$ [@casellastrawderman1981]. For $m = 1.5$ the risk at $0$ is larger than the risk of $X$ itself (@fig:dcsn-bounded-mean). In @exr:dcsn-three-points a prior with a third point at $0$ gives a minimax value near $0.556$.
 
 ::: figure fig:dcsn-bounded-mean {fig=p7-dcsn-bounded-mean width=1.0 panels=2}
 (a) The rules $m \tanh(mx)$ for $m = 0.5$, $1$ and $1.5$. The dotted line is the rule $x$. (b) Their risks for $\lvert \theta \rvert \le m$. For $m = 0.5$ and $m = 1$ the risk is largest at the ends of the interval (points). For $m = 1.5$ it is largest at $0$.

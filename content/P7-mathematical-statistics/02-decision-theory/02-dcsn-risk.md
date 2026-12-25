@@ -26,6 +26,7 @@ with values in $[0, \infty]$.
 
 To estimate a parameter in $\mathbb{R}^k$ take $A = \mathbb{R}^k$. For the squared loss $L(\theta, a) = \lvert a - \theta \rvert^2$ the risk is the [[mean-squared-error|mean squared error]]. For a test of $\Theta_0$ against $\Theta_1 = \Theta \setminus \Theta_0$ take $A = \{0, 1\}$, where $1$ means that we reject $\Theta_0$, and let the loss be $1$ for a wrong decision and $0$ for a right one. A rule is then a function $\phi(x) = \delta(x, \{1\})$, the chance that we reject after we saw $x$. This is a [[randomized-test|randomized test]], and
 $$ R(\theta, \phi) = E_\theta \, \phi(X) \ \text{ for } \theta \in \Theta_0 , \qquad R(\theta, \phi) = 1 - E_\theta \, \phi(X) \ \text{ for } \theta \in \Theta_1 . $$ {#eq:dcsn-test-risk}
+
 ::: definition def:dcsn-admissible (Better rules and admissible rules)
 A rule $\delta'$ is *better* than a rule $\delta$ if $R(\theta, \delta') \le R(\theta, \delta)$ for all $\theta \in \Theta$, with a strict inequality for at least one $\theta$. An **admissible rule** is a rule for which no rule, randomized or not, is better. The other rules are called *inadmissible*.
 :::
@@ -45,13 +46,13 @@ Let $A \subseteq \mathbb{R}^k$ be a convex Borel set, and let $Z$ be a random ve
 :::
 
 ::: proof
-Let $V$ be an affine subspace of $\mathbb{R}^k$ of the smallest dimension with $\mathbb{P}(Z \in V) = 1$. A linear equation that holds for $Z$ almost surely holds for its mean, so $m \in V$. If $V$ is one point, then $Z = m$ almost surely, and all three statements hold. Let $\dim V = r \ge 1$. The set $C = A \cap V$ is convex, and $\mathbb{P}(Z \in C) = 1$. By the choice of $V$ no smaller affine subspace contains $C$. So $C$ contains $r + 1$ points that span $V$, and with them a simplex. Hence the interior $C^\circ$ of $C$ in $V$ is not empty.
+Let $H$ be an affine subspace of $\mathbb{R}^k$ of the smallest dimension with $\mathbb{P}(Z \in H) = 1$. A linear equation that holds for $Z$ almost surely holds for its mean, so $m \in H$. If $H$ is one point, then $Z = m$ almost surely, and all three statements hold. Let $\dim H = r \ge 1$. The set $C = A \cap H$ is convex, and $\mathbb{P}(Z \in C) = 1$. By the choice of $H$ no smaller affine subspace contains $C$. So $C$ contains $r + 1$ points that span $H$, and with them a simplex. Hence the interior $C^\circ$ of $C$ in $H$ is not empty.
 
-*The mean is in $C^\circ$.* Suppose not. The sets $C^\circ$ and $\{m\}$ are convex and disjoint, and $C^\circ$ is open in $V$. By @thm:hahn-separation-open there is a linear function $\ell$ on the space $V - m$ with $\ell(z - m) < 0$ for all $z \in C^\circ$. Every point $z \in C$ is a limit of points of $C^\circ$, on the segment from $z$ to a point of $C^\circ$. So $\ell(z - m) \le 0$ on $C$. The variable $\ell(Z - m)$ is at most $0$ and has the mean $0$, so it is $0$ almost surely. Then $Z$ lies in the smaller subspace $\{z \in V : \ell(z - m) = 0\}$ almost surely, against the choice of $V$. This proves $m \in C^\circ \subseteq A$.
+*The mean is in $C^\circ$.* Suppose not. The sets $C^\circ$ and $\{m\}$ are convex and disjoint, and $C^\circ$ is open in $H$. By @thm:hahn-separation-open there is a linear function $\ell$ on the space $H - m$ with $\ell(z - m) < 0$ for all $z \in C^\circ$. Every point $z \in C$ is a limit of points of $C^\circ$, on the segment from $z$ to a point of $C^\circ$. So $\ell(z - m) \le 0$ on $C$. The variable $\ell(Z - m)$ is at most $0$ and has the mean $0$, so it is $0$ almost surely. Then $Z$ lies in the smaller subspace $\{z \in H : \ell(z - m) = 0\}$ almost surely, against the choice of $H$. This proves $m \in C^\circ \subseteq A$.
 
-*An affine function below $\phi$.* Consider the convex set $G = \{(z, s) : z \in C, \, s \ge \phi(z)\}$ in $V \times \mathbb{R}$. On the simplex above $\phi$ is at most the largest value $M$ at the corners. So $G$ contains an open set, the points $(z, s)$ with $z$ in the interior of the simplex and $s > M$. The point $(m, \phi(m))$ is not in the interior of $G$, since $(m, s) \notin G$ for $s < \phi(m)$. As before, @thm:hahn-separation-open gives a linear $\ell$ on $V - m$ and a number $b$, not both $0$, with
+*An affine function below $\phi$.* Consider the convex set $G = \{(z, s) : z \in C, \, s \ge \phi(z)\}$ in $H \times \mathbb{R}$. On the simplex above $\phi$ is at most the largest value $M$ at the corners. So $G$ contains an open set, the points $(z, s)$ with $z$ in the interior of the simplex and $s > M$. The point $(m, \phi(m))$ is not in the interior of $G$, since $(m, s) \notin G$ for $s < \phi(m)$. As before, @thm:hahn-separation-open gives a linear $\ell$ on $H - m$ and a number $b$, not both $0$, with
 $$ \ell(z - m) + b \, (s - \phi(m)) \le 0 \qquad \text{for all } (z, s) \in G . $$
-Here $s$ can be arbitrarily large, so $b \le 0$. If $b = 0$, then $\ell(z - m) \le 0$ on $C$, which contains a ball of $V$ around $m$, so $\ell = 0$ too. This is excluded, so $b < 0$. Divide by $\lvert b \rvert$ and take $s = \phi(z)$. With $\ell' = \ell/\lvert b \rvert$
+Here $s$ can be arbitrarily large, so $b \le 0$. If $b = 0$, then $\ell(z - m) \le 0$ on $C$, which contains a ball of $H$ around $m$, so $\ell = 0$ too. This is excluded, so $b < 0$. Divide by $\lvert b \rvert$ and take $s = \phi(z)$. With $\ell' = \ell/\lvert b \rvert$
 $$ \phi(z) \ge \phi(m) + \ell'(z - m) \qquad \text{for all } z \in C . $$ {#eq:dcsn-support}
 Put $z = Z$ and take the mean: $\mathbb{E} \, \phi(Z) \ge \phi(m)$.
 
@@ -76,7 +77,7 @@ So $\kappa_\delta$ is a randomized rule for the problem with the data $T$, and i
 *Part 3.* If the two risks are equal and finite, then $\int L(\theta, a) \, \kappa_\delta(t, da) - L(\theta, \eta(t))$ is a function of $t$ that is $\ge 0$ and has the integral $0$ with respect to $P_\theta^T$. So it is $0$ for almost every $t$. By part 3 of the lemma $\kappa_\delta(t, \cdot)$ is the unit mass at $\eta(t)$ for these $t$. Then $P_\theta(\delta(X) \ne \eta(T)) = \int \kappa_\delta(t, A \setminus \{\eta(t)\}) \, P_\theta^T(dt) = 0$.
 :::
 
-This is the [[rao-blackwell-theorem|Rao-Blackwell theorem]] in its general form. If the risk of $\delta$ is finite at $\theta$ and $\delta(X)$ is not almost surely a function of $T$ under $P_\theta$, then $\eta(T)$ is strictly better at this $\theta$.
+This is the [[rao-blackwell-theorem|Rao-Blackwell theorem]] in its general form. Let the loss be strictly convex. If the risk of $\delta$ is finite at $\theta$ and $\delta(X)$ is not almost surely a function of $T$ under $P_\theta$, then the risk of $\eta(T)$ at this $\theta$ is strictly smaller.
 
 Convexity is needed. Let $X = \pm 1$ with the chance $\frac12$ each be the only law, and let the loss be $0$ for $\lvert a \rvert \ge 1$ and $1$ otherwise. The rule $X$ has the risk $0$. A constant statistic is sufficient here, and the mean $\eta = 0$ has the risk $1$.
 

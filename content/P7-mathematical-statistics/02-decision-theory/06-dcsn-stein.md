@@ -97,21 +97,21 @@ The risk of three rules for a normal mean in $\mathbb{R}^d$, as a function of $\
 ## Eighteen batters
 
 ::: example ex:dcsn-players (Batting averages)
-Bradley Efron and Carl Morris took the batting averages of 18 players after their first 45 times at bat in the season of 1970 [@efronmorris1975]. The task is to predict the average $p_i$ of each player for the rest of the season. A batting average is the share of hits. So $y_i$ has the variance $p_i(1 - p_i)/45$, and it is nearly normal.
+Bradley Efron and Carl Morris took the batting averages of 18 players after their first 45 times at bat in the season of 1970 [@efronmorris1975]. The task is to predict the average $p_i$ of each player for the rest of the season. A batting average is the share of hits. If a player has the chance $q_i$ of a hit each time, then $y_i$ has the variance $q_i(1 - q_i)/45$, and it is nearly normal. The average $p_i$ over the many later times at bat stands for the unknown $q_i$.
 
 The mean of the 18 averages is $\bar y = 0.265$. With $v = \bar y (1 - \bar y)/45$ as the variance of all $y_i$ the shrunken values are
 $$ z_i = \bar y + c \, (y_i - \bar y) , \qquad c = 1 - \frac{(18 - 3) \, v}{\sum_i (y_i - \bar y)^2} = 0.212 . $$ {#eq:dcsn-players}
-The number $d - 2$ is replaced by $d - 3$, because $\bar y$ comes from the same data (@exr:dcsn-common-mean). For Roberto Clemente, who had $0.400$, this gives $0.294$, and he had $0.346$ in the rest of the season. For Thurman Munson $0.178$ becomes $0.247$, and he had $0.316$.
+The number $d - 2$ is replaced by $d - 3$, because $\bar y$ comes from the same data (@exr:dcsn-common-mean). This is the computation of their article of 1977 [@efronmorris1977]. For Roberto Clemente, who had $0.400$, this gives $0.294$, and he had $0.346$ in the rest of the season. For Thurman Munson $0.178$ becomes $0.247$, and he had $0.316$.
 
-The sum of the squared errors is $\sum_i (y_i - p_i)^2 = 0.075$ for the first averages and $\sum_i (z_i - p_i)^2 = 0.021$ for the shrunken ones. The number $z_i$ is nearer to $p_i$ than $y_i$ for 16 of the 18 players. @fig:dcsn-players shows them all.
+The sum of the squared errors is $\sum_i (y_i - p_i)^2 = 0.075$ for the first averages and $\sum_i (z_i - p_i)^2 = 0.021$ for the shrunken ones. (The article prints $0.077$ and $0.022$. We computed from the table with three decimals.) The number $z_i$ is nearer to $p_i$ than $y_i$ for 16 of the 18 players. @fig:dcsn-players shows them all.
 :::
 
 ::: figure fig:dcsn-players {fig=p7-dcsn-players width=0.75}
-Three numbers for each of 18 players, joined by lines: the average $y_i$ after 45 times at bat (top), the shrunken value $z_i$ (middle), and the average $p_i$ for the rest of the season (bottom). The dotted vertical line is the common mean $0.265$. The two players for whom $y_i$ was nearer to $p_i$ have dashed lines.
+Three numbers for each of 18 players, joined by lines: the average $y_i$ after 45 times at bat (top), the shrunken value $z_i$ (middle), and the average $p_i$ for the rest of the season (bottom). The dotted vertical line is the common mean $0.265$. The two players for whom $y_i$ was nearer to $p_i$ have dashed lines. Players with the same $y_i$ share a point.
 :::
 
 ::: pitfall pit:dcsn-one-coordinate (The gain is in the total)
-Stein's phenomenon is a statement about the total squared error. The error of one coordinate can grow. Let $d = 10$ and $\theta = (3, 0, \ldots, 0)$. The risk $E_\theta (\delta_{JS}(X)_1 - \theta_1)^2$ of the first coordinate is $2.84$, and $X_1$ has the risk $1$. A coordinate that is far from all others pays for the gain of the rest.
+Stein's phenomenon is a statement about the total squared error. The error of one coordinate can grow. Let $d = 10$ and $\theta = (3, 0, \ldots, 0)$. The risk $E_\theta (\delta_{JS}(X)_1 - \theta_1)^2$ of the first coordinate is $2.84$, and $X_1$ has the risk $1$. A coordinate that is far from $0$, while the others are near $0$, pays for the gain of the rest.
 :::
 
 ::: check chk:dcsn-stein

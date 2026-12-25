@@ -37,22 +37,22 @@ $$ R(p, \delta_n) = \frac{n \, p(1 - p) + n \, (\frac12 - p)^2}{(n + \sqrt n)^2}
 Its Bayes risk is the same number, and @thm:dcsn-minimax applies. Each $x \in \{0, \ldots, n\}$ has a positive chance under $M$, so the Bayes rule is unique for every $x$, and $\delta_n$ is the only minimax rule.
 :::
 
-This proves the statement that P2 made for $n = 10$. @fig:dcsn-beta-priors shows the least favorable priors. They come closer to $p = \frac12$ as $n$ grows, since the largest risk of the share $X/n$ is there.
+This proves the statement that P2 made for $n = 10$. @fig:dcsn-beta-priors shows the least favorable priors. They come closer to $p = \frac12$ as $n$ grows.
 
 ::: figure fig:dcsn-beta-priors {fig=p7-dcsn-beta-priors width=0.75}
 The densities of the least favorable priors $\operatorname{Beta}(\frac12 \sqrt n, \frac12 \sqrt n)$ for a proportion after $n = 4$, $16$ and $100$ tosses. For $n = 4$ the prior is uniform. For $n = 100$ it is $\operatorname{Beta}(5, 5)$.
 :::
 
-A minimax rule can be a bad choice in practice. For $n = 100$ the constant risk is $0.002066$, only a little below the largest risk $0.0025$ of $X/n$. In return, $\delta_n$ has the larger risk for all $p$ outside the interval $(0.29, 0.71)$.
+A minimax rule can be a bad choice in practice. For $n = 100$ the constant risk is $0.002066$, only a little below the largest risk $0.0025$ of $X/n$. The price is that $\delta_n$ has the larger risk for all $p$ outside the interval $(0.29, 0.71)$.
 
 The rule serves for all data in $[0, 1]$.
 
 ::: corollary cor:dcsn-bounded-laws (The mean of an unknown law on the unit interval) {lean="none: Mathlib has no minimax estimators for binomial data"}
-Let $Y_1, \ldots, Y_n$ be a sample from an unknown law $Q$ on $[0, 1]$, and let $S = Y_1 + \cdots + Y_n$. For the squared loss the rule $\delta_n(S)$ is minimax for the mean of $Q$ over the class of all laws $Q$ on $[0, 1]$.
+Let $Y_1, \ldots, Y_n$ be a sample from an unknown law $Q$ on $[0, 1]$, and let $S = Y_1 + \cdots + Y_n$. For the squared loss, with $A = \mathbb{R}$ or $A = [0, 1]$, the rule $\delta_n(S)$ is minimax for the mean of $Q$ over the class of all laws $Q$ on $[0, 1]$.
 :::
 
 ::: proof
-Let $p$ be the mean of $Q$. Since $0 \le Y_1 \le 1$, we have $Y_1^2 \le Y_1$, so $\operatorname{Var} Y_1 \le p - p^2$, with equality exactly for the law on $\{0, 1\}$ with the mean $p$. The numerator of $\delta_n(S) - p$ is $(S - np) + \sqrt n (\frac12 - p)$, and
+Here the parameter is the law $Q$. The proof needs priors only on the laws on $\{0, 1\}$. Let $p$ be the mean of $Q$. Since $0 \le Y_1 \le 1$, we have $Y_1^2 \le Y_1$, so $\operatorname{Var} Y_1 \le p - p^2$, with equality exactly for the law on $\{0, 1\}$ with the mean $p$. The numerator of $\delta_n(S) - p$ is $(S - np) + \sqrt n (\frac12 - p)$, and
 $$ E \, (\delta_n(S) - p)^2 = \frac{n \operatorname{Var} Y_1 + n (\frac12 - p)^2}{(n + \sqrt n)^2} \le \frac{1}{4 (\sqrt n + 1)^2} . $$
 On the other side, the laws on $\{0, 1\}$ belong to the class. For them the data are $n$ single tosses, $S$ is sufficient, and by @prop:dcsn-sufficient-rules each rule has the risk function of a rule that uses only $S$. By @prop:dcsn-binomial-minimax its largest risk is at least $\frac{1}{4(\sqrt n + 1)^2}$, already over these laws.
 :::
@@ -79,7 +79,7 @@ $$ r(\pi_\tau) = d \, \Big( \frac{1}{\tau^2} + \frac{n}{\sigma^2} \Big)^{-1} . $
 For $\tau \to \infty$ this tends to $d \sigma^2/n$, the risk of $\bar X$. Now use @thm:dcsn-minimax-limit.
 :::
 
-For $d \ge 3$ the mean is not the only minimax rule, and it is not admissible (@sec:dcsn-stein).
+For $d \ge 3$ and this loss the mean is not the only minimax rule, and it is not admissible (@sec:dcsn-stein).
 
 ::: check chk:dcsn-minimax
 1. Let $p$ be known to lie in $[0, \frac14]$. Is the largest risk of $X/n$ still $\frac{1}{4n}$? Is $\delta_n$ still a minimax rule by our proof?
