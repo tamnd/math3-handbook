@@ -1,7 +1,7 @@
 ---
 title: "Dưới gradient"
 source: content/C4-optimization/02-convex-functions/05-cvxf-subgradients.md
-source_hash: "4c5b8ec9"
+source_hash: "b835da23"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Trong mục này $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ lồi
 Một hàm lồi $f$ liên tục trên phần trong của $\operatorname{dom} f$. Chính xác hơn, mỗi điểm trong $x$ có một quả cầu $B(x, 2r)$ nằm trong miền xác định, trên đó $f \le M$, và $f$ là Lipschitz với hằng số $2 (M - f(x)) / r$ trên $B(x, r)$.
 :::
 
+::: lean thm:cvxf-continuity
+:::
+
 Chứng minh có ba bước, và @exr:cvxf-continuity-proof yêu cầu các bước đó. Thứ nhất, $f$ bị chặn trên trong đa diện chéo có các đỉnh $x \pm \delta e_i$ nằm trong miền xác định, nhờ các giá trị của nó tại các đỉnh và bất đẳng thức Jensen, và do đó bị chặn trên trong một quả cầu nằm trong đa diện chéo đó. Thứ hai, $f$ bị chặn dưới trên quả cầu, vì $f(x) \le \frac12 f(x + h) + \frac12 f(x - h)$. Thứ ba, độ dốc của $f$ dọc theo mỗi đoạn thẳng trong $B(x, r)$ được kiểm soát bởi hai cận chia cho khoảng cách $r$ đến biên của $B(x, 2r)$. Trên biên của miền xác định, tính liên tục có thể không còn: hàm bằng $0$ trên $(0, 1)$ và bằng $1$ tại $0$ và $1$ là lồi trên $[0, 1]$.
 
 ::: definition def:cvxf-subgradient (Dưới gradient và dưới vi phân)
 Cho $x \in \operatorname{dom} f$. Một vectơ $g \in \mathbb{R}^n$ là một **dưới gradient** của $f$ tại $x$ khi
 $$ f(y) \ge f(x) + \langle g, y - x \rangle \qquad \text{với mọi } y \in \mathbb{R}^n . $$ {#eq:cvxf-subgradient}
 Tập $\partial f(x)$ của mọi dưới gradient của $f$ tại $x$ là **dưới vi phân** của $f$ tại $x$.
+:::
+
+::: lean def:cvxf-subgradient
 :::
 
 Theo ngôn ngữ của Chương 1, $g$ là một dưới gradient tại $x$ khi siêu phẳng $\{ (y, s) : s = f(x) + \langle g, y - x \rangle \}$ tựa vào tập trên đồ thị của $f$ tại $(x, f(x))$, với tập trên đồ thị nằm phía trên nó. @fig:cvxf-subgradients vẽ các đường thẳng có độ dốc $g \in [-1, 1]$ nằm dưới $\lvert x \rvert$, và các đường thẳng nằm dưới một hàm trơn, nơi chỉ có một đường như vậy.
@@ -50,6 +56,9 @@ Cho $f$ khả vi tại một điểm trong $x$ của $\operatorname{dom} f$. Khi
 Với $y \in \operatorname{dom} f$ và $0 < t \le 1$, tính lồi cho $\frac1t (f(x + t(y - x)) - f(x)) \le f(y) - f(x)$, và vế trái dần tới $\langle \nabla f(x), y - x \rangle$ khi $t \to 0$. Vậy $\nabla f(x)$ là một dưới gradient. Cho $g$ là một dưới gradient, và cho $v \in \mathbb{R}^n$. Với $t > 0$ nhỏ, $f(x + tv) - f(x) \ge t \langle g, v \rangle$. Chia cho $t$ và cho $t \to 0$: $\langle \nabla f(x), v \rangle \ge \langle g, v \rangle$. Với $v = g - \nabla f(x)$, điều này cho $\lVert g - \nabla f(x) \rVert^2 \le 0$.
 :::
 
+::: lean prop:cvxf-subgradient-gradient
+:::
+
 Quy tắc Fermat cho hàm lồi không cần đạo hàm.
 
 ::: proposition prop:cvxf-optimality-subgradient (Tính tối ưu qua dưới gradient)
@@ -58,6 +67,9 @@ Một điểm $x^*$ cực tiểu hóa $f$ khi và chỉ khi $0 \in \partial f(x^
 
 ::: proof
 Với $g = 0$, @eq:cvxf-subgradient trở thành $f(y) \ge f(x^*)$ với mọi $y$.
+:::
+
+::: lean prop:cvxf-optimality-subgradient
 :::
 
 Đây là dạng của các điều kiện tối ưu mà các Chương 3 và 10 dùng. Để cực tiểu hóa một hàm lồi khả vi $f \colon \mathbb{R}^n \to \mathbb{R}$ trên một tập lồi đóng $C$, áp dụng nó cho $f + \iota_C$. Vì $f$ hữu hạn khắp nơi, dưới vi phân tại $x \in C$ là $\nabla f(x) + N_C(x)$ [@rockafellar1970, Theorem 23.8], trong đó

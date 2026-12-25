@@ -1,7 +1,7 @@
 ---
 title: "Giá trị trung bình"
 source: content/N9-partial-differential-equations/03-laplace-equation/02-plp-mean-values.md
-source_hash: "ce4c959e"
+source_hash: "b6501eee"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ \frac{\partial}{\partial r} M_u(x, r) = \frac{1}{n \omega_n} \int_{S^{n-1}} \
 vì $\nu = \xi$ tại điểm $x + r\xi$. Định lý divergence @eq:plp-divergence cho hình cầu và $F = \nabla u$ cho ta khẳng định.
 :::
 
-::: theorem thm:plp-mean-value (Tính chất giá trị trung bình)
+::: theorem thm:plp-mean-value (Tính chất giá trị trung bình) {lean="none: thư viện này chỉ có trung bình trên đường tròn trong mặt phẳng, chưa có trường hợp `ℝⁿ` và chiều đảo"}
 Cho $u$ lớp $C^2$ trên tập mở $U \subseteq \mathbb{R}^n$.
 
 1. Nếu $u$ điều hòa trên $U$ thì với mỗi hình cầu đóng $\bar B(x, r) \subseteq U$
@@ -57,9 +57,6 @@ $$ \int_{B(x, r)} u \, dy = \int_0^r n \omega_n s^{n-1} M_u(x, s) \, ds = u(x) \
 *Khẳng định cuối.* Với $0 < s < r$, phần 1 áp dụng cho tập mở $B(x, r)$ cho $M_u(x, s) = u(x)$. Cho $s \to r$. Trung bình liên tục theo $s \in [0, r]$, nên $M_u(x, r) = u(x)$. Khi đó @eq:plp-ball-from-spheres đúng như trước.
 
 *Phần 2.* Giả sử $\Delta u(x) > 0$ tại một điểm $x \in U$ nào đó. Do tính liên tục, $\Delta u > 0$ trên một hình cầu $B(x, R)$ với $\bar B(x, R) \subseteq U$. Theo @lem:plp-mean-derivative, trung bình $M_u(x, r)$ tăng ngặt khi $0 < r < R$. Nhưng theo giả thiết nó có giá trị hằng $u(x)$. Đây là một mâu thuẫn. Nếu $\Delta u(x) < 0$, ta dùng $-u$.
-:::
-
-::: lean thm:plp-mean-value
 :::
 
 Trong mặt phẳng, công thức thứ nhất là @thm:harm-mean-value. @fig:plp-mean-value cho thấy một ví dụ.
@@ -104,15 +101,12 @@ $$ (g * \varphi_\varepsilon)(x) = \int_{B(x, \varepsilon)} u(y) \varphi_\varepsi
 *Bước 3.* Vậy $u = g * \varphi_\varepsilon$ trên $B(x_0, \varepsilon)$, và $u$ có các đạo hàm liên tục mọi cấp ở đó. Điểm $x_0$ là tùy ý. Đặc biệt $u$ thuộc lớp $C^2$, và phần 2 của @thm:plp-mean-value cho thấy $u$ điều hòa.
 :::
 
-::: corollary cor:plp-smooth (Hàm điều hòa là trơn)
+::: corollary cor:plp-smooth (Hàm điều hòa là trơn) {lean="none: thư viện này chỉ có trường hợp mặt phẳng, chưa có trường hợp `ℝⁿ`"}
 Một hàm điều hòa trên $U$ có các đạo hàm liên tục mọi cấp trên $U$, và mỗi đạo hàm riêng của nó lại là một hàm điều hòa.
 :::
 
 ::: proof
 Theo phần 1 của @thm:plp-mean-value, một hàm điều hòa thỏa mãn giả thiết của @thm:plp-converse. Các đạo hàm riêng giao hoán với nhau (@thm:schwarz), nên $\Delta (D^\alpha u) = D^\alpha (\Delta u) = 0$.
-:::
-
-::: lean cor:plp-smooth
 :::
 
 Với phương trình sóng, điều này sai: hàm $u(x, t) = F(x - ct)$ không trơn hơn $F$.

@@ -1,7 +1,7 @@
 ---
 title: Công thức tổng quát
 source: content/N5-complex-analysis/04-integral-formula/07-cif-general.md
-source_hash: "b9649e38"
+source_hash: "691ada34"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Lấy chu trình của @fig:cif-cycle và một điểm $z$ trong tập được
 Chứng minh cần một hàm hai biến. Cho $f$ chỉnh hình trên $U$, và định nghĩa $g$ trên $U \times U$ bởi
 $$ g(\zeta, z) = \frac{f(\zeta) - f(z)}{\zeta - z} \quad (\zeta \neq z), \qquad g(z, z) = f'(z) . $$
 
-::: lemma lem:cif-difference-quotient (Thương sai phân là liên tục)
+::: lemma lem:cif-difference-quotient (Thương sai phân là liên tục) {lean="none: thư viện này chỉ có việc tỉ sai phân chỉnh hình theo một biến, chưa có tính liên tục theo cả hai biến"}
 Hàm $g$ liên tục trên $U \times U$. Với mỗi $\zeta \in U$ cố định, hàm $z \mapsto g(\zeta, z)$ chỉnh hình trên $U$.
 :::
 
@@ -36,9 +36,6 @@ Hàm $g$ liên tục trên $U \times U$. Với mỗi $\zeta \in U$ cố định,
 Ngoài đường chéo $\zeta = z$, hàm $g$ là thương của các hàm liên tục. Cho $z_0 \in U$ và $D(z_0, \delta) \subseteq U$. Với $\zeta, z$ trong đĩa này, đoạn thẳng $[z, \zeta]$ nằm trong đĩa, và $f$ là một nguyên hàm của $f'$ ở đó. Vậy với $\zeta \neq z$,
 $$ g(\zeta, z) = \frac{1}{\zeta - z} \int_{[z, \zeta]} f'(w) \, dw = \int_0^1 f'\big(z + t(\zeta - z)\big) \, dt , $$
 và vế phải cũng bằng $f'(z)$ khi $\zeta = z$. Hàm $f'$ liên tục theo @cor:cif-smooth, và nó liên tục đều trên một đĩa đóng nhỏ hơn tâm $z_0$. Vậy tích phân dần tới $f'(z_0)$ khi $(\zeta, z) \to (z_0, z_0)$. Với $\zeta$ cố định, hàm $z \mapsto g(\zeta, z)$ chỉnh hình trên $U \setminus \{\zeta\}$ và liên tục tại $\zeta$, nên nó chỉnh hình trên $U$ theo định lý Goursat với một điểm ngoại lệ (@thm:cint-goursat) và @thm:cif-morera.
-:::
-
-::: lean lem:cif-difference-quotient
 :::
 
 ::: proof

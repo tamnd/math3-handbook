@@ -1,7 +1,7 @@
 ---
 title: "Quy hoạch lồi và điều kiện Slater"
 source: content/C4-optimization/03-optimality-kkt/06-kkt-convex.md
-source_hash: "89fa5079"
+source_hash: "33b0d007"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ f(x) \ge f(x) + \sum_i \lambda_i g_i(x) + \sum_j \nu_j h_j(x) = \mathcal{L}(x
 trong đó bước đầu dùng $\lambda_i g_i(x) \le 0$ và $h_j(x) = 0$, và bước cuối dùng điều kiện bù.
 :::
 
+::: lean thm:kkt-sufficient
+:::
+
 Chứng minh cho thấy nhiều hơn: $x^*$ cực tiểu hóa $\mathcal{L}(\cdot, \lambda, \nu)$ trên toàn bộ $\mathbb{R}^n$, không chỉ trên $S$. Các ràng buộc đã được chuyển vào hàm mục tiêu với các giá đúng. Chương 4 xây dựng bài toán đối ngẫu trên ý tưởng này.
 
 ## Điều kiện Slater
@@ -28,6 +31,9 @@ Chiều ngược lại cần một điều kiện chính quy. Cực tiểu hóa 
 
 ::: definition def:kkt-slater (Điều kiện Slater)
 Một quy hoạch lồi thỏa mãn **điều kiện Slater** nếu nó có một **điểm Slater**: một điểm $\bar x$ với $g_i(\bar x) < 0$ với mọi $i$ và $h_j(\bar x) = 0$ với mọi $j$.
+:::
+
+::: lean def:kkt-slater
 :::
 
 Điều kiện Slater là một tính chất của bài toán như một tổng thể, và nó dễ kiểm tra: một điểm là đủ. Với bài toán mở đầu, $(0, 0)$ là một điểm Slater. Với bài toán danh mục đầu tư @eq:kkt-markowitz với các bất đẳng thức $-w_i \le 0$, một điểm Slater là một danh mục với mọi $w_i > 0$ và lợi suất kỳ vọng $r$. Có một điểm như vậy khi $r$ nằm thực sự giữa giá trị nhỏ nhất và giá trị lớn nhất của các $\mu_i$.
@@ -63,6 +69,9 @@ Cho @eq:kkt-problem là một quy hoạch lồi với các hàm khả vi. Nếu 
 
 ::: proof
 Theo chứng minh của @thm:kkt-sufficient, $x^*$ cực tiểu hóa $\mathcal{L}(\cdot) = \mathcal{L}(\cdot, \lambda^*, \nu^*)$ trên $\mathbb{R}^n$, với giá trị $\mathcal{L}(x^*) = f(x^*) = p^*$. Cho $x^{**}$ là một điểm cực tiểu khác. Khi đó $p^* \le \mathcal{L}(x^{**}) = p^* + \sum_i \lambda^*_i g_i(x^{**}) \le p^*$, nên mỗi $\lambda^*_i g_i(x^{**}) = 0$ và $x^{**}$ cũng cực tiểu hóa $\mathcal{L}$. Quy tắc Fermat cho $\nabla \mathcal{L}(x^{**}) = 0$.
+:::
+
+::: lean prop:kkt-multipliers-independent
 :::
 
 ::: check chk:kkt-convex

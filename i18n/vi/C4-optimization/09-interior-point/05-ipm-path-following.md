@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp bám đường cho quy hoạch tuyến tính"
 source: content/C4-optimization/09-interior-point/05-ipm-path-following.md
-source_hash: "a0766481"
+source_hash: "829ca097"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ là độ đo đối ngẫu. Trên đường trung tâm, nó là tham số, và 
 Với $\theta \in (0, 1)$, lân cận $\mathcal{N}_2(\theta)$ là tập các bộ ba $(x, y, s)$ với $Ax = b$, $A^{\mathsf T} y + s = c$, $x > 0$, $s > 0$ và
 $$ \lVert XSe - \mu e \rVert \le \theta \mu , $$
 trong đó $\mu = \langle x, s \rangle / n$ và $S = \operatorname{diag}(s)$.
+:::
+
+::: lean def:ipm-neighbourhood
 :::
 
 Trong $\mathcal{N}_2(\theta)$, mỗi tích $x_j s_j$ nằm giữa $(1 - \theta) \mu$ và $(1 + \theta) \mu$. Lân cận rộng chỉ đòi hỏi $x_j s_j \ge \gamma \mu$ với một $\gamma$ nhỏ, và nó cho phép các bước dài hơn nhiều [@wright1997, Chapter 5].

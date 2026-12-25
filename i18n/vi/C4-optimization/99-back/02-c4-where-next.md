@@ -1,12 +1,12 @@
 ---
 title: Đi tiếp từ đây
 source: content/C4-optimization/99-back/02-c4-where-next.md
-source_hash: "9139feb4"
+source_hash: "51911162"
 translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn chứng minh được một tập hay một hàm là lồi, viết được các điều kiện mà một điểm cực tiểu phải thỏa mãn, lập được bài toán đối ngẫu của một bài toán và đọc được các nhân tử của nó như các giá. Bạn giải được một bài toán quy hoạch tuyến tính bằng phương pháp đơn hình, chọn được một phương pháp theo các hằng số $L$ và $\mu$ của bài toán, và nói được một phương pháp bảo đảm điều gì khi hàm không lồi. Những kỹ năng này mở ra nhiều con đường. Trong các cuốn C5, C7, C12, C17, C21, C22, C24 và C3 dưới đây, chỉ C3 và một phần của C5 đã được viết, và trang này nói các cuốn còn lại sẽ bàn về điều gì.
+Giờ bạn chứng minh được một tập hay một hàm là lồi, viết được các điều kiện mà một điểm cực tiểu phải thỏa mãn, lập được bài toán đối ngẫu của một bài toán và đọc được các nhân tử của nó như các giá. Bạn giải được một bài toán quy hoạch tuyến tính bằng phương pháp đơn hình, chọn được một phương pháp theo các hằng số $L$ và $\mu$ của bài toán, và nói được một phương pháp bảo đảm điều gì khi hàm không lồi. Những kỹ năng này mở ra nhiều con đường. Trong các cuốn C5, C7, C12, C17, C21, C22, C24 và C3 dưới đây, chỉ C3 và C5 đã được viết, và trang này nói các cuốn còn lại sẽ bàn về điều gì.
 
 ## C5 Phân tích dữ liệu
 
@@ -18,7 +18,7 @@ Chương 5 giải các bài toán quy hoạch tuyến tính mà biến có thể
 
 ## C12 Toán học của học máy
 
-Việc huấn luyện một mô hình là tìm cực tiểu của một hàm mất mát trên một tập lớn các ví dụ, bằng các phương pháp gradient ngẫu nhiên của Chương 11. C12 sẽ hỏi vì sao một mô hình khớp với các ví dụ huấn luyện của nó cũng dự đoán được các ví dụ mới, một câu hỏi mà cuốn sách này không chạm đến. Nó sẽ chứng minh định lý cơ bản của học PAC, xem máy vectơ hỗ trợ của Chương 4 như một phương pháp có lề, và trở lại với tối ưu hóa trong một chương về tối ưu hóa cho học máy. C12 sẽ bắt đầu từ C5 Phân tích dữ liệu và từ P8 Xác suất nhiều chiều, cuốn sách cũng chưa được viết.
+Việc huấn luyện một mô hình là tìm cực tiểu của một hàm mất mát trên một tập lớn các ví dụ, bằng các phương pháp gradient ngẫu nhiên của Chương 11. C12 sẽ hỏi vì sao một mô hình khớp với các ví dụ huấn luyện của nó cũng dự đoán được các ví dụ mới, một câu hỏi mà cuốn sách này không chạm đến. Nó sẽ chứng minh định lý cơ bản của học PAC, xem máy vectơ hỗ trợ của Chương 4 như một phương pháp có lề, và trở lại với tối ưu hóa trong một chương về tối ưu hóa cho học máy. C12 sẽ bắt đầu từ C5 Phân tích dữ liệu và từ P8 Xác suất nhiều chiều, và cả hai đều đã được viết.
 
 ## C17 Giải tích lồi
 

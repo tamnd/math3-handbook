@@ -15,6 +15,9 @@ Let $x_1, \dots, x_k \in \mathbb{R}^n$. A **convex combination** of $x_1, \dots,
 $$ \lambda_1 x_1 + \dots + \lambda_k x_k \qquad \text{with } \lambda_i \ge 0 \text{ and } \lambda_1 + \dots + \lambda_k = 1 . $$ {#eq:cvxs-convex-combination}
 :::
 
+::: lean def:cvxs-convex-combination
+:::
+
 The weights $\lambda_i$ are the proportions of a mix. For $k = 2$ the convex combinations form the segment $[x_1, x_2]$. For three points of the plane not on one line they form the triangle with these corners, and the weights are the barycentric coordinates of the point. Example: $(1, 1) = \frac12 (0, 0) + \frac14 (4, 0) + \frac14 (0, 4)$, and the point lies inside the triangle with these corners.
 
 ::: lemma lem:cvxs-combinations (Convex sets contain their convex combinations)
@@ -23,6 +26,9 @@ A set $C$ is convex if and only if it contains every convex combination of finit
 
 ::: proof
 If $C$ contains all convex combinations, it contains those of two points, so it is convex. For the converse we use induction on the number $k$ of points. For $k = 1$ the combination is $x_1 \in C$. Let $k \ge 2$, and let $x = \sum_{i=1}^k \lambda_i x_i$ be a convex combination of points of $C$. If $\lambda_k = 1$, then $x = x_k \in C$. Otherwise put $s = 1 - \lambda_k > 0$. The weights $\lambda_i / s$ for $i < k$ are nonnegative and add up to 1, so $z = \sum_{i < k} (\lambda_i/s) x_i$ is in $C$ by induction. Then $x = s z + (1 - s) x_k$ is on the segment $[z, x_k]$, so $x \in C$.
+:::
+
+::: lean lem:cvxs-combinations
 :::
 
 ## Operations that keep convexity
@@ -38,6 +44,9 @@ It is often easier to build a set from simple convex sets than to check the defi
 
 ::: proof
 Fix $0 \le t \le 1$. (1) If $x$ and $y$ lie in each set of the family, then so does $(1 - t) x + t y$. (2) An affine map keeps convex combinations: $F((1 - t) x + t y) = (1 - t) F(x) + t F(y)$, since $(1 - t) v + t v = v$. So for $x, y \in C$ the point $(1 - t) F(x) + t F(y)$ is in $F(C)$, and if $F(x), F(y) \in D$, it is in $D$. (4) Each coordinate block of $(1 - t)(a, b) + t (a', b')$ is a point of a segment of $A$ or of $B$. (3) $A + B$ is the image of $A \times B$ under the linear map $(a, b) \mapsto a + b$, and $cA$ is the image of $A$ under $x \mapsto cx$. Apply (4) and (2).
+:::
+
+::: lean prop:cvxs-operations
 :::
 
 The union of two convex sets need not be convex (two disjoint discs), and neither need the complement of a convex set (the complement of a disc).
@@ -69,6 +78,9 @@ Let $C \subseteq \mathbb{R}^n$ be convex, let $x$ be an interior point of $C$, a
 Let $B(x, r) \subseteq C$ be an open ball, and let $z = (1 - t) x + t y$ with $0 \le t < 1$. If $t = 0$, then $z = x$. Let $t > 0$. Since $y$ is in the closure, there is $y' \in C$ with $\lVert y - y' \rVert < (1 - t) r / (2t)$. Let $w$ be in the ball $B(z, (1 - t) r/2)$, and put $x' = (w - t y')/(1 - t)$, so that $w = (1 - t) x' + t y'$. Then
 $$ \lVert x' - x \rVert = \frac{\lVert w - z + t (y - y') \rVert}{1 - t} \le \frac{\lVert w - z \rVert + t \lVert y - y' \rVert}{1 - t} < \frac{(1 - t) r/2 + (1 - t) r/2}{1 - t} = r . $$
 So $x' \in B(x, r) \subseteq C$, and $w \in [x', y'] \subseteq C$. Hence $B(z, (1 - t) r/2) \subseteq C$.
+:::
+
+::: lean lem:cvxs-segment
 :::
 
 If $x, y \in \operatorname{int} C$, the lemma puts the whole segment $[x, y]$ in $\operatorname{int} C$, so the interior is convex. If $x_k \to x$ and $y_k \to y$ with $x_k, y_k \in C$, then $(1 - t) x_k + t y_k \in C$ tends to $(1 - t) x + t y$, so the closure is convex.

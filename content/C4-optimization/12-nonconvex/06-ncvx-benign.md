@@ -10,6 +10,9 @@ The theorems of @sec:ncvx-escape find second-order stationary points. For some n
 A function $f \colon \mathbb{R}^n \to \mathbb{R}$ of class $C^2$ is a **benign function** if every local minimizer of $f$ is a global minimizer and every other critical point of $f$ is a strict saddle point.
 :::
 
+::: lean def:ncvx-benign
+:::
+
 On a benign function with isolated critical points, @thm:ncvx-saddle-measure-zero says that gradient descent from a random start, if it converges, converges to a global minimizer with probability $1$. The function @eq:ncvx-saddle is benign. So is every convex function of class $C^2$ that has a minimizer, since all its critical points are global minimizers. The function $x^4 - x^2$ is benign, since $f''(0) = -2$ makes its local maximizer $0$ a strict saddle point in the sense of @def:ncvx-strict-saddle. The function $x^3$ is not, since its critical point $0$ is neither a minimizer nor a strict saddle.
 
 ## The leading eigenvector

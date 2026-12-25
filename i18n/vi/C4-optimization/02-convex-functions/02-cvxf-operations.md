@@ -1,7 +1,7 @@
 ---
 title: "Các phép toán giữ tính lồi"
 source: content/C4-optimization/02-convex-functions/02-cvxf-operations.md
-source_hash: "13cb396e"
+source_hash: "072f58e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Kiểm tra trực tiếp @eq:cvxf-convex cho mỗi hàm mới là chậm. Như v
 ::: proof
 1. Nhân bất đẳng thức @eq:cvxf-convex cho $f_i$ với $w_i \ge 0$ rồi cộng lại.
 2. Ánh xạ $x \mapsto Ax + b$ biến $(1 - t) x + t y$ thành $(1 - t)(Ax + b) + t (Ay + b)$. Vậy $g((1 - t) x + t y) = f((1 - t)(Ax + b) + t(Ay + b)) \le (1 - t) g(x) + t g(y)$.
+:::
+
+::: lean prop:cvxf-operations
 :::
 
 Vậy $\lVert Ax - b \rVert$, $\lVert Ax - b \rVert^2 + \lambda \lVert x \rVert^2$ với $\lambda \ge 0$ và $\operatorname{lse}(Ax + b)$ là lồi. Hàm thứ hai là bình phương tối thiểu với hàm phạt ridge của thống kê, và nó trở lại trong @sec:cvxf-strong-smooth.
@@ -57,6 +60,9 @@ $$ \begin{aligned} g((1 - t) x_1 + t x_2) &\le f((1 - t)(x_1, y_1) + t (x_2, y_2
 Vì $\varepsilon > 0$ tùy ý, $g$ thỏa mãn @eq:cvxf-convex. Nếu $x_1$ hoặc $x_2$ không thuộc $\operatorname{dom} g$ thì bất đẳng thức là hiển nhiên.
 :::
 
+::: lean prop:cvxf-partial-min
+:::
+
 Khoảng cách đến một tập lồi khác rỗng $C$ là một ví dụ. Hàm $f(x, y) = \lVert x - y \rVert + \iota_C(y)$ lồi đồng thời theo $(x, y)$, và cận dưới đúng của nó theo $y$ là $d(x, C) = \inf_{y \in C} \lVert x - y \rVert$. Vậy $d(\cdot, C)$ lồi. Khi $C$ đóng, cận dưới đúng đạt được tại hình chiếu $P_C(x)$ của @thm:cvxs-projection.
 
 ## Phối cảnh
@@ -87,6 +93,9 @@ Cho $g \colon \mathbb{R}^n \to \mathbb{R}$ và $h \colon \mathbb{R} \to \mathbb{
 1. Theo tính lồi của $g$, $g((1 - t) x + t y) \le (1 - t) g(x) + t g(y)$. Vì $h$ không giảm và lồi,
 $$ h(g((1 - t) x + t y)) \le h((1 - t) g(x) + t g(y)) \le (1 - t) h(g(x)) + t h(g(y)) . $$
 2. Ở đây $g((1 - t) x + t y) \ge (1 - t) g(x) + t g(y)$, và $h$ không tăng, nên bất đẳng thức thứ nhất của phần 1 lại đúng.
+:::
+
+::: lean prop:cvxf-composition
 :::
 
 Vậy $e^{g(x)}$ lồi với $g$ lồi, và $1 / g(x)$ lồi tại nơi một hàm lõm $g$ dương, vì $1/u$ lồi và giảm trên $u > 0$. Cùng chứng minh đó đúng cho $h$ nhiều biến, không giảm theo mỗi đối số có $g_i$ lồi và không tăng theo mỗi đối số có $g_i$ lõm. Với $h = \operatorname{lse}$, nó cho thấy $\log \sum_i e^{g_i(x)}$ lồi với các $g_i$ lồi.

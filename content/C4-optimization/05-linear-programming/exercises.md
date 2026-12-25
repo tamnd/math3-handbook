@@ -96,3 +96,6 @@ theorem lp_weak_duality {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℝ) (b : Fin m 
   sorry
 ```
 :::
+
+::: lean exr:lpsx-lean-weak
+:::

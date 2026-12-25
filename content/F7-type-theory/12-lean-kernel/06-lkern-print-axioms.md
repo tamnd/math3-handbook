@@ -25,7 +25,7 @@ The function `collect` visits a constant at most once. For each constant it read
 
 The order `Name.lt` puts a name with fewer parts first, and compares names with equal numbers of parts from the left. So the line of F4 reads `[propext, Classical.choice, Quot.sound]`.
 
-::: theorem thm:lkern-axiom-closure (The axioms of a declaration are enough)
+::: theorem thm:lkern-axiom-closure (The axioms of a declaration are enough) {lean="none: this library has only the closure of the set of constants, not the claim that the kernel accepts the smaller environment"}
 Let $E$ be an environment that the kernel accepts, and $d$ a declaration of $E$. Remove from $E$ every declaration $e$ with $D(e) \not\subseteq D(d)$, and call the result $E'$. Then $d$ is in $E'$, and the kernel accepts $E'$, with its declarations in the order of $E$. So $d$ is a theorem of Lean with the axioms $D(d)$ and no other.
 :::
 
@@ -33,9 +33,6 @@ Let $E$ be an environment that the kernel accepts, and $d$ a declaration of $E$.
 Since $D(d) \subseteq D(d)$, the declaration $d$ is in $E'$. If $e$ uses $c$, then $D(c) \subseteq D(e)$, since a chain from $c$ is a chain from $e$; so if $e$ is in $E'$, then $c$ is in $E'$. A recursor $R$ of an inductive type $I$ is in $E'$ if $I$ is. Its type names $I$ and, in its minor premises, the constructors of $I$ and the constants of their types, and all of these are used by $I$ or by its constructors. Let $K$ be the constants that the kernel brings in by its own code: `Nat`, `Nat.zero`, `Nat.succ`, `String`, `String.ofList`, `Char`, `Char.ofNat`, `List`, `List.nil`, `List.cons`, `Bool`, `Bool.true`, `Bool.false` and `Eq`. In Lean 4.36.0, `#print axioms` gives no axiom for each of them, so $D(k) = \emptyset$ and $K$ is in $E'$. The operations of @prop:lkern-nat-literals are not in $K$, since the kernel computes with one only where the term names it: `Nat.land`, `Nat.lor` and `Nat.xor` depend on `propext`.
 
 Now check $E'$ in order, and let $e$ be its next declaration. The check of $e$ in $E$ consulted only declarations before $e$, and we show that it consulted only declarations of $E'$. It infers types, puts terms in weak head normal form and compares them (@def:lkern-defeq), starting from the type and value of $e$. Each step introduces only constants of three kinds. The first are the constants of the type or the value of a constant already present (by inference or a δ-step). The second are the constants of the rule of a recursor already present and of the constructor it meets (by an ι-step). The third are constants of $K$ (by a literal, the arithmetic of @prop:lkern-nat-literals, step 2 of @def:lkern-defeq, or the quotient rule). By induction on the steps, each constant is in $E'$. A declaration of $E'$ has the same type and value as in $E$, so each step gives the same answer, and the check of $e$ succeeds in $E'$ as it did in $E$.
-:::
-
-::: lean thm:lkern-axiom-closure
 :::
 
 The theorem is the reason that `#print axioms` can be trusted as a list: an axiom outside the list could be deleted, with the proof still accepted. It does not say that each axiom of the list is needed: `Classical.em` lists `Quot.sound` only because `funext` is proved from it. @fig:lkern-axioms shows the closure for three theorems of Mathlib.

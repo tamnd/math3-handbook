@@ -24,7 +24,7 @@ Let $S = \sum_n A^n x^n$. The coefficient of $x^n$ in $(I - xA) S$ is $A^n - A \
 
 The proof is the sum of the geometric series of D1 (@thm:geometric-series-formal), with a matrix in place of a number. To find the entries of the inverse we use the adjugate. Its proof in A1 uses only sums and products of the entries, so @prop:adjugate holds for matrices of power series too, as long as the determinant has an inverse. Let $M_{(j,i)}$ be the matrix $M$ without row $j$ and column $i$.
 
-::: proposition prop:tfm-cramer-entries (The entries as quotients of determinants)
+::: proposition prop:tfm-cramer-entries (The entries as quotients of determinants) {lean="none: this library has only the adjugate identity, not the formula for the series of the entries"}
 Let $A$ be an $m \times m$ matrix and $Q(x) = \det(I - xA)$. Then
 $$ \sum_{n \ge 0} (A^n)_{ij} x^n = \frac{(-1)^{i+j} \det (I - xA)_{(j,i)}}{Q(x)} . $$ {#eq:tfm-cramer-entries}
 The denominator has the constant term 1 and degree at most $m$, and the numerator has degree at most $m - 1$. The polynomial $Q$ is $x^m p_A(1/x)$, where $p_A$ is the characteristic polynomial of $A$, and
@@ -33,9 +33,6 @@ $$ Q(x) = 1 - (\operatorname{tr} A) x + \dots + (-1)^m (\det A) x^m . $$
 
 ::: proof
 Each entry of $I - xA$ is a polynomial in $x$, so $Q$ is a polynomial, and at $x = 0$ it is $\det I = 1$. So $Q$ has an inverse among the power series. The entry $(i, j)$ of the adjugate of $I - xA$ is the cofactor of the entry $(j, i)$, which is the numerator of @eq:tfm-cramer-entries, and @prop:adjugate gives the formula. Each entry of $I - xA$ has degree at most 1, so a determinant of size $m$ or $m - 1$ has degree at most $m$ or $m - 1$. Finally $I - xA = x (x^{-1} I - A)$ for $x \ne 0$, so $Q(x) = x^m \det(x^{-1} I - A) = x^m p_A(1/x)$. The coefficients of $Q$ are those of $p_A$ in the reverse order, and @prop:eig-charpoly-coefficients gives them.
-:::
-
-::: lean prop:tfm-cramer-entries
 :::
 
 So each sequence $(A^n)_{ij}$ has a rational generating function with the denominator $Q$, and by @thm:gf-rational it satisfies the recurrence $a_n = c_1 a_{n-1} + \dots + c_m a_{n-m}$ for $n \ge m$, where $Q(x) = 1 - c_1 x - \dots - c_m x^m$. A quotient of determinants may have a common factor, and then the entry has a shorter recurrence.

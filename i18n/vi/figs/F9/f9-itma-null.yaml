@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-itma-null.py in Vietnamese.
+'free': 'trống'
+'two rests': 'hai phần còn lại'
+alt:
+  f9-itma-null: "Ba đường nằm ngang có các khoảng. Đường thứ nhất có ba khoảng dài và ba khoảng ngắn. Đường thứ hai có cùng ba khoảng dài đó và ba khoảng ngắn khác. Đường thứ ba có tất cả các khoảng này. Phía dưới là một thanh có độ dài epsilon. Thanh này được chia thành độ dài l của danh sách chung, hai phần còn lại ngắn, và một phần trống."

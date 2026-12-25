@@ -14,7 +14,7 @@ D1 counts. It starts from the functions of Chapter 5, the induction and the bino
 
 ## T1 Elementary Number Theory
 
-Chapter 9 ended with congruences, the theorems of Fermat and Euler, the Chinese remainder theorem and RSA. T1 asks which numbers are squares modulo a prime, which primes are sums of two squares, and which equations have solutions in integers. Its milestone is the law of quadratic reciprocity, with two proofs, in its Chapter 4. Its Chapter 11 tests large numbers for primality and factors them, which is the question on which the safety of RSA rests. T1 uses Chapters 8 and 9 most, with Chapters 3, 6 and 7 and the pigeonhole principle of Section 10.2. From the school books it uses S15 and Chapter 10 of S23 as well. T4 Elliptic Curves starts from T1 and is written. T2 Algebraic Number Theory and T3 Analytic Number Theory will start from it, and they are not written yet.
+Chapter 9 ended with congruences, the theorems of Fermat and Euler, the Chinese remainder theorem and RSA. T1 asks which numbers are squares modulo a prime, which primes are sums of two squares, and which equations have solutions in integers. Its milestone is the law of quadratic reciprocity, with two proofs, in its Chapter 4. Its Chapter 11 tests large numbers for primality and factors them, which is the question on which the safety of RSA rests. T1 uses Chapters 8 and 9 most, with Chapters 3, 6 and 7 and the pigeonhole principle of Section 10.2. From the school books it uses S15 and Chapter 10 of S23 as well. T2 Algebraic Number Theory, T3 Analytic Number Theory and T4 Elliptic Curves start from T1, and all three are written.
 
 ## F2 Logic
 

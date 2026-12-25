@@ -1,7 +1,7 @@
 ---
 title: Phép đánh dấu và định lý Campbell
 source: content/P4-stochastic-processes/05-poisson-processes/05-ppp-campbell.md
-source_hash: "657618fd"
+source_hash: "b891011e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Các điểm trong thời gian với dấu biểu diễn thành độ cao. (a) M
 
 **Định lý Campbell** cho phân phối của một tổng lấy trên các điểm, chẳng hạn tổng của mọi khoản bồi thường.
 
-::: theorem thm:ppp-campbell (Định lý Campbell)
+::: theorem thm:ppp-campbell (Định lý Campbell) {lean="none: thư viện này chỉ có kỳ vọng cho hàm không âm, chưa có trường hợp khả tích và các phần 2 đến 4"}
 Cho $N$ là một quá trình điểm trên $S$ với cường độ $\Lambda$ và các điểm $X_i$, và cho $f \colon S \to \mathbb{R}$ là đo được.
 
 1. Nếu $f \ge 0$ hoặc $\int \lvert f \rvert \, d\Lambda < \infty$ thì $\mathbb{E}\big[\sum_i f(X_i)\big] = \int f \, d\Lambda$. Trong trường hợp thứ hai, tổng hội tụ tuyệt đối hầu chắc chắn.

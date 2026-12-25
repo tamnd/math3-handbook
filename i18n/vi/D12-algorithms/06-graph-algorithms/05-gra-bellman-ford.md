@@ -1,7 +1,7 @@
 ---
 title: "Đường đi ngắn nhất và cung âm"
 source: content/D12-algorithms/06-graph-algorithms/05-gra-bellman-ford.md
-source_hash: "ba55f81a"
+source_hash: "ec4dc53c"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Các thuật toán cho một nguồn $s$ giữ một ước lượng $D(v)$ củ
 
 D1 nới lỏng các cạnh theo cùng cách trong thuật toán Dijkstra (@alg:dijkstra, dòng 5). Các thuật toán chỉ khác nhau ở thứ tự của các phép nới lỏng.
 
-::: proposition prop:gra-relaxation (Các tính chất của phép nới lỏng)
+::: proposition prop:gra-relaxation (Các tính chất của phép nới lỏng) {lean="none: thư viện này chỉ có phần 1, chưa có phần 2 về việc nới các cung của một đường đi ngắn nhất theo thứ tự"}
 Bắt đầu với các ước lượng ở trên và nới lỏng các cung theo thứ tự bất kỳ. Khi đó:
 
 1. mỗi $D(v)$ hữu hạn là trọng số của một hành trình từ $s$ tới $v$, nên $D(v) \ge \delta(s, v)$ tại mọi thời điểm, và một khi $D(v) = \delta(s, v)$ thì nó không thay đổi nữa;
@@ -43,9 +43,6 @@ Bắt đầu với các ước lượng ở trên và nới lỏng các cung the
 Với khẳng định thứ nhất, dùng quy nạp theo số phép nới lỏng. Lúc bắt đầu, $D(s) = 0$ là trọng số của hành trình độ dài 0. Một phép nới lỏng đặt $D(v) = D(u) + w(u, v)$, trọng số của một hành trình tới $u$ tiếp theo bởi cung $(u, v)$. Một ước lượng chỉ giảm xuống, và nó không bao giờ xuống dưới $\delta(s, v)$, nên nó giữ nguyên ở $\delta(s, v)$ một khi đã tới đó.
 
 Với khẳng định thứ hai, không có chu trình âm nào tới được, nên $\delta(s, s) = 0 = D(s)$, và $D(s)$ giữ nguyên bằng 0. Sau phép nới lỏng của $(v_{i-1}, v_i)$, ta có $D(v_i) \le D(v_{i-1}) + w(v_{i-1}, v_i)$. Theo quy nạp theo $i$, tại thời điểm đó $D(v_{i-1}) = \delta(s, v_{i-1})$, và phần của đường đi tới $v_i$ là một đường đi ngắn nhất. Vậy $D(v_i) \le \delta(s, v_i)$, và khẳng định thứ nhất cho dấu bằng, và dấu bằng này được giữ nguyên.
-:::
-
-::: lean prop:gra-relaxation
 :::
 
 Thuật toán Dijkstra chạy được trên các đồ thị có hướng với $w \ge 0$. Chứng minh của @thm:dijkstra-correct đúng nguyên văn khi thay các cạnh bằng các cung. Với một cung âm, nó thất bại.
