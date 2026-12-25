@@ -15921,31 +15921,3 @@ symbols:
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
     concept: maximum-codegree
     volume: D7
-  # D7 Extremal Combinatorics, Chapter 11
-  - latex: 'W_G'
-    meaning: 'the graphon of a graph G with n vertices, 1 on the blocks of side 1/n that belong to edges and 0 elsewhere'
-    concept: graphon
-    volume: D7
-  - latex: 'd_W(.)'
-    meaning: 'the degree of a point x in a graphon W, the integral of W(x, y) over y'
-    concept: graphon
-    volume: D7
-  - latex: '\lVert . \rVert_\square'
-    meaning: 'the cut norm of a bounded symmetric function U, the largest absolute value of its integral over a product S x T of two sets'
-    concept: cut-norm
-    volume: D7
-  - latex: 'W^\varphi'
-    meaning: 'the graphon W(\varphi(x), \varphi(y)) for a rearrangement \varphi of [0, 1]'
-    concept: cut-distance
-    volume: D7
-  - latex: '\delta_\square(., .)'
-    meaning: 'the cut distance of two graphons U and W, the infimum of the cut norm of U - W^\varphi over all rearrangements \varphi'
-    concept: cut-distance
-    volume: D7
-  - latex: 'W_{\mathcal{P}}'
-    meaning: 'the graphon of the averages of W over the products of two parts of a partition \mathcal{P} of [0, 1]'
-    volume: D7
-  - latex: '\mathbb{G}(n, W)'
-    meaning: 'the W-random graph with n vertices'
-    concept: w-random-graph
-    volume: D7
