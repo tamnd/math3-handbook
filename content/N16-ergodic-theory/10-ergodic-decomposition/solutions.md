@@ -129,7 +129,7 @@ By @prop:mconv-de-finetti there is a law $\rho$ on $[0, 1]$ such that for each w
 $$ \mu(x_0 \dots x_{n-1} = w) = \int \theta^k (1 - \theta)^{n - k} \, d\rho(\theta) = \int \nu_\theta(x_0 \dots x_{n-1} = w) \, d\rho(\theta) . $$
 Cylinders form a π-system that generates the σ-algebra, so $\mu(A) = \int \nu_\theta(A) \, d\rho(\theta)$ for all measurable $A$. The shift keeps each $\nu_\theta$, so it keeps $\mu$. Each $\nu_\theta$ is ergodic by @prop:mps-bernoulli-ergodic, also for $\theta = 0$ and $\theta = 1$, where it is a point mass at a fixed point. The image $P$ of $\rho$ under $\theta \mapsto \nu_\theta$ is a measure on the ergodic measures with the mean $\mu$. By @prop:edc-unique it is the ergodic decomposition. So the ergodic parts are the $\nu_\theta$, and $\theta$ is the limit of the share of ones in the sequence.
 
-If the shift is ergodic for $\mu$, then $P$ is the point mass at $\mu$ by the uniqueness, so $\mu = \nu_\theta$ for some $\theta$. Not each ergodic measure is of this kind. The uniform measure on the two sequences $0101\dots$ and $1010\dots$ is ergodic. The word $01$ has the probability $\frac12$ at the places $0, 1$. An exchange of the places $1$ and $2$ would give $x_0 x_2 = 01$ the same probability, but it is $0$.
+If the shift is ergodic for $\mu$, then $P$ is the point mass at $\mu$ by the uniqueness, so $\mu = \nu_\theta$ for some $\theta$. Not every ergodic measure is of this kind. The uniform measure on the two sequences $0101\dots$ and $1010\dots$ is ergodic. The word $01$ has the probability $\frac12$ at the places $0, 1$. An exchange of the places $1$ and $2$ would give $x_0 x_2 = 01$ the same probability, but it is $0$.
 :::
 
 ::: solution exr:edc-adjoint

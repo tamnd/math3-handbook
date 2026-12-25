@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/01-measure-preserving/solutions.md
-source_hash: "98c7ebc8"
+source_hash: "10263223"
 translator: agent
 reviewed_by: ""
 ---

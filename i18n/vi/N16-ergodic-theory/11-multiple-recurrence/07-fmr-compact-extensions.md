@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng compact"
 source: content/N16-ergodic-theory/11-multiple-recurrence/07-fmr-compact-extensions.md
-source_hash: "c1223784"
+source_hash: "01b78178"
 translator: agent
 reviewed_by: ""
 ---

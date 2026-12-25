@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý biến phân"
 source: content/N16-ergodic-theory/08-entropy/09-kse-variational.md
-source_hash: "8fad2736"
+source_hash: "5ea15c20"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Bây giờ cho $q \to \infty$. Vế phải dần tới $h_\mu(T, \xi) \le h_\mu(
 :::
 
 ::: figure fig:kse-tiling {fig=n16-kse-tiling width=0.85}
-Các thời điểm $0, \dots, n - 1$ với $n = 23$ và các khối có độ dài $q = 5$, với mỗi điểm bắt đầu $i$. Các điểm riêng lẻ là các thời điểm mà không khối nào phủ. Mỗi thời điểm $p \le n - q$ là điểm bắt đầu của một khối trong một trong các hàng.
+Các thời điểm $0, \dots, n - 1$ với $n = 23$ và các khối có độ dài $q = 5$, với mỗi điểm bắt đầu $i$. Các điểm còn lại là các thời điểm mà không khối nào phủ. Mỗi thời điểm $p \le n - q$ là điểm bắt đầu của một khối trong một trong các hàng.
 :::
 
 ::: definition def:kse-maximal-entropy (Độ đo có entropy cực đại)

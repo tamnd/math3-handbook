@@ -1,12 +1,12 @@
 ---
 title: "Kỳ vọng có điều kiện và phân tích ergodic"
 source: content/N16-ergodic-theory/10-ergodic-decomposition/index.md
-source_hash: "c1fd899c"
+source_hash: "cc69b5ce"
 translator: agent
 reviewed_by: ""
 ---
 
-Một hệ không ergodic có một phần mà không quỹ đạo nào rời khỏi. Nếu phần này không ergodic, ta có thể cắt tiếp. Quá trình này có kết thúc không, và nó có kết thúc với các hệ ergodic không? Ánh xạ $(x, y) \mapsto (x, y + x)$ của xuyến cho thấy khó khăn. Nó biến mỗi đường tròn của @fig:edc-opening thành chính nó, và nó ergodic trên hầu mọi đường tròn đó. Nhưng các đường tròn nhiều không đếm được, và mỗi đường tròn có độ đo $0$.
+Một hệ không ergodic có một phần, với độ đo nằm thực sự giữa $0$ và $1$, mà không quỹ đạo nào rời khỏi. Nếu phần này không ergodic, ta có thể cắt tiếp. Quá trình này có kết thúc không, và nó có kết thúc với các hệ ergodic không? Ánh xạ $(x, y) \mapsto (x, y + x)$ của xuyến cho thấy khó khăn. Nó biến mỗi đường tròn của @fig:edc-opening thành chính nó, và nó ergodic trên hầu mọi đường tròn đó. Nhưng các đường tròn nhiều không đếm được, và mỗi đường tròn có độ đo $0$.
 
 Trong chương này ta xây dựng một độ đo trên mỗi phần từ các kỳ vọng có điều kiện. Mỗi hệ trên một không gian chuẩn là một trung bình của các hệ ergodic, theo một cách duy nhất. Trên mỗi nhân tử, một hệ là một họ các độ đo trên các thớ. Điều này dẫn tới các phép nối trên một nhân tử, và tới một đại số tuyến tính mà các vô hướng là các hàm của nhân tử. Chương 11 chứng minh định lý Furstenberg bằng các công cụ này.
 
