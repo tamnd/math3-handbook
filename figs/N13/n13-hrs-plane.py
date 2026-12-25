@@ -28,8 +28,9 @@ def density(a, b):
 
 assert density(0, 0.5) > 2 * density(1, 1.5) and density(1.8, 2.001) > 1.2 * density(1, 1.5)
 
-ALT = ("Left: a unit circle with the two unit vectors w and w'. With their sum m they form a rhombus. Right: many points in a disc "
-       "of radius 2. They lie on circles around 0 and are closest to each other near the center and near the edge.")
+ALT = ("Left: a unit circle with the two unit vectors omega and omega'. With their sum m they form a rhombus. Right: "
+       "many points in a disc of radius 2. They lie on circles around 0 and are closest to each other near the "
+       "center and near the edge.")
 
 
 @figure("n13-hrs-plane", size=(FULL * 0.95, 2.2), panels=2, share=False, alt=ALT)

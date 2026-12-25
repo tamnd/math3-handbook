@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.21pt" height="169.5pt" viewBox="0 0 324.21 169.5">
 <!-- figure n13-hkk-half-plane from figs/N13/n13-hkk-half-plane.py, function half_plane; fig:hkk-half-plane -->
-<metadata id="m3-figure">{"name": "n13-hkk-half-plane", "source": "figs/N13/n13-hkk-half-plane.py", "function": "half_plane", "labels": ["fig:hkk-half-plane"], "sha256": "0b0858788943c46b583cd1c546dd8b3308e8eeb2f5032b49ee34a34cf38245cf", "alt": "Left: a thin triangle below a point V and its reflection R above V. A dark narrower triangle with the same vertex lies in the lower one, and an arrow u points along the axis. Right: a curve over the positions from -1 to 2. It rises to infinity at 0 and at 1, is above one half between them, and is small but positive at the left of 0."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hkk-half-plane", "source": "figs/N13/n13-hkk-half-plane.py", "function": "half_plane", "labels": ["fig:hkk-half-plane"], "sha256": "fccccb643439211eb6f116e51e215ef805ab528046a596dc1dd3b0c7a3bf9164", "alt": "Left: a thin triangle below a point V and its reflection R above V. A dark narrower triangle with the same vertex lies in the lower one, and an arrow u points along the axis. Right: a curve over the positions from -1 to 2. It rises to infinity at 0 and at 1, is at least one half between them, with this value in the middle, and is small but positive at the left of 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

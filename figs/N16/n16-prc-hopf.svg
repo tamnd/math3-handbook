@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.97pt" height="163.82pt" viewBox="0 0 377.97 163.82">
 <!-- figure n16-prc-hopf from figs/N16/n16-prc-hopf.py, function hopf; fig:prc-hopf -->
-<metadata id="m3-figure">{"name": "n16-prc-hopf", "source": "figs/N16/n16-prc-hopf.py", "function": "hopf", "labels": ["fig:prc-hopf"], "sha256": "ace3161f326f9299d3d35782df5b76bc45156d8667ec9c30b652ee9366ad78e5", "alt": "Two panels with the time across and the place up. Left: the point 0.3 moves up by 1 in each step, and the intervals W, T to the minus 1 of W and T to the minus 2 of W lie below each other. Right: an orbit of x minus 1 over x stays for a while outside the strip from minus 1 to 1 and comes back to it many times."}</metadata>
+<metadata id="m3-figure">{"name": "n16-prc-hopf", "source": "figs/N16/n16-prc-hopf.py", "function": "hopf", "labels": ["fig:prc-hopf"], "sha256": "a7bef5090fdc1f4260bc23bcfbddbca426f4bacdcd3db0d6e0d8905cc05af0b3", "alt": "Two panels with the time across and the place up. Left: the point 0.3 moves up by 1 in each step, and the intervals W, T to the minus 1 of W, T to the minus 2 of W and T to the minus 3 of W lie below each other. Right: an orbit of x minus 1 over x stays for a while outside the strip from minus 1 to 1 and comes back to it many times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -277,10 +277,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="169.864" y="7.412"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="202.903" y="92.505"/>
-<use xlink:href="#glyph-0-8" x="206.605" y="92.505"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="237.25" y="92.505"/>
