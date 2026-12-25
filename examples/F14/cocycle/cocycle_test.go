@@ -129,3 +129,25 @@ func symmetric() Group {
 	}
 	return g
 }
+
+// TestChanged checks the second part of exr:mnct-compute-z4: with one value
+// changed by the factor i, it counts the equations that fail.
+func TestChanged(t *testing.T) {
+	g, w := Cyclic(4), Carry(4, 1)
+	changed := func(a, b, c int) int {
+		if a == 1 && b == 1 && c == 1 {
+			return w(a, b, c) + 1
+		}
+		return w(a, b, c)
+	}
+	fail := 0
+	for x := 0; x < 256; x++ {
+		long, short := Routes(g, changed, x>>6&3, x>>4&3, x>>2&3, x&3)
+		if (long-short)%4 != 0 {
+			fail++
+		}
+	}
+	if fail != 11 {
+		t.Errorf("%d equations fail, want 11", fail)
+	}
+}

@@ -90,6 +90,6 @@ By @cor:mnct-scalars the center of a ring is commutative, which we knew. What is
 
 ::: check chk:mnct-scalars
 1. Where does the proof of @cor:mnct-scalars use Kelly's theorem?
-2. Find two different products on $\{0, 1\}$ that both have the unit $1$. For which elements does @eq:mnct-two-products fail?
+2. Find two different products on $\{0, 1\}$ that both have the unit $1$. Find elements for which @eq:mnct-two-products fails.
 3. Find $\operatorname{End}(I)$ for the functors $\mathsf{Mod}_R \to \mathsf{Mod}_R$ when $R$ is the ring of the $2 \times 2$ matrices over $K$.
 :::
