@@ -391,7 +391,7 @@ volumes:
     budget: 400
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
-    status: planned
+    status: writing
   - code: F15
     title: History of Modern Mathematics
     slug: history-of-modern-mathematics
@@ -596,7 +596,7 @@ volumes:
     shelf: A
     level: graduate
     budget: 450
-    prerequisites: [A9, A10, G7]
+    prerequisites: [A9, A10, G7, F14]
     msc: ["20G", "14L"]
     status: planned
   - code: A12

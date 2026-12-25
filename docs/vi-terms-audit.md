@@ -4469,9 +4469,14 @@ Terms that the plan homes, by chapter:
 | 11 | graphon; homomorphism density; $W$-random graph | graphon; mật độ đồng cấu; đồ thị $W$-ngẫu nhiên |
 | 11 | cut norm; cut distance | chuẩn lát cắt; khoảng cách lát cắt |
 | 11 | Sidorenko property; Sidorenko's conjecture; forcing graph | tính chất Sidorenko; giả thuyết Sidorenko; đồ thị cưỡng bức |
+| 11 | half graph; folded half graph; growing graph; binomial random graph | đồ thị nửa; đồ thị nửa gấp lại; đồ thị lớn dần; đồ thị ngẫu nhiên nhị thức |
+| 11 | submartingale; exchangeable array; infimum; fractional part | martingale dưới; mảng hoán đổi được; cận dưới đúng; phần lẻ |
+| 11 | walk, closed walk; subdivision of the edges; forcing conjecture; divisibility condition | hành trình, hành trình đóng; chia nhỏ các cạnh; giả thuyết cưỡng bức; điều kiện chia hết |
 | 12 | independent set of a hypergraph; maximum codegree | tập độc lập của siêu đồ thị; bậc chung lớn nhất |
 | 12 | container; fingerprint of an independent set; hypergraph container lemma | container; dấu vân tay của tập độc lập; bổ đề container cho siêu đồ thị |
 | 12 | 2-density; random Turán theorem | 2-mật độ; định lý Turán cho đồ thị ngẫu nhiên |
+| 12 | codegree; full set; open vertex; round (of the algorithm) | bậc chung; tập đầy; đỉnh còn mở; vòng |
+| 12 | $t$-near to bipartite; list chromatic number; $k$-term progression | $t$-gần đồ thị hai phía; số màu theo danh sách; cấp số cộng $k$ số hạng |
 
 Words of the running text:
 
@@ -4831,6 +4836,29 @@ Words that need a choice:
 | maximum principle (of N5); circle of integration; entire function | nguyên lý môđun cực đại; đường tròn lấy tích phân; hàm nguyên |
 | Gelfond's auxiliary function; first value that is not zero; gain, cost (of a choice) | hàm phụ trợ của Gelfond; giá trị khác không đầu tiên; cái lợi, cái giá |
 | conjecture on four exponentials; preprint; refereed | giả thuyết bốn hàm mũ; bản thảo; đã qua phản biện |
+| divided derivative $\partial_{jh}$ | đạo hàm chia, with the English in brackets once: đạo hàm riêng chia cho các giai thừa. D5 says đạo hàm Hasse for the same operation on the polynomials of codes |
+| weight (of a variable, of a term); order of the choices | trọng số; thứ tự các lựa chọn |
+| minor; Cauchy-Binet formula; Smith normal form; Gauss's lemma | định thức con; công thức Cauchy-Binet; dạng chuẩn Smith; bổ đề Gauss |
+| kernel lattice; fundamental domain; cross product | dàn các nghiệm; miền cơ bản; tích có hướng |
+| Wronskian; discriminant | định thức Wronski; biệt thức |
+| Thue's polynomial; two solutions exclude each other | đa thức của Thue; hai nghiệm loại trừ lẫn nhau |
+| minimal polynomial over $\mathbb{Z}$; leading coefficient; fraction in lowest terms | đa thức tối tiểu trên $\mathbb{Z}$; hệ số cao nhất; phân số tối giản |
+| asymptote; Newton's method; slice (of a cube) | đường tiệm cận; phương pháp Newton; lát cắt |
+| sup norm; geometric mean; sharp form (of a lemma) | chuẩn sup; trung bình nhân; dạng chặt nhất |
+| Siegel's exponent, Dyson's exponent; Vojta's height conjecture | số mũ của Siegel, số mũ của Dyson; giả thuyết Vojta về độ cao |
+| Roth's lemma; generalized Wronskian; multi-index | bổ đề Roth; định thức Wronski suy rộng; đa chỉ số |
+| counting lemma; share (of the points); exponential moment method; Hoeffding's lemma, Hoeffding's inequality | bổ đề đếm; tỉ lệ; phương pháp mômen mũ; bổ đề Hoeffding, bất đẳng thức Hoeffding |
+| lexicographic order; total (of an order); in each coordinate | thứ tự từ điển; toàn phần; theo từng tọa độ |
+| auxiliary polynomial; integer combination | đa thức phụ trợ; tổ hợp nguyên |
+| term (of a polynomial, of a Taylor expansion); term (of a series) | hạng tử; số hạng |
+| good fractions; balance of the degrees; bracket (of a formula) | phân số tốt; sự cân bằng của các bậc; biểu thức trong ngoặc |
+| derivation (of a field); split (of $P$); loss (of index) | phép lấy đạo hàm; phép tách; phần mất |
+| window (of denominators); law of Gauss and Kuzmin | cửa sổ; luật Gauss-Kuzmin |
+| several places; product formula; absolute height | nhiều chỗ; công thức tích; độ cao tuyệt đối |
+| Ridout's theorem; Lang's theorem; theorem of Davenport and Roth; Schmidt's subspace theorem | định lý Ridout; định lý Lang; định lý Davenport và Roth; định lý không gian con Schmidt |
+| Waring's problem; fractional part | bài toán Waring; phần lẻ |
+| truncated (of the height conjecture); dictionary (of Vojta) | với hàm đếm cắt cụt; từ điển |
+| effective; computable | hữu hiệu; tính được |
 
 Terms that the plan homes, by chapter:
 
@@ -5171,3 +5199,105 @@ Terms that the plan homes, by chapter:
 | 12 | asymptotically efficient estimator | ước lượng hiệu quả tiệm cận |
 
 Volumes named in the front and back matter: Thống kê (P2), Lý thuyết xác suất (P3), Quá trình ngẫu nhiên (P4), Lý thuyết thông tin (P5), Xác suất nhiều chiều (P8), Thống kê nhiều chiều (P15), Suy luận nhân quả (P16), Bayes phi tham số (P17), Suy luận không giả định phân phối (P18).
+
+### 5.42 Monoidal categories (F14)
+
+These words were decided from the plan (docs/plan/80_f14.md) and compared with the registry and with the Vietnamese pages of F6, A6 and A8. They hold for the whole volume. The words of F6 (section 5.6), A2, A3, A6, A8, A9, A10 and G12 stay. When a chapter makes a word a registry concept, the registry term rules.
+
+The Vietnamese literature that was found has đại số Hopf, đối đại số, song đại số, đối môđun, đối đơn vị, lược đồ nhóm, phạm trù monoidal bện and the name định lý cơ bản cho các đối đại số. No Vietnamese text with a word for the braid group was found: nhóm bện is the word of F6 Chapter 10, and it agrees with phạm trù monoidal bện, so it stays. The variant nhóm bím is not used.
+
+These words have no firm source and wait for a native reader (#2560): associahedron, group-like element, antipode, pivotal, integral in a Hopf algebra, tensored and cotensored, profunctor, semisimplification, negligible morphism, fibre functor, moderate growth and super group. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| monoidal product; tensor product | tích monoidal in a general category; tích tensor for vector spaces, modules and representations |
+| strict; strong; lax; oplax (monoidal functor) | ngặt; mạnh; lỏng; đối lỏng. Chặt is not used for strict |
+| associator; left, right unitor | phép kết hợp; phép đơn vị trái, phải, as in F6. Hiệu kết hợp is the associator of an algebra in A10 |
+| coherence; coherent sheaf | tính nhất quán; bó mạch lạc, as in G13 |
+| string diagram; strand; box; wire | biểu đồ dây; sợi; hộp; dây. Dây chuyền and dây nghiệm are chains and root strings in A6 and A9 |
+| diagram (of a category); plane diagram | biểu đồ; biểu đồ trên mặt phẳng |
+| layer; height; interchange move | tầng; độ cao; bước hoán đổi, from luật hoán đổi of F6 |
+| to pull straight; cup; cap; snake equations | kéo thẳng; quai dưới; quai trên; các đẳng thức con rắn. Bổ đề con rắn stays for the lemma of A6 |
+| braiding; symmetry; braid; braid group | phép bện; phép đối xứng; bện; nhóm bện. A wreath product is tích bện in A10, and the text of F14 does not use it |
+| crossing; over, under; hexagon | chỗ giao cắt; trên, dưới; lục giác |
+| dual object; dual space; dual representation | vật đối ngẫu; không gian đối ngẫu; biểu diễn đối ngẫu, as in A8 |
+| left dual, right dual | đối ngẫu trái, đối ngẫu phải; the convention of side is said at the definition, because books differ |
+| rigid; pivotal; spherical | cứng; pivotal, not translated; cầu |
+| trace; dimension; quantum dimension | vết; số chiều; số chiều lượng tử |
+| comultiplication; counit; coproduct of objects | phép đối nhân; đối đơn vị; đối tích. Some Vietnamese texts say đối tích for the comultiplication, and F14 does not |
+| antipode; antipodal | ánh xạ đối cực; xuyên tâm đối, as in G4. The two words never meet |
+| convolution (of linear maps; of functors) | tích chập; tích chập Day |
+| end; coend; wedge, cowedge | mút; đối mút; nêm, đối nêm, as in F6 Chapter 11 |
+| enriched; weighted; tensored; cotensored | làm giàu; có trọng; có tensor; có đối tensor. Trọng is the weight of a representation too, and the two never meet in one chapter |
+| unit object; unit of an adjunction; unit of an algebra | vật đơn vị; đơn vị của phép liên hợp; đơn vị của đại số |
+| scalar; grouplike; primitive | vô hướng; kiểu nhóm; nguyên thủy |
+| Hopf algebra; Hopf module; Hopf map | đại số Hopf; môđun Hopf; ánh xạ Hopf |
+| integral (in a Hopf algebra) | tích phân trong đại số Hopf. The words trong đại số Hopf stay where an integral of analysis is near |
+| representation; to represent a functor; presentation | biểu diễn; biểu diễn một hàm tử; trình bày, section 5.21 |
+| affine; scheme; group scheme | afin; lược đồ; lược đồ nhóm. Affin and affine are not used |
+| faithfully flat; closed subgroup scheme; torsor | phẳng trung thành; lược đồ nhóm con đóng; torsor |
+| super vector space; even, odd; sign rule | siêu không gian vectơ; chẵn, lẻ; quy tắc dấu |
+| Schur functor; Young diagram; hook length | hàm tử Schur; biểu đồ Young; độ dài móc, as in A8 |
+| negligible (morphism) | không đáng kể, the word of C9 for a function. The meanings have no link |
+| idempotent; split; Karoubi envelope | lũy đẳng; chẻ ra; bao Karoubi |
+| characteristic; character | đặc số; đặc trưng |
+| stated without proof; conjecture; open; claimed, not refereed | được phát biểu mà không chứng minh; giả thuyết; mở; được công bố, chưa qua phản biện |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | monoidal natural transformation; oplax monoidal functor; monoidal equivalence | phép biến đổi tự nhiên monoidal; hàm tử monoidal đối lỏng; tương đương monoidal |
+| 1 | linear monoidal category; Eckmann-Hilton argument | phạm trù monoidal tuyến tính; lập luận Eckmann-Hilton |
+| 1 | 3-cocycle of a group; scalar of a monoidal category | 3-đối chu trình của nhóm; vô hướng của phạm trù monoidal |
+| 2 | strict monoidal category; free monoidal category; formal diagram | phạm trù monoidal ngặt; phạm trù monoidal tự do; biểu đồ hình thức |
+| 2 | strictification; associahedron | phép ngặt hóa; đa diện kết hợp (associahedron) |
+| 3 | monoidal signature; string diagram | bộ ký hiệu monoidal; biểu đồ dây |
+| 3 | interchange move; progressive plane graph | bước hoán đổi; đồ thị phẳng tiến |
+| 4 | module over a monoid object; comonoid object; coalgebra | môđun trên một vật vị nhóm; vật đối vị nhóm; đối đại số |
+| 4 | Sweedler notation; convolution of linear maps | ký hiệu Sweedler; tích chập của các ánh xạ tuyến tính |
+| 4 | group-like element; primitive element of a coalgebra | phần tử kiểu nhóm; phần tử nguyên thủy của đối đại số |
+| 4 | bialgebra; Hopf algebra; antipode of a Hopf algebra; Hopf monoid | song đại số; đại số Hopf; ánh xạ đối cực của đại số Hopf; vị nhóm Hopf |
+| 4 | Taft algebra; Frobenius algebra | đại số Taft; đại số Frobenius |
+| 5 | braided monoidal functor; Yang-Baxter equation; bicharacter of an abelian group | hàm tử monoidal bện; phương trình Yang-Baxter; song đặc trưng của nhóm abel |
+| 5 | braid group; braid category; super vector space | nhóm bện; phạm trù các bện; siêu không gian vectơ |
+| 5 | commutative monoid object; Markov category; Drinfeld center | vật vị nhóm giao hoán; phạm trù Markov; tâm Drinfeld |
+| 6 | dual object; rigid category; tensor category | vật đối ngẫu; phạm trù cứng; phạm trù tensor |
+| 6 | compact closed category; invertible object | phạm trù đóng compact; vật khả nghịch |
+| 6 | pivotal category; spherical category | phạm trù pivotal; phạm trù cầu |
+| 6 | categorical trace; categorical dimension; Temperley-Lieb category | vết phạm trù; số chiều phạm trù; phạm trù Temperley-Lieb |
+| 7 | enriched category; enriched functor; enriched natural transformation | phạm trù làm giàu; hàm tử làm giàu; phép biến đổi tự nhiên làm giàu |
+| 7 | change of enrichment; Lawvere metric space | phép đổi phạm trù làm giàu; không gian mêtric Lawvere |
+| 7 | tensored category; cotensored category | phạm trù có tensor; phạm trù có đối tensor |
+| 7 | weighted limit; Cauchy complete category | giới hạn có trọng; phạm trù đầy đủ Cauchy |
+| 8 | co-Yoneda lemma; tensor product of functors | bổ đề đối Yoneda; tích tensor của các hàm tử |
+| 8 | profunctor; Karoubi envelope; Day convolution | profunctor; bao Karoubi; tích chập Day |
+| 9 | comodule; subcoalgebra; fundamental theorem of coalgebras | đối môđun; đối đại số con; định lý cơ bản về đối đại số |
+| 9 | representation ring; Hopf module; integral in a Hopf algebra | vành biểu diễn; môđun Hopf; tích phân trong đại số Hopf |
+| 9 | quasitriangular Hopf algebra; universal R-matrix | đại số Hopf tựa tam giác; R-ma trận phổ dụng |
+| 10 | fibre functor; Tannaka reconstruction; tensor automorphism | hàm tử thớ; phép dựng lại Tannaka; tự đẳng cấu tensor |
+| 11 | affine group scheme; diagonalizable group scheme | lược đồ nhóm afin; lược đồ nhóm chéo hóa được |
+| 11 | neutral Tannakian category; Tannakian category; tensor generator | phạm trù Tannaka trung hòa; phạm trù Tannaka; vật sinh tensor |
+| 12 | Schur functor; moderate growth; affine super group scheme | hàm tử Schur; tăng trưởng vừa phải; siêu lược đồ nhóm afin |
+| 12 | Deligne category; tensor ideal; negligible morphism | phạm trù Deligne; iđêan tensor; cấu xạ không đáng kể |
+| 12 | semisimplification; Verlinde category | phép nửa đơn hóa; phạm trù Verlinde |
+
+Words of the running text:
+
+| English | Vietnamese |
+|---|---|
+| pentagon; triangle; naturality square | ngũ giác; tam giác; hình vuông tự nhiên |
+| bracketing; normal form; rewriting | cách đặt dấu ngoặc; dạng chuẩn; viết lại |
+| full twist; pure braid; permutation of a braid | vòng xoắn đầy đủ; bện thuần; hoán vị của một bện |
+| evaluation; coevaluation; partial trace | phép lấy giá trị; phép đối lấy giá trị; vết riêng phần |
+| hom object; underlying category; self-enrichment | vật hom; phạm trù nền; phép tự làm giàu |
+| coaction; matrix coefficient; regular comodule | đối tác động; hệ số ma trận; đối môđun chính quy |
+| functor of points; algebraic matrix group; pro-algebraic group | hàm tử điểm; nhóm ma trận đại số; nhóm đại số xạ ảnh (pro-algebraic) |
+| length of an object; subquotient; symmetric power; exterior power | độ dài của một vật; thương con; lũy thừa đối xứng; lũy thừa ngoài |
+| fusion category; modular category; quantum group; knot | phạm trù hợp nhất; phạm trù modula; nhóm lượng tử; nút |
+
+Chapter titles: 1 Phạm trù monoidal từ không gian vectơ, tập hợp và hàm tử; 2 Định lý nhất quán của Mac Lane; 3 Biểu đồ dây và vì sao chúng đúng; 4 Vị nhóm, môđun và đại số Hopf trong một phạm trù monoidal; 5 Phạm trù monoidal bện, phạm trù monoidal đối xứng và nhóm bện; 6 Phạm trù đóng, cứng và pivotal; 7 Phạm trù làm giàu; 8 Mút, đối mút, profunctor và tích chập Day; 9 Phạm trù biểu diễn của nhóm và đại số Hopf; 10 Phép dựng lại Tannaka cho nhóm hữu hạn; 11 Phạm trù Tannaka và phép dựng lại các lược đồ nhóm afin; 12 Định lý Deligne về phạm trù tensor trong đặc số không.
+
+Volumes named in the front and back matter: F10 Lý thuyết topos; F25 Phạm trù tensor; A11 Nhóm đại số; A31 Nhóm lượng tử; G12 Nhóm Lie; G18 Tôpô số chiều thấp; X1 Phạm trù bậc cao; X7 Lý thuyết trường tôpô.

@@ -138,7 +138,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [F13](F-foundations.md#f13-proof-theory) | Proof Theory | F3, F5, F7 | 450 |
 | [F14](F-foundations.md#f14-monoidal-categories) | Monoidal Categories | F6, A8 | 400 |
 | [A10](A-algebra.md#a10-homological-algebra) | Homological Algebra | A6, F6 | 450 |
-| [A11](A-algebra.md#a11-algebraic-groups) | Algebraic Groups | A9, A10, G7 | 450 |
+| [A11](A-algebra.md#a11-algebraic-groups) | Algebraic Groups | A9, A10, G7, F14 | 450 |
 | [A13](A-algebra.md#a13-algebraic-k-theory) | Algebraic K-Theory | A7, G10 | 450 |
 | [A14](A-algebra.md#a14-lattices-and-universal-algebra) | Lattices and Universal Algebra | A4, F2, G1 | 400 |
 | [A15](A-algebra.md#a15-finite-group-theory) | Finite Group Theory | A8 | 400 |
