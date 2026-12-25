@@ -1,0 +1,12 @@
+key: kabanetsimpagliazzo2004
+type: article
+authors: [Valentine Kabanets, Russell Impagliazzo]
+title: Derandomizing polynomial identity tests means proving circuit lower bounds
+journal: Computational Complexity
+volume: 13
+number: 1-2
+year: 2004
+pages: 1-46
+doi: 10.1007/s00037-004-0182-6
+open: false
+note: Theorem 4.1 says that three statements cannot all be true: NEXP has small Boolean circuits, the permanent has small arithmetic circuits, and identity testing is easy.
