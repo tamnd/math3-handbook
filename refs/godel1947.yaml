@@ -1,0 +1,12 @@
+key: godel1947
+type: article
+authors: [Kurt Gödel]
+title: What is Cantor's continuum problem?
+journal: The American Mathematical Monthly
+volume: 54
+number: 9
+year: 1947
+pages: 515-525
+doi: 10.2307/2304666
+open: false
+note: Gödel discusses why new axioms of set theory, among them strong axioms of infinity, can decide the continuum hypothesis.
