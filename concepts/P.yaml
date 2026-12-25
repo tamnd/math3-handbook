@@ -4691,3 +4691,57 @@
     vi: []
   home: P5/03-entropy-inequalities/09-shea-beyond
   prerequisites: [entropy-submodularity, conditional-mutual-information]
+- id: asymptotic-equipartition-property
+  term:
+    en: asymptotic equipartition property
+    vi: tính chất phân hoạch đều tiệm cận
+  forms:
+    en: [equipartition property]
+    vi: []
+  home: P5/04-equipartition/02-aepr-theorem
+  prerequisites: [shannon-entropy]
+- id: varentropy
+  term:
+    en: varentropy
+    vi: phương sai thông tin
+  forms:
+    en: []
+    vi: []
+  home: P5/04-equipartition/02-aepr-theorem
+  prerequisites: [shannon-entropy, variance]
+- id: typical-set
+  term:
+    en: typical set
+    vi: tập điển hình
+  forms:
+    en: [typical sets]
+    vi: []
+  home: P5/04-equipartition/03-aepr-typical
+  prerequisites: [shannon-entropy]
+- id: type-class-word
+  term:
+    en: type class of a word
+    vi: lớp kiểu của một từ
+  forms:
+    en: [type class, type classes]
+    vi: [lớp kiểu]
+  home: P5/04-equipartition/05-aepr-types
+  prerequisites: [probability-mass-function]
+- id: entropy-rate
+  term:
+    en: entropy rate
+    vi: tốc độ entropy
+  forms:
+    en: [entropy rates]
+    vi: []
+  home: P5/04-equipartition/06-aepr-rate
+  prerequisites: [shannon-entropy]
+- id: ergodic-source
+  term:
+    en: ergodic source
+    vi: nguồn ergodic
+  forms:
+    en: [ergodic sources]
+    vi: []
+  home: P5/04-equipartition/08-aepr-ergodic
+  prerequisites: [entropy-rate]

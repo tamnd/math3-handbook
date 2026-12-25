@@ -1521,6 +1521,9 @@ symbols:
     concept: complex-conjugate
     volume: S23
     local:
+      - scope: P5/04-equipartition
+        meaning: 'the entropy rate of a stationary source, as \overline H'
+        concept: entropy-rate
       - meaning: the mean of a loop \gamma in a vector space, as \overline{\gamma}
         scope: G9/11-immersions-h-principle
       - meaning: the complement of a graph G, as \overline{G}
@@ -3075,6 +3078,9 @@ symbols:
     concept: graph-vertex
     volume: D1
     local:
+      - scope: P5/04-equipartition
+        meaning: 'the varentropy of the law p, the variance of log 1/p(X), as V(p)'
+        concept: varentropy
       - scope: A4/11-noetherian-rings
         meaning: the zero set of a set S of polynomials, an affine variety, as V(S)
       - scope: G1/12-function-spaces
@@ -3337,6 +3343,9 @@ symbols:
     concept: taylor-polynomial
     volume: N1
     local:
+      - scope: P5/04-equipartition
+        meaning: 'the typical set of words of length n with the distance \varepsilon, as T_\varepsilon^n'
+        concept: typical-set
       - scope: G9/08-cobordism
         meaning: 'the Thom space T_{k,N} of the tautological bundle on the k-planes in the space of dimension N'
       - scope: C3/10-arnoldi-lanczos
@@ -4761,6 +4770,9 @@ symbols:
     concept: torsion-subgroup
     volume: A3
     local:
+      - scope: P5/04-equipartition
+        meaning: 'the type class of P, the words of length n with the type P, as T(P)'
+        concept: type-class-word
       - scope: N12/07-perturbation-theory
         meaning: an analytic family of operators of type (A), as T(beta)
       - scope: G7/05-tangent-spaces-of-varieties
@@ -6074,6 +6086,8 @@ symbols:
     local:
       - scope: P5/03-entropy-inequalities
         meaning: 'the number of free columns of row i at its turn, as N_i(\sigma, \tau)'
+      - scope: P5/04-equipartition
+        meaning: 'the least number of words of length n that have the probability 1 - \delta together, as N_n(\delta)'
       - scope: A5/01-field-extensions
         meaning: the field norm of β, the determinant of multiplication by β
       - scope: A5/08-radicals
@@ -6597,6 +6611,8 @@ symbols:
     meaning: the regularized upper incomplete gamma function Q(a, x) = 1 - P(a, x)
     volume: P2
     local:
+      - scope: P5/04-equipartition
+        meaning: 'the chance that a standard normal variable exceeds t, as Q(t)'
       - scope: P4/04-mixing-first-look
         meaning: 'the flow Q(A, B) of a stationary chain from the set A to the set B in one step'
       - meaning: the quasi-component of a point x of a topological space
@@ -10348,6 +10364,9 @@ symbols:
     concept: volterra-operator
     volume: N7
     local:
+      - scope: P5/04-equipartition
+        meaning: 'the varentropy V(p) of the law p'
+        concept: varentropy
       - scope: P4/03-harmonic-drift
         meaning: a nonnegative function on the states, superharmonic or with a bound on its drift off a set F
       - scope: C8/05-symmetry-noether
@@ -16508,4 +16527,8 @@ symbols:
     volume: P5
   - latex: 'q_v'
     meaning: 'the chance that no neighbour of the vertex v is in the random independent set'
+    volume: P5
+  # P5 Information Theory, Chapter 4
+  - latex: 'Q^{-1}(.)'
+    meaning: 'the number that a standard normal variable exceeds with the chance \delta, as Q^{-1}(\delta)'
     volume: P5
