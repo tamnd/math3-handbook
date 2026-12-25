@@ -1,0 +1,10 @@
+key: nistir8610
+type: report
+authors: [Gorjan Alagic, Maxime Bros, Pierre Ciadoux, Quynh Dang, Thinh Dang, John Kelsey, Jacob Lichtinger, Yi-Kai Liu, Carl Miller, Dustin Moody, Rene Peralta, Ray Perlner, Angela Robinson, Hamilton Silberg, Daniel Smith-Tone, Noah Waller]
+title: Status Report on the Second Round of the Additional Digital Signature Schemes for the NIST Post-Quantum Cryptography Standardization Process
+series: NIST Interagency Report 8610
+publisher: National Institute of Standards and Technology
+year: 2026
+doi: 10.6028/NIST.IR.8610
+open: true
+note: The report of May 2026 that moves nine additional signature schemes to a third round, among them UOV, MAYO, HAWK and SQIsign.

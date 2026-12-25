@@ -1,0 +1,11 @@
+key: nistpqccriteria2026
+type: web
+authors: [National Institute of Standards and Technology]
+last_names: [NIST]
+title: "Post-Quantum Cryptography: Security (Evaluation Criteria)"
+publisher: NIST Computer Security Resource Center
+year: 2026
+url: https://csrc.nist.gov/projects/post-quantum-cryptography/post-quantum-cryptography-standardization/evaluation-criteria/security-(evaluation-criteria)
+accessed: 2026-12-25
+open: true
+note: The five security categories of the call of 2016, from key search on AES-128 to key search on AES-256, with collision search on SHA-256 and SHA-384 between them. The page was last updated on 14 December 2026.

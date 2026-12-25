@@ -1,0 +1,11 @@
+key: nistpqc2022
+type: web
+authors: [National Institute of Standards and Technology]
+last_names: [NIST]
+title: NIST Announces First Four Quantum-Resistant Cryptographic Algorithms
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://www.nist.gov/news-events/news/2022/07/nist-announces-first-four-quantum-resistant-cryptographic-algorithms
+accessed: 2026-12-25
+open: true
+note: The news of 5 July 2022 that chose CRYSTALS-Kyber for encryption and CRYSTALS-Dilithium, Falcon and SPHINCS+ for signatures.
