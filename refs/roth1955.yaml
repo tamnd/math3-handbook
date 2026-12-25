@@ -1,0 +1,11 @@
+key: roth1955
+type: article
+authors: [Klaus F. Roth]
+title: Rational approximations to algebraic numbers
+journal: Mathematika
+volume: 2
+year: 1955
+pages: 1-20
+doi: 10.1112/S0025579300000644
+open: false
+note: Proves that an algebraic irrational number has only finitely many rational approximations with an exponent above 2.

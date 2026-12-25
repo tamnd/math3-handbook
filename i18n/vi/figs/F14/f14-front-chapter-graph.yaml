@@ -1,0 +1,19 @@
+# The labels of figs/F14/f14-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'1 Monoidal': '1 Monoidal'
+'2 Coherence': '2 Nhất quán'
+'3 Pictures': '3 Biểu đồ dây'
+'4 Hopf algebras': '4 Đại số Hopf'
+'5 Braids': '5 Bện'
+'6 Duals': '6 Đối ngẫu'
+'7 Enrichment': '7 Làm giàu'
+'8 Coends': '8 Đối mút'
+'9 Modules': '9 Môđun'
+'10 Finite groups': '10 Nhóm hữu hạn'
+'11 Tannaka': '11 Tannaka'
+'12 Deligne': '12 Deligne'
+alt:
+  f14-front-chapter-graph: "Mười hai ô nhỏ, mỗi ô cho một chương của cuốn sách, có số và tên ngắn của chương, trong bốn khung có nhãn cho bốn phần. Các ô của Chương 10 và 11, hai chương chứng minh cột mốc, được tô nền. Phần I, ở trên cùng bên trái, là một cột với Chương 3, 2 và 1 từ trên xuống dưới. Phần II, ở giữa, là một cột với Chương 4, 5 và 6 từ trên xuống dưới. Phần III, ở dưới cùng, có Chương 7 và 8 cạnh nhau. Phần IV, ở bên phải, là một hình vuông với Chương 9 và 11 ở dưới, Chương 10 và 12 ở trên. Các mũi tên đi lên từ 1 đến 2, từ 2 đến 3, từ 9 đến 10 và từ 11 đến 12. Các mũi tên đi sang phải từ 3 đến 4, từ 6 đến 9 và từ 9 đến 11. Các mũi tên đi xuống từ 4 đến 5, từ 5 đến 6 và từ 1 đến 7. Một mũi tên từ 1 đi xuống giữa các khung của Phần I và Phần II tới 8, và một mũi tên từ 8 đi sang phải phía dưới khung của Phần IV rồi đi lên tới 11."
