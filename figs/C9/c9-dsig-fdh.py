@@ -27,7 +27,7 @@ ALT = ("Five boxes in a row, labelled m_1 to m_5; the third box is shaded. Under
 
 @figure("c9-dsig-fdh", size=(4.6, 2.4), aspect="auto", alt=ALT)
 def fdh(c):
-    c.view(-1.6, 10.6, -1.7, 4.0)
+    c.view(-1.6, 9.8, -1.7, 4.0)
     xs = [2.0 * i for i in range(QN)]
     yb, ya, ys = 3.0, 1.8, 0.8
     c.text((-1.5, yb), "query", pos="right", size="scriptsize", color="muted")
@@ -45,5 +45,5 @@ def fdh(c):
                 color="accent" if on else "ink")
     xj = xs[J - 1] + 0.6
     c.arrow((xj, ys - 0.35), (xj, -0.75), color="accent", width=0.7)
-    c.label((xj, -1.15), r"\text{forgery } \sigma^* \text{ on } m_3: \ (\sigma^*)^e = y", pos="center",
+    c.label((xj, -1.15), r"\text{forgery } \sigma^* \text{ on } m_3 \text{ with } (\sigma^*)^e = y", pos="center",
             size="footnotesize")
