@@ -169,6 +169,9 @@ symbols:
         concept: comass
       - scope: F9/05-forcing-theorem
         meaning: 'the Boolean value of a sentence \varphi of the forcing language, as \lVert \varphi \rVert'
+      - scope: F9/12-forcing-proof-assistant
+        meaning: 'the value of a formula \varphi in a Boolean-valued model, as \lVert \varphi \rVert'
+        concept: boolean-valued-model
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
