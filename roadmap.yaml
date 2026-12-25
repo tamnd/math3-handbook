@@ -1771,7 +1771,7 @@ volumes:
     budget: 400
     prerequisites: [T4, G14]
     msc: ["11G", "14K"]
-    status: writing
+    status: planned
   - code: T11
     title: Automorphic Forms
     slug: automorphic-forms
@@ -1780,7 +1780,7 @@ volumes:
     budget: 500
     prerequisites: [T6, T7, G12, N12, A21]
     msc: ["11F", "22E"]
-    status: writing
+    status: planned
   - code: T12
     title: Galois Representations
     slug: galois-representations
@@ -1825,7 +1825,7 @@ volumes:
     budget: 400
     prerequisites: [T4, T6]
     msc: ["11G", "14H"]
-    status: writing
+    status: planned
   - code: T17
     title: Automorphic L-Functions
     slug: automorphic-l-functions
