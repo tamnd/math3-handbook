@@ -15,3 +15,5 @@
 '10 Control and HJB': '10 Điều khiển và HJB'
 '11 Black-Scholes': '11 Black-Scholes'
 '12 Feynman-Kac': '12 Feynman-Kac'
+alt:
+  p6-front-chapter-graph: "Mười hai khung nhỏ, mỗi khung cho một chương của cuốn sách, với số và tên ngắn của chương, trong bốn khung lớn có nhãn cho bốn phần. Khung của các Chương 1, 2, 3, 5 và 12, các chương dẫn tới cột mốc, được tô nền. Phần I, ở bên trái, là một cột với các Chương 1, 2, 3 và 4 từ trên xuống dưới, và một mũi tên từ mỗi chương tới chương kế tiếp. Phần II, ở phía dưới của cột thứ hai, có Chương 6 ở trên Chương 5, với một mũi tên đi lên từ 5 tới 6. Phần III, ở phía trên của cột thứ ba, có các Chương 8, 9 và 7 từ trên xuống dưới. Phần IV, ở bên phải, có các Chương 11, 12 và 10 từ trên xuống dưới. Các mũi tên đi sang phải dọc theo hàng dưới cùng từ 4 tới 5 và từ 5 tới 10. Một mũi tên đi từ 3 lên trên và sang phải tới 8. Từ 6, các mũi tên đi sang phải tới 7, đi lên và sang phải tới 9, và đi xuống và sang phải, bên dưới 7, tới 12. Các mũi tên đi từ 7 và từ 8 tới 11."
