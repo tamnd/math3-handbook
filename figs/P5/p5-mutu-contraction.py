@@ -20,9 +20,9 @@ GRID = np.concatenate([[0], np.geomspace(1e-4, 0.05, 60), np.linspace(0.055, 0.5
 assert np.allclose([factor(0.1), info(0.1)], [0.64, 0.531], atol=5e-4)
 assert all(info(p) <= factor(p) + 1e-12 for p in GRID)
 
-ALT = ("Two decreasing curves for p from 0 to 0.5. Both start at the height 1 and end at the height 0. The curve for the "
-       "factor is above the curve for the information. At p = 0.1 a dashed vertical line meets the curves at the heights "
-       "0.640 and 0.531.")
+ALT = ("Two decreasing curves for p from 0 to 0.5. Both start at the height 1 and end at the height 0. The curve "
+       "for the factor is above the curve for the information. At p = 0.1 a dashed vertical line meets the curves "
+       "at the heights 0.640 and 0.531.")
 
 
 @figure("p5-mutu-contraction", size=(FULL, 2.3), aspect="auto", alt=ALT)

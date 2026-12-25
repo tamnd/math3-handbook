@@ -23,9 +23,10 @@ INFO = float((TABLE * np.log2(TABLE / np.outer(TABLE.sum(axis=1), TABLE.sum(axis
 assert np.allclose([PAIR, X, Y, Y_X, X_Y, INFO], [2.366, 1, 1.581, 1.366, 0.785, 0.215], atol=6e-4)
 assert np.allclose([X + Y - PAIR, X - X_Y, Y - Y_X], INFO)
 
-ALT = ("Three rows of bars with the same total length 2.366. The first row is one bar for H(X, Y). The second row is H(X) "
-       "with the length 1 and then H(Y | X). The third row is H(X | Y) with the length 0.785 and then H(Y). Two dashed "
-       "lines at 0.785 and 1 mark the part where the bars for H(X) and H(Y) lie over each other. It is I(X; Y).")
+ALT = ("Three rows of bars with the same total length 2.366. The first row is one bar for H(X, Y). The second row "
+       "is H(X) with the length 1 and then H(Y | X). The third row is H(X | Y) with the length 0.785 and then "
+       "H(Y). Two dashed lines at 0.785 and 1 mark the part where the bars for H(X) and H(Y) lie over each other. "
+       "It is I(X; Y).")
 
 
 @figure("p5-mutu-bars", size=(FULL, 2.2), aspect="auto", alt=ALT)
@@ -34,10 +35,10 @@ def bars(c):
         c.polygon([(x0, row), (x1, row), (x1, row + 0.7), (x0, row + 0.7)], fill=fill, color="ink", width=0.7)
         c.label(((x0 + x1) / 2, row + 0.35), text, pos="center", size="footnotesize")
 
-    bar(0, PAIR, 3, "H(X, Y) = 2.366", "FFFFFF")
+    bar(0, PAIR, 3, "H(X, Y) = 2.366", "white")
     bar(0, X, 2, "H(X) = 1", tint("accent", 0.75))
-    bar(X, PAIR, 2, "H(Y \\mid X) = 1.366", "FFFFFF")
-    bar(0, X_Y, 1, "H(X \\mid Y) = 0.785", "FFFFFF")
+    bar(X, PAIR, 2, "H(Y \\mid X) = 1.366", "white")
+    bar(0, X_Y, 1, "H(X \\mid Y) = 0.785", "white")
     bar(X_Y, PAIR, 1, "H(Y) = 1.581", tint("accent", 0.75))
     c.polygon([(X_Y, 0.3), (X, 0.3), (X, 0.7), (X_Y, 0.7)], fill="accent", color="accent", width=0.7)
     for x in (X_Y, X):

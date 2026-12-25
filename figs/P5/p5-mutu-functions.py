@@ -41,9 +41,9 @@ parity = tuple(sum(w) % 2 for w in WORDS)
 assert np.allclose([ALL[majority], ALL[product], ALL[parity]], [0.4572, 0.3975, 0.1984], atol=6e-5)
 DOTS = sorted({(sum(f), round(max(v, 0.0), 9)) for f, v in ALL.items()})
 
-ALT = ("Dots over the numbers 0 to 8. At 0 and 8 there is one dot at the height 0. The highest dot is at 4, on the dashed "
-       "line at 0.531. Under it at 4 are more dots, the highest at 0.457 for the majority and the lowest at 0.198 for the "
-       "parity. A line at 0.64 is above all dots.")
+ALT = ("Dots over the numbers 0 to 8. At 0 and 8 there is one dot at the height 0. The highest dot is at 4, on "
+       "the dashed line at 0.531. Under it at 4 are more dots, the highest at 0.457 for the majority and the "
+       "lowest at 0.198 for the parity. A line at 0.64 is above all dots.")
 
 
 @figure("p5-mutu-functions", size=(FULL, 2.4), aspect="auto", alt=ALT)
@@ -57,6 +57,6 @@ def functions(c):
         c.point((x, y), color="accent", r=1.9)
     c.label((8.2, BOUND), "(1 - 2p)^2 = 0.64", pos="above", size="footnotesize")
     c.label((8.2, BIT), "1 - h(p) = 0.531", pos="below", size="footnotesize")
-    c.label((4, ALL[majority]), "\\text{majority}", pos="right", size="footnotesize", gap=5)
+    c.label((4.02, 0.492), "\\text{majority}", pos="right", size="footnotesize", gap=3)
     c.label((4, ALL[parity]), "\\text{parity}", pos="right", size="footnotesize", gap=5)
     c.label((4, BIT), "x_i", pos="above", size="footnotesize", gap=4)

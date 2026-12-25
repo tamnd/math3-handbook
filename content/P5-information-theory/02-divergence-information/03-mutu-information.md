@@ -25,7 +25,7 @@ All terms of @eq:mutu-information with $P_{XY}(x, y) > 0$ are finite. Write the 
 For @eq:mutu-mean-divergence use @prop:mutu-divergence-chain. The first marginals of $P_{XY}$ and of the product are both $P_X$, so their divergence is $0$. The conditional laws of $y$ given $x$ are $W_x$ and $P_Y$.
 :::
 
-So $I(X; Y)$ is the number of bits by which $Y$ makes $X$ less uncertain, on average, and also the other way round. It follows that $I(X; Y) \le \min(H(X), H(Y))$. For $Y = X$ we get $I(X; X) = H(X)$. @fig:mutu-bars shows how the four quantities fit together.
+So $I(X; Y)$ is the number of bits by which $Y$ makes $X$ less uncertain, on average, and also the other way round. It follows that $I(X; Y) \le \min(H(X), H(Y))$. For $Y = X$ we get $I(X; X) = H(X)$. @fig:mutu-bars shows how these quantities fit together.
 
 ::: figure fig:mutu-bars {fig=p5-mutu-bars width=1.0}
 The quantities of the table in @ex:mutu-table as bars on one scale. The bar for $H(X, Y) = 2.366$ is covered by $H(X) = 1$ and $H(Y \mid X) = 1.366$, and also by $H(X \mid Y) = 0.785$ and $H(Y) = 1.581$. The information $I(X; Y) = 0.215$ is the overlap of the bars for $H(X)$ and $H(Y)$.

@@ -30,9 +30,9 @@ assert np.isclose(quotient(0), 2 * np.log(2)) and np.isclose(quotient(0), 1.386,
 assert np.isclose(quotient(0.501), 1, atol=1e-4)
 assert all(1 - 1e-9 <= quotient(a) <= 1.3863 for a in GRID)
 
-ALT = ("Left: two curves shaped like a valley that touch at a = 0.5 with the height 0. The divergence reaches 1 at both "
-       "ends, and the dashed parabola below it reaches 0.72. Right: the quotient is 1 at a = 0.5 and rises on both sides "
-       "to 1.386 at the ends.")
+ALT = ("Left: two curves shaped like a valley that touch at a = 0.5 with the height 0. The divergence reaches 1 "
+       "at both ends, and the dashed parabola below it reaches 0.72. Right: the quotient is 1 at a = 0.5 and "
+       "rises on both sides to 1.386 at the ends.")
 
 
 @figure("p5-mutu-pinsker", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)

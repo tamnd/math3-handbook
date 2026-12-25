@@ -33,8 +33,9 @@ SUM = both({(x, y, (x + y) % 2): 0.25 for x, y in itertools.product((0, 1), repe
 EQUAL = both({(x, x, x): 0.5 for x in (0, 1)})
 assert np.allclose(SUM, (0, 1)) and np.allclose(EQUAL, (1, 0))
 
-ALT = ("Two panels, each with a place for I(X; Y) and a place for I(X; Y | Z). Left: the first place has the height 0 and "
-       "the second a bar of height 1. Right: the first place has a bar of height 1 and the second the height 0.")
+ALT = ("Two panels, each with a place for I(X; Y) and a place for I(X; Y | Z). Left: the first place has the "
+       "height 0 and the second a bar of height 1. Right: the first place has a bar of height 1 and the second "
+       "the height 0.")
 
 
 @figure("p5-mutu-xor", size=(FULL, 1.75), panels=2, aspect="auto", alt=ALT)

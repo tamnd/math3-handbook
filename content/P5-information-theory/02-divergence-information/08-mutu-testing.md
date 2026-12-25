@@ -8,7 +8,7 @@ A test is a set $A \subseteq \mathcal{X}^n$. For a word in $A$ we say "$p$", and
 $$ \beta_n(\varepsilon) = \min \{ q^n(A) : A \subseteq \mathcal{X}^n, \ p^n(A) \ge 1 - \varepsilon \} $$ {#eq:mutu-beta}
 be the least error under $q$ when the error under $p$ is at most $\varepsilon$.
 
-Which words belong into $A$? Those that are much more likely under $p$ than under $q$. So the important number of a word is
+Which words belong in $A$? Those that are much more likely under $p$ than under $q$. So the important number of a word is
 $$ \ell(x^n) = \log \frac{p^n(x^n)}{q^n(x^n)} = \sum_{i=1}^n \log \frac{p(x_i)}{q(x_i)} . $$ {#eq:mutu-log-ratio}
 Under $p$ it is a sum of $n$ independent terms with the mean $D(p \,\Vert\, q)$. So under $p$ we expect $\ell(x^n)$ near $n D(p \,\Vert\, q)$, and such a word is about $2^{n D(p \,\Vert\, q)}$ times less likely under $q$. This is all of the proof, apart from the bounds for "near".
 

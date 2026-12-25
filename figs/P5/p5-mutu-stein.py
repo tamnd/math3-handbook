@@ -35,14 +35,15 @@ def steps(n, a):
 MEAN_P, MEAN_Q = 0.5 * DOWN + 0.5 * UP, 0.6 * DOWN + 0.4 * UP
 assert np.allclose([MEAN_P, MEAN_Q], [0.0294, -0.0290], atol=6e-5)
 for n in (20, 200):
-    assert np.isclose(np.dot(values(n), binomial(n, 0.5)), MEAN_P) and np.isclose(np.dot(values(n), binomial(n, 0.6)), MEAN_Q)
+    assert np.isclose(np.dot(values(n), binomial(n, 0.5)), MEAN_P)
+    assert np.isclose(np.dot(values(n), binomial(n, 0.6)), MEAN_Q)
 OVERLAP = [sum(map(min, binomial(n, 0.5), binomial(n, 0.6))) for n in (20, 200)]
 assert np.allclose(OVERLAP, [0.65, 0.16], atol=0.01)
 
-ALT = ("Two panels, each with two laws drawn as steps in the shape of a hill. The law under q is a little to the left of 0, "
-       "and the law under p is a little to the right. Dashed vertical lines mark the means -0.029 and 0.029. Left: for "
-       "n = 20 the hills are wide and lie over each other for the most part. Right: for n = 200 they are narrow, and only "
-       "their sides lie over each other.")
+ALT = ("Two panels, each with two laws drawn as steps in the shape of a hill. The law under q is a little to the "
+       "left of 0, and the law under p is a little to the right. Dashed vertical lines mark the means -0.029 and "
+       "0.029. Left: for n = 20 the hills are wide and lie over each other for the most part. Right: for n = 200 "
+       "they are narrow, and only their sides lie over each other.")
 
 
 @figure("p5-mutu-stein", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
