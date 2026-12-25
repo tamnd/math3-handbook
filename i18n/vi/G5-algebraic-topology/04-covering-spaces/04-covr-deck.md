@@ -1,7 +1,7 @@
 ---
 title: "Phép biến đổi phủ và tác động nhóm"
 source: content/G5-algebraic-topology/04-covering-spaces/04-covr-deck.md
-source_hash: "10e27737"
+source_hash: "5beb9aa2"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Một tác động tự do của một nhóm hữu hạn $G$ lên một không g
 Cho $y \in Y$ và cho $G = \{ g_1, \dots, g_k \}$. Các điểm $g_1 y, \dots, g_k y$ đôi một khác nhau, vì tác động là tự do. Vì $Y$ là Hausdorff, có các tập mở đôi một rời nhau $W_i$ với $g_i y \in W_i$: tách từng cặp, và lấy $W_i$ là giao của $k - 1$ tập quanh $g_i y$. Đặt $V = g_1^{-1} W_1 \cap \dots \cap g_k^{-1} W_k$. Nó là một lân cận mở của $y$, và $g_i V \subseteq W_i$, nên các tập $g_i V$ đôi một rời nhau.
 :::
 
-::: theorem thm:covr-orbit (Không gian quỹ đạo của các tác động phủ) {lean="none: thư viện này có ánh xạ phủ của phần 1 và phần 3, nhưng không có nhóm biến đổi phủ và phần 2"}
+::: theorem thm:covr-orbit (Không gian quỹ đạo của các tác động phủ) {lean="none: thư viện này có ánh xạ phủ của phần 1 và phần 3, nhưng không có tính chuẩn tắc và nhóm biến đổi phủ của phần 1, và không có phần 2"}
 Cho một nhóm $G$ tác động lên một không gian $Y$ bằng một tác động phủ, và cho $q \colon Y \to Y / G$ là ánh xạ thương.
 
 1. Ánh xạ $q$ là một ánh xạ phủ. Nếu $Y$ liên thông đường, nó là một ánh xạ phủ chuẩn tắc, và nhóm biến đổi phủ của nó là $G$.

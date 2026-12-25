@@ -67,7 +67,7 @@ A free action of a finite group $G$ on a Hausdorff space $Y$ is a covering space
 Let $y \in Y$ and let $G = \{ g_1, \dots, g_k \}$. The points $g_1 y, \dots, g_k y$ are distinct, since the action is free. Since $Y$ is Hausdorff, there are pairwise disjoint open sets $W_i$ with $g_i y \in W_i$: separate each pair, and take for $W_i$ the intersection of the $k - 1$ sets round $g_i y$. Let $V = g_1^{-1} W_1 \cap \dots \cap g_k^{-1} W_k$. It is an open neighbourhood of $y$, and $g_i V \subseteq W_i$, so the sets $g_i V$ are pairwise disjoint.
 :::
 
-::: theorem thm:covr-orbit (Orbit spaces of covering space actions) {lean="none: this library has the covering map of part 1 and part 3, but not the deck group and part 2"}
+::: theorem thm:covr-orbit (Orbit spaces of covering space actions) {lean="none: this library has the covering map of part 1 and part 3, but not the normality and the deck group of part 1, and not part 2"}
 Let a group $G$ act on a space $Y$ by a covering space action, and let $q \colon Y \to Y / G$ be the quotient map.
 
 1. The map $q$ is a covering map. If $Y$ is path-connected, it is a normal covering map, and its deck group is $G$.
