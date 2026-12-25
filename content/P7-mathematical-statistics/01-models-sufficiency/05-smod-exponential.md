@@ -27,7 +27,7 @@ By @thm:smod-factorization $T$ is sufficient. All $P_\eta$ have the same null se
 
 ## The natural parameter space is convex
 
-::: proposition prop:smod-natural-space (Convexity) {lean="none: Mathlib has ProbabilityTheory.convexOn_cgf only for one real parameter"}
+::: proposition prop:smod-natural-space (Convexity) {lean="none: Mathlib has ProbabilityTheory.convex_integrableExpSet only for one real parameter"}
 The set $\Xi$ and the function $A$ on it are convex. Let $\eta \ne \eta'$ be in $\Xi$ and $0 < s < 1$. Then $A(s \eta + (1 - s) \eta') = s A(\eta) + (1 - s) A(\eta')$ holds if and only if $\langle \eta - \eta', T \rangle$ is almost surely constant, and this holds if and only if $P_\eta = P_{\eta'}$.
 :::
 

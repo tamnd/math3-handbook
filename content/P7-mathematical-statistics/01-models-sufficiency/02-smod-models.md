@@ -27,7 +27,7 @@ For each real $\theta$ let $X = \theta + \varepsilon$, where $\varepsilon$ is $0
 The measure $\mu$ comes from outside the model, and it can be too large. There is a measure that is made from the model itself. @fig:smod-null-sets shows the idea.
 
 ::: figure fig:smod-null-sets {fig=p7-smod-null-sets width=0.95 panels=2}
-The uniform laws on $(\theta - \frac12, \theta + \frac12)$ for $0 \le \theta \le 4$. (a) Each horizontal segment is the support of the law with the parameter $\theta$. The five thick segments, for $\theta = 0, 1, 2, 3, 4$, cover the same part of the line as all segments together, up to six end points. (b) The density of the mixture of these five laws with equal weights. A set that is null for the mixture is null for every law of the model.
+The uniform laws on $(\theta - \frac12, \theta + \frac12)$ for $0 \le \theta \le 4$. (a) Each horizontal segment is the support of the law with the parameter $\theta$. The five thick segments, for $\theta = 0, 1, 2, 3, 4$, cover the same part of the line as all segments together, up to four end points. (b) The density of the mixture of these five laws with equal weights. A set that is null for the mixture is null for every law of the model.
 :::
 
 ::: lemma lem:smod-halmos-savage (Halmos-Savage) {lean="none: Mathlib has no dominated families of laws"}
