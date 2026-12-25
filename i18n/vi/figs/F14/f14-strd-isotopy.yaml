@@ -1,0 +1,6 @@
+# The labels of figs/F14/f14-strd-isotopy.py in Vietnamese.
+'before': 'trước'
+'after': 'sau'
+'not progressive': 'không tiến'
+alt:
+  f14-strd-isotopy: "Ba hình. Trong hình thứ nhất, hộp f, có một sợi ở trên và hai sợi ở dưới, đứng cao hơn hộp g ở bên phải nó, có hai sợi ở trên và một sợi ở dưới. Trong hình thứ hai, cũng các sợi đó uốn cong, và g đứng cao hơn f. Trong cả hai hình, mọi sợi đi xuống. Trong hình thứ ba, một sợi đi xuống, quay lên, rồi lại đi xuống."

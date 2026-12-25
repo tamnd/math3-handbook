@@ -1,0 +1,5 @@
+# The labels of figs/F14/f14-strd-tensor.py in Vietnamese.
+'first the layers of d, then those of e': 'các tầng của d trước, rồi các tầng của e'
+'first the layers of e, then those of d': 'các tầng của e trước, rồi các tầng của d'
+alt:
+  f14-strd-tensor: "Một lưới có bốn cột và ba hàng điểm. Điểm ở cột i và hàng j là từ p_i q_j. Các mũi tên sang phải là các tầng của d, và các mũi tên xuống là các tầng của e. Đường đi phía trên đi sang phải dọc theo hàng trên cùng rồi đi xuống theo cột cuối cùng. Đường đi phía dưới, nét đứt, đi xuống theo cột thứ nhất rồi đi sang phải dọc theo hàng cuối cùng. Giữa chúng có sáu hình vuông."
