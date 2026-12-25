@@ -1,0 +1,12 @@
+key: hastad1988
+type: article
+authors: [Johan Håstad]
+title: "Solving simultaneous modular equations of low degree"
+journal: SIAM Journal on Computing
+volume: 17
+number: 2
+year: 1988
+pages: 336-341
+doi: 10.1137/0217019
+open: false
+note: Recovers a message that is sent, in related forms, to several users with small public exponents. The simple case with one message and e = 3 uses only the Chinese remainder theorem.

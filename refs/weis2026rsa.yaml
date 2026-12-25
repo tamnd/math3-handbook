@@ -1,0 +1,10 @@
+key: weis2026rsa
+type: web
+authors: [Stephen A. Weis]
+title: Factoring RSA-896
+publisher: saweis.net
+year: 2026
+url: https://saweis.net/posts/rsa-896.html
+accessed: 2026-12-25
+open: true
+note: Blog post of September 2026. Reports the factorization of RSA-896, a number of 270 digits and 896 bits, on 19 September 2026, with a general number field sieve from CADO-NFS moved to GPUs. The published factors were checked by multiplication for this book. Not refereed.

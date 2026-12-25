@@ -1,0 +1,12 @@
+key: bleichenbacher1998
+type: inproceedings
+authors: [Daniel Bleichenbacher]
+title: "Chosen ciphertext attacks against protocols based on the RSA encryption standard PKCS #1"
+booktitle: Advances in Cryptology, CRYPTO '98
+series: Lecture Notes in Computer Science 1462
+publisher: Springer
+year: 1998
+pages: 1-12
+doi: 10.1007/BFb0055716
+open: false
+note: The adaptive attack that recovers an RSA plaintext from answers to the question whether a ciphertext has the padding of PKCS #1 version 1.5. Steps 1 to 4 and the analysis of the number of queries.

@@ -1,0 +1,12 @@
+key: boudot2022
+type: article
+authors: [Fabrice Boudot, Pierrick Gaudry, Aurore Guillevic, Nadia Heninger, Emmanuel Thomé, Paul Zimmermann]
+title: "The state of the art in integer factoring and breaking public-key cryptography"
+journal: IEEE Security and Privacy
+volume: 20
+number: 2
+year: 2022
+pages: 80-86
+doi: 10.1109/MSEC.2022.3141918
+open: false
+note: A survey of the number field sieve and of the factoring and discrete logarithm records up to RSA-250, with estimates of their cost.

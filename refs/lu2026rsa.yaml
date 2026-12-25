@@ -1,0 +1,10 @@
+key: lu2026rsa
+type: web
+authors: [Eric Lu]
+title: Factoring RSA-260
+publisher: Cognition
+year: 2026
+url: https://cognition.com/blog/factoring-rsa-260
+accessed: 2026-12-25
+open: true
+note: Blog post of 9 September 2026. Reports the factorization of RSA-260, a number of 862 bits, with a general number field sieve on GPUs based on a modified CADO-NFS, finished on 3 September 2026 after about 4900 GPU-days. The published factors were checked by multiplication for this book. Not refereed.

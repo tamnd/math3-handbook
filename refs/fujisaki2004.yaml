@@ -1,0 +1,12 @@
+key: fujisaki2004
+type: article
+authors: [Eiichiro Fujisaki, Tatsuaki Okamoto, David Pointcheval, Jacques Stern]
+title: "RSA-OAEP is secure under the RSA assumption"
+journal: Journal of Cryptology
+volume: 17
+number: 2
+year: 2004
+pages: 81-104
+doi: 10.1007/s00145-002-0204-y
+open: false
+note: Proves that RSA with OAEP is secure under chosen ciphertexts in the random oracle model when the RSA problem is hard. The reduction is not tight.

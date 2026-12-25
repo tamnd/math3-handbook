@@ -1,0 +1,12 @@
+key: wiener1990
+type: article
+authors: [Michael J. Wiener]
+title: "Cryptanalysis of short RSA secret exponents"
+journal: IEEE Transactions on Information Theory
+volume: 36
+number: 3
+year: 1990
+pages: 553-558
+doi: 10.1109/18.54902
+open: false
+note: Shows with continued fractions that a secret exponent below about a quarter power of the modulus is found from the public key.

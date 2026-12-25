@@ -1,0 +1,12 @@
+key: shoup2002
+type: article
+authors: [Victor Shoup]
+title: "OAEP reconsidered"
+journal: Journal of Cryptology
+volume: 15
+number: 4
+year: 2002
+pages: 223-249
+doi: 10.1007/s00145-002-0133-9
+open: false
+note: Shows that the proof of security for OAEP in its first paper does not hold in general, and gives a repaired proof for RSA with e = 3.
