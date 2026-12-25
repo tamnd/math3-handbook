@@ -4940,6 +4940,8 @@ Words that need a choice:
 | local martingale; strict local martingale; localizing sequence | martingale địa phương; martingale địa phương ngặt; dãy địa phương hóa |
 | process of finite variation; quadratic variation process | quá trình có biến phân hữu hạn; quá trình biến phân bậc hai |
 | covariation (of two martingales) | biến phân bậc hai chéo. Hiệp biến is covariant in G4 and is not used here |
+| bracket (of a martingale); mesh (of a partition) | móc, as in móc Poisson; the title and the definition say quá trình biến phân bậc hai; đường kính (của phân hoạch), as in the registry |
+| compensated Poisson process; compensator | quá trình Poisson bù; quá trình bù |
 | progressive (process); elementary process | (quá trình) đo được lũy tiến; quá trình sơ cấp |
 | Itô integral; Itô isometry; Itô's formula; Itô product rule | tích phân Itô; phép đẳng cự Itô; công thức Itô, as in the P4 table of this audit; quy tắc tích Itô. The name keeps its circumflex: Itô |
 | Stratonovich integral; Wiener integral | tích phân Stratonovich; tích phân Wiener |
