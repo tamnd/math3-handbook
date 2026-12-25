@@ -1,0 +1,12 @@
+key: micciancioregev2007
+type: article
+authors: [Daniele Micciancio, Oded Regev]
+title: Worst-case to average-case reductions based on Gaussian measures
+journal: SIAM Journal on Computing
+volume: 37
+number: 1
+year: 2007
+pages: 267-302
+doi: 10.1137/S0097539705447360
+open: false
+note: Defines the smoothing parameter of a lattice, bounds it by the successive minima, and uses Gaussian measures to give a sharper reduction from worst-case lattice problems to short integer solutions.
