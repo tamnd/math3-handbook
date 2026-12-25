@@ -63,7 +63,7 @@ Two more faults follow from the same algebra.
 - Few messages. If the message is one of a small known set, such as "yes" and "no", the adversary encrypts each candidate and compares. This is part 1 of @prop:rsac-textbook-fails in daily use.
 - Shared moduli. If two users share $N$ and one of them knows his own $d$, he finds the factors by @thm:rsac-factor-from-d. And if one message goes to both under coprime exponents $e_1$ and $e_2$, anyone recovers it without any secret key (@exr:rsac-common-modulus).
 
-Håstad extended the attack on three users to messages that are not equal but related, such as $m$ with a different header for each user [@hastad1988]. Then the moduli fix a polynomial equation in $m$, and lattice methods find its small root. @sec:rsac-small-exponents states the tool, and Chapter 10 proves it.
+Håstad extended the attack on three users to messages that are not equal but related, such as $m$ with a different header for each user [@hastad1988]. Then the moduli fix a polynomial equation in $m$, and lattice methods find its small root. @sec:rsac-small-exponents states the tool.
 
 The cure for all of these faults is the same. The sender adds random bits to the message before the power, with a format that the receiver checks. @sec:rsac-padding shows that the format must be designed with care, and that a proof in the random oracle model is the standard.
 
