@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp đơn hình"
 source: content/C4-optimization/05-linear-programming/03-lpsx-simplex.md
-source_hash: "6fec4bb2"
+source_hash: "4375f9d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \bar c_j = c_j - \langle y, A_j \rangle = c_j - \langle c_B, A_B^{-1} A_j \ra
 Các số $y_i$ là các nhân tử đơn hình của $B$.
 :::
 
+::: lean def:lpsx-reduced-cost
+:::
+
 Chi phí rút gọn của các cột cơ sở bằng $0$, vì $\langle y, A_{B(i)} \rangle = (A_B^{\mathsf T} y)_i = c_{B(i)}$.
 
 ::: proposition prop:lpsx-cost-identity (Chi phí theo các biến phi cơ sở)
@@ -29,12 +32,18 @@ $$ \langle c, x' \rangle = \langle c, x \rangle + \sum_{j \in N} \bar c_j x'_j .
 Vì $\bar c = c - A^{\mathsf T} y$ và $\bar c_B = 0$, ta có $\langle c, x' \rangle - \langle y, Ax' \rangle = \langle \bar c, x' \rangle = \sum_{j \in N} \bar c_j x'_j$. Ngoài ra $\langle y, Ax' \rangle = \langle y, b \rangle = \langle y, A_B x_B \rangle = \langle A_B^{\mathsf T} y, x_B \rangle = \langle c_B, x_B \rangle = \langle c, x \rangle$.
 :::
 
+::: lean prop:lpsx-cost-identity
+:::
+
 ::: proposition prop:lpsx-optimality-test (Phép thử tối ưu)
 Nếu $x$ là nghiệm cơ sở chấp nhận được của $B$ và $\bar c_j \ge 0$ với mọi $j$, thì $x$ là tối ưu.
 :::
 
 ::: proof
 Với $x' \in P$ mọi $x'_j \ge 0$, nên mỗi số hạng của tổng trong @eq:lpsx-cost-identity đều $\ge 0$, và $\langle c, x' \rangle \ge \langle c, x \rangle$.
+:::
+
+::: lean prop:lpsx-optimality-test
 :::
 
 Nếu có $\bar c_s < 0$, thì @eq:lpsx-cost-identity cho thấy chi phí giảm khi $x_s$ tăng từ $0$ và các biến phi cơ sở khác giữ nguyên ở $0$. Cho $d = A_B^{-1} A_s$. Các điểm với $x'_s = \theta$ và $x'_j = 0$ với các $j \in N$ khác là
@@ -61,6 +70,9 @@ Cho $B$ là một cơ sở chấp nhận được, cho $\bar c_s < 0$, và cho $
 Với $d \le 0$ và $\theta \ge 0$, $x_B - \theta d \ge x_B \ge 0$, và chi phí $\langle c, x \rangle + \theta \bar c_s$ dần tới $-\infty$.
 :::
 
+::: lean prop:lpsx-unbounded
+:::
+
 Tia trong chứng minh là một chứng chỉ của tính không bị chặn: nó là một hướng $z$ với $Az = 0$, $z \ge 0$ và $\langle c, z \rangle < 0$.
 
 ## Bảng đơn hình
@@ -71,6 +83,9 @@ Tia trong chứng minh là một chứng chỉ của tính không bị chặn: n
 **Bảng đơn hình** của một cơ sở chấp nhận được $B$ là mảng cỡ $(m + 1) \times (n + 1)$
 $$ \begin{array}{c|c} A_B^{-1} A & A_B^{-1} b \\ \hline \bar c^{\mathsf T} & -\langle c_B, x_B \rangle \end{array} $$
 Hàng $i$ của phần trên thuộc về biến cơ sở $x_{B(i)}$, và thành phần cuối của nó là giá trị của $x_{B(i)}$. Hàng dưới cùng chứa các chi phí rút gọn và, ở vị trí cuối, số đối của chi phí của $x$.
+:::
+
+::: lean def:lpsx-tableau
 :::
 
 Cột $j$ của phần trên là $A_B^{-1} A_j$, nên cột $s$ là vectơ $d$ của phép thử tỉ số, và các cột cơ sở tạo thành một ma trận đơn vị. Một phép xoay tại phần tử $(r, s)$ là một bước của phép khử Gauss-Jordan. Nó chia hàng $r$ cho $d_r$ và trừ các bội của hàng đó khỏi các hàng khác, kể cả hàng dưới cùng, để làm cho các phần tử khác của cột $s$ bằng không.

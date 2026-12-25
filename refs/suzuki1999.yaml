@@ -1,0 +1,12 @@
+key: suzuki1999
+type: article
+authors: [Akira Suzuki]
+title: No elementary embedding from V into V is definable from parameters
+journal: Journal of Symbolic Logic
+volume: 64
+number: 4
+year: 1999
+pages: 1591-1594
+doi: 10.2307/2586799
+open: false
+note: A proof in ZF, without the axiom of choice, that no nontrivial elementary embedding of the universe into itself is defined by a formula with parameters.

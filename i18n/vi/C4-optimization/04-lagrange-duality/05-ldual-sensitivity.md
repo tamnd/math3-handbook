@@ -1,7 +1,7 @@
 ---
 title: "Độ nhạy và giá"
 source: content/C4-optimization/04-lagrange-duality/05-ldual-sensitivity.md
-source_hash: "df401424"
+source_hash: "5c8dfd31"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ p^*(u, v) = \inf \{ f(x) : x \in D , \ g_i(x) \le u_i \text{ với mọi } i 
 với $p^*(u, v) = +\infty$ khi không có $x$ nào thỏa mãn các ràng buộc. Số $p^*(0, 0)$ là giá trị $p^*$ của bài toán.
 :::
 
+::: lean def:ldual-value-function
+:::
+
 Một $u_i$ dương nới lỏng ràng buộc $g_i \le 0$, và một $u_i$ âm siết chặt nó. Hàm $p^*$ giảm theo mỗi $u_i$, vì $u$ lớn hơn cho phép nhiều điểm hơn.
 
 ::: proposition prop:ldual-value-convex (Hàm giá trị tối ưu là hàm lồi)
@@ -22,6 +25,9 @@ Nếu $f$ và các $g_i$ lồi và các $h_j$ là afin, thì $p^*$ là một hà
 
 ::: proof
 Cho $p^*(u, v) < s$ và $p^*(u', v') < s'$, và cho $0 \le \theta \le 1$. Chọn $x$ với $f(x) < s$ thỏa mãn các ràng buộc ứng với $(u, v)$, và $x'$ với $f(x') < s'$ ứng với $(u', v')$. Điểm $x_\theta = (1 - \theta) x + \theta x'$ thỏa mãn $g_i(x_\theta) \le (1 - \theta) u_i + \theta u'_i$ do tính lồi và $h_j(x_\theta) = (1 - \theta) v_j + \theta v'_j$ vì $h_j$ là afin. Ngoài ra $f(x_\theta) < (1 - \theta) s + \theta s'$. Bây giờ cho $(w, s)$ và $(w', s')$ thuộc tập trên đồ thị, và cho $\varepsilon > 0$. Khi đó $p^*(w) < s + \varepsilon$ và $p^*(w') < s' + \varepsilon$, nên lập luận trên cho $p^*(w_\theta) < (1 - \theta) s + \theta s' + \varepsilon$ với $w_\theta = (1 - \theta) w + \theta w'$. Điều này đúng với mọi $\varepsilon > 0$, nên $p^*(w_\theta) \le (1 - \theta) s + \theta s'$.
+:::
+
+::: lean prop:ldual-value-convex
 :::
 
 ::: theorem thm:ldual-sensitivity (Độ nhạy)
@@ -35,6 +41,9 @@ $$ \lambda^*_i = -\frac{\partial p^*}{\partial u_i}(0, 0) , \qquad \nu^*_j = -\f
 Cho $x$ thỏa mãn các ràng buộc ứng với $(u, v)$. Khi đó
 $$ p^* = q(\lambda^*, \nu^*) \le f(x) + \sum_i \lambda^*_i g_i(x) + \sum_j \nu^*_j h_j(x) \le f(x) + \langle \lambda^*, u \rangle + \langle \nu^*, v \rangle , $$
 dùng $\lambda^* \ge 0$ và $g_i(x) \le u_i$. Lấy infimum trên các $x$ như vậy. Phát biểu về đạo hàm là @exr:ldual-sensitivity-proof.
+:::
+
+::: lean thm:ldual-sensitivity
 :::
 
 Định lý không cần tính lồi, chỉ cần một khe bằng không cùng một cặp tối ưu đối ngẫu. Dưới các giả thiết của @thm:ldual-strong-duality thì cặp đó tồn tại. Bất đẳng thức @eq:ldual-sensitivity nói rằng $-(\lambda^*, \nu^*)$ là một dưới gradient tại $(0, 0)$ của $p^*$, một hàm lồi khi bài toán lồi, theo nghĩa của @def:cvxf-subgradient. Nó cho hai phát biểu toàn cục về một ràng buộc.

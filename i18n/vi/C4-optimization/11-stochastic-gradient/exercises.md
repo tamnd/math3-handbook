@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C4-optimization/11-stochastic-gradient/exercises.md
-source_hash: "4c766852"
+source_hash: "328dd822"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,4 +106,7 @@ theorem sgd_mean_sum (n : ℕ) (g : Fin n → ℝ) :
     (1 / (n : ℝ)) * ∑ i, g i = ∑ i, (1 / (n : ℝ)) * g i := by
   sorry
 ```
+:::
+
+::: lean exr:sgd-lean-mean
 :::

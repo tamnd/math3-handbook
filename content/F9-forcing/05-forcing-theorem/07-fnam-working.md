@@ -26,7 +26,7 @@ Mixing over an antichain $\{q_0, q_1, q_2\}$. Below $q_i$ the name $\pi$ behaves
 
 ## The maximum principle
 
-If $p \Vdash \exists x\, \varphi(x)$, then in each extension there is a witness. Different filters can need different witnesses, and the rule in @cor:fnam-rules gives a name only for a dense set of conditions. With mixing we get one name for all. This is the **maximum principle of forcing**.
+If $p \Vdash \exists x\, \varphi(x)$, then in each extension $M[G]$ with $p \in G$ there is a witness. Different filters can need different witnesses, and the rule in @cor:fnam-rules gives a name only for a dense set of conditions. With mixing we get one name for all. This is the **maximum principle of forcing**.
 
 ::: lemma lem:fnam-maximum (Maximum principle)
 Let $p \in \mathbb{P}$, let $\varphi(x, \bar{y})$ be a formula and let $\bar{\tau}$ be names in $M^{\mathbb{P}}$. If $p \Vdash \exists x\, \varphi(x, \bar{\tau})$, then there is a name $\pi \in M^{\mathbb{P}}$ with $p \Vdash \varphi(\pi, \bar{\tau})$.

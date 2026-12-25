@@ -1,7 +1,7 @@
 ---
 title: "Kiểm tra kiểu với kiểu phụ thuộc"
 source: content/F7-type-theory/07-dependent-types/06-dept-checking.md
-source_hash: "1d82d2d0"
+source_hash: "25c5b0b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Các quy tắc hai chiều. Quy tắc cuối đổi chế độ: nó suy ra mộ
 
 Với $c$ được kiểm tra theo $A$, ký hiệu $c^A$ là hạng thức trong đó mỗi λ nhận miền của kiểu Π mà nó được kiểm tra theo, và mỗi chú thích kiểu $(c : A)$ trở thành $c$.
 
-::: theorem thm:dept-bidirectional (Kiểm tra hai chiều là đúng đắn và đầy đủ)
+::: theorem thm:dept-bidirectional (Kiểm tra hai chiều là đúng đắn và đầy đủ) {lean="none: thư viện này chỉ có tính đúng đắn, chưa có tính đầy đủ"}
 1. Tính đúng đắn: nếu $\Gamma \vdash e \Rightarrow A$, thì $\Gamma \vdash e^* : A$, và nếu $\Gamma \vdash c \Leftarrow A$ với $A$ là một kiểu, thì $\Gamma \vdash c^A : A$. Ở đây $e^*$ là $e$ với các miền được điền theo phép suy dẫn, và trong một kiểu, một hạng thức kiểm tra được $c$ đại diện cho $c^A$.
 2. Tính đầy đủ: cho $t$ là một hạng thức ở dạng chuẩn tắc với $\Gamma \vdash t : A$, và cho $t^\circ$ là $t$ đã bỏ đi miền của các λ. Khi đó $\Gamma \vdash t^\circ \Leftarrow A'$ với mọi $A' \equiv A$.
 :::
@@ -69,9 +69,6 @@ Với $c$ được kiểm tra theo $A$, ký hiệu $c^A$ là hạng thức trong
 Phần 1 chứng minh bằng quy nạp theo phép suy dẫn. Một biến dùng quy tắc khởi đầu và làm yếu. Với λ, giả thiết quy nạp cho $\Gamma, x : A \vdash c^B : B$, và quy tắc trừu tượng hóa cho $\Gamma \vdash \lambda x{:}A.\,c^B : \Pi x{:}A.B$. Với một phép áp dụng, phép chuyển đổi biến kiểu của $e^*$ thành $\Pi x{:}A.B$, và quy tắc áp dụng cho $\Gamma \vdash e^*\,c^A : B[x := c^A]$. Một chú thích kiểu là hiển nhiên. Phép đổi chế độ chính là quy tắc chuyển đổi. Với một cặp, các giả thiết quy nạp và $\Sigma\mathrm{I}$ cho kiểu $\Sigma x{:}A.B$. Một phép chiếu tương tự một phép áp dụng.
 
 Với phần 2, một hạng thức chuẩn tắc là một λ, một cặp, một loại, một kiểu Π, một kiểu Σ, hoặc một hạng thức trung tính. Một hạng thức trung tính có dạng $h\,u_1 \cdots u_n$ với $h$ là một biến và mỗi $u_i$ là một đối số hoặc một phép chiếu. Bằng quy nạp theo $t$, ta chứng minh thêm rằng một $t$ trung tính với $\Gamma \vdash t : A$ suy ra được một kiểu $A'' \equiv A$. Với một biến, bổ đề sinh cho $x : B \in \Gamma$ với $B \equiv A$, và quy tắc cho biến suy ra $B$. Với một hạng thức trung tính $f\,u$, giả thiết quy nạp suy ra một kiểu $C$ cho $f$, và bổ đề sinh cho $C \equiv \Pi x{:}D.E$ với $\Gamma \vdash u : D$ và $A \equiv E[x := u]$. Một hạng thức rút gọn chung của $C$ và $\Pi x{:}D.E$ (@thm:dept-decidable) là một kiểu Π, nên $C$ chuẩn hóa về một $\Pi x{:}D'.E'$ nào đó, và tính đơn ánh cho $D' \equiv D$ và $E' \equiv E$. Giả thiết quy nạp kiểm tra được $u^\circ \Leftarrow D'$, nên quy tắc áp dụng suy ra $E'[x := u]$, chuyển đổi được với $A$. Với $t = \lambda x{:}B.b$, bổ đề sinh cho $A' \equiv A \equiv \Pi x{:}B.E$ với $\Gamma, x : B \vdash b : E$, nên như trên, dạng chuẩn tắc của $A'$ là $\Pi x{:}B'.E'$ với $B' \equiv B$ và $E' \equiv E$. Phép chuyển đổi trong ngữ cảnh cho $\Gamma, x : B' \vdash b : E$, giả thiết quy nạp cho $b^\circ \Leftarrow E'$ ở đó, và quy tắc của λ áp dụng được. Một hạng thức trung tính suy ra một kiểu $A''$ với $A'' \equiv A \equiv A'$, và phép đổi chế độ áp dụng được. Bổ đề sinh và tính đơn ánh đúng cho kiểu Σ với cùng các chứng minh, nên một cặp tương tự một λ, và một phép chiếu tương tự một phép áp dụng. Các loại, các kiểu Π và các kiểu Σ tương tự các hạng thức trung tính.
-:::
-
-::: lean thm:dept-bidirectional
 :::
 
 Một hạng thức không chuẩn tắc cần chú thích kiểu: trong $(\lambda x.\,x)\,\mathrm{zero}$ λ ở đầu chỉ có thể được kiểm tra, nhưng $(\lambda x.\,x : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero}$ suy ra $\mathrm{Nat}$.

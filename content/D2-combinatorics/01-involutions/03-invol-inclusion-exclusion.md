@@ -8,7 +8,7 @@ D1 proved the principle of inclusion and exclusion by counting how often the for
 
 Let $U$ be a finite set and let $A_1, \dots, A_n \subseteq U$, with $A_J = \bigcap_{i \in J} A_i$ and $A_\varnothing = U$ as in D1. For $x \in U$ let $P(x) = \{ i : x \in A_i \}$ be the set of the properties of $x$.
 
-::: proposition prop:invol-inclusion-exclusion (Inclusion and exclusion by an involution)
+::: proposition prop:invol-inclusion-exclusion (Inclusion and exclusion by an involution) {lean="none: this library has only the value of the signed sum, not the involution"}
 Let $\Omega$ be the set of the pairs $(x, T)$ with $x \in U$ and $T \subseteq P(x)$, with the sign $(-1)^{\lvert T \rvert}$. The map
 $$ \iota(x, T) = \begin{cases} (x, T \triangle \{\min P(x)\}) & \text{if } P(x) \neq \varnothing , \\ (x, T) & \text{if } P(x) = \varnothing \end{cases} $$
 is a sign-reversing involution of $\Omega$. Its fixed points are the pairs $(x, \varnothing)$ with $x$ in none of the $A_i$, and
@@ -17,9 +17,6 @@ $$ \Bigl\lvert U \setminus \bigcup_{i=1}^n A_i \Bigr\rvert = \sum_{J \subseteq [
 
 ::: proof
 The pair $(x, T)$ lies in $\Omega$ exactly when $x \in A_T$. So for each $J \subseteq [n]$ the pairs with $T = J$ are the elements of $A_J$, and the signed sum of $\Omega$ is the right side. The map keeps $x$, so it keeps $P(x)$ and its least element $i_0$. The set $T \triangle \{i_0\}$ is again a subset of $P(x)$. Toggling $i_0$ twice gives $T$ back, so $\iota$ is an involution, and off its fixed points it changes $\lvert T \rvert$ by one. If $P(x) \neq \varnothing$, then $(x, T)$ is not fixed. If $P(x) = \varnothing$, then $T = \varnothing$ is the only choice. So the fixed points are the pairs $(x, \varnothing)$ with $P(x) = \varnothing$, all positive, and @thm:invol-signed-sum gives the formula.
-:::
-
-::: lean prop:invol-inclusion-exclusion
 :::
 
 The proof uses the pattern of @sec:invol-signed-sets. The element $x$ determines a place, its least property, and the involution changes $T$ at that place. Changing $T$ does not move the place, since the place depends only on $x$. @fig:invol-toggle shows the pairs for three elements.
@@ -35,16 +32,13 @@ $$ \sum_{x \in U,\ P(x) = \varnothing} y^{w(x)} = \sum_{J \subseteq [n]} (-1)^{\
 
 In most uses the elements $x$ are themselves structures, and $T$ is a set of marked places where the structure is bad. A [[derangement|derangement]] of $[n]$ is a permutation with no fixed point. Their number $D_n$ is given by @eq:ie-derangements.
 
-::: proposition prop:invol-derangement-involution (Derangements by an involution)
+::: proposition prop:invol-derangement-involution (Derangements by an involution) {lean="none: this library has only the formula for the number of derangements, not the involution"}
 Let $\Omega_n$ be the set of the pairs $(\sigma, T)$ where $\sigma$ is a permutation of $[n]$ and $T$ is a set of fixed points of $\sigma$, with the sign $(-1)^{\lvert T \rvert}$. Toggling the least fixed point of $\sigma$ in $T$ is a sign-reversing involution, whose fixed points are the pairs $(\sigma, \varnothing)$ with $\sigma$ a derangement. So
 $$ D_n = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)! . $$
 :::
 
 ::: proof
 This is @prop:invol-inclusion-exclusion with $U$ the permutations of $[n]$ and $A_i$ the permutations that fix $i$. To count the pairs with $\lvert T \rvert = k$, choose the set $T$ in $\binom{n}{k}$ ways and then a permutation that fixes each point of $T$, which is a permutation of the other $n - k$ points.
-:::
-
-::: lean prop:invol-derangement-involution
 :::
 
 For $n = 3$ the signed sum is $6 - 3 \cdot 2 + 3 \cdot 1 - 1 = 2$, and the two derangements are $231$ and $312$. Of the 16 pairs in $\Omega_3$, the involution matches 14 in seven pairs. For instance, the identity has the fixed points $1, 2, 3$, and the involution pairs $(123, T)$ with $(123, T \triangle \{1\})$ for each $T$.

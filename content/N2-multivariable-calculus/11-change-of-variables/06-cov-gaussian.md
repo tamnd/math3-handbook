@@ -17,7 +17,7 @@ $$ \int_{\mathbb{R}^n} e^{-\lVert \mathbf{x} \rVert^2} \, d\mathbf{x} = \pi^{n/2
 
 Let $A$ be a symmetric $n \times n$ matrix. The quadratic form $\mathbf{x} \cdot A\mathbf{x}$ is positive definite if $\mathbf{x} \cdot A\mathbf{x} > 0$ for each $\mathbf{x} \ne \mathbf{0}$. By the spectral theorem of A1 (@thm:spectral-real), $A = Q \Lambda Q^{\mathsf{T}}$ with an orthogonal matrix $Q$ and a diagonal matrix $\Lambda$ of eigenvalues $\lambda_1, \dots, \lambda_n$. The form is positive definite exactly when all $\lambda_i > 0$, and then $\det A = \lambda_1 \cdots \lambda_n > 0$.
 
-::: proposition prop:gaussian-integral-rn (The Gaussian integral in $\mathbb{R}^n$)
+::: proposition prop:gaussian-integral-rn (The Gaussian integral in $\mathbb{R}^n$) {lean="none: this library has only the case where the matrix is a positive multiple of the identity, not of each positive definite matrix"}
 Let $A$ be a symmetric positive definite $n \times n$ matrix. Then
 $$ \int_{\mathbb{R}^n} e^{-\mathbf{x} \cdot A\mathbf{x}} \, d\mathbf{x} = \frac{\pi^{n/2}}{\sqrt{\det A}} . $$ {#eq:cov-gauss-rn}
 :::
@@ -28,9 +28,6 @@ $$ B^{\mathsf{T}} A B = \Lambda^{-1/2} Q^{\mathsf{T}} Q \Lambda Q^{\mathsf{T}} Q
 so for $\mathbf{x} = B\mathbf{u}$ we get $\mathbf{x} \cdot A\mathbf{x} = \mathbf{u} \cdot B^{\mathsf{T}} A B \mathbf{u} = \lVert \mathbf{u} \rVert^2$. The determinant of $Q$ is $\pm 1$, so $|\det B| = 1/\sqrt{\lambda_1 \cdots \lambda_n} = 1/\sqrt{\det A}$. By @thm:linear-change-volume,
 $$ \int_{B(Q_a)} e^{-\mathbf{x} \cdot A\mathbf{x}} \, d\mathbf{x} = \frac{1}{\sqrt{\det A}} \int_{Q_a} e^{-\lVert \mathbf{u} \rVert^2} \, d\mathbf{u} . $$
 The parallelepipeds $B(Q_a)$ grow with $a$ and fill $\mathbb{R}^n$. Each of them lies in a cube $Q_b$, and each cube $Q_b$ lies in some $B(Q_a)$, because $B$ and $B^{-1}$ change lengths by at most the factors $\lVert B \rVert$ and $\lVert B^{-1} \rVert$. So as $a \to \infty$ the left side tends to the integral over $\mathbb{R}^n$, and the right side tends to $\pi^{n/2} / \sqrt{\det A}$ by @eq:cov-gauss-standard.
-:::
-
-::: lean prop:gaussian-integral-rn
 :::
 
 @fig:cov-ellipse-area shows the change of variables for $n = 2$. The level sets of $\mathbf{x} \cdot A\mathbf{x}$ are ellipses, with axes along the eigenvectors of $A$. The map $B$ sends circles to these ellipses, and the factor $1/\sqrt{\det A}$ is the area of the ellipse $\mathbf{x} \cdot A\mathbf{x} \le 1$ divided by $\pi$.

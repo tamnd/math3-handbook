@@ -10,7 +10,7 @@ where $\phi(w) = \sum_{k \ge 0} \phi_k w^k$ is a formal power series. The coeffi
 
 The composition $\phi(T)$ makes sense when $T$ has the constant term 0, as D1 showed: then $T^k$ has no terms below $x^k$, and each coefficient of $\sum_k \phi_k T^k$ is a finite sum.
 
-::: theorem thm:lgi-unique-solution (The equation has one solution)
+::: theorem thm:lgi-unique-solution (The equation has one solution) {lean="none: this library has only the compositional inverse, not the solution of the equation"}
 Let $\phi$ be a formal power series.
 
 1. The equation @eq:lgi-equation has exactly one solution $T$ with $T(0) = 0$. Its coefficient $t_n$ is a polynomial in $\phi_0, \dots, \phi_{n-1}$ with integer coefficients.
@@ -23,9 +23,6 @@ $$ t_n = \sum_{k = 0}^{n-1} \phi_k \sum_{j_1 + \dots + j_k = n - 1} t_{j_1} \cdo
 with all $j_i \ge 1$, and the right side involves only $t_1, \dots, t_{n-1}$. So the equation determines $t_1, t_2, \dots$ one after the other, and by induction on $n$ each $t_n$ is a polynomial in $\phi_0, \dots, \phi_{n-1}$ with integer coefficients.
 
 2. Put $\phi(w) = w/F(w) = 1/(f_1 + f_2 w + f_3 w^2 + \dots)$. This is a formal power series, since $f_1 \ne 0$, and $F(w) = w/\phi(w)$. For a series $G$ with $G(0) = 0$, the equation $F(G) = x$ reads $G/\phi(G) = x$, that is, $G = x \, \phi(G)$. By part 1 it has exactly one solution. Its coefficient $g_1 = \phi_0 = 1/f_1$ is not 0, so $G$ has a series $H$ with $G(H(x)) = x$ in the same way. Composition is associative, as for polynomials. So $F = F(G(H)) = (F \circ G)(H) = H$, and $G(F(x)) = G(H(x)) = x$.
-:::
-
-::: lean thm:lgi-unique-solution
 :::
 
 The first terms are $t_1 = \phi_0$, $t_2 = \phi_0 \phi_1$ and $t_3 = \phi_0 \phi_1^2 + \phi_0^2 \phi_2$. Each product of coefficients is a tree: $\phi_0 \phi_1^2$ is the path with three nodes, whose nodes have 1, 1 and 0 children, and $\phi_0^2 \phi_2$ is the root with two leaves. In @sec:lgi-plane-trees this reading becomes the second proof of Lagrange's formula. If $\phi_0 = 0$, then the only solution is $T = 0$, since a tree needs a leaf.

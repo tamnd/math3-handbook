@@ -1,7 +1,7 @@
 ---
 title: "Định lý phổ cho toán tử tự liên hợp không bị chặn"
 source: content/N12-spectral-theory/04-unbounded-spectral-theorem/index.md
-source_hash: "bb11658d"
+source_hash: "f42a74a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Các toán tử của vật lý là không bị chặn. Toán tử Laplace $-\Delta$ trên $H^2(\mathbb{R}^n)$, dao động tử $-\frac{d^2}{dx^2} + 4\pi^2 x^2$ và động lượng $-i \frac{d}{dx}$ là tự liên hợp và không bị chặn, nên Chương 3 không áp dụng được cho chúng. Vậy mà phép biến đổi Fourier biến $-\Delta$ thành phép nhân với $4\pi^2 |\xi|^2$ (@prop:sadj-laplacian), và một toán tử nhân là đường chéo hết mức mà một toán tử có thể (@fig:spub-opening).
 
 ::: figure fig:spub-opening {fig=n12-spub-opening width=0.95}
-(a) Nhân tử $4\pi^2 \xi^2$ của $-\frac{d^2}{dx^2}$. Tập giá trị của nó là $[0, \infty)$, và mỗi mức chỉ được nhận tại hai điểm. Khoảng $\Omega = [20, 60]$ trên trục đứng có nghịch ảnh được tô trên trục $\xi$. (b) Nhân tử $\chi_\Omega(4\pi^2 \xi^2)$ của phép chiếu phổ $E(\Omega)$, tức là hàm chỉ thị của nghịch ảnh đó.
+(a) Nhân tử $4\pi^2 \xi^2$ của $-\frac{d^2}{dx^2}$. Tập giá trị của nó là $[0, \infty)$, và mỗi mức dương chỉ được nhận tại hai điểm. Khoảng $\Omega = [20, 60]$ trên trục đứng có nghịch ảnh được tô trên trục $\xi$. (b) Nhân tử $\chi_\Omega(4\pi^2 \xi^2)$ của phép chiếu phổ $E(\Omega)$, tức là hàm chỉ thị của nghịch ảnh đó.
 :::
 
 Chương này chứng minh rằng mọi toán tử tự liên hợp đều thuộc loại này. Nó lấy tích phân các hàm không bị chặn theo một độ đo giá trị phép chiếu, chứng minh định lý phổ $A = \int \lambda \, dE(\lambda)$ bằng phép biến đổi Cayley của Chương 2, và làm cho $A$ tương đương unita với phép nhân với một hàm thực. Khi đó $f(A)$ được định nghĩa với mọi hàm Borel $f$, với các toán tử nhiệt $e^{-tA}$ và các nhóm unita $e^{-itA}$ là các trường hợp đặc biệt. Các mục sau xét các họ giao hoán, toán tử Laplace, nửa đường thẳng, dao động tử và các toán tử có giải thức compact, và tính $f(-\frac{d^2}{dx^2})$ bằng phép biến đổi Fourier nhanh.

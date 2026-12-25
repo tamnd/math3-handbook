@@ -12,6 +12,9 @@ $$ f(x) = \frac1n \sum_{i=1}^n f_i(x) $$ {#eq:sgd-finite-sum}
 over $x \in \mathbb{R}^d$, where each term $f_i \colon \mathbb{R}^d \to \mathbb{R}$ is differentiable. We write $x^*$ for a minimizer and $f^* = f(x^*)$.
 :::
 
+::: lean def:sgd-finite-sum
+:::
+
 The gradient of $f$ is the mean of the gradients of the terms, $\nabla f(x) = \frac1n \sum_i \nabla f_i(x)$. So one gradient of $f$ costs $n$ gradients of terms. We count the work of all methods in this chapter in gradients of terms. One *pass* over the data is $n$ of them, the cost of one gradient of $f$.
 
 Least squares is a finite sum. Let $a_1, \dots, a_n \in \mathbb{R}^d$ be the rows of a matrix $A$ and $b \in \mathbb{R}^n$. Then
@@ -27,6 +30,9 @@ Let $f$ be a finite sum @eq:sgd-finite-sum, and let the index $i$ be uniform on 
 $$ \sigma^2(x) = \frac1n \sum_{i=1}^n \lVert \nabla f_i(x) - \nabla f(x) \rVert^2 . $$ {#eq:sgd-variance}
 :::
 
+::: lean def:sgd-stochastic-gradient
+:::
+
 The stochastic gradient costs one gradient of a term. It is a random vector, and we write $\mathbb{E}$ for the [[expected-value|expected value]] over the random index, or later over all the random indices of a run.
 
 ::: proposition prop:sgd-unbiased (The stochastic gradient is unbiased)
@@ -36,6 +42,9 @@ $$ \mathbb{E} \lVert \nabla f_i(x) - \nabla f(x) \rVert^2 = \sigma^2(x) = \frac1
 
 ::: proof
 Each index has the probability $1/n$, so $\mathbb{E}\, \nabla f_i(x) = \frac1n \sum_i \nabla f_i(x)$, which is $\nabla f(x)$. The first equality of @eq:sgd-variance-shortcut is the definition @eq:sgd-variance. For the second, expand $\lVert \nabla f_i(x) - \nabla f(x) \rVert^2 = \lVert \nabla f_i(x) \rVert^2 - 2 \langle \nabla f_i(x), \nabla f(x) \rangle + \lVert \nabla f(x) \rVert^2$ and take the mean over $i$. The middle term has the mean $-2 \lVert \nabla f(x) \rVert^2$ by the first part. This is the shortcut rule $\operatorname{Var} X = \mathbb{E} X^2 - (\mathbb{E} X)^2$ of @thm:rvr-shortcut, applied to each entry and added.
+:::
+
+::: lean prop:sgd-unbiased
 :::
 
 So the stochastic gradient is right on average: it is an unbiased estimate of $\nabla f(x)$. Its error is measured by $\sigma^2(x)$. At a minimizer $\nabla f(x^*) = 0$, and @eq:sgd-variance-shortcut gives $\sigma^2(x^*) = \frac1n \sum_i \lVert \nabla f_i(x^*) \rVert^2$. This is positive unless $\nabla f_i(x^*) = 0$ for every $i$, which happens when a least squares problem fits all its rows exactly.
@@ -55,6 +64,9 @@ The **logistic loss** of the margin $m$ is $\ell(m) = \log(1 + e^{-m})$. Logisti
 $$ f(x) = \frac1n \sum_{i=1}^n f_i(x) , \qquad f_i(x) = \log\big( 1 + e^{-y_i \langle a_i, x \rangle} \big) + \frac{\lambda}{2} \lVert x \rVert^2 . $$ {#eq:sgd-logistic}
 :::
 
+::: lean def:sgd-logistic-loss
+:::
+
 The loss $\ell(m)$ is minus the logarithm of the probability of the right label. So, for $\lambda = 0$, logistic regression chooses the parameters under which the observed labels are the most probable. @fig:sgd-logistic compares it with the loss that counts the mistakes and with the hinge loss $\max(0, 1 - m)$ of support vector machines. The count of mistakes has the derivative $0$ wherever it is differentiable, so gradient methods cannot use it. The logistic loss is a smooth convex bound for it, up to the factor $1/\log 2$.
 
 ::: figure fig:sgd-logistic {fig=c4-sgd-logistic width=1}
@@ -68,6 +80,9 @@ $$ \nabla f_i(x) = -\frac{y_i}{1 + e^{m_i}} \, a_i + \lambda x , \qquad \nabla^2
 
 ::: proof
 The derivative of $\log(1 + e^{-m})$ is $-e^{-m}/(1 + e^{-m}) = -1/(1 + e^m)$. Its derivative is $e^m/(1 + e^m)^2$, which equals $1/\big((1 + e^m)(1 + e^{-m})\big)$. The denominator is $2 + e^m + e^{-m} \ge 4$, so $0 < \ell''(m) \le \frac14$. By the chain rule the gradient of $\ell(y_i \langle a_i, x \rangle)$ is $\ell'(m_i) y_i a_i$, and its Hessian is $\ell''(m_i) y_i^2 a_i a_i^{\mathsf T}$ with $y_i^2 = 1$. The penalty adds $\lambda x$ and $\lambda I$.
+:::
+
+::: lean prop:sgd-logistic-gradient
 :::
 
 The gradient of a term is a multiple of $a_i$, plus the penalty. A sample with a large margin moves $x$ little.

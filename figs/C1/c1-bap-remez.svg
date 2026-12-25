@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.82pt" height="133.5pt" viewBox="0 0 374.82 133.5">
 <!-- figure c1-bap-remez from figs/C1/c1-bap-remez.py, function remez_steps; fig:bap-remez -->
-<metadata id="m3-figure">{"name": "c1-bap-remez", "source": "figs/C1/c1-bap-remez.py", "function": "remez_steps", "labels": ["fig:bap-remez"], "sha256": "45c0f37652f562b7a50ec45645ebe39d146f0778e1bbc55c5c1831c4695570fa", "alt": "Three plots side by side over x from -1 to 1, each of an error curve with six dots and two dashed lines. (a) Step 1: the dots lie on the dashed lines at plus and minus 0.022, but the curve swings out to -0.08 near x = -1. (b) Step 2: the dashed lines are at 0.048 and the curve passes them only a little. (c) Step 3: the curve touches the dashed lines at 0.049 at six points, so it equioscillates to the eye."}</metadata>
+<metadata id="m3-figure">{"name": "c1-bap-remez", "source": "figs/C1/c1-bap-remez.py", "function": "remez_steps", "labels": ["fig:bap-remez"], "sha256": "999dcfd4ec329f9838df1e15c83cea4ed411fecfe9d04fba300fb51671b4afce", "alt": "Three plots side by side over x from -1 to 1, each of an error curve with six dots and two dashed lines. (a) Step 1: the dots lie on the dashed lines at plus and minus 0.022, but the curve swings out to 0.08 near x = -1. (b) Step 2: the dashed lines are at 0.048 and the curve passes them only a little. (c) Step 3: the curve touches the dashed lines at 0.049 at six points, so it equioscillates to the eye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

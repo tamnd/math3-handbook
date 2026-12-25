@@ -38,9 +38,9 @@ for table in (EXP, RUN):
 assert all(1.7 < EXP[n][1] / EXP[n][0] < 2.05 for n in NE if n <= 10)
 
 ALT = ("A plot against n from 0 to 40 on a scale of powers of ten from 10^-16 to 1. For e^x the dots for the best "
-       "error and the hollow dots for the Chebyshev interpolant fall steeply together and reach 10^-14 by n = 12. "
-       "For Runge's function, in the accent colour, both fall slowly along straight lines to about 10^-4 at n = 40. "
-       "In both cases the interpolant error is at most about twice the best error.")
+       "error and the hollow dots for the Chebyshev interpolant fall steeply together and reach about 10^-13 by n = "
+       "12. For Runge's function, in the accent colour, both fall slowly along straight lines to about 10^-4 at n = "
+       "40. In both cases the interpolant error is at most about twice the best error.")
 
 
 @figure("c1-bap-near-best", size=(FULL, 2.2), aspect="auto", alt=ALT)

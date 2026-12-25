@@ -11,6 +11,9 @@ Let $g_0, g_1, \dots$ be the stochastic gradients of a run, with the entries $g_
 $$ x_{k+1,j} = x_{k,j} - \frac{\eta}{\sqrt{G_{k,j}} + \epsilon}\, g_{k,j} , \qquad G_{k,j} = \sum_{s=0}^{k} g_{s,j}^2 . $$ {#eq:sgd-adagrad}
 :::
 
+::: lean def:sgd-adagrad
+:::
+
 ::: algorithm alg:sgd-adagrad (AdaGrad) {lean="none: the routine uses random gradients and floating point numbers, so its output has no exact value to prove"}
 Input: a rule for stochastic gradients, a start $x_0$, the step $\eta$, the number $\epsilon$, and a count $K$ of steps.
 1. set $G_{-1,j} = 0$ for $j = 1, \dots, d$
@@ -41,6 +44,9 @@ The sum $G_{k,j}$ only grows, so the steps of AdaGrad only decrease. For a nonco
 Let $\alpha > 0$, $0 \le \beta_1 < 1$, $0 \le \beta_2 < 1$ and $\epsilon > 0$. The method **Adam** starts at $m_0 = v_0 = 0$ and, at the step $k = 1, 2, \dots$ with the stochastic gradient $g_k$ at $x_{k-1}$, sets for each coordinate $j$
 $$ m_{k,j} = \beta_1 m_{k-1,j} + (1 - \beta_1) g_{k,j} , \qquad v_{k,j} = \beta_2 v_{k-1,j} + (1 - \beta_2) g_{k,j}^2 , $$ {#eq:sgd-adam-moments}
 $$ x_{k,j} = x_{k-1,j} - \alpha\, \frac{m_{k,j} / (1 - \beta_1^k)}{\sqrt{v_{k,j} / (1 - \beta_2^k)} + \epsilon} . $$ {#eq:sgd-adam-step}
+:::
+
+::: lean def:sgd-adam
 :::
 
 Most programs use the values $\beta_1 = 0.9$, $\beta_2 = 0.999$ and $\epsilon = 10^{-8}$ of [@kingma2015]. The number $m_k$ is a mean of past gradients with exponential weights, so it gives momentum. The number $v_k$ is the mean of squares of RMSProp. The divisors $1 - \beta_1^k$ and $1 - \beta_2^k$ correct the start at zero: if all $g_k$ are equal to $g$, then $m_k = (1 - \beta_1^k) g$, so the corrected mean is $g$.

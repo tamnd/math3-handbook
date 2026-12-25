@@ -48,7 +48,7 @@ Let $M$ be a smooth $n$-manifold without boundary with $n \geq 1$, and let $c$ b
 The set $f < c$ is open in $M$, so it is an $n$-manifold. Let $f(p) = c$. In a chart at $p$ some partial derivative of $f$ is not $0$, say $\partial f/\partial x^n$. By the inverse function theorem the functions $x^1, \dots, x^{n-1}, c - f$ are coordinates of $M$ near $p$. In them $M_c$ is given by the condition that the last coordinate is at least $0$. So they give a chart of $M_c$ onto an open set of $\mathbb{H}^n$, and it maps the points with $f = c$ to $\partial\mathbb{H}^n$. All these charts are restrictions of charts of $M$ to $M_c$, so the transition maps are smooth. The space $M_c$ is Hausdorff and second countable as a subspace of $M$.
 :::
 
-If $M$ itself has a boundary that meets $f^{-1}(c)$, then corners appear: take the closed disc and the function $y$ with $c = 0$. Chapters 6 and 7 avoid this: there $f$ is constant on each component of the boundary.
+If $M$ itself has a boundary that meets $f^{-1}(c)$, then corners can appear: take the closed disc and the function $y$ with $c = 0$. Chapters 6 and 7 avoid this: there $f$ is constant on each component of the boundary.
 
 ::: check chk:msrd-boundary
 1. Find a smooth function on $\mathbb{R}$ whose critical values are dense in $\mathbb{R}$. Why is the set of its regular values not open?

@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu mạnh"
 source: content/C4-optimization/04-lagrange-duality/04-ldual-strong.md
-source_hash: "deb7d82d"
+source_hash: "2858468a"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ f(x^*) = q(\lambda^*, \nu^*) \le \mathcal{L}(x^*, \lambda^*, \nu^*) = f(x^*) 
 là một dãy đẳng thức. Vậy $\sum_i \lambda^*_i g_i(x^*) = 0$, cho điều kiện bù theo từng số hạng, và $x^*$ cực tiểu hóa $\mathcal{L}(\cdot, \lambda^*, \nu^*)$ trên $\mathbb{R}^n$. Theo quy tắc Fermat, gradient của nó bằng $0$ tại $x^*$. Tính chấp nhận được và $\lambda^* \ge 0$ đúng theo giả thiết. Với 2, chứng minh của @thm:kkt-sufficient đã chỉ ra rằng $x^*$ cực tiểu hóa $\mathcal{L}(\cdot, \lambda^*, \nu^*)$, với giá trị $f(x^*)$. Vậy $q(\lambda^*, \nu^*) = f(x^*)$, và @cor:ldual-certificate hoàn tất chứng minh.
 :::
 
+::: lean prop:ldual-kkt-gap
+:::
+
 Vậy với một bài toán lồi khả vi có một điểm Slater, có ba cách nói cùng một điều. Điểm $x^*$ và cặp $(\lambda^*, \nu^*)$ thỏa mãn các điều kiện KKT. Chúng tạo thành một điểm yên ngựa của hàm Lagrange. Chúng giải bài toán gốc và bài toán đối ngẫu mà không có khe. Chương 9 và Chương 10 xây dựng các phương pháp dựa trên từng cách trong ba cách này.
 
 ## Khi khe dương
@@ -68,6 +71,9 @@ Khi không có tính lồi, hoặc không có điểm Slater, khe có thể dư�
 $$ q(\lambda) = \inf_x \big( (x^2 - 1)^2 + (\lambda - 2) x \big) \le \min \big( \lambda - 2, \ 2 - \lambda \big) = -\lvert \lambda - 2 \rvert , $$
 từ $x = 1$ và $x = -1$. Tại $\lambda = 2$, hàm $(x^2 - 1)^2$ có infimum $0$. Vậy $d^* = q(2) = 0$.
 2. Hàm $x^2 / y$ lồi trên $D$, vì nó là phối cảnh của $x^2$ (@prop:cvxf-perspective). Một điểm chấp nhận được có $x = 0$, nên $p^* = e^0 = 1$. Với $\lambda \ge 0$, lấy $x = t$ và $y = t^3$ với $t \to \infty$. Khi đó $e^{-t} + \lambda / t \to 0$, và hàm Lagrange dương, nên $q(\lambda) = 0$ và $d^* = 0$.
+:::
+
+::: lean prop:ldual-positive-gap
 :::
 
 @fig:ldual-gap vẽ bài toán thứ nhất. Tập $\mathcal{G}$, ở đây là tập các cặp $(x, f(x))$, không lồi, và đường thẳng tốt nhất chạm nó tại hai điểm ở hai phía của trục. Trong bài toán thứ hai, tập $\mathcal{G}$ lồi, nhưng không điểm nào của miền xác định có $x^2 / y < 0$. Tập $\mathcal{G}$ không vươn sang bên trái trục, và đường thẳng tách là đường thẳng đứng.

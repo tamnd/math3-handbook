@@ -55,7 +55,7 @@ The values $q(u_n)$ along $u_n \to u$ in $L^2$, and $q(u)$. (a) The closed form 
 :::
 
 ::: example ex:qfrm-point-form (A form that is closable in one space and not in another)
-Elements of $H^1(\mathbb{R})$ are continuous, and by @thm:tdis-sobolev-embedding with $s = 1$, $\sup |u|^2 \le C^2 \lVert u \rVert_{H^1}^2$ with $C^2 = \int (1 + |\xi|^2)^{-1} \, d\xi = \pi$, for the norm $\lVert u \rVert_{H^1}^2 = \int (1 + |\xi|^2) |\hat u(\xi)|^2 \, d\xi$ of N8. The form norm $\lVert u' \rVert^2 + \lVert u \rVert^2$ is $\int (1 + 4\pi^2 |\xi|^2) |\hat u|^2$, and for it the same argument gives the constant $\int (1 + 4\pi^2 |\xi|^2)^{-1} \, d\xi = \frac12$, which is sharp, with equality for $e^{-|x|}$. Let $p(u) = |u(0)|^2$.
+Elements of $H^1(\mathbb{R})$ are continuous, and by @thm:tdis-sobolev-embedding with $s = 1$, $\sup |u|^2 \le C^2 \lVert u \rVert_{H^1}^2$ with $C^2 = \int (1 + |\xi|^2)^{-1} \, d\xi = \pi$, for the norm $\lVert u \rVert_{H^1}^2 = \int (1 + |\xi|^2) |\hat u(\xi)|^2 \, d\xi$ of N8. The square of the form norm, $\lVert u' \rVert^2 + \lVert u \rVert^2$, is $\int (1 + 4\pi^2 |\xi|^2) |\hat u|^2$, and for it the same argument gives the constant $\int (1 + 4\pi^2 |\xi|^2)^{-1} \, d\xi = \frac12$, which is sharp, with equality for $e^{-|x|}$. Let $p(u) = |u(0)|^2$.
 
 In $L^2(\mathbb{R})$ with $Q(p) = H^1(\mathbb{R})$, $p$ is not closable: $u_n = e^{-n^2 x^2}$ has $\lVert u_n \rVert^2 = \sqrt{\pi/2} / n \to 0$ and $p(u_n - u_k) = 0$, but $p(u_n) = 1$, so @eq:qfrm-closable fails. In the Hilbert space $H^1(\mathbb{R})$, $p(u) \le \pi \lVert u \rVert_{H^1}^2$, so $p$ is closed.
 :::

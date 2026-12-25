@@ -37,6 +37,9 @@ $$ f(x + t d) \le f(x) + c \, t \, \langle \nabla f(x), d \rangle . $$ {#eq:gdes
 For the direction $d = -g$ with $g = \nabla f(x)$, the condition is $f(x - t g) \le f(x) - c \, t \lVert g \rVert^2$.
 :::
 
+::: lean def:gdes-armijo
+:::
+
 The condition is also called the sufficient decrease condition. With $\varphi(t) = f(x + t d)$, it asks that the graph of $\varphi$ lies below the line through $(0, \varphi(0))$ with the slope $c \varphi'(0)$, less steep than the tangent. Since $\varphi(t) = \varphi(0) + t \varphi'(0) + o(t)$ and $\varphi'(0) < c \varphi'(0)$, this holds for all small $t > 0$. @fig:gdes-armijo shows the picture.
 
 A **line search** is a rule that chooses the step $t_k$ from values of $f$, and sometimes of $\nabla f$, along the ray. The simplest rule tries a step and makes it shorter until the Armijo condition holds.
@@ -84,6 +87,9 @@ For $c = \frac12$ the bound is $t \ge \min(t_0, \beta/L)$.
 ::: proof
 1. By @prop:gdes-one-step, $f(x - t g) \le f(x) - t (1 - Lt/2) \lVert g \rVert^2$. If $t \le 2(1 - c)/L$, then $Lt/2 \le 1 - c$, so $1 - Lt/2 \ge c$, and the Armijo condition holds.
 2. The algorithm tries the steps $t_0, \beta t_0, \beta^2 t_0, \dots$. Since $\beta^j t_0 \to 0$, some trial is at most $2(1 - c)/L$, and by part 1 the loop stops at that trial or earlier. If it accepts $t_0$, the bound holds. Otherwise it accepts $t = \beta^j t_0$ with $j \ge 1$, and the trial $t/\beta$ before it failed. By part 1, $t/\beta > 2(1 - c)/L$, so $t > 2 \beta (1 - c)/L$.
+:::
+
+::: lean prop:gdes-armijo-step-bound
 :::
 
 The accepted step can be longer than $2/L$, since the curvature along the actual ray can be much less than $L$. On the valley with $\kappa = 10$ from $(10, 1)$, with $t_0 = 1$ and $\beta = c = \frac12$, the steps repeat the pattern $0.125, 0.5, 0.0625$, all at least $\beta/L = 0.05$ (`TestBacktracking`). The value falls below $10^{-3}$ at $k = 18$, against $52$ steps for the fixed step $1/L$.

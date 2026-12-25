@@ -6,7 +6,7 @@ The convergence theorem is about one time $n$. A single long path of a chain als
 
 ## The ergodic theorem
 
-::: theorem thm:markov-ergodic (Ergodic theorem for Markov chains)
+::: theorem thm:markov-ergodic (Ergodic theorem for Markov chains) {lean="none: this library has only the convergence of the means for an aperiodic chain, not the convergence with probability 1"}
 Let $(X_n)$ be an irreducible chain on a finite set $S$ with the stationary law $\pi$, and any initial law. For each function $f : S \to \mathbb{R}$, with probability 1,
 $$ \frac1n \sum_{t=0}^{n-1} f(X_t) \to \sum_{i \in S} \pi(i) f(i) \qquad (n \to \infty) . $$ {#eq:markov-ergodic}
 In particular, the fraction of the times $t < n$ with $X_t = i$ tends to $\pi(i) = \frac{1}{\mathbb{E}_i[T_i]}$.
@@ -16,9 +16,6 @@ In particular, the fraction of the times $t < n$ with $X_t = i$ tends to $\pi(i)
 Take $f$ to be the indicator of a state $k$; a general $f$ is a combination of these. Let $\tau_1 < \tau_2 < \cdots$ be the times of the visits to $k$. They are finite with probability 1, since a finite irreducible chain is recurrent. By @prop:markov-restart at each visit, the lengths $\tau_{r+1} - \tau_r$ of the excursions from $k$ are independent, and each has the law of $T_k$ under $\mathbb{P}_k$; @exr:markov-excursions proves this. Its mean $\mathbb{E}_k[T_k]$ is finite by @lem:markov-geometric-tail. By the strong law of large numbers (@thm:strong-law), $\frac{\tau_r}{r} \to \mathbb{E}_k[T_k]$ with probability 1. Let $V_n$ be the number of visits to $k$ before the time $n$, so that $\tau_{V_n} < n \le \tau_{V_n + 1}$. Divide by $V_n$, which tends to $\infty$:
 $$ \frac{\tau_{V_n}}{V_n} < \frac{n}{V_n} \le \frac{\tau_{V_n + 1}}{V_n + 1} \cdot \frac{V_n + 1}{V_n} . $$
 Both sides tend to $\mathbb{E}_k[T_k]$, so $\frac{V_n}{n} \to \frac{1}{\mathbb{E}_k[T_k]} = \pi(k)$ by @eq:markov-kac.
-:::
-
-::: lean thm:markov-ergodic
 :::
 
 The theorem needs irreducibility but not aperiodicity. The Ehrenfest chain spends the fraction $\frac38$ of its time in the state 1 in the long run, although the law of $X_n$ does not converge. The theorem is the law of large numbers for a dependent sequence, and it is the result that Markov wanted in 1906.

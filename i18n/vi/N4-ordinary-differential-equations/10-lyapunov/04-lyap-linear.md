@@ -1,7 +1,7 @@
 ---
 title: "Hệ tuyến tính và phương trình Lyapunov"
 source: content/N4-ordinary-differential-equations/10-lyapunov/04-lyap-linear.md
-source_hash: "c049ae7b"
+source_hash: "7b3d0da0"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Bước từ 3 suy ra 1 nói nhiều hơn: chỉ một ma trận xác định d�
 
 Phương trình Lyapunov cho một chứng minh thứ hai của định lý của Chương 9 về các điểm cân bằng hút, với một hàm Lyapunov tường minh. Ta viết $\lVert P \rVert$ cho [[operator-norm|chuẩn toán tử]].
 
-::: corollary cor:lyap-linearization (Một hàm Lyapunov bậc hai từ tuyến tính hóa)
+::: corollary cor:lyap-linearization (Một hàm Lyapunov bậc hai từ tuyến tính hóa) {lean="none: thư viện này chỉ có đẳng thức cho trường hợp tuyến tính, chưa có tính ổn định của hệ phi tuyến"}
 Cho $\mathbf{f}$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n$, cho $\mathbf{p} \in W$ là một điểm cân bằng, và giả sử mọi trị riêng của $A = D\mathbf{f}(\mathbf{p})$ có phần thực âm. Cho $P$ là nghiệm của $A^{\mathsf T} P + PA = -I$. Khi đó $V(\mathbf{x}) = (\mathbf{x} - \mathbf{p})^{\mathsf T} P (\mathbf{x} - \mathbf{p})$ là một hàm Lyapunov ngặt của $\mathbf{f}$ trên một hình cầu $B_\rho$ nào đó tâm $\mathbf{p}$, và $\mathbf{p}$ ổn định tiệm cận.
 :::
 
@@ -73,9 +73,6 @@ $$ \mathbf{g}(\mathbf{x}) = \int_0^1 \big( D\mathbf{f}(\mathbf{p} + s\mathbf{y})
 nên $\lVert \mathbf{g}(\mathbf{x}) \rVert \le \omega(r) \lVert \mathbf{y} \rVert$ với $\lVert \mathbf{y} \rVert \le r$ và mỗi $r > 0$ mà $\overline{B}_r \subseteq W$, trong đó $\omega(r)$ là giá trị lớn nhất của $\lVert D\mathbf{f}(\mathbf{z}) - A \rVert$ trên $\overline{B}_r$. Vì $D\mathbf{f}$ liên tục, $\omega(r) \to 0$ khi $r \to 0$. Bây giờ $\nabla V(\mathbf{x}) = 2P\mathbf{y}$, và
 $$ \dot V(\mathbf{x}) = 2 \mathbf{y}^{\mathsf T} P A \mathbf{y} + 2 \mathbf{y}^{\mathsf T} P \mathbf{g}(\mathbf{x}) = -\lVert \mathbf{y} \rVert^2 + 2 \mathbf{y}^{\mathsf T} P \mathbf{g}(\mathbf{x}) \le \big( -1 + 2 \lVert P \rVert \omega(r) \big) \lVert \mathbf{y} \rVert^2 , $$
 trong đó $2 \mathbf{y}^{\mathsf T} P A \mathbf{y} = \mathbf{y}^{\mathsf T} (A^{\mathsf T} P + PA) \mathbf{y}$. Chọn $\rho > 0$ với $\overline{B}_\rho \subseteq W$ và $\omega(\rho) < 1 / (4 \lVert P \rVert)$. Khi đó $\dot V \le -\frac12 \lVert \mathbf{y} \rVert^2 < 0$ trên $B_\rho$ bỏ đi $\mathbf{p}$, và ta áp dụng được @thm:lyap-asymptotic.
-:::
-
-::: lean cor:lyap-linearization
 :::
 
 Hệ quả cho nhiều hơn định lý của Chương 9: nó cho tốc độ suy giảm (@exr:lyap-exponential), và cùng với @prop:lyap-sublevel nó cho một miền nằm trong miền hút.

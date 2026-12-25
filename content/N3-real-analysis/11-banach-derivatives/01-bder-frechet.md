@@ -59,7 +59,7 @@ For the product of functions, @eq:bder-bilinear is the product rule $D(fg) = (Df
 
 An operator $A \in L(X, Y)$ is invertible when it is a bijection and its inverse is bounded. Let $\operatorname{GL}(X, Y)$ denote the set of invertible operators. For $X = Y = \mathbb{R}$ these are the numbers $a \ne 0$, and the derivative of $a \mapsto 1/a$ is $h \mapsto -h/a^2$. The same formula holds for operators, with the factors on both sides.
 
-::: proposition prop:bder-inverse-operators (Inverse operators)
+::: proposition prop:bder-inverse-operators (Inverse operators) {lean="none: this library has it only for operators from a space to itself, not between two spaces"}
 Let $X$ and $Y$ be Banach spaces, and let $A \in \operatorname{GL}(X, Y)$ with $\beta = \lVert A^{-1} \rVert$.
 
 1. Each $B \in L(X, Y)$ with $\lVert B - A \rVert < 1/\beta$ is invertible, and $\lVert B^{-1} \rVert \le \beta / (1 - \beta \lVert B - A \rVert)$. So $\operatorname{GL}(X, Y)$ is open in $L(X, Y)$.
@@ -76,9 +76,6 @@ $$ B^{-1} - A^{-1} + A^{-1} H A^{-1} = (A^{-1} - B^{-1}) H A^{-1} = B^{-1} H A^{
 The norm of the right side is at most $2\beta \cdot \beta^2 \lVert H \rVert^2$, which is $o(\lVert H \rVert)$. The map $H \mapsto -A^{-1} H A^{-1}$ is linear with norm at most $\beta^2$.
 
 3. The bound $\lVert B^{-1} - A^{-1} \rVert \le 2\beta^2 \lVert H \rVert$ from part 2 gives the continuity at $A$. Part 3 also follows from part 2 and @prop:bder-unique.
-:::
-
-::: lean prop:bder-inverse-operators
 :::
 
 For $X = Y = \mathbb{R}^n$ the proposition says that the invertible matrices form an open set, and that the entries of $B^{-1}$ depend smoothly on those of $B$. Cramer's rule gives the same with the determinant, but the determinant does not exist in infinite dimension.

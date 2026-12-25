@@ -1,7 +1,7 @@
 ---
 title: "Hàm Green"
 source: content/N4-ordinary-differential-equations/07-boundary-value/03-bvp-green.md
-source_hash: "93ffde31"
+source_hash: "af690cd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Nếu $y$ và $z$ đều thỏa điều kiện tách tại $a$, các vectơ $(y(
 $$ \int_a^b (L y) \, z \, dt = \int_a^b y \, (L z) \, dt $$ {#eq:bvp-green-identity}
 với mọi $y$, $z$ thỏa @eq:bvp-homogeneous-conditions. Với tích trong $\langle y, z \rangle = \int_a^b y z \, dt$, điều này nói rằng $L$ đối xứng trên không gian hàm này, như một [[symmetric-matrix|ma trận đối xứng]] hay một [[self-adjoint-operator|toán tử tự liên hợp]].
 
-::: proposition prop:bvp-green-symmetric (Hàm Green đối xứng)
+::: proposition prop:bvp-green-symmetric (Hàm Green đối xứng) {lean="none: thư viện này chỉ có tính đối xứng của công thức, chưa có việc hàm Green có dạng này"}
 Cho $L$ ở dạng tự liên hợp @eq:bvp-self-adjoint, với các điều kiện tách @eq:bvp-homogeneous-conditions, và giả sử bài toán thuần nhất chỉ có nghiệm $y = 0$. Với $u$ và $v$ như trên, $C = P (u v' - u' v)$ là một hằng số khác không, và nghiệm của $L y = g$ với @eq:bvp-homogeneous-conditions là @eq:bvp-green-integral với
 $$ G(t, s) = \frac{u\big( \min(t, s) \big) \, v\big( \max(t, s) \big)}{C} . $$
 Đặc biệt, $G(t, s) = G(s, t)$.
@@ -91,9 +91,6 @@ $$ G(t, s) = \frac{u\big( \min(t, s) \big) \, v\big( \max(t, s) \big)}{C} . $$
 Theo @eq:bvp-lagrange với $y = u$ và $z = v$, hàm $P (u' v - u v')$ có đạo hàm $(L u) v - u (L v) = 0$, nên $C$ là hằng số, và $C \ne 0$ vì $P \ne 0$ và $W \ne 0$. Chia cho $P$, phương trình $L y = g$ trở thành $y'' + \frac{P'}{P} y' + \frac{Q}{P} y = \frac{g}{P}$, phương trình này có cùng $u$, $v$ và $W$. Theo @thm:bvp-green, nghiệm của nó là
 $$ y(t) = \int_a^b \frac{u(\min(t, s)) \, v(\max(t, s))}{W(s)} \, \frac{g(s)}{P(s)} \, ds , $$
 và $W(s) P(s) = C$.
-:::
-
-::: lean prop:bvp-green-symmetric
 :::
 
 Ánh xạ $g \mapsto y$ là toán tử tích phân $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ với một nhân liên tục. Theo @thm:asc-integral-operator, nó là một toán tử compact trên $C[a, b]$, và theo mệnh đề trên nó đối xứng: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. Một bài toán $L y + \lambda y = g$ trở thành [[integral-equation|phương trình tích phân]] $y + \lambda \mathcal{G} y = \mathcal{G} g$ thuộc loại trong @def:cmap-integral-equation.

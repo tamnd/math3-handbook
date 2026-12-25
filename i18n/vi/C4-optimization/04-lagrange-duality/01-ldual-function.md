@@ -1,7 +1,7 @@
 ---
 title: "Hàm đối ngẫu"
 source: content/C4-optimization/04-lagrange-duality/01-ldual-function.md
-source_hash: "4b08b86b"
+source_hash: "6634c51c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ q(\lambda, \nu) = \inf_{x \in D} \mathcal{L}(x, \lambda, \nu) , \qquad \lambd
 Nó có thể nhận giá trị $-\infty$.
 :::
 
+::: lean def:ldual-dual-function
+:::
+
 Infimum lấy trên toàn bộ $D$, không có ràng buộc nào. Các ràng buộc chỉ đi vào qua các giá $\lambda_i$ và $\nu_j$ của chúng. Ta dùng chữ $q$ để chữ $g$ còn dành cho các ràng buộc.
 
 ::: proposition prop:ldual-concave (Hàm đối ngẫu là hàm lõm)
@@ -25,6 +28,9 @@ Hàm đối ngẫu là hàm lõm, bất kể các hàm $f$, $g_i$ và $h_j$ là 
 
 ::: proof
 Với một $x \in D$ cố định, ánh xạ $(\lambda, \nu) \mapsto \mathcal{L}(x, \lambda, \nu)$ là afin. Vậy $-q$ là cận trên đúng của các hàm afin $-\mathcal{L}(x, \cdot, \cdot)$, và nó lồi theo @prop:cvxf-supremum.
+:::
+
+::: lean prop:ldual-concave
 :::
 
 @fig:ldual-dual-function vẽ điều này cho @eq:ldual-running. Mỗi $x$, chấp nhận được hay không, cho một đường thẳng $\lambda \mapsto f(x) + \lambda g(x)$, và $q$ là bờ dưới của tất cả các đường thẳng này. Một điểm có $g(x) > 0$ cho một đường đi lên, và một điểm có $g(x) < 0$ cho một đường đi xuống.
@@ -46,6 +52,9 @@ $$ q(\lambda, \nu) = \begin{cases} -\langle b, \nu \rangle & \text{nếu } c + A
 Các ràng buộc là $-x_i \le 0$ với các nhân tử $\lambda_i$ và $Ax - b = 0$ với $\nu$. Vậy
 $$ \mathcal{L}(x, \lambda, \nu) = \langle c, x \rangle - \langle \lambda, x \rangle + \langle \nu, Ax - b \rangle = -\langle b, \nu \rangle + \langle c + A^{\mathsf T} \nu - \lambda, x \rangle . $$
 Một hàm afin của $x$ chỉ bị chặn dưới trên $\mathbb{R}^n$ khi nó là hằng.
+:::
+
+::: lean prop:ldual-lp-dual
 :::
 
 *Chuẩn nhỏ nhất.* Với "cực tiểu hóa $\lVert x \rVert^2$ với ràng buộc $Ax = b$", hàm Lagrange $\lVert x \rVert^2 + \langle \nu, Ax - b \rangle$ là một hàm bậc hai lồi của $x$. Gradient $2x + A^{\mathsf T} \nu$ của nó bằng không tại $x = -\frac12 A^{\mathsf T} \nu$, nên
@@ -108,6 +117,9 @@ $$ q(\lambda, \nu) = -f^*(-A^{\mathsf T} \lambda - C^{\mathsf T} \nu) - \langle 
 Gom các số hạng chứa $x$:
 $$ q(\lambda, \nu) = \inf_x \big( f(x) + \langle A^{\mathsf T} \lambda + C^{\mathsf T} \nu, x \rangle \big) - \langle b, \lambda \rangle - \langle d, \nu \rangle , $$
 và $\inf_x ( f(x) - \langle y, x \rangle ) = -f^*(y)$ với $y = -A^{\mathsf T} \lambda - C^{\mathsf T} \nu$.
+:::
+
+::: lean prop:ldual-conjugate-form
 :::
 
 Vậy một bảng các liên hợp là một bảng các bài toán đối ngẫu. Với "cực tiểu hóa $\lVert x \rVert$ với ràng buộc $Ax = b$", với một chuẩn bất kỳ, liên hợp của chuẩn là hàm chỉ của quả cầu đơn vị của chuẩn đối ngẫu $\lVert \cdot \rVert_*$ trong @sec:cvxf-conjugate. Hàm đối ngẫu là $q(\nu) = -\langle b, \nu \rangle$ khi $\lVert A^{\mathsf T} \nu \rVert_* \le 1$, và $-\infty$ trong trường hợp khác. Thay $\nu$ bằng $-\nu$, bài toán đối ngẫu trở thành "cực đại hóa $\langle b, \nu \rangle$ với ràng buộc $\lVert A^{\mathsf T} \nu \rVert_* \le 1$".

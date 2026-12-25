@@ -1,7 +1,7 @@
 ---
 title: Định lý Vizing
 source: content/D3-graph-theory/06-edge-coloring/03-ecol-vizing.md
-source_hash: "37751b99"
+source_hash: "c1e04b02"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,15 +60,12 @@ Phép đổi chỉ thay đổi các cạnh của $P$, và chỉ các màu $c_0$ 
 Phép đổi trên đường đi cho quạt của @fig:ecol-fan. Màu $c_0 = 3$ tự do tại $u$ và $d = 1$ tự do tại $v_2$, nhưng $d$ không tự do tại $u$. Phép đổi trên đường đi $u v_1 y z$ giải phóng $d$ tại $u$. Bây giờ $d$ tự do tại $v_0$, và $uv_0$ nhận màu 1.
 :::
 
-::: theorem thm:ecol-vizing (Định lý Vizing)
+::: theorem thm:ecol-vizing (Định lý Vizing) {lean="none: thư viện này chỉ có cận dưới, chưa có cận trên của định lý"}
 Mọi đồ thị đơn $G$ đều có $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$.
 :::
 
 ::: proof
 Cận dưới là @eq:col-index-lower. Với cận trên, bắt đầu khi chưa có cạnh nào được tô và áp dụng @thm:ecol-misra-gries một lần cho mỗi cạnh.
-:::
-
-::: lean thm:ecol-vizing
 :::
 
 Chứng minh cần một đồ thị đơn: quạt dùng các đỉnh kề khác nhau của $u$, mỗi đỉnh một cạnh. @sec:ecol-multigraphs chỉ ra rằng các đa đồ thị có thể cần nhiều màu hơn.

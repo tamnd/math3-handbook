@@ -1,0 +1,5 @@
+title: A first look at descriptive set theory and determinacy
+budget: 40
+concepts: [borel-hierarchy, analytic-set, projective-set, lightface-class, suslin-theorem-borel, property-of-baire, perfect-set-property, shoenfield-absoluteness, infinite-game, winning-strategy, determined-game, gale-stewart-theorem, axiom-of-determinacy, banach-mazur-game]
+figures: [f9-dsdt-opening, f9-dsdt-hierarchy, f9-dsdt-analytic, f9-dsdt-separation, f9-dsdt-perfect, f9-dsdt-shoenfield, f9-dsdt-open-game, f9-dsdt-banach-mazur, f9-dsdt-map]
+sources: [kechris1995, moschovakis2009, jech2003, kanamori2003, galestewart1953, mycielskisteinhaus1962, mycielski1964, mycielskiswierczkowski1964, mortondavis1964, shoenfield1961, martin1970, martin1975, harrington1978, oxtoby1957, oxtoby1980, friedman1971, mansfield1970, shelah1984, solovay1970, martinsteel1989, shelahwoodin1990, suslin1917, lusin1917, lebesgue1905, zermelo1913, lagarias2002, manthe2026, mathlib2026]

@@ -1,0 +1,12 @@
+key: bihamshamir1991
+type: article
+authors: [Eli Biham, Adi Shamir]
+title: Differential cryptanalysis of DES-like cryptosystems
+journal: Journal of Cryptology
+volume: 4
+number: 1
+year: 1991
+pages: 3-72
+doi: 10.1007/BF00630563
+open: false
+note: Introduces the table of differences of an S-box, characteristics through many rounds, and the recovery of the last round key, for DES with a reduced number of rounds.

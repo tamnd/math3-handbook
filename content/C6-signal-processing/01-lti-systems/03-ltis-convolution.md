@@ -23,7 +23,7 @@ One output value as a sum of products. Top: the input $x$. Middle: the reversed 
 
 ## The rules
 
-::: proposition prop:ltis-convolution-rules (Rules for the convolution)
+::: proposition prop:ltis-convolution-rules (Rules for the convolution) {lean="none: this library has only that the convolution is commutative and that the unit impulse does not change a signal, not Young's inequality and the other rules"}
 Let $1 \le p \le \infty$, $g, h \in \ell^1$ and $x \in \ell^p$.
 
 (a) $h * x$ exists, it lies in $\ell^p$, and $\lVert h * x \rVert_p \le \lVert h \rVert_1\, \lVert x \rVert_p$ (Young's inequality).
@@ -43,9 +43,6 @@ Let $1 \le p \le \infty$, $g, h \in \ell^1$ and $x \in \ell^p$.
 (c) All three signals have the value $\sum_k h[k]\, x[n-1-k]$ at the time $n$. The last formula follows with $h = \delta$, applied $\lvert k \rvert$ times.
 
 (d) By (a) with $p = 1$, $g * h \in \ell^1$. For each $n$ both sides are the double sum $\sum_{j, k} g[j]\, h[k]\, x[n-j-k]$, added in two different orders. The sum of the sizes is at most $\lVert g \rVert_1 \lVert h \rVert_1 \lVert x \rVert_\infty$. So @thm:fub-fubini for the counting measure allows both orders.
-:::
-
-::: lean prop:ltis-convolution-rules
 :::
 
 Part (a) is @prop:lsp-young-convolution with sums. By (d), two filters one after the other are one filter with the impulse response $g * h$, and by (b) their order does not matter.

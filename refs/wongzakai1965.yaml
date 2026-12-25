@@ -1,0 +1,11 @@
+key: wongzakai1965
+type: article
+authors: [Eugene Wong, Moshe Zakai]
+title: On the convergence of ordinary integrals to stochastic integrals
+journal: Annals of Mathematical Statistics
+volume: 36
+year: 1965
+pages: 1560-1564
+doi: 10.1214/aoms/1177699916
+open: true
+note: Shows that integrals against smooth approximations of Brownian motion converge to the integral that is now named after Stratonovich, not to the Itô integral.

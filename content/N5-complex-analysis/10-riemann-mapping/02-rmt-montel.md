@@ -49,7 +49,7 @@ So $L = M/r$ works. Given $\varepsilon > 0$, the number $\delta = \min(r, \varep
 
 ## Montel's theorem
 
-::: theorem thm:rmt-montel (Montel's theorem)
+::: theorem thm:rmt-montel (Montel's theorem) {lean="none: this library has only that the limits are holomorphic, not that a locally bounded family is normal"}
 A locally bounded family $\mathcal{F} \subseteq H(U)$ is normal. The limits of its convergent sequences are holomorphic on $U$.
 :::
 
@@ -57,9 +57,6 @@ A locally bounded family $\mathcal{F} \subseteq H(U)$ is normal. The limits of i
 Let $(f_k)$ be a sequence in $\mathcal{F}$ and let $(K_n)$ be an exhaustion of $U$. On the compact set $K_1$ the functions $f_k$ are bounded by one number and equicontinuous by @prop:rmt-equicontinuous. The real parts $\operatorname{Re} f_k$ on $K_1$ are then a bounded and equicontinuous family in $C(K_1)$, so by the Arzelà-Ascoli theorem (@thm:asc-arzela-ascoli) a subsequence of them converges uniformly on $K_1$. Apply the theorem again to the imaginary parts of this subsequence. The result is a subsequence $(f_{1, k})$ of $(f_k)$ that converges uniformly on $K_1$.
 
 In the same way $(f_{1, k})$ has a subsequence $(f_{2, k})$ that converges uniformly on $K_2$, and so on. The diagonal sequence $g_k = f_{k, k}$ is a subsequence of $(f_k)$, and from the index $n$ on it is a subsequence of $(f_{n, k})$, as in @prop:asc-diagonal. So $(g_k)$ converges uniformly on every $K_n$. Every compact subset of $U$ lies in some $K_n$, so $(g_k)$ converges locally uniformly. Its limit is holomorphic by @thm:cif-weierstrass.
-:::
-
-::: lean thm:rmt-montel
 :::
 
 We call @thm:rmt-montel **Montel's theorem**. It gives compactness for free once a bound is known, and the bounds in the mapping theorem come from the disc: a family of maps into $\mathbb{D}$ is bounded by $1$. The converse holds too: a normal family is locally bounded (@exr:rmt-montel-converse). So in $H(U)$ a set has a compact closure exactly when it is locally bounded, as in $\mathbb{C}^n$, where a set has a compact closure exactly when it is bounded.

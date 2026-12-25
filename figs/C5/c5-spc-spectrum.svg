@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.93pt" height="150.64pt" viewBox="0 0 371.93 150.64">
 <!-- figure c5-spc-spectrum from figs/C5/c5-spc-spectrum.py, function spectrum; fig:spc-spectrum -->
-<metadata id="m3-figure">{"name": "c5-spc-spectrum", "source": "figs/C5/c5-spc-spectrum.py", "function": "spectrum", "labels": ["fig:spc-spectrum"], "sha256": "37e76ebb1d31db1ef56f0d95846bc266d1d9b35cffee1c84e9fb7dbaac3d4a83", "alt": "Four broken lines over the positions 1 to 6, one for each width sigma. Each line stays near zero for the first three positions and then jumps up at the fourth. The jump is large for sigma = 0.5 and 0.7 and smaller for sigma = 2, whose second and third values already lie near 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "c5-spc-spectrum", "source": "figs/C5/c5-spc-spectrum.py", "function": "spectrum", "labels": ["fig:spc-spectrum"], "sha256": "ce48a02d60040c292c6a4fdcd50156f127f698da2881e586c76408c2d9403ee0", "alt": "Four broken lines over the positions 1 to 6, one for each width sigma. For sigma = 0.5, 0.7 and 1 the line stays near zero for the first three positions and then jumps at the fourth, to about 0.28, 0.46 and 0.65. For sigma = 2 the second and third values already lie near 0.4, and the fourth is near 0.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

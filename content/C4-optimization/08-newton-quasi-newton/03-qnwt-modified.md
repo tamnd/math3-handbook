@@ -50,6 +50,9 @@ $$ \rho_k = \frac{f(x_k) - f(x_k + p_k)}{m_k(0) - m_k(p_k)} . $$ {#eq:qnwt-ratio
 It sets $x_{k+1} = x_k + p_k$ if $\rho_k > \eta$, and $x_{k+1} = x_k$ otherwise. It sets $\Delta_{k+1} = \Delta_k / 4$ if $\rho_k < \frac14$, $\Delta_{k+1} = \min(2 \Delta_k, \Delta_{\max})$ if $\rho_k > \frac34$ and $\lVert p_k \rVert = \Delta_k$, and $\Delta_{k+1} = \Delta_k$ otherwise.
 :::
 
+::: lean def:qnwt-trust-region
+:::
+
 The ball $\lVert p \rVert \le \Delta_k$ is the trust region. It is compact, so @eq:qnwt-tr-sub has a minimizer even when $B_k$ is indefinite. A ratio near $1$ says that the model is good on the ball, and a small ratio says that it is poor.
 
 ## The Cauchy point

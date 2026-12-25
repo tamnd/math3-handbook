@@ -22,7 +22,7 @@ T = np.linspace(0, 30, 601)
 
 ALT = ("Two panels. Left: over the time t from 0 to 30 an accent curve with ripples falls and winds around a dashed "
        "smooth curve. Right: the difference divided by epsilon, over epsilon t from 0 to 3: a slow wave in ink and a "
-       "fast light wave, both between -2.3 and 2.3 and both decaying.")
+       "fast light wave, both between -2 and 2 and both decaying.")
 
 
 @figure("c8-kam-averaging", size=(FULL, 2.3), panels=2, aspect="auto", alt=ALT)

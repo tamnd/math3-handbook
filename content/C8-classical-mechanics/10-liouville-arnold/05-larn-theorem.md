@@ -35,6 +35,9 @@ $$ x(t) = u(\nu_1t, \dots, \nu_mt) , \qquad t \in \mathbb{R} , $$ {#eq:larn-quas
 with a continuous map $u$ on the torus $T^m$. A vector $\nu \in \mathbb{R}^n$ is nonresonant if $\langle z, \nu\rangle \ne 0$ for all $z \in \mathbb{Z}^n$ with $z \ne 0$. Otherwise it is resonant.
 :::
 
+::: lean def:larn-quasi-periodic
+:::
+
 So all motions on an invariant torus are quasi-periodic. In this book periodic motions are a special case, with $m = 1$.
 
 ::: example ex:larn-two-oscillators (Two oscillators with two ratios)
@@ -65,6 +68,9 @@ $$ \lvert A_T(u)\rvert = \left\lvert\frac{e^{iT\langle z, \nu\rangle} - 1}{iT\la
 Both sides are linear in $u$, so the claim holds for all finite sums of such functions. These sums form a complex algebra of continuous functions on the compact torus. The algebra contains $1$, separates points and is closed under conjugation. By @thm:sw-complex it is dense in $C(T^n, \mathbb{C})$. Given $u$ and $\varepsilon > 0$, choose a sum $w$ with $\lvert u - w\rvert \le \varepsilon$ everywhere. Then $\lvert A_T(u) - A_T(w)\rvert \le \varepsilon$ and $\lvert\bar u - \bar w\rvert \le \varepsilon$. So $\lvert A_T(u) - \bar u\rvert \le 3\varepsilon$ for all large $T$, and all $\varphi$.
 
 If an orbit does not meet an open set $V \ne \varnothing$, take a continuous $u \ge 0$ that is $0$ outside $V$ and positive somewhere in it. Its time average is $0$ for all $T$, but $\bar u > 0$. This is a contradiction.
+:::
+
+::: lean prop:larn-weyl
 :::
 
 For sequences in place of flows, such averages are the subject of Weyl's theorem on equal distribution [@weyl1916]. If $\langle z, \nu\rangle = 0$ with $z \ne 0$, then the function $\langle z, \varphi\rangle$ modulo $2\pi$ is constant on each orbit. So no orbit is dense, and the statement fails for $u = e^{i\langle z, \varphi\rangle}$. The proof gives no speed for all $u$. The bound @eq:larn-weyl-rate is poor when some $\lvert\langle z, \nu\rangle\rvert$ is small. These small divisors return in @sec:kam-small-divisors, where @def:kam-diophantine bounds them from below.

@@ -1,7 +1,7 @@
 ---
 title: Cây gán nhãn và ánh xạ
 source: content/D2-combinatorics/08-labelled-structures/05-lbl-trees.md
-source_hash: "86017a9a"
+source_hash: "9a1d32b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Có $n^n$ ánh xạ của $[n]$, theo phép đếm các hàm của D1. @fig:lbl-
 Đồ thị hàm của một ánh xạ của $[12]$. Nó có hai thành phần. Các điểm tuần hoàn 3, 7 và 11 tạo thành một chu trình, và điểm tuần hoàn 5 là một điểm bất động. Mỗi điểm tuần hoàn là gốc của một cây gồm các điểm đến nó đầu tiên, và mỗi cây có màu riêng. Các cung hướng về các chu trình.
 :::
 
-::: theorem thm:lbl-mappings (Ánh xạ)
+::: theorem thm:lbl-mappings (Ánh xạ) {lean="none: thư viện này chỉ có số các ánh xạ, chưa có phân tích và chuỗi"}
 Gọi $\mathcal{M}$ là lớp các ánh xạ, với $m_n = n^n$. Khi đó $\mathcal{M} \cong \operatorname{SET}(\operatorname{CYC}(\mathcal{T}))$, và
 $$ M(x) = \sum_{n \ge 0} n^n \frac{x^n}{n!} = \frac{1}{1 - T(x)} . $$ {#eq:lbl-mappings}
 Các ánh xạ liên thông, có đồ thị hàm liên thông khi xem là đồ thị vô hướng, có chuỗi $\log \frac{1}{1 - T(x)}$.
@@ -63,9 +63,6 @@ Cho $f$ là một ánh xạ của $[n]$, và gọi $Z$ là tập các điểm tu
 Với $c \in Z$, các điểm $i$ có $r(i) = c$ và các cung từ $i$ đến $f(i)$ với $i \ne c$ tạo thành một cây với gốc $c$. Thật vậy, mỗi $i \ne c$ như vậy có một cung hướng về $c$, và đường đi từ $i$ kết thúc tại $c$. Vậy $f$ cho một tập các chu trình, các chu trình của $f$ trên $Z$, trong đó mỗi điểm tuần hoàn mang một cây có gốc. Ngược lại, một tập các chu trình cây như vậy cho lại $f$: gửi mỗi điểm không phải gốc đến cha của nó, và mỗi gốc đến gốc tiếp theo trên chu trình của nó. Các ánh xạ này là ngược của nhau. Vậy $\mathcal{M} \cong \operatorname{SET}(\operatorname{CYC}(\mathcal{T}))$, và chuỗi là $\exp \log \frac{1}{1 - T} = \frac{1}{1 - T}$.
 
 Một thành phần của đồ thị hàm là một chu trình các cây. Vậy các ánh xạ liên thông tạo thành $\operatorname{CYC}(\mathcal{T})$, với chuỗi $\log \frac{1}{1 - T}$.
-:::
-
-::: lean thm:lbl-mappings
 :::
 
 Với $n = 3$, @eq:lbl-mappings cho $3! \, [x^3] (T + T^2 + T^3) = 6 \bigl( \frac32 + 2 + 1 \bigr) = 27 = 3^3$. Số ánh xạ liên thông của $[n]$ là $1, 3, 17, 142, 1569$ với $n \le 5$. Trong `examples/D2/labelled`, hàm `Mappings` tính $T$ bằng cách lặp $T \gets x \exp T$, rồi các hệ số của $1/(1 - T)$. Bài kiểm thử so sánh chúng với $n^n$ với $n \le 11$.
