@@ -102,7 +102,7 @@ func TestRecipGamma(t *testing.T) {
 		t.Errorf("1/Gamma(2+3i): error %.1e", e)
 	}
 	for n := 0; n < 4; n++ {
-		if v := cmplx.Abs(RecipGamma(complex(float64(-n), 0), 32, math.Pi*32/24, 6.0/32)); v > 1e-11 {
+		if v := cmplx.Abs(RecipGamma(complex(float64(-n), 0), 40, math.Pi*40/24, 6.0/40)); v > 1e-11 {
 			t.Errorf("1/Gamma(%d) = %.1e, want 0", -n, v)
 		}
 	}

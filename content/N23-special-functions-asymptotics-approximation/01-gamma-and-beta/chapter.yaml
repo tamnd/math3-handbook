@@ -1,0 +1,5 @@
+title: "The gamma and beta functions"
+budget: 38
+concepts: [log-convex-function, bohr-mollerup-theorem, digamma-function, polygamma-function, gauss-multiplication-formula, gauss-digamma-theorem, dirichlet-simplex-integral, hankel-contour, incomplete-gamma-function, error-function, pochhammer-symbol]
+figures: [n23-gmfn-impostor, n23-gmfn-chords, n23-gmfn-digamma, n23-gmfn-strip, n23-gmfn-simplex, n23-gmfn-p-balls, n23-gmfn-contour, n23-gmfn-erfc, n23-gmfn-errors]
+sources: [andrewsaskeyroy1999, olver2026, artin1931, davis1959, gauss1813b, raabe1843, kummer1847b, holder1886, remmert1996, schmelzertrefethen2007, mathlib2026]

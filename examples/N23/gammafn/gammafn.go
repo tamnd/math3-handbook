@@ -54,12 +54,11 @@ func tail(k, c int) float64 {
 	return s
 }
 
-// region shift
-
 // LogGammaShift returns Log Gamma(z) for z outside (-inf, 0]. It moves z to
 // the right by m steps and uses the terms k = 1, ..., K of the power series at
 // the integer c that is next to z + m.
 func LogGammaShift(z complex128, m, K int) complex128 {
+	// region shift
 	c := m + int(math.Ceil(real(z)))
 	w := z + complex(float64(m-c), 0)
 	sum, harmonic := complex(0, 0), 0.0
@@ -77,9 +76,8 @@ func LogGammaShift(z complex128, m, K int) complex128 {
 		sum -= cmplx.Log(z + complex(float64(j), 0))
 	}
 	return sum
+	// endregion
 }
-
-// endregion
 
 // steps returns numbers m and K for which the error of the power series is
 // below the rounding error.
@@ -144,21 +142,19 @@ func GaussDigamma(p, q int) float64 {
 	return s
 }
 
-// region contour
-
 // RecipGamma returns the trapezoidal sum for 1/Gamma(z) with n nodes (n even)
 // and the step h on the parabola t = mu (1 + iu)^2. The nodes are
 // u = (k + 1/2)h.
 func RecipGamma(z complex128, n int, mu, h float64) complex128 {
+	// region contour
 	sum := complex(0, 0)
 	for k := -n / 2; k < n/2; k++ {
 		s := complex(1, (float64(k)+0.5)*h)
 		sum += cmplx.Exp(complex(mu, 0)*s*s) * cmplx.Pow(s, 1-2*z)
 	}
 	return cmplx.Pow(complex(mu, 0), 1-z) * sum * complex(h/math.Pi, 0)
+	// endregion
 }
-
-// endregion
 
 // Erfcx returns exp(x^2) erfc(x) for x >= 0 by the trapezoidal rule with n
 // nodes on the parabola of RecipGamma, with mu = pi n/24 and h = 6/n.
