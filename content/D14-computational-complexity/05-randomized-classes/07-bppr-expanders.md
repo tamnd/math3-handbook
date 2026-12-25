@@ -56,7 +56,7 @@ So $h(G) \geq \frac{d - \lambda}{2}$ for the edge expansion $h(G)$ of D3. This i
 ::: remark rem:bppr-bipartite (Bipartite expanders)
 Codes use graphs with two sides in which each small set on the left has many neighbours on the right (@def:expc-expander). An expander graph gives such a graph: take two copies of $V$ and join $u$ on the left with $v$ on the right for each edge $uv$. For a set $S$ let $N(S)$ be the set of its neighbours, and put $\sigma = \lambda / d$. There is no edge from $S$ to $T = V \setminus N(S)$. With $e(S, T) = 0$ the mixing lemma gives, after squaring,
 $$ |S| \, |T| \leq \sigma^2 (n - |S|)(n - |T|) , \qquad \text{hence} \qquad |N(S)| \geq \frac{|S|}{\sigma^2 + (1 - \sigma^2) \frac{|S|}{n}} . $$
-So small sets grow by a factor near $\sigma^{-2}$. The codes of D5 need more, a factor above $\frac d2$. No bound for $\lambda$ gives this in general.
+So small sets grow by a factor near $\sigma^{-2}$. The codes of D5 need a factor above $\frac d2$. This bound cannot give it, since for large graphs $\sigma^{-2}$ is at most about $\frac{d^2}{4(d - 1)}$ (@exr:bppr-lower-bound).
 :::
 
 ## Every size

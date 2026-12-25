@@ -60,7 +60,7 @@ A set $A$ is in $\mathrm{RL}$ if a probabilistic machine with the error of $\mat
 The [[undirected-connectivity-problem|**undirected path problem**]] $\mathrm{UPATH}$ is the set of the words $\langle G, s, t \rangle$ such that $G$ is a graph without loops and parallel edges, given by its adjacency matrix, and $G$ has a path between its vertices $s$ and $t$.
 :::
 
-The condition on the time is needed. A machine with few cells can run longer than any polynomial on some coins (@exr:bppr-long-run). As for $\mathrm{RP}$ and $\mathrm{NP}$, we have $\mathrm{L} \subseteq \mathrm{RL} \subseteq \mathrm{NL}$.
+The condition on the time matters. Without it, a machine could toss coins until it has seen $n$ heads in a row. It needs only a counter for this, but the expected time is more than $2^n$. As for $\mathrm{RP}$ and $\mathrm{NP}$, we have $\mathrm{L} \subseteq \mathrm{RL} \subseteq \mathrm{NL}$.
 
 ::: theorem thm:bppr-walk (Aleliunas, Karp, Lipton, Lovász, Rackoff) {lean="none: Mathlib has no machines with bounded space"}
 $\mathrm{UPATH} \in \mathrm{RL}$.
@@ -82,7 +82,7 @@ Cut the $2nk$ steps into $2n$ blocks of $k$ steps. In each block, from whatever 
 
 For the row of $30$ rooms of the chapter opening the walk needs about $1000$ steps to spread out, and the machine keeps only two numbers below $30$ and a counter.
 
-Can the coins be removed? The answer for this problem is yes, and it was found $29$ years later.
+Can the coins be removed? For this problem they can.
 
 ::: theorem thm:bppr-reingold (Reingold) {lean="none: stated only; the proof is long"}
 $\mathrm{UPATH} \in \mathrm{L}$.
