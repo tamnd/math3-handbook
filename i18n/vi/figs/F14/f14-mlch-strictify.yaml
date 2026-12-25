@@ -1,0 +1,4 @@
+# The labels of figs/F14/f14-mlch-strictify.py in Vietnamese.
+'$	ext{value at } I$': '$	ext{giá trị tại } I$'
+alt:
+  f14-mlch-strictify: "Hai hình vuông. Bên trái: hàm tử Lambda đi từ C ở góc trên bên trái tới E(C) ở góc trên bên phải. Mũi tên trái đi xuống C và là ánh xạ đồng nhất, mũi tên phải đi xuống C và lấy giá trị tại I, và cạnh dưới là một dấu bằng. Bên phải, với một vật: A đi tới cặp gồm A nhân với chỗ trống và alpha, cặp này đi xuống A nhân I, và đẳng cấu rho dẫn từ đó tới A."
