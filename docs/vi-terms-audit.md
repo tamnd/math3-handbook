@@ -4606,6 +4606,13 @@ Terms that the plan homes, by chapter:
 | 11 | one-sided and two-sided boundary point; density gap; frozen coefficients | điểm một phía và điểm hai phía; khe mật độ; hệ số đóng băng |
 | 12 | second variation of area; stable minimal hypersurface; Simons' identity; Simons cone | biến phân bậc hai của diện tích; siêu mặt cực tiểu ổn định; đồng nhất thức Simons; nón Simons |
 | 12 | sub-calibration; entire minimal graph; Bernstein problem | định cỡ dưới; đồ thị cực tiểu toàn cục; bài toán Bernstein |
+| 12 | second fundamental form; principal curvature, principal direction; unit normal field | dạng cơ bản thứ hai; độ cong chính, phương chính; trường pháp tuyến đơn vị |
+| 12 | equation of Codazzi; moving frame; conformal change | phương trình Codazzi; mục tiêu động; phép biến đổi bảo giác |
+| 12 | stability inequality; stability test; test function; bump | bất đẳng thức ổn định; phép thử tính ổn định; hàm thử; bướu |
+| 12 | quarter plane; profile; cost of a curve, price of a segment; catenoid | góc phần tư; biên dạng; chi phí của một đường cong, giá của một đoạn; mặt dây xích |
+| 12 | singular minimizing cone; isolated singular point; sharp (dimension) | nón cực tiểu hóa kỳ dị; điểm kỳ dị cô lập; (số chiều) là tốt nhất |
+| 12 | tangent cone; homology class; preprint, claim, refereed | nón tiếp xúc; lớp đồng điều; bản thảo, tuyên bố, được bình duyệt |
+| 12 | reach (of a grid step); polygon (as a curve); pivot; tridiagonal; first eigenvalue | tầm với; đường gấp khúc; phần tử trụ; ba đường chéo; trị riêng đầu tiên |
 
 Volumes named in the front and back matter: N33 Bài toán biên tự do; N34 Mặt cực tiểu và lý thuyết min-max; G44 Mặt cực tiểu và độ cong vô hướng; N46 Giải tích hình học tiệm cận; N52 Độ đo điều hòa và tính khả trường.
 
