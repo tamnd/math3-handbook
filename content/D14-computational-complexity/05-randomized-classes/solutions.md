@@ -214,8 +214,9 @@ theorem vote_error {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsProbab
     (hX : ∀ i, μ[X i] ≤ p) (k : ℕ) :
     μ.real {ω | (k : ℝ) / 2 ≤ ∑ i ∈ Finset.range k, X i ω} ≤
       Real.exp (-2 * k * (1 / 2 - p) ^ 2) := by
-  have hind' : iIndepFun (fun i ω => X i ω - μ[X i]) μ :=
-    hind.comp (fun i x => x - μ[X i]) (fun i => measurable_id.sub_const _)
+  have hshift (c : ℕ → ℝ) : iIndepFun (fun i ω => X i ω - c i) μ :=
+    hind.comp (fun i x => x - c i) (fun i => measurable_id.sub_const (c i))
+  have hind' : iIndepFun (fun i ω => X i ω - μ[X i]) μ := hshift fun i => μ[X i]
   have hsub : ∀ i < k,
       HasSubgaussianMGF (fun ω => X i ω - μ[X i]) ((‖(1 : ℝ) - 0‖₊ / 2) ^ 2) μ :=
     fun i _ => hasSubgaussianMGF_of_mem_Icc (hm i).aemeasurable (.of_forall (h01 i))
@@ -230,7 +231,7 @@ theorem vote_error {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsProbab
     intro ω hω
     have hsum : ∑ i ∈ Finset.range k, μ[X i] ≤ k * p := by
       simpa using Finset.sum_le_card_nsmul (Finset.range k) (fun i => μ[X i]) p (fun i _ => hX i)
-    simp only [Set.mem_setOf_eq, Finset.sum_sub_distrib] at hω ⊢
+    simp only [Set.mem_ofPred_eq, Finset.sum_sub_distrib] at hω ⊢
     linarith
   refine (measureReal_mono hset).trans (key.trans (le_of_eq ?_))
   congr 1
