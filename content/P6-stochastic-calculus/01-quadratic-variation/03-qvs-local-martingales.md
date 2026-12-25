@@ -59,7 +59,7 @@ $$ \mathbb{E}[N_t^2] = \mathbb{E}\Big[\sum_{k=1}^m \Delta_k^2\Big] \le \mathbb{E
 Each path of $N$ is uniformly continuous on $[0, t]$, so $\max_k \lvert \Delta_k \rvert \to 0$ as the mesh tends to $0$. The maximum is at most $2n$, so by dominated convergence $\mathbb{E}[N_t^2] = 0$. Hence $M_{S_n \wedge t} = 0$ almost surely for each $t$, and letting $n \to \infty$, $M_t = 0$ almost surely. Taking all rational $t$ at once and using continuity, $M_t = 0$ for all $t$ almost surely.
 :::
 
-So a nonconstant continuous local martingale has paths of infinite variation, like the Brownian paths of @prop:bpth-infinite-variation.
+So a nonconstant continuous local martingale has, with positive probability, paths of infinite variation, like the Brownian paths of @prop:bpth-infinite-variation.
 
 ::: definition def:qvs-strict (Strict local martingale)
 A continuous local martingale that is not a martingale is a **strict local martingale**.

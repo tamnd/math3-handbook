@@ -82,7 +82,7 @@ $W$ is continuous with $W_0 = 0$, and $W_t - W_s = \rho (B^1_t - B^1_s) + \sqrt{
 
 ::: solution exr:qvs-stopped-h2
 1. $M^\tau$ is a continuous local martingale with the start $0$, and by @exr:qvs-stopped-bracket $\langle M^\tau \rangle_\infty = \lim_t \langle M \rangle_{\tau \wedge t} = \langle M \rangle_\tau$. Apply @prop:qvs-h2-bracket to $M^\tau$.
-2. By part 2 of @prop:ctm-recurrence the path enters $(1, \infty)$, so by continuity it reaches $1$, and $\tau < \infty$. Hence $B^\tau_t \to B_\tau = 1$. If $B^\tau$ were in $\mathbb{H}^2$, then $0 = B^\tau_0 = \mathbb{E}[B^\tau_\infty \mid \mathcal{F}_0] = 1$. So $B^\tau \notin \mathbb{H}^2$, and by part 1, $\mathbb{E}[\tau] = \mathbb{E}[\langle B \rangle_\tau] = \infty$.
+2. By part 2 of @prop:ctm-recurrence the path almost surely enters $(1, \infty)$, so by continuity it reaches $1$, and $\tau < \infty$. Hence $B^\tau_t \to B_\tau = 1$. If $B^\tau$ were in $\mathbb{H}^2$, then $0 = B^\tau_0 = \mathbb{E}[B^\tau_\infty \mid \mathcal{F}_0] = 1$. So $B^\tau \notin \mathbb{H}^2$, and by part 1, $\mathbb{E}[\tau] = \mathbb{E}[\langle B \rangle_\tau] = \infty$.
 :::
 
 ::: solution exr:qvs-poisson-rate-three

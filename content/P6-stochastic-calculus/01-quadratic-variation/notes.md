@@ -8,7 +8,7 @@ Norbert Wiener (1923) built the measure on continuous paths that we now call Bro
 
 Paul-André Meyer (1962, 1963) proved the continuous-time form of this splitting for supermartingales of class D, and its uniqueness [@meyer1962; @meyer1963]. For a square-integrable martingale $M$ it gives the increasing process $\langle M \rangle$ with $M^2 - \langle M \rangle$ a martingale. Kiyosi Itô and Shinzo Watanabe (1965) introduced local martingales, which become martingales after stopping [@itowatanabe1965]. Hiroshi Kunita and Shinzo Watanabe (1967) built the covariation $\langle M, N \rangle$, proved the inequality of @thm:qvs-kunita-watanabe, and used the space of square-integrable martingales and its norm to define the stochastic integral [@kunitawatanabe1967].
 
-The proof of @thm:qvs-bracket in this chapter avoids the general decomposition of Meyer. For continuous paths, a bound on the fourth moments of the sums of squares and Doob's inequality are enough.
+The proof of @thm:qvs-bracket in this chapter avoids the general decomposition of Meyer. For continuous paths, a bound on the second moments of the sums of squares and Doob's inequality are enough.
 
 ## Where it goes
 

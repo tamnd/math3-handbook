@@ -18,7 +18,7 @@ Take one Brownian path on $[0, 1]$ on a grid of $1000$ steps (Go, seed $1$), and
 The sums of squares settle near $1$, and their spread shrinks like $n^{-1/2}$. The sums of absolute increments grow like $\sqrt n$.
 :::
 
-@fig:qvs-sums shows the two sums on one path for all $n$ up to $4096$.
+@fig:qvs-sums shows the two sums on one path for $n = 1, 2, 4, \ldots, 4096$.
 
 ::: figure fig:qvs-sums {fig=p6-qvs-sums width=0.95 panels=2}
 One Brownian path on $[0, 1]$, cut into $n$ equal pieces for $n = 1, 2, 4, \ldots, 4096$. (a) The sum of the squared increments against $n$, which settles at $1$. (b) The sum of the absolute increments against $n$, with the dashed curve $\sqrt{2n/\pi}$ of its mean; both axes are logarithmic.
