@@ -17,7 +17,7 @@ Input: a whole number $k \ge 1$, a grid size $N$ and a reach $q$.
 4. To improve the result, solve $u' = \cos\theta$, $v' = \sin\theta$ and @eq:scon-profile from the point $(1, 0)$ with $\theta = \frac{\pi}{2}$ up to the first point $(b, b)$ on the diagonal. Divide the cost of this curve by $b^{2k+1}$. If the curve does not meet the diagonal, this step gives no candidate.
 :::
 
-The price of a segment is computed exactly, up to rounding: $(uv)^k$ is a polynomial of degree $2k$ along the segment, and four Gauss points integrate degree $7$ without error.
+For $k \le 3$ the price of a segment is computed exactly, up to rounding: $(uv)^k$ is a polynomial of degree $2k \le 6$ along the segment, and four Gauss points integrate degree $7$ without error.
 
 ```go file=examples/N20/simonscone/simonscone.go region=segment
 // Point is a point (u, v) of the closed quarter plane.

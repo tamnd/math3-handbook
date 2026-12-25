@@ -5,7 +5,7 @@ title: The Simons cone and the Bernstein problem
 A surface of least area in $\mathbb{R}^3$ has no corners and no tips. In $\mathbb{R}^8$ this is false, and the first example is a cone over a product of two spheres of dimension three. @fig:scon-opening shows the question for three such cones. Each surface with the symmetry of the cone is a curve in a quarter plane, and the cone is the diagonal. Can another curve from the same point to an axis be cheaper?
 
 ::: figure fig:scon-opening {fig=n20-scon-opening width=0.95}
-Curves in the quarter plane with the weight $(uv)^k$. The straight line from $(1, 1)$ to $0$ is the cone. The other curve is a surface in balance that ends on the axis. (a) $k = 1$: it is cheaper than the diagonal. (b) $k = 2$: it is cheaper by $0.00003$. (c) $k = 3$: the curve in balance that starts on the axis never meets the diagonal, and the diagonal is the cheapest.
+Curves in the quarter plane with the weight $(uv)^k$. The straight line from $(1, 1)$ to $0$ is the cone. The other curve is a surface in balance that ends on the axis. (a) $k = 1$: it is cheaper than the diagonal. (b) $k = 2$: it is cheaper by $0.00003$. (c) $k = 3$: in the computation the curve in balance that starts on the axis does not meet the diagonal. By @prop:scon-curves the diagonal is the cheapest.
 :::
 
 This chapter proves the main theorem of the volume: a set of least perimeter in $\mathbb{R}^n$ has a smooth boundary for $n \le 7$, and its singular set has dimension at most $n - 8$ for larger $n$. It also proves that the number $8$ is right. A second question gets the same answer: a function on all of $\mathbb{R}^m$ whose graph is a minimal surface is affine for $m \le 7$.

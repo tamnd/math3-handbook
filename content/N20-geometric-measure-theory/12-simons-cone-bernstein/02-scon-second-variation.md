@@ -10,7 +10,7 @@ In this chapter a *hypersurface* $M$ of $\mathbb{R}^n$ is a submanifold of class
 
 $$ A(\sigma, \tau) = D_\sigma \nu \cdot \tau . $$
 
-This bilinear form is the *second fundamental form* of $M$. It is symmetric, and $D_\sigma \nu$ is tangent to $M$ since $\lvert \nu \rvert = 1$. Its eigenvalues $\kappa_1, \dots, \kappa_{n-1}$ are the principal curvatures. We write
+This bilinear form is the *second fundamental form* of $M$. It is symmetric, since $\partial_i \nu \cdot \partial_j X = -\nu \cdot \partial_i \partial_j X$ in a parametrization $X$ of $M$. And $D_\sigma \nu$ is tangent to $M$, since $\lvert \nu \rvert = 1$. Its eigenvalues $\kappa_1, \dots, \kappa_{n-1}$ are the principal curvatures. We write
 
 $$ H = \kappa_1 + \dots + \kappa_{n-1}, \qquad \lvert A \rvert^2 = \kappa_1^2 + \dots + \kappa_{n-1}^2 . $$
 

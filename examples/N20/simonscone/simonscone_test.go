@@ -60,6 +60,13 @@ func TestGrid(t *testing.T) {
 			t.Errorf("k = %d: the grid path costs more than the diagonal", i+1)
 		}
 	}
+	fine := map[int][]float64{20: {0.46298, 0.28284, 0.20203}, 40: {0.46282, 0.28284, 0.20203}, 80: {0.46279, 0.28284, 0.20203}}
+	for n, row := range fine {
+		for i, w := range row {
+			c, _ := GridLeast(i+1, n, 6)
+			near(t, "grid of the exercise", c, w, 0.6e-5)
+		}
+	}
 	if _, end := GridLeast(3, 40, 6); end.U != 0 || end.V != 0 {
 		t.Errorf("k = 3: the grid path ends at %v", end)
 	}

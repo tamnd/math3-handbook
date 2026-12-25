@@ -12,14 +12,14 @@ The theorem of Bernstein speaks of graphs, and graphs are stable (@exr:scon-grap
 - For $n = 4$ it is yes by Chodosh and Li [@chodoshli2024]. They gave a second proof [@chodoshli2023], and Catino, Mastrolia and Roncoroni gave one with a conformal change of the metric [@catinomastroliaroncoroni2024].
 - For $n = 5$ it is yes by Chodosh, Li, Minter and Stryker, published in 2026 [@chodoshlimintstryker2026].
 - For $n = 6$ a preprint of Mazet of May 2024 claims the answer yes [@mazet2024]. We found no journal reference for it.
-- For $n = 7$ a preprint of Hong, Li and Wang of September 2026, with a third version of December 17, 2026, claims the answer yes [@hongliwang2026].
+- For $n = 7$ a preprint of Hong, Li and Wang of September 2026, with a fourth version of December 24, 2026, claims the answer yes [@hongliwang2026].
 - For $n \ge 8$ the answer is no. The solution of @rem:scon-nonaffine gives a counterexample for $n = 9$, and the smooth surfaces of @fig:scon-foliation give one for $n = 8$. They are boundaries of perimeter minimizers [@bombieri1969; @hardtsimon1985], so they are stable. Products with lines give one for each larger $n$.
 
 The difficulty is the area. If the part of $M$ in a ball of radius $R$ has an area of at most $C R^{n-1}$ for all $R$, then curvature estimates of Schoen, Simon and Yau give the answer for $n \le 6$ [@schoensimonyau1975]. @exr:scon-ssy treats a simple case. A minimizer has such a bound for the area by comparison with the ball. A complete stable hypersurface comes without one.
 
 ## Singular points and small changes
 
-For $n = 8$ singular points of minimizers exist, but they are rare. Hardt and Simon showed for minimizers in $\mathbb{R}^8$ that a small change of the boundary data removes the singular points [@hardtsimon1985]. Smale proved the corresponding result for homology classes in manifolds of dimension $8$, with a small change of the metric [@smale1993]. Chodosh, Mantoulidis and Schulze extended both to the dimensions $9$ and $10$, published in 2026 [@chodoshmantoulidisschulze2026]. A preprint of these authors with Wang of June 2025 claims the dimension $11$ [@chodoshmantoulidisschulzewang2025]. Whether singular points can be removed by small changes in every dimension is open, as far as we know.
+For $n = 8$ singular points of minimizers exist, but they are rare. Hardt and Simon showed for minimizers in $\mathbb{R}^8$ that a small change of the boundary data removes the singular points [@hardtsimon1985]. Smale proved the corresponding result for homology classes in manifolds of dimension $8$, with a small change of the metric [@smale1993]. Chodosh, Mantoulidis and Schulze extended both to the dimensions $9$ and $10$, published in 2026 [@chodoshmantoulidisschulze2026]. A preprint of these authors with Wang of June 2025 claims the dimension $11$ [@chodoshmantoulidisschulzewang2025]. As of December 2026, it is open, as far as we know, whether small changes can remove the singular points in every dimension.
 
 ## The shape of the singular set
 

@@ -61,6 +61,8 @@ Let $k \ge 3$. The set $E = \{ \lvert x \rvert < \lvert y \rvert \}$ is a perime
 ::: proof
 Let $W$ be a bounded open set, and let $F$ be a measurable set that differs from $E$ only in a compact set $K \subset W$. We show $P(E; W) \le P(F; W)$, and we may suppose that $P(F; W)$ is finite. Then $F$ has locally finite perimeter.
 
+*The perimeter of $E$.* Away from $0$ the boundary of $E$ is smooth, and by @prop:scon-weight its area in each ball is finite. For $X \in C_c^1(\mathbb{R}^n; \mathbb{R}^n)$ and the function $\zeta_\varepsilon$ below we apply @prop:fper-lipschitz to $\zeta_\varepsilon X$ and let $\varepsilon \to 0$. The term with $\nabla \zeta_\varepsilon$ is at most $C \varepsilon^{n-1}$. So $E$ has locally finite perimeter, $\lvert D 1_E \rvert$ is the area measure of the cone, and the point $0$ has measure $0$.
+
 *Fluxes.* Let $\eta \in C_c^\infty(W)$ with $0 \le \eta \le 1$ and $\eta = 1$ in a neighborhood of $K$. For small $\varepsilon > 0$ let $\zeta_\varepsilon$ be a smooth function with $0 \le \zeta_\varepsilon \le 1$, $\zeta_\varepsilon = 0$ in $B(0, \varepsilon)$, $\zeta_\varepsilon = 1$ outside $B(0, 2\varepsilon)$ and $\lvert \nabla \zeta_\varepsilon \rvert \le \frac{2}{\varepsilon}$. The field $X = \eta \zeta_\varepsilon \xi$ is of class $C_c^1$. We use @eq:fper-normal for $E$ and for $F$. Outside $K$ the sets agree, and in $K$ we have $\eta = 1$. So
 
 $$ \int \eta \zeta_\varepsilon \, d \lvert D 1_E \rvert - \int X \cdot \nu_F \, d \lvert D 1_F \rvert = \int_{E \setminus F} \operatorname{div}(\zeta_\varepsilon \xi) - \int_{F \setminus E} \operatorname{div}(\zeta_\varepsilon \xi) . $$ {#eq:scon-flux}
@@ -71,7 +73,7 @@ By @lem:scon-subcalibration $\operatorname{div} \xi \le 0$ in $E \setminus F$ an
 
 $$ \int \eta \zeta_\varepsilon \, d \lvert D 1_E \rvert \le \int \eta \, d \lvert D 1_F \rvert + C \varepsilon^{n-1} . $$
 
-*The limit.* Let $\varepsilon \to 0$. The point $0$ has $\lvert D 1_E \rvert$-measure $0$, so $\int \eta \, d \lvert D 1_E \rvert \le \int \eta \, d \lvert D 1_F \rvert$. In the open set $W \setminus K$ the two measures are equal, and $\eta = 1$ on $K$. We add $\int_{W \setminus K} (1 - \eta) \, d \lvert D 1_E \rvert$ to both sides and get $P(E; W) \le P(F; W)$.
+*The limit.* Let $\varepsilon \to 0$. Since $\lvert D 1_E \rvert(\{0\}) = 0$, we get $\int \eta \, d \lvert D 1_E \rvert \le \int \eta \, d \lvert D 1_F \rvert$. In the open set $W \setminus K$ the two measures are equal, and $\eta = 1$ on $K$. We add $\int_{W \setminus K} (1 - \eta) \, d \lvert D 1_E \rvert$ to both sides and get $P(E; W) \le P(F; W)$.
 
 *The singular set.* Outside $0$ the cone is a smooth hypersurface with $E$ on one side. Suppose that $0$ is a regular point, with tangent plane $P$. Each ray of the cone is a curve in the boundary that starts at $0$, so it lies in $P$. But the cone contains $(e, e')$ and $(e, -e')$ for all unit vectors $e$ and $e'$, and these vectors span $\mathbb{R}^{2k+2}$. This is a contradiction.
 :::
@@ -97,20 +99,20 @@ Let $k \ge 3$. Each piecewise $C^1$ curve in the closed quarter plane from $(1, 
 :::
 
 ::: proof
-The cost is symmetric in $u$ and $v$, so we may reflect the parts of $\gamma$ above the diagonal. Then $\gamma$ lies in $\{ 0 \le v \le u \}$ and ends at a point $(a, 0)$ with $a \ge 0$. The cost is continuous under approximation by polygons with convergent lengths. So let $\gamma$ be a polygon that has $a > 0$ and lies in $\{ 0 < v < u \}$ except for its end points. We may cut out loops, which makes the cost smaller, so $\gamma$ is injective.
+The cost is continuous under approximation by polygons with convergent lengths. So let $\gamma$ be a polygon. The cost is symmetric in $u$ and $v$, so we may reflect the parts of $\gamma$ above the diagonal. Then $\gamma$ lies in $\{ 0 \le v \le u \}$ and ends at a point $(a, 0)$ with $a \ge 0$. After one more small change $a > 0$, and $\gamma$ lies in $\{ 0 < v < u \}$ except for its end points. We may cut out loops, which makes the cost smaller, so $\gamma$ is injective.
 
 The polygon, the segment from $(a, 0)$ to $0$ and the diagonal bound a region $D$. In the plane let $Y = (uv)^k (\xi_u, \xi_v)$, where $(\xi_u, \xi_v) = (u^3, -v^3) / \sqrt{u^6 + v^6}$. By the formula for the divergence in polar coordinates in both factors, $\operatorname{div} Y = (uv)^k \operatorname{div} \xi$. This is at least $0$ in $D$ by @lem:scon-subcalibration. The outward flux of $Y$ is $0$ through the axis, where $(uv)^k = 0$. Through the diagonal it is $- \int (uv)^k \, ds = - \frac{\sqrt2}{2k+1}$, since $(\xi_u, \xi_v)$ is a unit vector that points into $D$. Through $\gamma$ it is at most the cost of $\gamma$. The sum is $\int_D \operatorname{div} Y \ge 0$, and this is the claim.
 :::
 
 ## Minimal surfaces on both sides
 
-Bombieri, De Giorgi and Giusti used exact solutions of the equation of minimal surfaces. By @eq:scon-profile a minimal hypersurface with the symmetry of the cone belongs to a curve with $\theta' = k ( \frac{\cos \theta}{v} - \frac{\sin \theta}{u} )$. We start at the point $(1, 0)$ of the axis in the direction $\theta = \frac{\pi}{2}$, and scale the solution. @fig:scon-foliation shows the result for $k = 3$. In the computation the curves do not meet the diagonal, they come near to it at infinity, and they fill the two sides without crossing. Then the unit normals of all these surfaces form a field with divergence $0$, a calibration.
+Bombieri, De Giorgi and Giusti used exact solutions of the equation of minimal surfaces. By @eq:scon-profile a minimal hypersurface with the symmetry of the cone belongs to a curve with $\theta' = k ( \frac{\cos \theta}{v} - \frac{\sin \theta}{u} )$. We start at the point $(1, 0)$ of the axis in the direction $\theta = \frac{\pi}{2}$, and scale the solution. @fig:scon-foliation shows the result for $k = 3$. In the computation the curves do not meet the diagonal, they come near to it at infinity, and they fill the two sides without crossing. If this holds for the exact curves, the unit normals of all these surfaces form a field with divergence $0$, a calibration.
 
 ::: figure fig:scon-foliation {fig=n20-scon-foliation width=0.75}
 Curves of minimal hypersurfaces in $\mathbb{R}^8$ on both sides of the Simons cone, for $k = 3$. All curves on one side are scaled copies of one curve. A numerical solution of @eq:scon-profile.
 :::
 
-Hardt and Simon proved that such smooth surfaces exist on both sides of each minimizing cone with an isolated singular point [@hardtsimon1985]. With these surfaces they showed that a small change of the data removes the singular points in $\mathbb{R}^8$ (Section 12.8). For $k = 1$ and $k = 2$ the same curve crosses the diagonal again and again, and its first part gives the cheaper curves in the table of Section 12.1.
+Hardt and Simon proved that such smooth surfaces exist on both sides of each minimizing cone with an isolated singular point [@hardtsimon1985]. With these surfaces they showed that a small change of the data removes the singular points in $\mathbb{R}^8$ (Section 12.8). For $k = 1$ and $k = 2$ the same curve crosses the diagonal several times in a computation. Its first part gives the cheaper curves in the table of Section 12.1.
 
 ::: check chk:scon-simons-cone
 1. Which part of the proof of @thm:scon-simons fails for $k = 2$?

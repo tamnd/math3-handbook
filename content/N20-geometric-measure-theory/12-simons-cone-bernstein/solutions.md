@@ -111,7 +111,7 @@ By the last solution $\lvert A \rvert^2 = \frac{1}{r^2} \bigl( p \frac{b^2}{a^2}
 ::: solution exr:scon-seven
 Here $n = p + q + 2 = 8$ and $c = p + q = 6$. Since $6 \le \frac{25}{4}$, all five cones are stable by @prop:scon-cone-stability: $(p, q) = (1, 5), (2, 4), (3, 3), (4, 2), (5, 1)$.
 
-The answer does not show which of them have least area. Stability compares the cone only with small changes away from the vertex. For $p = q = 3$ the field of Section 12.6 gives the least area. The other cones need an argument of their own.
+The answer does not show which of them have least area. Stability compares the cone only with small changes away from the vertex. For $p = q = 3$ the field of Section 12.6 gives the least area. For the other cones this field is not a calibration, and stability alone does not decide the question.
 :::
 
 ::: solution exr:scon-hardy
