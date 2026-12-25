@@ -14541,3 +14541,54 @@
   home: N20/12-simons-cone-bernstein/07-scon-bernstein
   prerequisites: [entire-minimal-graph]
   mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 2
+- id: bernoulli-polynomial
+  term:
+    en: Bernoulli polynomial
+    vi: đa thức Bernoulli
+  forms:
+    en: [Bernoulli polynomials]
+    vi: [các đa thức Bernoulli]
+  home: N23/02-euler-maclaurin/02-eums-bernoulli-polynomials
+  prerequisites: [bernoulli-number]
+  mathlib: Polynomial.bernoulli
+- id: euler-maclaurin-summation
+  term:
+    en: Euler-Maclaurin summation
+    vi: phép lấy tổng Euler-Maclaurin
+  forms:
+    en: []
+    vi: []
+  home: N23/02-euler-maclaurin/03-eums-formula
+  prerequisites: [bernoulli-polynomial, euler-maclaurin-formula]
+  mathlib: none
+- id: stirling-series
+  term:
+    en: Stirling series
+    vi: chuỗi Stirling
+  forms:
+    en: []
+    vi: []
+  home: N23/02-euler-maclaurin/05-eums-stirling
+  prerequisites: [euler-maclaurin-summation, gamma-function]
+  mathlib: none
+- id: binet-function
+  term:
+    en: "Binet's function"
+    vi: hàm Binet
+  forms:
+    en: []
+    vi: []
+  home: N23/02-euler-maclaurin/05-eums-stirling
+  prerequisites: [stirling-series]
+  mathlib: none
+- id: abel-plana-formula
+  term:
+    en: Abel-Plana formula
+    vi: công thức Abel-Plana
+  forms:
+    en: []
+    vi: []
+  home: N23/02-euler-maclaurin/08-eums-abel-plana
+  prerequisites: [residue-theorem]
+  mathlib: none
