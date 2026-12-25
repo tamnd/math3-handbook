@@ -17,9 +17,10 @@ assert abs(attenuation(H) - 59.62) < 5e-3 and abs(attenuation(R) - 26.23) < 5e-3
 FLOOR = -90
 W = np.linspace(0, PI, 2401)
 
-ALT = ("Two plots. Left: the 75 values of the window, a symmetric bell from 0.02 at the ends to 1 in the middle. Right: "
-       "two gains in decibels. Without the window the gain in the stopband starts near -20 and stays above -50. With the "
-       "window it lies below -59 decibels, and the fall near pi/2 is wider.")
+ALT = ("Two plots. Left: the 75 values of the window, a symmetric bell from 0.02 at the ends to 1 in the middle. "
+       "Right: two gains in decibels. Without the window the gain in the stopband has narrow dips, and its peaks "
+       "fall from above -30 to about -42. With the window it lies below -59 decibels, and the fall near pi/2 is "
+       "wider.")
 
 
 @figure("c6-fltr-kaiser", size=(FULL, 2.3), panels=2, aspect="auto", share=False, alt=ALT)

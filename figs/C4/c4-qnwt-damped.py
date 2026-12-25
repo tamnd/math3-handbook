@@ -89,7 +89,7 @@ ALT = ("A plot of the Newton decrement lambda_k on a logarithmic scale against k
        "points. The main run from (10, 2) starts near 2 times 10^4 and falls to about 3 at k = 2 with three short "
        "damped steps, drawn as hollow dots. From k = 3 every step is a full step, drawn as filled dots, and the "
        "curve plunges: 0.63, 0.18, 0.0085, 2.6 times 10^-5 and 2.3 times 10^-10. The runs from (6, 6) and (-8, 4) "
-       "are shorter and show the same pattern: one or two damped steps, then a fast drop.")
+       "are shorter and show the same pattern: two damped steps, then a fast drop.")
 
 
 @figure("c4-qnwt-damped", size=(WIDE, 2.4), aspect="auto", alt=ALT)

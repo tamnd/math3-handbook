@@ -29,7 +29,7 @@ for lam in LAMS:
         g = (v - soft(v, lam)) / lam
         assert abs(g - max(-1.0, min(1.0, v / lam))) < 1e-12
 
-ALT = ("A plot of |x| for x from -3 to 3, a V with its tip at the origin, and three smooth curves below it, the "
+ALT = ("A plot of |v| for v from -3 to 3, a V with its tip at the origin, and three smooth curves below it, the "
        "envelopes for lambda = 1/2, 1 and 2. Each envelope is a parabola near the origin, on [-lambda, lambda], and "
        "a line parallel to the V outside, lambda/2 below it; a dot marks the joint at v = lambda. The envelope for "
        "lambda = 2 is lowest and flattest at the origin.")
