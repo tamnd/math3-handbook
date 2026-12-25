@@ -143,8 +143,8 @@ for u in (-3.0, -1.2, 0.4, 2.5):
         assert abs(gauss(kuen, u, v) + 1) < 1e-4
 ALT = ("Three panels. Left: a graph of an S-shaped curve against u that rises from 0 to 2 pi and passes pi at u = 0. "
        "Middle: a curved patch of surface shaped like part of a horn, ruled by two families of curves that cross in "
-       "rhombi. Right: Kuen's surface, a surface with two horn-like spikes, one up and one down, and two folded "
-       "flaps that wrap around a vertical axis.")
+       "rhombi. Right: Kuen's surface, of which a part is drawn: a wide tube with an open top at the upper left, a "
+       "narrower middle and an open bottom, and at the right a small round disc that is joined to the middle.")
 
 
 @figure("g3-ccs-sine-gordon", size=(FULL, 2.2), panels=3, share=False, ratios=(1.1, 1, 1), view=(-50, 20), alt=ALT)

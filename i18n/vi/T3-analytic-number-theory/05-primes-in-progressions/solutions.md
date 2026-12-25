@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/solutions.md
-source_hash: "a2eb67a0"
+source_hash: "24358de8"
 translator: agent
 reviewed_by: ""
 ---
@@ -170,7 +170,7 @@ Theo @thm:anpr-line, mọi hàm $\frac{1}{L(s, \chi)}$ chỉnh hình ở gần m
 :::
 
 ::: solution exr:anpr-dirichlet-memoir
-Ghi chú để đọc. Ở đây $a$ chạy qua các bình phương và $b$ chạy qua các số không phải là bình phương giữa 0 và $p$.
+Ghi chú để đọc. Ở đây $a$ chạy qua các bình phương modulo $p$ và $b$ chạy qua các số không phải là bình phương modulo $p$, cả hai đều nằm giữa 0 và $p$.
 
 1. Với $p = 4k + 3$, Dirichlet tìm được $L(1, \chi) = \frac{\pi}{p \sqrt p} \big( \sum b - \sum a \big)$. Tổng $\sum a + \sum b = \frac{p(p - 1)}{2}$ là số lẻ. Vậy hiệu cũng là số lẻ, và nó khác 0. Với $p = 4k + 1$, ông tìm được $L(1, \chi) = \frac{1}{\sqrt p} \log \frac{\prod \sin(\pi b/p)}{\prod \sin(\pi a/p)}$. Lúc này một định lý của Gauss giúp ta. Với $\zeta = e^{2\pi i/p}$, có các đa thức $Y$, $Z$ với hệ số nguyên và $2 \prod (X - \zeta^a) = Y - Z \sqrt p$, $2 \prod (X - \zeta^b) = Y + Z \sqrt p$. Tại $X = 1$, tích của hai đẳng thức là $g^2 - p h^2 = 4p$, với $g = Y(1)$ và $h = Z(1)$. Vậy $g = pj$ và $h^2 - p j^2 = -4$. Nếu hai tích các sin bằng nhau, thì $h = 0$ và $p j^2 = 4$. Điều này không thể xảy ra với một số nguyên tố $p = 4k + 1$.
 2. Với $s = 1 + \rho$ thực, ông cộng lôgarit của mọi hàm L. Tổng này không âm, và hàm của đặc trưng chính cho $\log \frac1\rho$ cùng một số hạng bị chặn. Nếu một hàm của đặc trưng phức có không điểm tại 1, thì hàm liên hợp cũng có không điểm tại đó, và hai hàm này cho không quá $-2 \log \frac1\rho$ cùng một số hạng bị chặn. Đây là lập luận của @prop:anpr-complex.

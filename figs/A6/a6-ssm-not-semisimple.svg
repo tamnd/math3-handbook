@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.62pt" height="114.63pt" viewBox="0 0 217.62 114.63">
 <!-- figure a6-ssm-not-semisimple from figs/A6/a6-ssm-not-semisimple.py, function not_semisimple; fig:ssm-not-semisimple -->
-<metadata id="m3-figure">{"name": "a6-ssm-not-semisimple", "source": "figs/A6/a6-ssm-not-semisimple.py", "function": "not_semisimple", "labels": ["fig:ssm-not-semisimple"], "sha256": "944d638bb7091e0b513acadb8df04ab8ba450df9c1bb42f8fd8084e0ef5968de", "alt": "Two panels. Left: four dots at the corners of a square, labelled 0, 1, g and 1 plus g. A double arrow joins 1 and g, since multiplication by g swaps them, and 0 and 1 plus g are marked as fixed. Right: a chain of three submodules, F 2 of C 2 at the top, L in the accent colour in the middle, and 0 at the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "a6-ssm-not-semisimple", "source": "figs/A6/a6-ssm-not-semisimple.py", "function": "not_semisimple", "labels": ["fig:ssm-not-semisimple"], "sha256": "c32fb42dcdc015ae5f48f36933b49e5fcdf6194056bab0e19ed05f760afaca65", "alt": "Two panels. Left: four dots at the corners of a square, labelled 0, 1, g and 1 plus g. A double arrow joins 1 and g, since multiplication by g swaps them, and a dashed line joins 0 and 1 plus g, the two elements that g fixes. Right: a chain of three submodules, F 2 of C 2 at the top, L in the accent colour in the middle, and 0 at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

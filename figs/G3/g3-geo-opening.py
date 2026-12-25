@@ -45,7 +45,7 @@ def opening(a):
     s.surface(grid(X, 0, 2 * math.pi, -math.pi, math.pi, 40, 20), color="light", edge="muted", width=0.03,
               k=(0.15, 0.7))
     for k, pts in enumerate(CURVES):
-        s.curve(pts, color=COLORS[k % 3], width=0.9, bias=0.06)
-    s.dot(X(0.0, V0), r=0.06, bias=0.3)
+        s.curve(pts, color=COLORS[k % 3], width=0.9, bias=0.25)
+    s.dot(X(0.0, V0), r=0.06, bias=0.5)
     s.draw()
     a.label(X(0.0, V0), r"\mathbf{p}", pos="right", halo=True)

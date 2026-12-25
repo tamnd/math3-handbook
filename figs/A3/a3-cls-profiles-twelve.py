@@ -81,9 +81,9 @@ assert ROWS == [[1, 1, 2, 2, 2, 4], [1, 3, 2, 0, 6, 0], [1, 3, 8, 0, 0, 0], [1, 
 assert all(sum(r) == 12 for r in ROWS) and len({tuple(r) for r in ROWS}) == 5
 
 ALT = ("A grid of five rows and six columns. The rows are Z/12, Z/2 x Z/6, A_4, D_6 and Dic_3; the columns are the "
-       "element orders 1, 2, 3, 4, 6 and 12. Each cell holds a disc with the number of elements of that order. Z/12 "
-       "reads 1, 1, 2, 2, 2, 4. Z/2 x Z/6 reads 1, 3, 2, 0, 6, 0. A_4 reads 1, 3, 8, 0, 0, 0. D_6 reads 1, 7, 2, 0, "
-       "2, 0. Dic_3 reads 1, 1, 2, 6, 2, 0.")
+       "element orders 1, 2, 3, 4, 6 and 12. Each cell holds a disc with the number of elements of that order, or a "
+       "pale 0 without a disc. Z/12 reads 1, 1, 2, 2, 2, 4. Z/2 x Z/6 reads 1, 3, 2, 0, 6, 0. A_4 reads 1, 3, 8, 0, "
+       "0, 0. D_6 reads 1, 7, 2, 0, 2, 0. Dic_3 reads 1, 1, 2, 6, 2, 0.")
 
 DX, DY = 0.62, 0.42
 

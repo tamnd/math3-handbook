@@ -7,7 +7,7 @@ By @cor:fmr-finite the numbers $r_3(N)/N$ tend to $0$. In this section we look a
 ::: example ex:fmr-base-three (Two digits in base 3)
 Let $S$ be the set of the integers $x \ge 0$ that have only the digits $0$ and $1$ in base $3$. There are $2^n$ of them below $3^n$. No three of them form a progression (@exr:fmr-base-three). With $1 + S$ this gives $r_3(3^n) \ge 2^n$, that is, $r_3(N) \ge N^{\log 2 / \log 3} = N^{0.6309\ldots}$ for $N = 3^n$.
 
-The set $S$ is also what we get if we go through $0, 1, 2, \dots$ and take each number that completes no progression with the numbers before. For let $x$ have a digit $2$. Put $0$ in place of each digit $2$ of $x$ to get $a$, and put $1$ in its place to get $b$. Then $a, b \in S$, $a < b < x$ and $a + x = 2b$.
+The set $S$ is also what we get if we go through $0, 1, 2, \dots$ and take each number that completes no progression with the numbers taken before. For let $x$ have a digit $2$. Put $0$ in place of each digit $2$ of $x$ to get $a$, and put $1$ in its place to get $b$. Then $a, b \in S$, $a < b < x$ and $a + x = 2b$.
 :::
 
 ## Behrend's sets
@@ -134,7 +134,7 @@ By @prop:fmr-behrend no $\beta > \frac12$ is possible. Host and Kra found the ri
 Let $T$ be an invertible map that keeps the probability measure $\mu$, and let $f_1, \dots, f_k$ be bounded measurable functions. Then the averages $\frac1N \sum_{n<N} \prod_{j \le k} f_j \circ T^{jn}$ converge in $L^2(\mu)$ [@hostkra2005].
 :::
 
-The primes have density $0$, so @thm:fmr-szemeredi says nothing on them. Green and Tao showed that for some sparse sets a positive relative density is enough. Then they found such a set that contains the primes with a positive relative density.
+The primes have density $0$, so @thm:fmr-szemeredi says nothing about them. Green and Tao showed that for some sparse sets a positive relative density is enough. Then they found such a set that contains the primes with a positive relative density.
 
 ::: theorem thm:fmr-green-tao (Green and Tao, stated)
 The set of the primes contains progressions of each length [@greentao2008].

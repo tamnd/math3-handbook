@@ -15,9 +15,9 @@ assert C == [6, 7, 6]
 assert C[0] - C[1] + C[2] == H[0] - H[1] + H[2] + B[0] + B[3]
 
 ALT = ("Three tall bars, for the terms of degree i minus 1, i and i plus 1. Each bar has a lower part, the "
-       "coboundaries, a colored middle part, the cohomology, and an upper part. A brace beside the middle bar shows "
-       "that the lower and the middle part together are the cocycles. Dashed lines go from the upper part of each bar "
-       "to the lower part of the next bar, which has the same height, and an arrow d runs between the bars.")
+       "coboundaries, a colored middle part, the cohomology, and an upper part. A thick line beside the middle bar "
+       "shows that the lower and the middle part together are the cocycles. Dashed lines go from the upper part of "
+       "each bar to the lower part of the next bar, which has the same height, and an arrow d runs between the bars.")
 
 U = 0.3
 W = 0.7

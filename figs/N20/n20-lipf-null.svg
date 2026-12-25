@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.68pt" height="155.15pt" viewBox="0 0 358.68 155.15">
 <!-- figure n20-lipf-null from figs/N20/n20-lipf-null.py, function draw; fig:lipf-null -->
-<metadata id="m3-figure">{"name": "n20-lipf-null", "source": "figs/N20/n20-lipf-null.py", "function": "draw", "labels": ["fig:lipf-null"], "sha256": "f6e8fee34c3a14513a4aeec639871c4e10213e65608019bb54797065dcc0d60e", "alt": "Two panels. (a) Three rows of intervals. The first is one interval, the second has 16 short intervals in four groups, and the third has 256 very short ones, which look like dust. (b) A falling graph with 16 short steps upward. A frame shows one step enlarged: there the graph rises, with 16 short steps downward."}</metadata>
+<metadata id="m3-figure">{"name": "n20-lipf-null", "source": "figs/N20/n20-lipf-null.py", "function": "draw", "labels": ["fig:lipf-null"], "sha256": "550349cd5ca9fc558704ebf726e68550ac6b66bd0211bdd78ce799a2b1c12fa6", "alt": "Two panels. (a) Three rows of intervals. The first is one interval, the second has 16 short intervals in four groups, and the third has 256 very short ones, which look like groups of thin lines. (b) A falling graph with 16 short steps upward. A frame shows one step enlarged: there the graph rises, with 16 short steps downward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

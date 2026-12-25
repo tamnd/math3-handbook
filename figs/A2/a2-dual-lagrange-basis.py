@@ -31,8 +31,8 @@ assert np.allclose(lag(0)(xs), 1 - 11 * xs / 6 + xs**2 - xs**3 / 6)
 assert np.allclose(sum(lag(i)(xs) for i in range(4)), 1.0)
 
 ALT = ("Four cubic curves over the interval from 0 to 3, one in each colour. The curve l i passes through the point "
-       "(i, 1) and through the points (k, 0) at the three other nodes. The four peaks at height 1 are marked, and the "
-       "nodes 0, 1, 2, 3 are marked on the x axis.")
+       "(i, 1) and through the points (k, 0) at the three other nodes. The four points at height 1 are marked, and "
+       "the nodes 0, 1, 2, 3 are marked on the x axis.")
 
 
 @figure("a2-dual-lagrange-basis", size=(WIDE, 2.3), aspect="auto", alt=ALT)

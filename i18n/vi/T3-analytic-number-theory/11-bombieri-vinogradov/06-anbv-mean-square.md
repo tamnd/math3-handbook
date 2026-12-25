@@ -1,7 +1,7 @@
 ---
 title: "Trung bình bình phương"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/06-anbv-mean-square.md
-source_hash: "8b009769"
+source_hash: "e02d6edc"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Tổng các bình phương cho $\psi$, với mọi $Q \le 1000$, cả hai trục
 
 ## Vì sao có thể lấy môđun lớn hơn
 
-Với $Q > \sqrt x$, mục trước không nói gì, còn ở đây $Q$ có thể gần lớn bằng $x$. Lý do là số các lớp. Với các môđun tới $Q$, có $\sum_{q \le Q} \varphi(q) \approx 0.304 \, Q^2$ lớp. Với $Q \ge x (\log x)^{-A}$, định lý nói rằng trung bình bình phương cho một lớp không quá một hằng số nhân với $\frac{x \log x}{Q}$. Đó là độ lớn của các sai số ngẫu nhiên. Vậy với hầu hết các cặp $q$ và $a$, sai số là nhỏ.
+Với $Q > \sqrt x$, @thm:anbv-bombieri-vinogradov không nói gì, còn ở đây $Q$ có thể gần lớn bằng $x$. Lý do là số các lớp. Với các môđun tới $Q$, có $\sum_{q \le Q} \varphi(q) \approx 0.304 \, Q^2$ lớp. Với $Q \ge x (\log x)^{-A}$, định lý nói rằng trung bình bình phương cho một lớp không quá một hằng số nhân với $\frac{x \log x}{Q}$. Đó là độ lớn của các sai số ngẫu nhiên. Vậy với hầu hết các cặp $q$ và $a$, sai số là nhỏ.
 
 Ta có thể quay lại lớp xấu nhất không? Bình phương lớn nhất không vượt quá tổng của mọi bình phương. Giả sử tổng trong @eq:anbv-bdh là $O(Qx \log x)$ với mọi $Q$, như bảng gợi ra. Khi đó theo bất đẳng thức Cauchy, các sai số lớn nhất với $q \le Q$ cộng lại là $O(Q \sqrt{x \log x})$, và số này chỉ nhỏ hơn $x$ khi $Q < \sqrt x$. Ta gặp lại đúng rào cản cũ. Còn với một lớp cố định, chẳng hạn $a = 1$, trung bình bình phương không nói gì.
 

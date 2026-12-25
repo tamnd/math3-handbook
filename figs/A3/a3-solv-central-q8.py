@@ -36,9 +36,9 @@ assert CENTER == {(1, "1"), (-1, "1")}
 assert COMMS == CENTER
 assert all(mul(mul(a, z), mul(inv(a), inv(z))) == ONE for a in Q8 for z in CENTER)
 
-ALT = ("Three nested discs. The centre holds 1. The middle disc adds -1 and is the center {1, -1}, which is also "
-       "the derived subgroup. The outer disc adds i, -i, j, -j, k and -k and is Q_8. The quotients are the "
-       "Klein group of order 4 and Z/2, and both layers are central.")
+ALT = ("Two nested discs. The inner disc holds 1 and -1 and is the center {1, -1}, which is also the derived "
+       "subgroup. The outer disc adds i, -i, j, -j, k and -k and is Q_8. The quotients are the Klein group of order "
+       "4 and Z/2, and both layers are central.")
 
 
 def disc(r, n=96):

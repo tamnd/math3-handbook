@@ -34,7 +34,7 @@ assert abs(cmath.phase(W) - 2 * math.pi / 3) < 1e-12
 ALT = ("Left: the real plane with a line l through 0 and its images R l and R squared l, three different lines; an "
        "arrow turns l by 120 degrees to R l. Right: the two complex lines spanned by (1, minus i) and (1, i), drawn "
        "as discs; on the first, R turns a vector by 120 degrees, multiplication by omega; on the second by 240 "
-       "degrees, multiplication by omega squared.")
+       "degrees, drawn as 120 degrees clockwise, multiplication by omega squared.")
 
 
 @figure("a8-fsi-rotation", size=(FULL, 2.2), alt=ALT)

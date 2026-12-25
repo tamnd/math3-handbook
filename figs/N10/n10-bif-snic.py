@@ -63,10 +63,10 @@ assert abs(exact(2) - 3.628) < 5e-4
 assert abs(exact(1 + 1e-8) * math.sqrt(1e-8) - math.sqrt(2) * math.pi) < 1e-6
 TMAX = 24.0
 
-ALT = ("Two panels. (a) The unit circle with a solid dot at about 72 degrees and a hollow dot at about 108 "
-       "degrees, and three solutions, one from near the centre and two from outside, all ending at the solid dot. "
-       "(b) The period against mu from 1 to 2: a curve falling from above the picture towards 3.6, a dashed "
-       "asymptote a little above it near mu = 1, and dots on the curve.")
+ALT = ("Two panels. (a) The unit circle with a solid dot at about 72 degrees and a hollow dot at about 108 degrees, "
+       "and three solutions, one from near the centre and two from outside, all ending at the solid dot. (b) The "
+       "period against mu from 1 to 2: a curve falling from above the picture towards 3.6, a dashed asymptote that "
+       "cannot be told from it near mu = 1 and lies a little above it farther to the right, and dots on the curve.")
 
 
 @figure("n10-bif-snic", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)

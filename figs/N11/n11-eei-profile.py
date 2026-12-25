@@ -29,7 +29,8 @@ ALT = ("(a) A curve that rises from -1 to 1 between two dashed horizontal lines,
 
 @figure("n11-eei-profile", size=(FULL * 0.95, 2.1), panels=2, share=False, aspect="auto", ratios=(1.4, 1), alt=ALT)
 def draw(one, two):
-    one.axes(-5, 5, -1, 1.1, xlabel="s", ylabel="", xticks=[-4, -2, 2, 4], yticks=[-1, 1], over=0.3)
+    one.axes(-5, 5, -1, 1.1, xlabel="s", ylabel="", xticks=[-4, -2, 2, 4], yticks=[-1, 1], over=0.3, zero="")
+    one.label((0, 0), "0", pos="below right", size="footnotesize")
     for y, s0, s1 in ((-1, -5, -0.85), (1, 0.15, 5)):
         one.segment((s0, y), (s1, y), color="muted", width=0.8, dash="dashed")
     ss = [-5 + i / 20 for i in range(201)]

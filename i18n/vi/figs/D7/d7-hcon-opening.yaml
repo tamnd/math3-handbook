@@ -1,0 +1,3 @@
+# The alt text of figs/D7/d7-hcon-opening.py in Vietnamese.
+alt:
+  d7-hcon-opening: "Ba hàng đồ thị nhỏ, mỗi đồ thị có năm điểm. Đồ thị đầu tiên của mỗi hàng có nét đậm: một hình sao có bốn cạnh, một đồ thị có hai điểm ở trên, ba điểm ở dưới và cả sáu đoạn nối giữa chúng, và một chu trình có năm cạnh. Hàng thứ nhất có thêm bốn đồ thị, với 3, 2, 1 và 0 cạnh của hình sao. Hàng thứ hai có thêm bảy đồ thị, với 5, 4, 4, 4, 3, 3 và 2 cạnh. Hàng thứ ba không có đồ thị nào khác."

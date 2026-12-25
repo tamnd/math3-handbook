@@ -1,0 +1,3 @@
+# The alt text of figs/N20/n20-scon-powers.py in Vietnamese.
+alt:
+  n20-scon-powers: "Trục ngang là số chiều n từ 2 tới 9 và trục đứng là số mũ. Một dải nằm ngang được tô màu đi từ âm căn bậc hai của 2 tới căn bậc hai của 2. Một đường thẳng đi xuống cắt ngang qua nó. Các chấm của đường thẳng với n từ 3 tới 7 là chấm đặc và nằm trong dải. Chấm với n = 2 ở trên dải và các chấm với n = 8 và 9 ở dưới dải là chấm rỗng. Tại n = 7, còn có hai chấm nữa nằm trong dải trên một đường nét đứt thẳng đứng: a ở trên đường thẳng đi xuống và b ở dưới nó."

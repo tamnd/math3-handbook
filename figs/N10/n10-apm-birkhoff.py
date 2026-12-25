@@ -57,10 +57,10 @@ def circle(k):
     return list(zip(t[o], y[o]))
 
 
-ALT = ("A strip of the (theta, r) cylinder, theta from 0 to 2 pi and r from 1.2 to 3.2. Two accent wavy lines cross it, "
-       "near r = 1.8 at the bottom and r = 2.7 at the top. Between them, grey rings form a chain of three islands "
-       "around r = 2.2, with other small islands; a dot sits in the middle of each island, and a hollow dot between each two neighbouring "
-       "islands.")
+ALT = ("A strip of the (theta, r) cylinder, theta from 0 to 2 pi and r from 1.2 to 3.2. Two accent wavy lines cross "
+       "it, the lower one swinging between r = 1.35 and r = 2.4 and the upper one between r = 2.35 and r = 3.15. "
+       "Between them, grey rings form a chain of three islands around r = 2.2, with other small islands; a dot sits "
+       "in the middle of each island, and a hollow dot between each two neighbouring islands.")
 
 
 @figure("n10-apm-birkhoff", size=(FULL, 2.1), aspect="auto", alt=ALT)

@@ -2,7 +2,7 @@
 title: Ornstein's theorem
 ---
 
-Let $p$ and $q$ be two laws with the same entropy. By @thm:orn-sinai each of the two shifts is a factor of the other. That does not yet give an isomorphism, since neither factor map must be one to one. But the proof finds factor maps as common points of dense open sets, and we can ask for both directions at once.
+Let $p$ and $q$ be two laws with the same entropy. By @thm:orn-sinai each of the two shifts is a factor of the other. That does not yet give an isomorphism, since neither factor map need be one to one. But the proof finds factor maps as common points of dense open sets, and we can ask for both directions at once.
 
 ::: theorem thm:orn-ornstein (Ornstein)
 Let $p$ and $q$ be laws on finite sets. The shifts of $p$ and $q$ are isomorphic exactly if $H(p) = H(q)$.

@@ -23,7 +23,7 @@ $$ \sum_{r \le Q} \frac{r}{\varphi(r)} {\sum_{\chi \bmod r}}^{\!\!*} \, \max_{y 
 The constant can be computed.
 :::
 
-@fig:anbv-mean-terms compares the three terms. They cross at $Q = x^{1/6}$ and $Q = x^{1/3}$.
+@fig:anbv-mean-terms compares the three terms. The largest term changes at $Q = x^{1/6}$ and at $Q = x^{1/3}$.
 
 ::: figure fig:anbv-mean-terms {fig=t3-anbv-mean-terms width=0.85}
 The three terms of the theorem for $x = 10^6$ against $Q$, both axes logarithmic, without the factor $\log^4 x$. Solid: $x$. Dashed: $x^{5/6} Q$. Dotted: $x^{1/2} Q^2$. The dots are the sums of the table above with the term $\psi(x)$ for $r = 1$ added.
@@ -46,7 +46,7 @@ A primitive character modulo $r$ has the weight $\frac{r}{\varphi(r)}$, and ther
 
 *Step 3: the short sum.* $|T_1| \le 4U$, and all these terms together are at most $4UQ^2$.
 
-*Step 4: the first sum with a logarithm.* For primitive $\chi$ modulo $r > 1$ the sum of $\chi(m)$ over $m \le t$ is at most $\sqrt r \log r$ (@thm:anch-polya-vinogradov). Partial summation with the increasing factor $\log m$ costs a factor $2 \log x$ at most, so $|T_2| \le 2 U \sqrt r \, \log r \, \log x$. All these terms together are at most $2 U Q^{5/2} L^2$.
+*Step 4: the first sum with a logarithm.* For primitive $\chi$ modulo $r > 1$ the sum of $\chi(m)$ over $m \le t$ is at most $\sqrt r \log r$ in absolute value (@thm:anch-polya-vinogradov). Partial summation with the increasing factor $\log m$ costs a factor $2 \log x$ at most, so $|T_2| \le 2 U \sqrt r \, \log r \, \log x$. All these terms together are at most $2 U Q^{5/2} L^2$.
 
 *Step 5: the sum with $c_k$.* For the $k \le U$ we use the same bound of Pólya and Vinogradov. These $k$ give at most $U L \sqrt r \log r$ for each $\chi$, and $U Q^{5/2} L^2$ in total. If we did this for all $k \le U^2$, we would lose. So we cut $U < k \le U^2$ into blocks $K < k \le 2K$ with $K = 2^i U < U^2$. A block is a bilinear sum with $k \le 2K$, $h \le \frac xK$ and $kh \le y$. Its coefficients $c_k$ and 1 have the square sums $A^2 \le 2K L^2$ and $B^2 \le \frac xK$. By @thm:anls-bilinear the block costs, over all characters,
 $$ O\Big( \sqrt{K + Q^2} \, \sqrt{\frac xK + Q^2} \, \sqrt x \, L \cdot L \Big) = O\Big( \sqrt x \, L^2 \Big( \sqrt x + Q \sqrt K + Q \sqrt{\frac xK} + Q^2 \Big) \Big) . $$

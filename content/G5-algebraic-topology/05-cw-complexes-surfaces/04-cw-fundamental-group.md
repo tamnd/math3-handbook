@@ -6,7 +6,7 @@ Chapter 3 found the group of a graph (@thm:svk-graph-free), the effect of attach
 
 ## Connected complexes
 
-::: lemma lem:cw-connected (Connected complexes)
+::: lemma lem:cw-connected (Connected complexes) {lean="none: this library has not stated it yet"}
 For a nonempty CW complex $X$, the following are equivalent.
 
 1. $X$ is connected.
@@ -24,7 +24,7 @@ Assume 1. The graph $X^1$ is the disjoint union of its components, which are ope
 
 ## The 2-skeleton
 
-::: theorem thm:cw-two-skeleton (The group lives on the 2-skeleton)
+::: theorem thm:cw-two-skeleton (The group lives on the 2-skeleton) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 Let $X$ be a connected CW complex, and let $x_0$ be a $0$-cell. The inclusion $X^2 \to X$ induces an isomorphism $\pi_1(X^2, x_0) \to \pi_1(X, x_0)$.
 :::
 
@@ -40,7 +40,7 @@ The compactness of loops and homotopies is the main point. For a complex of fini
 
 Let $X$ be a connected CW complex, and let $T$ be a maximal tree of the graph $X^1$ (@lem:svk-maximal-tree). Fix a $0$-cell $x_0$. For a vertex $v$, let $p_v$ be a path in $T$ from $x_0$ to $v$. For an edge $e$ from $v$ to $w$, the loop $\gamma_e = p_v \cdot e \cdot \bar{p}_w$ is the loop of @thm:svk-graph-free. For a $2$-cell $\beta$, choose a path $h_\beta$ in $X^1$ from $x_0$ to $\varphi_\beta(1)$. The class of $h_\beta \cdot \varphi_\beta \cdot \bar{h}_\beta$ in $\pi_1(X^1, x_0)$ is a word $r_\beta$ in the classes $[\gamma_e]$, for the edges $e$ outside $T$.
 
-::: proposition prop:cw-presentation (A presentation from the cells)
+::: proposition prop:cw-presentation (A presentation from the cells) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 With this notation, $\pi_1(X, x_0)$ has the presentation with one generator for each edge $e$ outside $T$ and one relation $r_\beta$ for each $2$-cell $\beta$.
 :::
 
@@ -66,7 +66,7 @@ The first three relations give $h_{01} = 1$, $h_{11} = h_{10}$ and $u_{11} = u_{
 
 A CW complex of dimension at most $1$ is a graph. The homotopy extension property of @thm:cw-hep now covers infinite graphs as well. The next proposition also uses the solved @exr:svk-tree-contractible of Chapter 3: each tree is contractible.
 
-::: proposition prop:cw-graph-bouquet (A graph is a bouquet up to homotopy)
+::: proposition prop:cw-graph-bouquet (A graph is a bouquet up to homotopy) {lean="none: Mathlib has no bouquet of circles"}
 Let $X$ be a connected CW complex of dimension at most $1$, and let $T$ be a maximal tree. Then $X$ has the homotopy type of the bouquet of circles indexed by the edges outside $T$ (@def:svk-bouquet).
 :::
 

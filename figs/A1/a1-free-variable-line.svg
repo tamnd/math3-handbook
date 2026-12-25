@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.6pt" height="138.77pt" viewBox="0 0 186.6 138.77">
 <!-- figure a1-free-variable-line from figs/A1/a1-free-variable-line.py; fig:free-variable-line -->
-<metadata id="m3-figure">{"name": "a1-free-variable-line", "source": "figs/A1/a1-free-variable-line.py", "function": "", "labels": ["fig:free-variable-line"], "sha256": "1cebc6c6e7062c7685b93bace2879f2104e156e74ddcfa4bdc128ad4d07f9b83"}</metadata>
+<metadata id="m3-figure">{"name": "a1-free-variable-line", "source": "figs/A1/a1-free-variable-line.py", "function": "", "labels": ["fig:free-variable-line"], "sha256": "1cebc6c6e7062c7685b93bace2879f2104e156e74ddcfa4bdc128ad4d07f9b83", "alt": "Two shaded planes in a box cross in a bold line, labelled (2 - 2z, 1 + z, z). Four dots on the line are marked z = -0.5, z = 0, z = 0.5 and z = 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

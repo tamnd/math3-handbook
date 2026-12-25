@@ -1,0 +1,11 @@
+key: silver1975
+type: chapter
+authors: [Jack Silver]
+title: On the singular cardinals problem
+booktitle: Proceedings of the International Congress of Mathematicians, Vancouver 1974, Volume 1
+publisher: Canadian Mathematical Congress
+year: 1975
+pages: 265-268
+url: https://zbmath.org/0341.02057
+open: false
+note: Proves that GCH cannot fail for the first time at a singular cardinal of uncountable cofinality. The proof uses a generic ultrapower.

@@ -69,7 +69,7 @@ description: >-       # optional: one paragraph on why to read the volume
 slug: linear-algebra
 level: undergraduate     # one of the six levels of roadmap/levels.md
 year: 1                  # undergraduate only
-budget: 450              # pages
+budget: 560              # pages, as in the roadmap
 prerequisites: [S24]     # volume codes, as in the roadmap; A2 has [A1, N1]
 lean_lib: A1             # the lean_lib in math3-lean
 chapters:

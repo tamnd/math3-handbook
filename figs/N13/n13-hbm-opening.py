@@ -22,9 +22,10 @@ for r in (1, 1 / 8):
     assert abs(d - 2 / math.e) < 1e-6 and f"{d:.4f}" == "0.7358"
 assert f"{math.log(1 / 8) - 1:.4f}" == "-3.0794"
 
-ALT = ("Two panels with the same curve, which rises from minus infinity at the left end. In the left panel the interval is "
-       "(0, 1) and a dashed line at -1 is the mean. In the right panel the interval is (0, 1/8) and the mean is -3.08. The "
-       "region between the curve and the line is gray and has the same shape in both panels.")
+ALT = ("Two panels with the same curve, which rises from minus infinity at the left end. In the left panel the "
+       "interval is (0, 1) and a dashed line at -1 is the mean. In the right panel the interval is (0, 1/8) and the "
+       "mean is -3.08. The region between the curve and the line is gray and has the same form and height in both "
+       "panels, but is drawn half as wide on the right.")
 
 
 @figure("n13-hbm-opening", size=(FULL * 0.95, 2.2), panels=2, share=False, aspect="auto", ratios=(1, 1), alt=ALT)

@@ -62,7 +62,7 @@ A fraction $\frac aq$ that is not an integer has at least the distance $\frac1q 
 1. Take $a_n = e(-n\alpha_1)$. Then $|S(\alpha_1)|^2 = N^2 = N \sum |a_n|^2$, and so $\Delta \ge N$. Now take only one coefficient different from 0. Then $|S(\alpha_r)|^2 = \sum |a_n|^2$ for each $r$, and so $\Delta \ge R$.
 2. Let $R = \lfloor \frac1\delta \rfloor \ge 2$ and $\alpha_r = \frac rR$. The distances are at least $\frac1R \ge \delta$. By part 1, $\Delta \ge R > \frac1\delta - 1$.
 
-So a constant that is true for all points with the distance $\delta$ is at least $\max(N, \frac1\delta - 1)$. This is at least half of the constant $N + \frac1\delta - 1$.
+So a constant that is true for all points with distances of at least $\delta$ is at least $\max(N, \frac1\delta - 1)$. This is at least half of the constant $N + \frac1\delta - 1$.
 :::
 
 ::: solution exr:anls-two-rows
@@ -141,7 +141,7 @@ The terms with $k \ge 1$ are $\frac1{\sqrt p} (k + \frac ap)^{-1/2}$. Their sum 
 $$ \sum_{\chi \bmod p} \Big| \sum_a \chi(a) w_a \Big|^2 = (p - 1) \sum_{a = 1}^{p - 1} w_a^2 . $$
 Here $\sum_a w_a^2 = \sum_a \frac1a + O\big( p^{-1/2} \sum_a a^{-1/2} \big) + O(1) = \log p + O(1)$. The principal character gives $\big( \sum_a w_a \big)^2 = O(\sqrt p)^2 = O(p)$. We subtract it and get $p \log p + O(p)$.
 
-So $|L(\frac12, \chi)|$ is about $\sqrt{\log p}$ in mean square over the characters, as $\zeta$ is on the line.
+So the root mean square of $|L(\frac12, \chi)|$ over the characters is about $\sqrt{\log p}$, as for $\zeta$ on the line.
 :::
 
 ::: solution exr:anls-one-modulus

@@ -58,14 +58,15 @@ for e0, e1 in zip(ERRS, ERRS[1:]):
 SLOPE = (math.log10(GAPS[0]) - math.log10(GAPS[-1])) / (math.log10(TS[0]) - math.log10(TS[-1]))
 assert abs(SLOPE - 2) < 0.05, SLOPE
 COL = ["series1", "series2", "series1", "series2"]
-ALT = ("Two panels. On the left, a path of four arrows in the plane: right, then up, then left, then down a "
-       "shorter distance, so that it ends a little above its start; a short black arrow closes the gap. On the right, "
-       "six points on a straight line of slope 2 in a log-log plot of the gap against the time.")
+ALT = ("Two panels. On the left, a path of four arrows in the plane: right, then up, then left, then down a shorter "
+       "distance, so that it ends well above its start; a black arrow from the start to the end of the path, longer "
+       "than the last arrow of the path, shows the gap. On the right, six points on a straight line of slope 2 in a "
+       "log-log plot of the gap against the time.")
 
 
 @figure("g4-vff-bracket-gap", size=(FULL, 2.4), panels=2, share=False, alt=ALT)
 def bracket_gap(a, b):
-    a.view(-0.15, 1.5, -0.1, 1.35)
+    a.view(-0.15, 1.5, -0.1, 1.5)
     for i in range(6):
         for j in range(6):
             x, y = 0.05 + 0.25 * i, 0.05 + 0.25 * j

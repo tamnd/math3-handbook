@@ -1,7 +1,7 @@
 ---
 title: "Thời gian ở đâu?"
 source: content/N16-ergodic-theory/12-amenable-groups/01-flr-opening.md
-source_hash: "895c1eb6"
+source_hash: "c26c0b85"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Trong Chương 3, các trung bình tại $x$ và tại $Tx$ chỉ khác nhau hai
 
 ## Một nhóm có biên lớn
 
-Bây giờ cho $S$ và $T$ là các ánh xạ khả nghịch không có hệ thức nào giữa chúng. Các thời điểm là các từ theo $S$, $T$ và các nghịch đảo của chúng. Chúng tạo thành nhóm tự do $F$ trên hai chữ cái $a, b$ (@fig:riem-free-group). Một tập hữu hạn tự nhiên là hình cầu $B_n$ gồm các từ rút gọn có không quá $n$ chữ cái.
+Bây giờ cho $S$ và $T$ là các ánh xạ khả nghịch không có hệ thức nào giữa chúng. Các thời điểm là các từ theo $S$, $T$ và các nghịch đảo của chúng. Chúng tạo thành nhóm tự do $F$ trên hai chữ cái $a, b$, trong đó $a$ là $S$ và $b$ là $T$ (@fig:riem-free-group). Một tập hữu hạn tự nhiên là hình cầu $B_n$ gồm các từ rút gọn có không quá $n$ chữ cái.
 
 ::: example ex:flr-free-balls (Các hình cầu của nhóm tự do)
 Với $n \ge 1$ có $4 \cdot 3^{n-1}$ từ rút gọn có đúng $n$ chữ cái. Vậy $\lvert B_n \rvert = 1 + 4(1 + 3 + \dots + 3^{n-1}) = 2 \cdot 3^n - 1$. Nhân mọi từ của $B_n$ với $a$ ở bên trái. Một từ rời khỏi hình cầu nếu nó có $n$ chữ cái và không bắt đầu bằng $a^{-1}$. Với $n \ge 1$ đó là ba phần tư các từ có $n$ chữ cái, tức là $3^n$ từ. Số từ mới trong $aB_n$ cũng bằng như vậy. Gọi $A \triangle B$ là tập các điểm thuộc đúng một trong hai tập $A$ và $B$. Khi đó $\lvert aB_n \triangle B_n \rvert / \lvert B_n \rvert = 2 \cdot 3^n / (2 \cdot 3^n - 1)$. Với $n = 1, 2, 3$ tỉ lệ này là $\frac65$, $\frac{18}{17}$ và $\frac{54}{53}$. Nó dần tới $1$ chứ không dần tới $0$.

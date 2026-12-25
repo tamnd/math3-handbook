@@ -85,7 +85,7 @@ volumes:
     shelf: S
     level: elementary
     grades: [3, 4, 5]
-    budget: 220
+    budget: 226
     prerequisites: [S6]
     msc: ["97G"]
     status: released
@@ -265,7 +265,7 @@ volumes:
     shelf: F
     level: undergraduate
     year: 1
-    budget: 350
+    budget: 363
     prerequisites: [S24]
     msc: ["03B", "03E"]
     status: released
@@ -295,7 +295,7 @@ volumes:
     shelf: F
     level: undergraduate
     year: 2
-    budget: 350
+    budget: 367
     prerequisites: [F1, A1]
     msc: ["03B", "68V"]
     status: released
@@ -325,7 +325,7 @@ volumes:
     shelf: F
     level: undergraduate
     year: 3
-    budget: 400
+    budget: 435
     prerequisites: [F2, F4]
     msc: ["03B", "68N"]
     status: released
@@ -343,7 +343,7 @@ volumes:
     slug: forcing
     shelf: F
     level: graduate
-    budget: 400
+    budget: 510
     prerequisites: [F2, G1]
     msc: ["03E"]
     status: writing
@@ -388,10 +388,10 @@ volumes:
     slug: monoidal-categories
     shelf: F
     level: graduate
-    budget: 400
+    budget: 425
     prerequisites: [F6, A8]
     msc: ["18M", "18D", "16T"]
-    status: planned
+    status: writing
   - code: F15
     title: History of Modern Mathematics
     slug: history-of-modern-mathematics
@@ -497,7 +497,7 @@ volumes:
     shelf: A
     level: undergraduate
     year: 1
-    budget: 500
+    budget: 560
     prerequisites: [S24]
     msc: ["15A"]
     status: released
@@ -596,7 +596,7 @@ volumes:
     shelf: A
     level: graduate
     budget: 450
-    prerequisites: [A9, A10, G7]
+    prerequisites: [A9, A10, G7, F14]
     msc: ["20G", "14L"]
     status: planned
   - code: A12
@@ -823,7 +823,7 @@ volumes:
     shelf: N
     level: undergraduate
     year: 2
-    budget: 450
+    budget: 464
     prerequisites: [N1]
     msc: ["26A", "54E", "46B"]
     status: released
@@ -833,7 +833,7 @@ volumes:
     shelf: N
     level: undergraduate
     year: 2
-    budget: 400
+    budget: 427
     prerequisites: [N2, N3, A2]
     msc: ["34A", "34B", "34C", "34D"]
     status: released
@@ -893,7 +893,7 @@ volumes:
     shelf: N
     level: undergraduate
     year: 3
-    budget: 400
+    budget: 429
     prerequisites: [N4, G1]
     msc: ["37B", "37C", "37E", "37G"]
     status: released
@@ -902,7 +902,7 @@ volumes:
     slug: elliptic-equations
     shelf: N
     level: graduate
-    budget: 450
+    budget: 500
     prerequisites: [N9]
     msc: ["35J", "35B", "46E"]
     status: writing
@@ -911,7 +911,7 @@ volumes:
     slug: spectral-theory
     shelf: N
     level: graduate
-    budget: 400
+    budget: 413
     prerequisites: [N8]
     msc: ["47A", "47B", "81Q", "35P"]
     status: writing
@@ -920,7 +920,7 @@ volumes:
     slug: harmonic-analysis
     shelf: N
     level: graduate
-    budget: 450
+    budget: 475
     prerequisites: [N8]
     msc: ["42B", "42A"]
     status: writing
@@ -983,7 +983,7 @@ volumes:
     slug: geometric-measure-theory
     shelf: N
     level: graduate
-    budget: 400
+    budget: 530
     prerequisites: [N11, G4]
     msc: ["28A", "26B", "49Q"]
     status: writing
@@ -1010,10 +1010,10 @@ volumes:
     slug: special-functions-asymptotics-approximation
     shelf: N
     level: graduate
-    budget: 450
+    budget: 577
     prerequisites: [N4, N8]
     msc: ["33B", "33C", "40E", "40G", "41A", "44A", "42C"]
-    status: planned
+    status: writing
   - code: N24
     title: Integral Equations
     slug: integral-equations
@@ -1301,7 +1301,7 @@ volumes:
     shelf: G
     level: undergraduate
     year: 2
-    budget: 400
+    budget: 413
     prerequisites: [N2, A2]
     msc: ["53A"]
     status: released
@@ -1341,7 +1341,7 @@ volumes:
     shelf: G
     level: undergraduate
     year: 4
-    budget: 450
+    budget: 467
     prerequisites: [A7, G1]
     msc: ["14A", "14H", "14N"]
     status: writing
@@ -1359,7 +1359,7 @@ volumes:
     slug: differential-topology
     shelf: G
     level: graduate
-    budget: 400
+    budget: 507
     prerequisites: [G4, G5]
     msc: ["57R", "58E"]
     status: writing
@@ -1378,7 +1378,7 @@ volumes:
     shelf: G
     level: graduate
     budget: 400
-    prerequisites: [G5, G8]
+    prerequisites: [G8]
     msc: ["55R", "57R", "19L"]
     status: planned
   - code: G12
@@ -1395,7 +1395,7 @@ volumes:
     slug: schemes
     shelf: G
     level: graduate
-    budget: 500
+    budget: 502
     prerequisites: [G7, F6]
     msc: ["14A"]
     status: writing
@@ -1723,7 +1723,7 @@ volumes:
     slug: local-fields
     shelf: T
     level: graduate
-    budget: 400
+    budget: 510
     prerequisites: [T2, G1]
     msc: ["11S", "12J"]
     status: writing
@@ -1750,7 +1750,7 @@ volumes:
     slug: diophantine-approximation
     shelf: T
     level: graduate
-    budget: 350
+    budget: 390
     prerequisites: [T2, N6]
     msc: ["11J"]
     status: planned
@@ -1944,7 +1944,7 @@ volumes:
     slug: extremal-combinatorics
     shelf: D
     level: graduate
-    budget: 400
+    budget: 518
     prerequisites: [D4]
     msc: ["05D", "05C"]
     status: writing
@@ -2147,7 +2147,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 3
-    budget: 450
+    budget: 466
     prerequisites: [P1, N6]
     msc: ["60A", "60F", "60G"]
     status: released
@@ -2157,7 +2157,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 4
-    budget: 450
+    budget: 455
     prerequisites: [P3]
     msc: ["60J", "60G", "60K"]
     status: writing
@@ -2166,7 +2166,7 @@ volumes:
     slug: information-theory
     shelf: P
     level: graduate
-    budget: 400
+    budget: 475
     prerequisites: [P1, N3]
     msc: ["94A", "62B"]
     status: writing

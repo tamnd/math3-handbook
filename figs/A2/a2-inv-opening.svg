@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.62pt" height="178.37pt" viewBox="0 0 251.62 178.37">
 <!-- figure a2-inv-opening from figs/A2/a2-inv-opening.py, function opening; fig:inv-opening -->
-<metadata id="m3-figure">{"name": "a2-inv-opening", "source": "figs/A2/a2-inv-opening.py", "function": "opening", "labels": ["fig:inv-opening"], "sha256": "49c8e90e3f949eb057bb3f163ea0c1fb3c42287109758c76c22319090802fa85", "alt": "A light horizontal plane through the origin. An arrow u in the plane and its image Au, also in the plane. A vertical arrow e3 and its image Ae3, which leans away from the vertical line. A dashed line through the eigenvector f = (1, 1, 2), which goes to 2f on the same line."}</metadata>
+<metadata id="m3-figure">{"name": "a2-inv-opening", "source": "figs/A2/a2-inv-opening.py", "function": "opening", "labels": ["fig:inv-opening"], "sha256": "40caa47f91aeec0cd85346fd2d2e202501de9b2437c9dfd02e9866a00bbd29ce", "alt": "A light horizontal plane through the origin. An arrow u in the plane and its image Au, also in the plane. A vertical arrow e3 and its image Ae3, which leans away from the vertical line. An arrow for the eigenvector f = (1, 1, 2), and a dashed line that goes on from its tip, labelled the line of f."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

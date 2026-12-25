@@ -1,0 +1,5 @@
+# The labels of figs/P7/p7-smod-null-sets.py in Vietnamese.
+'(a)~the supports': '(a)~các giá'
+'(b)~the mixture': '(b)~hỗn hợp'
+alt:
+  p7-smod-null-sets: "(a) Nhiều đoạn thẳng ngang mảnh có độ dài 1. Đoạn ở độ cao theta đi từ theta trừ một phần hai đến theta cộng một phần hai, nên các đoạn leo dần sang phải. Năm đoạn dày ở các độ cao 0, 1, 2, 3 và 4 phủ đường thẳng từ trừ một phần hai đến bốn phẩy năm mà không có khoảng trống. (b) Một mật độ hằng có độ cao một phần năm trên cùng phần đó của đường thẳng."

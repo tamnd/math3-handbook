@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="165.5pt" viewBox="0 0 302.5 165.5">
 <!-- figure n10-rotn-three-distance from figs/N10/n10-rotn-three-distance.py, function three_distance; fig:rotn-three-distance -->
-<metadata id="m3-figure">{"name": "n10-rotn-three-distance", "source": "figs/N10/n10-rotn-three-distance.py", "function": "three_distance", "labels": ["fig:rotn-three-distance"], "sha256": "5972ff29d044b54541d6cf3fff3789e630d8384d05c4fb32e4a17c4fe1f0520f", "alt": "Dots over N from 2 to 40 on a logarithmic scale of length; at each N there are two or three dots on a few fixed levels, the powers of 0.618 from 0.618 down to 0.618 to the 9th, and the lowest level drops each time N passes a Fibonacci number. The Fibonacci values of N carry two dots, the others three."}</metadata>
+<metadata id="m3-figure">{"name": "n10-rotn-three-distance", "source": "figs/N10/n10-rotn-three-distance.py", "function": "three_distance", "labels": ["fig:rotn-three-distance"], "sha256": "e0b922bf2250d976e11c30c51a6bd2aea4d40bdb8ee99348197c06e4fd7cc611", "alt": "Dots over N from 2 to 40 on a logarithmic scale of length; at each N there are two or three dots on a few fixed levels, the powers of 0.618 from 0.618 down to 0.618 to the 9th, and the lowest level drops each time N passes a Fibonacci number. The Fibonacci values of N carry two dots, the others three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -38,15 +38,11 @@
 <path d="M 1.95 -1.53 C 1.78 -0.98 1.41 -0.38 0.61 -0.08 C 0.61 -0.02 0.64 0.05 0.69 0.08 C 1.28 -0.11 1.66 -0.36 1.98 -0.75 C 2.36 -1.17 2.55 -1.72 2.55 -2.19 C 2.55 -3.39 1.86 -3.62 1.41 -3.62 C 0.62 -3.62 0.3 -2.88 0.3 -2.36 C 0.3 -1.84 0.58 -1.39 1.38 -1.39 C 1.53 -1.39 1.77 -1.44 1.95 -1.53 Z M 2 -1.73 C 1.8 -1.61 1.61 -1.59 1.5 -1.59 C 0.92 -1.59 0.8 -2.17 0.8 -2.47 C 0.8 -3.12 1.05 -3.42 1.33 -3.42 C 1.7 -3.42 2.05 -3.22 2.05 -2.2 C 2.05 -2.08 2.03 -1.91 2 -1.73 Z M 2 -1.73 "/>
 </g>
 </g>
-<clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 21 1.99 L 22 1.99 L 22 153 L 21 153 Z M 21 1.99 "/>
-</clipPath>
 </defs>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 23.3 -150.24 L 280.12 -150.24 " transform="matrix(0.997, 0, 0, -0.997, -1.538, 2.554)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.997, 0, 0, -0.997, 276.192, 152.34)"/>
-<g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 23.3 -150.24 L 23.3 47.91 " transform="matrix(0.997, 0, 0, -0.997, -1.538, 2.554)"/>
-</g>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 23.3 -150.24 L 23.3 -12.7 " transform="matrix(0.997, 0, 0, -0.997, -1.538, 2.554)"/>
+<path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.997, -0.997, 0, 21.693, 16.766)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 23.3 -30.93 L 276.38 -30.93 " transform="matrix(0.997, 0, 0, -0.997, -1.538, 2.554)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 23.3 -44.99 L 276.38 -44.99 " transform="matrix(0.997, 0, 0, -0.997, -1.538, 2.554)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 23.3 -59.08 L 276.38 -59.08 " transform="matrix(0.997, 0, 0, -0.997, -1.538, 2.554)"/>

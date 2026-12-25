@@ -30,9 +30,10 @@ def at(tau, s):
     return tau * U[0] + s * B, tau * U[1]
 
 
-ALT = ("Left: a thin triangle below a point V and its reflection R above V. A dark narrower triangle with the same vertex lies in the lower "
-       "one, and an arrow u points along the axis. Right: a curve over the positions from -1 to 2. It rises to infinity at 0 and at 1, "
-       "is above one half between them, and is small but positive at the left of 0.")
+ALT = ("Left: a thin triangle below a point V and its reflection R above V. A dark narrower triangle with the same "
+       "vertex lies in the lower one, and an arrow u points along the axis. Right: a curve over the positions from "
+       "-1 to 2. It rises to infinity at 0 and at 1, is at least one half between them, with this value in the "
+       "middle, and is small but positive at the left of 0.")
 
 
 @figure("n13-hkk-half-plane", size=(FULL * 0.9, 2.4), panels=2, share=False, aspect="auto", ratios=(1, 1.8), alt=ALT)

@@ -1,7 +1,7 @@
 ---
 title: "Dãy Thue-Morse, bằng chứng minh và bằng tính toán"
 source: content/N16-ergodic-theory/07-spectral-theory/09-kpm-morse.md
-source_hash: "1fe9e123"
+source_hash: "c36d6f08"
 translator: agent
 reviewed_by: ""
 ---

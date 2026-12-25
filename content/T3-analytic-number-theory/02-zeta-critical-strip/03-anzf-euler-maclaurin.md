@@ -64,7 +64,7 @@ $$ |R_K| \le \frac{|s + 2K + 1|}{\sigma + 2K + 1} \, |T_{K + 1}(s, N)| . $$ {#eq
 The right side of @eq:anzf-zeta-em is meromorphic for $\sigma > -2K - 1$ with its only pole at $1$. So the formula continues $\zeta$ to the whole plane, without the functional equation.
 :::
 
-For real $s > -2K - 1$ the fraction in @eq:anzf-em-bound is $1$: the error is at most the first term that we leave out. In @eq:anzf-by-hand this is $T_2 = -\frac{1}{720} \cdot 2 \cdot 3 \cdot 4 \cdot 2^{-5} = -0.00104$, against the true error $0.0009$.
+For real $s > -2K - 1$ the fraction in @eq:anzf-em-bound is $1$: the error is at most the first term that we leave out. In @eq:anzf-by-hand this is $T_2 = -\frac{1}{720} \cdot 2 \cdot 3 \cdot 4 \cdot 2^{-5} = -0.00104$, against the true error $-0.0009$.
 
 ::: proof
 We prove the formula for $\sigma > 1$, extend it by the identity theorem, and then bound the integral.

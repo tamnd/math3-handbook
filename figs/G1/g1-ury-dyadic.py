@@ -68,7 +68,7 @@ for k, pts in CURVES.items():
     assert all(VIEW[0] < p[0] < VIEW[1] and VIEW[2] <= p[1] <= VIEW[3] for p in pts)
 ALT = ("Two panels, each with a disc A on the left and a disc B on the right. Left: a closed curve just round A, a "
        "vertical line in the middle, and the edge of B, the edges of three sets. Right: nine nested curves, four "
-       "round A, the vertical line, and four round B; the curves of the last step are dashed.")
+       "round A, the vertical line, three round B, and the edge of B itself; the curves of the last step are dashed.")
 
 
 def sets(c, ks, dashed=()):

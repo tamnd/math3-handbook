@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.28pt" height="90.02pt" viewBox="0 0 339.28 90.02">
 <!-- figure a8-chor-sum-squares from figs/A8/a8-chor-sum-squares.py, function sum_squares; fig:chor-sum-squares -->
-<metadata id="m3-figure">{"name": "a8-chor-sum-squares", "source": "figs/A8/a8-chor-sum-squares.py", "function": "sum_squares", "labels": ["fig:chor-sum-squares"], "sha256": "e12eb4e50d3ec4893c6291c5f20721bc4aaa856b2fc64f9d35276875d95c2510", "alt": "Left: five squares side by side with sides 1, 1, 2, 3 and 3, in five colors, labeled with the degrees. Right, after an equals sign: a strip of 4 rows of 6 unit cells, colored in reading order by the same five colors in blocks of 1, 1, 4, 9 and 9 cells."}</metadata>
+<metadata id="m3-figure">{"name": "a8-chor-sum-squares", "source": "figs/A8/a8-chor-sum-squares.py", "function": "sum_squares", "labels": ["fig:chor-sum-squares"], "sha256": "f469d6c9359f637cec6621f9ebff14427c89b161e117c5575422d04d6a2a1843", "alt": "Left: five squares side by side with sides 1, 1, 2, 3 and 3, in five colors, labeled with the squares 1, 1, 4, 9 and 9 of the degrees. Right, after an equals sign: a strip of 4 rows of 6 unit cells, colored in reading order by the same five colors in blocks of 1, 1, 4, 9 and 9 cells."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

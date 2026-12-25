@@ -1,7 +1,7 @@
 ---
 title: "Độ đo trên các thớ"
 source: content/N16-ergodic-theory/10-ergodic-decomposition/03-edc-disintegration.md
-source_hash: "ead4e869"
+source_hash: "88950ed7"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Với ánh xạ của @sec:edc-opening và $\mathcal{Y} = \mathcal{I}$, các đ�
 $$ \int \lvert f \circ T \rvert^2 \, d\mu_x = \int \lvert f \rvert^2 \, d\mu_{Tx} \qquad \text{với hầu mọi } x . $$ {#eq:edc-fiber-norm}
 
 ::: pitfall pit:edc-atoms (Tập mọi $x$ có cùng các câu trả lời)
-Với $\mathcal{Y} = \pi^{-1}\mathcal{C}$ độ đo $\mu_x$ nằm trên thớ của $x$. Với một $\mathcal{Y}$ tổng quát, nó không nhất thiết nằm trên giao của tất cả các tập của $\mathcal{Y}$ chứa $x$. Cho $T$ là một phép quay vô tỉ và $\mathcal{Y} = \mathcal{I}$. Quỹ đạo của $x$ là một tập của $\mathcal{I}$ và có độ đo $0$. Nhưng hệ này ergodic, nên $\mu_x = m$ với hầu mọi $x$.
+Với $\mathcal{Y} = \pi^{-1}\mathcal{C}$ độ đo $\mu_x$ nằm trên thớ của $x$. Với một $\mathcal{Y}$ tổng quát, nó không nhất thiết nằm trên giao của tất cả các tập của $\mathcal{Y}$ chứa $x$. Cho $T$ là một phép quay vô tỉ và $\mathcal{Y} = \mathcal{I}$. Quỹ đạo hai phía của $x$ là một tập của $\mathcal{I}$ và có độ đo $0$. Nhưng hệ này ergodic, nên $\mu_x = m$ với hầu mọi $x$.
 :::
 
 ::: check chk:edc-disintegration

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.78pt" height="183.67pt" viewBox="0 0 245.78 183.67">
 <!-- figure n10-jul-rabbit from figs/N10/n10-jul-rabbit.py, function rabbit; fig:jul-rabbit -->
-<metadata id="m3-figure">{"name": "n10-jul-rabbit", "source": "figs/N10/n10-jul-rabbit.py", "function": "rabbit", "labels": ["fig:jul-rabbit"], "sha256": "2c745b226eeb9eebeab80b2ec8e847ddfea25b7bc8caed56bf0a03824bc50acc", "alt": "A rabbit-shaped dark region with a round body, two ears at the upper left and a smaller one at the right."}</metadata>
+<metadata id="m3-figure">{"name": "n10-jul-rabbit", "source": "figs/N10/n10-jul-rabbit.py", "function": "rabbit", "labels": ["fig:jul-rabbit"], "sha256": "3a8c97bc258969130674abea8019ef0b707980820f87770dee1f9d3005178836", "alt": "A rabbit-shaped dark region with a round body, two ears at the upper left and the same two ears turned by 180 degrees at the lower right. An accent path of straight pieces jumps from the body to the two ears and back and comes closer to three marked points; two hollow dots mark alpha and beta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -13,8 +13,9 @@ assert all(gcd(gcd(m, n), p) == gcd(n, gcd(m, p)) for m in range(1, 13) for n in
 
 ALT = ("Two shaded frames, D(R) on the left and D(S) on the right. In the left frame an arrow goes down from N to "
        "RHom_S(M, P). In the right frame an arrow goes down from the derived tensor product of M and N over R to P. "
-       "At the top an arrow goes from N to the tensor product, and at the bottom an arrow goes from P to "
-       "RHom_S(M, P). Between the two frames is the bimodule M, and a double arrow joins the two vertical arrows.")
+       "At the top an arrow goes from N to the tensor product, and at the bottom an arrow goes from P to RHom_S(M, "
+       "P). Both horizontal arrows carry the name of their functor, given by the bimodule M. Between the frames a "
+       "dashed double arrow with the sign of an isomorphism joins the two vertical arrows.")
 LEFT, RIGHT, TOP = 1.5, 9.5, 2.4
 
 
