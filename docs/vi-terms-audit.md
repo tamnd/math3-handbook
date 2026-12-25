@@ -5030,7 +5030,7 @@ Terms that the plan homes, by chapter:
 | 4 | generalized Neyman-Pearson lemma; unbiased test; uniformly most powerful unbiased test | bổ đề Neyman-Pearson suy rộng; kiểm định không chệch; kiểm định không chệch mạnh nhất đều |
 | 4 | similar test; Neyman structure; conditional test | kiểm định đồng dạng; cấu trúc Neyman; kiểm định có điều kiện |
 | 4 | maximal invariant; invariant test; uniformly most accurate confidence set | bất biến cực đại; kiểm định bất biến; tập tin cậy chính xác nhất đều |
-| 4 | Hellinger distance; affinity; Stein's lemma on testing | khoảng cách Hellinger; độ tương hợp; bổ đề Stein về kiểm định |
+| 4 | Hellinger distance; affinity | khoảng cách Hellinger; độ tương hợp |
 | 5 | Z-estimator; estimating equation; pseudo-true parameter | ước lượng Z; phương trình ước lượng; tham số giả đúng |
 | 5 | misspecified model; Wald's consistency theorem; one-step estimator | mô hình đặt sai; định lý vững của Wald; ước lượng một bước |
 | 5 | influence function; gross error sensitivity; contamination neighbourhood | hàm ảnh hưởng; độ nhạy với sai số thô; lân cận nhiễm bẩn |
@@ -5046,7 +5046,7 @@ Terms that the plan homes, by chapter:
 | 7 | peeling argument; cube-root asymptotics | phép bóc lớp; tiệm cận căn bậc ba |
 | 8 | minimax risk; minimax rate; Hölder class | rủi ro minimax; tốc độ minimax; lớp Hölder |
 | 8 | kernel of order m; local polynomial estimator; Le Cam's two-point method | hạch bậc m; ước lượng đa thức địa phương; phương pháp hai điểm của Le Cam |
-| 8 | Fano's method; Varshamov-Gilbert lemma; Assouad's lemma | phương pháp Fano; bổ đề Varshamov-Gilbert; bổ đề Assouad |
+| 8 | Varshamov-Gilbert lemma; Assouad's lemma | bổ đề Varshamov-Gilbert; bổ đề Assouad |
 | 8 | Sobolev ellipsoid; orthogonal series estimator; Pinsker's constant | elipxoit Sobolev; ước lượng bằng chuỗi trực giao; hằng số Pinsker |
 | 8 | oracle inequality; adaptive estimator; local differential privacy | bất đẳng thức oracle; ước lượng thích nghi; tính riêng tư vi phân địa phương |
 | 8 | randomized response | trả lời ngẫu nhiên hóa |
