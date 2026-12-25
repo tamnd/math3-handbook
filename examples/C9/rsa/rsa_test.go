@@ -239,3 +239,49 @@ func TestOrder(t *testing.T) {
 	eq(t, "gcd(y - 1, N)", g1, 1019)
 	eq(t, "gcd(y + 1, N)", g2, 1013)
 }
+
+// The numbers of the exercises of the chapter: exr:rsac-order-compute,
+// exr:rsac-common-modulus, exr:rsac-multiplicative and exr:rsac-crt-fault.
+func TestExerciseNumbers(t *testing.T) {
+	N := b(1032247)
+	for _, c := range []struct{ a, r, g1, g2 int64 }{{3, 515108, 1019, 1013}, {6, 257554, 1013, 1019}} {
+		r, ok := Order(b(c.a), N, 2000000)
+		if !ok || int64(r) != c.r {
+			t.Fatalf("order of %d = %d, want %d", c.a, r, c.r)
+		}
+		g1, g2, ok := FactorWithOrder(b(c.a), N, 2000000)
+		if !ok {
+			t.Fatalf("a = %d fails", c.a)
+		}
+		eq(t, "gcd(y - 1, N)", g1, c.g1)
+		eq(t, "gcd(y + 1, N)", g2, c.g2)
+	}
+	// common modulus: c1 = m^3, c2 = m^5, and 2*3 - 1*5 = 1
+	c1 := new(big.Int).Exp(b(2024), b(3), N)
+	c2 := new(big.Int).Exp(b(2024), b(5), N)
+	eq(t, "c2", c2, 991695)
+	inv := new(big.Int).ModInverse(c2, N)
+	eq(t, "c2^-1", inv, 65750)
+	m := new(big.Int).Mul(c1, c1)
+	m.Mul(m, inv).Mod(m, N)
+	eq(t, "c1^2 c2^-1", m, 2024)
+	// multiplicative attack with r = 3 on the ciphertext 777777
+	k := RunningKey()
+	cq := new(big.Int).Mul(b(777777), b(27))
+	cq.Mod(cq, N)
+	eq(t, "c'", cq, 355039)
+	ans := k.Decrypt(cq)
+	eq(t, "answer", ans, 819837)
+	ans.Mul(ans, new(big.Int).ModInverse(b(3), N)).Mod(ans, N)
+	eq(t, "m", ans, 273279)
+	// a fault in the half modulo q: m2 = 1010 in place of 1011
+	h := new(big.Int).Mul(b(849), b(1005-1010))
+	h.Mod(h, b(1019))
+	eq(t, "h", h, 850)
+	bad := new(big.Int).Mul(h, b(1013))
+	bad.Add(bad, b(1010))
+	eq(t, "faulty m", bad, 862060)
+	diff := new(big.Int).Exp(bad, b(3), N)
+	diff.Sub(diff, b(461920))
+	eq(t, "gcd(m'^3 - c, N)", new(big.Int).GCD(nil, nil, diff.Abs(diff), N), 1019)
+}
