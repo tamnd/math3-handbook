@@ -75,10 +75,10 @@ The bound is $|T_2(-\frac12)|$ from @prop:eums-zeta-error. With $\zeta(-\frac12)
 For a fixed $N$ more corrections do not always make the result better. For $\zeta(\frac12)$ with $N = 2$ the error is $5.4 \cdot 10^{-7}$ after six corrections. After 15 corrections it is $2.3 \cdot 10^{-3}$, and after 20 it is 50. For $\zeta(\frac12 + 30 i)$ with $N = 4$ the terms hardly decrease at first and then they grow, because $|s| > 2\pi N = 25.1$, and no $m$ gives one correct digit. To get more digits, increase $N$ together with $m$. A program must look at the size of the terms and not add a fixed number of them.
 :::
 
-@fig:eums-zeta shows the same effect on the critical line. With four corrections, each of the three approximations follows $|\zeta(\frac12 + it)|$ up to a height of a little more than $5N$, and then it leaves the curve quickly.
+@fig:eums-zeta shows the same effect on the critical line. With four corrections, each of the three approximations follows $|\zeta(\frac12 + it)|$ up to a height of a little more than $5N$, and then it leaves the curve.
 
 ::: figure fig:eums-zeta {fig=n23-eums-zeta width=1}
-The function $|\zeta(\frac12 + it)|$ for $0 \le t \le 30$ (solid), and the approximations $|Z_4(\frac12 + it)|$ with $N = 2$, $N = 4$ and $N = 6$. The first two leave the curve near $t = 10$ and $t = 21$. The third one differs from the curve by less than $0.03$ up to $t = 30$. The zeros in the picture are at $t = 14.13$, $21.02$ and $25.01$.
+The function $|\zeta(\frac12 + it)|$ for $0 \le t \le 30$ (solid), and the approximations $|Z_4(\frac12 + it)|$ with $N = 2$, $N = 4$ and $N = 6$. The first two differ from the curve by more than $0.1$ from $t = 11.1$ and $t = 23.7$ on. The third one differs from the curve by less than $0.03$ up to $t = 30$. The zeros in the picture are at $t = 14.13$, $21.02$ and $25.01$.
 :::
 
 ::: check chk:eums-computing
