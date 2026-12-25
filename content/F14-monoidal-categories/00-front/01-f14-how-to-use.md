@@ -111,8 +111,8 @@ Part IV, Chapters 9 to 12, is on Tannaka reconstruction. Chapter 9 reads the ten
 
 You can read the book in order. The paths below are shorter. Each path holds every section that the definitions and proofs of its sections use, and the program of @fig:f14-chapter-graph checks this section by section. Some sections also state a result from outside the path, or name one to compare. The statement is enough there.
 
-- The milestone: Sections 1.2, 1.3, 1.5, 1.6, 2.2 to 2.5, 3.2 to 3.4, 4.2 to 4.5, 4.8, 6.2 to 6.4, 8.2, 9.3 and 11.2 to 11.5.
-- Finite groups: Sections 1.2, 1.3, 1.5, 1.6, 2.2 to 2.5, 3.2 to 3.4, 4.2 to 4.5, 4.8, 6.2 to 6.4, 9.2 and 10.2 to 10.6.
+- The milestone: Sections 1.2, 1.3, 1.5, 1.6, 2.2 to 2.5, 3.2 to 3.4, 4.2 to 4.5 and 4.8. Then read Sections 6.2 to 6.4, 8.2, 9.3 and 11.2 to 11.5.
+- Finite groups: Sections 1.2, 1.3, 1.5, 1.6, 2.2 to 2.5, 3.2 to 3.4, 4.2 to 4.5 and 4.8. Then read Sections 6.2 to 6.4, 9.2 and 10.2 to 10.6.
 - Pictures: Sections 1.2 to 1.7, 2.2 to 2.5, 3.2 to 3.8, 5.2 to 5.5 and 6.2 to 6.7.
 - Hopf algebras: Sections 1.2, 1.3, 1.5, 1.6, 2.2 to 2.5 and 3.2 to 3.4. Then read Chapter 4 and Sections 6.2, 9.2, 9.3 and 9.6.
 - Enrichment and coends, a path that you can read first: Sections 1.2 and 1.5, and Chapters 7 and 8.
