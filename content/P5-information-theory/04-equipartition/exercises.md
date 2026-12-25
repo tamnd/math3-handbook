@@ -12,7 +12,7 @@ A coin shows $1$ with the chance $\frac14$, and $n = 4$. List the typical sets $
 :::
 
 ::: exercise exr:aepr-triangle {level=1}
-A walker on the corners of a triangle goes to the next corner clockwise with the chance $a$, and counterclockwise with the chance $1 - a$. Find the entropy rate of the stationary walk. For which $a$ is it largest, and for which $a$ is it $0$?
+A walker on the corners of a triangle goes to the next corner clockwise with the chance $a$, and counterclockwise with the chance $1 - a$, where $0 \le a \le 1$. Find the entropy rate of the stationary walk. For which $a$ is it largest, and for which $a$ is it $0$?
 :::
 
 ::: exercise exr:aepr-uniform-variance {level=1}

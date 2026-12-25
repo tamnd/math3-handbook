@@ -43,7 +43,7 @@ For two letters and $100$ ones among $1000$ places, the class has $2^{464.4}$ wo
 Part 3 is the reason that divergence appears in so many limits. If the letters have the law $q$, the chance to see the type $P$ falls like $2^{-nD(P \,\Vert\, q)}$. @fig:aepr-types shows all types for $n = 12$ and three letters as points of a triangle.
 
 ::: figure fig:aepr-types {fig=p5-aepr-types width=0.8}
-The $91$ types for the length $12$ and the letters $a, b, c$. A corner is a word with one letter only. The filled points are the $51$ types with the entropy at most $1.2$ bits. They hold only $28{,}521$ of the $531{,}441$ words, since the large classes lie in the middle.
+The $91$ types for the length $12$ and the letters $a, b, c$. A corner is the type of a word with one letter only. The filled points are the $51$ types with the entropy at most $1.2$ bits. They hold only $28{,}521$ of the $531{,}441$ words, since the large classes lie in the middle.
 :::
 
 For two letters the lemma gives a bound for the start of a row of Pascal's triangle. A direct proof has no extra factor.
@@ -63,17 +63,17 @@ and $(1 - a)^n \bigl( \frac a{1 - a} \bigr)^{an} = a^{an} (1 - a)^{(1 - a)n} = 2
 The sum counts the words that differ from a given word in at most $an$ places. This set is called a ball, and Chapters 7 and 11 need its size. For $n = 1000$ and $a = 0.1$ the exact size is $2^{464.6}$, and the bound is $2^{469.0}$. The condition $a \le \frac12$ is needed: for $a = 1$ the sum is $2^n$ and the right side is $1$. In @fig:aepr-ball the exponents for $n = 20$, $100$ and $1000$ come close to $h(a)$ from below.
 
 ::: figure fig:aepr-ball {fig=p5-aepr-ball width=1.0}
-The exponent $\frac1n \log \sum_{k \le an} \binom nk$ of the size of a ball, for $n = 20$ (steps), $n = 100$ (thin curve) and $n = 1000$ (dashed), against $a$. The upper curve is $h(a)$ for $a \le \frac12$. Beyond $\frac12$ a ball has more than half of all words, and its exponent stays near $1$.
+The exponent $\frac1n \log \sum_{k \le an} \binom nk$ of the size of a ball, for $n = 20$ (steps), $n = 100$ (thin curve) and $n = 1000$ (dashed), against $a$. The upper curve is $h(a)$ for $a \le \frac12$. Beyond $\frac12$ a ball has at least half of all words, and its exponent stays near $1$.
 :::
 
 ## One list for all sources
 
-The typical set depends on $p$. What can we do if $p$ is not known? We know only that the entropy is small, for example below $0.6$ bits. The surprise is that one list of words serves all such sources, and that it costs no more bits for each letter in the limit.
+The typical set depends on $p$. What can we do if $p$ is not known? We know only that the entropy is small, for example below $0.6$ bits. The surprise is that one list of words serves all such sources. It costs about $0.6$ bits for each letter, which is no more than the worst of these sources needs.
 
 ::: theorem thm:aepr-universal (One set of words for all sources) {lean="none: not in Mathlib"}
 Let $R > 0$, and let $A_n$ be the set of all words in $\mathcal{X}^n$ whose type $P$ has $H(P) \le R$. Then $\lvert A_n \rvert \le (n + 1)^{\lvert \mathcal{X} \rvert} \, 2^{nR}$ for all $n$. For each law $p$ on $\mathcal{X}$ with $H(p) < R$ there is an exponent $E$ with $0 < E \le \infty$ such that for all $n$
 $$ p^n(A_n^c) \le (n + 1)^{\lvert \mathcal{X} \rvert} \, 2^{-nE} . $$ {#eq:aepr-universal}
-Here $E$ is the least value of $D(P \,\Vert\, p)$ over the laws $P$ on $\mathcal{X}$ with $H(P) \ge R$, and $E = \infty$ means that $p^n(A_n^c) = 0$.
+Here $E$ is the least value of $D(P \,\Vert\, p)$ over the laws $P$ on $\mathcal{X}$ with $H(P) \ge R$. If there is no such law, or if all these divergences are infinite, then $E = \infty$ and $p^n(A_n^c) = 0$.
 :::
 
 ::: proof

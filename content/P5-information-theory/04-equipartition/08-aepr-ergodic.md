@@ -7,7 +7,7 @@ We have the equipartition property for independent letters and for irreducible c
 ::: example ex:aepr-mixture (A mixture of two coins)
 Somebody chooses one of two coins with equal chances and then tosses this one coin for ever. The first coin shows $1$ with the chance $0.1$, the second one with the chance $0.5$. We see the tosses and not the choice. A word $x^n$ with $k$ ones has the probability
 $$ p(x^n) = \tfrac12 \cdot 0.1^k \, 0.9^{n - k} + \tfrac12 \cdot 2^{-n} . $$ {#eq:aepr-mixture}
-It depends only on $k$ and $n$, so the source is stationary. Each toss shows a $1$ with the chance $\frac12 (0.1 + 0.5) = 0.3$.
+It depends only on $k$ and $n$. So for each word $w$ of $n$ bits $P(X_2^{n+1} = w) = p(0w) + p(1w) = p(w0) + p(w1) = p(w)$, and the source is stationary. Each toss shows a $1$ with the chance $\frac12 (0.1 + 0.5) = 0.3$.
 
 If the first coin was chosen, then $\frac kn \to 0.1$ with probability one. If the second coin was chosen, then $\frac kn \to 0.5$. So the part of the ones tends to $0.1$ or to $0.5$, each with the probability $\frac12$, and never to $0.3$.
 
@@ -65,7 +65,7 @@ Books on ergodic theory define "ergodic" in another way: each event that does no
 
 Is English a stationary ergodic source? It is certainly not one in the exact sense. But the entropy rate of a stationary model of English is a useful number, and Shannon estimated it in 1951 [@shannon1951]. He used an alphabet of $27$ signs, the letters and the space.
 
-First he counted. The uniform law on $27$ signs has $4.76$ bits. The frequencies of single letters gave $4.03$ bits. With one letter before it the next sign had $3.32$ bits, and with two letters before it $3.1$ bits. These are the numbers $H(X_n \mid X^{n-1})$ for $n = 1, 2, 3$. Longer blocks could not be counted at that time.
+First he used printed tables of frequencies. The uniform law on $27$ signs has $4.76$ bits. The frequencies of single letters gave $4.03$ bits. With one letter before it the next sign had $3.32$ bits, and with two letters before it $3.1$ bits. These are the numbers $H(X_n \mid X^{n-1})$ for $n = 1, 2, 3$. Tables for longer blocks were not available.
 
 Then he let a person guess. The person saw the text up to some place and guessed the next sign again and again until the guess was right. The numbers of guesses contain the same information as the text for somebody with the same habits. From the frequencies of $1, 2, 3, \ldots$ guesses Shannon computed bounds for the entropy of the next sign. When $100$ signs were known, the bounds were $0.6$ and $1.3$ bits. He wrote that the rate of ordinary literary English is of the order of one bit for each letter.
 

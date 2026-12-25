@@ -46,7 +46,7 @@ def thin(path):
 
 
 ALT = ("Sixteen thin lines over the axis from n = 10 to n = 2000. The lines of one group lie on each other. They "
-       "fall from 1.1 and soon run along the height 1. The lines of the other group are spread between 0.2 and 1 at "
+       "fall from 1.1 and soon run along the height 1. The lines of the other group are spread between 0.15 and 1.05 at "
        "the left, and they come closer and closer to the height 0.469. A dashed horizontal line at 0.734 lies between "
        "the groups, and at the right no line is near it.")
 

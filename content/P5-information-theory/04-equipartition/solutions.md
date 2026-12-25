@@ -126,7 +126,7 @@ The number of words of length $n$ without $11$ is a Fibonacci number and grows l
 $$ \ln \binom nk = n \ln n - k \ln k - l \ln l + \frac12 \ln \frac{2 \pi n}{2 \pi k \cdot 2 \pi l} + o(1) . $$
 The first three terms are $-n(a \ln a + (1 - a) \ln(1 - a))$, and the fraction is $\frac1{2 \pi n a (1 - a)}$. Divide by $\ln 2$ to get the claim. For $n = 1000$ and $a = 0.1$ the formula gives $468.996 - 4.572 = 464.424$. The exact value is $464.423$.
 
-2. The number of ones needs $\lceil \log(n + 1) \rceil$ bits, and the number in the list needs $\lceil \log \binom nk \rceil$ bits. For $k = an$ the sum is $n h(a) + \log n - \frac12 \log n + O(1)$. So this method costs about $\frac12 \log n$ bits more than $n h(\frac kn)$, and it does not need to know the chance of a $1$. For $n = 1000$ and $k = 100$ it takes $10 + 465 = 475$ bits.
+2. The number of ones needs $\lceil \log(n + 1) \rceil$ bits, and the number in the list needs $\lceil \log \binom nk \rceil$ bits. For $k = an$ the sum is $n h(a) + \log n - \frac12 \log n + O(1)$. So this method costs about $\frac12 \log n$ bits more than $n h(\frac kn)$. For all $k$ we have $\log \binom nk \le n h(\frac kn)$ by @lem:aepr-type-class, so it never costs more than $n h(\frac kn) + \log(n + 1) + 2$ bits. It does not need to know the chance of a $1$. For $n = 1000$ and $k = 100$ it takes $10 + 465 = 475$ bits.
 :::
 
 ::: solution exr:aepr-rate-zero
@@ -154,8 +154,8 @@ By @eq:aepr-universal, $-\frac1n \log p^n(A_n^c) \ge E - \frac{\lvert \mathcal{X
 
 Since $R < \log \lvert \mathcal{X} \rvert$, there are laws with $H(P) \ge R$, and all divergences from $p$ are finite because $p$ is positive. Let $P^*$ be a law with $H(P^*) \ge R$ and $D(P^* \,\Vert\, p) = E$. Let $r$ be the uniform law and $P_t = (1 - t) P^* + t r$ for $0 < t < 1$. The entropy is concave (@thm:entr-concave), so $H(P_t) \ge (1 - t) R + t \log \lvert \mathcal{X} \rvert > R$. The function $P \mapsto D(P \,\Vert\, p)$ is continuous for a positive $p$. So we can choose $t$ with $D(P_t \,\Vert\, p) < E + \eta$.
 
-For each $n$ there is a type $R_n$ for the length $n$ with $\lvert R_n(a) - P_t(a) \rvert \le \frac1n$ for all $a$. To find it, round all $n P_t(a)$ down. The sum is then too small by a whole number less than $\lvert \mathcal{X} \rvert$, and we add $1$ at so many letters. By continuity $H(R_n) \to H(P_t) > R$ and $D(R_n \,\Vert\, p) \to D(P_t \,\Vert\, p)$. So for all large $n$ the class $T(R_n)$ lies in $A_n^c$, and $D(R_n \,\Vert\, p) < E + 2 \eta$. By part 3 of @lem:aepr-type-class
-$$ p^n(A_n^c) \ge p^n(T(R_n)) \ge (n + 1)^{-\lvert \mathcal{X} \rvert} \, 2^{-n(E + 2\eta)} . $$
+For each $n$ there is a type $Q_n$ for the length $n$ with $\lvert Q_n(a) - P_t(a) \rvert \le \frac1n$ for all $a$. To find it, round all $n P_t(a)$ down. The sum is then too small by a whole number less than $\lvert \mathcal{X} \rvert$, and we add $1$ at so many letters. By continuity $H(Q_n) \to H(P_t) > R$ and $D(Q_n \,\Vert\, p) \to D(P_t \,\Vert\, p)$. So for all large $n$ the class $T(Q_n)$ lies in $A_n^c$, and $D(Q_n \,\Vert\, p) < E + 2 \eta$. By part 3 of @lem:aepr-type-class
+$$ p^n(A_n^c) \ge p^n(T(Q_n)) \ge (n + 1)^{-\lvert \mathcal{X} \rvert} \, 2^{-n(E + 2\eta)} . $$
 So for large $n$ the exponent lies between $E - \eta$ and $E + 3 \eta$, for each $\eta > 0$.
 :::
 

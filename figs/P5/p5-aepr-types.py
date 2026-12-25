@@ -32,8 +32,8 @@ def place(k):
 
 
 ALT = ("A triangle with the letters a, b and c at its corners, and 91 dots in a triangular net with 13 dots on each "
-       "edge. The dots on the edges and close to them are filled, in wide groups at the three corners. The 40 dots "
-       "around the centre are hollow.")
+       "edge. All dots on the edges are filled, and so are five dots inside the triangle near each corner. The other "
+       "40 dots, around the centre, are hollow.")
 
 
 @figure("p5-aepr-types", size=(0.8 * FULL, 3.0), alt=ALT)

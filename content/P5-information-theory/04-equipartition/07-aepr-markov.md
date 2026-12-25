@@ -56,7 +56,7 @@ Convergence with probability one implies convergence in probability. So @rem:aep
 
 ## A noisy view of a chain
 
-Often we do not see the state of the chain. We see only a function $Y_i = f(X_i)$ of it. An example is a chain with two states that we read through a channel with noise. The state $S_i$ follows @ex:aepr-chain, and $Y_i$ is $S_i$ after a flip with the chance $0.1$. Let $N_i$ be the bit that says whether the flip occurs. Then $X_i = (S_i, N_i)$ is a chain with four states, and $Y_i = S_i + N_i$ modulo $2$ is a function of $X_i$.
+Often we do not see the state of the chain. We see only a function $Y_i = f(X_i)$ of it. An example is a chain with two states that we read through a channel with noise. The state $S_i$ follows @ex:aepr-chain, and $Y_i$ is $S_i$ after a flip with the chance $0.1$. The flips are independent of each other and of the states. Let $N_i$ be the bit that says whether the flip occurs. Then $X_i = (S_i, N_i)$ is a chain with four states, and $Y_i = S_i + N_i$ modulo $2$ is a function of $X_i$.
 
 The letters $Y_1, Y_2, \ldots$ are in general not a Markov chain, and the formula @eq:aepr-markov-rate does not apply to them. But there are bounds from both sides, and they meet. The upper bound is the uncertainty of the next letter. For the lower bound somebody tells us the state at the start.
 
@@ -90,7 +90,7 @@ For the noisy view of the two states the program adds over all words $y^n$ and g
 | $H(Y_n \mid Y^{n-1}, X_1)$ | $0.0000$ | $0.7404$ | $0.7725$ | $0.7746$ | $0.7748$ | $0.7748$ |
 | difference | $0.8267$ | $0.0386$ | $0.0025$ | $0.0002$ | $1.2 \cdot 10^{-5}$ | $7.6 \cdot 10^{-7}$ |
 
-So $\overline H = 0.7748$ to four places. The noise makes the source less predictable: the clean chain has the rate $0.569$. The difference falls much faster than the bound $\frac{1.191}n$ from @eq:aepr-gap, by a factor of about $15$ in each step. @exr:aepr-exponential proves such a speed for each chain with positive transition chances.
+So $\overline H = 0.7748$ to four places. The noise makes the source less predictable: the clean chain has the rate $0.569$. The difference falls much faster than the bound $\frac{1.191}n$ from @eq:aepr-gap, by a factor between $14$ and $22$ in each step. @exr:aepr-exponential proves such a speed for each chain with positive transition chances.
 
 ::: check chk:aepr-markov
 1. A chain with three states goes round $1 \to 2 \to 3 \to 1$ with the chance $0.75$ in each step, and stays with the chance $0.25$. Find its entropy rate.

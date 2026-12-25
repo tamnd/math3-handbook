@@ -27,7 +27,7 @@ def hill(law):
 
 ALT = ("Two panels with the number of ones from 0 to 1000 on the horizontal axis. A narrow shaded band stands at 85 to "
        "115 ones in both. Left: the law is a hill around 500 ones with the top 0.025, far from the band. Right: the "
-       "law is a hill around 100 ones with the top 0.042, and nearly all of it lies in the band.")
+       "law is a hill around 100 ones with the top 0.042, and about nine tenths of it lie in the band.")
 
 
 @figure("p5-aepr-typical", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)

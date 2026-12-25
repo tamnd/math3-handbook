@@ -50,7 +50,7 @@ Twenty random sequences from the coin with the chance $0.1$. Each line shows $\f
 The word "equipartition" says that the probability is divided equally. This is true only for exponents.
 
 ::: pitfall pit:aepr-equal (Nearly equal exponents are not nearly equal probabilities)
-Take two words of the band with $85$ and with $115$ ones. Their probabilities are $2^{-421.4}$ and $2^{-516.5}$. The first is $9^{30} = 2^{95}$ times larger. What is nearly equal is the exponent for each letter, $0.421$ and $0.517$. By @eq:aepr-chebyshev the exponent $\log \frac1{p(X^n)}$ usually differs from $nH(p)$ by a multiple of $\sqrt n$, and a factor $2^{c \sqrt n}$ grows without bound. It is only small against $2^{nH}$.
+Take two words of the band with $85$ and with $115$ ones. Their probabilities are $2^{-421.4}$ and $2^{-516.5}$. The first is $9^{30} = 2^{95}$ times larger. What is nearly equal is the exponent for each letter, $0.421$ and $0.517$. By @eq:aepr-chebyshev the exponent $\log \frac1{p(X^n)}$ usually differs from $nH(p)$ by at most a multiple of $\sqrt n$, but a factor $2^{c \sqrt n}$ grows without bound. It is only small against $2^{nH}$.
 :::
 
 The theorem is also not a statement about the mean of $p(X^n)$. For the coin this mean is $(0.1^2 + 0.9^2)^n = 0.82^n = 2^{-0.286 n}$, and it is far larger than $2^{-0.469 n}$. A few words with a high probability, which hardly ever occur, decide the mean of the probability. The mean of the logarithm does not have this problem.

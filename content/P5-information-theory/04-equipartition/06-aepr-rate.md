@@ -49,7 +49,7 @@ Let $X_1, X_2, \ldots$ be independent fair bits. Then $\overline H = 1$. Now let
 A stationary chain with two states. Points: $H(X_n \mid X^{n-1})$. Rings: the mean $\frac1n H(X^n)$. Dashed line: the entropy rate $0.569$. The points reach the limit at $n = 2$, since the source is a Markov chain. The mean is never below the points, and it tends to the limit slowly. The vertical axis starts at $0.5$.
 :::
 
-To find $\overline H$ from data, one can count the words of length $n$ in a long text and compute $H(X^n) - H(X^{n-1}) = H(X_n \mid X^{n-1})$. By @eq:aepr-decrease this estimates the rate from above. For $27$ signs there are already $27^4 = 531{,}441$ words of length $4$, so the text must be long. Section 4.8 shows how Shannon went further with a different idea.
+To find $\overline H$ from data, one can count the words of length $n$ in a long text and compute $H(X^n) - H(X^{n-1}) = H(X_n \mid X^{n-1})$. With exact frequencies this bounds the rate from above, by @eq:aepr-decrease. In a short text the counts give values that are too small. For $27$ signs there are already $27^4 = 531{,}441$ words of length $4$, so the text must be long. @sec:aepr-ergodic shows how Shannon went further with a different idea.
 
 ::: check chk:aepr-rate
 1. A source repeats the block $011$ for ever, and the start in the block is chosen uniformly from the three places. Show that it is stationary, and find $H(X_1)$, $H(X_2 \mid X_1)$ and $\overline H$.

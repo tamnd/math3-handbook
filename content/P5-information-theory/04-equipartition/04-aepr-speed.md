@@ -4,7 +4,7 @@ title: The speed
 
 For the coin with the chance $0.1$ and $n = 1000$, the least set of words with the probability $0.99$ needs $531.5$ bits, and $nH = 469.0$. The difference of $62.5$ bits is not small. @thm:aepr-source-coding says only that the difference is at most $300.7$. How large is it exactly, and how does it depend on $n$ and on the error?
 
-The central limit theorem answers this. The exponent $\log \frac1{p(X^n)}$ is a sum of $n$ independent terms with the mean $H$ and the variance $V$. So it is close to a normal variable with the mean $nH$ and the standard deviation $\sqrt{nV}$, which is $30.1$ for the coin. To catch the part $0.99$ of the probability, we take the exponents up to $2.33$ standard deviations above the mean. This gives $469.0 + 2.33 \cdot 30.1 = 539.0$ bits, which is much closer to the truth.
+The central limit theorem answers this. The exponent $\log \frac1{p(X^n)}$ is a sum of $n$ independent terms with the mean $H$ and the variance $V$. So it is close to a normal variable with the mean $nH$ and the standard deviation $\sqrt{nV}$, which is $30.1$ for the coin. To catch the part $0.99$ of the probability, we take the exponents up to $2.33$ standard deviations above the mean, which is about $70$ bits more. This gives about $469 + 70 = 539$ bits, which is much closer to the truth.
 
 Let $\Phi$ be the distribution function of the standard normal law, and let
 $$ Q(t) = 1 - \Phi(t) = \int_t^\infty \frac1{\sqrt{2\pi}} e^{-u^2/2} \, du $$ {#eq:aepr-q}
@@ -35,7 +35,7 @@ The next table compares the exact numbers with the two approximations for the co
 | $n$ | $nH$ | $\delta = 0.01$: exact | $nH + \sqrt{nV} \, Q^{-1}$ | $\delta = 0.1$: exact | $nH + \sqrt{nV} \, Q^{-1}$ |
 | --- | --- | --- | --- | --- | --- |
 | $100$ | $46.9$ | $62.9$ | $69.0$ | $54.7$ | $59.1$ |
-| $500$ | $234.5$ | $277.0$ | $284.0$ | $256.1$ | $261.8$ |
+| $500$ | $234.5$ | $277.0$ | $284.0$ | $256.1$ | $261.7$ |
 | $1000$ | $469.0$ | $531.5$ | $539.0$ | $501.1$ | $507.5$ |
 | $5000$ | $2345.0$ | $2493.0$ | $2501.4$ | $2423.5$ | $2431.2$ |
 
