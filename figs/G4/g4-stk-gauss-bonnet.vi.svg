@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.39pt" height="161.78pt" viewBox="0 0 371.39 161.78">
 <!-- figure g4-stk-gauss-bonnet from figs/G4/g4-stk-gauss-bonnet.py, function gauss_bonnet; fig:stk-gauss-bonnet -->
-<metadata id="m3-figure">{"name": "g4-stk-gauss-bonnet", "source": "figs/G4/g4-stk-gauss-bonnet.py", "function": "gauss_bonnet", "labels": ["fig:stk-gauss-bonnet"], "sha256": "3c787db2d6cf536d0d70b8982b039c4cd90298917c0a2ad67a0edf29ff30e9ea", "alt": "Two panels. On the left, a triangle on a sphere with three right angles, shaded, with arrows running around its edges and short arrows of a frame along them. On the right, two curves against arc length: one rises in steps to pi over two, the other falls to minus pi over two, as mirror images."}</metadata>
+<metadata id="m3-figure">{"name": "g4-stk-gauss-bonnet", "source": "figs/G4/g4-stk-gauss-bonnet.py", "function": "gauss_bonnet", "labels": ["fig:stk-gauss-bonnet"], "sha256": "60baa35cb881a4c23ab93aee564644e4ee80c7ab791f1149cc4b5c4807b4c6b8", "alt": "Two panels. On the left, a triangle on a sphere with three right angles, shaded, with arrows running around its edges and short arrows of a frame along them. On the right, two curves against arc length: one rises along a straight line to pi over two at arc length pi over two and then stays level, the other falls to minus pi over two in the same way, as its mirror image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

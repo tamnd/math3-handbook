@@ -1,7 +1,7 @@
 ---
 title: Phép co rút và phép co rút biến dạng
 source: content/G5-algebraic-topology/01-homotopy/04-htpy-retraction.md
-source_hash: "97b7f0c0"
+source_hash: "3459a24f"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Vậy xuyến bỏ đi một điểm và chai Klein bỏ đi một điểm có c
 
 Một không gian co rút được có một phép co rút biến dạng lên một số điểm của nó, nhưng có thể không lên mọi điểm.
 
-::: proposition prop:htpy-comb-no-retraction (Không gian cái lược và điểm (0, 1))
+::: proposition prop:htpy-comb-no-retraction (Không gian cái lược và điểm (0, 1)) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Không gian cái lược $P$ không có phép co rút biến dạng nào lên điểm $(0, 1)$.
 :::
 
@@ -80,7 +80,7 @@ Vậy không gian cái lược co rút được và có một phép co rút bi�
 
 Đồ thị theta $\Theta$ có hai đỉnh $p$ và $q$ và ba cạnh $a$, $b$, $c$ từ $p$ đến $q$. Là một không gian, nó là thương của ba bản sao của $I$, trong đó ba điểm $0$ đi đến $p$ và ba điểm $1$ đi đến $q$.
 
-::: proposition prop:htpy-theta (Đồ thị theta và hình số tám)
+::: proposition prop:htpy-theta (Đồ thị theta và hình số tám) {lean="none: thư viện này chưa có đồ thị xem như các không gian"}
 Đồ thị theta và hình số tám có cùng kiểu đồng luân.
 :::
 

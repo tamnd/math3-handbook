@@ -1,7 +1,7 @@
 ---
 title: "Nhóm cơ bản và H₁"
 source: content/G5-algebraic-topology/06-singular-homology/06-shom-hurewicz.md
-source_hash: "234dad76"
+source_hash: "1b57fdc5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một vòng là một ánh xạ $I \to X$ có hai đầu bằng nhau, và một 
 
 Ta đồng nhất $\Delta^1$ với $I$ như trong @sec:shom-singular, để mỗi đường $f$ là một đơn hình kỳ dị $1$ chiều với $\partial f = f(1) - f(0)$. Ta viết $c_x$ cho đường hằng tại $x$, $f \cdot g$ cho tích các đường và $\bar{f}$ cho đường đảo ngược, như trong Chương 2. Ta viết $a \sim b$ khi hai xích $1$ chiều sai khác nhau một biên.
 
-::: lemma lem:shom-paths (Đường sai khác một biên)
+::: lemma lem:shom-paths (Đường sai khác một biên) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $f$ và $g$ là các đường trong $X$.
 
 1. Mỗi đường hằng $c_x$ là một biên.
@@ -41,13 +41,13 @@ Với ý 4, ý 3 cho $f \cdot \bar{f} \sim f + \bar{f}$. Theo @prop:fgrp-path-la
 
 ## Định lý Hurewicz
 
-::: definition def:shom-hurewicz (Đồng cấu Hurewicz)
+::: definition def:shom-hurewicz (Đồng cấu Hurewicz) {lean="none: Mathlib không có đồng cấu Hurewicz"}
 Cho $x_0 \in X$. **Đồng cấu Hurewicz** là ánh xạ $h \colon \pi_1(X, x_0) \to H_1(X)$, $h[f] = [f]$, gửi lớp đường của một vòng tới lớp đồng điều của vòng đó, xem như một chu trình $1$ chiều.
 :::
 
 Ánh xạ này được định nghĩa tốt theo @lem:shom-paths, ý 2, và nó là một đồng cấu theo ý 3: $h([f][g]) = [f \cdot g] = [f] + [g]$. Nhóm $H_1(X)$ là abel. Vậy theo @prop:hom-abelianization, $h$ phân tích qua abel hóa $\pi_1(X, x_0)^{\mathrm{ab}} = \pi_1(X, x_0) / [\pi_1, \pi_1]$.
 
-::: theorem thm:shom-hurewicz (Hurewicz)
+::: theorem thm:shom-hurewicz (Hurewicz) {lean="none: Mathlib không có định lý Hurewicz"}
 Cho $X$ liên thông đường và $x_0 \in X$. Khi đó $h \colon \pi_1(X, x_0) \to H_1(X)$ là toàn ánh, và hạt nhân của nó là nhóm con hoán tử. Vậy $h$ cảm sinh một đẳng cấu
 $$ \pi_1(X, x_0)^{\mathrm{ab}} \cong H_1(X) . $$
 :::
@@ -76,7 +76,7 @@ Nếu $X$ không liên thông đường, @lem:shom-components cho $H_1(X)$ là t
 
 Định lý Hurewicz cho $H_1$ của mỗi không gian mà ta biết nhóm cơ bản. Cùng với @thm:shom-h0, nó cho hai nhóm đồng điều đầu tiên.
 
-::: corollary cor:shom-h1-examples (Đồng điều thứ nhất của các không gian quen thuộc)
+::: corollary cor:shom-h1-examples (Đồng điều thứ nhất của các không gian quen thuộc) {lean="none: chứng minh cần định lý Hurewicz, mà Mathlib không có"}
 Các không gian sau có các nhóm đồng điều thứ nhất như sau.
 
 1. Đường tròn: $H_1(S^1) \cong \mathbb{Z}$, và mặt cầu $S^n$ với $n \ge 2$: $H_1(S^n) = 0$.

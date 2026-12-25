@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.15pt" height="131.45pt" viewBox="0 0 246.15 131.45">
 <!-- figure a1-circuit from figs/A1/a1-circuit.py; fig:circuit -->
-<metadata id="m3-figure">{"name": "a1-circuit", "source": "figs/A1/a1-circuit.py", "function": "", "labels": ["fig:circuit"], "sha256": "9adedc66c9fcc36598fd065c34f4a0002b2b63d66422baa64497a8d80f4aa0f4"}</metadata>
+<metadata id="m3-figure">{"name": "a1-circuit", "source": "figs/A1/a1-circuit.py", "function": "", "labels": ["fig:circuit"], "sha256": "9adedc66c9fcc36598fd065c34f4a0002b2b63d66422baa64497a8d80f4aa0f4", "alt": "A circuit with three vertical branches between a junction A at the top and a junction B at the bottom. The left branch has a 14 volt battery, a 2 ohm resistor and the current I1 upward. The middle branch has a 4 ohm resistor and the current I2 downward, and the right branch has a 6 volt battery, a 2 ohm resistor and the current I3 upward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -58,7 +58,7 @@ All words have lengths that are polynomial in $n$, so $L_k \in \Sigma_4^p$.
 *Two cases.* If $\mathrm{NP} \not\subseteq \mathrm{P/poly}$, take $A = \mathrm{SAT}$. It is in $\mathrm{NP} \subseteq \Sigma_2^p$, and by @prop:ckts-closure it has no family of polynomial size at all. If $\mathrm{NP} \subseteq \mathrm{P/poly}$, then $\mathrm{PH} = \Sigma_2^p$ by @thm:ckts-karp-lipton. So $L_k \in \Sigma_4^p = \Sigma_2^p$, and we take $A = L_k$.
 :::
 
-The proof gives two sets and does not say which one works. It also does not give one set that beats all polynomials, because $L_k$ changes with $k$. On 25 December 2026 it was not even known if some set in $\mathrm{NEXP}$ is not in $\mathrm{P/poly}$.
+The proof gives two sets and does not say which one works. It also does not give one set that beats all polynomials, because $L_k$ changes with $k$. This book does not decide if some set in $\mathrm{NEXP}$ is not in $\mathrm{P/poly}$.
 
 ::: check chk:ckts-kannan
 1. Why does Condition 1 in the proof of @thm:ckts-meyer need only polynomial time, although row $0$ has $2t + 1$ entries?

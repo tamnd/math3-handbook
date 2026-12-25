@@ -64,10 +64,10 @@ def bean(s, phi):
 
 SURF = grid(bean, 0, 2 * math.pi, -math.pi / 2, math.pi / 2, 28, 22)
 PROF = [(R(p) * math.cos(p), R(p) * math.sin(p)) for p in np.linspace(0, 2 * math.pi, 240)]
-ALT = ("Two panels. On the left, a peanut-shaped closed surface with a point inside its upper half and a ray from "
-       "the point that leaves the surface, enters the lower half and leaves it again, with the three crossings "
-       "marked. On the right, the peanut-shaped outline in the plane, with a ray from an outside point that "
-       "crosses it twice and two rays from an inside point that cross it once and three times.")
+ALT = ("Two panels. On the left, a peanut-shaped closed surface lying on its side, with a point inside its right "
+       "half and a ray from the point that leaves the right half, enters the left half and leaves it again, with the "
+       "three crossings marked. On the right, the peanut-shaped outline in the plane, with a ray from an outside "
+       "point that crosses it twice and two rays from an inside point that cross it once and three times.")
 
 
 @figure("g4-stk-hypersurface", size=(FULL, 2.4), panels=2, ratios=(1, 1), view=(-35, 20), share=False, alt=ALT)

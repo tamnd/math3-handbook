@@ -10,7 +10,7 @@ Let $\sigma \colon \Delta^n \to X$ be a singular simplex, and write $v_i$ for th
 $$ \sigma | [v_{i_0}, \ldots, v_{i_k}] = \sigma \circ [e_{i_0}, \ldots, e_{i_k}] , $$
 a singular $k$-simplex, with the affine map $[e_{i_0}, \ldots, e_{i_k}] \colon \Delta^k \to \Delta^n$ of Section 6.3. For $n = p + q$ the front $p$-face of $\sigma$ is $\sigma | [v_0, \ldots, v_p]$ and the back $q$-face is $\sigma | [v_p, \ldots, v_{p+q}]$. They share the vertex $v_p$ (@fig:cup-front-back).
 
-::: definition def:cup-cup (Cup product)
+::: definition def:cup-cup (Cup product) {lean="none: the definition uses singular cochains, which Mathlib does not have"}
 Let $\varphi \in C^p(X; R)$ and $\psi \in C^q(X; R)$. The **cup product** $\varphi \smile \psi \in C^{p+q}(X; R)$ is the cochain with
 $$ (\varphi \smile \psi)(\sigma) = \varphi(\sigma | [v_0, \ldots, v_p]) \, \psi(\sigma | [v_p, \ldots, v_{p+q}]) $$ {#eq:cup-cup}
 for each singular $(p+q)$-simplex $\sigma$, the product taken in $R$. For a Delta complex $X$ the same formula defines the cup product of simplicial cochains. There the front face of $x \in X_{p+q}$ is $d_{p+1} \cdots d_{p+q} x$, and the back face is $d_0^{\, p} x$, the face $d_0$ applied $p$ times.
@@ -28,7 +28,7 @@ It is not commutative on cochains: for $1$-cochains, $\varphi \smile \psi$ reads
 
 The coboundary of @eq:coh-coboundary is $\delta \varphi = \varphi \circ \partial$, so $(\delta \varphi)(\sigma) = \sum_i (-1)^i \varphi(\sigma | [v_0, \ldots, \hat{v}_i, \ldots, v_{n}])$, where the hat means that $v_i$ is left out.
 
-::: proposition prop:cup-leibniz (The Leibniz formula)
+::: proposition prop:cup-leibniz (The Leibniz formula) {lean="none: the statement uses singular cochains, which Mathlib does not have"}
 For $\varphi \in C^p(X; R)$ and $\psi \in C^q(X; R)$,
 $$ \delta (\varphi \smile \psi) = \delta \varphi \smile \psi + (-1)^p \, \varphi \smile \delta \psi . $$ {#eq:cup-leibniz}
 The same holds for simplicial cochains on a Delta complex.
@@ -49,7 +49,7 @@ is a well defined product $H^p(X; R) \times H^q(X; R) \to H^{p+q}(X; R)$.
 
 A graded ring is a ring $A = \bigoplus_{n \ge 0} A^n$, a direct sum of abelian groups, with $A^p A^q \subseteq A^{p+q}$. The elements of $A^n$ are homogeneous of degree $n$, and we write $|a| = n$.
 
-::: definition def:cup-ring (Cohomology ring)
+::: definition def:cup-ring (Cohomology ring) {lean="none: the definition uses singular cohomology, which Mathlib does not have"}
 The **cohomology ring** of a space $X$ with coefficients in $R$ is the graded ring
 $$ H^*(X; R) = \bigoplus_{n \ge 0} H^n(X; R) , $$
 with the product that extends the cup product of classes by bilinearity. A graded ring $A$ with a unit is a **graded commutative ring** if $a b = (-1)^{p q} \, b a$ for all $a \in A^p$ and $b \in A^q$.
@@ -57,7 +57,7 @@ with the product that extends the cup product of classes by bilinearity. A grade
 
 For a pair $(X, A)$ the relative ring $H^*(X, A; R)$ is formed in the same way. A homomorphism of graded rings preserves the degrees, the sums, the products and the unit. Over $\mathbb{Z}$ we write $H^*(X) = H^*(X; \mathbb{Z})$. The exterior algebra $\Lambda V$ of a vector space (@def:wedge-exterior-algebra) is graded commutative, by part 2 of @prop:wedge-product-rules. A polynomial ring $R[x]$ with $x$ in an even degree is graded commutative, and so is $\mathbb{Z}/2[x]$ with $x$ in any degree.
 
-::: theorem thm:cup-properties (Properties of the cup product)
+::: theorem thm:cup-properties (Properties of the cup product) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $R$ be a commutative ring with $1$.
 
 1. *Ring.* $H^*(X; R)$ is an associative ring, with the class of the cochain $1$ as its unit, and the product is bilinear over $R$.
@@ -81,7 +81,7 @@ The product of classes is commutative up to a sign. The proof reads each simplex
 $$ \varepsilon_n = (-1)^{n(n+1)/2} , \qquad \kappa(\sigma) = \varepsilon_n \, \bar{\sigma} . $$ {#eq:cup-reverse}
 The sign $\varepsilon_n$ is the sign of the permutation that reverses $n + 1$ letters, which is a product of $n(n+1)/2$ transpositions of neighbours.
 
-::: theorem thm:cup-commutative (Graded commutativity)
+::: theorem thm:cup-commutative (Graded commutativity) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 For $a \in H^p(X; R)$ and $b \in H^q(X; R)$,
 $$ a \smile b = (-1)^{p q} \, b \smile a . $$
 So $H^*(X; R)$ is a graded commutative ring. The same holds for $H^*(X, A; R)$.

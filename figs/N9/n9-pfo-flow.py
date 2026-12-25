@@ -37,9 +37,10 @@ RADII = [0.25 * i for i in range(13)]
 for r in RADII:
     assert math.dist(rk4((r, 0.0), 3.0), place(r, 3.0)) < 1e-6
 
-ALT = ("Three panels with faint circles about the origin and thirteen dots joined by a curve. At t = 0 the dots lie on "
-       "the segment from (0, 0) to (3, 0). At t = 1 the inner dots have turned further than the outer ones and the "
-       "curve bends to the left. At t = 3 the curve is a spiral with about one turn near the center.")
+ALT = ("Three panels with faint circles about the origin and thirteen dots joined by a curve. At t = 0 the dots lie "
+       "on the segment from (0, 0) to (3, 0). At t = 1 the inner dots have turned further than the outer ones and "
+       "the curve goes up from the origin and then bends to the right. At t = 3 the curve is a spiral with about one "
+       "turn near the center.")
 
 
 @figure("n9-pfo-flow", size=(FULL * 0.95, 1.95), panels=3, alt=ALT)

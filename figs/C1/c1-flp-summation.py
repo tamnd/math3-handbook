@@ -66,9 +66,9 @@ for n in NS:
 assert max(y for x, y in DATA["rec"] if x >= 5) > math.log10(50 * U)   # recursive summation loses digits
 
 ALT = ("A plot of the relative error against n from 18 to 10^6, both on scales of powers of ten. Recursive summation "
-       "(dots) climbs with much noise from about 10^-8 to about 10^-5, far under a dashed line of slope 1, its bound. Pairwise summation "
-       "(squares) stays near 10^-7. Kahan's summation (circles) stays at or below the level u, about 6 times 10^-8, "
-       "for every n.")
+       "(dots) climbs with much noise from about 10^-8 to about 10^-5, far under a dashed line of slope 1, its "
+       "bound. Pairwise summation (squares) stays between about 5 times 10^-9 and 10^-7. Kahan's summation (circles) "
+       "stays at or below the level u, about 6 times 10^-8, for every n.")
 
 
 @figure("c1-flp-summation", size=(FULL, 2.3), aspect="auto", alt=ALT)

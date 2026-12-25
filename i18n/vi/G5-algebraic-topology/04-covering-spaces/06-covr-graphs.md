@@ -1,7 +1,7 @@
 ---
 title: "Các phủ của đồ thị"
 source: content/G5-algebraic-topology/04-covering-spaces/06-covr-graphs.md
-source_hash: "dab4c1f8"
+source_hash: "80b2ff4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $S = \{ a_1, \dots, a_k \}$ và cho $X_k = \bigvee_S S^1$ là bó $k$ đư�
 
 Cho $H$ là một nhóm con của $F_k$. Đồ thị Schreier $\Sigma_H$ của nó có một đỉnh cho mỗi lớp kề phải $H g$ và một mũi tên mang nhãn $a_i$ từ $H g$ tới $H g a_i$, như trong @sec:pres-nielsen-schreier. Ta xem nó là một đồ thị tôpô (@def:svk-graph), và ta cho $p \colon \Sigma_H \to X_k$ gửi mỗi đỉnh tới $x_0$ và gửi mỗi mũi tên mang nhãn $a_i$ một lần quanh đường tròn $a_i$, theo chiều của nó.
 
-::: proposition prop:covr-schreier (Đồ thị Schreier như các không gian phủ)
+::: proposition prop:covr-schreier (Đồ thị Schreier như các không gian phủ) {lean="none: Mathlib không có đồ thị Schreier"}
 Ánh xạ $p \colon \Sigma_H \to X_k$ là một ánh xạ phủ, $\Sigma_H$ liên thông, và
 $$ p_* \pi_1(\Sigma_H, H) = H . $$ {#eq:covr-schreier-subgroup}
 Mỗi không gian phủ liên thông đường của $X_k$ đẳng cấu với một đồ thị Schreier $\Sigma_H$, và số lá của nó là chỉ số của $H$.
@@ -28,7 +28,7 @@ Phép nâng của vòng $\varphi_w$ từ đỉnh $H$ chạy qua các mũi tên m
 
 Đánh số các đỉnh của một đồ thị phủ $n$ lá là $1, \dots, n$, với $1$ là điểm gốc. Với mỗi nhãn $a_i$, các mũi tên mang nhãn $a_i$ xác định một hoán vị $\sigma_i$ gửi điểm đầu của mỗi mũi tên tới điểm cuối của nó. Ngược lại, $k$ hoán vị xác định một đồ thị phủ, theo chứng minh trên. Nó liên thông đúng khi $\sigma_1, \dots, \sigma_k$ sinh ra một nhóm bắc cầu, và một cách đánh số mới liên hợp mọi $\sigma_i$ bởi cùng một hoán vị.
 
-::: corollary cor:covr-permutations (Các phủ hữu hạn của một bó đường tròn)
+::: corollary cor:covr-permutations (Các phủ hữu hạn của một bó đường tròn) {lean="none: chứng minh cần phân loại các không gian phủ, mà Mathlib không có"}
 Xét các bộ $k$ phần tử $(\sigma_1, \dots, \sigma_k)$ gồm các hoán vị của $\{ 1, \dots, n \}$ sinh ra một nhóm bắc cầu. Sai khác phép liên hợp mọi $\sigma_i$ bởi cùng một hoán vị, chúng tương ứng với các không gian phủ $n$ lá liên thông của $X_k$, sai khác đẳng cấu. Các nhóm con chỉ số $n$ trong $F_k$ tương ứng với cùng các bộ $k$ phần tử đó sai khác phép liên hợp bởi các hoán vị giữ cố định $1$. Một không gian phủ là chuẩn tắc đúng khi các hoán vị giao hoán với mọi $\sigma_i$ tác động bắc cầu.
 :::
 
@@ -70,7 +70,7 @@ Cho $H = \langle w_1, \dots, w_m \rangle$ là một nhóm con của $F_k$ cho b�
 
 Mỗi bước giảm số mũi tên đi một, nên thuật toán dừng sau ít hơn $|w_1| + \dots + |w_m|$ phép gấp. Hàm `Fold` trong `examples/G5/covers/covers.go` giữ các đỉnh trong một cấu trúc hợp-tìm và cho cùng đồ thị.
 
-::: proposition prop:covr-folding (Những gì đồ thị đã gấp quyết định)
+::: proposition prop:covr-folding (Những gì đồ thị đã gấp quyết định) {lean="none: Mathlib không có đồ thị đã gấp"}
 Cho $\Gamma_H$ là đầu ra của @alg:covr-fold, với $V$ đỉnh.
 
 1. Một từ rút gọn $w$ nằm trong $H$ khi và chỉ khi $w$ đọc ra một đường đi đóng từ $v_0$ trong $\Gamma_H$.
@@ -98,7 +98,7 @@ Phép gấp Stallings cho $H = \langle a^2, b, a b a^{-1} \rangle$, với các m
 
 Cho $s_n$ là số nhóm con chỉ số $n$ trong $F_2$, và cho $t_n$ là số cặp $(\sigma, \tau)$ các hoán vị của $\{ 1, \dots, n \}$ sinh ra một nhóm bắc cầu. Năm 1949 Hall đã tính $s_n$ bằng một hệ thức truy hồi [@hall1949].
 
-::: proposition prop:covr-hall-count (Cách đếm của Hall)
+::: proposition prop:covr-hall-count (Cách đếm của Hall) {lean="none: chứng minh cần phân loại các không gian phủ, mà Mathlib không có"}
 Với $n \ge 1$, $t_n = (n - 1)! \, s_n$, và
 $$ s_n = n \cdot n! - \sum_{j = 1}^{n - 1} (n - j)! \, s_j . $$ {#eq:covr-hall}
 Vậy $s_1, \dots, s_5$ là $1$, $3$, $13$, $71$ và $461$.
@@ -136,7 +136,7 @@ Cho $n \ge 2$, và cho $\mathrm{Conf}_n$ là tập các bộ $n$ phần tử $(z
 $$ B_n = \pi_1(\mathrm{UConf}_n) , $$ {#eq:covr-braid-group}
 và nhóm bện thuần là $P_n = \pi_1(\mathrm{Conf}_n)$. Một vòng trong $\mathrm{UConf}_n$ di chuyển $n$ điểm trong mặt phẳng và đưa tập điểm trở về chính nó. Vẽ đồ thị của chuyển động trong $\mathbb{C} \times I$: $n$ điểm vạch ra $n$ sợi không bao giờ gặp nhau, như trong các bện của A3.
 
-::: proposition prop:covr-braids (Bện và hoán vị)
+::: proposition prop:covr-braids (Bện và hoán vị) {lean="none: Mathlib không có nhóm bện"}
 Ánh xạ phủ $q \colon \mathrm{Conf}_n \to \mathrm{UConf}_n$ là chuẩn tắc với $n!$ lá, và có một đồng cấu toàn ánh $B_n \to S_n$ với hạt nhân $q_* P_n \cong P_n$.
 :::
 

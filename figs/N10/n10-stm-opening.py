@@ -172,9 +172,9 @@ def opening(a, b):
             a.path(thin(piece, 0.015), color="accent", width=style.VECTOR)
     for q in ATT[:400]:
         a.point(tuple(q), r=0.6, color="muted")
-    a.point(tuple(P), r=1.6, label="p_+", pos="above left")
+    a.point(tuple(P), r=1.6, label="p_+", pos="above right")
     a.caption = r"$W^u(p_+)$ and the attractor"
-    b.view(WX[0], WX[1], WY[0], WY[1])
+    b.view(WX[0], WX[1] + 0.05, WY[0], WY[1] + 0.045)
     b.axes(WX[0], WX[1], WY[0], WY[1], xticks=[0.4, 0.9], yticks=[0.1, 0.3], zero="", origin=(WX[0], WY[0]), over=0.03)
     for C in UW:
         for piece in pieces(C, win):
@@ -182,5 +182,6 @@ def opening(a, b):
     b.path(thin(S, 0.004), color="ink", width=style.VECTOR, dash="dashed")
     for c in HOM:
         b.point(tuple(c), r=1.2)
-    b.point(tuple(P), r=1.6, label="p_+", pos="right")
+    b.point(tuple(P), r=1.6)
+    b.label(tuple(P), "p_+", pos="above right", gap=6)
     b.caption = r"near $p_+$"

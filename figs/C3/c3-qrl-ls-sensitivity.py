@@ -54,11 +54,11 @@ for rho in (1e-10, 1.0):
             assert xn is None or np.linalg.norm(xn - x) > 0.01
 
 ALT = ("Two plots of the relative error against kappa from 10 to 10 to the 9, both on scales of powers of ten, with "
-       "grey lines for u kappa and u kappa squared. (a) Residual 10 to the -10: the black dots of QR rise along "
-       "the line u kappa to about 10 to the -8; the accent dots of the normal equations rise along u kappa "
-       "squared to 0.2 at kappa = 10 to the 8, and there is no accent dot at 10 to the 9. (b) Residual 1: the "
-       "black and accent dots both rise along u kappa squared; QR reaches 13 at 10 to the 9, and again there is "
-       "no accent dot at 10 to the 9.")
+       "grey lines for u kappa and u kappa squared. (a) Residual 10 to the -10: the black dots of QR rise, mostly "
+       "below the line u kappa, to about 10 to the -8; the accent dots of the normal equations rise along u kappa "
+       "squared to 0.2 at kappa = 10 to the 8, and there is no accent dot at 10 to the 9. (b) Residual 1: the black "
+       "and accent dots both rise along u kappa squared; QR reaches 13 at 10 to the 9, and again there is no accent "
+       "dot at 10 to the 9.")
 
 
 @figure("c3-qrl-ls-sensitivity", size=(FULL, 2.5), panels=2, aspect="auto", alt=ALT)

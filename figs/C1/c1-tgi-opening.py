@@ -26,10 +26,10 @@ for n in (8, 16):
     RUNS[n] = (xs, p, float(np.abs(p - f(X)).max()))
 assert abs(RUNS[8][2] - 0.0785) < 5e-4 and abs(RUNS[16][2] - 0.00107) < 1e-5
 
-ALT = ("Two plots side by side over x from 0 to 2 pi of the function exp(sin 2x), which has two humps reaching e "
-       "and two dips to 1/e. (a) Eight sample dots and the interpolant in the accent colour, which follows the "
-       "function closely but misses it by up to 0.08 near the tops. (b) Sixteen sample dots; the interpolant and "
-       "the function cannot be told apart.")
+ALT = ("Two plots side by side over x from 0 to 2 pi of the function exp(sin 2x), which has two humps reaching e and "
+       "two dips to 1/e. (a) Eight sample dots and the interpolant in the accent colour, which follows the function "
+       "closely but misses it by up to 0.08 on the slopes between the dots. (b) Sixteen sample dots; the interpolant "
+       "and the function cannot be told apart.")
 
 
 @figure("c1-tgi-opening", size=(FULL, 2.0), panels=2, share=False, aspect="auto", alt=ALT)

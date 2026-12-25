@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.93pt" height="136.41pt" viewBox="0 0 376.93 136.41">
 <!-- figure c1-flp-rounding from figs/C1/c1-flp-rounding.py, function rounding; fig:flp-rounding -->
-<metadata id="m3-figure">{"name": "c1-flp-rounding", "source": "figs/C1/c1-flp-rounding.py", "function": "rounding", "labels": ["fig:flp-rounding"], "sha256": "04b1b8c903e2319903e965c8d394db83f71b1e989dfd18d3dd500a7ef2156d51", "alt": "A cloud of 1,200 dots over x from 1 to 8, with heights between 0 and 1. Over each interval [1, 2), [2, 4) and [4, 8) a curve falls from 1 to 1/2; the dots fill the region under it evenly. No dot is above 1."}</metadata>
+<metadata id="m3-figure">{"name": "c1-flp-rounding", "source": "figs/C1/c1-flp-rounding.py", "function": "rounding", "labels": ["fig:flp-rounding"], "sha256": "079e4a94937245e1963d968ed3db330eebf174e081637700ebf383ab4b35c497", "alt": "A cloud of 1,200 dots over x from 1 to 8, with heights between 0 and u. Over each interval [1, 2), [2, 4) and [4, 8) a curve falls from u to u/2; the dots fill the region under it evenly. No dot is above u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

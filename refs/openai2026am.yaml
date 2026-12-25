@@ -1,0 +1,11 @@
+key: openai2026am
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Exact derandomization of logarithmic space: L = RL = BPL"
+series: "Preprint of September 23, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/paper.pdf
+open: true
+note: Claims that each set that a machine with coins decides in logarithmic space and polynomial time, with an error on one or two sides, is in L. Not refereed.

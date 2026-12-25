@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.97pt" height="136.83pt" viewBox="0 0 375.97 136.83">
 <!-- figure c6-sprs-threshold from figs/C6/c6-sprs-threshold.py, function threshold; fig:sprs-threshold -->
-<metadata id="m3-figure">{"name": "c6-sprs-threshold", "source": "figs/C6/c6-sprs-threshold.py", "function": "threshold", "labels": ["fig:sprs-threshold"], "sha256": "02cc5b51d4ed9bd8aa2abfab45f9bf2e169d3f5720d0515427bd2d190dcbc785", "alt": "Three panels. Left: a noisy record of a ramp, a low plateau and a high plateau. Middle: its Haar coefficients on a logarithmic axis of the index with two lines at 1.85 and -1.85. The coefficients with a large index lie between the lines. Right: the cleaned record, a staircase close to the ramp and the plateaus."}</metadata>
+<metadata id="m3-figure">{"name": "c6-sprs-threshold", "source": "figs/C6/c6-sprs-threshold.py", "function": "threshold", "labels": ["fig:sprs-threshold"], "sha256": "a5db88c66d45eb9612096e20ae5c9c708b2f72f60d29974ffc73e8185959c6f7", "alt": "Three panels. Left: a noisy record of a ramp, a low plateau and a high plateau. Middle: its Haar coefficients on a logarithmic axis of the index with two lines at 1.85 and -1.85. Nearly all coefficients with a large index lie between the lines. Right: the cleaned record, a staircase close to the ramp and the plateaus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -34,8 +34,8 @@ images = sorted((g(a), g(b)) for a, b in IV4)
 for k, (a, b) in enumerate(IV3):
     assert sum(1 for x, y in images if abs(x - a) < 1e-12 and abs(y - b) < 1e-12) == 2
 
-ALT = ("Two panels. Left: two rows of eight boxes with the binary symbols 1 0 1 1 0 0 1 0 and 0 1 1 0 0 1 0 and a "
-       "dot, with slanted arrows from each box of the top row, except the first, to the box below and to its "
+ALT = ("Two panels. Left: two rows of eight boxes with the binary symbols 1 0 1 1 0 0 1 0 and 0 1 1 0 0 1 0 and "
+       "three dots, with slanted arrows from each box of the top row, except the first, to the box below and to its "
        "left. Right: a square with the Cantor set marked on both axes, and sixteen short steep segments over the "
        "Cantor intervals of the horizontal axis, on two lines of slope 3.")
 

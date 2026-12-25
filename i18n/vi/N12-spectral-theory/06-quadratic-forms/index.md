@@ -1,12 +1,12 @@
 ---
 title: "Dạng toàn phương và mở rộng Friedrichs"
 source: content/N12-spectral-theory/06-quadratic-forms/index.md
-source_hash: "e722710f"
+source_hash: "3dd99146"
 translator: agent
 reviewed_by: ""
 ---
 
-Các mode dao động của một cái trống là các hàm riêng của $-\Delta$ với $u = 0$ trên biên. Trên một miền có góc lõm, miền xác định của toán tử không phải là $H^2$, nhưng năng lượng $\int |\nabla u|^2$ thì dễ viết ra (@fig:qfrm-opening).
+Các mode dao động của một cái trống là các hàm riêng của $-\Delta$ với $u = 0$ trên biên. Trên một miền có góc lõm, miền xác định của toán tử không nằm trong $H^2$, nhưng năng lượng $\int |\nabla u|^2$ thì dễ viết ra (@fig:qfrm-opening).
 
 ::: figure fig:qfrm-opening {fig=n12-qfrm-opening width=0.95}
 Miền hình chữ L ghép từ ba hình vuông đơn vị, với các đường mức của hàm riêng Dirichlet đầu tiên của nó. Gần góc lõm, hàm riêng tăng như $r^{2/3}$. Trị riêng đầu tiên vào khoảng $9.6397$.

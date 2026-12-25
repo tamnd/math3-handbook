@@ -48,7 +48,8 @@ ALT = ("Two panels. Left: against s from 0 to 2.6, a solid parabola s^2/4 - s/2 
 @figure("n12-schr-virial", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def virial(a, b):
     a.axes(0, 2.6, -1.2, 1.4, xlabel="s", ylabel="", xticks=[1, 2], yticks=[-1, -0.25, 1],
-           yticklabels=["-1", "-\\tfrac14", "1"], over=0.15)
+           yticklabels=["-1", "-\\tfrac14", "1"], over=0.15, bare="x2")
+    a.label((2, 0), "2", pos="below right", size="footnotesize")
     a.function(lambda s: s * s / 4 - s / 2, 0, 2.6, color="series1", width=0.9)
     a.function(lambda s: s * s / 4, 0, 2.35, color="series2", width=0.6, dash="dashed")
     a.function(lambda s: -s / 2, 0, 2.4, color="series3", width=0.6, dash="dashed")

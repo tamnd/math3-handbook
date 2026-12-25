@@ -72,7 +72,7 @@ for s in np.linspace(0.3, 6, 5):
         assert np.allclose(np.cross(xs, xt), -RT * (1 - RT * KAPPA * math.cos(th)) * n, atol=1e-7)
 ALT = ("Three panels. Left: a helicoid, a spiral ramp made of horizontal lines through a vertical axis. Middle: a "
        "waisted hyperboloid with two families of straight lines on it, slanting one way and the other way. Right: a "
-       "thin tube that winds once around a vertical axis like a spring.")
+       "thin tube that winds twice around a vertical axis like a spring.")
 
 
 def seen(m, e):

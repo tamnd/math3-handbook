@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.59pt" height="140.48pt" viewBox="0 0 372.59 140.48">
 <!-- figure g4-tlie-killing-sphere from figs/G4/g4-tlie-killing-sphere.py, function killing_sphere; fig:tlie-killing-sphere -->
-<metadata id="m3-figure">{"name": "g4-tlie-killing-sphere", "source": "figs/G4/g4-tlie-killing-sphere.py", "function": "killing_sphere", "labels": ["fig:tlie-killing-sphere"], "sha256": "cb59eba80f49a151da3b36de4f5749f44acab230cadad572bf4fdb227145da71", "alt": "Three spheres in a row. Each one carries arrows that run around three parallel circles, about an axis that is different for each sphere, with dots at the two points where that axis meets the sphere."}</metadata>
+<metadata id="m3-figure">{"name": "g4-tlie-killing-sphere", "source": "figs/G4/g4-tlie-killing-sphere.py", "function": "killing_sphere", "labels": ["fig:tlie-killing-sphere"], "sha256": "4c0954afb01869b38b2b684a1502a4ea20f34597bf9738b4bc54af2fe6b66e1b", "alt": "Three spheres in a row. Each one carries arrows that run around three parallel circles, about an axis that is different for each sphere, with a dot at the point on the visible side where that axis meets the sphere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

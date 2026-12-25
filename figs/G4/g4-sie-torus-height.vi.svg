@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.5pt" height="183.38pt" viewBox="0 0 352.5 183.38">
 <!-- figure g4-sie-torus-height from figs/G4/g4-sie-torus-height.py, function torus_height; fig:sie-torus-height -->
-<metadata id="m3-figure">{"name": "g4-sie-torus-height", "source": "figs/G4/g4-sie-torus-height.py", "function": "torus_height", "labels": ["fig:sie-torus-height"], "sha256": "3f395fc4fcab0f3a9efe0a63f1f919b2d6d602796fb9d38dbadd449907824bda", "alt": "Two panels. On the left, a torus standing upright like a ring seen almost face on, with horizontal level curves drawn on it and four dots on the vertical axis: at the top and the bottom of the ring, and at the top and the bottom of the hole. On the right, a square of parameters with the same level curves; two of them cross themselves in figure eight shapes at two of the four dots."}</metadata>
+<metadata id="m3-figure">{"name": "g4-sie-torus-height", "source": "figs/G4/g4-sie-torus-height.py", "function": "torus_height", "labels": ["fig:sie-torus-height"], "sha256": "34492445b8e8a9d0c61326b2a84d805e239fb62e34326b6e72963a48f1a1500b", "alt": "Two panels. On the left, a torus standing upright like a ring seen almost face on, with horizontal level curves drawn on it and four dots on the vertical axis: at the top and the bottom of the ring, and at the top and the bottom of the hole. On the right, a square of parameters with the same level curves; two of them, drawn thicker, close up into lens shapes, each with one tip at a dot on the top edge and the other tip on the bottom edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

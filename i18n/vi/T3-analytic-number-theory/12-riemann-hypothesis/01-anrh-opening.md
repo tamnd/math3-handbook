@@ -1,7 +1,7 @@
 ---
 title: "Giả thuyết và những bằng chứng"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/01-anrh-opening.md
-source_hash: "89443107"
+source_hash: "65b839f6"
 translator: agent
 reviewed_by: ""
 ---

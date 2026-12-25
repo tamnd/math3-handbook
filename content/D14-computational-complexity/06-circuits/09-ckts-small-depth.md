@@ -32,7 +32,7 @@ A. A. Razborov proved this in 1985 [@razborov1985]. If the same were true for ci
 
 @fig:ckts-classes shows the classes of this chapter:
 $$ \mathrm{AC}^0 \subseteq \mathrm{NC}^1 \subseteq \mathrm{L} \subseteq \mathrm{NL} \subseteq \mathrm{AC}^1 \subseteq \mathrm{NC}^2 \subseteq \mathrm{NC} \subseteq \mathrm{P} \subseteq \mathrm{BPP} \subseteq \mathrm{P/poly} . $$ {#eq:ckts-chain}
-All classes but the last one are the uniform ones here. The first inclusion is strict by @thm:ckts-parity. The last one is strict because of the undecidable sets in $\mathrm{P/poly}$ (@prop:ckts-tally). On 25 December 2026 it was not known for any of the inclusions from $\mathrm{NC}^1$ to $\mathrm{BPP}$ if it is strict.
+All classes but the last one are the uniform ones here. The first inclusion is strict by @thm:ckts-parity. The last one is strict because of the undecidable sets in $\mathrm{P/poly}$ (@prop:ckts-tally). For none of the inclusions from $\mathrm{NC}^1$ to $\mathrm{BPP}$ does this book decide if it is strict.
 
 ::: figure fig:ckts-classes {fig=d14-ckts-classes width=0.95}
 The chain @eq:ckts-chain. The two signs $\neq$ mark the inclusions that are known to be strict.

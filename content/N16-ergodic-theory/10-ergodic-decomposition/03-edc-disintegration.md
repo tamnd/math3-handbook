@@ -68,7 +68,7 @@ For the map of @sec:edc-opening and $\mathcal{Y} = \mathcal{I}$ the conditional 
 $$ \int \lvert f \circ T \rvert^2 \, d\mu_x = \int \lvert f \rvert^2 \, d\mu_{Tx} \qquad \text{for almost every } x . $$ {#eq:edc-fiber-norm}
 
 ::: pitfall pit:edc-atoms (The set of all $x$ with the same answers)
-For $\mathcal{Y} = \pi^{-1}\mathcal{C}$ the measure $\mu_x$ lives on the fiber of $x$. For a general $\mathcal{Y}$ it need not live on the intersection of all sets of $\mathcal{Y}$ that contain $x$. Let $T$ be an irrational rotation and $\mathcal{Y} = \mathcal{I}$. The orbit of $x$ is a set of $\mathcal{I}$ and has the measure $0$. But the system is ergodic, so $\mu_x = m$ for almost every $x$.
+For $\mathcal{Y} = \pi^{-1}\mathcal{C}$ the measure $\mu_x$ lives on the fiber of $x$. For a general $\mathcal{Y}$ it need not live on the intersection of all sets of $\mathcal{Y}$ that contain $x$. Let $T$ be an irrational rotation and $\mathcal{Y} = \mathcal{I}$. The two-sided orbit of $x$ is a set of $\mathcal{I}$ and has the measure $0$. But the system is ergodic, so $\mu_x = m$ for almost every $x$.
 :::
 
 ::: check chk:edc-disintegration

@@ -1,7 +1,7 @@
 ---
 title: "Các ước của p - 1"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/07-anbv-titchmarsh.md
-source_hash: "ecd2870d"
+source_hash: "43654f14"
 translator: agent
 reviewed_by: ""
 ---

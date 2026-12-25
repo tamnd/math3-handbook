@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.01pt" height="140.73pt" viewBox="0 0 371.01 140.73">
 <!-- figure n12-krel-relative from figs/N12/n12-krel-relative.py, function relative; fig:krel-relative -->
-<metadata id="m3-figure">{"name": "n12-krel-relative", "source": "figs/N12/n12-krel-relative.py", "function": "relative", "labels": ["fig:krel-relative"], "sha256": "4492d54bfea253763f3bdc8181fe55f5fa2f043c675defc672a1e3b3c54d0da7", "alt": "Two panels. Left: three bell-shaped radial profiles against r, for s = 1, 1/2 and 1/4; the narrower ones are taller, the narrowest reaching 3.4 at r = 0. Right: on logarithmic axes with s from 0.01 to 10, a line of slope -1 for ||Vu||/||u|| and a line of slope 1 for ||Vu||/||Delta u||."}</metadata>
+<metadata id="m3-figure">{"name": "n12-krel-relative", "source": "figs/N12/n12-krel-relative.py", "function": "relative", "labels": ["fig:krel-relative"], "sha256": "0183447074e5b97b7728a3b93e0cdf41dca41dd989963a79e7db2853f210ce5b", "alt": "Two panels. Left: three bell-shaped radial profiles against r, for s = 1, 1/2 and 1/4; the narrower ones are taller, the narrowest reaching 3.4 at r = 0. Right: on logarithmic axes with s from 0.01 to 10, a line of slope -1 for ||Vu||/||u|| and a line of slope 1 for ||Vu||/||Delta u||."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -350,20 +350,20 @@
 <use xlink:href="#glyph-5-1" x="212.039" y="19.082"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-3" x="240.172" y="25.444"/>
-<use xlink:href="#glyph-2-4" x="242.321" y="25.444"/>
+<use xlink:href="#glyph-2-3" x="239.55" y="18.96"/>
+<use xlink:href="#glyph-2-4" x="241.699" y="18.96"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-5" x="246.877" y="25.444"/>
+<use xlink:href="#glyph-2-5" x="246.255" y="18.96"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-3" x="250.306" y="25.444"/>
-<use xlink:href="#glyph-2-6" x="252.455" y="25.444"/>
-<use xlink:href="#glyph-2-3" x="256.107" y="25.444"/>
-<use xlink:href="#glyph-2-5" x="258.256" y="25.444"/>
+<use xlink:href="#glyph-2-3" x="249.684" y="18.96"/>
+<use xlink:href="#glyph-2-6" x="251.833" y="18.96"/>
+<use xlink:href="#glyph-2-3" x="255.485" y="18.96"/>
+<use xlink:href="#glyph-2-5" x="257.634" y="18.96"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-3" x="261.678" y="25.444"/>
+<use xlink:href="#glyph-2-3" x="261.056" y="18.96"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-3" x="327.361" y="58.872"/>

@@ -1,0 +1,12 @@
+key: freivalds1979
+type: inproceedings
+authors: [Rūsiņš Freivalds]
+title: Fast probabilistic algorithms
+booktitle: Mathematical Foundations of Computer Science 1979
+series: Lecture Notes in Computer Science 74
+publisher: Springer
+year: 1979
+pages: 57-69
+doi: 10.1007/3-540-09526-8_5
+open: false
+note: Algorithms with coins that are faster than the known algorithms without them. One of them checks a product of matrices.

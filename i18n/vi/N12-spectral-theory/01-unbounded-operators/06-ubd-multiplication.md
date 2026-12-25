@@ -1,7 +1,7 @@
 ---
 title: "Toán tử nhân"
 source: content/N12-spectral-theory/01-unbounded-operators/06-ubd-multiplication.md
-source_hash: "60882962"
+source_hash: "963d9b4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Toán tử vị trí $M_x$ trên $L^2(\mathbb{R})$ có $\sigma(M_x) = \mathbb{R}
 :::
 
 ::: example ex:ubd-step-multiplication
-Cho $g(x) = x$ trên $[0, 1]$ và $g(x) = 2$ trên $(1, 2]$, và cho $M_g$ tác động trên $L^2(0, 2)$. Phổ của nó là $\operatorname{ess\,ran} g = [0, 1] \cup \{ 2 \}$ (@fig:ubd-multiplication). Giá trị $2$ được nhận trên $(1, 2]$, có độ dài $1$, nên nó là một trị riêng, và không gian riêng $L^2(1, 2)$ của nó có số chiều vô hạn. Vậy $2$ là một trị riêng cô lập có bội vô hạn, điều mà không toán tử compact nào có thể có.
+Cho $g(x) = x$ trên $[0, 1]$ và $g(x) = 2$ trên $(1, 2]$, và cho $M_g$ tác động trên $L^2(0, 2)$. Phổ của nó là $\operatorname{ess\,ran} g = [0, 1] \cup \{ 2 \}$ (@fig:ubd-multiplication). Giá trị $2$ được nhận trên $(1, 2]$, có độ dài $1$, nên nó là một trị riêng, và không gian riêng $L^2(1, 2)$ của nó có số chiều vô hạn. Vậy $2$ là một trị riêng cô lập khác $0$ có bội vô hạn, điều mà không toán tử compact nào có thể có.
 :::
 
 ::: figure fig:ubd-multiplication {fig=n12-ubd-multiplication width=0.8}

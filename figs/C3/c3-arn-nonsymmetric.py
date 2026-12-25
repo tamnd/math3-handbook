@@ -32,10 +32,11 @@ for k in (20, 40):
     assert all((np.exp(1j * t) * z).real <= s + 1e-12 for z in RITZ[k] for t, (_, s) in zip(ANG, SUP))
 assert round(min(np.min(np.abs(z - EV)) for z in RITZ[40]), 3) == 0.058
 
-ALT = ("The complex plane from about -0.7 to 3 across and -3.2 to 3.2 up. A closed convex curve, the boundary of "
-       "the field of values, surrounds everything. The eigenvalues form a curve of dots shaped like a sideways "
-       "bracket from about 0.07 to 1.7 across. The Ritz values after 20 and 40 steps lie further out, on curves "
-       "that stay well away from the eigenvalues, between them and the boundary.")
+ALT = ("The complex plane from about -0.7 to 3 across and -3.2 to 3.2 up. A closed convex curve, the boundary of the "
+       "field of values, surrounds everything. The eigenvalues form a curve of dots shaped like a sideways bracket "
+       "from about 0.07 to 1.7 across. Most of the Ritz values after 20 and 40 steps lie further out, near the "
+       "boundary and well away from the eigenvalues; a few lie on the other side of the bracket, and one lies on it "
+       "at the real axis.")
 
 
 @figure("c3-arn-nonsymmetric", size=(WIDE, 3.0), alt=ALT)

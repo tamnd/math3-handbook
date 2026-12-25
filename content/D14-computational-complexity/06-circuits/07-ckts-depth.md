@@ -69,7 +69,7 @@ If one P-complete set is in $\mathrm{NC}$, then $\mathrm{P} = \mathrm{NC}$.
 Let $B$ be P-complete and $B \in \mathrm{NC}$. Each $A \in \mathrm{P}$ has $A \leq_{\ell} B$, and $\mathrm{NC}$ is closed under log-space reductions (@exr:ckts-nc-closed). So $A \in \mathrm{NC}$.
 :::
 
-So a proof that a problem is P-complete is a sign that parallel processors do not help much. The circuit value problem is the first example: we know no way to evaluate a circuit that is much faster than layer by layer. On 25 December 2026 it was not known if $\mathrm{P} = \mathrm{NC}$. It was not even known if $\mathrm{NC}^1 = \mathrm{NP}$.
+So a proof that a problem is P-complete is a sign that parallel processors do not help much. The circuit value problem is the first example: the evaluation of a circuit seems to need one layer after the other. No theorem of this book decides if $\mathrm{P} = \mathrm{NC}$, or even if $\mathrm{NC}^1 = \mathrm{NP}$.
 
 ::: check chk:ckts-depth
 1. In the evaluation of a circuit of depth $d$ in the proof of @thm:ckts-nl-nc, how many bits does the machine store at most for the way?

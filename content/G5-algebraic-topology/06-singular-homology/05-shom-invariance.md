@@ -14,7 +14,7 @@ Put $v_i = (e_i, 0)$ and $w_i = (e_i, 1)$ in $\mathbb{R}^{n+1} \times \mathbb{R}
 The prisms $\Delta^1 \times I$ and $\Delta^2 \times I$ cut into simplices. On the left the two triangles $[v_0, w_0, w_1]$ and $[v_0, v_1, w_1]$. On the right the three tetrahedra $[v_0, w_0, w_1, w_2]$, $[v_0, v_1, w_1, w_2]$ and $[v_0, v_1, v_2, w_2]$, each shaded in its own copy of the prism.
 :::
 
-::: proposition prop:shom-prism (The prism operator)
+::: proposition prop:shom-prism (The prism operator) {lean="none: Mathlib has the chain homotopy of a homotopy, but not its formula by the prism operator"}
 Let $F \colon X \times I \to Y$ be a homotopy from $f$ to $g$. For a singular simplex $\sigma \colon \Delta^n \to X$ put
 $$ P \sigma = \sum_{i=0}^{n} (-1)^i \, F \circ (\sigma \times \mathrm{id}) \circ [v_0, \ldots, v_i, w_i, \ldots, w_n] , $$ {#eq:shom-prism}
 and extend $P$ to chains by linearity. Then $P \colon C_n(X) \to C_{n+1}(Y)$ satisfies

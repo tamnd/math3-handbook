@@ -1,7 +1,7 @@
 ---
 title: "Phép kẹp Dirichlet và Neumann"
 source: content/N12-spectral-theory/09-min-max/04-mmax-bracketing.md
-source_hash: "4f700d02"
+source_hash: "e639e861"
 translator: agent
 reviewed_by: ""
 ---

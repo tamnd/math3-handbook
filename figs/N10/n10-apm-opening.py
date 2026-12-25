@@ -37,11 +37,10 @@ order = np.argsort(GT)
 GT, GR = GT[order], GR[order]
 assert np.max(np.abs(np.diff(GR))) < 0.3
 
-ALT = ("The square [0, 2 pi] by [0, 2 pi] with dark grey curves: closed loops around (pi, 0) and (pi, 2 pi), "
-       "chains of small islands, and a few wavy lines across; a light grey zone of scattered cells fills the space "
-       "between them. An "
-       "accent wavy line crosses the square from left to right near r = 3.9, dipping near theta = pi: an orbit that "
-       "lies close to the invariant circle with the golden rotation number.")
+ALT = ("The square [0, 2 pi] by [0, 2 pi] with dark grey curves: closed loops around (pi, 0) and (pi, 2 pi), chains "
+       "of small islands, and a few wavy lines across; a light grey zone of scattered cells fills the space between "
+       "them. An accent wavy line crosses the square from left to right near r = 3.9, lowest near theta = 1.8 and "
+       "highest near theta = 5: an orbit that lies close to the invariant circle with the golden rotation number.")
 
 
 @figure("n10-apm-opening", size=(FULL, 3.3), aspect="equal", alt=ALT)

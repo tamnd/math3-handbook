@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T3-analytic-number-theory/07-explicit-formula/summary.md
-source_hash: "c1eedea1"
+source_hash: "a7178ddd"
 translator: agent
 reviewed_by: ""
 ---

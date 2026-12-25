@@ -1,7 +1,7 @@
 ---
 title: "Lớp cơ bản"
 source: content/G5-algebraic-topology/11-poincare-duality/03-pdual-fundamental-class.md
-source_hash: "eb0df290"
+source_hash: "c86b9776"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Mỗi lớp $\alpha \in H_n(M \mid A; R)$ cho họ $x \mapsto \alpha_x$ trên $A
 
 Phép quy nạp chạy trên các hợp của các tập đóng. Nó cần một dãy Mayer-Vietoris cho các nhóm $H_k(M \mid A)$.
 
-::: lemma lem:pdual-relative-mv (Mayer-Vietoris cho các cặp)
+::: lemma lem:pdual-relative-mv (Mayer-Vietoris cho các cặp) {lean="none: phát biểu dùng đồng điều tương đối, mà Mathlib không có"}
 Cho $A$ và $B$ là các tập con đóng của một không gian $X$. Có một dãy khớp dài
 $$ \begin{gathered} \cdots \to H_{k+1}(X \mid A \cap B) \to H_k(X \mid A \cup B) \xrightarrow{\Phi} H_k(X \mid A) \oplus H_k(X \mid B) \\ \xrightarrow{\Psi} H_k(X \mid A \cap B) \to H_{k-1}(X \mid A \cup B) \to \cdots \end{gathered} $$ {#eq:pdual-relative-mv}
 với $\Phi(\alpha) = (\alpha|_A, \alpha|_B)$ và $\Psi(\beta, \gamma) = \beta|_{A \cap B} - \gamma|_{A \cap B}$, các ánh xạ đều là phép hạn chế. Điều tương tự đúng với hệ số trong $R$. Trong đối đồng điều có một dãy khớp dài
@@ -38,7 +38,7 @@ Cả ba thương đều tự do, với các cơ sở lần lượt là các đơ
 
 ## Các tập compact
 
-::: lemma lem:pdual-compact (Các lớp trên các tập compact)
+::: lemma lem:pdual-compact (Các lớp trên các tập compact) {lean="none: phát biểu dùng đồng điều tương đối, mà Mathlib không có"}
 Cho $A$ là một tập con compact của đa tạp $n$ chiều $M$.
 
 1. $H_k(M \mid A; R) = 0$ với $k > n$.
@@ -57,7 +57,7 @@ Chứng minh gồm bốn bước.
 
 ## Nhóm đồng điều bậc cao nhất
 
-::: theorem thm:pdual-top-homology (Đồng điều bậc cao nhất của một đa tạp đóng)
+::: theorem thm:pdual-top-homology (Đồng điều bậc cao nhất của một đa tạp đóng) {lean="none: phát biểu dùng đồng điều địa phương, mà Mathlib không có"}
 Cho $M$ là một đa tạp đóng liên thông $n$ chiều.
 
 1. Nếu $M$ định hướng được, ánh xạ $H_n(M) \to H_n(M \mid x)$ là một đẳng cấu với mỗi $x$, và $H_n(M) \cong \mathbb{Z}$.
@@ -75,13 +75,13 @@ Theo @prop:shom-rp2 và phần 3 của @prop:cell-surfaces, $H_2 = 0$ với $\ma
 
 ## Lớp cơ bản
 
-::: definition def:pdual-fundamental-class (Lớp cơ bản)
+::: definition def:pdual-fundamental-class (Lớp cơ bản) {lean="none: định nghĩa dùng đồng điều địa phương, mà Mathlib không có"}
 Cho $M$ là một đa tạp đóng với một $R$-định hướng $\mu$. Khi đó **lớp cơ bản** của $M$ là lớp duy nhất $[M] \in H_n(M; R)$ với $[M]_x = \mu_x$ với mọi $x \in M$.
 :::
 
 Nó tồn tại và duy nhất theo @lem:pdual-compact với $A = M$. Tổng quát hơn, với một tập compact $A \subseteq M$ trong một đa tạp đã định hướng bất kỳ, ta viết $\mu_A$ cho lớp duy nhất trong $H_n(M \mid A; R)$ với $(\mu_A)_x = \mu_x$ trên $A$. Với $A \subseteq B$, lớp $\mu_B$ hạn chế về $\mu_A$.
 
-::: theorem thm:pdual-fundamental-class (Các lớp cơ bản)
+::: theorem thm:pdual-fundamental-class (Các lớp cơ bản) {lean="none: phát biểu dùng lớp cơ bản, mà thư viện này chưa định nghĩa"}
 Cho $M$ là một đa tạp đóng.
 
 1. Nếu $M$ liên thông và định hướng được, lớp cơ bản của mỗi định hướng sinh ra $H_n(M) \cong \mathbb{Z}$, và điều này cho một song ánh từ hai định hướng đến hai phần tử sinh.

@@ -86,9 +86,10 @@ for a, b in zip(us[:-1], us[1:]):
     area += 4 / (1 + r * r) ** 2 * r * (b - a) * (math.pi / 2)
 assert abs(area - math.pi / 2) < 1e-4
 OCT = grid(sphere, 0, math.pi / 2, 0, math.pi / 2, 12, 12)
-ALT = ("Two panels. On the left, a triangle on a sphere with three right angles, shaded, with arrows running "
-       "around its edges and short arrows of a frame along them. On the right, two curves against arc length: "
-       "one rises in steps to pi over two, the other falls to minus pi over two, as mirror images.")
+ALT = ("Two panels. On the left, a triangle on a sphere with three right angles, shaded, with arrows running around "
+       "its edges and short arrows of a frame along them. On the right, two curves against arc length: one rises "
+       "along a straight line to pi over two at arc length pi over two and then stays level, the other falls to "
+       "minus pi over two in the same way, as its mirror image.")
 SIZE, RATIOS = (FULL, 2.3), (1, 1.4)
 
 

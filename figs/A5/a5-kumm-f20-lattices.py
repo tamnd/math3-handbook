@@ -45,12 +45,12 @@ FIELDS = {"1": r"L", "C2": r"\mathbb{Q}(\alpha, \sqrt5)", "C4": r"\mathbb{Q}(\al
           "D5": r"\mathbb{Q}(\sqrt5)", "G": r"\mathbb{Q}"}
 POS = {"G": (0, 0), "D5": (-0.55, 1), "C4": (0.55, 1.35), "T": (-0.55, 2.2), "C2": (0.55, 2.35), "1": (0, 3.4)}
 ALT = ("Two lattices side by side. Left, the subgroups of F 20 up to conjugacy, F 20 at the bottom and 1 at the top: "
-       "F 20 lies over D 5, of order 10, and over the maps k to a k, of order 4; D 5 lies over T, of order 5, and "
-       "over the maps k to plus or minus k, of order 2; the maps k to a k lie over those of order 2; T and the "
-       "order 2 subgroup lie over 1. Edges carry the indices 2 or 5. Right, the fields in the same places: Q at the "
-       "bottom, then Q of root 5 and Q of alpha, then Q of zeta and Q of alpha and root 5, and L at the top, with "
-       "the degrees. The normal subgroups 1, T, D 5, F 20 and their fields are in the accent colour; the subgroups "
-       "of orders 2 and 4 are marked as one of 5 conjugates.")
+       "lines lead up from F 20 to D 5, of order 10, and to the maps k to a k, of order 4; from D 5 to T, of order "
+       "5, and to the maps k to plus or minus k, of order 2; from the maps k to a k to those of order 2; and from T "
+       "and the order 2 subgroup to 1. Edges carry the indices 2 or 5. Right, the fields in the same places: Q at "
+       "the bottom, then Q of root 5 and Q of alpha, then Q of zeta and Q of alpha and root 5, and L at the top, "
+       "with the degrees. The normal subgroups 1, T, D 5, F 20 and their fields are in the accent colour; the "
+       "subgroups of orders 2 and 4 are marked as one of 5 conjugates.")
 
 
 def draw(c, x0, names, sub):

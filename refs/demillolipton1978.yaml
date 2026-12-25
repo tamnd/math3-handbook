@@ -1,0 +1,12 @@
+key: demillolipton1978
+type: article
+authors: [Richard A. DeMillo, Richard J. Lipton]
+title: A probabilistic remark on algebraic program testing
+journal: Information Processing Letters
+volume: 7
+number: 4
+year: 1978
+pages: 193-195
+doi: 10.1016/0020-0190(78)90067-4
+open: false
+note: Tests an identity between polynomials by its values at random points.

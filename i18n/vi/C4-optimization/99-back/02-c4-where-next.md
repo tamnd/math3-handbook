@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/C4-optimization/99-back/02-c4-where-next.md
-source_hash: "f1a61a6b"
+source_hash: "9139feb4"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Các Chương 1, 2, 4 và 10 làm việc trong $\mathbb{R}^n$. C17 sẽ đưa t�
 
 ## Trò chơi, tài chính và điều khiển
 
-C21 Lý thuyết trò chơi sẽ bắt đầu từ định lý minimax của von Neumann, mà Chương 5 chứng minh bằng đối ngẫu của quy hoạch tuyến tính. Nó sẽ đi tiếp đến các cân bằng của các trò chơi nhiều người chơi và của cả các nền kinh tế. C22 Toán tài chính sẽ định giá các hợp đồng bằng sự vắng mặt của chênh lệch giá, một định lý luân phiên giống bổ đề Farkas ở Chương 1. Nó sẽ xây dựng các danh mục đầu tư bằng đối ngẫu, như các Chương 3 và 4 làm với danh mục Markowitz. C24 Lý thuyết điều khiển sẽ tối ưu hóa trên các đường cong thay vì các điểm. Ở đó bộ điều chỉnh tuyến tính bậc hai sẽ là một bài toán bậc hai, và nguyên lý cực đại Pontryagin sẽ đóng vai trò cho các đường cong như các điều kiện KKT cho các điểm. C21 sẽ cần P3 Lý thuyết xác suất, C22 sẽ cần P6 Giải tích ngẫu nhiên, và C24 sẽ cần N10 Hệ động lực và P4 Quá trình ngẫu nhiên, cùng với cuốn sách này. P4 và P6 cũng chưa được viết.
+C21 Lý thuyết trò chơi sẽ bắt đầu từ định lý minimax của von Neumann, mà Chương 5 chứng minh bằng đối ngẫu của quy hoạch tuyến tính. Nó sẽ đi tiếp đến các cân bằng của các trò chơi nhiều người chơi và của cả các nền kinh tế. C22 Toán tài chính sẽ định giá các hợp đồng bằng sự vắng mặt của chênh lệch giá, một định lý luân phiên giống bổ đề Farkas ở Chương 1. Nó sẽ xây dựng các danh mục đầu tư bằng đối ngẫu, như các Chương 3 và 4 làm với danh mục Markowitz. C24 Lý thuyết điều khiển sẽ tối ưu hóa trên các đường cong thay vì các điểm. Ở đó bộ điều chỉnh tuyến tính bậc hai sẽ là một bài toán bậc hai, và nguyên lý cực đại Pontryagin sẽ đóng vai trò cho các đường cong như các điều kiện KKT cho các điểm. C21 sẽ cần P3 Lý thuyết xác suất, C22 sẽ cần P6 Giải tích ngẫu nhiên, và C24 sẽ cần N10 Hệ động lực và P4 Quá trình ngẫu nhiên, cùng với cuốn sách này. P6 cũng chưa được viết.
 
 ## Song song với cuốn sách này
 

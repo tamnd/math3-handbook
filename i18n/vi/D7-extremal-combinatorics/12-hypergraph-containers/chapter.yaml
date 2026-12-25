@@ -1,0 +1,9 @@
+title: "Container của siêu đồ thị"
+budget: 44
+concepts: [independent-set-hypergraph, maximum-codegree, hypergraph-container, fingerprint-container, container-lemma, two-density, random-turan-theorem]
+figures: [d7-hcon-opening, d7-hcon-counts, d7-hcon-graph-algorithm, d7-hcon-fingerprint, d7-hcon-link, d7-hcon-iteration, d7-hcon-two-density, d7-hcon-random-turan, d7-hcon-sum-free]
+sources: [baloghmorris2018, baloghmorris2015, saxtonthomason2015, morrissamotij2024, kleitmanwinston1982, erdosfranklrodl1986, franklrodl1986, haxell1995, kohayakawa1997, osthus2003, green2004, conlongowers2016, schacht2016, morrissaxton2016, samotij2015, bernshteyn2019, campossamotij2026, camposcheng2026, zhao2024, mathlib2026]
+source: content/D7-extremal-combinatorics/12-hypergraph-containers/chapter.yaml
+source_hash: "ea5700bd"
+translator: agent
+reviewed_by: ""

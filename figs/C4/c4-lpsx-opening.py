@@ -34,10 +34,10 @@ def level(k):
     return sorted(set(pts))[0], sorted(set(pts))[-1]
 
 
-ALT = ("The first quadrant with the tinted region of feasible diets, bounded below by three lines; its corners "
-       "(0, 4), (1, 2), (3/2, 3/2) and (6, 0) are marked. Five parallel grey lines of slope -3/2 are the costs 5, 7, "
-       "10, 13 and 16. The line of cost 5 misses the region, and the accent line of cost 7 touches it only at the "
-       "corner (1, 2). An arrow shows the direction in which the cost falls.")
+ALT = ("The first quadrant with the tinted region of feasible diets, bounded below by three lines; its corners (0, "
+       "4), (1, 2), (3/2, 3/2) and (6, 0) are marked. Five parallel lines of slope -3/2, four of them grey, are the "
+       "costs 5, 7, 10, 13 and 16. The line of cost 5 misses the region, and the accent line of cost 7 touches it "
+       "only at the corner (1, 2). An arrow shows the direction in which the cost falls.")
 
 
 @figure("c4-lpsx-opening", size=(WIDE, 2.7), alt=ALT)

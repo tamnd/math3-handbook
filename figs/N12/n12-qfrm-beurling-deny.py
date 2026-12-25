@@ -29,20 +29,23 @@ assert np.max(np.abs(np.abs(z) - np.sin(math.pi * X))) < 1e-12
 
 ALT = ("Two panels on the interval from 0 to 1. (a) The sine wave sin 2 pi x, positive on the first half and "
        "negative on the second, and its modulus, which folds the second half up and has a corner at 1/2; both have "
-       "the energy 2 pi squared. (b) The real and imaginary parts of sin(pi x) e^(2 pi i x), which swing between "
-       "about -1 and 1, and the modulus sin pi x, one smooth arch; the energies are 5 pi squared over 2 for u and "
-       "pi squared over 2 for the modulus.")
+       "the energy 2 pi squared. (b) The real and imaginary parts of sin(pi x) e^(2 pi i x), the real part rising to "
+       "about 0.27 near both ends and falling to -1 in the middle, the imaginary part going from about 0.77 on the "
+       "left to -0.77 on the right, and the modulus sin pi x, one smooth arch; the energies are 5 pi squared over 2 "
+       "for u and pi squared over 2 for the modulus.")
 
 
 @figure("n12-qfrm-beurling-deny", size=(FULL, 2.3), panels=2, aspect="auto", share=False, alt=ALT)
 def beurling_deny(a, b):
-    a.axes(0, 1, -1.15, 1.3, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.14)
+    a.axes(0, 1, -1.15, 1.3, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.14, bare="x0.5")
+    a.label((0.5, 0), "0.5", pos="below left", size="footnotesize")
     a.function(lambda x: math.sin(2 * math.pi * x), 0, 1, color="series1", dash="dashed")
     a.function(lambda x: abs(math.sin(2 * math.pi * x)), 0, 1, n=401, color="series2")
     a.label((0.75, -1.0), r"u", pos="below", size="scriptsize", color="series1", gap=2)
     a.label((0.75, 1.0), r"|u|", pos="above", size="scriptsize", color="series2", gap=2)
     a.caption = r"$q(u) = q(|u|) = 2\pi^2$"
-    b.axes(0, 1, -1.15, 1.3, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.14)
+    b.axes(0, 1, -1.15, 1.3, xlabel="x", ylabel="", xticks=[0.5, 1], yticks=[-1, 1], over=0.14, bare="x0.5")
+    b.label((0.5, 0), "0.5", pos="below left", size="footnotesize")
     b.function(lambda x: math.sin(math.pi * x) * math.cos(2 * math.pi * x), 0, 1, color="series1",
                dash="dashed")
     b.function(lambda x: math.sin(math.pi * x) * math.sin(2 * math.pi * x), 0, 1, color="series3",

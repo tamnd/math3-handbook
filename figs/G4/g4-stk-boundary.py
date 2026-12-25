@@ -19,6 +19,7 @@ import numpy as np
 
 from g4kit import Scene, grid
 from mhb.figlib import FULL, figure
+from mhb.figlib.tikz import tint
 
 
 def rot(w):
@@ -89,13 +90,16 @@ def boundary(a, b, c):
     nv(b, pi_, ni, rot(ni), s=0.3)
     s = Scene(c)
     s.surface(CYL, color="muted", edge="muted", width=0.05, k=(0.6, 0.9), opacity=0.7)
-    for z, sense, col in ((H, 1, "series1"), (0.0, -1, "series2")):
+    # The solid cylinder has a top face; the bottom face is hidden.
+    s.items.append((s.depth((0, 0, H)), "face", (CYL[:-1, -1], tint("muted", 0.8), "muted", 0.05, None)))
+    # Nothing hides the top circle, so it is drawn after the top face.
+    for z, sense, col, up in ((H, 1, "series1", 1.0), (0.0, -1, "series2", 0.0)):
         s.curve([np.array([math.cos(t), math.sin(t), z]) for t in np.linspace(0, 2 * math.pi, 72)],
-                color="ink", width=0.6)
+                color="ink", width=0.6, bias=0.03 + up)
         for t0 in (0.3, 2.4, 4.4):
             pts = [np.array([math.cos(t), math.sin(t), z]) for t in np.linspace(t0, t0 + sense * 0.5, 8)]
-            s.curve(pts[:-1], color=col, width=1.0, bias=0.1)
-            s.arrow(pts[-2], pts[-1], bias=0.12, color=col, width=1.0)
+            s.curve(pts[:-1], color=col, width=1.0, bias=0.1 + up)
+            s.arrow(pts[-2], pts[-1], bias=0.12 + up, color=col, width=1.0)
     t0, z0 = -0.9, 0.6
     cc = np.array([math.cos(t0), math.sin(t0), z0])
     ea, eb = np.array([-math.sin(t0), math.cos(t0), 0.0]), E3

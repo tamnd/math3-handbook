@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.01pt" height="169.55pt" viewBox="0 0 357.01 169.55">
 <!-- figure g4-stk-hypersurface from figs/G4/g4-stk-hypersurface.py, function hypersurface; fig:stk-hypersurface -->
-<metadata id="m3-figure">{"name": "g4-stk-hypersurface", "source": "figs/G4/g4-stk-hypersurface.py", "function": "hypersurface", "labels": ["fig:stk-hypersurface"], "sha256": "6bc66b1912d83851f268f914120b64ff550f46510805c23fd5dabed5b69a7c68", "alt": "Two panels. On the left, a peanut-shaped closed surface with a point inside its upper half and a ray from the point that leaves the surface, enters the lower half and leaves it again, with the three crossings marked. On the right, the peanut-shaped outline in the plane, with a ray from an outside point that crosses it twice and two rays from an inside point that cross it once and three times."}</metadata>
+<metadata id="m3-figure">{"name": "g4-stk-hypersurface", "source": "figs/G4/g4-stk-hypersurface.py", "function": "hypersurface", "labels": ["fig:stk-hypersurface"], "sha256": "00b9de40de7a934da3f6ed74795e04bf5536092a53ac6d385a591912727255b3", "alt": "Two panels. On the left, a peanut-shaped closed surface lying on its side, with a point inside its right half and a ray from the point that leaves the right half, enters the left half and leaves it again, with the three crossings marked. On the right, the peanut-shaped outline in the plane, with a ray from an outside point that crosses it twice and two rays from an inside point that cross it once and three times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

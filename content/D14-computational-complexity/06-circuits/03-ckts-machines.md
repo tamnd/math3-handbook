@@ -97,7 +97,7 @@ Here the function is hard for most inputs. R. Impagliazzo and Wigderson replaced
 Let $A \in \mathrm{E}$ and $\varepsilon > 0$. Suppose that for all large $n$ each circuit that decides $A$ for the words of length $n$ has more than $2^{\varepsilon n}$ gates. Then $\mathrm{BPP} = \mathrm{P}$.
 :::
 
-The words "for all large $n$" matter. If the condition holds only for infinitely many $n$, then we know only that the generator is good for infinitely many lengths, and @prop:ckts-generator cannot be used for the others. On 25 December 2026 no set in $\mathrm{E}$ with this property was known, although most functions have it, as the next section shows.
+The words "for all large $n$" matter. If the condition holds only for infinitely many $n$, then we know only that the generator is good for infinitely many lengths, and @prop:ckts-generator cannot be used for the others. This book proves the condition for no set in $\mathrm{E}$. The next section shows only that most functions need so many gates.
 
 ::: check chk:ckts-machines
 1. In @ex:ckts-snapshots, on which letters do $K_1$, $K_2$ and $K_3$ depend?

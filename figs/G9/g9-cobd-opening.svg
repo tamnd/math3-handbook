@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.71pt" height="180.38pt" viewBox="0 0 344.71 180.38">
 <!-- figure g9-cobd-opening from figs/G9/g9-cobd-opening.py, function opening; fig:cobd-opening -->
-<metadata id="m3-figure">{"name": "g9-cobd-opening", "source": "figs/G9/g9-cobd-opening.py", "function": "opening", "labels": ["fig:cobd-opening"], "sha256": "586a3b614f68ce6a628f601e3d9f85636fc7810103f47a7e2b8e002a6832a1be", "alt": "Two panels. On the left, a surface like a pair of trousers: one circle M at the top, two circles of M prime at the bottom, and five thin horizontal curves with the numbers 1 to 5. On the right, the five slices one below the other: a circle, a circle with a waist, a figure of eight, two ovals, and two round circles."}</metadata>
+<metadata id="m3-figure">{"name": "g9-cobd-opening", "source": "figs/G9/g9-cobd-opening.py", "function": "opening", "labels": ["fig:cobd-opening"], "sha256": "91027cb2473f718981e5402c8bdd24999504385ddfed4da321dc2ebd5f31c6d2", "alt": "Two panels. On the left, a surface like a pair of trousers: one circle M at the top, two circles of M prime at the bottom, and the numbers 1 to 5 beside it for five levels: the circle at the top, three levels with thin horizontal curves, and the two circles at the bottom. On the right, the five slices one below the other: a circle, a circle with a waist, a figure of eight, two ovals, and two round circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

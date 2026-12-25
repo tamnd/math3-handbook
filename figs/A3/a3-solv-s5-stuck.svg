@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="140.64pt" viewBox="0 0 377.47 140.64">
 <!-- figure a3-solv-s5-stuck from figs/A3/a3-solv-s5-stuck.py, function bars; fig:solv-s5-stuck -->
-<metadata id="m3-figure">{"name": "a3-solv-s5-stuck", "source": "figs/A3/a3-solv-s5-stuck.py", "function": "bars", "labels": ["fig:solv-s5-stuck"], "sha256": "f6177cf004d9ff9b1d3217d5b40d5c969df8238758082aac82c1368c0975fbd7", "alt": "Three bars of heights 120, 60 and 60 for S_5, its derived subgroup A_5 and the derived subgroup of A_5, which is A_5 again. A loop arrow on the last bar marks that the series is stuck and never reaches 1."}</metadata>
+<metadata id="m3-figure">{"name": "a3-solv-s5-stuck", "source": "figs/A3/a3-solv-s5-stuck.py", "function": "bars", "labels": ["fig:solv-s5-stuck"], "sha256": "27d7878c79dd9da14720da54f7bd69850ee59796ff8cffe0c3e620ea4c0f4c95", "alt": "Three bars of heights 120, 60 and 60 for S_5, its derived subgroup A_5 and the derived subgroup of A_5, which is A_5 again. An arrow marked same leads to the last bar, and a note says that the series is stuck and never reaches the trivial group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

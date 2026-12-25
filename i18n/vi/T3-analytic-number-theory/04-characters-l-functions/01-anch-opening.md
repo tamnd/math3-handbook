@@ -1,7 +1,7 @@
 ---
 title: "Hai lớp modulo 4"
 source: content/T3-analytic-number-theory/04-characters-l-functions/01-anch-opening.md
-source_hash: "0d8d33ff"
+source_hash: "81a03774"
 translator: agent
 reviewed_by: ""
 ---

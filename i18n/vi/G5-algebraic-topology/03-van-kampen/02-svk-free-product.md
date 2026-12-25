@@ -1,7 +1,7 @@
 ---
 title: "Tích tự do"
 source: content/G5-algebraic-topology/03-van-kampen/02-svk-free-product.md
-source_hash: "cabdd988"
+source_hash: "f352a4d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ $$ G_1 \ast_H G_2 = (G_1 \ast G_2) / N . $$
 
 Ký hiệu che đi các ánh xạ $i_1$ và $i_2$, nhưng nhóm này phụ thuộc vào chúng. Với $H = 1$, nhóm $N$ tầm thường và $G_1 \ast_H G_2 = G_1 \ast G_2$. Nhóm này có tính chất phổ dụng riêng. Cho $\varphi_1 \colon G_1 \to G$ và $\varphi_2 \colon G_2 \to G$ là các đồng cấu với $\varphi_1 i_1 = \varphi_2 i_2$. Theo @thm:svk-free-product-universal, chúng cho một đồng cấu $G_1 \ast G_2 \to G$, và đồng cấu này triệt tiêu mỗi $i_1(h) i_2(h)^{-1}$, nên triệt tiêu $N$. Theo @prop:hom-universal, nó chuyển qua thương, theo đúng một cách. Vậy $G_1 \ast_H G_2$ là đối tích thớ của $i_1$ và $i_2$ trong phạm trù các nhóm, theo nghĩa của F6.
 
-::: proposition prop:svk-amalgam-presentation (Một phép trình bày của tích hỗn hợp)
+::: proposition prop:svk-amalgam-presentation (Một phép trình bày của tích hỗn hợp) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $G_1 = \langle S_1 \mid R_1 \rangle$ và $G_2 = \langle S_2 \mid R_2 \rangle$ với $S_1 \cap S_2 = \varnothing$, và cho $H$ được sinh bởi một tập $T$. Với mỗi $t \in T$, cho $u_t$ là một từ trên $S_1$ biểu diễn $i_1(t)$, và $v_t$ là một từ trên $S_2$ biểu diễn $i_2(t)$. Khi đó
 $$ G_1 \ast_H G_2 \cong \langle S_1 \sqcup S_2 \mid R_1 \sqcup R_2 \sqcup \{ u_t v_t^{-1} : t \in T \} \rangle . $$
 :::

@@ -20,7 +20,7 @@ The rules already show that some maps do not exist. Let $A \subseteq X$ with the
 
 Let $F$ be a homotopy from $f$ to $g \colon X \to Y$, and let $x_0 \in X$. The path $h(t) = F(x_0, t)$ is the track of the basepoint, from $f(x_0)$ to $g(x_0)$. The two homomorphisms $f_*$ and $g_*$ go to the groups at two points, and the track compares them.
 
-::: theorem thm:fgrp-homotopy-invariance (Homotopy invariance)
+::: theorem thm:fgrp-homotopy-invariance (Homotopy invariance) {lean="none: Mathlib has the equivalence of fundamental groupoids of a homotopy equivalence, but not the isomorphism of the fundamental groups"}
 1. Let $F$ be a homotopy from $f$ to $g \colon X \to Y$ and $h(t) = F(x_0, t)$. Then $g_* = \beta_h \circ f_*$ as homomorphisms from $\pi_1(X, x_0)$ to $\pi_1(Y, g(x_0))$.
 2. If $f \colon X \to Y$ is a homotopy equivalence, then $f_* \colon \pi_1(X, x_0) \to \pi_1(Y, f(x_0))$ is an isomorphism for each $x_0 \in X$.
 :::
@@ -46,7 +46,7 @@ So each invariant of Chapter 1 now has a group. By @prop:htpy-punctured-space, $
 
 Let $\mathrm{pr}_X \colon X \times Y \to X$ and $\mathrm{pr}_Y \colon X \times Y \to Y$ be the two projections.
 
-::: proposition prop:fgrp-product (Fundamental group of a product)
+::: proposition prop:fgrp-product (Fundamental group of a product) {lean="none: Mathlib has the product of fundamental groupoids, but not the isomorphism of the fundamental groups"}
 Let $x_0 \in X$ and $y_0 \in Y$. The map
 $$ \pi_1(X \times Y, (x_0, y_0)) \to \pi_1(X, x_0) \times \pi_1(Y, y_0) , \qquad [\gamma] \mapsto ((\mathrm{pr}_X)_* [\gamma], (\mathrm{pr}_Y)_* [\gamma]) $$
 is an isomorphism.

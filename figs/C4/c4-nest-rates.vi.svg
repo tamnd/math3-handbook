@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.81pt" height="181.67pt" viewBox="0 0 301.81 181.67">
 <!-- figure c4-nest-rates from figs/C4/c4-nest-rates.py, function rates; fig:nest-rates -->
-<metadata id="m3-figure">{"name": "c4-nest-rates", "source": "figs/C4/c4-nest-rates.py", "function": "rates", "labels": ["fig:nest-rates"], "sha256": "7e0fdac341d9c4a685062db8385f48a4280d77cfbb822858bd572f5a7ec91cbd", "alt": "A plot on logarithmic axes with k from 1 to 1000 across and values from 10^-7 to 10 up. Two dashed lines are the upper bounds, one of slope -1 and one of slope -2, and a dotted line of slope -2 lies lowest, the lower bound. The values of gradient descent run below the first dashed line with slope -1. The values of Nesterov's method run below the second dashed line with slope near -2 and reach about 10^-6 at k = 1000."}</metadata>
+<metadata id="m3-figure">{"name": "c4-nest-rates", "source": "figs/C4/c4-nest-rates.py", "function": "rates", "labels": ["fig:nest-rates"], "sha256": "cfb47aa9a84f1940d1dda1774252109d91c974354680293fd664c4b62134cad9", "alt": "A plot on logarithmic axes with k from 1 to 1000 across and values from 10^-7 to 10 up. Two dashed lines are the upper bounds, one of slope -1 and one of slope -2, and a dotted line of slope -2 below them is the lower bound. The values of gradient descent run below the first dashed line with slope -1. The values of Nesterov's method run below the second dashed line with slope near -2 and reach about 10^-6 at k = 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
